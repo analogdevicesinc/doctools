@@ -79,31 +79,31 @@ Proper PCB layout of the system is crucial to good perfor -mance. The loop area 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20471EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## MAX20471 EV Kit Bill of Materials
 
-| REF DESIGNATOR                   |   QTY | DESCRIPTION                                                               | MFG PART #                |
-|----------------------------------|-------|---------------------------------------------------------------------------|---------------------------|
-| C1                               |     1 | 4.7 µF ceramic cap, 0805 size, 10V, X7R                                   | TDK CGA4J3X7R1A475K125AB  |
-| C2                               |     1 | 22µF ceramic cap, 1210 size, 10V, X7R                                     | Murata GCM32ER71A226KE12  |
-| C3                               |     1 | 1µF ceramic cap, 0402 size, 10V, X7S                                      | Murata GCM155C71A105KE38D |
-| C4                               |     1 | 220µF electrolytic capacitor, 6.3mm dia, 6.3V                             | Panasonic EEE-FP0J221AP   |
-| C5, C6                           |     2 | 0.1µF ceramic cap, 0402 size, 16V, X7R                                    | TDK CGA2B1X7R1C104K050BC  |
-| EN, INJ, OUT, /RESET, SSEN, SYNC |     6 | Test point, 0.63"                                                         |                           |
-| EN, SSEN, SYNC                   |     3 | Pin header, 3 position, 0.100" pitch (comes in 40-pin strips, cut to fit) |                           |
-| GND (x4),OUT, VSUP               |     6 | Test loop, wire, 18AWG solid                                              |                           |
-| L1                               |     1 | 1.0µH inductor TDK TFM-series                                             | TDK TFM252012ALMA1R0      |
-| R1                               |     1 | 47kohm, 5%, 0603 size                                                     | Any                       |
-| R2, R3, R4                       |     3 | 10kohm, 5%, 0603 size                                                     | Any                       |
-| R5                               |     1 | 10ohm, 1%, 0201 size                                                      | Panasonic ERJ-1GEF10R0C   |
-| U1                               |     1 | MAX20471                                                                  | Maxim MAX20471ATCA/V+     |
-| -                                |     1 | PCB: MAX20471/72/73 EV KIT                                                | Maxim MAX20471EVKIT#      |
-| -                                |     3 | Shunt, 2-poisition, 0.100" pitch                                          |                           |
+| REF DESIGNATOR | QTY | DESCRIPTION | MFG PART # |
+| - | - | - | - |
+| C1 | 1 | 4.7 µF ceramic cap, 0805 size, 10V, X7R | TDK CGA4J3X7R1A475K125AB |
+| C2 | 1 | 22µF ceramic cap, 1210 size, 10V, X7R | Murata GCM32ER71A226KE12 |
+| C3 | 1 | 1µF ceramic cap, 0402 size, 10V, X7S | Murata GCM155C71A105KE38D |
+| C4 | 1 | 220µF electrolytic capacitor, 6.3mm dia, 6.3V | Panasonic EEE-FP0J221AP |
+| C5, C6 | 2 | 0.1µF ceramic cap, 0402 size, 16V, X7R | TDK CGA2B1X7R1C104K050BC |
+| EN, INJ, OUT, /RESET, SSEN, SYNC | 6 | Test point, 0.63" |  |
+| EN, SSEN, SYNC | 3 | Pin header, 3 position, 0.100" pitch (comes in 40-pin strips, cut to fit) |  |
+| GND (x4),OUT, VSUP | 6 | Test loop, wire, 18AWG solid |  |
+| L1 | 1 | 1.0µH inductor TDK TFM-series | TDK TFM252012ALMA1R0 |
+| R1 | 1 | 47kohm, 5%, 0603 size | Any |
+| R2, R3, R4 | 3 | 10kohm, 5%, 0603 size | Any |
+| R5 | 1 | 10ohm, 1%, 0201 size | Panasonic ERJ-1GEF10R0C |
+| U1 | 1 | MAX20471 | Maxim MAX20471ATCA/V+ |
+| - | 1 | PCB: MAX20471/72/73 EV KIT | Maxim MAX20471EVKIT# |
+| - | 3 | Shunt, 2-poisition, 0.100" pitch |  |
 
 Evaluates: MAX20471
 
@@ -129,9 +129,9 @@ MAX20471 EV Kit PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/17           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

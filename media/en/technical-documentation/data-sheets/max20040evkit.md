@@ -68,12 +68,12 @@ The  device  can  operate  in  two  modes,  forced-PWM (FPWM) or skip mode. Skip
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | DEFAULT SHUNT POSITION   | FUNCTIONS                                          |
-|----------|--------------------------|----------------------------------------------------|
-| EN       | 1-2 (ON-middle)          | Buck-boost enabled                                 |
-| SPS      | 2-3 (middle-OFF)         | Spread spectrum disabled                           |
-| PGOOD PU | 1-2                      | PGOOD pulls up to V BIAS when OUT is in regulation |
-| SYNC     | 1-2 (FPWM-middle)        | Forced-PWM mode                                    |
+| JUMPER | DEFAULT SHUNT POSITION | FUNCTIONS |
+| - | - | - |
+| EN | 1-2 (ON-middle) | Buck-boost enabled |
+| SPS | 2-3 (middle-OFF) | Spread spectrum disabled |
+| PGOOD PU | 1-2 | PGOOD pulls up to V BIAS when OUT is in regulation |
+| SYNC | 1-2 (FPWM-middle) | Forced-PWM mode |
 
 ## Evaluates: MAX2039/MAX204, MAX26039/MAX2604
 
@@ -87,8 +87,8 @@ The EV kit comes installed with a +5V MAX20040B (1.2A) device,  with  a  switchi
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20040EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -97,32 +97,32 @@ The EV kit comes installed with a +5V MAX20040B (1.2A) device,  with  a  switchi
 
 ## MAX20040 EV Kit Bill of Materials
 
-|   ITEM | REF_DES          |   QTY | MFG PART #                              | MANUFACTURER                    | VALUE       | DESCRIPTION                                                |
-|--------|------------------|-------|-----------------------------------------|---------------------------------|-------------|------------------------------------------------------------|
-|      1 | C1               |     1 | EEE-FK1H470P                            | PANASONIC                       | 47UF        | CAP; SMT (CASE_E); 47UF; 20%; 50V; ALUMINUM-ELECTROLYTIC   |
-|      2 | C2               |     1 | GCJ188R71H104KA12; GCM188R71H104K       | MURATA; MURATA                  | 0.1UF       | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC             |
-|      3 | C3, C4           |     2 | GRM32ER71H475KA88; CNC6P1X7R1H475K250AE | MURATA; TDK                     | 4.7UF       | CAP; SMT (1210); 4.7UF; 10%; 50V; X7R; CERAMIC             |
-|      4 | C5               |     1 | GCM188R71C104KA37; GRM188R71C104KA01    | MURATA; MURATA                  | 0.1UF       | CAP; SMT (0603); 0.1UF; 10%; 16V; X7R; CERAMIC;            |
-|      5 | C6               |     1 | C0603C225K4PAC; GRM188R61C225KE15       | KEMET; MURATA                   | 2.2UF       | CAP; SMT (0603); 2.2UF; 10%; 16V; X5R; CERAMIC;            |
-|      6 | C7, C8, C14, C15 |     4 | C1005X7R1H104K050BB; GRM155R71H104KE14  | TDK; MURATA                     | 0.1UF       | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC             |
-|      7 | C9               |     1 | C0603C181K5GAC                          | KEMET                           | 180PF       | CAP; SMT (0603); 180PF; 10%; 50V; C0G; CERAMIC             |
-|      8 | C10              |     1 | GRM1555C1H681GA01; C1005C0G1H681G050    | MURATA; TDK                     | 680PF       | CAP; SMT (0402); 680PF; 2%; 50V; C0G; CERAMIC              |
-|      9 | C11              |     1 | C0402C220J3GAC                          | KEMET                           | 22PF        | CAP; SMT (0402); 22PF; 5%; 25V; C0G; CERAMIC               |
-|     10 | C12, C13         |     2 | GRM32ER71E226KE15; CL32B226KAJNFN       | MURATA; SAMSUNG                 | 22UF        | CAP; SMT (1210); 22UF; 10%; 25V; X7R; CERAMIC              |
-|     11 | D1               |     1 | BAT54ALT1G                              | ON SEMICONDUCTOR                | BAT54ALT1G  | DIODE; SCH; SMT (SOT-23); PIV=30V; IF=0.2A; COMMONANODE    |
-|     12 | J1, J2, J4       |     3 | PCC03SAAN                               | SULLINS                         | PCC03SAAN   | CONNECTOR; MALE; THROUGH HOLE;                             |
-|     13 | J3, J6-J10       |     6 | 9020 BUSS                               | WEICO WIRE                      | MAXIMPAD    | EVK KIT PARTS; MAXIM PAD; WIRE                             |
-|     14 | J5               |     1 | PCC02SAAN                               | SULLINS                         | PCC02SAAN   | CONNECTOR; MALE; THROUGH HOLE                              |
-|     15 | L1               |     1 | XAL5030-472ME                           | COILCRAFT                       | 4.7UH       | INDUCTOR; SMT; COMPOSITE CORE; 4.7UH; TOL=+/-20%; 5.9A     |
-|     16 | L2               |     1 | 742792116                               | WURTH ELECTRONICS INC.          | 500         | INDUCTOR; SMT (1206); FERRITE- BEAD; 500; TOL=+/-25%; 2.5A |
-|     17 | R1, R5           |     2 | ERJ-2GEJ104                             | PANASONIC                       | 100K        | RES; SMT (0402); 100K; 5%; +/-200PPM/ DEGC; 0.1000W        |
-|     18 | R2               |     1 | ERJ-2RKF5102                            | PANASONIC                       | 51K         | RES; SMT (0402); 51K; 1%; +/-100PPM/ DEGC; 0.1000W         |
-|     19 | R3               |     1 | CRCW040212K0FK; MCR01MZPF1202           | VISHAY DALE; ROHM SEMICONDUCTOR | 12K         | RES; SMT (0402); 12K; 1%; +/-100PPM/ DEGC; 0.0630W         |
-|     20 | R7, R9- R11      |     4 | ERJ-2GE0R00                             | PANASONIC                       | 0           | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                |
-|     21 | R8               |     1 | CRCW040222K0FK                          | VISHAY DALE                     | 22K         | RES; SMT (0402); 22K; 1%; +/-100PPM/ DEGC; 0.0630W         |
-|     22 | TP1-TP4          |     4 | 5007                                    | KEYSTONE                        | N/A         | TEST POINT; WHITE;                                         |
-|     23 | U1               |     1 | MAX20040BATPA/VY+                       | Analog Devices                  | MAX20039_40 | EVKIT PART - IC; MAX20039_40; TQFN20-EP                    |
-|     24 | PCB              |     1 | MAX20039AE13                            | Analog Devices                  | PCB         | PCB:MAX20039AE13                                           |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | C1 | 1 | EEE-FK1H470P | PANASONIC | 47UF | CAP; SMT (CASE_E); 47UF; 20%; 50V; ALUMINUM-ELECTROLYTIC |
+| 2 | C2 | 1 | GCJ188R71H104KA12; GCM188R71H104K | MURATA; MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| 3 | C3, C4 | 2 | GRM32ER71H475KA88; CNC6P1X7R1H475K250AE | MURATA; TDK | 4.7UF | CAP; SMT (1210); 4.7UF; 10%; 50V; X7R; CERAMIC |
+| 4 | C5 | 1 | GCM188R71C104KA37; GRM188R71C104KA01 | MURATA; MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 16V; X7R; CERAMIC; |
+| 5 | C6 | 1 | C0603C225K4PAC; GRM188R61C225KE15 | KEMET; MURATA | 2.2UF | CAP; SMT (0603); 2.2UF; 10%; 16V; X5R; CERAMIC; |
+| 6 | C7, C8, C14, C15 | 4 | C1005X7R1H104K050BB; GRM155R71H104KE14 | TDK; MURATA | 0.1UF | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| 7 | C9 | 1 | C0603C181K5GAC | KEMET | 180PF | CAP; SMT (0603); 180PF; 10%; 50V; C0G; CERAMIC |
+| 8 | C10 | 1 | GRM1555C1H681GA01; C1005C0G1H681G050 | MURATA; TDK | 680PF | CAP; SMT (0402); 680PF; 2%; 50V; C0G; CERAMIC |
+| 9 | C11 | 1 | C0402C220J3GAC | KEMET | 22PF | CAP; SMT (0402); 22PF; 5%; 25V; C0G; CERAMIC |
+| 10 | C12, C13 | 2 | GRM32ER71E226KE15; CL32B226KAJNFN | MURATA; SAMSUNG | 22UF | CAP; SMT (1210); 22UF; 10%; 25V; X7R; CERAMIC |
+| 11 | D1 | 1 | BAT54ALT1G | ON SEMICONDUCTOR | BAT54ALT1G | DIODE; SCH; SMT (SOT-23); PIV=30V; IF=0.2A; COMMONANODE |
+| 12 | J1, J2, J4 | 3 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; |
+| 13 | J3, J6-J10 | 6 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE |
+| 14 | J5 | 1 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE |
+| 15 | L1 | 1 | XAL5030-472ME | COILCRAFT | 4.7UH | INDUCTOR; SMT; COMPOSITE CORE; 4.7UH; TOL=+/-20%; 5.9A |
+| 16 | L2 | 1 | 742792116 | WURTH ELECTRONICS INC. | 500 | INDUCTOR; SMT (1206); FERRITE- BEAD; 500; TOL=+/-25%; 2.5A |
+| 17 | R1, R5 | 2 | ERJ-2GEJ104 | PANASONIC | 100K | RES; SMT (0402); 100K; 5%; +/-200PPM/ DEGC; 0.1000W |
+| 18 | R2 | 1 | ERJ-2RKF5102 | PANASONIC | 51K | RES; SMT (0402); 51K; 1%; +/-100PPM/ DEGC; 0.1000W |
+| 19 | R3 | 1 | CRCW040212K0FK; MCR01MZPF1202 | VISHAY DALE; ROHM SEMICONDUCTOR | 12K | RES; SMT (0402); 12K; 1%; +/-100PPM/ DEGC; 0.0630W |
+| 20 | R7, R9- R11 | 4 | ERJ-2GE0R00 | PANASONIC | 0 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| 21 | R8 | 1 | CRCW040222K0FK | VISHAY DALE | 22K | RES; SMT (0402); 22K; 1%; +/-100PPM/ DEGC; 0.0630W |
+| 22 | TP1-TP4 | 4 | 5007 | KEYSTONE | N/A | TEST POINT; WHITE; |
+| 23 | U1 | 1 | MAX20040BATPA/VY+ | Analog Devices | MAX20039_40 | EVKIT PART - IC; MAX20039_40; TQFN20-EP |
+| 24 | PCB | 1 | MAX20039AE13 | Analog Devices | PCB | PCB:MAX20039AE13 |
 
 │
 
@@ -184,12 +184,12 @@ MAX20040 EV Kit PCB Layout-Solder Mask (Bottom)
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                  | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 7/18            | Initial release                                                                                                                                                              | -               |
-|                 1 | 12/18           | Updated Detailed Description of Hardware and MAX20040 EV Kit Bill of Materials                                                                                               | 2, 3            |
-|                 2 | 10/20           | Updated MAX20040 EV Kit Schematic                                                                                                                                            | 4               |
-|                 3 | 3/24            | Added MAX26039/MAX260040; updated Detailed Description of Hardware , MAX20040 EV Kit Bill of Materials , MAX20040 EV Kit Schematic , and MAX20040 EV Kit PCB Layout Diagrams | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/18 | Initial release | - |
+| 1 | 12/18 | Updated Detailed Description of Hardware and MAX20040 EV Kit Bill of Materials | 2, 3 |
+| 2 | 10/20 | Updated MAX20040 EV Kit Schematic | 4 |
+| 3 | 3/24 | Added MAX26039/MAX260040; updated Detailed Description of Hardware , MAX20040 EV Kit Bill of Materials , MAX20040 EV Kit Schematic , and MAX20040 EV Kit PCB Layout Diagrams | All |
 
 <!-- image -->
 

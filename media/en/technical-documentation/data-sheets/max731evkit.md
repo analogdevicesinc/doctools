@@ -13,23 +13,23 @@ The EV kit components are suitable for through-hole mounting to make constructio
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIG- NATION    | QTY              | DESCRIPTION                                | DESCRIPTION                                | SOURCE                                                |
-|------------------|------------------|--------------------------------------------|--------------------------------------------|-------------------------------------------------------|
-| IC1              | 1                | MAX731CPA                                  | MAX731CPA                                  | Maxim                                                 |
-| None             | 1                | Printed circuit board                      | Printed circuit board                      | Maxim                                                 |
-| C1, C7           | 2                | 0.1µF ceramic capacitors                   | 0.1µF ceramic capacitors                   |                                                       |
-| C2, C8           | 2                | 150µF, 25V electrolytic capacitors MAXC001 | 150µF, 25V electrolytic capacitors MAXC001 | Maxim                                                 |
-| C3               | 1                | 4.7µF capacitor                            | 4.7µF capacitor                            |                                                       |
-| C4, C5, C6       | 3                | 0.15µF ceramic capacitors                  | 0.15µF ceramic capacitors                  |                                                       |
-| D1               | 1                | Schottky diode 1N5817                      | Schottky diode 1N5817                      | Motorola                                              |
-| R1               | 1                | 1/4W, 5% 10k Ω resistor                    | 1/4W, 5% 10k Ω resistor                    |                                                       |
-| J2               | 1                | Jumper                                     | Jumper                                     |                                                       |
-| L1               | 1                | 22µH inductor                              |                                            | Sumida RCH-110-220M Coilcraft PCH-27-223 Wilco ITS220 |
-| Sumida USA       | Sumida USA       | (708) 956-0666                             | FAX (708) 956-0702                         | FAX (708) 956-0702                                    |
-| Sumida Japan     | Sumida Japan     | 03-3607-5111                               | FAX 03-3607-5428                           | FAX 03-3607-5428                                      |
-| Coilcraft USA    | Coilcraft USA    | (708) 639-6400                             | FAX (708) 639-1469                         | FAX (708) 639-1469                                    |
-| Coilcraft Taiwan | Coilcraft Taiwan | 8862-268-2146                              | FAX 8862-268-2092                          | FAX 8862-268-2092                                     |
-| Wilco            | Wilco            | (317) 293-9300                             | FAX (317) 293-9462                         | FAX (317) 293-9462                                    |
+| DESIG- NATION | QTY | DESCRIPTION | DESCRIPTION | SOURCE |
+| - | - | - | - | - |
+| IC1 | 1 | MAX731CPA | MAX731CPA | Maxim |
+| None | 1 | Printed circuit board | Printed circuit board | Maxim |
+| C1, C7 | 2 | 0.1µF ceramic capacitors | 0.1µF ceramic capacitors |  |
+| C2, C8 | 2 | 150µF, 25V electrolytic capacitors MAXC001 | 150µF, 25V electrolytic capacitors MAXC001 | Maxim |
+| C3 | 1 | 4.7µF capacitor | 4.7µF capacitor |  |
+| C4, C5, C6 | 3 | 0.15µF ceramic capacitors | 0.15µF ceramic capacitors |  |
+| D1 | 1 | Schottky diode 1N5817 | Schottky diode 1N5817 | Motorola |
+| R1 | 1 | 1/4W, 5% 10k Ω resistor | 1/4W, 5% 10k Ω resistor |  |
+| J2 | 1 | Jumper | Jumper |  |
+| L1 | 1 | 22µH inductor |  | Sumida RCH-110-220M Coilcraft PCH-27-223 Wilco ITS220 |
+| Sumida USA | Sumida USA | (708) 956-0666 | FAX (708) 956-0702 | FAX (708) 956-0702 |
+| Sumida Japan | Sumida Japan | 03-3607-5111 | FAX 03-3607-5428 | FAX 03-3607-5428 |
+| Coilcraft USA | Coilcraft USA | (708) 639-6400 | FAX (708) 639-1469 | FAX (708) 639-1469 |
+| Coilcraft Taiwan | Coilcraft Taiwan | 8862-268-2146 | FAX 8862-268-2092 | FAX 8862-268-2092 |
+| Wilco | Wilco | (317) 293-9300 | FAX (317) 293-9462 | FAX (317) 293-9462 |
 
 <!-- image -->
 
@@ -44,9 +44,9 @@ The EV kit components are suitable for through-hole mounting to make constructio
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE   |
-|-----------------|---------------|--------------|
-| MAX731EVKIT-DIP | 0°C to +70°C  | Through Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX731EVKIT-DIP | 0°C to +70°C | Through Hole |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_EV Kit
 
@@ -54,12 +54,12 @@ The EV kit components are suitable for through-hole mounting to make constructio
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Terminal Description
 
-| TERMINAL NAME   | FUNCTION                                                                                                                       |
-|-----------------|--------------------------------------------------------------------------------------------------------------------------------|
-| V IN            | Positive Input. Connect to positive teminal of voltage power supply.                                                           |
-| SHDN            | SHUTDOWN - active low. Ground to power down; ties to V IN for normal operation. Output power FET is held off when SHDN is low. |
-| GND             | Circuit Ground. Connect to negative terminal of input voltage supply. This is also the output voltage negative terminal.       |
-| V OUT           | Positive Output. Connect to load.                                                                                              |
+| TERMINAL NAME | FUNCTION |
+| - | - |
+| V IN | Positive Input. Connect to positive teminal of voltage power supply. |
+| SHDN | SHUTDOWN - active low. Ground to power down; ties to V IN for normal operation. Output power FET is held off when SHDN is low. |
+| GND | Circuit Ground. Connect to negative terminal of input voltage supply. This is also the output voltage negative terminal. |
+| V OUT | Positive Output. Connect to load. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 

@@ -134,24 +134,24 @@ The DEV board includes switch SW1 to facilitate a device enable. The device feat
 
 ## Table 1. Power Supplies
 
-| POWER SUPPLY   | RANGE (V)   |
-|----------------|-------------|
-| V DD           | 2.5 to 5.5  |
-| V DDIO         | 1.2 to V DD |
+| POWER SUPPLY | RANGE (V) |
+| - | - |
+| V DD | 2.5 to 5.5 |
+| V DDIO | 1.2 to V DD |
 
 ## Table 2. J5 Jumper Selection (VDD) Supplies
 
-| SHUNT POSITION   | INPUT VOLTAGE (V DD )                                           |
-|------------------|-----------------------------------------------------------------|
-| 1-2              | V DD supplied by AUDINT3 board connected to J1 header           |
-| 2-3              | User-supplied external power supply applied at the V IN PCB pad |
+| SHUNT POSITION | INPUT VOLTAGE (V DD ) |
+| - | - |
+| 1-2 | V DD supplied by AUDINT3 board connected to J1 header |
+| 2-3 | User-supplied external power supply applied at the V IN PCB pad |
 
 ## Table 3. Jumper Configuration
 
-| HEADER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| SW1      | EN to DVDDIO     | Normal operation |
-| SW1      | EN to GND        | Shutdown         |
+| HEADER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| SW1 | EN to DVDDIO | Normal operation |
+| SW1 | EN to GND | Shutdown |
 
 ## MAX98361 Evaluation System
 
@@ -167,21 +167,21 @@ In TDM mode, the MAX98361 has a fixed gain of 12dB and the GAIN\_SLOT pin become
 
 ## Table 4. J4 Jumper Selection (GAIN\_SLOT)
 
-| J4 SHUNT POSITION   | GAIN_SLOT                                   | GAIN   |
-|---------------------|---------------------------------------------|--------|
-| 1-2                 | Connected to V DD through 100kΩ resistor R1 | 3dB    |
-| 1-3                 | Connected to V DD                           | 6dB    |
-| 1-4                 | Connected to GND through 100kΩ resistor R2  | -3dB   |
-| 1-5                 | Connected to GND                            | 12dB   |
-| Not Installed       | Unconnected                                 | 9dB    |
+| J4 SHUNT POSITION | GAIN_SLOT | GAIN |
+| - | - | - |
+| 1-2 | Connected to V DD through 100kΩ resistor R1 | 3dB |
+| 1-3 | Connected to V DD | 6dB |
+| 1-4 | Connected to GND through 100kΩ resistor R2 | -3dB |
+| 1-5 | Connected to GND | 12dB |
+| Not Installed | Unconnected | 9dB |
 
 ## Table 5. J6-J8 Header Selection (DAI Configuration)
 
-| DAI CONFIGURATION   | SHUNT HEADER   | I 2 S/LJ CHANNEL   |
-|---------------------|----------------|--------------------|
-| A                   | J6             | Left               |
-| B                   | J7             | Right              |
-| C                   | J8             | Monomix            |
+| DAI CONFIGURATION | SHUNT HEADER | I 2 S/LJ CHANNEL |
+| - | - | - |
+| A | J6 | Left |
+| B | J7 | Right |
+| C | J8 | Monomix |
 
 Evaluates: MAX98361 (WLP)
 
@@ -195,24 +195,24 @@ Figure 3. DAI Configuration A (Left-Channel for I 2 S/LeftJustified Operation)
 
 ## Table 6. TDM Mode Channel Selection
 
-|   TDM CHANNEL | J4 SHUNT POSITION   | DAI CONFIGURATION   |
-|---------------|---------------------|---------------------|
-|             0 | 1-5                 | A                   |
-|             1 | 1-3                 | A                   |
-|             2 | Open                | A                   |
-|             3 | 1-3                 | B                   |
-|             4 | 1-5                 | B                   |
-|             5 | 1-5                 | C                   |
-|             6 | Open                | C                   |
-|             7 | 1-3                 | C                   |
+| TDM CHANNEL | J4 SHUNT POSITION | DAI CONFIGURATION |
+| - | - | - |
+| 0 | 1-5 | A |
+| 1 | 1-3 | A |
+| 2 | Open | A |
+| 3 | 1-3 | B |
+| 4 | 1-5 | B |
+| 5 | 1-5 | C |
+| 6 | Open | C |
+| 7 | 1-3 | C |
 
 ## Table 7. DAI Header (J3)
 
-| SIGNAL   |   PIN |   PIN | SIGNAL   |
-|----------|-------|-------|----------|
-| GND      |     1 |     2 | BCLK     |
-| GND      |     3 |     4 | LRCLK    |
-| GND      |     5 |     6 | DIN      |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| GND | 1 | 2 | BCLK |
+| GND | 3 | 4 | LRCLK |
+| GND | 5 | 6 | DIN |
 
 ## MAX98361 Evaluation System
 
@@ -226,21 +226,21 @@ The MAX98361 audio output is routed to the FOUTP and FOUTN connections on the DE
 
 ## Table 8. AUDINT3 Connector (J1)
 
-| SIGNAL*   |   PIN* | SIGNAL   |   PIN | SIGNAL   |   PIN |
-|-----------|--------|----------|-------|----------|-------|
-| -         |      1 | MCLK     |     2 | GND      |     3 |
-| BCLK2     |      4 | BCLK1    |     5 | GPIO1    |     6 |
-| LRCLK2    |      7 | LRCLK1   |     8 | GPIO2    |     9 |
-| DAC2      |     10 | DAC1     |    11 | GPIO3    |    12 |
-| ADC2      |     13 | ADC1     |    14 | GPIO4    |    15 |
-| -         |     16 | ID       |    17 | 3.3V     |    18 |
-| AVDD      |     19 | DVDD     |    20 | GND      |    21 |
-| HPVD      |     22 | VDDIO    |    23 | GND      |    24 |
-| GND       |     25 | SDA      |    26 | 5V       |    27 |
-| -         |     28 | SCL      |    29 | 5V       |    30 |
-| GND       |     31 | IRQ      |    32 | RST      |    33 |
-| -         |     34 | -        |    35 | -        |    36 |
-| GND       |     37 | -        |    38 | -        |    39 |
+| SIGNAL* | PIN* | SIGNAL | PIN | SIGNAL | PIN |
+| - | - | - | - | - | - |
+| - | 1 | MCLK | 2 | GND | 3 |
+| BCLK2 | 4 | BCLK1 | 5 | GPIO1 | 6 |
+| LRCLK2 | 7 | LRCLK1 | 8 | GPIO2 | 9 |
+| DAC2 | 10 | DAC1 | 11 | GPIO3 | 12 |
+| ADC2 | 13 | ADC1 | 14 | GPIO4 | 15 |
+| - | 16 | ID | 17 | 3.3V | 18 |
+| AVDD | 19 | DVDD | 20 | GND | 21 |
+| HPVD | 22 | VDDIO | 23 | GND | 24 |
+| GND | 25 | SDA | 26 | 5V | 27 |
+| - | 28 | SCL | 29 | 5V | 30 |
+| GND | 31 | IRQ | 32 | RST | 33 |
+| - | 34 | - | 35 | - | 36 |
+| GND | 37 | - | 38 | - | 39 |
 
 Figure 4. MAX98361 DAI Interface Headers (PCM)
 
@@ -260,8 +260,8 @@ Maxim's Audio Interface board III (AUDINT3 board) facilitates the  evaluation  o
 
 ## Ordering Information
 
-| PART               | TYPE                       |
-|--------------------|----------------------------|
+| PART | TYPE |
+| - | - |
 | MAX98361AEVSYS#WLP | Complete Evaluation System |
 | MAX98361BEVSYS#WLP | Complete Evaluation System |
 | MAX98361CEVSYS#WLP | Complete Evaluation System |
@@ -279,34 +279,34 @@ To  utilize  the  USB  streaming  feature  of  the  AUDINT3 board,  connect  the
 
 ## MAX98361 EV System DEV Board Bill of Materials
 
-|   ITEM | REF_DES                                           | DNI/DNP   |   QTY | MFGPART #                                                             | MANUFACTURER                           | VALUE                       | DESCRIPTION                                                                                                                                               | COMMENTS   |
-|--------|---------------------------------------------------|-----------|-------|-----------------------------------------------------------------------|----------------------------------------|-----------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | BCLK, DIN, EN, LRCLK                              | -         |     4 | 5003                                                                  | KEYSTONE                               | N/A                         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                       |            |
-|      2 | C1                                                | -         |     1 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC | MURATA;MURATA; AVX;SAMSUNG             | 10UF                        | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                  |            |
-|      3 | C2                                                | -         |     1 | GRM033R61C104K; C0603X5R1C104K030BC                                   | MURATA;TDK                             | 0.1UF                       | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R                                               |            |
-|      4 | FOUTN, FOUTP, GND, VIN                            | -         |     4 | 111-2223-001                                                          | EMERSON NETWORK POWER                  | 111-2223-001                | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS                                                                                 |            |
-|      5 | FOUTN_PAD, FOUTP_PAD, GND_PAD1, GND_PAD2, VIN_PAD | -         |     5 | 9020 BUSS                                                             | WEICO WIRE                             | MAXIMPAD                    | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                                  |            |
-|      6 | GND_TP1                                           | -         |     1 | 5011                                                                  | KEYSTONE                               | N/A                         | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                   |            |
-|      7 | GND_TP2- GND_TP4                                  | -         |     3 | 5001                                                                  | KEYSTONE                               | N/A                         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                        |            |
-|      8 | J1                                                | -         |     1 | TSW-113-08-S-D-RA                                                     | SAMTEC                                 | TSW-113-08-S-D-RA           | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 26PINS                                                                                                  |            |
-|      9 | J3, J6-J8                                         | -         |     4 | PEC03DAAN                                                             | SULLINS ELECTRONICS CORP.              | PEC03DAAN                   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 6PINS; -65 DEGC TO +125 DEGC                                                                  |            |
-|     10 | J4                                                | -         |     1 | TSW-105-07-L-S                                                        | SAMTEC                                 | TSW-105-07-L-S              | EVKIT PART-CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 5PINS                                                                               |            |
-|     11 | J5                                                | -         |     1 | PEC03SAAN                                                             | SULLINS                                | PEC03SAAN                   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                 |            |
-|     12 | J9-J12                                            | -         |     4 | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901              | GENERIC PART                           | N/A                         | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL                                                                                           |            |
-|     13 | J9-J12                                            | -         |     4 | MCH_SO_F_HEX_4-40X1/2                                                 | GENERIC PART                           | N/A                         | STANDOFF; FEMALE-THREADED; HEX; 4-40; 1/2IN; ALUMINUM                                                                                                     |            |
-|     14 | R1, R2                                            | -         |     2 | RC0603JR-07100KL                                                      | YAGEO                                  | 100K                        | RESISTOR; 0603; 100K OHM; 5%; 100PPM; 0.1W; THICK FILM                                                                                                    |            |
-|     15 | R3                                                | -         |     1 | CRCW06032K0FK; ERJ-3EKF2001                                           | VISHAY DALE; PANASONIC                 | 2K                          | RESISTOR, 0603, 2K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                                                     |            |
-|     16 | R7-R9                                             | -         |     3 | ERJ-2GE0R00                                                           | PANASONIC                              | 0                           | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                      |            |
-|     17 | R18                                               | -         |     1 | ERJ-2RKF1782                                                          | PANASONIC                              | 17.8K                       | RESISTOR; 0402; 17.8K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                                                   |            |
-|     18 | SU1                                               | -         |     1 | C33-GAG1-2X3-G                                                        | VALCON                                 | C33-GAG1-2X3-G              | CONNECTOR; FEMALE; 2.54MM MULTI-POSITION JUMPER LINK; WIREMOUNT; 6PINS                                                                                    |            |
-|     19 | SU2, SU3                                          | -         |     2 | S1100-B;SX1100-B; STC02SYAN                                           | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B                    | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                   |            |
-|     20 | SW1                                               | -         |     1 | CL-SB-12B-01T; CL-SB-12B-01                                           | NIDEC COPAL ELECTRONICS CORP           | CL-SB-12B-01T; CL-SB-12B-01 | SWITCH; SPDT; SMT; 12V; 0.2A; CL-SB SERIES; SLIDE SWITCH; RCOIL=0.07 OHM; RINSULATION=100MOHM                                                             |            |
-|     21 | U1                                                | -         |     1 | MAX98361                                                              | MAXIM                                  | MAX98361                    | EVKIT PART - IC; MAX98361; TINY; LOW-COST; PCM INPUT CLASS-D AMPLIFIER WITH CLASS-AB PERFORMANCE; WLP9; PACKAGE CODE: N91E1+1; PACKAGE OUTLINE: 21-100371 |            |
-|     22 | VDDIO                                             | -         |     1 | 5010                                                                  | KEYSTONE                               | N/A                         | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                     |            |
-|     23 | PCB                                               | -         |     1 | MAX98361_WLP_APPS_A                                                   | MAXIM                                  | PCB                         | PCB:MAX98361_WLP_APPS_A                                                                                                                                   | -          |
-|     24 | C3, C4, C8-C12                                    | DNP       |     0 | N/A                                                                   | N/A                                    | OPEN                        | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                                                                  |            |
-|     25 | FB1, FB2                                          | DNP       |     0 | RC1608J000CS                                                          | SAMSUNG ELECTRONICS                    | 0                           | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                                                      |            |
-|     26 | OUTN, OUTP                                        | DNP       |     0 | 5002                                                                  | KEYSTONE                               | N/A                         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                                                     |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFGPART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | BCLK, DIN, EN, LRCLK | - | 4 | 5003 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 2 | C1 | - | 1 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC | MURATA;MURATA; AVX;SAMSUNG | 10UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 3 | C2 | - | 1 | GRM033R61C104K; C0603X5R1C104K030BC | MURATA;TDK | 0.1UF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 4 | FOUTN, FOUTP, GND, VIN | - | 4 | 111-2223-001 | EMERSON NETWORK POWER | 111-2223-001 | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS |  |
+| 5 | FOUTN_PAD, FOUTP_PAD, GND_PAD1, GND_PAD2, VIN_PAD | - | 5 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |  |
+| 6 | GND_TP1 | - | 1 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 7 | GND_TP2- GND_TP4 | - | 3 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 8 | J1 | - | 1 | TSW-113-08-S-D-RA | SAMTEC | TSW-113-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 26PINS |  |
+| 9 | J3, J6-J8 | - | 4 | PEC03DAAN | SULLINS ELECTRONICS CORP. | PEC03DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 6PINS; -65 DEGC TO +125 DEGC |  |
+| 10 | J4 | - | 1 | TSW-105-07-L-S | SAMTEC | TSW-105-07-L-S | EVKIT PART-CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 5PINS |  |
+| 11 | J5 | - | 1 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |  |
+| 12 | J9-J12 | - | 4 | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901 | GENERIC PART | N/A | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL |  |
+| 13 | J9-J12 | - | 4 | MCH_SO_F_HEX_4-40X1/2 | GENERIC PART | N/A | STANDOFF; FEMALE-THREADED; HEX; 4-40; 1/2IN; ALUMINUM |  |
+| 14 | R1, R2 | - | 2 | RC0603JR-07100KL | YAGEO | 100K | RESISTOR; 0603; 100K OHM; 5%; 100PPM; 0.1W; THICK FILM |  |
+| 15 | R3 | - | 1 | CRCW06032K0FK; ERJ-3EKF2001 | VISHAY DALE; PANASONIC | 2K | RESISTOR, 0603, 2K OHM, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 16 | R7-R9 | - | 3 | ERJ-2GE0R00 | PANASONIC | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |  |
+| 17 | R18 | - | 1 | ERJ-2RKF1782 | PANASONIC | 17.8K | RESISTOR; 0402; 17.8K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 18 | SU1 | - | 1 | C33-GAG1-2X3-G | VALCON | C33-GAG1-2X3-G | CONNECTOR; FEMALE; 2.54MM MULTI-POSITION JUMPER LINK; WIREMOUNT; 6PINS |  |
+| 19 | SU2, SU3 | - | 2 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 20 | SW1 | - | 1 | CL-SB-12B-01T; CL-SB-12B-01 | NIDEC COPAL ELECTRONICS CORP | CL-SB-12B-01T; CL-SB-12B-01 | SWITCH; SPDT; SMT; 12V; 0.2A; CL-SB SERIES; SLIDE SWITCH; RCOIL=0.07 OHM; RINSULATION=100MOHM |  |
+| 21 | U1 | - | 1 | MAX98361 | MAXIM | MAX98361 | EVKIT PART - IC; MAX98361; TINY; LOW-COST; PCM INPUT CLASS-D AMPLIFIER WITH CLASS-AB PERFORMANCE; WLP9; PACKAGE CODE: N91E1+1; PACKAGE OUTLINE: 21-100371 |  |
+| 22 | VDDIO | - | 1 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |  |
+| 23 | PCB | - | 1 | MAX98361_WLP_APPS_A | MAXIM | PCB | PCB:MAX98361_WLP_APPS_A | - |
+| 24 | C3, C4, C8-C12 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |  |
+| 25 | FB1, FB2 | DNP | 0 | RC1608J000CS | SAMSUNG ELECTRONICS | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |  |
+| 26 | OUTN, OUTP | DNP | 0 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |  |
 
 ## MAX98361 Evaluation System
 
@@ -360,11 +360,11 @@ MAX98361 EV System-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                            | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 2/22            | Initial release                                                                                        | -               |
-|                 1 | 11/23           | Updated Figure 1, MAX98361 EV System PCB Schematic and MAX98361 EV System PCB Layout Diagrams sections | 1, 8 - 10       |
-|                 2 | 12/23           | Updated MAX98361 EV System PCB Layout Diagrams section                                                 | 9               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/22 | Initial release | - |
+| 1 | 11/23 | Updated Figure 1, MAX98361 EV System PCB Schematic and MAX98361 EV System PCB Layout Diagrams sections | 1, 8 - 10 |
+| 2 | 12/23 | Updated MAX98361 EV System PCB Layout Diagrams section | 9 |
 
 <!-- image -->
 

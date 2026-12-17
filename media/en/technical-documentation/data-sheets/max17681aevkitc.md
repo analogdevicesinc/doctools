@@ -85,12 +85,12 @@ The  EV  Kit  includes  an  EN/UVLO  PCB  pad  to  monitor and  program  the  EN
 
 Table 1. Enable Control (EN/UVLO) (J1) Jumper Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                      | VOUT                    |
-|------------------|--------------------------------------------------|-------------------------|
-| J1               |                                                  |                         |
-| 1-2              | Connected to V IN                                | Always Enabled          |
-| 2-3              | Connected to GND                                 | Always Disabled         |
-| Open*            | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15.5V |
+| SHUNT POSITION | EN/UVLO PIN | VOUT |
+| - | - | - |
+| J1 |  |  |
+| 1-2 | Connected to V IN | Always Enabled |
+| 2-3 | Connected to GND | Always Disabled |
+| Open* | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15.5V |
 
 *Default position.
 
@@ -112,56 +112,56 @@ Table 1. Enable Control (EN/UVLO) (J1) Jumper Settings
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE           |
-|------------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Wurth Electronik | www.we-online.com |
-| Murata Americas  | www.murata.com    |
-| Panasonic Corp.  | www.panasonic.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17681A when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
-| MAX17681AEVKITC# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX17681AEVKITC# | EVKIT |
 
 #Denotes RoHS compliant.
 
 ## MAX17681A EV Kit Bill of Materials
 
-|   S NO | Designation   |   Qty | Description                                                  | Mfctr PN-1                         | Mfctr PN-2                     | Mfctr PN-3                 | Mfctr PN-4                |
-|--------|---------------|-------|--------------------------------------------------------------|------------------------------------|--------------------------------|----------------------------|---------------------------|
-|      1 | C1            |     1 | 1µF±10%, 50V,X7R Ceramic capacitor (1206)                    | Murata GRM31CR71H105KA61           | KEMET C1206C105K5RAC           | Murata GRM31MR71H105KA88   |                           |
-|      2 | C2            |     1 | 1µF±10% 16V X7R Ceramic capacitor (0603)                     | Murata GRM188R71C105KA12           | KEMET C0603C105K4RAC           | TDK C1608X7R1C105K         | TAIYO YUDEN EMK107B7105KA |
-|      3 | C3,C4         |     2 | 0.033UFnF±10%,25V, X7R ceramic capacitor (0402)              | Murata GRM155R71E333KA88           |                                |                            |                           |
-|      4 | C5            |     1 | 680pF±5%,50V,COG ceramic capacitor (0402)                    | Murata GRM1555C1H681JA01           | VENKEL LTD C0402C0G500- 681JNP |                            |                           |
-|      5 | C6            |     1 | 10uF±10%,16V, X7R ceramic capacitor (1206)                   | Murata GRM31CR71C106KAC7           |                                |                            |                           |
-|      6 | C7, C8,C9     |     3 | 2.2uF±10%,50V, X7R ceramic capacitor (1206)                  | Murata GRM31CR71H225KA88           | TAIYO YUDEN UMK316B7225K       |                            |                           |
-|      7 | C10           |     1 | 0.1uF±10%, 25V, X7R ceramic capacitor(0402)                  | Murata GRM155R71E104KE14           |                                |                            |                           |
-|      8 | C11           |     1 | 0.01uF±10%, 50V, X7R ceramic capacitor (0402)                | Murata GRM155R71H103KA88           | KEMET C0402C103K5RAC           |                            |                           |
-|      9 | C12           |     1 | 22uF, 20%, 50V, ALUMINUM ELECTROLYTIC CAPACITOR 6.60*6.60mm, | Panasonic EEEFK1H220P              |                                |                            |                           |
-|     10 | C13           |     1 | 1000pF±10%, 1500V, X7R ceramic capacitor (1206)              | AVX 1206SC102KAT                   |                                |                            |                           |
-|     11 | D1            |     1 | 200V/1A, PowerDI®123                                         | Diode Inc. DFLS1200                |                                |                            |                           |
-|     12 | J1            |     1 | 3-pin headers                                                | SULLINS ELECTRONICS CORP PEC03SAAN |                                |                            |                           |
-|     13 | R1            |     1 | 3.01M Ohm±1% resistor (0402)                                 | VISHAY DALE CRCW04023M01FK         |                                |                            |                           |
-|     14 | R2            |     1 | 261K Ohm±1% resistor (0402)                                  | VISHAY DALE CRCW0402261KFK         |                                |                            |                           |
-|     15 | R3            |     1 | 90.9K Ohm±1% resistor (0402)                                 | PANASONIC ERJ-2RKF9092X            |                                |                            |                           |
-|     16 | R4            |     1 | 10.5kΩ ±1% resistor (0402)                                   | PANASONIC ERJ-2RKF1052             |                                |                            |                           |
-|     17 | R5            |     1 | 4.75kΩ ±1% resistor (0402)                                   | VISHAY DALE CRCW04024K75FK         |                                |                            |                           |
-|     18 | R6            |     1 | 100kΩ ±5% resistor (0402)                                    | PANASONIC ERJ-2GEJ104X             |                                |                            |                           |
-|     19 | R7            |     1 | OPEN (0402)                                                  |                                    |                                |                            |                           |
-|     20 | R8            |     1 | 105kΩ ±1% resistor (0402)                                    | VISHAY DALE CRCW0402105KFK         |                                |                            |                           |
-|     21 | R9            |     1 | 22kΩ ±1% resistor (0402)                                     | VISHAY DALE CRCW040222K0FK         |                                |                            |                           |
-|     22 | R10           |     1 | 22Ω ±1% resistor (0402)                                      | VISHAY DALE CRCW040222R0FK         |                                |                            |                           |
-|     23 | R11           |     1 | 562kΩ ±1% resistor (0402)                                    | VISHAY DALE CRCW0402562KFK         |                                |                            |                           |
-|     24 | R12           |     1 | 909kΩ ±1% resistor (0402)                                    | VISHAY DALE CRCW0402909KFK         |                                |                            |                           |
-|     25 | R13           |     1 | 47.5kΩ ±1% resistor (0402)                                   | VISHAY DALE CRCW04024752FK         | VISHAY DALE 9C04021A4752FLHF3  | VISHAY DALE CRCW040247K5FK |                           |
-|     26 | R14           |     1 | 0402                                                         | PACKOUT                            |                                |                            |                           |
-|     27 | T1            |     1 | EP10,8 pinSMT,50μH,1.4A,(6-7):(5-8):(4- 1)=1.81:1.81:1       | WURTH ELECTRONICS INC. 750342859   | SUMIDA CEP1110-12387-T090      |                            |                           |
-|     28 | U1            |     1 | MAX17681A TDFN10 3*2mm Iso buck DC-DC converter              | MAX17681AATB+                      |                                |                            |                           |
-|     29 | U2            |     1 | MAX17651 TSOT LDO                                            | MAX17651AZT+                       |                                |                            |                           |
-|     30 | U3            |     1 | Shunt regulator SOT25                                        | Diode Inc. TL431BW5                |                                |                            |                           |
+| S NO | Designation | Qty | Description | Mfctr PN-1 | Mfctr PN-2 | Mfctr PN-3 | Mfctr PN-4 |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | 1 | 1µF±10%, 50V,X7R Ceramic capacitor (1206) | Murata GRM31CR71H105KA61 | KEMET C1206C105K5RAC | Murata GRM31MR71H105KA88 |  |
+| 2 | C2 | 1 | 1µF±10% 16V X7R Ceramic capacitor (0603) | Murata GRM188R71C105KA12 | KEMET C0603C105K4RAC | TDK C1608X7R1C105K | TAIYO YUDEN EMK107B7105KA |
+| 3 | C3,C4 | 2 | 0.033UFnF±10%,25V, X7R ceramic capacitor (0402) | Murata GRM155R71E333KA88 |  |  |  |
+| 4 | C5 | 1 | 680pF±5%,50V,COG ceramic capacitor (0402) | Murata GRM1555C1H681JA01 | VENKEL LTD C0402C0G500- 681JNP |  |  |
+| 5 | C6 | 1 | 10uF±10%,16V, X7R ceramic capacitor (1206) | Murata GRM31CR71C106KAC7 |  |  |  |
+| 6 | C7, C8,C9 | 3 | 2.2uF±10%,50V, X7R ceramic capacitor (1206) | Murata GRM31CR71H225KA88 | TAIYO YUDEN UMK316B7225K |  |  |
+| 7 | C10 | 1 | 0.1uF±10%, 25V, X7R ceramic capacitor(0402) | Murata GRM155R71E104KE14 |  |  |  |
+| 8 | C11 | 1 | 0.01uF±10%, 50V, X7R ceramic capacitor (0402) | Murata GRM155R71H103KA88 | KEMET C0402C103K5RAC |  |  |
+| 9 | C12 | 1 | 22uF, 20%, 50V, ALUMINUM ELECTROLYTIC CAPACITOR 6.60*6.60mm, | Panasonic EEEFK1H220P |  |  |  |
+| 10 | C13 | 1 | 1000pF±10%, 1500V, X7R ceramic capacitor (1206) | AVX 1206SC102KAT |  |  |  |
+| 11 | D1 | 1 | 200V/1A, PowerDI®123 | Diode Inc. DFLS1200 |  |  |  |
+| 12 | J1 | 1 | 3-pin headers | SULLINS ELECTRONICS CORP PEC03SAAN |  |  |  |
+| 13 | R1 | 1 | 3.01M Ohm±1% resistor (0402) | VISHAY DALE CRCW04023M01FK |  |  |  |
+| 14 | R2 | 1 | 261K Ohm±1% resistor (0402) | VISHAY DALE CRCW0402261KFK |  |  |  |
+| 15 | R3 | 1 | 90.9K Ohm±1% resistor (0402) | PANASONIC ERJ-2RKF9092X |  |  |  |
+| 16 | R4 | 1 | 10.5kΩ ±1% resistor (0402) | PANASONIC ERJ-2RKF1052 |  |  |  |
+| 17 | R5 | 1 | 4.75kΩ ±1% resistor (0402) | VISHAY DALE CRCW04024K75FK |  |  |  |
+| 18 | R6 | 1 | 100kΩ ±5% resistor (0402) | PANASONIC ERJ-2GEJ104X |  |  |  |
+| 19 | R7 | 1 | OPEN (0402) |  |  |  |  |
+| 20 | R8 | 1 | 105kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402105KFK |  |  |  |
+| 21 | R9 | 1 | 22kΩ ±1% resistor (0402) | VISHAY DALE CRCW040222K0FK |  |  |  |
+| 22 | R10 | 1 | 22Ω ±1% resistor (0402) | VISHAY DALE CRCW040222R0FK |  |  |  |
+| 23 | R11 | 1 | 562kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402562KFK |  |  |  |
+| 24 | R12 | 1 | 909kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402909KFK |  |  |  |
+| 25 | R13 | 1 | 47.5kΩ ±1% resistor (0402) | VISHAY DALE CRCW04024752FK | VISHAY DALE 9C04021A4752FLHF3 | VISHAY DALE CRCW040247K5FK |  |
+| 26 | R14 | 1 | 0402 | PACKOUT |  |  |  |
+| 27 | T1 | 1 | EP10,8 pinSMT,50μH,1.4A,(6-7):(5-8):(4- 1)=1.81:1.81:1 | WURTH ELECTRONICS INC. 750342859 | SUMIDA CEP1110-12387-T090 |  |  |
+| 28 | U1 | 1 | MAX17681A TDFN10 3*2mm Iso buck DC-DC converter | MAX17681AATB+ |  |  |  |
+| 29 | U2 | 1 | MAX17651 TSOT LDO | MAX17651AZT+ |  |  |  |
+| 30 | U3 | 1 | Shunt regulator SOT25 | Diode Inc. TL431BW5 |  |  |  |
 
 ## MAX17681A EV Kit System Schematic
 
@@ -185,10 +185,10 @@ MAX17681A EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                        | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------|-----------------|
-|                 0 | 3/17            | Initial release                                                                    | -               |
-|                 1 | 6/17            | Updated General Description section and TOC04 in Typical Operating Characteristics | 1, 3            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/17 | Initial release | - |
+| 1 | 6/17 | Updated General Description section and TOC04 in Typical Operating Characteristics | 1, 3 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

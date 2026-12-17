@@ -9,43 +9,43 @@ Windows 95/98 and DOS are registered trademarks of Microsoft Corp.
 
 Component Suppliers table appears at end of EV Kit Manual.
 
-| DESIGNATION                                               |   QTY | DESCRIPTION                                                     |
-|-----------------------------------------------------------|-------|-----------------------------------------------------------------|
-| B1 - B4                                                   |     4 | Ferrite beads (0603) Murata BLM21P300SPT                        |
-| C1, C4, C5, C8, C9, C11, C19                              |     7 | 0.1 µ F ± 10% ceramic capacitors (0805) Murata GRM40X7R104K016A |
-| C2, C3                                                    |     2 | 1000pF ± 10% ceramic capacitors (0603) Murata GRM39X7R102K050A  |
-| C6                                                        |     1 | 10 µ F ± 10%, 16V min tantalum capacitor AVX TAJC106K016        |
-| C7                                                        |     1 | 4.7 µ F ± 10%, 10V min tantalum capacitor AVX TAJC475K020       |
-| C10, C18, C21 - C24                                       |     6 | 100pF ± 5% ceramic capacitors (0603) GRM40COG101J050A           |
-| C12, C20                                                  |     2 | 4700pF ± 10%, 25V min ceramic capacitors (0805) MurataGRM       |
-| C13 - C17                                                 |     0 | Not installed                                                   |
-| R1                                                        |     1 | 49.9 Ω ± 1% resistor (0805)                                     |
-| R2, R5, R6, R7, R9, R13, R14, R18, R30, R32, R34, R35, 36 |     0 | Not installed                                                   |
-| R3, R37                                                   |     2 | 86.6 Ω ± 1% resistors (0805)                                    |
-| R4, R33                                                   |     2 | 100k Ω ± 5% resistors (0805)                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B1 - B4 | 4 | Ferrite beads (0603) Murata BLM21P300SPT |
+| C1, C4, C5, C8, C9, C11, C19 | 7 | 0.1 µ F ± 10% ceramic capacitors (0805) Murata GRM40X7R104K016A |
+| C2, C3 | 2 | 1000pF ± 10% ceramic capacitors (0603) Murata GRM39X7R102K050A |
+| C6 | 1 | 10 µ F ± 10%, 16V min tantalum capacitor AVX TAJC106K016 |
+| C7 | 1 | 4.7 µ F ± 10%, 10V min tantalum capacitor AVX TAJC475K020 |
+| C10, C18, C21 - C24 | 6 | 100pF ± 5% ceramic capacitors (0603) GRM40COG101J050A |
+| C12, C20 | 2 | 4700pF ± 10%, 25V min ceramic capacitors (0805) MurataGRM |
+| C13 - C17 | 0 | Not installed |
+| R1 | 1 | 49.9 Ω ± 1% resistor (0805) |
+| R2, R5, R6, R7, R9, R13, R14, R18, R30, R32, R34, R35, 36 | 0 | Not installed |
+| R3, R37 | 2 | 86.6 Ω ± 1% resistors (0805) |
+| R4, R33 | 2 | 100k Ω ± 5% resistors (0805) |
 
 ## Component List
 
-| DESIGNATION                                 |   QTY | DESCRIPTION                                            |
-|---------------------------------------------|-------|--------------------------------------------------------|
-| R8, R10, R11, R15, R16, R19, R24, R26 - R29 |    11 | 100 Ω ± 5% resistors (0805)                            |
-| R12, R38                                    |     2 | 174 Ω ± 1% resistors (0805)                            |
-| R22, R23                                    |     2 | 0 Ω resistors (0805)                                   |
-| R25, R31                                    |     2 | 100 Ω ± 5% resistors (0805)                            |
-| T1                                          |     1 | Transformer 1:1 M/A-COM ETC1-1T or Minicircuits TC4-1W |
-| T2                                          |     1 | Transformer 1:1 Coilcraft TTWB1A                       |
-| U1                                          |     1 | MAX3509EUP 20-pin TSSOP                                |
-| U2                                          |     1 | SN74LVTH244ADBR 20-pin SSOP                            |
-| U3                                          |     1 | MAX1615EUK-T, 5-pin SOT23-5                            |
-| IN1, IN2 (two each)                         |     4 | 1-pin headers                                          |
-| JU1 - JU7, J10                              |     8 | 3-pin headers                                          |
-| J1, J2                                      |     2 | SMA edge-mount connectors                              |
-| J3                                          |     1 | DB25 connector (right angle, female)                   |
-| None                                        |     1 | MAX3509 software disk                                  |
-| None                                        |     1 | MAX3509 evaluation kit                                 |
-| None                                        |     1 | MAX3509 data sheet                                     |
-| None                                        |     1 | MAX3509 EV kit data sheet                              |
-| None                                        |     1 | MAX3509 errata                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8, R10, R11, R15, R16, R19, R24, R26 - R29 | 11 | 100 Ω ± 5% resistors (0805) |
+| R12, R38 | 2 | 174 Ω ± 1% resistors (0805) |
+| R22, R23 | 2 | 0 Ω resistors (0805) |
+| R25, R31 | 2 | 100 Ω ± 5% resistors (0805) |
+| T1 | 1 | Transformer 1:1 M/A-COM ETC1-1T or Minicircuits TC4-1W |
+| T2 | 1 | Transformer 1:1 Coilcraft TTWB1A |
+| U1 | 1 | MAX3509EUP 20-pin TSSOP |
+| U2 | 1 | SN74LVTH244ADBR 20-pin SSOP |
+| U3 | 1 | MAX1615EUK-T, 5-pin SOT23-5 |
+| IN1, IN2 (two each) | 4 | 1-pin headers |
+| JU1 - JU7, J10 | 8 | 3-pin headers |
+| J1, J2 | 2 | SMA edge-mount connectors |
+| J3 | 1 | DB25 connector (right angle, female) |
+| None | 1 | MAX3509 software disk |
+| None | 1 | MAX3509 evaluation kit |
+| None | 1 | MAX3509 data sheet |
+| None | 1 | MAX3509 EV kit data sheet |
+| None | 1 | MAX3509 errata |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,8 +67,8 @@ For free samples and the latest literature, visit www.maxim-ic.com or phone 1-80
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
 | MAX3509EVKIT | -40°C to +85°C | 20 TSSOP-EP* |
 
 *Exposed paddle
@@ -77,16 +77,16 @@ For free samples and the latest literature, visit www.maxim-ic.com or phone 1-80
 
 ## Table 1. Jumper Setting Functions
 
-| JUMPER   | FUNCTION                              | SHORT PIN 1 TO PIN 2   | SHORT PIN 2 TO PIN 3       |
-|----------|---------------------------------------|------------------------|----------------------------|
-| JU1      | Sets the manual control state of TXEN | Logic 1 state (V CC3 ) | Logic 0 state (GND)        |
-| JU2      | Sets the manual control state of SHDN | Logic 1 state (V CC3 ) | Logic 0 state (GND)        |
-| JU3      | Sets the method of control for TXEN   | PC port control        | Manual control through JU1 |
-| JU4      | Sets the method of control for SHDN   | PC port control        | Manual control through JU2 |
-| JU5      | SCLK input                            | PC port control        | N/A                        |
-| JU6      | SDA input                             | PC port control        | N/A                        |
-| JU7      | CS input                              | PC port control        | N/A                        |
-| JU10     | 74LVTH244A buffer enable              | Disable buffer         | Enable buffer              |
+| JUMPER | FUNCTION | SHORT PIN 1 TO PIN 2 | SHORT PIN 2 TO PIN 3 |
+| - | - | - | - |
+| JU1 | Sets the manual control state of TXEN | Logic 1 state (V CC3 ) | Logic 0 state (GND) |
+| JU2 | Sets the manual control state of SHDN | Logic 1 state (V CC3 ) | Logic 0 state (GND) |
+| JU3 | Sets the method of control for TXEN | PC port control | Manual control through JU1 |
+| JU4 | Sets the method of control for SHDN | PC port control | Manual control through JU2 |
+| JU5 | SCLK input | PC port control | N/A |
+| JU6 | SDA input | PC port control | N/A |
+| JU7 | CS input | PC port control | N/A |
+| JU10 | 74LVTH244A buffer enable | Disable buffer | Enable buffer |
 
 ## Quick Start
 
@@ -130,13 +130,13 @@ The MAX3509 uses a serial data interface (SDI) to set gain. Some means of commun
 
 ## Table 2. MAX3509 EV Kit Software
 
-| DIRECTORY   | FILENAME        | DESCRIPTION                       |
-|-------------|-----------------|-----------------------------------|
-| DOS         | MAX3509.BAS     | QuickBASIC ® Source Code          |
-| DOS         | READ3509.TXT    | 'Read Me' Text File               |
-| Windows     | MAX3509.EXE     | Windows Executable                |
-| Windows     | MAX3509.DLL     | DLL File for Printer Port Control |
-| Windows     | READWIN3509.TXT | 'Read Me' Text File               |
+| DIRECTORY | FILENAME | DESCRIPTION |
+| - | - | - |
+| DOS | MAX3509.BAS | QuickBASIC ® Source Code |
+| DOS | READ3509.TXT | 'Read Me' Text File |
+| Windows | MAX3509.EXE | Windows Executable |
+| Windows | MAX3509.DLL | DLL File for Printer Port Control |
+| Windows | READWIN3509.TXT | 'Read Me' Text File |
 
 Software is included in this EV kit to facilitate the use of a PC.
 
@@ -253,12 +253,12 @@ Turn on the power supply to the MAX3509 EV kit. Using the software, set the devi
 
 Connect the output of the postamplifier to the spectrum analyzer and the input to OUTPUT on the EV kit. Set the spectrum analyzer as follows:
 
-| Center Frequency   | 35MHz    |
-|--------------------|----------|
-| Span               | 60MHz    |
-| Reference          | -50dBm   |
-| Scale              | 10dB/div |
-| IF Bandwidth       | 1kHz     |
+| Center Frequency | 35MHz |
+| - | - |
+| Span | 60MHz |
+| Reference | -50dBm |
+| Scale | 10dB/div |
+| IF Bandwidth | 1kHz |
 
 Power up the postamplifier.
 
@@ -286,12 +286,12 @@ Noise can now be measured at various gains. Output noise in transmit-disable mod
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| M/A-COM    | 978-442-5000 | 978-442-4178 |
-| Murata     | 814-237-1431 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| M/A-COM | 978-442-5000 | 978-442-4178 |
+| Murata | 814-237-1431 | 814-238-0490 |
 
 Note: Please indicate that you are using the MAX3509 when contacting these suppliers.
 

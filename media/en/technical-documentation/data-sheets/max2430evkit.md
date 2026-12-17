@@ -11,10 +11,10 @@ To  evaluate  the  MAX2430  in  the  SO  package (MAX2430ISE), order the MAX2430
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART                 | TEMP. RANGE   | IC PACKAGE   |
-|----------------------|---------------|--------------|
-| MAX2430EVKIT-PwrQSOP | 0°C to +70°C  | 16 PwrQSOP   |
-| MAX2430EVKIT-SO      | 0°C to +70°C  | 16 Narrow SO |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2430EVKIT-PwrQSOP | 0°C to +70°C | 16 PwrQSOP |
+| MAX2430EVKIT-SO | 0°C to +70°C | 16 Narrow SO |
 
 - ' Low-Cost, Silicon RF Power Amplifier
 - ' Delivers More than 125mW Output Power from +3.6V Supply
@@ -28,49 +28,49 @@ To  evaluate  the  MAX2430  in  the  SO  package (MAX2430ISE), order the MAX2430
 
 ## MAX2430EVKIT-SO
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| C1-C5         |     5 | 1nF, 10% ceramic chip capacitors (0805)              |
-| C6            |     1 | 2.2nF, 10% ceramic chip capacitor (0805)             |
-| C7            |     1 | 1µF, 10V, 10% tantalum capacitor SMT AVX TAJA105K016 |
-| CO, CSH       |     2 | 0pF to 6pF SMT trimmer capacitors Voltronics JR060   |
-| L1, L2        |     2 | 8nH, 10% spring inductors Coilcraft A03T             |
-| LC            |     1 | 47nH, 20% inductor Coilcraft 0805CS-470XMBC          |
-| RC            |     1 | 470 Ω , 5% resistor (0805)                           |
-| PIN, POUT     |     2 | SMA connectors                                       |
-| U1            |     1 | MAX2430ISE                                           |
-| VCC, GND      |     2 | Supply connectors                                    |
-| J1            |     1 | 3-pin header                                         |
-| None          |     1 | Shunt                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5 | 5 | 1nF, 10% ceramic chip capacitors (0805) |
+| C6 | 1 | 2.2nF, 10% ceramic chip capacitor (0805) |
+| C7 | 1 | 1µF, 10V, 10% tantalum capacitor SMT AVX TAJA105K016 |
+| CO, CSH | 2 | 0pF to 6pF SMT trimmer capacitors Voltronics JR060 |
+| L1, L2 | 2 | 8nH, 10% spring inductors Coilcraft A03T |
+| LC | 1 | 47nH, 20% inductor Coilcraft 0805CS-470XMBC |
+| RC | 1 | 470 Ω , 5% resistor (0805) |
+| PIN, POUT | 2 | SMA connectors |
+| U1 | 1 | MAX2430ISE |
+| VCC, GND | 2 | Supply connectors |
+| J1 | 1 | 3-pin header |
+| None | 1 | Shunt |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE          | FAX            |
-|------------|----------------|----------------|
-| AVX        | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft  | (847) 639-6400 | (847) 639-1469 |
-| Sprague    | (603) 224-1961 | (603) 224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 | Voltronics | (201) 586-8585 | (201) 586-3404 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
 ## MAX2430EVKIT-PwrQSOP
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| C1-C5         |     5 | 1nF, 10% ceramic chip capacitors (0603)              |
-| C6            |     1 | 2.2nF, 10% ceramic chip capacitor (0603)             |
-| C7            |     1 | 1µF, 10V, 10% tantalum capacitor SMT AVX TAJA105K016 |
-| CO, CSH       |     2 | 0pF to 6pF SMT trimmer capacitors Voltronics JR060   |
-| L1            |     1 | 8nH, 10% spring inductor Coilcraft A03T              |
-| L2            |     1 | 12nH, 10% spring inductor Coilcraft A04T             |
-| LC            |     1 | 47nH, 20% inductor Coilcraft 0805CS-470XMBC          |
-| RC            |     1 | 470 Ω , 5% resistor (0603)                           |
-| PIN, POUT     |     2 | SMA connectors                                       |
-| U1            |     1 | MAX2430IEE                                           |
-| VCC, GND      |     2 | Supply connectors                                    |
-| J1            |     1 | 3-pin header                                         |
-| None          |     1 | Shunt                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5 | 5 | 1nF, 10% ceramic chip capacitors (0603) |
+| C6 | 1 | 2.2nF, 10% ceramic chip capacitor (0603) |
+| C7 | 1 | 1µF, 10V, 10% tantalum capacitor SMT AVX TAJA105K016 |
+| CO, CSH | 2 | 0pF to 6pF SMT trimmer capacitors Voltronics JR060 |
+| L1 | 1 | 8nH, 10% spring inductor Coilcraft A03T |
+| L2 | 1 | 12nH, 10% spring inductor Coilcraft A04T |
+| LC | 1 | 47nH, 20% inductor Coilcraft 0805CS-470XMBC |
+| RC | 1 | 470 Ω , 5% resistor (0603) |
+| PIN, POUT | 2 | SMA connectors |
+| U1 | 1 | MAX2430IEE |
+| VCC, GND | 2 | Supply connectors |
+| J1 | 1 | 3-pin header |
+| None | 1 | Shunt |
 
 1
 
@@ -134,10 +134,10 @@ The SHDN pin is TTL/CMOS compatible and is used to enable (or disable) the MAX24
 
 Table 1.  Jumper J1 Functions
 
-| SHUNT LOCATION   | SHDN PIN          | MAX2430 STATUS   |
-|------------------|-------------------|------------------|
-| 1 & 2            | Connected to V CC | Enabled          |
-| 2 & 3            | Connected to GND  | Disabled         |
+| SHUNT LOCATION | SHDN PIN | MAX2430 STATUS |
+| - | - | - |
+| 1 & 2 | Connected to V CC | Enabled |
+| 2 & 3 | Connected to GND | Disabled |
 
 is typically less than 1µA.
 

@@ -7,23 +7,23 @@ The MAX618 EV kit is a fully assembled and tested surface-mount circuit board.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                        |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 68µF, 20V low-ESR tantalum caps AVX TPSE686M020R0150 or Sprague 593D686X0020E2W                                    |
-| C3            |     1 | 0.1µF ceramic capacitor                                                                                            |
-| C4            |     1 | 4.7µF, 10V X5R ceramic capacitor Taiyo Yuden LMK316BJ475ML                                                         |
-| C5            |     1 | 0.047µF ceramic capacitor                                                                                          |
-| C6, C7        |     2 | 1µF, 25V X5R ceramic capacitors Taiyo Yuden TMK316BJ105KL                                                          |
-| C8            |     1 | 68pF ceramic capacitor                                                                                             |
-| D1            |     1 | 2A Schottky diode SGS-Thomson STPS2L25U, Nihon EC21QS03L, or Central Semiconductor CMSH2-40M                       |
-| L1            |     1 | 15µH power inductor Sumida CDRH6D38-150 (shielded), Sumida CR75-150 (unshielded), or Sumida CDH74-150 (unshielded) |
-| R1            |     1 | 715k Ω ±1% resistor                                                                                                |
-| R2            |     1 | 100k Ω ±1% resistor                                                                                                |
-| U1            |     1 | MAX618EEE                                                                                                          |
-| JU1           |     1 | 3-pin header                                                                                                       |
-| None          |     1 | Shunt                                                                                                              |
-| None          |     1 | MAX618 PC board                                                                                                    |
-| None          |     1 | MAX618 data sheet                                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 68µF, 20V low-ESR tantalum caps AVX TPSE686M020R0150 or Sprague 593D686X0020E2W |
+| C3 | 1 | 0.1µF ceramic capacitor |
+| C4 | 1 | 4.7µF, 10V X5R ceramic capacitor Taiyo Yuden LMK316BJ475ML |
+| C5 | 1 | 0.047µF ceramic capacitor |
+| C6, C7 | 2 | 1µF, 25V X5R ceramic capacitors Taiyo Yuden TMK316BJ105KL |
+| C8 | 1 | 68pF ceramic capacitor |
+| D1 | 1 | 2A Schottky diode SGS-Thomson STPS2L25U, Nihon EC21QS03L, or Central Semiconductor CMSH2-40M |
+| L1 | 1 | 15µH power inductor Sumida CDRH6D38-150 (shielded), Sumida CR75-150 (unshielded), or Sumida CDH74-150 (unshielded) |
+| R1 | 1 | 715k Ω ±1% resistor |
+| R2 | 1 | 100k Ω ±1% resistor |
+| U1 | 1 | MAX618EEE |
+| JU1 | 1 | 3-pin header |
+| None | 1 | Shunt |
+| None | 1 | MAX618 PC board |
+| None | 1 | MAX618 data sheet |
 
 <!-- image -->
 
@@ -40,9 +40,9 @@ Features
 
 ## Ordering Information
 
-| PART        | TEMP. RANGE   | IC PACKAGE   |
-|-------------|---------------|--------------|
-| MAX618EVKIT | 0°C to +70°C  | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX618EVKIT | 0°C to +70°C | 16 QSOP |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -60,10 +60,10 @@ The 3-pin header JU1 selects shutdown mode. Table 1 lists the selectable jumper 
 
 ## Table 1. Jumper JU1 Shutdown Function
 
-| SHUNT LOCATION   | SHDN PIN         | MAX618 OUTPUT                         |
-|------------------|------------------|---------------------------------------|
-| 1 & 2            | Connected to GND | Shutdown mode, V OUT = V IN - V DIODE |
-| 2 & 3            | Connected to VL  | MAX618 enabled, V OUT = 12V           |
+| SHUNT LOCATION | SHDN PIN | MAX618 OUTPUT |
+| - | - | - |
+| 1 & 2 | Connected to GND | Shutdown mode, V OUT = V IN - V DIODE |
+| 2 & 3 | Connected to VL | MAX618 enabled, V OUT = 12V |
 
 1
 

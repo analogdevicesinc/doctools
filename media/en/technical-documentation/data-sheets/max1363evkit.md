@@ -5,16 +5,16 @@ The MAX1363 evaluation kit (EV kit) is a fully assembled and tested PC board tha
 
 The EV kit comes with the MAX1363EUB installed. The MAX1363 EV kit can also be used to evaluate the MAX1361 10-bit, 4-channel system monitor. Contact the factory  for  free  samples  of  the  pin-compatible MAX1361EUB, MAX1361\_EUB, and MAX1363\_EUB to evaluate these parts. See Table 1 for ordering different address options.
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                      |
-|------------------------------------|-------|------------------------------------------------------------------|
-| C1-C4                              |     4 | 10nF ±15%, 10V X7R ceramic capacitors (0603) TDK 1608X7R1H103K   |
-| C5, C8, C9, C11, C12, C14-C17, C21 |    10 | 0.1µF ±15%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
-| C6, C13, C24, C25                  |     4 | 22µF ±15%, 10V X7R ceramic capacitors (1210) TDK C3225X7R1C226K  |
-| C7, C27, C28                       |     3 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1C105K   |
-| C10, C18                           |     2 | 10pF ±5%, 10V C0G ceramic capacitors (0603) TDK C1608C0G1H100J   |
-| C19, C20                           |     2 | 22pF ±5%, 10V C0G ceramic capacitors (0603) TDK C1608C0G1H220J   |
-| C22                                |     1 | 33nF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1H333K   |
-| GP1, GP2                           |     0 | Not installed                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 10nF ±15%, 10V X7R ceramic capacitors (0603) TDK 1608X7R1H103K |
+| C5, C8, C9, C11, C12, C14-C17, C21 | 10 | 0.1µF ±15%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C6, C13, C24, C25 | 4 | 22µF ±15%, 10V X7R ceramic capacitors (1210) TDK C3225X7R1C226K |
+| C7, C27, C28 | 3 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1C105K |
+| C10, C18 | 2 | 10pF ±5%, 10V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C19, C20 | 2 | 22pF ±5%, 10V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C22 | 1 | 33nF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1H333K |
+| GP1, GP2 | 0 | Not installed |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -39,28 +39,28 @@ Maxim Integrated Products
 
 ## Ordering Information
 
-| PART         | TYPE   | INTERFACE             |
-|--------------|--------|-----------------------|
+| PART | TYPE | INTERFACE |
+| - | - | - |
 | MAX1363EVKIT | EV kit | I 2C 2-wire interface |
 
 ## Component List
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                              |
-|-------------------------------|-------|----------------------------------------------------------|
-| INT                           |     1 | Red LED (0603)                                           |
-| J1                            |     1 | USB series 'B' right-angle PC-mount receptacle connector |
-| J2                            |     0 | Not installed                                            |
-| JU1                           |     1 | 3-pin single-row header                                  |
-| JU2-JU6                       |     5 | 2-pin single-row headers                                 |
-| L1                            |     1 | Ferrite bead (0603) TDK MMZ1608R301A                     |
-| PWR                           |     1 | Red-orange LED (0603)                                    |
-| R1, R3, R5, R6, R15, R16, R17 |     7 | 51 Ω ±5% resistors (0603)                                |
-| R2, R4, R7                    |     0 | Not installed                                            |
-| R8, R20, R21, R23             |     4 | 220 Ω ±5% resistors (0603)                               |
-| R9                            |     1 | 470 Ω ±5% resistor (0603)                                |
-| R10, R11                      |     2 | 27 Ω ±5% resistors (0603)                                |
-| R12, R19, R24                 |     3 | 1.5k Ω ±5% resistors (0603)                              |
-| R13                           |     1 | 2.2k Ω ±5% resistor (0603)                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| INT | 1 | Red LED (0603) |
+| J1 | 1 | USB series 'B' right-angle PC-mount receptacle connector |
+| J2 | 0 | Not installed |
+| JU1 | 1 | 3-pin single-row header |
+| JU2-JU6 | 5 | 2-pin single-row headers |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| PWR | 1 | Red-orange LED (0603) |
+| R1, R3, R5, R6, R15, R16, R17 | 7 | 51 Ω ±5% resistors (0603) |
+| R2, R4, R7 | 0 | Not installed |
+| R8, R20, R21, R23 | 4 | 220 Ω ±5% resistors (0603) |
+| R9 | 1 | 470 Ω ±5% resistor (0603) |
+| R10, R11 | 2 | 27 Ω ±5% resistors (0603) |
+| R12, R19, R24 | 3 | 1.5k Ω ±5% resistors (0603) |
+| R13 | 1 | 2.2k Ω ±5% resistor (0603) |
 
 1
 
@@ -68,32 +68,32 @@ Maxim Integrated Products
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                               |
-|---------------|-------|-------------------------------------------|
-| R14           |     1 | 10k Ω ±5% resistor (0603)                 |
-| R18           |     1 | 1k Ω ±5% resistor (0603)                  |
-| R22           |     1 | 47k Ω ±5% resistor (0603)                 |
-| TP1           |     0 | Not installed                             |
-| TRX           |     1 | Yellow LED (0603)                         |
-| U1            |     1 | MAX1363EUB (10-pin µMAX ® )               |
-| U2            |     1 | MAX6018AEUR21 (3-pin SOT23)               |
-| U3            |     1 | MAXQ2000-RAX (68-pin QFN-EP)              |
-| U4            |     1 | FTDI FT232BL (7mm x 7mm 32-lead TQFP)     |
-| U5            |     1 | AT93C46A type 3-wire EEPROM (8-pin SO)    |
-| U7            |     1 | MAX8511EXK33-T (5-pin SC70) Top mark: AEI |
-| U8            |     1 | MAX8511EXK25-T (5-pin SC70) Top mark: ADV |
-| Y1            |     1 | 20MHz crystal                             |
-| Y2            |     1 | 6MHz crystal                              |
-| -             |     6 | Shunts                                    |
-| -             |     1 | MAX1363 EV kit PC board                   |
-| -             |     1 | MAX1363 EV kit software CD-ROM            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R14 | 1 | 10k Ω ±5% resistor (0603) |
+| R18 | 1 | 1k Ω ±5% resistor (0603) |
+| R22 | 1 | 47k Ω ±5% resistor (0603) |
+| TP1 | 0 | Not installed |
+| TRX | 1 | Yellow LED (0603) |
+| U1 | 1 | MAX1363EUB (10-pin µMAX ® ) |
+| U2 | 1 | MAX6018AEUR21 (3-pin SOT23) |
+| U3 | 1 | MAXQ2000-RAX (68-pin QFN-EP) |
+| U4 | 1 | FTDI FT232BL (7mm x 7mm 32-lead TQFP) |
+| U5 | 1 | AT93C46A type 3-wire EEPROM (8-pin SO) |
+| U7 | 1 | MAX8511EXK33-T (5-pin SC70) Top mark: AEI |
+| U8 | 1 | MAX8511EXK25-T (5-pin SC70) Top mark: ADV |
+| Y1 | 1 | 20MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 6 | Shunts |
+| - | 1 | MAX1363 EV kit PC board |
+| - | 1 | MAX1363 EV kit software CD-ROM |
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE                |
-|-----------------------------|--------------|------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Citizen America Corporation | 949-428-3700 | www.citizencrystal.com |
-| TDK                         | 847-803-6100 | www.component.tdk.com  |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX1363 when contacting these component suppliers.
 
@@ -108,15 +108,15 @@ Note: Indicate you are using the MAX1363 when contacting these component supplie
 
 ## MAX1363 EV kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX1363.EXE             | Application program                        |
-| HELPFILE.HTM            | Help file                                  |
-| FTDIBUS.INF             | USB device-driver file                     |
-| FTDIPORT.INF            | VCP device-driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX1363.EXE | Application program |
+| HELPFILE.HTM | Help file |
+| FTDIBUS.INF | USB device-driver file |
+| FTDIPORT.INF | VCP device-driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Procedure
 
@@ -181,16 +181,16 @@ The I 2 C Address pulldown menu shown in the top-left corner of Figure 1 autodet
 
 ## Table 1. SMBus/I 2 C Slave Address
 
-| JUMPER   | IC          | SHUNT POSITION   | ADDRESS   |
-|----------|-------------|------------------|-----------|
-| JU1      | MAX1361EUB  | 1-2*             | 6A        |
-| JU1      | MAX1363EUB  | 2-3              | 68        |
-| JU1      | MAX1361KEUB | 1-2              | 62        |
-| JU1      | MAX1363KEUB | 2-3              | 60        |
-| JU1      | MAX1361LEUB | 1-2              | 66        |
-| JU1      | MAX1363LEUB | 2-3              | 64        |
-| JU1      | MAX1361MEUB | 1-2              | 6E        |
-| JU1      | MAX1363MEUB | 2-3              | 6C        |
+| JUMPER | IC | SHUNT POSITION | ADDRESS |
+| - | - | - | - |
+| JU1 | MAX1361EUB | 1-2* | 6A |
+| JU1 | MAX1363EUB | 2-3 | 68 |
+| JU1 | MAX1361KEUB | 1-2 | 62 |
+| JU1 | MAX1363KEUB | 2-3 | 60 |
+| JU1 | MAX1361LEUB | 1-2 | 66 |
+| JU1 | MAX1363LEUB | 2-3 | 64 |
+| JU1 | MAX1361MEUB | 1-2 | 6E |
+| JU1 | MAX1363MEUB | 2-3 | 6C |
 
 ## Reference Voltage Information
 
@@ -198,10 +198,10 @@ On the right side of the I 2 C Address pulldown menu is the reference voltage in
 
 ## Table 2. External Reference Selection (JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                       |
-|----------|------------------|---------------------------------------------------|
-| JU2      | 1-2              | On-board external reference connected to AIN3/REF |
-| JU2      | Open*            | User-supplied external reference to AIN3/REF      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2 | On-board external reference connected to AIN3/REF |
+| JU2 | Open* | User-supplied external reference to AIN3/REF |
 
 ## Timer Interval
 
@@ -281,16 +281,16 @@ Select one MAX1363 EV kit as the primary board. Remove the shunts on jumpers JU3
 
 ## Table 3. External Reference Selection (JU3-JU6)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                   |
-|----------|------------------|-------------------------------|
-| JU3      | 1-2*             | USB powered                   |
-| JU3      | Open             | User-supplied power supply    |
-| JU4      | 1-2*             | SDA connected to on-board µC  |
-| JU4      | Open             | User-supplied I 2C interface  |
-| JU5      | 1-2*             | SCL connected to on-board µC  |
-| JU5      | Open             | User-supplied I 2C interface  |
-| JU6      | 1-2*             | INT connected to on-board µC  |
-| JU6      | Open             | User-supplied interrupt input |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2* | USB powered |
+| JU3 | Open | User-supplied power supply |
+| JU4 | 1-2* | SDA connected to on-board µC |
+| JU4 | Open | User-supplied I 2C interface |
+| JU5 | 1-2* | SCL connected to on-board µC |
+| JU5 | Open | User-supplied I 2C interface |
+| JU6 | 1-2* | INT connected to on-board µC |
+| JU6 | Open | User-supplied interrupt input |
 
 Connect the corresponding SDA, SCL, INT ,  and  GND signals of all the EV kits together. Make sure all of the MAX1363 EV kits have a unique I 2 C address. Only connect the USB cable from the PC to the primary EV kit board and run the MAX1363 EV kit software.
 

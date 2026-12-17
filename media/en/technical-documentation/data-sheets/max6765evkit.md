@@ -9,13 +9,13 @@ The MAX6765 EV kit includes connections to the regulator,  the  enable  signal, 
 
 The EV kit comes with the MAX6765TTLD2+ installed. To evaluate the pin-compatible MAX6766 or the MAX6767MAX6774, contact the factory for free samples.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1, C5        |     0 | Not installed, capacitors                                                 |
-| C2            |     1 | 1µF ±20%, 100V X7R ceramic capacitor TDK C3225X7R2A105M AVX 1210C105KAT9A |
-| C3            |     1 | 10µF ±20%, 10V X7R ceramic capacitor TDK C3225X7R1C106M                   |
-| C4            |     1 | 0.022µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1H223K         |
-| LED1          |     1 | Green LED (1206)                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5 | 0 | Not installed, capacitors |
+| C2 | 1 | 1µF ±20%, 100V X7R ceramic capacitor TDK C3225X7R2A105M AVX 1210C105KAT9A |
+| C3 | 1 | 10µF ±20%, 10V X7R ceramic capacitor TDK C3225X7R1C106M |
+| C4 | 1 | 0.022µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1H223K |
+| LED1 | 1 | Green LED (1206) |
 
 <!-- image -->
 
@@ -29,30 +29,30 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6765EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                             |
-|----------------|-------|---------------------------------------------------------|
-| J1, J4, J6     |     3 | 2-pin headers                                           |
-| J2, J3, J5     |     0 | Not installed, headers                                  |
-| R1, R7         |     2 | 100k Ω ±1% resistors (0805)                             |
-| R2, R3, R5, R6 |     0 | Not installed, resistors (0805)                         |
-| R4             |     1 | 150 Ω ±1% resistor (0805)                               |
-| U1             |     1 | MAX6765TTLD2+ (6-pin TDFN-EP) or MAX6766 (optional)     |
-| U1a            |     0 | Not installed (optional), MAX6767-MAX6774(8-pinTDFN-EP) |
-| -              |     3 | Shunts, 2-position (see Table 1 for jumper functions)   |
-| -              |     1 | PCB: MAX6765 Evaluation Kit+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1, J4, J6 | 3 | 2-pin headers |
+| J2, J3, J5 | 0 | Not installed, headers |
+| R1, R7 | 2 | 100k Ω ±1% resistors (0805) |
+| R2, R3, R5, R6 | 0 | Not installed, resistors (0805) |
+| R4 | 1 | 150 Ω ±1% resistor (0805) |
+| U1 | 1 | MAX6765TTLD2+ (6-pin TDFN-EP) or MAX6766 (optional) |
+| U1a | 0 | Not installed (optional), MAX6767-MAX6774(8-pinTDFN-EP) |
+| - | 3 | Shunts, 2-position (see Table 1 for jumper functions) |
+| - | 1 | PCB: MAX6765 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| AVX Corp.  | 602-678-0384 | 602-678-0385 | www.avx.com           |
-| TDK Corp.  | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX Corp. | 602-678-0384 | 602-678-0385 | www.avx.com |
+| TDK Corp. | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6765-MAX6774 when contacting these component suppliers.
 
@@ -94,20 +94,20 @@ where t RP is in seconds and C4 is in farads. Refer to the MAX6765-MAX6774 IC da
 
 ## Table 1. Jumper Functions (J1-J6)
 
-| JUMPER                     | POSITION   | FUNCTION                           |
-|----------------------------|------------|------------------------------------|
-| J1                         | Open       | Regulator disabled                 |
-| J1                         | Closed*    | Regulator enabled                  |
-| J2 (MAX6767/ MAX6768 only) | Open       | Hold mode disabled                 |
-| J2 (MAX6767/ MAX6768 only) | Closed     | Hold mode enabled                  |
-| J3 (MAX6771/ MAX6772 only) | Open       | ENABLE2 low                        |
-| J3 (MAX6771/ MAX6772 only) | Closed     | ENABLE2 high                       |
-| J4                         | Open       | LED1 disabled                      |
-| J4                         | Closed*    | LED1 enabled                       |
-| J5 (MAX6767- MAX6774 only) | 1-2        | Regulator voltage set by R5 and R6 |
-| J5 (MAX6767- MAX6774 only) | 2-3        | Regulator voltage fixed            |
-| J6                         | Open       | Reset timeout set by C4 to 26.8ms  |
-| J6                         | Closed*    | Reset timeout fixed at 12.5ms      |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| J1 | Open | Regulator disabled |
+| J1 | Closed* | Regulator enabled |
+| J2 (MAX6767/ MAX6768 only) | Open | Hold mode disabled |
+| J2 (MAX6767/ MAX6768 only) | Closed | Hold mode enabled |
+| J3 (MAX6771/ MAX6772 only) | Open | ENABLE2 low |
+| J3 (MAX6771/ MAX6772 only) | Closed | ENABLE2 high |
+| J4 | Open | LED1 disabled |
+| J4 | Closed* | LED1 enabled |
+| J5 (MAX6767- MAX6774 only) | 1-2 | Regulator voltage set by R5 and R6 |
+| J5 (MAX6767- MAX6774 only) | 2-3 | Regulator voltage fixed |
+| J6 | Open | Reset timeout set by C4 to 26.8ms |
+| J6 | Closed* | Reset timeout fixed at 12.5ms |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -125,14 +125,14 @@ The MAX6769/MAX6770 have a RESETIN comparator that asserts RESET if  the  voltag
 
 ## Table 2. EV Kit Modifications
 
-| PARTS           | DESCRIPTION                       | PARTS CHANGED                                         | PARTS CHANGED                                         | PARTS CHANGED              | PARTS CHANGED               | PARTS CHANGED                 |
-|-----------------|-----------------------------------|-------------------------------------------------------|-------------------------------------------------------|----------------------------|-----------------------------|-------------------------------|
-|                 |                                   | R2                                                    | R3                                                    | J2                         | J3                          | J5, R5, R6                    |
-| MAX6765/MAX6766 | Unmodified EV kit                 | Open                                                  | Open                                                  | Open                       | Open                        | Open                          |
-| MAX6767/MAX6768 | Pin 4 is the HOLD input           | Open                                                  | Open                                                  | Add jumper to control HOLD | Open                        | See Adjustable Output section |
-| MAX6769/MAX6770 | Pin 4 is the RESETIN comparator   | Add resistive divider to set the comparator threshold | Add resistive divider to set the comparator threshold | Open                       | Open                        | See Adjustable Output section |
-| MAX6771/MAX6772 | Pin 4 is the second enable        | Add 100k Ω pulldown resistor                          | Open                                                  | Open                       | Add jumper to second enable | See Adjustable Output section |
-| MAX6773/MAX6774 | Pin 4 is the watchdog timer input | Add 100k Ω pulldown resistor                          | Open                                                  | Open                       | Open                        | See Adjustable Output section |
+| PARTS | DESCRIPTION | PARTS CHANGED | PARTS CHANGED | PARTS CHANGED | PARTS CHANGED | PARTS CHANGED |
+| - | - | - | - | - | - | - |
+|  |  | R2 | R3 | J2 | J3 | J5, R5, R6 |
+| MAX6765/MAX6766 | Unmodified EV kit | Open | Open | Open | Open | Open |
+| MAX6767/MAX6768 | Pin 4 is the HOLD input | Open | Open | Add jumper to control HOLD | Open | See Adjustable Output section |
+| MAX6769/MAX6770 | Pin 4 is the RESETIN comparator | Add resistive divider to set the comparator threshold | Add resistive divider to set the comparator threshold | Open | Open | See Adjustable Output section |
+| MAX6771/MAX6772 | Pin 4 is the second enable | Add 100k Ω pulldown resistor | Open | Open | Add jumper to second enable | See Adjustable Output section |
+| MAX6773/MAX6774 | Pin 4 is the watchdog timer input | Add 100k Ω pulldown resistor | Open | Open | Open | See Adjustable Output section |
 
 <!-- image -->
 

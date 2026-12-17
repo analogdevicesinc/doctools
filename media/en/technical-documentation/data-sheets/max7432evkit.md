@@ -9,25 +9,25 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX7432EVC16 Parts List
 
-|   QTY | PART             |
-|-------|------------------|
-|     1 | MAX7432EVKIT     |
-|     1 | 68HC16MODULE-DIP |
+| QTY | PART |
+| - | - |
+| 1 | MAX7432EVKIT |
+| 1 | 68HC16MODULE-DIP |
 
-| REFERENCE                       |   QTY | DESCRIPTION                                                           |
-|---------------------------------|-------|-----------------------------------------------------------------------|
-| C1, C4-C18                      |    16 | 0.1µF, 10V X7R ceramic capacitors (0805)                              |
-| C2                              |     1 | 0.01µF, 10V X7R ceramic capacitor (0805)                              |
-| C3                              |     1 | 1000pF, 10V X7R ceramic capacitor (0805)                              |
-| C19-C24                         |     6 | 220µF, 6V aluminum electrolytic capacitors (8 x 10.5), Sanyo 6CV220EX |
-| C25                             |     1 | 10µF, 10V tantalum capacitor (B)                                      |
-| C26-C31                         |     6 | Open (reserved for Sanyo 4CV820EX)                                    |
-| FB1, FB2                        |     2 | Ferrite beads (0805) Murata BLM21A102S                                |
-| INA1-INA6, INB1-INB6, OUT1-OUT6 |    18 | BNC female jacks, 4 pin, 0.250in. spacing                             |
-| J1                              |     1 | 2 x 20 right-angle socket                                             |
-| JU1                             |     1 | 2-pin header                                                          |
-| R1, R2, R3                      |     3 | 301k Ω ±1% surface-mount resistors (1206)                             |
-| R4                              |     1 | 10k Ω ±5% surface-mount resistor (1206)                               |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4-C18 | 16 | 0.1µF, 10V X7R ceramic capacitors (0805) |
+| C2 | 1 | 0.01µF, 10V X7R ceramic capacitor (0805) |
+| C3 | 1 | 1000pF, 10V X7R ceramic capacitor (0805) |
+| C19-C24 | 6 | 220µF, 6V aluminum electrolytic capacitors (8 x 10.5), Sanyo 6CV220EX |
+| C25 | 1 | 10µF, 10V tantalum capacitor (B) |
+| C26-C31 | 6 | Open (reserved for Sanyo 4CV820EX) |
+| FB1, FB2 | 2 | Ferrite beads (0805) Murata BLM21A102S |
+| INA1-INA6, INB1-INB6, OUT1-OUT6 | 18 | BNC female jacks, 4 pin, 0.250in. spacing |
+| J1 | 1 | 2 x 20 right-angle socket |
+| JU1 | 1 | 2-pin header |
+| R1, R2, R3 | 3 | 301k Ω ±1% surface-mount resistors (1206) |
+| R4 | 1 | 10k Ω ±5% surface-mount resistor (1206) |
 
 - ♦ Proven PC Board Layout
 - ♦ Convenient On-Board Test Points
@@ -35,37 +35,37 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX7432EVKIT | 0°C to +70°C | User-Supplied    |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX7432EVKIT | 0°C to +70°C | User-Supplied |
 | MAX7432EVC16 | 0°C to +70°C | Windows Software |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE       |
-|------------|--------------|--------------|---------------|
-| Sanyo USA  | 619-661-6835 | 619-661-1055 | www.sanyo.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Sanyo USA | 619-661-6835 | 619-661-1055 | www.sanyo.com |
 
 Note: When contacting, please specify that you are using the MAX7428/MAX7430/MAX7432.
 
 ## Component List
 
-| REFERENCE   |   QTY | DESCRIPTION                                           |
-|-------------|-------|-------------------------------------------------------|
-| R5-R10      |     6 | 75 Ω ±1% surface-mount resistors (1206)               |
-| R11-R22     |    12 | 1M Ω ±5% surface-mount resistors (1206)               |
-| R23-R34     |     0 | Open (reserved for 75 Ω ±5% surface- mount resistors) |
-| TB1         |     1 | 0.200in. screw terminal block                         |
-| U1          |     1 | Maxim MAX7428EKA                                      |
-| U2          |     1 | Maxim MAX7430EUB                                      |
-| U3          |     1 | Maxim MAX7432EUD                                      |
-| None        |     1 | PC board, MAX7432 EV kit                              |
-| None        |     1 | 3 1/2in. software disk, MAX7432 EV kit                |
-| None        |     1 | MAX7428 data sheet                                    |
-| None        |     1 | MAX7430 data sheet                                    |
-| None        |     1 | MAX7432 data sheet                                    |
-| None        |     1 | MAX7432 EV kit data sheet                             |
-| None        |     1 | 68HC16MODULE-DIP data sheet                           |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| R5-R10 | 6 | 75 Ω ±1% surface-mount resistors (1206) |
+| R11-R22 | 12 | 1M Ω ±5% surface-mount resistors (1206) |
+| R23-R34 | 0 | Open (reserved for 75 Ω ±5% surface- mount resistors) |
+| TB1 | 1 | 0.200in. screw terminal block |
+| U1 | 1 | Maxim MAX7428EKA |
+| U2 | 1 | Maxim MAX7430EUB |
+| U3 | 1 | Maxim MAX7432EUD |
+| None | 1 | PC board, MAX7432 EV kit |
+| None | 1 | 3 1/2in. software disk, MAX7432 EV kit |
+| None | 1 | MAX7428 data sheet |
+| None | 1 | MAX7430 data sheet |
+| None | 1 | MAX7432 data sheet |
+| None | 1 | MAX7432 EV kit data sheet |
+| None | 1 | 68HC16MODULE-DIP data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -131,10 +131,10 @@ One MAX7428 can control the clamping on another MAX7428. First, assign unique ch
 
 Table 1. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                                                                  |
-|----------|------------|---------------------------------------------------------------------------|
-| JU1      | Closed*    | U1, U2, U3 are powered by 5V from the 68HC16 module                       |
-| JU1      | Open       | U1, U2, U3 require external 5V power source applied at terminal block TB1 |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | U1, U2, U3 are powered by 5V from the 68HC16 module |
+| JU1 | Open | U1, U2, U3 require external 5V power source applied at terminal block TB1 |
 
 <!-- image -->
 

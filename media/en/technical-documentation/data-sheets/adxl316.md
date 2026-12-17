@@ -41,23 +41,23 @@ Figure 1.
 
 ## [ADXL316](https://www.analog.com/ADXL316?doc=ADXL316.pdf)
 
-| TABLE OF CONTENTS                                                                                                                                                                                   |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Features .............................................................................................. 1                                                                                           |
-| Applications....................................................................................... 1                                                                                               |
-| General Description......................................................................... 1                                                                                                      |
-| Functional Block Diagram .............................................................. 1                                                                                                           |
-| Revision History ............................................................................... 2                                                                                                  |
-| Specifications..................................................................................... 3                                                                                               |
-| Absolute Maximum Ratings............................................................ 4                                                                                                              |
-| ESD Caution.................................................................................. 4                                                                                                     |
-| Pin Configuration and Function Descriptions............................. 5                                                                                                                          |
-| Typical Performance Characteristics ............................................. 6                                                                                                                 |
-| Theory of Operation ......................................................................10                                                                                                        |
-| Mechanical Sensor......................................................................10                                                                                                           |
-| Performance................................................................................10                                                                                                       |
-| REVISION HISTORY                                                                                                                                                                                    |
-| 5/2019-Rev. B to Rev.C Changes to Table 2............................................................................ 4                                                                             |
+| TABLE OF CONTENTS |
+| - |
+| Features .............................................................................................. 1 |
+| Applications....................................................................................... 1 |
+| General Description......................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| Absolute Maximum Ratings............................................................ 4 |
+| ESD Caution.................................................................................. 4 |
+| Pin Configuration and Function Descriptions............................. 5 |
+| Typical Performance Characteristics ............................................. 6 |
+| Theory of Operation ......................................................................10 |
+| Mechanical Sensor......................................................................10 |
+| Performance................................................................................10 |
+| REVISION HISTORY |
+| 5/2019-Rev. B to Rev.C Changes to Table 2............................................................................ 4 |
 | 4/2019-Rev. Ato Rev. B Changes to Table 1............................................................................ 3 Changes to Figure 18, Figure 19, and Figure 20........................... 8 |
 
 Applications Information .............................................................. 11
@@ -96,48 +96,48 @@ TA = 25°C, VS = 3 V , CX = CY = CZ = 0.1 µF, acceleration = 0 g , unless other
 
 Table 1.
 
-| Parameter                               | Test Conditions/Comments   | Min   | Typ   |   Max | Unit         |
-|-----------------------------------------|----------------------------|-------|-------|-------|--------------|
-| SENSOR INPUT                            | Each axis                  |       |       |       |              |
-| Measurement Range 1                     |                            | ±16   | ±19   |       | g            |
-| Nonlinearity                            | %of measurement range      |       | ±0.2  |       | %            |
-| Package Alignment Error                 |                            |       | ±1    |       | Degrees      |
-| Interaxis Alignment Error               |                            |       | ±0.1  |       | Degrees      |
-| Cross Axis Sensitivity                  |                            |       | ±2    |       | %            |
-| SENSITIVITY (RATIOMETRIC) 2             | Each axis                  |       |       |       |              |
-| Sensitivity at X OUT ,Y OUT , and Z OUT | V S = 3V                   | 50    | 57    |    64 | mV/ g        |
-| Sensitivity Change due to Temperature   | S = 3V                     |       | ±0.5  |       | mV/ g        |
-| ZERO g BIAS LEVEL (RATIOMETRIC)         | V Each axis                |       |       |       |              |
-| 0 g Voltage at X OUT ,Y OUT , and Z OUT | V S = 3 V, 25°C            | 1.2   | 1.5   |   1.8 | V            |
-| Initial 0 g Output Deviation from Ideal | V S = 3 V, 25°C            |       | ±100  |       | mV           |
-| 0 g Offset vs. Temperature              |                            |       | ±1    |       | m g /°C      |
-| NOISE PERFORMANCE                       |                            |       |       |       |              |
-| Output Noise                            | <4 kHz,V S = 3V            |       | 1     |       | mV           |
-| Noise Density                           |                            |       |       |       |              |
-| X OUT andY OUT                          |                            |       | 210   |       | µ g /√Hz rms |
-| Z OUT                                   |                            |       | 450   |       | µ g /√Hz rms |
-| FREQUENCY RESPONSE 4                    |                            |       |       |       |              |
-| X OUT andY OUT Bandwidth 5              | No external filter         |       | 1600  |       | Hz           |
-| Z OUT Bandwidth 5                       | No external filter         |       | 550   |       | Hz           |
-| R FILT Tolerance                        |                            | 27    | 32    |    37 | kΩ           |
-| Sensor Resonant Frequency               |                            |       | 4.2   |       | kHz          |
-| SELF TEST (ST) 6                        |                            |       |       |       |              |
-| Logic Input Low                         |                            |       |       |   0.3 | V            |
-| Logic Input High                        |                            | 2.7   |       |       | V            |
-| ST Input Resistance to Ground           |                            | 30    | 50    |       | kΩ           |
-| Output Change                           | ST = 0 to ST = 1           |       |       |       |              |
-| At X OUT                                |                            | -65   | -50   |   -35 | mV           |
-| AtY OUT                                 |                            | 35    | 50    |    65 | mV           |
-| At Z OUT                                |                            | 70    | 90    |   110 | mV           |
-| OUTPUT AMPLIFIER                        |                            |       |       |       |              |
-| Output Swing                            |                            |       |       |       |              |
-| Low                                     | No load                    |       | 0.1   |       | V            |
-| High                                    | No load                    |       | 2.8   |       | V            |
-| POWER SUPPLY                            |                            |       |       |       |              |
-| Operating Voltage Range                 |                            | 1.8   |       |   3.6 | V            |
-| Quiescent Supply Current                |                            |       | 350   |       | µA           |
-| Turn-On Time 7                          |                            |       | 10    |       | ms           |
-| OPERATINGTEMPERATURE RANGE              |                            | -40   |       |  +105 | °C           |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| SENSOR INPUT | Each axis |  |  |  |  |
+| Measurement Range 1 |  | ±16 | ±19 |  | g |
+| Nonlinearity | %of measurement range |  | ±0.2 |  | % |
+| Package Alignment Error |  |  | ±1 |  | Degrees |
+| Interaxis Alignment Error |  |  | ±0.1 |  | Degrees |
+| Cross Axis Sensitivity |  |  | ±2 |  | % |
+| SENSITIVITY (RATIOMETRIC) 2 | Each axis |  |  |  |  |
+| Sensitivity at X OUT ,Y OUT , and Z OUT | V S = 3V | 50 | 57 | 64 | mV/ g |
+| Sensitivity Change due to Temperature | S = 3V |  | ±0.5 |  | mV/ g |
+| ZERO g BIAS LEVEL (RATIOMETRIC) | V Each axis |  |  |  |  |
+| 0 g Voltage at X OUT ,Y OUT , and Z OUT | V S = 3 V, 25°C | 1.2 | 1.5 | 1.8 | V |
+| Initial 0 g Output Deviation from Ideal | V S = 3 V, 25°C |  | ±100 |  | mV |
+| 0 g Offset vs. Temperature |  |  | ±1 |  | m g /°C |
+| NOISE PERFORMANCE |  |  |  |  |  |
+| Output Noise | <4 kHz,V S = 3V |  | 1 |  | mV |
+| Noise Density |  |  |  |  |  |
+| X OUT andY OUT |  |  | 210 |  | µ g /√Hz rms |
+| Z OUT |  |  | 450 |  | µ g /√Hz rms |
+| FREQUENCY RESPONSE 4 |  |  |  |  |  |
+| X OUT andY OUT Bandwidth 5 | No external filter |  | 1600 |  | Hz |
+| Z OUT Bandwidth 5 | No external filter |  | 550 |  | Hz |
+| R FILT Tolerance |  | 27 | 32 | 37 | kΩ |
+| Sensor Resonant Frequency |  |  | 4.2 |  | kHz |
+| SELF TEST (ST) 6 |  |  |  |  |  |
+| Logic Input Low |  |  |  | 0.3 | V |
+| Logic Input High |  | 2.7 |  |  | V |
+| ST Input Resistance to Ground |  | 30 | 50 |  | kΩ |
+| Output Change | ST = 0 to ST = 1 |  |  |  |  |
+| At X OUT |  | -65 | -50 | -35 | mV |
+| AtY OUT |  | 35 | 50 | 65 | mV |
+| At Z OUT |  | 70 | 90 | 110 | mV |
+| OUTPUT AMPLIFIER |  |  |  |  |  |
+| Output Swing |  |  |  |  |  |
+| Low | No load |  | 0.1 |  | V |
+| High | No load |  | 2.8 |  | V |
+| POWER SUPPLY |  |  |  |  |  |
+| Operating Voltage Range |  | 1.8 |  | 3.6 | V |
+| Quiescent Supply Current |  |  | 350 |  | µA |
+| Turn-On Time 7 |  |  | 10 |  | ms |
+| OPERATINGTEMPERATURE RANGE |  | -40 |  | +105 | °C |
 
 <!-- image -->
 
@@ -145,15 +145,15 @@ Table 1.
 
 ## Table 2.
 
-| Parameter                                  | Rating                   |
-|--------------------------------------------|--------------------------|
-| Acceleration                               |                          |
-| Shock Survival,AnyAxis,andUnpowered        | 10,000 g                 |
-| Shock Survival, AnyAxis, and Powered       | 10,000 g                 |
-| V S                                        | -0.3V to +4.5V           |
-| All Other Pins                             | (COM-0.3V)to (V S +0.3V) |
-| Output Short-Circuit Duration(AnyPintoCOM) | Indefinite               |
-| Temperature Range (Powered)                | -55°C to +125°C          |
+| Parameter | Rating |
+| - | - |
+| Acceleration |  |
+| Shock Survival,AnyAxis,andUnpowered | 10,000 g |
+| Shock Survival, AnyAxis, and Powered | 10,000 g |
+| V S | -0.3V to +4.5V |
+| All Other Pins | (COM-0.3V)to (V S +0.3V) |
+| Output Short-Circuit Duration(AnyPintoCOM) | Indefinite |
+| Temperature Range (Powered) | -55°C to +125°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -169,21 +169,21 @@ Figure 2. Pin Configuration
 
 Table 3. Pin Function Descriptions
 
-|   Pin No. | Mnemonic   | Description                                                                                |
-|-----------|------------|--------------------------------------------------------------------------------------------|
-|         1 | DNC        | Do Not Connect.                                                                            |
-|         2 | ST         | Self Test.                                                                                 |
-|         3 | COM        | Ground.                                                                                    |
-|         4 | DNC        | Do Not Connect.                                                                            |
-|         5 | DNC        | Do Not Connect.                                                                            |
-|         6 | Z OUT      | Z Channel Output.                                                                          |
-|         7 | DNC        | Do Not Connect.                                                                            |
-|         8 | Y OUT      | Y Channel Output.                                                                          |
-|         9 | X OUT      | X Channel Output.                                                                          |
-|        10 | DNC        | Do Not Connect.                                                                            |
-|        11 | DNC        | Do Not Connect.                                                                            |
-|        12 | V S        | Supply Voltage (1.8V to 3.6 V).                                                            |
-|           | EP         | Exposed Pad. The exposed pad is not internally connected. Solder for mechanical integrity. |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | DNC | Do Not Connect. |
+| 2 | ST | Self Test. |
+| 3 | COM | Ground. |
+| 4 | DNC | Do Not Connect. |
+| 5 | DNC | Do Not Connect. |
+| 6 | Z OUT | Z Channel Output. |
+| 7 | DNC | Do Not Connect. |
+| 8 | Y OUT | Y Channel Output. |
+| 9 | X OUT | X Channel Output. |
+| 10 | DNC | Do Not Connect. |
+| 11 | DNC | Do Not Connect. |
+| 12 | V S | Supply Voltage (1.8V to 3.6 V). |
+|  | EP | Exposed Pad. The exposed pad is not internally connected. Solder for mechanical integrity. |
 
 <!-- image -->
 
@@ -305,14 +305,14 @@ The tolerance of the internal resistor (RFILT) can vary by as much as ±15% of i
 
 Table 4. Filter Capacitor Selection, CX, CY, and CZ
 
-|   Bandwidth (Hz) |   Capacitor (µF) |
-|------------------|------------------|
-|                1 |              4.7 |
-|               10 |             0.47 |
-|               50 |             0.10 |
-|              100 |             0.05 |
-|              200 |            0.027 |
-|              500 |             0.01 |
+| Bandwidth (Hz) | Capacitor (µF) |
+| - | - |
+| 1 | 4.7 |
+| 10 | 0.47 |
+| 50 | 0.10 |
+| 100 | 0.05 |
+| 200 | 0.027 |
+| 500 | 0.01 |
 
 ## SELF TEST
 
@@ -336,12 +336,12 @@ Often, the peak value of the noise is desired. Statistical methods can only esti
 
 Table 5. Estimation of Peak-to-Peak Noise
 
-| Peak-to-PeakValue   |   %ofTimethat Noise Exceeds Nominal Peak-to-PeakValue |
-|---------------------|-------------------------------------------------------|
-| 2 × rms             |                                                    32 |
-| 4 × rms             |                                                   4.6 |
-| 6 × rms             |                                                  0.27 |
-| 8 × rms             |                                                 0.006 |
+| Peak-to-PeakValue | %ofTimethat Noise Exceeds Nominal Peak-to-PeakValue |
+| - | - |
+| 2 × rms | 32 |
+| 4 × rms | 4.6 |
+| 6 × rms | 0.27 |
+| 8 × rms | 0.006 |
 
 ## USE WITH OPERATING VOLTAGES OTHER THAN 3 V
 
@@ -377,22 +377,22 @@ The recommended soldering profile is shown in Figure 24, followed by a descripti
 
 Figure 24. Recommended Soldering Profile
 
-| Profile Feature                                   | Sn63/Pb37         | Pb-Free           |
-|---------------------------------------------------|-------------------|-------------------|
-| Average Ramp Rate (T L to T P )                   | 3°C/sec maximum   | 3°C/sec maximum   |
-| Preheat                                           |                   |                   |
-| MinimumTemperature (T SMIN )                      | 100°C             | 150°C             |
-| MaximumTemperature (T SMAX )                      | 150°C             | 200°C             |
-| Time (T SMIN to T SMAX ), t S                     | 60 sec to 120 sec | 60 sec to 180 sec |
-| T SMAX to T L                                     |                   |                   |
-| Ramp-Up Rate                                      | 3°C/sec maximum   | 3°C/sec maximum   |
-| Time Maintained Above Liquidous (T L )            |                   |                   |
-| Liquidous Temperature (T L )                      | 183°C             | 217°C             |
-| Time (t L )                                       | 60 sec to 150 sec | 60 sec to 150 sec |
-| Peak Temperature (T P )                           | 240°C + 0°C/-5°C  | 260°C + 0°C/-5°C  |
-| Time within 5°C of Actual Peak Temperature (t P ) | 10 sec to 30 sec  | 20 sec to 40 sec  |
-| Ramp-Down Rate                                    | 6°C/sec maximum   | 6°C/sec maximum   |
-| Time 25°C (t 25°C ) to Peak Temperature           | 6 minutes maximum | 8 minutes maximum |
+| Profile Feature | Sn63/Pb37 | Pb-Free |
+| - | - | - |
+| Average Ramp Rate (T L to T P ) | 3°C/sec maximum | 3°C/sec maximum |
+| Preheat |  |  |
+| MinimumTemperature (T SMIN ) | 100°C | 150°C |
+| MaximumTemperature (T SMAX ) | 150°C | 200°C |
+| Time (T SMIN to T SMAX ), t S | 60 sec to 120 sec | 60 sec to 180 sec |
+| T SMAX to T L |  |  |
+| Ramp-Up Rate | 3°C/sec maximum | 3°C/sec maximum |
+| Time Maintained Above Liquidous (T L ) |  |  |
+| Liquidous Temperature (T L ) | 183°C | 217°C |
+| Time (t L ) | 60 sec to 150 sec | 60 sec to 150 sec |
+| Peak Temperature (T P ) | 240°C + 0°C/-5°C | 260°C + 0°C/-5°C |
+| Time within 5°C of Actual Peak Temperature (t P ) | 10 sec to 30 sec | 20 sec to 40 sec |
+| Ramp-Down Rate | 6°C/sec maximum | 6°C/sec maximum |
+| Time 25°C (t 25°C ) to Peak Temperature | 6 minutes maximum | 8 minutes maximum |
 
 Table 6. Recommended Soldering Profile
 
@@ -406,11 +406,11 @@ Figure 25. 12-Lead Lead Frame Chip Scale Package [LFCSP\_SS] 4 mm × 4 mm Body a
 
 ## ORDERING GUIDE
 
-| Model 1          | Measurement Range( g )   |   Specified Voltage (V) | Temperature Range   | Package Description                              | Package Option   |
-|------------------|--------------------------|-------------------------|---------------------|--------------------------------------------------|------------------|
-| ADXL316WBCSZ     | ±16                      |                       3 | -40°C to +105°C     | 12-Lead Lead Frame Chip Scale Package [LFCSP_SS] | CS-12-3          |
-| ADXL316WBCSZ-RL  | ±16                      |                       3 | -40°C to +105°C     | 12-Lead Lead Frame Chip Scale Package [LFCSP_SS] | CS-12-3          |
-| ADXL316WBCSZ-RL7 | ±16                      |                       3 | -40°C to +105°C     | 12-Lead Lead Frame Chip Scale Package [LFCSP_SS] | CS-12-3          |
+| Model 1 | Measurement Range( g ) | Specified Voltage (V) | Temperature Range | Package Description | Package Option |
+| - | - | - | - | - | - |
+| ADXL316WBCSZ | ±16 | 3 | -40°C to +105°C | 12-Lead Lead Frame Chip Scale Package [LFCSP_SS] | CS-12-3 |
+| ADXL316WBCSZ-RL | ±16 | 3 | -40°C to +105°C | 12-Lead Lead Frame Chip Scale Package [LFCSP_SS] | CS-12-3 |
+| ADXL316WBCSZ-RL7 | ±16 | 3 | -40°C to +105°C | 12-Lead Lead Frame Chip Scale Package [LFCSP_SS] | CS-12-3 |
 
 ## AUTOMOTIVE PRODUCTS
 

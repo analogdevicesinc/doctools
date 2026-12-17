@@ -21,13 +21,13 @@ The CMAXQUSB board connects to a PC's USB port and allows the transfer of SPI co
 
 ## MAX13036 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX13036.EXE            | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX13036.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 Windows and Windows XP are registered trademarks and registered service marks of Microsoft Corporation.
 
@@ -53,10 +53,10 @@ The  MAX13036  EV  kit  is  fully  assembled  and  tested.  Follow  the  steps  
 
 ## Ordering Information
 
-| PART               | TYPE      | INTERFACE                   |
-|--------------------|-----------|-----------------------------|
-| MAX13036EVKIT +    | EV kit    | User-supplied SPI interface |
-| MAX13036EVCMAXQU + | EV system | CMAXQUSB interface board    |
+| PART | TYPE | INTERFACE |
+| - | - | - |
+| MAX13036EVKIT + | EV kit | User-supplied SPI interface |
+| MAX13036EVCMAXQU + | EV system | CMAXQUSB interface board |
 
 Note: The MAX13036 EV kit software is designed for use with the  complete  EV  system.  The  EV  system  includes  both  the Maxim CMAXQUSB board and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim CMAXQUSB board.
 
@@ -145,19 +145,19 @@ S1-S4  are  two-position  switches.  S5-S8  are  threeposition switches, with th
 
 ## Table 1. Hysteresis Jumper Configuration (JU1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                          |
-|----------|------------------|--------------------------------------|
-| JU1      | 1-2              | Hysteresis set by resistor R2        |
-| JU1      | Open*            | Hysteresis fixed at 0.16V x V BATREF |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Hysteresis set by resistor R2 |
+| JU1 | Open* | Hysteresis fixed at 0.16V x V BATREF |
 
 * Default position.
 
 ## Table 2. Power-On Indicator D3 Configuration (JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION   |
-|----------|------------------|---------------|
-| JU2      | 1-2*             | D3 enabled    |
-| JU2      | Open             | D3 disabled   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | D3 enabled |
+| JU2 | Open | D3 disabled |
 
 * Default position.
 
@@ -167,64 +167,64 @@ S1-S4  are  two-position  switches.  S5-S8  are  threeposition switches, with th
 
 ## MAX13036EV System Component Lists
 
-| PART           |   QTY | DESCRIPTION            |
-|----------------|-------|------------------------|
-| MAX13036EVKIT+ |     1 | MAX13036 EV kit        |
-| CMAXQUSB+      |     1 | Serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX13036EVKIT+ | 1 | MAX13036 EV kit |
+| CMAXQUSB+ | 1 | Serial-interface board |
 
 ## MAX13036EV Kit
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                         |
-|------------------|-------|---------------------------------------------------------------------|
-| BAT1, BAT2       |     2 | Vertical 9V snap-on connectors                                      |
-| C1-C6            |     6 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K   |
-| C7               |     1 | 1000pF ±10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H102K    |
-| C8, C9, C10, C20 |     4 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K    |
-| C11-C15          |     5 | 1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C105K      |
-| C16              |     1 | 2.2µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C225K     |
-| C17, C18         |     2 | 47µF ±20%, 50V electrolytic capacitors (D8) Panasonic EEE-FK1H470XP |
-| C19              |     0 | Not installed, capacitor (0603)                                     |
-| C21-C28          |     0 | Not installed, capacitors (0603)                                    |
-| D1, D2           |     2 | 100V, 200mA diode (SOD-123) Central CMHD4448                        |
-| D3               |     1 | Green LED (0603)                                                    |
-| F1, F2           |     2 | 60V, 0.14A Raychem polyswitches                                     |
-| J1               |     1 | 2 x 20 right-angle socket                                           |
-| J2               |     0 | Not installed, 5-pin header                                         |
-| J3               |     0 | Not installed, 6-pin header                                         |
-| JU1, JU2         |     2 | 2-pin single-row headers                                            |
-| JU3              |     1 | Not installed                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BAT1, BAT2 | 2 | Vertical 9V snap-on connectors |
+| C1-C6 | 6 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K |
+| C7 | 1 | 1000pF ±10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H102K |
+| C8, C9, C10, C20 | 4 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C11-C15 | 5 | 1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C105K |
+| C16 | 1 | 2.2µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C225K |
+| C17, C18 | 2 | 47µF ±20%, 50V electrolytic capacitors (D8) Panasonic EEE-FK1H470XP |
+| C19 | 0 | Not installed, capacitor (0603) |
+| C21-C28 | 0 | Not installed, capacitors (0603) |
+| D1, D2 | 2 | 100V, 200mA diode (SOD-123) Central CMHD4448 |
+| D3 | 1 | Green LED (0603) |
+| F1, F2 | 2 | 60V, 0.14A Raychem polyswitches |
+| J1 | 1 | 2 x 20 right-angle socket |
+| J2 | 0 | Not installed, 5-pin header |
+| J3 | 0 | Not installed, 6-pin header |
+| JU1, JU2 | 2 | 2-pin single-row headers |
+| JU3 | 1 | Not installed |
 
 Evaluate: MAX13036
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| N1            |     1 | N-channel MOSFET (SOT-23) Fairchild FDN359AN_NL |
-| R1            |     1 | 1kΩ ±1% resistor (through hole), lead free      |
-| R2            |     1 | 91kΩ ±5% resistor (0603), lead free             |
-| R3            |     1 | 200kΩ ±5% resistor (0603), lead free            |
-| R4            |     1 | 953Ω ±1% resistor (0603), lead free             |
-| R5            |     1 | 1kΩ ±1% resistor (0603), lead free              |
-| R6            |     1 | 24kΩ ±1% resistor (0603), lead free             |
-| R7            |     1 | 100kΩ ±1% resistor (0603), lead free            |
-| R8, R9        |     2 | 1MΩ ±1% resistors (0603), lead free             |
-| R10           |     1 | 2kΩ ±5% resistor (0603), lead free              |
-| S1-S4, S9     |     5 | SPDT toggle switches (ON-None-ON)               |
-| S5-S8         |     4 | SPDT toggle switches (ON-OFF-ON)                |
-| U1            |     1 | MAX13036ATI+ (28-pin TQFN-EP, 5mmx5mmx0.8mm)    |
-| U2            |     1 | MAX4238ASA+ (8-pin SO)                          |
-| U3            |     1 | MAX6143AASA50+ (8-pin SO)                       |
-| U4            |     1 | MAX1162AEUB+ (10-pin µMAX ® )                   |
-| U5            |     1 | MAX5084ATT+ (6-pin TDFN)                        |
-| U6            |     1 | Dual 2-inputAND gate                            |
-| -             |     1 | PCB: MAX13036 EVALUATION KIT+                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1 | 1 | N-channel MOSFET (SOT-23) Fairchild FDN359AN_NL |
+| R1 | 1 | 1kΩ ±1% resistor (through hole), lead free |
+| R2 | 1 | 91kΩ ±5% resistor (0603), lead free |
+| R3 | 1 | 200kΩ ±5% resistor (0603), lead free |
+| R4 | 1 | 953Ω ±1% resistor (0603), lead free |
+| R5 | 1 | 1kΩ ±1% resistor (0603), lead free |
+| R6 | 1 | 24kΩ ±1% resistor (0603), lead free |
+| R7 | 1 | 100kΩ ±1% resistor (0603), lead free |
+| R8, R9 | 2 | 1MΩ ±1% resistors (0603), lead free |
+| R10 | 1 | 2kΩ ±5% resistor (0603), lead free |
+| S1-S4, S9 | 5 | SPDT toggle switches (ON-None-ON) |
+| S5-S8 | 4 | SPDT toggle switches (ON-OFF-ON) |
+| U1 | 1 | MAX13036ATI+ (28-pin TQFN-EP, 5mmx5mmx0.8mm) |
+| U2 | 1 | MAX4238ASA+ (8-pin SO) |
+| U3 | 1 | MAX6143AASA50+ (8-pin SO) |
+| U4 | 1 | MAX1162AEUB+ (10-pin µMAX ® ) |
+| U5 | 1 | MAX5084ATT+ (6-pin TDFN) |
+| U6 | 1 | Dual 2-inputAND gate |
+| - | 1 | PCB: MAX13036 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com   |
-| Panasonic Corp.       | 800-344-2112 | www.panasonic.com     |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate  that  you  are  using  the  MAX13036  when contacting these component suppliers.
 
@@ -270,10 +270,10 @@ Figure 7. MAX13036 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                              | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/07            | Initial release                                                                                                                                                                          | -               |
-|                 1 | 5/15            | Deleted automotive references in General Description section; moved Component List and Component Suppliers tables to page 4; added Revision History table; rebranded with new Maxim logo | 1-8             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/07 | Initial release | - |
+| 1 | 5/15 | Deleted automotive references in General Description section; moved Component List and Component Suppliers tables to page 4; added Revision History table; rebranded with new Maxim logo | 1-8 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

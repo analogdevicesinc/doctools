@@ -386,8 +386,8 @@ The USB2PMB2 adapter board can also be used to evaluate the performance of the M
 
 <!-- image -->
 
-| PART      | TYPE          |
-|-----------|---------------|
+| PART | TYPE |
+| - | - |
 | USB2PMB2# | Adapter Board |
 
 [For further details, refer to the MAX11300PMB1 Peripheral Module and Munich (USB2PMB1) Adapter Board Quick Start Guide at www.maximintegrated.com .](http://www.maximintegrated.com/en/pst/run.mvp?q=munich-gui+quick+start+guide)
@@ -398,9 +398,9 @@ The USB2PMB2 adapter board can also be used to evaluate the performance of the M
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

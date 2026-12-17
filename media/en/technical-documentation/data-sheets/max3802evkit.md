@@ -5,30 +5,30 @@ The MAX3802 evaluation kit (EV kit) is an assembled demonstration board that pro
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                             |
-|---------------------------|-------|-----------------------------------------|
-| C1, C3                    |     2 | 33µF ± 10% tantalum capacitors (Case-B) |
-| C2, C4                    |     2 | 1µF ± 10% ceramic capacitors (0805)     |
-| C7-C66                    |    60 | 0.1µF ± 10% ceramic capacitors (0402)   |
-| J1, J2, J35, J36, TP1-TP8 |    12 | Test points                             |
-| J3-J34                    |    32 | SMA connectors (edge mount)             |
-| L1, L2                    |     2 | 56nH inductors (0805)                   |
-| R1-R4                     |     4 | 100k Ω ± 1% resistors (0402)            |
-| R5, R8, R10, R12          |     4 | Open                                    |
-| R6, R7, R9, R11           |     4 | 0 Ω resistors (0402)                    |
-| R13-R16                   |     4 | 20k Ω potentiometers                    |
-| U1                        |     1 | MAX3802UGK 68-pin QFN                   |
-| None                      |     1 | MAX3802 EV board                        |
-| None                      |     1 | MAX3802 data sheet                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 33µF ± 10% tantalum capacitors (Case-B) |
+| C2, C4 | 2 | 1µF ± 10% ceramic capacitors (0805) |
+| C7-C66 | 60 | 0.1µF ± 10% ceramic capacitors (0402) |
+| J1, J2, J35, J36, TP1-TP8 | 12 | Test points |
+| J3-J34 | 32 | SMA connectors (edge mount) |
+| L1, L2 | 2 | 56nH inductors (0805) |
+| R1-R4 | 4 | 100k Ω ± 1% resistors (0402) |
+| R5, R8, R10, R12 | 4 | Open |
+| R6, R7, R9, R11 | 4 | 0 Ω resistors (0402) |
+| R13-R16 | 4 | 20k Ω potentiometers |
+| U1 | 1 | MAX3802UGK 68-pin QFN |
+| None | 1 | MAX3802 EV board |
+| None | 1 | MAX3802 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Venkel     | 800-950-8365 | 512-794-0087 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Venkel | 800-950-8365 | 512-794-0087 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -43,9 +43,9 @@ The MAX3802 evaluation kit (EV kit) is an assembled demonstration board that pro
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX3802EVKIT | 0°C to +85°C | 68 QFN-EP    |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3802EVKIT | 0°C to +85°C | 68 QFN-EP |
 
 * EP = exposed pad
 

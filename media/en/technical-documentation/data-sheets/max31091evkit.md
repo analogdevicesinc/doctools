@@ -67,65 +67,65 @@ The MAX31091 can reduce radiated emission peaks. The dither percentage is contro
 
 ## Table 1. Dither Magnitude
 
-|   SEL1 LOGIC LEVEL |   SEL0 LOGIC LEVEL | DITHER MAGNITUDE (%) MAX31091AUA   |
-|--------------------|--------------------|------------------------------------|
-|                  0 |                  0 | No dither                          |
-|                  0 |                  1 | Q1 (1%)                            |
-|                  1 |                  0 | Q1 (2%)                            |
-|                  1 |                  1 | Q1 (4%)                            |
+| SEL1 LOGIC LEVEL | SEL0 LOGIC LEVEL | DITHER MAGNITUDE (%) MAX31091AUA |
+| - | - | - |
+| 0 | 0 | No dither |
+| 0 | 1 | Q1 (1%) |
+| 1 | 0 | Q1 (2%) |
+| 1 | 1 | Q1 (4%) |
 
 Note: To configure the SEL0 and SEL1, 3 pin Headers, set the jumper to the right side of the header for '0' position and left side for the '1' position
 
 ## Table 2. MAX31091AUA/V ICs and Output Frequencies
 
-| PART               |   OUTPUT FREQUENCY (MHz) |
-|--------------------|--------------------------|
-| MAX31091AUA/V+033  |                     33.3 |
-| MAX31091AUA/V+T033 |                     33.3 |
-| MAX31091AUA/V+066  |                     66.6 |
-| MAX31091AUA/V+T066 |                     66.6 |
-| MAX31091AUA/V+172  |                      1.7 |
-| MAX31091AUA/V+T172 |                      1.7 |
-| MAX31091AUA/V+200  |                     0.20 |
-| MAX31091AUA/V+T200 |                     0.20 |
-| MAX31091AUA/V+330  |                     33.0 |
-| MAX31091AUA/V+T330 |                     33.0 |
+| PART | OUTPUT FREQUENCY (MHz) |
+| - | - |
+| MAX31091AUA/V+033 | 33.3 |
+| MAX31091AUA/V+T033 | 33.3 |
+| MAX31091AUA/V+066 | 66.6 |
+| MAX31091AUA/V+T066 | 66.6 |
+| MAX31091AUA/V+172 | 1.7 |
+| MAX31091AUA/V+T172 | 1.7 |
+| MAX31091AUA/V+200 | 0.20 |
+| MAX31091AUA/V+T200 | 0.20 |
+| MAX31091AUA/V+330 | 33.0 |
+| MAX31091AUA/V+T330 | 33.0 |
 
 │
 
 ## Component Suppliers
 
-| SUPPLIER   | WEBSITE        |
-|------------|----------------|
-| AVX        | www.avx.com    |
-| Murata     | www.murata.com |
-| TDK        | www.tdk.com    |
-| Del-Tron   | deltron.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| AVX | www.avx.com |
+| Murata | www.murata.com |
+| TDK | www.tdk.com |
+| Del-Tron | deltron.com |
 
 Note: Indicate that you are using the MAX31091 when contacting these component suppliers.
 
 ## MAX31091 EV Kit Bill of Materials
 
-|   ITEM |   QTY | REFERENCE                  | MANUFACTURER   | PART NUMBER        | DESCRIPTION       | VALUE   | PCB DECAL   | NOTE   |
-|--------|-------|----------------------------|----------------|--------------------|-------------------|---------|-------------|--------|
-|      1 |     1 | C1                         | AVX            | TAJA476K006RNJ     | Tantalum cap 10%  | 47uF    | 1206        |        |
-|      2 |     1 | C6                         | AVX            | TAJR106M006RNJ     | Tantalum cap 10%  | 10uF    | 0805        |        |
-|      3 |     3 | C3, C13, C15               | Murata         | GRM21BR71E104KA01L | Ceramic cap 10%   | 100nF   | 0805        |        |
-|      4 |     2 | C9-10                      | Murata         | GRM21A5C2E100JW01D | Ceramic cap 5%    | 10pF    | 0805        |        |
-|      5 |     4 | C11-12, C14, C16           | Murata         | GRM216R71H102KA01D | Ceramic cap 10%   | 1nF     | 0805        |        |
-|      6 |     3 | C2, C4-5                   | Murata         | GCM21BR71E105KA56L | Ceramic cap 10%   | 1uF     | 0805        |        |
-|      7 |     2 | C7-8                       | Murata         | GRM2165C1H221JA01D | Ceramic cap 5%    | 220pF   | 0805        |        |
-|      8 |     2 | R2-3                       | TDK            |                    | Resistor          | 0Ω      | RES0805     |        |
-|      9 |     6 | R1, R4-6, R15, R17         | TDK            |                    | Resistor          | 1kΩ     | RES0805     |        |
-|     10 |     1 | JU1                        | Deltron        | 571-0500           | Banana Jack Red   |         |             |        |
-|     11 |     1 | JU2                        | Deltron        | 571-0100           | Banana Jack Black |         | JACK        |        |
-|     12 |     3 | TP1-TP2, TP5               | DNP            |                    |                   |         |             |        |
-|     13 |     3 | TP3, TP6-TP7               | Digikey        | 609-3461-ND        | 3 pin Header      |         | SIP\3P      |        |
-|     14 |     1 | J1 (CLOCK OUTPUT) MAX31180 | DNP            |                    |                   |         |             |        |
-|     15 |     1 | J2 (CLOCK OUTPUT) MAX31091 | Cinch Conn     | 142-0701-801       | SMA, Edge mount   |         | SMA\EDGE    |        |
-|     16 |     1 | U1 (MAX31091)              | Maxim          | MAX31091AUA/V+033  | IC                |         | 8UMAX       |        |
-|     17 |     1 | U2 (MAX31180)              | DNP            |                    |                   |         |             |        |
-|     18 |     1 | Y1 (FA-238)                | DNP            |                    |                   |         |             |        |
+| ITEM | QTY | REFERENCE | MANUFACTURER | PART NUMBER | DESCRIPTION | VALUE | PCB DECAL | NOTE |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 1 | C1 | AVX | TAJA476K006RNJ | Tantalum cap 10% | 47uF | 1206 |  |
+| 2 | 1 | C6 | AVX | TAJR106M006RNJ | Tantalum cap 10% | 10uF | 0805 |  |
+| 3 | 3 | C3, C13, C15 | Murata | GRM21BR71E104KA01L | Ceramic cap 10% | 100nF | 0805 |  |
+| 4 | 2 | C9-10 | Murata | GRM21A5C2E100JW01D | Ceramic cap 5% | 10pF | 0805 |  |
+| 5 | 4 | C11-12, C14, C16 | Murata | GRM216R71H102KA01D | Ceramic cap 10% | 1nF | 0805 |  |
+| 6 | 3 | C2, C4-5 | Murata | GCM21BR71E105KA56L | Ceramic cap 10% | 1uF | 0805 |  |
+| 7 | 2 | C7-8 | Murata | GRM2165C1H221JA01D | Ceramic cap 5% | 220pF | 0805 |  |
+| 8 | 2 | R2-3 | TDK |  | Resistor | 0Ω | RES0805 |  |
+| 9 | 6 | R1, R4-6, R15, R17 | TDK |  | Resistor | 1kΩ | RES0805 |  |
+| 10 | 1 | JU1 | Deltron | 571-0500 | Banana Jack Red |  |  |  |
+| 11 | 1 | JU2 | Deltron | 571-0100 | Banana Jack Black |  | JACK |  |
+| 12 | 3 | TP1-TP2, TP5 | DNP |  |  |  |  |  |
+| 13 | 3 | TP3, TP6-TP7 | Digikey | 609-3461-ND | 3 pin Header |  | SIP\3P |  |
+| 14 | 1 | J1 (CLOCK OUTPUT) MAX31180 | DNP |  |  |  |  |  |
+| 15 | 1 | J2 (CLOCK OUTPUT) MAX31091 | Cinch Conn | 142-0701-801 | SMA, Edge mount |  | SMA\EDGE |  |
+| 16 | 1 | U1 (MAX31091) | Maxim | MAX31091AUA/V+033 | IC |  | 8UMAX |  |
+| 17 | 1 | U2 (MAX31180) | DNP |  |  |  |  |  |
+| 18 | 1 | Y1 (FA-238) | DNP |  |  |  |  |  |
 
 Evaluates: MAX31091
 
@@ -153,8 +153,8 @@ MAX31091 EV Kit-PCB Bottom Layer
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31091EVKIT# | EV KIT |
 
 #Denotes RoHS compliant.
@@ -165,9 +165,9 @@ Evaluates: MAX31091
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

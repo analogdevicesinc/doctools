@@ -5,26 +5,26 @@
 
 The MAX8785A evaluation kit (EV kit) is an assembled and tested PCB that demonstrates the MAX8785A fullbridge cold-cathode fluorescent lamp (CCFL) controller for  piezoelectric  transformer-based back light power supplies. Lamp brightness is adjustable by an onboard potentiometer.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                       |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 25V X5R ceramic capacitor (1206) TDK C3216X5R1E106M                                                    |
-| C2, C4        |     2 | 1µF ±20%, 10V X5R ceramic capacitors (0603) AVX 0603ZD105MAT TDK C1608X5R1A105M                                   |
-| C3            |     1 | 6800pF ±10%, 50V X7R ceramic capacitor (0603) KEMET C0603C682K5RAC TDK C1608X7R1H682K                             |
-| C5            |     1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J224K Taiyo Yuden JMK105BJ224KV TDK C1005X5R0J224M |
-| C6            |     1 | 0.22µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E224KA TDK C1608X5R1E224K                           |
-| C7            |     1 | 0.047µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C473K TDK C1005X7R1C473K                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 25V X5R ceramic capacitor (1206) TDK C3216X5R1E106M |
+| C2, C4 | 2 | 1µF ±20%, 10V X5R ceramic capacitors (0603) AVX 0603ZD105MAT TDK C1608X5R1A105M |
+| C3 | 1 | 6800pF ±10%, 50V X7R ceramic capacitor (0603) KEMET C0603C682K5RAC TDK C1608X7R1H682K |
+| C5 | 1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J224K Taiyo Yuden JMK105BJ224KV TDK C1005X5R0J224M |
+| C6 | 1 | 0.22µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E224KA TDK C1608X5R1E224K |
+| C7 | 1 | 0.047µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C473K TDK C1005X7R1C473K |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                      |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------|
-| C8, C9, C10   |     3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRP155R61A104K Taiyo Yuden LMK105BJ104KV TDK C1005X5R1A104K |
-| C11           |     1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K TDK C1608X7R1H473K                          |
-| C12           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) KEMET C0603C102K5RAC TDK C1608X7R1H102K                            |
-| C13, C14      |     0 | Not installed, ceramic capacitors (0402)                                                                         |
-| CN1           |     1 | Shrouded header for CCFL lamp connection, 3.5mm pin spacing, PCB mount                                           |
-| D1            |     1 | 3.6V zener diode (SOD-523) Central CMOZ3V6 lead free                                                             |
-| F1            |     1 | 2A, 32V fuse (1206) Cooper 3216FF2-R Digi-Key 283-2544-1-ND                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8, C9, C10 | 3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRP155R61A104K Taiyo Yuden LMK105BJ104KV TDK C1005X5R1A104K |
+| C11 | 1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K TDK C1608X7R1H473K |
+| C12 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) KEMET C0603C102K5RAC TDK C1608X7R1H102K |
+| C13, C14 | 0 | Not installed, ceramic capacitors (0402) |
+| CN1 | 1 | Shrouded header for CCFL lamp connection, 3.5mm pin spacing, PCB mount |
+| D1 | 1 | 3.6V zener diode (SOD-523) Central CMOZ3V6 lead free |
+| F1 | 1 | 2A, 32V fuse (1206) Cooper 3216FF2-R Digi-Key 283-2544-1-ND |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -40,8 +40,8 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8785AEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -52,53 +52,53 @@ Features
 
 *EP = Exposed pad.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                      |
-|--------------------|-------|----------------------------------------------------------------------------------|
-| GL1, GL2, VFB, IFB |     0 | Not installed, test points                                                       |
-| JU1                |     1 | 2-pin header                                                                     |
-| L1                 |     1 | 27µH, 0.8A inductor TOKO D73F 636FY-270M                                         |
-| N1A/B, N2A/B       |     2 | 30V 2.5A dual n-channel MOSFET (6-pin SOT23) Fairchild FDC6561AN (Top Mark: 561) |
-| N3A/B, N4A/B       |     0 | Not installed, dual n-channel MOSFET (8-pin SO) Fairchild FDS6912A               |
-| R1                 |     1 | 105k Ω ±1% resistor (0603)                                                       |
-| R2, R3, R4         |     3 | 100k Ω ±5% resistors (0402)                                                      |
-| R5                 |     1 | 100k Ω ±5% resistor (0603)                                                       |
-| R6                 |     1 | 150k Ω ±1% resistor (0603)                                                       |
-| R7                 |     1 | 150 Ω ±1% resistor (0603)                                                        |
-| R8                 |     1 | 280k Ω ±5% resistor (0603)                                                       |
-| R9-R15             |     7 | 200k Ω ±1% resistors (0805)                                                      |
-| R16                |     1 | 1.54k Ω ±1% resistor (0603)                                                      |
-| R17                |     1 | 100k Ω potentiometer (multiturn), 3/8in 2                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| GL1, GL2, VFB, IFB | 0 | Not installed, test points |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 27µH, 0.8A inductor TOKO D73F 636FY-270M |
+| N1A/B, N2A/B | 2 | 30V 2.5A dual n-channel MOSFET (6-pin SOT23) Fairchild FDC6561AN (Top Mark: 561) |
+| N3A/B, N4A/B | 0 | Not installed, dual n-channel MOSFET (8-pin SO) Fairchild FDS6912A |
+| R1 | 1 | 105k Ω ±1% resistor (0603) |
+| R2, R3, R4 | 3 | 100k Ω ±5% resistors (0402) |
+| R5 | 1 | 100k Ω ±5% resistor (0603) |
+| R6 | 1 | 150k Ω ±1% resistor (0603) |
+| R7 | 1 | 150 Ω ±1% resistor (0603) |
+| R8 | 1 | 280k Ω ±5% resistor (0603) |
+| R9-R15 | 7 | 200k Ω ±1% resistors (0805) |
+| R16 | 1 | 1.54k Ω ±1% resistor (0603) |
+| R17 | 1 | 100k Ω potentiometer (multiturn), 3/8in 2 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| R18           |     0 | Not installed, resistor (0603)                                                   |
-| R19           |     0 | Not installed, shorted by PC trace (0402)                                        |
-| R20           |     0 | Not installed, shorted by PC trace (0603)                                        |
-| R21           |     0 | Not installed, resistor (0402)                                                   |
-| R22           |     1 | 1k Ω ±5% resistor (0603)                                                         |
-| R23           |     1 | 1M Ω ±5% resistor (0402)                                                         |
-| R24           |     1 | 10 Ω ±5% resistor (0603)                                                         |
-| R25           |     0 | Not installed, shorted by PC trace (0603)                                        |
-| R26           |     0 | Not installed, resistor (0402)                                                   |
-| T1            |     1 | 4.5W, 50kHz ±1.5kHz piezoelectric transformer TOKIN HT320628-21(2.5)CB           |
-| U1            |     1 | Full-bridge controller for piezoelectric transformers (28 TQFN-EP*) MAX8785AETI+ |
-| -             |     1 | Shunt                                                                            |
-| -             |     1 | PCB: MAX8785A EVALUATION KIT#                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R18 | 0 | Not installed, resistor (0603) |
+| R19 | 0 | Not installed, shorted by PC trace (0402) |
+| R20 | 0 | Not installed, shorted by PC trace (0603) |
+| R21 | 0 | Not installed, resistor (0402) |
+| R22 | 1 | 1k Ω ±5% resistor (0603) |
+| R23 | 1 | 1M Ω ±5% resistor (0402) |
+| R24 | 1 | 10 Ω ±5% resistor (0603) |
+| R25 | 0 | Not installed, shorted by PC trace (0603) |
+| R26 | 0 | Not installed, resistor (0402) |
+| T1 | 1 | 4.5W, 50kHz ±1.5kHz piezoelectric transformer TOKIN HT320628-21(2.5)CB |
+| U1 | 1 | Full-bridge controller for piezoelectric transformers (28 TQFN-EP*) MAX8785AETI+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX8785A EVALUATION KIT# |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| NEC TOKIN America, Inc.                | 408-324-1790 | www.nec-tokinamerica.com    |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| NEC TOKIN America, Inc. | 408-324-1790 | www.nec-tokinamerica.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note:
 
@@ -196,11 +196,11 @@ Figure 5. MAX8785A EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                       | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------|-----------------|
-|                 0 | 9/07            | Initial Release                                   | -               |
-|                 1 | 12/08           | Changed part number from MAX8785 to MAX8785A      | 1-6             |
-|                 2 | 11/09           | Changed voltage input range and replaced Figure 1 | 1-4             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/07 | Initial Release | - |
+| 1 | 12/08 | Changed part number from MAX8785 to MAX8785A | 1-6 |
+| 2 | 11/09 | Changed voltage input range and replaced Figure 1 | 1-4 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

@@ -76,8 +76,8 @@ Windows XP is a registered trademark of Microsoft Corp.
 
 + Denotes lead(Pb)-free and RoHS compliant.
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2438EVKIT+ | EV Kit |
 
 ## Figure 1. Connections to Simulate Charging or Discharging
@@ -180,9 +180,9 @@ Saving and Opening Data Sets. To save a particular set of data to a file for fut
 
 ## REVISION HISTORY
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 040307          | Initial release.                                                                                                                                                           | -               |
-|                 1 | 8/09            | Changed the ordering part number from DS2438K to DS2438EVKIT+; deleted references to DS2438K software CD and added where the software can be downloaded from the Internet. | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 040307 | Initial release. | - |
+| 1 | 8/09 | Changed the ordering part number from DS2438K to DS2438EVKIT+; deleted references to DS2438K software CD and added where the software can be downloaded from the Internet. | 1, 2 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

@@ -118,31 +118,31 @@ The MAX17577EVKIT# and MAX17578EVKIT# PCB layouts provide optional electrolytic 
 
 ## Table 1. Converter EN/UVLO Jumper (JU101, JU201) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                                                 | OUTPUT                                                                |
-|------------------|---------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| 1-2              | Connected to IN                                                                             | Enabled                                                               |
-| Not installed*   | Connected to the center node of respective resistor-dividers (R101 and R102; R201 and R202) | Enabled, UVLO level is set by the resistor-divider between IN and GND |
-| 2-3              | Connected to GND                                                                            | Disabled                                                              |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| 1-2 | Connected to IN | Enabled |
+| Not installed* | Connected to the center node of respective resistor-dividers (R101 and R102; R201 and R202) | Enabled, UVLO level is set by the resistor-divider between IN and GND |
+| 2-3 | Connected to GND | Disabled |
 
 *Default position
 
 ## Table 2. MAX17577EVKIT# EN/UVLO and FB Resistor Divider Settings
 
-| INPUT VOLTAGE RANGE   |   R101 (MΩ) | R102   |   R103 (k Ω) |   R104 (k Ω) | LOAD CURRENT   |
-|-----------------------|-------------|--------|--------------|--------------|----------------|
-| 16V to 48V*           |        3.32 | 294kΩ  |          340 |         27.4 | 0.8A           |
-| 8V to 48V             |        3.32 | 665kΩ  |          432 |         34.8 | 0.5A           |
-| 4.5V to 48V           |        3.32 | 1.33MΩ |          487 |         39.2 | 0.3A           |
+| INPUT VOLTAGE RANGE | R101 (MΩ) | R102 | R103 (k Ω) | R104 (k Ω) | LOAD CURRENT |
+| - | - | - | - | - | - |
+| 16V to 48V* | 3.32 | 294kΩ | 340 | 27.4 | 0.8A |
+| 8V to 48V | 3.32 | 665kΩ | 432 | 34.8 | 0.5A |
+| 4.5V to 48V | 3.32 | 1.33MΩ | 487 | 39.2 | 0.3A |
 
 *Default Setting
 
 ## Table 3. MAX17578EVKIT# EN/UVLO and FB Resistor Divider Settings
 
-| INPUT VOLTAGE RANGE   |   R201 (MΩ) | R202   |   R203 (k Ω) |   R204 (k Ω) | LOAD CURRENT   |
-|-----------------------|-------------|--------|--------------|--------------|----------------|
-| 16V to 55V*           |        3.32 | 294kΩ  |          121 |         26.7 | 1A             |
-| 8V to 55V             |        3.32 | 665kΩ  |          182 |         40.2 | 0.75A          |
-| 4.5V to 55V           |        3.32 | 1.33MΩ |          226 |         49.9 | 0.5A           |
+| INPUT VOLTAGE RANGE | R201 (MΩ) | R202 | R203 (k Ω) | R204 (k Ω) | LOAD CURRENT |
+| - | - | - | - | - | - |
+| 16V to 55V* | 3.32 | 294kΩ | 121 | 26.7 | 1A |
+| 8V to 55V | 3.32 | 665kΩ | 182 | 40.2 | 0.75A |
+| 4.5V to 55V | 3.32 | 1.33MΩ | 226 | 49.9 | 0.5A |
 
 *Default Setting
 
@@ -226,13 +226,13 @@ Applications
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE                |
-|-----------------|------------------------|
-| Coilcraft, Inc. | www.coilcraft.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
 | Murata Americas | www.murataamericas.com |
-| Panasonic Corp. | www.panasonic.com      |
-| SullinsCorp     | www.sullinscorp.com    |
-| TDK             | www.tdk.com            |
+| Panasonic Corp. | www.panasonic.com |
+| SullinsCorp | www.sullinscorp.com |
+| TDK | www.tdk.com |
 
 Note:
 
@@ -240,8 +240,8 @@ Indicate that you are using the MAX17577/MAX17578 when contacting these componen
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17577EVKIT# | EV Kit |
 | MAX17578EVKIT# | EV Kit |
 
@@ -263,50 +263,50 @@ Frequency
 
 ## MAX17577EVKIT# and MAX17578EVKIT# EV Kit Bill of Materials
 
-|   S.No | DESIGNATOR                                     | DESCRIPTION                                                                        |   QUANTITY | MANUFACTURER PART NUMBER      |
-|--------|------------------------------------------------|------------------------------------------------------------------------------------|------------|-------------------------------|
-|      1 | C101, C201                                     | 150pF±5%; 100V; C0G; Ceramic Capacitor (0402)                                      |          2 | TDK C1005C0G2A151J050BA       |
-|      2 | C102, C113, C202, C213                         | 0.1µF±10%; 100V; X7R; Ceramic Capacitor (0603)                                     |          4 | MURATA GRM188R72A104KA35      |
-|      3 | C108, C208                                     | 33uF±20%, 80V, Electrolytic capacitor                                              |          2 | PANASONIC EEE-FK1K330P        |
-|      4 | C112                                           | 4.7µF± 10%; 100V; X7R; Ceramic Capacitor (1206)                                    |          1 | MURATA GRM31CZ72A475KE11      |
-|      5 | C114, C214                                     | 2.2µF± 10%; 10V; X7R; Ceramic Capacitor (0603)                                     |          2 | MURATA GRM188R71A225KE15      |
-|      6 | C115, C215                                     | 5600pF± 10%; 25V; X7R; Ceramic Capacitor (0402)                                    |          2 | MURATA GRM155R71E562KA01      |
-|      7 | C116, C118, C122, C216, C218, C222             | 0.1µF±10%; 16V; X7R; Ceramic Capacitor (0402)                                      |          6 | MURATA GRM155R71C104KA88      |
-|      8 | C117, C217                                     | 47pF±5%; 50V; C0G; Ceramic Capacitor (0402)                                        |          2 | MURATA GRM1555C1H470JA01      |
-|      9 | C119, C219                                     | 10nF±10%; 100V; X7R; Ceramic Capacitor (0603)                                      |          2 | TDK C1608X7R2A103K080AA       |
-|     10 | C120, C220                                     | 22µF± 20%; 25V; X7R; Ceramic Capacitor (1210)                                      |          2 | MURATA GRM32ER71E226ME15      |
-|     11 | C123, C223                                     | 1µF± 10%; 16V; X7R; Ceramic Capacitor (0603)                                       |          2 | TDK C1608X7R1C105K080AC       |
-|     12 | C126, C226                                     | 0.47µF± 10%; 10V; X7R; Ceramic Capacitor (0402)                                    |          2 | MURATA GRM155R71A474KE01      |
-|     13 | C212                                           | 2.2µF± 10%; 100V; X7R; Ceramic Capacitor (1210)                                    |          1 | TDK C3225X7R2A225K230AB       |
-|     14 | J101, J201                                     | 3-pin header (36-pin header 0.1' centers)                                          |          2 | SULLINS PEC03SAAN             |
-|     15 | L101                                           | Inductor, 22μH, 3.4A (5.3mm x 5.5mm)                                               |          1 | COILCRAFT XEL5050-223ME       |
-|     16 | L201                                           | Inductor, 10μH, 4.9A (5.3mm x 5.5mm)                                               |          1 | COILCRAFT XEL5050-103ME       |
-|     17 | R101, R201                                     | 3.32MΩ, ±1%, 1/10W, Resistor (0603)                                                |          2 |                               |
-|     18 | R102, R202                                     | 294kΩ, ±1%, 1/10W, Resistor (0603)                                                 |          2 |                               |
-|     19 | R103                                           | 340kΩ, ±1%, 1/16W, Resistor (0402)                                                 |          1 |                               |
-|     20 | R104                                           | 27.4kΩ, ±1%, 1/16W, Resistor (0402)                                                |          1 |                               |
-|     21 | R105, R205                                     | 10.5kΩ, ±1%, 1/16W, Resistor (0402)                                                |          2 |                               |
-|     22 | R106, R206                                     | 10kΩ, ±1%, 1/16W, Resistor (0402)                                                  |          2 |                               |
-|     23 | R107, R207                                     | 0Ω, ±1%, 1/16W, Resistor (0805)                                                    |          2 |                               |
-|     24 | R203                                           | 121kΩ, ±1%, 1/16W, Resistor (0402)                                                 |          1 |                               |
-|     25 | R204                                           | 26.7kΩ, ±1%, 1/16W, Resistor (0402)                                                |          1 |                               |
-|     26 | U101                                           | High-Efficiency, Synchronous, Inverting Output DC-DC Converter (12 TDFN 3mm x 3mm) |          1 | MAXIM INTEGRATED MAX17577ATC+ |
-|     27 | U201                                           | High-Efficiency, Synchronous, Inverting Output DC-DC Converter (12 TDFN 3mm x 3mm) |          1 | MAXIM INTEGRATED MAX17578ATC+ |
-|     28 | SU101, SU201                                   | Jumper Socket (2.54mm)                                                             |          2 | SULLINS STC02SYAN             |
-|     29 | C206, C210                                     | OPTIONAL: 2.2µF± 10%; 100V; X7R; Ceramic Capacitor (1210)                          |          2 | TDK C3225X7R2A225K230AB       |
-|     30 | L202                                           | OPTIONAL: INDUCTOR, 15μH, 2.2A (4mm x 4mm)                                         |          1 | COILCRAFT XAL4040-153ME       |
-|     31 | C103, C109, C111, C125, C203, C209, C211, C225 | OPEN: Capacitor (0402)                                                             |          0 |                               |
-|     32 | C104, C124, C204, C224                         | OPEN: Capacitor (0603)                                                             |          0 |                               |
-|     33 | C105-C107, C110, C205, C207                    | OPEN: Capacitor (1210)                                                             |          0 |                               |
-|     34 | D101, D201                                     | OPEN: Diode (POWERDI-323)                                                          |          0 |                               |
-|     35 | L102                                           | OPEN: Inductor (4mm x 4mm)                                                         |          0 |                               |
-|     36 | R108, R208                                     | OPEN: Resistor (0603)                                                              |          0 |                               |
+| S.No | DESIGNATOR | DESCRIPTION | QUANTITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C101, C201 | 150pF±5%; 100V; C0G; Ceramic Capacitor (0402) | 2 | TDK C1005C0G2A151J050BA |
+| 2 | C102, C113, C202, C213 | 0.1µF±10%; 100V; X7R; Ceramic Capacitor (0603) | 4 | MURATA GRM188R72A104KA35 |
+| 3 | C108, C208 | 33uF±20%, 80V, Electrolytic capacitor | 2 | PANASONIC EEE-FK1K330P |
+| 4 | C112 | 4.7µF± 10%; 100V; X7R; Ceramic Capacitor (1206) | 1 | MURATA GRM31CZ72A475KE11 |
+| 5 | C114, C214 | 2.2µF± 10%; 10V; X7R; Ceramic Capacitor (0603) | 2 | MURATA GRM188R71A225KE15 |
+| 6 | C115, C215 | 5600pF± 10%; 25V; X7R; Ceramic Capacitor (0402) | 2 | MURATA GRM155R71E562KA01 |
+| 7 | C116, C118, C122, C216, C218, C222 | 0.1µF±10%; 16V; X7R; Ceramic Capacitor (0402) | 6 | MURATA GRM155R71C104KA88 |
+| 8 | C117, C217 | 47pF±5%; 50V; C0G; Ceramic Capacitor (0402) | 2 | MURATA GRM1555C1H470JA01 |
+| 9 | C119, C219 | 10nF±10%; 100V; X7R; Ceramic Capacitor (0603) | 2 | TDK C1608X7R2A103K080AA |
+| 10 | C120, C220 | 22µF± 20%; 25V; X7R; Ceramic Capacitor (1210) | 2 | MURATA GRM32ER71E226ME15 |
+| 11 | C123, C223 | 1µF± 10%; 16V; X7R; Ceramic Capacitor (0603) | 2 | TDK C1608X7R1C105K080AC |
+| 12 | C126, C226 | 0.47µF± 10%; 10V; X7R; Ceramic Capacitor (0402) | 2 | MURATA GRM155R71A474KE01 |
+| 13 | C212 | 2.2µF± 10%; 100V; X7R; Ceramic Capacitor (1210) | 1 | TDK C3225X7R2A225K230AB |
+| 14 | J101, J201 | 3-pin header (36-pin header 0.1' centers) | 2 | SULLINS PEC03SAAN |
+| 15 | L101 | Inductor, 22μH, 3.4A (5.3mm x 5.5mm) | 1 | COILCRAFT XEL5050-223ME |
+| 16 | L201 | Inductor, 10μH, 4.9A (5.3mm x 5.5mm) | 1 | COILCRAFT XEL5050-103ME |
+| 17 | R101, R201 | 3.32MΩ, ±1%, 1/10W, Resistor (0603) | 2 |  |
+| 18 | R102, R202 | 294kΩ, ±1%, 1/10W, Resistor (0603) | 2 |  |
+| 19 | R103 | 340kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 20 | R104 | 27.4kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 21 | R105, R205 | 10.5kΩ, ±1%, 1/16W, Resistor (0402) | 2 |  |
+| 22 | R106, R206 | 10kΩ, ±1%, 1/16W, Resistor (0402) | 2 |  |
+| 23 | R107, R207 | 0Ω, ±1%, 1/16W, Resistor (0805) | 2 |  |
+| 24 | R203 | 121kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 25 | R204 | 26.7kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 26 | U101 | High-Efficiency, Synchronous, Inverting Output DC-DC Converter (12 TDFN 3mm x 3mm) | 1 | MAXIM INTEGRATED MAX17577ATC+ |
+| 27 | U201 | High-Efficiency, Synchronous, Inverting Output DC-DC Converter (12 TDFN 3mm x 3mm) | 1 | MAXIM INTEGRATED MAX17578ATC+ |
+| 28 | SU101, SU201 | Jumper Socket (2.54mm) | 2 | SULLINS STC02SYAN |
+| 29 | C206, C210 | OPTIONAL: 2.2µF± 10%; 100V; X7R; Ceramic Capacitor (1210) | 2 | TDK C3225X7R2A225K230AB |
+| 30 | L202 | OPTIONAL: INDUCTOR, 15μH, 2.2A (4mm x 4mm) | 1 | COILCRAFT XAL4040-153ME |
+| 31 | C103, C109, C111, C125, C203, C209, C211, C225 | OPEN: Capacitor (0402) | 0 |  |
+| 32 | C104, C124, C204, C224 | OPEN: Capacitor (0603) | 0 |  |
+| 33 | C105-C107, C110, C205, C207 | OPEN: Capacitor (1210) | 0 |  |
+| 34 | D101, D201 | OPEN: Diode (POWERDI-323) | 0 |  |
+| 35 | L102 | OPEN: Inductor (4mm x 4mm) | 0 |  |
+| 36 | R108, R208 | OPEN: Resistor (0603) | 0 |  |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| JU101                  | Open                   |
-| JU201                  | Open                   |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU101 | Open |
+| JU201 | Open |
 
 │
 
@@ -378,9 +378,9 @@ MAX17577EVKIT# and MAX17578EVKIT# EV Kits Component Placement Guide-Bottom Silks
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

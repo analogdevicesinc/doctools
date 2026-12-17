@@ -5,17 +5,17 @@ The MAX1565 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                                  |
-|------------------------|-------|----------------------------------------------------------------------------------------------|
-| C1                     |     1 | 6800pF, 25V X7R ceramic capacitor (0402) Murata GRP155R71E682K or equivalent                 |
-| C2                     |     1 | 3300pF, 50V X7R ceramic capacitor (0402) Murata GRP155R71H332K or equivalent                 |
-| C3                     |     1 | 0.01µF, 25V X7R ceramic capacitor (0402) Murata GRP155R71E103K or equivalent                 |
-| C4, C5                 |     2 | 1000pF, 50V X7R ceramic capacitors (0402) Murata GRP155R71H102K or equivalent                |
-| C6A, C6B               |     2 | 10µF, 10V X5R ceramic capacitors (1210) Taiyo Yuden LMK325BJ106MN or equivalent              |
-| C7, C8                 |     2 | 1µF, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K or equivalent                      |
-| C9, C10, C17, C18, C19 |     5 | 10µF, 6.3V X5R ceramic capacitors (0805) Panasonic ECJ2FB0J106M or Taiyo Yuden JMK212BJ106MG |
-| C11                    |     1 | 47µF, 6.3V X5R ceramic capacitor (1812) Taiyo Yuden JMK432BJ476MM                            |
-| C12                    |     1 | 0.1µF, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104MA or equivalent              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 6800pF, 25V X7R ceramic capacitor (0402) Murata GRP155R71E682K or equivalent |
+| C2 | 1 | 3300pF, 50V X7R ceramic capacitor (0402) Murata GRP155R71H332K or equivalent |
+| C3 | 1 | 0.01µF, 25V X7R ceramic capacitor (0402) Murata GRP155R71E103K or equivalent |
+| C4, C5 | 2 | 1000pF, 50V X7R ceramic capacitors (0402) Murata GRP155R71H102K or equivalent |
+| C6A, C6B | 2 | 10µF, 10V X5R ceramic capacitors (1210) Taiyo Yuden LMK325BJ106MN or equivalent |
+| C7, C8 | 2 | 1µF, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K or equivalent |
+| C9, C10, C17, C18, C19 | 5 | 10µF, 6.3V X5R ceramic capacitors (0805) Panasonic ECJ2FB0J106M or Taiyo Yuden JMK212BJ106MG |
+| C11 | 1 | 47µF, 6.3V X5R ceramic capacitor (1812) Taiyo Yuden JMK432BJ476MM |
+| C12 | 1 | 0.1µF, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104MA or equivalent |
 
 - ♦ 95% Efficiency
 - ♦ 1.5V to 3.6V Input Voltage Range
@@ -32,8 +32,8 @@ The MAX1565 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | IC PACKAGE            |
-|--------------|--------------------|-----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1565EVKIT | -40 ° C to +85 ° C | 32 Thin QFN 5mm ✕ 5mm |
 
 ## Quick Start
@@ -63,61 +63,61 @@ Maxim Integrated Products 1
 
 ## MAX1565 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C13           |     1 | 1µF, 35V X5R ceramic capacitor (1206) Taiyo Yuden GMK316BJ105ML                      |
-| C14           |     1 | 100pF, 50V C0G ceramic capacitor (0402) Murata GRM36C0G101K050AD or equivalent       |
-| C15           |     0 | 1000pF ceramic capacitor (0402), not installed                                       |
-| C16           |     0 | Not installed (0805)                                                                 |
-| D1, D3, D5    |     3 | 500mA Schottky diodes (SOD-123) Central CMHSH5-2L or International Rectifier MBR0520 |
-| D2            |     1 | 60V, 1A Schottky diode (SOD-123F) Central CMMSH1-60                                  |
-| D4            |     1 | 40V, 500mA Schottky diode (SOD-123) Central CMHSH5-4                                 |
-| D6            |     0 | Not installed (SOD-123)                                                              |
-| D7-D10        |     0 | Not installed, surface-mount LEDs                                                    |
-| JU1-JU8       |     8 | 3-pin headers                                                                        |
-| JU9           |     0 | Not installed, PC board short                                                        |
-| L1            |     1 | 3.3µH inductor Sumida CDRH6D38-3R3                                                   |
-| L2            |     1 | 4.2µH inductor Sumida CDRH5D28-4R2                                                   |
-| L3            |     1 | 2µH inductor TOKO A918CY-2R0M                                                        |
-| L4            |     1 | 1.4µH inductor Sumida CDR43-1R4 or TOKO A918CY-1R5M                                  |
-| L5            |     0 | Not installed                                                                        |
-| N1            |     1 | N-channel MOSFET (6-pin SOT) Fairchild FDC637AN or International Rectifier IRLMS2002 |
-| N2, N3        |     2 | N-channel MOSFETs (SOT23) Fairchild FDN337N                                          |
-| N4            |     0 | Not installed (SOT23)                                                                |
-| R1            |     1 | 46.4k Ω ± 1% resistor (0603)                                                         |
-| R2            |     1 | 26.1k Ω ± 1% resistor (0603)                                                         |
-| R3            |     1 | 8.2k Ω ± 5% resistor (0603)                                                          |
-| R4, R5        |     2 | 10k Ω ± 5% resistors (0603)                                                          |
-| R6, R10, R12  |     0 | Not installed, PC board shorts (0603)                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 1µF, 35V X5R ceramic capacitor (1206) Taiyo Yuden GMK316BJ105ML |
+| C14 | 1 | 100pF, 50V C0G ceramic capacitor (0402) Murata GRM36C0G101K050AD or equivalent |
+| C15 | 0 | 1000pF ceramic capacitor (0402), not installed |
+| C16 | 0 | Not installed (0805) |
+| D1, D3, D5 | 3 | 500mA Schottky diodes (SOD-123) Central CMHSH5-2L or International Rectifier MBR0520 |
+| D2 | 1 | 60V, 1A Schottky diode (SOD-123F) Central CMMSH1-60 |
+| D4 | 1 | 40V, 500mA Schottky diode (SOD-123) Central CMHSH5-4 |
+| D6 | 0 | Not installed (SOD-123) |
+| D7-D10 | 0 | Not installed, surface-mount LEDs |
+| JU1-JU8 | 8 | 3-pin headers |
+| JU9 | 0 | Not installed, PC board short |
+| L1 | 1 | 3.3µH inductor Sumida CDRH6D38-3R3 |
+| L2 | 1 | 4.2µH inductor Sumida CDRH5D28-4R2 |
+| L3 | 1 | 2µH inductor TOKO A918CY-2R0M |
+| L4 | 1 | 1.4µH inductor Sumida CDR43-1R4 or TOKO A918CY-1R5M |
+| L5 | 0 | Not installed |
+| N1 | 1 | N-channel MOSFET (6-pin SOT) Fairchild FDC637AN or International Rectifier IRLMS2002 |
+| N2, N3 | 2 | N-channel MOSFETs (SOT23) Fairchild FDN337N |
+| N4 | 0 | Not installed (SOT23) |
+| R1 | 1 | 46.4k Ω ± 1% resistor (0603) |
+| R2 | 1 | 26.1k Ω ± 1% resistor (0603) |
+| R3 | 1 | 8.2k Ω ± 5% resistor (0603) |
+| R4, R5 | 2 | 10k Ω ± 5% resistors (0603) |
+| R6, R10, R12 | 0 | Not installed, PC board shorts (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION            |   QTY | DESCRIPTION                                            |
-|------------------------|-------|--------------------------------------------------------|
-| R7, R11, R13, R17, R18 |     0 | Not installed (0603)                                   |
-| R8                     |     1 | 1M Ω ± 1% resistor (0603)                              |
-| R9                     |     1 | 90.9k Ω ± 1% resistor (0603)                           |
-| R14                    |     1 | 51k Ω ± 5% resistor (0603)                             |
-| R15                    |     1 | 2.2k Ω ± 5% resistor (0603)                            |
-| R16                    |     0 | 10k Ω ± 5% resistor (0603), not installed              |
-| R19                    |     1 | 36.5k Ω ± 1% resistor (0603)                           |
-| R20                    |     1 | 33 Ω ± 5% resistor (0603)                              |
-| T1                     |     1 | Transformer Sumida CLQ72 type, sample number 6333-T507 |
-| U1                     |     1 | MAX1565ETJ (32-pin thin QFN 5mm x 5mm)                 |
-| U2                     |     0 | Not installed (8-pin SOT23), MAX1801                   |
-| -                      |     8 | Shunts                                                 |
-| -                      |     1 | MAX1565ETJ EV kit PC board                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7, R11, R13, R17, R18 | 0 | Not installed (0603) |
+| R8 | 1 | 1M Ω ± 1% resistor (0603) |
+| R9 | 1 | 90.9k Ω ± 1% resistor (0603) |
+| R14 | 1 | 51k Ω ± 5% resistor (0603) |
+| R15 | 1 | 2.2k Ω ± 5% resistor (0603) |
+| R16 | 0 | 10k Ω ± 5% resistor (0603), not installed |
+| R19 | 1 | 36.5k Ω ± 1% resistor (0603) |
+| R20 | 1 | 33 Ω ± 5% resistor (0603) |
+| T1 | 1 | Transformer Sumida CLQ72 type, sample number 6333-T507 |
+| U1 | 1 | MAX1565ETJ (32-pin thin QFN 5mm x 5mm) |
+| U2 | 0 | Not installed (8-pin SOT23), MAX1801 |
+| - | 8 | Shunts |
+| - | 1 | MAX1565ETJ EV kit PC board |
 
 ## Table 1. Output Voltages and Maximum Currents
 
-| OUTPUT             | VOLTAGE (V)   | MAXIMUM CURRENT (mA)   |
-|--------------------|---------------|------------------------|
-| OUTSU              | 3.35          | 500 (Note 1)           |
-| OUTSD              | 1.5           | 350                    |
-| OUT1               | 5             | 500                    |
-| LEDOUT+ to LEDOUT- | 16 (Note 2)   | 15                     |
-| OUT3A              | 15            | 20                     |
-| OUT3B              | -7.5 (Note 3) | 30                     |
+| OUTPUT | VOLTAGE (V) | MAXIMUM CURRENT (mA) |
+| - | - | - |
+| OUTSU | 3.35 | 500 (Note 1) |
+| OUTSD | 1.5 | 350 |
+| OUT1 | 5 | 500 |
+| LEDOUT+ to LEDOUT- | 16 (Note 2) | 15 |
+| OUT3A | 15 | 20 |
+| OUT3B | -7.5 (Note 3) | 30 |
 
 Note 1: If both OUTSU and OUTSD are operating, subtract half the OUTSD load current from the maximum load capability of OUTSU.
 
@@ -163,16 +163,16 @@ OUT3A and OUT3B provide the voltages necessary for CCD bias. OUT3A is +15V, and 
 
 ## Table 2. Jumper Functions
 
-| JUMPER   | PINS 1 AND 2              | PINS 2 AND 3        |
-|----------|---------------------------|---------------------|
-| JU1      | All outputs are shut down | OUTSU enabled       |
-| JU2      | OUTSD shut down           | OUTSD enabled       |
-| JU3      | OUT1 shut down            | OUT1 enabled        |
-| JU4      | LEDOUT shut down          | LEDOUT enabled      |
-| JU5      | OUT3A/OUT3B shut down     | OUT3A/OUT3B enabled |
-| JU6      | OUT1 set to 5V            | OUT1 adjustable     |
-| JU7      | OUTSD set to 1.5V         | OUTSD adjustable    |
-| JU8      | OUTSU set to 3.35V        | OUTSU adjustable    |
+| JUMPER | PINS 1 AND 2 | PINS 2 AND 3 |
+| - | - | - |
+| JU1 | All outputs are shut down | OUTSU enabled |
+| JU2 | OUTSD shut down | OUTSD enabled |
+| JU3 | OUT1 shut down | OUT1 enabled |
+| JU4 | LEDOUT shut down | LEDOUT enabled |
+| JU5 | OUT3A/OUT3B shut down | OUT3A/OUT3B enabled |
+| JU6 | OUT1 set to 5V | OUT1 adjustable |
+| JU7 | OUTSD set to 1.5V | OUTSD adjustable |
+| JU8 | OUTSU set to 3.35V | OUTSU adjustable |
 
 load of 5mA (min) is required on OUT3B to maintain regulation at -7.5V. To enable OUT3A/OUT3B, short pins 2 and 3 of JU5. To turn off these outputs, short pins 1 and 2 of JU5.
 
@@ -282,18 +282,18 @@ A custom flyback transformer is used to generate outputs OUT3A and OUT3B. To cha
 
 Table 3. Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
-| Fairchild Semiconductor | -            | www.fairchildsemi.com |
-| International Rectifier | 310-322-3331 | www.irf.com           |
-| Kamaya                  | 260-489-1533 | www.kamaya.com        |
-| Murata                  | 814-237-1431 | www.murata.com        |
-| Panasonic               | 714-373-7939 | www.panasonic.com     |
-| Sumida                  | 847-956-0666 | www.sumida.com        |
-| Taiyo Yuden             | 408-573-4150 | www.t-yuden.com       |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
-| TOKO                    | 847-297-0070 | www.toko.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | - | www.fairchildsemi.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Sumida | 847-956-0666 | www.sumida.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.toko.com |
 
 Note: Indicate that you are using the MAX1565 when contacting these component suppliers.
 

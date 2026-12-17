@@ -38,8 +38,8 @@ Evaluates: MAX35104
 
 ## MAX35104 EV Kit Files
 
-| FILE                      | DECRIPTION          |
-|---------------------------|---------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX35104EVKitSoftware.exe | Application Program |
 
 ## Quick Start
@@ -210,12 +210,12 @@ Select the desired Calibration  Configuration .  The Timing Options group box de
 
 ## Table 1. Event Timing Mode (Data Reads)
 
-| INTERRUPT STATUS BIT SET   | RESULTING DATA READ TABLE ENTRY                                                                                                                                                                      |
-|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TOF                        | Add row to: Time of Flight - End of Measurements Data (Continuous Interrupt Mode). Read Up Average, Down Average, and TOF_Diff data from the device. Also, read RTC data from device for Time Stamp. |
-| Temperature                | Add row to: Temperature - End of Measurements Data (Continuous Interrupt Mode). Read Temperature Ports results data from the device. Also, read RTC data from the device for Time Stamp.             |
-| TOF EVTMG                  | Add row to: Time of Flight - End of Sequence Data. Read TOF_Diff Average and TOF Range data from the device. Also, read RTC data from the device for Time Stamp.                                     |
-| Temperature EVTMG          | Add row to: Temperature - End of Sequence Data. Read Temperature Average Ports results data from the device. Also, read RTC data from the device for Time Stamp.                                     |
+| INTERRUPT STATUS BIT SET | RESULTING DATA READ TABLE ENTRY |
+| - | - |
+| TOF | Add row to: Time of Flight - End of Measurements Data (Continuous Interrupt Mode). Read Up Average, Down Average, and TOF_Diff data from the device. Also, read RTC data from device for Time Stamp. |
+| Temperature | Add row to: Temperature - End of Measurements Data (Continuous Interrupt Mode). Read Temperature Ports results data from the device. Also, read RTC data from the device for Time Stamp. |
+| TOF EVTMG | Add row to: Time of Flight - End of Sequence Data. Read TOF_Diff Average and TOF Range data from the device. Also, read RTC data from the device for Time Stamp. |
+| Temperature EVTMG | Add row to: Temperature - End of Sequence Data. Read Temperature Average Ports results data from the device. Also, read RTC data from the device for Time Stamp. |
 
 │
 
@@ -285,11 +285,11 @@ Figure 8. MAX35104 EV Kit Block Diagram
 
 ## Table 2. Description of Solder Bridges
 
-| SOLDER BRIDGE   | DESCRIPTION                                                                               |
-|-----------------|-------------------------------------------------------------------------------------------|
-| J11             | Connection between the D4 LED and ground. Removing the solder bridge disables the D4 LED. |
-| J38             | Connection between the D5 LED and ground. Removing the solder bridge disables the D5 LED. |
-| J42             | Connection between the D2 LED and supply. Removing the solder bridge disables the D2 LED. |
+| SOLDER BRIDGE | DESCRIPTION |
+| - | - |
+| J11 | Connection between the D4 LED and ground. Removing the solder bridge disables the D4 LED. |
+| J38 | Connection between the D5 LED and ground. Removing the solder bridge disables the D5 LED. |
+| J42 | Connection between the D2 LED and supply. Removing the solder bridge disables the D2 LED. |
 
 │
 
@@ -297,32 +297,32 @@ Figure 8. MAX35104 EV Kit Block Diagram
 
 Table 3. Description of PCB Connectors
 
-| CONNECTOR   | DESCRIPTION                                                                                                                                                                                 |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J2          | Ground banana-jack connection. When powering the EV kit using an external supply, use this connection for ground. Connection can also be used to ground the spool body to the EV kit board. |
-| J3          | VCC banana-jack connection. When powering the EV kit using an external supply, use this connection to provide the bias for the VCC supply traces.                                           |
-| J30         | Downstream piezoelectric transducer connection.                                                                                                                                             |
-| J27         | Upstream piezoelectric transducer connection.                                                                                                                                               |
-| J20         | Mini-USB connection. Provides communications and optional power from the PC to the IC.                                                                                                      |
-| J6          | RTD terminal-block connections. Insert bare-wire connections of the RTDs into the terminal block and secure by tightening the screws with a Phillips head screwdriver.                      |
-| J7          | CIP/CIN. If the AFE is bypassed, these pins must be connected to the RXP/RXN pins on J9. Otherwise, these pins can sample the received signal at various points in the signal path.         |
-| J9          | RXP/RXN. If the AFE is bypassed these pins express the signal received from the selected transducer.                                                                                        |
-| S3          | Socket for 8-channel DIP switch. DIP switch can be removed from the socket if the USB-to-SPI circuit is no longer desired. This allows the EV kit to be snapped along the scored line.      |
+| CONNECTOR | DESCRIPTION |
+| - | - |
+| J2 | Ground banana-jack connection. When powering the EV kit using an external supply, use this connection for ground. Connection can also be used to ground the spool body to the EV kit board. |
+| J3 | VCC banana-jack connection. When powering the EV kit using an external supply, use this connection to provide the bias for the VCC supply traces. |
+| J30 | Downstream piezoelectric transducer connection. |
+| J27 | Upstream piezoelectric transducer connection. |
+| J20 | Mini-USB connection. Provides communications and optional power from the PC to the IC. |
+| J6 | RTD terminal-block connections. Insert bare-wire connections of the RTDs into the terminal block and secure by tightening the screws with a Phillips head screwdriver. |
+| J7 | CIP/CIN. If the AFE is bypassed, these pins must be connected to the RXP/RXN pins on J9. Otherwise, these pins can sample the received signal at various points in the signal path. |
+| J9 | RXP/RXN. If the AFE is bypassed these pins express the signal received from the selected transducer. |
+| S3 | Socket for 8-channel DIP switch. DIP switch can be removed from the socket if the USB-to-SPI circuit is no longer desired. This allows the EV kit to be snapped along the scored line. |
 
 Above references are shown in Figure 8.
 
 ## Table 4. Description of Jumpers
 
-| JUMPER                         | JUMPER POSITION   | DESCRIPTION                                                                                                                                                                                                                                                   |
-|--------------------------------|-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1 (GROUND)                    | Shorted           | To use the USB-to-SPI translator circuit and the IC, they must share common ground. This jumper connects the ground planes across the scoring of the two halves of the PCB.                                                                                   |
-| J1 (GROUND)                    | Not shorted       | Isolates the grounds from the USB-to-SPI translator circuit and the IC.                                                                                                                                                                                       |
-| J4 (USB POWER)                 | Shorted           | To run the EV kit solely on USB power, this jumper must be populated. This jumper connects the 3.3V USB regulated supply to the USB-to-SPI translator circuit (VPIC) supply.                                                                                  |
-| J4 (USB POWER)                 | Not shorted       | USB power is not used to generate the supplies for the USB-to-SPI translator circuit (VPIC) or the IC (VCC, VDUT). External power must be applied to the banana jacks.                                                                                        |
-| J5 (VPIC SUPPLY to VCC SUPPLY) | Shorted           | To run the EV kit solely on USB power, this jumper must be populated. This jumper connects the USB-to-SPI translator circuit (VPIC) supply to the IC (VCC, VDUT) supplies. This jumper connects the supplies across the scoring of the two halves of the PCB. |
-| J5 (VPIC SUPPLY to VCC SUPPLY) | Not shorted       | This configuration allows the use an external SPI master or the ability to power the USB-to-SPI translator circuit (VPIC) from a different supply than the IC (VCC, VDUT).                                                                                    |
-| J8 (Series Current Sense)      | Shorted           | Connects either the banana-jack-powered or USB-powered VCC supply to the device under test.                                                                                                                                                                   |
-| J8 (Series Current Sense)      | Not shorted       | Allows a series ammeter to be inserted into the device under test's supply for current consumption measurements                                                                                                                                               |
+| JUMPER | JUMPER POSITION | DESCRIPTION |
+| - | - | - |
+| J1 (GROUND) | Shorted | To use the USB-to-SPI translator circuit and the IC, they must share common ground. This jumper connects the ground planes across the scoring of the two halves of the PCB. |
+| J1 (GROUND) | Not shorted | Isolates the grounds from the USB-to-SPI translator circuit and the IC. |
+| J4 (USB POWER) | Shorted | To run the EV kit solely on USB power, this jumper must be populated. This jumper connects the 3.3V USB regulated supply to the USB-to-SPI translator circuit (VPIC) supply. |
+| J4 (USB POWER) | Not shorted | USB power is not used to generate the supplies for the USB-to-SPI translator circuit (VPIC) or the IC (VCC, VDUT). External power must be applied to the banana jacks. |
+| J5 (VPIC SUPPLY to VCC SUPPLY) | Shorted | To run the EV kit solely on USB power, this jumper must be populated. This jumper connects the USB-to-SPI translator circuit (VPIC) supply to the IC (VCC, VDUT) supplies. This jumper connects the supplies across the scoring of the two halves of the PCB. |
+| J5 (VPIC SUPPLY to VCC SUPPLY) | Not shorted | This configuration allows the use an external SPI master or the ability to power the USB-to-SPI translator circuit (VPIC) from a different supply than the IC (VCC, VDUT). |
+| J8 (Series Current Sense) | Shorted | Connects either the banana-jack-powered or USB-powered VCC supply to the device under test. |
+| J8 (Series Current Sense) | Not shorted | Allows a series ammeter to be inserted into the device under test's supply for current consumption measurements |
 
 Above references are shown in Figure 8.
 
@@ -332,25 +332,25 @@ Evaluates: MAX35104
 
 Table 5. Description of Momentary Switches
 
-| SWITCH           | POSITION               | DESCRIPTION                                                                                                   |
-|------------------|------------------------|---------------------------------------------------------------------------------------------------------------|
-| S1 (Case Switch) | Pressed (Active)       | The CSW (case switch) input of the IC connected to the VCC supply. This input is active high.                 |
+| SWITCH | POSITION | DESCRIPTION |
+| - | - | - |
+| S1 (Case Switch) | Pressed (Active) | The CSW (case switch) input of the IC connected to the VCC supply. This input is active high. |
 | S1 (Case Switch) | Not pressed (Inactive) | The CSW (case switch) input of the IC connected to ground through a 10kΩ pulldown. This input is active high. |
-| S2 ( RESET )     | Pressed (Active)       | The RESET input of the IC connected to ground. This input is active low.                                      |
-| S2 ( RESET )     | Not pressed (Inactive) | The RESET input of the IC connected to the VCC supply through a 10kΩ pullup. This input is active low.        |
+| S2 ( RESET ) | Pressed (Active) | The RESET input of the IC connected to ground. This input is active low. |
+| S2 ( RESET ) | Not pressed (Inactive) | The RESET input of the IC connected to the VCC supply through a 10kΩ pullup. This input is active low. |
 
 Above references are shown in Figure 8.
 
 Table 6. Description of LEDs
 
-| LED         | COLOR   | DESCRIPTION                                                                                                                                               |
-|-------------|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| D2 (COM)    | Green   | Noninitialized Flashing: USB-to-SPI microcontroller active but not initialized by the software; once hardware is initialized by software, LED is disabled |
-| D2 (COM)    | Red     | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received                                |
-| D4          | Red     | INT PIN: LED is illuminated when the interrupt pin is active (logic low)                                                                                  |
-| D5          | Red     | WDO PIN: LED is illuminated when the watchdog device pin is active (logic low)                                                                            |
-| D20 (POWER) | Green   | USB Power: USB 5V power supply is on                                                                                                                      |
-| D20 (POWER) | Red     | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit                                                               |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D2 (COM) | Green | Noninitialized Flashing: USB-to-SPI microcontroller active but not initialized by the software; once hardware is initialized by software, LED is disabled |
+| D2 (COM) | Red | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received |
+| D4 | Red | INT PIN: LED is illuminated when the interrupt pin is active (logic low) |
+| D5 | Red | WDO PIN: LED is illuminated when the watchdog device pin is active (logic low) |
+| D20 (POWER) | Green | USB Power: USB 5V power supply is on |
+| D20 (POWER) | Red | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit |
 
 Above references are shown in Figure 8.
 
@@ -368,90 +368,90 @@ All efforts have been made to ensure that each EV kit works on the first try, ri
 
 ## Table 7. Troubleshooting
 
-| SYMPTOM                                         | CHECK                                                  | SOLUTION                                                                                                                                                                                                                                                                                                                                                               |
-|-------------------------------------------------|--------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI indicates: Hardware not found               | Is the D20 LED red?                                    | If yes, then the electronic fuse (U21) is in a fault state. Inspect for electrical shorts on the PCB and ensure that the PCB is not sitting on a conductive surface. The board must be power cycled once the LED is red.                                                                                                                                               |
-| GUI indicates: Hardware not found               | Does the D2 LED stop flashing when the GUI is running? | If not, then exit the GUI and try running it again. If D2 is still flashing, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message that states the hardware is ready to use. Run the GUI again. If D2 is still flashing, unplug the USB cable and reboot the PC. Connect the USB cable and open the GUI. |
-| GUI indicates: Hardware not found               | Are any of the LEDs illuminated?                       | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port.                                                                                                                                                                                                                                                         |
-| Data is not being read properly from the device | DIP switch S3                                          | Verify that all S3 DIP switches are in the on position. Verify that the S3 DIP switch is seated properly in its socket. Check continuity of the signals across the DIP switch. If the DIP switch is damaged, signals may need to be hard jumpered across the PCB score line.                                                                                           |
-| Data is not being read properly from the device | Common ground                                          | Verify that there is common-ground references between the USB-to- SPI circuitry and the IC's circuitry. This is accomplished with the J1 jumper.                                                                                                                                                                                                                       |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI indicates: Hardware not found | Is the D20 LED red? | If yes, then the electronic fuse (U21) is in a fault state. Inspect for electrical shorts on the PCB and ensure that the PCB is not sitting on a conductive surface. The board must be power cycled once the LED is red. |
+| GUI indicates: Hardware not found | Does the D2 LED stop flashing when the GUI is running? | If not, then exit the GUI and try running it again. If D2 is still flashing, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message that states the hardware is ready to use. Run the GUI again. If D2 is still flashing, unplug the USB cable and reboot the PC. Connect the USB cable and open the GUI. |
+| GUI indicates: Hardware not found | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port. |
+| Data is not being read properly from the device | DIP switch S3 | Verify that all S3 DIP switches are in the on position. Verify that the S3 DIP switch is seated properly in its socket. Check continuity of the signals across the DIP switch. If the DIP switch is damaged, signals may need to be hard jumpered across the PCB score line. |
+| Data is not being read properly from the device | Common ground | Verify that there is common-ground references between the USB-to- SPI circuitry and the IC's circuitry. This is accomplished with the J1 jumper. |
 
 Evaluates: MAX35104
 
 ## MAX35104 EV Kit Bill of Materials
 
-| DESIGNATION                                                                                                                                                                             |   QTY | DESCRIPTION                                                           |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------|
-| 3.3V, 5V, VCC, VDUT, VPIC                                                                                                                                                               |     5 | Red test points Keystone 5010                                         |
-| 32k IN, 32KOUT, CE, CEx, CMPOUT, COMP, CSIN, CSW, DIN, DOUT, FETD, FETG, FETS, INT, INTx, MISO, MOSI, RST, RSTx, SCK (x2), T1, T2, TC, TXDNP, TX-UPN, TX_ UPP, VP, VPR, VSSW, WDO, WDOx |    29 | White test points Keystone 5012                                       |
-| C1, C9, C16, C20, C28, C29, C35                                                                                                                                                         |     0 | Do not populate                                                       |
-| C5, C6, C7, C21, C24                                                                                                                                                                    |     5 | 0.1μF, X7R ceramic capacitors (0603)                                  |
-| C11                                                                                                                                                                                     |     1 | 22μF, X7R ceramic capacitors (0805)                                   |
-| C18, C22, C37                                                                                                                                                                           |     3 | 1μF, X7R ceramic capacitors (0603)                                    |
-| C12, C61                                                                                                                                                                                |     2 | 1μF, X7R ceramic capacitors (0805)                                    |
-| C13                                                                                                                                                                                     |     1 | 2.2μF, X7R ceramic capacitor (0805)                                   |
-| C63, C64                                                                                                                                                                                |     2 | 12pF, X7R ceramic capacitors (0805)                                   |
-| C2                                                                                                                                                                                      |     1 | 0.1μF ±1%, 30ppm, C0G ceramic capacitor (1206) KEMET C1206C104F3GACTU |
-| C14, C58, C60                                                                                                                                                                           |     3 | 0.1μF X7R ceramic capacitors (0805)                                   |
-| C3, C4, C15, C17                                                                                                                                                                        |     4 | 12pF ±1%C0G ceramic capacitors (0603)                                 |
-| C25                                                                                                                                                                                     |     1 | 470pF ±5% C0G ceramic capacitor (0603)                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| 3.3V, 5V, VCC, VDUT, VPIC | 5 | Red test points Keystone 5010 |
+| 32k IN, 32KOUT, CE, CEx, CMPOUT, COMP, CSIN, CSW, DIN, DOUT, FETD, FETG, FETS, INT, INTx, MISO, MOSI, RST, RSTx, SCK (x2), T1, T2, TC, TXDNP, TX-UPN, TX_ UPP, VP, VPR, VSSW, WDO, WDOx | 29 | White test points Keystone 5012 |
+| C1, C9, C16, C20, C28, C29, C35 | 0 | Do not populate |
+| C5, C6, C7, C21, C24 | 5 | 0.1μF, X7R ceramic capacitors (0603) |
+| C11 | 1 | 22μF, X7R ceramic capacitors (0805) |
+| C18, C22, C37 | 3 | 1μF, X7R ceramic capacitors (0603) |
+| C12, C61 | 2 | 1μF, X7R ceramic capacitors (0805) |
+| C13 | 1 | 2.2μF, X7R ceramic capacitor (0805) |
+| C63, C64 | 2 | 12pF, X7R ceramic capacitors (0805) |
+| C2 | 1 | 0.1μF ±1%, 30ppm, C0G ceramic capacitor (1206) KEMET C1206C104F3GACTU |
+| C14, C58, C60 | 3 | 0.1μF X7R ceramic capacitors (0805) |
+| C3, C4, C15, C17 | 4 | 12pF ±1%C0G ceramic capacitors (0603) |
+| C25 | 1 | 470pF ±5% C0G ceramic capacitor (0603) |
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                         |
-|------------------------------|-------|-----------------------------------------------------|
-| C8                           |     1 | 22μF 6.3V 20% SMT capacitor (1206)                  |
-| C10                          |     1 | 100μF electrolytic capacitor                        |
-| C23                          |     1 | 0.22μF, X5R ceramic capacitor (0603)                |
-| C36, C51, C53, C55, C57, C62 |     6 | 10μF, X7R ceramic capacitors (0805)                 |
-| C26, C54                     |     2 | 0.01μF, X7R ceramic capacitor (0805)                |
-| C19                          |     1 | 100pF, X7R ceramic capacitor (0603)                 |
-| D1                           |     1 | Schottky diode ROHM semi RB168M-40TR                |
-| D2, D20                      |     2 | Red/green dual LEDs KingbrightAPHB M2012SURKCGKC    |
-| D3                           |     1 | Schottky diode ROHM Semi RB060M-30TR                |
-| D4, D5                       |     2 | Red LEDs (1206) Kingbright APTR3216EC               |
-| GND                          |     8 | Black test points Keystone 5011                     |
-| J1, J4, J5, J8               |     4 | 2-pin, single-row headers 3M 961102-6404-AR         |
-| J2                           |     1 | Black banana socket Deltron 571-0100                |
-| J3                           |     1 | Red banana socket Deltron 571-0200                  |
-| J10                          |     0 | Do not populate, 2-pin header                       |
-| J20                          |     1 | 5-pin mini-USB connector, female, Molex 54819-0519  |
-| J11, J28, J32, J37, J38, J42 |     6 | Solder bridges                                      |
-| L1                           |     1 | 10μH ferrite inductor (0805)                        |
-| L2                           |     1 | 24mΩ 30% 2.9A inductor, 7x7mm                       |
-| J6, J7, J9, J27, J30         |     5 | 2-position screw terminal Phoenix Contact 1984617   |
-| Q1                           |     1 | MOSFET, N-channel, 60V 2.7A Infineon IRLML0060TRPBF |
-| R5                           |     1 | 1kΩ, 25ppm/°C, 0.1% resistor Panasonic ERA-6YEB102V |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 22μF 6.3V 20% SMT capacitor (1206) |
+| C10 | 1 | 100μF electrolytic capacitor |
+| C23 | 1 | 0.22μF, X5R ceramic capacitor (0603) |
+| C36, C51, C53, C55, C57, C62 | 6 | 10μF, X7R ceramic capacitors (0805) |
+| C26, C54 | 2 | 0.01μF, X7R ceramic capacitor (0805) |
+| C19 | 1 | 100pF, X7R ceramic capacitor (0603) |
+| D1 | 1 | Schottky diode ROHM semi RB168M-40TR |
+| D2, D20 | 2 | Red/green dual LEDs KingbrightAPHB M2012SURKCGKC |
+| D3 | 1 | Schottky diode ROHM Semi RB060M-30TR |
+| D4, D5 | 2 | Red LEDs (1206) Kingbright APTR3216EC |
+| GND | 8 | Black test points Keystone 5011 |
+| J1, J4, J5, J8 | 4 | 2-pin, single-row headers 3M 961102-6404-AR |
+| J2 | 1 | Black banana socket Deltron 571-0100 |
+| J3 | 1 | Red banana socket Deltron 571-0200 |
+| J10 | 0 | Do not populate, 2-pin header |
+| J20 | 1 | 5-pin mini-USB connector, female, Molex 54819-0519 |
+| J11, J28, J32, J37, J38, J42 | 6 | Solder bridges |
+| L1 | 1 | 10μH ferrite inductor (0805) |
+| L2 | 1 | 24mΩ 30% 2.9A inductor, 7x7mm |
+| J6, J7, J9, J27, J30 | 5 | 2-position screw terminal Phoenix Contact 1984617 |
+| Q1 | 1 | MOSFET, N-channel, 60V 2.7A Infineon IRLML0060TRPBF |
+| R5 | 1 | 1kΩ, 25ppm/°C, 0.1% resistor Panasonic ERA-6YEB102V |
 
 ## MAX35104 EV Kit Bill of Materials (continued)
 
 * EP = Exposed pad.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                |
-|--------------------------|-------|------------------------------------------------------------|
-| R14                      |     1 | 750mΩ 0.4W 1% current sense resistor (0805)                |
-| R1, R6, R7, R8, R56, R62 |     6 | 10kΩ ±1% resistors (0805)                                  |
-| R17, R19, R60, R61       |     4 | 330Ω ±1% resistors (0805)                                  |
-| R12, R16                 |     2 | 0Ω resistors (0805)                                        |
-| R51, R54                 |     2 | 560Ω ±1% resistors (0805)                                  |
-| R53                      |     1 | 56kΩ ±1% resistor (0805)                                   |
-| R55                      |     1 | 45.3kΩ ±1% resistor (0805)                                 |
-| R57                      |     1 | 2.2kΩ ±1% resistor (0805)                                  |
-| R15                      |     1 | 22kΩ ±1% resistor (0805)                                   |
-| R13                      |     1 | 100Ω ±1% resistor (0805)                                   |
-| S1, S2                   |     2 | Single-pole pushbutton switches C&K SR221G LFS             |
-| S3                       |     1 | 100-mil socket for DIP switch 3M 929984-01-08-RK           |
-| U1                       |     1 | Time-to-digital converter (40 TQFP-EP*) Maxim MAX35104ETL+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R14 | 1 | 750mΩ 0.4W 1% current sense resistor (0805) |
+| R1, R6, R7, R8, R56, R62 | 6 | 10kΩ ±1% resistors (0805) |
+| R17, R19, R60, R61 | 4 | 330Ω ±1% resistors (0805) |
+| R12, R16 | 2 | 0Ω resistors (0805) |
+| R51, R54 | 2 | 560Ω ±1% resistors (0805) |
+| R53 | 1 | 56kΩ ±1% resistor (0805) |
+| R55 | 1 | 45.3kΩ ±1% resistor (0805) |
+| R57 | 1 | 2.2kΩ ±1% resistor (0805) |
+| R15 | 1 | 22kΩ ±1% resistor (0805) |
+| R13 | 1 | 100Ω ±1% resistor (0805) |
+| S1, S2 | 2 | Single-pole pushbutton switches C&K SR221G LFS |
+| S3 | 1 | 100-mil socket for DIP switch 3M 929984-01-08-RK |
+| U1 | 1 | Time-to-digital converter (40 TQFP-EP*) Maxim MAX35104ETL+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| U2            |     1 | Microcontroller (28 SO) Microchip PIC32MX250F128B-I/ SO         |
-| U21           |     1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+ |
-| U22           |     1 | 500mALDO regulator (8 TDFN-EP*) Maxim MAX8902BATA+              |
-| X1, X2        |     2 | 4MHz crystals Interquip 7D04000123BTAFA2Q3                      |
-| X3            |     1 | 32kHz crystal Interquip 9CAA32768122TF70CT                      |
-| -             |     4 | Jumpers/shunts                                                  |
-| -             |     4 | Rubber feet                                                     |
-| -             |     1 | Mini-USB cable                                                  |
-| -             |     1 | PCB: MAX35104 EVALUATION KIT                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | Microcontroller (28 SO) Microchip PIC32MX250F128B-I/ SO |
+| U21 | 1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+ |
+| U22 | 1 | 500mALDO regulator (8 TDFN-EP*) Maxim MAX8902BATA+ |
+| X1, X2 | 2 | 4MHz crystals Interquip 7D04000123BTAFA2Q3 |
+| X3 | 1 | 32kHz crystal Interquip 9CAA32768122TF70CT |
+| - | 4 | Jumpers/shunts |
+| - | 4 | Rubber feet |
+| - | 1 | Mini-USB cable |
+| - | 1 | PCB: MAX35104 EVALUATION KIT |
 
 │
 
@@ -475,8 +475,8 @@ MAX35104 EV Kit PCB Layout-Bottom Layer
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX35104EVKIT# | EV Kit |
 
 # Denotes an RoHS-compliant device that may include lead(Pb), which is exempt under the RoHS requirements.
@@ -485,9 +485,9 @@ MAX35104 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/16           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

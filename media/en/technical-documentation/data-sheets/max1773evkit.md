@@ -9,14 +9,14 @@ The EV kit features an SMBus™ signal multiplexer that routes SMBus signals for
 
 <!-- image -->
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                                |
-|------------------|-------|------------------------------------------------------------------------------------------------------------|
-| C1, C6           |     2 | 0.1 µ F, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG                                       |
-| C2, C3           |     2 | 33 µ F, 35V low-ESR tantalum capacitors AVX TPSD336035R0300 or Kemet T495X226K035AS4394 recommended        |
-| C4, C5           |     0 | Not installed, 33 µ F, 35V low- ESR capacitors AVX TPSD336035R0300 or Kemet T495X226K035AS4394 recommended |
-| C7               |     1 | 4.7 µ F, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475KG                                       |
-| C8, C9, C10, C12 |     4 | 0.1 µ F, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104MA                                       |
-| C11              |     1 | 0.33 µ F, 16V X7R, ceramic capacitor (0805) Taiyo Yuden EMK212BJ334KG                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 0.1 µ F, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG |
+| C2, C3 | 2 | 33 µ F, 35V low-ESR tantalum capacitors AVX TPSD336035R0300 or Kemet T495X226K035AS4394 recommended |
+| C4, C5 | 0 | Not installed, 33 µ F, 35V low- ESR capacitors AVX TPSD336035R0300 or Kemet T495X226K035AS4394 recommended |
+| C7 | 1 | 4.7 µ F, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475KG |
+| C8, C9, C10, C12 | 4 | 0.1 µ F, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104MA |
+| C11 | 1 | 0.33 µ F, 16V X7R, ceramic capacitor (0805) Taiyo Yuden EMK212BJ334KG |
 
 SMBus is a trademark of Intel Corp.
 
@@ -38,24 +38,24 @@ SMBus is a trademark of Intel Corp.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1773EVKIT | 0°C to +70°C  | 20 TSSOP     |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1773EVKIT | 0°C to +70°C | 20 TSSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C13, C14      |     2 | 1.5 µ F, 25V low-ESR tantalum capacitors AVX TPSA155K025R0300 or Kemet T494A105(1)025AS |
-| D1            |     1 | 250mA, 75V switching diode (SOT23) Central Semiconductor CMPD- 914                      |
-| D2, D3        |     2 | Green surface-mount LEDs (SS) Panasonic P521CT                                          |
-| P1 - P7       |     7 | 8A, -30V P-channel MOSFETs (SuperSOT8) Fairchild FDR858P                                |
-| R1, R3        |     2 | 100k Ω ± 1% resistors (0805)                                                            |
-| R2            |     1 | 10k Ω ± 1% resistor (0805)                                                              |
-| R4            |     1 | 3.3k Ω ± 5% resistor (0805)                                                             |
-| R5            |     1 | 28.7k Ω ± 1% resistor (0805)                                                            |
-| R6            |     1 | 100k Ω potentiometer (9mm) Mouser 323-409H-100K                                         |
-| R7            |     1 | 40.2k Ω ± 1% resistor (0805)                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13, C14 | 2 | 1.5 µ F, 25V low-ESR tantalum capacitors AVX TPSA155K025R0300 or Kemet T494A105(1)025AS |
+| D1 | 1 | 250mA, 75V switching diode (SOT23) Central Semiconductor CMPD- 914 |
+| D2, D3 | 2 | Green surface-mount LEDs (SS) Panasonic P521CT |
+| P1 - P7 | 7 | 8A, -30V P-channel MOSFETs (SuperSOT8) Fairchild FDR858P |
+| R1, R3 | 2 | 100k Ω ± 1% resistors (0805) |
+| R2 | 1 | 10k Ω ± 1% resistor (0805) |
+| R4 | 1 | 3.3k Ω ± 5% resistor (0805) |
+| R5 | 1 | 28.7k Ω ± 1% resistor (0805) |
+| R6 | 1 | 100k Ω potentiometer (9mm) Mouser 323-409H-100K |
+| R7 | 1 | 40.2k Ω ± 1% resistor (0805) |
 
 Maxim Integrated Products
 
@@ -67,35 +67,35 @@ For price, delivery, and to place orders, please contact Maxim Distribution at 1
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| R8, R9        |     2 | 430 Ω ± 5% resistors (0805)                             |
-| R10, R11      |     2 | 510k Ω ± 5% resistors (0805)                            |
-| R12, R13, R14 |     3 | 8.2k Ω ± 5% resistors (0805)                            |
-| R15 - R18     |     4 | 10k Ω ± 5% resistors (0805)                             |
-| TB1, TB2      |     2 | 5-point terminal blocks (0.2in center) Mouser 506-2MV05 |
-| SW1, SW2      |     2 | 3-position, SPDT, slide switches Mouser 612-EG1218      |
-| JU2, JU3      |     2 | 3-pin headers                                           |
-| None          |     4 | Shunts (JU2-JU5)                                        |
-| JU4, JU5      |     2 | 2-pin headers                                           |
-| U1            |     1 | MAX1773EUP (20-pinTSSOP)                                |
-| U2            |     1 | MAX1615EUK (5-pin SOT23)                                |
-| U3, U4        |     2 | MAX4066CEE (16-pin QSOP)                                |
-| U5            |     1 | SN74AHC14PWR (14-pin TSSOP)                             |
-| U6            |     1 | MAX6816EUS-T (4-pin SOT143)                             |
-| None          |     1 | MAX1773 PC board                                        |
-| None          |     1 | MAX1773 data sheet                                      |
-| None          |     1 | MAX1773 EV kit data sheet                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8, R9 | 2 | 430 Ω ± 5% resistors (0805) |
+| R10, R11 | 2 | 510k Ω ± 5% resistors (0805) |
+| R12, R13, R14 | 3 | 8.2k Ω ± 5% resistors (0805) |
+| R15 - R18 | 4 | 10k Ω ± 5% resistors (0805) |
+| TB1, TB2 | 2 | 5-point terminal blocks (0.2in center) Mouser 506-2MV05 |
+| SW1, SW2 | 2 | 3-position, SPDT, slide switches Mouser 612-EG1218 |
+| JU2, JU3 | 2 | 3-pin headers |
+| None | 4 | Shunts (JU2-JU5) |
+| JU4, JU5 | 2 | 2-pin headers |
+| U1 | 1 | MAX1773EUP (20-pinTSSOP) |
+| U2 | 1 | MAX1615EUK (5-pin SOT23) |
+| U3, U4 | 2 | MAX4066CEE (16-pin QSOP) |
+| U5 | 1 | SN74AHC14PWR (14-pin TSSOP) |
+| U6 | 1 | MAX6816EUS-T (4-pin SOT143) |
+| None | 1 | MAX1773 PC board |
+| None | 1 | MAX1773 data sheet |
+| None | 1 | MAX1773 EV kit data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| AVX         | 803-946-0690 | 803-626-3123 |
-| Central     | 516-435-1110 | 516-435-1824 |
-| Fairchild   | 408-822-2000 | 408-822-2102 |
-| Kemet       | 864-963-6300 | 864-963-6521 |
-| Panasonic   | 201-392-7522 | 201-392-4441 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Central | 516-435-1110 | 516-435-1824 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| Kemet | 864-963-6300 | 864-963-6521 |
+| Panasonic | 201-392-7522 | 201-392-4441 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1773 when contacting these component suppliers.
@@ -157,10 +157,10 @@ The MAX1773 EV kit features a shutdown mode for the inverters (U5) to reduce the
 
 ## Table 1. Jumper JU1 Functions
 
-| SHORT LOCATION                 | INVERTER (U5) VCC PIN   | INVERTER OUTPUT                                |
-|--------------------------------|-------------------------|------------------------------------------------|
-| 1 and 2 (PC trace shorted)     | Connected to +3.3V      | Inverters powered up                           |
-| None (PC trace short cut open) | None                    | Inverters powered down, inverter shutdown mode |
+| SHORT LOCATION | INVERTER (U5) VCC PIN | INVERTER OUTPUT |
+| - | - | - |
+| 1 and 2 (PC trace shorted) | Connected to +3.3V | Inverters powered up |
+| None (PC trace short cut open) | None | Inverters powered down, inverter shutdown mode |
 
 ## AC\_PRESENT LED Shutdown
 
@@ -174,17 +174,17 @@ The MAX1773 EV kit features a jumper to enable or disable the BATT\_STAT LEDs. T
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | INVERTER (U5B) INPUT PIN         | LED OPERATING MODE                     |
-|------------------|----------------------------------|----------------------------------------|
-| 1 and 2          | AC_PRESENT signal feeds inverter | AC_PRESENT LED state driven by MAX1773 |
-| 2 and 3          | AC_PRESENT signal bypassed       | AC_PRESENT LED state forced off        |
+| SHUNT LOCATION | INVERTER (U5B) INPUT PIN | LED OPERATING MODE |
+| - | - | - |
+| 1 and 2 | AC_PRESENT signal feeds inverter | AC_PRESENT LED state driven by MAX1773 |
+| 2 and 3 | AC_PRESENT signal bypassed | AC_PRESENT LED state forced off |
 
 ## Table 3. Jumper JU3 Functions
 
-| SHUNT LOCATION   | INVERTER (U5E) INPUT PIN        | LED OPERATING MODE                                  |
-|------------------|---------------------------------|-----------------------------------------------------|
-| 1 and 2          | BATT_STAT signal feeds inverter | BATT_STAT LED state driven by MAX1773 and inverters |
-| 2 and 3          | BATT_STAT signal bypassed       | BATT_STAT LED state forced off                      |
+| SHUNT LOCATION | INVERTER (U5E) INPUT PIN | LED OPERATING MODE |
+| - | - | - |
+| 1 and 2 | BATT_STAT signal feeds inverter | BATT_STAT LED state driven by MAX1773 and inverters |
+| 2 and 3 | BATT_STAT signal bypassed | BATT_STAT LED state forced off |
 
 ## SMBus Pullup Resistors
 
@@ -196,31 +196,31 @@ The MAX1773 EV kit features a shutdown mode for the CMOS analog switches (MAX406
 
 ## Table 4. Jumper JU4 Functions
 
-| SHUNT LOCATION   | R16 RESISTOR           | CLK SIGNAL                           |
-|------------------|------------------------|--------------------------------------|
-| 1 and 2          | R16 connected to +3.3V | CLK signal pulled up to +3.3V by R16 |
-| None             | R16 is floating        | Multiplexer controls CLK             |
+| SHUNT LOCATION | R16 RESISTOR | CLK SIGNAL |
+| - | - | - |
+| 1 and 2 | R16 connected to +3.3V | CLK signal pulled up to +3.3V by R16 |
+| None | R16 is floating | Multiplexer controls CLK |
 
 Table 5. Jumper JU5 Functions
 
-| SHUNT LOCATION   | R17 RESISTOR           | DAT SIGNAL                           |
-|------------------|------------------------|--------------------------------------|
-| 1 and 2          | R17 connected to +3.3V | DAT signal pulled up to +3.3V by R17 |
-| None             | R17 is floating        | Multiplexer controls CLK             |
+| SHUNT LOCATION | R17 RESISTOR | DAT SIGNAL |
+| - | - | - |
+| 1 and 2 | R17 connected to +3.3V | DAT signal pulled up to +3.3V by R17 |
+| None | R17 is floating | Multiplexer controls CLK |
 
 ## Table 6. Jumper JU6 Functions
 
-| SHORT LOCATION                 | SWITCH (U3) V+ PIN   | CMOS ANALOG SWITCHES                         |
-|--------------------------------|----------------------|----------------------------------------------|
-| 1 and 2 (PC trace shorted)     | Connected to +3.3V   | SMBus CMOS analog switches (U3) powered up   |
-| None (PC trace short cut open) | None                 | SMBus CMOS analog switches (U3) powered down |
+| SHORT LOCATION | SWITCH (U3) V+ PIN | CMOS ANALOG SWITCHES |
+| - | - | - |
+| 1 and 2 (PC trace shorted) | Connected to +3.3V | SMBus CMOS analog switches (U3) powered up |
+| None (PC trace short cut open) | None | SMBus CMOS analog switches (U3) powered down |
 
 Table 7. Jumper JU7 Functions
 
-| SHORT LOCATION                 | SWITCH (U4) V+ PIN   | CMOS ANALOG SWITCHES                         |
-|--------------------------------|----------------------|----------------------------------------------|
-| 1 and 2 (PC trace shorted)     | Connected to +3.3V   | SMBus CMOS analog switches (U4) powered up   |
-| None (PC trace short cut open) | None                 | SMBus CMOS analog switches (U4) powered down |
+| SHORT LOCATION | SWITCH (U4) V+ PIN | CMOS ANALOG SWITCHES |
+| - | - | - |
+| 1 and 2 (PC trace shorted) | Connected to +3.3V | SMBus CMOS analog switches (U4) powered up |
+| None (PC trace short cut open) | None | SMBus CMOS analog switches (U4) powered down |
 
 ## CMOS Switch Debouncer, Shutdown Mode
 
@@ -238,17 +238,17 @@ The MAX1773 EV kit features a battery-pack selection interface to select which b
 
 Table 8. Jumper JU8 Functions
 
-| SHORT LOCATION                 | VCC PIN            | CMOS SWITCH DEBOUNCERS                     |
-|--------------------------------|--------------------|--------------------------------------------|
-| 1 and 2 (PC trace shorted)     | Connected to +3.3V | CMOS switch debouncer IC (U6) powered up   |
-| None (PC trace short cut open) | None               | CMOS switch debouncer IC (U6) powered down |
+| SHORT LOCATION | VCC PIN | CMOS SWITCH DEBOUNCERS |
+| - | - | - |
+| 1 and 2 (PC trace shorted) | Connected to +3.3V | CMOS switch debouncer IC (U6) powered up |
+| None (PC trace short cut open) | None | CMOS switch debouncer IC (U6) powered down |
 
 Table 9. Jumper JU9 Functions
 
-| SHORT LOCATION                 | OUT PIN                     | CMOS SWITCH DEBOUNCERS                        |
-|--------------------------------|-----------------------------|-----------------------------------------------|
-| 1 and 2 (PC trace shorted)     | Connected to BATT_SEL input | CMOS switch debouncer output                  |
-| None (PC trace short cut open) | None                        | CMOS switch debouncer IC (U6) output floating |
+| SHORT LOCATION | OUT PIN | CMOS SWITCH DEBOUNCERS |
+| - | - | - |
+| 1 and 2 (PC trace shorted) | Connected to BATT_SEL input | CMOS switch debouncer output |
+| None (PC trace short cut open) | None | CMOS switch debouncer IC (U6) output floating |
 
 The switch's center position allows an external controller  to  select  which battery is desired by pulling the BATT\_SEL pad high or low. Table 10 lists switch SW1 options.
 
@@ -260,11 +260,11 @@ The MAX1773 EV kit features an SMBus signal multiplexer for the smart-battery pa
 
 Table 10. Switch SW1 Functions
 
-|   SWITCH POSITION | MAX1773 BAT_SEL PIN                            | BATT_SEL CONTROLS                                                      |
-|-------------------|------------------------------------------------|------------------------------------------------------------------------|
-|                 1 | Connected to +3.3V                             | Battery B selected                                                     |
-|                 2 | None, external controller toggles BATT_SEL pad | External controller selects battery A (low) or battery B (high, +3.3V) |
-|                 3 | Connected to GND                               | Battery A selected                                                     |
+| SWITCH POSITION | MAX1773 BAT_SEL PIN | BATT_SEL CONTROLS |
+| - | - | - |
+| 1 | Connected to +3.3V | Battery B selected |
+| 2 | None, external controller toggles BATT_SEL pad | External controller selects battery A (low) or battery B (high, +3.3V) |
+| 3 | Connected to GND | Battery A selected |
 
 <!-- image -->
 
@@ -276,11 +276,11 @@ Jumpers JU4 and JU5 allow CLK and DAT to be pulled up to logic high with built-i
 
 Table 11. Switch SW2 Functions
 
-|   SWITCH POSITION | INVERTER (U5A) INPUT PIN                   | COMM CONTROLS                                                                    |
-|-------------------|--------------------------------------------|----------------------------------------------------------------------------------|
-|                 1 | Connected to +3.3V                         | SMBus connected to battery B                                                     |
-|                 2 | None, external controller toggles COMM pad | External controller selects battery A (low) or battery B (high, +3.3V) for SMBus |
-|                 3 | Connected to GND                           | SMBus connected to battery A                                                     |
+| SWITCH POSITION | INVERTER (U5A) INPUT PIN | COMM CONTROLS |
+| - | - | - |
+| 1 | Connected to +3.3V | SMBus connected to battery B |
+| 2 | None, external controller toggles COMM pad | External controller selects battery A (low) or battery B (high, +3.3V) for SMBus |
+| 3 | Connected to GND | SMBus connected to battery A |
 
 Caution: Do not connect an external controller to the COMM pad while switch SW2 is in position 1 or 3 since the external controller may be damaged.
 

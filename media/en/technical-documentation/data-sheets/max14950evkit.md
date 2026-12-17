@@ -22,26 +22,26 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1-C24        |    24 | 0.22 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A224K |
-| C25-C32       |     8 | 2.2 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A225K  |
-| J1-J28        |    28 | Edge-mount SMA connectors                                               |
-| J29           |     1 | Red multipurpose connector                                              |
-| J30           |     1 | Black multipurpose connector                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C24 | 24 | 0.22 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A224K |
+| C25-C32 | 8 | 2.2 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A225K |
+| J1-J28 | 28 | Edge-mount SMA connectors |
+| J29 | 1 | Red multipurpose connector |
+| J30 | 1 | Black multipurpose connector |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| JU1-JU8       |     8 | 2-pin headers                                                |
-| R1-R8         |     8 | 1k I Q 5% resistors (0603)                                   |
-| U1            |     1 | Quad PCIe equalizer/redriver (42 TQFN-EP) Maxim MAX14950CTO+ |
-| -             |     8 | Shunts (JU1-JU8)                                             |
-| -             |     1 | PCB: MAX14950 EVALUATION KIT+                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU8 | 8 | 2-pin headers |
+| R1-R8 | 8 | 1k I Q 5% resistors (0603) |
+| U1 | 1 | Quad PCIe equalizer/redriver (42 TQFN-EP) Maxim MAX14950CTO+ |
+| - | 8 | Shunts (JU1-JU8) |
+| - | 1 | PCB: MAX14950 EVALUATION KIT+ |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX14950 when contacting this component supplier.
@@ -122,32 +122,32 @@ Tables 1-5 show the control settings for the device.
 
 Table 1. Device Enable Setting (JU5)
 
-| EN (JU5)   | DESCRIPTION   |
-|------------|---------------|
-| 0 (Open)*  | Standby mode  |
-| 1 (Closed) | Normal mode   |
+| EN (JU5) | DESCRIPTION |
+| - | - |
+| 0 (Open)* | Standby mode |
+| 1 (Closed) | Normal mode |
 
 ## Table 2. Input Equalization Setting (JU1, JU2)
 
-| INEQ1 (JU1)   | INEQ0 (JU2)   |   INPUT EQUALIZATION (dB) |
-|---------------|---------------|---------------------------|
-| 0 (Open)*     | 0 (Open)*     |                         3 |
-| 0 (Open)      | 1 (Closed)    |                         5 |
-| 1 (Closed)    | 0 (Open)      |                         7 |
-| 1 (Closed)    | 1 (Closed)    |                         9 |
+| INEQ1 (JU1) | INEQ0 (JU2) | INPUT EQUALIZATION (dB) |
+| - | - | - |
+| 0 (Open)* | 0 (Open)* | 3 |
+| 0 (Open) | 1 (Closed) | 5 |
+| 1 (Closed) | 0 (Open) | 7 |
+| 1 (Closed) | 1 (Closed) | 9 |
 
 ## Table 3. Output Deemphasis/Preshoot Setting (JU3, JU4, JU7)
 
-| OEQ2 (JU7)   | OEQ1 (JU3)   | OEQ0 (JU4)   | OUTPUT DEEMPHASIS/ PRESHOOT RATIO (dB)   |
-|--------------|--------------|--------------|------------------------------------------|
-| 0 (Open)*    | 0 (Open)*    | 0 (Open)*    | 0                                        |
-| 0 (Open)     | 0 (Open)     | 1 (Closed)   | 3.5                                      |
-| 0 (Open)     | 1 (Closed)   | 0 (Open)     | 6                                        |
-| 0 (Open)     | 1 (Closed)   | 1 (Closed)   | 6 (Peak-to-peak swing is 1.2V)           |
-| 1 (Closed)   | 0 (Open)     | 0 (Open)     | 3.5                                      |
-| 1 (Closed)   | 0 (Open)     | 1 (Closed)   | 6                                        |
-| 1 (Closed)   | 1 (Closed)   | 0 (Open)     | 9 (Peak-to-peak swing is 0.9V)           |
-| 1 (Closed)   | 1 (Closed)   | 1 (Closed)   | 9 (Peak-to-peak swing is 1V)             |
+| OEQ2 (JU7) | OEQ1 (JU3) | OEQ0 (JU4) | OUTPUT DEEMPHASIS/ PRESHOOT RATIO (dB) |
+| - | - | - | - |
+| 0 (Open)* | 0 (Open)* | 0 (Open)* | 0 |
+| 0 (Open) | 0 (Open) | 1 (Closed) | 3.5 |
+| 0 (Open) | 1 (Closed) | 0 (Open) | 6 |
+| 0 (Open) | 1 (Closed) | 1 (Closed) | 6 (Peak-to-peak swing is 1.2V) |
+| 1 (Closed) | 0 (Open) | 0 (Open) | 3.5 |
+| 1 (Closed) | 0 (Open) | 1 (Closed) | 6 |
+| 1 (Closed) | 1 (Closed) | 0 (Open) | 9 (Peak-to-peak swing is 0.9V) |
+| 1 (Closed) | 1 (Closed) | 1 (Closed) | 9 (Peak-to-peak swing is 1V) |
 
 <!-- image -->
 
@@ -157,11 +157,11 @@ Table 1. Device Enable Setting (JU5)
 
 ## Table 4. Receiver Detection Input Function Setting (JU5, JU6)
 
-| RXDET (JU6)         | EN (JU5)   | DESCRIPTION                                                                                                                                                              |
-|---------------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| X                   | 0 (Open)*  | Receiver detection is inactive.                                                                                                                                          |
-| X                   | 1 (Closed) | Following a rising edge of the EN signal, indefinite retry until receiver detected at least one channel. Retry stops a few times after any channel receiver is detected. |
-| Rising/falling edge | 1 (Closed) | Initiate receiver detection.                                                                                                                                             |
+| RXDET (JU6) | EN (JU5) | DESCRIPTION |
+| - | - | - |
+| X | 0 (Open)* | Receiver detection is inactive. |
+| X | 1 (Closed) | Following a rising edge of the EN signal, indefinite retry until receiver detected at least one channel. Retry stops a few times after any channel receiver is detected. |
+| Rising/falling edge | 1 (Closed) | Initiate receiver detection. |
 
 X = Don't care.
 
@@ -169,10 +169,10 @@ X = Don't care.
 
 ## Table 5. Electrical Idle Detection Limits Threshold Setting (JU8)
 
-| EIVIL (JU8)   | THRESHOLD LOW LIMIT (mV)   | THRESHOLD HIGH LIMIT (mV)   |
-|---------------|----------------------------|-----------------------------|
-| 0 (Open)*     | 108 (typ)                  | 115 (typ)                   |
-| 1 (Closed)    | 81 (typ)                   | 115 (typ)                   |
+| EIVIL (JU8) | THRESHOLD LOW LIMIT (mV) | THRESHOLD HIGH LIMIT (mV) |
+| - | - | - |
+| 0 (Open)* | 108 (typ) | 115 (typ) |
+| 1 (Closed) | 81 (typ) | 115 (typ) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -250,8 +250,8 @@ Figure 7. MAX14950 EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14950EVKIT+ | EV Kit |
 
 + Denotes lead(Pb)-free and RoHS compliant.
@@ -266,8 +266,8 @@ Figure 7. MAX14950 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

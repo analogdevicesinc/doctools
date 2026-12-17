@@ -56,32 +56,32 @@ The  EV  kit  includes  an  on-board  24V-to-5V  step-down supply, fault indicat
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER   | SHUNT POSITON   | DESCRIPTION                                             |
-|----------|-----------------|---------------------------------------------------------|
-| J1       | Open            | VL is not connected to VCC                              |
-| J1       | Closed*         | VL is connected to VCC                                  |
-| J2       | Open*           | Output of 24V step-down circuit is not connected to VCC |
-| J2       | Closed          | Output of 24V step-down circuit is connected to VCC     |
-| J4       | Open            | 220Ω termination is connected between A and A           |
-| J4       | Closed*         | 220Ω termination is not connected between A and A       |
-| J5       | Open            | 220Ω termination is connected between B and B           |
-| J5       | Closed*         | 220Ω termination is not connected between B and B       |
-| J6       | Open            | 220Ω termination is connected between Z and Z           |
-| J6       | Closed*         | 220Ω termination is not connected between Z and Z       |
-| J7       | Open            | 220Ω termination is connected between DI/Y and Y        |
-| J7       | Closed*         | 220Ω termination is not connected between DI/Y and Y    |
-| J8       | 1-2             | DI/TTLY is high. See Table 2.                           |
-| J8       | 2-3*            | DI/TTLY is low. See Table 2.                            |
-| J9       | 1-2             | DI/TTL2 is high. RxD2 is in TTL mode.                   |
-| J9       | 2-3*            | DI/TTL2 is low. RxD2 is in DI mode.                     |
-| J10      | 1-2             | DI/TTL3 is high. RxD3 is in TTL mode.                   |
-| J10      | 2-3*            | DI/TTL3 is low. RxD3 is in DI mode.                     |
-| J11      | 1-2             | HITH/CSB is high.                                       |
-| J11      | 2-3*            | HITH/CSB is low                                         |
-| J12      | 1-2             | SNGL/CLK is high. See Table 2.                          |
-| J12      | 2-3*            | SNGL/CLK is low. See Table 2.                           |
-| J13      | 1-2*            | TTL/SDI is high. See Table 2.                           |
-| J13      | 2-3             | TTL/SDI is low. See Table 2.                            |
+| JUMPER | SHUNT POSITON | DESCRIPTION |
+| - | - | - |
+| J1 | Open | VL is not connected to VCC |
+| J1 | Closed* | VL is connected to VCC |
+| J2 | Open* | Output of 24V step-down circuit is not connected to VCC |
+| J2 | Closed | Output of 24V step-down circuit is connected to VCC |
+| J4 | Open | 220Ω termination is connected between A and A |
+| J4 | Closed* | 220Ω termination is not connected between A and A |
+| J5 | Open | 220Ω termination is connected between B and B |
+| J5 | Closed* | 220Ω termination is not connected between B and B |
+| J6 | Open | 220Ω termination is connected between Z and Z |
+| J6 | Closed* | 220Ω termination is not connected between Z and Z |
+| J7 | Open | 220Ω termination is connected between DI/Y and Y |
+| J7 | Closed* | 220Ω termination is not connected between DI/Y and Y |
+| J8 | 1-2 | DI/TTLY is high. See Table 2. |
+| J8 | 2-3* | DI/TTLY is low. See Table 2. |
+| J9 | 1-2 | DI/TTL2 is high. RxD2 is in TTL mode. |
+| J9 | 2-3* | DI/TTL2 is low. RxD2 is in DI mode. |
+| J10 | 1-2 | DI/TTL3 is high. RxD3 is in TTL mode. |
+| J10 | 2-3* | DI/TTL3 is low. RxD3 is in DI mode. |
+| J11 | 1-2 | HITH/CSB is high. |
+| J11 | 2-3* | HITH/CSB is low |
+| J12 | 1-2 | SNGL/CLK is high. See Table 2. |
+| J12 | 2-3* | SNGL/CLK is low. See Table 2. |
+| J13 | 1-2* | TTL/SDI is high. See Table 2. |
+| J13 | 2-3 | TTL/SDI is low. See Table 2. |
 
 mbed is a registered trademark of ARM Limited LLC.
 
@@ -125,33 +125,33 @@ The  MAX14890E  detects  common  RS-422/HTL/TTL/DI faults. These faults include 
 
 ## Table 2. RxA, RxB, RxZ, RxY Receiver Mode Settings (Pin-Control Mode)
 
-| INPUTS   | INPUTS   | INPUTS   | RECEIVER OPERATION   | RECEIVER OPERATION   |
-|----------|----------|----------|----------------------|----------------------|
-| SINGL    | TTL      | DI/TTLY  | RxA, RxB, RxZ        | RxY                  |
-| L        | L        | L        | D-HTL                | TTL                  |
-| L        | L        | H        | D-HTL                | DI                   |
-| L        | H        | L        | RS-422               | RS-422               |
-| L        | H        | H        | RS-422               | DI                   |
-| H        | L        | L        | SE-HTL               | TTL                  |
-| H        | L        | H        | SE-HTL               | DI                   |
-| H        | H        | L        | TTL                  | TTL                  |
-| H        | H        | H        | TTL                  | DI                   |
+| INPUTS | INPUTS | INPUTS | RECEIVER OPERATION | RECEIVER OPERATION |
+| - | - | - | - | - |
+| SINGL | TTL | DI/TTLY | RxA, RxB, RxZ | RxY |
+| L | L | L | D-HTL | TTL |
+| L | L | H | D-HTL | DI |
+| L | H | L | RS-422 | RS-422 |
+| L | H | H | RS-422 | DI |
+| H | L | L | SE-HTL | TTL |
+| H | L | H | SE-HTL | DI |
+| H | H | L | TTL | TTL |
+| H | H | H | TTL | DI |
 
 ## Table 3. RxD2/RxD3 Receiver Input Modes
 
-| DI/TTL2   | RxD2 MODE OF OPERATION   |
-|-----------|--------------------------|
-| L         | TTL                      |
-| H         | DI                       |
+| DI/TTL2 | RxD2 MODE OF OPERATION |
+| - | - |
+| L | TTL |
+| H | DI |
 
 ## Table 4. Enable Receiver Input Termination
 
-| JUMPER   | RECEIVER   |
-|----------|------------|
-| J4       | RxA        |
-| J5       | RxB        |
-| J6       | RxZ        |
-| J7       | RxY        |
+| JUMPER | RECEIVER |
+| - | - |
+| J4 | RxA |
+| J5 | RxB |
+| J6 | RxZ |
+| J7 | RxY |
 
 │
 
@@ -204,17 +204,17 @@ Evaluates: MAX14890E
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14890EEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -1090,11 +1090,11 @@ J19 aligns with J2 on the LPCXpresso1549 board
 
 <!-- image -->
 
-| Title MAX14890EVKIT, LPCXpresso1549 Connections   | Title MAX14890EVKIT, LPCXpresso1549 Connections       | Title MAX14890EVKIT, LPCXpresso1549 Connections   |
-|---------------------------------------------------|-------------------------------------------------------|---------------------------------------------------|
-| Size A                                            | Number MAX14890                                       | Revision 1.0                                      |
-| Date:                                             | 12/1/2014 Sheet                                       | of 3 of 3                                         |
-| File:                                             | C:\Users\..\MAX14890E EV Kit LPC1549.SchDoc Drawn By: | ST                                                |
+| Title MAX14890EVKIT, LPCXpresso1549 Connections | Title MAX14890EVKIT, LPCXpresso1549 Connections | Title MAX14890EVKIT, LPCXpresso1549 Connections |
+| - | - | - |
+| Size A | Number MAX14890 | Revision 1.0 |
+| Date: | 12/1/2014 Sheet | of 3 of 3 |
+| File: | C:\Users\..\MAX14890E EV Kit LPC1549.SchDoc Drawn By: | ST |
 
 3
 

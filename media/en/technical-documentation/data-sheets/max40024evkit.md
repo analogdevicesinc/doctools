@@ -90,25 +90,25 @@ Some	applications	require	driving	large	capacitive	loads. The	EV	kit	provides	C8
 
 ## Table 1. Jumper Descriptions (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                       |
-|----------|------------------|-------------------------------------------------------------------|
-| JU1      | Pin 1            | Disconnects IN1- from GND.                                        |
-| JU1      | 1-2*             | Connects IN1- to GND through R1 for noninverting configuration.   |
-| JU2      | Pin 1*           | Disconnects IN1+ from GND.                                        |
-| JU2      | 1-2              | Connects IN1+ to GND through R2.                                  |
-| JU3      | Pin 1            | Disconnects IN2- from GND.                                        |
-| JU3      | 1-2*             | Connects IN2- to GND through R9 for noninverting configuration.   |
-| JU4      | Pin 1*           | Disconnects IN2+ from GND.                                        |
-| JU4      | 1-2              | Connects IN2+ to GND through R10.                                 |
-| JU5      | Pin 1*           | VSS and GND are independently supplied for dual-supply operation. |
-| JU5      | 1-2              | Connects VSS to GND for single- supply operation.                 |
-| JU6      | 1-2*             | Set Op amp to normal operation mode                               |
-| JU6      | 2.3              | Set Op amp to Shutdown mode                                       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Pin 1 | Disconnects IN1- from GND. |
+| JU1 | 1-2* | Connects IN1- to GND through R1 for noninverting configuration. |
+| JU2 | Pin 1* | Disconnects IN1+ from GND. |
+| JU2 | 1-2 | Connects IN1+ to GND through R2. |
+| JU3 | Pin 1 | Disconnects IN2- from GND. |
+| JU3 | 1-2* | Connects IN2- to GND through R9 for noninverting configuration. |
+| JU4 | Pin 1* | Disconnects IN2+ from GND. |
+| JU4 | 1-2 | Connects IN2+ to GND through R10. |
+| JU5 | Pin 1* | VSS and GND are independently supplied for dual-supply operation. |
+| JU5 | 1-2 | Connects VSS to GND for single- supply operation. |
+| JU6 | 1-2* | Set Op amp to normal operation mode |
+| JU6 | 2.3 | Set Op amp to Shutdown mode |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40024EVKIT# | EV Kit |
 
 # Denotes RoHS compliance.
@@ -117,28 +117,28 @@ Some	applications	require	driving	large	capacitive	loads. The	EV	kit	provides	C8
 
 ## MAX40024 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                                              | DNI/DNP   |   QTY | MFG PART #                                                              | MANUFACTURER                           | VALUE        | DESCRIPTION                                                                                                             |
-|--------|------------------------------------------------------|-----------|-------|-------------------------------------------------------------------------|----------------------------------------|--------------|-------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1, C17                                              | -         |     2 | C1608X5R1H104K080AA                                                     | TDK                                    | 0.1UF        | CAP; SMT (0603); 0.1UF; 10%; 50V; X5R; CERAMIC                                                                          |
-| 2      | C2, C18                                              | -         |     2 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL | MURATA;MURATA; MURATA;TAIYO YUDEN      | 4.7UF        | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC                                                                          |
-| 3      | GND, TP0_GND, TP1_GND-TP4_GND                        | -         |     6 | 5011                                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 4      | JU1-JU5                                              | -         |     5 | PEC02SAAN                                                               | SULLINS                                | PEC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                               |
-| 5      | JU6                                                  | -         |     1 | PCC03SAAN                                                               | SULLINS                                | PCC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                |
-| 6      | MH1-MH4                                              | -         |     4 | 9032 KEYSTONE                                                           | 9032 KEYSTONE                          | 9032         | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                               |
-| 7      | R1, R2, R9, R10                                      | -         |     4 | MCT06030C1001F                                                          | VISHAY BEYSCHLAG                       | 1K           | RES; SMT (0603); 1K; 1%; +/-50PPM/DEGK; 0.1250W                                                                         |
-| 8      | R5, R13                                              | -         |     2 | CRCW060310K0FKEAHP                                                      | VISHAY DRALORIC                        | 10K          | RES; SMT (0603); 10K; 1%; 100PPM; 0.2500W                                                                               |
-| 9      | R6, R8, R14, R16                                     | -         |     4 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                          | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH   | 0            | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                                 |
-| 10     | S1-S6                                                | -         |     6 | S1100-B;SX1100-B; STC02SYAN                                             | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B     | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                 |
-| 11     | TP1-TP4                                              | -         |     4 | 5000                                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |
-| 12     | TP6_GND, TP7_GND, VDD, VSS                           | -         |     4 | 9020 BUSS                                                               | WEICO WIRE                             | MAXIMPAD     | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWNBUS TYPE-S; 20AWG                                 |
-| 13     | TP_INAM, TP_INAP, TP_INBM, TP_INBP, TP_OUTA, TP_OUTB | -         |     6 | 5012                                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 14     | U1                                                   | -         |     1 | MAX40024ANL+                                                            | MAXIM                                  | MAX40024ANL+ | EVKIT PART - IC; MAX40024ANL+; PACKAGE OUTLINE DRAWING: 21-100549; PACKAGE CODE: N91G1+; WLP9                           |
-| 15     | PCB                                                  | -         |     1 | MAX40024                                                                | MAXIM                                  | PCB          | PCB:MAX40024                                                                                                            |
-| 16     | INAM, INAP, INBM, INBP, OUTA, OUTB                   | DNP       |     0 | CN-BNC-011PG                                                            | FIRST TECH ELECTRONICS, CO.            | CN-BNC-011PG | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS                                                              |
-| 17     | C3, C6-C8, C10, C13-C15                              | DNP       |     0 | N/A                                                                     | N/A                                    | OPEN         | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                |
-| 18     | C4, C5, C9, C11, C12, C16                            | DNP       |     0 | N/A                                                                     | N/A                                    | SHORT        | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                |
-| 19     | R3, R4, R7, R11, R12, R15                            | DNP       |     0 | N/A                                                                     | N/A                                    | OPEN         | PACKAGE OUTLINE 0603 RESISTOR                                                                                           |
-| TOTAL  | TOTAL                                                |           |    52 |                                                                         |                                        |              |                                                                                                                         |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C17 | - | 2 | C1608X5R1H104K080AA | TDK | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 50V; X5R; CERAMIC |
+| 2 | C2, C18 | - | 2 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL | MURATA;MURATA; MURATA;TAIYO YUDEN | 4.7UF | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC |
+| 3 | GND, TP0_GND, TP1_GND-TP4_GND | - | 6 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 4 | JU1-JU5 | - | 5 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 5 | JU6 | - | 1 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 6 | MH1-MH4 | - | 4 | 9032 KEYSTONE | 9032 KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 7 | R1, R2, R9, R10 | - | 4 | MCT06030C1001F | VISHAY BEYSCHLAG | 1K | RES; SMT (0603); 1K; 1%; +/-50PPM/DEGK; 0.1250W |
+| 8 | R5, R13 | - | 2 | CRCW060310K0FKEAHP | VISHAY DRALORIC | 10K | RES; SMT (0603); 10K; 1%; 100PPM; 0.2500W |
+| 9 | R6, R8, R14, R16 | - | 4 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH | 0 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |
+| 10 | S1-S6 | - | 6 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 11 | TP1-TP4 | - | 4 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 12 | TP6_GND, TP7_GND, VDD, VSS | - | 4 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWNBUS TYPE-S; 20AWG |
+| 13 | TP_INAM, TP_INAP, TP_INBM, TP_INBP, TP_OUTA, TP_OUTB | - | 6 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 14 | U1 | - | 1 | MAX40024ANL+ | MAXIM | MAX40024ANL+ | EVKIT PART - IC; MAX40024ANL+; PACKAGE OUTLINE DRAWING: 21-100549; PACKAGE CODE: N91G1+; WLP9 |
+| 15 | PCB | - | 1 | MAX40024 | MAXIM | PCB | PCB:MAX40024 |
+| 16 | INAM, INAP, INBM, INBP, OUTA, OUTB | DNP | 0 | CN-BNC-011PG | FIRST TECH ELECTRONICS, CO. | CN-BNC-011PG | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS |
+| 17 | C3, C6-C8, C10, C13-C15 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 18 | C4, C5, C9, C11, C12, C16 | DNP | 0 | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 19 | R3, R4, R7, R11, R12, R15 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
+| TOTAL | TOTAL |  | 52 |  |  |  |  |
 
 Evaluates: MAX40024
 
@@ -174,9 +174,9 @@ MAX40024 EV Kit PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

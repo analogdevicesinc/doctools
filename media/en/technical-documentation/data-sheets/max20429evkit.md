@@ -23,13 +23,13 @@ The MAX20429 evaluation kit (EV kit) is a fully assembled and tested application
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                                                |
-|----------|------------------|-------------------------------------------------------------------------|
-| J1       | 1-2              | Enable buck controller 1 (EN1)                                          |
-| J2       | 1-2              | Enable buck controller 2 (EN2)                                          |
-| J3       | Installed        | Pull-up to V SUP for RESET1                                             |
-| J4       | Installed        | Pull-up to V SUP for RESET2                                             |
-| J5       | 1-2              | SYNC pulled to V SUP enabling forced pulse-width modulation (FPWM) mode |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| J1 | 1-2 | Enable buck controller 1 (EN1) |
+| J2 | 1-2 | Enable buck controller 2 (EN2) |
+| J3 | Installed | Pull-up to V SUP for RESET1 |
+| J4 | Installed | Pull-up to V SUP for RESET2 |
+| J5 | 1-2 | SYNC pulled to V SUP enabling forced pulse-width modulation (FPWM) mode |
 
 <!-- image -->
 
@@ -97,40 +97,40 @@ Maxim  Integrated  offers  factory  programming  of  preset output  voltages  fr
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20429EVKIT# | EV Kit |
 
 # Denotes RoHS compliance.
 
 ## MAX20429 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                                                                       | DNI/DNP   |   QTY | MFG PART #                                                       | MANUFACTURER                           | VALUE                   | DESCRIPTION                                                                                                                                    |
-|--------|-------------------------------------------------------------------------------|-----------|-------|------------------------------------------------------------------|----------------------------------------|-------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1, C2                                                                        | -         |     2 | CGA5L1X7R1V106K160AC; CGA5L1X7R1V106K160AC160AC; GMJ316BB7106KLH | TDK;TDK; TAIYO YUDEN                   | 10µF                    | CAPACITOR; SMT (1206); CERAMIC CHIP; 10µF; 35V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R AUTO                                                 |
-| 2      | C3                                                                            | -         |     1 | CGA3E3X7S1A225K080AE                                             | TDK                                    | 2.2µF                   | CAP; SMT (0603); 2.2µF; 10%; 10V; X7S; CERAMIC CHIP                                                                                            |
-| 3      | C6                                                                            | -         |     1 | T530X477M006ATE004; 6THB470M                                     | KEMET; PANASONIC                       | 470µF                   | CAPACITOR; SMT (7343-43); POLYMER; 470µF; 6.3V; TOL = 20%; TG = -55°C TO +125°C                                                                |
-| 4      | C7, C8                                                                        | -         |     2 | GRM32ER71A476KE15                                                | MURATA                                 | 47µF                    | CAPACITOR; SMT (1210); CERAMIC; 47µF; 10V; TOL = 10%; MODEL = GRMSERIES; TG = -55°C TO +125°C; TC = X7R                                        |
-| 5      | C11-C18                                                                       | -         |     8 | GRM31CR71A226KE15; GCM31CR71A226KE01                             | MURATA; MURATA                         | 22µF                    | CAPACITOR; SMT (1206); CERAMIC CHIP; 22µF; 10V; TOL = 10%; MODEL=CHIP MONOLITHIC CERAMIC CAPACITOR FOR GENERAL; TG = -55°C TO +125°C; TC = X7R |
-| 6      | EN1, EN2, FSYNC, GND, PGND, PGND1-PGND4, RESET1B, RESET2B, VOUT1, VOUT2, VSUP | -         |    14 | 9020 BUSS                                                        | WEICO WIRE                             | MAXIMPAD                | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                       |
-| 7      | J1, J2, J5                                                                    | -         |     3 | TSW-103-23-G-S                                                   | SAMTEC                                 | TSW-103-23-G-S          | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55°C TO +125°C                                                                          |
-| 8      | J3, J4                                                                        | -         |     2 | TSW-101-07-L-D                                                   | SAMTEC                                 | TSW-101-07-L-D          | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS                                                                         |
-| 9      | L1, L2                                                                        | -         |     2 | TFM322512ALMAR22MTAA                                             | TDK                                    | 0.22UH                  | INDUCTOR; SMT (1210); THIN FILM; 0.22µH; 20%; 9.5A ;                                                                                           |
-| 10     | MH1-MH4                                                                       | -         |     4 | 9032                                                             | KEYSTONE                               | 9032                    | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                      |
-| 11     | OUT1_BD, OUT1_BD_A, OUT2_BD_A, OUT_B2_BD                                      | -         |     4 | 2501-2-00-80-00-00-07-0                                          | MILL-MAX                               | 2501-2-00-80-00-00-07-0 | TERMINAL; TURRET; PIN DIA=0.090IN; TOTAL LENGTH = 0.328IN; BOARD HOLE = 0.094IN; TIN OVER NICKEL MATTE FINISH;                                 |
-| 12     | R1-R4                                                                         | -         |     4 | CRCW060310K0FK; ERJ-3EKF1002                                     | VISHAY DALE; PANASONIC                 | 10K                     | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                                             |
-| 13     | R5, R6                                                                        | -         |     2 | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0                     | VISHAY DALE;ROHM                       | 10                      | RESISTOR; 0603; 10 Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                                                           |
-| 14     | R7                                                                            | -         |     1 | CRCW06032R00FN                                                   | VISHAY DALE                            | 2                       | RESISTOR, 0603, 2Ω, 1%, 100PPM, 0.10W, THICK FILM                                                                                              |
-| 15     | R8, R10                                                                       | -         |     2 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                   | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH   | 0                       | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM                                                                                              |
-| 16     | SU1-SU5                                                                       | -         |     5 | S1100-B;SX1100-B; STC02SYAN                                      | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B                | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED                                     |
-| 17     | TP1                                                                           | -         |     1 | 7006                                                             | KEYSTONE                               | 7006                    | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED                                                                               |
-| 18     | TP2                                                                           | -         |     1 | 7007                                                             | KEYSTONE                               | 7007                    | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK                                                                             |
-| 19     | TP5-TP8                                                                       | -         |     4 | 108-0740-001                                                     | EMERSON NETWORK POWER                  | 108-0740-001            | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                                       |
-| 20     | U1                                                                            | -         |     1 | MAX20429                                                         | MAXIM                                  | MAX20429                | EVKIT PART-IC; MAX20429; PACKAGE OUTLINE DRAWING: 21-100428; PACKAGE LAND PATTERN: 90-100155                                                   |
-| 21     | PCB                                                                           | -         |     1 | MAX20429                                                         | MAXIM                                  | PCB                     | PCB:MAX20429                                                                                                                                   |
-| 22     | C4, C19                                                                       | DNP       |     0 | GRM39C0G220J50V; GRM1885C1H220J; C1608C0G1H220J080AA             | MURATA; MURATA;TDK                     | 22PF                    | CAPACITOR; SMT (0603); CERAMIC CHIP; 22PF; 50V; TOL = 5%; MODEL =; TG =-55°C TO +125°C; TC = C0G                                               |
-| 23     | R9, R11                                                                       | DNP       |     0 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                   | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH  | 0                       | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM                                                                                            |
-| TOTAL  | TOTAL                                                                         |           |    65 |                                                                  |                                        |                         |                                                                                                                                                |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C2 | - | 2 | CGA5L1X7R1V106K160AC; CGA5L1X7R1V106K160AC160AC; GMJ316BB7106KLH | TDK;TDK; TAIYO YUDEN | 10µF | CAPACITOR; SMT (1206); CERAMIC CHIP; 10µF; 35V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R AUTO |
+| 2 | C3 | - | 1 | CGA3E3X7S1A225K080AE | TDK | 2.2µF | CAP; SMT (0603); 2.2µF; 10%; 10V; X7S; CERAMIC CHIP |
+| 3 | C6 | - | 1 | T530X477M006ATE004; 6THB470M | KEMET; PANASONIC | 470µF | CAPACITOR; SMT (7343-43); POLYMER; 470µF; 6.3V; TOL = 20%; TG = -55°C TO +125°C |
+| 4 | C7, C8 | - | 2 | GRM32ER71A476KE15 | MURATA | 47µF | CAPACITOR; SMT (1210); CERAMIC; 47µF; 10V; TOL = 10%; MODEL = GRMSERIES; TG = -55°C TO +125°C; TC = X7R |
+| 5 | C11-C18 | - | 8 | GRM31CR71A226KE15; GCM31CR71A226KE01 | MURATA; MURATA | 22µF | CAPACITOR; SMT (1206); CERAMIC CHIP; 22µF; 10V; TOL = 10%; MODEL=CHIP MONOLITHIC CERAMIC CAPACITOR FOR GENERAL; TG = -55°C TO +125°C; TC = X7R |
+| 6 | EN1, EN2, FSYNC, GND, PGND, PGND1-PGND4, RESET1B, RESET2B, VOUT1, VOUT2, VSUP | - | 14 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 7 | J1, J2, J5 | - | 3 | TSW-103-23-G-S | SAMTEC | TSW-103-23-G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55°C TO +125°C |
+| 8 | J3, J4 | - | 2 | TSW-101-07-L-D | SAMTEC | TSW-101-07-L-D | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS |
+| 9 | L1, L2 | - | 2 | TFM322512ALMAR22MTAA | TDK | 0.22UH | INDUCTOR; SMT (1210); THIN FILM; 0.22µH; 20%; 9.5A ; |
+| 10 | MH1-MH4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 11 | OUT1_BD, OUT1_BD_A, OUT2_BD_A, OUT_B2_BD | - | 4 | 2501-2-00-80-00-00-07-0 | MILL-MAX | 2501-2-00-80-00-00-07-0 | TERMINAL; TURRET; PIN DIA=0.090IN; TOTAL LENGTH = 0.328IN; BOARD HOLE = 0.094IN; TIN OVER NICKEL MATTE FINISH; |
+| 12 | R1-R4 | - | 4 | CRCW060310K0FK; ERJ-3EKF1002 | VISHAY DALE; PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
+| 13 | R5, R6 | - | 2 | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0 | VISHAY DALE;ROHM | 10 | RESISTOR; 0603; 10 Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| 14 | R7 | - | 1 | CRCW06032R00FN | VISHAY DALE | 2 | RESISTOR, 0603, 2Ω, 1%, 100PPM, 0.10W, THICK FILM |
+| 15 | R8, R10 | - | 2 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH | 0 | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM |
+| 16 | SU1-SU5 | - | 5 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 17 | TP1 | - | 1 | 7006 | KEYSTONE | 7006 | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED |
+| 18 | TP2 | - | 1 | 7007 | KEYSTONE | 7007 | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK |
+| 19 | TP5-TP8 | - | 4 | 108-0740-001 | EMERSON NETWORK POWER | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 20 | U1 | - | 1 | MAX20429 | MAXIM | MAX20429 | EVKIT PART-IC; MAX20429; PACKAGE OUTLINE DRAWING: 21-100428; PACKAGE LAND PATTERN: 90-100155 |
+| 21 | PCB | - | 1 | MAX20429 | MAXIM | PCB | PCB:MAX20429 |
+| 22 | C4, C19 | DNP | 0 | GRM39C0G220J50V; GRM1885C1H220J; C1608C0G1H220J080AA | MURATA; MURATA;TDK | 22PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 22PF; 50V; TOL = 5%; MODEL =; TG =-55°C TO +125°C; TC = C0G |
+| 23 | R9, R11 | DNP | 0 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH | 0 | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM |
+| TOTAL | TOTAL |  | 65 |  |  |  |  |
 
 Evaluates: MAX20429
 
@@ -186,9 +186,9 @@ MAX20429 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://w.maximintegrated.com/en/storefront/storefront.html.
 

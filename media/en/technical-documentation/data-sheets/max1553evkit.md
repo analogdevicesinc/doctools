@@ -3,15 +3,15 @@
 
 The MAX1553 evaluation kit (EV kit) is a fully assembled and tested printed circuit board (PCB) with two complete circuits for evaluating the MAX1553 and MAX1554 white LED step-up converters. The MAX1553 circuit  operates from 2.7V to 5.5V and delivers an adjustable 0 to 20mA to drive up to six white LEDs connected in series. The MAX1554 circuit operates from 3.15V to 5.5V and delivers an adjustable 0 to 20mA for driving up to 10 white LEDs in series.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1            |     1 | 4.7µF ± 10%, 6.3V X5R capacitor (0603) Panasonic ECJ1VB0J475K or equivalent               |
-| C2, C7        |     2 | 0.47µF ± 20%, 50V X7R capacitors (1206) TDK C3216X7R1H474M or equivalent                  |
-| C3, C6        |     2 | 0.1µF ± 10%, 50V X7R capacitors (0603) TDK C1608X7R1H104K or equivalent                   |
-| C4, C5        |     0 | Not installed, ceramic capacitors                                                         |
-| C8            |     1 | 10µF ± 20%, 6.3V X5R capacitor (0805) Panasonic ECJ2FB0J106M or Taiyo Yuden JMK212BJ106MG |
-| C9            |     1 | 4700pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H472K or equivalent           |
-| C10           |     1 | 3300pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K or equivalent           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ± 10%, 6.3V X5R capacitor (0603) Panasonic ECJ1VB0J475K or equivalent |
+| C2, C7 | 2 | 0.47µF ± 20%, 50V X7R capacitors (1206) TDK C3216X7R1H474M or equivalent |
+| C3, C6 | 2 | 0.1µF ± 10%, 50V X7R capacitors (0603) TDK C1608X7R1H104K or equivalent |
+| C4, C5 | 0 | Not installed, ceramic capacitors |
+| C8 | 1 | 10µF ± 20%, 6.3V X5R capacitor (0805) Panasonic ECJ2FB0J106M or Taiyo Yuden JMK212BJ106MG |
+| C9 | 1 | 4700pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H472K or equivalent |
+| C10 | 1 | 3300pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K or equivalent |
 
 <!-- image -->
 
@@ -27,31 +27,31 @@ The MAX1553 evaluation kit (EV kit) is a fully assembled and tested printed circ
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE         |
-|---------------|---------------|--------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1553EVKIT+ | 0°C to +70°C* | 8 TDFN (3mm x 3mm) |
 
 ## Component List MAX1553 Circuit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                    |
-|---------------|-------|------------------------------------------------|
-| D1            |     1 | 30V Schottky diode (SOD-123) Toshiba CRS02     |
-| D2-D17        |    16 | White LEDs Nichia NSCW215T                     |
-| D18           |     1 | 60V, 1A Schottky diode (SMA) Central CMSH1-60M |
-| JU1, JU9      |     2 | 2-pin headers                                  |
-| JU2, JU8      |     2 | 3-pin headers                                  |
-| JU3           |     0 | Not installed, PCB open                        |
-| JU4-JU7       |     0 | Not installed, PCB short                       |
-| L1            |     1 | 33µH inductor TOKO #A920CY-330M (D62CB)        |
-| L2            |     1 | 15µH inductor TOKO #A920CY-150M (D62CB)        |
-| R1, R6        |     2 | 10.0 Ω ± 1% resistors (0603)                   |
-| R2            |     1 | 200k Ω ± 5% resistor (0603)                    |
-| R3, R4        |     2 | 10k Ω ± 5% resistors (0603)                    |
-| R5            |     1 | 330k Ω ± 5% resistor (0603)                    |
-| U1            |     1 | MAX1553ETA+ (8-pin TDFN)                       |
-| U2            |     1 | MAX1554ETA+ (8-pin TDFN)                       |
-| -             |     4 | Shunts, 2-position                             |
-| -             |     1 | PCB: MAX1553 Evaluation Kit+                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 30V Schottky diode (SOD-123) Toshiba CRS02 |
+| D2-D17 | 16 | White LEDs Nichia NSCW215T |
+| D18 | 1 | 60V, 1A Schottky diode (SMA) Central CMSH1-60M |
+| JU1, JU9 | 2 | 2-pin headers |
+| JU2, JU8 | 2 | 3-pin headers |
+| JU3 | 0 | Not installed, PCB open |
+| JU4-JU7 | 0 | Not installed, PCB short |
+| L1 | 1 | 33µH inductor TOKO #A920CY-330M (D62CB) |
+| L2 | 1 | 15µH inductor TOKO #A920CY-150M (D62CB) |
+| R1, R6 | 2 | 10.0 Ω ± 1% resistors (0603) |
+| R2 | 1 | 200k Ω ± 5% resistor (0603) |
+| R3, R4 | 2 | 10k Ω ± 5% resistors (0603) |
+| R5 | 1 | 330k Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX1553ETA+ (8-pin TDFN) |
+| U2 | 1 | MAX1554ETA+ (8-pin TDFN) |
+| - | 4 | Shunts, 2-position |
+| - | 1 | PCB: MAX1553 Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,17 +63,17 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER                      | PHONE        | WEBSITE               |
-|-------------------------------|--------------|-----------------------|
-| Central Semi- conductor Corp. | 631-435-1110 | www.centralsemi.com   |
-| Kamaya, Inc.                  | 260-489-1533 | www.kamaya.com        |
-| Murata Mfg. Co., Ltd.         | 770-436-1300 | www.murata.com        |
-| Nichia Corp.                  | 248-352-6575 | www.nichia.com        |
-| Panasonic Corp.               | 800-344-2112 | www.panasonic.com     |
-| Sumida Corp.                  | 847-545-6700 | www.sumida.com        |
-| Taiyo Yuden                   | 800-438-2496 | www.t-yuden.com       |
-| TDK Corp.                     | 847-803-6100 | www.component.tdk.com |
-| TOKO                          | 847-297-0070 | www.toko.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semi- conductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Kamaya, Inc. | 260-489-1533 | www.kamaya.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-438-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.toko.com |
 
 Note: Indicate that you are using the MAX1553/MAX1554 when contacting these component suppliers.
 
@@ -145,22 +145,22 @@ LED intensity can be controlled using the BRT2 input. BRT2 can be used either as
 
 ## Table 1. MAX1553 Circuit Jumper Functions
 
-| JUMPER   | FUNCTION                                                                                                      | DEFAULT SETTING                      |
-|----------|---------------------------------------------------------------------------------------------------------------|--------------------------------------|
-| JU1      | Connects V CC to BRT when no separate BRT control signal is used.                                             | Shorted.                             |
-| JU2      | EN Control. Jumper pin 1 to pin 2 for shutdown. Jumper pin 2 to pin 3 for enable.                             | Jumper 2 to 3. Enabled.              |
-| JU3      | Bypasses two of the six LEDs for four LED testing.                                                            | Open. Six LED operation.             |
-| JU4      | Connects on-board LEDs. Cut the PCB trace to power other LEDs.                                                | Shorted for on-board LEDs.           |
-| JU5      | The PCB trace connects V CC to IN for single-supply operation. Cut the trace to separately power V CC and IN. | Shorted for single-supply operation. |
+| JUMPER | FUNCTION | DEFAULT SETTING |
+| - | - | - |
+| JU1 | Connects V CC to BRT when no separate BRT control signal is used. | Shorted. |
+| JU2 | EN Control. Jumper pin 1 to pin 2 for shutdown. Jumper pin 2 to pin 3 for enable. | Jumper 2 to 3. Enabled. |
+| JU3 | Bypasses two of the six LEDs for four LED testing. | Open. Six LED operation. |
+| JU4 | Connects on-board LEDs. Cut the PCB trace to power other LEDs. | Shorted for on-board LEDs. |
+| JU5 | The PCB trace connects V CC to IN for single-supply operation. Cut the trace to separately power V CC and IN. | Shorted for single-supply operation. |
 
 ## Table 2. MAX1554 Circuit Jumper Functions
 
-| JUMPER   | FUNCTION                                                                                                  | DEFAULT SETTING                      |
-|----------|-----------------------------------------------------------------------------------------------------------|--------------------------------------|
-| JU6      | PCB trace connects V CC to IN for single-supply operation. Cut the trace to separately power V CC and IN. | Shorted for single-supply operation. |
-| JU7      | Connects on-board LEDs. Cut the PCB trace to power other LEDs.                                            | Shorted for on-board LEDs.           |
-| JU8      | EN Control. Jumper pin 1 to pin 2 for shutdown. Jumper pin 2 to pin 3 for enable.                         | Jumper 2 to 3. Enabled.              |
-| JU9      | Connects V CC to BRT when no separate BRT control signal is used.                                         | Shorted.                             |
+| JUMPER | FUNCTION | DEFAULT SETTING |
+| - | - | - |
+| JU6 | PCB trace connects V CC to IN for single-supply operation. Cut the trace to separately power V CC and IN. | Shorted for single-supply operation. |
+| JU7 | Connects on-board LEDs. Cut the PCB trace to power other LEDs. | Shorted for on-board LEDs. |
+| JU8 | EN Control. Jumper pin 1 to pin 2 for shutdown. Jumper pin 2 to pin 3 for enable. | Jumper 2 to 3. Enabled. |
+| JU9 | Connects V CC to BRT when no separate BRT control signal is used. | Shorted. |
 
 <!-- image -->
 

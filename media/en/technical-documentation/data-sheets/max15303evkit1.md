@@ -275,9 +275,9 @@ Figure 18. MAX15303 EV Kit Component Placement Guide-Bottom Assembly (Bottom Vie
 
 ## Ordering Information
 
-| PART             | TYPE                                    |
-|------------------|-----------------------------------------|
-| MAX15303EVKIT1   | MAX15303 EV Kit                         |
+| PART | TYPE |
+| - | - |
+| MAX15303EVKIT1 | MAX15303 EV Kit |
 | MAXPOWERTOOL002# | PowerTool USB-to-PMBus Interface Dongle |
 
 # Denotes RoHS compliant.
@@ -288,9 +288,9 @@ Evaluates: MAX15303
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/14           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

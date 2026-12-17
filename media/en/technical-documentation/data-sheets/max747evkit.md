@@ -5,9 +5,9 @@ The MAX747 evaluation kit (EV kit) provides a regulated 5.0V output voltage from
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX747EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX747EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_EV Kit
 
@@ -31,21 +31,21 @@ The MAX747 evaluation kit (EV kit) provides a regulated 5.0V output voltage from
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C3, C4        |     2 | 0.1µF ceramic capacitors                                                                |
-| C5            |     1 | 0.22µF ceramic capacitor                                                                |
-| C6            |     1 | 470pF ceramic capacitor                                                                 |
-| C1, C8        |     2 | 220µF, 10V, low-ESR tantalum capacitors AVX TPSE227M010R0100 or Sprague 595D227X0010R2T |
-| C2, C7        |     2 | 68µF, 20V, low-ESR tantalum capacitors AVX TPSE686M020R0150 or Sprague 595D686X0020R2T  |
-| D1            |     1 | 3A, 20V Schottky diode (SMT) Nihon NSQ03A02, Motorola MBRS340T3 or IR30BQ040            |
-| L1            |     1 | 33µH, 1.8A inductor (SMT) Sumida CDR125-330, CoilCraft D03316-333                       |
-| P1            |     1 | P-channel MOSFET (SO-8) Motorola MMSF3P02HD, Siliconix Si9430DY or IRF7204              |
-| R6            |     1 | 0.068 Ω , 5% resistor (SMT) Dale WSL-2010-R068-J or IRC LR2010-05-R068-J                |
-| U1            |     1 | MAX747CSD                                                                               |
-| JU1           |     1 | 3-pin header                                                                            |
-| None          |     1 | Shunt                                                                                   |
-| None          |     1 | MAX747 data sheet                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C3, C4 | 2 | 0.1µF ceramic capacitors |
+| C5 | 1 | 0.22µF ceramic capacitor |
+| C6 | 1 | 470pF ceramic capacitor |
+| C1, C8 | 2 | 220µF, 10V, low-ESR tantalum capacitors AVX TPSE227M010R0100 or Sprague 595D227X0010R2T |
+| C2, C7 | 2 | 68µF, 20V, low-ESR tantalum capacitors AVX TPSE686M020R0150 or Sprague 595D686X0020R2T |
+| D1 | 1 | 3A, 20V Schottky diode (SMT) Nihon NSQ03A02, Motorola MBRS340T3 or IR30BQ040 |
+| L1 | 1 | 33µH, 1.8A inductor (SMT) Sumida CDR125-330, CoilCraft D03316-333 |
+| P1 | 1 | P-channel MOSFET (SO-8) Motorola MMSF3P02HD, Siliconix Si9430DY or IRF7204 |
+| R6 | 1 | 0.068 Ω , 5% resistor (SMT) Dale WSL-2010-R068-J or IRC LR2010-05-R068-J |
+| U1 | 1 | MAX747CSD |
+| JU1 | 1 | 3-pin header |
+| None | 1 | Shunt |
+| None | 1 | MAX747 data sheet |
 
 1
 
@@ -53,28 +53,28 @@ The MAX747 evaluation kit (EV kit) provides a regulated 5.0V output voltage from
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER              | PHONE                         | FAX            |
-|-----------------------|-------------------------------|----------------|
-| Capacitors            |                               |                |
-| AVX                   | (207) 282-5111 (800) 282-4975 | (207) 283-1941 |
-| Matsuo                | (714) 969-2491                | (714) 960-6492 |
-| Murata Erie           | (814) 237-1431 (800) 831-9172 | (814) 238-0490 |
-| Sprague               | (603) 224-1961                | (603) 224-1430 |
-| Inductors             |                               |                |
-| CoilCraft             | (708) 639-6400                | (708) 639-1469 |
-| Coiltronics           | (407) 241-7876                | (407) 241-9339 |
-| Sumida                | (708) 956-0666                | (708) 956-0702 |
-| Diodes                |                               |                |
-| Central Semiconductor | (516) 435-1110                | (516) 435-1824 |
-| Motorola              | (602) 244-5303                | (602) 244-4015 |
-| Nihon                 | (805) 867-2555                | (805) 867-2556 |
-| Power MOSFETs         |                               |                |
-| IR                    | (310) 322-3331                | (310) 322-3332 |
-| Motorola              | (602) 244-3576                | (602) 244-4015 |
-| Siliconix             | (408) 988-8000                | (408) 970-3950 |
-| Resistors             |                               |                |
-| Dale-Vishay           | (402) 564-3131                | (402) 563-1841 |
-| IRC                   | (512) 992-7900                | (512) 992-3377 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Capacitors |  |  |
+| AVX | (207) 282-5111 (800) 282-4975 | (207) 283-1941 |
+| Matsuo | (714) 969-2491 | (714) 960-6492 |
+| Murata Erie | (814) 237-1431 (800) 831-9172 | (814) 238-0490 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Inductors |  |  |
+| CoilCraft | (708) 639-6400 | (708) 639-1469 |
+| Coiltronics | (407) 241-7876 | (407) 241-9339 |
+| Sumida | (708) 956-0666 | (708) 956-0702 |
+| Diodes |  |  |
+| Central Semiconductor | (516) 435-1110 | (516) 435-1824 |
+| Motorola | (602) 244-5303 | (602) 244-4015 |
+| Nihon | (805) 867-2555 | (805) 867-2556 |
+| Power MOSFETs |  |  |
+| IR | (310) 322-3331 | (310) 322-3332 |
+| Motorola | (602) 244-3576 | (602) 244-4015 |
+| Siliconix | (408) 988-8000 | (408) 970-3950 |
+| Resistors |  |  |
+| Dale-Vishay | (402) 564-3131 | (402) 563-1841 |
+| IRC | (512) 992-7900 | (512) 992-3377 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -93,10 +93,10 @@ The MAX747 has a TTL/CMOS-logic level input pin (SHDN) to disable the output.  T
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX747 OUTPUT              |
-|------------------|------------------|----------------------------|
-| 1 & 2            | Connected to GND | MAX747 Enabled, V OUT = 5V |
-| 2 & 3            | Connected to VIN | Shutdown Mode, V OUT = 0V  |
+| SHUNT LOCATION | SHDN PIN | MAX747 OUTPUT |
+| - | - | - |
+| 1 & 2 | Connected to GND | MAX747 Enabled, V OUT = 5V |
+| 2 & 3 | Connected to VIN | Shutdown Mode, V OUT = 0V |
 
 ## Setting the Output Voltage
 

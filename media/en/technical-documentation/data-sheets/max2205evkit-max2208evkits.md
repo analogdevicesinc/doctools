@@ -7,20 +7,20 @@ The MAX2205-MAX2208 evaluation kits (EV kits) simplify the evaluation of the MAX
 
 ## MAX2205Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| C1            |     1 | 47pF ±5% ceramic capacitor (0402) Murata GRP1555CIH470J   |
-| C2            |     1 | 27pF ±5% ceramic capacitor (0402) Murata GRP1555CIH270J   |
-| C3            |     1 | 22µF electrolytic capacitor, B case size AVX TAJB226K010  |
-| C4            |     1 | Not installed                                             |
-| SMA           |     1 | SMA connector, edge mount, 0.031in EFJohnson 142-0701-881 |
-| J1, J2        |     2 | 2-pin headers, 0.1in centers                              |
-| J3            |     1 | 1-pin header                                              |
-| JU1           |     1 | 3-pin header, 0.1in center                                |
-| R1            |     1 | 10k Ω ±5% resistor (0402)                                 |
-| R2            |     1 | 680 Ω ±5% resistor (0402)                                 |
-| R3-R6         |     4 | 200 Ω ±5% resistors (0402)                                |
-| U1            |     1 | MAX2205EBS                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47pF ±5% ceramic capacitor (0402) Murata GRP1555CIH470J |
+| C2 | 1 | 27pF ±5% ceramic capacitor (0402) Murata GRP1555CIH270J |
+| C3 | 1 | 22µF electrolytic capacitor, B case size AVX TAJB226K010 |
+| C4 | 1 | Not installed |
+| SMA | 1 | SMA connector, edge mount, 0.031in EFJohnson 142-0701-881 |
+| J1, J2 | 2 | 2-pin headers, 0.1in centers |
+| J3 | 1 | 1-pin header |
+| JU1 | 1 | 3-pin header, 0.1in center |
+| R1 | 1 | 10k Ω ±5% resistor (0402) |
+| R2 | 1 | 680 Ω ±5% resistor (0402) |
+| R3-R6 | 4 | 200 Ω ±5% resistors (0402) |
+| U1 | 1 | MAX2205EBS |
 
 Features
 
@@ -30,28 +30,28 @@ Features
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | IC PACKAGE    |
-|----------------|--------------|---------------|
-| -40°C to +85°C | 2 × 2 UCSP   | MAX2205 EVKIT |
-| -40°C to +85°C | 2 × 2 UCSP   | MAX2206 EVKIT |
-| -40°C to +85°C | 2 × 2 UCSP   | MAX2207 EVKIT |
-| -40°C to +85°C | 2 × 2 UCSP   | MAX2208 EVKIT |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| -40°C to +85°C | 2 × 2 UCSP | MAX2205 EVKIT |
+| -40°C to +85°C | 2 × 2 UCSP | MAX2206 EVKIT |
+| -40°C to +85°C | 2 × 2 UCSP | MAX2207 EVKIT |
+| -40°C to +85°C | 2 × 2 UCSP | MAX2208 EVKIT |
 
 ## MAX2206/MAX2207/MAX2208 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| C1            |     1 | 47pF ±5% ceramic capacitor (0402) Murata GRP1555CIH470J                       |
-| C2            |     1 | 27pF ±5% ceramic capacitor (0402) Murata GRP1555CIH270J                       |
-| C3            |     1 | 22µF capacitor, electrolytic, B case size AVX TAJB226K010                     |
-| C4            |     1 | Not installed                                                                 |
-| SMA           |     1 | SMA connector, edge mount, 0.031in EFJohnson 142-0701-881                     |
-| J1, J2        |     2 | 12-pin headers, 0.1in centers                                                 |
-| J3            |     1 | 1-pin header                                                                  |
-| JU1           |     1 | 3-pin header, 0.1in center                                                    |
-| R1            |     1 | 240 Ω ± 5% resistor (0402)                                                    |
-| R2            |     1 | 0 Ω ± 5% resistor (0402) (MAX2207/MAX2208), 10 Ω ± 5% resistor (MAX2206)      |
-| U1            |     1 | MAX2206EBS (MAX2206EVKIT) MAX2207EBS (MAX2207EVKIT) MAX2208EBS (MAX2208EVKIT) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47pF ±5% ceramic capacitor (0402) Murata GRP1555CIH470J |
+| C2 | 1 | 27pF ±5% ceramic capacitor (0402) Murata GRP1555CIH270J |
+| C3 | 1 | 22µF capacitor, electrolytic, B case size AVX TAJB226K010 |
+| C4 | 1 | Not installed |
+| SMA | 1 | SMA connector, edge mount, 0.031in EFJohnson 142-0701-881 |
+| J1, J2 | 2 | 12-pin headers, 0.1in centers |
+| J3 | 1 | 1-pin header |
+| JU1 | 1 | 3-pin header, 0.1in center |
+| R1 | 1 | 240 Ω ± 5% resistor (0402) |
+| R2 | 1 | 0 Ω ± 5% resistor (0402) (MAX2207/MAX2208), 10 Ω ± 5% resistor (MAX2206) |
+| U1 | 1 | MAX2206EBS (MAX2206EVKIT) MAX2207EBS (MAX2207EVKIT) MAX2208EBS (MAX2208EVKIT) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -81,12 +81,12 @@ This section provides a step-by-step guide to operating the EV kits and testing 
 
 ## Test Equipment Required
 
-| EQUIPMENT                                             | DESCRIPTION                                                                                 |
-|-------------------------------------------------------|---------------------------------------------------------------------------------------------|
+| EQUIPMENT | DESCRIPTION |
+| - | - |
 | Signal Generator with Digital Modulation Capabilities | Capable of delivering continuous wave (CW), CDMA, and TDMA signals with +15dBm output power |
-| Power Meter                                           | To accurately measure the power into the RF input                                           |
-| Power Supply                                          | Capable of up to 10mA at +2.7V to +6V                                                       |
-| Digital Multimeters (DMMs)                            | To measure output voltage and supply and output current                                     |
+| Power Meter | To accurately measure the power into the RF input |
+| Power Supply | Capable of up to 10mA at +2.7V to +6V |
+| Digital Multimeters (DMMs) | To measure output voltage and supply and output current |
 
 <!-- image -->
 

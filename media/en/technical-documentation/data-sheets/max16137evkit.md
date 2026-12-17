@@ -63,18 +63,18 @@ The EV kit includes a push button switch to clear the overvoltage latched output
 
 ## Table 1. NR (J1)
 
-| JU1 SHUNT POSITION   | DESCRIPTION                                                                                                                                 |
-|----------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| Installed*           | V NR = VDD (through pullup resistor R1). BIST is completed without the device pulling RST low when performing BIST during normal operation. |
-| Not Installed        | V NR = GND (through pulldown resistor R2). BIST is completed with device pulling RST low when performing BIST during normal operation.      |
+| JU1 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed* | V NR = VDD (through pullup resistor R1). BIST is completed without the device pulling RST low when performing BIST during normal operation. |
+| Not Installed | V NR = GND (through pulldown resistor R2). BIST is completed with device pulling RST low when performing BIST during normal operation. |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE NUMBER   | WEBSITE               |
-|------------|----------------|-----------------------|
-| Murata     | 770-436-1300   | www.murata.com        |
-| TDK        | 847-803-6100   | www.component.tdk.com |
-| Panasonic  | 800-344-2112   | www.panasonic.com     |
+| SUPPLIER | PHONE NUMBER | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Panasonic | 800-344-2112 | www.panasonic.com |
 
 Note:
 
@@ -82,8 +82,8 @@ Indicate using the MAX16137 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16137EVKIT# | EV Kit |
 
 # Denotes RoHS
@@ -100,18 +100,18 @@ Jumper  (J1)  allows  the  MAX16137  to  perform  BIST either  by  pulling RST l
 
 ## MAX16137 EV Kit Bill of Materials
 
-| DESIGNATION                                  |   QTY | DESCRIPTION                                                                                                          |
-|----------------------------------------------|-------|----------------------------------------------------------------------------------------------------------------------|
-| C1                                           |     1 | 0.1µF ±10%, 100V X7R ceramic capacitors (1206) Murata: GRM31CR72E104KW03, GRM319R72A104KA01 TDK: C3216X7R2A104K160AA |
-| C2                                           |     1 | Not installed, capacitor (0603)                                                                                      |
-| VDD, VMON, GND                               |     3 | 20G tinned copper bus wire from/into 'U' shaped loops (0.25in off the PCB)                                           |
-| VDD, OV , RST , BIST , CLR / BIST , GND (X2) |     7 | Test points Vero Technologies                                                                                        |
-| J1                                           |     1 | 2-pin headers, 0.1in centers                                                                                         |
-| PB                                           |     1 | 15V, 20mA 100Ω SPST push-button switch Panasonic: EVQ-Q2K03W                                                         |
-| R1-R3                                        |     1 | 10kΩ ±5% (0603)                                                                                                      |
-| U1                                           |     1 | MAX1613700/VY+                                                                                                       |
-| -                                            |     1 | Shunts                                                                                                               |
-| -                                            |     1 | PCB: MAX16137 EVALUATION KIT                                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 100V X7R ceramic capacitors (1206) Murata: GRM31CR72E104KW03, GRM319R72A104KA01 TDK: C3216X7R2A104K160AA |
+| C2 | 1 | Not installed, capacitor (0603) |
+| VDD, VMON, GND | 3 | 20G tinned copper bus wire from/into 'U' shaped loops (0.25in off the PCB) |
+| VDD, OV , RST , BIST , CLR / BIST , GND (X2) | 7 | Test points Vero Technologies |
+| J1 | 1 | 2-pin headers, 0.1in centers |
+| PB | 1 | 15V, 20mA 100Ω SPST push-button switch Panasonic: EVQ-Q2K03W |
+| R1-R3 | 1 | 10kΩ ±5% (0603) |
+| U1 | 1 | MAX1613700/VY+ |
+| - | 1 | Shunts |
+| - | 1 | PCB: MAX16137 EVALUATION KIT |
 
 │
 
@@ -143,9 +143,9 @@ Figure 6. MAX16137 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2 /21           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2 /21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

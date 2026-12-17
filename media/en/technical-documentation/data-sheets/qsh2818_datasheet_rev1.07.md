@@ -25,31 +25,31 @@ V 1.07
 
 ## Table of Contents
 
-| 1     | Life Support Policy.............................................................................................................................3                                                                                                                                   | Life Support Policy.............................................................................................................................3                                                                                                                                   |
-|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 2     | Features ............................................................................................................................................4                                                                                                                              | Features ............................................................................................................................................4                                                                                                                              |
-| 3     | Order Codes ......................................................................................................................................6                                                                                                                                 | Order Codes ......................................................................................................................................6                                                                                                                                 |
-| 4     | Mechanical dimensions.....................................................................................................................7                                                                                                                                         | Mechanical dimensions.....................................................................................................................7                                                                                                                                         |
-| 4.1   | Lead wire configuration.............................................................................................................7                                                                                                                                               | Lead wire configuration.............................................................................................................7                                                                                                                                               |
-| 4.2   | Dimensions................................................................................................................................8                                                                                                                                         | Dimensions................................................................................................................................8                                                                                                                                         |
-| 5     | Torque Figures ..................................................................................................................................9                                                                                                                                  | Torque Figures ..................................................................................................................................9                                                                                                                                  |
-| 5.1   | Motor QSH2818-32-07-006.......................................................................................................9                                                                                                                                                     | Motor QSH2818-32-07-006.......................................................................................................9                                                                                                                                                     |
-| 5.2   | Motor QSH2818-51-07-012.................................................................................................... 10                                                                                                                                                      | Motor QSH2818-51-07-012.................................................................................................... 10                                                                                                                                                      |
-| 6     | Considerations for Operation ........................................................................................................ 11                                                                                                                                            | Considerations for Operation ........................................................................................................ 11                                                                                                                                            |
-| 6.1   | Choosing the best fitting motor for an application................................................................ 11                                                                                                                                                               | Choosing the best fitting motor for an application................................................................ 11                                                                                                                                                               |
-| 6.1.1 | Determining the maximum torque required................................................................. 11                                                                                                                                                                         | Determining the maximum torque required................................................................. 11                                                                                                                                                                         |
-| 6.2   | Motor current setting............................................................................................................. 12                                                                                                                                               | Motor current setting............................................................................................................. 12                                                                                                                                               |
-| 6.2.1 | Choosing the optimum current setting ......................................................................... 12                                                                                                                                                                   | Choosing the optimum current setting ......................................................................... 12                                                                                                                                                                   |
-| 6.2.2 | Choosing the standby current ....................................................................................... 13                                                                                                                                                             | Choosing the standby current ....................................................................................... 13                                                                                                                                                             |
-| 6.3   | Motor driver supply voltage................................................................................................... 14                                                                                                                                                   | Motor driver supply voltage................................................................................................... 14                                                                                                                                                   |
-| 6.3.1 | Determining if the given driver voltage is sufficient ..................................................... 14                                                                                                                                                                      | Determining if the given driver voltage is sufficient ..................................................... 14                                                                                                                                                                      |
-| 6.4   | Back EMF (BEMF).................................................................................................................... 16                                                                                                                                              | Back EMF (BEMF).................................................................................................................... 16                                                                                                                                              |
-| 6.5   | Choosing the commutation scheme....................................................................................... 16                                                                                                                                                           | Choosing the commutation scheme....................................................................................... 16                                                                                                                                                           |
-|       | 6.5.1 Fullstepping.................................................................................................................... 18                                                                                                                                           | 6.5.1 Fullstepping.................................................................................................................... 18                                                                                                                                           |
-|       | Avoiding motor resonance in fullstep operation ................................................ 18                                                                                                                                                                                  | Avoiding motor resonance in fullstep operation ................................................ 18                                                                                                                                                                                  |
-| 6.6   |                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                     |
-|       | Optimum motor settings........................................................................................................ 18 Revision history.............................................................................................................................. 19 | Optimum motor settings........................................................................................................ 18 Revision history.............................................................................................................................. 19 |
-|       | 7.1 Documentation revision......................................................................................................... 19                                                                                                                                              | 7.1 Documentation revision......................................................................................................... 19                                                                                                                                              |
+| 1 | Life Support Policy.............................................................................................................................3 | Life Support Policy.............................................................................................................................3 |
+| - | - | - |
+| 2 | Features ............................................................................................................................................4 | Features ............................................................................................................................................4 |
+| 3 | Order Codes ......................................................................................................................................6 | Order Codes ......................................................................................................................................6 |
+| 4 | Mechanical dimensions.....................................................................................................................7 | Mechanical dimensions.....................................................................................................................7 |
+| 4.1 | Lead wire configuration.............................................................................................................7 | Lead wire configuration.............................................................................................................7 |
+| 4.2 | Dimensions................................................................................................................................8 | Dimensions................................................................................................................................8 |
+| 5 | Torque Figures ..................................................................................................................................9 | Torque Figures ..................................................................................................................................9 |
+| 5.1 | Motor QSH2818-32-07-006.......................................................................................................9 | Motor QSH2818-32-07-006.......................................................................................................9 |
+| 5.2 | Motor QSH2818-51-07-012.................................................................................................... 10 | Motor QSH2818-51-07-012.................................................................................................... 10 |
+| 6 | Considerations for Operation ........................................................................................................ 11 | Considerations for Operation ........................................................................................................ 11 |
+| 6.1 | Choosing the best fitting motor for an application................................................................ 11 | Choosing the best fitting motor for an application................................................................ 11 |
+| 6.1.1 | Determining the maximum torque required................................................................. 11 | Determining the maximum torque required................................................................. 11 |
+| 6.2 | Motor current setting............................................................................................................. 12 | Motor current setting............................................................................................................. 12 |
+| 6.2.1 | Choosing the optimum current setting ......................................................................... 12 | Choosing the optimum current setting ......................................................................... 12 |
+| 6.2.2 | Choosing the standby current ....................................................................................... 13 | Choosing the standby current ....................................................................................... 13 |
+| 6.3 | Motor driver supply voltage................................................................................................... 14 | Motor driver supply voltage................................................................................................... 14 |
+| 6.3.1 | Determining if the given driver voltage is sufficient ..................................................... 14 | Determining if the given driver voltage is sufficient ..................................................... 14 |
+| 6.4 | Back EMF (BEMF).................................................................................................................... 16 | Back EMF (BEMF).................................................................................................................... 16 |
+| 6.5 | Choosing the commutation scheme....................................................................................... 16 | Choosing the commutation scheme....................................................................................... 16 |
+|  | 6.5.1 Fullstepping.................................................................................................................... 18 | 6.5.1 Fullstepping.................................................................................................................... 18 |
+|  | Avoiding motor resonance in fullstep operation ................................................ 18 | Avoiding motor resonance in fullstep operation ................................................ 18 |
+| 6.6 |  |  |
+|  | Optimum motor settings........................................................................................................ 18 Revision history.............................................................................................................................. 19 | Optimum motor settings........................................................................................................ 18 Revision history.............................................................................................................................. 19 |
+|  | 7.1 Documentation revision......................................................................................................... 19 | 7.1 Documentation revision......................................................................................................... 19 |
 
 ## 1 Life Support Policy
 
@@ -80,48 +80,48 @@ These two-phase hybrid stepper motors are optimized for microstepping and give a
 
 Table 1 : Motor technical data
 
-| Specifications                      | Parameter   | Units   | QSH2818    | QSH2818    |
-|-------------------------------------|-------------|---------|------------|------------|
-|                                     |             |         | -32-07-006 | -51-07-012 |
-| Rated Voltage                       | V RATED     | V       | 3.8        | 6.2        |
-| Rated Phase Current                 | I RMS_RATED | A       | 0.67       | 0.67       |
-| Phase Resistance at 20°C            | R COIL      | Ω       | 5.6        | 9.2        |
-| Phase Inductance (typ.)             |             | mH      | 3.4        | 7.2        |
-| Holding Torque (typ.)               |             | Ncm     | 6          | 12         |
-| Holding Torque (typ.)               |             | oz in   | 8.5        | 17.0       |
-| Detent Torque                       |             | Ncm     |            |            |
-| Rotor Inertia                       |             | g cm 2  | 9          | 18         |
-| Weight (Mass)                       |             | Kg      | 0.11       | 0.2        |
-| Insulation Class                    |             |         | B          | B          |
-| Insulation Resistance               |             | Ω       | 100M       | 100M       |
-| Dialectic Strength (for one minute) |             | VAC     | 500        | 500        |
-| Connection Wires                    |             | N°      | 4          | 4          |
-| Max applicable Voltage              |             | V       | 36         | 36         |
+| Specifications | Parameter | Units | QSH2818 | QSH2818 |
+| - | - | - | - | - |
+|  |  |  | -32-07-006 | -51-07-012 |
+| Rated Voltage | V RATED | V | 3.8 | 6.2 |
+| Rated Phase Current | I RMS_RATED | A | 0.67 | 0.67 |
+| Phase Resistance at 20°C | R COIL | Ω | 5.6 | 9.2 |
+| Phase Inductance (typ.) |  | mH | 3.4 | 7.2 |
+| Holding Torque (typ.) |  | Ncm | 6 | 12 |
+| Holding Torque (typ.) |  | oz in | 8.5 | 17.0 |
+| Detent Torque |  | Ncm |  |  |
+| Rotor Inertia |  | g cm 2 | 9 | 18 |
+| Weight (Mass) |  | Kg | 0.11 | 0.2 |
+| Insulation Class |  |  | B | B |
+| Insulation Resistance |  | Ω | 100M | 100M |
+| Dialectic Strength (for one minute) |  | VAC | 500 | 500 |
+| Connection Wires |  | N° | 4 | 4 |
+| Max applicable Voltage |  | V | 36 | 36 |
 
-| Step angle                                    |       | °   | 1.8       | 1.8       |
-|-----------------------------------------------|-------|-----|-----------|-----------|
-| Step angle Accuracy (max.)                    |       | %   | 5         | 5         |
-| Flange Size (max.)                            |       | mm  | 28.0      | 28.0      |
-| Motor Length (max.)                           | L MAX | mm  | 32        | 51        |
-| Axis Diameter                                 |       | mm  | 5.0       | 5.0       |
-| Axis Length (typ.)                            |       | mm  | 20.0      | 20.0      |
-| Shaft Radial Play (450g load)                 |       | mm  | 0.02      | 0.02      |
-| Shaft Axial Play (450g load)                  |       | mm  | 0.08      | 0.08      |
-| Maximum Radial Force (20 mmfrom front flange) |       | N   | 28        | 28        |
-| Maximum Axial Force                           |       | N   | 10        | 10        |
-| Ambient Temperature                           |       | °C  | -20 … +50 | -20 … +50 |
-| Temp Rise (rated current, 2phase on)          |       | °C  | max. 80   | max. 80   |
-| Winding Thermal Time Constant                 |       | min | 10        | 12        |
-| Surface Thermal Time Constant                 |       | min | 12        | 19        |
+| Step angle |  | ° | 1.8 | 1.8 |
+| - | - | - | - | - |
+| Step angle Accuracy (max.) |  | % | 5 | 5 |
+| Flange Size (max.) |  | mm | 28.0 | 28.0 |
+| Motor Length (max.) | L MAX | mm | 32 | 51 |
+| Axis Diameter |  | mm | 5.0 | 5.0 |
+| Axis Length (typ.) |  | mm | 20.0 | 20.0 |
+| Shaft Radial Play (450g load) |  | mm | 0.02 | 0.02 |
+| Shaft Axial Play (450g load) |  | mm | 0.08 | 0.08 |
+| Maximum Radial Force (20 mmfrom front flange) |  | N | 28 | 28 |
+| Maximum Axial Force |  | N | 10 | 10 |
+| Ambient Temperature |  | °C | -20 … +50 | -20 … +50 |
+| Temp Rise (rated current, 2phase on) |  | °C | max. 80 | max. 80 |
+| Winding Thermal Time Constant |  | min | 10 | 12 |
+| Surface Thermal Time Constant |  | min | 12 | 19 |
 
 ## 3 Order Codes
 
 Table 2 : Order Codes
 
-| Order code         | Description                            | Dimensions (mm)   |
-|--------------------|----------------------------------------|-------------------|
-| QSH2818-32-07- 006 | QMot stepper motor 28mm, 0.67A, 6 Ncm  | 28 x 28 x 32      |
-| QSH2818-51-07- 012 | QMot stepper motor 28mm, 0.67A, 12 Ncm | 28 x 28 x 51      |
+| Order code | Description | Dimensions (mm) |
+| - | - | - |
+| QSH2818-32-07- 006 | QMot stepper motor 28mm, 0.67A, 6 Ncm | 28 x 28 x 32 |
+| QSH2818-51-07- 012 | QMot stepper motor 28mm, 0.67A, 12 Ncm | 28 x 28 x 51 |
 
 ## 4 Mechanical dimensions
 
@@ -129,12 +129,12 @@ Table 2 : Order Codes
 
 Figure 1 : Lead wire configuration
 
-| Cable type   | Gauge        | Coil   | Function           | Length       |
-|--------------|--------------|--------|--------------------|--------------|
-| Black        | UL1430 AWG26 | A      | Motor coil A pin 1 | 300mm+/-10mm |
-| Green        | UL1430 AWG26 | A-     | Motor coil A pin 2 | 300mm+/-10mm |
-| Red          | UL1430 AWG26 | B      | Motor coil B pin 1 | 300mm+/-10mm |
-| Blue         | UL1430 AWG26 | B-     | Motor coil B pin 2 | 300mm+/-10mm |
+| Cable type | Gauge | Coil | Function | Length |
+| - | - | - | - | - |
+| Black | UL1430 AWG26 | A | Motor coil A pin 1 | 300mm+/-10mm |
+| Green | UL1430 AWG26 | A- | Motor coil A pin 2 | 300mm+/-10mm |
+| Red | UL1430 AWG26 | B | Motor coil B pin 1 | 300mm+/-10mm |
+| Blue | UL1430 AWG26 | B- | Motor coil B pin 2 | 300mm+/-10mm |
 
 Table 3 : Lead wire configuration
 
@@ -148,9 +148,9 @@ Figure 2 : Dimensions (all values in mm)
 
 28
 
-| QSH2818   |   -32-07-006 |   -51-07-012 |
-|-----------|--------------|--------------|
-| Length    |           32 |           51 |
+| QSH2818 | -32-07-006 | -51-07-012 |
+| - | - | - |
+| Length | 32 | 51 |
 
 ## 5 Torque Figures
 
@@ -192,17 +192,17 @@ Basically, the motor torque is proportional to the motor current if the current 
 
 Table 4 : Motor current settings
 
-| Percentage of rated current   | Percentage of motor torque   | Percentage of static motor power dissipation   | Comment                                                                              |
-|-------------------------------|------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------|
-| 150%                          | ≤150%                        | 225%                                           | Limit operation to a few seconds                                                     |
-| 125%                          | 125%                         | 156%                                           | Operation possible for a limited time                                                |
-| 100%                          | 100%                         | 100% = 2 * I RMS_RATED * R COIL                | Normal operation                                                                     |
-| 85%                           | 85%                          | 72%                                            | Normal operation                                                                     |
-| 75%                           | 75%                          | 56%                                            | Normal operation                                                                     |
-| 50%                           | 50%                          | 25%                                            | Reduced microstep exactness due to torque reducing in the magnitude of detent torque |
-| 38%                           | 38%                          | 14%                                            | - ' -                                                                                |
-| 25%                           | 25%                          | 6%                                             | - ' -                                                                                |
-| 0%                            | see detent torque            | 0%                                             | Motor might lose position if the application's friction is too low                   |
+| Percentage of rated current | Percentage of motor torque | Percentage of static motor power dissipation | Comment |
+| - | - | - | - |
+| 150% | ≤150% | 225% | Limit operation to a few seconds |
+| 125% | 125% | 156% | Operation possible for a limited time |
+| 100% | 100% | 100% = 2 * I RMS_RATED * R COIL | Normal operation |
+| 85% | 85% | 72% | Normal operation |
+| 75% | 75% | 56% | Normal operation |
+| 50% | 50% | 25% | Reduced microstep exactness due to torque reducing in the magnitude of detent torque |
+| 38% | 38% | 14% | - ' - |
+| 25% | 25% | 6% | - ' - |
+| 0% | see detent torque | 0% | Motor might lose position if the application's friction is too low |
 
 ## 6.2.1 Choosing the optimum current setting
 
@@ -232,11 +232,11 @@ For a chopper driver, consider the following corner values for the driver supply
 
 Table 5 : Driver supply voltage considerations
 
-| Parameter                           | Value                                  | Comment                                                                                                                                                                                                        |
-|-------------------------------------|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Minimum driver supply voltage       | 2 * U COIL_NOM                         | Very limited motor velocity. Only slow movement without torque reduction. Chopper noise might become audible.                                                                                                  |
-| Optimum driver supply voltage       | ≥ 4 * U COIL_NOM and ≤ 22 * U COIL_NOM | Choose the best fitting voltage in this range using the motor torque curve and the driver data. You can scale the torque curve proportionally to the actual driver supply voltage.                             |
-| Maximum rated driver supply voltage | 25 * U COIL_NOM                        | When exceeding this value, the magnetic switching losses in the motor reach a relevant magnitude and the motor might get too hot at nominal current. Thus, there is no benefit in further raising the voltage. |
+| Parameter | Value | Comment |
+| - | - | - |
+| Minimum driver supply voltage | 2 * U COIL_NOM | Very limited motor velocity. Only slow movement without torque reduction. Chopper noise might become audible. |
+| Optimum driver supply voltage | ≥ 4 * U COIL_NOM and ≤ 22 * U COIL_NOM | Choose the best fitting voltage in this range using the motor torque curve and the driver data. You can scale the torque curve proportionally to the actual driver supply voltage. |
+| Maximum rated driver supply voltage | 25 * U COIL_NOM | When exceeding this value, the magnetic switching losses in the motor reach a relevant magnitude and the motor might get too hot at nominal current. Thus, there is no benefit in further raising the voltage. |
 
 ## 6.3.1 Determining if the given driver voltage is sufficient
 
@@ -276,12 +276,12 @@ While the motor performance curves are depicted for fullstepping and halfsteppin
 
 Table 6 : Comparing microstepping and fullstepping
 
-| Driver Scheme                                               | Resolution                                | Velocity range                                                            | Torque                                                                       | Comments                                                              |
-|-------------------------------------------------------------|-------------------------------------------|---------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| Fullstepping                                                | 200 steps per rotation                    | Low to very high. Skip resonance areas in low to medium velocity range.   | Full torque if dam- pener used, otherwise reduced torque in re- sonance area | Audible noise especially at low velocities                            |
-| Halfstepping                                                | 200 steps per rotation * 2                | Low to very high. Skip resonance areas in low to me- dium velocity range. | Full torque if dam- pener used, otherwise reduced torque in re- sonance area | Audible noise especially at low velocities                            |
-| Microstepping                                               | 200 * (number of microsteps) per rotation | Low to high.                                                              | Reduced torque at very high velocity                                         | Low noise, smooth motor behavior                                      |
-| Mixed: Micro- stepping and fullstepping for high velocities | 200 * (number of microsteps) per rotation | Low to very high.                                                         | Full torque                                                                  | At high velocities, there is no audible difference for full- stepping |
+| Driver Scheme | Resolution | Velocity range | Torque | Comments |
+| - | - | - | - | - |
+| Fullstepping | 200 steps per rotation | Low to very high. Skip resonance areas in low to medium velocity range. | Full torque if dam- pener used, otherwise reduced torque in re- sonance area | Audible noise especially at low velocities |
+| Halfstepping | 200 steps per rotation * 2 | Low to very high. Skip resonance areas in low to me- dium velocity range. | Full torque if dam- pener used, otherwise reduced torque in re- sonance area | Audible noise especially at low velocities |
+| Microstepping | 200 * (number of microsteps) per rotation | Low to high. | Reduced torque at very high velocity | Low noise, smooth motor behavior |
+| Mixed: Micro- stepping and fullstepping for high velocities | 200 * (number of microsteps) per rotation | Low to very high. | Full torque | At high velocities, there is no audible difference for full- stepping |
 
 Microstepping gives the best performance for most applications and can be considered as state-of-the art.  However,  fullstepping  allows  some  ten  percent  higher  motor  velocities,  when  compared  to microstepping. A combination of microstepping at low and medium velocities and fullstepping at high velocities gives best performance at all velocities and is most universal. Most Trinamic driver modules support all three modes.
 
@@ -301,13 +301,13 @@ The following table shows the settings for the highest reachable fullstep veloci
 
 Table 7 : Optimum motor settings
 
-| Optimum Motor Settings                          | Unit   | QSH2818    | QSH2818    |
-|-------------------------------------------------|--------|------------|------------|
-|                                                 |        | -32-07-006 | -51-07-012 |
-| Motor current (RMS)                             | A      | 0.67       | 0.67       |
-| Motor voltage                                   | V      | 24         | 24         |
-| Maximum microstep velocity = Fullstep threshold | RPS    | 5.817      | 4.578      |
-| Maximum fullstep velocity                       | RPS    | 12.875     | 9.155      |
+| Optimum Motor Settings | Unit | QSH2818 | QSH2818 |
+| - | - | - | - |
+|  |  | -32-07-006 | -51-07-012 |
+| Motor current (RMS) | A | 0.67 | 0.67 |
+| Motor voltage | V | 24 | 24 |
+| Maximum microstep velocity = Fullstep threshold | RPS | 5.817 | 4.578 |
+| Maximum fullstep velocity | RPS | 12.875 | 9.155 |
 
 ## 7 Revision history
 
@@ -315,13 +315,13 @@ Table 7 : Optimum motor settings
 
 Table 8 : Documentation revision
 
-|   Version | Comment         | Description                                                                                           |
-|-----------|-----------------|-------------------------------------------------------------------------------------------------------|
-|      1    | Initial Release |                                                                                                       |
-|      1.01 | 2007-JUN-07     | Chapter 6.6 optimum motor settings added                                                              |
-|      1.02 | 2007-NOV-13     | Chapter 6.4 Back EMF (BEMF) added                                                                     |
-|      1.03 | 2010-AUG-11     | New technical drawing of the motor, minor changes                                                     |
-|      1.04 | 2010-OCT-19     | Minor changes                                                                                         |
-|      1.05 | 2019-DEC-11     | Wire type update to UL1430 Company address update. Motor Drawings updated. TMCM-110 settings removed. |
-|      1.06 | 2020-AUG-14     | Motor cable length information added. Thermal time constant information added.                        |
-|      1.07 | 2023-APR-24     | Typos and layout corrected.                                                                           |
+| Version | Comment | Description |
+| - | - | - |
+| 1 | Initial Release |  |
+| 1.01 | 2007-JUN-07 | Chapter 6.6 optimum motor settings added |
+| 1.02 | 2007-NOV-13 | Chapter 6.4 Back EMF (BEMF) added |
+| 1.03 | 2010-AUG-11 | New technical drawing of the motor, minor changes |
+| 1.04 | 2010-OCT-19 | Minor changes |
+| 1.05 | 2019-DEC-11 | Wire type update to UL1430 Company address update. Motor Drawings updated. TMCM-110 settings removed. |
+| 1.06 | 2020-AUG-14 | Motor cable length information added. Thermal time constant information added. |
+| 1.07 | 2023-APR-24 | Typos and layout corrected. |

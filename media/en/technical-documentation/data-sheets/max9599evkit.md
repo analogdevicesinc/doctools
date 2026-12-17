@@ -9,16 +9,16 @@ The  EV  kit  is  configured  to  operate  entirely  from  the USB power and thu
 
 The  EV  kit  features  a  USB-to-I 2 C  interface  circuit.  The EV  kit  features  Windows  XP M -,  Windows  Vista M -,  and Windows M 7-compatible software with a graphical user interface (GUI) for exercising the features of the device. The  EV  kit  can  also  connect  to  a  user-supplied  I 2 C interface circuit for stand-alone operation.
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                            |
-|-------------------------------------------------|-------|------------------------------------------------------------------------|
-| AVDD, DVDD, VBUS, +2.5V, +8V, +18V              |     6 | Red multipurpose test points (63 mil drill size)                       |
-| C1-C14                                          |     0 | Not installed, ceramic capacitors (0603)                               |
-| C15, C17, C19, C25, C27-C30, C32, C33, C34, C44 |    12 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) Murata GRM188R61H104K |
-| C16                                             |     1 | 10 F F Q 10%, 35V X7R ceramic capacitor (1210) Murata GRM32ER7YA106K   |
-| C18, C20, C23, C50                              |     4 | 10 F F Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K  |
-| C21, C31, C40, C41, C46, C48                    |     6 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K   |
-| C22, C49                                        |     2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K  |
-| C26                                             |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AVDD, DVDD, VBUS, +2.5V, +8V, +18V | 6 | Red multipurpose test points (63 mil drill size) |
+| C1-C14 | 0 | Not installed, ceramic capacitors (0603) |
+| C15, C17, C19, C25, C27-C30, C32, C33, C34, C44 | 12 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) Murata GRM188R61H104K |
+| C16 | 1 | 10 F F Q 10%, 35V X7R ceramic capacitor (1210) Murata GRM32ER7YA106K |
+| C18, C20, C23, C50 | 4 | 10 F F Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
+| C21, C31, C40, C41, C46, C48 | 6 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C22, C49 | 2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K |
+| C26 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -44,36 +44,36 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C35, C36      |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J      |
-| C37           |     1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
-| C38, C39      |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J      |
-| C45, C47      |     2 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M  |
-| D1            |     1 | Green LED (0603)                                                        |
-| D2, D3        |     2 | 30V, 1A Schottky diodes (SOD123) Diodes Inc. B130LAW-7_F                |
-| GND           |     2 | Black multipurpose test points (63 mil drill size)                      |
-| H1            |     0 | Not installed, 34-pin (2 x 17) header                                   |
-| H2            |     0 | Not installed, 14-pin (2 x 7) header                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C35, C36 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C37 | 1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C38, C39 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C45, C47 | 2 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| D1 | 1 | Green LED (0603) |
+| D2, D3 | 2 | 30V, 1A Schottky diodes (SOD123) Diodes Inc. B130LAW-7_F |
+| GND | 2 | Black multipurpose test points (63 mil drill size) |
+| H1 | 0 | Not installed, 34-pin (2 x 17) header |
+| H2 | 0 | Not installed, 14-pin (2 x 7) header |
 
-| DESIGNATION       |   QTY | DESCRIPTION                                               |
-|-------------------|-------|-----------------------------------------------------------|
-| JU1, JU2, JU3     |     3 | 3-pin headers                                             |
-| JU4-JU7           |     4 | 2-pin headers                                             |
-| JU8, JU9          |     0 | Not installed, 2-pin headers                              |
-| L1, L2            |     2 | 47 F H, 170mA inductors (1210) Murata LQH32CN470K23L      |
-| PL_GMA1- PL_GMA14 |     0 | Not installed, miniature test points                      |
-| R1-R14            |    14 | 0 I Q 5% resistors (0603)                                 |
-| R15-R29           |     0 | Not installed, resistors (0603)                           |
-| R30, R31          |     2 | 1k I Q 5% resistors (0603)                                |
-| R32               |     1 | 54.9k I Q 1% resistor (0603)                              |
-| R33, R46          |     2 | 10.2k I Q 1% resistors (0603)                             |
-| R36, R37          |     2 | 27 I Q 5% resistors (0603)                                |
-| R38               |     1 | 1.5k I Q 5% resistor (0603)                               |
-| R43               |     1 | 220 I Q 5% resistor (0603)                                |
-| R45               |     1 | 137k I Q 1% resistor (0603)                               |
-| U1                |     1 | Programmable gamma buffers (24 TQFN-EP) Maxim MAX9599ETG+ |
-| U2                |     1 | Microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4-JU7 | 4 | 2-pin headers |
+| JU8, JU9 | 0 | Not installed, 2-pin headers |
+| L1, L2 | 2 | 47 F H, 170mA inductors (1210) Murata LQH32CN470K23L |
+| PL_GMA1- PL_GMA14 | 0 | Not installed, miniature test points |
+| R1-R14 | 14 | 0 I Q 5% resistors (0603) |
+| R15-R29 | 0 | Not installed, resistors (0603) |
+| R30, R31 | 2 | 1k I Q 5% resistors (0603) |
+| R32 | 1 | 54.9k I Q 1% resistor (0603) |
+| R33, R46 | 2 | 10.2k I Q 1% resistors (0603) |
+| R36, R37 | 2 | 27 I Q 5% resistors (0603) |
+| R38 | 1 | 1.5k I Q 5% resistor (0603) |
+| R43 | 1 | 220 I Q 5% resistor (0603) |
+| R45 | 1 | 137k I Q 1% resistor (0603) |
+| U1 | 1 | Programmable gamma buffers (24 TQFN-EP) Maxim MAX9599ETG+ |
+| U2 | 1 | Microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+ |
 
 ## MAX9599 Evaluation Kit
 
@@ -81,38 +81,38 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| U3, U7        |     2 | 30V boost converters (6 TDFN-EP) Maxim MAX1605ETT+         |
-| U4            |     1 | UART-to-USB converter (32 TQFP) FT232BL                    |
-| U5            |     1 | 3.3V, 120mA regulator (5 SC70) Maxim MAX8511EXK33+         |
-| U6            |     1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8511EXK25+         |
-| U8            |     1 | Level translator (10 µMAX ® ) Maxim MAX1840EUB+            |
-| USB           |     1 | USB type-B right-angle PC-mount receptacle                 |
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0 |
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0  |
-| -             |     7 | Shunts (JU1-JU7)                                           |
-| -             |     1 | PCB: MAX9599 EVALUATION KIT                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3, U7 | 2 | 30V boost converters (6 TDFN-EP) Maxim MAX1605ETT+ |
+| U4 | 1 | UART-to-USB converter (32 TQFP) FT232BL |
+| U5 | 1 | 3.3V, 120mA regulator (5 SC70) Maxim MAX8511EXK33+ |
+| U6 | 1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U8 | 1 | Level translator (10 µMAX ® ) Maxim MAX1840EUB+ |
+| USB | 1 | USB type-B right-angle PC-mount receptacle |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 7 | Shunts (JU1-JU7) |
+| - | 1 | PCB: MAX9599 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX9599 when contacting these component suppliers.
 
 ## MAX9599 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX9599.EXE             | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINSTALL.EXE           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9599.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -253,30 +253,30 @@ The device has three supply inputs (AVDD, DVDD, and PGM) that require powering w
 
 ## Table 1. Jumper Descriptions (JU1-JU7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                        |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | On-board AVDD. Connects AVDD to the on-board +8V supply.                                                           |
-| JU1      | 2-3              | User-supplied AVDD. Apply an external supply voltage between the EXT_AVDD and nearest GND PCB pads.                |
-| JU2      | 1-2*             | On-board DVDD. Connects DVDD to the on-board +2.5V supply.                                                         |
-| JU2      | 2-3              | User-supplied DVDD. Apply an external supply voltage between the EXT_DVDD and nearest GND PCB pads.                |
-| JU3      | 1-2*             | On-board PGM. Connects PGM to the on-board +18V supply.                                                            |
-| JU3      | 2-3              | User-supplied PGM. Apply an external supply voltage between the EXT_PGM and nearest GND PCB pads.                  |
-| JU4      | Not installed    | User-supplied I 2 C. Apply the SCL signal to the SCL PCB pad.                                                      |
-| JU4      | Installed*       | On-board I 2 C. Connects the on-board SCL signal to the device. The SCL PCB pad can be used to monitor the signal. |
-| JU5      | Not installed    | User-supplied I 2 C. Apply the SDA signal to the SDA PCB pad.                                                      |
-| JU5      | Installed*       | On-board I 2 C. Connects the on-board SDA signal to the device. The SDA PCB pad can be used to monitor the signal. |
-| JU6      | Not installed    | User-supplied I 2 C SCL pullup.                                                                                    |
-| JU6      | Installed*       | On-board I 2 C SCL pullup to DVDD through resistor R31.                                                            |
-| JU7      | Not installed    | User-supplied I 2 C SDA pullup.                                                                                    |
-| JU7      | Installed*       | On-board I 2 C SDA pullup to DVDD through resistor R30.                                                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | On-board AVDD. Connects AVDD to the on-board +8V supply. |
+| JU1 | 2-3 | User-supplied AVDD. Apply an external supply voltage between the EXT_AVDD and nearest GND PCB pads. |
+| JU2 | 1-2* | On-board DVDD. Connects DVDD to the on-board +2.5V supply. |
+| JU2 | 2-3 | User-supplied DVDD. Apply an external supply voltage between the EXT_DVDD and nearest GND PCB pads. |
+| JU3 | 1-2* | On-board PGM. Connects PGM to the on-board +18V supply. |
+| JU3 | 2-3 | User-supplied PGM. Apply an external supply voltage between the EXT_PGM and nearest GND PCB pads. |
+| JU4 | Not installed | User-supplied I 2 C. Apply the SCL signal to the SCL PCB pad. |
+| JU4 | Installed* | On-board I 2 C. Connects the on-board SCL signal to the device. The SCL PCB pad can be used to monitor the signal. |
+| JU5 | Not installed | User-supplied I 2 C. Apply the SDA signal to the SDA PCB pad. |
+| JU5 | Installed* | On-board I 2 C. Connects the on-board SDA signal to the device. The SDA PCB pad can be used to monitor the signal. |
+| JU6 | Not installed | User-supplied I 2 C SCL pullup. |
+| JU6 | Installed* | On-board I 2 C SCL pullup to DVDD through resistor R31. |
+| JU7 | Not installed | User-supplied I 2 C SDA pullup. |
+| JU7 | Installed* | On-board I 2 C SDA pullup to DVDD through resistor R30. |
 
 Table 2. User-Supplied I 2 C Interface
 
-| USER-SUPPLIED SIGNAL   | SIGNAL               | EV KIT PCB PAD   |
-|------------------------|----------------------|------------------|
-| SDA                    | I 2 C data           | SDA              |
-| SCL                    | I 2 C clock          | SCL              |
-| GND                    | Signal ground return | GND              |
+| USER-SUPPLIED SIGNAL | SIGNAL | EV KIT PCB PAD |
+| - | - | - |
+| SDA | I 2 C data | SDA |
+| SCL | I 2 C clock | SCL |
+| GND | Signal ground return | GND |
 
 <!-- image -->
 
@@ -348,8 +348,8 @@ Figure 9. MAX9599 EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9599EVKIT# | EV Kit |
 
 # Denotes RoHS-compliant.
@@ -360,8 +360,8 @@ Figure 9. MAX9599 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

@@ -41,9 +41,9 @@ The operating temperature range varies with the supply voltage, with a higher su
 
 ## Ordering Information
 
-| PART         | TEMP RANGE          | PIN- PACKAGE   | TOP MARK   |
-|--------------|---------------------|----------------|------------|
-| MAX6612MXK-T | -55 ° C to +150 ° C | 5 SC70-5       | ADG        |
+| PART | TEMP RANGE | PIN- PACKAGE | TOP MARK |
+| - | - | - | - |
+| MAX6612MXK-T | -55 ° C to +150 ° C | 5 SC70-5 | ADG |
 
 ## Pin Configuration
 
@@ -63,19 +63,19 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| V CC to GND..............................................................-0.3V to +6V   |
-|-----------------------------------------------------------------------------------------|
-| OUT to GND..................................................-0.3V to V CC + 0.3V        |
-| ESD Protection (Human Body)...........................................2000V             |
-| Current into Any Pin ............................................................20mA   |
-| Output Short-Circuit Duration.....................................Continuous            |
+| V CC to GND..............................................................-0.3V to +6V |
+| - |
+| OUT to GND..................................................-0.3V to V CC + 0.3V |
+| ESD Protection (Human Body)...........................................2000V |
+| Current into Any Pin ............................................................20mA |
+| Output Short-Circuit Duration.....................................Continuous |
 
-| Continuous Power Dissipation (T A = +70°C) 5-Pin SC70 (derate 3.1mW/°C above +70°C)..............245mW   |
-|----------------------------------------------------------------------------------------------------------|
-| Operating Temperature Range .........................-55°C to +150°C                                     |
-| Junction Temperature......................................................+150°C                         |
-| Storage Temperature Range.............................-65°C to +165°C                                    |
-| Lead Temperature (soldering, 10s) .................................+300°C                                |
+| Continuous Power Dissipation (T A = +70°C) 5-Pin SC70 (derate 3.1mW/°C above +70°C)..............245mW |
+| - |
+| Operating Temperature Range .........................-55°C to +150°C |
+| Junction Temperature......................................................+150°C |
+| Storage Temperature Range.............................-65°C to +165°C |
+| Lead Temperature (soldering, 10s) .................................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -83,22 +83,22 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = 2.4V to 5.5V, CLOAD = 1000pF, TA = -10°C to +150°C, unless otherwise specified.)
 
-| PARAMETER                                                                  | SYMBOL   | CONDITIONS                         | MIN   | TYP   | MAX   | UNITS   |
-|----------------------------------------------------------------------------|----------|------------------------------------|-------|-------|-------|---------|
-| Temperature Error V OUT = 0.4 + (0.01953 ✕ (2 ✕ 10 -6 ✕ T 2 ) (Notes 1, 2) |          | T A = +25°C, V CC = 3.3V           | -1.2  |       | +1.2  | ° C     |
-|                                                                            |          | T A = +60°C to +70°C, V CC = 3.3V  | -3.0  |       | +3.0  | ° C     |
-| T) -                                                                       |          | T A = +60°C to +100°C, V CC = 3.3V | -4.3  |       | +4.3  | ° C     |
-|                                                                            |          | T A = -10°C to +125°C, V CC = 3.3V | -5.5  |       | +5.5  | ° C     |
-|                                                                            |          | T A = -10°C to +150°C, V CC = 5.5V | ±5    | ±5    | ±5    | ° C     |
-| Supply Voltage Range                                                       | V CC     |                                    | 2.4   | 2.3   | 5.5   | V       |
-| Supply Current                                                             | I Q      | No load                            |       |       | 35    | µA      |
-| Output Voltage                                                             | V OUT    | T A = 0°C                          | 400   | 400   | 400   | mV      |
-| Sensor Gain (Average Slope)                                                |          | T A = -10°C to +150°C              | 19.53 | 19.53 | 19.53 | mV/ ° C |
-| Capacitive Load                                                            |          | No sustained oscillations (Note 3) | 1000  |       |       | pF      |
-| Turn-On Time                                                               |          | CLOAD = 1000pF                     | 80    | 80    | 80    | µs      |
-| Shutdown Current                                                           |          | V CC < 0.8V                        | 1     | 1     | 1     | µA      |
-| Supply Sensitivity                                                         |          | V CC = 2.4V to 5.5V                | 0.5   |       | 0.8   | ° C/V   |
-| Load Regulation                                                            |          | I OUT = 2µA to 100µA               | 0.03  | 0.03  | 0.03  | ° C/µA  |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Temperature Error V OUT = 0.4 + (0.01953 ✕ (2 ✕ 10 -6 ✕ T 2 ) (Notes 1, 2) |  | T A = +25°C, V CC = 3.3V | -1.2 |  | +1.2 | ° C |
+|  |  | T A = +60°C to +70°C, V CC = 3.3V | -3.0 |  | +3.0 | ° C |
+| T) - |  | T A = +60°C to +100°C, V CC = 3.3V | -4.3 |  | +4.3 | ° C |
+|  |  | T A = -10°C to +125°C, V CC = 3.3V | -5.5 |  | +5.5 | ° C |
+|  |  | T A = -10°C to +150°C, V CC = 5.5V | ±5 | ±5 | ±5 | ° C |
+| Supply Voltage Range | V CC |  | 2.4 | 2.3 | 5.5 | V |
+| Supply Current | I Q | No load |  |  | 35 | µA |
+| Output Voltage | V OUT | T A = 0°C | 400 | 400 | 400 | mV |
+| Sensor Gain (Average Slope) |  | T A = -10°C to +150°C | 19.53 | 19.53 | 19.53 | mV/ ° C |
+| Capacitive Load |  | No sustained oscillations (Note 3) | 1000 |  |  | pF |
+| Turn-On Time |  | CLOAD = 1000pF | 80 | 80 | 80 | µs |
+| Shutdown Current |  | V CC < 0.8V | 1 | 1 | 1 | µA |
+| Supply Sensitivity |  | V CC = 2.4V to 5.5V | 0.5 |  | 0.8 | ° C/V |
+| Load Regulation |  | I OUT = 2µA to 100µA | 0.03 | 0.03 | 0.03 | ° C/µA |
 
 Note 1: 100% production tested at +25°C. Guaranteed by design through temperature.
 
@@ -130,13 +130,13 @@ SUPPLY CURRENT ( µ A)
 
 ## Pin Description
 
-|   PIN | NAME   | FUNCTION                                                                               |
-|-------|--------|----------------------------------------------------------------------------------------|
-|     1 | A      | Must be connected to GND.                                                              |
-|     2 | GND    | GND                                                                                    |
-|     3 | OUT    | Temperature Sensor Output. Connect a capacitor (at least 1000pF) from this pin to GND. |
-|     4 | V CC   | Power-Supply Input. Bypass V CC to GND with a 0.1µF ceramic capacitor.                 |
-|     5 | B      | Must be connected to GND.                                                              |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | A | Must be connected to GND. |
+| 2 | GND | GND |
+| 3 | OUT | Temperature Sensor Output. Connect a capacitor (at least 1000pF) from this pin to GND. |
+| 4 | V CC | Power-Supply Input. Bypass V CC to GND with a 0.1µF ceramic capacitor. |
+| 5 | B | Must be connected to GND. |
 
 ## Detailed Description
 

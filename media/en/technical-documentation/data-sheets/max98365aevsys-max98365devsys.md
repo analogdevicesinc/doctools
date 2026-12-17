@@ -140,24 +140,24 @@ The DEV Board includes header J6 for device enable. The MAX98365 device features
 
 ## Table 1. Power Supplies
 
-| POWER SUPPLY   | RANGE (V)   |
-|----------------|-------------|
-| VDD            | 1.71 to 5.5 |
-| PVDD           | 3 to 14     |
+| POWER SUPPLY | RANGE (V) |
+| - | - |
+| VDD | 1.71 to 5.5 |
+| PVDD | 3 to 14 |
 
 ## Table 2. J13 Jumper Selection (VDD) Supplies
 
-| SHUNT POSITION   | INPUT VOLTAGE (VDD)                                                   |
-|------------------|-----------------------------------------------------------------------|
-| 1-2              | VDD supplied by AUDINT3 board con- nected to J1 header                |
-| OPEN             | User-supplied external power supply applied at VDD and GND test posts |
+| SHUNT POSITION | INPUT VOLTAGE (VDD) |
+| - | - |
+| 1-2 | VDD supplied by AUDINT3 board con- nected to J1 header |
+| OPEN | User-supplied external power supply applied at VDD and GND test posts |
 
 ## Table 3. Jumper Configuration
 
-| HEADER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| J6       | EN to VDD        | Normal operation |
-| J6       | EN to GND        | Shutdown         |
+| HEADER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J6 | EN to VDD | Normal operation |
+| J6 | EN to GND | Shutdown |
 
 ## MAX98365 Evaluation Systems
 
@@ -173,23 +173,23 @@ In TDM mode, the MAX98365 has a fixed gain of 21.5dB and the GAIN\_SLOT pin beco
 
 ## Table 4. J7 Jumper Selection (GAIN\_SLOT)
 
-|   GAIN (dB) | J7 SHUNT POSITION   | GAIN_SLOT                                  |
-|-------------|---------------------|--------------------------------------------|
-|        21.5 | 1-5                 | Connected to GND                           |
-|        18.5 | Not Installed       | Unconnected                                |
-|        15.5 | 1-3                 | Connected to VDD                           |
-|        12.5 | 1-2                 | Connected to VDD through 100kΩ resistor R1 |
-|         9.5 | 1-4                 | Connected to GND through 100kΩ resistor R2 |
+| GAIN (dB) | J7 SHUNT POSITION | GAIN_SLOT |
+| - | - | - |
+| 21.5 | 1-5 | Connected to GND |
+| 18.5 | Not Installed | Unconnected |
+| 15.5 | 1-3 | Connected to VDD |
+| 12.5 | 1-2 | Connected to VDD through 100kΩ resistor R1 |
+| 9.5 | 1-4 | Connected to GND through 100kΩ resistor R2 |
 
 ## Table 5. J3-J5 Header Selection (DAI Configuration)
 
 Figure 3. DAI Configuration A (Left-Channel for I 2 S/LeftJustified Operation)
 
-| I 2 S/LJ CHANNEL            | SHUNT HEADER   | DAI CONFIGURATION   |
-|-----------------------------|----------------|---------------------|
-| Left                        | J3             | A                   |
-| Right                       | J4             | B                   |
-| Mono-mix (Left/2 + Right/2) | J5             | C                   |
+| I 2 S/LJ CHANNEL | SHUNT HEADER | DAI CONFIGURATION |
+| - | - | - |
+| Left | J3 | A |
+| Right | J4 | B |
+| Mono-mix (Left/2 + Right/2) | J5 | C |
 
 <!-- image -->
 
@@ -211,24 +211,24 @@ When long speaker cables are used with the MAX98365 output  (exceeding  ≈12in 
 
 ## Table 6. TDM Mode Channel Selection
 
-|   TDM CHANNEL | J4 SHUNT POSITION   | DAI CONFIGURATION   |
-|---------------|---------------------|---------------------|
-|             0 | 1-5                 | A                   |
-|             1 | 1-3                 | A                   |
-|             2 | Open                | A                   |
-|             3 | 1-3                 | B                   |
-|             4 | 1-5                 | B                   |
-|             5 | 1-5                 | C                   |
-|             6 | Open                | C                   |
-|             7 | 1-3                 | C                   |
+| TDM CHANNEL | J4 SHUNT POSITION | DAI CONFIGURATION |
+| - | - | - |
+| 0 | 1-5 | A |
+| 1 | 1-3 | A |
+| 2 | Open | A |
+| 3 | 1-3 | B |
+| 4 | 1-5 | B |
+| 5 | 1-5 | C |
+| 6 | Open | C |
+| 7 | 1-3 | C |
 
 ## Table 7. DAI Header (J2)
 
-| SIGNAL   |   PIN |   PIN | SIGNAL   |
-|----------|-------|-------|----------|
-| GND      |     1 |     2 | BCLK     |
-| GND      |     3 |     4 | LRCLK    |
-| GND      |     5 |     6 | DIN      |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| GND | 1 | 2 | BCLK |
+| GND | 3 | 4 | LRCLK |
+| GND | 5 | 6 | DIN |
 
 ## Evaluates: MAX98365A/MAX98365B/ MAX98365C/MAX98365D
 
@@ -248,21 +248,21 @@ The  MAX98365  DEV  board  connects  to  the  AUDINT3 board through connector J1
 
 ## Table 8. AUDINT3 Connector (J1)
 
-| SIGNAL   |   PIN | SIGNAL   |   PIN | SIGNAL   |   PIN |
-|----------|-------|----------|-------|----------|-------|
-| -        |     1 | MCLK     |     2 | GND      |     3 |
-| BCLK2    |     4 | BCLK1    |     5 | GPIO1    |     6 |
-| LRCLK2   |     7 | LRCLK1   |     8 | GPIO2    |     9 |
-| DAC2     |    10 | DAC1     |    11 | GPIO3    |    12 |
-| ADC2     |    13 | ADC1     |    14 | GPIO4    |    15 |
-| -        |    16 | ID       |    17 | 3.3V     |    18 |
-| AVDD     |    19 | DVDD     |    20 | GND      |    21 |
-| HPVD     |    22 | VDDIO    |    23 | GND      |    24 |
-| GND      |    25 | SDA      |    26 | 5V       |    27 |
-| -        |    28 | SCL      |    29 | 5V       |    30 |
-| GND      |    31 | IRQ      |    32 | RST      |    33 |
-| -        |    34 | -        |    35 | -        |    36 |
-| GND      |    37 | -        |    38 | -        |    39 |
+| SIGNAL | PIN | SIGNAL | PIN | SIGNAL | PIN |
+| - | - | - | - | - | - |
+| - | 1 | MCLK | 2 | GND | 3 |
+| BCLK2 | 4 | BCLK1 | 5 | GPIO1 | 6 |
+| LRCLK2 | 7 | LRCLK1 | 8 | GPIO2 | 9 |
+| DAC2 | 10 | DAC1 | 11 | GPIO3 | 12 |
+| ADC2 | 13 | ADC1 | 14 | GPIO4 | 15 |
+| - | 16 | ID | 17 | 3.3V | 18 |
+| AVDD | 19 | DVDD | 20 | GND | 21 |
+| HPVD | 22 | VDDIO | 23 | GND | 24 |
+| GND | 25 | SDA | 26 | 5V | 27 |
+| - | 28 | SCL | 29 | 5V | 30 |
+| GND | 31 | IRQ | 32 | RST | 33 |
+| - | 34 | - | 35 | - | 36 |
+| GND | 37 | - | 38 | - | 39 |
 
 ## Evaluates: MAX98365A/MAX98365B/ MAX98365C/MAX98365D
 
@@ -282,60 +282,60 @@ Figure 6. AUDINT3 Configured for a -12dBFS 1kHz Sine Input Using Internal Signal
 
 #Denotes RoHS compliant.
 
-| PART            | TYPE                                                             |
-|-----------------|------------------------------------------------------------------|
-| MAX98365AEVSYS# | Complete I 2 S evaluation system with no volume ramping          |
+| PART | TYPE |
+| - | - |
+| MAX98365AEVSYS# | Complete I 2 S evaluation system with no volume ramping |
 | MAX98365BEVSYS# | Complete left-justified evaluation system with no volume ramping |
-| MAX98365CEVSYS# | Complete I 2 S evaluation system with volume ramping             |
-| MAX98365DEVSYS# | Complete left-justified evaluation system with volume ramping    |
+| MAX98365CEVSYS# | Complete I 2 S evaluation system with volume ramping |
+| MAX98365DEVSYS# | Complete left-justified evaluation system with volume ramping |
 
 ## MAX98365 Evaluation Systems
 
 ## MAX98365 DEV Board Bill of Materials
 
-| ITEM   |   QTY | REF DES                            | MFG PART #                                               | MANUFACTURER                          | VALUE             | DESCRIPTION                                                                                                                                                                        |
-|--------|-------|------------------------------------|----------------------------------------------------------|---------------------------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1      |     1 | C4                                 | GMC10X5R106K25NT                                         | CAL-CHIP ELECTRONIC INC               | 10UF              | CAP; SMT (0603); 10UF; 10%; 25V; X5R; CERAMIC ;NOTE:SPECIAL ORDER ONLY                                                                                                             |
-| 2      |     1 | C5                                 | C1005X5R1V105K050BC                                      | TDK                                   | 1UF               | CAP; SMT (0402); 1UF; 10%; 35V; X5R; CERAMIC                                                                                                                                       |
-| 3      |     1 | C6                                 | CL05A105KO5NNN                                           | SAMSUNG                               | 1UF               | CAP; SMT (0402); 1UF; 10%; 16V; X5R; CERAMIC                                                                                                                                       |
-| 4      |     1 | C7                                 | EEE-FPE101XAP                                            | PANASONIC                             | 100UF             | CAP; SMT (CASE_D8); 100UF; 20%; 25V; ALUMINUM-ELECTROLYTIC ;NOTE:PURCHASE DIRECT FROM THE MANUFACTURER                                                                             |
-| 5      |     1 | C12                                | CL21B106KOQNNN; GRM21BZ71C106KE15; GMC21X7R106K16NT      | SAMSUNG;MURATA;CAL-CHIP               | 10UF              | CAP; SMT (0805); 10UF; 10%; 16V; X7R; CERAMIC                                                                                                                                      |
-| 6      |     1 | J1                                 | TSW-113-08-G-T-RA                                        | SAMTEC                                | TSW-113-08-G-T-RA | EVKIT PART; CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 39PINS; MODIFY PIN NUMBERING ARRANGEMENT                                                           |
-| 7      |     4 | J2-J5                              | PEC03DAAN                                                | SULLINS ELECTRONICS CORP.             | PEC03DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 6PINS; -65 DEGC TO +125 DEGC                                                                                           |
-| 8      |     1 | J6                                 | PCC03SAAN                                                | SULLINS                               | PCC03SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                                                                           |
-| 9      |     1 | J7                                 | TSW-105-07-L-S                                           | SAMTEC                                | TSW-105-07-L-S    | EVKIT PART-CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 5PINS                                                                                                        |
-| 10     |     5 | J8, J9, J12, J14, J15              | 9020 BUSS                                                | WEICO WIRE                            | MAXIMPAD          | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE- S; 20AWG                                                                                          |
-| 11     |     1 | J13                                | PCC02SAAN                                                | SULLINS                               | PCC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                                                                           |
-| 12     |     4 | MTH1-MTH4                          | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901 | GENERIC PART                          | N/A               | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL; NOTE: SET TO OBSOLETE FOR PART NUMBER CORRECTION. KINDLY REFER TO PART NUMBER 91772A108;9901                      |
-| 13     |     4 | MTH1-MTH4                          | MCH_SO_F_HEX_4-40X1/2                                    | GENERIC PART                          | N/A               | STANDOFF; FEMALE-THREADED; HEX; 4-40; 1/2IN; ALUMINUM                                                                                                                              |
-| 14     |     1 | R1                                 | ERJ-2RKF1782                                             | PANASONIC                             | 17.8K             | RES; SMT (0402); 17.8K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                |
-| 15     |     5 | R2-R5, R7                          | ERJ-2GE0R00                                              | PANASONIC                             | 0                 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                                                                                                        |
-| 16     |     2 | R8, R9                             | CRCW0402100KFK; RC0402FR-07100KL                         | VISHAY;YAGEO                          | 100K              | RES; SMT (0402); 100K; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                                                 |
-| 17     |     1 | SU1                                | C33-GAG1-2X3-G                                           | VALCON                                | C33-GAG1-2X3-G    | CONNECTOR; FEMALE; 2.54MM MULTI-POSITION JUMPER LINK; WIREMOUNT; 6PINS                                                                                                             |
-| 18     |     2 | SU2, SU4                           | S1100-B;SX1100-B; STC02SYAN                              | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B          | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                            |
-| 19     |     1 | SU3                                | M7687-05                                                 | HARWIN                                | M7687-05          | CONNECTOR; FEMALE; CLOSED-BOX JUMPER SOCKET WITH HANDLE; BLUE; STRAIGHT; 2PINS                                                                                                     |
-| 20     |     4 | TP1, TP6, TP7, TP16                | 5011                                                     | KEYSTONE                              | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-| 21     |     3 | TP2-TP4                            | 5008                                                     | KEYSTONE                              | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-| 22     |     2 | TP5, TP8                           | 5009                                                     | KEYSTONE                              | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-| 23     |     4 | TP9, TP10, TP13, TP14 111-2223-001 |                                                          | EMERSON NETWORK POWER                 | 111-2223-001      | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS                                                                                                          |
-| 24     |     2 | TP11, TP12                         | 5007                                                     | KEYSTONE                              | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST  |
-| 25     |     1 | TP15                               | 5010                                                     | KEYSTONE                              | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; NOT FOR COLD TEST                                                            |
-| 26     |     1 | U1                                 | MAX98365A                                                | MAXIM                                 | MAX98365A         | EVKIT PART - IC; MAX98365; WLP9; PACKAGE CODE: W121D1+1; PACKAGE OUTLINE: 21- 100536                                                                                               |
-| 27     |     1 | PCB                                | MAX98365A_WLP_APPS_P1                                    | MAXIM                                 | PCB               | PCB:MAX98365A_WLP_APPS_P1                                                                                                                                                          |
-| TOTAL  |    56 |                                    |                                                          |                                       |                   |                                                                                                                                                                                    |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 1 | C4 | GMC10X5R106K25NT | CAL-CHIP ELECTRONIC INC | 10UF | CAP; SMT (0603); 10UF; 10%; 25V; X5R; CERAMIC ;NOTE:SPECIAL ORDER ONLY |
+| 2 | 1 | C5 | C1005X5R1V105K050BC | TDK | 1UF | CAP; SMT (0402); 1UF; 10%; 35V; X5R; CERAMIC |
+| 3 | 1 | C6 | CL05A105KO5NNN | SAMSUNG | 1UF | CAP; SMT (0402); 1UF; 10%; 16V; X5R; CERAMIC |
+| 4 | 1 | C7 | EEE-FPE101XAP | PANASONIC | 100UF | CAP; SMT (CASE_D8); 100UF; 20%; 25V; ALUMINUM-ELECTROLYTIC ;NOTE:PURCHASE DIRECT FROM THE MANUFACTURER |
+| 5 | 1 | C12 | CL21B106KOQNNN; GRM21BZ71C106KE15; GMC21X7R106K16NT | SAMSUNG;MURATA;CAL-CHIP | 10UF | CAP; SMT (0805); 10UF; 10%; 16V; X7R; CERAMIC |
+| 6 | 1 | J1 | TSW-113-08-G-T-RA | SAMTEC | TSW-113-08-G-T-RA | EVKIT PART; CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 39PINS; MODIFY PIN NUMBERING ARRANGEMENT |
+| 7 | 4 | J2-J5 | PEC03DAAN | SULLINS ELECTRONICS CORP. | PEC03DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 6PINS; -65 DEGC TO +125 DEGC |
+| 8 | 1 | J6 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 9 | 1 | J7 | TSW-105-07-L-S | SAMTEC | TSW-105-07-L-S | EVKIT PART-CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 5PINS |
+| 10 | 5 | J8, J9, J12, J14, J15 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE- S; 20AWG |
+| 11 | 1 | J13 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 12 | 4 | MTH1-MTH4 | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901 | GENERIC PART | N/A | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL; NOTE: SET TO OBSOLETE FOR PART NUMBER CORRECTION. KINDLY REFER TO PART NUMBER 91772A108;9901 |
+| 13 | 4 | MTH1-MTH4 | MCH_SO_F_HEX_4-40X1/2 | GENERIC PART | N/A | STANDOFF; FEMALE-THREADED; HEX; 4-40; 1/2IN; ALUMINUM |
+| 14 | 1 | R1 | ERJ-2RKF1782 | PANASONIC | 17.8K | RES; SMT (0402); 17.8K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 15 | 5 | R2-R5, R7 | ERJ-2GE0R00 | PANASONIC | 0 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| 16 | 2 | R8, R9 | CRCW0402100KFK; RC0402FR-07100KL | VISHAY;YAGEO | 100K | RES; SMT (0402); 100K; 1%; +/-100PPM/DEGC; 0.0630W |
+| 17 | 1 | SU1 | C33-GAG1-2X3-G | VALCON | C33-GAG1-2X3-G | CONNECTOR; FEMALE; 2.54MM MULTI-POSITION JUMPER LINK; WIREMOUNT; 6PINS |
+| 18 | 2 | SU2, SU4 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 19 | 1 | SU3 | M7687-05 | HARWIN | M7687-05 | CONNECTOR; FEMALE; CLOSED-BOX JUMPER SOCKET WITH HANDLE; BLUE; STRAIGHT; 2PINS |
+| 20 | 4 | TP1, TP6, TP7, TP16 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 21 | 3 | TP2-TP4 | 5008 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 22 | 2 | TP5, TP8 | 5009 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 23 | 4 | TP9, TP10, TP13, TP14 111-2223-001 |  | EMERSON NETWORK POWER | 111-2223-001 | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS |
+| 24 | 2 | TP11, TP12 | 5007 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 25 | 1 | TP15 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; NOT FOR COLD TEST |
+| 26 | 1 | U1 | MAX98365A | MAXIM | MAX98365A | EVKIT PART - IC; MAX98365; WLP9; PACKAGE CODE: W121D1+1; PACKAGE OUTLINE: 21- 100536 |
+| 27 | 1 | PCB | MAX98365A_WLP_APPS_P1 | MAXIM | PCB | PCB:MAX98365A_WLP_APPS_P1 |
+| TOTAL | 56 |  |  |  |  |  |
 
-| DO NOT PURCHASE(DNP)   | DO NOT PURCHASE(DNP)   | DO NOT PURCHASE(DNP)   | DO NOT PURCHASE(DNP)   | DO NOT PURCHASE(DNP)   | DO NOT PURCHASE(DNP)   | DO NOT PURCHASE(DNP)                                 |
-|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------------------------------------|
-| ITEM                   | QTY                    | REF DES                | MFG PART #             | MANUFACTURER           | VALUE                  | DESCRIPTION                                          |
-| 1                      | 7                      | C1-C3, C8-C11          | N/A                    | N/A                    | OPEN                   | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR - EVKIT     |
-| 2                      | 2                      | L1, L2                 | RC1608J000CS           | SAMSUNG ELECTRONICS    | 0                      | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |
-| 3                      | 1                      | R6                     | ERJ-2GE0R00            | PANASONIC              | 0                      | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W          |
-| TOTAL                  | 10                     |                        |                        |                        |                        |                                                      |
+| DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) |
+| - | - | - | - | - | - | - |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| 1 | 7 | C1-C3, C8-C11 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR - EVKIT |
+| 2 | 2 | L1, L2 | RC1608J000CS | SAMSUNG ELECTRONICS | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |
+| 3 | 1 | R6 | ERJ-2GE0R00 | PANASONIC | 0 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| TOTAL | 10 |  |  |  |  |  |
 
-| PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   |
-|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-| ITEM                                                                                        | QTY                                                                                         | REF DES                                                                                     | MFG PART #                                                                                  | MANUFACTURER                                                                                | VALUE                                                                                       | DESCRIPTION                                                                                 |
-| TOTAL                                                                                       | 0                                                                                           |                                                                                             |                                                                                             |                                                                                             |                                                                                             |                                                                                             |
+| PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) |
+| - | - | - | - | - | - | - |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| TOTAL | 0 |  |  |  |  |  |
 
 ## MAX98365 Evaluation Systems
 
@@ -393,9 +393,9 @@ MAX98365A DEV Board-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/22 | Initial release | - |
 
 <!-- image -->
 

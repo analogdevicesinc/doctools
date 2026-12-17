@@ -9,14 +9,14 @@ The EV kit features several configurations for the startup timer setting, curren
 
 Variable Speed/Bilevel is a trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| C1, C2, C6    |     3 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG      |
-| C3, C4        |     2 | 1000µF, 16V OS-CON capacitors (H case) Sanyo 16SA1000M                        |
-| C5            |     0 | Not installed capacitor (H case)                                              |
-| C7, C8        |     0 | Not installed capacitors (0805)                                               |
-| D1, D2        |     2 | 3A, 30V Schottky diodes (M-flat) Toshiba CMS02                                |
-| R1, R2        |     2 | 0.0025 Ω ± 5% 1W sense resistors (2512) Dale/Vishay WSL2512 0.0025 Ω ± 5% R86 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C6 | 3 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG |
+| C3, C4 | 2 | 1000µF, 16V OS-CON capacitors (H case) Sanyo 16SA1000M |
+| C5 | 0 | Not installed capacitor (H case) |
+| C7, C8 | 0 | Not installed capacitors (0805) |
+| D1, D2 | 2 | 3A, 30V Schottky diodes (M-flat) Toshiba CMS02 |
+| R1, R2 | 2 | 0.0025 Ω ± 5% 1W sense resistors (2512) Dale/Vishay WSL2512 0.0025 Ω ± 5% R86 |
 
 - ♦
 - Input Voltage +5V, VIN1 (as configured)
@@ -36,24 +36,24 @@ Variable Speed/Bilevel is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX5908EVKIT | 0°C to +70°C  | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5908EVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                             |
-|------------------|-------|---------------------------------------------------------|
-| R3, R4           |     2 | 20k Ω ± 1% resistors (0805)                             |
-| R5               |     1 | 732k Ω ± 1% resistor (0805)                             |
-| R6, R8, R10, R14 |     4 | 100k Ω ± 1% resistors (0805)                            |
-| R7               |     1 | 200k Ω ± 1% resistor (0805)                             |
-| R9               |     1 | 31.6k Ω ± 1% resistor (0805)                            |
-| R11              |     1 | 4.02k Ω ± 1% resistor (0805)                            |
-| R12              |     1 | 7.87k Ω ± 1% resistor (0805)                            |
-| R13              |     1 | 124k Ω ± 1% resistor (0805)                             |
-| R15              |     1 | 1k Ω ± 5% resistor (0805)                               |
-| N1, N2           |     2 | 30V 100A N-channel MOSFETs (D 2 PAK) Fairchild FDB7030L |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R4 | 2 | 20k Ω ± 1% resistors (0805) |
+| R5 | 1 | 732k Ω ± 1% resistor (0805) |
+| R6, R8, R10, R14 | 4 | 100k Ω ± 1% resistors (0805) |
+| R7 | 1 | 200k Ω ± 1% resistor (0805) |
+| R9 | 1 | 31.6k Ω ± 1% resistor (0805) |
+| R11 | 1 | 4.02k Ω ± 1% resistor (0805) |
+| R12 | 1 | 7.87k Ω ± 1% resistor (0805) |
+| R13 | 1 | 124k Ω ± 1% resistor (0805) |
+| R15 | 1 | 1k Ω ± 5% resistor (0805) |
+| N1, N2 | 2 | 30V 100A N-channel MOSFETs (D 2 PAK) Fairchild FDB7030L |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,16 +69,16 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION                                      |   QTY | DESCRIPTION                    |
-|--------------------------------------------------|-------|--------------------------------|
-| SW1                                              |     1 | SPST switch                    |
-| VIN1, PGND, VIN2, PGND, VOUT1, PGND, VOUT2, PGND |     8 | Uninsulated banana jacks       |
-| JU1, JU2, JU6, JU7                               |     4 | 3-pin headers                  |
-| JU3, JU4, JU5, JU8                               |     4 | 2-pin headers                  |
-| None                                             |     8 | Shunt (JU1-JU5, JU6, JU7, JU8) |
-| U1                                               |     1 | MAX5908EEE (QSOP-16)           |
-| None                                             |     1 | MAX5908 data sheet             |
-| None                                             |     1 | MAX5908 EV kit data sheet      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1 | 1 | SPST switch |
+| VIN1, PGND, VIN2, PGND, VOUT1, PGND, VOUT2, PGND | 8 | Uninsulated banana jacks |
+| JU1, JU2, JU6, JU7 | 4 | 3-pin headers |
+| JU3, JU4, JU5, JU8 | 4 | 2-pin headers |
+| None | 8 | Shunt (JU1-JU5, JU6, JU7, JU8) |
+| U1 | 1 | MAX5908EEE (QSOP-16) |
+| None | 1 | MAX5908 data sheet |
+| None | 1 | MAX5908 EV kit data sheet |
 
 ## Quick Start
 
@@ -111,13 +111,13 @@ The MAX5908 IC controls the +1.8V side N-channel MOSFET (N2) and provides curren
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Dale/Vishay | 402-564-3131 | 402-563-6296 | www.vishay.com        |
-| Fairchild   | 888-522-5372 | -            | www.fairchildsemi.com |
-| Sanyo USA   | 619-661-6322 | 619-661-1055 | www.sanyovideo.com    |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| Toshiba     | 949-455-2000 | 949-859-3963 | www.toshiba.com       |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Dale/Vishay | 402-564-3131 | 402-563-6296 | www.vishay.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| Sanyo USA | 619-661-6322 | 619-661-1055 | www.sanyovideo.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com |
 
 Note: Please indicate that you are using the MAX5908 when contacting these component suppliers.
 
@@ -139,10 +139,10 @@ The MAX5908 EV kit features an overvoltage and undervoltage monitor circuit for 
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | MON1 PIN                  | MONITORING PGOOD                                 |
-|------------------|---------------------------|--------------------------------------------------|
-| 1 and 2          | Connected to VIN1         | Disable VOUT1 output-voltage monitoring function |
-| 2 and 3          | Connected to VOUT1 via R5 | Enable VOUT1 output-voltage monitoring           |
+| SHUNT LOCATION | MON1 PIN | MONITORING PGOOD |
+| - | - | - |
+| 1 and 2 | Connected to VIN1 | Disable VOUT1 output-voltage monitoring function |
+| 2 and 3 | Connected to VOUT1 via R5 | Enable VOUT1 output-voltage monitoring |
 
 ## +1.8V Output-Voltage Monitoring (VOUT2)
 
@@ -154,10 +154,10 @@ The MAX5908 EV kit features an overvoltage and undervoltage monitor circuit for 
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | MON2 PIN                  | MONITORING PGOOD                                 |
-|------------------|---------------------------|--------------------------------------------------|
-| 1 and 2          | Connected to VIN2         | Disable VOUT2 output-voltage monitoring function |
-| 2 and 3          | Connected to VOUT2 via R7 | Enable VOUT2 output-voltage monitoring           |
+| SHUNT LOCATION | MON2 PIN | MONITORING PGOOD |
+| - | - | - |
+| 1 and 2 | Connected to VIN2 | Disable VOUT2 output-voltage monitoring function |
+| 2 and 3 | Connected to VOUT2 via R7 | Enable VOUT2 output-voltage monitoring |
 
 ## +5V Slow-Comparator Current Limit (VOUT1)
 
@@ -165,10 +165,10 @@ The MAX5908 EV kit features a 2-pin jumper (JU3) to change the slow-comparator c
 
 Table 3. Jumper JU3 Functions
 
-| SHUNT LOCATION   | LIM1 PIN         | EV KIT MODE                                                 |
-|------------------|------------------|-------------------------------------------------------------|
-| Installed        | Connected to GND | VOUT1 slow- comparator current limit set to 25mV (10A trip) |
-| None             | Connected to R3  | VOUT1 slow- comparator current limit set to 30mV (12A trip) |
+| SHUNT LOCATION | LIM1 PIN | EV KIT MODE |
+| - | - | - |
+| Installed | Connected to GND | VOUT1 slow- comparator current limit set to 25mV (10A trip) |
+| None | Connected to R3 | VOUT1 slow- comparator current limit set to 30mV (12A trip) |
 
 ## +1.8V Slow-Comparator Current Limit (VOUT2)
 
@@ -176,10 +176,10 @@ The MAX5908 EV kit features a 2-pin jumper (JU4) to change the slow-comparator c
 
 ## Table 4. Jumper JU4 Functions
 
-| SHUNT LOCATION   | LIM2 PIN         | EV KIT MODE                                                 |
-|------------------|------------------|-------------------------------------------------------------|
-| Installed        | Connected to GND | VOUT2 slow- comparator current limit set to 25mV (10A trip) |
-| None             | Connected to R4  | VOUT2 slow- comparator current limit set to 30mV (12A trip) |
+| SHUNT LOCATION | LIM2 PIN | EV KIT MODE |
+| - | - | - |
+| Installed | Connected to GND | VOUT2 slow- comparator current limit set to 25mV (10A trip) |
+| None | Connected to R4 | VOUT2 slow- comparator current limit set to 30mV (12A trip) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -191,10 +191,10 @@ The MAX5908 EV kit features a 2-pin jumper (JU5) to reconfigure the MAX5908's un
 
 Table 5. Jumper JU5 Functions
 
-| SHUNT LOCATION   | JU6 LOCATION   | OUTC PIN                         | EV KIT MODE                                        |
-|------------------|----------------|----------------------------------|----------------------------------------------------|
-| None             | See Table 6    | Connected to OUTC pad only       | Comparator set for external use, open-drain output |
-| Installed        | 2 and 3        | Connected to ON pin and OUTC pad | MAX5908 OFF until VIN2 > 1.62V                     |
+| SHUNT LOCATION | JU6 LOCATION | OUTC PIN | EV KIT MODE |
+| - | - | - | - |
+| None | See Table 6 | Connected to OUTC pad only | Comparator set for external use, open-drain output |
+| Installed | 2 and 3 | Connected to ON pin and OUTC pad | MAX5908 OFF until VIN2 > 1.62V |
 
 ## Comparator Input Configuration
 
@@ -202,11 +202,11 @@ The MAX5908 EV kit features a 3-pin jumper to reconfigure  the  MAX5908's uncomm
 
 ## Table 6. Jumper JU6 Functions
 
-| SHUNT LOCATION   | INC+ PIN, R9, R10                              | COMPARATOR MODE          |
-|------------------|------------------------------------------------|--------------------------|
-| 1 and 2          | R_DIV pad supplies voltage                     | Monitor R_DIV voltage    |
-| 2 and 3          | VIN2 supplies voltage                          | Monitor VIN2 voltage     |
-| None             | INC+ pad supplies voltage, remove resistor R10 | Monitor INC+ pad voltage |
+| SHUNT LOCATION | INC+ PIN, R9, R10 | COMPARATOR MODE |
+| - | - | - |
+| 1 and 2 | R_DIV pad supplies voltage | Monitor R_DIV voltage |
+| 2 and 3 | VIN2 supplies voltage | Monitor VIN2 voltage |
+| None | INC+ pad supplies voltage, remove resistor R10 | Monitor INC+ pad voltage |
 
 ## Startup Timer Setting
 
@@ -214,11 +214,11 @@ The MAX5908 EV kit features several choices for setting the time required to com
 
 ## Table 7. Jumper JU7 Functions
 
-| SHUNT LOCATION   | TIM PIN              | EV KIT MODE                 |
-|------------------|----------------------|-----------------------------|
-| 1 and 2          | TIM connected to R11 | 400µs startup timer setting |
-| 2 and 3          | TIM connected to R12 | 800µs startup timer setting |
-| None             | TIM floating         | 9ms startup timer setting   |
+| SHUNT LOCATION | TIM PIN | EV KIT MODE |
+| - | - | - |
+| 1 and 2 | TIM connected to R11 | 400µs startup timer setting |
+| 2 and 3 | TIM connected to R12 | 800µs startup timer setting |
+| None | TIM floating | 9ms startup timer setting |
 
 ## ON Pin Delay During Power-Up (VIN1)
 
@@ -226,10 +226,10 @@ The MAX5908 EV kit features a jumper to facilitate power-up sequencing. The jump
 
 ## Table 8. Jumper JU8 Functions
 
-| SHUNT LOCATION   | ON PIN, R13, R14                            | EV KIT MODE                                                                                        |
-|------------------|---------------------------------------------|----------------------------------------------------------------------------------------------------|
-| None             | C6 floating                                 | No power-up sequencing: outputs turn on at the same time                                           |
-| Installed        | Connected to C6, enable power-up sequencing | Power-up sequencing: after applying power, VOUT1 turns on 2.5ms later, VOUT2 turns on 13.5ms later |
+| SHUNT LOCATION | ON PIN, R13, R14 | EV KIT MODE |
+| - | - | - |
+| None | C6 floating | No power-up sequencing: outputs turn on at the same time |
+| Installed | Connected to C6, enable power-up sequencing | Power-up sequencing: after applying power, VOUT1 turns on 2.5ms later, VOUT2 turns on 13.5ms later |
 
 ## Control Modes and Other Input Voltages
 
@@ -261,12 +261,12 @@ The  MAX5908 EV kit  can  evaluate  a  MAX5906, MAX5907, or MAX5909 dual hot-swa
 
 Table 9. MAX5906-MAX5909 Features
 
-| PART       | OUTPUT UNDERVOLTAGE AND OVERVOLTAGE PROTECTION/MONITORING   | FAULT MANAGEMENT   |
-|------------|-------------------------------------------------------------|--------------------|
-| MAX5906EEE | Protection                                                  | Auto-Retry         |
-| MAX5907EEE | Protection                                                  | Latched            |
-| MAX5908EEE | Monitoring                                                  | Auto-Retry         |
-| MAX5909EEE | Monitoring                                                  | Latched            |
+| PART | OUTPUT UNDERVOLTAGE AND OVERVOLTAGE PROTECTION/MONITORING | FAULT MANAGEMENT |
+| - | - | - |
+| MAX5906EEE | Protection | Auto-Retry |
+| MAX5907EEE | Protection | Latched |
+| MAX5908EEE | Monitoring | Auto-Retry |
+| MAX5909EEE | Monitoring | Latched |
 
 ## Emulating MAX5904 or MAX5905 Dual Hot-Swap Designs
 
@@ -274,15 +274,15 @@ The MAX5908 EV kit can emulate the MAX5904 and MAX5905 IC features. The EV kit u
 
 Table 10. Emulating MAX5904/MAX5905 Design (Set Shunt Location per Table)
 
-| JUMPER   | SHUNT LOCATION   | MAX5908 PIN   | MAX5904/5905 EV KIT MODE EMULATED                                                            |
-|----------|------------------|---------------|----------------------------------------------------------------------------------------------|
-| JU1      | 1 and 2          | MON1          | Disable monitoring output voltage VOUT1, not available on MAX5904/MAX5905                    |
-| JU2      | 1 and 2          | MON2          | Disable monitoring output voltage VOUT2, not available on MAX5904/MAX5905                    |
-| JU3      | Installed        | LIM1          | VOUT1 slow-comparator current limit set to 25mV (10A trip), fixed at 25mV on MAX5904/MAX5905 |
-| JU4      | Installed        | LIM2          | VOUT2 slow-comparator current limit set to 25mV (10A trip), fixed at 25mV on MAX5904/MAX5905 |
-| JU5      | None             | OUTC          | Comparator not available on MAX5904/MAX5905                                                  |
-| JU6      | 1 and 2          | INC+          | Comparator not available on MAX5904/MAX5905                                                  |
-| JU7      | None             | TIM           | 9ms startup timer setting                                                                    |
+| JUMPER | SHUNT LOCATION | MAX5908 PIN | MAX5904/5905 EV KIT MODE EMULATED |
+| - | - | - | - |
+| JU1 | 1 and 2 | MON1 | Disable monitoring output voltage VOUT1, not available on MAX5904/MAX5905 |
+| JU2 | 1 and 2 | MON2 | Disable monitoring output voltage VOUT2, not available on MAX5904/MAX5905 |
+| JU3 | Installed | LIM1 | VOUT1 slow-comparator current limit set to 25mV (10A trip), fixed at 25mV on MAX5904/MAX5905 |
+| JU4 | Installed | LIM2 | VOUT2 slow-comparator current limit set to 25mV (10A trip), fixed at 25mV on MAX5904/MAX5905 |
+| JU5 | None | OUTC | Comparator not available on MAX5904/MAX5905 |
+| JU6 | 1 and 2 | INC+ | Comparator not available on MAX5904/MAX5905 |
+| JU7 | None | TIM | 9ms startup timer setting |
 
 <!-- image -->
 

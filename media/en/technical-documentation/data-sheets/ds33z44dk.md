@@ -13,8 +13,8 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## ORDERING INFORMATION
 
-| PART      | DESCRIPTION                                                        |
-|-----------|--------------------------------------------------------------------|
+| PART | DESCRIPTION |
+| - | - |
 | DS33Z44DK | DS33Z44 demo card, T3/E3, T1/E1 transceiver resource card included |
 
 <!-- image -->
@@ -49,31 +49,31 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## TABLE OF CONTENTS
 
-| GENERAL DESCRIPTION..........................................................................................................1                                                                                                                                                                                                    |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ORDERING INFORMATION .......................................................................................................1                                                                                                                                                                                                     |
-| DESIGN KIT CONTENTS............................................................................................................1                                                                                                                                                                                                  |
-| COMPONENT LIST.....................................................................................................................3                                                                                                                                                                                              |
-| PC BOARD ERRATA................................................................................................................10                                                                                                                                                                                                 |
-| FILE LOCATIONS.....................................................................................................................10                                                                                                                                                                                             |
-| BASIC OPERATION..................................................................................................................11                                                                                                                                                                                               |
-| POWERING UP THE DESIGN KIT ...............................................................................................................11 General............................................................................................................................................................... 11            |
-| BASIC DS33Z44 INITIALIZATION (USED FOR ALL QUICK SETUPS) .............................................................11 Quick Setup #1 (Device Driver + CPLD Loopback) ........................................................................................... 11                                                            |
-| Quick Setup #2 (DS3174 T3E3)......................................................................................................................... 12 Quick Setup #3 (DS21458 T1E1)....................................................................................................................... 12                  |
-| CONFIGURATION SWITCHES AND JUMPERS......................................................................13                                                                                                                                                                                                                        |
-| ADDRESS MAP (ALL CARDS) ................................................................................................15                                                                                                                                                                                                        |
-| DS33Z44 INFORMATION..........................................................................................................15                                                                                                                                                                                                   |
-| DS33Z44DK INFORMATION ....................................................................................................15                                                                                                                                                                                                      |
-| TECHNICAL                                                                                                                                                                                                                                                                                                                         |
-| SUPPORT............................................................................................................15                                                                                                                                                                                                             |
-| DOCUMENT REVISION HISTORY ...........................................................................................15                                                                                                                                                                                                           |
-| LIST OF FIGURES                                                                                                                                                                                                                                                                                                                   |
+| GENERAL DESCRIPTION..........................................................................................................1 |
+| - |
+| ORDERING INFORMATION .......................................................................................................1 |
+| DESIGN KIT CONTENTS............................................................................................................1 |
+| COMPONENT LIST.....................................................................................................................3 |
+| PC BOARD ERRATA................................................................................................................10 |
+| FILE LOCATIONS.....................................................................................................................10 |
+| BASIC OPERATION..................................................................................................................11 |
+| POWERING UP THE DESIGN KIT ...............................................................................................................11 General............................................................................................................................................................... 11 |
+| BASIC DS33Z44 INITIALIZATION (USED FOR ALL QUICK SETUPS) .............................................................11 Quick Setup #1 (Device Driver + CPLD Loopback) ........................................................................................... 11 |
+| Quick Setup #2 (DS3174 T3E3)......................................................................................................................... 12 Quick Setup #3 (DS21458 T1E1)....................................................................................................................... 12 |
+| CONFIGURATION SWITCHES AND JUMPERS......................................................................13 |
+| ADDRESS MAP (ALL CARDS) ................................................................................................15 |
+| DS33Z44 INFORMATION..........................................................................................................15 |
+| DS33Z44DK INFORMATION ....................................................................................................15 |
+| TECHNICAL |
+| SUPPORT............................................................................................................15 |
+| DOCUMENT REVISION HISTORY ...........................................................................................15 |
+| LIST OF FIGURES |
 | Figure 1. System Floorplan.......................................................................................................................................... 8 Figure 2. DS3174 Resource Card Floorplan ............................................................................................................... 8 |
-| 3. DS21458 Resource Card Floorplan ............................................................................................................. 9                                                                                                                                                                                |
-| Figure                                                                                                                                                                                                                                                                                                                            |
-| LIST OF TABLES Table 1. Component List (Decoupling Caps Not Shown)............................................................................................ 3                                                                                                                                                                  |
-| Table 3. DS3174 Serial Reference Card Jumper Settings........................................................................................ 14 Table                                                                                                                                                                            |
-| 4. Overview of Daughter Card Address Map................................................................................................... 15                                                                                                                                                                                    |
+| 3. DS21458 Resource Card Floorplan ............................................................................................................. 9 |
+| Figure |
+| LIST OF TABLES Table 1. Component List (Decoupling Caps Not Shown)............................................................................................ 3 |
+| Table 3. DS3174 Serial Reference Card Jumper Settings........................................................................................ 14 Table |
+| 4. Overview of Daughter Card Address Map................................................................................................... 15 |
 
 ## COMPONENT LIST
 
@@ -81,115 +81,115 @@ Table 1 shows the component list for the DS33Z44 and DS33Z11/DS33Z41 design kits
 
 Table 1. Component List (Decoupling Caps Not Shown)
 
-| DESIGNATION                                                                              |   QTY | DESCRIPTION                                                            | SUPPLIER                | PART          |
-|------------------------------------------------------------------------------------------|-------|------------------------------------------------------------------------|-------------------------|---------------|
-| U18                                                                                      |     1 | ELITE 10/100 ETHERNET TRANSPORT OVER SERIAL LINK 14X14 CSBGA 169 PIN   | Dallas Semiconductor    | DS33Z11       |
-| U20                                                                                      |     1 | 3.3V T1.E1.J1 QUAD TRANSCEIVER 0-70C 256P BGA                          | Dallas Semiconductor    | DS21458       |
-| U22                                                                                      |     1 | QUAD 10/100 ETHERNET EXTENSION TO WAN 17X17 PBGA 256 PIN               | Dallas Semiconductor    | DS33Z44       |
-| U23                                                                                      |     1 | DS3/E3 SCT, 11X11 CSBGA, 100 PIN                                       | Dallas Semiconductor    | DS3170        |
-| U24                                                                                      |     1 | T1/E1/J1 XCVR 100P QFP 0-70C                                           | Dallas Semiconductor    | DS2156L       |
-| U25                                                                                      |     1 | 3.3V LIU                                                               | Dallas Semiconductor    | DS21348       |
-| UB08                                                                                     |     1 | QUAD TRIPLE DUAL SINGLE ATM PACKET PHYS FOR DS3 E3 STS1 0-70C 400P BGA | Dallas Semiconductor    | DS3184        |
-| U01, U09                                                                                 |     2 | SOIC 8PIN STEP-UP DC-DC CONVERTER 0.5A LIMIT                           | Maxim                   | MAX1675EUA    |
-| U07, U11                                                                                 |     2 | 8-Pin μ MAX/SOIC 1.8V or Adj                                           | Maxim                   | MAX1792EUA18  |
-| U13, UB01                                                                                |     2 | MICROPROCESSOR VOLTAGE MONITOR, 2.93V RESET, 4PIN SOT143               | Maxim                   | MAX811SEUS-T  |
-| U21, UB07                                                                                |     2 | Dual RS-232 transceivers with 3.3V/5V internal capacitors              | MAXIM                   | NA            |
-| U31, UB06, UB11                                                                          |     3 | 8-Pin μ MAX/SOIC 2.5V or Adj                                           | Maxim                   | MAX1792EUA25  |
-| C11, C13, C16, C25, C27, C31- C35, C37, C41, C47, CB10, CB63, CB114, CB128, CB164, CB496 |    19 | 1206 CERAM 10uF 10V 20%                                                | Panasonic               | ECJ-3YB1A106M |
-| CB390, CB391, CB395, CB396                                                               |     4 | 1206 CERAM 0.1uF 25V 10%                                               | Panasonic               | ECJ-3VB1E104K |
-| D01-D03, D05, DB03-DB05                                                                  |     7 | SCHOTTKY DIODE, 1 AMP 40 VOLT                                          | International Rectifier | 10BQ040       |
-| DS01, DS07, DS10-DS12, DS17, DS20                                                        |     7 | LED, AMBER, SMD                                                        | Panasonic               | LN1451C       |
-| DS02, DS03, DS09, DS14, DS15                                                             |     5 | L_LED, GREEN, SMD                                                      | Panasonic               | LN1351C       |
-| DS04-DS06, DS08, DS13, DS16, DS18, DS27, DS28, DS35, DS37, DS38, DS40                    |    13 | LED, RED, SMD                                                          | Panasonic               | LN1251C       |
-| DS19, DS43                                                                               |     2 | LED, GREEN, SMD                                                        | Panasonic               | LN1351C       |
-| DS21-DS26, DS30, DS32- DS34, DS36, DS39, DS41, DS42, DS44-DS48                           |    19 | L_LED, RED, SMD                                                        | Panasonic               | LN1251C       |
-| GND_TP01-GND_TP07, GND_TP09--GND_TP44, GND_TP46-GND_TP68, GND_TPB01-GND_TPB10            |    76 | STANDARD GROUND CLIP                                                   | KEYSTONE                | 4954          |
-| H1-H8, H17-H19                                                                           |     8 | KIT, 4-40 HARDWARE, .50 NYLON STANDOFF AND NYLON HEX-NUT               | NA                      | Lab Stock     |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER | PART |
+| - | - | - | - | - |
+| U18 | 1 | ELITE 10/100 ETHERNET TRANSPORT OVER SERIAL LINK 14X14 CSBGA 169 PIN | Dallas Semiconductor | DS33Z11 |
+| U20 | 1 | 3.3V T1.E1.J1 QUAD TRANSCEIVER 0-70C 256P BGA | Dallas Semiconductor | DS21458 |
+| U22 | 1 | QUAD 10/100 ETHERNET EXTENSION TO WAN 17X17 PBGA 256 PIN | Dallas Semiconductor | DS33Z44 |
+| U23 | 1 | DS3/E3 SCT, 11X11 CSBGA, 100 PIN | Dallas Semiconductor | DS3170 |
+| U24 | 1 | T1/E1/J1 XCVR 100P QFP 0-70C | Dallas Semiconductor | DS2156L |
+| U25 | 1 | 3.3V LIU | Dallas Semiconductor | DS21348 |
+| UB08 | 1 | QUAD TRIPLE DUAL SINGLE ATM PACKET PHYS FOR DS3 E3 STS1 0-70C 400P BGA | Dallas Semiconductor | DS3184 |
+| U01, U09 | 2 | SOIC 8PIN STEP-UP DC-DC CONVERTER 0.5A LIMIT | Maxim | MAX1675EUA |
+| U07, U11 | 2 | 8-Pin μ MAX/SOIC 1.8V or Adj | Maxim | MAX1792EUA18 |
+| U13, UB01 | 2 | MICROPROCESSOR VOLTAGE MONITOR, 2.93V RESET, 4PIN SOT143 | Maxim | MAX811SEUS-T |
+| U21, UB07 | 2 | Dual RS-232 transceivers with 3.3V/5V internal capacitors | MAXIM | NA |
+| U31, UB06, UB11 | 3 | 8-Pin μ MAX/SOIC 2.5V or Adj | Maxim | MAX1792EUA25 |
+| C11, C13, C16, C25, C27, C31- C35, C37, C41, C47, CB10, CB63, CB114, CB128, CB164, CB496 | 19 | 1206 CERAM 10uF 10V 20% | Panasonic | ECJ-3YB1A106M |
+| CB390, CB391, CB395, CB396 | 4 | 1206 CERAM 0.1uF 25V 10% | Panasonic | ECJ-3VB1E104K |
+| D01-D03, D05, DB03-DB05 | 7 | SCHOTTKY DIODE, 1 AMP 40 VOLT | International Rectifier | 10BQ040 |
+| DS01, DS07, DS10-DS12, DS17, DS20 | 7 | LED, AMBER, SMD | Panasonic | LN1451C |
+| DS02, DS03, DS09, DS14, DS15 | 5 | L_LED, GREEN, SMD | Panasonic | LN1351C |
+| DS04-DS06, DS08, DS13, DS16, DS18, DS27, DS28, DS35, DS37, DS38, DS40 | 13 | LED, RED, SMD | Panasonic | LN1251C |
+| DS19, DS43 | 2 | LED, GREEN, SMD | Panasonic | LN1351C |
+| DS21-DS26, DS30, DS32- DS34, DS36, DS39, DS41, DS42, DS44-DS48 | 19 | L_LED, RED, SMD | Panasonic | LN1251C |
+| GND_TP01-GND_TP07, GND_TP09--GND_TP44, GND_TP46-GND_TP68, GND_TPB01-GND_TPB10 | 76 | STANDARD GROUND CLIP | KEYSTONE | 4954 |
+| H1-H8, H17-H19 | 8 | KIT, 4-40 HARDWARE, .50 NYLON STANDOFF AND NYLON HEX-NUT | NA | Lab Stock |
 
-| DESIGNATION                                                                                     |   QTY | DESCRIPTION                                                                             | SUPPLIER           | PART           |
-|-------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------------------------|--------------------|----------------|
-| H9-H16                                                                                          |    16 | KIT, 4-40 HARDWARE, 1.12 NYLON STANDOFF AND NYLON HEX-NUT (1.12 STANDOFF PN = 4807K-ND) | NA                 | Lab Stock      |
-| J01-J05                                                                                         |     5 | CONNECTOR, FASTJACK SINGLE, 8 PIN                                                       | Halo Electronics   | HFJ11-2450E    |
-| J06, J41                                                                                        |     2 | 100 MIL 2*7 POS JUMPER                                                                  | NA                 | Lab Stock      |
-| J07-J12                                                                                         |     6 | RECEPTACLE, SMD, 140 PIN, .8MM, 2 ROW VERTICAL                                          | AMP                | 5-179010-6     |
-| J13-J22                                                                                         |    10 | L_TERMINAL STRIP, 10 PIN, DUAL ROW, VERT DO NOT POPLUATE                                | NA                 | Lab Stock      |
-| J23, J29, J32, J38, J39, J43, J44, J47, JB07                                                    |     9 | L_TERMINAL STRIP, SHROUDED, 10 PIN, DUAL ROW, VERT                                      | 3M Electronics     | 2510-6002UB    |
-| J24, J30, J31, J33                                                                              |     4 | 100 MIL 2 POS JUMPER                                                                    | NA                 | Lab Stock      |
-| J25, J26, J45, J46                                                                              |     4 | TERMINAL STRIP, 10 PIN, DUAL ROW, VERT                                                  | NA                 | Lab Stock      |
-| J27, J42                                                                                        |     2 | CONN 50 PIN, 2 ROW, POSTS VERT, MOTHERBOARD FOOTPRINT                                   | SAMTEC             | TSW-125-07-T-D |
-| J28, J36                                                                                        |     2 | L_CONN, DB9 RA, LONG CASE                                                               | AMP                | 747459-1       |
-| J48, J54, JB01                                                                                  |     3 | SOCKET, BANANA PLUG, HORIZONTAL, BLACK                                                  | Mouser Electronics | 164-6218       |
-| J49-J52                                                                                         |     4 | CONNECTOR BNC 75 OHM VERTICAL 5PIN                                                      | Cambridge          | CP-BNCPC-004   |
-| J53, JB02, JB08                                                                                 |     3 | SOCKET, BANANA PLUG, HORIZONTAL, RED                                                    | Mouser Electronics | 164-6219       |
-| J55, JB11                                                                                       |     2 | L_RJ48 8 PIN SINGLE PORT CONNECTOR                                                      | MOLEX              | 15-43-8588     |
-| J56-J59, J61, J63                                                                               |     6 | CONNECTOR BNC 75 OHM RA 5PIN                                                            | Trompetor          | UCBJR220       |
-| J60, J62, J64, J65                                                                              |     4 | CONNECTOR BNC RA 5PIN                                                                   | Trompetor          | UCBJR220       |
-| JB05, JB06, JB09, JB10, JB13, JB14                                                              |     6 | PLUG, SMD, 140 PIN, .8MM, 2 ROW VERTICAL                                                | AMP                | 179031-6       |
-| JB12                                                                                            |     1 | RA RJ45 8PIN 4PORT JACK                                                                 | MOL                | 43223-8140     |
-| JP01-JP19                                                                                       |    19 | 100 MIL 3 POS JUMPER                                                                    | NA                 | NA             |
-| L01, L03-L08, LB01, LB02                                                                        |     9 | FERRITE 3A 100 OHM AT 100 MHZ 1206 SMD                                                  | Steward            | HI1206N101R-00 |
-| L02, L09                                                                                        |     2 | INDUCTOR 22.0uH 2PIN SMT 20%                                                            | Coiltronics        | UP1B-220       |
-| L10                                                                                             |     1 | XFMR 1-2CT XMIT, 1-1CT RCV, 40P WIDE SOIC                                               | Pulse              | T1068          |
-| R01, R02, RB10, RB11, RB18, RB19, RB22, RB23, RB26, RB27                                        |    10 | RES 0603 54.9 Ohm 1/16W 1%                                                              | Panasonic          | ERJ-3EKF54R9V  |
-| R03, R04, RB12, RB13, RB20, RB21, RB24, RB25, RB28, RB29                                        |    10 | RES 0603 49.9 Ohm 1/16W 1%                                                              | Panasonic          | ERJ-3EKF49R9V  |
-| R05, R06, R08, R09, R11                                                                         |     5 | RES 0603 10.0K Ohm 1/16W 1% - Must be 1% tolerance                                      | Panasonic          | ERJ-3EKF1002V  |
-| R07, R12, R16, R79, R160, R244, R248, R250, R251, R254, R255, RB126, RB143, RB147, RB150, RB157 |    16 | RES 0603 1.0K Ohm 1/16W 5%                                                              | Panasonic          | ERJ-3GEYJ102V  |
-| R10, R107                                                                                       |     2 | RES 1206 5.6 Ohm 1/8W 5%                                                                | Panasonic          | ERJ- 8GEYJ5R6V |
-| R132, R137, R142, R144, R156, RB194, RB208, RB227                                               |     8 | L_RES 0603 0 Ohm 1/16W 1%                                                               | AVX                | CJ10-000F      |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER | PART |
+| - | - | - | - | - |
+| H9-H16 | 16 | KIT, 4-40 HARDWARE, 1.12 NYLON STANDOFF AND NYLON HEX-NUT (1.12 STANDOFF PN = 4807K-ND) | NA | Lab Stock |
+| J01-J05 | 5 | CONNECTOR, FASTJACK SINGLE, 8 PIN | Halo Electronics | HFJ11-2450E |
+| J06, J41 | 2 | 100 MIL 2*7 POS JUMPER | NA | Lab Stock |
+| J07-J12 | 6 | RECEPTACLE, SMD, 140 PIN, .8MM, 2 ROW VERTICAL | AMP | 5-179010-6 |
+| J13-J22 | 10 | L_TERMINAL STRIP, 10 PIN, DUAL ROW, VERT DO NOT POPLUATE | NA | Lab Stock |
+| J23, J29, J32, J38, J39, J43, J44, J47, JB07 | 9 | L_TERMINAL STRIP, SHROUDED, 10 PIN, DUAL ROW, VERT | 3M Electronics | 2510-6002UB |
+| J24, J30, J31, J33 | 4 | 100 MIL 2 POS JUMPER | NA | Lab Stock |
+| J25, J26, J45, J46 | 4 | TERMINAL STRIP, 10 PIN, DUAL ROW, VERT | NA | Lab Stock |
+| J27, J42 | 2 | CONN 50 PIN, 2 ROW, POSTS VERT, MOTHERBOARD FOOTPRINT | SAMTEC | TSW-125-07-T-D |
+| J28, J36 | 2 | L_CONN, DB9 RA, LONG CASE | AMP | 747459-1 |
+| J48, J54, JB01 | 3 | SOCKET, BANANA PLUG, HORIZONTAL, BLACK | Mouser Electronics | 164-6218 |
+| J49-J52 | 4 | CONNECTOR BNC 75 OHM VERTICAL 5PIN | Cambridge | CP-BNCPC-004 |
+| J53, JB02, JB08 | 3 | SOCKET, BANANA PLUG, HORIZONTAL, RED | Mouser Electronics | 164-6219 |
+| J55, JB11 | 2 | L_RJ48 8 PIN SINGLE PORT CONNECTOR | MOLEX | 15-43-8588 |
+| J56-J59, J61, J63 | 6 | CONNECTOR BNC 75 OHM RA 5PIN | Trompetor | UCBJR220 |
+| J60, J62, J64, J65 | 4 | CONNECTOR BNC RA 5PIN | Trompetor | UCBJR220 |
+| JB05, JB06, JB09, JB10, JB13, JB14 | 6 | PLUG, SMD, 140 PIN, .8MM, 2 ROW VERTICAL | AMP | 179031-6 |
+| JB12 | 1 | RA RJ45 8PIN 4PORT JACK | MOL | 43223-8140 |
+| JP01-JP19 | 19 | 100 MIL 3 POS JUMPER | NA | NA |
+| L01, L03-L08, LB01, LB02 | 9 | FERRITE 3A 100 OHM AT 100 MHZ 1206 SMD | Steward | HI1206N101R-00 |
+| L02, L09 | 2 | INDUCTOR 22.0uH 2PIN SMT 20% | Coiltronics | UP1B-220 |
+| L10 | 1 | XFMR 1-2CT XMIT, 1-1CT RCV, 40P WIDE SOIC | Pulse | T1068 |
+| R01, R02, RB10, RB11, RB18, RB19, RB22, RB23, RB26, RB27 | 10 | RES 0603 54.9 Ohm 1/16W 1% | Panasonic | ERJ-3EKF54R9V |
+| R03, R04, RB12, RB13, RB20, RB21, RB24, RB25, RB28, RB29 | 10 | RES 0603 49.9 Ohm 1/16W 1% | Panasonic | ERJ-3EKF49R9V |
+| R05, R06, R08, R09, R11 | 5 | RES 0603 10.0K Ohm 1/16W 1% - Must be 1% tolerance | Panasonic | ERJ-3EKF1002V |
+| R07, R12, R16, R79, R160, R244, R248, R250, R251, R254, R255, RB126, RB143, RB147, RB150, RB157 | 16 | RES 0603 1.0K Ohm 1/16W 5% | Panasonic | ERJ-3GEYJ102V |
+| R10, R107 | 2 | RES 1206 5.6 Ohm 1/8W 5% | Panasonic | ERJ- 8GEYJ5R6V |
+| R132, R137, R142, R144, R156, RB194, RB208, RB227 | 8 | L_RES 0603 0 Ohm 1/16W 1% | AVX | CJ10-000F |
 
-| DESIGNATION                                                                                                                                                                                                                                                                                                                                                                                                         |   QTY | DESCRIPTION                 | SUPPLIER   | PART            |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-----------------------------|------------|-----------------|
-| R13-R15, R18-R20, R22, R23, R29, R30, RB01, RB03, RB07, RB09, RB15-RB17, RB30- RB32, RB34-RB38, RB41, RB44, RB47, RB48, RB50- RB52, B55, RB60, RB62, RB72, RB73, RB75, RB80, RB82                                                                                                                                                                                                                                   |    40 | RES 0603 5.1K Ohm 1/16W 5%  | Panasonic  | ERJ-3GEYJ512V   |
-| R17, R21, R25-R28, R31, R55, R57-R59, R71, R74-R76, R83, R96-R102, R105, R106, R109, R111, R112, R115-R117, R120, R122-R126, R128, R133, R134, R140, R141, RB61, RB96, RB97, RB99, RB100, RB102-RB110, RB112, RB114-RB119, RB121, RB123-RB125, RB127, RB128, RB130, RB131, RB133, RB135-RB138, RB145, RB148, RB149, RB160, RB161, RB164, RB165, RB167-RB171, RB173-RB181, RB184, RB187, RB311, RB320, RB335, RB339, |   104 | RES 0603 30 Ohm 1/16W       | Panasonic  | ERJ-3GEYJ300V   |
-| RB359 R171, R172, R174, R175, R190, R191, R240, R241                                                                                                                                                                                                                                                                                                                                                                |     8 | L_RES 0805 0.0 Ohm 1/10W 5% | Panasonic  | ERJ- 6GEY0R00V  |
-| R198-R200, R210-R213, RB306, RB325, RB326                                                                                                                                                                                                                                                                                                                                                                           |    10 | RES 0603 332 Ohm 1/16W 1%   | Panasonic  | ERJ-3EKF3320V   |
-| R201-R208, RB321-RB324, RB327-RB330                                                                                                                                                                                                                                                                                                                                                                                 |    16 | RES 1206 0 Ohm 1/8W 5%      | Panasonic  | ERJ- 8GEYJ0R00V |
-| R239, RB349                                                                                                                                                                                                                                                                                                                                                                                                         |     2 | RES 0805 51.1 Ohm 1/10W 1%  | Panasonic  | ERJ-6ENF51R1V   |
-| R24, R114, R197, RB14, RB33, RB40, RB42, RB43, RB49, RB53, RB54, RB57-RB59, RB71, RB77, RB78, RB152- RB156, RB221, RB234, RB251, RB284, RB304, RB331, RB332, RB342, RB344, RB350, RB354, RB360                                                                                                                                                                                                                      |    34 | L_RES 0603 330 Ohm 1/16W 5% | Panasonic  | ERJ-3GEYJ331V   |
-| R242, R243, RB144, RB166, RB355-RB358, RB368-RB371                                                                                                                                                                                                                                                                                                                                                                  |    12 | RES 0603 51 Ohm 1/16W 5%    | Panasonic  | ERJ-3GEYJ510V   |
-| R32, R70, R78, R161, R176, R194, R195, R237, R238,                                                                                                                                                                                                                                                                                                                                                                  |    13 | RES 0603 330 Ohm 1/16W 5%   | Panasonic  | ERJ-3GEYJ331V   |
-| RB129, RB134, RB146, RB193 R33-R54, R60-R69, R72, R73, R131, R136, R143, R147, R150, R154, R158, R163, R166, R169, R173, R178- R189, R215-R228, RB89- RB95, RB101, RB188-RB191, RB196-RB199, RB202-RB205, RB210-RB213, RB216-RB219, RB223-RB226, RB230-RB233, RB239-RB242, RB244-RB249, RB252-RB260, RB265-RB268, RB270-RB282, RB289-RB297                                                                          |   152 | RES 0402 30 Ohm 1/16W 5%    | Panasonic  | ERJ-2GEJ300X    |
-| R56, R90                                                                                                                                                                                                                                                                                                                                                                                                            |     2 | RES 0603 1.0M Ohm 1/16W 5%  | Panasonic  | ERJ-3GEYJ105V   |
-| R77, RB159                                                                                                                                                                                                                                                                                                                                                                                                          |     2 | L_RES 1206 0 Ohm 1/8W 5%    | Panasonic  | ERJ- 8GEYJ0R00V |
-| R80, R81, R84, R87, R89, R91- R93, R95, R108, R110, R118, R127, R152, R153, R196, R209, R214, R229-R236, RB200, RB237, RB238, RB263, RB264, RB286, RB287, RB300, RB301, RB333, RB364                                                                                                                                                                                                                                |    37 | RES 0603 10K Ohm 1/16W 5%   | Panasonic  | ERJ-3GEYJ103V   |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER | PART |
+| - | - | - | - | - |
+| R13-R15, R18-R20, R22, R23, R29, R30, RB01, RB03, RB07, RB09, RB15-RB17, RB30- RB32, RB34-RB38, RB41, RB44, RB47, RB48, RB50- RB52, B55, RB60, RB62, RB72, RB73, RB75, RB80, RB82 | 40 | RES 0603 5.1K Ohm 1/16W 5% | Panasonic | ERJ-3GEYJ512V |
+| R17, R21, R25-R28, R31, R55, R57-R59, R71, R74-R76, R83, R96-R102, R105, R106, R109, R111, R112, R115-R117, R120, R122-R126, R128, R133, R134, R140, R141, RB61, RB96, RB97, RB99, RB100, RB102-RB110, RB112, RB114-RB119, RB121, RB123-RB125, RB127, RB128, RB130, RB131, RB133, RB135-RB138, RB145, RB148, RB149, RB160, RB161, RB164, RB165, RB167-RB171, RB173-RB181, RB184, RB187, RB311, RB320, RB335, RB339, | 104 | RES 0603 30 Ohm 1/16W | Panasonic | ERJ-3GEYJ300V |
+| RB359 R171, R172, R174, R175, R190, R191, R240, R241 | 8 | L_RES 0805 0.0 Ohm 1/10W 5% | Panasonic | ERJ- 6GEY0R00V |
+| R198-R200, R210-R213, RB306, RB325, RB326 | 10 | RES 0603 332 Ohm 1/16W 1% | Panasonic | ERJ-3EKF3320V |
+| R201-R208, RB321-RB324, RB327-RB330 | 16 | RES 1206 0 Ohm 1/8W 5% | Panasonic | ERJ- 8GEYJ0R00V |
+| R239, RB349 | 2 | RES 0805 51.1 Ohm 1/10W 1% | Panasonic | ERJ-6ENF51R1V |
+| R24, R114, R197, RB14, RB33, RB40, RB42, RB43, RB49, RB53, RB54, RB57-RB59, RB71, RB77, RB78, RB152- RB156, RB221, RB234, RB251, RB284, RB304, RB331, RB332, RB342, RB344, RB350, RB354, RB360 | 34 | L_RES 0603 330 Ohm 1/16W 5% | Panasonic | ERJ-3GEYJ331V |
+| R242, R243, RB144, RB166, RB355-RB358, RB368-RB371 | 12 | RES 0603 51 Ohm 1/16W 5% | Panasonic | ERJ-3GEYJ510V |
+| R32, R70, R78, R161, R176, R194, R195, R237, R238, | 13 | RES 0603 330 Ohm 1/16W 5% | Panasonic | ERJ-3GEYJ331V |
+| RB129, RB134, RB146, RB193 R33-R54, R60-R69, R72, R73, R131, R136, R143, R147, R150, R154, R158, R163, R166, R169, R173, R178- R189, R215-R228, RB89- RB95, RB101, RB188-RB191, RB196-RB199, RB202-RB205, RB210-RB213, RB216-RB219, RB223-RB226, RB230-RB233, RB239-RB242, RB244-RB249, RB252-RB260, RB265-RB268, RB270-RB282, RB289-RB297 | 152 | RES 0402 30 Ohm 1/16W 5% | Panasonic | ERJ-2GEJ300X |
+| R56, R90 | 2 | RES 0603 1.0M Ohm 1/16W 5% | Panasonic | ERJ-3GEYJ105V |
+| R77, RB159 | 2 | L_RES 1206 0 Ohm 1/8W 5% | Panasonic | ERJ- 8GEYJ0R00V |
+| R80, R81, R84, R87, R89, R91- R93, R95, R108, R110, R118, R127, R152, R153, R196, R209, R214, R229-R236, RB200, RB237, RB238, RB263, RB264, RB286, RB287, RB300, RB301, RB333, RB364 | 37 | RES 0603 10K Ohm 1/16W 5% | Panasonic | ERJ-3GEYJ103V |
 
-| DESIGNATION                                                                                                                                                                                                                                                                                                                                                                       |   QTY | DESCRIPTION                                                   | SUPPLIER               | PART                |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|---------------------------------------------------------------|------------------------|---------------------|
-| R85, R88, R94, R104, R113, RB02, RB04-RB06, RB08, RB39, RB45, RB46, RB56, RB63-RB70, RB76, RB83, RB98, RB183, RB185, RB192, RB209, RB228, RB302, RB303, RB305, RB338, RB340, RB341, RB346-RB348, RB351-RB353, RB361-RB363, RB365-RB367                                                                                                                                            |    48 | RES 0603 2.0K Ohm 1/16W 5%                                    | Panasonic              | ERJ-3GEYJ202V       |
-| R86, R103, R119, R121, R129, R130, R135, R138, R139, R145, R146, R149, R151, R157, R162, R164, R167, R168, R170, R177, R192, R193, R245-R247, R249, R252, R253, R256, R257, RB74, RB79, RB132, RB139-RB141, RB151, RB162, RB163, RB172, RB182, RB186, RB206, RB207, RB214, RB215, RB220, RB222, RB229, RB235, RB236, RB243, RB250, RB261, RB262, RB269, RB308-RB310, RB343, RB345 |    61 | L_RES 0603 10K Ohm 1/16W 5%                                   | Panasonic              | ERJ-3GEYJ103V       |
-| RB201, RB285                                                                                                                                                                                                                                                                                                                                                                      |     2 | RES 0805 330 Ohm 1/10W 5%                                     | Panasonic              | ERJ-6GEYJ331V       |
-| RB283                                                                                                                                                                                                                                                                                                                                                                             |     1 | RES 0603 10K Ohm 1/10W 5% - SEE SPECIAL INSTRUCTIONS          | Panasonic              | 603_ERJ- 3GEYJ103V  |
-| RB298, RB299, RB312-RB319, RB336, RB337                                                                                                                                                                                                                                                                                                                                           |    12 | RES 0805 61.9 Ohm 1/10W 1%                                    | Panasonic              | ERJ-6ENF61R9V       |
-| RB81, RB84-RB88, RB111, RB113, RB120, RB122                                                                                                                                                                                                                                                                                                                                       |    10 | RES 0603 DO NOT POPULATE                                      | NA                     | NA                  |
-| SW01-SW05, SW08-SW21, SW24-SW26, SW29-SW31, SW33-SW44                                                                                                                                                                                                                                                                                                                             |    37 | L_SWITCH, SP3T SLIDE, 4PIN TH                                 | Tyco                   | 3-1437575-3         |
-| SW06, SW22                                                                                                                                                                                                                                                                                                                                                                        |     2 | L_SWITH 8POS 16PIN DIP LOW PROFILE                            | AMP                    | 435668-7            |
-| SW07, SW23                                                                                                                                                                                                                                                                                                                                                                        |     2 | SWITCH MOM 4PIN SINGLE POLE                                   | Panasonic              | EVQPAE04M           |
-| SW27, SW28, SW32                                                                                                                                                                                                                                                                                                                                                                  |     3 | L_DIPSWITCH, 10 POS                                           | AMP                    | 435668-9            |
-| T01, T03                                                                                                                                                                                                                                                                                                                                                                          |     2 | XFMR 16P SMT                                                  | Pulse                  | TX1099              |
-| T02, TB01                                                                                                                                                                                                                                                                                                                                                                         |     2 | XFMR, OCTAL T3/E3, 1 TO 2, SMT 32 PIN                         | Pulse                  | T3049               |
-| TP01-TP78, TPB01, TPB02                                                                                                                                                                                                                                                                                                                                                           |    80 | TESTPOINT, 1 PLATED HOLE, DO NOT STUFF                        | NA                     | NA                  |
-| U02-U06                                                                                                                                                                                                                                                                                                                                                                           |     5 | IC, DsPHYTER11-SINGLE 10/100 ETHERNET TRANSCEIVER, 65 PIN LLP | National Semiconductor | DP83847ALQA5 6A     |
-| U08, U12, U29                                                                                                                                                                                                                                                                                                                                                                     |     3 | 1MBit Flash based config mem                                  | Avnet                  | XCF01SV020C         |
-| U10                                                                                                                                                                                                                                                                                                                                                                               |     1 | XILINX SPARTAN xc200 2.5V FPGA,256 PIN BGA                    | Xilinx                 | XC2S200- 5FG256C    |
-| U14, U26, U30, UB05                                                                                                                                                                                                                                                                                                                                                               |     4 | CYPRESS SRAM, LAB STOCK                                       | NA                     | NA                  |
-| U15, U19                                                                                                                                                                                                                                                                                                                                                                          |     2 | mmc2107 processor                                             | Motorola               | MMC2107             |
-| U16, U27                                                                                                                                                                                                                                                                                                                                                                          |     2 | XILINX SPARTAN 2.5V FPGA,256 PIN BGA                          | Xilinx                 | XC2S50- 5FG256C     |
-| U17, U28, U32                                                                                                                                                                                                                                                                                                                                                                     |     3 | 10 pin res pack, 10K ohm                                      | NA                     | NA                  |
-| UB02, UB03, UB04                                                                                                                                                                                                                                                                                                                                                                  |     3 | 100 PIN CPLD                                                  | XILINX                 | XC95144XL- 10TQ100C |
-| UB09, UB10                                                                                                                                                                                                                                                                                                                                                                        |     2 | SYNCHRONOUS DRAM, 1MEGX32X4 BANKS, TSOP 86 PIN                | Micron                 | MT48LC4M32B2 TG-7   |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER | PART |
+| - | - | - | - | - |
+| R85, R88, R94, R104, R113, RB02, RB04-RB06, RB08, RB39, RB45, RB46, RB56, RB63-RB70, RB76, RB83, RB98, RB183, RB185, RB192, RB209, RB228, RB302, RB303, RB305, RB338, RB340, RB341, RB346-RB348, RB351-RB353, RB361-RB363, RB365-RB367 | 48 | RES 0603 2.0K Ohm 1/16W 5% | Panasonic | ERJ-3GEYJ202V |
+| R86, R103, R119, R121, R129, R130, R135, R138, R139, R145, R146, R149, R151, R157, R162, R164, R167, R168, R170, R177, R192, R193, R245-R247, R249, R252, R253, R256, R257, RB74, RB79, RB132, RB139-RB141, RB151, RB162, RB163, RB172, RB182, RB186, RB206, RB207, RB214, RB215, RB220, RB222, RB229, RB235, RB236, RB243, RB250, RB261, RB262, RB269, RB308-RB310, RB343, RB345 | 61 | L_RES 0603 10K Ohm 1/16W 5% | Panasonic | ERJ-3GEYJ103V |
+| RB201, RB285 | 2 | RES 0805 330 Ohm 1/10W 5% | Panasonic | ERJ-6GEYJ331V |
+| RB283 | 1 | RES 0603 10K Ohm 1/10W 5% - SEE SPECIAL INSTRUCTIONS | Panasonic | 603_ERJ- 3GEYJ103V |
+| RB298, RB299, RB312-RB319, RB336, RB337 | 12 | RES 0805 61.9 Ohm 1/10W 1% | Panasonic | ERJ-6ENF61R9V |
+| RB81, RB84-RB88, RB111, RB113, RB120, RB122 | 10 | RES 0603 DO NOT POPULATE | NA | NA |
+| SW01-SW05, SW08-SW21, SW24-SW26, SW29-SW31, SW33-SW44 | 37 | L_SWITCH, SP3T SLIDE, 4PIN TH | Tyco | 3-1437575-3 |
+| SW06, SW22 | 2 | L_SWITH 8POS 16PIN DIP LOW PROFILE | AMP | 435668-7 |
+| SW07, SW23 | 2 | SWITCH MOM 4PIN SINGLE POLE | Panasonic | EVQPAE04M |
+| SW27, SW28, SW32 | 3 | L_DIPSWITCH, 10 POS | AMP | 435668-9 |
+| T01, T03 | 2 | XFMR 16P SMT | Pulse | TX1099 |
+| T02, TB01 | 2 | XFMR, OCTAL T3/E3, 1 TO 2, SMT 32 PIN | Pulse | T3049 |
+| TP01-TP78, TPB01, TPB02 | 80 | TESTPOINT, 1 PLATED HOLE, DO NOT STUFF | NA | NA |
+| U02-U06 | 5 | IC, DsPHYTER11-SINGLE 10/100 ETHERNET TRANSCEIVER, 65 PIN LLP | National Semiconductor | DP83847ALQA5 6A |
+| U08, U12, U29 | 3 | 1MBit Flash based config mem | Avnet | XCF01SV020C |
+| U10 | 1 | XILINX SPARTAN xc200 2.5V FPGA,256 PIN BGA | Xilinx | XC2S200- 5FG256C |
+| U14, U26, U30, UB05 | 4 | CYPRESS SRAM, LAB STOCK | NA | NA |
+| U15, U19 | 2 | mmc2107 processor | Motorola | MMC2107 |
+| U16, U27 | 2 | XILINX SPARTAN 2.5V FPGA,256 PIN BGA | Xilinx | XC2S50- 5FG256C |
+| U17, U28, U32 | 3 | 10 pin res pack, 10K ohm | NA | NA |
+| UB02, UB03, UB04 | 3 | 100 PIN CPLD | XILINX | XC95144XL- 10TQ100C |
+| UB09, UB10 | 2 | SYNCHRONOUS DRAM, 1MEGX32X4 BANKS, TSOP 86 PIN | Micron | MT48LC4M32B2 TG-7 |
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                               | SUPPLIER   | PART               |
-|-------------------------------------|-------|---------------------------------------------------------------------------|------------|--------------------|
-| UX01-UX12, UXB02-UXB04, UXB06-UXB08 |    18 | HIGH SPEED BUFFER                                                         | Fairchild  | NC7SZ86            |
-| UXB01, UXB05                        |     2 | HIGH SPEED INVERTER                                                       | Fairchild  | NC7SZ86            |
-| X01, X02                            |     2 | XTAL LOW PROFILE 8.0MHZ                                                   | ECL        | EC1-8.000M         |
-| Y01, Y09                            |     2 | OSCILLATOR, CRYSTAL CLOCK, 3.3V - 25.000 MHZ, Low Jitter required for PHY | SaRonix    | NTH089AA3- 25.000  |
-| Y02, Y13                            |     2 | SPI SERIAL EEPROM 16K 8 PIN DIP 2.7V NEEDS SOCKET                         | Atmel      | AT25160A-10PI- 2.7 |
-| Y03                                 |     1 | OSCILLATOR, CRYSTAL CLOCK, 3.3V - 2.048 MHZ                               | SaRonix    | NTH039A3- 2.0480   |
-| Y05, Y06                            |     2 | OSCILLATOR, CRYSTAL CLOCK, 3.3V - 100.000 MHZ                             | SaRonix    | NTH089A3- 100.0000 |
-| Y07                                 |     1 | OSCILLATOR, CRYSTAL CLOCK, 3.3V - 44.736 MHZ                              | SaRonix    | NTH089AA3- 44.736  |
-| Y08                                 |     1 | OSCILLATOR, CRYSTAL CLOCK, 5.0V - 44.736 MHZ                              | SaRonix    | NTH089AA- 44.736   |
-| YB02                                |     1 | L_OSCILLATOR, CRYSTAL CLOCK, 3.3V - 2.048 MHZ                             | SaRonix    | NTH039A3- 2.0480   |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER | PART |
+| - | - | - | - | - |
+| UX01-UX12, UXB02-UXB04, UXB06-UXB08 | 18 | HIGH SPEED BUFFER | Fairchild | NC7SZ86 |
+| UXB01, UXB05 | 2 | HIGH SPEED INVERTER | Fairchild | NC7SZ86 |
+| X01, X02 | 2 | XTAL LOW PROFILE 8.0MHZ | ECL | EC1-8.000M |
+| Y01, Y09 | 2 | OSCILLATOR, CRYSTAL CLOCK, 3.3V - 25.000 MHZ, Low Jitter required for PHY | SaRonix | NTH089AA3- 25.000 |
+| Y02, Y13 | 2 | SPI SERIAL EEPROM 16K 8 PIN DIP 2.7V NEEDS SOCKET | Atmel | AT25160A-10PI- 2.7 |
+| Y03 | 1 | OSCILLATOR, CRYSTAL CLOCK, 3.3V - 2.048 MHZ | SaRonix | NTH039A3- 2.0480 |
+| Y05, Y06 | 2 | OSCILLATOR, CRYSTAL CLOCK, 3.3V - 100.000 MHZ | SaRonix | NTH089A3- 100.0000 |
+| Y07 | 1 | OSCILLATOR, CRYSTAL CLOCK, 3.3V - 44.736 MHZ | SaRonix | NTH089AA3- 44.736 |
+| Y08 | 1 | OSCILLATOR, CRYSTAL CLOCK, 5.0V - 44.736 MHZ | SaRonix | NTH089AA- 44.736 |
+| YB02 | 1 | L_OSCILLATOR, CRYSTAL CLOCK, 3.3V - 2.048 MHZ | SaRonix | NTH039A3- 2.0480 |
 
 Figure 1. System Floorplan
 
@@ -300,49 +300,49 @@ The DS33Z44DK has several configuration switches, banana plugs, oscillators, and
 
 Table 2. Main Board PC Board Configuration
 
-| SILKSCREEN REFERENCE               | FUNCTION                            | BASIC SETTING   | BASIC SETTING   | DESCRIPTION                                                                                                             |
-|------------------------------------|-------------------------------------|-----------------|-----------------|-------------------------------------------------------------------------------------------------------------------------|
-| SILKSCREEN REFERENCE               | FUNCTION                            | SW MODE         | HW MODE         | DESCRIPTION                                                                                                             |
-| J25.9 + J25.10                     | Reserved                            | Not Installed   | -               | This jumper is not for use with the DS33Z44 design kit. Pin J25.10 has been removed to prevent accidental installation. |
-| J25.7 + J25.8                      | Enable device driver                | User decision   | -               | When installed the device driver will configure the DS33Z44 and the Transceiver during power-up.                        |
-| J25.5 + J25.6                      | Enable callbacks                    | User decision   | -               | When installed the driver will respond to interrupts.                                                                   |
-| GROUND (banana plug)               | Power supply ground                 | -               | -               | System Ground. Always connected to power supply.                                                                        |
-| VDD 3.3V (banana plug)             | Power supply VDD                    | -               | -               | System VDD. Always connected to power supply.                                                                           |
-| OnCe                               | BDM                                 | -               | -               | Debug connector for processor                                                                                           |
-| DCEDTES (3pos switch)              | DS33Z44 mode pin; DTE/DCE selection | Low             | Low             | Low for DTE                                                                                                             |
-| RMIIMII (3pos switch)              | DS33Z44 mode pin                    | Low             | Low             | High for RMII, low for MII                                                                                              |
-| CKPHA (3pos switch)                | DS33Z44 mode pin                    | Low             | Low             | SPI EEPROM hardware mode configuration switch                                                                           |
-| MODEC0 (3pos switch)               | DS33Z44 mode pin                    | High            | Low             | Software mode selected                                                                                                  |
-| MODEC1 (3pos switch)               | DS33Z44 mode pin                    | Low             | Low             | Software mode selected                                                                                                  |
-| HWMODE (3pos switch)               | DS33Z44 mode pin                    | Low             | Low             | Hardware/software mode (software mode selected)                                                                         |
-| SCANMO (3pos switch)               | DS33Z44 mode pin                    | Low             | Low             | Set low for normal operation                                                                                            |
-| SCANTRI (3pos switch)              | DS33Z44 mode pin                    | Low             | Low             | Set low for normal operation                                                                                            |
-| ….testpoints….                     | DS33Z44 testpoints                  | -               | -               | Processor bus, JTAG and LAN side testpoints for Zchip                                                                   |
-| Z-RESET (button)                   | DS33Z44 reset                       | -               | -               | System reset                                                                                                            |
-| A2, A1, A0 (3pos switches)         | DS33Z44/SPI pins                    | Mid position    | Mid position    | Address pin/EEPROM config switch. Set to mid position to allow connection to processor.                                 |
-| SDRAM CLOCK                        | DS33Z44 SDRAM clock                 | Installed       | Installed       | 100MHz oscillator to drive SDRAM clock                                                                                  |
-| MII CLOCK                          | PHY MII clock                       | Installed       | Installed       | 25MHz oscillator to drive SDRAM clock                                                                                   |
-| spi_cs, spi_ck, spi_miso, spi_mosi | -                                   | -               | -               | SPI signals (for EEPROM memory)                                                                                         |
-| ….testpoints…..                    | DS33Z44 testpoints                  | -               | -               | DS33Z44 serial port testpoints                                                                                          |
-| AFCS (1 per port)                  | DS33Z44 mode pin                    | HW mode only    | High            | Set high to enable auto flow control.                                                                                   |
+| SILKSCREEN REFERENCE | FUNCTION | BASIC SETTING | BASIC SETTING | DESCRIPTION |
+| - | - | - | - | - |
+| SILKSCREEN REFERENCE | FUNCTION | SW MODE | HW MODE | DESCRIPTION |
+| J25.9 + J25.10 | Reserved | Not Installed | - | This jumper is not for use with the DS33Z44 design kit. Pin J25.10 has been removed to prevent accidental installation. |
+| J25.7 + J25.8 | Enable device driver | User decision | - | When installed the device driver will configure the DS33Z44 and the Transceiver during power-up. |
+| J25.5 + J25.6 | Enable callbacks | User decision | - | When installed the driver will respond to interrupts. |
+| GROUND (banana plug) | Power supply ground | - | - | System Ground. Always connected to power supply. |
+| VDD 3.3V (banana plug) | Power supply VDD | - | - | System VDD. Always connected to power supply. |
+| OnCe | BDM | - | - | Debug connector for processor |
+| DCEDTES (3pos switch) | DS33Z44 mode pin; DTE/DCE selection | Low | Low | Low for DTE |
+| RMIIMII (3pos switch) | DS33Z44 mode pin | Low | Low | High for RMII, low for MII |
+| CKPHA (3pos switch) | DS33Z44 mode pin | Low | Low | SPI EEPROM hardware mode configuration switch |
+| MODEC0 (3pos switch) | DS33Z44 mode pin | High | Low | Software mode selected |
+| MODEC1 (3pos switch) | DS33Z44 mode pin | Low | Low | Software mode selected |
+| HWMODE (3pos switch) | DS33Z44 mode pin | Low | Low | Hardware/software mode (software mode selected) |
+| SCANMO (3pos switch) | DS33Z44 mode pin | Low | Low | Set low for normal operation |
+| SCANTRI (3pos switch) | DS33Z44 mode pin | Low | Low | Set low for normal operation |
+| ….testpoints…. | DS33Z44 testpoints | - | - | Processor bus, JTAG and LAN side testpoints for Zchip |
+| Z-RESET (button) | DS33Z44 reset | - | - | System reset |
+| A2, A1, A0 (3pos switches) | DS33Z44/SPI pins | Mid position | Mid position | Address pin/EEPROM config switch. Set to mid position to allow connection to processor. |
+| SDRAM CLOCK | DS33Z44 SDRAM clock | Installed | Installed | 100MHz oscillator to drive SDRAM clock |
+| MII CLOCK | PHY MII clock | Installed | Installed | 25MHz oscillator to drive SDRAM clock |
+| spi_cs, spi_ck, spi_miso, spi_mosi | - | - | - | SPI signals (for EEPROM memory) |
+| ….testpoints….. | DS33Z44 testpoints | - | - | DS33Z44 serial port testpoints |
+| AFCS (1 per port) | DS33Z44 mode pin | HW mode only | High | Set high to enable auto flow control. |
 
-| SILKSCREEN               | FUNCTION                 | BASIC SETTING   | BASIC SETTING   | DESCRIPTION                                                                       |
-|--------------------------|--------------------------|-----------------|-----------------|-----------------------------------------------------------------------------------|
-| REFERENCE                |                          | SW MODE         | HW MODE         |                                                                                   |
-| FULLDS (1 per port)      | DS33Z44 mode pin         | HW mode only    | High            | Set high to enable full duplex.                                                   |
-| H10S (1 per port)        | DS33Z44 mode pin         | HW mode only    | High            | Set high to confg for 100Mb.                                                      |
-| GROUND/VDD (banana plug) | Power supply ground/3.3V | -               | -               | Redundant connection to system power. Use plugs at either top or bottom of board. |
-| VDD 3.3V (banana plug)   | Power supply VDD         | -               | -               | Redundant connection to system power. Use plugs at either top or bottom of board. |
+| SILKSCREEN | FUNCTION | BASIC SETTING | BASIC SETTING | DESCRIPTION |
+| - | - | - | - | - |
+| REFERENCE |  | SW MODE | HW MODE |  |
+| FULLDS (1 per port) | DS33Z44 mode pin | HW mode only | High | Set high to enable full duplex. |
+| H10S (1 per port) | DS33Z44 mode pin | HW mode only | High | Set high to confg for 100Mb. |
+| GROUND/VDD (banana plug) | Power supply ground/3.3V | - | - | Redundant connection to system power. Use plugs at either top or bottom of board. |
+| VDD 3.3V (banana plug) | Power supply VDD | - | - | Redundant connection to system power. Use plugs at either top or bottom of board. |
 
 ## Table 3. DS3174 Serial Reference Card Jumper Settings
 
-| JUMPER SETTINGS   | MODE                       | COMMENT                                                                                                                                                                      |
-|-------------------|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JP16              | Port 4 tri-state (at CPLD) | When the middle pin of this 3 position jumper is set to VCC, the CPLD passes traffic from the DS3174 to the DS33Z44. When the pin is set low, the CPLD tri-states this port. |
-| JP17              | Port 2 tri-state (at CPLD) | When the middle pin of this 3 position jumper is set to VCC, the CPLD passes traffic from the DS3174 to the DS33Z44. When the pin is set low, the CPLD tri-states this port. |
-| JP18              | Port 3 tri-state (at CPLD) | When the middle pin of this 3 position jumper is set to VCC, the CPLD passes traffic from the DS3174 to the DS33Z44. When the pin is set low, the CPLD tri-states this port. |
-| JP19              | Port 1 tri-state (at CPLD) | When the middle pin of this 3 position jumper is set to VCC, the CPLD passes traffic from the DS3174 to the DS33Z44. When the pin is set low, the CPLD tri-states this port. |
-| J243              | CPLD loopback              | CPLD loopback makes the following connections: Zrser ← Ztser, Ztden ← 3.3V, Zrden ← 3.3V, Ztclki ← OscY03, Zrclki ← OscY03                                                   |
+| JUMPER SETTINGS | MODE | COMMENT |
+| - | - | - |
+| JP16 | Port 4 tri-state (at CPLD) | When the middle pin of this 3 position jumper is set to VCC, the CPLD passes traffic from the DS3174 to the DS33Z44. When the pin is set low, the CPLD tri-states this port. |
+| JP17 | Port 2 tri-state (at CPLD) | When the middle pin of this 3 position jumper is set to VCC, the CPLD passes traffic from the DS3174 to the DS33Z44. When the pin is set low, the CPLD tri-states this port. |
+| JP18 | Port 3 tri-state (at CPLD) | When the middle pin of this 3 position jumper is set to VCC, the CPLD passes traffic from the DS3174 to the DS33Z44. When the pin is set low, the CPLD tri-states this port. |
+| JP19 | Port 1 tri-state (at CPLD) | When the middle pin of this 3 position jumper is set to VCC, the CPLD passes traffic from the DS3174 to the DS33Z44. When the pin is set low, the CPLD tri-states this port. |
+| J243 | CPLD loopback | CPLD loopback makes the following connections: Zrser ← Ztser, Ztden ← 3.3V, Zrden ← 3.3V, Ztclki ← OscY03, Zrclki ← OscY03 |
 
 ## ADDRESS MAP (ALL CARDS)
 
@@ -350,13 +350,13 @@ Motorola resource card address space begins at 0x81000000. All offsets given bel
 
 Table 4. Overview of Daughter Card Address Map
 
-| OFFSET           | DEVICE   | DESCRIPTION                                                                                                                                                                                                      |
-|------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 0X0000 to 0X0087 | FPGA     | Processor board identification                                                                                                                                                                                   |
-| 0X1000 to 0X1FFF | DS33Z44  | DS33Z44. Uses CS_X1.                                                                                                                                                                                             |
-| 0X2000 to 0X2FFF | DS21458  | T1E1 DS21458 resource card. Uses CS_X2.                                                                                                                                                                          |
-| 0X4000 to 0X4010 | FPGA     | FPGA on DS21458 resource card. Used to facilitate IBO mode. Default configuration of FPGA is compatible with non-IBO mode functionality. The FPGA settings do not require modification for use with the DS33Z44. |
-| 0X3000 to 0X3FFF | DS3174   | T3E3 resource card. Uses CS_X3.                                                                                                                                                                                  |
+| OFFSET | DEVICE | DESCRIPTION |
+| - | - | - |
+| 0X0000 to 0X0087 | FPGA | Processor board identification |
+| 0X1000 to 0X1FFF | DS33Z44 | DS33Z44. Uses CS_X1. |
+| 0X2000 to 0X2FFF | DS21458 | T1E1 DS21458 resource card. Uses CS_X2. |
+| 0X4000 to 0X4010 | FPGA | FPGA on DS21458 resource card. Used to facilitate IBO mode. Default configuration of FPGA is compatible with non-IBO mode functionality. The FPGA settings do not require modification for use with the DS33Z44. |
+| 0X3000 to 0X3FFF | DS3174 | T3E3 resource card. Uses CS_X3. |
 
 Registers in the DS33Z44, DS21458, and DS3174 can be easily modified using the ChipView host-based userinterface software with the definition files previously mentioned.
 
@@ -374,12 +374,12 @@ For additional technical support, go to www.maxim-ic.com/support.
 
 ## DOCUMENT REVISION HISTORY
 
-|   REVISION DATE | DESCRIPTION                                                                  |
-|-----------------|------------------------------------------------------------------------------|
-|          032305 | Initial DS33Z44DK data sheet release.                                        |
-|          042205 | Updated Basic DS33Z44 Initialization section; added step to Quick Setup #1 . |
-|          051105 | Added new PC board errata.                                                   |
-|          110106 | Updated schematics.                                                          |
+| REVISION DATE | DESCRIPTION |
+| - | - |
+| 032305 | Initial DS33Z44DK data sheet release. |
+| 042205 | Updated Basic DS33Z44 Initialization section; added step to Quick Setup #1 . |
+| 051105 | Added new PC board errata. |
+| 110106 | Updated schematics. |
 
 ## SCHEMATICS
 
@@ -4519,13 +4519,13 @@ ENGINEER:
 
 8
 
-|       | D   | C                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | B                        | A                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |                                                         | 25/71(TOTAL)                                       |     |
-|-------|-----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|----------------------------------------------------|-----|
-| 1 2   | U22 | PORT3 PIN N2 RCLKI<3> RXDV<3> RX_CRS<3> RX_ERR<3> COL_DET<3> FULLDS<3> TX_CLK<3> RSER<3> RDEN<3> RXD0<3> RXD1<3> RXD2<3> RXD3<3> 30 30 TXD3<3> 30 TX_EN<3> RB169 RB170 J12 J13 J14 G15 N1 P1 G16 E15 H14 H12 H11 G11 M15 K11 N2 27C5> 27C5> 27C5> 27C5> 27D8< 27D5> 27D5> 27D5> 27D5> 27D8< 27C8< DS33Z44_U1 PORT RCLKI TCLKI TDEN/TBSYNC TSER RXDV RX_CRS/CRS_DV RX_ERR COL_DET TXD1 TXD0 TXD3 TXD2 TX_EN RX_CLK TX_CLK QOVF H10S RSER RDEN/RBSYNC RXD0 RXD1 RXD2 RXD3 IN IN IN | TCLKI<4> U22 20D2^ R1 IN | RCLKI<4> TDEN<4> RXDV<4> RX_CRS<4> RX_ERR<4> COL_DET<4> RX_CLK<4> TX_CLK<4> QOVF<4> H10S<4> RSER<4> RDEN<4> RXD0<4> RXD1<4> RXD2<4> RXD3<4> 30 TSER<4> 30 TXD0<4> 30 TXD1<4> 30 TXD2<4> 30 TXD3<4> 30 TX_EN<4> RB320 R126 RB171 RB167 RB168 R124 20D2^ 20D2^ C14 B14 C13 B13 T1 T2 B12 A8 A16 A13 G13 D16 E16 B16 C16 F16 D14 F14 D15 R2 R3 T3 27C2> 27C2> 27D2> 27D4< 29C8<> 29A4< 27D4< 27D4< 27D4< 27D4< 27C4< PORT RCLKI TCLKI TDEN/TBSYNC TSER RXDV RX_CRS/CRS_DV RX_ERR COL_DET TXD1 TXD0 TXD3 TXD2 TX_EN RX_CLK TX_CLK QOVF H10S RSER RDEN/RBSYNC RXD0 RXD1 RXD2 RXD3 IO OUT | AFCS<4> C12 29A4< AFCS                                  | STEVE SCULLY 09/16/2004 4/8(BLOCK) PAGE: ENGINEER: | 1 2 |
-| 3 4   | U22 | PORT3 PIN N2 RCLKI<3> RXDV<3> RX_CRS<3> RX_ERR<3> COL_DET<3> FULLDS<3> TX_CLK<3> RSER<3> RDEN<3> RXD0<3> RXD1<3> RXD2<3> RXD3<3> 30 30 TXD3<3> 30 TX_EN<3> RB169 RB170 J12 J13 J14 G15 N1 P1 G16 E15 H14 H12 H11 G11 M15 K11 N2 27C5> 27C5> 27C5> 27C5> 27D8< 27D5> 27D5> 27D5> 27D5> 27D8< 27C8< DS33Z44_U1 PORT RCLKI TCLKI TDEN/TBSYNC TSER RXDV RX_CRS/CRS_DV RX_ERR COL_DET TXD1 TXD0 TXD3 TXD2 TX_EN RX_CLK TX_CLK QOVF H10S RSER RDEN/RBSYNC RXD0 RXD1 RXD2 RXD3 IN IN IN | TCLKI<4> U22 20D2^ R1 IN | PORT4 PIN T3 DS33Z44_U1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | FULLDS<4> A12 29B4< FULLDS                              | STEVE SCULLY 09/16/2004 4/8(BLOCK) PAGE: ENGINEER: | 3   |
-|       | U22 | TX_EN<1> TXD3<1> TXD2<1> 30 30 30 26C8< 26D8< 26D8<                                                                                                                                                                                                                                                                                                                                                                                                                              | TCLKI<4> U22 20D2^ R1 IN | RX_CLK<2> QOVF<2> TX_EN<2> TXD3<2> TXD2<2> TXD1<2> TXD0<2> TSER<2> 30 30 30 30 30 20D2^ 20D2^ 20D2^ 20D2^ 20D2^ 20D2^ 27C2> 27C2> 27D2> 27D2> 27D2> 27D2> 26D2> 29D8<> 26C5< 26D5< 26D5< 26D5< 26D5< IO IN OUT IN IN IN                                                                                                                                                                                                                                                                                                                                                             | H10S<2> AFCS<2> J16 L11 29A2< 29B2<                     | STEVE SCULLY 09/16/2004 4/8(BLOCK) PAGE: ENGINEER: | 4   |
-| 5 6 7 | U22 | R96 R115 R98 E10 D9 E9 TXD3 TXD2 TX_EN                                                                                                                                                                                                                                                                                                                                                                                                                                           | TCLKI<4> U22 20D2^ R1 IN | TX_CLK<2> TCLKI<2> TDEN<2> 30 RB339 RB164 RB165 RB180 RB121 RB179 TP60 TP62 TP61 C8 M16 L16 L14 L15 N14 R15 R16 J2 K2 J1 26D5< TCLKI TSER TXD1 TXD0 TXD3 TXD2 TX_EN TX_CLK QOVF                                                                                                                                                                                                                                                                                                                                                                                                     | H10S AFCS                                               |                                                    | 5 6 |
-| 8     | U22 | RXD3<1> RXD2<1> RXDV<1> E11 D11 D10 26D5> 26D5> 26C5> RXDV RXD2 RXD3                                                                                                                                                                                                                                                                                                                                                                                                             | TCLKI<4> U22 20D2^ R1 IN | PORT2 PIN L2 RXDV<2> RX_CRS<2> RX_ERR<2> RXD0<2> RXD1<2> RXD2<2> RXD3<2> RCLKI<2> RSER<2> RDEN<2> TP54 TP56 TP55 20D2^ 20D2^ 20D2^ K16 H15 K14 K13 L1 K1 T16 N16 K15 L2 26C2> 26C2> 26C2> 26D2> 26D2> 26D2> 26D2> DS33Z44_U1 PORT RCLKI TDEN/TBSYNC RXDV RX_CRS/CRS_DV RX_ERR RX_CLK RSER RDEN/RBSYNC RXD0 RXD1 RXD2 RXD3 IN IN IN                                                                                                                                                                                                                                                  | COL_DET<2> FULLDS<2> J15 P16 26C2> 29B2< COL_DET FULLDS | 8                                                  | 7   |
+|  | D | C | B | A |  | 25/71(TOTAL) |  |
+| - | - | - | - | - | - | - | - |
+| 1 2 | U22 | PORT3 PIN N2 RCLKI<3> RXDV<3> RX_CRS<3> RX_ERR<3> COL_DET<3> FULLDS<3> TX_CLK<3> RSER<3> RDEN<3> RXD0<3> RXD1<3> RXD2<3> RXD3<3> 30 30 TXD3<3> 30 TX_EN<3> RB169 RB170 J12 J13 J14 G15 N1 P1 G16 E15 H14 H12 H11 G11 M15 K11 N2 27C5> 27C5> 27C5> 27C5> 27D8< 27D5> 27D5> 27D5> 27D5> 27D8< 27C8< DS33Z44_U1 PORT RCLKI TCLKI TDEN/TBSYNC TSER RXDV RX_CRS/CRS_DV RX_ERR COL_DET TXD1 TXD0 TXD3 TXD2 TX_EN RX_CLK TX_CLK QOVF H10S RSER RDEN/RBSYNC RXD0 RXD1 RXD2 RXD3 IN IN IN | TCLKI<4> U22 20D2^ R1 IN | RCLKI<4> TDEN<4> RXDV<4> RX_CRS<4> RX_ERR<4> COL_DET<4> RX_CLK<4> TX_CLK<4> QOVF<4> H10S<4> RSER<4> RDEN<4> RXD0<4> RXD1<4> RXD2<4> RXD3<4> 30 TSER<4> 30 TXD0<4> 30 TXD1<4> 30 TXD2<4> 30 TXD3<4> 30 TX_EN<4> RB320 R126 RB171 RB167 RB168 R124 20D2^ 20D2^ C14 B14 C13 B13 T1 T2 B12 A8 A16 A13 G13 D16 E16 B16 C16 F16 D14 F14 D15 R2 R3 T3 27C2> 27C2> 27D2> 27D4< 29C8<> 29A4< 27D4< 27D4< 27D4< 27D4< 27C4< PORT RCLKI TCLKI TDEN/TBSYNC TSER RXDV RX_CRS/CRS_DV RX_ERR COL_DET TXD1 TXD0 TXD3 TXD2 TX_EN RX_CLK TX_CLK QOVF H10S RSER RDEN/RBSYNC RXD0 RXD1 RXD2 RXD3 IO OUT | AFCS<4> C12 29A4< AFCS | STEVE SCULLY 09/16/2004 4/8(BLOCK) PAGE: ENGINEER: | 1 2 |
+| 3 4 | U22 | PORT3 PIN N2 RCLKI<3> RXDV<3> RX_CRS<3> RX_ERR<3> COL_DET<3> FULLDS<3> TX_CLK<3> RSER<3> RDEN<3> RXD0<3> RXD1<3> RXD2<3> RXD3<3> 30 30 TXD3<3> 30 TX_EN<3> RB169 RB170 J12 J13 J14 G15 N1 P1 G16 E15 H14 H12 H11 G11 M15 K11 N2 27C5> 27C5> 27C5> 27C5> 27D8< 27D5> 27D5> 27D5> 27D5> 27D8< 27C8< DS33Z44_U1 PORT RCLKI TCLKI TDEN/TBSYNC TSER RXDV RX_CRS/CRS_DV RX_ERR COL_DET TXD1 TXD0 TXD3 TXD2 TX_EN RX_CLK TX_CLK QOVF H10S RSER RDEN/RBSYNC RXD0 RXD1 RXD2 RXD3 IN IN IN | TCLKI<4> U22 20D2^ R1 IN | PORT4 PIN T3 DS33Z44_U1 | FULLDS<4> A12 29B4< FULLDS | STEVE SCULLY 09/16/2004 4/8(BLOCK) PAGE: ENGINEER: | 3 |
+|  | U22 | TX_EN<1> TXD3<1> TXD2<1> 30 30 30 26C8< 26D8< 26D8< | TCLKI<4> U22 20D2^ R1 IN | RX_CLK<2> QOVF<2> TX_EN<2> TXD3<2> TXD2<2> TXD1<2> TXD0<2> TSER<2> 30 30 30 30 30 20D2^ 20D2^ 20D2^ 20D2^ 20D2^ 20D2^ 27C2> 27C2> 27D2> 27D2> 27D2> 27D2> 26D2> 29D8<> 26C5< 26D5< 26D5< 26D5< 26D5< IO IN OUT IN IN IN | H10S<2> AFCS<2> J16 L11 29A2< 29B2< | STEVE SCULLY 09/16/2004 4/8(BLOCK) PAGE: ENGINEER: | 4 |
+| 5 6 7 | U22 | R96 R115 R98 E10 D9 E9 TXD3 TXD2 TX_EN | TCLKI<4> U22 20D2^ R1 IN | TX_CLK<2> TCLKI<2> TDEN<2> 30 RB339 RB164 RB165 RB180 RB121 RB179 TP60 TP62 TP61 C8 M16 L16 L14 L15 N14 R15 R16 J2 K2 J1 26D5< TCLKI TSER TXD1 TXD0 TXD3 TXD2 TX_EN TX_CLK QOVF | H10S AFCS |  | 5 6 |
+| 8 | U22 | RXD3<1> RXD2<1> RXDV<1> E11 D11 D10 26D5> 26D5> 26C5> RXDV RXD2 RXD3 | TCLKI<4> U22 20D2^ R1 IN | PORT2 PIN L2 RXDV<2> RX_CRS<2> RX_ERR<2> RXD0<2> RXD1<2> RXD2<2> RXD3<2> RCLKI<2> RSER<2> RDEN<2> TP54 TP56 TP55 20D2^ 20D2^ 20D2^ K16 H15 K14 K13 L1 K1 T16 N16 K15 L2 26C2> 26C2> 26C2> 26D2> 26D2> 26D2> 26D2> DS33Z44_U1 PORT RCLKI TDEN/TBSYNC RXDV RX_CRS/CRS_DV RX_ERR RX_CLK RSER RDEN/RBSYNC RXD0 RXD1 RXD2 RXD3 IN IN IN | COL_DET<2> FULLDS<2> J15 P16 26C2> 29B2< COL_DET FULLDS | 8 | 7 |
 
 1
 

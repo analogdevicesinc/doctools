@@ -103,23 +103,23 @@ The EV kit also include three RESET\_ outputs to monitor VOUT1, V OUT2 , and V O
 
 ## Table 1. Operation Mode (SYNC1)
 
-| SHUNT POSITION                                | MODE                          |
-|-----------------------------------------------|-------------------------------|
-| ON                                            | FPWM                          |
-| OFF                                           | Skip                          |
+| SHUNT POSITION | MODE |
+| - | - |
+| ON | FPWM |
+| OFF | Skip |
 | OFF (an external clock connected to SYNC pad) | Synchronize to external clock |
 
 ## Table 2. Enable Control (EN1 -EN3)
 
-| SHUNT POSITION   | MODE             |
-|------------------|------------------|
-| ON               | Normal Operation |
-| OFF              | Shutdown         |
+| SHUNT POSITION | MODE |
+| - | - |
+| ON | Normal Operation |
+| OFF | Shutdown |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20014EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -132,31 +132,31 @@ Evaluates: MAX20014
 
 ## MAX20014 EV Kit Component List
 
-| DESIGNATION               | QTY   | DESCRIPTION                                                                              |
-|---------------------------|-------|------------------------------------------------------------------------------------------|
-| C1                        | 1     | 10µF 16V X6S Ceramic Capacitor (0805)                                                    |
-| C2, C3                    | 2     | 47µF 4V X6S Ceramic Capacitor (0805)                                                     |
-| C4                        | 1     | 47µF 16V Aluminum Capacitor Panasonic EEEFC1C470P                                        |
-| C7                        |       | TDK CGA5L3X7R1C475K160AB 1µF 16V X7R Ceramic Capacitor (0603)                            |
-|                           | 1     | TDK C1608X7R1C105K080AC 0.33µF 16V X7R Ceramic Capacitor                                 |
-| C8                        |       | (0603) TDK C1608X7R1C334K080AC                                                           |
-| C9                        | 1 1   | 8pF 50V C0G Ceramic Capacitor (0603)                                                     |
-| C10, C14 C11              | 0 1 1 | TDK CGA3E2C0G1H080D080AA Not Installed (0805) (0603)                                     |
-| C12                       |       | 4.7µF 16V X6S Ceramic Capacitor Murata GRT188C81C475ME13D                                |
-|                           |       | TDK CGA3E2X7R1H102K080AA 18pF 50V COG Ceramic Capacitor (0603)                           |
-|                           |       | 0Ω 1% Resistor (0603)                                                                    |
-| C13                       | 1     | TDK CGA3E2C0G1H180J080AA                                                                 |
-| EN1, EN2, EN3, SYNC1, WDS | 5     | 2-Pin Header 0.1' Sullins: PEC36SAAN or Equivalent (36 PIN STRIP, CUT TO SIZE AS NEEDED) |
-| L1 -                      | 1 5   | Shunt, 2 POSITION Sullins: STC02SYAN or Equivalent 2.2µH Inductor                        |
-| L2, L3                    |       | TDK TFM252012ALMB2R2MTAA 0.47µH Inductor TDK TFM252012ALMBR47MTAA                        |
-| R1                        | 1 2   | 10Ω 1% Resistor (0603) 11.3kΩ 1% Resistor (0603) 20kΩ 1% Resistor (0603)                 |
-| R2 R3, R5, R9, R10, R11   | 1 5   |                                                                                          |
-| R4, R7, R12 R6            | 3     | 0Ω 1% Resistor (0603) 24.9kΩ 1% Resistor (0603)                                          |
-| R8                        | 1 0   | Not Installed (0603)                                                                     |
-|                           | 1     | 2.2MHz Sync Boost and Dual Step-Down Converter                                           |
-| U1                        |       | PMIC Maxim MAX20014ATGA/V+ (TQFN 4mm×4mm×0.75mm)                                         |
-| ---                       | 1     |                                                                                          |
-|                           |       | PCB: MAX20014 EVKIT                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF 16V X6S Ceramic Capacitor (0805) |
+| C2, C3 | 2 | 47µF 4V X6S Ceramic Capacitor (0805) |
+| C4 | 1 | 47µF 16V Aluminum Capacitor Panasonic EEEFC1C470P |
+| C7 |  | TDK CGA5L3X7R1C475K160AB 1µF 16V X7R Ceramic Capacitor (0603) |
+|  | 1 | TDK C1608X7R1C105K080AC 0.33µF 16V X7R Ceramic Capacitor |
+| C8 |  | (0603) TDK C1608X7R1C334K080AC |
+| C9 | 1 1 | 8pF 50V C0G Ceramic Capacitor (0603) |
+| C10, C14 C11 | 0 1 1 | TDK CGA3E2C0G1H080D080AA Not Installed (0805) (0603) |
+| C12 |  | 4.7µF 16V X6S Ceramic Capacitor Murata GRT188C81C475ME13D |
+|  |  | TDK CGA3E2X7R1H102K080AA 18pF 50V COG Ceramic Capacitor (0603) |
+|  |  | 0Ω 1% Resistor (0603) |
+| C13 | 1 | TDK CGA3E2C0G1H180J080AA |
+| EN1, EN2, EN3, SYNC1, WDS | 5 | 2-Pin Header 0.1' Sullins: PEC36SAAN or Equivalent (36 PIN STRIP, CUT TO SIZE AS NEEDED) |
+| L1 - | 1 5 | Shunt, 2 POSITION Sullins: STC02SYAN or Equivalent 2.2µH Inductor |
+| L2, L3 |  | TDK TFM252012ALMB2R2MTAA 0.47µH Inductor TDK TFM252012ALMBR47MTAA |
+| R1 | 1 2 | 10Ω 1% Resistor (0603) 11.3kΩ 1% Resistor (0603) 20kΩ 1% Resistor (0603) |
+| R2 R3, R5, R9, R10, R11 | 1 5 |  |
+| R4, R7, R12 R6 | 3 | 0Ω 1% Resistor (0603) 24.9kΩ 1% Resistor (0603) |
+| R8 | 1 0 | Not Installed (0603) |
+|  | 1 | 2.2MHz Sync Boost and Dual Step-Down Converter |
+| U1 |  | PMIC Maxim MAX20014ATGA/V+ (TQFN 4mm×4mm×0.75mm) |
+| --- | 1 |  |
+|  |  | PCB: MAX20014 EVKIT |
 
 Evaluates: MAX20014
 
@@ -228,10 +228,10 @@ MAX20014  EV Kit PCB Layout-Internal Layer 3
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                          | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------|-----------------|
-|                 0 | 11/16           | Initial release                                                      | -               |
-|                 1 | 4/18            | Updated the Adjustable Buck Output Voltage (VOUT2 and VOUT3) section | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/16 | Initial release | - |
+| 1 | 4/18 | Updated the Adjustable Buck Output Voltage (VOUT2 and VOUT3) section | 2 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

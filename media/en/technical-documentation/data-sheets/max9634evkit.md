@@ -18,27 +18,27 @@ The EV kit PCB comes with a MAX9634FERS+ installed, which is the 50V/V gain vers
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9634EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1            |     1 | 1 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA                         |
-| C2            |     0 | Not installed, ceramic capacitor (0603)                                                      |
-| R1            |     1 | 0.05 I Q 0.5%, 0.5W 4-terminal current-sense resistor (1206) Ohmite LVK12R050DER             |
-| TP1, TP2      |     2 | Test points                                                                                  |
-| U1            |     1 | Precision current-sense amplifier (4 UCSP) Maxim MAX9634FERS+ (Gain: 50V/V) (Top Mark: +ABY) |
-| -             |     1 | PCB: MAX9634 EVALUATION KIT+                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA |
+| C2 | 0 | Not installed, ceramic capacitor (0603) |
+| R1 | 1 | 0.05 I Q 0.5%, 0.5W 4-terminal current-sense resistor (1206) Ohmite LVK12R050DER |
+| TP1, TP2 | 2 | Test points |
+| U1 | 1 | Precision current-sense amplifier (4 UCSP) Maxim MAX9634FERS+ (Gain: 50V/V) (Top Mark: +ABY) |
+| - | 1 | PCB: MAX9634 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                              | PHONE        | WEBSITE                     |
-|---------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Ohmite Mfg. Co.                       | 866-964-6483 | www.ohmite.com              |
+| Ohmite Mfg. Co. | 866-964-6483 | www.ohmite.com |
 
 Note:
 

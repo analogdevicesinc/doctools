@@ -9,9 +9,9 @@ The CMAXQUSB board connects to a PC's USB port and allows the transfer of I 2 C 
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX6965 when contacting the component supplier.
 
@@ -19,21 +19,21 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX6965 EV System
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX6965EVKIT |     1 | MAX6965 EV kit         |
-| CMAXQUSB     |     1 | Serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6965EVKIT | 1 | MAX6965 EV kit |
+| CMAXQUSB | 1 | Serial-interface board |
 
 ## MAX6965 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±15%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
-| C2, C3        |     2 | 10µF ±15%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106M |
-| D1, D2        |     2 | RGB LEDs (2.8mm x 3.2mm)                                        |
-| D3, D4        |     2 | White LEDs (PLCC-2)                                             |
-| J1            |     1 | 2 x 10 right-angle female receptacle                            |
-| JU1-JU4, JU7  |     5 | 3-pin headers                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±15%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
+| C2, C3 | 2 | 10µF ±15%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106M |
+| D1, D2 | 2 | RGB LEDs (2.8mm x 3.2mm) |
+| D3, D4 | 2 | White LEDs (PLCC-2) |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1-JU4, JU7 | 5 | 3-pin headers |
 
 <!-- image -->
 
@@ -52,10 +52,10 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART            | TYPE      | INTERFACE                    |
-|-----------------|-----------|------------------------------|
-| MAX6965EVKIT    | EV kit    | User-supplied I 2C interface |
-| MAX6965EVCMAXQU | EV system | CMAXQUSB board               |
+| PART | TYPE | INTERFACE |
+| - | - | - |
+| MAX6965EVKIT | EV kit | User-supplied I 2C interface |
+| MAX6965EVCMAXQU | EV system | CMAXQUSB board |
 
 Note: The MAX6965 EV kit software is included with the MAX6965 EV kit, but is designed for use with the complete EV system. The EV system includes both the Maxim CMAXQUSB board and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim CMAXQUSB board.
 
@@ -63,22 +63,22 @@ Note: The MAX6965 EV kit software is included with the MAX6965 EV kit, but is de
 
 ## MAX6965 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                 |
-|---------------|-------|---------------------------------------------|
-| JU5           |     1 | 5-pin header                                |
-| JU6           |     1 | 2-pin header                                |
-| R1, R4        |     2 | 270 Ω ±5% resistors (0603)                  |
-| R2, R5        |     2 | 240 Ω ±5% resistors (0603)                  |
-| R3, R6        |     2 | 160 Ω ±5% resistors (0603)                  |
-| R7, R8        |     2 | 100k Ω ±5% resistors (0603)                 |
-| R9, R10       |     2 | 180 Ω ±5% resistors (0603)                  |
-| R11, R12      |     0 | Not installed (0603)                        |
-| R13           |     1 | 2k Ω ±5% resistor (0603)                    |
-| R14, R15      |     2 | 10k Ω ±5% resistors (0603)                  |
-| S1, S2        |     0 | Not installed                               |
-| U1            |     1 | MAX6965ATE (16-pin TQFN, 3mm x 3mm x 0.8mm) |
-| -             |     7 | Shunts                                      |
-| -             |     1 | MAX6965 EV kit PC board                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU5 | 1 | 5-pin header |
+| JU6 | 1 | 2-pin header |
+| R1, R4 | 2 | 270 Ω ±5% resistors (0603) |
+| R2, R5 | 2 | 240 Ω ±5% resistors (0603) |
+| R3, R6 | 2 | 160 Ω ±5% resistors (0603) |
+| R7, R8 | 2 | 100k Ω ±5% resistors (0603) |
+| R9, R10 | 2 | 180 Ω ±5% resistors (0603) |
+| R11, R12 | 0 | Not installed (0603) |
+| R13 | 1 | 2k Ω ±5% resistor (0603) |
+| R14, R15 | 2 | 10k Ω ±5% resistors (0603) |
+| S1, S2 | 0 | Not installed |
+| U1 | 1 | MAX6965ATE (16-pin TQFN, 3mm x 3mm x 0.8mm) |
+| - | 7 | Shunts |
+| - | 1 | MAX6965 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -90,13 +90,13 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX6965 EV Kit Files
 
-| FILE                    | OPERATION                                  |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX6965.EXE             | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | OPERATION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX6965.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -120,15 +120,15 @@ Do not turn on the power supply until all connections are made.
 
 ## Table 1. Jumper Default Positions
 
-| JUMPER      | FUNCTION                              |
-|-------------|---------------------------------------|
-| JU1: (2-3)  | Blink phase 0                         |
-| JU2: (1-2)  | Normal operation                      |
-| JU3: (1-2)  | O7 output drives the white LED D3     |
-| JU4: (1-2)  | O6 output drives the white LED D4     |
-| JU5: (1-2)  | I 2C slave address is 0x48            |
-| JU6: (Open) | O8 is a normal output                 |
-| JU7: (2-3)  | CMAXQUSB provides the V+ power supply |
+| JUMPER | FUNCTION |
+| - | - |
+| JU1: (2-3) | Blink phase 0 |
+| JU2: (1-2) | Normal operation |
+| JU3: (1-2) | O7 output drives the white LED D3 |
+| JU4: (1-2) | O6 output drives the white LED D4 |
+| JU5: (1-2) | I 2C slave address is 0x48 |
+| JU6: (Open) | O8 is a normal output |
+| JU7: (2-3) | CMAXQUSB provides the V+ power supply |
 
 - 6) Carefully connect the boards by aligning the MAX6965 EV kit's 20-pin connector with the 20-pin connector of the CMAXQUSB board.
 - 7) Connect the 7V DC power supply between the MAX6965 EV kit's VDD and GND pads.
@@ -166,12 +166,12 @@ The I2C Address pulldown menu autodetects the MAX6965's I 2 C slave address when
 
 ## Table 2. The I 2 C Address Configuration
 
-| JUMPER   | SHUNT POSITION   | I 2C ADDRESS    |
-|----------|------------------|-----------------|
-| JU5      | 1-2*             | 0100100x (0x48) |
-| JU5      | 1-3              | 0100000x (0x40) |
-| JU5      | 1-4              | 1100000x (0xC0) |
-| JU5      | 1-5              | 1100100x (0xC8) |
+| JUMPER | SHUNT POSITION | I 2C ADDRESS |
+| - | - | - |
+| JU5 | 1-2* | 0100100x (0x48) |
+| JU5 | 1-3 | 0100000x (0x40) |
+| JU5 | 1-4 | 1100000x (0xC0) |
+| JU5 | 1-5 | 1100100x (0xC8) |
 
 Press the Reset button to reset the MAX6965 EV kit hardware and the GUI software to the default settings. Press the Exit button to quit the MAX6965 EV kit GUI software.
 
@@ -221,11 +221,11 @@ Jumper JU1 controls the blink function of the MAX6965 EV kit as shown in Table 3
 
 ## Table 3. Blink Jumper Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                         |
-|----------|------------------|-------------------------------------|
-| JU1      | 1-2              | Blink phase 1                       |
-| JU1      | 2-3*             | Blink phase 0                       |
-| JU1      | Open             | Blink phase controlled by BLINK pad |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Blink phase 1 |
+| JU1 | 2-3* | Blink phase 0 |
+| JU1 | Open | Blink phase controlled by BLINK pad |
 
 ## Hardware Reset Control
 
@@ -233,11 +233,11 @@ The hardware reset function is controlled by jumper JU2 as shown in Table 4. Put
 
 ## Table 4. RST Jumper Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION               |
-|----------|------------------|---------------------------|
-| JU2      | 1-2*             | Normal operation          |
-| JU2      | 2-3              | Reset                     |
-| JU2      | Open             | Controlled by the RST pad |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | Normal operation |
+| JU2 | 2-3 | Reset |
+| JU2 | Open | Controlled by the RST pad |
 
 ## I 2 C Address Configuration
 
@@ -251,16 +251,16 @@ Jumpers JU3, JU4, and JU6 are reserved for evaluating the MAX7315 and MAX7316. L
 
 ## Table 5. Jumper JU3, JU4, and JU6 Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                |
-|----------|------------------|--------------------------------------------|
-| JU3      | 1-2*             | O7 output drives the white LED D3.         |
-| JU3      | 2-3              | Evaluates P7 as input (MAX7315/MAX7316)**. |
-| JU3      | Open             | Use O7 pad to evaluate this I/O pin.       |
-| JU4      | 1-2*             | O6 output drives the white LED D4.         |
-| JU4      | 2-3              | Evaluates P6 as input (MAX7315/MAX7316)**. |
-| JU4      | Open             | Use O6 pad to evaluate this I/O pin.       |
-| JU6      | 1-2              | INT signal routed to J1**.                 |
-| JU6      | Open*            | Use O8 pad to evaluate this I/O pin.       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2* | O7 output drives the white LED D3. |
+| JU3 | 2-3 | Evaluates P7 as input (MAX7315/MAX7316)**. |
+| JU3 | Open | Use O7 pad to evaluate this I/O pin. |
+| JU4 | 1-2* | O6 output drives the white LED D4. |
+| JU4 | 2-3 | Evaluates P6 as input (MAX7315/MAX7316)**. |
+| JU4 | Open | Use O6 pad to evaluate this I/O pin. |
+| JU6 | 1-2 | INT signal routed to J1**. |
+| JU6 | Open* | Use O8 pad to evaluate this I/O pin. |
 
 ## Power Supplies
 
@@ -268,10 +268,10 @@ The power supply for all LEDs must be powered by a user-provided 0 to 7V power s
 
 Table 6. V+ Selection Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                   |
-|----------|------------------|-----------------------------------------------|
-| JU7      | 1-2              | User-provided 2.0V to 3.6V power supply (VCC) |
-| JU7      | 2-3*             | Powered by CMAXQUSB                           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | 1-2 | User-provided 2.0V to 3.6V power supply (VCC) |
+| JU7 | 2-3* | Powered by CMAXQUSB |
 
 <!-- image -->
 

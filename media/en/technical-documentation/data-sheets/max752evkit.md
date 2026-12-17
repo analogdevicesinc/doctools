@@ -32,20 +32,20 @@ TheEVkitcomponentsaresuitableforthrough-hole mounting to make construction and e
 
 ## Ordering Information
 
-| PART            | TEMP.RANGE   | BOARDTYPE               |
-|-----------------|--------------|-------------------------|
+| PART | TEMP.RANGE | BOARDTYPE |
+| - | - | - |
 | MAX752EVKIT-DIP | 0°C to +70°℃ | PlasticDIP- ThroughHole |
 
 TheMAx752EVkitcanalsobeusedtoevaluatethe MAX732/MAX733,which are +12V and +15V step-up current-mode PwMregulators,respectively.Order a freesampleoftheMAx732/MAx733bycallingMaxim tollfree(1-800-998-8800),byfaxingarequest (408)737-7194,orbyreturning a sample card that is insideeveryPower-SupplyDesignGuideand1992New ReleasesDataBook.
 
 ## Terminal Descriptions
 
-| TERMINAL NAME   | FUNCTION                                                                                                      |
-|-----------------|---------------------------------------------------------------------------------------------------------------|
-| VIN             | PositiveInput.Connect topositiveterminalof inputvoltagepowersupply.                                           |
-| SHDN            | SHUTDOWN-activelow.Groundtopower down,tiestoVInfornormaloperationOut- putpowerFETisheldoffwhenSHDNislow.      |
-| GND             | CircuitGround.Connecttonegativeterminal of inputvoltagesupply.Thisisalso the out- putvoltagenegativeterminal. |
-| VOUT            | PositiveOutput.Connect toload.                                                                                |
+| TERMINAL NAME | FUNCTION |
+| - | - |
+| VIN | PositiveInput.Connect topositiveterminalof inputvoltagepowersupply. |
+| SHDN | SHUTDOWN-activelow.Groundtopower down,tiestoVInfornormaloperationOut- putpowerFETisheldoffwhenSHDNislow. |
+| GND | CircuitGround.Connecttonegativeterminal of inputvoltagesupply.Thisisalso the out- putvoltagenegativeterminal. |
+| VOUT | PositiveOutput.Connect toload. |
 
 ## Operating Principle
 
@@ -57,29 +57,29 @@ These high-efficiency switch-moderegulatorsusea current-modepulse-widthmodulatio
 
 ## Component List
 
-| DESIGNA- TION   |   QTY | DESCRIPTION                              | SOURCE                                                |
-|-----------------|-------|------------------------------------------|-------------------------------------------------------|
-| IC1             |     1 | MAX752CPA                                | Maxim                                                 |
-| None            |     1 | Printedcircuitboard                      | Maxim                                                 |
-| C1, C4, C7      |     2 | 0.1μFceramic capacitors                  |                                                       |
-| C2, C8, C9      |     3 | 150uF,25Velectrolytic capacitors,MAxC001 | Maxim                                                 |
-| C3              |     1 | 0.01uFceramiccapacitor                   |                                                       |
-| C6              |     1 | 0.15uFceramiccapacitor                   |                                                       |
-| D1              |     1 | Shottkydiode1N5817                       | Motorola                                              |
-| R1              |     1 | 1/4W,5%10kQresistor                      |                                                       |
-| C5              |     1 | 2200pfceramiccapacitor                   |                                                       |
-| J1              |     1 | Jumper, solid                            |                                                       |
-| L1              |     1 | 47uH inductor                            | Sumida RCH-110-470k PCH-27-473 Coilcraft Wilco ITS470 |
-| R2*             |     1 | 1/4W,1%, 7.50kQresistor                  |                                                       |
-| R3*             |     1 | 1/4W,1%， 47.5kQresistor                  |                                                       |
+| DESIGNA- TION | QTY | DESCRIPTION | SOURCE |
+| - | - | - | - |
+| IC1 | 1 | MAX752CPA | Maxim |
+| None | 1 | Printedcircuitboard | Maxim |
+| C1, C4, C7 | 2 | 0.1μFceramic capacitors |  |
+| C2, C8, C9 | 3 | 150uF,25Velectrolytic capacitors,MAxC001 | Maxim |
+| C3 | 1 | 0.01uFceramiccapacitor |  |
+| C6 | 1 | 0.15uFceramiccapacitor |  |
+| D1 | 1 | Shottkydiode1N5817 | Motorola |
+| R1 | 1 | 1/4W,5%10kQresistor |  |
+| C5 | 1 | 2200pfceramiccapacitor |  |
+| J1 | 1 | Jumper, solid |  |
+| L1 | 1 | 47uH inductor | Sumida RCH-110-470k PCH-27-473 Coilcraft Wilco ITS470 |
+| R2* | 1 | 1/4W,1%, 7.50kQresistor |  |
+| R3* | 1 | 1/4W,1%， 47.5kQresistor |  |
 
-| *Note:To evaluateMAX732/MAX733,omit R2 and R3.   | *Note:To evaluateMAX732/MAX733,omit R2 and R3.   | *Note:To evaluateMAX732/MAX733,omit R2 and R3.   |
-|--------------------------------------------------|--------------------------------------------------|--------------------------------------------------|
-| SumidaUSA                                        | (708) 956-0666 FAX(708) 956-0702                 |                                                  |
-| SumidaJapan                                      | 03-3607-5111FAX03-3607-5428                      |                                                  |
-| CoilcraftUSA                                     | (708)639-6400FAX(708)639-1469                    |                                                  |
-|                                                  | CoilcraftTaiwan8862-268-2146FAX8862-268-2092     |                                                  |
-| Wilco                                            | (317) 293-9300 FAX(317) 293-9462                 |                                                  |
+| *Note:To evaluateMAX732/MAX733,omit R2 and R3. | *Note:To evaluateMAX732/MAX733,omit R2 and R3. | *Note:To evaluateMAX732/MAX733,omit R2 and R3. |
+| - | - | - |
+| SumidaUSA | (708) 956-0666 FAX(708) 956-0702 |  |
+| SumidaJapan | 03-3607-5111FAX03-3607-5428 |  |
+| CoilcraftUSA | (708)639-6400FAX(708)639-1469 |  |
+|  | CoilcraftTaiwan8862-268-2146FAX8862-268-2092 |  |
+| Wilco | (317) 293-9300 FAX(317) 293-9462 |  |
 
 ## Assembly Instructions
 

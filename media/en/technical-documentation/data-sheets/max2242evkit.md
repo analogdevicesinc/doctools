@@ -5,16 +5,16 @@ The MAX2242 evaluation kit (EV kit) simplifies evaluation  of  the  MAX2242 powe
 
 Each kit is assembled with the MAX2242 and incorporates input- and output-matching components optimized for the 2.4GHz to 2.5GHz RF frequency band.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                       |
-|-----------------|-------|---------------------------------------------------------------------------------------------------|
-| C1, C9          |     2 | 33pF 5% 50V ceramic capacitors (0402), Murata GRM36C0G330J050AD or Taiyo Yuden UMK105CH330JW      |
-| C2              |     1 | 1.8pF ± 0.1pF 50V ceramic capacitor (0402), Murata GRM36C0G1R8B050AD or Taiyo Yuden EVK105CH1R8JW |
-| C3, C6, C8, C10 |     4 | 0.1 µ F 10% 10V ceramic capacitors (0402) Murata GRM36X5R104K010 or Taiyo Yuden LMK105BJ104MV     |
-| C4, C7          |     2 | Not installed                                                                                     |
-| C5              |     1 | 22 µ F 16V tantalum capacitor (Case B) AVX TAJB226M016                                            |
-| C12             |     1 | 6.0pF ± 0.1pF 50V ceramic capacitor (0402), Murata GRM36C0G060B050AD or Taiyo Yuden EVK105CH060JW |
-| L1              |     1 | 10nH ± 0.3nH 5% inductor (0402) Coilcraft 0402CS-10NXJBG                                          |
-| L2              |     1 | 2.2nH inductor (0402) Murata LQP10A2N2B00                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C9 | 2 | 33pF 5% 50V ceramic capacitors (0402), Murata GRM36C0G330J050AD or Taiyo Yuden UMK105CH330JW |
+| C2 | 1 | 1.8pF ± 0.1pF 50V ceramic capacitor (0402), Murata GRM36C0G1R8B050AD or Taiyo Yuden EVK105CH1R8JW |
+| C3, C6, C8, C10 | 4 | 0.1 µ F 10% 10V ceramic capacitors (0402) Murata GRM36X5R104K010 or Taiyo Yuden LMK105BJ104MV |
+| C4, C7 | 2 | Not installed |
+| C5 | 1 | 22 µ F 16V tantalum capacitor (Case B) AVX TAJB226M016 |
+| C12 | 1 | 6.0pF ± 0.1pF 50V ceramic capacitor (0402), Murata GRM36C0G060B050AD or Taiyo Yuden EVK105CH060JW |
+| L1 | 1 | 10nH ± 0.3nH 5% inductor (0402) Coilcraft 0402CS-10NXJBG |
+| L2 | 1 | 2.2nH inductor (0402) Murata LQP10A2N2B00 |
 
 <!-- image -->
 
@@ -27,26 +27,26 @@ Each kit is assembled with the MAX2242 and incorporates input- and output-matchi
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE        | IC-PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX2242EVKIT | -40 ° C to +85 ° C | 3 × 4 UCSP   |
+| PART | TEMP. RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX2242EVKIT | -40 ° C to +85 ° C | 3 × 4 UCSP |
 
 ## MAX2242 EV Kit Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| R1, R2        |     2 | 8.06k Ω ± 1% resistors (0402)                                              |
-| R3            |     1 | 47k Ω ± 5% resistor (0402)                                                 |
-| R4            |     1 | 51 Ω ± 5% resistor (0402)                                                  |
-| IN, OUT       |     2 | SMA connectors (PC edge- mount) EFJohnson 142-0701-801 or Digi-Key J502-ND |
-| JU1           |     1 | 3-pin header Digi-Key S1012-36-ND or equivalent                            |
-| BIAS, PDOUT   |     2 | 1-pin headers Digi-Key S1012-36-ND or equivalent                           |
-| None          |     1 | Shunt for JU1 Digi-Key S9000-ND or equivalent                              |
-| VCC, GND      |     2 | Test points Mouser 151-203                                                 |
-| U1            |     1 | MAX2242EBC (3 × 4 UCSP)                                                    |
-| None          |     1 | MAX2242 PC board                                                           |
-| None          |     1 | MAX2242 data sheet                                                         |
-| None          |     1 | MAX2242 EV kit data sheet                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 8.06k Ω ± 1% resistors (0402) |
+| R3 | 1 | 47k Ω ± 5% resistor (0402) |
+| R4 | 1 | 51 Ω ± 5% resistor (0402) |
+| IN, OUT | 2 | SMA connectors (PC edge- mount) EFJohnson 142-0701-801 or Digi-Key J502-ND |
+| JU1 | 1 | 3-pin header Digi-Key S1012-36-ND or equivalent |
+| BIAS, PDOUT | 2 | 1-pin headers Digi-Key S1012-36-ND or equivalent |
+| None | 1 | Shunt for JU1 Digi-Key S9000-ND or equivalent |
+| VCC, GND | 2 | Test points Mouser 151-203 |
+| U1 | 1 | MAX2242EBC (3 × 4 UCSP) |
+| None | 1 | MAX2242 PC board |
+| None | 1 | MAX2242 data sheet |
+| None | 1 | MAX2242 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -58,12 +58,12 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| AVX         | 803-946-0690 | 803-626-3123 |
-| Coilcraft   | 847-639-6400 | 847-639-1469 |
-| EF Johnson  | 402-474-4800 | 402-474-4858 |
-| Murata      | 800-831-9172 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| EF Johnson | 402-474-4800 | 402-474-4858 |
+| Murata | 800-831-9172 | 814-238-0490 |
 | Taiyo Yuden | 800-348-2496 | 408-434-0375 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start

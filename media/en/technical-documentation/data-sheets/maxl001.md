@@ -17,13 +17,13 @@ DC Filters
 
 <!-- image -->
 
-| Diameter     | 0.65"（16.5mm)Nominal 0.7*(17.8mm) Max   |
-|--------------|-----------------------------------------|
-| Width        | 0.33"(8.4mm)Nominal 0.375*(9.5mm) Max   |
-| Lead Length  | 0.375"(9.5mm)Min26AWG                   |
-| Lead Spacing | 0.33*(8.4mm) Nominal                    |
-| Tape         | 3M#27orEquivalent                       |
-| Finish       | SaturatedwithVarnish                    |
+| Diameter | 0.65"（16.5mm)Nominal 0.7*(17.8mm) Max |
+| - | - |
+| Width | 0.33"(8.4mm)Nominal 0.375*(9.5mm) Max |
+| Lead Length | 0.375"(9.5mm)Min26AWG |
+| Lead Spacing | 0.33*(8.4mm) Nominal |
+| Tape | 3M#27orEquivalent |
+| Finish | SaturatedwithVarnish |
 
 M/IxYn
 
@@ -33,8 +33,8 @@ M/IxYn
 
 ## Ordering Information
 
-| PART    | TEMP.RANGE      | VALUE     |
-|---------|-----------------|-----------|
+| PART | TEMP.RANGE | VALUE |
+| - | - | - |
 | MAXL001 | -55°℃ to +105°℃ | 100uH±15% |
 
 ## MAXLoo1 PC-Mount Toroid
@@ -73,12 +73,12 @@ StressesbeyondthoselistedunderAbsoluteMaximumRatingsmaycausepermanentdamagetothe
 
 Note 1: Maxim sample tests these parameters to LTPD = 10.
 
-| PARAMETERS         | CONDITIONS                   |   MIN |   TYP |   MAX | UNITS   |
-|--------------------|------------------------------|-------|-------|-------|---------|
-| Inductance         | 1kHz                         |    85 |   100 |   115 | H       |
-| IncrementalCurrent | Fora 10%change in inductance |       |  1.75 |       | A       |
-| DC Resistance      |                              |       |  0.08 |   0.2 |         |
-| o                  | F=100kHz, V=0.1VRMS          |    22 |    29 |       |         |
+| PARAMETERS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Inductance | 1kHz | 85 | 100 | 115 | H |
+| IncrementalCurrent | Fora 10%change in inductance |  | 1.75 |  | A |
+| DC Resistance |  |  | 0.08 | 0.2 |  |
+| o | F=100kHz, V=0.1VRMS | 22 | 29 |  |  |
 
 ## Applications Information
 
@@ -90,9 +90,9 @@ While designed specifically for the MAX743 dual-output current-mode +5V to ±15V
 
 ## MAXLoo1 Compatible DC-DC Converter ICs
 
-| STEP UP                                                  | INVERTING                           | STEP DOWN   | LOW VOLTAGE                               | DUAL OUTPUT   |
-|----------------------------------------------------------|-------------------------------------|-------------|-------------------------------------------|---------------|
-| MAX630 MAX631 MAX632 MAX633 MAX4193 MAX641 MAX642 MAX643 | MAX634 MAX635 MAX636 MAX637 MAX4391 | MAX638      | MAX654 MAX655 MAX656 MAX657 MAX658 MAX659 | MAX742 MAX743 |
+| STEP UP | INVERTING | STEP DOWN | LOW VOLTAGE | DUAL OUTPUT |
+| - | - | - | - | - |
+| MAX630 MAX631 MAX632 MAX633 MAX4193 MAX641 MAX642 MAX643 | MAX634 MAX635 MAX636 MAX637 MAX4391 | MAX638 | MAX654 MAX655 MAX656 MAX657 MAX658 MAX659 | MAX742 MAX743 |
 
 Figure 1.ExampleApplicationforMAXLO01(Dual-Output Switching Regulator)
 

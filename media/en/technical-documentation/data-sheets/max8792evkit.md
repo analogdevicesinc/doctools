@@ -7,14 +7,14 @@ The MAX8792 EV kit provides a dynamically adjustable 1.5V/1.05V output voltage f
 
 The EV kit is a fully assembled and tested PCB. It also allows the evaluation of other dynamically adjustable output voltages by varying the external reference input, which can be realized by changing resistors R1, R2, and R3.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K KEMET C0402C105K9PAC      |
-| C3            |     1 | 1000pF ±10%, 50V ceramic capacitor (0402) KEMET C0402C102K5RAC TDK C1005X7R1H102K         |
-| C4, C5        |     2 | 10µF ±20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M Taiyo Yuden TMK325BJ106MM |
-| C6            |     0 | Not installed, capacitor                                                                  |
-| C7            |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K Murata GRM188R71E104K     |
-| C8, C9, C13   |     0 | Not installed, capacitors (0603)                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K KEMET C0402C105K9PAC |
+| C3 | 1 | 1000pF ±10%, 50V ceramic capacitor (0402) KEMET C0402C102K5RAC TDK C1005X7R1H102K |
+| C4, C5 | 2 | 10µF ±20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M Taiyo Yuden TMK325BJ106MM |
+| C6 | 0 | Not installed, capacitor |
+| C7 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K Murata GRM188R71E104K |
+| C8, C9, C13 | 0 | Not installed, capacitors (0603) |
 
 <!-- image -->
 
@@ -32,22 +32,22 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8792EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                                                                                                  |
-|------------------------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| C10, C11                     |     2 | 330µF, 2.0V, 6m Ω polymer capacitors (D case) Panasonic EEFSX0D331XR (6m Ω ESR, 1.9mm height) NEC/TOKIN PSGD0E337M7 (7m Ω ESR, 2.8mm height) |
-| C12                          |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M KEMET C0805C106K9PAC                                                         |
-| D1                           |     1 | 2A, 30V Schottky diode (SMA) Nihon EC21QS03L Central Semiconductor CMSH2-40M                                                                 |
-| D2                           |     1 | Green surface-mount LED (0805) Lite-ON LTST-C170GKT Digi-Key 160-1179-1-ND                                                                   |
-| EN, GATE, PGOOD, REFIN, SKIP |     5 | Test points Keystone 5000                                                                                                                    |
-| JU1                          |     1 | 3-pin header                                                                                                                                 |
-| JU2                          |     1 | 2-pin header                                                                                                                                 |
-| JU3                          |     1 | 4-pin header                                                                                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10, C11 | 2 | 330µF, 2.0V, 6m Ω polymer capacitors (D case) Panasonic EEFSX0D331XR (6m Ω ESR, 1.9mm height) NEC/TOKIN PSGD0E337M7 (7m Ω ESR, 2.8mm height) |
+| C12 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M KEMET C0805C106K9PAC |
+| D1 | 1 | 2A, 30V Schottky diode (SMA) Nihon EC21QS03L Central Semiconductor CMSH2-40M |
+| D2 | 1 | Green surface-mount LED (0805) Lite-ON LTST-C170GKT Digi-Key 160-1179-1-ND |
+| EN, GATE, PGOOD, REFIN, SKIP | 5 | Test points Keystone 5000 |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| JU3 | 1 | 4-pin header |
 
 1
 
@@ -55,27 +55,27 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                               |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------|
-| L1            |     1 | 1.0µH, 3.25m Ω , 16A power inductor Würth 744 355 2100                                                    |
-| N1            |     1 | 30V n-channel MOSFET (PowerPAK ® 8-pin SO) Fairchild FDMS8690 Vishay/Siliconix SI7634DP                   |
-| N2            |     1 | 30V n-channel MOSFET (PowerPAK 8-pin SO) Fairchild FDS8670 Vishay/Siliconix SI7336ADP                     |
-| N3            |     1 | n-channel logic-level MOSFET (SOT23) Fairchild 2N7002 (Top Mark: 702) Diodes Inc. ZVN3306F (Top Mark: MC) |
-| N4            |     0 | Not installed                                                                                             |
-| R1, R11       |     2 | 49.9k Ω ±1% resistors (0603)                                                                              |
-| R2            |     1 | 54.9k Ω ±1% resistor (0603)                                                                               |
-| R3            |     1 | 97.6k Ω ±1% resistor (0603)                                                                               |
-| R4            |     1 | 1k Ω ±5% resistor (0603)                                                                                  |
-| R5            |     0 | Not installed, resistor (0402)                                                                            |
-| R6            |     1 | 200k Ω ±1% resistor (0603)                                                                                |
-| R7, R13       |     0 | Not installed, resistors (short PC trace) (0603)                                                          |
-| R8, R10       |     0 | Not installed, resistors (0603)                                                                           |
-| R9            |     1 | 0 Ω ±5% resistor (0603)                                                                                   |
-| R12           |     1 | 100k Ω ±1% resistor (0603)                                                                                |
-| R14           |     1 | 100k Ω ±5% resistor (0603)                                                                                |
-| U1            |     1 | PWM controller (14 TDFN-EP*) Maxim MAX8792ETD+                                                            |
-| -             |     3 | Shunts                                                                                                    |
-| -             |     1 | PCB: MAX8792 EVALUATION KIT+                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 1.0µH, 3.25m Ω , 16A power inductor Würth 744 355 2100 |
+| N1 | 1 | 30V n-channel MOSFET (PowerPAK ® 8-pin SO) Fairchild FDMS8690 Vishay/Siliconix SI7634DP |
+| N2 | 1 | 30V n-channel MOSFET (PowerPAK 8-pin SO) Fairchild FDS8670 Vishay/Siliconix SI7336ADP |
+| N3 | 1 | n-channel logic-level MOSFET (SOT23) Fairchild 2N7002 (Top Mark: 702) Diodes Inc. ZVN3306F (Top Mark: MC) |
+| N4 | 0 | Not installed |
+| R1, R11 | 2 | 49.9k Ω ±1% resistors (0603) |
+| R2 | 1 | 54.9k Ω ±1% resistor (0603) |
+| R3 | 1 | 97.6k Ω ±1% resistor (0603) |
+| R4 | 1 | 1k Ω ±5% resistor (0603) |
+| R5 | 0 | Not installed, resistor (0402) |
+| R6 | 1 | 200k Ω ±1% resistor (0603) |
+| R7, R13 | 0 | Not installed, resistors (short PC trace) (0603) |
+| R8, R10 | 0 | Not installed, resistors (0603) |
+| R9 | 1 | 0 Ω ±5% resistor (0603) |
+| R12 | 1 | 100k Ω ±1% resistor (0603) |
+| R14 | 1 | 100k Ω ±5% resistor (0603) |
+| U1 | 1 | PWM controller (14 TDFN-EP*) Maxim MAX8792ETD+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX8792 EVALUATION KIT+ |
 
 *EP = Exposed pad.
 
@@ -85,17 +85,17 @@ PowerPAK is a registered trademark of Vishay Siliconix.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                      |
-|----------------------------------------|--------------|------------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com          |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com               |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com        |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com                |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata- northamerica.com |
-| NEC TOKIN America, Inc.                | 408-324-1790 | www.nec-tokin.com            |
-| Nihon Inter Electronics Corp.          | 847-843-7500 | www.niec.co.jp               |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com            |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyo.com                |
+| NEC TOKIN America, Inc. | 408-324-1790 | www.nec-tokin.com |
+| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com |
 
 Note: Indicate that you are using the MAX8792 when contacting these component suppliers.
 
@@ -144,31 +144,31 @@ The MAX8792 EV kit features a 4-pin jumper (JU3) for pulse-skipping control inpu
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | EN PIN                                                                 | MAX8792 OUTPUT                                     |
-|------------------|------------------------------------------------------------------------|----------------------------------------------------|
-| 1-2*             | Connected to VDD                                                       | Enabled (VOUT = 1.5V/1.05V)                        |
-| 2-3              | Connected to GND                                                       | Shutdown mode (VOUT = 0V)                          |
-| Not installed    | EN must be driven by an external signal connected to the EN test point | Operation depends on the external EN signal levels |
+| SHUNT POSITION | EN PIN | MAX8792 OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VDD | Enabled (VOUT = 1.5V/1.05V) |
+| 2-3 | Connected to GND | Shutdown mode (VOUT = 0V) |
+| Not installed | EN must be driven by an external signal connected to the EN test point | Operation depends on the external EN signal levels |
 
 *Default position.
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT POSITION   | EXTERNAL GATE        | MAX8792 OUTPUT                                                                                                                  |
-|------------------|----------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| Installed        | Connected to VDD     | A logic-high on GATE turns on the external MOSFET, effectively shorting R3 (VOUT = 1.05V through resistor- dividers R1 and R2). |
-| Not installed*   | Pulled to GND by R14 | A logic-low on GATE turns off the external MOSFET (VOUT = 1.5V through resistor-dividers R1 and R2 + R3).                       |
+| SHUNT POSITION | EXTERNAL GATE | MAX8792 OUTPUT |
+| - | - | - |
+| Installed | Connected to VDD | A logic-high on GATE turns on the external MOSFET, effectively shorting R3 (VOUT = 1.05V through resistor- dividers R1 and R2). |
+| Not installed* | Pulled to GND by R14 | A logic-low on GATE turns off the external MOSFET (VOUT = 1.5V through resistor-dividers R1 and R2 + R3). |
 
 *Default position.
 
 Table 3. Jumper JU3 Functions
 
-| SHUNT POSITION   | SKIP PIN         | OPERATIONAL MODE                                          |
-|------------------|------------------|-----------------------------------------------------------|
-| 1-2*             | Connected to VDD | Low-noise mode, forced-PWM operation                      |
-| 1-3              | Connected to REF | Pulse-skipping mode with forced-PWM during transitions    |
-| 1-4              | Connected to GND | Pulse-skipping mode without forced-PWM during transitions |
-| Not installed    | Open             | Ultrasonic mode without forced-PWM during transitions     |
+| SHUNT POSITION | SKIP PIN | OPERATIONAL MODE |
+| - | - | - |
+| 1-2* | Connected to VDD | Low-noise mode, forced-PWM operation |
+| 1-3 | Connected to REF | Pulse-skipping mode with forced-PWM during transitions |
+| 1-4 | Connected to GND | Pulse-skipping mode without forced-PWM during transitions |
+| Not installed | Open | Ultrasonic mode without forced-PWM during transitions |
 
 *Default position.
 
@@ -250,10 +250,10 @@ Figure 7. MAX8792 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                         | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------|-----------------|
-|                 0 | 4/07            | Initial release                                                                     | -               |
-|                 1 | 1/10            | Correction made in the Setting V OUT with a Resistive Voltage-Divider at FB section | 4               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/07 | Initial release | - |
+| 1 | 1/10 | Correction made in the Setting V OUT with a Resistive Voltage-Divider at FB section | 4 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

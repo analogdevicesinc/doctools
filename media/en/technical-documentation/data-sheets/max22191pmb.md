@@ -24,8 +24,8 @@ Pmod is a trademark of Digilent Inc.
 
 ## MAX22191PMB EV Kit Files
 
-| FILE                     | DECRIPTION                                           |
-|--------------------------|------------------------------------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | Munich_GUISetupV2.21.ZIP | Munich GUI Software for use with the USB2PMB adapter |
 
 Ordering Information appears at end of data sheet.
@@ -145,22 +145,22 @@ Figure 7b. MAX22191PMB# Software (Munich GUI-Input 2 High)
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX22191PMB# | Peripheral Module |
 
 ## MAX22191PMB# EV Kit Bill of Materials
 
-|   ITEM | REF_DES   |   QTY | MFG PART #         | MANUFACTURER                 | VALUE             | DESCRIPTION                                                                                                                 |
-|--------|-----------|-------|--------------------|------------------------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C2    |     2 | C0402C104J4RAC     | KEMET                        | 0.1UF             | CAPACITOR; SMT; 0402; CERAMIC; 0.1uF; 16V; 5%; X7R; -55°C to + 125°C; 0 ± 15% degC MAX.                                     |
-|      2 | D1, D2    |     2 | SMAJ33CA           | VISHAY GENERAL SEMICONDUCTOR | 33V               | DIODE; TVS; SMA (DO-214AC); VRM = 33V; IPP = 7.5A                                                                           |
-|      3 | IC1, IC3  |     2 | MAX22191AUT+       | MAXIM                        | MAX22191AUT+      | EVKIT PART-IC; PARASITICALLY POWERED TYPE 3 DIGITAL INPUT; PACKAGE DWG NO.: 21-0058; PACKAGE LAND PATTERN: 90-0175; SOT23-6 |
-|      4 | IC2       |     1 | ACPL-064L-500E     | AVAGO TECHNOLOGIES           | ACPL-064L-500E    | IC; OPTO; ULTRA LOW POWER 10MBD DIGITAL CMOS OPTOCOUPLER; NSOIC8                                                            |
-|      5 | R1, R2    |     2 | ERJ-2RKF4022       | PANASONIC                    | 40.2K             | RESISTOR; 0402; 40.2K Ω ; 1%; 100PPM; 0.1W; THICK FILM                                                                      |
-|      6 | X1        |     1 | TSW-106-08-S-D-RA  | SAMTEC                       | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; POST TERMINAL STRIP ASSEMBLY; RIGHT ANGLE; 12PINS;                                                 |
-|      7 | X2, X3    |     2 | 282834-2           | TE CONNECTIVITY              | 282834-2          | CONNECTOR; FEMALE; THROUGH HOLE; 2.54MM PITCH; SIDE WIRE ENTRY STACKING TERMINAL BLOCK ; STRAIGHT; 2PINS; -40°C TO + 105°C  |
-|      8 | PCB       |     1 | MAX22191PMB_DEMO_A | MAXIM                        | PCB               | PCB:MAX22191PMB_DEMO_A                                                                                                      |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | C1, C2 | 2 | C0402C104J4RAC | KEMET | 0.1UF | CAPACITOR; SMT; 0402; CERAMIC; 0.1uF; 16V; 5%; X7R; -55°C to + 125°C; 0 ± 15% degC MAX. |
+| 2 | D1, D2 | 2 | SMAJ33CA | VISHAY GENERAL SEMICONDUCTOR | 33V | DIODE; TVS; SMA (DO-214AC); VRM = 33V; IPP = 7.5A |
+| 3 | IC1, IC3 | 2 | MAX22191AUT+ | MAXIM | MAX22191AUT+ | EVKIT PART-IC; PARASITICALLY POWERED TYPE 3 DIGITAL INPUT; PACKAGE DWG NO.: 21-0058; PACKAGE LAND PATTERN: 90-0175; SOT23-6 |
+| 4 | IC2 | 1 | ACPL-064L-500E | AVAGO TECHNOLOGIES | ACPL-064L-500E | IC; OPTO; ULTRA LOW POWER 10MBD DIGITAL CMOS OPTOCOUPLER; NSOIC8 |
+| 5 | R1, R2 | 2 | ERJ-2RKF4022 | PANASONIC | 40.2K | RESISTOR; 0402; 40.2K Ω ; 1%; 100PPM; 0.1W; THICK FILM |
+| 6 | X1 | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; POST TERMINAL STRIP ASSEMBLY; RIGHT ANGLE; 12PINS; |
+| 7 | X2, X3 | 2 | 282834-2 | TE CONNECTIVITY | 282834-2 | CONNECTOR; FEMALE; THROUGH HOLE; 2.54MM PITCH; SIDE WIRE ENTRY STACKING TERMINAL BLOCK ; STRAIGHT; 2PINS; -40°C TO + 105°C |
+| 8 | PCB | 1 | MAX22191PMB_DEMO_A | MAXIM | PCB | PCB:MAX22191PMB_DEMO_A |
 
 TOTAL
 
@@ -192,9 +192,9 @@ MAX22191PMB# EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

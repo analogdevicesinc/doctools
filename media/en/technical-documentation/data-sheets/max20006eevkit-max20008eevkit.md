@@ -48,11 +48,11 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER    | SHUNT POSITION   | FUNCTION                                               |
-|-----------|------------------|--------------------------------------------------------|
-| JU1, EN   | Middle-ON        | Buck controller enabled                                |
-| JU3, SS   | Middle-OFF       | Spread spectrum disabled                               |
-| JU2, SYNC | Middle-PWM       | PGOOD is pulled up by V BIAS when OUT is in regulation |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1, EN | Middle-ON | Buck controller enabled |
+| JU3, SS | Middle-OFF | Spread spectrum disabled |
+| JU2, SYNC | Middle-PWM | PGOOD is pulled up by V BIAS when OUT is in regulation |
 
 <!-- image -->
 
@@ -70,22 +70,22 @@ The IC can operate in either forced-PWM mode or in SKIP mode. Place a shunt in t
 
 ## Parts Common to All Variants
 
-| PART                               | QTY   | DESCRIPTION                                  | MANUFACTURER    | PART#                |
-|------------------------------------|-------|----------------------------------------------|-----------------|----------------------|
-| GND, V IN , VOUT, GND              | 4     | BANANAJACK UNINSULATED THREADED EXTERNAL NUT | POMONA          | 3267                 |
-| GND, V IN , SYNC, RESET, VOUT, GND | 6     | WIRE LOOP                                    |                 |                      |
-| C1, C2, C6, C7, C12, C13, C14, C16 | 8     | CAP CER 0.1µF 100V X7R 0603                  | MURATA          | GRJ188R72A104KE11D   |
-| C3, C4                             | 2     | CAP CER 4.7µF 35V X7R 0805                   | TDK             | CGA4J1X7R1V475K125AC |
-| C5                                 | 1     | CAPALUM 330µF 20% 35V SMD                    | PANASONIC       | EEE-FK1V331P         |
-| C15                                | 1     | CAP CER 2.2µF 10V X7R 0603                   | TDK             | C1608X7R1A225K080AC  |
-| C17                                | NP    |                                              |                 |                      |
-| C18, C19                           | NP    | 10000pF FT CAP 50V 1A 0603                   | TDK             | YFF18AC1H103MT0Y0N   |
-| FB1                                | 1     | FERRITE CHIP 60Ω 6A 1806                     | MURATA          | BLM41PG600SH1L       |
-| JU1, JU2, JU3                      | 3     | 3-PIN HEADER 0.100' 40POS CUT TO FIT         | TE CONNECTIVITY | 4-103327-0           |
-| L2                                 | 1     | INDUCTOR 1µH SMD                             | TDK             | SPM5030T-1R0M-HZ     |
-| R1, R2, R3, R8                     | NP    |                                              |                 |                      |
-| R4, R6, R7                         | 2     | RES SMD 100KΩ 1% 1/10W 0603                  | PANASONIC       | ERJ-3EKF1003V        |
-| R5                                 | 2     | RES SMD 0Ω JUMPER 1/10W 0603                 | PANASONIC       | ERJ-3GEY0R00V        |
+| PART | QTY | DESCRIPTION | MANUFACTURER | PART# |
+| - | - | - | - | - |
+| GND, V IN , VOUT, GND | 4 | BANANAJACK UNINSULATED THREADED EXTERNAL NUT | POMONA | 3267 |
+| GND, V IN , SYNC, RESET, VOUT, GND | 6 | WIRE LOOP |  |  |
+| C1, C2, C6, C7, C12, C13, C14, C16 | 8 | CAP CER 0.1µF 100V X7R 0603 | MURATA | GRJ188R72A104KE11D |
+| C3, C4 | 2 | CAP CER 4.7µF 35V X7R 0805 | TDK | CGA4J1X7R1V475K125AC |
+| C5 | 1 | CAPALUM 330µF 20% 35V SMD | PANASONIC | EEE-FK1V331P |
+| C15 | 1 | CAP CER 2.2µF 10V X7R 0603 | TDK | C1608X7R1A225K080AC |
+| C17 | NP |  |  |  |
+| C18, C19 | NP | 10000pF FT CAP 50V 1A 0603 | TDK | YFF18AC1H103MT0Y0N |
+| FB1 | 1 | FERRITE CHIP 60Ω 6A 1806 | MURATA | BLM41PG600SH1L |
+| JU1, JU2, JU3 | 3 | 3-PIN HEADER 0.100' 40POS CUT TO FIT | TE CONNECTIVITY | 4-103327-0 |
+| L2 | 1 | INDUCTOR 1µH SMD | TDK | SPM5030T-1R0M-HZ |
+| R1, R2, R3, R8 | NP |  |  |  |
+| R4, R6, R7 | 2 | RES SMD 100KΩ 1% 1/10W 0603 | PANASONIC | ERJ-3EKF1003V |
+| R5 | 2 | RES SMD 0Ω JUMPER 1/10W 0603 | PANASONIC | ERJ-3GEY0R00V |
 
 │
 
@@ -103,30 +103,30 @@ Populating R5 with a 0Ω jumper connects FB to BIAS for a fixed 3.9V or 5V (EV k
 
 ## MAX20006EEVKIT variant (3.9V 2.1MHz 6A)
 
-| PART                  | QTY   | DESCRIPTION                      | MANUFACTURER   | PART#             |
-|-----------------------|-------|----------------------------------|----------------|-------------------|
-| C8, C9, C10, C11, C22 | 5     | CAP CER 10µF 10V X7R 0805        | MURATA         | GCM21BR71A106KE21 |
-| C20, C21, C23         | NP    | CAP CER 10µF 10V X7R 0805        | MURATA         | GCM21BR71A106KE21 |
-| L1                    | 1     | INDUCTOR 1µH SMD                 | TDK            | SPM5030T-1R0M-HZ  |
-| U1                    | 1     | IC STEP-DOWN CONVERTER 17L-FCQFN | MAXIM          | MAX20006EAFOA/VY+ |
+| PART | QTY | DESCRIPTION | MANUFACTURER | PART# |
+| - | - | - | - | - |
+| C8, C9, C10, C11, C22 | 5 | CAP CER 10µF 10V X7R 0805 | MURATA | GCM21BR71A106KE21 |
+| C20, C21, C23 | NP | CAP CER 10µF 10V X7R 0805 | MURATA | GCM21BR71A106KE21 |
+| L1 | 1 | INDUCTOR 1µH SMD | TDK | SPM5030T-1R0M-HZ |
+| U1 | 1 | IC STEP-DOWN CONVERTER 17L-FCQFN | MAXIM | MAX20006EAFOA/VY+ |
 
 ## MAX20008EEVKIT variant (5V 400kHz 8A)
 
-| PART                                 |   QTY | DESCRIPTION                      | MANUFACTURER   | PART#             |
-|--------------------------------------|-------|----------------------------------|----------------|-------------------|
-| C8, C9, C10, C11, C22, C20, C21, C23 |     8 | CAP CER 10µF 10V X7R 0805        | MURATA         | GCM21BR71A106KE21 |
-| L1                                   |     1 | INDUCTOR 4.7µH SMD               | TDK            | SPM6545VT- 4R7M-D |
-| U1                                   |     1 | IC STEP-DOWN CONVERTER 17L-FCQFN | MAXIM          | MAX20008EAFOD/VY+ |
+| PART | QTY | DESCRIPTION | MANUFACTURER | PART# |
+| - | - | - | - | - |
+| C8, C9, C10, C11, C22, C20, C21, C23 | 8 | CAP CER 10µF 10V X7R 0805 | MURATA | GCM21BR71A106KE21 |
+| L1 | 1 | INDUCTOR 4.7µH SMD | TDK | SPM6545VT- 4R7M-D |
+| U1 | 1 | IC STEP-DOWN CONVERTER 17L-FCQFN | MAXIM | MAX20008EAFOD/VY+ |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE           | WEBSITE                              |
-|-----------------|-----------------|--------------------------------------|
-| TDK             | (516) 535-2600  | https://en.tdk.eu/                   |
-| Panasonic       | 1-800-344-2112  | https://na.industrial.panasonic.com/ |
-| TE Connectivity | +1 800 522 6752 | https://www.te.com/usa-en/home.html  |
-| Murata          | +1 770 436 1300 | https://www.murata.com/en-us         |
-| Pomona          | NA              | https://www.pomonaelectronics.com/   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | (516) 535-2600 | https://en.tdk.eu/ |
+| Panasonic | 1-800-344-2112 | https://na.industrial.panasonic.com/ |
+| TE Connectivity | +1 800 522 6752 | https://www.te.com/usa-en/home.html |
+| Murata | +1 770 436 1300 | https://www.murata.com/en-us |
+| Pomona | NA | https://www.pomonaelectronics.com/ |
 
 Note:
 
@@ -134,8 +134,8 @@ Indicate that you are using the MAX20006E when contacting these component suppli
 
 ## Ordering Information
 
-| PART            | TYPE                         |
-|-----------------|------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX20006EEVKIT# | 5V output, 2.1MHz, 6A EV kit |
 | MAX20008EEVKIT# | 5V output, 400kHz, 8A EV kit |
 
@@ -171,10 +171,10 @@ MAX20006E/MAX20008E EV Kit Component Placement Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                            | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 7/19            | Initial release                                                                                                                                                                                                                                                                                                                                                                                                        | -               |
-|                 1 | 6/20            | Added to Evaluate header on each page - MAX20004E. General Description - output changed from 3.9V to 5V. Quick Start Procedure - 6) and 7) removed text from each. Detailed Description - changed from MAX20006EAFOD/VY+ to MAX20006EAFOA/VY+. Table 2. MAX2006EEVKIT variant - row U1 Part# changed - from MAX20006EAFOD/VY+ to MAX20006EAFOA/VY+. Ordering Information - Part MAX20006EEVKIT# changed 3.9V output to | 1, 2, 3         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/19 | Initial release | - |
+| 1 | 6/20 | Added to Evaluate header on each page - MAX20004E. General Description - output changed from 3.9V to 5V. Quick Start Procedure - 6) and 7) removed text from each. Detailed Description - changed from MAX20006EAFOD/VY+ to MAX20006EAFOA/VY+. Table 2. MAX2006EEVKIT variant - row U1 Part# changed - from MAX20006EAFOD/VY+ to MAX20006EAFOA/VY+. Ordering Information - Part MAX20006EEVKIT# changed 3.9V output to | 1, 2, 3 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

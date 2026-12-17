@@ -29,26 +29,26 @@ The  EV  kit  is  shipped  with  the  MAX16922ATPE/V+ installed. This MAX16922 v
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16922EVKIT+ | EV Kit |
 
 ## Component List
 
-| Designation   |   Qty | Description                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------|
-| C1            |     1 | 47 F F Q 20%, 50V aluminum electrolytic capacitor (Size E or 8mm x 6.2mm) Panasonic EEE-FK1H470P |
-| C2, C3        |     2 | 0.047 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H473K                         |
-| C4            |     1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K                              |
-| C5-C10        |     6 | 4.7 F F Q 10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E475K                           |
+| Designation | Qty | Description |
+| - | - | - |
+| C1 | 1 | 47 F F Q 20%, 50V aluminum electrolytic capacitor (Size E or 8mm x 6.2mm) Panasonic EEE-FK1H470P |
+| C2, C3 | 2 | 0.047 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H473K |
+| C4 | 1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K |
+| C5-C10 | 6 | 4.7 F F Q 10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E475K |
 
-| Designation   |   Qty | Description                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C11           |     1 | 0.1uF Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K        |
-| C12, C13      |     2 | 10 F F Q 10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A106K      |
-| D1            |     1 | 40V, 1.1A Schottky diode (PowerDI-123) Diodes Inc. DFLS140 (Top Mark: F04) |
-| D2            |     1 | 200V, 1A diode (SMA) Diodes Inc. ES1D (Top Mark: ES1D)                     |
-| JU1, JU2      |     2 | 2-pin headers                                                              |
+| Designation | Qty | Description |
+| - | - | - |
+| C11 | 1 | 0.1uF Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C12, C13 | 2 | 10 F F Q 10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A106K |
+| D1 | 1 | 40V, 1.1A Schottky diode (PowerDI-123) Diodes Inc. DFLS140 (Top Mark: F04) |
+| D2 | 1 | 200V, 1A diode (SMA) Diodes Inc. ES1D (Top Mark: ES1D) |
+| JU1, JU2 | 2 | 2-pin headers |
 
 \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,32 +60,32 @@ The  EV  kit  is  shipped  with  the  MAX16922ATPE/V+ installed. This MAX16922 v
 
 * EP = Exposed pad.
 
-| Designation   |   Qty | Description                                      |
-|---------------|-------|--------------------------------------------------|
-| JU3, JU4      |     2 | 3-pin headers                                    |
-| L1            |     1 | 4.7 F H, 2.0A inductor TDK LTF5022-4R7N2R0       |
-| L2            |     1 | 2.2 F H, 1.32A inductor Coilcraft EPL2014-222MLB |
-| PGND, VBAT    |     2 | Uninsulated panel-mount banana jacks             |
-| R1            |     1 | 100k I Q 5% resistor (0402)                      |
+| Designation | Qty | Description |
+| - | - | - |
+| JU3, JU4 | 2 | 3-pin headers |
+| L1 | 1 | 4.7 F H, 2.0A inductor TDK LTF5022-4R7N2R0 |
+| L2 | 1 | 2.2 F H, 1.32A inductor Coilcraft EPL2014-222MLB |
+| PGND, VBAT | 2 | Uninsulated panel-mount banana jacks |
+| R1 | 1 | 100k I Q 5% resistor (0402) |
 
-| Designation   |   Qty | Description                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| R2, R3        |     2 | 20k I Q 5% resistors (0402)                                  |
-| U1            |     1 | Dual step-down converter (20 TQFN-EP*) Maxim MAX16922ATPE/V+ |
-| -             |     4 | Shunts                                                       |
-| -             |     1 | PCB: MAX16922 EVALUATION KIT+                                |
+| Designation | Qty | Description |
+| - | - | - |
+| R2, R3 | 2 | 20k I Q 5% resistors (0402) |
+| U1 | 1 | Dual step-down converter (20 TQFN-EP*) Maxim MAX16922ATPE/V+ |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX16922 EVALUATION KIT+ |
 
 /V denotes an automotive qualified part.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16922 when contacting these component suppliers.
 
@@ -131,10 +131,10 @@ The  MAX16922  EV  kit  provides  an  enable  input  (EN)  to enable  or  disabl
 
 ## Table 1. Jumper JU1 Functions (EN)
 
-| SHUNT POSITION   | EN PIN CONNECTED TO        | MAX16922 EV KIT FUNCTION   |
-|------------------|----------------------------|----------------------------|
-| Installed*       | PV1                        | Enabled                    |
-| Not installed    | PGND (through resistor R1) | Disabled                   |
+| SHUNT POSITION | EN PIN CONNECTED TO | MAX16922 EV KIT FUNCTION |
+| - | - | - |
+| Installed* | PV1 | Enabled |
+| Not installed | PGND (through resistor R1) | Disabled |
 
 <!-- image -->
 
@@ -172,20 +172,20 @@ The MAX16922 EV kit provides an option to select the LDO1  input  supply.  The  
 
 Table 2. Jumper JU2 Functions (PWM)
 
-| SHUNT POSITION   | PWM PIN CONNECTED TO       | DC-DC2 SWITCHING FREQUENCY MODE   |
-|------------------|----------------------------|-----------------------------------|
-| Installed*       | OUT1                       | PWM mode                          |
-| Not installed    | PGND (through resistor R3) | Skip mode                         |
+| SHUNT POSITION | PWM PIN CONNECTED TO | DC-DC2 SWITCHING FREQUENCY MODE |
+| - | - | - |
+| Installed* | OUT1 | PWM mode |
+| Not installed | PGND (through resistor R3) | Skip mode |
 
 * Default position.
 
 Table 3. Jumper JU3 Functions (PV3)
 
-| SHUNT POSITION   | PV3 PIN CONNECTED TO   | LDO1 INPUT SUPPLY   |
-|------------------|------------------------|---------------------|
-| 1-2*             | OUT1                   | DC-DC1 output       |
-| 2-3              | OUT2                   | DC-DC2 output       |
-| Not installed    | Unconnected            | None (LDO1 off)     |
+| SHUNT POSITION | PV3 PIN CONNECTED TO | LDO1 INPUT SUPPLY |
+| - | - | - |
+| 1-2* | OUT1 | DC-DC1 output |
+| 2-3 | OUT2 | DC-DC2 output |
+| Not installed | Unconnected | None (LDO1 off) |
 
 4    \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -201,11 +201,11 @@ The MAX16922 EV kit is designed to evaluate all the various voltage versions of 
 
 Table 4. Jumper JU4 Functions (PV4)
 
-| SHUNT POSITION   | PV4 PIN CONNECTED TO   | LDO2 INPUT SUPPLY   |
-|------------------|------------------------|---------------------|
-| 1-2              | OUT1                   | DC-DC1 output       |
-| 2-3*             | OUT2                   | DC-DC2 output       |
-| Not installed    | Unconnected            | None (LDO2 off)     |
+| SHUNT POSITION | PV4 PIN CONNECTED TO | LDO2 INPUT SUPPLY |
+| - | - | - |
+| 1-2 | OUT1 | DC-DC1 output |
+| 2-3* | OUT2 | DC-DC2 output |
+| Not installed | Unconnected | None (LDO2 off) |
 
 <!-- image -->
 

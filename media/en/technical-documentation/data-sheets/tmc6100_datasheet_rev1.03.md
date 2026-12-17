@@ -85,13 +85,13 @@ HIGH PERFORMANCE FOC SERVO DESIGN FOR PMSM
 
 ## ORDER CODES
 
-| Order code           | Description                                                                       | Size [mm 2 ]   |
-|----------------------|-----------------------------------------------------------------------------------|----------------|
-| TMC6100-TA           | Gate Driver IC, optimized for BLDC, SPI, 8-60V, 0.5A/1A/1.5A, QFN-37, Tray        | 7 x 7          |
-| TMC6100-TA-T         | Gate Driver IC, optimized for BLDC, SPI, 8-60V, 0.5A/1A/1.5A, QFN-37, Tape & Reel | 7 x 7          |
-| TMC6100-EVAL-KIT     | Full Evaluation Kit for TMC6100 incl. TMC4671                                     | 197 x 85       |
-| TMC6100-EVAL         | Evaluation Board for TMC6100 (excl. Landungsbrücke and Eselsbrücke)               | 85 x 55        |
-| TMC4671+TMC6100- BOB | Breakout Board with TMC4671 and TMC6100                                           | 50 x 38        |
+| Order code | Description | Size [mm 2 ] |
+| - | - | - |
+| TMC6100-TA | Gate Driver IC, optimized for BLDC, SPI, 8-60V, 0.5A/1A/1.5A, QFN-37, Tray | 7 x 7 |
+| TMC6100-TA-T | Gate Driver IC, optimized for BLDC, SPI, 8-60V, 0.5A/1A/1.5A, QFN-37, Tape & Reel | 7 x 7 |
+| TMC6100-EVAL-KIT | Full Evaluation Kit for TMC6100 incl. TMC4671 | 197 x 85 |
+| TMC6100-EVAL | Evaluation Board for TMC6100 (excl. Landungsbrücke and Eselsbrücke) | 85 x 55 |
+| TMC4671+TMC6100- BOB | Breakout Board with TMC4671 and TMC6100 | 50 x 38 |
 
 A CPU with internal BLDC or sine wave PWM unit  drives  the  gate  control  lines  based  on encoder  or  hall  sensor  feedback.  External current sensing is required, either using simple  Op  AMPs  for  foot  point  sensing,  or series  shunt  amplifiers.  Use  of  SPI  is  not required unless more sophisticated diagnostics is desired.
 
@@ -101,52 +101,52 @@ The TMC6100-EVAL is part of TRINAMICs universal evaluation board system which pr
 
 ## Table of Contents
 
-| 1                                                                  | PRINCIPLES OF OPERATION .........................4                 | PRINCIPLES OF OPERATION .........................4          |
-|--------------------------------------------------------------------|--------------------------------------------------------------------|-------------------------------------------------------------|
-| 1.1                                                                | CONTROL I NTERFACES .....................................6         |                                                             |
-| 2 PIN ASSIGNMENTS                                                  | 2 PIN ASSIGNMENTS                                                  | ...........................................7                |
-| 2.1                                                                | PACKAGE OUTLINE                                                    | ..........................................7                 |
-| 2.2                                                                | SIGNAL DESCRIPTIONS                                                | ...................................7                        |
-| SAMPLE CIRCUITS ..........................................10       | SAMPLE CIRCUITS ..........................................10       |                                                             |
-| 3.1                                                                | STANDARD APPLICATION CIRCUIT                                       | ................10                                          |
-| 3.2                                                                | EXTERNAL GATE VOLTAGE REGULATOR                                    | ..........11                                                |
-| 3.3                                                                | Z ERO STANDBY CURRENT                                              | ..............................12                            |
-| 3.4                                                                | MOSFETS AND SLOPE CONTROL                                          | ..................13                                        |
-| 3.5                                                                | TUNING THE MOSFET BRIDGE                                           | .....................15                                     |
-| 4 SPI INTERFACE ................................................18 | 4 SPI INTERFACE ................................................18 |                                                             |
-| 4.1                                                                | SPI DATAGRAM STRUCTURE                                             | .........................18                                 |
-| 4.2                                                                | SPI SIGNALS                                                        | ................................................19          |
-| 4.3                                                                | TIMING                                                             | .........................................................20 |
-| 5 REGISTER MAPPING                                                 | 5 REGISTER MAPPING                                                 | .......................................21                   |
-| 5.1                                                                | GENERAL CONFIGURATION REGISTERS ..........22                       |                                                             |
-| 6 DIAGNOSTICS AND PROTECTION                                       | 6 DIAGNOSTICS AND PROTECTION                                       | .............27                                             |
-| 6.1                                                                | TEMPERATURE SENSORS                                                | ................................27                          |
-| 6.2                                                                | SHORT PROTECTION                                                   | ......................................27                    |
-| 7 POWER-UP RESET ............................................29    | 7 POWER-UP RESET ............................................29    |                                                             |
-| 8 CLOCK OSCILLATOR AND INPUT                                       | 8 CLOCK OSCILLATOR AND INPUT                                       | ...............29                                           |
+| 1 | PRINCIPLES OF OPERATION .........................4 | PRINCIPLES OF OPERATION .........................4 |
+| - | - | - |
+| 1.1 | CONTROL I NTERFACES .....................................6 |  |
+| 2 PIN ASSIGNMENTS | 2 PIN ASSIGNMENTS | ...........................................7 |
+| 2.1 | PACKAGE OUTLINE | ..........................................7 |
+| 2.2 | SIGNAL DESCRIPTIONS | ...................................7 |
+| SAMPLE CIRCUITS ..........................................10 | SAMPLE CIRCUITS ..........................................10 |  |
+| 3.1 | STANDARD APPLICATION CIRCUIT | ................10 |
+| 3.2 | EXTERNAL GATE VOLTAGE REGULATOR | ..........11 |
+| 3.3 | Z ERO STANDBY CURRENT | ..............................12 |
+| 3.4 | MOSFETS AND SLOPE CONTROL | ..................13 |
+| 3.5 | TUNING THE MOSFET BRIDGE | .....................15 |
+| 4 SPI INTERFACE ................................................18 | 4 SPI INTERFACE ................................................18 |  |
+| 4.1 | SPI DATAGRAM STRUCTURE | .........................18 |
+| 4.2 | SPI SIGNALS | ................................................19 |
+| 4.3 | TIMING | .........................................................20 |
+| 5 REGISTER MAPPING | 5 REGISTER MAPPING | .......................................21 |
+| 5.1 | GENERAL CONFIGURATION REGISTERS ..........22 |  |
+| 6 DIAGNOSTICS AND PROTECTION | 6 DIAGNOSTICS AND PROTECTION | .............27 |
+| 6.1 | TEMPERATURE SENSORS | ................................27 |
+| 6.2 | SHORT PROTECTION | ......................................27 |
+| 7 POWER-UP RESET ............................................29 | 7 POWER-UP RESET ............................................29 |  |
+| 8 CLOCK OSCILLATOR AND INPUT | 8 CLOCK OSCILLATOR AND INPUT | ...............29 |
 
-|   8.1 | USING THE I NTERNAL CLOCK ........................29           |                                                                |
-|-------|----------------------------------------------------------------|----------------------------------------------------------------|
-|   8.2 | USING AN EXTERNAL CLOCK                                        | .........................29                                    |
-|   9   | ABSOLUTE MAXIMUM RATINGS .................30                   | ABSOLUTE MAXIMUM RATINGS .................30                   |
-|  10   | ELECTRICAL CHARACTERISTICS ............30                      | ELECTRICAL CHARACTERISTICS ............30                      |
-|  10.1 | OPERATIONAL RANGE                                              | ...................................30                          |
-|  10.2 | DC AND TIMING CHARACTERISTICS                                  | ..............31                                               |
-|  10.3 | THERMAL CHARACTERISTICS                                        | ..........................34                                   |
-|  11   | LAYOUT CONSIDERATIONS .....................35                  | LAYOUT CONSIDERATIONS .....................35                  |
-|  11.1 | EXPOSED DIE PAD ........................................35     |                                                                |
-|  11.2 | WIRING GND ..............................................35    |                                                                |
-|  11.3 | WIRING BRIDGE SUPPLY                                           | ..............................35                               |
-|  11.4 | SUPPLY FILTERING                                               | ........................................35                     |
-|  11.5 | LAYOUT EXAMPLE                                                 | .........................................36                    |
-|  12   | PACKAGE MECHANICAL DATA ................38                     | PACKAGE MECHANICAL DATA ................38                     |
-|  12.1 | DIMENSIONAL DRAWINGS QFN7X7-EP .......38                       | DIMENSIONAL DRAWINGS QFN7X7-EP .......38                       |
-|  12.2 | PACKAGE CODES ...........................................39    |                                                                |
-|  13   | DISCLAIMER .................................................40 | DISCLAIMER .................................................40 |
-|  14   | ESD SENSITIVE DEVICE ............................40            | ESD SENSITIVE DEVICE ............................40            |
-|  15   | DESIGNED FOR SUSTAINABILITY .........40                        | DESIGNED FOR SUSTAINABILITY .........40                        |
-|  16   | TABLE OF FIGURES ....................................41        | TABLE OF FIGURES ....................................41        |
-|  17   | REVISION HISTORY ...................................41         | REVISION HISTORY ...................................41         |
+| 8.1 | USING THE I NTERNAL CLOCK ........................29 |  |
+| - | - | - |
+| 8.2 | USING AN EXTERNAL CLOCK | .........................29 |
+| 9 | ABSOLUTE MAXIMUM RATINGS .................30 | ABSOLUTE MAXIMUM RATINGS .................30 |
+| 10 | ELECTRICAL CHARACTERISTICS ............30 | ELECTRICAL CHARACTERISTICS ............30 |
+| 10.1 | OPERATIONAL RANGE | ...................................30 |
+| 10.2 | DC AND TIMING CHARACTERISTICS | ..............31 |
+| 10.3 | THERMAL CHARACTERISTICS | ..........................34 |
+| 11 | LAYOUT CONSIDERATIONS .....................35 | LAYOUT CONSIDERATIONS .....................35 |
+| 11.1 | EXPOSED DIE PAD ........................................35 |  |
+| 11.2 | WIRING GND ..............................................35 |  |
+| 11.3 | WIRING BRIDGE SUPPLY | ..............................35 |
+| 11.4 | SUPPLY FILTERING | ........................................35 |
+| 11.5 | LAYOUT EXAMPLE | .........................................36 |
+| 12 | PACKAGE MECHANICAL DATA ................38 | PACKAGE MECHANICAL DATA ................38 |
+| 12.1 | DIMENSIONAL DRAWINGS QFN7X7-EP .......38 | DIMENSIONAL DRAWINGS QFN7X7-EP .......38 |
+| 12.2 | PACKAGE CODES ...........................................39 |  |
+| 13 | DISCLAIMER .................................................40 | DISCLAIMER .................................................40 |
+| 14 | ESD SENSITIVE DEVICE ............................40 | ESD SENSITIVE DEVICE ............................40 |
+| 15 | DESIGNED FOR SUSTAINABILITY .........40 | DESIGNED FOR SUSTAINABILITY .........40 |
+| 16 | TABLE OF FIGURES ....................................41 | TABLE OF FIGURES ....................................41 |
+| 17 | REVISION HISTORY ...................................41 | REVISION HISTORY ...................................41 |
 
 ## 1 Principles of Operation
 
@@ -210,52 +210,52 @@ Figure 2.1 TMC6100-LA pinning QFN 37 special (7x7mm²)
 
 ## 2.2 Signal Descriptions
 
-| Pin   |   QFN | Type   | Function                                                                                                     |
-|-------|-------|--------|--------------------------------------------------------------------------------------------------------------|
-| CU    |     1 |        | Bootstrap capacitor positive connection. Tie to U terminal using 470nF to 1µF, 16V or 25V ceramic capacitor. |
-| -     |     2 | N.C.   | Unused pin (may be tied to GND)                                                                              |
-| LSW   |     3 |        | Low side gate driver output.                                                                                 |
-| LSV   |     4 |        | Low side gate driver output.                                                                                 |
-| LSU   |     5 |        | Low side gate driver output.                                                                                 |
+| Pin | QFN | Type | Function |
+| - | - | - | - |
+| CU | 1 |  | Bootstrap capacitor positive connection. Tie to U terminal using 470nF to 1µF, 16V or 25V ceramic capacitor. |
+| - | 2 | N.C. | Unused pin (may be tied to GND) |
+| LSW | 3 |  | Low side gate driver output. |
+| LSV | 4 |  | Low side gate driver output. |
+| LSU | 5 |  | Low side gate driver output. |
 
-| Pin        |   QFN | Type    | Function                                                                                                                                                                                                                                                                                                                                             |
-|------------|-------|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 12VOUT     |     6 |         | Output of internal 11.5V gate voltage regulator and supply pin of low side gate drivers. Attach 2.2µF to 22µF ceramic capacitor to GND plane near to pin for best performance. Use at least 5-10 times more capacity than for bootstrap capacitors. In case an external gate voltage supply is available, tie VSA and 12VOUT to the external supply. |
-| 5VOUT      |     7 |         | Output of internal 5V regulator. Attach 2.2µF to 10µF ceramic capacitor to GNDA near to pin for best performance.                                                                                                                                                                                                                                    |
-| GNDA       |     8 |         | Analog GND. Connect to GND plane near pin.                                                                                                                                                                                                                                                                                                           |
-| TEST       |     9 | AI      | leave open                                                                                                                                                                                                                                                                                                                                           |
-| CSN_IDRV0  |    10 | DI      | SPI chip select input (negative active) (SPE=1) or Configuration input for gate driver current LSB (SPE=0)                                                                                                                                                                                                                                           |
-| SCK_IDRV1  |    11 | DI      | SPI serial clock input (SPE=1) or Configuration input for gate driver current MSB (SPE=0)                                                                                                                                                                                                                                                            |
-| SDI        |    12 | DI      | SPI data input                                                                                                                                                                                                                                                                                                                                       |
-| SDO_SINGLE |    13 | DIO     | SPI data output (tristate) (SPE=1) or Configuration input for internal bridge control mode (0: dual line, 1: xH=phase polarity, xL=phase enable) (SPE=0)                                                                                                                                                                                             |
-| UH         |    14 | DI (pd) | High side control input (or bridge polarity in single mode)                                                                                                                                                                                                                                                                                          |
-| UL         |    15 | DI (pd) | Low side control input (or bridge enable in single mode)                                                                                                                                                                                                                                                                                             |
-| VCC_IO     |    16 |         | 3.3V to 5V IO supply voltage for all digital pins.                                                                                                                                                                                                                                                                                                   |
-| VH         |    17 | DI (pd) | High side control input (or bridge polarity in single mode)                                                                                                                                                                                                                                                                                          |
-| VL         |    18 | DI (pd) | Low side control input (or bridge enable in single mode)                                                                                                                                                                                                                                                                                             |
-| WH         |    19 | DI (pd) | High side control input (or bridge polarity in single mode)                                                                                                                                                                                                                                                                                          |
-| WL         |    20 | DI (pd) | Low side control input (or bridge enable in single mode)                                                                                                                                                                                                                                                                                             |
-| CLK        |    21 | DI      | CLK input. Tie to GND using short wire for internal clock or supply external clock. Internal clock-fail over circuit protects against loss of external clock signal.                                                                                                                                                                                 |
-| SPE        |    22 | DI (pd) | Mode selection input. When tied low, the chip is in standalone mode and SPI pins have their configuration pin functions. When tied high, the SPI interface is enabled. Integrated pull down resistor.                                                                                                                                                |
-| FAULT      |    23 | DO      | Diagnostics output. High upon driver error condition. Clear by cycling EN.                                                                                                                                                                                                                                                                           |
-| DRV_EN     |    24 | DI      | Positive active enable input. The power stage becomes switched off (all motor outputs floating) when this pin becomes driven to a low level. Cycle low to clear FAULT.                                                                                                                                                                               |
-| VSA        |    25 |         | Analog supply voltage for 11.5V and 5V regulator. Normally tied to VS. Provide a 100nF filtering capacitor to GND.                                                                                                                                                                                                                                   |
-| CPO        |    26 |         | Charge pump capacitor output.                                                                                                                                                                                                                                                                                                                        |
-| CPI        |    27 |         | Charge pump capacitor input. Tie to CPO using 22nF 100V capacitor. In case ringing of the power supply leads to considerable supply ripple, add a 10-22Ohm series resistor.                                                                                                                                                                          |
-| VS         |    28 |         | Motor supply voltage. Provide filtering capacity near pin with short loop to GND plane. Must be tied to the positive bridge supply voltage. Severe ringing must be avoided.                                                                                                                                                                          |
-| VCP        |    29 |         | Charge pump voltage. Tie to VS using 100nF capacitor.                                                                                                                                                                                                                                                                                                |
+| Pin | QFN | Type | Function |
+| - | - | - | - |
+| 12VOUT | 6 |  | Output of internal 11.5V gate voltage regulator and supply pin of low side gate drivers. Attach 2.2µF to 22µF ceramic capacitor to GND plane near to pin for best performance. Use at least 5-10 times more capacity than for bootstrap capacitors. In case an external gate voltage supply is available, tie VSA and 12VOUT to the external supply. |
+| 5VOUT | 7 |  | Output of internal 5V regulator. Attach 2.2µF to 10µF ceramic capacitor to GNDA near to pin for best performance. |
+| GNDA | 8 |  | Analog GND. Connect to GND plane near pin. |
+| TEST | 9 | AI | leave open |
+| CSN_IDRV0 | 10 | DI | SPI chip select input (negative active) (SPE=1) or Configuration input for gate driver current LSB (SPE=0) |
+| SCK_IDRV1 | 11 | DI | SPI serial clock input (SPE=1) or Configuration input for gate driver current MSB (SPE=0) |
+| SDI | 12 | DI | SPI data input |
+| SDO_SINGLE | 13 | DIO | SPI data output (tristate) (SPE=1) or Configuration input for internal bridge control mode (0: dual line, 1: xH=phase polarity, xL=phase enable) (SPE=0) |
+| UH | 14 | DI (pd) | High side control input (or bridge polarity in single mode) |
+| UL | 15 | DI (pd) | Low side control input (or bridge enable in single mode) |
+| VCC_IO | 16 |  | 3.3V to 5V IO supply voltage for all digital pins. |
+| VH | 17 | DI (pd) | High side control input (or bridge polarity in single mode) |
+| VL | 18 | DI (pd) | Low side control input (or bridge enable in single mode) |
+| WH | 19 | DI (pd) | High side control input (or bridge polarity in single mode) |
+| WL | 20 | DI (pd) | Low side control input (or bridge enable in single mode) |
+| CLK | 21 | DI | CLK input. Tie to GND using short wire for internal clock or supply external clock. Internal clock-fail over circuit protects against loss of external clock signal. |
+| SPE | 22 | DI (pd) | Mode selection input. When tied low, the chip is in standalone mode and SPI pins have their configuration pin functions. When tied high, the SPI interface is enabled. Integrated pull down resistor. |
+| FAULT | 23 | DO | Diagnostics output. High upon driver error condition. Clear by cycling EN. |
+| DRV_EN | 24 | DI | Positive active enable input. The power stage becomes switched off (all motor outputs floating) when this pin becomes driven to a low level. Cycle low to clear FAULT. |
+| VSA | 25 |  | Analog supply voltage for 11.5V and 5V regulator. Normally tied to VS. Provide a 100nF filtering capacitor to GND. |
+| CPO | 26 |  | Charge pump capacitor output. |
+| CPI | 27 |  | Charge pump capacitor input. Tie to CPO using 22nF 100V capacitor. In case ringing of the power supply leads to considerable supply ripple, add a 10-22Ohm series resistor. |
+| VS | 28 |  | Motor supply voltage. Provide filtering capacity near pin with short loop to GND plane. Must be tied to the positive bridge supply voltage. Severe ringing must be avoided. |
+| VCP | 29 |  | Charge pump voltage. Tie to VS using 100nF capacitor. |
 
-| Pin             | QFN   | Type   | Function                                                                                                                                                                                                                       |
-|-----------------|-------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CW              | 30    |        | Bootstrap capacitor positive connection. Tie to W terminal using 470nF to 1µF, 16V or 25V ceramic capacitor.                                                                                                                   |
-| HSW             | 31    |        | High side gate driver output.                                                                                                                                                                                                  |
-| W               | 32    |        | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET.                                                                                                                                 |
-| V               | 33    |        | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET.                                                                                                                                 |
-| HSV             | 34    |        | High side gate driver output.                                                                                                                                                                                                  |
-| CV              | 35    |        | Bootstrap capacitor positive connection. Tie to V terminal using 470nF to 1µF, 16V or 25V ceramic capacitor.                                                                                                                   |
-| U               | 36    |        | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET.                                                                                                                                 |
-| HSU             | 37    |        | High side gate driver output.                                                                                                                                                                                                  |
-| Exposed die pad | -     |        | Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. Serves as GND pin for the low side gate drivers and for digital logic. Ensure low loop inductivity to bridge GND. |
+| Pin | QFN | Type | Function |
+| - | - | - | - |
+| CW | 30 |  | Bootstrap capacitor positive connection. Tie to W terminal using 470nF to 1µF, 16V or 25V ceramic capacitor. |
+| HSW | 31 |  | High side gate driver output. |
+| W | 32 |  | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET. |
+| V | 33 |  | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET. |
+| HSV | 34 |  | High side gate driver output. |
+| CV | 35 |  | Bootstrap capacitor positive connection. Tie to V terminal using 470nF to 1µF, 16V or 25V ceramic capacitor. |
+| U | 36 |  | Bridge center and bootstrap capacitor negative connection. Connect to source pin of HS-MOSFET. |
+| HSU | 37 |  | High side gate driver output. |
+| Exposed die pad | - |  | Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. Serves as GND pin for the low side gate drivers and for digital logic. Ensure low loop inductivity to bridge GND. |
 
 ## 3 Sample Circuits
 
@@ -329,13 +329,13 @@ The  gate-drive  current  and  MOSFET  gate  resistors  RG  (optional)  should  
 
 The  following  table  shall  serve  as  a  thumb  rule  for  programming  the  MOSFET  driver  current ( DRVSTRENGTH setting) and the selection of gate resistors:
 
-| MOSFET MILLER CHARGE VS. DRVSTRENGTH AND R G   | MOSFET MILLER CHARGE VS. DRVSTRENGTH AND R G   | MOSFET MILLER CHARGE VS. DRVSTRENGTH AND R G   |
-|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-| Miller Charge [nC] (typ.)                      | DRVSTRENGTH setting                            | Value of R G [Ω]                               |
-| <10                                            | 0 or 1                                         | ≤ 10 (recommended)                             |
-| 1 0… 20                                        | 0 to 2                                         | ≤ 5 (optional)                                 |
-| 2 0… 80                                        | 1 to 3                                         | ≤ 2.5 (optional)                               |
-| >80                                            | 3                                              | ≤ 1 (optional)                                 |
+| MOSFET MILLER CHARGE VS. DRVSTRENGTH AND R G | MOSFET MILLER CHARGE VS. DRVSTRENGTH AND R G | MOSFET MILLER CHARGE VS. DRVSTRENGTH AND R G |
+| - | - | - |
+| Miller Charge [nC] (typ.) | DRVSTRENGTH setting | Value of R G [Ω] |
+| <10 | 0 or 1 | ≤ 10 (recommended) |
+| 1 0… 20 | 0 to 2 | ≤ 5 (optional) |
+| 2 0… 80 | 1 to 3 | ≤ 2.5 (optional) |
+| >80 | 3 | ≤ 1 (optional) |
 
 The TMC6100 provides increased gate-off drive current to avoid bridge  cross-conduction induced by high dV/dt. This protection will be less efficient with gate resistors exceeding the values given in the table. For larger values of RG, a parallel diode may be required to ensure keeping the MOSFET safely off during switching events of the opposite MOSFET.
 
@@ -356,10 +356,10 @@ Figure 3.5 Slopes, Miller plateau and blank time (BMx=U V or W output)
 
 The following DRV\_CONF parameters allow adapting the driver to the MOSFET bridge:
 
-| Parameter     | Description                                                                                                                                                                                                                                                                                                                                                                                                                     | Setting   | Comment                                                                                      |
-|---------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|----------------------------------------------------------------------------------------------|
-| BBMCLKS       | Break-before-make time setting to ensure non- overlapping switching of high-side and low-side MOSFETs. Digital BBM time in clock cycles (typ. 42ns/CLK). BBMCLKS is used in combination with singleline =1. It is not applicable with individual LS and HS signals. Additionally, a minimum BBM time of 75ns is enforced by analog circuitry even with individual control signals. This prevents short-circuiting of the bridge | 0… 15     | time[ns]  42ns* BBMCLKS Ensure ~30% headroom Reset Default: OTP 1..4 4, when not programmed |
-| DRV_ STRENGTH | Selection of gate driver current. Adapts the gate driver current to the gate charge of the external MOSFETs.                                                                                                                                                                                                                                                                                                                    | 0…3       | Reset Default = 2 in SPI mode                                                                |
+| Parameter | Description | Setting | Comment |
+| - | - | - | - |
+| BBMCLKS | Break-before-make time setting to ensure non- overlapping switching of high-side and low-side MOSFETs. Digital BBM time in clock cycles (typ. 42ns/CLK). BBMCLKS is used in combination with singleline =1. It is not applicable with individual LS and HS signals. Additionally, a minimum BBM time of 75ns is enforced by analog circuitry even with individual control signals. This prevents short-circuiting of the bridge | 0… 15 | time[ns]  42ns* BBMCLKS Ensure ~30% headroom Reset Default: OTP 1..4 4, when not programmed |
+| DRV_ STRENGTH | Selection of gate driver current. Adapts the gate driver current to the gate charge of the external MOSFETs. | 0…3 | Reset Default = 2 in SPI mode |
 
 ## DRV\_CONF Parameters
 
@@ -445,8 +445,8 @@ Read and write functionality of the individual registers may differ.
 
 <!-- image -->
 
-| SPI DATAGRAM STRUCTURE   |
-|--------------------------|
+| SPI DATAGRAM STRUCTURE |
+| - |
 
 ## 4.1.1 Selection of Write / Read (WRITE\_notREAD)
 
@@ -458,10 +458,10 @@ Read data is transferred back to the master directly in the read access. Interna
 
 For a read access to the register ( GSTAT ) with the address 0x01, the address byte has to be set to 0x01. For a write access to the register ( GCONF ),  the  address byte has to be set to 0x80 + 0x00 = 0x80. For read access, the data bits don't care . So, one can set them to 0.
 
-| action                    | data sent to TMC6100   | data received from TMC6100   |
-|---------------------------|------------------------|------------------------------|
-| read GSTAT                | → 0x0100000000         |  AA & GSTAT                 |
-| write GCONF := 0x00000010 | → 0x8000000010         |  0x01 & unused              |
+| action | data sent to TMC6100 | data received from TMC6100 |
+| - | - | - |
+| read GSTAT | → 0x0100000000 |  AA & GSTAT |
+| write GCONF := 0x00000010 | → 0x8000000010 |  0x01 & unused |
 
 ## 4.1.2 Data Alignment
 
@@ -494,19 +494,19 @@ Hint
 
 Usually, this SPI timing is referred to as SPI MODE 3
 
-| SPI interface timing                             | AC-Characteristics clock period: t CLK   | AC-Characteristics clock period: t CLK                                         | AC-Characteristics clock period: t CLK   | AC-Characteristics clock period: t CLK   | AC-Characteristics clock period: t CLK   | AC-Characteristics clock period: t CLK   |
-|--------------------------------------------------|------------------------------------------|--------------------------------------------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|
-| Parameter                                        | Symbol                                   | Conditions                                                                     | Min                                      | Typ                                      | Max                                      | Unit                                     |
-| SCK valid before or after change of CSN          | t CC                                     |                                                                                | 10                                       |                                          |                                          | ns                                       |
-| CSN high time                                    | t CSH                                    | *) Min time is for synchronous CLK with SCK high one t CH before CSN high only | t CLK *)                                 | >2t CLK +10                              |                                          | ns                                       |
-| SCK low time                                     | t CL                                     | *) Min time is for synchronous CLK only                                        | t CLK *)                                 | >t CLK +10                               |                                          | ns                                       |
-| SCK high time                                    | t CH                                     | *) Min time is for synchronous CLK only                                        | t CLK *)                                 | >t CLK +10                               |                                          | ns                                       |
-| SCK frequency using internal clock               | f SCK                                    | assumes minimum OSC frequency                                                  |                                          |                                          | 3.5                                      | MHz                                      |
-| SCK frequency using external clock               | f SCK                                    | assumes synchronous CLK                                                        |                                          |                                          | f CLK /6                                 | MHz                                      |
-| SDI setup time before rising edge of SCK         | t DU                                     |                                                                                | 10                                       |                                          |                                          | ns                                       |
-| SDI hold time after rising edge of SCK           | t DH                                     |                                                                                | 10                                       |                                          |                                          | ns                                       |
-| Data out valid time after falling SCK clock edge | t DO                                     | no capacitive load on SDO                                                      |                                          |                                          | t CLK +10                                | ns                                       |
-| SDI, SCK and CSN filter delay time               | t FILT                                   | rising and falling edge                                                        | 12                                       | 20                                       | 30                                       | ns                                       |
+| SPI interface timing | AC-Characteristics clock period: t CLK | AC-Characteristics clock period: t CLK | AC-Characteristics clock period: t CLK | AC-Characteristics clock period: t CLK | AC-Characteristics clock period: t CLK | AC-Characteristics clock period: t CLK |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| SCK valid before or after change of CSN | t CC |  | 10 |  |  | ns |
+| CSN high time | t CSH | *) Min time is for synchronous CLK with SCK high one t CH before CSN high only | t CLK *) | >2t CLK +10 |  | ns |
+| SCK low time | t CL | *) Min time is for synchronous CLK only | t CLK *) | >t CLK +10 |  | ns |
+| SCK high time | t CH | *) Min time is for synchronous CLK only | t CLK *) | >t CLK +10 |  | ns |
+| SCK frequency using internal clock | f SCK | assumes minimum OSC frequency |  |  | 3.5 | MHz |
+| SCK frequency using external clock | f SCK | assumes synchronous CLK |  |  | f CLK /6 | MHz |
+| SDI setup time before rising edge of SCK | t DU |  | 10 |  |  | ns |
+| SDI hold time after rising edge of SCK | t DH |  | 10 |  |  | ns |
+| Data out valid time after falling SCK clock edge | t DO | no capacitive load on SDO |  |  | t CLK +10 | ns |
+| SDI, SCK and CSN filter delay time | t FILT | rising and falling edge | 12 | 20 | 30 | ns |
 
 ## 5 Register Mapping
 
@@ -517,122 +517,122 @@ This chapter gives an overview of the complete register set. Some of the registe
 - All registers become reset to 0 upon power up, unless otherwise noted.
 - Add 0x80 to the address Addr for a write access!
 
-| NOTATION OF HEXADECIMAL AND BINARY NUMBERS   | NOTATION OF HEXADECIMAL AND BINARY NUMBERS    |
-|----------------------------------------------|-----------------------------------------------|
-| 0x                                           | precedes a hexadecimal number, e.g. 0x04      |
-| %                                            | precedes a multi-bit binary number, e.g. %100 |
+| NOTATION OF HEXADECIMAL AND BINARY NUMBERS | NOTATION OF HEXADECIMAL AND BINARY NUMBERS |
+| - | - |
+| 0x | precedes a hexadecimal number, e.g. 0x04 |
+| % | precedes a multi-bit binary number, e.g. %100 |
 
-| NOTATION OF R/W FIELD   |                                |
-|-------------------------|--------------------------------|
-| R                       | Read only                      |
-| W                       | Write only                     |
-| R/W                     | Read- and writable register    |
-| R+WC                    | Clear upon write back with '1' |
+| NOTATION OF R/W FIELD |  |
+| - | - |
+| R | Read only |
+| W | Write only |
+| R/W | Read- and writable register |
+| R+WC | Clear upon write back with '1' |
 
 ## OVERVIEW REGISTER MAPPING
 
-| REGISTER                        | DESCRIPTION                                                                                                                             |
-|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------|
+| REGISTER | DESCRIPTION |
+| - | - |
 | General Configuration Registers | These registers contain - global configuration - global status flags - interface configuration - driver configuration - OTP programming |
 
 ## 5.1 General Configuration Registers
 
-| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)                                                                                                                                                            |
-|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R/W                                             | Addr                                            | n                                               | Register                                        | Description / bit names                                                                                                                                                                                  |
-|                                                 |                                                 |                                                 |                                                 | Bit GCONF - Global configuration flags                                                                                                                                                                   |
-|                                                 |                                                 |                                                 |                                                 | 1: Disable driver (Resets of short 1 singleline : Interface mode ( reset                                                                                                                                 |
-|                                                 |                                                 |                                                 |                                                 | condition) default = 1) 0: Individual signals L+H 1: H-Input is control signal, L-Input is Enable                                                                                                        |
-|                                                 |                                                 |                                                 |                                                 | 2 faultdirect 0: Fault output active when at least one bridge                                                                                                                                            |
-|                                                 |                                                 |                                                 |                                                 | is shut down continuously due to overcurrent or overtemperature 1: Fault output shows each protective action of the                                                                                      |
-| RW                                              |                                                 | 8                                               | GCONF                                           | overcurrent shutdown                                                                                                                                                                                     |
-|                                                 | 0x00                                            |                                                 |                                                 | 5:3 unused 6 1: Normal operation - set upon write access for                                                                                                                                             |
-|                                                 |                                                 |                                                 |                                                 | 7 test_mode 0: Normal operation 1: Enable analog test output on pin DRV_EN. BBM_CLKS [1..0] selects the function of DRV_EN: 0…2: T120, DAC, VDDH Attention: Not for user, set to 0 for normal operation! |
-|                                                 |                                                 |                                                 |                                                 | 31:8 unused Bit GSTAT - Global status flags                                                                                                                                                              |
-|                                                 |                                                 |                                                 |                                                 | Attention: Switch off the affected MOSFET by its HS/LS input to clear a pending short condition. Just resetting the flag will not switch it on again. 0 reset 1:                                         |
-|                                                 |                                                 |                                                 |                                                 | Indicates that the IC has been reset. All registers have been cleared to reset values. Attention: DRV_EN must be high to allow clearing reset 1 drv_otpw 1: Indicates, that the driver temperature has   |
-| R+ WC                                           | 0x01                                            | 15                                              | GSTAT                                           | exceeded overtemperature prewarning-level. No                                                                                                                                                            |
-|                                                 |                                                 |                                                 |                                                 | action is taken. This flag is latched. 2 drv_ot 1: Indicates, that the driver has been shut down due to overtemperature. This flag can only be                                                           |
-|                                                 |                                                 |                                                 |                                                 | ORed to STATUS output. 3 uv_cp 1: Indicates an undervoltage on the charge pump. The driver is disabled during undervoltage. This flag is latched for information. ORed to STATUS output.                 |
-|                                                 |                                                 |                                                 |                                                 | 4 shortdet_u 1: U short counter has triggered at least once.                                                                                                                                             |
+| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) |
+| - | - | - | - | - |
+| R/W | Addr | n | Register | Description / bit names |
+|  |  |  |  | Bit GCONF - Global configuration flags |
+|  |  |  |  | 1: Disable driver (Resets of short 1 singleline : Interface mode ( reset |
+|  |  |  |  | condition) default = 1) 0: Individual signals L+H 1: H-Input is control signal, L-Input is Enable |
+|  |  |  |  | 2 faultdirect 0: Fault output active when at least one bridge |
+|  |  |  |  | is shut down continuously due to overcurrent or overtemperature 1: Fault output shows each protective action of the |
+| RW |  | 8 | GCONF | overcurrent shutdown |
+|  | 0x00 |  |  | 5:3 unused 6 1: Normal operation - set upon write access for |
+|  |  |  |  | 7 test_mode 0: Normal operation 1: Enable analog test output on pin DRV_EN. BBM_CLKS [1..0] selects the function of DRV_EN: 0…2: T120, DAC, VDDH Attention: Not for user, set to 0 for normal operation! |
+|  |  |  |  | 31:8 unused Bit GSTAT - Global status flags |
+|  |  |  |  | Attention: Switch off the affected MOSFET by its HS/LS input to clear a pending short condition. Just resetting the flag will not switch it on again. 0 reset 1: |
+|  |  |  |  | Indicates that the IC has been reset. All registers have been cleared to reset values. Attention: DRV_EN must be high to allow clearing reset 1 drv_otpw 1: Indicates, that the driver temperature has |
+| R+ WC | 0x01 | 15 | GSTAT | exceeded overtemperature prewarning-level. No |
+|  |  |  |  | action is taken. This flag is latched. 2 drv_ot 1: Indicates, that the driver has been shut down due to overtemperature. This flag can only be |
+|  |  |  |  | ORed to STATUS output. 3 uv_cp 1: Indicates an undervoltage on the charge pump. The driver is disabled during undervoltage. This flag is latched for information. ORed to STATUS output. |
+|  |  |  |  | 4 shortdet_u 1: U short counter has triggered at least once. |
 
-| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)                                                                              |
-|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|
-| R/W                                             | Addr                                            | n                                               | Register                                        | Description / bit names                                                                                                    |
-|                                                 |                                                 |                                                 |                                                 | 5 s2gu 1: Short to GND detected on phase U. The driver becomes disabled until flag becomes cleared.                        |
-|                                                 |                                                 |                                                 |                                                 | ORed to STATUS output. 6 s2vsu 1: Short to VS detected on phase U. The driver becomes disabled until flag becomes cleared. |
-|                                                 |                                                 |                                                 |                                                 | 7 -                                                                                                                        |
-|                                                 |                                                 |                                                 |                                                 | 8 shortdet_v 1: V short counter has triggered at least                                                                     |
-|                                                 |                                                 |                                                 |                                                 | once. ORed to STATUS output. 9 s2gv                                                                                        |
-|                                                 |                                                 |                                                 |                                                 | 1: Short to GND detected on phase V. The driver becomes disabled until flag becomes cleared. ORed to STATUS output.        |
-|                                                 |                                                 |                                                 |                                                 | 1: Short to VS detected on phase V. The driver becomes disabled until flag becomes cleared. ORed to STATUS output.         |
-|                                                 |                                                 |                                                 |                                                 | 12                                                                                                                         |
-|                                                 |                                                 |                                                 |                                                 | shortdet_w 1: short counter has triggered at least once. ORed                                                              |
-|                                                 |                                                 |                                                 |                                                 | to STATUS output. 13 s2gw 1: Short to GND detected on phase W. The driver becomes disabled until flag becomes cleared.     |
-|                                                 |                                                 |                                                 |                                                 | 14 s2vsw                                                                                                                   |
-|                                                 |                                                 |                                                 |                                                 | Bit INPUT                                                                                                                  |
-|                                                 |                                                 |                                                 |                                                 | 0 UL                                                                                                                       |
-|                                                 |                                                 |                                                 |                                                 | 1 UH 2 VL                                                                                                                  |
-|                                                 |                                                 |                                                 |                                                 | 3 VH                                                                                                                       |
-|                                                 |                                                 | +                                               | IOIN                                            | 6 DRV_EN                                                                                                                   |
-| R                                               | 0x04                                            |                                                 |                                                 | 4 WL 5 WH                                                                                                                  |
-|                                                 |                                                 | 12                                              |                                                 |                                                                                                                            |
-|                                                 |                                                 | 8                                               |                                                 | 7 0                                                                                                                        |
-|                                                 |                                                 |                                                 |                                                 | 8 OTPW                                                                                                                     |
-|                                                 |                                                 |                                                 |                                                 | 9 OT136°C                                                                                                                  |
-|                                                 |                                                 |                                                 |                                                 | 10                                                                                                                         |
-|                                                 |                                                 |                                                 |                                                 | 11                                                                                                                         |
-|                                                 |                                                 |                                                 |                                                 | OT143°C OT150°C                                                                                                            |
-|                                                 |                                                 |                                                 |                                                 | 31.. VERSION : 0x10=first version of the IC                                                                                |
-| W                                               | 0x06                                            |                                                 | OTP_PROG                                        | Bit OTP_PROGRAM - OTP programming Write access programs OTP memory (one bit at a time),                                    |
+| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) |
+| - | - | - | - | - |
+| R/W | Addr | n | Register | Description / bit names |
+|  |  |  |  | 5 s2gu 1: Short to GND detected on phase U. The driver becomes disabled until flag becomes cleared. |
+|  |  |  |  | ORed to STATUS output. 6 s2vsu 1: Short to VS detected on phase U. The driver becomes disabled until flag becomes cleared. |
+|  |  |  |  | 7 - |
+|  |  |  |  | 8 shortdet_v 1: V short counter has triggered at least |
+|  |  |  |  | once. ORed to STATUS output. 9 s2gv |
+|  |  |  |  | 1: Short to GND detected on phase V. The driver becomes disabled until flag becomes cleared. ORed to STATUS output. |
+|  |  |  |  | 1: Short to VS detected on phase V. The driver becomes disabled until flag becomes cleared. ORed to STATUS output. |
+|  |  |  |  | 12 |
+|  |  |  |  | shortdet_w 1: short counter has triggered at least once. ORed |
+|  |  |  |  | to STATUS output. 13 s2gw 1: Short to GND detected on phase W. The driver becomes disabled until flag becomes cleared. |
+|  |  |  |  | 14 s2vsw |
+|  |  |  |  | Bit INPUT |
+|  |  |  |  | 0 UL |
+|  |  |  |  | 1 UH 2 VL |
+|  |  |  |  | 3 VH |
+|  |  | + | IOIN | 6 DRV_EN |
+| R | 0x04 |  |  | 4 WL 5 WH |
+|  |  | 12 |  |  |
+|  |  | 8 |  | 7 0 |
+|  |  |  |  | 8 OTPW |
+|  |  |  |  | 9 OT136°C |
+|  |  |  |  | 10 |
+|  |  |  |  | 11 |
+|  |  |  |  | OT143°C OT150°C |
+|  |  |  |  | 31.. VERSION : 0x10=first version of the IC |
+| W | 0x06 |  | OTP_PROG | Bit OTP_PROGRAM - OTP programming Write access programs OTP memory (one bit at a time), |
 
-| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)                                                                                                                                                                                                                                                                 |
-|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R/W                                             | Addr                                            | n                                               | Register                                        | Description / bit names                                                                                                                                                                                                                                                                                       |
-|                                                 |                                                 |                                                 |                                                 | Read access refreshes read data from OTP after a write 2..0 OTPBIT Selection of OTP bit to be programmed to the selected                                                                                                                                                                                      |
-|                                                 |                                                 |                                                 |                                                 | byte location (n=0..7: programs bit n to a logic 1) 5..4 OTPBYTE                                                                                                                                                                                                                                              |
-|                                                 |                                                 |                                                 |                                                 | 15..8 OTPMAGIC Set to 0xbd to enable programming. A                                                                                                                                                                                                                                                           |
-|                                                 |                                                 |                                                 |                                                 | Set to 00 programming time of minimum 10ms per bit is recommended (check                                                                                                                                                                                                                                      |
-| R                                               | 0x07                                            |                                                 | OTP_READ                                        | by reading OTP_READ ). Bit OTP_READ (Access to OTP memory result and update) See table 5.1.1!                                                                                                                                                                                                                 |
-|                                                 |                                                 |                                                 |                                                 | 7..0 OTP0 byte 0 read data                                                                                                                                                                                                                                                                                    |
-| RW                                              | 0x08                                            | 5                                               | FACTORY_ CONF                                   | 4..0 FCLKTRIM ( Reset default: OTP ) 0…31: Lowest to highest clock frequency. Check at charge pump output. The frequency span is not guaranteed, but it is tested, that tuning to 12MHz internal clock is possible. The devices come preset to 12MHz clock frequency by OTP programming. (Reset Default: OTP) |
-|                                                 |                                                 |                                                 |                                                 | Bit SHORT_CONF                                                                                                                                                                                                                                                                                                |
-|                                                 |                                                 |                                                 |                                                 | 3..0 S2VS_LEVEL : Short to VS detector level for lowside FETs. Checks for voltage drop in LS MOSFET and bottom shunt resistor. 1 (highest sensitivity) … 15 (lowest sensitivity) (Reset Default: OTP 6 or 12) 11..8 S2G_LEVEL : Short to GND detector level for highside FETs.                                |
-|                                                 |                                                 |                                                 |                                                 | Checks for voltage drop on high side MOSFET 2 (highest sensitivity) … 15 (lowest sensitivity) Hint: Use high setting. Tune S2VS level for more sensitive overcurrent detection. (Reset Default: OTP 6 or 12)                                                                                                  |
-| RW                                              | 0x09                                            | 31                                              | SHORT_ CONF                                     | 17..16 SHORTFILTER : Spike filtering bandwidth for short detection 0 (lowest, 100ns), 1 (1µs), 2 (2µs) 3 (3µs)                                                                                                                                                                                                |
-|                                                 |                                                 |                                                 |                                                 | Hint: Increase value if erroneous short detection occurs. (Reset Default = %01) 20 shortdelay : Short detection delay 0=750ns: normal, 1=1500ns: high The short detection delay shall cover the bridge                                                                                                        |
-|                                                 |                                                 |                                                 |                                                 | switching time. 0 will work for most applications. (Reset Default = 0) 25..24 RETRY : Number of retries for short detection 0: Half bridge disabled after first short detection                                                                                                                               |
-|                                                 |                                                 |                                                 |                                                 | 1..3: Half bridge re-enabled in next chopper cycles 1 time to 3 times. With retry, the short-counter is decreased once each 256 chopper cycles per coil, unless the upper limit has been reached.                                                                                                             |
+| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) |
+| - | - | - | - | - |
+| R/W | Addr | n | Register | Description / bit names |
+|  |  |  |  | Read access refreshes read data from OTP after a write 2..0 OTPBIT Selection of OTP bit to be programmed to the selected |
+|  |  |  |  | byte location (n=0..7: programs bit n to a logic 1) 5..4 OTPBYTE |
+|  |  |  |  | 15..8 OTPMAGIC Set to 0xbd to enable programming. A |
+|  |  |  |  | Set to 00 programming time of minimum 10ms per bit is recommended (check |
+| R | 0x07 |  | OTP_READ | by reading OTP_READ ). Bit OTP_READ (Access to OTP memory result and update) See table 5.1.1! |
+|  |  |  |  | 7..0 OTP0 byte 0 read data |
+| RW | 0x08 | 5 | FACTORY_ CONF | 4..0 FCLKTRIM ( Reset default: OTP ) 0…31: Lowest to highest clock frequency. Check at charge pump output. The frequency span is not guaranteed, but it is tested, that tuning to 12MHz internal clock is possible. The devices come preset to 12MHz clock frequency by OTP programming. (Reset Default: OTP) |
+|  |  |  |  | Bit SHORT_CONF |
+|  |  |  |  | 3..0 S2VS_LEVEL : Short to VS detector level for lowside FETs. Checks for voltage drop in LS MOSFET and bottom shunt resistor. 1 (highest sensitivity) … 15 (lowest sensitivity) (Reset Default: OTP 6 or 12) 11..8 S2G_LEVEL : Short to GND detector level for highside FETs. |
+|  |  |  |  | Checks for voltage drop on high side MOSFET 2 (highest sensitivity) … 15 (lowest sensitivity) Hint: Use high setting. Tune S2VS level for more sensitive overcurrent detection. (Reset Default: OTP 6 or 12) |
+| RW | 0x09 | 31 | SHORT_ CONF | 17..16 SHORTFILTER : Spike filtering bandwidth for short detection 0 (lowest, 100ns), 1 (1µs), 2 (2µs) 3 (3µs) |
+|  |  |  |  | Hint: Increase value if erroneous short detection occurs. (Reset Default = %01) 20 shortdelay : Short detection delay 0=750ns: normal, 1=1500ns: high The short detection delay shall cover the bridge |
+|  |  |  |  | switching time. 0 will work for most applications. (Reset Default = 0) 25..24 RETRY : Number of retries for short detection 0: Half bridge disabled after first short detection |
+|  |  |  |  | 1..3: Half bridge re-enabled in next chopper cycles 1 time to 3 times. With retry, the short-counter is decreased once each 256 chopper cycles per coil, unless the upper limit has been reached. |
 
-| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)   | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F)                                                                                                                                                                                                                                      |
-|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R/W                                             | Addr                                            | n                                               | Register                                        | Description / bit names                                                                                                                                                                                                                                                            |
-|                                                 |                                                 |                                                 |                                                 | 28 protect_parallel 0: Only the detected half bridge driver becomes shut down upon final short detection 1: All half bridge drivers become shut down upon                                                                                                                          |
-|                                                 |                                                 |                                                 |                                                 | (Reset Default = 1) 29 disable_S2G 0: Short to GND (HS) protection enabled 1: No short to GND protection                                                                                                                                                                           |
-|                                                 |                                                 |                                                 |                                                 | (Reset Default = 0) 30 disable_S2VS 0: Short to VS (LS) protection enabled 1: No short to VS protection (Reset Default = 0)                                                                                                                                                        |
-|                                                 |                                                 |                                                 |                                                 | Bit                                                                                                                                                                                                                                                                                |
-|                                                 |                                                 |                                                 |                                                 | DRV_CONF 4..0 BBMCLKS : 0..15: Digital BBM time in clock cycles (typ. 42ns/CLK). BBMCLKS is used in combination with singleline =1. It is not applicable with individual LS and HS signals. (Reset Default: OTP 1..4)                                                              |
-|                                                 |                                                 |                                                 |                                                 | 15:5                                                                                                                                                                                                                                                                               |
-|                                                 |                                                 |                                                 |                                                 | unused 17..16 OTSELECT : Selection of over temperature level for bridge disable, switch on after cool down to 120°C / OTPW level. 00: 150°C ( default ) 01: 143°C                                                                                                                  |
-| RW                                              | 0x0A                                            | 20                                              | DRV_CONF                                        | 10: 136°C 11: 120°C (not recommended, no hysteresis) Hint: Adapt overtemperature threshold as required to protect the MOSFETs or other components on the PCB. (Reset Default = %00)                                                                                                |
-|                                                 |                                                 |                                                 |                                                 | 19..18 DRVSTRENGTH : Selection of gate driver current. Adapts the gate driver current to the gate charge of the external MOSFETs. 00: weak 01: weak+TC (medium above OTPW level) 10: medium 11: strong Hint: Choose the lowest setting giving slopes <100ns. (Reset Default = %10) |
-|                                                 |                                                 |                                                 |                                                 | 31:20 unused                                                                                                                                                                                                                                                                       |
+| GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) | GENERAL CONFIGURATION REGISTERS (0X 00…0 X0F) |
+| - | - | - | - | - |
+| R/W | Addr | n | Register | Description / bit names |
+|  |  |  |  | 28 protect_parallel 0: Only the detected half bridge driver becomes shut down upon final short detection 1: All half bridge drivers become shut down upon |
+|  |  |  |  | (Reset Default = 1) 29 disable_S2G 0: Short to GND (HS) protection enabled 1: No short to GND protection |
+|  |  |  |  | (Reset Default = 0) 30 disable_S2VS 0: Short to VS (LS) protection enabled 1: No short to VS protection (Reset Default = 0) |
+|  |  |  |  | Bit |
+|  |  |  |  | DRV_CONF 4..0 BBMCLKS : 0..15: Digital BBM time in clock cycles (typ. 42ns/CLK). BBMCLKS is used in combination with singleline =1. It is not applicable with individual LS and HS signals. (Reset Default: OTP 1..4) |
+|  |  |  |  | 15:5 |
+|  |  |  |  | unused 17..16 OTSELECT : Selection of over temperature level for bridge disable, switch on after cool down to 120°C / OTPW level. 00: 150°C ( default ) 01: 143°C |
+| RW | 0x0A | 20 | DRV_CONF | 10: 136°C 11: 120°C (not recommended, no hysteresis) Hint: Adapt overtemperature threshold as required to protect the MOSFETs or other components on the PCB. (Reset Default = %00) |
+|  |  |  |  | 19..18 DRVSTRENGTH : Selection of gate driver current. Adapts the gate driver current to the gate charge of the external MOSFETs. 00: weak 01: weak+TC (medium above OTPW level) 10: medium 11: strong Hint: Choose the lowest setting giving slopes <100ns. (Reset Default = %10) |
+|  |  |  |  | 31:20 unused |
 
 ## 5.1.1 OTP\_READ -OTP configuration memory
 
 The OTP memory holds power up defaults for certain registers. All OTP memory bits are cleared to 0 by default. Programming only can set bits, clearing bits is not possible. Factory tuning of the clock frequency affects otp0.0 to otp0.4 . The state of these bits therefore may differ between individual ICs.
 
-| 0X05: OTP_READ - OTP MEMORY MAP   | 0X05: OTP_READ - OTP MEMORY MAP   | 0X05: OTP_READ - OTP MEMORY MAP   | 0X05: OTP_READ - OTP MEMORY MAP                                                                                                                                                                                                                              |
-|-----------------------------------|-----------------------------------|-----------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bit                               | Name                              | Function                          | Comment                                                                                                                                                                                                                                                      |
-| 7                                 | otp0.7                            | otp_BBM                           | Reset default for BBM 0: 4 clocks 1: 1 clocks 2: 2 clocks 3: 3 clocks                                                                                                                                                                                        |
-| 6                                 | otp0.6                            | otp_BBM                           | Reset default for BBM 0: 4 clocks 1: 1 clocks 2: 2 clocks 3: 3 clocks                                                                                                                                                                                        |
-| 5                                 | otp0.5                            | otp_S2_LEVEL                      | Reset default for Short detection Levels : 0: S2G_LEVEL = S2VS_LEVEL = 6 1: S2G_LEVEL = S2VS_LEVEL = 12                                                                                                                                                      |
-| 4                                 | otp0.4                            | OTP_FCLKTRIM                      | Reset default for FCLKTRIM 0: lowest frequency setting 31: highest frequency setting Attention: This value is pre-programmed by factory clock trimming to the default clock frequency of 24MHz and differs between individual ICs! It should not be altered. |
-| 3                                 | otp0.3                            | OTP_FCLKTRIM                      | Reset default for FCLKTRIM 0: lowest frequency setting 31: highest frequency setting Attention: This value is pre-programmed by factory clock trimming to the default clock frequency of 24MHz and differs between individual ICs! It should not be altered. |
-| 2                                 | otp0.2                            | OTP_FCLKTRIM                      | Reset default for FCLKTRIM 0: lowest frequency setting 31: highest frequency setting Attention: This value is pre-programmed by factory clock trimming to the default clock frequency of 24MHz and differs between individual ICs! It should not be altered. |
-| 1                                 | otp0.1                            | OTP_FCLKTRIM                      | Reset default for FCLKTRIM 0: lowest frequency setting 31: highest frequency setting Attention: This value is pre-programmed by factory clock trimming to the default clock frequency of 24MHz and differs between individual ICs! It should not be altered. |
-| 0                                 | otp0.0                            | OTP_FCLKTRIM                      | Reset default for FCLKTRIM 0: lowest frequency setting 31: highest frequency setting Attention: This value is pre-programmed by factory clock trimming to the default clock frequency of 24MHz and differs between individual ICs! It should not be altered. |
+| 0X05: OTP_READ - OTP MEMORY MAP | 0X05: OTP_READ - OTP MEMORY MAP | 0X05: OTP_READ - OTP MEMORY MAP | 0X05: OTP_READ - OTP MEMORY MAP |
+| - | - | - | - |
+| Bit | Name | Function | Comment |
+| 7 | otp0.7 | otp_BBM | Reset default for BBM 0: 4 clocks 1: 1 clocks 2: 2 clocks 3: 3 clocks |
+| 6 | otp0.6 | otp_BBM | Reset default for BBM 0: 4 clocks 1: 1 clocks 2: 2 clocks 3: 3 clocks |
+| 5 | otp0.5 | otp_S2_LEVEL | Reset default for Short detection Levels : 0: S2G_LEVEL = S2VS_LEVEL = 6 1: S2G_LEVEL = S2VS_LEVEL = 12 |
+| 4 | otp0.4 | OTP_FCLKTRIM | Reset default for FCLKTRIM 0: lowest frequency setting 31: highest frequency setting Attention: This value is pre-programmed by factory clock trimming to the default clock frequency of 24MHz and differs between individual ICs! It should not be altered. |
+| 3 | otp0.3 | OTP_FCLKTRIM | Reset default for FCLKTRIM 0: lowest frequency setting 31: highest frequency setting Attention: This value is pre-programmed by factory clock trimming to the default clock frequency of 24MHz and differs between individual ICs! It should not be altered. |
+| 2 | otp0.2 | OTP_FCLKTRIM | Reset default for FCLKTRIM 0: lowest frequency setting 31: highest frequency setting Attention: This value is pre-programmed by factory clock trimming to the default clock frequency of 24MHz and differs between individual ICs! It should not be altered. |
+| 1 | otp0.1 | OTP_FCLKTRIM | Reset default for FCLKTRIM 0: lowest frequency setting 31: highest frequency setting Attention: This value is pre-programmed by factory clock trimming to the default clock frequency of 24MHz and differs between individual ICs! It should not be altered. |
+| 0 | otp0.0 | OTP_FCLKTRIM | Reset default for FCLKTRIM 0: lowest frequency setting 31: highest frequency setting Attention: This value is pre-programmed by factory clock trimming to the default clock frequency of 24MHz and differs between individual ICs! It should not be altered. |
 
 ## 6 Diagnostics and Protection
 
@@ -648,16 +648,16 @@ After triggering the overtemperature sensor ( ot flag), the driver remains switc
 
 The  TMC6100  protects  the  MOSFET  power  stages  against  a  short  circuit  or  overload  condition  by monitoring the voltage drop in the high-side MOSFETs, as well as the voltage drop in the low-side MOSFETs (Figure 6.1). A programmable short detection delay ( shortdelay ) allows adjusting the detector to work with very slow switching slopes. Additionally, the short detector allows filtering of the signal. This  helps  to  prevent  spurious  triggering  caused  by  effects  of  PCB  layout,  or  long,  adjacent  motor cables  ( SHORTFILTER ).  All  control  bits  are  available  via  register SHORT\_CONF .  Additionally,  the  short detection is protected against single events, e.g., caused by ESD discharges, by retrying up to three times before switching off the motor continuously (program in SHORT\_CONF.RETRY ).
 
-| Parameter       | Description                                                                                                                                                                      | Setting   | Comment                                                                       |
-|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|-------------------------------------------------------------------------------|
-| S2VS_LEVEL      | Short or overcurrent detector level for lowside FETs. Checks for voltage drop in LS MOSFET and optional bottom shunt sense resistor. Hint: May be tuned for sensitive detection. | 4…15      | 1 (highest sensitivity) … 15 (lowest sensitivity) (Reset Default: OTP 6 / 12) |
-| S2G_LEVEL       | Short to GND detector level for highside FETs. Checks for voltage drop on high side MOSFET. Hint: Use high setting to avoid false detection.                                     | 2…15      | 2 (highest sensitivity) … 15 (lowest sensitivity) (Reset Default: OTP 6 / 12) |
-| SHORT_ FILTER   | Spike filtering bandwidth for short detection Hint: Increase value if erroneous short detection occurs.                                                                          | 0 …3      | 0 (lowest, 100ns), 1 (1µs) ( Reset Default ), 2 (2µs), 3 (3µs)                |
-| RETRY           | Number of retries after short detection until permanent brigde shutdown                                                                                                          | 0…3       | (Reset Default = 3)                                                           |
-| shortdelay      | shortdelay : Short detection delay The delay shall cover the bridge switching time.                                                                                              | 0/1       | 0=750ns: normal, 1=1500ns: high                                               |
-| disable_S2VS    | 1: Disable short to VS protection.                                                                                                                                               | 0/1       | Leave detection enabled for normal use (0).                                   |
-| disable_S2G     | 1: Disable short to GND protection.                                                                                                                                              | 0/1       | Leave detection enabled for normal use (0).                                   |
-| protectparallel | 0: Individual half bridge protection 1: Disable all bridges upon single half bridge short condition                                                                              | 0/1       | (Reset Default = 1)                                                           |
+| Parameter | Description | Setting | Comment |
+| - | - | - | - |
+| S2VS_LEVEL | Short or overcurrent detector level for lowside FETs. Checks for voltage drop in LS MOSFET and optional bottom shunt sense resistor. Hint: May be tuned for sensitive detection. | 4…15 | 1 (highest sensitivity) … 15 (lowest sensitivity) (Reset Default: OTP 6 / 12) |
+| S2G_LEVEL | Short to GND detector level for highside FETs. Checks for voltage drop on high side MOSFET. Hint: Use high setting to avoid false detection. | 2…15 | 2 (highest sensitivity) … 15 (lowest sensitivity) (Reset Default: OTP 6 / 12) |
+| SHORT_ FILTER | Spike filtering bandwidth for short detection Hint: Increase value if erroneous short detection occurs. | 0 …3 | 0 (lowest, 100ns), 1 (1µs) ( Reset Default ), 2 (2µs), 3 (3µs) |
+| RETRY | Number of retries after short detection until permanent brigde shutdown | 0…3 | (Reset Default = 3) |
+| shortdelay | shortdelay : Short detection delay The delay shall cover the bridge switching time. | 0/1 | 0=750ns: normal, 1=1500ns: high |
+| disable_S2VS | 1: Disable short to VS protection. | 0/1 | Leave detection enabled for normal use (0). |
+| disable_S2G | 1: Disable short to GND protection. | 0/1 | Leave detection enabled for normal use (0). |
+| protectparallel | 0: Individual half bridge protection 1: Disable all bridges upon single half bridge short condition | 0/1 | (Reset Default = 1) |
 
 Figure 6.1 Short detection (U, V or W output)
 
@@ -707,134 +707,134 @@ A higher frequency allows more precise BBM timing and faster SPI operation. A lo
 
 The maximum ratings may not be exceeded under any circumstances. Operating the circuit at or near more  than  one  maximum  rating  at  a  time  for  extended  periods  shall  be  avoided  by  application design.
 
-| Parameter                                                                                               | Symbol       | Min   | Max        | Unit   |
-|---------------------------------------------------------------------------------------------------------|--------------|-------|------------|--------|
-| Supply voltage operating with inductive load                                                            | V VS , V VSA | -0.5  | 65         | V      |
-| Supply and bridge voltage short time peak (limited by peak voltage on charge pump output and Cxx pins*) | V VSMAX      |       | 70         | V      |
-| VSA supply voltage                                                                                      | V VSAMAX     | -0.5  | 65         | V      |
-| Peak voltages on Cxx bootstrap pins and VCP                                                             | V CxCP       |       | 85         | V      |
-| Supply voltage V12                                                                                      | V 12VOUT     | -0.5  | 15         | V      |
-| Peak voltages on U/V/W pins (due to stray inductivity)                                                  | V X          | -6    | V VS +6    | V      |
-| Peak voltages on Cxx bootstrap pins relative to BM                                                      | V Cxx        | -0.5  | 16         | V      |
-| I/O supply voltage                                                                                      | V VIO        | -0.5  | 5.5        | V      |
-| Supply voltage (5VOUT)                                                                                  | V 5VOUT      | -0.5  | 5.5        | V      |
-| Logic input voltage                                                                                     | V I          | -0.5  | V VIO +0.5 | V      |
-| Maximum current to / from digital pins and low voltage I/Os (short time peak current)                   | I IO         |       | +/-500     | mA     |
-| 5V regulator output current (internal plus external load)                                               | I 5VOUT      |       | 30         | mA     |
-| 5V regulator continuous power dissipation (V VSA -5V) * I 5VOUT                                         | P 5VOUT      |       | 1          | W      |
-| 12V regulator output current (internal plus external load)                                              | I 12VOUT     |       | 20         | mA     |
-| 12V regulator continuous power dissipation (V VM -5V) * I 5VOUT                                         | P 12VOUT     |       | 0.5        | W      |
-| Junction temperature                                                                                    | T J          | -50   | 150        | °C     |
-| Storage temperature                                                                                     | T STG        | -55   | 150        | °C     |
-| ESD-Protection for interface pins (Human body model, HBM)                                               | V ESDAP      |       | 4          | kV     |
-| ESD-Protection for handling (Human body model, HBM)                                                     | V ESD        |       | 1          | kV     |
+| Parameter | Symbol | Min | Max | Unit |
+| - | - | - | - | - |
+| Supply voltage operating with inductive load | V VS , V VSA | -0.5 | 65 | V |
+| Supply and bridge voltage short time peak (limited by peak voltage on charge pump output and Cxx pins*) | V VSMAX |  | 70 | V |
+| VSA supply voltage | V VSAMAX | -0.5 | 65 | V |
+| Peak voltages on Cxx bootstrap pins and VCP | V CxCP |  | 85 | V |
+| Supply voltage V12 | V 12VOUT | -0.5 | 15 | V |
+| Peak voltages on U/V/W pins (due to stray inductivity) | V X | -6 | V VS +6 | V |
+| Peak voltages on Cxx bootstrap pins relative to BM | V Cxx | -0.5 | 16 | V |
+| I/O supply voltage | V VIO | -0.5 | 5.5 | V |
+| Supply voltage (5VOUT) | V 5VOUT | -0.5 | 5.5 | V |
+| Logic input voltage | V I | -0.5 | V VIO +0.5 | V |
+| Maximum current to / from digital pins and low voltage I/Os (short time peak current) | I IO |  | +/-500 | mA |
+| 5V regulator output current (internal plus external load) | I 5VOUT |  | 30 | mA |
+| 5V regulator continuous power dissipation (V VSA -5V) * I 5VOUT | P 5VOUT |  | 1 | W |
+| 12V regulator output current (internal plus external load) | I 12VOUT |  | 20 | mA |
+| 12V regulator continuous power dissipation (V VM -5V) * I 5VOUT | P 12VOUT |  | 0.5 | W |
+| Junction temperature | T J | -50 | 150 | °C |
+| Storage temperature | T STG | -55 | 150 | °C |
+| ESD-Protection for interface pins (Human body model, HBM) | V ESDAP |  | 4 | kV |
+| ESD-Protection for handling (Human body model, HBM) | V ESD |  | 1 | kV |
 
 ## 10 Electrical Characteristics
 
 ## 10.1 Operational Range
 
-| Parameter                                                                                                                                             | Symbol           |   Min | Max   | Unit   |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|-------|-------|--------|
-| Junction temperature                                                                                                                                  | T J              |   -40 | 125   | °C     |
-| Supply voltage for motor and bridge                                                                                                                   | V VS             |    10 | 60    | V      |
-| Supply voltage VSA                                                                                                                                    | V VSA            |    10 | 60    | V      |
-| Supply voltage for VSA and 12OUT (internal gate voltage regulator bridged)                                                                            | V 12VOUT , V VSA |    10 | 13    | V      |
-| Lower Supply voltage (reduced spec, short to GND protection not functional), lower limit depending on MOSFETs gate threshold voltage and load current | V VS             |     8 |       | V      |
-| I/O supply voltage                                                                                                                                    | V VIO            |     3 | 5.25  | V      |
+| Parameter | Symbol | Min | Max | Unit |
+| - | - | - | - | - |
+| Junction temperature | T J | -40 | 125 | °C |
+| Supply voltage for motor and bridge | V VS | 10 | 60 | V |
+| Supply voltage VSA | V VSA | 10 | 60 | V |
+| Supply voltage for VSA and 12OUT (internal gate voltage regulator bridged) | V 12VOUT , V VSA | 10 | 13 | V |
+| Lower Supply voltage (reduced spec, short to GND protection not functional), lower limit depending on MOSFETs gate threshold voltage and load current | V VS | 8 |  | V |
+| I/O supply voltage | V VIO | 3 | 5.25 | V |
 
 ## 10.2 DC and Timing Characteristics
 
 DC characteristics contain the spread of values guaranteed within the specified supply voltage range unless otherwise specified. Typical values represent the average value of all parts measured at +25°C. Temperature variation also causes stray to some values. A device with typical values will not leave Min/Max range within the full temperature range.
 
-| Power Supply Current                                   | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V                                         | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   |
-|--------------------------------------------------------|-------------------------------------------|---------------------------------------------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|
-| Parameter                                              | Symbol                                    | Conditions                                                                      | Min                                       | Typ                                       | Max                                       | Unit                                      |
-| Total supply current, driver disabled I VS + I VSA     | I S                                       | internal clock                                                                  |                                           | 10                                        | 15                                        | mA                                        |
-| VSA supply current (VS and VSA separated)              | I VSA                                     | f CLK =24MHz / internal clock, driver disabled GCONF.6='1'                      |                                           | 7                                         |                                           | mA                                        |
-| Internal current consumption from 5V supply on VCC pin | I VCC                                     | f CLK =24MHz / internal clock, driver disabled GCONF.6='1'                      |                                           | 5                                         |                                           | mA                                        |
-| IO supply current (typ. at 5V)                         | I VIO                                     | no load on outputs, inputs at V IO or GND Excludes pullup / pull-down resistors |                                           | 15                                        | 30                                        | µA                                        |
+| Power Supply Current | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Total supply current, driver disabled I VS + I VSA | I S | internal clock |  | 10 | 15 | mA |
+| VSA supply current (VS and VSA separated) | I VSA | f CLK =24MHz / internal clock, driver disabled GCONF.6='1' |  | 7 |  | mA |
+| Internal current consumption from 5V supply on VCC pin | I VCC | f CLK =24MHz / internal clock, driver disabled GCONF.6='1' |  | 5 |  | mA |
+| IO supply current (typ. at 5V) | I VIO | no load on outputs, inputs at V IO or GND Excludes pullup / pull-down resistors |  | 15 | 30 | µA |
 
-| Motor Driver                                                                        | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C   | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C   | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C   | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C   | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C   | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C   |
-|-------------------------------------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|
-| Parameter                                                                           | Symbol                                                 | Conditions                                             | Min                                                    | Typ                                                    | Max                                                    | Unit                                                   |
-| RDS ON low-side off driver                                                          | R ONL                                                  | Gate off                                               |                                                        | 1.0                                                    | 1.6                                                    | Ω                                                      |
-| RDS ON high-side off driver                                                         | R ONH                                                  | Gate off                                               |                                                        | 1.3                                                    | 2.0                                                    | Ω                                                      |
-| Gate drive current low side MOSFET turning on at 2V V GS                            | I SLPON0                                               | DRIVESTRENGTH =0                                       |                                                        | 400                                                    |                                                        | mA                                                     |
-| Gate drive current low side MOSFET turning on at 2V V GS                            | I SLPON2                                               | DRIVESTRENGTH =2                                       |                                                        | 800                                                    |                                                        | mA                                                     |
-| Gate drive current low side MOSFET turning on at 2V V GS                            | I SLPON3                                               | DRIVESTRENGTH =3                                       |                                                        | 1200                                                   |                                                        | mA                                                     |
-| Gate drive current high side MOSFET turning on at 2V V GS                           | I SLPON0                                               | DRIVESTRENGTH =0                                       |                                                        | 400                                                    |                                                        | mA                                                     |
-| Gate drive current high side MOSFET turning on at 2V V GS                           | I SLPON2                                               | DRIVESTRENGTH =2                                       |                                                        | 800                                                    |                                                        | mA                                                     |
-| Gate drive current high side MOSFET turning on at 2V V GS                           | I SLPON3                                               | DRIVESTRENGTH =3                                       |                                                        | 1200                                                   |                                                        | mA                                                     |
-| Gate drive current low side MOSFET turning off at 4V V GS                           | I SLPOFF0                                              | DRIVESTRENGTH =0                                       |                                                        | 600                                                    |                                                        | mA                                                     |
-| Gate drive current low side MOSFET turning off at 4V V GS                           | I SLPOFF2                                              | DRIVESTRENGTH =2                                       |                                                        | 1200                                                   |                                                        | mA                                                     |
-| Gate drive current low side MOSFET turning off at 4V V GS                           | I SLPOFF3                                              | DRIVESTRENGTH =3                                       |                                                        | 1800                                                   |                                                        | mA                                                     |
-| Gate drive current high side MOSFET turning on at 4V V GS                           | I SLPOFF0                                              | DRIVESTRENGTH =0                                       |                                                        | 600                                                    |                                                        | mA                                                     |
-| Gate drive current high side MOSFET turning on at 4V V GS                           | I SLPOFF2                                              | DRIVESTRENGTH =2                                       |                                                        | 1200                                                   |                                                        | mA                                                     |
-| Gate drive current high side MOSFET turning on at 4V V GS                           | I SLPOFFN3                                             | DRIVESTRENGTH =3                                       |                                                        | 1800                                                   |                                                        | mA                                                     |
-| Minimum effective BBM time enforced in individual or single line mode               | t BBM0                                                 | Individual LS and HS signals ( singleline =0)          | 30                                                     | 50                                                     | 70                                                     | ns                                                     |
-| Reaction delay time LS/HS input signal change to start of gate driver output change | t DLY                                                  | Individual LS and HS signals ( singleline =0)          | 65                                                     | 85                                                     | 110                                                    | ns                                                     |
-| Matching difference of gate driver reaction delay times                             | t DLYMATCH                                             | Individual LS and HS signals ( singleline =0)          |                                                        |                                                        | 10                                                     | ns                                                     |
+| Motor Driver | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C | DC- and Timing-Characteristics V VS = 24.0V; Tj=50°C |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| RDS ON low-side off driver | R ONL | Gate off |  | 1.0 | 1.6 | Ω |
+| RDS ON high-side off driver | R ONH | Gate off |  | 1.3 | 2.0 | Ω |
+| Gate drive current low side MOSFET turning on at 2V V GS | I SLPON0 | DRIVESTRENGTH =0 |  | 400 |  | mA |
+| Gate drive current low side MOSFET turning on at 2V V GS | I SLPON2 | DRIVESTRENGTH =2 |  | 800 |  | mA |
+| Gate drive current low side MOSFET turning on at 2V V GS | I SLPON3 | DRIVESTRENGTH =3 |  | 1200 |  | mA |
+| Gate drive current high side MOSFET turning on at 2V V GS | I SLPON0 | DRIVESTRENGTH =0 |  | 400 |  | mA |
+| Gate drive current high side MOSFET turning on at 2V V GS | I SLPON2 | DRIVESTRENGTH =2 |  | 800 |  | mA |
+| Gate drive current high side MOSFET turning on at 2V V GS | I SLPON3 | DRIVESTRENGTH =3 |  | 1200 |  | mA |
+| Gate drive current low side MOSFET turning off at 4V V GS | I SLPOFF0 | DRIVESTRENGTH =0 |  | 600 |  | mA |
+| Gate drive current low side MOSFET turning off at 4V V GS | I SLPOFF2 | DRIVESTRENGTH =2 |  | 1200 |  | mA |
+| Gate drive current low side MOSFET turning off at 4V V GS | I SLPOFF3 | DRIVESTRENGTH =3 |  | 1800 |  | mA |
+| Gate drive current high side MOSFET turning on at 4V V GS | I SLPOFF0 | DRIVESTRENGTH =0 |  | 600 |  | mA |
+| Gate drive current high side MOSFET turning on at 4V V GS | I SLPOFF2 | DRIVESTRENGTH =2 |  | 1200 |  | mA |
+| Gate drive current high side MOSFET turning on at 4V V GS | I SLPOFFN3 | DRIVESTRENGTH =3 |  | 1800 |  | mA |
+| Minimum effective BBM time enforced in individual or single line mode | t BBM0 | Individual LS and HS signals ( singleline =0) | 30 | 50 | 70 | ns |
+| Reaction delay time LS/HS input signal change to start of gate driver output change | t DLY | Individual LS and HS signals ( singleline =0) | 65 | 85 | 110 | ns |
+| Matching difference of gate driver reaction delay times | t DLYMATCH | Individual LS and HS signals ( singleline =0) |  |  | 10 | ns |
 
-| Charge Pump                                              | DC-Characteristics   | DC-Characteristics                          | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   |
-|----------------------------------------------------------|----------------------|---------------------------------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                                                | Symbol               | Conditions                                  | Min                  | Typ                  | Max                  | Unit                 |
-| Charge pump output voltage                               | V VCP -V VS          | operating                                   | V 12VOUT - 2         | V 12VOUT - 1         |                      | V                    |
-| Charge pump voltage threshold for undervoltage detection | V VCP -V VS          | rising, using internal 5V regulator voltage | 4.5                  | 5.5                  | 6.5                  | V                    |
-| Charge pump frequency                                    | f CP                 |                                             |                      | 1/32 f CLKOSC        |                      |                      |
+| Charge Pump | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Charge pump output voltage | V VCP -V VS | operating | V 12VOUT - 2 | V 12VOUT - 1 |  | V |
+| Charge pump voltage threshold for undervoltage detection | V VCP -V VS | rising, using internal 5V regulator voltage | 4.5 | 5.5 | 6.5 | V |
+| Charge pump frequency | f CP |  |  | 1/32 f CLKOSC |  |  |
 
-| Linear Regulator                                            | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V                        | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   |
-|-------------------------------------------------------------|-------------------------------------------|----------------------------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|
-| Parameter                                                   | Symbol                                    | Conditions                                                     | Min                                       | Typ                                       | Max                                       | Unit                                      |
-| Output voltage                                              | V 5VOUT                                   | T J = 25°C                                                     | 4.80                                      | 5.0                                       | 5.20                                      | V                                         |
-| Deviation of output voltage over the full temperature range | V 5VOUT(DEV)                              | drivers disabled T J = full range                              |                                           | +/-5                                      | +/-50                                     | mV                                        |
-| Deviation of output voltage over the supply voltage         | V 5VOUT(DEV)                              | drivers disabled, internal clock T A = 25°C V VSA = 10V to 30V |                                           |                                           | +/-20                                     | mV / 10V                                  |
-| Output voltage                                              | V 12VOUT                                  | operating, internal clock T J = 25°C                           | 10.8                                      | 11.5                                      | 12.2                                      | V                                         |
+| Linear Regulator | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Output voltage | V 5VOUT | T J = 25°C | 4.80 | 5.0 | 5.20 | V |
+| Deviation of output voltage over the full temperature range | V 5VOUT(DEV) | drivers disabled T J = full range |  | +/-5 | +/-50 | mV |
+| Deviation of output voltage over the supply voltage | V 5VOUT(DEV) | drivers disabled, internal clock T A = 25°C V VSA = 10V to 30V |  |  | +/-20 | mV / 10V |
+| Output voltage | V 12VOUT | operating, internal clock T J = 25°C | 10.8 | 11.5 | 12.2 | V |
 
-| Clock Oscillator and Input                                      | Timing-Characteristics   | Timing-Characteristics                   | Timing-Characteristics   | Timing-Characteristics   | Timing-Characteristics   | Timing-Characteristics   |
-|-----------------------------------------------------------------|--------------------------|------------------------------------------|--------------------------|--------------------------|--------------------------|--------------------------|
-| Parameter                                                       | Symbol                   | Conditions                               | Min                      | Typ                      | Max                      | Unit                     |
-| Clock oscillator frequency                                      | f CLKOSC                 | t J =-50°C                               |                          | 23.4                     |                          | MHz                      |
-| (factory calibrated)                                            | f CLKOSC                 | t J =50°C                                | 23                       | 24.0                     | 25                       | MHz                      |
-| (factory calibrated)                                            | f CLKOSC                 | t J =150°C                               |                          | 24.2                     |                          | MHz                      |
-| External clock frequency (operating)                            | f CLK                    | 40%..60% dutycycle for typ. 50% for max. | 4                        | 10-13.4                  | 16                       | MHz                      |
-| External clock high / low level time                            | t CLKH / t CLKL          | CLK driven to 0.1 V VIO / 0.9 V VIO      | 10                       |                          |                          | ns                       |
-| External clock timeout detection in cycles of internal f CLKOSC | t CLKH1                  | CLK driven high                          | 32                       |                          | 48                       | cycles f CLKOSC          |
+| Clock Oscillator and Input | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Clock oscillator frequency | f CLKOSC | t J =-50°C |  | 23.4 |  | MHz |
+| (factory calibrated) | f CLKOSC | t J =50°C | 23 | 24.0 | 25 | MHz |
+| (factory calibrated) | f CLKOSC | t J =150°C |  | 24.2 |  | MHz |
+| External clock frequency (operating) | f CLK | 40%..60% dutycycle for typ. 50% for max. | 4 | 10-13.4 | 16 | MHz |
+| External clock high / low level time | t CLKH / t CLKL | CLK driven to 0.1 V VIO / 0.9 V VIO | 10 |  |  | ns |
+| External clock timeout detection in cycles of internal f CLKOSC | t CLKH1 | CLK driven high | 32 |  | 48 | cycles f CLKOSC |
 
-| Short Detection                                                                                                      | DC-Characteristics   | DC-Characteristics                         | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   |
-|----------------------------------------------------------------------------------------------------------------------|----------------------|--------------------------------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                                                                                                            | Symbol               | Conditions                                 | Min                  | Typ                  | Max                  | Unit                 |
-| Short to GND / Short to VS detector delay (Start of gate switch on to short detected) Including 100ns filtering time | t SD0                | FILT_ISENSE =0 S2xx_LEVEL =6 shortdelay =0 | 0.5                  | 0.85                 | 1.1                  | µs                   |
-|                                                                                                                      | t SD1                | shortdelay =1                              | 1.1                  | 1.6                  | 2.2                  | µ s                  |
-| Short detector level S2VS (measurement includes drop                                                                 | V BM                 | S2VS_LEVEL =15                             | 1.4                  | 1.56                 | 1.72                 | V                    |
-| in opt. bottom shunt resistor)                                                                                       |                      | S2VS_LEVEL =6                              | 0.55                 | 0.625                | 0.70                 | V                    |
-| Short detector level S2G                                                                                             | V S - V BM           | S2G_LEVEL =15 VS<52V                       | 1.3                  | 1.56                 | 1.85                 | V                    |
-|                                                                                                                      |                      | S2G_LEVEL =15 VS<60V                       | 1.0                  |                      |                      | V                    |
-|                                                                                                                      |                      | S2G_LEVEL =6 VS<52V                        | 0.46                 | 0.625                | 0.85                 | V                    |
-|                                                                                                                      |                      | S2G_LEVEL =6 VS<60V                        | 0.20                 |                      |                      | V                    |
+| Short Detection | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Short to GND / Short to VS detector delay (Start of gate switch on to short detected) Including 100ns filtering time | t SD0 | FILT_ISENSE =0 S2xx_LEVEL =6 shortdelay =0 | 0.5 | 0.85 | 1.1 | µs |
+|  | t SD1 | shortdelay =1 | 1.1 | 1.6 | 2.2 | µ s |
+| Short detector level S2VS (measurement includes drop | V BM | S2VS_LEVEL =15 | 1.4 | 1.56 | 1.72 | V |
+| in opt. bottom shunt resistor) |  | S2VS_LEVEL =6 | 0.55 | 0.625 | 0.70 | V |
+| Short detector level S2G | V S - V BM | S2G_LEVEL =15 VS<52V | 1.3 | 1.56 | 1.85 | V |
+|  |  | S2G_LEVEL =15 VS<60V | 1.0 |  |  | V |
+|  |  | S2G_LEVEL =6 VS<52V | 0.46 | 0.625 | 0.85 | V |
+|  |  | S2G_LEVEL =6 VS<60V | 0.20 |  |  | V |
 
-| Detector Levels                           | DC-Characteristics   | DC-Characteristics                | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   |
-|-------------------------------------------|----------------------|-----------------------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                                 | Symbol               | Conditions                        | Min                  | Typ                  | Max                  | Unit                 |
-| V VSA undervoltage threshold for RESET    | V UV_VSA             | V VSA rising                      | 3.8                  | 4.2                  | 4.6                  | V                    |
-| V 5VOUT undervoltage threshold for RESET  | V UV_5VOUT           | V 5VOUT rising                    |                      | 3.5                  |                      | V                    |
-| V VCC_IO undervoltage threshold for RESET | V UV_VIO             | V VCC_IO rising (delay typ. 10µs) | 2.0                  | 2.2                  | 3.0                  | V                    |
-| V VCC_IO undervoltage detector hysteresis | V UV_VIOHYST         |                                   |                      | 0.3                  |                      | V                    |
-| Overtemperature prewarning 120°C          | T OTPW               | Temperature rising                | 100                  | 120                  | 140                  | °C                   |
-| Overtemperature shutdown 136 °C           | T OT136              | Temperature rising                |                      | 136                  |                      | °C                   |
-| Overtemperature shutdown 143 °C           | T OT143              | Temperature rising                |                      | 143                  |                      | °C                   |
-| Overtemperature shutdown 150 °C           | T OT150              | Temperature rising                | 135                  | 150                  | 170                  | °C                   |
+| Detector Levels | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| V VSA undervoltage threshold for RESET | V UV_VSA | V VSA rising | 3.8 | 4.2 | 4.6 | V |
+| V 5VOUT undervoltage threshold for RESET | V UV_5VOUT | V 5VOUT rising |  | 3.5 |  | V |
+| V VCC_IO undervoltage threshold for RESET | V UV_VIO | V VCC_IO rising (delay typ. 10µs) | 2.0 | 2.2 | 3.0 | V |
+| V VCC_IO undervoltage detector hysteresis | V UV_VIOHYST |  |  | 0.3 |  | V |
+| Overtemperature prewarning 120°C | T OTPW | Temperature rising | 100 | 120 | 140 | °C |
+| Overtemperature shutdown 136 °C | T OT136 | Temperature rising |  | 136 |  | °C |
+| Overtemperature shutdown 143 °C | T OT143 | Temperature rising |  | 143 |  | °C |
+| Overtemperature shutdown 150 °C | T OT150 | Temperature rising | 135 | 150 | 170 | °C |
 
-| Digital pins                     | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   |
-|----------------------------------|----------------------|----------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                        | Symbol               | Conditions           | Min                  | Typ                  | Max                  | Unit                 |
-| Input voltage low level          | V INLO               |                      | -0.3                 |                      | 0.3 V VIO            | V                    |
-| Input voltage high level         | V INHI               |                      | 0.7 V VIO            |                      | V VIO +0.3           | V                    |
-| Input Schmitt trigger hysteresis | V INHYST             |                      |                      | 0.12 V VIO           |                      | V                    |
-| Output voltage low level         | V OUTLO              | I OUTLO = 2mA        |                      |                      | 0.2                  | V                    |
-| Output voltage high level        | V OUTHI              | I OUTHI = -2mA       | V VIO -0.2           |                      |                      | V                    |
-| Input leakage current            | I ILEAK              |                      | -10                  |                      | 10                   | µA                   |
-| Pullup / pull-down resistors     | R PU /R PD           |                      | 132                  | 166                  | 200                  | kΩ                   |
-| Digital pin capacitance          | C                    |                      |                      | 3.5                  |                      | pF                   |
+| Digital pins | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Input voltage low level | V INLO |  | -0.3 |  | 0.3 V VIO | V |
+| Input voltage high level | V INHI |  | 0.7 V VIO |  | V VIO +0.3 | V |
+| Input Schmitt trigger hysteresis | V INHYST |  |  | 0.12 V VIO |  | V |
+| Output voltage low level | V OUTLO | I OUTLO = 2mA |  |  | 0.2 | V |
+| Output voltage high level | V OUTHI | I OUTHI = -2mA | V VIO -0.2 |  |  | V |
+| Input leakage current | I ILEAK |  | -10 |  | 10 | µA |
+| Pullup / pull-down resistors | R PU /R PD |  | 132 | 166 | 200 | kΩ |
+| Digital pin capacitance | C |  |  | 3.5 |  | pF |
 
 ## 10.3 Thermal Characteristics
 
@@ -842,12 +842,12 @@ The  following  table  shall  give  an  idea  on  the  thermal  resistance  of  
 
 Table 10.1 Thermal characteristics QFN7x7-EP
 
-| Parameter                                                    | Symbol   | Conditions                                                                                                                                | Typ   | Unit   |
-|--------------------------------------------------------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------|-------|--------|
-| Typical power dissipation                                    | P D      | 20kHz chopper, 24V supply, internal supply regulators                                                                                     | <0.5  | W      |
-| Thermal resistance junction to ambient on a multilayer board | R TMJA   | Dual signal and two internal power plane board (2s2p) as defined in JEDEC EIA JESD51-5 and JESD51-7 (FR4, 35µm CU, 70mm x 133mm, d=1.5mm) | 21    | K/W    |
-| Thermal resistance junction to board                         | R TJB    | PCB temperature measured within 1mm distance to the package leads                                                                         | 8     | K/W    |
-| Thermal resistance junction to case                          | R TJC    | Junction temperature to heat slug of package                                                                                              | 3     | K/W    |
+| Parameter | Symbol | Conditions | Typ | Unit |
+| - | - | - | - | - |
+| Typical power dissipation | P D | 20kHz chopper, 24V supply, internal supply regulators | <0.5 | W |
+| Thermal resistance junction to ambient on a multilayer board | R TMJA | Dual signal and two internal power plane board (2s2p) as defined in JEDEC EIA JESD51-5 and JESD51-7 (FR4, 35µm CU, 70mm x 133mm, d=1.5mm) | 21 | K/W |
+| Thermal resistance junction to board | R TJB | PCB temperature measured within 1mm distance to the package leads | 8 | K/W |
+| Thermal resistance junction to case | R TJC | Junction temperature to heat slug of package | 3 | K/W |
 
 The thermal resistance in an actual layout can be tested by checking for the heat up caused by the standby power consumption of the chip. When no motor is attached, all power seen on the power supply is dissipated within the chip.
 
@@ -919,31 +919,31 @@ Figure 12.1 Dimensional drawings QFN7x7
 
 <!-- image -->
 
-| Parameter              | Ref   | Min       | Nom       | Max       |
-|------------------------|-------|-----------|-----------|-----------|
-| total thickness        | A     | 0.8       | 0.85      | 0.9       |
-| stand off              | A1    | 0         | 0.035     | 0.05      |
-| mold thickness         | A2    | -         | 0.65      | -         |
-| L/F thickness          | A3    | 0.203 REF | 0.203 REF | 0.203 REF |
-| lead width             | b     | 0.2       | 0.25      | 0.3       |
-| body size X            | D     |           | 7.0 BSC   |           |
-| body size Y            | E     |           | 7.0 BSC   |           |
-| lead pitch             | e     |           | 0.5 BSC   |           |
-| lead pitch (wide)      | e1    |           | 1.0 BSC   |           |
-| exposed die pad size X | J     | 3.9       | 4         | 4.1       |
-| exposed die pad size Y | K     | 3.9       | 4         | 4.1       |
-| lead length            | L     | 0.35      | 0.4       | 0.45      |
-| package edge tolerance | aaa   |           |           | 0.1       |
-| mold flatness          | bbb   |           |           | 0.1       |
-| coplanarity            | ccc   |           |           | 0.08      |
-| lead offset            | ddd   |           |           | 0.1       |
-| exposed pad offset     | eee   |           |           | 0.1       |
+| Parameter | Ref | Min | Nom | Max |
+| - | - | - | - | - |
+| total thickness | A | 0.8 | 0.85 | 0.9 |
+| stand off | A1 | 0 | 0.035 | 0.05 |
+| mold thickness | A2 | - | 0.65 | - |
+| L/F thickness | A3 | 0.203 REF | 0.203 REF | 0.203 REF |
+| lead width | b | 0.2 | 0.25 | 0.3 |
+| body size X | D |  | 7.0 BSC |  |
+| body size Y | E |  | 7.0 BSC |  |
+| lead pitch | e |  | 0.5 BSC |  |
+| lead pitch (wide) | e1 |  | 1.0 BSC |  |
+| exposed die pad size X | J | 3.9 | 4 | 4.1 |
+| exposed die pad size Y | K | 3.9 | 4 | 4.1 |
+| lead length | L | 0.35 | 0.4 | 0.45 |
+| package edge tolerance | aaa |  |  | 0.1 |
+| mold flatness | bbb |  |  | 0.1 |
+| coplanarity | ccc |  |  | 0.08 |
+| lead offset | ddd |  |  | 0.1 |
+| exposed pad offset | eee |  |  | 0.1 |
 
 ## 12.2 Package Codes
 
-| Type         | Package                      | Temperature range            | Code & marking               | MSL level                    |
-|--------------|------------------------------|------------------------------|------------------------------|------------------------------|
-| TMC6100-LA   | QFN7x7-EP (RoHS)             | -40°C ... +125°C             | TMC6100LA                    | MSL 3 / 160h                 |
+| Type | Package | Temperature range | Code & marking | MSL level |
+| - | - | - | - | - |
+| TMC6100-LA | QFN7x7-EP (RoHS) | -40°C ... +125°C | TMC6100LA | MSL 3 / 160h |
 | TMC6100-LA-T | Tape on reel packed products | Tape on reel packed products | Tape on reel packed products | Tape on reel packed products |
 
 ## 13 Disclaimer
@@ -970,33 +970,33 @@ Please help and design efficient and durable products made for a sustainable wor
 
 ## 16 Table of Figures
 
-| FIGURE 1.1 STANDALONE APPLICATION ......................................................................................................................................4            |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| FIGURE 1.2 STANDALONE APPLICATION USING SINGLE SHUNT CURRENT SENSING .......................................................................5                                        |
-| FIGURE 1.3 SPI MODE CONFIGURATION ......................................................................................................................................5            |
-| FIGURE 2.1 TMC6100-LA PINNING QFN 37 SPECIAL (7X7MM²) ...............................................................................................7                               |
-| FIGURE 3.1 STANDARD APPLICATION CIRCUIT ...........................................................................................................................10                |
-| FIGURE 3.2 EXTERNAL GATE VOLTAGE SUPPLY ...........................................................................................................................11                |
-| FIGURE 3.3 STANDBY SWITCH ..................................................................................................................................................12       |
-| FIGURE 3.4 MILLER CHARGE DETERMINES SWITCHING SLOPE ....................................................................................................13                           |
-| FIGURE 3.5 SLOPES , MILLER PLATEAU AND BLANK TIME (BMX=U V OR W OUTPUT ) ................................................................14                                          |
-| FIGURE 3.6 BRIDGE PROTECTION OPTIONS FOR POWER ROUTING INDUCTIVITY .........................................................................15                                       |
-| FIGURE 3.7 RINGING OF OUTPUT ( GREEN ) AND GATE VOLTAGES ( YELLOW, BLUE ) WITH DRVSTRENGTH=0 ............................16                                                          |
-| FIGURE 3.8 RINGING OF OUTPUT ( GREEN ) AND GATE VOLTAGES ( YELLOW, BLUE ) WITH DRVSTRENGTH=2 ............................16                                                          |
-| FIGURE 3.9 RINGING OF OUTPUT ( GREEN ) AND GATE VOLTAGES ( YELLOW, BLUE ) WITH DRVSTRENGTH=3 ............................16                                                          |
-| FIGURE 3.10 DIODES FOR SAFE OFF CONDITION WITH HIGH GATE SERIES RESISTANCE ............................................................17                                            |
+| FIGURE 1.1 STANDALONE APPLICATION ......................................................................................................................................4 |
+| - |
+| FIGURE 1.2 STANDALONE APPLICATION USING SINGLE SHUNT CURRENT SENSING .......................................................................5 |
+| FIGURE 1.3 SPI MODE CONFIGURATION ......................................................................................................................................5 |
+| FIGURE 2.1 TMC6100-LA PINNING QFN 37 SPECIAL (7X7MM²) ...............................................................................................7 |
+| FIGURE 3.1 STANDARD APPLICATION CIRCUIT ...........................................................................................................................10 |
+| FIGURE 3.2 EXTERNAL GATE VOLTAGE SUPPLY ...........................................................................................................................11 |
+| FIGURE 3.3 STANDBY SWITCH ..................................................................................................................................................12 |
+| FIGURE 3.4 MILLER CHARGE DETERMINES SWITCHING SLOPE ....................................................................................................13 |
+| FIGURE 3.5 SLOPES , MILLER PLATEAU AND BLANK TIME (BMX=U V OR W OUTPUT ) ................................................................14 |
+| FIGURE 3.6 BRIDGE PROTECTION OPTIONS FOR POWER ROUTING INDUCTIVITY .........................................................................15 |
+| FIGURE 3.7 RINGING OF OUTPUT ( GREEN ) AND GATE VOLTAGES ( YELLOW, BLUE ) WITH DRVSTRENGTH=0 ............................16 |
+| FIGURE 3.8 RINGING OF OUTPUT ( GREEN ) AND GATE VOLTAGES ( YELLOW, BLUE ) WITH DRVSTRENGTH=2 ............................16 |
+| FIGURE 3.9 RINGING OF OUTPUT ( GREEN ) AND GATE VOLTAGES ( YELLOW, BLUE ) WITH DRVSTRENGTH=3 ............................16 |
+| FIGURE 3.10 DIODES FOR SAFE OFF CONDITION WITH HIGH GATE SERIES RESISTANCE ............................................................17 |
 | FIGURE 4.1 SPI TIMING ............................................................................................................................................................20 |
-| FIGURE 6.1 SHORT DETECTION (U, V OR W OUTPUT ) ...............................................................................................................28                     |
-| FIGURE 11.1 LAYOUT EXAMPLE .................................................................................................................................................37       |
-| FIGURE 12.1 DIMENSIONAL DRAWINGS QFN7X7 .....................................................................................................................38                      |
+| FIGURE 6.1 SHORT DETECTION (U, V OR W OUTPUT ) ...............................................................................................................28 |
+| FIGURE 11.1 LAYOUT EXAMPLE .................................................................................................................................................37 |
+| FIGURE 12.1 DIMENSIONAL DRAWINGS QFN7X7 .....................................................................................................................38 |
 
 ## 17 Revision History
 
 Table 17.1 Document Revisions
 
-| Version   | Date        | Author BD= Bernhard Dwersteg   | Description                                                                                   |
-|-----------|-------------|--------------------------------|-----------------------------------------------------------------------------------------------|
-| V1.00     | 2019-NOV-14 | BD                             | First version of Datasheet                                                                    |
-| V1.01     | 2020-JUN-10 | BD                             | Updated logo                                                                                  |
-| V1.02     | 2022-FEB-02 | BD                             | Updated logo and order codes; minor wording; P15: added position of VCP capacitor for clarity |
-| V1.03     | 2022-JUN-01 | BD                             | P18: Corrected description in access example                                                  |
+| Version | Date | Author BD= Bernhard Dwersteg | Description |
+| - | - | - | - |
+| V1.00 | 2019-NOV-14 | BD | First version of Datasheet |
+| V1.01 | 2020-JUN-10 | BD | Updated logo |
+| V1.02 | 2022-FEB-02 | BD | Updated logo and order codes; minor wording; P15: added position of VCP capacitor for clarity |
+| V1.03 | 2022-JUN-01 | BD | P18: Corrected description in access example |

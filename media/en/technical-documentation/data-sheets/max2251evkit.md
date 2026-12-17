@@ -5,16 +5,16 @@ The MAX2251 evaluation kit (EV kit) simplifies evaluation of the MAX2251 power a
 
 Each kit is assembled with the MAX2251 and incorporates input and output matching components optimized for the 824MHz to 849MHz RF frequency band. The EV kit is capable of operating at RF frequencies from 750MHz to 1000MHz with the appropriate matching components.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                              |
-|---------------|-------|----------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 4.7 µ F ± 20%,10Vtantalum cap AVXTAJA475M010(10VAcase) AVXTAJA475M020(20VAcase) (Aor Bcase PCboard pads) |
-| C3            |     1 | 9pF ± 0.5pF ceramic cap (0402) Murata GRM36COG090D050 or Taiyo Yuden UMK105CH090DW                       |
-| C4, C7, C10   |     3 | 0.01 µ F ± 10% ceramic caps (0402) Murata GRM36X7R103K016 or Taiyo Yuden EMK105BJ103KV                   |
-| C5, C6, C11   |     3 | 100pF ± 5% ceramic caps (0402) Murata GRM36COG101J050 or Taiyo Yuden UMK105CH101JW                       |
-| C9            |     1 | 4700pF ± 10% ceramic cap (0402) Murata GRM36X7R472K025 or Taiyo Yuden TMK105B472KW                       |
-| C12           |     1 | 10pF ± 1% porcelain capacitor ATC 100A100FW150X                                                          |
-| C13           |     1 | 220pF ± 10% ceramic cap Murata GRM36COG221K050                                                           |
-| C14           |     1 | 4.7pF ± 0.25pF ceramic cap (0402) Murata GRM36COG4R7C050 Taiyo Yuden EVK105CH4R7JW                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7 µ F ± 20%,10Vtantalum cap AVXTAJA475M010(10VAcase) AVXTAJA475M020(20VAcase) (Aor Bcase PCboard pads) |
+| C3 | 1 | 9pF ± 0.5pF ceramic cap (0402) Murata GRM36COG090D050 or Taiyo Yuden UMK105CH090DW |
+| C4, C7, C10 | 3 | 0.01 µ F ± 10% ceramic caps (0402) Murata GRM36X7R103K016 or Taiyo Yuden EMK105BJ103KV |
+| C5, C6, C11 | 3 | 100pF ± 5% ceramic caps (0402) Murata GRM36COG101J050 or Taiyo Yuden UMK105CH101JW |
+| C9 | 1 | 4700pF ± 10% ceramic cap (0402) Murata GRM36X7R472K025 or Taiyo Yuden TMK105B472KW |
+| C12 | 1 | 10pF ± 1% porcelain capacitor ATC 100A100FW150X |
+| C13 | 1 | 220pF ± 10% ceramic cap Murata GRM36COG221K050 |
+| C14 | 1 | 4.7pF ± 0.25pF ceramic cap (0402) Murata GRM36COG4R7C050 Taiyo Yuden EVK105CH4R7JW |
 
 <!-- image -->
 
@@ -27,27 +27,27 @@ Each kit is assembled with the MAX2251 and incorporates input and output matchin
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE        | IC PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX2251EVKIT | -40 ° C to +85 ° C | 4 ✕ 4 UCSP   |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2251EVKIT | -40 ° C to +85 ° C | 4 ✕ 4 UCSP |
 
 ## MAX2251 EV Kit Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                            |
-|-----------------|-------|------------------------------------------------------------------------|
-| C15             |     1 | Do not install                                                         |
-| L1              |     1 | 4.7nH ± 5% inductor (0402) Murata LQG10A4N7S00                         |
-| L2              |     1 | 7.15nH ± 5% air core inductor Coilcraft 1606-7                         |
-| L3              |     1 | Do not install                                                         |
-| R1, R2          |     2 | 10k Ω ± 5% resistors (0402)                                            |
-| R3              |     1 | 47.5k Ω ± 1% resistor (0603)                                           |
-| R4              |     1 | 11k Ω ± 1% resistor (0603)                                             |
-| B1              |     1 | Ferrite bead Murata BLM11P300SPT                                       |
-| JU1, JU2        |     2 | 3-pin headers                                                          |
-| None            |     2 | Shunts (JU1, JU2)                                                      |
-| RFIN, RFOUT     |     2 | SMA connectors (PC edge mount) EFJohnson 142-0701-801 Digi-Key J502-ND |
-| V CC , GND, TP1 |     3 | Test points, Mouser 151-203                                            |
-| U1              |     1 | MAX2251E/B (16 CSP)                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15 | 1 | Do not install |
+| L1 | 1 | 4.7nH ± 5% inductor (0402) Murata LQG10A4N7S00 |
+| L2 | 1 | 7.15nH ± 5% air core inductor Coilcraft 1606-7 |
+| L3 | 1 | Do not install |
+| R1, R2 | 2 | 10k Ω ± 5% resistors (0402) |
+| R3 | 1 | 47.5k Ω ± 1% resistor (0603) |
+| R4 | 1 | 11k Ω ± 1% resistor (0603) |
+| B1 | 1 | Ferrite bead Murata BLM11P300SPT |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts (JU1, JU2) |
+| RFIN, RFOUT | 2 | SMA connectors (PC edge mount) EFJohnson 142-0701-801 Digi-Key J502-ND |
+| V CC , GND, TP1 | 3 | Test points, Mouser 151-203 |
+| U1 | 1 | MAX2251E/B (16 CSP) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,17 +57,17 @@ Each kit is assembled with the MAX2251 and incorporates input and output matchin
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          | WEB                |
-|--------------------|--------------|--------------|--------------------|
-| ATC                | 516-622-4700 | 516-622-4748 | www.atceramics.com |
-| AVX                | 803-946-0690 | 803-626-3123 | www.avx-corp.com   |
-| Coilcraft          | 847-639-6400 | 847-639-1469 | www.coilcraft.com  |
-| EFJohnson          | 402-474-4800 | 402-474-4858 | www.efjohnson.com  |
-| Kamaya             | 219-489-1533 | 219-489-2261 | www.kamaya.com     |
-| Murata Electronics | 800-831-9172 | 814-238-0490 | www.murata.com     |
-| NEC                | 408-243-2111 | 408-243-2410 | www.cel.com        |
-| ROHM               | 408-433-2225 | 408-434-0531 | www.rohm.com       |
-| Taiyo Yuden        | 408-573-4150 | 408-573-4159 | www.t-yuden.com    |
+| SUPPLIER | PHONE | FAX | WEB |
+| - | - | - | - |
+| ATC | 516-622-4700 | 516-622-4748 | www.atceramics.com |
+| AVX | 803-946-0690 | 803-626-3123 | www.avx-corp.com |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| EFJohnson | 402-474-4800 | 402-474-4858 | www.efjohnson.com |
+| Kamaya | 219-489-1533 | 219-489-2261 | www.kamaya.com |
+| Murata Electronics | 800-831-9172 | 814-238-0490 | www.murata.com |
+| NEC | 408-243-2111 | 408-243-2410 | www.cel.com |
+| ROHM | 408-433-2225 | 408-434-0531 | www.rohm.com |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 | www.t-yuden.com |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 

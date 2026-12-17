@@ -43,36 +43,36 @@ Ordering Information appears at end of data sheet.
 
 Table 1. Jumper Configurations (JP3 -JP15, JP17, JP19 -JP22)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                 |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JP3      | 1-2              | Connects 1kΩ pullup resistor between VL and I/OVL2                                                                                                                                          |
-| JP3      | Not installed    | Disconnects 1kΩ pullup resistor between VL and I/OVL2                                                                                                                                       |
-| JP4      | 1-2              | Connects open-drain buffer to driving signal bus for channel I/OVL1. The open-drain buffer is driven by the output of DS1090-16 (U5). Adjust the frequency of the signal using POT3.        |
-| JP4      | 1-3              | Connects external source connected at TP5 to driving signal bus for channel I/OVL1                                                                                                          |
-| JP4      | 1-4              | Connects push-pull buffer to driving signal bus for channel I/OVL1. The push-pull buffer is driven by the output of DS1090-1 (U4). Adjust the frequency of the signal using POT4.           |
-| JP5      | 1-2              | Connects 1kΩ pullup resistor between VCC and I/OVL3                                                                                                                                         |
-| JP5      | Not installed    | Disconnects 1kΩ pullup resistor between VCC and I/OVL3                                                                                                                                      |
-| JP6      | 1-2              | Connects open-drain buffer to driving signal bus for channel I/OVL2. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
-| JP6      | 1-3              | Connects external source connected at TP5 to driving signal bus for channel I/OVL2.                                                                                                         |
-| JP6      | 1-4              | Connects push-pull buffer to driving signal bus for channel I/OVL2. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4.    |
-| JP7      | 1-2              | Connects 1kΩ pullup resistor between VCC and I/OVCC4                                                                                                                                        |
-| JP7      | Not installed    | Disconnects 1kΩ pullup resistor between VCC and I/OVCC4                                                                                                                                     |
-| JP8      | 1-2              | Connects 1kΩ pullup resistor between VCC and I/OVL4                                                                                                                                         |
-| JP8      | Not installed    | Disconnects 1kΩ pullup resistor between VCC and I/OVL4                                                                                                                                      |
-| JP9      | 1-2              | Connects open-drain buffer to driving signal bus for channel I/OVL3. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
-| JP9      | 1-3              | Connects external source connected at TP5 to driving signal bus for channel I/OVL3                                                                                                          |
-| JP9      | 1-4              | Connects push-pull buffer to driving signal bus for channel I/OVL3. The push-pull buffer is driven by the output of DS1090-1 (U4 The frequency of the signal is adjustable using POT4.      |
-| JP10     | 1-2              | Connects 1kΩ pullup resistor between VCC and I/OVCC3                                                                                                                                        |
-| JP10     | Not installed    | Disconnects 1kΩ pullup resistor between VCC and I/OVCC3                                                                                                                                     |
-| JP11     | 1-2              | Connects 1kΩ pullup resistor between VCC and I/OVL1                                                                                                                                         |
-| JP11     | Not installed    | Disconnects 1kΩ pullup resistor between VCC and I/OVL1                                                                                                                                      |
-| JP12     | 1-2              | Connects 1kΩ pullup resistor between VCC and I/OVCC1                                                                                                                                        |
-| JP12     | Not installed    | Disconnects 1kΩ pullup resistor between VCC and I/OVCC1                                                                                                                                     |
-| JP13     | 1-2              | Connects open-drain buffer to driving signal bus for channel I/OVL4. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
-| JP13     | 1-3              | Connects external source connected at TP5 to driving signal bus for channel I/OVL4                                                                                                          |
-| JP13     | 1-4              | Connects push-pull buffer to driving signal bus for channel I/OVL4. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4.    |
-| JP14     | 1-2              | Connects 1kΩ pullup resistor between VCC and I/OVCC2                                                                                                                                        |
-| JP14     | Not installed    | Disconnects 1kΩ pullup resistor between VCC and I/OVCC2                                                                                                                                     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JP3 | 1-2 | Connects 1kΩ pullup resistor between VL and I/OVL2 |
+| JP3 | Not installed | Disconnects 1kΩ pullup resistor between VL and I/OVL2 |
+| JP4 | 1-2 | Connects open-drain buffer to driving signal bus for channel I/OVL1. The open-drain buffer is driven by the output of DS1090-16 (U5). Adjust the frequency of the signal using POT3. |
+| JP4 | 1-3 | Connects external source connected at TP5 to driving signal bus for channel I/OVL1 |
+| JP4 | 1-4 | Connects push-pull buffer to driving signal bus for channel I/OVL1. The push-pull buffer is driven by the output of DS1090-1 (U4). Adjust the frequency of the signal using POT4. |
+| JP5 | 1-2 | Connects 1kΩ pullup resistor between VCC and I/OVL3 |
+| JP5 | Not installed | Disconnects 1kΩ pullup resistor between VCC and I/OVL3 |
+| JP6 | 1-2 | Connects open-drain buffer to driving signal bus for channel I/OVL2. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
+| JP6 | 1-3 | Connects external source connected at TP5 to driving signal bus for channel I/OVL2. |
+| JP6 | 1-4 | Connects push-pull buffer to driving signal bus for channel I/OVL2. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4. |
+| JP7 | 1-2 | Connects 1kΩ pullup resistor between VCC and I/OVCC4 |
+| JP7 | Not installed | Disconnects 1kΩ pullup resistor between VCC and I/OVCC4 |
+| JP8 | 1-2 | Connects 1kΩ pullup resistor between VCC and I/OVL4 |
+| JP8 | Not installed | Disconnects 1kΩ pullup resistor between VCC and I/OVL4 |
+| JP9 | 1-2 | Connects open-drain buffer to driving signal bus for channel I/OVL3. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
+| JP9 | 1-3 | Connects external source connected at TP5 to driving signal bus for channel I/OVL3 |
+| JP9 | 1-4 | Connects push-pull buffer to driving signal bus for channel I/OVL3. The push-pull buffer is driven by the output of DS1090-1 (U4 The frequency of the signal is adjustable using POT4. |
+| JP10 | 1-2 | Connects 1kΩ pullup resistor between VCC and I/OVCC3 |
+| JP10 | Not installed | Disconnects 1kΩ pullup resistor between VCC and I/OVCC3 |
+| JP11 | 1-2 | Connects 1kΩ pullup resistor between VCC and I/OVL1 |
+| JP11 | Not installed | Disconnects 1kΩ pullup resistor between VCC and I/OVL1 |
+| JP12 | 1-2 | Connects 1kΩ pullup resistor between VCC and I/OVCC1 |
+| JP12 | Not installed | Disconnects 1kΩ pullup resistor between VCC and I/OVCC1 |
+| JP13 | 1-2 | Connects open-drain buffer to driving signal bus for channel I/OVL4. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
+| JP13 | 1-3 | Connects external source connected at TP5 to driving signal bus for channel I/OVL4 |
+| JP13 | 1-4 | Connects push-pull buffer to driving signal bus for channel I/OVL4. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4. |
+| JP14 | 1-2 | Connects 1kΩ pullup resistor between VCC and I/OVCC2 |
+| JP14 | Not installed | Disconnects 1kΩ pullup resistor between VCC and I/OVCC2 |
 
 │
 
@@ -82,24 +82,24 @@ Evaluates: MAX14611
 
 Table 1. Jumper Configurations (JP3 -JP15, JP17, JP19 -JP22) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                  |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JP15     | 1-2              | Connects open-drain buffer to driving signal bus for channel I/OVCC1. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
-| JP15     | 1-3              | Connects external source connected at TP5 to driving signal bus for channel I/OVCC1                                                                                                          |
-| JP15     | 1-4              | Connects push-pull buffer to driving signal bus for channel I/OVCC1. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4.    |
-| JP17     | 1-2              | Connects the TS pin of U1 to VL placing the device's I/O pins in normal operating mode.                                                                                                      |
-| JP17     | 2-3              | Connects the TS pin of U1 to GND placing the device's I/O pins in high-impedance three-state mode.                                                                                           |
-| JP19     | 1-2              | Connects open-drain buffer to driving signal bus for channel I/OVCC2. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
-| JP19     | 1-3              | Connects external source connected at TP5 to driving signal bus for channel I/OVCC2                                                                                                          |
-| JP19     | 1-4              | Connects push-pull buffer to driving signal bus for channel I/OVCC2. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4.    |
-| JP20     | 1-2              | Connects open-drain buffer to driving signal bus for channel I/OVCC3. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
-| JP20     | 1-3              | Connects external source connected at TP5 to driving signal bus for channel I/OVCC3                                                                                                          |
-| JP20     | 1-4              | Connects push-pull buffer to driving signal bus for channel I/OVCC3. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4.    |
-| JP21     | 1-2              | Connects open-drain buffer to driving signal bus for channel I/OVCC4. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
-| JP21     | 1-3              | Connects external source connected at TP5 to driving signal bus for channel I/OVCC4                                                                                                          |
-| JP21     | 1-4              | Connects push-pull buffer to driving signal bus for channel I/OVCC4. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4.    |
-| JP22     | 1-2              | Power to board supplied at Micro-USB connector (J1)                                                                                                                                          |
-| JP22     | 2-3              | Power to board supplied at external VEXT test point (TP2)                                                                                                                                    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JP15 | 1-2 | Connects open-drain buffer to driving signal bus for channel I/OVCC1. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
+| JP15 | 1-3 | Connects external source connected at TP5 to driving signal bus for channel I/OVCC1 |
+| JP15 | 1-4 | Connects push-pull buffer to driving signal bus for channel I/OVCC1. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4. |
+| JP17 | 1-2 | Connects the TS pin of U1 to VL placing the device's I/O pins in normal operating mode. |
+| JP17 | 2-3 | Connects the TS pin of U1 to GND placing the device's I/O pins in high-impedance three-state mode. |
+| JP19 | 1-2 | Connects open-drain buffer to driving signal bus for channel I/OVCC2. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
+| JP19 | 1-3 | Connects external source connected at TP5 to driving signal bus for channel I/OVCC2 |
+| JP19 | 1-4 | Connects push-pull buffer to driving signal bus for channel I/OVCC2. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4. |
+| JP20 | 1-2 | Connects open-drain buffer to driving signal bus for channel I/OVCC3. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
+| JP20 | 1-3 | Connects external source connected at TP5 to driving signal bus for channel I/OVCC3 |
+| JP20 | 1-4 | Connects push-pull buffer to driving signal bus for channel I/OVCC3. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4. |
+| JP21 | 1-2 | Connects open-drain buffer to driving signal bus for channel I/OVCC4. The open-drain buffer is driven by the output of DS1090-16 (U5). The frequency of the signal is adjustable using POT3. |
+| JP21 | 1-3 | Connects external source connected at TP5 to driving signal bus for channel I/OVCC4 |
+| JP21 | 1-4 | Connects push-pull buffer to driving signal bus for channel I/OVCC4. The push-pull buffer is driven by the output of DS1090-1 (U4). The frequency of the signal is adjustable using POT4. |
+| JP22 | 1-2 | Power to board supplied at Micro-USB connector (J1) |
+| JP22 | 2-3 | Power to board supplied at external VEXT test point (TP2) |
 
 Note: The following pairs are mutually exclusive; do not install a shunt on both the jumpers in the following pairs at the same time: JP4 and JP15, JP6 and JP19, JP9 and JP20, and JP13 and JP21.
 
@@ -113,16 +113,16 @@ The EV kit is powered by a user-supplied 5V external DC power  supply  connected
 
 ## Component List
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                      |
-|--------------------------------------|-------|--------------------------------------------------|
-| C1, C3, C4, C6, C7, C9               |     6 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805)    |
-| C2, C5, C8                           |     3 | 0.01µF ±10%, 16V X7R ceramic capacitors (0603)   |
-| C10-C21                              |    12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603)    |
-| D1                                   |     1 | Red LED (0805) Stanley Electric BR1112H-TR       |
-| J1                                   |     1 | Micro-USB, type-B receptacle Hirose ZX62D-B-5PA8 |
-| JP3, JP5, JP7, JP8, JP10-JP12, JP14  |     8 | 2-pin, single-row headers                        |
-| JP4, JP6, JP9, JP13, JP15, JP19-JP21 |     8 | 4-pin headers                                    |
-| JP17, JP22                           |     2 | 3-pin, single-row headers                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4, C6, C7, C9 | 6 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) |
+| C2, C5, C8 | 3 | 0.01µF ±10%, 16V X7R ceramic capacitors (0603) |
+| C10-C21 | 12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) |
+| D1 | 1 | Red LED (0805) Stanley Electric BR1112H-TR |
+| J1 | 1 | Micro-USB, type-B receptacle Hirose ZX62D-B-5PA8 |
+| JP3, JP5, JP7, JP8, JP10-JP12, JP14 | 8 | 2-pin, single-row headers |
+| JP4, JP6, JP9, JP13, JP15, JP19-JP21 | 8 | 4-pin headers |
+| JP17, JP22 | 2 | 3-pin, single-row headers |
 
 ## Evaluates: MAX14611
 
@@ -136,19 +136,19 @@ The  EV  kit  features  two  on-board  oscillators  to  generate  input  signals
 
 Each channel can be driven in either push-pull or opendrain mode. For evaluation of push-pull operation or lowspeed open-drain operation, use the on-board oscillators. Simply connect the open-drain buffer or push-pull buffer through one of the 4-way jumpers to the channel to be driven to begin evaluation (see Table 1 for jumper configurations). For high-speed open-drain operation, an external function generator is required.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                            |
-|-----------------|-------|--------------------------------------------------------|
-| POT1, POT2      |     2 | 500kΩ ±10%, 0.25W potentiometers Murata PV37W504C01B00 |
-| POT3, POT4      |     2 | 50kΩ ±10%, 0.25W potentiometers Murata PV37W503C01B00  |
-| R1              |     1 | 1.5kΩ ±1% resistor (0805)                              |
-| R2              |     1 | 120kΩ ±1% resistor (0805)                              |
-| R3              |     1 | 80.6kΩ ±1% resistor (0805)                             |
-| R4              |     1 | 470Ω ±5% resistor (0805)                               |
-| R5              |     1 | 68kΩ ±1% resistor (0805)                               |
-| R6, R7          |     2 | 43kΩ ±5% resistors (0805)                              |
-| R8-R11, R14-R17 |     8 | 1kΩ ±1% resistors (0805)                               |
-| R12, R13        |     2 | 100kΩ ±5% resistors (0805)                             |
-| TP1, TP22-TP25  |     5 | Black test points                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| POT1, POT2 | 2 | 500kΩ ±10%, 0.25W potentiometers Murata PV37W504C01B00 |
+| POT3, POT4 | 2 | 50kΩ ±10%, 0.25W potentiometers Murata PV37W503C01B00 |
+| R1 | 1 | 1.5kΩ ±1% resistor (0805) |
+| R2 | 1 | 120kΩ ±1% resistor (0805) |
+| R3 | 1 | 80.6kΩ ±1% resistor (0805) |
+| R4 | 1 | 470Ω ±5% resistor (0805) |
+| R5 | 1 | 68kΩ ±1% resistor (0805) |
+| R6, R7 | 2 | 43kΩ ±5% resistors (0805) |
+| R8-R11, R14-R17 | 8 | 1kΩ ±1% resistors (0805) |
+| R12, R13 | 2 | 100kΩ ±5% resistors (0805) |
+| TP1, TP22-TP25 | 5 | Black test points |
 
 │
 
@@ -156,22 +156,22 @@ Each channel can be driven in either push-pull or opendrain mode. For evaluation
 
 ## Component List (continued)
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                                                      |
-|---------------------------------|-------|--------------------------------------------------------------------------------------------------|
-| TP2, TP26-TP28                  |     4 | Red test points                                                                                  |
-| TP5-TP9, TP14, TP15, TP19, TP21 |     9 | White test points                                                                                |
-| TP10-TP13, TP16-TP18, TP20      |     8 | Yellow test points                                                                               |
-| U1                              |     1 | Quad bidirectional low-voltage logic-level translator (14 TDFN-EP*) Maxim MAX14611ETD+           |
-| U2, U3                          |     2 | Low-noise LDO regulators with resistor-selectable output voltage (8 TDFN-EP*) Maxim MAX8902BATA+ |
-| U4                              |     1 | Low-frequency, spread- spectrum EconOscillator™ (8 µSOP) Maxim DS1090U-1+                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TP2, TP26-TP28 | 4 | Red test points |
+| TP5-TP9, TP14, TP15, TP19, TP21 | 9 | White test points |
+| TP10-TP13, TP16-TP18, TP20 | 8 | Yellow test points |
+| U1 | 1 | Quad bidirectional low-voltage logic-level translator (14 TDFN-EP*) Maxim MAX14611ETD+ |
+| U2, U3 | 2 | Low-noise LDO regulators with resistor-selectable output voltage (8 TDFN-EP*) Maxim MAX8902BATA+ |
+| U4 | 1 | Low-frequency, spread- spectrum EconOscillator™ (8 µSOP) Maxim DS1090U-1+ |
 
 ## Component Suppliers
 
-| SUPPLIER                   | PHONE        | WEBSITE                    |
-|----------------------------|--------------|----------------------------|
-| Hirose Electric Co., Ltd.  | -            | www.hirose-connectors.com  |
-| Murata Americas            | 800-241-6574 | www.murataamericas.com     |
-| Stanley Electric Co., Ltd. | -            | www.stanley-components.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hirose Electric Co., Ltd. | - | www.hirose-connectors.com |
+| Murata Americas | 800-241-6574 | www.murataamericas.com |
+| Stanley Electric Co., Ltd. | - | www.stanley-components.com |
 
 Note: Indicate that you are using the MAX14611 when contacting these component suppliers.
 
@@ -181,14 +181,14 @@ Evaluates: MAX14611
 
 * EP = Exposed pad.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                |
-|------------------|-------|--------------------------------------------------------------------------------------------|
-| U5               |     1 | Low-frequency, spread- spectrum EconOscillator (8 µSOP) Maxim DS1090U-16+                  |
-| U6, U8, U10, U13 |     4 | Tiny Logic ultra-high-speed dual inverters Fairchild NC7WZ04P6X                            |
-| U7, U9, U11, U14 |     4 | Tiny Logic ultra-high-speed dual buffers Fairchild NC7WZ07P6X                              |
-| U12              |     1 | Low-noise LDO regulator with pin-selectable output voltage (8 TDFN-EP*) Maxim MAX8902AATA+ |
-| -                |    14 | Shunts                                                                                     |
-| -                |     1 | PCB: MAX14611 EVKIT                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | Low-frequency, spread- spectrum EconOscillator (8 µSOP) Maxim DS1090U-16+ |
+| U6, U8, U10, U13 | 4 | Tiny Logic ultra-high-speed dual inverters Fairchild NC7WZ04P6X |
+| U7, U9, U11, U14 | 4 | Tiny Logic ultra-high-speed dual buffers Fairchild NC7WZ07P6X |
+| U12 | 1 | Low-noise LDO regulator with pin-selectable output voltage (8 TDFN-EP*) Maxim MAX8902AATA+ |
+| - | 14 | Shunts |
+| - | 1 | PCB: MAX14611 EVKIT |
 
 Figure 1. MAX14611 EV Kit Schematic
 
@@ -226,8 +226,8 @@ Figure 6. MAX14611 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14611EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -238,9 +238,9 @@ Evaluates: MAX14611
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -19,13 +19,13 @@ Ordering Information appears at end of data sheet.
 
 ## Table 1. Slave Address Configuration
 
-| LOGIC INPUTS   | LOGIC INPUTS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   |
-|----------------|----------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|
-| A1             | A0             | B7                    | B6                    | B5                    | B4                    | B3                    | B2                    | B1                    | R/W                   | READ ADD              | WRITE ADD             |
-| 0              | 0              | 1                     | 0                     | 0                     | 1                     | 1                     | 0                     | 0                     | 1/0                   | 0x99                  | 0x98                  |
-| 0              | 1              | 1                     | 0                     | 0                     | 1                     | 1                     | 0                     | 1                     | 1/0                   | 0x9B                  | 0x9A                  |
-| 1              | 0              | 1                     | 0                     | 0                     | 1                     | 1                     | 1                     | 0                     | 1/0                   | 0x9D                  | 0x9C                  |
-| 1              | 1              | 1                     | 0                     | 0                     | 1                     | 1                     | 1                     | 1                     | 1/0                   | 0x9F                  | 0x9E                  |
+| LOGIC INPUTS | LOGIC INPUTS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| A1 | A0 | B7 | B6 | B5 | B4 | B3 | B2 | B1 | R/W | READ ADD | WRITE ADD |
+| 0 | 0 | 1 | 0 | 0 | 1 | 1 | 0 | 0 | 1/0 | 0x99 | 0x98 |
+| 0 | 1 | 1 | 0 | 0 | 1 | 1 | 0 | 1 | 1/0 | 0x9B | 0x9A |
+| 1 | 0 | 1 | 0 | 0 | 1 | 1 | 1 | 0 | 1/0 | 0x9D | 0x9C |
+| 1 | 1 | 1 | 0 | 0 | 1 | 1 | 1 | 1 | 1/0 | 0x9F | 0x9E |
 
 <!-- image -->
 
@@ -43,34 +43,34 @@ The MAX14662 can be programmed through the I 2 C and SPI interfaces. Set the SPI
 
 ## Table 2. Connector JU1
 
-|   PIN | SIGNAL   | DESCRIPTION              |
-|-------|----------|--------------------------|
-|     1 | B1       | B connection to switch 1 |
-|     2 | B2       | B connection to switch 2 |
-|     3 | B3       | B connection to switch 3 |
-|     4 | B4       | B connection to switch 4 |
-|     5 | B5       | B connection to switch 5 |
-|     6 | B6       | B connection to switch 6 |
-|     7 | B7       | B connection to switch 7 |
-|     8 | B8       | B connection to switch 8 |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | B1 | B connection to switch 1 |
+| 2 | B2 | B connection to switch 2 |
+| 3 | B3 | B connection to switch 3 |
+| 4 | B4 | B connection to switch 4 |
+| 5 | B5 | B connection to switch 5 |
+| 6 | B6 | B connection to switch 6 |
+| 7 | B7 | B connection to switch 7 |
+| 8 | B8 | B connection to switch 8 |
 
 ## Table 3. Connector JU2
 
-|   PIN | SIGNAL   | DESCRIPTION              |
-|-------|----------|--------------------------|
-|     1 | A1       | A connection to switch 1 |
-|     2 | A2       | A connection to switch 2 |
-|     3 | A3       | A connection to switch 3 |
-|     4 | A4       | A connection to switch 4 |
-|     5 | A5       | A connection to switch 5 |
-|     6 | A6       | A connection to switch 6 |
-|     7 | A7       | A connection to switch 7 |
-|     8 | A8       | A connection to switch 8 |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | A1 | A connection to switch 1 |
+| 2 | A2 | A connection to switch 2 |
+| 3 | A3 | A connection to switch 3 |
+| 4 | A4 | A connection to switch 4 |
+| 5 | A5 | A connection to switch 5 |
+| 6 | A6 | A connection to switch 6 |
+| 7 | A7 | A connection to switch 7 |
+| 8 | A8 | A connection to switch 8 |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14662EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -79,40 +79,40 @@ Evaluates: MAX14662
 
 ## Table 4. Connector JU3
 
-|     | SIGNAL       | SIGNAL       |                                                                      |
-|-----|--------------|--------------|----------------------------------------------------------------------|
-| PIN | SPI/ I2C = 1 | SPI/ I2C = 0 | DESCRIPTION                                                          |
-| 1   | AD0          | CS           | I 2 C address bit 0/SPI CS signal                                    |
-| 2   | SDA          | DIN          | I 2 C serial data/SPI data input                                     |
-| 3   | AD1          | DOUT         | I 2 C address bit 1/SPI data output                                  |
-| 4   | SCL          | SCLK         | I 2 C serial clock/SPI serial clock                                  |
-| 5   | GND          | GND          | Ground                                                               |
-| 6   | VCC          | VCC          | Power Supply Input                                                   |
-| 7   | N.C.         | N.C.         | Not connected                                                        |
-| 8   | SD           | SD           | Active-low shutdown (low power mode, turns all switches off)         |
-| 9   | SPI / I2C    | SPI/ I2C     | Serial mode select SPI (high) or I 2 C (low), supply Input for DOUT. |
-| 10  | N.C.         | N.C.         | Not connected                                                        |
-| 11  | GND          | GND          | Ground                                                               |
-| 12  | VCC          | VCC          | Power supply input                                                   |
+|  | SIGNAL | SIGNAL |  |
+| - | - | - | - |
+| PIN | SPI/ I2C = 1 | SPI/ I2C = 0 | DESCRIPTION |
+| 1 | AD0 | CS | I 2 C address bit 0/SPI CS signal |
+| 2 | SDA | DIN | I 2 C serial data/SPI data input |
+| 3 | AD1 | DOUT | I 2 C address bit 1/SPI data output |
+| 4 | SCL | SCLK | I 2 C serial clock/SPI serial clock |
+| 5 | GND | GND | Ground |
+| 6 | VCC | VCC | Power Supply Input |
+| 7 | N.C. | N.C. | Not connected |
+| 8 | SD | SD | Active-low shutdown (low power mode, turns all switches off) |
+| 9 | SPI / I2C | SPI/ I2C | Serial mode select SPI (high) or I 2 C (low), supply Input for DOUT. |
+| 10 | N.C. | N.C. | Not connected |
+| 11 | GND | GND | Ground |
+| 12 | VCC | VCC | Power supply input |
 
 ## Component Suppliers
 
-| SUPPLIER                               | WEBSITE        |
-|----------------------------------------|----------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Murata Electronics North America, Inc. | www.murata.com |
 
 ## MAX14662 Evaluation Kit
 
 ## MAX14662 EV Kit Bill of Materials
 
-| DESCRIPTION   | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC +125 DEGC; TC=X7R;   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65 DEGC TO +125 DEGC   | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS;   | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;   | IC; SPST; BEYOND-THE-RAILS 8 X SPST; TQFN28-EP 4X4   | PCB:MAX14662   | PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR   | PACKAGE OUTLINE 0603 RESISTOR   |       |
-|---------------|--------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------|-------------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|----------------|--------------------------------------------|---------------------------------|-------|
-| VALUE         | 0.1UF                                                                                      | PBC08SAAN                                                                          | TSW-106-08-S-D-RA                                           | N/A                                                  | MAX14662ETI+                                         | PCB            | OPEN                                       | OPEN                            |       |
-| MANUFACTURER  | KEMET; TDK                                                                                 | ELECTRONICS CORP.                                                                  | SAMTEC                                                      | KEYSTONE                                             | MAXIM                                                | MAXIM          | N/A                                        | N/A                             |       |
-| QTY Mftr PN   | 2 C0603C104K5RAC; C1608X7R1H104K                                                           | 2 PBC08SAAN                                                                        | 1 TSW-106-08-S-D-RA                                         | 2 5010                                               | 1 MAX14662ETI+                                       | 1 MAX14662     | 0 N/A                                      | 0 N/A                           | 9     |
-| DNI/ DNP      | -                                                                                          | -                                                                                  | -                                                           | -                                                    | -                                                    | -              | DNP                                        | DNP                             |       |
-| REF DES       | C1, C2                                                                                     | JU1, JU2                                                                           | JU3                                                         | TP1, TP2                                             | U1                                                   | PCB            | C3                                         | R1-R6                           |       |
-| ITEM          | 1                                                                                          | 2                                                                                  | 3                                                           | 4                                                    | 5                                                    | 6              | 7                                          | 8                               | TOTAL |
+| DESCRIPTION | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC +125 DEGC; TC=X7R; | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65 DEGC TO +125 DEGC | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; | IC; SPST; BEYOND-THE-RAILS 8 X SPST; TQFN28-EP 4X4 | PCB:MAX14662 | PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR | PACKAGE OUTLINE 0603 RESISTOR |  |
+| - | - | - | - | - | - | - | - | - | - |
+| VALUE | 0.1UF | PBC08SAAN | TSW-106-08-S-D-RA | N/A | MAX14662ETI+ | PCB | OPEN | OPEN |  |
+| MANUFACTURER | KEMET; TDK | ELECTRONICS CORP. | SAMTEC | KEYSTONE | MAXIM | MAXIM | N/A | N/A |  |
+| QTY Mftr PN | 2 C0603C104K5RAC; C1608X7R1H104K | 2 PBC08SAAN | 1 TSW-106-08-S-D-RA | 2 5010 | 1 MAX14662ETI+ | 1 MAX14662 | 0 N/A | 0 N/A | 9 |
+| DNI/ DNP | - | - | - | - | - | - | DNP | DNP |  |
+| REF DES | C1, C2 | JU1, JU2 | JU3 | TP1, TP2 | U1 | PCB | C3 | R1-R6 |  |
+| ITEM | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | TOTAL |
 
 Evaluates: MAX14662
 
@@ -152,9 +152,9 @@ MAX14662 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

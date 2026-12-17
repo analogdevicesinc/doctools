@@ -7,13 +7,13 @@ The MAX9728A evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 The EV kit can be configured as a line driver to deliver 2VRMS into a 10k Ω load from a single 3.3V DC supply. The MAX9728A EV kit also evaluates the MAX9728B IC.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 1.0µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K Taiyo Yuden LMK107BJ105KA |
-| C4*           |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG  |
-| E1, E7        |     2 | 15k Ω ±1% resistors (0603)                                                                 |
-| E2, E8        |     2 | 30.1k Ω ±1% resistors (0603)                                                               |
-| E3, E9        |     2 | 0.47µF ±10%, 6.3V X7R ceramic capacitors (0603) TDK C1608X5R0J474K                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 1.0µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K Taiyo Yuden LMK107BJ105KA |
+| C4* | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG |
+| E1, E7 | 2 | 15k Ω ±1% resistors (0603) |
+| E2, E8 | 2 | 30.1k Ω ±1% resistors (0603) |
+| E3, E9 | 2 | 0.47µF ±10%, 6.3V X7R ceramic capacitors (0603) TDK C1608X5R0J474K |
 
 ## Features
 
@@ -27,29 +27,29 @@ The EV kit can be configured as a line driver to deliver 2VRMS into a 10k Ω loa
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX9728AEVKIT | 0°C to +70°C | 12 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9728AEVKIT | 0°C to +70°C | 12 Thin QFN |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                   |
-|------------------|-------|-----------------------------------------------|
-| E4, E10          |     2 | 0 Ω resistors (0603)                          |
-| E5, E6, E11, E12 |     0 | Not installed (0603)                          |
-| J1               |     1 | Stereo headphone jack (3.5mm dia.)            |
-| JU1              |     1 | 3-pin header                                  |
-| U1               |     1 | MAX9728AETC+ (12-pin TQFN, 3mm x 3mm x 0.8mm) |
-| -                |     1 | Shunt                                         |
-| -                |     1 | MAX9728A EV kit PC board                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| E4, E10 | 2 | 0 Ω resistors (0603) |
+| E5, E6, E11, E12 | 0 | Not installed (0603) |
+| J1 | 1 | Stereo headphone jack (3.5mm dia.) |
+| JU1 | 1 | 3-pin header |
+| U1 | 1 | MAX9728AETC+ (12-pin TQFN, 3mm x 3mm x 0.8mm) |
+| - | 1 | Shunt |
+| - | 1 | MAX9728A EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| AVX         | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9728A when contacting these component suppliers.
 
@@ -73,10 +73,10 @@ Jumper JU1 controls the shutdown pin ( SHDN )  of  the MAX9728A IC. See Table 1 
 
 ## Table 1. Jumper JU1 Shutdown Selection
 
-| SHUNT POSITION   | DESCRIPTION        |
-|------------------|--------------------|
-| 1-2              | Amplifier enabled  |
-| 2-3              | Amplifier disabled |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Amplifier enabled |
+| 2-3 | Amplifier disabled |
 
 ## Layout Considerations
 
@@ -88,10 +88,10 @@ The MAX9728A EV kit can evaluate the MAX9728B. The MAX9728B is a -1.5V/V fixed-g
 
 ## Table 2. Component Values for Evaluating the MAX9728B
 
-| COMPONENT   | MAX9728A          | MAX9728B      |
-|-------------|-------------------|---------------|
-| E1, E7      | 15k Ω resistors   | 0 Ω resistors |
-| E2, E8      | 30.1k Ω resistors | Open          |
+| COMPONENT | MAX9728A | MAX9728B |
+| - | - | - |
+| E1, E7 | 15k Ω resistors | 0 Ω resistors |
+| E2, E8 | 30.1k Ω resistors | Open |
 
 ## Procedures
 
@@ -145,14 +145,14 @@ Figure 2. Gain vs. Frequency for the Line Out Amplifier (VDD = 5V, AV = -2V/V, f
 
 Table 3. MAX9728A EV Kit Active Lowpass Filter Configuration
 
-| DESIGNATION   | COMPONENT VALUE FOR HEADPHONE AMPLIFIER CONFIGURATION   | COMPONENT VALUE FOR LINE DRIVER CONFIGURATION   |
-|---------------|---------------------------------------------------------|-------------------------------------------------|
-| E1, E7        | 15k Ω resistors                                         | 7.5k Ω resistors                                |
-| E2, E8        | 30.1k Ω resistors                                       | 220pF capacitors                                |
-| E3, E9        | 0.47µF capacitors                                       | 7.5k Ω resistors                                |
-| E4, E10       | 0 Ω resistors                                           | 1µF capacitors                                  |
-| E6, E12       | Open                                                    | 1200pF capacitors                               |
-| E5, E11       | Open                                                    | 15k Ω resistors                                 |
+| DESIGNATION | COMPONENT VALUE FOR HEADPHONE AMPLIFIER CONFIGURATION | COMPONENT VALUE FOR LINE DRIVER CONFIGURATION |
+| - | - | - |
+| E1, E7 | 15k Ω resistors | 7.5k Ω resistors |
+| E2, E8 | 30.1k Ω resistors | 220pF capacitors |
+| E3, E9 | 0.47µF capacitors | 7.5k Ω resistors |
+| E4, E10 | 0 Ω resistors | 1µF capacitors |
+| E6, E12 | Open | 1200pF capacitors |
+| E5, E11 | Open | 15k Ω resistors |
 
 <!-- image -->
 

@@ -11,23 +11,23 @@ The MAX1338EVKIT can be used to evaluate the MAX1338 with an external system clo
 
 ## MAX1338EVB16 Component List
 
-| PART             |   QTY | DESCRIPTION      |
-|------------------|-------|------------------|
-| MAX1338EVKIT     |     1 | MAX1338 EV kit   |
-| 68HC16MOD-16WIDE |     1 | 68HC16 µC module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1338EVKIT | 1 | MAX1338 EV kit |
+| 68HC16MOD-16WIDE | 1 | 68HC16 µC module |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1-C4, C38    |     5 | 2.2µF ±10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E225K    |
-| C5-C25        |    21 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K    |
-| C26           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
-| C27, C28      |     2 | 1.0µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K    |
-| C29           |     1 | 4.7µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475K     |
-| C30-C37       |     8 | 470pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H471K |
-| ECLK, CONVST  |     2 | SMA connectors                                                      |
-| FB1           |     1 | Ferrite bead TDK MMZ1608B601C (0603)                                |
-| J1            |     1 | 2 x 9-pin header                                                    |
-| J2            |     1 | 2 x 14-pin header                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C38 | 5 | 2.2µF ±10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E225K |
+| C5-C25 | 21 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C26 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| C27, C28 | 2 | 1.0µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C29 | 1 | 4.7µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475K |
+| C30-C37 | 8 | 470pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H471K |
+| ECLK, CONVST | 2 | SMA connectors |
+| FB1 | 1 | Ferrite bead TDK MMZ1608B601C (0603) |
+| J1 | 1 | 2 x 9-pin header |
+| J2 | 1 | 2 x 14-pin header |
 
 - ♦ Proven PC Board Layout
 - ♦ Windows ® 98-/2000-/XP-Compatible Evaluation Software
@@ -37,10 +37,10 @@ The MAX1338EVKIT can be used to evaluate the MAX1338 with an external system clo
 
 ## Ordering Information
 
-| PART         | INTERFACE TYPE                        |
-|--------------|---------------------------------------|
+| PART | INTERFACE TYPE |
+| - | - |
 | MAX1338EVKIT | User-Supplied Parallel-Bus Controller |
-| MAX1338EVB16 | Windows Software                      |
+| MAX1338EVB16 | Windows Software |
 
 Note: The MAX1338 software is included with the MAX1338 EV kit  but  is  designed for use with the complete EV system. The EV system includes both the Maxim µC module and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim µC module.
 
@@ -48,22 +48,22 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX1338EVKIT Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                     |
-|------------------|-------|-----------------------------------------------------------------|
-| J3, J4           |     2 | 2 x 20, 0.1in, right-angle receptacles                          |
-| JU1, JU2, JU3    |     3 | 2-pin headers                                                   |
-| JU4-JU11         |     0 | Not installed (2-pin headers)                                   |
-| JU12, JU13, JU14 |     3 | 3-pin headers                                                   |
-| R1-R8            |     8 | 100k Ω ±5% resistors (0603)                                     |
-| R9-R16           |     8 | 10 Ω ±5% resistors (0603)                                       |
-| R17-R24          |     0 | Not installed (0603)                                            |
-| R25-R32          |     0 | Not installed (0603)                                            |
-| U1               |     1 | 4-channel/14-bit ADC MAX1338ETN (56 TQFN-EP 8mm x 8mm)          |
-| U2-U5            |     0 | Not installed (8-pin SO buffers)                                |
-| U6               |     1 | Ultra-high-precision voltage regulator MAX6126AASA25 (8-pin SO) |
-| None             |     1 | MAX1338 EV kit PC board                                         |
-| None             |     6 | Shunts                                                          |
-| None             |     1 | MAX1338 EV kit software, CD-ROM                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3, J4 | 2 | 2 x 20, 0.1in, right-angle receptacles |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| JU4-JU11 | 0 | Not installed (2-pin headers) |
+| JU12, JU13, JU14 | 3 | 3-pin headers |
+| R1-R8 | 8 | 100k Ω ±5% resistors (0603) |
+| R9-R16 | 8 | 10 Ω ±5% resistors (0603) |
+| R17-R24 | 0 | Not installed (0603) |
+| R25-R32 | 0 | Not installed (0603) |
+| U1 | 1 | 4-channel/14-bit ADC MAX1338ETN (56 TQFN-EP 8mm x 8mm) |
+| U2-U5 | 0 | Not installed (8-pin SO buffers) |
+| U6 | 1 | Ultra-high-precision voltage regulator MAX6126AASA25 (8-pin SO) |
+| None | 1 | MAX1338 EV kit PC board |
+| None | 6 | Shunts |
+| None | 1 | MAX1338 EV kit software, CD-ROM |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -79,25 +79,25 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| Murata     | 770-436-1300 | www.murata.com        |
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX1338 when contacting these component suppliers.
 
 ## MAX1338EV Kit Files
 
-| INSTALL.EXE   | Installs the EV kit files on your computer   |
-|---------------|----------------------------------------------|
-| MAX1338.EXE   | Application program                          |
-| MAX1338.C16   | 68HC16MOD-16WIDE firmware                    |
-| HELPFILE.HTM  | MAX1338 EV kit help file                     |
-| UNINST.INI    | Uninstalls the EV kit software               |
-| MAX1338.ASM   | 68HC16MOD-16WIDE firmware source file        |
-| EVKIT2.ASM    | 68HC16MOD-16WIDE firmware source file        |
-| GPT.ASM       | 68HC16MOD-16WIDE firmware source file        |
-| QSPI.ASM      | 68HC16MOD-16WIDE firmware source file        |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| - | - |
+| MAX1338.EXE | Application program |
+| MAX1338.C16 | 68HC16MOD-16WIDE firmware |
+| HELPFILE.HTM | MAX1338 EV kit help file |
+| UNINST.INI | Uninstalls the EV kit software |
+| MAX1338.ASM | 68HC16MOD-16WIDE firmware source file |
+| EVKIT2.ASM | 68HC16MOD-16WIDE firmware source file |
+| GPT.ASM | 68HC16MOD-16WIDE firmware source file |
+| QSPI.ASM | 68HC16MOD-16WIDE firmware source file |
 
 ## Quick Start
 
@@ -230,26 +230,26 @@ The following tables (Tables 1-7) explain the functionality of each jumper on th
 
 ## Table 1. Reference Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                               |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Short*           | Select on-board 2.5V reference (MAX6126) as voltage reference.                                                                                                            |
-| JU1      | Open             | Select internal 2.5V reference or user-supplied external voltage on REF pad as voltage reference. Note that the user-supplied external voltage must be between 2V and 3V. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Short* | Select on-board 2.5V reference (MAX6126) as voltage reference. |
+| JU1 | Open | Select internal 2.5V reference or user-supplied external voltage on REF pad as voltage reference. Note that the user-supplied external voltage must be between 2V and 3V. |
 
 ## Table 2. ADC Clock Source Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                   |
-|----------|------------------|-----------------------------------------------|
-| JU2      | Short*           | Select internal clock as ADC system clock.    |
-| JU2      | Open             | Select external ECLK SMA as ADC system clock. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | Short* | Select internal clock as ADC system clock. |
+| JU2 | Open | Select external ECLK SMA as ADC system clock. |
 
 * Default configuration
 
 Table 3. Autoread Mode
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU3      | Short            | Connects RD and EOC lines for autoread mode. |
-| JU3      | Open*            | Disables autoread mode.                      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | Short | Connects RD and EOC lines for autoread mode. |
+| JU3 | Open* | Disables autoread mode. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -257,31 +257,31 @@ Table 3. Autoread Mode
 
 ## Table 4. Buffered Input Select (Not Installed)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                 |
-|----------|------------------|---------------------------------------------|
-| JU4-JU11 | Short            | Select buffered input for AIN_+ or AIN_-.   |
-| JU4-JU11 | Open*            | Select unbuffered input for AIN_+ or AIN_-. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4-JU11 | Short | Select buffered input for AIN_+ or AIN_-. |
+| JU4-JU11 | Open* | Select unbuffered input for AIN_+ or AIN_-. |
 
 ## Table 5. ADC System Clock Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                   |
-|----------|------------------|-----------------------------------------------|
-| JU12     | 1-2*             | Select internal clock as ADC system clock.    |
-| JU12     | 2-3              | Select external ECLK SMA as ADC system clock. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU12 | 1-2* | Select internal clock as ADC system clock. |
+| JU12 | 2-3 | Select external ECLK SMA as ADC system clock. |
 
 ## Table 6. DVDD Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                         |
-|----------|------------------|-----------------------------------------------------|
-| JU13     | 1-2              | DVDD supplied from DVDD pad.                        |
-| JU13     | 2-3*             | DVDD connected to VCC supply from 68HC16MOD-16WIDE. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU13 | 1-2 | DVDD supplied from DVDD pad. |
+| JU13 | 2-3* | DVDD connected to VCC supply from 68HC16MOD-16WIDE. |
 
 ## Table 7. DRVDD Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                          |
-|----------|------------------|------------------------------------------------------|
-| JU14     | 1-2              | DRVDD supplied from DRVDD pad.                       |
-| JU14     | 2-3*             | DRVDD connected to VCC supply from 68HC16MOD-16WIDE. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU14 | 1-2 | DRVDD supplied from DRVDD pad. |
+| JU14 | 2-3* | DRVDD connected to VCC supply from 68HC16MOD-16WIDE. |
 
 ## General Troubleshooting
 

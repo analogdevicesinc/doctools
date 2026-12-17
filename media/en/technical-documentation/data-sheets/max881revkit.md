@@ -7,26 +7,26 @@ The MAX881R evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1, C2, C3    |     3 | 1µF, 16V, low-ESR ceramic capacitors Taiyo Yuden EMK316BJ105KL  |
-| C4            |     1 | 4.7µF, 10V, low-ESR ceramic capacitor Taiyo Yuden LMK316BJ475ML |
-| J1            |     1 | Scope-probe connector Berg Electronics 33JR135-1                |
-| JU1           |     1 | 2-pin jumper                                                    |
-| R1            |     0 | Not installed                                                   |
-| R2            |     1 | 100k Ω , 1% resistor                                            |
-| R3, R4        |     2 | 1M Ω resistors                                                  |
-| U1            |     1 | MAX881RREUB                                                     |
-| None          |     1 | Shunt                                                           |
-| None          |     1 | Printed circuit board                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 1µF, 16V, low-ESR ceramic capacitors Taiyo Yuden EMK316BJ105KL |
+| C4 | 1 | 4.7µF, 10V, low-ESR ceramic capacitor Taiyo Yuden LMK316BJ475ML |
+| J1 | 1 | Scope-probe connector Berg Electronics 33JR135-1 |
+| JU1 | 1 | 2-pin jumper |
+| R1 | 0 | Not installed |
+| R2 | 1 | 100k Ω , 1% resistor |
+| R3, R4 | 2 | 1M Ω resistors |
+| U1 | 1 | MAX881RREUB |
+| None | 1 | Shunt |
+| None | 1 | Printed circuit board |
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE          | FAX            |
-|------------------|----------------|----------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Berg Electronics | (317) 738-2800 | (317) 738-2858 |
-| Sprague          | (603) 224-1961 | (603) 224-1430 |
-| Taiyo Yuden      | (408) 573-4150 | (408) 573-4159 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Taiyo Yuden | (408) 573-4150 | (408) 573-4159 |
 
 <!-- image -->
 
@@ -42,9 +42,9 @@ The MAX881R evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX881REVKIT | -40°C to +85°C | 10 µMAX      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX881REVKIT | -40°C to +85°C | 10 µMAX |
 
 ## Quick Start
 
@@ -83,10 +83,10 @@ Output ripple with the supplied components is typically 1mVp-p. For lower output
 
 Figure 1.  MAX881R EV Kit Schematic
 
-| SHUNT POSITION   | MAX881R FUNCTION                                |
-|------------------|-------------------------------------------------|
-| Open             | Device enabled, or apply signal to the SHDN pad |
-| Closed           | Device disabled                                 |
+| SHUNT POSITION | MAX881R FUNCTION |
+| - | - |
+| Open | Device enabled, or apply signal to the SHDN pad |
+| Closed | Device disabled |
 
 <!-- image -->
 

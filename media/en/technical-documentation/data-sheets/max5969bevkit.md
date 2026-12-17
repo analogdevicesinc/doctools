@@ -31,20 +31,20 @@ The EV kit  also  features  a  galvanically  isolated  22.7W, 600kHz switching f
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5969BEVKIT+ | EV Kit |
 
 +Denotes lead(Pb)-free and RoHS compliant.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1            |     1 | 0.1 F F Q 10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A104K      |
-| C2            |     1 | 0.1 F F Q 10%, 100V X7R ceramic capacitor (0603) Murata GRM188R72A104K      |
-| C3            |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H102K        |
-| C4            |     1 | 1000pF Q 10%, 250V AC X7R ceramic capacitor (1206) AVX Corp. 1206GC102KAT1A |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F Q 10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A104K |
+| C2 | 1 | 0.1 F F Q 10%, 100V X7R ceramic capacitor (0603) Murata GRM188R72A104K |
+| C3 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H102K |
+| C4 | 1 | 1000pF Q 10%, 250V AC X7R ceramic capacitor (1206) AVX Corp. 1206GC102KAT1A |
 
 IEEE is a registered service mark of the Institute of Electrical and Electronics Engineers, Inc.
 
@@ -54,21 +54,21 @@ IEEE is a registered service mark of the Institute of Electrical and Electronics
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C5, C8        |     2 | 1 F F Q 10%, 100V X7R ceramic capacitors (1210) Murata GRM32CR72A105K                  |
-| C6            |     1 | 4.7 F F Q 20%, 35V aluminum electrolytic capacitor (4mm x 5.8mm) Panasonic EEEFK1V4R7R |
-| C7            |     1 | 68 F F Q 20%, 63V aluminum electrolytic capacitor (8mm x 10.2mm) SANYO 63CE68FS        |
-| C9, C12, C20  |     3 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K                 |
-| C10           |     1 | 330pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H331K                    |
-| C11           |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K                  |
-| C13           |     1 | 5600pF Q 10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E562K                   |
-| C14           |     1 | 100pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H101J                     |
-| C15           |     1 | 8200pF Q 10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E822K                   |
-| C16           |     1 | 2200pF Q 10%, 250VAC X7R UL ceramic capacitor (1812) Murata GA343QR7GD222K             |
-| C17, C18, C19 |     3 | 47 F F Q 10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C476K                  |
-| C21           |     0 | Not installed, capacitor (0805)                                                        |
-| C24           |     0 | Not installed, capacitor (0402)                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5, C8 | 2 | 1 F F Q 10%, 100V X7R ceramic capacitors (1210) Murata GRM32CR72A105K |
+| C6 | 1 | 4.7 F F Q 20%, 35V aluminum electrolytic capacitor (4mm x 5.8mm) Panasonic EEEFK1V4R7R |
+| C7 | 1 | 68 F F Q 20%, 63V aluminum electrolytic capacitor (8mm x 10.2mm) SANYO 63CE68FS |
+| C9, C12, C20 | 3 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C10 | 1 | 330pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H331K |
+| C11 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C13 | 1 | 5600pF Q 10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E562K |
+| C14 | 1 | 100pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H101J |
+| C15 | 1 | 8200pF Q 10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E822K |
+| C16 | 1 | 2200pF Q 10%, 250VAC X7R UL ceramic capacitor (1812) Murata GA343QR7GD222K |
+| C17, C18, C19 | 3 | 47 F F Q 10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C476K |
+| C21 | 0 | Not installed, capacitor (0805) |
+| C24 | 0 | Not installed, capacitor (0402) |
 
 PowerDI is a registered trademark of Diodes Incorporated.
 
@@ -76,23 +76,23 @@ MagJack is a registered trademark of Bel Fuse Inc.
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                     |
-|-----------------------|-------|---------------------------------------------------------------------------------|
-| D1                    |     1 | 56.7V, 600W transient voltage suppressor (SMB) Fairchild SMBJ51A (Top Mark: MZ) |
-| D2                    |     1 | 100V, 2A diode rectifier (SMB) Diodes Inc. ES2B-13-F                            |
-| D3, D4                |     2 | 200V, 1A bridge rectifiers (MiniDIP) Diodes Inc. HD02                           |
-| D5                    |     1 | 27V, 500mW zener diode (SOD123) Diodes Inc. BZT52C27 (Top Mark: WP)             |
-| D6                    |     1 | 75V, 150mA switching diode (SOD323) Diodes Inc. 1N4148WS (Top Mark: T4 or T6)   |
-| D7                    |     1 | 60V, 7A Schottky diode (PowerDI ® 5) Diodes Inc. PDS760                         |
-| J3                    |     1 | Modular side-entry, 8-position jack assembly Tyco Electronics 5520252-4         |
-| L1                    |     1 | 3.3 F H, 2.26A inductor Cooper Bussmann SD53-3R3-R (Top Mark: C)                |
-| N1                    |     1 | 150V, 4.1A n-channel MOSFET (8 SO) Fairchild FDS2582                            |
-| Q1                    |     0 | Not installed, transistor (SOT23)                                               |
-| RJ45                  |     1 | 1GbE IEEE 802.3af/at-compliant RJ45 MagJack ® Bel Fuse 0826-1X1T-GH-F           |
-| R1, R8                |     2 | 24.9k I Q 1% resistors (0603)                                                   |
-| R2                    |     1 | 30.9 I Q 1% resistor (0805)                                                     |
-| R3, R7                |     2 | 59k I Q 1% resistors (0402)                                                     |
-| R4, R5, R30, R32, R33 |     0 | Not installed, resistors (0402)                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 56.7V, 600W transient voltage suppressor (SMB) Fairchild SMBJ51A (Top Mark: MZ) |
+| D2 | 1 | 100V, 2A diode rectifier (SMB) Diodes Inc. ES2B-13-F |
+| D3, D4 | 2 | 200V, 1A bridge rectifiers (MiniDIP) Diodes Inc. HD02 |
+| D5 | 1 | 27V, 500mW zener diode (SOD123) Diodes Inc. BZT52C27 (Top Mark: WP) |
+| D6 | 1 | 75V, 150mA switching diode (SOD323) Diodes Inc. 1N4148WS (Top Mark: T4 or T6) |
+| D7 | 1 | 60V, 7A Schottky diode (PowerDI ® 5) Diodes Inc. PDS760 |
+| J3 | 1 | Modular side-entry, 8-position jack assembly Tyco Electronics 5520252-4 |
+| L1 | 1 | 3.3 F H, 2.26A inductor Cooper Bussmann SD53-3R3-R (Top Mark: C) |
+| N1 | 1 | 150V, 4.1A n-channel MOSFET (8 SO) Fairchild FDS2582 |
+| Q1 | 0 | Not installed, transistor (SOT23) |
+| RJ45 | 1 | 1GbE IEEE 802.3af/at-compliant RJ45 MagJack ® Bel Fuse 0826-1X1T-GH-F |
+| R1, R8 | 2 | 24.9k I Q 1% resistors (0603) |
+| R2 | 1 | 30.9 I Q 1% resistor (0805) |
+| R3, R7 | 2 | 59k I Q 1% resistors (0402) |
+| R4, R5, R30, R32, R33 | 0 | Not installed, resistors (0402) |
 
 <!-- image -->
 
@@ -102,48 +102,48 @@ MagJack is a registered trademark of Bel Fuse Inc.
 
 * EP = Exposed pad.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                      |
-|--------------------|-------|------------------------------------------------------------------|
-| R6                 |     1 | 1.37M I Q 1% resistor (0402)                                     |
-| R9, R10            |     2 | 10 I Q 5% resistors (0805)                                       |
-| R11, R19           |     2 | 1k I Q 1% resistors (0402)                                       |
-| R12, R13           |     2 | 0.39 I Q 1%, 0.25W sense resistors (0805) Panasonic ERJ-6BQFR39V |
-| R14                |     1 | 8.25k I Q 1% resistor (0402)                                     |
-| R15                |     1 | 845 I Q 1% resistor (0402)                                       |
-| R16                |     1 | 4.99k I Q 1% resistor (0402)                                     |
-| R17, R18, R22      |     3 | 10k I Q 1% resistors (0402)                                      |
-| R20                |     1 | 0 I Q 5% resistor (0402)                                         |
-| R21                |     1 | 3.32k I Q 1% resistor (0402)                                     |
-| R23                |     1 | 9.53k I Q 1% resistor (0402)                                     |
-| R24                |     1 | 23.2k I Q 1% resistor (0402)                                     |
-| R25                |     1 | 2.49k I Q 1% resistor (0402)                                     |
-| R26                |     0 | Not installed, resistor (0805)                                   |
-| R27, R28, R29, R31 |     4 | 75 I Q 5% resistors (0402)                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6 | 1 | 1.37M I Q 1% resistor (0402) |
+| R9, R10 | 2 | 10 I Q 5% resistors (0805) |
+| R11, R19 | 2 | 1k I Q 1% resistors (0402) |
+| R12, R13 | 2 | 0.39 I Q 1%, 0.25W sense resistors (0805) Panasonic ERJ-6BQFR39V |
+| R14 | 1 | 8.25k I Q 1% resistor (0402) |
+| R15 | 1 | 845 I Q 1% resistor (0402) |
+| R16 | 1 | 4.99k I Q 1% resistor (0402) |
+| R17, R18, R22 | 3 | 10k I Q 1% resistors (0402) |
+| R20 | 1 | 0 I Q 5% resistor (0402) |
+| R21 | 1 | 3.32k I Q 1% resistor (0402) |
+| R23 | 1 | 9.53k I Q 1% resistor (0402) |
+| R24 | 1 | 23.2k I Q 1% resistor (0402) |
+| R25 | 1 | 2.49k I Q 1% resistor (0402) |
+| R26 | 0 | Not installed, resistor (0805) |
+| R27, R28, R29, R31 | 4 | 75 I Q 5% resistors (0402) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| R34           |     1 | 100k I Q 5% resistor (0402)                                                     |
-| T1            |     1 | 12V, 30W flyback transformer Pulse PA2669NL EP13-10                             |
-| U1            |     1 | IEEE 802.3af-compliant PD (10 TDFN-EP*) Maxim MAX5969BETB+                      |
-| U2            |     1 | Current-mode PWM controller (10 F MAX ® ) Maxim MAX15000AEUB+                   |
-| U3            |     1 | 70V, 200% to 400% phototransistor CTR (4 surface-mount DIP) Fairchild FOD817CSD |
-| U4            |     1 | 2.5V precision shunt regulator (5 SOT23)                                        |
-| -             |     1 | PCB: MAX5969B EVALUATION KIT+                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R34 | 1 | 100k I Q 5% resistor (0402) |
+| T1 | 1 | 12V, 30W flyback transformer Pulse PA2669NL EP13-10 |
+| U1 | 1 | IEEE 802.3af-compliant PD (10 TDFN-EP*) Maxim MAX5969BETB+ |
+| U2 | 1 | Current-mode PWM controller (10 F MAX ® ) Maxim MAX15000AEUB+ |
+| U3 | 1 | 70V, 200% to 400% phototransistor CTR (4 surface-mount DIP) Fairchild FOD817CSD |
+| U4 | 1 | 2.5V precision shunt regulator (5 SOT23) |
+| - | 1 | PCB: MAX5969B EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Bel Fuse Inc.                          | 201-432-0463 | www.belfuse.com             |
-| Cooper Bussmann                        | 916-941-1117 | www.cooperet.com            |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Bel Fuse Inc. | 201-432-0463 | www.belfuse.com |
+| Cooper Bussmann | 916-941-1117 | www.cooperet.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Pulse Engineering                      | 858-674-8100 | www.pulseeng.com            |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyo.com               |
-| Tyco Electronics                       | 800-522-6752 | www.tycoelectronics.com     |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Pulse Engineering | 858-674-8100 | www.pulseeng.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com |
+| Tyco Electronics | 800-522-6752 | www.tycoelectronics.com |
 
 Note: Indicate that you are using the MAX5969B when contacting these component suppliers.
 
@@ -202,14 +202,14 @@ Table 1. PD Classification Signature Selection
 
 power source. The wall adapter power-source operatingvoltage range must be within +30V to +57V for the EV kit.
 
-|   CLASS | MAXIMUM POWER USED BY PD (W)   |   RESISTOR R2 ( I ) |
-|---------|--------------------------------|---------------------|
-|       0 | 0.44 to 12.95                  |                 619 |
-|       1 | 0.44 to 3.84                   |                 118 |
-|       2 | 3.84 to 6.49                   |                66.5 |
-|       3 | 6.49 to 12.95                  |                43.2 |
-|       4 | 12.95 to 25.5                  |                30.9 |
-|       5 | > 25.5                         |                21.5 |
+| CLASS | MAXIMUM POWER USED BY PD (W) | RESISTOR R2 ( I ) |
+| - | - | - |
+| 0 | 0.44 to 12.95 | 619 |
+| 1 | 0.44 to 3.84 | 118 |
+| 2 | 3.84 to 6.49 | 66.5 |
+| 3 | 6.49 to 12.95 | 43.2 |
+| 4 | 12.95 to 25.5 | 30.9 |
+| 5 | > 25.5 | 21.5 |
 
 Under severe fault or failure conditions, this EV kit can dissipate large amounts of power, which could result in the mechanical ejection of a component or of component debris at high velocity. Operate this EV kit with care to avoid possible personal injury.
 

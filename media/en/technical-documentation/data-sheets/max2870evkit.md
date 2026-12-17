@@ -119,8 +119,8 @@ Evaluate: MAX2870/MAX2871
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2870VKIT# | EV Kit |
 | MAX2871VKIT# | EV Kit |
 
@@ -134,11 +134,11 @@ Note: Customers using older versions of the MAX2870 EV kit can access the EV kit
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                    | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------|-----------------|
-|                 0 | 9/13            | Initial release                                                | -               |
-|                 1 | 10/14           | Added MAX2871 to data sheet                                    | 1-15            |
-|                 2 | 11/15           | Step 4 added to hardware connections to terminate unused ports | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/13 | Initial release | - |
+| 1 | 10/14 | Added MAX2871 to data sheet | 1-15 |
+| 2 | 11/15 | Step 4 added to hardware connections to terminate unused ports | 1 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -154,24 +154,24 @@ Evaluate: MAX2870/MAX2871
 
 -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-|   Item |   Qty | Reference          | Value              | Toler   | Description                            | Part Name                                  | Manufacturer   | Part Number       |
-|--------|-------|--------------------|--------------------|---------|----------------------------------------|--------------------------------------------|----------------|-------------------|
-|      1 |     1 | C72                | 10nF               | 10%     | Capacitor                              | 0.01UF_10%_TR\GRM155R71E\610MURA, 10nF,10% |                | GRM155R71E103K    |
-|      2 |     5 | C28-29 C41 C44 C71 | 0.1uF              | 10%     | 0603 Capacitor                         | 0.1UF_10%_TR\GRM188R71C\610MURA,0 .1uF,10% |                | GRM188R71C104K    |
-|      3 |     4 | D1 D3-5            | Green LED          |         | GREEN LED                              | 0603_LED,Green LED                         |                | LT L29S-P2R1-25-Z |
-|      4 |     1 | D2                 | Diode              |         | GENERIC DIODE AXIAL LEAD               | 1N4001,Diode                               |                | 1N4001            |
-|      5 |     2 | C38 C56            | 330pF              | 10%     | 0402 Capacitor                         | 330PF_10%_TR\GRM155R71H\610MURA, 330pF,10% |                | GRM155R71H331K    |
-|      6 |     2 | C42-43             | 33pF               | 5%      | 0402 Capacitor                         | 33PF_5%_TR\GRM1555C1H\610MURA,33 pF,5%     |                | GRM1555C1H330J    |
-|      7 |     1 | U6                 | SN74LV07ADR        |         | Hex Buffer/Driver OC                   | 74LV07A,SN74LV07ADR                        |                | SN74LV07ADR       |
-|      8 |     1 | GNDSUPPLY          | Bananna Plug Black |         | Red Bananna Plug                       | BANANNA_JACK,Bananna Plug Black            |                | 571-0500-01       |
-|      9 |     1 | VSUPPLY            | Bananna Plug Red   |         | Red Bananna Plug                       | BANANNA_JACK,Bananna Plug Red              |                | 571-0500-01       |
-|     10 |     0 | S1                 | NPI                |         | Shield                                 | BMIS-203MOD1,NPI                           |                | BMI-S-205         |
-|     11 |     2 | C48 C50            | 4.7 uf             |         | 0805 Capacitor                         | CAP0805MIL,4.7 uf                          | MURATA         | GRM219R61A475K    |
-|     12 |     2 | C23 C37            | 10uF               | 10%     | Tantalum Capacitor - C-Case            | CAPT6032N,10uF,10%                         |                | TAJC106K016R      |
-|     13 |     1 | Y1                 | ECS-60-20-5PX-TR   |         | 6 MHz Crystal                          | CSM-7,ECS-60-20-5PX-TR                     |                | ECS-60-20-5PX-TR  |
-|     14 |     1 | U2                 | CWX823-050.0M      |         |                                        | CWX8XX_5X7MM,CWX823-050.0M                 |                | CWX823-050.0M     |
-|     15 |     0 | INTF2400           | Open               |         | 0.1 Centers 2x10 Header                | INTERFACE_2300\730\HEAD,Open               |                | PEC36DAAN         |
-|     16 |     1 | JP14               | 2 Pin Header       |         | 2 Pin In-Line Header - 100 Mil Centers | JUMPER2,2 Pin Header                       |                | PEC36SAAN         |
+| Item | Qty | Reference | Value | Toler | Description | Part Name | Manufacturer | Part Number |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 1 | C72 | 10nF | 10% | Capacitor | 0.01UF_10%_TR\GRM155R71E\610MURA, 10nF,10% |  | GRM155R71E103K |
+| 2 | 5 | C28-29 C41 C44 C71 | 0.1uF | 10% | 0603 Capacitor | 0.1UF_10%_TR\GRM188R71C\610MURA,0 .1uF,10% |  | GRM188R71C104K |
+| 3 | 4 | D1 D3-5 | Green LED |  | GREEN LED | 0603_LED,Green LED |  | LT L29S-P2R1-25-Z |
+| 4 | 1 | D2 | Diode |  | GENERIC DIODE AXIAL LEAD | 1N4001,Diode |  | 1N4001 |
+| 5 | 2 | C38 C56 | 330pF | 10% | 0402 Capacitor | 330PF_10%_TR\GRM155R71H\610MURA, 330pF,10% |  | GRM155R71H331K |
+| 6 | 2 | C42-43 | 33pF | 5% | 0402 Capacitor | 33PF_5%_TR\GRM1555C1H\610MURA,33 pF,5% |  | GRM1555C1H330J |
+| 7 | 1 | U6 | SN74LV07ADR |  | Hex Buffer/Driver OC | 74LV07A,SN74LV07ADR |  | SN74LV07ADR |
+| 8 | 1 | GNDSUPPLY | Bananna Plug Black |  | Red Bananna Plug | BANANNA_JACK,Bananna Plug Black |  | 571-0500-01 |
+| 9 | 1 | VSUPPLY | Bananna Plug Red |  | Red Bananna Plug | BANANNA_JACK,Bananna Plug Red |  | 571-0500-01 |
+| 10 | 0 | S1 | NPI |  | Shield | BMIS-203MOD1,NPI |  | BMI-S-205 |
+| 11 | 2 | C48 C50 | 4.7 uf |  | 0805 Capacitor | CAP0805MIL,4.7 uf | MURATA | GRM219R61A475K |
+| 12 | 2 | C23 C37 | 10uF | 10% | Tantalum Capacitor - C-Case | CAPT6032N,10uF,10% |  | TAJC106K016R |
+| 13 | 1 | Y1 | ECS-60-20-5PX-TR |  | 6 MHz Crystal | CSM-7,ECS-60-20-5PX-TR |  | ECS-60-20-5PX-TR |
+| 14 | 1 | U2 | CWX823-050.0M |  |  | CWX8XX_5X7MM,CWX823-050.0M |  | CWX823-050.0M |
+| 15 | 0 | INTF2400 | Open |  | 0.1 Centers 2x10 Header | INTERFACE_2300\730\HEAD,Open |  | PEC36DAAN |
+| 16 | 1 | JP14 | 2 Pin Header |  | 2 Pin In-Line Header - 100 Mil Centers | JUMPER2,2 Pin Header |  | PEC36SAAN |
 
 <!-- image -->
 

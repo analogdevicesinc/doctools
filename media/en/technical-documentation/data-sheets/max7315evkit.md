@@ -13,21 +13,21 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX7315 when contacting this component supplier.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
-| C2, C3        |     2 | 10µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106M |
-| D1, D2        |     2 | RGB LEDs (2.7mm x 2.4mm x 0.95mm)                               |
-| D3, D4, D5    |     3 | White LEDs (PLCC-2)                                             |
-| J1            |     1 | 2 x 10 right-angle female receptacle                            |
-| JU1, JU2, JU5 |     3 | 5-pin headers                                                   |
-| JU3, JU4, JU7 |     3 | 3-pin headers                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
+| C2, C3 | 2 | 10µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106M |
+| D1, D2 | 2 | RGB LEDs (2.7mm x 2.4mm x 0.95mm) |
+| D3, D4, D5 | 3 | White LEDs (PLCC-2) |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1, JU2, JU5 | 3 | 5-pin headers |
+| JU3, JU4, JU7 | 3 | 3-pin headers |
 
 ## Features
 
@@ -42,10 +42,10 @@ Note: Indicate that you are using the MAX7315 when contacting this component sup
 
 ## Ordering Information
 
-| PART        | TYPE                         | INTERFACE                          |
-|-------------|------------------------------|------------------------------------|
-| EV kit      | User-supplied I 2C interface | MAX7315EVKIT +                     |
-| + EV system | board                        | MAX7315EVCMAXQU CMAXQUSB interface |
+| PART | TYPE | INTERFACE |
+| - | - | - |
+| EV kit | User-supplied I 2C interface | MAX7315EVKIT + |
+| + EV system | board | MAX7315EVCMAXQU CMAXQUSB interface |
 
 Note: The MAX7315 EV kit software is included with the MAX7315 EV kit, but is designed for use with the complete EV system. The EV system includes both the Maxim CMAXQUSB interface board and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim CMAXQUSB board.
 
@@ -53,19 +53,19 @@ Note: The MAX7315 EV kit software is included with the MAX7315 EV kit, but is de
 
 ## MAX7315 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                  |
-|---------------|-------|----------------------------------------------|
-| JU6, JU8-JU13 |     7 | 2-pin headers                                |
-| R1, R4        |     2 | 270 Ω ±5% resistors (0603)                   |
-| R2, R5        |     2 | 240 Ω ±5% resistors (0603)                   |
-| R3, R6        |     2 | 160 Ω ±5% resistors (0603)                   |
-| R7, R8        |     2 | 100k Ω ±5% resistors (0603)                  |
-| R9, R10, R13  |     3 | 180 Ω ±5% resistors (0603)                   |
-| R11, R12      |     0 | Not installed, resistors (0603)              |
-| S1, S2        |     2 | Pushbutton switches                          |
-| U1            |     1 | MAX7315ATE+ (16-pin TQFN, 3mm x 3mm x 0.8mm) |
-| -             |    13 | Shunts                                       |
-| -             |     1 | MAX7315EVKIT+ PCB                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU6, JU8-JU13 | 7 | 2-pin headers |
+| R1, R4 | 2 | 270 Ω ±5% resistors (0603) |
+| R2, R5 | 2 | 240 Ω ±5% resistors (0603) |
+| R3, R6 | 2 | 160 Ω ±5% resistors (0603) |
+| R7, R8 | 2 | 100k Ω ±5% resistors (0603) |
+| R9, R10, R13 | 3 | 180 Ω ±5% resistors (0603) |
+| R11, R12 | 0 | Not installed, resistors (0603) |
+| S1, S2 | 2 | Pushbutton switches |
+| U1 | 1 | MAX7315ATE+ (16-pin TQFN, 3mm x 3mm x 0.8mm) |
+| - | 13 | Shunts |
+| - | 1 | MAX7315EVKIT+ PCB |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -77,10 +77,10 @@ Maxim Integrated Products
 
 ## MAX7315 EV System
 
-| PART          |   QTY | DESCRIPTION            |
-|---------------|-------|------------------------|
-| MAX7315EVKIT+ |     1 | MAX7315 EV kit         |
-| CMAXQUSB+     |     1 | Serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX7315EVKIT+ | 1 | MAX7315 EV kit |
+| CMAXQUSB+ | 1 | Serial-interface board |
 
 ## Quick Start
 
@@ -109,13 +109,13 @@ The MAX7315 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## MAX7315 EV Kit Files
 
-| FILE                     | DESCRIPTION                                |
-|--------------------------|--------------------------------------------|
-| INSTALL.EXE              | Installs the EV kit files on your computer |
-| MAX7315.EXE              | Application program                        |
-| FTD2XX.INF               | USB device driver file                     |
-| UNINST.INI               | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_ USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX7315.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_ USB.PDF | USB driver installation help file |
 
 - 6) Carefully connect the boards by aligning the MAX7315 EV kit's 20-pin connector with the 20-pin connector of the CMAXQUSB board.
 - 7) Connect the 5VDC power supply between the MAX7315 EV kit's VLED and GND pads.
@@ -125,13 +125,13 @@ The MAX7315 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1. MAX7315 EV Kit Default Jumper Positions
 
-| JUMPER        | SHUNT POSITION   | DESCRIPTION                                |
-|---------------|------------------|--------------------------------------------|
-| JU1, JU2, JU5 | 1-4              | I 2C slave address is 0xC6                 |
-| JU3, JU4      | 2-3              | P6, P7 set as input ports                  |
-| JU6           | 1-2              | INT /O8 uses on-board LED indicator        |
-| JU7           | 2-3              | CMAXQUSB provides the V+ power supply      |
-| JU8-JU13      | 1-2              | P0-P5 uses on-board input/output circuitry |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU5 | 1-4 | I 2C slave address is 0xC6 |
+| JU3, JU4 | 2-3 | P6, P7 set as input ports |
+| JU6 | 1-2 | INT /O8 uses on-board LED indicator |
+| JU7 | 2-3 | CMAXQUSB provides the V+ power supply |
+| JU8-JU13 | 1-2 | P0-P5 uses on-board input/output circuitry |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -228,10 +228,10 @@ The power supply for all LEDs must be powered by a user-provided 3.2V to 5.5V po
 
 ## Table 2. V+ Selection Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                   |
-|----------|------------------|-----------------------------------------------|
-| JU7      | 1-2              | User-provided 2.0V to 3.6V power supply (VCC) |
-| JU7      | 2-3*             | Powered by CMAXQUSB interface board           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | 1-2 | User-provided 2.0V to 3.6V power supply (VCC) |
+| JU7 | 2-3* | Powered by CMAXQUSB interface board |
 
 Figure 4. Registers Direct Access Tab
 
@@ -259,18 +259,18 @@ To use the MAX7315 EV kit with a user-supplied I 2 C interface, install the shun
 
 ## Table 3. Port Configurations
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                   |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| JU3      | 2-3*             | P7 set as input port, controlled by S1.                                                                                       |
-| JU3      | 1-2              | P7 set as output port, driving LED D3.                                                                                        |
-| JU3      | Open             | Use P7 pad to evaluate this I/O pin.                                                                                          |
-| JU4      | 2-3*             | P6 set as input port, controlled by S2.                                                                                       |
-| JU4      | 1-2              | P6 set as output port, driving LED D4.                                                                                        |
-| JU4      | Open             | Use P6 pad to evaluate this I/O pin.                                                                                          |
-| JU6      | 1-2*             | INT /O8 set as GPO or interrupt, driving LED D5.                                                                              |
-| JU6      | Open             | Use INT /O8 pad to evaluate this I/O pin.                                                                                     |
-| JU8-JU13 | 1-2*             | When P0-P5 are set as output ports, P0-P5 drive LED D1 and D2. When P0-P5 are set as input ports, they are pulled up by VLED. |
-| JU8-JU13 | Open*            | Use P0-P5 pads to evaluate the corresponding I/O pin.                                                                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 2-3* | P7 set as input port, controlled by S1. |
+| JU3 | 1-2 | P7 set as output port, driving LED D3. |
+| JU3 | Open | Use P7 pad to evaluate this I/O pin. |
+| JU4 | 2-3* | P6 set as input port, controlled by S2. |
+| JU4 | 1-2 | P6 set as output port, driving LED D4. |
+| JU4 | Open | Use P6 pad to evaluate this I/O pin. |
+| JU6 | 1-2* | INT /O8 set as GPO or interrupt, driving LED D5. |
+| JU6 | Open | Use INT /O8 pad to evaluate this I/O pin. |
+| JU8-JU13 | 1-2* | When P0-P5 are set as output ports, P0-P5 drive LED D1 and D2. When P0-P5 are set as input ports, they are pulled up by VLED. |
+| JU8-JU13 | Open* | Use P0-P5 pads to evaluate the corresponding I/O pin. |
 
 * Default position.
 

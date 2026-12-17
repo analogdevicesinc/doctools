@@ -79,10 +79,10 @@ where I GATE is	 5.9µA	 (typ),	 ∆t	 is	 the	 desired	 slew	 rate, and	 ∆V G
 
 ## Table 1. JU1 Jumper Selection (CB)
 
-| SHUNT POSITION   | CB PIN CONNECTED TO   | CURRENT LIMIT   |
-|------------------|-----------------------|-----------------|
-| 1-2*             | R5                    | 6.6A            |
-| 2-3              | R11                   | Adjustable      |
+| SHUNT POSITION | CB PIN CONNECTED TO | CURRENT LIMIT |
+| - | - | - |
+| 1-2* | R5 | 6.6A |
+| 2-3 | R11 | Adjustable |
 
 *Default position.
 
@@ -102,28 +102,28 @@ The  EV  kit  provides  an  option  to  configure  the  undervoltage/overvoltage
 
 Table 2. JU2 and JU3 Jumpers Selection
 
-| SHUNT POSITION      | EN/ PRSNT CONNECTIONS                | EV KIT OPERATION           |
-|---------------------|--------------------------------------|----------------------------|
+| SHUNT POSITION | EN/ PRSNT CONNECTIONS | EV KIT OPERATION |
+| - | - | - |
 | Not installed (JU2) | EN pulled to REG with a 100kΩ pullup | OUT enabled with PRSNT low |
-| Installed (JU3)     | PRSNT forced to GND                  | OUT enabled with EN high   |
+| Installed (JU3) | PRSNT forced to GND | OUT enabled with EN high |
 
 *Default position.
 
 ## Table 3. JU4 and JU5 Jumpers Selection
 
-| SHUNT POSITION      | TIMER CONNECTED TO   | t FCD      |
-|---------------------|----------------------|------------|
-| Not installed (JU4) | R6                   | Adjustable |
-| Installed (JU5)     | REG                  | 200ns      |
+| SHUNT POSITION | TIMER CONNECTED TO | t FCD |
+| - | - | - |
+| Not installed (JU4) | R6 | Adjustable |
+| Installed (JU5) | REG | 200ns |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| STMicroelectronics                     | 408-452-8585 | www.us.st.com               |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| STMicroelectronics | 408-452-8585 | www.us.st.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -131,8 +131,8 @@ Indicate that you are using the MAX15095A when contacting these component suppli
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15095AEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -155,33 +155,33 @@ where t FCD  is the fast-trip comparator response time in µs and	R6	is	the	tota
 
 ## MAX15095A EV Kit Bill of Materials
 
-|   ITEM |   QTY | REFERENCE DESIGNATOR                            | MFG PART NUMBER                                                    | DESCRIPTION                                                                                                             |
-|--------|-------|-------------------------------------------------|--------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-|      1 |     2 | C1, C2                                          | GRM188R71E105KA12D; CGA3E1X7R1E105K; TMK107B7105KA; 06033C105KAT2A | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                |
-|      2 |     1 | C3                                              | C0603X7R500562KNP; GRM188R71H562K                                  | CAPACITOR; SMT (0603); CERAMIC CHIP; 5600PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                             |
-|      3 |     6 | C6-C11                                          | GRM31CR71E106KA12L; CL31B106KAHNNN                                 | CAPACITOR; SMT (1206); CERAMIC CHIP; 10UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                               |
-|      4 |     1 | D1                                              | SMBJ18A                                                            | DIODE; TVS; SMB (DO-214AA); PIV=18V; IF=20.6A                                                                           |
-|      5 |     6 | REG, VCC, GATE, GDRV, TIMER, UV/OV              | 5010                                                               | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE                                                                       |
-|      6 |     2 | GND, GND_1                                      | 7007                                                               | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK                                                      |
-|      7 |     2 | IN, OUT                                         | 7006                                                               | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED                                                        |
-|      8 |     1 | JU1                                             | PEC03SAAN                                                          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                               |
-|      9 |     5 | JU2-JU6                                         | PEC02SAAN                                                          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                               |
-|     10 |     4 | MTH1-MTH4                                       | P440.375                                                           | MACHINE SCREW; SLOTTED; PAN; 4-40IN; 3/8IN; NYLON                                                                       |
-|     11 |     4 | MTH1-MTH4                                       | 1902B                                                              | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 3/8IN; NYLON                                                                    |
-|     12 |    14 | PG, XIN1-XIN3, PRSNT, XGND1-XGND6, XOUT1- XOUT3 | 9020 BUSS                                                          | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                |
-|     13 |     1 | Q1                                              | IRLR8721TRPBF                                                      | TRAN; HEXFET POWER MOSFET; NCH; DPAK; PD-(65W); I- (65A); V-(30V)                                                       |
-|     14 |     1 | R1                                              | ERJ-3EKF1783V                                                      | RESISTOR; 0603; 178K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                 |
-|     15 |     1 | R2                                              | CRCW060315K0FK                                                     | RESISTOR, 0603, 15K OHM,1%, 100PPM, 0.10W, THICK FILM                                                                   |
-|     16 |     2 | R3, R4                                          | ERA-V15J100V                                                       | RESISTOR; 0603; 10 OHM; 5%; 1500PPM; 0.063W; METAL FILM                                                                 |
-|     17 |     1 | R5                                              | CRCW060341K2FK                                                     | RESISTOR; 0603; 41.2K OHM; 1%; 100PPM; 0.10W; METAL FILM                                                                |
-|     18 |     1 | R6                                              | 3296Y-1-504LF                                                      | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 500K OHM; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER                          |
-|     19 |     3 | R7-R9                                           | RC0603JR-07100KL                                                   | RESISTOR; 0603; 100K OHM; 5%; 100PPM; 0.1W; THICK FILM                                                                  |
-|     20 |     1 | R10                                             | CRCW060349R9FK                                                     | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                 |
-|     21 |     1 | R11                                             | 3296W-1-503LF                                                      | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 50K OHM; 10%; 100PPM; 0.5W; MOLDER CERAMIC OVER METAL FILM                          |
-|     22 |     1 | R12                                             | CRCW06030000Z0                                                     | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM                                                                     |
-|     23 |     5 | SU1-SU5                                         | STC02SYAN                                                          | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
-|     24 |     1 | U1                                              | MAX15095A                                                          | EVKIT PART-IC; MAX15095A; PKG. OUTLINE DWG.:21- 100198; PKG. LAND PATTERN: 90-XXXX                                      |
-|     25 |       | 1 PCB                                           | MAX15095                                                           | PCB:MAX15095                                                                                                            |
+| ITEM | QTY | REFERENCE DESIGNATOR | MFG PART NUMBER | DESCRIPTION |
+| - | - | - | - | - |
+| 1 | 2 | C1, C2 | GRM188R71E105KA12D; CGA3E1X7R1E105K; TMK107B7105KA; 06033C105KAT2A | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 2 | 1 | C3 | C0603X7R500562KNP; GRM188R71H562K | CAPACITOR; SMT (0603); CERAMIC CHIP; 5600PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | 6 | C6-C11 | GRM31CR71E106KA12L; CL31B106KAHNNN | CAPACITOR; SMT (1206); CERAMIC CHIP; 10UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 4 | 1 | D1 | SMBJ18A | DIODE; TVS; SMB (DO-214AA); PIV=18V; IF=20.6A |
+| 5 | 6 | REG, VCC, GATE, GDRV, TIMER, UV/OV | 5010 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE |
+| 6 | 2 | GND, GND_1 | 7007 | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK |
+| 7 | 2 | IN, OUT | 7006 | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED |
+| 8 | 1 | JU1 | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 9 | 5 | JU2-JU6 | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 10 | 4 | MTH1-MTH4 | P440.375 | MACHINE SCREW; SLOTTED; PAN; 4-40IN; 3/8IN; NYLON |
+| 11 | 4 | MTH1-MTH4 | 1902B | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 3/8IN; NYLON |
+| 12 | 14 | PG, XIN1-XIN3, PRSNT, XGND1-XGND6, XOUT1- XOUT3 | 9020 BUSS | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 13 | 1 | Q1 | IRLR8721TRPBF | TRAN; HEXFET POWER MOSFET; NCH; DPAK; PD-(65W); I- (65A); V-(30V) |
+| 14 | 1 | R1 | ERJ-3EKF1783V | RESISTOR; 0603; 178K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 15 | 1 | R2 | CRCW060315K0FK | RESISTOR, 0603, 15K OHM,1%, 100PPM, 0.10W, THICK FILM |
+| 16 | 2 | R3, R4 | ERA-V15J100V | RESISTOR; 0603; 10 OHM; 5%; 1500PPM; 0.063W; METAL FILM |
+| 17 | 1 | R5 | CRCW060341K2FK | RESISTOR; 0603; 41.2K OHM; 1%; 100PPM; 0.10W; METAL FILM |
+| 18 | 1 | R6 | 3296Y-1-504LF | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 500K OHM; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER |
+| 19 | 3 | R7-R9 | RC0603JR-07100KL | RESISTOR; 0603; 100K OHM; 5%; 100PPM; 0.1W; THICK FILM |
+| 20 | 1 | R10 | CRCW060349R9FK | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 21 | 1 | R11 | 3296W-1-503LF | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 50K OHM; 10%; 100PPM; 0.5W; MOLDER CERAMIC OVER METAL FILM |
+| 22 | 1 | R12 | CRCW06030000Z0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM |
+| 23 | 5 | SU1-SU5 | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 24 | 1 | U1 | MAX15095A | EVKIT PART-IC; MAX15095A; PKG. OUTLINE DWG.:21- 100198; PKG. LAND PATTERN: 90-XXXX |
+| 25 |  | 1 PCB | MAX15095 | PCB:MAX15095 |
 
 ## MAX15095A EV Kit Schematic
 
@@ -225,9 +225,9 @@ MAX15095A EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/18 | Initial release | - |
 
 For information on other Maxim Integrated products, visit Maxim Integrated's website at www.maximintegrated.com.
 

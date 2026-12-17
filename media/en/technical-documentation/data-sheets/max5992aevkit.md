@@ -99,42 +99,42 @@ The EV kit provides an option to configure for multi-PD redundancy  operation.  
 
 ## Table 1. JU1 Jumper Selection (SIG\_OK)
 
-| SHUNT POSITION   | SIG_OK PINS                         | 2x2PPDCONFIGURATION   |
-|------------------|-------------------------------------|-----------------------|
-| Installed*       | U1 SIG_OK connects to U2 SIG_OK     | Enabled               |
-| Not installed    | U1 SIG_OK and U2 SIG_OK unconnected | Disabled              |
+| SHUNT POSITION | SIG_OK PINS | 2x2PPDCONFIGURATION |
+| - | - | - |
+| Installed* | U1 SIG_OK connects to U2 SIG_OK | Enabled |
+| Not installed | U1 SIG_OK and U2 SIG_OK unconnected | Disabled |
 
 ## Table 2. JU2 Jumper Selection (PG)
 
-| SHUNT POSITION   | PG PINS                     | 2x2P PD AND MULTI-PD CONFIGURATION   |
-|------------------|-----------------------------|--------------------------------------|
-| Installed*       | U1 PG connects to U2 PG     | 2x2 PD and multi-PD                  |
-| Not installed    | U1 PG and U2 PG unconnected | Operate with U1 only                 |
+| SHUNT POSITION | PG PINS | 2x2P PD AND MULTI-PD CONFIGURATION |
+| - | - | - |
+| Installed* | U1 PG connects to U2 PG | 2x2 PD and multi-PD |
+| Not installed | U1 PG and U2 PG unconnected | Operate with U1 only |
 
 ## Table 3. JU3 Jumper Selection (RDCY\_SEL of U1)
 
-| SHUNT POSITION   | RDCY_SEL PIN (U1)   | MULTI-PDREDUNDANCYCONFIGURATION   |
-|------------------|---------------------|-----------------------------------|
-| Installed        | Forced to -54V1     | Enabled                           |
-| Not installed*   | Unconnected         | Disabled                          |
+| SHUNT POSITION | RDCY_SEL PIN (U1) | MULTI-PDREDUNDANCYCONFIGURATION |
+| - | - | - |
+| Installed | Forced to -54V1 | Enabled |
+| Not installed* | Unconnected | Disabled |
 
 ## Table 4. JU4 Jumper Selection (RDCY\_SEL of U2)
 
-| SHUNT POSITION   | RDCY_SEL PIN (U1)   | MULTI-PDREDUNDANCYCONFIGURATION   |
-|------------------|---------------------|-----------------------------------|
-| Installed        | Forced to -54V2     | Enabled                           |
-| Not installed*   | Unconnected         | Disabled                          |
+| SHUNT POSITION | RDCY_SEL PIN (U1) | MULTI-PDREDUNDANCYCONFIGURATION |
+| - | - | - |
+| Installed | Forced to -54V2 | Enabled |
+| Not installed* | Unconnected | Disabled |
 
 ## Table 5. PD Classification Signature Selection
 
-|   CLASS | MAXIMUM POWER USED BY PD (W)   |   RESISTORS R51, R56 (Ω) |
-|---------|--------------------------------|--------------------------|
-|       0 | 0.44 to 12.95                  |                      615 |
-|       1 | 0.44 to 3.84                   |                      118 |
-|       2 | 3.84 to 6.49                   |                     69.8 |
-|       3 | 6.49 to 12.95                  |                     45.3 |
-|       4 | 12.95 to 25.5                  |                     30.9 |
-|       5 | > 25.5                         |                     21.5 |
+| CLASS | MAXIMUM POWER USED BY PD (W) | RESISTORS R51, R56 (Ω) |
+| - | - | - |
+| 0 | 0.44 to 12.95 | 615 |
+| 1 | 0.44 to 3.84 | 118 |
+| 2 | 3.84 to 6.49 | 69.8 |
+| 3 | 6.49 to 12.95 | 45.3 |
+| 4 | 12.95 to 25.5 | 30.9 |
+| 5 | > 25.5 | 21.5 |
 
 │
 
@@ -152,22 +152,22 @@ The  EV  kit  is  configured  for  a  Class  5  (&gt;  25.5W)  PD classification
 
 ## Component Suppliers
 
-| SUPPLIER                               | WEBSITE                     |
-|----------------------------------------|-----------------------------|
-| Coilcraft, Inc.                        | www.coilcraft.com           |
-| Diodes Incorporated                    | www.diodes.com              |
-| Fairchild Semiconductor                | www.fairchildsemi.com       |
-| Johanson Dielectrics                   | www.johansondielectrics.com |
-| KEMET Corp                             | www.kemet.com               |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| Diodes Incorporated | www.diodes.com |
+| Fairchild Semiconductor | www.fairchildsemi.com |
+| Johanson Dielectrics | www.johansondielectrics.com |
+| KEMET Corp | www.kemet.com |
 | Murata Electronics North America, Inc. | www.murata-northamerica.com |
-| NEC Corp.                              | www.nec.com                 |
-| Panasonic Corp                         | www.panasonic.com           |
-| Pulse Engineering                      | www.pulseeng.com            |
-| SANYO Electric Co., Ltd.               | www.sanyo.com               |
-| Sumida Corp.                           | www.sumida.com              |
-| TDK Corp.                              | www.component.tdk.com       |
-| Texas Instruments Inc.                 | www.ti.com                  |
-| Vishay                                 | www.vishay                  |
+| NEC Corp. | www.nec.com |
+| Panasonic Corp | www.panasonic.com |
+| Pulse Engineering | www.pulseeng.com |
+| SANYO Electric Co., Ltd. | www.sanyo.com |
+| Sumida Corp. | www.sumida.com |
+| TDK Corp. | www.component.tdk.com |
+| Texas Instruments Inc. | www.ti.com |
+| Vishay | www.vishay |
 
 Note:
 
@@ -175,8 +175,8 @@ Indicate that you are using the MAX5992A when contacting these component supplie
 
 ## Ordering Information
 
-| PAR T          | TYPE   |
-|----------------|--------|
+| PAR T | TYPE |
+| - | - |
 | MAX5992AEVKIT# | EV Kit |
 
 #Denotes an RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
@@ -187,45 +187,45 @@ Evaluates: MAX5992A MAX5992B
 
 ## MAX5992A EV Kit Bill of Materials
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                              |
-|--------------------|-------|------------------------------------------------------------------------------------------|
-| C1                 |     1 | 1µF±10%,16VX7Rceramic capacitor (0805) MurataGRM21BR71C105KTDK C2012X7R1C105K            |
-| C11, C31, C36      |     4 | 100pF±5%,50VC0Gceramic capacitors (0603) Murata GRM1885C1H101J                           |
-| C5, C10            |     3 | 0.047µF,50VX7Rceramic capacitors (0603) Murata GRM188R71H473K                            |
-| C4, C32            |     2 | 0.01µF,50VX7Rceramic capacitors (0603) Murata GRM188R71H103K                             |
-| C6                 |     1 | 1µF±10%,16VX7Rceramic capacitor (0603) MurataGRM188R71C105KTDK C1608X7R1C105K            |
-| C7, C8, C13        |     3 | 2.2µF ±10%, 100V ceramic capacitors (1210) TDK C3225X7R2A225K Murata GRM32ER72A225K      |
-| C9, C25, C23       |     3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K                      |
-| C12, C15           |     2 | 0.1µF ±10%, 100V X7R ceramic capacitors (1206) KEMET C1206C104K1RACTU                    |
-| C14                |     1 | 0.047µF ±10%, 250V X7R ceramic capacitor (1206) Murata GRM31CR72E473K TDK C3216X7R2E473K |
-| C19                |     1 | 220pF ±10%, 250V X7R ceramic capacitor (0603) Murata GRM188R72E221K                      |
-| C26                |     1 | 100µF, 16V polymer tantalum capacitor SANYO 16TQC100M KEMET T521D107M016ATE050           |
-| C27-C30, C34       |     5 | 22µF ±10%, 16V X5R ceramic capacitors ( 1206) Murata GRM31CR61C226K                      |
-| C35, C40, C42, C43 |     0 | Not installed, ceramic capacitors (0603)                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF±10%,16VX7Rceramic capacitor (0805) MurataGRM21BR71C105KTDK C2012X7R1C105K |
+| C11, C31, C36 | 4 | 100pF±5%,50VC0Gceramic capacitors (0603) Murata GRM1885C1H101J |
+| C5, C10 | 3 | 0.047µF,50VX7Rceramic capacitors (0603) Murata GRM188R71H473K |
+| C4, C32 | 2 | 0.01µF,50VX7Rceramic capacitors (0603) Murata GRM188R71H103K |
+| C6 | 1 | 1µF±10%,16VX7Rceramic capacitor (0603) MurataGRM188R71C105KTDK C1608X7R1C105K |
+| C7, C8, C13 | 3 | 2.2µF ±10%, 100V ceramic capacitors (1210) TDK C3225X7R2A225K Murata GRM32ER72A225K |
+| C9, C25, C23 | 3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C12, C15 | 2 | 0.1µF ±10%, 100V X7R ceramic capacitors (1206) KEMET C1206C104K1RACTU |
+| C14 | 1 | 0.047µF ±10%, 250V X7R ceramic capacitor (1206) Murata GRM31CR72E473K TDK C3216X7R2E473K |
+| C19 | 1 | 220pF ±10%, 250V X7R ceramic capacitor (0603) Murata GRM188R72E221K |
+| C26 | 1 | 100µF, 16V polymer tantalum capacitor SANYO 16TQC100M KEMET T521D107M016ATE050 |
+| C27-C30, C34 | 5 | 22µF ±10%, 16V X5R ceramic capacitors ( 1206) Murata GRM31CR61C226K |
+| C35, C40, C42, C43 | 0 | Not installed, ceramic capacitors (0603) |
 
 Evaluates: MAX5992A
 
 MAX5992B
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                                       |
-|--------------------------------------|-------|-----------------------------------------------------------------------------------|
-| C38                                  |     1 | 33µF, 100V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE-FK2A330P |
-| C39                                  |     1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K               |
-| C41                                  |     1 | 2200pF ±10%, 50V X7R ceramic capacitor 0603 Murata GRM188R71H222K                 |
-| C45                                  |     1 | 2200pF, 2000V X7R ceramic capacitor (1808) Johanson 202R29W222KV4                 |
-| C50-C53, C56-C59 C80-C87             |    16 | 0.01µF, 100V X7R ceramic capacitors (0805) Murata GRM21BR72A103K                  |
-| C54, C55, C60, C88-C90               |     6 | 1000pF ±10% 250V X7R ceramic capacitors (1808) Murata GA352QR7GF102K              |
-| D1                                   |     1 | 10V zener diode (SOD323) Diodes Inc. BZT52C10S-7-F                                |
-| D2, D6                               |     2 | 16V zener diodes (SOD323) Diodes Inc. BZT52C16S-7-F                               |
-| D3, D4, D8, D10                      |     4 | 250V, 200mAdiodes (SOD323) Diodes Inc. BAV21WS-7-F                                |
-| D5, D9                               |     2 | 75V, 200mAdiodes (SOD323) Diodes Inc. BAV16WS-7-F                                 |
-| D7                                   |     1 | 120V, 400W TVS diode Diodes Inc. SMAJ120A-13-F                                    |
-| D13, D14                             |     2 | Transient voltage suppressors (SMB) Diodes Inc. SMBJ58A (Top Mark: NG)            |
-| D15, D16                             |     2 | 100V, 2Adiodes (SMB) Fairchild S2B                                                |
-| J1_Data, J1_Power, J2_Data, J2_Power |     4 | 8-position, side-entry modular jack assemblies                                    |
-| JU1-JU4                              |     4 | 2-pin headers                                                                     |
-| L1                                   |     1 | 1000µH, 100mAinductor (4mm x 4mm) Coilcraft LPS4018-105ML_                        |
-| L2                                   |     1 | 2.3µH, 7Ainductor (6.8mm x 6.8mm) Pulse PG0083.232                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C38 | 1 | 33µF, 100V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE-FK2A330P |
+| C39 | 1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K |
+| C41 | 1 | 2200pF ±10%, 50V X7R ceramic capacitor 0603 Murata GRM188R71H222K |
+| C45 | 1 | 2200pF, 2000V X7R ceramic capacitor (1808) Johanson 202R29W222KV4 |
+| C50-C53, C56-C59 C80-C87 | 16 | 0.01µF, 100V X7R ceramic capacitors (0805) Murata GRM21BR72A103K |
+| C54, C55, C60, C88-C90 | 6 | 1000pF ±10% 250V X7R ceramic capacitors (1808) Murata GA352QR7GF102K |
+| D1 | 1 | 10V zener diode (SOD323) Diodes Inc. BZT52C10S-7-F |
+| D2, D6 | 2 | 16V zener diodes (SOD323) Diodes Inc. BZT52C16S-7-F |
+| D3, D4, D8, D10 | 4 | 250V, 200mAdiodes (SOD323) Diodes Inc. BAV21WS-7-F |
+| D5, D9 | 2 | 75V, 200mAdiodes (SOD323) Diodes Inc. BAV16WS-7-F |
+| D7 | 1 | 120V, 400W TVS diode Diodes Inc. SMAJ120A-13-F |
+| D13, D14 | 2 | Transient voltage suppressors (SMB) Diodes Inc. SMBJ58A (Top Mark: NG) |
+| D15, D16 | 2 | 100V, 2Adiodes (SMB) Fairchild S2B |
+| J1_Data, J1_Power, J2_Data, J2_Power | 4 | 8-position, side-entry modular jack assemblies |
+| JU1-JU4 | 4 | 2-pin headers |
+| L1 | 1 | 1000µH, 100mAinductor (4mm x 4mm) Coilcraft LPS4018-105ML_ |
+| L2 | 1 | 2.3µH, 7Ainductor (6.8mm x 6.8mm) Pulse PG0083.232 |
 
 │
 
@@ -233,57 +233,57 @@ MAX5992B
 
 ## MAX5992A EV Kit Bill of Materials (continued)
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                                      |
-|-------------------------------------|-------|----------------------------------------------------------------------------------|
-| L3                                  |     1 | 4.7µH, 15A inductor (14.9mm x 14.9mm) Sumida CDEP147NP-4R7MC-95                  |
-| N1-N4                               |     4 | 80V, 4.3A/2.8A n-/p-channel MOSFETs (4 DPAK) Fairchild FDD3510H                  |
-| N5, N6                              |     2 | 100V, 7An-channelMOSFETs (8 SO) Fairchild FDS86141                               |
-| N7                                  |     1 | 150V, 7.2An-channelMOSFET (PowerPak, 8 SO) Vishay SI7430DP or Fairchild FDMS2572 |
-| N8, N10, N13                        |     0 | Not installed, MOSFETs (PowerPak, 8 SO)                                          |
-| N9, N11                             |     2 | 100V, 17.6An-channel MOSFETs (PowerPak, 8 SO) Vishay SiR882DP                    |
-| N12                                 |     1 | 150V, -1.9Ap-channelMOSFET (PowerPak, 1212-8) Vishay Si7115DN                    |
-| Q1                                  |     1 | 80V, 1Anpn transistor Diodes Inc. BCX56                                          |
-| Q2                                  |     1 | 40V, 600mApnp transistor Diodes Inc. MMBT4403-7-F                                |
-| R1                                  |     1 | 316kΩ ±1% resistor (0805)                                                        |
-| R2                                  |     1 | 100kΩ ±1% resistor (0805)                                                        |
-| R3                                  |     1 | 1.5kΩ ±1% resistor (0603)                                                        |
-| R4, R14, R31, R33, R39              |     1 | 10kΩ ±1% resistors (0603)                                                        |
-| R5, R36                             |     2 | 75kΩ ±1% resistors (0603)                                                        |
-| R6, R12, R47, R48, R52-R54, R57-R59 |     0 | Not installed, resistors (0603)                                                  |
-| R7                                  |     1 | 30kΩ ±1% resistor (0603)                                                         |
-| R8                                  |     1 | 0Ω ±5% resistor (0603)                                                           |
-| R10                                 |     1 | 51kΩ ±1% resistor (0805)                                                         |
-| R13, R41-R43                        |     4 | 3Ω ±5% resistor (0603)                                                           |
-| R16                                 |     1 | 3.6kΩ ±1% resistor (0603)                                                        |
-| R17, R30                            |     2 | 1kΩ ±1% resistors (0603)                                                         |
-| R18                                 |     1 | 42.2kΩ ±1% resistor (0603)                                                       |
-| R19                                 |     1 | 200kΩ ±1% resistor (0603)                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L3 | 1 | 4.7µH, 15A inductor (14.9mm x 14.9mm) Sumida CDEP147NP-4R7MC-95 |
+| N1-N4 | 4 | 80V, 4.3A/2.8A n-/p-channel MOSFETs (4 DPAK) Fairchild FDD3510H |
+| N5, N6 | 2 | 100V, 7An-channelMOSFETs (8 SO) Fairchild FDS86141 |
+| N7 | 1 | 150V, 7.2An-channelMOSFET (PowerPak, 8 SO) Vishay SI7430DP or Fairchild FDMS2572 |
+| N8, N10, N13 | 0 | Not installed, MOSFETs (PowerPak, 8 SO) |
+| N9, N11 | 2 | 100V, 17.6An-channel MOSFETs (PowerPak, 8 SO) Vishay SiR882DP |
+| N12 | 1 | 150V, -1.9Ap-channelMOSFET (PowerPak, 1212-8) Vishay Si7115DN |
+| Q1 | 1 | 80V, 1Anpn transistor Diodes Inc. BCX56 |
+| Q2 | 1 | 40V, 600mApnp transistor Diodes Inc. MMBT4403-7-F |
+| R1 | 1 | 316kΩ ±1% resistor (0805) |
+| R2 | 1 | 100kΩ ±1% resistor (0805) |
+| R3 | 1 | 1.5kΩ ±1% resistor (0603) |
+| R4, R14, R31, R33, R39 | 1 | 10kΩ ±1% resistors (0603) |
+| R5, R36 | 2 | 75kΩ ±1% resistors (0603) |
+| R6, R12, R47, R48, R52-R54, R57-R59 | 0 | Not installed, resistors (0603) |
+| R7 | 1 | 30kΩ ±1% resistor (0603) |
+| R8 | 1 | 0Ω ±5% resistor (0603) |
+| R10 | 1 | 51kΩ ±1% resistor (0805) |
+| R13, R41-R43 | 4 | 3Ω ±5% resistor (0603) |
+| R16 | 1 | 3.6kΩ ±1% resistor (0603) |
+| R17, R30 | 2 | 1kΩ ±1% resistors (0603) |
+| R18 | 1 | 42.2kΩ ±1% resistor (0603) |
+| R19 | 1 | 200kΩ ±1% resistor (0603) |
 
-| DESIGNATION                                                                 |   QTY | DESCRIPTION                                                                 |
-|-----------------------------------------------------------------------------|-------|-----------------------------------------------------------------------------|
-| R20                                                                         |     1 | 510Ω ±1% resistor (0603)                                                    |
-| R24                                                                         |     1 | 200Ω ±1% resistor (1206)                                                    |
-| R25, R29                                                                    |     2 | 200Ω ±1% resistors (0603)                                                   |
-| R26                                                                         |     1 | 120kΩ ±1% resistor (0603)                                                   |
-| R32                                                                         |     1 | 2kΩ ±1% resistor (0603)                                                     |
-| R34                                                                         |     1 | 3.3kΩ ±1% resistor (0603)                                                   |
-| R35                                                                         |     1 | 13kΩ ±1% resistor (0603)                                                    |
-| R37                                                                         |     1 | 10Ω ±1% resistor (0603)                                                     |
-| R45, R46                                                                    |     2 | 40mΩ ±1%, 1/2W resistors (1206) TT Electronics LR1206-R04FW                 |
-| R55                                                                         |     2 | 25.5kΩ ±1% resistors (0603)                                                 |
-| R56                                                                         |     2 | 21.5Ω ±1% resistors (0805)                                                  |
-| R60, R61                                                                    |     2 | 0.1Ω ±1%, 1/2W resistors (1206) Panasonic-ECG ERJ- 8BWFR100V                |
-| R63-R66, R74-R77, R108-R115                                                 |    16 | 75Ω ±5% resistors (0805)                                                    |
-| R70-R73                                                                     |     4 | 1kΩ ±5% resistors (0603)                                                    |
-| T2                                                                          |     1 | LAN transformer Sumida CLP176                                               |
-| TP1                                                                         |     1 | Red test point                                                              |
-| TP2                                                                         |     1 | Black test point                                                            |
-| U1_EN. U1_ GEN,U1_LED, U1_SL, U1_/2EC, U2_EN, U2_GEN, U2_LED,U2_SL, U2_/2EC |     0 | Not installed, test points                                                  |
-| U1, U2                                                                      |     2 | High-power PDcontrollers (24 TQFN-EP*) Maxim MAX5992A/BETG+                 |
-| U3                                                                          |     1 | Active-clamped, current-mode PWMcontroller (16 TQFN-EP*) Maxim MAX5974DETE+ |
-| U4                                                                          |     1 | Optocoupler (4SSOP)NEC PS2801-1-F4-A-L                                      |
-| U5                                                                          |     1 | 2.5V voltage reference (SOT23) TI TL432BIDBZ                                |
-| -                                                                           |     1 | PCB: MAX5992A/B EVALUATION KIT                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R20 | 1 | 510Ω ±1% resistor (0603) |
+| R24 | 1 | 200Ω ±1% resistor (1206) |
+| R25, R29 | 2 | 200Ω ±1% resistors (0603) |
+| R26 | 1 | 120kΩ ±1% resistor (0603) |
+| R32 | 1 | 2kΩ ±1% resistor (0603) |
+| R34 | 1 | 3.3kΩ ±1% resistor (0603) |
+| R35 | 1 | 13kΩ ±1% resistor (0603) |
+| R37 | 1 | 10Ω ±1% resistor (0603) |
+| R45, R46 | 2 | 40mΩ ±1%, 1/2W resistors (1206) TT Electronics LR1206-R04FW |
+| R55 | 2 | 25.5kΩ ±1% resistors (0603) |
+| R56 | 2 | 21.5Ω ±1% resistors (0805) |
+| R60, R61 | 2 | 0.1Ω ±1%, 1/2W resistors (1206) Panasonic-ECG ERJ- 8BWFR100V |
+| R63-R66, R74-R77, R108-R115 | 16 | 75Ω ±5% resistors (0805) |
+| R70-R73 | 4 | 1kΩ ±5% resistors (0603) |
+| T2 | 1 | LAN transformer Sumida CLP176 |
+| TP1 | 1 | Red test point |
+| TP2 | 1 | Black test point |
+| U1_EN. U1_ GEN,U1_LED, U1_SL, U1_/2EC, U2_EN, U2_GEN, U2_LED,U2_SL, U2_/2EC | 0 | Not installed, test points |
+| U1, U2 | 2 | High-power PDcontrollers (24 TQFN-EP*) Maxim MAX5992A/BETG+ |
+| U3 | 1 | Active-clamped, current-mode PWMcontroller (16 TQFN-EP*) Maxim MAX5974DETE+ |
+| U4 | 1 | Optocoupler (4SSOP)NEC PS2801-1-F4-A-L |
+| U5 | 1 | 2.5V voltage reference (SOT23) TI TL432BIDBZ |
+| - | 1 | PCB: MAX5992A/B EVALUATION KIT |
 
 │
 
@@ -467,10 +467,10 @@ MAX5992 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                           | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------|-----------------|
-|                 0 | 6/19            | Initial release                       | -               |
-|                 1 | 6/19            | Removed MAX5992B from title of EV kit | 1-18            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/19 | Initial release | - |
+| 1 | 6/19 | Removed MAX5992B from title of EV kit | 1-18 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

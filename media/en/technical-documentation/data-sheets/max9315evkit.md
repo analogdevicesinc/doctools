@@ -5,15 +5,15 @@ The MAX9315 evaluation kit (EV kit) includes the MAX9315, a 1-to-5 low-skew diff
 
 The MAX9315 EV kit can be modified to evaluate the MAX9316. The MAX9316 has one differential clock input and one single-ended input.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                |
-|---------------|-------|------------------------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 10µF ± 10%, 10V tantalum capacitors (Case B) AVX TAJB106K010R or Kemet T494B106K010AS                      |
-| C3, C4, C5    |     3 | 0.1µF ± 10%, 16V X7R ceramic chip capacitors (0603) Taiyo Yuden EMK107BJ104KA or Murata GRM39X7R104K016AD  |
-| C6-C9         |     4 | 0.01µF ± 10%, 16V X7R ceramic chip capacitors (0402) Taiyo Yuden EMK105BJ103KW or Murata GRM36X7R103K016AD |
-| C10           |     0 | Not installed, capacitor (0402)                                                                            |
-| JU1, JU2      |     2 | 3-pin jumpers                                                                                              |
-| R1, R2        |     0 | Not installed, resistor (0402)                                                                             |
-| R3-R10        |     8 | 49.9 Ω ± 1% resistors (0402)                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ± 10%, 10V tantalum capacitors (Case B) AVX TAJB106K010R or Kemet T494B106K010AS |
+| C3, C4, C5 | 3 | 0.1µF ± 10%, 16V X7R ceramic chip capacitors (0603) Taiyo Yuden EMK107BJ104KA or Murata GRM39X7R104K016AD |
+| C6-C9 | 4 | 0.01µF ± 10%, 16V X7R ceramic chip capacitors (0402) Taiyo Yuden EMK105BJ103KW or Murata GRM36X7R103K016AD |
+| C10 | 0 | Not installed, capacitor (0402) |
+| JU1, JU2 | 2 | 3-pin jumpers |
+| R1, R2 | 0 | Not installed, resistor (0402) |
+| R3-R10 | 8 | 49.9 Ω ± 1% resistors (0402) |
 
 <!-- image -->
 
@@ -29,25 +29,25 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX9315EVKIT | 0 o C to +70 o C | 20 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9315EVKIT | 0 o C to +70 o C | 20 TSSOP |
 
 Note: To evaluate the MAX9316, request a MAX9316EUP free sample with the MAX9315EVKIT.
 
 ## Component List
 
-| DESIGNATION                                                             |   QTY | DESCRIPTION                                                         |
-|-------------------------------------------------------------------------|-------|---------------------------------------------------------------------|
-| R11, R12                                                                |     0 | Not installed, resistor (1210)                                      |
-| R13-R22                                                                 |    10 | 100 Ω ± 1% 1/4W resistors (1210) Digi-Key P100AACT-ND or equivalent |
-| Q0, Q0, Q1, Q1 , Q2, Q2, Q3, Q3 , Q4, Q4 , CLK0, CLK0 , CLK1, CLK1, VBB |    15 | SMA edge-mount connectors Digi-Key J502-ND                          |
-| CLKSEL                                                                  |     0 | Not installed, SMA edge-mount connector                             |
-| U1                                                                      |     1 | MAX9315EUP (20-pin TSSOP)                                           |
-| None                                                                    |     2 | Shunts                                                              |
-| None                                                                    |     1 | MAX9315 PC board                                                    |
-| None                                                                    |     1 | MAX9315 EV kit data sheet                                           |
-| None                                                                    |     1 | MAX9315 data sheet                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R11, R12 | 0 | Not installed, resistor (1210) |
+| R13-R22 | 10 | 100 Ω ± 1% 1/4W resistors (1210) Digi-Key P100AACT-ND or equivalent |
+| Q0, Q0, Q1, Q1 , Q2, Q2, Q3, Q3 , Q4, Q4 , CLK0, CLK0 , CLK1, CLK1, VBB | 15 | SMA edge-mount connectors Digi-Key J502-ND |
+| CLKSEL | 0 | Not installed, SMA edge-mount connector |
+| U1 | 1 | MAX9315EUP (20-pin TSSOP) |
+| None | 2 | Shunts |
+| None | 1 | MAX9315 PC board |
+| None | 1 | MAX9315 EV kit data sheet |
+| None | 1 | MAX9315 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,11 +57,11 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE         |
-|-------------|--------------|--------------|-----------------|
-| AVX         | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
-| Kemet       | 864-963-6300 | 864-963-6322 | www.kemet.com   |
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
 | Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
 
 Note: Please indicate that you are using the MAX9315/MAX9316 when contacting these component suppliers.
@@ -123,10 +123,10 @@ The MAX9315 EV kit features a DC logic-level EN function  using jumper JU1. Tabl
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | EN PIN          | MAX9315 FUNCTION       |
-|------------------|-----------------|------------------------|
-| 1 and 2          | Connect to V CC | MAX9315 output disable |
-| 2 and 3          | Connect to V EE | MAX9315 output enable  |
+| SHUNT LOCATION | EN PIN | MAX9315 FUNCTION |
+| - | - | - |
+| 1 and 2 | Connect to V CC | MAX9315 output disable |
+| 2 and 3 | Connect to V EE | MAX9315 output enable |
 
 <!-- image -->
 
@@ -146,11 +146,11 @@ The MAX9315 EV kit can also be used to evaluate the MAX9316, which has one diffe
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | CLKSEL PIN                   | INPUT SOURCE                |
-|------------------|------------------------------|-----------------------------|
-| 1 and 2          | Connect to V CC              | CLK1 and CLK1               |
-| 2 and 3          | Connect to V EE              | CLK0 and CLK0               |
-| No shunt         | Driven by external AC signal | Selected by AC signal level |
+| SHUNT LOCATION | CLKSEL PIN | INPUT SOURCE |
+| - | - | - |
+| 1 and 2 | Connect to V CC | CLK1 and CLK1 |
+| 2 and 3 | Connect to V EE | CLK0 and CLK0 |
+| No shunt | Driven by external AC signal | Selected by AC signal level |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

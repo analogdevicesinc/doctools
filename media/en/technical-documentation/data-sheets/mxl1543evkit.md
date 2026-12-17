@@ -9,23 +9,23 @@ The MXL1543 EV kit was designed to take advantage of the chipset's flow-through 
 
 The MXL1543 EV kit can evaluate the MAX3175 and is used in place of the MXL1544. Contact Maxim to order samples of the MAX3175CAI. No further changes are required to the board to evaluate the MAX3175.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                            |
-|--------------------|-------|------------------------------------------------------------------------|
-| C1, C2, C5, C9-C13 |     8 | 1µF, 10V ceramic capacitors (0805) TDK C2012X5R1A105M                  |
-| C3, C4             |     2 | 4.7µF, 10V ceramic capacitors (1206) TDK C3216X5R1A475M                |
-| C6, C7, C8         |     3 | 100pF ceramic capacitors (0603)                                        |
-| C14, C15           |     2 | 0.1µF ceramic capacitors (0603)                                        |
-| C16                |     1 | 0.1µF ceramic capacitor (0805)                                         |
-| C17                |     1 | 47µF, 16V tantalum capacitor (D case) AVX TPSD476M016R0200             |
-| R1, R2, R3         |     3 | 49.9 Ω ±1% resistors (0805)                                            |
-| R4-R19             |    16 | 1.5k Ω ±5% resistors (0805)                                            |
-| D1-D6              |     6 | Red LED                                                                |
-| D7-D12             |     6 | Green LED                                                              |
-| D13-16             |     4 | Yellow LED                                                             |
-| U1                 |     1 | MXL1543CAI (28-pin SSOP)                                               |
-| U2                 |     1 | MXL1544CAI (28-pin SSOP)                                               |
-| U3                 |     1 | MXL1344ACAG (24-pin SSOP)                                              |
-| U4, U5             |     2 | Inverting LED drivers (20-pin SO) TISN74HC240DWor MotorolaMC74HC240ADW |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C5, C9-C13 | 8 | 1µF, 10V ceramic capacitors (0805) TDK C2012X5R1A105M |
+| C3, C4 | 2 | 4.7µF, 10V ceramic capacitors (1206) TDK C3216X5R1A475M |
+| C6, C7, C8 | 3 | 100pF ceramic capacitors (0603) |
+| C14, C15 | 2 | 0.1µF ceramic capacitors (0603) |
+| C16 | 1 | 0.1µF ceramic capacitor (0805) |
+| C17 | 1 | 47µF, 16V tantalum capacitor (D case) AVX TPSD476M016R0200 |
+| R1, R2, R3 | 3 | 49.9 Ω ±1% resistors (0805) |
+| R4-R19 | 16 | 1.5k Ω ±5% resistors (0805) |
+| D1-D6 | 6 | Red LED |
+| D7-D12 | 6 | Green LED |
+| D13-16 | 4 | Yellow LED |
+| U1 | 1 | MXL1543CAI (28-pin SSOP) |
+| U2 | 1 | MXL1544CAI (28-pin SSOP) |
+| U3 | 1 | MXL1344ACAG (24-pin SSOP) |
+| U4, U5 | 2 | Inverting LED drivers (20-pin SO) TISN74HC240DWor MotorolaMC74HC240ADW |
 
 <!-- image -->
 
@@ -40,18 +40,18 @@ The MXL1543 EV kit can evaluate the MAX3175 and is used in place of the MXL1544.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE           |
-|--------------|--------------|----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MXL1543EVKIT | 0°C to +70°C | 28 SSOP (2), 24 SSOP |
 
 ## Component List
 
-| DESIGNATION                                                                                                                                                                |   QTY | DESCRIPTION                                                                                                    |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------------------------------------------|
-| RXD/TXD, RXC/SCTE, TXC/ N/A, N/A /TXC, SCTE/RXC, TXD/RXD, RXDA/TXDA, RXDB/TXDB, RXCA/SCTEA, RXCB/SCTEB, TXCA/TXCA, TXCB/TXCB, SCTEA/RXCA, SCTEB/RXCB, TXDA/RXDA, TXDB/RXDB |    16 | Scope probe connectors (top mount, 3.5mm ground cylinder) Tektronix 131-4244-00 (qty 100) 131-5031-00 (qty 25) |
-| J1                                                                                                                                                                         |     1 | 40-pin header (2x20) 0.1in center                                                                              |
-| J2                                                                                                                                                                         |     1 | DB25 right-angle female connector AMP AMP0012 747846-4                                                         |
-| J3, J4, J5                                                                                                                                                                 |     3 | SMA connectors (PC edge mount) EFJohnson 142-0701-801                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| RXD/TXD, RXC/SCTE, TXC/ N/A, N/A /TXC, SCTE/RXC, TXD/RXD, RXDA/TXDA, RXDB/TXDB, RXCA/SCTEA, RXCB/SCTEB, TXCA/TXCA, TXCB/TXCB, SCTEA/RXCA, SCTEB/RXCB, TXDA/RXDA, TXDB/RXDB | 16 | Scope probe connectors (top mount, 3.5mm ground cylinder) Tektronix 131-4244-00 (qty 100) 131-5031-00 (qty 25) |
+| J1 | 1 | 40-pin header (2x20) 0.1in center |
+| J2 | 1 | DB25 right-angle female connector AMP AMP0012 747846-4 |
+| J3, J4, J5 | 3 | SMA connectors (PC edge mount) EFJohnson 142-0701-801 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -65,16 +65,16 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                |
-|---------------|-------|----------------------------|
-| JU1-JU7       |     7 | 3-pin headers              |
-| JU8-JU17      |    10 | 2-pin headers              |
-| None          |    17 | Shunts                     |
-| None          |     1 | MXL1543 EV kit PC board    |
-| None          |     1 | MXL1543 EV kit data sheet  |
-| None          |     1 | MXL1543 data sheet         |
-| None          |     1 | MXL1544/MAX3175 data sheet |
-| None          |     1 | MXL1344A data sheet        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU7 | 7 | 3-pin headers |
+| JU8-JU17 | 10 | 2-pin headers |
+| None | 17 | Shunts |
+| None | 1 | MXL1543 EV kit PC board |
+| None | 1 | MXL1543 EV kit data sheet |
+| None | 1 | MXL1543 data sheet |
+| None | 1 | MXL1544/MAX3175 data sheet |
+| None | 1 | MXL1344A data sheet |
 
 ## Quick Start
 
@@ -85,9 +85,9 @@ The MXL1543 EV kit is extremely flexible and has several  settings  for  both  t
 
 ## Table 1. MXL1543 Default Mode
 
-| MODE     |   M2 |   M1 |   M0 |   DCE/ DTE | T1   | T2   | T3*   | R1*   | R2   | R3   |
-|----------|------|------|------|------------|------|------|-------|-------|------|------|
-| No Cable |    1 |    1 |    1 |          1 | Z    | Z    | Z     | Z     | Z    | Z    |
+| MODE | M2 | M1 | M0 | DCE/ DTE | T1 | T2 | T3* | R1* | R2 | R3 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| No Cable | 1 | 1 | 1 | 1 | Z | Z | Z | Z | Z | Z |
 
 Z = High impedance.
 
@@ -95,9 +95,9 @@ Z = High impedance.
 
 ## Table 2. MXL1544/MAX3175 Default Mode
 
-| MODE     |   M2 |   M1 |   M0 |   DCE/ DTE | T1   | T2   | T3*   | R1*   | R2   | R3   | T4   | R4   |
-|----------|------|------|------|------------|------|------|-------|-------|------|------|------|------|
-| No Cable |    1 |    1 |    1 |          1 | Z    | Z    | Z     | Z     | Z    | Z    | Z    | Z    |
+| MODE | M2 | M1 | M0 | DCE/ DTE | T1 | T2 | T3* | R1* | R2 | R3 | T4 | R4 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| No Cable | 1 | 1 | 1 | 1 | Z | Z | Z | Z | Z | Z | Z | Z |
 
 Z = High impedance.
 
@@ -105,9 +105,9 @@ Z = High impedance.
 
 ## Table 3. MXL1344A Default Mode
 
-| MODE     |   M2 |   M1 |   M0 |   DCE/ DTE | R1   | R2   | R3   | R4   | R5   | R6   |   INVERT |
-|----------|------|------|------|------------|------|------|------|------|------|------|----------|
-| No Cable |    1 |    1 |    1 |          1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 |        0 |
+| MODE | M2 | M1 | M0 | DCE/ DTE | R1 | R2 | R3 | R4 | R5 | R6 | INVERT |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| No Cable | 1 | 1 | 1 | 1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 | 0 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -125,24 +125,24 @@ Various connectors have been added to the MXL1543 EV kit to aid in taking qualit
 
 Table 4. MXL1543 Mode Selection
 
-| MODE                    |   M2 |   M1 |   M0 |   DCE/ DTE | T1   | T2   | T3*   | R1*   | R2   | R3   |
-|-------------------------|------|------|------|------------|------|------|-------|-------|------|------|
-| Not Used (Default V.11) |    0 |    0 |    0 |          0 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 |
-| RS530A                  |    0 |    0 |    1 |          0 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 |
-| RS530                   |    0 |    1 |    0 |          0 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 |
-| X.21                    |    0 |    1 |    1 |          0 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 |
-| V.35                    |    1 |    0 |    0 |          0 | V.35 | V.35 | Z     | V.35  | V.35 | V.35 |
-| RS449/V.36              |    1 |    0 |    1 |          0 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 |
-| V.28/RS-232             |    1 |    1 |    0 |          0 | V.28 | V.28 | Z     | V.28  | V.28 | V.28 |
-| No Cable                |    1 |    1 |    1 |          0 | Z    | Z    | Z     | Z     | Z    | Z    |
-| Not Used (Default V.11) |    0 |    0 |    0 |          1 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 |
-| RS530A                  |    0 |    0 |    1 |          1 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 |
-| RS530                   |    0 |    1 |    0 |          1 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 |
-| X.21                    |    0 |    1 |    1 |          1 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 |
-| V.35                    |    1 |    0 |    0 |          1 | V.35 | V.35 | V.35  | Z     | V.35 | V.35 |
-| RS449/V.36              |    1 |    0 |    1 |          1 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 |
-| V.28/RS-232             |    1 |    1 |    0 |          1 | V.28 | V.28 | V.28  | Z     | V.28 | V.28 |
-| No Cable                |    1 |    1 |    1 |          1 | Z    | Z    | Z     | Z     | Z    | Z    |
+| MODE | M2 | M1 | M0 | DCE/ DTE | T1 | T2 | T3* | R1* | R2 | R3 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| Not Used (Default V.11) | 0 | 0 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 |
+| RS530A | 0 | 0 | 1 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 |
+| RS530 | 0 | 1 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 |
+| X.21 | 0 | 1 | 1 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 |
+| V.35 | 1 | 0 | 0 | 0 | V.35 | V.35 | Z | V.35 | V.35 | V.35 |
+| RS449/V.36 | 1 | 0 | 1 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 |
+| V.28/RS-232 | 1 | 1 | 0 | 0 | V.28 | V.28 | Z | V.28 | V.28 | V.28 |
+| No Cable | 1 | 1 | 1 | 0 | Z | Z | Z | Z | Z | Z |
+| Not Used (Default V.11) | 0 | 0 | 0 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 |
+| RS530A | 0 | 0 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 |
+| RS530 | 0 | 1 | 0 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 |
+| X.21 | 0 | 1 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 |
+| V.35 | 1 | 0 | 0 | 1 | V.35 | V.35 | V.35 | Z | V.35 | V.35 |
+| RS449/V.36 | 1 | 0 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 |
+| V.28/RS-232 | 1 | 1 | 0 | 1 | V.28 | V.28 | V.28 | Z | V.28 | V.28 |
+| No Cable | 1 | 1 | 1 | 1 | Z | Z | Z | Z | Z | Z |
 
 160µA at +70 ° C). Scope probe connectors have been added to measure the high-speed signals of the transmitter inputs/outputs and receiver inputs/outputs of the MXL1543. The scope probe connectors located on the left  side  of  the  board are connected to the logic input and output signals. The scope probe connectors located on the right side of the board are connected to the protocol input and output signals. Three SMA connectors have also been provided for driving the high-speed transmitter inputs of the MXL1543. The row of 16 LEDs across the top of the board are logic indicators. The red LEDs indicate the state of the transmitter inputs of the MXL1543 and MXL1544. The green LEDs indicate the state of the receiver outputs of the MXL1543 and MXL1544. The yellow LEDs indicate the state of the protocol and the protocol termination modes. The LEDs light  up  when  their  corresponding signals are a logic high.
 
@@ -167,40 +167,40 @@ Chipset protocol modes: Select the desired chipset protocol mode using the MXL15
 
 ## Table 5. MXL1544/MAX3175 Mode Selection
 
-| PROTOCOL                |   M2 |   M1 |   M0 |   DCE/ DTE |   INVERT | T1   | T2   | T3*   | R1*   | R2   | R3   | T4*   | R4*   |
-|-------------------------|------|------|------|------------|----------|------|------|-------|-------|------|------|-------|-------|
-| Not Used (Default V.11) |    0 |    0 |    0 |          0 |        0 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 | Z     | V.10  |
-| RS-530A                 |    0 |    0 |    1 |          0 |        0 | V.11 | V.10 | Z     | V.11  | V.10 | V.11 | Z     | V.10  |
-| RS-530                  |    0 |    1 |    0 |          0 |        0 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 | Z     | V.10  |
-| X.21                    |    0 |    1 |    1 |          0 |        0 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 | Z     | V.10  |
-| V.35                    |    1 |    0 |    0 |          0 |        0 | V.28 | V.28 | Z     | V.28  | V.28 | V.28 | Z     | V.28  |
-| RS-449/V.36             |    1 |    0 |    1 |          0 |        0 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 | Z     | V.10  |
-| V.28/RS-232             |    1 |    1 |    0 |          0 |        0 | V.28 | V.28 | Z     | V.28  | V.28 | V.28 | Z     | V.28  |
-| No Cable                |    1 |    1 |    1 |          0 |        0 | Z    | Z    | Z     | Z     | Z    | Z    | Z     | Z     |
-| Not Used (Default V.11) |    0 |    0 |    0 |          0 |        1 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 | V.10  | Z     |
-| RS-530A                 |    0 |    0 |    1 |          0 |        1 | V.11 | V.10 | Z     | V.11  | V.10 | V.11 | V.10  | Z     |
-| RS-530                  |    0 |    1 |    0 |          0 |        1 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 | V.10  | Z     |
-| X.21                    |    0 |    1 |    1 |          0 |        1 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 | V.10  | Z     |
-| V.35                    |    1 |    0 |    0 |          0 |        1 | V.28 | V.28 | Z     | V.28  | V.28 | V.28 | V.28  | Z     |
-| RS-449/V.36             |    1 |    0 |    1 |          0 |        1 | V.11 | V.11 | Z     | V.11  | V.11 | V.11 | V.10  | Z     |
-| V.28/RS-232             |    1 |    1 |    0 |          0 |        1 | V.28 | V.28 | Z     | V.28  | V.28 | V.28 | V.28  | Z     |
-| No Cable                |    1 |    1 |    1 |          0 |        1 | Z    | Z    | Z     | Z     | Z    | Z    | Z     | Z     |
-| Not Used (Default V.11) |    0 |    0 |    0 |          1 |        0 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 | V.10  | Z     |
-| RS-530A                 |    0 |    0 |    1 |          1 |        0 | V.11 | V.10 | V.11  | Z     | V.10 | V.11 | V.10  | Z     |
-| RS-530                  |    0 |    1 |    0 |          1 |        0 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 | V.10  | Z     |
-| X.21                    |    0 |    1 |    1 |          1 |        0 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 | V.10  | Z     |
-| V.35                    |    1 |    0 |    0 |          1 |        0 | V.28 | V.28 | V.28  | Z     | V.28 | V.28 | V.28  | Z     |
-| RS-449/V.36             |    1 |    0 |    1 |          1 |        0 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 | V.10  | Z     |
-| V.28/RS-232             |    1 |    1 |    0 |          1 |        0 | V.28 | V.28 | V.28  | Z     | V.28 | V.28 | V.28  | Z     |
-| No Cable                |    1 |    1 |    1 |          1 |        0 | Z    | Z    | Z     | Z     | Z    | Z    | Z     | Z     |
-| Not Used (Default V.11) |    0 |    0 |    0 |          1 |        1 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 | Z     | V.10  |
-| RS-530A                 |    0 |    0 |    1 |          1 |        1 | V.11 | V.10 | V.11  | Z     | V.10 | V.11 | Z     | V.10  |
-| RS-530                  |    0 |    1 |    0 |          1 |        1 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 | Z     | V.10  |
-| X.21                    |    0 |    1 |    1 |          1 |        1 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 | Z     | V.10  |
-| V.35                    |    1 |    0 |    0 |          1 |        1 | V.28 | V.28 | V.28  | Z     | V.28 | V.28 | Z     | V.28  |
-| RS-449/V.36             |    1 |    0 |    1 |          1 |        1 | V.11 | V.11 | V.11  | Z     | V.11 | V.11 | Z     | V.10  |
-| V.28/RS-232             |    1 |    1 |    0 |          1 |        1 | V.28 | V.28 | V.28  | Z     | V.28 | V.28 | Z     | V.28  |
-| No Cable                |    1 |    1 |    1 |          1 |        1 | Z    | Z    | Z     | Z     | Z    | Z    | Z     | Z     |
+| PROTOCOL | M2 | M1 | M0 | DCE/ DTE | INVERT | T1 | T2 | T3* | R1* | R2 | R3 | T4* | R4* |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Not Used (Default V.11) | 0 | 0 | 0 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | Z | V.10 |
+| RS-530A | 0 | 0 | 1 | 0 | 0 | V.11 | V.10 | Z | V.11 | V.10 | V.11 | Z | V.10 |
+| RS-530 | 0 | 1 | 0 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | Z | V.10 |
+| X.21 | 0 | 1 | 1 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | Z | V.10 |
+| V.35 | 1 | 0 | 0 | 0 | 0 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | Z | V.28 |
+| RS-449/V.36 | 1 | 0 | 1 | 0 | 0 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | Z | V.10 |
+| V.28/RS-232 | 1 | 1 | 0 | 0 | 0 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | Z | V.28 |
+| No Cable | 1 | 1 | 1 | 0 | 0 | Z | Z | Z | Z | Z | Z | Z | Z |
+| Not Used (Default V.11) | 0 | 0 | 0 | 0 | 1 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | V.10 | Z |
+| RS-530A | 0 | 0 | 1 | 0 | 1 | V.11 | V.10 | Z | V.11 | V.10 | V.11 | V.10 | Z |
+| RS-530 | 0 | 1 | 0 | 0 | 1 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | V.10 | Z |
+| X.21 | 0 | 1 | 1 | 0 | 1 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | V.10 | Z |
+| V.35 | 1 | 0 | 0 | 0 | 1 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | V.28 | Z |
+| RS-449/V.36 | 1 | 0 | 1 | 0 | 1 | V.11 | V.11 | Z | V.11 | V.11 | V.11 | V.10 | Z |
+| V.28/RS-232 | 1 | 1 | 0 | 0 | 1 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | V.28 | Z |
+| No Cable | 1 | 1 | 1 | 0 | 1 | Z | Z | Z | Z | Z | Z | Z | Z |
+| Not Used (Default V.11) | 0 | 0 | 0 | 1 | 0 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | V.10 | Z |
+| RS-530A | 0 | 0 | 1 | 1 | 0 | V.11 | V.10 | V.11 | Z | V.10 | V.11 | V.10 | Z |
+| RS-530 | 0 | 1 | 0 | 1 | 0 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | V.10 | Z |
+| X.21 | 0 | 1 | 1 | 1 | 0 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | V.10 | Z |
+| V.35 | 1 | 0 | 0 | 1 | 0 | V.28 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | Z |
+| RS-449/V.36 | 1 | 0 | 1 | 1 | 0 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | V.10 | Z |
+| V.28/RS-232 | 1 | 1 | 0 | 1 | 0 | V.28 | V.28 | V.28 | Z | V.28 | V.28 | V.28 | Z |
+| No Cable | 1 | 1 | 1 | 1 | 0 | Z | Z | Z | Z | Z | Z | Z | Z |
+| Not Used (Default V.11) | 0 | 0 | 0 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | Z | V.10 |
+| RS-530A | 0 | 0 | 1 | 1 | 1 | V.11 | V.10 | V.11 | Z | V.10 | V.11 | Z | V.10 |
+| RS-530 | 0 | 1 | 0 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | Z | V.10 |
+| X.21 | 0 | 1 | 1 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | Z | V.10 |
+| V.35 | 1 | 0 | 0 | 1 | 1 | V.28 | V.28 | V.28 | Z | V.28 | V.28 | Z | V.28 |
+| RS-449/V.36 | 1 | 0 | 1 | 1 | 1 | V.11 | V.11 | V.11 | Z | V.11 | V.11 | Z | V.10 |
+| V.28/RS-232 | 1 | 1 | 0 | 1 | 1 | V.28 | V.28 | V.28 | Z | V.28 | V.28 | Z | V.28 |
+| No Cable | 1 | 1 | 1 | 1 | 1 | Z | Z | Z | Z | Z | Z | Z | Z |
 
 4
 
@@ -210,24 +210,24 @@ Chipset protocol modes: Select the desired chipset protocol mode using the MXL15
 
 Table 6. MXL1344A Termination Mode Selection
 
-| MODE                    |   DCE/ DTE |   M2 |   M1 |   M0 | R1   | R2   | R3   | R4   | R5   | R6   |
-|-------------------------|------------|------|------|------|------|------|------|------|------|------|
-| Not Used (Default V.11) |          0 |    0 |    0 |    0 | Z    | Z    | Z    | Z    | Z    | Z    |
-| RS530A                  |          0 |    0 |    0 |    1 | Z    | Z    | Z    | V.11 | V.11 | V.11 |
-| RS530                   |          0 |    0 |    1 |    0 | Z    | Z    | Z    | V.11 | V.11 | V.11 |
-| X.21                    |          0 |    0 |    1 |    1 | Z    | Z    | Z    | V.11 | V.11 | V.11 |
-| V.35                    |          0 |    1 |    0 |    0 | V.35 | V.35 | Z    | V.35 | V.35 | V.35 |
-| RS449/V.36              |          0 |    1 |    0 |    1 | Z    | Z    | Z    | V.11 | V.11 | V.11 |
-| V.28/RS232              |          0 |    1 |    1 |    0 | Z    | Z    | Z    | Z    | Z    | Z    |
-| No Cable                |          0 |    1 |    1 |    1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 |
-| Not Used (Default V.11) |          1 |    0 |    0 |    0 | Z    | Z    | Z    | Z    | Z    | Z    |
-| RS530A                  |          1 |    0 |    0 |    1 | Z    | Z    | Z    | Z    | V.11 | V.11 |
-| RS530                   |          1 |    0 |    1 |    0 | Z    | Z    | Z    | Z    | V.11 | V.11 |
-| X.21                    |          1 |    0 |    1 |    1 | Z    | Z    | Z    | Z    | V.11 | V.11 |
-| V.35                    |          1 |    1 |    0 |    0 | V.35 | V.35 | V.35 | Z    | V.35 | V.35 |
-| RS449/V.36              |          1 |    1 |    0 |    1 | Z    | Z    | Z    | Z    | V.11 | V.11 |
-| V.28/RS232              |          1 |    1 |    1 |    0 | Z    | Z    | Z    | Z    | Z    | Z    |
-| No Cable                |          1 |    1 |    1 |    1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 |
+| MODE | DCE/ DTE | M2 | M1 | M0 | R1 | R2 | R3 | R4 | R5 | R6 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| Not Used (Default V.11) | 0 | 0 | 0 | 0 | Z | Z | Z | Z | Z | Z |
+| RS530A | 0 | 0 | 0 | 1 | Z | Z | Z | V.11 | V.11 | V.11 |
+| RS530 | 0 | 0 | 1 | 0 | Z | Z | Z | V.11 | V.11 | V.11 |
+| X.21 | 0 | 0 | 1 | 1 | Z | Z | Z | V.11 | V.11 | V.11 |
+| V.35 | 0 | 1 | 0 | 0 | V.35 | V.35 | Z | V.35 | V.35 | V.35 |
+| RS449/V.36 | 0 | 1 | 0 | 1 | Z | Z | Z | V.11 | V.11 | V.11 |
+| V.28/RS232 | 0 | 1 | 1 | 0 | Z | Z | Z | Z | Z | Z |
+| No Cable | 0 | 1 | 1 | 1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 |
+| Not Used (Default V.11) | 1 | 0 | 0 | 0 | Z | Z | Z | Z | Z | Z |
+| RS530A | 1 | 0 | 0 | 1 | Z | Z | Z | Z | V.11 | V.11 |
+| RS530 | 1 | 0 | 1 | 0 | Z | Z | Z | Z | V.11 | V.11 |
+| X.21 | 1 | 0 | 1 | 1 | Z | Z | Z | Z | V.11 | V.11 |
+| V.35 | 1 | 1 | 0 | 0 | V.35 | V.35 | V.35 | Z | V.35 | V.35 |
+| RS449/V.36 | 1 | 1 | 0 | 1 | Z | Z | Z | Z | V.11 | V.11 |
+| V.28/RS232 | 1 | 1 | 1 | 0 | Z | Z | Z | Z | Z | Z |
+| No Cable | 1 | 1 | 1 | 1 | V.11 | V.11 | V.11 | V.11 | V.11 | V.11 |
 
 jumpers to the corresponding state depending on whether the mode lines are controlled by an external controller or pin strapped to a known state using Tables 7 and 8. INVERT jumper defaults to logic low.
 
@@ -257,41 +257,41 @@ Leave JU17 unconnected (open) when measuring the supply current of the chipset.
 
 ## Table 7. Chipset Protocol Mode Jumper Settings
 
-| JUMPER   | SIGNAL (BUS)   | STATE   | FUNCTION                                                                                                      |
-|----------|----------------|---------|---------------------------------------------------------------------------------------------------------------|
-| JU13     | DCE/ DTE       | Open*   | Logic high (internal pullup in IC). DCE/ DTE line can be driven by a signal applied to J1-30 (40-pin header). |
-| JU13     | DCE/ DTE       | Closed  | Logic low.                                                                                                    |
-| JU14     | M2             | Open*   | Logic high (internal pullup in IC). M2 line can be driven by a signal applied to J1-32 (40-pin header).       |
-| JU14     | M2             | Closed  | Logic low.                                                                                                    |
-| JU15     | M1             | Open*   | Logic high (internal pullup in IC). M1 line can be driven by a signal applied to J1-34 (40-pin header).       |
-| JU15     | M1             | Closed  | Logic low.                                                                                                    |
-| JU16     | M0             | Open*   | Logic high (internal pullup in IC). M0 line can be driven by a signal applied to J1-36 (40-pin header).       |
-| JU16     | M0             | Closed  | Logic low.                                                                                                    |
+| JUMPER | SIGNAL (BUS) | STATE | FUNCTION |
+| - | - | - | - |
+| JU13 | DCE/ DTE | Open* | Logic high (internal pullup in IC). DCE/ DTE line can be driven by a signal applied to J1-30 (40-pin header). |
+| JU13 | DCE/ DTE | Closed | Logic low. |
+| JU14 | M2 | Open* | Logic high (internal pullup in IC). M2 line can be driven by a signal applied to J1-32 (40-pin header). |
+| JU14 | M2 | Closed | Logic low. |
+| JU15 | M1 | Open* | Logic high (internal pullup in IC). M1 line can be driven by a signal applied to J1-34 (40-pin header). |
+| JU15 | M1 | Closed | Logic low. |
+| JU16 | M0 | Open* | Logic high (internal pullup in IC). M0 line can be driven by a signal applied to J1-36 (40-pin header). |
+| JU16 | M0 | Closed | Logic low. |
 
 *Default jumper setting.
 
 ## Table 8. Invert Mode Jumper Settings
 
-| JUMPER   | SIGNAL   | STATE   | FUNCTION                                                                                               |
-|----------|----------|---------|--------------------------------------------------------------------------------------------------------|
-| JU12     | INVERT   | Open    | Logic high (internal pullup in IC). INVERT can be driven by a signal applied to J1-38 (40-pin header). |
-| JU12     | INVERT   | Closed* | Logic low.                                                                                             |
+| JUMPER | SIGNAL | STATE | FUNCTION |
+| - | - | - | - |
+| JU12 | INVERT | Open | Logic high (internal pullup in IC). INVERT can be driven by a signal applied to J1-38 (40-pin header). |
+| JU12 | INVERT | Closed* | Logic low. |
 
 *Default jumper setting.
 
 ## Table 9. Clock/Data Transmitter Input Jumper Settings
 
-| JUMPER   | DCE/DTE   | STATE   | FUNCTION                          |
-|----------|-----------|---------|-----------------------------------|
-| JU1      | RXD/TXD   | 1-2     | Logic high.                       |
-| JU1      | RXD/TXD   | 2-3     | Logic low.                        |
-| JU1      | RXD/TXD   | Open*   | Apply signal to SMA connector J5. |
-| JU2      | RXC/SCTE  | 1-2     | Logic high.                       |
-| JU2      | RXC/SCTE  | 2-3     | Logic low.                        |
-| JU2      | RXC/SCTE  | Open*   | Apply signal to SMA connector J4. |
-| JU3      | TXC/ N/A  | 1-2     | Logic high.                       |
-| JU3      | TXC/ N/A  | 2-3     | Logic low.                        |
-| JU3      | TXC/ N/A  | Open*   | Apply signal to SMA connector J3. |
+| JUMPER | DCE/DTE | STATE | FUNCTION |
+| - | - | - | - |
+| JU1 | RXD/TXD | 1-2 | Logic high. |
+| JU1 | RXD/TXD | 2-3 | Logic low. |
+| JU1 | RXD/TXD | Open* | Apply signal to SMA connector J5. |
+| JU2 | RXC/SCTE | 1-2 | Logic high. |
+| JU2 | RXC/SCTE | 2-3 | Logic low. |
+| JU2 | RXC/SCTE | Open* | Apply signal to SMA connector J4. |
+| JU3 | TXC/ N/A | 1-2 | Logic high. |
+| JU3 | TXC/ N/A | 2-3 | Logic low. |
+| JU3 | TXC/ N/A | Open* | Apply signal to SMA connector J3. |
 
 *Default jumper setting.
 
@@ -303,42 +303,42 @@ Leave JU17 unconnected (open) when measuring the supply current of the chipset.
 
 ## Table 10. Control Transmitter Input Jumper Settings
 
-| JUMPER   | DCE/DTE   | STATE   | FUNCTION                               |
-|----------|-----------|---------|----------------------------------------|
-| JU4      | CTS/RTS   | 1-2     | Logic high.                            |
-| JU4      | CTS/RTS   | 2-3*    | Logic low.                             |
-| JU4      | CTS/RTS   | Open    | Apply signal to J1-14 (40-pin header). |
-| JU5      | DSR/DTR   | 1-2     | Logic high.                            |
-| JU5      | DSR/DTR   | 2-3*    | Logic low.                             |
-| JU5      | DSR/DTR   | Open    | Apply signal to J1-16 (40-pin header). |
-| JU6      | DCD/ N/A  | 1-2     | Logic high.                            |
-| JU6      | DCD/ N/A  | 2-3*    | Logic low.                             |
-| JU6      | DCD/ N/A  | Open    | Apply signal to J1-18 (40-pin header). |
-| JU7      | LL/ N/A   | 1-2     | Logic high.                            |
-| JU7      | LL/ N/A   | 2-3*    | Logic low.                             |
-| JU7      | LL/ N/A   | Open    | Apply signal to J1-26 (40-pin header). |
+| JUMPER | DCE/DTE | STATE | FUNCTION |
+| - | - | - | - |
+| JU4 | CTS/RTS | 1-2 | Logic high. |
+| JU4 | CTS/RTS | 2-3* | Logic low. |
+| JU4 | CTS/RTS | Open | Apply signal to J1-14 (40-pin header). |
+| JU5 | DSR/DTR | 1-2 | Logic high. |
+| JU5 | DSR/DTR | 2-3* | Logic low. |
+| JU5 | DSR/DTR | Open | Apply signal to J1-16 (40-pin header). |
+| JU6 | DCD/ N/A | 1-2 | Logic high. |
+| JU6 | DCD/ N/A | 2-3* | Logic low. |
+| JU6 | DCD/ N/A | Open | Apply signal to J1-18 (40-pin header). |
+| JU7 | LL/ N/A | 1-2 | Logic high. |
+| JU7 | LL/ N/A | 2-3* | Logic low. |
+| JU7 | LL/ N/A | Open | Apply signal to J1-26 (40-pin header). |
 
 ## Table 11. Termination Settings
 
-| JUMPER   | DCE/DTE   | STATE   | FUNCTION             |
-|----------|-----------|---------|----------------------|
-| JU8      | RXD/TXD   | Open    | Unterminated         |
-| JU8      | RXD/TXD   | Closed* | Terminated with 50 Ω |
-| JU9      | RXC/SCTE  | Open    | Unterminated         |
-| JU9      | RXC/SCTE  | Closed* | Terminated with 50 Ω |
-| JU10     | TXC/ N/A  | Open    | Unterminated         |
-| JU10     | TXC/ N/A  | Closed* | Terminated with 50 Ω |
+| JUMPER | DCE/DTE | STATE | FUNCTION |
+| - | - | - | - |
+| JU8 | RXD/TXD | Open | Unterminated |
+| JU8 | RXD/TXD | Closed* | Terminated with 50 Ω |
+| JU9 | RXC/SCTE | Open | Unterminated |
+| JU9 | RXC/SCTE | Closed* | Terminated with 50 Ω |
+| JU10 | TXC/ N/A | Open | Unterminated |
+| JU10 | TXC/ N/A | Closed* | Terminated with 50 Ω |
 
 *Default jumper setting.
 
 ## Table 12. Power/Ground Jumper Settings
 
-| JUMPER   | NAME      | STATE   | FUNCTION                                           |
-|----------|-----------|---------|----------------------------------------------------|
-| JU11     | SHIELD    | Open    | DB25 cable shield disconnected from signal ground. |
-| JU11     | SHIELD    | Closed* | DB25 cable shield shorted to signal ground.        |
-| JU17     | LED ANODE | Open    | LED anode is floating.                             |
-| JU17     | LED ANODE | Closed* | LED anode is connected to VCC.                     |
+| JUMPER | NAME | STATE | FUNCTION |
+| - | - | - | - |
+| JU11 | SHIELD | Open | DB25 cable shield disconnected from signal ground. |
+| JU11 | SHIELD | Closed* | DB25 cable shield shorted to signal ground. |
+| JU17 | LED ANODE | Open | LED anode is floating. |
+| JU17 | LED ANODE | Closed* | LED anode is connected to VCC. |
 
 *Default jumper setting.
 

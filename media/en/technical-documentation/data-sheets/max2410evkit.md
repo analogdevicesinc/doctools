@@ -5,28 +5,28 @@ The MAX2410 evaluation kit (EV kit) simplifies testing of the MAX2410. This EV k
 
 ## \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION                                              |   QTY | DESCRIPTION                                        |
-|----------------------------------------------------------|-------|----------------------------------------------------|
-| C1, C2                                                   |     2 | 47pF ceramic capacitors, 0603 size                 |
-| C3                                                       |     1 | 10µF tantalum capacitor AVX TAJC106K016            |
-| C4, C5, C6, C8                                           |     4 | 0.1µF ceramic capacitors, 0805 size                |
-| C7, C10, C11, C16, C17, C19, C20                         |     7 | 220pF ceramic capacitors, 0805 size                |
-| C9, C15, C18, C23, C24                                   |     5 | 1000pF ceramic capacitors, 0805 size               |
-| C12, C14, C22, C25, C26                                  |     0 | Not installed                                      |
-| C21                                                      |     1 | 1pF ceramic capacitor, 0805 size                   |
-| L1                                                       |     1 | 18nH inductor, 0805 size Coilcraft 0805CS-180XMBC  |
-| L2                                                       |     1 | 5.6nH inductor, 0805 size Taiyo Yuden HK16085N6S   |
-| L3, L12                                                  |     2 | 68nH inductors, 0805 size Coilcraft 0805CS-680XKBC |
-| L4, L5                                                   |     2 | 0 Ω resistors, 0805 size                           |
-| L6, L7, L9                                               |     0 | Not installed                                      |
-| L8, L13                                                  |     2 | 3.9nH inductors, 0805 size Taiyo Yuden HK16083N9S  |
-| L11                                                      |     1 | 82nH inductor, 0805 size Coilcraft 0805CS-820XKBC  |
-| R1, R2, R3                                               |     3 | 1k Ω resistors, 0805 size                          |
-| LNAIN, LNAOUT, IFIN, IFOUT, LO, PADRIN, PADROUT, TXMXOUT |     8 | SMA edge-mount connectors                          |
-| RXMXIN                                                   |     1 | SMA PC-mount connector                             |
-| RXEN, TXEN, VGC                                          |     3 | 3-pin headers                                      |
-| VCC, GND                                                 |     2 | 2-pin headers                                      |
-| U1                                                       |     1 | MAX2410EEI 28-pin QSOP                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 47pF ceramic capacitors, 0603 size |
+| C3 | 1 | 10µF tantalum capacitor AVX TAJC106K016 |
+| C4, C5, C6, C8 | 4 | 0.1µF ceramic capacitors, 0805 size |
+| C7, C10, C11, C16, C17, C19, C20 | 7 | 220pF ceramic capacitors, 0805 size |
+| C9, C15, C18, C23, C24 | 5 | 1000pF ceramic capacitors, 0805 size |
+| C12, C14, C22, C25, C26 | 0 | Not installed |
+| C21 | 1 | 1pF ceramic capacitor, 0805 size |
+| L1 | 1 | 18nH inductor, 0805 size Coilcraft 0805CS-180XMBC |
+| L2 | 1 | 5.6nH inductor, 0805 size Taiyo Yuden HK16085N6S |
+| L3, L12 | 2 | 68nH inductors, 0805 size Coilcraft 0805CS-680XKBC |
+| L4, L5 | 2 | 0 Ω resistors, 0805 size |
+| L6, L7, L9 | 0 | Not installed |
+| L8, L13 | 2 | 3.9nH inductors, 0805 size Taiyo Yuden HK16083N9S |
+| L11 | 1 | 82nH inductor, 0805 size Coilcraft 0805CS-820XKBC |
+| R1, R2, R3 | 3 | 1k Ω resistors, 0805 size |
+| LNAIN, LNAOUT, IFIN, IFOUT, LO, PADRIN, PADROUT, TXMXOUT | 8 | SMA edge-mount connectors |
+| RXMXIN | 1 | SMA PC-mount connector |
+| RXEN, TXEN, VGC | 3 | 3-pin headers |
+| VCC, GND | 2 | 2-pin headers |
+| U1 | 1 | MAX2410EEI 28-pin QSOP |
 
 <!-- image -->
 
@@ -39,17 +39,17 @@ The MAX2410 evaluation kit (EV kit) simplifies testing of the MAX2410. This EV k
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP. RANGE    | IC-PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2410EVKIT | -40°C to +85°C | 28 QSOP      |
+| PART | TEMP. RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX2410EVKIT | -40°C to +85°C | 28 QSOP |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER        | PHONE                             | INTERNET                 |
-|-----------------|-----------------------------------|--------------------------|
-| AVX             | (803) 946-0690 (803) 626-3123 FAX | http://www.avxcorp.com   |
-| Coilcraft       | (847) 639-6400 (847) 639-1469 FAX | http://www.coilcraft.com |
-| Taiyo Yuden USA | (408) 573-4150 (408) 573-4159 FAX | http://www.t-yuden.com   |
+| SUPPLIER | PHONE | INTERNET |
+| - | - | - |
+| AVX | (803) 946-0690 (803) 626-3123 FAX | http://www.avxcorp.com |
+| Coilcraft | (847) 639-6400 (847) 639-1469 FAX | http://www.coilcraft.com |
+| Taiyo Yuden USA | (408) 573-4150 (408) 573-4159 FAX | http://www.t-yuden.com |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 

@@ -69,26 +69,26 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 Table 1. MAX14914 Board Shunt Positions and Settings
 
-| HEADER   | SHUNT POSITION   | DESCIPTION                                                                                                                  |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1-2*             | Connected V L to V 5 and set input logic level to 5V                                                                        |
-| J1       | Open             | Connect an external supply between TP5 (V L ) and TP4 (GND) to provide the user-defined input logic level from 2.5V to 5.5V |
-| J2       | 1-2*             | Input to the internal 5V regulator (REGIN) is from V DD source                                                              |
-| J2       | 2-3              | Bypass the external voltage regulator and apply an external 5V supply to TP3 to power up the device.                        |
-| J2       | Open             | Provide an external 6~40V supply to J2.2                                                                                    |
-| J3       | 2-3*             | Set DI_EN low to enable digital output (DO) operation                                                                       |
-| J3       | 1-2              | Set DI_EN high to enable digital input (DI) operation                                                                       |
-| J3       | Open             | DO operation is enabled by internal weak pulldown resistor                                                                  |
-| J4       | 2-3*             | Set IN low and DOI three-state/low                                                                                          |
-| J4       | 1-2              | Set IN high and DOI high                                                                                                    |
-| J4       | Open             | Provide square wave from function generator to TP10                                                                         |
-| J5       | 2-3*             | Set PP low and DO High-Side mode or DI Type 1, 3 mode in conjunction with J3 setting                                        |
-| J5       | 1-2              | Set PP high and DO Push-Pull mode or DI Type 2 mode in conjunction with J3 setting                                          |
-| J5       | Open             | Set PP low and DO High-Side mode or DI Type 1, 3 Mode by internal pulldown resistor in conjunction with J3 setting          |
-| JMP1     | 1-3*             | Select C LIM = 51k and set current limit to ~900mA                                                                          |
-| JMP1     | 1-2              | Select C LIM = 27k and set current limit to ~1.6A                                                                           |
-| JMP1     | 1-4              | Select C LIM = 220k and set current limit to ~200mA                                                                         |
-| JMP1     | Open             | Current limit internally set to ~1.1A                                                                                       |
+| HEADER | SHUNT POSITION | DESCIPTION |
+| - | - | - |
+| J1 | 1-2* | Connected V L to V 5 and set input logic level to 5V |
+| J1 | Open | Connect an external supply between TP5 (V L ) and TP4 (GND) to provide the user-defined input logic level from 2.5V to 5.5V |
+| J2 | 1-2* | Input to the internal 5V regulator (REGIN) is from V DD source |
+| J2 | 2-3 | Bypass the external voltage regulator and apply an external 5V supply to TP3 to power up the device. |
+| J2 | Open | Provide an external 6~40V supply to J2.2 |
+| J3 | 2-3* | Set DI_EN low to enable digital output (DO) operation |
+| J3 | 1-2 | Set DI_EN high to enable digital input (DI) operation |
+| J3 | Open | DO operation is enabled by internal weak pulldown resistor |
+| J4 | 2-3* | Set IN low and DOI three-state/low |
+| J4 | 1-2 | Set IN high and DOI high |
+| J4 | Open | Provide square wave from function generator to TP10 |
+| J5 | 2-3* | Set PP low and DO High-Side mode or DI Type 1, 3 mode in conjunction with J3 setting |
+| J5 | 1-2 | Set PP high and DO Push-Pull mode or DI Type 2 mode in conjunction with J3 setting |
+| J5 | Open | Set PP low and DO High-Side mode or DI Type 1, 3 Mode by internal pulldown resistor in conjunction with J3 setting |
+| JMP1 | 1-3* | Select C LIM = 51k and set current limit to ~900mA |
+| JMP1 | 1-2 | Select C LIM = 27k and set current limit to ~1.6A |
+| JMP1 | 1-4 | Select C LIM = 220k and set current limit to ~200mA |
+| JMP1 | Open | Current limit internally set to ~1.1A |
 
 ## Detailed Description of Hardware
 
@@ -124,8 +124,8 @@ The fault  LED  (DS1)  turns  on  when  the  driver  exceeds 170°C or a loss of
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14914EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -134,41 +134,41 @@ The fault  LED  (DS1)  turns  on  when  the  driver  exceeds 170°C or a loss of
 
 ## MAX14914 EV Kit Bill of Materials
 
-| ITEM     | REF_DES                        | DNI/DNP   | QTY   | MFG PART #                                                       | MANUFACTURER                  | VALUE                    | DESCRIPTION                                                                                                                     | COMMENTS   |
-|----------|--------------------------------|-----------|-------|------------------------------------------------------------------|-------------------------------|--------------------------|---------------------------------------------------------------------------------------------------------------------------------|------------|
-| 1        | C1                             | -         | 1     | GRM32ER71J106KA12                                                | MURATA                        | 10UF                     | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 63V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                       |            |
-| 2        | C2, C3                         | -         | 2     | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K; EMK107B7105KA | KEMET/MURATA/TDK/ TAIYO YUDEN | 1UF                      | CAPACITOR; SMT (0603); CERAMIC CHIP;1UF; 16V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R                               |            |
-| 3        | C5, C7                         | -         | 2     | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AE          | MURATA; TDK                   | 0.1UF                    | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO                                |            |
-| 4        | C8                             | -         | 1     | GRM2195C1H103JA01                                                | MURATA                        | 0.01UF                   | CAPACITOR; SMT; 0805; CERAMIC; 0.01uF; 50V; 5%; COG; -55 ° C to + 125°C; 0?30ppm/?C from -55°C to +125°C                        |            |
-| 5        | D1                             | -         | 1     | MM3Z12VT1G                                                       | ON SEMICONDUCTOR              | 12V                      | DIODE; ZNR; SMT (SOD-323); PIV = 12V; IZ = 0.005A                                                                               |            |
-| 6        | D2                             | -         | 1     | SMBJ40A                                                          | BOURNS                        | 40V                      | DIODE; TVS; SMB (DO-214AA); VRM = 40V; IPP = 9.3A                                                                               |            |
-| 7        | DS1                            | -         | 1     | LTST-C191KRKT                                                    | LITE-ON ELECTRONICS INC.      | LTST-C191KRKT            | DIODE; LED; SMD LED; RED; SMT (0603); VF = 2V; IF = 0.02A                                                                       |            |
-| 8        | DS2                            | -         | 1     | LGL29K-G2J1-24-Z                                                 | OSRAM                         | LGL29K-G2J1-24-Z         | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A                                                                            |            |
-| 9        | J1                             | -         | 1     | PCC02SAAN                                                        | SULLINS                       | PCC02SAAN                | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65°C TO +125°C                                              |            |
-| 10       | J2-J5                          | -         | 4     | PCC03SAAN                                                        | SULLINS                       | PCC03SAAN                | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65°C TO +125°C                                              |            |
-| 11       | J7                             | -         | 1     | ED555/2DS                                                        | ON-SHORE TECHNOLOGY INC       | ED555/2DS                | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK; RIGHT ANGLE; 2PINS                                                             |            |
-| 12       | JMP1                           | -         | 1     | PEC04SAAN                                                        | SULLINS ELECTRONICS CORP.     | PEC04SAAN                | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                                       |            |
-| 13       | Q1                             | -         | 1     | DMP6023LE                                                        | DIODES INCORPORATED           | DMP6023LE                | TRAN; 60V P-CHANNEL ENHANCEMENT MODE MOSFET; PCH; SOT223-4; PD-(2W); I-(-7A); V-(-60V)                                          |            |
-| 14       | R1                             | -         | 1     | CRCW040227K0FK                                                   | VISHAY DALE                   | 27K                      | RESISTOR, 0402, 27K Ω, 1%, 100PPM, 0.0625W, THICK FILM                                                                          |            |
-| 15       | R2                             | -         | 1     | ERJ-2RKF5102                                                     | PANASONIC                     | 51K                      | RESISTOR; 0402; 51K Ω; 1%; 100PPM; 0.1W; THICK FILM                                                                             |            |
-| 16       | R3                             | -         | 1     | MCR03EZPFX2002; ERJ-3EKF2002                                     | ROHM; PANASONIC               | 20K                      | RESISTOR; 0603; 20K Ω; 1%; 100PPM; 0.10W; THICK FILM                                                                            |            |
-| 17       | R4                             | -         | 1     | CRCW0402220KFK; 9C04021A2203FLHF3                                | VISHAY DALE; YAGEO PHYCOMP    | 220K                     | RESISTOR; 0402; 220K Ω; 1%; 100PPM; 0.063W; THICK FILM                                                                          |            |
-| 18       | R5                             | -         | 1     | RC1005F2802                                                      | SAMSUNG ELECTRONICS           | 28K                      | RESISTOR; 0402; 28K Ω; 1%; 100PPM; 0.063W; THICK FILM                                                                           |            |
-| 19       | R6, R7                         | -         | 2     | CRCW06033K30FK                                                   | VISHAY DALE                   | 3.3K                     | RESISTOR, 0603, 3.3K Ω, 1%, 100PPM, 0.10W, THICK FILM                                                                           |            |
-| 20       | R8-R10                         | -         | 3     | CRCW04021K00FK; RC0402FR-071KL                                   | VISHAY DALE; YAGEO PHICOMP    | 1K                       | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                             |            |
-| 21       | SU1-SU5                        | -         | 5     | STC02SYAN                                                        | SULLINS ELECTRONICS CORP.     | STC02SYAN                | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL   |            |
-| 22       | TP1, TP9                       | -         | 2     | 5010                                                             | KEYSTONE                      | N/A                      | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                              |            |
-| 23       | TP2, TP4, TP12                 | -         | 3     | 5011                                                             | KEYSTONE                      | N/A                      | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;     |            |
-| 24       | TP3, TP5-TP8, TP10, TP13, TP14 | -         | 8     | 5003                                                             | KEYSTONE                      | N/A                      | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE =0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |            |
-| 25       | TP11                           | -         | 1     | 5013                                                             | KEYSTONE                      | N/A                      | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |            |
-| 26       | TP15, TP16                     | -         | 2     | 6095                                                             | KEYSTONE                      | 6095                     | CONNECTOR; FEMALE; PANELMOUNT; NON-INSULATED RECESSED HEAD BANANA JACK; STRAIGHT THROUGH; 1PIN                                  |            |
-| 27       | U1                             | -         | 1     | MAX14914ATE+                                                     | MAXIM                         | MAX14914ATE+             | EVKIT PART - IC; SWITCH; HIGH-SIDE SWITCH WITH SETTABLE CURRENT LIMIT AND PUSH-PULL DRIVER OPTION; NO. OF LEADS-(16); TQFN16-EP |            |
-| 28       | J6, J8-J10                     | DNI       | 4     | EVKIT_STANDOFF_4-40_3/8                                          | ?                             | EVKIT_STANDOFF_ 4-40_3/8 | KIT; ASSY-STANDOFF 3/8IN; 1PC. STANDOFF/FEM/HEX/4-40IN/(3/8IN)/NYLON; 1PC. SCREW/SLOT/PAN/4-40IN/(3/8IN)/NYLON                  |            |
-| 29       | C4                             | DNP       | 0     | GRM32ER71J106KA12                                                | MURATA                        | 10UF                     | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 63V; TOL = 10%; TG = -55 ° C TO +125°C; TC = X7R                                     | DNI        |
-| 30       | C6                             | DNP       | 0     | C2012X7S2A105K125; GRJ21BC72A105KE11                             | TDK/MURATA                    | 1UF                      | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 100V; TOL = 10%; TG=-55°C TO +125°C; TC = X7S                                         | DNI        |
-| 31       | D3                             | DNP       | 0     | SMBJ40CA                                                         | BOURNS                        | 40V                      | DIODE; TVS; SMB (DO-214AA); VRM=40V; IPP = 9.3A                                                                                 | DNI        |
-| 32       | R11                            | DNP       | 0     | CRCW0805150KFK                                                   | VISHAY DALE                   | 150K                     | RESISTOR; 0805; 150K; 1%; 100PPM; 0.125W; THICK FILM                                                                            | DNI        |
-| 33 TOTAL | PCB                            | -         | 1 55  | MAX14914                                                         | MAXIM                         | PCB                      | PCB Board:MAX14914 EVALUATION KIT                                                                                               |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | GRM32ER71J106KA12 | MURATA | 10UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 63V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |  |
+| 2 | C2, C3 | - | 2 | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K; EMK107B7105KA | KEMET/MURATA/TDK/ TAIYO YUDEN | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP;1UF; 16V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R |  |
+| 3 | C5, C7 | - | 2 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AE | MURATA; TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO |  |
+| 4 | C8 | - | 1 | GRM2195C1H103JA01 | MURATA | 0.01UF | CAPACITOR; SMT; 0805; CERAMIC; 0.01uF; 50V; 5%; COG; -55 ° C to + 125°C; 0?30ppm/?C from -55°C to +125°C |  |
+| 5 | D1 | - | 1 | MM3Z12VT1G | ON SEMICONDUCTOR | 12V | DIODE; ZNR; SMT (SOD-323); PIV = 12V; IZ = 0.005A |  |
+| 6 | D2 | - | 1 | SMBJ40A | BOURNS | 40V | DIODE; TVS; SMB (DO-214AA); VRM = 40V; IPP = 9.3A |  |
+| 7 | DS1 | - | 1 | LTST-C191KRKT | LITE-ON ELECTRONICS INC. | LTST-C191KRKT | DIODE; LED; SMD LED; RED; SMT (0603); VF = 2V; IF = 0.02A |  |
+| 8 | DS2 | - | 1 | LGL29K-G2J1-24-Z | OSRAM | LGL29K-G2J1-24-Z | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A |  |
+| 9 | J1 | - | 1 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65°C TO +125°C |  |
+| 10 | J2-J5 | - | 4 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65°C TO +125°C |  |
+| 11 | J7 | - | 1 | ED555/2DS | ON-SHORE TECHNOLOGY INC | ED555/2DS | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK; RIGHT ANGLE; 2PINS |  |
+| 12 | JMP1 | - | 1 | PEC04SAAN | SULLINS ELECTRONICS CORP. | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |  |
+| 13 | Q1 | - | 1 | DMP6023LE | DIODES INCORPORATED | DMP6023LE | TRAN; 60V P-CHANNEL ENHANCEMENT MODE MOSFET; PCH; SOT223-4; PD-(2W); I-(-7A); V-(-60V) |  |
+| 14 | R1 | - | 1 | CRCW040227K0FK | VISHAY DALE | 27K | RESISTOR, 0402, 27K Ω, 1%, 100PPM, 0.0625W, THICK FILM |  |
+| 15 | R2 | - | 1 | ERJ-2RKF5102 | PANASONIC | 51K | RESISTOR; 0402; 51K Ω; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 16 | R3 | - | 1 | MCR03EZPFX2002; ERJ-3EKF2002 | ROHM; PANASONIC | 20K | RESISTOR; 0603; 20K Ω; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 17 | R4 | - | 1 | CRCW0402220KFK; 9C04021A2203FLHF3 | VISHAY DALE; YAGEO PHYCOMP | 220K | RESISTOR; 0402; 220K Ω; 1%; 100PPM; 0.063W; THICK FILM |  |
+| 18 | R5 | - | 1 | RC1005F2802 | SAMSUNG ELECTRONICS | 28K | RESISTOR; 0402; 28K Ω; 1%; 100PPM; 0.063W; THICK FILM |  |
+| 19 | R6, R7 | - | 2 | CRCW06033K30FK | VISHAY DALE | 3.3K | RESISTOR, 0603, 3.3K Ω, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 20 | R8-R10 | - | 3 | CRCW04021K00FK; RC0402FR-071KL | VISHAY DALE; YAGEO PHICOMP | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| 21 | SU1-SU5 | - | 5 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |  |
+| 22 | TP1, TP9 | - | 2 | 5010 | KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |  |
+| 23 | TP2, TP4, TP12 | - | 3 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 24 | TP3, TP5-TP8, TP10, TP13, TP14 | - | 8 | 5003 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE =0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 25 | TP11 | - | 1 | 5013 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 26 | TP15, TP16 | - | 2 | 6095 | KEYSTONE | 6095 | CONNECTOR; FEMALE; PANELMOUNT; NON-INSULATED RECESSED HEAD BANANA JACK; STRAIGHT THROUGH; 1PIN |  |
+| 27 | U1 | - | 1 | MAX14914ATE+ | MAXIM | MAX14914ATE+ | EVKIT PART - IC; SWITCH; HIGH-SIDE SWITCH WITH SETTABLE CURRENT LIMIT AND PUSH-PULL DRIVER OPTION; NO. OF LEADS-(16); TQFN16-EP |  |
+| 28 | J6, J8-J10 | DNI | 4 | EVKIT_STANDOFF_4-40_3/8 | ? | EVKIT_STANDOFF_ 4-40_3/8 | KIT; ASSY-STANDOFF 3/8IN; 1PC. STANDOFF/FEM/HEX/4-40IN/(3/8IN)/NYLON; 1PC. SCREW/SLOT/PAN/4-40IN/(3/8IN)/NYLON |  |
+| 29 | C4 | DNP | 0 | GRM32ER71J106KA12 | MURATA | 10UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 63V; TOL = 10%; TG = -55 ° C TO +125°C; TC = X7R | DNI |
+| 30 | C6 | DNP | 0 | C2012X7S2A105K125; GRJ21BC72A105KE11 | TDK/MURATA | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 100V; TOL = 10%; TG=-55°C TO +125°C; TC = X7S | DNI |
+| 31 | D3 | DNP | 0 | SMBJ40CA | BOURNS | 40V | DIODE; TVS; SMB (DO-214AA); VRM=40V; IPP = 9.3A | DNI |
+| 32 | R11 | DNP | 0 | CRCW0805150KFK | VISHAY DALE | 150K | RESISTOR; 0805; 150K; 1%; 100PPM; 0.125W; THICK FILM | DNI |
+| 33 TOTAL | PCB | - | 1 55 | MAX14914 | MAXIM | PCB | PCB Board:MAX14914 EVALUATION KIT |  |
 
 ## MAX14914 Evaluation Kit
 
@@ -220,10 +220,10 @@ Evaluates: MAX14914
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                       | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------|-----------------|
-|                 0 | 2/17            | Initial release                                   | -               |
-|                 1 | 8/20            | Updated the title and General Description section | 1-10            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/17 | Initial release | - |
+| 1 | 8/20 | Updated the title and General Description section | 1-10 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

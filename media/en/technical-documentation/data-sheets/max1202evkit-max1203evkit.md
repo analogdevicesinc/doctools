@@ -13,23 +13,23 @@ The MAX1202 EV kit and EV system can also be used to evaluate the MAX1203. Simpl
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                             |
-|------------------------|-------|-----------------------------------------|
-| C1-C8, C13             |     9 | 0.01µF ceramic capacitors               |
-| C9, C10, C11, C14, C15 |     5 | 0.1µF ceramic capacitors                |
-| C12                    |     1 | 4.7µF, 10V tantalum capacitor           |
-| J1                     |     1 | 2 x 20 right-angle socket               |
-| JU1, JU2               |     2 | 3-pin jumper blocks                     |
-| JU3                    |     1 | 2-pin jumper block                      |
-| JU4                    |     0 | Open                                    |
-| R1-R8                  |     8 | 300 Ω , 5%resistors                     |
-| TP1                    |     1 | 8-pin header                            |
-| U1                     |     1 | Maxim MAX1202BCPP                       |
-| U1                     |     1 | 20-pin socket                           |
-| U2                     |     1 | Maxim ICL7660CPA                        |
-| U3                     |     1 | 78L05 voltage regulator                 |
-| None                   |     1 | PC board                                |
-| None                   |     1 | Software disk, 'MAX1202 EVALUATION KIT' |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8, C13 | 9 | 0.01µF ceramic capacitors |
+| C9, C10, C11, C14, C15 | 5 | 0.1µF ceramic capacitors |
+| C12 | 1 | 4.7µF, 10V tantalum capacitor |
+| J1 | 1 | 2 x 20 right-angle socket |
+| JU1, JU2 | 2 | 3-pin jumper blocks |
+| JU3 | 1 | 2-pin jumper block |
+| JU4 | 0 | Open |
+| R1-R8 | 8 | 300 Ω , 5%resistors |
+| TP1 | 1 | 8-pin header |
+| U1 | 1 | Maxim MAX1202BCPP |
+| U1 | 1 | 20-pin socket |
+| U2 | 1 | Maxim ICL7660CPA |
+| U3 | 1 | 78L05 voltage regulator |
+| None | 1 | PC board |
+| None | 1 | Software disk, 'MAX1202 EVALUATION KIT' |
 
 Windows is a registered trademark of Microsoft Corporation.
 
@@ -46,19 +46,19 @@ Windows is a registered trademark of Microsoft Corporation.
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART             | TEMP. RANGE   | BOARD TYPE   |
-|------------------|---------------|--------------|
-| MAX1202EVKIT-DIP | 0°C to +70°C  | Through-Hole |
-| MAX1202EVL11-DIP | 0°C to +70°C  | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1202EVKIT-DIP | 0°C to +70°C | Through-Hole |
+| MAX1202EVL11-DIP | 0°C to +70°C | Through-Hole |
 
 ## MAX1202EVL11
 
 ## \_\_\_\_\_\_\_\_\_\_\_System Component List
 
-| PART             |   QTY | DESCRIPTION            |
-|------------------|-------|------------------------|
-| MAX1202EVKIT-DIP |     1 | MAX1202 Evaluation Kit |
-| 68L11DMODULE     |     1 | 68L11D µC Module       |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1202EVKIT-DIP | 1 | MAX1202 Evaluation Kit |
+| 68L11DMODULE | 1 | 68L11D µC Module |
 
 ## \_\_\_\_\_MAX1202 Stand-Alone EV Kit
 
@@ -85,27 +85,27 @@ The MAX1202 EV system operates from a usersupplied 9V to 15V DC power supply. Th
 
 ## Table 1.  Jumper Functions
 
-| ∫ JUMPER   | STATE                  | FUNCTION                                                                          |
-|------------|------------------------|-----------------------------------------------------------------------------------|
-| JU1        | 1-2                    | V SS tied to GND                                                                  |
-| JU1        | 2-3                    | V SS tied to -5V                                                                  |
-| JU1        | Open                   | V SS must be supplied by the user.                                                |
-| JU2        | 1-2                    | SHDN tied to GND; power-down                                                      |
-| JU2        | 2-3                    | SHDN tied to +5V; internal com- pensation                                         |
-| JU2        | Open                   | SHDN floating; external compen- sation                                            |
-| JU3        | Closed                 | REFADJ = +5V; VREF must be supplied by the user.                                  |
-| JU3        | Open                   | REFADJ = open; VREF = 4.096V internal reference (MAX1202)                         |
-| JU4        | Closed (default trace) | Current-sense jumper. The MAX1202 draws its +5V analog supply through this trace. |
-| JU4        | Open                   | Do not operate kit with JU4 open.                                                 |
+| ∫ JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | V SS tied to GND |
+| JU1 | 2-3 | V SS tied to -5V |
+| JU1 | Open | V SS must be supplied by the user. |
+| JU2 | 1-2 | SHDN tied to GND; power-down |
+| JU2 | 2-3 | SHDN tied to +5V; internal com- pensation |
+| JU2 | Open | SHDN floating; external compen- sation |
+| JU3 | Closed | REFADJ = +5V; VREF must be supplied by the user. |
+| JU3 | Open | REFADJ = open; VREF = 4.096V internal reference (MAX1202) |
+| JU4 | Closed (default trace) | Current-sense jumper. The MAX1202 draws its +5V analog supply through this trace. |
+| JU4 | Open | Do not operate kit with JU4 open. |
 
 ## Table 2.  Default Jumper Settings
 
-| JUMPER   | DEFAULT STATE   | FUNCTION                                                    |
-|----------|-----------------|-------------------------------------------------------------|
-| JU1      | 2-3             | V SS tied to -5V                                            |
-| JU2      | 2-3             | SHDN tied to +5V                                            |
-| JU3      | Open            | REFADJ = open; VREF = 4.096V internal reference (MAX1202)   |
-| JU4      | Closed          | The MAX1202 draws its +5V analog supply through this trace. |
+| JUMPER | DEFAULT STATE | FUNCTION |
+| - | - | - |
+| JU1 | 2-3 | V SS tied to -5V |
+| JU2 | 2-3 | SHDN tied to +5V |
+| JU3 | Open | REFADJ = open; VREF = 4.096V internal reference (MAX1202) |
+| JU4 | Closed | The MAX1202 draws its +5V analog supply through this trace. |
 
 ## Evaluating the MAX1203
 

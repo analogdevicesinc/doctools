@@ -27,19 +27,19 @@ Windows and Windows Vista are registered trademarks and registered service marks
 
 ## Items Included in the EV Kit Package
 
-| DECRIPTION                 |   QTY |
-|----------------------------|-------|
-| MAX96701 coax EV kit board |     1 |
-| USB cable                  |     1 |
+| DECRIPTION | QTY |
+| - | - |
+| MAX96701 coax EV kit board | 1 |
+| USB cable | 1 |
 
 ## MAX96701 EV Kit Files
 
-| FILE                             | DECRIPTION                                 |
-|----------------------------------|--------------------------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAXSerDesEV-N_Vxxxx_ Install.EXE | Installs the EV kit files on your computer |
-| MAXSerDesEV-N.EXE                | Graphical user interface (GUI) program     |
-| CDM20600.EXE                     | Installs the USB device driver             |
-| USB_Driver_Help_200.PDF          | USB driver installation help file          |
+| MAXSerDesEV-N.EXE | Graphical user interface (GUI) program |
+| CDM20600.EXE | Installs the USB device driver |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 <!-- image -->
 
@@ -97,30 +97,30 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Description*
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | FUNCTION                                                                                    |
-|----------|----------|------------------|---------------------------------------------------------------------------------------------|
-| J1       | +12V     | -                | +12VAC adapter input                                                                        |
-| J2       | +5VIN    | -                | +5V power-supply input positive terminal                                                    |
-| J3       | GND      | -                | +5V power-supply input negative terminal                                                    |
-| J4       | OUT+     | -                | GMSL OUT+ FAKRA connector                                                                   |
-| J5       | OUT-     | -                | GMSL OUT- FAKRA connector                                                                   |
-| J6       | EXT_UC   | -                | 4-pin header to apply user microcontroller                                                  |
-| J7       | VIDT     | INT**            | U4 powered from on board LDO                                                                |
-| J7       | VIDT     | EXT              | U4 powered from external source applied on J20                                              |
-| J8       | BRDVDD   | INT**            | Peripheral circuit powered from internal source                                             |
-| J8       | BRDVDD   | EXT              | Peripheral circuit powered through EXT-DVDD terminal, J19                                   |
-| J11      | U15 ch3  | Open**           | VLC3 = U15 level shifter, channel 3 low side VLC4 = U15 level shifter, channel 4 low side   |
-| J13      | U15 ch4  | Open**           | VHC3 = U15 level shifter, channel 3 high side VHC4 = U15 level shifter, channel 4 high side |
-| J21      | SCLPU    | Short**          | on board SCL pulled up resistor in circuit                                                  |
-| J21      | SCLPU    | Open             | on board SCL pulled up resistor NOT in circuit                                              |
-| J22      | SDAPU    | Short**          | on board SDApulled up resistor in circuit                                                   |
-| J22      | SDAPU    | Open             | on board SDApulled up resistor NOT in circuit                                               |
-| J22      | SDAPU    | Open             | External µC SCL signal must be pulled up externally                                         |
-| J25      | U4_SCL   | Short**          | μC connected to U4 oscillator                                                               |
-| J25      | U4_SCL   | Open             | μC not connected to U4 oscillator                                                           |
-| J26      | IDT_OE   | L                | U4 oscillator output not enabled                                                            |
-| J26      | IDT_OE   | H**              | U4 oscillator output enabled                                                                |
-| J26      | IDT_OE   | Open             | U4 oscillator OE pin not connected                                                          |
+| JUMPER | SIGNAL | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| J1 | +12V | - | +12VAC adapter input |
+| J2 | +5VIN | - | +5V power-supply input positive terminal |
+| J3 | GND | - | +5V power-supply input negative terminal |
+| J4 | OUT+ | - | GMSL OUT+ FAKRA connector |
+| J5 | OUT- | - | GMSL OUT- FAKRA connector |
+| J6 | EXT_UC | - | 4-pin header to apply user microcontroller |
+| J7 | VIDT | INT** | U4 powered from on board LDO |
+| J7 | VIDT | EXT | U4 powered from external source applied on J20 |
+| J8 | BRDVDD | INT** | Peripheral circuit powered from internal source |
+| J8 | BRDVDD | EXT | Peripheral circuit powered through EXT-DVDD terminal, J19 |
+| J11 | U15 ch3 | Open** | VLC3 = U15 level shifter, channel 3 low side VLC4 = U15 level shifter, channel 4 low side |
+| J13 | U15 ch4 | Open** | VHC3 = U15 level shifter, channel 3 high side VHC4 = U15 level shifter, channel 4 high side |
+| J21 | SCLPU | Short** | on board SCL pulled up resistor in circuit |
+| J21 | SCLPU | Open | on board SCL pulled up resistor NOT in circuit |
+| J22 | SDAPU | Short** | on board SDApulled up resistor in circuit |
+| J22 | SDAPU | Open | on board SDApulled up resistor NOT in circuit |
+| J22 | SDAPU | Open | External µC SCL signal must be pulled up externally |
+| J25 | U4_SCL | Short** | μC connected to U4 oscillator |
+| J25 | U4_SCL | Open | μC not connected to U4 oscillator |
+| J26 | IDT_OE | L | U4 oscillator output not enabled |
+| J26 | IDT_OE | H** | U4 oscillator output enabled |
+| J26 | IDT_OE | Open | U4 oscillator OE pin not connected |
 
 ## Evaluates: MAX96701 with Coax or STP Cable
 
@@ -134,36 +134,36 @@ Figure 1. Serializer Test Setup Block Diagram
 
 Table 1. Jumper Description* (continued)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | FUNCTION                                             |
-|----------|----------|------------------|------------------------------------------------------|
-| J27      | FSEL0    | L**              | U4 oscillator FSEL0 pin pulled low                   |
-| J27      | FSEL0    | H                | U4 oscillator FSEL0 pin pulled high                  |
-| J27      | FSEL0    | Open             | U4 oscillator FSEL0 pin not connected (internal low) |
-| J28      | FSEL1    | L**              | U4 oscillator FSEL1 pin pulled low                   |
-| J28      | FSEL1    | H                | U4 oscillator FSEL1 pin pulled high                  |
-| J28      | FSEL1    | Open             | U4 oscillator FSEL1 pin not connected (internal low) |
-| J29      | U1_SDA   | Short**          | U1 SDAconnected to µC                                |
-| J29      | U1_SDA   | Open             | U1 SDAis open                                        |
-| J30      | GPIO1    | Short            | Shorted to IOVDD                                     |
-| J30      | GPIO1    | Open**           | Shorted to GND                                       |
-| J32      | GPIO2    | Short            | Shorted to IOVDD                                     |
-| J32      | GPIO2    | Open**           | Shorted to GND                                       |
-| J33      | GPO_Low  | L                | Connected to GND                                     |
-| J33      | GPO_Low  | H                | Connected to IOVDD                                   |
-| J33      | GPO_Low  | Open**           | Not connected                                        |
-| J35      | U4_SDA   | Short**          | U4 oscillator SDAconnected to µC                     |
-| J35      | U4_SDA   | Open             | U4 oscillator SDAopen                                |
-| J38      | PCLK_IN  | IDT**            | U1 PCLKIN connected to U4 output                     |
-| J38      | PCLK_IN  | SMA              | U1 PCLKIN connected to PCLK_SMA connector            |
-| J38      | PCLK_IN  | GND              | GND terminal for externally applied PCLK to J38.1    |
-| J38      | PCLK_IN  | Open             | U1 PCLKIN pin not connected                          |
-| J39      | U1_SCL   | TX               | U1 TX/SCL pin connected to µC RX pin                 |
-| J39      | U1_SCL   | Short**          | U1 SCL connected to µC                               |
-| J39      | U1_SCL   | Open             | U1 SCL open                                          |
-| J44      | HIM_HI   | Short            | HIM pin pulled up to IOVDD                           |
-| J44      | HIM_HI   | Open**           | HIM internally pulled down                           |
-| J45      | GPO_LOW  | Short            | U1 GPO pin connected to IOVDD                        |
-| J45      | GPO_LOW  | Open**           | U1 GPO open                                          |
+| JUMPER | SIGNAL | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| J27 | FSEL0 | L** | U4 oscillator FSEL0 pin pulled low |
+| J27 | FSEL0 | H | U4 oscillator FSEL0 pin pulled high |
+| J27 | FSEL0 | Open | U4 oscillator FSEL0 pin not connected (internal low) |
+| J28 | FSEL1 | L** | U4 oscillator FSEL1 pin pulled low |
+| J28 | FSEL1 | H | U4 oscillator FSEL1 pin pulled high |
+| J28 | FSEL1 | Open | U4 oscillator FSEL1 pin not connected (internal low) |
+| J29 | U1_SDA | Short** | U1 SDAconnected to µC |
+| J29 | U1_SDA | Open | U1 SDAis open |
+| J30 | GPIO1 | Short | Shorted to IOVDD |
+| J30 | GPIO1 | Open** | Shorted to GND |
+| J32 | GPIO2 | Short | Shorted to IOVDD |
+| J32 | GPIO2 | Open** | Shorted to GND |
+| J33 | GPO_Low | L | Connected to GND |
+| J33 | GPO_Low | H | Connected to IOVDD |
+| J33 | GPO_Low | Open** | Not connected |
+| J35 | U4_SDA | Short** | U4 oscillator SDAconnected to µC |
+| J35 | U4_SDA | Open | U4 oscillator SDAopen |
+| J38 | PCLK_IN | IDT** | U1 PCLKIN connected to U4 output |
+| J38 | PCLK_IN | SMA | U1 PCLKIN connected to PCLK_SMA connector |
+| J38 | PCLK_IN | GND | GND terminal for externally applied PCLK to J38.1 |
+| J38 | PCLK_IN | Open | U1 PCLKIN pin not connected |
+| J39 | U1_SCL | TX | U1 TX/SCL pin connected to µC RX pin |
+| J39 | U1_SCL | Short** | U1 SCL connected to µC |
+| J39 | U1_SCL | Open | U1 SCL open |
+| J44 | HIM_HI | Short | HIM pin pulled up to IOVDD |
+| J44 | HIM_HI | Open** | HIM internally pulled down |
+| J45 | GPO_LOW | Short | U1 GPO pin connected to IOVDD |
+| J45 | GPO_LOW | Open** | U1 GPO open |
 
 Evaluates: MAX96701 with
 
@@ -173,31 +173,31 @@ Coax or STP Cable
 
 Table 1. Jumper Description* (continued)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | FUNCTION                                                        |
-|----------|----------|------------------|-----------------------------------------------------------------|
-| J51      | POC+     | POC5VOUT         | 5V POC is sourced by the serializer                             |
-| J51      | POC+     | POC5VIN**        | 5V POC is expected from the deserializer                        |
-| J51      | POC+     | POC12V           | 12V POC can be applied by either the serializer or deserializer |
-| J51      | POC+     | Open             | POC circuit disconnected                                        |
-| J52      | POC-     | POC5VOUT         | 5V POC is sourced by the serializer                             |
-| J52      | POC-     | POC5VIN**        | 5V POC is expected from the deserializer                        |
-| J52      | POC-     | POC12V           | 12V POC can be applied by either the serializer or deserializer |
-| J52      | POC-     | Open             | POC circuit disconnected                                        |
-| J53      | VDD_REF  | +3.3V**          | Reference voltage for external μC signals set to +3.3V          |
-| J53      | VDD_REF  | +5V              | Reference voltage for external μC signals set to +5V            |
-| J53      | VDD_REF  | Open             | Reference voltage for external μC signals applied to J6.VDD_REF |
-| J54      | EXSDAPU  | Short**          | On-board pullup applied on external μC SDAsignal                |
-| J54      | EXSDAPU  | Open             | External μC SDAsignal must be pulled up externally              |
-| J55      | EXSCLPU  | Short**          | On-board pullup applied on external μC SCL signal               |
-| J55      | EXSCLPU  | Open             | External μC SCL signal must be pulled up externally             |
-| JU1      | Power    | USB+5V           | Board powered from USB port                                     |
-| JU1      | Power    | +5VIN            | Board powered from 5V external power supply                     |
-| JU1      | Power    | POC5V            | Board power from deserializer through Coax link                 |
-| JU1      | Power    | REG+5V           | Board powered from +12V supply, stepped down to 5V              |
-| JU3      | DVDD     | INT**            | U1 DVDD supplied from internal source                           |
-| JU3      | DVDD     | EXT              | U1 DVDD supplied through EXT-DVDD terminal (J19)                |
-| JU4      | AVDD     | INT**            | U1AVDD supplied from internal source                            |
-| JU4      | AVDD     | EXT              | U1AVDD supplied through EXT-AVDD terminal (J18)                 |
+| JUMPER | SIGNAL | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| J51 | POC+ | POC5VOUT | 5V POC is sourced by the serializer |
+| J51 | POC+ | POC5VIN** | 5V POC is expected from the deserializer |
+| J51 | POC+ | POC12V | 12V POC can be applied by either the serializer or deserializer |
+| J51 | POC+ | Open | POC circuit disconnected |
+| J52 | POC- | POC5VOUT | 5V POC is sourced by the serializer |
+| J52 | POC- | POC5VIN** | 5V POC is expected from the deserializer |
+| J52 | POC- | POC12V | 12V POC can be applied by either the serializer or deserializer |
+| J52 | POC- | Open | POC circuit disconnected |
+| J53 | VDD_REF | +3.3V** | Reference voltage for external μC signals set to +3.3V |
+| J53 | VDD_REF | +5V | Reference voltage for external μC signals set to +5V |
+| J53 | VDD_REF | Open | Reference voltage for external μC signals applied to J6.VDD_REF |
+| J54 | EXSDAPU | Short** | On-board pullup applied on external μC SDAsignal |
+| J54 | EXSDAPU | Open | External μC SDAsignal must be pulled up externally |
+| J55 | EXSCLPU | Short** | On-board pullup applied on external μC SCL signal |
+| J55 | EXSCLPU | Open | External μC SCL signal must be pulled up externally |
+| JU1 | Power | USB+5V | Board powered from USB port |
+| JU1 | Power | +5VIN | Board powered from 5V external power supply |
+| JU1 | Power | POC5V | Board power from deserializer through Coax link |
+| JU1 | Power | REG+5V | Board powered from +12V supply, stepped down to 5V |
+| JU3 | DVDD | INT** | U1 DVDD supplied from internal source |
+| JU3 | DVDD | EXT | U1 DVDD supplied through EXT-DVDD terminal (J19) |
+| JU4 | AVDD | INT** | U1AVDD supplied from internal source |
+| JU4 | AVDD | EXT | U1AVDD supplied through EXT-AVDD terminal (J18) |
 
 Evaluates: MAX96701 with
 
@@ -455,12 +455,12 @@ To operate the EV kits with voltage levels different from what are generated by 
 
 An  on-board  custom  oscillator  (U4)  to  supply  PCLK  is provided  to  facilitate  the  serializer/deserializer  evaluation.    This  is  an  I 2 C-programmable  oscillator  with  four custom preprogrammed and jumper-selectable frequencies.  FSEL0 and FSEL1 jumpers positions select one of the preprogrammed frequencies per list below:
 
-| FSEL1   | FSEL0   |   PCLK (MHz) |
-|---------|---------|--------------|
-| L       | L       |         25.0 |
-| L       | H       |         37.0 |
-| H       | L       |         78.0 |
-| H       | H       |        104.0 |
+| FSEL1 | FSEL0 | PCLK (MHz) |
+| - | - | - |
+| L | L | 25.0 |
+| L | H | 37.0 |
+| H | L | 78.0 |
+| H | H | 104.0 |
 
 [Place  jumper  IDT\_EN  (J26)  in  the  'L'  position  to  disable  the  oscillator  output.  To  operate  the  the  oscillator  at  a  frequency  other  than  the  four  preprogrammed frequencies, refer to the oscillator data sheet available at www.idt.com/products/clocks-timing/quartz-crystaloscillator-ics-xo-crystal-clock-oscillators-and-lowpower-oscillator-circuits/8n0q001-quad-frequencyprogrammable-xo-0 , or contact the manufacturer.](www.idt.com/products/clocks-timing/quartz-crystal-oscillator-ics-xo-crystal-clock-oscillators-and-low-power-oscillator-circuits/8n0q001-quad-frequency-programmable-xo-0)
 
@@ -483,10 +483,10 @@ Possible causes of board test failure:
 
 ## Ordering Information
 
-| PART               | TYPE        |
-|--------------------|-------------|
-| MAX96701COAXEVKIT# | EV Kit      |
-| MAXCOAX2STP-HSD#   | Adapter Kit |
+| PART | TYPE |
+| - | - |
+| MAX96701COAXEVKIT# | EV Kit |
+| MAXCOAX2STP-HSD# | Adapter Kit |
 
 #Denotes RoHs compliant.
 
@@ -498,23 +498,23 @@ Note: The MAX96701 coax EV kit is normally ordered with a companion board:
 
 ## MAX96701 EV Kit Bill of Materials
 
-| REF_DES                                |   QTY | VALUE   | DESCRIPTION                                                                                                                   | MFG PART #                                                                                               | MFG. NAME                                                                 |
-|----------------------------------------|-------|---------|-------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
-| C1                                     |     1 | 1500PF  | CAPACITOR; SMT (0603); CERAMIC CHIP; 1500PF; 50V; TOL=10%; MODEL=C SERIES; HIGH TEMPERATURE; TG=-55 DEGC TO +150 DEGC; TC=X8R | C1608X8R1H152K080                                                                                        | TDK                                                                       |
-| C2                                     |     1 | 10UF    | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 16V; TOL=20%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                             | C1210C106M4RAC; C3225X7R1C106M200AB                                                                      | KEMET; TDK                                                                |
-| C3, C8, C18, C30, C32, C115, C127      |     7 | 10UF    | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 16V; TOL=20%; TG=-25 DEGC TO +85 DEGC; TC=JB                                       | C1608JB1C106M080AB                                                                                       | TDK                                                                       |
-| C4, C6, C7, C9, C16, C17, C116, C117   |     8 | 0.1UF   | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                    | C1608X7R1E104K080AA                                                                                      | TDK                                                                       |
-| C5, C34, C64, C114                     |     4 | 100UF   | CAPACITOR; SMT (1210); CERAMIC CHIP; 100UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                     | CL32A107MPVNNN;C1210C107M8PAC;L MK325BJ107MM                                                             | SAMSUNG ELECTRONICS; KEMET                                                |
-| C10, C13, C130                         |     3 | 10UF    | CAPACITOR; SMT (1206); CERAMIC CHIP; 10UF; 10V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R                      | C3216X5R1A106M160                                                                                        | TDK                                                                       |
-| C11, C14, C19, C20, C53, C54, C57, C58 |     8 | 4.7UF   | CAPACITOR; SMT (0603); CERAMIC; 4.7UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R                         | C1608X5R0J475M080AB; GRM188R60J475ME19; JMK107BJ475MA- T                                                 | TDK; MURATA; TAIYO YUDEN                                                  |
-| C12, C33, C62, C63                     |     4 | 0.22UF  | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 50V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                   | C1608X7R1H224K080                                                                                        | TDK                                                                       |
-| C15, C21, C28, C35, C61                |     5 | 0.1UF   | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                                   | C0402X7R160-104KNE; CL05B104KO5NNNC; GRM155R71C104KA88; C1005X7R1C104K; CC0402KRX7R7BB104; EMK105B7104KV | VENKEL LTD.; SAMSUNG ELECTRONICS; MURATA; TDK; YAGEO PHICOMP; TAIYO YUDEN |
-| C23, C24, C36, C60, C97                |     5 | 1000PF  | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                   | C1005X7R1H102K050BA                                                                                      | TDK                                                                       |
-| C29, C85, C96, C99, C100               |     5 | 0.1UF   | CAPACITOR; SMT (0402); CERAMIC; 0.1UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC to +85 DEGC; TC=X5R                        | GRM155R61C104KA88                                                                                        | MURATA                                                                    |
-| C31                                    |     1 | 470UF   | CAPACITOR; SMT (CASE_F); ALUMINUM-ELECTROLYTIC; 470UF; 16V; TOL=20%; MODEL=CR SERIES; TG=-55 DEGC TO +105 DEGC                | PCR1C471MCL6                                                                                             | NICHICON                                                                  |
-| C37, C59, C128                         |     0 | OPEN    | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                      | N/A [DO NOT PROCURE]                                                                                     | N/A                                                                       |
-| C118                                   |     1 | 100UF   | CAPACITOR; SMT (7343); TANTALUM CHIP; 100UF; 16V; TOL=20%; MODEL=TQC SERIES                                                   | 16TQC100MYF                                                                                              | PANASONIC                                                                 |
-| C129                                   |     1 | 2200PF  | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                   | C1005X7R1H222K050BA                                                                                      | TDK                                                                       |
+| REF_DES | QTY | VALUE | DESCRIPTION | MFG PART # | MFG. NAME |
+| - | - | - | - | - | - |
+| C1 | 1 | 1500PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1500PF; 50V; TOL=10%; MODEL=C SERIES; HIGH TEMPERATURE; TG=-55 DEGC TO +150 DEGC; TC=X8R | C1608X8R1H152K080 | TDK |
+| C2 | 1 | 10UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 16V; TOL=20%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R | C1210C106M4RAC; C3225X7R1C106M200AB | KEMET; TDK |
+| C3, C8, C18, C30, C32, C115, C127 | 7 | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 16V; TOL=20%; TG=-25 DEGC TO +85 DEGC; TC=JB | C1608JB1C106M080AB | TDK |
+| C4, C6, C7, C9, C16, C17, C116, C117 | 8 | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | C1608X7R1E104K080AA | TDK |
+| C5, C34, C64, C114 | 4 | 100UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 100UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R | CL32A107MPVNNN;C1210C107M8PAC;L MK325BJ107MM | SAMSUNG ELECTRONICS; KEMET |
+| C10, C13, C130 | 3 | 10UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 10UF; 10V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R | C3216X5R1A106M160 | TDK |
+| C11, C14, C19, C20, C53, C54, C57, C58 | 8 | 4.7UF | CAPACITOR; SMT (0603); CERAMIC; 4.7UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R | C1608X5R0J475M080AB; GRM188R60J475ME19; JMK107BJ475MA- T | TDK; MURATA; TAIYO YUDEN |
+| C12, C33, C62, C63 | 4 | 0.22UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 50V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | C1608X7R1H224K080 | TDK |
+| C15, C21, C28, C35, C61 | 5 | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; | C0402X7R160-104KNE; CL05B104KO5NNNC; GRM155R71C104KA88; C1005X7R1C104K; CC0402KRX7R7BB104; EMK105B7104KV | VENKEL LTD.; SAMSUNG ELECTRONICS; MURATA; TDK; YAGEO PHICOMP; TAIYO YUDEN |
+| C23, C24, C36, C60, C97 | 5 | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | C1005X7R1H102K050BA | TDK |
+| C29, C85, C96, C99, C100 | 5 | 0.1UF | CAPACITOR; SMT (0402); CERAMIC; 0.1UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC to +85 DEGC; TC=X5R | GRM155R61C104KA88 | MURATA |
+| C31 | 1 | 470UF | CAPACITOR; SMT (CASE_F); ALUMINUM-ELECTROLYTIC; 470UF; 16V; TOL=20%; MODEL=CR SERIES; TG=-55 DEGC TO +105 DEGC | PCR1C471MCL6 | NICHICON |
+| C37, C59, C128 | 0 | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR | N/A [DO NOT PROCURE] | N/A |
+| C118 | 1 | 100UF | CAPACITOR; SMT (7343); TANTALUM CHIP; 100UF; 16V; TOL=20%; MODEL=TQC SERIES | 16TQC100MYF | PANASONIC |
+| C129 | 1 | 2200PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | C1005X7R1H222K050BA | TDK |
 
 │
 
@@ -524,62 +524,62 @@ Coax or STP Cable
 
 ## MAX96701 EV Kit Bill of Materials (continued)
 
-| REF_DES                                                                  |   QTY | VALUE          | DESCRIPTION                                                                                                      | MFG PART #     | MFG. NAME                 |
-|--------------------------------------------------------------------------|-------|----------------|------------------------------------------------------------------------------------------------------------------|----------------|---------------------------|
-| D4, D5                                                                   |     2 | B360B-13-F     | DIODE; SCH; SCHOTTKY BARRIER DIODE; SMB; PIV=60V; Io=3A; -55 DEGC TO +125 DEGC                                   | B360B-13-F     | DIODES INCORPORATED       |
-| D8                                                                       |     1 | SML-210VTT86   | DIODE; LED; SML-21 SERIES; RED; SMT (0805); PIV=2V; IF=0.02A                                                     | SML-210VTT86   | ROHM                      |
-| DB1                                                                      |     1 | TEENSY 3.1     | EVKIT PART; MODULE; CTRL; TEENSY USB DEVELOPMENT BOARD; TH-37; CUSTOM PART ONLY                                  | TEENSY 3.1     | PJRC                      |
-| FB1, FB3, FB5, FB6, FB8, L4, L5                                          |     7 | 120            | INDUCTOR; SMT (0603); FERRITE-BEAD; 120; TOL=+/-25%; 3A                                                          | BLM18SG121TN1  | MURATA                    |
-| GND1-GND3, TP1                                                           |     4 | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5000           | KEYSTONE                  |
-| H1                                                                       |     1 | TSW-116-07-T-T | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS                                          | TSW-116-07-T-T | SAMTEC                    |
-| H2                                                                       |     1 | PBC14SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 14PINS; -65 DEGC TO +125 DEGC                                | PBC14SAAN      | SULLINS ELECTRONICS CORP. |
-| H3, J7, J26-J28, J53                                                     |     6 | PCC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                         | PCC03SAAN      | SULLINS                   |
-| H4, J11, J13, J21, J22, J25, J29, J30, J32, J35, J39, J44, J45, J54, J55 |    15 | PCC02SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                         | PCC02SAAN      | SULLINS                   |
-| J1                                                                       |     1 | PJ-202BH       | CONNECTOR; MALE; THROUGH HOLE; PJ-202BH; DC POWER JACK; RIGHT ANGLE; RIGHT ANGLE; 3PINS                          | PJ-202BH       | CUI INC.                  |
-| J2, J3, J18-J20, J34                                                     |     6 | MAXIMPAD       | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                         | 9020 BUSS      | WEICO WIRE                |
-| J4, J5                                                                   |     2 | 59S2AX-400A5-Z | CONNECTOR; MALE; THROUGH HOLE; RIGHT ANGLE PLUG FOR PCB; RIGHT ANGLE; 5PINS                                      | 59S2AX-400A5-Z | ROSENBERGER               |
-| J6, J38, J51, J52                                                        |     4 | PEC04SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                        | PEC04SAAN      | SULLINS ELECTRONICS CORP. |
-| J8, JU3, JU4                                                             |     3 | PEC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS;                                                       | PEC03SAAN      | SULLINS                   |
-| J36                                                                      |     1 | PBC13SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 13PINS; -65 DEGC TO +125 DEGC                                | PBC13SAAN      | SULLINS ELECTRONICS CORP. |
-| JU1                                                                      |     1 | PBC05SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC                                 | PBC05SAAN      | SULLINS ELECTRONICS CORP. |
+| REF_DES | QTY | VALUE | DESCRIPTION | MFG PART # | MFG. NAME |
+| - | - | - | - | - | - |
+| D4, D5 | 2 | B360B-13-F | DIODE; SCH; SCHOTTKY BARRIER DIODE; SMB; PIV=60V; Io=3A; -55 DEGC TO +125 DEGC | B360B-13-F | DIODES INCORPORATED |
+| D8 | 1 | SML-210VTT86 | DIODE; LED; SML-21 SERIES; RED; SMT (0805); PIV=2V; IF=0.02A | SML-210VTT86 | ROHM |
+| DB1 | 1 | TEENSY 3.1 | EVKIT PART; MODULE; CTRL; TEENSY USB DEVELOPMENT BOARD; TH-37; CUSTOM PART ONLY | TEENSY 3.1 | PJRC |
+| FB1, FB3, FB5, FB6, FB8, L4, L5 | 7 | 120 | INDUCTOR; SMT (0603); FERRITE-BEAD; 120; TOL=+/-25%; 3A | BLM18SG121TN1 | MURATA |
+| GND1-GND3, TP1 | 4 | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5000 | KEYSTONE |
+| H1 | 1 | TSW-116-07-T-T | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS | TSW-116-07-T-T | SAMTEC |
+| H2 | 1 | PBC14SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 14PINS; -65 DEGC TO +125 DEGC | PBC14SAAN | SULLINS ELECTRONICS CORP. |
+| H3, J7, J26-J28, J53 | 6 | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC | PCC03SAAN | SULLINS |
+| H4, J11, J13, J21, J22, J25, J29, J30, J32, J35, J39, J44, J45, J54, J55 | 15 | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC | PCC02SAAN | SULLINS |
+| J1 | 1 | PJ-202BH | CONNECTOR; MALE; THROUGH HOLE; PJ-202BH; DC POWER JACK; RIGHT ANGLE; RIGHT ANGLE; 3PINS | PJ-202BH | CUI INC. |
+| J2, J3, J18-J20, J34 | 6 | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG | 9020 BUSS | WEICO WIRE |
+| J4, J5 | 2 | 59S2AX-400A5-Z | CONNECTOR; MALE; THROUGH HOLE; RIGHT ANGLE PLUG FOR PCB; RIGHT ANGLE; 5PINS | 59S2AX-400A5-Z | ROSENBERGER |
+| J6, J38, J51, J52 | 4 | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS | PEC04SAAN | SULLINS ELECTRONICS CORP. |
+| J8, JU3, JU4 | 3 | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; | PEC03SAAN | SULLINS |
+| J36 | 1 | PBC13SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 13PINS; -65 DEGC TO +125 DEGC | PBC13SAAN | SULLINS ELECTRONICS CORP. |
+| JU1 | 1 | PBC05SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC | PBC05SAAN | SULLINS ELECTRONICS CORP. |
 
 ## MAX96701 Evaluation Kit
 
 ## MAX96701 EV Kit Bill of Materials (continued)
 
-| REF_DES              |   QTY | VALUE            | DESCRIPTION                                                                                                             | MFG PART #                                     | MFG. NAME                            |
-|----------------------|-------|------------------|-------------------------------------------------------------------------------------------------------------------------|------------------------------------------------|--------------------------------------|
-| L1, L8               |     2 | 330NH            | INDUCTOR; SMT (0603); FERRITE CORE; 330NH; TOL=+/-5%; 0.63A                                                             | LQW18CNR33J00                                  | MURATA                               |
-| L2, L7               |     2 | 6.8UH            | INDUCTOR; SMT (1210); WIREWOUND CHIP; 6.8UH; TOL=20%; 0.62A                                                             | LBC3225T6R8MR                                  | TAIYO YUDEN                          |
-| L3, L6               |     2 | 100UH            | INDUCTOR; SMT (2424); WIREWOUND CHIP; 100UH; TOL=20%; 0.92A                                                             | LQH6PPN101M43L                                 | MURATA                               |
-| L25                  |     1 | 1.5UH            | INDUCTOR; SMT; FERRITE-BEAD; 1.5UH; TOL=+/-20%; 27A                                                                     | 7443330150                                     | WURTH ELECTRONICS INC.               |
-| MISC1                |     1 | AK67421-1-R      | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS              | AK67421-1-R [DO NOT INSTALL]                   | ASSMANN                              |
-| MISC2                |     1 | MAXEVCNTR-NUV#   | EVKIT PART-NUVOTON MICRO CONTROLLER                                                                                     | MAXEVCNTR-NUV#                                 | MAXIM                                |
-| N1, N2               |     2 | FDS8449          | TRAN; N-CHANNEL POWER TRENCH MOSFET; NCH; NSOIC8 ; PD-(2.5W); I-(7.6A); V-(40V)                                         | FDS8449                                        | FAIRCHILD SEMICONDUCTOR              |
-| PCLK_SMA             |     1 | 5-1814832-1      | CONNECTOR; FEMALE; THROUGH HOLE; CONN SOCKET SMA STR DIE CAST PCB; STRAIGHT; 5PINS                                      | 5-1814832-1                                    | TYCO                                 |
-| R1                   |     1 | 0.015            | RESISTOR; 1206; 0.015 OHM; 5%; 200PPM; 1W; THICK FILM                                                                   | ERJ-8BWJR015V                                  | PANASONIC                            |
-| R2                   |     1 | 14.3K            | RESISTOR, 0402, 14.3K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                              | CRCW040214K3FK                                 | VISHAY DALE                          |
-| R3, R5               |     2 | 24.9K            | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                | CRCW060324K9FK                                 | VISHAY DALE                          |
-| R4                   |     1 | 41.2K            | RESISTOR; 0603; 41.2K OHM; 1%; 100PPM; 0.10W; METAL FILM                                                                | CRCW060341K2FK                                 | VISHAY DALE                          |
-| R6                   |     1 | 11K              | RESISTOR; 0603; 11K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                  | CR0603-FX-1102ELF                              | BOURNS                               |
-| R7, R9, R11, R13-R15 |     6 | 2.2K             | RESISTOR, 0603, 2.2K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                 | CRCW06032K20FK                                 | VISHAY DALE                          |
-| R12, R27             |     2 | 0                | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.063W; THICK FILM;                                                                  | CRCW04020000ZS                                 | VISHAY DALE                          |
-| R22, R36             |     2 | 1K               | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                       | CRCW06031K00FK;ERJ-3EKF1001V                   | VISHAY DALE; PANASONIC               |
-| R23                  |     1 | 2                | RESISTOR, 0603, 2 OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                    | CRCW06032R00FN                                 | VISHAY DALE                          |
-| R24, R25, R30, R31   |     4 | 2K               | RESISTOR, 0603, 2K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                   | CRCW06032K0FK;ERJ-3EKF2001V                    | VISHAY DALE/PANASONIC                |
-| R26, R32             |     2 | 2K               | RESISTOR; 0201; 2K OHM; 1%; 200PPM; 0.05W; THICK FILM                                                                   | ERJ-1GEF2001C                                  | PANASONIC                            |
-| R33                  |     1 | 30K              | RESISTOR; 0603; 30K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                  |                                                | VISHAY DALE                          |
-| R74                  |     1 | 30K              | RESISTOR; 0402; 30K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                 | RC0402FR-0730KL                                | YAGEO PHICOMP                        |
-| R75, R76             |     2 | 0                | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                    | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS/BOU RNS/YAGEO PH |
-| R100                 |     1 | 1K               | RESISTOR; 0603; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                   | CR0603-FX-1001ELF                              | BOURNS                               |
-| SU1-SU25             |    25 | STC02SYAN        | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL | STC02SYAN                                      | SULLINS ELECTRONICS CORP.            |
-| TP_Q                 |     1 | N/A              | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;      | 5001                                           | KEYSTONE                             |
-| U1                   |     1 | MAX96701GTG/V+   | EVKIT PART-IC;MAX96701 PACKAGE OUTLINE 24 TQFN; 0.50MM PITCH; 21-0139/T2444-4                                           | MAX96701GTG/V+                                 | MAXIM                                |
-| U2, U3               |     2 | MAX1792EUA33     | IC; VREG; LOW-DROPOUT LINEAR REGULATOR; UMAX8;                                                                          | MAX1792EUA33+                                  | MAXIM                                |
-| U4                   |     1 | N0Q001BH-2202CDI | EVKIT PART; IC; N0Q001BH-2202CDI; CD10 PACKAGE OUTLINE 7X5 BODY; 2.54MM PITCH; CUSTOM PART ONLY                         | N0Q001BH-2202CDI                               | N/A                                  |
-| U15                  |     1 | MAX3378EEUD+     | IC; TRANS; +/-15KV ESD-PROTECTED, 1UA, 16MBPS, QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14                               | MAX3378EEUD+                                   | MAXIM                                |
-| U23                  |     1 | MAX16952AUE/V+   | IC; CTRL; STEP-DOWN CONTROLLER WITH LOW OPERATING CURRENT; TSSOP16-EP                                                   | MAX16952AUE/V+                                 | MAXIM                                |
-| -                    |     1 | PCB              | PCB:MAX96707_709 COAX EVKIT BOARD                                                                                       | MAX96701EVKIT#                                 | MAXIM                                |
+| REF_DES | QTY | VALUE | DESCRIPTION | MFG PART # | MFG. NAME |
+| - | - | - | - | - | - |
+| L1, L8 | 2 | 330NH | INDUCTOR; SMT (0603); FERRITE CORE; 330NH; TOL=+/-5%; 0.63A | LQW18CNR33J00 | MURATA |
+| L2, L7 | 2 | 6.8UH | INDUCTOR; SMT (1210); WIREWOUND CHIP; 6.8UH; TOL=20%; 0.62A | LBC3225T6R8MR | TAIYO YUDEN |
+| L3, L6 | 2 | 100UH | INDUCTOR; SMT (2424); WIREWOUND CHIP; 100UH; TOL=20%; 0.92A | LQH6PPN101M43L | MURATA |
+| L25 | 1 | 1.5UH | INDUCTOR; SMT; FERRITE-BEAD; 1.5UH; TOL=+/-20%; 27A | 7443330150 | WURTH ELECTRONICS INC. |
+| MISC1 | 1 | AK67421-1-R | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS | AK67421-1-R [DO NOT INSTALL] | ASSMANN |
+| MISC2 | 1 | MAXEVCNTR-NUV# | EVKIT PART-NUVOTON MICRO CONTROLLER | MAXEVCNTR-NUV# | MAXIM |
+| N1, N2 | 2 | FDS8449 | TRAN; N-CHANNEL POWER TRENCH MOSFET; NCH; NSOIC8 ; PD-(2.5W); I-(7.6A); V-(40V) | FDS8449 | FAIRCHILD SEMICONDUCTOR |
+| PCLK_SMA | 1 | 5-1814832-1 | CONNECTOR; FEMALE; THROUGH HOLE; CONN SOCKET SMA STR DIE CAST PCB; STRAIGHT; 5PINS | 5-1814832-1 | TYCO |
+| R1 | 1 | 0.015 | RESISTOR; 1206; 0.015 OHM; 5%; 200PPM; 1W; THICK FILM | ERJ-8BWJR015V | PANASONIC |
+| R2 | 1 | 14.3K | RESISTOR, 0402, 14.3K OHM, 1%, 100PPM, 0.0625W, THICK FILM | CRCW040214K3FK | VISHAY DALE |
+| R3, R5 | 2 | 24.9K | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM | CRCW060324K9FK | VISHAY DALE |
+| R4 | 1 | 41.2K | RESISTOR; 0603; 41.2K OHM; 1%; 100PPM; 0.10W; METAL FILM | CRCW060341K2FK | VISHAY DALE |
+| R6 | 1 | 11K | RESISTOR; 0603; 11K OHM; 1%; 100PPM; 0.10W; THICK FILM | CR0603-FX-1102ELF | BOURNS |
+| R7, R9, R11, R13-R15 | 6 | 2.2K | RESISTOR, 0603, 2.2K OHM, 1%, 100PPM, 0.10W, THICK FILM | CRCW06032K20FK | VISHAY DALE |
+| R12, R27 | 2 | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.063W; THICK FILM; | CRCW04020000ZS | VISHAY DALE |
+| R22, R36 | 2 | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM | CRCW06031K00FK;ERJ-3EKF1001V | VISHAY DALE; PANASONIC |
+| R23 | 1 | 2 | RESISTOR, 0603, 2 OHM, 1%, 100PPM, 0.10W, THICK FILM | CRCW06032R00FN | VISHAY DALE |
+| R24, R25, R30, R31 | 4 | 2K | RESISTOR, 0603, 2K OHM, 1%, 100PPM, 0.10W, THICK FILM | CRCW06032K0FK;ERJ-3EKF2001V | VISHAY DALE/PANASONIC |
+| R26, R32 | 2 | 2K | RESISTOR; 0201; 2K OHM; 1%; 200PPM; 0.05W; THICK FILM | ERJ-1GEF2001C | PANASONIC |
+| R33 | 1 | 30K | RESISTOR; 0603; 30K OHM; 1%; 100PPM; 0.10W; THICK FILM |  | VISHAY DALE |
+| R74 | 1 | 30K | RESISTOR; 0402; 30K OHM; 1%; 100PPM; 0.063W; THICK FILM | RC0402FR-0730KL | YAGEO PHICOMP |
+| R75, R76 | 2 | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS/BOU RNS/YAGEO PH |
+| R100 | 1 | 1K | RESISTOR; 0603; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM | CR0603-FX-1001ELF | BOURNS |
+| SU1-SU25 | 25 | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL | STC02SYAN | SULLINS ELECTRONICS CORP. |
+| TP_Q | 1 | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5001 | KEYSTONE |
+| U1 | 1 | MAX96701GTG/V+ | EVKIT PART-IC;MAX96701 PACKAGE OUTLINE 24 TQFN; 0.50MM PITCH; 21-0139/T2444-4 | MAX96701GTG/V+ | MAXIM |
+| U2, U3 | 2 | MAX1792EUA33 | IC; VREG; LOW-DROPOUT LINEAR REGULATOR; UMAX8; | MAX1792EUA33+ | MAXIM |
+| U4 | 1 | N0Q001BH-2202CDI | EVKIT PART; IC; N0Q001BH-2202CDI; CD10 PACKAGE OUTLINE 7X5 BODY; 2.54MM PITCH; CUSTOM PART ONLY | N0Q001BH-2202CDI | N/A |
+| U15 | 1 | MAX3378EEUD+ | IC; TRANS; +/-15KV ESD-PROTECTED, 1UA, 16MBPS, QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14 | MAX3378EEUD+ | MAXIM |
+| U23 | 1 | MAX16952AUE/V+ | IC; CTRL; STEP-DOWN CONTROLLER WITH LOW OPERATING CURRENT; TSSOP16-EP | MAX16952AUE/V+ | MAXIM |
+| - | 1 | PCB | PCB:MAX96707_709 COAX EVKIT BOARD | MAX96701EVKIT# | MAXIM |
 
 │
 
@@ -661,9 +661,9 @@ Evaluates: MAX96701 with
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

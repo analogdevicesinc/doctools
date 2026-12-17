@@ -33,16 +33,16 @@ Evaluates: MAX77962
 
 ## MAX77962 EV Kit Files
 
-| FILE                      | DESCRIPTION                     |
-|---------------------------|---------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX77962GUISetupX.X.X.exe | Installs all EV kit files on PC |
 
 ## MAX77962 EV Kit Component List
 
-| PART                              |   QTY | DESCRIPTION             |
-|-----------------------------------|-------|-------------------------|
-| MAX77962EVKIT                     |     1 | MAX77962 evaluation kit |
-| USB high-speed A-to-B cables, 6ft |     1 | USB Micro-B cable       |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX77962EVKIT | 1 | MAX77962 evaluation kit |
+| USB high-speed A-to-B cables, 6ft | 1 | USB Micro-B cable |
 
 ## Quick Start
 
@@ -91,19 +91,19 @@ Evaluates: MAX77962
 
 ## Table 1. Jumper Connection Guide
 
-| JUMPER NUMBER   | PCB SILKSCREEN   | DEFAULT POSITION   | FUNCTION                                                                                                                                                                                                                                        |
-|-----------------|------------------|--------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J2              | SCL              | 1-2                | 1-2: Connects SCL with the on-board MAXUSB (USB-to-I 2 C interface) to allow communication with the GUI software. 2-3: Disconnects SCL from the on-board MAXUSB.                                                                                |
-| J3              | SDA              | 1-2                | 1-2: Connects SDAwith the on-board MAXUSB to allow communication with the GUI software. 2-3: Disconnects SDAfrom the on-board MAXUSB.                                                                                                           |
-| J4              | INTB             | 1-2                | 1-2: Connects INTB with the on-board MAXUSB to allow communication with the GUI software. 2-3: Disconnects INTB from the on-board MAXUSB.                                                                                                       |
-| J5              | OTG_EN           | 2-3                | 1-2: Connects OTG_EN to PVL. OTG function is enabled. 2-3: Connects OTG_EN to GND. OTG function enable is controlled by MODE[3:0] bitfield.                                                                                                     |
-| J6              | DISQBAT          | 2-3                | 1-2: Connects DISQBAT to PVL. Q BAT FET is disabled. 2-3: Connects DISQBAT to GND. Q BAT FET is controlled by the DISIBS bit and power-path state machine/internal logic control.                                                               |
-| J7              | STBY             | 2-3                | 1-2: Connects STBY to PVL. DC-DC is disabled. 2-3: Connects STBY to GND. DC-DC is controlled by STBY_EN bit and power-path state machine/internal logic control.                                                                                |
-| J9              | VSET             | 1-2                | 1-2: Connects VSET to PVL. Default charge termination voltage is same as decode of reset value of CHG_CV_PRM[6:0]. 2-3: Connects VSET to potentiometer R25. Default charge termination voltage is programmed by R25.                            |
-| J10             | INLIM            | 1-2                | 1-2: Connects INLIM to PVL. Default input current limit is same as decode of reset value of CHGIN_ILIM[6:0]. 2-3: Connects INLIM to potentiometer R29. Default input current limit is programmed by R29.                                        |
-| J11             | ITO              | 1-2                | 1-2: Connects ITO to PVL. Default top-off charge current is same as decode of reset value of TO_ITH[2:0]. 2-3: Connects ITO to potentiometer R33. Default top-off charge current is programmed by R33.                                          |
-| J12             | ISET             | 1-2                | 1-2: Connects ISET to PVL. Default fast-charge current is same as decode of reset value of CHGCC_MSB and CHGCC[7:0]. 2-3: Connects ISET to potentiometer R34. Default fast-charge current is programmed by R34.                                 |
-| J13             | THM              | 2-3                | 1-2: Connects THM to potentiometer R39. Adjust resistance of R39 to emulate resistance change of a 10kΩ thermistor at different temperature. 2-3: Connects THM to a fixed 10kΩ resistor. This emulates resistance of a 10kΩ thermistor at 25°C. |
+| JUMPER NUMBER | PCB SILKSCREEN | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| J2 | SCL | 1-2 | 1-2: Connects SCL with the on-board MAXUSB (USB-to-I 2 C interface) to allow communication with the GUI software. 2-3: Disconnects SCL from the on-board MAXUSB. |
+| J3 | SDA | 1-2 | 1-2: Connects SDAwith the on-board MAXUSB to allow communication with the GUI software. 2-3: Disconnects SDAfrom the on-board MAXUSB. |
+| J4 | INTB | 1-2 | 1-2: Connects INTB with the on-board MAXUSB to allow communication with the GUI software. 2-3: Disconnects INTB from the on-board MAXUSB. |
+| J5 | OTG_EN | 2-3 | 1-2: Connects OTG_EN to PVL. OTG function is enabled. 2-3: Connects OTG_EN to GND. OTG function enable is controlled by MODE[3:0] bitfield. |
+| J6 | DISQBAT | 2-3 | 1-2: Connects DISQBAT to PVL. Q BAT FET is disabled. 2-3: Connects DISQBAT to GND. Q BAT FET is controlled by the DISIBS bit and power-path state machine/internal logic control. |
+| J7 | STBY | 2-3 | 1-2: Connects STBY to PVL. DC-DC is disabled. 2-3: Connects STBY to GND. DC-DC is controlled by STBY_EN bit and power-path state machine/internal logic control. |
+| J9 | VSET | 1-2 | 1-2: Connects VSET to PVL. Default charge termination voltage is same as decode of reset value of CHG_CV_PRM[6:0]. 2-3: Connects VSET to potentiometer R25. Default charge termination voltage is programmed by R25. |
+| J10 | INLIM | 1-2 | 1-2: Connects INLIM to PVL. Default input current limit is same as decode of reset value of CHGIN_ILIM[6:0]. 2-3: Connects INLIM to potentiometer R29. Default input current limit is programmed by R29. |
+| J11 | ITO | 1-2 | 1-2: Connects ITO to PVL. Default top-off charge current is same as decode of reset value of TO_ITH[2:0]. 2-3: Connects ITO to potentiometer R33. Default top-off charge current is programmed by R33. |
+| J12 | ISET | 1-2 | 1-2: Connects ISET to PVL. Default fast-charge current is same as decode of reset value of CHGCC_MSB and CHGCC[7:0]. 2-3: Connects ISET to potentiometer R34. Default fast-charge current is programmed by R34. |
+| J13 | THM | 2-3 | 1-2: Connects THM to potentiometer R39. Adjust resistance of R39 to emulate resistance change of a 10kΩ thermistor at different temperature. 2-3: Connects THM to a fixed 10kΩ resistor. This emulates resistance of a 10kΩ thermistor at 25°C. |
 
 ## Evaluates: MAX77962
 
@@ -194,24 +194,24 @@ Figure 8. Write Fast-Charge Current
 
 ## Component Suppliers
 
-| SUPPLIER                           | PHONE        | WEBSITE                             |
-|------------------------------------|--------------|-------------------------------------|
-| MURATA                             | 770-436-1300 | www.murata-northamerica.com         |
-| SAMTEC                             | 800-726-8329 | www.samtec.com                      |
-| SULLINS ELECTRONICS CORP           | 760-774-0125 | www.sullinselectronics.com          |
-| TAIYO-YUDEN                        | 603-669-7587 | www.t-yuden.com                     |
-| TDK                                | 847-803-6100 | www.tdk.com                         |
-| VISHAY                             | 408-970-5852 | www.vishay.com                      |
-| COILCRAFT                          | 847-639-6400 | www.coilcraft.com                   |
-| PANASONIC                          | 800-344-2112 | https://na.industrial.panasonic.com |
-| FUTURE TECHNOLOGY DEVICES INTL LTD | 503-547-0988 | www.ftdichip.com                    |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| MURATA | 770-436-1300 | www.murata-northamerica.com |
+| SAMTEC | 800-726-8329 | www.samtec.com |
+| SULLINS ELECTRONICS CORP | 760-774-0125 | www.sullinselectronics.com |
+| TAIYO-YUDEN | 603-669-7587 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.tdk.com |
+| VISHAY | 408-970-5852 | www.vishay.com |
+| COILCRAFT | 847-639-6400 | www.coilcraft.com |
+| PANASONIC | 800-344-2112 | https://na.industrial.panasonic.com |
+| FUTURE TECHNOLOGY DEVICES INTL LTD | 503-547-0988 | www.ftdichip.com |
 
 Note: Indicate that you are using the MAX77962 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX77962EVKIT-06# | EV Kit |
 | MAX77962EVKIT-12# | EV Kit |
 
@@ -223,33 +223,33 @@ Evaluates: MAX77962
 
 ## MAX77962\_06 EV Kit Bill of Materials
 
-| REF_DES                                                                                               |   QTY | MFG PART #         | DESCRIPTION                                           |
-|-------------------------------------------------------------------------------------------------------|-------|--------------------|-------------------------------------------------------|
-| AVL, BATSP, CHGINS, CSINN, CSINP, DISQBAT, INOKB, INTB, OTG_EN, PVL, SCL, SDA, STAT, STBY, THM, VSYSS |    16 | 5000               | RED MINI TESTPOINTS                                   |
-| BATTN, BATTP, DCIN, GND, GND1-GND3, VSYS                                                              |     8 | 9020 BUSS          | WIRE, BUSS 20G PLATED SOLID COPPER                    |
-| BATSN, PGND1S, PGNDS                                                                                  |     3 | 5011               | BLACK BIG TESTPOINTS                                  |
-| C1, C15, C18-C21, C23-C29, C35                                                                        |    14 | GRM155R71A104JA01  | CAP+, 0.1µF,10%, 6.3V, X5R, 0402                      |
-| C2, C3, C12, C13, C22                                                                                 |     5 | GRM155R61A475MEAA  | CAP+, 4.7µF, 20%,10V, X5R, 0402                       |
-| C4                                                                                                    |     1 | GRM32ER7YA106KA12  | CAP+, 10µF, 10%, 35V, X7R,1210                        |
-| C5                                                                                                    |     1 | GRM155C81E105KE11  | CAP+, 1µF, 10%, 25V, X6S, 0402                        |
-| C6                                                                                                    |     1 | TMK212BBJ106KG-T   | CAP+, 10µF, 10%, 25V, X5R, 0805                       |
-| C7, C8                                                                                                |     2 | GRM155R71C224KA12  | CAP+, 0.22µF, 10%,16V, X7R, 0402                      |
-| C9, C10                                                                                               |     2 | TMK325ABJ476MM     | CAP+, 47µF, 20%, 25V, X5R,1210                        |
-| C11, C14                                                                                              |     2 | GRM1555C1H270JA01  | CAP+, 27pF, 5%, 50V, COG, 0402                        |
-| C16, C17, C30-C32                                                                                     |     5 | C0402C105K8PAC     | CAP+, 1µF,10%,10V, X5R, 0402                          |
-| C34, C36                                                                                              |     2 | GRM155R71H153KA12  | CAP+, 0.015µF, 20%, 50V, X7R, 0402                    |
-| D1                                                                                                    |     1 | PMEG4050EP         | DIODE+, SCH, 40V, 5A, SOD-128                         |
-| DS2                                                                                                   |     1 | LTST-C190CKT       | LED+, SURFACE MOUNT, RED OSLON 2.2V, 350mA, 3X3MM     |
-| DS3                                                                                                   |     1 | LTST-C190KFK       | LED+, SURFACE MOUNT, ORANGE                           |
-| J1                                                                                                    |     1 | 10118193-0001LF    | RCPT+, MICRO B USB 2.0,5 POS                          |
-| J2-J7, J9-J13                                                                                         |    11 | PEC03SAAN          | HEADER+, 3POS,.100', SNGL, TIN R/A, TH                |
-| L1                                                                                                    |     1 | XAL5030-332ME      | INDUCTOR+, 3.3µH, 20%, 5.9A                           |
-| L2-L4                                                                                                 |     3 | BLM18AG601SN1      | FERRITE-BEAD,600nH,0.5A,0603 µH, 20%, 5.8A, 4.1X4.1MM |
-| R1, R7, R14-R16, R18, R22, R24, R26, R32, R43, R44, R46, R47                                          |    14 | ERJ-2GE0R00        | RES+, 0Ω,0%, 0402                                     |
-| R2                                                                                                    |     1 | CRA2512-FZ-R010ELF | RES+, 0.01Ω, 1%, 3W, 2512                             |
-| R4, R5                                                                                                |     2 | CRCW0402200KFK     | RES+, 200KΩ, 1%, 0402                                 |
-| R6                                                                                                    |     1 | CRCW04024R70FK     | RES+, 4.7Ω, 1%, 0402                                  |
-| R8                                                                                                    |     1 | CRCW040212K0FK     | RES+, 12KΩ, 1%, 0402                                  |
+| REF_DES | QTY | MFG PART # | DESCRIPTION |
+| - | - | - | - |
+| AVL, BATSP, CHGINS, CSINN, CSINP, DISQBAT, INOKB, INTB, OTG_EN, PVL, SCL, SDA, STAT, STBY, THM, VSYSS | 16 | 5000 | RED MINI TESTPOINTS |
+| BATTN, BATTP, DCIN, GND, GND1-GND3, VSYS | 8 | 9020 BUSS | WIRE, BUSS 20G PLATED SOLID COPPER |
+| BATSN, PGND1S, PGNDS | 3 | 5011 | BLACK BIG TESTPOINTS |
+| C1, C15, C18-C21, C23-C29, C35 | 14 | GRM155R71A104JA01 | CAP+, 0.1µF,10%, 6.3V, X5R, 0402 |
+| C2, C3, C12, C13, C22 | 5 | GRM155R61A475MEAA | CAP+, 4.7µF, 20%,10V, X5R, 0402 |
+| C4 | 1 | GRM32ER7YA106KA12 | CAP+, 10µF, 10%, 35V, X7R,1210 |
+| C5 | 1 | GRM155C81E105KE11 | CAP+, 1µF, 10%, 25V, X6S, 0402 |
+| C6 | 1 | TMK212BBJ106KG-T | CAP+, 10µF, 10%, 25V, X5R, 0805 |
+| C7, C8 | 2 | GRM155R71C224KA12 | CAP+, 0.22µF, 10%,16V, X7R, 0402 |
+| C9, C10 | 2 | TMK325ABJ476MM | CAP+, 47µF, 20%, 25V, X5R,1210 |
+| C11, C14 | 2 | GRM1555C1H270JA01 | CAP+, 27pF, 5%, 50V, COG, 0402 |
+| C16, C17, C30-C32 | 5 | C0402C105K8PAC | CAP+, 1µF,10%,10V, X5R, 0402 |
+| C34, C36 | 2 | GRM155R71H153KA12 | CAP+, 0.015µF, 20%, 50V, X7R, 0402 |
+| D1 | 1 | PMEG4050EP | DIODE+, SCH, 40V, 5A, SOD-128 |
+| DS2 | 1 | LTST-C190CKT | LED+, SURFACE MOUNT, RED OSLON 2.2V, 350mA, 3X3MM |
+| DS3 | 1 | LTST-C190KFK | LED+, SURFACE MOUNT, ORANGE |
+| J1 | 1 | 10118193-0001LF | RCPT+, MICRO B USB 2.0,5 POS |
+| J2-J7, J9-J13 | 11 | PEC03SAAN | HEADER+, 3POS,.100', SNGL, TIN R/A, TH |
+| L1 | 1 | XAL5030-332ME | INDUCTOR+, 3.3µH, 20%, 5.9A |
+| L2-L4 | 3 | BLM18AG601SN1 | FERRITE-BEAD,600nH,0.5A,0603 µH, 20%, 5.8A, 4.1X4.1MM |
+| R1, R7, R14-R16, R18, R22, R24, R26, R32, R43, R44, R46, R47 | 14 | ERJ-2GE0R00 | RES+, 0Ω,0%, 0402 |
+| R2 | 1 | CRA2512-FZ-R010ELF | RES+, 0.01Ω, 1%, 3W, 2512 |
+| R4, R5 | 2 | CRCW0402200KFK | RES+, 200KΩ, 1%, 0402 |
+| R6 | 1 | CRCW04024R70FK | RES+, 4.7Ω, 1%, 0402 |
+| R8 | 1 | CRCW040212K0FK | RES+, 12KΩ, 1%, 0402 |
 
 │
 
@@ -257,29 +257,29 @@ Evaluates: MAX77962
 
 ## MAX77962\_06 EV Kit Bill of Materials (continued)
 
-| REF_DES                 |   QTY | MFG PART #     | DESCRIPTION                |
-|-------------------------|-------|----------------|----------------------------|
-| R9, R13                 |     2 | CRCW040227R0FK | RES+, 27Ω, 1%, 0402        |
-| R10                     |     1 | CRCW04021M00FK | RES+, 1MΩ, 1%, 0402        |
-| R11                     |     1 | CRCW04021K00FK | RES+, 1KΩ, 1%, 0402        |
-| R12, R54                |     2 | CRCW040210K0FK | RES+, 10KΩ, 1%, 0402       |
-| R17                     |     1 | CRCW04024752FK | RES+, 47.5KΩ, 1%, 0402     |
-| R19, R31, R41, R45      |     4 | CRCW0402100KFK | RES+, 100KΩ, 1%, 0402      |
-| R20, R21                |     2 | CRCW04024752FK | RES+, 10Ω, 1%, 0402        |
-| R25, R29, R33, R34      |     4 | 3296Y-1-504LF  | RES+, POT, 500KΩ           |
-| R27, R28                |     2 | CRCW04024K70FK | RES+, 4.7KΩ, 1%, 0402      |
-| R30                     |     1 | CRCW0402169KFK | RES+, 169KΩ, 1%, 0402      |
-| R35                     |     1 | CRCW0402470RFK | RES+, 470Ω, 1%, 0402       |
-| R38, R42                |     2 | CRCW04022K20FK | RES+, 2.2KΩ, 1%, 0402      |
-| R39                     |     1 | 3296Y-1-503LF  | RES+,POT,50K OHM           |
-| R48                     |     1 | ERJ-2GEJ132    | RES+,1.3K OHM,5%,0402      |
-| U1                      |     1 | MAX77962EWJ06+ | MAX77962EWJ06+             |
-| U2                      |     1 | FT2232HL       | FT2232HL                   |
-| U4                      |     1 | MAX14611       | MAX14611ETD+               |
-| U5, U6                  |     2 | MAX8512        | MAX8512EXK+                |
-| Y1                      |     1 | 7M-12.000MAAJ  | CRYSTAL+,SMT,12MHz, ±30PPM |
-| C33, C37, C38, C40, C41 |     5 | OPEN           | N/A                        |
-| R3, R49, R51-R53        |     5 | OPEN           | N/A                        |
+| REF_DES | QTY | MFG PART # | DESCRIPTION |
+| - | - | - | - |
+| R9, R13 | 2 | CRCW040227R0FK | RES+, 27Ω, 1%, 0402 |
+| R10 | 1 | CRCW04021M00FK | RES+, 1MΩ, 1%, 0402 |
+| R11 | 1 | CRCW04021K00FK | RES+, 1KΩ, 1%, 0402 |
+| R12, R54 | 2 | CRCW040210K0FK | RES+, 10KΩ, 1%, 0402 |
+| R17 | 1 | CRCW04024752FK | RES+, 47.5KΩ, 1%, 0402 |
+| R19, R31, R41, R45 | 4 | CRCW0402100KFK | RES+, 100KΩ, 1%, 0402 |
+| R20, R21 | 2 | CRCW04024752FK | RES+, 10Ω, 1%, 0402 |
+| R25, R29, R33, R34 | 4 | 3296Y-1-504LF | RES+, POT, 500KΩ |
+| R27, R28 | 2 | CRCW04024K70FK | RES+, 4.7KΩ, 1%, 0402 |
+| R30 | 1 | CRCW0402169KFK | RES+, 169KΩ, 1%, 0402 |
+| R35 | 1 | CRCW0402470RFK | RES+, 470Ω, 1%, 0402 |
+| R38, R42 | 2 | CRCW04022K20FK | RES+, 2.2KΩ, 1%, 0402 |
+| R39 | 1 | 3296Y-1-503LF | RES+,POT,50K OHM |
+| R48 | 1 | ERJ-2GEJ132 | RES+,1.3K OHM,5%,0402 |
+| U1 | 1 | MAX77962EWJ06+ | MAX77962EWJ06+ |
+| U2 | 1 | FT2232HL | FT2232HL |
+| U4 | 1 | MAX14611 | MAX14611ETD+ |
+| U5, U6 | 2 | MAX8512 | MAX8512EXK+ |
+| Y1 | 1 | 7M-12.000MAAJ | CRYSTAL+,SMT,12MHz, ±30PPM |
+| C33, C37, C38, C40, C41 | 5 | OPEN | N/A |
+| R3, R49, R51-R53 | 5 | OPEN | N/A |
 
 │
 
@@ -289,31 +289,31 @@ Evaluates: MAX77962
 
 ## MAX77962\_12 EV Kit Bill of Materials
 
-| REF_DES                                                                                               |   QTY | MFG PART #         | DESCRIPTION                                             |
-|-------------------------------------------------------------------------------------------------------|-------|--------------------|---------------------------------------------------------|
-| AVL, BATSP, CHGINS, CSINN, CSINP, DISQBAT, INOKB, INTB, OTG_EN, PVL, SCL, SDA, STAT, STBY, THM, VSYSS |    16 | 5000               | RED MINI TESTPOINTS                                     |
-| BATTN, BATTP, DCIN, GND, GND1-GND3, VSYS                                                              |     8 | 9020 BUSS          | WIRE, BUSS 20G PLATED SOLID COPPER                      |
-| BATSN, PGND1S, PGNDS                                                                                  |     3 | 5011               | BLACK BIG TESTPOINTS                                    |
-| C1, C15, C18-C21, C23-C29, C35                                                                        |    14 | GRM155R71A104JA01  | CAP+, 0.1µF, 10%, 6.3V, X5R, 0402                       |
-| C2, C3, C12, C13, C22                                                                                 |     5 | GRM155R61A475MEAA  | CAP+, 4.7µF, 20%, 10V, X5R, 0402                        |
-| C4                                                                                                    |     1 | GRM32ER7YA106KA12  | CAP+, 10µF, 10%, 35V, X7R, 1210                         |
-| C5                                                                                                    |     1 | GRM155C81E105KE11  | CAP+, 1µF, 10%, 25V, X6S, 0402                          |
-| C6                                                                                                    |     1 | TMK212BBJ106KG-T   | CAP+, 10µF, 10%, 25V, X5R, 0805                         |
-| C7, C8                                                                                                |     2 | GRM155R71C224KA12  | CAP+, 0.22µF, 10%, 16V, X7R, 0402                       |
-| C9, C10                                                                                               |     2 | TMK325ABJ476MM     | CAP+, 47µF, 20%, 25V, X5R,1210                          |
-| C11, C14                                                                                              |     2 | GRM1555C1H270JA01  | CAP+, 27pF, 5%, 50V, COG, 0402                          |
-| C16, C17, C30-C32                                                                                     |     5 | C0402C105K8PAC     | CAP+, 1µF, 10%, 10V, X5R, 0402                          |
-| C34, C36                                                                                              |     2 | GRM155R71H153KA12  | CAP+, 0.015µF, 20%, 50V, X7R, 0402                      |
-| D1                                                                                                    |     1 | PMEG4050EP         | DIODE+, SCH, 40V, 5A, SOD-128                           |
-| DS2                                                                                                   |     1 | LTST-C190CKT       | LED+, SURFACE MOUNT, RED OSLON 2.2V, 350mA, 3X3MM       |
-| DS3                                                                                                   |     1 | LTST-C190KFK       | LED+, SURFACE MOUNT, ORANGE                             |
-| J1                                                                                                    |     1 | 10118193-0001LF    | RCPT+, MICRO B USB 2.0, 5 POS                           |
-| J2-J7, J9-J13                                                                                         |    11 | PEC03SAAN          | HEADER+, 3POS, .100', SNGL, TIN R/A, TH                 |
-| L1                                                                                                    |     1 | XAL4020-152ME      | INDUCTOR+, 1.5µH, 20%, 5.2A                             |
-| L2-L4                                                                                                 |     3 | BLM18AG601SN1      | FERRITE-BEAD, 600nH, 0.5A, 0603µH, 20%, 5.8A, 4.1X4.1MM |
-| R1, R7, R14-R16, R18, R22, R24, R26, R32, R43, R44, R46, R47                                          |    14 | ERJ-2GE0R00        | RES+, 0Ω,0%, 0402                                       |
-| R2                                                                                                    |     1 | CRA2512-FZ-R010ELF | RES+, 0.01Ω, 1%, 3W, 2512                               |
-| R4, R5                                                                                                |     2 | CRCW0402200KFK     | RES+, 200KΩ, 1%, 0402                                   |
+| REF_DES | QTY | MFG PART # | DESCRIPTION |
+| - | - | - | - |
+| AVL, BATSP, CHGINS, CSINN, CSINP, DISQBAT, INOKB, INTB, OTG_EN, PVL, SCL, SDA, STAT, STBY, THM, VSYSS | 16 | 5000 | RED MINI TESTPOINTS |
+| BATTN, BATTP, DCIN, GND, GND1-GND3, VSYS | 8 | 9020 BUSS | WIRE, BUSS 20G PLATED SOLID COPPER |
+| BATSN, PGND1S, PGNDS | 3 | 5011 | BLACK BIG TESTPOINTS |
+| C1, C15, C18-C21, C23-C29, C35 | 14 | GRM155R71A104JA01 | CAP+, 0.1µF, 10%, 6.3V, X5R, 0402 |
+| C2, C3, C12, C13, C22 | 5 | GRM155R61A475MEAA | CAP+, 4.7µF, 20%, 10V, X5R, 0402 |
+| C4 | 1 | GRM32ER7YA106KA12 | CAP+, 10µF, 10%, 35V, X7R, 1210 |
+| C5 | 1 | GRM155C81E105KE11 | CAP+, 1µF, 10%, 25V, X6S, 0402 |
+| C6 | 1 | TMK212BBJ106KG-T | CAP+, 10µF, 10%, 25V, X5R, 0805 |
+| C7, C8 | 2 | GRM155R71C224KA12 | CAP+, 0.22µF, 10%, 16V, X7R, 0402 |
+| C9, C10 | 2 | TMK325ABJ476MM | CAP+, 47µF, 20%, 25V, X5R,1210 |
+| C11, C14 | 2 | GRM1555C1H270JA01 | CAP+, 27pF, 5%, 50V, COG, 0402 |
+| C16, C17, C30-C32 | 5 | C0402C105K8PAC | CAP+, 1µF, 10%, 10V, X5R, 0402 |
+| C34, C36 | 2 | GRM155R71H153KA12 | CAP+, 0.015µF, 20%, 50V, X7R, 0402 |
+| D1 | 1 | PMEG4050EP | DIODE+, SCH, 40V, 5A, SOD-128 |
+| DS2 | 1 | LTST-C190CKT | LED+, SURFACE MOUNT, RED OSLON 2.2V, 350mA, 3X3MM |
+| DS3 | 1 | LTST-C190KFK | LED+, SURFACE MOUNT, ORANGE |
+| J1 | 1 | 10118193-0001LF | RCPT+, MICRO B USB 2.0, 5 POS |
+| J2-J7, J9-J13 | 11 | PEC03SAAN | HEADER+, 3POS, .100', SNGL, TIN R/A, TH |
+| L1 | 1 | XAL4020-152ME | INDUCTOR+, 1.5µH, 20%, 5.2A |
+| L2-L4 | 3 | BLM18AG601SN1 | FERRITE-BEAD, 600nH, 0.5A, 0603µH, 20%, 5.8A, 4.1X4.1MM |
+| R1, R7, R14-R16, R18, R22, R24, R26, R32, R43, R44, R46, R47 | 14 | ERJ-2GE0R00 | RES+, 0Ω,0%, 0402 |
+| R2 | 1 | CRA2512-FZ-R010ELF | RES+, 0.01Ω, 1%, 3W, 2512 |
+| R4, R5 | 2 | CRCW0402200KFK | RES+, 200KΩ, 1%, 0402 |
 
 │
 
@@ -323,31 +323,31 @@ Evaluates: MAX77962
 
 ## MAX77962\_12 EV Kit Bill of Materials (continued)
 
-| REF_DES                 |   QTY | MFG PART #     | DESCRIPTION                  |
-|-------------------------|-------|----------------|------------------------------|
-| R6                      |     1 | CRCW04024R70FK | RES+, 4.7Ω, 1%, 0402         |
-| R8                      |     1 | CRCW040212K0FK | RES+, 12KΩ, 1%, 0402         |
-| R9, R13                 |     2 | CRCW040227R0FK | RES+, 27Ω, 1%, 0402          |
-| R10                     |     1 | CRCW04021M00FK | RES+, 1MΩ, 1%, 0402          |
-| R11                     |     1 | CRCW04021K00FK | RES+, 1KΩ, 1%, 0402          |
-| R12, R54                |     2 | CRCW040210K0FK | RES+, 10KΩ, 1%, 0402         |
-| R17                     |     1 | CRCW04024752FK | RES+, 47.5KΩ, 1%, 0402       |
-| R19, R31, R41, R45      |     4 | CRCW0402100KFK | RES+, 100KΩ, 1%, 0402        |
-| R20, R21                |     2 | CRCW04024752FK | RES+, 10Ω, 1%, 0402          |
-| R25, R29, R33, R34      |     4 | 3296Y-1-504LF  | RES+, POT, 500KΩ             |
-| R27, R28                |     2 | CRCW04024K70FK | RES+, 4.7KΩ, 1%, 0402        |
-| R30                     |     1 | CRCW0402169KFK | RES+, 169KΩ, 1%, 0402        |
-| R35                     |     1 | CRCW0402470RFK | RES+, 470Ω, 1%, 0402         |
-| R38, R42                |     2 | CRCW04022K20FK | RES+, 2.2KΩ, 1%, 0402        |
-| R39                     |     1 | 3296Y-1-503LF  | RES+, POT, 50KΩ              |
-| R48                     |     1 | ERJ-2GEJ132    | RES+, 1.3KΩ, 5%, 0402        |
-| U1                      |     1 | MAX77962EWJ12+ | MAX77962EWJ12+               |
-| U2                      |     1 | FT2232HL       | FT2232HL                     |
-| U4                      |     1 | MAX14611       | MAX14611ETD+                 |
-| U5, U6                  |     2 | MAX8512        | MAX8512EXK+                  |
-| Y1                      |     1 | 7M-12.000MAAJ  | CRYSTAL+, SMT, 12MHz, ±30PPM |
-| C33, C37, C38, C40, C41 |     5 | OPEN           | N/A                          |
-| R3, R49, R51-R53        |     5 | OPEN           | N/A                          |
+| REF_DES | QTY | MFG PART # | DESCRIPTION |
+| - | - | - | - |
+| R6 | 1 | CRCW04024R70FK | RES+, 4.7Ω, 1%, 0402 |
+| R8 | 1 | CRCW040212K0FK | RES+, 12KΩ, 1%, 0402 |
+| R9, R13 | 2 | CRCW040227R0FK | RES+, 27Ω, 1%, 0402 |
+| R10 | 1 | CRCW04021M00FK | RES+, 1MΩ, 1%, 0402 |
+| R11 | 1 | CRCW04021K00FK | RES+, 1KΩ, 1%, 0402 |
+| R12, R54 | 2 | CRCW040210K0FK | RES+, 10KΩ, 1%, 0402 |
+| R17 | 1 | CRCW04024752FK | RES+, 47.5KΩ, 1%, 0402 |
+| R19, R31, R41, R45 | 4 | CRCW0402100KFK | RES+, 100KΩ, 1%, 0402 |
+| R20, R21 | 2 | CRCW04024752FK | RES+, 10Ω, 1%, 0402 |
+| R25, R29, R33, R34 | 4 | 3296Y-1-504LF | RES+, POT, 500KΩ |
+| R27, R28 | 2 | CRCW04024K70FK | RES+, 4.7KΩ, 1%, 0402 |
+| R30 | 1 | CRCW0402169KFK | RES+, 169KΩ, 1%, 0402 |
+| R35 | 1 | CRCW0402470RFK | RES+, 470Ω, 1%, 0402 |
+| R38, R42 | 2 | CRCW04022K20FK | RES+, 2.2KΩ, 1%, 0402 |
+| R39 | 1 | 3296Y-1-503LF | RES+, POT, 50KΩ |
+| R48 | 1 | ERJ-2GEJ132 | RES+, 1.3KΩ, 5%, 0402 |
+| U1 | 1 | MAX77962EWJ12+ | MAX77962EWJ12+ |
+| U2 | 1 | FT2232HL | FT2232HL |
+| U4 | 1 | MAX14611 | MAX14611ETD+ |
+| U5, U6 | 2 | MAX8512 | MAX8512EXK+ |
+| Y1 | 1 | 7M-12.000MAAJ | CRYSTAL+, SMT, 12MHz, ±30PPM |
+| C33, C37, C38, C40, C41 | 5 | OPEN | N/A |
+| R3, R49, R51-R53 | 5 | OPEN | N/A |
 
 │
 
@@ -407,9 +407,9 @@ MAX77962 EV Kit PCB Layout - Silkscreen Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

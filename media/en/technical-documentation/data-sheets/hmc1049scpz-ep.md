@@ -43,18 +43,18 @@ Additional application and technical information can be found in the HMC1049LP5E
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1   |
-|-------------------------------------------------------------------------------------------------------------|
-| Enhanced Product Features ............................................................ 1                    |
-| Applications....................................................................................... 1       |
-| Functional Block Diagram .............................................................. 1                   |
-| General Description......................................................................... 1              |
-| Revision History ............................................................................... 2          |
-| Specifications..................................................................................... 3       |
-| 0.3 GHz to 1 GHz Frequency Range.......................................... 3                                |
-| 1 GHz to 14 GHz Frequency Range........................................... 3                                |
-| 14 GHz to 20 GHz Frequency Range......................................... 4                                 |
-| Absolute Maximum Ratings ....................................................... 5                          |
+| Features .............................................................................................. 1 |
+| - |
+| Enhanced Product Features ............................................................ 1 |
+| Applications....................................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| 0.3 GHz to 1 GHz Frequency Range.......................................... 3 |
+| 1 GHz to 14 GHz Frequency Range........................................... 3 |
+| 14 GHz to 20 GHz Frequency Range......................................... 4 |
+| Absolute Maximum Ratings ....................................................... 5 |
 
 ## REVISION HISTORY
 
@@ -62,16 +62,16 @@ Additional application and technical information can be found in the HMC1049LP5E
 
 ## Enhanced Product
 
-| Thermal Resistance.......................................................................5      |
-|-------------------------------------------------------------------------------------------------|
-| Power Derating Curves.................................................................5         |
+| Thermal Resistance.......................................................................5 |
+| - |
+| Power Derating Curves.................................................................5 |
 | ESD Caution...................................................................................5 |
-| Pin Configuration and Function Descriptions..............................6                      |
-| Interface Schematics .....................................................................7     |
-| Typical Performance Characteristics ..............................................8             |
-| Packaging and Ordering Information ......................................... 10                 |
-| Outline Dimensions................................................................... 10        |
-| Ordering Guide .......................................................................... 10    |
+| Pin Configuration and Function Descriptions..............................6 |
+| Interface Schematics .....................................................................7 |
+| Typical Performance Characteristics ..............................................8 |
+| Packaging and Ordering Information ......................................... 10 |
+| Outline Dimensions................................................................... 10 |
+| Ordering Guide .......................................................................... 10 |
 
 ## SPECIFICATIONS 0.3 GHZ TO 1 GHZ FREQUENCY RANGE
 
@@ -79,20 +79,20 @@ TA = 25°C, VDD = 7 V, IDD = 70 mA, 50 Ω system.
 
 ## Table 1.
 
-| Parameter 1                              |   Min |   Typ |   Max | Unit   |
-|------------------------------------------|-------|-------|-------|--------|
-| FREQUENCY RANGE                          |   0.3 |       |     1 | GHz    |
-| GAIN                                     |  13.5 |    16 |       | dB     |
-| Gain Variation over Temperature          |       | 0.006 |       | dB/°C  |
-| NOISE FIGURE                             |       |   2.5 |   3.5 | dB     |
-| RETURN LOSS                              |       |       |       |        |
-| Input                                    |       |    15 |       | dB     |
-| Output                                   |       |     8 |       | dB     |
-| OUTPUT                                   |       |       |       |        |
-| Output Power for 1 dB Compression (P1dB) |       |    16 |       | dBm    |
-| Saturated (P SAT )                       |       |    18 |       | dBm    |
-| Output Third-Order Intercept (IP3) 2     |       |    25 |       | dBm    |
-| TOTAL SUPPLY CURRENT                     |       |    70 |       | mA     |
+| Parameter 1 | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| FREQUENCY RANGE | 0.3 |  | 1 | GHz |
+| GAIN | 13.5 | 16 |  | dB |
+| Gain Variation over Temperature |  | 0.006 |  | dB/°C |
+| NOISE FIGURE |  | 2.5 | 3.5 | dB |
+| RETURN LOSS |  |  |  |  |
+| Input |  | 15 |  | dB |
+| Output |  | 8 |  | dB |
+| OUTPUT |  |  |  |  |
+| Output Power for 1 dB Compression (P1dB) |  | 16 |  | dBm |
+| Saturated (P SAT ) |  | 18 |  | dBm |
+| Output Third-Order Intercept (IP3) 2 |  | 25 |  | dBm |
+| TOTAL SUPPLY CURRENT |  | 70 |  | mA |
 
 1 Adjust VGG between -2 V and 0 V to achieve IDD = 70 mA typical.
 
@@ -104,20 +104,20 @@ TA = 25°C, VDD = 7 V, IDD = 70 mA, 50 Ω system.
 
 ## Table 2.
 
-| Parameter 1                              |   Typ |   Max | Unit   |
-|------------------------------------------|-------|-------|--------|
-| FREQUENCY RANGE                          |       |    14 | GHz    |
-| GAIN                                     |    14 |       | dB     |
-| Gain Variation over Temperature          | 0.019 |       | dB/°C  |
-| NOISE FIGURE                             |     2 |     3 | dB     |
-| RETURN LOSS                              |       |       |        |
-| Input                                    |    13 |       | dB     |
-| Output                                   |    15 |       | dB     |
-| OUTPUT                                   |       |       |        |
-| Output Power for 1 dB Compression (P1dB) |    15 |       | dBm    |
-| Saturated (P SAT )                       |    17 |       | dBm    |
-| Output Third-Order Intercept (IP3) 2     |    23 |       | dBm    |
-| TOTAL SUPPLY CURRENT                     |    70 |       | mA     |
+| Parameter 1 | Typ | Max | Unit |
+| - | - | - | - |
+| FREQUENCY RANGE |  | 14 | GHz |
+| GAIN | 14 |  | dB |
+| Gain Variation over Temperature | 0.019 |  | dB/°C |
+| NOISE FIGURE | 2 | 3 | dB |
+| RETURN LOSS |  |  |  |
+| Input | 13 |  | dB |
+| Output | 15 |  | dB |
+| OUTPUT |  |  |  |
+| Output Power for 1 dB Compression (P1dB) | 15 |  | dBm |
+| Saturated (P SAT ) | 17 |  | dBm |
+| Output Third-Order Intercept (IP3) 2 | 23 |  | dBm |
+| TOTAL SUPPLY CURRENT | 70 |  | mA |
 
 1 Adjust VGG between -2 V and 0 V to achieve IDD = 70 mA typical.
 
@@ -129,48 +129,48 @@ TA = 25°C, VDD = 7 V, IDD = 70 mA, 50 Ω system.
 
 ## Table 3.
 
-| Parameter 1                              |   Typ |   Max | Unit   |
-|------------------------------------------|-------|-------|--------|
-| FREQUENCY RANGE                          |       |    20 | GHz    |
-| GAIN                                     |    12 |       | dB     |
-| Gain Variation over Temperature          | 0.017 |       | dB/°C  |
-| NOISE FIGURE                             |   3.0 |   4.5 | dB     |
-| RETURN LOSS                              |       |       |        |
-| Input                                    |    14 |       | dB     |
-| Output                                   |    13 |       | dB     |
-| OUTPUT                                   |       |       |        |
-| Output Power for 1 dB Compression (P1dB) |    13 |       | dBm    |
-| Saturated (P SAT )                       |    15 |       | dBm    |
-| Output Third-Order Intercept (IP3) 2     |    18 |       | dBm    |
-| TOTAL SUPPLY CURRENT                     |    70 |       | mA     |
+| Parameter 1 | Typ | Max | Unit |
+| - | - | - | - |
+| FREQUENCY RANGE |  | 20 | GHz |
+| GAIN | 12 |  | dB |
+| Gain Variation over Temperature | 0.017 |  | dB/°C |
+| NOISE FIGURE | 3.0 | 4.5 | dB |
+| RETURN LOSS |  |  |  |
+| Input | 14 |  | dB |
+| Output | 13 |  | dB |
+| OUTPUT |  |  |  |
+| Output Power for 1 dB Compression (P1dB) | 13 |  | dBm |
+| Saturated (P SAT ) | 15 |  | dBm |
+| Output Third-Order Intercept (IP3) 2 | 18 |  | dBm |
+| TOTAL SUPPLY CURRENT | 70 |  | mA |
 
 ## Table 4. Typical Supply Current vs. VDD
 
-| Parameter              | Test Conditions/Comments   | Min   |   Typ | Max   | Unit   |
-|------------------------|----------------------------|-------|-------|-------|--------|
-| Supply Current, I DD 1 | V DD =5V                   |       |    70 |       | mA     |
-|                        | V DD =6V                   |       |    70 |       | mA     |
-|                        | V DD =7V                   |       |    70 |       | mA     |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| Supply Current, I DD 1 | V DD =5V |  | 70 |  | mA |
+|  | V DD =6V |  | 70 |  | mA |
+|  | V DD =7V |  | 70 |  | mA |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 ## Table 5.
 
-| Parameter                               | Rating          |
-|-----------------------------------------|-----------------|
-| Drain Bias Voltage (V DD )              | 10V             |
-| Drain Bias Voltage (RFOUT/V DD )        | 7V              |
-| RF Input Power                          | 18dBm           |
-| Gate Bias Voltage (V GG )               | -2V to +0.2V    |
-| Junction Temperature (T J )             | 175°C           |
-| Continuous Power Dissipation, P DISS 1  |                 |
-| T CASE =85°C                            | 3.34W           |
-| T CASE =105°C                           | 2.60W           |
-| Peak Reflow Temperature                 | 260°C           |
-| Temperature                             |                 |
-| Storage Temperature                     | -65°C to +150°C |
-| Operating Temperature                   | -55°C to +105°C |
-| ESD Sensitivity, Human Body Model (HBM) | Class 1A        |
+| Parameter | Rating |
+| - | - |
+| Drain Bias Voltage (V DD ) | 10V |
+| Drain Bias Voltage (RFOUT/V DD ) | 7V |
+| RF Input Power | 18dBm |
+| Gate Bias Voltage (V GG ) | -2V to +0.2V |
+| Junction Temperature (T J ) | 175°C |
+| Continuous Power Dissipation, P DISS 1 |  |
+| T CASE =85°C | 3.34W |
+| T CASE =105°C | 2.60W |
+| Peak Reflow Temperature | 260°C |
+| Temperature |  |
+| Storage Temperature | -65°C to +150°C |
+| Operating Temperature | -55°C to +105°C |
+| ESD Sensitivity, Human Body Model (HBM) | Class 1A |
 
 1  For maximum power dissipation vs. case temperature, see Figure 2.
 
@@ -184,9 +184,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 6. Thermal Resistance
 
-| PackageType   |   θ JA 1 |   θ JC 2 | Unit   |
-|---------------|----------|----------|--------|
-| CP-32-29      |     61.1 |      8.9 | °C/W   |
+| PackageType | θ JA 1 | θ JC 2 | Unit |
+| - | - | - | - |
+| CP-32-29 | 61.1 | 8.9 | °C/W |
 
 1  Thermal impedance simulated values are based on a JEDEC 2S2P thermal test board. See JEDEC JESD51.
 
@@ -212,16 +212,16 @@ Figure 3. Pin Configuration Diagram
 
 Table 7. Pin Function Descriptions
 
-| Pin No.                                     | Mnemonic   | Description 1                                                                                                                                                                                                                    |
-|---------------------------------------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 3, 6to 12, 14, 17 to 20, 23to 29, 31, 32 | NIC        | Not Internally Connected. These pins are not connected internally. However, all data was measured with these pins connected to RF and dc ground externally (see the Typical Performance Characteristics section for data plots). |
-| 2                                           | V DD       | Power Supply Voltage for the Amplifier. External bypass capacitors (100 pF and 0.01 μF) are required.                                                                                                                            |
-| 4, 22                                       | GND        | Ground. Connect Pin 4 and Pin 22 to RF and dc ground.                                                                                                                                                                            |
-| 5                                           | RFIN       | RF Input. This pin is dc-coupled and matched to 50 Ω.                                                                                                                                                                            |
-| 13                                          | V GG       | Gate Control for Amplifier. Adjust the voltage to achieve I DD = 70 mA. External bypass capacitors of 100 pF, 0.01 μF, and 4.7μF are required.                                                                                   |
-| 15, 16                                      | ACG2, ACG3 | LowFrequencyTermination. External bypass capacitors of 100 pF are required.                                                                                                                                                      |
-| 21                                          | RFOUT/V DD | RF Output/Alternate Power Supply Voltage for the Amplifier. An external bias tee is required when used as alternativeV DD . This pin is dc-coupled and matched to 50 Ω.                                                          |
-| 30                                          | ACG1 EP    | Low Frequency Termination. An external bypass capacitor of 100 pF is required. Exposed Pad. The exposed ground paddle must be connected to RF and dc ground.                                                                     |
+| Pin No. | Mnemonic | Description 1 |
+| - | - | - |
+| 1, 3, 6to 12, 14, 17 to 20, 23to 29, 31, 32 | NIC | Not Internally Connected. These pins are not connected internally. However, all data was measured with these pins connected to RF and dc ground externally (see the Typical Performance Characteristics section for data plots). |
+| 2 | V DD | Power Supply Voltage for the Amplifier. External bypass capacitors (100 pF and 0.01 μF) are required. |
+| 4, 22 | GND | Ground. Connect Pin 4 and Pin 22 to RF and dc ground. |
+| 5 | RFIN | RF Input. This pin is dc-coupled and matched to 50 Ω. |
+| 13 | V GG | Gate Control for Amplifier. Adjust the voltage to achieve I DD = 70 mA. External bypass capacitors of 100 pF, 0.01 μF, and 4.7μF are required. |
+| 15, 16 | ACG2, ACG3 | LowFrequencyTermination. External bypass capacitors of 100 pF are required. |
+| 21 | RFOUT/V DD | RF Output/Alternate Power Supply Voltage for the Amplifier. An external bias tee is required when used as alternativeV DD . This pin is dc-coupled and matched to 50 Ω. |
+| 30 | ACG1 EP | Low Frequency Termination. An external bypass capacitor of 100 pF is required. Exposed Pad. The exposed ground paddle must be connected to RF and dc ground. |
 
 1 See the Interface Schematics section for pin interfaces.
 
@@ -309,9 +309,9 @@ Figure 20. 32-Lead Lead Frame Chip Scale Package [LFCSP] 5 mm × 5 mm and 0.75 m
 
 Dimensions shown in millimeters
 
-| Model 1           | Temperature Range   | Lead Finish                     | Package Description                        | Package Option   |
-|-------------------|---------------------|---------------------------------|--------------------------------------------|------------------|
-| HMC1049SCPZ-EP-R7 | -55°C to +105°C     | N ickel/palladium/gold (NiPdAu) | 32-Lead LeadFrameChipScale Package [LFCSP] | CP-32-29         |
+| Model 1 | Temperature Range | Lead Finish | Package Description | Package Option |
+| - | - | - | - | - |
+| HMC1049SCPZ-EP-R7 | -55°C to +105°C | N ickel/palladium/gold (NiPdAu) | 32-Lead LeadFrameChipScale Package [LFCSP] | CP-32-29 |
 
 ## ORDERING GUIDE
 

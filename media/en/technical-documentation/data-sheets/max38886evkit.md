@@ -17,11 +17,11 @@ The  MAX38886  evaluation  kit  (EV  kit)  evaluates  the MAX38886  IC.  The  MA
 
 ## MAX38886 EV Kit Files
 
-| FILE                   | DESCRIPTION             |
-|------------------------|-------------------------|
-| MAX38886 EV BOM        | EV Kit Bill of Material |
-| MAX38886 EV PCB Layout | EV Kit Layout           |
-| MAX38886 EV Schematic  | EV Kit Schematic        |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX38886 EV BOM | EV Kit Bill of Material |
+| MAX38886 EV PCB Layout | EV Kit Layout |
+| MAX38886 EV Schematic | EV Kit Schematic |
 
 Ordering Information appears at end of data sheet.
 
@@ -75,18 +75,18 @@ When the main battery is present and is above the minimum system  supply  voltag
 
 ## Table 1. EN (JU1)
 
-| JU1 SHUNT POSITION   | DESCRIPTION                              |
-|----------------------|------------------------------------------|
-| 1-2*                 | Enabled. EN = VSYS                       |
-| 2-3                  | Disabled. EN = PGND                      |
-| Not Installed        | Enabled. EN = VSYS (through resistor R9) |
+| JU1 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = VSYS |
+| 2-3 | Disabled. EN = PGND |
+| Not Installed | Enabled. EN = VSYS (through resistor R9) |
 
 ## Table 2. VSYS Load (JU2)
 
-| JU2 SHUNT POSITION   | DESCRIPTION                                                        |
-|----------------------|--------------------------------------------------------------------|
-| Installed            | Test Mode: A 51Ω resistive load is connected across VSYS and PGND. |
-| Not Installed*       | Normal operating mode                                              |
+| JU2 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed | Test Mode: A 51Ω resistive load is connected across VSYS and PGND. |
+| Not Installed* | Normal operating mode |
 
 ## Ready Mode
 
@@ -112,19 +112,19 @@ Choose a value of R4 between 20kΩ to 100kΩ to ensure accurate current compli
 
 ## Component Suppliers
 
-| SUPPLIER          | WEBSITE           |
-|-------------------|-------------------|
-| AVX               | www.avx.com       |
-| Kemet             | www.kemet.com     |
-| Murata/TOKO       | www.murata.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| AVX | www.avx.com |
+| Kemet | www.kemet.com |
+| Murata/TOKO | www.murata.com |
 | Wurth Electronics | www.we-online.com |
 
 Note: Indicate that you are using the MAX38886 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX38886EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -135,27 +135,27 @@ Evaluates: MAX38886
 
 ## MAX38886 EV Kit Bill of Materials
 
-| ITEM   |   QTY | REF DES       | MAXINV             | MFG PART #                                                                     | MANUFACTURER                                          | VALUE        | DESCRIPTION                                                                                                                                                                                                 |
-|--------|-------|---------------|--------------------|--------------------------------------------------------------------------------|-------------------------------------------------------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1      |     1 | C1            | 20-0022U-CA10      | GRM31CR71A226ME15                                                              | MURATA                                                | 22UF         | CAPACITOR; SMT (1206); CERAMIC CHIP; 22UF; 10V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                                                   |
-| 2      |     1 | C2            | 20-00011-DA38      | SCCS30B116SRBA1                                                                | AVX                                                   | 11F          | CAP; THROUGH HOLE-RADIAL LEAD; 11F; +30%/-10%; 2.7V; ALUMINUM-ELECTROLYTIC; NOTE:PURCHASE DIRECT FROM THE MANUFACTURER                                                                                      |
-| 3      |     1 | C3            | 20-0022U-K7        | C0805C226M9PAC; GRM21BR60J226ME39; JMK212BJ226MG; CL21A226MQCLQN; 885012107005 | KEMET;MURATA;TAIYO YUDEN; SAMSUNG EL;WURTH ELECTRONIK | 22UF         | CAPACITOR; SMT (0805); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                                                                   |
-| 4      |     1 | GND           | 02-TPMINI5001-00   | 5001                                                                           | KEYSTONE                                              | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST                               |
-| 5      |     1 | JU1           | 01-PEC03SAAN3P-21  | PEC03SAAN                                                                      | SULLINS                                               | PEC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                                                   |
-| 6      |     1 | JU2           | 01-PEC02SAAN2P-21  | PEC02SAAN                                                                      | SULLINS                                               | PEC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                                                                   |
-| 7      |     1 | L1            | 50-0001U-0VF       | 74437324010                                                                    | WURTH ELECTRONICS INC                                 | 1UH          | INDUCTOR; SMT; SHIELDED; 1UH; 20%; 5.00A                                                                                                                                                                    |
-| 8      |     3 | LX, VSC, VSYS | 01-131435300-10    | 131-4353-00                                                                    | TEKTRONICS                                            | 131-4353-00  | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS                                                                                                                             |
-| 9      |     4 | PGND, TP1-TP3 | 01-10807400011P-80 | 108-0740-001                                                                   | CINCH CONNECTIVITY SOLUTIONS JOHNSON                  | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                                                                                                    |
-| 10     |     2 | R1, R5        | 80-0499K-24        | CRCW0603499KFK; ERJ-3EKF4993; RC0603FR-07499KL                                 | VISHAY DALE;PANASONIC; YAGEO                          | 499K         | RESISTOR; 0603; 499K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                                     |
-| 11     |     1 | R2            | 80-002M2-24        | CRCW06032M20FK                                                                 | VISHAY DALE                                           | 2.2M         | RESISTOR, 0603, 2.2M OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                                                                                                     |
-| 12     |     1 | R4            | 80-0020K-24        | MCR03EZPFX2002; ERJ-3EKF2002; CR0603-FX-2002ELF; CRCW060320K0FK                | ROHM;PANASONIC;BOURNS; VISHAY DALE                    | 20K          | RESISTOR; 0603; 20K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                                      |
-| 13     |     1 | R6            | 80-02M49-24C       | RMCF0603FT2M49                                                                 | STACKPOLE ELECTRONICS INC.                            | 2.49M        | RES; SMT (0603); 2.49M; 1%; +/-200PPM/DEGC; 0.10W                                                                                                                                                           |
-| 14     |     1 | R9            | 80-0001M-24        | CRCW06031M00FK; MCR03EZPFX1004                                                 | VISHAY DALE;ROHM                                      | 1M           | RESISTOR, 0603, 1M OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                                                                                                       |
-| 15     |     3 | R10-R12       | 80-0000R-AA6       | CRCW06030000Z0                                                                 | VISHAY DALE                                           | 0            | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM                                                                                                                                                         |
-| 16     |     1 | R13           | 80-049R9-I8        | ERJ-14NF49R9                                                                   | PANASONIC                                             | 49.9         | RESISTOR; 1210; 49.9 OHM; 1%; 100PPM; 0.5W; THICK FILM                                                                                                                                                      |
-| 17     |     2 | SU1, SU2      | 02-JMPFS1100B-00   | S1100-B;SX1100-B; STC02SYAN                                                    | KYCON;KYCON; SULLINS ELECTRONICS CORP.                | SX1100-B     | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                                                     |
-| 18     |     1 | U1            | 00-SAMPLE-01       | MAX38886ATD+                                                                   | MAXIM                                                 | MAX38886ATD+ | EVKIT PART - IC; REG; 2.5V-5.0V; 0.5A/2.5A REVERSIBLE BUCK/BOOST REGULATOR FOR BACKUP POWER APPLICATIONS; TDFN14-EP; PACKAGE OUTLINE DRAWING: 21-0137; LAND PATTERN NUMBER: 90-0063; PACKAGE CODE: T1433+2C |
-| TOTAL  |       |               |                    |                                                                                |                                                       |              | 27                                                                                                                                                                                                          |
+| ITEM | QTY | REF DES | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | 1 | C1 | 20-0022U-CA10 | GRM31CR71A226ME15 | MURATA | 22UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 22UF; 10V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 2 | 1 | C2 | 20-00011-DA38 | SCCS30B116SRBA1 | AVX | 11F | CAP; THROUGH HOLE-RADIAL LEAD; 11F; +30%/-10%; 2.7V; ALUMINUM-ELECTROLYTIC; NOTE:PURCHASE DIRECT FROM THE MANUFACTURER |
+| 3 | 1 | C3 | 20-0022U-K7 | C0805C226M9PAC; GRM21BR60J226ME39; JMK212BJ226MG; CL21A226MQCLQN; 885012107005 | KEMET;MURATA;TAIYO YUDEN; SAMSUNG EL;WURTH ELECTRONIK | 22UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 4 | 1 | GND | 02-TPMINI5001-00 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 5 | 1 | JU1 | 01-PEC03SAAN3P-21 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 6 | 1 | JU2 | 01-PEC02SAAN2P-21 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 7 | 1 | L1 | 50-0001U-0VF | 74437324010 | WURTH ELECTRONICS INC | 1UH | INDUCTOR; SMT; SHIELDED; 1UH; 20%; 5.00A |
+| 8 | 3 | LX, VSC, VSYS | 01-131435300-10 | 131-4353-00 | TEKTRONICS | 131-4353-00 | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS |
+| 9 | 4 | PGND, TP1-TP3 | 01-10807400011P-80 | 108-0740-001 | CINCH CONNECTIVITY SOLUTIONS JOHNSON | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 10 | 2 | R1, R5 | 80-0499K-24 | CRCW0603499KFK; ERJ-3EKF4993; RC0603FR-07499KL | VISHAY DALE;PANASONIC; YAGEO | 499K | RESISTOR; 0603; 499K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 11 | 1 | R2 | 80-002M2-24 | CRCW06032M20FK | VISHAY DALE | 2.2M | RESISTOR, 0603, 2.2M OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| 12 | 1 | R4 | 80-0020K-24 | MCR03EZPFX2002; ERJ-3EKF2002; CR0603-FX-2002ELF; CRCW060320K0FK | ROHM;PANASONIC;BOURNS; VISHAY DALE | 20K | RESISTOR; 0603; 20K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 13 | 1 | R6 | 80-02M49-24C | RMCF0603FT2M49 | STACKPOLE ELECTRONICS INC. | 2.49M | RES; SMT (0603); 2.49M; 1%; +/-200PPM/DEGC; 0.10W |
+| 14 | 1 | R9 | 80-0001M-24 | CRCW06031M00FK; MCR03EZPFX1004 | VISHAY DALE;ROHM | 1M | RESISTOR, 0603, 1M OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| 15 | 3 | R10-R12 | 80-0000R-AA6 | CRCW06030000Z0 | VISHAY DALE | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM |
+| 16 | 1 | R13 | 80-049R9-I8 | ERJ-14NF49R9 | PANASONIC | 49.9 | RESISTOR; 1210; 49.9 OHM; 1%; 100PPM; 0.5W; THICK FILM |
+| 17 | 2 | SU1, SU2 | 02-JMPFS1100B-00 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 18 | 1 | U1 | 00-SAMPLE-01 | MAX38886ATD+ | MAXIM | MAX38886ATD+ | EVKIT PART - IC; REG; 2.5V-5.0V; 0.5A/2.5A REVERSIBLE BUCK/BOOST REGULATOR FOR BACKUP POWER APPLICATIONS; TDFN14-EP; PACKAGE OUTLINE DRAWING: 21-0137; LAND PATTERN NUMBER: 90-0063; PACKAGE CODE: T1433+2C |
+| TOTAL |  |  |  |  |  |  | 27 |
 
 Evaluates: MAX38886
 
@@ -185,9 +185,9 @@ MAX38886 EV Kit PCB Layout-Bottom View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

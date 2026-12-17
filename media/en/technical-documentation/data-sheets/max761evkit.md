@@ -5,29 +5,29 @@ The MAX761 evaluation kit (EV kit) provides a 12V output for programming flash m
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                       |
-|--------------------|-------|-----------------------------------------------------------------------------------|
-| C1, C2             |     2 | 22µF ±10%, 20V tantalum capacitors, (C case) AVX TPSC226K020R0150                 |
-| C3, C5             |     2 | 0.1µF ±5%, 50V ceramic capacitors (1206) AVX 12065C104JAT2A Murata GRM31C5C1H104J |
-| C4                 |     0 | Not installed, capacitor                                                          |
-| D1                 |     1 | 30V, 1A Schottky diode (SMT) Nihon EC10QS03L                                      |
-| JU1, JU2           |     0 | Not installed-shorted by PC trace                                                 |
-| JU3                |     1 | 3-pin header                                                                      |
-| L1                 |     1 | 18µH, 0.8A inductor (SMT) Sumida CR43NP-180MC                                     |
-| R1, R2, R4, R5, R6 |     0 | Not installed, resistors                                                          |
-| R3                 |     0 | Not installed, resistor-shorted by PC trace                                       |
-| U1                 |     1 | MAX761CSA+ (8-pin SO)                                                             |
-| -                  |     1 | Shunt                                                                             |
-| -                  |     1 | PCB: MAX761 Evaluation Kit+                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 22µF ±10%, 20V tantalum capacitors, (C case) AVX TPSC226K020R0150 |
+| C3, C5 | 2 | 0.1µF ±5%, 50V ceramic capacitors (1206) AVX 12065C104JAT2A Murata GRM31C5C1H104J |
+| C4 | 0 | Not installed, capacitor |
+| D1 | 1 | 30V, 1A Schottky diode (SMT) Nihon EC10QS03L |
+| JU1, JU2 | 0 | Not installed-shorted by PC trace |
+| JU3 | 1 | 3-pin header |
+| L1 | 1 | 18µH, 0.8A inductor (SMT) Sumida CR43NP-180MC |
+| R1, R2, R4, R5, R6 | 0 | Not installed, resistors |
+| R3 | 0 | Not installed, resistor-shorted by PC trace |
+| U1 | 1 | MAX761CSA+ (8-pin SO) |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX761 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                      | PHONE        | WEBSITE                        |
-|-------------------------------|--------------|--------------------------------|
-| AVX Corp.                     | 843-946-0238 | www.avxcorp.com or www.avx.com |
-| Murata Mfg. Co., Ltd.         | 770-436-1300 | www.murata.com                 |
-| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp                 |
-| Sumida Corp.                  | 847-545-6700 | www.sumida.com                 |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com or www.avx.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
 
 Note : Indicate that you are using the MAX761 when contacting these component suppliers.
 
@@ -45,8 +45,8 @@ Note : Indicate that you are using the MAX761 when contacting these component su
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX761EVKIT-SO+ | EV Kit |
 
 ## EV Kit
@@ -101,10 +101,10 @@ The MAX761 provides a SHDN pin to disable the output.  Table 1 lists the options
 
 Table 1.  Jumper JU3 Functions
 
-| SHUNT POSITION   | SHDN PIN          | MAX761 OUTPUT                     |
-|------------------|-------------------|-----------------------------------|
-| 1-2              | Connected to GND  | MAX761 Enabled V OUT = 12V        |
-| 2-3              | Connected to V IN | Shutdown Mode V OUT = V IN - 0.3V |
+| SHUNT POSITION | SHDN PIN | MAX761 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to GND | MAX761 Enabled V OUT = 12V |
+| 2-3 | Connected to V IN | Shutdown Mode V OUT = V IN - 0.3V |
 
 ## Low-Battery Indicator
 

@@ -30,10 +30,10 @@ Evaluate: MAX6884/MAX6885
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC- PACKAGE   | I 2 C INTERFACE TYPE   |
-|----------------|---------------|---------------|------------------------|
-| MAX6884EVKIT#  | 0°C to +70°C° | 20 TQFN       | User Supplied          |
-| MAX6884EVCMOD2 | 0°C to +70°C  | 20 TQFN       | CMOD232                |
+| PART | TEMP RANGE | IC- PACKAGE | I 2 C INTERFACE TYPE |
+| - | - | - | - |
+| MAX6884EVKIT# | 0°C to +70°C° | 20 TQFN | User Supplied |
+| MAX6884EVCMOD2 | 0°C to +70°C | 20 TQFN | CMOD232 |
 
 #Denotes RoHS compliant with exemption.
 
@@ -43,31 +43,31 @@ The MAX6884 EV kit software is provided with the MAX6884 EV kit; however, the CM
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1-C6         |     6 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M  |
-| C8, C9        |     2 | 1.0µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M |
-| D1, D2, D3    |     3 | Green surface-mount LEDs (SS)                                     |
-| J1-J4         |     4 | 5-pin headers (cut to fit)                                        |
-| J5            |     1 | 2 x 10 right-angle female receptacle                              |
-| JU1-JU4       |     4 | Jumper, 3-pin headers                                             |
-| JU5           |     1 | Jumper, 2-pin header                                              |
-| R1, R2, R3    |     3 | 620Ω ±5% resistors (1206)                                         |
-| R4, R5, R6    |     3 | 10kΩ ±5% resistors (0603)                                         |
-| R7, R8        |     0 | Not installed, resistors (0603)                                   |
-| SW1           |     1 | Momentary pushbutton switch (NO)                                  |
-| U1            |     1 | Maxim MAX6884ETP (20-pin TQFN 5mm x 5mm)                          |
-| None          |     5 | Shunts                                                            |
-| None          |     1 | MAX6884 PC board                                                  |
-| None          |     1 | Software disk (CD-ROM), MAX6884 evaluation kit                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6 | 6 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C8, C9 | 2 | 1.0µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M |
+| D1, D2, D3 | 3 | Green surface-mount LEDs (SS) |
+| J1-J4 | 4 | 5-pin headers (cut to fit) |
+| J5 | 1 | 2 x 10 right-angle female receptacle |
+| JU1-JU4 | 4 | Jumper, 3-pin headers |
+| JU5 | 1 | Jumper, 2-pin header |
+| R1, R2, R3 | 3 | 620Ω ±5% resistors (1206) |
+| R4, R5, R6 | 3 | 10kΩ ±5% resistors (0603) |
+| R7, R8 | 0 | Not installed, resistors (0603) |
+| SW1 | 1 | Momentary pushbutton switch (NO) |
+| U1 | 1 | Maxim MAX6884ETP (20-pin TQFN 5mm x 5mm) |
+| None | 5 | Shunts |
+| None | 1 | MAX6884 PC board |
+| None | 1 | Software disk (CD-ROM), MAX6884 evaluation kit |
 
 <!-- image -->
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -242,11 +242,11 @@ Note: The first 7 bits shown are the address. Y (bit 0) is the I 2 C read/write 
 
 X = Don't care (refer to MAX6884 data sheet for more details). *Default configuration: JU4 (2-3).
 
-| SHUNT POSITION   | MAX6884 ADDRESS PIN   | MAX6884 ADDRESS   | MAX6884 ADDRESS   |
-|------------------|-----------------------|-------------------|-------------------|
-| SHUNT POSITION   | MAX6884 ADDRESS PIN   | BINARY            | HEXADECIMAL       |
-| 1-2              | VCC                   | 1010 01XY         | 0xA4 or 0xA6      |
-| 2-3*             | GND                   | 1010 00XY         | 0xA0 or 0xA2      |
+| SHUNT POSITION | MAX6884 ADDRESS PIN | MAX6884 ADDRESS | MAX6884 ADDRESS |
+| - | - | - | - |
+| SHUNT POSITION | MAX6884 ADDRESS PIN | BINARY | HEXADECIMAL |
+| 1-2 | VCC | 1010 01XY | 0xA4 or 0xA6 |
+| 2-3* | GND | 1010 00XY | 0xA0 or 0xA2 |
 
 │
 
@@ -258,10 +258,10 @@ The outputs ( RESET , UV / OV , and WDO ) of the MAX6884 are connected to some g
 
 ## Table 2. Output Control Circuitry (JU1, JU2, JU3)
 
-| SHUNT POSITION   | DESCRIPTION                       |
-|------------------|-----------------------------------|
-| 1-2              | Output pulled up to VLED          |
-| 2-3*             | Output connected to LED indicator |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Output pulled up to VLED |
+| 2-3* | Output connected to LED indicator |
 
 *Default configuration: JU1 (2-3), JU2 (2-3), JU3 (2-3).
 
@@ -273,10 +273,10 @@ The MARGIN input of the MAX6884 allows system testing when voltages are outside 
 
 ## Table 3. MARGIN Input (JU5)
 
-| SHUNT POSITION   | DESCRIPTION                                     |
-|------------------|-------------------------------------------------|
-| Not Installed*   | Normal operation                                |
-| Installed        | RESET , UV / OV , and WDO outputs held constant |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Not Installed* | Normal operation |
+| Installed | RESET , UV / OV , and WDO outputs held constant |
 
 *Default configuration: JU5 (not installed).
 
@@ -326,11 +326,11 @@ Figure 12. MAX6884 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                        | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------|-----------------|
-|                 0 | 6/05            | Initial release                    | -               |
-|                 1 | 1/21            | Updated Ordering Information table | 1               |
-|                 2 | 3/21            | Updated Ordering Information table | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/05 | Initial release | - |
+| 1 | 1/21 | Updated Ordering Information table | 1 |
+| 2 | 3/21 | Updated Ordering Information table | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

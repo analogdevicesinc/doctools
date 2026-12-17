@@ -15,14 +15,14 @@ The CMODUSB command module allows a personal computer (PC) to use its USB port t
 
 Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
-| C2            |     0 | Not installed, ceramic capacitor (0603)                         |
-| J1            |     1 | 2 x 10 right-angle receptacle                                   |
-| JU1           |     1 | 3-pin header                                                    |
-| JU2           |     0 | Not installed, 2-pin header                                     |
-| JU3           |     1 | 2-pin header                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
+| C2 | 0 | Not installed, ceramic capacitor (0603) |
+| J1 | 1 | 2 x 10 right-angle receptacle |
+| JU1 | 1 | 3-pin header |
+| JU2 | 0 | Not installed, 2-pin header |
+| JU3 | 1 | 2-pin header |
 
 ## Features
 
@@ -37,10 +37,10 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART            | TEMP RANGE   | IC PACKAGE   | I2C INTERFACE INCLUDED   |
-|-----------------|--------------|--------------|--------------------------|
-| MAX5417LEVKIT   | 0°C to +70°C | 8 TDFN-EP*   | No                       |
-| MAX5417LEVCMODU | 0°C to +70°C | 8 TDFN-EP*   | Yes                      |
+| PART | TEMP RANGE | IC PACKAGE | I2C INTERFACE INCLUDED |
+| - | - | - | - |
+| MAX5417LEVKIT | 0°C to +70°C | 8 TDFN-EP* | No |
+| MAX5417LEVCMODU | 0°C to +70°C | 8 TDFN-EP* | Yes |
 
 Note:
 
@@ -54,20 +54,20 @@ The MAX5417L EV kit software is provided with the MAX5417LEVKIT. However, the CM
 
 ## MAX5417LEVCMODU System Component List
 
-| PART          |   QTY | DESCRIPTION         |
-|---------------|-------|---------------------|
-| MAX5417LEVKIT |     1 | MAX5417L EV kit     |
-| CMODUSB       |     1 | I2C interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5417LEVKIT | 1 | MAX5417L EV kit |
+| CMODUSB | 1 | I2C interface board |
 
 ## MAX5417LEVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                             |
-|---------------|-------|-----------------------------------------|
-| R1, R2        |     0 | Not installed, resistors (0805)         |
-| U1            |     1 | MAX5417LETA (8-pin, 3mm x 3mm TDFN-EP)  |
-| None          |     1 | Shunt (JU1)                             |
-| None          |     1 | MAX5417L PC board                       |
-| None          |     1 | Software disk (CD-ROM), MAX5417L EV kit |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 0 | Not installed, resistors (0805) |
+| U1 | 1 | MAX5417LETA (8-pin, 3mm x 3mm TDFN-EP) |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX5417L PC board |
+| None | 1 | Software disk (CD-ROM), MAX5417L EV kit |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -81,9 +81,9 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5417L when contacting this component supplier.
 
@@ -165,11 +165,11 @@ The MAX5417L EV kit software features additional functions to simplify operation
 
 Table 1. Jumper Settings for Device Address (JU1)
 
-|                |                         | MAX5417L ADDRESS   | MAX5417L ADDRESS   |
-|----------------|-------------------------|--------------------|--------------------|
-| SHUNT POSITION | MAX5417L ADDRESS A0 PIN | BINARY             | HEXADECIMAL        |
-| 1-2            | Connected to VDD        | 0101 001Y          | 0x52               |
-| 2-3            | Connected to GND        | 0101 000Y          | 0x50               |
+|  |  | MAX5417L ADDRESS | MAX5417L ADDRESS |
+| - | - | - | - |
+| SHUNT POSITION | MAX5417L ADDRESS A0 PIN | BINARY | HEXADECIMAL |
+| 1-2 | Connected to VDD | 0101 001Y | 0x52 |
+| 2-3 | Connected to GND | 0101 000Y | 0x50 |
 
 <!-- image -->
 

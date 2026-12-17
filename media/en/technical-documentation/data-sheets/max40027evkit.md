@@ -115,28 +115,28 @@ Note that a test setup optimized for high-speed measurement  is  essential  to  
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40027EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAX40027 EV Kit Bill of Materials
 
-| NOTE: DNI--> DO NOT      | INSTALL(PACKOUT)   | ; DNP--> DO NOT PROCURE                                                                                                                        |                                                          |              |                                                                                                                            |
-|--------------------------|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|--------------|----------------------------------------------------------------------------------------------------------------------------|
-| 1 C1, C9                 | -                  | 2 C0402C101J5GAC; NMC0402NPO101J; CC0402JRNPO9BN101; GRM1555C1H101JA01; C1005C0G1H101J050BA; CGA2B2C0G1H101J050BA                              | KEMET;NIC COMPONENTS CORP.;YAGEO PHICOMP;MURATA; TDK;TDK | 100PF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                  |
-| 2 C2-C5, C7, C8, C10     | -                  | 7 CGA2B3X7R1H104K050BB; C1005X7R1H104K050BB; GRM155R71H104KE14; GCM155R71H104KE02; C1005X7R1H104K050BE; UMK105B7104KV-FR; CGA2B3X7R1H104K050BE | TDK;TDK;MURATA; MURATA;TDK;TAIY O YUDEN;TDK              | 0.1UF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                 |
-| 3 C6                     | -                  | 1 C2012X7R1H225K125AC; CGA4J3X7R1H225K125AB; CGA4J3X7R1H225K125AE                                                                              | TDK;TDK;TDK                                              | 2.2UF        | CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                 |
-| 4 GND, GND1, V1_SUPPLY   | -                  | 3 9020 BUSS                                                                                                                                    | WEICO WIRE                                               | MAXIMPAD     | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                   |
-| 5 J1-J12                 | -                  | 12 32K243-40ML5                                                                                                                                | ROSENBERGER                                              | 32K243-40ML5 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHT ANGLE; 2PINS INDUCTOR; SMT (0402); FERRITE-BEAD;                               |
-| 6 L1                     | -                  | 1 BLM15PX601SN1                                                                                                                                | MURATA                                                   | 600          | 600; TOL=+/-25%; 0.9A                                                                                                      |
-| 7 MH1-MH4                | -                  | 4 9032                                                                                                                                         | KEYSTONE                                                 | 9032         | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                  |
-| 8 R2, R3, R5- R7, R9-R11 | -                  | 8 RC0402JR-070RL; CR0402-16W-000RJT                                                                                                            | YAGEO PHYCOMP;VENKEL LTD.                                | 0            | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                                                      |
-| 9 U1                     | -                  | 1 MAX40027                                                                                                                                     | MAXIM                                                    | MAX40027     | EVKIT PART - IC; MAX40027; CC08; FAST DUAL COMPARATOR; PACKAGE OUTLINE DRAWING: 21-100369; LAND PATTERN DRAWING: 90-100136 |
-| 10 PCB                   | -                  | 1 MAX40027                                                                                                                                     | MAXIM                                                    | PCB          | PCB:MAX40027                                                                                                               |
-| 11 R1, R8                | DNP                | 0 CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL                                                                                             | VISHAY DALE; PANASONIC; YAGEO PHYCOMP                    | 100          | RESISTOR; 0402; 100 OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                    |
-| 12 R4, R12 TOTAL         | DNP                | 0 CRCW04021K00FK; RC0402FR-071KL; MCR01MZPF1001 40                                                                                             | VISHAY DALE;YAGEO PHICOMP;ROHM                           | 1K           | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                        |
+| NOTE: DNI--> DO NOT | INSTALL(PACKOUT) | ; DNP--> DO NOT PROCURE |  |  |  |
+| - | - | - | - | - | - |
+| 1 C1, C9 | - | 2 C0402C101J5GAC; NMC0402NPO101J; CC0402JRNPO9BN101; GRM1555C1H101JA01; C1005C0G1H101J050BA; CGA2B2C0G1H101J050BA | KEMET;NIC COMPONENTS CORP.;YAGEO PHICOMP;MURATA; TDK;TDK | 100PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 2 C2-C5, C7, C8, C10 | - | 7 CGA2B3X7R1H104K050BB; C1005X7R1H104K050BB; GRM155R71H104KE14; GCM155R71H104KE02; C1005X7R1H104K050BE; UMK105B7104KV-FR; CGA2B3X7R1H104K050BE | TDK;TDK;MURATA; MURATA;TDK;TAIY O YUDEN;TDK | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 C6 | - | 1 C2012X7R1H225K125AC; CGA4J3X7R1H225K125AB; CGA4J3X7R1H225K125AE | TDK;TDK;TDK | 2.2UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 4 GND, GND1, V1_SUPPLY | - | 3 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 5 J1-J12 | - | 12 32K243-40ML5 | ROSENBERGER | 32K243-40ML5 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHT ANGLE; 2PINS INDUCTOR; SMT (0402); FERRITE-BEAD; |
+| 6 L1 | - | 1 BLM15PX601SN1 | MURATA | 600 | 600; TOL=+/-25%; 0.9A |
+| 7 MH1-MH4 | - | 4 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 8 R2, R3, R5- R7, R9-R11 | - | 8 RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP;VENKEL LTD. | 0 | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+| 9 U1 | - | 1 MAX40027 | MAXIM | MAX40027 | EVKIT PART - IC; MAX40027; CC08; FAST DUAL COMPARATOR; PACKAGE OUTLINE DRAWING: 21-100369; LAND PATTERN DRAWING: 90-100136 |
+| 10 PCB | - | 1 MAX40027 | MAXIM | PCB | PCB:MAX40027 |
+| 11 R1, R8 | DNP | 0 CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL | VISHAY DALE; PANASONIC; YAGEO PHYCOMP | 100 | RESISTOR; 0402; 100 OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| 12 R4, R12 TOTAL | DNP | 0 CRCW04021K00FK; RC0402FR-071KL; MCR01MZPF1001 40 | VISHAY DALE;YAGEO PHICOMP;ROHM | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |
 
 Evaluates: MAX40027
 
@@ -182,9 +182,9 @@ MAX40027 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

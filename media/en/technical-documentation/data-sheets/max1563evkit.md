@@ -5,22 +5,22 @@ The MAX1563 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1            |     1 | 1µF ± 20%, 10V X7R ceramic capacitor (0805) TDK C2012X7R1A105M    |
-| C2            |     1 | 4.7µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M |
-| C3, C4        |     2 | Not installed (0805)                                              |
-| C5            |     1 | 47µF ± 20%,16V tantalum capacitor (D case) AVX TAJD476M016        |
-| C6            |     1 | Not installed (D case)                                            |
-| R1            |     1 | 100k Ω ± 5% resistor (0603)                                       |
-| R2            |     1 | 5.76k Ω ± 1% resistor (0603)                                      |
-| R3, R4        |     2 | Not installed (0805)                                              |
-| JU1, JU2      |     2 | Jumpers, SIP-3, 3-pin headers                                     |
-| JU3           |     1 | Not installed (SIP-3)                                             |
-| U1            |     1 | Programmable 4A USB switch 12-pin thin QFN Maxim MAX1563ETC       |
-| U2            |     1 | Not installed, 8-pin SO                                           |
-| None          |     2 | Shunts                                                            |
-| None          |     1 | MAX1563 PC board                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ± 20%, 10V X7R ceramic capacitor (0805) TDK C2012X7R1A105M |
+| C2 | 1 | 4.7µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M |
+| C3, C4 | 2 | Not installed (0805) |
+| C5 | 1 | 47µF ± 20%,16V tantalum capacitor (D case) AVX TAJD476M016 |
+| C6 | 1 | Not installed (D case) |
+| R1 | 1 | 100k Ω ± 5% resistor (0603) |
+| R2 | 1 | 5.76k Ω ± 1% resistor (0603) |
+| R3, R4 | 2 | Not installed (0805) |
+| JU1, JU2 | 2 | Jumpers, SIP-3, 3-pin headers |
+| JU3 | 1 | Not installed (SIP-3) |
+| U1 | 1 | Programmable 4A USB switch 12-pin thin QFN Maxim MAX1563ETC |
+| U2 | 1 | Not installed, 8-pin SO |
+| None | 2 | Shunts |
+| None | 1 | MAX1563 PC board |
 
 <!-- image -->
 
@@ -33,9 +33,9 @@ The MAX1563 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1563EVKIT | 0°C to +70°C | 12 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1563EVKIT | 0°C to +70°C | 12 QFN |
 
 Note: To evaluate the MAX1562, request a MAX1562ESA or a MAX1562HESA free sample with the MAX1563EVKIT.
 
@@ -59,10 +59,10 @@ The MAX1563 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| AVX        | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1563 when contacting these component suppliers.
 
@@ -111,11 +111,11 @@ Jumper JU1 controls the active-high/active-low selection  pin  (SEL)  of  the  M
 
 ## Table 1. SEL Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                 |
-|----------|------------------|---------------------------------------------|
-| JU1      | 1-2              | ON = Active high                            |
-| JU1      | 2-3              | ON = Active low                             |
-| JU1      | Not installed    | SEL pin driven by an external signal source |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | ON = Active high |
+| JU1 | 2-3 | ON = Active low |
+| JU1 | Not installed | SEL pin driven by an external signal source |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -127,16 +127,16 @@ Jumper JU2 controls the enable pin (ON) of the MAX1563, which enables/disables t
 
 ## Table 2. Shutdown Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| JU1      | 1-2              | ON = Active high |
-| JU2      | 1-2              | output enabled   |
-| JU1      | 1-2              | ON = Active high |
-| JU2      | 2-3              | output disabled  |
-| JU1      | 2-3              | ON = Active low  |
-| JU2      | 1-2              | output disabled  |
-| JU1      | 2-3              | ON = Active low  |
-| JU2      | 2-3              | output enabled   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | ON = Active high |
+| JU2 | 1-2 | output enabled |
+| JU1 | 1-2 | ON = Active high |
+| JU2 | 2-3 | output disabled |
+| JU1 | 2-3 | ON = Active low |
+| JU2 | 1-2 | output disabled |
+| JU1 | 2-3 | ON = Active low |
+| JU2 | 2-3 | output enabled |
 
 ## Adjusting the USB Current Limit
 
@@ -178,19 +178,19 @@ Unlike the MAX1563, which has a selectable activehigh/low ON pin, the MAX1562's 
 
 ## Table 3. ON Selection (MAX1562)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                |
-|----------|------------------|--------------------------------------------|
-| JU3      | 1-2              | Output disabled                            |
-| JU3      | 2-3              | Output enabled                             |
-| JU3      | Not installed    | ON pin driven by an external signal source |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2 | Output disabled |
+| JU3 | 2-3 | Output enabled |
+| JU3 | Not installed | ON pin driven by an external signal source |
 
 ## Table 4. ON Selection (MAX1562H)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                |
-|----------|------------------|--------------------------------------------|
-| JU3      | 1-2              | Output enabled                             |
-| JU3      | 2-3              | Output disabled                            |
-| JU3      | Not installed    | ON pin driven by an external signal source |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2 | Output enabled |
+| JU3 | 2-3 | Output disabled |
+| JU3 | Not installed | ON pin driven by an external signal source |
 
 ## MAX1563 Evaluation Kit
 

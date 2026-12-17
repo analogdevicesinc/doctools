@@ -9,13 +9,13 @@ The  MAX17501A/MAX17501E  evaluation  kits  (EV  kits) provide  proven  designs 
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C1            |     1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01L |
-| C2            |     1 | 1 F F Q 10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K     |
-| C3            |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H332K     |
-| C4            |     1 | 10 F F Q 10%, 10V X7R ceramic capacitor (1206) Murata GRM31CR71A106K     |
-| C7            |     1 | 33 F F, 80V aluminum electrolytic (D = 8mm) Panasonic EEEFK1K330P        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01L |
+| C2 | 1 | 1 F F Q 10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K |
+| C3 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H332K |
+| C4 | 1 | 10 F F Q 10%, 10V X7R ceramic capacitor (1206) Murata GRM31CR71A106K |
+| C7 | 1 | 33 F F, 80V aluminum electrolytic (D = 8mm) Panasonic EEEFK1K330P |
 
 Features
 
@@ -34,18 +34,18 @@ Features
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| JU1           |     1 | 3-pin header                                                      |
-| L1            |     1 | 33 F H, 1.4A inductor (6mm x 6mm x 3.5mm) Coilcraft LPS6235-333ML |
-| R1            |     1 | 3.32M I Q 1% resistor (0402)                                      |
-| R2            |     1 | 866k I Q 1% resistor (0402)                                       |
-| R4            |     1 | 100 I resistor (0402)                                             |
-| R6            |     1 | 10k I Q 1% resistor (0402)                                        |
-| TP1, TP2      |     0 | Not installed, test points                                        |
-| U1            |     1 | See the EV Kit-Specific Component List                            |
-| -             |     1 | Shunt                                                             |
-| -             |     1 | PCB: See the EV Kit-Specific Component List                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 33 F H, 1.4A inductor (6mm x 6mm x 3.5mm) Coilcraft LPS6235-333ML |
+| R1 | 1 | 3.32M I Q 1% resistor (0402) |
+| R2 | 1 | 866k I Q 1% resistor (0402) |
+| R4 | 1 | 100 I resistor (0402) |
+| R6 | 1 | 10k I Q 1% resistor (0402) |
+| TP1, TP2 | 0 | Not installed, test points |
+| U1 | 1 | See the EV Kit-Specific Component List |
+| - | 1 | Shunt |
+| - | 1 | PCB: See the EV Kit-Specific Component List |
 
 ## MAX17501A/MAX17501E Evaluation Kits
 
@@ -53,12 +53,12 @@ Features
 
 ## EV Kit-Specific Component List
 
-| EV KIT           | DESIGNATION   | DESCRIPTION                                      |
-|------------------|---------------|--------------------------------------------------|
-| MAX17501ATEVKIT# | U1            | Buck converter (10 TDFN-EP*) Maxim MAX17501AATB+ |
-| MAX17501ATEVKIT# | -             | PCB: MAX17501AT EVALUATION KIT                   |
-| MAX17501ETEVKIT# | U1            | Buck converter (10 TDFN-EP*) Maxim MAX17501EATB+ |
-| MAX17501ETEVKIT# | -             | PCB: MAX17501ET EVALUATION KIT                   |
+| EV KIT | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX17501ATEVKIT# | U1 | Buck converter (10 TDFN-EP*) Maxim MAX17501AATB+ |
+| MAX17501ATEVKIT# | - | PCB: MAX17501AT EVALUATION KIT |
+| MAX17501ETEVKIT# | U1 | Buck converter (10 TDFN-EP*) Maxim MAX17501EATB+ |
+| MAX17501ETEVKIT# | - | PCB: MAX17501ET EVALUATION KIT |
 
 ## Procedure
 
@@ -74,11 +74,11 @@ The EV kits are fully assembled and tested. Follow the steps below to verify boa
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note:
 
@@ -122,11 +122,11 @@ C3 = 5.55 x t SS
 
 Table 1. Regulator Enable (EN/UVLO) Jumper JU1 Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17501_ OUTPUT                                               |
-|------------------|------------------------------------------------------------|----------------------------------------------------------------|
-| 1-2*             | Connected to IN                                            | Enabled                                                        |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
-| 2-3              | Connected to GND                                           | Disabled                                                       |
+| SHUNT POSITION | EN/UVLO PIN | MAX17501_ OUTPUT |
+| - | - | - |
+| 1-2* | Connected to IN | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
+| 2-3 | Connected to GND | Disabled |
 
 * Default position.
 
@@ -236,8 +236,8 @@ Figure 15. MAX17501A/MAX17501E EV Kits PCB LayoutBottom Solder Mask
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17501ATEVKIT # | EV Kit |
 | MAX17501ETEVKIT # | EV Kit |
 
@@ -249,10 +249,10 @@ Figure 15. MAX17501A/MAX17501E EV Kits PCB LayoutBottom Solder Mask
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                            | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/12            | Initial release                                                                                                                                                                                        | -               |
-|                 1 | 10/13           | Replaced the R4 resistor value from 0 W to 100 W in the Component List and Figure 9 schematic; added new paragraph to the Procedure section about preventing violation of the abs max rating for FB/VO | 1, 2, 6         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/12 | Initial release | - |
+| 1 | 10/13 | Replaced the R4 resistor value from 0 W to 100 W in the Component List and Figure 9 schematic; added new paragraph to the Procedure section about preventing violation of the abs max rating for FB/VO | 1, 2, 6 |
 
 <!-- image -->
 

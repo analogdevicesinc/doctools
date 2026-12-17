@@ -5,23 +5,23 @@ The MAX1729 evaluation kit (EV kit) is a low-power, step-up DC-DC converter foll
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                      |
-|---------------|-------|--------------------------------------------------|
-| C1, C6        |     2 | 0.1µF ceramic capacitors                         |
-| C2            |     0 | Not installed                                    |
-| C3            |     1 | 0.068µF ceramic capacitor                        |
-| C4, C7        |     2 | 1µF ceramic capacitors Taiyo Yuden TMK316BJ105KL |
-| C5            |     1 | 1000pF ceramic capacitor                         |
-| JU1           |     1 | 3-pin jumper                                     |
-| L1            |     1 | 220µH inductor Murata LQH3C221K34                |
-| R1-R5         |     0 | Not installed                                    |
-| U1            |     1 | MAX1729EUB                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 0.1µF ceramic capacitors |
+| C2 | 0 | Not installed |
+| C3 | 1 | 0.068µF ceramic capacitor |
+| C4, C7 | 2 | 1µF ceramic capacitors Taiyo Yuden TMK316BJ105KL |
+| C5 | 1 | 1000pF ceramic capacitor |
+| JU1 | 1 | 3-pin jumper |
+| L1 | 1 | 220µH inductor Murata LQH3C221K34 |
+| R1-R5 | 0 | Not installed |
+| U1 | 1 | MAX1729EUB |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Murata      | 814-237-1431 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Murata | 814-237-1431 | 814-238-0490 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 <!-- image -->
@@ -39,9 +39,9 @@ The MAX1729 evaluation kit (EV kit) is a low-power, step-up DC-DC converter foll
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1729EVKIT | 0°C to +70°C  | 10µMAX       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1729EVKIT | 0°C to +70°C | 10µMAX |
 
 ## Quick Start
 
@@ -69,11 +69,11 @@ When applying a PWM signal to the CTLIN pad, the shunt must be removed from jump
 
 ## Table 1.  Jumper JU1 Functions
 
-| JUMPER   | JUMPER POSITION   | FUNCTION                                                        |
-|----------|-------------------|-----------------------------------------------------------------|
-| JU1      | 2-3               | CTLIN = high, MAX1729 enabled. Output voltage at maximum value. |
-| JU1      | 1-2               | CTLIN = low, MAX1729 in shutdown mode.                          |
-| JU1      | Open              | Drive CTLIN pad with external PWM signal.                       |
+| JUMPER | JUMPER POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 2-3 | CTLIN = high, MAX1729 enabled. Output voltage at maximum value. |
+| JU1 | 1-2 | CTLIN = low, MAX1729 in shutdown mode. |
+| JU1 | Open | Drive CTLIN pad with external PWM signal. |
 
 ## Output Voltage Control
 

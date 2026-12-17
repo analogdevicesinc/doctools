@@ -86,21 +86,21 @@ The MAX15062AEVKIT# PCB layout provides an optional electrolytic  capacitor  (C1
 
 ## Table 1. Converter EN/UVLO Jumper (JU1 &amp; JU2) Settings
 
-| SHUNT POSITION   | SHUNT POSITION   | EN/UVLO PIN                                          | VOUT OUTPUT           |
-|------------------|------------------|------------------------------------------------------|-----------------------|
-| JU1              | JU2              | EN/UVLO PIN                                          | VOUT OUTPUT           |
-| 1-2              | Open             | Connected to VIN                                     | Enabled               |
-| Open             | 1-2              | Connected to GND                                     | Disabled              |
-| 1-2*             | 1-2              | Connected to midpoint of the R1, R2 resistor-divider | Enabled at VIN ≥ 4.5V |
+| SHUNT POSITION | SHUNT POSITION | EN/UVLO PIN | VOUT OUTPUT |
+| - | - | - | - |
+| JU1 | JU2 | EN/UVLO PIN | VOUT OUTPUT |
+| 1-2 | Open | Connected to VIN | Enabled |
+| Open | 1-2 | Connected to GND | Disabled |
+| 1-2* | 1-2 | Connected to midpoint of the R1, R2 resistor-divider | Enabled at VIN ≥ 4.5V |
 
 *Default position.
 
 ## Table 2. Mode Selection Jumper (JU3) Settings
 
-| SHUNT POSITION   | MODE PIN         | MODE OF OPERATION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to GND | Forced PWM          |
-| Open*            | Unconnected      | PFM                 |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | Forced PWM |
+| Open* | Unconnected | PFM |
 
 *Default position.
 
@@ -148,12 +148,12 @@ IOUT
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE             |
-|-----------------|---------------------|
-| Coilcraft, Inc. | www.coilcraft.com   |
-| Murata Americas | www.murata.com      |
-| Panasonic Corp. | www.panasonic.com   |
-| SullinsCorp     | www.sullinscorp.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| SullinsCorp | www.sullinscorp.com |
 
 Note: Indicate that you are using the MAX15062 when contacting these component suppliers.
 
@@ -165,8 +165,8 @@ Evaluates: MAX15062A
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15062AEVKIT# | EV Kit |
 
 # Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
@@ -175,24 +175,24 @@ Evaluates: MAX15062A
 
 ## MAX15062AEVKIT# EV Kit Bill of Materials
 
-|   S.No | DESIGNATOR    | DESCRIPTION                                     |   QUANTITY | MANUFACTURER PART NUMBER   |
-|--------|---------------|-------------------------------------------------|------------|----------------------------|
-|      1 | C1            | 22 μ F, 20%, 100V, Electrolytic capacitor       |          1 | PANASONIC EEEHA2A220UP     |
-|      2 | C2            | 1 μ F, 10%, 100V, X7R,Ceramic capacitor (1206)  |          1 | MURATA GRM31CR72A105KA     |
-|      3 | C3            | 1 μ F, 10%, 6.3V, X7R,Ceramic capacitor (0603)  |          1 | MURATA GRM188R70J105K      |
-|      4 | C4            | 10 μ F, 10%, 6.3V, X7R,Ceramic capacitor (1206) |          1 | MURATA GRM31CR70J106K      |
-|      5 | JU1, JU2, JU3 | 2-pin header (36-pin header 0.1' centers)       |          3 | SULLINS PEC02SAAN          |
-|      6 | L1            | INDUCTOR, 33 μ H, 0.68A                         |          1 | COILCRAFT LPS4018-333ML    |
-|      7 | R1            | 2.2M Ω , ±1%, 1/10W, resistor (0402)            |          1 |                            |
-|      8 | R2            | 806k Ω , ±1%, 1/10W, resistor (0402)            |          1 |                            |
-|      9 | R3            | 100k Ω , ±1%, 1/10W, resistor (0402)            |          1 |                            |
-|     10 | U1            | Integrated Step-down Converter, MAX15062A       |          1 | MAXIM MAX15062AATA+        |
+| S.No | DESIGNATOR | DESCRIPTION | QUANTITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C1 | 22 μ F, 20%, 100V, Electrolytic capacitor | 1 | PANASONIC EEEHA2A220UP |
+| 2 | C2 | 1 μ F, 10%, 100V, X7R,Ceramic capacitor (1206) | 1 | MURATA GRM31CR72A105KA |
+| 3 | C3 | 1 μ F, 10%, 6.3V, X7R,Ceramic capacitor (0603) | 1 | MURATA GRM188R70J105K |
+| 4 | C4 | 10 μ F, 10%, 6.3V, X7R,Ceramic capacitor (1206) | 1 | MURATA GRM31CR70J106K |
+| 5 | JU1, JU2, JU3 | 2-pin header (36-pin header 0.1' centers) | 3 | SULLINS PEC02SAAN |
+| 6 | L1 | INDUCTOR, 33 μ H, 0.68A | 1 | COILCRAFT LPS4018-333ML |
+| 7 | R1 | 2.2M Ω , ±1%, 1/10W, resistor (0402) | 1 |  |
+| 8 | R2 | 806k Ω , ±1%, 1/10W, resistor (0402) | 1 |  |
+| 9 | R3 | 100k Ω , ±1%, 1/10W, resistor (0402) | 1 |  |
+| 10 | U1 | Integrated Step-down Converter, MAX15062A | 1 | MAXIM MAX15062AATA+ |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| JU1, JU2               | Close                  |
-| JU3                    | Open                   |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1, JU2 | Close |
+| JU3 | Open |
 
 │
 
@@ -230,10 +230,10 @@ MAX15062AEVKIT# EV Kit-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                       | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 4/13            | Initial release                                                                                                                                                                                                                                                                                                                                                                   | -               |
-|                 1 | 5/19            | Update the title and Features, Quick Start, Equipment Setup and Test Procedures, Detailed Description, Active-Low Open-Drain Reset Output ( RESET ) and EV Kit Performance Report sections, and TOC09; replaced the Enable/Undervoltage- Lockout (EN/UVLO) Programming, Mode of Operation, Hot Plug-In and Long Input Cables, Component Suppliers, and Bill of Materials sections | 1-8             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/13 | Initial release | - |
+| 1 | 5/19 | Update the title and Features, Quick Start, Equipment Setup and Test Procedures, Detailed Description, Active-Low Open-Drain Reset Output ( RESET ) and EV Kit Performance Report sections, and TOC09; replaced the Enable/Undervoltage- Lockout (EN/UVLO) Programming, Mode of Operation, Hot Plug-In and Long Input Cables, Component Suppliers, and Bill of Materials sections | 1-8 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

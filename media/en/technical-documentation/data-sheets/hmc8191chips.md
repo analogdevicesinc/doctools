@@ -73,50 +73,50 @@ The HMC8191CHIPS is fabricated on a gallium arsenide (GaAs), metal semiconductor
 
 ## TABLE OF CONTENTS
 
-| Features..............................................................................................                                            | 1                                                                                      |
-|---------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------|
-| Applications ......................................................................................                                               | 1                                                                                      |
-| Functional Block Diagram..............................................................                                                            | 1                                                                                      |
-| General Description.........................................................................                                                      | 1                                                                                      |
-| Revision History ...............................................................................                                                  | 2                                                                                      |
-| Specifications                                                                                                                                    | .................................................................................... 3 |
-| Absolute Maximum Ratings ...........................................................                                                              | 4                                                                                      |
-| Electrostatic Discharge (ESD) Ratings......................................                                                                       | 4                                                                                      |
-| ESD Caution..................................................................................                                                     | 4                                                                                      |
-| Pin Configuration and Function Descriptions ............................                                                                          | 5                                                                                      |
-| Interface Schematics ....................................................................                                                         | 5                                                                                      |
-| Typical Performance Characteristics.............................................                                                                  | 6                                                                                      |
-| Downconverter Performance: IF = 100 MHz, Lower Sideband (High-Side LO)............................................................                | 6                                                                                      |
-| Downconverter Performance: IF = 2500 MHz, Lower Sideband (High-Side LO)............................................................               | 8                                                                                      |
-| Downconverter Performance: IF = 5000 MHz, Lower Sideband (High-Side LO)..........................................................10               |                                                                                        |
-| Downconverter Performance: IF = 100 MHz, Upper Sideband (Low-Side LO)...........................................................12                |                                                                                        |
-| Downconverter Performance: IF = 2500 MHz, Upper Sideband (Low-Side LO)...........................................................14               |                                                                                        |
-| Downconverter Performance: IF = 5000 MHz, Upper Sideband (Low-Side LO)...........................................................16               |                                                                                        |
-| Upconverter Performance: IF = 100 MHz, Lower Sideband (High-Side LO)...........................................................................18 |                                                                                        |
+| Features.............................................................................................. | 1 |
+| - | - |
+| Applications ...................................................................................... | 1 |
+| Functional Block Diagram.............................................................. | 1 |
+| General Description......................................................................... | 1 |
+| Revision History ............................................................................... | 2 |
+| Specifications | .................................................................................... 3 |
+| Absolute Maximum Ratings ........................................................... | 4 |
+| Electrostatic Discharge (ESD) Ratings...................................... | 4 |
+| ESD Caution.................................................................................. | 4 |
+| Pin Configuration and Function Descriptions ............................ | 5 |
+| Interface Schematics .................................................................... | 5 |
+| Typical Performance Characteristics............................................. | 6 |
+| Downconverter Performance: IF = 100 MHz, Lower Sideband (High-Side LO)............................................................ | 6 |
+| Downconverter Performance: IF = 2500 MHz, Lower Sideband (High-Side LO)............................................................ | 8 |
+| Downconverter Performance: IF = 5000 MHz, Lower Sideband (High-Side LO)..........................................................10 |  |
+| Downconverter Performance: IF = 100 MHz, Upper Sideband (Low-Side LO)...........................................................12 |  |
+| Downconverter Performance: IF = 2500 MHz, Upper Sideband (Low-Side LO)...........................................................14 |  |
+| Downconverter Performance: IF = 5000 MHz, Upper Sideband (Low-Side LO)...........................................................16 |  |
+| Upconverter Performance: IF = 100 MHz, Lower Sideband (High-Side LO)...........................................................................18 |  |
 
 ## REVISION HISTORY
 
 4/2020-Revision 0: Initial Version
 
-| Upconverter Performance: IF = 2500 MHz, Lower Sideband                                                                                              |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| (High-Side LO)........................................................................... 20 Performance: IF = 5000 MHz, Lower Sideband             |
-| Upconverter (High-Side LO)........................................................................... 22                                            |
-| Upconverter Performance: IF = 100 MHz, Upper Sideband (Low-Side LO)............................................................................ 24  |
-| Upconverter Performance: IF = 2500 MHz, Upper Sideband LO)............................................................................              |
-| (Low-Side 26                                                                                                                                        |
+| Upconverter Performance: IF = 2500 MHz, Lower Sideband |
+| - |
+| (High-Side LO)........................................................................... 20 Performance: IF = 5000 MHz, Lower Sideband |
+| Upconverter (High-Side LO)........................................................................... 22 |
+| Upconverter Performance: IF = 100 MHz, Upper Sideband (Low-Side LO)............................................................................ 24 |
+| Upconverter Performance: IF = 2500 MHz, Upper Sideband LO)............................................................................ |
+| (Low-Side 26 |
 | Upconverter Performance: IF = 5000 MHz, Upper Sideband (Low-Side LO)............................................................................ 28 |
-| Isolation and Return Loss ......................................................... 30                                                              |
-| IF Bandwidth Performance: Downconverter, Lower Sideband (High-Side LO) ......................................................... 32                 |
-| IF Bandwidth Performance: Downconverter, Upper Sideband (Low-Side LO)........................................................... 33                 |
-| Amplitude and Phase Imbalance Performance: Downconverter, Lower Sideband (High-Side LO)................................................ 34          |
-| Amplitude and Phase Imbalance Performance:                                                                                                          |
-| Downconverter, Upper Sideband (Low-Side LO)..................... 36                                                                                 |
-| Spurious and Harmonics Performance .................................. 38                                                                            |
-| Theory of Operation...................................................................... 39                                                        |
-| Applications Information ............................................................. 40                                                           |
-| Outline Dimensions....................................................................... 41                                                        |
-| Ordering Guide .......................................................................... 41                                                        |
+| Isolation and Return Loss ......................................................... 30 |
+| IF Bandwidth Performance: Downconverter, Lower Sideband (High-Side LO) ......................................................... 32 |
+| IF Bandwidth Performance: Downconverter, Upper Sideband (Low-Side LO)........................................................... 33 |
+| Amplitude and Phase Imbalance Performance: Downconverter, Lower Sideband (High-Side LO)................................................ 34 |
+| Amplitude and Phase Imbalance Performance: |
+| Downconverter, Upper Sideband (Low-Side LO)..................... 36 |
+| Spurious and Harmonics Performance .................................. 38 |
+| Theory of Operation...................................................................... 39 |
+| Applications Information ............................................................. 40 |
+| Outline Dimensions....................................................................... 41 |
+| Ordering Guide .......................................................................... 41 |
 
 ## SPECIFICATIONS
 
@@ -124,36 +124,36 @@ TA = 25°C, IF = 100 MHz, LO drive = 18 dBm, all measurements are performed as d
 
 Table 1.
 
-| Parameter                           | Min   |   Typ |   Max | Unit    |
-|-------------------------------------|-------|-------|-------|---------|
-| FREQUENCY                           |       |       |       |         |
-| RF                                  | 6     |       |  26.5 | GHz     |
-| LO                                  | 6     |       |  26.5 | GHz     |
-| IF                                  | DC    |       |     5 | GHz     |
-| LO DRIVE LEVEL                      |       |    18 |       | dBm     |
-| RF PERFORMANCE AS DOWNCONVERTER     |       |       |       |         |
-| Conversion Loss                     |       |   9.5 |    11 | dB      |
-| Image Rejection                     | 18    |  29.5 |       | dBc     |
-| Single Sideband Noise Figure        |       |    12 |       | dB      |
-| Input Third-Order Intercept (IP3)   | 20    |    22 |       | dBm     |
-| Input 1 dB Compression Point (P1dB) |       |    15 |       | dBm     |
-| Input Second-Order Intercept (IP2)  |       |    54 |       | dBm     |
-| Balance                             |       |       |       |         |
-| Amplitude 1                         |       |   0.3 |       | dB      |
-| Phase 1                             |       |   0.8 |       | Degrees |
-| ISOLATION                           |       |       |       |         |
-| RF to IF                            |       |    22 |       | dB      |
-| LO to RF                            | 30    |  43.5 |       | dB      |
-| LO to IF                            |       |    42 |       | dB      |
-| RF PERFORMANCE AS UPCONVERTER       |       |       |       |         |
-| Conversion Loss                     |       |   9.5 |       | dB      |
-| Sideband Rejection                  |       |  26.5 |       | dBc     |
-| Input IP3                           |       |    22 |       | dBm     |
-| Input P1dB                          |       |    12 |       | dBm     |
-| RETURN LOSS PERFORMANCE 1           |       |       |       |         |
-| RF                                  |       |    12 |       | dB      |
-| LO                                  |       |  22.5 |       | dB      |
-| IF                                  |       |  15.5 |       | dB      |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| FREQUENCY |  |  |  |  |
+| RF | 6 |  | 26.5 | GHz |
+| LO | 6 |  | 26.5 | GHz |
+| IF | DC |  | 5 | GHz |
+| LO DRIVE LEVEL |  | 18 |  | dBm |
+| RF PERFORMANCE AS DOWNCONVERTER |  |  |  |  |
+| Conversion Loss |  | 9.5 | 11 | dB |
+| Image Rejection | 18 | 29.5 |  | dBc |
+| Single Sideband Noise Figure |  | 12 |  | dB |
+| Input Third-Order Intercept (IP3) | 20 | 22 |  | dBm |
+| Input 1 dB Compression Point (P1dB) |  | 15 |  | dBm |
+| Input Second-Order Intercept (IP2) |  | 54 |  | dBm |
+| Balance |  |  |  |  |
+| Amplitude 1 |  | 0.3 |  | dB |
+| Phase 1 |  | 0.8 |  | Degrees |
+| ISOLATION |  |  |  |  |
+| RF to IF |  | 22 |  | dB |
+| LO to RF | 30 | 43.5 |  | dB |
+| LO to IF |  | 42 |  | dB |
+| RF PERFORMANCE AS UPCONVERTER |  |  |  |  |
+| Conversion Loss |  | 9.5 |  | dB |
+| Sideband Rejection |  | 26.5 |  | dBc |
+| Input IP3 |  | 22 |  | dBm |
+| Input P1dB |  | 12 |  | dBm |
+| RETURN LOSS PERFORMANCE 1 |  |  |  |  |
+| RF |  | 12 |  | dB |
+| LO |  | 22.5 |  | dB |
+| IF |  | 15.5 |  | dB |
 
 1  Measurements taken without a 90° hybrid at the IFx ports.
 
@@ -161,19 +161,19 @@ Table 1.
 
 Table 2.
 
-| Parameter                                                                        | Rating          |
-|----------------------------------------------------------------------------------|-----------------|
-| Input Power                                                                      |                 |
-| RF                                                                               | 24dBm           |
-| LO                                                                               | 24dBm           |
-| IF                                                                               | 24dBm           |
-| IF Source and Sink Current                                                       | 3mA             |
-| Continuous Power Dissipation (P DISS ), T A = 85°C, Derate 7.29 mW/°C Above 85°C | 657mW           |
-| Temperature                                                                      |                 |
-| Junction                                                                         | 175°C           |
-| Peak Reflow (Moisture Sensitivity Level 3 (MSL3))                                | 260°C           |
-| Operating Range                                                                  | -40°C to +85°C  |
-| Storage Range                                                                    | -65°C to +150°C |
+| Parameter | Rating |
+| - | - |
+| Input Power |  |
+| RF | 24dBm |
+| LO | 24dBm |
+| IF | 24dBm |
+| IF Source and Sink Current | 3mA |
+| Continuous Power Dissipation (P DISS ), T A = 85°C, Derate 7.29 mW/°C Above 85°C | 657mW |
+| Temperature |  |
+| Junction | 175°C |
+| Peak Reflow (Moisture Sensitivity Level 3 (MSL3)) | 260°C |
+| Operating Range | -40°C to +85°C |
+| Storage Range | -65°C to +150°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -189,10 +189,10 @@ Field induced charged device model (FICDM) per ANSI/ESDA/JEDEC JS-002.
 
 ## Table 3. HMC8191CHIPS, 7-Pad CHIP
 
-| ESD Model   |   Withstand Threshold (V) | Class   |
-|-------------|---------------------------|---------|
-| HBM         |                       750 | 1B      |
-| FICDM       |                      1200 | C3      |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | 750 | 1B |
+| FICDM | 1200 | C3 |
 
 ## ESD CAUTION
 
@@ -206,12 +206,12 @@ Figure 2. Pad Configuration
 
 Table 4. Pad Function Descriptions
 
-| Pad No.   | Mnemonic   | Description                                                                                                                                                                                                                                                                                                                                                                                                  |
-|-----------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1         | LO         | LO Input. The LO pad is dc-coupled and matched to 50 Ωwhenthe LO turns on. See Figure 6 for the interface schematic.                                                                                                                                                                                                                                                                                         |
-| 2,3,and5  | GND        | Ground. The GNDpads must be connected to RF and dc ground. See Figure 3 for the interface schematic.                                                                                                                                                                                                                                                                                                         |
-| 4         | RF         | RF Input and Output. The RF pad is dc-coupled and matched to 50 Ωwhenthe LO turns on. See Figure 5 for the interface schematic.                                                                                                                                                                                                                                                                              |
-| 6, 7      | IF2, IF1   | Second and First Quadrature IF Input and Output Pads. The IF2 andIF1 pads are dc-coupled. For applications that do not require operation to dc, use an off chip dc blocking capacitor. For applications that require operation to dc, the IF2 and IF1 pads must not source and sink more than 3 mAof current. Otherwise, the device may not function and may fail. See Figure 4 for the interface schematic. |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1 | LO | LO Input. The LO pad is dc-coupled and matched to 50 Ωwhenthe LO turns on. See Figure 6 for the interface schematic. |
+| 2,3,and5 | GND | Ground. The GNDpads must be connected to RF and dc ground. See Figure 3 for the interface schematic. |
+| 4 | RF | RF Input and Output. The RF pad is dc-coupled and matched to 50 Ωwhenthe LO turns on. See Figure 5 for the interface schematic. |
+| 6, 7 | IF2, IF1 | Second and First Quadrature IF Input and Output Pads. The IF2 andIF1 pads are dc-coupled. For applications that do not require operation to dc, use an off chip dc blocking capacitor. For applications that require operation to dc, the IF2 and IF1 pads must not source and sink more than 3 mAof current. Otherwise, the device may not function and may fail. See Figure 4 for the interface schematic. |
 
 ## INTERFACE SCHEMATICS
 
@@ -881,20 +881,20 @@ LO power = 18 dBm, TA = 25°C, and all values are in dBc below the input LO leve
 
 Table 5. N × LO Spur at RF Output
 
-|                  |   N×LOSpuratRFPort | N×LOSpuratRFPort   | N×LOSpuratRFPort   | N×LOSpuratRFPort   |
-|------------------|--------------------|--------------------|--------------------|--------------------|
-| LOFrequency(GHz) |                  1 | 2                  | 3                  | 4                  |
-| 6                |                 39 | 48                 | 57                 | 58                 |
-| 8                |                 39 | 55                 | 53                 | 71                 |
-| 10               |                 46 | 68                 | 64                 | 81                 |
-| 12               |                 48 | 61                 | 76                 | >95                |
-| 14               |                 44 | 57                 | >95                | N/A                |
-| 16               |                 39 | 70                 | >95                | N/A                |
-| 18               |                 40 | 78                 | N/A                | N/A                |
-| 20               |                 39 | 93                 | N/A                | N/A                |
-| 22               |                 41 | >95                | N/A                | N/A                |
-| 24               |                 42 | >95                | N/A                | N/A                |
-| 26               |                 44 | N/A                | N/A                | N/A                |
+|  | N×LOSpuratRFPort | N×LOSpuratRFPort | N×LOSpuratRFPort | N×LOSpuratRFPort |
+| - | - | - | - | - |
+| LOFrequency(GHz) | 1 | 2 | 3 | 4 |
+| 6 | 39 | 48 | 57 | 58 |
+| 8 | 39 | 55 | 53 | 71 |
+| 10 | 46 | 68 | 64 | 81 |
+| 12 | 48 | 61 | 76 | >95 |
+| 14 | 44 | 57 | >95 | N/A |
+| 16 | 39 | 70 | >95 | N/A |
+| 18 | 40 | 78 | N/A | N/A |
+| 20 | 39 | 93 | N/A | N/A |
+| 22 | 41 | >95 | N/A | N/A |
+| 24 | 42 | >95 | N/A | N/A |
+| 26 | 44 | N/A | N/A | N/A |
 
 ## Downconverter M × N Spurious Outputs
 
@@ -904,43 +904,43 @@ IF = 100 MHz, RF = 15.9 GHz, LO = 16 GHz,
 
 RF power = -10 dBm, LO power = +18 dBm, and TA = 25°C.
 
-|      |    | N×LO   | N×LO   |   N×LO |   N×LO | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      | 1      |      2 |      3 | 4      | 5      |
-| M×RF |  0 | 0      | -8     |    +18 |    +36 | N/A    | N/A    |
-| M×RF |  1 | +6     | 0      |    +24 |    +33 | +38    | N/A    |
-| M×RF |  2 | +62    | +68    |    +73 |    +73 | +52    | +37    |
-| M×RF |  3 | +40    | +63    |    +69 |    +82 | +74    | +53    |
-| M×RF |  4 | N/A    | +39    |    +62 |    +72 | +84    | +75    |
-| M×RF |  5 | N/A    | N/A    |    +39 |    +62 | +71    | +85    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×RF | 0 | 0 | -8 | +18 | +36 | N/A | N/A |
+| M×RF | 1 | +6 | 0 | +24 | +33 | +38 | N/A |
+| M×RF | 2 | +62 | +68 | +73 | +73 | +52 | +37 |
+| M×RF | 3 | +40 | +63 | +69 | +82 | +74 | +53 |
+| M×RF | 4 | N/A | +39 | +62 | +72 | +84 | +75 |
+| M×RF | 5 | N/A | N/A | +39 | +62 | +71 | +85 |
 
 IF = 2500 MHz, RF = 13.5 GHz, LO = 16 GHz,
 
 RF power = -10 dBm, LO power = +18 dBm, and TA = 25°C.
 
-|      |    | N×LO   | N×LO   |   N×LO |   N×LO | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      | 1      |      2 |      3 | 4      | 5      |
-| M×RF |  0 | 0      | -14    |    +13 |    +32 | N/A    | N/A    |
-| M×RF |  1 | -2     | 0      |    +20 |    +50 | N/A    | N/A    |
-| M×RF |  2 | +52    | +54    |    +81 |    +58 | +47    | N/A    |
-| M×RF |  3 | +50    | +57    |    +76 |    +79 | +54    | +47    |
-| M×RF |  4 | N/A    | +46    |    +57 |    +80 | +70    | +45    |
-| M×RF |  5 | N/A    | N/A    |    +42 |    +57 | +86    | +71    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×RF | 0 | 0 | -14 | +13 | +32 | N/A | N/A |
+| M×RF | 1 | -2 | 0 | +20 | +50 | N/A | N/A |
+| M×RF | 2 | +52 | +54 | +81 | +58 | +47 | N/A |
+| M×RF | 3 | +50 | +57 | +76 | +79 | +54 | +47 |
+| M×RF | 4 | N/A | +46 | +57 | +80 | +70 | +45 |
+| M×RF | 5 | N/A | N/A | +42 | +57 | +86 | +71 |
 
 IF = 5000 MHz, RF = 11 GHz, LO = 16 GHz,
 
 RF power = -10 dBm, LO power = +18 dBm, and TA = 25°C.
 
-|      |    | N×LO   |   N×LO |   N×LO |   N×LO | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      |      1 |      2 |      3 | 4      | 5      |
-| M×RF |  0 | 0      |    -16 |    +11 |    +30 | N/A    | N/A    |
-| M×RF |  1 | -7     |      0 |    +15 |    +44 | N/A    | N/A    |
-| M×RF |  2 | +50    |    +76 |    +56 |    +42 | +30    | N/A    |
-| M×RF |  3 | +51    |    +68 |    +82 |    +66 | +52    | +34    |
-| M×RF |  4 | +43    |    +51 |    +69 |    +79 | +57    | +37    |
-| M×RF |  5 | N/A    |    +43 |    +54 |    +81 | +73    | +57    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×RF | 0 | 0 | -16 | +11 | +30 | N/A | N/A |
+| M×RF | 1 | -7 | 0 | +15 | +44 | N/A | N/A |
+| M×RF | 2 | +50 | +76 | +56 | +42 | +30 | N/A |
+| M×RF | 3 | +51 | +68 | +82 | +66 | +52 | +34 |
+| M×RF | 4 | +43 | +51 | +69 | +79 | +57 | +37 |
+| M×RF | 5 | N/A | +43 | +54 | +81 | +73 | +57 |
 
 ## Upconverter M × N Spurious Outputs
 
@@ -948,41 +948,41 @@ Mixer spurious products are measured in dBc from the RF output power level, unle
 
 IF = 100 MHz, RF = 15.9 GHz, LO = 16 GHz, RF power = -10 dBm, LO power = +18 dBm, and TA = 25°C.
 
-|      |    |   N×LO |   N×LO |   N×LO |   N×LO | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    |      0 |      1 |      2 |      3 | 4      | 5      |
-| M×IF |  0 |      0 |      4 |     40 |     37 | N/A    | N/A    |
-| M×IF |  1 |     66 |      0 |     34 |     40 | N/A    | N/A    |
-| M×IF |  2 |     79 |     54 |     71 |     60 | N/A    | N/A    |
-| M×IF |  3 |     83 |     57 |     72 |     60 | N/A    | N/A    |
-| M×IF |  4 |     83 |     84 |     76 |     62 | N/A    | N/A    |
-| M×IF |  5 |     85 |     85 |     76 |     59 | N/A    | N/A    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×IF | 0 | 0 | 4 | 40 | 37 | N/A | N/A |
+| M×IF | 1 | 66 | 0 | 34 | 40 | N/A | N/A |
+| M×IF | 2 | 79 | 54 | 71 | 60 | N/A | N/A |
+| M×IF | 3 | 83 | 57 | 72 | 60 | N/A | N/A |
+| M×IF | 4 | 83 | 84 | 76 | 62 | N/A | N/A |
+| M×IF | 5 | 85 | 85 | 76 | 59 | N/A | N/A |
 
 IF = 2500 MHz, RF = 13.5 GHz, LO = 16 GHz,
 
 RF power = -10 dBm, LO power = +18 dBm, and TA = 25°C.
 
-|      |    |   N×LO |   N×LO |   N×LO |   N×LO | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    |      0 |      1 |      2 |      3 | 4      | 5      |
-| M×IF |  0 |      0 |      1 |     36 |     33 | N/A    | N/A    |
-| M×IF |  1 |     17 |      0 |     43 |     56 | N/A    | N/A    |
-| M×IF |  2 |     72 |     65 |     60 |     65 | N/A    | N/A    |
-| M×IF |  3 |     72 |     80 |     78 |     67 | N/A    | N/A    |
-| M×IF |  4 |     83 |     79 |     78 |     68 | N/A    | N/A    |
-| M×IF |  5 |     83 |     88 |     79 |     68 | N/A    | N/A    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×IF | 0 | 0 | 1 | 36 | 33 | N/A | N/A |
+| M×IF | 1 | 17 | 0 | 43 | 56 | N/A | N/A |
+| M×IF | 2 | 72 | 65 | 60 | 65 | N/A | N/A |
+| M×IF | 3 | 72 | 80 | 78 | 67 | N/A | N/A |
+| M×IF | 4 | 83 | 79 | 78 | 68 | N/A | N/A |
+| M×IF | 5 | 83 | 88 | 79 | 68 | N/A | N/A |
 
 IF = 5000 MHz, RF = 11 GHz, LO = 16 GHz, RF power = -10 dBm, LO power = +18 dBm, and TA = 25°C.
 
-|      |    |   N×LO |   N×LO |   N×LO |   N×LO | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    |      0 |      1 |      2 |      3 | 4      | 5      |
-| M×IF |  0 |      0 |     -2 |    +33 |    +30 | N/A    | N/A    |
-| M×IF |  1 |     +3 |      0 |    +18 |    +38 | N/A    | N/A    |
-| M×IF |  2 |    +64 |    +66 |    +61 |    +64 | N/A    | N/A    |
-| M×IF |  3 |    +76 |    +84 |    +78 |    +68 | +59    | N/A    |
-| M×IF |  4 |    +76 |    +79 |    +80 |    +72 | +64    | N/A    |
-| M×IF |  5 |    +73 |    +81 |    +81 |    +73 | +63    | N/A    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×IF | 0 | 0 | -2 | +33 | +30 | N/A | N/A |
+| M×IF | 1 | +3 | 0 | +18 | +38 | N/A | N/A |
+| M×IF | 2 | +64 | +66 | +61 | +64 | N/A | N/A |
+| M×IF | 3 | +76 | +84 | +78 | +68 | +59 | N/A |
+| M×IF | 4 | +76 | +79 | +80 | +72 | +64 | N/A |
+| M×IF | 5 | +73 | +81 | +81 | +73 | +63 | N/A |
 
 ## THEORY OF OPERATION
 
@@ -1018,10 +1018,10 @@ Figure 156. 7-Pad Bare Die [CHIP] (C-7-13) Dimensions shown in millimeters
 
 ## ORDERING GUIDE
 
-| Model 1    | Temperature Range   | Package Description   | Package Option   |
-|------------|---------------------|-----------------------|------------------|
-| HMC8191    | -40°C to +85°C      | 7-Pad Bare Die [CHIP] | C-7-13           |
-| HMC8191-SX | -40°C to +85°C      | 7-Pad Bare Die [CHIP] | C-7-13           |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC8191 | -40°C to +85°C | 7-Pad Bare Die [CHIP] | C-7-13 |
+| HMC8191-SX | -40°C to +85°C | 7-Pad Bare Die [CHIP] | C-7-13 |
 
 <!-- image -->
 

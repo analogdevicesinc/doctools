@@ -101,21 +101,21 @@ where t SS  is in milliseconds and C SS  is in nanofarads.
 
 The EV kit provides a PCB pad to synchronize the EV kit switching frequency to an external clock frequency. Refer to the External Synchronization (RT/SYNC) section in the MAX17532  IC  data  sheet  for  additional  information  on configuring the external clock.
 
-| SHUNT POSITION   | SHUNT POSITION   |                                                 |                     |
-|------------------|------------------|-------------------------------------------------|---------------------|
-| JU1              | JU2              | EN/UVLO PIN                                     | VOUT OUTPUT         |
-| 1-2              | Open             | Connected to VIN                                | Enabled             |
-| Open             | 1-2              | Connected to GND                                | Disabled            |
-| 1-2*             | 1-2              | Connected to midpoint of R1/R2 resistor-divider | Enabled at VIN ≥ 6V |
+| SHUNT POSITION | SHUNT POSITION |  |  |
+| - | - | - | - |
+| JU1 | JU2 | EN/UVLO PIN | VOUT OUTPUT |
+| 1-2 | Open | Connected to VIN | Enabled |
+| Open | 1-2 | Connected to GND | Disabled |
+| 1-2* | 1-2 | Connected to midpoint of R1/R2 resistor-divider | Enabled at VIN ≥ 6V |
 
 * Default position.
 
 ## Table 2. MODE Control (JU3)
 
-| SHUNT POSITION   | MODE PIN         | MODE OF OPERATION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to GND | Forced PWM          |
-| Open*            | Unconnected      | PFM                 |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | Forced PWM |
+| Open* | Unconnected | PFM |
 
 VOUT
 
@@ -133,10 +133,10 @@ FREQUENCY (Hz)
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Coilcraft, Inc. | www.coilcraft.com |
-| Murata Americas | www.murata.com    |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
 
 ## Component List and Schematic
@@ -170,8 +170,8 @@ Figure 3. MAX17532 5V EV Kit (µMAX) PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17532AUBEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -180,9 +180,9 @@ Figure 3. MAX17532 5V EV Kit (µMAX) PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -196,24 +196,24 @@ Output-Voltage Application
 
 BILL OF MATERIALS (BOM) Revision 6/15
 
-|   Serial No. | Description                                                                                                                                       |   Quantity | Designator       | Part Number            |
-|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------|------------------------|
-|            1 | 22μF, 50V electrolytic capacitor (6.3mm x 6.3mm)                                                                                                  |          1 | C1               | PANASONIC EEEFK1H220P  |
-|            2 | 1μF ±10%, 50V X7R ceramic capacitor (0805)                                                                                                        |          1 | C2               | MURATA GRM21BR71H105K  |
-|            3 | 10μF ±10%, 6.3V X7R ceramic capacitor (1206)                                                                                                      |          1 | C3               | Murata GRM31CR70J106K  |
-|            4 | Not installed, OPEN (0402)                                                                                                                        |          0 | C4               |                        |
-|            5 | 0.22 µ F ±10%, 16V X7R ceramic capacitor (0402)                                                                                                   |          1 | C5               | Murata GRM155R71C224K  |
-|            6 | 47pF ±5% 50V COG ceramic capacitor (0402)                                                                                                         |          1 | C6               | MURATA GRM1555C1E470J  |
-|            7 | 2-pin headers                                                                                                                                     |          3 | JU1-JU3          | Sullins: PTC36SAAN     |
-|            8 | 220µH, 235mA inductor                                                                                                                             |          1 | L1               | Coilcraft LPS5030-224M |
-|            9 | 3.01M ohm ±1%, resistor (0402)                                                                                                                    |          1 | R1               |                        |
-|           10 | 787k ohm ±1%, resistor (0402)                                                                                                                     |          1 | R2               |                        |
-|           11 | 191k ohm ±1%, resistor (0402)                                                                                                                     |          1 | R3               |                        |
-|           12 | 261k ohm ±1%, resistor (0402)                                                                                                                     |          1 | R4               |                        |
-|           13 | 49.9k ohm ±1%, resistor (0402)                                                                                                                    |          1 | R5               |                        |
-|           14 | 100k ohm ±1%, resistor (0402)                                                                                                                     |          1 | R6               |                        |
-|           15 | 22.1 ohm ±1%, resistor (0402)                                                                                                                     |          1 | R7               |                        |
-|           16 | 42V, 100mA, ultra-small, highefficiency, synchronous step- down DC-DC converter with 22μA noload supply current (10 µ MAX-EP*) Maxim MAX17532AUB+ |          1 | U1               | MAX17532AUB+           |
-|           17 | Shunt                                                                                                                                             |          3 | See Jumper Table | SULLINS STC02SYAN      |
+| Serial No. | Description | Quantity | Designator | Part Number |
+| - | - | - | - | - |
+| 1 | 22μF, 50V electrolytic capacitor (6.3mm x 6.3mm) | 1 | C1 | PANASONIC EEEFK1H220P |
+| 2 | 1μF ±10%, 50V X7R ceramic capacitor (0805) | 1 | C2 | MURATA GRM21BR71H105K |
+| 3 | 10μF ±10%, 6.3V X7R ceramic capacitor (1206) | 1 | C3 | Murata GRM31CR70J106K |
+| 4 | Not installed, OPEN (0402) | 0 | C4 |  |
+| 5 | 0.22 µ F ±10%, 16V X7R ceramic capacitor (0402) | 1 | C5 | Murata GRM155R71C224K |
+| 6 | 47pF ±5% 50V COG ceramic capacitor (0402) | 1 | C6 | MURATA GRM1555C1E470J |
+| 7 | 2-pin headers | 3 | JU1-JU3 | Sullins: PTC36SAAN |
+| 8 | 220µH, 235mA inductor | 1 | L1 | Coilcraft LPS5030-224M |
+| 9 | 3.01M ohm ±1%, resistor (0402) | 1 | R1 |  |
+| 10 | 787k ohm ±1%, resistor (0402) | 1 | R2 |  |
+| 11 | 191k ohm ±1%, resistor (0402) | 1 | R3 |  |
+| 12 | 261k ohm ±1%, resistor (0402) | 1 | R4 |  |
+| 13 | 49.9k ohm ±1%, resistor (0402) | 1 | R5 |  |
+| 14 | 100k ohm ±1%, resistor (0402) | 1 | R6 |  |
+| 15 | 22.1 ohm ±1%, resistor (0402) | 1 | R7 |  |
+| 16 | 42V, 100mA, ultra-small, highefficiency, synchronous step- down DC-DC converter with 22μA noload supply current (10 µ MAX-EP*) Maxim MAX17532AUB+ | 1 | U1 | MAX17532AUB+ |
+| 17 | Shunt | 3 | See Jumper Table | SULLINS STC02SYAN |
 
 <!-- image -->

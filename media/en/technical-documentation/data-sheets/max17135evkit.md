@@ -41,18 +41,18 @@ Ordering Information appears at end of data sheet.
 
 ## MAX17135 EV System
 
-| PART           |   QTY | DESCRIPTION                          |
-|----------------|-------|--------------------------------------|
-| MAX17135EVKIT# |     1 | MAX17135 EV kit                      |
-| CMAXQUSB+      |     1 | I 2 C/SMBus interface command module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX17135EVKIT# | 1 | MAX17135 EV kit |
+| CMAXQUSB+ | 1 | I 2 C/SMBus interface command module |
 
 ## MAX17135 EV Kit
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                               |
-|-------------------------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C5                        |     2 | 10 F F Q 10%, 6.3V X7R ceramic capacitors (0805) Murata GRM21BR70J106K TDK C2012X7R0J106K |
-| C2, C3, C4, C6, C16, C18, C28 |     7 | 4.7 F F Q 10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E475KA88L                |
-| C7, C8                        |     2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5 | 2 | 10 F F Q 10%, 6.3V X7R ceramic capacitors (0805) Murata GRM21BR70J106K TDK C2012X7R0J106K |
+| C2, C3, C4, C6, C16, C18, C28 | 7 | 4.7 F F Q 10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E475KA88L |
+| C7, C8 | 2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -66,57 +66,57 @@ Ordering Information appears at end of data sheet.
 
 ## MAX17135 EV Kit (continued)
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                |
-|--------------------------------|-------|------------------------------------------------------------|
-| J1                             |     1 | 20-pin (2 x 10) right-angle receptacle                     |
-| JU1, JU2                       |     2 | 3-pin headers                                              |
-| JU3                            |     0 | Not installed, 3-pin header                                |
-| JU4, JU5                       |     0 | Not installed, 2-pin headers                               |
-| L1, L2                         |     2 | 4.7 F H, 1.5A, 45m I inductors (D53LC) TOKO A915AY-4R7M    |
-| N1                             |     0 | Not installed, n-channel MOSFET (SOT 23)                   |
-| P1                             |     0 | Not installed, p-channel MOSFET (SOT 23)                   |
-| Q1                             |     1 | 40V npn transistor (TO92) Fairchild 2N3904                 |
-| R1                             |     1 | 357k I Q 1% resistor (0603)                                |
-| R2                             |     1 | 32.4k I Q 1% resistor (0603)                               |
-| R3, R4, R9, R10, R14, R16, R19 |     7 | 0 I resistors (0603)                                       |
-| R5, R6                         |     2 | 10k I Q 5% resistors (0603)                                |
-| R7                             |     1 | 806k I Q 1% resistor (0603)                                |
-| R8                             |     1 | 49.9k I Q 1% resistor (0603)                               |
-| R11                            |     1 | 332k I Q 1% resistor (0603)                                |
-| R12                            |     1 | 20k I Q 1% resistor (0603)                                 |
-| R13                            |     1 | 10 I resistor (0603)                                       |
-| R15                            |     1 | 0.5 I Q 1% resistor (0603)                                 |
-| R21                            |     1 | 100k I Q 5% resistor (0603)                                |
-| R22-R27                        |     0 | Not installed, resistors (0603)                            |
-| REF                            |     1 | Test point                                                 |
-| U1                             |     1 | DC-DC converter with VCOM (32 TQFN-EP*) Maxim MAX17135ETJ+ |
-| -                              |     2 | Shunts                                                     |
-| -                              |     1 | PCB: MAX17135 EVALUATION KIT                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 20-pin (2 x 10) right-angle receptacle |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 0 | Not installed, 3-pin header |
+| JU4, JU5 | 0 | Not installed, 2-pin headers |
+| L1, L2 | 2 | 4.7 F H, 1.5A, 45m I inductors (D53LC) TOKO A915AY-4R7M |
+| N1 | 0 | Not installed, n-channel MOSFET (SOT 23) |
+| P1 | 0 | Not installed, p-channel MOSFET (SOT 23) |
+| Q1 | 1 | 40V npn transistor (TO92) Fairchild 2N3904 |
+| R1 | 1 | 357k I Q 1% resistor (0603) |
+| R2 | 1 | 32.4k I Q 1% resistor (0603) |
+| R3, R4, R9, R10, R14, R16, R19 | 7 | 0 I resistors (0603) |
+| R5, R6 | 2 | 10k I Q 5% resistors (0603) |
+| R7 | 1 | 806k I Q 1% resistor (0603) |
+| R8 | 1 | 49.9k I Q 1% resistor (0603) |
+| R11 | 1 | 332k I Q 1% resistor (0603) |
+| R12 | 1 | 20k I Q 1% resistor (0603) |
+| R13 | 1 | 10 I resistor (0603) |
+| R15 | 1 | 0.5 I Q 1% resistor (0603) |
+| R21 | 1 | 100k I Q 5% resistor (0603) |
+| R22-R27 | 0 | Not installed, resistors (0603) |
+| REF | 1 | Test point |
+| U1 | 1 | DC-DC converter with VCOM (32 TQFN-EP*) Maxim MAX17135ETJ+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX17135 EVALUATION KIT |
 
 * EP = Exposed pad.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                              |
-|------------------------|-------|------------------------------------------------------------------------------------------|
-| C9, C12, C17, C24, C25 |     0 | Not installed, ceramic capacitors (0603)                                                 |
-| C10, C11, C15          |     3 | 1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R61E105K TDK C1608X5R1E105K  |
-| C13                    |     1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K TDK C2012X7R1E105K   |
-| C14, C20, C26          |     3 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| C21                    |     1 | 4.7 F F Q 10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR61E475K TDK C2012X5R1E475K |
-| C23                    |     1 | 2200pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H222K TDK C1005X7R1H222K  |
-| C27                    |     0 | Not installed, ceramic capacitor (1206)                                                  |
-| C29                    |     1 | 4.7 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H475K                    |
-| D1, D2                 |     2 | 30V, 1A single Schottky diodes (SOD123) ON Semi MBR130T1                                 |
-| D3, D5                 |     2 | Dual, small-signal diodes (SOT23) Fairchild MMBD4148SE                                   |
-| D4                     |     0 | Not installed, diode (SOT23)                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9, C12, C17, C24, C25 | 0 | Not installed, ceramic capacitors (0603) |
+| C10, C11, C15 | 3 | 1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R61E105K TDK C1608X5R1E105K |
+| C13 | 1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K TDK C2012X7R1E105K |
+| C14, C20, C26 | 3 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C21 | 1 | 4.7 F F Q 10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR61E475K TDK C2012X5R1E475K |
+| C23 | 1 | 2200pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H222K TDK C1005X7R1H222K |
+| C27 | 0 | Not installed, ceramic capacitor (1206) |
+| C29 | 1 | 4.7 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H475K |
+| D1, D2 | 2 | 30V, 1A single Schottky diodes (SOD123) ON Semi MBR130T1 |
+| D3, D5 | 2 | Dual, small-signal diodes (SOT23) Fairchild MMBD4148SE |
+| D4 | 0 | Not installed, diode (SOT23) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Indicate that you are using the MAX17135 when contacting these component suppliers.
 
@@ -132,12 +132,12 @@ Note:
 
 ## MAX17135 EV Kit Files
 
-| FILE         | DESCRIPTION                                |
-|--------------|--------------------------------------------|
-| INSTALL.EXE  | Installs the EV kit files on your computer |
-| MAX17135.EXE | Application program                        |
-| ATUSBHID.DLL | USB software library                       |
-| UNINST.INI   | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX17135.EXE | Application program |
+| ATUSBHID.DLL | USB software library |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -215,17 +215,17 @@ The  EV  kit's  positive  gate-driver  power  supply  (GVDD) is  set  to  22V  b
 
 ## Table 1. Jumper Functions (JU1)
 
-| SHUNT POSITION   | EN PIN           | SOURCE- AND GATE- DRIVER OUTPUTS   |
-|------------------|------------------|------------------------------------|
-| 1-2*             | Connected to VDD | Enabled                            |
-| 2-3              | Connected to GND | Disabled                           |
+| SHUNT POSITION | EN PIN | SOURCE- AND GATE- DRIVER OUTPUTS |
+| - | - | - |
+| 1-2* | Connected to VDD | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 ## Table 2. Jumper Functions (JU2)
 
-| SHUNT POSITION   | CEN PIN          | VCOM OUTPUT   |
-|------------------|------------------|---------------|
-| 1-2*             | Connected to VDD | Enabled       |
-| 2-3              | Connected to GND | Disabled      |
+| SHUNT POSITION | CEN PIN | VCOM OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VDD | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -342,9 +342,9 @@ Figure 7. MAX17135 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART               | TYPE      |
-|--------------------|-----------|
-| MAX17135EVKIT #    | EV Kit    |
+| PART | TYPE |
+| - | - |
+| MAX17135EVKIT # | EV Kit |
 | MAX17135EVCMAXQU # | EV System |
 
 # Denotes RoHS compliant. Note: The CMAXQUSB+ command module is required when
@@ -359,9 +359,9 @@ using the EV kit software.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------|-----------------|
-|                 0 | 6/11            | Initial release                            | -               |
-|                 1 | 1/12            | Updated Component List , replaced Figure 4 | 2, 9            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/11 | Initial release | - |
+| 1 | 1/12 | Updated Component List , replaced Figure 4 | 2, 9 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

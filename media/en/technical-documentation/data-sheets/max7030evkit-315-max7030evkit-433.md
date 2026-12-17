@@ -127,90 +127,90 @@ Additional test points and I/O connectors are provided to monitor  the  various 
 
 ## Table 1. Jumper Function Table
 
-| JUMPER   | STATE   | FUNCTION                                      |
-|----------|---------|-----------------------------------------------|
-| JU1      | 1-2*    | VDD3 toAVDD                                   |
-| JU1      | 2-3     | AVDD to TP1                                   |
-| JU2      | 1-2*    | PAVDD directly to PAOUT                       |
-| JU2      | 2-3     | PAVDD to PAOUT through ROUT for pulse shaping |
-| JU3      | 1-2*    | VDD3 to PAVDD                                 |
-| JU3      | 2-3     | PAVDD to TP2                                  |
-| JU4      | 1-2     | Mixer output to MIX_OUT SMA Connector         |
-| JU4      | 2-3     | External IF input                             |
-| JU4      | NC*     | Normal operation                              |
-| JU5      | 1-2     | Use Peak Detector for faster receiver startup |
-| JU5      | 2-3*    | No Peak Detector Operation                    |
-| JU6      | 1-2     | Set device to Transmit                        |
-| JU6      | 2-3     | Set device to Receive                         |
-| JU6      | NC      | Set device to Receive                         |
-| JU7      | 1-2*    | Device enabled                                |
-| JU7      | 2-3     | Device asleep                                 |
-| JU7      | NC      | Enable controlled by SPI                      |
-| JU8      | 1-2     | Input data pulled high                        |
-| JU8      | 2-3     | Input data pulled low                         |
-| JU8      | NC      | Data in/out controlled by SPI                 |
-| JU9      | 1-2*    | HVIN tied to VDD                              |
-| JU9      | 2-3     | HVIN tied to TP4                              |
-| JU10     | 1-2*    | DVDD tied to VDD3                             |
-| JU10     | 2-3     | DVDD tied to TP3                              |
-| JU11     | 1-2*    | AGC1 pulled high                              |
-| JU11     | 2-3     | AGC1 pulled low                               |
-| JU11     | NC      | AGC1 pulled low                               |
-| JU12     | 1-2     | AGC0 pulled high                              |
-| JU12     | 2-3     | AGC0 pulled low                               |
-| JU12     | NC*     | AGC0 pulled low                               |
-| JU13     | 1-2     | AGC2 pulled high                              |
-| JU13     | 2-3     | AGC2 pulled low                               |
-| JU13     | NC*     | AGC2 pulled low                               |
-| JU14     | NC*     | Not Used                                      |
-| JU15     | 1-2*    | Connect VDD to +3.3V supply                   |
-| JU15     | NC      | Connect VDD to +5.0V supply                   |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | 1-2* | VDD3 toAVDD |
+| JU1 | 2-3 | AVDD to TP1 |
+| JU2 | 1-2* | PAVDD directly to PAOUT |
+| JU2 | 2-3 | PAVDD to PAOUT through ROUT for pulse shaping |
+| JU3 | 1-2* | VDD3 to PAVDD |
+| JU3 | 2-3 | PAVDD to TP2 |
+| JU4 | 1-2 | Mixer output to MIX_OUT SMA Connector |
+| JU4 | 2-3 | External IF input |
+| JU4 | NC* | Normal operation |
+| JU5 | 1-2 | Use Peak Detector for faster receiver startup |
+| JU5 | 2-3* | No Peak Detector Operation |
+| JU6 | 1-2 | Set device to Transmit |
+| JU6 | 2-3 | Set device to Receive |
+| JU6 | NC | Set device to Receive |
+| JU7 | 1-2* | Device enabled |
+| JU7 | 2-3 | Device asleep |
+| JU7 | NC | Enable controlled by SPI |
+| JU8 | 1-2 | Input data pulled high |
+| JU8 | 2-3 | Input data pulled low |
+| JU8 | NC | Data in/out controlled by SPI |
+| JU9 | 1-2* | HVIN tied to VDD |
+| JU9 | 2-3 | HVIN tied to TP4 |
+| JU10 | 1-2* | DVDD tied to VDD3 |
+| JU10 | 2-3 | DVDD tied to TP3 |
+| JU11 | 1-2* | AGC1 pulled high |
+| JU11 | 2-3 | AGC1 pulled low |
+| JU11 | NC | AGC1 pulled low |
+| JU12 | 1-2 | AGC0 pulled high |
+| JU12 | 2-3 | AGC0 pulled low |
+| JU12 | NC* | AGC0 pulled low |
+| JU13 | 1-2 | AGC2 pulled high |
+| JU13 | 2-3 | AGC2 pulled low |
+| JU13 | NC* | AGC2 pulled low |
+| JU14 | NC* | Not Used |
+| JU15 | 1-2* | Connect VDD to +3.3V supply |
+| JU15 | NC | Connect VDD to +5.0V supply |
 
 Evaluates: MAX7030
 
 ## Table 2. Test Points
 
-|   TP | DESCRIPTION   |
-|------|---------------|
-|    1 | AVDD          |
-|    2 | PAVDD         |
-|    3 | DVDD          |
-|    4 | HVIN          |
-|    5 | CLKOUT        |
-|    6 | ENABLE        |
-|    7 | T/ R          |
-|    8 | DATA          |
-|    9 | RSSI          |
-|   10 | DS+           |
-|   11 | DS-           |
-|   12 | PAVDD/ESOUT   |
+| TP | DESCRIPTION |
+| - | - |
+| 1 | AVDD |
+| 2 | PAVDD |
+| 3 | DVDD |
+| 4 | HVIN |
+| 5 | CLKOUT |
+| 6 | ENABLE |
+| 7 | T/ R |
+| 8 | DATA |
+| 9 | RSSI |
+| 10 | DS+ |
+| 11 | DS- |
+| 12 | PAVDD/ESOUT |
 
 ## Table 3. I/O Connectors
 
-| SIGNAL   | DESCRIPTION                        |
-|----------|------------------------------------|
-| RFIN     | RF input/output                    |
-| REF_IN   | External reference frequency input |
-| MIXOUT   | IF input/output                    |
-| GND      | Ground                             |
-| VDD      | Supply input                       |
+| SIGNAL | DESCRIPTION |
+| - | - |
+| RFIN | RF input/output |
+| REF_IN | External reference frequency input |
+| MIXOUT | IF input/output |
+| GND | Ground |
+| VDD | Supply input |
 
 ## Component Suppliers
 
-| SUPPLIER   | WEBSITE                  |
-|------------|--------------------------|
-| Murata     | http://www.murata.com    |
-| Crystek    | http://www.crystek.com   |
-| Coilcraft  | http://www.coilcraft.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata | http://www.murata.com |
+| Crystek | http://www.crystek.com |
+| Coilcraft | http://www.coilcraft.com |
 
 Note: Indicate that you are using MAX7030EVKIT when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART             | TEMP. RANGE       | IC PACKAGE   |
-|------------------|-------------------|--------------|
-| MAX7030EVKIT-315 | -40° C to +85°C   | 32-TQFN      |
-| MAX7030EVKIT-433 | -40° C to +85 ° C | 32-TQFN      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX7030EVKIT-315 | -40° C to +85°C | 32-TQFN |
+| MAX7030EVKIT-433 | -40° C to +85 ° C | 32-TQFN |
 
 │
 
@@ -218,66 +218,66 @@ Note: Indicate that you are using MAX7030EVKIT when contacting these component s
 
 ## MAX7030 EV Kit Bill of Materials
 
-| PART                    |   QTY | DESCRIPTION                                                 |
-|-------------------------|-------|-------------------------------------------------------------|
-| C1, C21, C22, C27       |     4 | 0.01uF 10% 50V X7R CER CAP (0603) Murata: GRM188R71H103K    |
-| C2                      |     1 | 0.1uF 10% 50V X7R Cer Cap (0603) Murata: GRM188R71C104K     |
-| C3                      |     1 | 680pF 10% 50V CER CAP (0603) MURATAGRM1885C1H681K           |
-| C4, C25, C28, C29       |     4 | 220pF 10% 50V CER CAP (0603) MURATAGRM1885C1H221K           |
-| C5, C7, C8, C17, C18    |     5 | 100pF 5% 50V CER CAP (0603) MURATAGRM1885C1H101J            |
-| C6 (315MHz)             |     1 | 2.7pF +-0.1pF 50V C0G CER CAP (0603) MURATA: GRM1885C1H2R7B |
-| C6 (433MHz)             |     1 | 1.8pF +-0.1pF 50V C0G CER CAP (0603) MURATA: GRM1885C1H1R8B |
-| C9                      |     1 | 1500pF 10% 50V X7R CER CAP (0603) Murata GRM188R71H152K     |
-| C10, C11, C12           |     3 | 0.047uF 10% 50V X7R CER CAP (0603) Murata: GRM188R71H473K   |
-| C13, C19, C20, C23, C24 |     0 | 0603 Capacitor NOT INSTALLED                                |
-| C14 (315MHz)            |     1 | 12pF 5% 50V C0G CER CAP (0603) Murata: GRM1885C1H120J       |
-| C14, C16 (433MHz)       |     2 | 6.8pF 5% 50V C0G CER CAP (0603) Murata: GRM1885C1H6R8J      |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C21, C22, C27 | 4 | 0.01uF 10% 50V X7R CER CAP (0603) Murata: GRM188R71H103K |
+| C2 | 1 | 0.1uF 10% 50V X7R Cer Cap (0603) Murata: GRM188R71C104K |
+| C3 | 1 | 680pF 10% 50V CER CAP (0603) MURATAGRM1885C1H681K |
+| C4, C25, C28, C29 | 4 | 220pF 10% 50V CER CAP (0603) MURATAGRM1885C1H221K |
+| C5, C7, C8, C17, C18 | 5 | 100pF 5% 50V CER CAP (0603) MURATAGRM1885C1H101J |
+| C6 (315MHz) | 1 | 2.7pF +-0.1pF 50V C0G CER CAP (0603) MURATA: GRM1885C1H2R7B |
+| C6 (433MHz) | 1 | 1.8pF +-0.1pF 50V C0G CER CAP (0603) MURATA: GRM1885C1H1R8B |
+| C9 | 1 | 1500pF 10% 50V X7R CER CAP (0603) Murata GRM188R71H152K |
+| C10, C11, C12 | 3 | 0.047uF 10% 50V X7R CER CAP (0603) Murata: GRM188R71H473K |
+| C13, C19, C20, C23, C24 | 0 | 0603 Capacitor NOT INSTALLED |
+| C14 (315MHz) | 1 | 12pF 5% 50V C0G CER CAP (0603) Murata: GRM1885C1H120J |
+| C14, C16 (433MHz) | 2 | 6.8pF 5% 50V C0G CER CAP (0603) Murata: GRM1885C1H6R8J |
 
 Evaluates: MAX7030
 
-| PART                |   QTY | DESCRIPTION                                             |
-|---------------------|-------|---------------------------------------------------------|
-| C15 (315MHz)        |     1 | 22pF 5% 50V C0G CER CAP (0603) Murata: GRM1885C1H220J   |
-| C15 (433MHz)        |     1 | 10pF 5% 50V C0G CER CAP (0603) Murata: GRM1885C1H100J   |
-| C16 (315MHz)        |     1 | 10pF 5% 50V C0G CER CAP (0603) Murata: GRM1885C1H100J   |
-| C26                 |     1 | 470pF 5% 50V C0G CER CAP (0603) MURATAGRM1885C1H471JA01 |
-| L1, L2 (315MHz)     |     2 | 30nH 5% (0603) Coilcraft: 0603CS-30NXJBC                |
-| L1, L2, L5 (433MHz) |     3 | 22nH 5% (0603) Coilcraft: 0603CS-22NXJBC                |
-| L3 (315MHz)         |     1 | 12nH 5% (0603) Coilcraft: 0603CS-12NXJBC                |
-| L3 (433MHz)         |     1 | 10nH 5% (0603) Coilcraft: 0603CS-10NXJBC                |
-| L4 (315MHz)         |     1 | 30nH 5% (0603) Murata: LQW18AN30NJ00                    |
-| L4 (433MHz)         |     1 | 16nH 5% (0603) Murata: LQW18AN16NJ00                    |
-| L5 (315MHz)         |     1 | 27nH 5% (0603) Coilcraft: 0603CS-27NXJBC                |
-| L6 (315MHz)         |     1 | 100nH 5% (0603) Coilcraft: 0603CS-R10XJBC               |
-| L6 (433MHz)         |     1 | 68nH 5% (0603) Coilcraft: 0603CS-R68XJBC                |
-| R1                  |     1 | 5K POTENTIOMETER BC COMPONENTS: SM4W502                 |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C15 (315MHz) | 1 | 22pF 5% 50V C0G CER CAP (0603) Murata: GRM1885C1H220J |
+| C15 (433MHz) | 1 | 10pF 5% 50V C0G CER CAP (0603) Murata: GRM1885C1H100J |
+| C16 (315MHz) | 1 | 10pF 5% 50V C0G CER CAP (0603) Murata: GRM1885C1H100J |
+| C26 | 1 | 470pF 5% 50V C0G CER CAP (0603) MURATAGRM1885C1H471JA01 |
+| L1, L2 (315MHz) | 2 | 30nH 5% (0603) Coilcraft: 0603CS-30NXJBC |
+| L1, L2, L5 (433MHz) | 3 | 22nH 5% (0603) Coilcraft: 0603CS-22NXJBC |
+| L3 (315MHz) | 1 | 12nH 5% (0603) Coilcraft: 0603CS-12NXJBC |
+| L3 (433MHz) | 1 | 10nH 5% (0603) Coilcraft: 0603CS-10NXJBC |
+| L4 (315MHz) | 1 | 30nH 5% (0603) Murata: LQW18AN30NJ00 |
+| L4 (433MHz) | 1 | 16nH 5% (0603) Murata: LQW18AN16NJ00 |
+| L5 (315MHz) | 1 | 27nH 5% (0603) Coilcraft: 0603CS-27NXJBC |
+| L6 (315MHz) | 1 | 100nH 5% (0603) Coilcraft: 0603CS-R10XJBC |
+| L6 (433MHz) | 1 | 68nH 5% (0603) Coilcraft: 0603CS-R68XJBC |
+| R1 | 1 | 5K POTENTIOMETER BC COMPONENTS: SM4W502 |
 
 │
 
 ## MAX7030 EV Kit Bill of Materials (continued)
 
-| PART                                                                |   QTY | DESCRIPTION                                                    |
-|---------------------------------------------------------------------|-------|----------------------------------------------------------------|
-| R2, R6, R7                                                          |     0 | RESISTOR (0603) NOT INSTALLED                                  |
-| R3, R4, R5                                                          |     3 | 100 KΩ RESISTOR 5% (0603) Any                                  |
-| RF IN                                                               |     1 | SMACONNECTOR TOP-MOUNT DIGI-KEY: J500-ND JOHNSON: 142-0701-201 |
-| MIXOUT                                                              |     0 | SMACONNECTOR TOP-MOUNT NOT INSTALLED                           |
-| REFIN                                                               |     0 | SMACONNECTOR TOP-MOUNT Not Installed                           |
-| JU1, JU2, JU3, JU4, JU5, JU6, JU7, JU8, JU9, JU10, JU11, JU12, JU13 |    13 | 3 PIN HEADER Digi-Key S1012-36-ND or Equivalent                |
-| JU14, JU15                                                          |     2 | 2-PIN HEADER DIGIKEY: S1012-36-ND                              |
-| J1                                                                  |     0 | 5 PIN HEADER Digi-Key S1012-36-ND or Equivalent Not Installed  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R2, R6, R7 | 0 | RESISTOR (0603) NOT INSTALLED |
+| R3, R4, R5 | 3 | 100 KΩ RESISTOR 5% (0603) Any |
+| RF IN | 1 | SMACONNECTOR TOP-MOUNT DIGI-KEY: J500-ND JOHNSON: 142-0701-201 |
+| MIXOUT | 0 | SMACONNECTOR TOP-MOUNT NOT INSTALLED |
+| REFIN | 0 | SMACONNECTOR TOP-MOUNT Not Installed |
+| JU1, JU2, JU3, JU4, JU5, JU6, JU7, JU8, JU9, JU10, JU11, JU12, JU13 | 13 | 3 PIN HEADER Digi-Key S1012-36-ND or Equivalent |
+| JU14, JU15 | 2 | 2-PIN HEADER DIGIKEY: S1012-36-ND |
+| J1 | 0 | 5 PIN HEADER Digi-Key S1012-36-ND or Equivalent Not Installed |
 
-| PART                                          |   QTY | DESCRIPTION                                                                                     |
-|-----------------------------------------------|-------|-------------------------------------------------------------------------------------------------|
-| J2                                            |     0 | 2X20 RIGHTANGLE RECEPTACLE SAMTEC SSW-120-02-S-D-RA Methode Electronics RS2R-40-G Not installed |
-| See table for Jumper Settings                 |     9 | SHUNT Digi-Key S9000-ND or Equivalent Quantity does not match                                   |
-| VDD, GND, TP5, TP6, TP7, TP9, TP10, TP11, TP8 |     9 | Test Point Mouser: 151-203 or Equivalent                                                        |
-| TP1, TP2, TP3, TP4, TP12                      |     0 | Test Point Not installed                                                                        |
-| Y1 (315MHz)                                   |     1 | Crystal 12.67917MHz Crystek 017299                                                              |
-| Y1 (433MHz)                                   |     1 | Crystal 17.63417MHz Crystek 017301                                                              |
-| Y2                                            |     1 | 10.7MHz CER FILTER Murata: SFTLA10M7FA00-B0                                                     |
-| U1                                            |     1 | MAX7030LATJ TQFN-32                                                                             |
-| U2                                            |     0 | MAX4729EXT SC70-6 Not Installed                                                                 |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| J2 | 0 | 2X20 RIGHTANGLE RECEPTACLE SAMTEC SSW-120-02-S-D-RA Methode Electronics RS2R-40-G Not installed |
+| See table for Jumper Settings | 9 | SHUNT Digi-Key S9000-ND or Equivalent Quantity does not match |
+| VDD, GND, TP5, TP6, TP7, TP9, TP10, TP11, TP8 | 9 | Test Point Mouser: 151-203 or Equivalent |
+| TP1, TP2, TP3, TP4, TP12 | 0 | Test Point Not installed |
+| Y1 (315MHz) | 1 | Crystal 12.67917MHz Crystek 017299 |
+| Y1 (433MHz) | 1 | Crystal 17.63417MHz Crystek 017301 |
+| Y2 | 1 | 10.7MHz CER FILTER Murata: SFTLA10M7FA00-B0 |
+| U1 | 1 | MAX7030LATJ TQFN-32 |
+| U2 | 0 | MAX4729EXT SC70-6 Not Installed |
 
 │
 
@@ -305,9 +305,9 @@ MAX7030 EV Kit Board Layout-Component Placement
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

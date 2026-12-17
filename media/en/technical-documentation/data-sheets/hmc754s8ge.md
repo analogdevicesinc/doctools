@@ -40,21 +40,21 @@ The  HMC754S8GE  is  a  GaAs/InGaP  HBT  Dual Channel  Gain  Block  MMIC  SMT  a
 
 ## Electrical Specifications, T A = +25° C, Vcc1 = Vcc2 = 5V, Zo = 75 Ohm  [1]
 
-| Parameter                                                                      | Parameter                                    | Min.           | Typ.           |   Max. | Units    |
-|--------------------------------------------------------------------------------|----------------------------------------------|----------------|----------------|--------|----------|
-| Gain                                                                           | 0.05 - 0.5 GHz 0.5 - 0.87 GHz 0.87 - 1.0 GHz | 13.5 12.7 12.1 | 14.7 14.2 13.4 |        | dB dB dB |
-| Gain Variation Over Temperature                                                | 0.05 - 0.87 GHz                              |                | 0.008          |        | dB/ °C   |
-| Input Return Loss                                                              | 0.05 - 0.5 GHz 0.5 - 0.87 GHz                |                | 17 10          |        | dB dB    |
-| Output Return Loss                                                             | 0.05 - 0.5 GHz 0.5 - 0.87 GHz                |                | 10 20          |        | dB dB    |
-| Reverse Isolation                                                              | 0.05 - 0.87 GHz                              |                | 23             |        | dB       |
-| Output Power for 1 dB Compression (P1dB)                                       | 0.05 - 0.87 GHz                              | 19.5           | 21             |        | dBm      |
-| Output Third Order Intercept Point (IP3) (Pout= 0 dBm per tone, 1 MHz spacing) | 0.05 - 0.87 GHz                              |                | 38             |        | dBm      |
-| Output Second Order Intercept Point (IP2)                                      | 0.05 - 0.5 GHz                               |                | 78             |        | dBm      |
-| Composite Second Order (CSO) [2]                                               | 0.05 - 0.87 GHz                              |                | -81            |        | dBc      |
-| Composite Triple Beat (CTB) [2]                                                | 0.05 - 0.87 GHz                              |                | -75            |        | dBc      |
-| Cross Modulation (XMOD) [2]                                                    | 0.05 - 0.87 GHz                              |                | -67            |        | dBc      |
-| Noise Figure                                                                   | 0.05 - 0.5 GHz 0.05 - 0.87 GHz               |                | 5.5 6.5        |        | dB dB    |
-| Supply Current (Icc1 + Icc2)                                                   | Supply Current (Icc1 + Icc2)                 | 145            | 160            |    175 | mA       |
+| Parameter | Parameter | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - |
+| Gain | 0.05 - 0.5 GHz 0.5 - 0.87 GHz 0.87 - 1.0 GHz | 13.5 12.7 12.1 | 14.7 14.2 13.4 |  | dB dB dB |
+| Gain Variation Over Temperature | 0.05 - 0.87 GHz |  | 0.008 |  | dB/ °C |
+| Input Return Loss | 0.05 - 0.5 GHz 0.5 - 0.87 GHz |  | 17 10 |  | dB dB |
+| Output Return Loss | 0.05 - 0.5 GHz 0.5 - 0.87 GHz |  | 10 20 |  | dB dB |
+| Reverse Isolation | 0.05 - 0.87 GHz |  | 23 |  | dB |
+| Output Power for 1 dB Compression (P1dB) | 0.05 - 0.87 GHz | 19.5 | 21 |  | dBm |
+| Output Third Order Intercept Point (IP3) (Pout= 0 dBm per tone, 1 MHz spacing) | 0.05 - 0.87 GHz |  | 38 |  | dBm |
+| Output Second Order Intercept Point (IP2) | 0.05 - 0.5 GHz |  | 78 |  | dBm |
+| Composite Second Order (CSO) [2] | 0.05 - 0.87 GHz |  | -81 |  | dBc |
+| Composite Triple Beat (CTB) [2] | 0.05 - 0.87 GHz |  | -75 |  | dBc |
+| Cross Modulation (XMOD) [2] | 0.05 - 0.87 GHz |  | -67 |  | dBc |
+| Noise Figure | 0.05 - 0.5 GHz 0.05 - 0.87 GHz |  | 5.5 6.5 |  | dB dB |
+| Supply Current (Icc1 + Icc2) | Supply Current (Icc1 + Icc2) | 145 | 160 | 175 | mA |
 
 For price, delivery, and to place orders: Analog Devices, Inc., One Technology Way, P.O Box 9106, Norwood, MA 02062-9106 Phone: 781-329-4700 · Order online at www.analog.com Application Support: Phone: 1-800-ANLOG-D Information  furnished  by  Analog  Devices  is  believed  to  be  accurate  and  reliable.  However,  no responsibility is assumed by Analog Devices for its use, nor for any infringements of patents or other rights of third parties that may result from its use. Specifications subject to change without notice. No license is granted by implication or otherwise under any patent or patent rights of Analog Devices. Trademarks and registered trademarks are the property of their respective owners.
 
@@ -182,13 +182,13 @@ P1dB vs. Frequency
 
 ## Package Information
 
-| Part Number        | Package Body Material                              | Lead Finish   | MSL Rating   | Package Marking [3]   |
-|--------------------|----------------------------------------------------|---------------|--------------|-----------------------|
-| HMC754S8GE         | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2]     | HMC754 XXXX           |
-| HMC754S8GETR       | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2]     | HMC754 XXXX           |
-| 124063- HMC754S8GE | Eval Board                                         |               |              |                       |
-| 124825- HMC754S8GE | Eval Board                                         |               |              |                       |
-| 126311- HMC754S8GE | Eval Board                                         |               |              |                       |
+| Part Number | Package Body Material | Lead Finish | MSL Rating | Package Marking [3] |
+| - | - | - | - | - |
+| HMC754S8GE | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2] | HMC754 XXXX |
+| HMC754S8GETR | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2] | HMC754 XXXX |
+| 124063- HMC754S8GE | Eval Board |  |  |  |
+| 124825- HMC754S8GE | Eval Board |  |  |  |
+| 126311- HMC754S8GE | Eval Board |  |  |  |
 
 v02.0421
 
@@ -200,15 +200,15 @@ v02.0421
 
 ## Absolute Maximum Ratings
 
-| Collector Bias Voltage (Vcc)                                  | +5.5 Vdc                      |
-|---------------------------------------------------------------|-------------------------------|
-| RF Input Power (RFIN)                                         | +10 dBm                       |
-| Junction Temperature                                          | 150 °C                        |
-| Continuous Pdiss (T = 85 °C) (derate 18.69 mW/°C above 85 °C) | 1.21W                         |
-| Thermal Resistance (junction to ground paddle)                | 53.5 °C/W                     |
-| Storage Temperature                                           | -65 to +150 °C                |
-| Operating Temperature                                         | -40 to +85 °C 8-Lead Standard |
-| ESD Sensitivity (HBM)                                         | Class 1C                      |
+| Collector Bias Voltage (Vcc) | +5.5 Vdc |
+| - | - |
+| RF Input Power (RFIN) | +10 dBm |
+| Junction Temperature | 150 °C |
+| Continuous Pdiss (T = 85 °C) (derate 18.69 mW/°C above 85 °C) | 1.21W |
+| Thermal Resistance (junction to ground paddle) | 53.5 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -40 to +85 °C 8-Lead Standard |
+| ESD Sensitivity (HBM) | Class 1C |
 
 <!-- image -->
 
@@ -230,12 +230,12 @@ Dimensions shown in millimeters
 
 ## Pin Descriptions
 
-| Pin Number   | Function                 | Description                                                                               | Interface Schematic   |
-|--------------|--------------------------|-------------------------------------------------------------------------------------------|-----------------------|
-| 1, 4         | RFIN1, RFIN2             | These pins are DC coupled. An off chip DC block capacitor is required.                    |                       |
-| 5, 8         | RFOUT1/VCC1, RFOUT2/VCC2 | RF Output and DC bias for the output stage.                                               |                       |
-| 2            | GND                      | These pins and package bottom must be connected to RF/ DC ground.                         |                       |
-| 3, 6, 7      | N/C                      | No connection.These pins may be connected to RF ground. Performance will not be affected. |                       |
+| Pin Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1, 4 | RFIN1, RFIN2 | These pins are DC coupled. An off chip DC block capacitor is required. |  |
+| 5, 8 | RFOUT1/VCC1, RFOUT2/VCC2 | RF Output and DC bias for the output stage. |  |
+| 2 | GND | These pins and package bottom must be connected to RF/ DC ground. |  |
+| 3, 6, 7 | N/C | No connection.These pins may be connected to RF ground. Performance will not be affected. |  |
 
 v02.0421
 
@@ -255,13 +255,13 @@ v02.0421
 
 ## Components for Selected Options
 
-| Tune Options          | Standard   | Option 1   | Option 2    |
-|-----------------------|------------|------------|-------------|
-| Evaluation PCB Number | 124063     | 126311     | 124825      |
-| T1 [1]                | ETC 1-1-13 | MABACT0039 | ETC1-1T-5TR |
-| T2 [1]                | ETC 1-1-13 | ETC 1-1-13 | ETC1-1T-5TR |
-| L1, L2                | 180 nH     | 180 nH     | 10 uH       |
-| C13                   | Open       | 1.1 pF     | Open        |
+| Tune Options | Standard | Option 1 | Option 2 |
+| - | - | - | - |
+| Evaluation PCB Number | 124063 | 126311 | 124825 |
+| T1 [1] | ETC 1-1-13 | MABACT0039 | ETC1-1T-5TR |
+| T2 [1] | ETC 1-1-13 | ETC 1-1-13 | ETC1-1T-5TR |
+| L1, L2 | 180 nH | 180 nH | 10 uH |
+| C13 | Open | 1.1 pF | Open |
 
 [1]  1:1 Transformer
 
@@ -279,19 +279,19 @@ v02.0421
 
 ## List of Materials for Evaluation PCB  [1]
 
-| Item       | Description                           |
-|------------|---------------------------------------|
-| J1, J2     | F-Connector                           |
-| J3 - J6    | DC PIN                                |
-| C1 - C6    | 1 nF Capacitor, 0402 Pkg.             |
-| C7, C8     | 4.7 µF Capacitor, Tantalum, 0603 Pkg. |
-| C9, C11    | 68 pF Capacitor, 0402 Pkg.            |
-| C10, C12   | 10 nF Capacitor, 0402 Pkg.            |
-| L1, L2 [2] | Inductor, 0603 Pkg.                   |
-| R1, R2     | 0 Ohm Resistor, 0603 Pkg.             |
-| T1, T2 [2] | 1:1 Transformer                       |
-| U1         | HMC754S8GE Amplifier                  |
-| PCB [3]    | 124061 Evaluation PCB                 |
+| Item | Description |
+| - | - |
+| J1, J2 | F-Connector |
+| J3 - J6 | DC PIN |
+| C1 - C6 | 1 nF Capacitor, 0402 Pkg. |
+| C7, C8 | 4.7 µF Capacitor, Tantalum, 0603 Pkg. |
+| C9, C11 | 68 pF Capacitor, 0402 Pkg. |
+| C10, C12 | 10 nF Capacitor, 0402 Pkg. |
+| L1, L2 [2] | Inductor, 0603 Pkg. |
+| R1, R2 | 0 Ohm Resistor, 0603 Pkg. |
+| T1, T2 [2] | 1:1 Transformer |
+| U1 | HMC754S8GE Amplifier |
+| PCB [3] | 124061 Evaluation PCB |
 
 v02.0421
 
@@ -311,20 +311,20 @@ The  circuit  board  used  in  the  final  application should  use  RF  circuit 
 
 ## List of Materials for Evaluation PCB  [1]
 
-| Item       | Description                           |
-|------------|---------------------------------------|
-| J1, J2     | F-Connector                           |
-| J3 - J6    | DC PIN                                |
-| C1 - C6    | 1 nF Capacitor, 0402 Pkg.             |
-| C7, C8     | 4.7 µF Capacitor, Tantalum, 0603 Pkg. |
-| C9, C11    | 68 pF Capacitor, 0402 Pkg.            |
-| C10, C12   | 10 nF Capacitor, 0402 Pkg.            |
-| C13        | 1.1 pF Capacitor, 0402 Pkg.           |
-| L1, L2     | 180 nH Inductor, 0603 Pkg.            |
-| R1, R2     | 0 Ohm Resistor, 0603 Pkg.             |
-| T1, T2 [2] | 1:1 Transformer                       |
-| U1         | HMC754S8GE Amplifier                  |
-| PCB [3]    | 126309 Evaluation PCB                 |
+| Item | Description |
+| - | - |
+| J1, J2 | F-Connector |
+| J3 - J6 | DC PIN |
+| C1 - C6 | 1 nF Capacitor, 0402 Pkg. |
+| C7, C8 | 4.7 µF Capacitor, Tantalum, 0603 Pkg. |
+| C9, C11 | 68 pF Capacitor, 0402 Pkg. |
+| C10, C12 | 10 nF Capacitor, 0402 Pkg. |
+| C13 | 1.1 pF Capacitor, 0402 Pkg. |
+| L1, L2 | 180 nH Inductor, 0603 Pkg. |
+| R1, R2 | 0 Ohm Resistor, 0603 Pkg. |
+| T1, T2 [2] | 1:1 Transformer |
+| U1 | HMC754S8GE Amplifier |
+| PCB [3] | 126309 Evaluation PCB |
 
 v02.0421
 

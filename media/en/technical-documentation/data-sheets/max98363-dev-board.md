@@ -157,25 +157,25 @@ The  MAX98363C/MAX98363D,  requires  the  use  of  an additional  power  supply 
 
 Table 1. Enable Jumper Configuration (J2)
 
-| HEADER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| J2       | EN to VDD        | Normal Operation |
-| J2       | EN to GND        | Shutdown         |
+| HEADER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J2 | EN to VDD | Normal Operation |
+| J2 | EN to GND | Shutdown |
 
 ## Table 2. Unique ID Jumper Configuration (J9)
 
-| HEADER   | PART NUMBER                 | SHUNT POSITION   | DESCIPTION                | DEVICE UNIQUE ID   |
-|----------|-----------------------------|------------------|---------------------------|--------------------|
-| J9       | MAX98363ADEV# MAX98363CDEV# | 5 to 3           | ADDR to GND               | 0x0                |
-| J9       | MAX98363ADEV# MAX98363CDEV# | Open             | Unconnected               | 0x1                |
-| J9       | MAX98363ADEV# MAX98363CDEV# | 5 to 1           | ADDR to VDD               | 0x2                |
-| J9       | MAX98363ADEV# MAX98363CDEV# | 5 to 4           | ADDR to VDD through 100kΩ | 0x3                |
-| J9       | MAX98363ADEV# MAX98363CDEV# | 5 to 2           | ADDR to GND through 100kΩ | 0x4                |
-| J9       | MAX98363BDEV# MAX98363DDEV# | 5 to 3           | ADDR to GND               | 0x5                |
-| J9       | MAX98363BDEV# MAX98363DDEV# | Open             | Unconnected               | 0x6                |
-| J9       | MAX98363BDEV# MAX98363DDEV# | 5 to 1           | ADDR to VDD               | 0x7                |
-| J9       | MAX98363BDEV# MAX98363DDEV# | 5 to 4           | ADDR to VDD through 100kΩ | 0x8                |
-| J9       | MAX98363BDEV# MAX98363DDEV# | 5 to 2           | ADDR to GND through 100kΩ | 0x9                |
+| HEADER | PART NUMBER | SHUNT POSITION | DESCIPTION | DEVICE UNIQUE ID |
+| - | - | - | - | - |
+| J9 | MAX98363ADEV# MAX98363CDEV# | 5 to 3 | ADDR to GND | 0x0 |
+| J9 | MAX98363ADEV# MAX98363CDEV# | Open | Unconnected | 0x1 |
+| J9 | MAX98363ADEV# MAX98363CDEV# | 5 to 1 | ADDR to VDD | 0x2 |
+| J9 | MAX98363ADEV# MAX98363CDEV# | 5 to 4 | ADDR to VDD through 100kΩ | 0x3 |
+| J9 | MAX98363ADEV# MAX98363CDEV# | 5 to 2 | ADDR to GND through 100kΩ | 0x4 |
+| J9 | MAX98363BDEV# MAX98363DDEV# | 5 to 3 | ADDR to GND | 0x5 |
+| J9 | MAX98363BDEV# MAX98363DDEV# | Open | Unconnected | 0x6 |
+| J9 | MAX98363BDEV# MAX98363DDEV# | 5 to 1 | ADDR to VDD | 0x7 |
+| J9 | MAX98363BDEV# MAX98363DDEV# | 5 to 4 | ADDR to VDD through 100kΩ | 0x8 |
+| J9 | MAX98363BDEV# MAX98363DDEV# | 5 to 2 | ADDR to GND through 100kΩ | 0x9 |
 
 ## Evaluates: MAX98363 (A/B/C/D)
 
@@ -191,9 +191,9 @@ Evaluates: MAX98363 (A/B/C/D)
 
 ## Table 3. DVDDIO Jumper Configuration-MAX98363C/MAX98363D Only (J3)
 
-| HEADER   | SHUNT POSITION                 | DESCRIPTION                                                                                                          |
-|----------|--------------------------------|----------------------------------------------------------------------------------------------------------------------|
-| J3       | Open 1.8V LDO Supply to DVDDIO | Power the device's DVDDIO using external supply. On-board 1.8V LDO U2 is used to supply MAX98363C/ MAX98363D DVDDIO. |
+| HEADER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J3 | Open 1.8V LDO Supply to DVDDIO | Power the device's DVDDIO using external supply. On-board 1.8V LDO U2 is used to supply MAX98363C/ MAX98363D DVDDIO. |
 
 ## Unique ID Address
 
@@ -213,10 +213,10 @@ The  speaker  output  of  the  MAX98363  is  routed  to the  OUTP  and  OUTN  co
 
 ## Ordering Information
 
-| PART NUMBER   | DESCRIPTION                                                               |
-|---------------|---------------------------------------------------------------------------|
-| MAX98363ADEV# | Evaluation Board, SoundWire Unique ID 0x0 to 0x4                          |
-| MAX98363BDEV# | Evaluation Board, SoundWire Unique ID 0x5 to 0x9                          |
+| PART NUMBER | DESCRIPTION |
+| - | - |
+| MAX98363ADEV# | Evaluation Board, SoundWire Unique ID 0x0 to 0x4 |
+| MAX98363BDEV# | Evaluation Board, SoundWire Unique ID 0x5 to 0x9 |
 | MAX98363CDEV# | Evaluation Board, External LDO for DVDDIO, SoundWire Unique ID 0x0 to 0x4 |
 | MAX98363DDEV# | Evaluation Board, External LDO for DVDDIO, SoundWire Unique ID 0x5 to 0x9 |
 
@@ -224,10 +224,10 @@ The  speaker  output  of  the  MAX98363  is  routed  to the  OUTP  and  OUTN  co
 
 ## Table 4. SoundWire Header (J6)
 
-| SIGNAL          |   PIN |   PIN | SIGNAL   |
-|-----------------|-------|-------|----------|
-| SoundWire Clock |     4 |     3 | GND      |
-| SoundWire Data  |     2 |     1 | GND      |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| SoundWire Clock | 4 | 3 | GND |
+| SoundWire Data | 2 | 1 | GND |
 
 The  DEV  board  is,  by  default,  assembled  to  allow  the MAX98363 output to connect directly to a speaker load without the need for filtering.
 
@@ -243,29 +243,29 @@ The  following  sections  contain  detailed  information  on  the  MAX98363A/MAX
 
 ## MAX98363A/MAX98363B WLP Development Board Bill of Materials
 
-|   # |   QUANTITY | DESIGNATOR         | DESCRIPTION                                                                                  | VALUE   | VOLTAGE   | TOLERANCE   | POWER   | DIELECTRIC   | PACKAGE   | MANUFACTURER         | MANUFACTURER PN             | MOUSER               | DigiKey          |
-|-----|------------|--------------------|----------------------------------------------------------------------------------------------|---------|-----------|-------------|---------|--------------|-----------|----------------------|-----------------------------|----------------------|------------------|
-|   1 |          1 | C3                 | Capacitor / Ceramic / 2.2µF / 10V / 10% / X5R / 0201                                         | 2.2µF   | 10V       | 10%         |         | X5R          | 201       | Murata               | GRM033R61A225KE47D          | 81-GRM033R61A225KE7D | 490-13227-1-ND   |
-|   2 |          1 | C4                 | Cap / 10µF / 10V / 10% / X5R / 0603                                                          | 10µF    | 10V       | 10%         |         | X5R          | 603       | Murata               | GRM188R61A106KE69D          | 81-GRM188R61A106KE9D | 490-10474-1-ND   |
-|   3 |          1 | C5                 | Cap / 100nF / 16V / 10% / X7R / 0402                                                         | 100nF   | 16V       | 10%         |         | X7R          | 402       | Murata               | GCM155R71C104KA55D          | 81-GCM155R71C104KA5D | 490-4759-1-ND    |
-|   4 |          1 | J1                 | Updated EVkit Daughter Card Header                                                           |         |           |             |         |              |           | Samtec               | TSW-113-08-G-T-RA           |                      |                  |
-|   5 |          1 | J2                 | Header, 3x1 Position, 0.1" Pitch                                                             |         |           |             |         |              |           | Samtec               | TSW-103-07-G-S              | 200-TSW10307GS       | SAM1029-03-ND    |
-|   6 |          4 | J5, J7, J14, J15   | Binding Post                                                                                 |         |           |             |         |              |           | Johnson              | 111-2223-001                |                      | J587-ND          |
-|   7 |          1 | J6                 | Header, 2x2 Position, 0.1" Pitch                                                             |         |           |             |         |              |           | Samtec               | TSW-102-07-G-D              | 200-TSW10207GD       | SAM1028-02-ND    |
-|   8 |          1 | J9                 | Header / 0.1" Pitch / Unshrouded / 5-pin / Breakaway / Cross Pattern                         |         |           |             |         |              |           | Molex                | 22-28-4055                  | 538-22-28-4055       | WM24204-ND       |
-|   9 |          1 | J10                | Power Barrel Connector Jack 2.10mm ID (0.083"), 5.50mm OD (0.217") Through Hole, Right Angle |         |           |             |         |              |           | MPD                  | EJ503A                      |                      | EJ503A-ND        |
-|  10 |          3 | J13, J16, J17      | Wire Loop / 20AWG / Tinned Copper / 25mm Length                                              |         |           |             |         |              |           |                      | 20TCW                       |                      | 2328-20TCW-ND    |
-|  11 |          1 | R2                 | Resistor / 30.1kΩ / 1% / 1/16W / 0402                                                        | 30.1k   |           | 1%          | 1/16W   |              | 402       | Yageo                | RC0402FR-0730K1L            | 603-RC0402FR-0730K1L | 311-30.1KLRCT-ND |
-|  12 |          2 | R3, R4             | Resistor / 0Ω / 1% / 1/16W / 0402                                                            | 0       |           | 1%          | 1/16W   |              | 402       | Yageo                | RC0402FR-070RL              | 603-RC0402FR-070RL   | 311-0.0LRCT-ND   |
-|  13 |          2 | R6, R7             | Resistor / 100kΩ / 1% / 1/16W / 0402                                                         | 100k    |           | 1%          | 1/16W   |              | 402       | Yageo                | RC0402FR-07100KL            | 603-RC0402FR-07100KL | 311-100KLRCT-ND  |
-|  14 |          4 | SC1, SC2, SC3, SC4 | Screw / 4-40 x 1/4" / Phillips / Pan Head                                                    |         |           |             |         |              |           | McMaster-Carr        | 91772A106                   |                      |                  |
-|  15 |          4 | ST1, ST2, ST3, ST4 | Standoff / 4-40 x 1/2" / Female-Female / 1/4" Hex                                            |         |           |             |         |              |           | McMaster-Carr        | 91780A164                   |                      |                  |
-|  16 |          2 | TP1, TP11          | Test Point / Compact / White                                                                 |         |           |             |         |              |           | Keystone Electronics | 5007                        | 534-5007             | 5007K-ND         |
-|  17 |          2 | TP2, TP3           | Test Point / Compact / Yellow                                                                |         |           |             |         |              |           | Keystone Electronics | 5009                        | 534-5009             | 5009K-ND         |
-|  18 |          1 | TP4                | Test Point / Compact / Orange                                                                |         |           |             |         |              |           | Keystone Electronics | 5008                        | 534-5008             | 5008K-ND         |
-|  19 |          3 | TP12, TP13, TP15   | Test Point / Multi-Purpose / Black                                                           |         |           |             |         |              |           | Keystone Electronics | 5011                        | 534-5011             | 5011K-ND         |
-|  20 |          1 | TP14               | Test Point / Multi-Purpose / Red                                                             |         |           |             |         |              |           | Keystone Electronics | 5010                        | 534-5010             | 5010K-ND         |
-|  21 |          1 | U1                 | Tiny, Cost-effective Soundwire Class-D Amplifier                                             |         |           |             |         |              | WLP9      | ADI                  | MAX98363AEWL+ MAX98363BEWL+ |                      |                  |
+| # | QUANTITY | DESIGNATOR | DESCRIPTION | VALUE | VOLTAGE | TOLERANCE | POWER | DIELECTRIC | PACKAGE | MANUFACTURER | MANUFACTURER PN | MOUSER | DigiKey |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 1 | 1 | C3 | Capacitor / Ceramic / 2.2µF / 10V / 10% / X5R / 0201 | 2.2µF | 10V | 10% |  | X5R | 201 | Murata | GRM033R61A225KE47D | 81-GRM033R61A225KE7D | 490-13227-1-ND |
+| 2 | 1 | C4 | Cap / 10µF / 10V / 10% / X5R / 0603 | 10µF | 10V | 10% |  | X5R | 603 | Murata | GRM188R61A106KE69D | 81-GRM188R61A106KE9D | 490-10474-1-ND |
+| 3 | 1 | C5 | Cap / 100nF / 16V / 10% / X7R / 0402 | 100nF | 16V | 10% |  | X7R | 402 | Murata | GCM155R71C104KA55D | 81-GCM155R71C104KA5D | 490-4759-1-ND |
+| 4 | 1 | J1 | Updated EVkit Daughter Card Header |  |  |  |  |  |  | Samtec | TSW-113-08-G-T-RA |  |  |
+| 5 | 1 | J2 | Header, 3x1 Position, 0.1" Pitch |  |  |  |  |  |  | Samtec | TSW-103-07-G-S | 200-TSW10307GS | SAM1029-03-ND |
+| 6 | 4 | J5, J7, J14, J15 | Binding Post |  |  |  |  |  |  | Johnson | 111-2223-001 |  | J587-ND |
+| 7 | 1 | J6 | Header, 2x2 Position, 0.1" Pitch |  |  |  |  |  |  | Samtec | TSW-102-07-G-D | 200-TSW10207GD | SAM1028-02-ND |
+| 8 | 1 | J9 | Header / 0.1" Pitch / Unshrouded / 5-pin / Breakaway / Cross Pattern |  |  |  |  |  |  | Molex | 22-28-4055 | 538-22-28-4055 | WM24204-ND |
+| 9 | 1 | J10 | Power Barrel Connector Jack 2.10mm ID (0.083"), 5.50mm OD (0.217") Through Hole, Right Angle |  |  |  |  |  |  | MPD | EJ503A |  | EJ503A-ND |
+| 10 | 3 | J13, J16, J17 | Wire Loop / 20AWG / Tinned Copper / 25mm Length |  |  |  |  |  |  |  | 20TCW |  | 2328-20TCW-ND |
+| 11 | 1 | R2 | Resistor / 30.1kΩ / 1% / 1/16W / 0402 | 30.1k |  | 1% | 1/16W |  | 402 | Yageo | RC0402FR-0730K1L | 603-RC0402FR-0730K1L | 311-30.1KLRCT-ND |
+| 12 | 2 | R3, R4 | Resistor / 0Ω / 1% / 1/16W / 0402 | 0 |  | 1% | 1/16W |  | 402 | Yageo | RC0402FR-070RL | 603-RC0402FR-070RL | 311-0.0LRCT-ND |
+| 13 | 2 | R6, R7 | Resistor / 100kΩ / 1% / 1/16W / 0402 | 100k |  | 1% | 1/16W |  | 402 | Yageo | RC0402FR-07100KL | 603-RC0402FR-07100KL | 311-100KLRCT-ND |
+| 14 | 4 | SC1, SC2, SC3, SC4 | Screw / 4-40 x 1/4" / Phillips / Pan Head |  |  |  |  |  |  | McMaster-Carr | 91772A106 |  |  |
+| 15 | 4 | ST1, ST2, ST3, ST4 | Standoff / 4-40 x 1/2" / Female-Female / 1/4" Hex |  |  |  |  |  |  | McMaster-Carr | 91780A164 |  |  |
+| 16 | 2 | TP1, TP11 | Test Point / Compact / White |  |  |  |  |  |  | Keystone Electronics | 5007 | 534-5007 | 5007K-ND |
+| 17 | 2 | TP2, TP3 | Test Point / Compact / Yellow |  |  |  |  |  |  | Keystone Electronics | 5009 | 534-5009 | 5009K-ND |
+| 18 | 1 | TP4 | Test Point / Compact / Orange |  |  |  |  |  |  | Keystone Electronics | 5008 | 534-5008 | 5008K-ND |
+| 19 | 3 | TP12, TP13, TP15 | Test Point / Multi-Purpose / Black |  |  |  |  |  |  | Keystone Electronics | 5011 | 534-5011 | 5011K-ND |
+| 20 | 1 | TP14 | Test Point / Multi-Purpose / Red |  |  |  |  |  |  | Keystone Electronics | 5010 | 534-5010 | 5010K-ND |
+| 21 | 1 | U1 | Tiny, Cost-effective Soundwire Class-D Amplifier |  |  |  |  |  | WLP9 | ADI | MAX98363AEWL+ MAX98363BEWL+ |  |  |
 
 ## MAX98363A/MAX98363B WLP Development Board Schematic
 
@@ -313,31 +313,31 @@ MAX98363A/MAX98363B Dev Board Component Placement Guide-Bottom Silkscreen
 
 ## MAX98363C/MAX98363D WLP Development Board Bill of Materials
 
-|   # |   QUANTITY | DESIGNATOR            | DESCRIPTION                                                                                  | VALUE   | VOLTAGE   | TOLERANCE   | POWER   | DIELECTRIC   | PACKAGE   | MANUFACTURER         | MANUFACTURER PN             | MOUSER               | DigiKey             |
-|-----|------------|-----------------------|----------------------------------------------------------------------------------------------|---------|-----------|-------------|---------|--------------|-----------|----------------------|-----------------------------|----------------------|---------------------|
-|   1 |          1 | C3                    | Capacitor / Ceramic / 100nF / 10V / 10% / X5R / 0201                                         | 100nF   | 10V       | 10%         |         | X5R          | 201       | Murata               | GRM033R61A104KE15D          | 81-GRM033R61A104KE5D | 490-5881-1-ND       |
-|   2 |          3 | C4, C11, C12          | Cap / 10µF / 10V / 10% / X5R / 0603                                                          | 10µF    | 10V       | 10%         |         | X5R          | 603       | Murata               | GRM188R61A106KE69D          | 81-GRM188R61A106KE9D | 490-10474-1-ND      |
-|   3 |          2 | C5, C13               | Cap / 100nF / 16V / 10% / X7R / 0402                                                         | 100nF   | 16V       | 10%         |         | X7R          | 402       | Murata               | GCM155R71C104KA55D          | 81-GCM155R71C104KA5D | 490-4759-1-ND       |
-|   4 |          1 | J1                    | Updated EVkit Daughter Card Header                                                           |         |           |             |         |              |           | Samtec               | TSW-113-08-G-T-RA           |                      |                     |
-|   5 |          1 | J2                    | Header, 3x1 Position, 0.1" Pitch                                                             |         |           |             |         |              |           | Samtec               | TSW-103-07-G-S              | 200-TSW10307GS       | SAM1029-03-ND       |
-|   6 |          1 | J3                    | Header, 2x1 Position, 0.1" Pitch                                                             |         |           |             |         |              |           | Samtec               | TSW-102-07-G-S              | 200-TSW10207GS       | SAM1029-02-ND       |
-|   7 |          4 | J5, J7, J14, J15      | Binding Post                                                                                 |         |           |             |         |              |           | Johnson              | 111-2223-001                |                      | J587-ND             |
-|   8 |          1 | J6                    | Header, 2x2 Position, 0.1" Pitch                                                             |         |           |             |         |              |           | Samtec               | TSW-102-07-G-D              | 200-TSW10207GD       | SAM1028-02-ND       |
-|   9 |          1 | J9                    | Header / 0.1" Pitch / Unshrouded / 5-pin / Breakaway / Cross Pattern                         |         |           |             |         |              |           | Molex                | 22-28-4055                  | 538-22-28-4055       | WM24204-ND          |
-|  10 |          1 | J10                   | Power Barrel Connector Jack 2.10mm ID (0.083"), 5.50mm OD (0.217") Through Hole, Right Angle |         |           |             |         |              |           | MPD                  | EJ503A                      |                      | EJ503A-ND           |
-|  11 |          3 | J13, J16, J17         | Wire Loop / 20AWG / Tinned Copper / 25mm Length                                              |         |           |             |         |              |           |                      | 20TCW                       |                      | 2328-20TCW-ND       |
-|  12 |          1 | R2                    | Resistor / 30.1kΩ / 1% / 1/16W / 0402                                                        | 30.1k   |           | 1%          | 1/16W   |              | 402       | Yageo                | RC0402FR-0730K1L            | 603-RC0402FR-0730K1L | 311-30.1KLRCT-ND    |
-|  13 |          3 | R3, R4, R8            | Resistor / 0Ω / 1% / 1/16W / 0402                                                            | 0       |           | 1%          | 1/16W   |              | 402       | Yageo                | RC0402FR-070RL              | 603-RC0402FR-070RL   | 311-0.0LRCT-ND      |
-|  14 |          2 | R6, R7                | Resistor / 100kΩ / 1% / 1/16W / 0402                                                         | 100k    |           | 1%          | 1/16W   |              | 402       | Yageo                | RC0402FR-07100KL            | 603-RC0402FR-07100KL | 311-100KLRCT-ND     |
-|  15 |          4 | SC1, SC2, SC3, SC4    | Screw / 4-40 x 1/4" / Phillips / Pan Head                                                    |         |           |             |         |              |           | McMaster-Carr        | 91772A106                   |                      |                     |
-|  16 |          4 | ST1, ST2, ST3, ST4    | Standoff / 4-40 x 1/2" / Female-Female / 1/4" Hex                                            |         |           |             |         |              |           | McMaster-Carr        | 91780A164                   |                      |                     |
-|  17 |          2 | TP1, TP11             | Test Point / Compact / White                                                                 |         |           |             |         |              |           | Keystone Electronics | 5007                        | 534-5007             | 5007K-ND            |
-|  18 |          2 | TP2, TP3              | Test Point / Compact / Yellow                                                                |         |           |             |         |              |           | Keystone Electronics | 5009                        | 534-5009             | 5009K-ND            |
-|  19 |          1 | TP4                   | Test Point / Multi-Purpose / Orange                                                          |         |           |             |         |              |           | Keystone Electronics | 5013                        | 534-5013             | 5013K-ND            |
-|  20 |          4 | TP5, TP12, TP13, TP15 | Test Point / Multi-Purpose / Black                                                           |         |           |             |         |              |           | Keystone Electronics | 5011                        | 534-5011             | 5011K-ND            |
-|  21 |          1 | TP14                  | Test Point / Multi-Purpose / Red                                                             |         |           |             |         |              |           | Keystone Electronics | 5010                        | 534-5010             | 5010K-ND            |
-|  22 |          1 | U1                    | Tiny, Cost-effective Soundwire Class-D Amplifier                                             |         |           |             |         |              | WLP9      | ADI                  | MAX98363CEWL+ MAX98363DEWL+ |                      |                     |
-|  23 |          1 | U2                    | Low-Dropout, 300mA Linear Regulators in SOT23 - 1.8V                                         |         | 1.8V      |             |         |              | SOT23-5   | Maxim/ADI            | MAX8887EZK18+               | 700-MAX8887EZK18T    | MAX8887EZK18+TCT-ND |
+| # | QUANTITY | DESIGNATOR | DESCRIPTION | VALUE | VOLTAGE | TOLERANCE | POWER | DIELECTRIC | PACKAGE | MANUFACTURER | MANUFACTURER PN | MOUSER | DigiKey |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 1 | 1 | C3 | Capacitor / Ceramic / 100nF / 10V / 10% / X5R / 0201 | 100nF | 10V | 10% |  | X5R | 201 | Murata | GRM033R61A104KE15D | 81-GRM033R61A104KE5D | 490-5881-1-ND |
+| 2 | 3 | C4, C11, C12 | Cap / 10µF / 10V / 10% / X5R / 0603 | 10µF | 10V | 10% |  | X5R | 603 | Murata | GRM188R61A106KE69D | 81-GRM188R61A106KE9D | 490-10474-1-ND |
+| 3 | 2 | C5, C13 | Cap / 100nF / 16V / 10% / X7R / 0402 | 100nF | 16V | 10% |  | X7R | 402 | Murata | GCM155R71C104KA55D | 81-GCM155R71C104KA5D | 490-4759-1-ND |
+| 4 | 1 | J1 | Updated EVkit Daughter Card Header |  |  |  |  |  |  | Samtec | TSW-113-08-G-T-RA |  |  |
+| 5 | 1 | J2 | Header, 3x1 Position, 0.1" Pitch |  |  |  |  |  |  | Samtec | TSW-103-07-G-S | 200-TSW10307GS | SAM1029-03-ND |
+| 6 | 1 | J3 | Header, 2x1 Position, 0.1" Pitch |  |  |  |  |  |  | Samtec | TSW-102-07-G-S | 200-TSW10207GS | SAM1029-02-ND |
+| 7 | 4 | J5, J7, J14, J15 | Binding Post |  |  |  |  |  |  | Johnson | 111-2223-001 |  | J587-ND |
+| 8 | 1 | J6 | Header, 2x2 Position, 0.1" Pitch |  |  |  |  |  |  | Samtec | TSW-102-07-G-D | 200-TSW10207GD | SAM1028-02-ND |
+| 9 | 1 | J9 | Header / 0.1" Pitch / Unshrouded / 5-pin / Breakaway / Cross Pattern |  |  |  |  |  |  | Molex | 22-28-4055 | 538-22-28-4055 | WM24204-ND |
+| 10 | 1 | J10 | Power Barrel Connector Jack 2.10mm ID (0.083"), 5.50mm OD (0.217") Through Hole, Right Angle |  |  |  |  |  |  | MPD | EJ503A |  | EJ503A-ND |
+| 11 | 3 | J13, J16, J17 | Wire Loop / 20AWG / Tinned Copper / 25mm Length |  |  |  |  |  |  |  | 20TCW |  | 2328-20TCW-ND |
+| 12 | 1 | R2 | Resistor / 30.1kΩ / 1% / 1/16W / 0402 | 30.1k |  | 1% | 1/16W |  | 402 | Yageo | RC0402FR-0730K1L | 603-RC0402FR-0730K1L | 311-30.1KLRCT-ND |
+| 13 | 3 | R3, R4, R8 | Resistor / 0Ω / 1% / 1/16W / 0402 | 0 |  | 1% | 1/16W |  | 402 | Yageo | RC0402FR-070RL | 603-RC0402FR-070RL | 311-0.0LRCT-ND |
+| 14 | 2 | R6, R7 | Resistor / 100kΩ / 1% / 1/16W / 0402 | 100k |  | 1% | 1/16W |  | 402 | Yageo | RC0402FR-07100KL | 603-RC0402FR-07100KL | 311-100KLRCT-ND |
+| 15 | 4 | SC1, SC2, SC3, SC4 | Screw / 4-40 x 1/4" / Phillips / Pan Head |  |  |  |  |  |  | McMaster-Carr | 91772A106 |  |  |
+| 16 | 4 | ST1, ST2, ST3, ST4 | Standoff / 4-40 x 1/2" / Female-Female / 1/4" Hex |  |  |  |  |  |  | McMaster-Carr | 91780A164 |  |  |
+| 17 | 2 | TP1, TP11 | Test Point / Compact / White |  |  |  |  |  |  | Keystone Electronics | 5007 | 534-5007 | 5007K-ND |
+| 18 | 2 | TP2, TP3 | Test Point / Compact / Yellow |  |  |  |  |  |  | Keystone Electronics | 5009 | 534-5009 | 5009K-ND |
+| 19 | 1 | TP4 | Test Point / Multi-Purpose / Orange |  |  |  |  |  |  | Keystone Electronics | 5013 | 534-5013 | 5013K-ND |
+| 20 | 4 | TP5, TP12, TP13, TP15 | Test Point / Multi-Purpose / Black |  |  |  |  |  |  | Keystone Electronics | 5011 | 534-5011 | 5011K-ND |
+| 21 | 1 | TP14 | Test Point / Multi-Purpose / Red |  |  |  |  |  |  | Keystone Electronics | 5010 | 534-5010 | 5010K-ND |
+| 22 | 1 | U1 | Tiny, Cost-effective Soundwire Class-D Amplifier |  |  |  |  |  | WLP9 | ADI | MAX98363CEWL+ MAX98363DEWL+ |  |  |
+| 23 | 1 | U2 | Low-Dropout, 300mA Linear Regulators in SOT23 - 1.8V |  | 1.8V |  |  |  | SOT23-5 | Maxim/ADI | MAX8887EZK18+ | 700-MAX8887EZK18T | MAX8887EZK18+TCT-ND |
 
 ## MAX98363C/MAX98363D WLP Development Board Schematic
 
@@ -383,9 +383,9 @@ MAX98363C/MAX98363D Dev Board Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/22           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/22 | Initial release | - |
 
 <!-- image -->
 

@@ -7,57 +7,57 @@ The MAX1672 EV kit is a fully assembled and tested surface-mount circuit board. 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                             |
-|----------------|-------|-----------------------------------------------------------------------------------------|
-| C1, C2         |     2 | 100µF, 16V, low-ESR tantalum capacitors AVX TPSE107M016R0100 or Sprague 593D107X0016E2W |
-| C3, C5, C6, C7 |     4 | 0.1µF ceramic capacitors                                                                |
-| C4             |     1 | 10µF, 10V tantalum capacitor Sprague 595D106X0010A2T                                    |
-| D1             |     1 | 1A, 30V Schottky diode Motorola MBRS130LT3 or International Rectifier 10BQ40            |
-| L1             |     1 | 10µH inductor Sumida CD54-100                                                           |
-| R1-R4          |     0 | Not installed                                                                           |
-| R5             |     1 | 1M Ω , 5% resistor                                                                      |
-| U1             |     1 | MAX1672EEE (QSOP-16)                                                                    |
-| JU1-JU4        |     4 | 3-pin headers                                                                           |
-| None           |     4 | Shunts                                                                                  |
-| None           |     1 | MAX1672 PC board                                                                        |
-| None           |     1 | MAX1672 data sheet                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 100µF, 16V, low-ESR tantalum capacitors AVX TPSE107M016R0100 or Sprague 593D107X0016E2W |
+| C3, C5, C6, C7 | 4 | 0.1µF ceramic capacitors |
+| C4 | 1 | 10µF, 10V tantalum capacitor Sprague 595D106X0010A2T |
+| D1 | 1 | 1A, 30V Schottky diode Motorola MBRS130LT3 or International Rectifier 10BQ40 |
+| L1 | 1 | 10µH inductor Sumida CD54-100 |
+| R1-R4 | 0 | Not installed |
+| R5 | 1 | 1M Ω , 5% resistor |
+| U1 | 1 | MAX1672EEE (QSOP-16) |
+| JU1-JU4 | 4 | 3-pin headers |
+| None | 4 | Shunts |
+| None | 1 | MAX1672 PC board |
+| None | 1 | MAX1672 data sheet |
 
 <!-- image -->
 
-| ____________________________Features ' Step-Up/Down Voltage Conversion   | Evaluates:   |
-|--------------------------------------------------------------------------|--------------|
-| ' 1.8V to 11V Input Range                                                |              |
-| ' 3.3V or 5V Selectable Output Voltage                                   |              |
-| ' Adjustable Output Voltage (1.25V to 5.5V)                              |              |
-| ' Load Disconnects from Input in Shutdown                                |              |
-| ' Up to 300mA Output Current                                             |              |
-| ' No External FETs Required                                              |              |
-| ' 0.1µA Typical IC Shutdown Current                                      |              |
-| ' Low-Battery Comparator                                                 |              |
-| ' 16-Pin QSOP Package                                                    |              |
-| (same footprint as 8-pin SO)                                             | MAX1672      |
-| ' Surface-Mount Components                                               |              |
-| ' Fully Assembled and Tested                                             |              |
+| ____________________________Features ' Step-Up/Down Voltage Conversion | Evaluates: |
+| - | - |
+| ' 1.8V to 11V Input Range |  |
+| ' 3.3V or 5V Selectable Output Voltage |  |
+| ' Adjustable Output Voltage (1.25V to 5.5V) |  |
+| ' Load Disconnects from Input in Shutdown |  |
+| ' Up to 300mA Output Current |  |
+| ' No External FETs Required |  |
+| ' 0.1µA Typical IC Shutdown Current |  |
+| ' Low-Battery Comparator |  |
+| ' 16-Pin QSOP Package |  |
+| (same footprint as 8-pin SO) | MAX1672 |
+| ' Surface-Mount Components |  |
+| ' Fully Assembled and Tested |  |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP. RANGE   | BOARD TYPE    |
-|--------------|---------------|---------------|
-| MAX1672EVKIT | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1672EVKIT | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER                | PHONE          | FAX            |
-|-------------------------|----------------|----------------|
-| AVX                     | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft               | (708) 639-6400 | (708) 639-1469 |
-| Coiltronics             | (561) 241-7876 | (561) 241-9339 |
-| Dale-Vishay             | (402) 564-3131 | (402) 563-6418 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (708) 639-6400 | (708) 639-1469 |
+| Coiltronics | (561) 241-7876 | (561) 241-9339 |
+| Dale-Vishay | (402) 564-3131 | (402) 563-6418 |
 | International Rectifier | (310) 322-3331 | (310) 322-3332 |
-| Motorola                | (602) 303-5454 | (602) 994-6430 |
-| Sprague                 | (603) 224-1961 | (603) 224-1430 |
-| Sumida                  | (708) 956-0666 | (708) 956-0702 |
-| Vishay/Vitramon         | (203) 268-6261 | (203) 452-5670 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (708) 956-0666 | (708) 956-0702 |
+| Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 
 Note: Please indicate that you are using the MAX1672 when contacting these component suppliers.
 
@@ -88,17 +88,17 @@ The 3-pin header JU1 selects the output voltage. Table 1 lists the selectable ju
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | 3/ 5 PIN         | MAX1672 OUTPUT   |
-|------------------|------------------|------------------|
-| 1 & 2            | Connected to V+  | V OUT = 3.3V     |
-| 2 & 3            | Connected to GND | V OUT = 5V       |
+| SHUNT LOCATION | 3/ 5 PIN | MAX1672 OUTPUT |
+| - | - | - |
+| 1 & 2 | Connected to V+ | V OUT = 3.3V |
+| 2 & 3 | Connected to GND | V OUT = 5V |
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | ILIM PIN         | CURRENT LIMIT   |
-|------------------|------------------|-----------------|
-| 1 & 2            | Connected to V+  | I LIM = 0.8A    |
-| 2 & 3            | Connected to GND | I LIM = 0.5A    |
+| SHUNT LOCATION | ILIM PIN | CURRENT LIMIT |
+| - | - | - |
+| 1 & 2 | Connected to V+ | I LIM = 0.8A |
+| 2 & 3 | Connected to GND | I LIM = 0.5A |
 
 ## Shutdown Mode
 
@@ -108,12 +108,12 @@ The 3-pin headers JU3 and JU4 select the shutdown mode. When ONA = 1 or ONB = 0,
 
 ## Table 3. Jumpers JU3 and JU4 Functions
 
-| ONA PIN                         | ONB PIN                         | MAX1672 OUTPUT                      |
-|---------------------------------|---------------------------------|-------------------------------------|
+| ONA PIN | ONB PIN | MAX1672 OUTPUT |
+| - | - | - |
 | Connected to GND, JU4 = 2 and 3 | Connected to GND, JU3 = 2 and 3 | MAX1672 enabled, V OUT = 3.3V or 5V |
-| Connected to GND, JU4 = 2 and 3 | Connected to V+, JU3 = 1 and 2  | Shutdown mode, V OUT = 0V           |
-| Connected to V+, JU4 = 1 and 2  | Connected to GND, JU3 = 2 and 3 | MAX1672 enabled, V OUT = 3.3V or 5V |
-| Connected to V+, JU4 = 1 and 2  | Connected to V+, JU3 = 1 and 2  | MAX1672 enabled, V OUT = 3.3V or 5V |
+| Connected to GND, JU4 = 2 and 3 | Connected to V+, JU3 = 1 and 2 | Shutdown mode, V OUT = 0V |
+| Connected to V+, JU4 = 1 and 2 | Connected to GND, JU3 = 2 and 3 | MAX1672 enabled, V OUT = 3.3V or 5V |
+| Connected to V+, JU4 = 1 and 2 | Connected to V+, JU3 = 1 and 2 | MAX1672 enabled, V OUT = 3.3V or 5V |
 
 ## Power-Good Output
 

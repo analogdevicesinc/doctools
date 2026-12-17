@@ -100,29 +100,29 @@ In  two-phase  operation,  the  combined  master/slave  8V output is up to 4A (3
 
 Evaluates: MAX17290
 
-| V SUP Pullup R10 POSITION   | EN PIN                              | EV KIT OPERATION            |
-|-----------------------------|-------------------------------------|-----------------------------|
-| Installed*                  | Connected to V SUP through R10      | Enabled                     |
-| Installed                   | Connected to GND                    | Disabled                    |
-| Removed                     | Connected to an external controller | External controller enabled |
+| V SUP Pullup R10 POSITION | EN PIN | EV KIT OPERATION |
+| - | - | - |
+| Installed* | Connected to V SUP through R10 | Enabled |
+| Installed | Connected to GND | Disabled |
+| Removed | Connected to an external controller | External controller enabled |
 
 ## Table 2. Output-Voltage Adjustment (JU1)
 
-| SHUNT POSITION   | REFIN PIN        | EV KIT OPERATION           |
-|------------------|------------------|----------------------------|
-| Installed*       | Connected to PVL | Internal 1V reference      |
-| Not Installed    | Open             | External voltage reference |
+| SHUNT POSITION | REFIN PIN | EV KIT OPERATION |
+| - | - | - |
+| Installed* | Connected to PVL | Internal 1V reference |
+| Not Installed | Open | External voltage reference |
 
 ## Component Suppliers
 
-| SUPPLIER                | WEBSITE                |
-|-------------------------|------------------------|
-| Coilcraft               | www.coilcraft.com      |
-| Fairchild Semiconductor | www.fairchildsemi.com  |
-| Murata Americas         | www.murataamericas.com |
-| ON Semiconductor        | www.onsemi.com         |
-| Panasonic Corp.         | www.panasonic.com      |
-| Vishay                  | www.vishay.com         |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft | www.coilcraft.com |
+| Fairchild Semiconductor | www.fairchildsemi.com |
+| Murata Americas | www.murataamericas.com |
+| ON Semiconductor | www.onsemi.com |
+| Panasonic Corp. | www.panasonic.com |
+| Vishay | www.vishay.com |
 
 Note: Indicate that you are using the MAX17290 when contacting these component suppliers.
 
@@ -137,8 +137,8 @@ See the following links for component information, PCB layout diagrams, and sche
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17290 EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -149,9 +149,9 @@ See the following links for component information, PCB layout diagrams, and sche
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -161,44 +161,44 @@ Maxim Integrated cannot assume responsibility for use of any circuitry other tha
 
 Evaluates: MAX17290
 
-| TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                                                  | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                                                                                                            |
-|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|-------------------------------------------------------------------------------------------|---------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| DATE: 03/23/2016                                        | DATE: 03/23/2016                                        | DATE: 03/23/2016                                        | DATE: 03/23/2016                                        | DATE: 03/23/2016                                                                          | DATE: 03/23/2016                                        | DATE: 03/23/2016                                                                                                                                    |
-| DESIGN: max17290_evkit_a                                | DESIGN: max17290_evkit_a                                | DESIGN: max17290_evkit_a                                | DESIGN: max17290_evkit_a                                | DESIGN: max17290_evkit_a                                                                  | DESIGN: max17290_evkit_a                                | DESIGN: max17290_evkit_a                                                                                                                            |
-| NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE                                   | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE                                                                                             |
-| ITEM                                                    | REF_DES                                                 | DNI/D NP                                                | QTY                                                     | MFG PART #                                                                                | MANU FACTURER VALUE                                     | DESCRIPTION                                                                                                                                         |
-| 1 C1,                                                   | C7                                                      | -                                                       |                                                         | 2 GRM32ER61C476KE15                                                                       | MURATA 47UF                                             | CAPACITOR; SMT (1210); CERAMIC CHIP; 47UF; 16V; TOL=10%; MODEL=GRM SERIES; TG= - 55 DEGC TO +85 DEGC; TC=X5R                                        |
-|                                                         | 2 C2                                                    | -                                                       |                                                         | 1 GRM188R71C683KA01                                                                       | MURATA 0.068UF                                          | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.068UF; 16V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R                                                      |
-| 3 C3                                                    |                                                         | -                                                       |                                                         | 1 GRM39C0G151J50V; GRM1885C1H151JA01                                                      | MURATA 150PF                                            | CAPACITOR; SMT (0603); CERAMIC CHIP; 150PF; 50V; TOL=5%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=C0G                                                 |
-|                                                         | 4 C4                                                    | -                                                       |                                                         | 1 EEE - 1HA470XP                                                                          | PANASONIC 47UF                                          | CAPACITOR; SMT (CASE_D8); ALUMINUM - ELECTROLYTIC; 47UF; 50V; TOL=20%; MODEL=S SERIES; TG= - 40 DEGC TO +85 DEGC                                    |
-|                                                         | 5 C5, C11                                               | -                                                       |                                                         | 2 GRM21BR71H105KA12; CL21B105KBFNNNE                                                      | MURATA; SAMSUNG ELECTRONICS 1UF                         | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R                                                          |
-|                                                         | 6 C6                                                    | -                                                       |                                                         | 1 GRM21BR71E225KA73L                                                                      | MURATA 2.2UF                                            | CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R;                                                       |
-| 7 C8                                                    |                                                         | -                                                       |                                                         | 1 C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500 - 102KNE                                 | KEMET/MURATA/VE NKEL 1000PF                             | CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 10%; X7R; - 55degC to + 125degC; +/ - 15% from - 55degC to +125degC, USE 20 - 1000p - E4 FOR NEW DESIGN |
-| 8 C12                                                   |                                                         | -                                                       |                                                         | 1 C0603C104K4RAC; GCM188R71C104KA37; C1608X7R1C104K; GRM188R71C104K; C0603X7R160 - 104KNE | KEMET/MURATA/TDK /VENKEL LTD. 0.1UF                     | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R;                                                       |
-|                                                         | 9 COMP                                                  | -                                                       |                                                         | 1 142 - 0701 - 201                                                                        | JOHNSON COMPONENTS 142 - 0701                           | 201 CONNECTOR; FEMALE THREADED; THROUGH HOLE; SMA; STRAIGHT THROUGH; 5PINS                                                                          |
-|                                                         | 10 D1                                                   | -                                                       |                                                         | 1 PMEG045V150EPD                                                                          | NXP PMEG045V15 0EPD                                     | DIODE; SCH; SMT (SOT - 1289); PIV=45V; IF=15A                                                                                                       |
-| 11 JU1                                                  |                                                         | -                                                       |                                                         | 1 PEC02SAAN                                                                               | SULLINS PEC02SAAN                                       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                           |
-| 12 L1                                                   |                                                         | -                                                       |                                                         | 1 XAL7070 - 472ME                                                                         | COILCRAFT 4.7UH                                         | INDUCTOR; SMT; SHIELDED; 4.7UH; TOL=+/ - 20%; 13.6A                                                                                                 |
+| TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials |
+| - | - | - | - | - | - | - |
+| DATE: 03/23/2016 | DATE: 03/23/2016 | DATE: 03/23/2016 | DATE: 03/23/2016 | DATE: 03/23/2016 | DATE: 03/23/2016 | DATE: 03/23/2016 |
+| DESIGN: max17290_evkit_a | DESIGN: max17290_evkit_a | DESIGN: max17290_evkit_a | DESIGN: max17290_evkit_a | DESIGN: max17290_evkit_a | DESIGN: max17290_evkit_a | DESIGN: max17290_evkit_a |
+| NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE |
+| ITEM | REF_DES | DNI/D NP | QTY | MFG PART # | MANU FACTURER VALUE | DESCRIPTION |
+| 1 C1, | C7 | - |  | 2 GRM32ER61C476KE15 | MURATA 47UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 47UF; 16V; TOL=10%; MODEL=GRM SERIES; TG= - 55 DEGC TO +85 DEGC; TC=X5R |
+|  | 2 C2 | - |  | 1 GRM188R71C683KA01 | MURATA 0.068UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.068UF; 16V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R |
+| 3 C3 |  | - |  | 1 GRM39C0G151J50V; GRM1885C1H151JA01 | MURATA 150PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 150PF; 50V; TOL=5%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=C0G |
+|  | 4 C4 | - |  | 1 EEE - 1HA470XP | PANASONIC 47UF | CAPACITOR; SMT (CASE_D8); ALUMINUM - ELECTROLYTIC; 47UF; 50V; TOL=20%; MODEL=S SERIES; TG= - 40 DEGC TO +85 DEGC |
+|  | 5 C5, C11 | - |  | 2 GRM21BR71H105KA12; CL21B105KBFNNNE | MURATA; SAMSUNG ELECTRONICS 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R |
+|  | 6 C6 | - |  | 1 GRM21BR71E225KA73L | MURATA 2.2UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R; |
+| 7 C8 |  | - |  | 1 C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500 - 102KNE | KEMET/MURATA/VE NKEL 1000PF | CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 10%; X7R; - 55degC to + 125degC; +/ - 15% from - 55degC to +125degC, USE 20 - 1000p - E4 FOR NEW DESIGN |
+| 8 C12 |  | - |  | 1 C0603C104K4RAC; GCM188R71C104KA37; C1608X7R1C104K; GRM188R71C104K; C0603X7R160 - 104KNE | KEMET/MURATA/TDK /VENKEL LTD. 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R; |
+|  | 9 COMP | - |  | 1 142 - 0701 - 201 | JOHNSON COMPONENTS 142 - 0701 | 201 CONNECTOR; FEMALE THREADED; THROUGH HOLE; SMA; STRAIGHT THROUGH; 5PINS |
+|  | 10 D1 | - |  | 1 PMEG045V150EPD | NXP PMEG045V15 0EPD | DIODE; SCH; SMT (SOT - 1289); PIV=45V; IF=15A |
+| 11 JU1 |  | - |  | 1 PEC02SAAN | SULLINS PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 12 L1 |  | - |  | 1 XAL7070 - 472ME | COILCRAFT 4.7UH | INDUCTOR; SMT; SHIELDED; 4.7UH; TOL=+/ - 20%; 13.6A |
 
-| 13 N1                                                                         | -   |                                                | 1 FDS5670                   | FAIRCHILD SEMICONDUCTOR FDS5670                    | TRAN; 60V N - CHANNEL POWERTRENCH MOSFET; NCH; NSOIC8; PD - (2.5W); I - (10A); V - (60V)                           |
-|-------------------------------------------------------------------------------|-----|------------------------------------------------|-----------------------------|----------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|
-| 14 R1                                                                         | -   | 1 ERJ - 3EKF9092                               | PANASONIC                   | 90.9K                                              | RESISTOR; 0603; 90.9K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                            |
-| 15 R2                                                                         | -   | 1 CRCW060313K0FK; ERJ - 3EKF1302V              | VISHAY DALE/PANASONIC       | 13K                                                | RESISTOR, 0603, 13KOHMS, 1%, 100PPM, 0.1W, THICK FILM                                                              |
-| 16 R3                                                                         | -   | 1 ERJ - L12KF22M                               | PANASONIC                   | 0.022 RESISTOR; 1812; 0.022 OHM; 1%; 300PPM; 0.5W; | THICK FILM                                                                                                         |
-| 17 R4                                                                         | -   | 1 CRCW06031001FK; ERJ - 3EKF1001V              | VISHAY DALE; PANASONIC      | 1K                                                 | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                  |
-| 18 R5                                                                         | -   | 1 RT0603FRE076K81L                             | YAGEO PHICOMP               | 6.81K                                              | RESISTOR; 0603; 6.81K OHM; 1%; 50PPM; 0.1W ; THIN FILM                                                             |
-| 19 R6, R10                                                                    | -   | 2 CRCW06031003FK; ERJ - 3EKF1003               | VISHAY DALE/PANASONIC       | 100K                                               | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM                                                                |
-| 20 R7                                                                         | -   | 1 RC1608F6812                                  | SAMSUNG ELECTRONICS         | 68.1K                                              | RESISTOR; 0603; 68.1K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                            |
-| 21 R9                                                                         | -   | 1 CRCW06030000ZS; MCR03EZPJ000; ERJ - 3GEY0R00 | VISHAY DALE/ROHM/PANAS ONIC | 0                                                  | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                               |
-| 22 TP_PGND, TP_VOUT, TP_VSUP, TP2_PGND                                        | -   | 4 108 - 0740 - 001                             | EMERSON NETWORK POWER       | 108 - 0740 - 001                                   | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                           |
-| 23 TP_GND                                                                     | -   | 1                                              | 5001 KEYSTONE               | N/A                                                | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 24 U1                                                                         | -   | 1 MAX17290ETCF                                 | MAXIM                       | MAX17290ETC F                                      | EVKIT PART - IC; MAX17290; PACKAGE OUTLINE: 21 - 0136; PACKAGE CODE: T1233 - 4; TQFN12 - EP                        |
-| 25 C9, C10                                                                    | DNP | 0 N/A                                          | N/A                         | OPEN                                               | PACKAGE OUTLINE 0603 NON - POLAR CAPACITOR                                                                         |
-| 26 C13                                                                        | DNP | 0 N/A                                          | N/A                         | OPEN                                               | PACKAGE OUTLINE 1210 NON - POLAR CAPACITOR                                                                         |
-| 27 EN, GND, PVL, PGND, VOUT, VSUP, PGOOD, SYNCO, PAD_GND, PAD_PGND, FSET/SYNC | DNP | 0 MAXIMPAD                                     | N/A                         | MAXIMPAD                                           | EVK KIT PARTS; MAXIM PAD; NO WIRE TO BE SOLDERED ON THE MAXIMPAD                                                   |
-| 28 R8, R11 - R13                                                              | DNP | 0 N/A                                          | N/A                         | OPEN                                               | PACKAGE OUTLINE 0603 RESISTOR                                                                                      |
-| 29 PCB                                                                        | -   | 1 MAX17290                                     | MAXIM                       | PCB                                                | PCB Board:MAX17290 EVALUATION KIT                                                                                  |
-| TOTAL                                                                         |     | 31                                             |                             |                                                    |                                                                                                                    |
+| 13 N1 | - |  | 1 FDS5670 | FAIRCHILD SEMICONDUCTOR FDS5670 | TRAN; 60V N - CHANNEL POWERTRENCH MOSFET; NCH; NSOIC8; PD - (2.5W); I - (10A); V - (60V) |
+| - | - | - | - | - | - |
+| 14 R1 | - | 1 ERJ - 3EKF9092 | PANASONIC | 90.9K | RESISTOR; 0603; 90.9K OHM; 1%; 100PPM; 0.1W; THICK FILM |
+| 15 R2 | - | 1 CRCW060313K0FK; ERJ - 3EKF1302V | VISHAY DALE/PANASONIC | 13K | RESISTOR, 0603, 13KOHMS, 1%, 100PPM, 0.1W, THICK FILM |
+| 16 R3 | - | 1 ERJ - L12KF22M | PANASONIC | 0.022 RESISTOR; 1812; 0.022 OHM; 1%; 300PPM; 0.5W; | THICK FILM |
+| 17 R4 | - | 1 CRCW06031001FK; ERJ - 3EKF1001V | VISHAY DALE; PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |
+| 18 R5 | - | 1 RT0603FRE076K81L | YAGEO PHICOMP | 6.81K | RESISTOR; 0603; 6.81K OHM; 1%; 50PPM; 0.1W ; THIN FILM |
+| 19 R6, R10 | - | 2 CRCW06031003FK; ERJ - 3EKF1003 | VISHAY DALE/PANASONIC | 100K | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM |
+| 20 R7 | - | 1 RC1608F6812 | SAMSUNG ELECTRONICS | 68.1K | RESISTOR; 0603; 68.1K OHM; 1%; 100PPM; 0.1W; THICK FILM |
+| 21 R9 | - | 1 CRCW06030000ZS; MCR03EZPJ000; ERJ - 3GEY0R00 | VISHAY DALE/ROHM/PANAS ONIC | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| 22 TP_PGND, TP_VOUT, TP_VSUP, TP2_PGND | - | 4 108 - 0740 - 001 | EMERSON NETWORK POWER | 108 - 0740 - 001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 23 TP_GND | - | 1 | 5001 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 24 U1 | - | 1 MAX17290ETCF | MAXIM | MAX17290ETC F | EVKIT PART - IC; MAX17290; PACKAGE OUTLINE: 21 - 0136; PACKAGE CODE: T1233 - 4; TQFN12 - EP |
+| 25 C9, C10 | DNP | 0 N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON - POLAR CAPACITOR |
+| 26 C13 | DNP | 0 N/A | N/A | OPEN | PACKAGE OUTLINE 1210 NON - POLAR CAPACITOR |
+| 27 EN, GND, PVL, PGND, VOUT, VSUP, PGOOD, SYNCO, PAD_GND, PAD_PGND, FSET/SYNC | DNP | 0 MAXIMPAD | N/A | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; NO WIRE TO BE SOLDERED ON THE MAXIMPAD |
+| 28 R8, R11 - R13 | DNP | 0 N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
+| 29 PCB | - | 1 MAX17290 | MAXIM | PCB | PCB Board:MAX17290 EVALUATION KIT |
+| TOTAL |  | 31 |  |  |  |
 
 Top Silkscreen
 

@@ -5,12 +5,12 @@ The MAX6496 evaluation kit (EV kit) demonstrates a highvoltage, overvoltage-prot
 
 The MAX6496 EV kit supports high-output currents of up to 5A and can run at voltages up to 72V. An onboard p-channel MOSFET provides reverse-battery protection.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 22µF ±20%, 100V aluminum electrolytic capacitors Vishay 222215369229                |
-| C3            |     1 | 0.1µF ±10%, 100V X7R ceramic capacitor (1206) TDK C3216X7R2A104K AVX 12061C104KAT2A |
-| C4            |     0 | Not installed, capacitor (1206)                                                     |
-| J1, J2, J3    |     3 | 3-pin headers                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 22µF ±20%, 100V aluminum electrolytic capacitors Vishay 222215369229 |
+| C3 | 1 | 0.1µF ±10%, 100V X7R ceramic capacitor (1206) TDK C3216X7R2A104K AVX 12061C104KAT2A |
+| C4 | 0 | Not installed, capacitor (1206) |
+| J1, J2, J3 | 3 | 3-pin headers |
 
 <!-- image -->
 
@@ -24,31 +24,31 @@ The MAX6496 EV kit supports high-output currents of up to 5A and can run at volt
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6496EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| Q1            |     1 | 100V, 23A p-channel MOSFET International Rectifier IRF9540NSPBF Fairchild FQB22P10TM_NL |
-| Q2            |     1 | 100V, 33A n-channel MOSFET International Rectifier IRF540NSPBF Fairchild FQB33N10TM_NL  |
-| R1            |     1 | 649k Ω ±1% resistor (0805)                                                              |
-| R2            |     1 | 49.9k Ω ±1% resistor (0805)                                                             |
-| R3            |     0 | Not installed, resistor (0805)                                                          |
-| U1            |     1 | MAX6496ATA+ (8-pin TDFN)                                                                |
-| -             |     1 | PCB: MAX6496 Evaluation Kit+                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1 | 1 | 100V, 23A p-channel MOSFET International Rectifier IRF9540NSPBF Fairchild FQB22P10TM_NL |
+| Q2 | 1 | 100V, 33A n-channel MOSFET International Rectifier IRF540NSPBF Fairchild FQB33N10TM_NL |
+| R1 | 1 | 649k Ω ±1% resistor (0805) |
+| R2 | 1 | 49.9k Ω ±1% resistor (0805) |
+| R3 | 0 | Not installed, resistor (0805) |
+| U1 | 1 | MAX6496ATA+ (8-pin TDFN) |
+| - | 1 | PCB: MAX6496 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX            | WEBSITE               |
-|-------------------------|--------------|----------------|-----------------------|
-| AVX Corp.               | 602-678-0384 | 602-678-0385   | www.avx.com           |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX Corp. | 602-678-0384 | 602-678-0385 | www.avx.com |
 | Fairchild Semiconductor | 888-522-5372 | Local Rep Only | www.fairchildsemi.com |
-| International Rectifier | 310-322-3331 | 310-322-3332   | www.irf.com           |
-| TDK Corp.               | 847-390-4373 | 847-390-4428   | www.component.tdk.com |
-| Vishay                  | 402-563-6866 | 402-563-6296   | www.vishay.com        |
+| International Rectifier | 310-322-3331 | 310-322-3332 | www.irf.com |
+| TDK Corp. | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| Vishay | 402-563-6866 | 402-563-6296 | www.vishay.com |
 
 Note: Indicate that you are using the MAX6496 when contacting these component suppliers.
 
@@ -83,12 +83,12 @@ The MAX6496 EV kit has two positive power-supply inputs, IN1 and IN2. Input IN2 
 
 ## Table 1. Jumper Settings (J1, J2, and J3)
 
-| JUMPER   | SHUNT POSITION AND FUNCTION   | SHUNT POSITION AND FUNCTION   |
-|----------|-------------------------------|-------------------------------|
-|          | 1-2                           | 2-3                           |
-| J1       | U1 enabled*                   | U1 disabled                   |
-| J2       | Q1 gate drive enabled*        | Q1 gate drive disabled        |
-| J3       | Overvoltage-limiter mode      | Overvoltage mode*             |
+| JUMPER | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION |
+| - | - | - |
+|  | 1-2 | 2-3 |
+| J1 | U1 enabled* | U1 disabled |
+| J2 | Q1 gate drive enabled* | Q1 gate drive disabled |
+| J3 | Overvoltage-limiter mode | Overvoltage mode* |
 
 ## Overvoltage Mode
 

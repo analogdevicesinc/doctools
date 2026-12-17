@@ -35,15 +35,15 @@ VIL = 0.8V
 
 *EP = Exposed pad.
 
-| PART        | TEMP RANGE     | PIN-PACKAGE     |
-|-------------|----------------|-----------------|
-| MAX312L CUE | 0°C to +70°C   | 16 TSSOP        |
-| MAX312LCSE  | 0°C to +70°C   | 16 Narrow SO    |
-| MAX312LCPE  | 0°C to +70°C   | 16 Plastic DIP  |
-| MAX312LEUE  | -40°C to +85°C | 16 TSSOP        |
-| MAX312LESE  | -40°C to +85°C | 16 Narrow SO    |
-| MAX312LEPE  | -40°C to +85°C | 16 Plastic DIP  |
-| MAX312LETP  | -40°C to +85°C | 20 Thin QFN-EP* |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX312L CUE | 0°C to +70°C | 16 TSSOP |
+| MAX312LCSE | 0°C to +70°C | 16 Narrow SO |
+| MAX312LCPE | 0°C to +70°C | 16 Plastic DIP |
+| MAX312LEUE | -40°C to +85°C | 16 TSSOP |
+| MAX312LESE | -40°C to +85°C | 16 Narrow SO |
+| MAX312LEPE | -40°C to +85°C | 16 Plastic DIP |
+| MAX312LETP | -40°C to +85°C | 20 Thin QFN-EP* |
 
 Ordering Information continued at end of data sheet.
 
@@ -59,27 +59,27 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| (Voltages Referenced to GND)                                                                    |
-|-------------------------------------------------------------------------------------------------|
-| V+...........................................................................-0.3V to +44V      |
-| V- ............................................................................+0.3V to -44V    |
-| V+ to V-...................................................................-0.3V to +44V        |
-| V IN_ to V- ................................................................-0.3V to +44V       |
-| All Other Pins (Note 1)..........................(V- - 0.3V) to (V+ + 0.3V)                     |
-| Continuous Current (COM_, NO_, NC_) ........................±100mA                              |
+| (Voltages Referenced to GND) |
+| - |
+| V+...........................................................................-0.3V to +44V |
+| V- ............................................................................+0.3V to -44V |
+| V+ to V-...................................................................-0.3V to +44V |
+| V IN_ to V- ................................................................-0.3V to +44V |
+| All Other Pins (Note 1)..........................(V- - 0.3V) to (V+ + 0.3V) |
+| Continuous Current (COM_, NO_, NC_) ........................±100mA |
 | Peak Current (COM_, NO_, NC_) (pulsed at 1ms, 10% duty cycle max)........................±300mA |
 
-| Continuous Power Dissipation (T A = +70°C)                                                               |
-|----------------------------------------------------------------------------------------------------------|
-| TSSOP (derate 6.7mW/°C above +70°C) ...................457mW                                             |
-| Narrow SO (derate 8.70mW/°C above +70°C) ...........696mW                                                |
-| Plastic DIP (derate 10.53mW/°C above +70°C) .........842mW                                               |
-| Thin QFN (derate 21.3mW/°C above +70°C).........1702.1mW                                                 |
+| Continuous Power Dissipation (T A = +70°C) |
+| - |
+| TSSOP (derate 6.7mW/°C above +70°C) ...................457mW |
+| Narrow SO (derate 8.70mW/°C above +70°C) ...........696mW |
+| Plastic DIP (derate 10.53mW/°C above +70°C) .........842mW |
+| Thin QFN (derate 21.3mW/°C above +70°C).........1702.1mW |
 | Operating Temperature Ranges MAX31_LC_E.....................................................0°C to +70°C |
-| MAX31_LE_E ..................................................-40°C to +85°C                              |
-| Storage Temperature Range ............................-65°C to +150°C                                    |
-| Junction Temperature......................................................+150°C                         |
-| Lead Temperature (soldering, 10s) .................................+300°C                                |
+| MAX31_LE_E ..................................................-40°C to +85°C |
+| Storage Temperature Range ............................-65°C to +150°C |
+| Junction Temperature......................................................+150°C |
+| Lead Temperature (soldering, 10s) .................................+300°C |
 
 Note 1: Signals on COM\_, NO\_, or NC\_ exceeding V+ or V- are clamped by internal diodes. Limit forward-diode current to maximum current rating.
 
@@ -89,29 +89,29 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = +15V, V- = -15V, GND = 0, VIH = 2.0V, VIL = 0.8V, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25°C.) (Notes 2, 3)
 
-| PARAMETER                                           | SYMBOL                 | CONDITIONS                                     | T A            | MIN           | TYP           | MAX           | UNITS         |
-|-----------------------------------------------------|------------------------|------------------------------------------------|----------------|---------------|---------------|---------------|---------------|
-| ANALOG SWITCH                                       | ANALOG SWITCH          | ANALOG SWITCH                                  | ANALOG SWITCH  | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH |
-| Analog Signal Range                                 | V COM _, V NO _, V NC_ |                                                |                | V-            |               | V+            | V             |
-| On-Resistance                                       | R ON                   | I COM_ = 10mA, V NO_ or V NC_ = ±10V           | +25°C          |               | 6.5           | 10            | Ω             |
-| On-Resistance                                       | R ON                   | I COM_ = 10mA, V NO_ or V NC_ = ±10V           | T MIN to T MAX |               |               | 15            | Ω             |
-| On-Resistance Match Between Channels (Note 4)       | ∆ R ON                 | I COM_ = 10mA, V NO_ or V NC_ = ±10V           | +25°C          |               | 0.3           | 1.5           | Ω             |
-| On-Resistance Match Between Channels (Note 4)       | ∆ R ON                 | I COM_ = 10mA, V NO_ or V NC_ = ±10V           | T MIN to T MAX |               |               | 3             | Ω             |
-| On-Resistance Flatness (Note 5)                     | R FLAT(ON)             | I COM_ = 10mA, V NO_ or V NC_ = -5V, 0, 5V     | +25°C          |               | 0.2           | 2             | Ω             |
-| On-Resistance Flatness (Note 5)                     | R FLAT(ON)             | I COM_ = 10mA, V NO_ or V NC_ = -5V, 0, 5V     | T MIN to T MAX |               |               | 4             | Ω             |
-| Off-Leakage Current (NO_ or NC_) (Note 6)           | I NO I NC              | V COM_ = +10V, V NO_ or V NC_ = ± 10V          | +25°C          | -0.5          | -0.02         | 0.5           | nA            |
-| Off-Leakage Current (NO_ or NC_) (Note 6)           | I NO I NC              | V COM_ = +10V, V NO_ or V NC_ = ± 10V          | T MIN to T MAX | -2.5          |               | 2.5           | nA            |
-| COM Off-Leakage Current (Note 6)                    | I COM(OFF)             | V COM_ = ±10V, V NO_ or V NC_ = +10V           | +25°C          | -0.5          | -0.02         | 0.5           | nA            |
-| COM Off-Leakage Current (Note 6)                    | I COM(OFF)             | V COM_ = ±10V, V NO_ or V NC_ = +10V           | T MIN to T MAX | -2.5          |               | 2.5           | nA            |
-| COM On-Leakage Current (Note 6)                     | I COM(ON)              | V NO_ or V NC_ = ±10V, V COM_ = ±10V           | +25°C          | -1            | -0.04         | 1             | nA            |
-| COM On-Leakage Current (Note 6)                     | I COM(ON)              | V NO_ or V NC_ = ±10V, V COM_ = ±10V           | T MIN to T MAX | -5            |               | 5             | nA            |
-| DYNAMIC                                             | DYNAMIC                | DYNAMIC                                        | DYNAMIC        | DYNAMIC       | DYNAMIC       | DYNAMIC       | DYNAMIC       |
-| Turn-On Time                                        | t ON                   | V COM_ = ±10V, R L = 300 Ω CL = 35pF, Figure 1 | +25°C          |               | 115           | 225           | ns            |
-| Turn-On Time                                        | t ON                   | V COM_ = ±10V, R L = 300 Ω CL = 35pF, Figure 1 | T MIN to T MAX |               |               | 275           | ns            |
-| Turn-Off Time                                       | t OFF                  | V COM_ = ±10V, R L = 300 Ω CL = 35pF, Figure 1 | +25°C          |               | 100           | 185           | ns            |
-| Turn-Off Time                                       | t OFF                  | V COM_ = ±10V, R L = 300 Ω CL = 35pF, Figure 1 | T MIN to T MAX |               |               | 235           | ns            |
-| Break-Before-Make Time Delay (MAX314L only, Note 7) | t D                    | R L = 300 Ω , CL = 35pF, Figure 2              | +25°C          | 1             | 10            |               | ns            |
-| Charge Injection (Note 7)                           | Q                      | V GEN = 0, R GEN = 0, CL = 1.0nF, Figure 3     | +25°C          | -30           | 20            | 30            | pC            |
+| PARAMETER | SYMBOL | CONDITIONS | T A | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH |
+| Analog Signal Range | V COM _, V NO _, V NC_ |  |  | V- |  | V+ | V |
+| On-Resistance | R ON | I COM_ = 10mA, V NO_ or V NC_ = ±10V | +25°C |  | 6.5 | 10 | Ω |
+| On-Resistance | R ON | I COM_ = 10mA, V NO_ or V NC_ = ±10V | T MIN to T MAX |  |  | 15 | Ω |
+| On-Resistance Match Between Channels (Note 4) | ∆ R ON | I COM_ = 10mA, V NO_ or V NC_ = ±10V | +25°C |  | 0.3 | 1.5 | Ω |
+| On-Resistance Match Between Channels (Note 4) | ∆ R ON | I COM_ = 10mA, V NO_ or V NC_ = ±10V | T MIN to T MAX |  |  | 3 | Ω |
+| On-Resistance Flatness (Note 5) | R FLAT(ON) | I COM_ = 10mA, V NO_ or V NC_ = -5V, 0, 5V | +25°C |  | 0.2 | 2 | Ω |
+| On-Resistance Flatness (Note 5) | R FLAT(ON) | I COM_ = 10mA, V NO_ or V NC_ = -5V, 0, 5V | T MIN to T MAX |  |  | 4 | Ω |
+| Off-Leakage Current (NO_ or NC_) (Note 6) | I NO I NC | V COM_ = +10V, V NO_ or V NC_ = ± 10V | +25°C | -0.5 | -0.02 | 0.5 | nA |
+| Off-Leakage Current (NO_ or NC_) (Note 6) | I NO I NC | V COM_ = +10V, V NO_ or V NC_ = ± 10V | T MIN to T MAX | -2.5 |  | 2.5 | nA |
+| COM Off-Leakage Current (Note 6) | I COM(OFF) | V COM_ = ±10V, V NO_ or V NC_ = +10V | +25°C | -0.5 | -0.02 | 0.5 | nA |
+| COM Off-Leakage Current (Note 6) | I COM(OFF) | V COM_ = ±10V, V NO_ or V NC_ = +10V | T MIN to T MAX | -2.5 |  | 2.5 | nA |
+| COM On-Leakage Current (Note 6) | I COM(ON) | V NO_ or V NC_ = ±10V, V COM_ = ±10V | +25°C | -1 | -0.04 | 1 | nA |
+| COM On-Leakage Current (Note 6) | I COM(ON) | V NO_ or V NC_ = ±10V, V COM_ = ±10V | T MIN to T MAX | -5 |  | 5 | nA |
+| DYNAMIC | DYNAMIC | DYNAMIC | DYNAMIC | DYNAMIC | DYNAMIC | DYNAMIC | DYNAMIC |
+| Turn-On Time | t ON | V COM_ = ±10V, R L = 300 Ω CL = 35pF, Figure 1 | +25°C |  | 115 | 225 | ns |
+| Turn-On Time | t ON | V COM_ = ±10V, R L = 300 Ω CL = 35pF, Figure 1 | T MIN to T MAX |  |  | 275 | ns |
+| Turn-Off Time | t OFF | V COM_ = ±10V, R L = 300 Ω CL = 35pF, Figure 1 | +25°C |  | 100 | 185 | ns |
+| Turn-Off Time | t OFF | V COM_ = ±10V, R L = 300 Ω CL = 35pF, Figure 1 | T MIN to T MAX |  |  | 235 | ns |
+| Break-Before-Make Time Delay (MAX314L only, Note 7) | t D | R L = 300 Ω , CL = 35pF, Figure 2 | +25°C | 1 | 10 |  | ns |
+| Charge Injection (Note 7) | Q | V GEN = 0, R GEN = 0, CL = 1.0nF, Figure 3 | +25°C | -30 | 20 | 30 | pC |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -123,41 +123,41 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = +15V, V- = -15V, GND = 0, VIH = 2.0V, VIL = 0.8V, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25°C.) (Notes 2, 3)
 
-| PARAMETER                           | SYMBOL      | CONDITIONS                                | T A            | MIN   |   TYP | MAX   | UNITS   |
-|-------------------------------------|-------------|-------------------------------------------|----------------|-------|-------|-------|---------|
-| Off-Isolation (Note 8)              | V ISO       | f = 1MHz, R L = 50 Ω , CL = 5pF, Figure 4 | +25°C          |       |   -75 |       | dB      |
-| Crosstalk (Note 9)                  | V CT        | f = 1MHz, R L = 50 Ω , CL = 5pF, Figure 5 | +25°C          |       |   -85 |       | dB      |
-| NC_ or NO_ Off-Capacitance          | COFF        | f = 1MHz, Figure 6                        | +25°C          |       |    15 |       | pF      |
-| COM_ Off-Capacitance                | CCOM_ (OFF) | f = 1MHz, Figure 6                        | +25°C          |       |    15 |       | pF      |
-| On-Capacitance                      | CON         | f = 1MHz, Figure 6                        | +25°C          |       |    47 |       | pF      |
-| LOGIC INPUT                         |             |                                           |                |       |       |       |         |
-| Input Logic High                    | V IH        |                                           |                | 2.0   |       |       | V       |
-| Input Logic Low                     | V IL        |                                           |                |       |       | 0.8   | V       |
-| Input Current with Input Logic High | I INH       | IN_ = 2.0V                                |                | -0.5  | 0.005 | 0.5   | µA      |
-| Input Current with Input Logic Low  | I INL       | IN_ = 0.8V                                |                | -0.5  | 0.005 | 0.5   | µA      |
-| POWER SUPPLY                        |             |                                           |                |       |       |       |         |
-| Power-Supply Range                  | V+, V-      |                                           |                | ±4.5  |       | ±20.0 | V       |
-| Positive Supply Current             | I+          | V+ = +16.5V, V- = -16.5V,                 | +25°C          |       |  0.01 | 1     | µA      |
-| Positive Supply Current             |             | V IN = 0 or V+                            | T MIN to T MAX |       |       | 5     |         |
-| Positive Supply Current             |             | V+ = +16.5V, V- = -16.5V,                 | +25°C          |       |   130 | 200   |         |
-| Positive Supply Current             |             | V IN = 5V                                 | T MIN to T MAX |       |       | 300   |         |
-| Negative Supply Current             | I-          | V+ = +16.5V, V- = -16.5V,                 | +25°C          |       |       | 1     | µA      |
-| Negative Supply Current             |             | V IN = 0 or 5V                            | T MIN to T MAX |       |       | 5     |         |
-| Ground Current                      |             | V+ = +16.5V, V- = -16.5V,                 | +25°C          |       |  0.01 | 1     | µA      |
-| Ground Current                      |             | V IN = 0 or V+                            | T MIN to T MAX |       |       | 5     |         |
-| Ground Current                      | I GND       | V+ = +16.5V, V- = -16.5V,                 | +25°C          |       |   130 | 200   |         |
-| Ground Current                      |             | V IN = 5V                                 | T MIN to T MAX |       |       | 300   |         |
+| PARAMETER | SYMBOL | CONDITIONS | T A | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Off-Isolation (Note 8) | V ISO | f = 1MHz, R L = 50 Ω , CL = 5pF, Figure 4 | +25°C |  | -75 |  | dB |
+| Crosstalk (Note 9) | V CT | f = 1MHz, R L = 50 Ω , CL = 5pF, Figure 5 | +25°C |  | -85 |  | dB |
+| NC_ or NO_ Off-Capacitance | COFF | f = 1MHz, Figure 6 | +25°C |  | 15 |  | pF |
+| COM_ Off-Capacitance | CCOM_ (OFF) | f = 1MHz, Figure 6 | +25°C |  | 15 |  | pF |
+| On-Capacitance | CON | f = 1MHz, Figure 6 | +25°C |  | 47 |  | pF |
+| LOGIC INPUT |  |  |  |  |  |  |  |
+| Input Logic High | V IH |  |  | 2.0 |  |  | V |
+| Input Logic Low | V IL |  |  |  |  | 0.8 | V |
+| Input Current with Input Logic High | I INH | IN_ = 2.0V |  | -0.5 | 0.005 | 0.5 | µA |
+| Input Current with Input Logic Low | I INL | IN_ = 0.8V |  | -0.5 | 0.005 | 0.5 | µA |
+| POWER SUPPLY |  |  |  |  |  |  |  |
+| Power-Supply Range | V+, V- |  |  | ±4.5 |  | ±20.0 | V |
+| Positive Supply Current | I+ | V+ = +16.5V, V- = -16.5V, | +25°C |  | 0.01 | 1 | µA |
+| Positive Supply Current |  | V IN = 0 or V+ | T MIN to T MAX |  |  | 5 |  |
+| Positive Supply Current |  | V+ = +16.5V, V- = -16.5V, | +25°C |  | 130 | 200 |  |
+| Positive Supply Current |  | V IN = 5V | T MIN to T MAX |  |  | 300 |  |
+| Negative Supply Current | I- | V+ = +16.5V, V- = -16.5V, | +25°C |  |  | 1 | µA |
+| Negative Supply Current |  | V IN = 0 or 5V | T MIN to T MAX |  |  | 5 |  |
+| Ground Current |  | V+ = +16.5V, V- = -16.5V, | +25°C |  | 0.01 | 1 | µA |
+| Ground Current |  | V IN = 0 or V+ | T MIN to T MAX |  |  | 5 |  |
+| Ground Current | I GND | V+ = +16.5V, V- = -16.5V, | +25°C |  | 130 | 200 |  |
+| Ground Current |  | V IN = 5V | T MIN to T MAX |  |  | 300 |  |
 
 ## ELECTRICAL CHARACTERISTICS-Single Supply
 
 (V+ = +12V, V- = 0, GND = 0, VIH = 2.0V, VIL = 0.8V, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25°C.) (Notes 2, 3)
 
-| PARAMETER           | SYMBOL                 | CONDITIONS                           | T A            | MIN           | TYP           | MAX           | UNITS         |
-|---------------------|------------------------|--------------------------------------|----------------|---------------|---------------|---------------|---------------|
-| ANALOG SWITCH       | ANALOG SWITCH          | ANALOG SWITCH                        | ANALOG SWITCH  | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH |
-| Analog Signal Range | V COM _, V NO _, V NC_ |                                      |                | 0             |               | V+            | V             |
-| On-Resistance       | R ON                   | I COM_ = 10mA, V NC_ or V NO_ = +10V | +25°C          | 12.5          |               | 25            | Ω             |
-| On-Resistance       | R ON                   | I COM_ = 10mA, V NC_ or V NO_ = +10V | T MIN to T MAX |               |               | 35            | Ω             |
+| PARAMETER | SYMBOL | CONDITIONS | T A | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH |
+| Analog Signal Range | V COM _, V NO _, V NC_ |  |  | 0 |  | V+ | V |
+| On-Resistance | R ON | I COM_ = 10mA, V NC_ or V NO_ = +10V | +25°C | 12.5 |  | 25 | Ω |
+| On-Resistance | R ON | I COM_ = 10mA, V NC_ or V NO_ = +10V | T MIN to T MAX |  |  | 35 | Ω |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -167,30 +167,30 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = +12V, V- = 0, GND = 0, VIH = 2.0V, VIL = 0.8V, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25°C.) (Notes 2, 3)
 
-| PARAMETER                                           | SYMBOL       | CONDITIONS                                     | T A            | MIN          | TYP          | MAX          | UNITS        |
-|-----------------------------------------------------|--------------|------------------------------------------------|----------------|--------------|--------------|--------------|--------------|
-| On-Resistance Match Between Channels (Note 4)       | ∆ R ON       | I COM_ = 10mA, V NO_ or V NC_ = +10V           | +25°C          |              | 0.3          | 2            | Ω            |
-| On-Resistance Match Between Channels (Note 4)       | ∆ R ON       | I COM_ = 10mA, V NO_ or V NC_ = +10V           | T MIN to T MAX |              |              | 2.5          | Ω            |
-| On-Resistance Flatness (Note 5)                     | R FLAT(ON)   | I COM_ = 10mA, V NO_ or V NC_ = +2V, +6V, +10V | +25°C          |              | 1.7          | 3.5          | Ω            |
-| On-Resistance Flatness (Note 5)                     | R FLAT(ON)   | I COM_ = 10mA, V NO_ or V NC_ = +2V, +6V, +10V | T MIN to T MAX |              |              | 4.5          | Ω            |
-| DYNAMIC                                             | DYNAMIC      | DYNAMIC                                        | DYNAMIC        | DYNAMIC      | DYNAMIC      | DYNAMIC      | DYNAMIC      |
-| Turn-On Time                                        | t ON         | V COM_ = 8V, R L = 300 Ω , CL = 35pF, Figure 1 | +25°C          |              | 165          | 325          | ns           |
-| Turn-On Time                                        | t ON         | V COM_ = 8V, R L = 300 Ω , CL = 35pF, Figure 1 | T MIN to T MAX |              |              | 425          | ns           |
-| Turn-Off Time                                       | t OFF        | V COM_ = 8V, R L = 300 Ω , CL = 35pF, Figure 1 | +25°C          |              | 117          | 175          | ns           |
-| Turn-Off Time                                       | t OFF        | V COM_ = 8V, R L = 300 Ω , CL = 35pF, Figure 1 | T MIN to T MAX |              |              | 225          | ns           |
-| Break-Before-Make Time Delay (MAX314L only, Note 7) | t D          | R L = 300 Ω , CL = 35pF, Figure 2              | +25°C          | 1            | 5            |              | ns           |
-| Charge Injection                                    | Q            | Figure 3, CL = 1.0nF, V GEN = 0, R GEN = 0     | +25°C          |              | -10          |              | pC           |
-| LOGIC INPUT                                         | LOGIC INPUT  | LOGIC INPUT                                    | LOGIC INPUT    | LOGIC INPUT  | LOGIC INPUT  | LOGIC INPUT  | LOGIC INPUT  |
-| Input Logic High                                    | V IH         |                                                |                | 2.0          |              |              | V            |
-| Input Logic Low                                     | V IL         |                                                |                |              |              | 0.8          | V            |
-| Input Current with Input Logic High                 | I INH        | IN_ = 2.0V                                     |                | -0.5         | 0.005        | 0.5          | µA           |
-| Input Current with Input Logic Low                  | I INL        | IN_ = 0.8V                                     |                | -0.5         | 0.005        | 0.5          | µA           |
-| POWER SUPPLY                                        | POWER SUPPLY | POWER SUPPLY                                   | POWER SUPPLY   | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY |
-| Power-Supply Range                                  | V+           |                                                |                | +4.5         |              | +36          | V            |
-| Positive Supply Current                             | I+           | V+ = +13.2V, V IN = 0 or V+                    | +25°C          |              | 0.01         | 1            | µA           |
-| Positive Supply Current                             | I+           | V+ = +13.2V, V IN = 0 or V+                    | T MIN to T MAX |              |              | 5            | µA           |
-| Positive Supply Current                             | I+           | V+ = +13.2V, V IN = 5V                         | +25°C          |              | 25           | 125          | µA           |
-| Positive Supply Current                             | I+           | V+ = +13.2V, V IN = 5V                         | T MIN to T MAX |              |              | 175          | µA           |
+| PARAMETER | SYMBOL | CONDITIONS | T A | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| On-Resistance Match Between Channels (Note 4) | ∆ R ON | I COM_ = 10mA, V NO_ or V NC_ = +10V | +25°C |  | 0.3 | 2 | Ω |
+| On-Resistance Match Between Channels (Note 4) | ∆ R ON | I COM_ = 10mA, V NO_ or V NC_ = +10V | T MIN to T MAX |  |  | 2.5 | Ω |
+| On-Resistance Flatness (Note 5) | R FLAT(ON) | I COM_ = 10mA, V NO_ or V NC_ = +2V, +6V, +10V | +25°C |  | 1.7 | 3.5 | Ω |
+| On-Resistance Flatness (Note 5) | R FLAT(ON) | I COM_ = 10mA, V NO_ or V NC_ = +2V, +6V, +10V | T MIN to T MAX |  |  | 4.5 | Ω |
+| DYNAMIC | DYNAMIC | DYNAMIC | DYNAMIC | DYNAMIC | DYNAMIC | DYNAMIC | DYNAMIC |
+| Turn-On Time | t ON | V COM_ = 8V, R L = 300 Ω , CL = 35pF, Figure 1 | +25°C |  | 165 | 325 | ns |
+| Turn-On Time | t ON | V COM_ = 8V, R L = 300 Ω , CL = 35pF, Figure 1 | T MIN to T MAX |  |  | 425 | ns |
+| Turn-Off Time | t OFF | V COM_ = 8V, R L = 300 Ω , CL = 35pF, Figure 1 | +25°C |  | 117 | 175 | ns |
+| Turn-Off Time | t OFF | V COM_ = 8V, R L = 300 Ω , CL = 35pF, Figure 1 | T MIN to T MAX |  |  | 225 | ns |
+| Break-Before-Make Time Delay (MAX314L only, Note 7) | t D | R L = 300 Ω , CL = 35pF, Figure 2 | +25°C | 1 | 5 |  | ns |
+| Charge Injection | Q | Figure 3, CL = 1.0nF, V GEN = 0, R GEN = 0 | +25°C |  | -10 |  | pC |
+| LOGIC INPUT | LOGIC INPUT | LOGIC INPUT | LOGIC INPUT | LOGIC INPUT | LOGIC INPUT | LOGIC INPUT | LOGIC INPUT |
+| Input Logic High | V IH |  |  | 2.0 |  |  | V |
+| Input Logic Low | V IL |  |  |  |  | 0.8 | V |
+| Input Current with Input Logic High | I INH | IN_ = 2.0V |  | -0.5 | 0.005 | 0.5 | µA |
+| Input Current with Input Logic Low | I INL | IN_ = 0.8V |  | -0.5 | 0.005 | 0.5 | µA |
+| POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY |
+| Power-Supply Range | V+ |  |  | +4.5 |  | +36 | V |
+| Positive Supply Current | I+ | V+ = +13.2V, V IN = 0 or V+ | +25°C |  | 0.01 | 1 | µA |
+| Positive Supply Current | I+ | V+ = +13.2V, V IN = 0 or V+ | T MIN to T MAX |  |  | 5 | µA |
+| Positive Supply Current | I+ | V+ = +13.2V, V IN = 5V | +25°C |  | 25 | 125 | µA |
+| Positive Supply Current | I+ | V+ = +13.2V, V IN = 5V | T MIN to T MAX |  |  | 175 | µA |
 
 Note 6: Leakage parameters are 100% tested at maximum-rated hot temperature and guaranteed by correlation at +25°C.
 
@@ -224,38 +224,38 @@ Note 9: Between any two switches.
 
 ## Pin Descriptions
 
-| PIN (TSSOP, SO, DIP)   | PIN (TSSOP, SO, DIP)   | PIN (TSSOP, SO, DIP)   | NAME                   | FUNCTION                                                                      |
-|------------------------|------------------------|------------------------|------------------------|-------------------------------------------------------------------------------|
-| MAX312L                | MAX313L                | MAX314L                | NAME                   | FUNCTION                                                                      |
-| 1, 8, 9, 16            | 1, 8, 9, 16            | 1, 8, 9, 16            | IN1, IN4, IN3, IN2     | Logic Inputs                                                                  |
-| 2, 7, 10, 15           | 2, 7, 10, 15           | 2, 7, 10, 15           | COM1, COM4, COM3, COM2 | Analog Signal Common Terminals                                                |
-| 3, 6, 11, 14           | -                      | -                      | NC1, NC4, NC3, NC2     | Analog Signal Normally Closed Terminals                                       |
-| -                      | 3, 6, 11, 14           | -                      | NO1, NO4, NO3, NO2     | Analog Signal Normally Open Terminals                                         |
-| -                      | -                      | 3, 6                   | NO1, NO4               | Analog Signal Normally Open Terminals                                         |
-| -                      | -                      | 11, 14                 | NC3, NC2               | Analog Signal Normally Closed Terminals                                       |
-| 4                      | 4                      | 4                      | V-                     | Negative Analog Supply Input (connect V- to GND for single- supply operation) |
-| 5                      | 5                      | 5                      | GND                    | Ground                                                                        |
-| 12                     | 12                     | 12                     | N.C.                   | No Connection. Not internally connected.                                      |
-| 13                     | 13                     | 13                     | V+                     | Positive Analog Supply Input                                                  |
+| PIN (TSSOP, SO, DIP) | PIN (TSSOP, SO, DIP) | PIN (TSSOP, SO, DIP) | NAME | FUNCTION |
+| - | - | - | - | - |
+| MAX312L | MAX313L | MAX314L | NAME | FUNCTION |
+| 1, 8, 9, 16 | 1, 8, 9, 16 | 1, 8, 9, 16 | IN1, IN4, IN3, IN2 | Logic Inputs |
+| 2, 7, 10, 15 | 2, 7, 10, 15 | 2, 7, 10, 15 | COM1, COM4, COM3, COM2 | Analog Signal Common Terminals |
+| 3, 6, 11, 14 | - | - | NC1, NC4, NC3, NC2 | Analog Signal Normally Closed Terminals |
+| - | 3, 6, 11, 14 | - | NO1, NO4, NO3, NO2 | Analog Signal Normally Open Terminals |
+| - | - | 3, 6 | NO1, NO4 | Analog Signal Normally Open Terminals |
+| - | - | 11, 14 | NC3, NC2 | Analog Signal Normally Closed Terminals |
+| 4 | 4 | 4 | V- | Negative Analog Supply Input (connect V- to GND for single- supply operation) |
+| 5 | 5 | 5 | GND | Ground |
+| 12 | 12 | 12 | N.C. | No Connection. Not internally connected. |
+| 13 | 13 | 13 | V+ | Positive Analog Supply Input |
 
 ## 10 Ω , Quad, SPST, +3V Logic-Compatible Analog Switches
 
 ## Pin Descriptions (continued)
 
-| PIN (TQFN)       | PIN (TQFN)       | PIN (TQFN)       | NAME                   | FUNCTION                                                                  |
-|------------------|------------------|------------------|------------------------|---------------------------------------------------------------------------|
-| MAX312L          | MAX313L          | MAX314L          | NAME                   | FUNCTION                                                                  |
-| 7, 9, 17, 19     | 7, 9, 17, 19     | 7, 9, 17, 19     | IN4, IN3, IN2, IN1     | Logic Inputs                                                              |
-| 6, 10, 16, 20    | 6, 10, 16, 20    | 6, 10, 16, 20    | COM4, COM3, COM2, COM1 | Analog Signal Common Terminals                                            |
-| 1, 5, 11, 15     | -                | -                | NC1, NC4, NC3, NC2     | Analog Signal Normally Closed Terminals                                   |
-| -                | 1, 5, 11, 15     | -                | NO1, NO4, NO3, NO2     | Analog Signal Normally Open Terminals                                     |
-| -                | -                | 1, 5             | NO1, NO4               | Analog Signal Normally Open Terminals                                     |
-| -                | -                | 11, 15           | NC3, NC2               | Analog Signal Normally Closed Terminals                                   |
-| 2                | 2                | 2                | V-                     | Negative Analog Supply Input (connect to GND for single-supply operation) |
-| 4                | 4                | 4                | GND                    | Ground                                                                    |
-| 3, 8, 12, 13, 18 | 3, 8, 12, 13, 18 | 3, 8, 12, 13, 18 | N.C.                   | No Connection. Not internally connected.                                  |
-| 14               | 14               | 14               | V+                     | Positive Analog Supply Input                                              |
-| -                | -                | -                | EP                     | Exposed Pad. Connect EP to V+.                                            |
+| PIN (TQFN) | PIN (TQFN) | PIN (TQFN) | NAME | FUNCTION |
+| - | - | - | - | - |
+| MAX312L | MAX313L | MAX314L | NAME | FUNCTION |
+| 7, 9, 17, 19 | 7, 9, 17, 19 | 7, 9, 17, 19 | IN4, IN3, IN2, IN1 | Logic Inputs |
+| 6, 10, 16, 20 | 6, 10, 16, 20 | 6, 10, 16, 20 | COM4, COM3, COM2, COM1 | Analog Signal Common Terminals |
+| 1, 5, 11, 15 | - | - | NC1, NC4, NC3, NC2 | Analog Signal Normally Closed Terminals |
+| - | 1, 5, 11, 15 | - | NO1, NO4, NO3, NO2 | Analog Signal Normally Open Terminals |
+| - | - | 1, 5 | NO1, NO4 | Analog Signal Normally Open Terminals |
+| - | - | 11, 15 | NC3, NC2 | Analog Signal Normally Closed Terminals |
+| 2 | 2 | 2 | V- | Negative Analog Supply Input (connect to GND for single-supply operation) |
+| 4 | 4 | 4 | GND | Ground |
+| 3, 8, 12, 13, 18 | 3, 8, 12, 13, 18 | 3, 8, 12, 13, 18 | N.C. | No Connection. Not internally connected. |
+| 14 | 14 | 14 | V+ | Positive Analog Supply Input |
+| - | - | - | EP | Exposed Pad. Connect EP to V+. |
 
 ## Applications Information
 
@@ -329,22 +329,22 @@ Figure 6. Channel Off-Capacitance Test Circuit
 
 ## Ordering Information (continued)
 
-| PART        | TEMP RANGE     | PIN-PACKAGE     |
-|-------------|----------------|-----------------|
-| MAX313L CUE | 0°C to +70°C   | 16 TSSOP        |
-| MAX313LCSE  | 0°C to +70°C   | 16 Narrow SO    |
-| MAX313LCPE  | 0°C to +70°C   | 16 Plastic DIP  |
-| MAX313LEUE  | -40°C to +85°C | 16 TSSOP        |
-| MAX313LESE  | -40°C to +85°C | 16 Narrow SO    |
-| MAX313LEPE  | -40°C to +85°C | 16 Plastic DIP  |
-| MAX313LETP  | -40°C to +85°C | 20 Thin QFN-EP* |
-| MAX314L CUE | 0°C to +70°C   | 16 TSSOP        |
-| MAX314LCSE  | 0°C to +70°C   | 16 Narrow SO    |
-| MAX314LCPE  | 0°C to +70°C   | 16 Plastic DIP  |
-| MAX314LEUE  | -40°C to +85°C | 16 TSSOP        |
-| MAX314LESE  | -40°C to +85°C | 16 Narrow SO    |
-| MAX314LEPE  | -40°C to +85°C | 16 Plastic DIP  |
-| MAX314LETP  | -40°C to +85°C | 20 Thin QFN-EP* |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX313L CUE | 0°C to +70°C | 16 TSSOP |
+| MAX313LCSE | 0°C to +70°C | 16 Narrow SO |
+| MAX313LCPE | 0°C to +70°C | 16 Plastic DIP |
+| MAX313LEUE | -40°C to +85°C | 16 TSSOP |
+| MAX313LESE | -40°C to +85°C | 16 Narrow SO |
+| MAX313LEPE | -40°C to +85°C | 16 Plastic DIP |
+| MAX313LETP | -40°C to +85°C | 20 Thin QFN-EP* |
+| MAX314L CUE | 0°C to +70°C | 16 TSSOP |
+| MAX314LCSE | 0°C to +70°C | 16 Narrow SO |
+| MAX314LCPE | 0°C to +70°C | 16 Plastic DIP |
+| MAX314LEUE | -40°C to +85°C | 16 TSSOP |
+| MAX314LESE | -40°C to +85°C | 16 Narrow SO |
+| MAX314LEPE | -40°C to +85°C | 16 Plastic DIP |
+| MAX314LETP | -40°C to +85°C | 20 Thin QFN-EP* |
 
 *EP = Exposed pad.
 
@@ -370,12 +370,12 @@ Figure 7. Channel On-Capacitance Test Circuit
 
 For the latest package outline information and land patterns, go to www.maxim-ic.com/packages .
 
-| PACKAGE TYPE   | PACKAGE CODE   | DOCUMENT NO.   |
-|----------------|----------------|----------------|
-| 16 TSSOP       | U16-1          | 21-0066        |
-| 16 Narrow SO   | S16-8          | 21-0041        |
-| 16 Plastic DIP | P16-2          | 21-0043        |
-| 20 TQFN        | T2055-5        | 21-0140        |
+| PACKAGE TYPE | PACKAGE CODE | DOCUMENT NO. |
+| - | - | - |
+| 16 TSSOP | U16-1 | 21-0066 |
+| 16 Narrow SO | S16-8 | 21-0041 |
+| 16 Plastic DIP | P16-2 | 21-0043 |
+| 20 TQFN | T2055-5 | 21-0140 |
 
 13
 
@@ -383,10 +383,10 @@ For the latest package outline information and land patterns, go to www.maxim-ic
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION             | PAGES CHANGED       |
-|-------------------|-----------------|-------------------------|---------------------|
-|                 0 | 10/01           | Initial release.        | -                   |
-|                 1 | 9/08            | Added the TQFN package. | 1, 2, 8, 11, 12, 13 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/01 | Initial release. | - |
+| 1 | 9/08 | Added the TQFN package. | 1, 2, 8, 11, 12, 13 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

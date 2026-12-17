@@ -23,11 +23,11 @@ The MAX1402 EV system operates from a user-supplied +8V to +12VDC power supply.
 
 ## MAX1402 EV System
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX1402EVKIT     |     1 | MAX1402 EV kit                |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module              |
-| USBTO232+        |     1 | USB-to-COM port adapter board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1402EVKIT | 1 | MAX1402 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
+| USBTO232+ | 1 | USB-to-COM port adapter board |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -41,31 +41,31 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TYPE RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX1402EVKIT | 0°C to +70°C | User supplied    |
+| PART | TYPE RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1402EVKIT | 0°C to +70°C | User supplied |
 | MAX1402EVC16 | 0°C to +70°C | Windows software |
 
 Note: The MAX1402 software can only be used with the complete evaluation system (MAX1402EVC16), which includes the 68HC16MODULE-DIP, USBTO232, and the MAX1402EVKIT.
 
 ## MAX1402 EV Kit
 
-| PART         |   QTY | DESCRIPTION                                                              |
-|--------------|-------|--------------------------------------------------------------------------|
-| C3-C8        |     6 | 100pF ceramic capacitors (1206) TDK C3216C0G2J101K                       |
-| C9, C10, C11 |     3 | 0.1µF ceramic capacitors (1206) Murata GRM319R71H104K TDK C3216X7R1H104K |
-| C12, C13     |     2 | Not installed, capacitors                                                |
-| C15          |     1 | 2.2µF, 25V X7R ceramic capacitor TDK C3216X7R1E225K                      |
-| J1           |     1 | 2 x 20 right-angle socket                                                |
-| J2           |     1 | Female SMA connector                                                     |
-| JU1-JU8      |     0 | Not installed                                                            |
-| R1-R6        |     6 | 100 Ω ±5% resistors (1206)                                               |
-| R7, R8       |     2 | 10 Ω ±5% resistors (1206)                                                |
-| R9, R10      |     2 | Not installed, resistors                                                 |
-| U1           |     1 | MAX1402CAI (28-pin SSOP)                                                 |
-| U2           |     1 | MAX6025AEUR (SOT23) 2.500V voltage reference (200ppm/°C max)             |
-| Y1           |     1 | 2.4576MHz ceramic resonator Murata CSTCC2M45G53-R0                       |
-| -            |     1 | PCB: MAX1402 Evaluation Kit+                                             |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C3-C8 | 6 | 100pF ceramic capacitors (1206) TDK C3216C0G2J101K |
+| C9, C10, C11 | 3 | 0.1µF ceramic capacitors (1206) Murata GRM319R71H104K TDK C3216X7R1H104K |
+| C12, C13 | 2 | Not installed, capacitors |
+| C15 | 1 | 2.2µF, 25V X7R ceramic capacitor TDK C3216X7R1E225K |
+| J1 | 1 | 2 x 20 right-angle socket |
+| J2 | 1 | Female SMA connector |
+| JU1-JU8 | 0 | Not installed |
+| R1-R6 | 6 | 100 Ω ±5% resistors (1206) |
+| R7, R8 | 2 | 10 Ω ±5% resistors (1206) |
+| R9, R10 | 2 | Not installed, resistors |
+| U1 | 1 | MAX1402CAI (28-pin SSOP) |
+| U2 | 1 | MAX6025AEUR (SOT23) 2.500V voltage reference (200ppm/°C max) |
+| Y1 | 1 | 2.4576MHz ceramic resonator Murata CSTCC2M45G53-R0 |
+| - | 1 | PCB: MAX1402 Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -79,10 +79,10 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| TDK Corp.             | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1402 when contacting these component suppliers.
 
@@ -90,26 +90,26 @@ Note: Indicate that you are using the MAX1402 when contacting these component su
 
 ## Windows Application Program Files
 
-| FILE        | DESCRIPTION                                             |
-|-------------|---------------------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX1402.EXE | Application program that runs under Windows 98/2000/XP. |
-| MAX1402.HLP | Help file                                               |
-| KIT1402.C16 | Software loaded into 68HC16 microcon- troller.          |
-| MAX1402.INI | Program settings file                                   |
+| MAX1402.HLP | Help file |
+| KIT1402.C16 | Software loaded into 68HC16 microcon- troller. |
+| MAX1402.INI | Program settings file |
 
 ## Example Source Code Files
 
-| FILE        | DESCRIPTION                                                                                                                                                                                                                                                                             |
-|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX1402.CPP | Source code module for driving the MAX1402, provided for reference. Includes definitions of the register names and low- level access routines. Compiled with Borland C++ 4.52. Maxim holds the copy- right, but allows customers to adapt the program for their own use without charge. |
-| MAX1402.H   | Header file for MAX1402.CPP, provided for reference.                                                                                                                                                                                                                                    |
+| MAX1402.H | Header file for MAX1402.CPP, provided for reference. |
 
 ## 68HC16 Source Code Files
 
-| FILE        | DESCRIPTION                                                                                                                                                                    |
-|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | KIT1402.ASM | Main source code for the KIT1402.C16 pro- gram, provided for reference. Maxim holds the copyright, but allows customers to adapt the program for their own use without charge. |
-| EVKIT.ASM   | Source code defining the program inter- face with the Maxim 68HC16 Module ROM (Rev. 2.0).                                                                                      |
+| EVKIT.ASM | Source code defining the program inter- face with the Maxim 68HC16 Module ROM (Rev. 2.0). |
 
 ## Quick Start
 
@@ -148,10 +148,10 @@ connections are completed .
 - 9) When the software successfully establishes communication with the EV kit board, you will see a configuration tool and some other windows. Verify that the CLKIN and reference voltage settings are correct. Close or minimize this dialog box.
 - 10) Apply  input  signals  to  the  inputs  labeled AIN1-AIN5, at the bottom-edge of the MAX1402 EV kit  board.  AIN6 is  analog common. Observe the readout on the screen.
 
-| FILE        | DESCRIPTION                                                                                                       |
-|-------------|-------------------------------------------------------------------------------------------------------------------|
-| INSTALL.EXE | Installs the EV kit files on your computer.                                                                       |
-| UNINST.INI  | Database for uninstall program.                                                                                   |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer. |
+| UNINST.INI | Database for uninstall program. |
 | UNMAXIM.EXE | Removes the EV kit files from your computer. This file is automatically copied to C:\WINDOWS during installation. |
 
 ## Recommended Equipment (RS-232-to-COM Port/PC Connection Option)
@@ -179,10 +179,10 @@ Note: In  the  following  sections,  software-related  items are identified by b
 - 8) Turn the power on and slide SW1 to the ON position. Select the correct serial port and press the OK button. The program will automatically download KIT1402.C16 to the module.
 - 9) When the software successfully establishes communication with the EV kit board, you will see a configuration tool and some other windows. Verify that the CLKIN and reference voltage settings are correct. Close or minimize this dialog box.
 
-| FILE        | DESCRIPTION                                                                                                       |
-|-------------|-------------------------------------------------------------------------------------------------------------------|
-| INSTALL.EXE | Installs the EV kit files on your computer.                                                                       |
-| UNINST.INI  | Database for uninstall program.                                                                                   |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer. |
+| UNINST.INI | Database for uninstall program. |
 | UNMAXIM.EXE | Removes the EV kit files from your computer. This file is automatically copied to C:\WINDOWS during installation. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -320,37 +320,37 @@ Any AC-powered equipment connected to the analog signal ground can inject noise.
 
 Table 2.  Jumper Functions
 
-| JUMPER   | STATE   | FUNCTION                                                                                                                           |
-|----------|---------|------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed* | Use CalGain inputs for gain calibration (CALGAIN+ = REFIN+)                                                                        |
-| JU1      | Open    | Use CalGain inputs as general purpose signal inputs                                                                                |
-| JU2      | Closed* | Use CalGain inputs for gain calibration (CALGAIN- = REFIN-)                                                                        |
-| JU2      | Open    | Use CalGain inputs as general purpose signal inputs                                                                                |
-| JU3      | Closed* | Use CalOff inputs for offset calibration (CALOFF+ = GND)                                                                           |
-| JU3      | Open    | Use CalOff inputs as general purpose signal inputs                                                                                 |
-| JU4      | Closed* | Use CalOff inputs for offset calibration (CALOFF- = GND)                                                                           |
-| JU4      | Open    | Use CalOff inputs as general purpose signal inputs                                                                                 |
-| JU5      | Closed* | Use on-board reference U2 (REFIN- = GND)                                                                                           |
-| JU5      | Open    | REFIN+ and REFIN- must be driven by an external reference                                                                          |
-| JU6      | Closed  | Connects pin 5 to pin 7 MAX1402: pin 5 = digital input DS1, pin 7 = current source MAX1400: normal operation                       |
-| JU6      | Open    | Disconnects pin 5 from pin 7 MAX1402: pin 5 = digital input DS1, pin 7 = current source MAX1400: insert filter between mux and A/D |
-| JU7      | Closed  | Connects pin 6 to pin 8 MAX1402: pin 6 = digital input DS0, pin 8 = current source MAX1400: normal operation                       |
-| JU7      | Open    | Disconnects pin 6 from pin 8 MAX1402: pin 6 = digital input DS0, pin 8 = current source MAX1400: insert filter between mux and A/D |
-| JU8      | Closed* | Use on-board reference U2 (REFIN+ = 2.5V)                                                                                          |
-| JU8      | Open    | REFIN+ and REFIN- must be driven by an external reference                                                                          |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | Use CalGain inputs for gain calibration (CALGAIN+ = REFIN+) |
+| JU1 | Open | Use CalGain inputs as general purpose signal inputs |
+| JU2 | Closed* | Use CalGain inputs for gain calibration (CALGAIN- = REFIN-) |
+| JU2 | Open | Use CalGain inputs as general purpose signal inputs |
+| JU3 | Closed* | Use CalOff inputs for offset calibration (CALOFF+ = GND) |
+| JU3 | Open | Use CalOff inputs as general purpose signal inputs |
+| JU4 | Closed* | Use CalOff inputs for offset calibration (CALOFF- = GND) |
+| JU4 | Open | Use CalOff inputs as general purpose signal inputs |
+| JU5 | Closed* | Use on-board reference U2 (REFIN- = GND) |
+| JU5 | Open | REFIN+ and REFIN- must be driven by an external reference |
+| JU6 | Closed | Connects pin 5 to pin 7 MAX1402: pin 5 = digital input DS1, pin 7 = current source MAX1400: normal operation |
+| JU6 | Open | Disconnects pin 5 from pin 7 MAX1402: pin 5 = digital input DS1, pin 7 = current source MAX1400: insert filter between mux and A/D |
+| JU7 | Closed | Connects pin 6 to pin 8 MAX1402: pin 6 = digital input DS0, pin 8 = current source MAX1400: normal operation |
+| JU7 | Open | Disconnects pin 6 from pin 8 MAX1402: pin 6 = digital input DS0, pin 8 = current source MAX1400: insert filter between mux and A/D |
+| JU8 | Closed* | Use on-board reference U2 (REFIN+ = 2.5V) |
+| JU8 | Open | REFIN+ and REFIN- must be driven by an external reference |
 
 Table 3.  Default Jumper Settings
 
-| JUMPER   | STATE   | FUNCTION                                                                                                                           |
-|----------|---------|------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed* | Use CalGain inputs for gain calibration (CALGAIN+ = REFIN+)                                                                        |
-| JU2      | Closed* | Use CalGain inputs for gain calibration (CALGAIN- = REFIN-)                                                                        |
-| JU3      | Closed* | Use CalOff inputs for offset calibration (CALOFF+ = GND)                                                                           |
-| JU4      | Closed* | Use CalOff inputs for offset calibration (CALOFF- = GND)                                                                           |
-| JU5      | Closed* | Use on-board reference U2 (REFIN- = GND)                                                                                           |
-| JU6      | Open    | Disconnects pin 5 from pin 7 MAX1402: pin 5 = digital input DS1, pin 7 = current source MAX1400: insert filter between mux and A/D |
-| JU7      | Open    | Disconnects pin 6 from pin 8 MAX1402: pin 6 = digital input DS0, pin 8 = current source MAX1400: insert filter between mux and A/D |
-| JU8      | Closed* | Use on-board reference U2 (REFIN+ = 2.5V)                                                                                          |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | Use CalGain inputs for gain calibration (CALGAIN+ = REFIN+) |
+| JU2 | Closed* | Use CalGain inputs for gain calibration (CALGAIN- = REFIN-) |
+| JU3 | Closed* | Use CalOff inputs for offset calibration (CALOFF+ = GND) |
+| JU4 | Closed* | Use CalOff inputs for offset calibration (CALOFF- = GND) |
+| JU5 | Closed* | Use on-board reference U2 (REFIN- = GND) |
+| JU6 | Open | Disconnects pin 5 from pin 7 MAX1402: pin 5 = digital input DS1, pin 7 = current source MAX1400: insert filter between mux and A/D |
+| JU7 | Open | Disconnects pin 6 from pin 8 MAX1402: pin 6 = digital input DS0, pin 8 = current source MAX1400: insert filter between mux and A/D |
+| JU8 | Closed* | Use on-board reference U2 (REFIN+ = 2.5V) |
 
 <!-- image -->
 
@@ -360,40 +360,40 @@ Table 3.  Default Jumper Settings
 
 ## Table 4.  Guide to Register Bit Functions
 
-| REGISTER   | BIT NAME   | DESCRIPTION                                                                     |
-|------------|------------|---------------------------------------------------------------------------------|
-| COMMS      | 0/DRDY     | Start bit is zero; DIN pin must be 1 when idle                                  |
-|            | RS2-RS0    | Register select for subsequent operation                                        |
-|            | R/ W       | Selects subsequent read or write operation                                      |
-|            | RESET      | Causes software reset when set to 1                                             |
-|            | STDBY      | Activates standby power-down mode when set to 1                                 |
-|            | FSYNC      | Inhibits the A/D converter when set to 1                                        |
-| GS1        | A1         | Selects the active channel                                                      |
-|            | A0         | Selects the active channel                                                      |
-|            | MF1        | Selects the data output rate                                                    |
-|            | MF0        | Selects the data output rate                                                    |
-|            | CLK        | Selects the CLKIN frequency                                                     |
-|            | FS1        | Select the data output rate                                                     |
-|            | FS0        | Select the data output rate                                                     |
-|            | FAST       | Selects SINC 1 filter instead of SINC 3                                         |
-| GS2        | SCAN       | Enables the scanning sequences                                                  |
-|            | M1         | Enables the CalGain channel                                                     |
-|            | M0         | Enables the CalOff channel                                                      |
-|            | BUFF       | Enables the input buffers                                                       |
-|            | DIFF       | Selects differential input pairs                                                |
-|            | BOUT       | Enables the transducer burn-out test currents                                   |
-|            | IOUT       | Enables the OUT1 and OUT2 current sources (MAX1402 only)                        |
-|            | X2CLK      | Selects the CLKIN frequency                                                     |
-| SFR        | MDOUT      | Changes the DOUT and INT pins to provide raw modulator output                   |
-|            | FULLPD     | Activates full power-down mode. Use hardware reset to restore normal operation. |
-|            |            | All other bits in SFR must be zero                                              |
-| TF1, 2, 3  | G2-G0      | Select the PGA Gain                                                             |
-|            | U/ B       | Selects unipolar or bipolar coding                                              |
-|            | D3-D0      | Select the offset correction DAC code; D3 = sign, D2-D0 = magnitude             |
-| DATA       | D17-D0     | Raw code value                                                                  |
-|            | DS1        | Value of the DS1 input pin (MAX1402 only)                                       |
-|            | DS0        | Value of the DS0 input pin (MAX1402 only)                                       |
-|            | CID2-CID0  | Channel identification tag                                                      |
+| REGISTER | BIT NAME | DESCRIPTION |
+| - | - | - |
+| COMMS | 0/DRDY | Start bit is zero; DIN pin must be 1 when idle |
+|  | RS2-RS0 | Register select for subsequent operation |
+|  | R/ W | Selects subsequent read or write operation |
+|  | RESET | Causes software reset when set to 1 |
+|  | STDBY | Activates standby power-down mode when set to 1 |
+|  | FSYNC | Inhibits the A/D converter when set to 1 |
+| GS1 | A1 | Selects the active channel |
+|  | A0 | Selects the active channel |
+|  | MF1 | Selects the data output rate |
+|  | MF0 | Selects the data output rate |
+|  | CLK | Selects the CLKIN frequency |
+|  | FS1 | Select the data output rate |
+|  | FS0 | Select the data output rate |
+|  | FAST | Selects SINC 1 filter instead of SINC 3 |
+| GS2 | SCAN | Enables the scanning sequences |
+|  | M1 | Enables the CalGain channel |
+|  | M0 | Enables the CalOff channel |
+|  | BUFF | Enables the input buffers |
+|  | DIFF | Selects differential input pairs |
+|  | BOUT | Enables the transducer burn-out test currents |
+|  | IOUT | Enables the OUT1 and OUT2 current sources (MAX1402 only) |
+|  | X2CLK | Selects the CLKIN frequency |
+| SFR | MDOUT | Changes the DOUT and INT pins to provide raw modulator output |
+|  | FULLPD | Activates full power-down mode. Use hardware reset to restore normal operation. |
+|  |  | All other bits in SFR must be zero |
+| TF1, 2, 3 | G2-G0 | Select the PGA Gain |
+|  | U/ B | Selects unipolar or bipolar coding |
+|  | D3-D0 | Select the offset correction DAC code; D3 = sign, D2-D0 = magnitude |
+| DATA | D17-D0 | Raw code value |
+|  | DS1 | Value of the DS1 input pin (MAX1402 only) |
+|  | DS0 | Value of the DS0 input pin (MAX1402 only) |
+|  | CID2-CID0 | Channel identification tag |
 
 8
 

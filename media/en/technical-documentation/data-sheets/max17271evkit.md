@@ -65,11 +65,11 @@ Caution: Do not turn on power supply until all connections are completed.
 
 ## MAX17271 EV Kit Files
 
-| FILE                   | DECRIPTION              |
-|------------------------|-------------------------|
-| MAX17271 EV BOM        | EV Kit Bill of Material |
-| MAX17271 EV PCB Layout | EV Kit Layout           |
-| MAX17271 EV Schematic  | EV Kit Schematic        |
+| FILE | DECRIPTION |
+| - | - |
+| MAX17271 EV BOM | EV Kit Bill of Material |
+| MAX17271 EV PCB Layout | EV Kit Layout |
+| MAX17271 EV Schematic | EV Kit Schematic |
 
 ## Procedure (Testing the WLP Circuit)
 
@@ -121,26 +121,26 @@ The  Advanced  mode  provide  three  control  panels,  the Basic, the SIMO Buck-
 
 The  Configuration  and  Interrupts  panel  features  three functional blocks: Global Configuration, Fault Mask, and Fault Indication. Refer to the MAX17271 IC data sheet for additional information.
 
-|   NO. | CONFIGURATION        | BIT NAME                                   | EXPLANATION                                                                    |
-|-------|----------------------|--------------------------------------------|--------------------------------------------------------------------------------|
-|     1 | Global Configuration | Software Auto Restart Enable               | Enables/Disables Auto-Restart feature                                          |
-|     2 | Global Configuration | Internal Bias Disable                      | Enables/Disables Internal Bias                                                 |
-|     3 | Global Configuration | FBLO Idle Time                             | Allows selection of maximum idle time between pulses when V OUT < V OV         |
-|     4 | Global Configuration | SIMO Drive Strength                        | Allows selection of four different transition time (slowest to faster) for EMI |
-|     5 | Fault Mask           | ON Pin Rising Edge Interrupt Mask Enable   | Enables/Disables detection of rising edge interrupt on ON pin                  |
-|     6 | Fault Mask           | VSUP Supply Overvoltage Fault Mask Enable  | Enables/Disables detection of VSUP Supply Overvoltage interrupt                |
-|     7 | Fault Mask           | VSUP Supply Undervoltage Fault Mask Enable | Enables/Disables detection of VSUP Supply Undervoltage interrupt               |
-|     8 | Fault Mask           | OUT3 Power Regulation Fault Mask Enable    | Enables/Disables detection of OUT3PowerRegulation interrupt                    |
-|     9 | Fault Mask           | OUT2 Power Regulation Fault Mask Enable    | Enables/Disables detection of OUT2 Power Regulation interrupt                  |
-|    10 | Fault Mask           | OUT1 Power Regulation Fault Mask Enable    | Enables/Disables detection of OUT1 Power Regulation interrupt                  |
-|    11 | Fault Mask           | Thermal Fault Mask Enable                  | Enables/Disables detection of Overtemperature interrupt                        |
-|    12 | Fault Indication     | ON Pin Rising Edge Interrupt               | Determines rising edge interrupt on ON pin                                     |
-|    13 | Fault Indication     | VSUP Supply Overvoltage Fault              | Determines VSUP Overvoltage fault                                              |
-|    14 | Fault Indication     | VSUP Supply Undervoltage Fault             | Determines VSUP Undervoltage fault                                             |
-|    15 | Fault Indication     | OUT3 Power Regulation fault                | Determines OUT3 Regulation fault                                               |
-|    16 | Fault Indication     | OUT2 Power Regulation fault                | Determines OUT2 Regulation fault                                               |
-|    17 | Fault Indication     | OUT1 Power Regulation fault                | Determines OUT1 Regulation fault                                               |
-|    18 | Fault Indication     | Thermal Interrupt Fault                    | Determines Thermal interrupt                                                   |
+| NO. | CONFIGURATION | BIT NAME | EXPLANATION |
+| - | - | - | - |
+| 1 | Global Configuration | Software Auto Restart Enable | Enables/Disables Auto-Restart feature |
+| 2 | Global Configuration | Internal Bias Disable | Enables/Disables Internal Bias |
+| 3 | Global Configuration | FBLO Idle Time | Allows selection of maximum idle time between pulses when V OUT < V OV |
+| 4 | Global Configuration | SIMO Drive Strength | Allows selection of four different transition time (slowest to faster) for EMI |
+| 5 | Fault Mask | ON Pin Rising Edge Interrupt Mask Enable | Enables/Disables detection of rising edge interrupt on ON pin |
+| 6 | Fault Mask | VSUP Supply Overvoltage Fault Mask Enable | Enables/Disables detection of VSUP Supply Overvoltage interrupt |
+| 7 | Fault Mask | VSUP Supply Undervoltage Fault Mask Enable | Enables/Disables detection of VSUP Supply Undervoltage interrupt |
+| 8 | Fault Mask | OUT3 Power Regulation Fault Mask Enable | Enables/Disables detection of OUT3PowerRegulation interrupt |
+| 9 | Fault Mask | OUT2 Power Regulation Fault Mask Enable | Enables/Disables detection of OUT2 Power Regulation interrupt |
+| 10 | Fault Mask | OUT1 Power Regulation Fault Mask Enable | Enables/Disables detection of OUT1 Power Regulation interrupt |
+| 11 | Fault Mask | Thermal Fault Mask Enable | Enables/Disables detection of Overtemperature interrupt |
+| 12 | Fault Indication | ON Pin Rising Edge Interrupt | Determines rising edge interrupt on ON pin |
+| 13 | Fault Indication | VSUP Supply Overvoltage Fault | Determines VSUP Overvoltage fault |
+| 14 | Fault Indication | VSUP Supply Undervoltage Fault | Determines VSUP Undervoltage fault |
+| 15 | Fault Indication | OUT3 Power Regulation fault | Determines OUT3 Regulation fault |
+| 16 | Fault Indication | OUT2 Power Regulation fault | Determines OUT2 Regulation fault |
+| 17 | Fault Indication | OUT1 Power Regulation fault | Determines OUT1 Regulation fault |
+| 18 | Fault Indication | Thermal Interrupt Fault | Determines Thermal interrupt |
 
 │
 
@@ -182,43 +182,43 @@ The MAX17271 EV kit provides spare inductors  on  the PCB's bottom side. The spa
 
 Table 1. On-Board I 2 C (J1) on MAX17271 (TQFN) Circuit
 
-| J1 SHUNT POSITION   | INSTALLED*                                         | NOT INSTALLED   |
-|---------------------|----------------------------------------------------|-----------------|
-| 1-2                 | VIO1 = +3.3V1 = +3.3V_M1 (On-board LDO)            | VIO1 = OPEN     |
-| 3-4                 | SCL1 = SCL_M1 (On-board I 2 C clock)               | SCL1 = OPEN     |
-| 5-6                 | SDA1 = SDA_M1 (On-board I 2 C data)                | SDA1 = OPEN     |
-| 7-8                 | IRQB1 = IRQB_M1 (On-board I 2 C interrupt request) | IRQB1 = OPEN    |
-| 9-10                | DGND1 pins (No shunt required)                     | DGND1 pins      |
+| J1 SHUNT POSITION | INSTALLED* | NOT INSTALLED |
+| - | - | - |
+| 1-2 | VIO1 = +3.3V1 = +3.3V_M1 (On-board LDO) | VIO1 = OPEN |
+| 3-4 | SCL1 = SCL_M1 (On-board I 2 C clock) | SCL1 = OPEN |
+| 5-6 | SDA1 = SDA_M1 (On-board I 2 C data) | SDA1 = OPEN |
+| 7-8 | IRQB1 = IRQB_M1 (On-board I 2 C interrupt request) | IRQB1 = OPEN |
+| 9-10 | DGND1 pins (No shunt required) | DGND1 pins |
 
 *Default Position
 
 ## Table 2. On-Board I 2 C (J101) on MAX17271 (WLP) Circuit
 
-| J101 SHUNT POSITION   | INSTALLED*                                       | NOT INSTALLED   |
-|-----------------------|--------------------------------------------------|-----------------|
-| 1-2                   | VIO = +3.3V = +3.3V_M (On-Board LDO)             | VIO = OPEN      |
-| 3-4                   | SCL = SCL_M (On-board I 2 C clock)               | SCL = OPEN      |
-| 5-6                   | SDA= SDA_M (On-board I 2 C data)                 | SDA= OPEN       |
-| 7-8                   | IRQB = IRQB_M (On-board I 2 C interrupt request) | IRQB = OPEN     |
-| 9-10                  | DGND pins (No shunt required)                    | DGND pins       |
+| J101 SHUNT POSITION | INSTALLED* | NOT INSTALLED |
+| - | - | - |
+| 1-2 | VIO = +3.3V = +3.3V_M (On-Board LDO) | VIO = OPEN |
+| 3-4 | SCL = SCL_M (On-board I 2 C clock) | SCL = OPEN |
+| 5-6 | SDA= SDA_M (On-board I 2 C data) | SDA= OPEN |
+| 7-8 | IRQB = IRQB_M (On-board I 2 C interrupt request) | IRQB = OPEN |
+| 9-10 | DGND pins (No shunt required) | DGND pins |
 
 *Default Position
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE           |
-|------------------|-------------------|
-| Coilcraft        | www.coilcraft.com |
-| Murata/TOKO      | www.murata.com    |
-| TDK              | www.tdk.com       |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft | www.coilcraft.com |
+| Murata/TOKO | www.murata.com |
+| TDK | www.tdk.com |
 | Wurth Elektronik | www.we-online.com |
 
 Note: Indicate that you are using the MAX17271 when contact- ing these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17271EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -227,57 +227,57 @@ Note: Indicate that you are using the MAX17271 when contact- ing these component
 
 ## MAX17271 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                                                                        | DNI/DNP   |   QTY | MFG PART #                                              | MANUFACTURER              | VALUE       | DESCRIPTION                                                                                                        | COMMENTS   |
-|--------|------------------------------------------------------------------------------------------------|-----------|-------|---------------------------------------------------------|---------------------------|-------------|--------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | VIO, VBUS, VIO1, VBUS1, +3.3V_M, +3.3V_M1                                                      | -         |     6 | 5000 KEYSTONE                                           | 5000 KEYSTONE             | N/A         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |            |
-|      2 | C1, C101                                                                                       | -         |     2 | CGA2B3X7R1H104K; C1005X7R1H104K050BB; GRM155R71H104KE14 | TDK;TDK;MURATA            | 0.1UF       | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                         |            |
-|      3 | C3, C8, C14-C18, C21, C22, C103, C108, C114-C118, C121, C122                                   | -         |    18 | GRM188R61A105KA61; C1608X5R1A105K                       | MURATA;TDK                | 1UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R;                   |            |
-|      4 | C4, C104                                                                                       | -         |     2 | C1608X5R1A106K                                          | TDK                       | 10UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R                   |            |
-|      5 | C5-C7, C105-C107                                                                               | -         |     6 | C1608X5R1A226M080AC; GRM188R61A226ME15                  | TDK;MURATA                | 22UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 22UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                           |            |
-|      6 | C19, C20, C119, C120                                                                           | -         |     4 | C0603C0G500-180JNE; C1608C0G1H180J; GRM1885C1H180J      | VENKEL LTD.;TDK; MURATA   | 18PF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 18PF; 50V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G                   |            |
-|      7 | C23, C123                                                                                      | -         |     2 | GRM155R71E104KE14                                       | MURATA                    | 0.1UF       | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R       |            |
-|      8 | DGND, DGND1, TP_GND1_U1, TP_GND_U101                                                           | -         |     4 | 5001                                                    | KEYSTONE                  | N/A         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|      9 | ON, ON1, SCL, SDA, IRQB, RSTB, SCL1, SDA1, VSUP, GPIO1, IRQB1, RSTB1, VSUP1, GPIO101           | -         |    14 | 5002                                                    | KEYSTONE                  | N/A         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;              |            |
-|     10 | IN, IN1, OUT1-OUT3, PGND, PGND1, OUT101-OUT103, PGND1_OUT1-PGND1_OUT3, PGND_OUT101-PGND_OUT103 | -         |    16 | 1514-2                                                  | KEYSTONE                  | 1514-2      | TERMINAL; TURRET; PIN DIA=0.090IN; TOTAL LENGTH=0.105IN; BOARD HOLE=0.098IN; BRASS; TIN PLATING;                   |            |
-|     11 | LXA, LXB, LXA1, LXB1, IN1_JACK, OUT1_JACK-OUT3_JACK, IN101_JACK, OUT101_JACK-OUT103_JACK       | -         |    12 | 131-4353-00                                             | TEKTRONICS                | 131-4353-00 | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS                                    |            |
-|     12 | J1, J2, J101, J102                                                                             | -         |     4 | PEC05DAAN                                               | SULLINS ELECTRONICS CORP. | PEC05DAAN   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC                                  |            |
-|     13 | L1, L101                                                                                       | -         |     2 | XFL4020-222ME                                           | COILCRAFT                 | 2.2UH       | INDUCTOR; SMT; METAL COMPOSITE CORE; 2.2UH; TOL=+/-20%; 8A; -40 DEGC TO +125 DEGC                                  |            |
-|     14 | L1A                                                                                            | -         |     1 | MLP1005M1R0DT0S1                                        | TDK                       | 1UH         | INDUCTOR; SMT (0402); FERRITE CHIP; 1UH; TOL=+/-20%; 0.5A                                                          |            |
-|     15 | L1B                                                                                            | -         |     1 | DFE160808S-1R0M=P2                                      | MURATA                    | 1UH         | INDUCTOR; SMT (0603); MAGNETICALLY SHIELDED; 1UH; TOL=+/-20%; 1.9A                                                 |            |
-|     16 | L1C                                                                                            | -         |     1 | DFM18PAN2R2MG0L                                         | MURATA                    | 2.2UH       | INDUCTOR; SMT (0603); CERAMIC CHIP; 2.2UH; TOL=+/-20%; 1.1A;                                                       |            |
-|     17 | L1D                                                                                            | -         |     1 | DFE201612E-1R0M                                         | MURATA                    | 1UH         | INDUCTOR; SMT (0806); WIREWOUND CHIP; 1UH; TOL=+/-20%; 2.9A                                                        |            |
-|     18 | L1E                                                                                            | -         |     1 | 74479299222                                             | WURTH ELECTRONICS INC     | 2.2UH       | INDUCTOR; SMT (1210); MOLDED CHIP; 2.2UH; TOL=+/-20%; 2.1A                                                         |            |
-|     19 | L1F                                                                                            | -         |     1 | 74438357022                                             | WURTH ELECTRONICS INC     | 2.2UH       | EVKIT PART-INDUCTOR; SMT; SHIELDED; 2.2UH; TOL=+/-20%; 5.2A;                                                       |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | VIO, VBUS, VIO1, VBUS1, +3.3V_M, +3.3V_M1 | - | 6 | 5000 KEYSTONE | 5000 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 2 | C1, C101 | - | 2 | CGA2B3X7R1H104K; C1005X7R1H104K050BB; GRM155R71H104KE14 | TDK;TDK;MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | C3, C8, C14-C18, C21, C22, C103, C108, C114-C118, C121, C122 | - | 18 | GRM188R61A105KA61; C1608X5R1A105K | MURATA;TDK | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R; |  |
+| 4 | C4, C104 | - | 2 | C1608X5R1A106K | TDK | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 5 | C5-C7, C105-C107 | - | 6 | C1608X5R1A226M080AC; GRM188R61A226ME15 | TDK;MURATA | 22UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 22UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 6 | C19, C20, C119, C120 | - | 4 | C0603C0G500-180JNE; C1608C0G1H180J; GRM1885C1H180J | VENKEL LTD.;TDK; MURATA | 18PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 18PF; 50V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 7 | C23, C123 | - | 2 | GRM155R71E104KE14 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 8 | DGND, DGND1, TP_GND1_U1, TP_GND_U101 | - | 4 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 9 | ON, ON1, SCL, SDA, IRQB, RSTB, SCL1, SDA1, VSUP, GPIO1, IRQB1, RSTB1, VSUP1, GPIO101 | - | 14 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |  |
+| 10 | IN, IN1, OUT1-OUT3, PGND, PGND1, OUT101-OUT103, PGND1_OUT1-PGND1_OUT3, PGND_OUT101-PGND_OUT103 | - | 16 | 1514-2 | KEYSTONE | 1514-2 | TERMINAL; TURRET; PIN DIA=0.090IN; TOTAL LENGTH=0.105IN; BOARD HOLE=0.098IN; BRASS; TIN PLATING; |  |
+| 11 | LXA, LXB, LXA1, LXB1, IN1_JACK, OUT1_JACK-OUT3_JACK, IN101_JACK, OUT101_JACK-OUT103_JACK | - | 12 | 131-4353-00 | TEKTRONICS | 131-4353-00 | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS |  |
+| 12 | J1, J2, J101, J102 | - | 4 | PEC05DAAN | SULLINS ELECTRONICS CORP. | PEC05DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC |  |
+| 13 | L1, L101 | - | 2 | XFL4020-222ME | COILCRAFT | 2.2UH | INDUCTOR; SMT; METAL COMPOSITE CORE; 2.2UH; TOL=+/-20%; 8A; -40 DEGC TO +125 DEGC |  |
+| 14 | L1A | - | 1 | MLP1005M1R0DT0S1 | TDK | 1UH | INDUCTOR; SMT (0402); FERRITE CHIP; 1UH; TOL=+/-20%; 0.5A |  |
+| 15 | L1B | - | 1 | DFE160808S-1R0M=P2 | MURATA | 1UH | INDUCTOR; SMT (0603); MAGNETICALLY SHIELDED; 1UH; TOL=+/-20%; 1.9A |  |
+| 16 | L1C | - | 1 | DFM18PAN2R2MG0L | MURATA | 2.2UH | INDUCTOR; SMT (0603); CERAMIC CHIP; 2.2UH; TOL=+/-20%; 1.1A; |  |
+| 17 | L1D | - | 1 | DFE201612E-1R0M | MURATA | 1UH | INDUCTOR; SMT (0806); WIREWOUND CHIP; 1UH; TOL=+/-20%; 2.9A |  |
+| 18 | L1E | - | 1 | 74479299222 | WURTH ELECTRONICS INC | 2.2UH | INDUCTOR; SMT (1210); MOLDED CHIP; 2.2UH; TOL=+/-20%; 2.1A |  |
+| 19 | L1F | - | 1 | 74438357022 | WURTH ELECTRONICS INC | 2.2UH | EVKIT PART-INDUCTOR; SMT; SHIELDED; 2.2UH; TOL=+/-20%; 5.2A; |  |
 
 Evaluates: MAX17271
 
 ## MAX17271 EV Kit Bill of Materials (continued)
 
-|   ITEM | REF_DES                                                                                                                            | DNI/DNP   | QTY   | MFG PART #                                       | MANUFACTURER                         | VALUE             | DESCRIPTION                                                                                                                                                                                               | COMMENTS   |
-|--------|------------------------------------------------------------------------------------------------------------------------------------|-----------|-------|--------------------------------------------------|--------------------------------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-|     20 | L1G                                                                                                                                | -         | 1     | DFE201612E-2R2M                                  | MURATA                               | 2.2UH             | INDUCTOR; SMT (0806); WIREWOUND CHIP; 2.2UH; TOL=+/-20%; 1.8A                                                                                                                                             |            |
-|     21 | L3, L103                                                                                                                           | -         | 2     | MMZ1608R301AT                                    | TDK                                  |                   | 300 INDUCTOR; SMT (0603); FERRITE-BEAD; 300; TOL=+/-25%; 0.5A; -55 DEGC TO +125 DEGC                                                                                                                      |            |
-|     22 | R13, R113                                                                                                                          | -         | 2     | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00       | VISHAY DALE; ROHM;PANASONIC          |                   | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                                                                    |            |
-|     23 | R14, R15, R114, R115                                                                                                               | -         | 4     | ERJ-3EKF1003                                     | PANASONIC                            | 100K              | RESISTOR; 0603; 100K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                                                                                                    |            |
-|     24 | R16-R18, R116-R118                                                                                                                 | -         | 6     | CRCW06032K20FK                                   | VISHAY DALE                          | 2.2K              | RESISTOR, 0603, 2.2K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                                                                                                   |            |
-|     25 | R19, R119                                                                                                                          | -         | 2     | CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL | VISHAY DALE;PANASONIC; YAGEO PHYCOMP | 100               | RESISTOR; 0402; 100 OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                                                                                                   |            |
-|     26 | R20, R120                                                                                                                          | -         | 2     | ERJ-2RKF1002                                     | PANASONIC                            | 10K               | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                                    |            |
-|     27 | R21, R22, R24, R121, R122, R124                                                                                                    | -         | 6     | CRCW06030000Z0                                   | VISHAY DALE                          |                   | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM                                                                                                                                                     |            |
-|     28 | SU1-SU4, SU101-SU104                                                                                                               | -         | 8     | S1100-B;SX1100-B                                 | KYCON;KYCON                          | SX1100-B          | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                                                   |            |
-|     29 | SW1, SW101                                                                                                                         | -         | 2     | 1.14.002.111/0000                                | RAFI GMBH & CO. KG                   | 1.14.002.111/0000 | SWITCH; SPST; SMT; STRAIGHT; 35V; 0.1A; MICON 5 SERIES; RCOIL=0.1 OHM; RINSULATION=1GOHM                                                                                                                  |            |
-|     30 | U1                                                                                                                                 | -         | 1     | MAX17271ETE+                                     | MAXIM                                | MAX17271ETE+      | EVKIT PART-IC; NANOPOWER TRIPLE/DUAL-OUTPUT SINGLE INDUCTOR MULTIPLE OUTPUT (SIMO) BUCK-BOOST REGULATOR; TQFN16-EP; PKG. CODE: T1633+5; PKG. OUTLINE DWG. NO.: 21-0136; PKG. LAND PATTERN NUMBER: 90-0032 |            |
-|     31 | U2, U102                                                                                                                           | -         | 2     | MAXQ622G-0000+                                   | MAXIM                                | MAXQ622G-0000+    | IC; CTRL; 16-BIT MICROCONTROLLER WITH INFRARED MODULE AND OPTIONAL USB; LQFP64                                                                                                                            |            |
-|     32 | U3, U103                                                                                                                           | -         | 2     | MAX8511EXK33+                                    | MAXIM                                | MAX8511EXK33      | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC                                                                                                        |            |
-|     33 | U101                                                                                                                               | -         | 1     | MAX17271ENE+                                     | MAXIM                                | MAX17271ENE+      | EVKIT PART-IC; ULTRA-LOW POWER TRIPLE-OUTPUT SINGLE INDUCTOR MULTIPLE OUTPUT (SIMO) BUCK BOOST REGULATOR; WLP16; 0.40MM PITCH; PKG. CODE:N161A1+1; PKG. OUTLINE DWG. NO.:21-100190                        |            |
-|     34 | USB, USB1                                                                                                                          | -         | 2     | ZX62RD-AB-5P8(30)                                | HIROSE ELECTRIC CO LTD.              | ZX62RD-AB-5P8(30) | CONNECTOR; MALE; THROUGH HOLE; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS                                                                                           |            |
-|     35 | Y1, Y101                                                                                                                           | -         | 2     | ECS-120-18-4VX                                   | ECS INC                              | 12MHZ             | CRYSTAL; HC49US; 18PF; 12MHZ; +/-30PPM; +/-50PPM                                                                                                                                                          |            |
-|     36 | PCB                                                                                                                                | - DNP     | 1 0   | N/A                                              | MAXIM N/A                            | PCB OPEN          | PCB:MAX17271 PACKAGE OUTLINE 0603 NON-POLAR                                                                                                                                                               | -          |
-|     37 | C24, C124                                                                                                                          |           |       | MAX17271                                         |                                      |                   | CAPACITOR                                                                                                                                                                                                 |            |
-|     38 | J3, J103                                                                                                                           | DNP       | 0     | PEC04SAAN                                        | SULLINS ELECTRONICS CORP.            | PEC04SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                                                                                                                 |            |
-|     39 | JU7, JU107, JU_ID0-JU_ID3, JU_ID100-JU_ID103                                                                                       | DNP       | 0     | PEC02SAAN                                        | SULLINS                              | PEC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                                                                 |            |
-|     40 | L2, L102                                                                                                                           | DNP       | 0     | XFL4020-222ME                                    | COILCRAFT                            | 2.2UH             | INDUCTOR; SMT; METAL COMPOSITE CORE; 2.2UH; TOL=+/-20%; 8A; -40 DEGC TO +125 DEGC                                                                                                                         |            |
-|     41 | TP_IN, TP_IN1, TP_OUT1-TP_OUT3, TP_PGND, TP_PGND1, TP_OUT101-TP_OUT103, TP_PGND1_OUT1-TP_PGND1_OUT3, TP_PGND_OUT101-TP_PGND_OUT103 | DNP       | 0     |                                                  | 5000 KEYSTONE                        | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                                          |            |
-|     42 | U4, U104                                                                                                                           | DNP       | 0     | MAX3207EAUT+                                     | MAXIM                                | MAX3207EAUT       | IC; PROT; DUAL, QUAD, AND HEX HIGH-SPEED DIFFERENTIAL ESD-PROTECTION IC; SOT23-6                                                                                                                          |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 20 | L1G | - | 1 | DFE201612E-2R2M | MURATA | 2.2UH | INDUCTOR; SMT (0806); WIREWOUND CHIP; 2.2UH; TOL=+/-20%; 1.8A |  |
+| 21 | L3, L103 | - | 2 | MMZ1608R301AT | TDK |  | 300 INDUCTOR; SMT (0603); FERRITE-BEAD; 300; TOL=+/-25%; 0.5A; -55 DEGC TO +125 DEGC |  |
+| 22 | R13, R113 | - | 2 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00 | VISHAY DALE; ROHM;PANASONIC |  | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |  |
+| 23 | R14, R15, R114, R115 | - | 4 | ERJ-3EKF1003 | PANASONIC | 100K | RESISTOR; 0603; 100K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 24 | R16-R18, R116-R118 | - | 6 | CRCW06032K20FK | VISHAY DALE | 2.2K | RESISTOR, 0603, 2.2K OHM, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 25 | R19, R119 | - | 2 | CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL | VISHAY DALE;PANASONIC; YAGEO PHYCOMP | 100 | RESISTOR; 0402; 100 OHM; 1%; 100PPM; 0.063W; THICK FILM |  |
+| 26 | R20, R120 | - | 2 | ERJ-2RKF1002 | PANASONIC | 10K | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 27 | R21, R22, R24, R121, R122, R124 | - | 6 | CRCW06030000Z0 | VISHAY DALE |  | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM |  |
+| 28 | SU1-SU4, SU101-SU104 | - | 8 | S1100-B;SX1100-B | KYCON;KYCON | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 29 | SW1, SW101 | - | 2 | 1.14.002.111/0000 | RAFI GMBH & CO. KG | 1.14.002.111/0000 | SWITCH; SPST; SMT; STRAIGHT; 35V; 0.1A; MICON 5 SERIES; RCOIL=0.1 OHM; RINSULATION=1GOHM |  |
+| 30 | U1 | - | 1 | MAX17271ETE+ | MAXIM | MAX17271ETE+ | EVKIT PART-IC; NANOPOWER TRIPLE/DUAL-OUTPUT SINGLE INDUCTOR MULTIPLE OUTPUT (SIMO) BUCK-BOOST REGULATOR; TQFN16-EP; PKG. CODE: T1633+5; PKG. OUTLINE DWG. NO.: 21-0136; PKG. LAND PATTERN NUMBER: 90-0032 |  |
+| 31 | U2, U102 | - | 2 | MAXQ622G-0000+ | MAXIM | MAXQ622G-0000+ | IC; CTRL; 16-BIT MICROCONTROLLER WITH INFRARED MODULE AND OPTIONAL USB; LQFP64 |  |
+| 32 | U3, U103 | - | 2 | MAX8511EXK33+ | MAXIM | MAX8511EXK33 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC |  |
+| 33 | U101 | - | 1 | MAX17271ENE+ | MAXIM | MAX17271ENE+ | EVKIT PART-IC; ULTRA-LOW POWER TRIPLE-OUTPUT SINGLE INDUCTOR MULTIPLE OUTPUT (SIMO) BUCK BOOST REGULATOR; WLP16; 0.40MM PITCH; PKG. CODE:N161A1+1; PKG. OUTLINE DWG. NO.:21-100190 |  |
+| 34 | USB, USB1 | - | 2 | ZX62RD-AB-5P8(30) | HIROSE ELECTRIC CO LTD. | ZX62RD-AB-5P8(30) | CONNECTOR; MALE; THROUGH HOLE; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS |  |
+| 35 | Y1, Y101 | - | 2 | ECS-120-18-4VX | ECS INC | 12MHZ | CRYSTAL; HC49US; 18PF; 12MHZ; +/-30PPM; +/-50PPM |  |
+| 36 | PCB | - DNP | 1 0 | N/A | MAXIM N/A | PCB OPEN | PCB:MAX17271 PACKAGE OUTLINE 0603 NON-POLAR | - |
+| 37 | C24, C124 |  |  | MAX17271 |  |  | CAPACITOR |  |
+| 38 | J3, J103 | DNP | 0 | PEC04SAAN | SULLINS ELECTRONICS CORP. | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |  |
+| 39 | JU7, JU107, JU_ID0-JU_ID3, JU_ID100-JU_ID103 | DNP | 0 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 40 | L2, L102 | DNP | 0 | XFL4020-222ME | COILCRAFT | 2.2UH | INDUCTOR; SMT; METAL COMPOSITE CORE; 2.2UH; TOL=+/-20%; 8A; -40 DEGC TO +125 DEGC |  |
+| 41 | TP_IN, TP_IN1, TP_OUT1-TP_OUT3, TP_PGND, TP_PGND1, TP_OUT101-TP_OUT103, TP_PGND1_OUT1-TP_PGND1_OUT3, TP_PGND_OUT101-TP_PGND_OUT103 | DNP | 0 |  | 5000 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 42 | U4, U104 | DNP | 0 | MAX3207EAUT+ | MAXIM | MAX3207EAUT | IC; PROT; DUAL, QUAD, AND HEX HIGH-SPEED DIFFERENTIAL ESD-PROTECTION IC; SOT23-6 |  |
 
 Evaluates: MAX17271
 
@@ -327,10 +327,10 @@ MAX17271 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                        | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------|-----------------|
-|                 0 | 2/18            | Initial release                    | -               |
-|                 1 | 7/19            | Minor edits and updated hyperlinks | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/18 | Initial release | - |
+| 1 | 7/19 | Minor edits and updated hyperlinks | 1, 2 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maximintegrated.com.
 

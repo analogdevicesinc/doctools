@@ -15,27 +15,27 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| Optek      | 972-323-2200 | www.optekinc.com      |
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Optek | 972-323-2200 | www.optekinc.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX6946/MAX6947 when contacting these manufacturers.
 
 ## MAX6946EVCMAXQU EV System
 
-| PART          |   QTY | DESCRIPTION           |
-|---------------|-------|-----------------------|
-| MAX6946EVKIT+ |     1 | MAX6946 EV kit        |
-| CMAXQUSB+     |     1 | Maxim interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6946EVKIT+ | 1 | MAX6946 EV kit |
+| CMAXQUSB+ | 1 | Maxim interface board |
 
 ## MAX6946 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J104K |
-| C2            |     0 | Not installed, ceramic capacitor (0603)                          |
-| C3            |     1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J104K |
+| C2 | 0 | Not installed, ceramic capacitor (0603) |
+| C3 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106K |
 
 - ♦ Proven PCB Layout
 - ♦ Windows 98SE/2000/XP-Compatible Evaluation Software
@@ -46,27 +46,27 @@ Note: Indicate you are using the MAX6946/MAX6947 when contacting these manufactu
 
 ## Ordering Information
 
-| PART         | TEMP RANGE* IC PACKAGE   | 2-WIRE SERIAL INTERFACE TYPE                |
-|--------------|--------------------------|---------------------------------------------|
-| 0°C to +70°C | 16 TQFN-EP               | MAX6946EVKIT+ User- supplied I 2C interface |
-| 0°C to +70°C | 16 TQFN-EP               | MAX6946EVCMAXQU+ CMAXQUSB interface board   |
+| PART | TEMP RANGE* IC PACKAGE | 2-WIRE SERIAL INTERFACE TYPE |
+| - | - | - |
+| 0°C to +70°C | 16 TQFN-EP | MAX6946EVKIT+ User- supplied I 2C interface |
+| 0°C to +70°C | 16 TQFN-EP | MAX6946EVCMAXQU+ CMAXQUSB interface board |
 
 ## Component List
 
 ## MAX6946 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                               |
-|---------------|-------|-------------------------------------------|
-| C4            |     0 | Not installed, ceramic capacitor (0805)   |
-| D1, D2, D3    |     3 | RGB LEDs (2.4mm x 3.2mm) Optek OVSARGB3R8 |
-| D4            |     1 | White LED (PLCC-2) Optek OVS9WBCR9        |
-| J1            |     1 | 2 x 10 right-angle female receptacle      |
-| J2            |     1 | 2 x 10-pin header                         |
-| JU1           |     1 | 2-pin header                              |
-| JU2           |     0 | Not installed, 3-pin header               |
-| R1            |     1 | 4.7k Ω ±5% resistor (0402)                |
-| R2-R11        |     0 | Not installed, resistors (0402)           |
-| R12, R13      |     0 | Not installed, resistors (0603)           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4 | 0 | Not installed, ceramic capacitor (0805) |
+| D1, D2, D3 | 3 | RGB LEDs (2.4mm x 3.2mm) Optek OVSARGB3R8 |
+| D4 | 1 | White LED (PLCC-2) Optek OVS9WBCR9 |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| J2 | 1 | 2 x 10-pin header |
+| JU1 | 1 | 2-pin header |
+| JU2 | 0 | Not installed, 3-pin header |
+| R1 | 1 | 4.7k Ω ±5% resistor (0402) |
+| R2-R11 | 0 | Not installed, resistors (0402) |
+| R12, R13 | 0 | Not installed, resistors (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -80,22 +80,22 @@ Maxim Integrated Products 1
 
 ## MAX6946 Evaluation Kit
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                              |
-|--------------------------------------|-------|----------------------------------------------------------|
-| SW1                                  |     1 | Momentary pushbutton switch                              |
-| U1                                   |     1 | Maxim: MAX6946ATE+ (16-pin TQFN 3mm x 3mm) Top Mark: AES |
-| See jumper table for jumper settings |    11 | Shunts (J2, JU1)                                         |
-| -                                    |     1 | PC Board: MAX6946 Evaluation Kit                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1 | 1 | Momentary pushbutton switch |
+| U1 | 1 | Maxim: MAX6946ATE+ (16-pin TQFN 3mm x 3mm) Top Mark: AES |
+| See jumper table for jumper settings | 11 | Shunts (J2, JU1) |
+| - | 1 | PC Board: MAX6946 Evaluation Kit |
 
 ## MAX6946EVKIT Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX6946.EXE             | Executes the application program           |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| Ftd2xx.INF              | USB device driver file                     |
-| TROUBLESHOOTING_USB.PDF | USB troubleshooting guide                  |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX6946.EXE | Executes the application program |
+| UNINST.INI | Uninstalls the EV kit software |
+| Ftd2xx.INF | USB device driver file |
+| TROUBLESHOOTING_USB.PDF | USB troubleshooting guide |
 
 ## Quick Start
 
@@ -173,10 +173,10 @@ The clock and data input pins can also be accessed at the SCL and SDA EV kit PCB
 
 ## Table 1. Voltage Source Selection (Jumper JU1)
 
-| SHUNT POSITION   | EV KIT FUNCTION                                                                                     |
-|------------------|-----------------------------------------------------------------------------------------------------|
-| Installed*       | Power supplied from the CMAXQUSB. Note: Verify that the CMAXQUSB JU1 voltage is configured to 3.3V. |
-| Not installed    | User-supplied power source required at the EV kit VDD and GND pads.                                 |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Installed* | Power supplied from the CMAXQUSB. Note: Verify that the CMAXQUSB JU1 voltage is configured to 3.3V. |
+| Not installed | User-supplied power source required at the EV kit VDD and GND pads. |
 
 ## MAX6946 Evaluation Kit/Evaluation System
 
@@ -186,10 +186,10 @@ The MAX6946 EV kit PCB can also be used to evaluate the MAX6947 10-port expander
 
 Table 2. MAX6947 Slave Address Selection (Jumper JU2)
 
-| SHUNT POSITION   | AD0 PIN          | MAX6947 SLAVE ADDRESS   |
-|------------------|------------------|-------------------------|
-| 1-2              | Connected to VDD | 0x40                    |
-| 2-3              | Connected to GND | 0x48                    |
+| SHUNT POSITION | AD0 PIN | MAX6947 SLAVE ADDRESS |
+| - | - | - |
+| 1-2 | Connected to VDD | 0x40 |
+| 2-3 | Connected to GND | 0x48 |
 
 ## Detailed Description of Software
 

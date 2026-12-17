@@ -9,21 +9,21 @@ The MAX770 EV kit comes with a MAX770CSA IC, but i t   c an  also  evaluate  the
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| C1            |     1 | 150µF, 10V low-ESR tantalum capacitor Sprague 595D157X0010D7 AVX TPSE227M010R0100 |
-| C2            |     1 | 330µF, 10V low-ESR tantalum capacitor Sprague 595D337X001047 AVX TPSE337M006R0100 |
-| C3, C4        |     2 | 0.1µF, 50V ceramic capacitors                                                     |
-| D1            |     1 | Schottky diode 1N5820 or Nihon NSQ03A02 (BV = 20V, I MAX = 3A)                    |
-| J1            |     1 | 3-pin header                                                                      |
-| L1            |     1 | 22µH power inductor Sumida CDR125-220 (I SAT = 2.3A, R SERIES = 50m Ω )           |
-| N1            |     1 | N-channel FET Motorola MTD20N03HDL (BV = 30V, R DS(ON) = 40m Ω @ V GS = 5V)       |
-| R1            |     1 | 0.075 Ω resistor (low inductance) IRC LR2010-01-R075-F or Dale WSL-2512-01-R075-F |
-| R2, R3        |     0 | Open                                                                              |
-| U1            |     1 | MAX770CSA (8-pin SO)                                                              |
-| None          |     1 | Shunt                                                                             |
-| None          |     1 | PC board                                                                          |
-| None          |     1 | MAX770 data sheet                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 150µF, 10V low-ESR tantalum capacitor Sprague 595D157X0010D7 AVX TPSE227M010R0100 |
+| C2 | 1 | 330µF, 10V low-ESR tantalum capacitor Sprague 595D337X001047 AVX TPSE337M006R0100 |
+| C3, C4 | 2 | 0.1µF, 50V ceramic capacitors |
+| D1 | 1 | Schottky diode 1N5820 or Nihon NSQ03A02 (BV = 20V, I MAX = 3A) |
+| J1 | 1 | 3-pin header |
+| L1 | 1 | 22µH power inductor Sumida CDR125-220 (I SAT = 2.3A, R SERIES = 50m Ω ) |
+| N1 | 1 | N-channel FET Motorola MTD20N03HDL (BV = 30V, R DS(ON) = 40m Ω @ V GS = 5V) |
+| R1 | 1 | 0.075 Ω resistor (low inductance) IRC LR2010-01-R075-F or Dale WSL-2512-01-R075-F |
+| R2, R3 | 0 | Open |
+| U1 | 1 | MAX770CSA (8-pin SO) |
+| None | 1 | Shunt |
+| None | 1 | PC board |
+| None | 1 | MAX770 data sheet |
 
 <!-- image -->
 
@@ -42,25 +42,25 @@ The MAX770 EV kit comes with a MAX770CSA IC, but i t   c an  also  evaluate  the
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | PIN-PACKAGE   |
-|----------------|---------------|---------------|
-| MAX770EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX770EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER    | PHONE                         | FAX            |
-|-------------|-------------------------------|----------------|
-| AVX         | (803) 946-0690 (800) 282-4975 | (803) 626-3123 |
-| Coilcraft   | (847) 639-6400                | (847) 639-1469 |
-| Coiltronics | (561) 241-7876                | (561) 241-9339 |
-| Dale        | (605) 668-4131                | (605) 665-1627 |
-| IRC         | (512) 992-7900                | (512) 992-3377 |
-| Matsuo      | (714) 969-2491                | (714) 960-6492 |
-| Motorola    | (602) 303-5454                | (602) 994-6430 |
-| Nihon       | (805) 867-2555                | (805) 867-2698 |
-| Siliconix   | (408) 988-8000 (800) 554-5565 | (408) 970-3950 |
-| Sprague     | (603) 224-1961                | (603) 224-1430 |
-| Sumida      | (847) 956-0666                | (847) 956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 (800) 282-4975 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Coiltronics | (561) 241-7876 | (561) 241-9339 |
+| Dale | (605) 668-4131 | (605) 665-1627 |
+| IRC | (512) 992-7900 | (512) 992-3377 |
+| Matsuo | (714) 969-2491 | (714) 960-6492 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Nihon | (805) 867-2555 | (805) 867-2698 |
+| Siliconix | (408) 988-8000 (800) 554-5565 | (408) 970-3950 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (847) 956-0666 | (847) 956-0702 |
 
 1
 
@@ -84,10 +84,10 @@ The 3-pin header J1 selects shutdown mode. Table 1 lists the selectable jumper o
 
 Table 1.  Jumper J1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX770 OUTPUT                    |
-|------------------|------------------|----------------------------------|
-| 2 & 3            | Connected to V+  | Shutdown mode, V OUT = V+ - 0.4V |
-| 1 & 2            | Connected to GND | MAX770 enabled, V OUT = 5.0V     |
+| SHUNT LOCATION | SHDN PIN | MAX770 OUTPUT |
+| - | - | - |
+| 2 & 3 | Connected to V+ | Shutdown mode, V OUT = V+ - 0.4V |
+| 1 & 2 | Connected to GND | MAX770 enabled, V OUT = 5.0V |
 
 ## Inductor Selection
 

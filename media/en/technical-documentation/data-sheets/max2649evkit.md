@@ -7,27 +7,27 @@ The MAX2649 EV kit is assembled with an associated IC and incorporates input and
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| C1, C4, C6    |     3 | 3.9pF ceramic capacitors (0402) Murata GJ61555C1H3R9B  |
-| C2            |     1 | 0.75pF ceramic capacitor (0402) Murata GJ61555C1HR75B  |
-| C3            |     1 | 22pF ceramic capacitor (0402) Murata GRP1555C1H220J    |
-| C5            |     1 | 20pF ceramic capacitor (0402) Murata GRP1555C1H200J    |
-| C7            |     1 | 1pF ceramic capacitor (0402) Murata GRP1555C1H1R0B     |
-| C8            |     1 | 100pF ceramic capacitor (0402) Murata GRP1555C1H101J   |
-| C9            |     1 | 0.01µF ceramic capacitor (0402) Murata GRP1555R71C103K |
-| C10           |     1 | 8.2pF ceramic capacitor (0402) Murata GRP1555C1H8R2B   |
-| L1, L2        |     2 | 1.2nH inductors (0402) Toko LL1005-FH1N2S              |
-| L3            |     1 | 22nH inductor (0402) Toko LL1005-FH22NJ                |
-| R2            |     1 | 100 Ω ± 1% resistor                                    |
-| R3            |     1 | 200 Ω ± 5% resistor                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C6 | 3 | 3.9pF ceramic capacitors (0402) Murata GJ61555C1H3R9B |
+| C2 | 1 | 0.75pF ceramic capacitor (0402) Murata GJ61555C1HR75B |
+| C3 | 1 | 22pF ceramic capacitor (0402) Murata GRP1555C1H220J |
+| C5 | 1 | 20pF ceramic capacitor (0402) Murata GRP1555C1H200J |
+| C7 | 1 | 1pF ceramic capacitor (0402) Murata GRP1555C1H1R0B |
+| C8 | 1 | 100pF ceramic capacitor (0402) Murata GRP1555C1H101J |
+| C9 | 1 | 0.01µF ceramic capacitor (0402) Murata GRP1555R71C103K |
+| C10 | 1 | 8.2pF ceramic capacitor (0402) Murata GRP1555C1H8R2B |
+| L1, L2 | 2 | 1.2nH inductors (0402) Toko LL1005-FH1N2S |
+| L3 | 1 | 22nH inductor (0402) Toko LL1005-FH22NJ |
+| R2 | 1 | 100 Ω ± 1% resistor |
+| R3 | 1 | 200 Ω ± 5% resistor |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Murata     | 800-831-9172 | 814-238-0490 |
-| Toko       | 408-432-8281 | 408-943-9790 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Murata | 800-831-9172 | 814-238-0490 |
+| Toko | 408-432-8281 | 408-943-9790 |
 
 UCSP is a trademark of Maxim Integrated Products, Inc.
 
@@ -42,8 +42,8 @@ UCSP is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE    |
-|--------------|----------------|---------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX2649EVKIT | -40°C to +85°C | 2 × 3 UCSP TM |
 
 ## Quick Start
@@ -56,14 +56,14 @@ Table 1 lists the required test equipment to verify the MAX2649 operation. It is
 
 ## Table 1. Test Equipment
 
-| EQUIPMENT            | DESCRIPTION                                                                                                     |
-|----------------------|-----------------------------------------------------------------------------------------------------------------|
-| RF Signal Generators | Capable of delivering 0dBm of output power up to 6GHz (HP 8648C or equivalent)                                  |
+| EQUIPMENT | DESCRIPTION |
+| - | - |
+| RF Signal Generators | Capable of delivering 0dBm of output power up to 6GHz (HP 8648C or equivalent) |
 | RF Spectrum Analyzer | Capable of covering the operating frequencies of the device as well as a few harmonics (HP 8561E or equivalent) |
-| Power Supply         | Capable of 30mA at +2.7V to +3.6V                                                                               |
-| Power Meter          | Capable of measuring 20dBm                                                                                      |
-| Ammeter              | To measure supply current (optional)                                                                            |
-| Network Analyzer     | To measure small-signal return loss and gain (optional, HP 8753D or equivalent)                                 |
+| Power Supply | Capable of 30mA at +2.7V to +3.6V |
+| Power Meter | Capable of measuring 20dBm |
+| Ammeter | To measure supply current (optional) |
+| Network Analyzer | To measure small-signal return loss and gain (optional, HP 8753D or equivalent) |
 
 ## Connections and Setup
 

@@ -60,15 +60,15 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER     | SHUNT POSITION   | FUNCTION                                                 |
-|------------|------------------|----------------------------------------------------------|
-| JU3_EN1    | 1-2              | Buck1 controller enabled                                 |
-| JU2_EN2    | 1-2              | Buck2 controller enabled                                 |
-| JU2_SUPSW2 | 2-3              | Buck2 input supplied by V BATTF                          |
-| JU4_FSYNC  | 1-2              | FSYNC is pulled to V BIAS enabling FPWM mode             |
-| JU_PGOOD1  | Installed        | PGOOD1 is pulled up to V BIAS when OUT1 is in regulation |
-| JU_PGOOD2  | Installed        | PGOOD2 is pulled up to V BIAS when OUT2 is in regulation |
-| JU5_EXTVCC | 1-4              | EXTVCC is connected to V OUT1                            |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU3_EN1 | 1-2 | Buck1 controller enabled |
+| JU2_EN2 | 1-2 | Buck2 controller enabled |
+| JU2_SUPSW2 | 2-3 | Buck2 input supplied by V BATTF |
+| JU4_FSYNC | 1-2 | FSYNC is pulled to V BIAS enabling FPWM mode |
+| JU_PGOOD1 | Installed | PGOOD1 is pulled up to V BIAS when OUT1 is in regulation |
+| JU_PGOOD2 | Installed | PGOOD2 is pulled up to V BIAS when OUT2 is in regulation |
+| JU5_EXTVCC | 1-4 | EXTVCC is connected to V OUT1 |
 
 ## Detailed Description
 
@@ -110,8 +110,8 @@ When the voltage source on EXTVCC drops below 2.9V, the internal LDO is enabled 
 
 ## Ordering Information
 
-| PART           | TYPE                  |
-|----------------|-----------------------|
+| PART | TYPE |
+| - | - |
 | MAX20457EVKIT# | 5V/3.3V/2.1MHz EV Kit |
 
 # Denotes RoHS compliant.
@@ -126,26 +126,26 @@ See  the MAX20457  IC  Datasheet  for  part  variant details  and  contact  the 
 
 ## MAX20457 EV Kit Bill of Materials
 
-| DESIGNATION     |   QTY | DESCRIPTION                                             | MFG PART #                 |
-|-----------------|-------|---------------------------------------------------------|----------------------------|
-| C7-C9           |     3 | 22µF ±10%, 10V X7R ceramic capacitor (1206)             | MURATA GRM31CR71A226KE15   |
-| C11, C12        |     2 | 100µF ±10%, 50V X7R ceramic capacitor (0402)            | TDK CGA2B3X7R1H104K        |
-| C13             |     1 | 2.2µF ±10%, 6.3V X7R ceramic capacitor (0603)           | TDK CGA3E1X7R0J225K080AC   |
-| C15             |     1 | 4.7µF ±10%, 16V X7R ceramic capacitor (0603)            | MURATA GRM188Z71C475KE21   |
-| C1, C3, C5      |     3 | 4.7µF ±10%, 50V X7R ceramic capacitor (1206)            | TDK CGA5L3X7R1H475K160AB   |
-| C21             |     1 | 47µF ±20%, 50V aluminum electrolytic capacitor (CASE_D) | PANASONIC EEE-FT1H470AP    |
-| L1, L2          |     2 | 2.2µH ±20%, 9.7A composite inductor                     | COILCRAFT XAL5030-222ME    |
-| R1,R2, R12, R14 |     4 | 0Ω ± 0%; thick film resistor (0603)                     | VISHAY DALE CRCW06030000Z0 |
-| R5, R8          |     2 | 51.1kΩ ±1%, 0.1W thick film resistor (0603)             | VISHAY DALE CRCW060351K1FK |
-| U1              |     1 | 36V Dual Synchronous Buck Converter                     | MAX20457ATIE/VY+           |
-| -               |     1 | PCB: MAX20457 Evaluation Kit                            |                            |
+| DESIGNATION | QTY | DESCRIPTION | MFG PART # |
+| - | - | - | - |
+| C7-C9 | 3 | 22µF ±10%, 10V X7R ceramic capacitor (1206) | MURATA GRM31CR71A226KE15 |
+| C11, C12 | 2 | 100µF ±10%, 50V X7R ceramic capacitor (0402) | TDK CGA2B3X7R1H104K |
+| C13 | 1 | 2.2µF ±10%, 6.3V X7R ceramic capacitor (0603) | TDK CGA3E1X7R0J225K080AC |
+| C15 | 1 | 4.7µF ±10%, 16V X7R ceramic capacitor (0603) | MURATA GRM188Z71C475KE21 |
+| C1, C3, C5 | 3 | 4.7µF ±10%, 50V X7R ceramic capacitor (1206) | TDK CGA5L3X7R1H475K160AB |
+| C21 | 1 | 47µF ±20%, 50V aluminum electrolytic capacitor (CASE_D) | PANASONIC EEE-FT1H470AP |
+| L1, L2 | 2 | 2.2µH ±20%, 9.7A composite inductor | COILCRAFT XAL5030-222ME |
+| R1,R2, R12, R14 | 4 | 0Ω ± 0%; thick film resistor (0603) | VISHAY DALE CRCW06030000Z0 |
+| R5, R8 | 2 | 51.1kΩ ±1%, 0.1W thick film resistor (0603) | VISHAY DALE CRCW060351K1FK |
+| U1 | 1 | 36V Dual Synchronous Buck Converter | MAX20457ATIE/VY+ |
+| - | 1 | PCB: MAX20457 Evaluation Kit |  |
 
-| CHANGES FOR 400kHz VERSION   | CHANGES FOR 400kHz VERSION   | CHANGES FOR 400kHz VERSION                  | CHANGES FOR 400kHz VERSION   |
-|------------------------------|------------------------------|---------------------------------------------|------------------------------|
-| DESIGNATION                  | QTY                          | DESCRIPTION                                 | MFG PART #                   |
-| C7-C9                        | 3                            | 47µF ±10% 10V ceramic capacitor X7R (1210)  | MURATA GRM32ER71A476KE15L    |
-| C10                          | 1                            | 22µF ±10%, 10V X7R ceramic capacitor (1206) | MURATA GRM31CR71A226KE15     |
-| L1,L2                        | 2                            | 10µH ±20% composite Inductor                | COILCRAFT XAL5050-103MEB     |
+| CHANGES FOR 400kHz VERSION | CHANGES FOR 400kHz VERSION | CHANGES FOR 400kHz VERSION | CHANGES FOR 400kHz VERSION |
+| - | - | - | - |
+| DESIGNATION | QTY | DESCRIPTION | MFG PART # |
+| C7-C9 | 3 | 47µF ±10% 10V ceramic capacitor X7R (1210) | MURATA GRM32ER71A476KE15L |
+| C10 | 1 | 22µF ±10%, 10V X7R ceramic capacitor (1206) | MURATA GRM31CR71A226KE15 |
+| L1,L2 | 2 | 10µH ±20% composite Inductor | COILCRAFT XAL5050-103MEB |
 
 │
 
@@ -191,9 +191,9 @@ MAX20457 EV Kit Silkscreen Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

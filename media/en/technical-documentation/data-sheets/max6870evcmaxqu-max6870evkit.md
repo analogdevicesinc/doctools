@@ -32,28 +32,28 @@ Evaluate: MAX6870-MAX6875
 
 The MAX6870 EV software is designed for use with the complete  EV  system  MAX6870EVCMAXQU  (includes CMAXQUSB module together with MAX6870EVKIT).
 
-| PART             | TEMP RANGE   | INTERFACE TYPE        |
-|------------------|--------------|-----------------------|
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
 | MAX6870EVCMAXQU# | 0°C to +70°C | Windows software, USB |
 
 ## Parts List
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX6870EVKIT |     1 | MAX6870 evaluation kit |
-| CMAXQUSB     |     1 | Command module         |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6870EVKIT | 1 | MAX6870 evaluation kit |
+| CMAXQUSB | 1 | Command module |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF, 6.3V X7R ceramic capacitors (0603) TDK C1608X7R0J105K                                                                               |
-| C3-C7         |     5 | 0.1µF, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K                                                                              |
-| C8            |     0 | Open (0603)                                                                                                                              |
-| JU1-JU8       |     8 | 3-pin headers                                                                                                                            |
-| JU9-JU14      |     0 | Open                                                                                                                                     |
-| H1-H4         |     4 | 8-pin headers                                                                                                                            |
-| D1            |     1 | 30V, 200mA Schottky diode (SOT23) Zetex BAT54CTA common cathode Diodes Incorporated BAT54C Fairchild BAT54C General Semiconductor BAT54C |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF, 6.3V X7R ceramic capacitors (0603) TDK C1608X7R0J105K |
+| C3-C7 | 5 | 0.1µF, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C8 | 0 | Open (0603) |
+| JU1-JU8 | 8 | 3-pin headers |
+| JU9-JU14 | 0 | Open |
+| H1-H4 | 4 | 8-pin headers |
+| D1 | 1 | 30V, 200mA Schottky diode (SOT23) Zetex BAT54CTA common cathode Diodes Incorporated BAT54C Fairchild BAT54C General Semiconductor BAT54C |
 
 <!-- image -->
 
@@ -61,22 +61,22 @@ The MAX6870 EV software is designed for use with the complete  EV  system  MAX68
 
 ## Component List (continued)
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                              |
-|---------------------------------------|-------|----------------------------------------------------------|
-| LED1-LED4, LED9, LED12, LED14, LED15  |     8 | Red LEDs (T1-3/4)                                        |
-| LED5-LED8, LED10, LED11, LED13, LED16 |     8 | Green LEDs (T1-3/4)                                      |
-| P1                                    |     1 | 2 x 10 right-angle receptacle                            |
-| Q1-Q4                                 |     4 | Logic-level FETs, 2.7A at 30V (SOT23) Fairchild FDN359AN |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| LED1-LED4, LED9, LED12, LED14, LED15 | 8 | Red LEDs (T1-3/4) |
+| LED5-LED8, LED10, LED11, LED13, LED16 | 8 | Green LEDs (T1-3/4) |
+| P1 | 1 | 2 x 10 right-angle receptacle |
+| Q1-Q4 | 4 | Logic-level FETs, 2.7A at 30V (SOT23) Fairchild FDN359AN |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX            | WEBSITE               |
-|-----------------------|--------------|----------------|-----------------------|
-| Diodes Inc            | 805-446-4800 | 805-446-4850   | www.diodes.com        |
-| Fairchild             | 888-522-5372 | Local rep only | www.fairchildsemi.com |
-| General Semiconductor | 760-804-9258 | 760-804-9259   | www.gensemi.com       |
-| TDK                   | 847-803-6100 | 847-390-4405   | www.component.tdk.com |
-| Zetex USA             | 631-543-7100 | 631-864-7630   | www.zetex.com         |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Diodes Inc | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild | 888-522-5372 | Local rep only | www.fairchildsemi.com |
+| General Semiconductor | 760-804-9258 | 760-804-9259 | www.gensemi.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Zetex USA | 631-543-7100 | 631-864-7630 | www.zetex.com |
 
 Note: Indicate you are using the MAX6870 when contacting these component suppliers.
 
@@ -106,14 +106,14 @@ Before you begin, the following equipment is needed:
 
 Evaluate: MAX6870-MAX6875
 
-| DESIGNATION   |   QTY | DESCRIPTION                |
-|---------------|-------|----------------------------|
-| R1, R2        |     2 | 100kΩ ±5% resistors (0805) |
-| R3-R18        |    16 | 1kΩ ±5% resistors (0805)   |
-| R19           |     1 | 100Ω ±5% resistor (0805)   |
-| U1            |     1 | MAX6870ETJ (32-pin QFN)    |
-| None          |     8 | Shunts                     |
-| None          |     1 | PC board, MAX6870 EV kit   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 100kΩ ±5% resistors (0805) |
+| R3-R18 | 16 | 1kΩ ±5% resistors (0805) |
+| R19 | 1 | 100Ω ±5% resistor (0805) |
+| U1 | 1 | MAX6870ETJ (32-pin QFN) |
+| None | 8 | Shunts |
+| None | 1 | PC board, MAX6870 EV kit |
 
 ## MAX6870 Evaluation Kit/ Evaluation System
 
@@ -215,11 +215,11 @@ Tables 1-13 are jumper function tables.
 
 ## Table 1. Jumper JU1
 
-| JU1 SHUNT POSITION   | FUNCTION                                                               |
-|----------------------|------------------------------------------------------------------------|
-| Open                 | PO1 available for user circuitry. LED11, LED12, OUT3, Q2 disconnected. |
-| 1-2                  | PO1 low lights LED12; Q2 gate is left floating.                        |
-| 2-3*                 | PO1 high turns on Q2, connecting OUT3to IN3. LED11 lights if IN3 > 3V. |
+| JU1 SHUNT POSITION | FUNCTION |
+| - | - |
+| Open | PO1 available for user circuitry. LED11, LED12, OUT3, Q2 disconnected. |
+| 1-2 | PO1 low lights LED12; Q2 gate is left floating. |
+| 2-3* | PO1 high turns on Q2, connecting OUT3to IN3. LED11 lights if IN3 > 3V. |
 
 *Indicates default configuration, set by an installed shunt.
 
@@ -229,61 +229,61 @@ Tables 1-13 are jumper function tables.
 
 ## Table 2. Jumper JU2
 
-| JU2 SHUNT POSITION   | FUNCTION                                                                |
-|----------------------|-------------------------------------------------------------------------|
-| Open                 | PO2 available for user circuitry. LED9, LED10, OUT4, Q1 disconnected.   |
-| 1-2                  | PO2 low lights LED9; Q1 gate is left floating.                          |
-| 2-3*                 | PO2 high turns on Q1, connecting OUT4 to IN4. LED10 lights if IN4 > 3V. |
+| JU2 SHUNT POSITION | FUNCTION |
+| - | - |
+| Open | PO2 available for user circuitry. LED9, LED10, OUT4, Q1 disconnected. |
+| 1-2 | PO2 low lights LED9; Q1 gate is left floating. |
+| 2-3* | PO2 high turns on Q1, connecting OUT4 to IN4. LED10 lights if IN4 > 3V. |
 
 ## Table 3. Jumper JU3
 
-| JU3 SHUNT POSITION   | FUNCTION                                                                |
-|----------------------|-------------------------------------------------------------------------|
-| Open                 | PO3 available for user circuitry. LED14, LED13, OUT5, Q3 disconnected.  |
-| 1-2                  | PO3 low lights LED14; Q3 gate is left floating.                         |
-| 2-3*                 | PO3 high turns on Q3, connecting OUT5 to IN5. LED13 lights if IN5 > 3V. |
+| JU3 SHUNT POSITION | FUNCTION |
+| - | - |
+| Open | PO3 available for user circuitry. LED14, LED13, OUT5, Q3 disconnected. |
+| 1-2 | PO3 low lights LED14; Q3 gate is left floating. |
+| 2-3* | PO3 high turns on Q3, connecting OUT5 to IN5. LED13 lights if IN5 > 3V. |
 
 ## Table 4. Jumper JU4
 
-| JU4 SHUNT POSITION   | FUNCTION                                                                |
-|----------------------|-------------------------------------------------------------------------|
-| Open                 | PO4 available for user circuitry. LED15, LED16, OUT6, Q4 disconnected.  |
-| 1-2                  | PO4 low lights LED15; Q4 gate is left floating.                         |
-| 2-3*                 | PO4 high turns on Q4, connecting OUT6 to IN6. LED16 lights if IN6 > 3V. |
+| JU4 SHUNT POSITION | FUNCTION |
+| - | - |
+| Open | PO4 available for user circuitry. LED15, LED16, OUT6, Q4 disconnected. |
+| 1-2 | PO4 low lights LED15; Q4 gate is left floating. |
+| 2-3* | PO4 high turns on Q4, connecting OUT6 to IN6. LED16 lights if IN6 > 3V. |
 
 ## Table 5. Jumper JU5
 
-| JU5 SHUNT POSITION   | FUNCTION                                                                                          |
-|----------------------|---------------------------------------------------------------------------------------------------|
-| Open                 | PO5 available for user circuitry.LED1, LED8 disconnected.                                         |
-| 1-2*                 | PO5 low lights LED1.                                                                              |
-| 2-3                  | PO5 high lights LED8 (unless configured in open-drain modeor insufficient pullup source voltage). |
+| JU5 SHUNT POSITION | FUNCTION |
+| - | - |
+| Open | PO5 available for user circuitry.LED1, LED8 disconnected. |
+| 1-2* | PO5 low lights LED1. |
+| 2-3 | PO5 high lights LED8 (unless configured in open-drain modeor insufficient pullup source voltage). |
 
 Evaluate: MAX6870-MAX6875
 
 ## Table 6. Jumper JU6
 
-| JU6 SHUNT POSITION   | FUNCTION                                                                                          |
-|----------------------|---------------------------------------------------------------------------------------------------|
-| Open                 | PO6 available for user circuitry.LED2, LED7 disconnected.                                         |
-| 1-2*                 | PO6 low lights LED2.                                                                              |
-| 2-3                  | PO6 high lights LED7 (unless configured in open-drain modeor insufficient pullup source voltage). |
+| JU6 SHUNT POSITION | FUNCTION |
+| - | - |
+| Open | PO6 available for user circuitry.LED2, LED7 disconnected. |
+| 1-2* | PO6 low lights LED2. |
+| 2-3 | PO6 high lights LED7 (unless configured in open-drain modeor insufficient pullup source voltage). |
 
 ## Table 7. Jumper JU7
 
-| JU7 SHUNT POSITION   | FUNCTION                                                                                           |
-|----------------------|----------------------------------------------------------------------------------------------------|
-| Open                 | PO7 available for user circuitry.LED3, LED6 disconnected.                                          |
-| 1-2*                 | PO7 low lights LED3.                                                                               |
-| 2-3                  | PO7 high lights LED6 (unless configured in open-drain mode or insufficient pullup source voltage). |
+| JU7 SHUNT POSITION | FUNCTION |
+| - | - |
+| Open | PO7 available for user circuitry.LED3, LED6 disconnected. |
+| 1-2* | PO7 low lights LED3. |
+| 2-3 | PO7 high lights LED6 (unless configured in open-drain mode or insufficient pullup source voltage). |
 
 ## Table 8. Jumper JU8
 
-| JU8 SHUNT POSITION   | FUNCTION                                                                                          |
-|----------------------|---------------------------------------------------------------------------------------------------|
-| Open                 | PO8 available for user circuitry.LED4, LED5 disconnected.                                         |
-| 1-2*                 | PO8 low lights LED4.                                                                              |
-| 2-3                  | PO8 high lights LED5 (unless configured in open-drain modeor insufficient pullup source voltage). |
+| JU8 SHUNT POSITION | FUNCTION |
+| - | - |
+| Open | PO8 available for user circuitry.LED4, LED5 disconnected. |
+| 1-2* | PO8 low lights LED4. |
+| 2-3 | PO8 high lights LED5 (unless configured in open-drain modeor insufficient pullup source voltage). |
 
 │
 
@@ -293,40 +293,40 @@ Evaluate: MAX6870-MAX6875
 
 ## Table 9. Jumpers JU9, JU10 (Device Address Selection)
 
-| JU9 SHUNT POSITION   | JU10 SHUNT POSITION   |   A0 |   A1 | DEVICEADDRESS   |
-|----------------------|-----------------------|------|------|-----------------|
-| Closed*              | Closed*               |    0 |    0 | 1010 00x r/w    |
-| Open                 | Closed                |    1 |    0 | 1010 01x r/w    |
-| Closed               | Open                  |    0 |    1 | 1010 10x r/w    |
-| Open                 | Open                  |    1 |    1 | 1010 11x r/w    |
+| JU9 SHUNT POSITION | JU10 SHUNT POSITION | A0 | A1 | DEVICEADDRESS |
+| - | - | - | - | - |
+| Closed* | Closed* | 0 | 0 | 1010 00x r/w |
+| Open | Closed | 1 | 0 | 1010 01x r/w |
+| Closed | Open | 0 | 1 | 1010 10x r/w |
+| Open | Open | 1 | 1 | 1010 11x r/w |
 
 ## Table 10. Jumper JU11 ( MR )
 
-| JU11 SHUNT POSITION   |   MR | FUNCTION         |
-|-----------------------|------|------------------|
-| Open*                 |    1 | Normal operation |
-| Closed                |    0 | Manual reset     |
+| JU11 SHUNT POSITION | MR | FUNCTION |
+| - | - | - |
+| Open* | 1 | Normal operation |
+| Closed | 0 | Manual reset |
 
 ## Table 11. Jumper JU12 ( MARGIN )
 
-| JU12 SHUNT POSITION   |   MARGIN | FUNCTION                                                                                              |
-|-----------------------|----------|-------------------------------------------------------------------------------------------------------|
-| Open*                 |        1 | Normal operation.                                                                                     |
-| Closed                |        0 | User test mode: PO outputs are set to their configured MARGIN state. Refer to the MAX6870 data sheet. |
+| JU12 SHUNT POSITION | MARGIN | FUNCTION |
+| - | - | - |
+| Open* | 1 | Normal operation. |
+| Closed | 0 | User test mode: PO outputs are set to their configured MARGIN state. Refer to the MAX6870 data sheet. |
 
 ## Table 12. Jumper JU13 (Device Power)
 
-| JU13 SHUNT POSITION   | FUNCTION                                                                         |
-|-----------------------|----------------------------------------------------------------------------------|
-| Open                  | U1 must be powered by a user-supplied external supply connected to IN1, IN3-IN6. |
-| Closed*               | U1 input IN1 is powered from connector P1 5V supply (the CMAXQUSB module).       |
+| JU13 SHUNT POSITION | FUNCTION |
+| - | - |
+| Open | U1 must be powered by a user-supplied external supply connected to IN1, IN3-IN6. |
+| Closed* | U1 input IN1 is powered from connector P1 5V supply (the CMAXQUSB module). |
 
 ## Table 13. Jumper JU14 (LED Power)
 
-| JU14 SHUNT POSITION   | FUNCTION                                                                 |
-|-----------------------|--------------------------------------------------------------------------|
-| Open                  | LED1-LED16 are unused, or can be externally powered.                     |
-| Closed*               | LED1-LED16 are powered from connector P1 5V supply (the CMAXQUSBmodule). |
+| JU14 SHUNT POSITION | FUNCTION |
+| - | - |
+| Open | LED1-LED16 are unused, or can be externally powered. |
+| Closed* | LED1-LED16 are powered from connector P1 5V supply (the CMAXQUSBmodule). |
 
 *Indicates default configuration, which is a trace on the PC board.
 
@@ -416,12 +416,12 @@ Figure 12. MAX6870 EV Kit PC Board Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                        | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------|-----------------|
-|                 0 | 9/04            | Initial release                    | -               |
-|                 1 | 8/05            | Replace CMOD232 with CMAXQUSB      | 1, 2            |
-|                 2 | 1/21            | Updated Ordering Information table | 1               |
-|                 3 | 3/21            | Updated Ordering Information table | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/04 | Initial release | - |
+| 1 | 8/05 | Replace CMOD232 with CMAXQUSB | 1, 2 |
+| 2 | 1/21 | Updated Ordering Information table | 1 |
+| 3 | 3/21 | Updated Ordering Information table | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

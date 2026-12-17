@@ -30,19 +30,19 @@ Following the jumper configuration as listed in Table 1 and Figure 1:
 
 ## Table 1. MAX77829 Evaluation Kit Jumper Configuration
 
-| JUMPER     | TYPE   | FUNCTION                                                               | DEFAULT CONDITION   |
-|------------|--------|------------------------------------------------------------------------|---------------------|
-| JU1        | 2-pin  | Connecting WLED1, LED String 1                                         | Install             |
-| JU2        | 2-pin  | Connecting WLED2, LED String 2                                         | Install             |
-| JU3        | 2-pin  | Connecting THM potentiometer                                           | Install             |
-| JU4, JU13  | 3-pin  | Short 1 or 2 LEDs in LED String 1 and 2, respectively                  | Open                |
-| JU12, JU14 | 2-pin  | Connecting THM Potentiometer                                           | Open                |
-| JU5, JU15  | 2-pin  | Connecting IN_FLED1 and IN_FLED2 pins and the flash LEDs, respectively | Install             |
-| JU6        | 2-pin  | Connecting THM Potentiometer                                           | Install             |
-| JU7- JU11  | 2-pin  | Connecting THM Potentiometer                                           | Open                |
-| JU16       | 2-pin  | Connecting THM Potentiometer                                           | Install             |
-| JU17       | 2-pin  | Connecting THM Potentiometer                                           | Install             |
-| JU18       | 2-pin  | Connecting THM Potentiometer                                           | Open                |
+| JUMPER | TYPE | FUNCTION | DEFAULT CONDITION |
+| - | - | - | - |
+| JU1 | 2-pin | Connecting WLED1, LED String 1 | Install |
+| JU2 | 2-pin | Connecting WLED2, LED String 2 | Install |
+| JU3 | 2-pin | Connecting THM potentiometer | Install |
+| JU4, JU13 | 3-pin | Short 1 or 2 LEDs in LED String 1 and 2, respectively | Open |
+| JU12, JU14 | 2-pin | Connecting THM Potentiometer | Open |
+| JU5, JU15 | 2-pin | Connecting IN_FLED1 and IN_FLED2 pins and the flash LEDs, respectively | Install |
+| JU6 | 2-pin | Connecting THM Potentiometer | Install |
+| JU7- JU11 | 2-pin | Connecting THM Potentiometer | Open |
+| JU16 | 2-pin | Connecting THM Potentiometer | Install |
+| JU17 | 2-pin | Connecting THM Potentiometer | Install |
+| JU18 | 2-pin | Connecting THM Potentiometer | Open |
 
 <!-- image -->
 
@@ -194,8 +194,8 @@ See the  folllowing  links  for  component  list,  schematics, and PCB layout:
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX77829EVKIT# | EV kit |
 
 #Denotes RoHS compliant.
@@ -204,9 +204,9 @@ See the  folllowing  links  for  component  list,  schematics, and PCB layout:
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1 2 /15         | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1 2 /15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -216,49 +216,49 @@ Maxim Integrated cannot assume responsibility for use of any circuitry other tha
 
 Evaluates: MAX77829
 
-| MAX77829 Item   | BILL OF Qty   | MATERIALS (BOM), Reference Designator                                  | Rev 0; 11/15 Description                                                                                                                                                      | Part Name                             | Assembly   |
-|-----------------|---------------|------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|------------|
-| 1               | 1             | C4                                                                     | 0.1 µ F ±10%, 16V X7R ceramic capacitor 0402                                                                                                                                  | Murata, GRM155R71C104K                |            |
-| 2               | 1             | C3                                                                     | 0.47µF ±10%, 6.3V X7R ceramic capacitor 0603                                                                                                                                  | Taiyo Yuden, JMK107BJ474KA-T          |            |
-| 3               | 6             | C5 C8-9 C77-79                                                         | 10µF, 6.3V, X5R, ±10% Ceramic Capacitor 0603                                                                                                                                  | Taiyo Yuden, JMK107ABJ106MA-L         |            |
-| 4               | 3             | C11, C13-14                                                            | 1µF, 10V, X5R, ±20%, Ceramic Capacitor, 0402                                                                                                                                  | Taiyo-Yuden, LMK105BJ105MA            |            |
-| 5               | 1             | C62                                                                    | 1.0µF, 50V, X5R, ±10% Ceramic Capacitor 0603                                                                                                                                  | Murata, GRM188R61H105MAALD            |            |
-| 6               | 2             | C1 C6                                                                  | 2.2µF 25V X5R Ceramic Capacitor, 0603                                                                                                                                         | TDK, C1608X5R1E225M                   |            |
-| 7               | 1             | C7                                                                     | 2.2µF 6.3V X5R Ceramic Capacitor 0603                                                                                                                                         | Murata, GRM188R60J225ME19D            |            |
-| 8               | 1             | C10                                                                    | 2.2µF 6.3V X5R Ceramic Capacitor 0402                                                                                                                                         | Murata, GRM155R60J225ME19D            |            |
-| 9               | 1             | C12                                                                    | 4.7µF 6.3V X5R Ceramic Capacitor 0603                                                                                                                                         | Taiyo Yuden, JMK107BJ475KA-T          |            |
-| 10              | 4             | C2 C80-82                                                              | Open Ceramic Capacitor, 0603                                                                                                                                                  |                                       | NP         |
-| 11              | 1             | C15                                                                    | Open Ceramic Capacitor 0402                                                                                                                                                   |                                       | NP         |
-| 12              | 1             | C84                                                                    | 100µF, 6.3V, Tantalum Capacitor, 1210                                                                                                                                         | AVX, TCJB107M006R0070                 |            |
-| 13              | 1             | U1                                                                     | PMIC, 0.4MM PITCH, 7X8 WLP                                                                                                                                                    | Maxim, MAX77821                       | NP         |
-| 14              | 1             | J1                                                                     | CONNECTOR, THROUGH HOLE, .100" x .100" LATCH/EJECTOR HEADER, MALE, STRAIGHT ANGLE, 4 WALL, 40 PIN, FOR .094" TO .125" [2.39mm TO 3.18mm] THICK BOARD, Ic=1A, 55°C TO +105 ° C | - 3M, 3432-6303                       | NP         |
-| 15              | 1             | CON1 D102                                                              | 2X10 right angle female LED, Green 0603                                                                                                                                       |                                       |            |
-| 16              | 1             |                                                                        | receptacle SMBUS                                                                                                                                                              | LITE-ON LTST-C190GKT                  |            |
-| 17              | 1             | Q1                                                                     | Single P-Ch Power Trench MOSFET, uFET 2X2                                                                                                                                     | Fairchild, FDMA905P                   |            |
-| 18 19           | 2 1           | JU4 JU13 L1                                                            | 3 Pin Header, 0.1" 1µH, +/-30%, 46mohm typ,                                                                                                                                   | Cut to size Cyntec, PIME031B-1R0MS    |            |
-| 20              | 1             | L2                                                                     | 4.7µH, 216 mohm typ, 1.6A, 2520                                                                                                                                               | Toko, 1239AS-H 4R7N                   |            |
-| 21              | 16            | JU1-3 JU5-12 JU14-18                                                   | 2 Pin Header, 0.1"                                                                                                                                                            | Cut to size                           |            |
-| 22              | 20            | D2-17 D19-22                                                           | WHITE LIGHT EMITTING                                                                                                                                                          | OSRAM, LW-Y1SG                        |            |
-|                 | 2             |                                                                        | DIODE                                                                                                                                                                         |                                       |            |
-| 23 24           | 7             | D18 D23 BATTP GND1-3 GND5 PGCHG                                        | Flash LED White                                                                                                                                                               | OSRAM, LED_LW_F65G or OSRAM, LUW FQ6N |            |
-| 25 26           | 4 1           | VSYS M1-4                                                              | Maxim Loop Mounting Hole                                                                                                                                                      | Do not mount                          | NP         |
-| 27              | 4             | R2 R6 R20 R32-33                                                       | 0 SMT Resistor, 0603 0 SMT Resistor, 0402                                                                                                                                     |                                       |            |
-| 28 29           | 1 1           | R3 R4                                                                  | 1M SMT Resistor, 0603 47m SMT Resistor, 0603                                                                                                                                  |                                       | NP         |
-| 30              | 1             | R1                                                                     | Open SMT Resistor, 0603                                                                                                                                                       |                                       |            |
-| 32              | 2             | R7 R9                                                                  |                                                                                                                                                                               |                                       |            |
-| 31              | 3             | R21-23                                                                 |                                                                                                                                                                               |                                       |            |
-| 33              | 1             | R29                                                                    |                                                                                                                                                                               |                                       |            |
-| 34 35           | 2 1           | R24-25                                                                 | 470 SMT Resistor, 0402                                                                                                                                                        |                                       |            |
-| 36              | 1             | R26 R5                                                                 |                                                                                                                                                                               |                                       |            |
-| 37 38           | 6 2           | R10-14 R28                                                             | Open SMT Resistor, 0402                                                                                                                                                       |                                       | NP         |
-| 39              | 1             | R8 R30 D1                                                              | 40V, 1A Schottky diode,                                                                                                                                                       | Bourns, 3214W-1-105E                  |            |
-|                 |               |                                                                        | SOD323                                                                                                                                                                        | Central Semi, CMDSH05-4               |            |
-| 40              | 3             | SW1-TORCHEN SW4-FLASHEN SW4-MRSTB                                      | Momentary switch                                                                                                                                                              | Pansonic, EVQ-PHV03T                  |            |
-| 41              | 11            | AVL CHGIND FETDRV FLASHEN INOKB MBATDETB PVL THM TORCHEN VICHG WLEDPWM | Test Point small, Red                                                                                                                                                         | Keystone, 5000                        |            |
-| 42              | 5             | MRSTB RESETB SCL SDA INTB                                              | Test Point small, White                                                                                                                                                       | Keystone, 5002                        |            |
-| 43              | 7             | SAFEOUT INFLED VBYP WLEDOUT GND BATTN DCIN                             | Test Point Big, Red                                                                                                                                                           | Keystone, 5010                        |            |
-| 45              | 2             | DMDP                                                                   | Test Point                                                                                                                                                                    | PCB Test Point                        |            |
-| 46              | 1             | J7                                                                     | Micro AB receptacle SMD type, Bottom Mount                                                                                                                                    | Hirose, ZX62-AB-5PA                   |            |
+| MAX77829 Item | BILL OF Qty | MATERIALS (BOM), Reference Designator | Rev 0; 11/15 Description | Part Name | Assembly |
+| - | - | - | - | - | - |
+| 1 | 1 | C4 | 0.1 µ F ±10%, 16V X7R ceramic capacitor 0402 | Murata, GRM155R71C104K |  |
+| 2 | 1 | C3 | 0.47µF ±10%, 6.3V X7R ceramic capacitor 0603 | Taiyo Yuden, JMK107BJ474KA-T |  |
+| 3 | 6 | C5 C8-9 C77-79 | 10µF, 6.3V, X5R, ±10% Ceramic Capacitor 0603 | Taiyo Yuden, JMK107ABJ106MA-L |  |
+| 4 | 3 | C11, C13-14 | 1µF, 10V, X5R, ±20%, Ceramic Capacitor, 0402 | Taiyo-Yuden, LMK105BJ105MA |  |
+| 5 | 1 | C62 | 1.0µF, 50V, X5R, ±10% Ceramic Capacitor 0603 | Murata, GRM188R61H105MAALD |  |
+| 6 | 2 | C1 C6 | 2.2µF 25V X5R Ceramic Capacitor, 0603 | TDK, C1608X5R1E225M |  |
+| 7 | 1 | C7 | 2.2µF 6.3V X5R Ceramic Capacitor 0603 | Murata, GRM188R60J225ME19D |  |
+| 8 | 1 | C10 | 2.2µF 6.3V X5R Ceramic Capacitor 0402 | Murata, GRM155R60J225ME19D |  |
+| 9 | 1 | C12 | 4.7µF 6.3V X5R Ceramic Capacitor 0603 | Taiyo Yuden, JMK107BJ475KA-T |  |
+| 10 | 4 | C2 C80-82 | Open Ceramic Capacitor, 0603 |  | NP |
+| 11 | 1 | C15 | Open Ceramic Capacitor 0402 |  | NP |
+| 12 | 1 | C84 | 100µF, 6.3V, Tantalum Capacitor, 1210 | AVX, TCJB107M006R0070 |  |
+| 13 | 1 | U1 | PMIC, 0.4MM PITCH, 7X8 WLP | Maxim, MAX77821 | NP |
+| 14 | 1 | J1 | CONNECTOR, THROUGH HOLE, .100" x .100" LATCH/EJECTOR HEADER, MALE, STRAIGHT ANGLE, 4 WALL, 40 PIN, FOR .094" TO .125" [2.39mm TO 3.18mm] THICK BOARD, Ic=1A, 55°C TO +105 ° C | - 3M, 3432-6303 | NP |
+| 15 | 1 | CON1 D102 | 2X10 right angle female LED, Green 0603 |  |  |
+| 16 | 1 |  | receptacle SMBUS | LITE-ON LTST-C190GKT |  |
+| 17 | 1 | Q1 | Single P-Ch Power Trench MOSFET, uFET 2X2 | Fairchild, FDMA905P |  |
+| 18 19 | 2 1 | JU4 JU13 L1 | 3 Pin Header, 0.1" 1µH, +/-30%, 46mohm typ, | Cut to size Cyntec, PIME031B-1R0MS |  |
+| 20 | 1 | L2 | 4.7µH, 216 mohm typ, 1.6A, 2520 | Toko, 1239AS-H 4R7N |  |
+| 21 | 16 | JU1-3 JU5-12 JU14-18 | 2 Pin Header, 0.1" | Cut to size |  |
+| 22 | 20 | D2-17 D19-22 | WHITE LIGHT EMITTING | OSRAM, LW-Y1SG |  |
+|  | 2 |  | DIODE |  |  |
+| 23 24 | 7 | D18 D23 BATTP GND1-3 GND5 PGCHG | Flash LED White | OSRAM, LED_LW_F65G or OSRAM, LUW FQ6N |  |
+| 25 26 | 4 1 | VSYS M1-4 | Maxim Loop Mounting Hole | Do not mount | NP |
+| 27 | 4 | R2 R6 R20 R32-33 | 0 SMT Resistor, 0603 0 SMT Resistor, 0402 |  |  |
+| 28 29 | 1 1 | R3 R4 | 1M SMT Resistor, 0603 47m SMT Resistor, 0603 |  | NP |
+| 30 | 1 | R1 | Open SMT Resistor, 0603 |  |  |
+| 32 | 2 | R7 R9 |  |  |  |
+| 31 | 3 | R21-23 |  |  |  |
+| 33 | 1 | R29 |  |  |  |
+| 34 35 | 2 1 | R24-25 | 470 SMT Resistor, 0402 |  |  |
+| 36 | 1 | R26 R5 |  |  |  |
+| 37 38 | 6 2 | R10-14 R28 | Open SMT Resistor, 0402 |  | NP |
+| 39 | 1 | R8 R30 D1 | 40V, 1A Schottky diode, | Bourns, 3214W-1-105E |  |
+|  |  |  | SOD323 | Central Semi, CMDSH05-4 |  |
+| 40 | 3 | SW1-TORCHEN SW4-FLASHEN SW4-MRSTB | Momentary switch | Pansonic, EVQ-PHV03T |  |
+| 41 | 11 | AVL CHGIND FETDRV FLASHEN INOKB MBATDETB PVL THM TORCHEN VICHG WLEDPWM | Test Point small, Red | Keystone, 5000 |  |
+| 42 | 5 | MRSTB RESETB SCL SDA INTB | Test Point small, White | Keystone, 5002 |  |
+| 43 | 7 | SAFEOUT INFLED VBYP WLEDOUT GND BATTN DCIN | Test Point Big, Red | Keystone, 5010 |  |
+| 45 | 2 | DMDP | Test Point | PCB Test Point |  |
+| 46 | 1 | J7 | Micro AB receptacle SMD type, Bottom Mount | Hirose, ZX62-AB-5PA |  |
 
 <!-- image -->
 

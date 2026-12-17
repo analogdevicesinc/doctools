@@ -51,10 +51,10 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 * EP = Exposed paddle.
 
-| PART         | TEMP RANGE     | PIN- PACKAGE   | TOP MARK   |
-|--------------|----------------|----------------|------------|
-| MAX4854HETE  | -40°C to +85°C | 16 TQFN-EP*    | ACD        |
-| MAX4854HLETE | -40°C to +85°C | 16 TQFN-EP*    | ACX        |
+| PART | TEMP RANGE | PIN- PACKAGE | TOP MARK |
+| - | - | - | - |
+| MAX4854HETE | -40°C to +85°C | 16 TQFN-EP* | ACD |
+| MAX4854HLETE | -40°C to +85°C | 16 TQFN-EP* | ACX |
 
 ## Quad SPST, High-Bandwidth, Signal Line Protection Switch
 
@@ -92,31 +92,31 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +2.7V to +5.5V, TA = -40°C to +85°C, unless otherwise noted. Typical values are at VCC = +3.0V, TA = +25°C, unless otherwise noted.) (Note 2)
 
-| PARAMETER                                         | SYMBOL                  | CONDITIONS                                                                          |                         | MIN                     | TYP                     | MAX                     | UNITS                   |
-|---------------------------------------------------|-------------------------|-------------------------------------------------------------------------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|
-| Supply Voltage                                    | V CC                    |                                                                                     |                         | 2.0                     |                         | 5.5                     | V                       |
-| Supply Current                                    | I CC                    | V CC = 5.5V, V IN_ = 0V or V CC                                                     |                         |                         | 10                      | 20                      | µA                      |
-| ANALOG SWITCH                                     | ANALOG SWITCH           | ANALOG SWITCH                                                                       | ANALOG SWITCH           |                         |                         |                         |                         |
-| Analog Signal Range                               | V NO_ , V COM_          |                                                                                     |                         | 0                       |                         | V CC                    | V                       |
-| Analog Signal Range                               | R ON                    | V CC = 3V, I COM_ = 10mA, V NO_ or V NC_ = 0 to V CC                                | T A = +25°C             |                         | 7                       | 9                       | Ω                       |
-| On-Resistance                                     | R ON                    | V CC = 3V, I COM_ = 10mA, V NO_ or V NC_ = 0 to V CC                                | T A = -40°C to +85°C    |                         |                         | 10                      | Ω                       |
-| On-Resistance Match Between Channels (Notes 3, 4) | ∆ R ON                  | V CC = 3V, I COM = 10mA, or V NO_ or V NC_ = 1.5V                                   | T A = +25°C             |                         | 0.2                     | 0.4                     | Ω                       |
-| On-Resistance Match Between Channels (Notes 3, 4) | ∆ R ON                  | V CC = 3V, I COM = 10mA, or V NO_ or V NC_ = 1.5V                                   | T A = -40°C to +85°C    |                         |                         | 0.5                     | Ω                       |
-| On-Resistance Flatness (Note 5)                   | R FLAT                  | V CC = 3V, I COM_ = 10mA, V NO_ or V NC_ = 1V, 2V, 3V                               | T A = +25°C             |                         | 2.5                     | 3.75                    | Ω                       |
-| On-Resistance Flatness (Note 5)                   | R FLAT                  | V CC = 3V, I COM_ = 10mA, V NO_ or V NC_ = 1V, 2V, 3V                               | T A = -40°C to +85°C    |                         |                         | 4                       | Ω                       |
-| NO_ or NC_ Off-Leakage Current                    | I OFF                   | V CC = 5.5V, V NO_ or V NC_ =1V or 4.5V, V COM_ = 4.5V or 1V                        | T A = +25°C             | -2                      |                         | +2                      | nA                      |
-| NO_ or NC_ Off-Leakage Current                    | I OFF                   | V CC = 5.5V, V NO_ or V NC_ =1V or 4.5V, V COM_ = 4.5V or 1V                        | T A = -40°C to +85°C    | -10                     |                         | +10                     | nA                      |
-| COM_ On-Leakage Current                           | I ON                    | V CC = 5.5V; V NO_ or V NC_ = 1V, 4.5V, or floating; V COM_ = 1V, 4.5V, or floating | T A = +25°C             | -2                      |                         | +2                      | nA                      |
-| COM_ On-Leakage Current                           | I ON                    | V CC = 5.5V; V NO_ or V NC_ = 1V, 4.5V, or floating; V COM_ = 1V, 4.5V, or floating | T A = -40°C to +85°C    | -12.5                   |                         | +12.5                   | nA                      |
-| DYNAMIC CHARACTERISTICS                           | DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS                                                             | DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS |
-| Signal Over Rail to High-Z Switching Time         |                         | V NO_ or V NC_ = V CC to (V CC + 0.5V), V (Figure 1)                                | CC < 5V                 |                         | 0.5                     | 1                       | µs                      |
-| High-Z to Low-Z Switching Time                    |                         | V NO_ or V NC_ = (V CC + 0.5V) to V CC , V CC (Figure 1)                            | < 5V                    |                         | 0.5                     | 1                       | µs                      |
-| Skew (Note 3)                                     | t SKEW                  | R S = 39 Ω , CL = 50pF (Figure 2)                                                   |                         |                         | 0.15                    | 1                       | ns                      |
-| Propagation Delay (Note 3)                        | t PD                    | R S = 39 Ω , CL = 50pF (Figure 2)                                                   |                         |                         | 0.9                     | 2                       | ns                      |
-| Turn-On Time                                      | t ON                    | V CC = 3V, V NO_ or V NC_ = 1.5V, R L = 300 Ω , CL = 50pF (Figure 1)                | T A = +25°C             |                         | 40                      | 60                      | ns                      |
-| Turn-On Time                                      | t ON                    | V CC = 3V, V NO_ or V NC_ = 1.5V, R L = 300 Ω , CL = 50pF (Figure 1)                | T A = -40°C to +85°C    |                         |                         | 100                     | ns                      |
-| Turn-Off Time                                     | t OFF                   | V CC = 3V, V NO_ or V NC_ = 1.5V, R L = 300 Ω , CL = 50pF (Figure 1)                | T A = +25°C             |                         | 30                      | 40                      | ns                      |
-| Turn-Off Time                                     | t OFF                   | V CC = 3V, V NO_ or V NC_ = 1.5V, R L = 300 Ω , CL = 50pF (Figure 1)                | T A = -40°C to +85°C    |                         |                         | 60                      | ns                      |
+| PARAMETER | SYMBOL | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Supply Voltage | V CC |  |  | 2.0 |  | 5.5 | V |
+| Supply Current | I CC | V CC = 5.5V, V IN_ = 0V or V CC |  |  | 10 | 20 | µA |
+| ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH | ANALOG SWITCH |  |  |  |  |
+| Analog Signal Range | V NO_ , V COM_ |  |  | 0 |  | V CC | V |
+| Analog Signal Range | R ON | V CC = 3V, I COM_ = 10mA, V NO_ or V NC_ = 0 to V CC | T A = +25°C |  | 7 | 9 | Ω |
+| On-Resistance | R ON | V CC = 3V, I COM_ = 10mA, V NO_ or V NC_ = 0 to V CC | T A = -40°C to +85°C |  |  | 10 | Ω |
+| On-Resistance Match Between Channels (Notes 3, 4) | ∆ R ON | V CC = 3V, I COM = 10mA, or V NO_ or V NC_ = 1.5V | T A = +25°C |  | 0.2 | 0.4 | Ω |
+| On-Resistance Match Between Channels (Notes 3, 4) | ∆ R ON | V CC = 3V, I COM = 10mA, or V NO_ or V NC_ = 1.5V | T A = -40°C to +85°C |  |  | 0.5 | Ω |
+| On-Resistance Flatness (Note 5) | R FLAT | V CC = 3V, I COM_ = 10mA, V NO_ or V NC_ = 1V, 2V, 3V | T A = +25°C |  | 2.5 | 3.75 | Ω |
+| On-Resistance Flatness (Note 5) | R FLAT | V CC = 3V, I COM_ = 10mA, V NO_ or V NC_ = 1V, 2V, 3V | T A = -40°C to +85°C |  |  | 4 | Ω |
+| NO_ or NC_ Off-Leakage Current | I OFF | V CC = 5.5V, V NO_ or V NC_ =1V or 4.5V, V COM_ = 4.5V or 1V | T A = +25°C | -2 |  | +2 | nA |
+| NO_ or NC_ Off-Leakage Current | I OFF | V CC = 5.5V, V NO_ or V NC_ =1V or 4.5V, V COM_ = 4.5V or 1V | T A = -40°C to +85°C | -10 |  | +10 | nA |
+| COM_ On-Leakage Current | I ON | V CC = 5.5V; V NO_ or V NC_ = 1V, 4.5V, or floating; V COM_ = 1V, 4.5V, or floating | T A = +25°C | -2 |  | +2 | nA |
+| COM_ On-Leakage Current | I ON | V CC = 5.5V; V NO_ or V NC_ = 1V, 4.5V, or floating; V COM_ = 1V, 4.5V, or floating | T A = -40°C to +85°C | -12.5 |  | +12.5 | nA |
+| DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS | DYNAMIC CHARACTERISTICS |
+| Signal Over Rail to High-Z Switching Time |  | V NO_ or V NC_ = V CC to (V CC + 0.5V), V (Figure 1) | CC < 5V |  | 0.5 | 1 | µs |
+| High-Z to Low-Z Switching Time |  | V NO_ or V NC_ = (V CC + 0.5V) to V CC , V CC (Figure 1) | < 5V |  | 0.5 | 1 | µs |
+| Skew (Note 3) | t SKEW | R S = 39 Ω , CL = 50pF (Figure 2) |  |  | 0.15 | 1 | ns |
+| Propagation Delay (Note 3) | t PD | R S = 39 Ω , CL = 50pF (Figure 2) |  |  | 0.9 | 2 | ns |
+| Turn-On Time | t ON | V CC = 3V, V NO_ or V NC_ = 1.5V, R L = 300 Ω , CL = 50pF (Figure 1) | T A = +25°C |  | 40 | 60 | ns |
+| Turn-On Time | t ON | V CC = 3V, V NO_ or V NC_ = 1.5V, R L = 300 Ω , CL = 50pF (Figure 1) | T A = -40°C to +85°C |  |  | 100 | ns |
+| Turn-Off Time | t OFF | V CC = 3V, V NO_ or V NC_ = 1.5V, R L = 300 Ω , CL = 50pF (Figure 1) | T A = +25°C |  | 30 | 40 | ns |
+| Turn-Off Time | t OFF | V CC = 3V, V NO_ or V NC_ = 1.5V, R L = 300 Ω , CL = 50pF (Figure 1) | T A = -40°C to +85°C |  |  | 60 | ns |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -128,21 +128,21 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +2.7V to +5.5V, TA = -40°C to +85°C, unless otherwise noted. Typical values are at VCC = +3.0V, TA = +25°C, unless otherwise noted.) (Note 2)
 
-| PARAMETER                 | SYMBOL            | CONDITIONS                                                     | MIN               | TYP               | MAX               | UNITS             |
-|---------------------------|-------------------|----------------------------------------------------------------|-------------------|-------------------|-------------------|-------------------|
-| Charge Injection          | Q                 | V COM_ = 1.5V, R S = 0 Ω , CL = 1nF (Figure 3)                 | 8                 | 8                 | 8                 | pC                |
-| Off-Isolation (Note 6)    | V ISO             | f = 100kHz, V COM_ = 1V RMS , R L = 50 Ω , CL = 5pF (Figure 4) | -80               | -80               | -80               | dB                |
-| Crosstalk                 | V CT              | f = 1MHz, V COM_ = 1V RMS , R L = 50 Ω , CL = 5pF (Figure 4)   | -95               | -95               | -95               | dB                |
-| -3dB Bandwidth            | BW                | Signal = 0dBm, R L = 50 Ω , CL = 5pF (Figure 4)                | 150               | 150               | 150               | MHz               |
-| Total Harmonic Distortion | THD               | f = 20Hz to 20kHz, V COM_ = 1V + 2V P-P , R L = 600 Ω          | 0.04              | 0.04              | 0.04              | %                 |
-| NO_ Off-Capacitance       | COFF              | f = 1MHz (Figure 5)                                            | 12                | 12                | 12                | pF                |
-| COM On-Capacitance        | CON               | f = 1MHz (Figure 5)                                            | 27.5              | 27.5              | 27.5              | pF                |
-| DIGITAL I/O (IN_)         | DIGITAL I/O (IN_) | DIGITAL I/O (IN_)                                              | DIGITAL I/O (IN_) | DIGITAL I/O (IN_) | DIGITAL I/O (IN_) | DIGITAL I/O (IN_) |
-| Input-Logic High Voltage  | V IH              | V CC = 2V to 3.6V                                              | 1.4               | 1.4               | 1.4               | V                 |
-|                           | V IH              | V CC = 3.6V to 5.5V                                            | 1.8               | 1.8               | 1.8               | V                 |
-| Input-Logic Low Voltage   | V IL              | V CC = 2V to 3.6V                                              | 0.5               | 0.5               | 0.5               | V                 |
-| Input-Logic Low Voltage   | V IL              | V CC = 3.6V to 5.5V                                            | 0.8               | 0.8               | 0.8               | V                 |
-| Input Leakage Current     | I IN              | V IN_ = 0 or 5.5V                                              | -0.5 +0.5         | -0.5 +0.5         | -0.5 +0.5         | µA                |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Charge Injection | Q | V COM_ = 1.5V, R S = 0 Ω , CL = 1nF (Figure 3) | 8 | 8 | 8 | pC |
+| Off-Isolation (Note 6) | V ISO | f = 100kHz, V COM_ = 1V RMS , R L = 50 Ω , CL = 5pF (Figure 4) | -80 | -80 | -80 | dB |
+| Crosstalk | V CT | f = 1MHz, V COM_ = 1V RMS , R L = 50 Ω , CL = 5pF (Figure 4) | -95 | -95 | -95 | dB |
+| -3dB Bandwidth | BW | Signal = 0dBm, R L = 50 Ω , CL = 5pF (Figure 4) | 150 | 150 | 150 | MHz |
+| Total Harmonic Distortion | THD | f = 20Hz to 20kHz, V COM_ = 1V + 2V P-P , R L = 600 Ω | 0.04 | 0.04 | 0.04 | % |
+| NO_ Off-Capacitance | COFF | f = 1MHz (Figure 5) | 12 | 12 | 12 | pF |
+| COM On-Capacitance | CON | f = 1MHz (Figure 5) | 27.5 | 27.5 | 27.5 | pF |
+| DIGITAL I/O (IN_) | DIGITAL I/O (IN_) | DIGITAL I/O (IN_) | DIGITAL I/O (IN_) | DIGITAL I/O (IN_) | DIGITAL I/O (IN_) | DIGITAL I/O (IN_) |
+| Input-Logic High Voltage | V IH | V CC = 2V to 3.6V | 1.4 | 1.4 | 1.4 | V |
+|  | V IH | V CC = 3.6V to 5.5V | 1.8 | 1.8 | 1.8 | V |
+| Input-Logic Low Voltage | V IL | V CC = 2V to 3.6V | 0.5 | 0.5 | 0.5 | V |
+| Input-Logic Low Voltage | V IL | V CC = 3.6V to 5.5V | 0.8 | 0.8 | 0.8 | V |
+| Input Leakage Current | I IN | V IN_ = 0 or 5.5V | -0.5 +0.5 | -0.5 +0.5 | -0.5 +0.5 | µA |
 
 Note 2: Specifications are 100% tested at TA = +85°C only, and guaranteed by design and characterization over the specified temperature range.
 
@@ -176,22 +176,22 @@ Note 6: Off-Isolation = 20log10 (VCOM\_ / VNO\_), VCOM\_ = output, VNO\_ = input
 
 ## Pin Description
 
-| PIN         | NAME               | FUNCTION                                                                                                                                                                                            |
-|-------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 5, 7, 10 | NO1, NO2, NO3, NO4 | Normally Open Terminals for Analog Switch (MAX4854H)                                                                                                                                                |
-| 1, 5, 7, 10 | NC1, NC2, NC3, NC4 | Normally Closed Terminals for Analog Switch (MAX4854HL)                                                                                                                                             |
-| 2, 11       | N.C.               | No Connection. Internally not connected.                                                                                                                                                            |
-| 3           | IN2                | Digital Control Input for Analog Switch 2. A logic-low (MAX4854H) or logic-high (MAX4854HL) on IN2 opens switch 2 and a logic-high (MAX4854H) or logic-low (MAX4854HL) on IN2 connects COM2 to NO2. |
-| 4           | COM2               | Common Terminal for Analog Switch 2                                                                                                                                                                 |
-| 6           | GND                | Ground                                                                                                                                                                                              |
-| 8           | COM3               | Common Terminal for Analog Switch 3                                                                                                                                                                 |
-| 9           | IN3                | Digital Control Input for Analog Switch 3. A logic-low (MAX4854H) or logic-high (MAX4854HL) on IN3 opens switch 3 and a logic-high (MAX4854H) or logic-low (MAX4854HL) on IN3 connects COM3 to NO3. |
-| 12          | COM4               | Common Terminal for Analog Switch 4                                                                                                                                                                 |
-| 13          | IN4                | Digital Control Input for Analog Switch 4. A logic-low (MAX4854H) or logic-high (MAX4854HL) on IN4 opens switch 4 and a logic-high (MAX4854H) or logic-low (MAX4854HL) on IN4 connects COM4 to NO4. |
-| 14          | V CC               | Supply Voltage. Bypass V CC to GND with a 0.01µF capacitor as close to the pin as possible.                                                                                                         |
-| 15          | IN1                | Digital Control Input for Analog Switch 1. A logic-low (MAX4854H) or logic-high (MAX4854HL) on IN1 opens switch 1 and a logic-high (MAX4854H) or logic-low (MAX4854HL) on IN1 connects COM1 to NO1. |
-| 16          | COM1               | Common Terminal for Analog Switch 1                                                                                                                                                                 |
-| -           | EP                 | Exposed Paddle. Connect to PC board ground plane.                                                                                                                                                   |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1, 5, 7, 10 | NO1, NO2, NO3, NO4 | Normally Open Terminals for Analog Switch (MAX4854H) |
+| 1, 5, 7, 10 | NC1, NC2, NC3, NC4 | Normally Closed Terminals for Analog Switch (MAX4854HL) |
+| 2, 11 | N.C. | No Connection. Internally not connected. |
+| 3 | IN2 | Digital Control Input for Analog Switch 2. A logic-low (MAX4854H) or logic-high (MAX4854HL) on IN2 opens switch 2 and a logic-high (MAX4854H) or logic-low (MAX4854HL) on IN2 connects COM2 to NO2. |
+| 4 | COM2 | Common Terminal for Analog Switch 2 |
+| 6 | GND | Ground |
+| 8 | COM3 | Common Terminal for Analog Switch 3 |
+| 9 | IN3 | Digital Control Input for Analog Switch 3. A logic-low (MAX4854H) or logic-high (MAX4854HL) on IN3 opens switch 3 and a logic-high (MAX4854H) or logic-low (MAX4854HL) on IN3 connects COM3 to NO3. |
+| 12 | COM4 | Common Terminal for Analog Switch 4 |
+| 13 | IN4 | Digital Control Input for Analog Switch 4. A logic-low (MAX4854H) or logic-high (MAX4854HL) on IN4 opens switch 4 and a logic-high (MAX4854H) or logic-low (MAX4854HL) on IN4 connects COM4 to NO4. |
+| 14 | V CC | Supply Voltage. Bypass V CC to GND with a 0.01µF capacitor as close to the pin as possible. |
+| 15 | IN1 | Digital Control Input for Analog Switch 1. A logic-low (MAX4854H) or logic-high (MAX4854HL) on IN1 opens switch 1 and a logic-high (MAX4854H) or logic-low (MAX4854HL) on IN1 connects COM1 to NO1. |
+| 16 | COM1 | Common Terminal for Analog Switch 1 |
+| - | EP | Exposed Paddle. Connect to PC board ground plane. |
 
 ## Detailed Description
 

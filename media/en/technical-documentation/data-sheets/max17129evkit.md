@@ -12,31 +12,31 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                      |
-|----------------|-------|--------------------------------------------------|
-| D2-D61         |    60 | 3.5V, 20mA white LEDs                            |
-| FSEL           |     0 | Not installed, test point                        |
-| L1             |     1 | 10 F H, 1.2A inductor Sumida CR6D09HPNP-100MC    |
-| JU1-JU7        |     7 | 3-pin headers                                    |
-| JU8-JU15, JU17 |     9 | 2-pin headers                                    |
-| JU16           |     0 | Not installed, 2-pin header- shorted by PC trace |
-| R1             |     1 | 500k I multiturn potentiometer                   |
-| R2             |     1 | 39k I Q 5% resistor (0603)                       |
-| R3             |     1 | 10k I Q 5% resistor (0603)                       |
-| R4             |     1 | 300k I Q 5% resistor (0603)                      |
-| R5             |     1 | 10 I Q 5% resistor (0603)                        |
-| R6-R11         |     0 | Not installed, resistors (0603)                  |
-| U1             |     1 | White LED driver (16 TQFN EP) Maxim MAX17129ETE+ |
-| -              |    16 | Shunts                                           |
-| -              |     1 | PCB: MAX17129 EVALUATION KIT+                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2-D61 | 60 | 3.5V, 20mA white LEDs |
+| FSEL | 0 | Not installed, test point |
+| L1 | 1 | 10 F H, 1.2A inductor Sumida CR6D09HPNP-100MC |
+| JU1-JU7 | 7 | 3-pin headers |
+| JU8-JU15, JU17 | 9 | 2-pin headers |
+| JU16 | 0 | Not installed, 2-pin header- shorted by PC trace |
+| R1 | 1 | 500k I multiturn potentiometer |
+| R2 | 1 | 39k I Q 5% resistor (0603) |
+| R3 | 1 | 10k I Q 5% resistor (0603) |
+| R4 | 1 | 300k I Q 5% resistor (0603) |
+| R5 | 1 | 10 I Q 5% resistor (0603) |
+| R6-R11 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | White LED driver (16 TQFN EP) Maxim MAX17129ETE+ |
+| - | 16 | Shunts |
+| - | 1 | PCB: MAX17129 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX17129 when contacting these component suppliers.
 
@@ -58,16 +58,16 @@ The MAX17129 evaluation kit (EV kit) provides a proven design to evaluate the MA
 
 Installed  on  the  EV  kit  is  the  MAX17129ETE+.  Contact the  factory  for  free  samples  of  the  pin-compatible MAX17149ETE+.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C1            |     1 | 4.7 F F Q 10%, 50V X7R ceramic capacitor (1210) Murata GRM32ER71H475K |
-| C2, C8-C19    |     0 | Not installed, ceramic capacitors (0603)                              |
-| C3            |     1 | 0.1 F F Q 10%, 50V X5R ceramic capacitor (0603) Murata GRM188R61H104K |
-| C4            |     1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K   |
-| C5            |     1 | 2.2 F F Q 10%, 50V X7R ceramic capacitor (1210) Murata GRM32ER72A225K |
-| C6, C7        |     2 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805)                        |
-| C20           |     0 | Not installed, ceramic capacitor (0805)                               |
-| D1            |     1 | 2A, 40V Schottky diode (M flat) Toshiba CMS11                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7 F F Q 10%, 50V X7R ceramic capacitor (1210) Murata GRM32ER71H475K |
+| C2, C8-C19 | 0 | Not installed, ceramic capacitors (0603) |
+| C3 | 1 | 0.1 F F Q 10%, 50V X5R ceramic capacitor (0603) Murata GRM188R61H104K |
+| C4 | 1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K |
+| C5 | 1 | 2.2 F F Q 10%, 50V X7R ceramic capacitor (1210) Murata GRM32ER72A225K |
+| C6, C7 | 2 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) |
+| C20 | 0 | Not installed, ceramic capacitor (0805) |
+| D1 | 1 | 2A, 40V Schottky diode (M flat) Toshiba CMS11 |
 
 ## Features
 
@@ -94,41 +94,41 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Descriptions (JU1-JU15, JU17)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                            |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects WLED string D2-D11 to the FB1 pin of the device.                                                                                                              |
-| JU1      | 2-3              | Connects the FB1 pin of the device to GND, which disables WLED string D2-D11.                                                                                          |
-| JU1      | Open             | User-supplied WLED string can be connected to the FB1 PCB pad on the EV kit.                                                                                           |
-| JU2      | 1-2*             | Connects WLED string D12-D21 to the FB2 pin of the device.                                                                                                             |
-| JU2      | 2-3              | Connects the FB2 pin of the device to GND, which disables WLED string D12-D21.                                                                                         |
-| JU2      | Open             | User-supplied WLED string can be connected to the FB2 PCB pad on the EV kit.                                                                                           |
-| JU3      | 1-2*             | Connects WLED string D22-D31 to the FB3 pin of the device.                                                                                                             |
-| JU3      | 2-3              | Connects the FB3 pin of the device to GND, which disables WLED string D22-D31.                                                                                         |
-| JU3      | Open             | User-supplied WLED string can be connected to the FB3 PCB pad on the EV kit.                                                                                           |
-| JU4      | 1-2*             | Connects WLED string D32-D41 to the FB4 of the device.                                                                                                                 |
-| JU4      | 2-3              | Connects the FB4 pin of the device to GND, which disables WLED string D32-D41.                                                                                         |
-|          | Open             | User-supplied WLED string can be connected to the FB4 PCB pad on the EV kit.                                                                                           |
-| JU5      | 1-2*             | Connects WLED string D42-D51 to the FB5 of the device.                                                                                                                 |
-| JU5      | 2-3              | Connects the FB5 pin of the device to GND, which disables WLED string D42-D51.                                                                                         |
-|          | Open             | User-supplied WLED string can be connected to the FB5 PCB pad on the EV kit.                                                                                           |
-|          | 1-2*             | Connects WLED string D52-D61 to the FB6 of the device.                                                                                                                 |
-| JU6      | 2-3              | Connects the FB6 pin of the device to GND, which disables WLED string D52-D61.                                                                                         |
-| JU6      | Open             | User-supplied WLED string can be connected to the FB6 PCB pad on the EV kit.                                                                                           |
-| JU7      | 1-2              | Connects the FSEL pin of the device to VCC, which sets the switching frequency to 500kHz.                                                                              |
-| JU7      | 2-3*             | Connects the FSEL pin of the device to GND, which sets the switching frequency to 1MHz.                                                                                |
-| JU8      | 1-2*             | Connects the EN pin of the device through a pullup resistor to VIN to enable the device.                                                                               |
-| JU8      | Open             | Allows the user to externally drive EN.                                                                                                                                |
-| JU9      | 1-2*             | Connects the output voltage of the device to the six strings of WLEDs.                                                                                                 |
-| JU9      | Open             | Disconnects the output voltage of the device from the six strings of WLEDs D2-D61.                                                                                     |
-| JU10     | 1-2              | Removes WLEDs D59, D60, and D61 from the string of WLEDs going to the FB6 pin of the device. When installing the MAX17149, the shunt is only allowed in this position. |
-| JU10     | Open*            | Connects WLEDs D59, D60, and D61 to the string of WLEDs going to the FB6 pin of the device.                                                                            |
-| JU11     | 1-2              | Removes WLEDs D49, D50, and D51 from the string of WLEDs going to the FB5 pin of the device.                                                                           |
-| JU12     | Open*            | Connects WLEDs D49, D50, and D51 to the string of WLEDs going to the FB5 pin of the                                                                                    |
-| JU12     |                  | device.                                                                                                                                                                |
-|          | 1-2              | Removes WLEDs D39, D40, and D41 from the string of WLEDs going to the FB4 pin of the device. When installing the MAX17149, the shunt is only allowed in this position. |
-|          | Open*            | Connects WLEDs D39, D40, and D41 to the string of WLEDs going to the FB4 pin of the device.                                                                            |
-| JU13     | 1-2              | Removes WLEDs D29, D30, and D31 from the string of WLEDs going to the FB3 pin of the device. When installing the MAX17149, the shunt is only allowed in this position. |
-| JU13     | Open*            | Connects WLEDs D29, D30, and D31 to the string of WLEDs going to the FB3 pin of the device.                                                                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects WLED string D2-D11 to the FB1 pin of the device. |
+| JU1 | 2-3 | Connects the FB1 pin of the device to GND, which disables WLED string D2-D11. |
+| JU1 | Open | User-supplied WLED string can be connected to the FB1 PCB pad on the EV kit. |
+| JU2 | 1-2* | Connects WLED string D12-D21 to the FB2 pin of the device. |
+| JU2 | 2-3 | Connects the FB2 pin of the device to GND, which disables WLED string D12-D21. |
+| JU2 | Open | User-supplied WLED string can be connected to the FB2 PCB pad on the EV kit. |
+| JU3 | 1-2* | Connects WLED string D22-D31 to the FB3 pin of the device. |
+| JU3 | 2-3 | Connects the FB3 pin of the device to GND, which disables WLED string D22-D31. |
+| JU3 | Open | User-supplied WLED string can be connected to the FB3 PCB pad on the EV kit. |
+| JU4 | 1-2* | Connects WLED string D32-D41 to the FB4 of the device. |
+| JU4 | 2-3 | Connects the FB4 pin of the device to GND, which disables WLED string D32-D41. |
+|  | Open | User-supplied WLED string can be connected to the FB4 PCB pad on the EV kit. |
+| JU5 | 1-2* | Connects WLED string D42-D51 to the FB5 of the device. |
+| JU5 | 2-3 | Connects the FB5 pin of the device to GND, which disables WLED string D42-D51. |
+|  | Open | User-supplied WLED string can be connected to the FB5 PCB pad on the EV kit. |
+|  | 1-2* | Connects WLED string D52-D61 to the FB6 of the device. |
+| JU6 | 2-3 | Connects the FB6 pin of the device to GND, which disables WLED string D52-D61. |
+| JU6 | Open | User-supplied WLED string can be connected to the FB6 PCB pad on the EV kit. |
+| JU7 | 1-2 | Connects the FSEL pin of the device to VCC, which sets the switching frequency to 500kHz. |
+| JU7 | 2-3* | Connects the FSEL pin of the device to GND, which sets the switching frequency to 1MHz. |
+| JU8 | 1-2* | Connects the EN pin of the device through a pullup resistor to VIN to enable the device. |
+| JU8 | Open | Allows the user to externally drive EN. |
+| JU9 | 1-2* | Connects the output voltage of the device to the six strings of WLEDs. |
+| JU9 | Open | Disconnects the output voltage of the device from the six strings of WLEDs D2-D61. |
+| JU10 | 1-2 | Removes WLEDs D59, D60, and D61 from the string of WLEDs going to the FB6 pin of the device. When installing the MAX17149, the shunt is only allowed in this position. |
+| JU10 | Open* | Connects WLEDs D59, D60, and D61 to the string of WLEDs going to the FB6 pin of the device. |
+| JU11 | 1-2 | Removes WLEDs D49, D50, and D51 from the string of WLEDs going to the FB5 pin of the device. |
+| JU12 | Open* | Connects WLEDs D49, D50, and D51 to the string of WLEDs going to the FB5 pin of the |
+| JU12 |  | device. |
+|  | 1-2 | Removes WLEDs D39, D40, and D41 from the string of WLEDs going to the FB4 pin of the device. When installing the MAX17149, the shunt is only allowed in this position. |
+|  | Open* | Connects WLEDs D39, D40, and D41 to the string of WLEDs going to the FB4 pin of the device. |
+| JU13 | 1-2 | Removes WLEDs D29, D30, and D31 from the string of WLEDs going to the FB3 pin of the device. When installing the MAX17149, the shunt is only allowed in this position. |
+| JU13 | Open* | Connects WLEDs D29, D30, and D31 to the string of WLEDs going to the FB3 pin of the device. |
 
 <!-- image -->
 
@@ -140,14 +140,14 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Descriptions (JU1-JU15, JU17) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                            |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU14     | 1-2              | Removes WLEDs D19, D20, and D21 from the string of WLEDs going to the FB2 pin of the device. When installing the MAX17149, the shunt is only allowed in this position. |
-| JU14     | Open*            | Connects WLEDs D19, D20, and D21 to the string of WLEDs going to the FB2 pin of the device.                                                                            |
-| JU15     | 1-2              | Removes WLEDs D9, D10, and D11 from the string of WLEDs going to the FB1 pin of the device. When installing the MAX17149, the shunt is only allowed in this position.  |
-| JU15     | Open*            | Connects WLEDs D9, D10, and D11 to the string of WLEDs going to the FB1 pin of the device.                                                                             |
-| JU17     | 1-2              | Connects the IN pin and VCC pin of the device together. The voltage applied at the VIN PCB pad of the EV kit must be between 3V to 5.5V.                               |
-| JU17     | Open*            | Disconnects the IN pin and VCC pin of the device together. The voltage applied at the VIN PCB pad of the EV kit must be between 6V to 26V.                             |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU14 | 1-2 | Removes WLEDs D19, D20, and D21 from the string of WLEDs going to the FB2 pin of the device. When installing the MAX17149, the shunt is only allowed in this position. |
+| JU14 | Open* | Connects WLEDs D19, D20, and D21 to the string of WLEDs going to the FB2 pin of the device. |
+| JU15 | 1-2 | Removes WLEDs D9, D10, and D11 from the string of WLEDs going to the FB1 pin of the device. When installing the MAX17149, the shunt is only allowed in this position. |
+| JU15 | Open* | Connects WLEDs D9, D10, and D11 to the string of WLEDs going to the FB1 pin of the device. |
+| JU17 | 1-2 | Connects the IN pin and VCC pin of the device together. The voltage applied at the VIN PCB pad of the EV kit must be between 3V to 5.5V. |
+| JU17 | Open* | Disconnects the IN pin and VCC pin of the device together. The voltage applied at the VIN PCB pad of the EV kit must be between 6V to 26V. |
 
 * Default position.
 
@@ -237,8 +237,8 @@ Figure 4. MAX17129 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17129EVKIT+ | EV Kit |
 
 + Denotes lead(Pb)-free and RoHS compliant.
@@ -249,9 +249,9 @@ Figure 4. MAX17129 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

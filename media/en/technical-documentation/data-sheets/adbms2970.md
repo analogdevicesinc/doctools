@@ -31,17 +31,17 @@ ADBMS6840/6842/6843 cell monitors (ADBMS cell monitors).
 
 Table 1. ADBMS2970 Feature Overview
 
-| FEATURE               | ADBMS2970   |
-|-----------------------|-------------|
-| isoSPI Ports          | 2           |
-| SPI                   | 1           |
-| Current Channels      | 2           |
-| Overcurrent Channels  | 3           |
-| Pack Voltage Channels | 2           |
-| HV Voltage Channels   | 10 to 18    |
-| GPOs                  | 6           |
-| GPIOs                 | 4           |
-| EIS Channels          | 2           |
+| FEATURE | ADBMS2970 |
+| - | - |
+| isoSPI Ports | 2 |
+| SPI | 1 |
+| Current Channels | 2 |
+| Overcurrent Channels | 3 |
+| Pack Voltage Channels | 2 |
+| HV Voltage Channels | 10 to 18 |
+| GPOs | 6 |
+| GPIOs | 4 |
+| EIS Channels | 2 |
 
 ## ADBMS2970
 

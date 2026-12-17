@@ -7,15 +7,15 @@ The MAX4374 EV kit PCB comes with a MAX4374FEUB+ installed, which is the 50V/V g
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K  |
-| C2            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
-| C3            |     1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C224K |
-| C4            |     1 | 10µF ±20%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K   |
-| C5            |     0 | Not installed, capacitor                                            |
-| M1            |     1 | 30V, 12A p-channel MOSFET (6 SC70) Vishay SiA421DJ                  |
-| M2            |     1 | 30V, 2.5A dual n-channel MOSFET (6 SuperSOT) Fairchild FDC6561AN    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| C2 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C3 | 1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C224K |
+| C4 | 1 | 10µF ±20%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K |
+| C5 | 0 | Not installed, capacitor |
+| M1 | 1 | 30V, 12A p-channel MOSFET (6 SC70) Vishay SiA421DJ |
+| M2 | 1 | 30V, 2.5A dual n-channel MOSFET (6 SuperSOT) Fairchild FDC6561AN |
 
 <!-- image -->
 
@@ -34,25 +34,25 @@ The MAX4374 EV kit PCB comes with a MAX4374FEUB+ installed, which is the 50V/V g
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4374EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| R SENSE       |     1 | 0.075 Ω ±1%, 1/2W sensing resistor (1206) IRC LRC-LR1206LF-01-R075-F |
-| R1, R3        |     2 | 10k Ω ±5% resistors (0603)                                           |
-| R2            |     1 | 100k Ω ±5% resistor (0603)                                           |
-| R4            |     1 | 20k Ω ±5% resistor (0603)                                            |
-| R5            |     1 | 470k Ω ±5% resistor (0603)                                           |
-| R6            |     1 | 52.3k Ω ±1% resistor (0603)                                          |
-| R8            |     1 | 205k Ω ±1% resistor (0603)                                           |
-| R7, R9        |     2 | 10k Ω ±1% resistors (0603)                                           |
-| S1            |     1 | Pushbutton switch                                                    |
-| U1            |     1 | Current-sense amplifier (10 µMAX) Maxim MAX4374FEUB+                 |
-| -             |     1 | PCB: MAX4374 Evaluation Kit+                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R SENSE | 1 | 0.075 Ω ±1%, 1/2W sensing resistor (1206) IRC LRC-LR1206LF-01-R075-F |
+| R1, R3 | 2 | 10k Ω ±5% resistors (0603) |
+| R2 | 1 | 100k Ω ±5% resistor (0603) |
+| R4 | 1 | 20k Ω ±5% resistor (0603) |
+| R5 | 1 | 470k Ω ±5% resistor (0603) |
+| R6 | 1 | 52.3k Ω ±1% resistor (0603) |
+| R8 | 1 | 205k Ω ±1% resistor (0603) |
+| R7, R9 | 2 | 10k Ω ±1% resistors (0603) |
+| S1 | 1 | Pushbutton switch |
+| U1 | 1 | Current-sense amplifier (10 µMAX) Maxim MAX4374FEUB+ |
+| - | 1 | PCB: MAX4374 Evaluation Kit+ |
 
 1
 
@@ -74,12 +74,12 @@ The MAX4374 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX4374 when contacting these component suppliers.
 

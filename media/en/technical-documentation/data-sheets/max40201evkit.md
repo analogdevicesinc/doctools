@@ -65,8 +65,8 @@ where A V is the gain and I LOAD  is the current load applied to the device. Nor
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40201EVKIT# | EV Kit |
 
 #Denotes RoHS-compliant.
@@ -79,21 +79,21 @@ The load current is measured as a voltage drop (V SENSE ) across  an  external  
 
 ## MAX40201 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                                                   | DNI/DNP   |   QTY | MFG PART #                                                                                                                                 | MANUFACTURER                                                                     | VALUE         | DESCRIPTION                                                                                                             |
-|--------|-----------------------------------------------------------|-----------|-------|--------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|---------------|-------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1                                                        | -         |     1 | C0603C104K4RAC; GCM188R71C104KA37; C1608X7R1C104K; GRM188R71C104KA01; C0603X7R160-104KNE; VJ0603Y104KXJCW1BC; 0603YC104KAT4A; 885012206046 | KEMET;MURATA;TDK; MURATA; VENKEL LTD; VISHAY DALE;AVX; WURTH ELECTRONICS INC;TDK | 0.1UF         | CAP; SMT (0603); 0.1UF; 10%; 16V;X7R; CERAMIC;                                                                          |
-| 2      | C2                                                        | -         |     1 | 0805YC475KAT2A; GCM21BR71C475KA73; CGA4J3X7R1C475K125AE; GRM21BR71C475KE51                                                                 | AVX;MURATA;TDK; MURATA                                                           | 4.7UF         | CAP; SMT (0805); 4.7UF; 10%; 16V;X7R; CERAMIC                                                                           |
-| 3      | GND, TP1-TP4                                              | -         |     5 | 5011                                                                                                                                       | KEYSTONE                                                                         | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 4      | R1, R2                                                    | -         |     2 | LVK12R050DE                                                                                                                                | OHMITE MFG CO.                                                                   | 0.05          | RESISTOR; 1206; 0.05 OHM; 0.5%; 50PPM; 0.5W; METAL FILM                                                                 |
-| 5      | RS1+, RS1-, RS2+, RS2-                                    | -         |     4 | 5000                                                                                                                                       | KEYSTONE                                                                         | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |
-| 6      | SPACER1-SPACER4                                           | -         |     4 | 9032                                                                                                                                       | KEYSTONE                                                                         | 9032          | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                               |
-| 7      | U1                                                        | -         |     1 | MAX40201WAWA+                                                                                                                              | MAXIM                                                                            | MAX40201WAWA+ | IC; AMP; DUAL-CHANNEL; 0V TO 76V CURRENT-SENSE AMPLIFIER; 200V/V; WLP8                                                  |
-| 8      | VDD, VOUT1, VOUT2, VSENSE1+, VSENSE1-, VSENSE2+, VSENSE2- | -         |     7 | 5010                                                                                                                                       | KEYSTONE                                                                         | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                   |
-| 9      | PCB                                                       | -         |     1 | MAX40201                                                                                                                                   | MAXIM                                                                            | PCB           | PCB:MAX40201                                                                                                            |
-| 10     | C3-C8                                                     | DNP       |     0 | C1206C102K1RAC                                                                                                                             | KEMET                                                                            | 1000PF        | CAP; SMT (1206); 1000PF; 10%; 100V; X7R; CERAMIC                                                                        |
-| 11     | C9, C10                                                   | DNP       |     0 | C0603C181K5GAC                                                                                                                             | KEMET                                                                            | 180PF         | CAP; SMT (0603); 180PF; 10%; 50V; C0G; CERAMIC                                                                          |
-| 12     | R3-R8                                                     | DNP       |     0 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00; CR0603AJ/-000ELF                                                                               | VISHAY;ROHM SEMICONDUCTOR; PANASONIC;BOURNS                                      |               | 0 RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                                           |
-| TOTAL  |                                                           | 26        |       |                                                                                                                                            |                                                                                  |               |                                                                                                                         |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | C0603C104K4RAC; GCM188R71C104KA37; C1608X7R1C104K; GRM188R71C104KA01; C0603X7R160-104KNE; VJ0603Y104KXJCW1BC; 0603YC104KAT4A; 885012206046 | KEMET;MURATA;TDK; MURATA; VENKEL LTD; VISHAY DALE;AVX; WURTH ELECTRONICS INC;TDK | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 16V;X7R; CERAMIC; |
+| 2 | C2 | - | 1 | 0805YC475KAT2A; GCM21BR71C475KA73; CGA4J3X7R1C475K125AE; GRM21BR71C475KE51 | AVX;MURATA;TDK; MURATA | 4.7UF | CAP; SMT (0805); 4.7UF; 10%; 16V;X7R; CERAMIC |
+| 3 | GND, TP1-TP4 | - | 5 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 4 | R1, R2 | - | 2 | LVK12R050DE | OHMITE MFG CO. | 0.05 | RESISTOR; 1206; 0.05 OHM; 0.5%; 50PPM; 0.5W; METAL FILM |
+| 5 | RS1+, RS1-, RS2+, RS2- | - | 4 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 6 | SPACER1-SPACER4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 7 | U1 | - | 1 | MAX40201WAWA+ | MAXIM | MAX40201WAWA+ | IC; AMP; DUAL-CHANNEL; 0V TO 76V CURRENT-SENSE AMPLIFIER; 200V/V; WLP8 |
+| 8 | VDD, VOUT1, VOUT2, VSENSE1+, VSENSE1-, VSENSE2+, VSENSE2- | - | 7 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 9 | PCB | - | 1 | MAX40201 | MAXIM | PCB | PCB:MAX40201 |
+| 10 | C3-C8 | DNP | 0 | C1206C102K1RAC | KEMET | 1000PF | CAP; SMT (1206); 1000PF; 10%; 100V; X7R; CERAMIC |
+| 11 | C9, C10 | DNP | 0 | C0603C181K5GAC | KEMET | 180PF | CAP; SMT (0603); 180PF; 10%; 50V; C0G; CERAMIC |
+| 12 | R3-R8 | DNP | 0 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00; CR0603AJ/-000ELF | VISHAY;ROHM SEMICONDUCTOR; PANASONIC;BOURNS |  | 0 RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
+| TOTAL |  | 26 |  |  |  |  |  |
 
 Evaluates: MAX40201
 
@@ -121,10 +121,10 @@ MAX40201 EV Kit PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                      | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 2/17            | Initial release                                                                                                                  | -               |
-|                 1 | 10/20           | Updated General Description , Procedure, and Detailed Description of Hardware sections, replaced BOM, schematic, and PCB Layouts | 1-4             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/17 | Initial release | - |
+| 1 | 10/20 | Updated General Description , Procedure, and Detailed Description of Hardware sections, replaced BOM, schematic, and PCB Layouts | 1-4 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -140,31 +140,31 @@ When  R6  and  R7  are  changed  per  Table  1,  3.3V  is sourced  from  the  on
 
 ## Table 1. Stand-Alone Configuration Example
 
-| PIN NAME   | RESISTOR   | VALUE   | DESCRIPTION                                                                          |
-|------------|------------|---------|--------------------------------------------------------------------------------------|
-| CONFIG1    | R2         | 0Ω      | Spread Spectrum: On; Sync as Input; Fsw = 2.2MHz                                     |
-| CONFIG2    | R4         | 14.7kΩ  | GAIN[3:0] = 1100                                                                     |
-| CONFIG3    | R3         | 2.26kΩ  | GAIN[4] = 1; ILIM = 1.62A (min) Note: Gain programmed with this configuration is 28. |
-| SDA/SCL    | R15/R16    | DNP     | Remove SDA/SCL pull-ups.                                                             |
-| 3V3        | R6         | DNP     | Jumper option, 3.3V from Pico interface board                                        |
-| 3V3        | R7         | 0Ω      | Jumper option, 3.3V from MAX15006 LDO                                                |
+| PIN NAME | RESISTOR | VALUE | DESCRIPTION |
+| - | - | - | - |
+| CONFIG1 | R2 | 0Ω | Spread Spectrum: On; Sync as Input; Fsw = 2.2MHz |
+| CONFIG2 | R4 | 14.7kΩ | GAIN[3:0] = 1100 |
+| CONFIG3 | R3 | 2.26kΩ | GAIN[4] = 1; ILIM = 1.62A (min) Note: Gain programmed with this configuration is 28. |
+| SDA/SCL | R15/R16 | DNP | Remove SDA/SCL pull-ups. |
+| 3V3 | R6 | DNP | Jumper option, 3.3V from Pico interface board |
+| 3V3 | R7 | 0Ω | Jumper option, 3.3V from MAX15006 LDO |
 
 ## Table 2. External Header
 
-|   J1 PIN | NAME          | DESCRIPTION                                                                                            |
-|----------|---------------|--------------------------------------------------------------------------------------------------------|
-|        1 | IN            | 3.3V supply for IN (input/output)                                                                      |
-|        2 | SYNC          | Buck regulator synchronization pin (input/output)                                                      |
-|        3 | DATA_MODE     | Charge detection configuration pin (input)                                                             |
-|        4 | HVEN          | IC enable (active high, input)                                                                         |
-|        5 | ENBUCK        | DC-DC enable (active high, input)                                                                      |
-|        6 | FAULT         | Fault indicator (active low, open-drain, output)                                                       |
-|        7 | INT (ATTACH)  | I 2 C interrupt output (active low, open-drain) Standalone: USB attach output (active low, open-drain) |
-|        8 | BIAS          | 4.7V LDO output                                                                                        |
-|        9 | SCL (CONFIG3) | I 2 C: clock (input) Standalone: CONFIG3 (input)                                                       |
-|       10 | SDA (CONFIG2) | I 2 C: data (input/output) Standalone: CONFIG2 (input)                                                 |
-|       11 | GND           | EV kit ground                                                                                          |
-|       12 | GND           | EV kit ground                                                                                          |
+| J1 PIN | NAME | DESCRIPTION |
+| - | - | - |
+| 1 | IN | 3.3V supply for IN (input/output) |
+| 2 | SYNC | Buck regulator synchronization pin (input/output) |
+| 3 | DATA_MODE | Charge detection configuration pin (input) |
+| 4 | HVEN | IC enable (active high, input) |
+| 5 | ENBUCK | DC-DC enable (active high, input) |
+| 6 | FAULT | Fault indicator (active low, open-drain, output) |
+| 7 | INT (ATTACH) | I 2 C interrupt output (active low, open-drain) Standalone: USB attach output (active low, open-drain) |
+| 8 | BIAS | 4.7V LDO output |
+| 9 | SCL (CONFIG3) | I 2 C: clock (input) Standalone: CONFIG3 (input) |
+| 10 | SDA (CONFIG2) | I 2 C: data (input/output) Standalone: CONFIG2 (input) |
+| 11 | GND | EV kit ground |
+| 12 | GND | EV kit ground |
 
 ## EV Kit Interface
 
@@ -176,17 +176,17 @@ Evaluates: MAX25460
 
 ## Table 3. External Switch
 
-| SW1 PIN   | POSITION                                | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                               |
-|-----------|-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| HVEN      | 0                                       | Device disabled                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| HVEN      | 1                                       | Device enabled                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| ENBUCK    | 0                                       | Buck output disabled                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| ENBUCK    | 1                                       | Buck output enabled                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| SYNC      | 0                                       | SYNC configured as an input: DC-DC operates in FPWM. Refer to the MAX25460 data sheet for more information. SYNC configured as an output: DC-DC operates in FPWM. SYNC pin generates clock output for synchronization of other devices. If enabled, spread spectrum is also present on SYNC output to reduce EMI of the device synchronized to MAX25460. SYNC output is 180° out of phase with internal clock to further help reduce EMI. |
-| SYNC      | 0 with clock applied to SYNC through J1 | SYNC configured as an input: DC-DC operates in FPWM. The MAX25460 can be synchronized to an external clock - for example, another MAX25460. Spread spectrum is not applied to external clock from SYNC pin.                                                                                                                                                                                                                               |
-| SYNC      | 1                                       | SYNC configured as an input: DC-DC operates in skip mode with light/no-load, FPWM otherwise.                                                                                                                                                                                                                                                                                                                                              |
-| DATA_MODE | 0                                       | High-speed pass-through mode (SDP)                                                                                                                                                                                                                                                                                                                                                                                                        |
-| DATA_MODE | 1                                       | Auto-CDP mode                                                                                                                                                                                                                                                                                                                                                                                                                             |
+| SW1 PIN | POSITION | DESCRIPTION |
+| - | - | - |
+| HVEN | 0 | Device disabled |
+| HVEN | 1 | Device enabled |
+| ENBUCK | 0 | Buck output disabled |
+| ENBUCK | 1 | Buck output enabled |
+| SYNC | 0 | SYNC configured as an input: DC-DC operates in FPWM. Refer to the MAX25460 data sheet for more information. SYNC configured as an output: DC-DC operates in FPWM. SYNC pin generates clock output for synchronization of other devices. If enabled, spread spectrum is also present on SYNC output to reduce EMI of the device synchronized to MAX25460. SYNC output is 180° out of phase with internal clock to further help reduce EMI. |
+| SYNC | 0 with clock applied to SYNC through J1 | SYNC configured as an input: DC-DC operates in FPWM. The MAX25460 can be synchronized to an external clock - for example, another MAX25460. Spread spectrum is not applied to external clock from SYNC pin. |
+| SYNC | 1 | SYNC configured as an input: DC-DC operates in skip mode with light/no-load, FPWM otherwise. |
+| DATA_MODE | 0 | High-speed pass-through mode (SDP) |
+| DATA_MODE | 1 | Auto-CDP mode |
 
 ## Basic Functionality
 
@@ -256,8 +256,8 @@ The Pico Board firmware version follows  a Year/Month/ Day format from when it i
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25460EVKIT# | EV Kit |
 
 # Denotes RoHS compliance.
@@ -279,37 +279,37 @@ Evaluates: MAX25460
 
 ## MAX25460 EV Kit Bill of Materials
 
-|   QTY | REFERENCE                            | DESCRIPTION                                  | PART NUMBER        | MANUFACTURER        |
-|-------|--------------------------------------|----------------------------------------------|--------------------|---------------------|
-|     1 | C1                                   | CERAMIC CAPACITOR (0402) 2200PF 10% 50V X7R  | GRM155R71H222KA01  | MURATA              |
-|     1 | C2                                   | ALUMINUM-ELECTROLYTIC CAPACITOR 22UF 20% 50V | EEE-FT1H220AR      | PANASONIC           |
-|     6 | C3, C4, C12, C16, C18, C20           | CERAMIC CAPACITOR (0402) 0.1UF 10% 50V X7R   | GRM155R71H104KE14  | MURATA              |
-|     1 | C5                                   | CERAMIC CAPACITOR (1210) 4.7UF 10% 50V X7R   | GRM32ER71H475KA88  | MURATA              |
-|     1 | C7                                   | CERAMIC CAPACITOR (1210) 22UF 10% 25V X7R    | GRM32ER71E226KE15  | MURATA              |
-|     2 | C8, C17                              | CERAMIC CAPACITOR (0603) 2.2UF 10% 16V X7R   | GRM188Z71C225KE43  | MURATA              |
-|     1 | C15                                  | CERAMIC CAPACITOR (0603) 1UF 10% 16V X7R     | C0603C105K4RAC     | KEMET               |
-|     2 | D1, D3                               | SCHOTTKY BARRIER DIODE (SMB) 60V 3A          | B360B-13-F         | DIODES INCORPORATED |
-|     1 | D2                                   | SCHOTTKY BARRIER DIODE (SOD-323) 30V 0.5A    | B0530WS-7-F        | DIODES INCORPORATED |
-|     1 | DS1                                  | GREEN WATER CLEAR LED                        | APT1608LZGCK       | KINGBRIGHT          |
-|     2 | FB1, FB2                             | FERRITE-BEAD (0805) 60R 25% 3.5A             | BLM21PG600SN1      | MURATA              |
-|     5 | GND_1, GND_2, USB_5V, VBAT, VBAT_FLT | TEST POINT                                   |                    | 5020 KEYSTONE       |
-|     1 | HOST_VBUS                            | TEST POINT                                   | 5003               | KEYSTONE            |
-|     1 | J1                                   | HEADER 12-PINS                               | TSW-112-07-G-S     | SAMTEC              |
-|     1 | J2                                   | USB TYPE-A PLUG                              | 1734028-1          | TE CONNECTIVITY     |
-|     1 | J3                                   | USB TYPE-A RECEPTACLE                        | AU-Y1006-R         | ASSMANN             |
-|     1 | L5                                   | INDUCTOR 1.5UH 20% 2.7A                      | DFE252012F-1R5M    | MURATA              |
-|     1 | MOD1                                 | MAX32625PICO MODULE                          | MAX32625PICO       | MAXIM               |
-|     1 | R1                                   | RESISTOR (0805) 0.033R 1% +/-50PPM/C 0.5W    | KRL1220E-M-R033-F  | SUSUMU CO LTD.      |
-|     6 | L1, L2, L4, L6, R2, R6               | RESISTOR (0402) 0R 0.2W                      | CRCW04020000Z0EDHP | VISHAY DALE         |
-|     4 | R8-R11                               | RESISTOR (0402) 2K 5% 0.063W                 | CRCW04022K00JN     | VISHAY DALE         |
-|     4 | R12, R17, R18, R21                   | RESISTOR (0402) 1K 5% 0.063W                 | CRCW04021K00JK     | VISHAY DALE         |
-|     2 | R13, R14                             | RESISTOR (0402) 100K 5% 0.063W               | CRCW0402100KJN     | VISHAY DALE         |
-|     2 | R15, R16                             | RESISTOR (0402) 2.2K 5% 0.063W               | CRCW04022K20JN     | VISHAY DALE         |
-|     1 | R20                                  | RESISTOR (0402) 51K 5% 0.063W                | CRCW040251K0JN     | VISHAY              |
-|     1 | SW1                                  | QUAD SPST HALF-PITCH DIP SWITCH              | TDA04H0SB1         | C&K COMPONENTS      |
-|     1 | U1                                   | MAX25460ATGA/V+                              | MAX25460ATGA/V+    | ANALOG DEVICES      |
-|     1 | U2                                   | ULTRA-LOW QUIESCENT-CURRENT LINEAR REGULATOR | MAX15006AATT+      | ANALOG DEVICES      |
-|     1 | PCB                                  | MAX25460 REVC                                | MAX25460 REVC      | ANALOG DEVICES      |
+| QTY | REFERENCE | DESCRIPTION | PART NUMBER | MANUFACTURER |
+| - | - | - | - | - |
+| 1 | C1 | CERAMIC CAPACITOR (0402) 2200PF 10% 50V X7R | GRM155R71H222KA01 | MURATA |
+| 1 | C2 | ALUMINUM-ELECTROLYTIC CAPACITOR 22UF 20% 50V | EEE-FT1H220AR | PANASONIC |
+| 6 | C3, C4, C12, C16, C18, C20 | CERAMIC CAPACITOR (0402) 0.1UF 10% 50V X7R | GRM155R71H104KE14 | MURATA |
+| 1 | C5 | CERAMIC CAPACITOR (1210) 4.7UF 10% 50V X7R | GRM32ER71H475KA88 | MURATA |
+| 1 | C7 | CERAMIC CAPACITOR (1210) 22UF 10% 25V X7R | GRM32ER71E226KE15 | MURATA |
+| 2 | C8, C17 | CERAMIC CAPACITOR (0603) 2.2UF 10% 16V X7R | GRM188Z71C225KE43 | MURATA |
+| 1 | C15 | CERAMIC CAPACITOR (0603) 1UF 10% 16V X7R | C0603C105K4RAC | KEMET |
+| 2 | D1, D3 | SCHOTTKY BARRIER DIODE (SMB) 60V 3A | B360B-13-F | DIODES INCORPORATED |
+| 1 | D2 | SCHOTTKY BARRIER DIODE (SOD-323) 30V 0.5A | B0530WS-7-F | DIODES INCORPORATED |
+| 1 | DS1 | GREEN WATER CLEAR LED | APT1608LZGCK | KINGBRIGHT |
+| 2 | FB1, FB2 | FERRITE-BEAD (0805) 60R 25% 3.5A | BLM21PG600SN1 | MURATA |
+| 5 | GND_1, GND_2, USB_5V, VBAT, VBAT_FLT | TEST POINT |  | 5020 KEYSTONE |
+| 1 | HOST_VBUS | TEST POINT | 5003 | KEYSTONE |
+| 1 | J1 | HEADER 12-PINS | TSW-112-07-G-S | SAMTEC |
+| 1 | J2 | USB TYPE-A PLUG | 1734028-1 | TE CONNECTIVITY |
+| 1 | J3 | USB TYPE-A RECEPTACLE | AU-Y1006-R | ASSMANN |
+| 1 | L5 | INDUCTOR 1.5UH 20% 2.7A | DFE252012F-1R5M | MURATA |
+| 1 | MOD1 | MAX32625PICO MODULE | MAX32625PICO | MAXIM |
+| 1 | R1 | RESISTOR (0805) 0.033R 1% +/-50PPM/C 0.5W | KRL1220E-M-R033-F | SUSUMU CO LTD. |
+| 6 | L1, L2, L4, L6, R2, R6 | RESISTOR (0402) 0R 0.2W | CRCW04020000Z0EDHP | VISHAY DALE |
+| 4 | R8-R11 | RESISTOR (0402) 2K 5% 0.063W | CRCW04022K00JN | VISHAY DALE |
+| 4 | R12, R17, R18, R21 | RESISTOR (0402) 1K 5% 0.063W | CRCW04021K00JK | VISHAY DALE |
+| 2 | R13, R14 | RESISTOR (0402) 100K 5% 0.063W | CRCW0402100KJN | VISHAY DALE |
+| 2 | R15, R16 | RESISTOR (0402) 2.2K 5% 0.063W | CRCW04022K20JN | VISHAY DALE |
+| 1 | R20 | RESISTOR (0402) 51K 5% 0.063W | CRCW040251K0JN | VISHAY |
+| 1 | SW1 | QUAD SPST HALF-PITCH DIP SWITCH | TDA04H0SB1 | C&K COMPONENTS |
+| 1 | U1 | MAX25460ATGA/V+ | MAX25460ATGA/V+ | ANALOG DEVICES |
+| 1 | U2 | ULTRA-LOW QUIESCENT-CURRENT LINEAR REGULATOR | MAX15006AATT+ | ANALOG DEVICES |
+| 1 | PCB | MAX25460 REVC | MAX25460 REVC | ANALOG DEVICES |
 
 Evaluates: MAX25460
 
@@ -345,9 +345,9 @@ MAX25460 EV Kit PCB Layout-Bottom View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/23            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/23 | Initial release | - |
 
 Windows is a registered trademark and registered service mark of Microsoft Corporation.
 

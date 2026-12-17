@@ -105,10 +105,10 @@ where I LED is  the  desired  HB  LED  current  in  amps  and R6 is the new resi
 
 ## Table 1. HB LED Current (JP1)
 
-| SHUNT POSITION   | ISET PIN               |   HB LED CURRENT-SINK LIMITS (mA) |
-|------------------|------------------------|-----------------------------------|
-| Not installed*   | Connected to R6        |                                80 |
-| Installed        | Connected to R6 and R8 |                               160 |
+| SHUNT POSITION | ISET PIN | HB LED CURRENT-SINK LIMITS (mA) |
+| - | - | - |
+| Not installed* | Connected to R6 | 80 |
+| Installed | Connected to R6 and R8 | 160 |
 
 *Default position.
 
@@ -136,73 +136,73 @@ where  R4  is  7.5kΩ,  OVP  is  the  overvoltage-protection voltage desired, a
 
 ## Component List
 
-| PART                                       |   QTY | DESCRIPTION                                                          |
-|--------------------------------------------|-------|----------------------------------------------------------------------|
-| C1                                         |     1 | 10µF ±20%, 50V aluminum electrolytic capacitor Panasonic EEEFK1H100P |
-| C2                                         |     1 | 33µF ±20%, 50V aluminum electrolytic capacitor Suncon 50HVH33M       |
-| C3                                         |     1 | 1µF ±10%, 50V X7R ceramic capacitor (0805)                           |
-| C4                                         |     1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1210)                         |
-| C5, C28, C30                               |     3 | 1µF ±10%, 50V X7R ceramic capacitors (1210)                          |
-| C6, C7, C34                                |     3 | 10µF ±10%, 6.3V X7R ceramic capacitors (0805)                        |
-| C8, C17, C18, C25, C26                     |     5 | 4.7µF ±10%, 25V X7R ceramic capacitors (0805)                        |
-| C9, C14, C19                               |     3 | 1µF ±10% , 25V X7R ceramic capacitors (0805)                         |
-| C10-C12, C15, C20, C21, C27, C33, C37, C38 |    10 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603)                        |
-| C13                                        |     1 | 33nF ±10%, 50V X7R ceramic capacitor (0805)                          |
-| C16, C32                                   |     0 | Not installed, ceramic capacitors (0603)                             |
-| C22, C24, C35, C36                         |     4 | 2.2µF ±10%, 25V X7R ceramic capacitors (0805)                        |
-| C23                                        |     1 | 0.22µF ±10%, 50V X7R ceramic capacitor (0603)                        |
-| C29                                        |     1 | 470pF ±10%, 50V X7R ceramic capacitor (0603)                         |
-| C31                                        |     1 | 1nF ±1%, 50V, C0G ceramic capacitor (0603)                           |
-| C39                                        |     1 | 220pF ±5%, 50V C0G ceramic capacitor (0603)                          |
-| C40, C41                                   |     2 | 100pF ±5%, 25V C0G ceramic capacitors (0603)                         |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 50V aluminum electrolytic capacitor Panasonic EEEFK1H100P |
+| C2 | 1 | 33µF ±20%, 50V aluminum electrolytic capacitor Suncon 50HVH33M |
+| C3 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (0805) |
+| C4 | 1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1210) |
+| C5, C28, C30 | 3 | 1µF ±10%, 50V X7R ceramic capacitors (1210) |
+| C6, C7, C34 | 3 | 10µF ±10%, 6.3V X7R ceramic capacitors (0805) |
+| C8, C17, C18, C25, C26 | 5 | 4.7µF ±10%, 25V X7R ceramic capacitors (0805) |
+| C9, C14, C19 | 3 | 1µF ±10% , 25V X7R ceramic capacitors (0805) |
+| C10-C12, C15, C20, C21, C27, C33, C37, C38 | 10 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) |
+| C13 | 1 | 33nF ±10%, 50V X7R ceramic capacitor (0805) |
+| C16, C32 | 0 | Not installed, ceramic capacitors (0603) |
+| C22, C24, C35, C36 | 4 | 2.2µF ±10%, 25V X7R ceramic capacitors (0805) |
+| C23 | 1 | 0.22µF ±10%, 50V X7R ceramic capacitor (0603) |
+| C29 | 1 | 470pF ±10%, 50V X7R ceramic capacitor (0603) |
+| C31 | 1 | 1nF ±1%, 50V, C0G ceramic capacitor (0603) |
+| C39 | 1 | 220pF ±5%, 50V C0G ceramic capacitor (0603) |
+| C40, C41 | 2 | 100pF ±5%, 25V C0G ceramic capacitors (0603) |
 
 Evaluates: MAX20070/MAX20070B
 
-| PART     |   QTY | DESCRIPTION                                              |
-|----------|-------|----------------------------------------------------------|
-| D1       |     1 | 60V, 3A Schottky diode (SMB)                             |
-| D2       |     1 | 60V, 2A Schottky diode (DO-220AA) SS2P6-M3/84A           |
-| D6, D9   |     2 | 30V, 0.2A dual-in series zener diodes (SOT23) BAT54S     |
-| D10, D11 |     2 | 75V, 0.6A dual-in series zener diodes (SOT23) MMBD4148SE |
-| D12      |     1 | 30V, 0.5A Schottky diode (SOD323) (B0530)                |
-| D17      |     1 | 40V, 0.5A Schottky diode (SOD323) (CMHSH05-4)            |
-| FB1      |     1 | 0Ω, 0.25W resistor (1206)                                |
-| JP1-JP5  |     5 | 2-pin headers                                            |
-| L1       |     1 | 0.56μH ±20%, 2.8A inductor Coilcraft LPS4018-561MR       |
-| L2       |     1 | 4.7μH ±20%, 6.9A inductor Coilcraft MSS1048-472ML        |
-| L3, L4   |     2 | 10μH ±20%, 1.25A inductors Coilcraft LPS4018-103MR       |
-| N1       |     1 | 30V, 1.4A n-channel MOSFET SuperSot-3 (NDS351AN)         |
-| R1       |     1 | 10Ω ±1%, 0.25W resistor (1206)                           |
-| R2, R16  |     2 | 121kΩ ±1%, 0.1W resistors (0603)                         |
-| R3       |     1 | 2.55kΩ ±1%, 0.1W resistor (0603)                         |
-| R4       |     1 | 7.5kΩ ±1%, 0.1W resistor (0603)                          |
-| R5, R7   |     2 | 0.082Ω ±1%, 0.5W resistors (1210)                        |
-| R6, R8   |     2 | 18.7kΩ ±1%, 0.1W resistor (0603)                         |
-| R10      |     1 | 16.9kΩ ±1%, 0.1W resistor (0603)                         |
-| R11, R18 |     2 | 110kΩ ±1%, 0.1W resistors (0603)                         |
-| R12      |     1 | 0Ω, 0.1W resistor (0603)                                 |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 60V, 3A Schottky diode (SMB) |
+| D2 | 1 | 60V, 2A Schottky diode (DO-220AA) SS2P6-M3/84A |
+| D6, D9 | 2 | 30V, 0.2A dual-in series zener diodes (SOT23) BAT54S |
+| D10, D11 | 2 | 75V, 0.6A dual-in series zener diodes (SOT23) MMBD4148SE |
+| D12 | 1 | 30V, 0.5A Schottky diode (SOD323) (B0530) |
+| D17 | 1 | 40V, 0.5A Schottky diode (SOD323) (CMHSH05-4) |
+| FB1 | 1 | 0Ω, 0.25W resistor (1206) |
+| JP1-JP5 | 5 | 2-pin headers |
+| L1 | 1 | 0.56μH ±20%, 2.8A inductor Coilcraft LPS4018-561MR |
+| L2 | 1 | 4.7μH ±20%, 6.9A inductor Coilcraft MSS1048-472ML |
+| L3, L4 | 2 | 10μH ±20%, 1.25A inductors Coilcraft LPS4018-103MR |
+| N1 | 1 | 30V, 1.4A n-channel MOSFET SuperSot-3 (NDS351AN) |
+| R1 | 1 | 10Ω ±1%, 0.25W resistor (1206) |
+| R2, R16 | 2 | 121kΩ ±1%, 0.1W resistors (0603) |
+| R3 | 1 | 2.55kΩ ±1%, 0.1W resistor (0603) |
+| R4 | 1 | 7.5kΩ ±1%, 0.1W resistor (0603) |
+| R5, R7 | 2 | 0.082Ω ±1%, 0.5W resistors (1210) |
+| R6, R8 | 2 | 18.7kΩ ±1%, 0.1W resistor (0603) |
+| R10 | 1 | 16.9kΩ ±1%, 0.1W resistor (0603) |
+| R11, R18 | 2 | 110kΩ ±1%, 0.1W resistors (0603) |
+| R12 | 1 | 0Ω, 0.1W resistor (0603) |
 
 │
 
 ## Component List (continued)
 
-| PART     |   QTY | DESCRIPTION                      |
-|----------|-------|----------------------------------|
-| R13      |     1 | 845kΩ ±1%, 0.1W resistor (0603)  |
-| R14      |     1 | 150kΩ ±1%, 0.1W resistor (0603)  |
-| R15      |     1 | 20kΩ ±1%, 0.1W resistor (0603)   |
-| R17      |     1 | 10kΩ ±1%, 0.1W resistor (0603)   |
-| R19      |     1 | 4.99kΩ ±1%, 0.1W resistor (0603) |
-| R20      |     0 | Not installed, resistor (0603)   |
-| R21, R22 |     2 | 32Ω ±1%, 0.25W resistors (1206)  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R13 | 1 | 845kΩ ±1%, 0.1W resistor (0603) |
+| R14 | 1 | 150kΩ ±1%, 0.1W resistor (0603) |
+| R15 | 1 | 20kΩ ±1%, 0.1W resistor (0603) |
+| R17 | 1 | 10kΩ ±1%, 0.1W resistor (0603) |
+| R19 | 1 | 4.99kΩ ±1%, 0.1W resistor (0603) |
+| R20 | 0 | Not installed, resistor (0603) |
+| R21, R22 | 2 | 32Ω ±1%, 0.25W resistors (1206) |
 
 * EP = Exposed pad.
 
-| PART     |   QTY | DESCRIPTION                                                                             |
-|----------|-------|-----------------------------------------------------------------------------------------|
-| R23, R24 |     2 | 100kΩ ±1%, 0.1W resistors (0603)                                                        |
-| U1       |     1 | Integrated TFT power supply and LED backlight driver (32 TQFN-EP*) Maxim MAX20070GTJ/V+ |
-| -        |     1 | PCB: MAX20070 EVKIT+                                                                    |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R23, R24 | 2 | 100kΩ ±1%, 0.1W resistors (0603) |
+| U1 | 1 | Integrated TFT power supply and LED backlight driver (32 TQFN-EP*) Maxim MAX20070GTJ/V+ |
+| - | 1 | PCB: MAX20070 EVKIT+ |
 
 Figure 1. MAX20070 EV Kit Schematic
 
@@ -230,8 +230,8 @@ Figure 6. MAX20070 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20070EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -242,10 +242,10 @@ Figure 6. MAX20070 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                   | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------|-----------------|
-|                 0 | 3/15            | Initial release               | -               |
-|                 1 | 9/15            | Added MAX20070B to data sheet | 1-13            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/15 | Initial release | - |
+| 1 | 9/15 | Added MAX20070B to data sheet | 1-13 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-462, or visit Maxim Integrated's website at www.maximintegrated.com.
 

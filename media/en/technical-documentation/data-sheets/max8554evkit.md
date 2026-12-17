@@ -3,16 +3,16 @@
 
 The MAX8554 evaluation kit (EV kit) is a fully assembled and tested circuit using the MAX8554 step-down controller. The EV kit comes with the MAX8554 installed and provides a 2.5V output at up to 20A using an input supply between 10.8V and 13.2V and an operating frequency of 200kHz. The same circuit board can also be used to evaluate the MAX8553 tracking step-down controller. To evaluate the MAX8553, order a free sample of the MAX8553EEE along with this EV kit.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.47µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A474K                           |
-| C2            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Panasonic ECJ1VB0J475K TDK C1608X5R0J475K    |
-| C3            |     1 | 4700pF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E472K Taiyo Yuden TMK105BJ472KV |
-| C4            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG  |
-| C5, C6, C7    |     3 | 470µF ±20%, 4V, ESR = 10m Ω POSCAPs Sanyo 4TPD470M                                         |
-| C8            |     0 | Not installed-POSCAP                                                                       |
-| C9-C12        |     0 | Not installed (E) Sanyo OSCON 4SP560M Through-hole overlay on C5-C8                        |
-| C13           |     1 | 10µF ±20%, 16V X7R ceramic capacitor (1210) TDK C3225X7R1C106M                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.47µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A474K |
+| C2 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Panasonic ECJ1VB0J475K TDK C1608X5R0J475K |
+| C3 | 1 | 4700pF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E472K Taiyo Yuden TMK105BJ472KV |
+| C4 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG |
+| C5, C6, C7 | 3 | 470µF ±20%, 4V, ESR = 10m Ω POSCAPs Sanyo 4TPD470M |
+| C8 | 0 | Not installed-POSCAP |
+| C9-C12 | 0 | Not installed (E) Sanyo OSCON 4SP560M Through-hole overlay on C5-C8 |
+| C13 | 1 | 10µF ±20%, 16V X7R ceramic capacitor (1210) TDK C3225X7R1C106M |
 
 - ♦ Up to 20A Output-Current Capability
 - ♦ 10.8V to 13.2V Input Voltage Range
@@ -27,26 +27,26 @@ Quick-PWM is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX8554EVKIT | 0°C to +70°C | 16 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8554EVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C14, C15, C16 |     0 | Not installed-POSCAPs surface-mount overlay on C14, C15, C16                                   |
-| C17, C20, C21 |     3 | 680µF ±20%, 16V aluminum electrolytic capacitors (F) Sanyo 16MV680WX Rubycon 16MBZ680M10x12.5  |
-| C18           |     1 | 0.22µF ±10%, 10V X7R/X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA TDK C1608X5R1A224K |
-| C19           |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K                                  |
-| C22, C23      |     0 | Not installed (0603)                                                                           |
-| C24           |     0 | Not installed (0805)                                                                           |
-| C25           |     0 | Not installed (0402)                                                                           |
-| D1            |     1 | Schottky diode (SOT23) Central CMPSH-3                                                         |
-| JU1, JU2      |     2 | 3-pin headers                                                                                  |
-| JU3           |     1 | 4-pin, 3-position header                                                                       |
-| JU4           |     0 | Not installed Cut here-open                                                                    |
-| L1            |     1 | 1.5µH inductor BI Technologies HM73301R5                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14, C15, C16 | 0 | Not installed-POSCAPs surface-mount overlay on C14, C15, C16 |
+| C17, C20, C21 | 3 | 680µF ±20%, 16V aluminum electrolytic capacitors (F) Sanyo 16MV680WX Rubycon 16MBZ680M10x12.5 |
+| C18 | 1 | 0.22µF ±10%, 10V X7R/X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA TDK C1608X5R1A224K |
+| C19 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
+| C22, C23 | 0 | Not installed (0603) |
+| C24 | 0 | Not installed (0805) |
+| C25 | 0 | Not installed (0402) |
+| D1 | 1 | Schottky diode (SOT23) Central CMPSH-3 |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 1 | 4-pin, 3-position header |
+| JU4 | 0 | Not installed Cut here-open |
+| L1 | 1 | 1.5µH inductor BI Technologies HM73301R5 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,15 +60,15 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX8554 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                              |
-|---------------|-------|------------------------------------------|
-| N1            |     1 | N-channel MOSFET (8-pin SO) IRF IRF7832  |
-| N2, N3        |     2 | N-channel MOSFETs (8-pin SO) IRF IRF7832 |
-| Q1            |     0 | Not installed (SOT23)                    |
-| R1            |     1 | 1 Ω ±5% resistor (1206)                  |
-| R2            |     1 | 19.1k Ω ±1% resistor (0603)              |
-| R3            |     1 | 6.04k Ω ±1% resistor (0603)              |
-| R4            |     1 | 20k Ω ±5% resistor (0603)                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1 | 1 | N-channel MOSFET (8-pin SO) IRF IRF7832 |
+| N2, N3 | 2 | N-channel MOSFETs (8-pin SO) IRF IRF7832 |
+| Q1 | 0 | Not installed (SOT23) |
+| R1 | 1 | 1 Ω ±5% resistor (1206) |
+| R2 | 1 | 19.1k Ω ±1% resistor (0603) |
+| R3 | 1 | 6.04k Ω ±1% resistor (0603) |
+| R4 | 1 | 20k Ω ±5% resistor (0603) |
 
 ## Quick Start
 
@@ -95,17 +95,17 @@ The MAX8554 evaluation kit is fully assembled and tested. Follow these steps to 
 
 ## Component List (continued)
 
-| DESIGNATION     |   QTY | DESCRIPTION                           |
-|-----------------|-------|---------------------------------------|
-| R5              |     1 | 25.5k Ω ±1% resistor (0603)           |
-| R6              |     1 | 110k Ω ±1% resistor (0603)            |
-| R7, R8, R10-R13 |     6 | 0 Ω resistors (0603)                  |
-| R9, R15         |     0 | Not installed (0603)                  |
-| R14             |     0 | Not installed (2512) (PC board short) |
-| R16             |     0 | Not installed (1206)                  |
-| U1              |     1 | MAX8554EEE (16-pin QSOP)              |
-| None            |     1 | Shunt, 2 position                     |
-| None            |     1 | MAX8554 EV kit PC board               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5 | 1 | 25.5k Ω ±1% resistor (0603) |
+| R6 | 1 | 110k Ω ±1% resistor (0603) |
+| R7, R8, R10-R13 | 6 | 0 Ω resistors (0603) |
+| R9, R15 | 0 | Not installed (0603) |
+| R14 | 0 | Not installed (2512) (PC board short) |
+| R16 | 0 | Not installed (1206) |
+| U1 | 1 | MAX8554EEE (16-pin QSOP) |
+| None | 1 | Shunt, 2 position |
+| None | 1 | MAX8554 EV kit PC board |
 
 ## Detailed Description
 
@@ -119,18 +119,18 @@ Shutdown mode turns off the IC, reducing the input current to below 10µA. For t
 
 ## Table 1. JU1-V+ Input Selection
 
-| JU1 POSITION   | FUNCTION                                            |
-|----------------|-----------------------------------------------------|
-| 1-2            | Connect a separate supply (6V to 28V) to the V+ pad |
-| 2-3 *          | V+ is connected to IN                               |
+| JU1 POSITION | FUNCTION |
+| - | - |
+| 1-2 | Connect a separate supply (6V to 28V) to the V+ pad |
+| 2-3 * | V+ is connected to IN |
 
 ## Table 2. JU2-Enable/Shutdown
 
-| JU2 POSITION   | FUNCTION                                                                                                                                                                                          |
-|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2            | Shutdown (MAX8554 only)                                                                                                                                                                           |
-| 2-3 *          | Enable (MAX8554 only)                                                                                                                                                                             |
-| Open           | With the MAX8554, enable and shutdown are controlled by a digital control signal connected to EN/REFIN. With the MAX8553, JU2 must be left open and the reference input is connected to EN/REFIN. |
+| JU2 POSITION | FUNCTION |
+| - | - |
+| 1-2 | Shutdown (MAX8554 only) |
+| 2-3 * | Enable (MAX8554 only) |
+| Open | With the MAX8554, enable and shutdown are controlled by a digital control signal connected to EN/REFIN. With the MAX8553, JU2 must be left open and the reference input is connected to EN/REFIN. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -138,12 +138,12 @@ Shutdown mode turns off the IC, reducing the input current to below 10µA. For t
 
 ## Table 3. JU3-Frequency Selection
 
-| JU3 POSITION   |   SWITCHING FREQUENCY (kHz) |
-|----------------|-----------------------------|
-| 1-2            |                         550 |
-| 1-3 *          |                         200 |
-| 1-4            |                         400 |
-| Open           |                         300 |
+| JU3 POSITION | SWITCHING FREQUENCY (kHz) |
+| - | - |
+| 1-2 | 550 |
+| 1-3 * | 200 |
+| 1-4 | 400 |
+| Open | 300 |
 
 the shunt from JU2 and connect the logic signal to EN/REFIN. For shutdown with the MAX8553, see the Evaluating the MAX8553 section.
 
@@ -189,29 +189,29 @@ VTTR connects to the VTTR output of the MAX8553 and is capable of sourcing or si
 
 ## Table 4. JU4-VL Regulator Bypass
 
-| POSITION   | FUNCTION                                                                                                |
-|------------|---------------------------------------------------------------------------------------------------------|
-| OPEN *     | IC power is provided by the internal VL regulator.                                                      |
-| SHORT      | Shorts VL to IN so the IC is powered from IN. In this configuration, the maximum voltage at IN is 5.5V. |
+| POSITION | FUNCTION |
+| - | - |
+| OPEN * | IC power is provided by the internal VL regulator. |
+| SHORT | Shorts VL to IN so the IC is powered from IN. In this configuration, the maximum voltage at IN is 5.5V. |
 
 ## MAX8554 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEB                    |
-|-------------------------|--------------|------------------------|
-| BI Technologies         | 714-447-2345 | www.bitechnologies.com |
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com    |
-| International Rectifier | 310-322-3331 | www.irf.com            |
-| Kamaya                  | 260-489-1533 | www.kamaya.com         |
-| Murata                  | 814-237-1431 | www.murata.com         |
-| Panasonic               | 714-373-7939 | www.panasonic.com      |
-| Rubycon                 | 0265-72-7111 | www.rubycon.co.jp      |
-| Sanyo                   | 619-661-6835 | www.sanyo.com          |
-| Sumida                  | 847-545-6700 | www.sumida.com         |
-| Taiyo Yuden             | 408-573-4150 | www.t-yuden.com        |
-| TDK                     | 847-803-6100 | www.component.tdk.com  |
-| Vishay                  | 402-564-3131 | www.vishay.com         |
+| SUPPLIER | PHONE | WEB |
+| - | - | - |
+| BI Technologies | 714-447-2345 | www.bitechnologies.com |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Rubycon | 0265-72-7111 | www.rubycon.co.jp |
+| Sanyo | 619-661-6835 | www.sanyo.com |
+| Sumida | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-564-3131 | www.vishay.com |
 
 Note: Please indicate you are using the MAX8553/MAX8554 when contacting these manufacturers.
 

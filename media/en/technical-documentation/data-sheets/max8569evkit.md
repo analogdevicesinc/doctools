@@ -5,20 +5,20 @@ The MAX8569 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8569EVKIT+ | EV Kit |
 
 Note: The MAX8569 EV kit is installed with the MAX8569B. To evaluate the MAX8569A or MAX8569BETT30, order the corresponding part along with the MAX8569 EV kit.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                      |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------|
-| C1, C5        |     2 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106K Murata GRM21BR60J106K                           |
-| C2, C6        |     2 | 0.01µF ±10%, 25V X5R ceramic capacitors (0402) Taiyo Yuden TMK105BJ103K TDK C1005X7R1E103K Murata GRM155R71E103K |
-| C3, C7        |     2 | 22µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ226M TDK C2012X5R0J226M                        |
-| C4, C8        |     0 | Not installed, capacitors (0805)                                                                                 |
-| JU1, JU2      |     2 | 3-pin headers, 0.1in centers Sullins PEC36SAAN                                                                   |
-| L1, L2        |     2 | 10µH, 0.85A, 144m inductors (4mm x 4mm x 1.8mm) TOKO A1102AS-100M (DEA4018CK series)                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5 | 2 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106K Murata GRM21BR60J106K |
+| C2, C6 | 2 | 0.01µF ±10%, 25V X5R ceramic capacitors (0402) Taiyo Yuden TMK105BJ103K TDK C1005X7R1E103K Murata GRM155R71E103K |
+| C3, C7 | 2 | 22µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ226M TDK C2012X5R0J226M |
+| C4, C8 | 0 | Not installed, capacitors (0805) |
+| JU1, JU2 | 2 | 3-pin headers, 0.1in centers Sullins PEC36SAAN |
+| L1, L2 | 2 | 10µH, 0.85A, 144m inductors (4mm x 4mm x 1.8mm) TOKO A1102AS-100M (DEA4018CK series) |
 
 - ♦
 - Output Current Up to 200mA
@@ -37,17 +37,17 @@ Note: The MAX8569 EV kit is installed with the MAX8569B. To evaluate the MAX8569
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                        |
-|-----------------|-------|--------------------------------------------------------------------|
-| R1, R7          |     2 | 221k ±1% resistors (0402)                                          |
-| R2, R8          |     2 | 1M ±1% resistors (0402)                                            |
-| R3, R4, R9, R10 |     0 | Not installed, resistors (0402)                                    |
-| R5, R11         |     2 | 0 ±5% resistors (0402)                                             |
-| R6, R12         |     2 | 100k ±5% resistors (0402)                                          |
-| U1              |     1 | Low-quiescent-current boost regulator (6 SOT23) Maxim MAX8569BEUT+ |
-| U2              |     1 | Low-quiescent-current boost regulator (6 TDFN) Maxim MAX8569BETT+  |
-| -               |     2 | Shunts (see Table 1) Sullins STC02SYAN                             |
-| -               |     1 | PCB: MAX8569 Evaluation Kit+                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R7 | 2 | 221k ±1% resistors (0402) |
+| R2, R8 | 2 | 1M ±1% resistors (0402) |
+| R3, R4, R9, R10 | 0 | Not installed, resistors (0402) |
+| R5, R11 | 2 | 0 ±5% resistors (0402) |
+| R6, R12 | 2 | 100k ±5% resistors (0402) |
+| U1 | 1 | Low-quiescent-current boost regulator (6 SOT23) Maxim MAX8569BEUT+ |
+| U2 | 1 | Low-quiescent-current boost regulator (6 TDFN) Maxim MAX8569BETT+ |
+| - | 2 | Shunts (see Table 1) Sullins STC02SYAN |
+| - | 1 | PCB: MAX8569 Evaluation Kit+ |
 
 1
 
@@ -76,12 +76,12 @@ The MAX8569 EV kit is a fully assembled and tested surface-mount circuit board. 
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8569 when contacting these component suppliers.
 
@@ -144,10 +144,10 @@ Note: The external components may need to be optimized for the selected output v
 
 ## Table 1. Jumper JU1 Functions ( SHDN Control)
 
-| SHUNT POSITION   | SHDN PIN          | OPERATION        |
-|------------------|-------------------|------------------|
-| 1-2              | Connected to BATT | Normal operation |
-| 2-3              | Connected to GND  | Shutdown mode    |
+| SHUNT POSITION | SHDN PIN | OPERATION |
+| - | - | - |
+| 1-2 | Connected to BATT | Normal operation |
+| 2-3 | Connected to GND | Shutdown mode |
 
 <!-- image -->
 

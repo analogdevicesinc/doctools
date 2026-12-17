@@ -34,40 +34,40 @@ Figure 1.
 
 ## TABLE OF CONTENTS
 
-| Features................................................................   | 1                                                       |
-|----------------------------------------------------------------------------|---------------------------------------------------------|
-| Applications...........................................................    | 1                                                       |
-| General Description...............................................1        |                                                         |
-| Functional Block Diagram......................................1            |                                                         |
-| Electrical Specifications.........................................3        |                                                         |
-| 20 GHz to 30 GHz Frequency Range................                           | 3                                                       |
-| 30 GHz to 44 GHz Frequency Range................                           | 3                                                       |
-| 44 GHz to 50 GHz Frequency Range................                           | 4                                                       |
-| 50 GHz to 54 GHz Frequency Range................                           | 4                                                       |
-| Absolute Maximum Ratings...................................5               |                                                         |
-| Thermal Resistance...........................................              | 5                                                       |
-| Electrostatic Discharge (ESD) Ratings...............5                      |                                                         |
-| ESD Caution.......................................................5        |                                                         |
-| Pin Configuration and Function Descriptions........ Interface              | 6 Schematics..........................................6 |
+| Features................................................................ | 1 |
+| - | - |
+| Applications........................................................... | 1 |
+| General Description...............................................1 |  |
+| Functional Block Diagram......................................1 |  |
+| Electrical Specifications.........................................3 |  |
+| 20 GHz to 30 GHz Frequency Range................ | 3 |
+| 30 GHz to 44 GHz Frequency Range................ | 3 |
+| 44 GHz to 50 GHz Frequency Range................ | 4 |
+| 50 GHz to 54 GHz Frequency Range................ | 4 |
+| Absolute Maximum Ratings...................................5 |  |
+| Thermal Resistance........................................... | 5 |
+| Electrostatic Discharge (ESD) Ratings...............5 |  |
+| ESD Caution.......................................................5 |  |
+| Pin Configuration and Function Descriptions........ Interface | 6 Schematics..........................................6 |
 
 ## REVISION HISTORY
 
 5/2022-Revision 0: Initial Version
 
-| Typical Performance Characteristics.....................7                                 |    |
-|-------------------------------------------------------------------------------------------|----|
-| Lower Voltage Higher Current Operation.........14                                         |    |
-| Theory of Operation.............................................21                        |    |
-| Applications Information......................................                            | 22 |
-| Power-Up and Power-Down Sequencing.........23                                             |    |
-| Biasing the ADL8106 with the HMC920...........23                                          |    |
-| Assembly Diagram..............................................                            | 26 |
+| Typical Performance Characteristics.....................7 |  |
+| - | - |
+| Lower Voltage Higher Current Operation.........14 |  |
+| Theory of Operation.............................................21 |  |
+| Applications Information...................................... | 22 |
+| Power-Up and Power-Down Sequencing.........23 |  |
+| Biasing the ADL8106 with the HMC920...........23 |  |
+| Assembly Diagram.............................................. | 26 |
 | Mounting and Bonding Techniques for Millimeterwave GaAs MMICs............................ | 27 |
-| Handling Precautions.......................................27                             |    |
-| Mounting...........................................................27                     |    |
-| Wire Bonding....................................................27                        |    |
-| Outline Dimensions.............................................                           | 28 |
-| Ordering Guide.................................................28                         |    |
+| Handling Precautions.......................................27 |  |
+| Mounting...........................................................27 |  |
+| Wire Bonding....................................................27 |  |
+| Outline Dimensions............................................. | 28 |
+| Ordering Guide.................................................28 |  |
 
 ## ELECTRICAL SPECIFICATIONS
 
@@ -77,23 +77,23 @@ TCASE = 25°C, VDD1 drain bias voltage (V DD1 ) = VDD2 drain bias voltage (V DD2
 
 Table 1.
 
-| Parameter                       |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                                       |
-|---------------------------------|-------|-------|-------|--------|----------------------------------------------------------------|
-| FREQUENCY RANGE                 |    20 |       |    30 | GHz    |                                                                |
-| GAIN                            |    18 |  20.5 |       | dB     |                                                                |
-| Gain Variation over Temperature |       | 0.020 |       | dB/°C  |                                                                |
-| RETURN LOSS                     |       |       |       |        |                                                                |
-| Input                           |       |  22.5 |       | dB     |                                                                |
-| Output                          |       |    23 |       | dB     |                                                                |
-| OUTPUT                          |       |       |       |        |                                                                |
-| OP1dB                           |  10.5 |    13 |       | dBm    |                                                                |
-| Saturated Power (P SAT )        |       |  16.5 |       | dBm    |                                                                |
-| OIP3                            |       |  21.5 |       | dBm    | Output power (P OUT ) per tone = 0 dBm with 1 MHz tone spacing |
-| Second-Order Intercept (IP2)    |       |  22.5 |       | dBm    | P OUT per tone = 0 dBm with 1 MHz tone spacing                 |
-| NOISE FIGURE                    |       |   3.0 |       | dB     |                                                                |
-| SUPPLY                          |       |       |       |        |                                                                |
-| I DQ                            |       |   120 |       | mA     | Adjust V GG1 to achieve I DQ = 120 mA typical                  |
-| V DD                            |   2.5 |     3 |   3.5 | V      |                                                                |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 20 |  | 30 | GHz |  |
+| GAIN | 18 | 20.5 |  | dB |  |
+| Gain Variation over Temperature |  | 0.020 |  | dB/°C |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 22.5 |  | dB |  |
+| Output |  | 23 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 10.5 | 13 |  | dBm |  |
+| Saturated Power (P SAT ) |  | 16.5 |  | dBm |  |
+| OIP3 |  | 21.5 |  | dBm | Output power (P OUT ) per tone = 0 dBm with 1 MHz tone spacing |
+| Second-Order Intercept (IP2) |  | 22.5 |  | dBm | P OUT per tone = 0 dBm with 1 MHz tone spacing |
+| NOISE FIGURE |  | 3.0 |  | dB |  |
+| SUPPLY |  |  |  |  |  |
+| I DQ |  | 120 |  | mA | Adjust V GG1 to achieve I DQ = 120 mA typical |
+| V DD | 2.5 | 3 | 3.5 | V |  |
 
 ## 30 GH z TO 44 GH z FREQUENCY RANGE
 
@@ -101,22 +101,22 @@ TCASE = 25°C, V DD1 = V DD2 = 3 V, and I DQ = 120 mA, unless otherwise stated. 
 
 Table 2.
 
-| Parameter                       |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                       |
-|---------------------------------|-------|-------|-------|--------|------------------------------------------------|
-| FREQUENCY RANGE                 |    30 |       |    44 | GHz    |                                                |
-| GAIN                            |    19 |  21.5 |       | dB     |                                                |
-| Gain Variation over Temperature |       | 0.020 |       | dB/°C  |                                                |
-| RETURN LOSS                     |       |       |       |        |                                                |
-| Input                           |       |    22 |       | dB     |                                                |
-| Output                          |       |    23 |       | dB     |                                                |
-| OUTPUT                          |       |       |       |        |                                                |
-| OP1dB                           |  11.5 |    14 |       | dBm    |                                                |
-| P SAT                           |       |    18 |       | dBm    |                                                |
-| OIP3                            |       |  21.5 |       | dBm    | P OUT per tone = 0 dBm with 1 MHz tone spacing |
-| NOISE FIGURE                    |       |   3.0 |       | dB     |                                                |
-| SUPPLY                          |       |       |       |        |                                                |
-| I DQ                            |       |   120 |       | mA     | Adjust V GG1 to achieve I DQ = 120 mA typical  |
-| V DD                            |   2.5 |     3 |   3.5 | V      |                                                |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 30 |  | 44 | GHz |  |
+| GAIN | 19 | 21.5 |  | dB |  |
+| Gain Variation over Temperature |  | 0.020 |  | dB/°C |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 22 |  | dB |  |
+| Output |  | 23 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 11.5 | 14 |  | dBm |  |
+| P SAT |  | 18 |  | dBm |  |
+| OIP3 |  | 21.5 |  | dBm | P OUT per tone = 0 dBm with 1 MHz tone spacing |
+| NOISE FIGURE |  | 3.0 |  | dB |  |
+| SUPPLY |  |  |  |  |  |
+| I DQ |  | 120 |  | mA | Adjust V GG1 to achieve I DQ = 120 mA typical |
+| V DD | 2.5 | 3 | 3.5 | V |  |
 
 ## ELECTRICAL SPECIFICATIONS
 
@@ -126,22 +126,22 @@ TCASE = 25°C, V DD1 = V DD2 = 3 V, and I DQ = 120 mA, unless otherwise stated. 
 
 Table 3.
 
-| Parameter                       |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                       |
-|---------------------------------|-------|-------|-------|--------|------------------------------------------------|
-| FREQUENCY RANGE                 |    44 |       |    50 | GHz    |                                                |
-| GAIN                            |    20 |  22.5 |       | dB     |                                                |
-| Gain Variation over Temperature |       | 0.021 |       | dB/°C  |                                                |
-| RETURN LOSS                     |       |       |       |        |                                                |
-| Input                           |       |    20 |       | dB     |                                                |
-| Output                          |       |    15 |       | dB     |                                                |
-| OUTPUT                          |       |       |       |        |                                                |
-| OP1dB                           |    14 |  16.5 |       | dBm    |                                                |
-| P SAT                           |       |  19.5 |       | dBm    |                                                |
-| OIP3                            |       |  21.5 |       | dBm    | P OUT per tone = 0 dBm with 1 MHz tone spacing |
-| NOISE FIGURE                    |       |   3.5 |       | dB     |                                                |
-| SUPPLY                          |       |       |       |        |                                                |
-| I DQ                            |       |   120 |       | mA     | Adjust V GG1 to achieve I DQ = 120 mA typical  |
-| V DD                            |   2.5 |     3 |   3.5 | V      |                                                |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 44 |  | 50 | GHz |  |
+| GAIN | 20 | 22.5 |  | dB |  |
+| Gain Variation over Temperature |  | 0.021 |  | dB/°C |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 20 |  | dB |  |
+| Output |  | 15 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 14 | 16.5 |  | dBm |  |
+| P SAT |  | 19.5 |  | dBm |  |
+| OIP3 |  | 21.5 |  | dBm | P OUT per tone = 0 dBm with 1 MHz tone spacing |
+| NOISE FIGURE |  | 3.5 |  | dB |  |
+| SUPPLY |  |  |  |  |  |
+| I DQ |  | 120 |  | mA | Adjust V GG1 to achieve I DQ = 120 mA typical |
+| V DD | 2.5 | 3 | 3.5 | V |  |
 
 ## 50 GH z TO 54 GH z FREQUENCY RANGE
 
@@ -149,37 +149,37 @@ TCASE = 25°C, V DD1 = V DD2 = 3 V, and I DQ = 120 mA, unless otherwise stated. 
 
 Table 4.
 
-| Parameter                       |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                       |
-|---------------------------------|-------|-------|-------|--------|------------------------------------------------|
-| FREQUENCY RANGE                 |    50 |       |    54 | GHz    |                                                |
-| GAIN                            |       |  21.5 |       | dB     |                                                |
-| Gain Variation over Temperature |       | 0.017 |       | dB/°C  |                                                |
-| RETURN LOSS                     |       |       |       |        |                                                |
-| Input                           |       |    15 |       | dB     |                                                |
-| Output                          |       |    15 |       | dB     |                                                |
-| OUTPUT                          |       |       |       |        |                                                |
-| OP1dB                           |       |  18.5 |       | dBm    |                                                |
-| P SAT                           |       |    19 |       | dBm    |                                                |
-| OIP3                            |       |  23.5 |       | dBm    | P OUT per tone = 0 dBm with 1 MHz tone spacing |
-| NOISE FIGURE                    |       |   3.8 |       | dB     |                                                |
-| SUPPLY                          |       |       |       |        |                                                |
-| I DQ                            |       |   120 |       | mA     | Adjust V GG1 to achieve I DQ = 120 mA typical  |
-| V DD                            |   2.5 |     3 |   3.5 | V      |                                                |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 50 |  | 54 | GHz |  |
+| GAIN |  | 21.5 |  | dB |  |
+| Gain Variation over Temperature |  | 0.017 |  | dB/°C |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 15 |  | dB |  |
+| Output |  | 15 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB |  | 18.5 |  | dBm |  |
+| P SAT |  | 19 |  | dBm |  |
+| OIP3 |  | 23.5 |  | dBm | P OUT per tone = 0 dBm with 1 MHz tone spacing |
+| NOISE FIGURE |  | 3.8 |  | dB |  |
+| SUPPLY |  |  |  |  |  |
+| I DQ |  | 120 |  | mA | Adjust V GG1 to achieve I DQ = 120 mA typical |
+| V DD | 2.5 | 3 | 3.5 | V |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 5.                                                                                |                 |
-|-----------------------------------------------------------------------------------------|-----------------|
-| Parameter                                                                               | Rating          |
-| Drain Bias Voltage (V DD1 and V DD2 )                                                   | 4 V             |
-| Negative Gate Bias Voltage (V GG1 )                                                     | -2.1 V to 0 V   |
-| RF Input Power (RF IN )                                                                 | 17 dBm          |
-| Continuous Power Dissipation (P DISS ), T CASE = 85°C (Derate 17 mW/°C Above 85°C)      | 1.53W           |
-| Temperature                                                                             |                 |
-| Storage Range                                                                           | -65°C to +150°C |
-| Operating Range                                                                         | -55°C to +85°C  |
-| Quiescent Channel (T CASE = 85°C, V DD = 3 V, I DQ = 120 mA, Input Power (P IN ) = Off) | 106.2°C         |
-| Maximum Channel                                                                         | 175°C           |
+| Table 5. |  |
+| - | - |
+| Parameter | Rating |
+| Drain Bias Voltage (V DD1 and V DD2 ) | 4 V |
+| Negative Gate Bias Voltage (V GG1 ) | -2.1 V to 0 V |
+| RF Input Power (RF IN ) | 17 dBm |
+| Continuous Power Dissipation (P DISS ), T CASE = 85°C (Derate 17 mW/°C Above 85°C) | 1.53W |
+| Temperature |  |
+| Storage Range | -65°C to +150°C |
+| Operating Range | -55°C to +85°C |
+| Quiescent Channel (T CASE = 85°C, V DD = 3 V, I DQ = 120 mA, Input Power (P IN ) = Off) | 106.2°C |
+| Maximum Channel | 175°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -191,9 +191,9 @@ With an epoxy layer of nominal thickness assumed under the die, θ JC is the the
 
 ## Table 6. Thermal Resistance 1
 
-| Package Type   |   θ JC | Unit   |
-|----------------|--------|--------|
-| C-5-9          |   58.9 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| C-5-9 | 58.9 | °C/W |
 
 1 Thermal resistance varies with operating conditions.
 
@@ -207,9 +207,9 @@ Human body model (HBM) per ANSI/ESDA/JEDEC JS-001.
 
 ## Table 7. ADL8106, 5-Pad CHIP
 
-| ESD Model   | Withstand Threshold (V)   | Class   |
-|-------------|---------------------------|---------|
-| HBM         | ±300                      | 1A      |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | ±300 | 1A |
 
 ## ESD CAUTION
 
@@ -225,13 +225,13 @@ Figure 2. Pad Configuration
 
 Table 8. Pad Function Descriptions
 
-| Pad No.   | Mnemonic   | Description                                                                                                                                                 |
-|-----------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1         | RFIN       | RF Input. The RFIN pin is ac-coupled and matched to 50 Ω. If the dc bias level of the input signal is not equal to 0 V, externally ac-couple the RFIN pin.  |
-| 2         | VGG1       | Negative Gate Bias Control. The gate voltage can be applied to VGG1. Adjust the negative voltage on the VGG1 pin to set the I DQ to the desired level.      |
-| 3, 5      | VDD1, VDD2 | Drain Bias Pads with Integrated RF Chokes. Connect a common dc bias to the VDDx pads to provide drain current.                                              |
-| 4         | RFOUT      | RF Output. The RFOUT pin is ac-coupled and matched to 50 Ω. If the dc bias level of the next stage is not equal to 0 V, externally ac-couple the RFOUT pin. |
-|           | GND        | Ground. Connect to a ground plane that has low electrical and thermal impedance.                                                                            |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RFIN | RF Input. The RFIN pin is ac-coupled and matched to 50 Ω. If the dc bias level of the input signal is not equal to 0 V, externally ac-couple the RFIN pin. |
+| 2 | VGG1 | Negative Gate Bias Control. The gate voltage can be applied to VGG1. Adjust the negative voltage on the VGG1 pin to set the I DQ to the desired level. |
+| 3, 5 | VDD1, VDD2 | Drain Bias Pads with Integrated RF Chokes. Connect a common dc bias to the VDDx pads to provide drain current. |
+| 4 | RFOUT | RF Output. The RFOUT pin is ac-coupled and matched to 50 Ω. If the dc bias level of the next stage is not equal to 0 V, externally ac-couple the RFOUT pin. |
+|  | GND | Ground. Connect to a ground plane that has low electrical and thermal impedance. |
 
 ## INTERFACE SCHEMATICS
 
@@ -754,9 +754,9 @@ Figure 97. 5-Pad Bare Die [CHIP] (C-5-9) Dimensions shown in millimeters
 
 ## ORDERING GUIDE
 
-| Model 1, 2      | Temperature Range   | Package Description   | Package Option   |
-|-----------------|---------------------|-----------------------|------------------|
-| ADL8106CHIPS    | -55°C to +85°C      | 5-Pad Bare Die [CHIP] | C-5-9            |
-| ADL8106CHIPS-SX | -55°C to +85°C      | Die Sample Pack       | C-5-9            |
+| Model 1, 2 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADL8106CHIPS | -55°C to +85°C | 5-Pad Bare Die [CHIP] | C-5-9 |
+| ADL8106CHIPS-SX | -55°C to +85°C | Die Sample Pack | C-5-9 |
 
 <!-- image -->

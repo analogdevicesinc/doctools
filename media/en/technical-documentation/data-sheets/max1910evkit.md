@@ -5,28 +5,28 @@ The MAX1910 evaluation kit (EV kit) is a fully assembled and tested printed-circ
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1, C2        |     2 | 0.47µF ± 10%, 10V X5R ceramic capacitors (0603) Taiyo Yuden LMK107BJ474KA |
-| C3, C4        |     2 | 2.2µF ± 10%, 10V X5R ceramic capacitors (0805) Taiyo Yuden LMK212BJ225KG  |
-| D1-D4         |     4 | White LEDs (surface-mount,3mmx2mm) Kingbright AA3020RWC/A                 |
-| JU1           |     1 | 3-pin header                                                              |
-| R1-R4         |     4 | 15 Ω ± 5% resistors (0805)                                                |
-| R5, R7        |     0 | Not installed, resistors (0805)-PCB shorts                                |
-| R6            |     0 | Not installed, resistor (0805)                                            |
-| R11           |     1 | 1 Ω ± 5% resistor (0805)                                                  |
-| R13           |     1 | 100k Ω ± 5% resistor (0805)                                               |
-| U1            |     1 | MAX1910EUB+ (10-pin µMAX)                                                 |
-| -             |     1 | Shunt                                                                     |
-| -             |     1 | PCB: MAX1910 Evaluation Kit+                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.47µF ± 10%, 10V X5R ceramic capacitors (0603) Taiyo Yuden LMK107BJ474KA |
+| C3, C4 | 2 | 2.2µF ± 10%, 10V X5R ceramic capacitors (0805) Taiyo Yuden LMK212BJ225KG |
+| D1-D4 | 4 | White LEDs (surface-mount,3mmx2mm) Kingbright AA3020RWC/A |
+| JU1 | 1 | 3-pin header |
+| R1-R4 | 4 | 15 Ω ± 5% resistors (0805) |
+| R5, R7 | 0 | Not installed, resistors (0805)-PCB shorts |
+| R6 | 0 | Not installed, resistor (0805) |
+| R11 | 1 | 1 Ω ± 5% resistor (0805) |
+| R13 | 1 | 100k Ω ± 5% resistor (0805) |
+| U1 | 1 | MAX1910EUB+ (10-pin µMAX) |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX1910 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE            |
-|-------------|--------------|--------------------|
-| Kamaya      | 260-489-1533 | www.kamaya.com     |
-| Kingbright  | 909-468-0900 | www.kingbright.com |
-| Taiyo Yuden | 800-348-2496 | www.t-yuden.com    |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Kingbright | 909-468-0900 | www.kingbright.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX1910 or MAX1912 when contacting these component suppliers.
 
@@ -50,9 +50,9 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
-| MAX1910EVKIT  | EV Kit |
+| PART | TYPE |
+| - | - |
+| MAX1910EVKIT | EV Kit |
 | MAX1910EVKIT+ | EV Kit |
 
 ## Quick Start
@@ -87,10 +87,10 @@ The MAX1910 features a shutdown mode that reduces input current to 0.1µA (typ).
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | OUTPUT   |
-|------------------|------------------|----------|
-| 1-2              | Connected to IN  | Enabled  |
-| 2-3              | Connected to GND | Shutdown |
+| SHUNT LOCATION | SHDN PIN | OUTPUT |
+| - | - | - |
+| 1-2 | Connected to IN | Enabled |
+| 2-3 | Connected to GND | Shutdown |
 
 Regulating the Total Current Through LEDs In the default configuration, the current through LED D4 is set by the resistor R4. The current through the other LEDs tracks the current in the regulated LED. Refer to the MAX1910/MAX1912 IC data sheet for other LED matching and ballasting configurations.
 
@@ -141,10 +141,10 @@ Figure 4. MAX1910 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | REVISION DESCRIPTION                                                                                                                                         | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 2/03            | Initial release                                                                                                                                              | -               |
-|                 1 | 11/07           | Updated Ordering Information table format, adding lead-free and RoHS- compliant part; changed part number for D1-D4 in Component List ; various style edits. | 1-3             |
+| REVISION NUMBER | REVISION DATE | REVISION DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/03 | Initial release | - |
+| 1 | 11/07 | Updated Ordering Information table format, adding lead-free and RoHS- compliant part; changed part number for D1-D4 in Component List ; various style edits. | 1-3 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

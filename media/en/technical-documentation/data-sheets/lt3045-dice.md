@@ -45,82 +45,82 @@ Die center is the reference location 0.0µm x 0.0µm. Pad coordinates are to the
 
 Table 2. Pad Name/Function Description/Pad Coordinates
 
-| PAD LABEL   | DESCRIPTION                              |   X-Pos (µm) |   Y-Pos (µm) |
-|-------------|------------------------------------------|--------------|--------------|
-| -           | Center of Die                            |          0   |          0   |
-| ILIM        | Current Limit Programming Pin            |       -607.5 |       -369   |
-| PG          | Power Good                               |       -637.5 |       -206.5 |
-| EN/UV       | Enable/UVLO                              |       -660   |        -86   |
-| IN1         | Regulator Power Supply Pin               |        -86.5 |        807   |
-| IN2         | Regulator Power Supply Pin               |        -86.5 |        679   |
-| IN3         | Regulator Power Supply Pin               |       -604.5 |        282   |
-| OUT2        | Output                                   |        135   |       1008   |
-| OUT1        | Output                                   |        135   |        478   |
-| OUTS        | Output Sense                             |        637.5 |        -82.5 |
-| GND         | Ground                                   |        667   |       -287   |
-| GND         | Ground                                   |        674.5 |       -423.5 |
-| SET         | SET . Inverting Input of Error Amplifier |        637.5 |       -548.5 |
-| PGFB        | Power Good Feedback                      |        637.5 |       -673.5 |
+| PAD LABEL | DESCRIPTION | X-Pos (µm) | Y-Pos (µm) |
+| - | - | - | - |
+| - | Center of Die | 0 | 0 |
+| ILIM | Current Limit Programming Pin | -607.5 | -369 |
+| PG | Power Good | -637.5 | -206.5 |
+| EN/UV | Enable/UVLO | -660 | -86 |
+| IN1 | Regulator Power Supply Pin | -86.5 | 807 |
+| IN2 | Regulator Power Supply Pin | -86.5 | 679 |
+| IN3 | Regulator Power Supply Pin | -604.5 | 282 |
+| OUT2 | Output | 135 | 1008 |
+| OUT1 | Output | 135 | 478 |
+| OUTS | Output Sense | 637.5 | -82.5 |
+| GND | Ground | 667 | -287 |
+| GND | Ground | 674.5 | -423.5 |
+| SET | SET . Inverting Input of Error Amplifier | 637.5 | -548.5 |
+| PGFB | Power Good Feedback | 637.5 | -673.5 |
 
 ## DIE CROSS REFERENCE
 
-| FINISHED PART NUMBER   | ORDER DICE PART NUMBER   |
-|------------------------|--------------------------|
-| LT3045                 | LT3045 DICE              |
-| LT3045                 | LT3045 DWF               |
+| FINISHED PART NUMBER | ORDER DICE PART NUMBER |
+| - | - |
+| LT3045 | LT3045 DICE |
+| LT3045 | LT3045 DWF |
 
 Table 1. Die Physical Characteristics
 
-| PARAMETER             | VALUE           | UNITS   |
-|-----------------------|-----------------|---------|
-| Die Dimensions        | 2311.4 x 1574.8 | µm      |
-| Die Thickness         | 8               | mils    |
-| Bond Pad Opening Size | 80 x 80         | µm      |
-| Top Metal Composition | AlSiCu          |         |
-| Backside Metal        | Gold            |         |
-| Backside Potential    | Ground          |         |
+| PARAMETER | VALUE | UNITS |
+| - | - | - |
+| Die Dimensions | 2311.4 x 1574.8 | µm |
+| Die Thickness | 8 | mils |
+| Bond Pad Opening Size | 80 x 80 | µm |
+| Top Metal Composition | AlSiCu |  |
+| Backside Metal | Gold |  |
+| Backside Potential | Ground |  |
 
 ## ELECTRICAL CHARACTERISTICS Specifications are at T A  = 25°C.
 
-| PARAMETER                                                                | CONDITIONS                                                                                                                                                                                                                                                                                                                                                                                                                                  | TYP                 | MAX   | UNITS                           |
-|--------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------|-------|---------------------------------|
-| Input Voltage Range                                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                             |                     | 20    | V                               |
-| Minimum IN Pin Voltage (Note 2)                                          | I LOAD = 500mA, V IN UVLO Rising V IN UVLO Hysteresis                                                                                                                                                                                                                                                                                                                                                                                       | 1.78 75             | 2     | V mV                            |
-| Output Voltage Range                                                     | V IN > V OUT                                                                                                                                                                                                                                                                                                                                                                                                                                |                     | 15    | V                               |
-| SET Pin Current (I SET )                                                 | V IN = 2V, I LOAD = 1mA, V OUT = 1.3V 2V < V IN < 20V, 0V < V OUT < 15V, 1mA < I LOAD < 500mA (Note 3)                                                                                                                                                                                                                                                                                                                                      | 100 100             | 101   | µA µA                           |
-| Fast Start-Up Set Pin Current                                            | V PGFB = 289mV, V IN = 2.8V, V SET = 1.3V                                                                                                                                                                                                                                                                                                                                                                                                   | 2                   |       | mA                              |
-| Output Offset Voltage V OS (V OUT - V SET ) (Note 4)                     | V IN = 10V, I LOAD = 1mA, V OUT = 1.3V                                                                                                                                                                                                                                                                                                                                                                                                      |                     | 1     | mV                              |
-| Load Regulation: ∆I SET                                                  | I LOAD = 1mA to 500mA, V IN = 2V, V OUT = 1.3V                                                                                                                                                                                                                                                                                                                                                                                              | 3                   |       | nA                              |
-| Load Regulation: ∆V OS                                                   | I LOAD = 1mA to 500mA, V IN = 2V, V OUT = 1.3V (Note 4)                                                                                                                                                                                                                                                                                                                                                                                     | 0.1                 |       | mV                              |
-| Dropout Voltage                                                          | I LOAD = 1mA, 50mA                                                                                                                                                                                                                                                                                                                                                                                                                          | 220                 |       | mV                              |
-| Dropout Voltage                                                          | I LOAD = 300mA (Note 5)                                                                                                                                                                                                                                                                                                                                                                                                                     | 220                 |       | mV                              |
-|                                                                          | I LOAD = 500mA (Note 5)                                                                                                                                                                                                                                                                                                                                                                                                                     | 260                 |       | mV                              |
-| GND Pin Current V IN = V OUT(NOMINAL) (Note 6)                           | I LOAD = 10µA I LOAD = 1mA I LOAD = 50mA I LOAD = 100mA I LOAD = 500mA                                                                                                                                                                                                                                                                                                                                                                      | 2.2 2.4 3.5 4.3 15  | 4 5.5 | mA mA mA mA mA                  |
-| Output Noise Spectral Density (Notes 4, 8)                               | I LOAD = 500mA, Frequency = 10Hz, C OUT = 10µF, C SET = 0.47µF, V OUT = 3.3V I LOAD = 500mA, Frequency = 10Hz, C OUT = 10µF, C SET = 4.7µF, 1.3V ≤ V OUT ≤ 15V I LOAD = 500mA, Frequency = 10kHz, C OUT = 10µF, C SET = 0.47µF, 1.3V ≤ V OUT ≤ 15V I LOAD = 500mA, Frequency = 10kHz, C OUT = 10µF, C SET = 0.47µF, 0V ≤ V OUT < 1.3V                                                                                                       | 500 70 2 5          |       | nV/√ Hz nV/√ Hz nV/√ Hz nV/√ Hz |
-| Output RMS Noise (Notes 4, 8)                                            | I LOAD = 500mA, BW = 10Hz to 100kHz, C OUT = 10µF, C SET = 0.47µF, V OUT = 3.3V I LOAD = 500mA, BW = 10Hz to 100kHz, C OUT = 10µF, C SET = 4.7µF, 1.3V ≤ V OUT ≤ 15V I LOAD = 500mA, BW = 10Hz to 100kHz, C OUT = 10µF, C SET = 4.7µF, 0V ≤ V OUT < 1.3V                                                                                                                                                                                    | 2.5 0.8 1.8         |       | µV RMS µV RMS µV RMS            |
-| Ripple Rejection 1.3V ≤ V OUT ≤ 15V V IN - V OUT = 2V (Avg) (Notes 4, 8) | V RIPPLE = 500mV P-P , f RIPPLE = 120Hz, I LOAD = 500mA, C OUT = 10µF, C SET = 4.7µF V RIPPLE = 150mV P-P , f RIPPLE = 10kHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 150mV P-P , f RIPPLE = 100kHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 150mV P-P , f RIPPLE = 1MHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 80mV P-P , f RIPPLE = 10MHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF | 117 90 77 76 53     |       | dB dB dB dB dB                  |
-| Ripple Rejection 0V ≤ V OUT < 1.3V V IN - V OUT = 2V (Avg) (Notes 4, 8)  | V RIPPLE = 500mV P-P , f RIPPLE = 120Hz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 50mV P-P , f RIPPLE = 10kHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 50mV P-P , f RIPPLE = 100kHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 50mV P-P , f RIPPLE = 1MHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 50mV P-P , f RIPPLE = 10MHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF   | 104 85 72 64 54     |       | dB dB dB dB dB                  |
-| EN/UV Pin Threshold                                                      | EN/UV Trip Point Rising (Turn-On), V IN = 2V                                                                                                                                                                                                                                                                                                                                                                                                | 1.24                | 1.32  | V                               |
-| EN/UV Pin Hysteresis                                                     | EN/UV Trip Point Hysteresis, V IN = 2V                                                                                                                                                                                                                                                                                                                                                                                                      | 130                 |       | mV                              |
-| EN/UV Pin Current                                                        | V EN/UV = 1.24V, V IN = 20V                                                                                                                                                                                                                                                                                                                                                                                                                 | 0.03                |       | µA                              |
-| Quiescent Current in                                                     | V IN = 6V                                                                                                                                                                                                                                                                                                                                                                                                                                   | 0.3                 |       | µA                              |
-| Shutdown (V EN/UV = 0V) Internal Current Limit                           |                                                                                                                                                                                                                                                                                                                                                                                                                                             | 710                 |       | mA                              |
-| (Note 12) Programmable Current Limit                                     | V IN = 2V, V OUT = 0V V IN = 12V, V OUT = 0V V IN = 20V, V OUT = 0V Programming Scale Factor: 2V < V IN < 20V (Note 11) V IN = 2V, V OUT = 0V, R ILIM = 300Ω V IN = 2V, V OUT = 0V, R ILIM = 1.5kΩ                                                                                                                                                                                                                                          | 700 330 150 500 100 |       | mA mA mA • kΩ mA mA             |
+| PARAMETER | CONDITIONS | TYP | MAX | UNITS |
+| - | - | - | - | - |
+| Input Voltage Range |  |  | 20 | V |
+| Minimum IN Pin Voltage (Note 2) | I LOAD = 500mA, V IN UVLO Rising V IN UVLO Hysteresis | 1.78 75 | 2 | V mV |
+| Output Voltage Range | V IN > V OUT |  | 15 | V |
+| SET Pin Current (I SET ) | V IN = 2V, I LOAD = 1mA, V OUT = 1.3V 2V < V IN < 20V, 0V < V OUT < 15V, 1mA < I LOAD < 500mA (Note 3) | 100 100 | 101 | µA µA |
+| Fast Start-Up Set Pin Current | V PGFB = 289mV, V IN = 2.8V, V SET = 1.3V | 2 |  | mA |
+| Output Offset Voltage V OS (V OUT - V SET ) (Note 4) | V IN = 10V, I LOAD = 1mA, V OUT = 1.3V |  | 1 | mV |
+| Load Regulation: ∆I SET | I LOAD = 1mA to 500mA, V IN = 2V, V OUT = 1.3V | 3 |  | nA |
+| Load Regulation: ∆V OS | I LOAD = 1mA to 500mA, V IN = 2V, V OUT = 1.3V (Note 4) | 0.1 |  | mV |
+| Dropout Voltage | I LOAD = 1mA, 50mA | 220 |  | mV |
+| Dropout Voltage | I LOAD = 300mA (Note 5) | 220 |  | mV |
+|  | I LOAD = 500mA (Note 5) | 260 |  | mV |
+| GND Pin Current V IN = V OUT(NOMINAL) (Note 6) | I LOAD = 10µA I LOAD = 1mA I LOAD = 50mA I LOAD = 100mA I LOAD = 500mA | 2.2 2.4 3.5 4.3 15 | 4 5.5 | mA mA mA mA mA |
+| Output Noise Spectral Density (Notes 4, 8) | I LOAD = 500mA, Frequency = 10Hz, C OUT = 10µF, C SET = 0.47µF, V OUT = 3.3V I LOAD = 500mA, Frequency = 10Hz, C OUT = 10µF, C SET = 4.7µF, 1.3V ≤ V OUT ≤ 15V I LOAD = 500mA, Frequency = 10kHz, C OUT = 10µF, C SET = 0.47µF, 1.3V ≤ V OUT ≤ 15V I LOAD = 500mA, Frequency = 10kHz, C OUT = 10µF, C SET = 0.47µF, 0V ≤ V OUT < 1.3V | 500 70 2 5 |  | nV/√ Hz nV/√ Hz nV/√ Hz nV/√ Hz |
+| Output RMS Noise (Notes 4, 8) | I LOAD = 500mA, BW = 10Hz to 100kHz, C OUT = 10µF, C SET = 0.47µF, V OUT = 3.3V I LOAD = 500mA, BW = 10Hz to 100kHz, C OUT = 10µF, C SET = 4.7µF, 1.3V ≤ V OUT ≤ 15V I LOAD = 500mA, BW = 10Hz to 100kHz, C OUT = 10µF, C SET = 4.7µF, 0V ≤ V OUT < 1.3V | 2.5 0.8 1.8 |  | µV RMS µV RMS µV RMS |
+| Ripple Rejection 1.3V ≤ V OUT ≤ 15V V IN - V OUT = 2V (Avg) (Notes 4, 8) | V RIPPLE = 500mV P-P , f RIPPLE = 120Hz, I LOAD = 500mA, C OUT = 10µF, C SET = 4.7µF V RIPPLE = 150mV P-P , f RIPPLE = 10kHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 150mV P-P , f RIPPLE = 100kHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 150mV P-P , f RIPPLE = 1MHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 80mV P-P , f RIPPLE = 10MHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF | 117 90 77 76 53 |  | dB dB dB dB dB |
+| Ripple Rejection 0V ≤ V OUT < 1.3V V IN - V OUT = 2V (Avg) (Notes 4, 8) | V RIPPLE = 500mV P-P , f RIPPLE = 120Hz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 50mV P-P , f RIPPLE = 10kHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 50mV P-P , f RIPPLE = 100kHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 50mV P-P , f RIPPLE = 1MHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF V RIPPLE = 50mV P-P , f RIPPLE = 10MHz, I LOAD = 500mA, C OUT = 10µF, C SET = 0.47µF | 104 85 72 64 54 |  | dB dB dB dB dB |
+| EN/UV Pin Threshold | EN/UV Trip Point Rising (Turn-On), V IN = 2V | 1.24 | 1.32 | V |
+| EN/UV Pin Hysteresis | EN/UV Trip Point Hysteresis, V IN = 2V | 130 |  | mV |
+| EN/UV Pin Current | V EN/UV = 1.24V, V IN = 20V | 0.03 |  | µA |
+| Quiescent Current in | V IN = 6V | 0.3 |  | µA |
+| Shutdown (V EN/UV = 0V) Internal Current Limit |  | 710 |  | mA |
+| (Note 12) Programmable Current Limit | V IN = 2V, V OUT = 0V V IN = 12V, V OUT = 0V V IN = 20V, V OUT = 0V Programming Scale Factor: 2V < V IN < 20V (Note 11) V IN = 2V, V OUT = 0V, R ILIM = 300Ω V IN = 2V, V OUT = 0V, R ILIM = 1.5kΩ | 700 330 150 500 100 |  | mA mA mA • kΩ mA mA |
 
 <!-- image -->
 
 ## ELECTRICAL CHARACTERISTICS specifications are at T A  = 25°C.
 
-| PARAMETER                       | CONDITIONS                                                                                                                                                                                                                                                                  | MIN   | TYP       | MAX   | UNITS    |
-|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-----------|-------|----------|
-| PGFB Trip Point                 | PGFB Trip Point Rising                                                                                                                                                                                                                                                      |       | 300       |       | mV       |
-| PGFB Hysteresis                 | PGFB Trip Point Hysteresis                                                                                                                                                                                                                                                  |       | 7         |       | mV       |
-| PGFB Pin Current                | V IN = 2V, V PGFB = 300mV                                                                                                                                                                                                                                                   |       | 25        |       | nA       |
-| PG Output Low Voltage           | I PG = 100µA                                                                                                                                                                                                                                                                |       | 30        |       | mV       |
-| Reverse Output Current          | V IN = 0, V OUT = 5V, SET = Open                                                                                                                                                                                                                                            |       | 14        |       | µA       |
-| Minimum Load Required (Note 13) | V OUT < 1V                                                                                                                                                                                                                                                                  | 10    |           |       | µA       |
-| Thermal Shutdown                | T J Rising Hysteresis                                                                                                                                                                                                                                                       |       | 165 8     |       | °C °C    |
-| Start-Up Time                   | V OUT(NOM) = 5V, I LOAD = 500mA, C SET = 0.47µF, V IN = 6V, V PGFB = 6V V OUT(NOM) = 5V, I LOAD = 500mA, C SET = 4.7µF, V IN = 6V, V PGFB = 6V V OUT(NOM) = 5V, I LOAD = 500mA, C SET = 4.7µF, V IN = 6V, R PG1 = 50kΩ, R PG2 = 700kΩ (with Fast Start-Up to 90% of V OUT ) |       | 55 550 10 |       | ms ms ms |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| PGFB Trip Point | PGFB Trip Point Rising |  | 300 |  | mV |
+| PGFB Hysteresis | PGFB Trip Point Hysteresis |  | 7 |  | mV |
+| PGFB Pin Current | V IN = 2V, V PGFB = 300mV |  | 25 |  | nA |
+| PG Output Low Voltage | I PG = 100µA |  | 30 |  | mV |
+| Reverse Output Current | V IN = 0, V OUT = 5V, SET = Open |  | 14 |  | µA |
+| Minimum Load Required (Note 13) | V OUT < 1V | 10 |  |  | µA |
+| Thermal Shutdown | T J Rising Hysteresis |  | 165 8 |  | °C °C |
+| Start-Up Time | V OUT(NOM) = 5V, I LOAD = 500mA, C SET = 0.47µF, V IN = 6V, V PGFB = 6V V OUT(NOM) = 5V, I LOAD = 500mA, C SET = 4.7µF, V IN = 6V, V PGFB = 6V V OUT(NOM) = 5V, I LOAD = 500mA, C SET = 4.7µF, V IN = 6V, R PG1 = 50kΩ, R PG2 = 700kΩ (with Fast Start-Up to 90% of V OUT ) |  | 55 550 10 |  | ms ms ms |
 
 Note 1: Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage to the device. Exposure to any Absolute Maximum Rating condition for extended periods may affect device reliability and lifetime.
 
@@ -152,16 +152,16 @@ Note 14: Maximum OUT-to-OUTS differential is guaranteed by design.
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| (Note 1)                                                                     |                                                                          |
-|------------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| IN Pin Voltage .........................................................±22V | OUTS Pin Voltage (Note 10)...........................-0.3V, 16V          |
-| EN/UV Pin Voltage ..................................................±22V     | OUTS Pin Current (Note 7) ................................. ±20mA        |
-| IN-to-EN/UV Differential..........................................±22V       | OUT Pin Voltage (Note 10).............................-0.3V, 16V         |
-| PG Pin Voltage (Note 10) ...............................-0.3V, 22V           | OUT-to-OUTS Differential (Note 14)....................... ±1.2V          |
-| ILIM Pin Voltage (Note 10)...............................-0.3V, 1V           | IN-to-OUT Differential .............................................±22V |
-| PGFB Pin Voltage (Note 10) ...........................-0.3V, 22V             | IN-to-OUTS Differential...........................................±22V   |
-| SET Pin Voltage (Note 10)..............................-0.3V, 16V            | Output Short-Circuit Duration.......................... Indefinite       |
-| SET Pin Current (Note 7) .................................... ±20mA          | Operating Junction Temperature Range (Note 9)                            |
+| (Note 1) |  |
+| - | - |
+| IN Pin Voltage .........................................................±22V | OUTS Pin Voltage (Note 10)...........................-0.3V, 16V |
+| EN/UV Pin Voltage ..................................................±22V | OUTS Pin Current (Note 7) ................................. ±20mA |
+| IN-to-EN/UV Differential..........................................±22V | OUT Pin Voltage (Note 10).............................-0.3V, 16V |
+| PG Pin Voltage (Note 10) ...............................-0.3V, 22V | OUT-to-OUTS Differential (Note 14)....................... ±1.2V |
+| ILIM Pin Voltage (Note 10)...............................-0.3V, 1V | IN-to-OUT Differential .............................................±22V |
+| PGFB Pin Voltage (Note 10) ...........................-0.3V, 22V | IN-to-OUTS Differential...........................................±22V |
+| SET Pin Voltage (Note 10)..............................-0.3V, 16V | Output Short-Circuit Duration.......................... Indefinite |
+| SET Pin Current (Note 7) .................................... ±20mA | Operating Junction Temperature Range (Note 9) |
 
 ## ESD CAUTION
 

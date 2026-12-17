@@ -17,44 +17,44 @@ The MAX15032 evaluation kit (EV kit) is a fully assembled and  tested  surface-m
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15032EVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                            |
-|---------------|-------|--------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K                                    |
-| C2            |     1 | 10 F F Q 10%, 16V X7R ceramic capacitor (1210) Murata GRM32DR71C106K                                   |
-| C3, C4        |     2 | 2.2 F F Q 10% , 100V X7R ceramic capacitors (1210) Murata GRM32ER72A225K                               |
-| C5            |     1 | 0.01 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K                                 |
-| D1            |     1 | 1A, 40V Schottky barrier diode Diodes Inc. B140-13-F (SMA) Fairchild SS14 (SMA) STMicro STPS140A (SMA) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K |
+| C2 | 1 | 10 F F Q 10%, 16V X7R ceramic capacitor (1210) Murata GRM32DR71C106K |
+| C3, C4 | 2 | 2.2 F F Q 10% , 100V X7R ceramic capacitors (1210) Murata GRM32ER72A225K |
+| C5 | 1 | 0.01 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K |
+| D1 | 1 | 1A, 40V Schottky barrier diode Diodes Inc. B140-13-F (SMA) Fairchild SS14 (SMA) STMicro STPS140A (SMA) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| JU1           |     1 | 3-pin header (0.1in center)                                                      |
-| L1            |     1 | 4.7 F H inductor TDK SLF7045T-4R7M2R0-PF Sumida CDRH5D28RHPNP- 4R7NC (6mm x 6mm) |
-| R1            |     1 | 143k I Q 1% resistor (0603)                                                      |
-| R2            |     1 | 6.19k I Q 1% resistor (0603)                                                     |
-| R3            |     1 | 10 I Q 1% resistor (0603)                                                        |
-| TP1, TP2      |     2 | Miniature test points, red                                                       |
-| U1            |     1 | PWM step-up DC-DC converter (8 TDFN-EP*) Maxim MAX15032ATA+                      |
-| -             |     1 | Shunt                                                                            |
-| -             |     1 | PCB: MAX15032 EVALUATION KIT+                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header (0.1in center) |
+| L1 | 1 | 4.7 F H inductor TDK SLF7045T-4R7M2R0-PF Sumida CDRH5D28RHPNP- 4R7NC (6mm x 6mm) |
+| R1 | 1 | 143k I Q 1% resistor (0603) |
+| R2 | 1 | 6.19k I Q 1% resistor (0603) |
+| R3 | 1 | 10 I Q 1% resistor (0603) |
+| TP1, TP2 | 2 | Miniature test points, red |
+| U1 | 1 | PWM step-up DC-DC converter (8 TDFN-EP*) Maxim MAX15032ATA+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX15032 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| STMicroelectronics                     | 408-452-8585 | www.us.st.com               |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| STMicroelectronics | 408-452-8585 | www.us.st.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX15032 when contacting these component suppliers.
 
@@ -88,10 +88,10 @@ The  EV  kit  features  a  shutdown  mode  that  reduces the  device's  quiescen
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | SHDN PIN         | MAX15032 OUTPUT                      |
-|------------------|------------------|--------------------------------------|
-| 1-2              | Connected to VIN | Device enabled (V OUT = 30V)         |
-| 2-3              | Connected to GND | Shutdown mode (V OUT = V IN - V D1 ) |
+| SHUNT POSITION | SHDN PIN | MAX15032 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VIN | Device enabled (V OUT = 30V) |
+| 2-3 | Connected to GND | Shutdown mode (V OUT = V IN - V D1 ) |
 
 ## Procedure
 
@@ -144,8 +144,8 @@ Figure 4. MAX15032 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

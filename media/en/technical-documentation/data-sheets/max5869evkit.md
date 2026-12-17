@@ -112,30 +112,30 @@ Evaluates: MAX5869
 
 ## Table 1. Installed Files and Folders
 
-| FILE                                                                                      | DECRIPTION                                                                                                    |
-|-------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------|
-| MAX5869EVKITSoftwareController.exe                                                        | Application program                                                                                           |
-| AppFiles                                                                                  | Directory with application support files including the USB_MS_ Bulk_Transfer driver                           |
-| DeviceScripts                                                                             | Directory with sample MAX5869 configuration scripts and Perl scripts for generating additional scripts        |
-| DeviceScripts\PERL                                                                        | Directory with Perl scripts and supporting files to generate new configuration files to load into the MAX5869 |
-| PatternFiles                                                                              | Directory with sample pattern files and Matlab routines for generating additional CW patterns                 |
-| VC707Files                                                                                | Directory with FPGAprogramming file and supporting documentation                                              |
-| EVKIT Info                                                                                | Directory with PCB design details and automation support document                                             |
-| Screenshots                                                                               | Directory with example spectrum analyzer screen captures                                                      |
-| Miscellaneous DLLs to include ftd2xx.dll, DTD2XX_NET.dll, libMPSSE.dll and MaximStyle.dll | Supporting DLL files for software operation                                                                   |
+| FILE | DECRIPTION |
+| - | - |
+| MAX5869EVKITSoftwareController.exe | Application program |
+| AppFiles | Directory with application support files including the USB_MS_ Bulk_Transfer driver |
+| DeviceScripts | Directory with sample MAX5869 configuration scripts and Perl scripts for generating additional scripts |
+| DeviceScripts\PERL | Directory with Perl scripts and supporting files to generate new configuration files to load into the MAX5869 |
+| PatternFiles | Directory with sample pattern files and Matlab routines for generating additional CW patterns |
+| VC707Files | Directory with FPGAprogramming file and supporting documentation |
+| EVKIT Info | Directory with PCB design details and automation support document |
+| Screenshots | Directory with example spectrum analyzer screen captures |
+| Miscellaneous DLLs to include ftd2xx.dll, DTD2XX_NET.dll, libMPSSE.dll and MaximStyle.dll | Supporting DLL files for software operation |
 
 ## Table 2. MAX5869 EV Kit Jumper Settings
 
-| JUMPER   | POSITION                                 | EVKIT FUNCTION                                                                     |
-|----------|------------------------------------------|------------------------------------------------------------------------------------|
-| JU1      | Not Installed*                           | Normal Operation                                                                   |
-| JU2      | Installed*                               | 1.0V LDO drives MAX5869: AVCLK, AVDD1_PLL,AVDD                                     |
-| JU3      | Installed*                               | 1.8V LDO drives MAX5869: AVCLK2, AVDD2, RVDD2, AVDD2PLL, VDD2                      |
-| JU4      | Installed Not Installed*                 | Power for U4 - MAX6161 - external reference MAX6161 NOT powered                    |
-| JU5      | Installed Not Installed*                 | MAX5869 external reference connected MAX5869 using internal reference              |
-| H3       | 1-2, 4-5,7-8,10-11 2-3*,5-6*,8-9*,11-12* | SCLK, SDI, SDO, CSApins connected to USB SCLK, SDI, SDO, CSApins connected to FPGA |
-| H6       | 2-3,5-6,8-9 1-2*,4-5*,7-8*               | INTB, MUTE, RESETB connected to USB INTB, MUTE, RESETB connected to FPGA           |
-| H7       | 2-3,5-6,8-9 1-2*,4-5*,7-8*               | SCL, SDA, ALERT (I 2 C) connected to USB SCL, SDA, ALERT (I 2 C) connected to FPGA |
+| JUMPER | POSITION | EVKIT FUNCTION |
+| - | - | - |
+| JU1 | Not Installed* | Normal Operation |
+| JU2 | Installed* | 1.0V LDO drives MAX5869: AVCLK, AVDD1_PLL,AVDD |
+| JU3 | Installed* | 1.8V LDO drives MAX5869: AVCLK2, AVDD2, RVDD2, AVDD2PLL, VDD2 |
+| JU4 | Installed Not Installed* | Power for U4 - MAX6161 - external reference MAX6161 NOT powered |
+| JU5 | Installed Not Installed* | MAX5869 external reference connected MAX5869 using internal reference |
+| H3 | 1-2, 4-5,7-8,10-11 2-3*,5-6*,8-9*,11-12* | SCLK, SDI, SDO, CSApins connected to USB SCLK, SDI, SDO, CSApins connected to FPGA |
+| H6 | 2-3,5-6,8-9 1-2*,4-5*,7-8* | INTB, MUTE, RESETB connected to USB INTB, MUTE, RESETB connected to FPGA |
+| H7 | 2-3,5-6,8-9 1-2*,4-5*,7-8* | SCL, SDA, ALERT (I 2 C) connected to USB SCL, SDA, ALERT (I 2 C) connected to FPGA |
 
 *Default position.
 
@@ -277,13 +277,13 @@ The  operational  status  of  each  supply  can  be  visually identified by LEDs
 
 ## Table 3. MAX5869 EV Kit LED Descriptions
 
-| LED   | COLOR   | DESCRIPTION                                                                           |
-|-------|---------|---------------------------------------------------------------------------------------|
-| D1    | Red     | Normally Off; Temperature alert based on DUT temperature and threshold setting in GUI |
-| D5    | Green   | Normally On; Auxiliary +1.8V Power Indicator (U9 POK)                                 |
-| D2    | Green   | Normally On; DUT +1.0V Power Indicator (U12 POK)                                      |
-| D3    | Green   | Normally On; DUT +1.8V Power Indicator (U2 POK)                                       |
-| D4    | Green   | Normally On; Main MAX5869EVKIT +3.3V Power Indicator                                  |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D1 | Red | Normally Off; Temperature alert based on DUT temperature and threshold setting in GUI |
+| D5 | Green | Normally On; Auxiliary +1.8V Power Indicator (U9 POK) |
+| D2 | Green | Normally On; DUT +1.0V Power Indicator (U12 POK) |
+| D3 | Green | Normally On; DUT +1.8V Power Indicator (U2 POK) |
+| D4 | Green | Normally On; Main MAX5869EVKIT +3.3V Power Indicator |
 
 │
 
@@ -313,16 +313,16 @@ Schematic and layout files for the MAX5869 EV kit board are  included  with  the
 
 ## Table 4. VC707 LED Descriptions
 
-|   LED | COLOR   | STANDARD OPERATION   | DESCRIPTION                        |
-|-------|---------|----------------------|------------------------------------|
-|     0 | Green   | On                   | PLL at JESD Interface Locked       |
-|     1 | Green   | On                   | JESD SYNC True                     |
-|     2 | Green   | On                   | MMCM at MIG Interface Locked       |
-|     3 | Green   | On                   | MMCM at MIG Interface Active       |
-|     4 | Green   | On                   | Temperature Alert Status           |
-|     5 | Green   | On                   | MAX5869 - JESD204 Interrupt Status |
-|     6 | Green   | Off                  | MAX5869 - JESD204 Mute Status      |
-|     7 | Green   | On                   | MAX5869 - JESD204 Reset Status     |
+| LED | COLOR | STANDARD OPERATION | DESCRIPTION |
+| - | - | - | - |
+| 0 | Green | On | PLL at JESD Interface Locked |
+| 1 | Green | On | JESD SYNC True |
+| 2 | Green | On | MMCM at MIG Interface Locked |
+| 3 | Green | On | MMCM at MIG Interface Active |
+| 4 | Green | On | Temperature Alert Status |
+| 5 | Green | On | MAX5869 - JESD204 Interrupt Status |
+| 6 | Green | Off | MAX5869 - JESD204 Mute Status |
+| 7 | Green | On | MAX5869 - JESD204 Reset Status |
 
 │
 
@@ -586,14 +586,14 @@ A Matlab folder is included in the MAX5869\PatternFiles folder, which contains s
 
 ## Component Suppliers
 
-| SUPPLIER                | WEBSITE                 |
-|-------------------------|-------------------------|
-| Fairchild Semiconductor | www.fairchildsemi.com   |
-| Hong Kong X'tals Ltd.   | www.hongkongcrystal.com |
-| Murata Electronics      | www.murata.com          |
-| Panasonic Corp.         | www.panasonic.com       |
-| Taiyo Yuden             | www.t-yuden.com         |
-| TDK Corp.               | www.component.tdk.com   |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Fairchild Semiconductor | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | www.hongkongcrystal.com |
+| Murata Electronics | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| Taiyo Yuden | www.t-yuden.com |
+| TDK Corp. | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5869 when contacting these component suppliers.
 
@@ -607,20 +607,20 @@ The second through N lines contain four, comma separated integer  values.  These
 
 For example, the first few lines of the file will look something like this:
 
-| LINE NUMBER   | CONTENTS          |
-|---------------|-------------------|
-| 1             | 65536             |
-| 2             | 19, 242, 253, 127 |
-| 3             | 19, 242, 250, 127 |
-| 4             | 17, 242, 248, 127 |
-| 5             | 15, 242, 245, 127 |
-| …             |                   |
-| …             |                   |
-| …             |                   |
-| 65534         | 13, 242, 242, 127 |
-| 65535         | 10, 242, 239, 127 |
-| 65536         | 7, 242, 236, 127  |
-| 65537 (N+1)   | 3, 242, 234, 127  |
+| LINE NUMBER | CONTENTS |
+| - | - |
+| 1 | 65536 |
+| 2 | 19, 242, 253, 127 |
+| 3 | 19, 242, 250, 127 |
+| 4 | 17, 242, 248, 127 |
+| 5 | 15, 242, 245, 127 |
+| … |  |
+| … |  |
+| … |  |
+| 65534 | 13, 242, 242, 127 |
+| 65535 | 10, 242, 239, 127 |
+| 65536 | 7, 242, 236, 127 |
+| 65537 (N+1) | 3, 242, 234, 127 |
 
 N is the total number of I/Q data points in the file.
 
@@ -630,86 +630,86 @@ N is the total number of I/Q data points in the file.
 
 ## MAX5869 EV Kit Bill of Materials
 
-| PART                                                                                                                   |   QTY | DESCRIPTION                                                                                                  |
-|------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------------------------------------|
-| GND,+3.3V                                                                                                              |     2 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN                                                      |
-| C1                                                                                                                     |     1 | CAPACITOR; SMT (CASE_D); ALUMINUM- ELECTROLYTIC; 150UF; 10V; TOL=20%; MODEL=FK SERIES                        |
-| C3,C4,C15,C23,C29, C30,C38,C53, C62,C70,C73,C80, C173,C180                                                             |    14 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R;                    |
-| C5,C6,C18,C20- C22,C42,C57,C59, C60,C63,C65,C95, C97,C179                                                              |    15 | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                    |
-| C8,C13,C16,C17,C19, C26-C28,C35, C36,C39,C45,C46, C51,C54-C56,C58, C61,C64,C68,C69, C71,C74,C81-C83, C94,C96,C174,C181 |    31 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
-| C9,C11,C14,C24,C37, C49,C50,C67, C72,C75,C77- C79,C116,C117,C172                                                       |    16 | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                    |
-| C10,C31,C47,C48                                                                                                        |     4 | CAPACITOR; SMT (6032); TANTALUM CHIP; 47UF; 16V; TOL=20%; MODEL=TPS SERIES                                   |
-| C12                                                                                                                    |     1 | CAPACITOR; SMT; 0402; CERAMIC; 4700pF; 50V; 5%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX.                |
-| C34,C40,C41,C43, C44,C1002-C1010                                                                                       |    14 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| GND,+3.3V | 2 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN |
+| C1 | 1 | CAPACITOR; SMT (CASE_D); ALUMINUM- ELECTROLYTIC; 150UF; 10V; TOL=20%; MODEL=FK SERIES |
+| C3,C4,C15,C23,C29, C30,C38,C53, C62,C70,C73,C80, C173,C180 | 14 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R; |
+| C5,C6,C18,C20- C22,C42,C57,C59, C60,C63,C65,C95, C97,C179 | 15 | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| C8,C13,C16,C17,C19, C26-C28,C35, C36,C39,C45,C46, C51,C54-C56,C58, C61,C64,C68,C69, C71,C74,C81-C83, C94,C96,C174,C181 | 31 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C9,C11,C14,C24,C37, C49,C50,C67, C72,C75,C77- C79,C116,C117,C172 | 16 | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C10,C31,C47,C48 | 4 | CAPACITOR; SMT (6032); TANTALUM CHIP; 47UF; 16V; TOL=20%; MODEL=TPS SERIES |
+| C12 | 1 | CAPACITOR; SMT; 0402; CERAMIC; 4700pF; 50V; 5%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX. |
+| C34,C40,C41,C43, C44,C1002-C1010 | 14 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
 
 Evaluates: MAX5869
 
-| PART                     |   QTY | DESCRIPTION                                                                                                |
-|--------------------------|-------|------------------------------------------------------------------------------------------------------------|
-| C52                      |     1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                |
-| C66                      |     1 | CAPACITOR; SMT (0204); CERAMIC CHIP; 0.22UF; 4V; TOL=20%; MODEL=M SERIES; TG=-55 DEGC TO +105 DEGC; TC=X6S |
-| C1000,C1001              |     2 | CAPACITOR; SMT (3528); TANTALUM CHIP; 4.7UF; 16V; TOL=20%; MODEL=TPS SERIES                                |
-| C1011,C1012              |     2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 8PF; 50V; TOL=+-0.25PF; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC       |
-| C1013                    |     1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 3.3UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
-| D1                       |     1 | DIODE; LED; STANDARD; RED; SMT (0603); PIV=2V; IF=0.02A                                                    |
-| D2-D5                    |     4 | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC                         |
-| GND1-GND5,GND10, REF-GND |     7 | TEST POINT; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH                                                |
-| H3                       |     1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 12PINS                                                 |
-| H6,H7                    |     2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 9PINS                                                  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C52 | 1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C66 | 1 | CAPACITOR; SMT (0204); CERAMIC CHIP; 0.22UF; 4V; TOL=20%; MODEL=M SERIES; TG=-55 DEGC TO +105 DEGC; TC=X6S |
+| C1000,C1001 | 2 | CAPACITOR; SMT (3528); TANTALUM CHIP; 4.7UF; 16V; TOL=20%; MODEL=TPS SERIES |
+| C1011,C1012 | 2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 8PF; 50V; TOL=+-0.25PF; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC |
+| C1013 | 1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 3.3UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| D1 | 1 | DIODE; LED; STANDARD; RED; SMT (0603); PIV=2V; IF=0.02A |
+| D2-D5 | 4 | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC |
+| GND1-GND5,GND10, REF-GND | 7 | TEST POINT; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| H3 | 1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 12PINS |
+| H6,H7 | 2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 9PINS |
 
 ## MAX5869 EV Kit Bill of Materials (continued)
 
-| PART                    |   QTY | DESCRIPTION                                                                                    |
-|-------------------------|-------|------------------------------------------------------------------------------------------------|
-| J5                      |     1 | CONNECTOR; MALE; SMT; HIGH SPEED/HIGH DENSITY OPEN PIN FIELD TERMINAL ARRAY; STRAIGHT; 400PINS |
-| JU1-JU5                 |     5 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC               |
-| L1-L4,L10-L13           |     8 | INDUCTOR; SMT (1812); FERRITE-BEAD; 120; TOL=+/-25%; 3A                                        |
-| L8,L9                   |     2 | INDUCTOR; SMT (1008); CERAMIC CHIP; 2.2UH; TOL=+/-5%; 0.28A; -40 DEGC TO +125 DEGC             |
-| L1000,L1001             |     2 | INDUCTOR; SMT (0603); FERRITE-BEAD; 28; TOL=+/-25%; 4A                                         |
-| N1-N4                   |     4 | TRAN; ; NCH; SOT-23; PD- (0.33W); IC-(0.5A); VCEO- (60V)                                       |
-| R1,R19,R25,R26, R28,R43 |     6 | RESISTOR; 0603; 499 OHM; 1%; 100PPM; 0.10W; THICK FILM                                         |
-| R6,R7,R9,R15            |     4 | RESISTOR; 0603; 4.02K; 1%; 100PPM; 0.10W; THICK FILM                                           |
-| R8,R14                  |     2 | RESISTOR; 0603; 10.5K OHM; 1%; 100PPM; 0.063W; THICK FILM                                      |
-| R11                     |     1 | RESISTOR; 0402; 649 OHM; 0.1%; 25PPM; 0.063W; THICK FILM                                       |
-| R13                     |     1 | RESISTOR; 0603; 25.5K OHM; 1%; 100PPM; 0.10W; THICK FILM                                       |
-| R17,R33,R46             |     3 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                           |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| J5 | 1 | CONNECTOR; MALE; SMT; HIGH SPEED/HIGH DENSITY OPEN PIN FIELD TERMINAL ARRAY; STRAIGHT; 400PINS |
+| JU1-JU5 | 5 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC |
+| L1-L4,L10-L13 | 8 | INDUCTOR; SMT (1812); FERRITE-BEAD; 120; TOL=+/-25%; 3A |
+| L8,L9 | 2 | INDUCTOR; SMT (1008); CERAMIC CHIP; 2.2UH; TOL=+/-5%; 0.28A; -40 DEGC TO +125 DEGC |
+| L1000,L1001 | 2 | INDUCTOR; SMT (0603); FERRITE-BEAD; 28; TOL=+/-25%; 4A |
+| N1-N4 | 4 | TRAN; ; NCH; SOT-23; PD- (0.33W); IC-(0.5A); VCEO- (60V) |
+| R1,R19,R25,R26, R28,R43 | 6 | RESISTOR; 0603; 499 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| R6,R7,R9,R15 | 4 | RESISTOR; 0603; 4.02K; 1%; 100PPM; 0.10W; THICK FILM |
+| R8,R14 | 2 | RESISTOR; 0603; 10.5K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R11 | 1 | RESISTOR; 0402; 649 OHM; 0.1%; 25PPM; 0.063W; THICK FILM |
+| R13 | 1 | RESISTOR; 0603; 25.5K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| R17,R33,R46 | 3 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |
 
-| PART                                                   |   QTY | DESCRIPTION                                                                                 |
-|--------------------------------------------------------|-------|---------------------------------------------------------------------------------------------|
-| R18,R21- R23,R27,R29,R34- R36,R38,R41,R44, R1003-R1005 |    15 | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM                                      |
-| R20                                                    |     1 | RESISTOR; 0603; 1.27K OHM; 0.1%; 25PPM; 0.10W; THIN FILM                                    |
-| R24                                                    |     1 | RESISTOR; 0603; 47 OHM; 5%; 200PPM; 0.10W; THICK FILM                                       |
-| R32,R37                                                |     2 | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                       |
-| R1001                                                  |     1 | RESISTOR; 0603; 1K OHM; 5%; 200PPM; 0.10W; THICK FILM                                       |
-| R1002                                                  |     1 | RESISTOR, 0603, 12K OHM, 1%, 100PPM, 0.10W, THICK FILM                                      |
-| R1006                                                  |     1 | RESISTOR; 0603; 2.2K OHM; 5%; 200PPM; 0.10W; THICK FILM                                     |
-| TP1,TP3,REFIO,USB w3V3,TP_1V8AUX                       |     5 | TEST POINT; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                  |
-| SU1-SU15                                               |    15 | TEST POINT; JUMPER; BLACK; NSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
-| SW1,SW2                                                |     2 | SWITCH; SPST; SMT; 24V; 0.05A; NORMALLY OPEN- SURFACE MOUNTTACTILE SWITCH; RCOIL= OHM       |
-| U1                                                     |     1 | EVKIT PART- IC; BGA 10X10; 144 PINS; PKG. DWG. NO.: 21-0732                                 |
-| U2,U9,U12                                              |     3 | IC; VREG; 0.2V DROPOUT LDO REGULATOR; TSSOP14-EP                                            |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R18,R21- R23,R27,R29,R34- R36,R38,R41,R44, R1003-R1005 | 15 | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| R20 | 1 | RESISTOR; 0603; 1.27K OHM; 0.1%; 25PPM; 0.10W; THIN FILM |
+| R24 | 1 | RESISTOR; 0603; 47 OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| R32,R37 | 2 | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+| R1001 | 1 | RESISTOR; 0603; 1K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| R1002 | 1 | RESISTOR, 0603, 12K OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| R1006 | 1 | RESISTOR; 0603; 2.2K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| TP1,TP3,REFIO,USB w3V3,TP_1V8AUX | 5 | TEST POINT; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| SU1-SU15 | 15 | TEST POINT; JUMPER; BLACK; NSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| SW1,SW2 | 2 | SWITCH; SPST; SMT; 24V; 0.05A; NORMALLY OPEN- SURFACE MOUNTTACTILE SWITCH; RCOIL= OHM |
+| U1 | 1 | EVKIT PART- IC; BGA 10X10; 144 PINS; PKG. DWG. NO.: 21-0732 |
+| U2,U9,U12 | 3 | IC; VREG; 0.2V DROPOUT LDO REGULATOR; TSSOP14-EP |
 
 Evaluates: MAX5869
 
 ## MAX5869 EV Kit Bill of Materials (continued)
 
-| PART   |   QTY | DESCRIPTION                                                                                                   |
-|--------|-------|---------------------------------------------------------------------------------------------------------------|
-| U3,U6  |     2 | IC; TXRX; 4-BIT DUAL-SUPPLY BUS TRANSCEIVER WITH CONFIGURABLE VOLTAGE TRANSLATION AND 3-STATE OUTPUT; TSSOP16 |
-| U4     |     1 | VOLTAGE REFERENCE                                                                                             |
-| U5     |     1 | IC; SNSR;ACCURATE TEMPERATURE SENSOR WITH SMBUS SERIAL INTERFACE; QSOP16                                      |
-| U7     |     1 | IC; VSUP; LOW-POWER TRIPLE-VOLTAGE uP SUPERVISORY CIRCUIT; SC70-5                                             |
-| U10    |     1 | IC; VREG; ULTRA-LOW- NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC           |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| U3,U6 | 2 | IC; TXRX; 4-BIT DUAL-SUPPLY BUS TRANSCEIVER WITH CONFIGURABLE VOLTAGE TRANSLATION AND 3-STATE OUTPUT; TSSOP16 |
+| U4 | 1 | VOLTAGE REFERENCE |
+| U5 | 1 | IC; SNSR;ACCURATE TEMPERATURE SENSOR WITH SMBUS SERIAL INTERFACE; QSOP16 |
+| U7 | 1 | IC; VSUP; LOW-POWER TRIPLE-VOLTAGE uP SUPERVISORY CIRCUIT; SC70-5 |
+| U10 | 1 | IC; VREG; ULTRA-LOW- NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC |
 
-| PART                  |   QTY | DESCRIPTION                                                                              |
-|-----------------------|-------|------------------------------------------------------------------------------------------|
-| U11                   |     1 | EV KIT MODULE, XFMR_ CLK_MODULE                                                          |
-| U13                   |     1 | EV KIT MODULE, XFMR_ OUT_MODULE                                                          |
-| U1000                 |     1 | IC; USB; QUAD HIGH SPEED USB TO MULTIPURPOSE UART/ MPSSE IC; LQFP64 12X12                |
-| U1001                 |     1 | IC; EEPROM; 2K; 16-BIT MICROWIRE COMPATIBLE SERIAL EEPROM; NSOIC8 150MIL                 |
-| USB                   |     1 | CONNECTOR; FEMALE; SMT; USB MINI B-TYPE SMT CONNECTOR WITH DOWELPINS; RIGHT ANGLE; 9PINS |
-| Y1000                 |     1 | CRYSTAL; SMT NO DATA; 18PF; 12MHZ; +/-30PPM; +/-50PPM                                    |
-| Printed Circuit Board |     1 | PCB: EPCB5869                                                                            |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| U11 | 1 | EV KIT MODULE, XFMR_ CLK_MODULE |
+| U13 | 1 | EV KIT MODULE, XFMR_ OUT_MODULE |
+| U1000 | 1 | IC; USB; QUAD HIGH SPEED USB TO MULTIPURPOSE UART/ MPSSE IC; LQFP64 12X12 |
+| U1001 | 1 | IC; EEPROM; 2K; 16-BIT MICROWIRE COMPATIBLE SERIAL EEPROM; NSOIC8 150MIL |
+| USB | 1 | CONNECTOR; FEMALE; SMT; USB MINI B-TYPE SMT CONNECTOR WITH DOWELPINS; RIGHT ANGLE; 9PINS |
+| Y1000 | 1 | CRYSTAL; SMT NO DATA; 18PF; 12MHZ; +/-30PPM; +/-50PPM |
+| Printed Circuit Board | 1 | PCB: EPCB5869 |
 
 │
 
@@ -991,23 +991,23 @@ Occasionally upgrades or updates may be available for the MAX5869EVKIT GUI softw
 
 ## List of Commands
 
-| COMMAND   | DESCRIPTION                                                   |
-|-----------|---------------------------------------------------------------|
-| help      | Prints help. Use -a flag for all commands. Example: 'help -a' |
-| mem       | Read or write DDR memory                                      |
-| usb       | Read or write DDR memory with USB bulk transfer               |
-| reg       | Read or write a register                                      |
-| capture   | manage capture DMAchannel                                     |
-| play      | manage play DMAchannel                                        |
-| ping      | Does nothing but ack                                          |
-| scramble  | Turn JESD204B scrambling on or off for RX or TX               |
-| loopback  | Turn the loop back on or off                                  |
-| resync    | Force the data source to resync                               |
-| jesdreset | Force a reset of the JESD subsystem                           |
-| SPI       | Read or write to SPI                                          |
-| configure | Specify how many RX and TX lanes to use, and how to map data  |
-| baudrate  | Set the baud rate of the serial port                          |
-| quit      | Quits this program                                            |
+| COMMAND | DESCRIPTION |
+| - | - |
+| help | Prints help. Use -a flag for all commands. Example: 'help -a' |
+| mem | Read or write DDR memory |
+| usb | Read or write DDR memory with USB bulk transfer |
+| reg | Read or write a register |
+| capture | manage capture DMAchannel |
+| play | manage play DMAchannel |
+| ping | Does nothing but ack |
+| scramble | Turn JESD204B scrambling on or off for RX or TX |
+| loopback | Turn the loop back on or off |
+| resync | Force the data source to resync |
+| jesdreset | Force a reset of the JESD subsystem |
+| SPI | Read or write to SPI |
+| configure | Specify how many RX and TX lanes to use, and how to map data |
+| baudrate | Set the baud rate of the serial port |
+| quit | Quits this program |
 
 │
 
@@ -1028,23 +1028,23 @@ Evaluates: MAX5869
 
 ## Description/Syntax of VC707 Command Set
 
-| COMMAND: help                                                                                                                                                       | COMMAND: help                                                                                                                                                       | COMMAND: help                                                                                                                                                       | COMMAND: help                                                                                                                                                       |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Online help is provided for all commands. Short and long version are available. The help command with no options will print a list of top level commands.           | Online help is provided for all commands. Short and long version are available. The help command with no options will print a list of top level commands.           | Online help is provided for all commands. Short and long version are available. The help command with no options will print a list of top level commands.           | Online help is provided for all commands. Short and long version are available. The help command with no options will print a list of top level commands.           |
-| Command: help <arg> ... <arg> <-flags>                                                                                                                              | Command: help <arg> ... <arg> <-flags>                                                                                                                              | Command: help <arg> ... <arg> <-flags>                                                                                                                              | Command: help <arg> ... <arg> <-flags>                                                                                                                              |
-| Args:                                                                                                                                                               | command, or command and subcommand to get help about.                                                                                                               | command, or command and subcommand to get help about.                                                                                                               | command, or command and subcommand to get help about.                                                                                                               |
-| Flags: --all or -a Print help for all the commands                                                                                                                  | Flags: --all or -a Print help for all the commands                                                                                                                  | Flags: --all or -a Print help for all the commands                                                                                                                  | Flags: --all or -a Print help for all the commands                                                                                                                  |
-| COMMAND: mem                                                                                                                                                        | COMMAND: mem                                                                                                                                                        | COMMAND: mem                                                                                                                                                        | COMMAND: mem                                                                                                                                                        |
-| The mem commands are for reading and writing the DDR memory used for test data.                                                                                     | The mem commands are for reading and writing the DDR memory used for test data.                                                                                     | The mem commands are for reading and writing the DDR memory used for test data.                                                                                     | The mem commands are for reading and writing the DDR memory used for test data.                                                                                     |
-| mem [read&#124;write] [address] [number of bytes] [word] ... [word]                                                                                                 | mem [read&#124;write] [address] [number of bytes] [word] ... [word]                                                                                                 | mem [read&#124;write] [address] [number of bytes] [word] ... [word]                                                                                                 | mem [read&#124;write] [address] [number of bytes] [word] ... [word]                                                                                                 |
-| Available mem commands:                                                                                                                                             | Available mem commands:                                                                                                                                             | Available mem commands:                                                                                                                                             | Available mem commands:                                                                                                                                             |
-| read Read a range of memory                                                                                                                                         | read Read a range of memory                                                                                                                                         | read Read a range of memory                                                                                                                                         | read Read a range of memory                                                                                                                                         |
-| mem read:                                                                                                                                                           | mem read:                                                                                                                                                           | mem read:                                                                                                                                                           | mem read:                                                                                                                                                           |
+| COMMAND: help | COMMAND: help | COMMAND: help | COMMAND: help |
+| - | - | - | - |
+| Online help is provided for all commands. Short and long version are available. The help command with no options will print a list of top level commands. | Online help is provided for all commands. Short and long version are available. The help command with no options will print a list of top level commands. | Online help is provided for all commands. Short and long version are available. The help command with no options will print a list of top level commands. | Online help is provided for all commands. Short and long version are available. The help command with no options will print a list of top level commands. |
+| Command: help <arg> ... <arg> <-flags> | Command: help <arg> ... <arg> <-flags> | Command: help <arg> ... <arg> <-flags> | Command: help <arg> ... <arg> <-flags> |
+| Args: | command, or command and subcommand to get help about. | command, or command and subcommand to get help about. | command, or command and subcommand to get help about. |
+| Flags: --all or -a Print help for all the commands | Flags: --all or -a Print help for all the commands | Flags: --all or -a Print help for all the commands | Flags: --all or -a Print help for all the commands |
+| COMMAND: mem | COMMAND: mem | COMMAND: mem | COMMAND: mem |
+| The mem commands are for reading and writing the DDR memory used for test data. | The mem commands are for reading and writing the DDR memory used for test data. | The mem commands are for reading and writing the DDR memory used for test data. | The mem commands are for reading and writing the DDR memory used for test data. |
+| mem [read&#124;write] [address] [number of bytes] [word] ... [word] | mem [read&#124;write] [address] [number of bytes] [word] ... [word] | mem [read&#124;write] [address] [number of bytes] [word] ... [word] | mem [read&#124;write] [address] [number of bytes] [word] ... [word] |
+| Available mem commands: | Available mem commands: | Available mem commands: | Available mem commands: |
+| read Read a range of memory | read Read a range of memory | read Read a range of memory | read Read a range of memory |
+| mem read: | mem read: | mem read: | mem read: |
 | Flags allow different output formats. Default mode is to send data in ASCII format. Use the -b flag to send in binary mode. When sending in binary mode, the proper | Flags allow different output formats. Default mode is to send data in ASCII format. Use the -b flag to send in binary mode. When sending in binary mode, the proper | Flags allow different output formats. Default mode is to send data in ASCII format. Use the -b flag to send in binary mode. When sending in binary mode, the proper | Flags allow different output formats. Default mode is to send data in ASCII format. Use the -b flag to send in binary mode. When sending in binary mode, the proper |
-| Command:                                                                                                                                                            | Command:                                                                                                                                                            | Command:                                                                                                                                                            | Command:                                                                                                                                                            |
-| mem                                                                                                                                                                 | read                                                                                                                                                                | [address]                                                                                                                                                           | [number of bytes] <-flags>                                                                                                                                          |
-| Arguments: address: number of bytes:                                                                                                                                | Arguments: address: number of bytes:                                                                                                                                | address to read from in any format that strtoul will parse how many bytes to read in multiples of 4                                                                 | address to read from in any format that strtoul will parse how many bytes to read in multiples of 4                                                                 |
-| flags: --binary --chksum                                                                                                                                            | -b -c                                                                                                                                                               | send                                                                                                                                                                | data in binary mode send 16 bit IPv4 checksum at the end of the data                                                                                                |
+| Command: | Command: | Command: | Command: |
+| mem | read | [address] | [number of bytes] <-flags> |
+| Arguments: address: number of bytes: | Arguments: address: number of bytes: | address to read from in any format that strtoul will parse how many bytes to read in multiples of 4 | address to read from in any format that strtoul will parse how many bytes to read in multiples of 4 |
+| flags: --binary --chksum | -b -c | send | data in binary mode send 16 bit IPv4 checksum at the end of the data |
 
 │
 
@@ -1122,24 +1122,24 @@ Evaluates: MAX5869
 
 ## Description/Syntax of VC707 Command Set (continued)
 
-| usb read:                                                                                                                                                                                          | usb read:                                                                                                                                                                                          | usb read:                                                                                                                                                                                          | usb read:                                                                                                                                                                                          |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Read a specific number of bytes from a given address of DDR memory. The data is returned using a USB BULK IN transfer.                                                                             | Read a specific number of bytes from a given address of DDR memory. The data is returned using a USB BULK IN transfer.                                                                             | Read a specific number of bytes from a given address of DDR memory. The data is returned using a USB BULK IN transfer.                                                                             | Read a specific number of bytes from a given address of DDR memory. The data is returned using a USB BULK IN transfer.                                                                             |
-| Command:                                                                                                                                                                                           | Command:                                                                                                                                                                                           | Command:                                                                                                                                                                                           | Command:                                                                                                                                                                                           |
-| usb read                                                                                                                                                                                           | [address]                                                                                                                                                                                          | [number of bytes]                                                                                                                                                                                  |                                                                                                                                                                                                    |
-| Arguments: address: address: to read from in number of bytes:                                                                                                                                      | Arguments: address: address: to read from in number of bytes:                                                                                                                                      | any format that strtoul will parse how many bytes to read in multiples of 4                                                                                                                        |                                                                                                                                                                                                    |
-| Example:                                                                                                                                                                                           | Example:                                                                                                                                                                                           | Example:                                                                                                                                                                                           | Example:                                                                                                                                                                                           |
-| ACK# usb read 0x80000000 8 ACK#                                                                                                                                                                    | ACK# usb read 0x80000000 8 ACK#                                                                                                                                                                    | ACK# usb read 0x80000000 8 ACK#                                                                                                                                                                    | ACK# usb read 0x80000000 8 ACK#                                                                                                                                                                    |
-| usb write:                                                                                                                                                                                         | usb write:                                                                                                                                                                                         | usb write:                                                                                                                                                                                         | usb write:                                                                                                                                                                                         |
-| Write a specific number of bytes to a given address of DDR memory. The data is sent using a USB BULK OUT transfer                                                                                  | Write a specific number of bytes to a given address of DDR memory. The data is sent using a USB BULK OUT transfer                                                                                  | Write a specific number of bytes to a given address of DDR memory. The data is sent using a USB BULK OUT transfer                                                                                  | Write a specific number of bytes to a given address of DDR memory. The data is sent using a USB BULK OUT transfer                                                                                  |
-| Command:                                                                                                                                                                                           | Command:                                                                                                                                                                                           | Command:                                                                                                                                                                                           | Command:                                                                                                                                                                                           |
-| usb write                                                                                                                                                                                          | [address] [number of bytes]                                                                                                                                                                        | [address] [number of bytes]                                                                                                                                                                        | [address] [number of bytes]                                                                                                                                                                        |
+| usb read: | usb read: | usb read: | usb read: |
+| - | - | - | - |
+| Read a specific number of bytes from a given address of DDR memory. The data is returned using a USB BULK IN transfer. | Read a specific number of bytes from a given address of DDR memory. The data is returned using a USB BULK IN transfer. | Read a specific number of bytes from a given address of DDR memory. The data is returned using a USB BULK IN transfer. | Read a specific number of bytes from a given address of DDR memory. The data is returned using a USB BULK IN transfer. |
+| Command: | Command: | Command: | Command: |
+| usb read | [address] | [number of bytes] |  |
+| Arguments: address: address: to read from in number of bytes: | Arguments: address: address: to read from in number of bytes: | any format that strtoul will parse how many bytes to read in multiples of 4 |  |
+| Example: | Example: | Example: | Example: |
+| ACK# usb read 0x80000000 8 ACK# | ACK# usb read 0x80000000 8 ACK# | ACK# usb read 0x80000000 8 ACK# | ACK# usb read 0x80000000 8 ACK# |
+| usb write: | usb write: | usb write: | usb write: |
+| Write a specific number of bytes to a given address of DDR memory. The data is sent using a USB BULK OUT transfer | Write a specific number of bytes to a given address of DDR memory. The data is sent using a USB BULK OUT transfer | Write a specific number of bytes to a given address of DDR memory. The data is sent using a USB BULK OUT transfer | Write a specific number of bytes to a given address of DDR memory. The data is sent using a USB BULK OUT transfer |
+| Command: | Command: | Command: | Command: |
+| usb write | [address] [number of bytes] | [address] [number of bytes] | [address] [number of bytes] |
 | Arguments: address: address to write to in any format that strtoul will parse number of bytes: how many bytes to write in multiples of 4 word: 32 bit values in any format that strtoul will parse | Arguments: address: address to write to in any format that strtoul will parse number of bytes: how many bytes to write in multiples of 4 word: 32 bit values in any format that strtoul will parse | Arguments: address: address to write to in any format that strtoul will parse number of bytes: how many bytes to write in multiples of 4 word: 32 bit values in any format that strtoul will parse | Arguments: address: address to write to in any format that strtoul will parse number of bytes: how many bytes to write in multiples of 4 word: 32 bit values in any format that strtoul will parse |
-| Example: ACK# usb write 0x80000000 8 ACK#                                                                                                                                                          | Example: ACK# usb write 0x80000000 8 ACK#                                                                                                                                                          | Example: ACK# usb write 0x80000000 8 ACK#                                                                                                                                                          | Example: ACK# usb write 0x80000000 8 ACK#                                                                                                                                                          |
-| COMMAND: reg                                                                                                                                                                                       | COMMAND: reg                                                                                                                                                                                       | COMMAND: reg                                                                                                                                                                                       | COMMAND: reg                                                                                                                                                                                       |
-| reg [read&#124;write] [address] <word>                                                                                                                                                             | reg [read&#124;write] [address] <word>                                                                                                                                                             | reg [read&#124;write] [address] <word>                                                                                                                                                             | reg [read&#124;write] [address] <word>                                                                                                                                                             |
-| Available reg commands: read: read a register                                                                                                                                                      | Available reg commands: read: read a register                                                                                                                                                      | Available reg commands: read: read a register                                                                                                                                                      | Available reg commands: read: read a register                                                                                                                                                      |
-| write: write a register list: list registers or reg spaces set: set register fields by name                                                                                                        | write: write a register list: list registers or reg spaces set: set register fields by name                                                                                                        | write: write a register list: list registers or reg spaces set: set register fields by name                                                                                                        | write: write a register list: list registers or reg spaces set: set register fields by name                                                                                                        |
+| Example: ACK# usb write 0x80000000 8 ACK# | Example: ACK# usb write 0x80000000 8 ACK# | Example: ACK# usb write 0x80000000 8 ACK# | Example: ACK# usb write 0x80000000 8 ACK# |
+| COMMAND: reg | COMMAND: reg | COMMAND: reg | COMMAND: reg |
+| reg [read&#124;write] [address] <word> | reg [read&#124;write] [address] <word> | reg [read&#124;write] [address] <word> | reg [read&#124;write] [address] <word> |
+| Available reg commands: read: read a register | Available reg commands: read: read a register | Available reg commands: read: read a register | Available reg commands: read: read a register |
+| write: write a register list: list registers or reg spaces set: set register fields by name | write: write a register list: list registers or reg spaces set: set register fields by name | write: write a register list: list registers or reg spaces set: set register fields by name | write: write a register list: list registers or reg spaces set: set register fields by name |
 
 │
 
@@ -1217,25 +1217,25 @@ Evaluates: MAX5869
 
 ## Description/Syntax of VC707 Command Set (continued)
 
-| COMMAND: capture                                                                                                                                                                               | COMMAND: capture                                                                                                                                                                               |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| The capture commands are for configuring, starting, and stopping the capture DMAchannel.                                                                                                       | The capture commands are for configuring, starting, and stopping the capture DMAchannel.                                                                                                       |
-| Available capture commands:                                                                                                                                                                    | Available capture commands:                                                                                                                                                                    |
-| buffer:                                                                                                                                                                                        | Configure the base address and length of capture buffer                                                                                                                                        |
-| start: stop:                                                                                                                                                                                   | Start the capture channel Stop the capture channel                                                                                                                                             |
-| capture buffer:                                                                                                                                                                                | capture buffer:                                                                                                                                                                                |
+| COMMAND: capture | COMMAND: capture |
+| - | - |
+| The capture commands are for configuring, starting, and stopping the capture DMAchannel. | The capture commands are for configuring, starting, and stopping the capture DMAchannel. |
+| Available capture commands: | Available capture commands: |
+| buffer: | Configure the base address and length of capture buffer |
+| start: stop: | Start the capture channel Stop the capture channel |
+| capture buffer: | capture buffer: |
 | Configure the starting address and size of the capture buffer. Must start on an 64 byte alignment, and be a multiple of 512 bytes. The RX DMAengine must be stopped before using this command. | Configure the starting address and size of the capture buffer. Must start on an 64 byte alignment, and be a multiple of 512 bytes. The RX DMAengine must be stopped before using this command. |
-| Command: capture buffer [address] [number of bytes]                                                                                                                                            | Command: capture buffer [address] [number of bytes]                                                                                                                                            |
-| Arguments: address number of bytes                                                                                                                                                             | address to read from in any format that strtoul will parse how many bytes to read in multiples of 512                                                                                          |
-| capture dumpregs:                                                                                                                                                                              | capture dumpregs:                                                                                                                                                                              |
-| Print the contents of the RX DMAengine. Refer to Xilinx document PG021 for their meaning.                                                                                                      | Print the contents of the RX DMAengine. Refer to Xilinx document PG021 for their meaning.                                                                                                      |
-| Command: capture dumpregs                                                                                                                                                                      | Command: capture dumpregs                                                                                                                                                                      |
-| capture start:                                                                                                                                                                                 | capture start:                                                                                                                                                                                 |
-| Start the RX DMAengine. The capture buffer command must be used first to define the buffer.                                                                                                    | Start the RX DMAengine. The capture buffer command must be used first to define the buffer.                                                                                                    |
-| Command: capture start                                                                                                                                                                         | Command: capture start                                                                                                                                                                         |
-| capture stop:                                                                                                                                                                                  | capture stop:                                                                                                                                                                                  |
-| Stop the RX DMAengine.                                                                                                                                                                         | Stop the RX DMAengine.                                                                                                                                                                         |
-| Command: capture stop                                                                                                                                                                          | Command: capture stop                                                                                                                                                                          |
+| Command: capture buffer [address] [number of bytes] | Command: capture buffer [address] [number of bytes] |
+| Arguments: address number of bytes | address to read from in any format that strtoul will parse how many bytes to read in multiples of 512 |
+| capture dumpregs: | capture dumpregs: |
+| Print the contents of the RX DMAengine. Refer to Xilinx document PG021 for their meaning. | Print the contents of the RX DMAengine. Refer to Xilinx document PG021 for their meaning. |
+| Command: capture dumpregs | Command: capture dumpregs |
+| capture start: | capture start: |
+| Start the RX DMAengine. The capture buffer command must be used first to define the buffer. | Start the RX DMAengine. The capture buffer command must be used first to define the buffer. |
+| Command: capture start | Command: capture start |
+| capture stop: | capture stop: |
+| Stop the RX DMAengine. | Stop the RX DMAengine. |
+| Command: capture stop | Command: capture stop |
 
 │
 
@@ -1245,24 +1245,24 @@ Evaluates: MAX5869
 
 ## Description/Syntax of VC707 Command Set (continued)
 
-| COMMAND: play                                                                                                                                                                               | COMMAND: play                                                                                                                                                                               |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| The play commands are for configuring, starting, and stopping the play/TX DMAchannel.                                                                                                       | The play commands are for configuring, starting, and stopping the play/TX DMAchannel.                                                                                                       |
-| Available play commands:                                                                                                                                                                    | Available play commands:                                                                                                                                                                    |
-| buffer: dumpregs: start: stop: reset:                                                                                                                                                       | Configure the base address and length of play buffer Print the play channel registers Start the play channel Stop the play channel Reset both channels of the DMAengine.                    |
-| play buffer:                                                                                                                                                                                | play buffer:                                                                                                                                                                                |
+| COMMAND: play | COMMAND: play |
+| - | - |
+| The play commands are for configuring, starting, and stopping the play/TX DMAchannel. | The play commands are for configuring, starting, and stopping the play/TX DMAchannel. |
+| Available play commands: | Available play commands: |
+| buffer: dumpregs: start: stop: reset: | Configure the base address and length of play buffer Print the play channel registers Start the play channel Stop the play channel Reset both channels of the DMAengine. |
+| play buffer: | play buffer: |
 | Configure the starting address and size of the play buffer. Must start on an 64 byte alignment, and be a multiple of 512 bytes. The TX DMAengine must be stopped before using this command. | Configure the starting address and size of the play buffer. Must start on an 64 byte alignment, and be a multiple of 512 bytes. The TX DMAengine must be stopped before using this command. |
-| Command: play buffer [address] [number of bytes]                                                                                                                                            | Command: play buffer [address] [number of bytes]                                                                                                                                            |
-| Arguments: address number of bytes                                                                                                                                                          | address to read from in any format that strtoul will parse how many bytes to read in multiples of 512                                                                                       |
-| play dumpregs:                                                                                                                                                                              | play dumpregs:                                                                                                                                                                              |
-| Print the contents of the TX DMAengine. Refer to Xilinx document PG021 for their meaning.                                                                                                   | Print the contents of the TX DMAengine. Refer to Xilinx document PG021 for their meaning.                                                                                                   |
-| Command: play dumpregs                                                                                                                                                                      | Command: play dumpregs                                                                                                                                                                      |
-| play start:                                                                                                                                                                                 | play start:                                                                                                                                                                                 |
-| Start the TX DMAengine. The play buffer command must be used first to define the buffer.                                                                                                    | Start the TX DMAengine. The play buffer command must be used first to define the buffer.                                                                                                    |
-| Command: play start                                                                                                                                                                         | Command: play start                                                                                                                                                                         |
-| play stop:                                                                                                                                                                                  | play stop:                                                                                                                                                                                  |
-| Stop the TX DMAengine.                                                                                                                                                                      | Stop the TX DMAengine.                                                                                                                                                                      |
-| Command: play stop                                                                                                                                                                          | Command: play stop                                                                                                                                                                          |
+| Command: play buffer [address] [number of bytes] | Command: play buffer [address] [number of bytes] |
+| Arguments: address number of bytes | address to read from in any format that strtoul will parse how many bytes to read in multiples of 512 |
+| play dumpregs: | play dumpregs: |
+| Print the contents of the TX DMAengine. Refer to Xilinx document PG021 for their meaning. | Print the contents of the TX DMAengine. Refer to Xilinx document PG021 for their meaning. |
+| Command: play dumpregs | Command: play dumpregs |
+| play start: | play start: |
+| Start the TX DMAengine. The play buffer command must be used first to define the buffer. | Start the TX DMAengine. The play buffer command must be used first to define the buffer. |
+| Command: play start | Command: play start |
+| play stop: | play stop: |
+| Stop the TX DMAengine. | Stop the TX DMAengine. |
+| Command: play stop | Command: play stop |
 
 │
 
@@ -1272,20 +1272,20 @@ Evaluates: MAX5869
 
 ## Description/Syntax of VC707 Command Set (continued)
 
-| COMMAND: scramble                                                                                       | COMMAND: scramble                                                                                                             |
-|---------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| The scramble command is for turning the JESD204B scrambling on/off in the RX and TX paths.              | The scramble command is for turning the JESD204B scrambling on/off in the RX and TX paths.                                    |
-| Command: scramble <-flags>                                                                              | Command: scramble <-flags>                                                                                                    |
-| Flags: --yes or -y --no or -n --tx or -t --rx or -r                                                     | enable scrambling disable scrambling apply to TX apply to RX                                                                  |
-| COMMAND: loopback                                                                                       | COMMAND: loopback                                                                                                             |
-| The loopback command is for turning the loopback on/off in the GTX transceivers for the TX to RX paths. | The loopback command is for turning the loopback on/off in the GTX transceivers for the TX to RX paths.                       |
-| Command: loopback <-flags>                                                                              | Command: loopback <-flags>                                                                                                    |
-| Flags: --yes or -y --no or -n                                                                           | enable loopback disable loopback                                                                                              |
-| COMMAND: resync                                                                                         | COMMAND: resync                                                                                                               |
-| The resync command is for forceing the data source transmitter to go through the resync process.        | The resync command is for forceing the data source transmitter to go through the resync process.                              |
-| Command: resync <-flags>                                                                                | Command: resync <-flags>                                                                                                      |
-| Flags: --yes or -y --no or -n                                                                           | force sending the sync characters until turned off normal operation no flag means pulse the sync characters on, then back off |
-| Example: resync This will force the transmitter to send a pulse of sync characters                      | Example: resync This will force the transmitter to send a pulse of sync characters                                            |
+| COMMAND: scramble | COMMAND: scramble |
+| - | - |
+| The scramble command is for turning the JESD204B scrambling on/off in the RX and TX paths. | The scramble command is for turning the JESD204B scrambling on/off in the RX and TX paths. |
+| Command: scramble <-flags> | Command: scramble <-flags> |
+| Flags: --yes or -y --no or -n --tx or -t --rx or -r | enable scrambling disable scrambling apply to TX apply to RX |
+| COMMAND: loopback | COMMAND: loopback |
+| The loopback command is for turning the loopback on/off in the GTX transceivers for the TX to RX paths. | The loopback command is for turning the loopback on/off in the GTX transceivers for the TX to RX paths. |
+| Command: loopback <-flags> | Command: loopback <-flags> |
+| Flags: --yes or -y --no or -n | enable loopback disable loopback |
+| COMMAND: resync | COMMAND: resync |
+| The resync command is for forceing the data source transmitter to go through the resync process. | The resync command is for forceing the data source transmitter to go through the resync process. |
+| Command: resync <-flags> | Command: resync <-flags> |
+| Flags: --yes or -y --no or -n | force sending the sync characters until turned off normal operation no flag means pulse the sync characters on, then back off |
+| Example: resync This will force the transmitter to send a pulse of sync characters | Example: resync This will force the transmitter to send a pulse of sync characters |
 
 │
 
@@ -1293,34 +1293,34 @@ Evaluates: MAX5869
 
 ## Description/Syntax of VC707 Command Set (continued)
 
-| COMMAND: jesdreset                                                                                                                                                                                     | COMMAND: jesdreset                                                                                                                                                                                                              | COMMAND: jesdreset                                                                                                                                                                                                              |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| The jesdreset command is for forcing the data source JESD subsystem to go through a reset cycle. This will reset the JESD core and the DMAengines. It does not reset the processor, or the DDR memory. | The jesdreset command is for forcing the data source JESD subsystem to go through a reset cycle. This will reset the JESD core and the DMAengines. It does not reset the processor, or the DDR memory.                          | The jesdreset command is for forcing the data source JESD subsystem to go through a reset cycle. This will reset the JESD core and the DMAengines. It does not reset the processor, or the DDR memory.                          |
-| Command: jesdreset                                                                                                                                                                                     | Command: jesdreset                                                                                                                                                                                                              | Command: jesdreset                                                                                                                                                                                                              |
-| Example: jesdreset                                                                                                                                                                                     | Example: jesdreset                                                                                                                                                                                                              | Example: jesdreset                                                                                                                                                                                                              |
-| COMMAND: spi                                                                                                                                                                                           | COMMAND: spi                                                                                                                                                                                                                    | COMMAND: spi                                                                                                                                                                                                                    |
-| The spi command is used to perform read write operations to the MAX5869 configuration registers.                                                                                                       | The spi command is used to perform read write operations to the MAX5869 configuration registers.                                                                                                                                | The spi command is used to perform read write operations to the MAX5869 configuration registers.                                                                                                                                |
-| Command: spi <write/read>                                                                                                                                                                              | Command: spi <write/read>                                                                                                                                                                                                       | Command: spi <write/read>                                                                                                                                                                                                       |
-| COMMAND: configure                                                                                                                                                                                     | COMMAND: configure                                                                                                                                                                                                              | COMMAND: configure                                                                                                                                                                                                              |
-| The configure command is used to specify how many RX and TX lanes should be used, and how the data should be mapped. Currently, there is only a TX mapper, and not an RX demapper.                     | The configure command is used to specify how many RX and TX lanes should be used, and how the data should be mapped. Currently, there is only a TX mapper, and not an RX demapper.                                              | The configure command is used to specify how many RX and TX lanes should be used, and how the data should be mapped. Currently, there is only a TX mapper, and not an RX demapper.                                              |
-| Command: configure <number> <-flags>                                                                                                                                                                   | Command: configure <number> <-flags>                                                                                                                                                                                            | Command: configure <number> <-flags>                                                                                                                                                                                            |
-| number 411 4 422 4 221 2 141 1 400                                                                                                                                                                     | 411,422,221,141,400 lanes, 1 octet per frame, 1 sample per frame lanes, 2 octets per frame, 2 samples per lanes, 2 octets per frame, 1 sample per lane, 4 octets per frame, 1 sample per legacy mode. 4 lanes, straight through | 411,422,221,141,400 lanes, 1 octet per frame, 1 sample per frame lanes, 2 octets per frame, 2 samples per lanes, 2 octets per frame, 1 sample per lane, 4 octets per frame, 1 sample per legacy mode. 4 lanes, straight through |
-| --rx or                                                                                                                                                                                                |                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                 |
-|                                                                                                                                                                                                        | frame frame                                                                                                                                                                                                                     | frame frame                                                                                                                                                                                                                     |
-|                                                                                                                                                                                                        | 411 -t -r                                                                                                                                                                                                                       | 411 -t -r                                                                                                                                                                                                                       |
-| configure                                                                                                                                                                                              |                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                 |
-|                                                                                                                                                                                                        | configure RX                                                                                                                                                                                                                    | configure RX                                                                                                                                                                                                                    |
-| Example:                                                                                                                                                                                               |                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                 |
-|                                                                                                                                                                                                        | mapping                                                                                                                                                                                                                         | mapping                                                                                                                                                                                                                         |
-| Flags: --tx or                                                                                                                                                                                         | configure TX                                                                                                                                                                                                                    | configure TX                                                                                                                                                                                                                    |
-| -t                                                                                                                                                                                                     |                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                 |
-| -r                                                                                                                                                                                                     |                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                 |
-|                                                                                                                                                                                                        | COMMAND:                                                                                                                                                                                                                        | COMMAND:                                                                                                                                                                                                                        |
-| Set the                                                                                                                                                                                                | baud rate of the serial port.                                                                                                                                                                                                   | baud rate of the serial port.                                                                                                                                                                                                   |
-|                                                                                                                                                                                                        | [rate]                                                                                                                                                                                                                          | [rate]                                                                                                                                                                                                                          |
-| Command:                                                                                                                                                                                               |                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                 |
-| baudrate                                                                                                                                                                                               |                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                 |
-| valid rates: 9600 14400 19200 38400 57600 115200 230400 460800                                                                                                                                         | valid rates: 9600 14400 19200 38400 57600 115200 230400 460800                                                                                                                                                                  | valid rates: 9600 14400 19200 38400 57600 115200 230400 460800                                                                                                                                                                  |
+| COMMAND: jesdreset | COMMAND: jesdreset | COMMAND: jesdreset |
+| - | - | - |
+| The jesdreset command is for forcing the data source JESD subsystem to go through a reset cycle. This will reset the JESD core and the DMAengines. It does not reset the processor, or the DDR memory. | The jesdreset command is for forcing the data source JESD subsystem to go through a reset cycle. This will reset the JESD core and the DMAengines. It does not reset the processor, or the DDR memory. | The jesdreset command is for forcing the data source JESD subsystem to go through a reset cycle. This will reset the JESD core and the DMAengines. It does not reset the processor, or the DDR memory. |
+| Command: jesdreset | Command: jesdreset | Command: jesdreset |
+| Example: jesdreset | Example: jesdreset | Example: jesdreset |
+| COMMAND: spi | COMMAND: spi | COMMAND: spi |
+| The spi command is used to perform read write operations to the MAX5869 configuration registers. | The spi command is used to perform read write operations to the MAX5869 configuration registers. | The spi command is used to perform read write operations to the MAX5869 configuration registers. |
+| Command: spi <write/read> | Command: spi <write/read> | Command: spi <write/read> |
+| COMMAND: configure | COMMAND: configure | COMMAND: configure |
+| The configure command is used to specify how many RX and TX lanes should be used, and how the data should be mapped. Currently, there is only a TX mapper, and not an RX demapper. | The configure command is used to specify how many RX and TX lanes should be used, and how the data should be mapped. Currently, there is only a TX mapper, and not an RX demapper. | The configure command is used to specify how many RX and TX lanes should be used, and how the data should be mapped. Currently, there is only a TX mapper, and not an RX demapper. |
+| Command: configure <number> <-flags> | Command: configure <number> <-flags> | Command: configure <number> <-flags> |
+| number 411 4 422 4 221 2 141 1 400 | 411,422,221,141,400 lanes, 1 octet per frame, 1 sample per frame lanes, 2 octets per frame, 2 samples per lanes, 2 octets per frame, 1 sample per lane, 4 octets per frame, 1 sample per legacy mode. 4 lanes, straight through | 411,422,221,141,400 lanes, 1 octet per frame, 1 sample per frame lanes, 2 octets per frame, 2 samples per lanes, 2 octets per frame, 1 sample per lane, 4 octets per frame, 1 sample per legacy mode. 4 lanes, straight through |
+| --rx or |  |  |
+|  | frame frame | frame frame |
+|  | 411 -t -r | 411 -t -r |
+| configure |  |  |
+|  | configure RX | configure RX |
+| Example: |  |  |
+|  | mapping | mapping |
+| Flags: --tx or | configure TX | configure TX |
+| -t |  |  |
+| -r |  |  |
+|  | COMMAND: | COMMAND: |
+| Set the | baud rate of the serial port. | baud rate of the serial port. |
+|  | [rate] | [rate] |
+| Command: |  |  |
+| baudrate |  |  |
+| valid rates: 9600 14400 19200 38400 57600 115200 230400 460800 | valid rates: 9600 14400 19200 38400 57600 115200 230400 460800 | valid rates: 9600 14400 19200 38400 57600 115200 230400 460800 |
 
 │
 
@@ -1328,10 +1328,10 @@ Evaluates: MAX5869
 
 ## Ordering Information
 
-| PART          | TYPE                       |
-|---------------|----------------------------|
-| MAX5869EVKIT# | EV Kit                     |
-| EK-V7-V707-G  | Xilinx Virtex 7 FPGABoard* |
+| PART | TYPE |
+| - | - |
+| MAX5869EVKIT# | EV Kit |
+| EK-V7-V707-G | Xilinx Virtex 7 FPGABoard* |
 
 #Denotes RoHS compliant.
 
@@ -1343,10 +1343,10 @@ Evaluates: MAX5869
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                         | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------|-----------------|
-|                 0 | 12/15           | Initial release                                     | -               |
-|                 1 | 8/19            | Updated content to reflect changes to user software | 1-57            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/15 | Initial release | - |
+| 1 | 8/19 | Updated content to reflect changes to user software | 1-57 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

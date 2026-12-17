@@ -88,14 +88,14 @@ The dual channels of the MAX15162AWE+/ MAX15162AAWE+ can be individually enabled
 
 ## Table 1. Operating Mode Setting
 
-| CONFIG RESISTOR   | SHUNT POSITION   | FUNCTION                           |
-|-------------------|------------------|------------------------------------|
-| R40               | 0 Ω              | Parallel mode: tie EN1 and EN2     |
-| R40               | Open             | Independent mode                   |
-| R24               | 0 Ω              | Parallel mode: tie IMON1 and IMON2 |
-| R24               | Open             | Independent mode                   |
-| R33               | 0 Ω              | Parallel mode: tie OUT1 and OUT2   |
-| R33               | Open             | Independent mode                   |
+| CONFIG RESISTOR | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| R40 | 0 Ω | Parallel mode: tie EN1 and EN2 |
+| R40 | Open | Independent mode |
+| R24 | 0 Ω | Parallel mode: tie IMON1 and IMON2 |
+| R24 | Open | Independent mode |
+| R33 | 0 Ω | Parallel mode: tie OUT1 and OUT2 |
+| R33 | Open | Independent mode |
 
 ## Evaluates: MAX15162 (WLP)
 
@@ -136,68 +136,68 @@ The EV kit indicates fault status through the ALRTB pin in each channel. ALRTB i
 
 Table 2. Overcurrent Limit Resistor Selection in Independent Mode
 
-| CONFIG RESISTOR   |   RESISTOR VALUE (kΩ) |   OVERCURRENT LIMIT/ CHANNEL (A) |   FAST OCP LIMIT/ CHANNEL (A) |
-|-------------------|-----------------------|----------------------------------|-------------------------------|
-| R19, R23          |                  9.09 |                             0.5  |                          0.66 |
-| R19, R23          |                  6.04 |                             0.75 |                          0.99 |
-| R19, R23          |                  4.53 |                             0.99 |                          1.32 |
-| R19, R23          |                  3.01 |                             1.5  |                          1.99 |
+| CONFIG RESISTOR | RESISTOR VALUE (kΩ) | OVERCURRENT LIMIT/ CHANNEL (A) | FAST OCP LIMIT/ CHANNEL (A) |
+| - | - | - | - |
+| R19, R23 | 9.09 | 0.5 | 0.66 |
+| R19, R23 | 6.04 | 0.75 | 0.99 |
+| R19, R23 | 4.53 | 0.99 | 1.32 |
+| R19, R23 | 3.01 | 1.5 | 1.99 |
 
 ## Table 3. Overcurrent Limit Resistor Selection in Parallel Mode
 
-| CONFIG RESISTOR   |   RESISTOR VALUE (kΩ) |   OVERCURRENT LIMIT/ CHANNEL (A) |   FAST OCP LIMIT/ CHANNEL (A) |
-|-------------------|-----------------------|----------------------------------|-------------------------------|
-| R19, R23          |                  4.53 |                             0.5  |                          0.66 |
-| R19, R23          |                  3.01 |                             0.75 |                          1    |
-| R19, R23          |                  2.26 |                             0.99 |                          1.33 |
-| R19, R23          |                  1.5  |                             1.5  |                          2    |
+| CONFIG RESISTOR | RESISTOR VALUE (kΩ) | OVERCURRENT LIMIT/ CHANNEL (A) | FAST OCP LIMIT/ CHANNEL (A) |
+| - | - | - | - |
+| R19, R23 | 4.53 | 0.5 | 0.66 |
+| R19, R23 | 3.01 | 0.75 | 1 |
+| R19, R23 | 2.26 | 0.99 | 1.33 |
+| R19, R23 | 1.5 | 1.5 | 2 |
 
 ## Evaluates: MAX15162 (WLP)
 
 ## Table 4. DLY Pin-Strap Configuration
 
-|   R14 (kΩ) | DELAY TIME   | AUTORETRY TIME   |
-|------------|--------------|------------------|
-|          0 | 12µs         | 0.6ms            |
-|         27 | 100µs        | 6ms              |
-|         47 | 1ms          | 60ms             |
-|         68 | 10ms         | 600ms            |
+| R14 (kΩ) | DELAY TIME | AUTORETRY TIME |
+| - | - | - |
+| 0 | 12µs | 0.6ms |
+| 27 | 100µs | 6ms |
+| 47 | 1ms | 60ms |
+| 68 | 10ms | 600ms |
 
 ## Component Suppliers
 
-| SUPPLIER                  | WEBSITE                  |
-|---------------------------|--------------------------|
-| Analog Devices            | www.analog.com           |
-| CoilCraft                 | www.coilcraft.com        |
-| Comchip                   | www.comchiptech.com      |
-| Diodes Incorporated       | www.diodes.com           |
-| Emerson Network Power     | www.vertivco.com         |
-| Fairchild Semiconductor   | www.onsemi.com           |
-| Kemet                     | www.ir.kemet.com         |
-| Keystone                  | www.keyelco.com          |
-| Lite-On Electronics       | www.us.liteon.com        |
-| Murata                    | www.murata.com           |
-| On Semiconductor          | www.onsemi.com           |
-| Panasonic                 | www.panasonic.com        |
-| Pulse Electronics         | www.pulseelectronics.com |
-| Renesas T echnology Group | www.renesas.com          |
-| Samsung Electronics       | www.samsung.com          |
-| Stackpole Electronics     | www.seielect.com         |
-| Sumida                    | www.sumida.com           |
-| T aiyo Yuden              | www.yuden.co.jp          |
-| TDK                       | www.us.tdk.com           |
-| TE Connectivity           | www.te.com               |
-| T exas Instruments        | www.ti.com               |
-| Vishay Dale               | www.vishay.com           |
-| Würth Elektronik          | www.we-online.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Analog Devices | www.analog.com |
+| CoilCraft | www.coilcraft.com |
+| Comchip | www.comchiptech.com |
+| Diodes Incorporated | www.diodes.com |
+| Emerson Network Power | www.vertivco.com |
+| Fairchild Semiconductor | www.onsemi.com |
+| Kemet | www.ir.kemet.com |
+| Keystone | www.keyelco.com |
+| Lite-On Electronics | www.us.liteon.com |
+| Murata | www.murata.com |
+| On Semiconductor | www.onsemi.com |
+| Panasonic | www.panasonic.com |
+| Pulse Electronics | www.pulseelectronics.com |
+| Renesas T echnology Group | www.renesas.com |
+| Samsung Electronics | www.samsung.com |
+| Stackpole Electronics | www.seielect.com |
+| Sumida | www.sumida.com |
+| T aiyo Yuden | www.yuden.co.jp |
+| TDK | www.us.tdk.com |
+| TE Connectivity | www.te.com |
+| T exas Instruments | www.ti.com |
+| Vishay Dale | www.vishay.com |
+| Würth Elektronik | www.we-online.com |
 
 Note: Indicate that you are using the MAX15162AWE when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART             | TYPE                       |
-|------------------|----------------------------|
-| MAX15162WAEVKIT# | MAX15162 WLP (Auto-retry)  |
+| PART | TYPE |
+| - | - |
+| MAX15162WAEVKIT# | MAX15162 WLP (Auto-retry) |
 | MAX15162WLEVKIT# | MAX15162 WLP (Latched off) |
 
 #Denotes RoHS compliant.
@@ -208,21 +208,21 @@ Note: Indicate that you are using the MAX15162AWE when contacting these componen
 
 ## MAX15162 WLP EV Kit Bill of Materials
 
-| PART                                 | QTY   | DESCRIPTION                                                                                         |
-|--------------------------------------|-------|-----------------------------------------------------------------------------------------------------|
-| C1                                   | 1     | 47µF ±20%, 100V; aluminum electrolytic capacitor (Case H13) Panasonic EEE-FK2A470AQ                 |
-| C2, C5, C6, C10-C14                  | 8     | 4.7µF ±10%, 100V X7S ceramic capacitor (1210) TDK C3225X7S2A475K200AB                               |
-| C3                                   | 1     | 1µF ±10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01                                |
-| GND, OUT1+, OUT1-, OUT2+, OUT2-, VIN | 6     | Soft Drawn Bus TYPE-S, 20AWG, Weico Wire, 9020 BUSS                                                 |
-| IMON1, IMON2                         | 2     | Test Point; PIN DIA = 0.1 inch; Total Length = 0.3 inch; Board Hole = 0.04 inch; RED; Keystone 5000 |
-| J4, J5, J8                           | 3     | Breakaway Connector, Male, Through Hole, 2 Pins, Sullins, PEC03SAAN                                 |
-| R14                                  | 1     | 68kΩ ±1% Resistor (0402) Vishay CRCW040268K0FK                                                      |
-| R19, R23                             | 2     | 3.01kΩ ±1% Resistor (0402) Vishay CRCW04023K01FK                                                    |
-| U1                                   | 1     | Integrated Dual-Channel Circuit Breaker, WLP-16, MAX15162/MAX15162AAWE+                             |
-| PCB                                  | 1     | PCB:MAX15162AWE+/MAX15162AAWE+                                                                      |
-| C4, C7, C8, C15, C16                 | DNP   | 1µF ±10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01                                |
-| R24, R40                             | DNP   | 0Ω ±0% Resistor (0402) Vishay CRCW04020000Z0EDHP                                                    |
-| R33                                  | DNP   | 0Ω ±0% Resistor (2512) Vishay CRCW25120000Z0EGHP                                                    |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47µF ±20%, 100V; aluminum electrolytic capacitor (Case H13) Panasonic EEE-FK2A470AQ |
+| C2, C5, C6, C10-C14 | 8 | 4.7µF ±10%, 100V X7S ceramic capacitor (1210) TDK C3225X7S2A475K200AB |
+| C3 | 1 | 1µF ±10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01 |
+| GND, OUT1+, OUT1-, OUT2+, OUT2-, VIN | 6 | Soft Drawn Bus TYPE-S, 20AWG, Weico Wire, 9020 BUSS |
+| IMON1, IMON2 | 2 | Test Point; PIN DIA = 0.1 inch; Total Length = 0.3 inch; Board Hole = 0.04 inch; RED; Keystone 5000 |
+| J4, J5, J8 | 3 | Breakaway Connector, Male, Through Hole, 2 Pins, Sullins, PEC03SAAN |
+| R14 | 1 | 68kΩ ±1% Resistor (0402) Vishay CRCW040268K0FK |
+| R19, R23 | 2 | 3.01kΩ ±1% Resistor (0402) Vishay CRCW04023K01FK |
+| U1 | 1 | Integrated Dual-Channel Circuit Breaker, WLP-16, MAX15162/MAX15162AAWE+ |
+| PCB | 1 | PCB:MAX15162AWE+/MAX15162AAWE+ |
+| C4, C7, C8, C15, C16 | DNP | 1µF ±10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01 |
+| R24, R40 | DNP | 0Ω ±0% Resistor (0402) Vishay CRCW04020000Z0EDHP |
+| R33 | DNP | 0Ω ±0% Resistor (2512) Vishay CRCW25120000Z0EGHP |
 
 ## MAX15162AWE Evaluation Kit
 
@@ -296,12 +296,12 @@ MAX15162AWE EV Kit PCB-Silkscreen Bottom Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                   | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------|-----------------|
-|                 0 | 11/19           | Initial release               | -               |
-|                 1 | 10/20           | Change to Rev B EV kit        | 2-12            |
-|                 2 | 10/21           | Changed title to indicate WLP | All             |
-|                 3 | 11/22           | Updated to match hardware     | 3, 5            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/19 | Initial release | - |
+| 1 | 10/20 | Change to Rev B EV kit | 2-12 |
+| 2 | 10/21 | Changed title to indicate WLP | All |
+| 3 | 11/22 | Updated to match hardware | 3, 5 |
 
 <!-- image -->
 

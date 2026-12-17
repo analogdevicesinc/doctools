@@ -126,23 +126,23 @@ Evaluates: MAX40111
 
 ## Table 1. Jumper Descriptions (JU1-JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU1      | Pin 1            | Disconnects INM from GND                                      |
-| JU1      | 1-2*             | Connects IN- to GND through R1 for noninverting configuration |
-| JU2      | Pin 1*           | Disconnects INAP from GND                                     |
-| JU2      | 1-2              | Connects IN+ to GND through R2                                |
-| JU3      | 1-2*             | Connects SHDN to V DD to place device into normal operation   |
-| JU3      | 2-3              | Connects SHDN to GND to place device into shutdown operation  |
-| JU4      | Pin 1*           | Disconnect GND from V SS                                      |
-| JU4      | 1-2              | Connect GND from V SS                                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Pin 1 | Disconnects INM from GND |
+| JU1 | 1-2* | Connects IN- to GND through R1 for noninverting configuration |
+| JU2 | Pin 1* | Disconnects INAP from GND |
+| JU2 | 1-2 | Connects IN+ to GND through R2 |
+| JU3 | 1-2* | Connects SHDN to V DD to place device into normal operation |
+| JU3 | 2-3 | Connects SHDN to GND to place device into shutdown operation |
+| JU4 | Pin 1* | Disconnect GND from V SS |
+| JU4 | 1-2 | Connect GND from V SS |
 
 * Default position.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40111EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -151,27 +151,27 @@ Evaluates: MAX40111
 
 ## MAX40111 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                       | DNI/DNP   |   QTY | MFG PART #                                                              | MANUFACTURER                          | VALUE        | DESCRIPTION                                                                                                             |
-|--------|-------------------------------|-----------|-------|-------------------------------------------------------------------------|---------------------------------------|--------------|-------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C7                        | -         |     2 | C0603X7R500103JNP; C0603C103J5RAC                                       | VENKEL LTD; KEMET                     | 0.01UF       | CAP; SMT (0603); 0.01UF; 5%; 50V; X7R; CERAMIC                                                                          |
-|      2 | C2, C10                       | -         |     2 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL | MURATA; MURATA; MURATA; TAIYO YUDEN   | 4.7UF        | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC                                                                          |
-|      3 | GND, TP0_GND, TP4_GND-TP6_GND | -         |     5 | 5011                                                                    | KEYSTONE                              | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      4 | JU1, JU2, JU4                 | -         |     3 | PCC02SAAN                                                               | SULLINS                               | PCC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                |
-|      5 | JU3                           | -         |     1 | PCC03SAAN                                                               | SULLINS                               | PCC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                |
-|      6 | MH1-MH4                       | -         |     4 | 9032                                                                    | KEYSTONE                              | 9032         | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                               |
-|      7 | R1                            | -         |     1 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF                         | VISHAY; PANASONIC;BOURNS              | 1K           | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W                                                                        |
-|      8 | R2, R6, R8, R12               | -         |     4 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                          | SAMSUNG ELECTRONICS;BOURNS;YAGEO PH   | 0            | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                                 |
-|      9 | R5                            | -         |     1 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0           | VISHAY DALE;PANASONIC;YAGEO           | 10K          | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W                                                                       |
-|     10 | SU1-SU4                       | -         |     4 | S1100-B; SX1100-B; STC02SYAN                                            | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B     | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED                |
-|     11 | TP1, TP2                      | -         |     2 | 5000                                                                    | KEYSTONE                              | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |
-|     12 | TP_INM, TP_INP, TP_OUT        | -         |     3 | 5012                                                                    | KEYSTONE                              | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|     13 | U1                            | -         |     1 | MAX40111ANT+                                                            | MAXIM                                 | MAX40111ANT+ | EVKIT PART - IC; MAX40111; PACKAGE OUTLINE DRAWING: 21-100055; PACKAGE CODE: N60C1+1; WLP6                              |
-|     14 | VDD, VSS                      | -         |     2 | 5010                                                                    | KEYSTONE                              | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                   |
-|     15 | PCB                           | -         |     1 | MAX40111                                                                | MAXIM                                 | PCB          | PCB:MAX40111                                                                                                            |
-|     16 | INM, INP, OUT                 | DNP       |     0 | CN-BNC-011PG                                                            | FIRST TECH ELECTRONICS, CO.           | CN-BNC-011PG | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS                                                              |
-|     17 | C3, C6, C8                    | DNP       |     0 | N/A                                                                     | N/A                                   | OPEN         | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                |
-|     18 | C4, C5, C9                    | DNP       |     0 | N/A                                                                     | N/A                                   | SHORT        | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                |
-|     19 | R3, R4, R7, R9-R11            | DNP       |     0 | N/A                                                                     | N/A                                   | OPEN         | PACKAGE OUTLINE 0603 RESISTOR                                                                                           |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C7 | - | 2 | C0603X7R500103JNP; C0603C103J5RAC | VENKEL LTD; KEMET | 0.01UF | CAP; SMT (0603); 0.01UF; 5%; 50V; X7R; CERAMIC |
+| 2 | C2, C10 | - | 2 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL | MURATA; MURATA; MURATA; TAIYO YUDEN | 4.7UF | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC |
+| 3 | GND, TP0_GND, TP4_GND-TP6_GND | - | 5 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 4 | JU1, JU2, JU4 | - | 3 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 5 | JU3 | - | 1 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 6 | MH1-MH4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 7 | R1 | - | 1 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF | VISHAY; PANASONIC;BOURNS | 1K | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 8 | R2, R6, R8, R12 | - | 4 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS;BOURNS;YAGEO PH | 0 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |
+| 9 | R5 | - | 1 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY DALE;PANASONIC;YAGEO | 10K | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 10 | SU1-SU4 | - | 4 | S1100-B; SX1100-B; STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 11 | TP1, TP2 | - | 2 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 12 | TP_INM, TP_INP, TP_OUT | - | 3 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 13 | U1 | - | 1 | MAX40111ANT+ | MAXIM | MAX40111ANT+ | EVKIT PART - IC; MAX40111; PACKAGE OUTLINE DRAWING: 21-100055; PACKAGE CODE: N60C1+1; WLP6 |
+| 14 | VDD, VSS | - | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 15 | PCB | - | 1 | MAX40111 | MAXIM | PCB | PCB:MAX40111 |
+| 16 | INM, INP, OUT | DNP | 0 | CN-BNC-011PG | FIRST TECH ELECTRONICS, CO. | CN-BNC-011PG | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS |
+| 17 | C3, C6, C8 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 18 | C4, C5, C9 | DNP | 0 | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 19 | R3, R4, R7, R9-R11 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
 
 TOTAL
 
@@ -209,9 +209,9 @@ Evaluates: MAX40111
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 6/21            | Release for Market Intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/21 | Release for Market Intro | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

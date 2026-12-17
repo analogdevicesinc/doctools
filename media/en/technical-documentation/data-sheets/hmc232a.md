@@ -33,36 +33,36 @@ The HMC232A comes in a 24-lead, 4 mm × 4 mm LFCSP and operates from -40°C to +
 
 ## [HMC232A](https://www.analog.com/HMC232A?doc=HMC232Apdf)
 
-| TABLE OF CONTENTS Features .............................................................................................. 1                            | Typical Performance Characterics ..................................................6                                                                                                              |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Applications....................................................................................... 1                                                  | Insertion Loss, Return Loss, and Isolation ................................6                                                                                                                      |
-| Functional Block Diagram .............................................................. 1                                                              | Input Compression and Input Third-Order Intercept .............7                                                                                                                                  |
-| General Description......................................................................... 1                                                         | Theory of Operation .........................................................................9                                                                                                    |
-| Revision History ............................................................................... 2                                                     | RF Input and Output ....................................................................9                                                                                                         |
-| Specifications..................................................................................... 3                                                  | Power Supply..................................................................................9                                                                                                   |
-| Electrical Specifications............................................................... 3                                                             | Applications Information.............................................................. 10                                                                                                         |
-| Absolute Maximum Ratings............................................................ 4                                                                 | Layout Considerations............................................................... 10                                                                                                           |
-| Thermal Resistance...................................................................... 4                                                             | Board Layout............................................................................... 10                                                                                                    |
-| Power Derating Curve ................................................................. 4                                                               | RF and Digital Controls ............................................................ 10                                                                                                           |
-| Electrostatic Discharge (ESD) Ratings ...................................... 4                                                                         | Outline Dimensions....................................................................... 12                                                                                                      |
-| ESD Caution.................................................................................. 4                                                        | Ordering Guide .......................................................................... 12                                                                                                      |
-| Pin Configuration and Function Descriptions............................. 5                                                                             |                                                                                                                                                                                                   |
-| Interface Schematics..................................................................... 5                                                            |                                                                                                                                                                                                   |
-| REVISION HISTORY                                                                                                                                       |                                                                                                                                                                                                   |
-| 10/2022-Rev. 01.0818 to Rev. B                                                                                                                         | Changes to Figure 7, Figure 8, and Figure 10................................6                                                                                                                     |
-| This Hittite Microwave Products data sheet has been                                                                                                    | Added Figure 9 ..................................................................................6 Changes to Figure 11.........................................................................7 |
-| reformatted to meet the styles and standards of Analog Devices, Inc.                                                                                   | Added Figure 12 to Figure 16 ..........................................................7                                                                                                          |
-|                                                                                                                                                        | Added Figure 17 to Figure 18 ..........................................................8                                                                                                          |
-| Changed -5 Vto -3 Vto -7 Vto -3 V.....................Throughout Changes to Features Section, Figure 1, and General Description                        | Added Theory of Operation Section, RF Input and Output                                                                                                                                            |
-| Section................................................................................................ 1                                              | Section, and Power Supply Section.................................................9 Changes to Table 6.............................................................................9              |
-| Changes to Electrical Specifications Section and Table 1 ........... 3                                                                                 | Added Applications Information Section, Layout                                                                                                                                                    |
-| Changes to Table 2............................................................................ 4 Added Thermal Resistance Section, Table 3; Renumbered | Considerations Section, Board Layout Section, Figure 19, and RF and Digital Controls Section...................................................                                                   |
-| Sequentially, Power Derating Curve Section, Figure 2;                                                                                                  | 10 Added Figure 22 ............................................................................. 11                                                                                               |
-| Renumbered Sequentially, Electrostatic Discharge (ESD)                                                                                                 |                                                                                                                                                                                                   |
-| Ratings Section, and Table 4 ...........................................................                                                               | Updated Outline Dimensions....................................................... 12                                                                                                              |
-| 4 Added Figure 3, Interface Schematics Section, and Figure 5 ..... 5                                                                                   | Changes to Ordering Guide.......................................................... 12                                                                                                            |
-| 5                                                                                                                                                      |                                                                                                                                                                                                   |
-| Changes to Table 4 and Figure 6.....................................................                                                                   |                                                                                                                                                                                                   |
+| TABLE OF CONTENTS Features .............................................................................................. 1 | Typical Performance Characterics ..................................................6 |
+| - | - |
+| Applications....................................................................................... 1 | Insertion Loss, Return Loss, and Isolation ................................6 |
+| Functional Block Diagram .............................................................. 1 | Input Compression and Input Third-Order Intercept .............7 |
+| General Description......................................................................... 1 | Theory of Operation .........................................................................9 |
+| Revision History ............................................................................... 2 | RF Input and Output ....................................................................9 |
+| Specifications..................................................................................... 3 | Power Supply..................................................................................9 |
+| Electrical Specifications............................................................... 3 | Applications Information.............................................................. 10 |
+| Absolute Maximum Ratings............................................................ 4 | Layout Considerations............................................................... 10 |
+| Thermal Resistance...................................................................... 4 | Board Layout............................................................................... 10 |
+| Power Derating Curve ................................................................. 4 | RF and Digital Controls ............................................................ 10 |
+| Electrostatic Discharge (ESD) Ratings ...................................... 4 | Outline Dimensions....................................................................... 12 |
+| ESD Caution.................................................................................. 4 | Ordering Guide .......................................................................... 12 |
+| Pin Configuration and Function Descriptions............................. 5 |  |
+| Interface Schematics..................................................................... 5 |  |
+| REVISION HISTORY |  |
+| 10/2022-Rev. 01.0818 to Rev. B | Changes to Figure 7, Figure 8, and Figure 10................................6 |
+| This Hittite Microwave Products data sheet has been | Added Figure 9 ..................................................................................6 Changes to Figure 11.........................................................................7 |
+| reformatted to meet the styles and standards of Analog Devices, Inc. | Added Figure 12 to Figure 16 ..........................................................7 |
+|  | Added Figure 17 to Figure 18 ..........................................................8 |
+| Changed -5 Vto -3 Vto -7 Vto -3 V.....................Throughout Changes to Features Section, Figure 1, and General Description | Added Theory of Operation Section, RF Input and Output |
+| Section................................................................................................ 1 | Section, and Power Supply Section.................................................9 Changes to Table 6.............................................................................9 |
+| Changes to Electrical Specifications Section and Table 1 ........... 3 | Added Applications Information Section, Layout |
+| Changes to Table 2............................................................................ 4 Added Thermal Resistance Section, Table 3; Renumbered | Considerations Section, Board Layout Section, Figure 19, and RF and Digital Controls Section................................................... |
+| Sequentially, Power Derating Curve Section, Figure 2; | 10 Added Figure 22 ............................................................................. 11 |
+| Renumbered Sequentially, Electrostatic Discharge (ESD) |  |
+| Ratings Section, and Table 4 ........................................................... | Updated Outline Dimensions....................................................... 12 |
+| 4 Added Figure 3, Interface Schematics Section, and Figure 5 ..... 5 | Changes to Ordering Guide.......................................................... 12 |
+| 5 |  |
+| Changes to Table 4 and Figure 6..................................................... |  |
 
 ## SPECIFICATIONS ELECTRICAL SPECIFICATIONS
 
@@ -70,47 +70,47 @@ Digital control input voltage (VCTRL) = 0 V or -7 V to -3 V , and TC = 25°C in 
 
 ## Table 1.
 
-| Parameter                                              | Symbol          | Test Conditions/Comments                                                        |   Min |   Typ |    Max | Unit   |
-|--------------------------------------------------------|-----------------|---------------------------------------------------------------------------------|-------|-------|--------|--------|
-| FREQUENCY RANGE                                        |                 |                                                                                 |   100 |       | 12,000 | MHz    |
-| INSERTION LOSS                                         |                 |                                                                                 |       |       |        |        |
-| BetweenRFCandRF1orRFCandRF2(On)                        |                 | 100 MHz to 3 GHz                                                                |       |   1.4 |    1.7 | dB     |
-|                                                        |                 | 100 MHz to 6 GHz                                                                |       |   1.5 |    1.8 | dB     |
-|                                                        |                 | 100 MHz to 9 GHz                                                                |       |   2.0 |    2.3 | dB     |
-|                                                        |                 | 100 MHz to 12 GHz                                                               |       |   2.5 |    3.1 | dB     |
-| RETURN LOSS                                            |                 |                                                                                 |       |       |        |        |
-| BetweenRFCandRF1orRFCandRF2(On)                        |                 | 100 MHz to 6 GHz                                                                |       |    18 |        | dB     |
-|                                                        |                 | 100 MHz to 9 GHz                                                                |       |    14 |        | dB     |
-|                                                        |                 | 100 MHz to 12 GHz                                                               |       |    12 |        | dB     |
-| RF1 or RF2 (Off)                                       |                 | 100 MHz to 12 GHz                                                               |       |    14 |        | dB     |
-| ISOLATION                                              |                 |                                                                                 |       |       |        |        |
-| BetweenRFCandRF1orRCFandRF2(Off)                       |                 | 100 MHz to 3 GHz                                                                |    52 |    57 |        | dB     |
-|                                                        |                 | 100 MHz to 6 GHz                                                                |    45 |    50 |        | dB     |
-|                                                        |                 | 100 MHz to 9 GHz                                                                |    42 |    47 |        | dB     |
-|                                                        |                 | 100 MHz to 12 GHz                                                               |    40 |    45 |        | dB     |
-| SWITCHING CHARACTERISTICS                              |                 |                                                                                 |       |       |        |        |
-| Rise Time and Fall Time                                | t RISE , t FALL | 10% to 90% of RF output                                                         |       |     6 |        | ns     |
-| OnTime and OffTime                                     | t ON , t OFF    | 50% of triggeredV CTRL to 90% of RF output                                      |       |    25 |        | ns     |
-| INPUT LINEARITY 1                                      |                 | 500 MHz to 12 GHz                                                               |       |       |        |        |
-| Input Compression                                      |                 |                                                                                 |       |       |        |        |
-| 0.1 dB                                                 | P0.1dB          | V CTRL = -3V                                                                    |       |    22 |        | dBm    |
-|                                                        |                 | V CTRL = -5V                                                                    |       |    28 |        | dBm    |
-| 1 dB                                                   | P1dB            | V CTRL = -3V                                                                    |       |    26 |        | dBm    |
-|                                                        |                 | V CTRL = -5V                                                                    |       |    30 |        | dBm    |
-| Intermodulation Distortion Input Third-Order Intercept | IIP3            | V CTRL = -3V to -7V, two tone input power = 10 dBmeach tone, Δfrequency = 1 MHz |       |    48 |        | dBm    |
-| DIGITAL CONTROL INPUTS                                 |                 | A and B pins                                                                    |       |       |        |        |
-| Voltage                                                |                 |                                                                                 |       |       |        |        |
-| Low                                                    | V INL           |                                                                                 |  -0.2 |       |      0 | V      |
-| High                                                   | V INH           |                                                                                 |    -7 |       |     -3 | V      |
-| Current                                                |                 |                                                                                 |       |       |        |        |
-| Low                                                    | I INL           |                                                                                 |       |   0.2 |        | µA     |
-| High                                                   | I INH           |                                                                                 |       |    20 |        | µA     |
-| RECOMMENDED OPERATING CONDITIONS                       |                 |                                                                                 |       |       |        |        |
-| RF Input Power                                         | P IN            | V CTRL = -5 V, frequency = 500 MHz to 12 GHz, T C = 85°C                        |       |       |        |        |
-| Insertion Loss Path                                    |                 | RF signal is applied to RFC or through connected RF1 or RF2                     |       |    30 |        | dBm    |
-| Terminated Path                                        |                 | RF signal is applied to the terminated RF1 or RF2                               |       |       |     23 | dBm    |
-| Hot Switching                                          |                 | RF signal is present at RFC while switching                                     |       |       |     27 | dBm    |
-| T C                                                    |                 |                                                                                 |   -40 |       |    +85 | °C     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  |  | 100 |  | 12,000 | MHz |
+| INSERTION LOSS |  |  |  |  |  |  |
+| BetweenRFCandRF1orRFCandRF2(On) |  | 100 MHz to 3 GHz |  | 1.4 | 1.7 | dB |
+|  |  | 100 MHz to 6 GHz |  | 1.5 | 1.8 | dB |
+|  |  | 100 MHz to 9 GHz |  | 2.0 | 2.3 | dB |
+|  |  | 100 MHz to 12 GHz |  | 2.5 | 3.1 | dB |
+| RETURN LOSS |  |  |  |  |  |  |
+| BetweenRFCandRF1orRFCandRF2(On) |  | 100 MHz to 6 GHz |  | 18 |  | dB |
+|  |  | 100 MHz to 9 GHz |  | 14 |  | dB |
+|  |  | 100 MHz to 12 GHz |  | 12 |  | dB |
+| RF1 or RF2 (Off) |  | 100 MHz to 12 GHz |  | 14 |  | dB |
+| ISOLATION |  |  |  |  |  |  |
+| BetweenRFCandRF1orRCFandRF2(Off) |  | 100 MHz to 3 GHz | 52 | 57 |  | dB |
+|  |  | 100 MHz to 6 GHz | 45 | 50 |  | dB |
+|  |  | 100 MHz to 9 GHz | 42 | 47 |  | dB |
+|  |  | 100 MHz to 12 GHz | 40 | 45 |  | dB |
+| SWITCHING CHARACTERISTICS |  |  |  |  |  |  |
+| Rise Time and Fall Time | t RISE , t FALL | 10% to 90% of RF output |  | 6 |  | ns |
+| OnTime and OffTime | t ON , t OFF | 50% of triggeredV CTRL to 90% of RF output |  | 25 |  | ns |
+| INPUT LINEARITY 1 |  | 500 MHz to 12 GHz |  |  |  |  |
+| Input Compression |  |  |  |  |  |  |
+| 0.1 dB | P0.1dB | V CTRL = -3V |  | 22 |  | dBm |
+|  |  | V CTRL = -5V |  | 28 |  | dBm |
+| 1 dB | P1dB | V CTRL = -3V |  | 26 |  | dBm |
+|  |  | V CTRL = -5V |  | 30 |  | dBm |
+| Intermodulation Distortion Input Third-Order Intercept | IIP3 | V CTRL = -3V to -7V, two tone input power = 10 dBmeach tone, Δfrequency = 1 MHz |  | 48 |  | dBm |
+| DIGITAL CONTROL INPUTS |  | A and B pins |  |  |  |  |
+| Voltage |  |  |  |  |  |  |
+| Low | V INL |  | -0.2 |  | 0 | V |
+| High | V INH |  | -7 |  | -3 | V |
+| Current |  |  |  |  |  |  |
+| Low | I INL |  |  | 0.2 |  | µA |
+| High | I INH |  |  | 20 |  | µA |
+| RECOMMENDED OPERATING CONDITIONS |  |  |  |  |  |  |
+| RF Input Power | P IN | V CTRL = -5 V, frequency = 500 MHz to 12 GHz, T C = 85°C |  |  |  |  |
+| Insertion Loss Path |  | RF signal is applied to RFC or through connected RF1 or RF2 |  | 30 |  | dBm |
+| Terminated Path |  | RF signal is applied to the terminated RF1 or RF2 |  |  | 23 | dBm |
+| Hot Switching |  | RF signal is present at RFC while switching |  |  | 27 | dBm |
+| T C |  |  | -40 |  | +85 | °C |
 
 <!-- image -->
 
@@ -118,16 +118,16 @@ Digital control input voltage (VCTRL) = 0 V or -7 V to -3 V , and TC = 25°C in 
 
 Table 2.
 
-| Parameter                                                                                 | Rating          |
-|-------------------------------------------------------------------------------------------|-----------------|
-| V CTRL                                                                                    | -7.5V to +1V    |
-| RF Input Power 1 (V CTRL = -5 V, frequency= 500MHzto12GHzatT C =85°C) Insertion Loss Path | 30.9 dBm        |
-| Terminated Path                                                                           | 23.7 dBm        |
-| Hot Switching                                                                             | 27.5 dBm        |
-| Temperature                                                                               |                 |
-| Junction, T J                                                                             | 150°C           |
-| Storage Range                                                                             | -65°C to +150°C |
-| Reflow                                                                                    | 260°C           |
+| Parameter | Rating |
+| - | - |
+| V CTRL | -7.5V to +1V |
+| RF Input Power 1 (V CTRL = -5 V, frequency= 500MHzto12GHzatT C =85°C) Insertion Loss Path | 30.9 dBm |
+| Terminated Path | 23.7 dBm |
+| Hot Switching | 27.5 dBm |
+| Temperature |  |
+| Junction, T J | 150°C |
+| Storage Range | -65°C to +150°C |
+| Reflow | 260°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -139,11 +139,11 @@ Thermal resistance is directly linked to printed circuit board (PCB) design and 
 
 Table 3. Thermal Resistance
 
-| PackageType     |   θ JC 1 | Unit   |
-|-----------------|----------|--------|
-| CP-24-16        |          |        |
-| Through Path    |     88.5 | °C/W   |
-| Terminated Path |      277 | °C/W   |
+| PackageType | θ JC 1 | Unit |
+| - | - | - |
+| CP-24-16 |  |  |
+| Through Path | 88.5 | °C/W |
+| Terminated Path | 277 | °C/W |
 
 ## POWER DERATING CURVE
 
@@ -161,9 +161,9 @@ Human body model (HBM) per ANSI/ESDA/JEDEC JS-001.
 
 ## Table 4. HMC232A, 24-Lead LFCSP
 
-| ESD Model   |   WithstandThreshold (V) | Class   |
-|-------------|--------------------------|---------|
-| HBM         |                      250 | 1A      |
+| ESD Model | WithstandThreshold (V) | Class |
+| - | - | - |
+| HBM | 250 | 1A |
 
 ## ESD CAUTION
 
@@ -175,16 +175,16 @@ Human body model (HBM) per ANSI/ESDA/JEDEC JS-001.
 
 Table 5. Pin Function Descriptions
 
-| Pin No.                            | Mnemonic   | Description                                                                                                                                                |
-|------------------------------------|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 2, 6, 7, 11 to 14, 17 to 20, 24 | NIC        | Not Internally Connected. However, all data shown herein was measured with the NIC pins connected to RF or DC ground externally.                           |
-| 3, 5, 8, 10, 21, 23                | GND        | Ground. The GNDpins must be connected to the RF and dc ground of the PCB. See Figure 4 for the interface schematic.                                        |
-| 4                                  | RFC        | RF CommonPort.The RFC pin is dc-coupled and matched to 50 Ω. A dc blocking capacitor is required on the RFC pin. See Figure 5 for the interface schematic. |
-| 9                                  | RF1        | RF Port 1.The RF1 pin is dc-coupled and matched to 50 Ω. A dc blocking capacitor is required on the RF1 pin. See Figure 5 for the interface schematic.     |
-| 15                                 | B          | Logic Control Input B. See Figure 6 for the control input interface schematic. See Table 6 for the truth table.                                            |
-| 16                                 | A          | Logic Control Input A. See Figure 6 for the control input interface schematic. See Table 6 for the truth table.                                            |
-| 22                                 | RF2        | RF Port 2.The RF2 pin is dc-coupled and matched to 50 Ω. A dc blocking capacitor is required on the RF2 pin. See Figure 5 for the interface schematic.     |
-|                                    | EPAD       | ExposedPad.TheexposedpadmustbeconnectedtotheRFanddcgroundofthePCB.                                                                                         |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1, 2, 6, 7, 11 to 14, 17 to 20, 24 | NIC | Not Internally Connected. However, all data shown herein was measured with the NIC pins connected to RF or DC ground externally. |
+| 3, 5, 8, 10, 21, 23 | GND | Ground. The GNDpins must be connected to the RF and dc ground of the PCB. See Figure 4 for the interface schematic. |
+| 4 | RFC | RF CommonPort.The RFC pin is dc-coupled and matched to 50 Ω. A dc blocking capacitor is required on the RFC pin. See Figure 5 for the interface schematic. |
+| 9 | RF1 | RF Port 1.The RF1 pin is dc-coupled and matched to 50 Ω. A dc blocking capacitor is required on the RF1 pin. See Figure 5 for the interface schematic. |
+| 15 | B | Logic Control Input B. See Figure 6 for the control input interface schematic. See Table 6 for the truth table. |
+| 16 | A | Logic Control Input A. See Figure 6 for the control input interface schematic. See Table 6 for the truth table. |
+| 22 | RF2 | RF Port 2.The RF2 pin is dc-coupled and matched to 50 Ω. A dc blocking capacitor is required on the RF2 pin. See Figure 5 for the interface schematic. |
+|  | EPAD | ExposedPad.TheexposedpadmustbeconnectedtotheRFanddcgroundofthePCB. |
 
 ## INTERFACE SCHEMATICS
 
@@ -289,13 +289,13 @@ The HMC232A is bidirectional, therefore, an RF input signal (RFIN) can be applie
 
 Table 6. Control Voltage Truth Table
 
-| Digital Control Inputs   | Digital Control Inputs   | RF Paths            | RF Paths            |
-|--------------------------|--------------------------|---------------------|---------------------|
-| A                        | B                        | RF1 to RFC          | RF2 to RFC          |
-| High                     | Low                      | Insertion loss (on) | Isolation (off)     |
-| Low                      | High                     | Isolation (off)     | Insertion loss (on) |
-| Low                      | Low                      | Undefined           | Undefined           |
-| High                     | High                     | Undefined           | Undefined           |
+| Digital Control Inputs | Digital Control Inputs | RF Paths | RF Paths |
+| - | - | - | - |
+| A | B | RF1 to RFC | RF2 to RFC |
+| High | Low | Insertion loss (on) | Isolation (off) |
+| Low | High | Isolation (off) | Insertion loss (on) |
+| Low | Low | Undefined | Undefined |
+| High | High | Undefined | Undefined |
 
 <!-- image -->
 
@@ -357,13 +357,13 @@ Figure 22. Typical Application Circuit
 
 ## Table 7. Evaluation Board Bill of Materials
 
-| Component   | Description                                                                |
-|-------------|----------------------------------------------------------------------------|
-| J1 to J3    | SMA connectors                                                             |
-| J4 to J6    | DC pins                                                                    |
-| C1, C2      | 100 pF capacitors, 0603 package                                            |
-| U1          | GaAs, SPDT switch, nonreflective, 100 MHz to 12 GHz, HMC232A               |
-| PCB         | Evaluation PCB, Analog Devices, 107602, circuit board material Rogers 4350 |
+| Component | Description |
+| - | - |
+| J1 to J3 | SMA connectors |
+| J4 to J6 | DC pins |
+| C1, C2 | 100 pF capacitors, 0603 package |
+| U1 | GaAs, SPDT switch, nonreflective, 100 MHz to 12 GHz, HMC232A |
+| PCB | Evaluation PCB, Analog Devices, 107602, circuit board material Rogers 4350 |
 
 <!-- image -->
 
@@ -379,11 +379,11 @@ Figure 23. 24-Lead Lead Frame Chip Scale Package [LFCSP] 4 mm × 4 mm Body and 0
 
 ## ORDERING GUIDE
 
-| Model 1       | Temperature Range   | Package Description                           | Package Option   |
-|---------------|---------------------|-----------------------------------------------|------------------|
-| HMC232ALP4E   | -40°C to +85°C      | 24-Lead Lead Frame Chip Scale Package [LFCSP] | CP-24-16         |
-| HMC232ALP4ETR | -40°C to +85°C      | 24-Lead Lead Frame Chip Scale Package [LFCSP] | CP-24-16         |
-| EV1HMC232ALP4 |                     | Evaluation Board                              |                  |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC232ALP4E | -40°C to +85°C | 24-Lead Lead Frame Chip Scale Package [LFCSP] | CP-24-16 |
+| HMC232ALP4ETR | -40°C to +85°C | 24-Lead Lead Frame Chip Scale Package [LFCSP] | CP-24-16 |
+| EV1HMC232ALP4 |  | Evaluation Board |  |
 
 <!-- image -->
 

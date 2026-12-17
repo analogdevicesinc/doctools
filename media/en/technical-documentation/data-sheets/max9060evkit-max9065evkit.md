@@ -11,14 +11,14 @@ The MAX9060-MAX9065 EV kits are configured to evaluate both the 4-bump UCSP™ (
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 0.1µF ±10%, 25V X7R, ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
-| JU1           |     1 | 3-pin header                                                                            |
-| R1, R2        |     2 | 100k ±5% resistors* (0603)                                                              |
-| U1            |     1 | See the EV Kit-Specific Component List                                                  |
-| U2            |     0 | Not installed, single comparators (5 SOT23) Maxim MAX9060-MAX9065                       |
-| -             |     1 | PCB: MAX9060/1/2/3/4/5 Evaluation Kit+                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF ±10%, 25V X7R, ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| JU1 | 1 | 3-pin header |
+| R1, R2 | 2 | 100k ±5% resistors* (0603) |
+| U1 | 1 | See the EV Kit-Specific Component List |
+| U2 | 0 | Not installed, single comparators (5 SOT23) Maxim MAX9060-MAX9065 |
+| - | 1 | PCB: MAX9060/1/2/3/4/5 Evaluation Kit+ |
 
 UCSP is a trademark of Maxim Integrated Products, Inc.
 
@@ -35,8 +35,8 @@ Features
 
 ## Ordering Information
 
-| PART TYPE             |
-|-----------------------|
+| PART TYPE |
+| - |
 | MAX9060EVKIT + EV Kit |
 | MAX9061EVKIT + EV Kit |
 | MAX9062EVKIT + EV Kit |
@@ -48,21 +48,21 @@ Features
 
 ## EV Kit-Specific Component List
 
-| PART          | DESIGNATION   | DESCRIPTION                                                                                            |
-|---------------|---------------|--------------------------------------------------------------------------------------------------------|
-| MAX9060EVKIT+ | U1            | External reference, noninverting single comparator (4 UCSP) Maxim MAX9060EBS+ (Top Mark: AFX)          |
-| MAX9061EVKIT+ | U1            | External reference, inverting single comparator (4 UCSP) Maxim MAX9061EBS+ (Top Mark: AFY)             |
-| MAX9062EVKIT+ | U1            | Internal reference, noninverting single comparator (4 UCSP) Maxim MAX9062EBS+ (Top Mark: AFZ)          |
-| MAX9063EVKIT+ | U1            | Internal reference, inverting single comparator (4 UCSP) Maxim MAX9063EBS+ (Top Mark: AGA)             |
-| MAX9064EVKIT+ | U1            | Internal reference push-pull noninverting single comparator (4 UCSP) Maxim MAX9064EBS+ (Top Mark: AGB) |
-| MAX9065EVKIT+ | U1            | Single window comparator (4 UCSP) Maxim MAX9065EBS+ (Top Mark: AGC)                                    |
+| PART | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX9060EVKIT+ | U1 | External reference, noninverting single comparator (4 UCSP) Maxim MAX9060EBS+ (Top Mark: AFX) |
+| MAX9061EVKIT+ | U1 | External reference, inverting single comparator (4 UCSP) Maxim MAX9061EBS+ (Top Mark: AFY) |
+| MAX9062EVKIT+ | U1 | Internal reference, noninverting single comparator (4 UCSP) Maxim MAX9062EBS+ (Top Mark: AFZ) |
+| MAX9063EVKIT+ | U1 | Internal reference, inverting single comparator (4 UCSP) Maxim MAX9063EBS+ (Top Mark: AGA) |
+| MAX9064EVKIT+ | U1 | Internal reference push-pull noninverting single comparator (4 UCSP) Maxim MAX9064EBS+ (Top Mark: AGB) |
+| MAX9065EVKIT+ | U1 | Single window comparator (4 UCSP) Maxim MAX9065EBS+ (Top Mark: AGC) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9060, MAX9061, MAX9062, MAX9063, MAX9064, or MAX9065 when contacting these component suppliers.
 
@@ -92,10 +92,10 @@ The MAX9060-MAX9065 EV kits can evaluate both 4bump UCSP (U1) and 5-pin SOT23 (U
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT POSITION   | VCC/REF PAD                            |
-|------------------|----------------------------------------|
-| 1-2*             | Powers U1 (UCSP) sub circuit           |
-| 2-3              | Powers optional U2 (SOT23) sub circuit |
+| SHUNT POSITION | VCC/REF PAD |
+| - | - |
+| 1-2* | Powers U1 (UCSP) sub circuit |
+| 2-3 | Powers optional U2 (SOT23) sub circuit |
 
 ## Procedure
 

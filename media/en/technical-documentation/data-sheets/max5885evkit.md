@@ -7,21 +7,21 @@ The MAX5885 EV kit can also be used to evaluate the MAX5884 (14 bit) and the MAX
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX5885EVKIT | 0°C to +70°C | 48 QFN-EP*   |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5885EVKIT | 0°C to +70°C | 48 QFN-EP* |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                   |
-|--------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1                 |     0 | Not installed, ceramic capacitor (0603)                                                       |
-| C2-C13             |    12 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or Taiyo Yuden LMK105BJ104KV |
-| C14, C17, C20, C25 |     4 | 47µF ±10%, 6.3V tantalum capacitors (B) AVX TAJB476K006R or Kemet T494B476K006AS              |
-| C15, C18, C21, C26 |     4 | 10µF ±10%, 10V tantalum capacitors (A) AVX TAJA106K010R or Kemet T494A106K010AS               |
-| C16, C19, C22, C27 |     4 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K                                |
-| C23, C24           |     0 | Not installed, ceramic capacitor (0805)                                                       |
-| CLK, OUT           |     2 | SMA PC-mount vertical connectors                                                              |
-| IOUTP, IOUTN       |     2 | Scope probe jacks                                                                             |
-| J1                 |     1 | 2 x 20 pin surface-mount header Samtec TSM-120-02-S-MT                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, ceramic capacitor (0603) |
+| C2-C13 | 12 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or Taiyo Yuden LMK105BJ104KV |
+| C14, C17, C20, C25 | 4 | 47µF ±10%, 6.3V tantalum capacitors (B) AVX TAJB476K006R or Kemet T494B476K006AS |
+| C15, C18, C21, C26 | 4 | 10µF ±10%, 10V tantalum capacitors (A) AVX TAJA106K010R or Kemet T494A106K010AS |
+| C16, C19, C22, C27 | 4 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C23, C24 | 0 | Not installed, ceramic capacitor (0805) |
+| CLK, OUT | 2 | SMA PC-mount vertical connectors |
+| IOUTP, IOUTN | 2 | Scope probe jacks |
+| J1 | 1 | 2 x 20 pin surface-mount header Samtec TSM-120-02-S-MT |
 
 <!-- image -->
 
@@ -40,26 +40,26 @@ The MAX5885 EV kit can also be used to evaluate the MAX5884 (14 bit) and the MAX
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| JU1           |     1 | 3-pin header                                           |
-| JU2-JU5       |     4 | 2-pin headers                                          |
-| L1-L4         |     4 | Chip bead core inductors Panasonic EXC-CL-4532U1       |
-| R1, R2        |     2 | 49.9 Ω ±0.1% resistors (0603) IRC PFC-W0603R-03-49R9-B |
-| R3            |     1 | 100 Ω ±1% resistor (0603)                              |
-| R4, R5, R6    |     0 | Not installed, resistors (0603)                        |
-| R7            |     1 | 2k Ω ±1% resistor (0603)                               |
-| R8-R26        |    19 | 0 Ω ±5% resistors (0402)                               |
-| R27, R28      |     2 | 24.9 Ω ±1% resistors (0402)                            |
-| R29-R45       |     0 | Not installed, resistors (0402)                        |
-| T1, T3        |     2 | Transformers Mini-Circuits ADTL1-12                    |
-| T2            |     1 | Transformer Coilcraft TTWB3010-1                       |
-| TP1-TP4       |     4 | PC test points, black                                  |
-| TP5           |     1 | PC test point, red                                     |
-| U1            |     1 | MAX5885EGM (48-pin QFN-EP)                             |
-| U2            |     1 | 1.25V voltage reference (8-pin SO) Maxim MAX6161AESA   |
-| None          |     5 | Shunts (JU1-JU5)                                       |
-| None          |     1 | MAX5885 PC board                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| JU2-JU5 | 4 | 2-pin headers |
+| L1-L4 | 4 | Chip bead core inductors Panasonic EXC-CL-4532U1 |
+| R1, R2 | 2 | 49.9 Ω ±0.1% resistors (0603) IRC PFC-W0603R-03-49R9-B |
+| R3 | 1 | 100 Ω ±1% resistor (0603) |
+| R4, R5, R6 | 0 | Not installed, resistors (0603) |
+| R7 | 1 | 2k Ω ±1% resistor (0603) |
+| R8-R26 | 19 | 0 Ω ±5% resistors (0402) |
+| R27, R28 | 2 | 24.9 Ω ±1% resistors (0402) |
+| R29-R45 | 0 | Not installed, resistors (0402) |
+| T1, T3 | 2 | Transformers Mini-Circuits ADTL1-12 |
+| T2 | 1 | Transformer Coilcraft TTWB3010-1 |
+| TP1-TP4 | 4 | PC test points, black |
+| TP5 | 1 | PC test point, red |
+| U1 | 1 | MAX5885EGM (48-pin QFN-EP) |
+| U2 | 1 | 1.25V voltage reference (8-pin SO) Maxim MAX6161AESA |
+| None | 5 | Shunts (JU1-JU5) |
+| None | 1 | MAX5885 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -73,17 +73,17 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE         | FAX          | WEBSITE               |
-|---------------|---------------|--------------|-----------------------|
-| AVX           | 843-946-0238  | 843-626-3123 | www.avxcorp.com       |
-| Coilcraft     | 847-639-6400  | 847-639-1469 | www.coilcraft.com     |
-| IRC           | 361-992-7900  | 361-992-3377 | www.irctt.com         |
-| Kemet         | 864-963-6300  | 864-963-6322 | www.kemet.com         |
-| Mini-Circuits | 718-934-4500  | 718-934-7092 | www.minicircuits.com  |
-| Panasonic     | 714-373-7366  | 714-737-7323 | www.panasonic.com     |
-| Samtec        | 800-726-8329  | 812-948-5047 | www.samtec.com        |
-| Taiyo Yuden   | 800-348-2496  | 847-925-0899 | www.t-yuden.com       |
-| TDK           | 847- 803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Mini-Circuits | 718-934-4500 | 718-934-7092 | www.minicircuits.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Samtec | 800-726-8329 | 812-948-5047 | www.samtec.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847- 803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX5885 when contacting these component suppliers.
 
@@ -160,11 +160,11 @@ The MAX5885 requires an external resistor to set the full-scale output current. 
 
 Table 1. Reference Voltage Selection
 
-| JU4 AND JU5 SHUNT POSITIONS   | VOLTAGE REFERENCE MODE                                             |
-|-------------------------------|--------------------------------------------------------------------|
-| Installed                     | External 1.25V reference (U2) connected to MAX5885 REFIO pin       |
-| Not installed                 | MAX5885 internal 1.2V bandgap reference                            |
-| Not installed                 | User-supplied voltage reference at the V_REF pad (0.125V to 1.25V) |
+| JU4 AND JU5 SHUNT POSITIONS | VOLTAGE REFERENCE MODE |
+| - | - |
+| Installed | External 1.25V reference (U2) connected to MAX5885 REFIO pin |
+| Not installed | MAX5885 internal 1.2V bandgap reference |
+| Not installed | User-supplied voltage reference at the V_REF pad (0.125V to 1.25V) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -188,17 +188,17 @@ The MAX5885 provides an XOR input pin that may be used to troubleshoot possible 
 
 ## Table 2. Jumper JU1 (Power-Down)
 
-| SHUNT LOCATIONS   | MAX5885 FUNCTION   |
-|-------------------|--------------------|
-| 1 and 2           | Power-down mode    |
-| 2 and 3           | Normal operation   |
+| SHUNT LOCATIONS | MAX5885 FUNCTION |
+| - | - |
+| 1 and 2 | Power-down mode |
+| 2 and 3 | Normal operation |
 
 ## Table 3. Segment Shuffling Mode (Jumper JU2)
 
-| SHUNT LOCATION   | SEL0 PIN (JU2)                                    | SEGMENT- SHUFFLING MODE   |
-|------------------|---------------------------------------------------|---------------------------|
-| Installed        | Connected to D_VDD                                | Enabled                   |
-| Not installed    | Connected to DGND with internal pulldown resistor | Disabled                  |
+| SHUNT LOCATION | SEL0 PIN (JU2) | SEGMENT- SHUFFLING MODE |
+| - | - | - |
+| Installed | Connected to D_VDD | Enabled |
+| Not installed | Connected to DGND with internal pulldown resistor | Disabled |
 
 ## Evaluating the MAX5884 or MAX5883
 

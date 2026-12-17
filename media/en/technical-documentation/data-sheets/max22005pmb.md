@@ -51,8 +51,8 @@ One  Analog  Way,  Wilmington,  MA  01887  U.S.A.    |      Tel:  781.329.4700  
 
 ## MAX22005PMB# EV Kit Files
 
-| FILE                     | DESCRIPTION                                            |
-|--------------------------|--------------------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | Munich GUISetupV2.25.exe | Munich GUI software for use with the USB2PMB2# adapter |
 
 Evaluates: MAX22005
@@ -171,12 +171,12 @@ The MAX22005PMB# groups the MAX22005's 12 analog inputs into four sets of three 
 
 ## Table 1. Supply Voltages
 
-| SUPPLY   | VOLTAGE    |
-|----------|------------|
-| DVDD     | 3.3V ±0.1V |
-| AVDD     | 3.3V ±0.1V |
-| HVDD     | +15V ±0.5V |
-| HVSS     | -15V ±0.5V |
+| SUPPLY | VOLTAGE |
+| - | - |
+| DVDD | 3.3V ±0.1V |
+| AVDD | 3.3V ±0.1V |
+| HVDD | +15V ±0.5V |
+| HVSS | -15V ±0.5V |
 
 ## MAX22005PMB#
 
@@ -186,30 +186,30 @@ The Munich GUI provides an intuitive way to easily ana -lyze  four  single-ended
 
 ## Table 2. Input Pin Names
 
-| J2 AND J3 CONNECTOR - PIN   | PIN NAME   | IC PIN   |   TRIPLET |
-|-----------------------------|------------|----------|-----------|
-| J2 - 1                      | 1 (CH1)    | AI1      |         1 |
-| J2 - 2                      | 2          | AI3      |         1 |
-| J2 - 3                      | 3          | GND      |         1 |
-| J2 - 4                      | 4 (CH2)    | AI4      |         2 |
-| J2 - 5                      | 5          | AI6      |         2 |
-| J2 - 6                      | 6          | GND      |         2 |
-| J3 - 1                      | 7 (CH3)    | AI7      |         3 |
-| J3 - 2                      | 8          | AI9      |         3 |
-| J3 - 3                      | 9          | GND      |         3 |
-| J3 - 4                      | 10 (CH4)   | AI10     |         4 |
-| J3 - 5                      | 11         | AI12     |         4 |
-| J3 - 6                      | 12         | GND      |         4 |
+| J2 AND J3 CONNECTOR - PIN | PIN NAME | IC PIN | TRIPLET |
+| - | - | - | - |
+| J2 - 1 | 1 (CH1) | AI1 | 1 |
+| J2 - 2 | 2 | AI3 | 1 |
+| J2 - 3 | 3 | GND | 1 |
+| J2 - 4 | 4 (CH2) | AI4 | 2 |
+| J2 - 5 | 5 | AI6 | 2 |
+| J2 - 6 | 6 | GND | 2 |
+| J3 - 1 | 7 (CH3) | AI7 | 3 |
+| J3 - 2 | 8 | AI9 | 3 |
+| J3 - 3 | 9 | GND | 3 |
+| J3 - 4 | 10 (CH4) | AI10 | 4 |
+| J3 - 5 | 11 | AI12 | 4 |
+| J3 - 6 | 12 | GND | 4 |
 
 ## Table 3. LED Description
 
-| LED   | ON                             | OFF                         |
-|-------|--------------------------------|-----------------------------|
-| DS1   | DVDD Connected                 | DVDD Disconnected           |
-| DS2   | SW0 Closed (CH 1 Current Mode) | SW0 Open (CH1 Voltage Mode) |
-| DS3   | SW1 Closed (CH 2 Current Mode) | SW1 Open (CH2 Voltage Mode) |
-| DS4   | SW2 Closed (CH 3 Current Mode) | SW2 Open (CH3 Voltage Mode) |
-| DS5   | SW3 Closed (CH 4 Current Mode) | SW3 Open (CH4 Voltage Mode) |
+| LED | ON | OFF |
+| - | - | - |
+| DS1 | DVDD Connected | DVDD Disconnected |
+| DS2 | SW0 Closed (CH 1 Current Mode) | SW0 Open (CH1 Voltage Mode) |
+| DS3 | SW1 Closed (CH 2 Current Mode) | SW1 Open (CH2 Voltage Mode) |
+| DS4 | SW2 Closed (CH 3 Current Mode) | SW2 Open (CH3 Voltage Mode) |
+| DS5 | SW3 Closed (CH 4 Current Mode) | SW3 Open (CH4 Voltage Mode) |
 
 ## Evaluates: MAX22005
 
@@ -241,48 +241,48 @@ Figure 10. MAX22005PMB# GUI Software
 
 ## Ordering Information
 
-| PART          | TYPE              |
-|---------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX22005PMB## | Peripheral Module |
 
 ## MAX22005PMB# Bill of Materials
 
-|   ITEM | REF_DES                    |   QTY | MFG PART #                                                                                                      | MANUFACTURER                                        | VALUE             | DESCRIPTION                                                                                           | COMMENTS   |
-|--------|----------------------------|-------|-----------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|-------------------|-------------------------------------------------------------------------------------------------------|------------|
-|      1 | C1, C2                     |     2 | C0805X5R6R3-106MNE; C2012X5R0J106M125AB; JMK212BJ106MG                                                          | VENKEL LTD;TDK;TAIYO YUDEN                          | 10UF              | CAP; SMT (0805); 10UF; 20%; 6.3V; X5R; CERAMIC                                                        |            |
-|      2 | C3, C6, C15-C18, C22, C42  |     8 | C0603C105K4RAC;C1608X7R1C105K080AC; EMK107B7105KA;CGA3E1X7R1C105K080AC; 0603YC105KAT2A                          | KEMET;MURATA;TDK;TAIYO YUDEN;TDK;AVX                | 1UF               | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC                                                          |            |
-|      3 | C4, C7, C10, C11, C19, C20 |     6 | C0402C101J5GAC;NMC0402NPO101J; CC0402JRNPO9BN101;GRM1555C1H101JA01; C1005C0G1H101J050BA                         | KEMET;NIC COMPONENTS CORP.;YAGEO PHICOMP;MURATA;TDK | 100PF             | CAP; SMT (0402); 100PF; 5%; 50V; C0G; CERAMIC                                                         |            |
-|      4 | C5, C8, C12, C13, C21, C27 |     6 | 08053C225KAT2A;TMK212B7225KG; GRM21BR71E225KA73;GRT21BR71E225KE13                                               | AVX;TAIYO YUDEN;MURATA;MURATA                       | 2.2UF             | CAP; SMT (0805); 2.2UF; 10%; 25V; X7R; CERAMIC                                                        |            |
-|      5 | C9                         |     1 | CGA2B3X7R0J224M050BB                                                                                            | TDK                                                 | 0.22UF            | CAP; SMT (0402); 0.22UF; 20%; 6.3V; X7R; CERAMIC                                                      |            |
-|      6 | C14                        |     1 | GRM21BR71A475KA73; LMK212B7475KG-T; C2012X7R1A475K125AC                                                         | MURATA;TAIYO YUDEN;TDK                              | 4.7UF             | CAP; SMT (0805); 4.7UF; 10%; 10V; X7R; CERAMIC                                                        |            |
-|      7 | C23, C25                   |     2 | CC0603KRX7R0BB104;GRM188R72A104KA35; HMK107B7104KA;06031C104KAT2A; GRM188R72A104K                               | YAGEO;MURATA;TAIYO YUDEN;AVX;MURATA                 | 0.1UF             | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                                                       |            |
-|      8 | C24                        |     1 | C0603C224K3RAC;GMC10X7R224K25; GRM188R71E224KA88;C1608X7R1E224K080AC                                            | KEMET;MURATA;MURATA;TDK                             | 0.22UF            | CAP; SMT (0603); 0.22UF; 10%; 25V; X7R; CERAMIC                                                       |            |
-|      9 | C26, C28                   |     2 | C1206C105K5RAC;GRM31CR71H105KA61; GRM31MR71H105KA88;GCM31MR71H105KA55; CGA5L3X7R1H105K160AB;C3216X7R1H105K160AE | KEMET;MURATA;MURATA; MURATA;TDK;TDK                 | 1UF               | CAP; SMT (1206); 1UF; 10%; 50V; X7R; CERAMIC                                                          |            |
-|     10 | C29                        |     1 | C0805C151J5GAC                                                                                                  | KEMET                                               | 150PF             | CAP; SMT (0805); 150PF; 5%; 50V; C0G; CERAMIC                                                         |            |
-|     11 | C30-C41                    |    12 | C0402C680K5RAC                                                                                                  | KEMET                                               | 68PF              | CAP; SMT (0402); 68PF; 10%; 50V; X7R; CERAMIC                                                         |            |
-|     12 | D1, D2                     |     2 | MBR0520L                                                                                                        | FAIRCHILD SEMICONDUCTOR                             | MBR0520L          | DIODE, SCHOTTKY, SOD-123, PIV=20V, Vf=0.385V@If=0.5A, If(ave)=0.5A                                    |            |
-|     13 | D3-D6                      |     4 | SMBJ33CA                                                                                                        | LITTLEFUSE                                          | 33V               | DIODE; TVS; SMB (DO-214AA); VRM=33V; IPP=11.3A                                                        |            |
-|     14 | DS1-DS5                    |     5 | SML-P12PT                                                                                                       | ROHM                                                | SML-P12PT         | DIODE; LED; SML-P1 SERIES; ULTRA COMPACT HIGH BRIGHTNESS LED; GREEN; SMT (0402); VF=2.2V; IF=0.02A    |            |
-|     15 | J1                         |     1 | TSW-106-08-S-D-RA                                                                                               | SAMTEC                                              | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS;                                             |            |
-|     16 | J2, J3                     |     2 | 250-206                                                                                                         | WAGO                                                | 250-206           | CONNECTOR; FEMALE; THROUGH HOLE; PCB TERMINAL BLOCK; PUSH-BUTTON; RIGHT ANGLE; 6PIN ;                 |            |
-|     17 | L1, L4, L5                 |     3 | LQH2HPZ220MJR                                                                                                   | MURATA                                              | 22UH              | INDUCTOR; SMT (1008); MAGNETICALLY SHIELDED; 22UH; TOL=+/-20%; 0.54A                                  |            |
-|     18 | L2, L3                     |     2 | LQH32CN100K33                                                                                                   | MURATA                                              | 10UH              | INDUCTOR; SMT (1210); FERRITE; 10UH; 10%; 0.45A                                                       |            |
-|     19 | R1                         |     1 | ERJ-2GEJ104                                                                                                     | PANASONIC                                           | 100K              | RES; SMT (0402); 100K; 5%; +/-200PPM/DEGC; 0.1000W                                                    |            |
-|     20 | R2-R4                      |     3 | CRCW020110K0FK                                                                                                  | VISHAY DALE                                         | 10K               | RES; SMT (0201); 10K; 1%; +/-100PPM/DEGC; 0.0500W                                                     |            |
-|     21 | R5                         |     1 | HCJ0402ZT0R00                                                                                                   | STACKPOLE ELECTRONICS INC.                          |                   | 0 RES; SMT (0402); 0; JUMPER; JUMPER; 0.1250W                                                         |            |
-|     22 | R6                         |     1 | CRCW0402300KFK                                                                                                  | VISHAY DALE                                         | 300K              | RES; SMT (0402); 300K; 1%; +/-100PPM/DEGK; 0.0630W                                                    |            |
-|     23 | R7                         |     1 | ERJ-2RKF2492                                                                                                    | PANASONIC                                           | 24.9K             | RES; SMT (0402); 24.9K; 1%; +/-100PPM/DEGC; 0.1000W                                                   |            |
-|     24 | R8                         |     1 | ERJ-2RKF6983                                                                                                    | PANASONIC                                           | 698K              | RES; SMT (0402); 698K; 1%; +/-100PPM/DEGC; 0.1000W                                                    |            |
-|     25 | R9                         |     1 | ERJ-2RKF4992                                                                                                    | PANASONIC                                           | 49.9K             | RES; SMT (0402); 49.9K; 1%; +/-100PPM/DEGC; 0.1000W                                                   |            |
-|     26 | R10-R13                    |     4 | ERJ-2RKF10R0                                                                                                    | PANASONIC                                           |                   | 10 RES; SMT (0402); 10; 1%; +/-100PPM/DEGC; 0.1000W                                                   |            |
-|     27 | R14-R16, R23- R25, R30-R35 |    12 | MMA02040C4751F                                                                                                  | VISHAY BEYSCHLAG                                    | 4.75K             | RES; SMT; 4.75K; 1%; +/-50PPM/DEGK; 0.4000W                                                           |            |
-|     28 | R17, R19-R22               |     5 | ERJ-2GEJ152                                                                                                     | PANASONIC                                           | 1.5K              | RES; SMT (0402); 1.5K; 5%; +/-200PPM/DEGC; 0.1000W                                                    |            |
-|     29 | R18                        |     1 | CRCW02011K00FK                                                                                                  | VISHAY DALE                                         | 1K                | RES; SMT (0201); 1K; 1%; +/-100PPM/DEGC; 0.0500W                                                      |            |
-|     30 | R26-R29                    |     4 | RN73C2A49R9BTDF; 1676703-2                                                                                      | TE CONNECTIVITY;TE CONNECTIVITY                     |                   | 49.9 RES; SMT (0805); 49.9; 0.10%; +/-10PPM/DEGC; 0.1000W                                             |            |
-|     31 | U1                         |     1 | MAX8614AETD+                                                                                                    | MAXIM                                               | MAX8614AETD+      | IC; CONV; DUAL-OUTPUT (+ AND -) DC-DC CONVERTER FOR CCD; TDFN14                                       |            |
-|     32 | U2                         |     1 | MAX22005                                                                                                        | MAXIM                                               | MAX22005          | EVKIT PART - IC; RX16; TWELVE-CHANNEL FACTORY- CALIBRATED CONFIGURABLE INDUSTRIAL ANALOG INPUT; QFN48 |            |
-|     33 | U3                         |     1 | MAX14757EUE+                                                                                                    | MAXIM                                               | MAX14757EUE+      | IC; ASW; QUAD NO SPST; +70V ANALOG SWITCH; TSSOP16                                                    |            |
-|     34 | PCB                        |     1 | MAX22005PMB                                                                                                     | MAXIM                                               | PCB               | PCB:MAX22005PMB                                                                                       | -          |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C2 | 2 | C0805X5R6R3-106MNE; C2012X5R0J106M125AB; JMK212BJ106MG | VENKEL LTD;TDK;TAIYO YUDEN | 10UF | CAP; SMT (0805); 10UF; 20%; 6.3V; X5R; CERAMIC |  |
+| 2 | C3, C6, C15-C18, C22, C42 | 8 | C0603C105K4RAC;C1608X7R1C105K080AC; EMK107B7105KA;CGA3E1X7R1C105K080AC; 0603YC105KAT2A | KEMET;MURATA;TDK;TAIYO YUDEN;TDK;AVX | 1UF | CAP; SMT (0603); 1UF; 10%; 16V; X7R; CERAMIC |  |
+| 3 | C4, C7, C10, C11, C19, C20 | 6 | C0402C101J5GAC;NMC0402NPO101J; CC0402JRNPO9BN101;GRM1555C1H101JA01; C1005C0G1H101J050BA | KEMET;NIC COMPONENTS CORP.;YAGEO PHICOMP;MURATA;TDK | 100PF | CAP; SMT (0402); 100PF; 5%; 50V; C0G; CERAMIC |  |
+| 4 | C5, C8, C12, C13, C21, C27 | 6 | 08053C225KAT2A;TMK212B7225KG; GRM21BR71E225KA73;GRT21BR71E225KE13 | AVX;TAIYO YUDEN;MURATA;MURATA | 2.2UF | CAP; SMT (0805); 2.2UF; 10%; 25V; X7R; CERAMIC |  |
+| 5 | C9 | 1 | CGA2B3X7R0J224M050BB | TDK | 0.22UF | CAP; SMT (0402); 0.22UF; 20%; 6.3V; X7R; CERAMIC |  |
+| 6 | C14 | 1 | GRM21BR71A475KA73; LMK212B7475KG-T; C2012X7R1A475K125AC | MURATA;TAIYO YUDEN;TDK | 4.7UF | CAP; SMT (0805); 4.7UF; 10%; 10V; X7R; CERAMIC |  |
+| 7 | C23, C25 | 2 | CC0603KRX7R0BB104;GRM188R72A104KA35; HMK107B7104KA;06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA;TAIYO YUDEN;AVX;MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |  |
+| 8 | C24 | 1 | C0603C224K3RAC;GMC10X7R224K25; GRM188R71E224KA88;C1608X7R1E224K080AC | KEMET;MURATA;MURATA;TDK | 0.22UF | CAP; SMT (0603); 0.22UF; 10%; 25V; X7R; CERAMIC |  |
+| 9 | C26, C28 | 2 | C1206C105K5RAC;GRM31CR71H105KA61; GRM31MR71H105KA88;GCM31MR71H105KA55; CGA5L3X7R1H105K160AB;C3216X7R1H105K160AE | KEMET;MURATA;MURATA; MURATA;TDK;TDK | 1UF | CAP; SMT (1206); 1UF; 10%; 50V; X7R; CERAMIC |  |
+| 10 | C29 | 1 | C0805C151J5GAC | KEMET | 150PF | CAP; SMT (0805); 150PF; 5%; 50V; C0G; CERAMIC |  |
+| 11 | C30-C41 | 12 | C0402C680K5RAC | KEMET | 68PF | CAP; SMT (0402); 68PF; 10%; 50V; X7R; CERAMIC |  |
+| 12 | D1, D2 | 2 | MBR0520L | FAIRCHILD SEMICONDUCTOR | MBR0520L | DIODE, SCHOTTKY, SOD-123, PIV=20V, Vf=0.385V@If=0.5A, If(ave)=0.5A |  |
+| 13 | D3-D6 | 4 | SMBJ33CA | LITTLEFUSE | 33V | DIODE; TVS; SMB (DO-214AA); VRM=33V; IPP=11.3A |  |
+| 14 | DS1-DS5 | 5 | SML-P12PT | ROHM | SML-P12PT | DIODE; LED; SML-P1 SERIES; ULTRA COMPACT HIGH BRIGHTNESS LED; GREEN; SMT (0402); VF=2.2V; IF=0.02A |  |
+| 15 | J1 | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; |  |
+| 16 | J2, J3 | 2 | 250-206 | WAGO | 250-206 | CONNECTOR; FEMALE; THROUGH HOLE; PCB TERMINAL BLOCK; PUSH-BUTTON; RIGHT ANGLE; 6PIN ; |  |
+| 17 | L1, L4, L5 | 3 | LQH2HPZ220MJR | MURATA | 22UH | INDUCTOR; SMT (1008); MAGNETICALLY SHIELDED; 22UH; TOL=+/-20%; 0.54A |  |
+| 18 | L2, L3 | 2 | LQH32CN100K33 | MURATA | 10UH | INDUCTOR; SMT (1210); FERRITE; 10UH; 10%; 0.45A |  |
+| 19 | R1 | 1 | ERJ-2GEJ104 | PANASONIC | 100K | RES; SMT (0402); 100K; 5%; +/-200PPM/DEGC; 0.1000W |  |
+| 20 | R2-R4 | 3 | CRCW020110K0FK | VISHAY DALE | 10K | RES; SMT (0201); 10K; 1%; +/-100PPM/DEGC; 0.0500W |  |
+| 21 | R5 | 1 | HCJ0402ZT0R00 | STACKPOLE ELECTRONICS INC. |  | 0 RES; SMT (0402); 0; JUMPER; JUMPER; 0.1250W |  |
+| 22 | R6 | 1 | CRCW0402300KFK | VISHAY DALE | 300K | RES; SMT (0402); 300K; 1%; +/-100PPM/DEGK; 0.0630W |  |
+| 23 | R7 | 1 | ERJ-2RKF2492 | PANASONIC | 24.9K | RES; SMT (0402); 24.9K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 24 | R8 | 1 | ERJ-2RKF6983 | PANASONIC | 698K | RES; SMT (0402); 698K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 25 | R9 | 1 | ERJ-2RKF4992 | PANASONIC | 49.9K | RES; SMT (0402); 49.9K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 26 | R10-R13 | 4 | ERJ-2RKF10R0 | PANASONIC |  | 10 RES; SMT (0402); 10; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 27 | R14-R16, R23- R25, R30-R35 | 12 | MMA02040C4751F | VISHAY BEYSCHLAG | 4.75K | RES; SMT; 4.75K; 1%; +/-50PPM/DEGK; 0.4000W |  |
+| 28 | R17, R19-R22 | 5 | ERJ-2GEJ152 | PANASONIC | 1.5K | RES; SMT (0402); 1.5K; 5%; +/-200PPM/DEGC; 0.1000W |  |
+| 29 | R18 | 1 | CRCW02011K00FK | VISHAY DALE | 1K | RES; SMT (0201); 1K; 1%; +/-100PPM/DEGC; 0.0500W |  |
+| 30 | R26-R29 | 4 | RN73C2A49R9BTDF; 1676703-2 | TE CONNECTIVITY;TE CONNECTIVITY |  | 49.9 RES; SMT (0805); 49.9; 0.10%; +/-10PPM/DEGC; 0.1000W |  |
+| 31 | U1 | 1 | MAX8614AETD+ | MAXIM | MAX8614AETD+ | IC; CONV; DUAL-OUTPUT (+ AND -) DC-DC CONVERTER FOR CCD; TDFN14 |  |
+| 32 | U2 | 1 | MAX22005 | MAXIM | MAX22005 | EVKIT PART - IC; RX16; TWELVE-CHANNEL FACTORY- CALIBRATED CONFIGURABLE INDUSTRIAL ANALOG INPUT; QFN48 |  |
+| 33 | U3 | 1 | MAX14757EUE+ | MAXIM | MAX14757EUE+ | IC; ASW; QUAD NO SPST; +70V ANALOG SWITCH; TSSOP16 |  |
+| 34 | PCB | 1 | MAX22005PMB | MAXIM | PCB | PCB:MAX22005PMB | - |
 
 Evaluates: MAX22005
 
@@ -338,9 +338,9 @@ MAX22005PMB# PCB Layout-SILK\_BOT
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/22 | Initial release | - |
 
 <!-- image -->
 

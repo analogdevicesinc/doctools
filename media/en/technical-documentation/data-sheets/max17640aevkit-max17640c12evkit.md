@@ -79,20 +79,20 @@ The input capacitors C106 for the MAX17640A, C206 for the  MAX17640B, and C306 f
 
 ## Table 1. EN/UVLO Jumper Description (JU101, JU201, and JU301)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                                                                                                                                                         | OUTPUT                                               |
-|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|
-| Not installed*   | Connected to the center nodes of the respective resistor-dividers (R101 and R102 for 3.3V application circuit; R201 and R202 for 5V application circuit; R301 and R302 for 12V application circuit) | Programmed to startup at desired input-voltage level |
-| 1-2              | Connected to VIN                                                                                                                                                                                    | Enabled                                              |
-| 2-3              | Connected to GND                                                                                                                                                                                    | Disabled                                             |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| Not installed* | Connected to the center nodes of the respective resistor-dividers (R101 and R102 for 3.3V application circuit; R201 and R202 for 5V application circuit; R301 and R302 for 12V application circuit) | Programmed to startup at desired input-voltage level |
+| 1-2 | Connected to VIN | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 * Default position
 
 ## Table 2. MODE Jumper Description (JU102, JU202, and JU302)
 
-| SHUNT POSITION   | EN/UVLO PIN      | OUTPUT                |
-|------------------|------------------|-----------------------|
-| Not installed*   | Unconnected      | PFM mode of operation |
-| 1-2              | Connected to GND | PWM mode of operation |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| Not installed* | Unconnected | PFM mode of operation |
+| 1-2 | Connected to GND | PWM mode of operation |
 
 * Default position
 
@@ -238,13 +238,13 @@ L201 = 22µH, C202 = C204 = 1µF/100V/X7R/1206
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE           |
-|------------------|-------------------|
-| Murata Americas  | www.murata.com    |
-| Panasonic Corp   | www.panasonic.com |
-| Taiyo Yuden      | www.yuden.co.jp   |
-| TDK              | www.tdk.com       |
-| Vishay           | www.vishay.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Panasonic Corp | www.panasonic.com |
+| Taiyo Yuden | www.yuden.co.jp |
+| TDK | www.tdk.com |
+| Vishay | www.vishay.com |
 | Wurth Elektronik | www.we-online.com |
 
 Note: Indicate that you are using the MAX17640 when contacting these component suppliers.
@@ -253,23 +253,23 @@ Note: Indicate that you are using the MAX17640 when contacting these component s
 
 ## MAX17640A 3.3V Application Circuit
 
-|   ITEM |   QTY | DESIGNATION   | DESCRIPTION                                     | MANUFACTURER PART NUMBER    |
-|--------|-------|---------------|-------------------------------------------------|-----------------------------|
-|      1 |     2 | C101, C107    | 0.1μF±10%, 100V, X7R Ceramic Capacitor (0603)   | TAIYO YUDEN HMK107B7104KA   |
-|      2 |     1 | C103          | 22μF±20%, 100V, Aluminum Electrolytic capacitor | PANASONIC EEE-FK2A220P      |
-|      3 |     1 | C105          | 220pF±5%, 100V, C0G Ceramic Capacitor (0603)    | TDK C1608C0G2A221J080AA     |
-|      4 |     1 | C106          | 1μF±10%, 100V, X7R Ceramic Capacitor (1206)     | TAIYO YUDEN HMK316B7105KLH  |
-|      5 |     1 | C108          | 1μF±10%, 16V, X7R Ceramic Capacitor (0603)      | TAIYO YUDEN EMK107B7105KA   |
-|      6 |     1 | C109          | 22μF±10%, 6.3V, X7R Ceramic Capacitor (1206)    | MURATA GRM31CR70J226KE19    |
-|      7 |     1 | C111          | 0.1μF±10%, 16V, X7R Ceramic Capacitor (0402)    | TAIYO YUDEN EMK105B7104KV-F |
-|      8 |     1 | L102          | INDUCTOR, 47μH, 1A                              | WURTH 74404054470           |
-|      9 |     1 | R101          | 1.1MΩ±1% resistor (0402)                        | VISHAY DALE CRCW04021M10FK  |
-|     10 |     1 | R102          | 3.32MΩ±1% resistor (0402)                       | VISHAY DALE CRCW04023M32FK  |
-|     11 |     1 | R103          | 10kΩ±1% resistor (0402)                         | VISHAY DALE CRCW040210K0FK  |
-|     12 |     1 | U1            | MAX17640A, Integrated Step-down Converter       | MAXIM MAX17640AATA+         |
-|     13 |     1 | L101          | Package Outline 2mmx1.9mm inductor              |                             |
-|     14 |     2 | C102, C104    | Package Outline 1206 capacitor                  |                             |
-|     15 |     1 | C110          | Package Outline 0805 capacitor                  |                             |
+| ITEM | QTY | DESIGNATION | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 2 | C101, C107 | 0.1μF±10%, 100V, X7R Ceramic Capacitor (0603) | TAIYO YUDEN HMK107B7104KA |
+| 2 | 1 | C103 | 22μF±20%, 100V, Aluminum Electrolytic capacitor | PANASONIC EEE-FK2A220P |
+| 3 | 1 | C105 | 220pF±5%, 100V, C0G Ceramic Capacitor (0603) | TDK C1608C0G2A221J080AA |
+| 4 | 1 | C106 | 1μF±10%, 100V, X7R Ceramic Capacitor (1206) | TAIYO YUDEN HMK316B7105KLH |
+| 5 | 1 | C108 | 1μF±10%, 16V, X7R Ceramic Capacitor (0603) | TAIYO YUDEN EMK107B7105KA |
+| 6 | 1 | C109 | 22μF±10%, 6.3V, X7R Ceramic Capacitor (1206) | MURATA GRM31CR70J226KE19 |
+| 7 | 1 | C111 | 0.1μF±10%, 16V, X7R Ceramic Capacitor (0402) | TAIYO YUDEN EMK105B7104KV-F |
+| 8 | 1 | L102 | INDUCTOR, 47μH, 1A | WURTH 74404054470 |
+| 9 | 1 | R101 | 1.1MΩ±1% resistor (0402) | VISHAY DALE CRCW04021M10FK |
+| 10 | 1 | R102 | 3.32MΩ±1% resistor (0402) | VISHAY DALE CRCW04023M32FK |
+| 11 | 1 | R103 | 10kΩ±1% resistor (0402) | VISHAY DALE CRCW040210K0FK |
+| 12 | 1 | U1 | MAX17640A, Integrated Step-down Converter | MAXIM MAX17640AATA+ |
+| 13 | 1 | L101 | Package Outline 2mmx1.9mm inductor |  |
+| 14 | 2 | C102, C104 | Package Outline 1206 capacitor |  |
+| 15 | 1 | C110 | Package Outline 0805 capacitor |  |
 
 Evaluate: MAX17640
 
@@ -277,10 +277,10 @@ Converters in Application
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
-| MAX17640AEVKIT#   | EV Kit |
-| MAX17640BEVKIT#   | EV Kit |
+| PART | TYPE |
+| - | - |
+| MAX17640AEVKIT# | EV Kit |
+| MAX17640BEVKIT# | EV Kit |
 | MAX17640C12EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -291,23 +291,23 @@ Converters in Application
 
 ## MAX17640B 5V Application Circuit
 
-|   ITEM |   QTY | DESIGNATION   | DESCRIPTION                                           | MANUFACTURER PART NUMBER    |
-|--------|-------|---------------|-------------------------------------------------------|-----------------------------|
-|      1 |     2 | C201, C207    | 0.1μF±10%, 100V, X7R Ceramic Capacitor (0603)         | TAIYO YUDEN HMK107B7104KA   |
-|      2 |     1 | C203          | 22μF±20%, 100V, Aluminum Electrolytic capacitor       | PANASONIC EEE-FK2A220P      |
-|      3 |     1 | C205          | 220pF±5%, 100V, C0G Ceramic Capacitor (0603)          | TDK C1608C0G2A221J080AA     |
-|      4 |     1 | C206          | 1μF±10%, 100V, X7R Ceramic Capacitor (1206)           | TAIYO YUDEN HMK316B7105KLH  |
-|      5 |     1 | C208          | 1μF±10%, 16V, X7R Ceramic Capacitor (0603)            | TAIYO YUDEN EMK107B7105KA   |
-|      6 |     1 | C209          | 22μF±10%, 6.3V, X7R Ceramic Capacitor (1206)          | MURATA GRM31CR70J226KE19    |
-|      7 |     1 | C211          | 0.1μF±10%, 16V, X7R Ceramic Capacitor (0402)          | TAIYO YUDEN EMK105B7104KV-F |
-|      8 |     1 | L202          | INDUCTOR, 68μH, 0.8A                                  | WURTH 74404054680           |
-|      9 |     1 | R201          | 715kΩ±1% resistor (0402)                              | VISHAY DALE CRCW0402715KFK  |
-|     10 |     1 | R202          | 3.32MΩ±1% resistor (0402)                             | VISHAY DALE CRCW04023M32FK  |
-|     11 |     1 | R203          | 10kΩ±1% resistor (0402)                               | VISHAY DALE CRCW040210K0FK  |
-|     12 |     1 | U1            | MAX17640B, Integrated Step-down Converter             | MAXIM MAX17640BATA+         |
-|     13 |     1 | L201          | OPTIONAL: 22µH±20%, 390mA Shielded Wirewound Inductor | COILCRAFT XPL2010-223ML     |
-|     14 |     2 | C202, C204    | OPTIONAL: 1μF±10%, 100V, X7R Ceramic Capacitor (1206) | TAIYO YUDEN HMK316B7105KLH  |
-|     15 |     1 | C210          | Package Outline 0805 capacitor                        |                             |
+| ITEM | QTY | DESIGNATION | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 2 | C201, C207 | 0.1μF±10%, 100V, X7R Ceramic Capacitor (0603) | TAIYO YUDEN HMK107B7104KA |
+| 2 | 1 | C203 | 22μF±20%, 100V, Aluminum Electrolytic capacitor | PANASONIC EEE-FK2A220P |
+| 3 | 1 | C205 | 220pF±5%, 100V, C0G Ceramic Capacitor (0603) | TDK C1608C0G2A221J080AA |
+| 4 | 1 | C206 | 1μF±10%, 100V, X7R Ceramic Capacitor (1206) | TAIYO YUDEN HMK316B7105KLH |
+| 5 | 1 | C208 | 1μF±10%, 16V, X7R Ceramic Capacitor (0603) | TAIYO YUDEN EMK107B7105KA |
+| 6 | 1 | C209 | 22μF±10%, 6.3V, X7R Ceramic Capacitor (1206) | MURATA GRM31CR70J226KE19 |
+| 7 | 1 | C211 | 0.1μF±10%, 16V, X7R Ceramic Capacitor (0402) | TAIYO YUDEN EMK105B7104KV-F |
+| 8 | 1 | L202 | INDUCTOR, 68μH, 0.8A | WURTH 74404054680 |
+| 9 | 1 | R201 | 715kΩ±1% resistor (0402) | VISHAY DALE CRCW0402715KFK |
+| 10 | 1 | R202 | 3.32MΩ±1% resistor (0402) | VISHAY DALE CRCW04023M32FK |
+| 11 | 1 | R203 | 10kΩ±1% resistor (0402) | VISHAY DALE CRCW040210K0FK |
+| 12 | 1 | U1 | MAX17640B, Integrated Step-down Converter | MAXIM MAX17640BATA+ |
+| 13 | 1 | L201 | OPTIONAL: 22µH±20%, 390mA Shielded Wirewound Inductor | COILCRAFT XPL2010-223ML |
+| 14 | 2 | C202, C204 | OPTIONAL: 1μF±10%, 100V, X7R Ceramic Capacitor (1206) | TAIYO YUDEN HMK316B7105KLH |
+| 15 | 1 | C210 | Package Outline 0805 capacitor |  |
 
 Evaluate: MAX17640
 
@@ -317,25 +317,25 @@ Converters in Application
 
 ## MAX17640C 12V Application Circuit
 
-|   ITEM |   QTY | DESIGNATION   | DESCRIPTION                                     | MANUFACTURER PART NUMBER    |
-|--------|-------|---------------|-------------------------------------------------|-----------------------------|
-|      1 |     2 | C301, C307    | 0.1μF±10%, 100V, X7R Ceramic Capacitor (0603)   | TAIYO YUDEN HMK107B7104KA   |
-|      2 |     1 | C303          | 22μF±20%, 100V, Aluminum Electrolytic capacitor | PANASONIC EEE-FK2A220P      |
-|      3 |     1 | C305          | 220pF±5%, 100V, C0G Ceramic Capacitor (0603)    | TDK C1608C0G2A221J080AA     |
-|      4 |     1 | C306          | 1μF±10%, 100V, X7R Ceramic Capacitor (1206)     | TAIYO YUDEN HMK316B7105KLH  |
-|      5 |     1 | C308          | 1μF±10%, 16V, X7R Ceramic Capacitor (0603)      | TAIYO YUDEN EMK107B7105KA   |
-|      6 |     1 | C309          | 22μF±10%, 16V, X7R Ceramic Capacitor (1210)     | MURATA GRM32ER71C226KEA8    |
-|      7 |     1 | C311          | 0.1μF±10%, 16V, X7R Ceramic Capacitor (0402)    | TAIYO YUDEN EMK105B7104KV-F |
-|      8 |     1 | L302          | INDUCTOR, 150μH, 0.6A                           | WURTH 74404054151           |
-|      9 |     1 | R301          | 301kΩ±1% resistor (0402)                        | VISHAY DALE CRCW0402301KFK  |
-|     10 |     1 | R302          | 3.32MΩ±1% resistor (0402)                       | VISHAY DALE CRCW04023M32FK  |
-|     11 |     1 | R303          | 10kΩ±1% resistor (0402)                         | VISHAY DALE CRCW040210K0FK  |
-|     12 |     1 | R304          | 499kΩ±1% resistor (0402)                        | VISHAY DALE CRCW0402499KFK  |
-|     13 |     1 | R305          | 40.2kΩ±1% resistor (0402)                       | VISHAY DALE CRCW040240K2FK  |
-|     14 |     1 | U1            | MAX17640C, Integrated Step-down Converter       | MAXIM MAX17640CATA+         |
-|     15 |     1 | L301          | Package Outline 2mmx1.9mm inductor              |                             |
-|     16 |     2 | C302, C304    | Package Outline 1206 Capacitor                  |                             |
-|     17 |     1 | C310          | Package Outline 0805 Capacitor                  |                             |
+| ITEM | QTY | DESIGNATION | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 2 | C301, C307 | 0.1μF±10%, 100V, X7R Ceramic Capacitor (0603) | TAIYO YUDEN HMK107B7104KA |
+| 2 | 1 | C303 | 22μF±20%, 100V, Aluminum Electrolytic capacitor | PANASONIC EEE-FK2A220P |
+| 3 | 1 | C305 | 220pF±5%, 100V, C0G Ceramic Capacitor (0603) | TDK C1608C0G2A221J080AA |
+| 4 | 1 | C306 | 1μF±10%, 100V, X7R Ceramic Capacitor (1206) | TAIYO YUDEN HMK316B7105KLH |
+| 5 | 1 | C308 | 1μF±10%, 16V, X7R Ceramic Capacitor (0603) | TAIYO YUDEN EMK107B7105KA |
+| 6 | 1 | C309 | 22μF±10%, 16V, X7R Ceramic Capacitor (1210) | MURATA GRM32ER71C226KEA8 |
+| 7 | 1 | C311 | 0.1μF±10%, 16V, X7R Ceramic Capacitor (0402) | TAIYO YUDEN EMK105B7104KV-F |
+| 8 | 1 | L302 | INDUCTOR, 150μH, 0.6A | WURTH 74404054151 |
+| 9 | 1 | R301 | 301kΩ±1% resistor (0402) | VISHAY DALE CRCW0402301KFK |
+| 10 | 1 | R302 | 3.32MΩ±1% resistor (0402) | VISHAY DALE CRCW04023M32FK |
+| 11 | 1 | R303 | 10kΩ±1% resistor (0402) | VISHAY DALE CRCW040210K0FK |
+| 12 | 1 | R304 | 499kΩ±1% resistor (0402) | VISHAY DALE CRCW0402499KFK |
+| 13 | 1 | R305 | 40.2kΩ±1% resistor (0402) | VISHAY DALE CRCW040240K2FK |
+| 14 | 1 | U1 | MAX17640C, Integrated Step-down Converter | MAXIM MAX17640CATA+ |
+| 15 | 1 | L301 | Package Outline 2mmx1.9mm inductor |  |
+| 16 | 2 | C302, C304 | Package Outline 1206 Capacitor |  |
+| 17 | 1 | C310 | Package Outline 0805 Capacitor |  |
 
 Evaluate: MAX17640
 
@@ -399,10 +399,10 @@ MAX17640A/MAX17640B/MAX17640C EV Kits PCB Layout Diagram-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                          | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------|-----------------|
-|                 0 | 1/21            | Release for Market Intro             | -               |
-|                 1 | 3/21            | Updated Part numbers in EV kit title | 1-17            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/21 | Release for Market Intro | - |
+| 1 | 3/21 | Updated Part numbers in EV kit title | 1-17 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

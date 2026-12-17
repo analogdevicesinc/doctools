@@ -48,14 +48,14 @@ The  MAX6279  EV  kit  demonstrates  the  MAX6279,  a precision,  two-terminal  
 
 ## MAX6279 EV Kit Bill of Materials
 
-|   1 | C2       |     |   1 | C1608X7R1E104K080AA           | TDK                    | 0.1µF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 25V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC = X7R                |
-|-----|----------|-----|-----|-------------------------------|------------------------|---------------|-----------------------------------------------------------------------------------------------------------------------------|
-|   2 | GND      |     |   1 | 5011                          | KEYSTONE               | N/A           | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|   3 | R1       |     |   1 | CRCW06031K00FK; ERJ-3EKF1001V | VISHAY DALE; PANASONIC | 1K            | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                           |
-|   4 | U1       |     |   1 | MAX6279ELA12+                 | MAXIM                  | MAX6279ELA12+ | EVKIT PART-IC; RF38 DIE; PACKAGE CODE: L8-1; PACKAGE OUTLINE DRAWING: 21-100203; PACKAGE LAND PATTERN: 90-10085             |
-|   5 | VS, VREF |     |   2 | 5010                          | KEYSTONE               | N/A           | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                          |
-|   6 | PCB      |     |   1 | MAX6279                       | MAXIM                  | PCB           | PCB:MAX6279                                                                                                                 |
-|   7 | C1       | DNP |   0 | N/A                           | N/A                    | OPEN          | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                    |
+| 1 | C2 |  | 1 | C1608X7R1E104K080AA | TDK | 0.1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 25V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC = X7R |
+| - | - | - | - | - | - | - | - |
+| 2 | GND |  | 1 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 3 | R1 |  | 1 | CRCW06031K00FK; ERJ-3EKF1001V | VISHAY DALE; PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |
+| 4 | U1 |  | 1 | MAX6279ELA12+ | MAXIM | MAX6279ELA12+ | EVKIT PART-IC; RF38 DIE; PACKAGE CODE: L8-1; PACKAGE OUTLINE DRAWING: 21-100203; PACKAGE LAND PATTERN: 90-10085 |
+| 5 | VS, VREF |  | 2 | 5010 | KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| 6 | PCB |  | 1 | MAX6279 | MAXIM | PCB | PCB:MAX6279 |
+| 7 | C1 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
 
 ## MAX6279 EV Kit Schematic
 
@@ -67,8 +67,8 @@ Evaluates: MAX6279
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6279EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -91,9 +91,9 @@ MAX6279 EV PCB-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

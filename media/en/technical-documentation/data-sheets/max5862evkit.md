@@ -45,22 +45,22 @@ Evaluates: MAX5862
 
 The installation file setup.exe installs the following files for use with the EV kit.
 
-| FILES     | DESCRIPTION                                |
-|-----------|--------------------------------------------|
+| FILES | DESCRIPTION |
+| - | - |
 | setup.exe | Installs the EV kit files on your computer |
 
-| FILES/FOLDERS                    | DESCRIPTION                                                                                                                                               |
-|----------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX5862SystemController.exe      | Application program                                                                                                                                       |
-| ConfigurationLoadFiles           | Directory with sample PRBS patterns to load into the MAX5862 for evaluation, as well as HSDCEP targeted configuration files                               |
-| USBDriver                        | Directory with USB supporting files                                                                                                                       |
-| CDM20600.exe                     | Installs the USB device driver, located under the USB directory and launches if the 'Launch this program' on the installation completion page is selected |
-| USB_Driver_Help_200.pdf          | USB driver installation help file under the USB driver directory                                                                                          |
-| FTD2XX*.*                        | Multiple driver files for Windows XP OS                                                                                                                   |
-| MAX5862ConfigurationScripts      | Perl scripts and supporting files to generate configuration files to load into the MAX5862-see Readme.txt for details                                     |
-| max5862_regmap_complete.txt      | Register definition file used by the MAX5862 System Controller software for register definition display                                                   |
-| HSDCEP_090505.exe and hsdcep.bat | HSDCEP files used to control the board through the MAX5862 System Controller GUI                                                                          |
-| HSDCEPtoMAX5862UserGuide_rx.pdf  | Information regarding interfacing the MAX5862 to the HSDCEP                                                                                               |
+| FILES/FOLDERS | DESCRIPTION |
+| - | - |
+| MAX5862SystemController.exe | Application program |
+| ConfigurationLoadFiles | Directory with sample PRBS patterns to load into the MAX5862 for evaluation, as well as HSDCEP targeted configuration files |
+| USBDriver | Directory with USB supporting files |
+| CDM20600.exe | Installs the USB device driver, located under the USB directory and launches if the 'Launch this program' on the installation completion page is selected |
+| USB_Driver_Help_200.pdf | USB driver installation help file under the USB driver directory |
+| FTD2XX*.* | Multiple driver files for Windows XP OS |
+| MAX5862ConfigurationScripts | Perl scripts and supporting files to generate configuration files to load into the MAX5862-see Readme.txt for details |
+| max5862_regmap_complete.txt | Register definition file used by the MAX5862 System Controller software for register definition display |
+| HSDCEP_090505.exe and hsdcep.bat | HSDCEP files used to control the board through the MAX5862 System Controller GUI |
+| HSDCEPtoMAX5862UserGuide_rx.pdf | Information regarding interfacing the MAX5862 to the HSDCEP |
 
 ## Quick Start
 
@@ -135,15 +135,15 @@ This occurs when there is not power or clock to the MAX5862 device.
 
 001SB256\_5862\_PRBS\_4608M\_600M.txt.  The  load files  are  in  the ABC\_D\_E\_FM\_GM.txt format, where the format is defined as follows:
 
-| SYMBOL   | DEFINITION                                                                                                          |
-|----------|---------------------------------------------------------------------------------------------------------------------|
-| A        | Number of QAM channel, 3 digits                                                                                     |
-| B        | Data rate-D for DDR and S for SDR                                                                                   |
-| C        | QAM mapping-A16, A32, A64, A128, A256, B64, B256, C64, or C256                                                      |
-| D        | Target of the configuration-5862 for MAX5862 or HSDCEP                                                              |
-| E        | Source of the data-PRBS for internal PRBS generator data or input for input interface data, such as from the HSDCEP |
-| F        | DAC frequency in MHz                                                                                                |
-| G        | DAC output data center frequency in MHz                                                                             |
+| SYMBOL | DEFINITION |
+| - | - |
+| A | Number of QAM channel, 3 digits |
+| B | Data rate-D for DDR and S for SDR |
+| C | QAM mapping-A16, A32, A64, A128, A256, B64, B256, C64, or C256 |
+| D | Target of the configuration-5862 for MAX5862 or HSDCEP |
+| E | Source of the data-PRBS for internal PRBS generator data or input for input interface data, such as from the HSDCEP |
+| F | DAC frequency in MHz |
+| G | DAC output data center frequency in MHz |
 
 - 18) A dialog box appears, as shown in Figure 5, indicating that  the  read  register  values  were  written  to  the  file MAX5862FileLdRegisterRead.txt.  Click OK .  When loading  a  large  channel-count  configuration,  this could  take  a  minute  to  appear  while  the  numerous registers are written.
 - 19) Observe  the  output  of  the  selected  port  on  the spectrum	 analyzer	 and	 adjust	 the	 signal	 generator and spectrum analyzer, if required.
@@ -158,77 +158,77 @@ The	MAX5862	EV	kit	board	is	initially	configured	with	jumpers	installed	in	the	p
 
 ## Table 1. Jumper Configurations
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                                              |
-|----------|------------------|--------------------------------------------------------------|
-| JU1      | Installed*       | Normal operation                                             |
-| JU1      | Not installed    | VDD10A sense voltage monitoring                              |
-| JU2      | Installed*       | 1.8V LDO powers the MAX5862 VDD18_INA input                  |
-| JU2      | Not installed    | External supply applied at the VDD18_INA and GND test points |
-| JU3      | Installed*       | 1.8V LDO powers the MAX5862 VDDDLLA input                    |
-| JU3      | Not installed    | External supply applied at the VDDDLLA and GND test points   |
-| JU4      | Installed*       | VCCAof the level translator connected to VDD18A              |
-| JU4      | Not installed    | External supply applied at the JU4-2 pin for VCCAreference   |
-| JU5      | 1-2              | MAX4644 NC pin for DLLOFF levels to AVDD18A                  |
-| JU5      | 1-3              | MAX4644 NC pin for DLLOFF levels to resistor and GND         |
-| JU5      | 1-4*             | MAX4644 NC pin for DLLOFF levels to GND                      |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Installed* | Normal operation |
+| JU1 | Not installed | VDD10A sense voltage monitoring |
+| JU2 | Installed* | 1.8V LDO powers the MAX5862 VDD18_INA input |
+| JU2 | Not installed | External supply applied at the VDD18_INA and GND test points |
+| JU3 | Installed* | 1.8V LDO powers the MAX5862 VDDDLLA input |
+| JU3 | Not installed | External supply applied at the VDDDLLA and GND test points |
+| JU4 | Installed* | VCCAof the level translator connected to VDD18A |
+| JU4 | Not installed | External supply applied at the JU4-2 pin for VCCAreference |
+| JU5 | 1-2 | MAX4644 NC pin for DLLOFF levels to AVDD18A |
+| JU5 | 1-3 | MAX4644 NC pin for DLLOFF levels to resistor and GND |
+| JU5 | 1-4* | MAX4644 NC pin for DLLOFF levels to GND |
 
 Table 1. Jumper Configurations (continued)
 
-| JUMPER   | SHUNT POSITION               | EV KIT FUNCTION                                              |
-|----------|------------------------------|--------------------------------------------------------------|
-| JU6      | Installed*                   | VCCAof level translator connected to VDD18A                  |
-| JU6      | Not installed                | External supply applied at the JU6-2 pin for VCCAreference   |
-| JU7      | 1-2, 4-5, 7-8, 10-11, 13-14* | SPI signals controlled from MAXQ2000 microcontroller         |
-| JU7      | 2-3, 5-6, 8-9, 11-12, 14-15  | SPI signals controlled from FPGAconnectors J1 and J2         |
-| JU8      | Installed*                   | Normal operation                                             |
-| JU8      | Not installed                | GNDAsense voltage monitoring                                 |
-| JU9      | 1-2                          | MAX6161 GND reference from DACREFA                           |
-| JU9      | 1-3                          | MAX6161 GND reference from DACREFB                           |
-| JU9      | 1-4*                         | MAX6161 GND reference from the board GND                     |
-| JU10     | Installed*                   | AVDD3.3V powers the MAX5862 AVDD3B input                     |
-| JU10     | Not installed                | External supply applied at the AVDD3B and GND test points    |
-| JU12     | Installed*                   | MAX6161 OUT pin to REFIOA                                    |
-| JU12     | Not installed                | MAX6161 OUT not directly connected to REFIOA                 |
-| JU13     | 1-2*                         | DELAYA to AVDD18A                                            |
-| JU13     | 1-3                          | DELAYA to resistor to GND                                    |
-| JU13     | 1-4                          | DELAYA to GND                                                |
-| JU14     | 1-2*                         | MAX6161 IN pin to AVDD3A                                     |
-| JU14     | 2-3                          | MAX6161 IN pin to AVDD3B                                     |
-| JU15     | Installed*                   | AVDD3.3V powers the MAX5862 AVDD3A input                     |
-| JU15     | Not installed                | External supply applied at the AVDD3A and GND test points    |
-| JU16     | Installed*                   | AVDD1.8V powers the MAX5862 AVDD18A input                    |
-| JU16     | Not installed                | External supply applied at the AVDD18A and GND test points   |
-| JU17     | Installed*                   | AVCLK powers the MAX5862 AVCLKA input                        |
-| JU17     | Not installed                | External supply applied at the AVCLKA and GND test points    |
-| JU18     | Installed*                   | AVDD1.8V powers the MAX5862 AVDD18B input                    |
-| JU18     | Not installed                | External supply applied at the AVDD18B and GND test points   |
-| JU19     | Installed*                   | AVCLK powers the MAX5862 AVCLKB input                        |
-| JU19     | Not installed                | External supply applied at the AVCLKB and GND test points    |
-| JU20     | 1-2, 4-5*                    | SMBus signals controlled from the MAXQ2000 microcontroller   |
-| JU20     | 2-3, 5-6                     | SMBus signals controlled from FPGAconnectors J1 and J2       |
-| JU301    | Installed*                   | Normal operation                                             |
-| JU301    | Not installed                | VDD10B sense voltage monitoring                              |
-| JU302    | Installed*                   | 1.8V LDO powers the MAX5862 VDD18_INB input                  |
-| JU302    | Not installed                | External supply applied at the VDD18_INB and GND test points |
-| JU303    | Installed*                   | 1.8V LDO powers the MAX5862 VDDDLLB input                    |
-| JU303    | Not installed                | External supply applied at the VDDDLLB and GND test points   |
-| JU306    |                              |                                                              |
-| JU306    | Installed*                   | VCCAof level translator connected to VDD18B                  |
-|          | Not installed                | External supply applied at the JU306-2 pin for VCCAreference |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU6 | Installed* | VCCAof level translator connected to VDD18A |
+| JU6 | Not installed | External supply applied at the JU6-2 pin for VCCAreference |
+| JU7 | 1-2, 4-5, 7-8, 10-11, 13-14* | SPI signals controlled from MAXQ2000 microcontroller |
+| JU7 | 2-3, 5-6, 8-9, 11-12, 14-15 | SPI signals controlled from FPGAconnectors J1 and J2 |
+| JU8 | Installed* | Normal operation |
+| JU8 | Not installed | GNDAsense voltage monitoring |
+| JU9 | 1-2 | MAX6161 GND reference from DACREFA |
+| JU9 | 1-3 | MAX6161 GND reference from DACREFB |
+| JU9 | 1-4* | MAX6161 GND reference from the board GND |
+| JU10 | Installed* | AVDD3.3V powers the MAX5862 AVDD3B input |
+| JU10 | Not installed | External supply applied at the AVDD3B and GND test points |
+| JU12 | Installed* | MAX6161 OUT pin to REFIOA |
+| JU12 | Not installed | MAX6161 OUT not directly connected to REFIOA |
+| JU13 | 1-2* | DELAYA to AVDD18A |
+| JU13 | 1-3 | DELAYA to resistor to GND |
+| JU13 | 1-4 | DELAYA to GND |
+| JU14 | 1-2* | MAX6161 IN pin to AVDD3A |
+| JU14 | 2-3 | MAX6161 IN pin to AVDD3B |
+| JU15 | Installed* | AVDD3.3V powers the MAX5862 AVDD3A input |
+| JU15 | Not installed | External supply applied at the AVDD3A and GND test points |
+| JU16 | Installed* | AVDD1.8V powers the MAX5862 AVDD18A input |
+| JU16 | Not installed | External supply applied at the AVDD18A and GND test points |
+| JU17 | Installed* | AVCLK powers the MAX5862 AVCLKA input |
+| JU17 | Not installed | External supply applied at the AVCLKA and GND test points |
+| JU18 | Installed* | AVDD1.8V powers the MAX5862 AVDD18B input |
+| JU18 | Not installed | External supply applied at the AVDD18B and GND test points |
+| JU19 | Installed* | AVCLK powers the MAX5862 AVCLKB input |
+| JU19 | Not installed | External supply applied at the AVCLKB and GND test points |
+| JU20 | 1-2, 4-5* | SMBus signals controlled from the MAXQ2000 microcontroller |
+| JU20 | 2-3, 5-6 | SMBus signals controlled from FPGAconnectors J1 and J2 |
+| JU301 | Installed* | Normal operation |
+| JU301 | Not installed | VDD10B sense voltage monitoring |
+| JU302 | Installed* | 1.8V LDO powers the MAX5862 VDD18_INB input |
+| JU302 | Not installed | External supply applied at the VDD18_INB and GND test points |
+| JU303 | Installed* | 1.8V LDO powers the MAX5862 VDDDLLB input |
+| JU303 | Not installed | External supply applied at the VDDDLLB and GND test points |
+| JU306 |  |  |
+| JU306 | Installed* | VCCAof level translator connected to VDD18B |
+|  | Not installed | External supply applied at the JU306-2 pin for VCCAreference |
 
 Evaluates: MAX5862
 
 ## Table 1. Jumper Configurations (continued)
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                              |
-|----------|------------------|----------------------------------------------|
-| JU308    | Installed*       | Normal operation                             |
-| JU308    | Not installed    | GNDB sense voltage monitoring                |
-| JU312    | Installed*       | MAX6161 OUT pin to REFIOB                    |
-| JU312    | Not installed    | MAX6161 OUT not directly connected to REFIOB |
-| JU313    | 1-2*             | DELAYB to AVDD18A                            |
-| JU313    | 1-3              | DELAYB to resistor to GND                    |
-| JU313    | 1-4              | DELAYB to GND                                |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU308 | Installed* | Normal operation |
+| JU308 | Not installed | GNDB sense voltage monitoring |
+| JU312 | Installed* | MAX6161 OUT pin to REFIOB |
+| JU312 | Not installed | MAX6161 OUT not directly connected to REFIOB |
+| JU313 | 1-2* | DELAYB to AVDD18A |
+| JU313 | 1-3 | DELAYB to resistor to GND |
+| JU313 | 1-4 | DELAYB to GND |
 
 ## Detailed Description of Software
 
@@ -416,18 +416,18 @@ High-speed QSH connectors (J1 and J2) are available to interface the EV kit to M
 
 ## Table 2. DLL Jumper Positions
 
-| DLLOFF JU5 SHUNT POSITION   | DELAY JU13 or JU313 SHUNT POSITION   | MAX5862 fCLK DLL LOCK RANGE (MHz)   | OPERATION                   |
-|-----------------------------|--------------------------------------|-------------------------------------|-----------------------------|
-| 1-2                         | 1-2                                  | -                                   | DLL is Off One 1/fCLK Delay |
-| 1-2                         | 1-4                                  | -                                   | DLL is Off No 1/fCLK Delay  |
-| 1-4                         | 1-2                                  | 2150 to 2304                        | DLL is On                   |
-| 1-4                         | Open                                 | 1900 to 2150                        | DLL is On                   |
-| Open                        | 1-4                                  | 1650 to 1900                        | DLL is On                   |
-| Open                        | 1-2                                  | 1400 to 1650                        | DLL is On                   |
-| Open                        | Open                                 | 1250 to 1400                        | DLL is On                   |
-| 1-3                         | 1-4                                  | 1100 to 1250                        | DLL is On                   |
-| 1-3                         | 1-2                                  | 950 to 1100                         | DLL is On                   |
-| 1-3                         | Open                                 | 800 to 950                          | DLL is On                   |
+| DLLOFF JU5 SHUNT POSITION | DELAY JU13 or JU313 SHUNT POSITION | MAX5862 fCLK DLL LOCK RANGE (MHz) | OPERATION |
+| - | - | - | - |
+| 1-2 | 1-2 | - | DLL is Off One 1/fCLK Delay |
+| 1-2 | 1-4 | - | DLL is Off No 1/fCLK Delay |
+| 1-4 | 1-2 | 2150 to 2304 | DLL is On |
+| 1-4 | Open | 1900 to 2150 | DLL is On |
+| Open | 1-4 | 1650 to 1900 | DLL is On |
+| Open | 1-2 | 1400 to 1650 | DLL is On |
+| Open | Open | 1250 to 1400 | DLL is On |
+| 1-3 | 1-4 | 1100 to 1250 | DLL is On |
+| 1-3 | 1-2 | 950 to 1100 | DLL is On |
+| 1-3 | Open | 800 to 950 | DLL is On |
 
 │
 
@@ -447,17 +447,17 @@ Refer to file 'MAX5862\_evkit\_a\_XY.xls' attached to this PDF for component inf
 
 ## Component Suppliers
 
-| SUPPLIER                 | PHONE        | WEBSITE                 |
-|--------------------------|--------------|-------------------------|
-| AVX Corporation          | 8430946-0238 | www.avx.corp            |
-| Fairchild Semiconductor  | 888-522-5372 | www.fairchildsemi.com   |
-| Hong Kong X'tals Ltd.    | 852-35112388 | www.hongkongcrystal.com |
-| Murata Americas          | 770-436-1300 | www.murataamericas.com  |
-| Panasonic Corp.          | 800-344-2112 | www.panasonic.com       |
-| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com           |
-| Taiyo Yuden              | 800-348-2496 | www.t-yuden.com         |
-| TDK Corp.                | 847-803-6100 | www.component.tdk.com   |
-| Vishay                   | 402-543-6866 | www.vishay.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 8430946-0238 | www.avx.corp |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| Murata Americas | 770-436-1300 | www.murataamericas.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-543-6866 | www.vishay.com |
 
 │
 
@@ -601,10 +601,10 @@ Figure 26. MAX5862 EV Kit Component Placement Guide-Silkscreen Bottom
 
 ## Ordering Information
 
-| PART          | TYPE                                          | DESCRIPTION                              |
-|---------------|-----------------------------------------------|------------------------------------------|
-| MAX5862EVKIT# | EV Kit                                        | Dual-Port 32-Channel Cable QAM Modulator |
-| HSDCEP*       | High-Speed Data Converter Evaluation Platform | FPGAData Source Board                    |
+| PART | TYPE | DESCRIPTION |
+| - | - | - |
+| MAX5862EVKIT# | EV Kit | Dual-Port 32-Channel Cable QAM Modulator |
+| HSDCEP* | High-Speed Data Converter Evaluation Platform | FPGAData Source Board |
 
 # Denotes RoHS compliant.
 
@@ -614,9 +614,9 @@ Figure 26. MAX5862 EV Kit Component Placement Guide-Silkscreen Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

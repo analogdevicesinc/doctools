@@ -19,39 +19,39 @@ The  EV  kit  also  includes  Windows M 2000-,  Windows XP M -,  and  Windows  V
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5970EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                             |
-|-------------------------|-------|-------------------------------------------------------------------------|
-| C1, C3-C10, C17, C32    |    11 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K     |
-| C2, C13, C15,           |     3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M     |
-| C11, C12                |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J         |
-| C14, C16, C31, C33, C34 |     5 | 1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105K    |
-| C18, C19                |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J         |
-| C20                     |     1 | 0.033 F F Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R71E333K |
-| C22, C24, C26, C28      |     4 | 10 F F Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K   |
-| C21, C30, C25, C29      |     0 | Not installed, electrolytic capacitors (12.5mm x 13.5mm)                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17, C32 | 11 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C2, C13, C15, | 3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C11, C12 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C14, C16, C31, C33, C34 | 5 | 1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105K |
+| C18, C19 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C20 | 1 | 0.033 F F Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C22, C24, C26, C28 | 4 | 10 F F Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
+| C21, C30, C25, C29 | 0 | Not installed, electrolytic capacitors (12.5mm x 13.5mm) |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                        |
-|------------------------------|-------|--------------------------------------------------------------------|
-| C23, C27                     |     2 | 4700pF Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H472K |
-| D1, D6-D9, D14, D15          |     7 | Green LEDs (0603)                                                  |
-| D2, D3                       |     2 | 200mA, 25V Schottky diodes (3 SOT23) Fairchild BAT54               |
-| D4                           |     1 | 200mA, 30V Schottky diode (3 SOT23) Fairchild BAT54C               |
-| D5, D12, D13                 |     3 | Red LEDs (0603)                                                    |
-| D10, D11                     |     2 | 4.7V zener diodes (SOD523) Diodes Inc. BZT52C4V7T                  |
-| D16, D17                     |     2 | 1A, 20V Schottky diodes (SMA) Central Semi CMSH1-20M               |
-| GND (x4), VO1, VO2, VS1, VS2 |     8 | Noninsulated banana-jack connectors                                |
-| JU1-JU12                     |    12 | 3-pin headers                                                      |
-| JU13-JU16                    |     4 | 2-pin headers                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C23, C27 | 2 | 4700pF Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H472K |
+| D1, D6-D9, D14, D15 | 7 | Green LEDs (0603) |
+| D2, D3 | 2 | 200mA, 25V Schottky diodes (3 SOT23) Fairchild BAT54 |
+| D4 | 1 | 200mA, 30V Schottky diode (3 SOT23) Fairchild BAT54C |
+| D5, D12, D13 | 3 | Red LEDs (0603) |
+| D10, D11 | 2 | 4.7V zener diodes (SOD523) Diodes Inc. BZT52C4V7T |
+| D16, D17 | 2 | 1A, 20V Schottky diodes (SMA) Central Semi CMSH1-20M |
+| GND (x4), VO1, VO2, VS1, VS2 | 8 | Noninsulated banana-jack connectors |
+| JU1-JU12 | 12 | 3-pin headers |
+| JU13-JU16 | 4 | 2-pin headers |
 
 1
 
@@ -61,53 +61,53 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 * EP = Exposed pad.
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                                               |
-|--------------------------------------|-------|-------------------------------------------------------------------------------------------|
-| N1, N3                               |     2 | 30V, 16A n-channel MOSFETs (8 PQFN) International Rectifier IRFH7936PbF                   |
-| N2, N4                               |     2 | 60V, 115mA n-channel MOSFETs (3 SOT23) Diodes Inc. 2N7002-7-F                             |
-| P1, P2, P3                           |     3 | -50V, 130mA p-channel MOSFETs (3 SOT23) Diodes Inc. BSS84                                 |
-| R1, R8, R11, R18, R19, R21           |     0 | Not installed, resistors (0603) R1, R8, R11, R18 are short (PCB trace); R19, R21 are open |
-| R2                                   |     1 | 220 I Q 5% resistor (0603)                                                                |
-| R3, R26, R30, R31, R38-R46, R48, R49 |    15 | 10k I Q 5% resistors (0603)                                                               |
-| R4                                   |     1 | 2.2k I Q 5% resistor (0603)                                                               |
-| R5                                   |     1 | 1.5k I Q 5% resistor (0603)                                                               |
-| R6, R7                               |     2 | 27 I Q 5% resistors (0603)                                                                |
-| R9, R10                              |     2 | 4.7k I Q 5% resistors (0603)                                                              |
-| R12, R13                             |     2 | 1k I Q 1% resistors (0603)                                                                |
-| R14, R15, R23, R25, R27, R29, R32    |     7 | 100k I Q 5% resistors (0603)                                                              |
-| R16, R17                             |     2 | 0.005 I Q 1%, 2W sense resistors (2512) IRC LRC-LRF-2512LF-01-R005-F                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1, N3 | 2 | 30V, 16A n-channel MOSFETs (8 PQFN) International Rectifier IRFH7936PbF |
+| N2, N4 | 2 | 60V, 115mA n-channel MOSFETs (3 SOT23) Diodes Inc. 2N7002-7-F |
+| P1, P2, P3 | 3 | -50V, 130mA p-channel MOSFETs (3 SOT23) Diodes Inc. BSS84 |
+| R1, R8, R11, R18, R19, R21 | 0 | Not installed, resistors (0603) R1, R8, R11, R18 are short (PCB trace); R19, R21 are open |
+| R2 | 1 | 220 I Q 5% resistor (0603) |
+| R3, R26, R30, R31, R38-R46, R48, R49 | 15 | 10k I Q 5% resistors (0603) |
+| R4 | 1 | 2.2k I Q 5% resistor (0603) |
+| R5 | 1 | 1.5k I Q 5% resistor (0603) |
+| R6, R7 | 2 | 27 I Q 5% resistors (0603) |
+| R9, R10 | 2 | 4.7k I Q 5% resistors (0603) |
+| R12, R13 | 2 | 1k I Q 1% resistors (0603) |
+| R14, R15, R23, R25, R27, R29, R32 | 7 | 100k I Q 5% resistors (0603) |
+| R16, R17 | 2 | 0.005 I Q 1%, 2W sense resistors (2512) IRC LRC-LRF-2512LF-01-R005-F |
 
-| DESIGNATION       |   QTY | DESCRIPTION                                               |
-|-------------------|-------|-----------------------------------------------------------|
-| R20, R22          |     2 | 100k I Q 1% resistors (0603)                              |
-| R24, R28, R33-R36 |     6 | 1k I Q 5% resistors (0603)                                |
-| R37, R47          |     2 | 10 I Q 5% resistors (0603)                                |
-| TP1-TP17          |    17 | Test points, red                                          |
-| USB               |     1 | USB type-B, right-angle PC-mount receptacle               |
-| U1                |     1 | Dual, hot-swap controller (36 TQFN-EP*) Maxim MAX5970ETX+ |
-| U2                |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+          |
-| U3                |     1 | 93C46 type 3-wire EEPROM (8 SO)                           |
-| U4                |     1 | UART-to-USB converter (32 TQFP)                           |
-| U5                |     1 | 3.3V regulator (5 SOT23) Maxim MAX8888EZK33+              |
-| U6                |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+               |
-| Y1                |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0        |
-| Y2                |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0         |
-| -                 |     1 | USB high-speed A-to-B cables, 6ft                         |
-| -                 |    16 | Shunts                                                    |
-| -                 |     1 | PCB: MAX5970 EVALUATION KIT+                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R20, R22 | 2 | 100k I Q 1% resistors (0603) |
+| R24, R28, R33-R36 | 6 | 1k I Q 5% resistors (0603) |
+| R37, R47 | 2 | 10 I Q 5% resistors (0603) |
+| TP1-TP17 | 17 | Test points, red |
+| USB | 1 | USB type-B, right-angle PC-mount receptacle |
+| U1 | 1 | Dual, hot-swap controller (36 TQFN-EP*) Maxim MAX5970ETX+ |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 type 3-wire EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
+| U5 | 1 | 3.3V regulator (5 SOT23) Maxim MAX8888EZK33+ |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+ |
+| Y1 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 16 | Shunts |
+| - | 1 | PCB: MAX5970 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
-| International Rectifier                | 310-322-3331 | www.irf.com                 |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5970 when contacting these component suppliers.
 
@@ -117,13 +117,13 @@ Note: Indicate that you are using the MAX5970 when contacting these component su
 
 ## MAX5970 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX5970.EXE         | Application program                        |
-| FTD2XX.INF          | USB driver file                            |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5970.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -165,35 +165,35 @@ The  MAX5970  EV  kit  is  fully  assembled  and  tested.  Follow  the  steps  b
 
 ## Table 1. Jumper Description (JU1-JU16)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                          |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|          | 1-2*             | Powers the MAX5970 using the VS1, VS2 or VIN input supply                                                                                                                            |
-| JU1      | 2-3              | Powers the MAX5970 using the USB or VIN input supply                                                                                                                                 |
-|          | Open             | Powers the MAX5970 using the VIN input supply                                                                                                                                        |
-| JU2      | -                | See Table 3 for SMBus/I²C address settings                                                                                                                                           |
-| JU3      | -                | See Table 3 for SMBus/I²C address settings                                                                                                                                           |
-| JU4      | 1-2*             | Connects the POL pin of the MAX5970 to DREG through a pullup resistor for active-high PG_ outputs                                                                                    |
-|          | 2-3              | Connects the POL pin of the MAX5970 to GND for active-low PG_ outputs                                                                                                                |
-| JU5      | 1-2*             | Connects the MODE pin of the MAX5970 to DREG through a pullup resistor for the channels to operate as a group                                                                        |
-|          | 2-3              | Connects the MODE pin of the MAX5970 to GND for the channels to operate as an individual hot-swap controller                                                                         |
-|          | Open             | The MODE pin of the MAX5970 is not connected and the channels operate as a group                                                                                                     |
-|          | 1-2*             | Connects the PROT pin of the MAX5970 to DREG through a pullup resistor, allowing ALERT output to be asserted and respective PG_ output deasserted upon critical UV/ OV fault         |
-| JU6      | 2-3              | Connects the PROT pin of the MAX5970 to GND, allowing ALERT output to be asserted, and shuts down respective channel upon critical UV/OV fault                                       |
-|          | Open             | The PROT pin of the MAX5970 is not connected and ALERT output asserted upon critical UV/OV fault                                                                                     |
-| JU7      | 1-2*             | Configures the LED1 pin of the MAX5970 to drive an LED                                                                                                                               |
-|          | 2-3              | Configures the LED1 pin of the MAX5970 as a GPIO                                                                                                                                     |
-| JU8      | 1-2*             | Configures the LED2 pin of the MAX5970 to drive an LED                                                                                                                               |
-|          | 2-3              | Configures the LED2 pin of the MAX5970 as a GPIO                                                                                                                                     |
-|          | 1-2*             | Configures the LED3 pin of the MAX5970 to drive an LED                                                                                                                               |
-| JU9      | 2-3              | Configures the LED3 pin of the MAX5970 as a GPIO                                                                                                                                     |
-|          | 1-2*             | Configures the LED4 pin of the MAX5970 to drive an LED                                                                                                                               |
-| JU10     | 2-3              | Configures the LED4 pin of the MAX5970 as a GPIO                                                                                                                                     |
-|          | 1-2*             | Connects the IRNG2 pin of the MAX5970 to DREG, which sets the channel 2 DAC current-sense range to 50mV**                                                                            |
-| JU11     | 2-3              | Connects the IRNG2 pin of the MAX5970 to GND, which sets the channel 2 DAC current-sense range to 25mV**                                                                             |
-|          | Open             | The IRNG2 pin of the MAX5970 is not connected, which sets the channel 2 DAC current-sense range to 100mV**                                                                           |
-|          | 1-2*             | Connects the IRNG1 pin of the MAX5970 to DREG, which sets the channel 1 DAC current-sense range to 50mV**                                                                            |
-| JU12     | 2-3              |                                                                                                                                                                                      |
-|          |                  | Connects the IRNG1 pin of the MAX5970 to GND, which sets the channel 1 DAC current-sense range to 25mV** The IRNG1 pin of the MAX5970 is not connected, which sets the channel 1 DAC |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+|  | 1-2* | Powers the MAX5970 using the VS1, VS2 or VIN input supply |
+| JU1 | 2-3 | Powers the MAX5970 using the USB or VIN input supply |
+|  | Open | Powers the MAX5970 using the VIN input supply |
+| JU2 | - | See Table 3 for SMBus/I²C address settings |
+| JU3 | - | See Table 3 for SMBus/I²C address settings |
+| JU4 | 1-2* | Connects the POL pin of the MAX5970 to DREG through a pullup resistor for active-high PG_ outputs |
+|  | 2-3 | Connects the POL pin of the MAX5970 to GND for active-low PG_ outputs |
+| JU5 | 1-2* | Connects the MODE pin of the MAX5970 to DREG through a pullup resistor for the channels to operate as a group |
+|  | 2-3 | Connects the MODE pin of the MAX5970 to GND for the channels to operate as an individual hot-swap controller |
+|  | Open | The MODE pin of the MAX5970 is not connected and the channels operate as a group |
+|  | 1-2* | Connects the PROT pin of the MAX5970 to DREG through a pullup resistor, allowing ALERT output to be asserted and respective PG_ output deasserted upon critical UV/ OV fault |
+| JU6 | 2-3 | Connects the PROT pin of the MAX5970 to GND, allowing ALERT output to be asserted, and shuts down respective channel upon critical UV/OV fault |
+|  | Open | The PROT pin of the MAX5970 is not connected and ALERT output asserted upon critical UV/OV fault |
+| JU7 | 1-2* | Configures the LED1 pin of the MAX5970 to drive an LED |
+|  | 2-3 | Configures the LED1 pin of the MAX5970 as a GPIO |
+| JU8 | 1-2* | Configures the LED2 pin of the MAX5970 to drive an LED |
+|  | 2-3 | Configures the LED2 pin of the MAX5970 as a GPIO |
+|  | 1-2* | Configures the LED3 pin of the MAX5970 to drive an LED |
+| JU9 | 2-3 | Configures the LED3 pin of the MAX5970 as a GPIO |
+|  | 1-2* | Configures the LED4 pin of the MAX5970 to drive an LED |
+| JU10 | 2-3 | Configures the LED4 pin of the MAX5970 as a GPIO |
+|  | 1-2* | Connects the IRNG2 pin of the MAX5970 to DREG, which sets the channel 2 DAC current-sense range to 50mV** |
+| JU11 | 2-3 | Connects the IRNG2 pin of the MAX5970 to GND, which sets the channel 2 DAC current-sense range to 25mV** |
+|  | Open | The IRNG2 pin of the MAX5970 is not connected, which sets the channel 2 DAC current-sense range to 100mV** |
+|  | 1-2* | Connects the IRNG1 pin of the MAX5970 to DREG, which sets the channel 1 DAC current-sense range to 50mV** |
+| JU12 | 2-3 |  |
+|  |  | Connects the IRNG1 pin of the MAX5970 to GND, which sets the channel 1 DAC current-sense range to 25mV** The IRNG1 pin of the MAX5970 is not connected, which sets the channel 1 DAC |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -203,16 +203,16 @@ The  MAX5970  EV  kit  is  fully  assembled  and  tested.  Follow  the  steps  b
 
 Table 1. Jumper Description (JU1-JU16) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                 |
-|----------|------------------|---------------------------------------------------------------------------------------------|
-| JU13     | Open*            | Sets the ON1 bit to 1 (channel 1 is enabled if EN1 or EN2 is set to 1)                      |
-| JU13     | 1-2              | Sets the ON1 bit to 0 (channel 1 is disabled if EN1 or EN2 is set to 0)                     |
-| JU14     | Open*            | Sets the ON2 bit to 1 (channel 2 is enabled if EN1 or EN2 is set to 1)                      |
-| JU14     | 1-2              | Sets the ON2 bit to 0 (channel 2 is disabled if EN1 or EN2 is set to 0)                     |
-| JU15     | Open*            | Connects the HWEN pin of the MAX5970 to DREG, which sets the EN2 bit to 1 on each channel   |
-| JU15     | 1-2              | Connects the HWEN pin of the MAX5970 to GND, which sets the EN2 bit to 0 on each channel    |
-| JU16     | Open*            | Connects the RETRY pin of the MAX5970 to DREG, which configures the part in auto-retry mode |
-| JU16     | 1-2              | Connects the RETRY pin of the MAX5970 to GND, which configures the part in latch-off mode   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU13 | Open* | Sets the ON1 bit to 1 (channel 1 is enabled if EN1 or EN2 is set to 1) |
+| JU13 | 1-2 | Sets the ON1 bit to 0 (channel 1 is disabled if EN1 or EN2 is set to 0) |
+| JU14 | Open* | Sets the ON2 bit to 1 (channel 2 is enabled if EN1 or EN2 is set to 1) |
+| JU14 | 1-2 | Sets the ON2 bit to 0 (channel 2 is disabled if EN1 or EN2 is set to 0) |
+| JU15 | Open* | Connects the HWEN pin of the MAX5970 to DREG, which sets the EN2 bit to 1 on each channel |
+| JU15 | 1-2 | Connects the HWEN pin of the MAX5970 to GND, which sets the EN2 bit to 0 on each channel |
+| JU16 | Open* | Connects the RETRY pin of the MAX5970 to DREG, which configures the part in auto-retry mode |
+| JU16 | 1-2 | Connects the RETRY pin of the MAX5970 to GND, which configures the part in latch-off mode |
 
 ## Detailed Description of Software
 
@@ -238,39 +238,39 @@ The EV kit software Control / Status tab sheet (Figure 2) displays the status of
 
 ## Table 2. Software GUI Controls
 
-| GUI CONTROL          | FUNCTION                                                                                                                                                                                      |
-|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Voltage-Sense Range  | Sets the maximum output voltage range to 2V, 4V, 8V, or 16V.                                                                                                                                  |
-| OV Critical          | Sets the overvoltage critical limit. Enter a decimal value between 0 and 1023 (10-bit binary value).                                                                                          |
-| OV Warning           | Sets the overvoltage warning limit. Enter a decimal value between 0 and 1023 (10-bit binary value).                                                                                           |
-| UV Warning           | Sets the undervoltage warning limit. Enter a decimal value between 0 and 1023 (10-bit binary value).                                                                                          |
-| UV Critical          | Sets the undervoltage critical limit. Enter a decimal value between 0 and 1023 (10-bit binary value).                                                                                         |
-| Max Current-Sense    | Sets the maximum current-sense range to 25mV, 50mV, or 100mV across the current-sense resistor.                                                                                               |
-| Fast-trip Threshold  | Sets the fast-trip voltage threshold across the current-sense resistor between 40% and 100% of the Max Current-Sense setting. Enter a decimal value between 102 and 255 (8-bit binary value). |
-| Fast/Slow Trip Ratio | Sets the fast-to-slow trip voltage ratio to 125%, 150%, 175%, or 200% across the current-sense resistor.                                                                                      |
-| OC Warning           | Sets the overcurrent warning limit. Enter a decimal value between 0 and 1023 (10-bit binary value).                                                                                           |
-| PG Assertion Delay   | Sets PG_ output signal assertion time delay to 50ms, 100ms, 200ms, or 400ms.                                                                                                                  |
-| Deglitch             | Enables deglitching function (two consecutive faults must be detected before the corresponding fault is asserted).                                                                            |
-| EN1_                 | Sets EN1 bit 0 or 1.                                                                                                                                                                          |
-| EN2_                 | Sets EN2 bit 0 or 1.                                                                                                                                                                          |
-| Reset                | Resets the maximum and minimum voltage or current-detection registers of the corresponding channel.                                                                                           |
-| Hold                 | Locks the maximum and minimum voltage or current-detection registers of the corresponding channel.                                                                                            |
-| Force-ON Keys Enable | Enables the Force-ON control register.                                                                                                                                                        |
-| Force-ON             | Enables the channel regardless of the input voltage.                                                                                                                                          |
-| Clear Alert          | Clears the ALERT bit/deasserts the Alert output.                                                                                                                                              |
-| Stop-Delay Buffer    | Sets the number of samples that are recorded to a buffer after a shutdown event. Enter a number between 0 and 50.                                                                             |
-| Voltage Buffer       | Enables the voltage buffer.                                                                                                                                                                   |
-| V Read Mode, 8-Bit   | Sets the circular-buffer resolution to 8 bits.                                                                                                                                                |
-| V Read Mode, 10-Bit  | Sets the circular-buffer resolution to 10 bits.                                                                                                                                               |
-| Current Buffer       | Enables the current buffer.                                                                                                                                                                   |
-| C Read Mode, 8-Bit   | Sets the circular-buffer resolution to 8 bits.                                                                                                                                                |
-| C Read Mode, 10-Bit  | Sets the circular-buffer resolution to 10 bits.                                                                                                                                               |
-| Read Voltage Buffer  | Reads and displays the voltage-buffer data.                                                                                                                                                   |
-| Read Current Buffer  | Reads and displays the current-buffer data.                                                                                                                                                   |
-| SET                  | Enables the LED driver pins.                                                                                                                                                                  |
-| FLASH                | Enables the flash on the LED driver pins.                                                                                                                                                     |
-| WEAK PULLUP          | Enables the weak pullup on the LED driver pins.                                                                                                                                               |
-| FLASH PHASE          | Enables the flash to go out of phase on the LED driver pins.                                                                                                                                  |
+| GUI CONTROL | FUNCTION |
+| - | - |
+| Voltage-Sense Range | Sets the maximum output voltage range to 2V, 4V, 8V, or 16V. |
+| OV Critical | Sets the overvoltage critical limit. Enter a decimal value between 0 and 1023 (10-bit binary value). |
+| OV Warning | Sets the overvoltage warning limit. Enter a decimal value between 0 and 1023 (10-bit binary value). |
+| UV Warning | Sets the undervoltage warning limit. Enter a decimal value between 0 and 1023 (10-bit binary value). |
+| UV Critical | Sets the undervoltage critical limit. Enter a decimal value between 0 and 1023 (10-bit binary value). |
+| Max Current-Sense | Sets the maximum current-sense range to 25mV, 50mV, or 100mV across the current-sense resistor. |
+| Fast-trip Threshold | Sets the fast-trip voltage threshold across the current-sense resistor between 40% and 100% of the Max Current-Sense setting. Enter a decimal value between 102 and 255 (8-bit binary value). |
+| Fast/Slow Trip Ratio | Sets the fast-to-slow trip voltage ratio to 125%, 150%, 175%, or 200% across the current-sense resistor. |
+| OC Warning | Sets the overcurrent warning limit. Enter a decimal value between 0 and 1023 (10-bit binary value). |
+| PG Assertion Delay | Sets PG_ output signal assertion time delay to 50ms, 100ms, 200ms, or 400ms. |
+| Deglitch | Enables deglitching function (two consecutive faults must be detected before the corresponding fault is asserted). |
+| EN1_ | Sets EN1 bit 0 or 1. |
+| EN2_ | Sets EN2 bit 0 or 1. |
+| Reset | Resets the maximum and minimum voltage or current-detection registers of the corresponding channel. |
+| Hold | Locks the maximum and minimum voltage or current-detection registers of the corresponding channel. |
+| Force-ON Keys Enable | Enables the Force-ON control register. |
+| Force-ON | Enables the channel regardless of the input voltage. |
+| Clear Alert | Clears the ALERT bit/deasserts the Alert output. |
+| Stop-Delay Buffer | Sets the number of samples that are recorded to a buffer after a shutdown event. Enter a number between 0 and 50. |
+| Voltage Buffer | Enables the voltage buffer. |
+| V Read Mode, 8-Bit | Sets the circular-buffer resolution to 8 bits. |
+| V Read Mode, 10-Bit | Sets the circular-buffer resolution to 10 bits. |
+| Current Buffer | Enables the current buffer. |
+| C Read Mode, 8-Bit | Sets the circular-buffer resolution to 8 bits. |
+| C Read Mode, 10-Bit | Sets the circular-buffer resolution to 10 bits. |
+| Read Voltage Buffer | Reads and displays the voltage-buffer data. |
+| Read Current Buffer | Reads and displays the current-buffer data. |
+| SET | Enables the LED driver pins. |
+| FLASH | Enables the flash on the LED driver pins. |
+| WEAK PULLUP | Enables the weak pullup on the LED driver pins. |
+| FLASH PHASE | Enables the flash to go out of phase on the LED driver pins. |
 
 6      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -354,18 +354,18 @@ The MAX5970's slave I²C address is configured through the A0 and A1 pins. The E
 
 Table 3. Shunt Setting for SMBus/I²C Address
 
-| SHUNT POSITION   | SHUNT POSITION   |    |    |    |    |    |    |    |      | WRITE         | READ          |
-|------------------|------------------|----|----|----|----|----|----|----|------|---------------|---------------|
-| JU3 (A1)         | JU2 (A0)         | B7 | B6 | B5 | B4 | B3 | B2 | B1 | B0   | ADDRESS (hex) | ADDRESS (hex) |
-| Open             | Open             | 0  | 1  | 1  | 0  | 0  | 0  | 0  | R/ W | 0x60          | 0x61          |
-| Open             | 1-2              | 0  | 1  | 1  | 0  | 0  | 0  | 1  | R/ W | 0x62          | 0x63          |
-| Open             | 2-3              | 0  | 1  | 1  | 0  | 0  | 1  | 0  | R/ W | 0x64          | 0x65          |
-| 1-2              | Open             | 0  | 1  | 1  | 0  | 1  | 0  | 0  | R/ W | 0x68          | 0x69          |
-| 1-2*             | 1-2*             | 0  | 1  | 1  | 0  | 1  | 0  | 1  | R/ W | 0x6A          | 0x6B          |
-| 1-2              | 2-3              | 0  | 1  | 1  | 0  | 1  | 1  | 0  | R/ W | 0x6C          | 0x6D          |
-| 2-3              | Open             | 0  | 1  | 1  | 1  | 0  | 1  | 1  | R/ W | 0x70          | 0x71          |
-| 2-3              | 1-2              | 0  | 1  | 1  | 1  | 0  | 0  | 1  | R/ W | 0x72          | 0x73          |
-| 2-3              | 2-3              | 0  | 1  | 1  | 1  | 0  | 1  | 0  | R/ W | 0x74          | 0x75          |
+| SHUNT POSITION | SHUNT POSITION |  |  |  |  |  |  |  |  | WRITE | READ |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| JU3 (A1) | JU2 (A0) | B7 | B6 | B5 | B4 | B3 | B2 | B1 | B0 | ADDRESS (hex) | ADDRESS (hex) |
+| Open | Open | 0 | 1 | 1 | 0 | 0 | 0 | 0 | R/ W | 0x60 | 0x61 |
+| Open | 1-2 | 0 | 1 | 1 | 0 | 0 | 0 | 1 | R/ W | 0x62 | 0x63 |
+| Open | 2-3 | 0 | 1 | 1 | 0 | 0 | 1 | 0 | R/ W | 0x64 | 0x65 |
+| 1-2 | Open | 0 | 1 | 1 | 0 | 1 | 0 | 0 | R/ W | 0x68 | 0x69 |
+| 1-2* | 1-2* | 0 | 1 | 1 | 0 | 1 | 0 | 1 | R/ W | 0x6A | 0x6B |
+| 1-2 | 2-3 | 0 | 1 | 1 | 0 | 1 | 1 | 0 | R/ W | 0x6C | 0x6D |
+| 2-3 | Open | 0 | 1 | 1 | 1 | 0 | 1 | 1 | R/ W | 0x70 | 0x71 |
+| 2-3 | 1-2 | 0 | 1 | 1 | 1 | 0 | 0 | 1 | R/ W | 0x72 | 0x73 |
+| 2-3 | 2-3 | 0 | 1 | 1 | 1 | 0 | 1 | 0 | R/ W | 0x74 | 0x75 |
 
 <!-- image -->
 
@@ -477,10 +477,10 @@ Figure 11. MAX5970 EV Kit Component Placement GuideSolder Side
 
 ## MAX5970 Evaluation Kit
 
-|                 |                       | Revision History   |
-|-----------------|-----------------------|--------------------|
-| REVISION NUMBER | REVISION DATE         | PAGES CHANGED      |
-| 0               | 04/10 Initial release | -                  |
+|  |  | Revision History |
+| - | - | - |
+| REVISION NUMBER | REVISION DATE | PAGES CHANGED |
+| 0 | 04/10 Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

@@ -15,8 +15,8 @@ The  MAX17019  also  has  an  internal  fixed  5V  linear regulator capable of s
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17019EVKIT+ | EV Kit |
 
 - S 5.5V to 38V Input Range with 42V Transient Capability
@@ -41,58 +41,58 @@ VOUTD: 2.5V Up to 2A Current, Adjustable from 0.5V to VIND
 
 ## Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                                |
-|-------------------|-------|--------------------------------------------------------------------------------------------|
-| C1, C2            |     2 | 4.7 F F Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K AVX 12105C475KAT2A  |
-| C3                |     1 | 22 F F, 50V aluminum electrolytic capacitor (6.3mm x 6mm) SANYO 50CE22KX                   |
-| C4, C11, C20, C24 |     4 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K Murata GRM188R60J475K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 4.7 F F Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K AVX 12105C475KAT2A |
+| C3 | 1 | 22 F F, 50V aluminum electrolytic capacitor (6.3mm x 6mm) SANYO 50CE22KX |
+| C4, C11, C20, C24 | 4 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K Murata GRM188R60J475K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                        |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------|
-| C5, C25, C33  |     3 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K Taiyo Yuden JMK105BJ105MV Murata GRM155R60J105K |
-| C6            |     1 | 1 m F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5, C25, C33 | 3 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K Taiyo Yuden JMK105BJ105MV Murata GRM155R60J105K |
+| C6 | 1 | 1 m F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K |
 
 ## Evaluates:  MAX17019 MAX17019 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                            |
-|--------------------|-------|------------------------------------------------------------------------------------------------------------------------|
-| C7, C17, C21, C29  |     4 | 0.1 F F Q 10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104KV Murata GRM155R60J104K    |
-| C8, C12, C13       |     0 | Not installed, ceramic capacitors (0402)                                                                               |
-| C9                 |     1 | 150 F F, 6.3V low-ESR capacitor (B case) SANYO 6TPE150MAZB NEC TOKIN PSLB0J157M(35)                                    |
-| C10, C32, C35      |     0 | Not installed, ceramic capacitors (B case)                                                                             |
-| C14                |     1 | 680pF Q 10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H681K Taiyo Yuden UMK105BJ681KW Murata GRM155R71H681K       |
-| C15, C28, C36, C37 |     0 | Not installed, ceramic capacitors (0805)                                                                               |
-| C16, C26, C34      |     3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M or Taiyo Yuden AMK212BJ106MG Murata GRM21BR60J106M |
-| C18, C30           |     2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H102K Taiyo Yuden UMK105BJ102KW Murata GRM155R71H102K     |
-| C19, C22           |     2 | 330 F F, 4V low-ESR capacitors (D case) SANYO 4TPF330ML (12m I ) NEC TOKIN PSLD0G337M(15)                              |
-| C23                |     1 | 2200pF Q 10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K Taiyo Yuden UMK105BJ222KW Murata GRM155R71H222K      |
-| C27                |     1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106K Murata GRM21BR60J106K                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7, C17, C21, C29 | 4 | 0.1 F F Q 10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104KV Murata GRM155R60J104K |
+| C8, C12, C13 | 0 | Not installed, ceramic capacitors (0402) |
+| C9 | 1 | 150 F F, 6.3V low-ESR capacitor (B case) SANYO 6TPE150MAZB NEC TOKIN PSLB0J157M(35) |
+| C10, C32, C35 | 0 | Not installed, ceramic capacitors (B case) |
+| C14 | 1 | 680pF Q 10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H681K Taiyo Yuden UMK105BJ681KW Murata GRM155R71H681K |
+| C15, C28, C36, C37 | 0 | Not installed, ceramic capacitors (0805) |
+| C16, C26, C34 | 3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M or Taiyo Yuden AMK212BJ106MG Murata GRM21BR60J106M |
+| C18, C30 | 2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H102K Taiyo Yuden UMK105BJ102KW Murata GRM155R71H102K |
+| C19, C22 | 2 | 330 F F, 4V low-ESR capacitors (D case) SANYO 4TPF330ML (12m I ) NEC TOKIN PSLD0G337M(15) |
+| C23 | 1 | 2200pF Q 10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222K Taiyo Yuden UMK105BJ222KW Murata GRM155R71H222K |
+| C27 | 1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106K Murata GRM21BR60J106K |
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                                                         |
-|-------------------------------|-------|---------------------------------------------------------------------------------------------------------------------|
-| C31                           |     1 | 0.22 F F Q 10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R0J224K Taiyo Yuden JMK105BJ224KV Murata GRM155R60J224K |
-| C38                           |     1 | 100nF Q 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K Murata GRM188R71H104K                              |
-| D1                            |     1 | 250mA, 50V Schottky diode (SOT323) Central Semi CMSSH-3E                                                            |
-| D2-D5                         |     4 | Green surface-mount LEDs (0805)                                                                                     |
-| JU1                           |     1 | 4-pin header                                                                                                        |
-| L1                            |     1 | 4.7 F H, 7A, 20m I inductor (7mm x 7mm x 4mm) Würth 744311470                                                       |
-| L2                            |     1 | 2.2 F H, 13A, 11.5m I inductor (7mm x 7mm x 4mm) Würth 744311220                                                    |
-| L3                            |     1 | 1 F H, 6.8A, 14.2m I inductor (5.8mm x 6.2mm x 3mm) TOKO FDV0530-1R0M NEC TOKIN MPLC0525L1R0                        |
-| N1-A, N1-B                    |     2 | Dual 60V n-channel MOSFETs (8 SO) Fairchild HUFA76413DK8T                                                           |
-| POKA-POKD, REFIND, SYNC, VTTR |     7 | Test points                                                                                                         |
-| R1                            |     1 | 10 I Q 5% resistor (0402)                                                                                           |
-| R2, R21, R30, R31             |     4 | 0 I resistors (0402)                                                                                                |
-| R3, R20, R24, R29             |     0 | Not installed, resistors (0402)                                                                                     |
-| R4                            |     0 | Not installed, resistor (0603)                                                                                      |
-| R5                            |     1 | 40.2k I Q 1% resistor (0603)                                                                                        |
-| R6, R8, R10, R22, R23         |     5 | 10k I Q 1% resistors (0603)                                                                                         |
-| R7                            |     1 | 34k I Q 1% resistor (0603)                                                                                          |
-| R9                            |     1 | 6.04k I Q 1% resistor (0603)                                                                                        |
-| R11-R14                       |     4 | 100k I Q 5% resistors (0402)                                                                                        |
-| R15                           |     1 | 16.5k I Q 5% resistor (0402)                                                                                        |
-| R16-R19                       |     4 | 4.02k I Q 5% resistors (0603)                                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C31 | 1 | 0.22 F F Q 10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R0J224K Taiyo Yuden JMK105BJ224KV Murata GRM155R60J224K |
+| C38 | 1 | 100nF Q 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K Murata GRM188R71H104K |
+| D1 | 1 | 250mA, 50V Schottky diode (SOT323) Central Semi CMSSH-3E |
+| D2-D5 | 4 | Green surface-mount LEDs (0805) |
+| JU1 | 1 | 4-pin header |
+| L1 | 1 | 4.7 F H, 7A, 20m I inductor (7mm x 7mm x 4mm) Würth 744311470 |
+| L2 | 1 | 2.2 F H, 13A, 11.5m I inductor (7mm x 7mm x 4mm) Würth 744311220 |
+| L3 | 1 | 1 F H, 6.8A, 14.2m I inductor (5.8mm x 6.2mm x 3mm) TOKO FDV0530-1R0M NEC TOKIN MPLC0525L1R0 |
+| N1-A, N1-B | 2 | Dual 60V n-channel MOSFETs (8 SO) Fairchild HUFA76413DK8T |
+| POKA-POKD, REFIND, SYNC, VTTR | 7 | Test points |
+| R1 | 1 | 10 I Q 5% resistor (0402) |
+| R2, R21, R30, R31 | 4 | 0 I resistors (0402) |
+| R3, R20, R24, R29 | 0 | Not installed, resistors (0402) |
+| R4 | 0 | Not installed, resistor (0603) |
+| R5 | 1 | 40.2k I Q 1% resistor (0603) |
+| R6, R8, R10, R22, R23 | 5 | 10k I Q 1% resistors (0603) |
+| R7 | 1 | 34k I Q 1% resistor (0603) |
+| R9 | 1 | 6.04k I Q 1% resistor (0603) |
+| R11-R14 | 4 | 100k I Q 5% resistors (0402) |
+| R15 | 1 | 16.5k I Q 5% resistor (0402) |
+| R16-R19 | 4 | 4.02k I Q 5% resistors (0603) |
 
 ## MAX17019 Evaluation Kit
 
@@ -102,34 +102,34 @@ VOUTD: 2.5V Up to 2A Current, Adjustable from 0.5V to VIND
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| R25           |     1 | 51 I Q 5% resistor (0402)                                       |
-| R26           |     1 | 0.004 I Q 1% 1/4W resistor (1206) Vishay (Dale) WSL12064L000FEA |
-| R27, R28      |     0 | Not installed, resistors-short (PC trace) (0612)                |
-| R32           |     1 | 82.5k I Q 5% resistor (0402)                                    |
-| R33           |     1 | 1k I Q 5% resistor (0603)                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R25 | 1 | 51 I Q 5% resistor (0402) |
+| R26 | 1 | 0.004 I Q 1% 1/4W resistor (1206) Vishay (Dale) WSL12064L000FEA |
+| R27, R28 | 0 | Not installed, resistors-short (PC trace) (0612) |
+| R32 | 1 | 82.5k I Q 5% resistor (0402) |
+| R33 | 1 | 1k I Q 5% resistor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| SW1           |     1 | 5-position, low-profile DIP switch                      |
-| U1            |     1 | Quad output controller (48 TQFN-EP*) Maxim MAX17019ATM+ |
-| -             |     1 | PCB: MAX17019 EVALUATION KIT+                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1 | 1 | 5-position, low-profile DIP switch |
+| U1 | 1 | Quad output controller (48 TQFN-EP*) Maxim MAX17019ATM+ |
+| - | 1 | PCB: MAX17019 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                       | PHONE        | WEBSITE                  |
-|--------------------------------|--------------|--------------------------|
-| Central Semiconductor Corp.    | 631-435-1110 | www.centralsemi.com      |
-| Fairchild Semiconductor        | 888-522-5372 | www.fairchildsemi.com    |
-| Murata Americas                | 770-436-1300 | www.murataamericas.com   |
-| NEC TOKIN America, Inc.        | 408-324-1790 | www.nec-tokinamerica.com |
-| SANYO NA Corp.                 | 619-661-6835 | www.sanyodevice.com      |
-| Taiyo Yuden                    | 800-348-2496 | www.t-yuden.com          |
-| TDK Corp.                      | 847-803-6100 | www.component.tdk.com    |
-| TOKO America, Inc.             | 847-297-0070 | www.tokoam.com           |
-| Vishay                         | 402-563-6866 | www.vishay.com           |
-| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Americas | 770-436-1300 | www.murataamericas.com |
+| NEC TOKIN America, Inc. | 408-324-1790 | www.nec-tokinamerica.com |
+| SANYO NA Corp. | 619-661-6835 | www.sanyodevice.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
+| Vishay | 402-563-6866 | www.vishay.com |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note: Indicate that you are using the MAX17019 when contacting these component suppliers.
 
@@ -233,18 +233,18 @@ To display which of the outputs are in regulation, powergood LED indicators D2-D
 
 Table 1. Switch SW1 Settings
 
-| SW1   | SW1   | PIN CONTROL                      | MAX17019 OUTPUT                                                |
-|-------|-------|----------------------------------|----------------------------------------------------------------|
-|       | Off   | SHDN pin is con- nected to GND   | Shutdown mode (all outputs disabled)                           |
-|       | On    | SHDN pin is con- nected to VBATT | MAX17019 enabled (all outputs depend on SW1 position settings) |
-|       | Off   | ONA pin is con- nected to GND    | Disables VOUTA, VOUTA = 0V                                     |
-|       | On    | ONA pin is con- nected to VDD    | Enables VOUTA, VOUTA = 5V                                      |
-|       | Off   | ONB pin is con- nected to GND    | Disables VOUTB, VOUTB = 0V                                     |
-|       | On    | ONB pin is con- nected to VDD    | Enables VOUTB, VOUTB = 3.3V                                    |
-|       | Off   | ONC pin is con- nected to GND    | Disables VOUTC, VOUTC = 0V                                     |
-|       | On    | ONC pin is con- nected to VDD    | Enables VOUTC, VOUTC = 1.2V                                    |
-|       | Off   | OND pin is con- nected to GND    | Disables VOUTD, VOUTD = 0V                                     |
-|       | On    | OND pin is con- nected to VDD    | Enables VOUTD, VOUTD = 2.5V                                    |
+| SW1 | SW1 | PIN CONTROL | MAX17019 OUTPUT |
+| - | - | - | - |
+|  | Off | SHDN pin is con- nected to GND | Shutdown mode (all outputs disabled) |
+|  | On | SHDN pin is con- nected to VBATT | MAX17019 enabled (all outputs depend on SW1 position settings) |
+|  | Off | ONA pin is con- nected to GND | Disables VOUTA, VOUTA = 0V |
+|  | On | ONA pin is con- nected to VDD | Enables VOUTA, VOUTA = 5V |
+|  | Off | ONB pin is con- nected to GND | Disables VOUTB, VOUTB = 0V |
+|  | On | ONB pin is con- nected to VDD | Enables VOUTB, VOUTB = 3.3V |
+|  | Off | ONC pin is con- nected to GND | Disables VOUTC, VOUTC = 0V |
+|  | On | ONC pin is con- nected to VDD | Enables VOUTC, VOUTC = 1.2V |
+|  | Off | OND pin is con- nected to GND | Disables VOUTD, VOUTD = 0V |
+|  | On | OND pin is con- nected to VDD | Enables VOUTD, VOUTD = 2.5V |
 
 Note: As configured, the MAX17019 EV kit is shipped with all SW1 settings in the off position.
 
@@ -258,22 +258,22 @@ The switching frequency of the MAX17019 kit can  be adjusted  by  removing  resi
 
 Table 2. Switching-Frequency Selection
 
-| FREQ PIN                                   | SWITCHING FREQUENCY   | SWITCHING FREQUENCY   | SWITCHING FREQUENCY   |
-|--------------------------------------------|-----------------------|-----------------------|-----------------------|
-|                                            | VOUTA                 | VOUTB                 | VOUTC                 |
-| Connected to VDD through open resistor R24 | 250kHz                | 500kHz                | 250kHz                |
-| Connected to REF through open resistor R20 | 375kHz                | 750kHz                | 375kHz                |
-| Connected to GND through 0 I resistor R21* | 500kHz                | 1MHz                  | 500kHz                |
+| FREQ PIN | SWITCHING FREQUENCY | SWITCHING FREQUENCY | SWITCHING FREQUENCY |
+| - | - | - | - |
+|  | VOUTA | VOUTB | VOUTC |
+| Connected to VDD through open resistor R24 | 250kHz | 500kHz | 250kHz |
+| Connected to REF through open resistor R20 | 375kHz | 750kHz | 375kHz |
+| Connected to GND through 0 I resistor R21* | 500kHz | 1MHz | 500kHz |
 
 * Default position.
 
 Table 3. Jumper JU1 Functions
 
-| SHUNT POSITION   | IND CONNECTS TO REGULATOR                         |
-|------------------|---------------------------------------------------|
-| 1-2*             | VOUTA                                             |
-| 1-3              | VOUTB                                             |
-| 1-4              | VOUTC (only for custom setups with VOUTC > VOUTD) |
+| SHUNT POSITION | IND CONNECTS TO REGULATOR |
+| - | - |
+| 1-2* | VOUTA |
+| 1-3 | VOUTB |
+| 1-4 | VOUTC (only for custom setups with VOUTC > VOUTD) |
 
 * Default position.
 
@@ -325,10 +325,10 @@ Figure 7. MAX17019 EV Kit Component Placement GuideSolder Side
 
 Features
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                       | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------|-----------------|
-|                 0 | 9/09            | Initial release                                                   | -               |
-|                 1 | 4/15            | Deleted automotive reference from the General Description section | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/09 | Initial release | - |
+| 1 | 4/15 | Deleted automotive reference from the General Description section | 1 |
 
 <!-- image -->
 

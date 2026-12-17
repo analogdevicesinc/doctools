@@ -5,23 +5,23 @@ The MAX3885 evaluation kit (EV kit) simplifies evaluation  of  the  MAX3885 2.48
 
 ## Component Suppliers
 
-| SUPPLIER       | PHONE        | WEBSITE           |
-|----------------|--------------|-------------------|
-| Coilcraft      | 847-639-6400 | www.coilcraft.com |
-| Vishay Sprague | 603-224-1961 | www.vishay.com    |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
+| Vishay Sprague | 603-224-1961 | www.vishay.com |
 
 Note: Please indicate that you are using the MAX3885 when contacting these component suppliers.
 
-| DESIGNATION                                                                         |   QTY | DESCRIPTION                                              |
-|-------------------------------------------------------------------------------------|-------|----------------------------------------------------------|
-| C1, C3, C5, C7, C12-C21                                                             |    14 | 0.1μF, 25V min, 10% ceramic caps (0603)                  |
-| C2, C4, C6, C8                                                                      |     0 | Not installed (shorted by PC board trace)                |
-| C9                                                                                  |     1 | 33μF, 10V min, ±10% tantalum cap Sprague 293D336X0010C2  |
-| C10                                                                                 |     1 | 2.2μF, 10V min, ±10% tantalum cap Sprague 293D225X0010A2 |
-| C11                                                                                 |     0 | Not installed (open)                                     |
-| R1, R3, R5, R7                                                                      |     4 | 133 , 1% resistors (0603)                                |
-| R2, R4, R6, R8                                                                      |     4 | 86.6 , 1% resistors (0603)                               |
-| R12, R15, R18, R21, R24, R27, R30, R33, R36, R39, R42, R45, R48, R53, R56, R59, R62 |    17 | 100 , 1% resistors (0603)                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5, C7, C12-C21 | 14 | 0.1μF, 25V min, 10% ceramic caps (0603) |
+| C2, C4, C6, C8 | 0 | Not installed (shorted by PC board trace) |
+| C9 | 1 | 33μF, 10V min, ±10% tantalum cap Sprague 293D336X0010C2 |
+| C10 | 1 | 2.2μF, 10V min, ±10% tantalum cap Sprague 293D225X0010A2 |
+| C11 | 0 | Not installed (open) |
+| R1, R3, R5, R7 | 4 | 133 , 1% resistors (0603) |
+| R2, R4, R6, R8 | 4 | 86.6 , 1% resistors (0603) |
+| R12, R15, R18, R21, R24, R27, R30, R33, R36, R39, R42, R45, R48, R53, R56, R59, R62 | 17 | 100 , 1% resistors (0603) |
 
 <!-- image -->
 
@@ -33,22 +33,22 @@ Note: Please indicate that you are using the MAX3885 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | IC PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX3885EVKIT | -40 ° C to +85 ° C | 64 TQFP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3885EVKIT | -40 ° C to +85 ° C | 64 TQFP |
 
 ## Component List
 
-| DESIGNATION                                                                                                                                                   |   QTY | DESCRIPTION                            |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|----------------------------------------|
-| R13, R14, R16, R17, R19, R20, R22, R23, R25, R26, R28, R29, R31, R32, R34, R35, R37, R38, R40, R41, R43, R44, R46, R47, R49-R52, R54, R55, R57, R58, R60, R61 |     0 | Not installed                          |
-| J1-J6                                                                                                                                                         |     6 | SMA connectors (PC mount)              |
-| J7-J40                                                                                                                                                        |    34 | SMB connectors (PC mount)              |
-| L1                                                                                                                                                            |     1 | 56nH inductor Coilcraft 0805CS-560XKBC |
-| IN1, IN2                                                                                                                                                      |     2 | Test points                            |
-| U1                                                                                                                                                            |     1 | MAX3885ECB                             |
-| None                                                                                                                                                          |     1 | MAX3885 EV kit PC board                |
-| None                                                                                                                                                          |     1 | MAX3885 data sheet                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R13, R14, R16, R17, R19, R20, R22, R23, R25, R26, R28, R29, R31, R32, R34, R35, R37, R38, R40, R41, R43, R44, R46, R47, R49-R52, R54, R55, R57, R58, R60, R61 | 0 | Not installed |
+| J1-J6 | 6 | SMA connectors (PC mount) |
+| J7-J40 | 34 | SMB connectors (PC mount) |
+| L1 | 1 | 56nH inductor Coilcraft 0805CS-560XKBC |
+| IN1, IN2 | 2 | Test points |
+| U1 | 1 | MAX3885ECB |
+| None | 1 | MAX3885 EV kit PC board |
+| None | 1 | MAX3885 data sheet |
 
 1
 
@@ -160,8 +160,8 @@ Figure 7.  MAX3885 EV Kit PC Board Layout-Ground Plane
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                   |   PAGES CHANGED |
-|-------------------|-----------------|---------------------------------------------------------------|-----------------|
-|                 3 | 12/07           | Replaced Doc ID#, added Component Supplier website addresses. |               1 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 3 | 12/07 | Replaced Doc ID#, added Component Supplier website addresses. | 1 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Maxim Integrated Products, 120 San Gabriel Drive, Sunnyvale, CA  94086 408-737-7600

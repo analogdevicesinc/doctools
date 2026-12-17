@@ -5,18 +5,18 @@ The MAX8643 evaluation kit (EV kit) is a fully assembled and tested PCB that dem
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1, C2        |     2 | 22µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226K  |
-| C3, C9        |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K  |
-| C4, C6        |     2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K |
-| C5            |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K     |
-| C7, C13, C14  |     0 | Not installed, ceramic capacitors (0603)                          |
-| C8            |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223K |
-| C10           |     1 | 560pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H561K   |
-| C11           |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K  |
-| C12           |     1 | 33pF ±5pF, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H330CT   |
-| C15           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 22µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226K |
+| C3, C9 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C4, C6 | 2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K |
+| C5 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
+| C7, C13, C14 | 0 | Not installed, ceramic capacitors (0603) |
+| C8 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223K |
+| C10 | 1 | 560pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H561K |
+| C11 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K |
+| C12 | 1 | 33pF ±5pF, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H330CT |
+| C15 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
 
 Component List continued on next page.
 
@@ -39,8 +39,8 @@ Component List continued on next page.
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE          |
-|---------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8643EVKIT+ | 0°C to +70°C | 24 TQFN (4mm x 4mm) |
 
 ## Quick Start
@@ -66,32 +66,32 @@ The MAX8643 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------------|
-| JU1, JU2      |     2 | 2-pin headers                                                                                                                 |
-| JU3, JU4      |     2 | 3-pin headers                                                                                                                 |
-| L1            |     1 | 0.47µH, 7.6m Ω , 9.6A inductor (7.7mm x 7mm x 2mm) TOKO FDV0620-R47                                                           |
-| R1            |     1 | 10 Ω ±5%, resistor (0603) lead free                                                                                           |
-| R2            |     1 | 10k Ω ±5% resistor (0603) lead free                                                                                           |
-| R3            |     1 | 1k Ω ±5%, resistor (0603) lead free                                                                                           |
-| R4            |     1 | 2.67k Ω ±1%, resistor (0603) lead free                                                                                        |
-| R5            |     1 | 20k Ω ±5% resistor (0603) lead free                                                                                           |
-| R6            |     1 | 158 Ω ±1% resistor (0603) lead free                                                                                           |
-| R7            |     1 | 49.9k Ω ±1% resistor (0603) lead free                                                                                         |
-| R8            |     0 | Not installed, resistor (0603). Must be 8.06k Ω ±1% resistor (0603) when populated for adjustable output voltage programming. |
-| R9            |     0 | Not installed, resistor (0603) for adjustable output voltage programming                                                      |
-| R10           |     1 | 2.2 Ω ±5% resistor (0603) lead free                                                                                           |
-| U1            |     1 | MAX8643ETG+ (24-pin, 4mm x 4mm TQFN)                                                                                          |
-| -             |     5 | Shunts                                                                                                                        |
-| -             |     1 | MAX8643 EV kit PCB                                                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3, JU4 | 2 | 3-pin headers |
+| L1 | 1 | 0.47µH, 7.6m Ω , 9.6A inductor (7.7mm x 7mm x 2mm) TOKO FDV0620-R47 |
+| R1 | 1 | 10 Ω ±5%, resistor (0603) lead free |
+| R2 | 1 | 10k Ω ±5% resistor (0603) lead free |
+| R3 | 1 | 1k Ω ±5%, resistor (0603) lead free |
+| R4 | 1 | 2.67k Ω ±1%, resistor (0603) lead free |
+| R5 | 1 | 20k Ω ±5% resistor (0603) lead free |
+| R6 | 1 | 158 Ω ±1% resistor (0603) lead free |
+| R7 | 1 | 49.9k Ω ±1% resistor (0603) lead free |
+| R8 | 0 | Not installed, resistor (0603). Must be 8.06k Ω ±1% resistor (0603) when populated for adjustable output voltage programming. |
+| R9 | 0 | Not installed, resistor (0603) for adjustable output voltage programming |
+| R10 | 1 | 2.2 Ω ±5% resistor (0603) lead free |
+| U1 | 1 | MAX8643ETG+ (24-pin, 4mm x 4mm TQFN) |
+| - | 5 | Shunts |
+| - | 1 | MAX8643 EV kit PCB |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | www.component.tdk.com |
-| TOKO       | 800-745-8656 | www.toko.com          |
-| Vishay     | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| TOKO | 800-745-8656 | www.toko.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8643 when contacting these component suppliers.
 
@@ -111,17 +111,17 @@ The MAX8643 EV kit comes preset to a 1.8V output voltage. As shown in Table 1, t
 
 ## Table 1. CTL1 and CTL2 Output Voltage Selection
 
-| CTL1/JU3    | CTL2/JU4    | V OUT (V)               |
-|-------------|-------------|-------------------------|
-| 2-3         | 2-3         | 0.6 or external divider |
-| 1-2         | 1-2         | 0.7                     |
-| 2-3         | Unconnected | 0.8                     |
-| 2-3         | 1-2         | 1.0                     |
-| Unconnected | 2-3         | 1.2                     |
-| Unconnected | Unconnected | 1.5                     |
-| Unconnected | 1-2         | 1.8                     |
-| 1-2         | 2-3         | 2.0                     |
-| 1-2         | Unconnected | 2.5                     |
+| CTL1/JU3 | CTL2/JU4 | V OUT (V) |
+| - | - | - |
+| 2-3 | 2-3 | 0.6 or external divider |
+| 1-2 | 1-2 | 0.7 |
+| 2-3 | Unconnected | 0.8 |
+| 2-3 | 1-2 | 1.0 |
+| Unconnected | 2-3 | 1.2 |
+| Unconnected | Unconnected | 1.5 |
+| Unconnected | 1-2 | 1.8 |
+| 1-2 | 2-3 | 2.0 |
+| 1-2 | Unconnected | 2.5 |
 
 When the output voltage of the MAX8643 is programmed to a preset voltage, Ri is internal to the IC and R9 is not installed (Figure 1b).
 

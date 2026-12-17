@@ -11,11 +11,11 @@ SMD    Maxim
 
 E          K
 
-| Outline Letter   | Outline Letter   | Mil-Std-1835           | Case Outline       | Package Code   |
-|------------------|------------------|------------------------|--------------------|----------------|
-| SMD              | Maxim            |                        |                    |                |
-| E                | K                | GDIP1-T16 or CDIP2-T16 | 16 LEAD            | J16            |
-| 2                | Z                | CQCC1-N20              | 20-Pin Ceramic LCC | L20            |
+| Outline Letter | Outline Letter | Mil-Std-1835 | Case Outline | Package Code |
+| - | - | - | - | - |
+| SMD | Maxim |  |  |  |
+| E | K | GDIP1-T16 or CDIP2-T16 | 16 LEAD | J16 |
+| 2 | Z | CQCC1-N20 | 20-Pin Ceramic LCC | L20 |
 
 ## Absolute Maximum Ratings -
 
@@ -217,83 +217,83 @@ Crosstalk (channel-to-channel) 2/ ..............................................
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied.  Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
-| ----------------------------   | Electrical Characteristics of DG403/883B for   | 19-0337   |   Rev. B |
-|--------------------------------|------------------------------------------------|-----------|----------|
-| ----------------------------   | SMD 5962-89763                                 | Page 2 of |        6 |
+| ---------------------------- | Electrical Characteristics of DG403/883B for | 19-0337 | Rev. B |
+| - | - | - | - |
+| ---------------------------- | SMD 5962-89763 | Page 2 of | 6 |
 
 ## TABLE 1.   ELECTRICAL TESTS
 
-| TEST                                                | Symbol             | CONDITIONS -55 ° C <=T A <= +125 ° C V + =+15V, V - =-15V, GND=0V V INH =2.4V, V INL =0.8V, V L =5V Unless otherwise specified   | Group A Subgroup   | Device type   | Limits Min   | Limits Max   | Units   |
-|-----------------------------------------------------|--------------------|----------------------------------------------------------------------------------------------------------------------------------|--------------------|---------------|--------------|--------------|---------|
-| SWITCH                                              |                    |                                                                                                                                  |                    |               |              |              |         |
-| Analog-Signal Range                                 | V ANALOG           |                                                                                                                                  | 1,2,3              | All           | -15          | 15           | V       |
-| Drain-Source ON Resistance                          | r DS(ON)           | V + =+13.5V, V - =-13.5V, I S =-10mA, V D = ± 10V, V INH =2.4V, V INL =0.8V                                                      | 1 2,3              | All           |              | 30 45        | Ω       |
-| Drain-SourceON Resistance Matching between Channels | ∆ r DS (ON)        | V + =+16.5V, V - =-16.5V, I S =-10mA, V D =+5V, 0V, -5V                                                                          | 1 2,3              | All           |              | 3.0 5.0      | Ω       |
-| Switch-OFF Leakage Current                          | I S(OFF)           | V + =+16.5V, V - =-16.5V, V D = ± 15.5V, V S = ± 15.5V                                                                           | 1 2                | All           | -0.25 -20    | 0.25 20      | nA      |
-| Drain-OFF Leakage Current                           | I D(OFF)           | V + =+16.5V, V - =-16.5V, V D = ± 15.5V, V S = ± 15.5V                                                                           | 1 2                | All           | -0.25 -20    | 0.25 20      | nA      |
-| Drain-ON Leakage Current                            | I D(ON) or I S(ON) | V + =+16.5V, V - =-16.5V, V D = ± 15.5V, V S = ± 15.5V                                                                           | 1 2                | All           | 0.4 40       | 0.4 40       | nA      |
-| INPUT                                               |                    |                                                                                                                                  |                    |               |              |              |         |
-| Input Current/Voltage High                          | I INH              | V IN = 2.4V, all others = 0.8V                                                                                                   | 1,2                | All           | -1.0         | 1.0          | µ A     |
-| Input Current/Voltage Low                           | I INL              | V IN = 0.8V, all others = 2.4V                                                                                                   | 1,2                | All           | -1.0         | 1.0          | µ A     |
-| SUPPLY                                              |                    |                                                                                                                                  |                    |               |              |              |         |
-| Power-Supply Range                                  |                    |                                                                                                                                  |                    |               | ± 4.5        | ± 20         | V       |
-| Positive Supply Current                             | I+                 | All channels on or off, V + =+16.5V, V - =-16.5V, V IN =0V or 5V                                                                 | 1 2,3              | All           | -1.0 -5.0    | 1.0 5.0      | µ A     |
-| Negative Supply Current                             | I-                 | All channels on or off, V + =+16.5V, V - =-16.5V, V IN =0V or 5V                                                                 | 1 2,3              | All           | -1.0 -5.0    | 1.0 5.0      | µ A     |
-| Logic Supply Current                                | I L                | All channels on or off, V + =+16.5V, V - =-16.5V, V IN =0V or 5V                                                                 | 1 2,3              | All           | -1.0 -5.0    | 1.0 5.0      | µ A     |
-| Ground Current                                      | I GND              | All channels on or off, V + =+16.5V, V - =-16.5V, V IN =0V or 5V                                                                 | 1 2,3              | All           | -1.0 -5.0    | 1.0 5.0      | µ A     |
-| DYNAMIC                                             |                    |                                                                                                                                  |                    |               |              |              |         |
-| Turn-On Time                                        | t ON               | R L =300 Ω , CL=35pF, Figure 1                                                                                                   | 9 10,11            | All           |              | 150 275      | ns      |
-| Turn-Off Time                                       | t OFF              | R L =300 Ω , CL=35pF, Figure 2                                                                                                   | 9 10 11            | All           |              | 100 250 175  | ns      |
-| Break-Before- Make Delay                            | t D                | R L =300 Ω , CL=35pF, Figure 3                                                                                                   | 9                  | All           | 10           | 150          | ns      |
+| TEST | Symbol | CONDITIONS -55 ° C <=T A <= +125 ° C V + =+15V, V - =-15V, GND=0V V INH =2.4V, V INL =0.8V, V L =5V Unless otherwise specified | Group A Subgroup | Device type | Limits Min | Limits Max | Units |
+| - | - | - | - | - | - | - | - |
+| SWITCH |  |  |  |  |  |  |  |
+| Analog-Signal Range | V ANALOG |  | 1,2,3 | All | -15 | 15 | V |
+| Drain-Source ON Resistance | r DS(ON) | V + =+13.5V, V - =-13.5V, I S =-10mA, V D = ± 10V, V INH =2.4V, V INL =0.8V | 1 2,3 | All |  | 30 45 | Ω |
+| Drain-SourceON Resistance Matching between Channels | ∆ r DS (ON) | V + =+16.5V, V - =-16.5V, I S =-10mA, V D =+5V, 0V, -5V | 1 2,3 | All |  | 3.0 5.0 | Ω |
+| Switch-OFF Leakage Current | I S(OFF) | V + =+16.5V, V - =-16.5V, V D = ± 15.5V, V S = ± 15.5V | 1 2 | All | -0.25 -20 | 0.25 20 | nA |
+| Drain-OFF Leakage Current | I D(OFF) | V + =+16.5V, V - =-16.5V, V D = ± 15.5V, V S = ± 15.5V | 1 2 | All | -0.25 -20 | 0.25 20 | nA |
+| Drain-ON Leakage Current | I D(ON) or I S(ON) | V + =+16.5V, V - =-16.5V, V D = ± 15.5V, V S = ± 15.5V | 1 2 | All | 0.4 40 | 0.4 40 | nA |
+| INPUT |  |  |  |  |  |  |  |
+| Input Current/Voltage High | I INH | V IN = 2.4V, all others = 0.8V | 1,2 | All | -1.0 | 1.0 | µ A |
+| Input Current/Voltage Low | I INL | V IN = 0.8V, all others = 2.4V | 1,2 | All | -1.0 | 1.0 | µ A |
+| SUPPLY |  |  |  |  |  |  |  |
+| Power-Supply Range |  |  |  |  | ± 4.5 | ± 20 | V |
+| Positive Supply Current | I+ | All channels on or off, V + =+16.5V, V - =-16.5V, V IN =0V or 5V | 1 2,3 | All | -1.0 -5.0 | 1.0 5.0 | µ A |
+| Negative Supply Current | I- | All channels on or off, V + =+16.5V, V - =-16.5V, V IN =0V or 5V | 1 2,3 | All | -1.0 -5.0 | 1.0 5.0 | µ A |
+| Logic Supply Current | I L | All channels on or off, V + =+16.5V, V - =-16.5V, V IN =0V or 5V | 1 2,3 | All | -1.0 -5.0 | 1.0 5.0 | µ A |
+| Ground Current | I GND | All channels on or off, V + =+16.5V, V - =-16.5V, V IN =0V or 5V | 1 2,3 | All | -1.0 -5.0 | 1.0 5.0 | µ A |
+| DYNAMIC |  |  |  |  |  |  |  |
+| Turn-On Time | t ON | R L =300 Ω , CL=35pF, Figure 1 | 9 10,11 | All |  | 150 275 | ns |
+| Turn-Off Time | t OFF | R L =300 Ω , CL=35pF, Figure 2 | 9 10 11 | All |  | 100 250 175 | ns |
+| Break-Before- Make Delay | t D | R L =300 Ω , CL=35pF, Figure 3 | 9 | All | 10 | 150 | ns |
 
-| ----------------------------   | Electrical Characteristics of DG403/883B for   | 19-0337   |   Rev. B |
-|--------------------------------|------------------------------------------------|-----------|----------|
-| ----------------------------   | SMD 5962-89763                                 | Page 3 of |        6 |
+| ---------------------------- | Electrical Characteristics of DG403/883B for | 19-0337 | Rev. B |
+| - | - | - | - |
+| ---------------------------- | SMD 5962-89763 | Page 3 of | 6 |
 
 FIGURE 1:   SWITCHING TIME TEST CIRCUIT: See Commercial Data Sheet FIGURE 2:   SWITCHING TIME TEST CIRCUIT: See Commercial Data Sheet FIGURE 3:   BREAK-BEFORE-MAKE INTERVAL: See Commercial Data Sheet
 
-| ORDERING INFORMATION:   | ORDERING INFORMATION:   | SMD Number      |
-|-------------------------|-------------------------|-----------------|
-| DG403AK/883B            | 16 CDIP                 | 5962-8976301MEA |
-| DG403AZ/883B            | 20 LCC                  | 5962-8976301M2C |
+| ORDERING INFORMATION: | ORDERING INFORMATION: | SMD Number |
+| - | - | - |
+| DG403AK/883B | 16 CDIP | 5962-8976301MEA |
+| DG403AZ/883B | 20 LCC | 5962-8976301M2C |
 
 ## TRUTH TABLES:
 
-| DG403   | DG403       | DG403        |
-|---------|-------------|--------------|
-| LOGIC   | SWITCHES 1, | SWITCHES 3,4 |
-| 0       | OFF         | ON           |
-| 1       | ON          | OFF          |
+| DG403 | DG403 | DG403 |
+| - | - | - |
+| LOGIC | SWITCHES 1, | SWITCHES 3,4 |
+| 0 | OFF | ON |
+| 1 | ON | OFF |
 
 ## TERMINAL CONNECTIONS :
 
-|    | DG403   | DG403   |
-|----|---------|---------|
-|    | J16     | LCC20   |
-|  1 | D1      | NC      |
-|  2 | NC      | D1      |
-|  3 | D3      | NC      |
-|  4 | S3      | D3      |
-|  5 | S4      | S3      |
-|  6 | D4      | NC      |
-|  7 | NC      | S4      |
-|  8 | D2      | D4      |
-|  9 | S2      | NC      |
-| 10 | IN2     | D2      |
-| 11 | V+      | NC      |
-| 12 | V L     | S2      |
-| 13 | GND     | IN2     |
-| 14 | V-      | V+      |
-| 15 | IN1     | V L     |
-| 16 | S1      | NC      |
-| 17 |         | GND     |
-| 18 |         | V-      |
-| 19 |         | IN1     |
-| 20 |         | S1      |
+|  | DG403 | DG403 |
+| - | - | - |
+|  | J16 | LCC20 |
+| 1 | D1 | NC |
+| 2 | NC | D1 |
+| 3 | D3 | NC |
+| 4 | S3 | D3 |
+| 5 | S4 | S3 |
+| 6 | D4 | NC |
+| 7 | NC | S4 |
+| 8 | D2 | D4 |
+| 9 | S2 | NC |
+| 10 | IN2 | D2 |
+| 11 | V+ | NC |
+| 12 | V L | S2 |
+| 13 | GND | IN2 |
+| 14 | V- | V+ |
+| 15 | IN1 | V L |
+| 16 | S1 | NC |
+| 17 |  | GND |
+| 18 |  | V- |
+| 19 |  | IN1 |
+| 20 |  | S1 |
 
-| ----------------------------   | Electrical Characteristics of DG403/883B for   | 19-0337   |   Rev. B |
-|--------------------------------|------------------------------------------------|-----------|----------|
-| ----------------------------   | SMD 5962-89763                                 | Page 4 of |        6 |
+| ---------------------------- | Electrical Characteristics of DG403/883B for | 19-0337 | Rev. B |
+| - | - | - | - |
+| ---------------------------- | SMD 5962-89763 | Page 4 of | 6 |
 
 ## QUALITY ASSURANCE
 
@@ -322,16 +322,16 @@ Quality conformance inspection shall be in accordance with Method 5005 of Mil-St
 
 ## TABLE 2.                             ELECTRICAL TEST REQUIREMENTS
 
-| Mil-Std-883 Test Requirements                             | Subgroups per Method 5005, Table 1   |
-|-----------------------------------------------------------|--------------------------------------|
-| Interim Electric Parameters Method 5004                   | 1                                    |
-| Final Electrical Parameters Method 5005                   | 1*, 2, 3, 9, 10**, 11**              |
-| Group A Test Requirements Method 5005                     | 1, 2, 3, 9, 10**, 11**               |
-| Group C and D End-Point Electrical Parameters Method 5005 | 1                                    |
+| Mil-Std-883 Test Requirements | Subgroups per Method 5005, Table 1 |
+| - | - |
+| Interim Electric Parameters Method 5004 | 1 |
+| Final Electrical Parameters Method 5005 | 1*, 2, 3, 9, 10**, 11** |
+| Group A Test Requirements Method 5005 | 1, 2, 3, 9, 10**, 11** |
+| Group C and D End-Point Electrical Parameters Method 5005 | 1 |
 
 *     PDA applies to Subgroup 1 only.
 - **    Subgroups 10 and 11 if not tested shall be guaranteed to the limits specified in Table 1.
 
-| ----------------------------   | Electrical Characteristics of DG403/883B for   | 19-0337   |   Rev. B |
-|--------------------------------|------------------------------------------------|-----------|----------|
-|                                | SMD 5962-89763                                 | Page 5 of |        6 |
+| ---------------------------- | Electrical Characteristics of DG403/883B for | 19-0337 | Rev. B |
+| - | - | - | - |
+|  | SMD 5962-89763 | Page 5 of | 6 |

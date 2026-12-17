@@ -16,37 +16,37 @@ The MAX9943 evaluation kit (EV kit) is a fully assembled and  tested  PCB  that 
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9943EVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                            |
-|-----------------|-------|------------------------------------------------------------------------|
-| C1, C2          |     2 | 10 F F Q 20%, 25V tantalum capacitors (C size) AVX TAJC106M025R        |
-| C3, C4          |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
-| C5              |     0 | Not installed, capacitor (0603)                                        |
-| GND             |     5 | Multipurpose test points, black                                        |
-| JU1, JU2        |     2 | 3-pin headers                                                          |
-| OUT, VIN-, VIN+ |     3 | Multipurpose test points, white                                        |
-| R1, R2          |     2 | 1k I Q 5% resistors (0603)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10 F F Q 20%, 25V tantalum capacitors (C size) AVX TAJC106M025R |
+| C3, C4 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C5 | 0 | Not installed, capacitor (0603) |
+| GND | 5 | Multipurpose test points, black |
+| JU1, JU2 | 2 | 3-pin headers |
+| OUT, VIN-, VIN+ | 3 | Multipurpose test points, white |
+| R1, R2 | 2 | 1k I Q 5% resistors (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| R3            |     1 | 0 I Q 5% resistor (0603)                                                  |
-| R4            |     0 | Not installed, 1W through-hole resistor                                   |
-| U1            |     1 | High-voltage, precision, low- power op amp (6 TDFN-EP*) Maxim MAX9943ATT+ |
-| VCC, VEE      |     2 | Multipurpose test points, red                                             |
-| -             |     1 | PCB: MAX9943 EVALUATION KIT+                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 0 I Q 5% resistor (0603) |
+| R4 | 0 | Not installed, 1W through-hole resistor |
+| U1 | 1 | High-voltage, precision, low- power op amp (6 TDFN-EP*) Maxim MAX9943ATT+ |
+| VCC, VEE | 2 | Multipurpose test points, red |
+| - | 1 | PCB: MAX9943 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX9943 when contacting these component suppliers.
@@ -76,12 +76,12 @@ The  MAX9943  EV  kit  is  fully  assembled  and  tested. Follow the steps below
 
 ## Table 1. Jumper Descriptions (JU1, JU2)
 
-| CONFIGURATION   | JUMPER   | SHUNT POSITIONS   | DESCRIPTION                                                                                         |
-|-----------------|----------|-------------------|-----------------------------------------------------------------------------------------------------|
-| Noninverting    | JU1      | 1-2*              | where V VIN+ is the voltage applied at the VIN+ test point. OUT VIN R2 V 1 x V R1 +   = +     |
-| Noninverting    | JU2      | 2-3*              | where V VIN+ is the voltage applied at the VIN+ test point. OUT VIN R2 V 1 x V R1 +   = +     |
-| Inverting       | JU1      | 2-3               | where V VIN- is the voltage applied at the VIN- test point. OUT VIN R2 V - x V R1 = -               |
-| Inverting       | JU2      | 1-2               | where V VIN- is the voltage applied at the VIN- test point. OUT VIN R2 V - x V R1 = -               |
+| CONFIGURATION | JUMPER | SHUNT POSITIONS | DESCRIPTION |
+| - | - | - | - |
+| Noninverting | JU1 | 1-2* | where V VIN+ is the voltage applied at the VIN+ test point. OUT VIN R2 V 1 x V R1 +   = +     |
+| Noninverting | JU2 | 2-3* | where V VIN+ is the voltage applied at the VIN+ test point. OUT VIN R2 V 1 x V R1 +   = +     |
+| Inverting | JU1 | 2-3 | where V VIN- is the voltage applied at the VIN- test point. OUT VIN R2 V - x V R1 = - |
+| Inverting | JU2 | 1-2 | where V VIN- is the voltage applied at the VIN- test point. OUT VIN R2 V - x V R1 = - |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

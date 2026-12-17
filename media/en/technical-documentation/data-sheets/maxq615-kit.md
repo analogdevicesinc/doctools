@@ -43,23 +43,23 @@ Figure 2. MAXQ615 EV Kit System Block Diagram
 
 Windows is a registered trademark of Microsoft Corp. IAR Embedded Workbench is a registered trademark of IAR Systems AB. MAXQ is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                |
-|-----------------------|-------|------------------------------------------------------------|
-| C1, C7, C10- C12, C14 |     6 | 1 F F, 16V ceramic capacitors (0603)                       |
-| C2                    |     1 | 2.2 F F, 6.3V ceramic capacitor (0603)                     |
-| C3, C6, C8, C9, C13   |     5 | 100nF, 16V ceramic capacitors (0603)                       |
-| C4                    |     1 | 10nF, 25V ceramic capacitor (0603)                         |
-| C5                    |     1 | 4.7 F F, 10V ceramic capacitor (0603)                      |
-| D1, D5, D6            |     3 | Surface-mount, 570nm green LEDs (0603) LG L29K-G2J1-24-Z   |
-| D2                    |     1 | SMAJ5.0A (DO-214AC, SMA)                                   |
-| D3, D4                |     2 | CGRM4001-G (SOD-123F)                                      |
-| F1                    |     1 | Fuse 200mA resettable (0603) MF-FSMF020X-2                 |
-| J1                    |     1 | 2.5mm power jack, through-hole mount, center post positive |
-| J2                    |     1 | 2 x 5 header pins, 0.1in spacing                           |
-| JU1-JU12              |    12 | 2 x 2 header pins, 0.1in spacing                           |
-| MH1-MH4               |     4 | Mounting holes                                             |
-| R1                    |     1 | 845 I Q 1%, 1/10W SMD resistor (0603)                      |
-| R2, R9                |     2 | 10k I Q 1%, 1/10W SMD resistors (0603)                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7, C10- C12, C14 | 6 | 1 F F, 16V ceramic capacitors (0603) |
+| C2 | 1 | 2.2 F F, 6.3V ceramic capacitor (0603) |
+| C3, C6, C8, C9, C13 | 5 | 100nF, 16V ceramic capacitors (0603) |
+| C4 | 1 | 10nF, 25V ceramic capacitor (0603) |
+| C5 | 1 | 4.7 F F, 10V ceramic capacitor (0603) |
+| D1, D5, D6 | 3 | Surface-mount, 570nm green LEDs (0603) LG L29K-G2J1-24-Z |
+| D2 | 1 | SMAJ5.0A (DO-214AC, SMA) |
+| D3, D4 | 2 | CGRM4001-G (SOD-123F) |
+| F1 | 1 | Fuse 200mA resettable (0603) MF-FSMF020X-2 |
+| J1 | 1 | 2.5mm power jack, through-hole mount, center post positive |
+| J2 | 1 | 2 x 5 header pins, 0.1in spacing |
+| JU1-JU12 | 12 | 2 x 2 header pins, 0.1in spacing |
+| MH1-MH4 | 4 | Mounting holes |
+| R1 | 1 | 845 I Q 1%, 1/10W SMD resistor (0603) |
+| R2, R9 | 2 | 10k I Q 1%, 1/10W SMD resistors (0603) |
 
 ## Detailed Description
 
@@ -81,19 +81,19 @@ The MAXQ615 EV kit can be powered in several ways. The board can be powered from
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| R3, R4        |     2 | 1.8k I Q 1%, 1/10W SMD resistors (0603)               |
-| R5, R7        |     2 | 110 I Q 1%, 1/10W SMD resistors (0603)                |
-| R6, R8        |     2 | 402 I Q 1%, 1/10W SMD resistors (0603)                |
-| SW1-SW3       |     2 | SPST normally open pushbutton switches, 6mm, B3S-1002 |
-| TP1-TP21      |    21 | Test points                                           |
-| U1            |     1 | 150mA linear regulator (5 SOT23) Maxim MAX8877EUK33+  |
-| U2            |     1 | Serial 2-channel ADC (8 SOT23) Maxim MAX1118          |
-| U3            |     1 | I 2 C temperature sensor (5 SOT23) Maxim DS1775       |
-| U4            |     1 | Microcontroller (16 TQFN-EP) Maxim MAXQ615-F00+       |
-| XU1           |     1 | Microcontroller socket Maxim MAXQ615-F00+             |
-| -             |     0 | PCB: MAXQ615 EV KIT                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R4 | 2 | 1.8k I Q 1%, 1/10W SMD resistors (0603) |
+| R5, R7 | 2 | 110 I Q 1%, 1/10W SMD resistors (0603) |
+| R6, R8 | 2 | 402 I Q 1%, 1/10W SMD resistors (0603) |
+| SW1-SW3 | 2 | SPST normally open pushbutton switches, 6mm, B3S-1002 |
+| TP1-TP21 | 21 | Test points |
+| U1 | 1 | 150mA linear regulator (5 SOT23) Maxim MAX8877EUK33+ |
+| U2 | 1 | Serial 2-channel ADC (8 SOT23) Maxim MAX1118 |
+| U3 | 1 | I 2 C temperature sensor (5 SOT23) Maxim DS1775 |
+| U4 | 1 | Microcontroller (16 TQFN-EP) Maxim MAXQ615-F00+ |
+| XU1 | 1 | Microcontroller socket Maxim MAXQ615-F00+ |
+| - | 0 | PCB: MAXQ615 EV KIT |
 
 on-board linear regulator (U1) regulates the +3.3V VDD power rail that is used by the MAXQ615.
 
@@ -115,20 +115,20 @@ The  EV  kit  board  includes  a  DS1775  I 2 C  temperature sensor (U3). By con
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | SETTING   | EFFECT OF SETTING                                                                                                                                                                                                                                                 |
-|----------|-----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Open      | No on-board supply is connected to the V DD rail. To operate the EV kit, an external bench supply must be connected to JU1.2 or one of the V DD test points. Refer to the MAXQ615 IC data sheet for acceptable operating range information for the V DD supply.   |
-| JU1      | *Closed   | The +3.3V output from the on-board linear regulator (U1) is connected to the V DD rail. This supply will be used to power the MAXQ615 (as long as JU2 is closed), as well as the demo components U2 and U3 and the LEDs D5 and D6.                                |
-| JU2      | Open      | No power is provided to the MAXQ615. This position should only be used when connecting a current meter between JU2.1 and JU2.2 to measure power consumption by the MAXQ615.                                                                                       |
-| JU2      | *Closed   | The V DD pin on the MAXQ615 is connected to the on-board V DD power supply rail.                                                                                                                                                                                  |
-| JU3      | Open      | The 5V pin on the JTAG cable is not connected to the on-board linear regulator supply input. If this position is used, then either a 5V external supply must be connected to J1 or a bench supply must be connected to JU1.2 or a V DD test point (with JU1 open) |
-| JU3      | Closed    | The MAXQ615 EV kit may be powered directly through the USB-to-JTAG adapter's 5V supply (from the USB bus supply)                                                                                                                                                  |
-| JU4      | Open      | No effect                                                                                                                                                                                                                                                         |
-| JU4      | Closed    | The channel 1 input (CH1) on the ADC U2 is connected between LED D5 and R6 (see the EV kit schematic). This can be used to measure the diode drop across D5, for demonstration purposes.                                                                          |
-| JU5      | Open      | No effect                                                                                                                                                                                                                                                         |
-| JU5      | Closed    | The channel 0 input (CH0) on the ADC U2 is connected between LED D6 and R8 (refer to the kit schematic). This can be used to measure the diode drop across D6, for demonstration purposes.                                                                        |
-| JU6      | Open      | No effect                                                                                                                                                                                                                                                         |
-| JU6      | Closed    | The 'start conversion on falling edge' pin on the MAX1118 (U2) is connected to pin P0.3 on the MAXQ615. Refer to the MAX1118 IC data sheet for more information on initiating A/D conversions and reading conversion results.                                     |
+| JUMPER | SETTING | EFFECT OF SETTING |
+| - | - | - |
+| JU1 | Open | No on-board supply is connected to the V DD rail. To operate the EV kit, an external bench supply must be connected to JU1.2 or one of the V DD test points. Refer to the MAXQ615 IC data sheet for acceptable operating range information for the V DD supply. |
+| JU1 | *Closed | The +3.3V output from the on-board linear regulator (U1) is connected to the V DD rail. This supply will be used to power the MAXQ615 (as long as JU2 is closed), as well as the demo components U2 and U3 and the LEDs D5 and D6. |
+| JU2 | Open | No power is provided to the MAXQ615. This position should only be used when connecting a current meter between JU2.1 and JU2.2 to measure power consumption by the MAXQ615. |
+| JU2 | *Closed | The V DD pin on the MAXQ615 is connected to the on-board V DD power supply rail. |
+| JU3 | Open | The 5V pin on the JTAG cable is not connected to the on-board linear regulator supply input. If this position is used, then either a 5V external supply must be connected to J1 or a bench supply must be connected to JU1.2 or a V DD test point (with JU1 open) |
+| JU3 | Closed | The MAXQ615 EV kit may be powered directly through the USB-to-JTAG adapter's 5V supply (from the USB bus supply) |
+| JU4 | Open | No effect |
+| JU4 | Closed | The channel 1 input (CH1) on the ADC U2 is connected between LED D5 and R6 (see the EV kit schematic). This can be used to measure the diode drop across D5, for demonstration purposes. |
+| JU5 | Open | No effect |
+| JU5 | Closed | The channel 0 input (CH0) on the ADC U2 is connected between LED D6 and R8 (refer to the kit schematic). This can be used to measure the diode drop across D6, for demonstration purposes. |
+| JU6 | Open | No effect |
+| JU6 | Closed | The 'start conversion on falling edge' pin on the MAX1118 (U2) is connected to pin P0.3 on the MAXQ615. Refer to the MAX1118 IC data sheet for more information on initiating A/D conversions and reading conversion results. |
 
 ## MAXQ615 Evaluation Kit Evaluates: MAXQ615
 
@@ -144,20 +144,20 @@ Table 1 details the functions of the configurable jumpers on the EV kit board. S
 
 ## Table 1. Jumper Functions (continued)
 
-| JUMPER   | SETTING   | EFFECT OF SETTING                                                                                                                                                                             |
-|----------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU7      | Open      | No effect                                                                                                                                                                                     |
-| JU7      | Closed    | The DOUT pin on the MAX1118 is connected to the SPI 0 interface MISO pin (P0.1) on the MAXQ615.                                                                                               |
-| JU8      | Open      | No effect                                                                                                                                                                                     |
-| JU8      | Closed    | The SCLK pin on the MAX1118 is connected to the SPI 0 interface pin SCLK (P0.2) on the MAXQ615.                                                                                               |
-| JU9      | Open      | No effect                                                                                                                                                                                     |
-| JU9      | Closed    | Connects the SDA pin on the I 2 C temperature sensor (DS1775, U3) to the I 2 C SDA pin (P1.3) on the MAXQ615. Also connects the I 2 C bus pullup resistor (R3) to the SDA pin on the MAXQ615. |
-| JU10     | Open      | No effect                                                                                                                                                                                     |
-| JU10     | Closed    | Connects the SCL pin on the I 2 C temperature sensor (DS1775, U3) to the I 2 C SCL pin (P1.2) on the MAXQ615. Also connects the I 2 C bus pullup resistor (R4) to the SCL pin on the MAXQ615. |
-| JU11     | Open      | No effect                                                                                                                                                                                     |
-| JU11     | Closed    | Allows the green LED D5 to be controlled using the port pin P1.1 (driving the port pin low lights the LED). Also, pressing SW1 will both drive P1.1 low and cause the LED to light.           |
-| JU12     | Open      | No effect                                                                                                                                                                                     |
-| JU12     | Closed    | Allows the green LED D6 to be controlled using the port pin P1.0 (driving the port pin low lights the LED). Also, pressing SW2 will both drive P1.0 low and cause the LED to light.           |
+| JUMPER | SETTING | EFFECT OF SETTING |
+| - | - | - |
+| JU7 | Open | No effect |
+| JU7 | Closed | The DOUT pin on the MAX1118 is connected to the SPI 0 interface MISO pin (P0.1) on the MAXQ615. |
+| JU8 | Open | No effect |
+| JU8 | Closed | The SCLK pin on the MAX1118 is connected to the SPI 0 interface pin SCLK (P0.2) on the MAXQ615. |
+| JU9 | Open | No effect |
+| JU9 | Closed | Connects the SDA pin on the I 2 C temperature sensor (DS1775, U3) to the I 2 C SDA pin (P1.3) on the MAXQ615. Also connects the I 2 C bus pullup resistor (R3) to the SDA pin on the MAXQ615. |
+| JU10 | Open | No effect |
+| JU10 | Closed | Connects the SCL pin on the I 2 C temperature sensor (DS1775, U3) to the I 2 C SCL pin (P1.2) on the MAXQ615. Also connects the I 2 C bus pullup resistor (R4) to the SCL pin on the MAXQ615. |
+| JU11 | Open | No effect |
+| JU11 | Closed | Allows the green LED D5 to be controlled using the port pin P1.1 (driving the port pin low lights the LED). Also, pressing SW1 will both drive P1.1 low and cause the LED to light. |
+| JU12 | Open | No effect |
+| JU12 | Closed | Allows the green LED D6 to be controlled using the port pin P1.0 (driving the port pin low lights the LED). Also, pressing SW2 will both drive P1.0 low and cause the LED to light. |
 
 ## MAXQ615 Evaluation Kit Evaluates: MAXQ615
 
@@ -175,8 +175,8 @@ Figure 4. MAXQ615 EV Kit Schematics (Sheet 2 of 2)
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXQ615-KIT# | EV Kit |
 
 #Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
@@ -185,9 +185,9 @@ Figure 4. MAXQ615 EV Kit Schematics (Sheet 2 of 2)
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/12 | Initial release | - |
 
 <!-- image -->
 

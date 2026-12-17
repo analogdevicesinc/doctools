@@ -270,33 +270,33 @@ The software library provides functions Measure\_RTD and TemperatureOfRTD,  whic
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | STATE   | FUNCTION                                                                     |
-|----------|---------|------------------------------------------------------------------------------|
-| J2       | 1-2*    | Analog input AIN0 connects to Arduino pin A0                                 |
-| J3       | 1-2*    | Analog input AIN1 connects to Arduino pin A1                                 |
-| J4       | 1-2*    | Analog input AIN2 connects to Arduino pin A2                                 |
-| J5       | 1-2*    | Analog input AIN3 connects to Arduino pin A3                                 |
-| J6       | 1-2*    | Analog input AIN4 connects to Arduino pin A4                                 |
-| J7       | 1-2*    | Analog input AIN5 connects to Arduino pin A5                                 |
-| JREF2P   | 1-2*    | Analog reference input REF2P is driven by on-board +2.5V reference (MAX6126) |
-| J8       | 1-2*    | VDDREG supply is provided by on-board +3.3V regulator (MAX8511)              |
-| J13      | 1-2*    | AVDD supply is provided by on-board +3.3V regulator (MAX8511)                |
-| J15      | 1-2*    | VDDIO supply is provided by on-board +3.3V regulator (MAX8511)               |
-| J14      | 1-2*    | 2.5V reference force/sense connection point                                  |
-| J17      | 1-2*    | MAX14931 GNDA-GNDB connection point                                          |
-| JREF1N   | 1-2*    | Analog reference input REF1N ground reference                                |
-| JREF2N   | 1-2*    | Analog reference input REF2N ground reference                                |
-| J1       | Open*   | AIN9 voltage measurement independent of REF1P reference resistor             |
-| J1       | 1-2     | RTD sensor current flows from AIN9 into REF1P, for ratiometric measurement   |
-| TC       | Open    | Connection point for optional thermocouple temperature sensor                |
-| RTD      | Open    | Connection point for optional resistive temperature device sensor            |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| J2 | 1-2* | Analog input AIN0 connects to Arduino pin A0 |
+| J3 | 1-2* | Analog input AIN1 connects to Arduino pin A1 |
+| J4 | 1-2* | Analog input AIN2 connects to Arduino pin A2 |
+| J5 | 1-2* | Analog input AIN3 connects to Arduino pin A3 |
+| J6 | 1-2* | Analog input AIN4 connects to Arduino pin A4 |
+| J7 | 1-2* | Analog input AIN5 connects to Arduino pin A5 |
+| JREF2P | 1-2* | Analog reference input REF2P is driven by on-board +2.5V reference (MAX6126) |
+| J8 | 1-2* | VDDREG supply is provided by on-board +3.3V regulator (MAX8511) |
+| J13 | 1-2* | AVDD supply is provided by on-board +3.3V regulator (MAX8511) |
+| J15 | 1-2* | VDDIO supply is provided by on-board +3.3V regulator (MAX8511) |
+| J14 | 1-2* | 2.5V reference force/sense connection point |
+| J17 | 1-2* | MAX14931 GNDA-GNDB connection point |
+| JREF1N | 1-2* | Analog reference input REF1N ground reference |
+| JREF2N | 1-2* | Analog reference input REF2N ground reference |
+| J1 | Open* | AIN9 voltage measurement independent of REF1P reference resistor |
+| J1 | 1-2 | RTD sensor current flows from AIN9 into REF1P, for ratiometric measurement |
+| TC | Open | Connection point for optional thermocouple temperature sensor |
+| RTD | Open | Connection point for optional resistive temperature device sensor |
 
 *Default position
 
 ## Ordering Information
 
-| PART         | TYPE           |
-|--------------|----------------|
+| PART | TYPE |
+| - | - |
 | MAX11410BOB# | Breakout Board |
 
 #Denotes RoHS compliance.
@@ -317,28 +317,28 @@ rtd\_degc = ((-R0 x a) + (sqrt(R0 x R0 x a x a -4 x R0 x b x (R0 - rtd\_ohm))))/
 
 ## MAX11410 Breakout Board Bill of Materials
 
-| ITEM     | REF_DES                                                  | DNI/DNP   | QTY      | MFGPART #                                                                                                                      | MANUFACTURER                                  | VALUE             | DESCRIPTION                                                                                                             | COMMENTS   |
-|----------|----------------------------------------------------------|-----------|----------|--------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------|------------|
-| 1        | C1, C5, C10, C25, C28                                    | -         | 5        | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K080AC; EMK107B7105KA; GCM188R71C105KA64; CGA3E1X7R1C105K080AC; 0603YC105KAT2A | KEMET;MURATA;TDK; TAIYO YUDEN;MURATA; TDK;AVX | 1UF               | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                        |            |
-| 2        | C2-C4, C6, C7, C11-C13, C15-C17, C26, C27, C29, C31, C32 | -         | 16       | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K                         | YAGEO;MURATA;MURATA; TAIYO YUDEN; AVX;MURATA  | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                             |            |
-| 3        | C8, C9, C14, C18, C20-C24, C30                           | -         | 10       | C0603C103K2RAC                                                                                                                 | KEMET                                         | 0.01UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 200V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                    |            |
-| 4        | C19                                                      | -         | 1        | GRM21B5C1H203JA01                                                                                                              | MURATA                                        | 0.02UF            | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.02UF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                              |            |
-| 5        | GND                                                      | -         | 1        | 5001                                                                                                                           | KEYSTONE                                      | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;      |            |
-| 6        | H1-H4                                                    | -         | 4        | PEC07SAAN                                                                                                                      | SULLINS ELECTRONICS CORP.                     | PEC07SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65 DEGC TO +125 DEGC                                        |            |
-| 7        | J1, RTD, TC                                              | -         | 3        | PEC02SAAN                                                                                                                      | SULLINS                                       | PEC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                               |            |
-| 8        | J9                                                       | -         | 1        | SSQ-106-03-G-S                                                                                                                 | SAMTEC                                        | SSQ-106-03-G-S    | CONNECTOR; MALE; THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET; STRAIGHT; 6PINS                                        |            |
-| 9        | J10, J12                                                 | -         | 2        | SSQ-108-03-G-S                                                                                                                 | SAMTEC                                        | SSQ-108-03-G-S    | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS                                                 |            |
-| 10       | J11                                                      | -         | 1        | SSQ-110-03-G-S                                                                                                                 | SAMTEC                                        | SSQ-110-03-G-S    | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS                                                |            |
-| 11       | J21                                                      | -         | 1        | TSW-106-08-S-D-RA                                                                                                              | SAMTEC                                        | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS                                                                |            |
-| 12       | R1                                                       | -         | 1        | RNCF0805TKY4K99                                                                                                                | STACKPOLE ELECTRONICS INC.                    | 4.99K             | RES; SMT (0805); 4.99K; 0.01%;+/-5PPM/DEGC; 0.125W                                                                      |            |
-| 13       | R4-R7, R10-R15                                           | -         | 10       | CRCW06031K00FK; ERJ-3EKF1001                                                                                                   | VISHAY DALE;PANASONIC                         | 1K                | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                       |            |
-| 14       | U1                                                       | -         | 1        | MAX11410ATI+                                                                                                                   | MAXIM                                         | MAX11410ATI+      | IC; ADC; 24-BIT MULTI-CHANNEL LOW-POWER 1.9KSPS DELTA-SIGMA ADC WITH PGA; TQFN28-EP                                     |            |
-| 15       | U2                                                       | -         | 1        | MAX8511EXK33+                                                                                                                  | MAXIM                                         | MAX8511EXK33+     | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5                                             |            |
-| 16       | U3                                                       | -         | 1        | MAX14931BASE+                                                                                                                  | MAXIM                                         | MAX14931BASE+     | IC; DISO; 3/1 CHANNEL; 25MBPS; 2.75KVRMS DIGITAL ISOLATOR; NSOIC16 150MIL                                               |            |
-| 17       | U4                                                       | -         | 1        | MAX6126AASA25+                                                                                                                 | MAXIM                                         | MAX6126AASA25+    | IC; VREF; ULTRA HIGH PRECISION; ULTRALOW NOISE VOLTAGE REFERENCE; SOIC8 150MIL; VOUT=2.5V, 3PPM/DEGC MAX TEMPCO; NSOIC8 |            |
-| 18       | PCB                                                      | -         | 1        | 11410_ARDUINO_DEMO_A                                                                                                           | MAXIM                                         | PCB               | PCB:11410_ARDUINO_DEMO_A                                                                                                | -          |
-| 19       | R2, R3, R8                                               | DNP       | 0        | CRCW06031K00FK; ERJ-3EKF1001                                                                                                   | VISHAY DALE;PANASONIC                         | 1K                | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                       | DNI        |
-| TOTAL 61 | TOTAL 61                                                 | TOTAL 61  | TOTAL 61 | TOTAL 61                                                                                                                       | TOTAL 61                                      | TOTAL 61          | TOTAL 61                                                                                                                | TOTAL 61   |
+| ITEM | REF_DES | DNI/DNP | QTY | MFGPART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1, C5, C10, C25, C28 | - | 5 | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K080AC; EMK107B7105KA; GCM188R71C105KA64; CGA3E1X7R1C105K080AC; 0603YC105KAT2A | KEMET;MURATA;TDK; TAIYO YUDEN;MURATA; TDK;AVX | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 2 | C2-C4, C6, C7, C11-C13, C15-C17, C26, C27, C29, C31, C32 | - | 16 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA;MURATA; TAIYO YUDEN; AVX;MURATA | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | C8, C9, C14, C18, C20-C24, C30 | - | 10 | C0603C103K2RAC | KEMET | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 200V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 4 | C19 | - | 1 | GRM21B5C1H203JA01 | MURATA | 0.02UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.02UF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 5 | GND | - | 1 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 6 | H1-H4 | - | 4 | PEC07SAAN | SULLINS ELECTRONICS CORP. | PEC07SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65 DEGC TO +125 DEGC |  |
+| 7 | J1, RTD, TC | - | 3 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 8 | J9 | - | 1 | SSQ-106-03-G-S | SAMTEC | SSQ-106-03-G-S | CONNECTOR; MALE; THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET; STRAIGHT; 6PINS |  |
+| 9 | J10, J12 | - | 2 | SSQ-108-03-G-S | SAMTEC | SSQ-108-03-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS |  |
+| 10 | J11 | - | 1 | SSQ-110-03-G-S | SAMTEC | SSQ-110-03-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS |  |
+| 11 | J21 | - | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS |  |
+| 12 | R1 | - | 1 | RNCF0805TKY4K99 | STACKPOLE ELECTRONICS INC. | 4.99K | RES; SMT (0805); 4.99K; 0.01%;+/-5PPM/DEGC; 0.125W |  |
+| 13 | R4-R7, R10-R15 | - | 10 | CRCW06031K00FK; ERJ-3EKF1001 | VISHAY DALE;PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 14 | U1 | - | 1 | MAX11410ATI+ | MAXIM | MAX11410ATI+ | IC; ADC; 24-BIT MULTI-CHANNEL LOW-POWER 1.9KSPS DELTA-SIGMA ADC WITH PGA; TQFN28-EP |  |
+| 15 | U2 | - | 1 | MAX8511EXK33+ | MAXIM | MAX8511EXK33+ | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 |  |
+| 16 | U3 | - | 1 | MAX14931BASE+ | MAXIM | MAX14931BASE+ | IC; DISO; 3/1 CHANNEL; 25MBPS; 2.75KVRMS DIGITAL ISOLATOR; NSOIC16 150MIL |  |
+| 17 | U4 | - | 1 | MAX6126AASA25+ | MAXIM | MAX6126AASA25+ | IC; VREF; ULTRA HIGH PRECISION; ULTRALOW NOISE VOLTAGE REFERENCE; SOIC8 150MIL; VOUT=2.5V, 3PPM/DEGC MAX TEMPCO; NSOIC8 |  |
+| 18 | PCB | - | 1 | 11410_ARDUINO_DEMO_A | MAXIM | PCB | PCB:11410_ARDUINO_DEMO_A | - |
+| 19 | R2, R3, R8 | DNP | 0 | CRCW06031K00FK; ERJ-3EKF1001 | VISHAY DALE;PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM | DNI |
+| TOTAL 61 | TOTAL 61 | TOTAL 61 | TOTAL 61 | TOTAL 61 | TOTAL 61 | TOTAL 61 | TOTAL 61 | TOTAL 61 |
 
 ## MAX11410 Breakout Board Schematic
 
@@ -382,9 +382,9 @@ MAX11410 Breakout Board EV Kit Component Placement Guide-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

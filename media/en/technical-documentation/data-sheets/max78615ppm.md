@@ -51,65 +51,65 @@ Ordering Information appears at end of data sheet.
 
 ## Absolute Maximum Ratings
 
-| Supplies and Ground Pins                                                        | Supplies and Ground Pins                                                            |
-|---------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
-| V DD .....................................................................-0.5V | to 4.6V                                                                             |
-|                                                                                 | GND..................................................................-0.5V to +0.5V |
-| Analog Input Pins                                                               | Analog Input Pins                                                                   |
-| AV1, AV2, AV3, AI1, AI2, AI3                                                    | .........................-10mA to +10mA                                             |
-|                                                                                 | -0.5V to (V DD + 0.5V)                                                              |
-| Oscillator Pins:                                                                | Oscillator Pins:                                                                    |
-| XIN, XOUT....................................................-10mA              | to +10mA                                                                            |
-|                                                                                 | -0.5V to 3.0V                                                                       |
-| Digital Pins:                                                                   | Digital Pins:                                                                       |
-| Digital Pins Configured as Outputs                                              | .............-30mA to +30mA,                                                        |
-|                                                                                 | -0.5 to (V + 0.5V)                                                                  |
+| Supplies and Ground Pins | Supplies and Ground Pins |
+| - | - |
+| V DD .....................................................................-0.5V | to 4.6V |
+|  | GND..................................................................-0.5V to +0.5V |
+| Analog Input Pins | Analog Input Pins |
+| AV1, AV2, AV3, AI1, AI2, AI3 | .........................-10mA to +10mA |
+|  | -0.5V to (V DD + 0.5V) |
+| Oscillator Pins: | Oscillator Pins: |
+| XIN, XOUT....................................................-10mA | to +10mA |
+|  | -0.5V to 3.0V |
+| Digital Pins: | Digital Pins: |
+| Digital Pins Configured as Outputs | .............-30mA to +30mA, |
+|  | -0.5 to (V + 0.5V) |
 
 ## Isolated Energy Measurement Processor for Polyphase Monitoring Systems
 
-| RESET and Digital Pins Configured as Inputs ...................................-10mA to +10mA, -0.5V to +6V   |
-|---------------------------------------------------------------------------------------------------------------|
-| Operating Junction Temperature                                                                                |
-| Peak, 100ms................................................................+140°C                             |
-| Continuous...................................................................+125°C                           |
-| Storage Temperature Range............................ -45°C to +165°C                                         |
-| Lead Temperature (soldering, 10s) .................................+260°C                                     |
-| Soldering Temperature (reflow).......................................+300°C                                   |
-| ESD Stress on All Pins........................................................±4kV                            |
+| RESET and Digital Pins Configured as Inputs ...................................-10mA to +10mA, -0.5V to +6V |
+| - |
+| Operating Junction Temperature |
+| Peak, 100ms................................................................+140°C |
+| Continuous...................................................................+125°C |
+| Storage Temperature Range............................ -45°C to +165°C |
+| Lead Temperature (soldering, 10s) .................................+260°C |
+| Soldering Temperature (reflow).......................................+300°C |
+| ESD Stress on All Pins........................................................±4kV |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
 ## Recommended External Components
 
-| NAME   | FROM   | TO   | FUNCTION                                                                                                      | VALUE   | UNITS   |
-|--------|--------|------|---------------------------------------------------------------------------------------------------------------|---------|---------|
-| XTAL   | XIN    | XOUT | 20.000MHz                                                                                                     | 20.000  | MHz     |
-| CXS    | XIN    | GND  | Load capacitor for crystal (exact value depends on crystal specifications and parasitic capacitance of board) | 18 ±10% | pF      |
-| CXL    | XOUT   | GND  | Load capacitor for crystal (exact value depends on crystal specifications and parasitic capacitance of board) | 18 ±10% | pF      |
+| NAME | FROM | TO | FUNCTION | VALUE | UNITS |
+| - | - | - | - | - | - |
+| XTAL | XIN | XOUT | 20.000MHz | 20.000 | MHz |
+| CXS | XIN | GND | Load capacitor for crystal (exact value depends on crystal specifications and parasitic capacitance of board) | 18 ±10% | pF |
+| CXL | XOUT | GND | Load capacitor for crystal (exact value depends on crystal specifications and parasitic capacitance of board) | 18 ±10% | pF |
 
 ## Recommended Operating Conditions
 
-| PARAMETER                   | CONDITIONS       |   MIN |   TYP |   MAX | UNITS   |
-|-----------------------------|------------------|-------|-------|-------|---------|
-| 3.3V Supply Voltage (V DD ) | Normal operation |   3.0 |   3.3 |   3.6 | V       |
-| Operating Temperature       |                  |   -40 |       |   +85 | °C      |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| 3.3V Supply Voltage (V DD ) | Normal operation | 3.0 | 3.3 | 3.6 | V |
+| Operating Temperature |  | -40 |  | +85 | °C |
 
 ## Performance Specifications
 
 (Note that production tests are performed at room temperature.)
 
-| PARAMETER                                 | CONDITIONS                    | MIN        |   TYP |   MAX | UNITS   |
-|-------------------------------------------|-------------------------------|------------|-------|-------|---------|
-| INPUT LOGIC LEVELS                        |                               |            |       |       |         |
-| Digital High-Level Input Voltage (V )     | IH                            | 2          |       |       | V       |
-| Digital Low-Level Input Voltage (V )      | IL                            |            |       |   0.8 | V       |
-| OUTPUT LOGIC LEVELS                       |                               |            |       |       |         |
-| Digital High-Level Output Voltage (V OH ) | I LOAD = 1mA                  | V DD - 0.4 |       |       | V       |
-| Digital High-Level Output Voltage (V OH ) | I LOAD = 10mA                 | V DD - 0.6 |       |       | V       |
-| Digital Low-Level Output Voltage (V OL )  | I LOAD = 1mA                  | 0          |       |   0.4 | V       |
-| Digital Low-Level Output Voltage (V OL )  | I LOAD = 10mA                 |            |       |   0.5 | V       |
-| SUPPLY CURRENT                            |                               |            |       |       |         |
-| V DD Current (Compounded)                 | Normal operation, V DD = 3.3V |            |   8.1 |  10.3 | mA      |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| INPUT LOGIC LEVELS |  |  |  |  |  |
+| Digital High-Level Input Voltage (V ) | IH | 2 |  |  | V |
+| Digital Low-Level Input Voltage (V ) | IL |  |  | 0.8 | V |
+| OUTPUT LOGIC LEVELS |  |  |  |  |  |
+| Digital High-Level Output Voltage (V OH ) | I LOAD = 1mA | V DD - 0.4 |  |  | V |
+| Digital High-Level Output Voltage (V OH ) | I LOAD = 10mA | V DD - 0.6 |  |  | V |
+| Digital Low-Level Output Voltage (V OL ) | I LOAD = 1mA | 0 |  | 0.4 | V |
+| Digital Low-Level Output Voltage (V OL ) | I LOAD = 10mA |  |  | 0.5 | V |
+| SUPPLY CURRENT |  |  |  |  |  |
+| V DD Current (Compounded) | Normal operation, V DD = 3.3V |  | 8.1 | 10.3 | mA |
 
 │
 
@@ -119,40 +119,40 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (Note that production tests are performed at room temperature.)
 
-| PARAMETER                                                                                         | CONDITIONS                        |   MIN | TYP    |   MAX | UNITS   |
-|---------------------------------------------------------------------------------------------------|-----------------------------------|-------|--------|-------|---------|
-| CRYSTAL OSCILLATOR                                                                                |                                   |       |        |       |         |
-| XIN to XOUT Capacitance                                                                           | (Note 1)                          |       | 3      |       | pF      |
-|                                                                                                   | XIN                               |       | 5      |       | pF      |
-| Capacitance to GND (Note 1)                                                                       | XOUT                              |       | 5      |       |         |
-| INTERNAL RC OSCILLATOR                                                                            |                                   |       |        |       |         |
-| Nominal Frequency                                                                                 |                                   |       | 20.000 |       | MHz     |
-| Accuracy                                                                                          | V DD = 3.0V, 3.6V; T A = 22°C     |       | ±1.5   |       | %       |
-| RESET PIN                                                                                         |                                   |       |        |       |         |
-| Reset Pulse Fall Time                                                                             | (Note 1)                          |       | 1      |       | µs      |
-| Reset Pulse Width                                                                                 | (Note 1)                          |       | 5      |       | µs      |
-| SPI SLAVE PORT (Figure 1)                                                                         |                                   |       |        |       |         |
-| SCK Cycle Time (t SPICYC )                                                                        |                                   |     1 |        |       | µs      |
-| Enable Lead Time (t SPILEAD )                                                                     |                                   |    15 |        |       | ns      |
-| Enable Lag Time (t SPILAG )                                                                       |                                   |     0 |        |       | ns      |
-| SCK Pulse Width (t )                                                                              | High                              |   250 |        |       | ns      |
-| SPIW SSB to First SCK Fall (t SPISCK )                                                            | Low Ignore if SCK is low when SSB |   250 | 2      |       | ns      |
-| Disable Time (t SPIDIS )                                                                          | (Note 1)                          |       | 0      |       | ns      |
-| SCK to Data Out (SDO) (t SPIEV )                                                                  |                                   |       |        |    25 | ns      |
-| Data Input Setup Time (SDI) (t SPISU )                                                            |                                   |    10 |        |       |         |
-|                                                                                                   |                                   |       |        |       | ns ns   |
-| Data Input Hold Time (SDI) (t SPIH )                                                              |                                   |     5 |        |       |         |
-| I 2 C SLAVE PORT (Figure 2, Note 1)                                                               |                                   |       |        |       |         |
-| Bus Idle (Free) Time Between Transmissions (STOP/START) (t BUF )                                  |                                   |  1500 |        |       | ns      |
-| I 2 C Input Fall Time (t ICF )                                                                    | (Note 2)                          |    20 |        |   300 | ns      |
-| I 2 C Input Rise Time (t ICR )                                                                    | (Note 2)                          |    20 |        |   300 | ns      |
-| I 2 C START or Repeated START Condition Hold Time (t STH )                                        |                                   |   500 |        |       | ns      |
-| I 2 C START or Repeated START Condition Setup Time (t STS )                                       |                                   |   600 |        |       | ns      |
-| I 2 C Clock High Time (t SCH )                                                                    |                                   |   600 |        |       | ns      |
-| I 2 C Clock Low Time (t SCL )                                                                     |                                   |  1300 |        |       | ns      |
-| I 2 C Serial Data Setup Time (t SDS )                                                             |                                   |   100 |        |       | ns      |
-| I 2 C Serial Data Hold Time (t SDH )                                                              |                                   |    10 |        |       | ns      |
-| I 2 C Valid Data Time (t VDA ): SCL Low to SDAOutput ValidACK Signal from SCL Low to SDA(Out) Low |                                   |       |        |   900 | ns      |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| CRYSTAL OSCILLATOR |  |  |  |  |  |
+| XIN to XOUT Capacitance | (Note 1) |  | 3 |  | pF |
+|  | XIN |  | 5 |  | pF |
+| Capacitance to GND (Note 1) | XOUT |  | 5 |  |  |
+| INTERNAL RC OSCILLATOR |  |  |  |  |  |
+| Nominal Frequency |  |  | 20.000 |  | MHz |
+| Accuracy | V DD = 3.0V, 3.6V; T A = 22°C |  | ±1.5 |  | % |
+| RESET PIN |  |  |  |  |  |
+| Reset Pulse Fall Time | (Note 1) |  | 1 |  | µs |
+| Reset Pulse Width | (Note 1) |  | 5 |  | µs |
+| SPI SLAVE PORT (Figure 1) |  |  |  |  |  |
+| SCK Cycle Time (t SPICYC ) |  | 1 |  |  | µs |
+| Enable Lead Time (t SPILEAD ) |  | 15 |  |  | ns |
+| Enable Lag Time (t SPILAG ) |  | 0 |  |  | ns |
+| SCK Pulse Width (t ) | High | 250 |  |  | ns |
+| SPIW SSB to First SCK Fall (t SPISCK ) | Low Ignore if SCK is low when SSB | 250 | 2 |  | ns |
+| Disable Time (t SPIDIS ) | (Note 1) |  | 0 |  | ns |
+| SCK to Data Out (SDO) (t SPIEV ) |  |  |  | 25 | ns |
+| Data Input Setup Time (SDI) (t SPISU ) |  | 10 |  |  |  |
+|  |  |  |  |  | ns ns |
+| Data Input Hold Time (SDI) (t SPIH ) |  | 5 |  |  |  |
+| I 2 C SLAVE PORT (Figure 2, Note 1) |  |  |  |  |  |
+| Bus Idle (Free) Time Between Transmissions (STOP/START) (t BUF ) |  | 1500 |  |  | ns |
+| I 2 C Input Fall Time (t ICF ) | (Note 2) | 20 |  | 300 | ns |
+| I 2 C Input Rise Time (t ICR ) | (Note 2) | 20 |  | 300 | ns |
+| I 2 C START or Repeated START Condition Hold Time (t STH ) |  | 500 |  |  | ns |
+| I 2 C START or Repeated START Condition Setup Time (t STS ) |  | 600 |  |  | ns |
+| I 2 C Clock High Time (t SCH ) |  | 600 |  |  | ns |
+| I 2 C Clock Low Time (t SCL ) |  | 1300 |  |  | ns |
+| I 2 C Serial Data Setup Time (t SDS ) |  | 100 |  |  | ns |
+| I 2 C Serial Data Hold Time (t SDH ) |  | 10 |  |  | ns |
+| I 2 C Valid Data Time (t VDA ): SCL Low to SDAOutput ValidACK Signal from SCL Low to SDA(Out) Low |  |  |  | 900 | ns |
 
 Note 1: Guaranteed by design, not subject to test.
 
@@ -182,22 +182,22 @@ Figure 2. I 2 C Timing Diagram
 
 ## Pin Description
 
-| PIN   | NAME        | FUNCTION                                              |
-|-------|-------------|-------------------------------------------------------|
-| 1, 10 | GND         | Ground                                                |
-| 2     | IFC0/MP8    | IFC0 (Interface Selection)                            |
-| 3     | MP7         | Multipurpose DIO                                      |
-| 4     | AD1/MP6     | Multipurpose DIO/Address                              |
-| 5     | SSB/MP5/SCL | Slave Select (SPI)/MP5/I 2 C Serial Clock             |
-| 6     | MP4         | Multipurpose DIO                                      |
-| 7, 18 | V DD        | 3.3V DC Supply                                        |
-| 8     | XIN         | Crystal Oscillator Input                              |
-| 9     | XOUT        | Crystal Oscillator Output                             |
-| 10    | GND         | Ground                                                |
-| 11    | COMP2       | Comparator 2 Input (Not Used/Reserved), No Connection |
-| 12    | COMP1       | Comparator 1 Input (Not Used/Reserved), No Connection |
-| 13    | SDO/TX/SDAO | SPI Data Out/UART Tx/I 2 C Data Out                   |
-| 14    | SDI/RX/SDAI | SPI Data In/UART Rx/I 2 C Data In                     |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1, 10 | GND | Ground |
+| 2 | IFC0/MP8 | IFC0 (Interface Selection) |
+| 3 | MP7 | Multipurpose DIO |
+| 4 | AD1/MP6 | Multipurpose DIO/Address |
+| 5 | SSB/MP5/SCL | Slave Select (SPI)/MP5/I 2 C Serial Clock |
+| 6 | MP4 | Multipurpose DIO |
+| 7, 18 | V DD | 3.3V DC Supply |
+| 8 | XIN | Crystal Oscillator Input |
+| 9 | XOUT | Crystal Oscillator Output |
+| 10 | GND | Ground |
+| 11 | COMP2 | Comparator 2 Input (Not Used/Reserved), No Connection |
+| 12 | COMP1 | Comparator 1 Input (Not Used/Reserved), No Connection |
+| 13 | SDO/TX/SDAO | SPI Data Out/UART Tx/I 2 C Data Out |
+| 14 | SDI/RX/SDAI | SPI Data In/UART Rx/I 2 C Data In |
 
 │
 
@@ -207,30 +207,30 @@ Figure 2. I 2 C Timing Diagram
 
 ## Pin Description (continued)
 
-| PIN   | NAME        | FUNCTION                                                                                  |
-|-------|-------------|-------------------------------------------------------------------------------------------|
-| 15    | SCK/AD0/MP1 | SPI Clock/Address                                                                         |
-| 16    | IFC1/MP0    | Multipurpose DIO/Interface Selection                                                      |
-| 17    | RESET       | Active-Low Reset Input                                                                    |
-| 19    | CH2P        | Pulse Transformer Interface Channel 2 (Negative)                                          |
-| 20    | CH2N        | Pulse Transformer Interface Channel 2 (Positive)                                          |
-| 21    | CH1P        | Pulse Transformer Interface Channel 1 (Negative)                                          |
-| 22    | CH1N        | Pulse Transformer Interface Channel 1 (Positive)                                          |
-| 23    | CH3P        | Pulse Transformer Interface Channel 3 (Negative)                                          |
-| 24    | CH3N        | Pulse Transformer Interface Channel 3 (Positive)                                          |
-| -     | EP          | Exposed Pad. Internally connected to GND. Not intended as an electrical connection point. |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 15 | SCK/AD0/MP1 | SPI Clock/Address |
+| 16 | IFC1/MP0 | Multipurpose DIO/Interface Selection |
+| 17 | RESET | Active-Low Reset Input |
+| 19 | CH2P | Pulse Transformer Interface Channel 2 (Negative) |
+| 20 | CH2N | Pulse Transformer Interface Channel 2 (Positive) |
+| 21 | CH1P | Pulse Transformer Interface Channel 1 (Negative) |
+| 22 | CH1N | Pulse Transformer Interface Channel 1 (Positive) |
+| 23 | CH3P | Pulse Transformer Interface Channel 3 (Negative) |
+| 24 | CH3N | Pulse Transformer Interface Channel 3 (Positive) |
+| - | EP | Exposed Pad. Internally connected to GND. Not intended as an electrical connection point. |
 
 ## Glossary
 
-| NAME   | DESCRIPTION                                                  |
-|--------|--------------------------------------------------------------|
-| AFE    | Analog Front-End                                             |
-| ADC    | Analog-to-Digital Converter                                  |
-| FSV    | Peak System Voltage Required to Produce 250mVpk at theAFEADC |
-| FSI    | Peak System Current Required to Produce 250mVpk at theAFEADC |
-| FSP    | Full-Scale Power (FSI x FSV)                                 |
-| SPS    | Sample Per Second                                            |
-| HPF    | Highpass Filter                                              |
+| NAME | DESCRIPTION |
+| - | - |
+| AFE | Analog Front-End |
+| ADC | Analog-to-Digital Converter |
+| FSV | Peak System Voltage Required to Produce 250mVpk at theAFEADC |
+| FSI | Peak System Current Required to Produce 250mVpk at theAFEADC |
+| FSP | Full-Scale Power (FSI x FSV) |
+| SPS | Sample Per Second |
+| HPF | Highpass Filter |
 
 │
 
@@ -365,26 +365,26 @@ The HPF\_COEF\_I and HPF\_COEF\_V registers contain signed fixed point numbers w
 
 ## Table 1. Sample Rate and Preamplifier Settings
 
-| PARAMETER   | MAX78700   | MAX71071   | NOTES              |
-|-------------|------------|------------|--------------------|
-| SPS         | 3306.9*    | 2381**     | Samples per second |
-| ADC PREAMP  | 1x         | 9x         | -                  |
+| PARAMETER | MAX78700 | MAX71071 | NOTES |
+| - | - | - | - |
+| SPS | 3306.9* | 2381** | Samples per second |
+| ADC PREAMP | 1x | 9x | - |
 
 ## Table 2. Analog Input Assignment
 
-| REMOTE ANALOG INPUT PINS   | REMOTE INTERFACE   | INPUT NAME      |
-|----------------------------|--------------------|-----------------|
-| INAP/N                     | CH1                | Voltage 1 (AV1) |
-| INBP/N                     | CH1                | Current 1 (AI1) |
-| INAP/N                     | CH2                | Voltage 2 (AV2) |
-| INBP/N                     | CH2                | Current 2 (AI2) |
-| INAP/N                     | CH3                | Voltage 3 (AV3) |
-| INBP/N                     | CH3                | Current 3 (AI3) |
+| REMOTE ANALOG INPUT PINS | REMOTE INTERFACE | INPUT NAME |
+| - | - | - |
+| INAP/N | CH1 | Voltage 1 (AV1) |
+| INBP/N | CH1 | Current 1 (AI1) |
+| INAP/N | CH2 | Voltage 2 (AV2) |
+| INBP/N | CH2 | Current 2 (AI2) |
+| INAP/N | CH3 | Voltage 3 (AV3) |
+| INBP/N | CH3 | Current 3 (AI3) |
 
 ## Table 4. Highpass Filter Coefficients
 
-| REGISTER   | DESCRIPTION                                          |
-|------------|------------------------------------------------------|
+| REGISTER | DESCRIPTION |
+| - | - |
 | HPF_COEF_I | HPF Coefficient for AIA, AIB, and AIC Current Inputs |
 | HPF_COEF_V | HPF Coefficient for AVA, AVB, and AVC Voltage Inputs |
 
@@ -392,14 +392,14 @@ The HPF\_COEF\_I and HPF\_COEF\_V registers contain signed fixed point numbers w
 
 ## Table 3. Offset Registers
 
-| REGISTER   | DESCRIPTION                          |
-|------------|--------------------------------------|
-| V1_OFFS    | Voltage Input AV1 Offset Calibration |
-| V2_ OFFS   | Voltage Input AV2 Offset Calibration |
-| V3_ OFFS   | Voltage Input AV3 Offset Calibration |
-| I1_OFFS    | Current Input AI1 Offset Calibration |
-| I2_ OFFS   | Current Input AI2 Offset Calibration |
-| I3_ OFFS   | Current Input AI3 Offset Calibration |
+| REGISTER | DESCRIPTION |
+| - | - |
+| V1_OFFS | Voltage Input AV1 Offset Calibration |
+| V2_ OFFS | Voltage Input AV2 Offset Calibration |
+| V3_ OFFS | Voltage Input AV3 Offset Calibration |
+| I1_OFFS | Current Input AI1 Offset Calibration |
+| I2_ OFFS | Current Input AI2 Offset Calibration |
+| I3_ OFFS | Current Input AI3 Offset Calibration |
 
 ## MAX78615+PPM
 
@@ -417,22 +417,22 @@ Setting  the  temperature  compensation  (TC)  bit  in  the Control register all
 
 Table 5. Voltage and Current Gain Registers
 
-| REGISTER   | DESCRIPTION                        |
-|------------|------------------------------------|
-| V1_GAIN    | Voltage Input AV1 Gain Calibration |
-| V2_GAIN    | Voltage Input AV2 Gain Calibration |
-| V3_GAIN    | Voltage Input AV3 Gain Calibration |
-| I1_GAIN    | Current Input AI1 Gain Calibration |
-| I2_GAIN    | Current Input AI2 Gain Calibration |
-| I3_GAIN    | Current Input AI3 Gain Calibration |
+| REGISTER | DESCRIPTION |
+| - | - |
+| V1_GAIN | Voltage Input AV1 Gain Calibration |
+| V2_GAIN | Voltage Input AV2 Gain Calibration |
+| V3_GAIN | Voltage Input AV3 Gain Calibration |
+| I1_GAIN | Current Input AI1 Gain Calibration |
+| I2_GAIN | Current Input AI2 Gain Calibration |
+| I3_GAIN | Current Input AI3 Gain Calibration |
 
 ## Table 6. Remote ADC Die Temperature Registers
 
-| REGISTER   | DESCRIPTION                           | LSB     | TIME SCALE   |
-|------------|---------------------------------------|---------|--------------|
-| TEMPC1     | Chip Temperature (Celsius°) Channel 1 | °C/2 10 | 1 interval   |
-| TEMPC2     | Chip Temperature (Celsius°) Channel 2 | °C/2 10 | 1 interval   |
-| TEMPC3     | Chip Temperature (Celsius°) Channel 3 | °C/2 10 | 1 interval   |
+| REGISTER | DESCRIPTION | LSB | TIME SCALE |
+| - | - | - | - |
+| TEMPC1 | Chip Temperature (Celsius°) Channel 1 | °C/2 10 | 1 interval |
+| TEMPC2 | Chip Temperature (Celsius°) Channel 2 | °C/2 10 | 1 interval |
+| TEMPC3 | Chip Temperature (Celsius°) Channel 3 | °C/2 10 | 1 interval |
 
 ## Isolated Energy Measurement Processor for Polyphase Monitoring Systems
 
@@ -452,15 +452,15 @@ The value to enter in the phase compensation register is therefore:
 
 Table 7. Remote ADC Temperature Calibration Registers
 
-| REGISTER                | DESCRIPTION                                        |
-|-------------------------|----------------------------------------------------|
-| T_OFFS1, TOFFS2, TOFFS3 | Die Temperature Offset Calibration.                |
-| T_GAIN                  | Die Temperature Slope Calibration, set by factory. |
+| REGISTER | DESCRIPTION |
+| - | - |
+| T_OFFS1, TOFFS2, TOFFS3 | Die Temperature Offset Calibration. |
+| T_GAIN | Die Temperature Slope Calibration, set by factory. |
 
 ## Table 8. Phase Compensation Registers
 
-| REGISTER   | LSB         | DESCRIPTION                                        |
-|------------|-------------|----------------------------------------------------|
+| REGISTER | LSB | DESCRIPTION |
+| - | - | - |
 | PHASECOMP1 | SAMPLE/2 21 | Phase (delay) compensation for AI1 relative to AV1 |
 | PHASECOMP2 | SAMPLE/2 21 | Phase (delay) compensation for AI2 relative to AV1 |
 | PHASECOMP3 | SAMPLE/2 21 | Phase (delay) compensation for AI3 relative to AV1 |
@@ -479,13 +479,13 @@ The VPHASE setting determines how many voltage sensors are present, and in which
 
 Table 9. Voltage Inputs Configuration
 
-| CONFIG BITS   | NAME    | FUNCTION                                     |
-|---------------|---------|----------------------------------------------|
-| 22            | INV_AV3 | Invert voltage samples AV3                   |
-| 21            | INV_AV2 | Invert voltage samples AV2                   |
-| 20            | INV_AV1 | Invert voltage samples AV1                   |
-| 5             | VDELTA  | Compute and report line-to- line voltages    |
-| 4:3           | VPHASE  | Missing sensor on voltage input or reference |
+| CONFIG BITS | NAME | FUNCTION |
+| - | - | - |
+| 22 | INV_AV3 | Invert voltage samples AV3 |
+| 21 | INV_AV2 | Invert voltage samples AV2 |
+| 20 | INV_AV1 | Invert voltage samples AV1 |
+| 5 | VDELTA | Compute and report line-to- line voltages |
+| 4:3 | VPHASE | Missing sensor on voltage input or reference |
 
 ## Isolated Energy Measurement Processor for Polyphase Monitoring Systems
 
@@ -499,16 +499,16 @@ Figure  5  illustrates  the  computational  flowchart  for  VA, VB, and VC. The 
 
 ## Table 10. Voltage Inputs Computation
 
-|   VDELTA |   VPHASE | VA      | VB      | VC      |
-|----------|----------|---------|---------|---------|
-|        0 |       00 | AV1     | AV2     | AV3     |
-|        0 |       01 | AV3-AV2 | AV2     | AV3     |
-|        0 |       10 | AV1     | AV1-AV3 | AV3     |
-|        0 |       11 | AV1     | AV2     | AV2-AV1 |
-|        1 |       00 | AV3-AV1 | AV1-AV2 | AV2-AV3 |
-|        1 |       01 | AV2-AV3 | AV2-AV1 | AV3-AV1 |
-|        1 |       10 | AV1-AV2 | AV1-AV3 | AV3-AV2 |
-|        1 |       11 | AV1-AV3 | AV2-AV3 | AV1-AV2 |
+| VDELTA | VPHASE | VA | VB | VC |
+| - | - | - | - | - |
+| 0 | 00 | AV1 | AV2 | AV3 |
+| 0 | 01 | AV3-AV2 | AV2 | AV3 |
+| 0 | 10 | AV1 | AV1-AV3 | AV3 |
+| 0 | 11 | AV1 | AV2 | AV2-AV1 |
+| 1 | 00 | AV3-AV1 | AV1-AV2 | AV2-AV3 |
+| 1 | 01 | AV2-AV3 | AV2-AV1 | AV3-AV1 |
+| 1 | 10 | AV1-AV2 | AV1-AV3 | AV3-AV2 |
+| 1 | 11 | AV1-AV3 | AV2-AV3 | AV1-AV2 |
 
 Note: INV\_AVx settings are applied before these computations.
 
@@ -528,25 +528,25 @@ The  IPHASE  setting  determines  how  many  line  current sensors are present, 
 
 ## Table 11. Current Inputs Configuration
 
-| CONFIG BITS   | NAME     | FUNCTION                                                                                                                    |
-|---------------|----------|-----------------------------------------------------------------------------------------------------------------------------|
-| 2             | INEUTRAL | Configuration uses a current sensor in the neutral conductor. This sensor replaces the missing sensor (see IPHASE setting). |
-| 1:0           | IPHASE   | Missing sensor on current input 00: none missing 01: AI1 10: AI2 11: AI3                                                    |
+| CONFIG BITS | NAME | FUNCTION |
+| - | - | - |
+| 2 | INEUTRAL | Configuration uses a current sensor in the neutral conductor. This sensor replaces the missing sensor (see IPHASE setting). |
+| 1:0 | IPHASE | Missing sensor on current input 00: none missing 01: AI1 10: AI2 11: AI3 |
 
 ## Table 12. Current Inputs Computation
 
-| INEUTRAL   |   IPHASE | VDELTA   | IA            | IB            | IC            |
-|------------|----------|----------|---------------|---------------|---------------|
-| x          |       00 | x        | AI1           | AI2           | AI3           |
-| 0          |       01 | 0        | -(AI2+IA3)    | AI2           | AI3           |
-| 0          |       10 | 0        | AI1           | -(IA1+AI3)    | AI3           |
-| 0          |       11 | 0        | AI1           | AI2           | -(IA1+AI2)    |
-| 0          |       01 | 1        | AI2-IA3       | AI2           | AI3           |
-| 0          |       10 | 1        | AI1           | AI3-IA1       | AI3           |
-| 0          |       11 | 1        | AI1           | AI2           | AI1-IA2       |
-| 1          |       01 | x        | AI1-(AI2+AI3) | AI2           | AI3           |
-| 1          |       10 | x        | AI1           | AI2-(AI1+AI3) | AI3           |
-| 1          |       11 | x        | AI1           | AI2           | AI3-(AI1+AI2) |
+| INEUTRAL | IPHASE | VDELTA | IA | IB | IC |
+| - | - | - | - | - | - |
+| x | 00 | x | AI1 | AI2 | AI3 |
+| 0 | 01 | 0 | -(AI2+IA3) | AI2 | AI3 |
+| 0 | 10 | 0 | AI1 | -(IA1+AI3) | AI3 |
+| 0 | 11 | 0 | AI1 | AI2 | -(IA1+AI2) |
+| 0 | 01 | 1 | AI2-IA3 | AI2 | AI3 |
+| 0 | 10 | 1 | AI1 | AI3-IA1 | AI3 |
+| 0 | 11 | 1 | AI1 | AI2 | AI1-IA2 |
+| 1 | 01 | x | AI1-(AI2+AI3) | AI2 | AI3 |
+| 1 | 10 | x | AI1 | AI2-(AI1+AI3) | AI3 |
+| 1 | 11 | x | AI1 | AI2 | AI3-(AI1+AI2) |
 
 │
 
@@ -612,11 +612,11 @@ If the highpass filters are not desired then the user can fix the DC offset comp
 
 ## Table 13. Voltage Channels Registers
 
-| REGISTER             | DESCRIPTION                       | LSB      | TIME SCALE   |
-|----------------------|-----------------------------------|----------|--------------|
-| VA VB VC             | Instantaneous voltage at time t   | FSV/2 23 | 1 sample     |
-| VA_RMS VB_RMS VC_RMS | RMS voltage of last interval      | FSV/2 23 | 1 interval   |
-| VT_RMS               | Average of VA_RMS, VB_RMS, VC_RMS | FSV/2 23 | 1 interval   |
+| REGISTER | DESCRIPTION | LSB | TIME SCALE |
+| - | - | - | - |
+| VA VB VC | Instantaneous voltage at time t | FSV/2 23 | 1 sample |
+| VA_RMS VB_RMS VC_RMS | RMS voltage of last interval | FSV/2 23 | 1 interval |
+| VT_RMS | Average of VA_RMS, VB_RMS, VC_RMS | FSV/2 23 | 1 interval |
 
 Note that the VDELTA and VPHASE settings in the CONFIG register affect how the instantaneous and averaged values are computed as described in the Voltage Input Configuration section.
 
@@ -664,20 +664,20 @@ The  MAX78615+PPM reports  true  RMS  measurements for  current  inputs. The  RM
 
 An optional 'RMS offset' for the current channels can be adjusted to reduce errors due to noise or system offsets (crosstalk)  exhibited  at  low  input  amplitudes.  Full-scale values  in  the  IxRMS\_OFFS  registers  are  squared  and subtracted from the accumulated/divided squares. If the resulting RMS value is negative, zero is used.
 
-| REGISTER   | DESCRIPTION          | LSB     | TIME SCALE             |
-|------------|----------------------|---------|------------------------|
-| FREQ       | AC Voltage Frequency | Hz/2 16 | 64 voltage line cycles |
+| REGISTER | DESCRIPTION | LSB | TIME SCALE |
+| - | - | - | - |
+| FREQ | AC Voltage Frequency | Hz/2 16 | 64 voltage line cycles |
 
 ## Table 15. Current Channels Register
 
 Figure 8. Peak Current Value
 
-| REGISTER                | DESCRIPTION                       | LSB      | TIME SCALE   |
-|-------------------------|-----------------------------------|----------|--------------|
-| IA IB IC                | Instantaneous Current             | FSI/2 23 | 1 sample     |
-| IA_PEAK IB_PEAK IC_PEAK | Peak Current                      | FSI/2 23 | 1 interval   |
-| IA_RMS IB_RMS IC_RMS    | RMS Current                       | FSI/2 23 |              |
-| IT_RMS                  | Average of IA_RMS, IB_RMS, IC_RMS | FSI/2 23 |              |
+| REGISTER | DESCRIPTION | LSB | TIME SCALE |
+| - | - | - | - |
+| IA IB IC | Instantaneous Current | FSI/2 23 | 1 sample |
+| IA_PEAK IB_PEAK IC_PEAK | Peak Current | FSI/2 23 | 1 interval |
+| IA_RMS IB_RMS IC_RMS | RMS Current | FSI/2 23 |  |
+| IT_RMS | Average of IA_RMS, IB_RMS, IC_RMS | FSI/2 23 |  |
 
 <!-- image -->
 
@@ -705,16 +705,16 @@ The MAX78615+PPM monitors the deviation of any phase from the average value. It 
 
 ## Table 16. Power and Power Factor Registers
 
-| REGISTER             | DESCRIPTION                                | LSB      | TIME SCALE   |
-|----------------------|--------------------------------------------|----------|--------------|
-| WATT_A WATT_B WATT_C | Average Active Power (P)                   | FSP/2 23 | 1 interval   |
-| VAR_A VAR_B VAR_C    | Average Reactive Power (Q)                 | FSP/2 23 | 1 interval   |
-| VA_A VA_B VA_C       | Apparent Power (S)                         | FSP/2 23 | 1 interval   |
-| PF_A PF_B PF_C       | Power Factor                               | FSP/2 23 | 1 interval   |
-| WATT_T               | Average of WATT_A, WATT_B, WATT_C          | FSP/2 23 | 1 interval   |
-| VAR_T                | Average of VAR_A, VAR_B, VAR_C             | FSP/2 23 | 1 interval   |
-| VA_T                 | Average of VA_A, VA_B, VA_C                | FSP/2 23 | 1 interval   |
-| PF_T                 | Total power factor: Equal to WATT_T / VA_T | FSP/2 23 | 1 interval   |
+| REGISTER | DESCRIPTION | LSB | TIME SCALE |
+| - | - | - | - |
+| WATT_A WATT_B WATT_C | Average Active Power (P) | FSP/2 23 | 1 interval |
+| VAR_A VAR_B VAR_C | Average Reactive Power (Q) | FSP/2 23 | 1 interval |
+| VA_A VA_B VA_C | Apparent Power (S) | FSP/2 23 | 1 interval |
+| PF_A PF_B PF_C | Power Factor | FSP/2 23 | 1 interval |
+| WATT_T | Average of WATT_A, WATT_B, WATT_C | FSP/2 23 | 1 interval |
+| VAR_T | Average of VAR_A, VAR_B, VAR_C | FSP/2 23 | 1 interval |
+| VA_T | Average of VA_A, VA_B, VA_C | FSP/2 23 | 1 interval |
+| PF_T | Total power factor: Equal to WATT_T / VA_T | FSP/2 23 | 1 interval |
 
 Note that the voltage and current configuration settings in the CONFIG register affect the physical meaning of the computed power results.
 
@@ -790,19 +790,19 @@ The  HARM  register  is  used  to  select  the  single  Nth harmonic  of  the  l
 
 ## Table 17. Phase Selection for Power Computation
 
-| CONFIG BITS   | NAME   | FUNCTION                                                                               |
-|---------------|--------|----------------------------------------------------------------------------------------|
-| 7:6           | PPHASE | Ignore phase for total power computations 00: none 01: phase A 10: phase B 11: phase C |
+| CONFIG BITS | NAME | FUNCTION |
+| - | - | - |
+| 7:6 | PPHASE | Ignore phase for total power computations 00: none 01: phase A 10: phase B 11: phase C |
 
 ## Table 18. Selection of Power Calculation Equations
 
-| PPHASE   | TOTAL ACTIVE POWER              | TOTAL REACTIVE POWER         | TOTALAPPARENT POWER       |
-|----------|---------------------------------|------------------------------|---------------------------|
-| PPHASE   | WATT_T =                        | VAR_T =                      | VA_T =                    |
-| 00       | ( ) WATT_A WATT_B WA 3 TT_C + + | ( ) VAR_A VAR_B VA 3 R_C + + | ( ) VA_A VA_B C 3 VA_ + + |
-| 01       | ( ) WATT_B W 2 ATT_C +          | ( ) VAR_B V 2 AR_C +         | ( ) VA_B VA_ 2 C 2 3 x +  |
-| 10       | ( ) WATT_A W 2 ATT_C +          | ( ) VAR_A V 2 AR_C +         | ( ) VA_A VA_ 2 C 2 3 x +  |
-| 11       | ( ) WATT_A W 2 ATT_B +          | ( ) VAR_A V 2 AR_B +         | ( ) VA_A VA_ 2 B 2 3 x +  |
+| PPHASE | TOTAL ACTIVE POWER | TOTAL REACTIVE POWER | TOTALAPPARENT POWER |
+| - | - | - | - |
+| PPHASE | WATT_T = | VAR_T = | VA_T = |
+| 00 | ( ) WATT_A WATT_B WA 3 TT_C + + | ( ) VAR_A VAR_B VA 3 R_C + + | ( ) VA_A VA_B C 3 VA_ + + |
+| 01 | ( ) WATT_B W 2 ATT_C + | ( ) VAR_B V 2 AR_C + | ( ) VA_B VA_ 2 C 2 3 x + |
+| 10 | ( ) WATT_A W 2 ATT_C + | ( ) VAR_A V 2 AR_C + | ( ) VA_A VA_ 2 C 2 3 x + |
+| 11 | ( ) WATT_A W 2 ATT_B + | ( ) VAR_A V 2 AR_B + | ( ) VA_A VA_ 2 B 2 3 x + |
 
 │
 
@@ -824,19 +824,19 @@ All  energy  counter  registers  are  low-rate  24-bit  output registers  that  
 
 ## Table 19. Results Registers for Single Harmonic
 
-| REGISTER                | DESCRIPTION                                  | LSB      | TIME SCALE   |
-|-------------------------|----------------------------------------------|----------|--------------|
-| VFUND_A VFUND_B VFUND_C | Voltage content at specified harmonic        | FSP/2 23 | 1 interval   |
-| IFUND_A IFUND_B IFUND_C | Current content at specified harmonic        | FSP/2 23 | 1 interval   |
-| PFUND_A PFUND_B PFUND_C | Active power content at specified harmonic   | FSP/2 23 | 1 interval   |
-| QFUND_A QFUND_B QFUND_C | Reactive power content at specified harmonic | FSP/2 23 | 1 interval   |
+| REGISTER | DESCRIPTION | LSB | TIME SCALE |
+| - | - | - | - |
+| VFUND_A VFUND_B VFUND_C | Voltage content at specified harmonic | FSP/2 23 | 1 interval |
+| IFUND_A IFUND_B IFUND_C | Current content at specified harmonic | FSP/2 23 | 1 interval |
+| PFUND_A PFUND_B PFUND_C | Active power content at specified harmonic | FSP/2 23 | 1 interval |
+| QFUND_A QFUND_B QFUND_C | Reactive power content at specified harmonic | FSP/2 23 | 1 interval |
 
 ## Table 20. Energy Counter Registers
 
-| REGISTER                      | LSB                         | DESCRIPTION                                 |
-|-------------------------------|-----------------------------|---------------------------------------------|
-| WHA_POS WHB_POS WHC_POS       | BUCKETxFSVxFSI SPS watt-sec | Positive Active Energy Counter, per phase   |
-| WHA_NEG WHB_NEG WHC_NEG       | BUCKETxFSVxFSI SPS watt-sec | Negative Active Energy Counter, per phase   |
+| REGISTER | LSB | DESCRIPTION |
+| - | - | - |
+| WHA_POS WHB_POS WHC_POS | BUCKETxFSVxFSI SPS watt-sec | Positive Active Energy Counter, per phase |
+| WHA_NEG WHB_NEG WHC_NEG | BUCKETxFSVxFSI SPS watt-sec | Negative Active Energy Counter, per phase |
 | VARHA_POS VARHB_POS VARHC_POS | BUCKETxFSVxFSI SPS watt-sec | Positive Reactive Energy Counter, per phase |
 | VARHA_NEG VARHB_NEG VARHC_NEG | BUCKETxFSVxFSI SPS watt-sec | Negative Reactive Energy Counter, per phase |
 
@@ -862,33 +862,33 @@ BUCKET = BUCKETH + BUCKETL/2 24
 
 ## Table 21. BUCKET Register Bitmap
 
-|              | BUCKET    | BUCKET    | BUCKET    | BUCKET    | BUCKET    | BUCKET    | BUCKET   | BUCKET   | BUCKET   | BUCKET   | BUCKET   | BUCKET   | BUCKET   |
-|--------------|-----------|-----------|-----------|-----------|-----------|-----------|----------|----------|----------|----------|----------|----------|----------|
-| NAME         | BUCKETH   | BUCKETH   | BUCKETH   | BUCKETH   | BUCKETH   | BUCKETH   | BUCKETL  | BUCKETL  | BUCKETL  | BUCKETL  | BUCKETL  | BUCKETL  | BUCKETL  |
-| Description  | High word | High word | High word | High word | High word | High word | Low word | Low word | Low word | Low word | Low word | Low word | Low word |
-| Bit Position | 23        | 22        | …         | 2         | 1         | 0         | 23       | 22       | 21       | …        | 2        | 1        | 0        |
-| Value        | 2 23      | 2 22      | …         | 2 2       | 2 1       | 2 0       | 2 -1     | 2 -2     | 2 -3     | …        | 2 -22    | 2 -23    | 2 -24    |
+|  | BUCKET | BUCKET | BUCKET | BUCKET | BUCKET | BUCKET | BUCKET | BUCKET | BUCKET | BUCKET | BUCKET | BUCKET | BUCKET |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| NAME | BUCKETH | BUCKETH | BUCKETH | BUCKETH | BUCKETH | BUCKETH | BUCKETL | BUCKETL | BUCKETL | BUCKETL | BUCKETL | BUCKETL | BUCKETL |
+| Description | High word | High word | High word | High word | High word | High word | Low word | Low word | Low word | Low word | Low word | Low word | Low word |
+| Bit Position | 23 | 22 | … | 2 | 1 | 0 | 23 | 22 | 21 | … | 2 | 1 | 0 |
+| Value | 2 23 | 2 22 | … | 2 2 | 2 1 | 2 0 | 2 -1 | 2 -2 | 2 -3 | … | 2 -22 | 2 -23 | 2 -24 |
 
 ## Table 22. Min/Max Tracking Function Registers
 
-| REGISTER   | DESCRIPTION                                                                                                  | TIME SCALE   |
-|------------|--------------------------------------------------------------------------------------------------------------|--------------|
-| MM_ADDR0   | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | -            |
-| MM_ADDR1   | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | -            |
-| MM_ADDR2   | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | -            |
-| MM_ADDR3   | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | -            |
-| MM_ADDR4   | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | -            |
-| MM_ADDR5   | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | -            |
-| MM_ADDR6   | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | -            |
-| MM_ADDR7   | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | -            |
-| MIN0       | Multiple intervals                                                                                           |              |
-| MIN1       | Multiple intervals                                                                                           |              |
-| MIN2       | Multiple intervals                                                                                           |              |
-| MIN3       | Multiple intervals                                                                                           |              |
-| MIN4       | Multiple intervals                                                                                           |              |
-| MIN5       | Multiple intervals                                                                                           |              |
-| MIN6       | Multiple intervals                                                                                           |              |
-| MIN7       | Multiple intervals                                                                                           |              |
+| REGISTER | DESCRIPTION | TIME SCALE |
+| - | - | - |
+| MM_ADDR0 | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | - |
+| MM_ADDR1 | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | - |
+| MM_ADDR2 | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | - |
+| MM_ADDR3 | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | - |
+| MM_ADDR4 | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | - |
+| MM_ADDR5 | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | - |
+| MM_ADDR6 | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | - |
+| MM_ADDR7 | Word addresses to track minimum and maximum values. A value of zero disables tracking for that address slot. | - |
+| MIN0 | Multiple intervals |  |
+| MIN1 | Multiple intervals |  |
+| MIN2 | Multiple intervals |  |
+| MIN3 | Multiple intervals |  |
+| MIN4 | Multiple intervals |  |
+| MIN5 | Multiple intervals |  |
+| MIN6 | Multiple intervals |  |
+| MIN7 | Multiple intervals |  |
 
 │
 
@@ -922,16 +922,16 @@ The MAX78615+PPM provides a set of output registers for  tracking  the  minimum 
 
 Figure 13. Min/Max Tracking
 
-| REGISTER   | TIME SCALE         |
-|------------|--------------------|
-| MAX0       | Multiple intervals |
-| MAX1       | Multiple intervals |
-| MAX2       | Multiple intervals |
-| MAX3       | Multiple intervals |
-| MAX4       | Multiple intervals |
-| MAX5       | Multiple intervals |
-| MAX6       | Multiple intervals |
-| MAX7       | Multiple intervals |
+| REGISTER | TIME SCALE |
+| - | - |
+| MAX0 | Multiple intervals |
+| MAX1 | Multiple intervals |
+| MAX2 | Multiple intervals |
+| MAX3 | Multiple intervals |
+| MAX4 | Multiple intervals |
+| MAX5 | Multiple intervals |
+| MAX6 | Multiple intervals |
+| MAX7 | Multiple intervals |
 
 <!-- image -->
 
@@ -975,24 +975,24 @@ Figure 14. Voltage Sag Event
 
 ## Table 23. Line Voltage Sign Output Enable
 
-| DIO_STATE DIO_DIR DIO_POL   |   24-PIN TQFN | VSGNx   |
-|-----------------------------|---------------|---------|
-| Bit 6                       |             4 | VSGNA   |
-| Bit 7                       |             3 | VSGNB   |
-| Bit 8                       |             2 | VSGNC   |
+| DIO_STATE DIO_DIR DIO_POL | 24-PIN TQFN | VSGNx |
+| - | - | - |
+| Bit 6 | 4 | VSGNA |
+| Bit 7 | 3 | VSGNB |
+| Bit 8 | 2 | VSGNC |
 
 ## Table 24. Alarms Thresholds Registers
 
-| REGISTER   | LSB      | DESCRIPTION                                                          |
-|------------|----------|----------------------------------------------------------------------|
-| T_MAX      | °C/2 10  | Threshold value which Temperature must exceed to trigger alarm.      |
-| T_MIN      | °C/2 10  | Threshold value which Temperature must drop below to trigger alarm.  |
-| F_MAX      | Hz/2 16  | Threshold value which Frequency must exceed to trigger alarm.        |
-| F_MIN      | Hz/2 16  | Threshold value which Frequency must drop below to trigger alarm.    |
-| VRMS_MAX   | FSV/2 23 | Threshold value which RMS Voltage must exceed to trigger alarm.      |
-| VRMS_MIN   | FSV/2 23 | Threshold value which RMS Voltage must drop below to trigger alarm.  |
-| IRMS_MAX   | FSI/2 23 | Threshold value which RMS current must exceed to trigger alarm.      |
-| PF_MIN     | 1/2 22   | Threshold value which power factor must drop below to trigger alarm. |
+| REGISTER | LSB | DESCRIPTION |
+| - | - | - |
+| T_MAX | °C/2 10 | Threshold value which Temperature must exceed to trigger alarm. |
+| T_MIN | °C/2 10 | Threshold value which Temperature must drop below to trigger alarm. |
+| F_MAX | Hz/2 16 | Threshold value which Frequency must exceed to trigger alarm. |
+| F_MIN | Hz/2 16 | Threshold value which Frequency must drop below to trigger alarm. |
+| VRMS_MAX | FSV/2 23 | Threshold value which RMS Voltage must exceed to trigger alarm. |
+| VRMS_MIN | FSV/2 23 | Threshold value which RMS Voltage must drop below to trigger alarm. |
+| IRMS_MAX | FSI/2 23 | Threshold value which RMS current must exceed to trigger alarm. |
+| PF_MIN | 1/2 22 | Threshold value which power factor must drop below to trigger alarm. |
 
 │
 
@@ -1016,17 +1016,17 @@ During and immediately after reset, all DIOs are configured  as  inputs  until  
 
 ## Table 25. Imbalance Thresholds Registers
 
-| REGISTER   | DESCRIPTION                                                                      |
-|------------|----------------------------------------------------------------------------------|
-| V_IMB_MAX  | Percentage Threshold value which Voltage Imbalance must exceed to trigger alarm. |
-| I_IMB_MAX  | Percentage Threshold value which Current Imbalance must exceed to trigger alarm. |
+| REGISTER | DESCRIPTION |
+| - | - |
+| V_IMB_MAX | Percentage Threshold value which Voltage Imbalance must exceed to trigger alarm. |
+| I_IMB_MAX | Percentage Threshold value which Current Imbalance must exceed to trigger alarm. |
 
 ## Table 26. Voltage Sag Thresholds Registers
 
-| REGISTER   | DESCRIPTION                                                                                                                                                     |
-|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VSAG_LIM   | Threshold value (in RMS) which voltage must go below to trigger a sag alarm.                                                                                    |
-| VSAG_INT   | Interval (in samples) over which the voltage must be below the threshold. Should be set in increments of half cycles (i.e., 22 samples per half cycle at 60Hz). |
+| REGISTER | DESCRIPTION |
+| - | - |
+| VSAG_LIM | Threshold value (in RMS) which voltage must go below to trigger a sag alarm. |
+| VSAG_INT | Interval (in samples) over which the voltage must be below the threshold. Should be set in increments of half cycles (i.e., 22 samples per half cycle at 60Hz). |
 
 │
 
@@ -1050,47 +1050,47 @@ DIOs  configured  as  outputs  are  by  default  active  low. The logic 0 state 
 
 ## Table 27. Status-Related Registers Bitmap
 
-|   BIT | NAME     | STICKABLE?   | DESCRIPTION                            |
-|-------|----------|--------------|----------------------------------------|
-|    23 | DRDY     | Yes          | New low rate results (data) ready      |
-|    22 | OV_FREQ  | Yes          | Frequency over High Limit              |
-|    21 | UN_FREQ  | Yes          | Under Low Frequency Limit              |
-|    20 | OV_TEMP  | Yes          | Temperature over High Limit            |
-|    19 | UN_TEMP  | Yes          | Under Low Temperature Limit            |
-|    18 | OV_VRMSC | Yes          | RMS Voltage C Over Limit               |
-|    17 | UN_VRMSC | Yes          | RMS Voltage C Under Limit              |
-|    16 | OV_VRMSB | Yes          | RMS Voltage B Over Limit               |
-|    15 | UN_VRMSB | Yes          | RMS Voltage B Under Limit              |
-|    14 | OV_VRMSA | Yes          | RMS Voltage A Over Limit               |
-|    13 | UN_VRMSA | Yes          | RMS Voltage A Under Limit              |
-|    12 | UN_PFC   | Yes          | Power Factor C Under Limit             |
-|    11 | UN_PFB   | Yes          | Power Factor B Under Limit             |
-|    10 | UN_PFA   | Yes          | Power Factor A Under Limit             |
-|     9 | OV_IRMSC | Yes          | RMS Current C Over Limit               |
-|     8 | OV_IRMSB | Yes          | RMS Current B Over Limit               |
-|     7 | OV_IRMSA | Yes          | RMS Current A Over Limit               |
-|     6 | VC_SAG   | Yes          | Voltage C Sag Condition Detected       |
-|     5 | VB_SAG   | Yes          | Voltage B Sag Condition Detected       |
-|     4 | VA_SAG   | Yes          | Voltage A Sag Condition Detected       |
-|     3 | V_IMBAL  | Yes          | Voltage Imbalance Detected             |
-|     2 | I_IMBAL  | Yes          | Current Imbalance Detected             |
-|     1 | XSTATE   | No           | External Oscillator is clocking source |
-|     0 | RESET    | Always       | Set by device after any type of reset  |
+| BIT | NAME | STICKABLE? | DESCRIPTION |
+| - | - | - | - |
+| 23 | DRDY | Yes | New low rate results (data) ready |
+| 22 | OV_FREQ | Yes | Frequency over High Limit |
+| 21 | UN_FREQ | Yes | Under Low Frequency Limit |
+| 20 | OV_TEMP | Yes | Temperature over High Limit |
+| 19 | UN_TEMP | Yes | Under Low Temperature Limit |
+| 18 | OV_VRMSC | Yes | RMS Voltage C Over Limit |
+| 17 | UN_VRMSC | Yes | RMS Voltage C Under Limit |
+| 16 | OV_VRMSB | Yes | RMS Voltage B Over Limit |
+| 15 | UN_VRMSB | Yes | RMS Voltage B Under Limit |
+| 14 | OV_VRMSA | Yes | RMS Voltage A Over Limit |
+| 13 | UN_VRMSA | Yes | RMS Voltage A Under Limit |
+| 12 | UN_PFC | Yes | Power Factor C Under Limit |
+| 11 | UN_PFB | Yes | Power Factor B Under Limit |
+| 10 | UN_PFA | Yes | Power Factor A Under Limit |
+| 9 | OV_IRMSC | Yes | RMS Current C Over Limit |
+| 8 | OV_IRMSB | Yes | RMS Current B Over Limit |
+| 7 | OV_IRMSA | Yes | RMS Current A Over Limit |
+| 6 | VC_SAG | Yes | Voltage C Sag Condition Detected |
+| 5 | VB_SAG | Yes | Voltage B Sag Condition Detected |
+| 4 | VA_SAG | Yes | Voltage A Sag Condition Detected |
+| 3 | V_IMBAL | Yes | Voltage Imbalance Detected |
+| 2 | I_IMBAL | Yes | Current Imbalance Detected |
+| 1 | XSTATE | No | External Oscillator is clocking source |
+| 0 | RESET | Always | Set by device after any type of reset |
 
 ## Table 28. Digital I/O Functionality
 
-| DIO_STATE DIO_DIR DIO_POL   | 24-PIN TQFN   | FUNCTION AT POWER- ON/RESET   | SPI   | UART   | I 2 C   | MASK   |
-|-----------------------------|---------------|-------------------------------|-------|--------|---------|--------|
-| Bit 0                       | 16            | IFC1                          | MP0   | MP0    | MP0     | -      |
-| Bit 1                       | 15            | AD0                           | SCK   | MP1    | MP1     | -      |
-| Bit 2                       | 14            | -                             | SDI   | RX     | SDAI    | -      |
-| Bit 3                       | 13            | -                             | SDO   | TX     | SDAO    | -      |
-| Bit 4                       | 4             | -                             | MP4   | MP4    | MP4     | MASK4  |
-| Bit 5                       | 5             | -                             | SSB   | MP5    | SCL     | -      |
-| Bit 6                       | 4             | AD1                           | MP6   | MP6    | MP6     | -      |
-| Bit 7                       | 3             | -                             | MP7   | MP7    | MP7     | MASK7  |
-| Bit 8                       | 2             | IFC0                          | MP8   | MP8    | MP8     | -      |
-| Bit 9:23                    | -             | -                             | -     | -      | -       | -      |
+| DIO_STATE DIO_DIR DIO_POL | 24-PIN TQFN | FUNCTION AT POWER- ON/RESET | SPI | UART | I 2 C | MASK |
+| - | - | - | - | - | - | - |
+| Bit 0 | 16 | IFC1 | MP0 | MP0 | MP0 | - |
+| Bit 1 | 15 | AD0 | SCK | MP1 | MP1 | - |
+| Bit 2 | 14 | - | SDI | RX | SDAI | - |
+| Bit 3 | 13 | - | SDO | TX | SDAO | - |
+| Bit 4 | 4 | - | MP4 | MP4 | MP4 | MASK4 |
+| Bit 5 | 5 | - | SSB | MP5 | SCL | - |
+| Bit 6 | 4 | AD1 | MP6 | MP6 | MP6 | - |
+| Bit 7 | 3 | - | MP7 | MP7 | MP7 | MASK7 |
+| Bit 8 | 2 | IFC0 | MP8 | MP8 | MP8 | - |
+| Bit 9:23 | - | - | - | - | - | - |
 
 │
 
@@ -1108,35 +1108,35 @@ The Command Register is located at address 0x00. Use this  register  to  perform
 
 ## Table 29. Mask Registers
 
-| PIN NAME   | REGISTER   | DESCRIPTION                                                                                                                                        |
-|------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| MP4        | MASK4      | A combination of a bit set in both the STATUS register and a MASK register causes the assigned DIO_STATE/pin to be activated (default active-low). |
-| MP7        | MASK7      | A combination of a bit set in both the STATUS register and a MASK register causes the assigned DIO_STATE/pin to be activated (default active-low). |
+| PIN NAME | REGISTER | DESCRIPTION |
+| - | - | - |
+| MP4 | MASK4 | A combination of a bit set in both the STATUS register and a MASK register causes the assigned DIO_STATE/pin to be activated (default active-low). |
+| MP7 | MASK7 | A combination of a bit set in both the STATUS register and a MASK register causes the assigned DIO_STATE/pin to be activated (default active-low). |
 
 ## Table 30. Command Register Commands
 
-| VALUE (HEX)   | DESCRIPTION               |
-|---------------|---------------------------|
-| 0x00xxxx      | Normal Operations Command |
-| 0xCA/CBxxxx   | Calibration Command       |
-| 0xACCxxx      | Flash Access Command      |
-| 0xBDxxxx      | Soft Reset Command        |
-| 0xECxxxx      | Reset Energy Command      |
+| VALUE (HEX) | DESCRIPTION |
+| - | - |
+| 0x00xxxx | Normal Operations Command |
+| 0xCA/CBxxxx | Calibration Command |
+| 0xACCxxx | Flash Access Command |
+| 0xBDxxxx | Soft Reset Command |
+| 0xECxxxx | Reset Energy Command |
 
 ## Table 32. Calibration Command Details
 
-| BIT(S)   | VALUE   | DESCRIPTION                                                          |
-|----------|---------|----------------------------------------------------------------------|
-| 23:17    | 0x65    | 'Calibrate' Command                                                  |
-| 16       |         | 1 = Calibrate Voltage for Phase C, 0 = no action                     |
-| 15       |         | 1 = Calibrate Voltage for Phase B, 0 = no action                     |
-| 14       |         | 1 = Calibrate Voltage for Phase A, 0 = no action                     |
-| 13       |         | 1 = Calibrate Current for Phase C, 0 = no action                     |
-| 12       |         | 1 = Calibrate Current for Phase B, 0 = no action                     |
-| 11       |         | 1 = Calibrate Current for Phase A, 0 = no action                     |
-| 10       |         | 1 = Calibrate Temperature, 0 = no action                             |
-| 9        |         | Calibrate Offset vs. Gain (0 = calibrate Gain; 1 = calibrate Offset) |
-| 8:0      |         | Reserved, set to 0                                                   |
+| BIT(S) | VALUE | DESCRIPTION |
+| - | - | - |
+| 23:17 | 0x65 | 'Calibrate' Command |
+| 16 |  | 1 = Calibrate Voltage for Phase C, 0 = no action |
+| 15 |  | 1 = Calibrate Voltage for Phase B, 0 = no action |
+| 14 |  | 1 = Calibrate Voltage for Phase A, 0 = no action |
+| 13 |  | 1 = Calibrate Current for Phase C, 0 = no action |
+| 12 |  | 1 = Calibrate Current for Phase B, 0 = no action |
+| 11 |  | 1 = Calibrate Current for Phase A, 0 = no action |
+| 10 |  | 1 = Calibrate Temperature, 0 = no action |
+| 9 |  | Calibrate Offset vs. Gain (0 = calibrate Gain; 1 = calibrate Offset) |
+| 8:0 |  | Reserved, set to 0 |
 
 Note: During calibration, the 'line-lock' bit should be set for best results.
 
@@ -1152,9 +1152,9 @@ The Normal Operations Command bits are applied in all normal operating cases. Se
 
 The Calibration Command starts the calibration process for  the  selected  inputs.  It  is  assumed  that  appropriate input signals and target values are applied. When a gain calibration  process  completes,  bits  23:17  are  cleared along  with  bits  associated  with  channels  that  calibrated successfully. When an offset calibration completes, 23:17 are cleared but the corresponding offset bits will remain set. See Table 32.
 
-|   BIT(S) | VALUE   | DESCRIPTION                                                                                                                           |
-|----------|---------|---------------------------------------------------------------------------------------------------------------------------------------|
-|        6 | RTRK    | 1= reset the minima and maxima registers for all monitored variables. This bit automatically clears to zero when the reset completes. |
+| BIT(S) | VALUE | DESCRIPTION |
+| - | - | - |
+| 6 | RTRK | 1= reset the minima and maxima registers for all monitored variables. This bit automatically clears to zero when the reset completes. |
 
 │
 
@@ -1184,21 +1184,21 @@ Use the 0xACC command to save to flash the calibration coefficients  and  defaul
 
 ## Table 33. Save to Flash Command Bits
 
-| BIT(S)   | VALUE    | DESCRIPTION                                     |
-|----------|----------|-------------------------------------------------|
-| 23:0     | 0xACC200 | Save defaults to flash memory for NV registers. |
+| BIT(S) | VALUE | DESCRIPTION |
+| - | - | - |
+| 23:0 | 0xACC200 | Save defaults to flash memory for NV registers. |
 
 ## Table 34. Soft Reset Command Bits
 
-| BIT(S)   | VALUE    | DESCRIPTION            |
-|----------|----------|------------------------|
-| 23:0     | 0xBDxxxx | Soft reset the device. |
+| BIT(S) | VALUE | DESCRIPTION |
+| - | - | - |
+| 23:0 | 0xBDxxxx | Soft reset the device. |
 
 ## Table 35. Energy Clear Command Bits
 
-| BIT(S)   | VALUE    | DESCRIPTION               |
-|----------|----------|---------------------------|
-| 23:0     | 0xEC0000 | Clear All Energy Counters |
+| BIT(S) | VALUE | DESCRIPTION |
+| - | - | - |
+| 23:0 | 0xEC0000 | Clear All Energy Counters |
 
 │
 
@@ -1226,29 +1226,29 @@ A CONFIG register is provided for system settings, such as sensor configuration,
 
 ## Table 36. CONFIG Register Bit Descriptions
 
-| BIT(S)   | NAME     | DESCRIPTION                                                                            |
-|----------|----------|----------------------------------------------------------------------------------------|
-| 23       | -        | Reserved for future use, write as zeroes                                               |
-| 22       | INV_AV3  | Invert voltage samples AV3                                                             |
-| 21       | INV_AV2  | Invert voltage samples AV2                                                             |
-| 20       | INV_AV1  | Invert voltage samples AV1                                                             |
-| 19       | VSGNC    | Drive MP8 with sign of voltage C                                                       |
-| 18       | VSGNB    | Drive MP7 with sign of voltage B                                                       |
-| 17       | VSGNA    | Drive MP6 with sign of voltage A                                                       |
-| 16       | -        | Reserved for future use, write as zeroes                                               |
-| 15       | -        | Reserved for future use, write as zeroes                                               |
-| 14       | -        | Reserved for future use, write as zeroes                                               |
-| 13       | -        | Reserved for future use, write as zeroes                                               |
-| 12       | -        | Reserved for future use, write as zeroes                                               |
-| 11       | -        | Reserved for future use, write as zeroes                                               |
-| 10       | -        | Reserved for future use, write as zeroes                                               |
-| 9        | -        | Reserved for future use, write as zeroes                                               |
-| 8        | -        | Reserved for future use, write as zeroes                                               |
-| 7:6      | PPHASE   | Ignore phase for total power computations 00: none 01: phase A 10: phase B 11: phase C |
-| 5        | VDELTA   | Compute delta voltage between phases                                                   |
-| 4:3      | VPHASE   | Missing sensor on voltage input 00: none missing 01: AV1 10: AV2 11: AV3               |
-| 2        | INEUTRAL | Current sensor in neutral leg.                                                         |
-| 1:0      | IPHASE   | Missing sensor on current input 00: none missing 01: AI1 10: AI2 11: AI3               |
+| BIT(S) | NAME | DESCRIPTION |
+| - | - | - |
+| 23 | - | Reserved for future use, write as zeroes |
+| 22 | INV_AV3 | Invert voltage samples AV3 |
+| 21 | INV_AV2 | Invert voltage samples AV2 |
+| 20 | INV_AV1 | Invert voltage samples AV1 |
+| 19 | VSGNC | Drive MP8 with sign of voltage C |
+| 18 | VSGNB | Drive MP7 with sign of voltage B |
+| 17 | VSGNA | Drive MP6 with sign of voltage A |
+| 16 | - | Reserved for future use, write as zeroes |
+| 15 | - | Reserved for future use, write as zeroes |
+| 14 | - | Reserved for future use, write as zeroes |
+| 13 | - | Reserved for future use, write as zeroes |
+| 12 | - | Reserved for future use, write as zeroes |
+| 11 | - | Reserved for future use, write as zeroes |
+| 10 | - | Reserved for future use, write as zeroes |
+| 9 | - | Reserved for future use, write as zeroes |
+| 8 | - | Reserved for future use, write as zeroes |
+| 7:6 | PPHASE | Ignore phase for total power computations 00: none 01: phase A 10: phase B 11: phase C |
+| 5 | VDELTA | Compute delta voltage between phases |
+| 4:3 | VPHASE | Missing sensor on voltage input 00: none missing 01: AV1 10: AV2 11: AV3 |
+| 2 | INEUTRAL | Current sensor in neutral leg. |
+| 1:0 | IPHASE | Missing sensor on current input 00: none missing 01: AI1 10: AI2 11: AI3 |
 
 │
 
@@ -1270,24 +1270,24 @@ All  user  registers  are  contained  in  a  256-word  (24-bits each)  area  of 
 
 ## Table 37. Control Register Bit Descriptions
 
-| BIT(S)   | NAME   | DESCRIPTION                                                                                                                                                          |
-|----------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 23:6     | NA     | Reserved/0                                                                                                                                                           |
-| 6        | DIR    | 1: DIO_STATE[5]/MP5 pin is used in UART mode to indicate the device is selected and may transmit or deselected and will not transmit. 0: DIO_STATE[5] is unaffected. |
-| 5        | lock   | Line Lock 1 = lock to line cycle; 0 = independent of line voltage                                                                                                    |
-| 4        | tc     | Enable Gain/Temperature compensation 1 = enable; 0 = disable. This bit allows the firmware to modify the system gain based on measured chip temperature.             |
-| 3        | NA     | Reserved/0                                                                                                                                                           |
-| 2        | strg   | Single-Target SSI Mode: SSI ignores the devaddr and AD# pins. Will respond to all SSI commands. Only checked during initialization.                                  |
-| 1:0      | NA     | Reserved/0                                                                                                                                                           |
+| BIT(S) | NAME | DESCRIPTION |
+| - | - | - |
+| 23:6 | NA | Reserved/0 |
+| 6 | DIR | 1: DIO_STATE[5]/MP5 pin is used in UART mode to indicate the device is selected and may transmit or deselected and will not transmit. 0: DIO_STATE[5] is unaffected. |
+| 5 | lock | Line Lock 1 = lock to line cycle; 0 = independent of line voltage |
+| 4 | tc | Enable Gain/Temperature compensation 1 = enable; 0 = disable. This bit allows the firmware to modify the system gain based on measured chip temperature. |
+| 3 | NA | Reserved/0 |
+| 2 | strg | Single-Target SSI Mode: SSI ignores the devaddr and AD# pins. Will respond to all SSI commands. Only checked during initialization. |
+| 1:0 | NA | Reserved/0 |
 
 ## Table 38. User Nonvolatile Storage Registers
 
-| REGISTER   |   DEFAULT | DESCRIPTION              |
-|------------|-----------|--------------------------|
-| UNV0       |        62 | User Nonvolatile Storage |
-| UNV1       |       667 | User Nonvolatile Storage |
-| UNV2       |         0 | User Nonvolatile Storage |
-| UNV3       |         0 | User Nonvolatile Storage |
+| REGISTER | DEFAULT | DESCRIPTION |
+| - | - | - |
+| UNV0 | 62 | User Nonvolatile Storage |
+| UNV1 | 667 | User Nonvolatile Storage |
+| UNV2 | 0 | User Nonvolatile Storage |
+| UNV3 | 0 | User Nonvolatile Storage |
 
 ## Isolated Energy Measurement Processor for Polyphase Monitoring Systems
 
@@ -1295,21 +1295,21 @@ All  user  registers  are  contained  in  a  256-word  (24-bits each)  area  of 
 
 The input and output registers have different data types, depending on their assignment and functions. The notation used indicates whether the number is signed, unsigned, or bit-mapped and the location  of  the  binary  point. All  registers, by default, are stored as 24-bit two's complement values. This gives the registers' raw value (Rr) a theoretical range of 2 23  - 1 (0x7FFFFF) to -2 23  (0x800000). These registers are expressed, by convention, with the notation of S.N, which implies the interpreted value of the register (Ri) is the raw value (Rr) divided by 2 N .
 
-| S   | Indicates a signed fixed point two's compliment value.                                                                                                      |
-|-----|-------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| U   | Indicates an unsigned fixed point value.                                                                                                                    |
-| N   | Indicates the number of bits to the right of the binary point. The numbers value can be expressed by dividing the binary or two's compliment value by 2 n . |
+| S | Indicates a signed fixed point two's compliment value. |
+| - | - |
+| U | Indicates an unsigned fixed point value. |
+| N | Indicates the number of bits to the right of the binary point. The numbers value can be expressed by dividing the binary or two's compliment value by 2 n . |
 
 ## Example 1:
 
 S.0 (INT) is a 24-bit signed fixed-point number with 0 fraction bits to the right of the binary point and a range of -2 23 to +2 23  - 1. 0x200000 = 2 21  = 2097152.
 
-| REGISTER   |   DEFAULT | DESCRIPTION              |
-|------------|-----------|--------------------------|
-| UNV4       |         0 | User Nonvolatile Storage |
-| UNV5       |         0 | User Nonvolatile Storage |
-| UNV6       |         0 | User Nonvolatile Storage |
-| UNV7       |         0 | User Nonvolatile Storage |
+| REGISTER | DEFAULT | DESCRIPTION |
+| - | - | - |
+| UNV4 | 0 | User Nonvolatile Storage |
+| UNV5 | 0 | User Nonvolatile Storage |
+| UNV6 | 0 | User Nonvolatile Storage |
+| UNV7 | 0 | User Nonvolatile Storage |
 
 │
 
@@ -1329,27 +1329,27 @@ The device firmware supplies a method for indirect read access to the device RAM
 
 ## Table 39. Indirect Read Access Registers
 
-| REGISTER    | DESCRIPTION           |
-|-------------|-----------------------|
+| REGISTER | DESCRIPTION |
+| - | - |
 | IND_RD_ADDR | Indirect Read Address |
-| IND_RD_DATA | Indirect Read Data    |
+| IND_RD_DATA | Indirect Read Data |
 
 ## Table 41. Register Map
 
-| WORD ADDR (HEX)   | BYTE ADDR (HEX)   | REGISTER NAME   | TYPE   | NV   | DESCRIPTION                                      |
-|-------------------|-------------------|-----------------|--------|------|--------------------------------------------------|
-| 0                 | 0                 | COMMAND         | INT    | Y    | Firmware action/commands                         |
-| 1                 | 3                 | FW_VERSION      | INT    |      | Firmware version                                 |
-| 2                 | 6                 | CONFIG          | INT    | Y    | Selects input configuration                      |
-| 3                 | 9                 | CONTROL         | INT    | Y    | Device behavior control                          |
-| 4                 | C                 | CYCLE           | INT    |      | High-rate sample counter                         |
-| 5                 | F                 | DIVISOR         | INT    |      | Actual samples in previous accumulation interval |
-| 6                 | 12                | FRAME           | INT    |      | Low-rate sample counter                          |
-| 7                 | 15                | STATUS          | INT    |      | Alarm and device status bits                     |
-| 8                 | 18                | DIO_STATE       | INT    |      | State of DIO pins                                |
-| 9                 | 1B                | IND_WR_DATA     | INT    |      | Indirect Write Data                              |
-| A                 | 1E                | IND_WR_ADDR     | INT    |      | Indirect Write Address                           |
-| B                 | 21                | IND_RD_ADDR     | INT    |      | Indirect Read Address                            |
+| WORD ADDR (HEX) | BYTE ADDR (HEX) | REGISTER NAME | TYPE | NV | DESCRIPTION |
+| - | - | - | - | - | - |
+| 0 | 0 | COMMAND | INT | Y | Firmware action/commands |
+| 1 | 3 | FW_VERSION | INT |  | Firmware version |
+| 2 | 6 | CONFIG | INT | Y | Selects input configuration |
+| 3 | 9 | CONTROL | INT | Y | Device behavior control |
+| 4 | C | CYCLE | INT |  | High-rate sample counter |
+| 5 | F | DIVISOR | INT |  | Actual samples in previous accumulation interval |
+| 6 | 12 | FRAME | INT |  | Low-rate sample counter |
+| 7 | 15 | STATUS | INT |  | Alarm and device status bits |
+| 8 | 18 | DIO_STATE | INT |  | State of DIO pins |
+| 9 | 1B | IND_WR_DATA | INT |  | Indirect Write Data |
+| A | 1E | IND_WR_ADDR | INT |  | Indirect Write Address |
+| B | 21 | IND_RD_ADDR | INT |  | Indirect Read Address |
 
 │
 
@@ -1367,50 +1367,50 @@ Use  word  addresses  for  I 2 C  and  SPI  interfaces  and byte addresses for t
 
 ## Table 40. Direct Read Access Registers
 
-| REGISTER    | DESCRIPTION            |
-|-------------|------------------------|
-| IND_WR_DATA | Indirect Write Data    |
+| REGISTER | DESCRIPTION |
+| - | - |
+| IND_WR_DATA | Indirect Write Data |
 | IND_WR_ADDR | Indirect Write Address |
 
 ## MAX78615+PPM
 
 ## Table 41. Register Map (continued)
 
-| WORD ADDR (HEX)   | BYTE ADDR (HEX)   | REGISTER NAME   | TYPE   | NV   | DESCRIPTION                   |
-|-------------------|-------------------|-----------------|--------|------|-------------------------------|
-| C                 | 24                | IND_RD_DATA     | INT    |      | Indirect Read Data            |
-| D                 | 27                | VA              | S.23   |      | Instantaneous Voltage         |
-| E                 | 2A                | VB              | S.23   |      | Instantaneous Voltage         |
-| F                 | 2D                | VC              | S.23   |      | Instantaneous Voltage         |
-| 10                | 30                | IA              | S.23   |      | Instantaneous Current         |
-| 11                | 33                | IB              | S.23   |      | Instantaneous Current         |
-| 12                | 36                | IC              | S.23   |      | Instantaneous Current         |
-| 13                | 39                | VA_RMS          | S.23   |      | RMS Voltage                   |
-| 14                | 3C                | VB_RMS          | S.23   |      | RMS Voltage                   |
-| 15                | 3F                | VC_RMS          | S.23   |      | RMS Voltage                   |
-| 16                | 42                | VT_RMS          | S.23   |      | RMS Voltage average (Total/3) |
-| 17                | 45                | VFUND_A         | S.23   |      | Fundamental Voltage           |
-| 18                | 48                | VFUND_B         | S.23   |      | Fundamental Voltage           |
-| 19                | 4B                | VFUND_C         | S.23   |      | Fundamental Voltage           |
-| 1A                | 4E                | IA_PEAK         | S.23   |      | Peak Current                  |
-| 1B                | 51                | IB_PEAK         | S.23   |      | Peak Current                  |
-| 1C                | 54                | IC_PEAK         | S.23   |      | Peak Current                  |
-| 1D                | 57                | IA_RMS          | S.23   |      | RMS Current                   |
-| 1E                | 5A                | IB_RMS          | S.23   |      | RMS Current                   |
-| 1F                | 5D                | IC_RMS          | S.23   |      | RMS Current                   |
-| 20                | 60                | IT_RMS          | S.23   |      | RMS Current average (Total/3) |
-| 21                | 63                | IFUND_A         | S.23   |      | Fundamental Current           |
-| 22                | 66                | IFUND_B         | S.23   |      | Fundamental Current           |
-| 23                | 69                | IFUND_C         | S.23   |      | Fundamental Current           |
-| 24                | 6C                | WATT_A          | S.23   |      | Active Power                  |
-| 25                | 6F                | WATT_B          | S.23   |      | Active Power                  |
-| 26                | 72                | WATT_C          | S.23   |      | Active Power                  |
-| 27                | 75                | VAR_A           | S.23   |      | Reactive Power                |
-| 28                | 78                | VAR_B           | S.23   |      | Reactive Power                |
-| 29                | 7B                | VAR_C           | S.23   |      | Reactive Power                |
-| 2A                | 7E                | VA_A            | S.23   |      | Apparent Power                |
-| 2B                | 81                | VA_B            | S.23   |      | Apparent Power                |
-| 2C                | 84                | VA_C            | S.23   |      | Apparent Power                |
+| WORD ADDR (HEX) | BYTE ADDR (HEX) | REGISTER NAME | TYPE | NV | DESCRIPTION |
+| - | - | - | - | - | - |
+| C | 24 | IND_RD_DATA | INT |  | Indirect Read Data |
+| D | 27 | VA | S.23 |  | Instantaneous Voltage |
+| E | 2A | VB | S.23 |  | Instantaneous Voltage |
+| F | 2D | VC | S.23 |  | Instantaneous Voltage |
+| 10 | 30 | IA | S.23 |  | Instantaneous Current |
+| 11 | 33 | IB | S.23 |  | Instantaneous Current |
+| 12 | 36 | IC | S.23 |  | Instantaneous Current |
+| 13 | 39 | VA_RMS | S.23 |  | RMS Voltage |
+| 14 | 3C | VB_RMS | S.23 |  | RMS Voltage |
+| 15 | 3F | VC_RMS | S.23 |  | RMS Voltage |
+| 16 | 42 | VT_RMS | S.23 |  | RMS Voltage average (Total/3) |
+| 17 | 45 | VFUND_A | S.23 |  | Fundamental Voltage |
+| 18 | 48 | VFUND_B | S.23 |  | Fundamental Voltage |
+| 19 | 4B | VFUND_C | S.23 |  | Fundamental Voltage |
+| 1A | 4E | IA_PEAK | S.23 |  | Peak Current |
+| 1B | 51 | IB_PEAK | S.23 |  | Peak Current |
+| 1C | 54 | IC_PEAK | S.23 |  | Peak Current |
+| 1D | 57 | IA_RMS | S.23 |  | RMS Current |
+| 1E | 5A | IB_RMS | S.23 |  | RMS Current |
+| 1F | 5D | IC_RMS | S.23 |  | RMS Current |
+| 20 | 60 | IT_RMS | S.23 |  | RMS Current average (Total/3) |
+| 21 | 63 | IFUND_A | S.23 |  | Fundamental Current |
+| 22 | 66 | IFUND_B | S.23 |  | Fundamental Current |
+| 23 | 69 | IFUND_C | S.23 |  | Fundamental Current |
+| 24 | 6C | WATT_A | S.23 |  | Active Power |
+| 25 | 6F | WATT_B | S.23 |  | Active Power |
+| 26 | 72 | WATT_C | S.23 |  | Active Power |
+| 27 | 75 | VAR_A | S.23 |  | Reactive Power |
+| 28 | 78 | VAR_B | S.23 |  | Reactive Power |
+| 29 | 7B | VAR_C | S.23 |  | Reactive Power |
+| 2A | 7E | VA_A | S.23 |  | Apparent Power |
+| 2B | 81 | VA_B | S.23 |  | Apparent Power |
+| 2C | 84 | VA_C | S.23 |  | Apparent Power |
 
 │
 
@@ -1420,41 +1420,41 @@ Use  word  addresses  for  I 2 C  and  SPI  interfaces  and byte addresses for t
 
 ## Table 41. Register Map (continued)
 
-| WORD ADDR (HEX)   | BYTE ADDR (HEX)   | REGISTER NAME   | TYPE   | NV   | DESCRIPTION                           |
-|-------------------|-------------------|-----------------|--------|------|---------------------------------------|
-| 2D                | 87                | WATT_T          | S.23   |      | Active Power Total                    |
-| 2E                | 8A                | VAR_T           | S.23   |      | Reactive Power Total                  |
-| 2F                | 8D                | VA_T            | S.23   |      | Apparent Power Total                  |
-| 30                | 90                | PFUND_A         | S.23   |      | Fundamental Power                     |
-| 31                | 93                | PFUND_B         | S.23   |      | Fundamental Power                     |
-| 32                | 96                | PFUND_C         | S.23   |      | Fundamental Power                     |
-| 33                | 99                | QFUND_A         | S.23   |      | Fundamental Reactive Power            |
-| 34                | 9C                | QFUND_B         | S.23   |      | Fundamental Reactive Power            |
-| 35                | 9F                | QFUND_C         | S.23   |      | Fundamental Reactive Power            |
-| 36                | A2                | VAFUNDA         | S.23   |      | Fundamental Volt Amperes              |
-| 37                | A5                | VAFUNDB         | S.23   |      | Fundamental Volt Amperes              |
-| 38                | A8                | VAFUNDC         | S.23   |      | Fundamental Volt Amperes              |
-| 39                | AB                | PFA             | S.22   |      | Power Factor                          |
-| 3A                | AE                | PFB             | S.22   |      | Power Factor                          |
-| 3B                | B1                | PFC             | S.22   |      | Power Factor                          |
-| 3C                | B4                | PF_T            | S.22   |      | Total Power Factor                    |
-| 3D                | B7                | FREQ            | S.16   |      | Line Frequency                        |
-| 3E                | BA                | TEMPC_A         | S.10   |      | Chip Temperature (Celsius°) Channel A |
-| 3F                | BD                | TEMPC_B         | S.10   |      | Chip Temperature (Celsius°) Channel B |
-| 40                | C0                | TEMPC_C         | S.10   |      | Chip Temperature (Celsius°) Channel C |
-| 41                | C3                | WHA_POS         | INT    |      | Received Active Energy Counter        |
-| 42                | C6                | WHB_POS         | INT    |      | Received Active Energy Counter        |
-| 43                | C9                | WHC_POS         | INT    |      | Received Active Energy Counter        |
-| 44                | CC                | WHA_NEG         | INT    |      | Delivered Active Energy Counter       |
-| 45                | CF                | WHB_NEG         | INT    |      | Delivered Active Energy Counter       |
-| 46                | D2                | WHC_NEG         | INT    |      | Delivered Active Energy Counter       |
-| 47                | D5                | VARHA_POS       | INT    |      | Reactive Energy Leading Counter       |
-| 48                | D8                | VARHB_POS       | INT    |      | Reactive Energy Leading Counter       |
-| 49                | DB                | VARHC_POS       | INT    |      | Reactive Energy Leading Counter       |
-| 4A                | DE                | VARHA_NEG       | INT    |      | Reactive Energy Lagging Counter       |
-| 4B                | E1                | VARHB_NEG       | INT    |      | Reactive Energy Lagging Counter       |
-| 4C                | E4                | VARHC_NEG       | INT    |      | Reactive Energy Lagging Counter       |
-| 4D                | E7                | MIN0            | NA     |      | Minimum Recorded Value 1              |
+| WORD ADDR (HEX) | BYTE ADDR (HEX) | REGISTER NAME | TYPE | NV | DESCRIPTION |
+| - | - | - | - | - | - |
+| 2D | 87 | WATT_T | S.23 |  | Active Power Total |
+| 2E | 8A | VAR_T | S.23 |  | Reactive Power Total |
+| 2F | 8D | VA_T | S.23 |  | Apparent Power Total |
+| 30 | 90 | PFUND_A | S.23 |  | Fundamental Power |
+| 31 | 93 | PFUND_B | S.23 |  | Fundamental Power |
+| 32 | 96 | PFUND_C | S.23 |  | Fundamental Power |
+| 33 | 99 | QFUND_A | S.23 |  | Fundamental Reactive Power |
+| 34 | 9C | QFUND_B | S.23 |  | Fundamental Reactive Power |
+| 35 | 9F | QFUND_C | S.23 |  | Fundamental Reactive Power |
+| 36 | A2 | VAFUNDA | S.23 |  | Fundamental Volt Amperes |
+| 37 | A5 | VAFUNDB | S.23 |  | Fundamental Volt Amperes |
+| 38 | A8 | VAFUNDC | S.23 |  | Fundamental Volt Amperes |
+| 39 | AB | PFA | S.22 |  | Power Factor |
+| 3A | AE | PFB | S.22 |  | Power Factor |
+| 3B | B1 | PFC | S.22 |  | Power Factor |
+| 3C | B4 | PF_T | S.22 |  | Total Power Factor |
+| 3D | B7 | FREQ | S.16 |  | Line Frequency |
+| 3E | BA | TEMPC_A | S.10 |  | Chip Temperature (Celsius°) Channel A |
+| 3F | BD | TEMPC_B | S.10 |  | Chip Temperature (Celsius°) Channel B |
+| 40 | C0 | TEMPC_C | S.10 |  | Chip Temperature (Celsius°) Channel C |
+| 41 | C3 | WHA_POS | INT |  | Received Active Energy Counter |
+| 42 | C6 | WHB_POS | INT |  | Received Active Energy Counter |
+| 43 | C9 | WHC_POS | INT |  | Received Active Energy Counter |
+| 44 | CC | WHA_NEG | INT |  | Delivered Active Energy Counter |
+| 45 | CF | WHB_NEG | INT |  | Delivered Active Energy Counter |
+| 46 | D2 | WHC_NEG | INT |  | Delivered Active Energy Counter |
+| 47 | D5 | VARHA_POS | INT |  | Reactive Energy Leading Counter |
+| 48 | D8 | VARHB_POS | INT |  | Reactive Energy Leading Counter |
+| 49 | DB | VARHC_POS | INT |  | Reactive Energy Leading Counter |
+| 4A | DE | VARHA_NEG | INT |  | Reactive Energy Lagging Counter |
+| 4B | E1 | VARHB_NEG | INT |  | Reactive Energy Lagging Counter |
+| 4C | E4 | VARHC_NEG | INT |  | Reactive Energy Lagging Counter |
+| 4D | E7 | MIN0 | NA |  | Minimum Recorded Value 1 |
 
 │
 
@@ -1464,41 +1464,41 @@ Use  word  addresses  for  I 2 C  and  SPI  interfaces  and byte addresses for t
 
 ## Table 41. Register Map (continued)
 
-| WORD ADDR (HEX)   | BYTE ADDR (HEX)   | REGISTER NAME   | TYPE   | NV   | DESCRIPTION                                            |
-|-------------------|-------------------|-----------------|--------|------|--------------------------------------------------------|
-| 4E                | EA                | MIN1            | NA     |      | Minimum Recorded Value 2                               |
-| 4F                | ED                | MIN2            | NA     |      | Minimum Recorded Value 3                               |
-| 50                | F0                | MIN3            | NA     |      | Minimum Recorded Value 4                               |
-| 51                | F3                | MIN4            | NA     |      | Minimum Recorded Value 5                               |
-| 52                | F6                | MIN5            | NA     |      | Minimum Recorded Value 6                               |
-| 53                | F9                | MIN6            | NA     |      | Minimum Recorded Value 7                               |
-| 54                | FC                | MIN7            | NA     |      | Minimum Recorded Value 8                               |
-| 55                | FF                | MAX0            | NA     |      | Maximum Recorded Value 1                               |
-| 56                | 102               | MAX1            | NA     |      | Maximum Recorded Value 2                               |
-| 57                | 105               | MAX2            | NA     |      | Maximum Recorded Value 3                               |
-| 58                | 108               | MAX3            | NA     |      | Maximum Recorded Value 4                               |
-| 59                | 10B               | MAX4            | NA     |      | Maximum Recorded Value 5                               |
-| 5A                | 10E               | MAX5            | NA     |      | Maximum Recorded Value 6                               |
-| 5B                | 111               | MAX6            | NA     |      | Maximum Recorded Value 7                               |
-| 5C                | 114               | MAX7            | NA     |      | Maximum Recorded Value 8                               |
-| 5D                | 117               | MMADDR0         | INT    | Y    | Min/Max Monitor address 1                              |
-| 5E                | 11A               | MMADDR1         | INT    | Y    | Min/Max Monitor address 2                              |
-| 5F                | 11D               | MMADDR2         | INT    | Y    | Min/Max Monitor address 3                              |
-| 60                | 120               | MMADDR3         | INT    | Y    | Min/Max Monitor address 4                              |
-| 61                | 123               | MMADDR4         | INT    | Y    | Min/Max Monitor address 5                              |
-| 62                | 126               | MMADDR5         | INT    | Y    | Min/Max Monitor address 6                              |
-| 63                | 129               | MMADDR6         | INT    | Y    | Min/Max Monitor address 7                              |
-| 64                | 12C               | MMADDR7         | INT    | Y    | Min/Max Monitor address 8                              |
-| 65                | 12F               | BUCKETL         | INT    | Y    | Energy Bucket Size - Low word                          |
-| 66                | 132               | BUCKETH         | INT    | Y    | Energy Bucket Size - High word                         |
-| 67                | 135               | SAMPLES         | INT    | Y    | Minimum high-rate samples per accumulation interval    |
-| 68                | 138               | STATUS_CLEAR    | INT    |      | Used to reset alarm/status bits                        |
-| 69                | 13B               | STATUS_SET      | INT    |      | Used to set/force alarm/status bits                    |
-| 6A                | 13E               | DEVADDR         | INT    | Y    | High order address bits for I2C and UART interfaces    |
-| 6B                | 141               | BAUD            | INT    | Y    | Baud rate for UART interface                           |
-| 6C                | 144               | DIO_DIR         | INT    | Y    | Direction of DIO pins. 1 = Input ; 0 = Output          |
-| 6D                | 147               | DIO_POL         | INT    | Y    | Polarity of DIO pins. 1 = Active High ; 0 = Active Low |
-| 6E                | 14A               | CALCYCS         | INT    | Y    | Number of calibration cycles to average                |
+| WORD ADDR (HEX) | BYTE ADDR (HEX) | REGISTER NAME | TYPE | NV | DESCRIPTION |
+| - | - | - | - | - | - |
+| 4E | EA | MIN1 | NA |  | Minimum Recorded Value 2 |
+| 4F | ED | MIN2 | NA |  | Minimum Recorded Value 3 |
+| 50 | F0 | MIN3 | NA |  | Minimum Recorded Value 4 |
+| 51 | F3 | MIN4 | NA |  | Minimum Recorded Value 5 |
+| 52 | F6 | MIN5 | NA |  | Minimum Recorded Value 6 |
+| 53 | F9 | MIN6 | NA |  | Minimum Recorded Value 7 |
+| 54 | FC | MIN7 | NA |  | Minimum Recorded Value 8 |
+| 55 | FF | MAX0 | NA |  | Maximum Recorded Value 1 |
+| 56 | 102 | MAX1 | NA |  | Maximum Recorded Value 2 |
+| 57 | 105 | MAX2 | NA |  | Maximum Recorded Value 3 |
+| 58 | 108 | MAX3 | NA |  | Maximum Recorded Value 4 |
+| 59 | 10B | MAX4 | NA |  | Maximum Recorded Value 5 |
+| 5A | 10E | MAX5 | NA |  | Maximum Recorded Value 6 |
+| 5B | 111 | MAX6 | NA |  | Maximum Recorded Value 7 |
+| 5C | 114 | MAX7 | NA |  | Maximum Recorded Value 8 |
+| 5D | 117 | MMADDR0 | INT | Y | Min/Max Monitor address 1 |
+| 5E | 11A | MMADDR1 | INT | Y | Min/Max Monitor address 2 |
+| 5F | 11D | MMADDR2 | INT | Y | Min/Max Monitor address 3 |
+| 60 | 120 | MMADDR3 | INT | Y | Min/Max Monitor address 4 |
+| 61 | 123 | MMADDR4 | INT | Y | Min/Max Monitor address 5 |
+| 62 | 126 | MMADDR5 | INT | Y | Min/Max Monitor address 6 |
+| 63 | 129 | MMADDR6 | INT | Y | Min/Max Monitor address 7 |
+| 64 | 12C | MMADDR7 | INT | Y | Min/Max Monitor address 8 |
+| 65 | 12F | BUCKETL | INT | Y | Energy Bucket Size - Low word |
+| 66 | 132 | BUCKETH | INT | Y | Energy Bucket Size - High word |
+| 67 | 135 | SAMPLES | INT | Y | Minimum high-rate samples per accumulation interval |
+| 68 | 138 | STATUS_CLEAR | INT |  | Used to reset alarm/status bits |
+| 69 | 13B | STATUS_SET | INT |  | Used to set/force alarm/status bits |
+| 6A | 13E | DEVADDR | INT | Y | High order address bits for I2C and UART interfaces |
+| 6B | 141 | BAUD | INT | Y | Baud rate for UART interface |
+| 6C | 144 | DIO_DIR | INT | Y | Direction of DIO pins. 1 = Input ; 0 = Output |
+| 6D | 147 | DIO_POL | INT | Y | Polarity of DIO pins. 1 = Active High ; 0 = Active Low |
+| 6E | 14A | CALCYCS | INT | Y | Number of calibration cycles to average |
 
 │
 
@@ -1508,41 +1508,41 @@ Use  word  addresses  for  I 2 C  and  SPI  interfaces  and byte addresses for t
 
 ## Table 41. Register Map (continued)
 
-| WORD ADDR (HEX)   | BYTE ADDR (HEX)   | REGISTER NAME   | TYPE   | NV   | DESCRIPTION                                                 |
-|-------------------|-------------------|-----------------|--------|------|-------------------------------------------------------------|
-| 6F                | 14D               | HPF_COEF_I      | S.23   | Y    | Current input HPF coefficient. Positive values only         |
-| 70                | 150               | HPF_COEF_V      | S.23   | Y    | Voltage input HPF coefficient. Positive values only         |
-| 71                | 153               | PHASECOMP1      | S.21   | Y    | Phase compensation (±4 samples) for AV1 input               |
-| 72                | 156               | PHASECOMP2      | S.21   | Y    | Phase compensation (±4 samples) for AV2 input               |
-| 73                | 159               | PHASECOMP3      | S.22   | Y    | Phase compensation (±4 samples) for AV3 input               |
-| 74                | 15C               | HARM            | INT    | Y    | Harmonic Selector, default: 1 (fundamental)                 |
-| 75                | 15E               | V1_OFFS         | S.23   | Y    | Voltage Offset Calibration                                  |
-| 76                | 162               | V2_OFFS         | S.23   | Y    | Voltage Offset Calibration                                  |
-| 77                | 165               | V3_OFFS         | S.23   | Y    | Voltage Offset Calibration                                  |
-| 78                | 168               | V1_GAIN         | S.21   | Y    | Voltage Gain Calibration. Positive values only              |
-| 79                | 16B               | V2_GAIN         | S.21   | Y    | Voltage Gain Calibration. Positive values only              |
-| 7A                | 16E               | V3_GAIN         | S.21   | Y    | Voltage Gain Calibration. Positive values only              |
-| 7B                | 171               | I1_OFFS         | S.23   | Y    | Current Offset Calibration                                  |
-| 7C                | 174               | I2_OFFS         | S.23   | Y    | Current Offset Calibration                                  |
-| 7D                | 177               | I3_OFFS         | S.23   | Y    | Current Offset Calibration                                  |
-| 7E                | 17A               | I1_GAIN         | S.21   | Y    | Current Gain Calibration. Positive values only.             |
-| 7F                | 17D               | I2_GAIN         | S.21   | Y    | Current Gain Calibration. Positive values only.             |
-| 80                | 180               | I3_GAIN         | S.21   | Y    | Current Gain Calibration. Positive values only.             |
-| 81                | 183               | IARMS_OFF       | S.23   | Y    | RMS Current dynamic offset adjust. Positive values only.    |
-| 82                | 186               | IBRMS_OFF       | S.23   | Y    | RMS Current dynamic offset adjust. Positive values only.    |
-| 83                | 189               | ICRMS_OFF       | S.23   | Y    | RMS Current dynamic offset adjust. Positive values only.    |
-| 84                | 18C               | QA_OFFS         | S.23   | Y    | Reactive Power dynamic offset adjust. Positive values only. |
-| 85                | 18F               | QB_OFFS         | S.23   | Y    | Reactive Power dynamic offset adjust. Positive values only. |
-| 86                | 192               | QC_OFFS         | S.23   | Y    | Reactive Power dynamic offset adjust. Positive values only. |
-| 87                | 195               | PA_OFFS         | S.23   | Y    | Active Power dynamic offset adjust. Positive values only.   |
-| 88                | 198               | PB_OFFS         | S.23   | Y    | Active Power dynamic offset adjust. Positive values only.   |
-| 89                | 19B               | PC_OFFS         | S.23   | Y    | Active Power dynamic offset adjust. Positive values only.   |
-| 8A                | 19E               | T_GAIN          | S.21   | Y    | Temperature Slope Calibration (Factory Set)                 |
-| 8B                | 1A1               | T_OFFS1         | INT    | Y    | Temperature Offset Calibration Remote Channel 1             |
-| 8C                | 1A4               | T_OFFS2         | INT    | Y    | Temperature Offset Calibration Remote Ch. B                 |
-| 8D                | 1A7               | T_OFFS3         | INT    | Y    | Temperature Offset Calibration Remote Ch. C                 |
-| 8E                | 1AA               | VSAG_INT        | INT    | Y    | Voltage sag detect interval (high-rate samples)             |
-| 8F                | 1AD               | V_IMB_MAX       | S.23   | Y    | Voltage imbalance alarm limit. Positive values only         |
+| WORD ADDR (HEX) | BYTE ADDR (HEX) | REGISTER NAME | TYPE | NV | DESCRIPTION |
+| - | - | - | - | - | - |
+| 6F | 14D | HPF_COEF_I | S.23 | Y | Current input HPF coefficient. Positive values only |
+| 70 | 150 | HPF_COEF_V | S.23 | Y | Voltage input HPF coefficient. Positive values only |
+| 71 | 153 | PHASECOMP1 | S.21 | Y | Phase compensation (±4 samples) for AV1 input |
+| 72 | 156 | PHASECOMP2 | S.21 | Y | Phase compensation (±4 samples) for AV2 input |
+| 73 | 159 | PHASECOMP3 | S.22 | Y | Phase compensation (±4 samples) for AV3 input |
+| 74 | 15C | HARM | INT | Y | Harmonic Selector, default: 1 (fundamental) |
+| 75 | 15E | V1_OFFS | S.23 | Y | Voltage Offset Calibration |
+| 76 | 162 | V2_OFFS | S.23 | Y | Voltage Offset Calibration |
+| 77 | 165 | V3_OFFS | S.23 | Y | Voltage Offset Calibration |
+| 78 | 168 | V1_GAIN | S.21 | Y | Voltage Gain Calibration. Positive values only |
+| 79 | 16B | V2_GAIN | S.21 | Y | Voltage Gain Calibration. Positive values only |
+| 7A | 16E | V3_GAIN | S.21 | Y | Voltage Gain Calibration. Positive values only |
+| 7B | 171 | I1_OFFS | S.23 | Y | Current Offset Calibration |
+| 7C | 174 | I2_OFFS | S.23 | Y | Current Offset Calibration |
+| 7D | 177 | I3_OFFS | S.23 | Y | Current Offset Calibration |
+| 7E | 17A | I1_GAIN | S.21 | Y | Current Gain Calibration. Positive values only. |
+| 7F | 17D | I2_GAIN | S.21 | Y | Current Gain Calibration. Positive values only. |
+| 80 | 180 | I3_GAIN | S.21 | Y | Current Gain Calibration. Positive values only. |
+| 81 | 183 | IARMS_OFF | S.23 | Y | RMS Current dynamic offset adjust. Positive values only. |
+| 82 | 186 | IBRMS_OFF | S.23 | Y | RMS Current dynamic offset adjust. Positive values only. |
+| 83 | 189 | ICRMS_OFF | S.23 | Y | RMS Current dynamic offset adjust. Positive values only. |
+| 84 | 18C | QA_OFFS | S.23 | Y | Reactive Power dynamic offset adjust. Positive values only. |
+| 85 | 18F | QB_OFFS | S.23 | Y | Reactive Power dynamic offset adjust. Positive values only. |
+| 86 | 192 | QC_OFFS | S.23 | Y | Reactive Power dynamic offset adjust. Positive values only. |
+| 87 | 195 | PA_OFFS | S.23 | Y | Active Power dynamic offset adjust. Positive values only. |
+| 88 | 198 | PB_OFFS | S.23 | Y | Active Power dynamic offset adjust. Positive values only. |
+| 89 | 19B | PC_OFFS | S.23 | Y | Active Power dynamic offset adjust. Positive values only. |
+| 8A | 19E | T_GAIN | S.21 | Y | Temperature Slope Calibration (Factory Set) |
+| 8B | 1A1 | T_OFFS1 | INT | Y | Temperature Offset Calibration Remote Channel 1 |
+| 8C | 1A4 | T_OFFS2 | INT | Y | Temperature Offset Calibration Remote Ch. B |
+| 8D | 1A7 | T_OFFS3 | INT | Y | Temperature Offset Calibration Remote Ch. C |
+| 8E | 1AA | VSAG_INT | INT | Y | Voltage sag detect interval (high-rate samples) |
+| 8F | 1AD | V_IMB_MAX | S.23 | Y | Voltage imbalance alarm limit. Positive values only |
 
 │
 
@@ -1552,34 +1552,34 @@ Use  word  addresses  for  I 2 C  and  SPI  interfaces  and byte addresses for t
 
 ## Table 41. Register Map (continued)
 
-| WORD ADDR (HEX)   | BYTE ADDR (HEX)   | REGISTER NAME   | TYPE   | NV   | DESCRIPTION                                            |
-|-------------------|-------------------|-----------------|--------|------|--------------------------------------------------------|
-| 90                | 1B0               | I_IMB_MAX       | S.23   | Y    | Current imbalance alarm limit. Positive values only.   |
-| 91                | 1B3               | V_TARGET        | S.23   | Y    | Calibration Target for Voltages. Positive values only. |
-| 92                | 1B6               | VRMS_MIN        | S.23   | Y    | Voltage lower alarm limit. Positive values only.       |
-| 93                | 1B9               | VRMS_MAX        | S.23   | Y    | Voltage upper alarm limit. Positive values only.       |
-| 94                | 1BC               | VSAG_LIM        | S.23   | Y    | RMS Voltage Sag threshold. Positive values only.       |
-| 95                | 1BF               | I_TARGET        | S.23   | Y    | Calibration Target for Currents. Positive values only. |
-| 96                | 1C2               | IRMS_MAX        | S.23   | Y    | Current upper alarm limit. Positive values only.       |
-| 97                | 1C5               | T_TARGET        | S.10   | Y    | Temperature calibration target                         |
-| 98                | 1C8               | T_MIN           | S.10   | Y    | Temperature Alarm Lower Limit                          |
-| 99                | 1CB               | T_MAX           | S.10   | Y    | Temperature Alarm Upper Limit                          |
-| 9A                | 1CE               | PF_MIN          | S.22   | Y    | Power Factor lower alarm limit                         |
-| 9B                | 1D1               | F_MIN           | S.16   | Y    | Frequency Alarm Lower Limit                            |
-| 9C                | 1D4               | F_MAX           | S.16   | Y    | Frequency Alarm Upper Limit                            |
-| 9D                | 1D7               | MASK4           | INT    | Y    | Alarm/status mask for MP4 output pin                   |
-| 9E                | 1DA               | MASK7           | INT    | Y    | Alarm/status mask for MP7 output pin                   |
-| 9F                | 1DD               | STICKY          | INT    | Y    | Alarm/status bits to hold until cleared by host        |
-| A0                | 1E0               | RSVD            | NA     | Y    | Reserved                                               |
-| A1                | 1E3               | RSVD            | NA     | Y    | Reserved                                               |
-| A2                | 1E6               | UNV0            | NA     | Y    | User Nonvolatile Storage                               |
-| A3                | 1E9               | UNV1            | NA     | Y    | User Nonvolatile Storage                               |
-| A4                | 1FC               | UNV2            | NA     | Y    | User Nonvolatile Storage                               |
-| A5                | 1EF               | UNV3            | NA     | Y    | User Nonvolatile Storage                               |
-| A6                | 1F2               | UNV4            | NA     | Y    | User Nonvolatile Storage                               |
-| A7                | 1F5               | UNV5            | NA     | Y    | User Nonvolatile Storage                               |
-| A8                | 1F8               | UNV6            | NA     | Y    | User Nonvolatile Storage                               |
-| A9                | 1FB               | UNV7            | NA     | Y    | User Nonvolatile Storage                               |
+| WORD ADDR (HEX) | BYTE ADDR (HEX) | REGISTER NAME | TYPE | NV | DESCRIPTION |
+| - | - | - | - | - | - |
+| 90 | 1B0 | I_IMB_MAX | S.23 | Y | Current imbalance alarm limit. Positive values only. |
+| 91 | 1B3 | V_TARGET | S.23 | Y | Calibration Target for Voltages. Positive values only. |
+| 92 | 1B6 | VRMS_MIN | S.23 | Y | Voltage lower alarm limit. Positive values only. |
+| 93 | 1B9 | VRMS_MAX | S.23 | Y | Voltage upper alarm limit. Positive values only. |
+| 94 | 1BC | VSAG_LIM | S.23 | Y | RMS Voltage Sag threshold. Positive values only. |
+| 95 | 1BF | I_TARGET | S.23 | Y | Calibration Target for Currents. Positive values only. |
+| 96 | 1C2 | IRMS_MAX | S.23 | Y | Current upper alarm limit. Positive values only. |
+| 97 | 1C5 | T_TARGET | S.10 | Y | Temperature calibration target |
+| 98 | 1C8 | T_MIN | S.10 | Y | Temperature Alarm Lower Limit |
+| 99 | 1CB | T_MAX | S.10 | Y | Temperature Alarm Upper Limit |
+| 9A | 1CE | PF_MIN | S.22 | Y | Power Factor lower alarm limit |
+| 9B | 1D1 | F_MIN | S.16 | Y | Frequency Alarm Lower Limit |
+| 9C | 1D4 | F_MAX | S.16 | Y | Frequency Alarm Upper Limit |
+| 9D | 1D7 | MASK4 | INT | Y | Alarm/status mask for MP4 output pin |
+| 9E | 1DA | MASK7 | INT | Y | Alarm/status mask for MP7 output pin |
+| 9F | 1DD | STICKY | INT | Y | Alarm/status bits to hold until cleared by host |
+| A0 | 1E0 | RSVD | NA | Y | Reserved |
+| A1 | 1E3 | RSVD | NA | Y | Reserved |
+| A2 | 1E6 | UNV0 | NA | Y | User Nonvolatile Storage |
+| A3 | 1E9 | UNV1 | NA | Y | User Nonvolatile Storage |
+| A4 | 1FC | UNV2 | NA | Y | User Nonvolatile Storage |
+| A5 | 1EF | UNV3 | NA | Y | User Nonvolatile Storage |
+| A6 | 1F2 | UNV4 | NA | Y | User Nonvolatile Storage |
+| A7 | 1F5 | UNV5 | NA | Y | User Nonvolatile Storage |
+| A8 | 1F8 | UNV6 | NA | Y | User Nonvolatile Storage |
+| A9 | 1FB | UNV7 | NA | Y | User Nonvolatile Storage |
 
 │
 
@@ -1616,11 +1616,11 @@ The SSB/MP5/SCL pin can be used to drive an RS-485 transceiver output enable or 
 
 Figure 15. RS-485 Bus Protocol
 
-| INTERFACE MODE   |   IFC0 | IFC1           |
-|------------------|--------|----------------|
-| SPI              |      0 | X (don't care) |
-| UART             |      1 | 0              |
-| I 2 C            |      1 | 1              |
+| INTERFACE MODE | IFC0 | IFC1 |
+| - | - | - |
+| SPI | 0 | X (don't care) |
+| UART | 1 | 0 |
+| I 2 C | 1 | 1 |
 
 <!-- image -->
 
@@ -1650,9 +1650,9 @@ With both address pins low on the MAX78615+PPM, the SSI ID defaults to 1 and is 
 
 Figure 17. SSI Protocol System Sequence
 
-| NAME   |   DEFAULT | DESCRIPTION                                                                                                              |
-|--------|-----------|--------------------------------------------------------------------------------------------------------------------------|
-| strg   |         1 | 1: Single-Target SSI Mode: SSI ignores devaddr and will respond to all SSI commands. Only checked during initialization. |
+| NAME | DEFAULT | DESCRIPTION |
+| - | - | - |
+| strg | 1 | 1: Single-Target SSI Mode: SSI ignores devaddr and will respond to all SSI commands. Only checked during initialization. |
 
 <!-- image -->
 
@@ -1680,61 +1680,61 @@ Users  only  need  to  implement  commands  they  actually need  or  intend  to 
 
 ## Table 44. Master Packet Command Summary
 
-| COMMAND   | PARAMETERS       | DESCRIPTION                                      |
-|-----------|------------------|--------------------------------------------------|
-| 0-7F      |                  | (invalid)                                        |
-| 80-9F     |                  | (not used)                                       |
-| A0        |                  | Clear address                                    |
-| A1        | [byte-L]         | Set Read/Write address bits [7:0]                |
-| A2        | [byte-H]         | Set Read/Write address bits [15:8]               |
-| A3        | [byte-L][byte-H] | Set Read/Write address bits [15:0]               |
-| A4-AF     |                  | (reserved for larger address targets)            |
-| B0-BF     |                  | (not used)                                       |
-| C0        |                  | De-select Target (target will Acknowledge)       |
-| C1-CE     |                  | Select target 1 to 14 (target will Acknowledge)  |
-| CF        | [byte]           | Select target 0 to 255 (target will Acknowledge) |
-| D0        | [data...]        | Write bytes set by remainder of Byte Count       |
-| D1-DF     | [data...]        | Write 1 to 15 bytes                              |
-| E0        | [byte]           | Read 0 to 255 bytes                              |
-| E1-EF     |                  | Read 1 to 15 bytes                               |
-| F0-FF     |                  | (not used)                                       |
+| COMMAND | PARAMETERS | DESCRIPTION |
+| - | - | - |
+| 0-7F |  | (invalid) |
+| 80-9F |  | (not used) |
+| A0 |  | Clear address |
+| A1 | [byte-L] | Set Read/Write address bits [7:0] |
+| A2 | [byte-H] | Set Read/Write address bits [15:8] |
+| A3 | [byte-L][byte-H] | Set Read/Write address bits [15:0] |
+| A4-AF |  | (reserved for larger address targets) |
+| B0-BF |  | (not used) |
+| C0 |  | De-select Target (target will Acknowledge) |
+| C1-CE |  | Select target 1 to 14 (target will Acknowledge) |
+| CF | [byte] | Select target 0 to 255 (target will Acknowledge) |
+| D0 | [data...] | Write bytes set by remainder of Byte Count |
+| D1-DF | [data...] | Write 1 to 15 bytes |
+| E0 | [byte] | Read 0 to 255 bytes |
+| E1-EF |  | Read 1 to 15 bytes |
+| F0-FF |  | (not used) |
 
 ## Command Payload Examples
 
 Device Selection
 
-| PAYLOAD      | PAYLOAD   |
-|--------------|-----------|
-| 0xCF Command | SSI ID    |
+| PAYLOAD | PAYLOAD |
+| - | - |
+| 0xCF Command | SSI ID |
 
 ## Register Address Pointer Selection
 
-| PAYLOAD      | PAYLOAD                    |
-|--------------|----------------------------|
+| PAYLOAD | PAYLOAD |
+| - | - |
 | 0xA3 Command | Register Address (2 Bytes) |
 
 ## Small Read Command (3 bytes)
 
-| PAYLOAD      |
-|--------------|
+| PAYLOAD |
+| - |
 | 0xE3 Command |
 
 ## Large Read Command (30 bytes)
 
-| PAYLOAD      | PAYLOAD         |
-|--------------|-----------------|
+| PAYLOAD | PAYLOAD |
+| - | - |
 | 0xE0 Command | 0x1E (30 bytes) |
 
 ## Small Write Command (3 bytes)
 
-| PAYLOAD      | PAYLOAD         |
-|--------------|-----------------|
+| PAYLOAD | PAYLOAD |
+| - | - |
 | 0xD3 Command | 3 Bytes of Data |
 
 ## Large Write Command (30 bytes)
 
-| BYTE COUNT      | PAYLOAD      | PAYLOAD          |
-|-----------------|--------------|------------------|
+| BYTE COUNT | PAYLOAD | PAYLOAD |
+| - | - | - |
 | 0x21 (34 bytes) | 0xD0 Command | 30 Bytes of Data |
 
 After  each  read  or  write  operation,  the  internal  address pointer  is  incremented  to  point  to  the  address  that  followed the target of the previous read or write operation.
@@ -1745,9 +1745,9 @@ The  type  of  slave  packet  depends  upon  the  type  of command  from  the  m
 
 ACKNOWLEDGE without data
 
-| ACKNOWLEDGE   | BYTE   | READ   | CHECK   |
-|---------------|--------|--------|---------|
-| with data     | COUNT  | DATA   | SUM     |
+| ACKNOWLEDGE | BYTE | READ | CHECK |
+| - | - | - | - |
+| with data | COUNT | DATA | SUM |
 
 If  no  data  is  expected  from  the  slave  or  there  is  a  fail code, a single byte reply is sent. If a successfully decoded command is expected to reply with data, the slave sends a  packet  format  similar  to  the  master  packet  where  the header is  replaced  with  a  Reply  Code  and  the  payload contains the read data.
 
@@ -1782,16 +1782,16 @@ The device operates as a slave in mode 3 (CPOL = 1, CPHA == 1) and as such the d
 
 ## Table 45. SSI Responses
 
-| REPLY CODE   | DEFINITION                                          |
-|--------------|-----------------------------------------------------|
-| 0xAA         | Acknowledge with data                               |
-| 0xAB         | Acknowledge with data (half duplex)                 |
-| 0xAD         | Acknowledge without data.                           |
-| 0xB0         | Negative Acknowledge (NACK).                        |
-| 0xBC         | Command not implemented.                            |
-| 0xBD         | Checksum failed.                                    |
-| 0xBF         | Buffer overflow (or packet too long).               |
-| - timeout -  | Any condition too difficult to handle with a reply. |
+| REPLY CODE | DEFINITION |
+| - | - |
+| 0xAA | Acknowledge with data |
+| 0xAB | Acknowledge with data (half duplex) |
+| 0xAD | Acknowledge without data. |
+| 0xB0 | Negative Acknowledge (NACK). |
+| 0xBC | Command not implemented. |
+| 0xBD | Checksum failed. |
+| 0xBF | Buffer overflow (or packet too long). |
+| - timeout - | Any condition too difficult to handle with a reply. |
 
 │
 
@@ -1815,25 +1815,25 @@ The  MAX78615+PPM has an I 2 C  interface  available  at the SDAI, SDAO, and SCL
 
 ## Table 46. Single Word SPI Read Command (SDI)
 
-|   BYTE# | BIT 7     | BIT 6     | BIT 5     | BIT 4     | BIT 3     | BIT 2     | BIT 1   | BIT 0   |
-|---------|-----------|-----------|-----------|-----------|-----------|-----------|---------|---------|
-|       0 | 0x01      | 0x01      | 0x01      | 0x01      | 0x01      | 0x01      | 0x01    | 0x01    |
-|       1 | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | 0x0     | 0x0     |
-|       2 | 0         | 0         | 0         | 0         | 0         | 0         | 0       | 0       |
-|       3 | 0         | 0         | 0         | 0         | 0         | 0         | 0       | 0       |
-|       4 | 0         | 0         | 0         | 0         | 0         | 0         | 0       | 0       |
+| BYTE# | BIT 7 | BIT 6 | BIT 5 | BIT 4 | BIT 3 | BIT 2 | BIT 1 | BIT 0 |
+| - | - | - | - | - | - | - | - | - |
+| 0 | 0x01 | 0x01 | 0x01 | 0x01 | 0x01 | 0x01 | 0x01 | 0x01 |
+| 1 | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | 0x0 | 0x0 |
+| 2 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 3 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 4 | 0 | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 
 ## Table 47. Single Word SPI Read Response (SDO)
 
 Figure 20. Single Word Read Access Timing
 
-|   BYTE# | BIT 7                      | BIT 6                      | BIT 5                      | BIT 4                      | BIT 3                      | BIT 2                      | BIT 1                      | BIT 0                      |
-|---------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
-|       0 | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) |
-|       1 | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) |
-|       2 | DATA[23:16] atADDR         | DATA[23:16] atADDR         | DATA[23:16] atADDR         | DATA[23:16] atADDR         | DATA[23:16] atADDR         | DATA[23:16] atADDR         | DATA[23:16] atADDR         | DATA[23:16] atADDR         |
-|       3 | DATA[15:8] atADDR          | DATA[15:8] atADDR          | DATA[15:8] atADDR          | DATA[15:8] atADDR          | DATA[15:8] atADDR          | DATA[15:8] atADDR          | DATA[15:8] atADDR          | DATA[15:8] atADDR          |
-|       4 | DATA[7:0] atADDR           | DATA[7:0] atADDR           | DATA[7:0] atADDR           | DATA[7:0] atADDR           | DATA[7:0] atADDR           | DATA[7:0] atADDR           | DATA[7:0] atADDR           | DATA[7:0] atADDR           |
+| BYTE# | BIT 7 | BIT 6 | BIT 5 | BIT 4 | BIT 3 | BIT 2 | BIT 1 | BIT 0 |
+| - | - | - | - | - | - | - | - | - |
+| 0 | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) |
+| 1 | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) | Hi-Z (during Read Command) |
+| 2 | DATA[23:16] atADDR | DATA[23:16] atADDR | DATA[23:16] atADDR | DATA[23:16] atADDR | DATA[23:16] atADDR | DATA[23:16] atADDR | DATA[23:16] atADDR | DATA[23:16] atADDR |
+| 3 | DATA[15:8] atADDR | DATA[15:8] atADDR | DATA[15:8] atADDR | DATA[15:8] atADDR | DATA[15:8] atADDR | DATA[15:8] atADDR | DATA[15:8] atADDR | DATA[15:8] atADDR |
+| 4 | DATA[7:0] atADDR | DATA[7:0] atADDR | DATA[7:0] atADDR | DATA[7:0] atADDR | DATA[7:0] atADDR | DATA[7:0] atADDR | DATA[7:0] atADDR | DATA[7:0] atADDR |
 
 <!-- image -->
 
@@ -1841,13 +1841,13 @@ Figure 20. Single Word Read Access Timing
 
 ## Table 48. Single Word SPI Write Command and Data (SDI)
 
-|   BYTE# | BIT 7             | BIT 6             | BIT 5             | BIT 4             | BIT 3             | BIT 2             | BIT 1             | BIT 0             |
-|---------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
-|       0 | 0x01              | 0x01              | 0x01              | 0x01              | 0x01              | 0x01              | 0x01              | 0x01              |
-|       1 | ADDR[5:0]         | ADDR[5:0]         | ADDR[5:0]         | ADDR[5:0]         | ADDR[5:0]         | ADDR[5:0]         | 0x02              | 0x02              |
-|       2 | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR |
-|       3 | DATA[15:8] @ADDR  | DATA[15:8] @ADDR  | DATA[15:8] @ADDR  | DATA[15:8] @ADDR  | DATA[15:8] @ADDR  | DATA[15:8] @ADDR  | DATA[15:8] @ADDR  | DATA[15:8] @ADDR  |
-|       4 | DATA[7:0] @ADDR   | DATA[7:0] @ADDR   | DATA[7:0] @ADDR   | DATA[7:0] @ADDR   | DATA[7:0] @ADDR   | DATA[7:0] @ADDR   | DATA[7:0] @ADDR   | DATA[7:0] @ADDR   |
+| BYTE# | BIT 7 | BIT 6 | BIT 5 | BIT 4 | BIT 3 | BIT 2 | BIT 1 | BIT 0 |
+| - | - | - | - | - | - | - | - | - |
+| 0 | 0x01 | 0x01 | 0x01 | 0x01 | 0x01 | 0x01 | 0x01 | 0x01 |
+| 1 | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | ADDR[5:0] | 0x02 | 0x02 |
+| 2 | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR | DATA[23:16] @ADDR |
+| 3 | DATA[15:8] @ADDR | DATA[15:8] @ADDR | DATA[15:8] @ADDR | DATA[15:8] @ADDR | DATA[15:8] @ADDR | DATA[15:8] @ADDR | DATA[15:8] @ADDR | DATA[15:8] @ADDR |
+| 4 | DATA[7:0] @ADDR | DATA[7:0] @ADDR | DATA[7:0] @ADDR | DATA[7:0] @ADDR | DATA[7:0] @ADDR | DATA[7:0] @ADDR | DATA[7:0] @ADDR | DATA[7:0] @ADDR |
 
 Figure 21. Single Word Write Access Timing
 
@@ -1953,12 +1953,12 @@ Figure 29. Register Address Command
 
 ## Ordering Information
 
-| PART              | TEMP RANGE     | PIN-PACKAGE   | TOP MARK   | ISOLATED AFE   |
-|-------------------|----------------|---------------|------------|----------------|
-| MAX78615+PPM/A03  | -40°C to +85°C | 24 TQFN-EP*   |            | MAX78700       |
-| MAX78615+PPM/A03T | -40°C to +85°C | 24 TQFN-EP*   |            | MAX78700       |
-| MAX78615+PPM/C01  | -40°C to +85°C | 24 TQFN-EP*   |            | MAX71071       |
-| MAX78615+PPM/C01T | -40°C to +85°C | 24 TQFN-EP*   |            | MAX71071       |
+| PART | TEMP RANGE | PIN-PACKAGE | TOP MARK | ISOLATED AFE |
+| - | - | - | - | - |
+| MAX78615+PPM/A03 | -40°C to +85°C | 24 TQFN-EP* |  | MAX78700 |
+| MAX78615+PPM/A03T | -40°C to +85°C | 24 TQFN-EP* |  | MAX78700 |
+| MAX78615+PPM/C01 | -40°C to +85°C | 24 TQFN-EP* |  | MAX71071 |
+| MAX78615+PPM/C01T | -40°C to +85°C | 24 TQFN-EP* |  | MAX71071 |
 
 *EP = Exposed pad.
 
@@ -1976,9 +1976,9 @@ RRRR = Die rev code from reliability database.
 
 For the latest package outline information and land patterns (footprints), go to www.maximintegrated.com/packages . Note that a '+', '#', or '-' in the package code indicates RoHS status only. Package drawings may show a different suffix character, but the drawing pertains to the package regardless of RoHS status.
 
-| PACKAGE TYPE   | PACKAGE CODE   | OUTLINE NO.   | LAND PATTERN NO.   |
-|----------------|----------------|---------------|--------------------|
-| 24 TQFN-EP     | T2444+4        | 21-0139       | 90-0022            |
+| PACKAGE TYPE | PACKAGE CODE | OUTLINE NO. | LAND PATTERN NO. |
+| - | - | - | - |
+| 24 TQFN-EP | T2444+4 | 21-0139 | 90-0022 |
 
 │
 
@@ -1988,9 +1988,9 @@ For the latest package outline information and land patterns (footprints), go to
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

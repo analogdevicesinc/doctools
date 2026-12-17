@@ -11,25 +11,25 @@ Note  that  the  MAX3658A  evaluation  kit  provides  an electrical interface to
 
 ## ❯❈❱✸❲✮❳❨❱✸❩✹❬✸❩❪❭❴❫✾❵❜❛❝❭ DESCRIPTION
 
-| DESIGNATION                               |   QTY | DESCRIPTION                              |
-|-------------------------------------------|-------|------------------------------------------|
-| C0, C20                                   |     2 | 2.2 µ F ± 10% Ceramic Capacitor (1206)   |
-| C1, C21                                   |     2 | 0.1 µ F ± 10% Ceramic Capacitor (0603)   |
-| C2, C13                                   |     2 | 100pF ± 5% Ceramic Capacitor (0201)      |
-| C3, C12, C15, C18, C23                    |     5 | 2200pF ± 5% Ceramic Capacitor (0201)     |
-| C4, C6 - C8, C14, C17, C19, C22, C24, C27 |    10 | 1 µ F ± 5% Ceramic Capacitor (0603)      |
-| C5, C11                                   |     2 | 0.01 µ F ± 10% Ceramic Capacitor (0402)  |
-| C9, C10, C29                              |     3 | 0.022 µ F ± 10% Ceramic Capacitor (0402) |
-| J2, J3, J7, J15                           |     4 | SMB connectors (PCB-mount)               |
-| J4, J6, J20, J28, J30, JU1                |     6 | 2-pin headers (0.1in centers)            |
-| J9 - J11, J13, J14, J16, J19, J21 - J27   |    14 | SMA connectors (edge-mount, tab contact) |
-| L1, L2                                    |     2 | 600 Ω ferrite beads (0603) BLM15BD601SN  |
-| R0, R3                                    |     2 | 1.5k Ω ± 1% resistor (0402)              |
-| R1, R2                                    |     2 | 3k Ω ± 1% resistor (0402)                |
-| R4, R5                                    |     2 | 374 Ω ± 1% resistor (0402)               |
-| R8 - R11, R26 - R29, R33, R34             |    10 | 150 Ω ± 1% resistor (0402)               |
-| R12 - R14                                 |     3 | 51.1 Ω ± 1% resistor (0402)              |
-| R16 - R21                                 |     6 | 2.37k Ω ± 1% resistor (0402)             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C0, C20 | 2 | 2.2 µ F ± 10% Ceramic Capacitor (1206) |
+| C1, C21 | 2 | 0.1 µ F ± 10% Ceramic Capacitor (0603) |
+| C2, C13 | 2 | 100pF ± 5% Ceramic Capacitor (0201) |
+| C3, C12, C15, C18, C23 | 5 | 2200pF ± 5% Ceramic Capacitor (0201) |
+| C4, C6 - C8, C14, C17, C19, C22, C24, C27 | 10 | 1 µ F ± 5% Ceramic Capacitor (0603) |
+| C5, C11 | 2 | 0.01 µ F ± 10% Ceramic Capacitor (0402) |
+| C9, C10, C29 | 3 | 0.022 µ F ± 10% Ceramic Capacitor (0402) |
+| J2, J3, J7, J15 | 4 | SMB connectors (PCB-mount) |
+| J4, J6, J20, J28, J30, JU1 | 6 | 2-pin headers (0.1in centers) |
+| J9 - J11, J13, J14, J16, J19, J21 - J27 | 14 | SMA connectors (edge-mount, tab contact) |
+| L1, L2 | 2 | 600 Ω ferrite beads (0603) BLM15BD601SN |
+| R0, R3 | 2 | 1.5k Ω ± 1% resistor (0402) |
+| R1, R2 | 2 | 3k Ω ± 1% resistor (0402) |
+| R4, R5 | 2 | 374 Ω ± 1% resistor (0402) |
+| R8 - R11, R26 - R29, R33, R34 | 10 | 150 Ω ± 1% resistor (0402) |
+| R12 - R14 | 3 | 51.1 Ω ± 1% resistor (0402) |
+| R16 - R21 | 6 | 2.37k Ω ± 1% resistor (0402) |
 
 ✏✒✑
 
@@ -50,18 +50,18 @@ Note  that  the  MAX3658A  evaluation  kit  provides  an electrical interface to
 
 ## ❡❣❢✸❤✮✐❴❢✸❥✹❦◗❥❪❧♥♠♣♦/a114/a113❀❧/a116/a115❋✉✾❢✸❥✈❧①✇❆② DESCRIPTION
 
-| DESIGNATION        |   QTY | DESCRIPTION                  |
-|--------------------|-------|------------------------------|
-| R24, R25, R30, R31 |     4 | 1.58k Ω ± 1% resistor (0402) |
-| TP0 - TP11         |    12 | TESTPOINT DIGI-KEY 5000K- ND |
-| U0                 |     1 | User Supplied 5 PIN TO CAN   |
-| U1, U2             |     2 | MAX3658AETA 8 TDFN           |
-| U3, U4             |     2 | User Supplied 4 PIN TO CAN   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R24, R25, R30, R31 | 4 | 1.58k Ω ± 1% resistor (0402) |
+| TP0 - TP11 | 12 | TESTPOINT DIGI-KEY 5000K- ND |
+| U0 | 1 | User Supplied 5 PIN TO CAN |
+| U1, U2 | 2 | MAX3658AETA 8 TDFN |
+| U3, U4 | 2 | User Supplied 4 PIN TO CAN |
 
 ③✳③✳③✳③✳③✳③✳③✳③✳③✳③✳③✳③✳③✳③✳③
 
-| PART TEMP. RANGE IC PACKAGE           |
-|---------------------------------------|
+| PART TEMP. RANGE IC PACKAGE |
+| - |
 | MAX3658A EVKIT -40°C to +85°C 8- TDFN |
 
 ➂✳➂✳➂✳➂✳➂✳➂✳➂✳➂✳➂✳➂✳➂✳➂✳➂✳➂
@@ -70,13 +70,13 @@ Note  that  the  MAX3658A  evaluation  kit  provides  an electrical interface to
 
 ## ➃❈➄✸➅✮➆❨➄✸➇✹➈✸➇❪➉❣➊❪➋➌➆✾➆❪➍❹➎❋➈✸➏❾➐ PHONE FAX
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
 | EF Johnson | 402-474-4800 | 402-474-4858 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3658A when ordering from these suppliers.
 

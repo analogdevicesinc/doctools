@@ -65,21 +65,21 @@ The  EN/UVLO  pin  of  the  device  serves  as  an  on/off control while also al
 
 Table 1. Enable Control (EN/UVLO)
 
-| SHUNT POSITION   | SHUNT POSITION   | EN/UVLO PIN                                          | VOUT OUTPUT           |
-|------------------|------------------|------------------------------------------------------|-----------------------|
-| JU1              | JU2              | EN/UVLO PIN                                          | VOUT OUTPUT           |
-| 1-2              | Open             | Connected to VIN                                     | Enabled               |
-| Open             | 1-2              | Connected to GND                                     | Disabled              |
-| 1-2*             | 1-2*             | Connected to midpoint of the R1, R2 resistor-divider | Enabled at VIN ≥ 4.5V |
+| SHUNT POSITION | SHUNT POSITION | EN/UVLO PIN | VOUT OUTPUT |
+| - | - | - | - |
+| JU1 | JU2 | EN/UVLO PIN | VOUT OUTPUT |
+| 1-2 | Open | Connected to VIN | Enabled |
+| Open | 1-2 | Connected to GND | Disabled |
+| 1-2* | 1-2* | Connected to midpoint of the R1, R2 resistor-divider | Enabled at VIN ≥ 4.5V |
 
 * Default position.
 
 ## Table 2. Mode Control (JU3)
 
-| SHUNT POSITION   | MODE PIN         | MODE OF OPERATION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to GND | Forced PWM          |
-| Open*            | Unconnected      | PFM                 |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | Forced PWM |
+| Open* | Unconnected | PFM |
 
 ## Evaluates: MAX15462A
 
@@ -141,10 +141,10 @@ Figure 3. MAX15462A EV Kit PCB Layout-Solder Side
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Coilcraft, Inc. | www.coilcraft.com |
-| Murata Americas | www.murata.com    |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
 
 Note:
@@ -160,9 +160,9 @@ See  the  following  links  for  component  information  and schematic:
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
-| MAX15462AEVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX15462AEVKIT# | EVKIT |
 
 #Denotes RoHS compliant.
 
@@ -174,9 +174,9 @@ Evaluates: MAX15462A
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -190,22 +190,22 @@ Evaluates: MAX15462A
 
 <!-- image -->
 
-| BILL OF MATERIALS (BOM) Revision 3/15   | BILL OF MATERIALS (BOM) Revision 3/15                                                    | BILL OF MATERIALS (BOM) Revision 3/15   | BILL OF MATERIALS (BOM) Revision 3/15   | BILL OF MATERIALS (BOM) Revision 3/15   |
-|-----------------------------------------|------------------------------------------------------------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|
-| Serial No.                              | Description                                                                              | Quantity                                | Designator                              | Part Number                             |
-| 1                                       | 22µF, 50V Electrolytic capacitors (6.6mm x 6.6mm case size)                              | 1                                       | C1                                      | PANASONIC EEEFK1H220P                   |
-| 2                                       | CAP,1µF,10%,50V,X7R,1206                                                                 | 1                                       | C2                                      | MURATA GRM31MR71H105K                   |
-| 3                                       | CAP,1µF,10%,6.3V,X7R,0603                                                                | 1                                       | C3                                      | MURATA GRM188R70J105K                   |
-| 4                                       | CAP,10µF,10%,6.3V,X7R,1206                                                               | 1                                       | C4                                      | MURATA GRM31CR70J106K                   |
-| 5                                       | INDUCTOR,33µH,640mA                                                                      | 1                                       | L1                                      | COILCRAFT LPS4018-333ML                 |
-| 6                                       | RES,2.2M Ω ,1%,0402                                                                      | 1                                       | R1                                      |                                         |
-| 7                                       | RES,806K Ω ,1%,0402                                                                      | 1                                       | R2                                      |                                         |
-| 8                                       | RES,100K Ω ,1%,0402                                                                      | 1                                       | R3                                      |                                         |
-| 9                                       | 42V, 300mA, High Efficiency, Integrated MOSFET, Synchronous Step-Down Regulator (8 TDFN) | 1                                       | U1                                      | MAXIM MAX15462AATA+                     |
-| 10                                      | 2 Pin Headers(0.1in centers)                                                             | 3                                       | JU1, JU2, JU3                           | SAMTEC TSW-102-07-T-S                   |
-| 11                                      | SHORTING JUMPER, 2 POSITION, 0.1 CENTER                                                  | 3                                       | SU1-SU3                                 | Sullins STC02SYAN                       |
-| Jumper Table                            | Jumper Table                                                                             | Jumper Table                            |                                         |                                         |
-|                                         | JUMPER                                                                                   | SHUNT POSITION                          |                                         |                                         |
-|                                         | JU1                                                                                      | 1,2 SHORT                               |                                         |                                         |
-|                                         | JU2                                                                                      | 1,2 SHORT                               |                                         |                                         |
-|                                         | JU3                                                                                      | OPEN                                    |                                         |                                         |
+| BILL OF MATERIALS (BOM) Revision 3/15 | BILL OF MATERIALS (BOM) Revision 3/15 | BILL OF MATERIALS (BOM) Revision 3/15 | BILL OF MATERIALS (BOM) Revision 3/15 | BILL OF MATERIALS (BOM) Revision 3/15 |
+| - | - | - | - | - |
+| Serial No. | Description | Quantity | Designator | Part Number |
+| 1 | 22µF, 50V Electrolytic capacitors (6.6mm x 6.6mm case size) | 1 | C1 | PANASONIC EEEFK1H220P |
+| 2 | CAP,1µF,10%,50V,X7R,1206 | 1 | C2 | MURATA GRM31MR71H105K |
+| 3 | CAP,1µF,10%,6.3V,X7R,0603 | 1 | C3 | MURATA GRM188R70J105K |
+| 4 | CAP,10µF,10%,6.3V,X7R,1206 | 1 | C4 | MURATA GRM31CR70J106K |
+| 5 | INDUCTOR,33µH,640mA | 1 | L1 | COILCRAFT LPS4018-333ML |
+| 6 | RES,2.2M Ω ,1%,0402 | 1 | R1 |  |
+| 7 | RES,806K Ω ,1%,0402 | 1 | R2 |  |
+| 8 | RES,100K Ω ,1%,0402 | 1 | R3 |  |
+| 9 | 42V, 300mA, High Efficiency, Integrated MOSFET, Synchronous Step-Down Regulator (8 TDFN) | 1 | U1 | MAXIM MAX15462AATA+ |
+| 10 | 2 Pin Headers(0.1in centers) | 3 | JU1, JU2, JU3 | SAMTEC TSW-102-07-T-S |
+| 11 | SHORTING JUMPER, 2 POSITION, 0.1 CENTER | 3 | SU1-SU3 | Sullins STC02SYAN |
+| Jumper Table | Jumper Table | Jumper Table |  |  |
+|  | JUMPER | SHUNT POSITION |  |  |
+|  | JU1 | 1,2 SHORT |  |  |
+|  | JU2 | 1,2 SHORT |  |  |
+|  | JU3 | OPEN |  |  |

@@ -43,8 +43,8 @@ One  Analog  Way,  Wilmington,  MA  01887  U.S.A.    |      Tel:  781.329.4700  
 
 ## MAX34460A EV Kit Files
 
-| FILE                      | DESCRIPTION         |
-|---------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX344XXEVKitSoftware.EXE | Application program |
 
 Note:
@@ -137,12 +137,12 @@ The Calculator is  used  to  find  the  DS4424  external resistor  (RFS),  which
 
 ## Table 1. DAC Calculator
 
-| OUTPUT EQUATIONS                               |
-|------------------------------------------------|
-| I FB = (V OUT )/(R1 + R2)                      |
-| DS4424 RFS = (7.75)/(I FB x margining range)   |
+| OUTPUT EQUATIONS |
+| - |
+| I FB = (V OUT )/(R1 + R2) |
+| DS4424 RFS = (7.75)/(I FB x margining range) |
 | DS4424 full scale = (0.976 x 127)/(16 x R FS ) |
-| DS4424 step size = full scale/64               |
+| DS4424 step size = full scale/64 |
 
 ## MAX34460A Evaluation Kit
 
@@ -222,24 +222,24 @@ To disconnect the on-board power supplies, turn the DAC (S4),  RS  (S5),  and  P
 
 ## Table 2. Description of LEDs
 
-| LED         | COLOR   | DESCRIPTION                                                                                                            |
-|-------------|---------|------------------------------------------------------------------------------------------------------------------------|
-| D2          | Red     | Fault: A shutdown fault occurred for a global primary group.                                                           |
-| D3          | Red     | Fault 2: A shutdown fault occurred for a global secondary group.                                                       |
-| D4          | Red     | Watchdog Output (WDO): Watchdog timeout has occurred.                                                                  |
-| D5          | Green   | Power Good 2 (PG2): All enabled channels for the secondary group are above their associated power-good-on value.       |
-| D6          | Green   | Power Good (PG): All enabled channels for the primary group are above their associated power-good-on value.            |
-| D7          | Red     | Alert: A fault has occurred.                                                                                           |
-| D8          | Red     | Alarm1: Configurable on the Sequencing tab (Figure 1).                                                                 |
-| D9          | Red     | Alarm0: Configurable on the Sequencing tab (Figure 1).                                                                 |
-| DA          | Red     | VOUT0: Channel 0 is on.                                                                                                |
-| DB          | Red     | VOUT1: Channel 1 is on.                                                                                                |
-| DC          | Red     | VOUT2: Channel 2 is on.                                                                                                |
-| DD          | Red     | VOUT3: Channel 3 is on.                                                                                                |
-| D20 (Power) | Red     | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit.                           |
-|             | Green   | USB Power: USB power supply is on.                                                                                     |
-| D21 (Com)   | Red     | Communication: After the software has initialized the hardware, the LED flashes red when an I 2 C command is received. |
-| D21 (Com)   | Green   | Initialized: Hardware has been initialized by software.                                                                |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D2 | Red | Fault: A shutdown fault occurred for a global primary group. |
+| D3 | Red | Fault 2: A shutdown fault occurred for a global secondary group. |
+| D4 | Red | Watchdog Output (WDO): Watchdog timeout has occurred. |
+| D5 | Green | Power Good 2 (PG2): All enabled channels for the secondary group are above their associated power-good-on value. |
+| D6 | Green | Power Good (PG): All enabled channels for the primary group are above their associated power-good-on value. |
+| D7 | Red | Alert: A fault has occurred. |
+| D8 | Red | Alarm1: Configurable on the Sequencing tab (Figure 1). |
+| D9 | Red | Alarm0: Configurable on the Sequencing tab (Figure 1). |
+| DA | Red | VOUT0: Channel 0 is on. |
+| DB | Red | VOUT1: Channel 1 is on. |
+| DC | Red | VOUT2: Channel 2 is on. |
+| DD | Red | VOUT3: Channel 3 is on. |
+| D20 (Power) | Red | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit. |
+|  | Green | USB Power: USB power supply is on. |
+| D21 (Com) | Red | Communication: After the software has initialized the hardware, the LED flashes red when an I 2 C command is received. |
+| D21 (Com) | Green | Initialized: Hardware has been initialized by software. |
 
 │
 
@@ -257,54 +257,54 @@ All  efforts  were  made  to  ensure  that  each  kit  works  on the first try, 
 
 ## Table 3. Description of Switches
 
-| SWITCH   | SWITCH   | SWITCH POSITION   | DESCRIPTION                                                         |
-|----------|----------|-------------------|---------------------------------------------------------------------|
-|          |          | HIGH              | Control: Pulls the control pin high.                                |
-|          |          | LOW               | Control: Pulls the control pin low.                                 |
-|          |          | HIGH              | Control 2: Pulls the control 2 pin high.                            |
-|          |          | LOW               | Control 2: Pulls the control 2 pin low.                             |
-|          |          | Pressed           | Reset: Pulls the reset pin low to reset the MAX34460AA00.           |
-|          | 1        | SHORT             | DAC0: Connects DAC0 of DS4424 to FB0 of the channel 0 power supply. |
-|          | 2        | SHORT             | DAC1: Connects DAC1 of DS4424 to FB1 of the channel 1 power supply. |
-|          | 3        | SHORT             | DAC2: Connects DAC2 of DS4424 to FB2 of the channel 2 power supply. |
-|          | 4        | SHORT             | DAC3: Connects DAC3 of DS4424 to FB3 of the channel 3 power supply. |
-|          | 1        | SHORT             | RS0: Connects RS0 of MAX34460A to the channel 0 power supply.       |
-|          | 2        | SHORT             | RS1: Connects RS1 of MAX34460A to the channel 1 power supply.       |
-|          | 3        | SHORT             | RS2: Connects RS2 of MAX34460A to the channel 2 power supply.       |
-|          | 4        | SHORT             | RS3: Connects RS3 of MAX34460A to the channel 3 power supply.       |
-|          | 1        | SHORT             | PSEN0: Connects PSEN0 of MAX34460A to the channel 0 power supply.   |
-|          | 2        | SHORT             | PSEN1: Connects PSEN1 of MAX34460A to the channel 1 power supply.   |
-|          | 3        | SHORT             | PSEN2: Connects PSEN2 of MAX34460A to the channel 2 power supply.   |
-|          | 4        | SHORT             | PSEN3: Connects PSEN3 of MAX34460A to the channel 3 power supply.   |
+| SWITCH | SWITCH | SWITCH POSITION | DESCRIPTION |
+| - | - | - | - |
+|  |  | HIGH | Control: Pulls the control pin high. |
+|  |  | LOW | Control: Pulls the control pin low. |
+|  |  | HIGH | Control 2: Pulls the control 2 pin high. |
+|  |  | LOW | Control 2: Pulls the control 2 pin low. |
+|  |  | Pressed | Reset: Pulls the reset pin low to reset the MAX34460AA00. |
+|  | 1 | SHORT | DAC0: Connects DAC0 of DS4424 to FB0 of the channel 0 power supply. |
+|  | 2 | SHORT | DAC1: Connects DAC1 of DS4424 to FB1 of the channel 1 power supply. |
+|  | 3 | SHORT | DAC2: Connects DAC2 of DS4424 to FB2 of the channel 2 power supply. |
+|  | 4 | SHORT | DAC3: Connects DAC3 of DS4424 to FB3 of the channel 3 power supply. |
+|  | 1 | SHORT | RS0: Connects RS0 of MAX34460A to the channel 0 power supply. |
+|  | 2 | SHORT | RS1: Connects RS1 of MAX34460A to the channel 1 power supply. |
+|  | 3 | SHORT | RS2: Connects RS2 of MAX34460A to the channel 2 power supply. |
+|  | 4 | SHORT | RS3: Connects RS3 of MAX34460A to the channel 3 power supply. |
+|  | 1 | SHORT | PSEN0: Connects PSEN0 of MAX34460A to the channel 0 power supply. |
+|  | 2 | SHORT | PSEN1: Connects PSEN1 of MAX34460A to the channel 1 power supply. |
+|  | 3 | SHORT | PSEN2: Connects PSEN2 of MAX34460A to the channel 2 power supply. |
+|  | 4 | SHORT | PSEN3: Connects PSEN3 of MAX34460A to the channel 3 power supply. |
 
 ## Table 4. Description of Jumpers
 
-| JUMPER   | JUMPER POSITION   | DESCRIPTION                                                          |
-|----------|-------------------|----------------------------------------------------------------------|
-| J1       | VDD-VDUT          | MAX34460AA00 Power: Connects VDD to VDUT (MAX34460A).                |
-| J23-J24  | 5V-5V             | 5V: Supplies 5V from the USB I 2 C dongle to the EV kit board.       |
-| J23-J24  | SDA-SDA           | SDA: Connects SDAfrom the USB I 2 C dongle to the MAX34460A SDA.     |
-| J23-J24  | GND-GND           | GND: Connects GND from the USB I 2 C dongle to the EV kit board GND. |
-| J23-J24  | SCL-SCL           | SCL: Connects SCL from the USB I 2 C dongle to the MAX34460A SCL.    |
+| JUMPER | JUMPER POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | VDD-VDUT | MAX34460AA00 Power: Connects VDD to VDUT (MAX34460A). |
+| J23-J24 | 5V-5V | 5V: Supplies 5V from the USB I 2 C dongle to the EV kit board. |
+| J23-J24 | SDA-SDA | SDA: Connects SDAfrom the USB I 2 C dongle to the MAX34460A SDA. |
+| J23-J24 | GND-GND | GND: Connects GND from the USB I 2 C dongle to the EV kit board GND. |
+| J23-J24 | SCL-SCL | SCL: Connects SCL from the USB I 2 C dongle to the MAX34460A SCL. |
 
 ## Table 5. Troubleshooting
 
-| SYMPTOM                                           | CHECK                                                        | SOLUTION                                                                                                                                                                                                                                                               |
-|---------------------------------------------------|--------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI says hardware not found.                      | Is the LED labeled D20 red?                                  | If yes, then the electronic fuse (U7) is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface.                                                                                                 |
-| GUI says hardware not found.                      | Does the LED labeled D21 turn green when the GUI is running? | If not, then exit the GUI and try running it again. If D20 still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message that states the hardware is ready to use. Run the GUI again. |
-| GUI says hardware not found.                      | Are any of the LEDs illuminated?                             | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port.                                                                                                                                                         |
-| No slave address found and read/writes fail       | Jumper J1                                                    | Make sure jumper J1 is installed to power the MAX34460.                                                                                                                                                                                                                |
-| No slave address found and read/writes fail       | Jumper J23                                                   | Make sure 4 jumpers on J23 are installed.                                                                                                                                                                                                                              |
-| Channels do not turn on                           | Is there a CONTROL# fault on the Status Tab of the GUI?      | Default configuration Control is active high. Make sure S1 and S2 are in the high position                                                                                                                                                                             |
-| Channels do not turn on                           | Is the ALERT LED on and all channel LEDs off?                | If so, make sure switch PSEN (S6) is in the on position to connect the PSENs of MAX34460 to the channels.                                                                                                                                                              |
-| Channels do not turn on                           | Is the ALERT LED on and Channel 0 LED on?                    | If so, make sure switch RS (S5) is in the on position to connect the power-supply outputs to the MAX34460.                                                                                                                                                             |
-| Margining is not working, voltage is not changing | S4                                                           | Make sure the DAC (S4) switch is in the on position to connect the DACs from DS4424 to FB of channels 0-3                                                                                                                                                              |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI says hardware not found. | Is the LED labeled D20 red? | If yes, then the electronic fuse (U7) is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
+| GUI says hardware not found. | Does the LED labeled D21 turn green when the GUI is running? | If not, then exit the GUI and try running it again. If D20 still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message that states the hardware is ready to use. Run the GUI again. |
+| GUI says hardware not found. | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port. |
+| No slave address found and read/writes fail | Jumper J1 | Make sure jumper J1 is installed to power the MAX34460. |
+| No slave address found and read/writes fail | Jumper J23 | Make sure 4 jumpers on J23 are installed. |
+| Channels do not turn on | Is there a CONTROL# fault on the Status Tab of the GUI? | Default configuration Control is active high. Make sure S1 and S2 are in the high position |
+| Channels do not turn on | Is the ALERT LED on and all channel LEDs off? | If so, make sure switch PSEN (S6) is in the on position to connect the PSENs of MAX34460 to the channels. |
+| Channels do not turn on | Is the ALERT LED on and Channel 0 LED on? | If so, make sure switch RS (S5) is in the on position to connect the power-supply outputs to the MAX34460. |
+| Margining is not working, voltage is not changing | S4 | Make sure the DAC (S4) switch is in the on position to connect the DACs from DS4424 to FB of channels 0-3 |
 
 ## Ordering Information
 
-| PART               | TYPE   |
-|--------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX34460AA00EVKIT# | EV Kit |
 
 # Denotes an RoHS-compliant device that may include lead(Pb), which is exempt under the RoHS requirements.
@@ -313,62 +313,62 @@ All  efforts  were  made  to  ensure  that  each  kit  works  on the first try, 
 
 ## MAX34460A EV Kit Bill of Materials
 
-| PART                                                                                                                                                             |                                       |   QTY | DESCRIPTION                   |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------|-------|-------------------------------|
-| C0A, C0B, C0C, C0D, C2A, C2B, C2C, C2D, C20, C22, C25, C201, C202, C204                                                                                          | 10UF, X5R CERAMIC CAPACITORS (0805)   |    14 | TAIYO YUDEN EMK212ABJ106KD-T  |
-| C1A, C1B, C1C, C1D, C04, C21, C24, C203, C214                                                                                                                    | 0.01UF, X7R CERAMIC CAPACITORS (0805) |     9 | TDK C2012X7R1H103KT           |
-| C01, C05, C211                                                                                                                                                   | 1UF, X7R CERAMIC CAPACITORS (0805)    |     3 | MURATA GRM21BR71A105KA01K     |
-| C02, C03, C07-C11, C212                                                                                                                                          | 0.1UF, X7R CERAMIC CAPACITORS (0805)  |     8 | TDK CGJ4J2X7R1H104K           |
-| C06                                                                                                                                                              | -                                     |     0 | DO NOT POPULATE               |
-| C23                                                                                                                                                              | 470UF ALUMINUM CAPACITOR              |     0 | DO NOT POPULATE               |
-| C213                                                                                                                                                             | 220NF, X7R CERAMIC CAPACITOR (0805)   |     1 | TDK CGJ4J2X7R1H224K           |
-| C215                                                                                                                                                             | DNP                                   |     0 | DO NOT POPULATE               |
-| D1, D22                                                                                                                                                          | SCHOTTKY DIODES                       |     2 | PANASONIC DB2W31900L          |
-| D2, D3, D4, D7, D8, D9 DADD                                                                                                                                      | 10                                    |     6 | KINGBRIGHT APTR3216EC         |
-| D5, D6                                                                                                                                                           | GREEN LED                             |     2 | LUMEX SML-LX1206GC-TR         |
-| D20, D21                                                                                                                                                         | LED_DUAL                              |     2 | KINGBRIGHT APHB M2012SURKCGKC |
-| J1                                                                                                                                                               | 2-PIN HEADER, 2.54MM PITCH            |     1 | 961102-6404-AR                |
-| J2, J22                                                                                                                                                          | 4-PIN HEADER, 2.54MM PITCH            |     2 | 961102-6404-AR                |
-| J3                                                                                                                                                               | 3-PIN HEADER, 2.54MM PITCH            |     1 | 961102-6404-AR                |
-| J5-J12, J21                                                                                                                                                      | DNP                                   |     0 | DO NOT POPULATE               |
-| J20                                                                                                                                                              | 5-PIN FEMALE USB-MINI HEADER          |     1 | 54819-0519                    |
-| J23                                                                                                                                                              | 8-PIN (2 X 4) HEADER                  |     1 | 961104-6804-AR                |
-| Q1, Q2                                                                                                                                                           | 60V, 340MA NMOSFET (SC70)             |     2 | ON SEMI 2N7002WT1G            |
-| R0-R11, R16, R17, R36, R37, R102, R107, R108, R117, R201, R202, R214                                                                                             | 0OHM 1% RESISTORS (0805)              |    23 | VISHAY CRCW08050000Z0EA       |
-| R0A, R0B, R0C, R0D, R77, R79, R80, R81, R82, R83, R84, R85, R86, R87, R88, R89, R90, R91, R103, R109, R112, R113, R119, R123, R125, R127, R133, R135, R136, R204 | 100K-OHM1% RESISTORS (0805)           |    29 | VISHAY CRCW0805100KFKEA       |
-| R56, R57, R58, R59                                                                                                                                               | 150K-OHM 1% RESISTORS (0805)          |     4 | VISHAY CRCW0805150KFKEA       |
-| R100, R130, R131, R210                                                                                                                                           | 4.7K-OHM 1% RESISTORS (0805)          |     4 | VISHAY CRCW08054K70FKEA       |
-| R101, R116, R161, R164, R207                                                                                                                                     | 10K-OHM 1% RESISTORS (0805)           |     5 | VISHAY CRCW080510K0FKEB       |
-| R104, R114, R118, R120, R124, R126, R128, R137, R211, R212                                                                                                       | 330OHM 1% RESISTORS (0805)            |    10 | VISHAY CRCW0805330RFKEA       |
+| PART |  | QTY | DESCRIPTION |
+| - | - | - | - |
+| C0A, C0B, C0C, C0D, C2A, C2B, C2C, C2D, C20, C22, C25, C201, C202, C204 | 10UF, X5R CERAMIC CAPACITORS (0805) | 14 | TAIYO YUDEN EMK212ABJ106KD-T |
+| C1A, C1B, C1C, C1D, C04, C21, C24, C203, C214 | 0.01UF, X7R CERAMIC CAPACITORS (0805) | 9 | TDK C2012X7R1H103KT |
+| C01, C05, C211 | 1UF, X7R CERAMIC CAPACITORS (0805) | 3 | MURATA GRM21BR71A105KA01K |
+| C02, C03, C07-C11, C212 | 0.1UF, X7R CERAMIC CAPACITORS (0805) | 8 | TDK CGJ4J2X7R1H104K |
+| C06 | - | 0 | DO NOT POPULATE |
+| C23 | 470UF ALUMINUM CAPACITOR | 0 | DO NOT POPULATE |
+| C213 | 220NF, X7R CERAMIC CAPACITOR (0805) | 1 | TDK CGJ4J2X7R1H224K |
+| C215 | DNP | 0 | DO NOT POPULATE |
+| D1, D22 | SCHOTTKY DIODES | 2 | PANASONIC DB2W31900L |
+| D2, D3, D4, D7, D8, D9 DADD | 10 | 6 | KINGBRIGHT APTR3216EC |
+| D5, D6 | GREEN LED | 2 | LUMEX SML-LX1206GC-TR |
+| D20, D21 | LED_DUAL | 2 | KINGBRIGHT APHB M2012SURKCGKC |
+| J1 | 2-PIN HEADER, 2.54MM PITCH | 1 | 961102-6404-AR |
+| J2, J22 | 4-PIN HEADER, 2.54MM PITCH | 2 | 961102-6404-AR |
+| J3 | 3-PIN HEADER, 2.54MM PITCH | 1 | 961102-6404-AR |
+| J5-J12, J21 | DNP | 0 | DO NOT POPULATE |
+| J20 | 5-PIN FEMALE USB-MINI HEADER | 1 | 54819-0519 |
+| J23 | 8-PIN (2 X 4) HEADER | 1 | 961104-6804-AR |
+| Q1, Q2 | 60V, 340MA NMOSFET (SC70) | 2 | ON SEMI 2N7002WT1G |
+| R0-R11, R16, R17, R36, R37, R102, R107, R108, R117, R201, R202, R214 | 0OHM 1% RESISTORS (0805) | 23 | VISHAY CRCW08050000Z0EA |
+| R0A, R0B, R0C, R0D, R77, R79, R80, R81, R82, R83, R84, R85, R86, R87, R88, R89, R90, R91, R103, R109, R112, R113, R119, R123, R125, R127, R133, R135, R136, R204 | 100K-OHM1% RESISTORS (0805) | 29 | VISHAY CRCW0805100KFKEA |
+| R56, R57, R58, R59 | 150K-OHM 1% RESISTORS (0805) | 4 | VISHAY CRCW0805150KFKEA |
+| R100, R130, R131, R210 | 4.7K-OHM 1% RESISTORS (0805) | 4 | VISHAY CRCW08054K70FKEA |
+| R101, R116, R161, R164, R207 | 10K-OHM 1% RESISTORS (0805) | 5 | VISHAY CRCW080510K0FKEB |
+| R104, R114, R118, R120, R124, R126, R128, R137, R211, R212 | 330OHM 1% RESISTORS (0805) | 10 | VISHAY CRCW0805330RFKEA |
 
 │
 
 ## MAX34460A EV Kit Bill of Materials (continued)
 
-| PART                                     |                               | QTY   | DESCRIPTION                                    |
-|------------------------------------------|-------------------------------|-------|------------------------------------------------|
-| R105, R106, R213                         | 2.2K-OHM 1% RESISTORS (0805)  | 3     | VISHAY CRCW08052K20FKEA                        |
-| R111, R122                               | 330K-OHM 1% RESISTORS (0805)  | 2     | VISHAY CRCW0805330KFKTA                        |
-| R115                                     | 4K-OHM 1% RESISTORS (0805)    |       | VISHAY CRCW08054KFKTA                          |
-| R160, R163, R206                         | 45.3K-OHM 1% RESISTORS (0805) | 3     | VISHAY CRCW080545K3FKEA                        |
-| R203, R205                               | 560OHM 1% RESISTORS (0805)    | 2     | VISHAY CRCW0805560RFKEA                        |
-| S1, S2                                   | SW-SPDT                       | 2     | SLS121PC04                                     |
-| S3                                       | SINGLE-POLE PUSHBUTTON        | 1     | KSR221G LFS                                    |
-| S4, S5, S6                               | 4-POLE DIP SW                 | 3     | BD04                                           |
-| TP1                                      | RED TEST POINT                | 1     | KEYSTONE 5010                                  |
-| TP2, TP3, TP4, TP5, TP6, TP9, TP10, TP11 | BLACK TEST POINTS             | 8     | KEYSTONE 5011                                  |
-| TP7, TP44                                | ORANGE TEST POINTS            | 2     | KEYSTONE 5013                                  |
-| TP8, TP43                                | YELLOW TEST POINTS            | 2     | KEYSTONE 5014                                  |
-| TP15-TP42                                | WHITE TEST POINTS             | 28    | KEYSTONE 5012                                  |
-| U1                                       | MAX34460AA00+                 | 1     | PMBUS 12-CHANNEL VOLTAGE MONITOR (48 TQFN-EP*) |
-| U1A, U1B, U1C, U1D, U4, U5, U22          | MAX8902BATA+                  | 7     | ANALOG DEVICES MAX8902BATA+                    |
-| U2                                       | DS75                          | 1     | ANALOG DEVICES DS75LVS+                        |
-| U3                                       | DS4424                        | 1     | ANALOG DEVICES DS4424N+                        |
-| U20                                      | PIC FOR DS3900                | 1     | MICROCHIP PIC18LF2550-I/SO                     |
-| U21                                      | MAX4995A                      | 1     | ANALOG DEVICES MAX4995AAUT+                    |
-| X1                                       | OSC_CMOS_4PIN                 | 1     | AVX KC3225A48.0000C30E00                       |
-| -                                        | MINI-USB CABLE                | 1     | ASSMANN WSW COMPONENTS AK672M/2-1-R            |
-| -                                        | PCB                           | 1     | PCB P/N: EPCBMAX34460AA00EVKIT- REVA           |
+| PART |  | QTY | DESCRIPTION |
+| - | - | - | - |
+| R105, R106, R213 | 2.2K-OHM 1% RESISTORS (0805) | 3 | VISHAY CRCW08052K20FKEA |
+| R111, R122 | 330K-OHM 1% RESISTORS (0805) | 2 | VISHAY CRCW0805330KFKTA |
+| R115 | 4K-OHM 1% RESISTORS (0805) |  | VISHAY CRCW08054KFKTA |
+| R160, R163, R206 | 45.3K-OHM 1% RESISTORS (0805) | 3 | VISHAY CRCW080545K3FKEA |
+| R203, R205 | 560OHM 1% RESISTORS (0805) | 2 | VISHAY CRCW0805560RFKEA |
+| S1, S2 | SW-SPDT | 2 | SLS121PC04 |
+| S3 | SINGLE-POLE PUSHBUTTON | 1 | KSR221G LFS |
+| S4, S5, S6 | 4-POLE DIP SW | 3 | BD04 |
+| TP1 | RED TEST POINT | 1 | KEYSTONE 5010 |
+| TP2, TP3, TP4, TP5, TP6, TP9, TP10, TP11 | BLACK TEST POINTS | 8 | KEYSTONE 5011 |
+| TP7, TP44 | ORANGE TEST POINTS | 2 | KEYSTONE 5013 |
+| TP8, TP43 | YELLOW TEST POINTS | 2 | KEYSTONE 5014 |
+| TP15-TP42 | WHITE TEST POINTS | 28 | KEYSTONE 5012 |
+| U1 | MAX34460AA00+ | 1 | PMBUS 12-CHANNEL VOLTAGE MONITOR (48 TQFN-EP*) |
+| U1A, U1B, U1C, U1D, U4, U5, U22 | MAX8902BATA+ | 7 | ANALOG DEVICES MAX8902BATA+ |
+| U2 | DS75 | 1 | ANALOG DEVICES DS75LVS+ |
+| U3 | DS4424 | 1 | ANALOG DEVICES DS4424N+ |
+| U20 | PIC FOR DS3900 | 1 | MICROCHIP PIC18LF2550-I/SO |
+| U21 | MAX4995A | 1 | ANALOG DEVICES MAX4995AAUT+ |
+| X1 | OSC_CMOS_4PIN | 1 | AVX KC3225A48.0000C30E00 |
+| - | MINI-USB CABLE | 1 | ASSMANN WSW COMPONENTS AK672M/2-1-R |
+| - | PCB | 1 | PCB P/N: EPCBMAX34460AA00EVKIT- REVA |
 
 ## MAX34460A Evaluation Kit
 
@@ -410,10 +410,10 @@ MAX34460A EV Kit PCB - Silkscreen Bottom Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                         | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------|-----------------|
-|                 0 | 8/15            | Initial release                                     | -               |
-|                 1 | 6/24            | Updated MAX34460AA00 to MAX34460A; updated Features | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/15 | Initial release | - |
+| 1 | 6/24 | Updated MAX34460AA00 to MAX34460A; updated Features | All |
 
 <!-- image -->
 

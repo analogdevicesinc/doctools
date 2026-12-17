@@ -11,12 +11,12 @@ The EV kit comes fully assembled and tested, is qualified lead-free, and is rate
 
 Warning: The MAX5092 EV kit is designed to operate with high voltages. Dangerous voltages can be present on this EV kit and on equipment connected to it. Users who power up this EV kit, or the power sources connected to it, must be careful to follow safety procedures appropriate when working with high-voltage electrical equipment.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| C1            |     1 | 47µF, 80V, 0.7 Ω SMT Al electrolytic capacitor (G) Panasonic EEEFK1K470P         |
-| C2, C3        |     2 | 1µF ±10%, 100V X7R ceramic capacitors (1210) Murata GRM32CR72A105K or equivalent |
-| C4            |     1 | 22µF, 80V, 1.3 Ω SMT Al electrolytic capacitor (F) Panasonic EEEFK1K220P         |
-| C5            |     1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C224K or equivalent   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47µF, 80V, 0.7 Ω SMT Al electrolytic capacitor (G) Panasonic EEEFK1K470P |
+| C2, C3 | 2 | 1µF ±10%, 100V X7R ceramic capacitors (1210) Murata GRM32CR72A105K or equivalent |
+| C4 | 1 | 22µF, 80V, 1.3 Ω SMT Al electrolytic capacitor (F) Panasonic EEEFK1K220P |
+| C5 | 1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C224K or equivalent |
 
 - ♦ Wide 4V to 72V Input-Voltage Range
 - ♦ Preset 5V LDO Output Voltage
@@ -31,8 +31,8 @@ Warning: The MAX5092 EV kit is designed to operate with high voltages. Dangerous
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5092EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
@@ -41,12 +41,12 @@ Note: To evaluate the MAX5092A, request a MAX5092AATE+ free sample with the MAX5
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C6            |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) TDK 1608X7R1C105K or equivalent                     |
-| C7            |     1 | 10µF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K or equivalent                |
-| C8            |     0 | Not installed, ceramic capacitor (0603)                                                        |
-| D1            |     0 | Not installed (SMB) Recommended diode: 2A, 100V Schottky diode Diodes Inc. B2100 or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) TDK 1608X7R1C105K or equivalent |
+| C7 | 1 | 10µF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K or equivalent |
+| C8 | 0 | Not installed, ceramic capacitor (0603) |
+| D1 | 0 | Not installed (SMB) Recommended diode: 2A, 100V Schottky diode Diodes Inc. B2100 or equivalent |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -58,32 +58,32 @@ Features
 
 ## MAX5092 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                            |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------------|
-| JU1, JU2      |     2 | 3-pin headers 36-pin headers, 0.1 centers (comes in 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
-| L1            |     1 | 4.7µH, 4.8A 18m Ω inductor (9.4mm x 12.95mm x 5.21mm) Coilcraft DO3316P-472ML                                          |
-| R1, R4        |     0 | Not installed (0603)                                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 3-pin headers 36-pin headers, 0.1 centers (comes in 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| L1 | 1 | 4.7µH, 4.8A 18m Ω inductor (9.4mm x 12.95mm x 5.21mm) Coilcraft DO3316P-472ML |
+| R1, R4 | 0 | Not installed (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                |
-|---------------|-------|--------------------------------------------|
-| R2, R5        |     2 | 0 Ω resistors (0603)                       |
-| R3            |     1 | 100k Ω ±5% resistor (0603)                 |
-| U1            |     1 | MAX5092BATE+ (16-pin, 5mm x 5mm, Thin QFN) |
-| -             |     2 | Shunt Sullins STC02SYAN Digi-Key S9000-ND  |
-| -             |     1 | PCB: MAX5092 Evaluation Kit+               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2, R5 | 2 | 0 Ω resistors (0603) |
+| R3 | 1 | 100k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX5092BATE+ (16-pin, 5mm x 5mm, Thin QFN) |
+| - | 2 | Shunt Sullins STC02SYAN Digi-Key S9000-ND |
+| - | 1 | PCB: MAX5092 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | COMPONENTS            | PHONE        | WEBSITE                    |
-|-----------------------|-----------------------|--------------|----------------------------|
-| Coilcraft, Inc.       | Inductors             | 847-639-6400 | www.coilcraft.com          |
-| Digi-Key              | Headers, jumpers      | 800-344-4539 | www.digikey.com            |
-| Murata Mfg. Co., Ltd. | Capacitors            | 770-436-1300 | www.murata.com             |
-| Panasonic Corp.       | Resistors, capacitors | 714-373-7366 | www.maco.panasonic.co.jp   |
-| Sullins Electronics   | Headers, jumpers      | 760-744-0125 | www.sullinselectronics.com |
-| TDK Corp.             | Capacitors            | 888-835-6646 | www.component.tdk.com      |
+| SUPPLIER | COMPONENTS | PHONE | WEBSITE |
+| - | - | - | - |
+| Coilcraft, Inc. | Inductors | 847-639-6400 | www.coilcraft.com |
+| Digi-Key | Headers, jumpers | 800-344-4539 | www.digikey.com |
+| Murata Mfg. Co., Ltd. | Capacitors | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | Resistors, capacitors | 714-373-7366 | www.maco.panasonic.co.jp |
+| Sullins Electronics | Headers, jumpers | 760-744-0125 | www.sullinselectronics.com |
+| TDK Corp. | Capacitors | 888-835-6646 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5092A, MAX5092B, MAX5093A, or MAX5093B when contacting these component suppliers.
 
@@ -158,12 +158,12 @@ The MAX5092 EV kit utilizes two jumpers (JU1 and JU2) to control the ENABLE and 
 
 ## Table 1. JU1 and JU2 Jumper Positions
 
-| JUMPER   | POSITION   | FUNCTION                        |
-|----------|------------|---------------------------------|
-| JU1      | 1-2        | Sets ENABLE low (disables IC)   |
-| JU1      | 2-3        | Sets ENABLE high (enables IC)   |
-| JU2      | 1-2        | Sets HOLD low (enables HOLD )   |
-| JU2      | 2-3        | Sets HOLD high (disables HOLD ) |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | Sets ENABLE low (disables IC) |
+| JU1 | 2-3 | Sets ENABLE high (enables IC) |
+| JU2 | 1-2 | Sets HOLD low (enables HOLD ) |
+| JU2 | 2-3 | Sets HOLD high (disables HOLD ) |
 
 MAX5092B/MAX5093A/MAX5093B data sheet for a more detailed description of the ENABLE and HOLD timing functions.
 

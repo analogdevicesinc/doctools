@@ -5,12 +5,12 @@
 
 The MAX4885E evaluation kit (EV kit) is an assembled and tested circuit board that contains all the components necessary to evaluate the MAX4885E IC. The MAX4885E is a 1:2 switch for VGA signals. The EV kit can be powered from the 5V DC delivered through the VGA cable. The EV kit can also operate from an external 5V ±10% DC power supply.
 
-| DESIGNATION                                                                                     |   QTY | DESCRIPTION                                                                               |
-|-------------------------------------------------------------------------------------------------|-------|-------------------------------------------------------------------------------------------|
-| B_0, B_1, B_2, H0, H1, G_0, G_1, G_2, R_0, R_1, R_2, SCL0, SCL1, SCL2, SDA0, SDA1, SDA2, V0, V1 |    19 | White test points, 40 mil drill size                                                      |
-| C1                                                                                              |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K    |
-| C2, C3                                                                                          |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K |
-| D1, D2                                                                                          |     2 | 40V, 500mA Schottky diodes (SOT563) Central Semi CMLSH05-4+ (Top Mark: C54)               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B_0, B_1, B_2, H0, H1, G_0, G_1, G_2, R_0, R_1, R_2, SCL0, SCL1, SCL2, SDA0, SDA1, SDA2, V0, V1 | 19 | White test points, 40 mil drill size |
+| C1 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K |
+| C2, C3 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K |
+| D1, D2 | 2 | 40V, 500mA Schottky diodes (SOT563) Central Semi CMLSH05-4+ (Top Mark: C54) |
 
 ## Features
 
@@ -24,32 +24,32 @@ The MAX4885E evaluation kit (EV kit) is an assembled and tested circuit board th
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4885EEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                              |
-|------------------|-------|----------------------------------------------------------|
-| D3, D4, D5       |     3 | Green surface-mount LEDs (0805)                          |
-| JU1, JU2         |     2 | 3-pin headers                                            |
-| Q1               |     1 | pnp transistor (SOT23) Fairchild MMBT3906 (Top Mark: 2A) |
-| R1, R2           |     2 | 10k Ω ±5% resistors (0603)                               |
-| R3-R6            |     4 | 680 Ω ±5% resistors (0603)                               |
-| U1               |     1 | 1:2 VGA switch (24 TQFN-EP*) Maxim MAX4885EETG+          |
-| VGA0, VGA1, VGA2 |     3 | 15-pin VGA, HD sub-D 15-pin female connectors            |
-| -                |     2 | Shunts (JU1, JU2)                                        |
-| -                |     1 | PCB: MAX4885E Evaluation Kit+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D3, D4, D5 | 3 | Green surface-mount LEDs (0805) |
+| JU1, JU2 | 2 | 3-pin headers |
+| Q1 | 1 | pnp transistor (SOT23) Fairchild MMBT3906 (Top Mark: 2A) |
+| R1, R2 | 2 | 10k Ω ±5% resistors (0603) |
+| R3-R6 | 4 | 680 Ω ±5% resistors (0603) |
+| U1 | 1 | 1:2 VGA switch (24 TQFN-EP*) Maxim MAX4885EETG+ |
+| VGA0, VGA1, VGA2 | 3 | 15-pin VGA, HD sub-D 15-pin female connectors |
+| - | 2 | Shunts (JU1, JU2) |
+| - | 1 | PCB: MAX4885E Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4885E when contacting these component suppliers.
 
@@ -87,10 +87,10 @@ The MAX4885E EV kit provides jumper JU1 to enable or disable the MAX4885E IC, th
 
 ## Table 1. JU1 Jumper Functions (EN)
 
-| SHUNT POSITION   | EN PIN CONNECTED TO       | MAX4885E EV KIT FUNCTION   |
-|------------------|---------------------------|----------------------------|
-| 1-2*             | VCC (through resistor R1) | Enabled                    |
-| 2-3              | GND (through resistor R1) | Disabled                   |
+| SHUNT POSITION | EN PIN CONNECTED TO | MAX4885E EV KIT FUNCTION |
+| - | - | - |
+| 1-2* | VCC (through resistor R1) | Enabled |
+| 2-3 | GND (through resistor R1) | Disabled |
 
 - MAX4885E EV kit
 - 5V, 100mA DC power supply (optional)
@@ -126,10 +126,10 @@ The MAX4885E EV kit provides jumper JU2 to select the connection between the vid
 
 ## Table 2. JU2 Jumper Functions (SEL)
 
-| SHUNT POSITION   | SEL PIN CONNECTED TO      | VGA0 CHANNEL CONNECTED TO   |
-|------------------|---------------------------|-----------------------------|
-| 1-2              | VCC (through resistor R2) | VGA2                        |
-| 2-3*             | GND (through resistor R2) | VGA1                        |
+| SHUNT POSITION | SEL PIN CONNECTED TO | VGA0 CHANNEL CONNECTED TO |
+| - | - | - |
+| 1-2 | VCC (through resistor R2) | VGA2 |
+| 2-3* | GND (through resistor R2) | VGA1 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

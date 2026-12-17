@@ -11,35 +11,35 @@ The MAX9225 serializer operates from a single +2.375V to  +3.465V supply and acc
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| KEMET Corp. | 864-963-6300 | www.kemet.com         |
-| Taiyo Yuden | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.   | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9225/MAX9226 when contacting these component suppliers.
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                                |
-|-----------------------|-------|--------------------------------------------------------------------------------------------|
-| C1, C2, C3            |     3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG TDK C2012X5R0J106M |
-| C4, C5, C6            |     3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K                           |
-| C7, C8, C9            |     3 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) Kemet C0402C103K3RAC TDK C1005X7R1E103K     |
-| EX_PCLKIN, POWER-DOWN |     2 | 50 Ω BNC PC board mount connectors                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG TDK C2012X5R0J106M |
+| C4, C5, C6 | 3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C7, C8, C9 | 3 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) Kemet C0402C103K3RAC TDK C1005X7R1E103K |
+| EX_PCLKIN, POWER-DOWN | 2 | 50 Ω BNC PC board mount connectors |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| J1, J2, J3    |     3 | 2 x 10-pin headers                              |
-| JU1, JU4, JU5 |     3 | 2-pin headers                                   |
-| JU2, JU3      |     2 | 3-pin headers                                   |
-| R1, R2        |     2 | 249 Ω ±1% resistors (0402)                      |
-| R3            |     0 | Not installed, short byPCtrace, resistor (0402) |
-| R4            |     1 | 10k Ω ±5% resistor (0603)                       |
-| R5, R6        |     2 | 49.9 Ω ±1% resistors (1206)                     |
-| U1            |     1 | MAX9225ETE(16-pinTQFN,3mmx3mm)                  |
-| U2            |     1 | MAX9226ETE(16-pinTQFN,3mmx3mm)                  |
-| -             |     2 | Shunts                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1, J2, J3 | 3 | 2 x 10-pin headers |
+| JU1, JU4, JU5 | 3 | 2-pin headers |
+| JU2, JU3 | 2 | 3-pin headers |
+| R1, R2 | 2 | 249 Ω ±1% resistors (0402) |
+| R3 | 0 | Not installed, short byPCtrace, resistor (0402) |
+| R4 | 1 | 10k Ω ±5% resistor (0603) |
+| R5, R6 | 2 | 49.9 Ω ±1% resistors (1206) |
+| U1 | 1 | MAX9225ETE(16-pinTQFN,3mmx3mm) |
+| U2 | 1 | MAX9226ETE(16-pinTQFN,3mmx3mm) |
+| - | 2 | Shunts |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -54,9 +54,9 @@ Note: Indicate that you are using the MAX9225/MAX9226 when contacting these comp
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | IC PACKAGE   |
-|----------------|--------------|--------------|
-| MAX9225/6EVKIT | 0°C to +70°C | 16 TQFN-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9225/6EVKIT | 0°C to +70°C | 16 TQFN-EP* |
 
 ## MAX9225/6 Evaluation Kit
 
@@ -97,10 +97,10 @@ The MAX9225/6 EV kit allows the MAX9225 to accept a clock from either a data gen
 
 ## Table 1. JU2 Functions
 
-| SHUNT POSITION   | PIN PCLKIN                                        | PARALLEL CLOCK INPUT                              |
-|------------------|---------------------------------------------------|---------------------------------------------------|
-| Open             | Clock externally connected to pin 2 of JU2        | Using clock from a data generator/ logic analyzer |
-| 2-3              | Connected to EX_PCLKIN connector, 50 Ω terminated | Using clock from a function generator             |
+| SHUNT POSITION | PIN PCLKIN | PARALLEL CLOCK INPUT |
+| - | - | - |
+| Open | Clock externally connected to pin 2 of JU2 | Using clock from a data generator/ logic analyzer |
+| 2-3 | Connected to EX_PCLKIN connector, 50 Ω terminated | Using clock from a function generator |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -118,29 +118,29 @@ The MAX9225/6 EV kit incorporates jumper JU3 to control the PWRDN pin. See Table
 
 ## Table 2. JU3 Functions
 
-| SHUNT POSITION   | PIN PWRDN                                          | MAX9225 OPERATING MODE                                  |
-|------------------|----------------------------------------------------|---------------------------------------------------------|
-| 2-3              | Connect to VDD1 through a 10k Ω resistor           | Power-up mode                                           |
-| 1-2              | Connect to SGND1 through R6                        | Power-down mode                                         |
-| 1-2              | Connect to POWER- DOWN BNC with an external signal | The external signal levels determine the operating mode |
+| SHUNT POSITION | PIN PWRDN | MAX9225 OPERATING MODE |
+| - | - | - |
+| 2-3 | Connect to VDD1 through a 10k Ω resistor | Power-up mode |
+| 1-2 | Connect to SGND1 through R6 | Power-down mode |
+| 1-2 | Connect to POWER- DOWN BNC with an external signal | The external signal levels determine the operating mode |
 
 <!-- image -->
 
 ## Table 3. Input/Output Bit Location
 
-| DATA BIT   | INPUT LOCATION   | OUTPUT LOCATION   |
-|------------|------------------|-------------------|
-| Bit 0      | J1-1             | J3-19             |
-| Bit 1      | J1-3             | J3-17             |
-| Bit 2      | J1-5             | J3-15             |
-| Bit 3      | J1-7             | J3-13             |
-| Bit 4      | J1-9             | J3-11             |
-| Bit 5      | J1-11            | J3-9              |
-| Bit 6      | J1-13            | J3-7              |
-| Bit 7      | J1-15            | J3-5              |
-| Bit 8      | J2-1             | J3-3              |
-| Bit 9      | J2-3             | J3-1              |
-| Clock      | Pin 2 of JU2     | Pin 1 of JU5      |
+| DATA BIT | INPUT LOCATION | OUTPUT LOCATION |
+| - | - | - |
+| Bit 0 | J1-1 | J3-19 |
+| Bit 1 | J1-3 | J3-17 |
+| Bit 2 | J1-5 | J3-15 |
+| Bit 3 | J1-7 | J3-13 |
+| Bit 4 | J1-9 | J3-11 |
+| Bit 5 | J1-11 | J3-9 |
+| Bit 6 | J1-13 | J3-7 |
+| Bit 7 | J1-15 | J3-5 |
+| Bit 8 | J2-1 | J3-3 |
+| Bit 9 | J2-3 | J3-1 |
+| Clock | Pin 2 of JU2 | Pin 1 of JU5 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -9,21 +9,21 @@ The MAX8834Y evaluation software can be downloaded from www.maxim-ic.com/evkitso
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8834YEVKIT+ | EV Kit |
 
 ## Component Lists
 
 ## Main Circuit
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                       |
-|--------------------|-------|-----------------------------------------------------------------------------------|
-| C1, C2             |     2 | 10µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A106K or equivalent     |
-| C3, C4             |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1C104K or equivalent    |
-| D1, D2             |     2 | White LED flash OSRAM Opto Semi LW_F65G                                           |
-| D3                 |     1 | Red indicator LED OSRAM Opto Semi LS M47K-J2L1-1 OSRAM Opto Semi LS P47F-U1AA-1-1 |
-| JU1, JU2, JU4, JU9 |     4 | 3-pin headers, 0.1in Sullins PEC36SAAN or equivalent                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A106K or equivalent |
+| C3, C4 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1C104K or equivalent |
+| D1, D2 | 2 | White LED flash OSRAM Opto Semi LW_F65G |
+| D3 | 1 | Red indicator LED OSRAM Opto Semi LS M47K-J2L1-1 OSRAM Opto Semi LS P47F-U1AA-1-1 |
+| JU1, JU2, JU4, JU9 | 4 | 3-pin headers, 0.1in Sullins PEC36SAAN or equivalent |
 
 Features
 
@@ -66,52 +66,52 @@ Small 1µH to 4.7µH Inductor
 
 ## Main Circuit (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| JU3           |     1 | 2-pin header, 0.1in Sullins PEC36SAAN or equivalent                  |
-| L1            |     1 | 2.2µH inductor Coilcraft LPS6225-222ML (3.9A, 6.2mm x 6.2mm x 2.5mm) |
-| L2            |     1 | 1.0µH inductor Taiyo Yuden NR4018T1RON (4A, 4.2mm x 4.2mm x 1.8mm)   |
-| R1            |     1 | 100k Ω ±5% NTC thermistor, ß = 4550K (0603) TDK NTCG164LH104J        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3 | 1 | 2-pin header, 0.1in Sullins PEC36SAAN or equivalent |
+| L1 | 1 | 2.2µH inductor Coilcraft LPS6225-222ML (3.9A, 6.2mm x 6.2mm x 2.5mm) |
+| L2 | 1 | 1.0µH inductor Taiyo Yuden NR4018T1RON (4A, 4.2mm x 4.2mm x 1.8mm) |
+| R1 | 1 | 100k Ω ±5% NTC thermistor, ß = 4550K (0603) TDK NTCG164LH104J |
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                          |
-|-------------------------------|-------|--------------------------------------------------------------------------------------|
-| C5, C6, C7, C10-C14, C25, C26 |    10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1C104K                     |
-| C8                            |     1 | 10µF ±20%, 16V X5R ceramic capacitor (1206) Murata GRM31CR61C106M TDK C3216X5R1C106M |
-| C9, C21, C23                  |     3 | 10µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106M                      |
-| C15, C16                      |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H220J                       |
-| C17, C18                      |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H100J                       |
-| C19, C20, C24                 |     3 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K                       |
-| C22                           |     1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E333K                    |
-| D4                            |     1 | Green LED (0603) Panasonic LNJ308G8TRA                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5, C6, C7, C10-C14, C25, C26 | 10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1C104K |
+| C8 | 1 | 10µF ±20%, 16V X5R ceramic capacitor (1206) Murata GRM31CR61C106M TDK C3216X5R1C106M |
+| C9, C21, C23 | 3 | 10µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106M |
+| C15, C16 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H220J |
+| C17, C18 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H100J |
+| C19, C20, C24 | 3 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C22 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E333K |
+| D4 | 1 | Green LED (0603) Panasonic LNJ308G8TRA |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| R2, R3        |     0 | Not installed, resistors (0402)                                                             |
-| R31           |     1 | 0 Ω resistor (0402)                                                                         |
-| S1            |     0 | Not installed, momentary pushbutton switch Panasonic EVQ-PHP03T Mountain Switch 101-0664-EV |
-| U1            |     1 | Flash driver (20 WLP) MAX8834YEWP+                                                          |
-| -             |     5 | Shunts, 2 position Sullins STC02SYAN or equivalent                                          |
-| -             |     1 | PCB: MAX8834Y Evaluation Kit+                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2, R3 | 0 | Not installed, resistors (0402) |
+| R31 | 1 | 0 Ω resistor (0402) |
+| S1 | 0 | Not installed, momentary pushbutton switch Panasonic EVQ-PHP03T Mountain Switch 101-0664-EV |
+| U1 | 1 | Flash driver (20 WLP) MAX8834YEWP+ |
+| - | 5 | Shunts, 2 position Sullins STC02SYAN or equivalent |
+| - | 1 | PCB: MAX8834Y Evaluation Kit+ |
 
 ## Interface Circuit
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                 |
-|-------------------|-------|-----------------------------------------------------------------------------|
-| J1                |     1 | USB type-B receptacle Assmann AU-Y1007-R AMP/Tyco 292304-1 Molex 67068-9000 |
-| J2                |     1 | Not installed, dual-row (2 x 5) 10-pin header with pin 7 removed            |
-| JU5               |     1 | 2 x 4-pin header, 0.1in                                                     |
-| JU6               |     1 | 3-pin header, 0.1in Sullins PEC36SAAN or equivalent                         |
-| JU7, JU8, JU10    |     3 | 2-pin headers, 0.1in Sullins: PEC36SAAN or equivalent                       |
-| L3                |     1 | Ferrite bead TDK MMZ1608R301A (0603)                                        |
-| R4-R8             |     0 | Not installed, resistors-PCB short (0402)                                   |
-| R9, R10           |     2 | 27 _ ±5% resistors (0402)                                                   |
-| R11               |     1 | 1.5k _ ±5% resistor (0402)                                                  |
-| R12, R17          |     2 | 470 _ ±5% resistors (0402)                                                  |
-| R13               |     1 | 2.2k _ ±5% resistor (0402)                                                  |
-| R14               |     1 | 10k _ ±5% resistor (0402)                                                   |
-| R15, R25          |     2 | 196k _ ±1% resistors (0402)                                                 |
-| R16, R20          |     2 | 100k _ ±1% resistors (0402)                                                 |
-| R18, R19, R26-R29 |     0 | Not installed, resistors (0402)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | USB type-B receptacle Assmann AU-Y1007-R AMP/Tyco 292304-1 Molex 67068-9000 |
+| J2 | 1 | Not installed, dual-row (2 x 5) 10-pin header with pin 7 removed |
+| JU5 | 1 | 2 x 4-pin header, 0.1in |
+| JU6 | 1 | 3-pin header, 0.1in Sullins PEC36SAAN or equivalent |
+| JU7, JU8, JU10 | 3 | 2-pin headers, 0.1in Sullins: PEC36SAAN or equivalent |
+| L3 | 1 | Ferrite bead TDK MMZ1608R301A (0603) |
+| R4-R8 | 0 | Not installed, resistors-PCB short (0402) |
+| R9, R10 | 2 | 27 _ ±5% resistors (0402) |
+| R11 | 1 | 1.5k _ ±5% resistor (0402) |
+| R12, R17 | 2 | 470 _ ±5% resistors (0402) |
+| R13 | 1 | 2.2k _ ±5% resistor (0402) |
+| R14 | 1 | 10k _ ±5% resistor (0402) |
+| R15, R25 | 2 | 196k _ ±1% resistors (0402) |
+| R16, R20 | 2 | 100k _ ±1% resistors (0402) |
+| R18, R19, R26-R29 | 0 | Not installed, resistors (0402) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -123,30 +123,30 @@ Small 1µH to 4.7µH Inductor
 
 ## Interface Circuit (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| U5, U7        |     2 | Adjustable output LDO regulators (5 SC70) Maxim MAX8512EXK+T    |
-| U6            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T                     |
-| U8            |     1 | Bidirectional level translator (14 TDFN-EP*) Maxim MAX3378EETD+ |
-| Y1            |     1 | 16MHz crystal Vishay XT9S20ANA6M                                |
-| Y2            |     1 | 6MHz crystal Vishay XT9S20ANA16M384                             |
-| -             |     5 | Shunts, 2 position Sullins STC02SYAN or equivalent              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5, U7 | 2 | Adjustable output LDO regulators (5 SC70) Maxim MAX8512EXK+T |
+| U6 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T |
+| U8 | 1 | Bidirectional level translator (14 TDFN-EP*) Maxim MAX3378EETD+ |
+| Y1 | 1 | 16MHz crystal Vishay XT9S20ANA6M |
+| Y2 | 1 | 6MHz crystal Vishay XT9S20ANA16M384 |
+| - | 5 | Shunts, 2 position Sullins STC02SYAN or equivalent |
 
 ## Component Suppliers
 
-| SUPPLIER                                     | PHONE        | WEBSITE                     |
-|----------------------------------------------|--------------|-----------------------------|
-| Atmel Corporation                            | 408-441-0311 | www.atmel.com               |
-| Digi-Key Corp.                               | 800-344-4539 | www.digikey.com             |
-| Future Technology Devices International Ltd. | 503-547-0988 | www.ftdichip.com            |
-| Murata Electronics North America, Inc.       | 770-436-1300 | www.murata-northamerica.com |
-| OSRAM Opto Semiconductor                     | 888-446-7726 | www.osram-os.com            |
-| Panasonic Corp.                              | 800-344-2112 | www.panasonic.com           |
-| Philips Lumileds Lighting Company            | 408-964-2900 | www.philipslumileds.com     |
-| Sullins Electronics Corp.                    | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                                  | 847-925-0888 | www.yuden.co.jp             |
-| TDK Corp.                                    | 800-348-2496 | www.component.tdk.com       |
-| Vishay                                       | 402-563-6866 | www.vishay.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Atmel Corporation | 408-441-0311 | www.atmel.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Future Technology Devices International Ltd. | 503-547-0988 | www.ftdichip.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| OSRAM Opto Semiconductor | 888-446-7726 | www.osram-os.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Philips Lumileds Lighting Company | 408-964-2900 | www.philipslumileds.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 847-925-0888 | www.yuden.co.jp |
+| TDK Corp. | 800-348-2496 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -154,27 +154,27 @@ Indicate that you are using the MAX8834Y when contacting these component supplie
 
 ## MAX8834Y EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX8834Y.EXE            | Application program                        |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX8834Y.EXE | Application program |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 <!-- image -->
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| R21           |     1 | 36.5k _ ±1% resistor (0402)                             |
-| R22           |     1 | 61.9k _ ±1% resistor (0402)                             |
-| R23           |     1 | 374k _ ±1% resistor (0402)                              |
-| R24           |     1 | 594k _ ±1% resistor (0402)                              |
-| R30           |     1 | 10k _ ±1% resistor (0402)                               |
-| U2            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+        |
-| U3            |     1 | USB-to-UART converter (32 TQFP) FTDI FT232BL            |
-| U4            |     1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R21 | 1 | 36.5k _ ±1% resistor (0402) |
+| R22 | 1 | 61.9k _ ±1% resistor (0402) |
+| R23 | 1 | 374k _ ±1% resistor (0402) |
+| R24 | 1 | 594k _ ±1% resistor (0402) |
+| R30 | 1 | 10k _ ±1% resistor (0402) |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | USB-to-UART converter (32 TQFP) FTDI FT232BL |
+| U4 | 1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7 |
 
 *EP = Exposed pad.
 
@@ -216,18 +216,18 @@ The MAX8834Y EV kit is a fully assembled and tested surface-mount board. Follow 
 
 ## Table 1. Default Jumper Settings (JU1JU10)
 
-| JUMPER   | SHUNT POSITION   |
-|----------|------------------|
-| JU1      | 1-2              |
-| JU2      | 1-2              |
-| JU3      | Closed           |
-| JU4      | 1-2              |
-| JU5      | JU5.2 closed     |
-| JU6      | 2-3              |
-| JU7      | Closed           |
-| JU8      | Closed           |
-| JU9      | 1-2              |
-| JU10     | Closed           |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1 | 1-2 |
+| JU2 | 1-2 |
+| JU3 | Closed |
+| JU4 | 1-2 |
+| JU5 | JU5.2 closed |
+| JU6 | 2-3 |
+| JU7 | Closed |
+| JU8 | Closed |
+| JU9 | 1-2 |
+| JU10 | Closed |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -382,10 +382,10 @@ Figure 15. Munich/Corona GUI
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                     | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 10/13           | Initial release                                                                                 | -               |
-|                 1 | 6/15            | Removed Cupertino references, updated text and Figures 5-15; removed Figures 8b, 11, 17, and 18 | 1-16            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/13 | Initial release | - |
+| 1 | 6/15 | Removed Cupertino references, updated text and Figures 5-15; removed Figures 8b, 11, 17, and 18 | 1-16 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

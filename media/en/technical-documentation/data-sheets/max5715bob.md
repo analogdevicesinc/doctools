@@ -229,22 +229,22 @@ The MAX5715 is a 12-bit, 4-channel, voltage-output DAC with SPI Interface. Analo
 
 ## Table 1. Jumper Function
 
-| JUMPER   | STATE   | FUNCTION                                        |
-|----------|---------|-------------------------------------------------|
-| J2       | 1-2*    | Analog reference REF connects to Arduino pin A4 |
-| J6       | 1-2*    | Analog output OUTAconnects to Arduino pin A0    |
-| J7       | 1-2*    | Analog output OUTB connects to Arduino pin A1   |
-| J8       | 1-2*    | Analog output OUTC connects to Arduino pin A2   |
-| J13      | 1-2*    | Analog output OUTD connects to Arduino pin A3   |
-| J5       | 1-2*    | V DD supply is driven by Arduino IOREF supply   |
-| J4       | 1-2*    | V DDIO supply is driven by Arduino IOREF supply |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| J2 | 1-2* | Analog reference REF connects to Arduino pin A4 |
+| J6 | 1-2* | Analog output OUTAconnects to Arduino pin A0 |
+| J7 | 1-2* | Analog output OUTB connects to Arduino pin A1 |
+| J8 | 1-2* | Analog output OUTC connects to Arduino pin A2 |
+| J13 | 1-2* | Analog output OUTD connects to Arduino pin A3 |
+| J5 | 1-2* | V DD supply is driven by Arduino IOREF supply |
+| J4 | 1-2* | V DDIO supply is driven by Arduino IOREF supply |
 
 * Default position
 
 ## Ordering Information
 
-| PART        | TYPE           |
-|-------------|----------------|
+| PART | TYPE |
+| - | - |
 | MAX5715BOB# | Breakout Board |
 
 # Denotes RoHS compliant
@@ -253,20 +253,20 @@ The MAX5715 is a 12-bit, 4-channel, voltage-output DAC with SPI Interface. Analo
 
 ## MAX5715 Breakout Board Bill of Materials
 
-| ITEM   | REF_DES   | DNI/DNP   |   QTY | MFG PART #                                                                             | MANUFACTURER                            | VALUE             | DESCRIPTION                                                                                                              |
-|--------|-----------|-----------|-------|----------------------------------------------------------------------------------------|-----------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------|
-| 1      | C2, C10   | -         |     2 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A | YAGEO; MURATA; MURATA; TAIYO YUDEN; AVX | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                              |
-| 2      | GND       | -         |     1 | 5001                                                                                   | KEYSTONE                                | N/A               | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 3      | H1, H2    | -         |     2 | PEC07SAAN                                                                              | SULLINS ELECTRONICS CORP.               | PEC07SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65°C TO +125°C                                               |
-| 4      | J9        | -         |     1 | SSQ-106-03-G-S                                                                         | SAMTEC                                  | SSQ-106-03-G-S    | CONNECTOR; MALE; THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET ; STRAIGHT; 6PINS                                        |
-| 5      | J10, J12  | -         |     2 | SSQ-108-03-G-S                                                                         | SAMTEC                                  | SSQ-108-03-G-S    | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS                                                  |
-| 6      | J11       | -         |     1 | SSQ-110-03-G-S                                                                         | SAMTEC                                  | SSQ-110-03-G-S    | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS                                                 |
-| 7      | J21       | -         |     1 | TSW-106-08-S-D-RA                                                                      | SAMTEC                                  | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS                                                                 |
-| 8      | R1, R2    | -         |     2 | CRCW06033K00FK                                                                         | VISHAY DALE                             | 3K                | RESISTOR; 0603; 3K Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                                     |
-| 9      | U1        | -         |     1 | MAX5715AAUD+                                                                           | MAXIM                                   | MAX5715AAUD+      | IC; DAC; ULTRA-SMALL; QUAD-CHANNEL; 12-BIT BUFFERED OUTPUT DACS WITH INTERNAL REFERENCE AND SPI INTERFACE; TSSOP14       |
-| 10     | PCB       | -         |     1 | 5715_ARDUINO_DEMO_B                                                                    | MAXIM                                   | PCB               | PCB:5715_ARDUINO_DEMO_B                                                                                                  |
-| 11     | C1        | DNP       |     0 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A | YAGEO;MURATA; MURATA;TAIYO YUDEN; AVX   | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL=10%; TG = -55°C TO +125°C; TC = X7R                                |
-| TOTAL  |           |           |    14 |                                                                                        |                                         |                   |                                                                                                                          |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C2, C10 | - | 2 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A | YAGEO; MURATA; MURATA; TAIYO YUDEN; AVX | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 2 | GND | - | 1 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 3 | H1, H2 | - | 2 | PEC07SAAN | SULLINS ELECTRONICS CORP. | PEC07SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65°C TO +125°C |
+| 4 | J9 | - | 1 | SSQ-106-03-G-S | SAMTEC | SSQ-106-03-G-S | CONNECTOR; MALE; THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET ; STRAIGHT; 6PINS |
+| 5 | J10, J12 | - | 2 | SSQ-108-03-G-S | SAMTEC | SSQ-108-03-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS |
+| 6 | J11 | - | 1 | SSQ-110-03-G-S | SAMTEC | SSQ-110-03-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS |
+| 7 | J21 | - | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS |
+| 8 | R1, R2 | - | 2 | CRCW06033K00FK | VISHAY DALE | 3K | RESISTOR; 0603; 3K Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| 9 | U1 | - | 1 | MAX5715AAUD+ | MAXIM | MAX5715AAUD+ | IC; DAC; ULTRA-SMALL; QUAD-CHANNEL; 12-BIT BUFFERED OUTPUT DACS WITH INTERNAL REFERENCE AND SPI INTERFACE; TSSOP14 |
+| 10 | PCB | - | 1 | 5715_ARDUINO_DEMO_B | MAXIM | PCB | PCB:5715_ARDUINO_DEMO_B |
+| 11 | C1 | DNP | 0 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A | YAGEO;MURATA; MURATA;TAIYO YUDEN; AVX | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL=10%; TG = -55°C TO +125°C; TC = X7R |
+| TOTAL |  |  | 14 |  |  |  |  |
 
 ## MAX5715 Breakout Board Schematic
 
@@ -316,9 +316,9 @@ MAX5715 Breakout Board PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/19           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

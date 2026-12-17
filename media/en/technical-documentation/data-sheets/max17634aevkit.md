@@ -95,21 +95,21 @@ The  EV  kit  provides  a  jumper  (JU2)  that  allows  the MAX17634 to operate 
 
 ## Table 1. Converter EN/UVLO Jumper (JU1) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17634A EV KIT OUTPUT                                 |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2              | Connected to VIN                                           | Enabled                                                 |
-| Not Installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17634A EV KIT OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VIN | Enabled |
+| Not Installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 *Default position
 
 ## Table 2. Mode Selection Jumper (JU2) Settings
 
-| SHUNT POSITION   | MODE/SYNC PIN       | MAX17634A EV KIT OUTPUT   |
-|------------------|---------------------|---------------------------|
-| 1-2              | Connected to INTVCC | DCM mode of operation     |
-| 2-3*             | Connected to SGND   | PWM mode of operation     |
-| Not Installed    | Unconnected         | PFM model of operation    |
+| SHUNT POSITION | MODE/SYNC PIN | MAX17634A EV KIT OUTPUT |
+| - | - | - |
+| 1-2 | Connected to INTVCC | DCM mode of operation |
+| 2-3* | Connected to SGND | PWM mode of operation |
+| Not Installed | Unconnected | PFM model of operation |
 
 *Default position
 
@@ -177,8 +177,8 @@ SOFT-START/SHUTDOWN THROUGH EN/UVLO
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17634AEVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -189,16 +189,16 @@ Evaluates: MAX17634A
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE               |
-|-----------------|-----------------------|
-| Coilcraft, Inc. | www.coilcraft.com     |
-| Murata Americas | www.murata.com        |
-| Panasonic Corp. | www.panasonic.com     |
-| TDK Corp.       | www.component.tdk.com |
-| Venkel Ltd.     | www.venkel.com        |
-| SullinsCorp     | www.sullinscorp.com   |
-| Taiyo Yuden     | www.t-yuden.com       |
-| Vishay Dale     | www.vishay.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| TDK Corp. | www.component.tdk.com |
+| Venkel Ltd. | www.venkel.com |
+| SullinsCorp | www.sullinscorp.com |
+| Taiyo Yuden | www.t-yuden.com |
+| Vishay Dale | www.vishay.com |
 
 Note: Indicate that you are using the MAX17634A IC when contacting these component suppliers.
 
@@ -206,38 +206,38 @@ Note: Indicate that you are using the MAX17634A IC when contacting these compone
 
 ## MAX17634AEVKIT# Bill of Materials
 
-|   S.No | DESIGNATOR        | DESCRIPTION                                                                  |   QUANTITY | MANUFACTURER PART NUMBER   |
-|--------|-------------------|------------------------------------------------------------------------------|------------|----------------------------|
-|      1 | C1, C10           | 4.7µF, 10%, 50V, X7R,Ceramic capacitor (1206)                                |          2 | MURATA GRM31CR71H475KA12   |
-|      2 | C2                | 2.2µF, 10%, 10V, X7R, Ceramic capacitor (0603)                               |          1 | MURATA GRM188R71A225KE15   |
-|      3 | C3                | 5600pF, 2%, 50V, COG, Ceramic capacitor (0402)                               |          1 | MURATA GRM1555C1H562GE01   |
-|      4 | C4, C7            | 47µF, 20%, 10V, X7R,Ceramic capacitor (1210)                                 |          2 | MURATA GRM32ER71A476ME15   |
-|      5 | C5                | 0.1µF, 10%, 16V, X7R,Ceramic capacitor (0402)                                |          1 | TAIYO YUDEN EMK105B7104KV  |
-|      6 | C6                | 47uF, 20%, 50V, Electrolytic capacitor                                       |          1 | PANASONIC EEE-TG1H470UP    |
-|      7 | C8, C11, C16, C17 | 150pF, 5%, 100V, X7R, Ceramic capacitor(0402)                                |          4 | TDK C1005C0G2A151J050BA    |
-|      8 | C9                | 0.1μF, 10%, 50V, X7R, Ceramic capacitor (0402)                               |          1 | TDK C1005X7R1H104K050BE    |
-|      9 | L1                | INDUCTOR, 5.6µH, 20%, 9.9A (6mm x 6mm)                                       |          1 | COILCRAFT XAL6060-562ME    |
-|     10 | R1                | RESISTOR, 3.32MΩ, 1% (0402)                                                  |          1 | Any                        |
-|     11 | R2                | RESISTOR, 1.30MΩ, 1% (0402)                                                  |          1 | Any                        |
-|     12 | R3, R8            | RESISTOR, 0Ω (0402)                                                          |          2 | Any                        |
-|     13 | R5                | RESISTOR, 51kΩ, 1% (0402)                                                    |          1 | Any                        |
-|     14 | R6                | RESISTOR, 10kΩ, 1% (0402)                                                    |          1 | Any                        |
-|     15 | U1                | HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER (TQFN20-EP 4mm x 4mm) |          1 | MAX17634AATP+              |
-|     16 | JU1, JU2          | 3-pin header                                                                 |          2 | SULLINS GRPB031VWVN-RC     |
-|     17 | -                 | Shunts                                                                       |          2 | SULLINS NPB02SVAN-RC       |
-|     18 | C12, C13          | OPEN: Capacitor (1206)                                                       |          0 |                            |
-|     19 | C14, C19          | OPEN: Capacitor (1210)                                                       |          0 |                            |
-|     20 | FB1               | OPEN: Ferrite Bead (0805)                                                    |          0 |                            |
-|     21 | L2                | OPEN: Inductor (5mm x 5mm)                                                   |          0 |                            |
-|     22 | C15               | OPEN: Capacitor (0402)                                                       |          0 |                            |
-|     23 | C18               | OPEN: Capacitor (0603)                                                       |          0 |                            |
-|     24 | R4, R7            | OPEN: Resistor (0402)                                                        |          0 |                            |
+| S.No | DESIGNATOR | DESCRIPTION | QUANTITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C1, C10 | 4.7µF, 10%, 50V, X7R,Ceramic capacitor (1206) | 2 | MURATA GRM31CR71H475KA12 |
+| 2 | C2 | 2.2µF, 10%, 10V, X7R, Ceramic capacitor (0603) | 1 | MURATA GRM188R71A225KE15 |
+| 3 | C3 | 5600pF, 2%, 50V, COG, Ceramic capacitor (0402) | 1 | MURATA GRM1555C1H562GE01 |
+| 4 | C4, C7 | 47µF, 20%, 10V, X7R,Ceramic capacitor (1210) | 2 | MURATA GRM32ER71A476ME15 |
+| 5 | C5 | 0.1µF, 10%, 16V, X7R,Ceramic capacitor (0402) | 1 | TAIYO YUDEN EMK105B7104KV |
+| 6 | C6 | 47uF, 20%, 50V, Electrolytic capacitor | 1 | PANASONIC EEE-TG1H470UP |
+| 7 | C8, C11, C16, C17 | 150pF, 5%, 100V, X7R, Ceramic capacitor(0402) | 4 | TDK C1005C0G2A151J050BA |
+| 8 | C9 | 0.1μF, 10%, 50V, X7R, Ceramic capacitor (0402) | 1 | TDK C1005X7R1H104K050BE |
+| 9 | L1 | INDUCTOR, 5.6µH, 20%, 9.9A (6mm x 6mm) | 1 | COILCRAFT XAL6060-562ME |
+| 10 | R1 | RESISTOR, 3.32MΩ, 1% (0402) | 1 | Any |
+| 11 | R2 | RESISTOR, 1.30MΩ, 1% (0402) | 1 | Any |
+| 12 | R3, R8 | RESISTOR, 0Ω (0402) | 2 | Any |
+| 13 | R5 | RESISTOR, 51kΩ, 1% (0402) | 1 | Any |
+| 14 | R6 | RESISTOR, 10kΩ, 1% (0402) | 1 | Any |
+| 15 | U1 | HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER (TQFN20-EP 4mm x 4mm) | 1 | MAX17634AATP+ |
+| 16 | JU1, JU2 | 3-pin header | 2 | SULLINS GRPB031VWVN-RC |
+| 17 | - | Shunts | 2 | SULLINS NPB02SVAN-RC |
+| 18 | C12, C13 | OPEN: Capacitor (1206) | 0 |  |
+| 19 | C14, C19 | OPEN: Capacitor (1210) | 0 |  |
+| 20 | FB1 | OPEN: Ferrite Bead (0805) | 0 |  |
+| 21 | L2 | OPEN: Inductor (5mm x 5mm) | 0 |  |
+| 22 | C15 | OPEN: Capacitor (0402) | 0 |  |
+| 23 | C18 | OPEN: Capacitor (0603) | 0 |  |
+| 24 | R4, R7 | OPEN: Resistor (0402) | 0 |  |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| JU1                    | 2                      |
-| JU2                    | 2-3                    |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1 | 2 |
+| JU2 | 2-3 |
 
 │
 
@@ -293,10 +293,10 @@ MAX17634A EV Kit-Bottom Silkcreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                 | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------|-----------------|
-|                 0 | 8/19            | Initial release             | -               |
-|                 1 | 9/19            | Updated title of data sheet | 1-11            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/19 | Initial release | - |
+| 1 | 9/19 | Updated title of data sheet | 1-11 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

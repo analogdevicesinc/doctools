@@ -95,19 +95,19 @@ The  EV  kit  provides  a RESET PCB  pad  to  monitor  the step-down converter o
 
 ## Table 1. Step-Down Converter Enable (EN/UVLO) Description (JU1)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | OUTPUT                                                  |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| Not installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 1-2              | Connected to GND                                           | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| Not installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 1-2 | Connected to GND | Disabled |
 
 *Default position.
 
 ## Table 2. MODE/SYNC Description (JU2)
 
-| SHUNT POSITION   | MODE/SYNC PIN    | MODE                  |
-|------------------|------------------|-----------------------|
-| 1-2              | Connected to GND | PWM Mode of operation |
-| Not installed*   | Unconnected      | PFM Mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MODE |
+| - | - | - |
+| 1-2 | Connected to GND | PWM Mode of operation |
+| Not installed* | Unconnected | PFM Mode of operation |
 
 *Default position.
 
@@ -259,43 +259,43 @@ Evaluates: MAX17671 5V Step-Down Converter and 3.3V Linear Regulator Output Volt
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE                |
-|-----------------|------------------------|
-| Coilcraft, Inc. | www.coilcraft.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
 | Murata Americas | www.murataamericas.com |
-| Panasonic Corp. | www.panasonic.com      |
+| Panasonic Corp. | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17671 when contact -ing these component suppliers.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
-| MAX17671FEVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX17671FEVKIT# | EVKIT |
 
 │
 
 ## MAX17671F EV Kit System Bill of Materials
 
-|   NO. | DESCRIPTION                                                       |   QUANTITY | DESIGNATOR   | PART NUMBER               |
-|-------|-------------------------------------------------------------------|------------|--------------|---------------------------|
-|     1 | 1μF, 10%, 100V, X7R,Ceramic capacitor (1206)                      |          1 | C1           | MURATA GRM31CR72A105KA01L |
-|     2 | 2.2μF, 10%, 10V, X7R,Ceramic capacitor (0603)                     |          1 | C2           | MURATA GRM188R71A225KE15  |
-|     3 | 10μF, 10%, 25V, X7R,Ceramic capacitor (0805)                      |          1 | C4           | MURATA GRM21BZ71E106KE15  |
-|     4 | 22μF, 20%, 100V, Electrolytic capacitor                           |          1 | C5           | PANASONIC EEE-TG2A220UP   |
-|     5 | 2-pin header (36-pin header 0.1' centers)                         |          2 | JU1, JU2     | SULLINS PEC02SAAN         |
-|     6 | INDUCTOR, 220μH, 0.64A                                            |          1 | L1           | COILCRAFT LPS6235-224ML   |
-|     7 | 3.32MΩ, ±1%, 1/10W, resistor (0402)                               |          1 | R1           | Any                       |
-|     8 | 787kΩ, ±1%, 1/10W, resistor (0402)                                |          1 | R2           | Any                       |
-|     9 | 0Ω, ±5%, 1/16W, resistor (0402)                                   |          2 | R3, R7       | Any                       |
-|    10 | 274kΩ, ±1%, 1/10W, resistor (0402)                                |          1 | R5           | Any                       |
-|    11 | 100kΩ, ±1%, 1/16W, resistor (0402)                                |          1 | R6           | Any                       |
-|    12 | Integrated Step-down Converter with a Linear Regulator, MAX17671F |          1 | U1           | MAXIM MAX17671FATB+       |
+| NO. | DESCRIPTION | QUANTITY | DESIGNATOR | PART NUMBER |
+| - | - | - | - | - |
+| 1 | 1μF, 10%, 100V, X7R,Ceramic capacitor (1206) | 1 | C1 | MURATA GRM31CR72A105KA01L |
+| 2 | 2.2μF, 10%, 10V, X7R,Ceramic capacitor (0603) | 1 | C2 | MURATA GRM188R71A225KE15 |
+| 3 | 10μF, 10%, 25V, X7R,Ceramic capacitor (0805) | 1 | C4 | MURATA GRM21BZ71E106KE15 |
+| 4 | 22μF, 20%, 100V, Electrolytic capacitor | 1 | C5 | PANASONIC EEE-TG2A220UP |
+| 5 | 2-pin header (36-pin header 0.1' centers) | 2 | JU1, JU2 | SULLINS PEC02SAAN |
+| 6 | INDUCTOR, 220μH, 0.64A | 1 | L1 | COILCRAFT LPS6235-224ML |
+| 7 | 3.32MΩ, ±1%, 1/10W, resistor (0402) | 1 | R1 | Any |
+| 8 | 787kΩ, ±1%, 1/10W, resistor (0402) | 1 | R2 | Any |
+| 9 | 0Ω, ±5%, 1/16W, resistor (0402) | 2 | R3, R7 | Any |
+| 10 | 274kΩ, ±1%, 1/10W, resistor (0402) | 1 | R5 | Any |
+| 11 | 100kΩ, ±1%, 1/16W, resistor (0402) | 1 | R6 | Any |
+| 12 | Integrated Step-down Converter with a Linear Regulator, MAX17671F | 1 | U1 | MAXIM MAX17671FATB+ |
 
-| Jumper Table   | Jumper Table   |
-|----------------|----------------|
-| Jumper         | Shunt Position |
-| JU1, JU2       | Open           |
+| Jumper Table | Jumper Table |
+| - | - |
+| Jumper | Shunt Position |
+| JU1, JU2 | Open |
 
 ## Evaluates: MAX17671 5V Step-Down Converter and 3.3V Linear Regulator Output Voltage Application
 
@@ -349,10 +349,10 @@ MAX17671F EV Kit-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                          | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------|-----------------|
-|                 0 | 7/18            | Initial release                      | -               |
-|               0.1 |                 | Corrected missing overbar on RESET . | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/18 | Initial release | - |
+| 0.1 |  | Corrected missing overbar on RESET . | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

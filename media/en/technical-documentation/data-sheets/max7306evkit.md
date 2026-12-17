@@ -19,20 +19,20 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX7306 EV System
 
-| PART          |   QTY | DESCRIPTION            |
-|---------------|-------|------------------------|
-| MAX7306EVKIT+ |     1 | MAX7306 EV kit         |
-| CMAXQUSB+     |     1 | Serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX7306EVKIT+ | 1 | MAX7306 EV kit |
+| CMAXQUSB+ | 1 | Serial-interface board |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 1µF ±15%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C105M   |
-| C2            |     1 | 10µF ±15%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106M  |
-| C3            |     1 | 0.1µF ±15%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
-| C4            |     0 | Not installed, capacitor (0603)                                 |
-| D1            |     1 | White LED (PLCC-2) OPTEK OVS9WBCR9                              |
-| D2            |     1 | RGB LED (2.7mm x 2.4mm x 0.95mm) OPTEK OVSTRGBAC6               |
-| J1            |     1 | 2 x 10 right-angle female receptacle                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±15%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C105M |
+| C2 | 1 | 10µF ±15%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106M |
+| C3 | 1 | 0.1µF ±15%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
+| C4 | 0 | Not installed, capacitor (0603) |
+| D1 | 1 | White LED (PLCC-2) OPTEK OVS9WBCR9 |
+| D2 | 1 | RGB LED (2.7mm x 2.4mm x 0.95mm) OPTEK OVSTRGBAC6 |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -49,41 +49,41 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART              | TYPE                          | INTERFACE                        |
-|-------------------|-------------------------------|----------------------------------|
-| EV kit            | User-supplied I 2 C interface | MAX7306EVKIT +                   |
-| MAX7306EVCMAXQU + | EV system                     | CMAXQUSB serial- interface board |
+| PART | TYPE | INTERFACE |
+| - | - | - |
+| EV kit | User-supplied I 2 C interface | MAX7306EVKIT + |
+| MAX7306EVCMAXQU + | EV system | CMAXQUSB serial- interface board |
 
 Note: The MAX7306 EV kit software is designed for use with the complete EV system. The EV system includes both the Maxim CMAXQUSB board and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim CMAXQUSB board.
 
 ## MAX7306 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| JU1, JU2, JU5 |     3 | 3-pin headers                                   |
-| JU3, JU4      |     2 | 2-pin headers                                   |
-| JU6           |     1 | 5-pin header                                    |
-| R1            |     1 | 10k Ω ±5% resistor (0603)                       |
-| R2            |     1 | 150 Ω ±5% resistor (0603)                       |
-| R3            |     1 | 160 Ω ±5% resistor (0603)                       |
-| R4            |     1 | 270 Ω ±5% resistor (0603)                       |
-| R5            |     1 | 68 Ω ±5% resistor (0603)                        |
-| R6            |     1 | 100k Ω ±5% resistor (0603)                      |
-| R7            |     1 | 0 Ω ±5% resistor (0603)                         |
-| R8, R9, R10   |     0 | Not installed, resistors (0603)                 |
-| R11           |     1 | 2k Ω ±5% resistor (0603)                        |
-| S1, S2        |     2 | Pushbutton switches                             |
-| U1            |     1 | MAX7306AUB+ (10-pin µMAX ® with exposed paddle) |
-| -             |     1 | PCB: MAX7306 Evaluation Kit+                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU5 | 3 | 3-pin headers |
+| JU3, JU4 | 2 | 2-pin headers |
+| JU6 | 1 | 5-pin header |
+| R1 | 1 | 10k Ω ±5% resistor (0603) |
+| R2 | 1 | 150 Ω ±5% resistor (0603) |
+| R3 | 1 | 160 Ω ±5% resistor (0603) |
+| R4 | 1 | 270 Ω ±5% resistor (0603) |
+| R5 | 1 | 68 Ω ±5% resistor (0603) |
+| R6 | 1 | 100k Ω ±5% resistor (0603) |
+| R7 | 1 | 0 Ω ±5% resistor (0603) |
+| R8, R9, R10 | 0 | Not installed, resistors (0603) |
+| R11 | 1 | 2k Ω ±5% resistor (0603) |
+| S1, S2 | 2 | Pushbutton switches |
+| U1 | 1 | MAX7306AUB+ (10-pin µMAX ® with exposed paddle) |
+| - | 1 | PCB: MAX7306 Evaluation Kit+ |
 
 ## MAX7306 Evaluation Kit/Evaluation System
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | WEBSITE               |
-|--------------------|--------------|-----------------------|
-| OPTEK Technologies | 800-341-4747 | www.optekinc.com      |
-| TDK Corp.          | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| OPTEK Technologies | 800-341-4747 | www.optekinc.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -91,13 +91,13 @@ Indicate that you are using the MAX7306 when contacting these component supplier
 
 ## MAX7306 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX7306.EXE             | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX7306.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -197,12 +197,12 @@ The pulldown menu inside I2C Address group box autodetects the MAX7306's I 2 C s
 
 ## Table 1. I 2 C Address Configuration
 
-| JUMPER   | SHUNT POSITION   | I 2 C ADDRESS   |
-|----------|------------------|-----------------|
-| JU6      | 1-2              | 1001101x (0x9A) |
-| JU6      | 1-3*             | 1001100x (0x98) |
-| JU6      | 1-4              | 1001110x (0x9C) |
-| JU6      | 1-5              | 1001111x (0x9E) |
+| JUMPER | SHUNT POSITION | I 2 C ADDRESS |
+| - | - | - |
+| JU6 | 1-2 | 1001101x (0x9A) |
+| JU6 | 1-3* | 1001100x (0x98) |
+| JU6 | 1-4 | 1001110x (0x9C) |
+| JU6 | 1-5 | 1001111x (0x9E) |
 
 ## Interrupt Status Group Box
 
@@ -230,10 +230,10 @@ The power supply for all LEDs must be powered by a user-supplied 1.4V to 5.5V po
 
 ## Table 3. VDD Selection Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                    |
-|----------|------------------|------------------------------------------------|
-| JU1      | 1-2              | User-supplied 1.62V to 3.6V power supply (VCC) |
-| JU1      | 2-3*             | Powered by CMAXQUSB                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | User-supplied 1.62V to 3.6V power supply (VCC) |
+| JU1 | 2-3* | Powered by CMAXQUSB |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -249,18 +249,18 @@ Jumpers JU2-JU5 are used to configure the MAX7306 I/O ports. Table 2 shows the d
 
 ## Table 2. Jumpers JU2-JU5 Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU2      | 1-2*             | P1 drives the white LED (D1).                |
-| JU2      | 2-3              | P1 function as INT .                         |
-| JU2      | Open             | Use P1/INT pad to evaluate P1/ INT pin.      |
-| JU3      | 1-2*             | P2 drives the red LED of D2.                 |
-| JU3      | Open             | Use P2/OSCIN pad to evaluate P2/OSCIN pin.   |
-| JU4      | 1-2*             | P3 drives the green LED of D2.               |
-| JU4      | Open             | Use P3/OSCOUT pad to evaluate P3/OSCOUT pin. |
-| JU5      | 1-2*             | P4 drives the blue LED of D2.                |
-| JU5      | 2-3              | Use P4 as an input.                          |
-| JU5      | Open             | Use P4 pad to evaluate P4 pin.               |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | P1 drives the white LED (D1). |
+| JU2 | 2-3 | P1 function as INT . |
+| JU2 | Open | Use P1/INT pad to evaluate P1/ INT pin. |
+| JU3 | 1-2* | P2 drives the red LED of D2. |
+| JU3 | Open | Use P2/OSCIN pad to evaluate P2/OSCIN pin. |
+| JU4 | 1-2* | P3 drives the green LED of D2. |
+| JU4 | Open | Use P3/OSCOUT pad to evaluate P3/OSCOUT pin. |
+| JU5 | 1-2* | P4 drives the blue LED of D2. |
+| JU5 | 2-3 | Use P4 as an input. |
+| JU5 | Open | Use P4 pad to evaluate P4 pin. |
 
 ## MAX7306 Evaluation Kit/Evaluation System
 

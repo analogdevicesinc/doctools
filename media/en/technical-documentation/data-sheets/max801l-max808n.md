@@ -49,27 +49,27 @@ MaxCap is a trademark of The Carborundum Corp. SuperCap is a trademark of Baknor
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART*       | TEMP RANGE      | PIN-PACKAGE   |
-|-------------|-----------------|---------------|
-| MAX801 _CPA | 0°C to +70°C    | 8 Plastic DIP |
-| MAX801_CSA  | 0°C to +70°C    | 8 SO          |
-| MAX801_EPA  | -40°C to +85°C  | 8 Plastic DIP |
-| MAX801_ESA  | -40°C to +85°C  | 8 SO          |
-| MAX801_MJA  | -55°C to +125°C | 8 CERDIP**    |
-| MAX808 _CPA | 0°C to +70°C    | 8 Plastic DIP |
-| MAX808_CSA  | 0°C to +70°C    | 8 SO          |
-| MAX808_EPA  | -40°C to +85°C  | 8 Plastic DIP |
-| MAX808_ESA  | -40°C to +85°C  | 8 SO          |
-| MAX808_MJA  | -55°C to +125°C | 8 CERDIP**    |
+| PART* | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX801 _CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX801_CSA | 0°C to +70°C | 8 SO |
+| MAX801_EPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX801_ESA | -40°C to +85°C | 8 SO |
+| MAX801_MJA | -55°C to +125°C | 8 CERDIP** |
+| MAX808 _CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX808_CSA | 0°C to +70°C | 8 SO |
+| MAX808_EPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX808_ESA | -40°C to +85°C | 8 SO |
+| MAX808_MJA | -55°C to +125°C | 8 CERDIP** |
 
 Devices in PDIP, SO and µMAX packages are available in both leaded and lead-free packaging. Specify lead free by adding the + symbol at the end of the part number when ordering. Lead free not available for CERDIP package.
 
-| SUFFIX   | RESET THRESHOLD (V)   | RESET THRESHOLD (V)   | RESET THRESHOLD (V)   |
-|----------|-----------------------|-----------------------|-----------------------|
-| SUFFIX   | MIN                   | TYP                   | MAX                   |
-| L        | 4.60                  | 4.675                 | 4.75                  |
-| N        | 4.50                  | 4.575                 | 4.65                  |
-| M        | 4.35                  | 4.425                 | 4.50                  |
+| SUFFIX | RESET THRESHOLD (V) | RESET THRESHOLD (V) | RESET THRESHOLD (V) |
+| - | - | - | - |
+| SUFFIX | MIN | TYP | MAX |
+| L | 4.60 | 4.675 | 4.75 |
+| N | 4.50 | 4.575 | 4.65 |
+| M | 4.35 | 4.425 | 4.50 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -113,32 +113,32 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = 4.6V to 5.5V for the MAX80\_L, VCC = 4.5V to 5.5V for the MAX80\_N, VCC = 4.35V to 5.5V for the MAX80\_M; VBATT = 2.8V; TA = TMIN to TMAX. Typical values are at VCC = 5V and TA = +25°C, unless otherwise noted.)
 
-| PARAMETER                                                         | SYMBOL   | CONDITIONS                              | CONDITIONS                              | CONDITIONS                              | MIN           | TYP           | MAX           | UNITS   |
-|-------------------------------------------------------------------|----------|-----------------------------------------|-----------------------------------------|-----------------------------------------|---------------|---------------|---------------|---------|
-| Operating Voltage Range V CC , BATT (Note 1)                      |          |                                         |                                         |                                         | 0             | X             | 5.5           | V       |
-| V OUT in Normal Operating Mode                                    |          | V CC = 4.5V                             | I OUT =25mA                             | I OUT =25mA                             |               | V CC - 0.02   |               | V       |
-| V OUT in Normal Operating Mode                                    |          | V CC = 4.5V                             | I OUT =250mA,MAX80_C/E                  | I OUT =250mA,MAX80_C/E                  | V CC - 0.38   | V CC - 0.25   |               | V       |
-| V OUT in Normal Operating Mode                                    |          | V CC = 4.5V                             | I OUT =250mA, MAX80_M                   | I OUT =250mA, MAX80_M                   | V CC - 0.45   |               |               | V       |
-| V OUT in Normal Operating Mode                                    |          | V CC = 3V, V BATT = 2.8V, I OUT = 100mA | V CC = 3V, V BATT = 2.8V, I OUT = 100mA | V CC = 3V, V BATT = 2.8V, I OUT = 100mA | V CC - 0.25   | V CC - 0.12   |               | V       |
-| V CC to OUT On-Resistance                                         |          | V CC =4.5V, I OUT =250mA                | MAX80_C/E                               | MAX80_C/E                               |               | 1.0           | 1.5           | Ω       |
-| V CC to OUT On-Resistance                                         |          | V CC =4.5V, I OUT =250mA                | MAX80_M                                 | MAX80_M                                 |               |               | 1.8           | Ω       |
-| V CC to OUT On-Resistance                                         |          | V CC = 3V, I OUT = 100mA                | V CC = 3V, I OUT = 100mA                | V CC = 3V, I OUT = 100mA                |               | 1.2           | 2.5           | Ω       |
-| V OUT in Battery-Backup Mode                                      |          | V CC = 0V                               | V BATT = 4.5V, I OUT = 20mA             | V BATT = 4.5V, I OUT = 20mA             |               | V BATT - 0.16 |               | V       |
-| V OUT in Battery-Backup Mode                                      |          | V CC = 0V                               | V BATT = 2.8V, I OUT = 10mA             | V BATT = 2.8V, I OUT = 10mA             | V BATT - 0.25 | V BATT - 0.12 |               | V       |
-| V OUT in Battery-Backup Mode                                      |          | V CC = 0V                               | V BATT = 2.0V, I OUT = 5mA              | V BATT = 2.0V, I OUT = 5mA              | V BATT - 0.20 | V BATT - 0.08 |               | V       |
-| BATT to OUT On-Resistance                                         |          | V CC = 0V                               | V BATT = 4.5V, I OUT = 20mA             | V BATT = 4.5V, I OUT = 20mA             |               | 8             |               | Ω       |
-| BATT to OUT On-Resistance                                         |          | V CC = 0V                               | V BATT = 2.8V, I OUT = 10mA             | V BATT = 2.8V, I OUT = 10mA             |               | 12            | 25            | Ω       |
-| BATT to OUT On-Resistance                                         |          | V CC = 0V                               | V BATT = 2.0V, I OUT = 5mA              | V BATT = 2.0V, I OUT = 5mA              |               | 16            | 40            | Ω       |
-| Supply Current in Normal Operating Mode (excludes I OUT )         |          | MAX801                                  | MAX801                                  | MAX801                                  |               | 68            | 110           | µA      |
-| Supply Current in Normal Operating Mode (excludes I OUT )         |          | MAX808                                  | MAX808                                  | MAX808                                  |               | 48            | 90            | µA      |
-| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |          | V CC = 0V, V BATT = 2.8V                | T A = +25°C                             | T A = +25°C                             |               | 0.4           | 1             | µA      |
-| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |          | V CC = 0V, V BATT = 2.8V                | T A = T MIN to T MAX                    | MAX80_C/E                               |               |               | 5             | µA      |
-| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |          | V CC = 0V, V BATT = 2.8V                | T A = T MIN to T MAX                    | MAX80_M                                 |               |               | 50            | µA      |
-| BATT Standby Current (Note 3)                                     |          | V BATT + 0.2V ≤ V CC                    | T A = +25°C                             | T A = +25°C                             | -0.1          |               | 0.1           | µA      |
-| BATT Standby Current (Note 3)                                     |          | V BATT + 0.2V ≤ V CC                    | T A = T MIN to T MAX                    | T A = T MIN to T MAX                    | -1.0          |               | 1.0           | µA      |
-| Battery-Switchover Threshold                                      |          | V BATT = 2.8V                           | Power-up                                | Power-up                                | V BATT + 0.05 | V BATT + 0.05 | V BATT + 0.05 | V       |
-| Battery-Switchover Threshold                                      |          | V BATT = 2.8V                           | Power-down                              | Power-down                              | V BATT        | V BATT        | V BATT        | V       |
-| Hysteresis                                                        |          | Battery-Switchover                      | Battery-Switchover                      | Battery-Switchover                      | 50            | 50            | 50            | mV      |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - | - |
+| Operating Voltage Range V CC , BATT (Note 1) |  |  |  |  | 0 | X | 5.5 | V |
+| V OUT in Normal Operating Mode |  | V CC = 4.5V | I OUT =25mA | I OUT =25mA |  | V CC - 0.02 |  | V |
+| V OUT in Normal Operating Mode |  | V CC = 4.5V | I OUT =250mA,MAX80_C/E | I OUT =250mA,MAX80_C/E | V CC - 0.38 | V CC - 0.25 |  | V |
+| V OUT in Normal Operating Mode |  | V CC = 4.5V | I OUT =250mA, MAX80_M | I OUT =250mA, MAX80_M | V CC - 0.45 |  |  | V |
+| V OUT in Normal Operating Mode |  | V CC = 3V, V BATT = 2.8V, I OUT = 100mA | V CC = 3V, V BATT = 2.8V, I OUT = 100mA | V CC = 3V, V BATT = 2.8V, I OUT = 100mA | V CC - 0.25 | V CC - 0.12 |  | V |
+| V CC to OUT On-Resistance |  | V CC =4.5V, I OUT =250mA | MAX80_C/E | MAX80_C/E |  | 1.0 | 1.5 | Ω |
+| V CC to OUT On-Resistance |  | V CC =4.5V, I OUT =250mA | MAX80_M | MAX80_M |  |  | 1.8 | Ω |
+| V CC to OUT On-Resistance |  | V CC = 3V, I OUT = 100mA | V CC = 3V, I OUT = 100mA | V CC = 3V, I OUT = 100mA |  | 1.2 | 2.5 | Ω |
+| V OUT in Battery-Backup Mode |  | V CC = 0V | V BATT = 4.5V, I OUT = 20mA | V BATT = 4.5V, I OUT = 20mA |  | V BATT - 0.16 |  | V |
+| V OUT in Battery-Backup Mode |  | V CC = 0V | V BATT = 2.8V, I OUT = 10mA | V BATT = 2.8V, I OUT = 10mA | V BATT - 0.25 | V BATT - 0.12 |  | V |
+| V OUT in Battery-Backup Mode |  | V CC = 0V | V BATT = 2.0V, I OUT = 5mA | V BATT = 2.0V, I OUT = 5mA | V BATT - 0.20 | V BATT - 0.08 |  | V |
+| BATT to OUT On-Resistance |  | V CC = 0V | V BATT = 4.5V, I OUT = 20mA | V BATT = 4.5V, I OUT = 20mA |  | 8 |  | Ω |
+| BATT to OUT On-Resistance |  | V CC = 0V | V BATT = 2.8V, I OUT = 10mA | V BATT = 2.8V, I OUT = 10mA |  | 12 | 25 | Ω |
+| BATT to OUT On-Resistance |  | V CC = 0V | V BATT = 2.0V, I OUT = 5mA | V BATT = 2.0V, I OUT = 5mA |  | 16 | 40 | Ω |
+| Supply Current in Normal Operating Mode (excludes I OUT ) |  | MAX801 | MAX801 | MAX801 |  | 68 | 110 | µA |
+| Supply Current in Normal Operating Mode (excludes I OUT ) |  | MAX808 | MAX808 | MAX808 |  | 48 | 90 | µA |
+| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |  | V CC = 0V, V BATT = 2.8V | T A = +25°C | T A = +25°C |  | 0.4 | 1 | µA |
+| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |  | V CC = 0V, V BATT = 2.8V | T A = T MIN to T MAX | MAX80_C/E |  |  | 5 | µA |
+| Supply Current in Battery- Backup Mode (excludes I OUT ) (Note 2) |  | V CC = 0V, V BATT = 2.8V | T A = T MIN to T MAX | MAX80_M |  |  | 50 | µA |
+| BATT Standby Current (Note 3) |  | V BATT + 0.2V ≤ V CC | T A = +25°C | T A = +25°C | -0.1 |  | 0.1 | µA |
+| BATT Standby Current (Note 3) |  | V BATT + 0.2V ≤ V CC | T A = T MIN to T MAX | T A = T MIN to T MAX | -1.0 |  | 1.0 | µA |
+| Battery-Switchover Threshold |  | V BATT = 2.8V | Power-up | Power-up | V BATT + 0.05 | V BATT + 0.05 | V BATT + 0.05 | V |
+| Battery-Switchover Threshold |  | V BATT = 2.8V | Power-down | Power-down | V BATT | V BATT | V BATT | V |
+| Hysteresis |  | Battery-Switchover | Battery-Switchover | Battery-Switchover | 50 | 50 | 50 | mV |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -174,41 +174,41 @@ Lead Temperature (soldering, 10sec) .............................+300°C
 
 (VCC = 4.6V to 5.5V for the MAX80\_L, VCC = 4.5V to 5.5V for the MAX80\_N, VCC = 4.35V to 5.5V for the MAX80\_M; VBATT = 2.8V; TA = TMIN to TMAX. Typical values are at VCC = 5V and TA = +25°C, unless otherwise noted.)
 
-| PARAMETER                          | SYMBOL                     |                               | CONDITIONS                   | MIN                     | TYP                     | MAX                     | UNITS                   |
-|------------------------------------|----------------------------|-------------------------------|------------------------------|-------------------------|-------------------------|-------------------------|-------------------------|
-| RESET AND LOW-LINE                 | RESET AND LOW-LINE         | RESET AND LOW-LINE            | RESET AND LOW-LINE           | RESET AND LOW-LINE      | RESET AND LOW-LINE      | RESET AND LOW-LINE      | RESET AND LOW-LINE      |
-| Reset Threshold                    | V RST                      | V CC rising and falling       | MAX80_L                      | 4.600                   | 4.675                   | 4.750                   | V                       |
-|                                    |                            | V CC rising and falling       | MAX80_N                      | 4.500                   | 4.575                   | 4.650                   | V                       |
-|                                    |                            |                               | MAX80_M                      | 4.350                   | 4.425                   | 4.500                   | V                       |
-| Reset-Threshold Hysteresis         | Reset-Threshold Hysteresis | Reset-Threshold Hysteresis    | Reset-Threshold Hysteresis   |                         | 13                      |                         | mV                      |
-| LOWLINE to RESET Threshold Voltage | V LR                       | V CC falling                  |                              | 30                      | 52                      | 70                      | mV                      |
-| LOWLINE Threshold, V CC Rising     | V LL                       | MAX80_L                       |                              |                         | 4.73                    | 4.81                    | V                       |
-|                                    | V LL                       | MAX80_N                       |                              |                         | 4.63                    | 4.71                    | V                       |
-|                                    | V LL                       | MAX80_M                       |                              |                         | 4.48                    | 4.56                    | V                       |
-| V CC to RESET Delay                | t RD                       | V CC falling at               | 1mV/µs                       |                         | 17                      |                         | µs                      |
-| V CC to LOWLINE Delay              | t LL                       | V CC falling at               | 1mV/µs                       |                         | 17                      |                         | µs                      |
-| RESET Active Timeout Period        | t RP                       | V CC rising                   |                              | 140                     | 200                     | 280                     | ms                      |
-| RESET Output Voltage               |                            | I SINK = 50µA, V = 0V,        | V CC = 1.0V, MAX80_C         |                         |                         | 0.3                     | V                       |
-| RESET Output Voltage               |                            | BATT V CC falling             | V CC = 1.2V, MAX80_E/M       |                         |                         | 0.3                     | V                       |
-| RESET Output Voltage               |                            | I SINK = 3.2mA, V CC          | = 4.25V                      |                         | 0.1                     | 0.4                     | V                       |
-| RESET Output Voltage               |                            | I SOURCE =                    | 0.1mA                        | V CC - 1.5              | V CC - 0.1              |                         | V                       |
-| RESET Output                       | I SC                       | Output sink current, V CC =   | 4.25V                        |                         | 40                      |                         | mA                      |
-| Short-Circuit Current              | I SC                       | Output source                 | current                      |                         | 1.6                     |                         |                         |
-| RESET Output Voltage               | I SC                       | I SINK = 3.2mA                |                              |                         |                         | 0.4                     | V                       |
-| (MAX801)                           |                            | I SOURCE = 5mA, V CC =        | 4.25V                        | V CC - 1.5              |                         |                         |                         |
-| RESET Output Short-                | I SC                       | Output sink                   | current                      |                         | 55                      |                         | mA                      |
-| Circuit Current (MAX801)           | I SC                       | Output source current, V =    | CC 4.25V                     |                         | 15                      | 0.4                     |                         |
-| LOWLINE                            | I SC                       | I SINK = 3.2mA, V CC =        | 4.25V                        |                         |                         |                         |                         |
-| Output Voltage                     |                            | I SOURCE = 5mA, V CC =        | 4.25V                        | V CC - 1.5              |                         |                         | V                       |
-| LOWLINE Output                     |                            | Output sink current, V CC =   | 4.25V                        |                         | 40                      |                         | mA                      |
-| Short-Circuit Current              | I SC                       | Output source                 | current                      |                         | 20                      |                         |                         |
-| WATCHDOG TIMER (MAX801)            | WATCHDOG TIMER (MAX801)    | WATCHDOG TIMER (MAX801)       | WATCHDOG TIMER (MAX801)      | WATCHDOG TIMER (MAX801) | WATCHDOG TIMER (MAX801) | WATCHDOG TIMER (MAX801) | WATCHDOG TIMER (MAX801) |
-| Watchdog Timeout Period            | tWD                        |                               |                              | 1.12                    | 1.6                     | 2.24                    | sec                     |
-| Minimum Watchdog Input Pulse Width |                            | V IL = 0.8V, V IH = 0.75V x V | CC                           | 100                     |                         |                         | ns                      |
-| WDI Threshold Voltage (Note 4)     | V IH                       |                               |                              | 0.75 x V CC             |                         |                         | V                       |
-| WDI Threshold Voltage (Note 4)     | V IL                       |                               |                              |                         |                         | 0.8                     | V                       |
-| WDI Input Current                  |                            | RESET deasserted, WDI = 0V    | RESET deasserted, WDI = 0V   | -50                     | -10                     |                         | µA                      |
-|                                    |                            | RESET deasserted, WDI = V CC  | RESET deasserted, WDI = V CC |                         | 16                      | 50                      |                         |
+| PARAMETER | SYMBOL |  | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| RESET AND LOW-LINE | RESET AND LOW-LINE | RESET AND LOW-LINE | RESET AND LOW-LINE | RESET AND LOW-LINE | RESET AND LOW-LINE | RESET AND LOW-LINE | RESET AND LOW-LINE |
+| Reset Threshold | V RST | V CC rising and falling | MAX80_L | 4.600 | 4.675 | 4.750 | V |
+|  |  | V CC rising and falling | MAX80_N | 4.500 | 4.575 | 4.650 | V |
+|  |  |  | MAX80_M | 4.350 | 4.425 | 4.500 | V |
+| Reset-Threshold Hysteresis | Reset-Threshold Hysteresis | Reset-Threshold Hysteresis | Reset-Threshold Hysteresis |  | 13 |  | mV |
+| LOWLINE to RESET Threshold Voltage | V LR | V CC falling |  | 30 | 52 | 70 | mV |
+| LOWLINE Threshold, V CC Rising | V LL | MAX80_L |  |  | 4.73 | 4.81 | V |
+|  | V LL | MAX80_N |  |  | 4.63 | 4.71 | V |
+|  | V LL | MAX80_M |  |  | 4.48 | 4.56 | V |
+| V CC to RESET Delay | t RD | V CC falling at | 1mV/µs |  | 17 |  | µs |
+| V CC to LOWLINE Delay | t LL | V CC falling at | 1mV/µs |  | 17 |  | µs |
+| RESET Active Timeout Period | t RP | V CC rising |  | 140 | 200 | 280 | ms |
+| RESET Output Voltage |  | I SINK = 50µA, V = 0V, | V CC = 1.0V, MAX80_C |  |  | 0.3 | V |
+| RESET Output Voltage |  | BATT V CC falling | V CC = 1.2V, MAX80_E/M |  |  | 0.3 | V |
+| RESET Output Voltage |  | I SINK = 3.2mA, V CC | = 4.25V |  | 0.1 | 0.4 | V |
+| RESET Output Voltage |  | I SOURCE = | 0.1mA | V CC - 1.5 | V CC - 0.1 |  | V |
+| RESET Output | I SC | Output sink current, V CC = | 4.25V |  | 40 |  | mA |
+| Short-Circuit Current | I SC | Output source | current |  | 1.6 |  |  |
+| RESET Output Voltage | I SC | I SINK = 3.2mA |  |  |  | 0.4 | V |
+| (MAX801) |  | I SOURCE = 5mA, V CC = | 4.25V | V CC - 1.5 |  |  |  |
+| RESET Output Short- | I SC | Output sink | current |  | 55 |  | mA |
+| Circuit Current (MAX801) | I SC | Output source current, V = | CC 4.25V |  | 15 | 0.4 |  |
+| LOWLINE | I SC | I SINK = 3.2mA, V CC = | 4.25V |  |  |  |  |
+| Output Voltage |  | I SOURCE = 5mA, V CC = | 4.25V | V CC - 1.5 |  |  | V |
+| LOWLINE Output |  | Output sink current, V CC = | 4.25V |  | 40 |  | mA |
+| Short-Circuit Current | I SC | Output source | current |  | 20 |  |  |
+| WATCHDOG TIMER (MAX801) | WATCHDOG TIMER (MAX801) | WATCHDOG TIMER (MAX801) | WATCHDOG TIMER (MAX801) | WATCHDOG TIMER (MAX801) | WATCHDOG TIMER (MAX801) | WATCHDOG TIMER (MAX801) | WATCHDOG TIMER (MAX801) |
+| Watchdog Timeout Period | tWD |  |  | 1.12 | 1.6 | 2.24 | sec |
+| Minimum Watchdog Input Pulse Width |  | V IL = 0.8V, V IH = 0.75V x V | CC | 100 |  |  | ns |
+| WDI Threshold Voltage (Note 4) | V IH |  |  | 0.75 x V CC |  |  | V |
+| WDI Threshold Voltage (Note 4) | V IL |  |  |  |  | 0.8 | V |
+| WDI Input Current |  | RESET deasserted, WDI = 0V | RESET deasserted, WDI = 0V | -50 | -10 |  | µA |
+|  |  | RESET deasserted, WDI = V CC | RESET deasserted, WDI = V CC |  | 16 | 50 |  |
 
 <!-- image -->
 
@@ -220,16 +220,16 @@ Lead Temperature (soldering, 10sec) .............................+300°C
 
 (VCC = 4.6V to 5.5V for the MAX80\_L, VCC = 4.5V to 5.5V for the MAX80\_N, VCC = 4.35V to 5.5V for the MAX80\_M; VBATT = 2.8V; TA = TMIN to TMAX. Typical values are at VCC = 5V and TA = +25°C, unless otherwise noted.)
 
-| PARAMETER                                    | SYMBOL                      | CONDITIONS                                            | MIN                         | TYP                         | MAX                         | UNITS                       |
-|----------------------------------------------|-----------------------------|-------------------------------------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|
-| CHIP-ENABLE GATING (MAX808)                  | CHIP-ENABLE GATING (MAX808) | CHIP-ENABLE GATING (MAX808)                           | CHIP-ENABLE GATING (MAX808) | CHIP-ENABLE GATING (MAX808) | CHIP-ENABLE GATING (MAX808) | CHIP-ENABLE GATING (MAX808) |
-| CE IN Leakage Current                        |                             | V CC = 4.25V                                          |                             | ±0.00002                    | ±1                          | µA                          |
-| CE IN to CE OUT Resistance (Note 5)          |                             | Enabled mode, V CC = V RST (max)                      |                             | 75                          | 150                         | Ω                           |
-| CE OUT Short-Circuit Current ( RESET Active) |                             | V CC = 4.25V, CE OUT = 0V                             |                             | 15                          |                             | mA                          |
-| CE IN to CE OUT Propagation Delay (Note 6)   |                             | V CC = 5V, CLOAD = 50pF, 50 Ω source-impedance driver |                             | 3                           | 8                           | ns                          |
-| CE OUT Output Voltage High ( RESET Active)   |                             | V CC = 4.25V, I OUT = 2mA                             | 3.5                         |                             |                             | V                           |
-| CE OUT Output Voltage High ( RESET Active)   |                             | V CC = 0V, I OUT = 10µA                               | V BATT - 0.1                | V BATT                      |                             | V                           |
-| RESET to CE OUT Delay (Note 7)               |                             | V CC falling, CE IN = 0V                              |                             | 18                          |                             | µs                          |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| CHIP-ENABLE GATING (MAX808) | CHIP-ENABLE GATING (MAX808) | CHIP-ENABLE GATING (MAX808) | CHIP-ENABLE GATING (MAX808) | CHIP-ENABLE GATING (MAX808) | CHIP-ENABLE GATING (MAX808) | CHIP-ENABLE GATING (MAX808) |
+| CE IN Leakage Current |  | V CC = 4.25V |  | ±0.00002 | ±1 | µA |
+| CE IN to CE OUT Resistance (Note 5) |  | Enabled mode, V CC = V RST (max) |  | 75 | 150 | Ω |
+| CE OUT Short-Circuit Current ( RESET Active) |  | V CC = 4.25V, CE OUT = 0V |  | 15 |  | mA |
+| CE IN to CE OUT Propagation Delay (Note 6) |  | V CC = 5V, CLOAD = 50pF, 50 Ω source-impedance driver |  | 3 | 8 | ns |
+| CE OUT Output Voltage High ( RESET Active) |  | V CC = 4.25V, I OUT = 2mA | 3.5 |  |  | V |
+| CE OUT Output Voltage High ( RESET Active) |  | V CC = 0V, I OUT = 10µA | V BATT - 0.1 | V BATT |  | V |
+| RESET to CE OUT Delay (Note 7) |  | V CC falling, CE IN = 0V |  | 18 |  | µs |
 
 - Note 1: Either VCC or VBATT can go to 0V if the other is greater than 2V.
 - Note 2: The supply current drawn by the MAX80\_ from the battery (excluding IOUT) typically goes to 15µA when (VBATT - 0.1V) &lt; VCC &lt; VBATT. In most applications, this is a brief period as VCC falls through this region (see Typical Operating Characteristics ).
@@ -283,13 +283,13 @@ MAX808 CHIP-ENABLE PROPAGATION DELAY vs. TEMPERATURE
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-| PIN    | PIN    | NAME    | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|--------|--------|---------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX801 | MAX808 | NAME    | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| 1      | 1      | V CC    | Input Supply Voltage, nominally +5V. Bypass with a 0.1µF capacitor to GND.                                                                                                                                                                                                                                                                                                                                                       |
-| 2      | 2      | LOWLINE | Low-Line Comparator Output. This CMOS-logic output goes low when V CC falls to 52mV above the reset threshold. Use LOWLINE to generate an NMI, initiating an orderly shut- down routine when V CC is falling. LOWLINE swings between V CC and GND.                                                                                                                                                                               |
-| 3      | 3      | RESET   | Active-Low Reset Output. RESET is triggered and stays low when V CC is below the reset threshold (or during a watchdog timeout for the MAX801). It remains low 200ms after V CC rises above the reset threshold (or 200ms after the watchdog timeout occurs). RESET has a strong pull-down but a relatively weak pull-up, and can be wire-OR con- nected to logic gates. Valid for V CC ≥ 1V. RESET swings between V CC and GND. |
-| 4      | 4      | GND     | Ground                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| PIN | PIN | NAME | FUNCTION |
+| - | - | - | - |
+| MAX801 | MAX808 | NAME | FUNCTION |
+| 1 | 1 | V CC | Input Supply Voltage, nominally +5V. Bypass with a 0.1µF capacitor to GND. |
+| 2 | 2 | LOWLINE | Low-Line Comparator Output. This CMOS-logic output goes low when V CC falls to 52mV above the reset threshold. Use LOWLINE to generate an NMI, initiating an orderly shut- down routine when V CC is falling. LOWLINE swings between V CC and GND. |
+| 3 | 3 | RESET | Active-Low Reset Output. RESET is triggered and stays low when V CC is below the reset threshold (or during a watchdog timeout for the MAX801). It remains low 200ms after V CC rises above the reset threshold (or 200ms after the watchdog timeout occurs). RESET has a strong pull-down but a relatively weak pull-up, and can be wire-OR con- nected to logic gates. Valid for V CC ≥ 1V. RESET swings between V CC and GND. |
+| 4 | 4 | GND | Ground |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -297,15 +297,15 @@ MAX808 CHIP-ENABLE PROPAGATION DELAY vs. TEMPERATURE
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description (continued)
 
-| PIN    | PIN    | NAME   | FUNCTION                                                                                                                                                                                                                                                                                                                          |
-|--------|--------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX801 | MAX808 | NAME   | FUNCTION                                                                                                                                                                                                                                                                                                                          |
-| 5      | -      | RESET  | Active-High Reset Output. RESET is the inverse of RESET . It is a CMOS output that sources and sinks current. RESET swings between V CC and GND.                                                                                                                                                                                  |
-| -      | 5      | CE OUT | Chip-Enable Output. Output to the chip-enable gating circuit. CE OUT is pulled up to the higher of V CC or V BATT when the chip-enable gate is disabled.                                                                                                                                                                          |
-| 6      | -      | WDI    | Watchdog Input. If WDI remains high or low longer than the watchdog timeout period (typically 1.6sec), RESET will be asserted for 200ms. Leave unconnected to disable the watchdog function.                                                                                                                                      |
-| -      | 6      | CE IN  | Chip-Enable Input                                                                                                                                                                                                                                                                                                                 |
-| 7      | 7      | BATT   | Backup-Battery Input. When V CC falls below the reset threshold and V BATT , OUT switch- es from V CC to BATT. V BATT may exceed V CC . The battery can be removed while the MAX801/MAX808 is powered up, provided BATT is bypassed with a 0.1µF capacitor to GND. If no battery is used, connect BATT to ground and V CC to OUT. |
-| 8      | 8      | OUT    | Output Supply Voltage to CMOS RAM. When V CC exceeds the reset threshold or V BATT , OUT connects to V CC . When V CC falls below the reset threshold and V BATT , OUT con- nects to BATT. Bypass OUT with a 0.1µF capacitor to GND.                                                                                              |
+| PIN | PIN | NAME | FUNCTION |
+| - | - | - | - |
+| MAX801 | MAX808 | NAME | FUNCTION |
+| 5 | - | RESET | Active-High Reset Output. RESET is the inverse of RESET . It is a CMOS output that sources and sinks current. RESET swings between V CC and GND. |
+| - | 5 | CE OUT | Chip-Enable Output. Output to the chip-enable gating circuit. CE OUT is pulled up to the higher of V CC or V BATT when the chip-enable gate is disabled. |
+| 6 | - | WDI | Watchdog Input. If WDI remains high or low longer than the watchdog timeout period (typically 1.6sec), RESET will be asserted for 200ms. Leave unconnected to disable the watchdog function. |
+| - | 6 | CE IN | Chip-Enable Input |
+| 7 | 7 | BATT | Backup-Battery Input. When V CC falls below the reset threshold and V BATT , OUT switch- es from V CC to BATT. V BATT may exceed V CC . The battery can be removed while the MAX801/MAX808 is powered up, provided BATT is bypassed with a 0.1µF capacitor to GND. If no battery is used, connect BATT to ground and V CC to OUT. |
+| 8 | 8 | OUT | Output Supply Voltage to CMOS RAM. When V CC exceeds the reset threshold or V BATT , OUT connects to V CC . When V CC falls below the reset threshold and V BATT , OUT con- nects to BATT. Bypass OUT with a 0.1µF capacitor to GND. |
 
 <!-- image -->
 
@@ -375,19 +375,19 @@ Figure 4.  VCC and BATT to OUT Switch
 
 ## Table 1. Input and Output Status in Battery-Backup Mode
 
-| PIN    | PIN    | NAME    | STATUS                                                                   |
-|--------|--------|---------|--------------------------------------------------------------------------|
-| MAX801 | MAX808 | NAME    | STATUS                                                                   |
-| 1      | 1      | V CC    | Battery switchover comparator monitors V CC for active switchover.       |
-| 2      | 2      | LOWLINE | Logic low                                                                |
-| 3      | 3      | RESET   | Logic low                                                                |
-| 4      | 4      | GND     | Ground-0V reference for all signals                                      |
-| 5      | -      | RESET   | Logic high; the open-circuit voltage is equal to V CC .                  |
-| -      | 5      | CE OUT  | Logic high. The open-circuit output voltage is equal to V BATT (MAX808). |
-| 6      | -      | WDI     | WDI is ignored and goes high impedance.                                  |
-| -      | 6      | CE IN   | High impedance (MAX808)                                                  |
-| 7      | 7      | BATT    | Supply current is 1µA max for V BATT ≤ 2.8V.                             |
-| 8      | 8      | OUT     | OUT is connected to BATT through two internal PMOS switches in series.   |
+| PIN | PIN | NAME | STATUS |
+| - | - | - | - |
+| MAX801 | MAX808 | NAME | STATUS |
+| 1 | 1 | V CC | Battery switchover comparator monitors V CC for active switchover. |
+| 2 | 2 | LOWLINE | Logic low |
+| 3 | 3 | RESET | Logic low |
+| 4 | 4 | GND | Ground-0V reference for all signals |
+| 5 | - | RESET | Logic high; the open-circuit voltage is equal to V CC . |
+| - | 5 | CE OUT | Logic high. The open-circuit output voltage is equal to V BATT (MAX808). |
+| 6 | - | WDI | WDI is ignored and goes high impedance. |
+| - | 6 | CE IN | High impedance (MAX808) |
+| 7 | 7 | BATT | Supply current is 1µA max for V BATT ≤ 2.8V. |
+| 8 | 8 | OUT | OUT is connected to BATT through two internal PMOS switches in series. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

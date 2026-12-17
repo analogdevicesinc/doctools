@@ -13,26 +13,26 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX6651 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                       |
-|---------------|-------|---------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF, 25V radial leaded electrolytic capacitor                                                    |
-| C2            |     0 | Open                                                                                              |
-| C3            |     1 | 0.1µF ceramic capacitor (1206)                                                                    |
-| J1-J5, J7-J12 |    11 | 2-pin headers                                                                                     |
-| LED1          |     1 | Light-emitting diode                                                                              |
-| P1            |     1 | 2 x 10 right-angle socket SamTec SSW-110-02-S-D-RA                                                |
-| Q1            |     1 | TO-220 logic-level N-channel FET International Rectifier IRFZ24N (Rdson < 0.1 Ω at 5Vgs, 30Vbdss) |
-| Q1            |     1 | Heatsink, thermalloy 6028                                                                         |
-| Q1            |     1 | No. 4 nut                                                                                         |
-| Q1            |     1 | 4-40 x 1/4in machine screw                                                                        |
-| R1            |     1 | 10k Ω ±1% resistor (1206)                                                                         |
-| R2            |     1 | 100k Ω ±1% resistor (1206)                                                                        |
-| R3            |     1 | 560 Ω ±5% resistor (1206)                                                                         |
-| R4-R8         |     5 | 49.9k Ω ±1% resistors (1206)                                                                      |
-| RP1           |     1 | SIP resistor network, 10k Ω , 6 pins, common                                                      |
-| U1            |     1 | MAX6651EEE                                                                                        |
-| -             |     7 | Shunts (J1, J5, J8-J12)                                                                           |
-| -             |     1 | PCB: MAX6651 Evaluation Kit                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF, 25V radial leaded electrolytic capacitor |
+| C2 | 0 | Open |
+| C3 | 1 | 0.1µF ceramic capacitor (1206) |
+| J1-J5, J7-J12 | 11 | 2-pin headers |
+| LED1 | 1 | Light-emitting diode |
+| P1 | 1 | 2 x 10 right-angle socket SamTec SSW-110-02-S-D-RA |
+| Q1 | 1 | TO-220 logic-level N-channel FET International Rectifier IRFZ24N (Rdson < 0.1 Ω at 5Vgs, 30Vbdss) |
+| Q1 | 1 | Heatsink, thermalloy 6028 |
+| Q1 | 1 | No. 4 nut |
+| Q1 | 1 | 4-40 x 1/4in machine screw |
+| R1 | 1 | 10k Ω ±1% resistor (1206) |
+| R2 | 1 | 100k Ω ±1% resistor (1206) |
+| R3 | 1 | 560 Ω ±5% resistor (1206) |
+| R4-R8 | 5 | 49.9k Ω ±1% resistors (1206) |
+| RP1 | 1 | SIP resistor network, 10k Ω , 6 pins, common |
+| U1 | 1 | MAX6651EEE |
+| - | 7 | Shunts (J1, J5, J8-J12) |
+| - | 1 | PCB: MAX6651 Evaluation Kit |
 
 - ♦ Proven PCB Layout
 - ♦ Convenient On-Board Test Points
@@ -41,19 +41,19 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TEMP RANGE       | INTERFACE TYPE   |
-|---------------|------------------|------------------|
-| 0°C to +70°C* | User supplied    | MAX6651EVKIT     |
-| 0°C to +70°C* | Windows software | MAX6651EVCMAXQU  |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| 0°C to +70°C* | User supplied | MAX6651EVKIT |
+| 0°C to +70°C* | Windows software | MAX6651EVCMAXQU |
 
 ## Component Lists
 
 ## MAX6651 EV System
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX6651EVKIT |     1 | MAX6651 EV kit         |
-| CMAXQUSB+    |     1 | Serial interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6651EVKIT | 1 | MAX6651 EV kit |
+| CMAXQUSB+ | 1 | Serial interface board |
 
 ## Quick Start
 
@@ -144,35 +144,35 @@ Figure 2. MAX6651 EV Kit Software Main Window (Registers Tab)
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                                                            |
-|----------|------------|---------------------------------------------------------------------|
-| J1       | Open*      | See Table 2.                                                        |
-| J2       | Open*      | See Table 2.                                                        |
-| J3       | Open*      | See Table 2.                                                        |
-| J4       | Closed*    | See Table 2.                                                        |
-| J5       | Closed*    | Connect on-board LED to GPIO0 output.                               |
-| J5       | Open       | Disconnect on-board LED from GPIO0 output.                          |
-| J7       | Closed     | Connect GPIO0 to GPIO1.                                             |
-| J7       | Open*      | GPIO0 is not connected to GPIO1.                                    |
-| J8       | Closed*    | Fan 3 tachometer connects to FAN3T directly.                        |
-| J8       | Open       | Fan 3 tachometer connects to FAN3T through 49.9k Ω resistor R8.     |
-| J9       | Closed*    | Fan 2 tachometer connects to FAN2T directly.                        |
-| J9       | Open       | Fan 2 tachometer connects to FAN2T through 49.9k Ω resistor R7.     |
-| J10      | Closed*    | Fan 1 tachometer connects to FAN1T directly.                        |
-| J10      | Open       | Fan 1 tachometer connects to FAN1T through 49.9k Ω resistor R6.     |
-| J11      | Closed*    | Fan 0 tachometer connects to FAN0T directly.                        |
-| J11      | Open       | Fan 0 tachometer connects to FAN0T through 49.9k Ω resistor R5.     |
-| J12      | Closed*    | FB feedback input connects to Q1 drain directly.                    |
-| J12      | Open       | FB feedback input connects to Q1 drain through 49.9k Ω resistor R4. |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| J1 | Open* | See Table 2. |
+| J2 | Open* | See Table 2. |
+| J3 | Open* | See Table 2. |
+| J4 | Closed* | See Table 2. |
+| J5 | Closed* | Connect on-board LED to GPIO0 output. |
+| J5 | Open | Disconnect on-board LED from GPIO0 output. |
+| J7 | Closed | Connect GPIO0 to GPIO1. |
+| J7 | Open* | GPIO0 is not connected to GPIO1. |
+| J8 | Closed* | Fan 3 tachometer connects to FAN3T directly. |
+| J8 | Open | Fan 3 tachometer connects to FAN3T through 49.9k Ω resistor R8. |
+| J9 | Closed* | Fan 2 tachometer connects to FAN2T directly. |
+| J9 | Open | Fan 2 tachometer connects to FAN2T through 49.9k Ω resistor R7. |
+| J10 | Closed* | Fan 1 tachometer connects to FAN1T directly. |
+| J10 | Open | Fan 1 tachometer connects to FAN1T through 49.9k Ω resistor R6. |
+| J11 | Closed* | Fan 0 tachometer connects to FAN0T directly. |
+| J11 | Open | Fan 0 tachometer connects to FAN0T through 49.9k Ω resistor R5. |
+| J12 | Closed* | FB feedback input connects to Q1 drain directly. |
+| J12 | Open | FB feedback input connects to Q1 drain through 49.9k Ω resistor R4. |
 
 Table 2. Address Selection Jumpers
 
-| J1     | J2     | J3     | J4      | ADDRESS   |
-|--------|--------|--------|---------|-----------|
-| Closed | Open   | Open   | Open    | 1001 011R |
-| Open   | Closed | Open   | Open    | 0011 111R |
-| Open   | Open   | Closed | Open    | 1001 000R |
-| Open*  | Open*  | Open*  | Closed* | 0011 011R |
+| J1 | J2 | J3 | J4 | ADDRESS |
+| - | - | - | - | - |
+| Closed | Open | Open | Open | 1001 011R |
+| Open | Closed | Open | Open | 0011 111R |
+| Open | Open | Closed | Open | 1001 000R |
+| Open* | Open* | Open* | Closed* | 0011 011R |
 
 <!-- image -->
 

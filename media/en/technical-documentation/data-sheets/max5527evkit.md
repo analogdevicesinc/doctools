@@ -11,14 +11,14 @@ Windows is a registered trademark of Microsoft Corp.
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                       |
-|---------------|-------|---------------------------------------------------------------------------------------------------|
-| C1            |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M                                  |
-| C2            |     1 | 22µF ±20%, 16V X5R ceramic capacitor (1812) TDK C4532X5R1C226M                                    |
-| D1            |     1 | Green surface-mount LED                                                                           |
-| D2            |     1 | Dual Schottky diode (SOT23) Diodes Inc BAT54C or Fairchild BAT54C or General Semiconductor BAT54C |
-| J1            |     1 | DB-25 right-angle plug (male)                                                                     |
-| R1            |     1 | 1.6k Ω ±5% resistor (1206)                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M |
+| C2 | 1 | 22µF ±20%, 16V X5R ceramic capacitor (1812) TDK C4532X5R1C226M |
+| D1 | 1 | Green surface-mount LED |
+| D2 | 1 | Dual Schottky diode (SOT23) Diodes Inc BAT54C or Fairchild BAT54C or General Semiconductor BAT54C |
+| J1 | 1 | DB-25 right-angle plug (male) |
+| R1 | 1 | 1.6k Ω ±5% resistor (1206) |
 
 <!-- image -->
 
@@ -31,22 +31,22 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX5527EVKIT | 0°C to +70°C | 8 µMAX       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5527EVKIT | 0°C to +70°C | 8 µMAX |
 
 Note: To evaluate the MAX5528 or the MAX5529, request a free  sample of the MAX5528GUA or MAX5529GUA with the MAX5527EVKIT.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| U1            |     1 | 8-pin µMAX socket Wells-CTI 656-1082211                |
-| U1**          |     5 | Digital potentiometer (8-pin µMAX) MAX5527GUA          |
-| U2            |     1 | Low-voltage, analog switch (6- pin SOT23) MAX4544EUT   |
-| U3            |     1 | Low-voltage level translator (10- pin µMAX) MAX1840EUB |
-| -             |     1 | MAX5527 EV kit PC board                                |
-| -             |     1 | MAX5527 EV kit software, CD-ROM*                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | 8-pin µMAX socket Wells-CTI 656-1082211 |
+| U1** | 5 | Digital potentiometer (8-pin µMAX) MAX5527GUA |
+| U2 | 1 | Low-voltage, analog switch (6- pin SOT23) MAX4544EUT |
+| U3 | 1 | Low-voltage level translator (10- pin µMAX) MAX1840EUB |
+| - | 1 | MAX5527 EV kit PC board |
+| - | 1 | MAX5527 EV kit software, CD-ROM* |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -56,23 +56,23 @@ Note: To evaluate the MAX5528 or the MAX5529, request a free  sample of the MAX5
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Diodes Inc.             | 805-446-4800 | www.diodes.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| General Semiconductor   | 760-804-9258 | www.gensemi.com       |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
-| Wells-CTI               | 623-581-5330 | www.wellscti.com      |
+| General Semiconductor | 760-804-9258 | www.gensemi.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Wells-CTI | 623-581-5330 | www.wellscti.com |
 
 Note: Indicate that you are using the MAX5527/MAX5528/ MAX5529 when contacting these component suppliers.
 
 ## MAX5527 EV Kit Files
 
-| FILE         | DESCRIPTION                                |
-|--------------|--------------------------------------------|
-| INSTALL.EXE  | Installs the EV kit files to the PC        |
-| MAX5527.EXE  | Application program                        |
-| UNIST.INI    | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files to the PC |
+| MAX5527.EXE | Application program |
+| UNIST.INI | Uninstalls the EV kit software |
 | PORT95NT.EXE | LPT driver required by the EV kit software |
 
 ## Quick Start

@@ -68,11 +68,11 @@ The  PLL  can  dither  the  output  clock  about  its  center frequency  at  a  
 
 Table 1. PDN, SMSEL, and CMSEL Configuration
 
-| NAME   | FUNCTION                                                                                                                                                                              |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PDN    | Active-Low Power-Down/Spread-Spectrum Disable. Tri-level digital input. 0 = Power-Down/SSO Three-Stated Open = Power-Up/Spread Spectrum Disabled 1 = Power-Up/Spread Spectrum Enabled |
-| SMSEL  | Spread-Spectrum Magnitude Select. Tri-level digital input. 0 = ± 0.5% Open = ± 1.0% 1 = ± 1.5%                                                                                        |
-| CMSEL  | Clock Multiplier Select. Tri-level digital input. 0 = 1x Open = 2x 1 = 4x                                                                                                             |
+| NAME | FUNCTION |
+| - | - |
+| PDN | Active-Low Power-Down/Spread-Spectrum Disable. Tri-level digital input. 0 = Power-Down/SSO Three-Stated Open = Power-Up/Spread Spectrum Disabled 1 = Power-Up/Spread Spectrum Enabled |
+| SMSEL | Spread-Spectrum Magnitude Select. Tri-level digital input. 0 = ± 0.5% Open = ± 1.0% 1 = ± 1.5% |
+| CMSEL | Clock Multiplier Select. Tri-level digital input. 0 = 1x Open = 2x 1 = 4x |
 
 Note: Setting the jumper to the right side of the 3-pin header configures the function to '0' position and setting the jumper to the left side configure the function to '1' position.
 
@@ -82,13 +82,13 @@ Evaluates: MAX31180
 
 ## Component Suppliers
 
-| SUPPLIER   | WEBSITE           |
-|------------|-------------------|
-| EPSON      | www.eea.epson.com |
-| AVX        | www.avx.com       |
-| Murata     | www.murata.com    |
-| TDK        | www.tdk.com       |
-| Del-Tron   | www.deltron.com   |
+| SUPPLIER | WEBSITE |
+| - | - |
+| EPSON | www.eea.epson.com |
+| AVX | www.avx.com |
+| Murata | www.murata.com |
+| TDK | www.tdk.com |
+| Del-Tron | www.deltron.com |
 
 Note:
 
@@ -96,26 +96,26 @@ Indicate that you are using the MAX31180 when contacting these component supplie
 
 ## MAX31180 EV Bill of Materials
 
-|   ITEM |   QTY | REFERENCE                  | MANUFACTURER   | PART NUMBER         | DESCRIPTION            | VALUE   | PCB DECAL   |
-|--------|-------|----------------------------|----------------|---------------------|------------------------|---------|-------------|
-|      1 |     1 | C1                         | AVX            | TAJA476K006RNJ      | Tantalum cap 10%       | 47uF    | 1206        |
-|      2 |     1 | C6                         | AVX            | TAJR106M006RNJ      | Tantalum cap 10%       | 10uF    | 0805        |
-|      3 |     3 | C3, C13, C15               | Murata         | GRM21BR71E104KA01L  | Ceramic cap 10%        | 100nF   | 0805        |
-|      4 |     2 | C9-10                      | Murata         | GRM21A5C2E100JW01D  | Ceramic cap 5%         | 10pF    | 0805        |
-|      5 |     4 | C11-12, C14, C16           | Murata         | GRM216R71H102KA01D  | Ceramic cap 10%        | 1nF     | 0805        |
-|      6 |     3 | C2, C4-5                   | Murata         | GCM21BR71E105KA56L  | Ceramic cap 10%        | 1uF     | 0805        |
-|      7 |     2 | C7-8                       | Murata         | GRM2165C1H221JA01D  | Ceramic cap 5%         | 220pF   | 0805        |
-|      8 |     2 | R2-3                       | TDK            |                     | Resistor               | 0Ω      | RES0805     |
-|      9 |     6 | R1, R4-6, R15, R17         | TDK            |                     | Resistor               | 1kΩ     | RES0805     |
-|     10 |     1 | JU1                        | Deltron        | 571-0500            | Banana Jack Red        |         |             |
-|     11 |     1 | JU2                        | Deltron        | 571-0100            | Banana Jack Black      |         | JACK        |
-|     12 |     3 | TP1-TP2, TP5               | Digikey        | 609-3461-ND         | 3 pin Header           |         | SIP\3P      |
-|     13 |     3 | TP3, TP6-TP7               | DNP            |                     |                        |         |             |
-|     14 |     1 | J1 (CLOCK OUTPUT) MAX31180 | Cinch Conn     | 142-0701-801        | SMA, Edge mount        |         | SMA\EDGE    |
-|     15 |     1 | J2 (CLOCK OUTPUT) MAX31091 | DNP            |                     |                        |         |             |
-|     16 |     1 | U1 (MAX31091)              | DNP            |                     |                        |         |             |
-|     17 |     1 | U2 (MAX31180)              | Maxim          | MAX31180AUA+        | IC                     |         | 8UMAX       |
-|     18 |     1 | Y1 (FA-238)                | Epson          | FA-238 25.0000MB-K3 | EPSON,25MHz,10pF/50ohm | CRYSTAL | 3.2 x 2.5   |
+| ITEM | QTY | REFERENCE | MANUFACTURER | PART NUMBER | DESCRIPTION | VALUE | PCB DECAL |
+| - | - | - | - | - | - | - | - |
+| 1 | 1 | C1 | AVX | TAJA476K006RNJ | Tantalum cap 10% | 47uF | 1206 |
+| 2 | 1 | C6 | AVX | TAJR106M006RNJ | Tantalum cap 10% | 10uF | 0805 |
+| 3 | 3 | C3, C13, C15 | Murata | GRM21BR71E104KA01L | Ceramic cap 10% | 100nF | 0805 |
+| 4 | 2 | C9-10 | Murata | GRM21A5C2E100JW01D | Ceramic cap 5% | 10pF | 0805 |
+| 5 | 4 | C11-12, C14, C16 | Murata | GRM216R71H102KA01D | Ceramic cap 10% | 1nF | 0805 |
+| 6 | 3 | C2, C4-5 | Murata | GCM21BR71E105KA56L | Ceramic cap 10% | 1uF | 0805 |
+| 7 | 2 | C7-8 | Murata | GRM2165C1H221JA01D | Ceramic cap 5% | 220pF | 0805 |
+| 8 | 2 | R2-3 | TDK |  | Resistor | 0Ω | RES0805 |
+| 9 | 6 | R1, R4-6, R15, R17 | TDK |  | Resistor | 1kΩ | RES0805 |
+| 10 | 1 | JU1 | Deltron | 571-0500 | Banana Jack Red |  |  |
+| 11 | 1 | JU2 | Deltron | 571-0100 | Banana Jack Black |  | JACK |
+| 12 | 3 | TP1-TP2, TP5 | Digikey | 609-3461-ND | 3 pin Header |  | SIP\3P |
+| 13 | 3 | TP3, TP6-TP7 | DNP |  |  |  |  |
+| 14 | 1 | J1 (CLOCK OUTPUT) MAX31180 | Cinch Conn | 142-0701-801 | SMA, Edge mount |  | SMA\EDGE |
+| 15 | 1 | J2 (CLOCK OUTPUT) MAX31091 | DNP |  |  |  |  |
+| 16 | 1 | U1 (MAX31091) | DNP |  |  |  |  |
+| 17 | 1 | U2 (MAX31180) | Maxim | MAX31180AUA+ | IC |  | 8UMAX |
+| 18 | 1 | Y1 (FA-238) | Epson | FA-238 25.0000MB-K3 | EPSON,25MHz,10pF/50ohm | CRYSTAL | 3.2 x 2.5 |
 
 Evaluates: MAX31180
 
@@ -135,8 +135,8 @@ MAX31180 EV Kit-PCB Bottom Layer
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31180EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -147,9 +147,9 @@ Evaluates: MAX31180
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

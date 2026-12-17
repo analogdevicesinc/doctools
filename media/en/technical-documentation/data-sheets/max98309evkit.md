@@ -11,13 +11,13 @@ The MAX98309 evaluation kit (EV kit) is a fully assembled and  tested  circuit  
 
 The  EV  kit  can  also  evaluate  the  MAX98310  internally fixed gain mono 1.4W Class AB audio amplifier.
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                           |
-|----------------------|-------|-----------------------------------------------------------------------|
-| C1, C2, C3           |     3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0402) TDK C1005X5R1C105K     |
-| C4                   |     1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106K |
-| C5                   |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
-| GND, OUT+, OUT-, VDD |     4 | Binding posts                                                         |
-| IN                   |     1 | White side-entry, PCB-mount phono jack                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0402) TDK C1005X5R1C105K |
+| C4 | 1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106K |
+| C5 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| GND, OUT+, OUT-, VDD | 4 | Binding posts |
+| IN | 1 | White side-entry, PCB-mount phono jack |
 
 - S 2.5V to 5.5V Single-Supply Operation
 - S Differential or Single-Ended Input
@@ -30,23 +30,23 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| JU1           |     1 | 3-pin header                                                  |
-| JU2           |     1 | 4-pin header                                                  |
-| JU3           |     1 | 2-pin header                                                  |
-| R1-R4         |     4 | 10k I Q 1% resistors (0402)                                   |
-| SHDN          |     1 | PCB miniature red test point                                  |
-| U1            |     1 | Mono 1.4W Class AB audio amplifier (9 WLP) Maxim MAX98309EWL+ |
-| -             |     3 | Shunts                                                        |
-| -             |     1 | PCB: MAX98309 EVALUATION KIT                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 4-pin header |
+| JU3 | 1 | 2-pin header |
+| R1-R4 | 4 | 10k I Q 1% resistors (0402) |
+| SHDN | 1 | PCB miniature red test point |
+| U1 | 1 | Mono 1.4W Class AB audio amplifier (9 WLP) Maxim MAX98309EWL+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX98309 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX98309 when contacting these component suppliers.
 
@@ -127,30 +127,30 @@ Jumper  JU3  provides  the  option  to  select  between  a differential or singl
 
 ## Table 1. Shutdown Mode (JU1)
 
-| SHUNT POSITION   | SHDN PIN         | DEVICE OPERATION   |
-|------------------|------------------|--------------------|
-| 1-2              | Connected to GND | Disabled           |
-| 2-3*             | Connected to VDD | Enabled            |
+| SHUNT POSITION | SHDN PIN | DEVICE OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | Disabled |
+| 2-3* | Connected to VDD | Enabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Table 2. Turn-On Time (JU2)
 
-| SHUNT POSITION   | TON PIN (MAX98309) GAIN PIN (MAX98310)   | MAX98309 TURN-ON TIME (ms)   |   MAX98310 GAIN (dB) |
-|------------------|------------------------------------------|------------------------------|----------------------|
-| 1-2*             | Connected to VDD                         | 100                          |                    0 |
-| 1-3              | Connected to BIAS                        | N/A                          |                    9 |
-| 1-4              | Connected to GND                         | 10                           |                    3 |
-| Open             | Unconnected                              | N/A                          |                    6 |
+| SHUNT POSITION | TON PIN (MAX98309) GAIN PIN (MAX98310) | MAX98309 TURN-ON TIME (ms) | MAX98310 GAIN (dB) |
+| - | - | - | - |
+| 1-2* | Connected to VDD | 100 | 0 |
+| 1-3 | Connected to BIAS | N/A | 9 |
+| 1-4 | Connected to GND | 10 | 3 |
+| Open | Unconnected | N/A | 6 |
 
 * Default position.
 
 ## Table 3. Input Mode Setting (JU3)
 
-| SHUNT POSITION   | IN- PCB PAD                                              | INPUT MODE         |
-|------------------|----------------------------------------------------------|--------------------|
-| Installed*       | Connected to GND                                         | Single-ended input |
-| Not installed    | Connected to a user-supplied negative differential input | Differential input |
+| SHUNT POSITION | IN- PCB PAD | INPUT MODE |
+| - | - | - |
+| Installed* | Connected to GND | Single-ended input |
+| Not installed | Connected to a user-supplied negative differential input | Differential input |
 
 * Default position.
 
@@ -204,8 +204,8 @@ Figure 6. MAX98309 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX98309EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -216,9 +216,9 @@ Figure 6. MAX98309 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

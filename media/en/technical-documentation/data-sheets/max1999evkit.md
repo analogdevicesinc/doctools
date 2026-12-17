@@ -7,15 +7,15 @@ This EV kit is a fully assembled and tested circuit board. It allows the evaluat
 
 This EV kit can also be used to evaluate the MAX1777 (200kHz/5.0V SMPS and 300kHz/3.3V SMPS) and the MAX1977 (400kHz/5.0V SMPS and 500kHz/3.3V SMPS).
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                          |
-|-------------------|-------|--------------------------------------------------------------------------------------|
-| C1, C2, C3        |     3 | 10µF, 25V ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM or TDK C4532X5R1E106M  |
-| C4                |     0 | Not installed (1812)                                                                 |
-| C5, C7            |     0 | Not installed, D case                                                                |
-| C6                |     1 | 470µF, 4V, 40m Ω , low-ESR capacitor, D case Sanyo 4TPB470M                          |
-| C8                |     1 | 330µF, 6.3V, 40m Ω , low-ESR capacitor, D case Sanyo 6TPB330M                        |
-| C9, C10, C12, C15 |     4 | 0.1µF ceramic capacitors (0805)                                                      |
-| C11, C24          |     2 | 1µF, 10V X5R ceramic capacitors (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X5R105M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 10µF, 25V ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM or TDK C4532X5R1E106M |
+| C4 | 0 | Not installed (1812) |
+| C5, C7 | 0 | Not installed, D case |
+| C6 | 1 | 470µF, 4V, 40m Ω , low-ESR capacitor, D case Sanyo 4TPB470M |
+| C8 | 1 | 330µF, 6.3V, 40m Ω , low-ESR capacitor, D case Sanyo 6TPB330M |
+| C9, C10, C12, C15 | 4 | 0.1µF ceramic capacitors (0805) |
+| C11, C24 | 2 | 1µF, 10V X5R ceramic capacitors (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X5R105M |
 
 - ♦ 7V to 24V Input Voltage Range
 - ♦ 3.3V and 5V Output Voltages
@@ -33,24 +33,24 @@ This EV kit can also be used to evaluate the MAX1777 (200kHz/5.0V SMPS and 300kH
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1999EVKIT | 0 o C to +70 o C | 28 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1999EVKIT | 0 o C to +70 o C | 28 QSOP |
 
 Note: To evaluate the MAX1777/MAX1977, request a MAX1777EEI/MAX1977EEI free sample with the MAX1999EVKIT.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C13, C14      |     0 | Not installed                                                      |
-| C16           |     1 | 0.22µF, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ224KG |
-| C17           |     1 | 4.7µF, 35V tantalum capacitor, C case Sprague 595D475X0035C2B      |
-| C18, C19      |     2 | 4.7µF, 16V tantalum capacitors, A case Sprague 595D475X0016A2B     |
-| D1            |     1 | 100mA, 30V dual Schottky diode Central Semiconductor CMPSH-3A      |
-| D2, D3        |     2 | 1A, 30V Schottky diodes Nihon EP10QY03 Toshiba CRS02               |
-| JU1, JU2      |     2 | 3-pin headers                                                      |
-| JU3, JU5      |     2 | 4-pin headers                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13, C14 | 0 | Not installed |
+| C16 | 1 | 0.22µF, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ224KG |
+| C17 | 1 | 4.7µF, 35V tantalum capacitor, C case Sprague 595D475X0035C2B |
+| C18, C19 | 2 | 4.7µF, 16V tantalum capacitors, A case Sprague 595D475X0016A2B |
+| D1 | 1 | 100mA, 30V dual Schottky diode Central Semiconductor CMPSH-3A |
+| D2, D3 | 2 | 1A, 30V Schottky diodes Nihon EP10QY03 Toshiba CRS02 |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3, JU5 | 2 | 4-pin headers |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -66,15 +66,15 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX1999 Evaluation Kit
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                        |
-|-----------------|-------|------------------------------------------------------------------------------------|
-| L1              |     1 | 7.6µH, 5.9A power inductor Sumida CDRH127-7R6                                      |
-| L2              |     1 | 4.7µH, 5.7A power inductor Sumida CDRH124-4R7                                      |
-| N1, N3          |     2 | N-channel MOSFET, 8-pin SO International Rectifier IRF7807V or Fairchild FDS6612A  |
-| N2, N4          |     2 | N-channel MOSFET, 8-pin SO International Rectifier IRF7811AV or Fairchild FDS6670A |
-| R1, R3, R10-R14 |     0 | Not installed (0805)                                                               |
-| R2, R4          |     0 | Not installed, short PC trace (0805)                                               |
-| R5              |     1 | 3.9 Ω ± 5% resistor (1206)                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 7.6µH, 5.9A power inductor Sumida CDRH127-7R6 |
+| L2 | 1 | 4.7µH, 5.7A power inductor Sumida CDRH124-4R7 |
+| N1, N3 | 2 | N-channel MOSFET, 8-pin SO International Rectifier IRF7807V or Fairchild FDS6612A |
+| N2, N4 | 2 | N-channel MOSFET, 8-pin SO International Rectifier IRF7811AV or Fairchild FDS6670A |
+| R1, R3, R10-R14 | 0 | Not installed (0805) |
+| R2, R4 | 0 | Not installed, short PC trace (0805) |
+| R5 | 1 | 3.9 Ω ± 5% resistor (1206) |
 
 ## Quick Start
 
@@ -82,33 +82,33 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                          |
-|---------------|-------|--------------------------------------|
-| R6            |     1 | 100k Ω ± 5% resistor (0805)          |
-| R7, R9        |     2 | 1M Ω ± 5% resistors (0805)           |
-| R8, R18       |     2 | 10 Ω ± 5% resistors (0805)           |
-| R15, R16      |     0 | Not installed, short PC trace (2010) |
-| R17           |     1 | 47 Ω ± 5% resistor (0805)            |
-| U1            |     1 | MAX1999EEI, 28-pin QSOP              |
-| None          |     4 | Shunts (JU1, JU2, JU3, JU5)          |
-| None          |     4 | Rubber feet                          |
-| None          |     1 | MAX1999 PC board                     |
-| None          |     1 | MAX1999 data sheet                   |
-| None          |     1 | MAX1999 EV kit data sheet            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6 | 1 | 100k Ω ± 5% resistor (0805) |
+| R7, R9 | 2 | 1M Ω ± 5% resistors (0805) |
+| R8, R18 | 2 | 10 Ω ± 5% resistors (0805) |
+| R15, R16 | 0 | Not installed, short PC trace (2010) |
+| R17 | 1 | 47 Ω ± 5% resistor (0805) |
+| U1 | 1 | MAX1999EEI, 28-pin QSOP |
+| None | 4 | Shunts (JU1, JU2, JU3, JU5) |
+| None | 4 | Rubber feet |
+| None | 1 | MAX1999 PC board |
+| None | 1 | MAX1999 data sheet |
+| None | 1 | MAX1999 EV kit data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor   | 516-435-1110 | 516-435-1824 | www.centralsemi.com   |
-| Fairchild               | 408-721-2181 | 408-721-1635 | www.fairchildsemi.com |
-| International Rectifier | 310-322-3331 | 310-322-3332 | www.irf.com           |
-| Nihon                   | 847-843-7500 | 847-843-2798 | www.niec.co.jp        |
-| Sanyo                   | 619-661-6835 | 619-661-1055 | www.sumida.com        |
-| Sprague/Vishay          | 270-324-4140 | 270-490-7222 | www.vishay.com        |
-| Sumida                  | 708-956-0666 | 708-956-0702 | www.sumida.com        |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 | www.t-yuden.com       |
-| TDK                     | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 516-435-1110 | 516-435-1824 | www.centralsemi.com |
+| Fairchild | 408-721-2181 | 408-721-1635 | www.fairchildsemi.com |
+| International Rectifier | 310-322-3331 | 310-322-3332 | www.irf.com |
+| Nihon | 847-843-7500 | 847-843-2798 | www.niec.co.jp |
+| Sanyo | 619-661-6835 | 619-661-1055 | www.sumida.com |
+| Sprague/Vishay | 270-324-4140 | 270-490-7222 | www.vishay.com |
+| Sumida | 708-956-0666 | 708-956-0702 | www.sumida.com |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 | www.t-yuden.com |
+| TDK | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1999 when contacting these component suppliers.
 
@@ -157,33 +157,33 @@ This EV kit also can be used to evaluate the MAX1777/ MAX1977. The MAX1777 opera
 
 ## Table 1. Jumper JU1 Functions ( SHDN Mode Selection)
 
-| JU1           | SHDN PIN              | MAX1999 OUTPUT                                                                                          |
-|---------------|-----------------------|---------------------------------------------------------------------------------------------------------|
-| 1 and 2       | Connected to V+       | MAX1999 enabled; REF, LDO3, and LDO5 active; V OUT1 (3.3V) depends on JU3; V OUT2 (5.0V) depends on JU5 |
-| 2 and 3       | Connected to GND      | Shutdown mode; REF, LDO3, and LDO5 off; V OUT1 = 0V and V OUT2 = 0V                                     |
-| Not installed | Connected to SHDN pad | MAX1999 can be driven by an external signal                                                             |
+| JU1 | SHDN PIN | MAX1999 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to V+ | MAX1999 enabled; REF, LDO3, and LDO5 active; V OUT1 (3.3V) depends on JU3; V OUT2 (5.0V) depends on JU5 |
+| 2 and 3 | Connected to GND | Shutdown mode; REF, LDO3, and LDO5 off; V OUT1 = 0V and V OUT2 = 0V |
+| Not installed | Connected to SHDN pad | MAX1999 can be driven by an external signal |
 
 ## Table 2. Jumper JU2 Functions (SKIP Mode Selection)
 
-| JU2           | SKIP PIN         | OPERATING MODE                                                                                                                                                                |
-|---------------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1 and 2       | Connected to VCC | Low-noise mode, forced fixed-frequency PWM operation.                                                                                                                         |
-| 2 and 3       | Connected to GND | Normal operation, allows automatic PWM/PFMswitchover for pulse-skipping at light load, resulting in highest efficiency.                                                       |
-| Not installed | Floating         | Ultrasonic pulse-skipping mode (20kHz min). Install C13, C14 (470pF) for MAX1999 ultrasonic mode operation to ensure proper negative ultrasonic current sensing (V NEG(µs) ). |
+| JU2 | SKIP PIN | OPERATING MODE |
+| - | - | - |
+| 1 and 2 | Connected to VCC | Low-noise mode, forced fixed-frequency PWM operation. |
+| 2 and 3 | Connected to GND | Normal operation, allows automatic PWM/PFMswitchover for pulse-skipping at light load, resulting in highest efficiency. |
+| Not installed | Floating | Ultrasonic pulse-skipping mode (20kHz min). Install C13, C14 (470pF) for MAX1999 ultrasonic mode operation to ensure proper negative ultrasonic current sensing (V NEG(µs) ). |
 
 ## Table 3. Jumper JU3 Functions (Output Voltage VOUT1 Control)
 
-| JU3     | ON3 PIN                      | OUTPUT VOLTAGE (V OUT1 )                                  |
-|---------|------------------------------|-----------------------------------------------------------|
-| 1 and 2 | Connected to GND             | V OUT1 = 0V, disabled                                     |
+| JU3 | ON3 PIN | OUTPUT VOLTAGE (V OUT1 ) |
+| - | - | - |
+| 1 and 2 | Connected to GND | V OUT1 = 0V, disabled |
 | 1 and 3 | Connected to REF (ON5 = VCC) | V OUT1 (3.3V) starts after V OUT2 (5V) reaches regulation |
-| 1 and 4 | Connected to VCC             | V OUT1 = 3.3V, enabled                                    |
+| 1 and 4 | Connected to VCC | V OUT1 = 3.3V, enabled |
 
 ## Table 4. Jumper JU4 Functions (Protection Selection)
 
-| JU4           | PRO PIN                              | PROTECTION                                                                                                                                       |
-|---------------|--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| Installed     | Connected to VCC                     | Undervoltage and overvoltage fault protection are disabled.                                                                                      |
+| JU4 | PRO PIN | PROTECTION |
+| - | - | - |
+| Installed | Connected to VCC | Undervoltage and overvoltage fault protection are disabled. |
 | Not installed | Connected to GND through resistor R9 | Undervoltage and overvoltage fault protection are enabled. Refer to the Fault Protection section in the MAX1999 data sheet for more information. |
 
 4
@@ -198,34 +198,34 @@ Jumper Settings
 
 Table 5. Jumper JU5 Functions (Output Voltage VOUT2 Control)
 
-| JU5     | ON5 PIN                      | OUTPUT VOLTAGE (V OUT2 )                                  |
-|---------|------------------------------|-----------------------------------------------------------|
-| 1 and 2 | Connected to GND             | V OUT2 = 0V, disabled                                     |
+| JU5 | ON5 PIN | OUTPUT VOLTAGE (V OUT2 ) |
+| - | - | - |
+| 1 and 2 | Connected to GND | V OUT2 = 0V, disabled |
 | 1 and 3 | Connected to REF (ON3 = VCC) | V OUT2 (5V) starts after V OUT1 (3.3V) reaches regulation |
-| 1 and 4 | Connected to VCC             | V OUT2 = 5V, enabled                                      |
+| 1 and 4 | Connected to VCC | V OUT2 = 5V, enabled |
 
 Table 6. Jumper JU6 Functions (Switching-Frequency Selection)
 
-| JU6           | TON PIN                              | FREQUENCY (kHz)      |
-|---------------|--------------------------------------|----------------------|
+| JU6 | TON PIN | FREQUENCY (kHz) |
+| - | - | - |
 | Not installed | Connected to VCC through resistor R7 | 200/300 (as shipped) |
-| Installed     | Connected to GND                     | 400/500              |
+| Installed | Connected to GND | 400/500 |
 
 Important: Do not change the operating frequency without first recalculating component values. The switching frequency has a significant effect on the peak current-limit level, MOSFET heating, preferred inductor value, PFM/PWM switchover point, output noise, efficiency, and other critical parameters.
 
 Table 7. Jumper JU7 Functions (Fixed/Adjustable Current-Limit Selection for VOUT2)
 
-| JU7   | ILIM5 PIN                                                                                                                                                     | CURRENT-LIMIT THRESHOLD (mV)   |
-|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
-| SHORT | Connected to VCC through a PC board trace.                                                                                                                    | 100 (default)                  |
-| OPEN  | Connected to REF through resistor-divider R13/R14. Refer to the Current-Limit Circuit section in the MAX1999 data sheet for information on selecting R13/R14. | Adjustable from 50 to 200      |
+| JU7 | ILIM5 PIN | CURRENT-LIMIT THRESHOLD (mV) |
+| - | - | - |
+| SHORT | Connected to VCC through a PC board trace. | 100 (default) |
+| OPEN | Connected to REF through resistor-divider R13/R14. Refer to the Current-Limit Circuit section in the MAX1999 data sheet for information on selecting R13/R14. | Adjustable from 50 to 200 |
 
 ## Table 8. Jumper JU8 Functions (Fixed/Adjustable Current-Limit Selection for VOUT1)
 
-| JU8   | ILIM3 PIN                                                                                                                                                     | CURRENT-LIMIT THRESHOLD (mV)   |
-|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------|
-| SHORT | Connected to VCC through a PC board trace.                                                                                                                    | 100 (default)                  |
-| OPEN  | Connected to REF through resistor-divider R11/R12. Refer to the Current-Limit Circuit section in the MAX1999 data sheet for information on selecting R11/R12. | Adjustable from 50 to 200      |
+| JU8 | ILIM3 PIN | CURRENT-LIMIT THRESHOLD (mV) |
+| - | - | - |
+| SHORT | Connected to VCC through a PC board trace. | 100 (default) |
+| OPEN | Connected to REF through resistor-divider R11/R12. Refer to the Current-Limit Circuit section in the MAX1999 data sheet for information on selecting R11/R12. | Adjustable from 50 to 200 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

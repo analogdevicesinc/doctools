@@ -9,21 +9,21 @@ The MAX2472 EV kit is assembled with the MAX2472 and provides a high-impedance i
 
 ## MAX2472 Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                 |
-|----------------|-------|-------------------------------------------------------------|
-| C1, C4         |     2 | 1pF ±0.1pF ceramic capacitors (0603) Murata GRM39COG1R0B50V |
-| C2, C5, C9     |     3 | 0.01µF 5% ceramic capacitors (0603) Murata GRM39X7R103J50V  |
-| C3, C6, C7, C8 |     4 | 100pF 5% ceramic capacitors (0603) Murata GRM39COG101J50V   |
-| C10            |     1 | 1µF 5% ceramic capacitor (0805)                             |
-| L1             |     1 | 12nH 5% inductor (0603) Coilcraft 0603HS-12NTJBC            |
-| Z1             |     1 | 12nH 5% inductor (0603) Coilcraft 0603HS-12NTJBC            |
-| R1-R5          |     0 | Not installed                                               |
-| R6, R7         |     2 | 0 Ω resistors (0603)                                        |
-| JU1            |     0 | Not installed                                               |
-| VCC, GND       |     2 | Test points                                                 |
-| IN, OUT1, OUT2 |     3 | SMA connectors (PC edge-mount) EF Johnson 142-0701-801      |
-| U1             |     1 | MAX2472EUT (6-pin SOT23, top mark AAAZ)                     |
-| None           |     1 | MAX2472/MAX2473 PC board                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 1pF ±0.1pF ceramic capacitors (0603) Murata GRM39COG1R0B50V |
+| C2, C5, C9 | 3 | 0.01µF 5% ceramic capacitors (0603) Murata GRM39X7R103J50V |
+| C3, C6, C7, C8 | 4 | 100pF 5% ceramic capacitors (0603) Murata GRM39COG101J50V |
+| C10 | 1 | 1µF 5% ceramic capacitor (0805) |
+| L1 | 1 | 12nH 5% inductor (0603) Coilcraft 0603HS-12NTJBC |
+| Z1 | 1 | 12nH 5% inductor (0603) Coilcraft 0603HS-12NTJBC |
+| R1-R5 | 0 | Not installed |
+| R6, R7 | 2 | 0 Ω resistors (0603) |
+| JU1 | 0 | Not installed |
+| VCC, GND | 2 | Test points |
+| IN, OUT1, OUT2 | 3 | SMA connectors (PC edge-mount) EF Johnson 142-0701-801 |
+| U1 | 1 | MAX2472EUT (6-pin SOT23, top mark AAAZ) |
+| None | 1 | MAX2472/MAX2473 PC board |
 
 Features
 
@@ -35,35 +35,35 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE    | IC PACKAGE   | SOT TOP MARK   |
-|---------------|----------------|--------------|----------------|
-| MAX2472 EVKIT | -40°C to +85°C | SOT23-6      | AAAZ           |
-| MAX2473 EVKIT | -40°C to +85°C | SOT23-6      | AABA           |
+| PART | TEMP. RANGE | IC PACKAGE | SOT TOP MARK |
+| - | - | - | - |
+| MAX2472 EVKIT | -40°C to +85°C | SOT23-6 | AAAZ |
+| MAX2473 EVKIT | -40°C to +85°C | SOT23-6 | AABA |
 
 ## MAX2473
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| C1            |     1 | 1pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG1R0B50V |
-| C2, C9        |     2 | 0.01µF 5% ceramic capacitors (0603) Murata GRM39X7R103J50V |
-| C3, C7, C8    |     3 | 100pF 5% ceramic capacitors (0603) Murata GRM39COG101J50V  |
-| C4, C5, C6    |     0 | Not installed                                              |
-| C10           |     1 | 1µF 5% ceramic capacitor (0805)                            |
-| L1            |     1 | 12nH 5% inductor (0603) Coilcraft 0603HS-12NTJBC           |
-| Z1            |     1 | 0 Ω resistor (0603)                                        |
-| R1, R6        |     2 | 0 Ω resistors (0603)                                       |
-| R2            |     1 | 11k Ω 5% resistor (0603)                                   |
-| R3            |     1 | 15k Ω 5% resistor (0603)                                   |
-| R4            |     1 | 23k Ω 5% resistor (0603)                                   |
-| R5, R7        |     0 | Not installed                                              |
-| JU1           |     1 | 6-pin header                                               |
-| None          |     1 | Shunt (JU1)                                                |
-| VCC, GND      |     2 | Test points                                                |
-| IN, OUT1      |     2 | SMA connectors (PC edge-mount) EF Johnson 142-0701-801     |
-| U1            |     1 | MAX2473EUT (6-pin SOT23, top mark AABA)                    |
-| None          |     1 | MAX2472/MAX2473 PC board                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG1R0B50V |
+| C2, C9 | 2 | 0.01µF 5% ceramic capacitors (0603) Murata GRM39X7R103J50V |
+| C3, C7, C8 | 3 | 100pF 5% ceramic capacitors (0603) Murata GRM39COG101J50V |
+| C4, C5, C6 | 0 | Not installed |
+| C10 | 1 | 1µF 5% ceramic capacitor (0805) |
+| L1 | 1 | 12nH 5% inductor (0603) Coilcraft 0603HS-12NTJBC |
+| Z1 | 1 | 0 Ω resistor (0603) |
+| R1, R6 | 2 | 0 Ω resistors (0603) |
+| R2 | 1 | 11k Ω 5% resistor (0603) |
+| R3 | 1 | 15k Ω 5% resistor (0603) |
+| R4 | 1 | 23k Ω 5% resistor (0603) |
+| R5, R7 | 0 | Not installed |
+| JU1 | 1 | 6-pin header |
+| None | 1 | Shunt (JU1) |
+| VCC, GND | 2 | Test points |
+| IN, OUT1 | 2 | SMA connectors (PC edge-mount) EF Johnson 142-0701-801 |
+| U1 | 1 | MAX2473EUT (6-pin SOT23, top mark AABA) |
+| None | 1 | MAX2472/MAX2473 PC board |
 
 1
 
@@ -95,11 +95,11 @@ Both the MAX2472 and MAX2473 EV kits feature a bias and tuning network at OUT1. 
 
 ## Component Suppliers
 
-| SUPPLIER     | PHONE        | FAX          | URL                       |
-|--------------|--------------|--------------|---------------------------|
-| Coilcraft    | 800-322-2645 | 847-639-1469 | http://www. coilcraft.com |
+| SUPPLIER | PHONE | FAX | URL |
+| - | - | - | - |
+| Coilcraft | 800-322-2645 | 847-639-1469 | http://www. coilcraft.com |
 | E.F. Johnson | 402-474-4800 | 402-474-4858 | http://www.ef johnson.com |
-| Murata       | 770-436-1300 | 770-436-3030 | http://www. murata.com    |
+| Murata | 770-436-1300 | 770-436-3030 | http://www. murata.com |
 
 ## Connections and Setup
 

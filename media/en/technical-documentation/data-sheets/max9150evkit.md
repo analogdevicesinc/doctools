@@ -5,20 +5,20 @@ The MAX9150 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Kemet      | 864-963-6300 | 864-963-6521 |
-| TDK        | 847-803-6100 | 847-803-6296 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Kemet | 864-963-6300 | 864-963-6521 |
+| TDK | 847-803-6100 | 847-803-6296 |
 
 Note: Please indicate that you are using the MAX9150 when contacting these component suppliers.
 
-| DESIGNATION                               |   QTY | DESCRIPTION                                                                  |
-|-------------------------------------------|-------|------------------------------------------------------------------------------|
-| C1, C11                                   |     2 | 10 µ F, 10V tantalum capacitors (B) AVX TAJB106M010 or Kemet T494B106K010AS  |
-| C2, C5, C6, C12, C15, C16                 |     6 | 0.1 µ F, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT or equivalent |
-| C3, C4, C13, C14                          |     4 | 0.01 µ F, 50V X7R ceramic capacitors (0603) TDK C1608X7RH103KT or equivalent |
-| R1, R2, R21, R22, R31, R32, R34, R37, R40 |     9 | 49.9 Ω ± 1% resistors (0402)                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C11 | 2 | 10 µ F, 10V tantalum capacitors (B) AVX TAJB106M010 or Kemet T494B106K010AS |
+| C2, C5, C6, C12, C15, C16 | 6 | 0.1 µ F, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT or equivalent |
+| C3, C4, C13, C14 | 4 | 0.01 µ F, 50V X7R ceramic capacitors (0603) TDK C1608X7RH103KT or equivalent |
+| R1, R2, R21, R22, R31, R32, R34, R37, R40 | 9 | 49.9 Ω ± 1% resistors (0402) |
 
 - ♦ Two Independent Repeater Circuits
 - ♦ Link Testing with LVDS Signals
@@ -29,24 +29,24 @@ Note: Please indicate that you are using the MAX9150 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX9150EVKIT | 0 ° C to +70 ° C | 28 TSSOP     |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9150EVKIT | 0 ° C to +70 ° C | 28 TSSOP |
 
 ## Component List
 
-| R11-R20, R33, R35, R36, R38, R39   |   15 | 100 Ω ± 1% resistors (0402)    |
-|------------------------------------|------|--------------------------------|
-| R41, R42, R43                      |    0 | Not installed (0805)           |
-| U1, U2                             |    2 | MAX9150EUI (28-pin TSSOP)      |
-| INA1, INB1, INA2, INB2             |    4 | SMA PC-mount edge connectors   |
-| OUTA1, OUTB1, OUTA2, OUTB2         |    4 | SMA PC-mount connectors        |
-| JU1, JU18                          |    2 | 3-pin headers                  |
-| JU12-JU17, JU21-JU25               |   11 | 2-pin headers                  |
-| None                               |    4 | Shunts (JU1, JU16, JU17, JU18) |
-| None                               |    1 | MAX9150 PC board               |
-| None                               |    1 | MAX9150 data sheet             |
-| None                               |    1 | MAX9150 EV kit data sheet      |
+| R11-R20, R33, R35, R36, R38, R39 | 15 | 100 Ω ± 1% resistors (0402) |
+| - | - | - |
+| R41, R42, R43 | 0 | Not installed (0805) |
+| U1, U2 | 2 | MAX9150EUI (28-pin TSSOP) |
+| INA1, INB1, INA2, INB2 | 4 | SMA PC-mount edge connectors |
+| OUTA1, OUTB1, OUTA2, OUTB2 | 4 | SMA PC-mount connectors |
+| JU1, JU18 | 2 | 3-pin headers |
+| JU12-JU17, JU21-JU25 | 11 | 2-pin headers |
+| None | 4 | Shunts (JU1, JU16, JU17, JU18) |
+| None | 1 | MAX9150 PC board |
+| None | 1 | MAX9150 data sheet |
+| None | 1 | MAX9150 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -117,20 +117,20 @@ The MAX9150 EV kit contains two separate circuits with dedicated power and groun
 
 ## Table 1. Jumper Settings
 
-| JUMPER     | STATUS   | PIN CONNECTION                                                                             | EV KIT OPERATION                                                                         |
-|------------|----------|--------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
-| JU1        | 1 & 2    | PWRDN to VCC1.                                                                             | U1 is enabled.                                                                           |
-| JU1        | 2 & 3    | PWRDN to GND1.                                                                             | U1 is disabled.                                                                          |
-| JU14, JU23 | Closed   | INA1, INB1, INA2, and INB2 SMA connectors are terminated to ground with a 49.9 Ω resistor. | U1 and U2 inputs are terminated for single-ended input signals.                          |
-| JU14, JU23 | Open     | None.                                                                                      | U1 and U2 receivers are terminated with 100 Ω for an LVDS signal.                        |
-| JU15, JU24 | Closed   | INA1, INB1, INA2, and INB2 SMA connectors are connected to a common-mode bypass network.   | Provides common-mode bypass to the input signal.                                         |
-| JU15, JU24 | Open     | None.                                                                                      | Differential termination only.                                                           |
-| JU16       | Open     | VCC not connected.                                                                         | U1 is not connected to the power source.                                                 |
-| JU16       | Closed   | VCC to VCC1.                                                                               | Power is supplied to U1.                                                                 |
-| JU17       | Closed   | VCC1 and VCC2 power planes are connected together.                                         | Operable with one power supply (a short is required at R41 pads to connect the grounds). |
-| JU17       | Open     | VCC1 and VCC2 power planes are isolated.                                                   | Circuit 1 and circuit 2 require separate power supplies.                                 |
-| JU18       | 1 & 2    | PWRDN to VCC2.                                                                             | U2 is enabled.                                                                           |
-| JU18       | 2 & 3    | PWRDN to GND2.                                                                             | U2 is disabled.                                                                          |
+| JUMPER | STATUS | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| JU1 | 1 & 2 | PWRDN to VCC1. | U1 is enabled. |
+| JU1 | 2 & 3 | PWRDN to GND1. | U1 is disabled. |
+| JU14, JU23 | Closed | INA1, INB1, INA2, and INB2 SMA connectors are terminated to ground with a 49.9 Ω resistor. | U1 and U2 inputs are terminated for single-ended input signals. |
+| JU14, JU23 | Open | None. | U1 and U2 receivers are terminated with 100 Ω for an LVDS signal. |
+| JU15, JU24 | Closed | INA1, INB1, INA2, and INB2 SMA connectors are connected to a common-mode bypass network. | Provides common-mode bypass to the input signal. |
+| JU15, JU24 | Open | None. | Differential termination only. |
+| JU16 | Open | VCC not connected. | U1 is not connected to the power source. |
+| JU16 | Closed | VCC to VCC1. | Power is supplied to U1. |
+| JU17 | Closed | VCC1 and VCC2 power planes are connected together. | Operable with one power supply (a short is required at R41 pads to connect the grounds). |
+| JU17 | Open | VCC1 and VCC2 power planes are isolated. | Circuit 1 and circuit 2 require separate power supplies. |
+| JU18 | 1 & 2 | PWRDN to VCC2. | U2 is enabled. |
+| JU18 | 2 & 3 | PWRDN to GND2. | U2 is disabled. |
 
 <!-- image -->
 
@@ -172,13 +172,13 @@ All  signal  lines  are  50 Ω controlled-impedance traces. All of the differen
 
 Table 2. Circuit 2 Output Signals and Connections
 
-| DRIVER   | NONINVERTING SIGNAL   | INVERTING SIGNAL   | CONNECTOR                                   |
-|----------|-----------------------|--------------------|---------------------------------------------|
-| 1        | OUTA1                 | OUTB1              | SMA connector                               |
-| 2*       | Pin 2, JU19           | Pin 1, JU19        | Plated through holes for twisted- wire pair |
-| 3*       | Pin 1, JU20           | Pin 2, JU20        | Plated through holes for twisted- wire pair |
-| 4        | OUTA2                 | OUTB2              | SMA connector                               |
-| 5        | JU13                  | JU13               | Differential signal probe pins              |
+| DRIVER | NONINVERTING SIGNAL | INVERTING SIGNAL | CONNECTOR |
+| - | - | - | - |
+| 1 | OUTA1 | OUTB1 | SMA connector |
+| 2* | Pin 2, JU19 | Pin 1, JU19 | Plated through holes for twisted- wire pair |
+| 3* | Pin 1, JU20 | Pin 2, JU20 | Plated through holes for twisted- wire pair |
+| 4 | OUTA2 | OUTB2 | SMA connector |
+| 5 | JU13 | JU13 | Differential signal probe pins |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

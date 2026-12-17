@@ -144,50 +144,50 @@ These four phase hybrid stepper motors are optimized for microstepping and give 
 
 Table 1.1: Motor technical data
 
-| Specifications                        | Parameter       | Units   | QSH6018    | QSH6018    | QSH6018    | QSH6018    |
-|---------------------------------------|-----------------|---------|------------|------------|------------|------------|
-|                                       |                 |         | -45-28-110 | -56-28-165 | -65-28-210 | -86-28-310 |
-| Rated Voltage                         | V RATED         | V       | 2.1        | 2.52       | 3.36       | 4.17       |
-| Rated Phase Current (nominal)         | I RMS_RATED_NOM | A       | 2.8        | 2.8        | 2.8        | 2.8        |
-| Rated Phase Current (max. continuous) | I RMS_RATED_MAX | A       | 3.0        | 3.0        | 3.0        | 3.0        |
-| Phase Resistance at 20°C              | R COIL          | Ω       | 0.75       | 0.9        | 1.2        | 1.5        |
-| Phase Inductance (typ.)               |                 | mH      | 2          | 3.6        | 4.6        | 6.8        |
-| Holding Torque (typ.)                 |                 | Nm      | 1.1        | 1.65       | 2.1        | 3.1        |
-|                                       |                 | oz in   | 156        | 233        | 297        | 439        |
-| Detent Torque                         |                 | Ncm     |            |            |            |            |
-| Rotor Inertia                         |                 | gcm 2   | 275        | 400        | 570        | 840        |
-| Weight (Mass)                         |                 | Kg      | 0.6        | 0.77       | 1.2        | 1.4        |
-| Insulation Class                      |                 |         | B          | B          | B          | B          |
-| Insulation Resistance                 |                 | Ω       | 100M       | 100M       | 100M       | 100M       |
-| Dialectic Strength (for one minute)   |                 | VAC     | 500        | 500        | 500        | 500        |
-| Connection Wires                      |                 | N°      | 4          | 4          | 4          | 4          |
-| Max applicable Voltage                |                 | V       | 75         | 75         | 75         | 75         |
-| Step Angle                            |                 | °       | 1.8        | 1.8        | 1.8        | 1.8        |
-| Step angle Accuracy                   |                 | %       | 5          | 5          | 5          | 5          |
-| Flange Size (max.)                    |                 | mm      | 60.5       | 60.5       | 60.5       | 60.5       |
-| Motor Length (max.)                   | L MAX           | mm      | 45.0       | 56.0       | 65.0       | 86.0       |
-| Axis Diameter                         |                 | mm      | 7.5        | 7.5        | 7.5        | 7.5        |
-| Axis Length                           |                 | mm      | 22.4       | 22.4       | 22.4       | 22.4       |
-| Axis D-cut (0.5mm depth)              |                 | mm      | 20.0       | 20.0       | 20.0       | 20.0       |
-| Shaft Radial Play (450g load)         |                 | mm      | 0.02       | 0.02       | 0.02       | 0.02       |
-| Shaft Axial Play (450g load)          |                 | mm      | 0.08       | 0.08       | 0.08       | 0.08       |
-| Maximum Radial Force                  |                 | N       | 75         | 75         | 75         | 75         |
-| Maximum Axial Force                   |                 | N       | 15         | 15         | 15         | 15         |
-| Ambient Temperature                   |                 | °C      | -20..+50   | -20..+50   | -20..+50   | -20..+50   |
-| Temp Rise (rated current, 2 phase on) |                 | °C      | max. 80    | max. 80    | max. 80    | max. 80    |
-| Winding Thermal Time Constant         |                 |         |            |            |            |            |
-| Surface Thermal Time Constant         |                 |         |            |            |            |            |
+| Specifications | Parameter | Units | QSH6018 | QSH6018 | QSH6018 | QSH6018 |
+| - | - | - | - | - | - | - |
+|  |  |  | -45-28-110 | -56-28-165 | -65-28-210 | -86-28-310 |
+| Rated Voltage | V RATED | V | 2.1 | 2.52 | 3.36 | 4.17 |
+| Rated Phase Current (nominal) | I RMS_RATED_NOM | A | 2.8 | 2.8 | 2.8 | 2.8 |
+| Rated Phase Current (max. continuous) | I RMS_RATED_MAX | A | 3.0 | 3.0 | 3.0 | 3.0 |
+| Phase Resistance at 20°C | R COIL | Ω | 0.75 | 0.9 | 1.2 | 1.5 |
+| Phase Inductance (typ.) |  | mH | 2 | 3.6 | 4.6 | 6.8 |
+| Holding Torque (typ.) |  | Nm | 1.1 | 1.65 | 2.1 | 3.1 |
+|  |  | oz in | 156 | 233 | 297 | 439 |
+| Detent Torque |  | Ncm |  |  |  |  |
+| Rotor Inertia |  | gcm 2 | 275 | 400 | 570 | 840 |
+| Weight (Mass) |  | Kg | 0.6 | 0.77 | 1.2 | 1.4 |
+| Insulation Class |  |  | B | B | B | B |
+| Insulation Resistance |  | Ω | 100M | 100M | 100M | 100M |
+| Dialectic Strength (for one minute) |  | VAC | 500 | 500 | 500 | 500 |
+| Connection Wires |  | N° | 4 | 4 | 4 | 4 |
+| Max applicable Voltage |  | V | 75 | 75 | 75 | 75 |
+| Step Angle |  | ° | 1.8 | 1.8 | 1.8 | 1.8 |
+| Step angle Accuracy |  | % | 5 | 5 | 5 | 5 |
+| Flange Size (max.) |  | mm | 60.5 | 60.5 | 60.5 | 60.5 |
+| Motor Length (max.) | L MAX | mm | 45.0 | 56.0 | 65.0 | 86.0 |
+| Axis Diameter |  | mm | 7.5 | 7.5 | 7.5 | 7.5 |
+| Axis Length |  | mm | 22.4 | 22.4 | 22.4 | 22.4 |
+| Axis D-cut (0.5mm depth) |  | mm | 20.0 | 20.0 | 20.0 | 20.0 |
+| Shaft Radial Play (450g load) |  | mm | 0.02 | 0.02 | 0.02 | 0.02 |
+| Shaft Axial Play (450g load) |  | mm | 0.08 | 0.08 | 0.08 | 0.08 |
+| Maximum Radial Force |  | N | 75 | 75 | 75 | 75 |
+| Maximum Axial Force |  | N | 15 | 15 | 15 | 15 |
+| Ambient Temperature |  | °C | -20..+50 | -20..+50 | -20..+50 | -20..+50 |
+| Temp Rise (rated current, 2 phase on) |  | °C | max. 80 | max. 80 | max. 80 | max. 80 |
+| Winding Thermal Time Constant |  |  |  |  |  |  |
+| Surface Thermal Time Constant |  |  |  |  |  |  |
 
 ## 2 Order Codes
 
 Table 2.1: Order codes
 
-| Order code                            | Description                           | Dimensions (mm 3 )   |
-|---------------------------------------|---------------------------------------|----------------------|
-| QMot Steppermotor 60 mm, 2.8A, 1.10Nm | 60 x 60 x 45                          | QSH6018-45-28-110    |
-| QMot Steppermotor 60 mm, 2.8A, 1.65Nm | 60 x 60 x 56                          | QSH6018-56-28-165    |
-| QMot Steppermotor 60 mm, 2.8A, 2.10Nm | 60 x 60 x 65                          | QSH6018-65-28-210    |
-| QSH6018-86-28-310                     | QMot Steppermotor 60 mm, 2.8A, 3.10Nm | 60 x 60 x 86         |
+| Order code | Description | Dimensions (mm 3 ) |
+| - | - | - |
+| QMot Steppermotor 60 mm, 2.8A, 1.10Nm | 60 x 60 x 45 | QSH6018-45-28-110 |
+| QMot Steppermotor 60 mm, 2.8A, 1.65Nm | 60 x 60 x 56 | QSH6018-56-28-165 |
+| QMot Steppermotor 60 mm, 2.8A, 2.10Nm | 60 x 60 x 65 | QSH6018-65-28-210 |
+| QSH6018-86-28-310 | QMot Steppermotor 60 mm, 2.8A, 3.10Nm | 60 x 60 x 86 |
 
 ## 3 Mechanical Dimensions
 
@@ -195,12 +195,12 @@ Table 2.1: Order codes
 
 Table 3.1: Lead wire configuration
 
-| Cable type   | Gauge        | Coil   | Function           | Length       |
-|--------------|--------------|--------|--------------------|--------------|
-| Black        | UL1430 AWG22 | A      | Motor coil A pin 1 | 300mm+/-10mm |
-| Green        | UL1430 AWG22 | A-     | Motor coil A pin 2 | 300mm+/-10mm |
-| Red          | UL1430 AWG22 | B      | Motor coil B pin 1 | 300mm+/-10mm |
-| Blue         | UL1430 AWG22 | B-     | Motor coil B pin 2 | 300mm+/-10mm |
+| Cable type | Gauge | Coil | Function | Length |
+| - | - | - | - | - |
+| Black | UL1430 AWG22 | A | Motor coil A pin 1 | 300mm+/-10mm |
+| Green | UL1430 AWG22 | A- | Motor coil A pin 2 | 300mm+/-10mm |
+| Red | UL1430 AWG22 | B | Motor coil B pin 1 | 300mm+/-10mm |
+| Blue | UL1430 AWG22 | B- | Motor coil B pin 2 | 300mm+/-10mm |
 
 ## 3.2 Dimensions
 
@@ -264,17 +264,17 @@ Basically, the motor torque is proportional to the motor current if the current 
 
 Table 5.1: Motor current settings
 
-| Percentage rated current   | of   | Percentage motor torque   | of Percentage of static motor power dissipation   | Comment                                                                              |
-|----------------------------|------|---------------------------|---------------------------------------------------|--------------------------------------------------------------------------------------|
-| 150%                       |      | ≤150%                     | 225%                                              | Limit operation to a few seconds                                                     |
-| 125%                       |      | 125%                      | 156%                                              | Operation possible for a limited time                                                |
-| 100%                       |      | 100%                      | 100% = 2 * I RMS_RATED * R COIL                   | Normal operation                                                                     |
-| 85%                        |      | 85%                       | 72%                                               | Normal operation                                                                     |
-| 75%                        |      | 75%                       | 56%                                               | Normal operation                                                                     |
-| 50%                        |      | 50%                       | 25%                                               | Reduced microstep exactness due to torque reducing in the magnitude of detent torque |
-| 38%                        |      | 38%                       | 14%                                               | - ' -                                                                                |
-| 25%                        |      | 25%                       | 6%                                                | - ' -                                                                                |
-| 0%                         |      | see detent torque         | 0%                                                | Motor might lose position if the application's friction is too low                   |
+| Percentage rated current | of | Percentage motor torque | of Percentage of static motor power dissipation | Comment |
+| - | - | - | - | - |
+| 150% |  | ≤150% | 225% | Limit operation to a few seconds |
+| 125% |  | 125% | 156% | Operation possible for a limited time |
+| 100% |  | 100% | 100% = 2 * I RMS_RATED * R COIL | Normal operation |
+| 85% |  | 85% | 72% | Normal operation |
+| 75% |  | 75% | 56% | Normal operation |
+| 50% |  | 50% | 25% | Reduced microstep exactness due to torque reducing in the magnitude of detent torque |
+| 38% |  | 38% | 14% | - ' - |
+| 25% |  | 25% | 6% | - ' - |
+| 0% |  | see detent torque | 0% | Motor might lose position if the application's friction is too low |
 
 ## 5.2.1 Choosing the Optimum Current Setting
 
@@ -304,11 +304,11 @@ For a chopper driver, consider the following corner values for the driver supply
 
 Table 5.2: Driver supply voltage considerations
 
-| Parameter                           | Value                                  | Comment                                                                                                                                                                                                        |
-|-------------------------------------|----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Minimum driver supply voltage       | 2 * U COIL_NOM                         | Very limited motor velocity. Only slow movement without torque reduction. Chopper noise might become audible.                                                                                                  |
-| Optimum driver supply voltage       | ≥ 4 * U COIL_NOM and ≤ 22 * U COIL_NOM | Choose the best fitting voltage in this range using the motor torque curve and the driver data. You can scale the torque curve proportionally to the actual driver supply voltage.                             |
-| Maximum rated driver supply voltage | 25 * U COIL_NOM                        | When exceeding this value, the magnetic switching losses in the motor reach a relevant magnitude and the motor might get too hot at nominal current. Thus, there is no benefit in further raising the voltage. |
+| Parameter | Value | Comment |
+| - | - | - |
+| Minimum driver supply voltage | 2 * U COIL_NOM | Very limited motor velocity. Only slow movement without torque reduction. Chopper noise might become audible. |
+| Optimum driver supply voltage | ≥ 4 * U COIL_NOM and ≤ 22 * U COIL_NOM | Choose the best fitting voltage in this range using the motor torque curve and the driver data. You can scale the torque curve proportionally to the actual driver supply voltage. |
+| Maximum rated driver supply voltage | 25 * U COIL_NOM | When exceeding this value, the magnetic switching losses in the motor reach a relevant magnitude and the motor might get too hot at nominal current. Thus, there is no benefit in further raising the voltage. |
 
 ## 5.3.1 Determining if the Given Driver Voltage is Sufficient
 
@@ -340,12 +340,12 @@ While  the  motor  performance  curves  are  depicted  for  fullstepping  and  h
 
 Table 5.3 Comparing microstepping and fullstepping
 
-| Driver Scheme                                               | Resolution                                | Velocity range                                                          | Torque                                                                       | Comments                                                              |
-|-------------------------------------------------------------|-------------------------------------------|-------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| Fullstepping                                                | 200 steps per rotation                    | Low to very high. Skip resonance areas in low to medium velocity range. | Full torque if dampener used, otherwise re- duced torque in re- sonance area | Audible noise especially at low velocities                            |
-| Halfstepping                                                | 200 steps per rotation * 2                | Low to very high. Skip resonance areas in low to medium velocity range. | Full torque if dampener used, otherwise re- duced torque in re- sonance area | Audible noise especially at low velocities                            |
-| Microstepping                                               | 200 * (number of microsteps) per rotation | Low to high.                                                            | Reduced torque at very high velocity                                         | Low noise, smooth motor behavior                                      |
-| Mixed: Micro- stepping and fullstepping for high velocities | 200 * (number of microsteps) per rotation | Low to very high.                                                       | Full torque                                                                  | At high velocities, there is no audible difference for full- stepping |
+| Driver Scheme | Resolution | Velocity range | Torque | Comments |
+| - | - | - | - | - |
+| Fullstepping | 200 steps per rotation | Low to very high. Skip resonance areas in low to medium velocity range. | Full torque if dampener used, otherwise re- duced torque in re- sonance area | Audible noise especially at low velocities |
+| Halfstepping | 200 steps per rotation * 2 | Low to very high. Skip resonance areas in low to medium velocity range. | Full torque if dampener used, otherwise re- duced torque in re- sonance area | Audible noise especially at low velocities |
+| Microstepping | 200 * (number of microsteps) per rotation | Low to high. | Reduced torque at very high velocity | Low noise, smooth motor behavior |
+| Mixed: Micro- stepping and fullstepping for high velocities | 200 * (number of microsteps) per rotation | Low to very high. | Full torque | At high velocities, there is no audible difference for full- stepping |
 
 Microstepping  gives  the  best  performance  for  most  applications  and  can  be  considered  as  state-of-the  art. However, fullstepping allows some ten percent higher motor velocities, when compared to microstepping. A combination  of  microstepping  at  low  and  medium  velocities  and  fullstepping  at  high  velocities  gives  best performance at all velocities and is most universal. Most TRINAMIC driver modules support all three modes.
 
@@ -365,14 +365,14 @@ Following table shows settings for highest reachable fullstep velocities.
 
 Table 6.1: Optimum motor settings
 
-| Optimum Motor Settings                          | Motor   | Unit   | QSH6018    | QSH6018    |
-|-------------------------------------------------|---------|--------|------------|------------|
-|                                                 | voltage |        | -65-28-210 | -86-28-310 |
-| Motor current (RMS)                             |         | A      | 2.8        | 2.8        |
-| Maximum microstep velocity = Fullstep threshold | 24      | RPS    | 1.907      | 1.144      |
-| Maximum fullstep velocity                       | 24      | RPS    | 3.815      | 2.575      |
-| Maximum microstep velocity = Fullstep threshold | 48      | RPS    | 2.861      | 2.003      |
-| Maximum fullstep velocity                       | 48      | RPS    | 7.629      | 5.245      |
+| Optimum Motor Settings | Motor | Unit | QSH6018 | QSH6018 |
+| - | - | - | - | - |
+|  | voltage |  | -65-28-210 | -86-28-310 |
+| Motor current (RMS) |  | A | 2.8 | 2.8 |
+| Maximum microstep velocity = Fullstep threshold | 24 | RPS | 1.907 | 1.144 |
+| Maximum fullstep velocity | 24 | RPS | 3.815 | 2.575 |
+| Maximum microstep velocity = Fullstep threshold | 48 | RPS | 2.861 | 2.003 |
+| Maximum fullstep velocity | 48 | RPS | 7.629 | 5.245 |
 
 ## 7 Life Support Policy
 
@@ -392,17 +392,17 @@ Revision History
 
 Table 8.1: Documentation revision
 
-|   Version | Comment         | Description                                                                                |
-|-----------|-----------------|--------------------------------------------------------------------------------------------|
-|      1    | Initial Release |                                                                                            |
-|      1.01 | 2007-JUN-07     | Chapter 5 Optimum motor settings added                                                     |
-|      1.02 | 2007-NOV-07     | Chapter 5.4 added                                                                          |
-|      1.03 | 2008-FEB-08     | New motors added                                                                           |
-|      1.04 | 2010-OCT-14     | Minor changes                                                                              |
-|      1.05 | 2011-MAR-19     | Dimensions updated, new front page                                                         |
-|      1.06 | 2011-DEC-06     | Features corrected                                                                         |
-|      1.07 | 2012-FEB-14     | Axis diameter corrected                                                                    |
-|      1.08 | 2014-SEP-04     | Changes related to the design. Tolerances for axis diameter corrected + clarified          |
-|      1.09 | 2019-DEC-11     | Motor wire type updated to UL1430 Motor drawings updated. TMCM-109 settings table removed. |
-|      1.1  | 2020-AUG-13     | Motor cable length information added. Thermal time constant information added.             |
-|      1.2  | 2023-APR-24     | Typos and layout corrected.                                                                |
+| Version | Comment | Description |
+| - | - | - |
+| 1 | Initial Release |  |
+| 1.01 | 2007-JUN-07 | Chapter 5 Optimum motor settings added |
+| 1.02 | 2007-NOV-07 | Chapter 5.4 added |
+| 1.03 | 2008-FEB-08 | New motors added |
+| 1.04 | 2010-OCT-14 | Minor changes |
+| 1.05 | 2011-MAR-19 | Dimensions updated, new front page |
+| 1.06 | 2011-DEC-06 | Features corrected |
+| 1.07 | 2012-FEB-14 | Axis diameter corrected |
+| 1.08 | 2014-SEP-04 | Changes related to the design. Tolerances for axis diameter corrected + clarified |
+| 1.09 | 2019-DEC-11 | Motor wire type updated to UL1430 Motor drawings updated. TMCM-109 settings table removed. |
+| 1.1 | 2020-AUG-13 | Motor cable length information added. Thermal time constant information added. |
+| 1.2 | 2023-APR-24 | Typos and layout corrected. |

@@ -55,10 +55,10 @@ The MAX16171 EV kit provides a jumper (J1) to enable or  disable  the  MAX16171.
 
 ## Table 1. EN Input (J1)
 
-| SHUNT POSITION   | DESCRIPTION         |
-|------------------|---------------------|
-| Installed*       | Enabled. VEN = VIN  |
-| Not Installed    | Disabled. VEN = GND |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed* | Enabled. VEN = VIN |
+| Not Installed | Disabled. VEN = GND |
 
 * Default Position
 
@@ -78,24 +78,24 @@ Note: These optional components are not necessary for the proper operation of th
 
 ## Component List
 
-| PART   |   QTY | DESCRIPTION                                                                                                             |
-|--------|-------|-------------------------------------------------------------------------------------------------------------------------|
-| C1     |     2 | 0.1µF ±10%, 100V X7R ceramic capacitors (1206) Murata: GRM319R72A104KA01 TDK: C3216X7R2A104K160AA Kemet: C1206C104K1RAC |
-| C2     |     0 | Not installed. Ceramic capacitor (1206)                                                                                 |
-| C3     |     0 | Not installed. Ceramic capacitor (1206)                                                                                 |
-| C4     |     1 | 100µF ±20%, 80V (Case 1213), Aluminum Electrolytic, Vishay: MAL214699706E3                                              |
-| D1     |     0 | Not installed. TVS diode                                                                                                |
-| D2     |     0 | Not installed. TVS diode                                                                                                |
-| D4     |     0 | Not installed. Schottky diode (SOD123)                                                                                  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 2 | 0.1µF ±10%, 100V X7R ceramic capacitors (1206) Murata: GRM319R72A104KA01 TDK: C3216X7R2A104K160AA Kemet: C1206C104K1RAC |
+| C2 | 0 | Not installed. Ceramic capacitor (1206) |
+| C3 | 0 | Not installed. Ceramic capacitor (1206) |
+| C4 | 1 | 100µF ±20%, 80V (Case 1213), Aluminum Electrolytic, Vishay: MAL214699706E3 |
+| D1 | 0 | Not installed. TVS diode |
+| D2 | 0 | Not installed. TVS diode |
+| D4 | 0 | Not installed. Schottky diode (SOD123) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE               |
-|----------------------------------------|--------------|-----------------------|
-| Wurth Electronics Inc.                 | 248 756-5355 | www.we-online.com     |
-| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com        |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com |
-| Vishay Semiconductors                  | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Wurth Electronics Inc. | 248 756-5355 | www.we-online.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay Semiconductors | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -103,23 +103,23 @@ Indicate that you are using the MAX16171 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16171EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 Evaluates: MAX16171
 
-| PART                            |   QTY | DESCRIPTION                                                                                       |
-|---------------------------------|-------|---------------------------------------------------------------------------------------------------|
-| GATE                            |     1 | Test Point Keystone 5012                                                                          |
-| ICGND, IN, OUT, PWRGND, PWRGND1 |     5 | 20G bus wire formed into 'U' shape loop; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
-| IN1, OUT1, PGND, TP2            |     4 | Banana Jacks                                                                                      |
-| J1                              |     1 | Banana Jacks                                                                                      |
-| Q1                              |     1 | 100V, 75A, N-channel MOSFET (TO-263) Vishay: SQM70060EL_GE3                                       |
-| U1                              |     4 | MAX16171ATA+                                                                                      |
-| -                               |     1 | PCB: MAX16171 EVALUATION KIT                                                                      |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| GATE | 1 | Test Point Keystone 5012 |
+| ICGND, IN, OUT, PWRGND, PWRGND1 | 5 | 20G bus wire formed into 'U' shape loop; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| IN1, OUT1, PGND, TP2 | 4 | Banana Jacks |
+| J1 | 1 | Banana Jacks |
+| Q1 | 1 | 100V, 75A, N-channel MOSFET (TO-263) Vishay: SQM70060EL_GE3 |
+| U1 | 4 | MAX16171ATA+ |
+| - | 1 | PCB: MAX16171 EVALUATION KIT |
 
 │
 
@@ -151,9 +151,9 @@ MAX16171 EV Kit PCB Layout-Bottom View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

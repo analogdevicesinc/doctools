@@ -79,11 +79,11 @@ For MAXM15462 to turn on at 5.4V input, the Resistor R2 is calculated to be 634k
 
 ## Table 1. UVLO Enable/Disable Configuration (J1)
 
-| POSITION       | EN/UVLO PIN                                                 | MAXM15462_ OUTPUT                                     |
-|----------------|-------------------------------------------------------------|-------------------------------------------------------|
+| POSITION | EN/UVLO PIN | MAXM15462_ OUTPUT |
+| - | - | - |
 | Not Installed* | Connected to the center node of resistor-divider R1 and R2. | Programmed to startup at desired input-voltage level. |
-| 1-2            | Connected to V IN                                           | Enabled if V IN is greater than V IN(MIN).            |
-| 2-3            | Connected to GND                                            | Disabled                                              |
+| 1-2 | Connected to V IN | Enabled if V IN is greater than V IN(MIN). |
+| 2-3 | Connected to GND | Disabled |
 
 *Default position
 
@@ -115,9 +115,9 @@ An  internal  regulator  provides  a  5V  nominal  supply  to power the internal
 
 ## Table 2. Mode of Operation (J2)
 
-| POSITION       | MODE PIN                                       |
-|----------------|------------------------------------------------|
-| 1-2            | Operates in PWM mode.                          |
+| POSITION | MODE PIN |
+| - | - |
+| 1-2 | Operates in PWM mode. |
 | Not Installed* | Operates in PFM mode at light-load conditions. |
 
 ## EV Kit Performance Report
@@ -166,30 +166,30 @@ OUTPUT VOLTAGE vs. INPUT VOLTAGE (V OUT = 3.3V, PWM MODE)
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM15462EVKIT# | EV Kit |
 
 ## MAXM15462 3.3V EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATION   | Description                                                   | Manufacturer Partnumber-1           | Manufacturer Partnumber-2      |
-|--------|-------|---------------|---------------------------------------------------------------|-------------------------------------|--------------------------------|
-|      1 |     1 | C1            | 0.1µF±10%,50V, X7R ceramic capacitor (0603)                   | SAMSUNG ELECTRONICS CL10B104KB8NFNC |                                |
-|      2 |     1 | C2            | 4.7µF±20%,50V, Aluminimum Capacitor                           | NICHICON UUD1H4R7MCL                |                                |
-|      3 |     1 | C3            | 1µF±10%,50V, X7R ceramic capacitor (0805)                     | MURATA GRM21BR71H105KA12            | TDK C2012X7R1H105K085AC        |
-|      4 |     1 | C4            | 1µF±10%,16V, X7R ceramic capacitor (0603)                     | MURATA GRM188R71C105KA12            | TDK C1608X7R1C105K             |
-|      5 |     1 | C5            | 10µF±10%,6.3V, X7R ceramic capacitor (1206)                   | MURATA GRM31CR70J106K               |                                |
-|      6 |     1 | C6            | OPEN (OPTIONAL : 0.1μF±10%,50V, X7R ceramic capacitor (0603)) | Murata GRM188R71H104KA93            |                                |
-|      7 |     1 | R1            | 2.2M Ω ±1% resistor (0402)                                    | VISHAY DALE CRCW04022M20FK          |                                |
-|      8 |     1 | R2            | 634kΩ ±1% resistor (0402)                                     | VISHAY DALE CRCW0402634KFK          |                                |
-|      9 |     1 | R3            | 200kΩ ±1% resistor (0402)                                     | VISHAY DALE CRCW0402200KFK          |                                |
-|     10 |     1 | R4            | 75kΩ ±1% resistor (0402)                                      | VISHAY DALE CRCW040275K0FK          |                                |
-|     11 |     1 | R5            | 100kΩ ±1% resistor (0402)                                     | VISHAY DALE CRCW0402100KFK          | YAGEO PHICOMP RC0402FR-07100KL |
-|     12 |     1 | U1            | MAXM15462, 10-pin micro-SLIC Power Module                     | MAXIM MAXM15462AMB+T                |                                |
-|     13 |     1 | L1            | OPTIONAL : 82µH Shielded Wirewound Inductor(2016)             | Murata LQH2MPN820MGRL               |                                |
-|     14 |     1 | C7            | OPTIONAL : 0.1μF±10%,50V, X7R ceramic capacitor (0603)        | Murata GRM188R71H104KA93            |                                |
-|     15 |     1 | C8            | OPTIONAL : 0.47μF±10%,50V, X7R ceramic capacitor (0805)       | Murata GRM21BR71H474KA88            |                                |
-|     16 |     1 | C9            | OPTIONAL : 1μF±10%,50V, X7R ceramic capacitor (0805)          | Murata GRM21BR71H105KA12            |                                |
+| ITEM | QTY | DESIGNATION | Description | Manufacturer Partnumber-1 | Manufacturer Partnumber-2 |
+| - | - | - | - | - | - |
+| 1 | 1 | C1 | 0.1µF±10%,50V, X7R ceramic capacitor (0603) | SAMSUNG ELECTRONICS CL10B104KB8NFNC |  |
+| 2 | 1 | C2 | 4.7µF±20%,50V, Aluminimum Capacitor | NICHICON UUD1H4R7MCL |  |
+| 3 | 1 | C3 | 1µF±10%,50V, X7R ceramic capacitor (0805) | MURATA GRM21BR71H105KA12 | TDK C2012X7R1H105K085AC |
+| 4 | 1 | C4 | 1µF±10%,16V, X7R ceramic capacitor (0603) | MURATA GRM188R71C105KA12 | TDK C1608X7R1C105K |
+| 5 | 1 | C5 | 10µF±10%,6.3V, X7R ceramic capacitor (1206) | MURATA GRM31CR70J106K |  |
+| 6 | 1 | C6 | OPEN (OPTIONAL : 0.1μF±10%,50V, X7R ceramic capacitor (0603)) | Murata GRM188R71H104KA93 |  |
+| 7 | 1 | R1 | 2.2M Ω ±1% resistor (0402) | VISHAY DALE CRCW04022M20FK |  |
+| 8 | 1 | R2 | 634kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402634KFK |  |
+| 9 | 1 | R3 | 200kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402200KFK |  |
+| 10 | 1 | R4 | 75kΩ ±1% resistor (0402) | VISHAY DALE CRCW040275K0FK |  |
+| 11 | 1 | R5 | 100kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402100KFK | YAGEO PHICOMP RC0402FR-07100KL |
+| 12 | 1 | U1 | MAXM15462, 10-pin micro-SLIC Power Module | MAXIM MAXM15462AMB+T |  |
+| 13 | 1 | L1 | OPTIONAL : 82µH Shielded Wirewound Inductor(2016) | Murata LQH2MPN820MGRL |  |
+| 14 | 1 | C7 | OPTIONAL : 0.1μF±10%,50V, X7R ceramic capacitor (0603) | Murata GRM188R71H104KA93 |  |
+| 15 | 1 | C8 | OPTIONAL : 0.47μF±10%,50V, X7R ceramic capacitor (0805) | Murata GRM21BR71H474KA88 |  |
+| 16 | 1 | C9 | OPTIONAL : 1μF±10%,50V, X7R ceramic capacitor (0805) | Murata GRM21BR71H105KA12 |  |
 
 Evaluates: MAXM15462 3.3V
 
@@ -197,14 +197,14 @@ Output-Voltage Application
 
 ## Component Suppliers
 
-| SUPPLIER                 | WEBSITE                  |
-|--------------------------|--------------------------|
-| Murata Americas          | www.murata.com           |
-| NEC TOKIN America, Inc.  | www.nec-tokinamerica.com |
-| Panasonic Corp.          | www.panasonic.com        |
-| SANYO Electric Co., Ltd. | www.sanyodevice.com      |
-| TDK Corp.                | www.component.tdk.com    |
-| TOKOAmerica, Inc.        | www.tokoam.com           |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| NEC TOKIN America, Inc. | www.nec-tokinamerica.com |
+| Panasonic Corp. | www.panasonic.com |
+| SANYO Electric Co., Ltd. | www.sanyodevice.com |
+| TDK Corp. | www.component.tdk.com |
+| TOKOAmerica, Inc. | www.tokoam.com |
 
 Note: Indicate that you are using the MAXM15462 when contacting these component suppliers.
 
@@ -256,10 +256,10 @@ MAXM15462 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                    | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 10/17           | Initial release                                                                                                                                                                                | -               |
-|                 1 | 11/18           | Updated Features, Adjusting Output Voltage, Hot Plug-In and Long Input Cables, and Bill of Materials sections; added TOC11, TOC12, Figure 1, and Electro- Magnetic Interference (EMI) section. | 1-2, 4-5        |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/17 | Initial release | - |
+| 1 | 11/18 | Updated Features, Adjusting Output Voltage, Hot Plug-In and Long Input Cables, and Bill of Materials sections; added TOC11, TOC12, Figure 1, and Electro- Magnetic Interference (EMI) section. | 1-2, 4-5 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

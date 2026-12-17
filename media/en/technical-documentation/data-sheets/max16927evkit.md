@@ -43,8 +43,8 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16927EVKIT+ | EV Kit |
 
 1
@@ -53,43 +53,43 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                    |
-|-----------------------------|-------|--------------------------------------------------------------------------------|
-| C1, C4, C5, C22, C24        |     5 | 10 F F Q 20%, 25V X7R ceramic capacitors (1210) Murata GRM32DR71E106M          |
-| C2, C3, C14, C17, C25, C27  |     6 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K         |
-| C6, C12, C13, C16, C21, C29 |     6 | 1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K           |
-| C7                          |     1 | 4.7 F F Q 20%, 50V X7R ceramic capacitor (1210) Murata GRM32ER71H475M          |
-| C8, C11                     |     2 | 220pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H221K           |
-| C9, C10                     |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C1H220J             |
-| C15                         |     1 | 47 F F Q 20%, 25V aluminum electrolytic capacitor (6.3mm x 6mm) SANYO 25CE47AX |
-| C18, C19                    |     2 | 22 F F Q 20%, 25V X7R ceramic capacitors (1210) Murata GRM32ER71E226M          |
-| C20, C32                    |     2 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A105K           |
-| C23, C34                    |     0 | Not installed, ceramic capacitors (1210)                                       |
-| C26                         |     1 | 4.7 F F Q 20%, 25V X5R ceramic capacitor (1206) Murata GRM31CR71E475M          |
-| C30, C31, C33, C35, C36     |     0 | Not installed, ceramic capacitors (0805)                                       |
-| C37, C38                    |     0 | Not installed, ceramic capacitors (1206)                                       |
-| C101, C103-C110, C117, C121 |    11 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C5, C22, C24 | 5 | 10 F F Q 20%, 25V X7R ceramic capacitors (1210) Murata GRM32DR71E106M |
+| C2, C3, C14, C17, C25, C27 | 6 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C6, C12, C13, C16, C21, C29 | 6 | 1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K |
+| C7 | 1 | 4.7 F F Q 20%, 50V X7R ceramic capacitor (1210) Murata GRM32ER71H475M |
+| C8, C11 | 2 | 220pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H221K |
+| C9, C10 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C1H220J |
+| C15 | 1 | 47 F F Q 20%, 25V aluminum electrolytic capacitor (6.3mm x 6mm) SANYO 25CE47AX |
+| C18, C19 | 2 | 22 F F Q 20%, 25V X7R ceramic capacitors (1210) Murata GRM32ER71E226M |
+| C20, C32 | 2 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A105K |
+| C23, C34 | 0 | Not installed, ceramic capacitors (1210) |
+| C26 | 1 | 4.7 F F Q 20%, 25V X5R ceramic capacitor (1206) Murata GRM31CR71E475M |
+| C30, C31, C33, C35, C36 | 0 | Not installed, ceramic capacitors (0805) |
+| C37, C38 | 0 | Not installed, ceramic capacitors (1206) |
+| C101, C103-C110, C117, C121 | 11 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                |
-|--------------------|-------|------------------------------------------------------------------------------------------------------------|
-| C102, C113, C115   |     3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M                                     |
-| C111, C112         |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J                                         |
-| C114, C122-C127    |     7 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K                                       |
-| C116               |     1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K                                     |
-| C118, C119         |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J                                         |
-| C120               |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K                                       |
-| D1, D2, D3         |     3 | 3A, 30V Schottky diodes (M-FLAT) Toshiba CMS02(TE12L,Q) (Top Mark: S2)                                     |
-| D4                 |     1 | 2A, 50V fast-recovery diode (SMB) Fairchild ES2A                                                           |
-| D5, D6             |     2 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000+ (Top Mark: C5C) |
-| D7                 |     1 | Red SMT LED (0603)                                                                                         |
-| D101               |     1 | Green SMT LED (0603)                                                                                       |
-| FB101              |     0 | Not installed, ferrite bead-short (PC trace) (0603)                                                        |
-| J1                 |     1 | 12-pin header                                                                                              |
-| JU1, JU2           |     2 | 2-pin headers                                                                                              |
-| JU4-JU8, JU14-JU17 |     9 | 3-pin headers                                                                                              |
-| JU9                |     1 | 4-pin, 3-way jumper                                                                                        |
-| JU10-JU13          |     4 | 5-pin, 4-way jumpers                                                                                       |
-| L1, L2             |     2 | 5.6 F H, 2A inductors Sumida CDRH6D26-5R6NC                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C102, C113, C115 | 3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M |
+| C111, C112 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C114, C122-C127 | 7 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C116 | 1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K |
+| C118, C119 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C120 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K |
+| D1, D2, D3 | 3 | 3A, 30V Schottky diodes (M-FLAT) Toshiba CMS02(TE12L,Q) (Top Mark: S2) |
+| D4 | 1 | 2A, 50V fast-recovery diode (SMB) Fairchild ES2A |
+| D5, D6 | 2 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000+ (Top Mark: C5C) |
+| D7 | 1 | Red SMT LED (0603) |
+| D101 | 1 | Green SMT LED (0603) |
+| FB101 | 0 | Not installed, ferrite bead-short (PC trace) (0603) |
+| J1 | 1 | 12-pin header |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU4-JU8, JU14-JU17 | 9 | 3-pin headers |
+| JU9 | 1 | 4-pin, 3-way jumper |
+| JU10-JU13 | 4 | 5-pin, 4-way jumpers |
+| L1, L2 | 2 | 5.6 F H, 2A inductors Sumida CDRH6D26-5R6NC |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -99,32 +99,32 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List (continued)
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                     |
-|-----------------------------|-------|---------------------------------------------------------------------------------|
-| L3                          |     1 | 3 F H, 3A inductor Sumida CDRH6D28-3R0                                          |
-| L4                          |     1 | 2.2 F H, 9A inductor Würth 744314330                                            |
-| L5                          |     0 | Not installed, inductor-short (PC trace) (CDRH6D28)                             |
-| N1                          |     1 | 20V, 0.9A n-channel MOSFET (SOT23) Fairchild FDV305N (Top mark 305)             |
-| P1, P101                    |     2 | -20V, -2.4A p-channel MOSFETs (3 SuperSOT) Fairchild FDN304P_NL (Top Mark: 304) |
-| Q1                          |     1 | npn bipolar transistor (SOT23) Fairchild MMBT3904_NL (Top Mark: 1A)             |
-| R1, R10, R31                |     3 | 100k I Q 5% resistors (0603)                                                    |
-| R2                          |     1 | 100k I Q 1% resistor (0603)                                                     |
-| R3                          |     1 | 715k I Q 1% resistor (0603)                                                     |
-| R4, R5                      |     2 | 47k I Q 5% resistors (0603)                                                     |
-| R6                          |     1 | 110k I Q 1% resistor (0603)                                                     |
-| R7                          |     1 | 10k I Q 1% resistor (0603)                                                      |
-| R8, R9, R16, R18, R19, R103 |     6 | 10k I Q 5% resistors (0603)                                                     |
-| R11                         |     1 | 71.5k I Q 1% resistor (0603)                                                    |
-| R12                         |     1 | 12.1k I Q 1% resistor (0603)                                                    |
-| R13                         |     1 | 6.8k I Q 5% resistor (0603)                                                     |
-| R14                         |     1 | 619k I Q 1% resistor (0603)                                                     |
-| R15                         |     1 | 51.1k I Q 1% resistor (0603)                                                    |
-| R17                         |     1 | 2k I Q 5% resistor (0603)                                                       |
-| R21, R34                    |     2 | 0 I Q 5% resistors (0805)                                                       |
-| R22, R23, R26-R30, R35, R36 |     0 | Not installed, resistors (0805)                                                 |
-| R24                         |     1 | 0 I Q 5% resistor (1206)                                                        |
-| R25                         |     0 | Not installed, resistor-short (PC trace) (1206)                                 |
-| R32, R33                    |     2 | 499k I Q 1% resistors (0603)                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L3 | 1 | 3 F H, 3A inductor Sumida CDRH6D28-3R0 |
+| L4 | 1 | 2.2 F H, 9A inductor Würth 744314330 |
+| L5 | 0 | Not installed, inductor-short (PC trace) (CDRH6D28) |
+| N1 | 1 | 20V, 0.9A n-channel MOSFET (SOT23) Fairchild FDV305N (Top mark 305) |
+| P1, P101 | 2 | -20V, -2.4A p-channel MOSFETs (3 SuperSOT) Fairchild FDN304P_NL (Top Mark: 304) |
+| Q1 | 1 | npn bipolar transistor (SOT23) Fairchild MMBT3904_NL (Top Mark: 1A) |
+| R1, R10, R31 | 3 | 100k I Q 5% resistors (0603) |
+| R2 | 1 | 100k I Q 1% resistor (0603) |
+| R3 | 1 | 715k I Q 1% resistor (0603) |
+| R4, R5 | 2 | 47k I Q 5% resistors (0603) |
+| R6 | 1 | 110k I Q 1% resistor (0603) |
+| R7 | 1 | 10k I Q 1% resistor (0603) |
+| R8, R9, R16, R18, R19, R103 | 6 | 10k I Q 5% resistors (0603) |
+| R11 | 1 | 71.5k I Q 1% resistor (0603) |
+| R12 | 1 | 12.1k I Q 1% resistor (0603) |
+| R13 | 1 | 6.8k I Q 5% resistor (0603) |
+| R14 | 1 | 619k I Q 1% resistor (0603) |
+| R15 | 1 | 51.1k I Q 1% resistor (0603) |
+| R17 | 1 | 2k I Q 5% resistor (0603) |
+| R21, R34 | 2 | 0 I Q 5% resistors (0805) |
+| R22, R23, R26-R30, R35, R36 | 0 | Not installed, resistors (0805) |
+| R24 | 1 | 0 I Q 5% resistor (1206) |
+| R25 | 0 | Not installed, resistor-short (PC trace) (1206) |
+| R32, R33 | 2 | 499k I Q 1% resistors (0603) |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -132,27 +132,27 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                          |
-|------------------|-------|----------------------------------------------------------------------|
-| R37, R101        |     2 | 0 I Q 5% resistors (0603)                                            |
-| R102             |     1 | 220 I Q 5% resistor (0603)                                           |
-| R104             |     1 | 2.2k I Q 5% resistor (0603)                                          |
-| R105             |     1 | 1.5k I Q 5% resistor (0603)                                          |
-| R106, R107       |     2 | 27 I Q 5% resistors (0603)                                           |
-| R108             |     1 | 1k I Q 5% resistor (0603)                                            |
-| U1               |     1 | TFT-LCD power supply (48 TQFN-EP*) Maxim MAX16927GTM/V+              |
-| U101             |     1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+              |
-| U102             |     1 | EEPROM, 93C46-type 3-wire (8 SO)                                     |
-| U103             |     1 | UART-to-USB converter (32 TQFP)                                      |
-| U104             |     1 | 3.3V, 300mA regulator (5 SOT23) Maxim MAX8888EZK33+ (Top Mark: ADQC) |
-| U105             |     1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV)   |
-| U106, U107, U108 |     3 | Low-voltage level translators (10 F MAX M ) Maxim MAX1840EUB+        |
-| USB              |     1 | Type-B right-angle female USB connector                              |
-| Y101             |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0                   |
-| Y102             |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0                    |
-| -                |     1 | USB-A male to USB-B male cable, 6ft (beige)                          |
-| -                |    16 | Shunts                                                               |
-| -                |     1 | PCB: MAX16927 EVALUATION KIT+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R37, R101 | 2 | 0 I Q 5% resistors (0603) |
+| R102 | 1 | 220 I Q 5% resistor (0603) |
+| R104 | 1 | 2.2k I Q 5% resistor (0603) |
+| R105 | 1 | 1.5k I Q 5% resistor (0603) |
+| R106, R107 | 2 | 27 I Q 5% resistors (0603) |
+| R108 | 1 | 1k I Q 5% resistor (0603) |
+| U1 | 1 | TFT-LCD power supply (48 TQFN-EP*) Maxim MAX16927GTM/V+ |
+| U101 | 1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U102 | 1 | EEPROM, 93C46-type 3-wire (8 SO) |
+| U103 | 1 | UART-to-USB converter (32 TQFP) |
+| U104 | 1 | 3.3V, 300mA regulator (5 SOT23) Maxim MAX8888EZK33+ (Top Mark: ADQC) |
+| U105 | 1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
+| U106, U107, U108 | 3 | Low-voltage level translators (10 F MAX M ) Maxim MAX1840EUB+ |
+| USB | 1 | Type-B right-angle female USB connector |
+| Y101 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y102 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 1 | USB-A male to USB-B male cable, 6ft (beige) |
+| - | 16 | Shunts |
+| - | 1 | PCB: MAX16927 EVALUATION KIT+ |
 
 * EP = Exposed pad.
 
@@ -162,28 +162,28 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.                 | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd                        | 852-35112388 | www.hongkongcrystal.com     |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| SANYO Electric Co., Ltd.                    | 619-661-6835 | www.sanyo.com               |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
-| Würth Electronik GmbH & Co. KG              | 201-785-8800 | www.we-online.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd | 852-35112388 | www.hongkongcrystal.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note: Indicate that you are using the MAX16927 when contacting these component suppliers.
 
 ## MAX16927 EV Kit Files
 
-| FILE                | DESCRIPTION                               |
-|---------------------|-------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on the computer |
-| MAX16927.EXE        | Application program                       |
-| FTD2XX.INF          | USB driver file                           |
-| UNINST.INI          | Uninstalls the EV kit software            |
-| USB_Driver_Help.PDF | USB driver installation help file         |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on the computer |
+| MAX16927.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -224,24 +224,24 @@ message  indicating  that  the  device  driver  Maxim uses does not contain a di
 
 ## Table 1. Default Shunt Positions
 
-| JUMPER   | SHUNT POSITION   | PIN CONNECTION               | EV KIT FUNCTION                                                        |
-|----------|------------------|------------------------------|------------------------------------------------------------------------|
-| JU1      | Not installed    | PGOOD not con- nected to ENP | ENP controlled by JU10                                                 |
-| JU2      | Installed        | FLT to LLT_ FLT              | J1-6 and the on-board SPI interface circuit (LED indication is active) |
-| JU4      | 1-2              | LXN to R21                   | Charge pumps powered by LXN                                            |
-| JU5      | 1-2              | VSL to D6, pin 2             | Negative charge pump refers to VSL                                     |
-| JU6      | 2-3              | FBN to R2/R3 divider         | FBN receives feedback from VSL through R2/R3 divider                   |
-| JU7      | 1-2              | VCOMN to VSL                 | VCOMN is powered by VSL                                                |
-| JU8      | 1-2              | SYNC to AVL                  | DCDC3 skip mode enabled under light load                               |
-| JU9      | 1-2              | SSEN to INA                  | Spread spectrum enabled                                                |
-| JU10     | 1-2              | ENP to LLT_ENP               | On-board SPI interface controls ENP                                    |
-| JU11     | 1-2              | EN1 to LLT_EN1               | On-board SPI interface controls EN1                                    |
-| JU12     | 1-2              | EN2 to LLT_EN2               | On-board SPI interface controls EN2                                    |
-| JU13     | 1-2              | EN3 to LLT_EN3               | On-board SPI interface controls EN3                                    |
-| JU14     | 2-3              | CS to LLT_ CS                | On-board SPI interface controls CS                                     |
-| JU15     | 2-3              | CLK to LLT_CLK               | On-board SPI interface controls CLK                                    |
-| JU16     | 2-3              | DIN to MAXQ_DOUT             | On-board SPI interface controls DIN                                    |
-| JU17     | 2-3              | DOUT to LLT_DIN              | On-board SPI interface controls DOUT                                   |
+| JUMPER | SHUNT POSITION | PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - | - |
+| JU1 | Not installed | PGOOD not con- nected to ENP | ENP controlled by JU10 |
+| JU2 | Installed | FLT to LLT_ FLT | J1-6 and the on-board SPI interface circuit (LED indication is active) |
+| JU4 | 1-2 | LXN to R21 | Charge pumps powered by LXN |
+| JU5 | 1-2 | VSL to D6, pin 2 | Negative charge pump refers to VSL |
+| JU6 | 2-3 | FBN to R2/R3 divider | FBN receives feedback from VSL through R2/R3 divider |
+| JU7 | 1-2 | VCOMN to VSL | VCOMN is powered by VSL |
+| JU8 | 1-2 | SYNC to AVL | DCDC3 skip mode enabled under light load |
+| JU9 | 1-2 | SSEN to INA | Spread spectrum enabled |
+| JU10 | 1-2 | ENP to LLT_ENP | On-board SPI interface controls ENP |
+| JU11 | 1-2 | EN1 to LLT_EN1 | On-board SPI interface controls EN1 |
+| JU12 | 1-2 | EN2 to LLT_EN2 | On-board SPI interface controls EN2 |
+| JU13 | 1-2 | EN3 to LLT_EN3 | On-board SPI interface controls EN3 |
+| JU14 | 2-3 | CS to LLT_ CS | On-board SPI interface controls CS |
+| JU15 | 2-3 | CLK to LLT_CLK | On-board SPI interface controls CLK |
+| JU16 | 2-3 | DIN to MAXQ_DOUT | On-board SPI interface controls DIN |
+| JU17 | 2-3 | DOUT to LLT_DIN | On-board SPI interface controls DOUT |
 
 <!-- image -->
 
@@ -466,34 +466,34 @@ Jumper JU2 selects the destination for the fault output signal from the FLT pin.
 
 Table 2. JU1, JU10 Jumper Selection (ENP)
 
-| SHUNT POSITION   | SHUNT POSITION   | ENP PIN CONNECTED TO       | EV KIT OUTPUTS (NOT INCLUDING THE BUCK CONVERTER)                                               |
-|------------------|------------------|----------------------------|-------------------------------------------------------------------------------------------------|
-| JU1              | JU10             | ENP PIN CONNECTED TO       | EV KIT OUTPUTS (NOT INCLUDING THE BUCK CONVERTER)                                               |
-| Installed        | Not installed    | PGOOD (U1, pin 14)         | ENP follows status of buck PGOOD (i.e., if buck is running, it activates the ENP automatically) |
-| Not installed*   | 1-2*             | U107, pin 8                | On-board SPI controlled                                                                         |
-| Not installed    | 1-3              | INA (through resistor R16) | Enabled                                                                                         |
-| Not installed    | 1-4              | J1-8                       | External logic controlled                                                                       |
-| Not installed    | 1-5              | AGND                       | Disabled                                                                                        |
-| Not installed    | Not installed    | Pulldown                   | Disabled                                                                                        |
+| SHUNT POSITION | SHUNT POSITION | ENP PIN CONNECTED TO | EV KIT OUTPUTS (NOT INCLUDING THE BUCK CONVERTER) |
+| - | - | - | - |
+| JU1 | JU10 | ENP PIN CONNECTED TO | EV KIT OUTPUTS (NOT INCLUDING THE BUCK CONVERTER) |
+| Installed | Not installed | PGOOD (U1, pin 14) | ENP follows status of buck PGOOD (i.e., if buck is running, it activates the ENP automatically) |
+| Not installed* | 1-2* | U107, pin 8 | On-board SPI controlled |
+| Not installed | 1-3 | INA (through resistor R16) | Enabled |
+| Not installed | 1-4 | J1-8 | External logic controlled |
+| Not installed | 1-5 | AGND | Disabled |
+| Not installed | Not installed | Pulldown | Disabled |
 
 ## Table 3. JU2 Jumper Selection ( FLT )
 
-| SHUNT POSITION   | FLT PIN CONNECTED TO   | FLT PIN OUTPUTS SIGNALS TO                                          |
-|------------------|------------------------|---------------------------------------------------------------------|
-| Installed*       | J1-6 and U108, pin 10  | J1-6 and the on-board SPI interface circuit (LED indication active) |
-| Not installed    | J1-6                   | J1-6                                                                |
+| SHUNT POSITION | FLT PIN CONNECTED TO | FLT PIN OUTPUTS SIGNALS TO |
+| - | - | - |
+| Installed* | J1-6 and U108, pin 10 | J1-6 and the on-board SPI interface circuit (LED indication active) |
+| Not installed | J1-6 | J1-6 |
 
 * Default position.
 
 Table 4. JU4 and JU5 Jumper Selection (VCP, VCN)
 
-| SHUNT POSITION                    | SHUNT POSITION   | VCN DISCHARGES TO   | CHARGE-PUMP OUTPUT        |
-|-----------------------------------|------------------|---------------------|---------------------------|
-| JU4                               | JU5              |                     | VOLTAGES                  |
-| 1-2* (C2 and C3 connected to LXN) | 1-2*             | VSL                 | VCP = +16.6V VCN = -16.6V |
-| 1-2* (C2 and C3 connected to LXN) | 2-3              | GNDCP               | VCP = +16.6V VCN = -9.8V  |
-| 2-3 (C2 and C3 connected to LXP)  | 1-2              | VSL                 | VCP = +13.3V VCN = -13.3V |
-| 2-3 (C2 and C3 connected to LXP)  | 2-3              | GNDCP               | VCP = +13.3V VCN = -6.5V  |
+| SHUNT POSITION | SHUNT POSITION | VCN DISCHARGES TO | CHARGE-PUMP OUTPUT |
+| - | - | - | - |
+| JU4 | JU5 |  | VOLTAGES |
+| 1-2* (C2 and C3 connected to LXN) | 1-2* | VSL | VCP = +16.6V VCN = -16.6V |
+| 1-2* (C2 and C3 connected to LXN) | 2-3 | GNDCP | VCP = +16.6V VCN = -9.8V |
+| 2-3 (C2 and C3 connected to LXP) | 1-2 | VSL | VCP = +13.3V VCN = -13.3V |
+| 2-3 (C2 and C3 connected to LXP) | 2-3 | GNDCP | VCP = +13.3V VCN = -6.5V |
 
 <!-- image -->
 
@@ -511,26 +511,26 @@ The Cuk converter feedback FBN pin has two functions. The FBN can be used to reg
 
 Table 5. JU6 Jumper Selection (FBN)
 
-| SHUNT POSITION   | FBN PIN CONNECTED TO                               | CUK CONVERTER OUTPUT (VSL) REGULATED TO                                                                                                            |
-|------------------|----------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2              | INA                                                | • Not regulated (Cuk converter off) • Install a 0 I resistor to R35 to configure the VSH output to +18V at 200mA • VCOMH active and VCOML inactive |
-| 2-3*             | VSL (through voltage dividing-resistors R2 and R3) | • -7V (if the Cuk converter is set more negative than -7V, VSL must be disconnected from the VCOMN) • VCOML active and VCOMH inactive              |
-| Not installed    | Not connected                                      | Not regulated                                                                                                                                      |
+| SHUNT POSITION | FBN PIN CONNECTED TO | CUK CONVERTER OUTPUT (VSL) REGULATED TO |
+| - | - | - |
+| 1-2 | INA | • Not regulated (Cuk converter off) • Install a 0 I resistor to R35 to configure the VSH output to +18V at 200mA • VCOMH active and VCOML inactive |
+| 2-3* | VSL (through voltage dividing-resistors R2 and R3) | • -7V (if the Cuk converter is set more negative than -7V, VSL must be disconnected from the VCOMN) • VCOML active and VCOMH inactive |
+| Not installed | Not connected | Not regulated |
 
 ## Table 6. JU7 Jumper Selection (VCOMN)
 
-| SHUNT POSITION   | VCOMN PIN CONNECTED TO   | NEGATIVE VCOM BUFFER SUPPLIED BY   |
-|------------------|--------------------------|------------------------------------|
-| 1-2*             | VSL                      | VSL                                |
-| 2-3              | VCGND                    | Not powered                        |
-| Not installed    | Not connected            | Not powered                        |
+| SHUNT POSITION | VCOMN PIN CONNECTED TO | NEGATIVE VCOM BUFFER SUPPLIED BY |
+| - | - | - |
+| 1-2* | VSL | VSL |
+| 2-3 | VCGND | Not powered |
+| Not installed | Not connected | Not powered |
 
 Table 7. JU8 Jumper Selection (SYNC)
 
-| SHUNT POSITION   | SYNC PIN CONNECTED TO   | BUCK-CONVERTER OPERATING MODE OR SYNCHRONIZATION       |
-|------------------|-------------------------|--------------------------------------------------------|
-| 1-2*             | AVL                     | DCDC3 skip mode enabled under light load               |
-| 2-3              | J1-12                   | DCDC3 synchronized to externally provided clock signal |
+| SHUNT POSITION | SYNC PIN CONNECTED TO | BUCK-CONVERTER OPERATING MODE OR SYNCHRONIZATION |
+| - | - | - |
+| 1-2* | AVL | DCDC3 skip mode enabled under light load |
+| 2-3 | J1-12 | DCDC3 synchronized to externally provided clock signal |
 
 12      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -548,12 +548,12 @@ Jumper  JU9  enables  or  disables  the  device's  spreadspectrum mode for the b
 
 ## Table 8. JU9 Jumper Selection (SSEN)
 
-| SHUNT POSITION   | SSEN PIN CONNECTED TO   | BOOST AND CUK CONVERTERS SPREAD- SPECTRUM MODE   |
-|------------------|-------------------------|--------------------------------------------------|
-| 1-2*             | INA                     | Enabled                                          |
-| 1-3              | J1-7                    | External logic controlled                        |
-| 1-4              | AGND                    | Fixed 1.2MHz switching frequency                 |
-| Not installed    | Internal pulldown       | Fixed 1.2MHz switching frequency                 |
+| SHUNT POSITION | SSEN PIN CONNECTED TO | BOOST AND CUK CONVERTERS SPREAD- SPECTRUM MODE |
+| - | - | - |
+| 1-2* | INA | Enabled |
+| 1-3 | J1-7 | External logic controlled |
+| 1-4 | AGND | Fixed 1.2MHz switching frequency |
+| Not installed | Internal pulldown | Fixed 1.2MHz switching frequency |
 
 <!-- image -->
 
@@ -577,27 +577,27 @@ Jumper JU15 selects the device's SPI clock source. See Table 12 for shunt positi
 
 ## Table 9. JU11, JU12 Jumper Selection (EN1, EN2)
 
-| SHUNT POSITION   | SHUNT POSITION   | VSH, VSL, VSLS, VGH, AND VGL OUTPUT SEQUENCING                       |
-|------------------|------------------|----------------------------------------------------------------------|
-| JU11 (EN1)       | JU12 (EN2)       | VSH, VSL, VSLS, VGH, AND VGL OUTPUT SEQUENCING                       |
-| 1-2*             | 1-2*             | On-board SPI controlled                                              |
-| 1-4              | 1-4              | External logic controlled; Connect EN1 to J1-9; Connect EN2 to J1-10 |
-| 1-5              | 1-5              | Seq 0: SPI determines which regulator is on                          |
-| 1-5              | 1-3              | Seq 1: (1) VSH, (2) VSL, (3) VGH, (4) VGL                            |
-| 1-3              | 1-5              | Seq 2: (1) VSL, (2) VSH, (3) VGL, (4) VGH                            |
-| 1-3              | 1-3              | Seq 3: (1) VSL, (2) VSH, (3) VGH, (4) VGL, (5) VSLS                  |
+| SHUNT POSITION | SHUNT POSITION | VSH, VSL, VSLS, VGH, AND VGL OUTPUT SEQUENCING |
+| - | - | - |
+| JU11 (EN1) | JU12 (EN2) | VSH, VSL, VSLS, VGH, AND VGL OUTPUT SEQUENCING |
+| 1-2* | 1-2* | On-board SPI controlled |
+| 1-4 | 1-4 | External logic controlled; Connect EN1 to J1-9; Connect EN2 to J1-10 |
+| 1-5 | 1-5 | Seq 0: SPI determines which regulator is on |
+| 1-5 | 1-3 | Seq 1: (1) VSH, (2) VSL, (3) VGH, (4) VGL |
+| 1-3 | 1-5 | Seq 2: (1) VSL, (2) VSH, (3) VGL, (4) VGH |
+| 1-3 | 1-3 | Seq 3: (1) VSL, (2) VSH, (3) VGH, (4) VGL, (5) VSLS |
 
 * Default position.
 
 ## Table 10. JU13 Jumper Selection (EN3)
 
-| SHUNT POSITION   | EN3 PIN CONNECTED TO      | BUCK-CONVERTER OUTPUT     |
-|------------------|---------------------------|---------------------------|
-| 1-2*             | U101, pin 63              | On-board SPI controlled   |
-| 1-3              | IN3 (through resistor R8) | Enabled                   |
-| 1-4              | J1-11                     | External logic controlled |
-| 1-5              | AGND3                     | Disabled                  |
-| Not installed    | Not allowed               | Not allowed               |
+| SHUNT POSITION | EN3 PIN CONNECTED TO | BUCK-CONVERTER OUTPUT |
+| - | - | - |
+| 1-2* | U101, pin 63 | On-board SPI controlled |
+| 1-3 | IN3 (through resistor R8) | Enabled |
+| 1-4 | J1-11 | External logic controlled |
+| 1-5 | AGND3 | Disabled |
+| Not installed | Not allowed | Not allowed |
 
 <!-- image -->
 
@@ -611,39 +611,39 @@ Jumper JU17 selects the device's SPI data-out destination. See Table 14 for shun
 
 ## Table 11. JU14 Jumper Selection ( CS )
 
-| SHUNT POSITION   | CS PIN CONNECTED TO   | SPI CHIP SELECT CONTROLLED BY   |
-|------------------|-----------------------|---------------------------------|
-| 1-2              | J1-1                  | External SPI controller         |
-| 2-3*             | U106, pin 8           | On-board SPI controller         |
-| Not installed    | Internal pullup       | No controlling source           |
+| SHUNT POSITION | CS PIN CONNECTED TO | SPI CHIP SELECT CONTROLLED BY |
+| - | - | - |
+| 1-2 | J1-1 | External SPI controller |
+| 2-3* | U106, pin 8 | On-board SPI controller |
+| Not installed | Internal pullup | No controlling source |
 
 * Default position.
 
 ## Table 12. JU15 Jumper Selection (CLK)
 
-| SHUNT POSITION   | CLK PIN CONNECTED TO   | SPI CLOCK SUPPLIED BY   |
-|------------------|------------------------|-------------------------|
-| 1-2              | J1-2                   | External SPI controller |
-| 2-3*             | U107, pin 7            | On-board SPI controller |
-| Not installed    | Not connected          | No clock source         |
+| SHUNT POSITION | CLK PIN CONNECTED TO | SPI CLOCK SUPPLIED BY |
+| - | - | - |
+| 1-2 | J1-2 | External SPI controller |
+| 2-3* | U107, pin 7 | On-board SPI controller |
+| Not installed | Not connected | No clock source |
 
 ## Table 13. JU16 Jumper Selection (DIN)
 
-| SHUNT POSITION   | DIN PIN CONNECTED TO   | SPI DATA INPUT SUPPLIED BY   |
-|------------------|------------------------|------------------------------|
-| 1-2              | J1-3                   | External SPI controller      |
-| 2-3*             | U101, pin 39           | On-board SPI controller      |
-| Not installed    | Not connected          | No data-input source         |
+| SHUNT POSITION | DIN PIN CONNECTED TO | SPI DATA INPUT SUPPLIED BY |
+| - | - | - |
+| 1-2 | J1-3 | External SPI controller |
+| 2-3* | U101, pin 39 | On-board SPI controller |
+| Not installed | Not connected | No data-input source |
 
 * Default position.
 
 ## Table 14. JU17 Jumper Selection (DOUT)
 
-| SHUNT POSITION   | DOUT PIN CONNECTED TO   | SPI DATA OUTPUT SENT TO    |
-|------------------|-------------------------|----------------------------|
-| 1-2              | J1-4                    | External SPI controller    |
-| 2-3*             | U106, pin 10            | On-board SPI controller    |
-| Not installed    | Not connected           | No data-output destination |
+| SHUNT POSITION | DOUT PIN CONNECTED TO | SPI DATA OUTPUT SENT TO |
+| - | - | - |
+| 1-2 | J1-4 | External SPI controller |
+| 2-3* | U106, pin 10 | On-board SPI controller |
+| Not installed | Not connected | No data-output destination |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    13
 
@@ -731,9 +731,9 @@ Figure 9. MAX16927 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

@@ -108,34 +108,34 @@ Converters in Application
 
 ## Table 1. EN Jumper Description (JU101, JU201)
 
-| SHUNT POSITION   | EN PIN            | OUTPUT   |
-|------------------|-------------------|----------|
-| 1-2*             | Connected to V IN | Enabled  |
-| 2-3              | Connected to GND  | Disabled |
+| SHUNT POSITION | EN PIN | OUTPUT |
+| - | - | - |
+| 1-2* | Connected to V IN | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 ## Table 2. MODE Jumper Description (JU102, JU202)
 
-| SHUNT          | MODE PIN         | MODE                                          |
-|----------------|------------------|-----------------------------------------------|
-| 1-2            | Connected to GND | Operates in PWM Mode in all load conditions   |
-| Not Installed* | Unconnected      | Operates in PFM Mode in light-load conditions |
+| SHUNT | MODE PIN | MODE |
+| - | - | - |
+| 1-2 | Connected to GND | Operates in PWM Mode in all load conditions |
+| Not Installed* | Unconnected | Operates in PFM Mode in light-load conditions |
 
 ## Ordering Information
 
-| PART NUMBER    | TYPE   |
-|----------------|--------|
+| PART NUMBER | TYPE |
+| - | - |
 | MAX17623EVKIT# | EV Kit |
 | MAX17624EVKIT# | EV Kit |
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Murata Americas | www.murata.com    |
-| Vishay          | www.vishay.com    |
-| Panasonic       | www.panasonic.com |
-| TDK Corp.       | www.tdk.com       |
-| Kemet           | www.kemet.com     |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Vishay | www.vishay.com |
+| Panasonic | www.panasonic.com |
+| TDK Corp. | www.tdk.com |
+| Kemet | www.kemet.com |
 
 ## MAX17623/MAX17624 EV Kits Performance
 
@@ -415,21 +415,21 @@ toc24
 
 ## MAX17623/MAX17624 EV Kits Bill of Materials
 
-|   ITEM |   QTY | DESIGNATOR             | DESCRIPTION                                   | MANUFACTURER PART NUMBER   |
-|--------|-------|------------------------|-----------------------------------------------|----------------------------|
-|      1 |     4 | C101, C106, C201, C206 | 0.1µF±10%, 10V, X7R, ceramic capacitor (0402) | TDK C1005X5R1A104050BA     |
-|      2 |     2 | C102, C202             | 47µF±20%, 8V, Tantalum capacitor (3528)       | Kemet T520B476M008ATE035   |
-|      3 |     2 | C103, C203             | 2.2µF±10%, 10V, X7R, ceramic capacitor (0603) | Murata GRM188R71A225KE15   |
-|      4 |     1 | C104                   | 22µF±20%, 6.3V, X7R, ceramic capacitor (0805) | Murata GRM21BZ70J226ME44   |
-|      5 |     1 | C204                   | 10µF±10%, 6.3V, X7R, ceramic capacitor (0805) | Murata GRM21BR70J106K      |
-|      6 |     1 | L101                   | 1.5µH±20%, 2.7A, Inductor (2520)              | Murata DFE252012F- 1R5M    |
-|      7 |     1 | L201                   | 1µH±20%, 3.8A, Inductor (2520)                | Murata DFE252012F- 1R0M    |
-|      8 |     1 | R101                   | 33.2kΩ±1% resistor (0402)                     | Vishay CRCW04023322FK      |
-|      9 |     1 | R201                   | 118kΩ±1% resistor (0402)                      | Vishay CRCW0402118KFK      |
-|     10 |     2 | R102, R202             | 37.4kΩ±1% resistor (0402)                     | Vishay CRCW040237K4FK      |
-|     11 |     2 | R103, R203             | 100kΩ±1% resistor (0402)                      | Panasonic ERJ- 2RKF1003X   |
-|     12 |     1 | U101                   | MAX17623 TDFN8-EP                             | MAX17623ATA+               |
-|     13 |     1 | U201                   | MAX17624 TDFN8-EP                             | MAX17624ATA+               |
+| ITEM | QTY | DESIGNATOR | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 4 | C101, C106, C201, C206 | 0.1µF±10%, 10V, X7R, ceramic capacitor (0402) | TDK C1005X5R1A104050BA |
+| 2 | 2 | C102, C202 | 47µF±20%, 8V, Tantalum capacitor (3528) | Kemet T520B476M008ATE035 |
+| 3 | 2 | C103, C203 | 2.2µF±10%, 10V, X7R, ceramic capacitor (0603) | Murata GRM188R71A225KE15 |
+| 4 | 1 | C104 | 22µF±20%, 6.3V, X7R, ceramic capacitor (0805) | Murata GRM21BZ70J226ME44 |
+| 5 | 1 | C204 | 10µF±10%, 6.3V, X7R, ceramic capacitor (0805) | Murata GRM21BR70J106K |
+| 6 | 1 | L101 | 1.5µH±20%, 2.7A, Inductor (2520) | Murata DFE252012F- 1R5M |
+| 7 | 1 | L201 | 1µH±20%, 3.8A, Inductor (2520) | Murata DFE252012F- 1R0M |
+| 8 | 1 | R101 | 33.2kΩ±1% resistor (0402) | Vishay CRCW04023322FK |
+| 9 | 1 | R201 | 118kΩ±1% resistor (0402) | Vishay CRCW0402118KFK |
+| 10 | 2 | R102, R202 | 37.4kΩ±1% resistor (0402) | Vishay CRCW040237K4FK |
+| 11 | 2 | R103, R203 | 100kΩ±1% resistor (0402) | Panasonic ERJ- 2RKF1003X |
+| 12 | 1 | U101 | MAX17623 TDFN8-EP | MAX17623ATA+ |
+| 13 | 1 | U201 | MAX17624 TDFN8-EP | MAX17624ATA+ |
 
 Evaluates: MAX17623/MAX17624
 
@@ -469,10 +469,10 @@ MAX17623/MAX17624 EV Kits PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                            | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------|-----------------|
-|                 0 | 12/20           | Release for Market Intro               | -               |
-|                 1 | 12/20           | Updated the Ordering Information table | 4               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/20 | Release for Market Intro | - |
+| 1 | 12/20 | Updated the Ordering Information table | 4 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

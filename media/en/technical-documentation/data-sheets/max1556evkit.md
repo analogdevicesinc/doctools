@@ -56,8 +56,8 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX1556EVKIT | EV Kit |
 
 <!-- image -->
@@ -90,53 +90,53 @@ The EV kit comes preset with SHDN and SHDN2 pulled high  so  that  the  MAX1556 
 
 ## Table 1. Output-Voltage Selection (MAX1556ETB)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | MAX1556 V   |
-|------------------|------------------|------------------|-------------|
-| VOUT             | JU2              | JU3              | OUT         |
-| 1-2*             | 1-2*             | 1-2*             | 1.8V        |
-| 1-2              | 2-3              | 1-2              | 2.5V        |
-| 2-3              | 1-2              | 1-2              | 3.3V        |
-| 2-3              | 2-3              | 1-2              | ADJ         |
-| -                | -                | 2-3              | Shutdown    |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | MAX1556 V |
+| - | - | - | - |
+| VOUT | JU2 | JU3 | OUT |
+| 1-2* | 1-2* | 1-2* | 1.8V |
+| 1-2 | 2-3 | 1-2 | 2.5V |
+| 2-3 | 1-2 | 1-2 | 3.3V |
+| 2-3 | 2-3 | 1-2 | ADJ |
+| - | - | 2-3 | Shutdown |
 
 ## Table 2. Output-Voltage Selection (MAX1557ETB)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | MAX1557 V OUT   |
-|------------------|------------------|------------------|-----------------|
-| JU4              | JU5              | JU6              |                 |
-| 1-2*             | 1-2*             | 1-2*             | 1.0V            |
-| 1-2              | 2-3              | 1-2              | 1.3V            |
-| 2-3              | 1-2              | 1-2              | 1.5V            |
-| 2-3              | 2-3              | 1-2              | ADJ             |
-| -                | -                | 2-3              | Shutdown        |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | MAX1557 V OUT |
+| - | - | - | - |
+| JU4 | JU5 | JU6 |  |
+| 1-2* | 1-2* | 1-2* | 1.0V |
+| 1-2 | 2-3 | 1-2 | 1.3V |
+| 2-3 | 1-2 | 1-2 | 1.5V |
+| 2-3 | 2-3 | 1-2 | ADJ |
+| - | - | 2-3 | Shutdown |
 
 │
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| C1, C6        |     2 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106K or equivalent   |
-| C2, C7        |     2 | 22µF ±10%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J226K or equivalent   |
-| C3, C8        |     0 | Not installed, capacitors (0805)                                                    |
-| C4, C9        |     2 | 0.001µF ±10%, 50V X7R ceramic capacitors (0402) Murata GRP155R71H102K or equivalent |
-| C5, C10       |     0 | Not installed, capacitors (0603)                                                    |
-| C11           |     1 | 0.47µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J474K or equivalent  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106K or equivalent |
+| C2, C7 | 2 | 22µF ±10%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J226K or equivalent |
+| C3, C8 | 0 | Not installed, capacitors (0805) |
+| C4, C9 | 2 | 0.001µF ±10%, 50V X7R ceramic capacitors (0402) Murata GRP155R71H102K or equivalent |
+| C5, C10 | 0 | Not installed, capacitors (0603) |
+| C11 | 1 | 0.47µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J474K or equivalent |
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| JU1-JU6       |     6 | 3-pin headers                                                                |
-| L1            |     1 | 3.3µH inductor, 0.084Ω, 1.23A, 4.0mm x 4.0mm x 1.8mm Taiyo Yuden NR4018T3R3M |
-| L2            |     1 | 4.7µH inductor, 0.108Ω, 1.2A, 4.0mm x 4.0mm x 1.8mm Taiyo Yuden NR4018T4R7M  |
-| R1, R3        |     0 | Shorted on PCB, resistors (0603)                                             |
-| R2, R4        |     0 | Not installed, resistors (0603)                                              |
-| R5            |     1 | 100Ω ±1% resistor (0402)                                                     |
-| U1            |     1 | PWM step-down DC-DC converter (10 TDFN-EP*) Maxim MAX1556ETB                 |
-| U2            |     1 | PWM step-down DC-DC converter (10 TDFN-EP*) Maxim MAX1557ETB                 |
-| -             |     6 | Shunts, position 2                                                           |
-| -             |     1 | PCB: MAX1556 EVALUATION KIT                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU6 | 6 | 3-pin headers |
+| L1 | 1 | 3.3µH inductor, 0.084Ω, 1.23A, 4.0mm x 4.0mm x 1.8mm Taiyo Yuden NR4018T3R3M |
+| L2 | 1 | 4.7µH inductor, 0.108Ω, 1.2A, 4.0mm x 4.0mm x 1.8mm Taiyo Yuden NR4018T4R7M |
+| R1, R3 | 0 | Shorted on PCB, resistors (0603) |
+| R2, R4 | 0 | Not installed, resistors (0603) |
+| R5 | 1 | 100Ω ±1% resistor (0402) |
+| U1 | 1 | PWM step-down DC-DC converter (10 TDFN-EP*) Maxim MAX1556ETB |
+| U2 | 1 | PWM step-down DC-DC converter (10 TDFN-EP*) Maxim MAX1557ETB |
+| - | 6 | Shunts, position 2 |
+| - | 1 | PCB: MAX1556 EVALUATION KIT |
 
 Figure 1a. MAX1556 EV Kit Schematic (MAX1556)
 
@@ -168,10 +168,10 @@ Figure 5. MAX1556 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------|-----------------|
-|                 0 | 9/04            | Initial release                                                             | -               |
-|                 1 | 11/14           | Updated components L1 and L2 in Component List table and moved it to page 3 | 1, 3            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/04 | Initial release | - |
+| 1 | 11/14 | Updated components L1 and L2 in Component List table and moved it to page 3 | 1, 3 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

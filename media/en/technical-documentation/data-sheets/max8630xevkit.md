@@ -7,17 +7,17 @@ The MAX8630X evaluation kit (EV kit) is a fully assembled and tested circuit for
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8630XEVKIT+ | EV Kit |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                    |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------|
-| C1-C4         |     4 | 1µF ±20%, 6.3V X5R ceramic capacitors (0402) Panasonic ECJ0EB0J105M TDK C1005X5R0J105M Murata GRM1555R60J105M  |
-| C5, C8        |     2 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Panasonic ECJ1VB0J225K TDK C1608X5R0J225K Murata GRM188R60J225K |
-| C6, C7        |     2 | 1000pF ±10%, X7R ceramic capacitors (0402) TDK C1005X7R1H102K                                                  |
-| C9            |     0 | Not installed, ceramic capacitor (0402)                                                                        |
-| D1-D5         |     5 | White LEDs Nichia NSCW215T                                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 1µF ±20%, 6.3V X5R ceramic capacitors (0402) Panasonic ECJ0EB0J105M TDK C1005X5R0J105M Murata GRM1555R60J105M |
+| C5, C8 | 2 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Panasonic ECJ1VB0J225K TDK C1608X5R0J225K Murata GRM188R60J225K |
+| C6, C7 | 2 | 1000pF ±10%, X7R ceramic capacitors (0402) TDK C1005X7R1H102K |
+| C9 | 0 | Not installed, ceramic capacitor (0402) |
+| D1-D5 | 5 | White LEDs Nichia NSCW215T |
 
 ## Features
 
@@ -35,27 +35,27 @@ The MAX8630X evaluation kit (EV kit) is a fully assembled and tested circuit for
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| D6, D7        |     2 | Diodes (SOD-323) Central Semi CMDD4448                    |
-| JU1, JU2      |     2 | 3-pin headers                                             |
-| JU3, JU4, JU5 |     0 | PCB shorts                                                |
-| R1, R2        |     2 | 10k Ω ±5% resistors (0402)                                |
-| S1, S2        |     2 | Momentary pushbutton switches Panasonic EVQ-PHP03T        |
-| U1            |     1 | Charge pump (14 TDFN) Maxim MAX8630XETD25 (Top Mark: ADX) |
-| U2, U3        |     2 | CMOS switch debouncers (4 SOT143) Maxim MAX6816EUS-T      |
-| -             |     2 | Shunts, 2-position                                        |
-| -             |     1 | PCB: MAX8630X Evaluation Kit+                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D6, D7 | 2 | Diodes (SOD-323) Central Semi CMDD4448 |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3, JU4, JU5 | 0 | PCB shorts |
+| R1, R2 | 2 | 10k Ω ±5% resistors (0402) |
+| S1, S2 | 2 | Momentary pushbutton switches Panasonic EVQ-PHP03T |
+| U1 | 1 | Charge pump (14 TDFN) Maxim MAX8630XETD25 (Top Mark: ADX) |
+| U2, U3 | 2 | CMOS switch debouncers (4 SOT143) Maxim MAX6816EUS-T |
+| - | 2 | Shunts, 2-position |
+| - | 1 | PCB: MAX8630X Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Nichia Corp.                           | 248-352-6575 | www.nichia.com              |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8630X or MAX8630W when contacting these component suppliers.
 
@@ -100,18 +100,18 @@ The MAX8630XETD25 (25mA serial-pulse dimming version) comes installed on the MAX
 
 To evaluate the MAX8630W\_ with direct PWM dimming control, replace U1 with the MAX8630W\_, cut the traces shorting JU4 and JU5, and install capacitor C9 (typically 0.1µF). Apply the PWM dimming signal to the EV kit pad labeled ENS/PWM.
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                                                                                                          |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2              | ENM is pulled up to IN with a 10k Ω resistor, enabling the main LED group. The pulse generator for the main LED group is powered. |
-| JU1      | 2-3              | ENM is pulled down to GND, disabling the main LED group. The pulse generator for the main LED group is not powered.               |
-| JU2      | 1-2              | ENS is pulled up to IN with a 10k Ω resistor, enabling the sub LED group. The pulse generator for the sub LED group is powered.   |
-| JU2      | 2-3              | ENS is pulled down to GND, disabling the sub LED group. The pulse generator for the sub LED group is not powered.                 |
-| JU3      | Short            | Connects the on-board LEDs to the MAX8630 output.                                                                                 |
-| JU3      | Open             | Disconnects the on-board LEDs from the MAX8630 output.                                                                            |
-| JU4      | Short            | Connects ENM to the on-board main pulse generator.                                                                                |
-| JU4      | Open             | Disconnects ENM from the on-board main pulse generator.                                                                           |
-| JU5      | Short            | Connects ENS to the on-board sub pulse generator.                                                                                 |
-| JU5      | Open             | Disconnects ENS from the on-board sub pulse generator.                                                                            |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | ENM is pulled up to IN with a 10k Ω resistor, enabling the main LED group. The pulse generator for the main LED group is powered. |
+| JU1 | 2-3 | ENM is pulled down to GND, disabling the main LED group. The pulse generator for the main LED group is not powered. |
+| JU2 | 1-2 | ENS is pulled up to IN with a 10k Ω resistor, enabling the sub LED group. The pulse generator for the sub LED group is powered. |
+| JU2 | 2-3 | ENS is pulled down to GND, disabling the sub LED group. The pulse generator for the sub LED group is not powered. |
+| JU3 | Short | Connects the on-board LEDs to the MAX8630 output. |
+| JU3 | Open | Disconnects the on-board LEDs from the MAX8630 output. |
+| JU4 | Short | Connects ENM to the on-board main pulse generator. |
+| JU4 | Open | Disconnects ENM from the on-board main pulse generator. |
+| JU5 | Short | Connects ENS to the on-board sub pulse generator. |
+| JU5 | Open | Disconnects ENS from the on-board sub pulse generator. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -9,12 +9,12 @@ The EV kit operates from a DC supply voltage of 1.8V to 5.5V. The step-up switch
 
 The MAX17010 EV kit demonstrates low quiescent current  and high efficiency (&gt; 85%) for maximum battery life. Operation at 1.2MHz allows the use of tiny surfacemount components. The MAX17010 thin QFN package (0.8mm maximum height), with low-profile external components, allows this circuit to be less than 1.2mm high.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                          |
-|---------------|-------|------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M TDK C1608X5R0J106M or equivalent  |
-| C2            |     0 | Not installed, ceramic capacitor (1206)                                                              |
-| C3            |     1 | 0.22µF ±1%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1C224K KEMET C0603C224K4RAC or equivalent   |
-| C4, C6-C15    |    11 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M TDK C1608X5R0J106M or equivalent |
+| C2 | 0 | Not installed, ceramic capacitor (1206) |
+| C3 | 1 | 0.22µF ±1%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1C224K KEMET C0603C224K4RAC or equivalent |
+| C4, C6-C15 | 11 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K or equivalent |
 
 - ♦ 1.8V to 5.5V Input Range
 - ♦ Output Voltages
@@ -36,19 +36,19 @@ The MAX17010 EV kit demonstrates low quiescent current  and high efficiency (&gt
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE                  |
-|----------------|---------------|-----------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX17010EVKIT+ | 0°C to +70°C* | 40 TQFN (5mm x 5mm x 0.8mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                         |
-|---------------|-------|-----------------------------------------------------------------------------------------------------|
-| C5            |     1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K or equivalent |
-| C16, C17      |     2 | 4.7µF ±10%, 16V X5R ceramic capacitors (1206) Murata GRM319R61C475KA88D TDK C3216X5R1C475K          |
-| C18, C19, C20 |     0 | Not installed, ceramic capacitors (0603)                                                            |
-| C21-C28       |     8 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J TDK C1608C0G1H101J or equivalent |
-| C29           |     0 | Not installed, electrolytic capacitor (6.3mm x 5mm)                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K or equivalent |
+| C16, C17 | 2 | 4.7µF ±10%, 16V X5R ceramic capacitors (1206) Murata GRM319R61C475KA88D TDK C3216X5R1C475K |
+| C18, C19, C20 | 0 | Not installed, ceramic capacitors (0603) |
+| C21-C28 | 8 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J TDK C1608C0G1H101J or equivalent |
+| C29 | 0 | Not installed, electrolytic capacitor (6.3mm x 5mm) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -60,39 +60,39 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                    |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------|
-| D1            |     1 | 30V, 1A Schottky diode (S-Flat) Nihon EP10QY03 Toshiba CRS02(TE85L,Q)                                          |
-| D2, D3, D4    |     3 | 100V, 200mA dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central CMPD7000 lead free (Top Mark: C5C) |
-| JU1           |     1 | 2-pin header                                                                                                   |
-| L1            |     1 | 3.6µH, 1.8A power inductor Sumida CMD6D11BHPNP-3R6MC                                                           |
-| R1            |     1 | 0 Ω resistor (0603)                                                                                            |
-| R2, R5, R6    |     3 | 200k Ω ±1% resistors (0603)                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 30V, 1A Schottky diode (S-Flat) Nihon EP10QY03 Toshiba CRS02(TE85L,Q) |
+| D2, D3, D4 | 3 | 100V, 200mA dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central CMPD7000 lead free (Top Mark: C5C) |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 3.6µH, 1.8A power inductor Sumida CMD6D11BHPNP-3R6MC |
+| R1 | 1 | 0 Ω resistor (0603) |
+| R2, R5, R6 | 3 | 200k Ω ±1% resistors (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                         |
-|---------------|-------|-----------------------------------------------------|
-| R3            |     1 | 34k Ω ±1% resistor (0603)                           |
-| R4            |     1 | 100k Ω ±1% resistor (0603)                          |
-| R7-R15        |     9 | 100k Ω ±5% resistors (0603)                         |
-| R16, R17, R20 |     0 | Not installed, resistors-shorted by PC trace (0603) |
-| R18, R19      |     0 | Not installed, resistors-shorted by PC trace (0402) |
-| SW1, SW2      |     2 | 8-position, low-profile DIP switches                |
-| U1            |     1 | MAX17010TEL+ (40-pin TQFN, 5mm x 5mm)               |
-| A1-A8, Y1-Y8  |     0 | Not installed, test points                          |
-| -             |     1 | PCB: MAX17010 Evaluation Kit+                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 34k Ω ±1% resistor (0603) |
+| R4 | 1 | 100k Ω ±1% resistor (0603) |
+| R7-R15 | 9 | 100k Ω ±5% resistors (0603) |
+| R16, R17, R20 | 0 | Not installed, resistors-shorted by PC trace (0603) |
+| R18, R19 | 0 | Not installed, resistors-shorted by PC trace (0402) |
+| SW1, SW2 | 2 | 8-position, low-profile DIP switches |
+| U1 | 1 | MAX17010TEL+ (40-pin TQFN, 5mm x 5mm) |
+| A1-A8, Y1-Y8 | 0 | Not installed, test points |
+| - | 1 | PCB: MAX17010 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE          | WEBSITE               |
-|---------------------------------------------|----------------|-----------------------|
-| Central Semiconductor Corp.                 | 631-35-1110    | www.centralsemi.com   |
-| Fairchild Semiconductor                     | 888-522-5372   | www.fairchildsemi.com |
-| Murata Mfg. Co., Ltd.                       | 770-36-1300    | www.murata.com        |
-| Nihon Inter Electronics Corp.               | 81-3-3343-3411 | www.niec.co.jp        |
-| SANYO North America Corp.                   | 619-661-6322   | www.sanyodevice.com   |
-| Sumida Corp.                                | 847-545-6700   | www.sumida.com        |
-| TDK Corp.                                   | 847-803-6100   | www.component.tdk.com |
-| Toshiba America Electronic Components, Inc. | 949-455-2000   | www.toshiba.com/taec  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-35-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Mfg. Co., Ltd. | 770-36-1300 | www.murata.com |
+| Nihon Inter Electronics Corp. | 81-3-3343-3411 | www.niec.co.jp |
+| SANYO North America Corp. | 619-661-6322 | www.sanyodevice.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-455-2000 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX17010 when contacting these component suppliers.
 
@@ -162,10 +162,10 @@ The MAX17010 EV kit's op amp is configured as a unitygain buffer by the PCB trac
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| SHUNT POSITION   | SHDN PIN                          | EV KIT OUTPUTS                 |
-|------------------|-----------------------------------|--------------------------------|
-| Installed*       | SHDN is tied to PIN               | Outputs enabled (VMAIN = 8.5V) |
-| Not installed    | SHDN is tied to ground through R7 | Outputs disabled (VMAIN ≈ PIN) |
+| SHUNT POSITION | SHDN PIN | EV KIT OUTPUTS |
+| - | - | - |
+| Installed* | SHDN is tied to PIN | Outputs enabled (VMAIN = 8.5V) |
+| Not installed | SHDN is tied to ground through R7 | Outputs disabled (VMAIN ≈ PIN) |
 
 ## MAX17010 Evaluation Kit
 

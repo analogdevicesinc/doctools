@@ -17,10 +17,10 @@ Order  the  MAX6681EVSYS  for  a  complete  IBM PC-based evaluation of the MAX66
 
 ## MAX6681EVSYS Component List
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX6681EVKIT |     1 | MAX6681 evaluation kit |
-| MAXSMBUS     |     1 | SMBus interface board  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6681EVKIT | 1 | MAX6681 evaluation kit |
+| MAXSMBUS | 1 | SMBus interface board |
 
 SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microsoft Corp. I 2 C is a trademark of Philips Corp.
 
@@ -35,28 +35,28 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX6681EVKIT | 0°C to +70°C | Not included     |
-| MAX6681EVSYS | 0°C to +70°C | MAXSMBUS         |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX6681EVKIT | 0°C to +70°C | Not included |
+| MAX6681EVSYS | 0°C to +70°C | MAXSMBUS |
 
 The MAX6681 EV kit software is provided with the MAX6681EVKIT. However, the MAXSMBUS board is required to interface the EV kit to the computer when using the software.
 
 ## MAX6681EVKIT Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                                                               |
-|-------------------|-------|---------------------------------------------------------------------------------------------------------------------------|
-| C1                |     1 | 0.1µF, 16V X7R ceramic capacitor Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104KA01 TDK C1608X7R1C104K TDK C1608X7R1E104K |
-| C2                |     1 | 2200pF, 50V X7R ceramic capacitor                                                                                         |
-| J1                |     1 | 2 x 10 right-angle female receptacle Adam Technologies RS2R-20G SamTec SSW-110-02-S-D-RA                                  |
-| JU1-JU4, JU6, JU8 |     6 | 3-pin headers                                                                                                             |
-| JU5, JU7          |     2 | 2-pin headers                                                                                                             |
-| JU9               |     0 | Not installed                                                                                                             |
-| Q1                |     1 | 2N3906 PNP transistor Central Semiconductor CMPT3906 Diodes Inc. MMBT3906 General Semiconductor MMBT3906                  |
-| R1                |     1 | 10k Ω ±5% resistor                                                                                                        |
-| SW1               |     1 | Slide switch                                                                                                              |
-| U1                |     1 | MAX6681MEE                                                                                                                |
-| None              |     6 | Shunts                                                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF, 16V X7R ceramic capacitor Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104KA01 TDK C1608X7R1C104K TDK C1608X7R1E104K |
+| C2 | 1 | 2200pF, 50V X7R ceramic capacitor |
+| J1 | 1 | 2 x 10 right-angle female receptacle Adam Technologies RS2R-20G SamTec SSW-110-02-S-D-RA |
+| JU1-JU4, JU6, JU8 | 6 | 3-pin headers |
+| JU5, JU7 | 2 | 2-pin headers |
+| JU9 | 0 | Not installed |
+| Q1 | 1 | 2N3906 PNP transistor Central Semiconductor CMPT3906 Diodes Inc. MMBT3906 General Semiconductor MMBT3906 |
+| R1 | 1 | 10k Ω ±5% resistor |
+| SW1 | 1 | Slide switch |
+| U1 | 1 | MAX6681MEE |
+| None | 6 | Shunts |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,14 +68,14 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Inc.           | 805-446-4800 | 805-381-3899 | www.diodes.com        |
-| General Semiconductor | 760-804-9258 | 760-804-9259 | www.gensemi.com       |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | 805-381-3899 | www.diodes.com |
+| General Semiconductor | 760-804-9258 | 760-804-9259 | www.gensemi.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate you are using the MAX6681 when contacting these suppliers.
 
@@ -221,18 +221,18 @@ To operate the ALERT pin in the standard SMBus ALERT mode, remove the shunt from
 
 Table 1. JU1 and JU2 Shunt Settings for SMBus Address
 
-| SHUNT LOCATION   | SHUNT LOCATION   | MAX6681 ADDRESS   |
-|------------------|------------------|-------------------|
-| JU1 (ADD0)       | JU2 (ADD1)       |                   |
-| 2-3              | 2-3              | 0011 000Y         |
-| 2-3              | Open             | 0011 001Y         |
-| 2-3              | 1-2              | 0011 010Y         |
-| Open             | 2-3              | 0101 001Y         |
-| Open             | Open             | 0101 010Y         |
-| Open             | 1-2              | 0101 011Y         |
-| 1-2              | 2-3              | 1001 100Y         |
-| 1-2              | Open             | 1001 101Y         |
-| 1-2*             | 1-2*             | 1001 110Y         |
+| SHUNT LOCATION | SHUNT LOCATION | MAX6681 ADDRESS |
+| - | - | - |
+| JU1 (ADD0) | JU2 (ADD1) |  |
+| 2-3 | 2-3 | 0011 000Y |
+| 2-3 | Open | 0011 001Y |
+| 2-3 | 1-2 | 0011 010Y |
+| Open | 2-3 | 0101 001Y |
+| Open | Open | 0101 010Y |
+| Open | 1-2 | 0101 011Y |
+| 1-2 | 2-3 | 1001 100Y |
+| 1-2 | Open | 1001 101Y |
+| 1-2* | 1-2* | 1001 110Y |
 
 * Default position
 
@@ -242,18 +242,18 @@ the ALERT pin resets once the master reads the Alert
 
 Table 2. JU3 and JU4 Shunt Settings for the Over-Temperature Critical Limits
 
-| SHUNT LOCATION   | SHUNT LOCATION   | OVER-TEMPERATURE SET POINT (°C)   | OVER-TEMPERATURE SET POINT (°C)   |
-|------------------|------------------|-----------------------------------|-----------------------------------|
-| JU4 (CRIT1)      | JU3 (CRIT0)      | REMOTE                            | LOCAL                             |
-| 2-3              | 2-3              | 85                                | 70                                |
-| 2-3              | Open             | 90                                | 75                                |
-| 2-3              | 1-2              | 95                                | 80                                |
-| Open             | 2-3              | 100                               | 85                                |
-| Open             | Open             | 105                               | 90                                |
-| Open             | 1-2              | 110                               | 95                                |
-| 1-2              | 2-3              | 115                               | 100                               |
-| 1-2              | Open             | 120                               | 105                               |
-| 1-2*             | 1-2*             | 125                               | 110                               |
+| SHUNT LOCATION | SHUNT LOCATION | OVER-TEMPERATURE SET POINT (°C) | OVER-TEMPERATURE SET POINT (°C) |
+| - | - | - | - |
+| JU4 (CRIT1) | JU3 (CRIT0) | REMOTE | LOCAL |
+| 2-3 | 2-3 | 85 | 70 |
+| 2-3 | Open | 90 | 75 |
+| 2-3 | 1-2 | 95 | 80 |
+| Open | 2-3 | 100 | 85 |
+| Open | Open | 105 | 90 |
+| Open | 1-2 | 110 | 95 |
+| 1-2 | 2-3 | 115 | 100 |
+| 1-2 | Open | 120 | 105 |
+| 1-2* | 1-2* | 125 | 110 |
 
 * Default position
 
@@ -277,18 +277,18 @@ Jumper JU8 controls shutdown on the MAX6681. Jumper position 1-2 connects the SH
 
 ## Table 3. JU5-JU8 Shunt Settings
 
-| JUMPER   | SHUNT SETTINGS   | FUNCTION                                                                                          |
-|----------|------------------|---------------------------------------------------------------------------------------------------|
-| JU5      | Open*            | ALERT pin operates in standard SMBus ALERT mode.                                                  |
-| JU5      | Closed           | ALERT pin operates in comparator mode.                                                            |
-| JU6      | 1-2*             | SENS_SEL pin connected to VCC. The remote sensor activates the OVERT pin.                         |
-| JU6      | 2-3              | SENS_SEL pin connected to GND. The local sensor on the MAX6681 activates the OVERT pin.           |
-| JU6      | Open             | SENS_SEL pin open. Both the remote sensor and local sensor on the MAX6681 activate the OVERT pin. |
-| JU7      | Open*            | Normal operation.                                                                                 |
-| JU7      | Closed           | Hardware reset. Forces the MAX6681 to reset to the POR values.                                    |
-| JU8      | 1-2*             | SHDN = High. MAX6681 enabled.                                                                     |
-| JU8      | 2-3              | SHDN = Low. MAX6681 disabled.                                                                     |
-| JU8      | Open             | Drive the SHDN pad with an external signal.                                                       |
+| JUMPER | SHUNT SETTINGS | FUNCTION |
+| - | - | - |
+| JU5 | Open* | ALERT pin operates in standard SMBus ALERT mode. |
+| JU5 | Closed | ALERT pin operates in comparator mode. |
+| JU6 | 1-2* | SENS_SEL pin connected to VCC. The remote sensor activates the OVERT pin. |
+| JU6 | 2-3 | SENS_SEL pin connected to GND. The local sensor on the MAX6681 activates the OVERT pin. |
+| JU6 | Open | SENS_SEL pin open. Both the remote sensor and local sensor on the MAX6681 activate the OVERT pin. |
+| JU7 | Open* | Normal operation. |
+| JU7 | Closed | Hardware reset. Forces the MAX6681 to reset to the POR values. |
+| JU8 | 1-2* | SHDN = High. MAX6681 enabled. |
+| JU8 | 2-3 | SHDN = Low. MAX6681 disabled. |
+| JU8 | Open | Drive the SHDN pad with an external signal. |
 
 * Default position
 

@@ -71,13 +71,13 @@ The MAX98371 and AUDINT1 boards are fully assembled and tested. Follow these ste
 
 ## Table 1. MAX98371 Software Install Folder
 
-| FILE                | DESCRIPTION                                    |
-|---------------------|------------------------------------------------|
-| Install.exe         | Installer for the MAX98705 evaluation software |
-| usb_driver          | USB driver folder                              |
-| CDM21000.exe        | USB driver installer                           |
-| Device Manager      | Shortcut to the computer's device manager      |
-| USB_Driver_Help.pdf | USB driver installation help file              |
+| FILE | DESCRIPTION |
+| - | - |
+| Install.exe | Installer for the MAX98705 evaluation software |
+| usb_driver | USB driver folder |
+| CDM21000.exe | USB driver installer |
+| Device Manager | Shortcut to the computer's device manager |
+| USB_Driver_Help.pdf | USB driver installation help file |
 
 Windows Media is a registered trademark and registered service mark of Microsoft Corporation.
 
@@ -159,17 +159,17 @@ Figure 4. Communication Tool Bar
 
 ## Table 2. Tool Bar Controls
 
-| CONTROL               | FUNCTION                                                                                                                                                                                                                                                                     |
-|-----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Power                 | Press to toggle the global enable bit (EN) located in register 0x50. The device is enabled when the button image is highlighted and disabled when it is not. Note: The software is able to communicate with a disabled device as long as its I 2 C interface remains active. |
-| Active Device         | Provides a list of detected I 2 C addresses. The displayed address is the active device.                                                                                                                                                                                     |
-| USB/Device/Disconnect | See the Hardware Connection section for additional details.                                                                                                                                                                                                                  |
-| USB                   | Press to connect to the USB Control (USB1) interface on the AUDINT1 board.                                                                                                                                                                                                   |
-| Device                | Press to search for I 2 C devices. Detected addresses are shown in the Active Device drop-down list.                                                                                                                                                                         |
-| Disconnect            | Press to disconnect from the USB Control (USB1) interface.                                                                                                                                                                                                                   |
-| Read All              | Press to initiate a read of all device registers and update the Control Registers and Block Diagram tabs with the read data.                                                                                                                                                 |
-| Write All             | Press to initiates a write to all device registers, using the settings shown on the Control Registers tab.                                                                                                                                                                   |
-| Reset                 | Press to reset registers 0x10-0x4E to their power-on-reset (POR) state.                                                                                                                                                                                                      |
+| CONTROL | FUNCTION |
+| - | - |
+| Power | Press to toggle the global enable bit (EN) located in register 0x50. The device is enabled when the button image is highlighted and disabled when it is not. Note: The software is able to communicate with a disabled device as long as its I 2 C interface remains active. |
+| Active Device | Provides a list of detected I 2 C addresses. The displayed address is the active device. |
+| USB/Device/Disconnect | See the Hardware Connection section for additional details. |
+| USB | Press to connect to the USB Control (USB1) interface on the AUDINT1 board. |
+| Device | Press to search for I 2 C devices. Detected addresses are shown in the Active Device drop-down list. |
+| Disconnect | Press to disconnect from the USB Control (USB1) interface. |
+| Read All | Press to initiate a read of all device registers and update the Control Registers and Block Diagram tabs with the read data. |
+| Write All | Press to initiates a write to all device registers, using the settings shown on the Control Registers tab. |
+| Reset | Press to reset registers 0x10-0x4E to their power-on-reset (POR) state. |
 
 │
 
@@ -243,31 +243,31 @@ All the menu bar items are described in Table 3. Additional information for some
 
 Table 3. Menu Bar Items
 
-| MENU ITEM                     | DESCRIPTION                                                                                                              |
-|-------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| File                          |                                                                                                                          |
-| Load Settings                 | Loads a configuration file (as saved by the Save Settings option)                                                        |
-| Save Settings Ctrl + S        | Saves a configuration file containing the current device settings                                                        |
-| Exit                          | Closes the MAX98371 software                                                                                             |
-| Device                        |                                                                                                                          |
-| Read Rev ID                   | Reads the revision ID register (0xFF) and updates the Status Bar                                                         |
-| Address Selection             | Allows user to select the active device address                                                                          |
-| Reset                         | Resets most registers to their POR state by setting the software reset bit (RST) in register 0x51                        |
-| Read All                      | Performs a read from all registers and updates the GUI                                                                   |
-| Write All                     | Performs a write to all writable registers, using the values shown on the Control Registers tab and then updates the GUI |
-| Interrupt Tracking            |                                                                                                                          |
-| Clear All                     | Clears the counters that are used to keep track of interrupt occurrences                                                 |
-| Enabled                       | Enables interrupt tracking (for troubleshooting purposes)                                                                |
-| Options                       |                                                                                                                          |
-| Autoconnect                   | Select to have the software automatically connect to the evaluation system                                               |
-| Disconnect                    | Press to disconnect the software from the USB1 hardware interface                                                        |
-| Autoread Status/State/Flag    | Select to have the software automatically read the interrupt registers and update the Status panel                       |
-| Dock/Undock Status Panel      | Docks or undocks the Status panel from the Block Diagram tab                                                             |
-| I2C Clock Speed               | Sets I2C clock speed to either 100kHz or 400kHz                                                                          |
-| Interface (Advanced Users) F2 | Opens the Advanced User Interface window that provides an additional method for communicating with the device            |
-| Help                          |                                                                                                                          |
-| View Help F1                  | Provides details on where to find help                                                                                   |
-| About                         | Provides information about the MAX98371 evaluation software                                                              |
+| MENU ITEM | DESCRIPTION |
+| - | - |
+| File |  |
+| Load Settings | Loads a configuration file (as saved by the Save Settings option) |
+| Save Settings Ctrl + S | Saves a configuration file containing the current device settings |
+| Exit | Closes the MAX98371 software |
+| Device |  |
+| Read Rev ID | Reads the revision ID register (0xFF) and updates the Status Bar |
+| Address Selection | Allows user to select the active device address |
+| Reset | Resets most registers to their POR state by setting the software reset bit (RST) in register 0x51 |
+| Read All | Performs a read from all registers and updates the GUI |
+| Write All | Performs a write to all writable registers, using the values shown on the Control Registers tab and then updates the GUI |
+| Interrupt Tracking |  |
+| Clear All | Clears the counters that are used to keep track of interrupt occurrences |
+| Enabled | Enables interrupt tracking (for troubleshooting purposes) |
+| Options |  |
+| Autoconnect | Select to have the software automatically connect to the evaluation system |
+| Disconnect | Press to disconnect the software from the USB1 hardware interface |
+| Autoread Status/State/Flag | Select to have the software automatically read the interrupt registers and update the Status panel |
+| Dock/Undock Status Panel | Docks or undocks the Status panel from the Block Diagram tab |
+| I2C Clock Speed | Sets I2C clock speed to either 100kHz or 400kHz |
+| Interface (Advanced Users) F2 | Opens the Advanced User Interface window that provides an additional method for communicating with the device |
+| Help |  |
+| View Help F1 | Provides details on where to find help |
+| About | Provides information about the MAX98371 evaluation software |
 
 ## File I/O
 
@@ -297,14 +297,14 @@ The two tabs that provide the needed functionality to communicate over the I 2 C
 
 ## Table 4. Advanced User Interface Controls
 
-| COMMAND SELECTION                    | DETAILS (EXAMPLE)*                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-|--------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Q: SMBusQuick (addr)                 | Target Device Address: Select device address (0x62) Press Execute . >> Verifies that the target device is present on the I 2 C bus.                                                                                                                                                                                                                                                                                                                                                                    |
-| 4: SMBusReadByte (addr, cmd)         | Target Device Address: Select device address (0x62) Command Byte: Enter the register address (0x38) Press Execute . >> Data read from the target device's register is displayed in the Data In field (0x80).                                                                                                                                                                                                                                                                                           |
-| 1: SMBusWriteByte (addr, cmd, data8) | Target Device Address: Select device address (0x62) Command Byte: Enter the register address (0x38) Data Out: Enter the data byte (0x80) Press Execute . >> The data byte is written to the target device's register.                                                                                                                                                                                                                                                                                  |
-| 9: I2CWriteAndReadBytes (addr)       | Read: Target Device Address: Select device address (0x62) Data Out: Enter the register address (0x38) Read Count: Set the amount of sequential register reads to perform (3) Press Execute >> The data byte(s) read from the device is displayed in the Data In field (0x80 0x00 0x00).                                                                                                                                                                                                                |
-| 9: I2CWriteAndReadBytes (addr)       | Write: Target Device Address: Select device address (0x62) Data Out: Enter the register address, followed by a space or comma (0x38) Data Out: Append the data byte(s), inserting a space or comma between bytes (0x80, 0xC0) Read Count: Enter zero (0) Press Execute >> The data byte(s) are written, sequentially, starting at the specified register address.                                                                                                                                      |
-| 9: I2CWriteAndReadBytes (addr)       | Read + Write: Target Device Address: Select device address Data Out: Enter the register address, followed by a space or comma Data Out: Append the data byte(s), inserting a space or comma between bytes (0x80 0x00) Read Count: Set the amount of sequential reads to perform (2) Press Execute >> The data byte(s) are written, sequentially, starting at the specified register address. Then, the specified number of bytes are read from the device, starting at the specified register address. |
+| COMMAND SELECTION | DETAILS (EXAMPLE)* |
+| - | - |
+| Q: SMBusQuick (addr) | Target Device Address: Select device address (0x62) Press Execute . >> Verifies that the target device is present on the I 2 C bus. |
+| 4: SMBusReadByte (addr, cmd) | Target Device Address: Select device address (0x62) Command Byte: Enter the register address (0x38) Press Execute . >> Data read from the target device's register is displayed in the Data In field (0x80). |
+| 1: SMBusWriteByte (addr, cmd, data8) | Target Device Address: Select device address (0x62) Command Byte: Enter the register address (0x38) Data Out: Enter the data byte (0x80) Press Execute . >> The data byte is written to the target device's register. |
+| 9: I2CWriteAndReadBytes (addr) | Read: Target Device Address: Select device address (0x62) Data Out: Enter the register address (0x38) Read Count: Set the amount of sequential register reads to perform (3) Press Execute >> The data byte(s) read from the device is displayed in the Data In field (0x80 0x00 0x00). |
+| 9: I2CWriteAndReadBytes (addr) | Write: Target Device Address: Select device address (0x62) Data Out: Enter the register address, followed by a space or comma (0x38) Data Out: Append the data byte(s), inserting a space or comma between bytes (0x80, 0xC0) Read Count: Enter zero (0) Press Execute >> The data byte(s) are written, sequentially, starting at the specified register address. |
+| 9: I2CWriteAndReadBytes (addr) | Read + Write: Target Device Address: Select device address Data Out: Enter the register address, followed by a space or comma Data Out: Append the data byte(s), inserting a space or comma between bytes (0x80 0x00) Read Count: Set the amount of sequential reads to perform (2) Press Execute >> The data byte(s) are written, sequentially, starting at the specified register address. Then, the specified number of bytes are read from the device, starting at the specified register address. |
 
 * 8-bit data format = Decimal, hex (optional 0x or $ prefix), binary 10101010
 
@@ -344,19 +344,19 @@ The  AUDINT1  header  connects  the  DEV  board  to  the AUIDNT1 board. These tw
 
 ## Table 5. Power Supplies
 
-| POWER SUPPLY   | RANGE (V)    |
-|----------------|--------------|
-| V PVDD         | 5.5 to 18    |
-| V DVDD         | 1.14 to 1.98 |
+| POWER SUPPLY | RANGE (V) |
+| - | - |
+| V PVDD | 5.5 to 18 |
+| V DVDD | 1.14 to 1.98 |
 
 ## Table 6. DAI Headers Pinout (J3)
 
-| SIGNAL   |   PIN |   PIN | SIGNAL   |
-|----------|-------|-------|----------|
-| GND      |     1 |     2 | BCLK     |
-| GND      |     3 |     4 | LRCLK    |
-| GND      |     5 |     6 | DIN      |
-| GND      |     7 |     8 | DOUT     |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| GND | 1 | 2 | BCLK |
+| GND | 3 | 4 | LRCLK |
+| GND | 5 | 6 | DIN |
+| GND | 7 | 8 | DOUT |
 
 Evaluates: MAX98371
 
@@ -399,31 +399,31 @@ The MAX98371 can be configured to respond to one of 16  I 2 C  device  addresses
 
 ## Table 7. I 2 C Header Pinout (J2)
 
-| SIGNAL   |   PIN |   PIN | SIGNAL   |
-|----------|-------|-------|----------|
-| GND      |     1 |     2 | SDA      |
-| GND      |     3 |     4 | SCL      |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| GND | 1 | 2 | SDA |
+| GND | 3 | 4 | SCL |
 
 ## Table 8. I 2 C Address Resistors
 
-| ADDR1   | ADDR0   | I2C WRITE ADDRESS SELECT   |
-|---------|---------|----------------------------|
-| R11     | R10     | 0x62*                      |
-| R14     | R10     | 0x64                       |
-| R12     | R10     | 0x66                       |
-| R13     | R10     | 0x68                       |
-| R11     | R8      | 0x6A                       |
-| R14     | R8      | 0x6C                       |
-| R12     | R8      | 0x6E                       |
-| R13     | R8      | 0x70                       |
-| R11     | R7      | 0x72                       |
-| R14     | R7      | 0x74                       |
-| R12     | R7      | 0x76                       |
-| R13     | R7      | 0x78                       |
-| R11     | R9      | 0x7A                       |
-| R14     | R9      | 0x7C                       |
-| R12     | R9      | 0x7E                       |
-| R13     | R9      | 0x80                       |
+| ADDR1 | ADDR0 | I2C WRITE ADDRESS SELECT |
+| - | - | - |
+| R11 | R10 | 0x62* |
+| R14 | R10 | 0x64 |
+| R12 | R10 | 0x66 |
+| R13 | R10 | 0x68 |
+| R11 | R8 | 0x6A |
+| R14 | R8 | 0x6C |
+| R12 | R8 | 0x6E |
+| R13 | R8 | 0x70 |
+| R11 | R7 | 0x72 |
+| R14 | R7 | 0x74 |
+| R12 | R7 | 0x76 |
+| R13 | R7 | 0x78 |
+| R11 | R9 | 0x7A |
+| R14 | R9 | 0x7C |
+| R12 | R9 | 0x7E |
+| R13 | R9 | 0x80 |
 
 │
 
@@ -447,26 +447,26 @@ Evaluates: MAX98371
 
 ## Table 9. AUDINT1 Header Pinout (J1)
 
-| SIGNAL   |   PIN |   PIN | SIGNAL   |
-|----------|-------|-------|----------|
-| -        |     1 |     2 | GND      |
-| BCLK     |     3 |     4 | -        |
-| LRCLK    |     5 |     6 | -        |
-| DIN      |     7 |     8 | -        |
-| DOUT     |     9 |    10 | -        |
-| -        |    11 |    12 | -        |
-| DVDD*    |    13 |    14 | GND      |
-| -        |    15 |    16 | GND      |
-| SDA      |    17 |    18 | -        |
-| SCL      |    19 |    20 | -        |
-| IRQ      |    21 |    22 | RESET    |
-| -        |    23 |    24 | -        |
-| -        |    25 |    26 | -        |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| - | 1 | 2 | GND |
+| BCLK | 3 | 4 | - |
+| LRCLK | 5 | 6 | - |
+| DIN | 7 | 8 | - |
+| DOUT | 9 | 10 | - |
+| - | 11 | 12 | - |
+| DVDD* | 13 | 14 | GND |
+| - | 15 | 16 | GND |
+| SDA | 17 | 18 | - |
+| SCL | 19 | 20 | - |
+| IRQ | 21 | 22 | RESET |
+| - | 23 | 24 | - |
+| - | 25 | 26 | - |
 
 ## Ordering Information
 
-| PART           | TYPE              |
-|----------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX98371EVSYS# | Evaluation System |
 
 # Denotes RoHS compliant.
@@ -477,9 +477,9 @@ Evaluates: MAX98371
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6 /15           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6 /15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -491,39 +491,39 @@ Evaluates: MAX98371
 
 Bill of Materials (BOM) Rev 0, 4/15
 
-| Parent Number   |   Item | Internal Part Number   | Component Description                                           |   Qty | Assembly DNI = Do Not Install   | Reference Designator          | Manufacturer        | Manufacturer Part Number   | Type         |
-|-----------------|--------|------------------------|-----------------------------------------------------------------|-------|---------------------------------|-------------------------------|---------------------|----------------------------|--------------|
-| #REF!           |      1 |                        | Ceramic capacitor (0402)                                        |     9 | DNI                             | C1-C3, C9-C14                 |                     |                            | Capacitor    |
-|                 |      2 |                        | 1uF ±20%, 6.3V X5R ceramic capacitor (0201)                     |     2 |                                 | C4, C5                        | Murata              | GRM033R60J105M             | Capacitor    |
-|                 |      3 |                        | 220uF ±20%, 35V aluminum electrolytic capacitor                 |     1 |                                 | C6                            | United Chemi-Con    | EMZA350ADA221MHA0G         | Capacitor    |
-|                 |      4 |                        | 0.1uF ±10%, 25V X5R ceramic capacitor (0402)                    |     2 |                                 | C7, C16                       | Murata              | GRM155R61E104K             | Capacitor    |
-|                 |      5 |                        | 10uF ±20%, 25V X5R ceramic capacitor (0603)                     |     2 |                                 | C8, C15                       | Murata              | GRM188R61E106M             | Capacitor    |
-|                 |      6 |                        | 0ohm resistor (0805)                                            |     2 |                                 | FB1, FB2                      |                     |                            | Ferrite Bead |
-|                 |      7 |                        | 26-pin (2x13) dual row right-angle header, 0.1in centers        |     1 |                                 | J1                            | Samtec              | TSW-113-08-S-D-RA          | Header       |
-|                 |      8 |                        | 4-pin (2x2) dual row header, 0.1in centers                      |     1 |                                 | J2                            | Sullins             | PEC36DAAN                  | Header       |
-|                 |      9 |                        | 8-pin (2x4) dual row header, 0.1in centers                      |     1 |                                 | J3                            | Sullins             | PEC36DAAN                  | Header       |
-|                 |     10 |                        | 2-pin single row heder, 0.1in centers                           |     1 |                                 | J3A                           | Sullins             | PEC36SAAN                  | Header       |
-|                 |     11 |                        | 0 ohm resistor (0402)                                           |     5 |                                 | R1-R5                         |                     |                            | Resistor     |
-|                 |     12 |                        | 4.7 kohm, ±1% resistor (0402)                                   |     3 |                                 | R6, R10, R11                  |                     |                            | Resistor     |
-|                 |     13 |                        | Resistor (0402)                                                 |    11 | DNI                             | R7-R9, R12-R17, R18, R19, R20 |                     |                            | Resistor     |
-|                 |     14 |                        | Miniature testpoint (Orange)                                    |     4 |                                 | BCLK, DIN, LRCLK, DOUT        | Keystone            | 5003                       | Test Point   |
-|                 |     15 |                        | Multipurpose testpoint (Red)                                    |     1 |                                 | DVDD                          | Keystone            | 5010                       | Test Point   |
-|                 |     16 |                        | Miniature testpoint (White)                                     |     4 |                                 | IRQ, ADDR0, ADDR1, RESET      | Keystone            | 5002                       | Test Point   |
-|                 |     17 |                        | Compact testpoint (Yellow)                                      |     2 |                                 | SCL, SDA                      | Keystone            | 5009                       | Test Point   |
-|                 |     18 |                        | Multipurpose testpoint (Black)                                  |     3 |                                 | GND, GND, GND                 | Keystone            | 5011                       | Test Point   |
-|                 |     19 |                        | Miniature testpoint (black)                                     |     1 |                                 | OUTN                          | Keystone            | 5001                       | Test Point   |
-|                 |     20 |                        | Miniature testpoint (red)                                       |     1 |                                 | OUTP                          | Keystone            | 5000                       | Test Point   |
-|                 |     21 | MAX98371EWV+           | Digital Input Class D Speaker Amplifier (30-WLP)                |     1 |                                 | U1                            | MAXIM               | MAX98371EWV+               | IC           |
-|                 |     22 | EH0538                 | Binding Post                                                    |     4 |                                 | GND, OUTN, OUTP, PVDD         | Johnson             | 111-2223-001               | Binding Post |
-|                 |     23 | EBUSS20W               | Wire, Buss, 20G plated solid copper 0.25 inch U-shape wire loop |     5 |                                 | PVDD, GND, GND, OUTP, OUTN    | Weico Wire          | 9020                       | Buss Wire    |
-|                 |     24 | EPCB98371DEV           | PCB                                                             |     1 |                                 | MAX98371 Development Board    |                     |                            | PCB          |
-|                 |     25 | EH1028                 | Aluminum standoff, round, 4-40 thread, 0.187" OD, 0.5"L         |     4 |                                 |                               | Keystone            | 2203                       | Standoff     |
-|                 |     26 | EH0909                 | Machine screw, philips, 4-40, 3/8" length                       |     4 |                                 |                               | B&F Fastener Supply | PMSSS4400038PH             | Screw        |
-| PACK-OUT        |      1 | 88-00711-SML           | SMALL BROWN 9 3/16' X 7' X 1 1/4'                               |     1 |                                 |                               |                     |                            | Box          |
-|                 |      2 | 85-84003-006           | Label                                                           |     1 |                                 |                               |                     |                            | Label        |
-|                 |      3 | EVINSERT               | WEB instructions for Maxim Data Sheet                           |     1 |                                 |                               |                     |                            | Insert       |
-|                 |      4 | 87-02162-000           | BAG, STATIC SHIELD ZIP 4'X6', W/ ESD LOGO                       |     1 |                                 |                               |                     |                            | ESD bag      |
-|                 |      5 | 85-MAXKIT-PNK          | Pink Foam, FOAM, ANTI-STATIC PE 12'x12'X5MM                     |     1 |                                 |                               |                     |                            | Foam         |
+| Parent Number | Item | Internal Part Number | Component Description | Qty | Assembly DNI = Do Not Install | Reference Designator | Manufacturer | Manufacturer Part Number | Type |
+| - | - | - | - | - | - | - | - | - | - |
+| #REF! | 1 |  | Ceramic capacitor (0402) | 9 | DNI | C1-C3, C9-C14 |  |  | Capacitor |
+|  | 2 |  | 1uF ±20%, 6.3V X5R ceramic capacitor (0201) | 2 |  | C4, C5 | Murata | GRM033R60J105M | Capacitor |
+|  | 3 |  | 220uF ±20%, 35V aluminum electrolytic capacitor | 1 |  | C6 | United Chemi-Con | EMZA350ADA221MHA0G | Capacitor |
+|  | 4 |  | 0.1uF ±10%, 25V X5R ceramic capacitor (0402) | 2 |  | C7, C16 | Murata | GRM155R61E104K | Capacitor |
+|  | 5 |  | 10uF ±20%, 25V X5R ceramic capacitor (0603) | 2 |  | C8, C15 | Murata | GRM188R61E106M | Capacitor |
+|  | 6 |  | 0ohm resistor (0805) | 2 |  | FB1, FB2 |  |  | Ferrite Bead |
+|  | 7 |  | 26-pin (2x13) dual row right-angle header, 0.1in centers | 1 |  | J1 | Samtec | TSW-113-08-S-D-RA | Header |
+|  | 8 |  | 4-pin (2x2) dual row header, 0.1in centers | 1 |  | J2 | Sullins | PEC36DAAN | Header |
+|  | 9 |  | 8-pin (2x4) dual row header, 0.1in centers | 1 |  | J3 | Sullins | PEC36DAAN | Header |
+|  | 10 |  | 2-pin single row heder, 0.1in centers | 1 |  | J3A | Sullins | PEC36SAAN | Header |
+|  | 11 |  | 0 ohm resistor (0402) | 5 |  | R1-R5 |  |  | Resistor |
+|  | 12 |  | 4.7 kohm, ±1% resistor (0402) | 3 |  | R6, R10, R11 |  |  | Resistor |
+|  | 13 |  | Resistor (0402) | 11 | DNI | R7-R9, R12-R17, R18, R19, R20 |  |  | Resistor |
+|  | 14 |  | Miniature testpoint (Orange) | 4 |  | BCLK, DIN, LRCLK, DOUT | Keystone | 5003 | Test Point |
+|  | 15 |  | Multipurpose testpoint (Red) | 1 |  | DVDD | Keystone | 5010 | Test Point |
+|  | 16 |  | Miniature testpoint (White) | 4 |  | IRQ, ADDR0, ADDR1, RESET | Keystone | 5002 | Test Point |
+|  | 17 |  | Compact testpoint (Yellow) | 2 |  | SCL, SDA | Keystone | 5009 | Test Point |
+|  | 18 |  | Multipurpose testpoint (Black) | 3 |  | GND, GND, GND | Keystone | 5011 | Test Point |
+|  | 19 |  | Miniature testpoint (black) | 1 |  | OUTN | Keystone | 5001 | Test Point |
+|  | 20 |  | Miniature testpoint (red) | 1 |  | OUTP | Keystone | 5000 | Test Point |
+|  | 21 | MAX98371EWV+ | Digital Input Class D Speaker Amplifier (30-WLP) | 1 |  | U1 | MAXIM | MAX98371EWV+ | IC |
+|  | 22 | EH0538 | Binding Post | 4 |  | GND, OUTN, OUTP, PVDD | Johnson | 111-2223-001 | Binding Post |
+|  | 23 | EBUSS20W | Wire, Buss, 20G plated solid copper 0.25 inch U-shape wire loop | 5 |  | PVDD, GND, GND, OUTP, OUTN | Weico Wire | 9020 | Buss Wire |
+|  | 24 | EPCB98371DEV | PCB | 1 |  | MAX98371 Development Board |  |  | PCB |
+|  | 25 | EH1028 | Aluminum standoff, round, 4-40 thread, 0.187" OD, 0.5"L | 4 |  |  | Keystone | 2203 | Standoff |
+|  | 26 | EH0909 | Machine screw, philips, 4-40, 3/8" length | 4 |  |  | B&F Fastener Supply | PMSSS4400038PH | Screw |
+| PACK-OUT | 1 | 88-00711-SML | SMALL BROWN 9 3/16' X 7' X 1 1/4' | 1 |  |  |  |  | Box |
+|  | 2 | 85-84003-006 | Label | 1 |  |  |  |  | Label |
+|  | 3 | EVINSERT | WEB instructions for Maxim Data Sheet | 1 |  |  |  |  | Insert |
+|  | 4 | 87-02162-000 | BAG, STATIC SHIELD ZIP 4'X6', W/ ESD LOGO | 1 |  |  |  |  | ESD bag |
+|  | 5 | 85-MAXKIT-PNK | Pink Foam, FOAM, ANTI-STATIC PE 12'x12'X5MM | 1 |  |  |  |  | Foam |
 
 D
 

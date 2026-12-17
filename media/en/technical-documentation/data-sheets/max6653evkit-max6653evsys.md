@@ -13,13 +13,13 @@ The MAX6653 also incorporates a closed-loop fan controller that regulates fan sp
 
 The Maxim SMBus interface board (MAXSMBUS) allows an IBM-compatible PC to use its parallel port to emulate  an  SMBus  2-wire  interface.  Order  the MAX6653EVSYS for a complete IBM PC-based evaluation  of  the  MAX6653.  Order  the  MAX6653EVKIT if you already have an SMBus interface.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1, C2        |     2 | 1.0µF ± 20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M |
-| C3            |     1 | 0.01µF ± 20%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103M |
-| C4            |     1 | 2200pF ± 20%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222M |
-| J1            |     1 | 2 x 10 right-angle female receptacle                              |
-| J2            |     1 | 3-pin header                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1.0µF ± 20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M |
+| C3 | 1 | 0.01µF ± 20%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103M |
+| C4 | 1 | 2200pF ± 20%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H222M |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| J2 | 1 | 3-pin header |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -40,10 +40,10 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   | SMBus INTERFACE TYPE   |
-|--------------|--------------|--------------|------------------------|
-| MAX6653EVKIT | 0°C to +70°C | 16 QSOP      | Not included           |
-| MAX6653EVSYS | 0°C to +70°C | 16 QSOP      | MAXSMBUS               |
+| PART | TEMP RANGE | IC PACKAGE | SMBus INTERFACE TYPE |
+| - | - | - | - |
+| MAX6653EVKIT | 0°C to +70°C | 16 QSOP | Not included |
+| MAX6653EVSYS | 0°C to +70°C | 16 QSOP | MAXSMBUS |
 
 Note: To evaluate the MAX6663/MAX6664, request a MAX6663AEE/ MAX6664AEE free sample with the MAX6653EVKIT.
 
@@ -51,13 +51,13 @@ Note: The MAX6653 EV kit software is provided with the MAX6653EVKIT; however, th
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                            |
-|--------------------|-------|--------------------------------------------------------------------------------------------------------|
-| JU1, JU2, JU8      |     0 | Not installed                                                                                          |
-| JU3, JU7           |     2 | Jumpers, 2-pin headers                                                                                 |
-| JU4, JU5, JU6, JU9 |     4 | Jumpers, 3-pin headers                                                                                 |
-| N1                 |     1 | N-channel 2.7A, 30V MOSFET (SOT23) Fairchild FDN359AN                                                  |
-| Q1                 |     1 | PNP bipolar transistor (SOT23) Central Semiconductor CMPT3906 Diodes Inc. MMBT3906 Fairchild MMBT 3906 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU8 | 0 | Not installed |
+| JU3, JU7 | 2 | Jumpers, 2-pin headers |
+| JU4, JU5, JU6, JU9 | 4 | Jumpers, 3-pin headers |
+| N1 | 1 | N-channel 2.7A, 30V MOSFET (SOT23) Fairchild FDN359AN |
+| Q1 | 1 | PNP bipolar transistor (SOT23) Central Semiconductor CMPT3906 Diodes Inc. MMBT3906 Fairchild MMBT 3906 |
 
 Maxim Integrated Products
 
@@ -69,17 +69,17 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| R1-R8         |     8 | 10k Ω ± 5% resistors (0603)                                                  |
-| R9            |     1 | 2 Ω ± 5%, 1/2W resistor (2010) Vishay-Dale CRCW-2010-2R0-J IRC WCR2010-2R0-J |
-| R10           |     1 | 1k Ω ± 5% resistor (0603)                                                    |
-| S1            |     1 | Slide switch                                                                 |
-| U1            |     1 | Maxim MAX6653AEE (16-pin QSOP)                                               |
-| U2            |     1 | Maxim MAX1609EEE (16-pin QSOP)                                               |
-| None          |     6 | Shunts                                                                       |
-| None          |     1 | MAX6653 PC board                                                             |
-| None          |     1 | Software disk (CD ROM) MAX6653 evaluation kit                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1-R8 | 8 | 10k Ω ± 5% resistors (0603) |
+| R9 | 1 | 2 Ω ± 5%, 1/2W resistor (2010) Vishay-Dale CRCW-2010-2R0-J IRC WCR2010-2R0-J |
+| R10 | 1 | 1k Ω ± 5% resistor (0603) |
+| S1 | 1 | Slide switch |
+| U1 | 1 | Maxim MAX6653AEE (16-pin QSOP) |
+| U2 | 1 | Maxim MAX1609EEE (16-pin QSOP) |
+| None | 6 | Shunts |
+| None | 1 | MAX6653 PC board |
+| None | 1 | Software disk (CD ROM) MAX6653 evaluation kit |
 
 ## Quick Start
 
@@ -248,12 +248,12 @@ Jumper JU7 controls the manual THERM pulldown function of the MAX6653 EV kit. Re
 
 ## Table 1. Shunts Settings for SMBus Address (JU6)
 
-| SHUNT POSITION   | MAX6653 ADDRESS   | MAX6653 ADDRESS   | MAX6653 ADDRESS   |
-|------------------|-------------------|-------------------|-------------------|
-|                  | PIN               | BINARY            | HEXADECIMAL       |
-| 1-2*             | VDUT              | 0101 101Y         | 0x5A              |
-| 2-3              | GND               | 0101 100Y         | 0x58              |
-| Not installed    | No connect        | 0101 110Y         | 0x5C              |
+| SHUNT POSITION | MAX6653 ADDRESS | MAX6653 ADDRESS | MAX6653 ADDRESS |
+| - | - | - | - |
+|  | PIN | BINARY | HEXADECIMAL |
+| 1-2* | VDUT | 0101 101Y | 0x5A |
+| 2-3 | GND | 0101 100Y | 0x58 |
+| Not installed | No connect | 0101 110Y | 0x5C |
 
 ## Using an Off-Board Remote Sensor
 
@@ -273,18 +273,18 @@ Figure 5. Simple SMBusReadByte Operation Using the Included 2-Wire Interface Dia
 
 ## Table 2. THERM/Shutdown Default Critical Limits (JU4, JU5)
 
-| SHUNT POSITION   | SHUNT POSITION   | DEFAULT THERM LIMIT ( o C)   | DEFAULT THERM LIMIT ( o C)   | DEFAULT SHUTDOWN LIMIT ( o C)   | DEFAULT SHUTDOWN LIMIT ( o C)   |
-|------------------|------------------|------------------------------|------------------------------|---------------------------------|---------------------------------|
-| JU4              | JU5              | LOCAL (0x16)                 | REMOTE (0x1A)                | LOCAL (0x1B)                    | REMOTE (0x1C)                   |
-| 2-3              | OPEN             | 55                           | 85                           | 80                              | 110                             |
-| 2-3              | 2-3              | 60                           | 90                           | 85                              | 115                             |
-| 2-3              | 1-2              | 65                           | 95                           | 90                              | 120                             |
-| OPEN*            | OPEN*            | 70                           | 100                          | 95                              | 125                             |
-| OPEN             | 2-3              | 75                           | 105                          | 95                              | 125                             |
-| OPEN             | 1-2              | 80                           | 110                          | 95                              | 125                             |
-| 1-2              | OPEN             | 85                           | 115                          | 95                              | 125                             |
-| 1-2              | 2-3              | 90                           | 120                          | 95                              | 125                             |
-| 1-2              | 1-2              | 95                           | 125                          | 95                              | 125                             |
+| SHUNT POSITION | SHUNT POSITION | DEFAULT THERM LIMIT ( o C) | DEFAULT THERM LIMIT ( o C) | DEFAULT SHUTDOWN LIMIT ( o C) | DEFAULT SHUTDOWN LIMIT ( o C) |
+| - | - | - | - | - | - |
+| JU4 | JU5 | LOCAL (0x16) | REMOTE (0x1A) | LOCAL (0x1B) | REMOTE (0x1C) |
+| 2-3 | OPEN | 55 | 85 | 80 | 110 |
+| 2-3 | 2-3 | 60 | 90 | 85 | 115 |
+| 2-3 | 1-2 | 65 | 95 | 90 | 120 |
+| OPEN* | OPEN* | 70 | 100 | 95 | 125 |
+| OPEN | 2-3 | 75 | 105 | 95 | 125 |
+| OPEN | 1-2 | 80 | 110 | 95 | 125 |
+| 1-2 | OPEN | 85 | 115 | 95 | 125 |
+| 1-2 | 2-3 | 90 | 120 | 95 | 125 |
+| 1-2 | 1-2 | 95 | 125 | 95 | 125 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -292,10 +292,10 @@ Figure 5. Simple SMBusReadByte Operation Using the Included 2-Wire Interface Dia
 
 Table 3. Manual THERM Control (JU7)
 
-| SHUNT POSITION   | DESCRIPTION                                                    |
-|------------------|----------------------------------------------------------------|
-| Installed        | THERM pulled low                                               |
-| Not installed*   | THERM pulled high or controlled with an external signal source |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed | THERM pulled low |
+| Not installed* | THERM pulled high or controlled with an external signal source |
 
 ## MAX1609 Signal Monitor
 
@@ -313,18 +313,18 @@ After loading up the MAX6653 EV kit software, change the Device Type to MAX6663 
 
 ## Table 4. Tachometer Input Settings (JU3)
 
-| SHUNT POSITION   | DESCRIPTION                                                   |
-|------------------|---------------------------------------------------------------|
-| Installed        | Fan does not have a tachometer output. (Remove resistor R10.) |
-| Not installed*   | Fan has a tachometer output.                                  |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed | Fan does not have a tachometer output. (Remove resistor R10.) |
+| Not installed* | Fan has a tachometer output. |
 
 ## Table 5. Fan Connector Pinout (J2)
 
-|   PIN | SIGNAL           |
-|-------|------------------|
-|     1 | FAN+             |
-|     2 | Tachometer input |
-|     3 | FAN-             |
+| PIN | SIGNAL |
+| - | - |
+| 1 | FAN+ |
+| 2 | Tachometer input |
+| 3 | FAN- |
 
 critical limit values cannot be changed through jumpers JU4 and JU5. Refer to the MAX6653/MAX6663/ MAX6664 data sheet for a complete description of partto-part differences.
 
@@ -334,14 +334,14 @@ The MAX6653 EV kit is capable of driving a high-current fan (greater than 0.5A) 
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Inc.           | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fairchild             | 888-522-5372 | N/A          | www.fairchildsemi.com |
-| IRC                   | 361-992-7900 | 361-992-3377 | www.icrtt.com         |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay-Dale           | 402-564-3131 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild | 888-522-5372 | N/A | www.fairchildsemi.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.icrtt.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay-Dale | 402-564-3131 | 402-563-6296 | www.vishay.com |
 
 Note:
 

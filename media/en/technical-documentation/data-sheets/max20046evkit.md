@@ -72,19 +72,19 @@ Long  USB  wire  lengths  contribute  to  increased  wiring inductance,  resulti
 
 ## Table 1. MAX20046 Enable (JU1)
 
-| SHUNT POSITION   | EN PIN                  | BUS SWITCH               |
-|------------------|-------------------------|--------------------------|
-| 1-2              | Connected to IN         | Disabled                 |
-| 2-3              | Connected to GND        | Enabled                  |
-| Not installed    | Connected to EN PCB pad | EN externally controlled |
+| SHUNT POSITION | EN PIN | BUS SWITCH |
+| - | - | - |
+| 1-2 | Connected to IN | Disabled |
+| 2-3 | Connected to GND | Enabled |
+| Not installed | Connected to EN PCB pad | EN externally controlled |
 
 ## Table 2. MAX20046 IN Reference Voltage Selection (JU2)
 
-| SHUNT POSITION   | IN PIN                     |
-|------------------|----------------------------|
-| 1-2              | Connected to on-board LDO  |
-| 2-3              | Connected to IN test point |
-| Not installed    | Unconnected                |
+| SHUNT POSITION | IN PIN |
+| - | - |
+| 1-2 | Connected to on-board LDO |
+| 2-3 | Connected to IN test point |
+| Not installed | Unconnected |
 
 │
 
@@ -108,39 +108,39 @@ Jumper JU3 on the EV kit selects the current threshold for  OCP (overcurrent pro
 
 ## Table 3. MAX20046 EV Kit ISET OCP Threshold Selection (JU3)
 
-| SHUNT POSITION   | ISET PIN          | CURRENT THRESHOLD   |
-|------------------|-------------------|---------------------|
-| 1-2              | Connected to IN   | 45mA                |
-| 2-3              | Connected to GND  | 23mA                |
-| Not installed    | Internal pulldown | 23mA                |
+| SHUNT POSITION | ISET PIN | CURRENT THRESHOLD |
+| - | - | - |
+| 1-2 | Connected to IN | 45mA |
+| 2-3 | Connected to GND | 23mA |
+| Not installed | Internal pulldown | 23mA |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20046EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## MAX20046 EV Bill of Materials
 
-|   QTY | REFERENCE           | DESCRIPTION                     | MANUFACTURER    | MFG PART NO.       |
-|-------|---------------------|---------------------------------|-----------------|--------------------|
-|     1 | C1                  | 0.1uF 0603 50V X7R 10%          | Murata          | GRM188R71H104KA93D |
-|     2 | C2, C6              | 10uF 0805 25V X5R 20%           | Murata          | GRM219R61E106KA12D |
-|     2 | C3, C4              | 1uF 0805 16V X7R 10%            | Murata          | GRM21BR71C105KA01K |
-|     1 | C8                  | 10uF 0805 6.3V X7R 20%          | Murata          | GRM21BR70J106ME76L |
-|     4 | C14 - C17           | OPEN                            |                 |                    |
-|     1 | J1                  | USB A receptacle                | KYCON           | KUSBX-SMT-AS1N-B30 |
-|     1 | J3                  | USB A plug                      | KYCON           | KUSBX-SMT2AP5S-B30 |
-|     4 | L4 - L7             | 0 Ω Resistor 0402               | Any (Yageo)     | RC0402JR-070RL     |
-|     3 | JU1, JU2, JU3       | 100 mil header                  | TE Connectivity | 4-103327-0         |
-|     5 | EN, FAULT, GND, VIN | Wire Loop (18 or 20 gauge wire) |                 |                    |
-|     3 | R1, R2, R3          | 100k 0603 0.1W 5%               | KOA             | RK73B1JTTD104J     |
-|     1 | R4                  | 1 Ω 0603 0.1W 1%                | Yageo           | RC0603FR-071RL     |
-|     1 | U1                  | USB Protection IC               | Maxim           | MAX20046GTCA/V+    |
-|     1 | U2                  | 3.3V Linear Voltage Regulator   | Maxim           | MAX15007AASA+      |
-|     1 | -                   | PCB: MAX20046 EVALUATION KIT#   | Maxim           | -                  |
+| QTY | REFERENCE | DESCRIPTION | MANUFACTURER | MFG PART NO. |
+| - | - | - | - | - |
+| 1 | C1 | 0.1uF 0603 50V X7R 10% | Murata | GRM188R71H104KA93D |
+| 2 | C2, C6 | 10uF 0805 25V X5R 20% | Murata | GRM219R61E106KA12D |
+| 2 | C3, C4 | 1uF 0805 16V X7R 10% | Murata | GRM21BR71C105KA01K |
+| 1 | C8 | 10uF 0805 6.3V X7R 20% | Murata | GRM21BR70J106ME76L |
+| 4 | C14 - C17 | OPEN |  |  |
+| 1 | J1 | USB A receptacle | KYCON | KUSBX-SMT-AS1N-B30 |
+| 1 | J3 | USB A plug | KYCON | KUSBX-SMT2AP5S-B30 |
+| 4 | L4 - L7 | 0 Ω Resistor 0402 | Any (Yageo) | RC0402JR-070RL |
+| 3 | JU1, JU2, JU3 | 100 mil header | TE Connectivity | 4-103327-0 |
+| 5 | EN, FAULT, GND, VIN | Wire Loop (18 or 20 gauge wire) |  |  |
+| 3 | R1, R2, R3 | 100k 0603 0.1W 5% | KOA | RK73B1JTTD104J |
+| 1 | R4 | 1 Ω 0603 0.1W 1% | Yageo | RC0603FR-071RL |
+| 1 | U1 | USB Protection IC | Maxim | MAX20046GTCA/V+ |
+| 1 | U2 | 3.3V Linear Voltage Regulator | Maxim | MAX15007AASA+ |
+| 1 | - | PCB: MAX20046 EVALUATION KIT# | Maxim | - |
 
 │
 
@@ -200,9 +200,9 @@ MAX20046 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

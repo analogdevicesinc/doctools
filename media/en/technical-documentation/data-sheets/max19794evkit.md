@@ -11,10 +11,10 @@ This document provides a component list, a list of equip -ment  required  to  ev
 
 ## MAX19794 EV Kit Files
 
-| FILE                            | DESCRIPTION       |
-|---------------------------------|-------------------|
-| MAX19794_EV KIT_B_MARKETING_SCH | Schematic         |
-| MAX19794_EV KIT_B_MARKETING_PCB | Layout            |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX19794_EV KIT_B_MARKETING_SCH | Schematic |
+| MAX19794_EV KIT_B_MARKETING_PCB | Layout |
 | MARKETING_BOM_MAX19794_EV KIT_B | Bill of Materials |
 
 WiMAX is a registered certification mark and registered service mark of the WiMAX Forum.
@@ -176,14 +176,14 @@ Figure 4. Connection Setup to Use Onboard Power Supply and Control Voltage
 
 Note: Indicate using the MAX19794 when contacting these component suppliers.
 
-| SUPPLIER                  | WEBSITE                    |
-|---------------------------|----------------------------|
-| Murata Mfg. Co., Ltd.     | www.murata.com             |
-| Kemet Electronics Pvt Ltd | www.kemet.com              |
-| Citizen America Corp.     | www.citizencrystal.com     |
-| Keystone Electronics Corp | www.keyelco.com            |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Mfg. Co., Ltd. | www.murata.com |
+| Kemet Electronics Pvt Ltd | www.kemet.com |
+| Citizen America Corp. | www.citizencrystal.com |
+| Keystone Electronics Corp | www.keyelco.com |
 | Sullins Electronics Corp. | www.sullinselectronics.com |
-| Maxim Integrated          | www.maximintegrated.com    |
+| Maxim Integrated | www.maximintegrated.com |
 
 ## Evaluates: MAX19794
 
@@ -193,8 +193,8 @@ A good PCB is an essential part of an RF circuit design. The  EV  kit  PCB  can 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX19794EVKIT# | EV Kit |
 
 # Denotes RoHS-compliance
@@ -203,38 +203,38 @@ A good PCB is an essential part of an RF circuit design. The  EV  kit  PCB  can 
 
 ## MAX19794 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                      |   QTY | MFG PART #                           | MANUFACTURER              | VALUE                                                                          | DESCRIPTION                                                                                                                 |
-|--------|------------------------------|-------|--------------------------------------|---------------------------|--------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1                           |     1 | C0402C201J5GAC; GRM1555C1H201JA01    | KEMET;MURATA              | 200PF                                                                          | CAPACITOR; SMT (0402); CERAMIC CHIP; 200PF; 50V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G                           |
-| 2      | C3, C5, C20-C22              |     5 | EMK105BJ105KV                        | TAIYO YUDEN               | 1UF                                                                            | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 16V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R ;                                   |
-| 3      | C4, C6                       |     2 | GRM155R61C104KA88                    | MURATA                    | 0.1UF                                                                          | CAPACITOR; SMT (0402); CERAMIC; 0.1UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC to +85 DEGC; TC=X5R                      |
-| 4      | C7, C13, C14, C17, C18       |     5 | GRM155R71H102JA01; GCM155R71H102JA37 | MURATA;MURATA             | 1000PF                                                                         | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=5%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                |
-| 5      | C9-C12, C15                  |     5 | GRM155R71H103JA88                    | MURATA                    | 0.01UF                                                                         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                  |
-| 6      | C23                          |     1 | JMK212BJ226KG                        | TAIYO YUDEN               | 22UF                                                                           | CAPACITOR; SMT (0805); CERAMIC CHIP; 22UF; 6.3V; TOL=10%; MODEL=M SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R                   |
-| 7      | COMP_OUT                     |     1 | 5002 KEYSTONE                        | 5002 KEYSTONE             | N/A                                                                            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                       |
-| 8      | D1                           |     1 | LTST-C170EKT                         | LITE-ON ELECTRONICS INC   | LTST-C170EKT                                                                   | DIODE; LED; STANDARD; RED; SMT (0805); PIV=2.0V; IF=0.02A                                                                   |
-| 9      | D2                           |     1 | LTST-C170GKT                         | LITE-ON ELECTRONICS INC   | LTST-C170GKT                                                                   | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=2.1V; IF=0.01A                                                                 |
-| 10     | GND, TP2, TP5, TP7           |     4 | 5001                                 | KEYSTONE                  | N/A                                                                            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;          |
-| 11     | J1, J2, J5                   |     3 | 132322 AMPHENOL                      | 132322 AMPHENOL           | 132322                                                                         | CONNECTOR; FEMALE; BOARDMOUNT; SMA END LAUNCH RECEPT. JACK; 0.25IN SQUARE FLANGE; 0.062IN BOARD THICKNESS; STRAIGHT; 5PINS  |
-| 12     | J3, J4                       |     2 | PEC02SAAN                            | SULLINS                   | PEC02SAAN                                                                      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                   |
-| 13     | J6, J7                       |     2 | PBC10SAAN                            | SULLINS ELECTRONICS CORP. | PBC10SAAN                                                                      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC                                           |
-| 14     | J8-J10                       |     3 | PEC03SAAN                            | SULLINS                   | PEC03SAAN                                                                      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                   |
-| 15     | KIT1                         |     1 | MAX32625PICO                         | MAXIM                     | MAX32625PICO                                                                   | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITHCOPPER CLAD;             |
-| 16     | MH1-MH4                      |     4 | 9032 KEYSTONE                        | 9032 KEYSTONE             | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                              |
-| 17     | P8, P9                       |     2 | 801-93-010-10-001000                 | MILL-MAX                  | 801-93-010-10-001000                                                           | IC-SOCKET;SIP; STANDARD SOLDER TAIL; 801 SERIES; 0.024D/0.118L; 0.1IN GRID; STRAIGHT SOCKET; OPENFRAME; 10PINS              |
-| 18     | R2                           |     1 | ERJ-2GEJ201 PANASONIC                | ERJ-2GEJ201 PANASONIC     | 200 RESISTOR; 0402; 200 OHM; 5%; 200PPM; 0.1W; THICK FILM                      | 200 RESISTOR; 0402; 200 OHM; 5%; 200PPM; 0.1W; THICK FILM                                                                   |
-| 19     | R3, R4                       |     2 | ERJ-2GEJ472                          | PANASONIC                 | 4.7K                                                                           | RESISTOR; 0402; 4.7K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                     |
-| 20     | R5                           |     1 | RC0402JR-071ML                       | YAGEO                     | 1M                                                                             | RES; SMT (0402); 1M; 5%; +/-100PPM/DEGC; 0.063W                                                                             |
-| 21     | R6, R10                      |     2 | ERJ-2GEJ102                          | PANASONIC                 | 1K                                                                             | RESISTOR; 0402; 1K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                       |
-| 22     | R7, R11                      |     2 | ERJ-2GEJ100                          | PANASONIC                 |                                                                                | 10 RESISTOR; 0402; 10 OHM; 5%; 200PPM; 0.1W; THICK FILM                                                                     |
-| 23     | SU3, SU4, SU8-SU10           |     5 | QPC02SXGN-RC                         | SULLINS ELECTRONICS CORP. | QPC02SXGN-RC                                                                   | CONNECTOR; FEMALE; 0.100IN CC; OPENTOP; JUMPER; STRAIGHT; 2PINS                                                             |
-| 24     | TP8                          |     1 | 5000                                 | KEYSTONE                  | N/A                                                                            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;            |
-| 25     | U1                           |     1 | MAX5805BAUB+                         | MAXIM                     | MAX5805BAUB+                                                                   | IC; DAC; ULTRA-SMALL; SINGLE-CHANNEL; 12-BIT BUFFERED OUTPUT VOLTAGE DACS WITH INTERNAL REFERENCE AND I2C INTERFACE; UMAX10 |
-| 26     | U2                           |     1 | MAX19794ETX+                         | MAXIM                     | MAX19794ETX+                                                                   | IC; ATTEN; 10 MHZ TO 500 MHZ DUAL ANALOG VOLTAGE VARIABLE ATTENUATOR WITH ON-CHIP 10-BIT SPI- CONTROLLED DAC; TQFN36-EP     |
-| 27     | PCB                          |     1 | MAX19794                             | MAXIM                     | PCB                                                                            | PCB:MAX19794                                                                                                                |
-| 28     | R1, R8, R9, R12-R15, R17-R19 |     0 | N/A                                  | N/A                       | OPEN                                                                           | RESISTOR; 0402; OPEN; FORMFACTOR                                                                                            |
-| 29     | C2, C8, C16, C19             |     0 | N/A                                  | N/A                       | OPEN                                                                           | CAPACITOR; SMT (0402); OPEN; FORMFACTOR                                                                                     |
-| TOTAL  |                              |    60 |                                      |                           |                                                                                |                                                                                                                             |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | C1 | 1 | C0402C201J5GAC; GRM1555C1H201JA01 | KEMET;MURATA | 200PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 200PF; 50V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 2 | C3, C5, C20-C22 | 5 | EMK105BJ105KV | TAIYO YUDEN | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 16V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R ; |
+| 3 | C4, C6 | 2 | GRM155R61C104KA88 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC; 0.1UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC to +85 DEGC; TC=X5R |
+| 4 | C7, C13, C14, C17, C18 | 5 | GRM155R71H102JA01; GCM155R71H102JA37 | MURATA;MURATA | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=5%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 5 | C9-C12, C15 | 5 | GRM155R71H103JA88 | MURATA | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 6 | C23 | 1 | JMK212BJ226KG | TAIYO YUDEN | 22UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 22UF; 6.3V; TOL=10%; MODEL=M SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 7 | COMP_OUT | 1 | 5002 KEYSTONE | 5002 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| 8 | D1 | 1 | LTST-C170EKT | LITE-ON ELECTRONICS INC | LTST-C170EKT | DIODE; LED; STANDARD; RED; SMT (0805); PIV=2.0V; IF=0.02A |
+| 9 | D2 | 1 | LTST-C170GKT | LITE-ON ELECTRONICS INC | LTST-C170GKT | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=2.1V; IF=0.01A |
+| 10 | GND, TP2, TP5, TP7 | 4 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 11 | J1, J2, J5 | 3 | 132322 AMPHENOL | 132322 AMPHENOL | 132322 | CONNECTOR; FEMALE; BOARDMOUNT; SMA END LAUNCH RECEPT. JACK; 0.25IN SQUARE FLANGE; 0.062IN BOARD THICKNESS; STRAIGHT; 5PINS |
+| 12 | J3, J4 | 2 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 13 | J6, J7 | 2 | PBC10SAAN | SULLINS ELECTRONICS CORP. | PBC10SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC |
+| 14 | J8-J10 | 3 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 15 | KIT1 | 1 | MAX32625PICO | MAXIM | MAX32625PICO | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITHCOPPER CLAD; |
+| 16 | MH1-MH4 | 4 | 9032 KEYSTONE | 9032 KEYSTONE | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 17 | P8, P9 | 2 | 801-93-010-10-001000 | MILL-MAX | 801-93-010-10-001000 | IC-SOCKET;SIP; STANDARD SOLDER TAIL; 801 SERIES; 0.024D/0.118L; 0.1IN GRID; STRAIGHT SOCKET; OPENFRAME; 10PINS |
+| 18 | R2 | 1 | ERJ-2GEJ201 PANASONIC | ERJ-2GEJ201 PANASONIC | 200 RESISTOR; 0402; 200 OHM; 5%; 200PPM; 0.1W; THICK FILM | 200 RESISTOR; 0402; 200 OHM; 5%; 200PPM; 0.1W; THICK FILM |
+| 19 | R3, R4 | 2 | ERJ-2GEJ472 | PANASONIC | 4.7K | RESISTOR; 0402; 4.7K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 20 | R5 | 1 | RC0402JR-071ML | YAGEO | 1M | RES; SMT (0402); 1M; 5%; +/-100PPM/DEGC; 0.063W |
+| 21 | R6, R10 | 2 | ERJ-2GEJ102 | PANASONIC | 1K | RESISTOR; 0402; 1K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 22 | R7, R11 | 2 | ERJ-2GEJ100 | PANASONIC |  | 10 RESISTOR; 0402; 10 OHM; 5%; 200PPM; 0.1W; THICK FILM |
+| 23 | SU3, SU4, SU8-SU10 | 5 | QPC02SXGN-RC | SULLINS ELECTRONICS CORP. | QPC02SXGN-RC | CONNECTOR; FEMALE; 0.100IN CC; OPENTOP; JUMPER; STRAIGHT; 2PINS |
+| 24 | TP8 | 1 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 25 | U1 | 1 | MAX5805BAUB+ | MAXIM | MAX5805BAUB+ | IC; DAC; ULTRA-SMALL; SINGLE-CHANNEL; 12-BIT BUFFERED OUTPUT VOLTAGE DACS WITH INTERNAL REFERENCE AND I2C INTERFACE; UMAX10 |
+| 26 | U2 | 1 | MAX19794ETX+ | MAXIM | MAX19794ETX+ | IC; ATTEN; 10 MHZ TO 500 MHZ DUAL ANALOG VOLTAGE VARIABLE ATTENUATOR WITH ON-CHIP 10-BIT SPI- CONTROLLED DAC; TQFN36-EP |
+| 27 | PCB | 1 | MAX19794 | MAXIM | PCB | PCB:MAX19794 |
+| 28 | R1, R8, R9, R12-R15, R17-R19 | 0 | N/A | N/A | OPEN | RESISTOR; 0402; OPEN; FORMFACTOR |
+| 29 | C2, C8, C16, C19 | 0 | N/A | N/A | OPEN | CAPACITOR; SMT (0402); OPEN; FORMFACTOR |
+| TOTAL |  | 60 |  |  |  |  |
 
 Evaluates: MAX19794
 
@@ -286,9 +286,9 @@ MAX19794 EV Kit PCB Layout-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

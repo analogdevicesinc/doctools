@@ -50,8 +50,8 @@ Figure 2. MAXQ1740 EV Kit Board Functional Layout
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXQ1740-KIT# | EV Kit |
 
 #Denotes a RoHS-compliant device that may include lead(Pb) that is exempt unde the RoHS requirements.

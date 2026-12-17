@@ -15,20 +15,20 @@ To evaluate the MAX1415, request a free sample of the MAX1415EUE. To evaluate th
 
 ## MAX1416 EV System
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX1416EVKIT     |     1 | MAX1416 evaluation kit        |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module              |
-| USBTO232+        |     1 | USB-to-COM port adapter board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1416EVKIT | 1 | MAX1416 evaluation kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
+| USBTO232+ | 1 | USB-to-COM port adapter board |
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                 |
-|-----------------|-------|---------------------------------------------------------------------------------------------|
-| C1-C4, C10, C11 |     6 | 0.01µF, 10V X7R ceramic capacitors (radial leaded)                                          |
-| C5              |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107B103KZ TDK C1608X7R1H103KT  |
-| C6              |     1 | 4.7µF ±20%, 10V X5R ceramic capacitor (1206) Taiyo Yuden LMK316BJ475ML TDK C3216X5R1A475MT  |
-| C7, C8          |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J                              |
-| C9, C12, C13    |     3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG TDK C2012X7R1H104KT |
-| C14             |     1 | 1µF, 10V X7R ceramic capacitor (0805) TDK C2012X7R1A105K                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C10, C11 | 6 | 0.01µF, 10V X7R ceramic capacitors (radial leaded) |
+| C5 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107B103KZ TDK C1608X7R1H103KT |
+| C6 | 1 | 4.7µF ±20%, 10V X5R ceramic capacitor (1206) Taiyo Yuden LMK316BJ475ML TDK C3216X5R1A475MT |
+| C7, C8 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C9, C12, C13 | 3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0805) Taiyo Yuden UMK212BJ104KG TDK C2012X7R1H104KT |
+| C14 | 1 | 1µF, 10V X7R ceramic capacitor (0805) TDK C2012X7R1A105K |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -43,33 +43,33 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | INTERFACE TYPE   |
-|--------------|---------------|------------------|
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
 | MAX1416EVC16 | 0°C to +70°C* | Windows software |
-| MAX1416EVKIT | 0°C to +70°C* | User supplied    |
+| MAX1416EVKIT | 0°C to +70°C* | User supplied |
 
 Note: The MAX1416 software is designed for use with the complete EV system (MAX1416EVC16). It includes a 68HC16MODULE-DIP module, USBTO232, and a MAX1416EVKIT. If the MAX1416 evaluation software is not used, the MAX1416EVKIT board can be purchased by itself, without the µC.
 
 ## MAX1416 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| H1            |     1 | 8-pin header                                                          |
-| J1            |     1 | 2 x 20 right-angle socket                                             |
-| JU1           |     1 | 2-pin header                                                          |
-| JU2           |     1 | 2-pin header                                                          |
-| JU3           |     1 | 3-pin header                                                          |
-| JU4           |     1 | 2-pin header                                                          |
-| R1-R4         |     4 | 10 Ω ±5% resistors (axial leaded)                                     |
-| R5, R6        |     2 | 10 Ω ±5% resistors (1206)                                             |
-| TB1           |     1 | 0.200in 2-circuit screw terminal                                      |
-| TB2, TB3      |     2 | 0.200in 3-circuit screw terminal blocks                               |
-| U1            |     1 | MAX1416EUE (16-pin TSSOP)                                             |
-| U2            |     1 | MAX873ACSA                                                            |
-| U3, U4        |     2 | MAX1840EUB                                                            |
-| Y1            |     1 | 4.9152MHz crystal (HC49/US), parallel resonant, 20pF load ECS 49-20-4 |
-| -             |     4 | Shunts (JU1-JU4)                                                      |
-| -             |     1 | PCB: MAX1416 Evaluation Kit                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H1 | 1 | 8-pin header |
+| J1 | 1 | 2 x 20 right-angle socket |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 2-pin header |
+| JU3 | 1 | 3-pin header |
+| JU4 | 1 | 2-pin header |
+| R1-R4 | 4 | 10 Ω ±5% resistors (axial leaded) |
+| R5, R6 | 2 | 10 Ω ±5% resistors (1206) |
+| TB1 | 1 | 0.200in 2-circuit screw terminal |
+| TB2, TB3 | 2 | 0.200in 3-circuit screw terminal blocks |
+| U1 | 1 | MAX1416EUE (16-pin TSSOP) |
+| U2 | 1 | MAX873ACSA |
+| U3, U4 | 2 | MAX1840EUB |
+| Y1 | 1 | 4.9152MHz crystal (HC49/US), parallel resonant, 20pF load ECS 49-20-4 |
+| - | 4 | Shunts (JU1-JU4) |
+| - | 1 | PCB: MAX1416 Evaluation Kit |
 
 Maxim Integrated Products 1
 
@@ -81,10 +81,10 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK Corp.   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1416 when contacting these component suppliers.
 
@@ -219,17 +219,17 @@ QSPI is a trademark of Motorola, Inc.
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                                                   |
-|----------|------------------|----------------------------------------------------------------------------|
-| JU1      | Closed*          | U2 (MAX873) supplies REF+ reference voltage                                |
-| JU1      | Open             | REF+ must be externally connected                                          |
-| JU2      | Closed*          | REF- connects to ground at U2                                              |
-| JU2      | Open             | REF- must be externally connected                                          |
-| JU3      | 1-2*             | MCLKIN connects to crystal Y1                                              |
-| JU3      | Open             | MCLKIN is not connected                                                    |
-| JU3      | 2-3              | MCLKIN connects to ground (MAX1416/MAX1415 internal- oscillator mode only) |
-| JU4      | Closed*          | MCLKOUT drives crystal Y1                                                  |
-| JU4      | Open             | MCLKOUT is not connected (MAX1416/MAX1415 internal- oscillator mode only)  |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | U2 (MAX873) supplies REF+ reference voltage |
+| JU1 | Open | REF+ must be externally connected |
+| JU2 | Closed* | REF- connects to ground at U2 |
+| JU2 | Open | REF- must be externally connected |
+| JU3 | 1-2* | MCLKIN connects to crystal Y1 |
+| JU3 | Open | MCLKIN is not connected |
+| JU3 | 2-3 | MCLKIN connects to ground (MAX1416/MAX1415 internal- oscillator mode only) |
+| JU4 | Closed* | MCLKOUT drives crystal Y1 |
+| JU4 | Open | MCLKOUT is not connected (MAX1416/MAX1415 internal- oscillator mode only) |
 
 ## Troubleshooting
 

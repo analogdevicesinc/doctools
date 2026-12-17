@@ -5,15 +5,15 @@ The MAX8586 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K or equivalent |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                |
-| R1            |     1 | 100k Ω ±5% resistor (0603)                                                   |
-| R2            |     1 | 26.1k Ω ±1% resistor (0603)                                                  |
-| U1            |     1 | MAX8586ETA                                                                   |
-| None          |     3 | Shunts                                                                       |
-| None          |     1 | MAX8586 EV kit PC board                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K or equivalent |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| R1 | 1 | 100k Ω ±5% resistor (0603) |
+| R2 | 1 | 26.1k Ω ±1% resistor (0603) |
+| U1 | 1 | MAX8586ETA |
+| None | 3 | Shunts |
+| None | 1 | MAX8586 EV kit PC board |
 
 <!-- image -->
 
@@ -36,17 +36,17 @@ The MAX8586 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE       |
-|--------------|--------------|------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8586EVKIT | 0°C to +70°C | 8 TDFN 3mm x 3mm |
 
 ## Component Suppliers
 
-| SUPPLIER    | COMPONENT   | PHONE        | WEBSITE               |
-|-------------|-------------|--------------|-----------------------|
-| Taiyo Yuden | Capacitors  | 408-573-4150 | www.t-yuden.com       |
-| TDK         | Capacitors  | 888-835-6646 | www.component.tdk.com |
-| Vishay      | Resistors   | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
+| TDK | Capacitors | 888-835-6646 | www.component.tdk.com |
+| Vishay | Resistors | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8586 EV kit when contacting these component suppliers.
 
@@ -94,19 +94,19 @@ The MAX8586 provides an open-drain fault output ( FAULT )  to  indicate  that  a
 
 ## Table 1. Jumper JU1 and JU2 Functions (ON/OFF Control)
 
-| JU1 SHUNT LOCATION   | JU2 SHUNT LOCATION   | SEL              | ON               | USB SWITCH STATE   |
-|----------------------|----------------------|------------------|------------------|--------------------|
-| 1 and 2              | 1 and 2              | Connected to VIN | Connected to VIN | On                 |
-| 2 and 3              | 1 and 2              | Connect to GND   | Connected to VIN | Off                |
-| 1 and 2              | 2 and 3              | Connected to VIN | Connect to GND   | Off                |
-| 2 and 3              | 2 and 3              | Connect to GND   | Connect to GND   | On                 |
+| JU1 SHUNT LOCATION | JU2 SHUNT LOCATION | SEL | ON | USB SWITCH STATE |
+| - | - | - | - | - |
+| 1 and 2 | 1 and 2 | Connected to VIN | Connected to VIN | On |
+| 2 and 3 | 1 and 2 | Connect to GND | Connected to VIN | Off |
+| 1 and 2 | 2 and 3 | Connected to VIN | Connect to GND | Off |
+| 2 and 3 | 2 and 3 | Connect to GND | Connect to GND | On |
 
 ## Table 2. Jumper JU3 Function (Autorestart Control)
 
-| JU3 SHUNT LOCATION   | ENRESET          | AUTORESTART   |
-|----------------------|------------------|---------------|
-| 1 and 2              | Connected to VIN | Enabled       |
-| 2 and 3              | Connected to GND | Disabled      |
+| JU3 SHUNT LOCATION | ENRESET | AUTORESTART |
+| - | - | - |
+| 1 and 2 | Connected to VIN | Enabled |
+| 2 and 3 | Connected to GND | Disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

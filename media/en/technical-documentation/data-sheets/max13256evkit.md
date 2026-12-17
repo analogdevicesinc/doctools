@@ -13,19 +13,19 @@ Use HALO's TGMR-512V6LF transformer for 4:1 turns-ratio operation providing up t
 
 The device is available in a 10-pin (3mm x 3mm) TDFN package with an exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C1, C4        |     2 | 1 F F Q 10%, 50V C0G ceramic capacitors (0805) Murata GRM21BR71H105K  |
-| C2, C3, C8    |     0 | Not installed, capacitors (0603)                                      |
-| C5            |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
-| C6            |     1 | 2.2 F F Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C225K |
-| C7            |     0 | Not installed, capacitor (0805)                                       |
-| D1-D4         |     4 | 40V, 1A Schottky diodes (SMB) Fairchild MBRS140                       |
-| D5            |     1 | Red LED (0603)                                                        |
-| GND, SGND     |     2 | Black test points                                                     |
-| JU1           |     1 | 3-pin header                                                          |
-| JU2, JU4      |     2 | 2-pin headers                                                         |
-| JU3           |     1 | Not installed, 2-pin header                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 1 F F Q 10%, 50V C0G ceramic capacitors (0805) Murata GRM21BR71H105K |
+| C2, C3, C8 | 0 | Not installed, capacitors (0603) |
+| C5 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C6 | 1 | 2.2 F F Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C225K |
+| C7 | 0 | Not installed, capacitor (0805) |
+| D1-D4 | 4 | 40V, 1A Schottky diodes (SMB) Fairchild MBRS140 |
+| D5 | 1 | Red LED (0603) |
+| GND, SGND | 2 | Black test points |
+| JU1 | 1 | 3-pin header |
+| JU2, JU4 | 2 | 2-pin headers |
+| JU3 | 1 | Not installed, 2-pin header |
 
 <!-- image -->
 
@@ -42,19 +42,19 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| R1            |     1 | 1k I Q 1% resistor (0603)                                    |
-| R2            |     1 | 750 I Q 5% resistor (0603)                                   |
-| R3            |     1 | 49.9k I Q 1% resistor (0603)                                 |
-| R4            |     1 | 10k I Q 5% resistor (0603)                                   |
-| R5-R8         |     0 | Not installed, resistors (0603)                              |
-| R9, R10       |     2 | 0 I Q 5% resistors (0603)                                    |
-| T1            |     1 | 1:1, 300mA turns transformer (6 Gull Wing) HALO TGMR-511V6LF |
-| U1            |     1 | H-bridge transformer driver (10 TDFN-EP) Maxim MAX13256ATB+  |
-| U2            |     1 | 5V LDO (6 TDFN-EP) Maxim MAX15007BATT+                       |
-| -             |     3 | Shunts                                                       |
-| -             |     1 | PCB: MAX13256 EVALUATION KIT                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 1k I Q 1% resistor (0603) |
+| R2 | 1 | 750 I Q 5% resistor (0603) |
+| R3 | 1 | 49.9k I Q 1% resistor (0603) |
+| R4 | 1 | 10k I Q 5% resistor (0603) |
+| R5-R8 | 0 | Not installed, resistors (0603) |
+| R9, R10 | 2 | 0 I Q 5% resistors (0603) |
+| T1 | 1 | 1:1, 300mA turns transformer (6 Gull Wing) HALO TGMR-511V6LF |
+| U1 | 1 | H-bridge transformer driver (10 TDFN-EP) Maxim MAX13256ATB+ |
+| U2 | 1 | 5V LDO (6 TDFN-EP) Maxim MAX15007BATT+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX13256 EVALUATION KIT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -97,10 +97,10 @@ The MAX13256 EV kit is a 10W, isolated H-bridge DC-DC converter  that  provides 
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| HALO Electronics, Inc.                 | 650-903-3800 | www.haloelectronics.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| HALO Electronics, Inc. | 650-903-3800 | www.haloelectronics.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -133,27 +133,27 @@ The  device has two modes  of  operation: internal oscillator  or  external  clo
 
 ## Table 1. EN (JU1)
 
-| SHUNT POSITION   | EN PIN          | DEVICE OPERATION    |
-|------------------|-----------------|---------------------|
-| 1-2              | Connects to 5V  | Disables the device |
-| 2-3*             | Connects to GND | Enables the device  |
+| SHUNT POSITION | EN PIN | DEVICE OPERATION |
+| - | - | - |
+| 1-2 | Connects to 5V | Disables the device |
+| 2-3* | Connects to GND | Enables the device |
 
 ## Table 2. Clock Mode (JU2)
 
-| SHUNT POSITION   | CLK PIN          | OSCILLATOR/CLOCK OPERATION                                            |
-|------------------|------------------|-----------------------------------------------------------------------|
-| Installed*       | Connected to GND | Internal oscillator                                                   |
-| Not installed    | Not con- nected  | External clock; apply a clock signal to the CLK PCB pad on the EV kit |
+| SHUNT POSITION | CLK PIN | OSCILLATOR/CLOCK OPERATION |
+| - | - | - |
+| Installed* | Connected to GND | Internal oscillator |
+| Not installed | Not con- nected | External clock; apply a clock signal to the CLK PCB pad on the EV kit |
 
 ## Table 4. Output Configurations
 
-| CONFIGURATION        | C7            | C8            | D1            | D2        | D3            | D4            | R7            | R8            | R9    | R10           |
-|----------------------|---------------|---------------|---------------|-----------|---------------|---------------|---------------|---------------|-------|---------------|
-| Full-wave rectifier* | Not installed | Not installed | Installed     | Installed | Installed     | Installed     | Not installed | Not installed | 0 I   | 0 I           |
-| Half-wave rectifier  | Not installed | Not installed | Not installed | Installed | Not installed | Not installed | 0 I           | Not installed | 0 I   | 0 I           |
-| Voltage doubler      | Not installed | Installed     | Installed     | Installed | Not installed | Not installed | 0 I           | Not installed | 0 I   | Not installed |
-| Bipolar outputs      | 1 F F         | Not installed | Installed     | Installed | Installed     | Installed     | Not installed | Installed     | 10k I | 0 I           |
-| Push-pull rectifier  | Not installed | Not installed | Not installed | Installed | Not installed | Installed     | Not installed | 0 I           | 0 I   | 0 I           |
+| CONFIGURATION | C7 | C8 | D1 | D2 | D3 | D4 | R7 | R8 | R9 | R10 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| Full-wave rectifier* | Not installed | Not installed | Installed | Installed | Installed | Installed | Not installed | Not installed | 0 I | 0 I |
+| Half-wave rectifier | Not installed | Not installed | Not installed | Installed | Not installed | Not installed | 0 I | Not installed | 0 I | 0 I |
+| Voltage doubler | Not installed | Installed | Installed | Installed | Not installed | Not installed | 0 I | Not installed | 0 I | Not installed |
+| Bipolar outputs | 1 F F | Not installed | Installed | Installed | Installed | Installed | Not installed | Installed | 10k I | 0 I |
+| Push-pull rectifier | Not installed | Not installed | Not installed | Installed | Not installed | Installed | Not installed | 0 I | 0 I | 0 I |
 
 ## On-Board LDO for Disabling the MAX13256
 
@@ -179,10 +179,10 @@ where ILIM is the desired current threshold in the range of 215mA &lt; ILIM &lt;
 
 ## Table 3. LDO Enable (JU4)
 
-| SHUNT POSITION   | LDO'S EN PIN    | LDO OPERATION    |
-|------------------|-----------------|------------------|
-| Installed        | Connects to GND | Disables the LDO |
-| Not installed*   | Not connected   | Enables the LDO  |
+| SHUNT POSITION | LDO'S EN PIN | LDO OPERATION |
+| - | - | - |
+| Installed | Connects to GND | Disables the LDO |
+| Not installed* | Not connected | Enables the LDO |
 
 An overcurrent  or  overtemperature  condition  triggers  a fault on the device and the red LED (D5) turns on.
 
@@ -230,8 +230,8 @@ Figure 4. MAX13256 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13256EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -242,8 +242,8 @@ Figure 4. MAX13256 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

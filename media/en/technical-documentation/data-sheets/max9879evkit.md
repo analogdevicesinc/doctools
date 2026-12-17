@@ -5,13 +5,13 @@ The MAX9879 evaluation kit (EV kit) is an assembled and tested PCB that evaluate
 
 The MAX9879 EV kit also includes Windows ® 2000/XPand Windows Vista ® -compatible software that provides a simple user interface for exercising the features of the MAX9879. The program is menu driven and offers a graphical user interface (GUI) complete with control buttons. The EV kit comes with the MAX9879ERV+ installed.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                         |
-|-----------------|-------|---------------------------------------------------------------------|
-| C1, C3-C10, C17 |    10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C2, C13, C15    |     3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M |
-| C11, C12        |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J   |
-| C14, C16        |     2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K   |
-| C18, C19        |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17 | 10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2, C13, C15 | 3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M |
+| C11, C12 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C14, C16 | 2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C18, C19 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
 
 - ♦ 2.7V to 5.5V Single Supply
 - ♦ Proven Audio PCB Layout
@@ -26,19 +26,19 @@ The MAX9879 EV kit also includes Windows ® 2000/XPand Windows Vista ® -compati
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9879EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                          |
-|------------------------|-------|----------------------------------------------------------------------|
-| C20                    |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K  |
-| C21-C24, C34-C38, C51  |    10 | 0.22µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A224K |
-| C25, C26, C27, C47     |     4 | 10pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J    |
-| C28-C31, C39, C40, C41 |     7 | 1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K    |
-| C32, C33, C48, C49     |     0 | Not installed, capacitors (0603)                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C20 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K |
+| C21-C24, C34-C38, C51 | 10 | 0.22µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A224K |
+| C25, C26, C27, C47 | 4 | 10pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J |
+| C28-C31, C39, C40, C41 | 7 | 1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K |
+| C32, C33, C48, C49 | 0 | Not installed, capacitors (0603) |
 
 DirectDrive is a registered trademark of Maxim Integrated Products, Inc. Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -50,59 +50,59 @@ Features
 
 ## MAX9879 Evaluation Kit
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                         |
-|---------------------------|-------|---------------------------------------------------------------------|
-| C42, C43, C45, C50        |     4 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K |
-| C44, C46                  |     2 | 33µF ±20%, 6.3V tantalum capacitors (R case) AVX TLJR336M006R3000   |
-| D1                        |     1 | Green LED (0603)                                                    |
-| FB1, FB6, FB7, FB11, FB12 |     0 | Not installed, ferrite beads (0603)                                 |
-| FB2-FB5, FB8              |     5 | 250mA ferrite beads (0402) Murata BLM15HD102SN1                     |
-| FB9, FB10                 |     2 | 2A ferrite beads (0805) Murata BLM21PG221SN1                        |
-| HPJK                      |     1 | 3.5mm switched stereo jack                                          |
-| HPL, HPR                  |     0 | Not installed, test points                                          |
-| JU1, JU2                  |     2 | 3-pin headers                                                       |
-| JU3, JU4                  |     2 | 2-pin headers                                                       |
-| L1-L4                     |     0 | Not installed, inductors (6.2mm x 6.3mm x 3.5mm)                    |
-| OUTR-, OUTL-              |     2 | Test points, black                                                  |
-| OUTR+, OUTL+              |     2 | Test points, red                                                    |
-| P1                        |     1 | USB type-B right-angle male receptacle                              |
-| R1                        |     1 | 0 Ω ±5% resistor (0603)                                             |
-| R2                        |     1 | 220 Ω ±5% resistor (0603)                                           |
-| R3                        |     1 | 10k Ω ±5% resistor (0603)                                           |
-| R4                        |     1 | 2.2k Ω ±5% resistor (0603)                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C42, C43, C45, C50 | 4 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K |
+| C44, C46 | 2 | 33µF ±20%, 6.3V tantalum capacitors (R case) AVX TLJR336M006R3000 |
+| D1 | 1 | Green LED (0603) |
+| FB1, FB6, FB7, FB11, FB12 | 0 | Not installed, ferrite beads (0603) |
+| FB2-FB5, FB8 | 5 | 250mA ferrite beads (0402) Murata BLM15HD102SN1 |
+| FB9, FB10 | 2 | 2A ferrite beads (0805) Murata BLM21PG221SN1 |
+| HPJK | 1 | 3.5mm switched stereo jack |
+| HPL, HPR | 0 | Not installed, test points |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3, JU4 | 2 | 2-pin headers |
+| L1-L4 | 0 | Not installed, inductors (6.2mm x 6.3mm x 3.5mm) |
+| OUTR-, OUTL- | 2 | Test points, black |
+| OUTR+, OUTL+ | 2 | Test points, red |
+| P1 | 1 | USB type-B right-angle male receptacle |
+| R1 | 1 | 0 Ω ±5% resistor (0603) |
+| R2 | 1 | 220 Ω ±5% resistor (0603) |
+| R3 | 1 | 10k Ω ±5% resistor (0603) |
+| R4 | 1 | 2.2k Ω ±5% resistor (0603) |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| R5            |     1 | 1.5k Ω ±5% resistor (0603)                              |
-| R6, R7        |     2 | 27 Ω ±5% resistors (0603)                               |
-| R8, R9        |     2 | 2k Ω ±5% resistors (0603)                               |
-| R10-R13       |     4 | 22 Ω ±5% resistors (0603)                               |
-| R14, R15      |     2 | 10 Ω ±5% resistors (0603)                               |
-| U1            |     1 | Stereo audio subsystem (30 UCSP™) Maxim MAX9879ERV+     |
-| U2            |     1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
-| U3            |     1 | 93C46 EEPROM (8 SO)                                     |
-| U4            |     1 | UART-to-USB converter (32 TQFP)                         |
-| U5            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+             |
-| U6            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+             |
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF  |
-| -             |     4 | Shunts                                                  |
-| -             |     4 | 22µH ±20%, 1.29A inductors (L1-L4) TOKO #A916CY-220M    |
-| -             |     1 | USB high-speed A-to-B cable, 6ft                        |
-| -             |     1 | PCB: MAX9879 Evaluation Kit+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 27 Ω ±5% resistors (0603) |
+| R8, R9 | 2 | 2k Ω ±5% resistors (0603) |
+| R10-R13 | 4 | 22 Ω ±5% resistors (0603) |
+| R14, R15 | 2 | 10 Ω ±5% resistors (0603) |
+| U1 | 1 | Stereo audio subsystem (30 UCSP™) Maxim MAX9879ERV+ |
+| U2 | 1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
+| U5 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+ |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+ |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF |
+| - | 4 | Shunts |
+| - | 4 | 22µH ±20%, 1.29A inductors (L1-L4) TOKO #A916CY-220M |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | PCB: MAX9879 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Hong Kong Xtal's Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Hong Kong Xtal's Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX9879 when contacting these component suppliers.
 
@@ -114,13 +114,13 @@ UCSP is a trademark of Maxim Integrated Products, Inc.
 
 ## MAX9879 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX9879.EXE         | Application program                        |
-| FTD2XX.INF          | USB driver file                            |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9879.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -160,16 +160,16 @@ The MAX9879 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1. MAX9879 EV Kit Jumper Descriptions (JU1-JU4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| JU1      | 1-2*             | Connects VCCIO to on-board +3.3V supply      |
-| JU1      | 2-3              | Connects VCCIO to user-supplied +3.3V supply |
-| JU2      | 1-2*             | Connects SHDN to VCCIO for normal operation  |
-| JU2      | 2-3              | Connects SHDN to ground for shutdown mode    |
-| JU3      | 1-2*             | Connects to on-board SCL                     |
-| JU3      | Open             | Connects to user-supplied SCL                |
-| JU4      | 1-2*             | Connects to on-board SDA                     |
-| JU4      | Open             | Connects to user-supplied SDA                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects VCCIO to on-board +3.3V supply |
+| JU1 | 2-3 | Connects VCCIO to user-supplied +3.3V supply |
+| JU2 | 1-2* | Connects SHDN to VCCIO for normal operation |
+| JU2 | 2-3 | Connects SHDN to ground for shutdown mode |
+| JU3 | 1-2* | Connects to on-board SCL |
+| JU3 | Open | Connects to user-supplied SCL |
+| JU4 | 1-2* | Connects to on-board SDA |
+| JU4 | Open | Connects to user-supplied SDA |
 
 *Default position.
 

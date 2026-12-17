@@ -22,36 +22,36 @@ The  on-board  device  can  also  be  controlled  by  an external  master,  allo
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44009EVKIT# | EV Kit |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                   |
-|--------------------|-------|-------------------------------------------------------------------------------|
-| C1, C12, C14, C30  |     4 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K         |
-| C2, C3             |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J            |
-| C4                 |     1 | 0.033 F F Q 10%, 16V X5R ceram- ic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C5-C10, C17, C18   |     8 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K        |
-| C11, C13, C19, C29 |     4 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14, C30 | 4 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K |
+| C2, C3 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C4 | 1 | 0.033 F F Q 10%, 16V X5R ceram- ic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C5-C10, C17, C18 | 8 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C11, C13, C19, C29 | 4 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C15, C16      |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
-| C20           |     0 | Not installed, ceramic capacitor (0603)                            |
-| H1            |     0 | Not installed, 2 x 5-pin JTAG header                               |
-| JU1-JU4       |     4 | 3-pin headers                                                      |
-| JU5           |     1 | 2-pin header                                                       |
-| L1            |     1 | Ferrite bead (0603) TDK MMZ1608R301A                               |
-| P1            |     1 | Mini-USB type-B connector                                          |
-| R1, R2        |     2 | 27 I Q 5% resistors (0603)                                         |
-| R3, R13, R16  |     3 | 1.5k I Q 5% resistors (0603)                                       |
-| R4            |     1 | 470 I Q 5% resistor (0603)                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15, C16 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C20 | 0 | Not installed, ceramic capacitor (0603) |
+| H1 | 0 | Not installed, 2 x 5-pin JTAG header |
+| JU1-JU4 | 4 | 3-pin headers |
+| JU5 | 1 | 2-pin header |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| P1 | 1 | Mini-USB type-B connector |
+| R1, R2 | 2 | 27 I Q 5% resistors (0603) |
+| R3, R13, R16 | 3 | 1.5k I Q 5% resistors (0603) |
+| R4 | 1 | 470 I Q 5% resistor (0603) |
 
 1
 
@@ -59,46 +59,46 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| R5            |     1 | 2.2k I Q 5% resistor (0603)                               |
-| R6, R15       |     2 | 10k I Q 5% resistors (0603)                               |
-| R7-R11        |     0 | Not installed, resistors-short (PC trace) (0402)          |
-| R17           |     1 | 100k I Q 5% resistor (0603)                               |
-| U1            |     1 | Ambient light sensor (6 UTDFN-Opto-EP) Maxim MAX44009EDT+ |
-| U2            |     1 | Microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+           |
-| U3            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+                |
-| U4, U5        |     2 | LDO regulators (5 SC70) Maxim MAX8511EXK33+               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5 | 1 | 2.2k I Q 5% resistor (0603) |
+| R6, R15 | 2 | 10k I Q 5% resistors (0603) |
+| R7-R11 | 0 | Not installed, resistors-short (PC trace) (0402) |
+| R17 | 1 | 100k I Q 5% resistor (0603) |
+| U1 | 1 | Ambient light sensor (6 UTDFN-Opto-EP) Maxim MAX44009EDT+ |
+| U2 | 1 | Microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U4, U5 | 2 | LDO regulators (5 SC70) Maxim MAX8511EXK33+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| U6            |     1 | UART-to-USB converter (32 TQFP)                    |
-| U7            |     1 | 93C46-type 3-wire EEPROM (8 SO)                    |
-| Y1            |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
-| Y2            |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0  |
-| -             |     5 | Shunts                                             |
-| -             |     1 | PCB: MAX44009 EVALUATION KIT                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U6 | 1 | UART-to-USB converter (32 TQFP) |
+| U7 | 1 | 93C46-type 3-wire EEPROM (8 SO) |
+| Y1 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX44009 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX44009 when contacting these component suppliers.
 
 ## MAX44009 EV Kit Files
 
-| PART                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX44009.EXE        | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| PART | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX44009.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 - MAX44009	EV	kit
 - User-supplied Windows	 XP, Windows	 Vista, or Windows 7 PC with a spare USB port
@@ -177,39 +177,39 @@ The EV kit provides 2-pin jumper JU5 to configure the state of the A0 address pi
 
 ## Table 1. Jumpers JU1 and JU2 Function (SDA and SCL)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                      |
-|----------|------------------|------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the device's SDA to on-board I 2 C master               |
-| JU1      | 2-3              | Connects the device's SDA to user-supplied external I 2 C master |
-| JU2      | 1-2*             | Connects the device's SCL to on-board I 2 C master               |
-| JU2      | 2-3              | Connects the device's SCL to user-supplied external I 2 C master |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the device's SDA to on-board I 2 C master |
+| JU1 | 2-3 | Connects the device's SDA to user-supplied external I 2 C master |
+| JU2 | 1-2* | Connects the device's SCL to on-board I 2 C master |
+| JU2 | 2-3 | Connects the device's SCL to user-supplied external I 2 C master |
 
 * Default position.
 
 ## Table 2. Jumper JU3 Function ( INT )
 
-| SHUNT POSITION   | DESCRIPTION                                                      |
-|------------------|------------------------------------------------------------------|
-| 1-2*             | Connects the device's INT to on-board I 2 C master               |
-| 2-3              | Connects the device's INT to external user-supplied I 2 C master |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Connects the device's INT to on-board I 2 C master |
+| 2-3 | Connects the device's INT to external user-supplied I 2 C master |
 
 * Default position.
 
 ## Table 3. Jumper JU4 Function (VCC)
 
-| SHUNT POSITION   | DESCRIPTION                                                              |
-|------------------|--------------------------------------------------------------------------|
-| 1-2              | The EV kit requires an external power supply applied at the VDD pad      |
-| 2-3*             | The device is powered through 3.3V generated from the host PC's USB port |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | The EV kit requires an external power supply applied at the VDD pad |
+| 2-3* | The device is powered through 3.3V generated from the host PC's USB port |
 
 * Default position.
 
 ## Table 4. Jumper JU5 Function (A0)
 
-| SHUNT POSITION   | DESCRIPTION                                                                                   |
-|------------------|-----------------------------------------------------------------------------------------------|
-| Installed        | A0 pulled to GND; the device's I 2 C interface slave address selected as 1001010x             |
-| Not installed    | A0 pulled to VCC through R17; the device's I 2 C interface slave address selected as 1001011x |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed | A0 pulled to GND; the device's I 2 C interface slave address selected as 1001010x |
+| Not installed | A0 pulled to VCC through R17; the device's I 2 C interface slave address selected as 1001011x |
 
 * Default position.
 
@@ -265,9 +265,9 @@ Figure 7. MAX44009 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

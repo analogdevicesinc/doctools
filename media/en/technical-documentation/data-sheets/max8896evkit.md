@@ -7,17 +7,17 @@ The MAX8896 evaluation kit (EV kit) is a fully assembled and tested circuit for 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C104K Murata GRM155R71C104K                                                        |
-| C2, C5        |     2 | 4.7 F F Q 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M or 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
-| C3            |     1 | 1000pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H102J                                                                             |
-| C4            |     1 | 0.22 F F Q 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J224K Murata GRM155R60J224K                                                      |
-| C6, C8        |     0 | Not installed, 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K                                                               |
-| C7            |     1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K Murata GRM155R60J105K                                                         |
-| C9, C10       |     2 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225M Murata GRM185R60J225K                                                      |
-| JU1, JU2, JU3 |     3 | 2-pin headers, 0.1in                                                                                                                            |
-| L1            |     1 | 4.7 F H Q 20%, 0.95A, 72m I inductor (3.2mm x 3.0mm x 1.8mm max) TOKO 1072AS-4R7M (DE2818C)                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C104K Murata GRM155R71C104K |
+| C2, C5 | 2 | 4.7 F F Q 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M or 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
+| C3 | 1 | 1000pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H102J |
+| C4 | 1 | 0.22 F F Q 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J224K Murata GRM155R60J224K |
+| C6, C8 | 0 | Not installed, 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K |
+| C7 | 1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K Murata GRM155R60J105K |
+| C9, C10 | 2 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225M Murata GRM185R60J225K |
+| JU1, JU2, JU3 | 3 | 2-pin headers, 0.1in |
+| L1 | 1 | 4.7 F H Q 20%, 0.95A, 72m I inductor (3.2mm x 3.0mm x 1.8mm max) TOKO 1072AS-4R7M (DE2818C) |
 
 ## Evaluates:  MAX8896 MAX8896 Evaluation Kit
 
@@ -51,8 +51,8 @@ Tiny External Components
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8896EVKIT+ | EV Kit |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maximintegrated.com.
@@ -61,14 +61,14 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| L2            |     1 | 2.2 F H Q 20%, 0.55A, 300m I inductor (0805) (1.0mm height) Taiyo Yuden BRL2012T 2R2M |
-| L3            |     0 | Not installed, inductor                                                               |
-| TP1           |     1 | Test point                                                                            |
-| U1            |     1 | Dual PWM step-down converter (16 UCSP, 0.5mm pitch) Maxim MAX8896EREE+T               |
-| -             |     3 | Shunts, 2-position                                                                    |
-| -             |     1 | PCB: MAX8896 EVALUATION KIT+                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2 | 1 | 2.2 F H Q 20%, 0.55A, 300m I inductor (0805) (1.0mm height) Taiyo Yuden BRL2012T 2R2M |
+| L3 | 0 | Not installed, inductor |
+| TP1 | 1 | Test point |
+| U1 | 1 | Dual PWM step-down converter (16 UCSP, 0.5mm pitch) Maxim MAX8896EREE+T |
+| - | 3 | Shunts, 2-position |
+| - | 1 | PCB: MAX8896 EVALUATION KIT+ |
 
 ## Quick Start
 
@@ -93,12 +93,12 @@ The  MAX8896  EV  kit  is  fully  assembled  and  tested. Follow the steps below
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8896 when contacting these component suppliers.
 
@@ -136,12 +136,12 @@ To drive the enable inputs from an external logic source, remove the jumpers (JU
 
 ## Table 1. Jumper Settings (JU1, JU2, JU3)
 
-| JUMPER   | SHUNT POSITION                                                | SHUNT POSITION                                                       |
-|----------|---------------------------------------------------------------|----------------------------------------------------------------------|
-|          | OPEN                                                          | 1-2                                                                  |
-| JU1      | PAOUT is disabled                                             | PAOUT is enabled                                                     |
-| JU2      | When neither of these jumpers is installed, RFOUT is disabled | When either or both of these jumpers are installed, RFOUT is enabled |
-| JU3      | When neither of these jumpers is installed, RFOUT is disabled |                                                                      |
+| JUMPER | SHUNT POSITION | SHUNT POSITION |
+| - | - | - |
+|  | OPEN | 1-2 |
+| JU1 | PAOUT is disabled | PAOUT is enabled |
+| JU2 | When neither of these jumpers is installed, RFOUT is disabled | When either or both of these jumpers are installed, RFOUT is enabled |
+| JU3 | When neither of these jumpers is installed, RFOUT is disabled |  |
 
 ## Evaluates:  MAX8896 MAX8896 Evaluation Kit
 

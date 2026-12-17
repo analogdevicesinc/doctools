@@ -88,11 +88,11 @@ For more details about setting the undervoltage lockout Level, refer to the MAX1
 
 ## Table 1. Converter EN/UVLO Jumper (JU1) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17574_ OUTPUT                                        |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2              | Connected to VIN                                           | Enabled                                                 |
-| Not installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17574_ OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VIN | Enabled |
+| Not installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
@@ -112,11 +112,11 @@ The EV kit provides a RESET PCB pad to monitor the status of the converter. RESE
 
 ## Table 2. Mode Selection Jumper (JU2) Settings
 
-| SHUNT POSITION   | MODE/SYNC PIN     | MAX17574_ MODE        |
-|------------------|-------------------|-----------------------|
-| Not installed    | Unconnected       | PFM mode of operation |
-| 2-3*             | Connected to SGND | PWM mode of operation |
-| 1-2              | Connected to VCC  | DCM mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MAX17574_ MODE |
+| - | - | - |
+| Not installed | Unconnected | PFM mode of operation |
+| 2-3* | Connected to SGND | PWM mode of operation |
+| 1-2 | Connected to VCC | DCM mode of operation |
 
 * Default position.
 
@@ -194,15 +194,15 @@ The  MAX17574EVKITBE#  has  designated  footprints  on the EV kit for placement 
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Coilcraft, Inc. | www.coilcraft.com |
-| Vishay Dale     | www.vishay.com    |
-| Murata Americas | www.murata.com    |
+| Vishay Dale | www.vishay.com |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
-| Taiyo Yuden     | www.t-yuden.com   |
-| TDK Corp.       | www.tdk.com       |
-| AVX corporation | www.avx.com       |
+| Taiyo Yuden | www.t-yuden.com |
+| TDK Corp. | www.tdk.com |
+| AVX corporation | www.avx.com |
 
 Note:
 
@@ -210,8 +210,8 @@ Indicate that you are using the MAX17574 when contacting these component supplie
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17574EVKITBE# | EV Kit |
 
 ## Evaluates: MAX17574 5V Output-Voltage Application
@@ -222,42 +222,42 @@ Indicate that you are using the MAX17574 when contacting these component supplie
 
 ## MAX17574EVKITBE# EV Kit Bill of Materials
 
-|   S. No | Designator    | Description                                                                                           |   Quantity | Manufacturer Part Number    |
-|---------|---------------|-------------------------------------------------------------------------------------------------------|------------|-----------------------------|
-|       1 | C1            | 4.7µF, 10%, 80V, X7R, Ceramic capacitor (1210)                                                        |          1 | MURATA GRM32ER71K475KE14    |
-|       2 | CIN1, CIN7    | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603)                                                       |          2 | TAIYO YUDEN HMK107B7104KA-T |
-|       3 | CIN2, CIN3    | 2.2µF, 10%, 100V, X7R, Ceramic capacitor (1210)                                                       |          2 | TDK CGA6N3X7R2A225K230      |
-|       4 | CIN4          | ALUMINUM-ELECTROLYTIC; 47UF; 80V; TOL=20%; MODEL=EEV SERIES                                           |          1 | PANASONIC EEE-FK1K470P      |
-|       5 | CIN5          | 0.47µF, 10%, 100V, X7R, Ceramic capacitor (0805)                                                      |          1 | AVX 08051C474K4T2A          |
-|       6 | CIN6          | 220pF, 5%, 100V, COG, Ceramic capacitor (0603)                                                        |          1 | TDK C1608C0G2A221J080AA     |
-|       7 | C3, CO6, CO7  | 0.1µF, 10%, 50V, X7R, Ceramic capacitor (0402)                                                        |          3 | MURATA GCM155R71H104KE02    |
-|       8 | C7            | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402)                                                        |          1 | MURTA GCM155R71C104KA55D    |
-|       9 | C8, CO9       | 2.2µF, 10%, 10V, X7R, Ceramic capacitor (0603)                                                        |          2 | MURATA GRM188R71A225KE15    |
-|      10 | C10           | 22000pF, 20%, 25V, COG, Ceramic capacitor (0402)                                                      |          1 | TAIYO YUDEN TMK105B7223MVHF |
-|      11 | CO1, CO2      | 22µF, 10%, 10V, X7R, Ceramic capacitor (1210)                                                         |          2 | MURATA GCM32ER71A226KE12L   |
-|      12 | L3            | INDUCTOR, 10µH, 8.7A (8mm x 8mm)                                                                      |          1 | COILCRAFT XAL8080-103ME     |
-|      13 | R1            | RES+, 3.32M Ω , 1% (0402)                                                                             |          1 | VISHAY DALE CRCW04023M32FK  |
-|      14 | R2            | RES+, 604K Ω , 1% (0402)                                                                              |          1 | PANASONIC ERJ-2RKF6043X     |
-|      15 | R4            | RES+, 105K Ω , 1% (0402)                                                                              |          1 | VISHAY DALE CRCW0402105KFK  |
-|      16 | R5            | RES+, 10K Ω , 1% (0402)                                                                               |          1 | VISHAY DALE CRCW040210K0FK  |
-|      17 | R6            | RES+, 22.6K Ω , 1% (0402)                                                                             |          1 | VISHAY DALE CRCW040222K6FK  |
-|      18 | R7            | RES+, 4.7 Ω , 1% (0402)                                                                               |          1 | VISHAY DALE CRCW04024R70FK  |
-|      19 | U1            | HIGH-EFFICIENCY SYNCHRONOUS STEP-DOWN DC-DC CONVERTER WITH INTERNAL COMPENSATION (TQFN24- EP 4mmx5mm) |          1 | MAX17574ATG+                |
-|      20 | JU1-JU2       | 3-pin header (36-pin header 0.1' centers )                                                            |          2 | Sullins: PEC03SAAN          |
-|      21 | -             | Shunts                                                                                                |          2 | SULLINS STC02SYAN           |
-|      22 | MH1-MH4       | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                             |          4 | KEYSTONE 9032               |
-|      23 | CIN8          | OPTIONAL: 4.7μF, 10%, 80V, X7R, Ceramic capacitor (1210)                                              |          1 | MURATA GRM32ER71K475KE14    |
-|      24 | L1            | OPTIONAL: INDUCTOR, 10µH, 3.1A (4mm x 4mm)                                                            |          1 | COILCRAFT XAL4040-103ME     |
-|      25 | C2, C11       | OPEN: Capacitor (0402)                                                                                |          0 |                             |
-|      26 | CO3, CO4, CO5 | OPEN: Capacitor (0805)                                                                                |          0 |                             |
-|      27 | CO8           | OPEN: Capacitor (0603)                                                                                |          0 |                             |
-|      28 | R3            | OPEN: Resistor (0402)                                                                                 |          0 |                             |
+| S. No | Designator | Description | Quantity | Manufacturer Part Number |
+| - | - | - | - | - |
+| 1 | C1 | 4.7µF, 10%, 80V, X7R, Ceramic capacitor (1210) | 1 | MURATA GRM32ER71K475KE14 |
+| 2 | CIN1, CIN7 | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603) | 2 | TAIYO YUDEN HMK107B7104KA-T |
+| 3 | CIN2, CIN3 | 2.2µF, 10%, 100V, X7R, Ceramic capacitor (1210) | 2 | TDK CGA6N3X7R2A225K230 |
+| 4 | CIN4 | ALUMINUM-ELECTROLYTIC; 47UF; 80V; TOL=20%; MODEL=EEV SERIES | 1 | PANASONIC EEE-FK1K470P |
+| 5 | CIN5 | 0.47µF, 10%, 100V, X7R, Ceramic capacitor (0805) | 1 | AVX 08051C474K4T2A |
+| 6 | CIN6 | 220pF, 5%, 100V, COG, Ceramic capacitor (0603) | 1 | TDK C1608C0G2A221J080AA |
+| 7 | C3, CO6, CO7 | 0.1µF, 10%, 50V, X7R, Ceramic capacitor (0402) | 3 | MURATA GCM155R71H104KE02 |
+| 8 | C7 | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402) | 1 | MURTA GCM155R71C104KA55D |
+| 9 | C8, CO9 | 2.2µF, 10%, 10V, X7R, Ceramic capacitor (0603) | 2 | MURATA GRM188R71A225KE15 |
+| 10 | C10 | 22000pF, 20%, 25V, COG, Ceramic capacitor (0402) | 1 | TAIYO YUDEN TMK105B7223MVHF |
+| 11 | CO1, CO2 | 22µF, 10%, 10V, X7R, Ceramic capacitor (1210) | 2 | MURATA GCM32ER71A226KE12L |
+| 12 | L3 | INDUCTOR, 10µH, 8.7A (8mm x 8mm) | 1 | COILCRAFT XAL8080-103ME |
+| 13 | R1 | RES+, 3.32M Ω , 1% (0402) | 1 | VISHAY DALE CRCW04023M32FK |
+| 14 | R2 | RES+, 604K Ω , 1% (0402) | 1 | PANASONIC ERJ-2RKF6043X |
+| 15 | R4 | RES+, 105K Ω , 1% (0402) | 1 | VISHAY DALE CRCW0402105KFK |
+| 16 | R5 | RES+, 10K Ω , 1% (0402) | 1 | VISHAY DALE CRCW040210K0FK |
+| 17 | R6 | RES+, 22.6K Ω , 1% (0402) | 1 | VISHAY DALE CRCW040222K6FK |
+| 18 | R7 | RES+, 4.7 Ω , 1% (0402) | 1 | VISHAY DALE CRCW04024R70FK |
+| 19 | U1 | HIGH-EFFICIENCY SYNCHRONOUS STEP-DOWN DC-DC CONVERTER WITH INTERNAL COMPENSATION (TQFN24- EP 4mmx5mm) | 1 | MAX17574ATG+ |
+| 20 | JU1-JU2 | 3-pin header (36-pin header 0.1' centers ) | 2 | Sullins: PEC03SAAN |
+| 21 | - | Shunts | 2 | SULLINS STC02SYAN |
+| 22 | MH1-MH4 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON | 4 | KEYSTONE 9032 |
+| 23 | CIN8 | OPTIONAL: 4.7μF, 10%, 80V, X7R, Ceramic capacitor (1210) | 1 | MURATA GRM32ER71K475KE14 |
+| 24 | L1 | OPTIONAL: INDUCTOR, 10µH, 3.1A (4mm x 4mm) | 1 | COILCRAFT XAL4040-103ME |
+| 25 | C2, C11 | OPEN: Capacitor (0402) | 0 |  |
+| 26 | CO3, CO4, CO5 | OPEN: Capacitor (0805) | 0 |  |
+| 27 | CO8 | OPEN: Capacitor (0603) | 0 |  |
+| 28 | R3 | OPEN: Resistor (0402) | 0 |  |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| JU1                    | OPEN                   |
-| JU2                    | 2-3                    |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1 | OPEN |
+| JU2 | 2-3 |
 
 Evaluates: MAX17574
 
@@ -309,9 +309,9 @@ MAX17574EVKITBE# EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -11,12 +11,12 @@ The MAX9644/MAX9645/MAX9646 evaluation kits (EV kits) are  fully  assembled  and
 
 The EV kits are configured to evaluate both the 4-bump UCSP K (installed)  and  an  optional  5-pin  SOT23  (to  do so, request a free MAX9644/MAX9645/MAX9646 SOT23 IC sample when ordering the EV kits).
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 0.1µF Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
-| JU1           |     1 | 3-pin header                                                                            |
-| R1, R2        |     2 | 100k I Q 5% resistors (0603)                                                            |
-| U1            |     1 | See the EV Kit-Specific Component List                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| JU1 | 1 | 3-pin header |
+| R1, R2 | 2 | 100k I Q 5% resistors (0603) |
+| U1 | 1 | See the EV Kit-Specific Component List |
 
 ## Features
 
@@ -31,26 +31,26 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| U2            |     0 | Not installed, single comparator (5 SOT23) Maxim MAX9644/MAX9645/ MAX9646 |
-| -             |     1 | Shunts                                                                    |
-| -             |     1 | PCB: MAX9644/5/6 EVALUATION KIT                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 0 | Not installed, single comparator (5 SOT23) Maxim MAX9644/MAX9645/ MAX9646 |
+| - | 1 | Shunts |
+| - | 1 | PCB: MAX9644/5/6 EVALUATION KIT |
 
 ## EV Kit-Specific Component List
 
-| PART          | DESIGNATION   | DESCRIPTION                                                                             |
-|---------------|---------------|-----------------------------------------------------------------------------------------|
-| MAX9644EVKIT# | U1            | Open-drain noninverting single comparator (4 UCSP) Maxim MAX9644EBS+G45 (Top Mark: AGL) |
-| MAX9645EVKIT# | U1            | Open-drain inverting single comparator (4 UCSP) Maxim MAX9645EBS+G45 (Top Mark: AGM)    |
-| MAX9646EVKIT# | U1            | Push-pull noninverting single comparator (4 UCSP) Maxim MAX9646EBS+G45 (Top Mark: AGN)  |
+| PART | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX9644EVKIT# | U1 | Open-drain noninverting single comparator (4 UCSP) Maxim MAX9644EBS+G45 (Top Mark: AGL) |
+| MAX9645EVKIT# | U1 | Open-drain inverting single comparator (4 UCSP) Maxim MAX9645EBS+G45 (Top Mark: AGM) |
+| MAX9646EVKIT# | U1 | Push-pull noninverting single comparator (4 UCSP) Maxim MAX9646EBS+G45 (Top Mark: AGN) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9644, MAX9645, or MAX9646 when contacting these component suppliers.
 
@@ -93,10 +93,10 @@ The  EXT  PCB  pad  on  the  EV  kits  can  be  used  as  an external source to 
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | VCC/REF PAD                            |
-|------------------|----------------------------------------|
-| 1-2*             | Powers U1 (UCSP) sub circuit           |
-| 2-3              | Powers optional U2 (SOT23) sub circuit |
+| SHUNT POSITION | VCC/REF PAD |
+| - | - |
+| 1-2* | Powers U1 (UCSP) sub circuit |
+| 2-3 | Powers optional U2 (SOT23) sub circuit |
 
 ## Procedure
 
@@ -173,8 +173,8 @@ Figure 6. MAX9644/MAX9645/MAX9646 EV Kit PCB LayoutSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9644EVKIT # | EV Kit |
 | MAX9645EVKIT # | EV Kit |
 | MAX9646EVKIT # | EV Kit |
@@ -187,9 +187,9 @@ Figure 6. MAX9644/MAX9645/MAX9646 EV Kit PCB LayoutSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

@@ -56,46 +56,46 @@ Features
 
 ## Component List-Evaluation Kit Board
 
-| DESIGNATION              |   QTY | DESCRIPTION                         | SUPPLIER             | PART               |
-|--------------------------|-------|-------------------------------------|----------------------|--------------------|
-| C1, C3, C4, C19          |     4 | 10µF, 10V tantalum capacitors       | Panasonic            | ECS-T1AX106R       |
-| C2, C5, C6               |     3 | 10µF, 16V capacitors (1210)         | Panasonic            | ECJ3YF1C106Z       |
-| C7, C8, C11-C16, C20-C24 |    13 | 100nF 10%, 10V capacitors (0805)    | Generic              | -                  |
-| C9, C10                  |     2 | 10pF 5%, 50V capacitors (0805)      | Panasonic            | ECJ2VC1H100D       |
-| C17                      |     1 | 18nF 10%, 10V capacitor (0805)      | Generic              | -                  |
-| C18                      |     1 | 4.7µF 10%, 10V capacitor (0805)     | Generic              | -                  |
-| JU1, JU2, JU3            |     3 | 1 x 3, 0.1' spaced jumpers          | 3M                   | 929834-02-03       |
-| JU4-JU11                 |     8 | 1 x 2, 0.1' spaced jumpers          | 3M                   | 929834-02-02       |
-| J1                       |     1 | Male 2mm power connector            | CUI Inc.             | PJ-002A            |
-| J2                       |     1 | 2 x 36, 0.1' spaced header          | 3M                   | 929836-02-36       |
-| J3                       |     1 | 2 x 26, 0.1' spaced header          | 3M                   | 929836-02-26       |
-| J4                       |     1 | 2 x 5, 0.1' spaced header           | 3M                   | 929836-02-05       |
-| J5                       |     1 | Female RS-232 DB9 connector         | Amp/Tyco             | 745781-4           |
-| J6                       |     1 | DS9094F surface-mount iButton® clip | Dallas Semiconductor | DS9094FS           |
-| J7                       |     1 | 1 x 8, 0.1' spaced header           | 3M                   | 929834-02-08       |
-| RN1                      |     1 | 1k Ω SIP-9 resistor pack            | CTS                  | 770-10-1-102       |
-| R1, R4, R5               |     3 | 25.5k Ω 1%, 1/8W resistors (0805)   | Generic              | -                  |
-| R2                       |     1 | 50k Ω potentiometer resistor        | Panasonic            | EVN-D2AA03B54      |
-| R3, R6                   |     2 | 13.0k Ω 1%, 1/8 Wresistors (0805)   | Generic              | -                  |
-| R7                       |     1 | 23.7k Ω 1%, 1/8 Wresistor (0805)    | Generic              | -                  |
-| R8                       |     1 | 10k Ω potentiometer resistor        | Panasonic            | EVN-D2AA03B14      |
-| R9-R13                   |     5 | 1k Ω , 1/8W resistors (0805)        | Generic              | -                  |
-| R14-R20                  |     7 | 10k Ω , 1/8 Wresistors (0805)       | Generic              | -                  |
-| R21                      |     1 | Empty resistor footprint (0805)     | -                    | -                  |
-| SW1, SW3, SW6            |     3 | DIP switches x 8                    | C & K                | SDA08H1KD          |
-| SW2, SW4, SW5            |     3 | SPST N/O pushbutton                 | Omron                | B3FS-1000          |
-| TP1-TP4                  |     4 | 1 x 2, 0.100' spaced test points    | 3M                   | 929834-02-02       |
-| U1, U2, U3               |     3 | MAX1658 350mA linear regulator      | Maxim                | MAX1658ESA         |
-| U4                       |     1 | MAXQ2000 low-power LCD micro        | Maxim                | MAXQ2000-RAX       |
-| U5                       |     1 | DS1077L 3V EconOscillator™          | Dallas Semiconductor | DS1077LZ-40        |
-| U6                       |     1 | MAX3387E 3V RS-232 transceiver      | Maxim                | MAX3387ExUG        |
-| U7                       |     1 | DS2433 4kB 1-Wire EEPROM            | Dallas Semiconductor | DS2433S            |
-| U8                       |     1 | MAX1407 16-bit multi-ADC/DAC        | Maxim                | MAX1407CAI         |
-| U9                       |     1 | AT24C32A 1.8V I 2 C EEPROM          | Atmel                | AT24C32AN-10SI-1.8 |
-| U10                      |     1 | 74VHC541 octal buffer               | Fairchild            | 74VHC541MTC        |
-| U11                      |     1 | 10-segment bar graph red LED        | Fairchild            | MV57164            |
-| Y1                       |     1 | 13.5MHz, 18pF crystal               | Citizen              | HC49US13.500MABJ   |
-| Y2, Y3                   |     2 | 32kHz, 6pF crystals                 | Epson                | C-002RX32.768K-E   |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER | PART |
+| - | - | - | - | - |
+| C1, C3, C4, C19 | 4 | 10µF, 10V tantalum capacitors | Panasonic | ECS-T1AX106R |
+| C2, C5, C6 | 3 | 10µF, 16V capacitors (1210) | Panasonic | ECJ3YF1C106Z |
+| C7, C8, C11-C16, C20-C24 | 13 | 100nF 10%, 10V capacitors (0805) | Generic | - |
+| C9, C10 | 2 | 10pF 5%, 50V capacitors (0805) | Panasonic | ECJ2VC1H100D |
+| C17 | 1 | 18nF 10%, 10V capacitor (0805) | Generic | - |
+| C18 | 1 | 4.7µF 10%, 10V capacitor (0805) | Generic | - |
+| JU1, JU2, JU3 | 3 | 1 x 3, 0.1' spaced jumpers | 3M | 929834-02-03 |
+| JU4-JU11 | 8 | 1 x 2, 0.1' spaced jumpers | 3M | 929834-02-02 |
+| J1 | 1 | Male 2mm power connector | CUI Inc. | PJ-002A |
+| J2 | 1 | 2 x 36, 0.1' spaced header | 3M | 929836-02-36 |
+| J3 | 1 | 2 x 26, 0.1' spaced header | 3M | 929836-02-26 |
+| J4 | 1 | 2 x 5, 0.1' spaced header | 3M | 929836-02-05 |
+| J5 | 1 | Female RS-232 DB9 connector | Amp/Tyco | 745781-4 |
+| J6 | 1 | DS9094F surface-mount iButton® clip | Dallas Semiconductor | DS9094FS |
+| J7 | 1 | 1 x 8, 0.1' spaced header | 3M | 929834-02-08 |
+| RN1 | 1 | 1k Ω SIP-9 resistor pack | CTS | 770-10-1-102 |
+| R1, R4, R5 | 3 | 25.5k Ω 1%, 1/8W resistors (0805) | Generic | - |
+| R2 | 1 | 50k Ω potentiometer resistor | Panasonic | EVN-D2AA03B54 |
+| R3, R6 | 2 | 13.0k Ω 1%, 1/8 Wresistors (0805) | Generic | - |
+| R7 | 1 | 23.7k Ω 1%, 1/8 Wresistor (0805) | Generic | - |
+| R8 | 1 | 10k Ω potentiometer resistor | Panasonic | EVN-D2AA03B14 |
+| R9-R13 | 5 | 1k Ω , 1/8W resistors (0805) | Generic | - |
+| R14-R20 | 7 | 10k Ω , 1/8 Wresistors (0805) | Generic | - |
+| R21 | 1 | Empty resistor footprint (0805) | - | - |
+| SW1, SW3, SW6 | 3 | DIP switches x 8 | C & K | SDA08H1KD |
+| SW2, SW4, SW5 | 3 | SPST N/O pushbutton | Omron | B3FS-1000 |
+| TP1-TP4 | 4 | 1 x 2, 0.100' spaced test points | 3M | 929834-02-02 |
+| U1, U2, U3 | 3 | MAX1658 350mA linear regulator | Maxim | MAX1658ESA |
+| U4 | 1 | MAXQ2000 low-power LCD micro | Maxim | MAXQ2000-RAX |
+| U5 | 1 | DS1077L 3V EconOscillator™ | Dallas Semiconductor | DS1077LZ-40 |
+| U6 | 1 | MAX3387E 3V RS-232 transceiver | Maxim | MAX3387ExUG |
+| U7 | 1 | DS2433 4kB 1-Wire EEPROM | Dallas Semiconductor | DS2433S |
+| U8 | 1 | MAX1407 16-bit multi-ADC/DAC | Maxim | MAX1407CAI |
+| U9 | 1 | AT24C32A 1.8V I 2 C EEPROM | Atmel | AT24C32AN-10SI-1.8 |
+| U10 | 1 | 74VHC541 octal buffer | Fairchild | 74VHC541MTC |
+| U11 | 1 | 10-segment bar graph red LED | Fairchild | MV57164 |
+| Y1 | 1 | 13.5MHz, 18pF crystal | Citizen | HC49US13.500MABJ |
+| Y2, Y3 | 2 | 32kHz, 6pF crystals | Epson | C-002RX32.768K-E |
 
 iButton is a registered trademark of Dallas Semiconductor Corp. EconOscillator is a trademark of Dallas Semiconductor Corp.
 
@@ -107,12 +107,12 @@ iButton is a registered trademark of Dallas Semiconductor Corp. EconOscillator i
 
 ## Component List-LCD Display Daughterboard
 
-| DESIGNATION   |   QTY | DESCRIPTION                         | SUPPLIER   | PART           |
-|---------------|-------|-------------------------------------|------------|----------------|
-| C1-C4         |     4 | Empty capacitor footprint (0805)    | -          | -              |
-| J1            |     1 | 2 x 26, 0.1' spaced socket          | 3M         | 929975-01-26   |
-| R1-R3         |     3 | Empty resistor footprint (0805)     | -          | -              |
-| U1            |     1 | Static, 3V, 4-1/2 digit display LCD | Varitronix | VI-502-DP-RC-S |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER | PART |
+| - | - | - | - | - |
+| C1-C4 | 4 | Empty capacitor footprint (0805) | - | - |
+| J1 | 1 | 2 x 26, 0.1' spaced socket | 3M | 929975-01-26 |
+| R1-R3 | 3 | Empty resistor footprint (0805) | - | - |
+| U1 | 1 | Static, 3V, 4-1/2 digit display LCD | Varitronix | VI-502-DP-RC-S |
 
 ## Detailed Description
 
@@ -174,17 +174,17 @@ Table 1 shows how the jumpers connect the MAXQ2000 power rails to the on-board p
 
 Table 1. Power-Supply Jumper Settings
 
-| JUMPER   | SETTING                | EFFECT                                       |
-|----------|------------------------|----------------------------------------------|
-| JU1      | (No jumper)            | V DD is floating (drive from bench supply)*  |
-| JU1      | Pins 1 and 2 connected | V DD is driven by +2.5V fixed supply         |
-| JU1      | Pins 2 and 3 connected | V DD is driven by adjustable supply*         |
-| JU2      | (No jumper)            | V DDIO is floating (drive from bench supply) |
-| JU2      | Pins 1 and 2 connected | V DDIO is driven by +3.6V fixed supply       |
-| JU2      | Pins 2 and 3 connected | V DDIO is driven by adjustable supply        |
-| JU3      | (No jumper)            | V LCD is floating (drive from bench supply)  |
-| JU3      | Pins 1 and 2 connected | V LCD is driven by +3.6V fixed supply        |
-| JU3      | Pins 2 and 3 connected | V LCD is driven by adjustable supply         |
+| JUMPER | SETTING | EFFECT |
+| - | - | - |
+| JU1 | (No jumper) | V DD is floating (drive from bench supply)* |
+| JU1 | Pins 1 and 2 connected | V DD is driven by +2.5V fixed supply |
+| JU1 | Pins 2 and 3 connected | V DD is driven by adjustable supply* |
+| JU2 | (No jumper) | V DDIO is floating (drive from bench supply) |
+| JU2 | Pins 1 and 2 connected | V DDIO is driven by +3.6V fixed supply |
+| JU2 | Pins 2 and 3 connected | V DDIO is driven by adjustable supply |
+| JU3 | (No jumper) | V LCD is floating (drive from bench supply) |
+| JU3 | Pins 1 and 2 connected | V LCD is driven by +3.6V fixed supply |
+| JU3 | Pins 2 and 3 connected | V LCD is driven by adjustable supply |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -204,40 +204,40 @@ Most of the additional hardware on the MAXQ2000 EV kit board, such as the serial
 
 Table 2. Other Jumper and DIP Switch Settings
 
-| JUMPER/ SWITCH   | WHEN OPEN/OFF                           | WHEN CLOSED/ON                                 |
-|------------------|-----------------------------------------|------------------------------------------------|
-| JU4              | HFXIN is driven by the socketed crystal | HFXIN is connected to HFXADJ                   |
-| JU5              | No effect                               | P6.0 is connected to DS1077 SCL                |
-| JU6              | No effect                               | P6.1 is connected to DS1077 SDA                |
-| SW1 #1           | No effect                               | RS-232 DTR/CTS connected (loopback test)       |
-| SW1 #2           | No effect                               | RS-232 RTS/DSR connected (loopback test)       |
-| SW1 #3           | No effect                               | RTS flow control input connected to P5.2       |
-| SW1 #4           | No effect                               | Serial receive connected to P7.1 (RXD0)        |
-| SW1 #5           | No effect                               | DTR flow control input connected to P5.3       |
-| SW1 #6           | No effect                               | DSR flow control output connected to P6.4      |
-| SW1 #7           | No effect                               | Serial transmit connected to P7.0 (TXD0)       |
-| SW1 #8           | No effect                               | CTS flow control output connected to P6.5      |
-| JU7              | No effect                               | DS2433 data line connected to 1-Wire bus       |
-| JU8              | No effect                               | P6.2 (OWOUT) connected to 1-Wire bus           |
-| JU9              | No effect                               | P6.3 (OWIN) connected to 1-Wire bus            |
-| JU10             | No effect                               | HFXADJ is driven by DS1077L output             |
-| JU11             | Kit board is powered from J1 supply     | Kit board will be powered over JTAG            |
-| SW3 #1           | No effect                               | MAX1407 RESET connected to P6.4                |
-| SW3 #2           | No effect                               | HFXADJ is driven by MAX1407 FOUT               |
-| SW3 #3           | No effect                               | MAX1407 CS connected to P5.4 (SSEL)            |
-| SW3 #4           | No effect                               | MAX1407 SCLK connected to P5.6 (SCLK)          |
-| SW3 #5           | No effect                               | MAX1407 DIN connected to P5.5 (MOSI)           |
-| SW3 #6           | No effect                               | MAX1407 DOUT connected to P5.7 (MISO)          |
-| SW3 #7           | No effect                               | MAX1407 INT connected to P6.0                  |
-| SW3 #8           | No effect                               | MAX1407 DRDY connected to P6.1                 |
-| SW6 #1           | No effect                               | MAX1407 WU1 connected to P6.5                  |
-| SW6 #2           | No effect                               | SW4 pulls P5.2 to ground when pressed (Note 1) |
-| SW6 #3           | No effect                               | SW4 pulls P5.3 to ground when pressed (Note 1) |
-| SW6 #4           | No effect                               | SW5 pulls P7.0 to ground when pressed (Note 2) |
-| SW6 #5           | No effect                               | SW5 pulls P7.1 to ground when pressed (Note 2) |
-| SW6 #6           | No effect                               | EEPROM SCL connected to P6.0                   |
-| SW6 #7           | No effect                               | EEPROM SDA connected to P6.1                   |
-| SW6 #8           | No effect                               | LED bar graph displays Port 0 logic levels     |
+| JUMPER/ SWITCH | WHEN OPEN/OFF | WHEN CLOSED/ON |
+| - | - | - |
+| JU4 | HFXIN is driven by the socketed crystal | HFXIN is connected to HFXADJ |
+| JU5 | No effect | P6.0 is connected to DS1077 SCL |
+| JU6 | No effect | P6.1 is connected to DS1077 SDA |
+| SW1 #1 | No effect | RS-232 DTR/CTS connected (loopback test) |
+| SW1 #2 | No effect | RS-232 RTS/DSR connected (loopback test) |
+| SW1 #3 | No effect | RTS flow control input connected to P5.2 |
+| SW1 #4 | No effect | Serial receive connected to P7.1 (RXD0) |
+| SW1 #5 | No effect | DTR flow control input connected to P5.3 |
+| SW1 #6 | No effect | DSR flow control output connected to P6.4 |
+| SW1 #7 | No effect | Serial transmit connected to P7.0 (TXD0) |
+| SW1 #8 | No effect | CTS flow control output connected to P6.5 |
+| JU7 | No effect | DS2433 data line connected to 1-Wire bus |
+| JU8 | No effect | P6.2 (OWOUT) connected to 1-Wire bus |
+| JU9 | No effect | P6.3 (OWIN) connected to 1-Wire bus |
+| JU10 | No effect | HFXADJ is driven by DS1077L output |
+| JU11 | Kit board is powered from J1 supply | Kit board will be powered over JTAG |
+| SW3 #1 | No effect | MAX1407 RESET connected to P6.4 |
+| SW3 #2 | No effect | HFXADJ is driven by MAX1407 FOUT |
+| SW3 #3 | No effect | MAX1407 CS connected to P5.4 (SSEL) |
+| SW3 #4 | No effect | MAX1407 SCLK connected to P5.6 (SCLK) |
+| SW3 #5 | No effect | MAX1407 DIN connected to P5.5 (MOSI) |
+| SW3 #6 | No effect | MAX1407 DOUT connected to P5.7 (MISO) |
+| SW3 #7 | No effect | MAX1407 INT connected to P6.0 |
+| SW3 #8 | No effect | MAX1407 DRDY connected to P6.1 |
+| SW6 #1 | No effect | MAX1407 WU1 connected to P6.5 |
+| SW6 #2 | No effect | SW4 pulls P5.2 to ground when pressed (Note 1) |
+| SW6 #3 | No effect | SW4 pulls P5.3 to ground when pressed (Note 1) |
+| SW6 #4 | No effect | SW5 pulls P7.0 to ground when pressed (Note 2) |
+| SW6 #5 | No effect | SW5 pulls P7.1 to ground when pressed (Note 2) |
+| SW6 #6 | No effect | EEPROM SCL connected to P6.0 |
+| SW6 #7 | No effect | EEPROM SDA connected to P6.1 |
+| SW6 #8 | No effect | LED bar graph displays Port 0 logic levels |
 
 Note 1: If both SW6 #2 and #3 are closed, P5.2 and P5.3 will be shorted together.
 

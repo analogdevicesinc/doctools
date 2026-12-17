@@ -5,13 +5,13 @@ The MAX4173 evaluation kit (EV kit) is a fully assembled and  tested  surface-mo
 
 The 20V/V gain version of the MAX4173 (MAX4173TEUT+) and a 150m Ω sense resistor are installed on the board. Other gain versions of the MAX4173 can be evaluated by replacing the MAX4173TEUT+ with a MAX4173FEUT+ (50V/V) or a MAX4173HEUT+ (100V/V) and a user-supplied, external sense resistor. The user can easily match the full-scale sense voltage to the required output-voltage range.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
-| C2            |     1 | 4.7µF ±10%, 50V X7R ceramic capacitor (1210) Murata GRM32ER71H475K |
-| C3, C4, C5    |     0 | Not installed, ceramic capacitors (1210)                           |
-| C6            |     0 | Not installed, ceramic capacitor (0603)                            |
-| R1            |     1 | 0.15 ±1%, current-sense resistor (1206) IRC LR1206LF-R150-F        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C2 | 1 | 4.7µF ±10%, 50V X7R ceramic capacitor (1210) Murata GRM32ER71H475K |
+| C3, C4, C5 | 0 | Not installed, ceramic capacitors (1210) |
+| C6 | 0 | Not installed, ceramic capacitor (0603) |
+| R1 | 1 | 0.15 ±1%, current-sense resistor (1206) IRC LR1206LF-R150-F |
 
 <!-- image -->
 
@@ -27,27 +27,27 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4173EVKIT+ | EV kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| R2, R3, R4    |     0 | Not installed, resistors-short (PC trace) (0603)               |
-| RS+, RS-      |     2 | Binding posts                                                  |
-| TP1           |     1 | Multipurpose test point, orange                                |
-| TP2, TP4, TP6 |     3 | Multipurpose test points, black                                |
-| TP3, TP5      |     2 | Multipurpose test points, red                                  |
-| U1            |     1 | High-side current-sense amplifier (6 SOT23) Maxim MAX4173TEUT+ |
-| -             |     1 | PCB: MAX4173 Evaluation Kit+                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2, R3, R4 | 0 | Not installed, resistors-short (PC trace) (0603) |
+| RS+, RS- | 2 | Binding posts |
+| TP1 | 1 | Multipurpose test point, orange |
+| TP2, TP4, TP6 | 3 | Multipurpose test points, black |
+| TP3, TP5 | 2 | Multipurpose test points, red |
+| U1 | 1 | High-side current-sense amplifier (6 SOT23) Maxim MAX4173TEUT+ |
+| - | 1 | PCB: MAX4173 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX4173 when contacting these component suppliers.

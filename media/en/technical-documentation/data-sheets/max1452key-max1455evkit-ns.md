@@ -5,27 +5,27 @@ The MAX1455 evaluation kit (EV kit) demonstrates resistive element sensor compen
 
 Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION   | QTY   | DESCRIPTION                                                           | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|
-| C1            | 1     | 470µF 10V electrolytic capacitor                                      | 470µF 10V electrolytic capacitor                                      |
-| C2, C4, C6    | 3     | 0.1µF X7R ceramic capacitors                                          | 0.1µF X7R ceramic capacitors                                          |
-| C3, C5        | 2     | 1µF X7R ceramic capacitors                                            | 1µF X7R ceramic capacitors                                            |
-| D1            | 1     | 5.6V Zener diode                                                      | 5.6V Zener diode                                                      |
-| D2            | 0     | Dual diode, not installed                                             | Dual diode, not installed                                             |
-| J1            | 0     | 2-pin header, not installed                                           | 2-pin header, not installed                                           |
-| J2            | -CS   | 0                                                                     | 2-pin header, not installed                                           |
-| J2            | -NS   | 1                                                                     | 2-pin header-shorted                                                  |
-| J3            | 1     | 2-pin header                                                          | 2-pin header                                                          |
-| J4            | -CS   | 1                                                                     | 2-pin header-shorted                                                  |
-| J4            | -NS   | 0                                                                     | 2-pin header, not installed                                           |
-| P1            | 1     | 10-pin header                                                         | 10-pin header                                                         |
-| P2, P3, P4    | 3     | 4mm banana sockets; connect +5V, GND, OUT                             | 4mm banana sockets; connect +5V, GND, OUT                             |
-| R1            | 1     | 10 Ω ±5% resistor                                                     | 10 Ω ±5% resistor                                                     |
-| R2            | 1     | 4.7k Ω ±5% resistor                                                   | 4.7k Ω ±5% resistor                                                   |
-| R3            | 1     | 10 Ω ±5% resistor                                                     | 10 Ω ±5% resistor                                                     |
-| R4            | 1     | 30 Ω ±5% resistor                                                     | 30 Ω ±5% resistor                                                     |
-| S1            | 1     | NovaSensor (Fremont, CA) NPH-8-100GH (8-pin TO package, 100kPa gauge) | NovaSensor (Fremont, CA) NPH-8-100GH (8-pin TO package, 100kPa gauge) |
-| S2            | 0     | Unused, alternate sensor site                                         | Unused, alternate sensor site                                         |
+| DESIGNATION | QTY | DESCRIPTION | DESCRIPTION |
+| - | - | - | - |
+| C1 | 1 | 470µF 10V electrolytic capacitor | 470µF 10V electrolytic capacitor |
+| C2, C4, C6 | 3 | 0.1µF X7R ceramic capacitors | 0.1µF X7R ceramic capacitors |
+| C3, C5 | 2 | 1µF X7R ceramic capacitors | 1µF X7R ceramic capacitors |
+| D1 | 1 | 5.6V Zener diode | 5.6V Zener diode |
+| D2 | 0 | Dual diode, not installed | Dual diode, not installed |
+| J1 | 0 | 2-pin header, not installed | 2-pin header, not installed |
+| J2 | -CS | 0 | 2-pin header, not installed |
+| J2 | -NS | 1 | 2-pin header-shorted |
+| J3 | 1 | 2-pin header | 2-pin header |
+| J4 | -CS | 1 | 2-pin header-shorted |
+| J4 | -NS | 0 | 2-pin header, not installed |
+| P1 | 1 | 10-pin header | 10-pin header |
+| P2, P3, P4 | 3 | 4mm banana sockets; connect +5V, GND, OUT | 4mm banana sockets; connect +5V, GND, OUT |
+| R1 | 1 | 10 Ω ±5% resistor | 10 Ω ±5% resistor |
+| R2 | 1 | 4.7k Ω ±5% resistor | 4.7k Ω ±5% resistor |
+| R3 | 1 | 10 Ω ±5% resistor | 10 Ω ±5% resistor |
+| R4 | 1 | 30 Ω ±5% resistor | 30 Ω ±5% resistor |
+| S1 | 1 | NovaSensor (Fremont, CA) NPH-8-100GH (8-pin TO package, 100kPa gauge) | NovaSensor (Fremont, CA) NPH-8-100GH (8-pin TO package, 100kPa gauge) |
+| S2 | 0 | Unused, alternate sensor site | Unused, alternate sensor site |
 
 - ♦ Proven PCB Layout
 - ♦ Convenient On-Board Test Points
@@ -38,31 +38,31 @@ LabVIEW is a registered trademark of National Instruments, Corp.
 
 ## Ordering Information
 
-| PART       | TYPE                |
-|------------|---------------------|
-| EV Kit     | MAX1455EVKIT-CS     |
-| EV Kit     | MAX1455EVKIT-NS     |
+| PART | TYPE |
+| - | - |
+| EV Kit | MAX1455EVKIT-CS |
+| EV Kit | MAX1455EVKIT-NS |
 | Serial Key | MAX1452KEY* Adapter |
 
 *MAX1452KEY is also used for MAX1455EVKIT and is included in MAX1455EVKIT package.
 
 ## EV Kit Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| S3            |     1 | 8-pin DIL header, alternate sensor connector                                      |
-| SP1-SP4       |     4 | Split pads; cut tracks to allow connection of sensor at S3                        |
-| SP5           |     1 | Split pad; configure on-board op amp as buffer; cut tracks to allow use of op amp |
-| U1            |     1 | MAX1455AAE                                                                        |
-| U1            |     1 | MAX1455AAP                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| S3 | 1 | 8-pin DIL header, alternate sensor connector |
+| SP1-SP4 | 4 | Split pads; cut tracks to allow connection of sensor at S3 |
+| SP5 | 1 | Split pad; configure on-board op amp as buffer; cut tracks to allow use of op amp |
+| U1 | 1 | MAX1455AAE |
+| U1 | 1 | MAX1455AAP |
 
 ## KEY Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                   |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 220µF 10V electrolytic capacitor (radial lead) Panasonic ECE-A1AKA221 Digi-Key P832-ND                        |
-| C2, C3, C5    |     3 | 0.33µF ±10%, 25V X7R ceramic capacitors* (1206) Taiyo Yuden TMK316BJ334KF or equivalent Murata GRM319R71E334K |
-| C4            |     1 | 0.047µF ±10%, 50V X7R ceramic capacitor (1206) KEMET C1206C473K5RACTU Digi-Key 399-1246-1-ND                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 220µF 10V electrolytic capacitor (radial lead) Panasonic ECE-A1AKA221 Digi-Key P832-ND |
+| C2, C3, C5 | 3 | 0.33µF ±10%, 25V X7R ceramic capacitors* (1206) Taiyo Yuden TMK316BJ334KF or equivalent Murata GRM319R71E334K |
+| C4 | 1 | 0.047µF ±10%, 50V X7R ceramic capacitor (1206) KEMET C1206C473K5RACTU Digi-Key 399-1246-1-ND |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -74,48 +74,48 @@ Features
 
 ## MAX1455 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                               |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------|
-| C6            |     1 | 10µF 10V tantalum capacitor (R case) Panasonic ECS-T1AX106R Digi-Key PCS2106CT-ND                                         |
-| C7-C12        |     6 | 0.1µF ±10%, 25V ceramic capacitors* (0805) Murata GRM21BR71E104K or equivalent                                            |
-| D1            |     1 | Switching diode 30V, 0.2A Panasonic MA715-(TX) Digi-Key MA715CT-ND                                                        |
-| D2            |     1 | Diode BAR74 Zetex BAR74ZX                                                                                                 |
-| J1, J2, J4    |     3 | 2-pin headers, gold (0.1in centers) (cut from 36-pin strip) Sullins PZC36SAAN Digi-Key S1011-36-ND                        |
-| J3            |     1 | 3-pin header, gold (0.1in center) (cut from 36-pin strip) Sullins PZC36SAAN Digi-Key S1011-36-ND                          |
-| J1-J4         |     4 | Shunts (J1 = open, J2 = shorted, J3 pins = 2/3 shorted (lower two pins), J4 = shorted) Sullins SSC024AN Digi-Key S9002-ND |
-| P1            |     1 | Low-profile header 2 x 5 0.1 centers 3M 2510-6002UB Digi-Key MHB10K-ND                                                    |
-| P2            |     1 | 9-pin D-subconnector AMP 747905-2 Digi-Key A2047-ND                                                                       |
-| Q1, Q2        |     2 | Power MOSFETs (8-pin SO) Fairchild NDS8958                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6 | 1 | 10µF 10V tantalum capacitor (R case) Panasonic ECS-T1AX106R Digi-Key PCS2106CT-ND |
+| C7-C12 | 6 | 0.1µF ±10%, 25V ceramic capacitors* (0805) Murata GRM21BR71E104K or equivalent |
+| D1 | 1 | Switching diode 30V, 0.2A Panasonic MA715-(TX) Digi-Key MA715CT-ND |
+| D2 | 1 | Diode BAR74 Zetex BAR74ZX |
+| J1, J2, J4 | 3 | 2-pin headers, gold (0.1in centers) (cut from 36-pin strip) Sullins PZC36SAAN Digi-Key S1011-36-ND |
+| J3 | 1 | 3-pin header, gold (0.1in center) (cut from 36-pin strip) Sullins PZC36SAAN Digi-Key S1011-36-ND |
+| J1-J4 | 4 | Shunts (J1 = open, J2 = shorted, J3 pins = 2/3 shorted (lower two pins), J4 = shorted) Sullins SSC024AN Digi-Key S9002-ND |
+| P1 | 1 | Low-profile header 2 x 5 0.1 centers 3M 2510-6002UB Digi-Key MHB10K-ND |
+| P2 | 1 | 9-pin D-subconnector AMP 747905-2 Digi-Key A2047-ND |
+| Q1, Q2 | 2 | Power MOSFETs (8-pin SO) Fairchild NDS8958 |
 
 ## KEY Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| Q3, Q5, Q6    |     3 | npn transistors Panasonic UN5214 or UN5215CT                                 |
-| Q4            |     1 | pnp differential transistor Panasonic XP2401                                 |
-| Q7            |     1 | n-channnel MOSFET Zetex ZVN4106F                                             |
-| R1            |     1 | 1 Ω 1W resistor (2512)                                                       |
-| R2, R3        |     2 | 110 Ω 1/8W resistors (1206)                                                  |
-| R4            |     1 | 470 Ω 1/8W resistor (1206)                                                   |
-| R5, R6        |     2 | 47k Ω 1/8W resistors (1206)                                                  |
-| R7            |     1 | 390k Ω 1/8W resistor (1206)                                                  |
-| R8            |     1 | 10k Ω 1/8W resistor (1206)                                                   |
-| R9, R10       |     2 | 2.2k Ω 1/8W resistors (1206)                                                 |
-| RL1, RL2      |     2 | Ultra-reed relays Hamlin HE3621A0510 Digi-Key HE207-ND                       |
-| U1            |     1 | Op amp (SOT23)* Maxim MAX4490AUK                                             |
-| U2            |     1 | IC, hex inverter (14 SO) Texas Instruments SN74HC04DR Digi-Key 296-1189-1-ND |
-| U3            |     1 | Quad 2 input (14 SO) Texas Instruments SN74HC00DR Digi-Key 296-1187-1-ND     |
-| U4            |     1 | RS-232 +5V driver/receiver* Maxim MAX3387ECUG                                |
-| -             |     1 | MAX1452KEY serial board, PCB                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q3, Q5, Q6 | 3 | npn transistors Panasonic UN5214 or UN5215CT |
+| Q4 | 1 | pnp differential transistor Panasonic XP2401 |
+| Q7 | 1 | n-channnel MOSFET Zetex ZVN4106F |
+| R1 | 1 | 1 Ω 1W resistor (2512) |
+| R2, R3 | 2 | 110 Ω 1/8W resistors (1206) |
+| R4 | 1 | 470 Ω 1/8W resistor (1206) |
+| R5, R6 | 2 | 47k Ω 1/8W resistors (1206) |
+| R7 | 1 | 390k Ω 1/8W resistor (1206) |
+| R8 | 1 | 10k Ω 1/8W resistor (1206) |
+| R9, R10 | 2 | 2.2k Ω 1/8W resistors (1206) |
+| RL1, RL2 | 2 | Ultra-reed relays Hamlin HE3621A0510 Digi-Key HE207-ND |
+| U1 | 1 | Op amp (SOT23)* Maxim MAX4490AUK |
+| U2 | 1 | IC, hex inverter (14 SO) Texas Instruments SN74HC04DR Digi-Key 296-1189-1-ND |
+| U3 | 1 | Quad 2 input (14 SO) Texas Instruments SN74HC00DR Digi-Key 296-1187-1-ND |
+| U4 | 1 | RS-232 +5V driver/receiver* Maxim MAX3387ECUG |
+| - | 1 | MAX1452KEY serial board, PCB |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Quest Components                       | 626-333-5858 | www.questcomp.com           |
+| Quest Components | 626-333-5858 | www.questcomp.com |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -245,16 +245,16 @@ The factory-calibrated sensor can be replaced by a user-provided sensor. It is r
 
 ## Table 1. I/O Connector S3 Signals Sensor Interface
 
-|   PIN | SIGNAL   | DESCRIPTION                 |
-|-------|----------|-----------------------------|
-|     1 | OUT+     | Positive output sensor      |
-|     2 | IN+      | Top of Wheatstone bridge    |
-|     3 | OUT+     | Positive output sensor      |
-|     4 | IN-      | Bottom of Wheatstone bridge |
-|     5 | OUT-     | Negative sensor output      |
-|     6 | IN-      | Bottom of Wheatstone bridge |
-|     7 | OUT-     | Negative sensor output      |
-|     8 | IN+      | Top of Wheatstone bridge    |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | OUT+ | Positive output sensor |
+| 2 | IN+ | Top of Wheatstone bridge |
+| 3 | OUT+ | Positive output sensor |
+| 4 | IN- | Bottom of Wheatstone bridge |
+| 5 | OUT- | Negative sensor output |
+| 6 | IN- | Bottom of Wheatstone bridge |
+| 7 | OUT- | Negative sensor output |
+| 8 | IN+ | Top of Wheatstone bridge |
 
 and the software before attempting to remove the sensor supplied with the board and replacing it with the user sensor. The MAX1455 works with 4-wire closed Wheatstone bridge-configured sensors. An 8-pin DIL socket is provided for alternative sensor mounting. The pinout for this connector is given in Table 1.
 
@@ -284,28 +284,28 @@ Below is a listing of the main files included in the EV kit software tools.
 
 ## MAX1455 EV Kit Files
 
-| FILE         | FUNCTION                                       |
-|--------------|------------------------------------------------|
-| MAX1455.exe  | Communication program                          |
-| Comp55.exe   | Compensation program                           |
-| read.me      | Optional file containing last-minute additions |
-| serial.dll   | Low-level functional routines                  |
-| port98nt.exe | Device driver for PC IO communication          |
+| FILE | FUNCTION |
+| - | - |
+| MAX1455.exe | Communication program |
+| Comp55.exe | Compensation program |
+| read.me | Optional file containing last-minute additions |
+| serial.dll | Low-level functional routines |
+| port98nt.exe | Device driver for PC IO communication |
 
 ## Table 2. I/O Connector P1 Signal Digital Interface
 
-|   PIN | SIGNAL   | DESCRIPTION                           |
-|-------|----------|---------------------------------------|
-|     1 | GND      | Ground return (screen)                |
-|     2 | VDDIN    | Switched +5V return from serial board |
-|     3 | VDDOUT   | Switched +5V out to serial board      |
-|     4 | GND      | Ground return (screen)                |
-|     5 | +5V      | 5V power input                        |
-|     6 | GND      | Ground return                         |
-|     7 | +5V      | 5V power input                        |
-|     8 | GND      | Ground return                         |
-|     9 | DI/O     | Serial digital communications         |
-|    10 | GND      | Ground return                         |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | GND | Ground return (screen) |
+| 2 | VDDIN | Switched +5V return from serial board |
+| 3 | VDDOUT | Switched +5V out to serial board |
+| 4 | GND | Ground return (screen) |
+| 5 | +5V | 5V power input |
+| 6 | GND | Ground return |
+| 7 | +5V | 5V power input |
+| 8 | GND | Ground return |
+| 9 | DI/O | Serial digital communications |
+| 10 | GND | Ground return |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -1,12 +1,12 @@
 <!-- lastmod 2022-08-05 -->
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| COUT1-COUT4   |     4 | 220pF Q 10%, 100V X7R ceramic capacitors (0402) Murata GRM155R72A221K              |
-| C1-C8         |     8 | 3300pF Q 10%, 100V X7R ceram- ic capacitors (0402) Murata GRM155R72A332K           |
-| C9-C15        |     7 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104K            |
-| C16-C19       |     4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K             |
-| C20, C21, C22 |     3 | 10 F F Q 10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E106K              |
-| C23-C26       |     4 | 10 F F Q 20%, 160V aluminum elec- trolytic capacitors (G13) Panasonic EEV-EB2C100Q |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| COUT1-COUT4 | 4 | 220pF Q 10%, 100V X7R ceramic capacitors (0402) Murata GRM155R72A221K |
+| C1-C8 | 8 | 3300pF Q 10%, 100V X7R ceram- ic capacitors (0402) Murata GRM155R72A332K |
+| C9-C15 | 7 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104K |
+| C16-C19 | 4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| C20, C21, C22 | 3 | 10 F F Q 10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E106K |
+| C23-C26 | 4 | 10 F F Q 20%, 160V aluminum elec- trolytic capacitors (G13) Panasonic EEV-EB2C100Q |
 
 <!-- image -->
 
@@ -29,10 +29,10 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE                            |
-|----------------|---------------------------------|
-| MAX4940EVKIT + | EV Kit                          |
-| MAX4940MB +    | Master Board (signal generator) |
+| PART | TYPE |
+| - | - |
+| MAX4940EVKIT + | EV Kit |
+| MAX4940MB + | Master Board (signal generator) |
 
 ## Component Lists
 
@@ -40,15 +40,15 @@ Features
 
 * EP = Exposed pad.
 
-| DESIGNATION                               |   QTY | DESCRIPTION                                                    |
-|-------------------------------------------|-------|----------------------------------------------------------------|
-| H1                                        |     1 | Dual-row, right-angle header (2 x 8)                           |
-| HOUT1A, HOUT1B, HOUT2A, HOUT2B, JU1- JU13 |    17 | 2-pin headers                                                  |
-| ROUT1-ROUT4                               |     4 | 1k I Q 5%, 1W resistors (2512) Panasonic ERJ-1TYJ102U          |
-| T1A, T1B, T2A, T2B                        |     4 | Scope probe jacks, 3.5mm                                       |
-| U1                                        |     1 | Quad high-voltage pulse driver (56 TQFN-EP*) Maxim MAX4940CTN+ |
-| -                                         |    11 | Shunts                                                         |
-| -                                         |     1 | PCB: MAX4940 EVALUATION KIT+                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H1 | 1 | Dual-row, right-angle header (2 x 8) |
+| HOUT1A, HOUT1B, HOUT2A, HOUT2B, JU1- JU13 | 17 | 2-pin headers |
+| ROUT1-ROUT4 | 4 | 1k I Q 5%, 1W resistors (2512) Panasonic ERJ-1TYJ102U |
+| T1A, T1B, T2A, T2B | 4 | Scope probe jacks, 3.5mm |
+| U1 | 1 | Quad high-voltage pulse driver (56 TQFN-EP*) Maxim MAX4940CTN+ |
+| - | 11 | Shunts |
+| - | 1 | PCB: MAX4940 EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -56,46 +56,46 @@ Features
 
 ## Component Lists (continued)
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                          |
-|--------------------------------------|-------|----------------------------------------------------------------------|
-| C8                                   |     1 | 560pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H561J      |
-| C14                                  |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K  |
-| C15, C26, C27, C34, C35, CSW1-CSW7   |    12 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K |
-| C25, C31, C32, C33, C36-C39, C55-C59 |    13 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K  |
-| C69                                  |     1 | 10pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H100J       |
-| C201, C202                           |     2 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K    |
-| FB1                                  |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                 |
-| H1                                   |     1 | Dual-row, right-angle header (2 x 8)                                 |
-| J2                                   |     1 | 10-pin header (2 x 5)                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 560pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H561J |
+| C14 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K |
+| C15, C26, C27, C34, C35, CSW1-CSW7 | 12 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K |
+| C25, C31, C32, C33, C36-C39, C55-C59 | 13 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C69 | 1 | 10pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H100J |
+| C201, C202 | 2 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| FB1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| H1 | 1 | Dual-row, right-angle header (2 x 8) |
+| J2 | 1 | 10-pin header (2 x 5) |
 
 ## MAX4940 Master Board
 
 * EP = Exposed pad.
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                   |
-|--------------------------------|-------|---------------------------------------------------------------|
-| JU1                            |     0 | Not installed, 2-pin header                                   |
-| LED0-LED16                     |    17 | Red LEDs (0805)                                               |
-| RLED0-RLED16                   |    17 | 200 I Q 5% resistors (0603)                                   |
-| R13                            |     1 | 1k I Q 5% resistor (0603)                                     |
-| R14, R16, R19, R20, RSW1- RSW7 |    11 | 10k I Q 5% resistors (0603)                                   |
-| R15                            |     0 | Not installed, resistor (0603)                                |
-| R17                            |     1 | 33 I Q 5% resistor (0603)                                     |
-| SW1-SW7                        |     7 | Momentary pushbutton switch- es, normally open                |
-| TP0-TP4                        |     0 | Not installed, multipurpose test points                       |
-| U1                             |     1 | CPLD, 1270 logic elements (256 FBGA) Altera EPM1270F256C5N    |
-| U2                             |     1 | 3.3V, 1000mA LDO regulator (16 TSSOP-EP*) Maxim MAX8869EUE33+ |
-| Y1                             |     1 | 66MHz crystal oscillator (7.5mm x 5mm)                        |
-| -                              |     1 | PCB: MAX4940 MASTER BOARD+                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 0 | Not installed, 2-pin header |
+| LED0-LED16 | 17 | Red LEDs (0805) |
+| RLED0-RLED16 | 17 | 200 I Q 5% resistors (0603) |
+| R13 | 1 | 1k I Q 5% resistor (0603) |
+| R14, R16, R19, R20, RSW1- RSW7 | 11 | 10k I Q 5% resistors (0603) |
+| R15 | 0 | Not installed, resistor (0603) |
+| R17 | 1 | 33 I Q 5% resistor (0603) |
+| SW1-SW7 | 7 | Momentary pushbutton switch- es, normally open |
+| TP0-TP4 | 0 | Not installed, multipurpose test points |
+| U1 | 1 | CPLD, 1270 logic elements (256 FBGA) Altera EPM1270F256C5N |
+| U2 | 1 | 3.3V, 1000mA LDO regulator (16 TSSOP-EP*) Maxim MAX8869EUE33+ |
+| Y1 | 1 | 66MHz crystal oscillator (7.5mm x 5mm) |
+| - | 1 | PCB: MAX4940 MASTER BOARD+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Altera Corp.                           | 800-800-3753 | www.altera.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Altera Corp. | 800-800-3753 | www.altera.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -172,14 +172,14 @@ Figure 2. MAX4940 Jumper Guide
 
 Table 1. MAX4940 EV Kit Jumper Descriptions (JU1-JU13)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                                                                                               |
-|----------|----------|------------------|---------------------------------------------------------------------------------------------------------------------------|
-| JU1      | EN       | 1-2*             | Enable input EN connects to VDD, enabling the high-voltage outputs for nor- mal operation                                 |
-| JU1      | EN       | Open             | Enable input EN is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source) |
-| JU2      | CLP1A    | 1-2              | Clamp input CLP1A connects to VDD, enabling the always-on active clamp feature (MAX4940 only)                             |
-| JU2      | CLP1A    | Open*            | CLP1A is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source)           |
-| JU3      | CLP2A    | 1-2              | Clamp input CLP2A connects to VDD, enabling the always-on active clamp feature (MAX4940 only)                             |
-| JU3      | CLP2A    | Open*            | CLP2A is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source)           |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | EN | 1-2* | Enable input EN connects to VDD, enabling the high-voltage outputs for nor- mal operation |
+| JU1 | EN | Open | Enable input EN is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source) |
+| JU2 | CLP1A | 1-2 | Clamp input CLP1A connects to VDD, enabling the always-on active clamp feature (MAX4940 only) |
+| JU2 | CLP1A | Open* | CLP1A is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source) |
+| JU3 | CLP2A | 1-2 | Clamp input CLP2A connects to VDD, enabling the always-on active clamp feature (MAX4940 only) |
+| JU3 | CLP2A | Open* | CLP2A is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source) |
 
 <!-- image -->
 
@@ -189,24 +189,24 @@ Table 1. MAX4940 EV Kit Jumper Descriptions (JU1-JU13)
 
 Table 1. MAX4940 EV Kit Jumper Descriptions (JU1-JU13) (continued)
 
-| JUMPER   | SIGNAL       | SHUNT POSITION   | DESCRIPTION                                                                                                     |
-|----------|--------------|------------------|-----------------------------------------------------------------------------------------------------------------|
-| JU4      | CLP2B        | 1-2              | Clamp input CLP2B connects to VDD, enabling the always-on active clamp feature (MAX4940 only)                   |
-| JU4      | CLP2B        | Open*            | CLP2B is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source) |
-| JU5      | CLP1B        | 1-2              | Clamp input CLP1B connects to VDD, enabling the always-on active clamp feature (MAX4940 only).                  |
-| JU5      | CLP1B        | Open*            | CLP1B is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source) |
-| JU6      | VNN1, VNN2   | 1-2*             | VNN1 and VNN2 are connected together (required when U1 = MAX4940)                                               |
-| JU7      | VPP1, VPP2   | 1-2*             | VPP1 and VPP2 are connected together (required when U1 = MAX4940)                                               |
-| JU8      | OUT1A, OUT2A | Open*            | OUT1A and OUT2A are independent (required when U1 = MAX4940)                                                    |
-| JU9      | OUT1B, OUT2B | Open*            | OUT1B and OUT2B are independent (required when U1 = MAX4940)                                                    |
-| JU10     | Load-1A      | 1-2*             | Dummy load ROUT1/COUT1 connects to OUT1A                                                                        |
-| JU10     | Load-1A      | Open             | Dummy load ROUT1/COUT1 is disconnected                                                                          |
-| JU11     | Load-2A      | 1-2*             | Dummy load ROUT2/COUT2 connects to OUT2A                                                                        |
-| JU11     | Load-2A      | Open             | Dummy load ROUT2/COUT2 is disconnected                                                                          |
-| JU12     | Load-2B      | 1-2*             | Dummy load ROUT3/COUT3 connects to OUT2B                                                                        |
-| JU12     | Load-2B      | Open             | Dummy load ROUT3/COUT3 is disconnected                                                                          |
-| JU13     | Load-1B      | 1-2*             | Dummy load ROUT4/COUT4 connects to OUT1B                                                                        |
-| JU13     | Load-1B      | Open             | Dummy load ROUT4/COUT4 is disconnected                                                                          |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU4 | CLP2B | 1-2 | Clamp input CLP2B connects to VDD, enabling the always-on active clamp feature (MAX4940 only) |
+| JU4 | CLP2B | Open* | CLP2B is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source) |
+| JU5 | CLP1B | 1-2 | Clamp input CLP1B connects to VDD, enabling the always-on active clamp feature (MAX4940 only). |
+| JU5 | CLP1B | Open* | CLP1B is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source) |
+| JU6 | VNN1, VNN2 | 1-2* | VNN1 and VNN2 are connected together (required when U1 = MAX4940) |
+| JU7 | VPP1, VPP2 | 1-2* | VPP1 and VPP2 are connected together (required when U1 = MAX4940) |
+| JU8 | OUT1A, OUT2A | Open* | OUT1A and OUT2A are independent (required when U1 = MAX4940) |
+| JU9 | OUT1B, OUT2B | Open* | OUT1B and OUT2B are independent (required when U1 = MAX4940) |
+| JU10 | Load-1A | 1-2* | Dummy load ROUT1/COUT1 connects to OUT1A |
+| JU10 | Load-1A | Open | Dummy load ROUT1/COUT1 is disconnected |
+| JU11 | Load-2A | 1-2* | Dummy load ROUT2/COUT2 connects to OUT2A |
+| JU11 | Load-2A | Open | Dummy load ROUT2/COUT2 is disconnected |
+| JU12 | Load-2B | 1-2* | Dummy load ROUT3/COUT3 connects to OUT2B |
+| JU12 | Load-2B | Open | Dummy load ROUT3/COUT3 is disconnected |
+| JU13 | Load-1B | 1-2* | Dummy load ROUT4/COUT4 connects to OUT1B |
+| JU13 | Load-1B | Open | Dummy load ROUT4/COUT4 is disconnected |
 
 * Default position.
 
@@ -242,26 +242,26 @@ Every 50 F s the MAX4940 Master Board self-triggers the selected waveform. The w
 
 Table 2. MAX4940A Jumper Descriptions (JU1-JU13)
 
-| JUMPER   | SIGNAL       | SHUNT POSITION   | DESCRIPTION                                                                                                               |
-|----------|--------------|------------------|---------------------------------------------------------------------------------------------------------------------------|
-| JU1      | EN           | 1-2*             | Enable input EN connects to VDD, enabling the high-voltage outputs for normal operation                                   |
-| JU1      | EN           | Open             | Enable input EN is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source) |
-| JU2      | CLP1A        | Open*            | CLP1A is not connected to VDD (required when U1 = MAX4940A)                                                               |
-| JU3      | CLP2A        | Open*            | CLP2A is not connected to VDD (required when U1 = MAX4940A)                                                               |
-| JU4      | CLP2B        | Open*            | CLP2B is not connected to VDD (required when U1 = MAX4940A)                                                               |
-| JU5      | CLP1B        | Open*            | CLP1B is not connected to VDD (required when U1 = MAX4940A)                                                               |
-| JU6      | VNN1, VNN2   | Open             | VNN1 and VNN2 are independent (required when U1 = MAX4940A)                                                               |
-| JU7      | VPP1, VPP2   | Open             | VPP1 and VPP2 are independent (required when U1 = MAX4940A)                                                               |
-| JU8      | OUT1A, OUT2A | 1-2              | OUT1A and OUT2A are connected together (required when U1 = MAX4940A)                                                      |
-| JU9      | OUT1B, OUT2B | 1-2              | OUT1B and OUT2B are connected together (required when U1 = MAX4940A)                                                      |
-| JU10     | Load-1A      | 1-2*             | Dummy load ROUT1/COUT1 connects to OUT1A                                                                                  |
-| JU10     | Load-1A      | Open             | Dummy load ROUT1/COUT1 is disconnected                                                                                    |
-| JU11     | Load-2A      | 1-2*             | Dummy load ROUT2/COUT2 and in connects to OUT2A                                                                           |
-| JU11     | Load-2A      | Open             | Dummy load ROUT2/COUT2 is disconnected                                                                                    |
-| JU12     | Load-2B      | 1-2*             | Dummy load ROUT3/COUT3 connects to OUT2B                                                                                  |
-| JU12     | Load-2B      | Open             | Dummy load ROUT3/COUT3 is disconnected                                                                                    |
-| JU13     | Load-1B      | 1-2*             | Dummy load ROUT4/COUT4 connects to OUT1B                                                                                  |
-| JU13     | Load-1B      | Open             | Dummy load ROUT4/COUT4 is disconnected                                                                                    |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | EN | 1-2* | Enable input EN connects to VDD, enabling the high-voltage outputs for normal operation |
+| JU1 | EN | Open | Enable input EN is not connected to VDD (required when driven with MAX4940 Master Board, or other external signal source) |
+| JU2 | CLP1A | Open* | CLP1A is not connected to VDD (required when U1 = MAX4940A) |
+| JU3 | CLP2A | Open* | CLP2A is not connected to VDD (required when U1 = MAX4940A) |
+| JU4 | CLP2B | Open* | CLP2B is not connected to VDD (required when U1 = MAX4940A) |
+| JU5 | CLP1B | Open* | CLP1B is not connected to VDD (required when U1 = MAX4940A) |
+| JU6 | VNN1, VNN2 | Open | VNN1 and VNN2 are independent (required when U1 = MAX4940A) |
+| JU7 | VPP1, VPP2 | Open | VPP1 and VPP2 are independent (required when U1 = MAX4940A) |
+| JU8 | OUT1A, OUT2A | 1-2 | OUT1A and OUT2A are connected together (required when U1 = MAX4940A) |
+| JU9 | OUT1B, OUT2B | 1-2 | OUT1B and OUT2B are connected together (required when U1 = MAX4940A) |
+| JU10 | Load-1A | 1-2* | Dummy load ROUT1/COUT1 connects to OUT1A |
+| JU10 | Load-1A | Open | Dummy load ROUT1/COUT1 is disconnected |
+| JU11 | Load-2A | 1-2* | Dummy load ROUT2/COUT2 and in connects to OUT2A |
+| JU11 | Load-2A | Open | Dummy load ROUT2/COUT2 is disconnected |
+| JU12 | Load-2B | 1-2* | Dummy load ROUT3/COUT3 connects to OUT2B |
+| JU12 | Load-2B | Open | Dummy load ROUT3/COUT3 is disconnected |
+| JU13 | Load-1B | 1-2* | Dummy load ROUT4/COUT4 connects to OUT1B |
+| JU13 | Load-1B | Open | Dummy load ROUT4/COUT4 is disconnected |
 
 <!-- image -->
 
@@ -271,71 +271,71 @@ Table 2. MAX4940A Jumper Descriptions (JU1-JU13)
 
 Table 3. MAX4940 Master Board Control Table
 
-| SIGNAL               | SWITCH   | LED   | STATE           | MEANING                   |
-|----------------------|----------|-------|-----------------|---------------------------|
-| Run/Stop             | SW1      | LED1  | Blinking        | Run mode                  |
-| Run/Stop             | SW1      | LED1  | On              | Stop mode                 |
-| Waveform             | SW2      | LED2  | On              | Waveform A (see Figure 4) |
-| Waveform             | SW2      | LED3  | On              | Waveform B (see Figure 5) |
-| Waveform             | SW2      | LED4  | On              | Waveform C (see Figure 6) |
-| Waveform             | SW2      | LED5  | On              | Waveform D (see Figure 7) |
-| Waveform             | SW2      | LED6  | On              | Waveform E (see Figure 8) |
-| Waveform             | SW2      | LED7  | On              | Reserved                  |
-| Burst clock timebase | SW3      | LED8  | On              | 0.5MHz                    |
-| Burst clock timebase | SW3      | LED9  | On              | 1MHz                      |
-| Burst clock timebase | SW3      | LED10 | On              | 2.53MHz                   |
-| Burst clock timebase | SW3      | LED11 | On              | 5.5MHz                    |
-| Burst clock timebase | SW3      | LED12 | On              | 8.25MHz                   |
-| Burst clock timebase | SW3      | LED13 | On              | 11MHz                     |
-| Burst clock timebase | SW3      | LED14 | On              | 15MHz                     |
-| Burst clock timebase | SW3      | LED15 | On              | 33MHz                     |
-| Pulse repeat         | SW4      | LED16 | Flashes 1 time  | 1 pulse every 50 F s      |
-| Pulse repeat         | SW4      | LED16 | Flashes 2 times | 2 pulses every 50 F s     |
-| Pulse repeat         | SW4      | LED16 | Flashes 3 times | 3 pulses every 50 F s     |
-| Pulse repeat         | SW4      | LED16 | Flashes 4 times | 4 pulses every 50 F s     |
+| SIGNAL | SWITCH | LED | STATE | MEANING |
+| - | - | - | - | - |
+| Run/Stop | SW1 | LED1 | Blinking | Run mode |
+| Run/Stop | SW1 | LED1 | On | Stop mode |
+| Waveform | SW2 | LED2 | On | Waveform A (see Figure 4) |
+| Waveform | SW2 | LED3 | On | Waveform B (see Figure 5) |
+| Waveform | SW2 | LED4 | On | Waveform C (see Figure 6) |
+| Waveform | SW2 | LED5 | On | Waveform D (see Figure 7) |
+| Waveform | SW2 | LED6 | On | Waveform E (see Figure 8) |
+| Waveform | SW2 | LED7 | On | Reserved |
+| Burst clock timebase | SW3 | LED8 | On | 0.5MHz |
+| Burst clock timebase | SW3 | LED9 | On | 1MHz |
+| Burst clock timebase | SW3 | LED10 | On | 2.53MHz |
+| Burst clock timebase | SW3 | LED11 | On | 5.5MHz |
+| Burst clock timebase | SW3 | LED12 | On | 8.25MHz |
+| Burst clock timebase | SW3 | LED13 | On | 11MHz |
+| Burst clock timebase | SW3 | LED14 | On | 15MHz |
+| Burst clock timebase | SW3 | LED15 | On | 33MHz |
+| Pulse repeat | SW4 | LED16 | Flashes 1 time | 1 pulse every 50 F s |
+| Pulse repeat | SW4 | LED16 | Flashes 2 times | 2 pulses every 50 F s |
+| Pulse repeat | SW4 | LED16 | Flashes 3 times | 3 pulses every 50 F s |
+| Pulse repeat | SW4 | LED16 | Flashes 4 times | 4 pulses every 50 F s |
 
 Table 4. SW1 Run/Stop Functions
 
-| FUNCTION   | INDICATOR     |
-|------------|---------------|
-| Run mode   | LED1 blinking |
-| Stop mode  | LED1 on       |
+| FUNCTION | INDICATOR |
+| - | - |
+| Run mode | LED1 blinking |
+| Stop mode | LED1 on |
 
 Note: Each time SW1 is pressed and released, the next func- tion is selected.
 
 Table 5. SW2 Waveform Functions
 
-| FUNCTION   | INDICATOR   | REMARKS                                        |
-|------------|-------------|------------------------------------------------|
-| Waveform A | LED2        | NRZ pulses with EN, INP first (see Figure 4)   |
-| Waveform B | LED3        | NRZ pulses with EN, INN first (see Figure 5)   |
-| Waveform C | LED4        | RZ pulses with clamp, INP first (see Figure 6) |
-| Waveform D | LED5        | RZ pulses with clamp, INN first (see Figure 7) |
-| Waveform E | LED6        | CW pulses (see Figure 8)                       |
-| Reserved   | LED7        | Reserved                                       |
+| FUNCTION | INDICATOR | REMARKS |
+| - | - | - |
+| Waveform A | LED2 | NRZ pulses with EN, INP first (see Figure 4) |
+| Waveform B | LED3 | NRZ pulses with EN, INN first (see Figure 5) |
+| Waveform C | LED4 | RZ pulses with clamp, INP first (see Figure 6) |
+| Waveform D | LED5 | RZ pulses with clamp, INN first (see Figure 7) |
+| Waveform E | LED6 | CW pulses (see Figure 8) |
+| Reserved | LED7 | Reserved |
 
 Note: Each time SW2 is pressed and released, the next func- tion is selected.
 
 Table 6. SW3 Burst Clock Functions
 
-|   FUNCTION (MHz) | INDICATOR   |
-|------------------|-------------|
-|              0.5 | LED8        |
-|                1 | LED9        |
-|             2.53 | LED10       |
-|              5.5 | LED11       |
-|             8.25 | LED12       |
-|               11 | LED13       |
-|               15 | LED14       |
-|               33 | LED15       |
+| FUNCTION (MHz) | INDICATOR |
+| - | - |
+| 0.5 | LED8 |
+| 1 | LED9 |
+| 2.53 | LED10 |
+| 5.5 | LED11 |
+| 8.25 | LED12 |
+| 11 | LED13 |
+| 15 | LED14 |
+| 33 | LED15 |
 
 Note: Each time SW3 is pressed and released, the next func- tion is selected.
 
 ## Table 7. SW4 Functions
 
-| FUNCTION              | INDICATOR             |
-|-----------------------|-----------------------|
-| 1 pulse every 50 F s  | LED16 flashes 1 time  |
+| FUNCTION | INDICATOR |
+| - | - |
+| 1 pulse every 50 F s | LED16 flashes 1 time |
 | 2 pulses every 50 F s | LED16 flashes 2 times |
 | 3 pulses every 50 F s | LED16 flashes 3 times |
 | 4 pulses every 50 F s | LED16 flashes 4 times |

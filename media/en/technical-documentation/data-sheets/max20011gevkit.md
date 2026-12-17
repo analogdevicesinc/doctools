@@ -93,31 +93,31 @@ For  I 2 C  communication  specifics,  please  refer  to  the MAX20011G data she
 
 ## MAX20011G EV Kit Jumpers, Test Points, and Connectors
 
-| JUMPER   | SIGNAL        | DEFAULT POSITION   | FUNCTION                                                         |
-|----------|---------------|--------------------|------------------------------------------------------------------|
-| J1       | NA            | NA                 | I 2 C communication connections                                  |
-| J2       | EN            | NA                 | Test point for monitoring the device enable (EN) signal          |
-| J3       | SYNC          | NA                 | Test point for monitoring the device sync (SYNC) signal          |
-| J4       | SYNC          | NA                 | Connection point for apply an external synchronization signal    |
-| J5       | EN            | OFF                | Jumper for activating the device enable (EN) signal              |
-| J8       | RESETB        | NA                 | Test point for monitoring the device power-good ( RESET ) signal |
-| J10      | RS+           | NA                 | Test point for measuring output voltage at the sense point       |
-| J12      | VOUT          | NA                 | Test point for output voltage                                    |
-| J13      | GND           | NA                 | Ground test point (see MAX20011G EV Kit Schematic )              |
-| J22      | GND           | NA                 | Ground test point (see MAX20011G EV Kit Schematic )              |
-| GND      | GND           | NA                 | Ground test point (see MAX20011G EV Kit Schematic )              |
-| J26      | LX            | NA                 | Test point to measure LX signal                                  |
-| J27      | bode+         | NA                 | Test point for loop measurement                                  |
-| J28      | bode-         | NA                 | Test point for loop measurement                                  |
-| J29      | GND           | NA                 | Ground test point                                                |
-| J30      | Plugin socket | NA                 | Connection for load transient board (MAXLDBD)                    |
-| J31      | GND           | NA                 | Ground test point                                                |
-| J32      | PV            | NA                 | Test point for input voltage during efficiency measurement       |
+| JUMPER | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| J1 | NA | NA | I 2 C communication connections |
+| J2 | EN | NA | Test point for monitoring the device enable (EN) signal |
+| J3 | SYNC | NA | Test point for monitoring the device sync (SYNC) signal |
+| J4 | SYNC | NA | Connection point for apply an external synchronization signal |
+| J5 | EN | OFF | Jumper for activating the device enable (EN) signal |
+| J8 | RESETB | NA | Test point for monitoring the device power-good ( RESET ) signal |
+| J10 | RS+ | NA | Test point for measuring output voltage at the sense point |
+| J12 | VOUT | NA | Test point for output voltage |
+| J13 | GND | NA | Ground test point (see MAX20011G EV Kit Schematic ) |
+| J22 | GND | NA | Ground test point (see MAX20011G EV Kit Schematic ) |
+| GND | GND | NA | Ground test point (see MAX20011G EV Kit Schematic ) |
+| J26 | LX | NA | Test point to measure LX signal |
+| J27 | bode+ | NA | Test point for loop measurement |
+| J28 | bode- | NA | Test point for loop measurement |
+| J29 | GND | NA | Ground test point |
+| J30 | Plugin socket | NA | Connection for load transient board (MAXLDBD) |
+| J31 | GND | NA | Ground test point |
+| J32 | PV | NA | Test point for input voltage during efficiency measurement |
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20011GEVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -128,33 +128,33 @@ Evaluates: MAX20011G
 
 ## MAX20011G EV Kit Bill of Materials
 
-| REFERENCE                                         | VALUE                                  | DESCRIPTION                                                                                                                  | MANUFACTURER                    | MFG PART #              |
-|---------------------------------------------------|----------------------------------------|------------------------------------------------------------------------------------------------------------------------------|---------------------------------|-------------------------|
-| C1, C3, C15, C16                                  | 10UF                                   | CAP; SMT (0805); 10UF; 20%; 10V; X7S; CERAMIC                                                                                | TDK                             | CGA4J3X7S1A106M125AB    |
-| C2, C4                                            | 1UF                                    | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                     | TDK                             | CGA3E1X7R1E105K         |
-| C5                                                | 2.2UF                                  | CAP; SMT (0603); 2.2UF; 10%; 10V; X7S; CERAMIC                                                                               | TDK                             | CGA3E3X7S1A225K080AE    |
-| C6                                                | 0.1UF                                  | CAPACITOR, 0603, CERAMIC, 0.1UF, 25V, X7R                                                                                    | TDK                             | C1608X7R1E104K080AA     |
-| C7-C14, C22-C25                                   | 47UF                                   | CAP; SMT (1206); 47UF; 20%; 4V; X7T; CERAMIC                                                                                 | TDK                             | CGA5L1X7T0G476M160AC    |
-| C17                                               | 470UF                                  | CAPACITOR, 7343, TANTALUM POLYMER, 470UF, 6.3V                                                                               | KEMET                           | T530X477M006ATE004      |
-| C18-C21                                           | 47UF                                   | 47µF ±20% 10V Ceramic Capacitor X7S 1210                                                                                     | TDK                             | CGA6P1X7S1A476M         |
-| C26                                               | 1UF                                    | CAP; SMT (0402); 1UF; 10%; 6.3V; X7R; CERAMIC                                                                                | MURATA                          | GRT155R70J105KE01       |
-| GND, J2, J3, J8, J12, J13, J22, J26-J29, J31, J32 | N/A                                    | TEST POINT; SMT; PIN LENGTH=0.185IN; PIN WIDTH=0.135IN; PIN HEIGHT=0.09IN; SILVER; PHOSPHOR BRONZE WITH SILVER PLATE CONTACT | KEYSTONE                        | USE FOR COLD TEST: 5016 |
-| J1                                                | PPTC102LJBN-RC                         | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS                                                       | SULLINS ELECTRONICS CORP        | PPTC102LJBN-RC          |
-| J4, J5                                            | TSW-103-23-G-S                         | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC                                                  | SAMTEC                          | TSW-103-23-G-S          |
-| J10                                               | TSW-101-07-L-D                         | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS                                                       | SAMTEC                          | TSW-101-07-L-D          |
-| L1                                                | 80NH                                   | EVKIT-PART - INDUCTOR; SMT; 80NH; 20%; 20A                                                                                   | TDK                             | CLT3225C80NMI3          |
-| MH1-MH4                                           |                                        | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                               | KEYSTONE                        | 9032                    |
-| R1, R2                                            | 1K                                     | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                            | PANASONIC                       | ERJ-3EKF1001            |
-| R3                                                |                                        | 2.2 RES; SMT (0603); 2.2; 1%; +/-100PPM/DEGC; 0.1000W                                                                        | PANASONIC                       | ERJ-3RQF2R2             |
-| R4, R5                                            | 10K                                    | RESISTOR; 0603; 10K; 1%, 100PPM, 0.10W, THICK FILM                                                                           | PANASONIC                       | ERJ-3EKF1002            |
-| R6                                                |                                        | 10 RESISTOR; 0402; 10 OHM, 1%; 100PPM; 0.063W, THICK FILM                                                                    | VISHAY DALE                     | CRCW040210R0FK          |
-| R7                                                |                                        | 0 RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                                                | PANASONIC                       | ERJ-2GE0R00             |
-| R8                                                |                                        | 1 RES; SMT (0603); 1; 1%; +/-100PPM/DEGC; 0.1000W                                                                            | VISHAY                          | CRCW06031R00FN          |
-| SU1, SU2                                          |                                        | JUMPER                                                                                                                       | KYCON;SULLINS ELECTRONICS CORP. | SX1100-B;STC02SYAN      |
-| TP1, TP2                                          | 575-8                                  | RECEPTACLE; JACK; BANANA; 0.203IN [5.2MM] DIA X 0.350IN [8.9MM] L; 0.203D/0.350L; NICKEL PLATED BRASS                        | KEYSTONE                        | 575-8                   |
-| TP3, TP4                                          | 108-0740-001                           | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                     | EMERSON NETWORK POWER           | 108-0740-001            |
-| U1                                                | MAX20011G                              | IC; AUTOMOTIVE SINGLE 16A STEPDOWN CONVERTER FAMILY                                                                          | MAXIM INTEGRATED                | MAX20011GAFOA/VY+       |
-| J30                                               | HSEC8-110-01-S-DV-A CONNECTOR; FEMALE; | HSEC8-110-01-S-DV-A CONNECTOR; FEMALE;                                                                                       | SAMTEC                          | HSEC8-110-01-S-DV-A     |
+| REFERENCE | VALUE | DESCRIPTION | MANUFACTURER | MFG PART # |
+| - | - | - | - | - |
+| C1, C3, C15, C16 | 10UF | CAP; SMT (0805); 10UF; 20%; 10V; X7S; CERAMIC | TDK | CGA4J3X7S1A106M125AB |
+| C2, C4 | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK | CGA3E1X7R1E105K |
+| C5 | 2.2UF | CAP; SMT (0603); 2.2UF; 10%; 10V; X7S; CERAMIC | TDK | CGA3E3X7S1A225K080AE |
+| C6 | 0.1UF | CAPACITOR, 0603, CERAMIC, 0.1UF, 25V, X7R | TDK | C1608X7R1E104K080AA |
+| C7-C14, C22-C25 | 47UF | CAP; SMT (1206); 47UF; 20%; 4V; X7T; CERAMIC | TDK | CGA5L1X7T0G476M160AC |
+| C17 | 470UF | CAPACITOR, 7343, TANTALUM POLYMER, 470UF, 6.3V | KEMET | T530X477M006ATE004 |
+| C18-C21 | 47UF | 47µF ±20% 10V Ceramic Capacitor X7S 1210 | TDK | CGA6P1X7S1A476M |
+| C26 | 1UF | CAP; SMT (0402); 1UF; 10%; 6.3V; X7R; CERAMIC | MURATA | GRT155R70J105KE01 |
+| GND, J2, J3, J8, J12, J13, J22, J26-J29, J31, J32 | N/A | TEST POINT; SMT; PIN LENGTH=0.185IN; PIN WIDTH=0.135IN; PIN HEIGHT=0.09IN; SILVER; PHOSPHOR BRONZE WITH SILVER PLATE CONTACT | KEYSTONE | USE FOR COLD TEST: 5016 |
+| J1 | PPTC102LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS | SULLINS ELECTRONICS CORP | PPTC102LJBN-RC |
+| J4, J5 | TSW-103-23-G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC | SAMTEC | TSW-103-23-G-S |
+| J10 | TSW-101-07-L-D | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS | SAMTEC | TSW-101-07-L-D |
+| L1 | 80NH | EVKIT-PART - INDUCTOR; SMT; 80NH; 20%; 20A | TDK | CLT3225C80NMI3 |
+| MH1-MH4 |  | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON | KEYSTONE | 9032 |
+| R1, R2 | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM | PANASONIC | ERJ-3EKF1001 |
+| R3 |  | 2.2 RES; SMT (0603); 2.2; 1%; +/-100PPM/DEGC; 0.1000W | PANASONIC | ERJ-3RQF2R2 |
+| R4, R5 | 10K | RESISTOR; 0603; 10K; 1%, 100PPM, 0.10W, THICK FILM | PANASONIC | ERJ-3EKF1002 |
+| R6 |  | 10 RESISTOR; 0402; 10 OHM, 1%; 100PPM; 0.063W, THICK FILM | VISHAY DALE | CRCW040210R0FK |
+| R7 |  | 0 RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W | PANASONIC | ERJ-2GE0R00 |
+| R8 |  | 1 RES; SMT (0603); 1; 1%; +/-100PPM/DEGC; 0.1000W | VISHAY | CRCW06031R00FN |
+| SU1, SU2 |  | JUMPER | KYCON;SULLINS ELECTRONICS CORP. | SX1100-B;STC02SYAN |
+| TP1, TP2 | 575-8 | RECEPTACLE; JACK; BANANA; 0.203IN [5.2MM] DIA X 0.350IN [8.9MM] L; 0.203D/0.350L; NICKEL PLATED BRASS | KEYSTONE | 575-8 |
+| TP3, TP4 | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN | EMERSON NETWORK POWER | 108-0740-001 |
+| U1 | MAX20011G | IC; AUTOMOTIVE SINGLE 16A STEPDOWN CONVERTER FAMILY | MAXIM INTEGRATED | MAX20011GAFOA/VY+ |
+| J30 | HSEC8-110-01-S-DV-A CONNECTOR; FEMALE; | HSEC8-110-01-S-DV-A CONNECTOR; FEMALE; | SAMTEC | HSEC8-110-01-S-DV-A |
 
 Evaluates: MAX20011G
 
@@ -234,9 +234,9 @@ MAX20011G EV Kit PCB Layout-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/21 | Initial release | - |
 
 <!-- image -->
 

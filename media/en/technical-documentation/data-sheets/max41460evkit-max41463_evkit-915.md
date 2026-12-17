@@ -85,19 +85,19 @@ See Appendix I - Detailed Software, Firmware, and Driver Installation  Procedure
 
 ## Table 1. ISM Radios GUI Installed Files
 
-| FILE NAME                 | DESCRIPTION                                         |
-|---------------------------|-----------------------------------------------------|
-| ISMRadiosGUI.exe          | Application GUI                                     |
-| MaximStyle.dll            | Supporting DLL file for software operation          |
-| MAX4146X_Registers.xml**  | Register definition file for MAX4146x               |
-| MAX4147X_Registers.xml**  | Register definition file for MAX4147x               |
-| MAX1471_Registers.xml**   | Register definition file for MAX1471                |
-| MAX7032_Registers.xml**   | Register definition file for MAX7032                |
-| MAX4147X_QuickStart.xml** | Quick start configuration file for MAX4147x         |
-| MAX1471_QuickStart.xml    | QuickstartconfigurationfileforMAX1471               |
-| MAX7032_RXQuickStart.xml  | Quick start configuration file for MAX7032 receive  |
-| MAX7032_TXQuickStart.xml  | Quick start configuration file for MAX7032 transmit |
-| Firmware                  | Folder for current FWat time of GUI download        |
+| FILE NAME | DESCRIPTION |
+| - | - |
+| ISMRadiosGUI.exe | Application GUI |
+| MaximStyle.dll | Supporting DLL file for software operation |
+| MAX4146X_Registers.xml** | Register definition file for MAX4146x |
+| MAX4147X_Registers.xml** | Register definition file for MAX4147x |
+| MAX1471_Registers.xml** | Register definition file for MAX1471 |
+| MAX7032_Registers.xml** | Register definition file for MAX7032 |
+| MAX4147X_QuickStart.xml** | Quick start configuration file for MAX4147x |
+| MAX1471_QuickStart.xml | QuickstartconfigurationfileforMAX1471 |
+| MAX7032_RXQuickStart.xml | Quick start configuration file for MAX7032 receive |
+| MAX7032_TXQuickStart.xml | Quick start configuration file for MAX7032 transmit |
+| Firmware | Folder for current FWat time of GUI download |
 
 Arm and Cortex are registered trademarks of Arm Limited.
 
@@ -113,19 +113,19 @@ No changes are needed for the FTHR board when first receiving  a  MAX4146x  EV  
 
 ## Table 2. MAX4146x EV Kit Jumper Settings
 
-| JUMPERS   | POSITION        | EV KIT FUNCTION                                 | EV KIT FUNCTION                                 |
-|-----------|-----------------|-------------------------------------------------|-------------------------------------------------|
-| JU1       | 1 to 2*         | Power from L3OUT (FTHR board)                   | Power from L3OUT (FTHR board)                   |
-| JU1       | 2 to 3          | Power from Pmod interface ( VDD , pin 6 of JU4) | Power from Pmod interface ( VDD , pin 6 of JU4) |
-| JU2       | 1 to 2          | SEL1 to VDD                                     | SEL1 - See Table 3a for preset modes            |
-| JU2       | 2 to 3 †        | SEL1 to GND                                     | SEL1 - See Table 3a for preset modes            |
-| JU2       | Not Installed ‡ | SEL1 open                                       | SEL1 - See Table 3a for preset modes            |
-| JU3       | 1 to 2          | SEL0 to VDD                                     | SEL0 - See Table 3a for present modes           |
-| JU3       | 2 to 3 †        | SEL0 to GND                                     | SEL0 - See Table 3a for present modes           |
-| JU3       | Not Installed ‡ | SEL0 open                                       | SEL0 - See Table 3a for present modes           |
-| JU5       | 1 to 2 †        | I 2 C pullup resistor R14 connected to VDD      | I 2 C pullup resistor R14 connected to VDD      |
-| JU5       | 3 to 4 †        | I 2 C pullup resistor R15 connected to VDD      | I 2 C pullup resistor R15 connected to VDD      |
-| JU5       | Not Installed*  | Pullup resistors disconnected                   | Pullup resistors disconnected                   |
+| JUMPERS | POSITION | EV KIT FUNCTION | EV KIT FUNCTION |
+| - | - | - | - |
+| JU1 | 1 to 2* | Power from L3OUT (FTHR board) | Power from L3OUT (FTHR board) |
+| JU1 | 2 to 3 | Power from Pmod interface ( VDD , pin 6 of JU4) | Power from Pmod interface ( VDD , pin 6 of JU4) |
+| JU2 | 1 to 2 | SEL1 to VDD | SEL1 - See Table 3a for preset modes |
+| JU2 | 2 to 3 † | SEL1 to GND | SEL1 - See Table 3a for preset modes |
+| JU2 | Not Installed ‡ | SEL1 open | SEL1 - See Table 3a for preset modes |
+| JU3 | 1 to 2 | SEL0 to VDD | SEL0 - See Table 3a for present modes |
+| JU3 | 2 to 3 † | SEL0 to GND | SEL0 - See Table 3a for present modes |
+| JU3 | Not Installed ‡ | SEL0 open | SEL0 - See Table 3a for present modes |
+| JU5 | 1 to 2 † | I 2 C pullup resistor R14 connected to VDD | I 2 C pullup resistor R14 connected to VDD |
+| JU5 | 3 to 4 † | I 2 C pullup resistor R15 connected to VDD | I 2 C pullup resistor R15 connected to VDD |
+| JU5 | Not Installed* | Pullup resistors disconnected | Pullup resistors disconnected |
 
 Three  operation  options  are  supported  with  the  EV  Kit. They are:
 
@@ -242,31 +242,31 @@ Set  up  and  connect  the  MAX41461-MAX41464  EV  kit hardware to the FTHR boar
 
 ## Table 3a. MAX41461 EV Kit Preset States, ASK Modulation
 
-| SEL1 (JU2)   | SEL0 (JU3)   | MODE/CENTER FREQUENCY (MHz)   |
-|--------------|--------------|-------------------------------|
-| GND          | GND          | I 2 C Interface               |
-| GND          | Open         | 315.0*                        |
-| GND          | VDD          | 318.0                         |
-| Open         | GND          | 319.51                        |
-| Open         | Open         | 345.0                         |
-| Open         | VDD          | 908.0                         |
-| VDD          | GND          | 915.0                         |
-| VDD          | Open         | 433.92                        |
-| VDD          | VDD          | 433.42                        |
+| SEL1 (JU2) | SEL0 (JU3) | MODE/CENTER FREQUENCY (MHz) |
+| - | - | - |
+| GND | GND | I 2 C Interface |
+| GND | Open | 315.0* |
+| GND | VDD | 318.0 |
+| Open | GND | 319.51 |
+| Open | Open | 345.0 |
+| Open | VDD | 908.0 |
+| VDD | GND | 915.0 |
+| VDD | Open | 433.92 |
+| VDD | VDD | 433.42 |
 
 ## Table 3b. MAX41462 EV Kit Preset States, ASK Modulation
 
-| SEL1 (JU2)   | SEL0 (JU3)   | MODE/CENTER FREQUENCY (MHz)   |
-|--------------|--------------|-------------------------------|
-| GND          | GND          | I 2 C Interface               |
-| GND          | Open         | 315.0                         |
-| GND          | VDD          | 433.92*                       |
-| Open         | GND          | 433.0                         |
-| Open         | Open         | 434.0                         |
-| Open         | VDD          | 868.3                         |
-| VDD          | GND          | 868.0                         |
-| VDD          | Open         | 868.5                         |
-| VDD          | VDD          | 868.35                        |
+| SEL1 (JU2) | SEL0 (JU3) | MODE/CENTER FREQUENCY (MHz) |
+| - | - | - |
+| GND | GND | I 2 C Interface |
+| GND | Open | 315.0 |
+| GND | VDD | 433.92* |
+| Open | GND | 433.0 |
+| Open | Open | 434.0 |
+| Open | VDD | 868.3 |
+| VDD | GND | 868.0 |
+| VDD | Open | 868.5 |
+| VDD | VDD | 868.35 |
 
 3. Connect  the  RF\_OUT  to  a  spectrum  analyzer using a low-loss SMA cable and configure the equipment. This EV kit is not intended for radiated testing.
 - a. Set the 'Center Frequency' to the same value as with the jumpers in step 1.
@@ -279,42 +279,42 @@ Set  up  and  connect  the  MAX41461-MAX41464  EV  kit hardware to the FTHR boar
 
 ## Table 3c. MAX41463 EV Kit Preset States, FSK Modulation
 
-| SEL1 (JU2)   | SEL0 (JU3)   | MODE/CENTER FREQUENCY (MHz)   |
-|--------------|--------------|-------------------------------|
-| GND          | GND          | I 2 C Interface               |
-| GND          | Open         | 315.0                         |
-| GND          | VDD          | 916.0                         |
-| Open         | GND          | 908.42                        |
-| Open         | Open         | 908.8                         |
-| Open         | VDD          | 908.0                         |
-| VDD          | GND          | 915.0*                        |
-| VDD          | Open         | 433.92                        |
-| VDD          | VDD          | 433.42                        |
+| SEL1 (JU2) | SEL0 (JU3) | MODE/CENTER FREQUENCY (MHz) |
+| - | - | - |
+| GND | GND | I 2 C Interface |
+| GND | Open | 315.0 |
+| GND | VDD | 916.0 |
+| Open | GND | 908.42 |
+| Open | Open | 908.8 |
+| Open | VDD | 908.0 |
+| VDD | GND | 915.0* |
+| VDD | Open | 433.92 |
+| VDD | VDD | 433.42 |
 
 ## Table 3d. MAX41464 EV Kit Preset States, FSK Modulation
 
-| SEL1 (JU2)   | SEL0 (JU3)   | MODE/CENTER FREQUENCY (MHz)   |
-|--------------|--------------|-------------------------------|
-| GND          | GND          | I 2 C Interface               |
-| GND          | Open         | 315.0                         |
-| GND          | VDD          | 433.92*                       |
-| Open         | GND          | 868.42                        |
-| Open         | Open         | 868.95                        |
-| Open         | VDD          | 868.30*                       |
-| VDD          | GND          | 869.85                        |
-| VDD          | Open         | 868.5                         |
-| VDD          | VDD          | 868.35                        |
+| SEL1 (JU2) | SEL0 (JU3) | MODE/CENTER FREQUENCY (MHz) |
+| - | - | - |
+| GND | GND | I 2 C Interface |
+| GND | Open | 315.0 |
+| GND | VDD | 433.92* |
+| Open | GND | 868.42 |
+| Open | Open | 868.95 |
+| Open | VDD | 868.30* |
+| VDD | GND | 869.85 |
+| VDD | Open | 868.5 |
+| VDD | VDD | 868.35 |
 
 │
 
 ## Table 4. MAX4146x EV Kit Test Points
 
-| NAME       | COLOR   | EV KIT FUNCTION                               |
-|------------|---------|-----------------------------------------------|
-| VDD        | Red     | 1.8V to 3.6V power supply pin                 |
-| GND        | Black   | Ground                                        |
-| DATAIN/SDI | Yellow  | Tx data or SDI (MAX41460 only) interface      |
-| CLKOUT/SDO | Green   | Clock output or SDO (MAX41460 only) interface |
+| NAME | COLOR | EV KIT FUNCTION |
+| - | - | - |
+| VDD | Red | 1.8V to 3.6V power supply pin |
+| GND | Black | Ground |
+| DATAIN/SDI | Yellow | Tx data or SDI (MAX41460 only) interface |
+| CLKOUT/SDO | Green | Clock output or SDO (MAX41460 only) interface |
 
 ## Detailed Description
 
@@ -484,13 +484,13 @@ Using  the  following  equation  and  the  default  crystal frequency, the BCLK\
 
 ## Table 5. Baud Rate Programming
 
-|   BCLK_POSTDIV | MIN BAUD (BCLK_PREDIV = 255)   | MAX BAUD (BCLK_PREDIV = 3)   | BCLK_PREDIV RESOLUTION   |
-|----------------|--------------------------------|------------------------------|--------------------------|
-|              1 | 3125Hz                         | 200kHz                       | ~12Hz to 40kHz           |
-|              2 | 1562.5Hz                       | 100kHz                       | ~6Hz to 20kHz            |
-|              3 | ~781.3Hz                       | 50kHz                        | ~3Hz to 10kHz            |
-|              4 | ~390.6Hz                       | 25kHz                        | ~1.5Hz to 5kHz           |
-|              5 | ~195.3Hz                       | 12.5kHz                      | ~0.8Hz to 2.5kHz         |
+| BCLK_POSTDIV | MIN BAUD (BCLK_PREDIV = 255) | MAX BAUD (BCLK_PREDIV = 3) | BCLK_PREDIV RESOLUTION |
+| - | - | - | - |
+| 1 | 3125Hz | 200kHz | ~12Hz to 40kHz |
+| 2 | 1562.5Hz | 100kHz | ~6Hz to 20kHz |
+| 3 | ~781.3Hz | 50kHz | ~3Hz to 10kHz |
+| 4 | ~390.6Hz | 25kHz | ~1.5Hz to 5kHz |
+| 5 | ~195.3Hz | 12.5kHz | ~0.8Hz to 2.5kHz |
 
 │
 
@@ -586,24 +586,24 @@ Selecting  Help  &gt;  About  from  the  toolbar  displays  the splash screen. T
 
 ## Table 6. VCO Divider Settings
 
-| VCO              | LO MODE SETTING   | FREQUENCYRANGE (MHz)   | LODIV[1:0] SETTING   |
-|------------------|-------------------|------------------------|----------------------|
-| Ring Oscillator* | 0b                | 286 to 960             | 00b                  |
-| LC VCO           | 1b                | 286 to 320             | 11b                  |
-| LC VCO           | 1b                | 425 to 480             | 10b                  |
-| LC VCO           | 1b                | 860 to 960             | 01b                  |
+| VCO | LO MODE SETTING | FREQUENCYRANGE (MHz) | LODIV[1:0] SETTING |
+| - | - | - | - |
+| Ring Oscillator* | 0b | 286 to 960 | 00b |
+| LC VCO | 1b | 286 to 320 | 11b |
+| LC VCO | 1b | 425 to 480 | 10b |
+| LC VCO | 1b | 860 to 960 | 01b |
 
 ## Ordering Information
 
-| PART              | TYPE                             |
-|-------------------|----------------------------------|
-| MAX41460EVKIT#    | SPI Interface at 434MHz          |
-| MAX41460EVKIT-915 | SPI Interface at 915MHz          |
+| PART | TYPE |
+| - | - |
+| MAX41460EVKIT# | SPI Interface at 434MHz |
+| MAX41460EVKIT-915 | SPI Interface at 915MHz |
 | MAX41461EVKIT-315 | Preset/I 2 C Interface at 315MHz |
 | MAX41462EVKIT-434 | Preset/I 2 C Interface at 434MHz |
 | MAX41463EVKIT-915 | Preset/I 2 C Interface at 915MHz |
-| MAX41464EVKIT-868 | Preset/I 2 C                     |
-| MAX41464EVKIT#    | Preset/I 2 C at 434MHz           |
+| MAX41464EVKIT-868 | Preset/I 2 C |
+| MAX41464EVKIT# | Preset/I 2 C at 434MHz |
 
 #Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
 
@@ -617,23 +617,23 @@ The  register  descriptions  for  the  ISM  Radios  GUI  are available in an .xm
 
 ## MAX4146x EV Kit Component List
 
-| PART         |   QTY | DESCRIPTION                                                |
-|--------------|-------|------------------------------------------------------------|
-| C1, C2       |     2 | 5pF ± 0.25pF Capacitor (01005) muRata GRM0225C1H5R0CA03    |
-| C3           |     1 | 0.47µF ± 10% Capacitor (0603) muRata GRM188R71C474K        |
-| C4           |     1 | 0.01µF ± 5% Capacitor (0603) muRata GRM1885C1H103JA01      |
-| C5           |     1 | 220pF ± 5% Capacitor (0603) muRata GRM1885C1H221JA01       |
-| C6           |     1 | *                                                          |
-| C7           |     1 | 100pF ± 5% Capacitor (0402) muRata GRM1555C1H101JA01       |
-| C8           |     1 | *                                                          |
-| C9, C10      |     1 | DNP                                                        |
-| CLKOUT       |     1 | Test Point Keystone 5126                                   |
-| D1           |     1 | DNP                                                        |
-| DATAIN       |     1 | Test Point Keystone 5014                                   |
-| GND, GND1    |     2 | Test Point Keystone 5011                                   |
-| H1           |     1 | Connector Male Through Hole Sullins PRPC016SFAN-RC         |
-| H2           |     1 | Connector Male Through Hole Sullins PRPC012SFAN-RC         |
-| JU1-JU3, JU5 |     3 | Connectors Male Through Hole Sullins PEC03SAAN / PEC02SAAN |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 5pF ± 0.25pF Capacitor (01005) muRata GRM0225C1H5R0CA03 |
+| C3 | 1 | 0.47µF ± 10% Capacitor (0603) muRata GRM188R71C474K |
+| C4 | 1 | 0.01µF ± 5% Capacitor (0603) muRata GRM1885C1H103JA01 |
+| C5 | 1 | 220pF ± 5% Capacitor (0603) muRata GRM1885C1H221JA01 |
+| C6 | 1 | * |
+| C7 | 1 | 100pF ± 5% Capacitor (0402) muRata GRM1555C1H101JA01 |
+| C8 | 1 | * |
+| C9, C10 | 1 | DNP |
+| CLKOUT | 1 | Test Point Keystone 5126 |
+| D1 | 1 | DNP |
+| DATAIN | 1 | Test Point Keystone 5014 |
+| GND, GND1 | 2 | Test Point Keystone 5011 |
+| H1 | 1 | Connector Male Through Hole Sullins PRPC016SFAN-RC |
+| H2 | 1 | Connector Male Through Hole Sullins PRPC012SFAN-RC |
+| JU1-JU3, JU5 | 3 | Connectors Male Through Hole Sullins PEC03SAAN / PEC02SAAN |
 
 * See
 
@@ -641,36 +641,36 @@ Table A2-1 .
 
 ## Component Suppliers
 
-| SUPPLIER                               | WEBSITE              |
-|----------------------------------------|----------------------|
-| Epson America                          | www5.epsondevice.com |
-| Johnson Components/Cinch               | belfuse.com/cinch    |
-| Keystone                               | www.keyelco.com      |
-| Murata Electronics North America, Inc. | www.murata.com       |
-| Panasonic                              |                      |
-| Sullins                                | www.sullinscorp.com  |
-| Vishay Dale                            | www.vishay.com       |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Epson America | www5.epsondevice.com |
+| Johnson Components/Cinch | belfuse.com/cinch |
+| Keystone | www.keyelco.com |
+| Murata Electronics North America, Inc. | www.murata.com |
+| Panasonic |  |
+| Sullins | www.sullinscorp.com |
+| Vishay Dale | www.vishay.com |
 
 Note: Indicate using the MAX4146x when contacting these component suppliers.
 
 Evaluates: MAX41460/1/2/3/4
 
-| PART            |   QTY | DESCRIPTION                                         |
-|-----------------|-------|-----------------------------------------------------|
-| JU4             |     1 | DNP                                                 |
-| L1A             |     1 | *                                                   |
-| L1B             |     1 | DNP                                                 |
-| L2              |     1 | *                                                   |
-| R1-R5           |     5 | DNP (MAX41464)                                      |
-| R6-R8           |     3 | 0 Ω ± 0% Resistor (0603) Vishay Dale CRCW06030000Z0 |
-| R9-R13, R17-R18 |     7 | DNP                                                 |
-| R14, R15        |     2 | 4.7k Ω ± 5% Resistor (0603) Panasonic ERJ-3GEYJ472V |
-| R16             |     1 | 100k Ω ± 1% Resistor (0603) Panasonic ERJ-3EKF1003  |
-| RFOUT           |     1 | SMAConnector Johnson Components 142-0701-851        |
-| SU1-SU3, SU5    |     4 | Test Point Jumpers Sullins STC02SYAN                |
-| U1              |     1 | MAX41464GUB+ TSSOP10                                |
-| VDD             |     1 | Test Point Keystone 5013                            |
-| Y1              |     1 | 16 MHz Crystal Epson TSX-3225 16.0000MF18X-AC0      |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| JU4 | 1 | DNP |
+| L1A | 1 | * |
+| L1B | 1 | DNP |
+| L2 | 1 | * |
+| R1-R5 | 5 | DNP (MAX41464) |
+| R6-R8 | 3 | 0 Ω ± 0% Resistor (0603) Vishay Dale CRCW06030000Z0 |
+| R9-R13, R17-R18 | 7 | DNP |
+| R14, R15 | 2 | 4.7k Ω ± 5% Resistor (0603) Panasonic ERJ-3GEYJ472V |
+| R16 | 1 | 100k Ω ± 1% Resistor (0603) Panasonic ERJ-3EKF1003 |
+| RFOUT | 1 | SMAConnector Johnson Components 142-0701-851 |
+| SU1-SU3, SU5 | 4 | Test Point Jumpers Sullins STC02SYAN |
+| U1 | 1 | MAX41464GUB+ TSSOP10 |
+| VDD | 1 | Test Point Keystone 5013 |
+| Y1 | 1 | 16 MHz Crystal Epson TSX-3225 16.0000MF18X-AC0 |
 
 │
 
@@ -678,10 +678,10 @@ Evaluates: MAX41460/1/2/3/4
 
 <!-- image -->
 
-| SPI Interface toFTHR and Description   | SELpins to jumpers,Preset/12C jumperSelectionand12C PMOD                       | InterfacetoFTHRandPMOD PMODandLEDarenot   |
-|----------------------------------------|--------------------------------------------------------------------------------|-------------------------------------------|
-| DNP:JU2,JU3,R6,R7,R8 BOM               | Install:JU5 DNP:JU5 Install:R1,R2,R3,R4,5 DNP:R1,R2,R3, Install:JU2,JU3, R4,R5 | Short:1-2,3-4 DNP:R9,D1,JU4 R6,R7,R8      |
-| MAX41460 Product                       | MAX41461-64(Preset)                                                            | MAX41461-64(12C)                          |
+| SPI Interface toFTHR and Description | SELpins to jumpers,Preset/12C jumperSelectionand12C PMOD | InterfacetoFTHRandPMOD PMODandLEDarenot |
+| - | - | - |
+| DNP:JU2,JU3,R6,R7,R8 BOM | Install:JU5 DNP:JU5 Install:R1,R2,R3,R4,5 DNP:R1,R2,R3, Install:JU2,JU3, R4,R5 | Short:1-2,3-4 DNP:R9,D1,JU4 R6,R7,R8 |
+| MAX41460 Product | MAX41461-64(Preset) | MAX41461-64(12C) |
 
 ## MAX4146x EV Kit PCB Layout Diagrams
 
@@ -893,17 +893,17 @@ Figure A2-2. Matching Network
 
 ## Table A2-1. MAX4146x EV Kit Matching Network Component Values
 
-| KIT                                             | f C                        | POUT   | BOOST*   | LOAD IMPEDANCE   | C7    | C8    | L2    | C6    | L1A   |
-|-------------------------------------------------|----------------------------|--------|----------|------------------|-------|-------|-------|-------|-------|
-| MAX41461EVKIT-315                               | 315MHz                     | +13dBm | -        | 165Ω             | 100pF | 8.2pF | 51nH  | 4.7pF | 47nH  |
-|                                                 | 315MHz High-Power          | +16dBm | 0        | 68Ω              | 100pF | 8.0pF | 27nH  | 8.0pF | 30nH  |
-|                                                 | 345MHz                     | +13dBm | -        | 170Ω             | 100pF | 8.2pF | 43nH  | 5.0pF | 39nH  |
-| MAX41462EVKIT-434 MAX41460EVKIT# MAX41464EVKIT# | 434MHz                     | +13dBm | -        | 180Ω             | 100pF | 8.2pF | 30nH  | 5.6pF | 24nH  |
-|                                                 | 434MHz High-Power          | +16dBm | 0        | 57Ω              | 100pF | 8.0pF | 19nH  | 7.0pF | 24nH  |
-| MAX41464EVKIT-868                               | 868MHz                     | +11dBm | -        | 190Ω             | 100pF | 4.7pF | 11nH  | 3.3pF | 5.6nH |
-|                                                 | 868MHz High-Power          | +16dBm | 1        | 33Ω              | 100pF | 3.0pF | 9.1nH | 3.3pF | 3.0nH |
-| MAX41463EVKIT-915                               | 915MHz                     | +11dBm | -        | 190Ω             | 100pF | 3.9pF | 12nH  | open  | 5.1nH |
-| MAX41460EVKIT-915                               | 863MHz- 928MHz High-Power* | +16dBm | 1        | 34Ω              | 100pF | 3.0pF | 9.1nH | 3.3pF | 3.0nH |
+| KIT | f C | POUT | BOOST* | LOAD IMPEDANCE | C7 | C8 | L2 | C6 | L1A |
+| - | - | - | - | - | - | - | - | - | - |
+| MAX41461EVKIT-315 | 315MHz | +13dBm | - | 165Ω | 100pF | 8.2pF | 51nH | 4.7pF | 47nH |
+|  | 315MHz High-Power | +16dBm | 0 | 68Ω | 100pF | 8.0pF | 27nH | 8.0pF | 30nH |
+|  | 345MHz | +13dBm | - | 170Ω | 100pF | 8.2pF | 43nH | 5.0pF | 39nH |
+| MAX41462EVKIT-434 MAX41460EVKIT# MAX41464EVKIT# | 434MHz | +13dBm | - | 180Ω | 100pF | 8.2pF | 30nH | 5.6pF | 24nH |
+|  | 434MHz High-Power | +16dBm | 0 | 57Ω | 100pF | 8.0pF | 19nH | 7.0pF | 24nH |
+| MAX41464EVKIT-868 | 868MHz | +11dBm | - | 190Ω | 100pF | 4.7pF | 11nH | 3.3pF | 5.6nH |
+|  | 868MHz High-Power | +16dBm | 1 | 33Ω | 100pF | 3.0pF | 9.1nH | 3.3pF | 3.0nH |
+| MAX41463EVKIT-915 | 915MHz | +11dBm | - | 190Ω | 100pF | 3.9pF | 12nH | open | 5.1nH |
+| MAX41460EVKIT-915 | 863MHz- 928MHz High-Power* | +16dBm | 1 | 34Ω | 100pF | 3.0pF | 9.1nH | 3.3pF | 3.0nH |
 
 *PA boost mode enabled through the SHDN register (0x05), PA\_BOOST bit [0]
 
@@ -915,11 +915,11 @@ Operating  the  MAX4146x  in  a  high-power  mode  may impact  ESTI  compliance 
 
 Figure A2-3. External Filter
 
-| EXTERNAL PART   |   QTY | DESCRIPTION                                              |
-|-----------------|-------|----------------------------------------------------------|
-| C1-C2           |     2 | 7.5pF ± 0.25pF Capacitor (0402) muRata GRM1555C1H7R5FZ01 |
-| L1, L3          |     2 | 19nH ± 5% Inductor (0402) Coilcraft 0402CS-19NXJB        |
-| L2              |     1 | 36nH ± 5% Inductor (0402) Coilcraft 0402CS-19NXJB        |
+| EXTERNAL PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C2 | 2 | 7.5pF ± 0.25pF Capacitor (0402) muRata GRM1555C1H7R5FZ01 |
+| L1, L3 | 2 | 19nH ± 5% Inductor (0402) Coilcraft 0402CS-19NXJB |
+| L2 | 1 | 36nH ± 5% Inductor (0402) Coilcraft 0402CS-19NXJB |
 
 <!-- image -->
 
@@ -1043,16 +1043,16 @@ Arm Cortex-M4F microcontroller rapid development platform.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                       | PAGES CHANGED                   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------------|---------------------------------|
-|                 0 | 8/18            | Initial release                                                                                                   | -                               |
-|                 1 | 9/18            | Updated Ordering Information table                                                                                | 19                              |
-|                 2 | 11/18           | Updated Ordering Information table and title of data sheet                                                        | 1-44                            |
-|                 3 | 12/18           | Updated Ordering Information table and title of data sheet                                                        | 1-44                            |
-|                 4 | 1/19            | Updated General Description, Quick Start, Component List, Bill of Materials, and Appendix                         | 1, 4, 8, 9, 20-22, 39, 40       |
-|                 5 | 1/21            | Updated throughout for GUI modifications                                                                          | 2, 4-8, 13-16, 26-32, 34-37     |
-|                 6 | 3/21            | Updated typos throughout; updated Component List , Schematic , Appendix I , Appendix II                           | 1-6, 8-10, 12-21, 24-37         |
-|                 7 | 8/21            | Removed redundant GUI images, updated GUI installation procedure, removed use cases section, updated Appendix III | 2-8, 10-12, 14-15, 24-25, 34-35 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/18 | Initial release | - |
+| 1 | 9/18 | Updated Ordering Information table | 19 |
+| 2 | 11/18 | Updated Ordering Information table and title of data sheet | 1-44 |
+| 3 | 12/18 | Updated Ordering Information table and title of data sheet | 1-44 |
+| 4 | 1/19 | Updated General Description, Quick Start, Component List, Bill of Materials, and Appendix | 1, 4, 8, 9, 20-22, 39, 40 |
+| 5 | 1/21 | Updated throughout for GUI modifications | 2, 4-8, 13-16, 26-32, 34-37 |
+| 6 | 3/21 | Updated typos throughout; updated Component List , Schematic , Appendix I , Appendix II | 1-6, 8-10, 12-21, 24-37 |
+| 7 | 8/21 | Removed redundant GUI images, updated GUI installation procedure, removed use cases section, updated Appendix III | 2-8, 10-12, 14-15, 24-25, 34-35 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

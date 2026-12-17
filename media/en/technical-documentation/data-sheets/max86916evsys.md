@@ -15,8 +15,8 @@ The MAX86916 evaluation system (EV system) allows for the quick evaluation of th
 
 ## MAX86916 EV System Files
 
-| FILE                            | DESCRIPTION    |
-|---------------------------------|----------------|
+| FILE | DESCRIPTION |
+| - | - |
 | Insert Final File Name here.exe | PC GUI Program |
 
 ## Quick Start
@@ -179,36 +179,36 @@ The MAX86916 EV system provides a single platform to evaluate the functionality 
 
 ## Component Suppliers
 
-| SUPPLIER                  | WEBSITE                             |
-|---------------------------|-------------------------------------|
-| Keystone                  | www.keyelco.com                     |
-| Kycon                     | www.kycon.com                       |
-| Maxim Integrated          | www.maximintegrated.com             |
-| Molex                     | www.molex.com                       |
-| Murata                    | www.murata.com                      |
-| Panasonic                 | www.industrial.panasonic.com        |
-| Samtec                    | www.samtec.com                      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Keystone | www.keyelco.com |
+| Kycon | www.kycon.com |
+| Maxim Integrated | www.maximintegrated.com |
+| Molex | www.molex.com |
+| Murata | www.murata.com |
+| Panasonic | www.industrial.panasonic.com |
+| Samtec | www.samtec.com |
 | Samsung Electro-Mechanics | www.samsungsem.com/global/index.jsp |
-| Sullins                   | www.sullinscorp.com                 |
-| TDK Corporation           | www.tdk.com                         |
-| TE Connectivity           | www.te.com                          |
-| Wurth Electronics         | www.we-online.com                   |
+| Sullins | www.sullinscorp.com |
+| TDK Corporation | www.tdk.com |
+| TE Connectivity | www.te.com |
+| Wurth Electronics | www.we-online.com |
 
 Note: When contacting these component suppliers, indicate that the MAX86916 is being used.
 
 ## Component List
 
-| SUPPLIER               | DESCRIPTION                                       |
-|------------------------|---------------------------------------------------|
-| MAX86916_EVKIT_A       | MAX86916 Sensor Board                             |
-| MAX32630FTHR           | Microcontroller Board                             |
-| Micro-USB to USB Cable | Cable to connect Micro- controller Board to PC    |
-| USB to FTDI Cable      | Cable to provide data streaming from sensor to PC |
+| SUPPLIER | DESCRIPTION |
+| - | - |
+| MAX86916_EVKIT_A | MAX86916 Sensor Board |
+| MAX32630FTHR | Microcontroller Board |
+| Micro-USB to USB Cable | Cable to connect Micro- controller Board to PC |
+| USB to FTDI Cable | Cable to provide data streaming from sensor to PC |
 
 ## Ordering Information
 
-| PART           | TYPE      |
-|----------------|-----------|
+| PART | TYPE |
+| - | - |
 | MAX86916EVSYS# | EV System |
 
 Evaluates: MAX86916
@@ -217,47 +217,47 @@ to the MAX86916. The MAX32630FTHR operates from a host PC through a USB to Micro
 
 ## Table 1. Description of Jumpers
 
-| JUMPER   | DESCRIPTION          |
-|----------|----------------------|
-| JU1      | Connect VLED to +5V  |
-| JU2      | Connect VDD to +1.8V |
+| JUMPER | DESCRIPTION |
+| - | - |
+| JU1 | Connect VLED to +5V |
+| JU2 | Connect VDD to +1.8V |
 
 ## MAX86916 EV System Bill of Materials (BOM)
 
-| ITEM           | QTY                   | REF DES                             | Var Status                    | MAXINV                                         | MFG PART #                                                                                              | MANUFACTURER                                    | VALUE                                                                                          | DESCRIPTION                                                                                                                                                                    |
-|----------------|-----------------------|-------------------------------------|-------------------------------|------------------------------------------------|---------------------------------------------------------------------------------------------------------|-------------------------------------------------|------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                |                       |                                     |                               |                                                | CGA2B3X7R1H104K050BB;C1005X7R1H104 K050BB;GRM155R71H104KE14;GCM155R7 1H104KE02;C1005X7R1H104K050BE;UMK1 | TDK;TDK;MURATA;MURATA;TDK;TAIYO YUDEN;TDK       | 0.1UF                                                                                          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125                                                                                                  |
-| 1 2            | 2 1                   | C1, C3 C2                           | Pref Pref                     | 20-000U1-04A 20-004U7-33B                      | 05B7104KV-FR;CGA2B3X7R1H104K050BE CL05A475MO5NUN                                                        | SAMSUNG ELECTRO-MECHANICS                       | 4.7UF                                                                                          | DEGC; TC=X7R CAP; SMT (0402); 4.7UF; 20%; 16V; X5R; CERAMIC CHIP                                                                                                               |
-| 3              | 2 C4,                 | C6                                  | Pref                          | 20-0010U-A29                                   | GRM188R61C106MA73                                                                                       | MURATA                                          | 10UF                                                                                           | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 16V; TOL=20%; MODEL=GRM SERIES; TG=- 55 DEGC TO +85 DEGC; TC=X5R                                                                    |
-| 4              | 2                     | C5, C7                              | Pref                          | 20-0001U-CA28                                  | EMK105BJ105KV                                                                                           | TAIYO YUDEN                                     | 1UF                                                                                            | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 16V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R ;NOTE:PURCHASE DIRECT FROM THE MANUFACTURER                                            |
-| 5              | 1                     | C13                                 | Pref                          | 20-0010U-BA12                                  | GRM155R61A106ME44;GRM155R61A106 ME11;0402ZD106MAT2A;CL05A106MP5NU NC                                    | MURATA;MURATA;AVX;SAMSUNG                       | 10UF                                                                                           | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW;             |
-| 6              | 1                     | INTB PU                             | Pref                          | 02-TPMINI5004-00                               | 5004                                                                                                    | KEYSTONE                                        | N/A                                                                                            | PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST                                                                           |
-| 7              | 1 J1                  |                                     | Pref                          | 01-PPTC121LFBN12P-19                           | PPTC121LFBN-RC                                                                                          | SULLINS ELECTRONICS CORP                        | PPTC121LFBN-RC                                                                                 | CONNECTOR; FEMALE; THROUGHHOLE; 2.54MM CONTACT CENTER; FEMALE HEADER; STRAIGHT; 12PINS                                                                                         |
-| 8              | 1 J2                  |                                     | Pref                          | 01-PPTC161LFBN16P-19                           | PPTC161LFBN-RC                                                                                          | SULLINS ELECTRONICS CORP                        | PPTC161LFBN-RC                                                                                 | CONNECTOR; FEMALE; THROUGHHOLE; 2.54MM CONTACT CENTER; FEMALE HEADER; STRAIGHT; 16PINS CONNECTOR; MALE; THROUGHHOLE; 2.54MM THT ANGLED PIN HEADER; RIGHT ANGLE;                |
-| 9              | 1 J3                  |                                     | Pref                          | 01-613003110213P-19 01-TSM10201LSV2P-17        | 61300311021 TSM-102-01-L-SV                                                                             | WURTHELECTRONICS INC SAMTEC                     | 61300311021 TSM-102-01-L-SV                                                                    | 3PINS CONNECTOR; MALE; SMT; SINGLE ROW; STRAIGHT THROUGH; 2PINS RESISTOR; 0402; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                          |
-| 10 11          | 2 1 R5                | JU1, JU2                            | Pref Pref                     | 80-0001K-18                                    | ERJ-2RKF1001                                                                                            | PANASONIC KYCON;KYCON;SULLINS ELECTRONICS CORP. | 1K SX1100-B                                                                                    | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; |
-| 12 13          | 2 1 TP3               | SU1, SU2                            | Pref Pref                     | 02-JMPFS1100B-00 02-TPMINI5000-00              | S1100-B;SX1100-B;STC02SYAN                                                                              | 5000 KEYSTONE                                   | N/A                                                                                            | PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST                                                                           |
-| 14             | 1                     | U1                                  | Pref                          | 00-SAMPLE-02                                   | MAX86916                                                                                                | MAXIM                                           | MAX86916                                                                                       | EVKIT PART - IC; MAX86916; OLGA14; PACKAGE DRAWING NUMBER: 21-100325; LAND PATTERN NUMBER: 90-100122; PACKAGE CODE: F143H7MK+1                                                 |
-| 15             | 1                     | U2                                  | Pref                          | 10-MAX8511EXK18-X EPCB86916                    | MAX8511EXK18+ MAX86916                                                                                  | MAXIM                                           | MAX8511EXK18+                                                                                  | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW=DROPOUT; LINEAR REGULATOR; SC70-5 PCB:MAX86916                                                                                       |
-| 16             | 1                     | PCB                                 | -                             |                                                |                                                                                                         | MAXIM MAXIM                                     | PCB                                                                                            | MODULE; BOARD ASSEMBLY; THROUGHHOLE; MAX32630FTHR# LAMINATED PLASTIC WITH COPPER CLAD                                                                                          |
-| 17             | 1 KIT1                |                                     | Pref 01- PBC12SAAN12P- 21     | 35-8932630KFT-00                               | 89-32630#KFT                                                                                            |                                                 | 89-32630#KFT CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 12PINS; -65 DEGC TO +125 DEGC |                                                                                                                                                                                |
-| 19             | 1 Pref                |                                     | 01- PBC16SAAN16P-             | PBC12SAAN                                      | SULLINS ELECTRONICS CORP.                                                                               | PBC12SAAN                                       | CONNECTOR; MALE; THROUGH                                                                       |                                                                                                                                                                                |
-| 20 TOTAL       | 1 24                  | Pref                                | 21                            | PBC16SAAN                                      | SULLINS ELECTRONICS CORP.                                                                               | PBC16SAAN                                       | HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC                                       |                                                                                                                                                                                |
-| DO NOT ITEM    | PURCHASE(DNP) QTY REF | DES                                 | Var Status                    | MAXINV N/A                                     | MFG PART # N/A                                                                                          | MANUFACTURER N/A                                | VALUE SHORT                                                                                    | DESCRIPTION                                                                                                                                                                    |
-| 1 2            | 3 R3, R8, 1 R4        | R10                                 | DNP DNP                       | N/A                                            | N/A                                                                                                     | N/A                                             | SHORT                                                                                          | PACKAGE OUTLINE 0603 RESISTOR - EVKIT PACKAGE OUTLINE 0402 RESISTOR - EVKIT                                                                                                    |
-|                | 3 R11,                | R13, R15                            | DNP                           | N/A                                            |                                                                                                         | N/A                                             | OPEN                                                                                           | PACKAGE OUTLINE 0402 RESISTOR -                                                                                                                                                |
-| TOTAL          | 3 7                   |                                     |                               |                                                | N/A                                                                                                     |                                                 |                                                                                                | EVKIT                                                                                                                                                                          |
-| PACKOUT ITEM 1 | (These are QTY REF 1  | purchased parts but DES PACKOUT BOX | not assembled Var Status Pref | on PCB and will be shipped MAXINV 88-00711-SML | with PCB) MFG PART # 88-00711-SML                                                                       | MANUFACTURER N/A N/A                            | VALUE N/A N/A                                                                                  | DESCRIPTION BOX;SMALL BROWN93/16X7X1 1/4 - PACKOUT                                                                                                                             |
-|                | 2 3                   | 1 PACKOUT BOX 1 PACKOUT BOX         | Pref Pref                     | 87-02162-00 85-MAXKIT-PNK                      | 87-02162-00 85-MAXKIT-PNK EVINSERT                                                                      | N/A                                             | N/A                                                                                            | ESD BAG;BAG;STATIC SHIELD ZIP 4inX6in;W/ESD LOGO - PACKOUT PINK FOAM;FOAM;ANTI-STATIC PE 12inX12inX5MM WEBINSTRUCTIONS FOR MAXIM DATA SHEET                                    |
-| 6              | 4 5 1                 | 1 PACKOUT BOX PACKOUT BOX           | Pref Pref                     | EVINSERT 85-84003-006                          | 85-84003-006                                                                                            | N/A N/A                                         | N/A                                                                                            | - PACKOUT LABEL(EV KIT BOX) - PACKOUT KIT; ASSY-STANDOFF 3/8IN; 1PC.                                                                                                           |
-|                |                       |                                     |                               |                                                |                                                                                                         |                                                 | N/A 3/8IN                                                                                      | STANDOFF/FEM/HEX/4-40IN/(3/8IN)/NYLON; 1PC. SCREW/SLOT/PAN/4-40IN/(3/ TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK;                             |
-|                | 4                     | PACKOUT 1.8V, AGND,                 | Pref                          | 08-EKSO44003803-01                             | NYLON STANDOFF 4-40 3/8                                                                                 | MAXIM                                           |                                                                                                | PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD                                                                                                                |
-| 7              | 4                     | INTB, TP3                           |                               |                                                |                                                                                                         |                                                 |                                                                                                |                                                                                                                                                                                |
-|                |                       |                                     | Pref                          | 02-TPCOMP5006-00                               |                                                                                                         | 5006 KEYSTONE                                   | N/A                                                                                            | THICKNESS=0.062IN; NOT FOR COLD TEST                                                                                                                                           |
-| 9              | 2                     | MISC1                               | Pref                          | 01-302501003-10                                |                                                                                                         | QUALTEK                                         | N/A                                                                                            |                                                                                                                                                                                |
-| TOTAL          | 15                    |                                     |                               |                                                |                                                                                                         |                                                 |                                                                                                | CONNECTOR; MALE; USB-A MINI-B; USB 4P(A)/M - USB MINI 5P(B)/M; STRAIGHT;                                                                                                       |
-|                |                       |                                     |                               |                                                |                                                                                                         |                                                 |                                                                                                | 36IN                                                                                                                                                                           |
-|                |                       |                                     |                               |                                                | 3025010-03                                                                                              |                                                 |                                                                                                |                                                                                                                                                                                |
+| ITEM | QTY | REF DES | Var Status | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - | - |
+|  |  |  |  |  | CGA2B3X7R1H104K050BB;C1005X7R1H104 K050BB;GRM155R71H104KE14;GCM155R7 1H104KE02;C1005X7R1H104K050BE;UMK1 | TDK;TDK;MURATA;MURATA;TDK;TAIYO YUDEN;TDK | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 |
+| 1 2 | 2 1 | C1, C3 C2 | Pref Pref | 20-000U1-04A 20-004U7-33B | 05B7104KV-FR;CGA2B3X7R1H104K050BE CL05A475MO5NUN | SAMSUNG ELECTRO-MECHANICS | 4.7UF | DEGC; TC=X7R CAP; SMT (0402); 4.7UF; 20%; 16V; X5R; CERAMIC CHIP |
+| 3 | 2 C4, | C6 | Pref | 20-0010U-A29 | GRM188R61C106MA73 | MURATA | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 16V; TOL=20%; MODEL=GRM SERIES; TG=- 55 DEGC TO +85 DEGC; TC=X5R |
+| 4 | 2 | C5, C7 | Pref | 20-0001U-CA28 | EMK105BJ105KV | TAIYO YUDEN | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 16V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R ;NOTE:PURCHASE DIRECT FROM THE MANUFACTURER |
+| 5 | 1 | C13 | Pref | 20-0010U-BA12 | GRM155R61A106ME44;GRM155R61A106 ME11;0402ZD106MAT2A;CL05A106MP5NU NC | MURATA;MURATA;AVX;SAMSUNG | 10UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; |
+| 6 | 1 | INTB PU | Pref | 02-TPMINI5004-00 | 5004 | KEYSTONE | N/A | PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 7 | 1 J1 |  | Pref | 01-PPTC121LFBN12P-19 | PPTC121LFBN-RC | SULLINS ELECTRONICS CORP | PPTC121LFBN-RC | CONNECTOR; FEMALE; THROUGHHOLE; 2.54MM CONTACT CENTER; FEMALE HEADER; STRAIGHT; 12PINS |
+| 8 | 1 J2 |  | Pref | 01-PPTC161LFBN16P-19 | PPTC161LFBN-RC | SULLINS ELECTRONICS CORP | PPTC161LFBN-RC | CONNECTOR; FEMALE; THROUGHHOLE; 2.54MM CONTACT CENTER; FEMALE HEADER; STRAIGHT; 16PINS CONNECTOR; MALE; THROUGHHOLE; 2.54MM THT ANGLED PIN HEADER; RIGHT ANGLE; |
+| 9 | 1 J3 |  | Pref | 01-613003110213P-19 01-TSM10201LSV2P-17 | 61300311021 TSM-102-01-L-SV | WURTHELECTRONICS INC SAMTEC | 61300311021 TSM-102-01-L-SV | 3PINS CONNECTOR; MALE; SMT; SINGLE ROW; STRAIGHT THROUGH; 2PINS RESISTOR; 0402; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 10 11 | 2 1 R5 | JU1, JU2 | Pref Pref | 80-0001K-18 | ERJ-2RKF1001 | PANASONIC KYCON;KYCON;SULLINS ELECTRONICS CORP. | 1K SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; |
+| 12 13 | 2 1 TP3 | SU1, SU2 | Pref Pref | 02-JMPFS1100B-00 02-TPMINI5000-00 | S1100-B;SX1100-B;STC02SYAN | 5000 KEYSTONE | N/A | PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 14 | 1 | U1 | Pref | 00-SAMPLE-02 | MAX86916 | MAXIM | MAX86916 | EVKIT PART - IC; MAX86916; OLGA14; PACKAGE DRAWING NUMBER: 21-100325; LAND PATTERN NUMBER: 90-100122; PACKAGE CODE: F143H7MK+1 |
+| 15 | 1 | U2 | Pref | 10-MAX8511EXK18-X EPCB86916 | MAX8511EXK18+ MAX86916 | MAXIM | MAX8511EXK18+ | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW=DROPOUT; LINEAR REGULATOR; SC70-5 PCB:MAX86916 |
+| 16 | 1 | PCB | - |  |  | MAXIM MAXIM | PCB | MODULE; BOARD ASSEMBLY; THROUGHHOLE; MAX32630FTHR# LAMINATED PLASTIC WITH COPPER CLAD |
+| 17 | 1 KIT1 |  | Pref 01- PBC12SAAN12P- 21 | 35-8932630KFT-00 | 89-32630#KFT |  | 89-32630#KFT CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 12PINS; -65 DEGC TO +125 DEGC |  |
+| 19 | 1 Pref |  | 01- PBC16SAAN16P- | PBC12SAAN | SULLINS ELECTRONICS CORP. | PBC12SAAN | CONNECTOR; MALE; THROUGH |  |
+| 20 TOTAL | 1 24 | Pref | 21 | PBC16SAAN | SULLINS ELECTRONICS CORP. | PBC16SAAN | HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC |  |
+| DO NOT ITEM | PURCHASE(DNP) QTY REF | DES | Var Status | MAXINV N/A | MFG PART # N/A | MANUFACTURER N/A | VALUE SHORT | DESCRIPTION |
+| 1 2 | 3 R3, R8, 1 R4 | R10 | DNP DNP | N/A | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 RESISTOR - EVKIT PACKAGE OUTLINE 0402 RESISTOR - EVKIT |
+|  | 3 R11, | R13, R15 | DNP | N/A |  | N/A | OPEN | PACKAGE OUTLINE 0402 RESISTOR - |
+| TOTAL | 3 7 |  |  |  | N/A |  |  | EVKIT |
+| PACKOUT ITEM 1 | (These are QTY REF 1 | purchased parts but DES PACKOUT BOX | not assembled Var Status Pref | on PCB and will be shipped MAXINV 88-00711-SML | with PCB) MFG PART # 88-00711-SML | MANUFACTURER N/A N/A | VALUE N/A N/A | DESCRIPTION BOX;SMALL BROWN93/16X7X1 1/4 - PACKOUT |
+|  | 2 3 | 1 PACKOUT BOX 1 PACKOUT BOX | Pref Pref | 87-02162-00 85-MAXKIT-PNK | 87-02162-00 85-MAXKIT-PNK EVINSERT | N/A | N/A | ESD BAG;BAG;STATIC SHIELD ZIP 4inX6in;W/ESD LOGO - PACKOUT PINK FOAM;FOAM;ANTI-STATIC PE 12inX12inX5MM WEBINSTRUCTIONS FOR MAXIM DATA SHEET |
+| 6 | 4 5 1 | 1 PACKOUT BOX PACKOUT BOX | Pref Pref | EVINSERT 85-84003-006 | 85-84003-006 | N/A N/A | N/A | - PACKOUT LABEL(EV KIT BOX) - PACKOUT KIT; ASSY-STANDOFF 3/8IN; 1PC. |
+|  |  |  |  |  |  |  | N/A 3/8IN | STANDOFF/FEM/HEX/4-40IN/(3/8IN)/NYLON; 1PC. SCREW/SLOT/PAN/4-40IN/(3/ TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; |
+|  | 4 | PACKOUT 1.8V, AGND, | Pref | 08-EKSO44003803-01 | NYLON STANDOFF 4-40 3/8 | MAXIM |  | PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD |
+| 7 | 4 | INTB, TP3 |  |  |  |  |  |  |
+|  |  |  | Pref | 02-TPCOMP5006-00 |  | 5006 KEYSTONE | N/A | THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 9 | 2 | MISC1 | Pref | 01-302501003-10 |  | QUALTEK | N/A |  |
+| TOTAL | 15 |  |  |  |  |  |  | CONNECTOR; MALE; USB-A MINI-B; USB 4P(A)/M - USB MINI 5P(B)/M; STRAIGHT; |
+|  |  |  |  |  |  |  |  | 36IN |
+|  |  |  |  |  | 3025010-03 |  |  |  |
 
 ## MAX86916 EV System Schematics
 
@@ -287,9 +287,9 @@ MAX86916 EV System-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

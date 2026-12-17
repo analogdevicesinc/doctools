@@ -52,20 +52,20 @@ Evaluates: MAX20078
 
 Table 1. MAX20078 EV Kit Jumper Descriptions (J1, JU1-JU4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                          |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1-2              | Allows the connection of an external 5V (4.5V to 5.5V) supply to V CC . The internal LDO is not used.                                                                |
-| J1       | 2-3*             | The internal V CC LDO is powered from the input voltage applied on IN pin of the device.                                                                             |
-| J1       | Open             | V CC unconnected. Do not leave J1 open.                                                                                                                              |
-| JU1      | 1-2*             | REFI pin is now connected to a voltage-divider from V CC to ground. Adjusting R8 allows programming the LED current from 0 to 2.2A.                                  |
-| JU1      | Open             | Disconnects the REFI pin of the device from the external voltage-divider on the V CC pin. Allows the user to apply an external voltage to set the LED current level. |
-| JU2      | Open*            | No HUD application. Turning on Q3 does not short the output.                                                                                                         |
-| JU2      | 1-2              | Allows testing of the device in HUD applications. Allows shorting the output by turning on Q3.                                                                       |
-| JU3      | 1-2*             | DIM pin pulled up to V CC through a 10kΩ resistor.                                                                                                                   |
-| JU3      | 2-3              | DIM pin pulled up to V IN through a 10kΩ resistor.                                                                                                                   |
-| JU3      | Open             | DIM pin of the device not connected.                                                                                                                                 |
-| JU4      | Open*            | DIM pin of the device not synchronized to HUD_PWM signal.                                                                                                            |
-| JU4      | 1-2              | DIM pin of the device synchronized to HUD_PWM signal.                                                                                                                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2 | Allows the connection of an external 5V (4.5V to 5.5V) supply to V CC . The internal LDO is not used. |
+| J1 | 2-3* | The internal V CC LDO is powered from the input voltage applied on IN pin of the device. |
+| J1 | Open | V CC unconnected. Do not leave J1 open. |
+| JU1 | 1-2* | REFI pin is now connected to a voltage-divider from V CC to ground. Adjusting R8 allows programming the LED current from 0 to 2.2A. |
+| JU1 | Open | Disconnects the REFI pin of the device from the external voltage-divider on the V CC pin. Allows the user to apply an external voltage to set the LED current level. |
+| JU2 | Open* | No HUD application. Turning on Q3 does not short the output. |
+| JU2 | 1-2 | Allows testing of the device in HUD applications. Allows shorting the output by turning on Q3. |
+| JU3 | 1-2* | DIM pin pulled up to V CC through a 10kΩ resistor. |
+| JU3 | 2-3 | DIM pin pulled up to V IN through a 10kΩ resistor. |
+| JU3 | Open | DIM pin of the device not connected. |
+| JU4 | Open* | DIM pin of the device not synchronized to HUD_PWM signal. |
+| JU4 | 1-2 | DIM pin of the device synchronized to HUD_PWM signal. |
 
 ## Detailed Description
 
@@ -103,50 +103,50 @@ The  EV  kit  can  also  be  tested  for  HUD  applications. Remove  capacitor  
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20078EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAX20078 EV Kit Bill of Materials
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                    |
-|-------------------------|-------|------------------------------------------------------------------------------------------------|
-| C1                      |     1 | 0.1uF ±10%, 250V X7R ceramic capacitors (1210) Murata GRM32DR72E104KW01L                       |
-| C2                      |     1 | 2.2uF ±10%, 10V X7R ceramic capacitor (0603)                                                   |
-| C3                      |     1 | 470pF ±5%, 50V C0G ceramic capacitor (0603) AVX 06035A471JAT2A                                 |
-| C4                      |     1 | 0.22uF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H224K080                           |
-| C5                      |     1 | 0.1uF ±10%, 100V X7R ceramic capacitors (0805)                                                 |
-| C6, C10                 |     2 | 1.0uF ±10%, 10V X7R ceramic capacitor (0603)                                                   |
-| C7                      |     1 | 2200pF ±10%, 50V X7R ceramic capacitors (0603)                                                 |
-| C8, C19                 |     2 | 2.2uF ±10%, 100V X7R ceramic capacitors (1210) Murata GRM32ER72A225KA35 TDK CGA6N3X7R2A225K230 |
-| C9, C18                 |     2 | 0.1uF ±10%, 50V X7R ceramic capacitors (0603)                                                  |
-| C11, C12, C13, C14, C15 |     0 | Not installed capacitor (0603)                                                                 |
-| C17                     |     1 | 1.0uF ±10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01 TDK C3216X7R2A105K160   |
-| D1                      |     1 | 80V, 1A schottky diode (SMA) Diodes Inc. B180-13-F                                             |
-| D2                      |     1 | 100V, 1A schottky diode (DO-214) Micro Commercial Components SS110-TP                          |
-| D3                      |       | 75V, 0.3A Diode (SOD-323) Diodes Inc 1N4148WS-7-F                                              |
-| J1, JU3                 |     2 | 3 pin header                                                                                   |
-| JU1, JU2, JU4           |     3 | 2 pin header                                                                                   |
-| L1                      |     1 | 47 uH, 5.4A ferrite core inductor Coilcraft MSS1278T-473ML                                     |
-| Q1, Q2                  |     2 | 80V, 0.107 ohm Logic Level MOSFET (LFPAK) NXP BUK9Y107-80E                                     |
-| Q3                      |     1 | 60V, 4A N-channel Logic Level MOSFET (SOT-223) Fairchild Semiconductor NDT3055L                |
-| R1                      |     1 | 47.5k ±1% resistor (0603)                                                                      |
-| R2, R3                  |     2 | 4.7ohm ±5% resistor (0603)                                                                     |
-| R4                      |     1 | 0.1 ±1% sense resistor (1206) Panasonic ERJ8BWFR100                                            |
-| R5                      |     1 | 453k ±1% resistor (0603)                                                                       |
-| R6                      |     1 | 24.9k ±1% resistor (0603)                                                                      |
-| R7, R9, R10, R12        |     4 | 10k ±1% resistor (0603)                                                                        |
-| R8                      |     1 | 10k potentiometer, through hole radial lead Bourns 3296W-1-103LF                               |
-| R11                     |     1 | 1.0 ohm ±1% resistor (0603)                                                                    |
-| R13                     |     1 | 100 ohm ±5% resistor (0603)                                                                    |
-| R14, R15                |     0 | Not installed resistor (0603)                                                                  |
-| R16, R17, R18           |     3 | 0ohm jumper (0603)                                                                             |
-| U1                      |     1 | Synchronous Buck Controller for High-Power HB LED Drivers (TQFN16-EP) Maxim MAX20078ATE/V+     |
-| U3                      |     1 | 7A Sink, 3A Source, 12ns, SOT23 MOSFET Drivers (SOT23-6) Maxim MAX15070AAUT/V+                 |
-| -                       |     5 | Shunts                                                                                         |
-| -                       |     1 | PCB: MAX20078 EVKIT                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1uF ±10%, 250V X7R ceramic capacitors (1210) Murata GRM32DR72E104KW01L |
+| C2 | 1 | 2.2uF ±10%, 10V X7R ceramic capacitor (0603) |
+| C3 | 1 | 470pF ±5%, 50V C0G ceramic capacitor (0603) AVX 06035A471JAT2A |
+| C4 | 1 | 0.22uF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H224K080 |
+| C5 | 1 | 0.1uF ±10%, 100V X7R ceramic capacitors (0805) |
+| C6, C10 | 2 | 1.0uF ±10%, 10V X7R ceramic capacitor (0603) |
+| C7 | 1 | 2200pF ±10%, 50V X7R ceramic capacitors (0603) |
+| C8, C19 | 2 | 2.2uF ±10%, 100V X7R ceramic capacitors (1210) Murata GRM32ER72A225KA35 TDK CGA6N3X7R2A225K230 |
+| C9, C18 | 2 | 0.1uF ±10%, 50V X7R ceramic capacitors (0603) |
+| C11, C12, C13, C14, C15 | 0 | Not installed capacitor (0603) |
+| C17 | 1 | 1.0uF ±10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01 TDK C3216X7R2A105K160 |
+| D1 | 1 | 80V, 1A schottky diode (SMA) Diodes Inc. B180-13-F |
+| D2 | 1 | 100V, 1A schottky diode (DO-214) Micro Commercial Components SS110-TP |
+| D3 |  | 75V, 0.3A Diode (SOD-323) Diodes Inc 1N4148WS-7-F |
+| J1, JU3 | 2 | 3 pin header |
+| JU1, JU2, JU4 | 3 | 2 pin header |
+| L1 | 1 | 47 uH, 5.4A ferrite core inductor Coilcraft MSS1278T-473ML |
+| Q1, Q2 | 2 | 80V, 0.107 ohm Logic Level MOSFET (LFPAK) NXP BUK9Y107-80E |
+| Q3 | 1 | 60V, 4A N-channel Logic Level MOSFET (SOT-223) Fairchild Semiconductor NDT3055L |
+| R1 | 1 | 47.5k ±1% resistor (0603) |
+| R2, R3 | 2 | 4.7ohm ±5% resistor (0603) |
+| R4 | 1 | 0.1 ±1% sense resistor (1206) Panasonic ERJ8BWFR100 |
+| R5 | 1 | 453k ±1% resistor (0603) |
+| R6 | 1 | 24.9k ±1% resistor (0603) |
+| R7, R9, R10, R12 | 4 | 10k ±1% resistor (0603) |
+| R8 | 1 | 10k potentiometer, through hole radial lead Bourns 3296W-1-103LF |
+| R11 | 1 | 1.0 ohm ±1% resistor (0603) |
+| R13 | 1 | 100 ohm ±5% resistor (0603) |
+| R14, R15 | 0 | Not installed resistor (0603) |
+| R16, R17, R18 | 3 | 0ohm jumper (0603) |
+| U1 | 1 | Synchronous Buck Controller for High-Power HB LED Drivers (TQFN16-EP) Maxim MAX20078ATE/V+ |
+| U3 | 1 | 7A Sink, 3A Source, 12ns, SOT23 MOSFET Drivers (SOT23-6) Maxim MAX15070AAUT/V+ |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX20078 EVKIT |
 
 Evaluates: MAX20078
 
@@ -192,9 +192,9 @@ Evaluates: MAX20078
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

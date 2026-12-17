@@ -11,22 +11,22 @@ Note: To evaluate a MAX4209 IC featuring internal gain-setting resistors, order 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1, C3        |     2 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K KEMET C0805C106K8PAC    |
-| C2, C4, C5    |     3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K KEMET C0402C104K8RACTU |
-| C6, C7        |     0 | Not installed, capacitors (0603)                                                           |
-| C8            |     1 | 1000pF ±10%, 16V X5R ceramic capacitor (0402) Murata GRM155R61C102K                        |
-| JU1           |     1 | 4-pin header                                                                               |
-| JU2, JU3      |     2 | 2-pin headers                                                                              |
-| R1            |     1 | 1k Ω ±0.1% resistor (0805) IRC PCF-W0805LF-03-1001-B                                       |
-| R2            |     1 | 147k Ω ±0.1% resistor (0805) IRC PCF-W0805LF-03-1473-B                                     |
-| R3, R4        |     2 | 4.99k Ω ±1% resistors (0603)                                                               |
-| R5, R6        |     0 | Not installed, resistors-short (0603)                                                      |
-| R7            |     0 | Not installed, resistor (1206)                                                             |
-| U1            |     1 | MAX4208AUA+ (8-pin µMAX)                                                                   |
-| -             |     3 | Shunts                                                                                     |
-| -             |     1 | PCB: MAX4208 Evaluation Kit+                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K KEMET C0805C106K8PAC |
+| C2, C4, C5 | 3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K KEMET C0402C104K8RACTU |
+| C6, C7 | 0 | Not installed, capacitors (0603) |
+| C8 | 1 | 1000pF ±10%, 16V X5R ceramic capacitor (0402) Murata GRM155R61C102K |
+| JU1 | 1 | 4-pin header |
+| JU2, JU3 | 2 | 2-pin headers |
+| R1 | 1 | 1k Ω ±0.1% resistor (0805) IRC PCF-W0805LF-03-1001-B |
+| R2 | 1 | 147k Ω ±0.1% resistor (0805) IRC PCF-W0805LF-03-1473-B |
+| R3, R4 | 2 | 4.99k Ω ±1% resistors (0603) |
+| R5, R6 | 0 | Not installed, resistors-short (0603) |
+| R7 | 0 | Not installed, resistor (1206) |
+| U1 | 1 | MAX4208AUA+ (8-pin µMAX) |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX4208 Evaluation Kit+ |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -43,20 +43,20 @@ Note: To evaluate a MAX4209 IC featuring internal gain-setting resistors, order 
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4208EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant
 
 ## Part Selection Table
 
-| PART         | GAIN (V/V)   |
-|--------------|--------------|
-| MAX4208AUA+  | Adjustable   |
-| MAX4209TAUA+ | 10           |
-| MAX4209HAUA+ | 100          |
-| MAX4209KAUA+ | 1000         |
+| PART | GAIN (V/V) |
+| - | - |
+| MAX4208AUA+ | Adjustable |
+| MAX4209TAUA+ | 10 |
+| MAX4209HAUA+ | 100 |
+| MAX4209KAUA+ | 1000 |
 
 1
 
@@ -83,10 +83,10 @@ The MAX4208 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE        |
-|-----------------------|--------------|----------------|
-| IRC                   | 361-992-7900 | www.irctt.com  |
-| KEMET Corp.           | 864-963-6300 | www.kemet.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| IRC | 361-992-7900 | www.irctt.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX4208 or MAX4209 when contacting these component suppliers.
@@ -113,10 +113,10 @@ The MAX4208 EV kit jumper JU2 must be configured properly for single-supply or d
 
 ## Table 1. Power-Supply Configuration (Jumper JU2)
 
-| SHUNT POSITION   | VSS PIN          | EV KIT FUNCTION                           |
-|------------------|------------------|-------------------------------------------|
-| Installed        | Connected to GND | Single-supply operation. Power only VDD.  |
-| Not installed    | Not connected    | Dual-supply operation. Power VDD and VSS. |
+| SHUNT POSITION | VSS PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to GND | Single-supply operation. Power only VDD. |
+| Not installed | Not connected | Dual-supply operation. Power VDD and VSS. |
 
 <!-- image -->
 
@@ -150,12 +150,12 @@ where IIN is the maximum current flowing across resistor R7 and 30mV is a sugges
 
 Table 2. Jumpers JU1 and JU3 Configurations
 
-| MODE                                                    | JU1 SHUNT POSITION   | REFIN/MODE PIN                      | JU3 SHUNT POSITION   | REF PIN                       | EV KIT FUNCTION                                                                                                                                                                                                             |
-|---------------------------------------------------------|----------------------|-------------------------------------|----------------------|-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Direct-reference-mode operation                         | 1-2                  | Connected to VSS                    | Installed            | Connected to GND Connected to | JU1 disables the internal REF buffer. JU3 sets the REF voltage to GND. JU1 disables the internal REF buffer. JU3 allows the user to set the REF                                                                             |
-| Shutdown mode                                           | 1-3                  | Connected to VDD                    | -                    | -                             | Entire IC is in shutdown. I CC < 5µA.                                                                                                                                                                                       |
-| Buffered-reference- mode operation (on-board reference) | 1-4                  | Connected to VDD / 2                | Not installed        | Not connected                 | The IC buffers the on-board VDD / 2 onto REF. Do not install JU3 or connect an external source to the REF PCB pad.                                                                                                          |
-| Buffered-reference- mode operation (user reference)     | Not installed        | Connected to user reference voltage | Not installed        | Not connected                 | The IC buffers a user reference voltage onto REF. Apply a user reference voltage to the REFIN/MODE PCB pad in the range of VSS + 200mV and VDD - 1.6V. Do not install JU3 or connect an external source to the REF PCB pad. |
+| MODE | JU1 SHUNT POSITION | REFIN/MODE PIN | JU3 SHUNT POSITION | REF PIN | EV KIT FUNCTION |
+| - | - | - | - | - | - |
+| Direct-reference-mode operation | 1-2 | Connected to VSS | Installed | Connected to GND Connected to | JU1 disables the internal REF buffer. JU3 sets the REF voltage to GND. JU1 disables the internal REF buffer. JU3 allows the user to set the REF |
+| Shutdown mode | 1-3 | Connected to VDD | - | - | Entire IC is in shutdown. I CC < 5µA. |
+| Buffered-reference- mode operation (on-board reference) | 1-4 | Connected to VDD / 2 | Not installed | Not connected | The IC buffers the on-board VDD / 2 onto REF. Do not install JU3 or connect an external source to the REF PCB pad. |
+| Buffered-reference- mode operation (user reference) | Not installed | Connected to user reference voltage | Not installed | Not connected | The IC buffers a user reference voltage onto REF. Apply a user reference voltage to the REFIN/MODE PCB pad in the range of VSS + 200mV and VDD - 1.6V. Do not install JU3 or connect an external source to the REF PCB pad. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -19,11 +19,11 @@ Under severe fault or failure conditions, this EV kit may dissipate  large  amou
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1            |     1 | 330µF, 50V electrolytic capacitor (12.5mm x 13.5mm) Panasonic EEVFK1H331Q |
-| C2            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K        |
-| C3, C10       |     2 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 330µF, 50V electrolytic capacitor (12.5mm x 13.5mm) Panasonic EEVFK1H331Q |
+| C2 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C3, C10 | 2 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K |
 
 ## Features
 
@@ -49,15 +49,15 @@ Under severe fault or failure conditions, this EV kit may dissipate  large  amou
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15005AEVKIT+ | EV Kit |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C4            |     1 | 100pF ±2%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101G   |
-| C5            |     1 | 1000pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H102J  |
-| C6            |     1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GMR188R71H472K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4 | 1 | 100pF ±2%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101G |
+| C5 | 1 | 1000pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H102J |
+| C6 | 1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GMR188R71H472K |
 
 <!-- image -->
 
@@ -65,22 +65,22 @@ Under severe fault or failure conditions, this EV kit may dissipate  large  amou
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C7            |     1 | 47pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J      |
-| C8            |     1 | 0.68µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM219R71C684K   |
-| C9            |     1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J     |
-| C11           |     1 | 2200pF ±10%, 100V X7R ceramic capacitor (0603) Murata GRM188R72A222K  |
-| C12, C14      |     2 | 100pF ±10%, 63V C0G ceramic capacitors (1206) TKD C3216C0G2J101K      |
-| C13           |     1 | 10µF, 200V electrolytic capacitor (10mm x 10.5mm) SANYO 200CE10FS     |
-| C15           |     1 | 22µF, 80V electrolytic capacitor (8mm x 10.2mm) Panasonic EEEFK1K220P |
-| C16           |     1 | 330µF, 6.3V electrolytic capacitor (8mm x 10.5mm) SANYO 6CE330EX      |
-| C17           |     1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0603) AVX 0603ZD225MAT         |
-| C18           |     1 | 4700pF ±10%, 100V X7R ceramic capacitor (0805) Murata GRM219R72A472K  |
-| D1            |     1 | 100V, 1A super-fast diode (SMA) Diodes Inc. ES1B-13-F                 |
-| D2            |     1 | 600V, 1A super-fast diode (SMB) Diodes Inc. MURS160-F                 |
-| D3            |     1 | 400V, 1A super-fast diode (SMA) Diodes Inc. MURS140-13-F              |
-| D4            |     1 | 40V, 3A Schottky diode (SMA) Diodes Inc. B340A-13-F                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7 | 1 | 47pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J |
+| C8 | 1 | 0.68µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM219R71C684K |
+| C9 | 1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J |
+| C11 | 1 | 2200pF ±10%, 100V X7R ceramic capacitor (0603) Murata GRM188R72A222K |
+| C12, C14 | 2 | 100pF ±10%, 63V C0G ceramic capacitors (1206) TKD C3216C0G2J101K |
+| C13 | 1 | 10µF, 200V electrolytic capacitor (10mm x 10.5mm) SANYO 200CE10FS |
+| C15 | 1 | 22µF, 80V electrolytic capacitor (8mm x 10.2mm) Panasonic EEEFK1K220P |
+| C16 | 1 | 330µF, 6.3V electrolytic capacitor (8mm x 10.5mm) SANYO 6CE330EX |
+| C17 | 1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0603) AVX 0603ZD225MAT |
+| C18 | 1 | 4700pF ±10%, 100V X7R ceramic capacitor (0805) Murata GRM219R72A472K |
+| D1 | 1 | 100V, 1A super-fast diode (SMA) Diodes Inc. ES1B-13-F |
+| D2 | 1 | 600V, 1A super-fast diode (SMB) Diodes Inc. MURS160-F |
+| D3 | 1 | 400V, 1A super-fast diode (SMA) Diodes Inc. MURS140-13-F |
+| D4 | 1 | 40V, 3A Schottky diode (SMA) Diodes Inc. B340A-13-F |
 
 Evaluates: MAX15005A, MAX15005B,
 
@@ -88,52 +88,52 @@ MAX15005C, MAX15005D, MAX15004A,
 
 MAX15004B, MAX15004C, MAX15004D
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                          |
-|---------------|-------|------------------------------------------------------------------------------------------------------|
-| D5            |     1 | 8.2V, 350mW ±5% Zener diode (SOT23) Central Semiconductor CMPZ5237B                                  |
-| JU1, JU2      |     2 | 2-pin headers                                                                                        |
-| JU3           |     1 | 3-pin header                                                                                         |
-| N1            |     1 | 80V, 1.4A n-channel MOSFET (8-pin SO) Vishay Si4896DY-T1-E3                                          |
-| R1            |     1 | 11.5kΩ ±1% resistor (0603)                                                                           |
-| R2            |     1 | 560Ω ±5% resistor (1210)                                                                             |
-| R3            |     1 | 51Ω ±5% resistor (0805)                                                                              |
-| R4            |     1 | 402kΩ ±1% resistor (0603)                                                                            |
-| R5            |     1 | 1kΩ ±5% resistor (0603)                                                                              |
-| R6            |     1 | 0.070Ω ±1% power resistor (2010) IRC LRC-LR2010LF-01-R070-F                                          |
-| R7            |     1 | 510Ω ±5% resistor (1206)                                                                             |
-| R8            |     1 | 100kΩ ±5% resistor (1206)                                                                            |
-| R9            |     1 | 220Ω ±5% resistor (1206)                                                                             |
-| R10           |     1 | 36kΩ ±5% resistor (1206)                                                                             |
-| R11           |     1 | 1.33MΩ ±1% resistor (0603)                                                                           |
-| R12           |     1 | 12.1kΩ ±1% resistor (0603)                                                                           |
-| R13           |     1 | 118kΩ ±1% resistor (0603)                                                                            |
-| R14           |     1 | 1.33kΩ ±1% resistor (0603)                                                                           |
-| R15           |     1 | 100Ω ±5% resistor (0805)                                                                             |
-| R16           |     1 | 10Ω ±5% resistor (1210)                                                                              |
-| R17           |     1 | 187kΩ ±1% resistor (0603)                                                                            |
-| R18           |     1 | 47.5kΩ ±1% resistor (0603)                                                                           |
-| R19           |     1 | 10kΩ ±5% resistor (0805)                                                                             |
-| R20           |     1 | 232kΩ ±1% resistor (0603)                                                                            |
-| T1            |     1 | 15µH, 10W, 1:3.438:2.813:0.188 turn, 100kHz transformer (10-pin gull wing) Coiltronics CTX03-17677-R |
-| U1            |     1 | MAX15005CAUE/V+ (16-pin TSSOP-EP)                                                                    |
-| -             |     2 | Shunts (JU1, JU2, JU3)                                                                               |
-| -             |     1 | PCB: MAX15005A Evaluation Kit+                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D5 | 1 | 8.2V, 350mW ±5% Zener diode (SOT23) Central Semiconductor CMPZ5237B |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3 | 1 | 3-pin header |
+| N1 | 1 | 80V, 1.4A n-channel MOSFET (8-pin SO) Vishay Si4896DY-T1-E3 |
+| R1 | 1 | 11.5kΩ ±1% resistor (0603) |
+| R2 | 1 | 560Ω ±5% resistor (1210) |
+| R3 | 1 | 51Ω ±5% resistor (0805) |
+| R4 | 1 | 402kΩ ±1% resistor (0603) |
+| R5 | 1 | 1kΩ ±5% resistor (0603) |
+| R6 | 1 | 0.070Ω ±1% power resistor (2010) IRC LRC-LR2010LF-01-R070-F |
+| R7 | 1 | 510Ω ±5% resistor (1206) |
+| R8 | 1 | 100kΩ ±5% resistor (1206) |
+| R9 | 1 | 220Ω ±5% resistor (1206) |
+| R10 | 1 | 36kΩ ±5% resistor (1206) |
+| R11 | 1 | 1.33MΩ ±1% resistor (0603) |
+| R12 | 1 | 12.1kΩ ±1% resistor (0603) |
+| R13 | 1 | 118kΩ ±1% resistor (0603) |
+| R14 | 1 | 1.33kΩ ±1% resistor (0603) |
+| R15 | 1 | 100Ω ±5% resistor (0805) |
+| R16 | 1 | 10Ω ±5% resistor (1210) |
+| R17 | 1 | 187kΩ ±1% resistor (0603) |
+| R18 | 1 | 47.5kΩ ±1% resistor (0603) |
+| R19 | 1 | 10kΩ ±5% resistor (0805) |
+| R20 | 1 | 232kΩ ±1% resistor (0603) |
+| T1 | 1 | 15µH, 10W, 1:3.438:2.813:0.188 turn, 100kHz transformer (10-pin gull wing) Coiltronics CTX03-17677-R |
+| U1 | 1 | MAX15005CAUE/V+ (16-pin TSSOP-EP) |
+| - | 2 | Shunts (JU1, JU2, JU3) |
+| - | 1 | PCB: MAX15005A Evaluation Kit+ |
 
 ## MAX15005A Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER                            | PHONE        | WEBSITE             |
-|-------------------------------------|--------------|---------------------|
-| AVX Corp.                           | 843-946-0238 | www.avxcorp.com     |
-| Central Semiconductor               | 631-435-1110 | www.centralsemi.com |
-| Cooper Electronic Tech./Coiltronics | 561-752-5000 | www.cooperet.com    |
-| Diodes Inc.                         | 805-446-4800 | www.diodes.com      |
-| IRC                                 | 361-992-7900 | www.irctt.com       |
-| Murata Mfg. Co., Ltd.               | 770-436-1300 | www.murata.com      |
-| Panasonic Corp.                     | 714-373-7366 | www.panasonic.com   |
-| SANYO Corp.                         | 619-661-6322 | www.sanyodevice.com |
-| Vishay                              | 402-563-6866 | www.vishay.com      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Cooper Electronic Tech./Coiltronics | 561-752-5000 | www.cooperet.com |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| IRC | 361-992-7900 | www.irctt.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
+| SANYO Corp. | 619-661-6322 | www.sanyodevice.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX15005A when contacting these component suppliers.
 
@@ -187,11 +187,11 @@ The MAX15005C EV kit features a jumper (JU1) that can be used to shut down the f
 
 Table 1. Jumper JU1 Shutdown Mode
 
-| SHUNT POSITION   | ON/ OFF PIN                                          | MAX15005A EV KIT OUTPUT   |
-|------------------|------------------------------------------------------|---------------------------|
-| Installed        | UVLO resistors R17 and R18 determine startup voltage | MAX15005A enabled         |
-| Not installed    | Pulled low to PGND through resistor R18              | Shutdown mode             |
-| Not installed    | Relay contacts connected between JU1 pin 2           | Remote mode               |
+| SHUNT POSITION | ON/ OFF PIN | MAX15005A EV KIT OUTPUT |
+| - | - | - |
+| Installed | UVLO resistors R17 and R18 determine startup voltage | MAX15005A enabled |
+| Not installed | Pulled low to PGND through resistor R18 | Shutdown mode |
+| Not installed | Relay contacts connected between JU1 pin 2 | Remote mode |
 
 ## SYNC Mode
 
@@ -214,10 +214,10 @@ MAX15004B, MAX15004C, MAX15004D
 
 Table 2. Jumper JU2 SYNC Mode Functions
 
-| SHUNT POSITION   | SYNC PIN                                                                             | MAX15005A OPERATING MODE                                           |
-|------------------|--------------------------------------------------------------------------------------|--------------------------------------------------------------------|
-| Installed        | Connected to SGND                                                                    | Internal clock mode (100kHz set by R1 and C5)                      |
-| Not installed    | Connected to an external TTL/CMOS square-wave clock source at the SYNC and SGND pads | Synchronization mode (synchronized to an external clock frequency) |
+| SHUNT POSITION | SYNC PIN | MAX15005A OPERATING MODE |
+| - | - | - |
+| Installed | Connected to SGND | Internal clock mode (100kHz set by R1 and C5) |
+| Not installed | Connected to an external TTL/CMOS square-wave clock source at the SYNC and SGND pads | Synchronization mode (synchronized to an external clock frequency) |
 
 ## Evaluating Other Current Limits, Input UVLO, and Output OVP Shutdown
 
@@ -261,11 +261,11 @@ where  OVP  is  the  desired  voltage  that  the  circuit  shut -down is at and 
 
 Table 3. Jumper JU3 OVP Shutdown
 
-| SHUNT POSITION   | OVI PIN              | OVP OPERATION                            |
-|------------------|----------------------|------------------------------------------|
-| 1-2              | Sense VIN input      | Input overvoltage protection (load dump) |
-| 2-3*)            | Sense V_ANODE output | Output overvoltage protection            |
-| Not installed    | No sensing           | OVP disabled                             |
+| SHUNT POSITION | OVI PIN | OVP OPERATION |
+| - | - | - |
+| 1-2 | Sense VIN input | Input overvoltage protection (load dump) |
+| 2-3*) | Sense V_ANODE output | Output overvoltage protection |
+| Not installed | No sensing | OVP disabled |
 
 * Default position.
 
@@ -307,10 +307,10 @@ Figure 4. MAX15005A EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/07            | Initial Release                                                                                                                                                                                                                                                                                                                                                                                                 | -               |
-|                 1 | 7/20            | Add insert roots to each page header - Evaluates: MAX15005B, MAX15005C, MAX15005D, MAX15004A, MAX15004B, MAX15004C, MAX15004D. Update Component List - U1 description to MAX15005CAUE/V+. Add in MAX15005C to following sections - General Description , Detailed Descrip- tion , Sync Mode , Evaluating Other Current Limits, Input UVLO, and Output OVP Shutdown , and Figure 1: MAX15005A EV Kit Schematic . | All 1-6         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/07 | Initial Release | - |
+| 1 | 7/20 | Add insert roots to each page header - Evaluates: MAX15005B, MAX15005C, MAX15005D, MAX15004A, MAX15004B, MAX15004C, MAX15004D. Update Component List - U1 description to MAX15005CAUE/V+. Add in MAX15005C to following sections - General Description , Detailed Descrip- tion , Sync Mode , Evaluating Other Current Limits, Input UVLO, and Output OVP Shutdown , and Figure 1: MAX15005A EV Kit Schematic . | All 1-6 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://w.maximintegrated.com/en/storefront/storefront.html.
 

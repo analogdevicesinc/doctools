@@ -13,11 +13,11 @@ Under severe fault or failure conditions, this EV kit may dissipate  large  amou
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C1            |     1 | 100pF ±20%, 25V X7R ceramic capacitor (0603) AVX 06033C101MAT2A                      |
-| C2            |     1 | 22µF ±20%, 100V aluminum electrolytic capacitor (8mm diameter) Panasonic EEEFK2A220P |
-| C3            |     1 | 2.2µF ±10%, 100V X7R ceramic capacitor (1210) Murata GRM32ER72A225K                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100pF ±20%, 25V X7R ceramic capacitor (0603) AVX 06033C101MAT2A |
+| C2 | 1 | 22µF ±20%, 100V aluminum electrolytic capacitor (8mm diameter) Panasonic EEEFK2A220P |
+| C3 | 1 | 2.2µF ±10%, 100V X7R ceramic capacitor (1210) Murata GRM32ER72A225K |
 
 ## MAX17598 in Active-Clamp Forward Converter Topology
 
@@ -34,11 +34,11 @@ Under severe fault or failure conditions, this EV kit may dissipate  large  amou
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C4            |     1 | 330µF ±20%, 6.3V aluminum electrolytic capacitor (7.3mm x 4.3mm x 2.8mm) SANYO 6TPF330M9L |
-| C5, C6        |     2 | 47µF ±10%, 6.3V X7R ceramic capacitors (1210) Murata GCM32ER70J476K                       |
-| C7, C20       |     2 | 4.7µF ±10%, 50V X7R ceramic capacitors (1206) Murata GRM31CR71H475K                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4 | 1 | 330µF ±20%, 6.3V aluminum electrolytic capacitor (7.3mm x 4.3mm x 2.8mm) SANYO 6TPF330M9L |
+| C5, C6 | 2 | 47µF ±10%, 6.3V X7R ceramic capacitors (1210) Murata GCM32ER70J476K |
+| C7, C20 | 2 | 4.7µF ±10%, 50V X7R ceramic capacitors (1206) Murata GRM31CR71H475K |
 
 <!-- image -->
 
@@ -46,72 +46,72 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C8, C18       |     2 | 0.47µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E474K |
-| C9            |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM219R71E105K     |
-| C10           |     1 | 22nF ±10%, 250V X7R ceramic capacitor (0805) TDK C2012X7R2E223K      |
-| C11           |     1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K |
-| C12           |     0 | Not installed, ceramic capacitor-short (PCB trace)                   |
-| C13, C17      |     0 | Not installed, ceramic capacitors (0603)                             |
-| C14           |     1 | 2.2nF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H222K      |
-| C15           |     1 | 1000pF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E102K  |
-| C16           |     1 | 100nF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K   |
-| C19           |     1 | 33nF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K    |
-| D1-D4         |     4 | 100V, 300mA fast-switching diodes (SOD123) Diodes Inc. 1N4148W-7-F   |
-| L1            |     1 | 10mH, 20mA inductor (6.6mm x 4.45mm) API Delevan SDS680R-106M        |
-| L2            |     1 | 1.5µH, 16.8A inductor Coilcraft SER1410-152ME                        |
-| N1, N2        |     2 | 25V, 58A n-channel MOSFETs (8 PG-TDSON) Infineon BSC050NE2LS         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8, C18 | 2 | 0.47µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E474K |
+| C9 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM219R71E105K |
+| C10 | 1 | 22nF ±10%, 250V X7R ceramic capacitor (0805) TDK C2012X7R2E223K |
+| C11 | 1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K |
+| C12 | 0 | Not installed, ceramic capacitor-short (PCB trace) |
+| C13, C17 | 0 | Not installed, ceramic capacitors (0603) |
+| C14 | 1 | 2.2nF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H222K |
+| C15 | 1 | 1000pF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E102K |
+| C16 | 1 | 100nF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| C19 | 1 | 33nF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| D1-D4 | 4 | 100V, 300mA fast-switching diodes (SOD123) Diodes Inc. 1N4148W-7-F |
+| L1 | 1 | 10mH, 20mA inductor (6.6mm x 4.45mm) API Delevan SDS680R-106M |
+| L2 | 1 | 1.5µH, 16.8A inductor Coilcraft SER1410-152ME |
+| N1, N2 | 2 | 25V, 58A n-channel MOSFETs (8 PG-TDSON) Infineon BSC050NE2LS |
 
 ## MAX17598 in Active-Clamp Forward Converter Topology
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| N3            |     1 | 150V, 4.1A n-channel MOSFET (8 SO) Fairchild FDS86242                                   |
-| P1            |     1 | -150V, -530mA p-channel MOSFET (3 SOT23) Vishay Siliconix Si2325DS-T1-GE3               |
-| R1            |     1 | 221kΩ ±1% resistor (0805)                                                               |
-| R2, R3        |     2 | 10Ω ±1% resistors (0603)                                                                |
-| R9, R12       |     2 | 0Ω ±5% resistors (0603)                                                                 |
-| R4            |     1 | 24.9kΩ ±1% resistor (0603)                                                              |
-| R5            |     1 | 1.6MΩ ±1% resistor (0805)                                                               |
-| R6, R13       |     2 | 10kΩ ±1% resistors (0603)                                                               |
-| R7            |     1 | 35.7kΩ ±1% resistor (0603)                                                              |
-| R8            |     1 | 20kΩ ±1% resistor (0603)                                                                |
-| R10           |     1 | 221Ω ±1% resistor (0603)                                                                |
-| R11, R23      |     2 | 49.9kΩ ±1% resistors (0603)                                                             |
-| R14           |     1 | 10kΩ ±1% resistor (0603)                                                                |
-| R15, R16, R20 |     0 | Not installed, resistors (0603)                                                         |
-| R17           |     1 | 470Ω ±1% resistor (0603)                                                                |
-| R18           |     1 | 28.7kΩ ±1% resistor (0603)                                                              |
-| R19           |     1 | 100Ω ±1% resistor (0603)                                                                |
-| R21           |     1 | 0.1Ω ±1% resistor (1206) Panasonic ERJ-8BWFR100V                                        |
-| R22           |     1 | 30kΩ ±1% resistor (0603)                                                                |
-| R24           |     1 | 22kΩ ±1% resistor (0603)                                                                |
-| T1            |     1 | 100µH, 1.5A, 1:0.2:0.7 transformer (EFD20) Coilcraft MA5638-BL                          |
-| U1            |     1 | Peak-current-mode, active-clamp forward PWM controller (16 TQFN-EP*) Maxim MAX17598ATE+ |
-| U2            |     1 | Phototransistor (4PIN, SO) Avago ACPL-217-56AE                                          |
-| U3            |     1 | 1.24V 0.5% shunt regulator (3 SOT23) Diodes Inc. TLV431BFTA                             |
-| -             |     1 | PCB: MAX17598 EVALUATION KIT                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N3 | 1 | 150V, 4.1A n-channel MOSFET (8 SO) Fairchild FDS86242 |
+| P1 | 1 | -150V, -530mA p-channel MOSFET (3 SOT23) Vishay Siliconix Si2325DS-T1-GE3 |
+| R1 | 1 | 221kΩ ±1% resistor (0805) |
+| R2, R3 | 2 | 10Ω ±1% resistors (0603) |
+| R9, R12 | 2 | 0Ω ±5% resistors (0603) |
+| R4 | 1 | 24.9kΩ ±1% resistor (0603) |
+| R5 | 1 | 1.6MΩ ±1% resistor (0805) |
+| R6, R13 | 2 | 10kΩ ±1% resistors (0603) |
+| R7 | 1 | 35.7kΩ ±1% resistor (0603) |
+| R8 | 1 | 20kΩ ±1% resistor (0603) |
+| R10 | 1 | 221Ω ±1% resistor (0603) |
+| R11, R23 | 2 | 49.9kΩ ±1% resistors (0603) |
+| R14 | 1 | 10kΩ ±1% resistor (0603) |
+| R15, R16, R20 | 0 | Not installed, resistors (0603) |
+| R17 | 1 | 470Ω ±1% resistor (0603) |
+| R18 | 1 | 28.7kΩ ±1% resistor (0603) |
+| R19 | 1 | 100Ω ±1% resistor (0603) |
+| R21 | 1 | 0.1Ω ±1% resistor (1206) Panasonic ERJ-8BWFR100V |
+| R22 | 1 | 30kΩ ±1% resistor (0603) |
+| R24 | 1 | 22kΩ ±1% resistor (0603) |
+| T1 | 1 | 100µH, 1.5A, 1:0.2:0.7 transformer (EFD20) Coilcraft MA5638-BL |
+| U1 | 1 | Peak-current-mode, active-clamp forward PWM controller (16 TQFN-EP*) Maxim MAX17598ATE+ |
+| U2 | 1 | Phototransistor (4PIN, SO) Avago ACPL-217-56AE |
+| U3 | 1 | 1.24V 0.5% shunt regulator (3 SOT23) Diodes Inc. TLV431BFTA |
+| - | 1 | PCB: MAX17598 EVALUATION KIT |
 
 ## MAX17598 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| API Delevan                            | 408-865-0344 | www.delevan.com             |
-| AVX Corporation                        | 843-946-0238 | www.avx.com                 |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Infineon TechnologiesAG                | 919-998-5334 | www.infineon.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| API Delevan | 408-865-0344 | www.delevan.com |
+| AVX Corporation | 843-946-0238 | www.avx.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Infineon TechnologiesAG | 919-998-5334 | www.infineon.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyo.com               |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17598ATE when contacting these component suppliers.
 
@@ -267,8 +267,8 @@ Figure 8. MAX17598 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17598EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -277,10 +277,10 @@ Figure 8. MAX17598 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                     | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------|-----------------|
-|                 0 | 2/13            | Initial release                 | -               |
-|                 1 | 4/14            | Updated R2, R3 component values | 2, 6            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/13 | Initial release | - |
+| 1 | 4/14 | Updated R2, R3 component values | 2, 6 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

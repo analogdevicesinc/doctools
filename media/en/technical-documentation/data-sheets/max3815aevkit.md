@@ -13,27 +13,27 @@ Power is delivered to the board through an external wallplug transformer, which 
 
 ## Ordering Information
 
-| PART               | TYPE   |
-|--------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3815AEVKIT-HDMI | EV Kit |
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                |
-|----------------------|-------|--------------------------------------------|
-| C1                   |     1 | 0.033 F F Q 10% ceramic capacitor (0402)   |
-| C2-C9                |     8 | 0.1 F F Q 10% ceramic capacitors (0402)    |
-| C11, C12             |     2 | 2.2 F F Q 20% tantalum capacitors (B case) |
-| C13, C14             |     2 | 10 F F Q 10% ceramic capacitors (0805)     |
-| D1, D2               |     2 | Red LEDs                                   |
-| J1, J2               |     2 | HDMI connectors Molex 500254-1927          |
-| J3                   |     1 | 2.5mm power jack CUI PJ-002B               |
-| J4, J5               |     2 | Test points                                |
-| L1                   |     1 | Ferrite bead (0603) Murata BLM18HG102      |
-| P1                   |     1 | 5k I dial potentiometer                    |
-| Q1                   |     1 | pnp transistor (SOT23) Zetex FMMT591A      |
-| R1, R10, R11, R18    |     0 | Not installed, resistors                   |
-| R2, R3, R4, R20, R21 |     5 | 4.7k I Q 5% resistors (0402)               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.033 F F Q 10% ceramic capacitor (0402) |
+| C2-C9 | 8 | 0.1 F F Q 10% ceramic capacitors (0402) |
+| C11, C12 | 2 | 2.2 F F Q 20% tantalum capacitors (B case) |
+| C13, C14 | 2 | 10 F F Q 10% ceramic capacitors (0805) |
+| D1, D2 | 2 | Red LEDs |
+| J1, J2 | 2 | HDMI connectors Molex 500254-1927 |
+| J3 | 1 | 2.5mm power jack CUI PJ-002B |
+| J4, J5 | 2 | Test points |
+| L1 | 1 | Ferrite bead (0603) Murata BLM18HG102 |
+| P1 | 1 | 5k I dial potentiometer |
+| Q1 | 1 | pnp transistor (SOT23) Zetex FMMT591A |
+| R1, R10, R11, R18 | 0 | Not installed, resistors |
+| R2, R3, R4, R20, R21 | 5 | 4.7k I Q 5% resistors (0402) |
 
 TMDS is a registered trademark of Silicon Image, Inc.
 
@@ -43,19 +43,19 @@ HDMI is a trademark of HDMI Licensing, LLC.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| R7, R8        |     2 | 200 I Q 5% resistors (0402)                                                                  |
-| R12           |     1 | 4.99k I Q 1% resistor (0402)                                                                 |
-| R13-R16       |     4 | 267 I Q 1% resistors (0402)                                                                  |
-| R17, R19      |     2 | 10k I Q 5% resistors (0402)                                                                  |
-| R22, R23      |     2 | 3.3k I Q 5% resistors (0402)                                                                 |
-| SW1, SW2, SW4 |     3 | SPDT switches                                                                                |
-| U1            |     1 | TMDS digital video equalizer for DVI/HDMI cables (48 TQFP-EP*) Maxim MAX3815ACCM+            |
-| U2            |     1 | I 2 C 2-wire extender for DDC in DVI, HDMI, and VGA interfaces Maxim MAX3816ACUE+ (16 TSSOP) |
-| U3            |     1 | 20 I , 300MHz bandwidth, dual SPDT analog switch (10 F MAX M ) Maxim MAX4719EUB+             |
-| U4            |     1 | Low-dropout, 300mA linear regulator (8 F MAX) Maxim MAX8860EUA33+                            |
-| -             |     1 | PCB: MAX3815A-HDMI EVKIT+ REV A                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7, R8 | 2 | 200 I Q 5% resistors (0402) |
+| R12 | 1 | 4.99k I Q 1% resistor (0402) |
+| R13-R16 | 4 | 267 I Q 1% resistors (0402) |
+| R17, R19 | 2 | 10k I Q 5% resistors (0402) |
+| R22, R23 | 2 | 3.3k I Q 5% resistors (0402) |
+| SW1, SW2, SW4 | 3 | SPDT switches |
+| U1 | 1 | TMDS digital video equalizer for DVI/HDMI cables (48 TQFP-EP*) Maxim MAX3815ACCM+ |
+| U2 | 1 | I 2 C 2-wire extender for DDC in DVI, HDMI, and VGA interfaces Maxim MAX3816ACUE+ (16 TSSOP) |
+| U3 | 1 | 20 I , 300MHz bandwidth, dual SPDT analog switch (10 F MAX M ) Maxim MAX4719EUB+ |
+| U4 | 1 | Low-dropout, 300mA linear regulator (8 F MAX) Maxim MAX8860EUA33+ |
+| - | 1 | PCB: MAX3815A-HDMI EVKIT+ REV A |
 
 ## Features
 
@@ -73,10 +73,10 @@ HDMI is a trademark of HDMI Licensing, LLC.
 
 ## Component Suppliers
 
-| SUPPLIER             | PHONE        | WEBSITE         |
-|----------------------|--------------|-----------------|
-| AVX Corporation      | 843-946-0238 | www.avxcorp.com |
-| Zetex Semiconductors | 631-543-7100 | www.zetex.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Zetex Semiconductors | 631-543-7100 | www.zetex.com |
 
 Note: Indicate that you are using the MAX3815A when contacting these component suppliers.
 
@@ -95,17 +95,17 @@ For evaluation of the MAX3815A and MAX3816A, configure the EV kit as follows:
 
 ## Table 1. Adjustment and Control Descriptions (see the Quick Start section first)
 
-| COMPONENT   | NAME            | FUNCTION                                                                                                                                                                                                                                                                                                                                       |
-|-------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| D1          | CLK LOSS        | This LED turns on when the MAX3815A does not detect a TMDS clock signal.                                                                                                                                                                                                                                                                       |
-| D2          | POWER           | This LED turns on when power is supplied to the EV kit.                                                                                                                                                                                                                                                                                        |
-| J3          | -               | 2.5mm power supply jack for wall-plug AC-DC transformer.                                                                                                                                                                                                                                                                                       |
-| J4          | +5V             | If the plug-in DC power supply is not used, a +5V power supply can be connected at J4 (+5V) and J5 (GND).                                                                                                                                                                                                                                      |
-| J5          | GND             | See above.                                                                                                                                                                                                                                                                                                                                     |
-| P1          | MANUAL EQ SET   | When manual control of the equalizer has been selected using SW4, the level of equalization can be controlled using P1. Turning the potentiometer clockwise increases the amount of high-frequency boost applied to the input signal. Turning the potentiometer counterclockwise reduces the high-frequency boost applied to the input signal. |
-| SW1         | MAX3816A ENABLE | This switch enables/disables the MAX3816A. If the MAX3816A is disabled, SW2 (MAX3816A CONFIG) should be set to parallel mode (PAR) in order for the DDC signals to pass through the board.                                                                                                                                                     |
-| SW2         | MAX3816A CONFIG | This switch configures the MAX3816A's MODE pin and the routing of the SDA and SCL signals through the board. In parallel mode (PAR), the signals pass through the board as well as connect to the MAX3816A. Refer to the MAX3816A IC data sheet for more information on parallel (PAR) and series (SER) modes.                                 |
-| SW4         | EQ CONTROL      | Slide the switch to the left (MANUAL) to manually control the level of equalization of the MAX3815A. Slide it to the right (AUTO) to have the MAX3815A automatically control the level of equalization.                                                                                                                                        |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| D1 | CLK LOSS | This LED turns on when the MAX3815A does not detect a TMDS clock signal. |
+| D2 | POWER | This LED turns on when power is supplied to the EV kit. |
+| J3 | - | 2.5mm power supply jack for wall-plug AC-DC transformer. |
+| J4 | +5V | If the plug-in DC power supply is not used, a +5V power supply can be connected at J4 (+5V) and J5 (GND). |
+| J5 | GND | See above. |
+| P1 | MANUAL EQ SET | When manual control of the equalizer has been selected using SW4, the level of equalization can be controlled using P1. Turning the potentiometer clockwise increases the amount of high-frequency boost applied to the input signal. Turning the potentiometer counterclockwise reduces the high-frequency boost applied to the input signal. |
+| SW1 | MAX3816A ENABLE | This switch enables/disables the MAX3816A. If the MAX3816A is disabled, SW2 (MAX3816A CONFIG) should be set to parallel mode (PAR) in order for the DDC signals to pass through the board. |
+| SW2 | MAX3816A CONFIG | This switch configures the MAX3816A's MODE pin and the routing of the SDA and SCL signals through the board. In parallel mode (PAR), the signals pass through the board as well as connect to the MAX3816A. Refer to the MAX3816A IC data sheet for more information on parallel (PAR) and series (SER) modes. |
+| SW4 | EQ CONTROL | Slide the switch to the left (MANUAL) to manually control the level of equalization of the MAX3815A. Slide it to the right (AUTO) to have the MAX3815A automatically control the level of equalization. |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

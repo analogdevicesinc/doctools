@@ -3,16 +3,16 @@
 
 The MAX3886 evaluation kit (EV kit) is a fully assembled and tested demonstration board that simplifies evaluation of the MAX3886 BPON/GPON CDR with serializer/ deserializer.  The  EV  kit  operates  from  a  single  +3.3V supply and includes the external components necessary for testing all the MAX3886 functions.
 
-| DESIGNATION                                              |   QTY | DESCRIPTION                                                  |
-|----------------------------------------------------------|-------|--------------------------------------------------------------|
-| C1                                                       |     1 | 33µF ± 5% tantalum capacitor (B case) AVX TAJB336K010R       |
-| C2-C6, C9, C43, C44                                      |     8 | 0.1µF ± 10% ceramic capacitors (0402) Murata GRM155R61A104K  |
-| C7                                                       |     1 | 2.2µF ± 10% ceramic capacitor (0805) Murata GRM21BR71A225K   |
-| C8                                                       |     1 | 0.1µF ± 10% ceramic capacitor (0603) Murata GRM188R71E104K   |
-| C11, C12, C13, C23, C28, C32-C36, C47, C48               |    12 | 0.22µF ± 10% ceramic capacitors (0402) Murata GRM155R60J224K |
-| C27                                                      |     1 | 0.27µF ± 5% ceramic capacitor (0603) Panasonic ECJ-1VB0J274K |
-| C63                                                      |     1 | 10pF ± 10% ceramic capacitor (0603) Murata GRM1885C1H100J    |
-| J1, J2, J3, J9-J12, J14, J15, J19, J20, J22-J30, J33-J36 |    24 | SMB connectors, PC mount Johnson 131-1701-201                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33µF ± 5% tantalum capacitor (B case) AVX TAJB336K010R |
+| C2-C6, C9, C43, C44 | 8 | 0.1µF ± 10% ceramic capacitors (0402) Murata GRM155R61A104K |
+| C7 | 1 | 2.2µF ± 10% ceramic capacitor (0805) Murata GRM21BR71A225K |
+| C8 | 1 | 0.1µF ± 10% ceramic capacitor (0603) Murata GRM188R71E104K |
+| C11, C12, C13, C23, C28, C32-C36, C47, C48 | 12 | 0.22µF ± 10% ceramic capacitors (0402) Murata GRM155R60J224K |
+| C27 | 1 | 0.27µF ± 5% ceramic capacitor (0603) Panasonic ECJ-1VB0J274K |
+| C63 | 1 | 10pF ± 10% ceramic capacitor (0603) Murata GRM1885C1H100J |
+| J1, J2, J3, J9-J12, J14, J15, J19, J20, J22-J30, J33-J36 | 24 | SMB connectors, PC mount Johnson 131-1701-201 |
 
 <!-- image -->
 
@@ -27,25 +27,25 @@ The MAX3886 evaluation kit (EV kit) is a fully assembled and tested demonstratio
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3886EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                 |   QTY | DESCRIPTION                                                                           |
-|---------------------------------------------|-------|---------------------------------------------------------------------------------------|
-| J5-J8, J21, J37, J38                        |     7 | SMA connectors, edge-mount, tab center Johnson 142-0701-851                           |
-| JU1-JU4                                     |     4 | 1 x 3-pin headers (0.1in centers) Sullins PEC36SAAN                                   |
-| R1-R4, R7, R12, R13, R49, R55, R56, R69-R76 |    18 | 0 ± 5% resistors (0402)                                                               |
-| R8                                          |     1 | 100 ± 1% resistor (0402)                                                              |
-| R61                                         |     0 | Not installed                                                                         |
-| R66                                         |     1 | 49.9 ± 1% resistor (0603)                                                             |
-| TP1-TP6, J16, J17                           |     8 | Test points Keystone 5000                                                             |
-| U1                                          |     1 | Multirate CDR with integrated serializer/deserializer (56-pin TQFN) Maxim MAX3886ETN+ |
-| X2                                          |     1 | 19.4400MHz SMD crystal, 18pF Citizen CS20-19.440MABJTR                                |
-| None                                        |     4 | Shunts for JU1-JU4 Sullins SSC02SYAN                                                  |
-| None                                        |     1 | PCB: MAX3886 EV Kit+ Circuit Board, Rev A                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J5-J8, J21, J37, J38 | 7 | SMA connectors, edge-mount, tab center Johnson 142-0701-851 |
+| JU1-JU4 | 4 | 1 x 3-pin headers (0.1in centers) Sullins PEC36SAAN |
+| R1-R4, R7, R12, R13, R49, R55, R56, R69-R76 | 18 | 0 ± 5% resistors (0402) |
+| R8 | 1 | 100 ± 1% resistor (0402) |
+| R61 | 0 | Not installed |
+| R66 | 1 | 49.9 ± 1% resistor (0603) |
+| TP1-TP6, J16, J17 | 8 | Test points Keystone 5000 |
+| U1 | 1 | Multirate CDR with integrated serializer/deserializer (56-pin TQFN) Maxim MAX3886ETN+ |
+| X2 | 1 | 19.4400MHz SMD crystal, 18pF Citizen CS20-19.440MABJTR |
+| None | 4 | Shunts for JU1-JU4 Sullins SSC02SYAN |
+| None | 1 | PCB: MAX3886 EV Kit+ Circuit Board, Rev A |
 
 1
 
@@ -100,33 +100,33 @@ To use the EV kit with an external reference clock, disconnect the on-board crys
 
 Table 1. Clock and Data Rate Controls
 
-|            |            |            | Rx              | Rx              | Rx         | Tx              | Tx              | Tx         | Tx         |
-|------------|------------|------------|-----------------|-----------------|------------|-----------------|-----------------|------------|------------|
+|  |  |  | Rx | Rx | Rx | Tx | Tx | Tx | Tx |
+| - | - | - | - | - | - | - | - | - | - |
 | MVCO (JU4) | MSYM (JU3) | MDDR (JU2) | SDI RATE (Mbps) | PDO RATE (Mbps) | PCKO (MHz) | SDO RATE (Mbps) | PDI RATE (Mbps) | PCKI (MHz) | RCKO (MHz) |
-| GND        | GND        | GND        | 622             | 155             | 155        | 155             | 39              | 39         | 39         |
-| GND        | GND        | VCC        | 622             | 155             | 78         | 155             | 39              | 39         | 39         |
-| GND        | VCC        | GND        | 622             | 155             | 155        | 622             | 155             | 155        | 155        |
-| GND        | VCC        | VCC        | 622             | 155             | 78         | 622             | 155             | 155        | 155        |
-| Open       | GND        | GND        | 1244            | 311             | 311        | 622             | 155             | 155        | 155        |
-| Open       | GND        | VCC        | 1244            | 311             | 155        | 622             | 155             | 155        | 155        |
-| Open       | VCC        | GND        | 1244            | 311             | 311        | 1244            | 311             | 311        | 311        |
-| Open       | VCC        | VCC        | 1244            | 311             | 155        | 1244            | 311             | 311        | 311        |
-| VCC        | GND        | GND        | 2488            | 622             | 622        | 1244            | 311             | 311        | 311        |
-| VCC        | GND        | VCC        | 2488            | 622             | 311        | 1244            | 311             | 311        | 311        |
-| VCC        | VCC        | GND        | 2488            | 622             | 622        | 2488            | 622             | 622        | 622        |
-| VCC        | VCC        | VCC        | 2488            | 622             | 311        | 2488            | 622             | 622        | 622        |
+| GND | GND | GND | 622 | 155 | 155 | 155 | 39 | 39 | 39 |
+| GND | GND | VCC | 622 | 155 | 78 | 155 | 39 | 39 | 39 |
+| GND | VCC | GND | 622 | 155 | 155 | 622 | 155 | 155 | 155 |
+| GND | VCC | VCC | 622 | 155 | 78 | 622 | 155 | 155 | 155 |
+| Open | GND | GND | 1244 | 311 | 311 | 622 | 155 | 155 | 155 |
+| Open | GND | VCC | 1244 | 311 | 155 | 622 | 155 | 155 | 155 |
+| Open | VCC | GND | 1244 | 311 | 311 | 1244 | 311 | 311 | 311 |
+| Open | VCC | VCC | 1244 | 311 | 155 | 1244 | 311 | 311 | 311 |
+| VCC | GND | GND | 2488 | 622 | 622 | 1244 | 311 | 311 | 311 |
+| VCC | GND | VCC | 2488 | 622 | 311 | 1244 | 311 | 311 | 311 |
+| VCC | VCC | GND | 2488 | 622 | 622 | 2488 | 622 | 622 | 622 |
+| VCC | VCC | VCC | 2488 | 622 | 311 | 2488 | 622 | 622 | 622 |
 
 ## Table 2. Jumper and Test Point Descriptions (see Quick Start first)
 
-| COMPONENT   | NAME     | FUNCTION                                                                                                                                                                                                                                                  |
-|-------------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1         | FRST     | Jumper to reset the FIFO. Connect high (VCC) to reset the FIFO. Connect low (GND) during normal operation. If FRST or FERR (TP3) is high, BENO is forced low.                                                                                             |
-| JU2         | MDDR     | Jumper to select dual data rate parallel clock output. See Table 1.                                                                                                                                                                                       |
-| JU3         | MSYM     | Jumper to select symmetric or assymetric operation. See Table 1.                                                                                                                                                                                          |
-| JU4         | MVCO     | Jumper to select VCO rate. See Table 1.                                                                                                                                                                                                                   |
-| TP1, TP2    | VCC, GND | Test points for monitoring the supply voltage.                                                                                                                                                                                                            |
-| TP3         | FERR     | Test point for monitoring the FIFO error output. A high output indicates when the FIFO read and write clocks attempt to access the same register. The FIFO error flag is cleared using the FRST input (JU1). If FRST or FERR is high, BENO is forced low. |
-| TP4         | LOCK     | Test point for monitoring the LOCK output. A high output indicates that the PLL is in lock.                                                                                                                                                               |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU1 | FRST | Jumper to reset the FIFO. Connect high (VCC) to reset the FIFO. Connect low (GND) during normal operation. If FRST or FERR (TP3) is high, BENO is forced low. |
+| JU2 | MDDR | Jumper to select dual data rate parallel clock output. See Table 1. |
+| JU3 | MSYM | Jumper to select symmetric or assymetric operation. See Table 1. |
+| JU4 | MVCO | Jumper to select VCO rate. See Table 1. |
+| TP1, TP2 | VCC, GND | Test points for monitoring the supply voltage. |
+| TP3 | FERR | Test point for monitoring the FIFO error output. A high output indicates when the FIFO read and write clocks attempt to access the same register. The FIFO error flag is cleared using the FRST input (JU1). If FRST or FERR is high, BENO is forced low. |
+| TP4 | LOCK | Test point for monitoring the LOCK output. A high output indicates that the PLL is in lock. |
 
 <!-- image -->
 

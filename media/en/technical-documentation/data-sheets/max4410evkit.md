@@ -18,42 +18,42 @@ The MAX4410 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4410EVKIT | 0°C to +70°C | 14 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4410EVKIT | 0°C to +70°C | 14 TSSOP |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| AVX         | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX4410 when contacting these component suppliers.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| A1            |     1 | MAX4410EBE (16-pin UCSP)                                                                    |
-| C1, C2        |     2 | 1.0µF ±20%, 10V tantalum capacitors (R-Case) AVX TAJR105M010R                               |
-| C3, C4        |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J                             |
-| C5, C6, C7    |     3 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K Taiyo Yuden JMK107BJ225KA |
-| C8            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| A1 | 1 | MAX4410EBE (16-pin UCSP) |
+| C1, C2 | 2 | 1.0µF ±20%, 10V tantalum capacitors (R-Case) AVX TAJR105M010R |
+| C3, C4 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J |
+| C5, C6, C7 | 3 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K Taiyo Yuden JMK107BJ225KA |
+| C8 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                  |
-|---------------|-------|----------------------------------------------|
-| J1            |     1 | Phono jack (side-entry PC board mount) white |
-| J2            |     1 | Phono jack (side-entry PC board mount) red   |
-| J3            |     1 | Stereo headphone jack (3.5mm dia.)           |
-| JU1, JU2      |     2 | 3-pin headers                                |
-| R1-R4         |     4 | 10k Ω ±1% resistors (0402)                   |
-| None          |     2 | Shunts                                       |
-| None          |     1 | MAX4410 EV kit PC board                      |
-| None          |     1 | MAX4410 EV kit data sheet                    |
-| None          |     1 | MAX4410 data sheet                           |
-| U1            |     1 | MAX4410EUD (14-pin TSSOP)                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Phono jack (side-entry PC board mount) white |
+| J2 | 1 | Phono jack (side-entry PC board mount) red |
+| J3 | 1 | Stereo headphone jack (3.5mm dia.) |
+| JU1, JU2 | 2 | 3-pin headers |
+| R1-R4 | 4 | 10k Ω ±1% resistors (0402) |
+| None | 2 | Shunts |
+| None | 1 | MAX4410 EV kit PC board |
+| None | 1 | MAX4410 EV kit data sheet |
+| None | 1 | MAX4410 data sheet |
+| U1 | 1 | MAX4410EUD (14-pin TSSOP) |
 
 Note: A1 is for display purposes only (not a functional component).
 
@@ -97,12 +97,12 @@ Shorting pin 2 of JU1 to pin 2 of JU2 allows the user to control both channels' 
 
 Figure 1. Simultaneous Shutdown Control
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION            |
-|----------|------------------|------------------------|
-| JU1      | 1-2              | Left channel enabled   |
-| JU1      | 2-3              | Left channel disabled  |
-| JU2      | 1-2              | Right channel enabled  |
-| JU2      | 2-3              | Right channel disabled |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Left channel enabled |
+| JU1 | 2-3 | Left channel disabled |
+| JU2 | 1-2 | Right channel enabled |
+| JU2 | 2-3 | Right channel disabled |
 
 <!-- image -->
 

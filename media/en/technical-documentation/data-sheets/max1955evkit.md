@@ -7,22 +7,22 @@ The EV kit is configured to operate from a 2.25V to 5.5V input supply range and 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE            |
-|--------------|--------------|-----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1955EVKIT | 0°C to +70°C | 28 Thin QFN 5mm x 5mm |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                        |
-|--------------------|-------|----------------------------------------------------------------------------------------------------|
-| C1-C7              |     7 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) Panasonic ECJ2FB0J106M or Taiyo Yuden JMK212BJ106MG |
-| C8, C9, C29        |     3 | 0.47µF ±20%, 10V X5R ceramic capacitors (0603) Taiyo Yuden LMK107BJ474MA                           |
-| C10, C17           |     0 | Not installed, POSCAPs                                                                             |
-| C11, C12, C13, C18 |     4 | 680µF, 2.5V, 8m Ω POSCAPs Sanyo 2R5TPD680M8                                                        |
-| C14, C16           |     0 | Not installed (0603)                                                                               |
-| C15, C33           |     2 | 470µF, 6.3V POSCAPs Sanyo 6TPB470M                                                                 |
-| C19, C20           |     2 | 0.015µF ±10%, 25V X7R ceramic capacitors (0603) Taiyo Yuden TMK107B153KZ                           |
-| C21, C22, C23, C30 |     4 | 4700pF ±10% X7R ceramic capacitors (0603) Murata GRM188R71H472K                                    |
-| C24, C27           |     2 | 6800pF ±10% X7R ceramic capacitors (0603) Murata GRM188R71H682K                                    |
-| C25, C26           |     2 | 33pF ±0.1pF, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H330J                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C7 | 7 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) Panasonic ECJ2FB0J106M or Taiyo Yuden JMK212BJ106MG |
+| C8, C9, C29 | 3 | 0.47µF ±20%, 10V X5R ceramic capacitors (0603) Taiyo Yuden LMK107BJ474MA |
+| C10, C17 | 0 | Not installed, POSCAPs |
+| C11, C12, C13, C18 | 4 | 680µF, 2.5V, 8m Ω POSCAPs Sanyo 2R5TPD680M8 |
+| C14, C16 | 0 | Not installed (0603) |
+| C15, C33 | 2 | 470µF, 6.3V POSCAPs Sanyo 6TPB470M |
+| C19, C20 | 2 | 0.015µF ±10%, 25V X7R ceramic capacitors (0603) Taiyo Yuden TMK107B153KZ |
+| C21, C22, C23, C30 | 4 | 4700pF ±10% X7R ceramic capacitors (0603) Murata GRM188R71H472K |
+| C24, C27 | 2 | 6800pF ±10% X7R ceramic capacitors (0603) Murata GRM188R71H682K |
+| C25, C26 | 2 | 33pF ±0.1pF, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H330J |
 
 <!-- image -->
 
@@ -41,19 +41,19 @@ The EV kit is configured to operate from a 2.25V to 5.5V input supply range and 
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                        |
-|----------------|-------|------------------------------------------------------------------------------------|
-| C28            |     1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA            |
-| C31, C32       |     2 | 82pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H820J                  |
-| C34            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Panasonic ECJ1VB0J475K or equivalent |
-| D1-D4          |     4 | Schottky diodes (SOT323) Central Semiconductor CMSSH-3                             |
-| D5, D6         |     0 | Not installed (SMC) Central Semiconductor CMSH5-20                                 |
-| J1-J4          |     0 | Not installed, scope probe connectors                                              |
-| JU1, JU2, JU3  |     3 | 3-pin headers                                                                      |
-| JU4, JU5       |     2 | 2-pin headers                                                                      |
-| L1, L2         |     2 | 0.3µH, 35A, 1.5m Ω inductors Sumida CDEP125(U)-0R3                                 |
-| L3             |     1 | 4.7µH inductor TDK LDR655312T-4R7W                                                 |
-| N1, N2, N8, N9 |     4 | N-channel MOSFETs (8-pin SO PowerPak) Vishay Si7892DP                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C28 | 1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA |
+| C31, C32 | 2 | 82pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H820J |
+| C34 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Panasonic ECJ1VB0J475K or equivalent |
+| D1-D4 | 4 | Schottky diodes (SOT323) Central Semiconductor CMSSH-3 |
+| D5, D6 | 0 | Not installed (SMC) Central Semiconductor CMSH5-20 |
+| J1-J4 | 0 | Not installed, scope probe connectors |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4, JU5 | 2 | 2-pin headers |
+| L1, L2 | 2 | 0.3µH, 35A, 1.5m Ω inductors Sumida CDEP125(U)-0R3 |
+| L3 | 1 | 4.7µH inductor TDK LDR655312T-4R7W |
+| N1, N2, N8, N9 | 4 | N-channel MOSFETs (8-pin SO PowerPak) Vishay Si7892DP |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,51 +63,51 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX1955 Evaluation Kit
 
-| DESIGNATION                |   QTY | DESCRIPTION                                          |
-|----------------------------|-------|------------------------------------------------------|
-| N3, N4, N7, N10            |     0 | Not installed (8-pin SO)                             |
-| N5, N6, N11, N12           |     4 | N-channel MOSFETs (8-pin SO) Vishay Si4842DY         |
-| Q1, Q2                     |     2 | NPN transistors (SOT23) ON Semiconductor MMBT3904LT1 |
-| R1, R23                    |     0 | Not installed (0603)                                 |
-| R2                         |     1 | 7.15k Ω ±0.1% resistor (0603)                        |
-| R3, R6                     |     2 | 8.06k Ω ±0.1% resistors (0603)                       |
-| R4                         |     1 | 10k Ω ±0.1% resistor (0603)                          |
-| R5, R20, R21, R22, R25-R28 |     8 | 1 Ω ±5% resistors (0603)                             |
-| R7                         |     1 | 15k Ω ±5% resistor (0603)                            |
-| R8                         |     1 | 18k Ω ±5% resistor (0603)                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N3, N4, N7, N10 | 0 | Not installed (8-pin SO) |
+| N5, N6, N11, N12 | 4 | N-channel MOSFETs (8-pin SO) Vishay Si4842DY |
+| Q1, Q2 | 2 | NPN transistors (SOT23) ON Semiconductor MMBT3904LT1 |
+| R1, R23 | 0 | Not installed (0603) |
+| R2 | 1 | 7.15k Ω ±0.1% resistor (0603) |
+| R3, R6 | 2 | 8.06k Ω ±0.1% resistors (0603) |
+| R4 | 1 | 10k Ω ±0.1% resistor (0603) |
+| R5, R20, R21, R22, R25-R28 | 8 | 1 Ω ±5% resistors (0603) |
+| R7 | 1 | 15k Ω ±5% resistor (0603) |
+| R8 | 1 | 18k Ω ±5% resistor (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                           |
-|---------------|-------|---------------------------------------|
-| R9, R14       |     2 | 100k Ω ±1% resistors (0603)           |
-| R10           |     1 | 200k Ω ±1% resistor (0603)            |
-| R11           |     1 | 60.4k Ω ±1% resistor (0603)           |
-| R12           |     1 | 56.2k Ω ±1% resistor (0603)           |
-| R13           |     1 | 10 Ω ±5% resistor (0603)              |
-| R15, R16, R17 |     0 | Not installed (0603), PC board shorts |
-| R18           |     1 | 75k Ω ±1% resistor (0603)             |
-| R19           |     1 | 90.9k Ω ±1% resistor (0603)           |
-| R24           |     1 | 510 Ω ±5% resistor (0603)             |
-| R29-R32       |     4 | 10k Ω ±5% resistors (0603)            |
-| U1            |     1 | MAX1955ETI                            |
-| -             |     5 | Shunts, position 2                    |
-| -             |     4 | Rubber feet                           |
-| -             |     1 | MAX1955 EV kit PC board               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R9, R14 | 2 | 100k Ω ±1% resistors (0603) |
+| R10 | 1 | 200k Ω ±1% resistor (0603) |
+| R11 | 1 | 60.4k Ω ±1% resistor (0603) |
+| R12 | 1 | 56.2k Ω ±1% resistor (0603) |
+| R13 | 1 | 10 Ω ±5% resistor (0603) |
+| R15, R16, R17 | 0 | Not installed (0603), PC board shorts |
+| R18 | 1 | 75k Ω ±1% resistor (0603) |
+| R19 | 1 | 90.9k Ω ±1% resistor (0603) |
+| R24 | 1 | 510 Ω ±5% resistor (0603) |
+| R29-R32 | 4 | 10k Ω ±5% resistors (0603) |
+| U1 | 1 | MAX1955ETI |
+| - | 5 | Shunts, position 2 |
+| - | 4 | Rubber feet |
+| - | 1 | MAX1955 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
-| International Rectifier | 310-322-3331 | www.irf.com           |
-| Murata                  | 814-237-1431 | www.murata.com        |
-| Panasonic               | 714-373-7939 | www.panasonic.com     |
-| Sanyo                   | 619-661-6835 | www.sanyo.com         |
-| Sumida                  | 847-545-6700 | www.sumida.com        |
-| Taiyo Yuden             | 408-573-4150 | www.t-yuden.com       |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
-| Vishay                  | 408-970-5715 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Sanyo | 619-661-6835 | www.sanyo.com |
+| Sumida | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | 408-970-5715 | www.vishay.com |
 
 Note: Please indicate that you are using the MAX1955/MAX1956 when contacting these component suppliers.
 
@@ -178,35 +178,35 @@ Shutdown mode turns off the IC and reduces the input current. JU2 and JU3 contro
 
 ## Table 1. JU1 Functions
 
-| JU1 POSITION   | SEQ CONNECTION   | SEQUENCING                                 |
-|----------------|------------------|--------------------------------------------|
-| 1 and 2        | GND              | OUT1 and OUT2 power up/down simultaneously |
-| 2 and 3        | VDD              | OUT1 powers up first and powers down last  |
+| JU1 POSITION | SEQ CONNECTION | SEQUENCING |
+| - | - | - |
+| 1 and 2 | GND | OUT1 and OUT2 power up/down simultaneously |
+| 2 and 3 | VDD | OUT1 powers up first and powers down last |
 
 ## Table 2. JU2 and JU3 Functions
 
-| JU2 POSITION   | JU3 POSITION   | FUNCTION                  |
-|----------------|----------------|---------------------------|
-| 1 and 2        | 1 and 2        | Shutdown                  |
-| 1 and 2        | 2 and 3        | -4% margining             |
-| 2 and 3        | 1 and 2        | +4% margining             |
-| 2 and 3        | 2 and 3        | Enable (normal operation) |
+| JU2 POSITION | JU3 POSITION | FUNCTION |
+| - | - | - |
+| 1 and 2 | 1 and 2 | Shutdown |
+| 1 and 2 | 2 and 3 | -4% margining |
+| 2 and 3 | 1 and 2 | +4% margining |
+| 2 and 3 | 2 and 3 | Enable (normal operation) |
 
 4
 
 ## Table 3. JU4 Functions
 
-| JU4 POSITION   | FUNCTION                                  |
-|----------------|-------------------------------------------|
-| OPEN           | OUT1 enabled or controlled from EN2 input |
-| SHORT          | OUT1 shutdown                             |
+| JU4 POSITION | FUNCTION |
+| - | - |
+| OPEN | OUT1 enabled or controlled from EN2 input |
+| SHORT | OUT1 shutdown |
 
 ## Table 4. JU5 Functions
 
-| JU5 POSITION   | FUNCTION                                  |
-|----------------|-------------------------------------------|
-| OPEN           | OUT2 enabled or controlled from EN2 input |
-| SHORT          | OUT2 shutdown                             |
+| JU5 POSITION | FUNCTION |
+| - | - |
+| OPEN | OUT2 enabled or controlled from EN2 input |
+| SHORT | OUT2 shutdown |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

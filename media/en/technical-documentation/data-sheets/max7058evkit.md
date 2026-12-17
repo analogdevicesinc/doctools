@@ -16,48 +16,48 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX7058EVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K  |
-| C4, C5        |     2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K   |
-| C6            |     1 | 680pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H681J       |
-| C7, C8        |     2 | 220pF Q 10%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H221K     |
-| C9, C10       |     2 | 100pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J      |
-| C11           |     1 | 8.2pF Q 0.25pF, 50V C0G ceram- ic capacitor (0603) Murata GRM1885C1H8R2C |
-| C12, C13      |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J       |
-| C14, C15      |     0 | Not installed, ceramic capacitors (0603)                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C4, C5 | 2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C6 | 1 | 680pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H681J |
+| C7, C8 | 2 | 220pF Q 10%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H221K |
+| C9, C10 | 2 | 100pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J |
+| C11 | 1 | 8.2pF Q 0.25pF, 50V C0G ceram- ic capacitor (0603) Murata GRM1885C1H8R2C |
+| C12, C13 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C14, C15 | 0 | Not installed, ceramic capacitors (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| J1            |     1 | 5-pin header                                                                 |
-| JU1-JU12      |    12 | 3-pin headers                                                                |
-| L1            |     1 | 18nH Q 5% inductor (0603) Murata LQW18AN18NJ00                               |
-| L2            |     1 | 22nH Q 5% inductor (0603) Murata LQW18AN22NJ00                               |
-| R1            |     1 | 0 W Q 5% resistor                                                            |
-| REFIN         |     0 | Not installed, SMA female verti- cal mount                                   |
-| RFOUT         |     1 | SMA female vertical mount                                                    |
-| TP1, TP3-TP12 |    11 | Black miniature test points                                                  |
-| TP2           |     0 | Not installed, miniature test point                                          |
-| U1            |     1 | 315MHz/390MHz dual-frequency ASK transmitter (24 TQFN-EP*) Maxim MAX7058ATG+ |
-| Y1            |     1 | 15MHz crystal Crystek 017480                                                 |
-| -             |    12 | Shunts                                                                       |
-| -             |     1 | PCB: MAX7058 EVALUATION KIT+                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 5-pin header |
+| JU1-JU12 | 12 | 3-pin headers |
+| L1 | 1 | 18nH Q 5% inductor (0603) Murata LQW18AN18NJ00 |
+| L2 | 1 | 22nH Q 5% inductor (0603) Murata LQW18AN22NJ00 |
+| R1 | 1 | 0 W Q 5% resistor |
+| REFIN | 0 | Not installed, SMA female verti- cal mount |
+| RFOUT | 1 | SMA female vertical mount |
+| TP1, TP3-TP12 | 11 | Black miniature test points |
+| TP2 | 0 | Not installed, miniature test point |
+| U1 | 1 | 315MHz/390MHz dual-frequency ASK transmitter (24 TQFN-EP*) Maxim MAX7058ATG+ |
+| Y1 | 1 | 15MHz crystal Crystek 017480 |
+| - | 12 | Shunts |
+| - | 1 | PCB: MAX7058 EVALUATION KIT+ |
 
 ## Evaluates:  MAX7058 MAX7058 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER                         | PHONE        | WEBSITE                     |
-|----------------------------------|--------------|-----------------------------|
-| Crystek Corporation              | 800-237-3061 | www.crystek.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Crystek Corporation | 800-237-3061 | www.crystek.com |
 | Murata Electronics North America | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -104,42 +104,42 @@ For example, if POUT is equal to +10dBm, supply current is 10mA, supply voltage 
 
 Table 1. MAX7058 EV Kit Jumper Description (JU1-JU12)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                            |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects DVDD to VDD.                                                                                                  |
-| JU1      | 2-3              | Connects DVDD to TP1. Must apply an external voltage on TP1 to power DVDD.                                             |
-| JU2      | 1-2              | Connects DIN to VDD.                                                                                                   |
-| JU2      | 2-3              | Connects DIN to GND.                                                                                                   |
-| JU2      | Open*            | To apply external data to DIN, take the shunt off and apply a pattern on TP3. Data rate can be as high as 100kbps NRZ. |
-| JU3      | 1-2*             | Connects ENABLE to VDD (normal operation).                                                                             |
-| JU3      | 2-3              | Connects ENABLE to GND (standby).                                                                                      |
-| JU4      | 1-2              | Connects TOGGLE to VDD (RF output data is toggled between the two carrier frequencies (see Table 2).                   |
-| JU4      | 2-3*             | Connects TOGGLE to GND (single-carrier frequency).                                                                     |
-| JU5      | 1-2*             | Connects AVDD to VDD.                                                                                                  |
-| JU5      | 2-3              | Connects AVDD to TP6. Must apply an external voltage on TP6 to power AVDD.                                             |
-| JU6      | 1-2*             | Connects PAVDD to VDD.                                                                                                 |
-| JU6      | 2-3              | Connects PAVDD to TP7. Must apply an external voltage on TP7 to power PAVDD.                                           |
-| JU7      | 1-2*             | Connects PAOUT to ROUT for ASK amplitude shaping in.                                                                   |
-| JU7      | 2-3              | Connects PAOUT to PAVDD for ASK amplitude shaping out.                                                                 |
-| JU8      | 1-2              | Connects CAP4 to VDD to add 4pF shunt capacitance to PAOUT only at 315MHz.                                             |
-| JU8      | 2-3*             | Connects CAP4 to GND.                                                                                                  |
-| JU9      | 1-2*             | Connects CAP3 to VDD to add 2pF shunt capacitance to PAOUT only at 315MHz.                                             |
-| JU9      | 2-3              | Connects CAP3 to GND.                                                                                                  |
-| JU10     | 1-2              | Connects CAP2 to VDD to add 1pF shunt capacitance to PAOUT only at 315MHz.                                             |
-| JU10     | 2-3*             | Connects CAP2 to GND.                                                                                                  |
-| JU11     | 1-2              | Connects CAP1 to VDD to add 0.5pF shunt capacitance to PAOUT only at 315MHz.                                           |
-| JU11     | 2-3*             | Connects CAP1 to GND.                                                                                                  |
-| JU12     | 1-2*             | Connects FSEL to VDD (see Table 2).                                                                                    |
-| JU12     | 2-3              | Connects FSEL to GND (see Table 2).                                                                                    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects DVDD to VDD. |
+| JU1 | 2-3 | Connects DVDD to TP1. Must apply an external voltage on TP1 to power DVDD. |
+| JU2 | 1-2 | Connects DIN to VDD. |
+| JU2 | 2-3 | Connects DIN to GND. |
+| JU2 | Open* | To apply external data to DIN, take the shunt off and apply a pattern on TP3. Data rate can be as high as 100kbps NRZ. |
+| JU3 | 1-2* | Connects ENABLE to VDD (normal operation). |
+| JU3 | 2-3 | Connects ENABLE to GND (standby). |
+| JU4 | 1-2 | Connects TOGGLE to VDD (RF output data is toggled between the two carrier frequencies (see Table 2). |
+| JU4 | 2-3* | Connects TOGGLE to GND (single-carrier frequency). |
+| JU5 | 1-2* | Connects AVDD to VDD. |
+| JU5 | 2-3 | Connects AVDD to TP6. Must apply an external voltage on TP6 to power AVDD. |
+| JU6 | 1-2* | Connects PAVDD to VDD. |
+| JU6 | 2-3 | Connects PAVDD to TP7. Must apply an external voltage on TP7 to power PAVDD. |
+| JU7 | 1-2* | Connects PAOUT to ROUT for ASK amplitude shaping in. |
+| JU7 | 2-3 | Connects PAOUT to PAVDD for ASK amplitude shaping out. |
+| JU8 | 1-2 | Connects CAP4 to VDD to add 4pF shunt capacitance to PAOUT only at 315MHz. |
+| JU8 | 2-3* | Connects CAP4 to GND. |
+| JU9 | 1-2* | Connects CAP3 to VDD to add 2pF shunt capacitance to PAOUT only at 315MHz. |
+| JU9 | 2-3 | Connects CAP3 to GND. |
+| JU10 | 1-2 | Connects CAP2 to VDD to add 1pF shunt capacitance to PAOUT only at 315MHz. |
+| JU10 | 2-3* | Connects CAP2 to GND. |
+| JU11 | 1-2 | Connects CAP1 to VDD to add 0.5pF shunt capacitance to PAOUT only at 315MHz. |
+| JU11 | 2-3* | Connects CAP1 to GND. |
+| JU12 | 1-2* | Connects FSEL to VDD (see Table 2). |
+| JU12 | 2-3 | Connects FSEL to GND (see Table 2). |
 
 ## Table 2. Toggle Pin Operation
 
-|   TOGGLE PIN |   FSEL PIN | OPERATING STATE                                          |
-|--------------|------------|----------------------------------------------------------|
-|            0 |          0 | Continuous fixed-frequency operation at 390MHz.          |
-|            0 |          1 | Continuous fixed-frequency operation at 315MHz.          |
-|            1 |          0 | Five packets toggle operation between 315MHz and 390MHz. |
-|            1 |          1 | 100 packets toggle operation between 315MHz and 390MHz.  |
+| TOGGLE PIN | FSEL PIN | OPERATING STATE |
+| - | - | - |
+| 0 | 0 | Continuous fixed-frequency operation at 390MHz. |
+| 0 | 1 | Continuous fixed-frequency operation at 315MHz. |
+| 1 | 0 | Five packets toggle operation between 315MHz and 390MHz. |
+| 1 | 1 | 100 packets toggle operation between 315MHz and 390MHz. |
 
 ## Evaluates:  MAX7058 MAX7058 Evaluation Kit
 
@@ -157,20 +157,20 @@ The  MAX7058  EV  kit  provides  a  proven  layout  for  the MAX7058. On-board t
 
 Table 3. Test Points
 
-|   TP | DESCRIPTION                   |
-|------|-------------------------------|
-|    1 | External DVDD supply          |
-|    2 | No connection (not populated) |
-|    3 | DIN input                     |
-|    4 | ENABLE input                  |
-|    5 | TOGGLE input                  |
-|    6 | External AVDD supply          |
-|    7 | External PAVDD supply         |
-|    8 | CAP4 input                    |
-|    9 | CAP3 input                    |
-|   10 | CAP2 input                    |
-|   11 | CAP1 input                    |
-|   12 | FSEL input                    |
+| TP | DESCRIPTION |
+| - | - |
+| 1 | External DVDD supply |
+| 2 | No connection (not populated) |
+| 3 | DIN input |
+| 4 | ENABLE input |
+| 5 | TOGGLE input |
+| 6 | External AVDD supply |
+| 7 | External PAVDD supply |
+| 8 | CAP4 input |
+| 9 | CAP3 input |
+| 10 | CAP2 input |
+| 11 | CAP1 input |
+| 12 | FSEL input |
 
 ## Power Supply
 

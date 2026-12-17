@@ -7,17 +7,17 @@ The MAX1945R IC features an internal power MOSFET switch and an internal synchro
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1            |     1 | 100µF ± 20%, 8V polymer capacitor (7.3 x 4.3) Panasonic EEFUE0K101R |
-| C2            |     1 | 180µF ± 20%, 4V polymer capacitor (7.3 x 4.3) Panasonic EEFUE0G181R |
-| C3, C6, C7    |     3 | 0.1µF ± 10%, 10V X7R ceramic capacitors (0603) AVX 0603ZC104KAT     |
-| C4            |     1 | 0.22µF ± 10%, 6.3V X7R ceramic capacitor (0603) AVX 06036C224KAT    |
-| C5            |     1 | 100pF ± 5%, 50V COG ceramic capacitor (0603) TDK C1608COG1H101JT    |
-| C8            |     1 | 1µF ± 10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C105KT     |
-| D1            |     1 | 100mA, 30V Schottky diode (SOD-523) Central Semiconductor CMOSH-3   |
-| J1            |     0 | Scope probe connector (not installed) FCI 33JR135-1                 |
-| JU1, JU2, JU3 |     3 | 2-pin headers                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100µF ± 20%, 8V polymer capacitor (7.3 x 4.3) Panasonic EEFUE0K101R |
+| C2 | 1 | 180µF ± 20%, 4V polymer capacitor (7.3 x 4.3) Panasonic EEFUE0G181R |
+| C3, C6, C7 | 3 | 0.1µF ± 10%, 10V X7R ceramic capacitors (0603) AVX 0603ZC104KAT |
+| C4 | 1 | 0.22µF ± 10%, 6.3V X7R ceramic capacitor (0603) AVX 06036C224KAT |
+| C5 | 1 | 100pF ± 5%, 50V COG ceramic capacitor (0603) TDK C1608COG1H101JT |
+| C8 | 1 | 1µF ± 10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C105KT |
+| D1 | 1 | 100mA, 30V Schottky diode (SOD-523) Central Semiconductor CMOSH-3 |
+| J1 | 0 | Scope probe connector (not installed) FCI 33JR135-1 |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
 
 ## Quick Start
 
@@ -63,8 +63,8 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1945EVKIT | 0°C to +70°C | 28 TSSOP-EP* |
 
 * EP = Exposed pad.
@@ -73,18 +73,18 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                  |
-|---------------|-------|----------------------------------------------|
-| JU4           |     1 | 3-pin header                                 |
-| L1            |     1 | 1.2µH, 9A inductor Sumida CDRH8D43 4783-T010 |
-| R1            |     1 | 0 Ω ± 5% resistor (0603)                     |
-| R2            |     0 | Not installed, resistor (0603)               |
-| R3            |     1 | 180k Ω ± 5% resistor (0603)                  |
-| R4            |     1 | 10 Ω ± 5% resistor (0805)                    |
-| R5, R6, R7    |     3 | 100k Ω ± 5% resistors (0603)                 |
-| U1            |     1 | MAX1945REUI, 28-pin TSSOP-EP                 |
-| None          |     4 | Shunts (JU1-JU4)                             |
-| None          |     1 | MAX1945 PC board                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU4 | 1 | 3-pin header |
+| L1 | 1 | 1.2µH, 9A inductor Sumida CDRH8D43 4783-T010 |
+| R1 | 1 | 0 Ω ± 5% resistor (0603) |
+| R2 | 0 | Not installed, resistor (0603) |
+| R3 | 1 | 180k Ω ± 5% resistor (0603) |
+| R4 | 1 | 10 Ω ± 5% resistor (0805) |
+| R5, R6, R7 | 3 | 100k Ω ± 5% resistors (0603) |
+| U1 | 1 | MAX1945REUI, 28-pin TSSOP-EP |
+| None | 4 | Shunts (JU1-JU4) |
+| None | 1 | MAX1945 PC board |
 
 - 5) Connect the 2.6VDC to 5.5VDC power supply to the VIN pad. Connect the supply ground to the PGND pad.
 - 6) Turn on the power supply and verify that the output voltage at VOUT is 1.8V.
@@ -115,13 +115,13 @@ The MAX1945 EV kit provides a jumper to select the switching frequency of the MA
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| AVX                   | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Panasonic             | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Sumida USA            | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Sumida USA | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1945 when contacting these component suppliers.
 
@@ -131,19 +131,19 @@ Note: Please indicate that you are using the MAX1945 when contacting these compo
 
 Table 1. Jumpers JU1, JU2 Functions
 
-| IC CTL1 PIN JUMPER JU1 (SHUNT)   | IC CTL2 PIN JUMPER JU2 (SHUNT)   | MAX1945 EV KIT OUTPUT VOLTAGE   | MAX1945 STATUS              |
-|----------------------------------|----------------------------------|---------------------------------|-----------------------------|
-| Connected to V CC (none)         | Connected to V CC (none)         | 1.8V (nominal output)           | MAX1945 is enabled          |
-| Connected to GND (installed)     | Connected to V CC (none)         | 1.87V (+4% voltage margining)   | MAX1945 is enabled          |
-| Connected to V CC (none)         | Connected to GND (installed)     | 1.73V (-4% voltage margining)   | MAX1945 is enabled          |
-| Connected to GND (installed)     | Connected to GND (installed)     | 0V (output is OFF)              | MAX1945 is in shutdown mode |
+| IC CTL1 PIN JUMPER JU1 (SHUNT) | IC CTL2 PIN JUMPER JU2 (SHUNT) | MAX1945 EV KIT OUTPUT VOLTAGE | MAX1945 STATUS |
+| - | - | - | - |
+| Connected to V CC (none) | Connected to V CC (none) | 1.8V (nominal output) | MAX1945 is enabled |
+| Connected to GND (installed) | Connected to V CC (none) | 1.87V (+4% voltage margining) | MAX1945 is enabled |
+| Connected to V CC (none) | Connected to GND (installed) | 1.73V (-4% voltage margining) | MAX1945 is enabled |
+| Connected to GND (installed) | Connected to GND (installed) | 0V (output is OFF) | MAX1945 is in shutdown mode |
 
 Table 2. Jumper JU3 Functions
 
-| SHUNT LOCATION              | SYNC PIN                       | MAX1945 FREQUENCY                                        |
-|-----------------------------|--------------------------------|----------------------------------------------------------|
-| None                        | Connected to V CC              | 1MHz switching frequency                                 |
-| Installed                   | Connected to GND               | 500kHz switching frequency                               |
+| SHUNT LOCATION | SYNC PIN | MAX1945 FREQUENCY |
+| - | - | - |
+| None | Connected to V CC | 1MHz switching frequency |
+| Installed | Connected to GND | 500kHz switching frequency |
 | None; external clock source | Connected to SYNC PC board pad | External TTL/CMOS digital clock provides synchronization |
 
 TTL/CMOS digital clock. JU3 selects the switching frequency  or  synchronization  source  for  the MAX1945R. Table 2 lists the jumper options.
@@ -181,11 +181,11 @@ The MAX1945 EV kit step-down switching regulator output is set to 1.8V by an int
 
 ## Table 3. Jumper JU4 Functions
 
-| SHUNT LOCATION   | FBSEL PIN         | FB PIN                               | MAX1945 EV KIT OUTPUT                    |
-|------------------|-------------------|--------------------------------------|------------------------------------------|
-| 1, 2             | Connected to V CC | Connected to VOUT                    | 2.5V, resistor R1 = 0 Ω                  |
-| 2, 3             | Connected to GND  | Connected to VOUT                    | 1.8V, resistor R1 = 0 Ω                  |
-| None *           | Floating *        | VOUT regulates when FB pin is 0.8V * | Output voltage set by resistors R1, R2 * |
+| SHUNT LOCATION | FBSEL PIN | FB PIN | MAX1945 EV KIT OUTPUT |
+| - | - | - | - |
+| 1, 2 | Connected to V CC | Connected to VOUT | 2.5V, resistor R1 = 0 Ω |
+| 2, 3 | Connected to GND | Connected to VOUT | 1.8V, resistor R1 = 0 Ω |
+| None * | Floating * | VOUT regulates when FB pin is 0.8V * | Output voltage set by resistors R1, R2 * |
 
 Figure 1. MAX1945 EV Kit Schematic
 

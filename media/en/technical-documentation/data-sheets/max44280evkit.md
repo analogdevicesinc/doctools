@@ -5,13 +5,13 @@
 
 The MAX44280 evaluation kit (EV kit) provides a proven design to evaluate the MAX44280 low-power, low-inputoffset  voltage,  high-bandwidth operational amplifier (op amp)  in  a  6-pin  LGA  package.  The  EV  kit  circuit  is preconfigured as a noninverting amplifier, but can easily  be  adapted  to  other  topologies  by  changing  a  few components.  Low-power,  low-input-offset  voltage,  and rail-to-rail input/output stages make the device ideal for a variety of precision measurement applications. The EV kit comes with a MAX44280AYT+ installed.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                                    |
-|---------------------|-------|------------------------------------------------------------------------------------------------|
-| C1                  |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C104K                          |
-| C2                  |     1 | 4.7 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E475K                          |
-| C5-C10              |     0 | Not installed, ceramic capacitors (0603) C5, C6, C10 are short (PC trace); C7, C8, C9 are open |
-| INM, INP, OUTA, REF |     4 | Red multipurpose test points                                                                   |
-| INMB, INPB, OUTAB   |     3 | 50 I PCB vertical-mount BNC connectors                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C104K |
+| C2 | 1 | 4.7 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E475K |
+| C5-C10 | 0 | Not installed, ceramic capacitors (0603) C5, C6, C10 are short (PC trace); C7, C8, C9 are open |
+| INM, INP, OUTA, REF | 4 | Red multipurpose test points |
+| INMB, INPB, OUTAB | 3 | 50 I PCB vertical-mount BNC connectors |
 
 ## MAX44280 Evaluation Kit
 
@@ -30,23 +30,23 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                               |
-|----------------|-------|---------------------------------------------------------------------------|
-| JU1            |     1 | 3-pin header                                                              |
-| JU2            |     1 | 2-pin header                                                              |
-| R1, R2         |     2 | 1k I Q 1% resistors (0603)                                                |
-| R3, R4, R7-R10 |     0 | Not installed, resistors (0603)                                           |
-| R5             |     1 | 4.02k I Q 1% resistor (0603)                                              |
-| R6             |     1 | 0 I Q 5% resistor (0603)                                                  |
-| TP8            |     0 | Not installed, miniature test point                                       |
-| U1             |     1 | Low-power, rail-to-rail op amp (6 LGA) Maxim MAX44280AYT+ (Top Mark: +AZ) |
-| -              |     2 | Shunts                                                                    |
-| -              |     1 | PCB: MAX44280 EVALUATION KIT                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| R1, R2 | 2 | 1k I Q 1% resistors (0603) |
+| R3, R4, R7-R10 | 0 | Not installed, resistors (0603) |
+| R5 | 1 | 4.02k I Q 1% resistor (0603) |
+| R6 | 1 | 0 I Q 5% resistor (0603) |
+| TP8 | 0 | Not installed, miniature test point |
+| U1 | 1 | Low-power, rail-to-rail op amp (6 LGA) Maxim MAX44280AYT+ (Top Mark: +AZ) |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX44280 EVALUATION KIT |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX44280 when contacting this component supplier.
@@ -81,12 +81,12 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Default Jumper Settings (JU1, JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU1      | 1-2              | Connects SHDN to VCC to enable the device (normal operation). |
-| JU1      | 2-3*             | Connects SHDN to GND to disable the device (shutdown).        |
-| JU2      | 1-2              | REF is connected to GND.                                      |
-| JU2      | Pin 1*           | REF is not connected.                                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Connects SHDN to VCC to enable the device (normal operation). |
+| JU1 | 2-3* | Connects SHDN to GND to disable the device (shutdown). |
+| JU2 | 1-2 | REF is connected to GND. |
+| JU2 | Pin 1* | REF is not connected. |
 
 * Default position.
 
@@ -222,8 +222,8 @@ Figure 4. MAX44280 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44280EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -234,8 +234,8 @@ Figure 4. MAX44280 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

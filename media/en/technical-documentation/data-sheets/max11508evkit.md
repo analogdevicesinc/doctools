@@ -7,15 +7,15 @@ The MAX11508 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 The video input and output signals on the EV kit can be AC- or DC-coupled. The MAX11508 video input terminals are terminated at 75 Ω , and the output terminals are 75 Ω back terminated. The EV kit operates from a single 5V DC power supply. The EV kit can also evaluate the MAX11509. The MAX11508 EV kit is shipped with a MAX11508 IC installed. To evaluate the MAX11509, contact the factory to request free samples of the pincompatible MAX11509 IC.
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                                                         |
-|------------------------------------------------------|-------|---------------------------------------------------------------------|
-| C1                                                   |     1 | 1µF ±10%, 16V X7R, ceramic capacitor (0603) Murata GRM188R71C105K   |
-| C2-C5                                                |     4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C6, C7, C8                                           |     3 | 220µF ±20%, 6.3V OS-CON capacitors (8mm x 6.9mm) SANYO 6SVPA220MAA  |
-| C9, C10                                              |     0 | Not installed, capacitors (0603)                                    |
-| GND (x2)                                             |     2 | PC mini black test points                                           |
-| JU1-JU11                                             |    11 | 2-pin headers                                                       |
-| PB/B_IN, PB/B_OUT, PR/R_IN, PR/R_OUT Y/G_IN, Y/G_OUT |     6 | PC mini red test points                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 16V X7R, ceramic capacitor (0603) Murata GRM188R71C105K |
+| C2-C5 | 4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C6, C7, C8 | 3 | 220µF ±20%, 6.3V OS-CON capacitors (8mm x 6.9mm) SANYO 6SVPA220MAA |
+| C9, C10 | 0 | Not installed, capacitors (0603) |
+| GND (x2) | 2 | PC mini black test points |
+| JU1-JU11 | 11 | 2-pin headers |
+| PB/B_IN, PB/B_OUT, PR/R_IN, PR/R_OUT Y/G_IN, Y/G_OUT | 6 | PC mini red test points |
 
 Features
 
@@ -32,22 +32,22 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11508EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                           |
-|-------------------------------------------------|-------|-------------------------------------------------------|
-| PB/BIN, PB/BOUT, PR/RIN, PR/ROUT, Y/GIN, Y/GOUT |     6 | 75 Ω BNC PCB-mount connectors                         |
-| R1-R6                                           |     6 | 75 Ω ±1% resistors (0603)                             |
-| R7                                              |     1 | 820k Ω ±5% resistor (0603)                            |
-| R8                                              |     1 | 120k Ω ±5% resistor (0603)                            |
-| R9-R12                                          |     4 | 100k Ω ±5% resistors (0603)                           |
-| U1                                              |     1 | Video filter and buffer (14 TSSOP) Maxim MAX11508UUD+ |
-| -                                               |    11 | Shunts                                                |
-| -                                               |     1 | PCB: MAX11508 Evaluation Kit+                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| PB/BIN, PB/BOUT, PR/RIN, PR/ROUT, Y/GIN, Y/GOUT | 6 | 75 Ω BNC PCB-mount connectors |
+| R1-R6 | 6 | 75 Ω ±1% resistors (0603) |
+| R7 | 1 | 820k Ω ±5% resistor (0603) |
+| R8 | 1 | 120k Ω ±5% resistor (0603) |
+| R9-R12 | 4 | 100k Ω ±5% resistors (0603) |
+| U1 | 1 | Video filter and buffer (14 TSSOP) Maxim MAX11508UUD+ |
+| - | 11 | Shunts |
+| - | 1 | PCB: MAX11508 Evaluation Kit+ |
 
 1
 
@@ -55,10 +55,10 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
 
 Note:
 
@@ -87,15 +87,15 @@ The MAX11508 EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Table 1. Jumper Function (JU1-JU11)
 
-| JUMPER         | SHUNT POSITION   | EV KIT FUNCTION                |
-|----------------|------------------|--------------------------------|
-| JU1            | Not installed    | Device enabled                 |
-| JU2            | Not installed    | HD filter selected             |
-| JU3            | Installed        | HD filter selected             |
-| JU4            | Installed        | PB/BIN and PR/RIN bias enabled |
-| JU5, JU6, JU7  | Not installed    | AC-coupled inputs              |
-| JU8, JU9, JU10 | Not installed    | AC-coupled outputs             |
-| JU11           | Not installed    | Y/GIN is not DC biased         |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Not installed | Device enabled |
+| JU2 | Not installed | HD filter selected |
+| JU3 | Installed | HD filter selected |
+| JU4 | Installed | PB/BIN and PR/RIN bias enabled |
+| JU5, JU6, JU7 | Not installed | AC-coupled inputs |
+| JU8, JU9, JU10 | Not installed | AC-coupled outputs |
+| JU11 | Not installed | Y/GIN is not DC biased |
 
 ## Detailed Description of Hardware
 
@@ -123,10 +123,10 @@ The MAX11508 EV kit provides an option to shut down the MAX11508 IC. Jumper JU1 
 
 Table 2. JU1 Jumper Selection (SHDN)
 
-| SHUNT POSITION   | MAX11508 SHDN PIN CONNECTED TO   | EV KIT OPERATION   |
-|------------------|----------------------------------|--------------------|
-| Installed        | GND                              | Shutdown           |
-| Not installed*   | VCC through resistor R9          | Normal operation   |
+| SHUNT POSITION | MAX11508 SHDN PIN CONNECTED TO | EV KIT OPERATION |
+| - | - | - |
+| Installed | GND | Shutdown |
+| Not installed* | VCC through resistor R9 | Normal operation |
 
 ## Video Filter Bandwidth and Modes (HD/PS/SD/BP)
 
@@ -134,13 +134,13 @@ The MAX11508 EV kit provides an option to select the video filter bandwidths for
 
 ## Table 3. JU2, JU3 Jumper Selection (HD/PS/SD/BP)
 
-| SHUNT POSITION   | SHUNT POSITION   | FILTER BANDWIDTH (MHz)   | MAX11508 EV KIT OPERATION MODE   |
-|------------------|------------------|--------------------------|----------------------------------|
-| JU2 (FSEL1)      | JU3 (FSEL0)      | FILTER BANDWIDTH (MHz)   | MAX11508 EV KIT OPERATION MODE   |
-| Installed        | Installed        | 9                        | SD                               |
-| Installed        | Not installed    | 16                       | PS                               |
-| Not installed*   | Installed*       | 33                       | HD                               |
-| Not installed    | Not installed    | 60                       | BP                               |
+| SHUNT POSITION | SHUNT POSITION | FILTER BANDWIDTH (MHz) | MAX11508 EV KIT OPERATION MODE |
+| - | - | - | - |
+| JU2 (FSEL1) | JU3 (FSEL0) | FILTER BANDWIDTH (MHz) | MAX11508 EV KIT OPERATION MODE |
+| Installed | Installed | 9 | SD |
+| Installed | Not installed | 16 | PS |
+| Not installed* | Installed* | 33 | HD |
+| Not installed | Not installed | 60 | BP |
 
 ## Biasing the Channel 1 (Y/GIN) Input
 
@@ -154,10 +154,10 @@ For bipolar signals such as Pb and Pr on channel 1 (Y/GIN), AC-coupling is recom
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| SHUNT POSITION   | Y/G_IN PIN INPUT BIAS   | Y/GIN CHANNEL DC BIAS LEVEL                                                               |
-|------------------|-------------------------|-------------------------------------------------------------------------------------------|
-| Installed        | External bias           | DC bias enabled for channel 1 to accept bipolar signals such as Pb and Pr                 |
-| Not installed*   | No external bias        | Transparent clamp enabled for channel 1 to accept unipolar signals such as R, G, B, and Y |
+| SHUNT POSITION | Y/G_IN PIN INPUT BIAS | Y/GIN CHANNEL DC BIAS LEVEL |
+| - | - | - |
+| Installed | External bias | DC bias enabled for channel 1 to accept bipolar signals such as Pb and Pr |
+| Not installed* | No external bias | Transparent clamp enabled for channel 1 to accept unipolar signals such as R, G, B, and Y |
 
 ## Biasing the Channel 2 (PB/BIN) and Channel 3 (PR/RIN) Inputs
 
@@ -165,10 +165,10 @@ The MAX11508 features transparent clamps on the PB/B\_IN and PR/R\_IN pins to pr
 
 ## Table 5. JU4 Jumper Selection (BIAS)
 
-| SHUNT POSITION   | MAX11508 BIAS PIN CONNECTED TO   | PB/B_IN AND PR/R_IN PINS INPUT BIAS   | PB/BIN AND PR/RIN CHANNELS DC BIAS LEVEL                                                |
-|------------------|----------------------------------|---------------------------------------|-----------------------------------------------------------------------------------------|
-| Installed*       | GND                              | Bias enabled, clamp disabled          | DC bias enabled for channels 2 and 3 to accept bipolar signals such as Pb and Pr        |
-| Not installed    | VCC through resistor R12         | Bias disabled, clamp enabled          | DC bias disabled for channels 2 and 3 to accept unipolar signals such as R, G, B, and Y |
+| SHUNT POSITION | MAX11508 BIAS PIN CONNECTED TO | PB/B_IN AND PR/R_IN PINS INPUT BIAS | PB/BIN AND PR/RIN CHANNELS DC BIAS LEVEL |
+| - | - | - | - |
+| Installed* | GND | Bias enabled, clamp disabled | DC bias enabled for channels 2 and 3 to accept bipolar signals such as Pb and Pr |
+| Not installed | VCC through resistor R12 | Bias disabled, clamp enabled | DC bias disabled for channels 2 and 3 to accept unipolar signals such as R, G, B, and Y |
 
 ## MAX11508 Evaluation Kit
 
@@ -180,10 +180,10 @@ The MAX11508 EV kit provides an option to configure the MAX11508 inputs to AC- o
 
 ## Table 6. JU5, JU6, JU7 Jumper Selection (Y/GIN, PB/BIN, PR/RIN)
 
-| SHUNT POSITION   | Y/GIN, PB/BIN, PR/RIN COUPLING CONFIGURATION   |
-|------------------|------------------------------------------------|
-| Installed        | DC-coupling                                    |
-| Not installed*   | AC-coupling                                    |
+| SHUNT POSITION | Y/GIN, PB/BIN, PR/RIN COUPLING CONFIGURATION |
+| - | - |
+| Installed | DC-coupling |
+| Not installed* | AC-coupling |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -193,10 +193,10 @@ The MAX11508 EV kit provides an option to configure the MAX11508 outputs to AC- 
 
 ## Table 7. JU8, JU9, JU10 Jumper Selection (Y/GOUT, PB/BOUT, PR/ROUT)
 
-| SHUNT POSITION   | Y/GOUT, PB/BOUT, PR/ROUT COUPLING CONFIGURATION   |
-|------------------|---------------------------------------------------|
-| Installed        | DC-coupling                                       |
-| Not installed*   | AC-coupling                                       |
+| SHUNT POSITION | Y/GOUT, PB/BOUT, PR/ROUT COUPLING CONFIGURATION |
+| - | - |
+| Installed | DC-coupling |
+| Not installed* | AC-coupling |
 
 <!-- image -->
 

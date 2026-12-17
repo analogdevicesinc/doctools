@@ -31,39 +31,39 @@ components or matching circuitry. The HMC558ACHIPS optimized balun structures pr
 
 ## TABLE OF CONTENTS
 
-| Features.............................................................................................. 1   |
-|------------------------------------------------------------------------------------------------------------|
-| Applications ...................................................................................... 1      |
-| Functional Block Diagram.............................................................. 1                   |
-| General Description......................................................................... 1             |
-| Revision History ............................................................................... 2         |
-| Specifications .................................................................................... 3      |
-| Absolute Maximum Ratings ........................................................... 4                     |
-| Thermal Resistance...................................................................... 4                 |
-| ESD Caution.................................................................................. 4            |
-| Pin Configuration and Function Descriptions ............................ 5                                 |
-| Interface Schematics .................................................................... 5                |
-| Typical Performance Characteristics............................................. 6                         |
-| Downconverter Performance..................................................... 6                           |
-| Upconverter Performance ........................................................ 15                        |
+| Features.............................................................................................. 1 |
+| - |
+| Applications ...................................................................................... 1 |
+| Functional Block Diagram.............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications .................................................................................... 3 |
+| Absolute Maximum Ratings ........................................................... 4 |
+| Thermal Resistance...................................................................... 4 |
+| ESD Caution.................................................................................. 4 |
+| Pin Configuration and Function Descriptions ............................ 5 |
+| Interface Schematics .................................................................... 5 |
+| Typical Performance Characteristics............................................. 6 |
+| Downconverter Performance..................................................... 6 |
+| Upconverter Performance ........................................................ 15 |
 
 ## REVISION HISTORY
 
 3/2020-Revision 0: Initial Version
 
-| Isolation and Return Loss .........................................................           |   24 |
-|-----------------------------------------------------------------------------------------------|------|
-| IF Bandwidth-Downconverter ..............................................                     |   26 |
-| Spurious Performance...............................................................           |   28 |
-| Theory of Operation......................................................................     |   29 |
-| Applications Information .............................................................        |   30 |
-| Typical Application Circuit......................................................             |   30 |
-| Mounting and Bonding Techniques .......................................                       |   31 |
-| Handling Precautions................................................................          |   31 |
-| Mounting..................................................................................... |   31 |
-| Wire Bonding .............................................................................    |   31 |
-| Outline Dimensions.......................................................................     |   32 |
-| Ordering Guide ..........................................................................     |   32 |
+| Isolation and Return Loss ......................................................... | 24 |
+| - | - |
+| IF Bandwidth-Downconverter .............................................. | 26 |
+| Spurious Performance............................................................... | 28 |
+| Theory of Operation...................................................................... | 29 |
+| Applications Information ............................................................. | 30 |
+| Typical Application Circuit...................................................... | 30 |
+| Mounting and Bonding Techniques ....................................... | 31 |
+| Handling Precautions................................................................ | 31 |
+| Mounting..................................................................................... | 31 |
+| Wire Bonding ............................................................................. | 31 |
+| Outline Dimensions....................................................................... | 32 |
+| Ordering Guide .......................................................................... | 32 |
 
 ## SPECIFICATIONS
 
@@ -71,61 +71,61 @@ TA = 25°C, IF = 100 MHz, and LO = 15 dBm for upper sideband. All measurements w
 
 Table 1.
 
-| Parameter                           | Test Conditions/Comments                      | Min   |   Typ |   Max | Unit   |
-|-------------------------------------|-----------------------------------------------|-------|-------|-------|--------|
-| FREQUENCY                           |                                               |       |       |       |        |
-| RF Pad                              |                                               | 5.5   |       |    14 | GHz    |
-| IF Pad                              |                                               | dc    |       |     6 | GHz    |
-| LO Pad                              |                                               | 5.5   |       |    14 | GHz    |
-| LO AMPLITUDE                        |                                               | 9     |    15 |    20 | dBm    |
-| 5.5 GHz TO 10 GHz PERFORMANCE       |                                               |       |       |       |        |
-| Downconverter                       |                                               |       |       |       |        |
-| Conversion Loss                     |                                               |       |     8 |     9 | dB     |
-| Single Sideband Noise Figure        | Measurements taken with external LO amplifier |       |   8.5 |       | dB     |
-| Input Third-Order Intercept (IP3)   | 1 MHz separation between inputs               | 15    |    18 |       | dBm    |
-| Input 1 dB Compression Point (P1dB) |                                               |       |    10 |       | dBm    |
-| Input Second-Order Intercept (IP2)  | 1 MHz separation between inputs               |       |    50 |       | dBm    |
-| Upconverter                         |                                               |       |       |       |        |
-| Conversion Loss                     |                                               |       |     7 |       | dB     |
-| Input IP3                           | 1 MHz separation between inputs               |       |    19 |       | dBm    |
-| Input P1dB                          |                                               |       |    15 |       | dBm    |
-| Isolation                           |                                               |       |       |       |        |
-| RF to IF                            |                                               | 13    |    16 |       | dB     |
-| LO to RF                            |                                               | 35    |    45 |       | dB     |
-| LO to IF                            |                                               | 28    |    35 |       | dB     |
-| 10 GHz TO 14 GHz PERFORMANCE        |                                               |       |       |       |        |
-| Downconverter                       |                                               |       |       |       |        |
-| Conversion Loss                     |                                               |       |     9 |    11 | dB     |
-| Single Sideband Noise Figure        | Measurementstaken with external LO amplifier  |       |   9.5 |       | dB     |
-| Input IP3                           | 1 MHz separation between inputs               | 18    |    21 |       | dBm    |
-| Input P1dB                          |                                               |       |    12 |       | dBm    |
-| Input IP2                           | 1 MHz separation between inputs               |       |    57 |       | dBm    |
-| Upconverter                         |                                               |       |       |       |        |
-| Conversion Loss                     |                                               |       |     8 |       | dB     |
-| Input IP3                           | 1 MHz separation between inputs               |       |    17 |       | dBm    |
-| Input P1dB                          |                                               |       |    10 |       | dBm    |
-| Isolation                           |                                               |       |       |       |        |
-| RF to IF                            |                                               | 16    |    19 |       | dB     |
-| LO to RF                            |                                               | 30    |    40 |       | dB     |
-| LO to IF                            |                                               | 30    |    35 |       | dB     |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| FREQUENCY |  |  |  |  |  |
+| RF Pad |  | 5.5 |  | 14 | GHz |
+| IF Pad |  | dc |  | 6 | GHz |
+| LO Pad |  | 5.5 |  | 14 | GHz |
+| LO AMPLITUDE |  | 9 | 15 | 20 | dBm |
+| 5.5 GHz TO 10 GHz PERFORMANCE |  |  |  |  |  |
+| Downconverter |  |  |  |  |  |
+| Conversion Loss |  |  | 8 | 9 | dB |
+| Single Sideband Noise Figure | Measurements taken with external LO amplifier |  | 8.5 |  | dB |
+| Input Third-Order Intercept (IP3) | 1 MHz separation between inputs | 15 | 18 |  | dBm |
+| Input 1 dB Compression Point (P1dB) |  |  | 10 |  | dBm |
+| Input Second-Order Intercept (IP2) | 1 MHz separation between inputs |  | 50 |  | dBm |
+| Upconverter |  |  |  |  |  |
+| Conversion Loss |  |  | 7 |  | dB |
+| Input IP3 | 1 MHz separation between inputs |  | 19 |  | dBm |
+| Input P1dB |  |  | 15 |  | dBm |
+| Isolation |  |  |  |  |  |
+| RF to IF |  | 13 | 16 |  | dB |
+| LO to RF |  | 35 | 45 |  | dB |
+| LO to IF |  | 28 | 35 |  | dB |
+| 10 GHz TO 14 GHz PERFORMANCE |  |  |  |  |  |
+| Downconverter |  |  |  |  |  |
+| Conversion Loss |  |  | 9 | 11 | dB |
+| Single Sideband Noise Figure | Measurementstaken with external LO amplifier |  | 9.5 |  | dB |
+| Input IP3 | 1 MHz separation between inputs | 18 | 21 |  | dBm |
+| Input P1dB |  |  | 12 |  | dBm |
+| Input IP2 | 1 MHz separation between inputs |  | 57 |  | dBm |
+| Upconverter |  |  |  |  |  |
+| Conversion Loss |  |  | 8 |  | dB |
+| Input IP3 | 1 MHz separation between inputs |  | 17 |  | dBm |
+| Input P1dB |  |  | 10 |  | dBm |
+| Isolation |  |  |  |  |  |
+| RF to IF |  | 16 | 19 |  | dB |
+| LO to RF |  | 30 | 40 |  | dB |
+| LO to IF |  | 30 | 35 |  | dB |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 2.
 
-| Parameter                                                     | Rating            |
-|---------------------------------------------------------------|-------------------|
-| RF Input Power                                                | 25dBm             |
-| LO Input Power                                                | 25dBm             |
-| IF Input Power                                                | 25dBm             |
-| IF Source/Sink Current                                        | 3mA               |
-| Maximum Junction Temperature                                  | 175°C             |
-| Continuous P DISS (T = 85°C) (Derate 5.5 mW/°C Above 85°C)    | 495mW             |
-| Operating Temperature Range                                   | -40°C to +85°C    |
-| Storage Temperature Range                                     | -65°C to +150°C   |
-| Lead Temperature Range (Soldering 60 sec)                     | -65°C to +150°C   |
-| Electrostatic Discharge (ESD) Sensitivity HumanBodyModel(HBM) | 2500 V (Class 2)  |
-| Field Induced Charged Device Model (FICDM)                    | 1000 V (Class C5) |
+| Parameter | Rating |
+| - | - |
+| RF Input Power | 25dBm |
+| LO Input Power | 25dBm |
+| IF Input Power | 25dBm |
+| IF Source/Sink Current | 3mA |
+| Maximum Junction Temperature | 175°C |
+| Continuous P DISS (T = 85°C) (Derate 5.5 mW/°C Above 85°C) | 495mW |
+| Operating Temperature Range | -40°C to +85°C |
+| Storage Temperature Range | -65°C to +150°C |
+| Lead Temperature Range (Soldering 60 sec) | -65°C to +150°C |
+| Electrostatic Discharge (ESD) Sensitivity HumanBodyModel(HBM) | 2500 V (Class 2) |
+| Field Induced Charged Device Model (FICDM) | 1000 V (Class C5) |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -137,9 +137,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 3. Thermal Resistance
 
-| Package Type   |   NonJEDEC Junction to Case Thermal Resistance (θ JC ) | Unit   |
-|----------------|--------------------------------------------------------|--------|
-| C-8-23 1       |                                                    103 | °C/W   |
+| Package Type | NonJEDEC Junction to Case Thermal Resistance (θ JC ) | Unit |
+| - | - | - |
+| C-8-23 1 | 103 | °C/W |
 
 1  The non JEDEC junction to case value was simulated under the following conditions: the heat transfer is due solely to thermal conduction from the channel through the ground pad to the PCB, and the ground pad is held constant at the operating temperature of 85°C.
 
@@ -159,12 +159,12 @@ IMPEDANCE THERMAL AND ELECTRICAL GROUND PLANE.
 
 Figure 2. Pad Configuration
 
-| Pad No.           | Mnemonic   | Description                                                                                                                                                                                                                                                                                                                                                                   |
-|-------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 2, 5, 6, and 8 | GND        | Ground. See Figure 6 for the ground interface schematic.                                                                                                                                                                                                                                                                                                                      |
-| 3                 | LO         | Local Oscillator Pad. This padis ac-coupledand matchedto50Ω.SeeFigure4fortheLOinterface schematic.                                                                                                                                                                                                                                                                            |
-| 7                 | IF         | DC-Coupled IF. For applications not requiring operation to dc, dc block this port externally using a series capacitor with a value chosen to pass the necessary IF frequency range. For operation to dc, this pad must not source or sink more than 3 mAofcurrent, or device nonfunction and possible device failure may result. See Figure 5 for the IF interface schematic. |
-| 4                 | RF EPAD    | RF Pad. This padis ac-coupled internally and matched to50Ω.SeeFigure 3for the RF interface schematic. Exposed Pad. Connect the exposed pad to a low impedance thermal and electrical ground plane.                                                                                                                                                                            |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1, 2, 5, 6, and 8 | GND | Ground. See Figure 6 for the ground interface schematic. |
+| 3 | LO | Local Oscillator Pad. This padis ac-coupledand matchedto50Ω.SeeFigure4fortheLOinterface schematic. |
+| 7 | IF | DC-Coupled IF. For applications not requiring operation to dc, dc block this port externally using a series capacitor with a value chosen to pass the necessary IF frequency range. For operation to dc, this pad must not source or sink more than 3 mAofcurrent, or device nonfunction and possible device failure may result. See Figure 5 for the IF interface schematic. |
+| 4 | RF EPAD | RF Pad. This padis ac-coupled internally and matched to50Ω.SeeFigure 3for the RF interface schematic. Exposed Pad. Connect the exposed pad to a low impedance thermal and electrical ground plane. |
 
 ## Table 4. Pad Function Descriptions
 
@@ -644,33 +644,33 @@ LO = 15 dBm, and all values in dBc are below the input LO level and measured at 
 
 Table 5. LO Harmonics at RF
 
-|                   |   N LO Spur at RF Port (dBc) |   N LO Spur at RF Port (dBc) |   N LO Spur at RF Port (dBc) | N LO Spur at RF Port (dBc)   |
-|-------------------|------------------------------|------------------------------|------------------------------|------------------------------|
-| LOFrequency (GHz) |                            1 |                            2 |                            3 | 4                            |
-| 5                 |                           49 |                           49 |                           59 | 75                           |
-| 6                 |                           44 |                           44 |                           52 | 78                           |
-| 7                 |                           45 |                           42 |                           43 | 72                           |
-| 8                 |                           43 |                           42 |                           50 | 63                           |
-| 9                 |                           44 |                           47 |                           57 | 62                           |
-| 11                |                           41 |                           61 |                           54 | 63                           |
-| 12                |                           40 |                           69 |                           57 | 79                           |
-| 14                |                           36 |                           66 |                           50 | N/A                          |
+|  | N LO Spur at RF Port (dBc) | N LO Spur at RF Port (dBc) | N LO Spur at RF Port (dBc) | N LO Spur at RF Port (dBc) |
+| - | - | - | - | - |
+| LOFrequency (GHz) | 1 | 2 | 3 | 4 |
+| 5 | 49 | 49 | 59 | 75 |
+| 6 | 44 | 44 | 52 | 78 |
+| 7 | 45 | 42 | 43 | 72 |
+| 8 | 43 | 42 | 50 | 63 |
+| 9 | 44 | 47 | 57 | 62 |
+| 11 | 41 | 61 | 54 | 63 |
+| 12 | 40 | 69 | 57 | 79 |
+| 14 | 36 | 66 | 50 | N/A |
 
 LO = 15 dBm, and all values in dBc are below the input LO level and measured at the IF port. N/A means not applicable.
 
 Table 6. LO Harmonics at IF
 
-|                   |   N LO Spur at IF Port (dBc) |   N LO Spur at IF Port (dBc) |   N LO Spur at IF Port (dBc) | N LO Spur at IF Port (dBc)   |
-|-------------------|------------------------------|------------------------------|------------------------------|------------------------------|
-| LOFrequency (GHz) |                            1 |                            2 |                            3 | 4                            |
-| 5                 |                           41 |                           55 |                           54 | 78                           |
-| 6                 |                           36 |                           62 |                           56 | 76                           |
-| 7                 |                           33 |                           58 |                           50 | 78                           |
-| 8                 |                           32 |                           58 |                           57 | 78                           |
-| 9                 |                           33 |                           62 |                           60 | 76                           |
-| 11                |                           35 |                           63 |                           53 | 62                           |
-| 12                |                           34 |                           64 |                           59 | 67                           |
-| 14                |                           35 |                           64 |                           58 | N/A                          |
+|  | N LO Spur at IF Port (dBc) | N LO Spur at IF Port (dBc) | N LO Spur at IF Port (dBc) | N LO Spur at IF Port (dBc) |
+| - | - | - | - | - |
+| LOFrequency (GHz) | 1 | 2 | 3 | 4 |
+| 5 | 41 | 55 | 54 | 78 |
+| 6 | 36 | 62 | 56 | 76 |
+| 7 | 33 | 58 | 50 | 78 |
+| 8 | 32 | 58 | 57 | 78 |
+| 9 | 33 | 62 | 60 | 76 |
+| 11 | 35 | 63 | 53 | 62 |
+| 12 | 34 | 64 | 59 | 67 |
+| 14 | 35 | 64 | 58 | N/A |
 
 ## M × N Spurious Outputs
 
@@ -678,63 +678,63 @@ Table 6. LO Harmonics at IF
 
 Spur values are (M × RF) - (N × LO). RF = 6.1 GHz, LO = 6 GHz, RF power = -10 dBm, and LO power = +15 dBm. Mixer spurious products are measured in dBc from the IF output power level. N/A means not applicable.
 
-|      |    |   N×LO |   N×LO |   N×LO |   N×LO | N×LO   |
-|------|----|--------|--------|--------|--------|--------|
-|      |    |      0 |      1 |      2 |      3 | 4      |
-| M×RF |  1 |      8 |      0 |     18 |     24 | 44     |
-| M×RF |  2 |     65 |     54 |     63 |     66 | 83     |
-| M×RF |  3 |     80 |     78 |     67 |     67 | 72     |
-| M×RF |  4 |     74 |     78 |     81 |     84 | >90    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 |
+| M×RF | 1 | 8 | 0 | 18 | 24 | 44 |
+| M×RF | 2 | 65 | 54 | 63 | 66 | 83 |
+| M×RF | 3 | 80 | 78 | 67 | 67 | 72 |
+| M×RF | 4 | 74 | 78 | 81 | 84 | >90 |
 
 ## Downconversion, Lower Sideband
 
 Spur values are (M × RF) - (N × LO). RF = 13.9 GHz, LO = 14 GHz, RF power = -10 dBm, and LO power = +15 dBm. Mixer spurious products are measured in dBc from the IF output power level. N/A means not applicable.
 
-|      |    | N×LO   |   N×LO |   N×LO |   N×LO | N×LO   |
-|------|----|--------|--------|--------|--------|--------|
-|      |    | 0      |      1 |      2 |      3 | 4      |
-| M×RF |  1 | 10     |      0 |     39 |     53 | 32     |
-| M×RF |  2 | 61     |     70 |     78 |     72 | 71     |
-| M×RF |  3 | 63     |     71 |     78 |     73 | 76     |
-| M×RF |  4 | N/A    |     63 |     70 |     79 | >90    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 |
+| M×RF | 1 | 10 | 0 | 39 | 53 | 32 |
+| M×RF | 2 | 61 | 70 | 78 | 72 | 71 |
+| M×RF | 3 | 63 | 71 | 78 | 73 | 76 |
+| M×RF | 4 | N/A | 63 | 70 | 79 | >90 |
 
 ## Upconversion, Upper Sideband
 
 Spur values are (M × IFIN) + (N × LO). IFIN = 0.1 GHz, LO = 6 GHz, IFIN power = -10 dBm, and LO power = +15 dBm. Mixer spurious products are measured in dBc from the RF output power level. N/A means not applicable.
 
-|         |    | N×LO   |   N×LO |   N×LO |   N×LO |   N×LO |
-|---------|----|--------|--------|--------|--------|--------|
-|         |    | 0      |      1 |      2 |      3 |      4 |
-| M×IF IN | -5 | >90    |     83 |     84 |     81 |     77 |
-| M×IF IN | -4 | >90    |     86 |     83 |     81 |     76 |
-| M×IF IN | -3 | >90    |     68 |     70 |     70 |     76 |
-| M×IF IN | -2 | 71     |     57 |     70 |     70 |     76 |
-| M×IF IN | -1 | 81     |      0 |     18 |     19 |     54 |
-| M×IF IN |  0 | N/A    |     12 |     12 |     20 |     48 |
-| M×IF IN | +1 | 80     |      0 |     19 |     20 |     52 |
-| M×IF IN | +2 | 73     |     66 |     72 |     71 |     77 |
-| M×IF IN | +3 | >90    |     64 |     69 |     74 |     75 |
-| M×IF IN | +4 | >90    |     83 |     83 |     79 |     77 |
-| M×IF IN | +5 | >90    |     85 |     82 |     80 |     76 |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 |
+| M×IF IN | -5 | >90 | 83 | 84 | 81 | 77 |
+| M×IF IN | -4 | >90 | 86 | 83 | 81 | 76 |
+| M×IF IN | -3 | >90 | 68 | 70 | 70 | 76 |
+| M×IF IN | -2 | 71 | 57 | 70 | 70 | 76 |
+| M×IF IN | -1 | 81 | 0 | 18 | 19 | 54 |
+| M×IF IN | 0 | N/A | 12 | 12 | 20 | 48 |
+| M×IF IN | +1 | 80 | 0 | 19 | 20 | 52 |
+| M×IF IN | +2 | 73 | 66 | 72 | 71 | 77 |
+| M×IF IN | +3 | >90 | 64 | 69 | 74 | 75 |
+| M×IF IN | +4 | >90 | 83 | 83 | 79 | 77 |
+| M×IF IN | +5 | >90 | 85 | 82 | 80 | 76 |
 
 ## Upconversion, Lower Sideband
 
 Spur values are (M × IFIN) + (N × LO). IFIN = 0.1 GHz, LO = 14 GHz, IFIN power = -10 dBm, and LO power = +15 dBm. Mixer spurious products are measured in dBc from the RF output power level. N/A means not applicable.
 
-|         |    | N×LO   |   N×LO |   N×LO |   N×LO | N×LO   |
-|---------|----|--------|--------|--------|--------|--------|
-|         |    | 0      |      1 |      2 |      3 | 4      |
-| M×IF IN | -5 | >90    |     78 |     72 |     65 | N/A    |
-| M×IF IN | -4 | >90    |     81 |     70 |     62 | N/A    |
-| M×IF IN | -3 | >90    |     62 |     72 |     64 | N/A    |
-| M×IF IN | -2 | 68     |     53 |     70 |     58 | N/A    |
-| M×IF IN | -1 | 74     |      0 |     38 |     23 | N/A    |
-| M×IF IN |  0 | N/A    |      1 |     32 |     16 | N/A    |
-| M×IF IN | +1 | 74     |      0 |     46 |     24 | N/A    |
-| M×IF IN | +2 | 68     |     71 |     71 |     62 | N/A    |
-| M×IF IN | +3 | >90    |     62 |     72 |     61 | N/A    |
-| M×IF IN | +4 | >90    |     78 |     71 |     64 | N/A    |
-| M×IF IN | +5 | >90    |     78 |     73 |     64 | N/A    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 |
+| M×IF IN | -5 | >90 | 78 | 72 | 65 | N/A |
+| M×IF IN | -4 | >90 | 81 | 70 | 62 | N/A |
+| M×IF IN | -3 | >90 | 62 | 72 | 64 | N/A |
+| M×IF IN | -2 | 68 | 53 | 70 | 58 | N/A |
+| M×IF IN | -1 | 74 | 0 | 38 | 23 | N/A |
+| M×IF IN | 0 | N/A | 1 | 32 | 16 | N/A |
+| M×IF IN | +1 | 74 | 0 | 46 | 24 | N/A |
+| M×IF IN | +2 | 68 | 71 | 71 | 62 | N/A |
+| M×IF IN | +3 | >90 | 62 | 72 | 61 | N/A |
+| M×IF IN | +4 | >90 | 78 | 71 | 64 | N/A |
+| M×IF IN | +5 | >90 | 78 | 73 | 64 | N/A |
 
 ## THEORY OF OPERATION
 
@@ -810,10 +810,10 @@ Ball or wedge bond with 0.025 mm (0.00098') diameter pure gold wire is recommend
 
 Figure 111. 8-Pad Bare Die [CHIP] (C-8-23) Dimensions shown in millimeters
 
-| Model 1    | Temperature Range   | Package Description   | Package Option   |
-|------------|---------------------|-----------------------|------------------|
-| HMC558A    | -40°C to +85°C      | 8-Pad Bare Die [CHIP] | C-8-23           |
-| HMC558A-SX | -40°C to +85°C      | 8-Pad Bare Die [CHIP] | C-8-23           |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC558A | -40°C to +85°C | 8-Pad Bare Die [CHIP] | C-8-23 |
+| HMC558A-SX | -40°C to +85°C | 8-Pad Bare Die [CHIP] | C-8-23 |
 
 ## ORDERING GUIDE
 

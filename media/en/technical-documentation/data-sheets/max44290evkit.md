@@ -129,14 +129,14 @@ Some applications require driving large capacitive loads. The  EV  kit  provides
 
 ## . Table 1. Jumper Descriptions (JU1-JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU1      | Pin 1            | Disconnects INM from GND                                      |
-| JU1      | 1-2*             | Connects IN- to GND through R1 for noninverting configuration |
-| JU2      | Pin 1*           | Disconnects INAP from GND                                     |
-| JU2      | 1-2              | Connects IN+ to GND through R2                                |
-| JU3      | 1-2*             | Connects SHDN to V DD to place device into normal operation   |
-| JU3      | 2-3              | Connects SHDN to GND to place device into shutdown operation  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Pin 1 | Disconnects INM from GND |
+| JU1 | 1-2* | Connects IN- to GND through R1 for noninverting configuration |
+| JU2 | Pin 1* | Disconnects INAP from GND |
+| JU2 | 1-2 | Connects IN+ to GND through R2 |
+| JU3 | 1-2* | Connects SHDN to V DD to place device into normal operation |
+| JU3 | 2-3 | Connects SHDN to GND to place device into shutdown operation |
 
 * Default position.
 
@@ -154,8 +154,8 @@ Evaluates: MAX44290
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44290EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -164,9 +164,9 @@ Evaluates: MAX44290
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/15           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -180,31 +180,31 @@ Evaluates: MAX44290
 
 <!-- image -->
 
-| ITEM REF_DES                     | DNI/ DNP   | QTY                                                            | MFG PART #             | MANUFACTURER   | VALUE      | DESCRIPTION                                                                                                             | COMMENTS   |
-|----------------------------------|------------|----------------------------------------------------------------|------------------------|----------------|------------|-------------------------------------------------------------------------------------------------------------------------|------------|
-| 1 C1                             | -          | 1 C1608C0G 1H103J; CGA3E2C0 G1H103J0 80AD; GRM1885 C1H103JA 01 | TDK;                   | MURATA         | 0.01UF     | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG=-55 DEGC to +125 DEGC; TC=C0G                              |            |
-| 2 C2                             | -          | 1 08053C10 5JAT2A                                              | AVX                    |                | 1UF        | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 25V; TOL=5%; MODEL=X7R; TG=-55 DEGC TO +85 DEGC; TC=+/-                       |            |
-| 3 GND, TP0_GND, TP4_GND, TP6_GND | -          | 4 5011                                                         | ?                      |                | 5011       | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-| 4 JU1, JU2                       | -          | 2 PCC02SAA N                                                   | SULLINS                |                | PCC02SAA N | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; 65 DEGC TO +125 DEGC                                 | -          |
-| 5 JU3                            | -          | 1 PCC03SAA N                                                   | SULLINS                |                | PCC03SAA N | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; 65 DEGC TO +125 DEGC                                 | -          |
-| 6 R1                             | -          | 1 CRCW060 31001FK; ERJ- 3EKF1001 V                             | VISHAY DALE; PANASONIC |                | 1K         | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                       |            |
+| ITEM REF_DES | DNI/ DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 C1 | - | 1 C1608C0G 1H103J; CGA3E2C0 G1H103J0 80AD; GRM1885 C1H103JA 01 | TDK; | MURATA | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG=-55 DEGC to +125 DEGC; TC=C0G |  |
+| 2 C2 | - | 1 08053C10 5JAT2A | AVX |  | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 25V; TOL=5%; MODEL=X7R; TG=-55 DEGC TO +85 DEGC; TC=+/- |  |
+| 3 GND, TP0_GND, TP4_GND, TP6_GND | - | 4 5011 | ? |  | 5011 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 4 JU1, JU2 | - | 2 PCC02SAA N | SULLINS |  | PCC02SAA N | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; 65 DEGC TO +125 DEGC | - |
+| 5 JU3 | - | 1 PCC03SAA N | SULLINS |  | PCC03SAA N | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; 65 DEGC TO +125 DEGC | - |
+| 6 R1 | - | 1 CRCW060 31001FK; ERJ- 3EKF1001 V | VISHAY DALE; PANASONIC |  | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |  |
 
 <!-- image -->
 
-| 7 R2, R6, R8, R12          | -   | 4 RC1608J0 00CS; 0603JR-                          | CR0603-J/- 000ELF;RC 070RL           | SAMSUNG ELECTRONICS/BOU RNS/YAGEO PH   |               | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                  |
-|----------------------------|-----|---------------------------------------------------|--------------------------------------|----------------------------------------|---------------|-------------------------------------------------------------------------------------------------------------------------|
-| 8 R5                       | -   | 1 CRCW060 310K0FK; 9C06031A 1002FK; ERJ- 3EKF1002 | VISHAY DALE/YAGEO PHICOMP/PANAS ONIC |                                        | 10K           | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                      |
-| 9 S1-S3                    | -   | 3 STC02SYA N                                      | ELECTRONICS CORP.                    | SULLINS                                | STC02SYA N    | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
-| 10 TP1                     | -   | 1                                                 | 5000 KEYSTONE                        |                                        | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |
-| 11 TP_INM, TP_OUT, TP_INAP | -   | 3                                                 | 5012 ?                               |                                        | 5012          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 12 U1                      | -   | 1 MAX4429 0AWT+                                   | 1 MAX4429 0AWT+                      | MAXIM                                  | MAX4429 0AWT+ | EVKIT PART - IC; MAX44290; WLP6; PKG. CODE: N60C1+1                                                                     |
-| 13 VDD                     | -   | 1                                                 | 5010                                 | KEYSTONE                               | N/A           | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                      |
-| 14 C3, C6, C8              | DNP | 3 N/A                                             | 3 N/A                                | N/A                                    | OPEN          | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                |
+| 7 R2, R6, R8, R12 | - | 4 RC1608J0 00CS; 0603JR- | CR0603-J/- 000ELF;RC 070RL | SAMSUNG ELECTRONICS/BOU RNS/YAGEO PH |  | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |
+| - | - | - | - | - | - | - |
+| 8 R5 | - | 1 CRCW060 310K0FK; 9C06031A 1002FK; ERJ- 3EKF1002 | VISHAY DALE/YAGEO PHICOMP/PANAS ONIC |  | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
+| 9 S1-S3 | - | 3 STC02SYA N | ELECTRONICS CORP. | SULLINS | STC02SYA N | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 10 TP1 | - | 1 | 5000 KEYSTONE |  | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 11 TP_INM, TP_OUT, TP_INAP | - | 3 | 5012 ? |  | 5012 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 12 U1 | - | 1 MAX4429 0AWT+ | 1 MAX4429 0AWT+ | MAXIM | MAX4429 0AWT+ | EVKIT PART - IC; MAX44290; WLP6; PKG. CODE: N60C1+1 |
+| 13 VDD | - | 1 | 5010 | KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| 14 C3, C6, C8 | DNP | 3 N/A | 3 N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
 
-| 15 C4, C5, C9         | DNP   | 3 N/A           | N/A                         | SHORT         | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                   |
-|-----------------------|-------|-----------------|-----------------------------|---------------|------------------------------------------------------------|
-| 16 INM, INP, OUT      | DNP   | 3 CN-BNC- 011PG | FIRST TECH ELECTRONICS, CO. | CN-BNC- 011PG | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS |
-| 17 R3, R4, R7, R9-R11 | DNP   | 6 N/A           | N/A                         | OPEN          | PACKAGE OUTLINE 0603 RESISTOR                              |
+| 15 C4, C5, C9 | DNP | 3 N/A | N/A | SHORT | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| - | - | - | - | - | - |
+| 16 INM, INP, OUT | DNP | 3 CN-BNC- 011PG | FIRST TECH ELECTRONICS, CO. | CN-BNC- 011PG | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS |
+| 17 R3, R4, R7, R9-R11 | DNP | 6 N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
 
 39 TOTAL
 

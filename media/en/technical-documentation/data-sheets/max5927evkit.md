@@ -35,22 +35,22 @@ VOUT4: 1.8V, 5A (Configurable for Up to 10A)
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC-PACKAGE   |
-|--------------|--------------|--------------|
-| MAX5927EVKIT | 0°C to +70°C | 32 Thin QFN  |
+| PART | TEMP RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX5927EVKIT | 0°C to +70°C | 32 Thin QFN |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Fairchild             | 888-522-5372 | N/A          | www.fairchildsemi.com |
-| IRC                   | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Sanyo USA             | 619-661-6322 | 619-661-1055 | www.sanyovideo.com    |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| Toshiba               | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec  |
-| Vishay                | N/A          | N/A          | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Fairchild | 888-522-5372 | N/A | www.fairchildsemi.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sanyo USA | 619-661-6322 | 619-661-1055 | www.sanyovideo.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec |
+| Vishay | N/A | N/A | www.vishay.com |
 
 Note: Indicate that you are using the MAX5927 when contacting these component suppliers.
 
@@ -60,63 +60,63 @@ VariableSpeed/BiLevel is a trademark of Maxim Integrated Products, Inc.
 
 ## MAX5927 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     1 | 100µF, 16V OS-CON capacitor (E case) Sanyo 16SA100M                    |
-| C2            |     1 | 150µF, 16V OS-CON capacitor (F case) Sanyo 16SA150M                    |
-| C3, C4        |     2 | 1000µF, 16V OS-CON capacitors (H case) Sanyo 16SA1000M                 |
-| C5-C8, C12    |     5 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K    |
-| C9            |     1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C224K    |
-| C10           |     1 | 0.15µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E154K    |
-| C11           |     1 | 0.068µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM219R71E683K   |
-| C13           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107B102KZ |
-| C14-C17       |     4 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K      |
-| C18           |     0 | Not installed, OS-CON capacitor (E case)                               |
-| C19           |     0 | Not installed, OS-CON capacitor (F case)                               |
-| C20, C21      |     0 | Not installed, OS-CON capacitors (H case)                              |
-| D1            |     1 | 1A 20V Schottky diode (SMA) Central Semiconductor CMSH1-20M            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100µF, 16V OS-CON capacitor (E case) Sanyo 16SA100M |
+| C2 | 1 | 150µF, 16V OS-CON capacitor (F case) Sanyo 16SA150M |
+| C3, C4 | 2 | 1000µF, 16V OS-CON capacitors (H case) Sanyo 16SA1000M |
+| C5-C8, C12 | 5 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K |
+| C9 | 1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C224K |
+| C10 | 1 | 0.15µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E154K |
+| C11 | 1 | 0.068µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM219R71E683K |
+| C13 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107B102KZ |
+| C14-C17 | 4 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K |
+| C18 | 0 | Not installed, OS-CON capacitor (E case) |
+| C19 | 0 | Not installed, OS-CON capacitor (F case) |
+| C20, C21 | 0 | Not installed, OS-CON capacitors (H case) |
+| D1 | 1 | 1A 20V Schottky diode (SMA) Central Semiconductor CMSH1-20M |
 
 ## Component List
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                            |
-|-----------------------------|-------|----------------------------------------------------------------------------------------|
-| D2, D3, D4                  |     3 | 3A 30V Schottky diodes (M-Flat) Toshiba CMS02                                          |
-| D5                          |     1 | 7.5V 500mW zener diode (SOD-123) Central Semiconductor CMHZ5236B                       |
-| J1, J2                      |     2 | 7-pin headers                                                                          |
-| JU1-JU4, JU6, JU7, JU9-JU12 |    10 | 2-pin headers                                                                          |
-| JU5, JU8                    |     2 | 3-pin headers                                                                          |
-| N1                          |     1 | 20V, 3A n-channel MOSFET (SuperSOT-3) Fairchild FDN339AN                               |
-| N2                          |     1 | 30V, 13A n-channel MOSFET (SO-8) Fairchild FDS6670A                                    |
-| N3, N4                      |     2 | 30V, 100A n-channel MOSFETs (D 2 PAK) Fairchild FDB7045L                               |
-| R1                          |     1 | 0.042 Ω ±1%, 0.5W sense resistor (1206) IRC LRC1206-R042-F or Vishay WSL1206R0420FSA   |
-| R2                          |     1 | 0.013 Ω ±1%, 0.5W sense resistor (1206) IRC LRF1206-R013-F                             |
-| R3, R4                      |     2 | 0.0042 Ω ±1%, 1.5W sense resistors (2512) Vishay WSL25124L200FBA or IRC LRF2512-R004-F |
-| R5-R8, R16, R19, R22, R25   |     8 | 100k Ω ±1% resistors (0805)                                                            |
-| R9                          |     1 | 4.02k Ω ±1% resistor (0805)                                                            |
-| R10                         |     1 | 49.9k Ω ±1% resistor (0805)                                                            |
-| R11, R13, R14               |     3 | 3.32k Ω ±1% resistors (0805)                                                           |
-| R12                         |     1 | 1.87k Ω ±1% resistor (0805)                                                            |
-| R15                         |     1 | 412k Ω ±1% resistor (0805)                                                             |
-| R17, R20, R23, R26          |     4 | 1k Ω ±5% resistors (0805)                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2, D3, D4 | 3 | 3A 30V Schottky diodes (M-Flat) Toshiba CMS02 |
+| D5 | 1 | 7.5V 500mW zener diode (SOD-123) Central Semiconductor CMHZ5236B |
+| J1, J2 | 2 | 7-pin headers |
+| JU1-JU4, JU6, JU7, JU9-JU12 | 10 | 2-pin headers |
+| JU5, JU8 | 2 | 3-pin headers |
+| N1 | 1 | 20V, 3A n-channel MOSFET (SuperSOT-3) Fairchild FDN339AN |
+| N2 | 1 | 30V, 13A n-channel MOSFET (SO-8) Fairchild FDS6670A |
+| N3, N4 | 2 | 30V, 100A n-channel MOSFETs (D 2 PAK) Fairchild FDB7045L |
+| R1 | 1 | 0.042 Ω ±1%, 0.5W sense resistor (1206) IRC LRC1206-R042-F or Vishay WSL1206R0420FSA |
+| R2 | 1 | 0.013 Ω ±1%, 0.5W sense resistor (1206) IRC LRF1206-R013-F |
+| R3, R4 | 2 | 0.0042 Ω ±1%, 1.5W sense resistors (2512) Vishay WSL25124L200FBA or IRC LRF2512-R004-F |
+| R5-R8, R16, R19, R22, R25 | 8 | 100k Ω ±1% resistors (0805) |
+| R9 | 1 | 4.02k Ω ±1% resistor (0805) |
+| R10 | 1 | 49.9k Ω ±1% resistor (0805) |
+| R11, R13, R14 | 3 | 3.32k Ω ±1% resistors (0805) |
+| R12 | 1 | 1.87k Ω ±1% resistor (0805) |
+| R15 | 1 | 412k Ω ±1% resistor (0805) |
+| R17, R20, R23, R26 | 4 | 1k Ω ±5% resistors (0805) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Component List (continued)
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                             |
-|------------------------------------------------|-------|-----------------------------------------|
-| R18                                            |     1 | 237k Ω ±1% resistor (0805)              |
-| R21                                            |     1 | 158k Ω ±1% resistor (0805)              |
-| R24                                            |     1 | 84.5k Ω ±1% resistor (0805)             |
-| R27                                            |     0 | Not installed, resistor (0805)          |
-| R28, R29                                       |     2 | 10k Ω ±5% resistors (0805)              |
-| R30, R31                                       |     2 | 1k Ω ±5% resistors (0805)               |
-| R32-R35                                        |     4 | 5.1k Ω ±5% resistors (0805)             |
-| SW1-SW4                                        |     4 | SPST momentary contact switches         |
-| VIN1-VIN4, VOUT1-VOUT4, PGND, PGND, PGND, PGND |    12 | Uninsulated banana jacks                |
-| U1                                             |     1 | MAX5927ETJ (32-pin thin QFN, 5mm x 5mm) |
-| None                                           |    12 | Shunts (JU1-JU12)                       |
-| None                                           |     4 | Rubber bumpers                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R18 | 1 | 237k Ω ±1% resistor (0805) |
+| R21 | 1 | 158k Ω ±1% resistor (0805) |
+| R24 | 1 | 84.5k Ω ±1% resistor (0805) |
+| R27 | 0 | Not installed, resistor (0805) |
+| R28, R29 | 2 | 10k Ω ±5% resistors (0805) |
+| R30, R31 | 2 | 1k Ω ±5% resistors (0805) |
+| R32-R35 | 4 | 5.1k Ω ±5% resistors (0805) |
+| SW1-SW4 | 4 | SPST momentary contact switches |
+| VIN1-VIN4, VOUT1-VOUT4, PGND, PGND, PGND, PGND | 12 | Uninsulated banana jacks |
+| U1 | 1 | MAX5927ETJ (32-pin thin QFN, 5mm x 5mm) |
+| None | 12 | Shunts (JU1-JU12) |
+| None | 4 | Rubber bumpers |
 
 ## Quick Start
 
@@ -205,17 +205,17 @@ The MAX5927 EV kit features a 2-pin jumper (JU2) to change the slow comparator c
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | ILIM1 PIN                 | EV KIT MODE                                     |
-|------------------|---------------------------|-------------------------------------------------|
-| Installed        | Connected to GND          | VOUT1 slow comparator current limit set to 25mV |
-| None             | Connected to resistor R11 | VOUT1 slow comparator current limit set to 50mV |
+| SHUNT LOCATION | ILIM1 PIN | EV KIT MODE |
+| - | - | - |
+| Installed | Connected to GND | VOUT1 slow comparator current limit set to 25mV |
+| None | Connected to resistor R11 | VOUT1 slow comparator current limit set to 50mV |
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | ILIM2 PIN                 | EV KIT MODE                                     |
-|------------------|---------------------------|-------------------------------------------------|
-| Installed        | Connected to GND          | VOUT2 slow comparator current limit set to 25mV |
-| None             | Connected to resistor R12 | VOUT2 slow comparator current limit set to 39mV |
+| SHUNT LOCATION | ILIM2 PIN | EV KIT MODE |
+| - | - | - |
+| Installed | Connected to GND | VOUT2 slow comparator current limit set to 25mV |
+| None | Connected to resistor R12 | VOUT2 slow comparator current limit set to 39mV |
 
 <!-- image -->
 
@@ -235,17 +235,17 @@ for the 1.8V output. Table 4 lists the jumper options.
 
 ## Table 3. Jumper JU3 Functions
 
-| SHUNT LOCATION   | ILIM3 PIN                 | EV KIT MODE                                     |
-|------------------|---------------------------|-------------------------------------------------|
-| Installed        | Connected to GND          | VOUT3 slow comparator current limit set to 25mV |
-| None             | Connected to resistor R13 | VOUT3 slow comparator current limit set to 50mV |
+| SHUNT LOCATION | ILIM3 PIN | EV KIT MODE |
+| - | - | - |
+| Installed | Connected to GND | VOUT3 slow comparator current limit set to 25mV |
+| None | Connected to resistor R13 | VOUT3 slow comparator current limit set to 50mV |
 
 ## Table 4. Jumper JU4 Functions
 
-| SHUNT LOCATION   | ILIM4 PIN                 | EV KIT MODE                                     |
-|------------------|---------------------------|-------------------------------------------------|
-| Installed        | Connected to GND          | VOUT4 slow comparator current limit set to 25mV |
-| None             | Connected to resistor R14 | VOUT4 slow comparator current limit set to 50mV |
+| SHUNT LOCATION | ILIM4 PIN | EV KIT MODE |
+| - | - | - |
+| Installed | Connected to GND | VOUT4 slow comparator current limit set to 25mV |
+| None | Connected to resistor R14 | VOUT4 slow comparator current limit set to 50mV |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -261,18 +261,18 @@ The MAX5927 EV kit features a jumper to configure the EV kit mode of operation a
 
 Table 5. Jumper JU5 Functions
 
-| SHUNT LOCATION   | RTIM PIN         | EV KIT MODE                 |
-|------------------|------------------|-----------------------------|
-| 1 and 2          | Connected to R9  | 411µs startup timer setting |
-| 2 and 3          | Connected to R10 | 5.1ms startup timer setting |
-| None             | Floating         | 9ms startup timer setting   |
+| SHUNT LOCATION | RTIM PIN | EV KIT MODE |
+| - | - | - |
+| 1 and 2 | Connected to R9 | 411µs startup timer setting |
+| 2 and 3 | Connected to R10 | 5.1ms startup timer setting |
+| None | Floating | 9ms startup timer setting |
 
 Table 6. Jumper JU6 Functions
 
-| SHUNT LOCATION   | LATCH PIN        | EV KIT MODE    |
-|------------------|------------------|----------------|
-| None             | Floating         | Latched mode   |
-| Installed        | Connected to GND | Autoretry mode |
+| SHUNT LOCATION | LATCH PIN | EV KIT MODE |
+| - | - | - |
+| None | Floating | Latched mode |
+| Installed | Connected to GND | Autoretry mode |
 
 ## Status Output Polarity
 
@@ -286,18 +286,18 @@ The MAX5927 EV kit features several choices for setting the EV kit's operating m
 
 Table 7. Jumper JU7 Functions
 
-| SHUNT LOCATION   | POL PIN          | STAT1-STAT4 PIN MODE                        |
-|------------------|------------------|---------------------------------------------|
-| None             | Floating         | Normal logic polarity (asserted open drain) |
-| Installed        | Connected to GND | Reverse logic polarity (asserted low)       |
+| SHUNT LOCATION | POL PIN | STAT1-STAT4 PIN MODE |
+| - | - | - |
+| None | Floating | Normal logic polarity (asserted open drain) |
+| Installed | Connected to GND | Reverse logic polarity (asserted low) |
 
 Table 8. Jumper JU8 Functions
 
-| SHUNT LOCATION   | MODE PIN           | EV KIT OPERATION      |
-|------------------|--------------------|-----------------------|
-| 1 and 2          | Connected to VBIAS | Voltage-tracking mode |
-| 2 and 3          | Connected to GND   | Independent mode      |
-| None             | Floating           | Power-sequencing mode |
+| SHUNT LOCATION | MODE PIN | EV KIT OPERATION |
+| - | - | - |
+| 1 and 2 | Connected to VBIAS | Voltage-tracking mode |
+| 2 and 3 | Connected to GND | Independent mode |
+| None | Floating | Power-sequencing mode |
 
 See the Detailed Description section for more information on the various types of operating modes.
 
@@ -315,17 +315,17 @@ The MAX5927 EV kit features a jumper to delay turning on the VOUT2 output. Given
 
 Table 9. Jumper JU9 Functions
 
-| SHUNT LOCATION   | ON1 PIN, R15, R16                     | EV KIT MODE                               |
-|------------------|---------------------------------------|-------------------------------------------|
-| None             | C9 floating                           | VOUT1 turns on with no delay              |
-| Installed        | Connected to C9; enable turn-on delay | VOUT1 turns on 40.1ms after releasing SW1 |
+| SHUNT LOCATION | ON1 PIN, R15, R16 | EV KIT MODE |
+| - | - | - |
+| None | C9 floating | VOUT1 turns on with no delay |
+| Installed | Connected to C9; enable turn-on delay | VOUT1 turns on 40.1ms after releasing SW1 |
 
 Table 10. Jumper JU10 Functions
 
-| SHUNT LOCATION   | ON2 PIN, R18, R19                      | EV KIT MODE                               |
-|------------------|----------------------------------------|-------------------------------------------|
-| None             | C10 floating                           | VOUT2 turns on with no delay              |
-| Installed        | Connected to C10; enable turn-on delay | VOUT2 turns on 20.6ms after releasing SW2 |
+| SHUNT LOCATION | ON2 PIN, R18, R19 | EV KIT MODE |
+| - | - | - |
+| None | C10 floating | VOUT2 turns on with no delay |
+| Installed | Connected to C10; enable turn-on delay | VOUT2 turns on 20.6ms after releasing SW2 |
 
 <!-- image -->
 
@@ -341,17 +341,17 @@ The MAX5927 EV kit features a jumper to delay turning on the VOUT4 output. Given
 
 Table 11. Jumper JU11 Functions
 
-| SHUNT LOCATION   | ON3 PIN, R21, R22                      | EV KIT MODE                             |
-|------------------|----------------------------------------|-----------------------------------------|
-| None             | C11 floating                           | VOUT3 turns on with no delay            |
-| Installed        | Connected to C11; enable turn-on delay | VOUT3 turns on 10ms after releasing SW3 |
+| SHUNT LOCATION | ON3 PIN, R21, R22 | EV KIT MODE |
+| - | - | - |
+| None | C11 floating | VOUT3 turns on with no delay |
+| Installed | Connected to C11; enable turn-on delay | VOUT3 turns on 10ms after releasing SW3 |
 
 Table 12. Jumper JU12 Functions
 
-| SHUNT LOCATION   | ON4 PIN, R24, R25                      | EV KIT MODE                              |
-|------------------|----------------------------------------|------------------------------------------|
-| None             | C12 floating                           | VOUT4 turns on with no delay             |
-| Installed        | Connected to C12; enable turn-on delay | VOUT4 turns on 9.7ms after releasing SW4 |
+| SHUNT LOCATION | ON4 PIN, R24, R25 | EV KIT MODE |
+| - | - | - |
+| None | C12 floating | VOUT4 turns on with no delay |
+| Installed | Connected to C12; enable turn-on delay | VOUT4 turns on 9.7ms after releasing SW4 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -373,15 +373,15 @@ The MAX5927 EV kit features an option to increase a channel's power MOSFET gate 
 
 ## Table 13. Header J1 and J2 Pin Signals
 
-|   HEADER J1 PIN | SIGNAL   |   HEADER J2 PIN | SIGNAL   |
-|-----------------|----------|-----------------|----------|
-|               1 | STAT1    |               1 | STAT2    |
-|               2 | GND      |               2 | GND      |
-|               3 | ON_1     |               3 | ON_2     |
-|               4 | GND      |               4 | GND      |
-|               5 | STAT4    |               5 | STAT3    |
-|               6 | GND      |               6 | GND      |
-|               7 | ON_4     |               7 | ON_3     |
+| HEADER J1 PIN | SIGNAL | HEADER J2 PIN | SIGNAL |
+| - | - | - | - |
+| 1 | STAT1 | 1 | STAT2 |
+| 2 | GND | 2 | GND |
+| 3 | ON_1 | 3 | ON_2 |
+| 4 | GND | 4 | GND |
+| 5 | STAT4 | 5 | STAT3 |
+| 6 | GND | 6 | GND |
+| 7 | ON_4 | 7 | ON_3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -401,20 +401,20 @@ The MAX5927 EV kit can emulate the MAX5929, MAX5930, or MAX5931 hot-swap feature
 
 ## Table 14. Emulating a MAX5929 Quad Hot-Swap Design (Set Shunt Location per Table)
 
-| JUMPER   | SHUNT LOCATION                         | MAX5929 PIN   | MAX5929 EV KIT MODE EMULATED                                                  |
-|----------|----------------------------------------|---------------|-------------------------------------------------------------------------------|
-| JU1      | Installed                              | ILIM1         | VOUT1 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5929 |
-| JU2      | Installed                              | ILIM2         | VOUT2 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5929 |
-| JU3      | Installed                              | ILIM3         | VOUT3 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5929 |
-| JU4      | Installed                              | ILIM4         | VOUT4 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5929 |
-| JU5      | Set per Table 5                        | RTIM          | Startup timer setting delay                                                   |
-| JU6      | Set per Table 6 and MAX5929 IC desired | LATCH         | Latched or autoretry mode                                                     |
-| JU7      | Set per Table 7 and MAX5929 IC desired | POL           | Status output pins logic polarity                                             |
-| JU8      | Set per Table 8                        | MODE          | Voltage-tracking/power-sequencing/independent operation mode                  |
-| JU9      | Set per Table 9                        | ON1           | VOUT1 turn-on delay setting                                                   |
-| JU10     | Set per Table 10                       | ON2           | VOUT2 turn-on delay setting                                                   |
-| JU11     | Set per Table 11                       | ON3           | VOUT3 turn-on delay setting                                                   |
-| JU12     | Set per Table 12                       | ON4           | VOUT4 turn-on delay setting                                                   |
+| JUMPER | SHUNT LOCATION | MAX5929 PIN | MAX5929 EV KIT MODE EMULATED |
+| - | - | - | - |
+| JU1 | Installed | ILIM1 | VOUT1 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5929 |
+| JU2 | Installed | ILIM2 | VOUT2 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5929 |
+| JU3 | Installed | ILIM3 | VOUT3 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5929 |
+| JU4 | Installed | ILIM4 | VOUT4 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5929 |
+| JU5 | Set per Table 5 | RTIM | Startup timer setting delay |
+| JU6 | Set per Table 6 and MAX5929 IC desired | LATCH | Latched or autoretry mode |
+| JU7 | Set per Table 7 and MAX5929 IC desired | POL | Status output pins logic polarity |
+| JU8 | Set per Table 8 | MODE | Voltage-tracking/power-sequencing/independent operation mode |
+| JU9 | Set per Table 9 | ON1 | VOUT1 turn-on delay setting |
+| JU10 | Set per Table 10 | ON2 | VOUT2 turn-on delay setting |
+| JU11 | Set per Table 11 | ON3 | VOUT3 turn-on delay setting |
+| JU12 | Set per Table 12 | ON4 | VOUT4 turn-on delay setting |
 
 To evaluate a triple hot-swap design, channel 4 of the MAX5927 EV kit must be disabled. Perform the following modifications prior to reconfiguring the jumpers:
 
@@ -433,20 +433,20 @@ To evaluate a triple hot-swap design, channel 4 of the MAX5927 EV kit must be di
 
 ## Table 15. Emulating a MAX5930 Triple Hot-Swap Design (Set Shunt Location per Table)
 
-| JUMPER   | SHUNT LOCATION   | MAX5930 PIN   | MAX5930 EV KIT MODE EMULATED                                 |
-|----------|------------------|---------------|--------------------------------------------------------------|
-| JU1      | Set per Table 1  | ILIM1         | VOUT1 slow comparator current limit                          |
-| JU2      | Set per Table 2  | ILIM2         | VOUT2 slow comparator current limit                          |
-| JU3      | Set per Table 3  | ILIM3         | VOUT3 slow comparator current limit                          |
-| JU4      | Installed        | ILIM4         | MAX5930 does not have this pin                               |
-| JU5      | Set per Table 5  | RTIM          | Startup timer setting delay                                  |
-| JU6      | Set per Table 6  | LATCH         | Latched or autoretry mode                                    |
-| JU7      | Set per Table 7  | POL           | Status output pins logic polarity                            |
-| JU8      | Set per Table 8  | MODE          | Voltage-tracking/power-sequencing/independent operation mode |
-| JU9      | Set per Table 9  | ON1           | VOUT1 turn-on delay setting                                  |
-| JU10     | Set per Table 10 | ON2           | VOUT2 turn-on delay setting                                  |
-| JU11     | Set per Table 11 | ON3           | VOUT3 turn-on delay setting                                  |
-| JU12     | None             | ON4           | MAX5930 does not have this pin                               |
+| JUMPER | SHUNT LOCATION | MAX5930 PIN | MAX5930 EV KIT MODE EMULATED |
+| - | - | - | - |
+| JU1 | Set per Table 1 | ILIM1 | VOUT1 slow comparator current limit |
+| JU2 | Set per Table 2 | ILIM2 | VOUT2 slow comparator current limit |
+| JU3 | Set per Table 3 | ILIM3 | VOUT3 slow comparator current limit |
+| JU4 | Installed | ILIM4 | MAX5930 does not have this pin |
+| JU5 | Set per Table 5 | RTIM | Startup timer setting delay |
+| JU6 | Set per Table 6 | LATCH | Latched or autoretry mode |
+| JU7 | Set per Table 7 | POL | Status output pins logic polarity |
+| JU8 | Set per Table 8 | MODE | Voltage-tracking/power-sequencing/independent operation mode |
+| JU9 | Set per Table 9 | ON1 | VOUT1 turn-on delay setting |
+| JU10 | Set per Table 10 | ON2 | VOUT2 turn-on delay setting |
+| JU11 | Set per Table 11 | ON3 | VOUT3 turn-on delay setting |
+| JU12 | None | ON4 | MAX5930 does not have this pin |
 
 To evaluate a triple hot-swap design, channel 4 of the MAX5927 EV kit must be disabled. Perform the following modifications prior to reconfiguring the jumpers:
 
@@ -458,20 +458,20 @@ To evaluate a triple hot-swap design, channel 4 of the MAX5927 EV kit must be di
 
 ## Table 16. Emulating a MAX5931 Triple Hot-Swap Design (Set Shunt Location per Table)
 
-| JUMPER   | SHUNT LOCATION                         | MAX5931 PIN   | MAX5931 EV KIT MODE EMULATED                                                  |
-|----------|----------------------------------------|---------------|-------------------------------------------------------------------------------|
-| JU1      | Installed                              | ILIM1         | VOUT1 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5931 |
-| JU2      | Installed                              | ILIM2         | VOUT2 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5931 |
-| JU3      | Installed                              | ILIM3         | VOUT3 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5931 |
-| JU4      | Installed                              | ILIM4         | MAX5931 does not have this pin                                                |
-| JU5      | Set per Table 5                        | RTIM          | Startup timer setting delay                                                   |
-| JU6      | Set per Table 6 and MAX5931 IC desired | LATCH         | Latched or autoretry mode                                                     |
-| JU7      | Set per Table 7 and MAX5931 IC desired | POL           | Status output pins logic polarity                                             |
-| JU8      | Set per Table 8                        | MODE          | Voltage-tracking/power-sequencing/independent operation mode                  |
-| JU9      | Set per Table 9                        | ON1           | VOUT1 turn-on delay setting                                                   |
-| JU10     | Set per Table 10                       | ON2           | VOUT2 turn-on delay setting                                                   |
-| JU11     | Set per Table 11                       | ON3           | VOUT3 turn-on delay setting                                                   |
-| JU12     | None                                   | ON4           | MAX5930 does not have this pin                                                |
+| JUMPER | SHUNT LOCATION | MAX5931 PIN | MAX5931 EV KIT MODE EMULATED |
+| - | - | - | - |
+| JU1 | Installed | ILIM1 | VOUT1 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5931 |
+| JU2 | Installed | ILIM2 | VOUT2 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5931 |
+| JU3 | Installed | ILIM3 | VOUT3 slow comparator current limit set to 25mV; fixed at 25mV on the MAX5931 |
+| JU4 | Installed | ILIM4 | MAX5931 does not have this pin |
+| JU5 | Set per Table 5 | RTIM | Startup timer setting delay |
+| JU6 | Set per Table 6 and MAX5931 IC desired | LATCH | Latched or autoretry mode |
+| JU7 | Set per Table 7 and MAX5931 IC desired | POL | Status output pins logic polarity |
+| JU8 | Set per Table 8 | MODE | Voltage-tracking/power-sequencing/independent operation mode |
+| JU9 | Set per Table 9 | ON1 | VOUT1 turn-on delay setting |
+| JU10 | Set per Table 10 | ON2 | VOUT2 turn-on delay setting |
+| JU11 | Set per Table 11 | ON3 | VOUT3 turn-on delay setting |
+| JU12 | None | ON4 | MAX5930 does not have this pin |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

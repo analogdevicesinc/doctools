@@ -74,13 +74,13 @@ The device offers an SS\_ pin to connect a capacitor to GND to adjust the soft-s
 
 ## Table 1. Enable Control (JU1, JU2)
 
-| JUMPER   | SHUNT POSITION   | EN                                               | MAX17558 OUTPUT                                                     |
-|----------|------------------|--------------------------------------------------|---------------------------------------------------------------------|
-| JU1      | Not installed    | Unconnected                                      | Enabled                                                             |
-| JU1      | 2-3              | Connected to GND                                 | Disabled                                                            |
-| JU2      | Not installed    | Unconnected                                      | Enabled                                                             |
-| JU2      | 1-2              | Connected to the mid-point of input UVLO divider | Enabled, UVLO level is set by the resistor divider from VIN to GND. |
-| JU2      | 2-3              | Connected to GND                                 | Disabled                                                            |
+| JUMPER | SHUNT POSITION | EN | MAX17558 OUTPUT |
+| - | - | - | - |
+| JU1 | Not installed | Unconnected | Enabled |
+| JU1 | 2-3 | Connected to GND | Disabled |
+| JU2 | Not installed | Unconnected | Enabled |
+| JU2 | 1-2 | Connected to the mid-point of input UVLO divider | Enabled, UVLO level is set by the resistor divider from VIN to GND. |
+| JU2 | 2-3 | Connected to GND | Disabled |
 
 │
 
@@ -166,16 +166,16 @@ The  EV  kit  provides  power-good  output  test  points PGOOD1  and  PGOOD2  to
 
 ## Component Suppliers
 
-| SUPPLIER                        | WEBSITE                      |
-|---------------------------------|------------------------------|
-| Wurth Elektronik                | www.we-online.com            |
-| Renesas Electronics             | am.renesas.com               |
-| Murata Americas                 | www.murata.com               |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Wurth Elektronik | www.we-online.com |
+| Renesas Electronics | am.renesas.com |
+| Murata Americas | www.murata.com |
 | Panasonic Electronic Components | www.panasonic.com/industrial |
-| Vishay Dale                     | www.vishay.com               |
-| TDK Corp.                       | www.tdk.com                  |
-| Rubycon Corp.                   | www.rubycon.com              |
-| TT Electronics/Welwyn           | www.welwyn-tt.com            |
+| Vishay Dale | www.vishay.com |
+| TDK Corp. | www.tdk.com |
+| Rubycon Corp. | www.rubycon.com |
+| TT Electronics/Welwyn | www.welwyn-tt.com |
 
 Note:
 
@@ -191,8 +191,8 @@ See the following links for component information, PCB files, and schematics:
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17559EVKIT# | EV kit |
 
 #Denotes RoHS compliant.
@@ -205,9 +205,9 @@ Evaluates: MAX17559
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -219,52 +219,52 @@ Evaluates: MAX17559
 
 <!-- image -->
 
-| BILL OF MATERIALS (BOM) Revision 5/15   | BILL OF MATERIALS (BOM) Revision 5/15   | BILL OF MATERIALS (BOM) Revision 5/15                                   |
-|-----------------------------------------|-----------------------------------------|-------------------------------------------------------------------------|
-| Designation                             | Qty                                     | Description                                                             |
-| C1                                      | 1                                       | 220uF,63V Panasonic Electronic EEVFK1J221Q                              |
-| C2-C9, C34, C35                         | 10                                      | CAP CER 4.7UF 80V 10% X7R 1210 Murata GRM32ER71K475KE14L                |
-| C10,C11,C12, C15, C16                   | 5                                       | 330uF,9mΩ, 6.3V Panasonic Electronic 6TPF330M9L                         |
-| C13,C14,C17, C18                        | 4                                       | 10uF,10V,X7R,1210,10% Murata GRM32DR71A106KA01L                         |
-| C18                                     | 0                                       | 10uF,10V,X7R,1210,10% Murata GRM32DR71A106KA01L                         |
-| C19                                     | 1                                       | CAP CER 0.1UF 100V 10% X7R 0603 Murata GRM188R72A104KA35D               |
-| C20                                     | 1                                       | 10uF,10V,X7R,0805,10% Murata GRM21BR71A106KE51L                         |
-| C21,C22                                 | 2                                       | 1uF,10V(16V),10%,X7R Murata GRM188R71A105KA61J Murata GRM188R71A225KE15 |
-| C24,C25                                 | 2                                       | 1nF,50V,1%,NP0 Murata GRM1885C1H102FA01J                                |
-| C26,C27                                 | 2                                       | 68nF,25V,X7R,10% Murata GRM188R71E683KA01 Murata GRM188R71E153KA01      |
-| C29                                     | 1                                       | 270pF,50V,C0G,2%(5%) Murata GRM1885C1H271GA01 (GRM1885C1H271JA01)       |
-| C30                                     | 1                                       | 33nF,25V,X7R,10% Murata GRM188R71E333KA01                               |
-| C31                                     | 1                                       | 470pF,50V,C0G,55 Murata GRM1885C1H471JA01                               |
-| C32,C33                                 | 0                                       | OPEN                                                                    |
-| R1                                      | 1                                       | 2mΩ, 1W,1% Rohm Semiconducto PMR25HZPFV2L00                             |
-| R2                                      | 1                                       | 4mΩ, 1W,1% Rohm Semiconducto PMR25HZPFV4L00                             |
-| R3,R4,R5,R6,R7, R29, R30, R31, R35, R36 | 10                                      | 0Ω                                                                      |
-| R8                                      | 1                                       | 2.2Ω                                                                    |
-| R11                                     | 1                                       | 31.6KΩ                                                                  |
-| R13,R14,R15,R16,R17,R18, R28, R32       | 0                                       | OPEN                                                                    |
-| R19                                     | 1                                       | 46.4KΩ                                                                  |
-| R20                                     | 1                                       | 14.7KΩ                                                                  |
-| R21                                     | 1                                       | 5.11KΩ                                                                  |
-| R23                                     | 1                                       | 86.6KΩ                                                                  |
-| R24                                     | 1                                       | 16.5KΩ                                                                  |
-| R25                                     | 1                                       | 9.09KΩ                                                                  |
-| R26, R27                                | 2                                       | 10KΩ                                                                    |
-| R33, R34                                | 2                                       | 2KΩ                                                                     |
-| L1                                      | 1                                       | 3.1uH, 15%,26A,2.09mΩ Wurth Electronics 7443630310                      |
-| L2                                      | 1                                       | 6.8uH,20%,18.5A,4.1mΩ Wurth Electronics 7443556680                      |
+| BILL OF MATERIALS (BOM) Revision 5/15 | BILL OF MATERIALS (BOM) Revision 5/15 | BILL OF MATERIALS (BOM) Revision 5/15 |
+| - | - | - |
+| Designation | Qty | Description |
+| C1 | 1 | 220uF,63V Panasonic Electronic EEVFK1J221Q |
+| C2-C9, C34, C35 | 10 | CAP CER 4.7UF 80V 10% X7R 1210 Murata GRM32ER71K475KE14L |
+| C10,C11,C12, C15, C16 | 5 | 330uF,9mΩ, 6.3V Panasonic Electronic 6TPF330M9L |
+| C13,C14,C17, C18 | 4 | 10uF,10V,X7R,1210,10% Murata GRM32DR71A106KA01L |
+| C18 | 0 | 10uF,10V,X7R,1210,10% Murata GRM32DR71A106KA01L |
+| C19 | 1 | CAP CER 0.1UF 100V 10% X7R 0603 Murata GRM188R72A104KA35D |
+| C20 | 1 | 10uF,10V,X7R,0805,10% Murata GRM21BR71A106KE51L |
+| C21,C22 | 2 | 1uF,10V(16V),10%,X7R Murata GRM188R71A105KA61J Murata GRM188R71A225KE15 |
+| C24,C25 | 2 | 1nF,50V,1%,NP0 Murata GRM1885C1H102FA01J |
+| C26,C27 | 2 | 68nF,25V,X7R,10% Murata GRM188R71E683KA01 Murata GRM188R71E153KA01 |
+| C29 | 1 | 270pF,50V,C0G,2%(5%) Murata GRM1885C1H271GA01 (GRM1885C1H271JA01) |
+| C30 | 1 | 33nF,25V,X7R,10% Murata GRM188R71E333KA01 |
+| C31 | 1 | 470pF,50V,C0G,55 Murata GRM1885C1H471JA01 |
+| C32,C33 | 0 | OPEN |
+| R1 | 1 | 2mΩ, 1W,1% Rohm Semiconducto PMR25HZPFV2L00 |
+| R2 | 1 | 4mΩ, 1W,1% Rohm Semiconducto PMR25HZPFV4L00 |
+| R3,R4,R5,R6,R7, R29, R30, R31, R35, R36 | 10 | 0Ω |
+| R8 | 1 | 2.2Ω |
+| R11 | 1 | 31.6KΩ |
+| R13,R14,R15,R16,R17,R18, R28, R32 | 0 | OPEN |
+| R19 | 1 | 46.4KΩ |
+| R20 | 1 | 14.7KΩ |
+| R21 | 1 | 5.11KΩ |
+| R23 | 1 | 86.6KΩ |
+| R24 | 1 | 16.5KΩ |
+| R25 | 1 | 9.09KΩ |
+| R26, R27 | 2 | 10KΩ |
+| R33, R34 | 2 | 2KΩ |
+| L1 | 1 | 3.1uH, 15%,26A,2.09mΩ Wurth Electronics 7443630310 |
+| L2 | 1 | 6.8uH,20%,18.5A,4.1mΩ Wurth Electronics 7443556680 |
 
-| N1,N2,N5                                 |   3 | 60V,25A,13mΩ Renesas RJK0651DPB-00#J5                                            |
-|------------------------------------------|-----|----------------------------------------------------------------------------------|
-| N3, N4, N6                               |   3 | 60V,45A,4.5mΩ Renesas RJK0653DPB-00#J5                                           |
-| D1,D2                                    |   2 | DIODE SCHOTTKY 60V 5A TO277A Vishay Semiconductor SS5P6-M3/86A                   |
-| D3,D4                                    |   2 | DIODE SCHOTTKY 100V 250MA NXP Semiconductors BAT46WJ,115                         |
-| D5,D6                                    |   0 | Open                                                                             |
-| D7                                       |   0 | Open                                                                             |
-| U1                                       |   1 | MAX17559 Maxim MAX17559ACJ+                                                      |
-| VIN,PGND,VOUT1,PGND,VOUT2,EN1,EN2,PGOO11 |     | 20G tinned copper Bus wire formed into 'U' shaped loops (0.25' off the PC board) |
-| JU1, JU2                                 |   6 | 3-pin header ( 0.1' pitch) Sullins PREC003SAAN-RC                                |
-| VIN,PGND,VOUT1,PGND,VOUT2,PGND           |   2 | Non -Insulate Jack Keystone Electronics 575-4                                    |
-| CONN JUMPER SHORTING TIN                 |   2 | Shunts, 0.1" Pitch Sullins STC02SYAN                                             |
+| N1,N2,N5 | 3 | 60V,25A,13mΩ Renesas RJK0651DPB-00#J5 |
+| - | - | - |
+| N3, N4, N6 | 3 | 60V,45A,4.5mΩ Renesas RJK0653DPB-00#J5 |
+| D1,D2 | 2 | DIODE SCHOTTKY 60V 5A TO277A Vishay Semiconductor SS5P6-M3/86A |
+| D3,D4 | 2 | DIODE SCHOTTKY 100V 250MA NXP Semiconductors BAT46WJ,115 |
+| D5,D6 | 0 | Open |
+| D7 | 0 | Open |
+| U1 | 1 | MAX17559 Maxim MAX17559ACJ+ |
+| VIN,PGND,VOUT1,PGND,VOUT2,EN1,EN2,PGOO11 |  | 20G tinned copper Bus wire formed into 'U' shaped loops (0.25' off the PC board) |
+| JU1, JU2 | 6 | 3-pin header ( 0.1' pitch) Sullins PREC003SAAN-RC |
+| VIN,PGND,VOUT1,PGND,VOUT2,PGND | 2 | Non -Insulate Jack Keystone Electronics 575-4 |
+| CONN JUMPER SHORTING TIN | 2 | Shunts, 0.1" Pitch Sullins STC02SYAN |
 
 <!-- image -->
 

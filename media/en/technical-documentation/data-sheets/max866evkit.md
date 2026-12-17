@@ -9,18 +9,18 @@ AmovablejumperontheEVkitselectseithera3.3Vor 5.0Voutputvoltage.Additionalpadson 
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                       |
-|------------------|-------|-----------------------------------------------------------------------------------|
-| C1               |     1 | 0.1uFceramic capacitor                                                            |
-| C2, C3           |     2 | 47uF,16V,low-ESRtantalum capacitors; Sprague593D476X0016D2Wor AVXTPSD476M016R0150 |
-| R1, R2, R3,R4,R5 |     0 | Open                                                                              |
-| L1               |     1 | 330uH inductor; CoilCraftD01608-334                                               |
-| D1               |     1 | 20V,500mASchottky diode; MotorolaMBR052OLTI                                       |
-| U1               |     1 | MAX866CUA(8-pinμMAx)                                                              |
-| J1,J2            |     2 | 3-pinheaders                                                                      |
-| None             |     2 | Shunts                                                                            |
-| None             |     1 | PCboard                                                                           |
-| None             |     1 | MAX866datasheet                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1uFceramic capacitor |
+| C2, C3 | 2 | 47uF,16V,low-ESRtantalum capacitors; Sprague593D476X0016D2Wor AVXTPSD476M016R0150 |
+| R1, R2, R3,R4,R5 | 0 | Open |
+| L1 | 1 | 330uH inductor; CoilCraftD01608-334 |
+| D1 | 1 | 20V,500mASchottky diode; MotorolaMBR052OLTI |
+| U1 | 1 | MAX866CUA(8-pinμMAx) |
+| J1,J2 | 2 | 3-pinheaders |
+| None | 2 | Shunts |
+| None | 1 | PCboard |
+| None | 1 | MAX866datasheet |
 
 Tocontact Sprague,phone（603)224-1961or fax (603)224-1430.To contact MurataErie,phone(404)436-1300. RefertotheMAx866/MAx867datasheetforothercomponent suppliers'phonenumbers.
 
@@ -43,9 +43,9 @@ Features
 
 ## Ordering Information
 
-| PART           | TEMP.RANGE   | BOARDTYPE    |
-|----------------|--------------|--------------|
-| MAX866EVKIT-MM | O°℃to+70℃    | SurfaceMount |
+| PART | TEMP.RANGE | BOARDTYPE |
+| - | - | - |
+| MAX866EVKIT-MM | O°℃to+70℃ | SurfaceMount |
 
 ## Quick Start
 
@@ -94,12 +94,12 @@ Two3-pinheadersselect the shutdownmodeandoutput voltage. Table 1 lists the selec
 
 ## Table 1. Jumper Selection
 
-| J1Shunt Location   | J2Shunt Location   | SHDN Pin Connection   | 3V/5V Pin Connection   | MAX866  ndno   |
-|--------------------|--------------------|-----------------------|------------------------|----------------|
-| 1&2                | 1&2                | VOUT                  | GND                    | 5.0V           |
-| 1&2                | 2&3                | VOUT                  | VOUT                   | 3.3V           |
-| 2&3                | 1&2                | GND                   | GND                    | VIN-0.3V       |
-| 2&3                | 2&3                | GND                   | VOUT                   | VIN-0.3V       |
+| J1Shunt Location | J2Shunt Location | SHDN Pin Connection | 3V/5V Pin Connection | MAX866  ndno |
+| - | - | - | - | - |
+| 1&2 | 1&2 | VOUT | GND | 5.0V |
+| 1&2 | 2&3 | VOUT | VOUT | 3.3V |
+| 2&3 | 1&2 | GND | GND | VIN-0.3V |
+| 2&3 | 2&3 | GND | VOUT | VIN-0.3V |
 
 ## Using theLow-BatteryIndicator
 

@@ -53,26 +53,26 @@ Figure 1. EV Kit Interfaces
 
 ## Table 1. Jumper List
 
-| JUMPER   | FUNCTION              | CONTROL       | CONTROL                   |
-|----------|-----------------------|---------------|---------------------------|
-| J4       | Charge Mode Selection | Low: auto-CDP | High: auto-DCP/Apple 2.4A |
+| JUMPER | FUNCTION | CONTROL | CONTROL |
+| - | - | - | - |
+| J4 | Charge Mode Selection | Low: auto-CDP | High: auto-DCP/Apple 2.4A |
 
 Note: This  table  applies  to  the  default  IC  installed  on  the  EV  kit:  MAX25410BGTE/V+. To  evaluate  USB  data  passthrough mode, replace U1 with the required IC. Refer to the Ordering Information in the MAX25410 data sheet.
 
 ## Table 2. Test-Point List
 
-| TEST POINT      | FUNCTION                                                                                                                                                        |
-|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CC1, CC2        | Low-voltage, unprotected CC channels from upstream USB-PD controller. Input to the MAX25410B's CC pass-through switches.                                        |
-| HVCC1, HVCC2    | Protected CC channels. The CC pass-through switches are always closed whenever PGOOD is illuminated and no fault has occurred. Test points for monitoring only. |
-| VBUS            | Upstream VBUS. Can also be forced externally if the Type-C plug is left unconnected.                                                                            |
-| FAULTB or FAULT | Fault indicator output - Refer to the Fault Table in the MAX25410 data sheet.                                                                                   |
-| VCC             | Regulated 5V/0.6A output from MAX20075 Automotive Buck Converter. Provides power to MAX25410B.                                                                  |
-| BIAS            | Internal MAX25410B LDO output. Test point for monitoring only.                                                                                                  |
-| VBAT            | Main EV kit input power. Connect to 14V power supply or car battery.                                                                                            |
-| GND             | Ground. Connect power supply negative terminal and all probe references to the GND test point.                                                                  |
-| DP/DM           | Test pads to monitor low-voltage USB 2.0 D+/D- signals from upstream transceiver. Note: These signals are routed with 90Ω differential impedance.               |
-| HVDP/HVDM       | Test pads to monitor high-voltage-protected USB 2.0 signals and charge emulation. Note: These signals are routed with 90Ω differential impedance.               |
+| TEST POINT | FUNCTION |
+| - | - |
+| CC1, CC2 | Low-voltage, unprotected CC channels from upstream USB-PD controller. Input to the MAX25410B's CC pass-through switches. |
+| HVCC1, HVCC2 | Protected CC channels. The CC pass-through switches are always closed whenever PGOOD is illuminated and no fault has occurred. Test points for monitoring only. |
+| VBUS | Upstream VBUS. Can also be forced externally if the Type-C plug is left unconnected. |
+| FAULTB or FAULT | Fault indicator output - Refer to the Fault Table in the MAX25410 data sheet. |
+| VCC | Regulated 5V/0.6A output from MAX20075 Automotive Buck Converter. Provides power to MAX25410B. |
+| BIAS | Internal MAX25410B LDO output. Test point for monitoring only. |
+| VBAT | Main EV kit input power. Connect to 14V power supply or car battery. |
+| GND | Ground. Connect power supply negative terminal and all probe references to the GND test point. |
+| DP/DM | Test pads to monitor low-voltage USB 2.0 D+/D- signals from upstream transceiver. Note: These signals are routed with 90Ω differential impedance. |
+| HVDP/HVDM | Test pads to monitor high-voltage-protected USB 2.0 signals and charge emulation. Note: These signals are routed with 90Ω differential impedance. |
 
 Important: High-voltage events (i.e., short-to-VBUS) must be applied only through the Type-C receptacle and not directly to these test points in order to avoid damage to the ICs.
 
@@ -226,8 +226,8 @@ Figure 10. Auto-DCP Response with an Apple Phone
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25410BEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -243,35 +243,35 @@ Evaluates: MAX25410
 
 ## MAX25410B EV Kit Bill of Materials
 
-|   ITEM | REF_DES                | DNI/DNP   |   QTY | MFG PART #                                                                                               | MANUFACTURER                          | VALUE           | DESCRIPTION                                                                                                                                                                | COMMENTS   |
-|--------|------------------------|-----------|-------|----------------------------------------------------------------------------------------------------------|---------------------------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | BIAS, FAULTB           | -         |     2 | 5004 KEYSTONE                                                                                            | 5004 KEYSTONE                         | N/A             | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                        |            |
-|      2 | C1, C2                 | -         |     2 | C0402C105K8PAC;CC0402KRX5R6BB105                                                                         | KEMET;YAGEO                           | 1UF             | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                                    |            |
-|      3 | C3                     | -         |     1 | C0603C105K4RAC;GRM188R71C105KA12; C1608X7R1C105K080AC;EMK107B7105KA; CGA3E1X7R1C105K080AC;0603YC105KAT2A | KEMET;MURATA;TDK; TAIYO YUDEN;TDK;AVX | 1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                           |            |
-|      4 | C4                     | -         |     1 | C1206C475K3RAC                                                                                           | KEMET                                 | 4.7UF           | CAPACITOR;1206; 4.7UF;25V; 10%;; X7R;-55DEGC TO +125DEGC                                                                                                                   |            |
-|      5 | C5                     | -         |     1 | C1005X7R1H104K050BB;GRM155R71H104KE14; C1005X7R1H104K050BE;UMK105B7104KV-FR                              | TDK;MURATA;TDK;TAIYO YUDEN            | 0.1UF           | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                 |            |
-|      6 | C6                     | -         |     1 | C2012X7S1A226M125AC                                                                                      | TDK                                   | 22UF            | CAP; SMT (0805); 22UF; 20%; 10V; X7S; CERAMIC CHIP                                                                                                                         |            |
-|      7 | C9                     | -         |     1 | GRM32ER71E226KE15; CL32B226KAJNFN; CL32B226KAJNNW;TMK325B7226KM                                          | MURATA;SAMSUNG ELECTRO-MECHANICS;TA   | 22UF            | CAPACITOR; SMT (1210); CERAMIC CHIP; 22UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                  |            |
-|      8 | CC1, CC2, HVCC1, HVCC2 | -         |     4 | 5007 KEYSTONE                                                                                            | 5007 KEYSTONE                         | N/A             | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                     |            |
-|      9 | D1                     | -         |     1 | SE10FD-M3/H                                                                                              | Vishay Semiconductors                 | SE10FD-M3/H     | DIODE; RECT; SMT (SOD-123F); PIV=200V; IF=1A ;                                                                                                                             |            |
-|     10 | DM, DP, HVDM, HVDP     | -         |     4 | ANY                                                                                                      | ANY                                   | MICRO_TP        | TEST POINT; MICRO_TP; PAD DIA: 0.8128 MM(32MILS) SOLDERMASK: 0.9144 MM(36MILS) THERMAL RELIEF/ANTIPAD: 1.574MM(62MILS); SMD                                                |            |
-|     11 | DS1                    | -         |     1 | APT1608LZGCK                                                                                             | KINGBRIGHT                            | APT1608LZGCK    | DIODE; LED; GREEN WATER CLEAR; GREEN; SMT (0603); VF=2.65V; IF=0.002A                                                                                                      |            |
-|     12 | GND                    | -         |     1 |                                                                                                          | 5020 KEYSTONE                         | MAXIMPAD        | EVKIT PART - MAXIM PAD; TEST POINT; PIN DIA=0.094IN; TOTAL LENGTH=0.350IN; BOARD HOLE=0.040IN; NONE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                             |            |
-|     13 | J1                     | -         |     1 | DX07P024MJ1                                                                                              | JAE ELECTRONIC INDUSTRY               | DX07P024MJ1     | CONNECTOR; FEMALE; SMT; USB 3.1; SUPERSPEED; RIGHT ANGLE; 24PINS                                                                                                           |            |
-|     14 | J2                     | -         |     1 |                                                                                                          | 2012670005 MOLEX                      | 2012670005      | CONNECTOR; FEMALE; SMT; USB TYPE C RECEPTACLE; RIGHT ANGLE; 24PINS                                                                                                         |            |
-|     15 | J4                     | -         |     1 | TSW-103-23-G-S                                                                                           | SAMTEC                                | TSW-103-23-G-S  | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC                                                                                                |            |
-|     16 | L1                     | -         |     1 | LQM21PZ4R7MGR                                                                                            | MURATA                                | 4.7UH           | INDUCTOR; SMT (0805); FERRITE; 4.7UH; 20%; 0.8A                                                                                                                            |            |
-|     17 | R1                     | -         |     1 | CRCW0402100KJN                                                                                           | VISHAY DALE                           | 100K            | RESISTOR; 0402; 100K OHM; 5%; 200PPM; 0.063W; THICK FILM                                                                                                                   |            |
-|     18 | R2                     | -         |     1 | ERJ-2RKF5102                                                                                             | PANASONIC                             | 51K             | RESISTOR; 0402; 51K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                                                                      |            |
-|     19 | R3                     | -         |     1 | CRCW040240K2FK                                                                                           | VISHAY DALE                           | 40.2K           | RESISTOR; 0402; 40.2K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                                                                  |            |
-|     20 | R4, R5                 | -         |     2 | ERJ-2RKF1002                                                                                             | PANASONIC                             | 10K             | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                     |            |
-|     21 | R6                     | -         |     1 | CRCW06030000Z0                                                                                           | VISHAY DALE                           |                 | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM                                                                                                                      |            |
-|     22 | SHUNT_J4               | -         |     1 | QPC02SXGN-RC                                                                                             | SULLINS ELECTRONICS CORP.             | QPC02SXGN-RC    | CONNECTOR; FEMALE; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS                                                                                                           |            |
-|     23 | U1                     | -         |     1 | MAX25410BGTE/V+                                                                                          | MAXIM                                 | MAX25410BGTE/V+ | EVKIT PART - IC; PROT; AUTOMOTIVE USB POWER DELIVERY PORT PROTECTION/PROTECTOR; PACKAGE OUTLINE DRAWING: 21-0139; PACKAGE CODE: T1644+4C; LAND PATTERN: 90-0070; TQFN16-EP |            |
-|     24 | U2                     | -         |     1 | MAX20075ATCA                                                                                             | MAXIM                                 | MAX20075ATCA    | IC; CONV; 36V 1A MINI BUCK CONVERTER WITH 5UA IQ; TDFN12-EP                                                                                                                |            |
-|     25 | VBAT, VBUS, VCC        | -         |     3 |                                                                                                          | 5005 KEYSTONE                         | N/A             | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                       |            |
-|     26 | PCB                    | -         |     1 | MAX25410B                                                                                                | MAXIM                                 | PCB             | PCB:MAX25410B                                                                                                                                                              | -          |
-|     27 | C7, C8                 | DNP       |     0 | C0402C0G500-391JNE;GRM1555C1H391JA01; CGA2B2C0G1H391J050BA                                               | VENKEL LTD.;MURATA;TDK                | 390PF           | CAPACITOR; SMT (0402); CERAMIC CHIP; 390PF; 50V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                          |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | BIAS, FAULTB | - | 2 | 5004 KEYSTONE | 5004 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 2 | C1, C2 | - | 2 | C0402C105K8PAC;CC0402KRX5R6BB105 | KEMET;YAGEO | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 3 | C3 | - | 1 | C0603C105K4RAC;GRM188R71C105KA12; C1608X7R1C105K080AC;EMK107B7105KA; CGA3E1X7R1C105K080AC;0603YC105KAT2A | KEMET;MURATA;TDK; TAIYO YUDEN;TDK;AVX | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 4 | C4 | - | 1 | C1206C475K3RAC | KEMET | 4.7UF | CAPACITOR;1206; 4.7UF;25V; 10%;; X7R;-55DEGC TO +125DEGC |  |
+| 5 | C5 | - | 1 | C1005X7R1H104K050BB;GRM155R71H104KE14; C1005X7R1H104K050BE;UMK105B7104KV-FR | TDK;MURATA;TDK;TAIYO YUDEN | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 6 | C6 | - | 1 | C2012X7S1A226M125AC | TDK | 22UF | CAP; SMT (0805); 22UF; 20%; 10V; X7S; CERAMIC CHIP |  |
+| 7 | C9 | - | 1 | GRM32ER71E226KE15; CL32B226KAJNFN; CL32B226KAJNNW;TMK325B7226KM | MURATA;SAMSUNG ELECTRO-MECHANICS;TA | 22UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 22UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 8 | CC1, CC2, HVCC1, HVCC2 | - | 4 | 5007 KEYSTONE | 5007 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 9 | D1 | - | 1 | SE10FD-M3/H | Vishay Semiconductors | SE10FD-M3/H | DIODE; RECT; SMT (SOD-123F); PIV=200V; IF=1A ; |  |
+| 10 | DM, DP, HVDM, HVDP | - | 4 | ANY | ANY | MICRO_TP | TEST POINT; MICRO_TP; PAD DIA: 0.8128 MM(32MILS) SOLDERMASK: 0.9144 MM(36MILS) THERMAL RELIEF/ANTIPAD: 1.574MM(62MILS); SMD |  |
+| 11 | DS1 | - | 1 | APT1608LZGCK | KINGBRIGHT | APT1608LZGCK | DIODE; LED; GREEN WATER CLEAR; GREEN; SMT (0603); VF=2.65V; IF=0.002A |  |
+| 12 | GND | - | 1 |  | 5020 KEYSTONE | MAXIMPAD | EVKIT PART - MAXIM PAD; TEST POINT; PIN DIA=0.094IN; TOTAL LENGTH=0.350IN; BOARD HOLE=0.040IN; NONE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 13 | J1 | - | 1 | DX07P024MJ1 | JAE ELECTRONIC INDUSTRY | DX07P024MJ1 | CONNECTOR; FEMALE; SMT; USB 3.1; SUPERSPEED; RIGHT ANGLE; 24PINS |  |
+| 14 | J2 | - | 1 |  | 2012670005 MOLEX | 2012670005 | CONNECTOR; FEMALE; SMT; USB TYPE C RECEPTACLE; RIGHT ANGLE; 24PINS |  |
+| 15 | J4 | - | 1 | TSW-103-23-G-S | SAMTEC | TSW-103-23-G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC |  |
+| 16 | L1 | - | 1 | LQM21PZ4R7MGR | MURATA | 4.7UH | INDUCTOR; SMT (0805); FERRITE; 4.7UH; 20%; 0.8A |  |
+| 17 | R1 | - | 1 | CRCW0402100KJN | VISHAY DALE | 100K | RESISTOR; 0402; 100K OHM; 5%; 200PPM; 0.063W; THICK FILM |  |
+| 18 | R2 | - | 1 | ERJ-2RKF5102 | PANASONIC | 51K | RESISTOR; 0402; 51K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 19 | R3 | - | 1 | CRCW040240K2FK | VISHAY DALE | 40.2K | RESISTOR; 0402; 40.2K OHM; 1%; 100PPM; 0.063W; THICK FILM |  |
+| 20 | R4, R5 | - | 2 | ERJ-2RKF1002 | PANASONIC | 10K | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 21 | R6 | - | 1 | CRCW06030000Z0 | VISHAY DALE |  | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM |  |
+| 22 | SHUNT_J4 | - | 1 | QPC02SXGN-RC | SULLINS ELECTRONICS CORP. | QPC02SXGN-RC | CONNECTOR; FEMALE; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS |  |
+| 23 | U1 | - | 1 | MAX25410BGTE/V+ | MAXIM | MAX25410BGTE/V+ | EVKIT PART - IC; PROT; AUTOMOTIVE USB POWER DELIVERY PORT PROTECTION/PROTECTOR; PACKAGE OUTLINE DRAWING: 21-0139; PACKAGE CODE: T1644+4C; LAND PATTERN: 90-0070; TQFN16-EP |  |
+| 24 | U2 | - | 1 | MAX20075ATCA | MAXIM | MAX20075ATCA | IC; CONV; 36V 1A MINI BUCK CONVERTER WITH 5UA IQ; TDFN12-EP |  |
+| 25 | VBAT, VBUS, VCC | - | 3 |  | 5005 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 26 | PCB | - | 1 | MAX25410B | MAXIM | PCB | PCB:MAX25410B | - |
+| 27 | C7, C8 | DNP | 0 | C0402C0G500-391JNE;GRM1555C1H391JA01; CGA2B2C0G1H391J050BA | VENKEL LTD.;MURATA;TDK | 390PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 390PF; 50V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
 
 ## MAX25410B EV Kit Schematic
 
@@ -309,10 +309,10 @@ MAX25410B EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                   | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------|-----------------|
-|                 0 | 7/20            | Release for intro.                                            | -               |
-|                 1 | 8/20            | Change part number in header (Evaluates) to root part number. | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/20 | Release for intro. | - |
+| 1 | 8/20 | Change part number in header (Evaluates) to root part number. | All |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

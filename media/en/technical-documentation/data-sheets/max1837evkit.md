@@ -5,20 +5,20 @@ The MAX1837 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1            |     1 | 10 µ F, 25V X5R ceramic capacitor (1812) Taiyo Yuden TMK432BJ106MM or TDK C4532X7R1E106KT |
-| C2            |     1 | 150 µ F, 6.3V low-ESR capacitor (D3) Sanyo 6TPB150M                                       |
-| C3            |     0 | Not installed (0805)                                                                      |
-| D1            |     1 | 0.5A, 30V Schottky diode (SOD-123) Nihon EP05Q03L                                         |
-| L1            |     1 | 22 µ H, 0.8A inductor Sumida CDRH5D18-220                                                 |
-| R1, R2        |     0 | Not installed, resistors (0805)                                                           |
-| U1            |     1 | MAX1837EUT33 (6-pin SOT23) Top mark: AANZ                                                 |
-| JU1           |     1 | 3-pin header                                                                              |
-| None          |     1 | Shunt                                                                                     |
-| None          |     1 | MAX1837 PC board                                                                          |
-| None          |     1 | MAX1836/MAX1837 data sheet                                                                |
-| None          |     1 | MAX1837 EV kit data sheet                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 µ F, 25V X5R ceramic capacitor (1812) Taiyo Yuden TMK432BJ106MM or TDK C4532X7R1E106KT |
+| C2 | 1 | 150 µ F, 6.3V low-ESR capacitor (D3) Sanyo 6TPB150M |
+| C3 | 0 | Not installed (0805) |
+| D1 | 1 | 0.5A, 30V Schottky diode (SOD-123) Nihon EP05Q03L |
+| L1 | 1 | 22 µ H, 0.8A inductor Sumida CDRH5D18-220 |
+| R1, R2 | 0 | Not installed, resistors (0805) |
+| U1 | 1 | MAX1837EUT33 (6-pin SOT23) Top mark: AANZ |
+| JU1 | 1 | 3-pin header |
+| None | 1 | Shunt |
+| None | 1 | MAX1837 PC board |
+| None | 1 | MAX1836/MAX1837 data sheet |
+| None | 1 | MAX1837 EV kit data sheet |
 
 <!-- image -->
 
@@ -34,19 +34,19 @@ The MAX1837 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1837EVKIT | 0 ° C to +70 ° C | 6 SOT23      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1837EVKIT | 0 ° C to +70 ° C | 6 SOT23 |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Nihon       | 661-867-2555 | 661-867-2698 |
-| Sanyo       | 619-661-6835 | 619-661-1055 |
-| Sumida      | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Nihon | 661-867-2555 | 661-867-2698 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| Sumida | 847-956-0666 | 847-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
-| TDK         | 847-803-6100 | 847-803-6296 |
+| TDK | 847-803-6100 | 847-803-6296 |
 
 Note: Please indicate that you are using the MAX1836/ MAX1837 when contacting these component suppliers.
 
@@ -95,19 +95,19 @@ The MAX1837 EV kit circuit board has a MAX1837EUT33 IC preinstalled. To evaluate
 
 Table 1. Jumper JU1 Function Table
 
-| SHUNT LOCATION   | SHDN PIN         | EV KIT OPERATION          |
-|------------------|------------------|---------------------------|
-| 1 and 2          | Connected to VIN | U1 enabled, V OUT = +3.3V |
-| 2 and 3          | Connected to GND | Shutdown mode, V OUT = 0  |
+| SHUNT LOCATION | SHDN PIN | EV KIT OPERATION |
+| - | - | - |
+| 1 and 2 | Connected to VIN | U1 enabled, V OUT = +3.3V |
+| 2 and 3 | Connected to GND | Shutdown mode, V OUT = 0 |
 
 Table 2. Alternate Step-Down Converters
 
-| PART NUMBER   |   PRESET OUTPUT VOLTAGE (V) |   MAXIMUM OUTPUT CURRENT (mA) | TOP MARK   |
-|---------------|-----------------------------|-------------------------------|------------|
-| MAX1836EUT50  |                         5.0 |                           125 | AANW       |
-| MAX1836EUT33  |                         3.3 |                           125 | AANY       |
-| MAX1837EUT50  |                         5.0 |                           250 | AANX       |
-| MAX1837EUT33  |                         3.3 |                           250 | AANZ       |
+| PART NUMBER | PRESET OUTPUT VOLTAGE (V) | MAXIMUM OUTPUT CURRENT (mA) | TOP MARK |
+| - | - | - | - |
+| MAX1836EUT50 | 5.0 | 125 | AANW |
+| MAX1836EUT33 | 3.3 | 125 | AANY |
+| MAX1837EUT50 | 5.0 | 250 | AANX |
+| MAX1837EUT33 | 3.3 | 250 | AANZ |
 
 <!-- image -->
 

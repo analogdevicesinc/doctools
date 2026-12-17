@@ -22,30 +22,30 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| J3            |     0 | Not installed, 2-pin header, 0.1in centers                   |
-| J4            |     0 | Not installed, 1-pin header                                  |
-| J5, J7, J8    |     3 | Turret terminal pin headers Mill-Max 2108-2-00-44-00-00-07-0 |
-| J6            |     0 | Not installed, 4-pin header, 0.1in centers                   |
-| J9            |     0 | Not installed, RF-coaxial SMA connector Molex 733910060      |
-| R1, R2, R10   |     3 | 27 I Q 1% resistors (0603) YAGEO RC0603FR-0727RL             |
-| R3            |     1 | 1k I Q 1% resistor (0603) Panasonic ERJ-3EKF1001V            |
-| R4-R9         |     6 | 0 I Q 1% resistors (0603) YAGEO RC0603FR-070RL               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3 | 0 | Not installed, 2-pin header, 0.1in centers |
+| J4 | 0 | Not installed, 1-pin header |
+| J5, J7, J8 | 3 | Turret terminal pin headers Mill-Max 2108-2-00-44-00-00-07-0 |
+| J6 | 0 | Not installed, 4-pin header, 0.1in centers |
+| J9 | 0 | Not installed, RF-coaxial SMA connector Molex 733910060 |
+| R1, R2, R10 | 3 | 27 I Q 1% resistors (0603) YAGEO RC0603FR-0727RL |
+| R3 | 1 | 1k I Q 1% resistor (0603) Panasonic ERJ-3EKF1001V |
+| R4-R9 | 6 | 0 I Q 1% resistors (0603) YAGEO RC0603FR-070RL |
 
 ## General Description
 
 The  MAX5214DACLite  evaluation  kit  (EV  kit)  enables evaluation  of  the  MAX5214  single-channel,  low-power, buffered-output, 3-wire SPI interface 14-bit DAC. The EV kit  also  includes  Windows  XP M -,  Windows  Vista M -,   and Windows M 7-compatible software that provides a simple graphical user interface (GUI) for exercising the features of the IC.
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                |
-|-----------------------|-------|----------------------------------------------------------------------------|
-| C1, C2, C5, C6 C7, C9 |     6 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K          |
-| C3                    |     1 | 10nF Q 10%, 50V X7R ceramic capacitor (0603) TDK CGA3E2X7R1H103K           |
-| C4, C8, C12, C13, C14 |     4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01J |
-| C10, C11              |     2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0GH1180JT           |
-| FB1                   |     1 | Ferrite bead (0805) TDK MMZ20112Y601BT                                     |
-| J1                    |     1 | Mini-USB-B receptacle Mill-Max 897-43-005-00-100001                        |
-| J2                    |     0 | Not installed, 10-pin (2 x 5) JTAG header, 0.1in centers                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C5, C6 C7, C9 | 6 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C3 | 1 | 10nF Q 10%, 50V X7R ceramic capacitor (0603) TDK CGA3E2X7R1H103K |
+| C4, C8, C12, C13, C14 | 4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01J |
+| C10, C11 | 2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0GH1180JT |
+| FB1 | 1 | Ferrite bead (0805) TDK MMZ20112Y601BT |
+| J1 | 1 | Mini-USB-B receptacle Mill-Max 897-43-005-00-100001 |
+| J2 | 0 | Not installed, 10-pin (2 x 5) JTAG header, 0.1in centers |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -59,23 +59,23 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| U4            |     1 | 3.3V, ultra-low noise LDO linear regulator (5 SC70) Maxim MAX8510EXK33+ |
-| Y1            |     1 | 12MHz crystal oscillator (HC49US) Abracon Crystals ABLS-12.000MH-B4-T   |
-| -             |     1 | PCB: MAX5214Lite Rev. A                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4 | 1 | 3.3V, ultra-low noise LDO linear regulator (5 SC70) Maxim MAX8510EXK33+ |
+| Y1 | 1 | 12MHz crystal oscillator (HC49US) Abracon Crystals ABLS-12.000MH-B4-T |
+| - | 1 | PCB: MAX5214Lite Rev. A |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Abracon Corporation                    | 945-546-8000 | www.abracon.com             |
-| Mill-Max Mfg. Corp.                    | 516-922-6000 | www.mill-max.com            |
-| Molex                                  | 800-768-6539 | www.molex.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Abracon Corporation | 945-546-8000 | www.abracon.com |
+| Mill-Max Mfg. Corp. | 516-922-6000 | www.mill-max.com |
+| Molex | 800-768-6539 | www.molex.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| YAGEO Corporation                      | -            | www.yageo.com               |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| YAGEO Corporation | - | www.yageo.com |
 
 Note: Indicate that you are using the MAX5214 when contacting these component suppliers.
 
@@ -94,11 +94,11 @@ Note: In  the  following  sections,  software-related  items are  identified  by
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| U1            |     1 | 14-bit DAC (8 F MAX M ) Maxim MAX5214GUA+                                    |
-| U2            |     1 | 16-bit microcontroller with USB 2.0 interface (64 LQFP) Maxim MAXQ622G-0000+ |
-| U3            |     1 | 3.000V, 3ppm/ N C, low-power voltage reference (8 F MAX) Maxim MAX6133A30+   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | 14-bit DAC (8 F MAX M ) Maxim MAX5214GUA+ |
+| U2 | 1 | 16-bit microcontroller with USB 2.0 interface (64 LQFP) Maxim MAXQ622G-0000+ |
+| U3 | 1 | 3.000V, 3ppm/ N C, low-power voltage reference (8 F MAX) Maxim MAX6133A30+ |
 
 ## Procedure
 
@@ -206,18 +206,18 @@ The  microcontroller  on  the  EV  kit  board  can  also  be programmed with cus
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-|   PIN | LABEL   | FUNCTION                        |
-|-------|---------|---------------------------------|
-|     1 | TCK     | Test clock                      |
-|     2 | GND     | Digital ground                  |
-|     3 | TDO     | Test data output                |
-|     4 | N.C.    | No connect                      |
-|     5 | TMS     | Test mode select                |
-|     6 | RST     | Reset                           |
-|     7 | N.C.    | No connect                      |
-|     8 | +5V     | +5V from the JTAG debug adapter |
-|     9 | TDI     | Test data input                 |
-|    10 | GND     | Digital ground                  |
+| PIN | LABEL | FUNCTION |
+| - | - | - |
+| 1 | TCK | Test clock |
+| 2 | GND | Digital ground |
+| 3 | TDO | Test data output |
+| 4 | N.C. | No connect |
+| 5 | TMS | Test mode select |
+| 6 | RST | Reset |
+| 7 | N.C. | No connect |
+| 8 | +5V | +5V from the JTAG debug adapter |
+| 9 | TDI | Test data input |
+| 10 | GND | Digital ground |
 
 ## MAX5214DACLite Evaluation Kit
 
@@ -249,8 +249,8 @@ Figure 10. MAX5214DACLite EV Kit Component Placement Guide-Component Side (Botto
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5214DACLITE# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -261,8 +261,8 @@ Figure 10. MAX5214DACLite EV Kit Component Placement Guide-Component Side (Botto
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

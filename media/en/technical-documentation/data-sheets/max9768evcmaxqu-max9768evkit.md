@@ -13,23 +13,23 @@ Windows is a registered trademark of Microsoft Corp. Dual Mode is a trademark of
 
 ## Component Lists MAX9768 EV System
 
-| PART          |   QTY | DESCRIPTION            |
-|---------------|-------|------------------------|
-| MAX9768EVKIT+ |     1 | MAX9768 EV kit         |
-| CMAXQUSB+     |     1 | Serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX9768EVKIT+ | 1 | MAX9768 EV kit |
+| CMAXQUSB+ | 1 | Serial-interface board |
 
 ## MAX9768 EV Kit
 
-| DESIGNATION                            | QTY                                    | DESCRIPTION                                                                                            |
-|----------------------------------------|----------------------------------------|--------------------------------------------------------------------------------------------------------|
-| MINIMAL COMPONENTS FOR CUSTOMER DESIGN | MINIMAL COMPONENTS FOR CUSTOMER DESIGN | MINIMAL COMPONENTS FOR CUSTOMER DESIGN                                                                 |
-| C1, C2                                 | 2                                      | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K                                    |
-| C3, C5                                 | 2                                      | 1µF ±10%, 10V X7R ceramic capacitors (0603) Murata GRM188R61A105K                                      |
-| C4                                     | 1                                      | 0.47µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C474K                                    |
-| C6, C8                                 | 2                                      | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K                                      |
-| C7, C21                                | 2                                      | 22µF ±20%, 16V aluminum electrolytic capacitor (C case) Panasonic EEEFC1C220R                          |
-| R2, R3                                 | 2                                      | 20k Ω ±1% resistors (0603)                                                                             |
-| U1                                     | 1                                      | Maxim 10W mono speaker amplifier with volume control MAX9768ETG+ (24-pin, 4mm x 4mm x 0.8mm, TQFN-EP*) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| MINIMAL COMPONENTS FOR CUSTOMER DESIGN | MINIMAL COMPONENTS FOR CUSTOMER DESIGN | MINIMAL COMPONENTS FOR CUSTOMER DESIGN |
+| C1, C2 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C3, C5 | 2 | 1µF ±10%, 10V X7R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C4 | 1 | 0.47µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C474K |
+| C6, C8 | 2 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K |
+| C7, C21 | 2 | 22µF ±20%, 16V aluminum electrolytic capacitor (C case) Panasonic EEEFC1C220R |
+| R2, R3 | 2 | 20k Ω ±1% resistors (0603) |
+| U1 | 1 | Maxim 10W mono speaker amplifier with volume control MAX9768ETG+ (24-pin, 4mm x 4mm x 0.8mm, TQFN-EP*) |
 
 ## Features
 
@@ -45,24 +45,24 @@ Windows is a registered trademark of Microsoft Corp. Dual Mode is a trademark of
 
 ## Ordering Information
 
-| TYPE      | PART              |
-|-----------|-------------------|
-| EV Kit    | MAX9768EVKIT +    |
+| TYPE | PART |
+| - | - |
+| EV Kit | MAX9768EVKIT + |
 | EV System | MAX9768EVCMAXQU + |
 
 Note: The MAX9768 EV kit software is designed for use with the complete EV system. The EV system includes both the Maxim CMAXQUSB interface board and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim CMAXQUSB board.
 
 ## MAX9768 EV Kit (continued)
 
-| DESIGNATION                                 | QTY                                         | DESCRIPTION                                                            |
-|---------------------------------------------|---------------------------------------------|------------------------------------------------------------------------|
-| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION                            |
-| C9, C10                                     | 0                                           | Not installed, ceramic capacitors (0603)                               |
-| C11, C12                                    | 2                                           | 0.01µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM216R71H103K   |
-| C13, C15                                    | 2                                           | 0.22µF ±10%, 25V X7R ceramic capacitors (1206) Panasonic ECJ-3VB1E224K |
-| C14, C16, C20                               | 3                                           | 0.01µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C103K   |
-| C17                                         | 1                                           | 1µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C105K       |
-| C18                                         | 1                                           | 1µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R61A105K       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION |
+| C9, C10 | 0 | Not installed, ceramic capacitors (0603) |
+| C11, C12 | 2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM216R71H103K |
+| C13, C15 | 2 | 0.22µF ±10%, 25V X7R ceramic capacitors (1206) Panasonic ECJ-3VB1E224K |
+| C14, C16, C20 | 3 | 0.01µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C103K |
+| C17 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C105K |
+| C18 | 1 | 1µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R61A105K |
 
 ## MAX9768 Evaluation Kit/Evaluation System
 
@@ -70,23 +70,23 @@ Note: The MAX9768 EV kit software is designed for use with the complete EV syste
 
 ## MAX9768 EV Kit (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| U2            |     1 | Maxim 12V low-dropout linear regulator MAX1726EUK33+ (5-pin SOT23) |
-| -             |     8 | Shunts                                                             |
-| -             |     4 | 0.250in x 0.500in 4-40 round nylon spacers                         |
-| -             |     4 | 4-40 x 0.375in nylon machine screws                                |
-| -             |     1 | PCB: MAX9768 Evaluation Kit+                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | Maxim 12V low-dropout linear regulator MAX1726EUK33+ (5-pin SOT23) |
+| - | 8 | Shunts |
+| - | 4 | 0.250in x 0.500in 4-40 round nylon spacers |
+| - | 4 | 4-40 x 0.375in nylon machine screws |
+| - | 1 | PCB: MAX9768 Evaluation Kit+ |
 
 ## MAX9768 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX9768.EXE             | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9768.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 directly from the EV kit software. Text in bold and underlined refers to items from the Windows 98SE/ 2000/XP operating system.
 
@@ -100,11 +100,11 @@ The MAX9768 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Panasonic Corp.       | 800-344-2112 | www.panasonic.com     |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -112,21 +112,21 @@ Indicate that you are using the MAX9768 when contacting these component supplier
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C19           |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
-| J1            |     1 | 2 x 10 right-angle female receptacle                              |
-| J2            |     1 | White RCA mono jack                                               |
-| J3-J6         |     4 | Binding posts, uninsulated                                        |
-| JU1-JU5       |     5 | Single-row 3-pin headers                                          |
-| JU6           |     1 | 3-way-pin header                                                  |
-| JU7, JU8      |     2 | 2-pin headers                                                     |
-| L1, L2        |     2 | 60 Ω , 3A ferrite beads (0805) Murata BLM21PG600SN1               |
-| L3, L4        |     2 | Shorted with 0 Ω resistors (0603)                                 |
-| L5, L6        |     2 | 22µH, 1.9A inductors TDK SLF10145T-220M1R9PF                      |
-| R1, R5        |     2 | 10k Ω ±5% resistors (0603)                                        |
-| R4            |     1 | 20 Ω ±5% resistor (1206)                                          |
-| R6            |     1 | 10k Ω ±20% thumbwheel potentiometer Panasonic EVL-HFAA05B14       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C19 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| J2 | 1 | White RCA mono jack |
+| J3-J6 | 4 | Binding posts, uninsulated |
+| JU1-JU5 | 5 | Single-row 3-pin headers |
+| JU6 | 1 | 3-way-pin header |
+| JU7, JU8 | 2 | 2-pin headers |
+| L1, L2 | 2 | 60 Ω , 3A ferrite beads (0805) Murata BLM21PG600SN1 |
+| L3, L4 | 2 | Shorted with 0 Ω resistors (0603) |
+| L5, L6 | 2 | 22µH, 1.9A inductors TDK SLF10145T-220M1R9PF |
+| R1, R5 | 2 | 10k Ω ±5% resistors (0603) |
+| R4 | 1 | 20 Ω ±5% resistor (1206) |
+| R6 | 1 | 10k Ω ±20% thumbwheel potentiometer Panasonic EVL-HFAA05B14 |
 
 ## Quick Start
 
@@ -177,27 +177,27 @@ The MAX9768 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1. MAX9768 EV Kit Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                      |
-|----------|------------------|--------------------------------------------------|
-| JU1      | 2-3*             | Normal operation                                 |
-| JU1      | 1-2              | Speaker mute                                     |
-| JU2      | 1-2*             | Normal operation                                 |
-| JU2      | 2-3              | Amplifier shutdown                               |
-| JU3, JU4 | 2-3*             | I 2 C Address: disabled, stand- alone operation  |
-| JU3, JU4 | 1-2              | I 2 C Address: 1001 011x                         |
-| JU3, JU4 | 1-2, 2-3         | I 2 C Address: 1001 001x                         |
-| JU3, JU4 | 2-3, 1-2         | I 2 C Address: 1001 010x                         |
-| JU5      | 2-3*             | Stand-alone operation                            |
-| JU5      | 1-2              | I 2 C volume control mode                        |
-| JU6      | 1-4*             | SYNC connected to GND                            |
-| JU6      | 1-2              | SYNC connected to V DD                           |
-| JU6      | 1-3              | SYNC unconnected                                 |
-| JU6      | Open             | SYNC connected to external clock                 |
-| JU7      | 1-2*             | V DD supplied by on-board LDO regulator          |
-| JU7      | Open             | V DD supplied by an external power supply        |
-| JU8      | 1-2*             | In stand-alone operation: classic PWM modulation |
-| JU8      | Open             | In stand-alone operation: filterless modulation  |
-| JU8      | Open             | I 2 C interface control mode                     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 2-3* | Normal operation |
+| JU1 | 1-2 | Speaker mute |
+| JU2 | 1-2* | Normal operation |
+| JU2 | 2-3 | Amplifier shutdown |
+| JU3, JU4 | 2-3* | I 2 C Address: disabled, stand- alone operation |
+| JU3, JU4 | 1-2 | I 2 C Address: 1001 011x |
+| JU3, JU4 | 1-2, 2-3 | I 2 C Address: 1001 001x |
+| JU3, JU4 | 2-3, 1-2 | I 2 C Address: 1001 010x |
+| JU5 | 2-3* | Stand-alone operation |
+| JU5 | 1-2 | I 2 C volume control mode |
+| JU6 | 1-4* | SYNC connected to GND |
+| JU6 | 1-2 | SYNC connected to V DD |
+| JU6 | 1-3 | SYNC unconnected |
+| JU6 | Open | SYNC connected to external clock |
+| JU7 | 1-2* | V DD supplied by on-board LDO regulator |
+| JU7 | Open | V DD supplied by an external power supply |
+| JU8 | 1-2* | In stand-alone operation: classic PWM modulation |
+| JU8 | Open | In stand-alone operation: filterless modulation |
+| JU8 | Open | I 2 C interface control mode |
 
 the TROUBLESHOOTING\_USB.PDF document included with the software if you have any problems during this step.
 
@@ -231,10 +231,10 @@ The power supply is applied on PV DD and PGND binding posts. VDD is generated ei
 
 ## Table 2. JU7 Jumper Setting
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                          |
-|----------|------------------|--------------------------------------|
-| JU7      | 1-2*             | On-board V DD generated by MAX1726   |
-| JU7      | Open             | User-provided 3.3V V DD power supply |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | 1-2* | On-board V DD generated by MAX1726 |
+| JU7 | Open | User-provided 3.3V V DD power supply |
 
 ## Volume Control
 
@@ -242,17 +242,17 @@ Jumpers JU3, JU4, JU5, and JU8 select which volumecontrol mode is used. See Tabl
 
 ## Table 3. Control-Mode Setting
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                      |
-|----------|------------------|--------------------------------------------------|
-| JU3, JU4 | 2-3*             | I 2 C Address: disabled, stand- alone operation  |
-| JU3, JU4 | 1-2              | I 2 C Address: 1001 011x                         |
-| JU3, JU4 | 1-2, 2-3         | I 2 C Address: 1001 001x                         |
-| JU3, JU4 | 2-3, 1-2         | I 2 C Address: 1001 010x                         |
-| JU5      | 2-3*             | Stand-alone operation                            |
-| JU5      | 1-2              | I 2 C volume control mode                        |
-| JU8      | 1-2*             | In stand-alone operation: classic PWM modulation |
-| JU8      | Open             | In stand-alone operation: filterless modulation  |
-| JU8      | Open             | I 2 C interface control mode                     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3, JU4 | 2-3* | I 2 C Address: disabled, stand- alone operation |
+| JU3, JU4 | 1-2 | I 2 C Address: 1001 011x |
+| JU3, JU4 | 1-2, 2-3 | I 2 C Address: 1001 001x |
+| JU3, JU4 | 2-3, 1-2 | I 2 C Address: 1001 010x |
+| JU5 | 2-3* | Stand-alone operation |
+| JU5 | 1-2 | I 2 C volume control mode |
+| JU8 | 1-2* | In stand-alone operation: classic PWM modulation |
+| JU8 | Open | In stand-alone operation: filterless modulation |
+| JU8 | Open | I 2 C interface control mode |
 
 ## Shutdown Mode
 
@@ -260,10 +260,10 @@ Jumper JU2 sets the amplifier in normal operation or shutdown mode. See Table 4 
 
 ## Table 4. JU2 Setting
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| JU2      | 1-2*             | Normal operation |
-| JU2      | 2-3              | Shutdown mode    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | Normal operation |
+| JU2 | 2-3 | Shutdown mode |
 
 ## Mute Control
 
@@ -271,10 +271,10 @@ Jumper JU1 controls the MUTE pin state. See Table 5 for details.
 
 ## Table 5. JU1 Setting
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| JU1      | 2-3*             | Normal operation |
-| JU1      | 1-2              | Speaker muted    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 2-3* | Normal operation |
+| JU1 | 1-2 | Speaker muted |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -288,12 +288,12 @@ Jumper JU6 sets the output modulation scheme. See Table 6 for details.
 
 ## Table 6. JU6 Setting
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                  |
-|----------|------------------|--------------------------------------------------------------|
-| JU6      | 1-4*             | Fixed-frequency mode with f SW = 300kHz                      |
-| JU6      | 1-2              | Spread-spectrum mode with f S = 300kHz ±7.5kHz               |
-| JU6      | 1-3              | Fixed-frequency mode with f S = 360kHz                       |
-| JU6      | Open             | Fixed-frequency mode with f S = 1/4 external clock frequency |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | 1-4* | Fixed-frequency mode with f SW = 300kHz |
+| JU6 | 1-2 | Spread-spectrum mode with f S = 300kHz ±7.5kHz |
+| JU6 | 1-3 | Fixed-frequency mode with f S = 360kHz |
+| JU6 | Open | Fixed-frequency mode with f S = 1/4 external clock frequency |
 
 <!-- image -->
 

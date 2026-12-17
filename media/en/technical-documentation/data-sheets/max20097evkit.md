@@ -54,24 +54,24 @@ Caution: Do not turn on power supply until all connections are complete.
 
 Table 1. MAX20097 EV Kit Jumper Descriptions
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                     |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------|
-| J1       | Closed (Default) | Use the resistive divider to set the LED current on LED2+ string                                                |
-| J1       | Open             | Use the external power supply on REFI2 to set the LED2+ current.                                                |
-| J2       | Closed (Default) | Single power supply input for both the buck controllers                                                         |
-| J2       | Open             | Powers up the LED2+ controller separately through IN2 and GND4 PCB pads.                                        |
-| J3       | Open             | External PWM pulse generator to be applied on DIM2 test point.                                                  |
-| J3       | 1-2 (Default)    | DIM2 pulled up to V CC for 100% PWM dimming.                                                                    |
-| J3       | 2-3              | DIM2 input is GND and LED2+ string is disabled.                                                                 |
-| J4       | 1-2 (Default)    | IN power supply connected to the IN pin of the device.                                                          |
-| J4       | 2-3              | IN pin of the device shorted to V CC and external voltage between 4.5V to 5.5V can be forced on VCC test point. |
-| J5       | Open             | External PWM pulse generator to be applied on DIM1 test point                                                   |
-| J5       | 1-2 (Default)    | DIM1 pulled up to V CC for 100% PWM dimming.                                                                    |
-| J5       | 2-3              | DIM1 input is GND and LED1+ string is disabled.                                                                 |
-| J6       | Closed (Default) | Use the resistive divider to set the LED current on LED1+ string.                                               |
-| J6       | Open             | Use the external power supply on REFI1 to set the LED current.                                                  |
-| J7       | Closed (Default) | V CC and V IO shorted                                                                                           |
-| J15      | Closed (Default) | Pull FLTB to V CC through 10k Ω resistor                                                                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | Closed (Default) | Use the resistive divider to set the LED current on LED2+ string |
+| J1 | Open | Use the external power supply on REFI2 to set the LED2+ current. |
+| J2 | Closed (Default) | Single power supply input for both the buck controllers |
+| J2 | Open | Powers up the LED2+ controller separately through IN2 and GND4 PCB pads. |
+| J3 | Open | External PWM pulse generator to be applied on DIM2 test point. |
+| J3 | 1-2 (Default) | DIM2 pulled up to V CC for 100% PWM dimming. |
+| J3 | 2-3 | DIM2 input is GND and LED2+ string is disabled. |
+| J4 | 1-2 (Default) | IN power supply connected to the IN pin of the device. |
+| J4 | 2-3 | IN pin of the device shorted to V CC and external voltage between 4.5V to 5.5V can be forced on VCC test point. |
+| J5 | Open | External PWM pulse generator to be applied on DIM1 test point |
+| J5 | 1-2 (Default) | DIM1 pulled up to V CC for 100% PWM dimming. |
+| J5 | 2-3 | DIM1 input is GND and LED1+ string is disabled. |
+| J6 | Closed (Default) | Use the resistive divider to set the LED current on LED1+ string. |
+| J6 | Open | Use the external power supply on REFI1 to set the LED current. |
+| J7 | Closed (Default) | V CC and V IO shorted |
+| J15 | Closed (Default) | Pull FLTB to V CC through 10k Ω resistor |
 
 │
 
@@ -109,49 +109,49 @@ The second (LED2+) buck controller can be driven with a separate power supply, i
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20097EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## MAX20097 EV Kit Bill of Materials
 
-|   ITEM |   QTY | REF DES                                             | MAXINV              | MFG PART #                              | MANUFACTURER        | VALUE        | DESCRIPTION                                                                                                                                                                       | COMMENTS   |
-|--------|-------|-----------------------------------------------------|---------------------|-----------------------------------------|---------------------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-|      1 |     9 | IN, IN2, AGND, GND1-GND4, LED1+, LED2+              | 01-9020BUSS20AWG-00 | 9020 BUSS                               | WEICO WIRE          | MAXIMPAD     | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                                                          |            |
-|      2 |     2 | C1, C28                                             | 20-0001U-CA96       | CGA4J3X7R1H105M125AB                    | TDK                 | 1UF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                                                                                    |            |
-|      3 |     6 | C2, C6, C14, C16, C23, C27                          | 20-000U1-DA52       | CGA3E2X7R1H104K080AE                    | TDK                 | 0.1UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO; SOFT TERMINATION                                                                |            |
-|      4 |     4 | C3, C12, C18, C26                                   | 20-1000P-CA80       | CGA3E2C0G2A102J080AA                    | TDK                 | 1000PF       | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G; AUTO                                                                                 |            |
-|      5 |     2 | C4, C20                                             | 20-0001U-CA22       | CGA3E1X7R1V105K                         | TDK                 | 1UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 35V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                                                                                    |            |
-|      6 |     4 | C9, C11, C17, C21                                   | 20-004U7-CA59       | CGA6M3X7S2A475K200AE                    | TDK                 | 4.7UF        | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO                                                                                 |            |
-|      7 |     2 | C10, C19                                            | 20-00U22-BA63       | CGA3E3X7R1H224K080AB; GCM188R71H224KA49 | TDK; MURATA         | 0.22UF       | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                                                                                 |            |
-|      8 |     1 | C13                                                 | 20-002U2-CA73       | CGA3E1X7R0J225K080AC                    | TDK                 | 2.2UF        | CAPACITOR; SMT (0603); CERAMIC; 2.2UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                                                                                      |            |
-|      9 |     1 | C15                                                 | 20-000U1-CA82       | CGA4J2X7R2A104K125AA                    | TDK                 | 0.1UF        | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                                                                                 |            |
-|     10 |     2 | D1, D4                                              | 30-1N4448WS7F-00    | 1N4448WS-7-F                            | DIODES INCORPORATED | 1N4448WS-7-F | DIODE; SWT; SOD-323; PIV=75V; IF=0.5A                                                                                                                                             |            |
-|     11 |     4 | D2, D3, D5, D6                                      | 30-B18013F-00       | B180-13-F                               | DIODES INCORPORATED | B180-13-F    | DIODE; SCH; SCHOTTKY BARRIER RECTIFIER; SMA; PIV=80V; IF=1A                                                                                                                       |            |
-|     12 |     8 | VCC, DIM1, DIM2, FLTB, REFI1, REFI2, IOUTV1, IOUTV2 | 02-TPCOMP5007-00    |                                         | 5007 KEYSTONE       | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |            |
-|     13 |     5 | J1, J2, J6, J7, J15                                 | 01-PCC02SAAN2P-21   | PCC02SAAN                               | SULLINS             | PCC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                                                                          |            |
-|     14 |     3 | J3-J5                                               | 01-PCC03SAAN3P-21   | PCC03SAAN                               | SULLINS             | PCC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                                                                          |            |
-|     15 |     2 | L1, L2                                              | 50-0047U-S44A       | MSS1278T-473ML                          | COILCRAFT           | 47UH         | INDUCTOR; SMT; FERRITE BOBBIN CORE; 47UH; TOL=+/-20%; 5.4A                                                                                                                        |            |
+| ITEM | QTY | REF DES | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 9 | IN, IN2, AGND, GND1-GND4, LED1+, LED2+ | 01-9020BUSS20AWG-00 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |  |
+| 2 | 2 | C1, C28 | 20-0001U-CA96 | CGA4J3X7R1H105M125AB | TDK | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 50V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 3 | 6 | C2, C6, C14, C16, C23, C27 | 20-000U1-DA52 | CGA3E2X7R1H104K080AE | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO; SOFT TERMINATION |  |
+| 4 | 4 | C3, C12, C18, C26 | 20-1000P-CA80 | CGA3E2C0G2A102J080AA | TDK | 1000PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G; AUTO |  |
+| 5 | 2 | C4, C20 | 20-0001U-CA22 | CGA3E1X7R1V105K | TDK | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 35V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 6 | 4 | C9, C11, C17, C21 | 20-004U7-CA59 | CGA6M3X7S2A475K200AE | TDK | 4.7UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO |  |
+| 7 | 2 | C10, C19 | 20-00U22-BA63 | CGA3E3X7R1H224K080AB; GCM188R71H224KA49 | TDK; MURATA | 0.22UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 8 | 1 | C13 | 20-002U2-CA73 | CGA3E1X7R0J225K080AC | TDK | 2.2UF | CAPACITOR; SMT (0603); CERAMIC; 2.2UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 9 | 1 | C15 | 20-000U1-CA82 | CGA4J2X7R2A104K125AA | TDK | 0.1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 10 | 2 | D1, D4 | 30-1N4448WS7F-00 | 1N4448WS-7-F | DIODES INCORPORATED | 1N4448WS-7-F | DIODE; SWT; SOD-323; PIV=75V; IF=0.5A |  |
+| 11 | 4 | D2, D3, D5, D6 | 30-B18013F-00 | B180-13-F | DIODES INCORPORATED | B180-13-F | DIODE; SCH; SCHOTTKY BARRIER RECTIFIER; SMA; PIV=80V; IF=1A |  |
+| 12 | 8 | VCC, DIM1, DIM2, FLTB, REFI1, REFI2, IOUTV1, IOUTV2 | 02-TPCOMP5007-00 |  | 5007 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |  |
+| 13 | 5 | J1, J2, J6, J7, J15 | 01-PCC02SAAN2P-21 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 14 | 3 | J3-J5 | 01-PCC03SAAN3P-21 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |  |
+| 15 | 2 | L1, L2 | 50-0047U-S44A | MSS1278T-473ML | COILCRAFT | 47UH | INDUCTOR; SMT; FERRITE BOBBIN CORE; 47UH; TOL=+/-20%; 5.4A |  |
 
 Evaluates: MAX20097
 
 ## MAX20097 EV Kit Bill of Materials (continued)
 
-| ITEM   |   QTY | REF DES                              | MAXINV            | MFG PART #                                 | MANUFACTURER                | VALUE        | DESCRIPTION                                                                                                                                           | COMMENTS   |
-|--------|-------|--------------------------------------|-------------------|--------------------------------------------|-----------------------------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 16     |     4 | Q1-Q4                                | 90-BUK9Y10780E-21 | BUK9Y107-80E                               | NXP                         | BUK9Y107-80E | TRAN; N-CHANNEL 80V; 107MOHM LOGIC LEVEL MOSFET; NCH; LFPAK; PD-(37W); I-(11.8A); V-(80V)                                                             |            |
-| 17     |     2 | R1, R24                              | 80-0453K-24       | ERJ-3EKF4533V                              | PANASONIC                   | 453K         | RESISTOR; 0603; 453K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                               |            |
-| 18     |     4 | R2, R3, R21, R25                     | 80-024K9-24       | CRCW060324K9FK                             | VISHAY DALE                 | 24.9K        | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                              |            |
-| 19     |     5 | R4, R14, R22, R29, R30               | 80-0010K-24       | CRCW060310K0FK; ERJ-3EKF1002               | VISHAY DALE; PANASONIC      | 10K          | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                    |            |
-| 20     |     2 | R5, R23                              | 80-0010K-39A      | 3296W-1-103LF                              | BOURNS                      | 10K          | RESISTOR; THROUGH-HOLE- RADIAL LEAD; 3296 SERIES; 10K OHM; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER; 25 TURNS; MOLDER CERAMIC OVER METAL FILM |            |
-| 21     |     2 | R6, R20                              | 80-000R1-CA25     | RUW3216FR100                               | SAMSUNG ELECTRONICS         |              | 0.1 RESISTOR; 1206; 0.1 OHM; 1%; 150PPM; 1W; THICK FILM                                                                                               |            |
-| 22     |     8 | R7, R8, R10, R16, R18, R19, R31, R32 | 80-0000R-27       | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00 | VISHAY DALE/ROHM/ PANASONIC |              | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                |            |
-| 23     |     4 | R11-R13, R15                         | 80-004R7-19       | CRCW06034R70FN                             | VISHAY DALE                 |              | 4.7 RESISTOR; 0603; 4.7 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                            |            |
-| 24     |     1 | U1                                   | 00-SAMPLE-01      | MAX20097AHI+                               | MAXIM                       | MAX20097AHI+ | EVKIT PART-IC; DRV; DUAL CHANNEL HIGH VOLTAGE BUCK LED DRIVER WITH SPI INTERFACE; PACKAGE OUTLINE: 21-0066; PACKAGE CODE: U28-1; TSSOP28              |            |
-| 25     |     1 | PCB                                  | N/A               | MAX20097EVK                                | MAXIM                       | PCB          | PCB:MAX20097EVK                                                                                                                                       |            |
-| TOTAL  |    88 |                                      |                   |                                            |                             |              |                                                                                                                                                       |            |
+| ITEM | QTY | REF DES | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 16 | 4 | Q1-Q4 | 90-BUK9Y10780E-21 | BUK9Y107-80E | NXP | BUK9Y107-80E | TRAN; N-CHANNEL 80V; 107MOHM LOGIC LEVEL MOSFET; NCH; LFPAK; PD-(37W); I-(11.8A); V-(80V) |  |
+| 17 | 2 | R1, R24 | 80-0453K-24 | ERJ-3EKF4533V | PANASONIC | 453K | RESISTOR; 0603; 453K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 18 | 4 | R2, R3, R21, R25 | 80-024K9-24 | CRCW060324K9FK | VISHAY DALE | 24.9K | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 19 | 5 | R4, R14, R22, R29, R30 | 80-0010K-24 | CRCW060310K0FK; ERJ-3EKF1002 | VISHAY DALE; PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 20 | 2 | R5, R23 | 80-0010K-39A | 3296W-1-103LF | BOURNS | 10K | RESISTOR; THROUGH-HOLE- RADIAL LEAD; 3296 SERIES; 10K OHM; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER; 25 TURNS; MOLDER CERAMIC OVER METAL FILM |  |
+| 21 | 2 | R6, R20 | 80-000R1-CA25 | RUW3216FR100 | SAMSUNG ELECTRONICS |  | 0.1 RESISTOR; 1206; 0.1 OHM; 1%; 150PPM; 1W; THICK FILM |  |
+| 22 | 8 | R7, R8, R10, R16, R18, R19, R31, R32 | 80-0000R-27 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00 | VISHAY DALE/ROHM/ PANASONIC |  | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |  |
+| 23 | 4 | R11-R13, R15 | 80-004R7-19 | CRCW06034R70FN | VISHAY DALE |  | 4.7 RESISTOR; 0603; 4.7 OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 24 | 1 | U1 | 00-SAMPLE-01 | MAX20097AHI+ | MAXIM | MAX20097AHI+ | EVKIT PART-IC; DRV; DUAL CHANNEL HIGH VOLTAGE BUCK LED DRIVER WITH SPI INTERFACE; PACKAGE OUTLINE: 21-0066; PACKAGE CODE: U28-1; TSSOP28 |  |
+| 25 | 1 | PCB | N/A | MAX20097EVK | MAXIM | PCB | PCB:MAX20097EVK |  |
+| TOTAL | 88 |  |  |  |  |  |  |  |
 
 DO NOT PURCHASE(DNP)
 
@@ -273,9 +273,9 @@ Figure 6. MAX20097 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

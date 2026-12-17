@@ -35,9 +35,9 @@ The MAX2750AUA operates over a +2.7V to +5.5V supply  voltage  range.  Internal 
 
 ## Ordering Information
 
-| PART        | TEMP RANGE      | PIN- PACKAGE   |
-|-------------|-----------------|----------------|
-| MAX2750AUA+ | -40°C to +125°C | 8 µMAX         |
+| PART | TEMP RANGE | PIN- PACKAGE |
+| - | - | - |
+| MAX2750AUA+ | -40°C to +125°C | 8 µMAX |
 
 Pin Configuration appears at end of data sheet.
 
@@ -47,11 +47,11 @@ Pin Configuration appears at end of data sheet.
 
 ## Absolute Maximum Ratings
 
-| V CC to GND..............................................................-0.3V to +6V   | Operating Temperature Range .........................-40°C to +125°C             |
-|-----------------------------------------------------------------------------------------|----------------------------------------------------------------------------------|
-| TUNE, SHDN , BYP, OUT to GND...............-0.3V to (V CC + 0.3V)                       | Junction Temperature......................................................+150°C |
-| Continuous Power Dissipation (T A = +70°C)                                              | Storage Temperature Range .............................-65°C to +150°C           |
-| 8-Pin μMAX (derate 5.7mW/°C above T A = +70°C)....457mW                                 | Lead Temperature (soldering, 10s) .................................+300°C        |
+| V CC to GND..............................................................-0.3V to +6V | Operating Temperature Range .........................-40°C to +125°C |
+| - | - |
+| TUNE, SHDN , BYP, OUT to GND...............-0.3V to (V CC + 0.3V) | Junction Temperature......................................................+150°C |
+| Continuous Power Dissipation (T A = +70°C) | Storage Temperature Range .............................-65°C to +150°C |
+| 8-Pin μMAX (derate 5.7mW/°C above T A = +70°C)....457mW | Lead Temperature (soldering, 10s) .................................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -59,36 +59,36 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V CC  = +2.7V to +5.5V, V TUNE  = +0.4V to +2.4V, V SHDN ≤ +2V, OUT = connected to 50Ω load, T A  = -40°C to +125°C. Typical values are at V CC  = +3.0V, T A  = +25°C, unless otherwise noted.) (Note 1)
 
-| PARAMETER               | CONDITIONS            |   MIN |   TYP |   MAX | UNITS   |
-|-------------------------|-----------------------|-------|-------|-------|---------|
-| Supply Voltage          |                       |   2.7 |       |   5.5 | V       |
-| Supply Current          | T A = +25 o C         |       |  11.3 |  14.4 | mA      |
-| Supply Current          | T A = -40°C to +125°C |       |  16.0 |  21.0 | mA      |
-| Shutdown Supply Current |                       |       |     2 |       | µA      |
-| SHDN Input Voltage Low  |                       |       |       |   0.6 | V       |
-| SHDN Input Voltage High |                       |   2.0 |       |       | V       |
-| SHDN Input Current Low  | V SHDN ≤ 0.6V         |    -2 |       |    +2 | µA      |
-| SHDN Input Current High | V SHDN ≥ 2.0V         |    -2 |       |    +2 | µA      |
-| TUNE Input Current      | 0.4 ≤ V TUNE ≤ 2.4V   |    20 |    20 |    20 | nA      |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Supply Voltage |  | 2.7 |  | 5.5 | V |
+| Supply Current | T A = +25 o C |  | 11.3 | 14.4 | mA |
+| Supply Current | T A = -40°C to +125°C |  | 16.0 | 21.0 | mA |
+| Shutdown Supply Current |  |  | 2 |  | µA |
+| SHDN Input Voltage Low |  |  |  | 0.6 | V |
+| SHDN Input Voltage High |  | 2.0 |  |  | V |
+| SHDN Input Current Low | V SHDN ≤ 0.6V | -2 |  | +2 | µA |
+| SHDN Input Current High | V SHDN ≥ 2.0V | -2 |  | +2 | µA |
+| TUNE Input Current | 0.4 ≤ V TUNE ≤ 2.4V | 20 | 20 | 20 | nA |
 
 ## AC Electrical Characteristics
 
 (MAX2750AUA EV kit, V CC  = +2.7V to +5.5V, V TUNE  = +0.4V to +2.4V, V SHDN ≤ +2V, OUT = connected to 50Ω load, T A  = +25°C. Typical values are at V CC  = +3.0V, unless otherwise noted.) (Note 1)
 
-| PARAMETER                              | CONDITIONS                                             |   MIN |   TYP |   MAX | UNITS   |
-|----------------------------------------|--------------------------------------------------------|-------|-------|-------|---------|
-| Oscillator Guaranteed Frequency Limits | V TUNE = +0.4V to +2.4V, T A = -40°C to +125°C (Note1) |  2370 |       |  2470 | MHz     |
-| Phase Noise                            | f OFFSET = 4MHz                                        |       |  -125 |       | dBc/Hz  |
-| Phase Noise                            | Noise floor                                            |       |  -151 |       | dBm/Hz  |
-| Tuning Gain (Note 2)                   | f OSC = 2370MHz, +3V                                   |       |   140 |       | MHz/V   |
-| Tuning Gain (Note 2)                   | f OSC = 2470MHz, +3V                                   |       |    90 |       | MHz/V   |
-| Output Power                           |                                                        |       |    -3 |       | dBm     |
-| Return Loss                            |                                                        |       |    12 |       | dB      |
-| Harmonics                              |                                                        |       |   -30 |       | dBc     |
-| Load Pulling                           | VSWR = 2:1, all phases                                 |       |     4 |       | MHz P-P |
-| Supply Pushing                         | V CC stepped: +3.3V to +2.8V                           |       |   1.3 |       | MHz/V   |
-| Oscillator Turn-On Time                | Exiting shutdown (Note 3)                              |       |     8 |       | µs      |
-| Oscillator Turn-Off Time               | Entering shutdown (Note 4)                             |       |     5 |       | µs      |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Oscillator Guaranteed Frequency Limits | V TUNE = +0.4V to +2.4V, T A = -40°C to +125°C (Note1) | 2370 |  | 2470 | MHz |
+| Phase Noise | f OFFSET = 4MHz |  | -125 |  | dBc/Hz |
+| Phase Noise | Noise floor |  | -151 |  | dBm/Hz |
+| Tuning Gain (Note 2) | f OSC = 2370MHz, +3V |  | 140 |  | MHz/V |
+| Tuning Gain (Note 2) | f OSC = 2470MHz, +3V |  | 90 |  | MHz/V |
+| Output Power |  |  | -3 |  | dBm |
+| Return Loss |  |  | 12 |  | dB |
+| Harmonics |  |  | -30 |  | dBc |
+| Load Pulling | VSWR = 2:1, all phases |  | 4 |  | MHz P-P |
+| Supply Pushing | V CC stepped: +3.3V to +2.8V |  | 1.3 |  | MHz/V |
+| Oscillator Turn-On Time | Exiting shutdown (Note 3) |  | 8 |  | µs |
+| Oscillator Turn-Off Time | Entering shutdown (Note 4) |  | 5 |  | µs |
 
 Note 1: Minimum and maximum limits are guaranteed by production test at T A  = +25°C and T A  = +125°C. Minimum and maximum limits are guaranteed by design and characterization at T A  = -40°C.
 
@@ -128,16 +128,16 @@ NORMALIZED HARMONIC OUTPUT SPECTRUM
 
 Figure 1. Typical Application Circuit
 
-|   PIN | NAME   | FUNCTION                                                                                                                                                                             |
-|-------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | BYP    | VCO Bypass. Bypass with a 0.1µF capacitor to GND.                                                                                                                                    |
-|     2 | TUNE   | Oscillator Frequency Tuning Voltage Input. High-impedance input with a voltage input range of +0.4V (low frequency) to +2.4V (high frequency).                                       |
-|     3 | GND    | Ground Connection for Oscillator and Biasing. Requires a low-inductance connection to the circuit board ground plane.                                                                |
-|     4 | SHDN   | Shutdown Logic Input. A high-impedance input logic-level low disables the device and reduces supply current to less than 1.0µA. A logic-level high enables the device.               |
-|     5 | V CC1  | Bias and Oscillator DC Supply Voltage Connection. Bypass separately from pin 6 with a 220pF capacitor to GND for low noise and low spurious content performance from the oscillator. |
-|     6 | V CC2  | Output Buffer DC Supply Voltage Connection. Bypass separately from pin 5 with a 220pF capacitor to GND for best high frequency performance.                                          |
-|     7 | OUT    | Buffered Oscillator Output. Incorporates an internal DC-blocking capacitor. OUT is internally matched to 50Ω.                                                                        |
-|     8 | GND    | Ground Connection for Output Buffer. Requires a low-inductance connection to the circuit board ground plane.                                                                         |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | BYP | VCO Bypass. Bypass with a 0.1µF capacitor to GND. |
+| 2 | TUNE | Oscillator Frequency Tuning Voltage Input. High-impedance input with a voltage input range of +0.4V (low frequency) to +2.4V (high frequency). |
+| 3 | GND | Ground Connection for Oscillator and Biasing. Requires a low-inductance connection to the circuit board ground plane. |
+| 4 | SHDN | Shutdown Logic Input. A high-impedance input logic-level low disables the device and reduces supply current to less than 1.0µA. A logic-level high enables the device. |
+| 5 | V CC1 | Bias and Oscillator DC Supply Voltage Connection. Bypass separately from pin 6 with a 220pF capacitor to GND for low noise and low spurious content performance from the oscillator. |
+| 6 | V CC2 | Output Buffer DC Supply Voltage Connection. Bypass separately from pin 5 with a 220pF capacitor to GND for best high frequency performance. |
+| 7 | OUT | Buffered Oscillator Output. Incorporates an internal DC-blocking capacitor. OUT is internally matched to 50Ω. |
+| 8 | GND | Ground Connection for Output Buffer. Requires a low-inductance connection to the circuit board ground plane. |
 
 <!-- image -->
 
@@ -183,9 +183,9 @@ Always use controlled impedance lines (microstrip, coplanar  waveguide,  etc.)  
 
 For the latest package outline information and land patterns (footprints), go to www.maximintegrated.com/packages . Note that a '+', '#', or '-' in the package code indicates RoHS status only. Package drawings may show a different suffix character, but the drawing pertains to the package regardless of RoHS status.
 
-| PACKAGE TYPE   | PACKAGE CODE   | DOCUMENT NO.   | LAND PATTERN NO.   |
-|----------------|----------------|----------------|--------------------|
-| 8 µSOP         | U8+1           | 21-0036        | 90-0092            |
+| PACKAGE TYPE | PACKAGE CODE | DOCUMENT NO. | LAND PATTERN NO. |
+| - | - | - | - |
+| 8 µSOP | U8+1 | 21-0036 | 90-0092 |
 
 ## 2.4GHz Monolithic Voltage-Controlled Oscillator
 
@@ -193,10 +193,10 @@ For the latest package outline information and land patterns (footprints), go to
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                  | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------|-----------------|
-|                 0 | 6/07            | Initial release                              | -               |
-|                 1 | 4/15            | Removed automotive reference from data sheet | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/07 | Initial release | - |
+| 1 | 4/15 | Removed automotive reference from data sheet | 1 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

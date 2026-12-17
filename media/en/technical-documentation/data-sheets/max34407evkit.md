@@ -35,8 +35,8 @@ Evaluates: MAX3407
 
 ## MA34407 EV Kit Files
 
-| FILE                           | DECRIPTION          |
-|--------------------------------|---------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX34407EVKSoftwareInstall.EXE | Application program |
 
 Note: The .EXE file is downloaded as a .ZIP file.
@@ -122,21 +122,21 @@ All efforts were made to ensure that each EV kit works on the first try, right o
 
 ## Table 1. Description of Switches (SLOW &amp; PDN)
 
-| SWITCH           | POSITION   | DESCRIPTION                              |
-|------------------|------------|------------------------------------------|
-| SLOW             | VIO        | Slow Mode for Reduced Power Consumption. |
-| SLOW             | GND        | Fast Mode.                               |
-| PDN (Power Down) | VIO        | GUI reading device.                      |
-| PDN (Power Down) | GND        | GUI stops reading device.                |
+| SWITCH | POSITION | DESCRIPTION |
+| - | - | - |
+| SLOW | VIO | Slow Mode for Reduced Power Consumption. |
+| SLOW | GND | Fast Mode. |
+| PDN (Power Down) | VIO | GUI reading device. |
+| PDN (Power Down) | GND | GUI stops reading device. |
 
 ## Table 2. Description of LEDs (D20, D21)
 
-| LED         | COLOR   | DESCRIPTION                                                                                                                 |
-|-------------|---------|-----------------------------------------------------------------------------------------------------------------------------|
-| D20 (POWER) | Red     | USB Power Fault: Afault occurred due to overvoltage limit, current limit, or thermal limit.                                 |
-| D20 (POWER) | Green   | USB Power: USB power supply is on.                                                                                          |
-| D21 (COM)   | Red     | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received. |
-| D21 (COM)   | Green   | Initialized: Hardware has been initialized by software.                                                                     |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D20 (POWER) | Red | USB Power Fault: Afault occurred due to overvoltage limit, current limit, or thermal limit. |
+| D20 (POWER) | Green | USB Power: USB power supply is on. |
+| D21 (COM) | Red | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received. |
+| D21 (COM) | Green | Initialized: Hardware has been initialized by software. |
 
 │
 
@@ -144,12 +144,12 @@ Evaluates: MAX34407
 
 ## Table 3. Troubleshooting
 
-| SYMPTOM                                                            | CHECK                                                        | SOLUTION                                                                                                                                                                                                                                                                   |
-|--------------------------------------------------------------------|--------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI indicates: Hardware not found                                  | Is the LED labeled D20 red?                                  | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface.                                                                                                          |
-| GUI indicates: Hardware not found                                  | Does the LED labeled D21 turn green when the GUI is running? | If not, then exit the GUI and try running it again. If D21 still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message indicating that the hardware is ready to use. Run the GUI again. |
-| GUI indicates: Hardware not found                                  | Are any of the LEDs illuminated?                             | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port.                                                                                                                                                             |
-| GUI indicates Read Failed! and all slave addresses are being found | J23/22                                                       | Make sure all four jumpers on J3/J22 are populated.                                                                                                                                                                                                                        |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI indicates: Hardware not found | Is the LED labeled D20 red? | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
+| GUI indicates: Hardware not found | Does the LED labeled D21 turn green when the GUI is running? | If not, then exit the GUI and try running it again. If D21 still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message indicating that the hardware is ready to use. Run the GUI again. |
+| GUI indicates: Hardware not found | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port. |
+| GUI indicates Read Failed! and all slave addresses are being found | J23/22 | Make sure all four jumpers on J3/J22 are populated. |
 
 ## Component Information, PCB Layout, and Schematics
 
@@ -161,8 +161,8 @@ See the following links for component information, PCB layout diagrams, and sche
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX34407EVKIT# | EV Kit |
 
 #Denotes an RoHS-compliant device that may include lead(Pb), which is exempt under the RoHS requirements.
@@ -173,10 +173,10 @@ Evaluates: MAX34407
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                          | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------|-----------------|
-|                 0 | 6/16            | Initial release                                      | -               |
-|                 1 | 9/16            | Removed Monitor Current of Load section and Figure 3 | 5               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/16 | Initial release | - |
+| 1 | 9/16 | Removed Monitor Current of Load section and Figure 3 | 5 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -188,73 +188,73 @@ Evaluates: MAX34407
 
 EVKit Part Number: MAX34407EVKIT# Revision: C Date Last Edited: 01-12-16 Last Edited by:  Amir Mirbagheri COB1
 
-|   Item | Ref Designator                                                               |   Qty | Value         | Descriptio n                                        | LibRef      | Manufacturer                    | Manufacturer_Part_Number   | Blank Internal Part Number   | Programmed Internal Part Number   |
-|--------|------------------------------------------------------------------------------|-------|---------------|-----------------------------------------------------|-------------|---------------------------------|----------------------------|------------------------------|-----------------------------------|
-|      1 | B1                                                                           |     1 | GND           | BANANA_JACK                                         | BANANA JACK | Deltron                         | 571-0100                   |                              |                                   |
-|      2 | C1, C3, C212                                                                 |     3 | 0.1 μ F       | 0805 Capacitor                                      | CAP         | TDK Corporatio n                | CGA4J2X7R2A104K            |                              |                                   |
-|      3 | C1A, C1B, C1C, C1D, C2, C2A, C2B, C2C, C2D, C4, C5, C6, C215                 |    13 | DNP           | 0805 Capacitor                                      | CAP         |                                 |                            |                              |                                   |
-|      4 | C201, C202, C204                                                             |     3 | 10 μ F        | 0805 Capacitor                                      | CAP         | Taiyo Yuden                     | EMK212ABJ106KD-T           |                              |                                   |
-|      5 | C203, C214                                                                   |     2 | 0.01 μ F      | 0805 Capacitor                                      | CAP         | Murata                          | GRM21BR72A103K             |                              |                                   |
-|      6 | C211                                                                         |     1 | 1 μ F         | 0805 Capacitor                                      | CAP         | TDK Corporatio n                | C2012X7R1H105K/SOFT        |                              |                                   |
-|      7 | C213                                                                         |     1 | 220nF         | 0805 Capacitor                                      | CAP         | TDK Corporatio n                | C2012X7R1H224K             |                              |                                   |
-|      8 | D20                                                                          |     1 | LED_DUAL      | LED_BI-COLOR                                        | LED_DUAL    | Knightbright                    | APHBM2012SURKCGKC          |                              |                                   |
-|      9 | D21                                                                          |     1 | COM           | LED_BI-COLOR                                        | LED_DUAL    | Knightbright                    | APHBM2012SURKCGKC          |                              |                                   |
-|     10 | D22                                                                          |     1 | SCHOTTKEY     | MINI2-F1                                            | SCHOTTKEY   | Panasonic - SSG                 | DB2W31900L                 |                              |                                   |
-|     11 | J1A, J1B, J1C, J1D                                                           |     4 | CON2          | 32A_2T_PCB 2- position screw terminals 6.35mm pitch | CON2        | Phoenix Contact                 | 1714955                    |                              |                                   |
-|     12 | J3                                                                           |     1 | Dongle Header | HDR_4pin                                            | CON4        | 3M Headers & Wire Housing       | 961104-6804-AR             |                              |                                   |
-|     13 | J20                                                                          |     1 | USB_5PIN      | USB_MICRO-B                                         | USB_5PIN    | Molex                           | 105017-0001                |                              |                                   |
-|     14 | J21                                                                          |     1 | DNP           | HDR_2PIN                                            | CON2        |                                 |                            |                              |                                   |
-|     15 | J22                                                                          |     1 | I2C DONGLE    | HDR_4pin                                            | CON4        | 3M Headers & Wire Housing       | 961104-6804-AR             |                              |                                   |
-|     16 | R1, R1A, R1B, R1C, R1D, R2, R2A, R2B, R2C, R2D, R5, R6, R7, R201, R202, R214 |    16 | 0 Ω           | 0805 Resistor                                       | RES1        | Vishay/Dale                     | CRCW08050000Z0EA           |                              |                                   |
-|     17 | R3, R4, R213                                                                 |     3 | 2.2k Ω        | 0805 Resistor                                       | RES1        | Vishay/Dale                     | CRCW08052K20FKEA           |                              |                                   |
-|     18 | R3A, R3B, R3C, R3D                                                           |     4 | 10m Ω         | 2512 Resistor                                       | RES1        | Panasonic Electronic Components | ERJ-M1WSF10MU              |                              |                                   |
-|     19 | R4A, R4B, R4C, R4D                                                           |     4 | DNP           | 2512 Resistor                                       | RES1        |                                 |                            |                              |                                   |
-|     20 | R203, R205                                                                   |     2 | 560 Ω         | 0805 Resistor                                       | RES1        | Vishay/Dale                     | CRCW0805560RFKEA           |                              |                                   |
-|     21 | R204                                                                         |     1 | 100k Ω        | 0805 Resistor                                       | RES1        | Vishay/Dale                     | CRCW0805100KFKEA           |                              |                                   |
-|     22 | R206                                                                         |     1 | 45.3k Ω       | 0805 Resistor                                       | RES1        | Vishay/Dale                     | CRCW080545K3FKEA           |                              |                                   |
-|     23 | R207                                                                         |     1 | 10k Ω         | 0805 Resistor                                       | RES1        | Vishay/Dale                     | CRCW080510K0FKEA           |                              |                                   |
-|     24 | R210                                                                         |     1 | 4.7k Ω        | 0805 Resistor                                       | RES1        | Vishay/Dale                     | CRCW08054K70FKEA           |                              |                                   |
-|     25 | R211, R212                                                                   |     2 | 330 Ω         | 0805 Resistor                                       | RES1        | KOA Speer                       | RK73H2ATTD3300F            |                              |                                   |
-|     26 | R215, R216                                                                   |     2 | DNP           | 0805 Resistor                                       | RES1        |                                 |                            |                              |                                   |
+| Item | Ref Designator | Qty | Value | Descriptio n | LibRef | Manufacturer | Manufacturer_Part_Number | Blank Internal Part Number | Programmed Internal Part Number |
+| - | - | - | - | - | - | - | - | - | - |
+| 1 | B1 | 1 | GND | BANANA_JACK | BANANA JACK | Deltron | 571-0100 |  |  |
+| 2 | C1, C3, C212 | 3 | 0.1 μ F | 0805 Capacitor | CAP | TDK Corporatio n | CGA4J2X7R2A104K |  |  |
+| 3 | C1A, C1B, C1C, C1D, C2, C2A, C2B, C2C, C2D, C4, C5, C6, C215 | 13 | DNP | 0805 Capacitor | CAP |  |  |  |  |
+| 4 | C201, C202, C204 | 3 | 10 μ F | 0805 Capacitor | CAP | Taiyo Yuden | EMK212ABJ106KD-T |  |  |
+| 5 | C203, C214 | 2 | 0.01 μ F | 0805 Capacitor | CAP | Murata | GRM21BR72A103K |  |  |
+| 6 | C211 | 1 | 1 μ F | 0805 Capacitor | CAP | TDK Corporatio n | C2012X7R1H105K/SOFT |  |  |
+| 7 | C213 | 1 | 220nF | 0805 Capacitor | CAP | TDK Corporatio n | C2012X7R1H224K |  |  |
+| 8 | D20 | 1 | LED_DUAL | LED_BI-COLOR | LED_DUAL | Knightbright | APHBM2012SURKCGKC |  |  |
+| 9 | D21 | 1 | COM | LED_BI-COLOR | LED_DUAL | Knightbright | APHBM2012SURKCGKC |  |  |
+| 10 | D22 | 1 | SCHOTTKEY | MINI2-F1 | SCHOTTKEY | Panasonic - SSG | DB2W31900L |  |  |
+| 11 | J1A, J1B, J1C, J1D | 4 | CON2 | 32A_2T_PCB 2- position screw terminals 6.35mm pitch | CON2 | Phoenix Contact | 1714955 |  |  |
+| 12 | J3 | 1 | Dongle Header | HDR_4pin | CON4 | 3M Headers & Wire Housing | 961104-6804-AR |  |  |
+| 13 | J20 | 1 | USB_5PIN | USB_MICRO-B | USB_5PIN | Molex | 105017-0001 |  |  |
+| 14 | J21 | 1 | DNP | HDR_2PIN | CON2 |  |  |  |  |
+| 15 | J22 | 1 | I2C DONGLE | HDR_4pin | CON4 | 3M Headers & Wire Housing | 961104-6804-AR |  |  |
+| 16 | R1, R1A, R1B, R1C, R1D, R2, R2A, R2B, R2C, R2D, R5, R6, R7, R201, R202, R214 | 16 | 0 Ω | 0805 Resistor | RES1 | Vishay/Dale | CRCW08050000Z0EA |  |  |
+| 17 | R3, R4, R213 | 3 | 2.2k Ω | 0805 Resistor | RES1 | Vishay/Dale | CRCW08052K20FKEA |  |  |
+| 18 | R3A, R3B, R3C, R3D | 4 | 10m Ω | 2512 Resistor | RES1 | Panasonic Electronic Components | ERJ-M1WSF10MU |  |  |
+| 19 | R4A, R4B, R4C, R4D | 4 | DNP | 2512 Resistor | RES1 |  |  |  |  |
+| 20 | R203, R205 | 2 | 560 Ω | 0805 Resistor | RES1 | Vishay/Dale | CRCW0805560RFKEA |  |  |
+| 21 | R204 | 1 | 100k Ω | 0805 Resistor | RES1 | Vishay/Dale | CRCW0805100KFKEA |  |  |
+| 22 | R206 | 1 | 45.3k Ω | 0805 Resistor | RES1 | Vishay/Dale | CRCW080545K3FKEA |  |  |
+| 23 | R207 | 1 | 10k Ω | 0805 Resistor | RES1 | Vishay/Dale | CRCW080510K0FKEA |  |  |
+| 24 | R210 | 1 | 4.7k Ω | 0805 Resistor | RES1 | Vishay/Dale | CRCW08054K70FKEA |  |  |
+| 25 | R211, R212 | 2 | 330 Ω | 0805 Resistor | RES1 | KOA Speer | RK73H2ATTD3300F |  |  |
+| 26 | R215, R216 | 2 | DNP | 0805 Resistor | RES1 |  |  |  |  |
 
-|   27 | S1, S2    |   2 | SW - SPDT   | SPDT_Slider        | SW - SPDT   | TE Connectivity / Alcoswitch   |   SLS121PC04 |
-|------|-----------|-----|-------------|--------------------|-------------|--------------------------------|--------------|
-|   28 | TP1A      |   1 | IN1+        | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   29 | TP1B      |   1 | IN2+        | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   30 | TP1C      |   1 | IN3+        | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   31 | TP1D      |   1 | IN4+        | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   32 | TP2A      |   1 | IN1 -       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   33 | TP2B      |   1 | IN2 -       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   34 | TP2C      |   1 | IN3 -       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   35 | TP2D      |   1 | IN4 -       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   36 | TP3A      |   1 | IN1_P       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   37 | TP3B      |   1 | IN2_P       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   38 | TP3C      |   1 | IN3_P       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   39 | TP3D      |   1 | IN4_P       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   40 | TP4A      |   1 | IN1_N       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   41 | TP4B      |   1 | IN2_N       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   42 | TP4C      |   1 | IN3_N       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   43 | TP4D      |   1 | IN4_N       | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   44 | TP7       |   1 | 5V          | TEST POINT - Red   | TEST_POINT  | Keystone                       |         5010 |
-|   45 | TP8, TP16 |   2 | 3.3V        | TEST POINT - Red   | TEST_POINT  | Keystone                       |         5010 |
-|   46 | TP10      |   1 | SDA         | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   47 | TP11      |   1 | SCL         | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   48 | TP12      |   1 | VIO         | TEST POINT - Red   | TEST_POINT  | Keystone                       |         5010 |
-|   49 | TP13      |   1 | ADDR        | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
-|   50 | TP14      |   1 | SLOW        | TEST POINT - White | TEST_POINT  | Keystone                       |         5012 |
+| 27 | S1, S2 | 2 | SW - SPDT | SPDT_Slider | SW - SPDT | TE Connectivity / Alcoswitch | SLS121PC04 |
+| - | - | - | - | - | - | - | - |
+| 28 | TP1A | 1 | IN1+ | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 29 | TP1B | 1 | IN2+ | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 30 | TP1C | 1 | IN3+ | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 31 | TP1D | 1 | IN4+ | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 32 | TP2A | 1 | IN1 - | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 33 | TP2B | 1 | IN2 - | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 34 | TP2C | 1 | IN3 - | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 35 | TP2D | 1 | IN4 - | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 36 | TP3A | 1 | IN1_P | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 37 | TP3B | 1 | IN2_P | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 38 | TP3C | 1 | IN3_P | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 39 | TP3D | 1 | IN4_P | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 40 | TP4A | 1 | IN1_N | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 41 | TP4B | 1 | IN2_N | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 42 | TP4C | 1 | IN3_N | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 43 | TP4D | 1 | IN4_N | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 44 | TP7 | 1 | 5V | TEST POINT - Red | TEST_POINT | Keystone | 5010 |
+| 45 | TP8, TP16 | 2 | 3.3V | TEST POINT - Red | TEST_POINT | Keystone | 5010 |
+| 46 | TP10 | 1 | SDA | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 47 | TP11 | 1 | SCL | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 48 | TP12 | 1 | VIO | TEST POINT - Red | TEST_POINT | Keystone | 5010 |
+| 49 | TP13 | 1 | ADDR | TEST POINT - White | TEST_POINT | Keystone | 5012 |
+| 50 | TP14 | 1 | SLOW | TEST POINT - White | TEST_POINT | Keystone | 5012 |
 
 <!-- image -->
 
-|   51 | TP15                                               |   1 | PDN                   | TEST POINT - White                                 | TEST_POINT     | Keystone         | 5012                 |        |             |
-|------|----------------------------------------------------|-----|-----------------------|----------------------------------------------------|----------------|------------------|----------------------|--------|-------------|
-|   52 | TP17, TP18, TP19                                   |   3 | GND                   | TEST POINT - Black                                 | TEST_POINT     | Keystone         | 5011                 |        |             |
-|   53 | U1A                                                |   1 | MAX34407              | WLP16C50P4X4_219 X228X64                           | MAX34407       | Maxim Integrated | MAX34407EWE+         |        |             |
-|   54 | U1B (DNP)                                          |   1 | DNP                   | SM19 - TSSOP - 16_173                              | SM19 - TSSOP   |                  |                      |        |             |
-|   55 | U20 Should be programmed                           |   1 | PIC18LF2550           | SOIC127P1030X265 - 28N IC+,PRGM,89 - 3900H#K02,U20 | PICfor DS3900  | Microchip        | PIC18LF2550 - I/SO   | EQ1270 | EICP3900HU1 |
-|   56 | U21                                                |   1 | MAX4995A              | SOT23 - 6                                          | MAX4995A       | Maxim Integrated | MAX4995AAUT+         |        |             |
-|   57 | U22                                                |   1 | MAX8902B              | QFN127P600 - 8NEP                                  | MAX8902B       | Maxim Integrated | MAX8902BATA+         |        |             |
-|   58 | X1                                                 |   1 | KC3225A48.000 0C30E00 | CRYSTAL_SM_3.2X2.5 mm_A                            | OSC_CMOS_4 pin | AVX              | KC3225A48.0000C30E00 |        |             |
-|   59 | Micro USB Cable shoud be included in the EVKit Box |   1 |                       | A Male to Micro USB B Male Cable                   |                | Tripp Lite       | UR050 - 006          |        |             |
+| 51 | TP15 | 1 | PDN | TEST POINT - White | TEST_POINT | Keystone | 5012 |  |  |
+| - | - | - | - | - | - | - | - | - | - |
+| 52 | TP17, TP18, TP19 | 3 | GND | TEST POINT - Black | TEST_POINT | Keystone | 5011 |  |  |
+| 53 | U1A | 1 | MAX34407 | WLP16C50P4X4_219 X228X64 | MAX34407 | Maxim Integrated | MAX34407EWE+ |  |  |
+| 54 | U1B (DNP) | 1 | DNP | SM19 - TSSOP - 16_173 | SM19 - TSSOP |  |  |  |  |
+| 55 | U20 Should be programmed | 1 | PIC18LF2550 | SOIC127P1030X265 - 28N IC+,PRGM,89 - 3900H#K02,U20 | PICfor DS3900 | Microchip | PIC18LF2550 - I/SO | EQ1270 | EICP3900HU1 |
+| 56 | U21 | 1 | MAX4995A | SOT23 - 6 | MAX4995A | Maxim Integrated | MAX4995AAUT+ |  |  |
+| 57 | U22 | 1 | MAX8902B | QFN127P600 - 8NEP | MAX8902B | Maxim Integrated | MAX8902BATA+ |  |  |
+| 58 | X1 | 1 | KC3225A48.000 0C30E00 | CRYSTAL_SM_3.2X2.5 mm_A | OSC_CMOS_4 pin | AVX | KC3225A48.0000C30E00 |  |  |
+| 59 | Micro USB Cable shoud be included in the EVKit Box | 1 |  | A Male to Micro USB B Male Cable |  | Tripp Lite | UR050 - 006 |  |  |
 
 PAB101
 

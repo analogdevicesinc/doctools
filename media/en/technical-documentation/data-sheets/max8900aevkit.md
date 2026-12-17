@@ -13,8 +13,8 @@ The  MAX8900A  EV  kit  comes  with  the  MAX8900A installed, but can also be us
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8900AEVKIT+ | EV KIT |
 
 Features
@@ -44,66 +44,66 @@ Figure 1. MAX8900 EV Kit Photo
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                       |
-|--------------------------|-------|---------------------------------------------------------------------------------------------------|
-| C1, C6                   |     2 | 0.47 F F Q 20%, 25V X5R ceramic capacitors (0603) TDK C1608X5R1E474M                              |
-| C2, C5                   |     2 | 0.1 F F Q 20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K                               |
-| C3, C8                   |     2 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225M                              |
-| C4                       |     1 | 0.47 F F Q 20%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A474M                               |
-| C7                       |     0 | Not installed, capacitor (0603)                                                                   |
-| C9                       |     1 | 1 F F Q 20%, 6.3V X5R ceramic capaci- tor (0402) TDK C1005X5R0J105M                               |
-| D1, D2, D3               |     3 | Green LEDs Avago Technologies HSMG-C190                                                           |
-| J1                       |     1 | Male 2.1mm power connector CUI Inc. PJ-002A-SMT                                                   |
-| J2                       |     0 | Not installed, 1.25mm (0.049in) pitch header (surface-mount, right-angle, lead-free, 10 circuits) |
-| J3                       |     1 | Micro-USB connector Hirose Electric ZX62-AB-5PA                                                   |
-| JU1, JU2                 |     2 | 3-pin headers, 0.1in centers Sullins PEC36SAAN                                                    |
-| JU3, JU6, JU7, JU9, JU10 |     5 | 2-pin headers, 0.1in centers Sullins PEC36SAAN                                                    |
-| JU4                      |     1 | 2 x 4-pin header, 0.1in centers Sullins PEC36SAAN                                                 |
-| JU5                      |     1 | 3 x 3-pin header, 0.1in centers Sullins PEC36SAAN                                                 |
-| JU11                     |     1 | 2 x 3-pin header, 0.1in centers Sullins PEC36SAAN                                                 |
-| L1                       |     1 | 1 F H, 0.055 I , 1.6A chip inductor (2.5mm x 2mm x 0.9mm) Murata LQM2HPN1R0MGO                    |
-| M1, M2, M3               |     3 | 20V, 238mA n-channel MOSFETs (SC-75) ON Semi NTA4001NT1G                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 0.47 F F Q 20%, 25V X5R ceramic capacitors (0603) TDK C1608X5R1E474M |
+| C2, C5 | 2 | 0.1 F F Q 20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K |
+| C3, C8 | 2 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225M |
+| C4 | 1 | 0.47 F F Q 20%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A474M |
+| C7 | 0 | Not installed, capacitor (0603) |
+| C9 | 1 | 1 F F Q 20%, 6.3V X5R ceramic capaci- tor (0402) TDK C1005X5R0J105M |
+| D1, D2, D3 | 3 | Green LEDs Avago Technologies HSMG-C190 |
+| J1 | 1 | Male 2.1mm power connector CUI Inc. PJ-002A-SMT |
+| J2 | 0 | Not installed, 1.25mm (0.049in) pitch header (surface-mount, right-angle, lead-free, 10 circuits) |
+| J3 | 1 | Micro-USB connector Hirose Electric ZX62-AB-5PA |
+| JU1, JU2 | 2 | 3-pin headers, 0.1in centers Sullins PEC36SAAN |
+| JU3, JU6, JU7, JU9, JU10 | 5 | 2-pin headers, 0.1in centers Sullins PEC36SAAN |
+| JU4 | 1 | 2 x 4-pin header, 0.1in centers Sullins PEC36SAAN |
+| JU5 | 1 | 3 x 3-pin header, 0.1in centers Sullins PEC36SAAN |
+| JU11 | 1 | 2 x 3-pin header, 0.1in centers Sullins PEC36SAAN |
+| L1 | 1 | 1 F H, 0.055 I , 1.6A chip inductor (2.5mm x 2mm x 0.9mm) Murata LQM2HPN1R0MGO |
+| M1, M2, M3 | 3 | 20V, 238mA n-channel MOSFETs (SC-75) ON Semi NTA4001NT1G |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| R1, R2, R3    |     3 | 422 I Q 1% resistors (0402), lead-free                                |
-| R4, R5, R6    |     3 | 560k I Q 1% resistors (0402), lead-free                               |
-| R7, R26       |     2 | 10k I Q 1% resistors (0402), lead-free                                |
-| R8, R16       |     0 | Not installed, resistors (0402)                                       |
-| R9, R17, R22  |     3 | 0 I Q 1% resistors (0402), lead-free                                  |
-| R10, R18      |     2 | 35.7k I Q 1% resistors (0402), lead-free                              |
-| R11           |     1 | 9.09k I Q 1% resistor (0402), lead-free                               |
-| R12           |     1 | 4.75k I Q 1% resistor (0402), lead-free                               |
-| R13, R14, R15 |     3 | 100k I Q 1% resistors (0402), lead-free                               |
-| R19           |     1 | 7.68k I Q 1% resistor (0402), lead-free                               |
-| R20           |     1 | 3.83k I Q 1% resistor (0402), lead-free                               |
-| R21           |     0 | Not installed, resistor (0603)                                        |
-| R23, R24      |     2 | 50k I , 25-turn potentiometers Bourns 3296Y-1-503LF                   |
-| R25           |     1 | 200k I , 25-turn potentiometer Bourns 3296Y-1-204LF                   |
-| R27           |     1 | 1.21k I Q 1% resistor (0402), lead-free                               |
-| R28           |     1 | 2.26k I Q 1% resistor (0402), lead-free                               |
-| THRM          |     1 | 10k I NTC thermistor (0402) Murata NCP15XH103F03 ( A = 3380K)         |
-| U1            |     1 | High-frequency, switch-mode charger (30 WLP) Maxim MAX8900AEWV+       |
-| -             |    12 | Shunts (see Table 1 for jumper settings)                              |
-| -             |     1 | USB A-to-Micro-USB B, 2.0m cable Molex 68784-0003 Digi-Key WM17147-ND |
-| -             |     1 | Adjustment tool Bourns H-90 Digi-Key H90-ND                           |
-| -             |     1 | PCB: MAX8900A EVALUATION KIT+                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R3 | 3 | 422 I Q 1% resistors (0402), lead-free |
+| R4, R5, R6 | 3 | 560k I Q 1% resistors (0402), lead-free |
+| R7, R26 | 2 | 10k I Q 1% resistors (0402), lead-free |
+| R8, R16 | 0 | Not installed, resistors (0402) |
+| R9, R17, R22 | 3 | 0 I Q 1% resistors (0402), lead-free |
+| R10, R18 | 2 | 35.7k I Q 1% resistors (0402), lead-free |
+| R11 | 1 | 9.09k I Q 1% resistor (0402), lead-free |
+| R12 | 1 | 4.75k I Q 1% resistor (0402), lead-free |
+| R13, R14, R15 | 3 | 100k I Q 1% resistors (0402), lead-free |
+| R19 | 1 | 7.68k I Q 1% resistor (0402), lead-free |
+| R20 | 1 | 3.83k I Q 1% resistor (0402), lead-free |
+| R21 | 0 | Not installed, resistor (0603) |
+| R23, R24 | 2 | 50k I , 25-turn potentiometers Bourns 3296Y-1-503LF |
+| R25 | 1 | 200k I , 25-turn potentiometer Bourns 3296Y-1-204LF |
+| R27 | 1 | 1.21k I Q 1% resistor (0402), lead-free |
+| R28 | 1 | 2.26k I Q 1% resistor (0402), lead-free |
+| THRM | 1 | 10k I NTC thermistor (0402) Murata NCP15XH103F03 ( A = 3380K) |
+| U1 | 1 | High-frequency, switch-mode charger (30 WLP) Maxim MAX8900AEWV+ |
+| - | 12 | Shunts (see Table 1 for jumper settings) |
+| - | 1 | USB A-to-Micro-USB B, 2.0m cable Molex 68784-0003 Digi-Key WM17147-ND |
+| - | 1 | Adjustment tool Bourns H-90 Digi-Key H90-ND |
+| - | 1 | PCB: MAX8900A EVALUATION KIT+ |
 
 ## Evaluates:  MAX8900A/MAX8900B MAX8900A Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER                       | WEBSITE                    |
-|--------------------------------|----------------------------|
-| Avago Technologies             | www.avagotech.com          |
-| Bourns, Inc.                   | www.bourns.com             |
-| CUI Inc.                       | www.cui.com                |
-| Digi-Key Corp.                 | www.digikey.com            |
-| Hirose Electric Co., Ltd.      | www.hirose.com             |
-| Murata Manufacturing Co., Ltd. | www.murata.com             |
-| ON Semiconductor               | www.onsemi.com             |
-| Sullins Electronics Corp.      | www.sullinselectronics.com |
-| TDK Corp.                      | www.component.tdk.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Avago Technologies | www.avagotech.com |
+| Bourns, Inc. | www.bourns.com |
+| CUI Inc. | www.cui.com |
+| Digi-Key Corp. | www.digikey.com |
+| Hirose Electric Co., Ltd. | www.hirose.com |
+| Murata Manufacturing Co., Ltd. | www.murata.com |
+| ON Semiconductor | www.onsemi.com |
+| Sullins Electronics Corp. | www.sullinselectronics.com |
+| TDK Corp. | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8900A when contacting these component suppliers.
 
@@ -138,43 +138,43 @@ Figure 3. Connection Diagram and Default Jumper Connections
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | NODE OR FUNCTION                  | POSITION   | FUNCTION                                                                                                               |
-|----------|-----------------------------------|------------|------------------------------------------------------------------------------------------------------------------------|
-| JU1      | IN input selector                 | Open       | Only the 'IN' pad is connected to the MAX8900A's power input (IN).                                                     |
-| JU1      | IN input selector                 | 1-2        | Both the 'IN' pad and J3 are connected to IN.                                                                          |
-| JU1      | IN input selector                 | 2-3*       | Both the 'IN' pad and J1 are connected to IN.                                                                          |
-| JU2      | CEN                               | 1-2        | Charger is disabled (logic-high).                                                                                      |
-| JU2      | CEN                               | 2-3*       | Charger is enabled (logic-low).                                                                                        |
-| JU3      | STAT1 output                      | 1-2*       | D1 LED indicator is connected to STAT1.                                                                                |
-| JU3      | STAT1 output                      | Open       | D1 LED indicator is not connected to STAT1.                                                                            |
-| JU4      | DONE/PREQUAL THRESHOLD adjustment | 1-2        | Adjustable setting. R23 (50k I potentiometer) and R27 are connected to DNI.                                            |
-| JU4      | DONE/PREQUAL THRESHOLD adjustment | 3-4        | 10mA setting. R18 (35.7k I ) is connected to DNI.                                                                      |
-| JU4      | DONE/PREQUAL THRESHOLD adjustment | 5-6*       | 50mA setting. R19 (7.68k I ) is connected to DNI.                                                                      |
-| JU4      | DONE/PREQUAL THRESHOLD adjustment | 7-8        | 100mA setting. R20 (3.83k I ) is connected to DNI.                                                                     |
-| JU5      | FAST-CHARGE RATE adjustment       | 1-2*       | Gate of M1 driven high. R10 (35.7k I ) is connected to SETI, which increases the fast-charge current setting by 95mA.  |
-| JU5      | FAST-CHARGE RATE adjustment       | 2-3        | Gate of M1 driven low. R10 is disconnected from SETI.                                                                  |
-| JU5      | FAST-CHARGE RATE adjustment       | 4-5        | Gate of M2 driven high. R11 (9.09k I ) is connected to SETI, which increases the fast-charge current setting by 375mA. |
-| JU5      | FAST-CHARGE RATE adjustment       | 5-6*       | Gate of M2 driven low. R11 is disconnected from SETI.                                                                  |
-| JU5      | FAST-CHARGE RATE adjustment       | 7-8        | Gate of M3 driven high. R12 (4.75k I ) is connected to SETI, which increases the fast-charge current setting by 717mA. |
-| JU5      | FAST-CHARGE RATE adjustment       | 8-9*       | Gate of M3 driven low. R12 is disconnected from SETI.                                                                  |
+| JUMPER | NODE OR FUNCTION | POSITION | FUNCTION |
+| - | - | - | - |
+| JU1 | IN input selector | Open | Only the 'IN' pad is connected to the MAX8900A's power input (IN). |
+| JU1 | IN input selector | 1-2 | Both the 'IN' pad and J3 are connected to IN. |
+| JU1 | IN input selector | 2-3* | Both the 'IN' pad and J1 are connected to IN. |
+| JU2 | CEN | 1-2 | Charger is disabled (logic-high). |
+| JU2 | CEN | 2-3* | Charger is enabled (logic-low). |
+| JU3 | STAT1 output | 1-2* | D1 LED indicator is connected to STAT1. |
+| JU3 | STAT1 output | Open | D1 LED indicator is not connected to STAT1. |
+| JU4 | DONE/PREQUAL THRESHOLD adjustment | 1-2 | Adjustable setting. R23 (50k I potentiometer) and R27 are connected to DNI. |
+| JU4 | DONE/PREQUAL THRESHOLD adjustment | 3-4 | 10mA setting. R18 (35.7k I ) is connected to DNI. |
+| JU4 | DONE/PREQUAL THRESHOLD adjustment | 5-6* | 50mA setting. R19 (7.68k I ) is connected to DNI. |
+| JU4 | DONE/PREQUAL THRESHOLD adjustment | 7-8 | 100mA setting. R20 (3.83k I ) is connected to DNI. |
+| JU5 | FAST-CHARGE RATE adjustment | 1-2* | Gate of M1 driven high. R10 (35.7k I ) is connected to SETI, which increases the fast-charge current setting by 95mA. |
+| JU5 | FAST-CHARGE RATE adjustment | 2-3 | Gate of M1 driven low. R10 is disconnected from SETI. |
+| JU5 | FAST-CHARGE RATE adjustment | 4-5 | Gate of M2 driven high. R11 (9.09k I ) is connected to SETI, which increases the fast-charge current setting by 375mA. |
+| JU5 | FAST-CHARGE RATE adjustment | 5-6* | Gate of M2 driven low. R11 is disconnected from SETI. |
+| JU5 | FAST-CHARGE RATE adjustment | 7-8 | Gate of M3 driven high. R12 (4.75k I ) is connected to SETI, which increases the fast-charge current setting by 717mA. |
+| JU5 | FAST-CHARGE RATE adjustment | 8-9* | Gate of M3 driven low. R12 is disconnected from SETI. |
 
 ## Evaluates:  MAX8900A/MAX8900B MAX8900A Evaluation Kit
 
 ## Table 1. Jumper Functions (continued)
 
-| JUMPER   | NODE OR FUNCTION                                | POSITION   | FUNCTION                                                                                                             |
-|----------|-------------------------------------------------|------------|----------------------------------------------------------------------------------------------------------------------|
-| JU6      | STAT2 output                                    | 1-2*       | D2 LED indicator is connected to STAT2.                                                                              |
-| JU6      | STAT2 output                                    | Open       | D2 LED indicator is not connected to STAT2.                                                                          |
-| JU7      | STAT3 output                                    | 1-2*       | D3 LED indicator is connected to STAT3.                                                                              |
-| JU7      | STAT3 output                                    | Open       | D3 LED indicator is not connected to STAT3.                                                                          |
-| JU9      | LOGIC                                           | 1-2*       | Connects VBAT to LOGIC. LOGIC serves as the pullup node for the STAT_ indicator LED. Pin 1 of JU2 connects to LOGIC. |
-| JU9      | LOGIC                                           | Open       | LOGIC must be supplied by an independent power supply that is less than 5V.                                          |
-| JU10     | FAST-CHARGE RATE R24 (potentiometer) connection | 1-2        | Adjustable setting R24 (50k I potentiometer) and R28 are connected to SETI.                                          |
-| JU10     | FAST-CHARGE RATE R24 (potentiometer) connection | Open*      | R24 and R28 are not connected to SETI.                                                                               |
-| JU11     | Thermistor adjustment                           | 1-2        | NTC is connected to THM.                                                                                             |
-| JU11     | Thermistor adjustment                           | 3-4*       | R26 is connected to THM.                                                                                             |
-| JU11     | Thermistor adjustment                           | 5-6        | R25 (200k I potentiometer) is connected to THM.                                                                      |
+| JUMPER | NODE OR FUNCTION | POSITION | FUNCTION |
+| - | - | - | - |
+| JU6 | STAT2 output | 1-2* | D2 LED indicator is connected to STAT2. |
+| JU6 | STAT2 output | Open | D2 LED indicator is not connected to STAT2. |
+| JU7 | STAT3 output | 1-2* | D3 LED indicator is connected to STAT3. |
+| JU7 | STAT3 output | Open | D3 LED indicator is not connected to STAT3. |
+| JU9 | LOGIC | 1-2* | Connects VBAT to LOGIC. LOGIC serves as the pullup node for the STAT_ indicator LED. Pin 1 of JU2 connects to LOGIC. |
+| JU9 | LOGIC | Open | LOGIC must be supplied by an independent power supply that is less than 5V. |
+| JU10 | FAST-CHARGE RATE R24 (potentiometer) connection | 1-2 | Adjustable setting R24 (50k I potentiometer) and R28 are connected to SETI. |
+| JU10 | FAST-CHARGE RATE R24 (potentiometer) connection | Open* | R24 and R28 are not connected to SETI. |
+| JU11 | Thermistor adjustment | 1-2 | NTC is connected to THM. |
+| JU11 | Thermistor adjustment | 3-4* | R26 is connected to THM. |
+| JU11 | Thermistor adjustment | 5-6 | R25 (200k I potentiometer) is connected to THM. |
 
 * Default position.
 
@@ -226,18 +226,18 @@ A fault timer prevents the battery from charging indefinitely.  The  prequalific
 
 Table 2. Fast-Charge Current-Limit Settings
 
-| JU5 (FC0)   | JU5 (FC0)   | JU5 (FC1)   | JU5 (FC1)   | JU5 (FC2)   | JU5 (FC2)   | JU10 (ADJ)   | RESISTORS CONNECTED IN PARALLEL FROM SETI TO GROUND   | TOTAL RESISTANCE ( I )   | I FC * (mA)               |
-|-------------|-------------|-------------|-------------|-------------|-------------|--------------|-------------------------------------------------------|--------------------------|---------------------------|
-| 1-2 (1)     | 2-3 (0)     | 4-5 (1)     | 5-6 (0)     | 7-8 (1)     | 8-9 (0)     | 1-2          | RESISTORS CONNECTED IN PARALLEL FROM SETI TO GROUND   | TOTAL RESISTANCE ( I )   | I FC * (mA)               |
-| -           | O           | -           | O           | -           | O           | O            | R10, R11, R12                                         | 2869                     | 1187                      |
-| O           | -           | -           | O           | -           | O           | O            | R11, R12                                              | 3120                     | 1091                      |
-| -           | O           | O           | -           | -           | O           | O            | R10, R12                                              | 4192                     | 812                       |
-| O           | -           | O           | -           | -           | O           | O            | R12                                                   | 4750                     | 717                       |
-| -           | O           | -           | O           | O           | -           | O            | R10, R11                                              | 7245                     | 470                       |
-| O           | -           | -           | O           | O           | -           | O            | R11                                                   | 9090                     | 375                       |
-| -           | O           | O           | -           | O           | -           | O            | R10                                                   | 35700                    | 95                        |
-| O           | -           | O           | -           | O           | -           | O            | -                                                     | Open                     | 0                         |
-| O           | -           | O           | -           | O           | -           | -            | R24 + R28                                             | Adjustable 52260 to 2260 | Adjustable 65.2 to 1507** |
+| JU5 (FC0) | JU5 (FC0) | JU5 (FC1) | JU5 (FC1) | JU5 (FC2) | JU5 (FC2) | JU10 (ADJ) | RESISTORS CONNECTED IN PARALLEL FROM SETI TO GROUND | TOTAL RESISTANCE ( I ) | I FC * (mA) |
+| - | - | - | - | - | - | - | - | - | - |
+| 1-2 (1) | 2-3 (0) | 4-5 (1) | 5-6 (0) | 7-8 (1) | 8-9 (0) | 1-2 | RESISTORS CONNECTED IN PARALLEL FROM SETI TO GROUND | TOTAL RESISTANCE ( I ) | I FC * (mA) |
+| - | O | - | O | - | O | O | R10, R11, R12 | 2869 | 1187 |
+| O | - | - | O | - | O | O | R11, R12 | 3120 | 1091 |
+| - | O | O | - | - | O | O | R10, R12 | 4192 | 812 |
+| O | - | O | - | - | O | O | R12 | 4750 | 717 |
+| - | O | - | O | O | - | O | R10, R11 | 7245 | 470 |
+| O | - | - | O | O | - | O | R11 | 9090 | 375 |
+| - | O | O | - | O | - | O | R10 | 35700 | 95 |
+| O | - | O | - | O | - | O | - | Open | 0 |
+| O | - | O | - | O | - | - | R24 + R28 | Adjustable 52260 to 2260 | Adjustable 65.2 to 1507** |
 
 Note:
 
@@ -267,13 +267,13 @@ When evaluating the MAX8900A, STAT3 pulls low when the battery-temperature monit
 
 Table 3. Prequalification and Done Current-Limit Settings
 
-| JU4   | JU4   | JU4   | JU4   | RESISTANCE (k I )         | IDN (mA)                | IPQ (mA)*               |
-|-------|-------|-------|-------|---------------------------|-------------------------|-------------------------|
-| 1-2   | 3-4   | 5-6   | 7-8   | RESISTANCE (k I )         | IDN (mA)                | IPQ (mA)*               |
-| -     | O     | O     | O     | R27 + R23 (51.21 to 1.21) | Adjustable 8.1 to 343** | Adjustable 7.5 to 317** |
-| O     | -     | O     | O     | R18 (35.7)                | 10.76                   | 11.63                   |
-| O     | O     | -     | O     | R19 (7.68)                | 50.00                   | 54.04                   |
-| O     | O     | O     | -     | R20 (3.83)                | 100.26                  | 108.36                  |
+| JU4 | JU4 | JU4 | JU4 | RESISTANCE (k I ) | IDN (mA) | IPQ (mA)* |
+| - | - | - | - | - | - | - |
+| 1-2 | 3-4 | 5-6 | 7-8 | RESISTANCE (k I ) | IDN (mA) | IPQ (mA)* |
+| - | O | O | O | R27 + R23 (51.21 to 1.21) | Adjustable 8.1 to 343** | Adjustable 7.5 to 317** |
+| O | - | O | O | R18 (35.7) | 10.76 | 11.63 |
+| O | O | - | O | R19 (7.68) | 50.00 | 54.04 |
+| O | O | O | - | R20 (3.83) | 100.26 | 108.36 |
 
 Note:
 
@@ -287,29 +287,29 @@ O  = Contact open (i.e., shunt not installed).
 
 Table 4. MAX8900A 2-Pin Status Output Truth Table
 
-| STAT1   | STAT1   | STAT2   | STAT2   | INDICATION                                                                                                              |
-|---------|---------|---------|---------|-------------------------------------------------------------------------------------------------------------------------|
-| PAD     | D1      | PAD     | D2      | INDICATION                                                                                                              |
-| 0       | On      | 0       | On      | Undefined                                                                                                               |
-| 0       | On      | 1       | Off     | Charging (dead-battery state or dead battery and prequalification state or prequalification state or fast-charge state) |
-| 1       | Off     | 0       | On      | Timer fault or V IN > V OVLO or battery cold (THM < T1) or battery hot (THM > T4)                                       |
-| 1       | Off     | 1       | Off     | Done state or CEN = 1 or V IN < V UVLO or V IN < (V BAT + V IN2BAT ) or thermal shutdown                                |
+| STAT1 | STAT1 | STAT2 | STAT2 | INDICATION |
+| - | - | - | - | - |
+| PAD | D1 | PAD | D2 | INDICATION |
+| 0 | On | 0 | On | Undefined |
+| 0 | On | 1 | Off | Charging (dead-battery state or dead battery and prequalification state or prequalification state or fast-charge state) |
+| 1 | Off | 0 | On | Timer fault or V IN > V OVLO or battery cold (THM < T1) or battery hot (THM > T4) |
+| 1 | Off | 1 | Off | Done state or CEN = 1 or V IN < V UVLO or V IN < (V BAT + V IN2BAT ) or thermal shutdown |
 
 Note: STAT1 and STAT2 are open-drain outputs. 0 indicates that the output device is pulling low; 1 indicates that the output is high impedance.
 
 Table 5. MAX8900B 3-Pin Status Output Truth Table
 
-| STAT1   | STAT1   | STAT2   | STAT2   | STAT3   | STAT3   | INDICATION                                                                                                              |
-|---------|---------|---------|---------|---------|---------|-------------------------------------------------------------------------------------------------------------------------|
-| PAD     | D1      | PAD     | D2      | PAD     | D3      | INDICATION                                                                                                              |
-| 0       | On      | 0       | On      | 0       | On      | Battery cold (THM < T1)                                                                                                 |
-| 0       | On      | 0       | On      | 1       | Off     | VIN > V OVLO                                                                                                            |
-| 0       | On      | 1       | Off     | 0       | On      | Charging (dead-battery state or dead battery and prequalification state or prequalification state or fast-charge state) |
-| 0       | On      | 1       | Off     | 1       | Off     | Battery hot (THM >T4)                                                                                                   |
-| 1       | Off     | 0       | On      | 0       | On      | Done state                                                                                                              |
-| 1       | Off     | 0       | On      | 1       | Off     | Undefined                                                                                                               |
-| 1       | Off     | 1       | Off     | 0       | On      | Timer fault                                                                                                             |
-| 1       | Off     | 1       | Off     | 1       | Off     | VIN < V UVLO or CEN = 1 or V IN < (V BAT + V IN2BAT ) or thermal shutdown                                               |
+| STAT1 | STAT1 | STAT2 | STAT2 | STAT3 | STAT3 | INDICATION |
+| - | - | - | - | - | - | - |
+| PAD | D1 | PAD | D2 | PAD | D3 | INDICATION |
+| 0 | On | 0 | On | 0 | On | Battery cold (THM < T1) |
+| 0 | On | 0 | On | 1 | Off | VIN > V OVLO |
+| 0 | On | 1 | Off | 0 | On | Charging (dead-battery state or dead battery and prequalification state or prequalification state or fast-charge state) |
+| 0 | On | 1 | Off | 1 | Off | Battery hot (THM >T4) |
+| 1 | Off | 0 | On | 0 | On | Done state |
+| 1 | Off | 0 | On | 1 | Off | Undefined |
+| 1 | Off | 1 | Off | 0 | On | Timer fault |
+| 1 | Off | 1 | Off | 1 | Off | VIN < V UVLO or CEN = 1 or V IN < (V BAT + V IN2BAT ) or thermal shutdown |
 
 Note: STAT1, STAT2, and STAT3 are open-drain outputs. 0 indicates that the output device is pulling low; 1 indicates that the output is high impedance.
 
@@ -372,18 +372,18 @@ Figure 7. Wire Loop in I/O Pad Provides Convenient Attach Point
 
 Figure 8. Via Details
 
-| MATERIAL:                            | RoHS-compliant FR-4 laminate material compatible with lead-free soldering processes   |
-|--------------------------------------|---------------------------------------------------------------------------------------|
-| SIZE:                                | 4.000in x 4.000in                                                                     |
-| THICKNESS:                           | 0.064in                                                                               |
-| LAYERS:                              | Two                                                                                   |
-| SOLDER MASK:                         | Green LPI SMOBC                                                                       |
-| LEGENDS:                             | White (clipped all legends from exposed metal)                                        |
-| COPPER CLAD FINISH:                  | 1oz top and 1oz bottom                                                                |
-| VIA UNDER WLP:                       | 6 mil drill and 3 mill annular ring on top and bottom layers, filled via (Figure 8)   |
-| VIA ON REMAINING AREA OF PCB:        | 10 mil drill and 5 mill annular ring on top and bottom layers (Figure 8)              |
-| SPECIAL INSTRUCTIONS (WLP SPECIFIC): | BGA is solder-mask defined (do not oversize during manufac- turing)                   |
-| SPECIAL INSTRUCTIONS (6 MIL VIAS):   | Nonconductive epoxy on the 6 mil drill vias                                           |
+| MATERIAL: | RoHS-compliant FR-4 laminate material compatible with lead-free soldering processes |
+| - | - |
+| SIZE: | 4.000in x 4.000in |
+| THICKNESS: | 0.064in |
+| LAYERS: | Two |
+| SOLDER MASK: | Green LPI SMOBC |
+| LEGENDS: | White (clipped all legends from exposed metal) |
+| COPPER CLAD FINISH: | 1oz top and 1oz bottom |
+| VIA UNDER WLP: | 6 mil drill and 3 mill annular ring on top and bottom layers, filled via (Figure 8) |
+| VIA ON REMAINING AREA OF PCB: | 10 mil drill and 5 mill annular ring on top and bottom layers (Figure 8) |
+| SPECIAL INSTRUCTIONS (WLP SPECIFIC): | BGA is solder-mask defined (do not oversize during manufac- turing) |
+| SPECIAL INSTRUCTIONS (6 MIL VIAS): | Nonconductive epoxy on the 6 mil drill vias |
 
 <!-- image -->
 
@@ -415,9 +415,9 @@ Figure 12. MAX8900A EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/10 | Initial release | - |
 
 <!-- image -->
 

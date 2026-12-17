@@ -41,20 +41,20 @@ The HMC694LP4(E) is a GaAs MMIC PHEMT analog variable gain amplifier which opera
 
 ## Electrical Specifications, T A = +25°C, Vdd1, 2, 3= 5V, Vctrl= -2V, Idd= 170 mA*
 
-| Parameter                                | Min.   | Typ.   | Max.   | Min.    | Typ.    | Max.    | Units   |
-|------------------------------------------|--------|--------|--------|---------|---------|---------|---------|
-| Frequency Range                          | 6 - 10 | 6 - 10 | 6 - 10 | 10 - 17 | 10 - 17 | 10 - 17 | GHz     |
-| Gain                                     | 19     | 22     |        | 14      | 18      |         | dB      |
-| Gain Flatness                            |        | ±1     |        |         | ±1.5    |         | dB      |
-| Gain Variation Over Temperature          |        | 0.015  |        |         | 0.015   |         | dB/ °C  |
-| Gain Control Range                       |        | 23     |        |         | 20      |         | dB      |
-| Noise Figure                             |        | 6      | 7 .5   |         | 6       | 6.5     | dB      |
-| Input Return Loss                        |        | 15     |        |         | 8       |         | dB      |
-| Output Return Loss                       |        | 10     |        |         | 8       |         | dB      |
-| Output Power for 1 dB Compression (P1dB) | 19     | 21     |        | 21      | 22      |         | dBm     |
-| Saturated Output Power (Psat)            |        | 22     |        |         | 23      |         | dBm     |
-| Output Third Order Intercept (IP3)       |        | 30     |        |         | 30      |         | dBm     |
-| Total Supply Current (Idd)               |        | 170    |        |         | 170     |         | mA      |
+| Parameter | Min. | Typ. | Max. | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - | - | - |
+| Frequency Range | 6 - 10 | 6 - 10 | 6 - 10 | 10 - 17 | 10 - 17 | 10 - 17 | GHz |
+| Gain | 19 | 22 |  | 14 | 18 |  | dB |
+| Gain Flatness |  | ±1 |  |  | ±1.5 |  | dB |
+| Gain Variation Over Temperature |  | 0.015 |  |  | 0.015 |  | dB/ °C |
+| Gain Control Range |  | 23 |  |  | 20 |  | dB |
+| Noise Figure |  | 6 | 7 .5 |  | 6 | 6.5 | dB |
+| Input Return Loss |  | 15 |  |  | 8 |  | dB |
+| Output Return Loss |  | 10 |  |  | 8 |  | dB |
+| Output Power for 1 dB Compression (P1dB) | 19 | 21 |  | 21 | 22 |  | dBm |
+| Saturated Output Power (Psat) |  | 22 |  |  | 23 |  | dBm |
+| Output Third Order Intercept (IP3) |  | 30 |  |  | 30 |  | dBm |
+| Total Supply Current (Idd) |  | 170 |  |  | 170 |  | mA |
 
 v03.0623
 
@@ -158,16 +158,16 @@ v03.0623
 
 ## Absolute Maximum Ratings
 
-| Drain Bias Voltage (Vdd1, 2, 3)                                  | +5.5V          |
-|------------------------------------------------------------------|----------------|
-| Gate Bias Voltage (Vgg1, 2)                                      | -3 to 0V       |
-| Gain Control Voltage (Vctrl)                                     | -3 to 0V       |
-| RF Power Input                                                   | +5 dBm         |
-| Channel Temperature                                              | 175 °C         |
-| Continuous Pdiss (T = 85 °C) (derate 10.2 mW/°C above 85 °C) [1] | 0.92W          |
-| Thermal Resistance (Channel to ground paddle)                    | 97.6 °C/W      |
-| Storage Temperature                                              | -65 to +150 °C |
-| Operating Temperature                                            | -40 to +85 °C  |
+| Drain Bias Voltage (Vdd1, 2, 3) | +5.5V |
+| - | - |
+| Gate Bias Voltage (Vgg1, 2) | -3 to 0V |
+| Gain Control Voltage (Vctrl) | -3 to 0V |
+| RF Power Input | +5 dBm |
+| Channel Temperature | 175 °C |
+| Continuous Pdiss (T = 85 °C) (derate 10.2 mW/°C above 85 °C) [1] | 0.92W |
+| Thermal Resistance (Channel to ground paddle) | 97.6 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -40 to +85 °C |
 
 ## Outline Drawing
 
@@ -175,10 +175,10 @@ v03.0623
 
 ## Package Information
 
-| Part Number   | Package Body Material                              | Lead Finish   | MSL Rating   | Package Marking [3]   |
-|---------------|----------------------------------------------------|---------------|--------------|-----------------------|
-| HMC694LP4     | Low Stress Injection Molded Plastic                | Sn/Pb Solder  | MSL1 [1]     | H694 XXXX             |
-| HMC694LP4E    | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2]     | H694 XXXX             |
+| Part Number | Package Body Material | Lead Finish | MSL Rating | Package Marking [3] |
+| - | - | - | - | - |
+| HMC694LP4 | Low Stress Injection Molded Plastic | Sn/Pb Solder | MSL1 [1] | H694 XXXX |
+| HMC694LP4E | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2] | H694 XXXX |
 
 - [1] Max peak reflow temperature of 235 °C
 - [2] Max peak reflow temperature of 260 °C
@@ -188,11 +188,11 @@ v03.0623
 
 ## Bias Voltage
 
-| Vdd1,2,3 (V)   | Idd Total (mA)   |
-|----------------|------------------|
-| +5.0           | 170              |
-| Vgg1,2 (V)     | Igg Total (mA)   |
-| 0V to -2V      | <3 µA            |
+| Vdd1,2,3 (V) | Idd Total (mA) |
+| - | - |
+| +5.0 | 170 |
+| Vgg1,2 (V) | Igg Total (mA) |
+| 0V to -2V | <3 µA |
 
 <!-- image -->
 
@@ -202,15 +202,15 @@ v03.0623
 
 ## Pin Descriptions
 
-| Pad Number                                 | Function   | Description                                                                                                                           | Interface Schematic   |
-|--------------------------------------------|------------|---------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1, 2, 6, 8, 10, 11, 13, 17, 18, 20, 21, 23 | N/C        | No Connection                                                                                                                         |                       |
-| 3, 5, 14, 16                               | GND        | Die bottom must be connected to RF/DC ground.                                                                                         |                       |
-| 4                                          | RFIN       | This pad is AC coupled and matched to 50 Ohm.                                                                                         |                       |
-| 7, 12                                      | Vgg1, 2    | Gate control for amplifier. Adjust voltage to achieve typical Idd. Please follow 'MMIC Amplifier Biasing Procedure' application note. |                       |
-| 9                                          | Vctrl      | Gain control Voltage for the amplifier. See assembly diagram for required external components.                                        |                       |
-| 15                                         | RFOUT      | This pad is AC coupled and matched to 50 Ohm.                                                                                         |                       |
-| 19, 22, 24                                 | Vdd1, 2, 3 | Drain Bias Voltage for the amplifier. See assembly diagram for required external components                                           |                       |
+| Pad Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1, 2, 6, 8, 10, 11, 13, 17, 18, 20, 21, 23 | N/C | No Connection |  |
+| 3, 5, 14, 16 | GND | Die bottom must be connected to RF/DC ground. |  |
+| 4 | RFIN | This pad is AC coupled and matched to 50 Ohm. |  |
+| 7, 12 | Vgg1, 2 | Gate control for amplifier. Adjust voltage to achieve typical Idd. Please follow 'MMIC Amplifier Biasing Procedure' application note. |  |
+| 9 | Vctrl | Gain control Voltage for the amplifier. See assembly diagram for required external components. |  |
+| 15 | RFOUT | This pad is AC coupled and matched to 50 Ohm. |  |
+| 19, 22, 24 | Vdd1, 2, 3 | Drain Bias Voltage for the amplifier. See assembly diagram for required external components |  |
 
 v03.0623
 
@@ -240,15 +240,15 @@ v03.0623
 
 ## List of Materials for Evaluation PCB 122174  [1]
 
-| Item      | Description                          |
-|-----------|--------------------------------------|
-| J1, J2    | PCB Mount SMA RF Connectors          |
-| J3 - J9   | DC Pin                               |
-| C1 - C6   | 100 pF Capacitor, 0402 Pkg.          |
-| C7 - C12  | 1000 pF Capacitor, 0603 Pkg.         |
-| C13 - C18 | 2.2 µF Capacitor, CASE A             |
-| U1        | HMC694LP4(E) Variable Gain Amplifier |
-| PCB [2]   | 122172 Evaluation PCB                |
+| Item | Description |
+| - | - |
+| J1, J2 | PCB Mount SMA RF Connectors |
+| J3 - J9 | DC Pin |
+| C1 - C6 | 100 pF Capacitor, 0402 Pkg. |
+| C7 - C12 | 1000 pF Capacitor, 0603 Pkg. |
+| C13 - C18 | 2.2 µF Capacitor, CASE A |
+| U1 | HMC694LP4(E) Variable Gain Amplifier |
+| PCB [2] | 122172 Evaluation PCB |
 
 - [1] Reference this number when ordering complete evaluation PCB
 

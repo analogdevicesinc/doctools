@@ -37,15 +37,15 @@ Evaluates: MAX5857
 
 ## MAX5857 EV Kit Files
 
-| FILE                                                                                                                                  | DESCRIPTION                                                                                            |
-|---------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| MAX5857EVKITSoftwareController.exe                                                                                                    | Application program                                                                                    |
-| AppFiles Directory                                                                                                                    | Directory application support files including the USB_MS_Bulk_Transfer driver                          |
-| DeviceScripts Directory                                                                                                               | Directory with sample MAX5857 configuration scripts and PERL scripts for generating additional scripts |
-| PatternFiles Directory                                                                                                                | Directory with sample pattern files                                                                    |
-| VC707Files Directory                                                                                                                  | Directory with FPGAprogramming file and supporting documentation                                       |
-| Screenshots Directory                                                                                                                 | Directory with example spectrum analyzer screen captures                                               |
-| Miscellaneous DLLs to include FTD2XX_NET. dll, ftd2xx.dll, LibUsbDotNet.dll, libMPSSE.dll, StatusIndicatorTest.dll and MaximStyle.dll | Supporting DLL files for software operation                                                            |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX5857EVKITSoftwareController.exe | Application program |
+| AppFiles Directory | Directory application support files including the USB_MS_Bulk_Transfer driver |
+| DeviceScripts Directory | Directory with sample MAX5857 configuration scripts and PERL scripts for generating additional scripts |
+| PatternFiles Directory | Directory with sample pattern files |
+| VC707Files Directory | Directory with FPGAprogramming file and supporting documentation |
+| Screenshots Directory | Directory with example spectrum analyzer screen captures |
+| Miscellaneous DLLs to include FTD2XX_NET. dll, ftd2xx.dll, LibUsbDotNet.dll, libMPSSE.dll, StatusIndicatorTest.dll and MaximStyle.dll | Supporting DLL files for software operation |
 
 Maxim  recommends  using  the  default  installation  path ( c:\MaximIntegrated\MAX5857EVKIT ). If  an  alternate path is desired, it must NOT contain any spaces or the Xilinx LabTools will not be accessed properly.  This step should take approximately 2 minutes. The EV kit is fully assembled and tested. Follow the steps below to verify board operation:
 
@@ -114,17 +114,17 @@ Maxim  recommends  using  the  default  installation  path (c:\MaximIntegrated\M
 
 <!-- image -->
 
-| JUMPERS   | POSITION      | EV KIT FUNCTION                             |
-|-----------|---------------|---------------------------------------------|
-| JU1       | Installed*    | Normal Operation                            |
-| JU4       | Installed*    | Power for U4 - MAX6161 - external reference |
-| JU4       | Not Installed | MAX6161 NOT powered                         |
-| JU5       | Installed*    | MAX5857 external reference connected        |
-| JU5       | Not Installed | MAX5857 using internal reference            |
-| J4        | 1-2*          | SPI control connected through FPGA          |
-| J4        | 2-3           | SPI control connected to on-board USB       |
-| J10       | 1-2*, 4-5*    | SCL, SDAconnected through FPGA              |
-| J10       | 2-3, 5-6      | SCL, SDAconnected to on-board USB           |
+| JUMPERS | POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Installed* | Normal Operation |
+| JU4 | Installed* | Power for U4 - MAX6161 - external reference |
+| JU4 | Not Installed | MAX6161 NOT powered |
+| JU5 | Installed* | MAX5857 external reference connected |
+| JU5 | Not Installed | MAX5857 using internal reference |
+| J4 | 1-2* | SPI control connected through FPGA |
+| J4 | 2-3 | SPI control connected to on-board USB |
+| J10 | 1-2*, 4-5* | SCL, SDAconnected through FPGA |
+| J10 | 2-3, 5-6 | SCL, SDAconnected to on-board USB |
 
 *Default position
 
@@ -336,13 +336,13 @@ Figure 13. MAX5857 EV Kit LEDs
 
 ## Table 2. MAX5857 EV Kit LED Descriptions
 
-| LED   | COLOR   | DESCRIPTION                                                       |
-|-------|---------|-------------------------------------------------------------------|
-| D1    | Red     | Normally Off; Temperature alert based on threshold setting in GUI |
-| D5    | Green   | Normally On; Auxiliary 1.8V Power Indicator (U9 POK)              |
-| D2    | Green   | Normally On; DUT 1.0V Power Indicator (U12 POK)                   |
-| D3    | Green   | Normally On; DUT 1.8V Power Indicator (U2 POK)                    |
-| D4    | Green   | Normally On; Main MAX5857 EV Kit 3.3V Power Indicator             |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D1 | Red | Normally Off; Temperature alert based on threshold setting in GUI |
+| D5 | Green | Normally On; Auxiliary 1.8V Power Indicator (U9 POK) |
+| D2 | Green | Normally On; DUT 1.0V Power Indicator (U12 POK) |
+| D3 | Green | Normally On; DUT 1.8V Power Indicator (U2 POK) |
+| D4 | Green | Normally On; Main MAX5857 EV Kit 3.3V Power Indicator |
 
 │
 
@@ -386,16 +386,16 @@ Figure 14. VC707 LEDs  14a - before FPGA is programmed; 14b - after FPGA is prog
 
 ## Table 3. VC707 LED Descriptions
 
-|   LED | COLOR   | STANDARD OPERATION   | DESCRIPTION                 |
-|-------|---------|----------------------|-----------------------------|
-|     0 | Green   | On                   | FPGAJESD PLL Locked         |
-|     1 | Green   | On                   | DAC RX SYNCN Done           |
-|     2 | Green   | On                   | FPGAMMCM Locked             |
-|     3 | Green   | On                   | FPGAResetN                  |
-|     4 | Green   | On                   | DAC Temp AlertB, active-low |
-|     5 | Green   | On                   | DAC IntrB, active-low       |
-|     6 | Green   | Off                  | DAC Mute                    |
-|     7 | Green   | On                   | DAC ResetB, active-low      |
+| LED | COLOR | STANDARD OPERATION | DESCRIPTION |
+| - | - | - | - |
+| 0 | Green | On | FPGAJESD PLL Locked |
+| 1 | Green | On | DAC RX SYNCN Done |
+| 2 | Green | On | FPGAMMCM Locked |
+| 3 | Green | On | FPGAResetN |
+| 4 | Green | On | DAC Temp AlertB, active-low |
+| 5 | Green | On | DAC IntrB, active-low |
+| 6 | Green | Off | DAC Mute |
+| 7 | Green | On | DAC ResetB, active-low |
 
 │
 
@@ -602,44 +602,44 @@ Figure 21. MAX5857 EV Kit GUI - Register Access
 
 ## Ordering Information
 
-| PART          | TYPE                       |
-|---------------|----------------------------|
-| MAX5857EVKIT# | EV Kit                     |
-| EK-V7-V707-G  | Xilinx Virtex 7 FPGABoard* |
+| PART | TYPE |
+| - | - |
+| MAX5857EVKIT# | EV Kit |
+| EK-V7-V707-G | Xilinx Virtex 7 FPGABoard* |
 
 ## MAX5857 EV Kit Component List
 
-| PART                                                                                                                                 |   QTY | DESCRIPTION                                                                                                    |
-|--------------------------------------------------------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------------------------------------------|
-| GND, +3.3V                                                                                                                           |     2 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN                                                        |
-| C1                                                                                                                                   |     1 | CAPACITOR; SMT (CASE_D); ALUMINUM-ELECTROLYTIC; 150UF; 10V; TOL = 20%; MODEL = FK SERIES                       |
-| C3, C4, C15, C23, C29, C30, C38, C53, C62, C70, C173, C180                                                                           |    12 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL = 10%; TG = -55°C TO +85°C; TC=X5R;                        |
-| C5, C6, C18, C20-C22, C42, C57, C59, C60, C63, C65, C95, C97, C179                                                                   |    15 | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G                      |
-| C8, C13, C16, C17, C19, C26-C28, C35, C36, C39, C45, C46, C51, C54-C56, C58, C61, C64, C68, C69, C71, C82, C83, C94, C96, C174, C181 |    29 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 10V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| GND, +3.3V | 2 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN |
+| C1 | 1 | CAPACITOR; SMT (CASE_D); ALUMINUM-ELECTROLYTIC; 150UF; 10V; TOL = 20%; MODEL = FK SERIES |
+| C3, C4, C15, C23, C29, C30, C38, C53, C62, C70, C173, C180 | 12 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL = 10%; TG = -55°C TO +85°C; TC=X5R; |
+| C5, C6, C18, C20-C22, C42, C57, C59, C60, C63, C65, C95, C97, C179 | 15 | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G |
+| C8, C13, C16, C17, C19, C26-C28, C35, C36, C39, C45, C46, C51, C54-C56, C58, C61, C64, C68, C69, C71, C82, C83, C94, C96, C174, C181 | 29 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 10V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R |
 
 Evaluates: MAX5857
 
 ## Component Suppliers
 
-| SUPPLIER                               | WEBSITE                     |
-|----------------------------------------|-----------------------------|
-| Fairchild Semiconductor                | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | www.hongkongcrystal.com     |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Fairchild Semiconductor | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | www.murata-northamerica.com |
-| Panasonic Corp.                        | www.panasonic.com           |
-| Taiyo Yuden                            | www.t-yuden.com             |
-| TDK Corp.                              | www.component.tdk.com       |
+| Panasonic Corp. | www.panasonic.com |
+| Taiyo Yuden | www.t-yuden.com |
+| TDK Corp. | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5857 when contacting these component suppliers.
 
-| PART                                                                  |   QTY | DESCRIPTION                                                                                                     |
-|-----------------------------------------------------------------------|-------|-----------------------------------------------------------------------------------------------------------------|
-| C9, C11, C14, C24, C37, C49, C50, C67, C76-C78, C84, C116, C117, C172 |    15 | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 6.3V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R                       |
-| C10, C31, C47, C48                                                    |     4 | CAPACITOR; SMT (6032); TANTALUM CHIP; 47UF; 16V; TOL = 20%; MODEL = TPS SERIES                                  |
-| C34, C40, C41, C43, C44, C86, C88, C90, C92, C1002-C1010              |    18 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R; |
-| C52                                                                   |     1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL = 10%; TG = -55°C TO +125 °C; TC = X7R                    |
-| C1000, C1001                                                          |     2 | CAPACITOR; SMT (3528); TANTALUM CHIP; 4.7UF; 16V; TOL = 20%                                                     |
-| C1011, C1012                                                          |     2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 8PF; 50V; TOL = ±0.25PF; MODEL = C0G; TG = -55°C TO +125°C; TC             |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C9, C11, C14, C24, C37, C49, C50, C67, C76-C78, C84, C116, C117, C172 | 15 | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 6.3V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R |
+| C10, C31, C47, C48 | 4 | CAPACITOR; SMT (6032); TANTALUM CHIP; 47UF; 16V; TOL = 20%; MODEL = TPS SERIES |
+| C34, C40, C41, C43, C44, C86, C88, C90, C92, C1002-C1010 | 18 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R; |
+| C52 | 1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL = 10%; TG = -55°C TO +125 °C; TC = X7R |
+| C1000, C1001 | 2 | CAPACITOR; SMT (3528); TANTALUM CHIP; 4.7UF; 16V; TOL = 20% |
+| C1011, C1012 | 2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 8PF; 50V; TOL = ±0.25PF; MODEL = C0G; TG = -55°C TO +125°C; TC |
 
 │
 
@@ -647,41 +647,41 @@ Note: Indicate that you are using the MAX5857 when contacting these component su
 
 ## MAX5857 EV Kit Component List (continued)
 
-| PART                                                    |   QTY | DESCRIPTION                                                                                                              |
-|---------------------------------------------------------|-------|--------------------------------------------------------------------------------------------------------------------------|
-| C1013                                                   |     1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 3.3UF; 6.3V; TOL = 20%; MODEL = C SERIES; TG = -55°C TO +85°C; TC = X5R             |
-| C2, C7, C32, C33, C93, C99                              |     0 | CAPACITOR; SMT (0402); OPEN                                                                                              |
-| D1                                                      |     1 | DIODE; LED; STANDARD; RED; SMT (0603); PIV = 2V; IF = 0.02A                                                              |
-| D2-D5                                                   |     4 | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF = 2.1V; IF = 0.03A; -55°C TO +85°C                                         |
-| GND3, GND10, REF-GND                                    |     3 | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| V1A, V1D, V2A, V2D, GND6-GND9, VIN1, VIN2, GND11, GND12 |    12 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                 |
-| J4                                                      |     1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                |
-| J5                                                      |     1 | CONNECTOR; MALE; SMT; HIGH SPEED/HIGH DENSITY OPEN PIN FIELD TERMINALARRAY; STRAIGHT; 400PINS                            |
-| J10                                                     |     1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS                                                                |
-| JU4, JU5                                                |     2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                |
-| J2, J6-J8                                               |     0 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHTANGLE; 2PINS; FOR NELCO 4000-13SI BOARD MATERIAL                              |
-| J9                                                      |     0 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                                |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1013 | 1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 3.3UF; 6.3V; TOL = 20%; MODEL = C SERIES; TG = -55°C TO +85°C; TC = X5R |
+| C2, C7, C32, C33, C93, C99 | 0 | CAPACITOR; SMT (0402); OPEN |
+| D1 | 1 | DIODE; LED; STANDARD; RED; SMT (0603); PIV = 2V; IF = 0.02A |
+| D2-D5 | 4 | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF = 2.1V; IF = 0.03A; -55°C TO +85°C |
+| GND3, GND10, REF-GND | 3 | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| V1A, V1D, V2A, V2D, GND6-GND9, VIN1, VIN2, GND11, GND12 | 12 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| J4 | 1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| J5 | 1 | CONNECTOR; MALE; SMT; HIGH SPEED/HIGH DENSITY OPEN PIN FIELD TERMINALARRAY; STRAIGHT; 400PINS |
+| J10 | 1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS |
+| JU4, JU5 | 2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| J2, J6-J8 | 0 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHTANGLE; 2PINS; FOR NELCO 4000-13SI BOARD MATERIAL |
+| J9 | 0 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
 
-| PART                                                  |   QTY | DESCRIPTION                                                                    |
-|-------------------------------------------------------|-------|--------------------------------------------------------------------------------|
-| JU1                                                   |     0 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                      |
-| L1, L2, L10-L13                                       |     6 | INDUCTOR; SMT (1812); FERRITE- BEAD; 120; TOL = ±25%; 3A                       |
-| L8, L9                                                |     2 | INDUCTOR; SMT (1008); CERAMIC CHIP; 2.2UH; TOL = ±5%; 0.28A; -40 °C TO +125 °C |
-| L1000, L1001                                          |     2 | INDUCTOR; SMT (0603); FERRITE- BEAD; 28; TOL = ±25%; 4A                        |
-| N1-N4                                                 |     4 | TRAN; ; NCH; SOT-23; PD-(0.33W); IC-(0.5A); VCEO-(60V);                        |
-| R1, R19, R25, R26, R28, R43                           |     6 | RESISTOR; 0603; 499Ω; 1%; 100PPM; 0.10W; THICK FILM                            |
-| R2, R3, R18, R21, R34-R36, R38, R41, R44, R1003-R1005 |    13 | RESISTOR; 0603; 10KΩ; 5%; 200PPM; 0.10W; THICK FILM                            |
-| R6                                                    |     1 | RESISTOR; 0603; 4.22K; 1%; 100PPM; 0.10W; THICK FILM                           |
-| R7, R9, R15                                           |     3 | RESISTOR; 0603; 4.02K; 1%; 100PPM; 0.10W; THICK FILM                           |
-| R8, R14                                               |     2 | RESISTOR; 0603; 10.5KΩ; 1%; 100PPM; 0.063W; THICK FILM                         |
-| R13                                                   |     1 | RESISTOR; 0603; 25.5KΩ; 1%; 100PPM; 0.10W; THICK FILM                          |
-| R17, R33, R46, R56, R63                               |     5 | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM                              |
-| R20                                                   |     1 | RESISTOR; 0603; 976Ω; 1%; 100PPM; 0.10W; THICK FILM                            |
-| R22, R23                                              |     2 | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM                            |
-| R24                                                   |     1 | RESISTOR; 0603; 47Ω; 5%; 200PPM; 0.10W; THICK FILM                             |
-| R27, R29                                              |     2 | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM                            |
-| R1001                                                 |     1 | RESISTOR; 0603; 1KΩ; 5%; 200PPM; 0.10W; THICK FILM                             |
-| R1002                                                 |     1 | RESISTOR, 0603, 12KΩ, 1%, 100PPM, 0.10W, THICK FILM                            |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 0 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| L1, L2, L10-L13 | 6 | INDUCTOR; SMT (1812); FERRITE- BEAD; 120; TOL = ±25%; 3A |
+| L8, L9 | 2 | INDUCTOR; SMT (1008); CERAMIC CHIP; 2.2UH; TOL = ±5%; 0.28A; -40 °C TO +125 °C |
+| L1000, L1001 | 2 | INDUCTOR; SMT (0603); FERRITE- BEAD; 28; TOL = ±25%; 4A |
+| N1-N4 | 4 | TRAN; ; NCH; SOT-23; PD-(0.33W); IC-(0.5A); VCEO-(60V); |
+| R1, R19, R25, R26, R28, R43 | 6 | RESISTOR; 0603; 499Ω; 1%; 100PPM; 0.10W; THICK FILM |
+| R2, R3, R18, R21, R34-R36, R38, R41, R44, R1003-R1005 | 13 | RESISTOR; 0603; 10KΩ; 5%; 200PPM; 0.10W; THICK FILM |
+| R6 | 1 | RESISTOR; 0603; 4.22K; 1%; 100PPM; 0.10W; THICK FILM |
+| R7, R9, R15 | 3 | RESISTOR; 0603; 4.02K; 1%; 100PPM; 0.10W; THICK FILM |
+| R8, R14 | 2 | RESISTOR; 0603; 10.5KΩ; 1%; 100PPM; 0.063W; THICK FILM |
+| R13 | 1 | RESISTOR; 0603; 25.5KΩ; 1%; 100PPM; 0.10W; THICK FILM |
+| R17, R33, R46, R56, R63 | 5 | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM |
+| R20 | 1 | RESISTOR; 0603; 976Ω; 1%; 100PPM; 0.10W; THICK FILM |
+| R22, R23 | 2 | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM |
+| R24 | 1 | RESISTOR; 0603; 47Ω; 5%; 200PPM; 0.10W; THICK FILM |
+| R27, R29 | 2 | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM |
+| R1001 | 1 | RESISTOR; 0603; 1KΩ; 5%; 200PPM; 0.10W; THICK FILM |
+| R1002 | 1 | RESISTOR, 0603, 12KΩ, 1%, 100PPM, 0.10W, THICK FILM |
 
 │
 
@@ -693,39 +693,39 @@ Evaluates: MAX5857
 
 ## MAX5857 EV Kit Component List (continued)
 
-| PART                     |   QTY | DESCRIPTION                                                                                                                 |
-|--------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------|
-| R1006                    |     1 | RESISTOR; 0603; 2.2KΩ; 5%; 200PPM; 0.10W; THICK FILM                                                                        |
-| R16, R45                 |     0 | RESISTOR; 0603; OPEN                                                                                                        |
-| R42, R59, R61, R62       |     0 | RESISTOR; 0402; OPEN                                                                                                        |
-| R1000                    |     0 | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM                                                                           |
-| REFIO, USB3V3, TP_1V8AUX |     3 | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;      |
-| SU1-SU5                  |     5 | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
-| SW1, SW2                 |     2 | SWITCH; SPST; SMT; 24V; 0.05A; NORMALLY OPEN-SURFACE MOUNTTACTILE SWITCH; RCOIL = Ω                                         |
-| U1                       |     1 | EV Kit PART- IC; BGA10X10; 144 PINS; PKG. DWG. NO.: 21-0732                                                                 |
-| U2, U9                   |     2 | IC; VREG; 0.2V DROPOUT LDO REGULATOR; TSSOP14-EP                                                                            |
-| U3, U6, U14, U16         |     4 | IC; TXRX; 4-BIT DUAL-SUPPLY BUS TRANSCEIVER WITH CONFIGURABLE VOLTAGE TRANSLATIONAND 3-STATE OUTPUT; TSSOP16                |
-| U4                       |     1 | IC; VREF; LOW-COST; MICROPOWER; PRECISION; 3-TERMINA; 1.2V VOLTAGE- REFERENCE; SOT23-3                                      |
-| U5                       |     1 | IC; SNSR;ACCURATE TEMPERATURE SENSOR WITH SMBUS SERIAL INTERFACE; QSOP16                                                    |
-| U7                       |     1 | IC; VSUP; LOW-POWER TRIPLE-VOLTAGE uP SUPERVISORY CIRCUIT; SC70-5                                                           |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R1006 | 1 | RESISTOR; 0603; 2.2KΩ; 5%; 200PPM; 0.10W; THICK FILM |
+| R16, R45 | 0 | RESISTOR; 0603; OPEN |
+| R42, R59, R61, R62 | 0 | RESISTOR; 0402; OPEN |
+| R1000 | 0 | RESISTOR; 0603; 0Ω; 5%; JUMPER; 0.10W; THICK FILM |
+| REFIO, USB3V3, TP_1V8AUX | 3 | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| SU1-SU5 | 5 | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| SW1, SW2 | 2 | SWITCH; SPST; SMT; 24V; 0.05A; NORMALLY OPEN-SURFACE MOUNTTACTILE SWITCH; RCOIL = Ω |
+| U1 | 1 | EV Kit PART- IC; BGA10X10; 144 PINS; PKG. DWG. NO.: 21-0732 |
+| U2, U9 | 2 | IC; VREG; 0.2V DROPOUT LDO REGULATOR; TSSOP14-EP |
+| U3, U6, U14, U16 | 4 | IC; TXRX; 4-BIT DUAL-SUPPLY BUS TRANSCEIVER WITH CONFIGURABLE VOLTAGE TRANSLATIONAND 3-STATE OUTPUT; TSSOP16 |
+| U4 | 1 | IC; VREF; LOW-COST; MICROPOWER; PRECISION; 3-TERMINA; 1.2V VOLTAGE- REFERENCE; SOT23-3 |
+| U5 | 1 | IC; SNSR;ACCURATE TEMPERATURE SENSOR WITH SMBUS SERIAL INTERFACE; QSOP16 |
+| U7 | 1 | IC; VSUP; LOW-POWER TRIPLE-VOLTAGE uP SUPERVISORY CIRCUIT; SC70-5 |
 
-| PART     |   QTY | DESCRIPTION                                                                                  |
-|----------|-------|----------------------------------------------------------------------------------------------|
-| U10      |     1 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40°C TO +85°C |
-| U12      |     1 | IC; VREG; ULTRA-LOW-INPUT- VOLTAGE LDO REGULATOR; TQFN16-EP                                  |
-| U17, U18 |     2 | IC; ASW; HIGH-BANDWIDTH; QUAD DPDT SWITCH; TQFN36-EP                                         |
-| U1000    |     1 | IC; USB; QUAD HIGH SPEED USB TO MULTIPURPOSE UART/ MPSSE IC; LQFP64 12X12                    |
-| U1001    |     1 | IC; EEPROM; 2K; 16-BIT MICROWIRE COMPATIBLE SERIAL EEPROM; NSOIC8 150MIL                     |
-| USB      |     1 | CONNECTOR; FEMALE; SMT; USB MINI B-TYPE SMT CONNECTOR WITH DOWELPINS; RIGHTANGLE; 9PINS      |
-| Y1000    |     1 | CRYSTAL; SMT NO DATA; 18PF; 12MHZ; ±30PPM; ±50PPM                                            |
-| W1, W2   |     2 | CONNECTOR; MALE; USB; USB 2.0 MINI CABLE; STRAIGHT; 5PINS                                    |
-| X20, X28 |     2 | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 1IN; NYLON                                           |
-| X22, X23 |     2 | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/4IN; 18-8 STAINLESS STEEL                              |
-| X24, X25 |     2 | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL                              |
-| X26, X27 |     2 | NUT; HEX; 4-40; #4; STAINLESS STEEL                                                          |
-| PCB      |     1 | PCB: MAX5857                                                                                 |
-| MODULE1  |     1 | MAXXFMROUT_OPT1#; RFDAC_ XFMROUT_OPT1_EVKIT_A                                                |
-| MODULE2  |     1 | XFMR_CLK_MODULE                                                                              |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| U10 | 1 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40°C TO +85°C |
+| U12 | 1 | IC; VREG; ULTRA-LOW-INPUT- VOLTAGE LDO REGULATOR; TQFN16-EP |
+| U17, U18 | 2 | IC; ASW; HIGH-BANDWIDTH; QUAD DPDT SWITCH; TQFN36-EP |
+| U1000 | 1 | IC; USB; QUAD HIGH SPEED USB TO MULTIPURPOSE UART/ MPSSE IC; LQFP64 12X12 |
+| U1001 | 1 | IC; EEPROM; 2K; 16-BIT MICROWIRE COMPATIBLE SERIAL EEPROM; NSOIC8 150MIL |
+| USB | 1 | CONNECTOR; FEMALE; SMT; USB MINI B-TYPE SMT CONNECTOR WITH DOWELPINS; RIGHTANGLE; 9PINS |
+| Y1000 | 1 | CRYSTAL; SMT NO DATA; 18PF; 12MHZ; ±30PPM; ±50PPM |
+| W1, W2 | 2 | CONNECTOR; MALE; USB; USB 2.0 MINI CABLE; STRAIGHT; 5PINS |
+| X20, X28 | 2 | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 1IN; NYLON |
+| X22, X23 | 2 | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/4IN; 18-8 STAINLESS STEEL |
+| X24, X25 | 2 | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL |
+| X26, X27 | 2 | NUT; HEX; 4-40; #4; STAINLESS STEEL |
+| PCB | 1 | PCB: MAX5857 |
+| MODULE1 | 1 | MAXXFMROUT_OPT1#; RFDAC_ XFMROUT_OPT1_EVKIT_A |
+| MODULE2 | 1 | XFMR_CLK_MODULE |
 
 │
 
@@ -733,23 +733,23 @@ Evaluates: MAX5857
 
 ## DAC Output Module Component List
 
-| PART     |   QTY | DESCRIPTION                                                                                           |
-|----------|-------|-------------------------------------------------------------------------------------------------------|
-| C28, C31 |     2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R |
-| OUT      |     1 | CONNECTOR; FEMALE; SMT; SMAJACK PCB; RIGHTANGLE; 2PINS                                                |
-| T2       |     1 | TRANSFORMER; SMT; 4.5-3000 MHZ; RF TRANSFORMER                                                        |
-| PCB      |     1 | PCB: MAXRFDACXFMROUTOPT1                                                                              |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C28, C31 | 2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; MODEL = ; TG = -55°C TO +125°C; TC = X7R |
+| OUT | 1 | CONNECTOR; FEMALE; SMT; SMAJACK PCB; RIGHTANGLE; 2PINS |
+| T2 | 1 | TRANSFORMER; SMT; 4.5-3000 MHZ; RF TRANSFORMER |
+| PCB | 1 | PCB: MAXRFDACXFMROUTOPT1 |
 
 Evaluates: MAX5857
 
 ## DAC Output Module Component List
 
-| PART   |   QTY | DESCRIPTION                                             |
-|--------|-------|---------------------------------------------------------|
-| R1-R2  |     2 | 49.9Ω 1% resistor (0603)                                |
-| T1-T3  |     3 | TRANSFORMER; SMT; 4.5-3000 MHZ; RF TRANSFORMER          |
-| CLK    |     1 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHTANGLE; 2PINS |
-| PCB    |     1 | PCB: EPCB_RXCM                                          |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R1-R2 | 2 | 49.9Ω 1% resistor (0603) |
+| T1-T3 | 3 | TRANSFORMER; SMT; 4.5-3000 MHZ; RF TRANSFORMER |
+| CLK | 1 | CONNECTOR; FEMALE; SMT; SMA JACK PCB; RIGHTANGLE; 2PINS |
+| PCB | 1 | PCB: EPCB_RXCM |
 
 │
 
@@ -821,9 +821,9 @@ Evaluates: MAX5857
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -975,21 +975,21 @@ This document was written based on Revision 1.1.1 (FEB 2018) of the MAX5857 RF D
 
 ## List of VC707 Control Commands
 
-| COMMAND   | DESCRIPTION                                                          |
-|-----------|----------------------------------------------------------------------|
-| help      | Prints help. Use -a flag for all commands. Try 'help -a' now!        |
-| mem       | Memory operation                                                     |
-| usb       | USB operation                                                        |
-| reg       | Read / Write a register                                              |
-| capture   | Manage capture DMA channel                                           |
-| play      | Manage play DMA channel                                              |
-| ping      | Does nothing but ack                                                 |
-| baudrate  | Set baud rate                                                        |
-| spi       | SPI commands to the MAX5857                                          |
-| i2c       | I2C commands to the MAX6654 temperature sensor                       |
-| gpio      | GPIO commands which control or read pins on the MAX5857 EV Kit board |
-| init      | Initialization                                                       |
-| quit      | Quits this program                                                   |
+| COMMAND | DESCRIPTION |
+| - | - |
+| help | Prints help. Use -a flag for all commands. Try 'help -a' now! |
+| mem | Memory operation |
+| usb | USB operation |
+| reg | Read / Write a register |
+| capture | Manage capture DMA channel |
+| play | Manage play DMA channel |
+| ping | Does nothing but ack |
+| baudrate | Set baud rate |
+| spi | SPI commands to the MAX5857 |
+| i2c | I2C commands to the MAX6654 temperature sensor |
+| gpio | GPIO commands which control or read pins on the MAX5857 EV Kit board |
+| init | Initialization |
+| quit | Quits this program |
 
 ## Description and Syntax of VC707 Control Commands
 
@@ -997,14 +997,14 @@ This document was written based on Revision 1.1.1 (FEB 2018) of the MAX5857 RF D
 
 Online help is provided for all commands. Short and long version are available.
 
-| COMMAND   | SYNTAX                           | EXAMPLES           |
-|-----------|----------------------------------|--------------------|
-| help      | <command1>,…,<commandN>,<-flags> | help mem help -all |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| help | <command1>,…,<commandN>,<-flags> | help mem help -all |
 
-| ARGUMENTS/FLAGS   | DESCRIPTION                                                                  |
-|-------------------|------------------------------------------------------------------------------|
-| <command>         | Name of command, or command and subcommand to request help information about |
-| -all -a           | Print help for all the commands                                              |
+| ARGUMENTS/FLAGS | DESCRIPTION |
+| - | - |
+| <command> | Name of command, or command and subcommand to request help information about |
+| -all -a | Print help for all the commands |
 
 │
 
@@ -1020,18 +1020,18 @@ Flags allow different communication formats.  The default mode is to send data i
 
 Follow the -b flag on a write request with a CR and LF.  There will not be an ACK at this point. Then send the proper amount of binary data. Do not follow the binary data with a CR/LF. After the proper number of bytes has been received, an ACK will be sent.
 
-| COMMAND                                      | SYNTAX                                     | EXAMPLES   |
-|----------------------------------------------|--------------------------------------------|------------|
-| [adr] [num bytes] <-flags>                   | mem read 0x100 8 -c                        | mem read   |
-| [adr] [num bytes] <-flags> [word1] … [wordN] | mem write 0x100 8 -c 0x64636261 0x68676665 | mem write  |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| [adr] [num bytes] <-flags> | mem read 0x100 8 -c | mem read |
+| [adr] [num bytes] <-flags> [word1] … [wordN] | mem write 0x100 8 -c 0x64636261 0x68676665 | mem write |
 
-| ARGUMENTS/FLAGS   | DESCRIPTION                                                             |
-|-------------------|-------------------------------------------------------------------------|
-| [adr]             | Address to read from or write to, in any format that strtoul will parse |
-| [num bytes]       | Number of bytes to read or write in multiples of 4                      |
-| -binary -b        | Send data in binary mode                                                |
-| -chksum -c        | Send 16 bit IPv4 checksum at the end of the data                        |
-| [word]            | 32 bit values in any format that strtoul will parse                     |
+| ARGUMENTS/FLAGS | DESCRIPTION |
+| - | - |
+| [adr] | Address to read from or write to, in any format that strtoul will parse |
+| [num bytes] | Number of bytes to read or write in multiples of 4 |
+| -binary -b | Send data in binary mode |
+| -chksum -c | Send 16 bit IPv4 checksum at the end of the data |
+| [word] | 32 bit values in any format that strtoul will parse |
 
 ## USB Operations
 
@@ -1039,16 +1039,16 @@ The usb commands are for reading and writing the DDR memory used for test data. 
 
 After the proper number of bytes has been received or sent, an ACK will be returned.
 
-| COMMAND   | SYNTAX                              | EXAMPLES                                   |
-|-----------|-------------------------------------|--------------------------------------------|
-| usb read  | [adr] [num bytes]                   | usb read 0x100 8 -c                        |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| usb read | [adr] [num bytes] | usb read 0x100 8 -c |
 | usb write | [adr] [num bytes] [word1] … [wordN] | usb write 0x100 8 -c 0x64636261 0x68676665 |
 
-| ARGUMENTS/FLAGS   | DESCRIPTION                                                             |
-|-------------------|-------------------------------------------------------------------------|
-| [adr]             | Address to read from or write to, in any format that strtoul will parse |
-| [num bytes]       | Number of bytes to read or write in multiples of 4                      |
-| [word]            | 32 bit values in any format that strtoul will parse                     |
+| ARGUMENTS/FLAGS | DESCRIPTION |
+| - | - |
+| [adr] | Address to read from or write to, in any format that strtoul will parse |
+| [num bytes] | Number of bytes to read or write in multiples of 4 |
+| [word] | 32 bit values in any format that strtoul will parse |
 
 │
 
@@ -1062,20 +1062,20 @@ The reg commands are for reading and writing registers in the MAX5857.  Read and
 
 After the proper number of bytes has been received or sent, an ACK will be returned.
 
-| COMMAND                        | SYNTAX                     | EXAMPLES   |
-|--------------------------------|----------------------------|------------|
-| [adr]                          | reg read 0x800             | reg read   |
-| [adr] [word]                   | reg write 0x800 0xA002007F | reg write  |
-| <reg space>                    | reg list                   | reg list   |
-| <reg space> <reg name> [value] | reg set                    | reg set    |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| [adr] | reg read 0x800 | reg read |
+| [adr] [word] | reg write 0x800 0xA002007F | reg write |
+| <reg space> | reg list | reg list |
+| <reg space> <reg name> [value] | reg set | reg set |
 
-| ARGUMENTS/FLAGS   | DESCRIPTION                                                                                          |
-|-------------------|------------------------------------------------------------------------------------------------------|
-| [adr]             | Address to read from or write to, in any format that strtoul will parse                              |
-| [word]            | 32 bit values in any format that strtoul will parse                                                  |
-| <reg space>       | List the hierarchical register spaces, or the registers in a register space. <reg space> is optional |
-| <reg name>        | name of the control register field to set                                                            |
-| [value]           | value to write to the control register field                                                         |
+| ARGUMENTS/FLAGS | DESCRIPTION |
+| - | - |
+| [adr] | Address to read from or write to, in any format that strtoul will parse |
+| [word] | 32 bit values in any format that strtoul will parse |
+| <reg space> | List the hierarchical register spaces, or the registers in a register space. <reg space> is optional |
+| <reg name> | name of the control register field to set |
+| [value] | value to write to the control register field |
 
 Valid register names are shown in the GUI software under the Register Access Tab .
 
@@ -1085,17 +1085,17 @@ The capture commands are for configuring, starting, and stopping the capture DMA
 
 The start operation will begin the capture channel or start the RX DMA engine. The capture buffer command must be used first to define the buffer.  The stop operation will close the capture channel or stop the RX DMA engine.
 
-| COMMAND          | SYNTAX            | EXAMPLES                 |
-|------------------|-------------------|--------------------------|
-| capture buffer   | [adr] [num bytes] | capture buffer 0x400 512 |
-| capture dumpregs |                   | capture dumpregs         |
-| capture start    |                   | capture start            |
-| capture stop     |                   | capture stop             |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| capture buffer | [adr] [num bytes] | capture buffer 0x400 512 |
+| capture dumpregs |  | capture dumpregs |
+| capture start |  | capture start |
+| capture stop |  | capture stop |
 
-| ARGUMENTS/FLAGS   | DESCRIPTION                                                             |
-|-------------------|-------------------------------------------------------------------------|
-| [adr]             | Address to read from or write to, in any format that strtoul will parse |
-| [num bytes]       | Number of bytes to read or write in multiples of 512                    |
+| ARGUMENTS/FLAGS | DESCRIPTION |
+| - | - |
+| [adr] | Address to read from or write to, in any format that strtoul will parse |
+| [num bytes] | Number of bytes to read or write in multiples of 512 |
 
 │
 
@@ -1111,18 +1111,18 @@ The buffer operation allows the user to configure the base address or starting a
 
 The start operation will begin the play channel or start the TX DMA engine.  The play buffer command must be used first to define the buffer.  The stop operation will close the play channel or stop the TX DMA engine.
 
-| COMMAND       | SYNTAX            | EXAMPLES              |
-|---------------|-------------------|-----------------------|
-| play buffer   | [adr] [num bytes] | play buffer 0x400 512 |
-| play dumpregs |                   | play dumpregs         |
-| play start    |                   | play start            |
-| play stop     |                   | play stop             |
-| play reset    |                   | play reset            |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| play buffer | [adr] [num bytes] | play buffer 0x400 512 |
+| play dumpregs |  | play dumpregs |
+| play start |  | play start |
+| play stop |  | play stop |
+| play reset |  | play reset |
 
-| ARGUMENTS/FLAGS   | DESCRIPTION                                                             |
-|-------------------|-------------------------------------------------------------------------|
-| [adr]             | Address to read from or write to, in any format that strtoul will parse |
-| [num bytes]       | Number of bytes to read or write in multiples of 512                    |
+| ARGUMENTS/FLAGS | DESCRIPTION |
+| - | - |
+| [adr] | Address to read from or write to, in any format that strtoul will parse |
+| [num bytes] | Number of bytes to read or write in multiples of 512 |
 
 ## Ping Command
 
@@ -1138,19 +1138,19 @@ The spi commands are for reading and writing to the SPI bus which only interface
 
 After the proper number of bytes has been received or sent, an ACK will be returned.
 
-| COMMAND                  | SYNTAX                 | EXAMPLES                                    |
-|--------------------------|------------------------|---------------------------------------------|
-| spi read                 | [adr]                  | spi read 0x100                              |
-| spi read multiple bytes  | [adr] [N bytes]        | spi read multiple bytes 0x100 4             |
-| spi write                | [adr] [byte]           | spi write 0x100 0x24                        |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| spi read | [adr] | spi read 0x100 |
+| spi read multiple bytes | [adr] [N bytes] | spi read multiple bytes 0x100 4 |
+| spi write | [adr] [byte] | spi write 0x100 0x24 |
 | spi write multiple bytes | [adr] [N bytes] [word] | spi write multiple bytes 0x100 4 0x64636261 |
 
-| ARGUMENTS/FLAGS   | DESCRIPTION                                                             |
-|-------------------|-------------------------------------------------------------------------|
-| [adr]             | Address to read from or write to, in any format that strtoul will parse |
-| [N bytes]         | Number of bytes to read or write in multiples of 4                      |
-| [byte]            | 8 bit value in an format that strtoul will parse                        |
-| [word]            | 32 bit values in any format that strtoul will parse                     |
+| ARGUMENTS/FLAGS | DESCRIPTION |
+| - | - |
+| [adr] | Address to read from or write to, in any format that strtoul will parse |
+| [N bytes] | Number of bytes to read or write in multiples of 4 |
+| [byte] | 8 bit value in an format that strtoul will parse |
+| [word] | 32 bit values in any format that strtoul will parse |
 
 │
 
@@ -1164,34 +1164,34 @@ The i2c commands are for reading and writing to the I 2 C bus which only interfa
 
 After the proper number of bytes has been received or sent, an ACK will be returned.
 
-| COMMAND                  | SYNTAX                 | EXAMPLES                                 |
-|--------------------------|------------------------|------------------------------------------|
-| i2c read                 | [adr]                  | i2c read 0x08                            |
-| i2c read multiple bytes  | [adr] [N bytes]        | i2c read multiple bytes 0x08             |
-| i2c write                | [adr] [byte]           | i2c write 0x08 0x24                      |
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
+| i2c read | [adr] | i2c read 0x08 |
+| i2c read multiple bytes | [adr] [N bytes] | i2c read multiple bytes 0x08 |
+| i2c write | [adr] [byte] | i2c write 0x08 0x24 |
 | i2c write multiple bytes | [adr] [N bytes] [word] | i2c write multiple bytes 0x08 0x22320010 |
 
-| ARGUMENTS/FLAGS   | DESCRIPTION                                                             |
-|-------------------|-------------------------------------------------------------------------|
-| [adr]             | Address to read from or write to, in any format that strtoul will parse |
-| [N bytes]         | Number of bytes to read or write in multiples of 4                      |
-| [byte]            | 8 bit value in an format that strtoul will parse                        |
-| [word]            | 32 bit values in any format that strtoul will parse                     |
+| ARGUMENTS/FLAGS | DESCRIPTION |
+| - | - |
+| [adr] | Address to read from or write to, in any format that strtoul will parse |
+| [N bytes] | Number of bytes to read or write in multiples of 4 |
+| [byte] | 8 bit value in an format that strtoul will parse |
+| [word] | 32 bit values in any format that strtoul will parse |
 
 ## GPIO Operations
 
 The gpio commands are for controlling or reading the status of the general purpose I/O lines which are used to drive or are connected to pins on the MAX5857 EV Kit board.  The resetb operation is active-low signal, using the -y flag will reset the DAC, using the -n flag will disable reset.  The mute operation is an active-high signal, using the -y flag will mute the DAC, using the -n flag will unmute the DAC.  The intb line is connected to the active-low interrupt pin of the DAC, using the intb operation will read the status of the INTB pin.  The altb line is connected to the alarm (alert) pin of the MAX6654, using the altb operation will read the status of the ALARMB pin of the temperature sensor.
 
-| COMMAND     | SYNTAX       | EXAMPLES      |
-|-------------|--------------|---------------|
+| COMMAND | SYNTAX | EXAMPLES |
+| - | - | - |
 | gpio resetb | [-y&#124;-n] | gpio restb -y |
-| gpio mute   | [-y&#124;-n] | gpio mute -n  |
-| gpio intb   |              | gpio intb     |
-| gpio altb   |              | gpio altb     |
+| gpio mute | [-y&#124;-n] | gpio mute -n |
+| gpio intb |  | gpio intb |
+| gpio altb |  | gpio altb |
 
-| ARGUMENTS/FLAGS   | DESCRIPTION                                 |
-|-------------------|---------------------------------------------|
-| [-y&#124;-n]      | Set (-y) or clear (-n) the appropriate line |
+| ARGUMENTS/FLAGS | DESCRIPTION |
+| - | - |
+| [-y&#124;-n] | Set (-y) or clear (-n) the appropriate line |
 
 │
 
@@ -1209,18 +1209,18 @@ The quite command closes communication with the FPGA.
 
 ## List of JESD Commands
 
-| COMMAND      | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                   |
-|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| resync       | Resynchronize the JESD204 interface.                                                                                                                                                                                                                                                                                                                                                          | Resynchronize the JESD204 interface.                                                                                                                                                                                                                                                                                                                                                          |
-| scramble     | Turn JESD204B scrambling on or off for RX and TX                                                                                                                                                                                                                                                                                                                                              | Turn JESD204B scrambling on or off for RX and TX                                                                                                                                                                                                                                                                                                                                              |
-| loopback     | Set JESD204B internal loopback. Use -y to turn on loopback, and use -n to turn it off.                                                                                                                                                                                                                                                                                                        | Set JESD204B internal loopback. Use -y to turn on loopback, and use -n to turn it off.                                                                                                                                                                                                                                                                                                        |
-| jesdreset    | Reset JESD204B PLL and resynchronize all lanes.                                                                                                                                                                                                                                                                                                                                               | Reset JESD204B PLL and resynchronize all lanes.                                                                                                                                                                                                                                                                                                                                               |
-| configure    | Set the JESD204B configuration to 623, 545, 422, or 343. This command will set the mapper mode, number of lanes, number of octets per frame, and number of frames per multi-frame. The parameter <abc> is a three digit number corresponding to the mapper mode desired. Each digit represents the following: a -> Number of Lanes b -> Octets per Frame c -> Samples per Frame per Converter | Set the JESD204B configuration to 623, 545, 422, or 343. This command will set the mapper mode, number of lanes, number of octets per frame, and number of frames per multi-frame. The parameter <abc> is a three digit number corresponding to the mapper mode desired. Each digit represents the following: a -> Number of Lanes b -> Octets per Frame c -> Samples per Frame per Converter |
-| jesd204 rate | Sets the JESD204B lane rates. The parameters <f> and [d] are integers that represent the following: f -> Full Lane Rate (1 => 6.144Gbps, 2 => 7.3728Gbps, 3 => 9.8304Gbps) d-> Lane Rate Divider (Lane Rate will equal Full Lane Rate divided by 'd') The [d] parameter is optional and will default to 1 for full lane rate if omitted. Examples:                                            | Sets the JESD204B lane rates. The parameters <f> and [d] are integers that represent the following: f -> Full Lane Rate (1 => 6.144Gbps, 2 => 7.3728Gbps, 3 => 9.8304Gbps) d-> Lane Rate Divider (Lane Rate will equal Full Lane Rate divided by 'd') The [d] parameter is optional and will default to 1 for full lane rate if omitted. Examples:                                            |
-| jesd204 rate | JESD204 COMMAND                                                                                                                                                                                                                                                                                                                                                                               | LANE RATE SETTING ACHIEVED                                                                                                                                                                                                                                                                                                                                                                    |
-| jesd204 rate | jesd204 rate 1 2                                                                                                                                                                                                                                                                                                                                                                              | 6.144Gbps / 2 = 3.072Gbps                                                                                                                                                                                                                                                                                                                                                                     |
-| jesd204 rate | jesd204 rate 2 or jesd204 rate 2 1                                                                                                                                                                                                                                                                                                                                                            | 7.3728Gbps / 1 = 7.3728Gbps                                                                                                                                                                                                                                                                                                                                                                   |
-| jesd204 rate | jesd204 rate 3 4                                                                                                                                                                                                                                                                                                                                                                              | 9.8304Gbps / 4 = 2.4576Gbps                                                                                                                                                                                                                                                                                                                                                                   |
+| COMMAND | DESCRIPTION | DESCRIPTION |
+| - | - | - |
+| resync | Resynchronize the JESD204 interface. | Resynchronize the JESD204 interface. |
+| scramble | Turn JESD204B scrambling on or off for RX and TX | Turn JESD204B scrambling on or off for RX and TX |
+| loopback | Set JESD204B internal loopback. Use -y to turn on loopback, and use -n to turn it off. | Set JESD204B internal loopback. Use -y to turn on loopback, and use -n to turn it off. |
+| jesdreset | Reset JESD204B PLL and resynchronize all lanes. | Reset JESD204B PLL and resynchronize all lanes. |
+| configure | Set the JESD204B configuration to 623, 545, 422, or 343. This command will set the mapper mode, number of lanes, number of octets per frame, and number of frames per multi-frame. The parameter <abc> is a three digit number corresponding to the mapper mode desired. Each digit represents the following: a -> Number of Lanes b -> Octets per Frame c -> Samples per Frame per Converter | Set the JESD204B configuration to 623, 545, 422, or 343. This command will set the mapper mode, number of lanes, number of octets per frame, and number of frames per multi-frame. The parameter <abc> is a three digit number corresponding to the mapper mode desired. Each digit represents the following: a -> Number of Lanes b -> Octets per Frame c -> Samples per Frame per Converter |
+| jesd204 rate | Sets the JESD204B lane rates. The parameters <f> and [d] are integers that represent the following: f -> Full Lane Rate (1 => 6.144Gbps, 2 => 7.3728Gbps, 3 => 9.8304Gbps) d-> Lane Rate Divider (Lane Rate will equal Full Lane Rate divided by 'd') The [d] parameter is optional and will default to 1 for full lane rate if omitted. Examples: | Sets the JESD204B lane rates. The parameters <f> and [d] are integers that represent the following: f -> Full Lane Rate (1 => 6.144Gbps, 2 => 7.3728Gbps, 3 => 9.8304Gbps) d-> Lane Rate Divider (Lane Rate will equal Full Lane Rate divided by 'd') The [d] parameter is optional and will default to 1 for full lane rate if omitted. Examples: |
+| jesd204 rate | JESD204 COMMAND | LANE RATE SETTING ACHIEVED |
+| jesd204 rate | jesd204 rate 1 2 | 6.144Gbps / 2 = 3.072Gbps |
+| jesd204 rate | jesd204 rate 2 or jesd204 rate 2 1 | 7.3728Gbps / 1 = 7.3728Gbps |
+| jesd204 rate | jesd204 rate 3 4 | 9.8304Gbps / 4 = 2.4576Gbps |
 
 │
 

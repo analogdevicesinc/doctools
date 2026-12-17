@@ -11,21 +11,21 @@ The MAX14566E evaluation kit (EV kit) provides a proven design  to  evaluate  th
 
 The  EV  kit  comes  with  the  MAX14566EETA+  installed, but can also be used to evaluate the MAX14566AE and MAX14566BE with IC replacement of U1.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                               |
-|--------------------|-------|---------------------------------------------------------------------------|
-| C1, C2, C4         |     3 | 1 F F Q 10%, 35V X7R ceramic capacitors (0805) Taiyo Yuden GMK212B7105K   |
-| C3, C5             |     2 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105k        |
-| C6, C7, C8         |     3 | 47 F F Q 20%,16V tantalum capacitors AVX TAJC476K016RNJ                   |
-| C9                 |     1 | 0.1 F F Q 10%, 50V X5R ceramic capacitor (0603) TDK C1608X5R1H104K        |
-| CEN , U3_OUT, VHC  |     3 | Red test points                                                           |
-| D1                 |     1 | 6V, 200mW zener diode (SOT323) Diodes Inc. MMBZ5233BW-7-F (Top Mark: KE3) |
-| D2, D3, D4, D6     |     4 | Green LEDs (0603)                                                         |
-| D5                 |     1 | Red LED (0603)                                                            |
-| GND                |     1 | Black test point                                                          |
-| J1                 |     1 | USB type-A right-angle female receptacle                                  |
-| J2                 |     1 | USB type-B right-angle female receptacle                                  |
-| JU1, JU2, JU5, JU7 |     4 | 2-pin headers                                                             |
-| JU3, JU4, JU6, JU8 |     4 | 3-pin headers                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4 | 3 | 1 F F Q 10%, 35V X7R ceramic capacitors (0805) Taiyo Yuden GMK212B7105K |
+| C3, C5 | 2 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105k |
+| C6, C7, C8 | 3 | 47 F F Q 20%,16V tantalum capacitors AVX TAJC476K016RNJ |
+| C9 | 1 | 0.1 F F Q 10%, 50V X5R ceramic capacitor (0603) TDK C1608X5R1H104K |
+| CEN , U3_OUT, VHC | 3 | Red test points |
+| D1 | 1 | 6V, 200mW zener diode (SOT323) Diodes Inc. MMBZ5233BW-7-F (Top Mark: KE3) |
+| D2, D3, D4, D6 | 4 | Green LEDs (0603) |
+| D5 | 1 | Red LED (0603) |
+| GND | 1 | Black test point |
+| J1 | 1 | USB type-A right-angle female receptacle |
+| J2 | 1 | USB type-B right-angle female receptacle |
+| JU1, JU2, JU5, JU7 | 4 | 2-pin headers |
+| JU3, JU4, JU6, JU8 | 4 | 3-pin headers |
 
 <!-- image -->
 
@@ -39,24 +39,24 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                     |
-|--------------------------|-------|---------------------------------------------------------------------------------|
-| Q1                       |     1 | 50V, 100mA npn transistor (3 SOT23)                                             |
-| R1, R3, R4, R7, R12, R16 |     6 | 330 I Q 5% resistors (0805)                                                     |
-| R2                       |     0 | Not installed, resistor (0603)                                                  |
-| R5, R13                  |     2 | 0 I Q 5% resistors (0805)                                                       |
-| R6                       |     1 | 4.7k I Q 5% resistor (0603)                                                     |
-| R8                       |     1 | 1k I Q 5% resistor (0603)                                                       |
-| R9                       |     0 | Not installed, resistor (0805)                                                  |
-| R10, R11                 |     2 | 10k I Q 5% resistors (0603)                                                     |
-| R14                      |     1 | 93.1k I Q 1% resistor (0603)                                                    |
-| R15                      |     1 | 100k I Q 5% resistor (0603)                                                     |
-| U1                       |     1 | USB adapter emulator (8 TDFN-EP) Maxim MAX14566EETA+ (Top Mark: ADJ)            |
-| U2                       |     1 | Noninverting buffer driver (6 SC70) Fairchild Semi NC7WZ07P6X (Top Mark: Z07)   |
-| U3                       |     1 | Adjustable current-limit switch (8 TDFN-EP) Maxim MAX14523AATA+ (Top Mark: BLO) |
-| -                        |     1 | High-speed USB A-to-B cable                                                     |
-| -                        |     8 | Shunts (JU1-JU8)                                                                |
-| -                        |     1 | PCB: MAX14566E EVALUATION KIT                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1 | 1 | 50V, 100mA npn transistor (3 SOT23) |
+| R1, R3, R4, R7, R12, R16 | 6 | 330 I Q 5% resistors (0805) |
+| R2 | 0 | Not installed, resistor (0603) |
+| R5, R13 | 2 | 0 I Q 5% resistors (0805) |
+| R6 | 1 | 4.7k I Q 5% resistor (0603) |
+| R8 | 1 | 1k I Q 5% resistor (0603) |
+| R9 | 0 | Not installed, resistor (0805) |
+| R10, R11 | 2 | 10k I Q 5% resistors (0603) |
+| R14 | 1 | 93.1k I Q 1% resistor (0603) |
+| R15 | 1 | 100k I Q 5% resistor (0603) |
+| U1 | 1 | USB adapter emulator (8 TDFN-EP) Maxim MAX14566EETA+ (Top Mark: ADJ) |
+| U2 | 1 | Noninverting buffer driver (6 SC70) Fairchild Semi NC7WZ07P6X (Top Mark: Z07) |
+| U3 | 1 | Adjustable current-limit switch (8 TDFN-EP) Maxim MAX14523AATA+ (Top Mark: BLO) |
+| - | 1 | High-speed USB A-to-B cable |
+| - | 8 | Shunts (JU1-JU8) |
+| - | 1 | PCB: MAX14566E EVALUATION KIT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -72,13 +72,13 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| AVX Corporation         | 843-946-0238 | www.avxcorp.com       |
-| Diodes Incorporated     | 805-446-4800 | www.diodes.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| Taiyo Yuden             | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX14566E when contacting these component suppliers.
 
@@ -145,19 +145,19 @@ Jumper JU1 configures the EV kit circuit for USB passthrough  or  autodetection 
 
 ## Table 1. VHC Power-Plane Configuration (JU3)
 
-| SHUNT POSITION   | VHC POWER PLANE SET BY   |
-|------------------|--------------------------|
-| 1-2              | VBUS                     |
-| 2-3              | VIN                      |
+| SHUNT POSITION | VHC POWER PLANE SET BY |
+| - | - |
+| 1-2 | VBUS |
+| 2-3 | VIN |
 
 ## Table 2. Power Supply Configuration (JU4, JU6)
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                                                                    |
-|----------|------------------|------------------------------------------------------------------------------------|
-| JU4      | 1-2              | VBUS power source for U3 input.                                                    |
-| JU4      | 2-3              | VIN power source for U3 input.                                                     |
-| JU6      | 1-2              | U3_OUT power source for port J1.                                                   |
-| JU6      | 2-3              | Port J1 power source dependent on JU4 setting. Current-limit switch (U3) bypassed. |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU4 | 1-2 | VBUS power source for U3 input. |
+| JU4 | 2-3 | VIN power source for U3 input. |
+| JU6 | 1-2 | U3_OUT power source for port J1. |
+| JU6 | 2-3 | Port J1 power source dependent on JU4 setting. Current-limit switch (U3) bypassed. |
 
 <!-- image -->
 
@@ -179,17 +179,17 @@ To configure the EV kit for autodetection mode, see Table 6.
 
 ## Table 3. VCC Configuration (JU2)
 
-| SHUNT POSITION   | EV KIT FUNCTION                                                       |
-|------------------|-----------------------------------------------------------------------|
-| Installed        | Power applied at VCC input.                                           |
-| Not installed    | VCC input current monitoring. Ammeter in series with jumper pins 1-2. |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Installed | Power applied at VCC input. |
+| Not installed | VCC input current monitoring. Ammeter in series with jumper pins 1-2. |
 
 ## Table 4. EV Kit Operating Modes (JU1)
 
-| SHUNT POSITION   | CB PIN                                       | LED D2 STATUS   | EV KIT OPERATION                                             |
-|------------------|----------------------------------------------|-----------------|--------------------------------------------------------------|
-| Installed        | Connected to VHC supply through resistor R5. | On              | Pass-through mode. The USB data transfers between J2 and J1. |
-| Not installed    | Connected to ground through resistor R6.     | Off             | Autodetection mode. Peripheral device charging at J1.        |
+| SHUNT POSITION | CB PIN | LED D2 STATUS | EV KIT OPERATION |
+| - | - | - | - |
+| Installed | Connected to VHC supply through resistor R5. | On | Pass-through mode. The USB data transfers between J2 and J1. |
+| Not installed | Connected to ground through resistor R6. | Off | Autodetection mode. Peripheral device charging at J1. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -199,27 +199,27 @@ To configure the EV kit for autodetection mode, see Table 6.
 
 Table 5. Shunt Configuration for Pass-Through Mode (JU1-JU7)
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                                                                                         |
-|----------|------------------|---------------------------------------------------------------------------------------------------------|
-| JU1      | Installed        | Pass-through mode.                                                                                      |
-| JU2      | Installed        | Power applied at the VCC input.                                                                         |
-| JU3      | 1-2              | VHC power plane set by VBUS.                                                                            |
-| JU4      | 1-2              | VBUS input power source for U3.                                                                         |
-| JU5      | Not installed    | Reset function for the MAX14566BE. Shunt should remain uninstalled for MAX14566E/MAX14566AE evaluation. |
-| JU6      | 1-2              | U3_OUT power source for port J1.                                                                        |
-| JU7      | Not installed    | Capacitance load disconnected from port J1.                                                             |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Installed | Pass-through mode. |
+| JU2 | Installed | Power applied at the VCC input. |
+| JU3 | 1-2 | VHC power plane set by VBUS. |
+| JU4 | 1-2 | VBUS input power source for U3. |
+| JU5 | Not installed | Reset function for the MAX14566BE. Shunt should remain uninstalled for MAX14566E/MAX14566AE evaluation. |
+| JU6 | 1-2 | U3_OUT power source for port J1. |
+| JU7 | Not installed | Capacitance load disconnected from port J1. |
 
 Table 6. Shunt Configuration for Autodetection Mode (JU1-JU7)
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                                                                                     |
-|----------|------------------|-----------------------------------------------------------------------------------------------------|
-| JU1      | Not Installed    | Autodetection mode.                                                                                 |
-| JU2      | Installed        | Power applied at the VCC input.                                                                     |
-| JU3      | 1-2              | VHC power plane set by VBUS.                                                                        |
-| JU4      | 2-3              | VIN input power source for U3.                                                                      |
-| JU5      | Not Installed    | Reset function for MAX14566BE. Shunt should remain uninstalled for MAX14566E/MAX14566AE evaluation. |
-| JU6      | 1-2              | U3_OUT power source for port J1.                                                                    |
-| JU7      | Installed        | Capacitance load connected to port J1.                                                              |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Not Installed | Autodetection mode. |
+| JU2 | Installed | Power applied at the VCC input. |
+| JU3 | 1-2 | VHC power plane set by VBUS. |
+| JU4 | 2-3 | VIN input power source for U3. |
+| JU5 | Not Installed | Reset function for MAX14566BE. Shunt should remain uninstalled for MAX14566E/MAX14566AE evaluation. |
+| JU6 | 1-2 | U3_OUT power source for port J1. |
+| JU7 | Installed | Capacitance load connected to port J1. |
 
 Jumper  JU4  configures  the  EV  kit  for  higher  charging currents when using an external supply at the VIN and GND  PCB  pads.  The  EV  kit  maximum  charging  current is limited to 1.5A using the U3 current-limit switch. To  reconfigure  the  EV  kit  to  a  lower  charging  current, replace resistor R14 and use the following equation:
 
@@ -264,42 +264,42 @@ Jumper  JU5  is  available  for  resetting  the  peripheral device connected at 
 
 Table 7. MAX14566BE Operating Modes (JU1, JU8)
 
-| SHUNT POSITION   | SHUNT POSITION   | MAX14566BE OPERATING                         |
-|------------------|------------------|----------------------------------------------|
-| JU1 (CB)         | JU8 (CB1)        |                                              |
-| Not installed    | 2-3              | Autodetection mode                           |
-| Not installed    | 1-2              | Forced dedicated-charge mode (DP/DM shorted) |
-| Installed        | X                | Pass-through mode                            |
+| SHUNT POSITION | SHUNT POSITION | MAX14566BE OPERATING |
+| - | - | - |
+| JU1 (CB) | JU8 (CB1) |  |
+| Not installed | 2-3 | Autodetection mode |
+| Not installed | 1-2 | Forced dedicated-charge mode (DP/DM shorted) |
+| Installed | X | Pass-through mode |
 
 X = Don't care.
 
 ## Table 8. MAX14566BE Peripheral Reset (JU5)
 
-| SHUNT POSITION   | U3 ON PIN                                                 | LED D3 STATUS   | EV KIT OPERATION                       |
-|------------------|-----------------------------------------------------------|-----------------|----------------------------------------|
-| Installed        | Connected to ground through resistor R10.                 | On              | Reset condition: J1 bus power removed. |
-| Not installed    | Connected to VBUS or VIN through series resistors R8/R10. | Off             | Power applied at J1.                   |
+| SHUNT POSITION | U3 ON PIN | LED D3 STATUS | EV KIT OPERATION |
+| - | - | - | - |
+| Installed | Connected to ground through resistor R10. | On | Reset condition: J1 bus power removed. |
+| Not installed | Connected to VBUS or VIN through series resistors R8/R10. | Off | Power applied at J1. |
 
 ## Table 9. Jumper Descriptions (JU1-JU8)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                              |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Installed*       | Pass-through mode. USB data transfer between J2 and J1.                                                                                  |
-| JU1      | Not installed    | Autodetection mode. Peripheral device charging at J1.                                                                                    |
-| JU2      | Installed*       | Power applied at the VCC input.                                                                                                          |
-| JU2      | Not installed    | VCC input current monitoring. Ammeter in series with jumper pins 1-2.                                                                    |
-| JU3      | 1-2*             | VHC power plane set by VBUS.                                                                                                             |
-| JU3      | 2-3              | VHC power plane set by VIN.                                                                                                              |
-| JU4      | 1-2*             | VBUS input power source for U3.                                                                                                          |
-| JU4      | 2-3              | VIN input power source for U3.                                                                                                           |
-| JU5      | Installed        | MAX14566BE evaluation (reset condition): J1 bus power removed.                                                                           |
-| JU5      | Not installed*   | MAX14566BE evaluation: Power applied at port J1. Note: The shunt should remain uninstalled when evaluating the MAX14566E and MAX14566AE. |
-| JU6      | 1-2*             | U3_OUT power source for port J1.                                                                                                         |
-| JU6      | 2-3              | Port J1 power source dependent on jumper JU4 setting. Current-limit switch (U3) bypassed.                                                |
-| JU7      | Installed        | Capacitance load connected to port J1.                                                                                                   |
-| JU7      | Not installed*   | Capacitance load disconnected from port J1.                                                                                              |
-| JU8      | 1-2*             | MAX14566BE evaluation. Sets the MAX14566BE operating modes with jumper JU1 (see Table 7).                                                |
-| JU8      | 2-3              | MAX14566BE evaluation. Sets the MAX14566BE operating modes with jumper JU1 (see Table 7).                                                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed* | Pass-through mode. USB data transfer between J2 and J1. |
+| JU1 | Not installed | Autodetection mode. Peripheral device charging at J1. |
+| JU2 | Installed* | Power applied at the VCC input. |
+| JU2 | Not installed | VCC input current monitoring. Ammeter in series with jumper pins 1-2. |
+| JU3 | 1-2* | VHC power plane set by VBUS. |
+| JU3 | 2-3 | VHC power plane set by VIN. |
+| JU4 | 1-2* | VBUS input power source for U3. |
+| JU4 | 2-3 | VIN input power source for U3. |
+| JU5 | Installed | MAX14566BE evaluation (reset condition): J1 bus power removed. |
+| JU5 | Not installed* | MAX14566BE evaluation: Power applied at port J1. Note: The shunt should remain uninstalled when evaluating the MAX14566E and MAX14566AE. |
+| JU6 | 1-2* | U3_OUT power source for port J1. |
+| JU6 | 2-3 | Port J1 power source dependent on jumper JU4 setting. Current-limit switch (U3) bypassed. |
+| JU7 | Installed | Capacitance load connected to port J1. |
+| JU7 | Not installed* | Capacitance load disconnected from port J1. |
+| JU8 | 1-2* | MAX14566BE evaluation. Sets the MAX14566BE operating modes with jumper JU1 (see Table 7). |
+| JU8 | 2-3 | MAX14566BE evaluation. Sets the MAX14566BE operating modes with jumper JU1 (see Table 7). |
 
 * Default position.
 
@@ -357,8 +357,8 @@ Figure 6. MAX14566E EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14566EEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -369,8 +369,8 @@ Figure 6. MAX14566E EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

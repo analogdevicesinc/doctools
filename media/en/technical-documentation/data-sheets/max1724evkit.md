@@ -9,18 +9,18 @@ The MAX1722/MAX1723/MAX1724 feature synchronous rectification and ultra-low (1.5
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| C1-C4         |     4 | 10µF, 16V X7R ceramic capacitors TDK C3225X7R1C106MT or Murata GRM32DR71C106MA |
-| D1            |     0 | Not installed                                                                  |
-| L1, L2        |     2 | 10µH inductors Sumida CDR43-100MC                                              |
-| R1            |     1 | 2M Ω ±1% resistor (0805) Venkel CR0805-10W-2004FT                              |
-| R2            |     1 | 1.02M Ω ±1% resistor (0805) Venkel CR0805-10W-1024FT                           |
-| U1            |     1 | Maxim MAX1724EZK33 (5-pin THIN SOT23, top mark ADQJ)                           |
-| U2            |     1 | Maxim MAX1722EZK (5-pin THIN SOT23, top mark ADQF)                             |
-| JU1, JU2      |     2 | 3-pin headers                                                                  |
-| None          |     2 | Shunts JU1, JU2                                                                |
-| None          |     1 | MAX1724 PC board                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 10µF, 16V X7R ceramic capacitors TDK C3225X7R1C106MT or Murata GRM32DR71C106MA |
+| D1 | 0 | Not installed |
+| L1, L2 | 2 | 10µH inductors Sumida CDR43-100MC |
+| R1 | 1 | 2M Ω ±1% resistor (0805) Venkel CR0805-10W-2004FT |
+| R2 | 1 | 1.02M Ω ±1% resistor (0805) Venkel CR0805-10W-1024FT |
+| U1 | 1 | Maxim MAX1724EZK33 (5-pin THIN SOT23, top mark ADQJ) |
+| U2 | 1 | Maxim MAX1722EZK (5-pin THIN SOT23, top mark ADQF) |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts JU1, JU2 |
+| None | 1 | MAX1724 PC board |
 
 Note: Quantities are for both circuits.
 
@@ -39,8 +39,8 @@ Note: Quantities are for both circuits.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1724EVKIT | 0°C to +70°C | THIN SOT23-5 |
 
 ## Quick Start
@@ -73,12 +73,12 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| Murata     | 814-237-1431 | 814-238-0490 | www.murata.com        |
-| Sumida     | 847-956-0666 | 847-956-0702 | www.sumida.com        |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Venkel     | 512-794-0081 | 512-794-0087 | www.venkel.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata | 814-237-1431 | 814-238-0490 | www.murata.com |
+| Sumida | 847-956-0666 | 847-956-0702 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Venkel | 512-794-0081 | 512-794-0087 | www.venkel.com |
 
 Note: Please indicate that you are using the MAX1724 when contacting component suppliers.
 
@@ -98,10 +98,10 @@ The MAX1724 EV kit's shutdown mode reduces the IC's quiescent current to 0.1µA 
 
 ## Table 1. MAX1724 Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN           | MAX1724 OUTPUT                          |
-|------------------|--------------------|-----------------------------------------|
-| 1-2              | Connected to VBATT | MAX1724 enabled, V OUT = 3.3V           |
-| 2-3              | Connected to GND   | Shutdown mode, V OUT = V BATT - V DIODE |
+| SHUNT LOCATION | SHDN PIN | MAX1724 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VBATT | MAX1724 enabled, V OUT = 3.3V |
+| 2-3 | Connected to GND | Shutdown mode, V OUT = V BATT - V DIODE |
 
 ## MAX1722 Circuit (Right Side)
 
@@ -109,10 +109,10 @@ When jumper JU2 on the right-side circuit is used with a MAX1722, pins 1 and 2 m
 
 ## Table 2. MAX1722 Jumper JU2 Functions
 
-| SHUNT LOCATION   | BATT PIN           |
-|------------------|--------------------|
-| 1-2              | Connected to VBATT |
-| 2-3              | Not allowed        |
+| SHUNT LOCATION | BATT PIN |
+| - | - |
+| 1-2 | Connected to VBATT |
+| 2-3 | Not allowed |
 
 ## 3.6V Output (right side):
 
@@ -153,10 +153,10 @@ Figure 2. Right-Side Circuit Schematic for MAX1722 and MAX1723 Evaluation
 
 ## Table 3. MAX1723 Jumper JU2 Functions
 
-| SHUNT LOCATION   | SHDN PIN           | MAX1723 OUTPUT                          |
-|------------------|--------------------|-----------------------------------------|
-| 1-2              | Connected to VBATT | MAX1723 enabled, V OUT = 3.6V           |
-| 2-3              | Connected to GND   | Shutdown mode, V OUT = V BATT - V DIODE |
+| SHUNT LOCATION | SHDN PIN | MAX1723 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VBATT | MAX1723 enabled, V OUT = 3.6V |
+| 2-3 | Connected to GND | Shutdown mode, V OUT = V BATT - V DIODE |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

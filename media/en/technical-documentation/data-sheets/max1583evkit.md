@@ -5,13 +5,13 @@ The MAX1583 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The EV kit comes with the MAX1583X (1A current limit) installed, but the entire MAX1583 family can be evaluated with minor component changes.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C1            |     1 | 22µF, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226M            |
-| C2            |     1 | 10µF ± 10%, 25V X5S ceramic capacitor (1206) Taiyo Yuden TMK316C106KL |
-| C3, C4        |     2 | 0.01µF ± 10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1E103K    |
-| C5            |     1 | 0.1µF ± 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K      |
-| D1            |     1 | 30V, 500mA, V F = 0.4V Schottky diode (SOD-323) Diodes, Inc. B0530WS  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226M |
+| C2 | 1 | 10µF ± 10%, 25V X5S ceramic capacitor (1206) Taiyo Yuden TMK316C106KL |
+| C3, C4 | 2 | 0.01µF ± 10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1E103K |
+| C5 | 1 | 0.1µF ± 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
+| D1 | 1 | 30V, 500mA, V F = 0.4V Schottky diode (SOD-323) Diodes, Inc. B0530WS |
 
 <!-- image -->
 
@@ -42,25 +42,25 @@ Shutdown: 0.01µA (typ) Quiescent Current
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX1583EVKIT | EV Kit |
 
 Note: To evaluate the MAX1583Y or MAX1583Z, request a MAX1583YETB or MAX1583ZETB free sample with the EV kit.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| D2            |     2 | White LEDs Nichia NS2W123B                               |
-| D5            |     1 | 30V, 100mA Schottky diode (SOD 523) Central Semi CMOSH-3 |
-| JU1, JU2      |     2 | 3-pin headers                                            |
-| JU3           |     1 | 2-pin header                                             |
-| L1            |     1 | 4.7µH, 1.06A, 450m Ω inductor TOKO 984FB-4R7M            |
-| R1            |     1 | 6.04k Ω ± 1% resistor (0402)                             |
-| R2            |     1 | 3.01k Ω ± 1% resistor (0402)                             |
-| R3, R4, R5    |     3 | 100k Ω ± 5% resistors (0402)                             |
-| SW1           |     1 | Momentary pushbutton switch Panasonic EVQ-PHP03T         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2 | 2 | White LEDs Nichia NS2W123B |
+| D5 | 1 | 30V, 100mA Schottky diode (SOD 523) Central Semi CMOSH-3 |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 1 | 2-pin header |
+| L1 | 1 | 4.7µH, 1.06A, 450m Ω inductor TOKO 984FB-4R7M |
+| R1 | 1 | 6.04k Ω ± 1% resistor (0402) |
+| R2 | 1 | 3.01k Ω ± 1% resistor (0402) |
+| R3, R4, R5 | 3 | 100k Ω ± 5% resistors (0402) |
+| SW1 | 1 | Momentary pushbutton switch Panasonic EVQ-PHP03T |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -70,12 +70,12 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| U1            |     1 | White LED boost converter (10 TDFN) Maxim MAX1583XETB            |
-| U2            |     1 | Low-power microprocessor reset circuit (SOT23) Maxim MAX6422XC23 |
-| -             |     2 | Shunts                                                           |
-| -             |     1 | PCB: MAX1583 EVALUATION KIT                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | White LED boost converter (10 TDFN) Maxim MAX1583XETB |
+| U2 | 1 | Low-power microprocessor reset circuit (SOT23) Maxim MAX6422XC23 |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX1583 EVALUATION KIT |
 
 ## Quick Start
 
@@ -141,22 +141,22 @@ The minimum pulse width of the pulse generator is 1ms. Using a strobe pulse long
 
 Table 1. JU1 and JU2 Functions (Dimming Control)
 
-| JU2 POSITION   | EN1              | JU1 POSITION   | EN2              | MAX1583 OUTPUT   |
-|----------------|------------------|----------------|------------------|------------------|
-| 1-2            | Connected to VIN | 1-2            | Connected to VIN | Strobe mode      |
-| 1-2            | Connected to VIN | 2-3            | Connected to GND | Movie mode       |
-| 2-3            | Connected to GND | 1-2            | Connected to VIN | Precharge mode   |
-| 2-3            | Connected to GND | 2-3            | Connected to GND | Shutdown mode    |
+| JU2 POSITION | EN1 | JU1 POSITION | EN2 | MAX1583 OUTPUT |
+| - | - | - | - | - |
+| 1-2 | Connected to VIN | 1-2 | Connected to VIN | Strobe mode |
+| 1-2 | Connected to VIN | 2-3 | Connected to GND | Movie mode |
+| 2-3 | Connected to GND | 1-2 | Connected to VIN | Precharge mode |
+| 2-3 | Connected to GND | 2-3 | Connected to GND | Shutdown mode |
 
 ## Component Suppliers
 
-| SUPPLIER            | COMPONENT      | PHONE        | WEBSITE               |
-|---------------------|----------------|--------------|-----------------------|
-| Diodes Incorporated | Schottky Diode | 805-446-4800 | www.diodes.com        |
-| Nichia Corp.        | LEDs           | 248-352-6575 | www.nichia.com        |
-| Panasonic Corp.     | Resistors      | 800-344-2112 | www.panasonic.com     |
-| Taiyo Yuden         | Capacitors     | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.           | Capacitors     | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Diodes Incorporated | Schottky Diode | 805-446-4800 | www.diodes.com |
+| Nichia Corp. | LEDs | 248-352-6575 | www.nichia.com |
+| Panasonic Corp. | Resistors | 800-344-2112 | www.panasonic.com |
+| Taiyo Yuden | Capacitors | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | Capacitors | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1583 when contacting these component suppliers.
 
@@ -194,10 +194,10 @@ Figure 4. MAX1583 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION          | PAGES CHANGED   |
-|-------------------|-----------------|----------------------|-----------------|
-|                 0 | 4/04            | Initial release      | -               |
-|                 1 | 7/10            | Updated component D2 | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/04 | Initial release | - |
+| 1 | 7/10 | Updated component D2 | 1, 2 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

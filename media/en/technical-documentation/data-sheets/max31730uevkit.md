@@ -37,8 +37,8 @@ Evaluates: MAX31730
 
 ## EV Kit Files
 
-| FILE                   | DESCRIPTION         |
-|------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX31730EVKitSetup.EXE | Application Program |
 
 Note : The .EXE is downloaded as a .ZIP file.
@@ -145,26 +145,26 @@ The default slave address for the IC is 38h. This address can  be  changed  to  
 
 ## Table 1. Slave Addresses
 
-| SLAVE ADDRESS   | R3( Ω )                            |
-|-----------------|------------------------------------|
-| 9Eh             | Open (> 12kΩ)                      |
-| 9Ch             | 9.31kΩ                             |
-| 9Ah             | 6.81kΩ                             |
-| 98h             | 4.75kΩ                             |
-| 3Eh             | 3.01kΩ                             |
-| 3Ch             | 1.69kΩ                             |
-| 3Ah             | 750Ω                               |
-| 38h             | 0 (short to GND with J4 installed) |
+| SLAVE ADDRESS | R3( Ω ) |
+| - | - |
+| 9Eh | Open (> 12kΩ) |
+| 9Ch | 9.31kΩ |
+| 9Ah | 6.81kΩ |
+| 98h | 4.75kΩ |
+| 3Eh | 3.01kΩ |
+| 3Ch | 1.69kΩ |
+| 3Ah | 750Ω |
+| 38h | 0 (short to GND with J4 installed) |
 
 ## Table 2. Description of LEDs
 
-| LED         | COLOR   | DESCRIPTION                                                                                                                |
-|-------------|---------|----------------------------------------------------------------------------------------------------------------------------|
-| D1          | Red     | THERM : A thermal fault has occured.                                                                                       |
-| D20 (Power) | Red     | USB Power Fault: A fault oc- curred due to overvoltage limit, current limit, or thermal limit.                             |
-| D20 (Power) | Green   | USB Power: USB power supply is on.                                                                                         |
-| D21 (Com)   | Red     | Communication: After the soft- ware has initialized the hard- ware, the LED flashes red when an I 2 C command is received. |
-| D21 (Com)   | Green   | Initialized: Hardware has been initialized by software.                                                                    |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D1 | Red | THERM : A thermal fault has occured. |
+| D20 (Power) | Red | USB Power Fault: A fault oc- curred due to overvoltage limit, current limit, or thermal limit. |
+| D20 (Power) | Green | USB Power: USB power supply is on. |
+| D21 (Com) | Red | Communication: After the soft- ware has initialized the hard- ware, the LED flashes red when an I 2 C command is received. |
+| D21 (Com) | Green | Initialized: Hardware has been initialized by software. |
 
 Evaluates: MAX31730
 
@@ -178,15 +178,15 @@ The EV kit should work on the first try directly out of the box. In the rare occ
 
 ## Table 3. Description of Jumpers (J1 -J4, J22)
 
-| JUMPER   | JUMPER NAME   | DESCRIPTION                                                  |
-|----------|---------------|--------------------------------------------------------------|
-| J1       | Enable Q1     | Connects the remote diode- connected transistor Q1 to DXP1.  |
-| J2       | Enable Q2     | Connects the remote diode- connected transistor Q2 to DXP2.  |
-| J3       | Enable Q3     | Connects the remote diode- connected transistor Q3 to DXP3.  |
-| J4       | ADD           | Connects pinADD to GND.                                      |
-| J22      | VDUT-3.3V     | Supplies 3.3V from the USB I 2 C dongle to the EV kit board. |
-| J22      | SCL-SCL       | Connects SCL from the USB I 2 C dongle to the IC's SCL.      |
-| J22      | SDA-SDA       | Connects SDAfrom the USB I 2 C dongle to the IC's SDA.       |
+| JUMPER | JUMPER NAME | DESCRIPTION |
+| - | - | - |
+| J1 | Enable Q1 | Connects the remote diode- connected transistor Q1 to DXP1. |
+| J2 | Enable Q2 | Connects the remote diode- connected transistor Q2 to DXP2. |
+| J3 | Enable Q3 | Connects the remote diode- connected transistor Q3 to DXP3. |
+| J4 | ADD | Connects pinADD to GND. |
+| J22 | VDUT-3.3V | Supplies 3.3V from the USB I 2 C dongle to the EV kit board. |
+| J22 | SCL-SCL | Connects SCL from the USB I 2 C dongle to the IC's SCL. |
+| J22 | SDA-SDA | Connects SDAfrom the USB I 2 C dongle to the IC's SDA. |
 
 │
 
@@ -194,12 +194,12 @@ The EV kit should work on the first try directly out of the box. In the rare occ
 
 ## Table 4. Troubleshooting
 
-| SYMPTOM                                             | CHECK                            | SOLUTION                                                                                                                                                          |
-|-----------------------------------------------------|----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI says hardware not found                         | Is the LED labeled D20 red?      | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
-| GUI says hardware not found                         | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from USB. Try a different USB cable or a different USB port.                                                        |
-| No slave address found and read/writes fail         | Jumper J22                       | Make sure three jumpers on J22 are installed.                                                                                                                     |
-| GUI always displays a diode fault on the Status tab | J1, J2, or J3                    | For the on-board diodes, jumpers J1-J3 must be installed to connect the diode to DXP.                                                                             |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI says hardware not found | Is the LED labeled D20 red? | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
+| GUI says hardware not found | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from USB. Try a different USB cable or a different USB port. |
+| No slave address found and read/writes fail | Jumper J22 | Make sure three jumpers on J22 are installed. |
+| GUI always displays a diode fault on the Status tab | J1, J2, or J3 | For the on-board diodes, jumpers J1-J3 must be installed to connect the diode to DXP. |
 
 Evaluates: MAX31730
 
@@ -207,32 +207,32 @@ Evaluates: MAX31730
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                |
-|----------------------|-------|--------------------------------------------|
-| C1, C212             |     2 | 0.1μF, X7R ceramic capacitors (0805)       |
-| C1A-C1C              |     3 | 100pF, X7R ceramic capacitors (0805)       |
-| C2A-C2C, C215        |     0 | Do not populate, ceramic capacitors (0805) |
-| C201, C202, C204     |     3 | 10μF, X5R ceramic capacitors (0805)        |
-| C203, C214           |     2 | 0.01μF, X7R ceramic capacitors (0805)      |
-| C211                 |     1 | 1μF, X7R ceramic capacitor (0805)          |
-| C213                 |     1 | 0.22μF, X7R ceramic capacitor (0805)       |
-| D1                   |     1 | Red LED (1206)                             |
-| D20, D21             |     2 | Red/green dual LEDs                        |
-| D22                  |     1 | 30V, 3A Schottky diode (MINI2)             |
-| H1                   |     1 | 4-pin header, 2.54mm pitch                 |
-| J1-J4                |     4 | 2-pin headers, 2.54mm pitch                |
-| J20                  |     1 | 5-pin female Mini-USB                      |
-| J21                  |     0 | Do not populate, header                    |
-| J22                  |     1 | 6-pin (2 x 3) header, 2.54mm pitch         |
-| Q1-Q3                |     3 | Bipolar BJT PNP (SOT23) Fairchild MMBT3906 |
-| R3                   |     0 | Do not populate, resistor (0805)           |
-| R4, R210, R215, R216 |     4 | 4.7kΩ ±1% resistors (0805)                 |
-| R5, R211, R212       |     3 | 330Ω ±1% resistors (0805)                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C212 | 2 | 0.1μF, X7R ceramic capacitors (0805) |
+| C1A-C1C | 3 | 100pF, X7R ceramic capacitors (0805) |
+| C2A-C2C, C215 | 0 | Do not populate, ceramic capacitors (0805) |
+| C201, C202, C204 | 3 | 10μF, X5R ceramic capacitors (0805) |
+| C203, C214 | 2 | 0.01μF, X7R ceramic capacitors (0805) |
+| C211 | 1 | 1μF, X7R ceramic capacitor (0805) |
+| C213 | 1 | 0.22μF, X7R ceramic capacitor (0805) |
+| D1 | 1 | Red LED (1206) |
+| D20, D21 | 2 | Red/green dual LEDs |
+| D22 | 1 | 30V, 3A Schottky diode (MINI2) |
+| H1 | 1 | 4-pin header, 2.54mm pitch |
+| J1-J4 | 4 | 2-pin headers, 2.54mm pitch |
+| J20 | 1 | 5-pin female Mini-USB |
+| J21 | 0 | Do not populate, header |
+| J22 | 1 | 6-pin (2 x 3) header, 2.54mm pitch |
+| Q1-Q3 | 3 | Bipolar BJT PNP (SOT23) Fairchild MMBT3906 |
+| R3 | 0 | Do not populate, resistor (0805) |
+| R4, R210, R215, R216 | 4 | 4.7kΩ ±1% resistors (0805) |
+| R5, R211, R212 | 3 | 330Ω ±1% resistors (0805) |
 
 ## Component Supplier
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Fairchild Semiconductor | 408-822-2000 | www.fairchildsemi.com |
 
 Note:
@@ -243,25 +243,25 @@ Evaluates: MAX31730
 
 * EP = Exposed pad.
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                                                |
-|------------------------------------|-------|--------------------------------------------------------------------------------------------|
-| R201, R202, R214                   |     3 | 0Ω ±1% resistors (0805)                                                                    |
-| R203, R205                         |     2 | 560Ω ±1% resistors (0805)                                                                  |
-| R204                               |     1 | 100kΩ ±1% resistor (0805)                                                                  |
-| R206                               |     1 | 45.3kΩ ±1% resistor (0805)                                                                 |
-| R207                               |     1 | 10kΩ ±1% resistor (0805)                                                                   |
-| R213                               |     1 | 2.2kΩ ±1% resistor (0805)                                                                  |
-| TP1, TP9, TP10                     |     3 | Red test points                                                                            |
-| TP1A-TP1C, TP2, TP2A-TP2C, TP3-TP5 |    10 | White test points                                                                          |
-| TP6-TP8                            |     3 | Black test points                                                                          |
-| U1                                 |     1 | 3-channel remote temperature sensor Maxim MAX31730AUB+ (10 µMAX) or MAX31730ATC+ (12 TDFN) |
-| U20                                |     1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO                                         |
-| U21                                |     1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+                            |
-| U22                                |     7 | 500mALDO regulator (8 TDFN-EP*) Maxim MAX8902BATA+                                         |
-| X1                                 |     1 | 48MHz, 3.3V oscillator (SMD)                                                               |
-| -                                  |     7 | Jumpers/shunts                                                                             |
-| -                                  |     1 | Mini-USB cable                                                                             |
-| -                                  |     1 | PCB: MAX31730 EV Kit                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R201, R202, R214 | 3 | 0Ω ±1% resistors (0805) |
+| R203, R205 | 2 | 560Ω ±1% resistors (0805) |
+| R204 | 1 | 100kΩ ±1% resistor (0805) |
+| R206 | 1 | 45.3kΩ ±1% resistor (0805) |
+| R207 | 1 | 10kΩ ±1% resistor (0805) |
+| R213 | 1 | 2.2kΩ ±1% resistor (0805) |
+| TP1, TP9, TP10 | 3 | Red test points |
+| TP1A-TP1C, TP2, TP2A-TP2C, TP3-TP5 | 10 | White test points |
+| TP6-TP8 | 3 | Black test points |
+| U1 | 1 | 3-channel remote temperature sensor Maxim MAX31730AUB+ (10 µMAX) or MAX31730ATC+ (12 TDFN) |
+| U20 | 1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO |
+| U21 | 1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+ |
+| U22 | 7 | 500mALDO regulator (8 TDFN-EP*) Maxim MAX8902BATA+ |
+| X1 | 1 | 48MHz, 3.3V oscillator (SMD) |
+| - | 7 | Jumpers/shunts |
+| - | 1 | Mini-USB cable |
+| - | 1 | PCB: MAX31730 EV Kit |
 
 Evaluates: MAX31730
 
@@ -313,19 +313,19 @@ Figure 9. MAX31730T EV Kit PCB Layout-Bottom (TDFN)
 
 #Denotes RoHS compliant.
 
-| PART            | IC PACKAGE   | TYPE   |
-|-----------------|--------------|--------|
-| MAX31730UEVKIT# | 10 µMAX      | EV Kit |
-| MAX31730TEVKIT# | 12 TDFN      | EV Kit |
+| PART | IC PACKAGE | TYPE |
+| - | - | - |
+| MAX31730UEVKIT# | 10 µMAX | EV Kit |
+| MAX31730TEVKIT# | 12 TDFN | EV Kit |
 
 ## MAX31730 Evaluation Kit
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                 | PAGES CHANGED          |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------|------------------------|
-|                 0 | 8/13            | Initial release                                                                                             | -                      |
-|                 1 | 6/15            | Added TDFN package version of the EV Kit and revised User-Supplied Remote Diode section and Component List. | 1, 2, 7, 9, 11, 15, 16 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/13 | Initial release | - |
+| 1 | 6/15 | Added TDFN package version of the EV Kit and revised User-Supplied Remote Diode section and Component List. | 1, 2, 7, 9, 11, 15, 16 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1­8­629­462, or visit Maxim Integrated's website at w.maximintegrated.com.
 

@@ -29,11 +29,11 @@ The MAX792 and MAX820 are identical, except the MAX820 guarantees higher low-lin
 
 ## Ordering Information
 
-| PART**      | TEMP. RANGE   | PIN-PACKAGE    |
-|-------------|---------------|----------------|
-| MAX792 _CPE | 0°C to +70°C  | 16 Plastic DIP |
-| MAX792_CSE  | 0°C to +70°C  | 16 Narrow SO   |
-| MAX792_C/D  | 0°C to +70°C  | Dice*          |
+| PART** | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX792 _CPE | 0°C to +70°C | 16 Plastic DIP |
+| MAX792_CSE | 0°C to +70°C | 16 Narrow SO |
+| MAX792_C/D | 0°C to +70°C | Dice* |
 
 ## Ordering Information continued at end of data sheet.
 
@@ -41,8 +41,8 @@ The MAX792 and MAX820 are identical, except the MAX820 guarantees higher low-lin
 
 ** These parts offer a choice of five different reset threshold voltages. Select the letter corresponding to the desired nominal reset threshold voltage and insert it into the blank to complete the part number. Devices in PDIP, SO and µMAX packages are available in both leaded and lead-free packaging. Specify lead free by adding the + symbol at the end of the part number when ordering. Lead free not available for CERDIP package.
 
-| SUFFIX    | RESET THRESHOLD (V)      |
-|-----------|--------------------------|
+| SUFFIX | RESET THRESHOLD (V) |
+| - | - |
 | L M T S R | 4.62 4.37 3.06 2.91 2.61 |
 
 ## Typical Operating Circuit
@@ -61,24 +61,24 @@ Features
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Input Voltage (with respect to GND)                                                      |
-|------------------------------------------------------------------------------------------|
+| Input Voltage (with respect to GND) |
+| - |
 | V CC .......................................................................-0.3V to +6V |
-| All Other Inputs.......................................-0.3V to (V CC + 0.3V)            |
-| Input Current                                                                            |
-| GND................................................................................25mA  |
-| All Other Outputs ............................................................25mA       |
-| Continuous Power Dissipation (T A = +70°C)                                               |
-| Plastic DIP (derate 10.53mW/°C above +70°C) ..........842mW                              |
-| Narrow SO (derate 9.52mW/°C above +70°C) ............762mW                               |
-| CERDIP (derate 10.00mW/°C above +70°C)...............800mW                               |
+| All Other Inputs.......................................-0.3V to (V CC + 0.3V) |
+| Input Current |
+| GND................................................................................25mA |
+| All Other Outputs ............................................................25mA |
+| Continuous Power Dissipation (T A = +70°C) |
+| Plastic DIP (derate 10.53mW/°C above +70°C) ..........842mW |
+| Narrow SO (derate 9.52mW/°C above +70°C) ............762mW |
+| CERDIP (derate 10.00mW/°C above +70°C)...............800mW |
 
-| Operating Temperature Ranges:                                             |
-|---------------------------------------------------------------------------|
-| MAX792_C__/MAX820_C__...............................0°C to +70°C          |
-| MAX792_E__/MAX820_E__.............................-40°C to +85°C          |
-| MAX792_MJE__/MAX820_MJE__.................-55°C to +125°C                 |
-| Storage Temperature Range.............................-65°C to +160°C     |
+| Operating Temperature Ranges: |
+| - |
+| MAX792_C__/MAX820_C__...............................0°C to +70°C |
+| MAX792_E__/MAX820_E__.............................-40°C to +85°C |
+| MAX792_MJE__/MAX820_MJE__.................-55°C to +125°C |
+| Storage Temperature Range.............................-65°C to +160°C |
 | Lead Temperature (soldering, 10s) .................................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
@@ -87,35 +87,35 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = 2.75V to 5.5V, TA = TMIN to TMAX, unless otherwise noted.)
 
-| PARAMETER                                                | CONDITIONS                             | MIN          | TYP          | MAX          | UNITS   |
-|----------------------------------------------------------|----------------------------------------|--------------|--------------|--------------|---------|
-| Operating Voltage Range (Note 1)                         |                                        | 2.75         |              |              | V       |
-| Supply Current                                           |                                        |              | 70           | 150          | µA      |
-| RESET COMPARATOR                                         |                                        |              |              |              |         |
-| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX792L, MAX820L                       | 4.50         | 4.62         | 4.75         | V       |
-| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX792M, MAX820M                       | 4.25         | 4.37         | 4.50         | V       |
-| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX792R, MAX820R                       | 2.55         | 2.61         | 2.70         | V       |
-| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX792S, MAX820S                       | 2.85         | 2.91         | 3.00         | V       |
-| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX792T, MAX820T                       | 3.00         | 3.06         | 3.15         | V       |
-| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX820L, T A = +25°C, V CC falling     | 4.55         |              | 4.70         | V       |
-| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX820M, T A = +25°C, V CC falling     | 4.30         |              | 4.45         | V       |
-| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX820R, T A = +25°C, V CC falling     | 2.55         |              | 2.66         | V       |
-| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX820S, T A = +25°C, V CC falling     | 2.85         |              | 2.96         | V       |
-| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX820T, T A = +25°C, V CC falling     | 3.00         |              | 3.11         | V       |
-| Reset Threshold Voltage                                  | MAX792, V CC = 5V or V CC = 3V         | 1.25         | 1.30         | 1.35         | V       |
-| External Threshold Mode (V TH )                          | MAX820, V CC = 5V or V CC = 3V         | 1.274        | 1.30         | 1.326        | V       |
-| RESET IN/ INT Mode Threshold (Note 2)                    | Internal threshold mode                |              |              | 60           | mV      |
-| RESET IN/ INT Leakage Current                            |                                        | ±0.01        | ±0.01        | ±25          | nA      |
-| Reset Threshold Hysteresis                               |                                        | 0.016 x V TH | 0.016 x V TH | 0.016 x V TH | V       |
-| Reset Comparator Delay                                   | V CC falling                           | 70           | 70           | 70           | µs      |
-| Reset Active Timeout Period                              | V CC rising                            | 140          | 200          | 280          | ms      |
-| RESET Output Voltage                                     | I SINK = 50µA, V CC = 1V, V CC falling |              | 0.01         | 0.3          | V       |
-| RESET Output Voltage                                     | I SINK = 1.6mA                         |              | 0.1          | 0.4          | V       |
-| RESET Output Voltage                                     | I SOURCE = 1mA                         | V CC - 1     |              |              | V       |
-| RESET Output Voltage                                     | I SOURCE = 100µA                       | V CC - 0.5   |              |              | V       |
-| RESET Output Voltage                                     | I SINK = 1.6mA                         | 0.1          |              | 0.4          | V       |
-| RESET Output Voltage                                     | I SOURCE = 1mA                         | V CC - 1     |              |              | V       |
-| RESET Output Voltage                                     | I SOURCE = 100µA                       | V CC - 0.5   |              |              | V       |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Operating Voltage Range (Note 1) |  | 2.75 |  |  | V |
+| Supply Current |  |  | 70 | 150 | µA |
+| RESET COMPARATOR |  |  |  |  |  |
+| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX792L, MAX820L | 4.50 | 4.62 | 4.75 | V |
+| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX792M, MAX820M | 4.25 | 4.37 | 4.50 | V |
+| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX792R, MAX820R | 2.55 | 2.61 | 2.70 | V |
+| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX792S, MAX820S | 2.85 | 2.91 | 3.00 | V |
+| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX792T, MAX820T | 3.00 | 3.06 | 3.15 | V |
+| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX820L, T A = +25°C, V CC falling | 4.55 |  | 4.70 | V |
+| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX820M, T A = +25°C, V CC falling | 4.30 |  | 4.45 | V |
+| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX820R, T A = +25°C, V CC falling | 2.55 |  | 2.66 | V |
+| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX820S, T A = +25°C, V CC falling | 2.85 |  | 2.96 | V |
+| Reset Threshold Voltage- Internal Threshold Mode (V TH ) | MAX820T, T A = +25°C, V CC falling | 3.00 |  | 3.11 | V |
+| Reset Threshold Voltage | MAX792, V CC = 5V or V CC = 3V | 1.25 | 1.30 | 1.35 | V |
+| External Threshold Mode (V TH ) | MAX820, V CC = 5V or V CC = 3V | 1.274 | 1.30 | 1.326 | V |
+| RESET IN/ INT Mode Threshold (Note 2) | Internal threshold mode |  |  | 60 | mV |
+| RESET IN/ INT Leakage Current |  | ±0.01 | ±0.01 | ±25 | nA |
+| Reset Threshold Hysteresis |  | 0.016 x V TH | 0.016 x V TH | 0.016 x V TH | V |
+| Reset Comparator Delay | V CC falling | 70 | 70 | 70 | µs |
+| Reset Active Timeout Period | V CC rising | 140 | 200 | 280 | ms |
+| RESET Output Voltage | I SINK = 50µA, V CC = 1V, V CC falling |  | 0.01 | 0.3 | V |
+| RESET Output Voltage | I SINK = 1.6mA |  | 0.1 | 0.4 | V |
+| RESET Output Voltage | I SOURCE = 1mA | V CC - 1 |  |  | V |
+| RESET Output Voltage | I SOURCE = 100µA | V CC - 0.5 |  |  | V |
+| RESET Output Voltage | I SINK = 1.6mA | 0.1 |  | 0.4 | V |
+| RESET Output Voltage | I SOURCE = 1mA | V CC - 1 |  |  | V |
+| RESET Output Voltage | I SOURCE = 100µA | V CC - 0.5 |  |  | V |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -127,40 +127,40 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = 2.75V to 5.5V, TA = TMIN to TMAX, unless otherwise noted.)
 
-| PARAMETER                                              | CONDITIONS                                           | CONDITIONS                                           | MIN                 | TYP                 | MAX                 | UNITS               |
-|--------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|---------------------|---------------------|---------------------|---------------------|
-| LOW-LINE COMPARATOR                                    | LOW-LINE COMPARATOR                                  | LOW-LINE COMPARATOR                                  | LOW-LINE COMPARATOR | LOW-LINE COMPARATOR | LOW-LINE COMPARATOR | LOW-LINE COMPARATOR |
-| Low-Line Threshold Voltage                             | MAX792/MAX820L/M                                     | MAX792/MAX820L/M                                     | 50                  | 120                 | 210                 | mV                  |
-| (Internal Threshold Mode)-V TH                         | MAX792/MAX820R/S/T                                   | MAX792/MAX820R/S/T                                   | 40                  | 100                 | 210                 | mV                  |
-| Low-Line Threshold Voltage (External Programming Mode) | MAX792, V CC = 5V OR V CC = 3V                       | MAX792, V CC = 5V OR V CC = 3V                       | 1.25                | 1.30                | 1.35                | V                   |
-| Low-Line Threshold Voltage (External Programming Mode) | MAX820, V CC = 5V OR V CC = 3V                       | MAX820, V CC = 5V OR V CC = 3V                       | 1.274               | 1.30                | 1.326               | V                   |
-| Low-Line Hysteresis (Internal Threshold Mode)          |                                                      |                                                      |                     | 20                  |                     | mV                  |
-| LLIN/REFOUT Leakage Current External Programming Mode  |                                                      |                                                      |                     | ±0.01               | ±25                 | nA                  |
-| Low-Line Comparator Delay                              | V CC falling                                         | V CC falling                                         |                     | 450                 |                     | µs                  |
-| LOWLINE Voltage                                        | I SINK = 3.2mA                                       | I SINK = 3.2mA                                       |                     |                     | 0.4                 | V                   |
-|                                                        | ISOURCE = 1µA                                        | ISOURCE = 1µA                                        | V CC - 1            |                     |                     |                     |
-| LOWLINE Short-Circuit Current                          | Output source current, V CC = 5.5V                   | Output source current, V CC = 5.5V                   |                     | 10                  | 50                  | µA                  |
-| WATCHDOG FUNCTION                                      | WATCHDOG FUNCTION                                    | WATCHDOG FUNCTION                                    | WATCHDOG FUNCTION   | WATCHDOG FUNCTION   | WATCHDOG FUNCTION   | WATCHDOG FUNCTION   |
-| Watchdog Timeout Period                                | SWT connected to V CC, V CC = 5V                     | SWT connected to V CC, V CC = 5V                     | 1.00                | 1.60                | 2.25                |                     |
-| Watchdog Timeout Period                                | SWT connected to V CC, V CC = 3V                     | SWT connected to V CC, V CC = 3V                     | 1.00                | 1.60                | 2.25                | sec                 |
-| Watchdog Timeout Period                                | 4.7nF capacitor connected from SWT to GND, V CC = 3V | 4.7nF capacitor connected from SWT to GND, V CC = 3V |                     | 70                  |                     | ms                  |
-| Watchdog Timeout Period                                | 4.7nF capacitor connected from SWT to GND, V CC = 5V | 4.7nF capacitor connected from SWT to GND, V CC = 5V |                     | 100                 |                     | ms                  |
-| Watchdog Input Pulse Width                             | V IL = 0V, V IH = V CC                               | V CC = 5V V CC = 3V                                  | 100 300             |                     |                     | ns                  |
-| WDO Output Voltage                                     | I SINK = 50µA, V CC = 1V, V CC falling               | I SINK = 50µA, V CC = 1V, V CC falling               |                     | 0.01                | 0.30                | ns                  |
-| WDO Output Voltage                                     | I SINK = 1.6mA                                       | I SINK = 1.6mA                                       |                     | 0.1                 | 0.4                 | ns                  |
-| WDO Output Voltage                                     | I SOURCE = 1mA                                       | I SOURCE = 1mA                                       | V CC - 1            |                     |                     | V                   |
-| WDO Output Voltage                                     | I SOURCE = 100µA                                     | I SOURCE = 100µA                                     | V CC - 0.5          |                     |                     | ns                  |
-| WDPO to WDO Delay                                      |                                                      |                                                      |                     | 70                  |                     | ns                  |
-| WDPO Duration                                          |                                                      |                                                      | 0.5                 | 1.7                 | 6.0                 | ms                  |
-| WDPO Output Voltage                                    | I SINK = 50µA, V CC = 1V, V CC falling               | I SINK = 50µA, V CC = 1V, V CC falling               |                     | 0.01                | 0.3                 | V                   |
-| WDPO Output Voltage                                    | I SINK = 1.6mA                                       | I SINK = 1.6mA                                       |                     | 0.1                 | 0.4                 | V                   |
-| WDPO Output Voltage                                    | I SOURCE = 1mA                                       | I SOURCE = 1mA                                       | V CC - 1            |                     |                     | V                   |
-| WDPO Output Voltage                                    | I SOURCE = 100µA                                     | I SOURCE = 100µA                                     | V CC - 0.5          |                     |                     | V                   |
-| WDI Threshold Voltage                                  | V CC = 4.25V                                         | V IH                                                 | 0.75 x V CC         |                     |                     | V                   |
-| WDI Threshold Voltage                                  |                                                      | V IL                                                 |                     |                     | 0.8                 | V                   |
-| WDI Threshold Voltage                                  | V CC = 2.55V                                         | V IH                                                 | 0.9 x V CC          |                     |                     | V                   |
-| WDI Threshold Voltage                                  |                                                      | V IL                                                 |                     |                     | 0.2                 | V                   |
-| WDI Input Current                                      |                                                      |                                                      |                     |                     | ±1                  | µA                  |
+| PARAMETER | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| LOW-LINE COMPARATOR | LOW-LINE COMPARATOR | LOW-LINE COMPARATOR | LOW-LINE COMPARATOR | LOW-LINE COMPARATOR | LOW-LINE COMPARATOR | LOW-LINE COMPARATOR |
+| Low-Line Threshold Voltage | MAX792/MAX820L/M | MAX792/MAX820L/M | 50 | 120 | 210 | mV |
+| (Internal Threshold Mode)-V TH | MAX792/MAX820R/S/T | MAX792/MAX820R/S/T | 40 | 100 | 210 | mV |
+| Low-Line Threshold Voltage (External Programming Mode) | MAX792, V CC = 5V OR V CC = 3V | MAX792, V CC = 5V OR V CC = 3V | 1.25 | 1.30 | 1.35 | V |
+| Low-Line Threshold Voltage (External Programming Mode) | MAX820, V CC = 5V OR V CC = 3V | MAX820, V CC = 5V OR V CC = 3V | 1.274 | 1.30 | 1.326 | V |
+| Low-Line Hysteresis (Internal Threshold Mode) |  |  |  | 20 |  | mV |
+| LLIN/REFOUT Leakage Current External Programming Mode |  |  |  | ±0.01 | ±25 | nA |
+| Low-Line Comparator Delay | V CC falling | V CC falling |  | 450 |  | µs |
+| LOWLINE Voltage | I SINK = 3.2mA | I SINK = 3.2mA |  |  | 0.4 | V |
+|  | ISOURCE = 1µA | ISOURCE = 1µA | V CC - 1 |  |  |  |
+| LOWLINE Short-Circuit Current | Output source current, V CC = 5.5V | Output source current, V CC = 5.5V |  | 10 | 50 | µA |
+| WATCHDOG FUNCTION | WATCHDOG FUNCTION | WATCHDOG FUNCTION | WATCHDOG FUNCTION | WATCHDOG FUNCTION | WATCHDOG FUNCTION | WATCHDOG FUNCTION |
+| Watchdog Timeout Period | SWT connected to V CC, V CC = 5V | SWT connected to V CC, V CC = 5V | 1.00 | 1.60 | 2.25 |  |
+| Watchdog Timeout Period | SWT connected to V CC, V CC = 3V | SWT connected to V CC, V CC = 3V | 1.00 | 1.60 | 2.25 | sec |
+| Watchdog Timeout Period | 4.7nF capacitor connected from SWT to GND, V CC = 3V | 4.7nF capacitor connected from SWT to GND, V CC = 3V |  | 70 |  | ms |
+| Watchdog Timeout Period | 4.7nF capacitor connected from SWT to GND, V CC = 5V | 4.7nF capacitor connected from SWT to GND, V CC = 5V |  | 100 |  | ms |
+| Watchdog Input Pulse Width | V IL = 0V, V IH = V CC | V CC = 5V V CC = 3V | 100 300 |  |  | ns |
+| WDO Output Voltage | I SINK = 50µA, V CC = 1V, V CC falling | I SINK = 50µA, V CC = 1V, V CC falling |  | 0.01 | 0.30 | ns |
+| WDO Output Voltage | I SINK = 1.6mA | I SINK = 1.6mA |  | 0.1 | 0.4 | ns |
+| WDO Output Voltage | I SOURCE = 1mA | I SOURCE = 1mA | V CC - 1 |  |  | V |
+| WDO Output Voltage | I SOURCE = 100µA | I SOURCE = 100µA | V CC - 0.5 |  |  | ns |
+| WDPO to WDO Delay |  |  |  | 70 |  | ns |
+| WDPO Duration |  |  | 0.5 | 1.7 | 6.0 | ms |
+| WDPO Output Voltage | I SINK = 50µA, V CC = 1V, V CC falling | I SINK = 50µA, V CC = 1V, V CC falling |  | 0.01 | 0.3 | V |
+| WDPO Output Voltage | I SINK = 1.6mA | I SINK = 1.6mA |  | 0.1 | 0.4 | V |
+| WDPO Output Voltage | I SOURCE = 1mA | I SOURCE = 1mA | V CC - 1 |  |  | V |
+| WDPO Output Voltage | I SOURCE = 100µA | I SOURCE = 100µA | V CC - 0.5 |  |  | V |
+| WDI Threshold Voltage | V CC = 4.25V | V IH | 0.75 x V CC |  |  | V |
+| WDI Threshold Voltage |  | V IL |  |  | 0.8 | V |
+| WDI Threshold Voltage | V CC = 2.55V | V IH | 0.9 x V CC |  |  | V |
+| WDI Threshold Voltage |  | V IL |  |  | 0.2 | V |
+| WDI Input Current |  |  |  |  | ±1 | µA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -170,37 +170,37 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +2.75V to +5.5V, TA = TMIN to TMAX, unless otherwise noted.)
 
-| PARAMETER                                      | CONDITIONS                                 | CONDITIONS                  | MIN                    | TYP                    | MAX                    | UNITS                  |
-|------------------------------------------------|--------------------------------------------|-----------------------------|------------------------|------------------------|------------------------|------------------------|
-| OVERVOLTAGE COMPARATOR                         | OVERVOLTAGE COMPARATOR                     | OVERVOLTAGE COMPARATOR      | OVERVOLTAGE COMPARATOR | OVERVOLTAGE COMPARATOR | OVERVOLTAGE COMPARATOR | OVERVOLTAGE COMPARATOR |
-| OVI Input Threshold                            | V CC = 5V or V CC = 3V                     |                             | 1.25                   | 1.30                   | 1.35                   | V                      |
-| OVI Leakage Current                            |                                            |                             |                        | ±0.01                  | ±25                    | nA                     |
-| OVO Output Voltage                             | I SINK = 3.2mA                             |                             |                        |                        | 0.4                    | V                      |
-| OVO Output Voltage                             | I SOURCE = 1µA                             |                             | V CC - 1               |                        |                        | V                      |
-| OVO Short-Circuit Current                      | Output source current, V CC = 5.5V         |                             |                        | 10                     | 50                     | µA                     |
-| OVI to OVO Delay                               | V OD = 100mV, OVI rising                   |                             |                        | 13                     |                        | µs                     |
-| OVI to OVO Delay                               | V OD = 100mV, OVI falling                  |                             |                        | 55                     |                        | µs                     |
-| CHIP-ENABLE GATING                             | CHIP-ENABLE GATING                         | CHIP-ENABLE GATING          | CHIP-ENABLE GATING     | CHIP-ENABLE GATING     | CHIP-ENABLE GATING     | CHIP-ENABLE GATING     |
-| CE IN Threshold Voltage                        | V CC = 4.25V                               | V IH                        | 0.75 x V CC            |                        |                        | V                      |
-| CE IN Threshold Voltage                        | V CC = 4.25V                               | V IL                        |                        |                        | 0.8                    | V                      |
-| CE IN Threshold Voltage                        | V CC = 2.55V                               | V IH                        | 0.75 x V CC            |                        |                        |                        |
-| CE IN Threshold Voltage                        | V CC = 2.55V                               | V IL                        |                        |                        | 0.2                    |                        |
-| CE IN Leakage Current                          | Disabled mode                              |                             |                        | ±0.005                 | ±1                     | µA                     |
-| CE IN to CE OUT Resistance                     | Enabled mode                               | V CC = 5V                   |                        | 75                     | 150                    | Ω                      |
-| CE IN to CE OUT Resistance                     |                                            | V CC = 3V                   |                        | 150                    | 300                    | Ω                      |
-| CE OUT Short-Circuit Current                   | Disabled mode, CE OUT = 0V                 | V CC = 5V                   | 0.5                    |                        | 2.5                    | mA                     |
-| CE OUT Short-Circuit Current                   | Disabled mode, CE OUT = 0V                 | V CC = 3V                   | 0.05                   | 0.2                    | 0.4                    | mA                     |
-| Chip-Enable Propagation Delay (Note 3)         | 50 Ω source impedance driver, CLOAD = 50pF | V CC = 5V                   |                        | 6                      | 10                     | ns                     |
-| Chip-Enable Propagation Delay (Note 3)         | 50 Ω source impedance driver, CLOAD = 50pF | V CC = 3V                   |                        | 8                      | 13                     | ns                     |
-| Chip-Enable Output Voltage High (Reset Active) | I OUT = -100µA                             |                             | V CC - 1               |                        |                        | V                      |
-| Chip-Enable Output Voltage High (Reset Active) | I OUT = 10µA                               |                             | V CC - 0.5             |                        |                        | V                      |
-| Reset Active to CE OUT High                    | V CC falling                               |                             |                        | 15                     |                        | µs                     |
-| MANUAL RESET                                   | MANUAL RESET                               | MANUAL RESET                | MANUAL RESET           | MANUAL RESET           | MANUAL RESET           | MANUAL RESET           |
-| MR Minimum Pulse Width                         |                                            |                             | 25                     |                        |                        | µs                     |
-| MR to RESET Propagation Delay                  |                                            |                             |                        | 12                     |                        | µs                     |
-| MR Threshold Range                             |                                            |                             | 1.1                    | 1.3                    | 1.5                    | V                      |
-| MR Pull-Up Current                             | MR = 0V                                    | V CC = 4.25V to V CC = 5.5V | 5                      | 23                     | 80                     | µA                     |
-| MR Pull-Up Current                             |                                            | V CC = 2.5V                 | 1                      |                        |                        | µA                     |
+| PARAMETER | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| OVERVOLTAGE COMPARATOR | OVERVOLTAGE COMPARATOR | OVERVOLTAGE COMPARATOR | OVERVOLTAGE COMPARATOR | OVERVOLTAGE COMPARATOR | OVERVOLTAGE COMPARATOR | OVERVOLTAGE COMPARATOR |
+| OVI Input Threshold | V CC = 5V or V CC = 3V |  | 1.25 | 1.30 | 1.35 | V |
+| OVI Leakage Current |  |  |  | ±0.01 | ±25 | nA |
+| OVO Output Voltage | I SINK = 3.2mA |  |  |  | 0.4 | V |
+| OVO Output Voltage | I SOURCE = 1µA |  | V CC - 1 |  |  | V |
+| OVO Short-Circuit Current | Output source current, V CC = 5.5V |  |  | 10 | 50 | µA |
+| OVI to OVO Delay | V OD = 100mV, OVI rising |  |  | 13 |  | µs |
+| OVI to OVO Delay | V OD = 100mV, OVI falling |  |  | 55 |  | µs |
+| CHIP-ENABLE GATING | CHIP-ENABLE GATING | CHIP-ENABLE GATING | CHIP-ENABLE GATING | CHIP-ENABLE GATING | CHIP-ENABLE GATING | CHIP-ENABLE GATING |
+| CE IN Threshold Voltage | V CC = 4.25V | V IH | 0.75 x V CC |  |  | V |
+| CE IN Threshold Voltage | V CC = 4.25V | V IL |  |  | 0.8 | V |
+| CE IN Threshold Voltage | V CC = 2.55V | V IH | 0.75 x V CC |  |  |  |
+| CE IN Threshold Voltage | V CC = 2.55V | V IL |  |  | 0.2 |  |
+| CE IN Leakage Current | Disabled mode |  |  | ±0.005 | ±1 | µA |
+| CE IN to CE OUT Resistance | Enabled mode | V CC = 5V |  | 75 | 150 | Ω |
+| CE IN to CE OUT Resistance |  | V CC = 3V |  | 150 | 300 | Ω |
+| CE OUT Short-Circuit Current | Disabled mode, CE OUT = 0V | V CC = 5V | 0.5 |  | 2.5 | mA |
+| CE OUT Short-Circuit Current | Disabled mode, CE OUT = 0V | V CC = 3V | 0.05 | 0.2 | 0.4 | mA |
+| Chip-Enable Propagation Delay (Note 3) | 50 Ω source impedance driver, CLOAD = 50pF | V CC = 5V |  | 6 | 10 | ns |
+| Chip-Enable Propagation Delay (Note 3) | 50 Ω source impedance driver, CLOAD = 50pF | V CC = 3V |  | 8 | 13 | ns |
+| Chip-Enable Output Voltage High (Reset Active) | I OUT = -100µA |  | V CC - 1 |  |  | V |
+| Chip-Enable Output Voltage High (Reset Active) | I OUT = 10µA |  | V CC - 0.5 |  |  | V |
+| Reset Active to CE OUT High | V CC falling |  |  | 15 |  | µs |
+| MANUAL RESET | MANUAL RESET | MANUAL RESET | MANUAL RESET | MANUAL RESET | MANUAL RESET | MANUAL RESET |
+| MR Minimum Pulse Width |  |  | 25 |  |  | µs |
+| MR to RESET Propagation Delay |  |  |  | 12 |  | µs |
+| MR Threshold Range |  |  | 1.1 | 1.3 | 1.5 | V |
+| MR Pull-Up Current | MR = 0V | V CC = 4.25V to V CC = 5.5V | 5 | 23 | 80 | µA |
+| MR Pull-Up Current |  | V CC = 2.5V | 1 |  |  | µA |
 
 Note 2: Pulling RESET IN/ INT below 60mV selects internal threshold mode and connects the internal voltage divider to the reset and low-line comparators. External programming mode allows an external resistor divider to set the low-line and reset thresholds (see Figure 4).
 
@@ -274,24 +274,24 @@ CHIP-ENABLE ON-RESISTANCE vs. TEMPERATURE
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-|   PIN | NAME          | FUNCTION                                                                                                                                                                                                                                                                                                                                                                          |
-|-------|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | RESET         | Active-Low Reset Output goes low whenever V CC falls below the reset threshold in internal thresh- old programming mode, or RESET IN falls below 1.30V in external threshold programming mode. RESET remains low for 200ms typ after the threshold is exceeded on power-up.                                                                                                       |
-|     2 | RESET         | Reset is the inverse of RESET .                                                                                                                                                                                                                                                                                                                                                   |
-|     3 | V CC          | Input Supply Voltage                                                                                                                                                                                                                                                                                                                                                              |
-|     4 | RESET IN/ INT | Reset-Input/Internal-Mode Select. Connect this input to GND to select internal threshold mode. Select external programming mode by pulling this input 600mV or higher through an external volt- age divider.                                                                                                                                                                      |
-|     5 | LLIN/REF OUT  | Low-Line Input/Reference Output connects directly to the low-line comparator in external program- ming mode (RESET IN/ INT ≥ 600mV). Connects directly to the internal 1.30V reference in internal threshold mode (RESET IN/ INT ≤ 60mV).                                                                                                                                         |
-|     6 | OVO           | Overvoltage Comparator Output goes low when OVI is greater than 1.30V. This is an uncommitted comparator and has no effect on any other internal circuitry.                                                                                                                                                                                                                       |
-|     7 | OVI           | Inverting Input to the Overvoltage Comparator. When OVI is greater than 1.30V, OVO goes low. Connect OVI to GND or V CC when not used.                                                                                                                                                                                                                                            |
-|     8 | SWT           | Set Watchdog-Timeout Input. Connect this input to V CC to select the default 1.6sec watchdog timeout period. Connect a capacitor between this input and GND to select another watchdog- timeout period. Watchdog timeout period = k x (capacitor value in nF)mV, where k = 27 for V CC = 5V and k = 16.2 for V CC = 3V. If the watchdog function is unused, connect SWT to V CC . |
-|     9 | MR            | Manual-Reset Input. This input can be tied to an external momentary pushbutton switch, or to a logic gate output. Internally pulled up to V CC .                                                                                                                                                                                                                                  |
-|    10 | LOW LINE      | Low-Line Output. LOWLINE goes low 120mV above the reset threshold in internal threshold mode, or when LLIN/REFOUT goes below 1.30V in external programming mode.                                                                                                                                                                                                                  |
-|    11 | WDI           | Watchdog Input. If WDI remains either high or low for longer than the watchdog timeout period, WDPO pulses low and WDO goes low. WDO remains low until the next transition at WDI. Connect to GND or V CC if unused.                                                                                                                                                              |
-|    12 | GND           | Ground                                                                                                                                                                                                                                                                                                                                                                            |
-|    13 | CE OUT        | Chip-Enable Output. CE OUT goes low only when CE IN is low and reset is not asserted. If CE IN is low when reset is asserted, CE OUT will stay low for 15µs or until CE IN goes high, whichever occurs first.                                                                                                                                                                     |
-|    14 | CE IN         | Chip-Enable Input-the input to the chip-enable transmission gate. Connect to GND or V CC if not used.                                                                                                                                                                                                                                                                             |
-|    15 | WDO           | Watchdog Output. WDO goes low if WDI remains either high or low longer than the watchdog time- out period. WDO returns high on the next transition at WDI.                                                                                                                                                                                                                        |
-|    16 | WDPO          | Watchdog-Pulse Output. Upon the absence of a transition at WDI, WDPO will pulse low for a mini- mum of 500µs. WDPO precedes WDO by typically 70ns.                                                                                                                                                                                                                                |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | RESET | Active-Low Reset Output goes low whenever V CC falls below the reset threshold in internal thresh- old programming mode, or RESET IN falls below 1.30V in external threshold programming mode. RESET remains low for 200ms typ after the threshold is exceeded on power-up. |
+| 2 | RESET | Reset is the inverse of RESET . |
+| 3 | V CC | Input Supply Voltage |
+| 4 | RESET IN/ INT | Reset-Input/Internal-Mode Select. Connect this input to GND to select internal threshold mode. Select external programming mode by pulling this input 600mV or higher through an external volt- age divider. |
+| 5 | LLIN/REF OUT | Low-Line Input/Reference Output connects directly to the low-line comparator in external program- ming mode (RESET IN/ INT ≥ 600mV). Connects directly to the internal 1.30V reference in internal threshold mode (RESET IN/ INT ≤ 60mV). |
+| 6 | OVO | Overvoltage Comparator Output goes low when OVI is greater than 1.30V. This is an uncommitted comparator and has no effect on any other internal circuitry. |
+| 7 | OVI | Inverting Input to the Overvoltage Comparator. When OVI is greater than 1.30V, OVO goes low. Connect OVI to GND or V CC when not used. |
+| 8 | SWT | Set Watchdog-Timeout Input. Connect this input to V CC to select the default 1.6sec watchdog timeout period. Connect a capacitor between this input and GND to select another watchdog- timeout period. Watchdog timeout period = k x (capacitor value in nF)mV, where k = 27 for V CC = 5V and k = 16.2 for V CC = 3V. If the watchdog function is unused, connect SWT to V CC . |
+| 9 | MR | Manual-Reset Input. This input can be tied to an external momentary pushbutton switch, or to a logic gate output. Internally pulled up to V CC . |
+| 10 | LOW LINE | Low-Line Output. LOWLINE goes low 120mV above the reset threshold in internal threshold mode, or when LLIN/REFOUT goes below 1.30V in external programming mode. |
+| 11 | WDI | Watchdog Input. If WDI remains either high or low for longer than the watchdog timeout period, WDPO pulses low and WDO goes low. WDO remains low until the next transition at WDI. Connect to GND or V CC if unused. |
+| 12 | GND | Ground |
+| 13 | CE OUT | Chip-Enable Output. CE OUT goes low only when CE IN is low and reset is not asserted. If CE IN is low when reset is asserted, CE OUT will stay low for 15µs or until CE IN goes high, whichever occurs first. |
+| 14 | CE IN | Chip-Enable Input-the input to the chip-enable transmission gate. Connect to GND or V CC if not used. |
+| 15 | WDO | Watchdog Output. WDO goes low if WDI remains either high or low longer than the watchdog time- out period. WDO returns high on the next transition at WDI. |
+| 16 | WDPO | Watchdog-Pulse Output. Upon the absence of a transition at WDI, WDPO will pulse low for a mini- mum of 500µs. WDPO precedes WDO by typically 70ns. |
 
 <!-- image -->
 
@@ -543,23 +543,23 @@ Figure 13. Maximum Transient Duration Without Causing a Reset Pulse vs. Reset-Co
 
 ## \_Ordering Information (continued)
 
-| PART**      | TEMP. RANGE     | PIN-PACKAGE    |
-|-------------|-----------------|----------------|
-| MAX792_EPE  | -40°C to +85°C  | 16 Plastic DIP |
-| MAX792_ESE  | -40°C to +85°C  | 16 Narrow SO   |
-| MAX792_EJE  | -40°C to +85°C  | 16 CERDIP      |
-| MAX792_MJE  | -55°C to +125°C | 16 CERDIP      |
-| MAX820 _CPE | -0°C to +70°C   | 16 Plastic DIP |
-| MAX820_CSE  | -0°C to +70°C   | 16 Narrow SO   |
-| MAX820_EPE  | -40°C to +85°C  | 16 Plastic DIP |
-| MAX820_ESE  | -40°C to +85°C  | 16 Narrow SO   |
-| MAX820_EJE  | -40°C to +85°C  | 16 CERDIP      |
-| MAX820_MJE  | -55°C to +125°C | 16 CERDIP      |
+| PART** | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX792_EPE | -40°C to +85°C | 16 Plastic DIP |
+| MAX792_ESE | -40°C to +85°C | 16 Narrow SO |
+| MAX792_EJE | -40°C to +85°C | 16 CERDIP |
+| MAX792_MJE | -55°C to +125°C | 16 CERDIP |
+| MAX820 _CPE | -0°C to +70°C | 16 Plastic DIP |
+| MAX820_CSE | -0°C to +70°C | 16 Narrow SO |
+| MAX820_EPE | -40°C to +85°C | 16 Plastic DIP |
+| MAX820_ESE | -40°C to +85°C | 16 Narrow SO |
+| MAX820_EJE | -40°C to +85°C | 16 CERDIP |
+| MAX820_MJE | -55°C to +125°C | 16 CERDIP |
 
 Devices in PDIP, SO and µMAX packages are available in both leaded and lead-free packaging. Specify lead free by adding the + symbol at the end of the part number when ordering. Lead free not available for CERDIP package.
 
-| SUFFIX    | RESET THRESHOLD (V)      |
-|-----------|--------------------------|
+| SUFFIX | RESET THRESHOLD (V) |
+| - | - |
 | L M T S R | 4.62 4.37 3.06 2.91 2.61 |
 
 <!-- image -->

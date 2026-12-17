@@ -76,8 +76,8 @@ Low-Cost 2-Wire Battery Monitor with Ratiometric A/D Inputs Evaluation Kit
 
 + Denotes lead(Pb)-free and RoHS compliant.
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2746EVKIT+ | EV Kit |
 
 Windows XP is a registered trademark of Microsoft Corp.
@@ -210,6 +210,6 @@ for  easy  import  into  a  spreadsheet.  The  most  recent  50  samples  are  d
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                          | PAGES CHANGED   |
-|-----------------|------------------------------------------------------|-----------------|
-| 10/09           | Changed the part number from DS2746K to DS2746EVKIT. | All             |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 10/09 | Changed the part number from DS2746K to DS2746EVKIT. | All |

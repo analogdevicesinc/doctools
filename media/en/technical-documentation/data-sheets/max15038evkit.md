@@ -9,21 +9,21 @@ The EV kit can also be used to evaluate the MAX15039 step-down regulator.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15038EVKIT+ | EV Kit |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1, C2        |     2 | 22µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226K   |
-| C3, C9        |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K   |
-| C4, C6        |     2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K  |
-| C5            |     1 | 2.2µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C225K |
-| C7, C13       |     0 | Not installed, ceramic capacitors (0603)                           |
-| C8            |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223K  |
-| C10           |     1 | 560pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H561K    |
-| C11           |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K   |
-| C12           |     1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H330CT     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 22µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226K |
+| C3, C9 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C4, C6 | 2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103K |
+| C5 | 1 | 2.2µF ±10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C225K |
+| C7, C13 | 0 | Not installed, ceramic capacitors (0603) |
+| C8 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223K |
+| C10 | 1 | 560pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H561K |
+| C11 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K |
+| C12 | 1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H330CT |
 
 ## Features
 
@@ -42,25 +42,25 @@ The EV kit can also be used to evaluate the MAX15039 step-down regulator.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C14           |     0 | Not installed, ceramic capacitor (0805)                          |
-| C15           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
-| IN, OUT, PGND |     3 | Noninsulated banana jack connectors                              |
-| JU1, JU2      |     2 | 2-pin headers                                                    |
-| JU3, JU4, JU5 |     3 | 3-pin headers                                                    |
-| L1            |     1 | 0.47µH, 8.3m Ω , 9.0A inductor (7.7mm x 7mm) TOKO FDV0620-R47    |
-| R1            |     1 | 2.2 Ω ±5% resistor (0603)                                        |
-| R2            |     1 | 10k Ω ±5% resistor (0603)                                        |
-| R3            |     1 | 1k Ω ±5% resistor (0603)                                         |
-| R4            |     1 | 2.67k Ω ±1% resistor (0603)                                      |
-| R5            |     1 | 20k Ω ±5% resistor (0603)                                        |
-| R6            |     1 | 158 Ω ±1% resistor (0603)                                        |
-| R7            |     1 | 49.9k Ω ±1% resistor (0603)                                      |
-| R8, R9        |     0 | Not installed, resistors (0603)                                  |
-| U1            |     1 | 2MHz buck controller (24 TQFN-EP*) Maxim MAX15038ETG+            |
-| -             |     5 | Shunts (JU1-JU5)                                                 |
-| -             |     1 | PCB: MAX15038 EVALUATION KIT+                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 0 | Not installed, ceramic capacitor (0805) |
+| C15 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
+| IN, OUT, PGND | 3 | Noninsulated banana jack connectors |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3, JU4, JU5 | 3 | 3-pin headers |
+| L1 | 1 | 0.47µH, 8.3m Ω , 9.0A inductor (7.7mm x 7mm) TOKO FDV0620-R47 |
+| R1 | 1 | 2.2 Ω ±5% resistor (0603) |
+| R2 | 1 | 10k Ω ±5% resistor (0603) |
+| R3 | 1 | 1k Ω ±5% resistor (0603) |
+| R4 | 1 | 2.67k Ω ±1% resistor (0603) |
+| R5 | 1 | 20k Ω ±5% resistor (0603) |
+| R6 | 1 | 158 Ω ±1% resistor (0603) |
+| R7 | 1 | 49.9k Ω ±1% resistor (0603) |
+| R8, R9 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | 2MHz buck controller (24 TQFN-EP*) Maxim MAX15038ETG+ |
+| - | 5 | Shunts (JU1-JU5) |
+| - | 1 | PCB: MAX15038 EVALUATION KIT+ |
 
 *EP = Exposed pad.
 
@@ -97,11 +97,11 @@ JU5: Pins 2-3 (forced-PWM mode)
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX15038 or MAX15039 when contacting these component suppliers.
 
@@ -140,17 +140,17 @@ Table 1. Regulator Enable (JU1)
 
 ## Evaluating Other Output Voltages
 
-| SHUNT POSITION   | EN PIN CONNECTION                   | MAX15038 FUNCTION   |
-|------------------|-------------------------------------|---------------------|
-| Not installed    | Pulled up to IN through resistor R2 | Enabled             |
-| Installed        | GND                                 | Disabled            |
+| SHUNT POSITION | EN PIN CONNECTION | MAX15038 FUNCTION |
+| - | - | - |
+| Not installed | Pulled up to IN through resistor R2 | Enabled |
+| Installed | GND | Disabled |
 
 Table 2. Reference Voltage (JU2)
 
-| SHUNT POSITION   | REFIN PIN CONNECTION               | REFERENCE VOLTAGE                                       |
-|------------------|------------------------------------|---------------------------------------------------------|
-| Installed        | U1 SS pin                          | Internal 0.6V reference                                 |
-| Not installed    | REF_IN PCB pad through resistor R3 | User-supplied reference voltage Range: 0V to (VDD - 2V) |
+| SHUNT POSITION | REFIN PIN CONNECTION | REFERENCE VOLTAGE |
+| - | - | - |
+| Installed | U1 SS pin | Internal 0.6V reference |
+| Not installed | REF_IN PCB pad through resistor R3 | User-supplied reference voltage Range: 0V to (VDD - 2V) |
 
 ## Reference Voltage (REFIN)
 
@@ -192,24 +192,24 @@ The MAX15038 IC's three functional modes (forced PWM, monotonic startup, and ski
 
 Table 3. Output-Voltage Selection (JU3, JU4)
 
-| SHUNT POSITION (JU3)   | CTL1 PIN CONNECTION   | SHUNT POSITION (JU4)   | CTL2 PIN CONNECTION   | V OUT (V)                             | V OUT (V) WHEN USING EXTERNAL V REFIN        |
-|------------------------|-----------------------|------------------------|-----------------------|---------------------------------------|----------------------------------------------|
-| 2-3                    | GND                   | 2-3                    | GND                   | 0.6V* or 0.6V < V OUT ≤ 0.9 x V IN ** | V REFIN * or V REFIN < V OUT ≤ 0.9 x V IN ** |
-| 1-2                    | VDD                   | 1-2                    | VDD                   | 0.7                                   | V REFIN x (7/6)                              |
-| 2-3                    | GND                   | Not installed          | Unconnected           | 0.8                                   | V REFIN x (4/3)                              |
-| 2-3                    | GND                   | 1-2                    | VDD                   | 1.0                                   | V REFIN x (5/3)                              |
-| Not installed          | Unconnected           | 2-3                    | GND                   | 1.2                                   | V REFIN x 2                                  |
-| Not installed          | Unconnected           | Not installed          | Unconnected           | 1.5                                   | V REFIN x 2.5                                |
-| Not installed          | Unconnected           | 1-2                    | VDD                   | 1.8                                   | V REFIN x 3                                  |
-| 1-2                    | VDD                   | 2-3                    | GND                   | 2.0                                   | V REFIN x (10/3)                             |
+| SHUNT POSITION (JU3) | CTL1 PIN CONNECTION | SHUNT POSITION (JU4) | CTL2 PIN CONNECTION | V OUT (V) | V OUT (V) WHEN USING EXTERNAL V REFIN |
+| - | - | - | - | - | - |
+| 2-3 | GND | 2-3 | GND | 0.6V* or 0.6V < V OUT ≤ 0.9 x V IN ** | V REFIN * or V REFIN < V OUT ≤ 0.9 x V IN ** |
+| 1-2 | VDD | 1-2 | VDD | 0.7 | V REFIN x (7/6) |
+| 2-3 | GND | Not installed | Unconnected | 0.8 | V REFIN x (4/3) |
+| 2-3 | GND | 1-2 | VDD | 1.0 | V REFIN x (5/3) |
+| Not installed | Unconnected | 2-3 | GND | 1.2 | V REFIN x 2 |
+| Not installed | Unconnected | Not installed | Unconnected | 1.5 | V REFIN x 2.5 |
+| Not installed | Unconnected | 1-2 | VDD | 1.8 | V REFIN x 3 |
+| 1-2 | VDD | 2-3 | GND | 2.0 | V REFIN x (10/3) |
 
 ## Table 4. Mode Selection (JU5)
 
-| SHUNT POSITION   | MODE PIN CONNECTION   | MAX15038 IC FUNCTIONAL MODE                         |
-|------------------|-----------------------|-----------------------------------------------------|
-| 2-3              | GND                   | Forced PWM                                          |
-| Not installed    | Unconnected           | Forced PWM, monotonic startup into prebiased output |
-| 1-2              | VDD                   | Skip, monotonic startup into prebiased output       |
+| SHUNT POSITION | MODE PIN CONNECTION | MAX15038 IC FUNCTIONAL MODE |
+| - | - | - |
+| 2-3 | GND | Forced PWM |
+| Not installed | Unconnected | Forced PWM, monotonic startup into prebiased output |
+| 1-2 | VDD | Skip, monotonic startup into prebiased output |
 
 ## Evaluating Other Switching Frequencies (FREQ)
 
@@ -275,10 +275,10 @@ Figure 6. MAX15038 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                          | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 12/08           | Initial release                                                                                                                      | -               |
-|                 1 | 5/10            | Updated the Detailed Description of Hardware , Reference Voltage (REFIN) , and Evaluating Other Output Voltages sections and Table 3 | 2, 3, 4         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/08 | Initial release | - |
+| 1 | 5/10 | Updated the Detailed Description of Hardware , Reference Voltage (REFIN) , and Evaluating Other Output Voltages sections and Table 3 | 2, 3, 4 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

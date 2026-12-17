@@ -89,11 +89,11 @@ where V INU is the input voltage at that the device requires to turn on.
 
 ## Table 1. Regulator Enable (EN/UVLO) Description (JU1)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17633B EV KIT OUTPUT                                 |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2              | Connected to VIN                                           | Enabled                                                 |
-| Not Installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17633B EV KIT OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VIN | Enabled |
+| Not Installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 *Default position
 
@@ -111,11 +111,11 @@ The  internal oscillator  of  the  MAX17633B  can  be synchronized  to  an  exte
 
 Table 2. MODE/SYNC Description (JU2)
 
-| SHUNT POSITION   | MODE/SYNC PIN       | MAX17633B EV KIT OUTPUT   |
-|------------------|---------------------|---------------------------|
-| 1-2              | Connected to INTVCC | DCM mode of operation     |
-| 2-3*             | Connected to SGND   | PWM mode of operation     |
-| Not Installed    | Unconnected         | PFM model of operation    |
+| SHUNT POSITION | MODE/SYNC PIN | MAX17633B EV KIT OUTPUT |
+| - | - | - |
+| 1-2 | Connected to INTVCC | DCM mode of operation |
+| 2-3* | Connected to SGND | PWM mode of operation |
+| Not Installed | Unconnected | PFM model of operation |
 
 *Default position
 
@@ -169,8 +169,8 @@ Evaluates: MAX17633
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17633BEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -181,38 +181,38 @@ Evaluates: MAX17633
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE               |
-|-----------------|-----------------------|
-| Coilcraft, Inc. | www.coilcraft.com     |
-| Murata Americas | www.murata.com        |
-| Panasonic Corp. | www.panasonic.com     |
-| TDK Corp.       | www.component.tdk.com |
-| Venkel Ltd.     | www.venkel.com        |
-| SullinsCorp     | www.sullinscorp.com   |
-| Taiyo Yuden     | www.t-yuden.com       |
-| Vishay Dale     | www.vishay.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| TDK Corp. | www.component.tdk.com |
+| Venkel Ltd. | www.venkel.com |
+| SullinsCorp | www.sullinscorp.com |
+| Taiyo Yuden | www.t-yuden.com |
+| Vishay Dale | www.vishay.com |
 
 Note: Indicate that you are using the MAX17633B IC when contacting these component suppliers.
 
 ## MAX17633B EV Kit Bill of Materials
 
-|   S.NO | Ref Designator   | Value          | Description                       | Package                 | Manufacterer Part No.   | Manufacterer     |   Qty |
-|--------|------------------|----------------|-----------------------------------|-------------------------|-------------------------|------------------|-------|
-|      1 | C1, C10          | 2.2UF          | SMT Capacitor-X7R/50V             | 1206                    | GRM31CR71H225KA88       | Murata           |     2 |
-|      2 | C2               | 2.2UF          | SMT Capacitor-X7R/6.3V            | 0603                    | CGA3E1X7R0J225K080      | TDK              |     1 |
-|      3 | C3               | 5600PF         | SMT Capacitor-X7R/25V             | 0402                    | GRM155R71E562KA01       | Murata           |     1 |
-|      4 | C4, C7           | 22UF           | SMT Capacitor-X7R/10V             | 1210                    | GRM32ER71A226K          | Murata           |     2 |
-|      5 | C5               | 0.1UF          | SMT Capacitor-X7R/16V             | 0402                    | GCM155R71C104KA55       | Murata           |     1 |
-|      6 | C6               | 10UF           | SMT Aluminum-Electrolytic-X7R/50V | 6.6mm x 6.6mm x 6.1mm   | EEE-FK1H100P            | Panasonic        |     1 |
-|      7 | C11              | 0.1UF          | SMT Capacitor-X7R/100V            | 0603                    | CC0603KRX7R0BB104       | Yageo            |     1 |
-|      8 | C17              | 0.1UF          | SMT Capacitor-X7R/25V             | 0402                    | GRM155R71E104KE14       | Murata           |     1 |
-|      9 | JU1,JU2          | -              | 3-pin header                      | -                       | GRPB031VWVN-RC          | SULLINS          |     2 |
-|     10 | L1               | 6.8UH          | SMT Inductor                      | 5.48mm x 5.28mm x 5.1mm | XAL5050-682ME           | Coilcraft        |     1 |
-|     11 | R1               | 3.32M          | SMT Resistor                      | 0402                    | Generic                 | Generic          |     1 |
-|     12 | R2               | 787K           | SMT Resistor                      | 0402                    | Generic                 | Generic          |     1 |
-|     13 | R7,R3            | 0R             | SMT Resistor                      | 0402                    | Generic                 | Generic          |     1 |
-|     14 | R6               | 10K            | SMT Resistor                      | 0402                    | Generic                 | Generic          |     1 |
-|     15 | U1               | 4.5V-36V, 3.5A | Buck Converter                    | 20-Pin TQFN 4mmx4mm     | MAX17633BATP+           | MAXIM INTEGRATED |     1 |
+| S.NO | Ref Designator | Value | Description | Package | Manufacterer Part No. | Manufacterer | Qty |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C10 | 2.2UF | SMT Capacitor-X7R/50V | 1206 | GRM31CR71H225KA88 | Murata | 2 |
+| 2 | C2 | 2.2UF | SMT Capacitor-X7R/6.3V | 0603 | CGA3E1X7R0J225K080 | TDK | 1 |
+| 3 | C3 | 5600PF | SMT Capacitor-X7R/25V | 0402 | GRM155R71E562KA01 | Murata | 1 |
+| 4 | C4, C7 | 22UF | SMT Capacitor-X7R/10V | 1210 | GRM32ER71A226K | Murata | 2 |
+| 5 | C5 | 0.1UF | SMT Capacitor-X7R/16V | 0402 | GCM155R71C104KA55 | Murata | 1 |
+| 6 | C6 | 10UF | SMT Aluminum-Electrolytic-X7R/50V | 6.6mm x 6.6mm x 6.1mm | EEE-FK1H100P | Panasonic | 1 |
+| 7 | C11 | 0.1UF | SMT Capacitor-X7R/100V | 0603 | CC0603KRX7R0BB104 | Yageo | 1 |
+| 8 | C17 | 0.1UF | SMT Capacitor-X7R/25V | 0402 | GRM155R71E104KE14 | Murata | 1 |
+| 9 | JU1,JU2 | - | 3-pin header | - | GRPB031VWVN-RC | SULLINS | 2 |
+| 10 | L1 | 6.8UH | SMT Inductor | 5.48mm x 5.28mm x 5.1mm | XAL5050-682ME | Coilcraft | 1 |
+| 11 | R1 | 3.32M | SMT Resistor | 0402 | Generic | Generic | 1 |
+| 12 | R2 | 787K | SMT Resistor | 0402 | Generic | Generic | 1 |
+| 13 | R7,R3 | 0R | SMT Resistor | 0402 | Generic | Generic | 1 |
+| 14 | R6 | 10K | SMT Resistor | 0402 | Generic | Generic | 1 |
+| 15 | U1 | 4.5V-36V, 3.5A | Buck Converter | 20-Pin TQFN 4mmx4mm | MAX17633BATP+ | MAXIM INTEGRATED | 1 |
 
 Evaluates: MAX17633
 
@@ -268,10 +268,10 @@ MAX17633B EV Kit - Bottom Silkcreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                  | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------|-----------------|
-|                 0 | 5/18            | Initial release                                              | -               |
-|                 1 | 8/18            | Updated part number to MAX17633BEVKIT# and Bill of Materials | 1-14            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/18 | Initial release | - |
+| 1 | 8/18 | Updated part number to MAX17633BEVKIT# and Bill of Materials | 1-14 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

@@ -3,14 +3,14 @@
 
 The MAX9737 evaluation kit (EV kit) is a fully assembled and tested PCB that configures the MAX9737 mono 7W Class D amplifier to drive an 8 Ω speaker for audio applications. The EV kit operates from an 8V to 28V DC power supply and is configured for +13.6dB gain. The MAX9737 EV kit accepts a single-ended input signal and provides differential outputs for the speaker.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                             |
-|-----------------|-------|-----------------------------------------------------------------------------------------|
-| C1-C4           |     4 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K TDK C2012X7R1H105K    |
-| C5              |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K   |
-| C6              |     1 | 0.47µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E474K TDK C1608X7R1E474K  |
-| C7, C8, C9, C18 |     4 | 1µF ±10%, 10V X7R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X7R1A105K    |
-| C10, C11        |     0 | Not installed, capacitors (0603)                                                        |
-| C12-C16         |     5 | 0.15µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H154K TDK C2012X7R1H154K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K TDK C2012X7R1H105K |
+| C5 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C6 | 1 | 0.47µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E474K TDK C1608X7R1E474K |
+| C7, C8, C9, C18 | 4 | 1µF ±10%, 10V X7R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X7R1A105K |
+| C10, C11 | 0 | Not installed, capacitors (0603) |
+| C12-C16 | 5 | 0.15µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H154K TDK C2012X7R1H154K |
 
 <!-- image -->
 
@@ -28,34 +28,34 @@ The MAX9737 evaluation kit (EV kit) is a fully assembled and tested PCB that con
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9737EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                         |
-|-------------------------|-------|-----------------------------------------------------------------------------------------------------|
-| C17                     |     1 | 100µF ±20%, 50V aluminum electrolytic capacitor (8mm x 11.5mm) Panasonic EEUFM1H101 SANYO 50ME100CA |
-| D1                      |     1 | 4.3V, 20mA zener diode (SOT23) Central Semi CMPZ5229B (Top Mark: C8D)                               |
-| FB1                     |     1 | Ferrite bead, 22 Ω at 100MHz, 10m Ω DCR, 6A (0805) Murata BLM21PG220SN1D                            |
-| FOUT+, FOUT-, PGND, VDD |     4 | Binding posts Johnson 111-2223-001 Mouser 530-111-2223-001                                          |
-| IN                      |     1 | Phono jack, side entry, PCB mount (white) CUI Inc. RCJ-043                                          |
-| JU1                     |     1 | 2-pin header                                                                                        |
-| JU2                     |     1 | 3-pin header                                                                                        |
-| L1, L2                  |     2 | 15µH ±20%, 3.1A inductors Sumida CDRH104RNP-150NC                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C17 | 1 | 100µF ±20%, 50V aluminum electrolytic capacitor (8mm x 11.5mm) Panasonic EEUFM1H101 SANYO 50ME100CA |
+| D1 | 1 | 4.3V, 20mA zener diode (SOT23) Central Semi CMPZ5229B (Top Mark: C8D) |
+| FB1 | 1 | Ferrite bead, 22 Ω at 100MHz, 10m Ω DCR, 6A (0805) Murata BLM21PG220SN1D |
+| FOUT+, FOUT-, PGND, VDD | 4 | Binding posts Johnson 111-2223-001 Mouser 530-111-2223-001 |
+| IN | 1 | Phono jack, side entry, PCB mount (white) CUI Inc. RCJ-043 |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| L1, L2 | 2 | 15µH ±20%, 3.1A inductors Sumida CDRH104RNP-150NC |
 
 1
 
 ## MAX9737 Evaluation Kit
 
-| DESIGNATION    |   QTY | DESCRIPTION                              |
-|----------------|-------|------------------------------------------|
-| OUT+, OUT-, PC |     3 | PCB mini test points, 20mA Keystone 5000 |
-| R1, R2         |     2 | 20k Ω ±1% resistors (0603)               |
-| R3, R4         |     2 | 0 Ω ±5% resistors (0805)                 |
-| R5, R6         |     2 | 15 Ω ±5% resistors (1206)                |
-| R7             |     1 | 10k Ω ±5% resistor (0603)                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OUT+, OUT-, PC | 3 | PCB mini test points, 20mA Keystone 5000 |
+| R1, R2 | 2 | 20k Ω ±1% resistors (0603) |
+| R3, R4 | 2 | 0 Ω ±5% resistors (0805) |
+| R5, R6 | 2 | 15 Ω ±5% resistors (1206) |
+| R7 | 1 | 10k Ω ±5% resistor (0603) |
 
 ## Procedure
 
@@ -68,14 +68,14 @@ The MAX9737 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9737 when contacting these component suppliers.
 
@@ -109,11 +109,11 @@ where AV is the desired voltage gain. Choose R2 between 10k Ω and 50k Ω . Ch
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| R8            |     1 | 100k Ω ±5% resistor (0603)                                |
-| U1            |     1 | Mono 7W Class D amplifier (24 TQFN-EP*) Maxim MAX9737ETJ+ |
-| -             |     1 | PCB: MAX9737 Evaluation Kit+                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8 | 1 | 100k Ω ±5% resistor (0603) |
+| U1 | 1 | Mono 7W Class D amplifier (24 TQFN-EP*) Maxim MAX9737ETJ+ |
+| - | 1 | PCB: MAX9737 Evaluation Kit+ |
 
 *EP = Exposed pad.
 
@@ -141,10 +141,10 @@ Although component selection for the output filter is dependent on speaker-wire 
 
 Table 1. Recommended EMI Filter Components for 8 Ω Loads
 
-| COMPONENT   | DESCRIPTION                                                                            |
-|-------------|----------------------------------------------------------------------------------------|
-| R3, R4      | Ferrite beads, 600 Ω at 100MHz, 150m Ω DCR, 2A (0805) Würth 742792040                  |
-| C10, C11    | 330pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H331K TDK C1608X7R1H331K |
+| COMPONENT | DESCRIPTION |
+| - | - |
+| R3, R4 | Ferrite beads, 600 Ω at 100MHz, 150m Ω DCR, 2A (0805) Würth 742792040 |
+| C10, C11 | 330pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H331K TDK C1608X7R1H331K |
 
 ## Jumper Selection
 
@@ -154,10 +154,10 @@ The MAX9737 features a mute function to mute the audio output of the EV kit. Pla
 
 ## Table 2. JU1 Jumper Selection ( MUTE )
 
-| SHUNT POSITION   | MAX9737 MUTE PIN CONNECTED TO   | AUDIO OUTPUT     |
-|------------------|---------------------------------|------------------|
-| Installed*       | DVDD                            | Normal operation |
-| Not installed    | PGND (through resistor R8)      | Muted            |
+| SHUNT POSITION | MAX9737 MUTE PIN CONNECTED TO | AUDIO OUTPUT |
+| - | - | - |
+| Installed* | DVDD | Normal operation |
+| Not installed | PGND (through resistor R8) | Muted |
 
 ## Digital Inputs Power Supply (DVDD)
 
@@ -165,10 +165,10 @@ The MAX9737 EV kit operates from a DC power supply between 8V and 28V. This powe
 
 Table 3. JU2 Jumper Selection (DVDD)
 
-| SHUNT POSITION   | MAX9737 DVDD REGULATED TO   | EV KIT DIGITAL INPUT POWER   |
-|------------------|-----------------------------|------------------------------|
-| 1-2*             | 5V                          | On                           |
-| 2-3              | 0V                          | Off                          |
+| SHUNT POSITION | MAX9737 DVDD REGULATED TO | EV KIT DIGITAL INPUT POWER |
+| - | - | - |
+| 1-2* | 5V | On |
+| 2-3 | 0V | Off |
 
 *Default position.
 

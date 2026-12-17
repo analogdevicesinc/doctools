@@ -5,17 +5,17 @@ The MAX3580 evaluation kit (EV kit) simplifies evaluation of  the  MAX3580 direc
 
 This document provides a list of equipment required to evaluate the device, a straightforward test procedure to verify functionality, a description of the EV kit circuit, the circuit schematic, a bill of materials (BOM) for the kit, and artwork for each layer of the printed-circuit board (PCB).
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                                         |
-|------------------------------------------------------|-------|-----------------------------------------------------|
-| C136, C147, C149, C151, C156, C162, C178             |     7 | 10nF ±10% capacitors (0603) Murata GRM188R71H103K   |
-| C137                                                 |     1 | 47pF ±5% capacitor (0603) Murata GRM1885C1H470J     |
-| C138, C143, C153, C157, C160, C164                   |     6 | 1000pF ±10% capacitors (0603) Murata GRM188R71H102K |
-| C139, C163                                           |     2 | 27pF ±5% capacitors (0603) Murata GRM1885C1H270J    |
-| C140, C141, C145, C159, C165, C169, C177, C179, C180 |     0 | Not installed, capacitors                           |
-| C142, C148, C152, C158, C166, C168, C170, C171       |     8 | 100nF ±10% capacitors (0603) Murata GRM188R71E104K  |
-| C146, C154                                           |     2 | 2.2µF ±10% capacitors (0603) Murata GRM188R61A225K  |
-| C150, C155                                           |     2 | 2200pF ±10% capacitors (0603) Murata GRM188R71H222K |
-| C161                                                 |     1 | 470nF ±10% capacitor (0603) Murata GRM188R61A474K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C136, C147, C149, C151, C156, C162, C178 | 7 | 10nF ±10% capacitors (0603) Murata GRM188R71H103K |
+| C137 | 1 | 47pF ±5% capacitor (0603) Murata GRM1885C1H470J |
+| C138, C143, C153, C157, C160, C164 | 6 | 1000pF ±10% capacitors (0603) Murata GRM188R71H102K |
+| C139, C163 | 2 | 27pF ±5% capacitors (0603) Murata GRM1885C1H270J |
+| C140, C141, C145, C159, C165, C169, C177, C179, C180 | 0 | Not installed, capacitors |
+| C142, C148, C152, C158, C166, C168, C170, C171 | 8 | 100nF ±10% capacitors (0603) Murata GRM188R71E104K |
+| C146, C154 | 2 | 2.2µF ±10% capacitors (0603) Murata GRM188R61A225K |
+| C150, C155 | 2 | 2200pF ±10% capacitors (0603) Murata GRM188R71H222K |
+| C161 | 1 | 470nF ±10% capacitor (0603) Murata GRM188R61A474K |
 
 <!-- image -->
 
@@ -32,61 +32,61 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP RANGE     | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX3580EVKIT+ | -40°C to +85°C | 32 QFN-EP*   |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3580EVKIT+ | -40°C to +85°C | 32 QFN-EP* |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C167          |     1 | 10µF ±10% tantalum capacitor (C-case) AVX TAJC106K016                                      |
-| C172-C176     |     5 | 330pF ±5% capacitors (0603) Murata GRM1885C1H331J                                          |
-| J30, J31      |     2 | BNC PCB receptacle (jack) post terminals, 4 legs, 433 mils (11.0mm) Amphenol 31-5329-52RFX |
-| J33           |     0 | Not installed                                                                              |
-| J34           |     1 | DB25 horizontal male PCB connector AMP HD-20 Series 5747238-4                              |
-| J35, J36      |     2 | SMA end-launch jack receptacles, 0.062in Johnson 142-0701-801                              |
-| JP34-JP40     |     0 | Not installed                                                                              |
-| JP41-JP44     |     4 | In-line headers, 100-mil center Sullins PEC36SAAN                                          |
-| L13           |     1 | 390nH ±5% CS inductor (0603) Coilcraft 0603CS-R39XJL                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C167 | 1 | 10µF ±10% tantalum capacitor (C-case) AVX TAJC106K016 |
+| C172-C176 | 5 | 330pF ±5% capacitors (0603) Murata GRM1885C1H331J |
+| J30, J31 | 2 | BNC PCB receptacle (jack) post terminals, 4 legs, 433 mils (11.0mm) Amphenol 31-5329-52RFX |
+| J33 | 0 | Not installed |
+| J34 | 1 | DB25 horizontal male PCB connector AMP HD-20 Series 5747238-4 |
+| J35, J36 | 2 | SMA end-launch jack receptacles, 0.062in Johnson 142-0701-801 |
+| JP34-JP40 | 0 | Not installed |
+| JP41-JP44 | 4 | In-line headers, 100-mil center Sullins PEC36SAAN |
+| L13 | 1 | 390nH ±5% CS inductor (0603) Coilcraft 0603CS-R39XJL |
 
 ## MAX3580 Evaluation Kit
 
-| DESIGNATION                                   |   QTY | DESCRIPTION                                      |
-|-----------------------------------------------|-------|--------------------------------------------------|
-| L14                                           |     1 | 68nH ±5% inductor (0603) Coilcraft 0603CS-68NXJL |
-| L15, L16                                      |     0 | Not installed, inductors                         |
-| R112, R123, R127, R128                        |     4 | 1k Ω ±5% resistors (0603)                        |
-| R113, R114, R115, R120, R121                  |     5 | 100 Ω ±5% resistors (0603)                       |
-| R116, R117, R118, R125, R126, R136            |     6 | 2.7k Ω ±5% resistors (0603)                      |
-| R119                                          |     1 | 270 Ω ±5% resistor (0603)                        |
-| R122, R133, R137                              |     3 | 10k Ω ±5% resistors (0603)                       |
-| R124, R129                                    |     2 | 5.1k Ω ±5% resistors (0603)                      |
-| R130, R131, R132, R134, R140-R145, R147, R148 |     0 | Not installed, resistors                         |
-| R135, R146                                    |     2 | 0 Ω ±5% resistors (0603)                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L14 | 1 | 68nH ±5% inductor (0603) Coilcraft 0603CS-68NXJL |
+| L15, L16 | 0 | Not installed, inductors |
+| R112, R123, R127, R128 | 4 | 1k Ω ±5% resistors (0603) |
+| R113, R114, R115, R120, R121 | 5 | 100 Ω ±5% resistors (0603) |
+| R116, R117, R118, R125, R126, R136 | 6 | 2.7k Ω ±5% resistors (0603) |
+| R119 | 1 | 270 Ω ±5% resistor (0603) |
+| R122, R133, R137 | 3 | 10k Ω ±5% resistors (0603) |
+| R124, R129 | 2 | 5.1k Ω ±5% resistors (0603) |
+| R130, R131, R132, R134, R140-R145, R147, R148 | 0 | Not installed, resistors |
+| R135, R146 | 2 | 0 Ω ±5% resistors (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                 |
-|-----------------------------------|-------|-------------------------------------------------------------|
-| R138, R139                        |     2 | 49.9 Ω ±1% resistors (0603)                                 |
-| U13, U14                          |     2 | MAX4453ESA+ single-supply op amps with rail-to-rail outputs |
-| U15                               |     1 | MAX3580ETI+                                                 |
-| U16                               |     1 | Hex buffer/driver Texas Instruments SN74LV07ADB             |
-| Y4                                |     1 | 20MHz crystal Citizen America HCM49- 20.000MABJ-UT          |
-| FREF3, MUX3                       |     0 | Not installed                                               |
-| I-3, I+3, Q-3, Q+3, J28, J29, J32 |     7 | PC mini (red) Keystone 5000                                 |
-| -                                 |     2 | Shorting jumpers (JP42, JP43) Sullins SSC02SYAN             |
-| -                                 |     1 | PCB: MAX3580EVKIT+                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R138, R139 | 2 | 49.9 Ω ±1% resistors (0603) |
+| U13, U14 | 2 | MAX4453ESA+ single-supply op amps with rail-to-rail outputs |
+| U15 | 1 | MAX3580ETI+ |
+| U16 | 1 | Hex buffer/driver Texas Instruments SN74LV07ADB |
+| Y4 | 1 | 20MHz crystal Citizen America HCM49- 20.000MABJ-UT |
+| FREF3, MUX3 | 0 | Not installed |
+| I-3, I+3, Q-3, Q+3, J28, J29, J32 | 7 | PC mini (red) Keystone 5000 |
+| - | 2 | Shorting jumpers (JP42, JP43) Sullins SSC02SYAN |
+| - | 1 | PCB: MAX3580EVKIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER               | PHONE        | FAX          | WEBSITE           |
-|------------------------|--------------|--------------|-------------------|
-| AVX Corp.              | 843-448-9411 | 843-448-7139 | www.avxcorp.com   |
-| Coilcraft Inc.         | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
-| Murata Mfg. Co., Ltd.  | 770-436-1300 | 770-436-3030 | www.murata.com    |
-| Texas Instruments Inc. | 800-336-5236 | -            | www.ti.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX Corp. | 843-448-9411 | 843-448-7139 | www.avxcorp.com |
+| Coilcraft Inc. | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Texas Instruments Inc. | 800-336-5236 | - | www.ti.com |
 
 Note: Indicate that you are using the MAX3580 when contacting these component suppliers.
 

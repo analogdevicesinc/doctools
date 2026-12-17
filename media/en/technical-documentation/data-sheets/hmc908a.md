@@ -37,23 +37,23 @@ image rejection mixer eliminates the need for a filter following the LNA, and re
 
 ## TABLE OF CONTENTS
 
-| Features ..............................................................................................                                 |   1 |
-|-----------------------------------------------------------------------------------------------------------------------------------------|-----|
-| Applications.......................................................................................                                     |   1 |
-| Functional Block Diagram ..............................................................                                                 |   1 |
-| General Description.........................................................................                                            |   1 |
-| Revision History ...............................................................................                                        |   2 |
-| Specifications.....................................................................................                                     |   3 |
-| Absolute Maximum Ratings............................................................                                                    |   4 |
-| Solder Profile.................................................................................                                         |   4 |
-| Thermal Resistance ......................................................................                                               |   4 |
-| ESD Caution..................................................................................                                           |   4 |
-| Pin Configuration and Function Descriptions.............................                                                                |   5 |
-| Interface Schematics.....................................................................                                               |   5 |
-| Typical Performance Characteristics .............................................                                                       |   6 |
-| Downconverter Performance: IF OUT = 100 MHz, Upper Sideband (Low-Side LO).............................................................  |   6 |
-| Downconverter Performance: IF OUT = 100 MHz, Lower Sideband (High-Side LO)............................................................  |   8 |
-| Downconverter Performance: IF OUT = 3500 MHz, Upper Sideband (Low-Side LO)............................................................. |   9 |
+| Features .............................................................................................. | 1 |
+| - | - |
+| Applications....................................................................................... | 1 |
+| Functional Block Diagram .............................................................. | 1 |
+| General Description......................................................................... | 1 |
+| Revision History ............................................................................... | 2 |
+| Specifications..................................................................................... | 3 |
+| Absolute Maximum Ratings............................................................ | 4 |
+| Solder Profile................................................................................. | 4 |
+| Thermal Resistance ...................................................................... | 4 |
+| ESD Caution.................................................................................. | 4 |
+| Pin Configuration and Function Descriptions............................. | 5 |
+| Interface Schematics..................................................................... | 5 |
+| Typical Performance Characteristics ............................................. | 6 |
+| Downconverter Performance: IF OUT = 100 MHz, Upper Sideband (Low-Side LO)............................................................. | 6 |
+| Downconverter Performance: IF OUT = 100 MHz, Lower Sideband (High-Side LO)............................................................ | 8 |
+| Downconverter Performance: IF OUT = 3500 MHz, Upper Sideband (Low-Side LO)............................................................. | 9 |
 
 ## REVISION HISTORY
 
@@ -61,22 +61,22 @@ image rejection mixer eliminates the need for a filter following the LNA, and re
 
 ## Data Sheet
 
-| Downconverter Performance: IF OUT = 3500 MHz, Lower Sideband (High-Side LO).......................................................... 11             |
-|------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Downconverter Performance: IF OUT = 3500 MHz, Lower Sideband (High-Side LO).......................................................... 11 |
+| - |
 | Downconverter Performance: IF Bandwidth, Upper Sideband (Low-Side LO)............................................................................ 13 |
 | Downconverter Performance: IF Bandwidth, Lower Sideband (High-Side LO)........................................................................... 16 |
-| Amplitude/Phase Balance, Downconverter............................ 19                                                                                |
-| Isolation and Return Loss ......................................................... 20                                                               |
-| Spurious Output Performance.................................................. 21                                                                     |
-| Theory of Operation ...................................................................... 22                                                        |
-| LO Driver Amplifier .................................................................. 22                                                            |
-| Mixer............................................................................................ 22                                                 |
-| LNA.............................................................................................. 22                                                 |
-| Applications Information.............................................................. 23                                                            |
-| 25                                                                                                                                                   |
-| Performance at Lower IF Frequencies.....................................                                                                             |
-| Outline Dimensions....................................................................... 26                                                         |
-| Ordering Guide .......................................................................... 26                                                         |
+| Amplitude/Phase Balance, Downconverter............................ 19 |
+| Isolation and Return Loss ......................................................... 20 |
+| Spurious Output Performance.................................................. 21 |
+| Theory of Operation ...................................................................... 22 |
+| LO Driver Amplifier .................................................................. 22 |
+| Mixer............................................................................................ 22 |
+| LNA.............................................................................................. 22 |
+| Applications Information.............................................................. 23 |
+| 25 |
+| Performance at Lower IF Frequencies..................................... |
+| Outline Dimensions....................................................................... 26 |
+| Ordering Guide .......................................................................... 26 |
 
 ## SPECIFICATIONS
 
@@ -84,42 +84,42 @@ TA = 25°C, LO drive level = 0 dBm, VD1 = VD2 = 3 V , VD3 = 5 V . All measuremen
 
 Table 1.
 
-| Parameter                                  | Test Conditions/Comments          | Min   | Typ   |   Max | Unit    |
-|--------------------------------------------|-----------------------------------|-------|-------|-------|---------|
-| FREQUENCY                                  |                                   |       |       |       |         |
-| Radio Frequency (RF)                       |                                   | 9     |       |    12 | GHz     |
-| Intermediate Frequency (IF) Output         |                                   | DC    |       |   3.5 | GHz     |
-| LO Input                                   |                                   | 8.5   |       |  15.5 | GHz     |
-| LO DRIVE LEVEL                             |                                   | -4    | 0     |    +6 | dBm     |
-| RF PERFORMANCE                             |                                   |       |       |       |         |
-| Downconverter (IF OUT ), IF OUT = 100 MHz  | Upper sideband                    |       |       |       |         |
-| Conversion Gain                            |                                   | 8     | 11    |       | dB      |
-| Image Rejection                            |                                   | 15    | 25    |       | dB      |
-| Input Third-Order Intercept (IP3)          |                                   | -3    | 0     |       | dBm     |
-| Input Second-Order Intercept (IP2)         |                                   |       | 31    |       |         |
-| Input 1 dB Compression Point (P1dB)        |                                   |       | -8    |       | dBm     |
-| Noise Figure                               |                                   |       | 2     |   3.5 | dB      |
-| Downconverter (IF OUT ), IF OUT = 3500 MHz | Lower sideband                    |       |       |       |         |
-| Conversion Gain                            |                                   | 7     | 9     |       | dB      |
-| Image Rejection                            |                                   | 18    | 30    |       | dB      |
-| Input IP3                                  |                                   | -3    | +1    |       | dBm     |
-| Input IP2                                  |                                   |       | 27    |       |         |
-| Input P1dB                                 |                                   |       | -9    |       | dBm     |
-| Noise Figure                               |                                   |       | 3     |       | dB      |
-| Amplitude Balance                          | Taken without external 90° hybrid |       | ±1    |       | dB      |
-| Phase Balance                              | Taken without external 90° hybrid |       | ±6    |       | Degrees |
-| Isolation                                  | Taken without external 90° hybrid |       |       |       |         |
-| LO to RF                                   |                                   | 36    | 46    |       | dB      |
-| LO to IF                                   |                                   | 17    | 26    |       | dB      |
-| RF to IF                                   |                                   |       | 5     |       | dB      |
-| Return Loss                                | Taken without external 90° hybrid |       |       |       |         |
-| LO                                         |                                   |       | 12    |       | dB      |
-| RF                                         |                                   |       | 18    |       | dB      |
-| IF1                                        |                                   |       | 12    |       | dB      |
-| IF2                                        |                                   |       | 10    |       | dB      |
-| SUPPLIES                                   |                                   |       |       |       |         |
-| Supply Current of RF LNA (I D1 + I D2 )    | VD1=VD2=3V                        |       | 53    |    85 | mA      |
-| Supply Current of LO Amplifier (I D3 )     | VD3 = 5V                          |       | 100   |   125 | mA      |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| FREQUENCY |  |  |  |  |  |
+| Radio Frequency (RF) |  | 9 |  | 12 | GHz |
+| Intermediate Frequency (IF) Output |  | DC |  | 3.5 | GHz |
+| LO Input |  | 8.5 |  | 15.5 | GHz |
+| LO DRIVE LEVEL |  | -4 | 0 | +6 | dBm |
+| RF PERFORMANCE |  |  |  |  |  |
+| Downconverter (IF OUT ), IF OUT = 100 MHz | Upper sideband |  |  |  |  |
+| Conversion Gain |  | 8 | 11 |  | dB |
+| Image Rejection |  | 15 | 25 |  | dB |
+| Input Third-Order Intercept (IP3) |  | -3 | 0 |  | dBm |
+| Input Second-Order Intercept (IP2) |  |  | 31 |  |  |
+| Input 1 dB Compression Point (P1dB) |  |  | -8 |  | dBm |
+| Noise Figure |  |  | 2 | 3.5 | dB |
+| Downconverter (IF OUT ), IF OUT = 3500 MHz | Lower sideband |  |  |  |  |
+| Conversion Gain |  | 7 | 9 |  | dB |
+| Image Rejection |  | 18 | 30 |  | dB |
+| Input IP3 |  | -3 | +1 |  | dBm |
+| Input IP2 |  |  | 27 |  |  |
+| Input P1dB |  |  | -9 |  | dBm |
+| Noise Figure |  |  | 3 |  | dB |
+| Amplitude Balance | Taken without external 90° hybrid |  | ±1 |  | dB |
+| Phase Balance | Taken without external 90° hybrid |  | ±6 |  | Degrees |
+| Isolation | Taken without external 90° hybrid |  |  |  |  |
+| LO to RF |  | 36 | 46 |  | dB |
+| LO to IF |  | 17 | 26 |  | dB |
+| RF to IF |  |  | 5 |  | dB |
+| Return Loss | Taken without external 90° hybrid |  |  |  |  |
+| LO |  |  | 12 |  | dB |
+| RF |  |  | 18 |  | dB |
+| IF1 |  |  | 12 |  | dB |
+| IF2 |  |  | 10 |  | dB |
+| SUPPLIES |  |  |  |  |  |
+| Supply Current of RF LNA (I D1 + I D2 ) | VD1=VD2=3V |  | 53 | 85 | mA |
+| Supply Current of LO Amplifier (I D3 ) | VD3 = 5V |  | 100 | 125 | mA |
 
 <!-- image -->
 
@@ -127,24 +127,24 @@ Table 1.
 
 Table 2
 
-| Parameter                                                                     | Rating          |
-|-------------------------------------------------------------------------------|-----------------|
-| RF Input Power                                                                | 5 dBm           |
-| IFx Input Power (LO = 10 dBm, RF = -10 dBm)                                   | 15.5dBm         |
-| LO Input Power                                                                | 20 dBm          |
-| VD1,VD2                                                                       | 4.0V            |
-| VD3                                                                           | 5.5V            |
-| IFx Source or Sink Current                                                    | 5mA             |
-| Maximum Junction Temperature (T J )                                           | 175°C           |
-| Lifetime at MaximumT J                                                        | >1 × 10 6 hours |
-| Continuous Power Dissipation, P DISS 1 (T A =85°C, Derate 9.56mW/°CAbove85°C) | 0.65W           |
-| Operating Temperature Range                                                   | -40°C to +85°C  |
-| Storage Temperature Range                                                     | -65°C to +150°C |
-| Lead Temperature (Soldering 60 sec)                                           | 260°C           |
-| Moisture Sensitivity Level (MSL) 2                                            | MSL3            |
-| Electrostatic Discharge (ESD) Sensitivity                                     |                 |
-| Human Body Model (HBM)                                                        | 250V            |
-| Field Induced Charged Device Model (FICDM)                                    | 1250V           |
+| Parameter | Rating |
+| - | - |
+| RF Input Power | 5 dBm |
+| IFx Input Power (LO = 10 dBm, RF = -10 dBm) | 15.5dBm |
+| LO Input Power | 20 dBm |
+| VD1,VD2 | 4.0V |
+| VD3 | 5.5V |
+| IFx Source or Sink Current | 5mA |
+| Maximum Junction Temperature (T J ) | 175°C |
+| Lifetime at MaximumT J | >1 × 10 6 hours |
+| Continuous Power Dissipation, P DISS 1 (T A =85°C, Derate 9.56mW/°CAbove85°C) | 0.65W |
+| Operating Temperature Range | -40°C to +85°C |
+| Storage Temperature Range | -65°C to +150°C |
+| Lead Temperature (Soldering 60 sec) | 260°C |
+| Moisture Sensitivity Level (MSL) 2 | MSL3 |
+| Electrostatic Discharge (ESD) Sensitivity |  |
+| Human Body Model (HBM) | 250V |
+| Field Induced Charged Device Model (FICDM) | 1250V |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -164,9 +164,9 @@ Thermal performance is directly linked to PCB design and operating environment. 
 
 ## Table 3. Thermal Resistance
 
-| PackageType 1   |   θ JA |   θ JC | Unit   |
-|-----------------|--------|--------|--------|
-| E-32-1          |     46 |     71 | °C/W   |
+| PackageType 1 | θ JA | θ JC | Unit |
+| - | - | - | - |
+| E-32-1 | 46 | 71 | °C/W |
 
 - 1  Test Condition 1: JEDEC standard JESD51-2.
 
@@ -187,16 +187,16 @@ Figure 3. Pin Configuration
 
 Table 4. Pin Function Descriptions
 
-| Pin No.                               | Mnemonic     | Description                                                                                                                                                                                                                 |
-|---------------------------------------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 5,7to9,13to 16, 22 to 27, 30 to 32 | NIC          | No Internal Connection. These pins are not connected internally.                                                                                                                                                            |
-| 2, 4, 10, 12, 17, 19, 21              | GND          | Ground Connect. These pins and package bottom must be connected to RF and dc ground.                                                                                                                                        |
-| 3                                     | RF           | Radio Frequency Port. This pin is ac-coupled and matched to 50 Ω.                                                                                                                                                           |
-| 6                                     | VD3          | Power Supply for LO Amplifier.                                                                                                                                                                                              |
-| 11                                    | LO           | Local Oscillator Port. The pin is ac-coupled and matched to 50 Ω.                                                                                                                                                           |
-| 18                                    | IF2          | Second Quadrature Intermediate Frequency Output Pin. For applications not requiring operation to dc, use an off chip dc blocking capacitor. For operation to dc, these pinsmust not sourceorsinkmorethan5mA of current.     |
-| 20                                    | IF1          | First Quadrature Intermediate Frequency Output Pin. For applications not requiring operation to dc, use an off chip dc blocking capacitor. For operation to dc, these pins must not source or sink more than5mA of current. |
-| 28, 29                                | VD2,VD1 EPAD | Power Supply for RF Low Noise Amplifier. Exposed Pad. The exposed pad must be connected to the RF and dc ground.                                                                                                            |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1, 5,7to9,13to 16, 22 to 27, 30 to 32 | NIC | No Internal Connection. These pins are not connected internally. |
+| 2, 4, 10, 12, 17, 19, 21 | GND | Ground Connect. These pins and package bottom must be connected to RF and dc ground. |
+| 3 | RF | Radio Frequency Port. This pin is ac-coupled and matched to 50 Ω. |
+| 6 | VD3 | Power Supply for LO Amplifier. |
+| 11 | LO | Local Oscillator Port. The pin is ac-coupled and matched to 50 Ω. |
+| 18 | IF2 | Second Quadrature Intermediate Frequency Output Pin. For applications not requiring operation to dc, use an off chip dc blocking capacitor. For operation to dc, these pinsmust not sourceorsinkmorethan5mA of current. |
+| 20 | IF1 | First Quadrature Intermediate Frequency Output Pin. For applications not requiring operation to dc, use an off chip dc blocking capacitor. For operation to dc, these pins must not source or sink more than5mA of current. |
+| 28, 29 | VD2,VD1 EPAD | Power Supply for RF Low Noise Amplifier. Exposed Pad. The exposed pad must be connected to the RF and dc ground. |
 
 ## INTERFACE SCHEMATICS
 
@@ -588,44 +588,44 @@ All values are in decibels below the LO power level measured at the RF port. N/A
 
 ## Table 5. LO Harmonics at RF
 
-|                    |   N×LOSpurat RF Port (dBc) |   N×LOSpurat RF Port (dBc) |   N×LOSpurat RF Port (dBc) |   N×LOSpurat RF Port (dBc) |
-|--------------------|----------------------------|----------------------------|----------------------------|----------------------------|
-| LO Frequency (MHz) |                          1 |                          2 |                          3 |                          4 |
-| 8500               |                         43 |                         50 |                         52 |                         68 |
-| 9000               |                         43 |                         46 |                         57 |                         65 |
-| 9500               |                         44 |                         52 |                         57 |                         78 |
-| 10,000             |                         45 |                         57 |                         60 |                         66 |
-| 10,500             |                         47 |                         78 |                         58 |                         66 |
-| 11,000             |                         51 |                         80 |                         59 |                         67 |
-| 11,500             |                         57 |                         61 |                         52 |                         68 |
-| 12,000             |                         49 |                         64 |                         49 |                         78 |
-| 12,500             |                         49 |                         72 |                         56 |                         86 |
+|  | N×LOSpurat RF Port (dBc) | N×LOSpurat RF Port (dBc) | N×LOSpurat RF Port (dBc) | N×LOSpurat RF Port (dBc) |
+| - | - | - | - | - |
+| LO Frequency (MHz) | 1 | 2 | 3 | 4 |
+| 8500 | 43 | 50 | 52 | 68 |
+| 9000 | 43 | 46 | 57 | 65 |
+| 9500 | 44 | 52 | 57 | 78 |
+| 10,000 | 45 | 57 | 60 | 66 |
+| 10,500 | 47 | 78 | 58 | 66 |
+| 11,000 | 51 | 80 | 59 | 67 |
+| 11,500 | 57 | 61 | 52 | 68 |
+| 12,000 | 49 | 64 | 49 | 78 |
+| 12,500 | 49 | 72 | 56 | 86 |
 
 ## Downconverter, M × N, Upper Sideband
 
 RF = 10.6 GHz, LO = 10.5 GHz, RF power = -20 dBm, and LO power = 0 dBm, data taken without external hybrid. Mixer spurious products are measured in dBc from the IF output power level. (M × RF) - (N × LO) values are positive. N/A means not applicable.
 
-|      |    | N×LO   |   N×LO |   N×LO |   N×LO | N×LO   |
-|------|----|--------|--------|--------|--------|--------|
-|      |    | 0      |      1 |      2 |      3 | 4      |
-| M×RF |  0 | N/A    |     14 |     38 |     48 | N/A    |
-| M×RF |  1 | 14     |      0 |     38 |     45 | 71     |
-| M×RF |  2 | 66     |     57 |     55 |     57 | 84     |
-| M×RF |  3 | 78     |     84 |     73 |     56 | 69     |
-| M×RF |  4 | N/A    |     83 |     83 |     89 | 95     |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 |
+| M×RF | 0 | N/A | 14 | 38 | 48 | N/A |
+| M×RF | 1 | 14 | 0 | 38 | 45 | 71 |
+| M×RF | 2 | 66 | 57 | 55 | 57 | 84 |
+| M×RF | 3 | 78 | 84 | 73 | 56 | 69 |
+| M×RF | 4 | N/A | 83 | 83 | 89 | 95 |
 
 ## Downconverter, M × N, Lower Sideband
 
 RF = 10.4 GHz, LO = 10.5 GHz, RF power = -20 dBm, and LO power = 0 dBm, data taken without external hybrid. Mixer spurious products are measured in dBc from the IF output power level. (M × RF) - (N × LO) values are positive. N/A means not applicable.
 
-|      |    | N×LO   |   N×LO |   N×LO |   N×LO | N×LO   |
-|------|----|--------|--------|--------|--------|--------|
-|      |    | 0      |      1 |      2 |      3 | 4      |
-| M×RF |  0 | N/A    |     15 |     39 |     45 | N/A    |
-| M×RF |  1 | 12     |      0 |     41 |     47 | 70     |
-| M×RF |  2 | 69     |     55 |     53 |     57 | 85     |
-| M×RF |  3 | 75     |     83 |     72 |     51 | 69     |
-| M×RF |  4 | N/A    |     82 |     82 |     89 | 89     |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 |
+| M×RF | 0 | N/A | 15 | 39 | 45 | N/A |
+| M×RF | 1 | 12 | 0 | 41 | 47 | 70 |
+| M×RF | 2 | 69 | 55 | 53 | 57 | 85 |
+| M×RF | 3 | 75 | 83 | 72 | 51 | 69 |
+| M×RF | 4 | N/A | 82 | 82 | 89 | 89 |
 
 ## THEORY OF OPERATION
 
@@ -681,17 +681,17 @@ Figure 82. EV1HMC908ALC5 Evaluation PCB Top Layer
 
 Table 6. Bill of Materials for the EV1HMC908ALC5 Evaluation PCB
 
-| Reference Designator   | Description                                                                                                         |
-|------------------------|---------------------------------------------------------------------------------------------------------------------|
-| 08-050536 1            | Evaluation board, 2 EV1HMC908ALC5.                                                                                  |
-| J1, J2                 | PCB mount Subminiature Version A (SMA) RF connectors, SRI connector gage. J1 connects to RF, and J2 connects to LO. |
-| J3, J4                 | PCB mount SMA connectors, Johnson SMA connectors. J3 connects to IF1, and J4 connects to IF2.                       |
-| J5, J6, J7             | DC Mill-Max pins. J5 connects to VD1, J6 connects to VD2, and J7 connects to VD3.                                   |
-| C1, C2, C3             | 100 pF capacitor, 0402 package.                                                                                     |
-| C4, C5, C6             | 1000 pF capacitor, 0402 package.                                                                                    |
-| C7, C8, C9             | 2.2 µF capacitor, Tantalum Case A.                                                                                  |
-| R1, R2                 | 0 Ωresistor, 0402 package.                                                                                          |
-| U1                     | Device under test, HMC908A.                                                                                         |
+| Reference Designator | Description |
+| - | - |
+| 08-050536 1 | Evaluation board, 2 EV1HMC908ALC5. |
+| J1, J2 | PCB mount Subminiature Version A (SMA) RF connectors, SRI connector gage. J1 connects to RF, and J2 connects to LO. |
+| J3, J4 | PCB mount SMA connectors, Johnson SMA connectors. J3 connects to IF1, and J4 connects to IF2. |
+| J5, J6, J7 | DC Mill-Max pins. J5 connects to VD1, J6 connects to VD2, and J7 connects to VD3. |
+| C1, C2, C3 | 100 pF capacitor, 0402 package. |
+| C4, C5, C6 | 1000 pF capacitor, 0402 package. |
+| C7, C8, C9 | 2.2 µF capacitor, Tantalum Case A. |
+| R1, R2 | 0 Ωresistor, 0402 package. |
+| U1 | Device under test, HMC908A. |
 
 ## PERFORMANCE AT LOWER IF FREQUENCIES
 
@@ -713,8 +713,8 @@ Figure 84. 32-Terminal Ceramic Leadless Chip Carrier (LCC)
 
 ## ORDERING GUIDE
 
-| Model 1                                               | Temperature Range                            | Package Body Material                           | Lead Finish    | Package Description                                                                      | Package Option       |
-|-------------------------------------------------------|----------------------------------------------|-------------------------------------------------|----------------|------------------------------------------------------------------------------------------|----------------------|
+| Model 1 | Temperature Range | Package Body Material | Lead Finish | Package Description | Package Option |
+| - | - | - | - | - | - |
 | HMC908ALC5 HMC908ALC5TR HMC908ALC5TR-R5 EV1HMC908ALC5 | -40°C to +85°C -40°C to +85°C -40°C to +85°C | Alumina Ceramic Alumina Ceramic Alumina Ceramic | Gold Gold Gold | 32-Terminal Ceramic LCC 32-Terminal Ceramic LCC 32-Terminal Ceramic LCC Evaluation Board | E-32-1 E-32-1 E-32-1 |
 
 <!-- image -->

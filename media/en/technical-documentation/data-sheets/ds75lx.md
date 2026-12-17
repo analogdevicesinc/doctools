@@ -44,12 +44,12 @@ Digital Thermometer and Thermostat with Extended Addressing
 
 ## ORDERING INFORMATION
 
-| PART        | TEMP RANGE      | PIN PACKAGE                 |
-|-------------|-----------------|-----------------------------|
-| DS75LXS+    | -55°C to +125°C | 8 SO (150 mils)             |
+| PART | TEMP RANGE | PIN PACKAGE |
+| - | - | - |
+| DS75LXS+ | -55°C to +125°C | 8 SO (150 mils) |
 | DS75LXS+T&R | -55°C to +125°C | 8 SO (150 mils), 2500 Piece |
-| DS75LXU+    | -55°C to +125°C | 8 µSOP (µMAX)               |
-| DS75LXU+T&R | -55°C to +125°C | 8 µSOP (µMAX), 3000 Piece   |
+| DS75LXU+ | -55°C to +125°C | 8 µSOP (µMAX) |
+| DS75LXU+T&R | -55°C to +125°C | 8 µSOP (µMAX), 3000 Piece |
 
 T&amp;R denotes tape-and-reel.
 
@@ -71,61 +71,61 @@ The  Dallas  Semiconductor  DS75LX  is  built  to  the  highest  quality  standa
 
 (1.7V ≤ VDD ≤ 3.7V, TA = -55°C to +125°C.)
 
-| PARAMETER                             | SYMBOL   | CONDITIONS                              | MIN        | MAX        | UNITS   |
-|---------------------------------------|----------|-----------------------------------------|------------|------------|---------|
-| Supply Voltage                        | V DD     | (Note 1)                                | 1.7        | 3.7        | V       |
-| Thermometer Error (Note 2)            | T ERR    | -25°C to +100°C                         |            | ± 2.0      | °C      |
-| Thermometer Error (Note 2)            | T ERR    | -55°C to +125°C                         |            | ± 3.0      | °C      |
-| Input Logic-High SDA, SCL             | V IH     | (Note 3)                                | 0.7 x V DD | V DD + 0.3 | V       |
-| Input Logic-Low SDA, SCL              | V IL     |                                         | V SS - 0.3 | 0.3 x V DD | V       |
-| SDA Output Logic-Low Voltage (Note 3) | V OL1    | 3mA sink current                        | 0          | 0.4        | V       |
-| SDA Output Logic-Low Voltage (Note 3) | V OL2    | 6mA sink current                        | 0          | 0.6        | V       |
-| O.S. Saturation Voltage               | V OL     | 4mA sink current (Notes 2, 3)           |            | 0.8        | V       |
-| Input Current SDA, SCL                |          | 0.4 < V I/O < 0.9V DD                   | -10        | +10        | µA      |
-| I/O Capacitance                       | C I/O    |                                         |            | 10         | pF      |
-| Address Input Sink Current            | I LAH    | A0, A1, or A2 tied to V DD (Notes 4, 5) | 0.2        | 3.5        | µA      |
-| Address Input Source Current          | I LAL    | A0, A1, or A2 tied to GND (Notes 4, 5)  | 0.2        | 3.5        | µA      |
-| Address Voltage High                  | V AH     | (Note 6)                                | V DD - .04 |            | V       |
-| Address Voltage Low                   | V AL     | (Note 6)                                |            | V SS + .04 | V       |
-| Standby Current                       | I DD1    | (Notes 4, 5)                            |            | 13         | µA      |
-| Active Current                        | I DD     | Active temp conversions                 |            | 1000       | µA      |
-| (Notes 1, 4, 5)                       | I DD     | Communication only                      |            | 100        | µA      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | MAX | UNITS |
+| - | - | - | - | - | - |
+| Supply Voltage | V DD | (Note 1) | 1.7 | 3.7 | V |
+| Thermometer Error (Note 2) | T ERR | -25°C to +100°C |  | ± 2.0 | °C |
+| Thermometer Error (Note 2) | T ERR | -55°C to +125°C |  | ± 3.0 | °C |
+| Input Logic-High SDA, SCL | V IH | (Note 3) | 0.7 x V DD | V DD + 0.3 | V |
+| Input Logic-Low SDA, SCL | V IL |  | V SS - 0.3 | 0.3 x V DD | V |
+| SDA Output Logic-Low Voltage (Note 3) | V OL1 | 3mA sink current | 0 | 0.4 | V |
+| SDA Output Logic-Low Voltage (Note 3) | V OL2 | 6mA sink current | 0 | 0.6 | V |
+| O.S. Saturation Voltage | V OL | 4mA sink current (Notes 2, 3) |  | 0.8 | V |
+| Input Current SDA, SCL |  | 0.4 < V I/O < 0.9V DD | -10 | +10 | µA |
+| I/O Capacitance | C I/O |  |  | 10 | pF |
+| Address Input Sink Current | I LAH | A0, A1, or A2 tied to V DD (Notes 4, 5) | 0.2 | 3.5 | µA |
+| Address Input Source Current | I LAL | A0, A1, or A2 tied to GND (Notes 4, 5) | 0.2 | 3.5 | µA |
+| Address Voltage High | V AH | (Note 6) | V DD - .04 |  | V |
+| Address Voltage Low | V AL | (Note 6) |  | V SS + .04 | V |
+| Standby Current | I DD1 | (Notes 4, 5) |  | 13 | µA |
+| Active Current | I DD | Active temp conversions |  | 1000 | µA |
+| (Notes 1, 4, 5) | I DD | Communication only |  | 100 | µA |
 
 ## AC ELECTRICAL CHARACTERISTICS
 
 (1.7V ≤ VDD ≤ 3.7V, TA = -55°C to +125°C.)
 
-| PARAMETER                   | SYMBOL   | CONDITIONS         |   MIN | TYP   |   MAX | UNITS   |
-|-----------------------------|----------|--------------------|-------|-------|-------|---------|
-| Resolution                  | t CONVT  |                    |     9 |       |    12 | Bits    |
-| Temperature Conversion Time |          | 9-bit conversions  |       |       |    25 | ms      |
-| Temperature Conversion Time |          | 10-bit conversions |       |       |    50 | ms      |
-| Temperature Conversion Time |          | 11-bit conversions |       |       |   100 | ms      |
-| Temperature Conversion Time |          | 12-bit conversions |       |       |   200 | ms      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Resolution | t CONVT |  | 9 |  | 12 | Bits |
+| Temperature Conversion Time |  | 9-bit conversions |  |  | 25 | ms |
+| Temperature Conversion Time |  | 10-bit conversions |  |  | 50 | ms |
+| Temperature Conversion Time |  | 11-bit conversions |  |  | 100 | ms |
+| Temperature Conversion Time |  | 12-bit conversions |  |  | 200 | ms |
 
-| SCL Frequency   | f SCL   | 400   | kHz   |
-|-----------------|---------|-------|-------|
+| SCL Frequency | f SCL | 400 | kHz |
+| - | - | - | - |
 
 ## AC ELECTRICAL CHARACTERISTICS (continued)
 
 (1.7V ≤ VDD ≤ 3.7V, TA = -55°C to +125°C.)
 
-| PARAMETER                                           | SYMBOL    | CONDITIONS                  | MIN           |   TYP |   MAX | UNITS   |
-|-----------------------------------------------------|-----------|-----------------------------|---------------|-------|-------|---------|
-| Bus Free Time Between a STOP and START Condition    | t BUF     | (Note 7)                    | 1.3           |       |       | µs      |
-| START and Repeated START Hold Time from Falling SCL | t HD:STA  | (Notes 7, 8)                | 600           |       |       | ns      |
-| Low Period of SCL                                   | t LOW     | (Note 7)                    | 1.3           |       |       | µs      |
-| High Period of SCL                                  | t HIGH    | (Note 7)                    | 0.6           |       |       | µs      |
-| Repeated START Condition Setup Time to Rising SCL   | t SU:STA  | (Note 7)                    | 600           |       |       | ns      |
-| Data-Out Hold Time from Falling SCL                 | t HD:DAT  | (Notes 7, 9)                | 0             |       |   0.9 | µs      |
-| Data-In Setup Time to Rising SCL                    | t SU:DAT  | (Note 7)                    | 100           |       |       | ns      |
-| Rise Time of SDA and SCL (Receive)                  | t R       | (Notes 7, 10)               | 20 + 0.1C B B |       |   300 | ns      |
-| Fall Time of SDA and SCL (Receive)                  | t F       | (Notes 7, 10)               | 20 + 0.1C B B |       |   300 | ns      |
-| Spike Suppression Filter Time (Deglitch Filter)     | t SS      |                             | 0             |       |    50 | ns      |
-| STOP Setup Time to Rising SCL                       | t SU:STO  | (Note 7)                    | 600           |       |       | ns      |
-| Capacitive Load for Each Bus Line                   | C B B     |                             | 400           |   400 |   400 | pF      |
-| Input Capacitance                                   | C I       |                             | 5             |     5 |     5 | pF      |
-| Serial Interface Reset Time                         | t TIMEOUT | SDA time low (Notes 11, 12) | 75            |       |   325 | ms      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Bus Free Time Between a STOP and START Condition | t BUF | (Note 7) | 1.3 |  |  | µs |
+| START and Repeated START Hold Time from Falling SCL | t HD:STA | (Notes 7, 8) | 600 |  |  | ns |
+| Low Period of SCL | t LOW | (Note 7) | 1.3 |  |  | µs |
+| High Period of SCL | t HIGH | (Note 7) | 0.6 |  |  | µs |
+| Repeated START Condition Setup Time to Rising SCL | t SU:STA | (Note 7) | 600 |  |  | ns |
+| Data-Out Hold Time from Falling SCL | t HD:DAT | (Notes 7, 9) | 0 |  | 0.9 | µs |
+| Data-In Setup Time to Rising SCL | t SU:DAT | (Note 7) | 100 |  |  | ns |
+| Rise Time of SDA and SCL (Receive) | t R | (Notes 7, 10) | 20 + 0.1C B B |  | 300 | ns |
+| Fall Time of SDA and SCL (Receive) | t F | (Notes 7, 10) | 20 + 0.1C B B |  | 300 | ns |
+| Spike Suppression Filter Time (Deglitch Filter) | t SS |  | 0 |  | 50 | ns |
+| STOP Setup Time to Rising SCL | t SU:STO | (Note 7) | 600 |  |  | ns |
+| Capacitive Load for Each Bus Line | C B B |  | 400 | 400 | 400 | pF |
+| Input Capacitance | C I |  | 5 | 5 | 5 | pF |
+| Serial Interface Reset Time | t TIMEOUT | SDA time low (Notes 11, 12) | 75 |  | 325 | ms |
 
 Note 1: VDD must be decoupled with a high-quality 0.1µF bypass capacitor. X5R or X7R ceramic surface-mount capacitors are recommended.
 
@@ -153,16 +153,16 @@ Note 12: The DS75LX is available with timeout feature disabled upon special orde
 
 ## PIN DESCRIPTION
 
-|   PIN | NAME   | FUNCTION                                                                                                                                      |
-|-------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | SDA    | Data Input/Output for 2-Wire Serial Communication Port (Open Drain)                                                                           |
-|     2 | SCL    | Clock Input for 2-Wire Serial Communication Port                                                                                              |
-|     3 | O.S.   | Thermostat Output Open Drain                                                                                                                  |
-|     4 | GND    | Ground                                                                                                                                        |
-|     5 | A 2    | Address Input                                                                                                                                 |
-|     6 | A 1    | Address Input                                                                                                                                 |
-|     7 | A 0    | Address Input                                                                                                                                 |
-|     8 | V DD   | Supply Voltage. +1.7V to +3.7V supply pin. V DD must have an external bypass capacitor to GND. 0.1µF X5R or X7R ceramic SMT caps recommended. |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | SDA | Data Input/Output for 2-Wire Serial Communication Port (Open Drain) |
+| 2 | SCL | Clock Input for 2-Wire Serial Communication Port |
+| 3 | O.S. | Thermostat Output Open Drain |
+| 4 | GND | Ground |
+| 5 | A 2 | Address Input |
+| 6 | A 1 | Address Input |
+| 7 | A 0 | Address Input |
+| 8 | V DD | Supply Voltage. +1.7V to +3.7V supply pin. V DD must have an external bypass capacitor to GND. 0.1µF X5R or X7R ceramic SMT caps recommended. |
 
 ## BLOCK DIAGRAM
 
@@ -184,25 +184,25 @@ Bits  3  through  0  of  the  temperature  register  are  hardwired  to  0.  Whe
 
 ## Figure 2. Temperature, TH, and TL Register Format
 
-|         | bit 15   | bit 14   | bit 13   | bit 12   | bit 11   | bit 10   | bit 9   | bit 8   |
-|---------|----------|----------|----------|----------|----------|----------|---------|---------|
-| MS Byte | S        | 2 6      | 2 5      | 2 4      | 2 3      | 2 2      | 2 1     | 2 0     |
-|         | bit 7    | bit 6    | bit 5    | bit 4    | bit 3    | bit 2    | bit 1   | bit 0   |
-| LS Byte | 2 -1     | 2 -2     | 2 -3     | 2 -4     | 0        | 0        | 0       | 0       |
+|  | bit 15 | bit 14 | bit 13 | bit 12 | bit 11 | bit 10 | bit 9 | bit 8 |
+| - | - | - | - | - | - | - | - | - |
+| MS Byte | S | 2 6 | 2 5 | 2 4 | 2 3 | 2 2 | 2 1 | 2 0 |
+|  | bit 7 | bit 6 | bit 5 | bit 4 | bit 3 | bit 2 | bit 1 | bit 0 |
+| LS Byte | 2 -1 | 2 -2 | 2 -3 | 2 -4 | 0 | 0 | 0 | 0 |
 
 Table 1. 12-Bit Resolution Temperature/Data Relationship
 
-|   TEMPERATURE ( ° C) | DIGITAL OUTPUT (BINARY)   | DIGITAL OUTPUT (HEX)   |
-|----------------------|---------------------------|------------------------|
-|                 +125 | 0111 1101 0000 0000       | 7D00h                  |
-|             +25.0625 | 0001 1001 0001 0000       | 1910h                  |
-|              +10.125 | 0000 1010 0010 0000       | 0A20h                  |
-|                 +0.5 | 0000 0000 1000 0000       | 0080h                  |
-|                    0 | 0000 0000 0000 0000       | 0000h                  |
-|                 -0.5 | 1111 1111 1000 0000       | FF80h                  |
-|              -10.125 | 1111 0101 1110 0000       | F5E0h                  |
-|             -25.0625 | 1110 0110 1111 0000       | E6F0h                  |
-|                  -55 | 1100 1001 0000 0000       | C900h                  |
+| TEMPERATURE ( ° C) | DIGITAL OUTPUT (BINARY) | DIGITAL OUTPUT (HEX) |
+| - | - | - |
+| +125 | 0111 1101 0000 0000 | 7D00h |
+| +25.0625 | 0001 1001 0001 0000 | 1910h |
+| +10.125 | 0000 1010 0010 0000 | 0A20h |
+| +0.5 | 0000 0000 1000 0000 | 0080h |
+| 0 | 0000 0000 0000 0000 | 0000h |
+| -0.5 | 1111 1111 1000 0000 | FF80h |
+| -10.125 | 1111 0101 1110 0000 | F5E0h |
+| -25.0625 | 1110 0110 1111 0000 | E6F0h |
+| -55 | 1100 1001 0000 0000 | C900h |
 
 ## Shutdown Mode
 
@@ -240,40 +240,40 @@ The  configuration  register  allows  the  user  to  program  various  DS75LX  o
 
 <!-- image -->
 
-|   MSb | bit 6   | bit 5   | bit 4   | bit 3   | bit 2   | bit 1   | LSb   |
-|-------|---------|---------|---------|---------|---------|---------|-------|
-|     0 | R1      | R0      | F1      | F0      | POL     | TM      | SD    |
+| MSb | bit 6 | bit 5 | bit 4 | bit 3 | bit 2 | bit 1 | LSb |
+| - | - | - | - | - | - | - | - |
+| 0 | R1 | R0 | F1 | F0 | POL | TM | SD |
 
 Table 2. Configuration Register Bit Descriptions
 
-| BIT NAME                              | DESCRIPTION                                                                                                                                                          |
-|---------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 0 Reserved                            | Power-Up State = 0 The master can write to this bit, but it always reads out as a 0.                                                                                 |
-| R1 Conversion Resolution Bit 1        | Power-Up State = 0 Sets conversion resolution (see Table 3).                                                                                                         |
-| R0 Conversion Resolution Bit 0        | Power-Up State = 0 Sets conversion resolution (see Table 3).                                                                                                         |
-| F1 Thermostat Fault Tolerance Bit 1   | Power-Up State = 0 Sets the thermostat fault tolerance (see Table 4).                                                                                                |
-| F0 Thermostat Fault Tolerance Bit 0   | Power-Up State = 0 Sets the thermostat fault tolerance (see Table 4).                                                                                                |
-| POL Thermostat Output (O.S.) Polarity | Power-Up State = 0 POL = 0 -O.S. is active low. POL = 1 -O.S. is active high.                                                                                        |
-| TM Thermostat Operating Mode          | Power-Up State = 0 TM = 0 -Comparator mode. TM = 1 -Interrupt mode. See the Operation-Thermostat section for a detailed description of these modes.                  |
-| SD Shutdown                           | Power-Up State = 0 SD = 0 -Active conversion and thermostat operation. SD = 1 -Shutdown mode. See the Shutdown Mode section for a detailed description of this mode. |
+| BIT NAME | DESCRIPTION |
+| - | - |
+| 0 Reserved | Power-Up State = 0 The master can write to this bit, but it always reads out as a 0. |
+| R1 Conversion Resolution Bit 1 | Power-Up State = 0 Sets conversion resolution (see Table 3). |
+| R0 Conversion Resolution Bit 0 | Power-Up State = 0 Sets conversion resolution (see Table 3). |
+| F1 Thermostat Fault Tolerance Bit 1 | Power-Up State = 0 Sets the thermostat fault tolerance (see Table 4). |
+| F0 Thermostat Fault Tolerance Bit 0 | Power-Up State = 0 Sets the thermostat fault tolerance (see Table 4). |
+| POL Thermostat Output (O.S.) Polarity | Power-Up State = 0 POL = 0 -O.S. is active low. POL = 1 -O.S. is active high. |
+| TM Thermostat Operating Mode | Power-Up State = 0 TM = 0 -Comparator mode. TM = 1 -Interrupt mode. See the Operation-Thermostat section for a detailed description of these modes. |
+| SD Shutdown | Power-Up State = 0 SD = 0 -Active conversion and thermostat operation. SD = 1 -Shutdown mode. See the Shutdown Mode section for a detailed description of this mode. |
 
 Table 3. Resolution Configuration
 
-|   R1 |   R0 |   THERMOMETER RESOLUTION (BITS) |   MAX CONVERSION TIME (ms) |
-|------|------|---------------------------------|----------------------------|
-|    0 |    0 |                               9 |                         25 |
-|    0 |    1 |                              10 |                         50 |
-|    1 |    0 |                              11 |                        100 |
-|    1 |    1 |                              12 |                        200 |
+| R1 | R0 | THERMOMETER RESOLUTION (BITS) | MAX CONVERSION TIME (ms) |
+| - | - | - | - |
+| 0 | 0 | 9 | 25 |
+| 0 | 1 | 10 | 50 |
+| 1 | 0 | 11 | 100 |
+| 1 | 1 | 12 | 200 |
 
 ## Table 4. Fault Tolerance Configuration
 
-|   F1 |   F0 |   CONSECUTIVE OUT-OF-LIMITS CONVERSIONS TO TRIGGER O.S. |
-|------|------|---------------------------------------------------------|
-|    0 |    0 |                                                       1 |
-|    0 |    1 |                                                       2 |
-|    1 |    0 |                                                       4 |
-|    1 |    1 |                                                       6 |
+| F1 | F0 | CONSECUTIVE OUT-OF-LIMITS CONVERSIONS TO TRIGGER O.S. |
+| - | - | - |
+| 0 | 0 | 1 |
+| 0 | 1 | 2 |
+| 1 | 0 | 4 |
+| 1 | 1 | 6 |
 
 ## REGISTER POINTER
 
@@ -285,12 +285,12 @@ Changes to the pointer setting are accomplished as described in the 2-Wire Seria
 
 ## Table 5. Pointer Definition
 
-| REGISTER      |   P1 |   P0 |
-|---------------|------|------|
-| Temperature   |    0 |    0 |
-| Configuration |    0 |    1 |
-| T HYST        |    1 |    0 |
-| T OS          |    1 |    1 |
+| REGISTER | P1 | P0 |
+| - | - | - |
+| Temperature | 0 | 0 |
+| Configuration | 0 | 1 |
+| T HYST | 1 | 0 |
+| T OS | 1 | 1 |
 
 ## 2-WIRE SERIAL DATA BUS
 
@@ -334,9 +334,9 @@ The Address Pins A0-A2 are tri-state inputs. These can be low, high, or floating
 
 <!-- image -->
 
-|   BIT 7 |   BIT 6 |   BIT 5 |   BIT 4 |   BIT 3 |   BIT 2 | BIT 1   | BIT 0   |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-|       0 |       0 |       0 |       0 |       0 |       0 | P1      | P0      |
+| BIT 7 | BIT 6 | BIT 5 | BIT 4 | BIT 3 | BIT 2 | BIT 1 | BIT 0 |
+| - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 0 | P1 | P0 |
 
 ## GENERAL 2-WIRE INFORMATION
 
@@ -348,35 +348,35 @@ The Address Pins A0-A2 are tri-state inputs. These can be low, high, or floating
 
 ## Table 6. Address Configuration
 
-| A2    | A1    | A0    |   ADDRESS |
-|-------|-------|-------|-----------|
-| 0     | 0     | 0     |   1001000 |
-| 0     | 0     | 1     |   1001001 |
-| 0     | 1     | 0     |   1001010 |
-| 0     | 1     | 1     |   1001011 |
-| 0     | 0     | FLOAT |   0101100 |
-| 0     | FLOAT | 0     |   0101000 |
-| 0     | 1     | FLOAT |   0101101 |
-| 0     | FLOAT | 1     |   0101001 |
-| 0     | FLOAT | FLOAT |   0110101 |
-| 1     | 0     | 0     |   1001100 |
-| 1     | 0     | 1     |   1001101 |
-| 1     | 1     | 0     |   1001110 |
-| 1     | 1     | 1     |   1001111 |
-| 1     | 0     | FLOAT |   0101110 |
-| 1     | FLOAT | 0     |   0101010 |
-| 1     | 1     | FLOAT |   0101111 |
-| 1     | FLOAT | 1     |   0101011 |
-| 1     | FLOAT | FLOAT |   0110110 |
-| FLOAT | 0     | 0     |   1110000 |
-| FLOAT | 0     | 1     |   1110010 |
-| FLOAT | 1     | 0     |   1110011 |
-| FLOAT | 1     | 1     |   1110101 |
-| FLOAT | 0     | FLOAT |   1110001 |
-| FLOAT | FLOAT | 0     |   1110110 |
-| FLOAT | 1     | FLOAT |   1110100 |
-| FLOAT | FLOAT | 1     |   1110111 |
-| FLOAT | FLOAT | FLOAT |   0110111 |
+| A2 | A1 | A0 | ADDRESS |
+| - | - | - | - |
+| 0 | 0 | 0 | 1001000 |
+| 0 | 0 | 1 | 1001001 |
+| 0 | 1 | 0 | 1001010 |
+| 0 | 1 | 1 | 1001011 |
+| 0 | 0 | FLOAT | 0101100 |
+| 0 | FLOAT | 0 | 0101000 |
+| 0 | 1 | FLOAT | 0101101 |
+| 0 | FLOAT | 1 | 0101001 |
+| 0 | FLOAT | FLOAT | 0110101 |
+| 1 | 0 | 0 | 1001100 |
+| 1 | 0 | 1 | 1001101 |
+| 1 | 1 | 0 | 1001110 |
+| 1 | 1 | 1 | 1001111 |
+| 1 | 0 | FLOAT | 0101110 |
+| 1 | FLOAT | 0 | 0101010 |
+| 1 | 1 | FLOAT | 0101111 |
+| 1 | FLOAT | 1 | 0101011 |
+| 1 | FLOAT | FLOAT | 0110110 |
+| FLOAT | 0 | 0 | 1110000 |
+| FLOAT | 0 | 1 | 1110010 |
+| FLOAT | 1 | 0 | 1110011 |
+| FLOAT | 1 | 1 | 1110101 |
+| FLOAT | 0 | FLOAT | 1110001 |
+| FLOAT | FLOAT | 0 | 1110110 |
+| FLOAT | 1 | FLOAT | 1110100 |
+| FLOAT | FLOAT | 1 | 1110111 |
+| FLOAT | FLOAT | FLOAT | 0110111 |
 
 ## Writing to the DS75LX
 
@@ -396,10 +396,10 @@ If the pointer is not already pointing to the desired register, the pointer must
 
 (The package drawing(s) in this data sheet may not reflect the most current specifications. For the latest package outline information, go to www.maxim-ic.com/DallasPackInfo .)
 
-| PACKAGE         | DOCUMENT NO.   |
-|-----------------|----------------|
-| 8-Pin SO        | 56-G2008-001   |
-| 8-Pin µSOP/µMAX | 21-0036        |
+| PACKAGE | DOCUMENT NO. |
+| - | - |
+| 8-Pin SO | 56-G2008-001 |
+| 8-Pin µSOP/µMAX | 21-0036 |
 
 Figure 8. 2-Wire Interface Timing
 

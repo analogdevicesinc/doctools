@@ -7,30 +7,30 @@ This data sheet provides a list of equipment required to evaluate the device, a 
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE                   |
-|------------|--------------|---------------------------|
-| Johnson    | 507-833-8822 | www.johnsoncomponents.com |
-| Murata     | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Murata | 770-436-1300 | www.murata.com |
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                  |
-|---------------------|-------|------------------------------------------------------------------------------|
-| C1, C3, C5, C7, C10 |     4 | 22pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H220J            |
-| C2, C4, C6, C8, C9  |     5 | 1000pF ±10%, 50V X7R ceramic capacitors (0402) Murata GRP155R71H102K         |
-| C11, C12, C16       |     0 | Not installed (0603)                                                         |
-| C13, C14, C15       |     3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K          |
-| C17                 |     0 | 0.75pF ±0.1pF, 50V C0G ceramic capacitor (0402) Murata GRP1555C1HR75B        |
-| J1-J5               |     5 | PC-board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
-| R1                  |     1 | 1.2k Ω ±1% resistor (0402)                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5, C7, C10 | 4 | 22pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H220J |
+| C2, C4, C6, C8, C9 | 5 | 1000pF ±10%, 50V X7R ceramic capacitors (0402) Murata GRP155R71H102K |
+| C11, C12, C16 | 0 | Not installed (0603) |
+| C13, C14, C15 | 3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C17 | 0 | 0.75pF ±0.1pF, 50V C0G ceramic capacitor (0402) Murata GRP1555C1HR75B |
+| J1-J5 | 5 | PC-board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| R1 | 1 | 1.2k Ω ±1% resistor (0402) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R2            |     1 | 2k Ω ±1% resistor (0402)                                                                                                                                                                                                       |
-| R3, R4        |     2 | 0 Ω resistors (0402)                                                                                                                                                                                                           |
-| TP1           |     1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent                                                                                                                                                       |
-| TP2           |     1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent                                                                                                                                                     |
-| U1            |     1 | Analog VGA IC (36-pin, 6mm x 6mm thin QFN-EP) Maxim MAX2057ETX NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE PC BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 2k Ω ±1% resistor (0402) |
+| R3, R4 | 2 | 0 Ω resistors (0402) |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent |
+| U1 | 1 | Analog VGA IC (36-pin, 6mm x 6mm thin QFN-EP) Maxim MAX2057ETX NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE PC BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -51,8 +51,8 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE      |
-|--------------|----------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX2057EVKIT | -40°C to +85°C | 36 Thin QFN-EP* |
 
 ## MAX2057 Evaluation Kit

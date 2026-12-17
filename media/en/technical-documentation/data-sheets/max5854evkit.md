@@ -5,34 +5,34 @@ The MAX5854 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 The MAX5854 EV kit can also be used to evaluate the MAX5853 (80Msps) DAC.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1-C6         |     6 | 0.1µF ± 10%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104K or Murata GRM033R60J104K    |
-| C7-C13        |     7 | 0.1µF ± 10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or Taiyo Yuden LMK105BJ104KV |
-| C14, C15      |     2 | 5pF ± 0.25pF, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H050C                             |
-| C16-C21       |     6 | 1µF ± 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K                                |
-| C22-C27       |     6 | 10µF ± 10%, 10V tantalum capacitors (A) AVX TAJA106K010R or Kemet T494A106K010AS               |
-| L1, L2, L3    |     3 | Ferrite bead inductors, 115 Ω at 100MHz (1812) Panasonic EXC-CL4532U1                          |
-| R1-R7, R16    |     8 | 49.9 Ω ± 1% resistors (0603)                                                                   |
-| R8, R12       |     0 | Not installed, resistor (0603)                                                                 |
-| R9            |     1 | 1.91k Ω ± 1% resistor (0603)                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6 | 6 | 0.1µF ± 10%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104K or Murata GRM033R60J104K |
+| C7-C13 | 7 | 0.1µF ± 10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or Taiyo Yuden LMK105BJ104KV |
+| C14, C15 | 2 | 5pF ± 0.25pF, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H050C |
+| C16-C21 | 6 | 1µF ± 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C22-C27 | 6 | 10µF ± 10%, 10V tantalum capacitors (A) AVX TAJA106K010R or Kemet T494A106K010AS |
+| L1, L2, L3 | 3 | Ferrite bead inductors, 115 Ω at 100MHz (1812) Panasonic EXC-CL4532U1 |
+| R1-R7, R16 | 8 | 49.9 Ω ± 1% resistors (0603) |
+| R8, R12 | 0 | Not installed, resistor (0603) |
+| R9 | 1 | 1.91k Ω ± 1% resistor (0603) |
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                                                         |
-|---------------------------------|-------|-----------------------------------------------------------------------------------------------------|
-| R10                             |     1 | 10k Ω ± 5% resistor (0603)                                                                          |
-| R11, R13, R14, R15              |     4 | 1k Ω ± 5% resistors (0603)                                                                          |
-| R17, R18                        |     2 | 100 Ω ± 1% resistors (0603)                                                                         |
-| T1                              |     1 | Transformer (1:1) Mini-Circuits ADTL1-12                                                            |
-| T2, T3, T4                      |     3 | Transformers (1:1) Coilcraft TTWB3010-1                                                             |
-| U1                              |     1 | MAX5854ETL (40-pin thin QFN-EP, 6mm x 6mm)                                                          |
-| U2                              |     1 | Quadruple bus buffer gate with tri-state outputs (14-pin TSSOP-PW) Texas Instruments SN74ALVC125PWR |
-| CLKD, CLKIN, CLKOUT, OUTA, OUTB |     5 | SMA PC-mount vertical connectors                                                                    |
-| J1                              |     1 | 2 x 21 pin surface-mount header Samtec TSM-121-02-S-MT                                              |
-| JU1-JU9                         |     9 | 2-pin headers                                                                                       |
-| None                            |     9 | Shunts (JU1-JU9)                                                                                    |
-| None                            |     1 | MAX5854 PC board                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R10 | 1 | 10k Ω ± 5% resistor (0603) |
+| R11, R13, R14, R15 | 4 | 1k Ω ± 5% resistors (0603) |
+| R17, R18 | 2 | 100 Ω ± 1% resistors (0603) |
+| T1 | 1 | Transformer (1:1) Mini-Circuits ADTL1-12 |
+| T2, T3, T4 | 3 | Transformers (1:1) Coilcraft TTWB3010-1 |
+| U1 | 1 | MAX5854ETL (40-pin thin QFN-EP, 6mm x 6mm) |
+| U2 | 1 | Quadruple bus buffer gate with tri-state outputs (14-pin TSSOP-PW) Texas Instruments SN74ALVC125PWR |
+| CLKD, CLKIN, CLKOUT, OUTA, OUTB | 5 | SMA PC-mount vertical connectors |
+| J1 | 1 | 2 x 21 pin surface-mount header Samtec TSM-121-02-S-MT |
+| JU1-JU9 | 9 | 2-pin headers |
+| None | 9 | Shunts (JU1-JU9) |
+| None | 1 | MAX5854 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,8 +60,8 @@ Features
 
 EP = Exposed pad.
 
-| PART         | TEMP RANGE       | IC PACKAGE     |
-|--------------|------------------|----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX5854EVKIT | 0 ° C to +70 ° C | 40 Thin QFN-EP |
 
 ## MAX5854 Evaluation Kit
@@ -86,17 +86,17 @@ The MAX5854 EV kit is a fully assembled and tested surface-mount board. Follow t
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE         | FAX          | WEBSITE               |
-|---------------|---------------|--------------|-----------------------|
-| AVX           | 843-946-0238  | 843-626-3123 | www.avxcorp.com       |
-| Coilcraft     | 847-639-6400  | 847-639-1469 | www.coilcraft.com     |
-| Kemet         | 864-963-6300  | 864-963-6322 | www.kemet.com         |
-| Mini-Circuits | 718-934-4500  | 718-934-7092 | www.minicircuits.com  |
-| Murata        | 770-436-1300  | 770-436-3030 | www.murata.com        |
-| Panasonic     | 714-373-7366  | 714-737-7323 | www.panasonic.com     |
-| Samtec        | 800-726-8329  | 812-948-5047 | www.samtec.com        |
-| Taiyo Yuden   | 800-348-2496  | 847-925-0899 | www.t-yuden.com       |
-| TDK           | 847- 803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Mini-Circuits | 718-934-4500 | 718-934-7092 | www.minicircuits.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Samtec | 800-726-8329 | 812-948-5047 | www.samtec.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847- 803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX5854 when contacting these component suppliers.
 
@@ -148,10 +148,10 @@ For differential clock mode, connect a shunt on jumper JU9, remove the shunts on
 
 ## Table 1. Input Clock Configuration
 
-| JU1, JU2, AND JU3 SHUNTS POSITION   | JU9 SHUNT POSITION   | EV KIT FUNCTION                                                                                                |
-|-------------------------------------|----------------------|----------------------------------------------------------------------------------------------------------------|
-| Installed                           | Not installed        | Single-ended input clock signal enabled; connect single-ended clock to CLKIN                                   |
-| Not installed                       | Installed            | Differential input clock signal enabled; connect single- ended clock to CLKD, clock signal available at CLKOUT |
+| JU1, JU2, AND JU3 SHUNTS POSITION | JU9 SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Not installed | Single-ended input clock signal enabled; connect single-ended clock to CLKIN |
+| Not installed | Installed | Differential input clock signal enabled; connect single- ended clock to CLKD, clock signal available at CLKOUT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -173,10 +173,10 @@ To evaluate the converter's single-ended outputs, remove the shunts from jumpers
 
 ## Table 2. Analog Output Configuration
 
-| JU5, JU6, JU7, AND JU8 SHUNTS POSITION   | EV KIT FUNCTION                                                                                                                              |
-|------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| Installed                                | Differential analog output signals converted to single-ended signals; output signals available at OUTA and OUTB.                             |
-| Not installed                            | The output signals can be differentially measured at jumpers JU5 and JU6 for channel A output, and jumpers JU7 and JU8 for channel B output. |
+| JU5, JU6, JU7, AND JU8 SHUNTS POSITION | EV KIT FUNCTION |
+| - | - |
+| Installed | Differential analog output signals converted to single-ended signals; output signals available at OUTA and OUTB. |
+| Not installed | The output signals can be differentially measured at jumpers JU5 and JU6 for channel A output, and jumpers JU7 and JU8 for channel B output. |
 
 ## Evaluating the MAX5853
 

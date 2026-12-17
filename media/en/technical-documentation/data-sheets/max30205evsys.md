@@ -72,35 +72,35 @@ Temperature units can be displayed in either Celsius or Fahrenheit.
 
 ## Table 1. Slave Address Configuration
 
-| LOGIC INPUTS   | LOGIC INPUTS   | LOGIC INPUTS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   | I 2 C SLAVE ADDRESS   |
-|----------------|----------------|----------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|-----------------------|
-| A2             | A1             | A0             | B7                    | B6                    | B5                    | B4                    | B3                    | B2                    | B1                    | R/W                   | READ ADD              | WRITE ADD             |
-| 0              | 0              | 0              | 1                     | 0                     | 0                     | 1                     | 0                     | 0                     | 0                     | 1/0                   | 0x91                  | 0x90                  |
+| LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS | I 2 C SLAVE ADDRESS |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| A2 | A1 | A0 | B7 | B6 | B5 | B4 | B3 | B2 | B1 | R/W | READ ADD | WRITE ADD |
+| 0 | 0 | 0 | 1 | 0 | 0 | 1 | 0 | 0 | 0 | 1/0 | 0x91 | 0x90 |
 
 ## Table 2. Temperature Register Definition
 
-| UPPER BYTE   | UPPER BYTE   | UPPER BYTE   | UPPER BYTE   | UPPER BYTE   | UPPER BYTE   | UPPER BYTE   | UPPER BYTE   | LOWER BYTE   | LOWER BYTE   | LOWER BYTE   | LOWER BYTE   | LOWER BYTE   | LOWER BYTE   | LOWER BYTE   | LOWER BYTE   |
-|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|
-| D15          | D14          | D13          | D12          | D11          | D10          | D9           | D8           | D7           | D6           | D5           | D4           | D3           | D2           | D1           | D0           |
-| S            | 64           | 32           | 16           | 8            | 4            | 2            | 1            | 1/2          | 1/4          | 1/8          | 1/16         | 1/32         | 1/64         | 1/128        | 1/256        |
-| S            | 2 6          | 2 5          | 2 4          | 2 3          | 2 2          | 2 1          | 2 0          | 2 -1         | 2 -2         | 2 -3         | 2 -4         | 2 -5         | 2 -6         | 2 -7         | 2 -8         |
+| UPPER BYTE | UPPER BYTE | UPPER BYTE | UPPER BYTE | UPPER BYTE | UPPER BYTE | UPPER BYTE | UPPER BYTE | LOWER BYTE | LOWER BYTE | LOWER BYTE | LOWER BYTE | LOWER BYTE | LOWER BYTE | LOWER BYTE | LOWER BYTE |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 |
+| S | 64 | 32 | 16 | 8 | 4 | 2 | 1 | 1/2 | 1/4 | 1/8 | 1/16 | 1/32 | 1/64 | 1/128 | 1/256 |
+| S | 2 6 | 2 5 | 2 4 | 2 3 | 2 2 | 2 1 | 2 0 | 2 -1 | 2 -2 | 2 -3 | 2 -4 | 2 -5 | 2 -6 | 2 -7 | 2 -8 |
 
 (S sign bit, Units in °C)
 
 ## Table 3. Connector J1
 
-|   PIN | SIGNAL   | DESCRIPTION   |
-|-------|----------|---------------|
-|     1 | GND      | Ground        |
-|     2 | N.C.     | -             |
-|     3 | N.C.     | -             |
-|     4 | GND      | Ground        |
-|     5 | SDA      | I 2 C Data    |
-|     6 | GND      | Ground        |
-|     7 | SCL      | I 2 C Clock   |
-|     8 | GND      | Ground        |
-|     9 | N.C.     | -             |
-|    10 | V DD     | 3.0V Power    |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | GND | Ground |
+| 2 | N.C. | - |
+| 3 | N.C. | - |
+| 4 | GND | Ground |
+| 5 | SDA | I 2 C Data |
+| 6 | GND | Ground |
+| 7 | SCL | I 2 C Clock |
+| 8 | GND | Ground |
+| 9 | N.C. | - |
+| 10 | V DD | 3.0V Power |
 
 ## Refresh Rate
 
@@ -114,8 +114,8 @@ Refer to the MAX30205 IC data sheet for detailed information regarding the opera
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX30205EVSYS# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -126,15 +126,15 @@ Evaluates: MAX30205
 
 ## MAX30205 EV Bill of Materials
 
-| ITEM   | REF_DES   | DNI/DNP   |   QTY | MFG PART #                           | MANUFACTURER             | VALUE          | DESCRIPTION                                                                                 |
-|--------|-----------|-----------|-------|--------------------------------------|--------------------------|----------------|---------------------------------------------------------------------------------------------|
-| 1      | C1        | -         |     1 | GRM188R72A104KA35; CC0603KRX7R0BB104 | MURATA; TDK              | 0.1UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
-| 2      | J1        | -         |     1 | 68711014522                          | WURTH ELECTRONICS INC.   | 68711014522    | CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM CONTACT WR-FPC; RIGHT ANGLE; 10PINS     |
-| 3      | U1        | -         |     1 | MAX30205MTA+                         | MAXIM                    | MAX30205MTA+   | IC; SNSR; HUMAN BODY TEMPERATURE SENSOR; TDFN8-EP                                           |
-| 4      | J2        | DNP       |     0 | TSW-105-07-L-S                       | SAMTEC                   | TSW-105-07-L-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 5PINS                            |
-| 5      | R1, R2    | DNP       |     0 | CR0402-16W-4871FT; CRCW04024K87FK    | VENKEL LTD./ VISHAY DALE | 4.87K          | RESISTOR; 0402; 4.87K OHM; 1%; 100PPM; 0.063W; THICK FILM                                   |
-| 6      | PCB       | -         |     1 | MAX30205                             | MAXIM                    | PCB            | PCB Board:MAX30205 EVALUATION KIT                                                           |
-| TOTAL  |           |           |     4 |                                      |                          |                |                                                                                             |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | GRM188R72A104KA35; CC0603KRX7R0BB104 | MURATA; TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 2 | J1 | - | 1 | 68711014522 | WURTH ELECTRONICS INC. | 68711014522 | CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM CONTACT WR-FPC; RIGHT ANGLE; 10PINS |
+| 3 | U1 | - | 1 | MAX30205MTA+ | MAXIM | MAX30205MTA+ | IC; SNSR; HUMAN BODY TEMPERATURE SENSOR; TDFN8-EP |
+| 4 | J2 | DNP | 0 | TSW-105-07-L-S | SAMTEC | TSW-105-07-L-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 5PINS |
+| 5 | R1, R2 | DNP | 0 | CR0402-16W-4871FT; CRCW04024K87FK | VENKEL LTD./ VISHAY DALE | 4.87K | RESISTOR; 0402; 4.87K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| 6 | PCB | - | 1 | MAX30205 | MAXIM | PCB | PCB Board:MAX30205 EVALUATION KIT |
+| TOTAL |  |  | 4 |  |  |  |  |
 
 NOTE: DNI--&gt; DO NOT INSTALL ; DNP--&gt; DO NOT PROCURE
 
@@ -172,9 +172,9 @@ MAX30205 EV-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

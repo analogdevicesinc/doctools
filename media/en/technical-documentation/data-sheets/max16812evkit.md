@@ -9,15 +9,15 @@ The MAX16812 evaluation kit (EV kit) demonstrates the MAX16812 peak-current-mode
 
 The MAX16812 EV kit features two different types of dimming controls, using either an analog linear input voltage or a digital PWM input signal to control the LEDs' brightness. This EV kit also has an undervoltage lockout (UVLO) feature that disables the EV kit and overvoltage protection to protect the EV kit under no-load conditions. The MAX16812 EV kit is a fully assembled and tested surface-mount printed-circuit board (PCB).
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                            |
-|-------------------|-------|------------------------------------------------------------------------|
-| C1, C9, C10, C11  |     4 | 4.7µF ±10%, 50V X7R ceramic capacitors (1210) Murata GRM32R71H475K     |
-| C2, C18           |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K    |
-| C3, C8            |     2 | 3.3µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C335KA73 |
-| C4, C6            |     2 | 0.22µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K   |
-| C5, C15, C16, C17 |     4 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K   |
-| C7                |     1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K     |
-| C12               |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C9, C10, C11 | 4 | 4.7µF ±10%, 50V X7R ceramic capacitors (1210) Murata GRM32R71H475K |
+| C2, C18 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C3, C8 | 2 | 3.3µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C335KA73 |
+| C4, C6 | 2 | 0.22µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K |
+| C5, C15, C16, C17 | 4 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K |
+| C7 | 1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K |
+| C12 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K |
 
 Features
 
@@ -33,27 +33,27 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16812EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C13           |     1 | 0.47µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM219R71E474K         |
-| C14           |     1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K        |
-| C19, C20      |     0 | Not installed, capacitors                                                   |
-| D1            |     1 | 3A, 60V Schottky diode (SMB) Diodes Inc. B360B                              |
-| D2            |     1 | 150mA, 100V diode (SOD-323) Diodes Inc. 1N4148WS-7-4                        |
-| JU1           |     1 | 3-pin header                                                                |
-| JU2, JU3      |     2 | 2-pin headers                                                               |
-| L1            |     1 | 68µH, 3A inductor Coilcraft DO3340P-683ML                                   |
-| N1            |     1 | 60V, 4.3A n-channel MOSFET (6-pin SuperSOT) Fairchild Semiconductor FDC5612 |
-| R1            |     1 | 100k Ω ±1% resistor (0603)                                                  |
-| R2, R9        |     2 | 100k Ω potentiometers (single turn)                                         |
-| R3            |     1 | 1k Ω ±1% resistor (0603)                                                    |
-| R4, R15       |     2 | 10k Ω ±1% resistors (0603)                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 0.47µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM219R71E474K |
+| C14 | 1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K |
+| C19, C20 | 0 | Not installed, capacitors |
+| D1 | 1 | 3A, 60V Schottky diode (SMB) Diodes Inc. B360B |
+| D2 | 1 | 150mA, 100V diode (SOD-323) Diodes Inc. 1N4148WS-7-4 |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3 | 2 | 2-pin headers |
+| L1 | 1 | 68µH, 3A inductor Coilcraft DO3340P-683ML |
+| N1 | 1 | 60V, 4.3A n-channel MOSFET (6-pin SuperSOT) Fairchild Semiconductor FDC5612 |
+| R1 | 1 | 100k Ω ±1% resistor (0603) |
+| R2, R9 | 2 | 100k Ω potentiometers (single turn) |
+| R3 | 1 | 1k Ω ±1% resistor (0603) |
+| R4, R15 | 2 | 10k Ω ±1% resistors (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -63,35 +63,35 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| R5            |     1 | 2.49k Ω ±1% resistor (0603)                                                         |
-| R6            |     1 | 113k Ω ±1% resistor (0603)                                                          |
-| R7            |     1 | 100 Ω ±5% resistor (0603)                                                           |
-| R8            |     1 | 200k Ω ±1% resistor (0603)                                                          |
-| R10, R11      |     2 | 0.6 Ω ±1%, 500mW sense resistors (1206) IRC/TT Electronics LRC-LRF-1206LF-01-R600-F |
-| R12           |     1 | 10 Ω ±1% resistor (0603)                                                            |
-| R13           |     1 | 1.8 Ω ±1%, 250mW sense resistor (1206) Panasonic ERJ-8RQF1R8V                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5 | 1 | 2.49k Ω ±1% resistor (0603) |
+| R6 | 1 | 113k Ω ±1% resistor (0603) |
+| R7 | 1 | 100 Ω ±5% resistor (0603) |
+| R8 | 1 | 200k Ω ±1% resistor (0603) |
+| R10, R11 | 2 | 0.6 Ω ±1%, 500mW sense resistors (1206) IRC/TT Electronics LRC-LRF-1206LF-01-R600-F |
+| R12 | 1 | 10 Ω ±1% resistor (0603) |
+| R13 | 1 | 1.8 Ω ±1%, 250mW sense resistor (1206) Panasonic ERJ-8RQF1R8V |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------|
-| R14           |     1 | 1.5 Ω ±1%, 250mW sense resistor (1206) Panasonic ERJ-8RQF1R5V                                                              |
-| R16           |     1 | 2.32k Ω ±1% resistor (0603)                                                                                                |
-| TP1, TP2, TP3 |     3 | PC mini red test points                                                                                                    |
-| U1            |     1 | Maxim integrated high-voltage LED driver with analog and PWM dimming control MAX16812ATI+ (28-pin TQFN, 5mm x 5mm x 0.8mm) |
-| -             |     3 | Shunts                                                                                                                     |
-| -             |     1 | PCB: MAX16812 Evaluation Kit+                                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R14 | 1 | 1.5 Ω ±1%, 250mW sense resistor (1206) Panasonic ERJ-8RQF1R5V |
+| R16 | 1 | 2.32k Ω ±1% resistor (0603) |
+| TP1, TP2, TP3 | 3 | PC mini red test points |
+| U1 | 1 | Maxim integrated high-voltage LED driver with analog and PWM dimming control MAX16812ATI+ (28-pin TQFN, 5mm x 5mm x 0.8mm) |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX16812 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Coilcraft, Inc.         | 847-639-6400 | www.coilcraft.com     |
-| Diodes Inc.             | 805-446-4800 | www.diodes.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| IRC/TT Electronics      | 361-992-7900 | www.irctt.com         |
-| Murata Mfg. Co., Ltd.   | 770-436-1300 | www.murata.com        |
-| Panasonic Corp.         | 714-373-7366 | www.panasonic.com     |
+| IRC/TT Electronics | 361-992-7900 | www.irctt.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX16812 when contacting these component suppliers.
 
@@ -144,10 +144,10 @@ Jumper JU1 controls the MAX16812 EV kit enable mode. Place a shunt across pins 1
 
 ## Table 1. JU1 Jumper Selection (EN)
 
-| SHUNT POSITION   | EN PIN           | EV KIT FUNCTION   |
-|------------------|------------------|-------------------|
-| 1-2              | Connected to IN  | Enabled           |
-| 2-3              | Connected to GND | Disabled          |
+| SHUNT POSITION | EN PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to IN | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 ## Peak Inductor Current-Limit Setting
 
@@ -187,13 +187,13 @@ To control LED dimming using a PWM signal at the DIM PCB pad, remove the shunt f
 
 Table 2. PWM Dimming Operation (Jumpers JU2 and JU3)
 
-| SHUNT POSITION   | SHUNT POSITION   | EV KIT DIMMING OPERATION                                     |
-|------------------|------------------|--------------------------------------------------------------|
-| JU2              | JU3              | EV KIT DIMMING OPERATION                                     |
-| Not installed    | Not installed    | Analog DC voltage applied at DIM PCB pad                     |
-| Not installed    | Installed        | PWM signal applied at DIM PCB pad                            |
-| Installed        | Not installed    | Analog DC voltage at DIM pin adjusted using potentiometer R9 |
-| Installed        | Installed        | Not applicable                                               |
+| SHUNT POSITION | SHUNT POSITION | EV KIT DIMMING OPERATION |
+| - | - | - |
+| JU2 | JU3 | EV KIT DIMMING OPERATION |
+| Not installed | Not installed | Analog DC voltage applied at DIM PCB pad |
+| Not installed | Installed | PWM signal applied at DIM PCB pad |
+| Installed | Not installed | Analog DC voltage at DIM pin adjusted using potentiometer R9 |
+| Installed | Installed | Not applicable |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -5,24 +5,24 @@ The MAX1736 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                 |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.22 µ F, 35V, X7R ceramic cap (0805) Taiyo Yuden GMK212BJ224KG                                             |
-| C2            |     1 | 0.1 µ F, 50V, X7R ceramic cap (0805) Taiyo Yuden UMK212BJ104KG                                              |
-| C3            |     1 | 0.33 µ F, 35V, X7R ceramic cap (0805) Taiyo Yuden GMK212BJ334KG                                             |
-| C4            |     1 | 2.2 µ F, 10V, X7R ceramic cap (0805) Taiyo Yuden LMK212BJ225MG                                              |
-| C5            |     0 | Not installed (0805)                                                                                        |
-| R1            |     1 | 100k Ω ± 5% resistor (0805)                                                                                 |
-| D1            |     1 | 1A, 30V Schottky diode (SOT123) Nihon EP10QY03                                                              |
-| P1            |     1 | 20V, 4.5A, P-channel MOSFET (SuperSOT-6) Fairchild FDC638P                                                  |
-| J1            |     1 | PC-mount power jack, 2.1mm CUISTACK CP-202A Digi-Key CP-202A-ND or equivalent                               |
-| JU1           |     1 | 2-pin header                                                                                                |
-| U1            |     1 | MAX1736EUT42 (6-SOT23) (top mark: AAHO)                                                                     |
-| None          |     1 | Shunt (JU1)                                                                                                 |
-| None          |     1 | MAX1736 PC board                                                                                            |
-| None          |     1 | MAX1736 data sheet                                                                                          |
-| None          |     1 | MAX1736 EV kit data sheet                                                                                   |
-| None          |     1 | 9V, 800mA current-limited wall cube from an input of 100V to 240V, 47Hz to 63Hz Friwo 15.0319 or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.22 µ F, 35V, X7R ceramic cap (0805) Taiyo Yuden GMK212BJ224KG |
+| C2 | 1 | 0.1 µ F, 50V, X7R ceramic cap (0805) Taiyo Yuden UMK212BJ104KG |
+| C3 | 1 | 0.33 µ F, 35V, X7R ceramic cap (0805) Taiyo Yuden GMK212BJ334KG |
+| C4 | 1 | 2.2 µ F, 10V, X7R ceramic cap (0805) Taiyo Yuden LMK212BJ225MG |
+| C5 | 0 | Not installed (0805) |
+| R1 | 1 | 100k Ω ± 5% resistor (0805) |
+| D1 | 1 | 1A, 30V Schottky diode (SOT123) Nihon EP10QY03 |
+| P1 | 1 | 20V, 4.5A, P-channel MOSFET (SuperSOT-6) Fairchild FDC638P |
+| J1 | 1 | PC-mount power jack, 2.1mm CUISTACK CP-202A Digi-Key CP-202A-ND or equivalent |
+| JU1 | 1 | 2-pin header |
+| U1 | 1 | MAX1736EUT42 (6-SOT23) (top mark: AAHO) |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX1736 PC board |
+| None | 1 | MAX1736 data sheet |
+| None | 1 | MAX1736 EV kit data sheet |
+| None | 1 | 9V, 800mA current-limited wall cube from an input of 100V to 240V, 47Hz to 63Hz Friwo 15.0319 or equivalent |
 
 <!-- image -->
 
@@ -37,17 +37,17 @@ The MAX1736 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1736EVKIT | 0 ° C to +70 ° C | 6 SOT23-6    |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1736EVKIT | 0 ° C to +70 ° C | 6 SOT23-6 |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Fairchild   | 408-822-2000 | 408-822-2102 |
-| Friwo       | 719-597-1620 | 719-597-1628 |
-| Nihon       | 661-867-2555 | 661-867-2698 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| Friwo | 719-597-1620 | 719-597-1628 |
+| Nihon | 661-867-2555 | 661-867-2698 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1736 when contacting these component suppliers.
@@ -93,10 +93,10 @@ Figure 1. MAX1736EV Kit Schematic
 
 ## Table 1. Jumper Shunt Positions
 
-| SHUNT LOCATION   | PIN CONNECTION         | MAX1736 OPERATION   |
-|------------------|------------------------|---------------------|
-| 1, 2             | EN pin connects to GND | Disabled            |
-| None             | EN pin floats          | Enabled             |
+| SHUNT LOCATION | PIN CONNECTION | MAX1736 OPERATION |
+| - | - | - |
+| 1, 2 | EN pin connects to GND | Disabled |
+| None | EN pin floats | Enabled |
 
 ## Microcontroller Option
 

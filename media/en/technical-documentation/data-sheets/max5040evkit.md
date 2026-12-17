@@ -3,15 +3,15 @@
 
 The MAX5040 evaluation kit (EV kit) is a complete, fully assembled and tested voltage-tracking controller circuit that  demonstrates the capability of the MAX5040. The MAX5040 controls the output voltage of two power supplies,  VI/O  and  VCORE, during power-up and powerdown. The device ensures that the two supplies rise or fall  at  the  same  rate,  limiting  the  voltage  difference between them to under 200mV. The EV kit board comes with two step-down switching power supplies programmed to 3.3V and 1.8V output voltages that allow for  an  easy  evaluation of the featured voltage-tracking controller. The EV kit board operates from a 5V supply capable of supplying up to 4A.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1            |     1 | 1.0µF ±10%, 25V X7R ceramic capacitor (1206) TDK C3216X7R1E105KT or Taiyo Yuden TMK316BJ105KL  |
-| C2, C3, C6    |     3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H104KT or Taiyo Yuden UMK212BJ104KG |
-| C4, C5        |     0 | Not installed capacitor (HC)                                                                   |
-| C7            |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107BJ152KZ                        |
-| C8, C9        |     2 | 10µF ±20%, 10V X5R ceramic capacitors (1206) TDK C3216X5R1A106M                                |
-| C10, C11      |     2 | 2.2µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A225KT or Taiyo Yuden LMK212BJ225KG |
-| C12           |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103KT or Taiyo Yuden UMK107B103KZ  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1.0µF ±10%, 25V X7R ceramic capacitor (1206) TDK C3216X7R1E105KT or Taiyo Yuden TMK316BJ105KL |
+| C2, C3, C6 | 3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H104KT or Taiyo Yuden UMK212BJ104KG |
+| C4, C5 | 0 | Not installed capacitor (HC) |
+| C7 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107BJ152KZ |
+| C8, C9 | 2 | 10µF ±20%, 10V X5R ceramic capacitors (1206) TDK C3216X5R1A106M |
+| C10, C11 | 2 | 2.2µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A225KT or Taiyo Yuden LMK212BJ225KG |
+| C12 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103KT or Taiyo Yuden UMK107B103KZ |
 
 ## MAXIM
 
@@ -31,24 +31,24 @@ The MAX5040 evaluation kit (EV kit) is a complete, fully assembled and tested vo
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX5040EVKIT | 0 ° C to +70 ° C | 10 µMAX      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5040EVKIT | 0 ° C to +70 ° C | 10 µMAX |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C13           |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223KT |
-| C14, C15      |     2 | 470pF ±10%, 50V, X7R ceramic capacitors (0603) TDK C1608X7R1H471KT |
-| C16, C17      |     2 | 1.0µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K   |
-| C18           |     0 | Not installed capacitor (0603)                                     |
-| C19, C20      |     2 | 100µF, 6.3V low-ESR capacitors (C) Sanyo 6TPC100M (POSCAP)         |
-| C21, C22      |     0 | Not installed capacitor (A)                                        |
-| D1            |     1 | 1A 30V Schottky diode (SOD123) Nihon EP10QY03 or Toshiba CRS02     |
-| JU1, JU2, JU3 |     3 | 2-pin headers                                                      |
-| JU4, JU5      |     2 | 3-pin headers                                                      |
-| L1, L2        |     2 | 2.2µH, 3.8A inductors Sumida CDRH6D28 4762-TO54                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223KT |
+| C14, C15 | 2 | 470pF ±10%, 50V, X7R ceramic capacitors (0603) TDK C1608X7R1H471KT |
+| C16, C17 | 2 | 1.0µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C18 | 0 | Not installed capacitor (0603) |
+| C19, C20 | 2 | 100µF, 6.3V low-ESR capacitors (C) Sanyo 6TPC100M (POSCAP) |
+| C21, C22 | 0 | Not installed capacitor (A) |
+| D1 | 1 | 1A 30V Schottky diode (SOD123) Nihon EP10QY03 or Toshiba CRS02 |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| JU4, JU5 | 2 | 3-pin headers |
+| L1, L2 | 2 | 2.2µH, 3.8A inductors Sumida CDRH6D28 4762-TO54 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -58,51 +58,51 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX5040 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| N1            |     1 | 6A, 20V N-channel MOSFET (8-pin SO) Vishay Si9428DY         |
-| N2            |     0 | Not installed N-channel MOSFET (DPAK)                       |
-| N3            |     0 | Not installed N-channel MOSFET (D 2 PAK)                    |
-| N4            |     1 | 1.8A, 30V N-channel MOSFET (3-pin SOT23) Fairchild FDN361AN |
-| R1            |     1 | 261k Ω ±1% resistor (0805)                                  |
-| R2, R6        |     2 | 100k Ω ±1% resistors (0805)                                 |
-| R3, R4        |     2 | 10k Ω ±1% resistors (0805)                                  |
-| R5            |     1 | 143k Ω ±1% resistor (0805)                                  |
-| R7, R8        |     2 | 20k Ω ±5% resistors (0603)                                  |
-| R9, R10       |     0 | Not installed resistor (0603)                               |
-| R11, R12      |     2 | 10 Ω ±5% resistors (0603)                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1 | 1 | 6A, 20V N-channel MOSFET (8-pin SO) Vishay Si9428DY |
+| N2 | 0 | Not installed N-channel MOSFET (DPAK) |
+| N3 | 0 | Not installed N-channel MOSFET (D 2 PAK) |
+| N4 | 1 | 1.8A, 30V N-channel MOSFET (3-pin SOT23) Fairchild FDN361AN |
+| R1 | 1 | 261k Ω ±1% resistor (0805) |
+| R2, R6 | 2 | 100k Ω ±1% resistors (0805) |
+| R3, R4 | 2 | 10k Ω ±1% resistors (0805) |
+| R5 | 1 | 143k Ω ±1% resistor (0805) |
+| R7, R8 | 2 | 20k Ω ±5% resistors (0603) |
+| R9, R10 | 0 | Not installed resistor (0603) |
+| R11, R12 | 2 | 10 Ω ±5% resistors (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION      |   QTY | DESCRIPTION                         |
-|------------------|-------|-------------------------------------|
-| R13              |     1 | 39.2k Ω ±1% resistor (0603)         |
-| R14              |     1 | 75k Ω ±1% resistor (0603)           |
-| R15              |     1 | 100k Ω ±1% resistor (0603)          |
-| R16              |     1 | 49.9k Ω ±1% resistor (0603)         |
-| R17, R18, R19    |     3 | 10k Ω ±5% resistors (0603)          |
-| R20              |     1 | 10k Ω ±5% resistor (0805)           |
-| R21              |     1 | 51 Ω ±5% resistor (1206)            |
-| U1               |     1 | MAX5040EUB (10-pin µMax)            |
-| U2, U3           |     2 | MAX1842EEE (16-pin QSOP)            |
-| VI/O, VCORE, GND |     3 | Noninsulated banana jack connectors |
-| None             |     5 | Shunts (JU1-JU5)                    |
-| None             |     1 | MAX5040 PC board                    |
-| None             |     1 | MAX5040 data sheet                  |
-| None             |     1 | MAX5040 EV kit data sheet           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R13 | 1 | 39.2k Ω ±1% resistor (0603) |
+| R14 | 1 | 75k Ω ±1% resistor (0603) |
+| R15 | 1 | 100k Ω ±1% resistor (0603) |
+| R16 | 1 | 49.9k Ω ±1% resistor (0603) |
+| R17, R18, R19 | 3 | 10k Ω ±5% resistors (0603) |
+| R20 | 1 | 10k Ω ±5% resistor (0805) |
+| R21 | 1 | 51 Ω ±5% resistor (1206) |
+| U1 | 1 | MAX5040EUB (10-pin µMax) |
+| U2, U3 | 2 | MAX1842EEE (16-pin QSOP) |
+| VI/O, VCORE, GND | 3 | Noninsulated banana jack connectors |
+| None | 5 | Shunts (JU1-JU5) |
+| None | 1 | MAX5040 PC board |
+| None | 1 | MAX5040 data sheet |
+| None | 1 | MAX5040 EV kit data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE         | FAX           | WEBSITE               |
-|-------------|---------------|---------------|-----------------------|
-| Fairchild   | 888-522-5372  | 408-522-5372  | www.fairchildsemi.com |
-| Nihon       | 81-33343-3411 | 81-33342-5407 | www.niec.co.jp        |
-| Sanyo       | 619-661-6322  | 619-661-1055  | www.sanyo.com         |
-| Sumida      | 847-545-6700  | 847-545-6720  | www.sumida.com        |
-| Taiyo Yuden | 800-348-2496  | 847-925-0899  | www.t-yuden.com       |
-| TDK         | 847-803-6100  | 847-390-4498  | www.component.tdk.com |
-| Toshiba     | 949-455-2000  | 949-859-3963  | www.toshiba.com/taec/ |
-| Vishay      | 203-268-6261  | 203-452-5670  | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Fairchild | 888-522-5372 | 408-522-5372 | www.fairchildsemi.com |
+| Nihon | 81-33343-3411 | 81-33342-5407 | www.niec.co.jp |
+| Sanyo | 619-661-6322 | 619-661-1055 | www.sanyo.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4498 | www.component.tdk.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec/ |
+| Vishay | 203-268-6261 | 203-452-5670 | www.vishay.com |
 
 Note: Please indicate that you are using the MAX5040 when contacting these component suppliers.
 
@@ -152,14 +152,14 @@ The VCORE and VI/O power supplies have an external RC signal delay of 2ms at the
 
 Table 1. Power Supplies Shutdown and Signal Delay (Shunt on JU2 Is Installed)
 
-| JUMPER   | SHUNT POSITION   | SHDN PIN                                   | FUNCTION                                                             |
-|----------|------------------|--------------------------------------------|----------------------------------------------------------------------|
-| JU4      | 1 and 2          | Connected to SDO                           | Byp asses the 2m s si g nal d el ay on the shutd ow n p i n of V I/O |
-| JU4      | 2 and 3          | Connected to ground                        | VI/O in shutdown mode                                                |
-| JU4      | None             | Connected to SDO pin through the RC filter | VI/O shutdown pin has a 2ms delay                                    |
-| JU5      | 1 and 2          | Connected to SDO                           | Bypasses the 2ms signal delay on the shutdown pin of VCORE           |
-| JU5      | 2 and 3          | Connected to ground                        | VCORE in shutdown mode                                               |
-| JU5      | None             | Connected to SDO pin through the RC filter | VCORE shutdown pin has a 2ms delay                                   |
+| JUMPER | SHUNT POSITION | SHDN PIN | FUNCTION |
+| - | - | - | - |
+| JU4 | 1 and 2 | Connected to SDO | Byp asses the 2m s si g nal d el ay on the shutd ow n p i n of V I/O |
+| JU4 | 2 and 3 | Connected to ground | VI/O in shutdown mode |
+| JU4 | None | Connected to SDO pin through the RC filter | VI/O shutdown pin has a 2ms delay |
+| JU5 | 1 and 2 | Connected to SDO | Bypasses the 2ms signal delay on the shutdown pin of VCORE |
+| JU5 | 2 and 3 | Connected to ground | VCORE in shutdown mode |
+| JU5 | None | Connected to SDO pin through the RC filter | VCORE shutdown pin has a 2ms delay |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -171,11 +171,11 @@ The MAX5040 EV kit voltage-monitoring thresholds are programmed with external re
 
 Table 2. Threshold Settings
 
-| SOURCE       |   THRESHOLD (V) | EV KIT FUNCTIONS                    | FEEDBACK RESISTORS   |
-|--------------|-----------------|-------------------------------------|----------------------|
-| VCC          |             4.5 | Voltage below which SDO goes low    | R1, R2               |
-| VCORE        |             1.6 | VCORE threshold/ regulation voltage | R3, R4               |
-| VI/O (Sense) |             3.0 | Voltage below which POK goes low    | R5, R6               |
+| SOURCE | THRESHOLD (V) | EV KIT FUNCTIONS | FEEDBACK RESISTORS |
+| - | - | - | - |
+| VCC | 4.5 | Voltage below which SDO goes low | R1, R2 |
+| VCORE | 1.6 | VCORE threshold/ regulation voltage | R3, R4 |
+| VI/O (Sense) | 3.0 | Voltage below which POK goes low | R5, R6 |
 
 ## Startup Mode
 
@@ -183,17 +183,17 @@ The MAX5040 EV kit starts to function when the system voltage VIN reaches the mi
 
 Table 3. Startup Sequence
 
-| STEP   | CONDITIONS         | CONDITIONS          | CONDITIONS   | EV KIT OUTPUTS   | EV KIT OUTPUTS   | EV KIT OUTPUTS   | EV KIT FUNCTIONS                |
-|--------|--------------------|---------------------|--------------|------------------|------------------|------------------|---------------------------------|
-| STEP   | VCC                | VI/O                | VCORE        | SDO              | SDO              | POK              | EV KIT FUNCTIONS                |
-| 1      | <0.9V              | X                   | X            | X                | X                | X                | Not operating                   |
-| 2      | 0.9V ≤ V CC < 4.5V | 0V                  | 0V           | L                | H                | L                | Power supplies in shutdown mode |
-| 3 ≥    | 4.5V               | S                   | S            | H                | L                | L                | Power supplies are turned ON    |
-| 4      | 15ms later         | 15ms later          | 15ms later   | 15ms later       | 15ms later       | 15ms later       | 15ms later                      |
-| 5      | ≥ 4.5V             | VCORE < VI/O < 3.0V | ≥ 1.6V       | H                | L                | L                | VI/O low forces POK low         |
-| 5      | ≥ 4.5V             | X                   | <1.6V        | L                | H                | L                | Startup fault                   |
-| 5      | ≥ 4.5V             | <VCORE              | ≥ 1.6V       | L                | H                | L                | Startup fault                   |
-| 5      | ≥ 4.5V             | ≥ 3.0V              | ≥ 1.6V       | H                | L                | H                | Normal operation                |
+| STEP | CONDITIONS | CONDITIONS | CONDITIONS | EV KIT OUTPUTS | EV KIT OUTPUTS | EV KIT OUTPUTS | EV KIT FUNCTIONS |
+| - | - | - | - | - | - | - | - |
+| STEP | VCC | VI/O | VCORE | SDO | SDO | POK | EV KIT FUNCTIONS |
+| 1 | <0.9V | X | X | X | X | X | Not operating |
+| 2 | 0.9V ≤ V CC < 4.5V | 0V | 0V | L | H | L | Power supplies in shutdown mode |
+| 3 ≥ | 4.5V | S | S | H | L | L | Power supplies are turned ON |
+| 4 | 15ms later | 15ms later | 15ms later | 15ms later | 15ms later | 15ms later | 15ms later |
+| 5 | ≥ 4.5V | VCORE < VI/O < 3.0V | ≥ 1.6V | H | L | L | VI/O low forces POK low |
+| 5 | ≥ 4.5V | X | <1.6V | L | H | L | Startup fault |
+| 5 | ≥ 4.5V | <VCORE | ≥ 1.6V | L | H | L | Startup fault |
+| 5 | ≥ 4.5V | ≥ 3.0V | ≥ 1.6V | H | L | H | Normal operation |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -213,15 +213,15 @@ The MAX5040 controller can be forced into shutdown mode by connecting an externa
 
 Table 4. Fault Conditions
 
-| CONDITIONS   | CONDITIONS          | CONDITIONS   | EV KIT OUTPUTS   | EV KIT OUTPUTS   | EV KIT OUTPUTS   | EV KIT FUNCTIONS              |
-|--------------|---------------------|--------------|------------------|------------------|------------------|-------------------------------|
-| VCC          | VI/O                | VCORE        | SDO              | SDO              | POK              | EV KIT FUNCTIONS              |
-| <4.5V        | ≥ 3.0V              | ≥ 1.6V       | L                | H                | L                | Power supplies are turned OFF |
-| ≥ 4.5V       | VCORE ≤ VI/O < 3.0V | ≥ 1.6V       | H                | L                | L                | VI/O low forces POK low       |
-| ≥ 4.5V       | VI/O < VCORE        | ≥ 1.6V       | H                | L                | L                | NDRV pin is driven HIGH       |
-| ≥ 4.5V       | After 15ms          | After 15ms   | L                | H                | L                | Power supplies are turned OFF |
-| ≥ 4.5V       | X                   | <1.6V        | H                | L                | L                | NDRV pin is driven HIGH       |
-| ≥ 4.5V       | After 15ms          | After 15ms   | L                | H                | L                | Power supplies are turned OFF |
+| CONDITIONS | CONDITIONS | CONDITIONS | EV KIT OUTPUTS | EV KIT OUTPUTS | EV KIT OUTPUTS | EV KIT FUNCTIONS |
+| - | - | - | - | - | - | - |
+| VCC | VI/O | VCORE | SDO | SDO | POK | EV KIT FUNCTIONS |
+| <4.5V | ≥ 3.0V | ≥ 1.6V | L | H | L | Power supplies are turned OFF |
+| ≥ 4.5V | VCORE ≤ VI/O < 3.0V | ≥ 1.6V | H | L | L | VI/O low forces POK low |
+| ≥ 4.5V | VI/O < VCORE | ≥ 1.6V | H | L | L | NDRV pin is driven HIGH |
+| ≥ 4.5V | After 15ms | After 15ms | L | H | L | Power supplies are turned OFF |
+| ≥ 4.5V | X | <1.6V | H | L | L | NDRV pin is driven HIGH |
+| ≥ 4.5V | After 15ms | After 15ms | L | H | L | Power supplies are turned OFF |
 
 X = Don't care.
 
@@ -251,10 +251,10 @@ The MAX5040 EV kit circuit features D1 between the input power connection and th
 
 Table 5. Jumper JU1 Functions
 
-| SHUNT LOCATION   | EV KIT FUNCTIONS                                                                                          |
-|------------------|-----------------------------------------------------------------------------------------------------------|
-| None             | EV kit operates normally when there is a momentary loss of input power (requires a 10µF capacitor at C1). |
-| Installed        | Full operation may be disrupted if there is a momentary loss of input power.                              |
+| SHUNT LOCATION | EV KIT FUNCTIONS |
+| - | - |
+| None | EV kit operates normally when there is a momentary loss of input power (requires a 10µF capacitor at C1). |
+| Installed | Full operation may be disrupted if there is a momentary loss of input power. |
 
 ## MAX5040 Evaluation Kit
 

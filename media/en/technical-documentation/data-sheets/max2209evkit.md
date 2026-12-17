@@ -15,32 +15,32 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2209EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| C1            |     1 | 0.1 F F Q 10% ceramic capacitor (0402) Murata GRM155R71C104K  |
-| C2            |     1 | 0.01 F F Q 10% ceramic capacitor (0402) Murata GRM155R71C103K |
-| C3            |     1 | 22 F F electrolytic capacitor (B case) AVX TAJB226K010        |
-| GND, VCC      |     2 | 2-pin headers, 0.1in centers                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F Q 10% ceramic capacitor (0402) Murata GRM155R71C104K |
+| C2 | 1 | 0.01 F F Q 10% ceramic capacitor (0402) Murata GRM155R71C103K |
+| C3 | 1 | 22 F F electrolytic capacitor (B case) AVX TAJB226K010 |
+| GND, VCC | 2 | 2-pin headers, 0.1in centers |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| ROUT          |     1 | 1k I Q 5% resistor (0402)                                 |
-| SMA           |     1 | SMA edge-mount connector, 0.062in EF Johnson 142-0701-851 |
-| T1            |     1 | 1-pin header                                              |
-| U1            |     1 | RF power detector (4 UCSP K ) Maxim MAX2209EBS+           |
-| -             |     1 | PCB: MAX2209 EVALUATION KIT+                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| ROUT | 1 | 1k I Q 5% resistor (0402) |
+| SMA | 1 | SMA edge-mount connector, 0.062in EF Johnson 142-0701-851 |
+| T1 | 1 | 1-pin header |
+| U1 | 1 | RF power detector (4 UCSP K ) Maxim MAX2209EBS+ |
+| - | 1 | PCB: MAX2209 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avx.com                 |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avx.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX2209 when contacting these component suppliers.

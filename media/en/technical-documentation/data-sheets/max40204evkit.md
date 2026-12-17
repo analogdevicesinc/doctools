@@ -78,11 +78,11 @@ For  bidirectional  configuration,  connect  REF  to  a  voltage  supply  midlev
 
 ## Component Suppliers
 
-| SUPPLIER               | PHONE        | WEBSITE               |
-|------------------------|--------------|-----------------------|
-| Wurth Electronics Inc. | 248 756-5355 | www.we-online.com     |
-| Murata                 | 770-436-1300 | www.murata.com        |
-| TDK                    | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Wurth Electronics Inc. | 248 756-5355 | www.we-online.com |
+| Murata | 770-436-1300 | www.murata.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -90,8 +90,8 @@ Indicate that you are using the MAX40204 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40204EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -116,12 +116,12 @@ Use J2 jumper on the MAX40204 EV kit enable/disable the MAX40204 operation. See 
 
 ## Table 1. Jumper Table (J1, J2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                             |
-|----------|------------------|-----------------------------------------|
-| J1       | 1-2              | Connects GAIN to VCC (Gain = 100V/V)    |
-| J1       | 2-3*             | Connects GAIN to GND (Gain = 10V/V)     |
-| J2       | 1-2*             | Connects SHDN to VCC (normal operation) |
-| J2       | 2-3              | Connects SHDN to GND (shutdown)         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2 | Connects GAIN to VCC (Gain = 100V/V) |
+| J1 | 2-3* | Connects GAIN to GND (Gain = 10V/V) |
+| J2 | 1-2* | Connects SHDN to VCC (normal operation) |
+| J2 | 2-3 | Connects SHDN to GND (shutdown) |
 
 *Default position.
 
@@ -129,20 +129,20 @@ Use J2 jumper on the MAX40204 EV kit enable/disable the MAX40204 operation. See 
 
 ## MAX40204 EV Kit Bill of Materials
 
-| PART          |   QTY | DESCRIPTION                                                                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------------|
-| C4            |     1 | 4.7µF ±10%, 16V X7R ceramic capacitor (0603) Murata: GRM188Z71C475KE21                                                          |
-| C5, C6        |     2 | 0.1µF ±15%, 25V ceramic capacitors (0603) Murata: GRM18871E104KA01, Wurth Electronics Inc.885012206071, TDK:CGJ3E2XR1E104K080AA |
-| C9            |     1 | 1µF ±10%, 100V ceramic capacitor (0805), Murat: GRJ21BC72A105KE11 TDK: C2012X7S2A105K125AB                                      |
-| C1-C3, C7, C8 |     5 | Not installed, ceramic capacitors (0805)                                                                                        |
-|               |     4 | Test Points, Keystone 5011                                                                                                      |
-|               |     2 | 3-pin header                                                                                                                    |
-|               |     7 | Test Points, Keystone 5012                                                                                                      |
-|               |     1 | 0.05Ω ± 0.5% resistor (1206)                                                                                                    |
-|               |     3 | Not installed, resistors (0805)                                                                                                 |
-|               |     1 | MAX40204ANA+                                                                                                                    |
-|               |     1 | Test Points, Keystone 5023                                                                                                      |
-|               |     1 | PCB, MAX40204 Evaluation kit                                                                                                    |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C4 | 1 | 4.7µF ±10%, 16V X7R ceramic capacitor (0603) Murata: GRM188Z71C475KE21 |
+| C5, C6 | 2 | 0.1µF ±15%, 25V ceramic capacitors (0603) Murata: GRM18871E104KA01, Wurth Electronics Inc.885012206071, TDK:CGJ3E2XR1E104K080AA |
+| C9 | 1 | 1µF ±10%, 100V ceramic capacitor (0805), Murat: GRJ21BC72A105KE11 TDK: C2012X7S2A105K125AB |
+| C1-C3, C7, C8 | 5 | Not installed, ceramic capacitors (0805) |
+|  | 4 | Test Points, Keystone 5011 |
+|  | 2 | 3-pin header |
+|  | 7 | Test Points, Keystone 5012 |
+|  | 1 | 0.05Ω ± 0.5% resistor (1206) |
+|  | 3 | Not installed, resistors (0805) |
+|  | 1 | MAX40204ANA+ |
+|  | 1 | Test Points, Keystone 5023 |
+|  | 1 | PCB, MAX40204 Evaluation kit |
 
 Evaluates: MAX40204
 
@@ -170,9 +170,9 @@ MAX40204 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/w.maximintegrated.com/en/storefront/storefront.html.
 

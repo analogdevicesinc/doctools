@@ -5,15 +5,15 @@ The MAX8571 evaluation kit (EV kit) contains a fully assembled and tested circui
 
 True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105M Panasonic ECJ0EB0J105M   |
-| C2            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K Panasonic ECJ1VB0J475K |
-| C3            |     1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) TDK C3216X7R1H105K                           |
-| C4            |     1 | 10pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J TDK C1005C0G1H100J     |
-| C5            |     0 | Not installed, ceramic capacitor (1206)                                                 |
-| C6, C8        |     0 | Not installed, ceramic capacitors (0402)                                                |
-| C7            |     0 | Not installed, ceramic capacitor (0603)                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105M Panasonic ECJ0EB0J105M |
+| C2 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K Panasonic ECJ1VB0J475K |
+| C3 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) TDK C3216X7R1H105K |
+| C4 | 1 | 10pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J TDK C1005C0G1H100J |
+| C5 | 0 | Not installed, ceramic capacitor (1206) |
+| C6, C8 | 0 | Not installed, ceramic capacitors (0402) |
+| C7 | 0 | Not installed, ceramic capacitor (0603) |
 
 <!-- image -->
 
@@ -29,27 +29,27 @@ True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX8571EVKIT | 0°C to +70°C | 6 SOT23-6    |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8571EVKIT | 0°C to +70°C | 6 SOT23-6 |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| D1            |     1 | 200mA, 30V Schottky diode (SOD-323) Central CMDSH2-3 |
-| D2            |     0 | Not installed, diode (SOD-123)                       |
-| JU1           |     1 | 3-pin header                                         |
-| JU3           |     0 | Not installed, 3-pin header                          |
-| L1            |     1 | 22µH inductor Murata LQH32CN220K23                   |
-| L2            |     0 | Not installed, inductor                              |
-| R1            |     1 | 3.92M Ω ±1% resistor (0402)                          |
-| R2            |     1 | 287k Ω ±1% resistor (0402)                           |
-| R3, R4        |     0 | Not installed, resistors (0402)                      |
-| U1            |     1 | MAX8571EUT (6-pin SOT23)                             |
-| U2            |     0 | Not installed, MAX857_EUT (6-pin SOT23)              |
-| None          |     1 | Shunt, 2 position                                    |
-| None          |     1 | MAX8571 EV kit PC board                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 200mA, 30V Schottky diode (SOD-323) Central CMDSH2-3 |
+| D2 | 0 | Not installed, diode (SOD-123) |
+| JU1 | 1 | 3-pin header |
+| JU3 | 0 | Not installed, 3-pin header |
+| L1 | 1 | 22µH inductor Murata LQH32CN220K23 |
+| L2 | 0 | Not installed, inductor |
+| R1 | 1 | 3.92M Ω ±1% resistor (0402) |
+| R2 | 1 | 287k Ω ±1% resistor (0402) |
+| R3, R4 | 0 | Not installed, resistors (0402) |
+| U1 | 1 | MAX8571EUT (6-pin SOT23) |
+| U2 | 0 | Not installed, MAX857_EUT (6-pin SOT23) |
+| None | 1 | Shunt, 2 position |
+| None | 1 | MAX8571 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -83,15 +83,15 @@ The output voltage is adjustable from VCC to 28V by using a resistor voltage-div
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com   |
-| Kamaya                | 260-489-1533 | www.kamaya.com        |
-| Murata                | 814-237-1431 | www.murata.com        |
-| Panasonic             | 714-373-7939 | www.panasonic.com     |
-| TDK                   | 847-803-6100 | www.component.tdk.com |
-| TOKO                  | 847-297-0070 | www.toko.com          |
-| Vishay                | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.toko.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8571 when contacting these component suppliers.
 
@@ -105,17 +105,17 @@ Note: Indicate that you are using the MAX8571 when contacting these component su
 
 ## Table 1. JU1 and JU3 Jumper Settings
 
-| JU1/JU3   | FUNCTION   |
-|-----------|------------|
-| 1-2       | Enable     |
-| 2-3       | Shutdown   |
+| JU1/JU3 | FUNCTION |
+| - | - |
+| 1-2 | Enable |
+| 2-3 | Shutdown |
 
 ## Table 2. JU2 and JU4 Settings
 
-| JU2/JU4   | INPUT POWER    | TRUE SHUTDOWN   |
-|-----------|----------------|-----------------|
-| Short     | VCC_ only      | Yes             |
-| Open      | BATT_ and VCC_ | No              |
+| JU2/JU4 | INPUT POWER | TRUE SHUTDOWN |
+| - | - | - |
+| Short | VCC_ only | Yes |
+| Open | BATT_ and VCC_ | No |
 
 select R2 from 10k Ω to 600k Ω and calculate R1 with the following equation:
 

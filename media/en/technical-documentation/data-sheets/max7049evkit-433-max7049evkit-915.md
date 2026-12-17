@@ -20,8 +20,8 @@ Features
 
 ## Ordering Information
 
-| PART               | TYPE            |
-|--------------------|-----------------|
+| PART | TYPE |
+| - | - |
 | MAX7049EVKIT-433 # | EV Kit (433MHz) |
 | MAX7049EVKIT-868 # | EV Kit (868MHz) |
 | MAX7049EVKIT-915 # | EV Kit (915MHz) |
@@ -30,16 +30,16 @@ Features
 
 ## Component List
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                                                                        |
-|--------------------------------------------|-------|----------------------------------------------------------------------------------------------------|
-| BATT-2032                                  |     0 | Not installed, battery holder and contact solution                                                 |
-| BATT-AAA                                   |     0 | Not installed, plastic battery holder                                                              |
-| C1, C9, C12, C16, C22, C25, C42, C46, C49  |     9 | Functional Diagrams 33pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1535C1H330J             |
-| C2, C10, C13, C17, C23, C26, C43, C47, C50 |     9 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E103K                            |
-| C3, C11, C14, C18, C24, C27, C44, C48, C51 |     9 | 1 F F Q 10%, 6.3V X7R ceramic capacitors (0603) Murata GRM188R70J105K                              |
-| C15                                        |     1 | 10 F F Q 10%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K                              |
-| C19                                        |     1 | 150pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H151J                                 |
-| Pin Configurations C20, C31, C32           |     3 | appear at end of data sheet. 1500pF Q 10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H152K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BATT-2032 | 0 | Not installed, battery holder and contact solution |
+| BATT-AAA | 0 | Not installed, plastic battery holder |
+| C1, C9, C12, C16, C22, C25, C42, C46, C49 | 9 | Functional Diagrams 33pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1535C1H330J |
+| C2, C10, C13, C17, C23, C26, C43, C47, C50 | 9 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E103K |
+| C3, C11, C14, C18, C24, C27, C44, C48, C51 | 9 | 1 F F Q 10%, 6.3V X7R ceramic capacitors (0603) Murata GRM188R70J105K |
+| C15 | 1 | 10 F F Q 10%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K |
+| C19 | 1 | 150pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H151J |
+| Pin Configurations C20, C31, C32 | 3 | appear at end of data sheet. 1500pF Q 10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H152K |
 
 Functional Diagrams continued at end of data sheet.
 
@@ -47,96 +47,96 @@ UCSP is a trademark of Maxim Integrated Products, Inc. Windows, Windows XP, and 
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maxim integrated .com.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C21           |     1 | 68pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H680J       |
-| C33, C34      |     2 | 1.5pF Q 0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H1R5C |
-| C38, C40, C41 |     0 | Not installed, ceramic capacitors (0402)                                |
-| C52*          |     1 | 433MHz 6.2pF Q 0.5pF ceramic capacitor (0402) Murata GRM1555C1H6R2DA01  |
-| C52*          |     1 | 868MHz 2.7pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H2R7CA01 |
-| C52*          |     1 | 915MHz 3.6pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H3R6CA01 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C21 | 1 | 68pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H680J |
+| C33, C34 | 2 | 1.5pF Q 0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H1R5C |
+| C38, C40, C41 | 0 | Not installed, ceramic capacitors (0402) |
+| C52* | 1 | 433MHz 6.2pF Q 0.5pF ceramic capacitor (0402) Murata GRM1555C1H6R2DA01 |
+| C52* | 1 | 868MHz 2.7pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H2R7CA01 |
+| C52* | 1 | 915MHz 3.6pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H3R6CA01 |
 
 ## MAX7049 Evaluation Kits Evaluate:  MAX7049
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| C53*          |     0 | 433MHz Not installed, ceramic capacitor (0402)                                 |
-| C53*          |     0 | 868MHz Not installed, ceramic capacitor (0402)                                 |
-| C53*          |     0 | 915MHz Not installed, ceramic capacitor (0402)                                 |
-| C54*          |     0 | 433MHz Not installed, ceramic capacitor (0402)                                 |
-| C54*          |     0 | 868MHz Not installed, ceramic capacitor (0402)                                 |
-| C54*          |     0 | 915MHz Not installed, ceramic capacitor (0402)                                 |
-| C55*          |     1 | 433MHz 12pF Q 5% ceramic capacitor (0402) Murata GRM1555C1H120JA01             |
-| C55*          |     1 | 868MHz 5.6pF Q 0.5pF ceramic capacitor (0402) Murata GRM1555C1H5R6DA01         |
-| C55*          |     1 | 915MHz 2.7pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H2R7CA01        |
-| C56*          |     1 | 433MHz 6.2pF Q 0.5pF ceramic capacitor (0402) Murata GRM1555C1H6R2DA01         |
-| C56*          |     1 | (0402) Murata GRM1555C1H3R3CA01 915MHz 2.7pF Q 0.25pF ceramic capacitor (0402) |
-| C56*          |     1 | Murata GRM1555C1H2R7CA01                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C53* | 0 | 433MHz Not installed, ceramic capacitor (0402) |
+| C53* | 0 | 868MHz Not installed, ceramic capacitor (0402) |
+| C53* | 0 | 915MHz Not installed, ceramic capacitor (0402) |
+| C54* | 0 | 433MHz Not installed, ceramic capacitor (0402) |
+| C54* | 0 | 868MHz Not installed, ceramic capacitor (0402) |
+| C54* | 0 | 915MHz Not installed, ceramic capacitor (0402) |
+| C55* | 1 | 433MHz 12pF Q 5% ceramic capacitor (0402) Murata GRM1555C1H120JA01 |
+| C55* | 1 | 868MHz 5.6pF Q 0.5pF ceramic capacitor (0402) Murata GRM1555C1H5R6DA01 |
+| C55* | 1 | 915MHz 2.7pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H2R7CA01 |
+| C56* | 1 | 433MHz 6.2pF Q 0.5pF ceramic capacitor (0402) Murata GRM1555C1H6R2DA01 |
+| C56* | 1 | (0402) Murata GRM1555C1H3R3CA01 915MHz 2.7pF Q 0.25pF ceramic capacitor (0402) |
+| C56* | 1 | Murata GRM1555C1H2R7CA01 |
 
-| DESIGNATION                                              |   QTY | DESCRIPTION                                                             |
-|----------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| C57*                                                     |     1 | 433MHz 6.2pF Q 0.5pF ceramic capacitor (0402) Murata GRM1555C1H6R2DA01  |
-| C57*                                                     |     1 | 915MHz 3.0pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H3R0CA01 |
-| CX*                                                      |     1 | 433MHz 5.6pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H3R0CA01 |
-| CX*                                                      |     1 | 868MHz 3.3pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H3R3CA01 |
-| CX*                                                      |     0 | 915MHz Not installed, ceramic capacitor (0402)                          |
-| C100, C102, C104, C106, C109-C113, C117, C122, C125-C132 |    19 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K  |
-| C101, C103, C105, C107                                   |     4 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M  |
-| C114, C115                                               |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J      |
-| C116                                                     |     1 | 33000pF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K   |
-| C118, C119                                               |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J      |
-| C120, C121                                               |     2 | 100pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C57* | 1 | 433MHz 6.2pF Q 0.5pF ceramic capacitor (0402) Murata GRM1555C1H6R2DA01 |
+| C57* | 1 | 915MHz 3.0pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H3R0CA01 |
+| CX* | 1 | 433MHz 5.6pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H3R0CA01 |
+| CX* | 1 | 868MHz 3.3pF Q 0.25pF ceramic capacitor (0402) Murata GRM1555C1H3R3CA01 |
+| CX* | 0 | 915MHz Not installed, ceramic capacitor (0402) |
+| C100, C102, C104, C106, C109-C113, C117, C122, C125-C132 | 19 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C101, C103, C105, C107 | 4 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C114, C115 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C116 | 1 | 33000pF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K |
+| C118, C119 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C120, C121 | 2 | 100pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J |
 
 ## MAX7049 Evaluation Kits Evaluate:  MAX7049
 
 ## Component List (continued)
 
-| DESIGNATION                                                    |   QTY | DESCRIPTION                                             |
-|----------------------------------------------------------------|-------|---------------------------------------------------------|
-| CS , DIN, EN, GPO1, GPO2, HOP, LSHDN, SCLK, DI, SDO            |    10 | Red miniature test points                               |
-| D100-D105                                                      |     6 | Yellow LEDs (1206)                                      |
-| D106-D111                                                      |     6 | Green LEDs (1206)                                       |
-| FB1                                                            |     1 | 1k I ferrite bead Murata BLM15AG102SN1                  |
-| GND, TP129, TP131, TP132                                       |     4 | Black multipurpose test points                          |
-| GND-A-GND-F, P1.7, SPKEN, TP4, VADJ, VDUT-A, VDUT-B, VEXT, 3V3 |    14 | 1-pin headers                                           |
-| J100                                                           |     1 | 8-pin (2 x 4) header                                    |
-| J101                                                           |     1 | 6-pin (2 x 3) header                                    |
-| J102, J103                                                     |     0 | Not installed, 40-pin (2 x 20) headers                  |
-| JU1, JU3-JU7, JU12-JU15, JU100, JU101-JU108                    |    19 | 3-pin headers                                           |
-| JU9, JU10, JU109-JU128                                         |    22 | 2-pin headers                                           |
-| L1                                                             |       | 433MHz 470nH Q 2% inductor (0603) Murata LQW18ANR47G00J |
-|                                                                |     1 | 868MHz 270nH Q 2% inductor (0603) Murata LQW18ANR27G00J |
-|                                                                |       | 915MHz 270nH Q 2% inductor (0603) Murata LQW18ANR27G00J |
-|                                                                |       | 433MHz 33nH Q 2% inductor (0603) Murata LQW18AN33NG00J  |
-| L2*                                                            |     1 | 868MHz 12nH Q 2% inductor (0603) Murata LQW18AN12NG00J  |
-|                                                                |       | 915MHz 10nH Q 2% inductor (0603) Murata LQW18AN10NG00J  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| CS , DIN, EN, GPO1, GPO2, HOP, LSHDN, SCLK, DI, SDO | 10 | Red miniature test points |
+| D100-D105 | 6 | Yellow LEDs (1206) |
+| D106-D111 | 6 | Green LEDs (1206) |
+| FB1 | 1 | 1k I ferrite bead Murata BLM15AG102SN1 |
+| GND, TP129, TP131, TP132 | 4 | Black multipurpose test points |
+| GND-A-GND-F, P1.7, SPKEN, TP4, VADJ, VDUT-A, VDUT-B, VEXT, 3V3 | 14 | 1-pin headers |
+| J100 | 1 | 8-pin (2 x 4) header |
+| J101 | 1 | 6-pin (2 x 3) header |
+| J102, J103 | 0 | Not installed, 40-pin (2 x 20) headers |
+| JU1, JU3-JU7, JU12-JU15, JU100, JU101-JU108 | 19 | 3-pin headers |
+| JU9, JU10, JU109-JU128 | 22 | 2-pin headers |
+| L1 |  | 433MHz 470nH Q 2% inductor (0603) Murata LQW18ANR47G00J |
+|  | 1 | 868MHz 270nH Q 2% inductor (0603) Murata LQW18ANR27G00J |
+|  |  | 915MHz 270nH Q 2% inductor (0603) Murata LQW18ANR27G00J |
+|  |  | 433MHz 33nH Q 2% inductor (0603) Murata LQW18AN33NG00J |
+| L2* | 1 | 868MHz 12nH Q 2% inductor (0603) Murata LQW18AN12NG00J |
+|  |  | 915MHz 10nH Q 2% inductor (0603) Murata LQW18AN10NG00J |
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                |
-|----------------------------------------|-------|------------------------------------------------------------|
-| L3*                                    |     1 | 433MHz 15nH Q 2% inductor (0603) Murata LQW18AN15NG00J     |
-| L3*                                    |     1 | 868MHz 5.6nH Q 2% inductor (0603) Murata LQW18AN5N6C00J    |
-| L3*                                    |     1 | 915MHz 0nH inductor (0603)                                 |
-| L4*                                    |     1 | 433MHz 16nH Q 2% inductor (0603) Murata LQW18AN16NG00J     |
-| L4*                                    |     1 | 868MHz 5.6nH Q 2% inductor (0603) Murata LQW18AN5N6C00J    |
-| L4*                                    |     1 | 915MHz 8.7nH Q 0.5nH inductor (0603) Murata LQW18AN8N7D00J |
-| P100                                   |     1 | USB type-B right-angle female receptacle                   |
-| Q100                                   |     1 | Dual n-channel FET (6 SuperSOT) Fairchild FDC6301N         |
-| R1                                     |     1 | 5.11 I Q 1% resistor (0603)                                |
-| R2                                     |     1 | 56k I Q 1% resistor (0603)                                 |
-| R4-R6, R9, R10, R16, R17               |     7 | 10 I Q 1% resistors (0603)                                 |
-| R7                                     |     1 | 2k I Q 0.5% resistor (0603) Susumu RR0816P-202-D           |
-| R8                                     |     1 | 1.5k I Q 1% resistor (0603)                                |
-| R12, RB                                |     0 | Not installed, resistors (0603)                            |
-| R13-R15                                |     3 | 1k I Q 1% resistors (0603)                                 |
-| R18, R125, R126, RA                    |     4 | 0 I Q 5% resistors (0603)                                  |
-| R100                                   |     1 | 50k I Q 10% potentiometer Vishay TS63Y503k                 |
-| R101                                   |     1 | 27.4k I Q 1% resistor (0603)                               |
-| R102                                   |     1 | 39.2k I Q 1% resistor (0603)                               |
-| R103, R105-R107, R127-R130, R133, R134 |    10 | 100k I Q 1% resistors (0603)                               |
-| R104                                   |     1 | 59k I Q 1% resistor (0603)                                 |
-| R108                                   |     1 | 158k I Q 1% resistor (0603)                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L3* | 1 | 433MHz 15nH Q 2% inductor (0603) Murata LQW18AN15NG00J |
+| L3* | 1 | 868MHz 5.6nH Q 2% inductor (0603) Murata LQW18AN5N6C00J |
+| L3* | 1 | 915MHz 0nH inductor (0603) |
+| L4* | 1 | 433MHz 16nH Q 2% inductor (0603) Murata LQW18AN16NG00J |
+| L4* | 1 | 868MHz 5.6nH Q 2% inductor (0603) Murata LQW18AN5N6C00J |
+| L4* | 1 | 915MHz 8.7nH Q 0.5nH inductor (0603) Murata LQW18AN8N7D00J |
+| P100 | 1 | USB type-B right-angle female receptacle |
+| Q100 | 1 | Dual n-channel FET (6 SuperSOT) Fairchild FDC6301N |
+| R1 | 1 | 5.11 I Q 1% resistor (0603) |
+| R2 | 1 | 56k I Q 1% resistor (0603) |
+| R4-R6, R9, R10, R16, R17 | 7 | 10 I Q 1% resistors (0603) |
+| R7 | 1 | 2k I Q 0.5% resistor (0603) Susumu RR0816P-202-D |
+| R8 | 1 | 1.5k I Q 1% resistor (0603) |
+| R12, RB | 0 | Not installed, resistors (0603) |
+| R13-R15 | 3 | 1k I Q 1% resistors (0603) |
+| R18, R125, R126, RA | 4 | 0 I Q 5% resistors (0603) |
+| R100 | 1 | 50k I Q 10% potentiometer Vishay TS63Y503k |
+| R101 | 1 | 27.4k I Q 1% resistor (0603) |
+| R102 | 1 | 39.2k I Q 1% resistor (0603) |
+| R103, R105-R107, R127-R130, R133, R134 | 10 | 100k I Q 1% resistors (0603) |
+| R104 | 1 | 59k I Q 1% resistor (0603) |
+| R108 | 1 | 158k I Q 1% resistor (0603) |
 
 ## MAX7049 Evaluation Kits
 
@@ -144,49 +144,49 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                                                                                   |
-|------------------------------------------------------|-------|-----------------------------------------------------------------------------------------------|
-| R109, R111, R113, R115, R116, R131, R132, R135, R136 |     9 | 150 I Q 5% resistors (0603)                                                                   |
-| R110                                                 |     1 | 330 I Q 5% resistor (0603)                                                                    |
-| R112                                                 |     1 | 75 I Q 5% resistor (0603)                                                                     |
-| R114                                                 |     1 | 43 I Q 5% resistor (0603)                                                                     |
-| R117                                                 |     1 | 10k I Q 5% resistor (0603)                                                                    |
-| R118                                                 |     1 | 2.2k I Q 5% resistor (0603)                                                                   |
-| R119                                                 |     1 | 1.5k I Q 5% resistor (0603)                                                                   |
-| R120, R121                                           |     2 | 27 I Q 5% resistors (0603)                                                                    |
-| R122                                                 |     1 | 470 I Q 1% resistor (0603)                                                                    |
-| R137, R138, R141-R147, R149                          |    10 | 100 I Q 5% resistors (0603)                                                                   |
-| RF, XTAL                                             |     2 | SMA female vertical connectors                                                                |
-| S100, S101                                           |     2 | Momentary pushbutton switches                                                                 |
-| S102                                                 |     1 | Quad SPST normally open DIP switch                                                            |
-| TP1, TP3, TP5-TP8, TP12-TP14, TP127, VANALOG         |    11 | Red multipurpose test points                                                                  |
-| U1                                                   |     1 | 288MHz to 928MHz frequency- programmable ASK/FSK transmitter (28 TQFN-EP**) Maxim MAX7049ATI+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R109, R111, R113, R115, R116, R131, R132, R135, R136 | 9 | 150 I Q 5% resistors (0603) |
+| R110 | 1 | 330 I Q 5% resistor (0603) |
+| R112 | 1 | 75 I Q 5% resistor (0603) |
+| R114 | 1 | 43 I Q 5% resistor (0603) |
+| R117 | 1 | 10k I Q 5% resistor (0603) |
+| R118 | 1 | 2.2k I Q 5% resistor (0603) |
+| R119 | 1 | 1.5k I Q 5% resistor (0603) |
+| R120, R121 | 2 | 27 I Q 5% resistors (0603) |
+| R122 | 1 | 470 I Q 1% resistor (0603) |
+| R137, R138, R141-R147, R149 | 10 | 100 I Q 5% resistors (0603) |
+| RF, XTAL | 2 | SMA female vertical connectors |
+| S100, S101 | 2 | Momentary pushbutton switches |
+| S102 | 1 | Quad SPST normally open DIP switch |
+| TP1, TP3, TP5-TP8, TP12-TP14, TP127, VANALOG | 11 | Red multipurpose test points |
+| U1 | 1 | 288MHz to 928MHz frequency- programmable ASK/FSK transmitter (28 TQFN-EP**) Maxim MAX7049ATI+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| U100-U103     |     4 | Low noise, LDO linear regulators (5 SC70) Maxim MAX8512EXK+ |
-| U104          |     1 | UART-to-USB converter (32 TQFP)                             |
-| U105          |     0 | Not installed, 93C46 3-wire EEPROM (8 SO)                   |
-| U106          |     1 | 32-bit microcontroller (68 QFN-EP**) Maxim MAXQ2000-RAX+    |
-| U107-U110     |     4 | 8-channel level translators (20 TSSOP) Maxim MAX3001EEUP+   |
-| Y1            |     1 | 16MHz crystal, 10pF load C                                  |
-| Y100          |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL600000018FAF       |
-| Y101          |     0 | Not installed, 32.768kHz crystal                            |
-| Y102          |     1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF             |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                           |
-| -             |    41 | Shunts                                                      |
-| -             |     1 | PCB: MAX7049 EVALUATION KIT                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U100-U103 | 4 | Low noise, LDO linear regulators (5 SC70) Maxim MAX8512EXK+ |
+| U104 | 1 | UART-to-USB converter (32 TQFP) |
+| U105 | 0 | Not installed, 93C46 3-wire EEPROM (8 SO) |
+| U106 | 1 | 32-bit microcontroller (68 QFN-EP**) Maxim MAXQ2000-RAX+ |
+| U107-U110 | 4 | 8-channel level translators (20 TSSOP) Maxim MAX3001EEUP+ |
+| Y1 | 1 | 16MHz crystal, 10pF load C |
+| Y100 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL600000018FAF |
+| Y101 | 0 | Not installed, 32.768kHz crystal |
+| Y102 | 1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 41 | Shunts |
+| - | 1 | PCB: MAX7049 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                                  | PHONE        | WEBSITE                     |
-|-------------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                   | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                     | 852-35112388 | www.hongkongcrystal.com     |
-| Murata Electronics North America, Inc.    | 770-436-1300 | www.murata-northamerica.com |
-| NDK America (Nihon Dempa Kogyo Co., Ltd.) | 815-544-7900 | www.ndk.com/en              |
-| Susumu International USA                  | 203-328-0307 | www.susumu-usa.com          |
-| Vishay                                    | 402-563-6866 | www.vishay.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| NDK America (Nihon Dempa Kogyo Co., Ltd.) | 815-544-7900 | www.ndk.com/en |
+| Susumu International USA | 203-328-0307 | www.susumu-usa.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -211,13 +211,13 @@ Each  EV  kit  is  fully  assembled  and  tested.  Follow  the steps below to ve
 
 ## MAX7049 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX7049.EXE             | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINSTALL.EXE           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX7049.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -253,22 +253,22 @@ stating ready to use , then proceed to the next step. Otherwise,  open  the  USB
 
 ## Table 1. Control-Side Jumper Table (J100, JU100-JU128)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                               |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------------|
-| J100     | 1-2              | VDUT (IC) powered by battery.                                                                                             |
-| J100     | 3-4              | VDUT powered by USB. Do not use this setting for the IC .                                                                 |
-| J100     | 5-6              | VDUT powered by an external supply. Apply the external voltage between the VEXT and GND_ test points.                     |
-| J100     | 7-8*             | VDUT powered by an adjustable on-board regulator. Change the resistance of potentiometer R100 to the required DUT supply. |
-| JU100    | 1-2              | Connects the external supply to the REG supply.                                                                           |
-| JU100    | 2-3*             | Connects the USB supply to the REG supply.                                                                                |
-| JU101    | 1-2*             | Microcontroller supply comes from the REG supply.                                                                         |
-| JU101    | 2-3              | Microcontroller supply comes from the battery. Installation of the battery holders is required.                           |
-| JU102    | 1-2*             | Logic microcontroller supply (VMICROL) is set to 3.3V.                                                                    |
-| JU102    | 2-3              | Logic microcontroller supply (VMICROL) is set to VMICRO.                                                                  |
-| JU103    | 1-2              | Core microcontroller supply (VMICRO) is set to VLO.                                                                       |
-| JU103    | 2-3*             | Core microcontroller supply (VMICRO) is set to 2.5V.                                                                      |
-| JU104    | 1-2*             | Selects the AAA battery holder for the VBAT supply.                                                                       |
-| JU104    | 2-3              | Selects the 2032 battery holder for the VBAT supply.                                                                      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J100 | 1-2 | VDUT (IC) powered by battery. |
+| J100 | 3-4 | VDUT powered by USB. Do not use this setting for the IC . |
+| J100 | 5-6 | VDUT powered by an external supply. Apply the external voltage between the VEXT and GND_ test points. |
+| J100 | 7-8* | VDUT powered by an adjustable on-board regulator. Change the resistance of potentiometer R100 to the required DUT supply. |
+| JU100 | 1-2 | Connects the external supply to the REG supply. |
+| JU100 | 2-3* | Connects the USB supply to the REG supply. |
+| JU101 | 1-2* | Microcontroller supply comes from the REG supply. |
+| JU101 | 2-3 | Microcontroller supply comes from the battery. Installation of the battery holders is required. |
+| JU102 | 1-2* | Logic microcontroller supply (VMICROL) is set to 3.3V. |
+| JU102 | 2-3 | Logic microcontroller supply (VMICROL) is set to VMICRO. |
+| JU103 | 1-2 | Core microcontroller supply (VMICRO) is set to VLO. |
+| JU103 | 2-3* | Core microcontroller supply (VMICRO) is set to 2.5V. |
+| JU104 | 1-2* | Selects the AAA battery holder for the VBAT supply. |
+| JU104 | 2-3 | Selects the 2032 battery holder for the VBAT supply. |
 
 ## Evaluate:  MAX7049
 
@@ -276,101 +276,101 @@ stating ready to use , then proceed to the next step. Otherwise,  open  the  USB
 
 Table 1. Control-Side Jumper Table (J100, JU100-JU128) (continued)
 
-| JUMPER      | SHUNT POSITION   | DESCRIPTION                                                          |
-|-------------|------------------|----------------------------------------------------------------------|
-| JU105       | 1-2              | Must supply the microcontroller oscillation frequency externally.    |
-| JU105       | 2-3*             | Connects the microcontroller oscillator to the on-board crystal.     |
-| JU106       | 1-2              | Must supply the microcontroller oscillation frequency externally.    |
-| JU106       | 2-3*             | Connects the microcontroller oscillator to the on-board crystal.     |
-| JU107       | 1-2              | Must supply the RTC oscillation frequency externally.                |
-| JU107       | 2-3*             | Connects the RTC oscillator to the on-board crystal (not installed). |
-| JU108       | 1-2              | Must supply the RTC oscillation frequency externally.                |
-| JU108       | 2-3*             | Connects the RTC oscillator to the on-board crystal (not installed). |
-| JU109       | Closed           | GPO2 connects to the DUT through level translators.                  |
-| JU109       | Open*            | GPO2 does not connect to the DUT.                                    |
-| JU110       | Closed*          | GPO1 connects to the DUT through level translators.                  |
-| JU110       | Open             | GPO1 does not connect to the DUT.                                    |
-| JU111-JU128 | Closed*          | See Table 2.                                                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU105 | 1-2 | Must supply the microcontroller oscillation frequency externally. |
+| JU105 | 2-3* | Connects the microcontroller oscillator to the on-board crystal. |
+| JU106 | 1-2 | Must supply the microcontroller oscillation frequency externally. |
+| JU106 | 2-3* | Connects the microcontroller oscillator to the on-board crystal. |
+| JU107 | 1-2 | Must supply the RTC oscillation frequency externally. |
+| JU107 | 2-3* | Connects the RTC oscillator to the on-board crystal (not installed). |
+| JU108 | 1-2 | Must supply the RTC oscillation frequency externally. |
+| JU108 | 2-3* | Connects the RTC oscillator to the on-board crystal (not installed). |
+| JU109 | Closed | GPO2 connects to the DUT through level translators. |
+| JU109 | Open* | GPO2 does not connect to the DUT. |
+| JU110 | Closed* | GPO1 connects to the DUT through level translators. |
+| JU110 | Open | GPO1 does not connect to the DUT. |
+| JU111-JU128 | Closed* | See Table 2. |
 
 Table 2. Jumper Table (JU111-JU128)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                                          |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU111    | Closed*          | VANALOG supply on the IC side powered by the VDUT supply on the control side.                                                                                                                                        |
-| JU111    | Open             | Connection point for an ammeter, if supply current measurements are required.**                                                                                                                                      |
-| JU112    | Closed*          | Don't care.                                                                                                                                                                                                          |
-| JU113    | Closed*          | Don't care.                                                                                                                                                                                                          |
-| JU114    | Closed*          | Don't care.                                                                                                                                                                                                          |
-| JU115    | Closed           | VANALOG supply on the IC side powered by the VDUT supply on the control side.                                                                                                                                        |
-| JU115    | Open*            | Connection point for an ammeter if supply current measurements are required.**                                                                                                                                       |
-| JU116    | Closed*          | Connects the GPO1 signal from the IC to the on-board microcontroller. The GPO1 signal can be monitored on the GPO1 test point.                                                                                       |
-| JU116    | Open             | GPO1 signal is not connected to the on-board microcontroller. The GPO1 signal can be monitored by an external microcontroller on the GPO1 test point without interference loading from the on-board microcontroller. |
-| JU117    | Closed*          | Connects the enable signal from the on-board microcontroller to the IC. The LSHDN signal can be monitored on the LSHDN test point.                                                                                   |
-| JU117    | Open             | LSHDN signal is not connected to the on-board microcontroller. When using an external enable signal, remove the jumper and apply the signal on the LSHDN test point.                                                 |
-| JU118    | Closed*          | Don't care.                                                                                                                                                                                                          |
-| JU119    | Closed*          | Don't care.                                                                                                                                                                                                          |
-| JU120    | Closed*          | Connects the hop signal from the on-board microcontroller to the IC. The hop signal can be monitored on the HOP test point.                                                                                          |
-| JU120    | Open             | Hop signal is not connected to the on-board microcontroller. When using an external hop signal, remove the jumper and apply the signal on the HOP test point.                                                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU111 | Closed* | VANALOG supply on the IC side powered by the VDUT supply on the control side. |
+| JU111 | Open | Connection point for an ammeter, if supply current measurements are required.** |
+| JU112 | Closed* | Don't care. |
+| JU113 | Closed* | Don't care. |
+| JU114 | Closed* | Don't care. |
+| JU115 | Closed | VANALOG supply on the IC side powered by the VDUT supply on the control side. |
+| JU115 | Open* | Connection point for an ammeter if supply current measurements are required.** |
+| JU116 | Closed* | Connects the GPO1 signal from the IC to the on-board microcontroller. The GPO1 signal can be monitored on the GPO1 test point. |
+| JU116 | Open | GPO1 signal is not connected to the on-board microcontroller. The GPO1 signal can be monitored by an external microcontroller on the GPO1 test point without interference loading from the on-board microcontroller. |
+| JU117 | Closed* | Connects the enable signal from the on-board microcontroller to the IC. The LSHDN signal can be monitored on the LSHDN test point. |
+| JU117 | Open | LSHDN signal is not connected to the on-board microcontroller. When using an external enable signal, remove the jumper and apply the signal on the LSHDN test point. |
+| JU118 | Closed* | Don't care. |
+| JU119 | Closed* | Don't care. |
+| JU120 | Closed* | Connects the hop signal from the on-board microcontroller to the IC. The hop signal can be monitored on the HOP test point. |
+| JU120 | Open | Hop signal is not connected to the on-board microcontroller. When using an external hop signal, remove the jumper and apply the signal on the HOP test point. |
 
 ## MAX7049 Evaluation Kits Evaluate:  MAX7049
 
 Table 2. Jumper Table (JU111-JU128) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                                          |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU121    | Closed*          | Connects the GPO2 signal from the IC to the on-board microcontroller. The GPO2 signal can be monitored on the GPO2 test point.                                                                                       |
-| JU121    | Open             | GPO2 signal is not connected to the on-board microcontroller. The GPO2 signal can be monitored by an external microcontroller on the GPO2 test point without interference loading from the on-board microcontroller. |
-| JU122    | Closed*          | Connects the on-board CS signal to the IC. The CS signal can be monitored on the CS test point.                                                                                                                      |
-| JU122    | Open             | Does not connect the on-board CS signal to the IC. When using external SPI, remove this jumper and apply the CS signal to the CS test point.                                                                         |
-| JU123    | Closed*          | Connects the on-board DI signal to the IC. The DI signal can be monitored on the DI test point.                                                                                                                      |
-| JU123    | Open             | Does not connect the on-board DI signal to the IC. When using external SPI, remove this jumper and apply the DI signal to the DI test point.                                                                         |
-| JU124    | Closed*          | Connects the on-board SCLK signal to the IC. The SCLK signal can be monitored on the SCLK test point.                                                                                                                |
-| JU124    | Open             | Does not connect the on-board SCLK signal to the IC. When using external SPI, remove this jumper and apply the SCLK signal to the SCLK test point.                                                                   |
-| JU125    | Closed*          | Connects the on-board enable signal (ENABLE) to the IC. ENABLE can be monitored on the ENABLE test point.                                                                                                            |
-| JU125    | Open             | Does not connect the on-board enable signal to the IC. When using an external signal for enable, remove this jumper and apply the ENABLE signal to the ENABLE test point.                                            |
-| JU126    | Closed*          | Connects the on-board transmitter data signal (DATAIN) to the IC. DATAIN can be monitored on the DATAIN test point.                                                                                                  |
-| JU126    | Open             | Does not connect the on-board transmitter data signal to the IC. When using an external signal for transmitter data, remove this jumper and apply the DATAIN signal to the DATAIN test point.                        |
-| JU127    | Closed*          | Don't care.                                                                                                                                                                                                          |
-| JU128    | Closed*          | Connects the microcontroller to the on-board SDO signal from the IC. The SDO signal can be monitored on the SDO test point.                                                                                          |
-| JU128    | Open             | Does not connect the microcontroller to the SDO signal from the IC. When using external SPI, remove this jumper and apply the MISO input to the SDO test point.                                                      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU121 | Closed* | Connects the GPO2 signal from the IC to the on-board microcontroller. The GPO2 signal can be monitored on the GPO2 test point. |
+| JU121 | Open | GPO2 signal is not connected to the on-board microcontroller. The GPO2 signal can be monitored by an external microcontroller on the GPO2 test point without interference loading from the on-board microcontroller. |
+| JU122 | Closed* | Connects the on-board CS signal to the IC. The CS signal can be monitored on the CS test point. |
+| JU122 | Open | Does not connect the on-board CS signal to the IC. When using external SPI, remove this jumper and apply the CS signal to the CS test point. |
+| JU123 | Closed* | Connects the on-board DI signal to the IC. The DI signal can be monitored on the DI test point. |
+| JU123 | Open | Does not connect the on-board DI signal to the IC. When using external SPI, remove this jumper and apply the DI signal to the DI test point. |
+| JU124 | Closed* | Connects the on-board SCLK signal to the IC. The SCLK signal can be monitored on the SCLK test point. |
+| JU124 | Open | Does not connect the on-board SCLK signal to the IC. When using external SPI, remove this jumper and apply the SCLK signal to the SCLK test point. |
+| JU125 | Closed* | Connects the on-board enable signal (ENABLE) to the IC. ENABLE can be monitored on the ENABLE test point. |
+| JU125 | Open | Does not connect the on-board enable signal to the IC. When using an external signal for enable, remove this jumper and apply the ENABLE signal to the ENABLE test point. |
+| JU126 | Closed* | Connects the on-board transmitter data signal (DATAIN) to the IC. DATAIN can be monitored on the DATAIN test point. |
+| JU126 | Open | Does not connect the on-board transmitter data signal to the IC. When using an external signal for transmitter data, remove this jumper and apply the DATAIN signal to the DATAIN test point. |
+| JU127 | Closed* | Don't care. |
+| JU128 | Closed* | Connects the microcontroller to the on-board SDO signal from the IC. The SDO signal can be monitored on the SDO test point. |
+| JU128 | Open | Does not connect the microcontroller to the SDO signal from the IC. When using external SPI, remove this jumper and apply the MISO input to the SDO test point. |
 
 * Default position.
 
 Table 3. DUT-Side Jumper Table  (JU1, JU3-JU7, JU9, JU10, JU12-JU15)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                             |
-|----------|------------------|-------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects PAVDD to VANALOG.                                              |
-| JU1      | 2-3              | External PAVDD. Must apply an external voltage on TP1 to power PAVDD.   |
-| JU3      | 1-2*             | Connects LOVDD to VANALOG.                                              |
-| JU3      | 2-3              | External LOVDD. Must apply an external voltage on TP3 to power LOVDD.   |
-| JU4      | 1-2*             | Connects VCOVDD to VANALOG.                                             |
-| JU4      | 2-3              | External VCOVDD. Must apply an external voltage on TP5 to power VCOVDD. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects PAVDD to VANALOG. |
+| JU1 | 2-3 | External PAVDD. Must apply an external voltage on TP1 to power PAVDD. |
+| JU3 | 1-2* | Connects LOVDD to VANALOG. |
+| JU3 | 2-3 | External LOVDD. Must apply an external voltage on TP3 to power LOVDD. |
+| JU4 | 1-2* | Connects VCOVDD to VANALOG. |
+| JU4 | 2-3 | External VCOVDD. Must apply an external voltage on TP5 to power VCOVDD. |
 
 ## MAX7049 Evaluation Kits Evaluate:  MAX7049
 
 Table 3. DUT-Side Jumper Table  (JU1, JU3-JU7, JU9, JU10, JU12-JU15) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                             |
-|----------|------------------|-------------------------------------------------------------------------|
-| JU5      | 1-2*             | Connects CPVDD to VANALOG.                                              |
-| JU5      | 2-3              | External CPVDD. Must apply an external voltage on TP6 to power CPVDD.   |
-| JU6      | 1-2*             | Connects PLLVDD to VANALOG.                                             |
-| JU6      | 2-3              | External PLLVDD. Must apply an external voltage on TP7 to power PLLVDD. |
-| JU7      | 1-2*             | Connects XOVDD to VANALOG.                                              |
-| JU7      | 2-3              | External XOVDD. Must apply an external voltage on TP8 to power XOVDD.   |
-| JU9      | Closed*          | Connects the IC ENABLE pin to the ENABLE test point.                    |
-| JU9      | Open             | Connects the IC ENABLE pin to a pullup resistor.                        |
-| JU10     | Closed*          | Connects the IC DATAIN pin to the DATAIN test point.                    |
-| JU10     | Open             | Connects the IC DATAIN pin to a pullup resistor.                        |
-| JU12     | 1-2*             | Connects DVDD to VANALOG.                                               |
-| JU12     | 2-3              | External DVDD. Must apply an external voltage on TP12 to power DVDD.    |
-| JU13     | 1-2*             | Connects AVDD to VANALOG.                                               |
-| JU13     | 2-3              | External AVDD. Must apply an external voltage on TP13 to power XOVDD.   |
-| JU14     | 1-2*             | Connects PAOUT to VANALOG.                                              |
-| JU14     | 2-3              | External PAOUT. Must apply an external voltage on TP14 to power PAOUT.  |
-| JU15     | 1-2              | Connects the IC LSHDN input high.                                       |
-| JU15     | 2-3*             | Connects the IC LSHDN input low.                                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU5 | 1-2* | Connects CPVDD to VANALOG. |
+| JU5 | 2-3 | External CPVDD. Must apply an external voltage on TP6 to power CPVDD. |
+| JU6 | 1-2* | Connects PLLVDD to VANALOG. |
+| JU6 | 2-3 | External PLLVDD. Must apply an external voltage on TP7 to power PLLVDD. |
+| JU7 | 1-2* | Connects XOVDD to VANALOG. |
+| JU7 | 2-3 | External XOVDD. Must apply an external voltage on TP8 to power XOVDD. |
+| JU9 | Closed* | Connects the IC ENABLE pin to the ENABLE test point. |
+| JU9 | Open | Connects the IC ENABLE pin to a pullup resistor. |
+| JU10 | Closed* | Connects the IC DATAIN pin to the DATAIN test point. |
+| JU10 | Open | Connects the IC DATAIN pin to a pullup resistor. |
+| JU12 | 1-2* | Connects DVDD to VANALOG. |
+| JU12 | 2-3 | External DVDD. Must apply an external voltage on TP12 to power DVDD. |
+| JU13 | 1-2* | Connects AVDD to VANALOG. |
+| JU13 | 2-3 | External AVDD. Must apply an external voltage on TP13 to power XOVDD. |
+| JU14 | 1-2* | Connects PAOUT to VANALOG. |
+| JU14 | 2-3 | External PAOUT. Must apply an external voltage on TP14 to power PAOUT. |
+| JU15 | 1-2 | Connects the IC LSHDN input high. |
+| JU15 | 2-3* | Connects the IC LSHDN input low. |
 
 ## Layout Issues
 
@@ -458,29 +458,29 @@ Arbitrary shaping can be done by going to the Register View tab and entering val
 
 Table 4. ASK Shaping Example
 
-|   TIME (µs) | AMPLITUDE REGISTER   |   AMPLITUDE STEPS |   CUMULATIVE AMPLITUDE |
-|-------------|----------------------|-------------------|------------------------|
-|        0.00 | Shape00              |                 1 |                      0 |
-|        2.50 | Shape01              |                 1 |                      1 |
-|        5.00 | Shape02              |                 1 |                      2 |
-|        7.50 | Shape03              |                 2 |                      3 |
-|       10.00 | Shape04              |                 2 |                      5 |
-|       12.50 | Shape05              |                 3 |                      7 |
-|       15.00 | Shape06              |                 3 |                     10 |
-|       17.50 | Shape07              |                 3 |                     13 |
-|       20.00 | Shape08              |                 3 |                     16 |
-|       22.50 | Shape09              |                 3 |                     19 |
-|       25.00 | Shape10              |                 3 |                     22 |
-|       27.50 | Shape11              |                 3 |                     25 |
-|       30.00 | Shape12              |                 3 |                     28 |
-|       32.50 | Shape13              |                 3 |                     31 |
-|       35.00 | Shape14              |                 2 |                     34 |
-|       37.50 | Shape15              |                 2 |                     36 |
-|       40.00 | Shape16              |                 1 |                     38 |
-|       42.50 | Shape17              |                 1 |                     39 |
-|       45.00 | Shape18              |                 0 |                     40 |
-|       47.50 | -                    |                 0 |                     40 |
-|       50.00 | -                    |                 0 |                     40 |
+| TIME (µs) | AMPLITUDE REGISTER | AMPLITUDE STEPS | CUMULATIVE AMPLITUDE |
+| - | - | - | - |
+| 0.00 | Shape00 | 1 | 0 |
+| 2.50 | Shape01 | 1 | 1 |
+| 5.00 | Shape02 | 1 | 2 |
+| 7.50 | Shape03 | 2 | 3 |
+| 10.00 | Shape04 | 2 | 5 |
+| 12.50 | Shape05 | 3 | 7 |
+| 15.00 | Shape06 | 3 | 10 |
+| 17.50 | Shape07 | 3 | 13 |
+| 20.00 | Shape08 | 3 | 16 |
+| 22.50 | Shape09 | 3 | 19 |
+| 25.00 | Shape10 | 3 | 22 |
+| 27.50 | Shape11 | 3 | 25 |
+| 30.00 | Shape12 | 3 | 28 |
+| 32.50 | Shape13 | 3 | 31 |
+| 35.00 | Shape14 | 2 | 34 |
+| 37.50 | Shape15 | 2 | 36 |
+| 40.00 | Shape16 | 1 | 38 |
+| 42.50 | Shape17 | 1 | 39 |
+| 45.00 | Shape18 | 0 | 40 |
+| 47.50 | - | 0 | 40 |
+| 50.00 | - | 0 | 40 |
 
 ## FSK Modulation Shaping
 
@@ -490,30 +490,30 @@ Next, select the amplitude of the FSK transmission in the FSK Amplitude edit box
 
 ## Table 5. FSK Shaping Example
 
-|   TIME (µs) | FREQUENCY REGISTER   |   STEP |   CUMULATIVE COUNT |   CUMULATIVE DEVIATION (kHz) |
-|-------------|----------------------|--------|--------------------|------------------------------|
-|        0.00 | Shape00              |      4 |                  0 |                            0 |
-|        0.94 | Shape01              |      9 |                  4 |                         0.98 |
-|        1.88 | Shape02              |     15 |                 13 |                         3.17 |
-|        2.81 | Shape03              |     20 |                 28 |                         6.84 |
-|        3.75 | Shape04              |     24 |                 48 |                        11.72 |
-|        4.69 | Shape05              |     27 |                 72 |                        17.58 |
-|        5.63 | Shape06              |     29 |                 99 |                        24.17 |
-|        6.56 | Shape07              |     31 |                128 |                        31.25 |
-|        7.50 | Shape08              |     30 |                159 |                        38.82 |
-|        8.44 | Shape09              |     31 |                189 |                        46.14 |
-|        9.38 | Shape10              |     30 |                220 |                        53.71 |
-|       10.31 | Shape11              |     31 |                250 |                        61.04 |
-|       11.25 | Shape12              |     29 |                281 |                        68.60 |
-|       12.19 | Shape13              |     27 |                310 |                        75.68 |
-|       13.13 | Shape14              |     24 |                337 |                        82.28 |
-|       14.06 | Shape15              |     20 |                361 |                        88.13 |
-|       15.00 | Shape16              |     15 |                381 |                        93.02 |
-|       15.94 | Shape17              |      9 |                396 |                        96.68 |
-|       16.88 | Shape18              |      3 |                405 |                        98.88 |
-|       17.81 | -                    |      0 |                408 |                        99.61 |
-|       18.75 | -                    |      0 |                408 |                        99.61 |
-|       20.00 | -                    |      0 |                408 |                        99.61 |
+| TIME (µs) | FREQUENCY REGISTER | STEP | CUMULATIVE COUNT | CUMULATIVE DEVIATION (kHz) |
+| - | - | - | - | - |
+| 0.00 | Shape00 | 4 | 0 | 0 |
+| 0.94 | Shape01 | 9 | 4 | 0.98 |
+| 1.88 | Shape02 | 15 | 13 | 3.17 |
+| 2.81 | Shape03 | 20 | 28 | 6.84 |
+| 3.75 | Shape04 | 24 | 48 | 11.72 |
+| 4.69 | Shape05 | 27 | 72 | 17.58 |
+| 5.63 | Shape06 | 29 | 99 | 24.17 |
+| 6.56 | Shape07 | 31 | 128 | 31.25 |
+| 7.50 | Shape08 | 30 | 159 | 38.82 |
+| 8.44 | Shape09 | 31 | 189 | 46.14 |
+| 9.38 | Shape10 | 30 | 220 | 53.71 |
+| 10.31 | Shape11 | 31 | 250 | 61.04 |
+| 11.25 | Shape12 | 29 | 281 | 68.60 |
+| 12.19 | Shape13 | 27 | 310 | 75.68 |
+| 13.13 | Shape14 | 24 | 337 | 82.28 |
+| 14.06 | Shape15 | 20 | 361 | 88.13 |
+| 15.00 | Shape16 | 15 | 381 | 93.02 |
+| 15.94 | Shape17 | 9 | 396 | 96.68 |
+| 16.88 | Shape18 | 3 | 405 | 98.88 |
+| 17.81 | - | 0 | 408 | 99.61 |
+| 18.75 | - | 0 | 408 | 99.61 |
+| 20.00 | - | 0 | 408 | 99.61 |
 
 ## MAX7049 Evaluation Kits Evaluate:  MAX7049
 
@@ -560,38 +560,38 @@ For applications where an external frequency is desired over  the  crystal  freq
 
 Table 6. DUT-Side Signal Test Points
 
-| NAME   | DESCRIPTION                                                                                                                     |
-|--------|---------------------------------------------------------------------------------------------------------------------------------|
-| GPO1   | GPO1 can output various internal signals dependent on the value of TMUX.                                                        |
-| LSHDN  | Hardware disable for the IC.                                                                                                    |
-| HOP    | This signal can optionally be used for frequency hopping.                                                                       |
-| GPO2   | GPO2 can output various internal signals dependent on the value of TMUX. GPO2 is specifically designed to drive a clock output. |
-| CS     | Chip-select for SPI.                                                                                                            |
-| DI     | Serial data in for SPI.                                                                                                         |
-| SCLK   | Serial clock for SPI.                                                                                                           |
-| ENABLE | Hardware enable for the IC.                                                                                                     |
-| DATAIN | Hardware Tx data for the IC.                                                                                                    |
-| SDO    | Serial data out for SPI.                                                                                                        |
+| NAME | DESCRIPTION |
+| - | - |
+| GPO1 | GPO1 can output various internal signals dependent on the value of TMUX. |
+| LSHDN | Hardware disable for the IC. |
+| HOP | This signal can optionally be used for frequency hopping. |
+| GPO2 | GPO2 can output various internal signals dependent on the value of TMUX. GPO2 is specifically designed to drive a clock output. |
+| CS | Chip-select for SPI. |
+| DI | Serial data in for SPI. |
+| SCLK | Serial clock for SPI. |
+| ENABLE | Hardware enable for the IC. |
+| DATAIN | Hardware Tx data for the IC. |
+| SDO | Serial data out for SPI. |
 
 Table 7. SPI Jumpers and Test Points
 
-| JUMPER   | NAME   |
-|----------|--------|
-| JU122    | CS     |
-| JU123    | DI     |
-| JU124    | SCLK   |
-| JU128    | SDO    |
+| JUMPER | NAME |
+| - | - |
+| JU122 | CS |
+| JU123 | DI |
+| JU124 | SCLK |
+| JU128 | SDO |
 
 ## Table 8. SPI Header (J101)
 
-|   JUMPER POSITION | NAME      | DESCRIPTION               |
-|-------------------|-----------|---------------------------|
-|                 1 | VMICROL   | SPI I/O logic voltage     |
-|                 2 | MAXQ_SS   | SPI chip-select           |
-|                 3 | MAXQ_SCLK | SPI clock                 |
-|                 4 | MAXQ_MOSI | SPI data out (goes to DI) |
-|                 5 | MAXQ_MISO | SPI data in (goes to SDO) |
-|                 6 | GND       | GND                       |
+| JUMPER POSITION | NAME | DESCRIPTION |
+| - | - | - |
+| 1 | VMICROL | SPI I/O logic voltage |
+| 2 | MAXQ_SS | SPI chip-select |
+| 3 | MAXQ_SCLK | SPI clock |
+| 4 | MAXQ_MOSI | SPI data out (goes to DI) |
+| 5 | MAXQ_MISO | SPI data in (goes to SDO) |
+| 6 | GND | GND |
 
 ## MAX7049 Evaluation Kits Evaluate:  MAX7049
 
@@ -659,9 +659,9 @@ Figure 10. MAX7049 EV Kits Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/12 | Initial release | - |
 
 <!-- image -->
 

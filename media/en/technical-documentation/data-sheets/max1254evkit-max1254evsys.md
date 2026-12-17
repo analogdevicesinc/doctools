@@ -21,10 +21,10 @@ The MAX1254 EV system operates from a user-supplied 7VDC to 20VDC power supply. 
 
 ## MAX1254EVC16 Component List
 
-| PART             |   QTY | DESCRIPTION      |
-|------------------|-------|------------------|
-| MAX1254EVKIT     |     1 | MAX1254 EV kit   |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1254EVKIT | 1 | MAX1254 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -40,55 +40,55 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE        |
-|--------------|--------------|------------------|
-| MAX1254EVKIT | 0°C to +70°C | User supplied    |
+| PART | TEMP RANGE | INTERFACE |
+| - | - | - |
+| MAX1254EVKIT | 0°C to +70°C | User supplied |
 | MAX1254EVC16 | 0°C to +70°C | Windows software |
 
 Note: The MAX1254 evaluation software is designed for use with the complete evaluation system (MAX1254EVC16), which includes the 68HC16MODULE-DIP module together with the MAX1254EVKIT. If the MAX1254 evaluation software will not be used, the MAX1254EVKIT board can be purchased by itself, without the microcontroller.
 
 ## MAX1254EV KIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                 |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 0.1µF ceramic capacitors (1206) Murata GRM319R71H104K                                                       |
-| C3, C4        |     2 | 0.01µF, 10V min X7R ceramic capacitors (0805) Murata GRM216R71H103K Taiyo Yuden UMK212B103KQ                |
-| C5            |     1 | 10µF ±20%, 10V X7R ceramic capacitor (1210) Taiyo Yuden LMK325BJ106MN TDK C3225X7R1C106M TDK C3225X5R1A106M |
-| C6-C13        |     8 | Open (0805) (reserved for 0.01µF 10V min X7R ceramic capacitors)                                            |
-| H1, H2        |     2 | 9-pin headers                                                                                               |
-| J1            |     1 | 2 x 20 right angle socket, Methode (Adam Tech) RS2R-40G SamTec SSW-120-02-S-D-RA                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF ceramic capacitors (1206) Murata GRM319R71H104K |
+| C3, C4 | 2 | 0.01µF, 10V min X7R ceramic capacitors (0805) Murata GRM216R71H103K Taiyo Yuden UMK212B103KQ |
+| C5 | 1 | 10µF ±20%, 10V X7R ceramic capacitor (1210) Taiyo Yuden LMK325BJ106MN TDK C3225X7R1C106M TDK C3225X5R1A106M |
+| C6-C13 | 8 | Open (0805) (reserved for 0.01µF 10V min X7R ceramic capacitors) |
+| H1, H2 | 2 | 9-pin headers |
+| J1 | 1 | 2 x 20 right angle socket, Methode (Adam Tech) RS2R-40G SamTec SSW-120-02-S-D-RA |
 
 ## MAX1254 Evaluation Kit/Evaluation System
 
 ## MAX1254EV KIT Component List (continued)
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                                                                                                     |
-|------------------------------------------|-------|---------------------------------------------------------------------------------------------------------------------------------|
-| JU1:1-2, JU2, JU3:1-2, JU4, JU5, JU6:1-2 |     6 | Shunts                                                                                                                          |
-| JU1, JU3, JU6                            |     3 | 3-pin headers                                                                                                                   |
-| JU2, JU4, JU5                            |     3 | 2-pin headers                                                                                                                   |
-| Q1                                       |     1 | 2N3904 transistor (SOT23) Central Semiconductor CMPT3904 Diodes Incorporated MMBT3904-7 Fairchild MMBT3904 Motorola MMBT3904LT1 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1:1-2, JU2, JU3:1-2, JU4, JU5, JU6:1-2 | 6 | Shunts |
+| JU1, JU3, JU6 | 3 | 3-pin headers |
+| JU2, JU4, JU5 | 3 | 2-pin headers |
+| Q1 | 1 | 2N3904 transistor (SOT23) Central Semiconductor CMPT3904 Diodes Incorporated MMBT3904-7 Fairchild MMBT3904 Motorola MMBT3904LT1 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                          |
-|---------------|-------|--------------------------------------|
-| R1, R3        |     0 | Open, shorted byPCboard trace (1206) |
-| R2, R4        |     0 | Open (1206)                          |
-| R5, R6        |     2 | 10k Ω ±5% resistors (1206)           |
-| TB1           |     1 | 2-circuit terminal block             |
-| U1            |     1 | MAX1254BEUE                          |
-| U2            |     1 | MAX1615EUK-T (SOT23-5)               |
-| U3, U4        |     2 | MAX1840EUB or MAX1841EUB             |
-| U5            |     1 | MAX6033AAUT25-T (SOT23-6)            |
-| None          |     1 | MAX1254EVKIT PC board                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R3 | 0 | Open, shorted byPCboard trace (1206) |
+| R2, R4 | 0 | Open (1206) |
+| R5, R6 | 2 | 10k Ω ±5% resistors (1206) |
+| TB1 | 1 | 2-circuit terminal block |
+| U1 | 1 | MAX1254BEUE |
+| U2 | 1 | MAX1615EUK-T (SOT23-5) |
+| U3, U4 | 2 | MAX1840EUB or MAX1841EUB |
+| U5 | 1 | MAX6033AAUT25-T (SOT23-6) |
+| None | 1 | MAX1254EVKIT PC board |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1100 | 631-435-1824 | www.centralsemi.com   |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1100 | 631-435-1824 | www.centralsemi.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate you are using the MAX1254 when contacting these component suppliers.
 
@@ -174,31 +174,31 @@ The diagnostics window is used for factory testing prior to shipping the evaluat
 
 ## Table 1. Jumper JU1 (VDD Voltage Selection)
 
-| JU1 SHUNT POSITION   | V DD (V)    | FUNCTION                           |
-|----------------------|-------------|------------------------------------|
-| 1-2*                 | 5           | Normal operation with U1 = MAX1254 |
-| 2-3                  | 3           | Normal operation with U1 = MAX1253 |
-| Open                 | Unspecified | Do not operate kit with JU1 open   |
+| JU1 SHUNT POSITION | V DD (V) | FUNCTION |
+| - | - | - |
+| 1-2* | 5 | Normal operation with U1 = MAX1254 |
+| 2-3 | 3 | Normal operation with U1 = MAX1253 |
+| Open | Unspecified | Do not operate kit with JU1 open |
 
 ## Table 2. Jumpers JU2 and JU3 (Remote Temperature Sensor)
 
-| JU2 SHUNT POSITION   | JU3 SHUNT POSITION   | AIN0, 1 INPUT CONFIGURATION (GLOBAL REGISTERS)   | FUNCTION                                                                                                                     |
-|----------------------|----------------------|--------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------|
-| Closed*              | 1-2*                 | 110                                              | Configure AIN0 and AIN1 for differential remote temperature sense. AIN1 is return connection.                                |
-| Closed               | 2-3                  | 010                                              | Configure AIN0 for single-ended remote temperature sense. AIN1 can be used for voltage input.                                |
-| Closed               | 2-3                  | 011                                              | Configure AIN0 for single-ended remote temperature sense. AIN1 can be used for an off-board temperature- sensing transistor. |
-| Closed               | Open                 | Invalid                                          | Do not operate kit in this configuration                                                                                     |
-| Open                 | 1-2                  | Invalid                                          | Do not operate kit in this configuration                                                                                     |
-| Open                 | 2-3                  | Invalid                                          | Do not operate kit in this configuration                                                                                     |
-| Open                 | Open                 | 000, 001, 010, 011, 100, 101, 110                | AIN0 and AIN1 are available for voltage inputs or off- board remote temperature sensing.                                     |
+| JU2 SHUNT POSITION | JU3 SHUNT POSITION | AIN0, 1 INPUT CONFIGURATION (GLOBAL REGISTERS) | FUNCTION |
+| - | - | - | - |
+| Closed* | 1-2* | 110 | Configure AIN0 and AIN1 for differential remote temperature sense. AIN1 is return connection. |
+| Closed | 2-3 | 010 | Configure AIN0 for single-ended remote temperature sense. AIN1 can be used for voltage input. |
+| Closed | 2-3 | 011 | Configure AIN0 for single-ended remote temperature sense. AIN1 can be used for an off-board temperature- sensing transistor. |
+| Closed | Open | Invalid | Do not operate kit in this configuration |
+| Open | 1-2 | Invalid | Do not operate kit in this configuration |
+| Open | 2-3 | Invalid | Do not operate kit in this configuration |
+| Open | Open | 000, 001, 010, 011, 100, 101, 110 | AIN0 and AIN1 are available for voltage inputs or off- board remote temperature sensing. |
 
 Table 3. Jumpers JU4 and JU5 (Reference Voltage)
 
-| JU4 SHUNT POSITION   | JU5 SHUNT POSITION   | REFERENCE MODE (GLOBAL REGISTERS, SETUP)   | FUNCTION                                                                                                                                          |
-|----------------------|----------------------|--------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| Closed               | Closed               | 00                                         | Use on-board external reference U5 and C2 bypass capacitor. Do not use internal reference mode. EV kit on-board MAX6033 reference voltage = 2.5V. |
-| Open                 | Closed               | 00                                         | Use an off-board external reference with on-board bypass capacitor C2. Do not use internal reference mode.                                        |
-| Open*                | Open*                | 01, 10                                     | Use internal reference with C2 disconnected. MAX1254 internal reference voltage = 4.096V. MAX1253 internal reference voltage = 2.5 V.             |
+| JU4 SHUNT POSITION | JU5 SHUNT POSITION | REFERENCE MODE (GLOBAL REGISTERS, SETUP) | FUNCTION |
+| - | - | - | - |
+| Closed | Closed | 00 | Use on-board external reference U5 and C2 bypass capacitor. Do not use internal reference mode. EV kit on-board MAX6033 reference voltage = 2.5V. |
+| Open | Closed | 00 | Use an off-board external reference with on-board bypass capacitor C2. Do not use internal reference mode. |
+| Open* | Open* | 01, 10 | Use internal reference with C2 disconnected. MAX1254 internal reference voltage = 4.096V. MAX1253 internal reference voltage = 2.5 V. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -206,11 +206,11 @@ Table 3. Jumpers JU4 and JU5 (Reference Voltage)
 
 Table 4. Jumper JU6 (INT Output)
 
-| JU6 SHUNT POSITION   | INT MODES (GLOBAL REGISTERS, SETUP)   | FUNCTION                            |
-|----------------------|---------------------------------------|-------------------------------------|
-| 1-2*                 | 00                                    | INT is pulled up to VDD             |
-| 2-3                  | 01                                    | INT is pulled down to GND           |
-| Open                 | 10, 11                                | No pullup or pulldown on INT output |
+| JU6 SHUNT POSITION | INT MODES (GLOBAL REGISTERS, SETUP) | FUNCTION |
+| - | - | - |
+| 1-2* | 00 | INT is pulled up to VDD |
+| 2-3 | 01 | INT is pulled down to GND |
+| Open | 10, 11 | No pullup or pulldown on INT output |
 
 ## Table 5. Graph Tool Buttons
 
@@ -242,45 +242,45 @@ Table 4. Jumper JU6 (INT Output)
 
 <!-- image -->
 
-| TOOL   | FUNCTION                                                |
-|--------|---------------------------------------------------------|
-|        | Show the entire available input range                   |
-|        | Expand the graph data to fill the window                |
-|        | Move the view left or right                             |
-|        | Move the view up or down                                |
-|        | Expand or contract the x-axis                           |
-|        | Expand or contract the y-axis                           |
-|        | Load data from a file                                   |
-|        | Save data to a file                                     |
-|        | Option to write a header line when saving data          |
-|        | Option to write line numbers when saving data           |
-|        | View code vs. time plot                                 |
-|        | View histogram plot (cumulative frequency of each code) |
-|        | View table                                              |
-|        | Show minimum in tabular view                            |
-|        | Show maximum in tabular view                            |
-|        | Show span in tabular view. Span = maximum - minimum.    |
-|        | Show number of samples in tabular view                  |
-|        | Show sum of the samples in tabular view                 |
-|        | Show sum of the squares of the samples in tabular view  |
+| TOOL | FUNCTION |
+| - | - |
+|  | Show the entire available input range |
+|  | Expand the graph data to fill the window |
+|  | Move the view left or right |
+|  | Move the view up or down |
+|  | Expand or contract the x-axis |
+|  | Expand or contract the y-axis |
+|  | Load data from a file |
+|  | Save data to a file |
+|  | Option to write a header line when saving data |
+|  | Option to write line numbers when saving data |
+|  | View code vs. time plot |
+|  | View histogram plot (cumulative frequency of each code) |
+|  | View table |
+|  | Show minimum in tabular view |
+|  | Show maximum in tabular view |
+|  | Show span in tabular view. Span = maximum - minimum. |
+|  | Show number of samples in tabular view |
+|  | Show sum of the samples in tabular view |
+|  | Show sum of the squares of the samples in tabular view |
 
 <!-- image -->
 
-| TOOL   | FUNCTION                                                                                                        |
-|--------|-----------------------------------------------------------------------------------------------------------------|
-|        | Show arithmetic mean in tabular view: Mean n = ∑ × ( )                                                          |
-|        | Show standard deviation in tabular view: S dard deviation n n n n n tan = × ( ) × ∑       ∑ ( ) 2 2 1 - - |
-|        | Show root of the mean of the squares (RMS) in tabular view: RMS n = ∑ ×     2                               |
-|        | Channel 0 enable (MAX1254 internal temperature)                                                                 |
-|        | Channel 1 enable (MAX1254 supply voltage VDD)                                                                   |
-|        | Channel 2 enable (MAX1254 input AINO)                                                                           |
-|        | Channel 3 enable (MAX1254 input AIN1)                                                                           |
-|        | Channel 4 enable (MAX1254 input AIN2)                                                                           |
-|        | Channel 5 enable (MAX1254 input AIN3)                                                                           |
-|        | Channel 6 enable (MAX1254 input AIN4)                                                                           |
-|        | Channel 7 enable (MAX1254 input AIN5)                                                                           |
-|        | Channel 8 enable (MAX1254 input AIN6)                                                                           |
-|        | Channel 9 enable (MAX1254 input AIN7)                                                                           |
+| TOOL | FUNCTION |
+| - | - |
+|  | Show arithmetic mean in tabular view: Mean n = ∑ × ( ) |
+|  | Show standard deviation in tabular view: S dard deviation n n n n n tan = × ( ) × ∑       ∑ ( ) 2 2 1 - - |
+|  | Show root of the mean of the squares (RMS) in tabular view: RMS n = ∑ ×     2 |
+|  | Channel 0 enable (MAX1254 internal temperature) |
+|  | Channel 1 enable (MAX1254 supply voltage VDD) |
+|  | Channel 2 enable (MAX1254 input AINO) |
+|  | Channel 3 enable (MAX1254 input AIN1) |
+|  | Channel 4 enable (MAX1254 input AIN2) |
+|  | Channel 5 enable (MAX1254 input AIN3) |
+|  | Channel 6 enable (MAX1254 input AIN4) |
+|  | Channel 7 enable (MAX1254 input AIN5) |
+|  | Channel 8 enable (MAX1254 input AIN6) |
+|  | Channel 9 enable (MAX1254 input AIN7) |
 
 <!-- image -->
 

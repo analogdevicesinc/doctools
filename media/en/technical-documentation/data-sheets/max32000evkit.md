@@ -191,34 +191,34 @@ Tables 1, 2, and 3 provide a list for jumper settings.
 
 ## Table 1. Power Supplies Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                 |
-|----------|------------------|-------------------------------------------------------------|
-| J2       | 1-2*             | Connects VEE to the negative power-supply input banana jack |
-| J2       | Open**           | Disconnects VEE from the negative input power supply        |
-| J3       | 1-2*             | Connects VCC to the positive power-supply input banana jack |
-| J3       | Open**           | Disconnects VCC from the positive input power supply        |
-| J4       | 2-3*             | Connects VHHP to the on-board regulator                     |
-| J4       | 1-2              | Connects VHHP to the input banana jack                      |
-| J5       | 1-2*             | Connects VDD to the digital power-supply input banana jack  |
-| J5       | Open**           | Disconnects VDD from the input power supply                 |
-| EN_U6    | 1-2*             | Enables VHHP boost regulator                                |
-| EN_U6    | 2-3              | Disables VHHP boost regulator                               |
-| EN       | 1-2*             | Enables VCTV voltage regulator                              |
-| EN       | 2-3              | Disables VCTV voltage regulator                             |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J2 | 1-2* | Connects VEE to the negative power-supply input banana jack |
+| J2 | Open** | Disconnects VEE from the negative input power supply |
+| J3 | 1-2* | Connects VCC to the positive power-supply input banana jack |
+| J3 | Open** | Disconnects VCC from the positive input power supply |
+| J4 | 2-3* | Connects VHHP to the on-board regulator |
+| J4 | 1-2 | Connects VHHP to the input banana jack |
+| J5 | 1-2* | Connects VDD to the digital power-supply input banana jack |
+| J5 | Open** | Disconnects VDD from the input power supply |
+| EN_U6 | 1-2* | Enables VHHP boost regulator |
+| EN_U6 | 2-3 | Disables VHHP boost regulator |
+| EN | 1-2* | Enables VCTV voltage regulator |
+| EN | 2-3 | Disables VCTV voltage regulator |
 
 ## Table 2. VCTV Regulator Jumper Settings
 
-|   VCTV (V) | SELA STATE   | SELB STATE   |
-|------------|--------------|--------------|
-|        1.2 | Unconnected* | 1-2*         |
-|        1.5 | 1-2          | Unconnected  |
-|        1.8 | Unconnected  | 2-3          |
-|        2.5 | Unconnected  | Unconnected  |
-|        3.0 | 2-3          | 2-3          |
-|        3.1 | 2-3          | 1-2          |
-|        3.3 | 2-3          | Unconnected  |
-|        4.0 | 1-2          | 2-3          |
-|        5.0 | 1-2          | 1-2          |
+| VCTV (V) | SELA STATE | SELB STATE |
+| - | - | - |
+| 1.2 | Unconnected* | 1-2* |
+| 1.5 | 1-2 | Unconnected |
+| 1.8 | Unconnected | 2-3 |
+| 2.5 | Unconnected | Unconnected |
+| 3.0 | 2-3 | 2-3 |
+| 3.1 | 2-3 | 1-2 |
+| 3.3 | 2-3 | Unconnected |
+| 4.0 | 1-2 | 2-3 |
+| 5.0 | 1-2 | 1-2 |
 
 Evaluates: MAX32000
 
@@ -226,50 +226,50 @@ Evaluates: MAX32000
 
 ## Table 3. Digital Interface Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                         |
-|----------|------------------|-----------------------------------------------------|
-| RTV0     | 1-2*             | Connects channel 0 receive termination input to GND |
-| RTV0     | Open             | Disconnects channel 0 receive termination           |
-| RTV1     | 1-2*             | Connects channel 1 receive termination input to GND |
-| RTV1     | Open             | Disconnects channel 1 receive termination           |
-| RTV2     | 1-2*             | Connects channel 2 receive termination input to GND |
-| RTV2     | Open             | Disconnects channel 2 receive termination           |
-| RTV3     | 1-2*             | Connects channel 3 receive termination input to GND |
-| RTV3     | Open             | Disconnects channel 3 receive termination           |
-| DATV0    | 1-2*             | Connects channel 0 data termination input to GND    |
-| DATV0    | Open             | Disconnects channel 0 data termination              |
-| DATV1    | 1-2*             | Connects channel 1 data termination input to GND    |
-| DATV1    | Open             | Disconnects channel 1 data termination              |
-| DATV2    | 1-2*             | Connects channel 2 data termination input to GND    |
-| DATV2    | Open             | Disconnects channel 2 data termination              |
-| DATV3    | 1-2*             | Connects channel 3 data termination input to GND    |
-| DATV3    | Open             | Disconnects channel 3 data termination              |
-| OVALARM  | 1-2              | Connect to external pullup resistor                 |
-| OVALARM  | 2-3*             | Connect to picoboard using internal pullup resistor |
-| TALARM   | 1-2              | Connect to external pullup resistor                 |
-| TALARM   | 2-3*             | Connect to picoboard using internal pullup resistor |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| RTV0 | 1-2* | Connects channel 0 receive termination input to GND |
+| RTV0 | Open | Disconnects channel 0 receive termination |
+| RTV1 | 1-2* | Connects channel 1 receive termination input to GND |
+| RTV1 | Open | Disconnects channel 1 receive termination |
+| RTV2 | 1-2* | Connects channel 2 receive termination input to GND |
+| RTV2 | Open | Disconnects channel 2 receive termination |
+| RTV3 | 1-2* | Connects channel 3 receive termination input to GND |
+| RTV3 | Open | Disconnects channel 3 receive termination |
+| DATV0 | 1-2* | Connects channel 0 data termination input to GND |
+| DATV0 | Open | Disconnects channel 0 data termination |
+| DATV1 | 1-2* | Connects channel 1 data termination input to GND |
+| DATV1 | Open | Disconnects channel 1 data termination |
+| DATV2 | 1-2* | Connects channel 2 data termination input to GND |
+| DATV2 | Open | Disconnects channel 2 data termination |
+| DATV3 | 1-2* | Connects channel 3 data termination input to GND |
+| DATV3 | Open | Disconnects channel 3 data termination |
+| OVALARM | 1-2 | Connect to external pullup resistor |
+| OVALARM | 2-3* | Connect to picoboard using internal pullup resistor |
+| TALARM | 1-2 | Connect to external pullup resistor |
+| TALARM | 2-3* | Connect to picoboard using internal pullup resistor |
 
 ## Table 4. Test Points and Their Functions
 
-| TEST POINT   | DESCRIPTION                              |
-|--------------|------------------------------------------|
-| RSTB         | Active-Low Serial-Port Reset Input       |
-| LOADB        | Active-Low Serial-Port Load Input        |
-| CSB          | Active-Low Serial-Port Chip-Select Input |
-| SCLK         | Serial-Port Clock Input                  |
-| DIN          | Serial-Port Data Input                   |
-| DOUT         | Daisy Chain Output                       |
-| ENVHHB       | Active-Low High Voltage Enable Input     |
-| OVALARM      | Overvoltage Alarm Output                 |
-| TALARM       | Temperature Alarm Output                 |
-| TEMP         | Temperature Sensor Output                |
+| TEST POINT | DESCRIPTION |
+| - | - |
+| RSTB | Active-Low Serial-Port Reset Input |
+| LOADB | Active-Low Serial-Port Load Input |
+| CSB | Active-Low Serial-Port Chip-Select Input |
+| SCLK | Serial-Port Clock Input |
+| DIN | Serial-Port Data Input |
+| DOUT | Daisy Chain Output |
+| ENVHHB | Active-Low High Voltage Enable Input |
+| OVALARM | Overvoltage Alarm Output |
+| TALARM | Temperature Alarm Output |
+| TEMP | Temperature Sensor Output |
 
 Evaluates: MAX32000
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX32000EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -280,14 +280,14 @@ Evaluates: MAX32000
 
 ## MAX32000 EV Kit Bill of Materials
 
-| DESCRIPTION                            | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R   | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R      | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=X7R   | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S   | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO   | CAPACITOR; SMT (1210); CERAMIC CHIP; 22UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R   | CAPACITOR; SMT; 0402; CERAMIC; 4700pF; 50V; 5%; X7R; - 55degC to + 125degC; 0 +/-15% degC MAX.   | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85 DEGC   | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;   | CONNECTOR; MALE; THROUGH HOLE; PIN STRIP HEADER; STRAIGHT; 2PINS   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC   |
-|----------------------------------------|-----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------|--------------------------------------------------------------------|-------------------------------------------------------------|------------------------------------------------------------------------------------|
-| VALUE                                  | 0.01UF                                                                                        | 10UF                                                                                          | 0.047UF                                                                                                   | 2.2UF                                                                                        | 0.1UF                                                                                              | 22UF                                                                                        | 4700PF                                                                                           | 1UF                                                                                                 | 142-0701-851                                                                  | 929400-01-02- RK                                                   | PEC03SAAN                                                   | PBC03SAAN                                                                          |
-| MANUFACTURER                           | KEMET;MURATA; TDK;SAMSUNG ELECTRONIC;TAIYO YUDEN                                              | TDK;SAMSUNG ELECTRONICS; MURATA;;MURATA                                                       | KEMET;MURATA; MURATA;TDK                                                                                  | MURATA                                                                                       | MURATA;MURATA; TDK                                                                                 | MURATA;SAMSUNG ELECTRO- MECHANICS;TA                                                        | KEMET                                                                                            | TAIYO YUDEN;TDK; SAMSUNG;MURATA                                                                     | JOHNSON COMPONENTS                                                            | 3M                                                                 | SULLINS                                                     | SULLINS                                                                            |
-| QTY MFG PART # ; DNP--> DO NOT PROCURE | 13 C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN;UMK105B7103KV       | 4 C1608X5R1E106M080AC;CL10A106MA8NRNC;GRM188 R61E106MA73;ZRB18AR61E106ME01;GRT188R61E106 ME13 | 1 C0603C473K5RAC;GRM188R71H473KA61;GCM188R71 H473KA55;CGA3E2X7R1H473K080AA                                | 1 GRM188C71E225KE11                                                                          | 7 GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA                                          | 2 GRM32ER71E226KE15; CL32B226KAJNFN; CL32B226KAJNNW; TMK325B7226KM                          | 1 C0402C472J5RAC                                                                                 | 3 UMK107BJ105KA;C1608X5R1H105K080AB;CL10A105K B8NNN;GRM188R61H105KAAL                               | 22 142-0701-851                                                               | 8 929400-01-02-RK                                                  | PEC03SAAN                                                   | 4 PBC03SAAN                                                                        |
-| REF_DES                                |                                                                                               | C22, C28                                                                                      |                                                                                                           |                                                                                              | C27,                                                                                               |                                                                                             |                                                                                                  |                                                                                                     | DATA0-DATA3, NCMP,                                                            | DATV0- RTV0-RTV3                                                   | SELB                                                        | TALARM                                                                             |
-| DO NOT INSTALL(PACKOUT)                | C1-C13                                                                                        | C16,                                                                                          | C15                                                                                                       | C17                                                                                          | C23-C25, C31                                                                                       | C21                                                                                         | C20                                                                                              | C30, C32                                                                                            | CMP, DUT0-DUT3, NDATA0-NDATA3, NRCV0-NRCV3, RCV0-RCV3                         | DATAV3, DATV2,                                                     | 3 EN, SELA,                                                 | EN_U6, J4, OVALARM,                                                                |
-| ITEM NOTE: DNI-->                      | 1                                                                                             | 2 C14,                                                                                        | 3                                                                                                         | 4                                                                                            | 5 C18, C29,                                                                                        | 6 C19,                                                                                      | 7                                                                                                | 8 C26,                                                                                              | 9                                                                             | 10                                                                 | 11                                                          | 12                                                                                 |
+| DESCRIPTION | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=X7R | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO | CAPACITOR; SMT (1210); CERAMIC CHIP; 22UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | CAPACITOR; SMT; 0402; CERAMIC; 4700pF; 50V; 5%; X7R; - 55degC to + 125degC; 0 +/-15% degC MAX. | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85 DEGC | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; | CONNECTOR; MALE; THROUGH HOLE; PIN STRIP HEADER; STRAIGHT; 2PINS | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+| VALUE | 0.01UF | 10UF | 0.047UF | 2.2UF | 0.1UF | 22UF | 4700PF | 1UF | 142-0701-851 | 929400-01-02- RK | PEC03SAAN | PBC03SAAN |
+| MANUFACTURER | KEMET;MURATA; TDK;SAMSUNG ELECTRONIC;TAIYO YUDEN | TDK;SAMSUNG ELECTRONICS; MURATA;;MURATA | KEMET;MURATA; MURATA;TDK | MURATA | MURATA;MURATA; TDK | MURATA;SAMSUNG ELECTRO- MECHANICS;TA | KEMET | TAIYO YUDEN;TDK; SAMSUNG;MURATA | JOHNSON COMPONENTS | 3M | SULLINS | SULLINS |
+| QTY MFG PART # ; DNP--> DO NOT PROCURE | 13 C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN;UMK105B7103KV | 4 C1608X5R1E106M080AC;CL10A106MA8NRNC;GRM188 R61E106MA73;ZRB18AR61E106ME01;GRT188R61E106 ME13 | 1 C0603C473K5RAC;GRM188R71H473KA61;GCM188R71 H473KA55;CGA3E2X7R1H473K080AA | 1 GRM188C71E225KE11 | 7 GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA | 2 GRM32ER71E226KE15; CL32B226KAJNFN; CL32B226KAJNNW; TMK325B7226KM | 1 C0402C472J5RAC | 3 UMK107BJ105KA;C1608X5R1H105K080AB;CL10A105K B8NNN;GRM188R61H105KAAL | 22 142-0701-851 | 8 929400-01-02-RK | PEC03SAAN | 4 PBC03SAAN |
+| REF_DES |  | C22, C28 |  |  | C27, |  |  |  | DATA0-DATA3, NCMP, | DATV0- RTV0-RTV3 | SELB | TALARM |
+| DO NOT INSTALL(PACKOUT) | C1-C13 | C16, | C15 | C17 | C23-C25, C31 | C21 | C20 | C30, C32 | CMP, DUT0-DUT3, NDATA0-NDATA3, NRCV0-NRCV3, RCV0-RCV3 | DATAV3, DATV2, | 3 EN, SELA, | EN_U6, J4, OVALARM, |
+| ITEM NOTE: DNI--> | 1 | 2 C14, | 3 | 4 | 5 C18, C29, | 6 C19, | 7 | 8 C26, | 9 | 10 | 11 | 12 |
 
 Evaluates: MAX32000
 
@@ -295,13 +295,13 @@ Evaluates: MAX32000
 
 ## MAX32000 EV Kit Bill of Materials (continued)
 
-| DESCRIPTION   | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN   | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 20PINS   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS   | 3.3A TOL=+/-20%; 3.3UH; CORE; FERRITE SMT; INDUCTOR;   | 0.95A 20%; 10UH; SHIELDED; (1008); SMT INDUCTOR;   | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON   | FILM THICK 0.10W; 100PPM; 1%; 1K; 0603; RESISTOR;   | FILM THICK 0.10W; 100PPM; 1%; OHM; 1K 0603; RESISTOR;   | FILM THICK 0.10W; 100PPM; 1%; OHM; 130K 0603; RESISTOR;   | FILM THICK 0.0125W; 100PPM; 1%; OHM; 10K 0603; RESISTOR;   | FILM THICK 0.10W; JUMPER; 0%; OHM; 0 0603; RESISTOR;   | EVKIT PART - IC; MAX32000; PACKAGE OUTLINE DRAWING: 21- 0162; PACKAGE CODE: C64E+9R; PACKAGE LAND PATTERN: 90- 0164   | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD;   | IC; REG; 1.7V-5.5VIN; 1A LOW NOISE LDO LINEAR REGULATORS; TDFN10-EP   |
-|---------------|--------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------|-------------------------------------------------------------|--------------------------------------------------------|----------------------------------------------------|-----------------------------------------------------------------------------|-----------------------------------------------------|---------------------------------------------------------|-----------------------------------------------------------|------------------------------------------------------------|--------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| VALUE         |                                                                                      | N/A                                                                                                                       | PEC10DAAN                                                    | PEC02SAAN                                                   | 3.3UH                                                  | 10UH                                               | 9032                                                                        | 1K                                                  | 1K                                                      | 130K                                                      | 10K                                                        | 0                                                      | MAX32000                                                                                                              | MAX32625PIC O                                                                                                      | MAX38903AAT B+                                                        |
-| MANUFACTURER  | ELECTRONICS POMONA                                                                   | KEYSTONE                                                                                                                  | CORP ELECTRONICS SULLINS                                     | SULLINS                                                     | COILCRAFT                                              | MURATA                                             | KEYSTONE 9032                                                               | DALE;PANASONIC VISHAY                               | BOURNS                                                  | PANASONIC                                                 | SFERNICE VISHAY                                            | VISHAY DALE;ROHM; PANASONIC                            | MAXIM                                                                                                                 | MAXIM                                                                                                              | MAXIM                                                                 |
-| # PART MFG    | 3267                                                                                 | 5012                                                                                                                      | PEC10DAAN 1                                                  | PEC02SAAN SD43-332ML 1                                      |                                                        | DFE252012F-100M 3                                  |                                                                             | CRCW06031K00FK;ERJ-3EKF1001 CR0603-FX-1001ELF 1     |                                                         | ERJ-3EKF1303 1                                            | CHPHT0603K1002FGT 1                                        | CRCW06030000ZS;MCR03EZPJ000;ERJ-3GEY0R00 1             | MAX32000                                                                                                              | MAX32625PICO                                                                                                       | MAX38903AATB+ 1                                                       |
-| QTY           | 6                                                                                    | 3                                                                                                                         |                                                              | 3                                                           |                                                        |                                                    | 4                                                                           | 3                                                   |                                                         |                                                           | R7                                                         |                                                        | 1                                                                                                                     | 1                                                                                                                  |                                                                       |
-| ITEM REF_DES  | 13 GND, GND1, VCC, VDD, VEE, VHHP                                                    | 14 GND2, TEMP, VHHP_BOOST                                                                                                 | 15 J1                                                        | 16 J2, J3, J5                                               | 17 L1                                                  | 18 L2, L4, L5                                      | 19 MH1-MH4                                                                  | 20 R1, R2, R8                                       | 21 R5                                                   | 22 R6                                                     | 23                                                         | 24 R9                                                  | 25 U1                                                                                                                 | 26 U2                                                                                                              | 27 U3                                                                 |
+| DESCRIPTION | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 20PINS | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS | 3.3A TOL=+/-20%; 3.3UH; CORE; FERRITE SMT; INDUCTOR; | 0.95A 20%; 10UH; SHIELDED; (1008); SMT INDUCTOR; | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON | FILM THICK 0.10W; 100PPM; 1%; 1K; 0603; RESISTOR; | FILM THICK 0.10W; 100PPM; 1%; OHM; 1K 0603; RESISTOR; | FILM THICK 0.10W; 100PPM; 1%; OHM; 130K 0603; RESISTOR; | FILM THICK 0.0125W; 100PPM; 1%; OHM; 10K 0603; RESISTOR; | FILM THICK 0.10W; JUMPER; 0%; OHM; 0 0603; RESISTOR; | EVKIT PART - IC; MAX32000; PACKAGE OUTLINE DRAWING: 21- 0162; PACKAGE CODE: C64E+9R; PACKAGE LAND PATTERN: 90- 0164 | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD; | IC; REG; 1.7V-5.5VIN; 1A LOW NOISE LDO LINEAR REGULATORS; TDFN10-EP |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| VALUE |  | N/A | PEC10DAAN | PEC02SAAN | 3.3UH | 10UH | 9032 | 1K | 1K | 130K | 10K | 0 | MAX32000 | MAX32625PIC O | MAX38903AAT B+ |
+| MANUFACTURER | ELECTRONICS POMONA | KEYSTONE | CORP ELECTRONICS SULLINS | SULLINS | COILCRAFT | MURATA | KEYSTONE 9032 | DALE;PANASONIC VISHAY | BOURNS | PANASONIC | SFERNICE VISHAY | VISHAY DALE;ROHM; PANASONIC | MAXIM | MAXIM | MAXIM |
+| # PART MFG | 3267 | 5012 | PEC10DAAN 1 | PEC02SAAN SD43-332ML 1 |  | DFE252012F-100M 3 |  | CRCW06031K00FK;ERJ-3EKF1001 CR0603-FX-1001ELF 1 |  | ERJ-3EKF1303 1 | CHPHT0603K1002FGT 1 | CRCW06030000ZS;MCR03EZPJ000;ERJ-3GEY0R00 1 | MAX32000 | MAX32625PICO | MAX38903AATB+ 1 |
+| QTY | 6 | 3 |  | 3 |  |  | 4 | 3 |  |  | R7 |  | 1 | 1 |  |
+| ITEM REF_DES | 13 GND, GND1, VCC, VDD, VEE, VHHP | 14 GND2, TEMP, VHHP_BOOST | 15 J1 | 16 J2, J3, J5 | 17 L1 | 18 L2, L4, L5 | 19 MH1-MH4 | 20 R1, R2, R8 | 21 R5 | 22 R6 | 23 | 24 R9 | 25 U1 | 26 U2 | 27 U3 |
 
 │
 
@@ -309,12 +309,12 @@ Evaluates: MAX32000
 
 <!-- image -->
 
-| DESCRIPTION    | EVKIT PART - IC; CONV; 2.7V TO 18V; BOOST CONVERTER WITH 0.1MICROAMPERE TRUE SHUTDOWN; SHORT CIRCUIT PROTECTION AND SELECTABLE INPUT CURRENT LIMIT; PKG. OUTLINE: 21-0137; PKG. CODE: T1433-2C; LAND PATTERN: 90- 0063; TDFN14-EP   | IC; VREF; ULTRA HIGH PRECISION; ULTRA LOW NOISE VOLTAGE REFERENCE; SOIC8 150MIL; VOUT=2.5V, 3PPM/DEGC MAX TEMPCO; NSOIC8   | MACHINE FABRICATED; Q-PUSHPIN; 28.5MMX28.5MMX10MM; BGA SPRING TYPE; BLACK ANNODIZED ALUMINUM   | PCB:MAX32000 USB MINI   | CONNECTOR; MALE; USB-A_MINI-B; USB 4P(A)/M - 5P(B)/M; STRAIGHT; 36IN   | PACKAGE OUTLINE 0603 RESISTOR   |
-|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|-------------------------|------------------------------------------------------------------------|---------------------------------|
-| VALUE          | MAX17250ATD +                                                                                                                                                                                                                       | MAX6126AASA 25+                                                                                                            | 10-6327-01G PCB                                                                                | 3025010-03              | OPEN                                                                   |                                 |
-| MANUFACTURER   | MAXIM                                                                                                                                                                                                                               | MAXIM                                                                                                                      | AAVID MAXIM                                                                                    | QUALTEK ELECTRONICS     | N/A                                                                    |                                 |
-| QTY MFG PART # | 1 MAX17250ATD+                                                                                                                                                                                                                      | 1 MAX6126AASA25+                                                                                                           | 1 10-6327-01G 1 MAX32000                                                                       | 1 3025010-03            | N/A                                                                    | 0 105                           |
-| REF_DES        | U4                                                                                                                                                                                                                                  | U5                                                                                                                         | Z1                                                                                             | DNI PCB                 | MISC1 DNP                                                              | R3, R4                          |
+| DESCRIPTION | EVKIT PART - IC; CONV; 2.7V TO 18V; BOOST CONVERTER WITH 0.1MICROAMPERE TRUE SHUTDOWN; SHORT CIRCUIT PROTECTION AND SELECTABLE INPUT CURRENT LIMIT; PKG. OUTLINE: 21-0137; PKG. CODE: T1433-2C; LAND PATTERN: 90- 0063; TDFN14-EP | IC; VREF; ULTRA HIGH PRECISION; ULTRA LOW NOISE VOLTAGE REFERENCE; SOIC8 150MIL; VOUT=2.5V, 3PPM/DEGC MAX TEMPCO; NSOIC8 | MACHINE FABRICATED; Q-PUSHPIN; 28.5MMX28.5MMX10MM; BGA SPRING TYPE; BLACK ANNODIZED ALUMINUM | PCB:MAX32000 USB MINI | CONNECTOR; MALE; USB-A_MINI-B; USB 4P(A)/M - 5P(B)/M; STRAIGHT; 36IN | PACKAGE OUTLINE 0603 RESISTOR |
+| - | - | - | - | - | - | - |
+| VALUE | MAX17250ATD + | MAX6126AASA 25+ | 10-6327-01G PCB | 3025010-03 | OPEN |  |
+| MANUFACTURER | MAXIM | MAXIM | AAVID MAXIM | QUALTEK ELECTRONICS | N/A |  |
+| QTY MFG PART # | 1 MAX17250ATD+ | 1 MAX6126AASA25+ | 1 10-6327-01G 1 MAX32000 | 1 3025010-03 | N/A | 0 105 |
+| REF_DES | U4 | U5 | Z1 | DNI PCB | MISC1 DNP | R3, R4 |
 
 ## MAX32000 EV Kit Schematic
 
@@ -400,9 +400,9 @@ MAX32000 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

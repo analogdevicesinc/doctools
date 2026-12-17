@@ -69,17 +69,17 @@ The  IC  has  the  ability  to  operate  in  either  forcedPWM mode or in SKIP m
 
 ## Table 1. Enable Control (JU1)
 
-| SHUNT POSITION   | EN PIN          | VOUT     |
-|------------------|-----------------|----------|
-| 2-3*             | EN tied to VSUP | Enabled  |
-| 2-1              | EN tied to GND  | Disabled |
+| SHUNT POSITION | EN PIN | VOUT |
+| - | - | - |
+| 2-3* | EN tied to VSUP | Enabled |
+| 2-1 | EN tied to GND | Disabled |
 
 *Default configuration.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20006EVKIT# | EV Kit |
 | MAX20008EVKIT# | EV Kit |
 
@@ -101,10 +101,10 @@ Populating R9 with a 0Ω jumper connects FB to BIAS for a fixed +5V (EV kit defa
 
 ## Table 2. Operating Mode Control (JU2)
 
-| SHUNT POSITION   | SYNC PIN                   | MODE                  |
-|------------------|----------------------------|-----------------------|
-| 2-1*             | SYNC tied to BIAS          | Forced PWM            |
-| 2-3              | SYNC pulled to GND with R2 | SKIP or external SYNC |
+| SHUNT POSITION | SYNC PIN | MODE |
+| - | - | - |
+| 2-1* | SYNC tied to BIAS | Forced PWM |
+| 2-3 | SYNC pulled to GND with R2 | SKIP or external SYNC |
 
 *Default configuration.
 
@@ -124,53 +124,53 @@ Date:  02/20/2017
 
 ## Parts Common to All Variants
 
-| REFERENCE                    |   QTY | DESCRIPTION                                      | MANUFACTURER    | PART#                |
-|------------------------------|-------|--------------------------------------------------|-----------------|----------------------|
-| C1                           |     1 | CAP CER 0.1UF 50V X7R 0402                       | TDK             | CGA2B3X7R1H104K050BB |
-| C2                           |     1 | CAP CER 10UF 35V X7R 1206                        | TDK             | C3216X7R1V106K160AC  |
-| C3                           |     1 | CAP ALUM 100UF 20% 35V SMD                       | PANASONIC       | EEEFP1V101AP         |
-| C4,C5,C7                     |     3 | CAP CER 0.1UF 100V X7R 0603                      | MURATA          | GRJ188R72A104KE11D   |
-| C8                           |     1 | CAP CER 2.2UF 10V X7R 0603                       | TDK             | C1608X7R1A225K080AC  |
-| C9                           |     1 | CAP CER 1000PF 100V X7R 0603                     | TDK             | C1608C0G2A102J080AA  |
-| C10,C11                      |     2 | CAP CER 47UF 10V X7R 1210                        | MURATA          | GRM32ER71A476ME15L   |
-| C13                          |     0 | Not Installed                                    |                 |                      |
-| C14                          |     0 | Not Installed                                    |                 |                      |
-| FB1                          |     1 | FERRITE CHIP 60 OHM6A1806                        | MURATA          | BLM41PG600SH1L       |
-| J1,J2                        |     2 | 3 PIN HEADER 0.100" 40POS CUT TO FIT             | TE CONNECTIVITY | 4-103327-0           |
-| R1                           |     0 | Not Installed                                    |                 |                      |
-| R2,R6                        |     2 | RES SMD 100K OHM1%1/10W 0603                     | PANASONIC       | ERJ-3EKF1003V        |
-| R5,R9                        |     2 | RES SMD 0 OHMJUMPER 1/10W 0603                   | PANASONIC       | ERJ-3GEY0R00V        |
-| R7                           |     0 | Not Installed                                    |                 |                      |
-| R8                           |     0 | Not Installed                                    |                 |                      |
-| GND,VIN,SYNC,RESET,VOU T,GND |     6 | WIRE LOOP 18AWG SOLID BARE WIRE TINNED           |                 |                      |
-| GND,VIN,VOUT,GND             |     4 | BANANA JACK UNINSULATED THREADED EXTERNAL NUT    | POMONA          | 3267                 |
-|                              |     1 | PCB, MAX20004/6/8 EV Kit                         |                 |                      |
-|                              |     2 | 2 POSITION SHUNT CONNECTOR BLACK OPEN TOP 0.100" | KYCON           | SX1100-B             |
-|                              |     1 | LABEL                                            |                 | 85-84003-006         |
-|                              |     1 | WEB instructions for Maxim Data Sheet            |                 | EVINSERT             |
-|                              |     1 | BAG, STATIC SHIELD ZIP 5'x6', W/ ESD LOGO        |                 | 87-02162-000         |
-|                              |     1 | FOAM, ANTI-STATIC PE 12'x12'X5MM                 |                 | 85-MAXKIT-PNK        |
-|                              |     1 | BOX, BROWN 9 3/16' x 7' x 7/8'                   |                 |                      |
+| REFERENCE | QTY | DESCRIPTION | MANUFACTURER | PART# |
+| - | - | - | - | - |
+| C1 | 1 | CAP CER 0.1UF 50V X7R 0402 | TDK | CGA2B3X7R1H104K050BB |
+| C2 | 1 | CAP CER 10UF 35V X7R 1206 | TDK | C3216X7R1V106K160AC |
+| C3 | 1 | CAP ALUM 100UF 20% 35V SMD | PANASONIC | EEEFP1V101AP |
+| C4,C5,C7 | 3 | CAP CER 0.1UF 100V X7R 0603 | MURATA | GRJ188R72A104KE11D |
+| C8 | 1 | CAP CER 2.2UF 10V X7R 0603 | TDK | C1608X7R1A225K080AC |
+| C9 | 1 | CAP CER 1000PF 100V X7R 0603 | TDK | C1608C0G2A102J080AA |
+| C10,C11 | 2 | CAP CER 47UF 10V X7R 1210 | MURATA | GRM32ER71A476ME15L |
+| C13 | 0 | Not Installed |  |  |
+| C14 | 0 | Not Installed |  |  |
+| FB1 | 1 | FERRITE CHIP 60 OHM6A1806 | MURATA | BLM41PG600SH1L |
+| J1,J2 | 2 | 3 PIN HEADER 0.100" 40POS CUT TO FIT | TE CONNECTIVITY | 4-103327-0 |
+| R1 | 0 | Not Installed |  |  |
+| R2,R6 | 2 | RES SMD 100K OHM1%1/10W 0603 | PANASONIC | ERJ-3EKF1003V |
+| R5,R9 | 2 | RES SMD 0 OHMJUMPER 1/10W 0603 | PANASONIC | ERJ-3GEY0R00V |
+| R7 | 0 | Not Installed |  |  |
+| R8 | 0 | Not Installed |  |  |
+| GND,VIN,SYNC,RESET,VOU T,GND | 6 | WIRE LOOP 18AWG SOLID BARE WIRE TINNED |  |  |
+| GND,VIN,VOUT,GND | 4 | BANANA JACK UNINSULATED THREADED EXTERNAL NUT | POMONA | 3267 |
+|  | 1 | PCB, MAX20004/6/8 EV Kit |  |  |
+|  | 2 | 2 POSITION SHUNT CONNECTOR BLACK OPEN TOP 0.100" | KYCON | SX1100-B |
+|  | 1 | LABEL |  | 85-84003-006 |
+|  | 1 | WEB instructions for Maxim Data Sheet |  | EVINSERT |
+|  | 1 | BAG, STATIC SHIELD ZIP 5'x6', W/ ESD LOGO |  | 87-02162-000 |
+|  | 1 | FOAM, ANTI-STATIC PE 12'x12'X5MM |  | 85-MAXKIT-PNK |
+|  | 1 | BOX, BROWN 9 3/16' x 7' x 7/8' |  |  |
 
 ## MAX20006EVKIT# Variant (5V 2.2MHz)
 
-| C6   |   1 | CAP CER 3.9PF 100V C0G 0603     | MURATA    | GRM1885C2A3R9CZ01D   |
-|------|-----|---------------------------------|-----------|----------------------|
-| C12  |   0 | Not Installed                   |           |                      |
-| L1   |   1 | INDUCTOR 1UH                    | COILCRAFT | XAL6030-102ME        |
-| R3   |   1 | RES SMD 12K OHM1%1/10W 0603     | PANASONIC | ERJ-3EKF1202V        |
-| R4   |   1 | RES SMD 39K OHM1%1/10W 0603     | PANASONIC | ERJ-3EKF3902V        |
-| U1   |   1 | IC STEP DOWNCONVERTER 17L-FCQFN | MAXIM     | MAX20006AFOA/VY+     |
+| C6 | 1 | CAP CER 3.9PF 100V C0G 0603 | MURATA | GRM1885C2A3R9CZ01D |
+| - | - | - | - | - |
+| C12 | 0 | Not Installed |  |  |
+| L1 | 1 | INDUCTOR 1UH | COILCRAFT | XAL6030-102ME |
+| R3 | 1 | RES SMD 12K OHM1%1/10W 0603 | PANASONIC | ERJ-3EKF1202V |
+| R4 | 1 | RES SMD 39K OHM1%1/10W 0603 | PANASONIC | ERJ-3EKF3902V |
+| U1 | 1 | IC STEP DOWNCONVERTER 17L-FCQFN | MAXIM | MAX20006AFOA/VY+ |
 
 ## MAX20008EVKIT# Variant (5V 400kHz)
 
-| C6   |   1 | CAP CER 27PF 100V C0G 0603      | MURATA    | GRM1885C2A270JA01D   |
-|------|-----|---------------------------------|-----------|----------------------|
-| C12  |   1 | CAP CER 47UF 10V X7R 1210       | MURATA    | GRM32ER71A476ME15L   |
-| L1   |   1 | INDUCTOR 4.7UH                  | COILCRAFT | XAL6060-472ME        |
-| R3   |   1 | RES SMD 73.2K OHM1%1/10W 0603   | PANASONIC | ERJ-3EKF7322V        |
-| R4   |   1 | RES SMD 30K OHM1%1/10W 0604     | PANASONIC | ERJ-3EKF3002V        |
-| U1   |   1 | IC STEP DOWNCONVERTER 17L-FCQFN | MAXIM     | MAX20008AFOA/VY+     |
+| C6 | 1 | CAP CER 27PF 100V C0G 0603 | MURATA | GRM1885C2A270JA01D |
+| - | - | - | - | - |
+| C12 | 1 | CAP CER 47UF 10V X7R 1210 | MURATA | GRM32ER71A476ME15L |
+| L1 | 1 | INDUCTOR 4.7UH | COILCRAFT | XAL6060-472ME |
+| R3 | 1 | RES SMD 73.2K OHM1%1/10W 0603 | PANASONIC | ERJ-3EKF7322V |
+| R4 | 1 | RES SMD 30K OHM1%1/10W 0604 | PANASONIC | ERJ-3EKF3002V |
+| U1 | 1 | IC STEP DOWNCONVERTER 17L-FCQFN | MAXIM | MAX20008AFOA/VY+ |
 
 │
 
@@ -232,9 +232,9 @@ MAX20006/MAX20008 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

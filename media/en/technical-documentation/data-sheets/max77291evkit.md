@@ -17,11 +17,11 @@ The  MAX77291  evaluation  kit  (EV  kit)  evaluates  the MAX77291 IC packaged i
 
 ## MAX77291 EV kit Files
 
-| FILE                            | DESCRIPTION                |
-|---------------------------------|----------------------------|
-| MAX77291 WLP EVKIT A            | EV kit Bill of Materials   |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX77291 WLP EVKIT A | EV kit Bill of Materials |
 | MAX77291 WLP EVKIT A PCB LAYOUT | EV kit PCB Layout Diagrams |
-| MAX77291 WLP EVKIT A SCHEMATIC  | EV kit Schematic Diagram   |
+| MAX77291 WLP EVKIT A SCHEMATIC | EV kit Schematic Diagram |
 
 ## MAX77291 EV kit Photo
 
@@ -67,27 +67,27 @@ The MAX77291 EV kit provides a jumper JU1 to enable or disable the MAX77291. See
 
 ## Table 1. EN (JU1) Jumper Settings
 
-| SHUNT POSITION   | DESCRIPTION        |
-|------------------|--------------------|
-| 1-2*             | Enabled. EN = IN*  |
-| 2-3              | Disabled. EN = GND |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN* |
+| 2-3 | Disabled. EN = GND |
 
 *Default Position
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX77291EVKIT# | EV kit |
 
 ## MAX77291 EV Kit Bill of Materials
 
-|   ITEM | REF_DES   |   QTY | MFG PART #                                                                                                                        | MANUFACTURER                                                       | DESCRIPTION                                                                                                             |
-|--------|-----------|-------|-----------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C8    |     2 | CL21B106KPQNNN; LMK212AB7106KG; C0805X106K8RACAUTO; GRM21BR71A106KA73; C2012X7R1A106K125AC; GMC21X7R106K10NT                      | SAMSUNG; TAIYO YUDEN; KEMET; MURATA; TDK; CAL-CHIP ELECTRONIC INC. | CAP; SMT (0805); 10UF; 10%; 10V; X7R; CERAMIC                                                                           |
-|      2 | C2        |     1 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL; GRM31CR71H475KA12L; CC1206KKX7R9BB475; CC1206KKX7R9BB475 | MURATA; MURATA; MURATA; TAIYO YUDEN; MURATA; YAGEO                 | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC                                                                          |
-|      3 | C6        |     1 | UWJ0J151MCL                                                                                                                       | NICHICON                                                           | CAP; SMT; 150UF; 20%; 6.3V; ALUMINUM-ELECTROLYTIC                                                                       |
-|      4 | EN, TP3   |     2 | 5012                                                                                                                              | KEYSTONE                                                           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - | - | - |
+| 1 | C1, C8 | 2 | CL21B106KPQNNN; LMK212AB7106KG; C0805X106K8RACAUTO; GRM21BR71A106KA73; C2012X7R1A106K125AC; GMC21X7R106K10NT | SAMSUNG; TAIYO YUDEN; KEMET; MURATA; TDK; CAL-CHIP ELECTRONIC INC. | CAP; SMT (0805); 10UF; 10%; 10V; X7R; CERAMIC |
+| 2 | C2 | 1 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL; GRM31CR71H475KA12L; CC1206KKX7R9BB475; CC1206KKX7R9BB475 | MURATA; MURATA; MURATA; TAIYO YUDEN; MURATA; YAGEO | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC |
+| 3 | C6 | 1 | UWJ0J151MCL | NICHICON | CAP; SMT; 150UF; 20%; 6.3V; ALUMINUM-ELECTROLYTIC |
+| 4 | EN, TP3 | 2 | 5012 | KEYSTONE | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
 
 Evaluates: MAX77291
 
@@ -95,31 +95,31 @@ Evaluates: MAX77291
 
 ## Evaluates: MAX77291
 
-|   ITEM | REF_DES              |   QTY | MFG PART #                   | MANUFACTURER          | DESCRIPTION                                                                                                                                                              |
-|--------|----------------------|-------|------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      5 | GND1, TP2, TP4       |     3 | 5011                         | KEYSTONE              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                  |
-|      6 | IN, OUT, PGND, PGND2 |     4 | 108-0740-001                 | EMERSON NETWORK POWER | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                                                                 |
-|      7 | JU1                  |     1 | PEC03SAAN                    | SULLINS               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                |
-|      8 | L1                   |     1 | DFE201610E-100M              | MURATA                | INDUCTOR; SMT (0806); FERRITE; 10UH; 20%; 0.65A                                                                                                                          |
-|      9 | LX                   |     1 | 131-4353-00                  | TEKTRONICS            | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS                                                                                          |
-|     10 | R1                   |     1 | CRCW06033M48FK               | VISHAY                | RES; SMT (0603); 3.48M; 1%; +/-100PPM/DEGK; 0.1000W                                                                                                                      |
-|     11 | R2                   |     1 | CRCW06034023FK; ERJ-3EKF4023 | VISHAY; PANASONIC     | RES; SMT (0603); 402K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                       |
-|     12 | R5                   |     1 | ERJ-2GE0R00                  | PANASONIC             | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                                                                                              |
-|     13 | SU1                  |     1 | 2SN-BK-G                     | SAMTEC                | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.175IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                |
-|     14 | U1                   |     1 | MAX77291ANT+                 | ANALOG DEVICES        | EVKIT PART - IC; 1.8V TO 5.5V INPUT RANGE HIGH-VOLTAGE MICROPOWER BOOST CONVERTER WITH 50MA INPUT CURRENT LIMIT; PACKAGE OUTLINE: 21-100577; PACKAGE CODE: N60N1+1S WLP6 |
-|     15 | PCB                  |     1 | MAX77291WLP                  | ANALOG DEVICES        | PCB:MAX77291WLP                                                                                                                                                          |
-|     16 | C3, C4               |     0 | N/A                          | N/A                   | CAPACITOR; SMT (0603); OPEN; FORMFACTOR                                                                                                                                  |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - | - | - |
+| 5 | GND1, TP2, TP4 | 3 | 5011 | KEYSTONE | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 6 | IN, OUT, PGND, PGND2 | 4 | 108-0740-001 | EMERSON NETWORK POWER | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 7 | JU1 | 1 | PEC03SAAN | SULLINS | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 8 | L1 | 1 | DFE201610E-100M | MURATA | INDUCTOR; SMT (0806); FERRITE; 10UH; 20%; 0.65A |
+| 9 | LX | 1 | 131-4353-00 | TEKTRONICS | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS |
+| 10 | R1 | 1 | CRCW06033M48FK | VISHAY | RES; SMT (0603); 3.48M; 1%; +/-100PPM/DEGK; 0.1000W |
+| 11 | R2 | 1 | CRCW06034023FK; ERJ-3EKF4023 | VISHAY; PANASONIC | RES; SMT (0603); 402K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 12 | R5 | 1 | ERJ-2GE0R00 | PANASONIC | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| 13 | SU1 | 1 | 2SN-BK-G | SAMTEC | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.175IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 14 | U1 | 1 | MAX77291ANT+ | ANALOG DEVICES | EVKIT PART - IC; 1.8V TO 5.5V INPUT RANGE HIGH-VOLTAGE MICROPOWER BOOST CONVERTER WITH 50MA INPUT CURRENT LIMIT; PACKAGE OUTLINE: 21-100577; PACKAGE CODE: N60N1+1S WLP6 |
+| 15 | PCB | 1 | MAX77291WLP | ANALOG DEVICES | PCB:MAX77291WLP |
+| 16 | C3, C4 | 0 | N/A | N/A | CAPACITOR; SMT (0603); OPEN; FORMFACTOR |
 
 ## MAX77291 Evaluation Kit
 
 ## Evaluates: MAX77291
 
-|   ITEM | REF_DES   |   QTY | MFG PART #                                                                                                                        | MANUFACTURER                                   | DESCRIPTION                                    |
-|--------|-----------|-------|-----------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------|------------------------------------------------|
-|     17 | C5        |     0 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL; GRM31CR71H475KA12L; CC1206KKX7R9BB475; CC1206KKX7R9BB475 | MURATA;MURATA;MURATA; TAIYO YUDEN;MURATA;YAGEO | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC |
-|     18 | C7        |     0 | N/A                                                                                                                               | N/A                                            | CAPACITOR; 0402 PACKAGE; GENERIC               |
-|     19 | R3        |     0 | N/A                                                                                                                               | N/A                                            | RESISTOR; 0603; OPEN; FORMFACTOR               |
-|     20 | R4        |     0 | N/A                                                                                                                               | N/A                                            | PACKAGE OUTLINE 0603 RESISTOR                  |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - | - | - |
+| 17 | C5 | 0 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL; GRM31CR71H475KA12L; CC1206KKX7R9BB475; CC1206KKX7R9BB475 | MURATA;MURATA;MURATA; TAIYO YUDEN;MURATA;YAGEO | CAP; SMT (1206); 4.7UF; 10%; 50V; X7R; CERAMIC |
+| 18 | C7 | 0 | N/A | N/A | CAPACITOR; 0402 PACKAGE; GENERIC |
+| 19 | R3 | 0 | N/A | N/A | RESISTOR; 0603; OPEN; FORMFACTOR |
+| 20 | R4 | 0 | N/A | N/A | PACKAGE OUTLINE 0603 RESISTOR |
 
 ## MAX77291 EV Kit Schematic Diagram
 
@@ -153,9 +153,9 @@ MAX77291 EV Kit Component Placement Guide -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/24            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/24 | Initial release | - |
 
 <!-- image -->
 

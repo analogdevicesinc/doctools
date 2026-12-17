@@ -26,40 +26,40 @@ Warning: Voltages exceeding 42V may exist on the VOUT, APD, MOUT, and PGND PCB p
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15059EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1            |     1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A105K       |
-| C3            |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K     |
-| C4, C5        |     2 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0805) AVX 08051C104KAT        |
-| C6            |     1 | 0.01 F F Q 10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A103K   |
-| C7            |     0 | Not installed, ceramic capacitor (0402)                                   |
-| C9            |     1 | 10 F F Q 10%, 10V X5R ceramic capacitor (0805) Murata GRM219R61A106K      |
-| D1            |     1 | 100V, 150mA Schottky diode (SOD123) Diodes Inc. BAT46W-7-F (Top Mark: L6) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A105K |
+| C3 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C4, C5 | 2 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0805) AVX 08051C104KAT |
+| C6 | 1 | 0.01 F F Q 10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A103K |
+| C7 | 0 | Not installed, ceramic capacitor (0402) |
+| C9 | 1 | 10 F F Q 10%, 10V X5R ceramic capacitor (0805) Murata GRM219R61A106K |
+| D1 | 1 | 100V, 150mA Schottky diode (SOD123) Diodes Inc. BAT46W-7-F (Top Mark: L6) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| JU1, JU3      |     2 | 2-pin headers                                                             |
-| JU2           |     1 | 3-pin header                                                              |
-| L1            |     1 | 4.7 F H, 1.5A inductor Coilcraft ME3220-472MLB                            |
-| N1            |     1 | 100V, 1.5A n-channel MOSFET (SOT23) Vishay Si2328DS-T1-E3 (Top Mark: CHV) |
-| R1            |     1 | 348k I Q 1% resistor (0603)                                               |
-| R2            |     1 | 6.34k I Q 1% resistor (0402)                                              |
-| R3            |     1 | 1k I Q 1% resistor (0402)                                                 |
-| R5            |     1 | 2.87k I Q 1% resistor (0402)                                              |
-| R6            |     1 | 10k I Q 1% resistor (0402)                                                |
-| R7            |     1 | 10k I Q 1% resistor (0805)                                                |
-| R8            |     1 | 20k I Q 1% resistor (1206)                                                |
-| R9            |     1 | 3.3k I Q 1% resistor (0805)                                               |
-| R10           |     1 | 100 I Q 1% resistor (0402)                                                |
-| TP1, TP2, TP4 |     3 | PC mini red test points                                                   |
-| TP3, TP6      |     2 | PC mini black test points                                                 |
-| TP5           |     1 | PC mini yellow test point                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU3 | 2 | 2-pin headers |
+| JU2 | 1 | 3-pin header |
+| L1 | 1 | 4.7 F H, 1.5A inductor Coilcraft ME3220-472MLB |
+| N1 | 1 | 100V, 1.5A n-channel MOSFET (SOT23) Vishay Si2328DS-T1-E3 (Top Mark: CHV) |
+| R1 | 1 | 348k I Q 1% resistor (0603) |
+| R2 | 1 | 6.34k I Q 1% resistor (0402) |
+| R3 | 1 | 1k I Q 1% resistor (0402) |
+| R5 | 1 | 2.87k I Q 1% resistor (0402) |
+| R6 | 1 | 10k I Q 1% resistor (0402) |
+| R7 | 1 | 10k I Q 1% resistor (0805) |
+| R8 | 1 | 20k I Q 1% resistor (1206) |
+| R9 | 1 | 3.3k I Q 1% resistor (0805) |
+| R10 | 1 | 100 I Q 1% resistor (0402) |
+| TP1, TP2, TP4 | 3 | PC mini red test points |
+| TP3, TP6 | 2 | PC mini black test points |
+| TP5 | 1 | PC mini yellow test point |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,24 +69,24 @@ Warning: Voltages exceeding 42V may exist on the VOUT, APD, MOUT, and PGND PCB p
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| U1            |     1 | APD boost converter (16 TQFN-EP*) Maxim MAX15059AETE+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | APD boost converter (16 TQFN-EP*) Maxim MAX15059AETE+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                   |
-|---------------|-------|-------------------------------|
-| -             |     3 | Shunts                        |
-| -             |     1 | PCB: MAX15059 EVALUATION KIT+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX15059 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes Inforporated                    | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Inforporated | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX15059 when contacting these component suppliers.
 
@@ -132,20 +132,20 @@ The  EV  kit  features  a  jumper  to  enable  and  disable U1. Jumper JU2 disab
 
 Table 1. SHDN and Enable (JU2)
 
-| SHUNT POSITION   | SHDN PIN          | EV KIT OPERATION   |
-|------------------|-------------------|--------------------|
-| 1-2*             | Connected to VIN  | Enabled            |
-| 2-3              | Connected to SGND | Disabled           |
+| SHUNT POSITION | SHDN PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2* | Connected to VIN | Enabled |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
 ## Table 2. Output-Voltage Programming (JU1)
 
-| SHUNT POSITION   | CNTRL PIN                       | OUTPUT-VOLTAGE PROGRAMMING                                                                                              |
-|------------------|---------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| Installed*       | Connected to VIN                | Fixed output voltage: Internal reference voltage used.                                                                  |
-| Not installed    | Connected to external reference | Programmable output voltage: Apply an external reference voltage (< 1.2V) at CNTRL PCB pad.                             |
-| Not installed    | Connected to external reference | Fixed output voltage: Apply an external reference voltage (> 1.3V)** at CNTRL PCB pad; internal reference voltage used. |
+| SHUNT POSITION | CNTRL PIN | OUTPUT-VOLTAGE PROGRAMMING |
+| - | - | - |
+| Installed* | Connected to VIN | Fixed output voltage: Internal reference voltage used. |
+| Not installed | Connected to external reference | Programmable output voltage: Apply an external reference voltage (< 1.2V) at CNTRL PCB pad. |
+| Not installed | Connected to external reference | Fixed output voltage: Apply an external reference voltage (> 1.3V)** at CNTRL PCB pad; internal reference voltage used. |
 
 ## Output-Voltage Programmability
 
@@ -157,10 +157,10 @@ The output voltage at VOUT is set by resistors R1 and R2 to 70V when jumper JU1 
 
 ## Table 3. RLIM (JU3)
 
-| SHUNT POSITION   | CURRENT-LIMIT THRESHOLD   |
-|------------------|---------------------------|
-| Installed        | Default setting of 4.6mA  |
-| Not installed*   | Programmed by R5          |
+| SHUNT POSITION | CURRENT-LIMIT THRESHOLD |
+| - | - |
+| Installed | Default setting of 4.6mA |
+| Not installed* | Programmed by R5 |
 
 ## Current-Monitor Output (MOUT) and APD Load Simulator
 
@@ -216,9 +216,9 @@ Figure 4. MAX15059 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

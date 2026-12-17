@@ -85,31 +85,31 @@ The  MAX13054A  Shield  has  a  SD  card  socket.  The micro-SD card is connecte
 
 Table 1. Jumper Settings
 
-| JUMPER               | SHUNT POSITION   | DESCRIPTION                                                          |
-|----------------------|------------------|----------------------------------------------------------------------|
-| JU_CANH and JU_ CANL | 1-2              | Connects 120.8Ω between CANH and CANL                                |
-| JU_CANH and JU_ CANL | 2-3*             | Connects 60.4Ω between CANH and CANL                                 |
-| JU_CANH and JU_ CANL | Open             | No load is connected between CANH and CANL                           |
-| JU1                  | 1-2              | VDD is shorted to 5V supply                                          |
-| JU1                  | 2-3*             | VDD is shorted to VDD_EXT supply                                     |
-| JU1                  | Open             | VDD is open                                                          |
-| JU2                  | 1-2              | VL is shorted to 5V supply                                           |
-| JU2                  | 2-3*             | VL is shorted to VDD_EXT supply                                      |
-| JU2                  | Open             | VL is open                                                           |
-| JU3                  | 1-2*             | Connects VL to U1 Pin 5                                              |
-| JU8                  | -                | Refer to TXD and RXD Configuration                                   |
-| JU9                  | 1-2              | Connects STBY to D7                                                  |
-| JU9                  | Open*            | Disconnects STBY from D7                                             |
-| JU10                 | 1-2*             | Connects TVS diode to CANL                                           |
-| JU10                 | Open             | Disconnects TVS diode to CANL                                        |
-| JU12                 | 1-2*             | Connects STBY to ground                                              |
-| JU12                 | 1-3              | Connects STBY to a 26.1KΩ resistor to ground.                        |
-| JU12                 | 1-4              | Connects STBY to the U2's OUTB2 pin used for Arduino/mbed interface. |
-| JU12                 | Open             | Internal pull up for standby mode.                                   |
-| JU15                 | 1-2*             | Connects 15pF to receiver output to ground.                          |
-| JU15                 | Open             | Disconnects 15pF on receiver output.                                 |
-| JU20                 | 1-2*             | Connects TVS diode to CANH                                           |
-| JU20                 | Open             | Disconnects TVS diode to CANH                                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU_CANH and JU_ CANL | 1-2 | Connects 120.8Ω between CANH and CANL |
+| JU_CANH and JU_ CANL | 2-3* | Connects 60.4Ω between CANH and CANL |
+| JU_CANH and JU_ CANL | Open | No load is connected between CANH and CANL |
+| JU1 | 1-2 | VDD is shorted to 5V supply |
+| JU1 | 2-3* | VDD is shorted to VDD_EXT supply |
+| JU1 | Open | VDD is open |
+| JU2 | 1-2 | VL is shorted to 5V supply |
+| JU2 | 2-3* | VL is shorted to VDD_EXT supply |
+| JU2 | Open | VL is open |
+| JU3 | 1-2* | Connects VL to U1 Pin 5 |
+| JU8 | - | Refer to TXD and RXD Configuration |
+| JU9 | 1-2 | Connects STBY to D7 |
+| JU9 | Open* | Disconnects STBY from D7 |
+| JU10 | 1-2* | Connects TVS diode to CANL |
+| JU10 | Open | Disconnects TVS diode to CANL |
+| JU12 | 1-2* | Connects STBY to ground |
+| JU12 | 1-3 | Connects STBY to a 26.1KΩ resistor to ground. |
+| JU12 | 1-4 | Connects STBY to the U2's OUTB2 pin used for Arduino/mbed interface. |
+| JU12 | Open | Internal pull up for standby mode. |
+| JU15 | 1-2* | Connects 15pF to receiver output to ground. |
+| JU15 | Open | Disconnects 15pF on receiver output. |
+| JU20 | 1-2* | Connects TVS diode to CANH |
+| JU20 | Open | Disconnects TVS diode to CANH |
 
 Note:
 
@@ -119,53 +119,53 @@ Evaluates: MAX13054A
 
 Table 2. TXD and RXD Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION         |
-|----------|------------------|---------------------|
-| JU8      | 1-2              | Connects TXD to D0  |
-| JU8      | 4-5*             | Connects TXD to D1  |
-| JU8      | 7-8              | Connects TXD to D2  |
-| JU8      | 10-11            | Connects TXD to D3  |
-| JU8      | 13-14            | Connects TXD to D4  |
-| JU8      | 16-17            | Connects TXD to D5  |
-| JU8      | 19-20            | Connects TXD to D6  |
-| JU8      | 22-23            | Connects TXD to D7  |
-| JU8      | 25-26            | Connects TXD to D8  |
-| JU8      | 28-29            | Connects TXD to D9  |
-| JU8      | 31-32            | Connects TXD to D10 |
-| JU8      | 34-35            | Connects TXD to D11 |
-| JU8      | 37-38            | Connects TXD to D12 |
-| JU8      | 40-41            | Connects TXD to D13 |
-| JU8      | 43-44            | Connects TXD to D14 |
-| JU8      | 46-47            | Connects TXD to D15 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | 1-2 | Connects TXD to D0 |
+| JU8 | 4-5* | Connects TXD to D1 |
+| JU8 | 7-8 | Connects TXD to D2 |
+| JU8 | 10-11 | Connects TXD to D3 |
+| JU8 | 13-14 | Connects TXD to D4 |
+| JU8 | 16-17 | Connects TXD to D5 |
+| JU8 | 19-20 | Connects TXD to D6 |
+| JU8 | 22-23 | Connects TXD to D7 |
+| JU8 | 25-26 | Connects TXD to D8 |
+| JU8 | 28-29 | Connects TXD to D9 |
+| JU8 | 31-32 | Connects TXD to D10 |
+| JU8 | 34-35 | Connects TXD to D11 |
+| JU8 | 37-38 | Connects TXD to D12 |
+| JU8 | 40-41 | Connects TXD to D13 |
+| JU8 | 43-44 | Connects TXD to D14 |
+| JU8 | 46-47 | Connects TXD to D15 |
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
-| MAX13054AESHLD# | 8 SO   |
+| PART | TYPE |
+| - | - |
+| MAX13054AESHLD# | 8 SO |
 
 #Denotes RoHS-compliant.
 
 Evaluates: MAX13054A
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION         |
-|----------|------------------|---------------------|
-| JU8      | 2-3*             | Connects RXD to D0  |
-| JU8      | 5-6              | Connects RXD to D1  |
-| JU8      | 8-9              | Connects RXD to D2  |
-| JU8      | 11-12            | Connects RXD to D3  |
-| JU8      | 14-15            | Connects RXD to D4  |
-| JU8      | 17-18            | Connects RXD to D5  |
-| JU8      | 20-21            | Connects RXD to D6  |
-| JU8      | 23-24            | Connects RXD to D7  |
-| JU8      | 26-27            | Connects RXD to D8  |
-| JU8      | 29-30            | Connects RXD to D9  |
-| JU8      | 32-33            | Connects RXD to D10 |
-| JU8      | 35-36            | Connects RXD to D11 |
-| JU8      | 38-39            | Connects RXD to D12 |
-| JU8      | 41-42            | Connects RXD to D13 |
-| JU8      | 44-45            | Connects RXD to D14 |
-| JU8      | 47-48            | Connects RXD to D15 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | 2-3* | Connects RXD to D0 |
+| JU8 | 5-6 | Connects RXD to D1 |
+| JU8 | 8-9 | Connects RXD to D2 |
+| JU8 | 11-12 | Connects RXD to D3 |
+| JU8 | 14-15 | Connects RXD to D4 |
+| JU8 | 17-18 | Connects RXD to D5 |
+| JU8 | 20-21 | Connects RXD to D6 |
+| JU8 | 23-24 | Connects RXD to D7 |
+| JU8 | 26-27 | Connects RXD to D8 |
+| JU8 | 29-30 | Connects RXD to D9 |
+| JU8 | 32-33 | Connects RXD to D10 |
+| JU8 | 35-36 | Connects RXD to D11 |
+| JU8 | 38-39 | Connects RXD to D12 |
+| JU8 | 41-42 | Connects RXD to D13 |
+| JU8 | 44-45 | Connects RXD to D14 |
+| JU8 | 47-48 | Connects RXD to D15 |
 
 Note:
 
@@ -175,46 +175,46 @@ Note:
 
 ## MAX13054A Shield Bill of Materials
 
-|   Item | DES REF                    |   Quantity | Value           | DNI/DNP   | Description                                                                                                      | # PART MFG                            | Manufacturer               |
-|--------|----------------------------|------------|-----------------|-----------|------------------------------------------------------------------------------------------------------------------|---------------------------------------|----------------------------|
-|      1 | C1, C2                     |          2 | 10UF            | -         | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R      | GRM21BR71A106KE51                     | MURATA                     |
-|      2 | C3-C6                      |          4 | 0.1UF           | -         | CAPACITOR; SMT; 0402; CERAMIC; 0.1uF; 16V; 5%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX.                     | C0402C104J4RAC                        | KEMET                      |
-|      3 | C7                         |          1 | 0.047UF         | -         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC                             | C1005X7R1E473K; GRM155R71E473K        | TDK; MURATA                |
-|      4 | C10                        |          1 | 15PF            | -         | CAPACITOR; SMT (0402); CERAMIC CHIP; 15PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                         | C0402C0G500-150JNP; GRM1555C1H150JA01 | VENKEL LTD.; MURATA        |
-|      5 | CANH, CANL, RXD_U1, TXD_U1 |          4 | N/A             | -         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;            | 5002                                  | KEYSTONE                   |
-|      6 | D1, D2                     |          2 | 25.6V           | -         | DIODE; TVS; SMC (DO-214AB); VRM=25.6V; IPP=36A                                                                   | SM15T30CA                             | ST MICROELECTRONICS        |
-|      7 | IOREF                      |          1 | N/A             | -         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5000                                  | KEYSTONE                   |
-|      8 | J3, J6                     |          2 | SSQ-108-24-G-S  | -         | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 8PINS ;                                      | SSQ-108-24-G-S                        | SAMTEC                     |
-|      9 | J4                         |          1 | SSQ-106-24-G-S  | -         | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 6PINS ;                                      | SSQ-106-24-G-S                        | SAMTEC                     |
-|     10 | J5                         |          1 | SSQ-110-24-G-S  | -         | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 10PINS ;                                     | SSQ-110-24-G-S                        | SAMTEC                     |
-|     11 | J7                         |          1 | 182-009-113R531 | -         | CONNECTOR; MALE; THROUGH HOLE; D- SUBMINIATURE CONNECTOR; RIGHT                                                  | 182-009-113R531                       | NORCOMP                    |
-|     12 | J14                        |          1 | 502570-0893     | -         | ANGLE; 9PINS CONNECTOR; FEMALE; SMT; MICROSD CARD CONNECTOR; RIGHT ANGLE; 10PINS                                 | 502570-0893                           | MOLEX                      |
-|     13 | JU1, JU2                   |          2 | PCC03SAAN       | -         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                         | PCC03SAAN                             | SULLINS                    |
-|     14 | JU3, JU9, JU10, JU15, JU20 |          5 | PCC02SAAN       | -         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                         | PCC02SAAN                             | SULLINS                    |
-|     15 | JU8                        |          1 | TSW-116-07-T-T  | -         | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS                                          | TSW-116-07-T-T                        | SAMTEC                     |
-|     16 | JU12                       |          1 | TSW-104-07-L-S  | -         | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS                                | TSW-104-07-L-S                        | SAMTEC                     |
-|     17 | JU13                       |          1 | OSTTA024163     | -         | CONNECTOR; FEMALE; THROUGH HOLE; 5.08MM TERM BLOCK CONNECTOR; STRAIGHT; 2PINS; -30 DEGC TO +105 DEGC             | OSTTA024163                           | ON-SHORE TECHNOLOGY INC.   |
-|     18 | JU_CANH, JU_CANL           |          2 | PBC03SAAN       | -         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC                                 | PBC03SAAN                             | SULLINS                    |
-|     19 | R1, R3                     |          2 | 0               | -         | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                             | ERJ-2GE0R00X                          | PANASONIC                  |
-|     20 | R2, R8, R10, R12           |          4 | 1.8K            | -         | RESISTOR, 0402, 1.8K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                        | CRCW04021K80FK; RC0402FR-071K8L       | VISHAY DALE; YAGEO PHICOMP |
+| Item | DES REF | Quantity | Value | DNI/DNP | Description | # PART MFG | Manufacturer |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C2 | 2 | 10UF | - | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | GRM21BR71A106KE51 | MURATA |
+| 2 | C3-C6 | 4 | 0.1UF | - | CAPACITOR; SMT; 0402; CERAMIC; 0.1uF; 16V; 5%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX. | C0402C104J4RAC | KEMET |
+| 3 | C7 | 1 | 0.047UF | - | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC | C1005X7R1E473K; GRM155R71E473K | TDK; MURATA |
+| 4 | C10 | 1 | 15PF | - | CAPACITOR; SMT (0402); CERAMIC CHIP; 15PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G | C0402C0G500-150JNP; GRM1555C1H150JA01 | VENKEL LTD.; MURATA |
+| 5 | CANH, CANL, RXD_U1, TXD_U1 | 4 | N/A | - | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; | 5002 | KEYSTONE |
+| 6 | D1, D2 | 2 | 25.6V | - | DIODE; TVS; SMC (DO-214AB); VRM=25.6V; IPP=36A | SM15T30CA | ST MICROELECTRONICS |
+| 7 | IOREF | 1 | N/A | - | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5000 | KEYSTONE |
+| 8 | J3, J6 | 2 | SSQ-108-24-G-S | - | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 8PINS ; | SSQ-108-24-G-S | SAMTEC |
+| 9 | J4 | 1 | SSQ-106-24-G-S | - | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 6PINS ; | SSQ-106-24-G-S | SAMTEC |
+| 10 | J5 | 1 | SSQ-110-24-G-S | - | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 10PINS ; | SSQ-110-24-G-S | SAMTEC |
+| 11 | J7 | 1 | 182-009-113R531 | - | CONNECTOR; MALE; THROUGH HOLE; D- SUBMINIATURE CONNECTOR; RIGHT | 182-009-113R531 | NORCOMP |
+| 12 | J14 | 1 | 502570-0893 | - | ANGLE; 9PINS CONNECTOR; FEMALE; SMT; MICROSD CARD CONNECTOR; RIGHT ANGLE; 10PINS | 502570-0893 | MOLEX |
+| 13 | JU1, JU2 | 2 | PCC03SAAN | - | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC | PCC03SAAN | SULLINS |
+| 14 | JU3, JU9, JU10, JU15, JU20 | 5 | PCC02SAAN | - | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC | PCC02SAAN | SULLINS |
+| 15 | JU8 | 1 | TSW-116-07-T-T | - | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS | TSW-116-07-T-T | SAMTEC |
+| 16 | JU12 | 1 | TSW-104-07-L-S | - | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS | TSW-104-07-L-S | SAMTEC |
+| 17 | JU13 | 1 | OSTTA024163 | - | CONNECTOR; FEMALE; THROUGH HOLE; 5.08MM TERM BLOCK CONNECTOR; STRAIGHT; 2PINS; -30 DEGC TO +105 DEGC | OSTTA024163 | ON-SHORE TECHNOLOGY INC. |
+| 18 | JU_CANH, JU_CANL | 2 | PBC03SAAN | - | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC | PBC03SAAN | SULLINS |
+| 19 | R1, R3 | 2 | 0 | - | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM | ERJ-2GE0R00X | PANASONIC |
+| 20 | R2, R8, R10, R12 | 4 | 1.8K | - | RESISTOR, 0402, 1.8K OHM, 1%, 100PPM, 0.0625W, THICK FILM | CRCW04021K80FK; RC0402FR-071K8L | VISHAY DALE; YAGEO PHICOMP |
 
 ## MAX13054A Shield Bill of Materials (continued)
 
-| Item   | DES REF           |   Quantity | Value          | DNI/DNP   | Description                                                                                                                                                                                             | # PART MFG                                                                              | Manufacturer                                            |
-|--------|-------------------|------------|----------------|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|---------------------------------------------------------|
-| 21     | R4                |          1 | 26.1K          | -         | RESISTOR; 0402; 26.1K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                                                                                               | CRCW040226K1FK                                                                          | VISHAY DALE                                             |
-| 22     | R5, R6            |          2 | 60.4           | -         | RESISTOR; 0603; 60.4 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                                 | CRCW060360R4FK                                                                          | VISHAY DALE                                             |
-| 23     | R7                |          1 | 60.4           | -         | RES; SMT (1210); 60.4R; 1%; +/- 100PPM/DEGK; 0.75W                                                                                                                                                      | CRCW121060R4FKEAHP                                                                      | VISHAY DRALORIC                                         |
-| 24     | R9, R11, R13, R14 |          4 | 3.3K           | -         | RESISTOR, 0402, 3.3K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                                                                               | CRCW04023K30FK                                                                          | VISHAY DALE                                             |
-| 25     | TP17, TP19        |          2 | N/A            | -         | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                                 | 5011                                                                                    | KEYSTONE                                                |
-| 26     | TP18              |          1 | N/A            | -         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                                      | 5001                                                                                    | KEYSTONE                                                |
-| 27     | U1                |          1 | MAX13054AEASA+ | -         | EVKIT PART - IC; TXRX; +5V; 2MBPS CAN TRANSCEIVER WITH +/-60V FAULT PROTECTION; +/-25V CMR AND +/-25KV ESD; PACKAGE OUTLINE DRAWING: 21- 0041; LAND PATTERN NUMBER: 90-0096; PACKAGE CODE: S8+4; NSOIC8 | MAX13054AEASA+                                                                          | MAXIM                                                   |
-| 28     | U2                |          1 | MAX14932FASE+  | -         | IC; DISO; 2/2 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL ISOLATOR; NSOIC16 150MIL                                                                                                                 | MAX14932FASE+                                                                           | MAXIM                                                   |
-| 29     | VDD_EXT, VL_EXT   |          2 | N/A            | -         | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                                                                                                      | 5010                                                                                    | KEYSTONE                                                |
-| 30     | PCB               |          1 | PCB            | -         | PCB:MAX13054AESHLD                                                                                                                                                                                      | MAX13054AESHLD                                                                          | MAXIM                                                   |
-| 31     | C8                |          0 | 100PF          | DNP       | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                                                               | C0402C101J5GAC; NMC0402NPO101J; CC0402JRNPO9BN101; GRM1555C1H101JA01; C1005C0G1H101J050 | KEMET; NIC COMPONENTS CORP.; YAGEO PHICOMP; MURATA; TDK |
-| 32     | R15               |          0 | OPEN           | DNP       | RESISTOR; 0402; OPEN; FORMFACTOR                                                                                                                                                                        | N/A                                                                                     | N/A                                                     |
-| TOTAL  |                   |         55 |                |           |                                                                                                                                                                                                         |                                                                                         |                                                         |
+| Item | DES REF | Quantity | Value | DNI/DNP | Description | # PART MFG | Manufacturer |
+| - | - | - | - | - | - | - | - |
+| 21 | R4 | 1 | 26.1K | - | RESISTOR; 0402; 26.1K OHM; 1%; 100PPM; 0.063W; THICK FILM | CRCW040226K1FK | VISHAY DALE |
+| 22 | R5, R6 | 2 | 60.4 | - | RESISTOR; 0603; 60.4 OHM; 1%; 100PPM; 0.10W; THICK FILM | CRCW060360R4FK | VISHAY DALE |
+| 23 | R7 | 1 | 60.4 | - | RES; SMT (1210); 60.4R; 1%; +/- 100PPM/DEGK; 0.75W | CRCW121060R4FKEAHP | VISHAY DRALORIC |
+| 24 | R9, R11, R13, R14 | 4 | 3.3K | - | RESISTOR, 0402, 3.3K OHM, 1%, 100PPM, 0.0625W, THICK FILM | CRCW04023K30FK | VISHAY DALE |
+| 25 | TP17, TP19 | 2 | N/A | - | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5011 | KEYSTONE |
+| 26 | TP18 | 1 | N/A | - | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5001 | KEYSTONE |
+| 27 | U1 | 1 | MAX13054AEASA+ | - | EVKIT PART - IC; TXRX; +5V; 2MBPS CAN TRANSCEIVER WITH +/-60V FAULT PROTECTION; +/-25V CMR AND +/-25KV ESD; PACKAGE OUTLINE DRAWING: 21- 0041; LAND PATTERN NUMBER: 90-0096; PACKAGE CODE: S8+4; NSOIC8 | MAX13054AEASA+ | MAXIM |
+| 28 | U2 | 1 | MAX14932FASE+ | - | IC; DISO; 2/2 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL ISOLATOR; NSOIC16 150MIL | MAX14932FASE+ | MAXIM |
+| 29 | VDD_EXT, VL_EXT | 2 | N/A | - | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; | 5010 | KEYSTONE |
+| 30 | PCB | 1 | PCB | - | PCB:MAX13054AESHLD | MAX13054AESHLD | MAXIM |
+| 31 | C8 | 0 | 100PF | DNP | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G | C0402C101J5GAC; NMC0402NPO101J; CC0402JRNPO9BN101; GRM1555C1H101JA01; C1005C0G1H101J050 | KEMET; NIC COMPONENTS CORP.; YAGEO PHICOMP; MURATA; TDK |
+| 32 | R15 | 0 | OPEN | DNP | RESISTOR; 0402; OPEN; FORMFACTOR | N/A | N/A |
+| TOTAL |  | 55 |  |  |  |  |  |
 
 ## MAX13054A Shield Schematic
 
@@ -260,10 +260,10 @@ MAX13054A Shield-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                        | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 2/18            | Initial release                                                                                                    | -               |
-|                 1 | 4/18            | Updated General Description , Detailed Description , Table 2, schematic, bill of materials and PCB layout diagrams | 1,2, 4-11       |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/18 | Initial release | - |
+| 1 | 4/18 | Updated General Description , Detailed Description , Table 2, schematic, bill of materials and PCB layout diagrams | 1,2, 4-11 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

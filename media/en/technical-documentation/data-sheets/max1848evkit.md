@@ -7,21 +7,21 @@ The MAX1848 features programmable soft-start and LED brightness control. The MAX
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Central     | 631-435-1110 | 631-435-1824 |
-| Murata      | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Central | 631-435-1110 | 631-435-1824 |
+| Murata | 770-436-1300 | 770-436-3030 |
 | Taiyo Yuden | 800-348-2496 | 847-925-0899 |
 
 Note: Please indicate that you are using the MAX1848 when contacting these component suppliers.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| C1            |     1 | 3.3µF, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ335MG                  |
-| C2            |     1 | 1.0µF, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ105KG                   |
-| C3            |     1 | 0.22µF, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA                  |
-| C4            |     1 | 1000pF, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107B102KZ                   |
-| D1            |     1 | 0.2A, 30V high-speed switching diode (SOD-323) Central Semiconductor Corp. CMDSH2-3 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 3.3µF, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ335MG |
+| C2 | 1 | 1.0µF, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ105KG |
+| C3 | 1 | 0.22µF, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA |
+| C4 | 1 | 1000pF, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107B102KZ |
+| D1 | 1 | 0.2A, 30V high-speed switching diode (SOD-323) Central Semiconductor Corp. CMDSH2-3 |
 
 - ♦ &gt;87% Efficiency
 - ♦ 2.6V to 5.5V Input Voltage Range
@@ -35,21 +35,21 @@ Note: Please indicate that you are using the MAX1848 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1848EVKIT | 0°C to +70°C | 8 SOT23      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1848EVKIT | 0°C to +70°C | 8 SOT23 |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| D2, D3, D4    |     3 | Right angle white LEDs (SMD 2.8mm x 1.2mm x 1mm)                              |
-| L1            |     1 | 47µH, 170mA inductor (low cost) Murata LQH3C470K34 33µH (optimum performance) |
-| R1            |     1 | 4.99 Ω ± 1% resistor (0805)                                                   |
-| U1            |     1 | MAX1848EKA (8-pin SOT23)                                                      |
-| None          |     1 | MAX1848 PC board                                                              |
-| None          |     1 | MAX1848 data sheet                                                            |
-| None          |     1 | MAX1848 EV kit data sheet                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2, D3, D4 | 3 | Right angle white LEDs (SMD 2.8mm x 1.2mm x 1mm) |
+| L1 | 1 | 47µH, 170mA inductor (low cost) Murata LQH3C470K34 33µH (optimum performance) |
+| R1 | 1 | 4.99 Ω ± 1% resistor (0805) |
+| U1 | 1 | MAX1848EKA (8-pin SOT23) |
+| None | 1 | MAX1848 PC board |
+| None | 1 | MAX1848 data sheet |
+| None | 1 | MAX1848 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

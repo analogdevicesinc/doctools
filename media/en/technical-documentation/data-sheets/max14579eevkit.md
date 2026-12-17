@@ -11,16 +11,16 @@ The MAX14579E evaluation kit (EV kit) provides a proven design to evaluate the M
 
 The EV kit PCB comes with a MAX14579EETA in an 8-pin TDFN package with an exposed pad installed and can also be used to evaluate the MAX14579AE.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105k    |
-| C2            |     0 | Not installed, ceramic capacitor (0603)                                |
-| C3            |     1 | 0.22 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E224K    |
-| C4, C5        |     2 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) Murata GRM188R61H104K |
-| GND           |     2 | Black test points                                                      |
-| J1            |     1 | 3.5mm audio jack                                                       |
-| J2            |     1 | 3.5mm, 4-pole jack KSD Co. KJA-PH-00176                                |
-| J3            |     1 | 3.5mm, 4-pole jack INCHANG Electronics IJAN-97                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105k |
+| C2 | 0 | Not installed, ceramic capacitor (0603) |
+| C3 | 1 | 0.22 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E224K |
+| C4, C5 | 2 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) Murata GRM188R61H104K |
+| GND | 2 | Black test points |
+| J1 | 1 | 3.5mm audio jack |
+| J2 | 1 | 3.5mm, 4-pole jack KSD Co. KJA-PH-00176 |
+| J3 | 1 | 3.5mm, 4-pole jack INCHANG Electronics IJAN-97 |
 
 ## Features
 
@@ -36,29 +36,29 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| J4            |     0 | Not installed, jack                                       |
-| JU1, JU2      |     2 | 3-pin headers                                             |
-| JU3           |     1 | 2-pin header                                              |
-| L1            |     1 | Ferrite bead (0603) Murata BLM18SG700TN1                  |
-| MIC           |     1 | Red test point                                            |
-| P1            |     1 | USB type-B right-angle PC-mount receptacle                |
-| R1, R2        |     2 | 1M I Q 5% resistors (0603)                                |
-| R3            |     1 | 2.2k I Q 5% resistor (0603)                               |
-| R4            |     1 | 10k I Q 5% resistor (0603)                                |
-| U1            |     1 | Headset jack detection IC (8 TDFN-EP) Maxim MAX14579EETA+ |
-| -             |     3 | Shunts                                                    |
-| -             |     1 | PCB: MAX14579E EVALUATION KIT                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J4 | 0 | Not installed, jack |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 1 | 2-pin header |
+| L1 | 1 | Ferrite bead (0603) Murata BLM18SG700TN1 |
+| MIC | 1 | Red test point |
+| P1 | 1 | USB type-B right-angle PC-mount receptacle |
+| R1, R2 | 2 | 1M I Q 5% resistors (0603) |
+| R3 | 1 | 2.2k I Q 5% resistor (0603) |
+| R4 | 1 | 10k I Q 5% resistor (0603) |
+| U1 | 1 | Headset jack detection IC (8 TDFN-EP) Maxim MAX14579EETA+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX14579E EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE         | WEBSITE                     |
-|----------------------------------------|---------------|-----------------------------|
-| INCHANG Electronics                    | 82-31-4688181 | www.inchange.en.ec21.com    |
-| KSD Co.                                | 82-31-3719955 | www.ksdigital.en.ec21.com   |
-| Murata Electronics North America, Inc. | 770-436-1300  | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100  | www.component.tdk.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| INCHANG Electronics | 82-31-4688181 | www.inchange.en.ec21.com |
+| KSD Co. | 82-31-3719955 | www.ksdigital.en.ec21.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -132,10 +132,10 @@ Refer to the MODE  Control  Input section in the MAX14579E/MAX14579AE IC data sh
 
 ## Table 1. Power-Mode Selection (JU1)
 
-| SHUNT POSITION   | MODE PIN            | POWER MODE   |
-|------------------|---------------------|--------------|
-| 1-2              | Connected to VLOGIC | Call         |
-| 2-3              | Connected to ground | Standby      |
+| SHUNT POSITION | MODE PIN | POWER MODE |
+| - | - | - |
+| 1-2 | Connected to VLOGIC | Call |
+| 2-3 | Connected to ground | Standby |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -153,10 +153,10 @@ The  EV  kit  provides  DETIN  and  DET  PCB  pads  for monitoring  the  input  
 
 Table 2. Headset Configuration (JU2)
 
-| SHUNT POSITION   | HEADSET CONNECTED AT   | HEADSET SWITCH CONFIGURATION   |
-|------------------|------------------------|--------------------------------|
-| 1-2              | J2                     | Normally open to audio line    |
-| 2-3              | J3                     | Normally open to GND           |
+| SHUNT POSITION | HEADSET CONNECTED AT | HEADSET SWITCH CONFIGURATION |
+| - | - | - |
+| 1-2 | J2 | Normally open to audio line |
+| 2-3 | J3 | Normally open to GND |
 
 <!-- image -->
 
@@ -170,10 +170,10 @@ Jumper  JU3  selects  the  EV  kit  digital  supply  voltage. Install  a  shunt 
 
 ## Table 3. Digital Voltage Configuration (JU3)
 
-| SHUNT POSITION   | DIGITAL VOLTAGE SUPPLY                                                     |
-|------------------|----------------------------------------------------------------------------|
-| Installed        | VCC                                                                        |
-| Not installed    | User-supplied 1.8V to 5.5V power source applied at VLOGIC and GND PCB pads |
+| SHUNT POSITION | DIGITAL VOLTAGE SUPPLY |
+| - | - |
+| Installed | VCC |
+| Not installed | User-supplied 1.8V to 5.5V power source applied at VLOGIC and GND PCB pads |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -213,8 +213,8 @@ Figure 4. MAX14579E EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14579EEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -225,8 +225,8 @@ Figure 4. MAX14579E EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

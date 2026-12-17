@@ -38,8 +38,8 @@ The  eCash  Evaluation  Kit  demonstrates  the  speed, reliability,  and  securi
 
 ## ORDERING INFORMATION
 
-| PART    | DESCRIPTION          |
-|---------|----------------------|
+| PART | DESCRIPTION |
+| - | - |
 | DSECASH | eCash Evaluation Kit |
 
 ## REQUIREMENTS:
@@ -57,17 +57,17 @@ The primary purpose of the eCash Evaluation Kit is to demonstrate SHA-1 iButtons
 
 Table 1. SHA-1 Application Note List
 
-| White Paper 8: 1-Wire SHA-1 Overview                     |
-|----------------------------------------------------------|
-| White Paper 4: Glossary of 1-Wire SHA-1 Terms            |
-| White Paper 3: Why are 1-Wire SHA-1 Devices Secure?      |
-| White Paper 1: SHA Devices Used in Small Cash Systems    |
+| White Paper 8: 1-Wire SHA-1 Overview |
+| - |
+| White Paper 4: Glossary of 1-Wire SHA-1 Terms |
+| White Paper 3: Why are 1-Wire SHA-1 Devices Secure? |
+| White Paper 1: SHA Devices Used in Small Cash Systems |
 | App Note 150: Small Message Encryption using SHA Devices |
-| App Note 151: Dallas Digital Monetary Certificates       |
-| App Note 152: SHA iButton Secrets and Challenges         |
-| App Note 154: Passwords in SHA Authentication            |
-| App Note 156: DS1963S SHA 1-Wire API Users Guide         |
-| App Note 157: SHA iButton API Overview                   |
+| App Note 151: Dallas Digital Monetary Certificates |
+| App Note 152: SHA iButton Secrets and Challenges |
+| App Note 154: Passwords in SHA Authentication |
+| App Note 156: DS1963S SHA 1-Wire API Users Guide |
+| App Note 157: SHA iButton API Overview |
 
 The kit incorporates an LCD display, two coprocessors (the DS1963S and DS1961S), external 1-Wire, and a serial port. The board can be operated independently of a PC after initialization of the coprocessors and user tokens. It can also be connected to a PC for configuration, monitoring, and control. The developer can take an already existing embedded system, add some simple serial code to control the eCash board, and quickly be up and running with an iButton-based debiting system, using the eCash evaluation board as a subassembly in a larger system. For this, a serial port and an IDC connector have been made available on the demo board for testing and bench development. Since the firmware's C source is provided with the kit, the developer is also free to extend the capabilities of the system and/or customize it.
 
@@ -242,18 +242,18 @@ The development connector can be used to remotely monitor and control the eCash 
 
 Table 2. IDC Connector Pin Out
 
-|   PIN | Signal   | Description                |
-|-------|----------|----------------------------|
-|     1 | VCC      | 5V power                   |
-|     2 | RESET    | reset to the micro         |
-|     3 | COP      | coprocessor 1-Wire data    |
-|     4 | RX1      | Serial port 1 receive TTL  |
-|     5 | TX1      | Serial port 1 transmit TTL |
-|     6 | INT0     | Interrupt 0 on DS89C420    |
-|     7 | INT1     | Interrupt 1 on DS89C420    |
-|     8 | P3.4     | Port 3 bit 4 input/output  |
-|     9 | CUST     | customer 1-Wire data       |
-|    10 | GND      | signal ground              |
+| PIN | Signal | Description |
+| - | - | - |
+| 1 | VCC | 5V power |
+| 2 | RESET | reset to the micro |
+| 3 | COP | coprocessor 1-Wire data |
+| 4 | RX1 | Serial port 1 receive TTL |
+| 5 | TX1 | Serial port 1 transmit TTL |
+| 6 | INT0 | Interrupt 0 on DS89C420 |
+| 7 | INT1 | Interrupt 1 on DS89C420 |
+| 8 | P3.4 | Port 3 bit 4 input/output |
+| 9 | CUST | customer 1-Wire data |
+| 10 | GND | signal ground |
 
 ## RJ11 1-Wire Interface
 
@@ -267,14 +267,14 @@ Looking into Female RJ11 Connector
 
 Table 3. RJ11 'Customer' 1-Wire Interface Pin Out
 
-|   Pin | Signal name   | Description          |
-|-------|---------------|----------------------|
-|     1 | VDD           | +5 VDC output        |
-|     2 | GND           | Power ground         |
-|     3 | OW            | 1-Wire Data          |
-|     4 | OW_GND        | 1-Wire ground return |
-|     5 | no-connect    |                      |
-|     6 | no-connect    |                      |
+| Pin | Signal name | Description |
+| - | - | - |
+| 1 | VDD | +5 VDC output |
+| 2 | GND | Power ground |
+| 3 | OW | 1-Wire Data |
+| 4 | OW_GND | 1-Wire ground return |
+| 5 | no-connect |  |
+| 6 | no-connect |  |
 
 ## DB9 Serial Interface
 
@@ -286,17 +286,17 @@ Figure 9. DB9 Serial Interface
 
 Table 4. DB9 Serial Interface Pin Out
 
-|   Pin | Signal name   | Description         |
-|-------|---------------|---------------------|
-|     1 | no-connect    |                     |
-|     2 | RX12          | RS232 Receive       |
-|     3 | TX12          | RS232 Transmit      |
-|     4 | DTR           | Data Terminal Ready |
-|     5 | GND           | Ground              |
-|     6 | no-connect    |                     |
-|     7 | no-connect    |                     |
-|     8 | no-connect    |                     |
-|     9 | no-connect    |                     |
+| Pin | Signal name | Description |
+| - | - | - |
+| 1 | no-connect |  |
+| 2 | RX12 | RS232 Receive |
+| 3 | TX12 | RS232 Transmit |
+| 4 | DTR | Data Terminal Ready |
+| 5 | GND | Ground |
+| 6 | no-connect |  |
+| 7 | no-connect |  |
+| 8 | no-connect |  |
+| 9 | no-connect |  |
 
 Figure 10. Firmware Load Enable Jumper
 
@@ -304,10 +304,10 @@ Figure 10. Firmware Load Enable Jumper
 
 Table 5. Firmware Load Enable Jumper Pin Out
 
-| State      | Description                                                     |
-|------------|-----------------------------------------------------------------|
-| JUMPER ON  | Firmware loading is controlled by DTR on RS232 serial interface |
-| JUMPER OFF | Firmware loading disabled (default)                             |
+| State | Description |
+| - | - |
+| JUMPER ON | Firmware loading is controlled by DTR on RS232 serial interface |
+| JUMPER OFF | Firmware loading disabled (default) |
 
 ## Power Connector
 
@@ -373,16 +373,16 @@ Speed considerations: Autonomous is the fastest, Lock-Step is next and full Manu
 
 Table 6. Mode Flags
 
-|   Sequence (and bit #) | Operation Description                   |
-|------------------------|-----------------------------------------|
-|                      0 | Automatic 1-Wire polling for user token |
-|                      1 | Automatic read and authentication       |
-|                      2 | Automatic debit                         |
-|                      3 | Automatic Pulse of I/O bit              |
-|                      4 | Automatic update of the LCD             |
-|                      5 | Enable Overdrive operation              |
-|                      6 | not used                                |
-|                      7 | not used                                |
+| Sequence (and bit #) | Operation Description |
+| - | - |
+| 0 | Automatic 1-Wire polling for user token |
+| 1 | Automatic read and authentication |
+| 2 | Automatic debit |
+| 3 | Automatic Pulse of I/O bit |
+| 4 | Automatic update of the LCD |
+| 5 | Enable Overdrive operation |
+| 6 | not used |
+| 7 | not used |
 
 These autonomous operations are enable or disabled with the manual set command.
 
@@ -390,10 +390,10 @@ The inbound command format has two different types: 'get' or 'set'. The get form
 
 Table 7. Inbound Format
 
-| Format   | Description                                                                                                                                                                                                        |
-|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GX       | Get command where X is a one character designator                                                                                                                                                                  |
-| SX<D>    | Set command where X is a one-character designator and <D> represents the data payload that the set command requires. If the length of the set command is inconsistent with the format then it will be disregarded. |
+| Format | Description |
+| - | - |
+| GX | Get command where X is a one character designator |
+| SX<D> | Set command where X is a one-character designator and <D> represents the data payload that the set command requires. If the length of the set command is inconsistent with the format then it will be disregarded. |
 
 Example: GF
 
@@ -407,10 +407,10 @@ There are two types of outbound messages. The first type is as a result of a get
 
 ## Table 8. Outbound Format
 
-| Format   | Description                                                               |
-|----------|---------------------------------------------------------------------------|
-| RXhh<D>  | Response of get command designator X with data following of hex length hh |
-| EXhh<D>  | Event type X occurred with data following of hex length hh                |
+| Format | Description |
+| - | - |
+| RXhh<D> | Response of get command designator X with data following of hex length hh |
+| EXhh<D> | Event type X occurred with data following of hex length hh |
 
 Example: EQ04ABCD
 
@@ -424,119 +424,119 @@ Table 9 lists all of the 'get' and 'set' commands.
 
 Table 9. Get Commands
 
-| Command + Format   | Description                                                                    |
-|--------------------|--------------------------------------------------------------------------------|
-| GD                 | Get time of last debit                                                         |
-| GL                 | Get the last message sent (response or event).                                 |
-| GP                 | Read pages(specified by SP) of Coprocessor specified with SN and return        |
-| GS                 | Get status (dump of Memory State Table 6)                                      |
-| GU                 | Read pages(specified by SU) of user token                                      |
-| GV                 | Get firmware version                                                           |
-| GW                 | Get ROM of coprocessor, if more then one coprocessor, use SN command to select |
+| Command + Format | Description |
+| - | - |
+| GD | Get time of last debit |
+| GL | Get the last message sent (response or event). |
+| GP | Read pages(specified by SP) of Coprocessor specified with SN and return |
+| GS | Get status (dump of Memory State Table 6) |
+| GU | Read pages(specified by SU) of user token |
+| GV | Get firmware version |
+| GW | Get ROM of coprocessor, if more then one coprocessor, use SN command to select |
 
 Table 10. Set Commands
 
-| Command + Format   | Description                                                                                                                                                                                             |
-|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SAzy               | Enables (y=1) or disables (y=0) mode flag (z=0 for AutoPolling, 1 for AutoReading, 2 for AutoDebiting, 3 for Pulsing IO bit, 4 for Update LCD, 5 for Use Overdrive Speed)                               |
-| SBz                | Abort the Lock-Step event (z=0 for Arrival, z=1 for read, z=2 for Debit)                                                                                                                                |
-| SCy                | Enable/Disable (y 1 enable, 0 disable) CRC16 of all packets sent from the eCash processor to the host. The inverted CRC16 is calculated over the entire packet and appended as a 4 character hex value. |
-| SFaaaa             | Set service filename aaa (ASCII file name, extension always 102 dec)                                                                                                                                    |
-| SGhhaaa…           | Set the LCD to the text message (aaa…) of length hh (hex, max 16). If length N is 0 then clear display.                                                                                                 |
-| SIppx              | Set the port pin 'pp' to the value 'x'.                                                                                                                                                                 |
-| SKz                | Acknowledge the Lock-Step event X so the next autonomous operation can be done (0 - poll, 1 - read, 2 - debit)                                                                                          |
-| SLxy               | Enable/Disable (y=1 enable, y=0 disable) a Lock-Step state. (x=0 for Arrival, 1 for Read, 2 for Debit). Will reset current Lock-Step status                                                             |
-| SMhhhh             | Set debit amount (hhhh hex number in hundredth of a unit)                                                                                                                                               |
-| SNx                | Set the coprocessor number to read pages from (x=0 for DS1963S coprocessor or x=1 for DS1961S coprocessor)                                                                                              |
-| SPhh               | Set the coprocessor page to read with the GP command (hh hex page number)                                                                                                                               |
-| SR                 | Soft Reset of eCash processor, will get a reset event when complete                                                                                                                                     |
-| SShh               | Play beep (Sound) with (hh hex number of beeps)                                                                                                                                                         |
-| STxb               | Toggle port x bit b, where x and b are 4-bit ascii-encoded hex nibbles.                                                                                                                                 |
-| SUhh               | Set the user token page to read (hh page hex number)                                                                                                                                                    |
-| SYhh               | Set the debit timeout value in hh seconds                                                                                                                                                               |
+| Command + Format | Description |
+| - | - |
+| SAzy | Enables (y=1) or disables (y=0) mode flag (z=0 for AutoPolling, 1 for AutoReading, 2 for AutoDebiting, 3 for Pulsing IO bit, 4 for Update LCD, 5 for Use Overdrive Speed) |
+| SBz | Abort the Lock-Step event (z=0 for Arrival, z=1 for read, z=2 for Debit) |
+| SCy | Enable/Disable (y 1 enable, 0 disable) CRC16 of all packets sent from the eCash processor to the host. The inverted CRC16 is calculated over the entire packet and appended as a 4 character hex value. |
+| SFaaaa | Set service filename aaa (ASCII file name, extension always 102 dec) |
+| SGhhaaa… | Set the LCD to the text message (aaa…) of length hh (hex, max 16). If length N is 0 then clear display. |
+| SIppx | Set the port pin 'pp' to the value 'x'. |
+| SKz | Acknowledge the Lock-Step event X so the next autonomous operation can be done (0 - poll, 1 - read, 2 - debit) |
+| SLxy | Enable/Disable (y=1 enable, y=0 disable) a Lock-Step state. (x=0 for Arrival, 1 for Read, 2 for Debit). Will reset current Lock-Step status |
+| SMhhhh | Set debit amount (hhhh hex number in hundredth of a unit) |
+| SNx | Set the coprocessor number to read pages from (x=0 for DS1963S coprocessor or x=1 for DS1961S coprocessor) |
+| SPhh | Set the coprocessor page to read with the GP command (hh hex page number) |
+| SR | Soft Reset of eCash processor, will get a reset event when complete |
+| SShh | Play beep (Sound) with (hh hex number of beeps) |
+| STxb | Toggle port x bit b, where x and b are 4-bit ascii-encoded hex nibbles. |
+| SUhh | Set the user token page to read (hh page hex number) |
+| SYhh | Set the debit timeout value in hh seconds |
 
 Note that the Status State below does not contain all of the state information. State information that can be read directly was omitted (e.g. GV for get version).
 
 Table 11. Status State
 
-| Designator   |   Length (hex) | Example Data (hex)   | Description                                                                                     |
-|--------------|----------------|----------------------|-------------------------------------------------------------------------------------------------|
-| A            |             02 | 01                   | Autonomous operation mode flags (1 ASCII encoded hex byte) (See Table 1)                        |
-| C            |             01 | 1                    | CRC16 enable flag (1 enabled, 0 disabled)                                                       |
-| D            |             02 | 64                   | Time of last debit in milliseconds                                                              |
-| F            |             04 | ABCD                 | ASCII Service filename                                                                          |
-| G            |             10 | eCash Demo V0.8      | Current LCD text message                                                                        |
-| L            |             02 | 0102                 | Lock-step acknowledge flags (see Table 7)                                                       |
-| M            |             06 | 020000               | Amount to debit composed of 3 ASCII-encoded hex bytes, representing amount to debit (LSB first) |
-| N            |             01 | 0                    | Coprocessor number selected (0=DS1963S or 1=DS1961S)                                            |
-| P            |             02 | 01                   | Page number to read from the current coprocessor                                                |
-| T            |             02 | 32                   | Port and bit number for the I/O pulse (1 ASCII encoded hex byte)                                |
-| U            |             02 | 08                   | Page number to read from user Token                                                             |
-| W            |             10 | 1800000000001122     | Coprocessor ROM ID                                                                              |
-| Y            |             02 | 10                   | Debit timeout in seconds                                                                        |
-| Z            |             02 | 01                   | Status flags (see Table 8)                                                                      |
+| Designator | Length (hex) | Example Data (hex) | Description |
+| - | - | - | - |
+| A | 02 | 01 | Autonomous operation mode flags (1 ASCII encoded hex byte) (See Table 1) |
+| C | 01 | 1 | CRC16 enable flag (1 enabled, 0 disabled) |
+| D | 02 | 64 | Time of last debit in milliseconds |
+| F | 04 | ABCD | ASCII Service filename |
+| G | 10 | eCash Demo V0.8 | Current LCD text message |
+| L | 02 | 0102 | Lock-step acknowledge flags (see Table 7) |
+| M | 06 | 020000 | Amount to debit composed of 3 ASCII-encoded hex bytes, representing amount to debit (LSB first) |
+| N | 01 | 0 | Coprocessor number selected (0=DS1963S or 1=DS1961S) |
+| P | 02 | 01 | Page number to read from the current coprocessor |
+| T | 02 | 32 | Port and bit number for the I/O pulse (1 ASCII encoded hex byte) |
+| U | 02 | 08 | Page number to read from user Token |
+| W | 10 | 1800000000001122 | Coprocessor ROM ID |
+| Y | 02 | 10 | Debit timeout in seconds |
+| Z | 02 | 01 | Status flags (see Table 8) |
 
 Table 12. Acknowledge Flags
 
-|   Flag (bit position) | Description      |
-|-----------------------|------------------|
-|                     0 | Ack_PollEnabled  |
-|                     1 | Ack_PollWaiting  |
-|                     2 | Ack_ReadEnabled  |
-|                     3 | Ack_ReadWaiting  |
-|                     4 | Ack_DebitEnabled |
-|                     5 | Ack_DebitWaiting |
-|                     6 | Don't Care       |
-|                     7 | Don't Care       |
+| Flag (bit position) | Description |
+| - | - |
+| 0 | Ack_PollEnabled |
+| 1 | Ack_PollWaiting |
+| 2 | Ack_ReadEnabled |
+| 3 | Ack_ReadWaiting |
+| 4 | Ack_DebitEnabled |
+| 5 | Ack_DebitWaiting |
+| 6 | Don't Care |
+| 7 | Don't Care |
 
 Table 13. Status Flags
 
-|   Flag (bit position) | Description        |
-|-----------------------|--------------------|
-|                     0 | Stat_Poll          |
-|                     1 | Stat_Read          |
-|                     2 | Stat_DebitCert     |
-|                     3 | Stat_UpdateToken   |
-|                     4 | Stat_Verify        |
-|                     5 | Stat_WaitUntilGone |
-|                     6 | Don't Care         |
-|                     7 | Don't Care         |
+| Flag (bit position) | Description |
+| - | - |
+| 0 | Stat_Poll |
+| 1 | Stat_Read |
+| 2 | Stat_DebitCert |
+| 3 | Stat_UpdateToken |
+| 4 | Stat_Verify |
+| 5 | Stat_WaitUntilGone |
+| 6 | Don't Care |
+| 7 | Don't Care |
 
 ## Table 14. Events
 
-| Code   | Operation Description                                                                     | Length + Data Payload Format                                         |
-|--------|-------------------------------------------------------------------------------------------|----------------------------------------------------------------------|
-| R      | Soft reset complete                                                                       | 00                                                                   |
-| A      | 1-Wire arrival reporting, data is ROM                                                     | 10RRRRRRRRRRRRRRRR                                                   |
-| L      | 1-Wire departure reporting, data is ROM                                                   | 10RRRRRRRRRRRRRRRR                                                   |
-| U      | Automatic read of select pages from user                                                  | 40AA55AA55AA55AA55AA55AA55AA5 5AA55AA55AA55AA55AA55AA55AA55 AA55AA55 |
-| S      | Authenticated raw service data (8 bytes)                                                  | 10CTCMCMMBMBMBIDID                                                   |
-| M      | Authenticated monetary balance service data                                               | 06MBMBMB                                                             |
-| D      | Debited final balance                                                                     | 06MBMBMB                                                             |
-| I      | IO bit pulse after completion of D. (If D is not set then pulse on completion of S or M). | 00                                                                   |
-| C      | Status displayed on LCD, length variable                                                  | 0155                                                                 |
-| E      | Error (see Table 10)                                                                      | 010A                                                                 |
+| Code | Operation Description | Length + Data Payload Format |
+| - | - | - |
+| R | Soft reset complete | 00 |
+| A | 1-Wire arrival reporting, data is ROM | 10RRRRRRRRRRRRRRRR |
+| L | 1-Wire departure reporting, data is ROM | 10RRRRRRRRRRRRRRRR |
+| U | Automatic read of select pages from user | 40AA55AA55AA55AA55AA55AA55AA5 5AA55AA55AA55AA55AA55AA55AA55 AA55AA55 |
+| S | Authenticated raw service data (8 bytes) | 10CTCMCMMBMBMBIDID |
+| M | Authenticated monetary balance service data | 06MBMBMB |
+| D | Debited final balance | 06MBMBMB |
+| I | IO bit pulse after completion of D. (If D is not set then pulse on completion of S or M). | 00 |
+| C | Status displayed on LCD, length variable | 0155 |
+| E | Error (see Table 10) | 010A |
 
 ## Table 15. Error Codes
 
-| Code (hex)   | Description                                                    |
-|--------------|----------------------------------------------------------------|
-| 01           | No valid token found during poll                               |
-| 02           | Tear occurred, the device contents have not changed            |
-| 03           | Tear occurred, the device contents are in an unknown state     |
-| 04           | Tear occurred, but a fix has been applied. Retry verification. |
-| 05           | Failed to erase coprocessor scratchpad.                        |
-| 06           | Failed to find account file                                    |
-| 07           | Failed to get challenge from coprocessor                       |
-| 08           | During Read: Failed to issue challenge to token                |
-| 09           | During Verify: Failed to issue challenge to token              |
-| 0A           | Failed to read token's account data, or data is bad            |
-| 0B           | Failed to compute the UTS                                      |
-| 0C           | Device failed authentication                                   |
-| 0D           | Money file signature failed validation                         |
-| 0E           | Failed to update the device                                    |
-| 0F           | Insufficient funds for debit.                                  |
-| 10           | Failed to erase scratchpad.                                    |
+| Code (hex) | Description |
+| - | - |
+| 01 | No valid token found during poll |
+| 02 | Tear occurred, the device contents have not changed |
+| 03 | Tear occurred, the device contents are in an unknown state |
+| 04 | Tear occurred, but a fix has been applied. Retry verification. |
+| 05 | Failed to erase coprocessor scratchpad. |
+| 06 | Failed to find account file |
+| 07 | Failed to get challenge from coprocessor |
+| 08 | During Read: Failed to issue challenge to token |
+| 09 | During Verify: Failed to issue challenge to token |
+| 0A | Failed to read token's account data, or data is bad |
+| 0B | Failed to compute the UTS |
+| 0C | Device failed authentication |
+| 0D | Money file signature failed validation |
+| 0E | Failed to update the device |
+| 0F | Insufficient funds for debit. |
+| 10 | Failed to erase scratchpad. |
 
 ## Example Responses:
 

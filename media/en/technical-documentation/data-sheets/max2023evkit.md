@@ -7,17 +7,17 @@ This document provides a list of test equipment required to evaluate the device,
 
 cdma2000 is a registered trademark of Telecommunications Industry Association.
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                               |
-|----------------------|-------|---------------------------------------------------------------------------|
-| C1, C6, C7, C10, C13 |     5 | 22pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H220J         |
-| C2, C5, C8, C11, C12 |     5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K       |
-| C3                   |     1 | 8pF ±0.25pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H8ROC       |
-| C9                   |     1 | 2pF ±0.1pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H2ROB        |
-| C14-C25              |     0 | Not installed                                                             |
-| J1-J6                |     6 | PCB edge-mounted SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
-| J7, J8               |     2 | Headers 1 x 3 (0.100 spacing 0.062in thick board)                         |
-| L1-L4                |     0 | Not installed                                                             |
-| R1                   |     1 | 432 Ω ±1% resistor (0402) Any                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6, C7, C10, C13 | 5 | 22pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H220J |
+| C2, C5, C8, C11, C12 | 5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C3 | 1 | 8pF ±0.25pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H8ROC |
+| C9 | 1 | 2pF ±0.1pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H2ROB |
+| C14-C25 | 0 | Not installed |
+| J1-J6 | 6 | PCB edge-mounted SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| J7, J8 | 2 | Headers 1 x 3 (0.100 spacing 0.062in thick board) |
+| L1-L4 | 0 | Not installed |
+| R1 | 1 | 432 Ω ±1% resistor (0402) Any |
 
 <!-- image -->
 
@@ -33,31 +33,31 @@ cdma2000 is a registered trademark of Telecommunications Industry Association.
 
 ## Ordering Information
 
-| PART          | TEMP RANGE     | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2023EVKIT+ | -40°C to +85°C | 36 QFN-EP*   |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2023EVKIT+ | -40°C to +85°C | 36 QFN-EP* |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R2            |     1 | 562 Ω ±1% resistor (0402) Any                                                                                                                                                                                                              |
-| R3            |     1 | 301 Ω ±1% resistor (0402) Any                                                                                                                                                                                                              |
-| R4-R11        |     0 | Not installed                                                                                                                                                                                                                              |
-| TP1           |     1 | Large test point for 0.062in PCB (red) Mouser 151-107-RC                                                                                                                                                                                   |
-| TP2           |     1 | Large test point for 0.062in PCB (black) Mouser 151-103-RC                                                                                                                                                                                 |
-| TP3, TP4      |     2 | Large test point for 0.062in PCB (white) Mouser 151-101-RC                                                                                                                                                                                 |
-| U1            |     1 | Mod/Demod IC (6mm x 6mm, 36-pin QFN exposed paddle) Maxim MAX2023ETX+ Note: U1 has an exposed paddle conductor that requires it to be solder attached to a grounded pad on the circuit board to ensure a proper electrical/thermal design. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 562 Ω ±1% resistor (0402) Any |
+| R3 | 1 | 301 Ω ±1% resistor (0402) Any |
+| R4-R11 | 0 | Not installed |
+| TP1 | 1 | Large test point for 0.062in PCB (red) Mouser 151-107-RC |
+| TP2 | 1 | Large test point for 0.062in PCB (black) Mouser 151-103-RC |
+| TP3, TP4 | 2 | Large test point for 0.062in PCB (white) Mouser 151-101-RC |
+| U1 | 1 | Mod/Demod IC (6mm x 6mm, 36-pin QFN exposed paddle) Maxim MAX2023ETX+ Note: U1 has an exposed paddle conductor that requires it to be solder attached to a grounded pad on the circuit board to ensure a proper electrical/thermal design. |
 
 ## MAX2023 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE                   |
-|------------|--------------|---------------------------|
-| Johnson    | 507-833-8822 | www.johnsoncomponents.com |
-| M/A-COM    | 800-366-2266 | www.macom.com             |
-| Murata     | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| M/A-COM | 800-366-2266 | www.macom.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX2023 when contacting these component suppliers.
 

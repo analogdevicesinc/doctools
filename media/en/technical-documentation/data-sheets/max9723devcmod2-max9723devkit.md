@@ -17,17 +17,17 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX9723DEVCMODU+
 
-| PART           |   QTY | DESCRIPTION                                  |
-|----------------|-------|----------------------------------------------|
-| MAX9723DEVKIT+ |     1 | MAX9723D EV kit                              |
-| CMODUSB+       |     1 | System command module (USB serial interface) |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX9723DEVKIT+ | 1 | MAX9723D EV kit |
+| CMODUSB+ | 1 | System command module (USB serial interface) |
 
 ## MAX9723DEVCMOD2+
 
-| PART           |   QTY | DESCRIPTION                                     |
-|----------------|-------|-------------------------------------------------|
-| MAX9723DEVKIT+ |     1 | MAX9723D EV kit                                 |
-| CMOD232+       |     1 | System command module (RS-232 serial interface) |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX9723DEVKIT+ | 1 | MAX9723D EV kit |
+| CMOD232+ | 1 | System command module (RS-232 serial interface) |
 
 ## Features
 
@@ -40,10 +40,10 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART      | TYPE                                   | INTERFACE         |
-|-----------|----------------------------------------|-------------------|
-| EV kit    | User-supplied I 2 C interface          | MAX9723DEVKIT +   |
-| EV system | CMODUSB+ USB interface board           | MAX9723DEVCMODU + |
+| PART | TYPE | INTERFACE |
+| - | - | - |
+| EV kit | User-supplied I 2 C interface | MAX9723DEVKIT + |
+| EV system | CMODUSB+ USB interface board | MAX9723DEVCMODU + |
 | EV system | CMOD232+ RS-232 serial-interface board | MAX9723DEVCMOD2 + |
 
 Note: The MAX9723D EV kit software is included with the MAX9723D EV kit, but is designed for use with the complete EV system. The EV system includes a Maxim system command module (CMODUSB+ or CMOD232+) and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim system command module.
@@ -52,11 +52,11 @@ Note: The MAX9723D EV kit software is included with the MAX9723D EV kit, but is 
 
 ## MAX9723DEVKIT+
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                        |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1, C9, C10   |     3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Murata GRM188R71C104K                                                                             |
-| C2, C3, C6    |     3 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K TDK C1608X7R1C105K Murata GRM188R61A105K                                                            |
-| C4, C5        |     2 | 0.47µF ±10%, X7R ceramic capacitors (0603) TDK C1608X7R1A474K (10V) Murata GRM188R71E474KA12D (25V) Murata GRM188R71C747KA88 (16V) Kemet C0603C474K9RAC7867 (6.3V) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C9, C10 | 3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Murata GRM188R71C104K |
+| C2, C3, C6 | 3 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K TDK C1608X7R1C105K Murata GRM188R61A105K |
+| C4, C5 | 2 | 0.47µF ±10%, X7R ceramic capacitors (0603) TDK C1608X7R1A474K (10V) Murata GRM188R71E474KA12D (25V) Murata GRM188R71C747KA88 (16V) Kemet C0603C474K9RAC7867 (6.3V) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -68,17 +68,17 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX9723DEVKIT+
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| J1            |     1 | 2 x 10 right-angle receptacle                                     |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                     |
-| PJ1           |     1 | 3.5mm stereo jack (SMT, lead free, and RoHS) CUI Inc. SJ-3523-SMT |
-| R1, R2        |     2 | 10k Ω ±1% resistors (0603) lead free                              |
-| R3, R6        |     2 | 22.1k Ω ±1% resistors (0603) lead free                            |
-| R4, R5        |     2 | 47.5k Ω ±1% resistors (0603) lead free                            |
-| U1            |     1 | MAX9723DETE+ (16-pin TQFN) Stereo DirectDrive headphone amplifier |
-| -             |     3 | Shunts                                                            |
-| -             |     1 | MAX9723D EV kit PCB                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 2 x 10 right-angle receptacle |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| PJ1 | 1 | 3.5mm stereo jack (SMT, lead free, and RoHS) CUI Inc. SJ-3523-SMT |
+| R1, R2 | 2 | 10k Ω ±1% resistors (0603) lead free |
+| R3, R6 | 2 | 22.1k Ω ±1% resistors (0603) lead free |
+| R4, R5 | 2 | 47.5k Ω ±1% resistors (0603) lead free |
+| U1 | 1 | MAX9723DETE+ (16-pin TQFN) Stereo DirectDrive headphone amplifier |
+| - | 3 | Shunts |
+| - | 1 | MAX9723D EV kit PCB |
 
 ## Quick Start
 
@@ -100,23 +100,23 @@ Follow the steps below to verify board operation. Caution: Do not turn on the po
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| Keystone   | 800-221-5510 | www.keyelco.com       |
-| Murata     | 770-436-1300 | www.murata.com        |
-| TDK        | 847-703-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Keystone | 800-221-5510 | www.keyelco.com |
+| Murata | 770-436-1300 | www.murata.com |
+| TDK | 847-703-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9723D when contacting these component suppliers.
 
 ## MAX9723D EV Kit Files
 
-| FILE                     | DESCRIPTION                                |
-|--------------------------|--------------------------------------------|
-| INSTALL.EXE              | Installs the EV kit files on your computer |
-| MAX9723V03.EXE           | Application program                        |
-| TROUBLESHOOTING_USB. PDF | USB driver installation help file          |
-| FTD2XX.INF               | USB device driver file                     |
-| UNINST.INI               | Uninstall the EV kit software              |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9723V03.EXE | Application program |
+| TROUBLESHOOTING_USB. PDF | USB driver installation help file |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstall the EV kit software |
 
 - 2) Install the MAX9723D EV kit software on your computer by running the INSTALL.EXE program inside the temporary folder. The program files are copied and icons are created in the Windows Start | Programs menu.
 - 3) Carefully connect the system command module to the EV kit by aligning the 20-pin connector of the MAX9723D EV kit with the 20-pin header of the Maxim system command module interface board.
@@ -140,13 +140,13 @@ Note: Indicate that you are using the MAX9723D when contacting these component s
 
 ## Table 1. MAX9723 Slave Address
 
-| VERSION   | MAX9723 SLAVE ADDRESS   | MAX9723 SLAVE ADDRESS   | MAX9723 SLAVE ADDRESS   | MAX9723 SLAVE ADDRESS   | MAX9723 SLAVE ADDRESS   | MAX9723 SLAVE ADDRESS   | MAX9723 SLAVE ADDRESS   | MAX9723 SLAVE ADDRESS   |
-|-----------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|
-| VERSION   | A6                      | A5                      | A4                      | A3                      | A2                      | A1                      | A0                      | R/ W                    |
-| MAX9723A  | 1                       | 0                       | 0                       | 1                       | 1                       | 0                       | 0                       | X                       |
-| MAX9723B  | 1                       | 0                       | 0                       | 1                       | 1                       | 0                       | 1                       | X                       |
-| MAX9723C  | 1                       | 0                       | 0                       | 1                       | 1                       | 0                       | 0                       | X                       |
-| MAX9723D* | 1                       | 0                       | 0                       | 1                       | 1                       | 0                       | 1                       | X                       |
+| VERSION | MAX9723 SLAVE ADDRESS | MAX9723 SLAVE ADDRESS | MAX9723 SLAVE ADDRESS | MAX9723 SLAVE ADDRESS | MAX9723 SLAVE ADDRESS | MAX9723 SLAVE ADDRESS | MAX9723 SLAVE ADDRESS | MAX9723 SLAVE ADDRESS |
+| - | - | - | - | - | - | - | - | - |
+| VERSION | A6 | A5 | A4 | A3 | A2 | A1 | A0 | R/ W |
+| MAX9723A | 1 | 0 | 0 | 1 | 1 | 0 | 0 | X |
+| MAX9723B | 1 | 0 | 0 | 1 | 1 | 0 | 1 | X |
+| MAX9723C | 1 | 0 | 0 | 1 | 1 | 0 | 0 | X |
+| MAX9723D* | 1 | 0 | 0 | 1 | 1 | 0 | 1 | X |
 
 *EV kit IC version.
 
@@ -186,12 +186,12 @@ Figure 3. Gain Range Checkbox and Gain Setting Slide Bar for MAX9723 Gain Adjust
 
 ## Table 2. MAX9723 Gain Range
 
-| VERSION   | GAIN RANGE (dB)   |
-|-----------|-------------------|
-| MAX9723A  | -5 or 0           |
-| MAX9723B  | -5 or 0           |
-| MAX9723C  | +1 or +6          |
-| MAX9723D* | +1 or +6          |
+| VERSION | GAIN RANGE (dB) |
+| - | - |
+| MAX9723A | -5 or 0 |
+| MAX9723B | -5 or 0 |
+| MAX9723C | +1 or +6 |
+| MAX9723D* | +1 or +6 |
 
 *EV kit IC version.
 
@@ -245,14 +245,14 @@ must not exceed 1/2 (a ratio of 1/3 is recommended). The switch that shorts BB\_
 
 ## Table 3. BassMax Gain Examples-R5 (R4) = 47k Ω
 
-|   R6 (R3) (k Ω ) |   AV GAIN (dB) |
-|------------------|----------------|
-|               39 |           20.6 |
-|               33 |           15.1 |
-|               27 |           11.3 |
-|               22 |            8.8 |
-|               15 |            5.7 |
-|               10 |            3.7 |
+| R6 (R3) (k Ω ) | AV GAIN (dB) |
+| - | - |
+| 39 | 20.6 |
+| 33 | 15.1 |
+| 27 | 11.3 |
+| 22 | 8.8 |
+| 15 | 5.7 |
+| 10 | 3.7 |
 
 Note: Reference designators in parenthesis indicate rightchannel components.
 
@@ -274,15 +274,15 @@ f POLE is the frequency that the gain boost begins to roll off. fZERO is the fre
 
 ## Table 4. BassMax Pole and Zero Examples for a Gain Boost of 8.8dB-R5 (R4) = 47k Ω and R6 (R3) = 22k Ω
 
-|   C9 (C10) (nF) |   f POLE (Hz) |   f ZERO (Hz) |
-|-----------------|---------------|---------------|
-|             100 |            38 |           106 |
-|              82 |            47 |           130 |
-|              68 |            56 |           156 |
-|              56 |            68 |           190 |
-|              47 |            81 |           230 |
-|              22 |           174 |           490 |
-|              10 |           384 |          1060 |
+| C9 (C10) (nF) | f POLE (Hz) | f ZERO (Hz) |
+| - | - | - |
+| 100 | 38 | 106 |
+| 82 | 47 | 130 |
+| 68 | 56 | 156 |
+| 56 | 68 | 190 |
+| 47 | 81 | 230 |
+| 22 | 174 | 490 |
+| 10 | 384 | 1060 |
 
 Note: Reference designators in parenthesis indicate rightchannel components. Simply substitute R4 for R5, R3 for R6, and C10 for C9 for right-channel equations.
 
@@ -344,10 +344,10 @@ The MAX9723 features a shutdown mode to reduce power consumption and extend batt
 
 ## Table 5. Hardware Shutdown Selection
 
-| JU3   | FUNCTION         |
-|-------|------------------|
-| 1-2*  | Normal operation |
-| 2-3   | Power-down mode  |
+| JU3 | FUNCTION |
+| - | - |
+| 1-2* | Normal operation |
+| 2-3 | Power-down mode |
 
 ## User-Supplied I 2 C Interface
 

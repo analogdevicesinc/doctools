@@ -15,25 +15,25 @@ Order the EV system for comprehensive evaluation of the MAX1247 or MAX1246 using
 
 ## MAX1246/MAX1247 EV Kits \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                   |
-|--------------------|-------|---------------------------------------------------------------|
-| C1, C7-C10         |     5 | 0.01µF ceramic surface-mount capacitors                       |
-| C2, C4, C6, C11    |     4 | 0.1µF ceramic surface-mount capacitors                        |
-| C13                |     1 | 0.1µF ceramic surface-mount capacitor (MAX1247 EV kit only)   |
-| C3                 |     1 | 4.7µF surface-mount tantalum capacitor                        |
-| C5                 |     1 | 10µF surface-mount tantalum capacitor                         |
-| C12                |     1 | 0.047µF ceramic surface-mount capacitor (MAX1247 EV kit only) |
-| H1                 |     1 | 10-pin header                                                 |
-| J1                 |     1 | 2 x 20 header                                                 |
-| JU1, JU2, JU5, JU6 |     4 | 2-pin headers                                                 |
-| R1-R4              |     4 | 1k W , 5% surface-mount resistors                             |
-| R5                 |     1 | 100 W , 5% surface-mount resistor                             |
-| R6, R7             |     2 | 1M W , 5% surface-mount resistors                             |
-| U1                 |     1 | MAX1247BCEE or MAX1246BCEE                                    |
-| U2                 |     1 | MAX872CSA (MAX1247 EV kit only)                               |
-| U3                 |     1 | MAX393CSE                                                     |
-| U4                 |     1 | MAX495CSA                                                     |
-| None               |     1 | Printed circuit board                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7-C10 | 5 | 0.01µF ceramic surface-mount capacitors |
+| C2, C4, C6, C11 | 4 | 0.1µF ceramic surface-mount capacitors |
+| C13 | 1 | 0.1µF ceramic surface-mount capacitor (MAX1247 EV kit only) |
+| C3 | 1 | 4.7µF surface-mount tantalum capacitor |
+| C5 | 1 | 10µF surface-mount tantalum capacitor |
+| C12 | 1 | 0.047µF ceramic surface-mount capacitor (MAX1247 EV kit only) |
+| H1 | 1 | 10-pin header |
+| J1 | 1 | 2 x 20 header |
+| JU1, JU2, JU5, JU6 | 4 | 2-pin headers |
+| R1-R4 | 4 | 1k W , 5% surface-mount resistors |
+| R5 | 1 | 100 W , 5% surface-mount resistor |
+| R6, R7 | 2 | 1M W , 5% surface-mount resistors |
+| U1 | 1 | MAX1247BCEE or MAX1246BCEE |
+| U2 | 1 | MAX872CSA (MAX1247 EV kit only) |
+| U3 | 1 | MAX393CSE |
+| U4 | 1 | MAX495CSA |
+| None | 1 | Printed circuit board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Features
 
@@ -46,26 +46,26 @@ Order the EV system for comprehensive evaluation of the MAX1247 or MAX1246 using
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART               | TEMP. RANGE   | PIN-PACKAGE   |
-|--------------------|---------------|---------------|
-| MAX1246 EVKIT-QSOP | 0°C to +70°C  | Surface Mount |
-| MAX1246EVL11-QSOP  | 0°C to +70°C  | Surface Mount |
-| MAX1247 EVKIT-QSOP | 0°C to +70°C  | Surface Mount |
-| MAX1247EVL11-QSOP  | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX1246 EVKIT-QSOP | 0°C to +70°C | Surface Mount |
+| MAX1246EVL11-QSOP | 0°C to +70°C | Surface Mount |
+| MAX1247 EVKIT-QSOP | 0°C to +70°C | Surface Mount |
+| MAX1247EVL11-QSOP | 0°C to +70°C | Surface Mount |
 
 ## MAX1246EVL11 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-|   QTY | DESCRIPTION                       |
-|-------|-----------------------------------|
-|     1 | MAX1246EVKIT-QSOP                 |
-|     1 | 68L11D m C MODULE (68L11D MODULE) |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MAX1246EVKIT-QSOP |
+| 1 | 68L11D m C MODULE (68L11D MODULE) |
 
 ## MAX1247EVL11 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-|   QTY | DESCRIPTION                       |
-|-------|-----------------------------------|
-|     1 | MAX1247EVKIT-QSOP                 |
-|     1 | 68L11D m C MODULE (68L11D MODULE) |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MAX1247EVKIT-QSOP |
+| 1 | 68L11D m C MODULE (68L11D MODULE) |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Stand-Alone EV Kits
 
@@ -94,14 +94,14 @@ A single program, 'MAX1247', is used for both the MAX1246 and the MAX1247 EV sys
 
 ## Table 1.  Default Jumper Settings
 
-| JUMPER   | MAX1246 JUMPER STATE   | MAX1247 JUMPER STATE   | FUNCTION                          |
-|----------|------------------------|------------------------|-----------------------------------|
-| JU1      | Closed                 | Closed                 | Drive SHDN pin                    |
-| JU2      | Open                   | Closed                 | See Table 2                       |
-| JU3      | Closed (trace)         | Closed (trace)         | Bypass supply-current measurement |
-| JU4      | Closed (trace)         | Closed (trace)         | Drive COM pin                     |
-| JU5      | Open                   | Closed                 | See Table 2                       |
-| JU6      | Open                   | Open                   | VREF not connected to V DD        |
+| JUMPER | MAX1246 JUMPER STATE | MAX1247 JUMPER STATE | FUNCTION |
+| - | - | - | - |
+| JU1 | Closed | Closed | Drive SHDN pin |
+| JU2 | Open | Closed | See Table 2 |
+| JU3 | Closed (trace) | Closed (trace) | Bypass supply-current measurement |
+| JU4 | Closed (trace) | Closed (trace) | Drive COM pin |
+| JU5 | Open | Closed | See Table 2 |
+| JU6 | Open | Open | VREF not connected to V DD |
 
 - 7) The program will ask which port the µC module is connected to. Press the space bar until the correct PC serial port is highlighted, then press ENTER. The program will be in terminal-emulation mode.
 - 8) Turn on the power for the m C module. The m C module will display its logon banner and test its RAM.
@@ -118,20 +118,20 @@ A single program, 'MAX1247', is used for both the MAX1246 and the MAX1247 EV sys
 
 Table 2.  Jumper Settings
 
-| JUMPER   | STATE   | FUNCTION                                                                                                                            |
-|----------|---------|-------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed  | Drive SHDN pin with pin 34 of the µC module.                                                                                        |
-| JU1      | Open    | Force SHDN to float.                                                                                                                |
-| JU2 JU2  | Closed  | REFADJ = V DD . Disable the internal reference buffer (see JU5 and JU6 settings).                                                   |
-| JU2 JU2  | Open    | REFADJ = Open. Enable the internal reference buffer. Refer to the MAX1246/MAX1247 data sheet for additional information.            |
-| JU3      | Closed  | Current-sense jumper (in series with V DD )                                                                                         |
-| JU3      | Open    | Do not operate the kit with JU3 open. Supply current may be measured by cutting JU3 open and connecting a current meter across JU3. |
-| JU4      | Closed  | Drive the COM pin with buffer U4.                                                                                                   |
-| JU4      | Open    | COM disconnected from U4; COM must be driven directly by the user.                                                                  |
-| JU5*     | Closed  | VREF = MAX872 reference (MAX872 not supplied with MAX1246 EV kit).                                                                  |
-| JU5*     | Open    | MAX872 disconnected from the MAX1247's VREF input.                                                                                  |
-| JU6*     | Closed  | VREF = V DD                                                                                                                         |
-| JU6*     | Open    | V DD disconnected from the VREF input.                                                                                              |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Closed | Drive SHDN pin with pin 34 of the µC module. |
+| JU1 | Open | Force SHDN to float. |
+| JU2 JU2 | Closed | REFADJ = V DD . Disable the internal reference buffer (see JU5 and JU6 settings). |
+| JU2 JU2 | Open | REFADJ = Open. Enable the internal reference buffer. Refer to the MAX1246/MAX1247 data sheet for additional information. |
+| JU3 | Closed | Current-sense jumper (in series with V DD ) |
+| JU3 | Open | Do not operate the kit with JU3 open. Supply current may be measured by cutting JU3 open and connecting a current meter across JU3. |
+| JU4 | Closed | Drive the COM pin with buffer U4. |
+| JU4 | Open | COM disconnected from U4; COM must be driven directly by the user. |
+| JU5* | Closed | VREF = MAX872 reference (MAX872 not supplied with MAX1246 EV kit). |
+| JU5* | Open | MAX872 disconnected from the MAX1247's VREF input. |
+| JU6* | Closed | VREF = V DD |
+| JU6* | Open | V DD disconnected from the VREF input. |
 
 *Note: Jumpers JU5 and JU6 should not both be closed.
 
@@ -171,39 +171,39 @@ Listing 1 shows an example of interfacing the MAX1246/ MAX1247 to the 68HC11 pro
 
 ## Table 3.  Command Reference
 
-| KEY        | FUNCTION                                                                                                                                                                                                                                                     |
-|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 0, 1, 2, 3 | Enables or disables the corresponding input channel 0, 1, 2, or 3. The EV kit software scans all enabled channels.                                                                                                                                           |
-| C          | Displays the conversion results in decimal form.                                                                                                                                                                                                             |
-| D          | Delay between samples. Delays longer than one second are handled by the IBM PC; otherwise, the µC module handles the delay. Timing is approximate and should be verified with an oscilloscope.                                                               |
-| L          | Enables or disables data logging. If the -L command-line option was not specified, the L command prompts for a log-file name.                                                                                                                                |
-| O          | Oscilloscope demo. Samples are collected and discarded as fast as possible. Observe waveforms and timing with an oscilloscope.                                                                                                                               |
-| P          | Power-up delay. Timing is approximate and should be verified with an oscilloscope. When using an external refer- ence, power-up delay is not necessary and should be set to zero. Power-up delay is used regardless of which power-cycling mode is selected. |
-| S          | Samples one of the four inputs at high speed. The sampling rate is controlled by the P and D delays. Due to pro- gram overhead, the O and S commands operate at different rates. Timing should be verified with an oscilloscope.                             |
-| V          | Displays the conversion results in volts.                                                                                                                                                                                                                    |
-| F1         | Selects input scale (unipolar, bipolar, unipolar differential, bipolar differential) for all enabled channels. Disabled channels are unaffected.                                                                                                             |
-| F3         | Writes a marker into the data-log file.                                                                                                                                                                                                                      |
-| F4         | Measures the value of a user-applied COM voltage.                                                                                                                                                                                                            |
-| F5         | Changes the assumed value of VREF.                                                                                                                                                                                                                           |
-| F6         | Changes the assumed voltage at COM. Selecting G connects the COM pin to ground; selecting E connects the COM pin to the EXTCOM input pad.                                                                                                                    |
-| F7         | Internal clock mode                                                                                                                                                                                                                                          |
-| F8         | External clock mode                                                                                                                                                                                                                                          |
-| ,          | Selects power-down mode.                                                                                                                                                                                                                                     |
-| ALT+T      | Switches back to terminal mode.                                                                                                                                                                                                                              |
-| ALT+X      | Exits to DOS.                                                                                                                                                                                                                                                |
+| KEY | FUNCTION |
+| - | - |
+| 0, 1, 2, 3 | Enables or disables the corresponding input channel 0, 1, 2, or 3. The EV kit software scans all enabled channels. |
+| C | Displays the conversion results in decimal form. |
+| D | Delay between samples. Delays longer than one second are handled by the IBM PC; otherwise, the µC module handles the delay. Timing is approximate and should be verified with an oscilloscope. |
+| L | Enables or disables data logging. If the -L command-line option was not specified, the L command prompts for a log-file name. |
+| O | Oscilloscope demo. Samples are collected and discarded as fast as possible. Observe waveforms and timing with an oscilloscope. |
+| P | Power-up delay. Timing is approximate and should be verified with an oscilloscope. When using an external refer- ence, power-up delay is not necessary and should be set to zero. Power-up delay is used regardless of which power-cycling mode is selected. |
+| S | Samples one of the four inputs at high speed. The sampling rate is controlled by the P and D delays. Due to pro- gram overhead, the O and S commands operate at different rates. Timing should be verified with an oscilloscope. |
+| V | Displays the conversion results in volts. |
+| F1 | Selects input scale (unipolar, bipolar, unipolar differential, bipolar differential) for all enabled channels. Disabled channels are unaffected. |
+| F3 | Writes a marker into the data-log file. |
+| F4 | Measures the value of a user-applied COM voltage. |
+| F5 | Changes the assumed value of VREF. |
+| F6 | Changes the assumed voltage at COM. Selecting G connects the COM pin to ground; selecting E connects the COM pin to the EXTCOM input pad. |
+| F7 | Internal clock mode |
+| F8 | External clock mode |
+| , | Selects power-down mode. |
+| ALT+T | Switches back to terminal mode. |
+| ALT+X | Exits to DOS. |
 
 Table 4.  Command-Line Options when Starting Software
 
-| COMMAND    | FUNCTION                                                                    |
-|------------|-----------------------------------------------------------------------------|
-| FASTPD     | Enables the fast power-down mode for the MAX1246.                           |
-| 1          | Defaults to COM1 PC serial port.                                            |
-| 2          | Defaults to COM2 PC serial port.                                            |
-| MONO       | For use with monochrome or LCD display.                                     |
+| COMMAND | FUNCTION |
+| - | - |
+| FASTPD | Enables the fast power-down mode for the MAX1246. |
+| 1 | Defaults to COM1 PC serial port. |
+| 2 | Defaults to COM2 PC serial port. |
+| MONO | For use with monochrome or LCD display. |
 | -Lfilename | Opens file filename for data logging and enables the data-logging commands. |
-| VREF vvv   | Specifies the actual measured volt- age at the VREF pin (nominally 2.5V).   |
-| COM vvv    | Specifies the voltage at the COM pin.                                       |
-| ?          | Lists command-line options.                                                 |
+| VREF vvv | Specifies the actual measured volt- age at the VREF pin (nominally 2.5V). |
+| COM vvv | Specifies the voltage at the COM pin. |
+| ? | Lists command-line options. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

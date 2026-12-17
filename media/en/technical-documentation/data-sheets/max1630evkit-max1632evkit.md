@@ -39,40 +39,40 @@ Battery Range:  5.2V to 20V (MAX1630)
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART             | TEMP. RANGE   | BOARD TYPE    |
-|------------------|---------------|---------------|
-| MAX1630 EVKIT-SO | 0°C to +70°C  | Surface Mount |
-| MAX1631 EVKIT-SO | 0°C to +70°C  | Surface Mount |
-| MAX1632 EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1630 EVKIT-SO | 0°C to +70°C | Surface Mount |
+| MAX1631 EVKIT-SO | 0°C to +70°C | Surface Mount |
+| MAX1632 EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Components Common to All Three EV Kits
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                  |
-|-----------------------|-------|------------------------------------------------------------------------------|
-| C1, C7, C21, C22, C25 |     5 | 0.1µF ceramic capacitors                                                     |
-| C2, C3, C12, C13, C20 |     5 | 220µF, 10V, low-ESR tantalum caps Sprague 594D227X0010D2T or 595D227X0010R2T |
-| C5, C6, C15, C16      |     4 | 10µF, 30V electrolytic capacitors Sanyo OS-CON 30SC10M                       |
-| C8                    |     1 | 4.7µF, 25V ceramic capacitor United Chemicon/Marcon THCR40E1E475Z            |
-| C9, C14               |     2 | 4.7µF, 16V tantalum capacitors Sprague 595D475X0016A2B                       |
-| C10, C18, C23         |     3 | 0.01µF ceramic capacitors                                                    |
-| C17                   |     1 | 0.22µF ceramic capacitor                                                     |
-| C19                   |     0 | Open                                                                         |
-| C24                   |     1 | 4.7µF, 35V tantalum capacitor Sprague 595D475X0035C2B or 5950475X0035B2B     |
-| D1, D5, D7, D8        |     4 | 1A, 40V Schottky diodes Nihon EC10QS04 or Motorola MBRS140T3                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7, C21, C22, C25 | 5 | 0.1µF ceramic capacitors |
+| C2, C3, C12, C13, C20 | 5 | 220µF, 10V, low-ESR tantalum caps Sprague 594D227X0010D2T or 595D227X0010R2T |
+| C5, C6, C15, C16 | 4 | 10µF, 30V electrolytic capacitors Sanyo OS-CON 30SC10M |
+| C8 | 1 | 4.7µF, 25V ceramic capacitor United Chemicon/Marcon THCR40E1E475Z |
+| C9, C14 | 2 | 4.7µF, 16V tantalum capacitors Sprague 595D475X0016A2B |
+| C10, C18, C23 | 3 | 0.01µF ceramic capacitors |
+| C17 | 1 | 0.22µF ceramic capacitor |
+| C19 | 0 | Open |
+| C24 | 1 | 4.7µF, 35V tantalum capacitor Sprague 595D475X0035C2B or 5950475X0035B2B |
+| D1, D5, D7, D8 | 4 | 1A, 40V Schottky diodes Nihon EC10QS04 or Motorola MBRS140T3 |
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                             |
-|--------------------------|-------|-------------------------------------------------------------------------|
-| D3                       |     1 | 100mA, 30V dual Schottky diode Central Semiconductor CMPSH-3A           |
-| D6                       |     1 | 200mA, 75V dual diode Central Semiconductor CMPD2838                    |
-| N1-N4                    |     4 | N-channel MOSFETs International Rectifier IRF7413 or Siliconix Si4410DY |
-| R1-R4                    |     4 | 2M Ω , 5% resistors                                                     |
-| R5, R8                   |     2 | 0.020 Ω , 1% resistors Dale WSL-2010-R020-F or IRC LR2010-01-R020-F     |
-| R6, R7, R10-R13, R15-R18 |     0 | Open                                                                    |
-| R9                       |     1 | 1k Ω , 5% resistor                                                      |
-| R14                      |     1 | 100k Ω , 5% resistor                                                    |
-| R19                      |     1 | 10 Ω , 5% resistor                                                      |
-| SW1                      |     1 | DIP-8 dip switch                                                        |
-| None                     |     1 | MAX1630/MAX1631/MAX1632 PC board                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D3 | 1 | 100mA, 30V dual Schottky diode Central Semiconductor CMPSH-3A |
+| D6 | 1 | 200mA, 75V dual diode Central Semiconductor CMPD2838 |
+| N1-N4 | 4 | N-channel MOSFETs International Rectifier IRF7413 or Siliconix Si4410DY |
+| R1-R4 | 4 | 2M Ω , 5% resistors |
+| R5, R8 | 2 | 0.020 Ω , 1% resistors Dale WSL-2010-R020-F or IRC LR2010-01-R020-F |
+| R6, R7, R10-R13, R15-R18 | 0 | Open |
+| R9 | 1 | 1k Ω , 5% resistor |
+| R14 | 1 | 100k Ω , 5% resistor |
+| R19 | 1 | 10 Ω , 5% resistor |
+| SW1 | 1 | DIP-8 dip switch |
+| None | 1 | MAX1630/MAX1631/MAX1632 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -82,62 +82,62 @@ Battery Range:  5.2V to 20V (MAX1630)
 
 ## MAX1630 EV Kit \_\_\_\_\_\_\_\_\_\_\_\_Additional Components
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                                       |
-|-------------------------------|-------|---------------------------------------------------------------------------------------------------|
-| C4                            |     1 | 2.2µF, 25V tantalum capacitor Sprague 595D225X0025B2B                                             |
-| C11                           |     0 | Open                                                                                              |
-| D2                            |     1 | 1A, 100V, fast-recovery diode Nihon EC11FS1 or Motorola MBRS1100T3                                |
-| D4                            |     0 | Open                                                                                              |
-| JU1, JU3-JU6, JU8, JU10, JU11 |     8 | 2-pin headers                                                                                     |
-| JU5                           |     1 | Shunt                                                                                             |
-| L2                            |     1 | 10µH power inductor Sumida CDRH125-100 (shielded) or Coiltronics UP2-100 or Coilcraft DO3316P-103 |
-| T1                            |     1 | 10µH, 1:4 transformer Transpower Technologies TTI-5902                                            |
-| U1                            |     1 | MAX1630 (SSOP-28) Maxim MAX1630CAI                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4 | 1 | 2.2µF, 25V tantalum capacitor Sprague 595D225X0025B2B |
+| C11 | 0 | Open |
+| D2 | 1 | 1A, 100V, fast-recovery diode Nihon EC11FS1 or Motorola MBRS1100T3 |
+| D4 | 0 | Open |
+| JU1, JU3-JU6, JU8, JU10, JU11 | 8 | 2-pin headers |
+| JU5 | 1 | Shunt |
+| L2 | 1 | 10µH power inductor Sumida CDRH125-100 (shielded) or Coiltronics UP2-100 or Coilcraft DO3316P-103 |
+| T1 | 1 | 10µH, 1:4 transformer Transpower Technologies TTI-5902 |
+| U1 | 1 | MAX1630 (SSOP-28) Maxim MAX1630CAI |
 
 ## MAX1632 EV Kit \_\_\_\_\_\_\_\_\_\_\_\_Additional Components
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                                       |
-|-------------------------------|-------|---------------------------------------------------------------------------------------------------|
-| C4                            |     0 | Open                                                                                              |
-| C11                           |     1 | 2.2µF, 25V tantalum capacitor Sprague 595D225X0025B2B                                             |
-| D4                            |     1 | 1A, 100V, fast-recovery diode Nihon EC11FS1 or Motorola MBRS1100T3                                |
-| L1                            |     1 | 10µH power inductor Sumida CDRH125-100 (shielded) or Coiltronics UP2-100 or Coilcraft DO3316P-103 |
-| T2                            |     1 | 10µH, 1:2.2 transformer Transpower Technologies TTI-5870                                          |
-| JU1, JU3-JU6, JU8, JU10, JU11 |     8 | 2-pin headers                                                                                     |
-| JU5                           |     1 | Shunt                                                                                             |
-| U1                            |     1 | MAX1632 (SSOP-28) Maxim MAX1632CAI                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4 | 0 | Open |
+| C11 | 1 | 2.2µF, 25V tantalum capacitor Sprague 595D225X0025B2B |
+| D4 | 1 | 1A, 100V, fast-recovery diode Nihon EC11FS1 or Motorola MBRS1100T3 |
+| L1 | 1 | 10µH power inductor Sumida CDRH125-100 (shielded) or Coiltronics UP2-100 or Coilcraft DO3316P-103 |
+| T2 | 1 | 10µH, 1:2.2 transformer Transpower Technologies TTI-5870 |
+| JU1, JU3-JU6, JU8, JU10, JU11 | 8 | 2-pin headers |
+| JU5 | 1 | Shunt |
+| U1 | 1 | MAX1632 (SSOP-28) Maxim MAX1632CAI |
 
 ## MAX1631 EV Kit \_\_\_\_\_\_\_\_\_\_\_\_Additional Components
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                        |
-|---------------|-------|----------------------------------------------------------------------------------------------------|
-| C4,C11        |     0 | Open                                                                                               |
-| D2,D4         |     0 | Open                                                                                               |
-| JU1,JU3-JU6   |     5 | 2-pin headers                                                                                      |
-| JU5           |     1 | Shunt                                                                                              |
-| JU10, JU11    |     2 | Short                                                                                              |
-| L1, L2        |     2 | 10µH power inductors Sumida CDRH125-100 (shielded) or Coiltronics UP2-100 or Coilcraft DO3316P-103 |
-| U1            |     1 | MAX1631 (SSOP-28) Maxim MAX1631CAI                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4,C11 | 0 | Open |
+| D2,D4 | 0 | Open |
+| JU1,JU3-JU6 | 5 | 2-pin headers |
+| JU5 | 1 | Shunt |
+| JU10, JU11 | 2 | Short |
+| L1, L2 | 2 | 10µH power inductors Sumida CDRH125-100 (shielded) or Coiltronics UP2-100 or Coilcraft DO3316P-103 |
+| U1 | 1 | MAX1631 (SSOP-28) Maxim MAX1631CAI |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER*               | PHONE          | FAX            |
-|-------------------------|----------------|----------------|
-| AVX                     | (803) 946-0690 | (803) 626-3123 |
-| Central Semiconductor   | (516) 435-1110 | (516) 435-1824 |
-| Coilcraft               | (847) 639-6400 | (847) 639-1469 |
-| Coiltronics             | (561) 241-7876 | (561) 241-9339 |
-| Dale-Vishay             | (402) 564-3131 | (402) 563-6418 |
+| SUPPLIER* | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Central Semiconductor | (516) 435-1110 | (516) 435-1824 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Coiltronics | (561) 241-7876 | (561) 241-9339 |
+| Dale-Vishay | (402) 564-3131 | (402) 563-6418 |
 | International Rectifier | (310) 322-3331 | (310) 322-3332 |
-| IRC                     | (512) 992-7900 | (512) 992-3377 |
-| Motorola                | (602) 303-5454 | (602) 994-6430 |
-| Nihon                   | (805) 867-2555 | (805) 867-2698 |
-| Sanyo                   | (619) 661-6835 | (619) 661-1055 |
-| Siliconix               | (408) 988-8000 | (408) 970-3950 |
-| Sprague                 | (603) 224-1961 | (603) 224-1430 |
-| Sprague/Sanyo           | (207) 324-4140 | (207) 324-7223 |
-| Sumida                  | (847) 956-0666 | (847) 956-0702 |
-| Vishay/Vitramon         | (203) 268-6261 | (203) 452-5670 |
+| IRC | (512) 992-7900 | (512) 992-3377 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Nihon | (805) 867-2555 | (805) 867-2698 |
+| Sanyo | (619) 661-6835 | (619) 661-1055 |
+| Siliconix | (408) 988-8000 | (408) 970-3950 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sprague/Sanyo | (207) 324-4140 | (207) 324-7223 |
+| Sumida | (847) 956-0666 | (847) 956-0702 |
+| Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 | Transpower Technologies | (702) 831-0140 | (702) 831-3521 |
 
 * Note: Please indicate that you are using the MAX1630/ MAX1631/MAX1632 when contacting these component suppliers.
@@ -180,18 +180,18 @@ The 2-pin header JU6 selects the operating frequency. Table 2 lists the selectab
 
 ## Table 1.  Jumper JU3, JU4, JU5 Functions
 
-| SHUNT LOCATION   | SEQ PIN          | POWER-UP SEQUENCE         |
-|------------------|------------------|---------------------------|
-| JU3              | Connected to GND | 5V before 3.3V            |
-| JU4              | Connected to VL  | 3.3V before 5V            |
-| JU5              | Connected to REF | Separate ON3/ON5 controls |
+| SHUNT LOCATION | SEQ PIN | POWER-UP SEQUENCE |
+| - | - | - |
+| JU3 | Connected to GND | 5V before 3.3V |
+| JU4 | Connected to VL | 3.3V before 5V |
+| JU5 | Connected to REF | Separate ON3/ON5 controls |
 
 ## Table 2.  Jumper JU6 Functions
 
-| SHUNT JU6 LOCATION   | SYNC PIN         |   FREQUENCY (kHz) |
-|----------------------|------------------|-------------------|
-| On                   | Connected to GND |               200 |
-| Off                  | Connected to VL  |               300 |
+| SHUNT JU6 LOCATION | SYNC PIN | FREQUENCY (kHz) |
+| - | - | - |
+| On | Connected to GND | 200 |
+| Off | Connected to VL | 300 |
 
 ## Additional Jumpers (MAX1631 Only)
 
@@ -199,13 +199,13 @@ Additional jumpers on the board along with R10 and R11 are for configuring the M
 
 ## Table 3.  MAX1631 Jumper Settings
 
-| JUMPER   | FUNCTION                                            |
-|----------|-----------------------------------------------------|
-| JU1      | Connects the secondary feedback to R10 and R11.     |
-| JU2      | Used in MAX1630 and MAX1632 for normal connections. |
-| JU8      | Steers secondary feedback to the 3.3V SMPS.         |
-| JU10     | Steers secondary feedback to the 5V SMPS.           |
-| JU11     | Disables secondary feedback.                        |
+| JUMPER | FUNCTION |
+| - | - |
+| JU1 | Connects the secondary feedback to R10 and R11. |
+| JU2 | Used in MAX1630 and MAX1632 for normal connections. |
+| JU8 | Steers secondary feedback to the 3.3V SMPS. |
+| JU10 | Steers secondary feedback to the 5V SMPS. |
+| JU11 | Disables secondary feedback. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

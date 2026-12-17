@@ -11,41 +11,41 @@ WARNING: Dangerous voltages are present on this EV kit and on equipment connecte
 
 Under severe fault or failure conditions, this EV kit may dissipate large amounts of power, which could result in the mechanical ejection of a component or of  component debris at high velocity. Operate this EV kit with care to avoid possible personal injury .
 
-| DESIGNATOR       |   QTY | DESCRIPTION                                                        |
-|------------------|-------|--------------------------------------------------------------------|
-| C1, C3, C10, C15 |     4 | 0.1µF ceramic caps (0805)                                          |
-| C2               |     1 | 470pF ceramic cap (0805)                                           |
-| C4, C5, C6       |     3 | 0.47µF, 100V ceramic caps (2220)                                   |
-| C7, C13, C14     |     3 | 560µF, 6.3V electrolytic capacitors Nichicon UPW0J561MPH           |
-| C8, C9           |     2 | 47nF ceramic capacitors (0805)                                     |
-| C11              |     1 | 22nF ceramic capacitor (0805)                                      |
-| C12              |     1 | 1nF, 100V ceramic capacitor (0805)                                 |
-| C16              |     1 | 4.7nF, 1500V ceramic capacitor                                     |
-| D3               |     1 | 200mA, 100V diode Panasonic MA111CT                                |
-| D4               |     1 | 20A, 40V low forward voltage Schottky diode General Semi SBL2040CT |
-| D5               |     1 | 200mA, 200V, diode Panasonic MA115CT                               |
-| Q1               |     1 | 200V MOSFET, Rds = 0.18 Ω International Rectifier IRF640N          |
-| Q2               |     1 | NPN transistor, FMMT3904                                           |
+| DESIGNATOR | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C10, C15 | 4 | 0.1µF ceramic caps (0805) |
+| C2 | 1 | 470pF ceramic cap (0805) |
+| C4, C5, C6 | 3 | 0.47µF, 100V ceramic caps (2220) |
+| C7, C13, C14 | 3 | 560µF, 6.3V electrolytic capacitors Nichicon UPW0J561MPH |
+| C8, C9 | 2 | 47nF ceramic capacitors (0805) |
+| C11 | 1 | 22nF ceramic capacitor (0805) |
+| C12 | 1 | 1nF, 100V ceramic capacitor (0805) |
+| C16 | 1 | 4.7nF, 1500V ceramic capacitor |
+| D3 | 1 | 200mA, 100V diode Panasonic MA111CT |
+| D4 | 1 | 20A, 40V low forward voltage Schottky diode General Semi SBL2040CT |
+| D5 | 1 | 200mA, 200V, diode Panasonic MA115CT |
+| Q1 | 1 | 200V MOSFET, Rds = 0.18 Ω International Rectifier IRF640N |
+| Q2 | 1 | NPN transistor, FMMT3904 |
 
 ## Component List
 
-| DESIGNATOR   |   QTY | DESCRIPTION                                            |
-|--------------|-------|--------------------------------------------------------|
-| R1           |     1 | 1M Ω ±1% resistor (0805)                               |
-| R2           |     1 | 39.2k Ω ±1% resistor (0805)                            |
-| R3           |     1 | 80.6k Ω ±1% resistor (0805)                            |
-| R4           |     1 | 1.24k Ω ±1% resistor (0805)                            |
-| R5           |     1 | 56k Ω ±1% resistor (0805)                              |
-| R6           |     1 | 0.02 Ω resistor Dale-Vishay WSL1206 0.02 Ω ±1.0% R86   |
-| R8           |     1 | 100 Ω ±5% resistor (0805)                              |
-| R9           |     1 | 470 Ω ±5% resistor (0805)                              |
-| R11, R12     |     2 | 10k Ω ±1% resistors (0805)                             |
-| R13          |     1 | 20 Ω ±5% resistor (1206)                               |
-| R14          |     1 | 10k Ω ±5% resistor (0805)                              |
-| R15          |     1 | 240k Ω ±5% resistor (0805)                             |
-| R16          |     1 | 1 Ω ±5% resistor (0805)                                |
-| L1           |     1 | 4.7µH inductor Coiltronics HC2-4R7                     |
-| T1           |     1 | Transformer (12-pin gull wing) Coiltronics CTX03-14856 |
+| DESIGNATOR | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 1M Ω ±1% resistor (0805) |
+| R2 | 1 | 39.2k Ω ±1% resistor (0805) |
+| R3 | 1 | 80.6k Ω ±1% resistor (0805) |
+| R4 | 1 | 1.24k Ω ±1% resistor (0805) |
+| R5 | 1 | 56k Ω ±1% resistor (0805) |
+| R6 | 1 | 0.02 Ω resistor Dale-Vishay WSL1206 0.02 Ω ±1.0% R86 |
+| R8 | 1 | 100 Ω ±5% resistor (0805) |
+| R9 | 1 | 470 Ω ±5% resistor (0805) |
+| R11, R12 | 2 | 10k Ω ±1% resistors (0805) |
+| R13 | 1 | 20 Ω ±5% resistor (1206) |
+| R14 | 1 | 10k Ω ±5% resistor (0805) |
+| R15 | 1 | 240k Ω ±5% resistor (0805) |
+| R16 | 1 | 1 Ω ±5% resistor (0805) |
+| L1 | 1 | 4.7µH inductor Coiltronics HC2-4R7 |
+| T1 | 1 | Transformer (12-pin gull wing) Coiltronics CTX03-14856 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,32 +67,32 @@ Features
 
 ## Ordering Information
 
-| PART            | TEMP RANGE    | IC PACKAGE   |
-|-----------------|---------------|--------------|
-| MAX5003EVKIT50W | 0°C to +50°C* | 16 SO        |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5003EVKIT50W | 0°C to +50°C* | 16 SO |
 
 ## MAX5003-50W Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATOR   |   QTY | DESCRIPTION                           |
-|--------------|-------|---------------------------------------|
-| U2           |     1 | Optocoupler QT Optoelectronics MOC217 |
-| U3           |     1 | Shunt regulator TL431AID              |
-| U1           |     1 | MAX5003ESE, 16-pin narrow SO          |
-| Z1           |     1 | 15V Zener diode Panasonic MA8150      |
+| DESIGNATOR | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | Optocoupler QT Optoelectronics MOC217 |
+| U3 | 1 | Shunt regulator TL431AID |
+| U1 | 1 | MAX5003ESE, 16-pin narrow SO |
+| Z1 | 1 | 15V Zener diode Panasonic MA8150 |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| Coiltronics             | 561-241-7876 | 561-241-9339 |
-| Dale-Vishay             | 402-564-3131 | 402-563-6418 |
-| General Semiconductor   | 631-847-3000 | 631-847-3236 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coiltronics | 561-241-7876 | 561-241-9339 |
+| Dale-Vishay | 402-564-3131 | 402-563-6418 |
+| General Semiconductor | 631-847-3000 | 631-847-3236 |
 | International Rectifier | 310-322-3331 | 310-322-3332 |
-| Nichicon                | 847-843-7500 | 847-843-2798 |
-| Panasonic               | 201-392-7522 | 201-392-4441 |
-| QT Optoelectronics      | 408-720-1440 | 408-720-0848 |
+| Nichicon | 847-843-7500 | 847-843-2798 |
+| Panasonic | 201-392-7522 | 201-392-4441 |
+| QT Optoelectronics | 408-720-1440 | 408-720-0848 |
 
 ## Quick Start
 
@@ -124,17 +124,17 @@ Table 1 summarizes the typical performance of the 50W power supply.
 
 Table 1. Typical Specifications
 
-| Output Power              | 50W                                       |
-|---------------------------|-------------------------------------------|
-| Input Voltage (V IN )     | ±36V to ±72V                              |
-| Output Voltage (V OUT )   | +5V                                       |
-| Output Current (I OUT )   | 10A                                       |
-| Initial Output Accuracy   | ±3%*                                      |
-| Output Voltage Regulation | 0.3%, over line and load                  |
-| Efficiency                | 85% at 48V and 25W                        |
-| Input Output Isolation    | 1500V for 1s                              |
-| Switching Topology        | Feedforward Compensated Forward Converter |
-| Dimensions                | 4.05in x 1.3in                            |
+| Output Power | 50W |
+| - | - |
+| Input Voltage (V IN ) | ±36V to ±72V |
+| Output Voltage (V OUT ) | +5V |
+| Output Current (I OUT ) | 10A |
+| Initial Output Accuracy | ±3%* |
+| Output Voltage Regulation | 0.3%, over line and load |
+| Efficiency | 85% at 48V and 25W |
+| Input Output Isolation | 1500V for 1s |
+| Switching Topology | Feedforward Compensated Forward Converter |
+| Dimensions | 4.05in x 1.3in |
 
 *Initial setpoint accuracy can be improved by using tighter tolerance resistor divider (R11 and R12).
 

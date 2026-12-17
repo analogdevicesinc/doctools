@@ -17,37 +17,37 @@ The MAX3806 evaluation kit (EV kit) is an assembled and tested demonstration boa
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3806EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| C1            |     1 | 33µF ±10% tantalum capacitor (C case) Nichicon F931C336MCC     |
-| C2, C4, C5    |     3 | 0.1µF ±10% ceramic capacitors (0603)                           |
-| C3, C6        |     2 | 0.01µF ±10% ceramic capacitors (0603)                          |
-| C7            |     1 | 2pF ±0.25pF ceramic capacitor (0603)                           |
-| C8            |     1 | 1µF ±10% ceramic capacitor (0603)                              |
-| D1            |     0 | Photodiode (not installed)                                     |
-| J1, J2, J5    |     3 | Test points Keystone 5000                                      |
-| J3, J4        |     2 | SMA connectors, edge-mount, round contact Johnson 142-0701-801 |
-| JU1, JU2, JU3 |     3 | 1 x 2-pin headers (0.1in centers) Sullins PEC36SAAN            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33µF ±10% tantalum capacitor (C case) Nichicon F931C336MCC |
+| C2, C4, C5 | 3 | 0.1µF ±10% ceramic capacitors (0603) |
+| C3, C6 | 2 | 0.01µF ±10% ceramic capacitors (0603) |
+| C7 | 1 | 2pF ±0.25pF ceramic capacitor (0603) |
+| C8 | 1 | 1µF ±10% ceramic capacitor (0603) |
+| D1 | 0 | Photodiode (not installed) |
+| J1, J2, J5 | 3 | Test points Keystone 5000 |
+| J3, J4 | 2 | SMA connectors, edge-mount, round contact Johnson 142-0701-801 |
+| JU1, JU2, JU3 | 3 | 1 x 2-pin headers (0.1in centers) Sullins PEC36SAAN |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| JU4           |     1 | 1 x 3-pin headers (0.1in centers) Sullins PEC36SAAN                       |
-| L1            |     1 | Inductor (1210) Panasonic ELJ-PA470KF                                     |
-| L2            |     1 | Shielded power inductor API Delevan, Inc.SDS680R-225M                     |
-| R1            |     1 | 49.9ω ±1% resistor (0603)                                                 |
-| R2            |     1 | 24.9kω ±1% resistor (0603)                                                |
-| R3            |     1 | 499ω ±1% resistor (0603)                                                  |
-| R4            |     1 | 2kω ±1% resistor (0603)                                                   |
-| TP1-TP5       |     5 | Test points Keystone 5000                                                 |
-| U1            |     1 | Receiver for optical distance measurement (12 TQFN-EP*) Maxim MAX3806GTC+ |
-| -             |     4 | Shunts for JU1-JU4 Sullins SSC02SYAN                                      |
-| -             |     1 | PCB: MAX3806 EVKIT+ REV A                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU4 | 1 | 1 x 3-pin headers (0.1in centers) Sullins PEC36SAAN |
+| L1 | 1 | Inductor (1210) Panasonic ELJ-PA470KF |
+| L2 | 1 | Shielded power inductor API Delevan, Inc.SDS680R-225M |
+| R1 | 1 | 49.9ω ±1% resistor (0603) |
+| R2 | 1 | 24.9kω ±1% resistor (0603) |
+| R3 | 1 | 499ω ±1% resistor (0603) |
+| R4 | 1 | 2kω ±1% resistor (0603) |
+| TP1-TP5 | 5 | Test points Keystone 5000 |
+| U1 | 1 | Receiver for optical distance measurement (12 TQFN-EP*) Maxim MAX3806GTC+ |
+| - | 4 | Shunts for JU1-JU4 Sullins SSC02SYAN |
+| - | 1 | PCB: MAX3806 EVKIT+ REV A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -107,19 +107,19 @@ For  example,  with  GAIN  =  60k I and  ATTENUATION =  0dB, a 258mVP input volt
 
 ## Table 1. Jumper Settings
 
-| COMPONENT   | NAME                     | FUNCTION                                                                                                                                                                                                                                                                                                                                                  |
-|-------------|--------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1         | DIS                      | Enables/disables output OPEN = output disabled SHORT = output enabled                                                                                                                                                                                                                                                                                     |
-| JU2         | GAIN                     | Selects transimpedance (gain) OPEN = 30kω gain SHORT = 60kω gain                                                                                                                                                                                                                                                                                          |
-| JU3         | ATT                      | Enables/disables internal attenuator OPEN = 0dB attenuation SHORT = 14dB attenuation                                                                                                                                                                                                                                                                      |
-| JU4         | PHOTO DIODE REVERSE BIAS | Selects photodiode reverse bias voltage. Setting important only when photodiode is connected. Set jumper to right side to connect photodiode cathode to +5V provided from main supply. Set jumper to left side to connect photodiode cathode to +12V provided from +12V_PD_BIAS supply. The +12V_PD_BIAS supply can be set to any voltage less than +16V. |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU1 | DIS | Enables/disables output OPEN = output disabled SHORT = output enabled |
+| JU2 | GAIN | Selects transimpedance (gain) OPEN = 30kω gain SHORT = 60kω gain |
+| JU3 | ATT | Enables/disables internal attenuator OPEN = 0dB attenuation SHORT = 14dB attenuation |
+| JU4 | PHOTO DIODE REVERSE BIAS | Selects photodiode reverse bias voltage. Setting important only when photodiode is connected. Set jumper to right side to connect photodiode cathode to +5V provided from main supply. Set jumper to left side to connect photodiode cathode to +12V provided from +12V_PD_BIAS supply. The +12V_PD_BIAS supply can be set to any voltage less than +16V. |
 
 ## Table 2. MAX3806 Input Impedance
 
-|   GAIN (k ω ) | JUMPER JU2 SETTING   |   INPUT IMPEDANCE ( ω ) |
-|---------------|----------------------|-------------------------|
-|            60 | SHORT                |                     800 |
-|            30 | OPEN                 |                     300 |
+| GAIN (k ω ) | JUMPER JU2 SETTING | INPUT IMPEDANCE ( ω ) |
+| - | - | - |
+| 60 | SHORT | 800 |
+| 30 | OPEN | 300 |
 
 The  25k I series  resistor  (R2)  limits  the  input  current range. Lower value resistors can be used to test larger input  currents,  but  the  currents  should  be  limited  to 2mAP to ensure the receiver input is not damaged.
 
@@ -153,10 +153,10 @@ Note that the gain is lower than expected because the MAX3806  output  is  drivi
 
 ## Table 3. MAX3806 Output Impedance
 
-|   ATT (dB) | JUMPER JU3 SETTING   |   OUTPUT IMPEDANCE ( ω ) |
-|------------|----------------------|--------------------------|
-|          0 | OPEN                 |                       51 |
-|         14 | SHORT                |                      114 |
+| ATT (dB) | JUMPER JU3 SETTING | OUTPUT IMPEDANCE ( ω ) |
+| - | - | - |
+| 0 | OPEN | 51 |
+| 14 | SHORT | 114 |
 
 Bandwidth can also be measured using a photodiode, but it should be noted that the photodiode capacitance limits the bandwidth of the receiver.
 

@@ -7,23 +7,23 @@ This EV kit can also be used to evaluate the MAX4200 and MAX4202 (contact Maxim 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1, C3        |     2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
-| C2, C4        |     2 | 0.1µF, 10% ceramic capacitors                                               |
-| IN, OUT       |     2 | SMA connectors                                                              |
-| R1            |     1 | 49.9 W , 1% resistor                                                        |
-| R2            |     1 | 0 W resistor                                                                |
-| U1            |     1 | MAX4201ESA                                                                  |
-| None          |     1 | MAX4201 PC board                                                            |
-| None          |     1 | MAX4200-MAX4205 data sheet                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
+| C2, C4 | 2 | 0.1µF, 10% ceramic capacitors |
+| IN, OUT | 2 | SMA connectors |
+| R1 | 1 | 49.9 W , 1% resistor |
+| R2 | 1 | 0 W resistor |
+| U1 | 1 | MAX4201ESA |
+| None | 1 | MAX4201 PC board |
+| None | 1 | MAX4200-MAX4205 data sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE          | FAX            |
-|------------|----------------|----------------|
-| AVX        | (803) 946-0690 | (803) 626-3123 |
-| SPRAGUE    | (603) 224-1961 | (603) 224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| SPRAGUE | (603) 224-1961 | (603) 224-1430 |
 
 Note: Please indicate that you are using the MAX4201 when contacting these component suppliers.
 
@@ -41,9 +41,9 @@ Note: Please indicate that you are using the MAX4201 when contacting these compo
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX4201EVKIT | -40°C to +85°C | 8 SO         |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4201EVKIT | -40°C to +85°C | 8 SO |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 

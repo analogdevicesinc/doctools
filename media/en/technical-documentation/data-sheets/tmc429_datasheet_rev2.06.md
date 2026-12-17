@@ -53,14 +53,14 @@ Layout for Evaluation of TMC429 with TMC262, TMC261, and TMC260
 
 ## ORDER CODES
 
-| Order code   | Description                                                     | Size [mm 2 ]   |
-|--------------|-----------------------------------------------------------------|----------------|
-| TMC429-LI    | 3-Axis Motion Controller IC, SPI, Step/Dir, QFN32, Tray         | 5 x 5          |
-| TMC429-LI-T  | 3-Axis Motion Controller IC, SPI, Step/Dir, QFN32, Tape & Reel  | 5 x 5          |
-| TMC429-PI24  | 3-Axis Motion Controller IC, SPI, Step/Dir, SOP24, Tube         | 15.5 x 10.5    |
-| TMC429-I     | 3-Axis Motion Controller IC, SPI, Step/Dir, SSOP16, Tube        | 5 x 4          |
-| TMC429-I     | 3-Axis Motion Controller IC, SPI, Step/Dir, SSOP16, Tape & Reel | 5 x 4          |
-| TMC429-BOB   | Break-out-board with TMC429 for quick prototyping               | 25 x 25        |
+| Order code | Description | Size [mm 2 ] |
+| - | - | - |
+| TMC429-LI | 3-Axis Motion Controller IC, SPI, Step/Dir, QFN32, Tray | 5 x 5 |
+| TMC429-LI-T | 3-Axis Motion Controller IC, SPI, Step/Dir, QFN32, Tape & Reel | 5 x 5 |
+| TMC429-PI24 | 3-Axis Motion Controller IC, SPI, Step/Dir, SOP24, Tube | 15.5 x 10.5 |
+| TMC429-I | 3-Axis Motion Controller IC, SPI, Step/Dir, SSOP16, Tube | 5 x 4 |
+| TMC429-I | 3-Axis Motion Controller IC, SPI, Step/Dir, SSOP16, Tape & Reel | 5 x 4 |
+| TMC429-BOB | Break-out-board with TMC429 for quick prototyping | 25 x 25 |
 
 ## STEPROCKER ™
 
@@ -74,46 +74,46 @@ Motor  movements  can  be  controlled  via  the step and direction interface usi
 
 ## TABLE OF CONTENTS
 
-| 1 PRINCIPLES OF OPERATION                       | 1 PRINCIPLES OF OPERATION                                                    | 1 PRINCIPLES OF OPERATION   | 1 PRINCIPLES OF OPERATION    | 1 PRINCIPLES OF OPERATION                               | 1 PRINCIPLES OF OPERATION   |
-|-------------------------------------------------|------------------------------------------------------------------------------|-----------------------------|------------------------------|---------------------------------------------------------|-----------------------------|
-| 1.1                                             |                                                                              | 4                           | 10 STEP/DIR DRIVERS          | 10 STEP/DIR DRIVERS                                     | 53                          |
-| 1.2                                             | K EY C ONCEPTS C ONTROL I NTERFACES                                          | 4 5                         | 10.1                         | T IMING                                                 | 53                          |
-| 1.3                                             | S OFTWARE V ISIBILITY                                                        | 6                           | 11 SPI MODE DRIVER INTERFACE | 11 SPI MODE DRIVER INTERFACE                            | 54                          |
-| 1.4                                             | S TEP F REQUENCIES                                                           | 6                           | BUS S IGNALS                 | BUS S IGNALS                                            |                             |
-|                                                 | MOVING                                                                       | 7                           | 11.1 11.2                    | T IMING                                                 | 54 54                       |
-| 1.5 THE MOTOR 2 GENERAL DEFINITIONS, UNITS, AND | 1.5 THE MOTOR 2 GENERAL DEFINITIONS, UNITS, AND                              |                             | 11.3                         | RAM ADDRESS P ARTITIONING AND DATA                      |                             |
-| NOTATIONS                                       | NOTATIONS                                                                    | 9                           |                              | ORGANIZATION                                            | 55                          |
-| 2.1                                             | NOTATIONS                                                                    | 9                           | 11.4                         | S TEPPER DRIVER SPI DATAGRAM C ONFIGURATION             |                             |
-| 2.2                                             | S IGNAL P OLARITIES                                                          | 9                           |                              | 57                                                      |                             |
-| 2.3                                             | UNITS OF MOTION P ARAMETERS                                                  | 9                           | 11.5                         | I NITIALIZATION OF MICROSTEP L OOK -U P T ABLE          | 62                          |
-| 2.4                                             | R EPRESENTATION OF S IGNED V ALUES BY TWO                                    | ' S                         | 12 RUNNING A MOTOR           | 12 RUNNING A MOTOR                                      | 67                          |
-|                                                 | C OMPLEMENT                                                                  | 9                           | 12.1                         | GETTING S TARTED                                        | 67                          |
-| 3 PACKAGE VARIANTS                              | 3 PACKAGE VARIANTS                                                           | 10 10                       | 12.2                         | R UNNING A MOTOR WITH S TART -S TOP -S PEED RAMP _ MODE | IN 67                       |
-| 4 PIN ASSIGNMENTS                               | 4 PIN ASSIGNMENTS                                                            |                             | 13                           | ON-CHIP VOLTAGE REGULATOR                               |                             |
-| 4.1 P ACKAGE OUTLINES                           | 4.1 P ACKAGE OUTLINES                                                        | 11                          |                              |                                                         | 68                          |
-| 4.2                                             | S IGNAL DESCRIPTIONS                                                         | 12                          | 14                           | POWER-ON RESET                                          | 69                          |
-|                                                 |                                                                              | 13                          | 15                           |                                                         | 70                          |
-| 5 SAMPLE CIRCUITS 5.1                           | APPLICATION E XAMPLE : TMC429 IN QFN32                                       |                             | 16 ELECTRICAL                | ABSOLUTE MAXIMUM RATINGS CHARACTERISTICS                | 70                          |
-|                                                 | P ACKAGE                                                                     | 13                          | 16.1                         | P OWER DISSIPATION                                      | 70                          |
-| 5.2                                             | APPLICATION E XAMPLE : TMC429 IN SSOP16                                      |                             | 16.2                         | DC C HARACTERISTICS                                     | 71                          |
-|                                                 | P ACKAGE                                                                     | 14                          | 16.3                         | T IMING C HARACTERISTICS                                | 72                          |
-| 5.3                                             | APPLICATION E XAMPLE : TMC429 WITH DRIVERS WITHOUT S ERIAL DATA OUTPUT (SDO) | 14                          | 18                           | PACKAGE MACHANICAL DATA                                 | 73                          |
-| 6 CONTROL INTERFACE                             | 6 CONTROL INTERFACE                                                          |                             | 18.1                         | TMC429-LI / QFN32                                       | 73                          |
-| BUS S                                           | BUS S                                                                        | 15                          | 18.2                         | TMC429-PI24 / SOP24                                     | 74                          |
-| 6.1                                             | IGNALS                                                                       | 15                          | 18.4                         | TMC429-I / SSOP16                                       | 75                          |
-| 6.2                                             | S ERIAL P ERIPHERAL I NTERFACE FOR µ C                                       | 15                          |                              |                                                         |                             |
-| 7 ADDRESS SPACE PARTITIONS                      | 7 ADDRESS SPACE PARTITIONS                                                   | 20                          | 19                           | MARKING                                                 | 76                          |
-| 7.1                                             | R EAD AND WRITE                                                              | 20 20                       | 20 AND                       | COMPATIBILITY INFORMATION: TMC429 TMC428                | 77                          |
-| 7.2 7.3                                         | R EGISTER S ET R EGISTER MAPPING                                             | 21                          | 20.1                         | S IGNAL DESCRIPTIONS : TMC428 VS .                      | TMC42977                    |
-| 8                                               | REGISTER DESCRIPTION                                                         | 22                          | 20.2 20.3                    | TMC428 SDO_C OUTPUT UNUSED ADDRESSES                    | 78 78                       |
-| 8.1                                             | AXIS P ARAMETER R EGISTERS                                                   |                             |                              |                                                         |                             |
-|                                                 |                                                                              | 22                          | 20.4                         | GENERAL T IMING P ARAMETERS                             | 79                          |
-| 8.2                                             | GLOBAL P ARAMETER R EGISTERS                                                 | 39                          | 21                           | DISCLAIMER                                              | 80                          |
-| 9 REFERENCE SWITCH INPUTS                       | 9 REFERENCE SWITCH INPUTS                                                    | 49                          | 22                           | ESD SENSITIVE DEVICE                                    | 80                          |
-| 9.1                                             | R EFERENCE S WITCH C ONFIGURATION , MOT 1 R , AND REFMUX                     | 49                          | 23                           | TABLE OF FIGURES                                        | 81                          |
-| 9.2                                             | T RIPLE S WITCH C ONFIGURATION                                               | 51                          | 24                           | REVISION HISTORY                                        | 82                          |
-| 9.3                                             | HOMING P ROCEDURE                                                            | 52                          | 25                           | REFERENCES                                              |                             |
-| 9.4                                             | S IMULTANEOUS S TART OF UP TO T HREE S                                       | TEPPER                      |                              |                                                         | 83                          |
+| 1 PRINCIPLES OF OPERATION | 1 PRINCIPLES OF OPERATION | 1 PRINCIPLES OF OPERATION | 1 PRINCIPLES OF OPERATION | 1 PRINCIPLES OF OPERATION | 1 PRINCIPLES OF OPERATION |
+| - | - | - | - | - | - |
+| 1.1 |  | 4 | 10 STEP/DIR DRIVERS | 10 STEP/DIR DRIVERS | 53 |
+| 1.2 | K EY C ONCEPTS C ONTROL I NTERFACES | 4 5 | 10.1 | T IMING | 53 |
+| 1.3 | S OFTWARE V ISIBILITY | 6 | 11 SPI MODE DRIVER INTERFACE | 11 SPI MODE DRIVER INTERFACE | 54 |
+| 1.4 | S TEP F REQUENCIES | 6 | BUS S IGNALS | BUS S IGNALS |  |
+|  | MOVING | 7 | 11.1 11.2 | T IMING | 54 54 |
+| 1.5 THE MOTOR 2 GENERAL DEFINITIONS, UNITS, AND | 1.5 THE MOTOR 2 GENERAL DEFINITIONS, UNITS, AND |  | 11.3 | RAM ADDRESS P ARTITIONING AND DATA |  |
+| NOTATIONS | NOTATIONS | 9 |  | ORGANIZATION | 55 |
+| 2.1 | NOTATIONS | 9 | 11.4 | S TEPPER DRIVER SPI DATAGRAM C ONFIGURATION |  |
+| 2.2 | S IGNAL P OLARITIES | 9 |  | 57 |  |
+| 2.3 | UNITS OF MOTION P ARAMETERS | 9 | 11.5 | I NITIALIZATION OF MICROSTEP L OOK -U P T ABLE | 62 |
+| 2.4 | R EPRESENTATION OF S IGNED V ALUES BY TWO | ' S | 12 RUNNING A MOTOR | 12 RUNNING A MOTOR | 67 |
+|  | C OMPLEMENT | 9 | 12.1 | GETTING S TARTED | 67 |
+| 3 PACKAGE VARIANTS | 3 PACKAGE VARIANTS | 10 10 | 12.2 | R UNNING A MOTOR WITH S TART -S TOP -S PEED RAMP _ MODE | IN 67 |
+| 4 PIN ASSIGNMENTS | 4 PIN ASSIGNMENTS |  | 13 | ON-CHIP VOLTAGE REGULATOR |  |
+| 4.1 P ACKAGE OUTLINES | 4.1 P ACKAGE OUTLINES | 11 |  |  | 68 |
+| 4.2 | S IGNAL DESCRIPTIONS | 12 | 14 | POWER-ON RESET | 69 |
+|  |  | 13 | 15 |  | 70 |
+| 5 SAMPLE CIRCUITS 5.1 | APPLICATION E XAMPLE : TMC429 IN QFN32 |  | 16 ELECTRICAL | ABSOLUTE MAXIMUM RATINGS CHARACTERISTICS | 70 |
+|  | P ACKAGE | 13 | 16.1 | P OWER DISSIPATION | 70 |
+| 5.2 | APPLICATION E XAMPLE : TMC429 IN SSOP16 |  | 16.2 | DC C HARACTERISTICS | 71 |
+|  | P ACKAGE | 14 | 16.3 | T IMING C HARACTERISTICS | 72 |
+| 5.3 | APPLICATION E XAMPLE : TMC429 WITH DRIVERS WITHOUT S ERIAL DATA OUTPUT (SDO) | 14 | 18 | PACKAGE MACHANICAL DATA | 73 |
+| 6 CONTROL INTERFACE | 6 CONTROL INTERFACE |  | 18.1 | TMC429-LI / QFN32 | 73 |
+| BUS S | BUS S | 15 | 18.2 | TMC429-PI24 / SOP24 | 74 |
+| 6.1 | IGNALS | 15 | 18.4 | TMC429-I / SSOP16 | 75 |
+| 6.2 | S ERIAL P ERIPHERAL I NTERFACE FOR µ C | 15 |  |  |  |
+| 7 ADDRESS SPACE PARTITIONS | 7 ADDRESS SPACE PARTITIONS | 20 | 19 | MARKING | 76 |
+| 7.1 | R EAD AND WRITE | 20 20 | 20 AND | COMPATIBILITY INFORMATION: TMC429 TMC428 | 77 |
+| 7.2 7.3 | R EGISTER S ET R EGISTER MAPPING | 21 | 20.1 | S IGNAL DESCRIPTIONS : TMC428 VS . | TMC42977 |
+| 8 | REGISTER DESCRIPTION | 22 | 20.2 20.3 | TMC428 SDO_C OUTPUT UNUSED ADDRESSES | 78 78 |
+| 8.1 | AXIS P ARAMETER R EGISTERS |  |  |  |  |
+|  |  | 22 | 20.4 | GENERAL T IMING P ARAMETERS | 79 |
+| 8.2 | GLOBAL P ARAMETER R EGISTERS | 39 | 21 | DISCLAIMER | 80 |
+| 9 REFERENCE SWITCH INPUTS | 9 REFERENCE SWITCH INPUTS | 49 | 22 | ESD SENSITIVE DEVICE | 80 |
+| 9.1 | R EFERENCE S WITCH C ONFIGURATION , MOT 1 R , AND REFMUX | 49 | 23 | TABLE OF FIGURES | 81 |
+| 9.2 | T RIPLE S WITCH C ONFIGURATION | 51 | 24 | REVISION HISTORY | 82 |
+| 9.3 | HOMING P ROCEDURE | 52 | 25 | REFERENCES |  |
+| 9.4 | S IMULTANEOUS S TART OF UP TO T HREE S | TEPPER |  |  | 83 |
 
 ## 1 Principles of Operation
 
@@ -344,21 +344,21 @@ X\_TARGET / X\_ACTUAL can be treated as signed or unsigned, as desired.
 
 The TMC429 is available in three different package variants, qualified for the industrial temperature range. An additional variant is available for the automotive temperature range. All package variants are RoHS compilant.
 
-| Order code   | Package   | Characteristics                                              | JEDEC Drawing     |
-|--------------|-----------|--------------------------------------------------------------|-------------------|
-| TMC429-LI    | QFN32     | 5x5mm, 32 pins, plastic package, industrial (- 40… +85°C)    | MO-220 ?          |
-| TMC429-PI24  | SOP24     | 300 mils, 24 pins, plastic package, industrial (- 40… +85°C) | MS-013 (300 mils) |
-| TMC429-I     | SSOP16    | 150 mils, 16 pins, plastic package, industrial (- 40… +85°C) | MO-137 (150 mils) |
+| Order code | Package | Characteristics | JEDEC Drawing |
+| - | - | - | - |
+| TMC429-LI | QFN32 | 5x5mm, 32 pins, plastic package, industrial (- 40… +85°C) | MO-220 ? |
+| TMC429-PI24 | SOP24 | 300 mils, 24 pins, plastic package, industrial (- 40… +85°C) | MS-013 (300 mils) |
+| TMC429-I | SSOP16 | 150 mils, 16 pins, plastic package, industrial (- 40… +85°C) | MO-137 (150 mils) |
 
 ## 4 Pin Assignments
 
 The three package variants of the TMC429 offer different signal sets for various applications:
 
-| Type        | Package   | Compatibility           | Remarks                                                                                                                                                                                                                                                                                                                                                                          |
-|-------------|-----------|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TMC429-LI   | QFN32     |                         | - Full functionality including SPI and Step/Dir driver interfaces for up to three stepper motor driver chips - Fits best to TMC26x and TMC389.                                                                                                                                                                                                                                   |
-| TMC429-PI24 | SOP24     | TMC428-PI24 replacement | - SPI interface for up to three stepper driver chips - STEP/DIR interface for up to three stepper driver chips - The right reference switch for motor 3 is not available.                                                                                                                                                                                                        |
-| TMC429-I    | SSOP16    | TMC428-I replacement    | - SPI interface for up to three stepper motor driver chips (complements the TMC24x). - Step/Dir interface for up to two motors. - The additional reference right side switch inputs REF1R, REF2R, and REF3R are not available. - An additional multiplexer 74hc157 might be necessary. The multiplexing control signal is only available in SPI stepper motor driver chain mode. |
+| Type | Package | Compatibility | Remarks |
+| - | - | - | - |
+| TMC429-LI | QFN32 |  | - Full functionality including SPI and Step/Dir driver interfaces for up to three stepper motor driver chips - Fits best to TMC26x and TMC389. |
+| TMC429-PI24 | SOP24 | TMC428-PI24 replacement | - SPI interface for up to three stepper driver chips - STEP/DIR interface for up to three stepper driver chips - The right reference switch for motor 3 is not available. |
+| TMC429-I | SSOP16 | TMC428-I replacement | - SPI interface for up to three stepper motor driver chips (complements the TMC24x). - Step/Dir interface for up to two motors. - The additional reference right side switch inputs REF1R, REF2R, and REF3R are not available. - An additional multiplexer 74hc157 might be necessary. The multiplexing control signal is only available in SPI stepper motor driver chain mode. |
 
 Some third party SPI stepper motor drivers have no serial data output and therefore cannot simply be arranged in a daisy chain to drive more than one motor. The package variants SOP24 and QFN32 have two additional driver selection outputs nSCS2 and nSCS3 for stepper motor drivers without serial data output.
 
@@ -379,33 +379,33 @@ Figure 4.1 TMC429 pin out
 
 ## 4.2 Signal Descriptions
 
-| Pin        | SSOP16   | SOP24   | QFN32                 | In/Out   | Description                                                                                                                                                                                                            |
-|------------|----------|---------|-----------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Reset      | -        | -       | -                     | -        | Internal power-on reset. No external reset input pin is available.                                                                                                                                                     |
-| CLK        | 5        | 7       | 5                     | I        | Clock input                                                                                                                                                                                                            |
-| nSCS_C     | 6        | 9       | 7                     | I        | Low active SPI chip select input driven from µC                                                                                                                                                                        |
-| SCK_C      | 7        | 10      | 8                     | I        | Serial data clock input driven from µC                                                                                                                                                                                 |
-| SDI_C      | 8        | 11      | 10                    | I        | Serial data input driven from µC                                                                                                                                                                                       |
-| nINT_SDO_C | 9        | 14      | 14                    | O        | Serial data output to µC input / Multiplexed nINTERRUPT output if communication with µC is idle (resp. nSCS_C = 1) SDO_C will never be high impedance; the TMC429 is equipped with an additional pin named SDOZ_C that |
-| nSCS_S_S2  | 12       | 17      | 18                    | O        | SPI chip select signal to stepper motor driving chain Step output S2 (for motor 2) in Step/Dir mode                                                                                                                    |
-| nSCS2_S3   | -        | 18      | 19                    | O        | SPI chip select signal (SOP24 only) / Step output S3 (for motor 3) in Step/Dir mode                                                                                                                                    |
-| nSCS3_D3   | -        | 19      | 20                    | O        | SPI chip select signal (SOP24 only) / DIR output D3 (for motor 3) in Step/Dir mode                                                                                                                                     |
-| SCK_S_D1   | 11       | 16      | 17                    | O        | Serial data clock output to SPI stepper motor driver chain / DIR output D1 (for motor 1) in Step/Dir mode                                                                                                              |
-| SDO_S_S1   | 10       | 15      | 15                    | O        | Serial data output to SPI stepper motor driver chain / STEP output S1 (for motor 1) in Step/Dir mode                                                                                                                   |
-| SDI_S_D2   | 16       | 23      | 27                    | I O      | Serial data input from SPI stepper motor driver chain (pull-up/-down resistor at SDI_S avoids high impedance; SDI_S input is the power-on default) / DIR output D2 (for motor 2) in Step/Dir mode                      |
-| REF1       | 1        | 2       | 31                    | I        | Reference switch input 1 (no internal pull-up resistor)                                                                                                                                                                |
-| REF2       | 2        | 3       | 1                     | I        | Reference switch input 2 (no internal pull-up resistor)                                                                                                                                                                |
-| REF3       | 3        | 4       | 2                     | I        | Reference switch input 3 (no internal pull-up resistor)                                                                                                                                                                |
-| V5         | 13       | 5, 20   | 3, 21                 |          | +5V supply / +3.3V supply                                                                                                                                                                                              |
-| V33        | 14       | 21      | 22                    |          | 470nF ceramic capacitor pin / +3.3V supply                                                                                                                                                                             |
-| GND        | 15       | 8, 22   | 6, 23, 25             |          | Ground                                                                                                                                                                                                                 |
-| TEST       | 4        | 6       | 4                     | I        | Must be connected to GND as close as possible to the chip. No user function.                                                                                                                                           |
-| n.c.       | -        | -       | 9, 11, 16, 24, 26, 32 | -        | Not connected pins                                                                                                                                                                                                     |
-| POSCMP     | -        | 1       | 30                    | n.c. / O | Position compare output for SOP24 and QFN32 / Output for pos_comp function                                                                                                                                             |
-| SDOZ_C     | -        | 12      | 12                    | O / Z    | SDOZ_C becomes high impedance (Z) when nSCS_C=1 / The nINT signal is not mapped to SDOZ_C pin / The pin nINT_SDO_C can be configured with TMC429 register to give the nINT signal directly without multiplexing        |
-| REFR1      | -        | 24      | 28                    | I        | Reference switch right 1 input Only available for TMC429 in SOP24 package and QFN32 package (with internal pull-up resistor)                                                                                           |
-| REFR2      | -        | 13      | 13                    | I        | Reference switch right 2 input Only available for TMC429 in SOP24 package and QFN32 package (with internal pull-up resistor)                                                                                           |
-| REFR3      | -        | -       | 29                    | I        | Reference switch right 3 input Only available for TMC429 in QFN32 package (with internal pull-up resistor)                                                                                                             |
+| Pin | SSOP16 | SOP24 | QFN32 | In/Out | Description |
+| - | - | - | - | - | - |
+| Reset | - | - | - | - | Internal power-on reset. No external reset input pin is available. |
+| CLK | 5 | 7 | 5 | I | Clock input |
+| nSCS_C | 6 | 9 | 7 | I | Low active SPI chip select input driven from µC |
+| SCK_C | 7 | 10 | 8 | I | Serial data clock input driven from µC |
+| SDI_C | 8 | 11 | 10 | I | Serial data input driven from µC |
+| nINT_SDO_C | 9 | 14 | 14 | O | Serial data output to µC input / Multiplexed nINTERRUPT output if communication with µC is idle (resp. nSCS_C = 1) SDO_C will never be high impedance; the TMC429 is equipped with an additional pin named SDOZ_C that |
+| nSCS_S_S2 | 12 | 17 | 18 | O | SPI chip select signal to stepper motor driving chain Step output S2 (for motor 2) in Step/Dir mode |
+| nSCS2_S3 | - | 18 | 19 | O | SPI chip select signal (SOP24 only) / Step output S3 (for motor 3) in Step/Dir mode |
+| nSCS3_D3 | - | 19 | 20 | O | SPI chip select signal (SOP24 only) / DIR output D3 (for motor 3) in Step/Dir mode |
+| SCK_S_D1 | 11 | 16 | 17 | O | Serial data clock output to SPI stepper motor driver chain / DIR output D1 (for motor 1) in Step/Dir mode |
+| SDO_S_S1 | 10 | 15 | 15 | O | Serial data output to SPI stepper motor driver chain / STEP output S1 (for motor 1) in Step/Dir mode |
+| SDI_S_D2 | 16 | 23 | 27 | I O | Serial data input from SPI stepper motor driver chain (pull-up/-down resistor at SDI_S avoids high impedance; SDI_S input is the power-on default) / DIR output D2 (for motor 2) in Step/Dir mode |
+| REF1 | 1 | 2 | 31 | I | Reference switch input 1 (no internal pull-up resistor) |
+| REF2 | 2 | 3 | 1 | I | Reference switch input 2 (no internal pull-up resistor) |
+| REF3 | 3 | 4 | 2 | I | Reference switch input 3 (no internal pull-up resistor) |
+| V5 | 13 | 5, 20 | 3, 21 |  | +5V supply / +3.3V supply |
+| V33 | 14 | 21 | 22 |  | 470nF ceramic capacitor pin / +3.3V supply |
+| GND | 15 | 8, 22 | 6, 23, 25 |  | Ground |
+| TEST | 4 | 6 | 4 | I | Must be connected to GND as close as possible to the chip. No user function. |
+| n.c. | - | - | 9, 11, 16, 24, 26, 32 | - | Not connected pins |
+| POSCMP | - | 1 | 30 | n.c. / O | Position compare output for SOP24 and QFN32 / Output for pos_comp function |
+| SDOZ_C | - | 12 | 12 | O / Z | SDOZ_C becomes high impedance (Z) when nSCS_C=1 / The nINT signal is not mapped to SDOZ_C pin / The pin nINT_SDO_C can be configured with TMC429 register to give the nINT signal directly without multiplexing |
+| REFR1 | - | 24 | 28 | I | Reference switch right 1 input Only available for TMC429 in SOP24 package and QFN32 package (with internal pull-up resistor) |
+| REFR2 | - | 13 | 13 | I | Reference switch right 2 input Only available for TMC429 in SOP24 package and QFN32 package (with internal pull-up resistor) |
+| REFR3 | - | - | 29 | I | Reference switch right 3 input Only available for TMC429 in QFN32 package (with internal pull-up resistor) |
 
 ## 5 Sample Circuits
 
@@ -461,12 +461,12 @@ The communication takes place via four wire serial interfaces and 32 bit datagra
 
 ## 6.1 Bus Signals
 
-| Signal Description   | TMC429 Microcontroller   |
-|----------------------|--------------------------|
-| Bus clock input      | SCK_C                    |
-| Serial data input    | SDI_C                    |
-| Serial data output   | SDO_C                    |
-| Chip select input    | nSCS_C                   |
+| Signal Description | TMC429 Microcontroller |
+| - | - |
+| Bus clock input | SCK_C |
+| Serial data input | SDI_C |
+| Serial data output | SDO_C |
+| Chip select input | nSCS_C |
 
 ## 6.2 Serial Peripheral Interface for µC
 
@@ -517,21 +517,21 @@ In contrast to most other SPI compatible devices, the serial data output SDO\_C 
 
 Figure 6.2 The TMC429 has a high impedance pin SDOZ\_C. The nINT\_SDO\_C can be configured as non multiplexed interrupt output nINT if required.
 
-| TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   |
-|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|
-| Symbol                                                           | Parameter                                                        | Min                                                              | Typ                                                              | Max                                                              | Unit                                                             |
-| tSUCSC                                                           | Setup Clocks for nSCS_C                                          | 3                                                                |                                                                  |                                                                 | CLK periods                                                      |
-| tHDCSC                                                           | Hold Clocks for nSCS_C                                           | 3                                                                |                                                                  |                                                                 | CLK periods                                                      |
-| tSCKCL                                                           | Serial Clock Low                                                 | 3                                                                |                                                                  |                                                                 | CLK periods                                                      |
-| tSCKCH                                                           | Serial Clock High                                                | 3                                                                |                                                                  |                                                                 | CLK periods                                                      |
-| tSD                                                              | SDO_C valid after SCK_C low                                      | 2.5                                                              |                                                                  | 3.5                                                              | CLK periods                                                      |
-| tIS                                                              | nINTERRUPT status valid after nSCS_C low                         | 2.5                                                              |                                                                  |                                                                  | CLK periods                                                      |
-| tSI                                                              | SDO_C valid after nSCS_C high                                    |                                                                  |                                                                  | 4.5                                                              | CLK periods                                                      |
-| tDAMAGRAMuC                                                      | Datagram Length                                                  | 3+3+32*6= 198                                                    |                                                                  |                                                                 | CLK periods                                                      |
-| tDAMAGRAMuC                                                      | Datagram Length                                                  | 12.375                                                           |                                                                  |                                                                 | µs                                                               |
-| fCLK                                                             | Clock Frequency                                                  | 0                                                                |                                                                  | 32                                                               | MHz                                                              |
-| tCLK                                                             | Clock Period tCLK = 1 / fCLK                                     | 31.25                                                            |                                                                  |                                                                 | ns                                                               |
-| tPD                                                              | CLK-rising-edge-to-Output Propagation Delay                      |                                                                  | 5                                                                |                                                                  | ns                                                               |
+| TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE |
+| - | - | - | - | - | - |
+| Symbol | Parameter | Min | Typ | Max | Unit |
+| tSUCSC | Setup Clocks for nSCS_C | 3 |  |  | CLK periods |
+| tHDCSC | Hold Clocks for nSCS_C | 3 |  |  | CLK periods |
+| tSCKCL | Serial Clock Low | 3 |  |  | CLK periods |
+| tSCKCH | Serial Clock High | 3 |  |  | CLK periods |
+| tSD | SDO_C valid after SCK_C low | 2.5 |  | 3.5 | CLK periods |
+| tIS | nINTERRUPT status valid after nSCS_C low | 2.5 |  |  | CLK periods |
+| tSI | SDO_C valid after nSCS_C high |  |  | 4.5 | CLK periods |
+| tDAMAGRAMuC | Datagram Length | 3+3+32*6= 198 |  |  | CLK periods |
+| tDAMAGRAMuC | Datagram Length | 12.375 |  |  | µs |
+| fCLK | Clock Frequency | 0 |  | 32 | MHz |
+| tCLK | Clock Period tCLK = 1 / fCLK | 31.25 |  |  | ns |
+| tPD | CLK-rising-edge-to-Output Propagation Delay |  | 5 |  | ns |
 
 ## 6.2.2 Datagram Structure
 
@@ -557,8 +557,8 @@ DATA
 
 Data bits are only for write access. For read access these bits are not used ( don't care ) and should be set to 0.
 
-| MSB   | 32 BIT DATAGRAM SENT FROM µ C TO THE TMC429 VIA PIN SDI_C   |
-|-------|-------------------------------------------------------------|
+| MSB | 32 BIT DATAGRAM SENT FROM µ C TO THE TMC429 VIA PIN SDI_C |
+| - | - |
 
 ## NOTE
 
@@ -640,16 +640,16 @@ The functionality of the TMC429 is mapped to registers which are combined to gro
 - -The  other  half  of  the  on-chip  RAM  address  space is provided to store a microstep table if required ( used for SPI mode, only ).
 - -The first seven datagram bits ( sdi\_c\_bit#31 and sdi\_c\_bit#30 ... sdi\_c\_bit#25 ,  respectively RRS and ADDRESS ) address the whole address space of the TMC429.
 
-| ADDRESS SPACE PARTITIONS   | ADDRESS SPACE PARTITIONS   | ADDRESS SPACE PARTITIONS   | ADDRESS SPACE PARTITIONS                               | ADDRESS SPACE PARTITIONS     |
-|----------------------------|----------------------------|----------------------------|--------------------------------------------------------|------------------------------|
-| Address ranges (incl. RRS) | Address ranges (incl. RRS) | Address ranges (incl. RRS) | Assignment                                             | Assignment                   |
-| %000 0000                  | . . .                      | %000 1111                  | 16 registers for stepper motor #1                      | Registers with up to 24 bits |
-| %001 0000                  | . . .                      | %001 1111                  | 16 registers for stepper motor #2                      | Registers with up to 24 bits |
-| %010 0000                  | . . .                      | %010 1111                  | 16 registers for stepper motor #3                      | Registers with up to 24 bits |
-| %011 0000                  | . . .                      | %011 1110                  | 15 common registers                                    | Registers with up to 24 bits |
-|                            |                            | %011 1111                  | 1 global parameter register                            | Registers with up to 24 bits |
-| %100 0000                  | . . .                      | %101 1111                  | 32 addresses of 2x6 bit for driver chain configuration | RAM 128x6 bit                |
-| %110 0000                  | . . .                      | %111 1111                  | 32 addresses of 2x6 bit for microstep table            | RAM 128x6 bit                |
+| ADDRESS SPACE PARTITIONS | ADDRESS SPACE PARTITIONS | ADDRESS SPACE PARTITIONS | ADDRESS SPACE PARTITIONS | ADDRESS SPACE PARTITIONS |
+| - | - | - | - | - |
+| Address ranges (incl. RRS) | Address ranges (incl. RRS) | Address ranges (incl. RRS) | Assignment | Assignment |
+| %000 0000 | . . . | %000 1111 | 16 registers for stepper motor #1 | Registers with up to 24 bits |
+| %001 0000 | . . . | %001 1111 | 16 registers for stepper motor #2 | Registers with up to 24 bits |
+| %010 0000 | . . . | %010 1111 | 16 registers for stepper motor #3 | Registers with up to 24 bits |
+| %011 0000 | . . . | %011 1110 | 15 common registers | Registers with up to 24 bits |
+|  |  | %011 1111 | 1 global parameter register | Registers with up to 24 bits |
+| %100 0000 | . . . | %101 1111 | 32 addresses of 2x6 bit for driver chain configuration | RAM 128x6 bit |
+| %110 0000 | . . . | %111 1111 | 32 addresses of 2x6 bit for microstep table | RAM 128x6 bit |
 
 ## CHANGING TARGET POSITION OR TARGET VELOCITY OF SINGLE MOTORS
 
@@ -1229,24 +1229,24 @@ The registers hold binary coded numbers. Some are unsigned (positive) numbers, s
 
 ## OVERVIEW AXIS PARAMETER REGISTER MAPPING
 
-| REGISTER                            | R/W             | T YPE                             | DESCRIPTION                                                                                                                                                                                                                                                                                                                                     |
-|-------------------------------------|-----------------|-----------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| X_TARGET                            | R/W             | 24 bit                            | This register holds the current target position in units of microsteps. Positions can be treated as signed or unsigned.                                                                                                                                                                                                                         |
-| X_ACTUAL                            | R/W* 2          | 24 bit                            | The current position of each stepper motor is available by read out of this register. Positions can be treated as signed or unsigned.                                                                                                                                                                                                           |
-| V_MIN                               | R/W             | 11 bit unsigned                   | This register holds the absolute velocity value at or below which the stepper motor can be stopped abruptly.                                                                                                                                                                                                                                    |
-| V_MAX                               | R/W             | 11 bit unsigned                   | This parameter sets the maximum motor velocity.                                                                                                                                                                                                                                                                                                 |
-| V_TARGET                            | R/W             | 12 bit signed                     | The V_TARGET register holds the current target velocity. The use of V_TARGET depends on the chosen mode of operation.                                                                                                                                                                                                                           |
-| V_ACTUAL                            | R* 1            | 12 bit signed                     | This read-only register holds the current velocity of the associated stepper motor.                                                                                                                                                                                                                                                             |
-| A_MAX                               | R/W             | 11 bit unsigned                   | This register defines the absolute value of the desired acceleration for velocity_mode and ramp_mode (resp. soft_mode ) with a value range from 0 to 2047.                                                                                                                                                                                      |
-| A_ACTUAL                            | R               | 12 bit signed                     | The actual acceleration can be read out by the microcontroller from the A_ACTUAL read-only register.                                                                                                                                                                                                                                            |
-| IS_AGTAT IS_ALEAT IS_V0 A_THRESHOLD | R/W R/W R/W R/W | 3 bit 3 bit 3 bit 11 bit unsigned | These parameters control the current scaling values I S in SPI driver mode. Depending on the ramp phase they are applied to the motor by scaling the amplitudes of the internal sequencer.                                                                                                                                                      |
-| PMUL PDIV                           | R/W R/W         | 1+7 bit 4 bit unsigned            | These values form a floating point number with PMUL as mantissa and PDIV as exponent. PMUL and PDIV are used for calculating the deceleration ramp.                                                                                                                                                                                             |
-| RAMP_MODE REF_CONF lp               | R/W R/W R       | 2 bit 4 bit 1 bit                 | The two bits RAMP_MODE ( R_M ) select one of the four possible modes of operation. The configuration bits REF_CONF select the behavior of the reference switches. The bit called lp (latched position) is a read only status bit.                                                                                                               |
-| INTERRUPT_MASK INTERRUPT_FLAGS      | R/W R/W         | 8 bit 8 bit                       | The TMC429 provides one interrupt register of eight flags for each stepper motor.                                                                                                                                                                                                                                                               |
-| RAMP_DIV PULSE_DIV USRS             | R/W R/W R/W     | 4 bit 4 bit 2 bit                 | The parameter RAMP_DIV scales the acceleration parameter A_MAX. The pulse generator clock - defining the maximum step pulse rate - is determined by the parameter PULSE_DIV . The parameter PULSE_DIV scales the velocity parameters. The parameter USRS (µstep resolution selection) is used for setting the microstep resolution in SPI mode. |
-| DX_REF_TOLERANCE                    | R/W             | 12 bit                            | DX_REF_TOLERANCE excludes a motion range to allow motion near the reference position.                                                                                                                                                                                                                                                           |
-| X_LATCHED                           | R               | 24 bit unsigned                   | This read-only register stores the actual position X_ACTUAL upon a change of the reference switch state.                                                                                                                                                                                                                                        |
-| USTEP_COUNT_429                     | R/W             | 8 bit                             | The read-write register USTEP_COUNT_429 holds the actual microstep pointer of the internal sequencer.                                                                                                                                                                                                                                           |
+| REGISTER | R/W | T YPE | DESCRIPTION |
+| - | - | - | - |
+| X_TARGET | R/W | 24 bit | This register holds the current target position in units of microsteps. Positions can be treated as signed or unsigned. |
+| X_ACTUAL | R/W* 2 | 24 bit | The current position of each stepper motor is available by read out of this register. Positions can be treated as signed or unsigned. |
+| V_MIN | R/W | 11 bit unsigned | This register holds the absolute velocity value at or below which the stepper motor can be stopped abruptly. |
+| V_MAX | R/W | 11 bit unsigned | This parameter sets the maximum motor velocity. |
+| V_TARGET | R/W | 12 bit signed | The V_TARGET register holds the current target velocity. The use of V_TARGET depends on the chosen mode of operation. |
+| V_ACTUAL | R* 1 | 12 bit signed | This read-only register holds the current velocity of the associated stepper motor. |
+| A_MAX | R/W | 11 bit unsigned | This register defines the absolute value of the desired acceleration for velocity_mode and ramp_mode (resp. soft_mode ) with a value range from 0 to 2047. |
+| A_ACTUAL | R | 12 bit signed | The actual acceleration can be read out by the microcontroller from the A_ACTUAL read-only register. |
+| IS_AGTAT IS_ALEAT IS_V0 A_THRESHOLD | R/W R/W R/W R/W | 3 bit 3 bit 3 bit 11 bit unsigned | These parameters control the current scaling values I S in SPI driver mode. Depending on the ramp phase they are applied to the motor by scaling the amplitudes of the internal sequencer. |
+| PMUL PDIV | R/W R/W | 1+7 bit 4 bit unsigned | These values form a floating point number with PMUL as mantissa and PDIV as exponent. PMUL and PDIV are used for calculating the deceleration ramp. |
+| RAMP_MODE REF_CONF lp | R/W R/W R | 2 bit 4 bit 1 bit | The two bits RAMP_MODE ( R_M ) select one of the four possible modes of operation. The configuration bits REF_CONF select the behavior of the reference switches. The bit called lp (latched position) is a read only status bit. |
+| INTERRUPT_MASK INTERRUPT_FLAGS | R/W R/W | 8 bit 8 bit | The TMC429 provides one interrupt register of eight flags for each stepper motor. |
+| RAMP_DIV PULSE_DIV USRS | R/W R/W R/W | 4 bit 4 bit 2 bit | The parameter RAMP_DIV scales the acceleration parameter A_MAX. The pulse generator clock - defining the maximum step pulse rate - is determined by the parameter PULSE_DIV . The parameter PULSE_DIV scales the velocity parameters. The parameter USRS (µstep resolution selection) is used for setting the microstep resolution in SPI mode. |
+| DX_REF_TOLERANCE | R/W | 12 bit | DX_REF_TOLERANCE excludes a motion range to allow motion near the reference position. |
+| X_LATCHED | R | 24 bit unsigned | This read-only register stores the actual position X_ACTUAL upon a change of the reference switch state. |
+| USTEP_COUNT_429 | R/W | 8 bit | The read-write register USTEP_COUNT_429 holds the actual microstep pointer of the internal sequencer. |
 
 ## 8.1.1 X\_TARGET (IDX=%0000)
 
@@ -1319,12 +1319,12 @@ If X\_ACTUAL is overwritten in ramp\_mode or soft\_mode the motor directly drive
 
 The use of V\_TARGET depends on the chosen mode of operation:
 
-| Mode of operation   | Functionality of V_TARGET                                                                                                                                                                                                                                   |
-|---------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ramp_mode           | The V_TARGET register holds the current target velocity calculated internally by the ramp generator.                                                                                                                                                        |
-| velocity_mode       | A target velocity can be written into the V_TARGET register. The associated stepper motor accelerates until it reaches the specified target velocity. The velocity is changed according to the motion parameter limits if the register V_TARGET is changed. |
-| hold_mode           | The register V_TARGET is ignored.                                                                                                                                                                                                                           |
-| soft_mode           | The V_TARGET register holds the current target velocity calculated internally by the ramp generator.                                                                                                                                                        |
+| Mode of operation | Functionality of V_TARGET |
+| - | - |
+| ramp_mode | The V_TARGET register holds the current target velocity calculated internally by the ramp generator. |
+| velocity_mode | A target velocity can be written into the V_TARGET register. The associated stepper motor accelerates until it reaches the specified target velocity. The velocity is changed according to the motion parameter limits if the register V_TARGET is changed. |
+| hold_mode | The register V_TARGET is ignored. |
+| soft_mode | The V_TARGET register holds the current target velocity calculated internally by the ramp generator. |
 
 ## UNIT OF VELOCITY
 
@@ -1419,16 +1419,16 @@ is the threshold used for comparing with the current
 
 The parameters IS\_AGTAT , IS\_ALEAT , and IS\_V0 are bit vectors of three bit width. One of these bit vectors is selected conditionally and assigned to the interim bit vector I\_SCALE .
 
-|   I_SCALE |   I_SCALE |   I_SCALE | I S   | I S    | I S   |
-|-----------|-----------|-----------|-------|--------|-------|
-|         0 |         0 |         0 | 1     | = 100  | %     |
-|         0 |         0 |         1 | 1 / 8 | = 12.5 | %     |
-|         0 |         1 |         0 | 2 / 8 | = 25   | %     |
-|         0 |         1 |         1 | 3 / 8 | = 37.5 | %     |
-|         1 |         0 |         0 | 4 / 8 | = 50   | %     |
-|         1 |         0 |         1 | 5 / 8 | = 62.5 | %     |
-|         1 |         1 |         0 | 6 / 8 | = 75   | %     |
-|         1 |         1 |         1 | 7 / 8 | = 87.5 | %     |
+| I_SCALE | I_SCALE | I_SCALE | I S | I S | I S |
+| - | - | - | - | - | - |
+| 0 | 0 | 0 | 1 | = 100 | % |
+| 0 | 0 | 1 | 1 / 8 | = 12.5 | % |
+| 0 | 1 | 0 | 2 / 8 | = 25 | % |
+| 0 | 1 | 1 | 3 / 8 | = 37.5 | % |
+| 1 | 0 | 0 | 4 / 8 | = 50 | % |
+| 1 | 0 | 1 | 5 / 8 | = 62.5 | % |
+| 1 | 1 | 0 | 6 / 8 | = 75 | % |
+| 1 | 1 | 1 | 7 / 8 | = 87.5 | % |
 
 ## NOTE
 
@@ -1443,13 +1443,13 @@ If the velocity is zero, the parameter IS\_V0 is  used for scaling.
 
 If  the velocity is not zero, either IS\_ALEAT or IS\_AGTAT is used for scaling. This depends on the absolute value of the acceleration and the acceleration threshold A\_THRESHOLD .
 
-| CURRENT SCALE SELECTION SCHEME   | CURRENT SCALE SELECTION SCHEME   | CURRENT SCALE SELECTION SCHEME   |
-|----------------------------------|----------------------------------|----------------------------------|
-| Velocity value                   | A THRESHOLD value                | I S scale factor selection       |
-| v= 0* 1)                         |                                  | I S := IS_V0 * 2)                |
-| v ≠ 0                            | A THRESHOLD > 1023               | I S := IS_ALEAT * 3)             |
-| v ≠ 0                            | &#124; a &#124; ≤ A THRESHOLD    | I S := IS_ALEAT                  |
-| v ≠ 0                            | &#124; a &#124; > A THRESHOLD    | I S := IS_AGTAT                  |
+| CURRENT SCALE SELECTION SCHEME | CURRENT SCALE SELECTION SCHEME | CURRENT SCALE SELECTION SCHEME |
+| - | - | - |
+| Velocity value | A THRESHOLD value | I S scale factor selection |
+| v= 0* 1) |  | I S := IS_V0 * 2) |
+| v ≠ 0 | A THRESHOLD > 1023 | I S := IS_ALEAT * 3) |
+| v ≠ 0 | &#124; a &#124; ≤ A THRESHOLD | I S := IS_ALEAT |
+| v ≠ 0 | &#124; a &#124; > A THRESHOLD | I S := IS_AGTAT |
 
 * 1) The configuration bit continuous\_update of the stepper motor global parameter register must be set to 1 to make sure that the coil current is scaled for v=0 if all motors are at rest. The current scale for V=0 takes place delayed to avoid mechanical step loss due to oscillations of the motor after it has been stopped.
 
@@ -1597,22 +1597,22 @@ The C language example pmulpdiv.c can be found on www.trinamic.com. The source c
 
 The configuration words REF\_CONF and RAMP\_MODE are accessed via a common address.
 
-| LP , RAMP_MODE , AND REF_CONF   | LP , RAMP_MODE , AND REF_CONF                                                  |
-|---------------------------------|--------------------------------------------------------------------------------|
-| Bit or Register                 | Function                                                                       |
-| RAMP_MODE                       | The two bits RAMP_MODE ( R_M ) select one of the four possible stepping modes. |
-| lp                              | The bit called lp (latched position) is a read only status bit.                |
-| REF_CONF                        | The configuration bits REF_CONF select the behavior of the reference switches. |
+| LP , RAMP_MODE , AND REF_CONF | LP , RAMP_MODE , AND REF_CONF |
+| - | - |
+| Bit or Register | Function |
+| RAMP_MODE | The two bits RAMP_MODE ( R_M ) select one of the four possible stepping modes. |
+| lp | The bit called lp (latched position) is a read only status bit. |
+| REF_CONF | The configuration bits REF_CONF select the behavior of the reference switches. |
 
 ## 8.1.11.1 RAMP\_MODE Register
 
-| TMC429 MOTION MODES   | TMC429 MOTION MODES   | TMC429 MOTION MODES                                                                                                                                                                                                                                |
-|-----------------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RAMP_MODE bits        | Mode                  | Function                                                                                                                                                                                                                                           |
-| %00                   | ramp_mode             | Default mode for positioning applications with trapezoidal ramp. This mode is provided as default mode for positioning tasks.                                                                                                                      |
-| %01                   | soft_mode             | Similar to ramp_mode , but with soft target position approaching. The target position is approached with exponentially reduced velocity. This feature can be useful for applications where vibrations at the target position have to be minimized. |
-| %10                   | velocity_mode         | Mode for velocity control applications, change of velocities with linear ramps. This mode is for applications, where stepper motors have to be driven precisely with constant velocity.                                                            |
-| %11                   | hold_mode             | The velocity is controlled by the microcontroller, motion parameter limits are ignored. This mode is provided for motion control applications, where the ramp generation is completely controlled by the microcontroller.                          |
+| TMC429 MOTION MODES | TMC429 MOTION MODES | TMC429 MOTION MODES |
+| - | - | - |
+| RAMP_MODE bits | Mode | Function |
+| %00 | ramp_mode | Default mode for positioning applications with trapezoidal ramp. This mode is provided as default mode for positioning tasks. |
+| %01 | soft_mode | Similar to ramp_mode , but with soft target position approaching. The target position is approached with exponentially reduced velocity. This feature can be useful for applications where vibrations at the target position have to be minimized. |
+| %10 | velocity_mode | Mode for velocity control applications, change of velocities with linear ramps. This mode is for applications, where stepper motors have to be driven precisely with constant velocity. |
+| %11 | hold_mode | The velocity is controlled by the microcontroller, motion parameter limits are ignored. This mode is provided for motion control applications, where the ramp generation is completely controlled by the microcontroller. |
 
 ## 8.1.11.2 The REF\_CONF Register and the lp Read-Only Status Bit
 
@@ -1626,20 +1626,20 @@ Figure 8.4 Left switch and right switch for reference search and automatic stop 
 
 The bits contained in the REF\_CONF register control the semantic and the actions of the reference/stop switch  modes  for  interrupt  generation  as  explained  later.  The  stepper  motor  stops  if  the reference/stop switch becomes active. This mechanism reacts only to the switch which corresponds to the actual motion direction, e.g. the right switch when moving to a more positive position. The configuration  bits named disable\_stop\_l respectively disable\_stop\_r disable these automatic stop functions. If the bit soft\_stop is  set,  the  motor stops with linear ramp as determined by A\_MAX .
 
-| REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT   | REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT   | REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT   | REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT                                                                                                                                                                                                                                                                                                                                                                            |
-|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| REF_CONF mnemonic                                                |                                                                  |                                                                  | Function                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| disable_stop_l                                                   | 0                                                                | :                                                                | The motor will be stopped when the velocity is negative ( V_ACTUAL < 0) and the left reference switch becomes active.                                                                                                                                                                                                                                                                                                                     |
-| disable_stop_l                                                   | 1                                                                | :                                                                | Left reference switch is disabled as an automatic stop switch.                                                                                                                                                                                                                                                                                                                                                                            |
-| disable_stop_r                                                   | 0                                                                | :                                                                | Stops a motor if the velocity is positive ( V_ACTUAL > 0) and the right reference switch becomes active.                                                                                                                                                                                                                                                                                                                                  |
-| disable_stop_r                                                   | 1                                                                | :                                                                | Right reference switch is disabled as an automatic stop switch.                                                                                                                                                                                                                                                                                                                                                                           |
-| soft_stop                                                        | 0                                                                | :                                                                | Stopping takes place immediately; motion parameter limits are ignored.                                                                                                                                                                                                                                                                                                                                                                    |
-| soft_stop                                                        | 1                                                                | :                                                                | Stopping takes place in consideration of motion parameter limits; stops with linear ramp.                                                                                                                                                                                                                                                                                                                                                 |
-| ref_RnL                                                          |                                                                  |                                                                  | The bit ref_RnL ( reference switch Right not Left ) defines which switch will be used as the reference switch. The definition of the reference switch by the configuration bit ref_RnL has no effect on the stop function of the reference switches if disable_stop_l = 0 respectively disable_stop_r = 0. The left reference switch controls reference switch functions. The right (not left) reference switch controls reference switch |
-| ref_RnL                                                          | 0                                                                | :                                                                |                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| ref_RnL                                                          | 1                                                                | :                                                                | functions.                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| lp                                                               | 0                                                                | :                                                                | This is the power-on default of the lp (latched position waiting) bit.                                                                                                                                                                                                                                                                                                                                                                    |
-| lp                                                               | 1                                                                | :                                                                | X_LATCHED has been initialized by a write access to latch the position on a change of the reference switch. It is set to 0 after a position has been latched.                                                                                                                                                                                                                                                                             |
+| REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT | REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT | REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT | REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT |
+| - | - | - | - |
+| REF_CONF mnemonic |  |  | Function |
+| disable_stop_l | 0 | : | The motor will be stopped when the velocity is negative ( V_ACTUAL < 0) and the left reference switch becomes active. |
+| disable_stop_l | 1 | : | Left reference switch is disabled as an automatic stop switch. |
+| disable_stop_r | 0 | : | Stops a motor if the velocity is positive ( V_ACTUAL > 0) and the right reference switch becomes active. |
+| disable_stop_r | 1 | : | Right reference switch is disabled as an automatic stop switch. |
+| soft_stop | 0 | : | Stopping takes place immediately; motion parameter limits are ignored. |
+| soft_stop | 1 | : | Stopping takes place in consideration of motion parameter limits; stops with linear ramp. |
+| ref_RnL |  |  | The bit ref_RnL ( reference switch Right not Left ) defines which switch will be used as the reference switch. The definition of the reference switch by the configuration bit ref_RnL has no effect on the stop function of the reference switches if disable_stop_l = 0 respectively disable_stop_r = 0. The left reference switch controls reference switch functions. The right (not left) reference switch controls reference switch |
+| ref_RnL | 0 | : |  |
+| ref_RnL | 1 | : | functions. |
+| lp | 0 | : | This is the power-on default of the lp (latched position waiting) bit. |
+| lp | 1 | : | X_LATCHED has been initialized by a write access to latch the position on a change of the reference switch. It is set to 0 after a position has been latched. |
 
 There is a functional difference between reference switches and stop switches. Reference switches are used to determine a reference position for a stepper motor. Stop switches are used for automatic stopping a motor when reaching a limit. The signals of switches are processed via the inputs REF1, REF2,  REF3,  REFR1,  REFR2,  and  REFR3. They might be used as automatic stop switches, reference switches, or both.
 
@@ -1666,29 +1666,29 @@ Interrupt bits are named int\_&lt;mnemonic&gt; . The interrupt out nINT\_SDO\_C 
 - -Interrupt  flags  are  reset  to  0  by  a  write  access  (RW=0)  to  their  interrupt  register  address (IDX=%1011).  Write 1 at the position of the bit to clear the flag. Writing a 0 to the corresponding position leaves the interrupt flag untouched.
 - -Interrupt flags are forced to 0 if the corresponding mask bit is disabled (0).
 
-| INTERRUPT FLAGS FOR EACH MOTOR   | INTERRUPT FLAGS FOR EACH MOTOR                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|----------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| int_<mnemonic>                   | Function                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| int_pos_end                      | If a target position is reached while the interrupt mask mask_pos_end is 1, the bit is set to 1.                                                                                                                                                                                                                                                                                                                                                                                       |
-| int_ref_wrong                    | Reference switch signal was active outside the reference switch tolerance range (defined by the DX_REF_TOLERANCE register). The switches processed via the inputs REF1, REF2, REF3, REFR1, REFR2, and REFR3 can be used as stop switches for automatic motion limiting, as reference switches, and for both. If a reference switch becomes active out of the reference switch tolerance range the interrupt flag int_ref_wrong is set if the interrupt mask bit mask_ref_wrong is set. |
-| int_ref_miss                     | The interrupt flag int_ref_miss is set if the reference switch is inactive at the 0 position and the mask mask_ref_miss is enabled.                                                                                                                                                                                                                                                                                                                                                    |
-| int_stop                         | The int_stop flag is set, if the reference switch has forced a stop during motion and if the interrupt mask mask_stop is set.                                                                                                                                                                                                                                                                                                                                                          |
-| int_stop_left_low                | High to low transition of left reference switch. The int_stop_left_low flag is set if the reference switch changes from high to low and if the interrupt mask bit mask_stop_left_low is set.                                                                                                                                                                                                                                                                                           |
-| int_stop_right_low               | High to low transition of right reference switch. The int_stop_right_low flag is set if the reference switch changes from high to low and if the interrupt mask bit mask_stop_right_low is set.                                                                                                                                                                                                                                                                                        |
-| int_stop_left_high               | Low to high transition of left reference switch. The int_stop_left_high flag indicates that the left reference switch input changes from low to high if the mask bit mask_stop_left_high is set.                                                                                                                                                                                                                                                                                       |
-| int_stop_right_high              | Low to high transition of right reference switch. The int_stop_right_high flag indicates that the right reference switch input changes from low to high if the mask bit mask_stop_right_high is set.                                                                                                                                                                                                                                                                                   |
+| INTERRUPT FLAGS FOR EACH MOTOR | INTERRUPT FLAGS FOR EACH MOTOR |
+| - | - |
+| int_<mnemonic> | Function |
+| int_pos_end | If a target position is reached while the interrupt mask mask_pos_end is 1, the bit is set to 1. |
+| int_ref_wrong | Reference switch signal was active outside the reference switch tolerance range (defined by the DX_REF_TOLERANCE register). The switches processed via the inputs REF1, REF2, REF3, REFR1, REFR2, and REFR3 can be used as stop switches for automatic motion limiting, as reference switches, and for both. If a reference switch becomes active out of the reference switch tolerance range the interrupt flag int_ref_wrong is set if the interrupt mask bit mask_ref_wrong is set. |
+| int_ref_miss | The interrupt flag int_ref_miss is set if the reference switch is inactive at the 0 position and the mask mask_ref_miss is enabled. |
+| int_stop | The int_stop flag is set, if the reference switch has forced a stop during motion and if the interrupt mask mask_stop is set. |
+| int_stop_left_low | High to low transition of left reference switch. The int_stop_left_low flag is set if the reference switch changes from high to low and if the interrupt mask bit mask_stop_left_low is set. |
+| int_stop_right_low | High to low transition of right reference switch. The int_stop_right_low flag is set if the reference switch changes from high to low and if the interrupt mask bit mask_stop_right_low is set. |
+| int_stop_left_high | Low to high transition of left reference switch. The int_stop_left_high flag indicates that the left reference switch input changes from low to high if the mask bit mask_stop_left_high is set. |
+| int_stop_right_high | Low to high transition of right reference switch. The int_stop_right_high flag indicates that the right reference switch input changes from low to high if the mask bit mask_stop_right_high is set. |
 
-| INTERRUPT MASK BIT FOR EACH MOTOR   | INTERRUPT MASK BIT FOR EACH MOTOR   |
-|-------------------------------------|-------------------------------------|
-| mask_<mnemonic>                     | Function                            |
-| mask_pos_end                        | 1: mask enabled; 0: mask disabled.  |
-| mask_ref_wrong                      | 1: mask enabled; 0: mask disabled.  |
-| mask_ref_miss                       | 1: mask enabled; 0: mask disabled.  |
-| mask_stop                           | 1: mask enabled; 0: mask disabled.  |
-| mask_stop_left_low                  | 1: mask enabled; 0: mask disabled.  |
-| mask_stop_right_low                 | 1: mask enabled; 0: mask disabled.  |
-| mask_stop_left_high                 | 1: mask enabled; 0: mask disabled.  |
-| mask_stop_right_high                | 1: mask enabled; 0: mask disabled.  |
+| INTERRUPT MASK BIT FOR EACH MOTOR | INTERRUPT MASK BIT FOR EACH MOTOR |
+| - | - |
+| mask_<mnemonic> | Function |
+| mask_pos_end | 1: mask enabled; 0: mask disabled. |
+| mask_ref_wrong | 1: mask enabled; 0: mask disabled. |
+| mask_ref_miss | 1: mask enabled; 0: mask disabled. |
+| mask_stop | 1: mask enabled; 0: mask disabled. |
+| mask_stop_left_low | 1: mask enabled; 0: mask disabled. |
+| mask_stop_right_low | 1: mask enabled; 0: mask disabled. |
+| mask_stop_left_high | 1: mask enabled; 0: mask disabled. |
+| mask_stop_right_high | 1: mask enabled; 0: mask disabled. |
 
 <!-- image -->
 
@@ -1702,9 +1702,9 @@ The frequency of the external clock signal (pin CLK) is divided by 32 (see Figur
 
 RAMP\_DIV and PULSE\_DIV allow a division of 1/32 f CLK by the following value settings:
 
-| value       |   0 |   1 |   2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 |   10 |   11 |   12 |   13 |
-|-------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|------|------|------|
-| division by |   1 |   2 |   4 |   8 |  16 |  32 |  64 | 128 | 256 | 512 | 1024 | 2048 | 4096 | 8192 |
+| value | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| division by | 1 | 2 | 4 | 8 | 16 | 32 | 64 | 128 | 256 | 512 | 1024 | 2048 | 4096 | 8192 |
 
 PULSE\_DIV
 
@@ -1800,17 +1800,17 @@ The three bit wide parameter USRS determine the microstep resolution for an asso
 
 The microstep counters are initialized to 0 during power-on reset. With each microstep an associated counter accumulates the programmed microstep resolution value USRS .
 
-| MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER   | MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER   | MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER   | MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER   | MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER    | MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER   |
-|-----------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|------------------------------------------------------|-----------------------------------------------------|
-| USRS                                                | USRS                                                | USRS                                                | [Microsteps / full step]                            | Significant DAC Bits (controlling current amplitude) | Comment                                             |
-| 0                                                   | 0                                                   | 0                                                   | 1                                                   | -                                                    | full step (constant current amplitude)              |
-| 0                                                   | 0                                                   | 1                                                   | 2                                                   | 5 (MSB)                                              | half step                                           |
-| 0                                                   | 1                                                   | 0                                                   | 4                                                   | 5 (MSB), 4                                           | microstepping                                       |
-| 0                                                   | 1                                                   | 1                                                   | 8                                                   | 5 (MSB), 4, 3                                        | microstepping                                       |
-| 1                                                   | 0                                                   | 0                                                   | 16                                                  | 5 (MSB), 4, 3, 2                                     | microstepping                                       |
-| 1                                                   | 0                                                   | 1                                                   | 32                                                  | 5 (MSB), 4, 3, 2, 1                                  | microstepping                                       |
-| 1                                                   | 1                                                   | 0                                                   | 64                                                  | 5 (MSB), 4, 3, 2, 1, 0 (LSB)                         | microstepping                                       |
-| 1                                                   | 1                                                   | 1                                                   | 64                                                  | 5 (MSB), 4, 3, 2, 1, 0 (LSB)                         | microstepping                                       |
+| MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER | MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER | MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER | MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER | MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER | MICROSTEP RESOLUTION SELECTION ( USRS ) PARAMETER |
+| - | - | - | - | - | - |
+| USRS | USRS | USRS | [Microsteps / full step] | Significant DAC Bits (controlling current amplitude) | Comment |
+| 0 | 0 | 0 | 1 | - | full step (constant current amplitude) |
+| 0 | 0 | 1 | 2 | 5 (MSB) | half step |
+| 0 | 1 | 0 | 4 | 5 (MSB), 4 | microstepping |
+| 0 | 1 | 1 | 8 | 5 (MSB), 4, 3 | microstepping |
+| 1 | 0 | 0 | 16 | 5 (MSB), 4, 3, 2 | microstepping |
+| 1 | 0 | 1 | 32 | 5 (MSB), 4, 3, 2, 1 | microstepping |
+| 1 | 1 | 0 | 64 | 5 (MSB), 4, 3, 2, 1, 0 (LSB) | microstepping |
+| 1 | 1 | 1 | 64 | 5 (MSB), 4, 3, 2, 1, 0 (LSB) | microstepping |
 
 ## 8.1.14 DX\_REF\_TOLERANCE (IDX=%1101)
 
@@ -1836,13 +1836,13 @@ The  registers  addressed  by  RRS=0  with  SMDA=%11  are  global  common  param
 
 ## OVERVIEW GLOBAL PARAMETER REGISTER MAPPING
 
-| REGISTER                                | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                    |
-|-----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| DATAGRAM_LOW_WORD DATAGRAM_HIGH_WORD    | The registers are used to store datagrams sent back from the stepper motor driver chain.                                                                                                                                                                                                                                                                       |
-| cdgw                                    | The status bit signals an update of DATAGRAM_LOW_WORD and DATAGRAM_HIGH_WORD .                                                                                                                                                                                                                                                                                 |
-| COVER_DATAGRAM                          | The TMC429 provides for directly sending datagrams from the microcontroller to the stepper motor drivers. A datagram can be transferred to the stepper motor driver by partially covering one datagram sent to the driver chain.                                                                                                                               |
-| COVER_POS COVER_LEN                     | The parameter COVER_POS defines the position of the first datagram bit to be covered by the COVER_DATAGRAM (JDX=%0011). The number of bits to be covered is defined by COVER_LEN .                                                                                                                                                                             |
-| IF_CONFIGURATION_429                    | This register is used for configuration of - the reference switch inputs - the de-multiplexed interrupt output - the Step/Dir interface - the association of the position compare output signal to one stepper motor                                                                                                                                           |
+| REGISTER | DESCRIPTION |
+| - | - |
+| DATAGRAM_LOW_WORD DATAGRAM_HIGH_WORD | The registers are used to store datagrams sent back from the stepper motor driver chain. |
+| cdgw | The status bit signals an update of DATAGRAM_LOW_WORD and DATAGRAM_HIGH_WORD . |
+| COVER_DATAGRAM | The TMC429 provides for directly sending datagrams from the microcontroller to the stepper motor drivers. A datagram can be transferred to the stepper motor driver by partially covering one datagram sent to the driver chain. |
+| COVER_POS COVER_LEN | The parameter COVER_POS defines the position of the first datagram bit to be covered by the COVER_DATAGRAM (JDX=%0011). The number of bits to be covered is defined by COVER_LEN . |
+| IF_CONFIGURATION_429 | This register is used for configuration of - the reference switch inputs - the de-multiplexed interrupt output - the Step/Dir interface - the association of the position compare output signal to one stepper motor |
 | STEPPER MOTOR GLOBAL PARAMETER REGISTER | This register holds different configuration bits for the stepper motor driver chain and defines - polarities and chip select signal (SPI) - timing (SPI mode / Step/Dir mode) - number of stepper motor drivers in the chain (SPI) - updates (SPI) - multiplexing reference switch inputs (TMC429-I and TMC429-PI24) - reference switch adjustments (TMC429-I) |
 
 ## 8.2.1 DATAGRAM\_LOW\_WORD (JDX=%0000) &amp; DATAGRAM\_HIGH\_WORD (JDX=%0001)
@@ -1902,19 +1902,19 @@ The register IF\_CONFIGURATION\_429 is  the  interface configuration register fo
 - -the Step/Dir interface, and
 - -the association of the position compare output signal to one stepper motor.
 
-| INTERFACE CONFIGURATION   | REGISTER CONTROL BITS                                                                                                                                                                                                                                                                                                                                      |
-|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| IF_CONFIGURATION_429      | Function                                                                                                                                                                                                                                                                                                                                                   |
-| inv_ref                   | Invert common polarity for all reference switches. If this bit is set, a low level on the input signals an active reference switch.                                                                                                                                                                                                                        |
-| sdo_int                   | Map internal non-multiplexed interrupt status to nINT_SDO_C (needs SDOZ_C as SDO_C for read back information from the TMC429 to the microcontroller). With SDO_INT=1 the nINT_SDO_C is a non-multiplexed nINT output to the microcontroller                                                                                                                |
-| step_half                 | Toggle on each step pulse (this halfs the step frequency, both pulse edges represent steps). step_half reduces the required step pulse bandwidth and is useful if for low-bandwidth optocouplers. This function can be used for the TMC262 stepper driver.                                                                                                 |
-| inv_stp                   | Invert step pulse polarity. This configuration can be used for adaption of the step polarity to external driver stages.                                                                                                                                                                                                                                    |
-| inv_dir                   | Invert step pulse polarity. This is for adaption to external driver stages. Alternatively, this can be used as a shaft bit to adjust the direction of motion for a motor, but do not use this as a direction bit because it has no effect on the internal handling of signs ( X_ACTUAL, V_ACTUAL … ).                                                      |
-| en_sd                     | Enable Step/Dir. This bit switches the driver to Step/Dir mode. If this flag is 0, it operates in SPI mode. Note: The step pulse timing (length) must be compatible with both, the desired step frequency and the external drivers' requirements. The step pulse timing is determined by the 4 LSBs of CLK2_DIV when Step/Dir mode is selected by EN_SD=1. |
-| pos_comp_sel              | Select one motor out of three motors for the position compare function output of the TMC429 named POSCMP. %00 Motor 1                                                                                                                                                                                                                                      |
-| pos_comp_sel              | %01 Motor 2                                                                                                                                                                                                                                                                                                                                                |
-| pos_comp_sel              | %10 Motor 3                                                                                                                                                                                                                                                                                                                                                |
-| en_refr                   | Enable TMC429 reference inputs REFR1, REFR2, REFR3. As a default, the right reference inputs are disabled (EN_REFR=0).                                                                                                                                                                                                                                     |
+| INTERFACE CONFIGURATION | REGISTER CONTROL BITS |
+| - | - |
+| IF_CONFIGURATION_429 | Function |
+| inv_ref | Invert common polarity for all reference switches. If this bit is set, a low level on the input signals an active reference switch. |
+| sdo_int | Map internal non-multiplexed interrupt status to nINT_SDO_C (needs SDOZ_C as SDO_C for read back information from the TMC429 to the microcontroller). With SDO_INT=1 the nINT_SDO_C is a non-multiplexed nINT output to the microcontroller |
+| step_half | Toggle on each step pulse (this halfs the step frequency, both pulse edges represent steps). step_half reduces the required step pulse bandwidth and is useful if for low-bandwidth optocouplers. This function can be used for the TMC262 stepper driver. |
+| inv_stp | Invert step pulse polarity. This configuration can be used for adaption of the step polarity to external driver stages. |
+| inv_dir | Invert step pulse polarity. This is for adaption to external driver stages. Alternatively, this can be used as a shaft bit to adjust the direction of motion for a motor, but do not use this as a direction bit because it has no effect on the internal handling of signs ( X_ACTUAL, V_ACTUAL … ). |
+| en_sd | Enable Step/Dir. This bit switches the driver to Step/Dir mode. If this flag is 0, it operates in SPI mode. Note: The step pulse timing (length) must be compatible with both, the desired step frequency and the external drivers' requirements. The step pulse timing is determined by the 4 LSBs of CLK2_DIV when Step/Dir mode is selected by EN_SD=1. |
+| pos_comp_sel | Select one motor out of three motors for the position compare function output of the TMC429 named POSCMP. %00 Motor 1 |
+| pos_comp_sel | %01 Motor 2 |
+| pos_comp_sel | %10 Motor 3 |
+| en_refr | Enable TMC429 reference inputs REFR1, REFR2, REFR3. As a default, the right reference inputs are disabled (EN_REFR=0). |
 
 <!-- image -->
 
@@ -1945,14 +1945,14 @@ Read only register that gives type und version of the design. For the TMC429 ver
 
 The current state of the reference switches can be read out with this register. The TMC429-LI, TMC429PI24, and the TMC429-I require different settings of related bits and registers before a read-out of the reference switch bits is possible.
 
-| OVERVIEW: REASONABLE SETTINGS FOR DIFFERENT PACKAGES   |       |         |           |    |    |    |    |    |    |             |       |     |    |     |           |    |    |    |    |    |
-|--------------------------------------------------------|-------|---------|-----------|----|----|----|----|----|----|-------------|-------|-----|----|-----|-----------|----|----|----|----|----|
-| refmux                                                 | mot1r | en_refr | TMC429-I  |    |    |    |    |    |    | TMC429-PI24 |       |     |    |     | TMC429-LI |    |    |    |    |    |
-|                                                        |       |         | 1l        | 1r | 2l | 2r | 3l | 3r | 1l | 1r          | 2l    | 2r  | 3l | 3r  | 1l 2l     | 1r | 2r |    | 3l | 3r |
-| 0                                                      | 0     | 0       | x         | -  | x  | -  | x  | -  | x  | -           | x     | -   | x  | -   | x         | -  | x  | -  | x  | -  |
-| 0                                                      | 0     | 1       | don't use |    |    |    |    |    | x  | x           | x     | x   | x  | * 1 | x         | x  | x  | x  | x  | x  |
-| 0                                                      | 1     | 0       | x         | x  | x  | -  | -  | -  |    |             | don't | use |    |     | don't use |    |    |    |    |    |
-| 1                                                      | 0     | 0       | x         | x  | x  | x  | x  | x  | x  | x           | x     | x   | x  | x   | don't use |    |    |    |    |    |
+| OVERVIEW: REASONABLE SETTINGS FOR DIFFERENT PACKAGES |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| refmux | mot1r | en_refr | TMC429-I |  |  |  |  |  |  | TMC429-PI24 |  |  |  |  | TMC429-LI |  |  |  |  |  |
+|  |  |  | 1l | 1r | 2l | 2r | 3l | 3r | 1l | 1r | 2l | 2r | 3l | 3r | 1l 2l | 1r | 2r |  | 3l | 3r |
+| 0 | 0 | 0 | x | - | x | - | x | - | x | - | x | - | x | - | x | - | x | - | x | - |
+| 0 | 0 | 1 | don't use |  |  |  |  |  | x | x | x | x | x | * 1 | x | x | x | x | x | x |
+| 0 | 1 | 0 | x | x | x | - | - | - |  |  | don't | use |  |  | don't use |  |  |  |  |  |
+| 1 | 0 | 0 | x | x | x | x | x | x | x | x | x | x | x | x | don't use |  |  |  |  |  |
 
 If  it  is  desired  to  invert  the  polarity  of  the  reference  switches,  the  bit inv\_ref of  the IF\_CONFIGURATION\_429 register can be set. This allows matching normally open contacts or normally closed contacts.
 
@@ -1982,16 +1982,16 @@ Please note that these registers and bits are mainly for SPI mode.
 
 In Step/Dir mode refmux and mot1r can be used for the switch configuration (TMC429-I) and the four LSBs [3…0] of the CLK2\_DIV register (named STPDIV\_429 in Step/Dir mode ) are used for timing. Please refer to chapter 10 for the calculation of Step/Dir timing.
 
-| OVERVIEW OF STEPPER MOTOR GLOBAL PARAMETER CONTROL   | OVERVIEW OF STEPPER MOTOR GLOBAL PARAMETER CONTROL   | OVERVIEW OF STEPPER MOTOR GLOBAL PARAMETER CONTROL                                                                                                                                                                                                                                                                                                         |
-|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Register                                             | Interface                                            | Function                                                                                                                                                                                                                                                                                                                                                   |
-| POLARITIES                                           | SPI                                                  | This five bit register defines polarities and chip select signals for the stepper motor driver chain.                                                                                                                                                                                                                                                      |
-| cs_ComInd                                            | SPI                                                  | This bit is used to define either if a single chip select signal nSCS_S is used in common for all stepper motor driver chips or if three chip select signals nSCS_S, nSCS2, nSCS3 are used to select stepper motor driver chips individually.                                                                                                              |
-| CLK2_DIV                                             | SPI and Step/Dir                                     | SPI mode: the eight bits named CLK2_DIV determine the clock frequency of the stepper motor driver chain clock signal SCK_S. Step/Dir mode: The timing of the Step/Dir interface is controlled by the four LSBs [3…0] of the CLK2_DIV register. The CLK2_DIV [3…0] is named STPDIV_429 . Please refer to chapter 10 for the calculation of Step/Dir timing. |
-| LSMD                                                 | SPI                                                  | For datagram configuration in SPI mode the number of stepper motor drivers is important. It is represented by the 2 bit parameter LSMD ( last stepper motor driver ).                                                                                                                                                                                      |
-| continuous_update                                    | SPI Setting                                          | This bit can be set if a continuous update of the datagrams to the motor driver chain is necessary and an external multiplexer is used. The continuous update is carried out during periods of rest ( velocity =0), too. This bit is required for the automatic current control during rest periods when using SPI drivers.                                |
-| refmux                                               | SPI                                                  | refmux is used for multiplexing the reference switch inputs of the TMC429_I (by using a 74HC157 multiplexer). If a right reference switch for the third motor is needed refmux can be used for the TMC429-PI24, too.                                                                                                                                       |
-| mot1r                                                | SPI and Step/Dir                                     | This bit is only used with the TMC429-I (16-pin package). Three available reference switches can be adjusted. Refer to chapter 9.1 (including Figure 9.2 and Figure 9.3 for further information).                                                                                                                                                          |
+| OVERVIEW OF STEPPER MOTOR GLOBAL PARAMETER CONTROL | OVERVIEW OF STEPPER MOTOR GLOBAL PARAMETER CONTROL | OVERVIEW OF STEPPER MOTOR GLOBAL PARAMETER CONTROL |
+| - | - | - |
+| Register | Interface | Function |
+| POLARITIES | SPI | This five bit register defines polarities and chip select signals for the stepper motor driver chain. |
+| cs_ComInd | SPI | This bit is used to define either if a single chip select signal nSCS_S is used in common for all stepper motor driver chips or if three chip select signals nSCS_S, nSCS2, nSCS3 are used to select stepper motor driver chips individually. |
+| CLK2_DIV | SPI and Step/Dir | SPI mode: the eight bits named CLK2_DIV determine the clock frequency of the stepper motor driver chain clock signal SCK_S. Step/Dir mode: The timing of the Step/Dir interface is controlled by the four LSBs [3…0] of the CLK2_DIV register. The CLK2_DIV [3…0] is named STPDIV_429 . Please refer to chapter 10 for the calculation of Step/Dir timing. |
+| LSMD | SPI | For datagram configuration in SPI mode the number of stepper motor drivers is important. It is represented by the 2 bit parameter LSMD ( last stepper motor driver ). |
+| continuous_update | SPI Setting | This bit can be set if a continuous update of the datagrams to the motor driver chain is necessary and an external multiplexer is used. The continuous update is carried out during periods of rest ( velocity =0), too. This bit is required for the automatic current control during rest periods when using SPI drivers. |
+| refmux | SPI | refmux is used for multiplexing the reference switch inputs of the TMC429_I (by using a 74HC157 multiplexer). If a right reference switch for the third motor is needed refmux can be used for the TMC429-PI24, too. |
+| mot1r | SPI and Step/Dir | This bit is only used with the TMC429-I (16-pin package). Three available reference switches can be adjusted. Refer to chapter 9.1 (including Figure 9.2 and Figure 9.3 for further information). |
 
 <!-- image -->
 
@@ -1999,30 +1999,30 @@ In Step/Dir mode refmux and mot1r can be used for the switch configuration (TMC4
 
 The  global  parameter  register POLARITIES is  only  used  with  SPI  motor  drivers  and  defines  all polarities necessary.
 
-| POLARITIES - GLOBAL PARAMETER REGISTER   | POLARITIES - GLOBAL PARAMETER REGISTER                                                    | POLARITIES - GLOBAL PARAMETER REGISTER                                                    |
-|------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| POLARITIES (6 bits)                      | Function                                                                                  | Function                                                                                  |
-| polarity_nscs_s                          | Controls the polarity of the selection signal nSCS_S for the stepper motor driver chain . | Controls the polarity of the selection signal nSCS_S for the stepper motor driver chain . |
-|                                          | 0                                                                                         | The nSCS_S signal is low active.                                                          |
-|                                          | 1                                                                                         | The nSCS_S signal it is high active.                                                      |
-| polarity_sck_s                           | Defines the polarity of the stepper motor driver chain clock signal SCK_S.                | Defines the polarity of the stepper motor driver chain clock signal SCK_S.                |
-|                                          | 0                                                                                         | The clock polarity is according to Figure 11.1.                                           |
-|                                          | 1                                                                                         | The clock signal SCK_S is inverted.                                                       |
-| polarity_ph_ab                           | Defines the polarity of the phase bits for the stepper motor.                             | Defines the polarity of the phase bits for the stepper motor.                             |
-|                                          | 0                                                                                         | Normal polarity.                                                                          |
-|                                          | 1                                                                                         | Polarity inverted.                                                                        |
-| polarity_fd                              | Defines the polarity of the fast decay controlling bit.                                   | Defines the polarity of the fast decay controlling bit.                                   |
-|                                          | 0                                                                                         | Fast decay is high active.                                                                |
-|                                          | 1                                                                                         | Fast decay is low active.                                                                 |
-| polarity_dac_ab                          | Defines the polarity of the DAC bit vectors.                                              | Defines the polarity of the DAC bit vectors.                                              |
-|                                          | 0                                                                                         | The DAC bits are high active (normal polarity).                                           |
-|                                          | 1                                                                                         | The DAC bits are inverted (low active).                                                   |
+| POLARITIES - GLOBAL PARAMETER REGISTER | POLARITIES - GLOBAL PARAMETER REGISTER | POLARITIES - GLOBAL PARAMETER REGISTER |
+| - | - | - |
+| POLARITIES (6 bits) | Function | Function |
+| polarity_nscs_s | Controls the polarity of the selection signal nSCS_S for the stepper motor driver chain . | Controls the polarity of the selection signal nSCS_S for the stepper motor driver chain . |
+|  | 0 | The nSCS_S signal is low active. |
+|  | 1 | The nSCS_S signal it is high active. |
+| polarity_sck_s | Defines the polarity of the stepper motor driver chain clock signal SCK_S. | Defines the polarity of the stepper motor driver chain clock signal SCK_S. |
+|  | 0 | The clock polarity is according to Figure 11.1. |
+|  | 1 | The clock signal SCK_S is inverted. |
+| polarity_ph_ab | Defines the polarity of the phase bits for the stepper motor. | Defines the polarity of the phase bits for the stepper motor. |
+|  | 0 | Normal polarity. |
+|  | 1 | Polarity inverted. |
+| polarity_fd | Defines the polarity of the fast decay controlling bit. | Defines the polarity of the fast decay controlling bit. |
+|  | 0 | Fast decay is high active. |
+|  | 1 | Fast decay is low active. |
+| polarity_dac_ab | Defines the polarity of the DAC bit vectors. | Defines the polarity of the DAC bit vectors. |
+|  | 0 | The DAC bits are high active (normal polarity). |
+|  | 1 | The DAC bits are inverted (low active). |
 
 ## 8.2.5.2 csCommonIndividual
 
-| CSCOMMONINDIVIDUAL   | - GLOBAL PARAMETER REGISTER                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| csComInd             | Defines either if a single chip select signal nSCS_S is used in common for all stepper motor driver chips (e.g. for TMC236, TMC239, TMC246, TMC249) or if three chip select signals nSCS_S, nSCS2, nSCS3 are used to select the stepper motor driver chips individually. This feature is useful only for the TMC429 within the larger packages, where the two additional chip select signals (nSCS2, nSCS3) are available. The common chip select signal nSCS_S is used if csCommonIndividual =0. The polarity control bit for the nSCS_S signal must be set to polarity_nscs_s =0 if csCommonIndividual =1. The chip select polarity is always negative for three individual chips select signals. |
+| CSCOMMONINDIVIDUAL | - GLOBAL PARAMETER REGISTER |
+| - | - |
+| csComInd | Defines either if a single chip select signal nSCS_S is used in common for all stepper motor driver chips (e.g. for TMC236, TMC239, TMC246, TMC249) or if three chip select signals nSCS_S, nSCS2, nSCS3 are used to select the stepper motor driver chips individually. This feature is useful only for the TMC429 within the larger packages, where the two additional chip select signals (nSCS2, nSCS3) are available. The common chip select signal nSCS_S is used if csCommonIndividual =0. The polarity control bit for the nSCS_S signal must be set to polarity_nscs_s =0 if csCommonIndividual =1. The chip select polarity is always negative for three individual chips select signals. |
 
 ## 8.2.5.3 CLK2\_DIV
 
@@ -2069,23 +2069,23 @@ As  result  for  a  chain  of  three drivers with 12 bit datagram length each, t
 
 For the datagram configuration in SPI mode the number of stepper motor drivers is important. It is represented by the parameter LSMD ( last stepper motor d river).
 
-| SETTING THE NUMBER OF STEPPER MOTOR DRIVERS   | SETTING THE NUMBER OF STEPPER MOTOR DRIVERS   |
-|-----------------------------------------------|-----------------------------------------------|
-| LSMD                                          | Number motor drivers                          |
-| %00 (=0)                                      | 1 motor driver                                |
-| %01 (=1)                                      | 2 motor drivers                               |
-| %10 (=2)                                      | 3 motors drivers                              |
-| %11 (=3)                                      | not allowed!                                  |
+| SETTING THE NUMBER OF STEPPER MOTOR DRIVERS | SETTING THE NUMBER OF STEPPER MOTOR DRIVERS |
+| - | - |
+| LSMD | Number motor drivers |
+| %00 (=0) | 1 motor driver |
+| %01 (=1) | 2 motor drivers |
+| %10 (=2) | 3 motors drivers |
+| %11 (=3) | not allowed! |
 
 ## 8.2.5.5 continuous\_update
 
 The TMC429 in SPI mode sends datagrams to the stepper motor driver chain only on demand. The continuous\_update bit offers two possibilities.
 
-| CONTINUOUS_UPDATE   | SETTINGS                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| continuous _update  | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-| 0                   | No datagrams are sent during rest periods if continuous_update is set to 0. This reduces communication traffic. The multiplexed reference switch inputs are only processed while datagrams are sent to the stepper motor driver chain. A stepper motor (stopped at reference switch / switch became inactive) stays at rest until a new datagram is sent from the TMC429 to the stepper motor driver chain. Afterwards, the stepper motor can be either moved into the direction opposite to the reference switch or it can be moved in both directions by disabling the automatic stop function. There is no automatic coil current scaling if the motors are at rest! This setting is recommended for low power applications, e.g. if the stepper motor drivers shall be put into standby mode. |
-| 1                   | When using a reference switch multiplexer, with the reference switches configured to stop associated stepper motors automatically, the configuration bit continuous_update must be set to 1. This forces the periodic sending of datagrams to the stepper motor driver chain and samples the reference switches periodically, if all stepper motors are at rest. With this, a stepper motor restarts if the associated reference switch becomes inactive. For automatic coil current scaling this bit must be set to 1. The coil current is scaled even though all motors are at rest ( velocity =0). Refer to chapter 8.1.9. This is the normal setting enabling all features.                                                                                                                   |
+| CONTINUOUS_UPDATE | SETTINGS |
+| - | - |
+| continuous _update | Description |
+| 0 | No datagrams are sent during rest periods if continuous_update is set to 0. This reduces communication traffic. The multiplexed reference switch inputs are only processed while datagrams are sent to the stepper motor driver chain. A stepper motor (stopped at reference switch / switch became inactive) stays at rest until a new datagram is sent from the TMC429 to the stepper motor driver chain. Afterwards, the stepper motor can be either moved into the direction opposite to the reference switch or it can be moved in both directions by disabling the automatic stop function. There is no automatic coil current scaling if the motors are at rest! This setting is recommended for low power applications, e.g. if the stepper motor drivers shall be put into standby mode. |
+| 1 | When using a reference switch multiplexer, with the reference switches configured to stop associated stepper motors automatically, the configuration bit continuous_update must be set to 1. This forces the periodic sending of datagrams to the stepper motor driver chain and samples the reference switches periodically, if all stepper motors are at rest. With this, a stepper motor restarts if the associated reference switch becomes inactive. For automatic coil current scaling this bit must be set to 1. The coil current is scaled even though all motors are at rest ( velocity =0). Refer to chapter 8.1.9. This is the normal setting enabling all features. |
 
 The continuous update datagram frequency is given by
 
@@ -2101,14 +2101,14 @@ RAMP\_DIV\_0, RAMP\_DIV\_1, and RAMP\_DIV\_2 are  the RAMP\_DIV settings of the 
 
 mot1r is  useful for single or dual motor applications with the TMC429-I. It can be used in SPI mode and in Step/Dir mode. In a configuration with SPI drivers and external reference multiplexer ( refmux =1) all reference switches are available even with TMC429-I. This configuration may also be useful with the TMC429-PI24. Without multiplexing the TMC429-PI24 offers three left switches but only two right switches.
 
-| ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS   | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS   | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS   | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS   | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS   | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS   | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS   | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS   |
-|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|
-| refmux TMC429-I and TMC429-PI24 SPI only                          | mot1r SPI only                                                    | Motor 1                                                           | Motor 1                                                           | Motor 2                                                           | Motor 2                                                           | Motor 3                                                           | Motor 3                                                           |
-| refmux TMC429-I and TMC429-PI24 SPI only                          | mot1r SPI only                                                    | left switch                                                       | right switch                                                      | left switch                                                       | right switch                                                      | left switch                                                       | right switch                                                      |
-| 0                                                                 | 0                                                                 | REF1                                                              | %                                                                 | REF2                                                              | %                                                                 | REF3                                                              | %                                                                 |
-| 0                                                                 | 1                                                                 | REF1                                                              | REF3                                                              | REF2                                                              | %                                                                 | %                                                                 | %                                                                 |
-| 1                                                                 | 0                                                                 | REF1_LEFT                                                         | REF1_RIGHT                                                        | REF2_LEFT                                                         | REF2_RIGHT                                                        | REF3_LEFT                                                         | REF3_RIGHT                                                        |
-| 1                                                                 | 1                                                                 | REF1_LEFT                                                         | REF1_RIGHT                                                        | REF2_LEFT                                                         | REF2_RIGHT                                                        | REF3_LEFT                                                         | REF3_RIGHT                                                        |
+| ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS | ASSOCIATION OF REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS |
+| - | - | - | - | - | - | - | - |
+| refmux TMC429-I and TMC429-PI24 SPI only | mot1r SPI only | Motor 1 | Motor 1 | Motor 2 | Motor 2 | Motor 3 | Motor 3 |
+| refmux TMC429-I and TMC429-PI24 SPI only | mot1r SPI only | left switch | right switch | left switch | right switch | left switch | right switch |
+| 0 | 0 | REF1 | % | REF2 | % | REF3 | % |
+| 0 | 1 | REF1 | REF3 | REF2 | % | % | % |
+| 1 | 0 | REF1_LEFT | REF1_RIGHT | REF2_LEFT | REF2_RIGHT | REF3_LEFT | REF3_RIGHT |
+| 1 | 1 | REF1_LEFT | REF1_RIGHT | REF2_LEFT | REF2_RIGHT | REF3_LEFT | REF3_RIGHT |
 
 ## NOTES
 
@@ -2275,12 +2275,12 @@ For TRINAMIC drivers, configuration data is provided.
 
 ## 11.1 Bus Signals
 
-| Signal Description   | TMC429 Stepper Driver   |
-|----------------------|-------------------------|
-| Bus clock input      | SCK_S                   |
-| Serial data input    | SDI_S                   |
-| Serial data output   | SDO_S                   |
-| Chip select input    | nSCS_S                  |
+| Signal Description | TMC429 Stepper Driver |
+| - | - |
+| Bus clock input | SCK_S |
+| Serial data input | SDI_S |
+| Serial data output | SDO_S |
+| Chip select input | nSCS_S |
 
 ## 11.2 Timing
 
@@ -2298,17 +2298,17 @@ Figure 11.1 Timing diagram of the serial stepper motor driver interface
 - -The  polarities  of  the signals nSCS\_S and SCK\_S are programmable to use driver chips with inverted polarities without additional glue logic.
 - -The input SDI\_S of the serial driver interface must always be driven to a defined level. To avoid high impedance (Z) at this input pin while the stepper motor driver chain is idle, a pull-up resistor or a pull-down resistor of 10 K  is required at the input.
 
-| TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE   | TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE   | TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE   | TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE   | TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE   | TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE   |
-|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|
-| Symbol                                                            | Parameter                                                         | Min                                                               | Typ                                                               | Max                                                               | Unit                                                              |
-| t SUSCSdrv                                                        |                                                                   | 8                                                                 | 16                                                                | 256                                                               | CLK periods                                                       |
-| t HDSCSdrv                                                        |                                                                   | 8                                                                 | 16                                                                | 256                                                               | CLK periods                                                       |
-| t CKSL                                                            |                                                                   | 8                                                                 | 16                                                                | 256                                                               | CLK periods                                                       |
-| t CKSH                                                            |                                                                   | 8                                                                 | 16                                                                | 256                                                               | CLK periods                                                       |
-| t DAMAGRAMdrv                                                     | Datagram Length                                                   | 8+8+1*16+8+8=48                                                   |                                                                   | 512+64*512+512= 33792                                             | CLK periods                                                       |
-| t DAMAGRAMdrv                                                     | Datagram Duration for 1 - 64 bits @ fCLK = 16 MHz                 | 3                                                                 |                                                                   | 2112                                                              | µs                                                                |
-| t DAMAGRAMdrv                                                     | Datagram Duration for 1 - 64 bits @ fCLK = 32 MHz                 | 3                                                                 |                                                                   | 1056                                                              | µs                                                                |
-| t PD                                                              | CLK-rising-edge to Outputs Delay                                  |                                                                   | 5                                                                 |                                                                   | ns                                                                |
+| TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE | TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE | TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE | TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE | TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE | TIMING CHARACTERISTICS OF SERIAL STEPPER MOTOR DRIVER INTERFACE |
+| - | - | - | - | - | - |
+| Symbol | Parameter | Min | Typ | Max | Unit |
+| t SUSCSdrv |  | 8 | 16 | 256 | CLK periods |
+| t HDSCSdrv |  | 8 | 16 | 256 | CLK periods |
+| t CKSL |  | 8 | 16 | 256 | CLK periods |
+| t CKSH |  | 8 | 16 | 256 | CLK periods |
+| t DAMAGRAMdrv | Datagram Length | 8+8+1*16+8+8=48 |  | 512+64*512+512= 33792 | CLK periods |
+| t DAMAGRAMdrv | Datagram Duration for 1 - 64 bits @ fCLK = 16 MHz | 3 |  | 2112 | µs |
+| t DAMAGRAMdrv | Datagram Duration for 1 - 64 bits @ fCLK = 32 MHz | 3 |  | 1056 | µs |
+| t PD | CLK-rising-edge to Outputs Delay |  | 5 |  | ns |
 
 ## 11.3 RAM Address Partitioning and Data Organization
 
@@ -2346,42 +2346,42 @@ The total data word width is six bit: five for an internal sequencer output sign
 
 A number of control signals are required to drive 2-phase stepper motors. The serial driver interface forms the link between the TMC429 and the stepper motor driver chain. The motor driver datagram configuration defines the order of the control signals serially sent from TMC429 to the stepper motor driver chain. To define the serial order of the control signals, driver configuration codes have to be written into the stepper motor driver datagram configuration area of the on-chip configuration RAM of the TMC429. The control signals required in a given application depend on the stepping mode (full step, half step, or microstep) and on additional options related to the stepper motor driver chips used. The TMC429 primarily provides a full set of control signals individually for each of the up to three stepper motors respectively stepper motor driver chips of the daisy chain. Mnemonics for driver configuration codes are given in the table below. The names of these signals may differ to the signal names of the used stepper motor drivers.
 
-| STEPPER MOTOR DRIVER DATAGRAM CONFIGURATION           | STEPPER MOTOR DRIVER DATAGRAM CONFIGURATION   | STEPPER MOTOR DRIVER DATAGRAM CONFIGURATION   | STEPPER MOTOR DRIVER DATAGRAM CONFIGURATION           | STEPPER MOTOR DRIVER DATAGRAM CONFIGURATION           |
-|-------------------------------------------------------|-----------------------------------------------|-----------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|
-| MNEMONIC                                              | DRIVER CONFIGURATION CODE                     | DRIVER CONFIGURATION CODE                     | Function                                              | Function                                              |
-| MNEMONIC                                              | hex                                           | bin                                           |                                                       |                                                       |
-| DAC_A_0                                               | $00                                           | %00000                                        | DAC A, bit 0 ( LSB )                                  | COIL A                                                |
-| DAC_A_1                                               | $01                                           | %00001                                        | DAC A, bit 1                                          | COIL A                                                |
-| DAC_A_2                                               | $02                                           | %00010                                        | DAC A, bit 2                                          | COIL A                                                |
-| DAC_A_3                                               | $03                                           | %00011                                        | DAC A, bit 3                                          | COIL A                                                |
-| DAC_A_4                                               | $04                                           | %00100                                        | DAC A, bit 4                                          | COIL A                                                |
-| DAC_A_5                                               | $05                                           | %00101                                        | DAC A, bit 5 ( MSB )                                  | COIL A                                                |
-| PH_A                                                  | $06                                           | %00110                                        | phase polarity bit A                                  | COIL A                                                |
-| FD_A                                                  | $07                                           | %00111                                        | fast decay bit A                                      | COIL A                                                |
-| DAC_B_0                                               | $08                                           | %01000                                        | DAC B, bit 0 ( LSB )                                  | COIL B                                                |
-| DAC_B_1                                               | $09                                           | %01001                                        | DAC B, bit 1                                          | COIL B                                                |
-| DAC_B_2                                               | $0A                                           | %01010                                        | DAC B, bit 2                                          | COIL B                                                |
-| DAC_B_3                                               | $0B                                           | %01011                                        | DAC B, bit 3                                          | COIL B                                                |
-| DAC_B_4                                               | $0C                                           | %01100                                        | DAC B, bit 4                                          | COIL B                                                |
-| DAC_B_5                                               | $0D                                           | %01101                                        | DAC B, bit 5 ( MSB )                                  | COIL B                                                |
-| PH_B                                                  | $0E                                           | %01110                                        | phase polarity bit B                                  | COIL B                                                |
-| FD_B                                                  | $0F                                           | %01111                                        | fast decay bit B                                      | COIL B                                                |
-| zero                                                  | $10                                           | %10000                                        | constant 0                                            | COIL B                                                |
-| one                                                   | $11                                           | %10001                                        | constant 1                                            |                                                       |
-| direction                                             | $12                                           | %10010                                        | 0 : up / 1 : down resp. counter clockwise / clockwise | 0 : up / 1 : down resp. counter clockwise / clockwise |
-| step                                                  | $13                                           | %10011                                        | step bit for Step/Dir control of drivers              |                                                       |
-| UNUSED (these codes might be used for future devices) | $14                                           | %10100                                        |                                                       |                                                       |
-| UNUSED (these codes might be used for future devices) | $15                                           | %10101                                        |                                                       |                                                       |
-| UNUSED (these codes might be used for future devices) | $16                                           | %10110                                        |                                                       |                                                       |
-| UNUSED (these codes might be used for future devices) | $17                                           | %10111                                        |                                                       |                                                       |
-| UNUSED (these codes might be used for future devices) | $18                                           | %11000                                        |                                                       |                                                       |
-| UNUSED (these codes might be used for future devices) | $19                                           | %11001                                        |                                                       |                                                       |
-| UNUSED (these codes might be used for future devices) | $1A                                           | %11010                                        |                                                       |                                                       |
-| UNUSED (these codes might be used for future devices) | $1B                                           | %11011                                        |                                                       |                                                       |
-| UNUSED (these codes might be used for future devices) | $1C                                           | %11100                                        |                                                       |                                                       |
-| UNUSED (these codes might be used for future devices) | $1D                                           | %11101                                        |                                                       |                                                       |
-| UNUSED (these codes might be used for future devices) | $1E                                           | %11110                                        |                                                       |                                                       |
-| UNUSED (these codes might be used for future devices) | $1F                                           | %11111                                        |                                                       |                                                       |
+| STEPPER MOTOR DRIVER DATAGRAM CONFIGURATION | STEPPER MOTOR DRIVER DATAGRAM CONFIGURATION | STEPPER MOTOR DRIVER DATAGRAM CONFIGURATION | STEPPER MOTOR DRIVER DATAGRAM CONFIGURATION | STEPPER MOTOR DRIVER DATAGRAM CONFIGURATION |
+| - | - | - | - | - |
+| MNEMONIC | DRIVER CONFIGURATION CODE | DRIVER CONFIGURATION CODE | Function | Function |
+| MNEMONIC | hex | bin |  |  |
+| DAC_A_0 | $00 | %00000 | DAC A, bit 0 ( LSB ) | COIL A |
+| DAC_A_1 | $01 | %00001 | DAC A, bit 1 | COIL A |
+| DAC_A_2 | $02 | %00010 | DAC A, bit 2 | COIL A |
+| DAC_A_3 | $03 | %00011 | DAC A, bit 3 | COIL A |
+| DAC_A_4 | $04 | %00100 | DAC A, bit 4 | COIL A |
+| DAC_A_5 | $05 | %00101 | DAC A, bit 5 ( MSB ) | COIL A |
+| PH_A | $06 | %00110 | phase polarity bit A | COIL A |
+| FD_A | $07 | %00111 | fast decay bit A | COIL A |
+| DAC_B_0 | $08 | %01000 | DAC B, bit 0 ( LSB ) | COIL B |
+| DAC_B_1 | $09 | %01001 | DAC B, bit 1 | COIL B |
+| DAC_B_2 | $0A | %01010 | DAC B, bit 2 | COIL B |
+| DAC_B_3 | $0B | %01011 | DAC B, bit 3 | COIL B |
+| DAC_B_4 | $0C | %01100 | DAC B, bit 4 | COIL B |
+| DAC_B_5 | $0D | %01101 | DAC B, bit 5 ( MSB ) | COIL B |
+| PH_B | $0E | %01110 | phase polarity bit B | COIL B |
+| FD_B | $0F | %01111 | fast decay bit B | COIL B |
+| zero | $10 | %10000 | constant 0 | COIL B |
+| one | $11 | %10001 | constant 1 |  |
+| direction | $12 | %10010 | 0 : up / 1 : down resp. counter clockwise / clockwise | 0 : up / 1 : down resp. counter clockwise / clockwise |
+| step | $13 | %10011 | step bit for Step/Dir control of drivers |  |
+| UNUSED (these codes might be used for future devices) | $14 | %10100 |  |  |
+| UNUSED (these codes might be used for future devices) | $15 | %10101 |  |  |
+| UNUSED (these codes might be used for future devices) | $16 | %10110 |  |  |
+| UNUSED (these codes might be used for future devices) | $17 | %10111 |  |  |
+| UNUSED (these codes might be used for future devices) | $18 | %11000 |  |  |
+| UNUSED (these codes might be used for future devices) | $19 | %11001 |  |  |
+| UNUSED (these codes might be used for future devices) | $1A | %11010 |  |  |
+| UNUSED (these codes might be used for future devices) | $1B | %11011 |  |  |
+| UNUSED (these codes might be used for future devices) | $1C | %11100 |  |  |
+| UNUSED (these codes might be used for future devices) | $1D | %11101 |  |  |
+| UNUSED (these codes might be used for future devices) | $1E | %11110 |  |  |
+| UNUSED (these codes might be used for future devices) | $1F | %11111 |  |  |
 
 ## FOR EACH COIL OF EACH MOTOR THE FOLLOWING FUNCTION BITS ARE PROVIDED:
 
@@ -2443,44 +2443,44 @@ The following example demonstrates how to configure the datagram and shows what 
 
 Power-On default initialization values of the TMC429 are marked as {One}.
 
-| Position within                       |   NxM | TMC429 signal code   | RAM address   | RAM data {POR}   | TMC429 MNEMONIC {POR default}   |    | TMC23x TMC24x bit name   |
-|---------------------------------------|-------|----------------------|---------------|------------------|---------------------------------|----|--------------------------|
-| datagram 0 1 2 3 4 5 6 7 8 9 10 11 12 |     0 | $10                  | $00           | $10 {$11}        | Zero {One}                      | →  | MDA                      |
-|                                       |     0 | $05                  | $01           | $05              | DAC_A_5                         | →  | CA3                      |
-|                                       |     0 | $04                  | $02           | $04              | DAC_A_4                         | →  | CA2                      |
-|                                       |     0 | $03                  | $03           | $03              | DAC_A_3                         | →  | CA1                      |
-|                                       |     0 | $02                  | $04           | $02              | DAC_A_2                         | →  | CA0                      |
-|                                       |     0 | $06                  | $05           | $06              | PH_A                            | →  | PHA                      |
-|                                       |     0 | $10                  | $06           | $10 {$11}        | Zero {One}                      | →  | MDB                      |
-|                                       |     0 | $0D                  | $07           | $0D              | DAC_B_5                         | →  | CB3                      |
-|                                       |     0 | $0C                  | $08           | $0C              | DAC_B_4                         | →  | CB2                      |
-|                                       |     0 | $0B                  | $09           | $0B              | DAC_B_3                         | →  | CB1                      |
-|                                       |     0 | $0A                  | $0A           | $0A              | DAC_B_2                         | →  | CB0                      |
-|                                       |     1 | $0E                  | $0B           | $2E              | PH_B                            | →  | PHB                      |
-|                                       |     0 | $10                  | $0C           | $10 {$11}        | Zero {One}                      | →  | MDA                      |
-| 13                                    |     0 | $05                  | $0D           | $05              | DAC_A_5                         | →  | CA3                      |
-| 14                                    |     0 | $04                  | $0E           | $04              | DAC_A_4                         | →  | CA2                      |
-| 15                                    |     0 | $03                  | $0F           | $03              | DAC_A_3                         | →  | CA1                      |
-| 16                                    |     0 | $02                  | $10           | $02              | DAC_A_2                         | →  | CA0                      |
-| 17                                    |     0 | $06                  | $11           | $06              | PH_A                            | →  | PHA                      |
-| 18                                    |     0 | $10                  | $12           | $10 {$11}        | Zero {One}                      | →  | MDB                      |
-| 19                                    |     0 | $0D                  | $13           | $0D              | DAC_B_5                         | →  | CB3                      |
-| 20                                    |     0 | $0C                  | $14           | $0C              | DAC_B_4                         | →  | CB2                      |
-| 21                                    |     0 | $0B                  | $15           | $0B              | DAC_B_3                         | →  | CB1                      |
-| 22                                    |     0 | $0A                  | $16           | $0A              | DAC_B_2                         | →  | CB0                      |
-| 23                                    |     1 | $0E                  | $17           | $2E              | PH_B                            | →  | PHB                      |
-| 24                                    |     0 | $07                  | $18           | $07 {$11}        | FD_A {One}                      | →  | MDA                      |
-| 25                                    |     0 | $05                  | $19           | $05              | DAC_A_5                         | →  | CA3                      |
-| 26                                    |     0 | $04                  | $1A           | $04              | DAC_A_4                         | →  | CA2                      |
-| 27                                    |     0 | $03                  | $1B           | $03              | DAC_A_3                         | →  | CA1                      |
-| 28                                    |     0 | $02                  | $1C           | $02              | DAC_A_2                         | →  | CA0                      |
-| 29                                    |     0 | $06                  | $1D           | $06              | PH_A                            | →  | PHA                      |
-| 30                                    |     0 | $0F                  | $1E           | $0F {$11}        | FD_B {One}                      | →  | MDB                      |
-| 31                                    |     0 | $0D                  | $1F           | $0D              | DAC_B_5                         | →  | CB3                      |
-| 32                                    |     0 | $0C                  | $20           | $0C              | DAC_B_4                         | →  | CB2                      |
-| 33                                    |     0 | $0B                  | $21           | $0B              | DAC_B_3                         | →  | CB1                      |
-| 34                                    |     0 | $0A                  | $22           | $0A              | DAC_B_2                         | →  | CB0                      |
-| 35                                    |     1 | $0E                  | $23           | $2E              | PH_B                            | →  | PHB                      |
+| Position within | NxM | TMC429 signal code | RAM address | RAM data {POR} | TMC429 MNEMONIC {POR default} |  | TMC23x TMC24x bit name |
+| - | - | - | - | - | - | - | - |
+| datagram 0 1 2 3 4 5 6 7 8 9 10 11 12 | 0 | $10 | $00 | $10 {$11} | Zero {One} | → | MDA |
+|  | 0 | $05 | $01 | $05 | DAC_A_5 | → | CA3 |
+|  | 0 | $04 | $02 | $04 | DAC_A_4 | → | CA2 |
+|  | 0 | $03 | $03 | $03 | DAC_A_3 | → | CA1 |
+|  | 0 | $02 | $04 | $02 | DAC_A_2 | → | CA0 |
+|  | 0 | $06 | $05 | $06 | PH_A | → | PHA |
+|  | 0 | $10 | $06 | $10 {$11} | Zero {One} | → | MDB |
+|  | 0 | $0D | $07 | $0D | DAC_B_5 | → | CB3 |
+|  | 0 | $0C | $08 | $0C | DAC_B_4 | → | CB2 |
+|  | 0 | $0B | $09 | $0B | DAC_B_3 | → | CB1 |
+|  | 0 | $0A | $0A | $0A | DAC_B_2 | → | CB0 |
+|  | 1 | $0E | $0B | $2E | PH_B | → | PHB |
+|  | 0 | $10 | $0C | $10 {$11} | Zero {One} | → | MDA |
+| 13 | 0 | $05 | $0D | $05 | DAC_A_5 | → | CA3 |
+| 14 | 0 | $04 | $0E | $04 | DAC_A_4 | → | CA2 |
+| 15 | 0 | $03 | $0F | $03 | DAC_A_3 | → | CA1 |
+| 16 | 0 | $02 | $10 | $02 | DAC_A_2 | → | CA0 |
+| 17 | 0 | $06 | $11 | $06 | PH_A | → | PHA |
+| 18 | 0 | $10 | $12 | $10 {$11} | Zero {One} | → | MDB |
+| 19 | 0 | $0D | $13 | $0D | DAC_B_5 | → | CB3 |
+| 20 | 0 | $0C | $14 | $0C | DAC_B_4 | → | CB2 |
+| 21 | 0 | $0B | $15 | $0B | DAC_B_3 | → | CB1 |
+| 22 | 0 | $0A | $16 | $0A | DAC_B_2 | → | CB0 |
+| 23 | 1 | $0E | $17 | $2E | PH_B | → | PHB |
+| 24 | 0 | $07 | $18 | $07 {$11} | FD_A {One} | → | MDA |
+| 25 | 0 | $05 | $19 | $05 | DAC_A_5 | → | CA3 |
+| 26 | 0 | $04 | $1A | $04 | DAC_A_4 | → | CA2 |
+| 27 | 0 | $03 | $1B | $03 | DAC_A_3 | → | CA1 |
+| 28 | 0 | $02 | $1C | $02 | DAC_A_2 | → | CA0 |
+| 29 | 0 | $06 | $1D | $06 | PH_A | → | PHA |
+| 30 | 0 | $0F | $1E | $0F {$11} | FD_B {One} | → | MDB |
+| 31 | 0 | $0D | $1F | $0D | DAC_B_5 | → | CB3 |
+| 32 | 0 | $0C | $20 | $0C | DAC_B_4 | → | CB2 |
+| 33 | 0 | $0B | $21 | $0B | DAC_B_3 | → | CB1 |
+| 34 | 0 | $0A | $22 | $0A | DAC_B_2 | → | CB0 |
+| 35 | 1 | $0E | $23 | $2E | PH_B | → | PHB |
 
 The stepper motor driver datagram configuration can be accessed at any time without conflict, e.g. to change between a configuration using fast decay versus a configuration where fast decay is disabled.
 
@@ -2516,8 +2516,8 @@ The  power-on  reset  default  initialization  of  the  TMC429  sine  wave  LUT 
 
 Step/Dir control: TMC260/TMC261/TMC262 have their own optimized build-in sine wave look-up table.
 
-| SCHEME OF ¼ SINE WAVE PERIOD WITH 6 BIT RESOLUTION AND 64 (32 X 2) VALUES   |
-|-----------------------------------------------------------------------------|
+| SCHEME OF ¼ SINE WAVE PERIOD WITH 6 BIT RESOLUTION AND 64 (32 X 2) VALUES |
+| - |
 
 These  64  values  represent  a  quarter  sine  period  in  the  interval  [0…  /4]  which  is  expanded automatically by the TMC429 to a full sine cosine period (see section 11.5.1).
 
@@ -2551,13 +2551,13 @@ Finally, a sine wave look-up table has to be tested within the application and m
 
 The 64 values of the wave look-up table (LUT) hold a quarter period of a sine wave, indexed from 0 to 63. This quarter sine wave is expanded to a full sine wave and full cosine wave by indexing the 64 values of the LUT. The LUT index is mapped from a wave index of a full period from 0 to 255. The stepping through the LUT is done with fixed increment width. The increment width is a power of two and it depends on the microstep resolution selection USRS .  For motion in positive direction, the full period index is incremented from microstep to microstep. For motion in negative direction, the full period index is decremented from microstep to microstep. The sine is associated to phase A ( ph\_a ) and the cosine is associated to phase B ( ph\_b ). The phase bits represent the sign of the sine resp. cosine function. The polarity of the phase bit ( ph\_a , ph\_b ) and the polarity of the fast decay control bits  ( fd\_a , fd\_b )  can be changed by the polarity bits within the global stepper motor parameter register (see section 0, page 45).
 
-| PHASE BITS AND FAST DECAY CONTROL BITS   | PHASE BITS AND FAST DECAY CONTROL BITS   | PHASE BITS AND FAST DECAY CONTROL BITS   | PHASE BITS AND FAST DECAY CONTROL BITS   | PHASE BITS AND FAST DECAY CONTROL BITS   | PHASE BITS AND FAST DECAY CONTROL BITS   | PHASE BITS AND FAST DECAY CONTROL BITS   |
-|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|
-| MSBs of full wave index (range)          | MSBs of full wave index (range)          | Quadrant                                 | ph_a sin                                 | ph_b cos                                 | fd_a sin                                 | fd_b cos                                 |
-| %00                                      | (0...63)                                 | 1 st                                     | 1                                        | 1                                        | 0                                        | 1                                        |
-| %01                                      | (64...127)                               | 2 nd                                     | 1                                        | 0                                        | 1                                        | 0                                        |
-| %10                                      | (128...191)                              | 3 rd                                     | 0                                        | 0                                        | 0                                        | 1                                        |
-| %11                                      | (192...255)                              | 4 th                                     | 0                                        | 1                                        | 1                                        | 0                                        |
+| PHASE BITS AND FAST DECAY CONTROL BITS | PHASE BITS AND FAST DECAY CONTROL BITS | PHASE BITS AND FAST DECAY CONTROL BITS | PHASE BITS AND FAST DECAY CONTROL BITS | PHASE BITS AND FAST DECAY CONTROL BITS | PHASE BITS AND FAST DECAY CONTROL BITS | PHASE BITS AND FAST DECAY CONTROL BITS |
+| - | - | - | - | - | - | - |
+| MSBs of full wave index (range) | MSBs of full wave index (range) | Quadrant | ph_a sin | ph_b cos | fd_a sin | fd_b cos |
+| %00 | (0...63) | 1 st | 1 | 1 | 0 | 1 |
+| %01 | (64...127) | 2 nd | 1 | 0 | 1 | 0 |
+| %10 | (128...191) | 3 rd | 0 | 0 | 0 | 1 |
+| %11 | (192...255) | 4 th | 0 | 1 | 1 | 0 |
 
 ## NOTE
 
@@ -2566,23 +2566,23 @@ The 64 values of the wave look-up table (LUT) hold a quarter period of a sine wa
 - -Changing the microstep resolution after some microsteps causes an offset for the addressing which has to be taken into account for positioning a stepper motor.
 - -With lower microstep resolutions, a slightly different motor behavior may be experienced for left and right rotation. This is, because the TMC236 drivers treat zero current differently depending on the polarity.
 
-| WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS   | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS   | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS   | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS   | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS   | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS   | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS   |
-|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
-| USRS                                               | increment width                                    |                                                    | 1 st quadrant                                      | 2 nd quadrant                                      | 3 rd quadrant                                      | 4 th quadrant                                      |
-| %110                                               | 1                                                  | sin                                                | 0, 1, 2, 3, …, 61, 62, 63,                         | 63 , 63, 62, 61, …, 3, 2, 1,                       | 0, 1, 2, 3, …, 61, 62, 63,                         | 63 , 63, 62, 61, …, 3, 2, 1                        |
-| %110                                               | 1                                                  | cos                                                | 63 , 63, 62, 61, …, 2, 1,                          | 0, 1, 2, 3, …, 61, 62, 63,                         | 63 , 63, 62, 61, …,3, 2, 1,                        | 0, 1, 2, 3, …, 61, 62, 63                          |
-| %101                                               | 2                                                  | sin                                                | 0, 2, 4, 6, …, 58, 60, 62,                         | 63 , 60, 58, 56, …, 4, 2,                          | 0, 2, 4, 6, …, 58, 60, 62,                         | 63 , 60, 58, 56, …, 4, 2                           |
-| %101                                               | 2                                                  | cos                                                | 63 , 60, 58, 56, …, 4, 2,                          | 0, 2, 4, 6, …, 58, 60, 62,                         | 63 , 60, 58, 56, …, 4, 2,                          | 0, 2, 4, 6, …, 58, 60, 62                          |
-| %100                                               | 4                                                  | sin                                                | 0, 4, 8, 12, …, 56, 60,                            | 63 , 60, 56, …, 12, 8, 4,                          | 0, 4, 8, 12, …, 56, 60,                            | 63, 60, 56, …, 12, 8, 4                            |
-| %100                                               | 4                                                  | cos                                                | 63 , 60, 56, …, 12, 8, 4,                          | 0, 4, 8, 12, …, 56, 60,                            | 63, 60, 56, …, 12, 8, 4,                           | 0, 4, 8, 12, …, 56, 60                             |
-| %011                                               | 8                                                  | sin                                                | 0, 8, 16, 24, …, 48, 56                            | 63, 56, 48, 40, …,16, 8,                           | 0, 8, 16, 24, …, 48, 56                            | 63 , 56, 48, 40, …, 16, 8                          |
-| %011                                               | 8                                                  | cos                                                | 63 , 56, 48, 40, …, 16, 8,                         | 0, 8, 16, 24, …, 48, 56                            | 63 , 56, 48, 40, …, 16, 8,                         | 0, 8, 16, 24, …, 48, 56                            |
-| %010                                               | 16                                                 | sin                                                | 0, 16, 32, 48,                                     | 63, 48, 32, 16,                                    | 0, 16, 32, 48,                                     | 63, 48, 32, 16                                     |
-| %010                                               | 16                                                 | cos                                                | 63, 48, 32, 16,                                    | 0, 16, 32, 48,                                     | 63, 48, 32, 16,                                    | 0, 16, 32, 48                                      |
-| %001 (HS)                                          | 32                                                 | sin                                                | 0, 32,                                             | 63, 32,                                            | 0, 32,                                             | 63, 32                                             |
-| %001 (HS)                                          | 32                                                 | cos                                                | 63, 32,                                            | 0, 32,                                             | 63, 32                                             | 0, 32                                              |
-| %000 (FS)                                          | 64                                                 | sin                                                | 0,                                                 | 63,                                                | 0,                                                 | 63                                                 |
-| %000 (FS)                                          | 64                                                 | cos                                                | 63,                                                | 0,                                                 | 63                                                 | 0                                                  |
+| WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS | WAVE LUT INDICES FOR DIFFERENT µSTEP RESOLUTIONS |
+| - | - | - | - | - | - | - |
+| USRS | increment width |  | 1 st quadrant | 2 nd quadrant | 3 rd quadrant | 4 th quadrant |
+| %110 | 1 | sin | 0, 1, 2, 3, …, 61, 62, 63, | 63 , 63, 62, 61, …, 3, 2, 1, | 0, 1, 2, 3, …, 61, 62, 63, | 63 , 63, 62, 61, …, 3, 2, 1 |
+| %110 | 1 | cos | 63 , 63, 62, 61, …, 2, 1, | 0, 1, 2, 3, …, 61, 62, 63, | 63 , 63, 62, 61, …,3, 2, 1, | 0, 1, 2, 3, …, 61, 62, 63 |
+| %101 | 2 | sin | 0, 2, 4, 6, …, 58, 60, 62, | 63 , 60, 58, 56, …, 4, 2, | 0, 2, 4, 6, …, 58, 60, 62, | 63 , 60, 58, 56, …, 4, 2 |
+| %101 | 2 | cos | 63 , 60, 58, 56, …, 4, 2, | 0, 2, 4, 6, …, 58, 60, 62, | 63 , 60, 58, 56, …, 4, 2, | 0, 2, 4, 6, …, 58, 60, 62 |
+| %100 | 4 | sin | 0, 4, 8, 12, …, 56, 60, | 63 , 60, 56, …, 12, 8, 4, | 0, 4, 8, 12, …, 56, 60, | 63, 60, 56, …, 12, 8, 4 |
+| %100 | 4 | cos | 63 , 60, 56, …, 12, 8, 4, | 0, 4, 8, 12, …, 56, 60, | 63, 60, 56, …, 12, 8, 4, | 0, 4, 8, 12, …, 56, 60 |
+| %011 | 8 | sin | 0, 8, 16, 24, …, 48, 56 | 63, 56, 48, 40, …,16, 8, | 0, 8, 16, 24, …, 48, 56 | 63 , 56, 48, 40, …, 16, 8 |
+| %011 | 8 | cos | 63 , 56, 48, 40, …, 16, 8, | 0, 8, 16, 24, …, 48, 56 | 63 , 56, 48, 40, …, 16, 8, | 0, 8, 16, 24, …, 48, 56 |
+| %010 | 16 | sin | 0, 16, 32, 48, | 63, 48, 32, 16, | 0, 16, 32, 48, | 63, 48, 32, 16 |
+| %010 | 16 | cos | 63, 48, 32, 16, | 0, 16, 32, 48, | 63, 48, 32, 16, | 0, 16, 32, 48 |
+| %001 (HS) | 32 | sin | 0, 32, | 63, 32, | 0, 32, | 63, 32 |
+| %001 (HS) | 32 | cos | 63, 32, | 0, 32, | 63, 32 | 0, 32 |
+| %000 (FS) | 64 | sin | 0, | 63, | 0, | 63 |
+| %000 (FS) | 64 | cos | 63, | 0, | 63 | 0 |
 
 ## 11.5.2 Partial Look-Up Table Initialization
 
@@ -2673,25 +2673,25 @@ The TMC429 has an integrated automatic start-stop-speed mechanism. This can easi
 
 The on-chip voltage regulator delivers a 3.3 V supply for the chip core. The TMC429 provides two operational modes to operate in 5 V or in 3.3 V environments. For both operational modes one resp. two external capacitors are required. Please keep all connections as short as possible!
 
-| OPERATIONAL MODE   | OPERATIONAL MODE                                                                                                                                                                        |
-|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Operational mode   | Necessary additional hardware                                                                                                                                                           |
-| 5 V                | - An external 100nF ceramic capacitor (CBLOCK) has to be connected between pin V5 and ground. - An external 470nF ceramic capacitor has to be connected between the V33 pin and ground. |
-| 3.3 V              | An external 100nF ceramic capacitor is necessary only between pin V33 and ground.                                                                                                       |
+| OPERATIONAL MODE | OPERATIONAL MODE |
+| - | - |
+| Operational mode | Necessary additional hardware |
+| 5 V | - An external 100nF ceramic capacitor (CBLOCK) has to be connected between pin V5 and ground. - An external 470nF ceramic capacitor has to be connected between the V33 pin and ground. |
+| 3.3 V | An external 100nF ceramic capacitor is necessary only between pin V33 and ground. |
 
-| CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR                                                                                                                                         | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   |
-|----------------------------------------------------|----------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
-| Symbol                                             | Parameter                                          | Conditions                                                                                                                                                                               | Min                                                | Typ                                                | Max                                                | Unit                                               |
-| VDD5REG                                            | Supply voltage vdd5                                | 5 V Operational Mode                                                                                                                                                                     | 4.5                                                | 5                                                  | 5.5                                                | V                                                  |
-| CBLOCK                                             | Block capacitor                                    | 5 V Operational Mode, x7r ceramic capacitor                                                                                                                                              |                                                    | 100                                                |                                                    | nF                                                 |
-| VDD3REG                                            | Supply voltage vdd3                                | 3.3 V Operational Mode                                                                                                                                                                   | 2.9                                                | 3.3                                                | 3.6                                                | V                                                  |
-| ICCNLREG                                           | Current consumption                                | No load                                                                                                                                                                                  |                                                    | 50                                                 | 100                                                | µA                                                 |
-| tSREG                                              | Startup time                                       | No external capacitor connected                                                                                                                                                          |                                                    |                                                    | 20                                                 | µs                                                 |
-| tSREGC                                             | Startup time                                       | C_load = 470 nF                                                                                                                                                                          |                                                    |                                                    | 150                                                | µs                                                 |
-| TDRFT                                              | Temperature drift                                  |                                                                                                                                                                                          |                                                    |                                                    | 300                                                | ppm / °C                                           |
-| VRIPPLE                                            | Ripple on vdd3                                     | With ripple over 50 mV the input thresholds may differ from that specified in the data sheet                                                                                             |                                                    |                                                    | 100                                                | mV                                                 |
-| CREG                                               | External capacitor                                 | Use x7r ceramic capacitors on pin 33. Using an external capacitor with capacity other than typical, the ripple should be measured on pin v33 to be sure that requirements are satisfied. | 33                                                 | 470                                                |                                                    | nF                                                 |
-| COPT                                               | Optional capacitor                                 | Optional parallel capacitor for additional reduction of high frequency ripple, c0g ceramic, unnecessary in most cases                                                                    |                                                    | 470                                                |                                                    | pF                                                 |
+| CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| VDD5REG | Supply voltage vdd5 | 5 V Operational Mode | 4.5 | 5 | 5.5 | V |
+| CBLOCK | Block capacitor | 5 V Operational Mode, x7r ceramic capacitor |  | 100 |  | nF |
+| VDD3REG | Supply voltage vdd3 | 3.3 V Operational Mode | 2.9 | 3.3 | 3.6 | V |
+| ICCNLREG | Current consumption | No load |  | 50 | 100 | µA |
+| tSREG | Startup time | No external capacitor connected |  |  | 20 | µs |
+| tSREGC | Startup time | C_load = 470 nF |  |  | 150 | µs |
+| TDRFT | Temperature drift |  |  |  | 300 | ppm / °C |
+| VRIPPLE | Ripple on vdd3 | With ripple over 50 mV the input thresholds may differ from that specified in the data sheet |  |  | 100 | mV |
+| CREG | External capacitor | Use x7r ceramic capacitors on pin 33. Using an external capacitor with capacity other than typical, the ripple should be measured on pin v33 to be sure that requirements are satisfied. | 33 | 470 |  | nF |
+| COPT | Optional capacitor | Optional parallel capacitor for additional reduction of high frequency ripple, c0g ceramic, unnecessary in most cases |  | 470 |  | pF |
 
 ## 3.3V Operation (CMOS)
 
@@ -2709,15 +2709,15 @@ The  TMC429  is  equipped  with  a  static  and  dynamic  reset  with  an intern
 
 Figure 14.1 Operating principle of the power-on-reset
 
-| CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   |
-|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|
-| Symbol                                          | Parameter                                       | Min                                             | Typ                                             | Max                                             | Unit                                            |
-| VDD                                             | Power supply range                              | 3.0                                             | 3.3                                             | 3.6                                             | V                                               |
-| Temp                                            | Temperature                                     | -55                                             | 25                                              | 125                                             | °C                                              |
-| V OP                                            | Reset ON/OFF hysteresis                         |                                                 |                                                 | 0.80                                            | V                                               |
-| V OFF                                           | Reset OFF                                       | 1.58                                            | 2.13                                            | 2.85                                            | V                                               |
-| V ON                                            | Reset ON                                        | 1.49                                            | 1.98                                            | 2.70                                            | V                                               |
-| t RESPOR                                        | Reset time of on-chip power-on-reset            | 2.14                                            | 3.31                                            | 5.52                                            | µs                                              |
+| CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET |
+| - | - | - | - | - | - |
+| Symbol | Parameter | Min | Typ | Max | Unit |
+| VDD | Power supply range | 3.0 | 3.3 | 3.6 | V |
+| Temp | Temperature | -55 | 25 | 125 | °C |
+| V OP | Reset ON/OFF hysteresis |  |  | 0.80 | V |
+| V OFF | Reset OFF | 1.58 | 2.13 | 2.85 | V |
+| V ON | Reset ON | 1.49 | 1.98 | 2.70 | V |
+| t RESPOR | Reset time of on-chip power-on-reset | 2.14 | 3.31 | 5.52 | µs |
 
 <!-- image -->
 
@@ -2725,94 +2725,94 @@ Figure 14.1 Operating principle of the power-on-reset
 
 The maximum ratings may not be exceeded under any circumstances. Operating the circuit at or near more  than  one  maximum  rating  at  a  time for extended periods shall be avoided by application design.
 
-| Symbol   | Parameter                     | Conditions                                                                                                                                                                                    | Min   | Max                  | Unit   |
-|----------|-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|----------------------|--------|
-| V DD3    | DC supply voltage             | Voltage at Pin V33 in 3.3V mode                                                                                                                                                               | -0.3  | 3.6                  | V      |
-| V I3     | DC input voltage, 3.3 V I/Os  |                                                                                                                                                                                               | -0.3  | V DD3 + 0.3          | V      |
-| V O3     | DC output voltage, 3.3 V I/Os |                                                                                                                                                                                               | -0.3  | V DD3 + 0.3          | V      |
-| V DD5    | DC supply voltage             | Voltage at Pin V5                                                                                                                                                                             | -0.3  | 5.5                  | V      |
-| V I5     | DC input voltage, 5V I/Os     | Continuous DC Voltage                                                                                                                                                                         | -0.3  | V DD5 + 0.3, 5.5 max | V      |
-| V O5     | DC output voltage, 5V I/Os    | Continuous DC Voltage                                                                                                                                                                         | -0.3  | V DD5 + 0.3, 5.5 max | V      |
-| V ESD    | ESD voltage                   | PAD cells are designed to resist ESD voltages according to Human Body Model according to MIL- STD-883, with R C = 1 - 10 M  , R D = 1.5 K  , and C S = 100 pF, but it cannot be guaranteed. |       |  2000               | V      |
-| TEMP D2  | Ambient air temperature range | Industrial / consumer type                                                                                                                                                                    | -40   | +85                  | °C     |
-| TEMP D3  | Ambient air temperature range | Automotive type                                                                                                                                                                               | -55   | +125                 | °C     |
-| TEMP D4  | Ambient air temperature range | Industrial type                                                                                                                                                                               | -40   | +105                 | °C     |
-| TSG      | Storage temperature           |                                                                                                                                                                                               | -60   | +150                 | °C     |
+| Symbol | Parameter | Conditions | Min | Max | Unit |
+| - | - | - | - | - | - |
+| V DD3 | DC supply voltage | Voltage at Pin V33 in 3.3V mode | -0.3 | 3.6 | V |
+| V I3 | DC input voltage, 3.3 V I/Os |  | -0.3 | V DD3 + 0.3 | V |
+| V O3 | DC output voltage, 3.3 V I/Os |  | -0.3 | V DD3 + 0.3 | V |
+| V DD5 | DC supply voltage | Voltage at Pin V5 | -0.3 | 5.5 | V |
+| V I5 | DC input voltage, 5V I/Os | Continuous DC Voltage | -0.3 | V DD5 + 0.3, 5.5 max | V |
+| V O5 | DC output voltage, 5V I/Os | Continuous DC Voltage | -0.3 | V DD5 + 0.3, 5.5 max | V |
+| V ESD | ESD voltage | PAD cells are designed to resist ESD voltages according to Human Body Model according to MIL- STD-883, with R C = 1 - 10 M  , R D = 1.5 K  , and C S = 100 pF, but it cannot be guaranteed. |  |  2000 | V |
+| TEMP D2 | Ambient air temperature range | Industrial / consumer type | -40 | +85 | °C |
+| TEMP D3 | Ambient air temperature range | Automotive type | -55 | +125 | °C |
+| TEMP D4 | Ambient air temperature range | Industrial type | -40 | +105 | °C |
+| TSG | Storage temperature |  | -60 | +150 | °C |
 
 ## 16 Electrical Characteristics
 
 ## 16.1 Power Dissipation
 
-| General DC characteristics   | General DC characteristics   | General DC characteristics              | General DC characteristics   | General DC characteristics   | General DC characteristics   | General DC characteristics   |
-|------------------------------|------------------------------|-----------------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|
-| Symbol                       | Parameter                    | Conditions                              | Min                          | Typ                          | Max                          | Unit                         |
-| I SC32MHZ                    | Supply current               | f = 32 MHz at Tc = 25°C                 |                              | 15                           |                              | mA                           |
-| I SC16MHZ                    | Supply current               | f = 16 MHz at Tc = 25°C                 |                              | 5                            | 10                           | mA                           |
-| I SC8MHZ429                  | Supply current               | f = 8 MHz at Tc = 25°C (IOs driven)     |                              | 5                            |                              | mA                           |
-| I SC4MHZ                     | Supply current               | f = 4 MHz at Tc = 25°C                  |                              | 1.25                         | 2.5                          | mA                           |
-| I PDN25C                     | Power down current           | Power down mode at Tc = 25°C, 5V supply |                              | 70                           | 150                          | µA                           |
+| General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| I SC32MHZ | Supply current | f = 32 MHz at Tc = 25°C |  | 15 |  | mA |
+| I SC16MHZ | Supply current | f = 16 MHz at Tc = 25°C |  | 5 | 10 | mA |
+| I SC8MHZ429 | Supply current | f = 8 MHz at Tc = 25°C (IOs driven) |  | 5 |  | mA |
+| I SC4MHZ | Supply current | f = 4 MHz at Tc = 25°C |  | 1.25 | 2.5 | mA |
+| I PDN25C | Power down current | Power down mode at Tc = 25°C, 5V supply |  | 70 | 150 | µA |
 
 ## 16.2 DC Characteristics
 
 DC characteristics contain the spread of values guaranteed within the specified supply voltage range unless otherwise specified. A device with typical values will not leave Min/Max range within the full temperature range.
 
-| General DC characteristics   | General DC characteristics   | General DC characteristics      | General DC characteristics   | General DC characteristics   | General DC characteristics   | General DC characteristics   |
-|------------------------------|------------------------------|---------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|
-| Symbol                       | Parameter                    | Conditions                      | Min                          | Typ                          | Max                          | Unit                         |
-| ILC                          | Input leakage current        |                                 | -10                          |                              | 10                           | µA                           |
-| CIN                          | Input capacitance            |                                 |                              | 7                            |                              | pF                           |
-| LIL                          | Input with pull up           | V IN = 0V (REF1R, REF2R, REF3R) | -110                         | -30                          | -5                           | µA                           |
+| General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| ILC | Input leakage current |  | -10 |  | 10 | µA |
+| CIN | Input capacitance |  |  | 7 |  | pF |
+| LIL | Input with pull up | V IN = 0V (REF1R, REF2R, REF3R) | -110 | -30 | -5 | µA |
 
-| DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   |
-|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|
-| Symbol                                    | Parameter                                 | Conditions                                | Min                                       | Typ                                       | Max                                       | Unit                                      |
-| V DD3                                     | DC supply voltage                         |                                           | 3.0                                       | 3.3                                       | 3.6                                       | V                                         |
-| V I3                                      | DC input voltage                          |                                           | 0                                         |                                           | V DD3                                     | V                                         |
-| V IL3                                     | Low level input voltage                   | Pin TEST only                             | 0                                         |                                           | 0.3 x V DD3                               | V                                         |
-| V IH3                                     | High level input voltage                  | Pin TEST only                             | 0.7 x V DD3                               |                                           | V DD3 + 0.3                               | V                                         |
-| V LTH3                                    | Low level input voltage threshold         | All inputs except TEST                    | 0.9                                       |                                           | 1.2                                       | V                                         |
-| V HTH3                                    | High level input voltage threshold        | All inputs except TEST                    | 1.5                                       |                                           | 1.9                                       | V                                         |
-| V HYS3                                    | Schmitt-Trigger hysteresis                |                                           | 0.4                                       |                                           | 0.7                                       | V                                         |
-| V OL3                                     | Low level output voltage                  | I OL = 0.3mA                              |                                           |                                           | 0.1                                       | V                                         |
-| V OH3                                     | High level output voltage                 | I OH = 0.3mA                              | V DD3 - 0.1                               |                                           |                                           | V                                         |
-| V OL3                                     | Low level output voltage                  | I OL = 2mA                                |                                           |                                           | 0.4                                       |                                           |
-| V OH3                                     | High level output voltage                 | I OH = 2 mA                               | V DD3 - 0.4                               |                                           |                                           | V                                         |
+| DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| V DD3 | DC supply voltage |  | 3.0 | 3.3 | 3.6 | V |
+| V I3 | DC input voltage |  | 0 |  | V DD3 | V |
+| V IL3 | Low level input voltage | Pin TEST only | 0 |  | 0.3 x V DD3 | V |
+| V IH3 | High level input voltage | Pin TEST only | 0.7 x V DD3 |  | V DD3 + 0.3 | V |
+| V LTH3 | Low level input voltage threshold | All inputs except TEST | 0.9 |  | 1.2 | V |
+| V HTH3 | High level input voltage threshold | All inputs except TEST | 1.5 |  | 1.9 | V |
+| V HYS3 | Schmitt-Trigger hysteresis |  | 0.4 |  | 0.7 | V |
+| V OL3 | Low level output voltage | I OL = 0.3mA |  |  | 0.1 | V |
+| V OH3 | High level output voltage | I OH = 0.3mA | V DD3 - 0.1 |  |  | V |
+| V OL3 | Low level output voltage | I OL = 2mA |  |  | 0.4 |  |
+| V OH3 | High level output voltage | I OH = 2 mA | V DD3 - 0.4 |  |  | V |
 
 Ripple on VDD3 has to be taken into account when measuring thresholds and hysteresis.
 
-| DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   |
-|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|
-| Symbol                                  | Parameter                               | Conditions                              | Min                                     | Typ                                     | Max                                     | Unit                                    |
-| V DD5                                   | DC supply voltage                       |                                         | 4.5                                     | 5                                       | 5.5                                     | V                                       |
-| V I5                                    | DC input voltage                        |                                         | 0                                       |                                         | V DD5                                   | V                                       |
-| V IL5                                   | Low level input voltage                 | Pin TEST only                           | 0                                       |                                         | 0.3 x V DD5                             | V                                       |
-| V IH5                                   | High level input voltage                | Pin TEST only                           | 0.7 x VDD 5                             |                                         | V DD5 + 0.3                             | V                                       |
-| V LTH5                                  | Low level input voltage threshold       | All inputs except TEST, V DD5 =5V       | 0.9                                     |                                         | 1.2                                     | V                                       |
-| V HTH5                                  | High level input voltage threshold      | All inputs except TEST, V DD5 =5V       | 1.5                                     |                                         | 1.9                                     | V                                       |
-| V HYS5                                  | Schmitt-Trigger hysteresis              |                                         | 0.4                                     |                                         | 0.7                                     | V                                       |
-| V OL5                                   | Low level output voltage                | I OL = 0.3mA                            |                                         |                                         | 0.1                                     | V                                       |
-| V OH5                                   | High level output voltage               | I OH = 0.3mA                            | V DD5 - 0.1                             |                                         |                                         | V                                       |
-| V OL5                                   | Low level output voltage                | I OL = 4mA                              |                                         |                                         | 0.4                                     |                                         |
-| V OH5                                   | High level output voltage               | I OH = 4 mA                             | V DD5 - 0.4                             |                                         |                                         | V                                       |
+| DC characteristics for 5V supply mode | DC characteristics for 5V supply mode | DC characteristics for 5V supply mode | DC characteristics for 5V supply mode | DC characteristics for 5V supply mode | DC characteristics for 5V supply mode | DC characteristics for 5V supply mode |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| V DD5 | DC supply voltage |  | 4.5 | 5 | 5.5 | V |
+| V I5 | DC input voltage |  | 0 |  | V DD5 | V |
+| V IL5 | Low level input voltage | Pin TEST only | 0 |  | 0.3 x V DD5 | V |
+| V IH5 | High level input voltage | Pin TEST only | 0.7 x VDD 5 |  | V DD5 + 0.3 | V |
+| V LTH5 | Low level input voltage threshold | All inputs except TEST, V DD5 =5V | 0.9 |  | 1.2 | V |
+| V HTH5 | High level input voltage threshold | All inputs except TEST, V DD5 =5V | 1.5 |  | 1.9 | V |
+| V HYS5 | Schmitt-Trigger hysteresis |  | 0.4 |  | 0.7 | V |
+| V OL5 | Low level output voltage | I OL = 0.3mA |  |  | 0.1 | V |
+| V OH5 | High level output voltage | I OH = 0.3mA | V DD5 - 0.1 |  |  | V |
+| V OL5 | Low level output voltage | I OL = 4mA |  |  | 0.4 |  |
+| V OH5 | High level output voltage | I OH = 4 mA | V DD5 - 0.4 |  |  | V |
 
 ## 16.3 Timing Characteristics
 
 Figure 16.1 General timing parameters
 
-| General timing parameters (TMC429 with EMI optimized output drivers)   | General timing parameters (TMC429 with EMI optimized output drivers)   | General timing parameters (TMC429 with EMI optimized output drivers)   | General timing parameters (TMC429 with EMI optimized output drivers)   | General timing parameters (TMC429 with EMI optimized output drivers)   | General timing parameters (TMC429 with EMI optimized output drivers)   | General timing parameters (TMC429 with EMI optimized output drivers)   |
-|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|
-| Symbol                                                                 | Parameter                                                              | Conditions                                                             | Min                                                                    | Typ                                                                    | Max                                                                    | Unit                                                                   |
-| f CLK                                                                  | Operation frequency                                                    | f CLK = 1 / t CLK                                                      | 0                                                                      | 16                                                                     | 32                                                                     | MHz                                                                    |
-| t CLK                                                                  | Clock period                                                           | Rising edge to rising edge of CLK                                      | 31.25                                                                  |                                                                        |                                                                       | ns                                                                     |
-| t CLK_L                                                                | Clock time low                                                         |                                                                        | 12.5                                                                   |                                                                        |                                                                       | ns                                                                     |
-| t CLK_H                                                                | Clock time high                                                        |                                                                        | 12.5                                                                   |                                                                        |                                                                       | ns                                                                     |
-| t RISE_I                                                               | Input signal rise time                                                 | 10% to 90% except TEST pin                                             | 0.5                                                                    |                                                                        |                                                                       | ns                                                                     |
-| t FALL_I                                                               | Input signal fall time                                                 | 90% to 10% except TEST pin                                             | 0.5                                                                    |                                                                        |                                                                       | ns                                                                     |
-| t RISE_O_429                                                           | Output signal rise time                                                | 10% to 90%                                                             |                                                                        | 7                                                                      |                                                                        | ns                                                                     |
-| t FALL_O_429                                                           | Output signal fall time                                                | 90% to 10%                                                             |                                                                        | 7                                                                      |                                                                        | ns                                                                     |
-| t SU                                                                   | Setup time                                                             | Relative to falling clock edge at CLK                                  | 1                                                                      |                                                                        |                                                                        | ns                                                                     |
-| t HD                                                                   | Hold time                                                              | Relative to falling clock edge at CLK                                  | 1                                                                      |                                                                        |                                                                        | ns                                                                     |
-| t PD_429                                                               | Propagation delay time                                                 | 50% of rising edge of the clock CLK to the 50% of the output           | 1                                                                      | 10                                                                     |                                                                        | ns                                                                     |
+| General timing parameters (TMC429 with EMI optimized output drivers) | General timing parameters (TMC429 with EMI optimized output drivers) | General timing parameters (TMC429 with EMI optimized output drivers) | General timing parameters (TMC429 with EMI optimized output drivers) | General timing parameters (TMC429 with EMI optimized output drivers) | General timing parameters (TMC429 with EMI optimized output drivers) | General timing parameters (TMC429 with EMI optimized output drivers) |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| f CLK | Operation frequency | f CLK = 1 / t CLK | 0 | 16 | 32 | MHz |
+| t CLK | Clock period | Rising edge to rising edge of CLK | 31.25 |  |  | ns |
+| t CLK_L | Clock time low |  | 12.5 |  |  | ns |
+| t CLK_H | Clock time high |  | 12.5 |  |  | ns |
+| t RISE_I | Input signal rise time | 10% to 90% except TEST pin | 0.5 |  |  | ns |
+| t FALL_I | Input signal fall time | 90% to 10% except TEST pin | 0.5 |  |  | ns |
+| t RISE_O_429 | Output signal rise time | 10% to 90% |  | 7 |  | ns |
+| t FALL_O_429 | Output signal fall time | 90% to 10% |  | 7 |  | ns |
+| t SU | Setup time | Relative to falling clock edge at CLK | 1 |  |  | ns |
+| t HD | Hold time | Relative to falling clock edge at CLK | 1 |  |  | ns |
+| t PD_429 | Propagation delay time | 50% of rising edge of the clock CLK to the 50% of the output | 1 | 10 |  | ns |
 
 <!-- image -->
 
@@ -2830,31 +2830,31 @@ Attention: Drawings not to scale.
 
 Figure 18.1 Dimensional drawings of QFN32
 
-| DIMENSIONS OF PACKAGE QFN32   | DIMENSIONS OF PACKAGE QFN32   | DIMENSIONS OF PACKAGE QFN32   | DIMENSIONS OF PACKAGE QFN32   | DIMENSIONS OF PACKAGE QFN32   |
-|-------------------------------|-------------------------------|-------------------------------|-------------------------------|-------------------------------|
-| Parameter                     | Ref                           | Min                           | Nom                           | Max                           |
-| Total thickness               | A                             | 0.80                          | 0.85                          | 0.90                          |
-| Standoff                      | A1                            | 0.00                          | 0.035                         | 0.05                          |
-| Mold thickness                | A2                            | -                             | 0.65                          | 0.67                          |
-| Lead frame thickness          | A3                            |                               | 0.203                         |                               |
-| Lead width                    | b                             | 0.2                           | 0.25                          | 0.3                           |
-| Body size X                   | D                             |                               | 5.0                           |                               |
-| Body size Y                   | E                             |                               | 5.0                           |                               |
-| Lead pitch                    | e                             |                               | 0.5                           |                               |
-| Exposed die pad size X        | J                             | 3.2                           | 3.3                           | 3.4                           |
-| Exposed die pad size Y        | K                             | 3.2                           | 3.3                           | 3.4                           |
-| Lead length                   | L                             | 0.35                          | 0.4                           | 0.45                          |
-| Package edge tolerance        | aaa                           |                               |                               | 0.1                           |
-| Mold flatness                 | bbb                           |                               |                               | 0.1                           |
-| Coplanarity                   | ccc                           |                               |                               | 0.08                          |
-| Lead offset                   | ddd                           |                               |                               | 0.1                           |
-| Exposed pad offset            | eee                           |                               |                               | 0.1                           |
+| DIMENSIONS OF PACKAGE QFN32 | DIMENSIONS OF PACKAGE QFN32 | DIMENSIONS OF PACKAGE QFN32 | DIMENSIONS OF PACKAGE QFN32 | DIMENSIONS OF PACKAGE QFN32 |
+| - | - | - | - | - |
+| Parameter | Ref | Min | Nom | Max |
+| Total thickness | A | 0.80 | 0.85 | 0.90 |
+| Standoff | A1 | 0.00 | 0.035 | 0.05 |
+| Mold thickness | A2 | - | 0.65 | 0.67 |
+| Lead frame thickness | A3 |  | 0.203 |  |
+| Lead width | b | 0.2 | 0.25 | 0.3 |
+| Body size X | D |  | 5.0 |  |
+| Body size Y | E |  | 5.0 |  |
+| Lead pitch | e |  | 0.5 |  |
+| Exposed die pad size X | J | 3.2 | 3.3 | 3.4 |
+| Exposed die pad size Y | K | 3.2 | 3.3 | 3.4 |
+| Lead length | L | 0.35 | 0.4 | 0.45 |
+| Package edge tolerance | aaa |  |  | 0.1 |
+| Mold flatness | bbb |  |  | 0.1 |
+| Coplanarity | ccc |  |  | 0.08 |
+| Lead offset | ddd |  |  | 0.1 |
+| Exposed pad offset | eee |  |  | 0.1 |
 
 ## 18.1.2 Package Code
 
-| Device   | Package      | Temperature range   | Code/ Marking   |
-|----------|--------------|---------------------|-----------------|
-| TMC429   | QFN32 (RoHS) | -40° to +105°C      | TMC429-LI       |
+| Device | Package | Temperature range | Code/ Marking |
+| - | - | - | - |
+| TMC429 | QFN32 (RoHS) | -40° to +105°C | TMC429-LI |
 
 ## 18.2 TMC429-PI24 / SOP24
 
@@ -2866,29 +2866,29 @@ Attention: Drawings not to scale.
 
 Figure 18.2 Dimensional drawings SOP24, 300 MILS
 
-| DIMENSIONS OF PACKAGE SOP24, 300 MILS   | DIMENSIONS OF PACKAGE SOP24, 300 MILS   | DIMENSIONS OF PACKAGE SOP24, 300 MILS   | DIMENSIONS OF PACKAGE SOP24, 300 MILS   | DIMENSIONS OF PACKAGE SOP24, 300 MILS   | DIMENSIONS OF PACKAGE SOP24, 300 MILS   | DIMENSIONS OF PACKAGE SOP24, 300 MILS   |
-|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|
-| Symbol                                  | Dimensions in MILLIMETERS               | Dimensions in MILLIMETERS               | Dimensions in MILLIMETERS               | Dimensions in INCHES                    | Dimensions in INCHES                    | Dimensions in INCHES                    |
-| Symbol                                  | Min                                     | Typ                                     | Max                                     | Min                                     | Typ                                     | Max                                     |
-| A                                       | 2.35                                    |                                         | 2.65                                    | 0.0926                                  |                                         | 0.1043                                  |
-| A1                                      | 0.1                                     |                                         | 0.3                                     | 0.004                                   |                                         | 0.0118                                  |
-| A2                                      |                                         |                                         |                                         |                                         |                                         |                                         |
-| B                                       | 0.33                                    |                                         | 0.51                                    | 0.013                                   |                                         | 0.02                                    |
-| C                                       | 0.23                                    |                                         | 0.32                                    | 0.0091                                  |                                         | 0.0125                                  |
-| D                                       | 15.2                                    |                                         | 15.6                                    | 0.5985                                  |                                         | 0.6141                                  |
-| E                                       | 7.4                                     |                                         | 7.6                                     | 0.2914                                  |                                         | 0.2992                                  |
-| e                                       | 1.27 best case                          | 1.27 best case                          | 1.27 best case                          | 0.05 best case                          | 0.05 best case                          | 0.05 best case                          |
-| H                                       | 10                                      |                                         | 10.65                                   | 0.394                                   |                                         | 0.419                                   |
-| h                                       | 0.25                                    |                                         | 0.75                                    | 0.01                                    |                                         | 0.029                                   |
-| L                                       | 0.4                                     |                                         | 1.27                                    | 0.016                                   |                                         | 0.05                                    |
-| N                                       | 24                                      | 24                                      | 24                                      | 24                                      | 24                                      | 24                                      |
-|                                        | 0                                      |                                         | 8                                      | 0                                      |                                         | 8                                      |
+| DIMENSIONS OF PACKAGE SOP24, 300 MILS | DIMENSIONS OF PACKAGE SOP24, 300 MILS | DIMENSIONS OF PACKAGE SOP24, 300 MILS | DIMENSIONS OF PACKAGE SOP24, 300 MILS | DIMENSIONS OF PACKAGE SOP24, 300 MILS | DIMENSIONS OF PACKAGE SOP24, 300 MILS | DIMENSIONS OF PACKAGE SOP24, 300 MILS |
+| - | - | - | - | - | - | - |
+| Symbol | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in INCHES | Dimensions in INCHES | Dimensions in INCHES |
+| Symbol | Min | Typ | Max | Min | Typ | Max |
+| A | 2.35 |  | 2.65 | 0.0926 |  | 0.1043 |
+| A1 | 0.1 |  | 0.3 | 0.004 |  | 0.0118 |
+| A2 |  |  |  |  |  |  |
+| B | 0.33 |  | 0.51 | 0.013 |  | 0.02 |
+| C | 0.23 |  | 0.32 | 0.0091 |  | 0.0125 |
+| D | 15.2 |  | 15.6 | 0.5985 |  | 0.6141 |
+| E | 7.4 |  | 7.6 | 0.2914 |  | 0.2992 |
+| e | 1.27 best case | 1.27 best case | 1.27 best case | 0.05 best case | 0.05 best case | 0.05 best case |
+| H | 10 |  | 10.65 | 0.394 |  | 0.419 |
+| h | 0.25 |  | 0.75 | 0.01 |  | 0.029 |
+| L | 0.4 |  | 1.27 | 0.016 |  | 0.05 |
+| N | 24 | 24 | 24 | 24 | 24 | 24 |
+|  | 0  |  | 8  | 0  |  | 8  |
 
 ## 18.2.2 Package Code
 
-| Device   | Package      | Temperature range   | Code/ Marking   |
-|----------|--------------|---------------------|-----------------|
-| TMC429   | SOP24 (RoHS) | -40° to +105°C      | TMC429-PI24     |
+| Device | Package | Temperature range | Code/ Marking |
+| - | - | - | - |
+| TMC429 | SOP24 (RoHS) | -40° to +105°C | TMC429-PI24 |
 
 ## 18.4 TMC429-I / SSOP16
 
@@ -2900,63 +2900,63 @@ Attention: Drawings not to scale.
 
 Figure 18.3 Dimensional drawings SSOP16, 150 MILS, 0.635mm (0.025 inch) pitch
 
-| DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   |
-|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|
-| Symbol                                   | Dimensions in MILLIMETERS                | Dimensions in MILLIMETERS                | Dimensions in MILLIMETERS                | Dimensions in INCHES                     | Dimensions in INCHES                     | Dimensions in INCHES                     |
-| Symbol                                   | Min                                      | Typ                                      | Max                                      | Min                                      | Typ                                      | Max                                      |
-| A                                        | 1.55                                     | 1.63                                     | 1.73                                     | 0.061                                    | 0.064                                    | 0.068                                    |
-| A1                                       | 0.10                                     | 0.15                                     | 0.25                                     | 0.004                                    | 0.006                                    | 0.0098                                   |
-| A2                                       | 1.40                                     | 1.47                                     | 1.55                                     | 0.055                                    | 0.058                                    | 0.061                                    |
-| b                                        | 0.20                                     |                                          | 0.30                                     | 0.008                                    |                                          | 0.012                                    |
-| b                                       | 0.20                                     | 0.25                                     | 0.28                                     | 0.008                                    | 0.010                                    | 0.011                                    |
-| c                                        | 0.18                                     |                                          | 0.25                                     | 0.007                                    |                                          | 0.010                                    |
-| c                                       | 0.18                                     | 0.20                                     | 0.23                                     | 0.007                                    | 0.008                                    | 0.009                                    |
-| B                                        | 0.20                                     | 0.25                                     | 0.31                                     | 0.008                                    | 0.010                                    | 0.012                                    |
-| C                                        | 0.19                                     | 0.20                                     | 0.25                                     | 0.0075                                   | 0.008                                    | 0.0098                                   |
-| D                                        | 4.80                                     | 4.93                                     | 4.98                                     | 0.189                                    | 0.194                                    | 0.196                                    |
-| E                                        | 3.91 best case                           | 3.91 best case                           | 3.91 best case                           | 0.154 best case                          | 0.154 best case                          | 0.154 best case                          |
-| e                                        | 0.635 best case                          | 0.635 best case                          | 0.635 best case                          | 0.025 best case                          | 0.025 best case                          | 0.025 best case                          |
-| H                                        | 6.02 best case                           | 6.02 best case                           | 6.02 best case                           | 0.237 best case                          | 0.237 best case                          | 0.237 best case                          |
-| h                                        | 0.25                                     | 0.33                                     | 0.41                                     | 0.010                                    | 0.013                                    | 0.016                                    |
-| L                                        | 0.41                                     | 0.635                                    | 0.89                                     | 0.016                                    | 0.025                                    | 0.035                                    |
-| N                                        | 16                                       | 16                                       | 16                                       | 16                                       | 16                                       | 16                                       |
-| S                                        | 0.051                                    | 0.114                                    | 0.178                                    | 0.0020                                   | 0.0045                                   | 0.0070                                   |
-|                                         | 0                                       | 5                                       | 8                                       | 0                                       | 5                                       | 8                                       |
+| DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS |
+| - | - | - | - | - | - | - |
+| Symbol | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in INCHES | Dimensions in INCHES | Dimensions in INCHES |
+| Symbol | Min | Typ | Max | Min | Typ | Max |
+| A | 1.55 | 1.63 | 1.73 | 0.061 | 0.064 | 0.068 |
+| A1 | 0.10 | 0.15 | 0.25 | 0.004 | 0.006 | 0.0098 |
+| A2 | 1.40 | 1.47 | 1.55 | 0.055 | 0.058 | 0.061 |
+| b | 0.20 |  | 0.30 | 0.008 |  | 0.012 |
+| b  | 0.20 | 0.25 | 0.28 | 0.008 | 0.010 | 0.011 |
+| c | 0.18 |  | 0.25 | 0.007 |  | 0.010 |
+| c  | 0.18 | 0.20 | 0.23 | 0.007 | 0.008 | 0.009 |
+| B | 0.20 | 0.25 | 0.31 | 0.008 | 0.010 | 0.012 |
+| C | 0.19 | 0.20 | 0.25 | 0.0075 | 0.008 | 0.0098 |
+| D | 4.80 | 4.93 | 4.98 | 0.189 | 0.194 | 0.196 |
+| E | 3.91 best case | 3.91 best case | 3.91 best case | 0.154 best case | 0.154 best case | 0.154 best case |
+| e | 0.635 best case | 0.635 best case | 0.635 best case | 0.025 best case | 0.025 best case | 0.025 best case |
+| H | 6.02 best case | 6.02 best case | 6.02 best case | 0.237 best case | 0.237 best case | 0.237 best case |
+| h | 0.25 | 0.33 | 0.41 | 0.010 | 0.013 | 0.016 |
+| L | 0.41 | 0.635 | 0.89 | 0.016 | 0.025 | 0.035 |
+| N | 16 | 16 | 16 | 16 | 16 | 16 |
+| S | 0.051 | 0.114 | 0.178 | 0.0020 | 0.0045 | 0.0070 |
+|  | 0  | 5  | 8  | 0  | 5  | 8  |
 
 ## 18.4.2 Package Code
 
-| Device   | Package       | Temperature range   | Code/ Marking   |
-|----------|---------------|---------------------|-----------------|
-| TMC429   | SSOP16 (RoHS) | -40° to +105°C      | TMC429-I        |
+| Device | Package | Temperature range | Code/ Marking |
+| - | - | - | - |
+| TMC429 | SSOP16 (RoHS) | -40° to +105°C | TMC429-I |
 
 ## 19 Marking
 
-| PRODUCT NAME          | TMC429-I                   |
-|-----------------------|----------------------------|
-| Package               | SSOP16 - 150 MILS          |
-| Date code             | WWYY (weekWW and year YY)  |
-| Lot number identifier | LLLL                       |
-| Logo                  | No                         |
-| Zoomed Size           | TMC429-I Trinamic WWYYLLLL |
+| PRODUCT NAME | TMC429-I |
+| - | - |
+| Package | SSOP16 - 150 MILS |
+| Date code | WWYY (weekWW and year YY) |
+| Lot number identifier | LLLL |
+| Logo | No |
+| Zoomed Size | TMC429-I Trinamic WWYYLLLL |
 
 <!-- image -->
 
 <!-- image -->
 
-| PRODUCT NAME          | TMC429-LI                    |
-|-----------------------|------------------------------|
-| Package               | QFN32 5mm * 5mm              |
-| Date code             | WWYY (weekWW and year YY)    |
-| Lot number identifier | LLLL                         |
-| Logo                  | Yes                          |
-| Zoomed Size           | TRINAMIC TMC429-LI WWYY LLLL |
+| PRODUCT NAME | TMC429-LI |
+| - | - |
+| Package | QFN32 5mm * 5mm |
+| Date code | WWYY (weekWW and year YY) |
+| Lot number identifier | LLLL |
+| Logo | Yes |
+| Zoomed Size | TRINAMIC TMC429-LI WWYY LLLL |
 
-| PRODUCT NAME          | TMC429-PI24               |
-|-----------------------|---------------------------|
-| Package               | SOP24 - 300 MILS          |
-| Date code             | WWYY (weekWW and year YY) |
-| Lot number identifier | LLLL                      |
-| Logo                  | Yes                       |
+| PRODUCT NAME | TMC429-PI24 |
+| - | - |
+| Package | SOP24 - 300 MILS |
+| Date code | WWYY (weekWW and year YY) |
+| Lot number identifier | LLLL |
+| Logo | Yes |
 
 <!-- image -->
 
@@ -2979,35 +2979,35 @@ The TMC429 has a higher clock frequency range than the TMC428:
 
 Please note, that the STEP/DIR interface of the TMC429 is not mentioned in this section because elder TMC428 applications always use SPI interface. All pin functions necessary for replacing the TMC428 by the TMC429 are described in this table.
 
-| Pin TMC429 Pin TMC428   | SSOP16   | SOP24 TMC428   | SOP24 TMC429   | In/Out   | Description                                                                                                                                                                                                                                                                                                                                   |
-|-------------------------|----------|----------------|----------------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Reset                   | -        | -              | -              | -        | Internal power-on reset                                                                                                                                                                                                                                                                                                                       |
-| CLK                     | 5        | 7              | 7              | I        | Clock input                                                                                                                                                                                                                                                                                                                                   |
-| nSCS_C                  | 6        | 9              | 9              | I        | Low active SPI chip select input driven from µC                                                                                                                                                                                                                                                                                               |
-| SCK_C                   | 7        | 10             | 10             | I        | Serial data clock input driven from µC                                                                                                                                                                                                                                                                                                        |
-| SDI_C                   | 8        | 11             | 11             | I        | Serial data input driven from µC                                                                                                                                                                                                                                                                                                              |
-| nINT_SDO_C SDO_C / nINT | 9        | 14             | 14             | O        | Serial data output to µC input / multiplexed nINTERRUPT output if communication with µC is idle (resp. nSCS_C = 1) SDO_C will never be high impedance, but this function can be added with a single gate 74HCT1G125 (see Figure 20.1). The TMC429 is equipped with an additional pin named SDOZ_C which becomes high impedance when nSCS_C=1. |
-| nSCS_S_S2 nSCS_S        | 12       | 17             | 17             | O        | SPI chip select signal to stepper motor driving chain                                                                                                                                                                                                                                                                                         |
-| nSCS2_S3 nSCS2          | -        | 18             | 18             | O        | SPI chip select signal                                                                                                                                                                                                                                                                                                                        |
-| nSCS3_D3 nSCS3          | -        | 19             | 19             | O        | SPI chip select signal                                                                                                                                                                                                                                                                                                                        |
-| SCK_S_D1 SCK_S          | 11       | 16             | 16             | O        | Serial data clock output to SPI stepper motor driver chain                                                                                                                                                                                                                                                                                    |
-| SDO_S_S1 SDO_S          | 10       | 15             | 15             | O        | Serial data output to SPI stepper motor driver chain                                                                                                                                                                                                                                                                                          |
-| SDI_S_D2 SDI_S          | 16       | 23             | 23             | I        | Serial data input from SPI stepper motor driver chain (p ull-up/-down resistor at SDI_S avoids high impedance; SDI_S input is the power-on default)                                                                                                                                                                                           |
-| REF1                    | 1        | 2              | 2              | I        | Reference switch input 1 No internal pull-up R                                                                                                                                                                                                                                                                                                |
-| REF2                    | 2        | 3              | 3              | I        | Reference switch input 2 No internal pull-up R                                                                                                                                                                                                                                                                                                |
-| REF3                    | 3        | 4              | 4              | I        | Reference switch input 3 No internal pull-up R                                                                                                                                                                                                                                                                                                |
-| V5                      | 13       | 5, 20          | 5, 20          |          | +5V supply / +3.3V supply                                                                                                                                                                                                                                                                                                                     |
-| V33                     | 14       | 21             | 21             |          | 470nF ceramic capacitor pin / +3.3V supply                                                                                                                                                                                                                                                                                                    |
-| GND                     | 15       | 8, 22          | 8, 22          |          | Ground                                                                                                                                                                                                                                                                                                                                        |
+| Pin TMC429 Pin TMC428 | SSOP16 | SOP24 TMC428 | SOP24 TMC429 | In/Out | Description |
+| - | - | - | - | - | - |
+| Reset | - | - | - | - | Internal power-on reset |
+| CLK | 5 | 7 | 7 | I | Clock input |
+| nSCS_C | 6 | 9 | 9 | I | Low active SPI chip select input driven from µC |
+| SCK_C | 7 | 10 | 10 | I | Serial data clock input driven from µC |
+| SDI_C | 8 | 11 | 11 | I | Serial data input driven from µC |
+| nINT_SDO_C SDO_C / nINT | 9 | 14 | 14 | O | Serial data output to µC input / multiplexed nINTERRUPT output if communication with µC is idle (resp. nSCS_C = 1) SDO_C will never be high impedance, but this function can be added with a single gate 74HCT1G125 (see Figure 20.1). The TMC429 is equipped with an additional pin named SDOZ_C which becomes high impedance when nSCS_C=1. |
+| nSCS_S_S2 nSCS_S | 12 | 17 | 17 | O | SPI chip select signal to stepper motor driving chain |
+| nSCS2_S3 nSCS2 | - | 18 | 18 | O | SPI chip select signal |
+| nSCS3_D3 nSCS3 | - | 19 | 19 | O | SPI chip select signal |
+| SCK_S_D1 SCK_S | 11 | 16 | 16 | O | Serial data clock output to SPI stepper motor driver chain |
+| SDO_S_S1 SDO_S | 10 | 15 | 15 | O | Serial data output to SPI stepper motor driver chain |
+| SDI_S_D2 SDI_S | 16 | 23 | 23 | I | Serial data input from SPI stepper motor driver chain (p ull-up/-down resistor at SDI_S avoids high impedance; SDI_S input is the power-on default) |
+| REF1 | 1 | 2 | 2 | I | Reference switch input 1 No internal pull-up R |
+| REF2 | 2 | 3 | 3 | I | Reference switch input 2 No internal pull-up R |
+| REF3 | 3 | 4 | 4 | I | Reference switch input 3 No internal pull-up R |
+| V5 | 13 | 5, 20 | 5, 20 |  | +5V supply / +3.3V supply |
+| V33 | 14 | 21 | 21 |  | 470nF ceramic capacitor pin / +3.3V supply |
+| GND | 15 | 8, 22 | 8, 22 |  | Ground |
 
-| Pin TMC429 Pin TMC428   | SSOP16   | SOP24 TMC428   | SOP24 TMC429   | In/Out   | Description                                                                                                                                                                                                                   |
-|-------------------------|----------|----------------|----------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TEST                    | 4        | 6              | 6              | I        | Must be connected to GND as close as possible to the chip                                                                                                                                                                     |
-| n.c.                    | -        | 1, 12, 13, 24  | -              | -        | Not connected pins                                                                                                                                                                                                            |
-| POSCMP n.c.             | -        | n.c.           | 1              | n.c. / O | Position compare output for SOP24 / output for pos_comp function (TMC429 only)                                                                                                                                                |
-| SDOZ_C                  | -        | n.c.           | 12             | O / Z    | SDOZ_C becomes high impedance (Z) when nSCS_C=1 / The nINT signal is not mapped to SDOZ_C pin / The TMC429 provides a register for configuration of the pin nINT_SDO_C to give the nINT signal directly without multiplexing. |
-| REFR1                   | -        | n.c.           | 24             | I        | Reference switch right 1 input Only available for TMC429 in SOP24 package; internal pull-up R                                                                                                                                 |
-| REFR2                   | -        | n.c.           | 13             | I        | Reference switch right 2 input Only available for TMC429 in SOP24 package; internal pull-up R                                                                                                                                 |
+| Pin TMC429 Pin TMC428 | SSOP16 | SOP24 TMC428 | SOP24 TMC429 | In/Out | Description |
+| - | - | - | - | - | - |
+| TEST | 4 | 6 | 6 | I | Must be connected to GND as close as possible to the chip |
+| n.c. | - | 1, 12, 13, 24 | - | - | Not connected pins |
+| POSCMP n.c. | - | n.c. | 1 | n.c. / O | Position compare output for SOP24 / output for pos_comp function (TMC429 only) |
+| SDOZ_C | - | n.c. | 12 | O / Z | SDOZ_C becomes high impedance (Z) when nSCS_C=1 / The nINT signal is not mapped to SDOZ_C pin / The TMC429 provides a register for configuration of the pin nINT_SDO_C to give the nINT signal directly without multiplexing. |
+| REFR1 | - | n.c. | 24 | I | Reference switch right 1 input Only available for TMC429 in SOP24 package; internal pull-up R |
+| REFR2 | - | n.c. | 13 | I | Reference switch right 2 input Only available for TMC429 in SOP24 package; internal pull-up R |
 
 ## Note
 
@@ -3041,20 +3041,20 @@ For the TMC429 some of the un-used addresses are used for additional registers o
 
 The TMC429 has improved values when compared to TMC428. In this table modified timing values are summarized.
 
-| General timing parameters (TMC428 with EMI optimized output drivers)   | General timing parameters (TMC428 with EMI optimized output drivers)   | General timing parameters (TMC428 with EMI optimized output drivers)   | General timing parameters (TMC428 with EMI optimized output drivers)   | General timing parameters (TMC428 with EMI optimized output drivers)   | General timing parameters (TMC428 with EMI optimized output drivers)   | General timing parameters (TMC428 with EMI optimized output drivers)   |
-|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|
-| Symbol                                                                 | Parameter                                                              | Conditions                                                             | Min                                                                    | Typ                                                                    | Max                                                                    | Unit                                                                   |
-| f CLK                                                                  | Operation frequency                                                    | f CLK = 1 / t CLK                                                      | 0                                                                      | 16                                                                     | 32                                                                     | MHz                                                                    |
-| t CLK                                                                  | Clock period                                                           | Raising edge to rising edge of CLK                                     | 31.25                                                                  |                                                                        |                                                                       | ns                                                                     |
-| t CLK_L                                                                | Clock time low                                                         |                                                                        | 12.5                                                                   |                                                                        |                                                                       | ns                                                                     |
-| t CLK_H                                                                | Clock time high                                                        |                                                                        | 12.5                                                                   |                                                                        |                                                                       | ns                                                                     |
-| t RISE_I                                                               | Input signal rise time                                                 | 10% to 90% except TEST pin                                             | 0.5                                                                    |                                                                        |                                                                       | ns                                                                     |
-| t FALL_I                                                               | Input signal fall time                                                 | 90% to 10% except TEST pin                                             | 0.5                                                                    |                                                                        |                                                                       | ns                                                                     |
-| t RISE_O_428                                                           | Output signal rise time                                                | 10% to 90%                                                             |                                                                        | 3                                                                      |                                                                        | ns                                                                     |
-| t FALL_O_428                                                           | Output signal fall time                                                | 90% to 10%                                                             |                                                                        | 3                                                                      |                                                                        | ns                                                                     |
-| t SU                                                                   | Setup time                                                             | Relative to falling clock edge at CLK                                  | 1                                                                      |                                                                        |                                                                        | ns                                                                     |
-| t HD                                                                   | Hold time                                                              | Relative to falling clock edge at CLK                                  | 1                                                                      |                                                                        |                                                                        | ns                                                                     |
-| t PD_428                                                               | Propagation delay time                                                 | 50% of rising edge of the clock CLK to the 50% of the output           | 1                                                                      | 5                                                                      |                                                                        | ns                                                                     |
+| General timing parameters (TMC428 with EMI optimized output drivers) | General timing parameters (TMC428 with EMI optimized output drivers) | General timing parameters (TMC428 with EMI optimized output drivers) | General timing parameters (TMC428 with EMI optimized output drivers) | General timing parameters (TMC428 with EMI optimized output drivers) | General timing parameters (TMC428 with EMI optimized output drivers) | General timing parameters (TMC428 with EMI optimized output drivers) |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| f CLK | Operation frequency | f CLK = 1 / t CLK | 0 | 16 | 32 | MHz |
+| t CLK | Clock period | Raising edge to rising edge of CLK | 31.25 |  |  | ns |
+| t CLK_L | Clock time low |  | 12.5 |  |  | ns |
+| t CLK_H | Clock time high |  | 12.5 |  |  | ns |
+| t RISE_I | Input signal rise time | 10% to 90% except TEST pin | 0.5 |  |  | ns |
+| t FALL_I | Input signal fall time | 90% to 10% except TEST pin | 0.5 |  |  | ns |
+| t RISE_O_428 | Output signal rise time | 10% to 90% |  | 3 |  | ns |
+| t FALL_O_428 | Output signal fall time | 90% to 10% |  | 3 |  | ns |
+| t SU | Setup time | Relative to falling clock edge at CLK | 1 |  |  | ns |
+| t HD | Hold time | Relative to falling clock edge at CLK | 1 |  |  | ns |
+| t PD_428 | Propagation delay time | 50% of rising edge of the clock CLK to the 50% of the output | 1 | 5 |  | ns |
 
 ## 21 Disclaimer
 
@@ -3078,71 +3078,71 @@ Note: In a modern SMD manufacturing process, ESD voltages well below 100V are st
 
 ## 23 Table of Figures
 
-| Figure 1.1 TMC429 functional block diagram...........................................................................................................4                                                                                                                  |          |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
-| Figure 1.2 Application example using Step/Dir driver interface..........................................................................5                                                                                                                               |          |
-| Figure 1.3 Application example using SPI driver interface ..................................................................................5                                                                                                                           |          |
-| Figure 4.1 TMC429 pin out........................................................................................................................................                                                                                                       | 11       |
-| Figure 5.1 TMC429 within QFN32 package ............................................................................................................                                                                                                                     | 13       |
-| Figure 5.2 TMC429 / TMC26x outline for configuration via SPI and STEP/DIR for motion..........................                                                                                                                                                          | 13       |
-| Figure 5.3 TMC429 application environment with TMC429 in SSOP16 package............................................                                                                                                                                                     | 14       |
+| Figure 1.1 TMC429 functional block diagram...........................................................................................................4 |  |
+| - | - |
+| Figure 1.2 Application example using Step/Dir driver interface..........................................................................5 |  |
+| Figure 1.3 Application example using SPI driver interface ..................................................................................5 |  |
+| Figure 4.1 TMC429 pin out........................................................................................................................................ | 11 |
+| Figure 5.1 TMC429 within QFN32 package ............................................................................................................ | 13 |
+| Figure 5.2 TMC429 / TMC26x outline for configuration via SPI and STEP/DIR for motion.......................... | 13 |
+| Figure 5.3 TMC429 application environment with TMC429 in SSOP16 package............................................ | 14 |
 | Figure 5.4 Usage of drivers without serial data output (SDO) with TMC429 in SOP24 or in packages....................................................................................................................................................................... | QFN32 14 |
-| Figure 6.1 Timing diagram of the serial µC interface.........................................................................................                                                                                                                           | 16       |
-| Figure 6.2 The TMC429 has a high impedance pin SDOZ_C. The nINT_SDO_C can be configured as                                                                                                                                                                              | non      |
-| multiplexed interrupt output nINT if required.....................................................................................................                                                                                                                      | 17       |
-| Figure 8.1 Velocity ramp parameters and velocity profiles...............................................................................                                                                                                                                | 24       |
-| Figure 8.2 Target position calculation, ramp generator, and pulse generator..............................................                                                                                                                                               | 28       |
-| Figure 8.3 Proportionality parameter p and outline of velocity profile(s).....................................................                                                                                                                                          | 30       |
-| Figure 8.4 Left switch and right switch for reference search and automatic stop function......................                                                                                                                                                          | 33       |
-| Figure 8.5 Example of status bit mapping for a chain of three TMC246 or TMC249....................................                                                                                                                                                      | 40       |
-| Figure 8.6 Cover datagram example with 7 bits covering 7 bits of a 48 bit datagram..............................                                                                                                                                                        | 41       |
-| Figure 9.1 TMC429-LI has three right reference inputs. TMC429-PI24 has two right reference inputs.                                                                                                                                                                      | ... 49   |
-| Figure 9.2 Reference switch configuration left-side-only for mot1r =0 (and refmux =0)................................                                                                                                                                                   | 50       |
-| Figure 9.3 Reference switch configuration two-one-zero for mot1r =1 (and refmux =0)................................                                                                                                                                                     | 50       |
-| Figure 9.4 Reference switch multiplexing with 74HC157 (refmux=1)...............................................................                                                                                                                                         | 51       |
-| Figure 9.5 Triple switch configuration left stop switch - reference switch - right stop switch ...............                                                                                                                                                          | 51       |
-| Figure 9.6 Reference search .....................................................................................................................................                                                                                                       | 52       |
-| Figure 9.7 Reference switch gateing for exact simultanous stepper motor start ........................................                                                                                                                                                  | 52       |
-| Figure 10.1 Step/Dir timing ( en_sd = 1; step_half = 0)........................................................................................                                                                                                                         | 53       |
-| Figure 11.1 Timing diagram of the serial stepper motor driver interface .....................................................                                                                                                                                           | 54       |
-| Figure 11.2 Serially transmitted control and status signals between TMC429 and driver chain...............                                                                                                                                                              | 58       |
-| Figure 11.3 Microstep enhancement by introduction of a shape function ....................................................                                                                                                                                              | 65       |
-| Figure 13.1 3 V operation (CMOS) vs. 5 V operation (TTL).................................................................................                                                                                                                               | 68       |
-| Figure 14.1 Operating principle of the power-on-reset......................................................................................                                                                                                                             | 69       |
-| Figure 16.1 General timing parameters.................................................................................................................                                                                                                                  | 72       |
-| Figure 18.1 Dimensional drawings of QFN32.......................................................................................................                                                                                                                        | 73       |
-| Figure 18.2 Dimensional drawings SOP24, 300 MILS.........................................................................................                                                                                                                               | 74       |
-| Figure 18.3 Dimensional drawings SSOP16, 150 MILS, 0.635mm (0.025 inch) pitch ....................................                                                                                                                                                      | 75       |
-| Figure 20.1 TMC428 SDO_C tristate output using a single gate 74HCT1G125. The TMC429 dedicated tristate output (SDOZ_C). nINT_SDO_C can be switched to nINT..................................................                                                            | has a 78 |
+| Figure 6.1 Timing diagram of the serial µC interface......................................................................................... | 16 |
+| Figure 6.2 The TMC429 has a high impedance pin SDOZ_C. The nINT_SDO_C can be configured as | non |
+| multiplexed interrupt output nINT if required..................................................................................................... | 17 |
+| Figure 8.1 Velocity ramp parameters and velocity profiles............................................................................... | 24 |
+| Figure 8.2 Target position calculation, ramp generator, and pulse generator.............................................. | 28 |
+| Figure 8.3 Proportionality parameter p and outline of velocity profile(s)..................................................... | 30 |
+| Figure 8.4 Left switch and right switch for reference search and automatic stop function...................... | 33 |
+| Figure 8.5 Example of status bit mapping for a chain of three TMC246 or TMC249.................................... | 40 |
+| Figure 8.6 Cover datagram example with 7 bits covering 7 bits of a 48 bit datagram.............................. | 41 |
+| Figure 9.1 TMC429-LI has three right reference inputs. TMC429-PI24 has two right reference inputs. | ... 49 |
+| Figure 9.2 Reference switch configuration left-side-only for mot1r =0 (and refmux =0)................................ | 50 |
+| Figure 9.3 Reference switch configuration two-one-zero for mot1r =1 (and refmux =0)................................ | 50 |
+| Figure 9.4 Reference switch multiplexing with 74HC157 (refmux=1)............................................................... | 51 |
+| Figure 9.5 Triple switch configuration left stop switch - reference switch - right stop switch ............... | 51 |
+| Figure 9.6 Reference search ..................................................................................................................................... | 52 |
+| Figure 9.7 Reference switch gateing for exact simultanous stepper motor start ........................................ | 52 |
+| Figure 10.1 Step/Dir timing ( en_sd = 1; step_half = 0)........................................................................................ | 53 |
+| Figure 11.1 Timing diagram of the serial stepper motor driver interface ..................................................... | 54 |
+| Figure 11.2 Serially transmitted control and status signals between TMC429 and driver chain............... | 58 |
+| Figure 11.3 Microstep enhancement by introduction of a shape function .................................................... | 65 |
+| Figure 13.1 3 V operation (CMOS) vs. 5 V operation (TTL)................................................................................. | 68 |
+| Figure 14.1 Operating principle of the power-on-reset...................................................................................... | 69 |
+| Figure 16.1 General timing parameters................................................................................................................. | 72 |
+| Figure 18.1 Dimensional drawings of QFN32....................................................................................................... | 73 |
+| Figure 18.2 Dimensional drawings SOP24, 300 MILS......................................................................................... | 74 |
+| Figure 18.3 Dimensional drawings SSOP16, 150 MILS, 0.635mm (0.025 inch) pitch .................................... | 75 |
+| Figure 20.1 TMC428 SDO_C tristate output using a single gate 74HCT1G125. The TMC429 dedicated tristate output (SDOZ_C). nINT_SDO_C can be switched to nINT.................................................. | has a 78 |
 
 ## 24 Revision History
 
-| Version   | Date                                            | Author LL - Dr. Lars Larsson BD - Bernhard Dwersteg SD - Sonja Dwersteg   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-|-----------|-------------------------------------------------|---------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1.00      | 2009-DEC-08                                     | LL                                                                        | - TMC429 Datasheet Rev. 1.00 based on TMC428 Datasheet Rev. 2.03 / December 18, 2009. - Corrections: p = a_max / ( 128 * 2^( pulse_div - ramp_div ) ) p = a_max / ( 128 * 2^( ramp_div - pulse_div ) );                                                                                                                                                                                                                                                                                     |
-|           | 2010-MAY-05                                     | LL                                                                        | - QFN32 package pinning added. - Hint added concerning changing of pluse_div while VELOCITY_MODE or HOLD_MODE that might force am internal step pulse depending on the current position. - DIL20 package of TMC428 removed.                                                                                                                                                                                                                                                                 |
-|           | 2010-AUG-05                                     | LL                                                                        | - Pin out GND @ 25 and n.c. @ 32 added for QFN32 package. - Pinning table updated with TMC428 SOP24 package variant. - Hints added for new functions of the TMC429. - Section 20.3 Unused Addresses - Unused Address (IDX=%1111) , p. 78 and section 8.1.16USTEP_COUNT_429 (IDX=%1111) modified / added because this register was unused for the TMC428 but is a read / write register for the TMC429.                                                                                      |
-|           | 2010-AUG-26)                                    | LL                                                                        | - SDO_C renamed to iINT_SDC_C at package drawings.                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|           | 2010-SEP-10                                     | LL                                                                        | - SPI configuration outline added. - Figure 20.1 TMC428 SDO_C tristate output using a single gate 74HCT1G125. The TMC429 has a dedicated tristate output (SDOZ_C). nINT_SDO_C can be switched to nINT. - Description of if_Configuration_429 finalized. - Step/direction timing figure and description added (section 10 Step/Dir , page 53). - Short description of differences between TMC428 vs. TMC429. - Section 12.2 Running a Motor with Start-Stop-Speed in ramp_mode, page 67 new. |
-| 1.01      | 2010-OCT-10                                     | LL                                                                        | - Marking (section 19, p. 76) updated. Timing parameter updated                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| 1.02      | 2010-NOV-01                                     | LL                                                                        | - Pinning of SSOP16 (pin 10) package variant corrected.                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| 1.03      | 2010-NOV-05                                     | LL                                                                        | - TMC428 drawings (Figure 20.1, Figure 9.2, Figure 9.3, Figure 9.1, Figure 9.4, Figure 9.7) updated concerning TMC428 / TMC429. - Feature list updated concerning step direction interface;                                                                                                                                                                                                                                                                                                 |
-| 1.04      | 2010-NOV-11                                     | LL                                                                        | - Section 10 Step/Dir , page 53 equation tSTEP[µs] corrected.                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| 1.05      | 2010-DEC-06                                     | LL                                                                        | - Position compare control register (pos_comp) and associated output poscmp labelling unified. TMC428 changed to TMC429 in text if necessary.                                                                                                                                                                                                                                                                                                                                               |
-|           | 2011-APR-06 2011-MAY-17 2011-AUG-02 2011-DEC-15 | LL                                                                        | - - Preliminary removed and version date updated; no changes within the document itself. - Hint concerning microstep frequency added in section 10, p. 53. - Post address updated. - Hint concerning current scaling at rest added. - Typical current ISC32MHZ added and symbol ISC4MHZ429 corrected/changed to ISC8MHZ429. - Power-on default initialization of the SPI driver chain for                                                                                                   |
+| Version | Date | Author LL - Dr. Lars Larsson BD - Bernhard Dwersteg SD - Sonja Dwersteg | Description |
+| - | - | - | - |
+| 1.00 | 2009-DEC-08 | LL | - TMC429 Datasheet Rev. 1.00 based on TMC428 Datasheet Rev. 2.03 / December 18, 2009. - Corrections: p = a_max / ( 128 * 2^( pulse_div - ramp_div ) ) p = a_max / ( 128 * 2^( ramp_div - pulse_div ) ); |
+|  | 2010-MAY-05 | LL | - QFN32 package pinning added. - Hint added concerning changing of pluse_div while VELOCITY_MODE or HOLD_MODE that might force am internal step pulse depending on the current position. - DIL20 package of TMC428 removed. |
+|  | 2010-AUG-05 | LL | - Pin out GND @ 25 and n.c. @ 32 added for QFN32 package. - Pinning table updated with TMC428 SOP24 package variant. - Hints added for new functions of the TMC429. - Section 20.3 Unused Addresses - Unused Address (IDX=%1111) , p. 78 and section 8.1.16USTEP_COUNT_429 (IDX=%1111) modified / added because this register was unused for the TMC428 but is a read / write register for the TMC429. |
+|  | 2010-AUG-26) | LL | - SDO_C renamed to iINT_SDC_C at package drawings. |
+|  | 2010-SEP-10 | LL | - SPI configuration outline added. - Figure 20.1 TMC428 SDO_C tristate output using a single gate 74HCT1G125. The TMC429 has a dedicated tristate output (SDOZ_C). nINT_SDO_C can be switched to nINT. - Description of if_Configuration_429 finalized. - Step/direction timing figure and description added (section 10 Step/Dir , page 53). - Short description of differences between TMC428 vs. TMC429. - Section 12.2 Running a Motor with Start-Stop-Speed in ramp_mode, page 67 new. |
+| 1.01 | 2010-OCT-10 | LL | - Marking (section 19, p. 76) updated. Timing parameter updated |
+| 1.02 | 2010-NOV-01 | LL | - Pinning of SSOP16 (pin 10) package variant corrected. |
+| 1.03 | 2010-NOV-05 | LL | - TMC428 drawings (Figure 20.1, Figure 9.2, Figure 9.3, Figure 9.1, Figure 9.4, Figure 9.7) updated concerning TMC428 / TMC429. - Feature list updated concerning step direction interface; |
+| 1.04 | 2010-NOV-11 | LL | - Section 10 Step/Dir , page 53 equation tSTEP[µs] corrected. |
+| 1.05 | 2010-DEC-06 | LL | - Position compare control register (pos_comp) and associated output poscmp labelling unified. TMC428 changed to TMC429 in text if necessary. |
+|  | 2011-APR-06 2011-MAY-17 2011-AUG-02 2011-DEC-15 | LL | - - Preliminary removed and version date updated; no changes within the document itself. - Hint concerning microstep frequency added in section 10, p. 53. - Post address updated. - Hint concerning current scaling at rest added. - Typical current ISC32MHZ added and symbol ISC4MHZ429 corrected/changed to ISC8MHZ429. - Power-on default initialization of the SPI driver chain for |
 
-| Version   | Date                                | Author LL - Dr. Lars Larsson BD - Bernhard Dwersteg SD - Sonja Dwersteg   | Description                                                                                                                                                                                                                                                                                                                                                                                                      |
-|-----------|-------------------------------------|---------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|           | 2012-JAN-19                         |                                                                           | TMC236/TMC239/TMC246/TMC249 SPI stepper motor chain updated. - TMC429 power-on reset (POR) default values added. - Hint concerning power-on defaults of sine wave table added.                                                                                                                                                                                                                                   |
-| 1.06      | 2012-JAN-27 2012-MAR-28 2012-MAY-22 | LL                                                                        | - Section 12.2 Running a Motor with Start-Stop-Speed in ramp_mode item set X_TARGET := V_START_STOP corrected to set X_TARGET to desired position. Initialization of On-Chip RAM by µC after Power-On updated. - Hint concerning frequency of SPI clock SCK relative to TMC429 clock fCLK added. - Updated concerning dimensioning drawing at rising edge of direction signal (signal shape itself was correct). |
-| 1.07      | 2012-AUG-01                         | SD                                                                        | - Section 0 corrected: smda 0100.                                                                                                                                                                                                                                                                                                                                                                                |
-| 2.00      | 2012-DEC-03                         | SD                                                                        | Amended datasheet version withnew design. Several changes.                                                                                                                                                                                                                                                                                                                                                       |
-| 2.01      | 2012-DEC-18                         | JP                                                                        | General DC characteristics changed                                                                                                                                                                                                                                                                                                                                                                               |
-| 2.02      | 2013-NOV-04                         | SD                                                                        | - Application example in chapter 5.2 updated. - USTEP_COUNT_429 description updated - Value ranges for X_TARGET and X_ACTUAL updated (signed and unsigned are possible). - Chapter 1.2.1 (serial µC interface) corrected.                                                                                                                                                                                        |
-| 2.03      | 2015-MAR-10                         | BD                                                                        | - A_ACTUAL is signed, 12 bit (p. 22)                                                                                                                                                                                                                                                                                                                                                                             |
-| 2.04      | 2015-JUN-03                         | BD                                                                        | Corrected meaning of RS bits in SPI status information field                                                                                                                                                                                                                                                                                                                                                     |
-| 2.05      | 2020-JUN-10                         | BD                                                                        | Updated front page                                                                                                                                                                                                                                                                                                                                                                                               |
-| 2.06      | 2022-FEB-24                         | BD                                                                        | Updated logo                                                                                                                                                                                                                                                                                                                                                                                                     |
+| Version | Date | Author LL - Dr. Lars Larsson BD - Bernhard Dwersteg SD - Sonja Dwersteg | Description |
+| - | - | - | - |
+|  | 2012-JAN-19 |  | TMC236/TMC239/TMC246/TMC249 SPI stepper motor chain updated. - TMC429 power-on reset (POR) default values added. - Hint concerning power-on defaults of sine wave table added. |
+| 1.06 | 2012-JAN-27 2012-MAR-28 2012-MAY-22 | LL | - Section 12.2 Running a Motor with Start-Stop-Speed in ramp_mode item set X_TARGET := V_START_STOP corrected to set X_TARGET to desired position. Initialization of On-Chip RAM by µC after Power-On updated. - Hint concerning frequency of SPI clock SCK relative to TMC429 clock fCLK added. - Updated concerning dimensioning drawing at rising edge of direction signal (signal shape itself was correct). |
+| 1.07 | 2012-AUG-01 | SD | - Section 0 corrected: smda 0100. |
+| 2.00 | 2012-DEC-03 | SD | Amended datasheet version withnew design. Several changes. |
+| 2.01 | 2012-DEC-18 | JP | General DC characteristics changed |
+| 2.02 | 2013-NOV-04 | SD | - Application example in chapter 5.2 updated. - USTEP_COUNT_429 description updated - Value ranges for X_TARGET and X_ACTUAL updated (signed and unsigned are possible). - Chapter 1.2.1 (serial µC interface) corrected. |
+| 2.03 | 2015-MAR-10 | BD | - A_ACTUAL is signed, 12 bit (p. 22) |
+| 2.04 | 2015-JUN-03 | BD | Corrected meaning of RS bits in SPI status information field |
+| 2.05 | 2020-JUN-10 | BD | Updated front page |
+| 2.06 | 2022-FEB-24 | BD | Updated logo |
 
 ## 25 References
 

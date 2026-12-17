@@ -5,17 +5,17 @@ The MAX1564 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                          |
-|------------------------|-------|--------------------------------------------------------------------------------------|
-| C1                     |     1 | 0.1µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA or equivalent |
-| C2, C3, C4             |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K or equivalent         |
-| JU1, JU2, JU3          |     3 | 3-pin headers                                                                        |
-| R1                     |     1 | 26.1k Ω ±1% resistor (0603)                                                          |
-| R2, R3, R4, R7, R8, R9 |     6 | 100k Ω ±5% resistors (0603)                                                          |
-| R5, R6                 |     2 | Not installed (0603)                                                                 |
-| U1                     |     1 | MAX1564ETE (16-pin TQFN)                                                             |
-| None                   |     3 | Shunts                                                                               |
-| None                   |     1 | MAX1564 EV kit PC board                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA or equivalent |
+| C2, C3, C4 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K or equivalent |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| R1 | 1 | 26.1k Ω ±1% resistor (0603) |
+| R2, R3, R4, R7, R8, R9 | 6 | 100k Ω ±5% resistors (0603) |
+| R5, R6 | 2 | Not installed (0603) |
+| U1 | 1 | MAX1564ETE (16-pin TQFN) |
+| None | 3 | Shunts |
+| None | 1 | MAX1564 EV kit PC board |
 
 ## Quick Start
 
@@ -50,8 +50,8 @@ The MAX1564 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE          |
-|--------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1564EVKIT | 0°C to +70°C | 16 TQFN (4mm x 4mm) |
 
 to the GNDA pad on the EV kit to measure the output voltage at switch channel A.
@@ -106,18 +106,18 @@ When evaluating the MAX1564 EV kit on the bench, take care to use short input le
 
 ## Table 1. Jumper JU1, JU2, JU3 Functions (ON\_ Control)
 
-| SHUNT LOCATION   | ON_ PIN          | OPERATION        |
-|------------------|------------------|------------------|
-| On               | Connected to VIN | Normal operation |
-| Off              | Connect to GND   | Shutdown mode    |
+| SHUNT LOCATION | ON_ PIN | OPERATION |
+| - | - | - |
+| On | Connected to VIN | Normal operation |
+| Off | Connect to GND | Shutdown mode |
 
 ## Component Suppliers
 
-| SUPPLIER    | COMPONENT   | WEBSITE               |
-|-------------|-------------|-----------------------|
-| Taiyo Yuden | Capacitors  | www.t-yuden.com       |
-| TDK         | Capacitors  | www.component.tdk.com |
-| Vishay      | Resistors   | www.vishay.com        |
+| SUPPLIER | COMPONENT | WEBSITE |
+| - | - | - |
+| Taiyo Yuden | Capacitors | www.t-yuden.com |
+| TDK | Capacitors | www.component.tdk.com |
+| Vishay | Resistors | www.vishay.com |
 
 Note: Indicate that you are using the MAX1564 when contact- ing these component suppliers.
 

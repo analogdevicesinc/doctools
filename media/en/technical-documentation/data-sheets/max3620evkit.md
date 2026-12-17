@@ -15,33 +15,33 @@ The  EV  kit  comes  assembled  with  a  MAX3620A (0.75ns delay). Samples of MAX
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART          | TEMPRANGE      | ICPACKAGE   |
-|---------------|----------------|-------------|
-| MAX3620AEVKIT | -40°C to +85°C | 6 TDFN      |
-| MAX3620BEVKIT | -40°C to +85°C | 6 TDFN      |
-| MAX3620CEVKIT | -40°C to +85°C | 6 TDFN      |
-| MAX3620DEVKIT | -40°C to +85°C | 6 TDFN      |
+| PART | TEMPRANGE | ICPACKAGE |
+| - | - | - |
+| MAX3620AEVKIT | -40°C to +85°C | 6 TDFN |
+| MAX3620BEVKIT | -40°C to +85°C | 6 TDFN |
+| MAX3620CEVKIT | -40°C to +85°C | 6 TDFN |
+| MAX3620DEVKIT | -40°C to +85°C | 6 TDFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Selector Guide
 
-| PART     | PKG CODE   | TOP MARK   |
-|----------|------------|------------|
-| MAX3620A | T633-2     | AJX        |
-| MAX3620B | T633-2     | AIY        |
-| MAX3620C | T633-2     | AIZ        |
-| MAX3620D | T633-2     | AJA        |
+| PART | PKG CODE | TOP MARK |
+| - | - | - |
+| MAX3620A | T633-2 | AJX |
+| MAX3620B | T633-2 | AIY |
+| MAX3620C | T633-2 | AIZ |
+| MAX3620D | T633-2 | AJA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                |
-|------------------------|-------|----------------------------|
-| J1, J2, J3, J4, J5, J6 |     6 | SMA connectors, edge mount |
-| U1                     |     1 | MAX3620AETT 3mmX3mm 6 TDFN |
-|                       |     1 | MAX3620BETT 3mmX3mm 6 TDFN |
-|                       |     1 | MAX3620CETT 3mmX3mm 6 TDFN |
-|                       |     1 | MAX3620DETT 3mmX3mm 6 TDFN |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1, J2, J3, J4, J5, J6 | 6 | SMA connectors, edge mount |
+| U1 | 1 | MAX3620AETT 3mmX3mm 6 TDFN |
+|  | 1 | MAX3620BETT 3mmX3mm 6 TDFN |
+|  | 1 | MAX3620CETT 3mmX3mm 6 TDFN |
+|  | 1 | MAX3620DETT 3mmX3mm 6 TDFN |
 
 - ♦ Fully Assembled and Tested
 - ♦ Additional samples of MAX3620B, MAX3620C, and MAX3620D Devices Included.

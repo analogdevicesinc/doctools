@@ -16,35 +16,35 @@ The  MAX9638  evaluation  kit  (EV  kit)  provides  a proven  design  to  evalua
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9638EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                            |
-|----------------------------|-------|------------------------------------------------------------------------|
-| C1, C3                     |     2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GCM188R71C104K |
-| C2, C4                     |     2 | 4.7 F F Q 10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C475K |
-| C5, C6, C10, C11, C12, C16 |     0 | Not installed, ceramic capacitors-shorted by PCB trace (0603)          |
-| C7, C8, C9, C13, C14, C15  |     0 | Not installed, ceramic capacitors (0603)                               |
-| JU1-JU4                    |     4 | 3-pin headers                                                          |
-| R1, R2, R15, R16           |     4 | 1k I Q 1% resistors (0603)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GCM188R71C104K |
+| C2, C4 | 2 | 4.7 F F Q 10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C475K |
+| C5, C6, C10, C11, C12, C16 | 0 | Not installed, ceramic capacitors-shorted by PCB trace (0603) |
+| C7, C8, C9, C13, C14, C15 | 0 | Not installed, ceramic capacitors (0603) |
+| JU1-JU4 | 4 | 3-pin headers |
+| R1, R2, R15, R16 | 4 | 1k I Q 1% resistors (0603) |
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                          |
-|--------------------------|-------|----------------------------------------------------------------------|
-| R3, R4, R7, R9, R13, R14 |     0 | Not installed, resistors (0603)                                      |
-| R5, R10                  |     2 | 10k I Q 1% resistors (0603)                                          |
-| R6, R8, R11, R12         |     4 | 0 I Q 5% resistors (0603)                                            |
-| TP1-TP8                  |     8 | Red test points                                                      |
-| U1                       |     1 | Dual low-power, rail-to-rail I/O op amp (10 UTQFN) Maxim MAX9638AVB+ |
-| -                        |     4 | Shunts (JU1-JU4)                                                     |
-| -                        |     1 | PCB: MAX9638 EVALUATION KIT+                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R4, R7, R9, R13, R14 | 0 | Not installed, resistors (0603) |
+| R5, R10 | 2 | 10k I Q 1% resistors (0603) |
+| R6, R8, R11, R12 | 4 | 0 I Q 5% resistors (0603) |
+| TP1-TP8 | 8 | Red test points |
+| U1 | 1 | Dual low-power, rail-to-rail I/O op amp (10 UTQFN) Maxim MAX9638AVB+ |
+| - | 4 | Shunts (JU1-JU4) |
+| - | 1 | PCB: MAX9638 EVALUATION KIT+ |
 
 ## Component Supplier
 
-| SUPPLIER                         | PHONE        | WEBSITE                     |
-|----------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX9638 when contacting this component supplier.
@@ -76,16 +76,16 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Descriptions (JU1-JU4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                     |
-|----------|------------------|---------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects SHDNA of the device to VDD to put U1-A (op amp A) in normal operation. |
-| JU1      | 2-3              | Connects SHDNA of the device to VSS to put op amp A in shutdown mode.           |
-| JU2      | 1-2*             | Connects SHDNB of the device to VDD to put U1-B (op amp B) in normal operation. |
-| JU2      | 2-3              | Connects SHDNB of the device to VSS to put op amp B in shutdown mode.           |
-| JU3      | 1-2*             | Connects INA+ to INAP (TP2) through R2 and R8.                                  |
-| JU3      | 2-3              | Connects INA+ to GND through R2 and R8.                                         |
-| JU4      | 1-2*             | Connects INB+ to INBP (TP6) through R12 and R16.                                |
-| JU4      | 2-3              | Connects INB+ to GND through R12 and R16.                                       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects SHDNA of the device to VDD to put U1-A (op amp A) in normal operation. |
+| JU1 | 2-3 | Connects SHDNA of the device to VSS to put op amp A in shutdown mode. |
+| JU2 | 1-2* | Connects SHDNB of the device to VDD to put U1-B (op amp B) in normal operation. |
+| JU2 | 2-3 | Connects SHDNB of the device to VSS to put op amp B in shutdown mode. |
+| JU3 | 1-2* | Connects INA+ to INAP (TP2) through R2 and R8. |
+| JU3 | 2-3 | Connects INA+ to GND through R2 and R8. |
+| JU4 | 1-2* | Connects INB+ to INBP (TP6) through R12 and R16. |
+| JU4 | 2-3 | Connects INB+ to GND through R12 and R16. |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -191,9 +191,9 @@ Figure 4. MAX9638 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

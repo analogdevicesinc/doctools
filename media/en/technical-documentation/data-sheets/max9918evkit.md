@@ -5,14 +5,14 @@ The MAX9918 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 The MAX9918 EV kit PCB comes with a MAX9918ASA+ installed. Contact the factory for free samples of the pincompatible MAX9919FASA+, MAX9919NASA+, and MAX9920ASA+ to evaluate these devices.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
-| C2            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
-| JU1           |     1 | 3-pin header                                                    |
-| JU2           |     1 | 2-pin header                                                    |
-| P1, P2        |     2 | Binding posts                                                   |
-| R1            |     1 | 1k Ω ±0.1% resistor (0805)                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
+| C2 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| P1, P2 | 2 | Binding posts |
+| R1 | 1 | 1k Ω ±0.1% resistor (0805) |
 
 <!-- image -->
 
@@ -27,26 +27,26 @@ The MAX9918 EV kit PCB comes with a MAX9918ASA+ installed. Contact the factory f
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9918EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| R2            |     1 | 88.7k Ω ±0.1% resistor (0805)                                                   |
-| R3            |     1 | 0.05 Ω ±0.5%, 0.5W 4-terminal current-sense resistor (1206) Ohmite LVK12R050DER |
-| TP1-TP5       |     5 | Red test points                                                                 |
-| U1            |     1 | Precision bidirectional current-sense amplifier (8 SO) Maxim MAX9918ASA+        |
-| -             |     2 | Shunts                                                                          |
-| -             |     1 | PCB: MAX9918 Evaluation Kit+                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 88.7k Ω ±0.1% resistor (0805) |
+| R3 | 1 | 0.05 Ω ±0.5%, 0.5W 4-terminal current-sense resistor (1206) Ohmite LVK12R050DER |
+| TP1-TP5 | 5 | Red test points |
+| U1 | 1 | Precision bidirectional current-sense amplifier (8 SO) Maxim MAX9918ASA+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX9918 Evaluation Kit+ |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK Corp.  | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -80,12 +80,12 @@ The MAX9918 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1. Jumper Table (JU1, JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                               |
-|----------|------------------|-------------------------------------------------------------------------------------------|
-| JU1      | 1-2              | Connects SHDN to VCC (shutdown)                                                           |
-| JU1      | 2-3*             | Connects SHDN to GND (normal operation)                                                   |
-| JU2      | Open             | REFIN is unconnected and can be connected externally to VCC/2 for bidirectional operation |
-| JU2      | Closed*          | Connects REFIN to GND; used for unidirectional operation                                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Connects SHDN to VCC (shutdown) |
+| JU1 | 2-3* | Connects SHDN to GND (normal operation) |
+| JU2 | Open | REFIN is unconnected and can be connected externally to VCC/2 for bidirectional operation |
+| JU2 | Closed* | Connects REFIN to GND; used for unidirectional operation |
 
 ## Additional Evaluation
 
@@ -126,12 +126,12 @@ The MAX9920's gain is shown in Table 2. For the same R1 and R2 values, the MAX99
 
 ## Table 2. Gain (AV) Table
 
-| PART     | GAIN (A V )                                     |
-|----------|-------------------------------------------------|
-| MAX9918  | 1 +       R2 R1                           |
-| MAX9919F | 45                                              |
-| MAX9919N | 90                                              |
-| MAX9920  | 1 4 +                   R2 R1 |
+| PART | GAIN (A V ) |
+| - | - |
+| MAX9918 | 1 +       R2 R1 |
+| MAX9919F | 45 |
+| MAX9919N | 90 |
+| MAX9920 | 1 4 +                   R2 R1 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

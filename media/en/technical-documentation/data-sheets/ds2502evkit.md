@@ -62,8 +62,8 @@ Kit demonstration boards will vary as they are improved upon over time.
 
 ## ORDERING INFORMATION
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2502EVKIT+ | EV Kit |
 
 ## SETUP AND INSTALLATION
@@ -126,6 +126,6 @@ A 12 volt programming voltage is required on the VPP terminal of the DS2502 EV k
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                                    | PAGES CHANGED   |
-|-----------------|----------------------------------------------------------------|-----------------|
-| 8/09            | Changed the ordering part number from DS2502K to DS2502EVKIT+. | All             |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 8/09 | Changed the ordering part number from DS2502K to DS2502EVKIT+. | All |

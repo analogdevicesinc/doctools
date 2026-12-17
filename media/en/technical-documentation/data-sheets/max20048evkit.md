@@ -51,11 +51,11 @@ The  MAX20048  EV  kit  is  fully  assembled  and  tested. Follow the steps belo
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | DEFAULTSHUNT POSITION   | FUNCTIONS                                         |
-|----------|-------------------------|---------------------------------------------------|
-| EN       | ON-Middle               | Buck-boost enabled                                |
-| PGOOD PU | Installed               | PGOOD pulls up to VBIAS when OUT is in regulation |
-| SYNC     | FPWM-Middle             | Forced-PWM mode                                   |
+| JUMPER | DEFAULTSHUNT POSITION | FUNCTIONS |
+| - | - | - |
+| EN | ON-Middle | Buck-boost enabled |
+| PGOOD PU | Installed | PGOOD pulls up to VBIAS when OUT is in regulation |
+| SYNC | FPWM-Middle | Forced-PWM mode |
 
 <!-- image -->
 
@@ -93,48 +93,48 @@ EV  kit  provides  a  proven  layout  that  is  compliant  with CISPR-25  requir
 
 ## Ordering Information
 
-| PART           | TYPE                     |
-|----------------|--------------------------|
+| PART | TYPE |
+| - | - |
 | MAX20048EVKIT# | 12V Output/420kHz EV kit |
 
 # Denotes RoHS-compliant.
 
 ## MAX20048 EV Kit Bill of Materials
 
-| MAX20048 EVKITBOM                   | MAX20048 EVKITBOM   | MAX20048 EVKITBOM    | MAX20048 EVKITBOM    | MAX20048 EVKITBOM                                               |
-|-------------------------------------|---------------------|----------------------|----------------------|-----------------------------------------------------------------|
-| REF DES                             | QTY                 | MFG PART #           | MANUFACTURER         | DESCRIPTION                                                     |
-| C1, C2, C3                          | 3                   | CGA6P3X7S1H106M      | TDK                  | CAP CER 10UF 50V X7S 1210                                       |
-| C4                                  | 1                   | EEH-ZE1H680P         | Panasonic            | CAP ALUM POLY 68UF 20% 50V SMD                                  |
-| C5, C6, C17                         | 3                   | CGA2B3X7R1H104M050BB | TDK                  | CAP CER 0.1UF 50V X7R 0402                                      |
-| C7                                  | 1                   | CGA4J1X7R1V475K125AE | TDK                  | CAP CER 4.7UF 35V X7R 0805                                      |
-| C8                                  | 1                   | CGA2B2X7R1E103K050BA | TDK                  | CAP CER 10000PF 25V X7R 0402                                    |
-| C9                                  | 1                   | C0402C101K4RACAUTO   | KEMET                | CAP CER SMD 0402 100PF 10% X7R 1                                |
-| L2                                  | 0                   | --                   | --                   | Do Not Install                                                  |
-| C10, C11, C15                       | 3                   | CAA572X7R1V107M      | TDK                  | CAP CER 100uF, 35V, 2220, X7R                                   |
-| C12, C13, C14                       | 3                   | CGA3E3X7R1H474K080AE | TDK                  | CAP CER 0.47UF 50V X7R 0603                                     |
-| C16                                 | 1                   | CGA4J1X7R1V225M125AC | TDK                  | CAP CER 2.2UF 35V X7R 0805                                      |
-| C18, C19                            | 2                   | --                   | --                   | Do Not Install                                                  |
-| D1                                  | 1                   | BAT54AWFILMY         | ST Microelectronics  | DIODE ARRAY SCHOTTKY 40V SOT323                                 |
-| L1                                  | 1                   | XAL1060-222E         | Coilcraft            | Inductor, 2.2uH                                                 |
-| R1                                  | 1                   | PMR18EZPFV3L00       | ROHM                 | RES 0.003OHM1%1W1206                                            |
-| R2                                  | 1                   | PMR18EZPFV4L00       | ROHM                 | RES 0.004OHM1%1W1206                                            |
-| R3                                  | 1                   | ERJ-2GEJ473X         | Panasonic            | RES SMD 47K OHM5%1/10W 0402                                     |
-| R5                                  | 1                   | ERA-2AEB7322X        | Panasonic            | RES SMD 73.2K OHM5%1/10W 0402                                   |
-| R6, R10                             | 2                   | ERA-2AED103X         | Panasonic            | RES SMD 10K OHM0.5% 1/16W 0402                                  |
-| R11, R14, R15, R16                  | 4                   | ERJ-2GEJ2R0X         | Panasonic            | RES SMD 2 OHM5%1/10W 0402                                       |
-| R7, R12, R13                        | 3                   | RC0402JR-070RL       | Yageo                | RES SMD 0 OHMJUMPER 1/16W 0402                                  |
-| R8                                  | 1                   | ERJ-2GEJ200X         | Panasonic            | RES SMD 20 OHM5%1/10W 0402                                      |
-| R9                                  | 1                   | ERA-2AEB8662X        | Panasonic            | RES SMD 86.6KOHM 0.1% 1/16W 0402                                |
-| R17                                 | 1                   | RC0603JR-0710KL      | Yageo                | RES SMD 10K OHM5%1/10W 0603                                     |
-| R4                                  | 1                   | --                   | --                   | Do Not Install                                                  |
-| R18, R19, R20, R21                  | 4                   | --                   | --                   | Do Not Install                                                  |
-| U1                                  | 1                   | MAX20048ATGA/VY+     | Maxim Integrated     | Automotive 40V, 55uA Iq, 2.2MHz, H-Bridge Buck-Boost Controller |
-| Q1, Q2, Q3, Q4                      | 4                   | NVMFS5C460NL         | ON Semiconductor     | MOSFET N-CH 40V 21A 78A 5DFN                                    |
-| IN_FILTER, IN, OUT, GND, GND2, GND3 | 6                   | 5020                 | Keystone Electronics | TEST POINT PC LOW PRO W/OUT BASE                                |
-| FBR, PGOOD, VCC                     | 3                   | 5012                 | Keystone Electronics | TEST POINT PC MULTI PURPOSE WHT                                 |
-| ENABLE, SYNC                        | 2                   | PEC03SAAN            | Sullins              | CONN HEADER .100 SINGL STR 3POS                                 |
-| J4                                  | 1                   | PEC02SAAN            | Sullins              | CONN HEADER .100 SINGL STR 2POS                                 |
+| MAX20048 EVKITBOM | MAX20048 EVKITBOM | MAX20048 EVKITBOM | MAX20048 EVKITBOM | MAX20048 EVKITBOM |
+| - | - | - | - | - |
+| REF DES | QTY | MFG PART # | MANUFACTURER | DESCRIPTION |
+| C1, C2, C3 | 3 | CGA6P3X7S1H106M | TDK | CAP CER 10UF 50V X7S 1210 |
+| C4 | 1 | EEH-ZE1H680P | Panasonic | CAP ALUM POLY 68UF 20% 50V SMD |
+| C5, C6, C17 | 3 | CGA2B3X7R1H104M050BB | TDK | CAP CER 0.1UF 50V X7R 0402 |
+| C7 | 1 | CGA4J1X7R1V475K125AE | TDK | CAP CER 4.7UF 35V X7R 0805 |
+| C8 | 1 | CGA2B2X7R1E103K050BA | TDK | CAP CER 10000PF 25V X7R 0402 |
+| C9 | 1 | C0402C101K4RACAUTO | KEMET | CAP CER SMD 0402 100PF 10% X7R 1 |
+| L2 | 0 | -- | -- | Do Not Install |
+| C10, C11, C15 | 3 | CAA572X7R1V107M | TDK | CAP CER 100uF, 35V, 2220, X7R |
+| C12, C13, C14 | 3 | CGA3E3X7R1H474K080AE | TDK | CAP CER 0.47UF 50V X7R 0603 |
+| C16 | 1 | CGA4J1X7R1V225M125AC | TDK | CAP CER 2.2UF 35V X7R 0805 |
+| C18, C19 | 2 | -- | -- | Do Not Install |
+| D1 | 1 | BAT54AWFILMY | ST Microelectronics | DIODE ARRAY SCHOTTKY 40V SOT323 |
+| L1 | 1 | XAL1060-222E | Coilcraft | Inductor, 2.2uH |
+| R1 | 1 | PMR18EZPFV3L00 | ROHM | RES 0.003OHM1%1W1206 |
+| R2 | 1 | PMR18EZPFV4L00 | ROHM | RES 0.004OHM1%1W1206 |
+| R3 | 1 | ERJ-2GEJ473X | Panasonic | RES SMD 47K OHM5%1/10W 0402 |
+| R5 | 1 | ERA-2AEB7322X | Panasonic | RES SMD 73.2K OHM5%1/10W 0402 |
+| R6, R10 | 2 | ERA-2AED103X | Panasonic | RES SMD 10K OHM0.5% 1/16W 0402 |
+| R11, R14, R15, R16 | 4 | ERJ-2GEJ2R0X | Panasonic | RES SMD 2 OHM5%1/10W 0402 |
+| R7, R12, R13 | 3 | RC0402JR-070RL | Yageo | RES SMD 0 OHMJUMPER 1/16W 0402 |
+| R8 | 1 | ERJ-2GEJ200X | Panasonic | RES SMD 20 OHM5%1/10W 0402 |
+| R9 | 1 | ERA-2AEB8662X | Panasonic | RES SMD 86.6KOHM 0.1% 1/16W 0402 |
+| R17 | 1 | RC0603JR-0710KL | Yageo | RES SMD 10K OHM5%1/10W 0603 |
+| R4 | 1 | -- | -- | Do Not Install |
+| R18, R19, R20, R21 | 4 | -- | -- | Do Not Install |
+| U1 | 1 | MAX20048ATGA/VY+ | Maxim Integrated | Automotive 40V, 55uA Iq, 2.2MHz, H-Bridge Buck-Boost Controller |
+| Q1, Q2, Q3, Q4 | 4 | NVMFS5C460NL | ON Semiconductor | MOSFET N-CH 40V 21A 78A 5DFN |
+| IN_FILTER, IN, OUT, GND, GND2, GND3 | 6 | 5020 | Keystone Electronics | TEST POINT PC LOW PRO W/OUT BASE |
+| FBR, PGOOD, VCC | 3 | 5012 | Keystone Electronics | TEST POINT PC MULTI PURPOSE WHT |
+| ENABLE, SYNC | 2 | PEC03SAAN | Sullins | CONN HEADER .100 SINGL STR 3POS |
+| J4 | 1 | PEC02SAAN | Sullins | CONN HEADER .100 SINGL STR 2POS |
 
 Evaluates: MAX20048
 
@@ -174,9 +174,9 @@ MAX20048 EV Kit Component Placement Guide-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

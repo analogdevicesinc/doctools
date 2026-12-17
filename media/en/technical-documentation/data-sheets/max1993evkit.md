@@ -9,20 +9,20 @@ This EV kit is a fully assembled and tested circuit board. It also allows the ev
 
 This EV kit can also be used to evaluate the MAX1992, which has preset 1.8V/2.5V output voltages.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF, 25V ceramic capacitor (1812) Taiyo Yuden TMK432BJ106KM or TDK C4532X5R1E106M      |
-| C2            |     1 | 270µF, 2.5V, 9m Ω low-ESR capacitor Sanyo 2R5TPE220M9                                   |
-| C3, C7        |     2 | 1µF, 10V X5R ceramic capacitors (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X5R105M    |
-| C4            |     1 | 0.1µF ceramic capacitor (0603)                                                          |
-| C5            |     1 | 470pF ceramic capacitor (0603)                                                          |
-| C6            |     1 | 0.22µF, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ224KG                      |
-| C8            |     1 | 1000pF ceramic capacitor (0603)                                                         |
-| C9            |     1 | 10µF, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M or Taiyo Yuden AMK212BJ106MG |
-| C10, C11, C12 |     0 | Not installed (0603)                                                                    |
-| D1            |     1 | 1A, 30V Schottky diode Nihon EP10QY03 or Nihon EC10QS03                                 |
-| D2            |     1 | 100mA, 30V Schottky diode Central Semiconductor CMPSH-3                                 |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF, 25V ceramic capacitor (1812) Taiyo Yuden TMK432BJ106KM or TDK C4532X5R1E106M |
+| C2 | 1 | 270µF, 2.5V, 9m Ω low-ESR capacitor Sanyo 2R5TPE220M9 |
+| C3, C7 | 2 | 1µF, 10V X5R ceramic capacitors (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X5R105M |
+| C4 | 1 | 0.1µF ceramic capacitor (0603) |
+| C5 | 1 | 470pF ceramic capacitor (0603) |
+| C6 | 1 | 0.22µF, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ224KG |
+| C8 | 1 | 1000pF ceramic capacitor (0603) |
+| C9 | 1 | 10µF, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M or Taiyo Yuden AMK212BJ106MG |
+| C10, C11, C12 | 0 | Not installed (0603) |
+| D1 | 1 | 1A, 30V Schottky diode Nihon EP10QY03 or Nihon EC10QS03 |
+| D2 | 1 | 100mA, 30V Schottky diode Central Semiconductor CMPSH-3 |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
 
 <!-- image -->
 
@@ -41,31 +41,31 @@ This EV kit can also be used to evaluate the MAX1992, which has preset 1.8V/2.5V
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE            |
-|--------------|--------------|-----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1993EVKIT | 0°C to +70°C | 24 Thin QFN 4mm × 4mm |
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                   |
-|---------------------------|-------|-------------------------------------------------------------------------------|
-| JU4                       |     1 | 4-pin header                                                                  |
-| L1                        |     1 | 2.5µH, 7.5A power inductor Sumida CDRH104R-2R5                                |
-| N1A, N1B                  |     2 | Dual N-channel MOSFETs Fairchild FDS6982A                                     |
-| R1, R11, R12, R22         |     4 | 0 Ω resistors (0603)                                                          |
-| R2, R3, R13-R17, R20, R21 |     0 | Not installed (0603)                                                          |
-| R4                        |     1 | 100k Ω ±1% resistor (0603                                                     |
-| R5                        |     1 | 49.9k Ω ±1% resistor (0603)                                                   |
-| R6, R7                    |     2 | 75k Ω ±1% resistors (0603)                                                    |
-| R8                        |     1 | 150k Ω ±1% resistor (0603)                                                    |
-| R9                        |     1 | 100k Ω ±5% resistor (0603)                                                    |
-| R10                       |     1 | 20 Ω ±5% resistor (0805)                                                      |
-| R18                       |     1 | 0.015 Ω ±1%, 1/2W resistor (2010) IRC LR2010-01-R015-F or Dale WSL-2010-R015F |
-| R19                       |     0 | Not installed (short PC trace) (0805)                                         |
-| U1                        |     1 | MAX1993ETG (24-pin thin QFN)                                                  |
-| None                      |     4 | Shunts                                                                        |
-| None                      |     4 | Rubber feet                                                                   |
-| None                      |     1 | MAX1993 PC board                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU4 | 1 | 4-pin header |
+| L1 | 1 | 2.5µH, 7.5A power inductor Sumida CDRH104R-2R5 |
+| N1A, N1B | 2 | Dual N-channel MOSFETs Fairchild FDS6982A |
+| R1, R11, R12, R22 | 4 | 0 Ω resistors (0603) |
+| R2, R3, R13-R17, R20, R21 | 0 | Not installed (0603) |
+| R4 | 1 | 100k Ω ±1% resistor (0603 |
+| R5 | 1 | 49.9k Ω ±1% resistor (0603) |
+| R6, R7 | 2 | 75k Ω ±1% resistors (0603) |
+| R8 | 1 | 150k Ω ±1% resistor (0603) |
+| R9 | 1 | 100k Ω ±5% resistor (0603) |
+| R10 | 1 | 20 Ω ±5% resistor (0805) |
+| R18 | 1 | 0.015 Ω ±1%, 1/2W resistor (2010) IRC LR2010-01-R015-F or Dale WSL-2010-R015F |
+| R19 | 0 | Not installed (short PC trace) (0805) |
+| U1 | 1 | MAX1993ETG (24-pin thin QFN) |
+| None | 4 | Shunts |
+| None | 4 | Rubber feet |
+| None | 1 | MAX1993 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -92,17 +92,17 @@ The EV kit output is preset to 1.0V/1.5V. However, the output voltage can also b
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 516-435-1110 | 516-435-1824 | www.centralsemi.com   |
-| Dale-Vishay           | 402-564-3131 | 402-563-6296 | www.vishay.com        |
-| IRC                   | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Fairchild             | 408-721-2181 | 408-721-1635 | www.fairchildsemi.com |
-| Nihon                 | 847-843-7500 | 847-843-2798 | www.niec.co.jp        |
-| Taiyo Yuden           | 408-573-4150 | 408-573-4159 | www.t-yuden.com       |
-| TDK                   | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
-| Sanyo                 | 619-661-6835 | 619-661-1055 | www.sanyovideo.com    |
-| Sumida                | 708-956-0666 | 708-956-0702 | www.sumida.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 516-435-1110 | 516-435-1824 | www.centralsemi.com |
+| Dale-Vishay | 402-564-3131 | 402-563-6296 | www.vishay.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Fairchild | 408-721-2181 | 408-721-1635 | www.fairchildsemi.com |
+| Nihon | 847-843-7500 | 847-843-2798 | www.niec.co.jp |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 | www.t-yuden.com |
+| TDK | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| Sanyo | 619-661-6835 | 619-661-1055 | www.sanyovideo.com |
+| Sumida | 708-956-0666 | 708-956-0702 | www.sumida.com |
 
 Note: Please indicate that you are using the MAX1993 when contacting these component suppliers.
 
@@ -116,18 +116,18 @@ Note: Please indicate that you are using the MAX1993 when contacting these compo
 
 ## Table 1. Jumper JU1 Functions (Shutdown Mode)
 
-| JU1               | SHDN PIN                                                         | MAX1993 OUTPUT                                               |
-|-------------------|------------------------------------------------------------------|--------------------------------------------------------------|
-| 1 and 2 (default) | Connected to V CC                                                | MAX1993 enabled                                              |
-| 2 and 3           | Connected to GND                                                 | Shutdown mode                                                |
-| Not installed     | SHDN must be driven by an external signal; connected to SHDN pad | MAX1993 operation depends on the external SHDN signal levels |
+| JU1 | SHDN PIN | MAX1993 OUTPUT |
+| - | - | - |
+| 1 and 2 (default) | Connected to V CC | MAX1993 enabled |
+| 2 and 3 | Connected to GND | Shutdown mode |
+| Not installed | SHDN must be driven by an external signal; connected to SHDN pad | MAX1993 operation depends on the external SHDN signal levels |
 
 ## Table 2. Jumper JU2 Functions (Low-Noise Mode)
 
-| JU2               | SKIP PIN          | OPERATIONAL MODE                                                                                                        |
-|-------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------|
-| 1 and 2 (default) | Connected to V CC | Low-noise mode, forced- PWM operation                                                                                   |
-| 2 and 3           | Connected to GND  | Normal operation; allows automatic PWM/PFM switchover for pulse skipping at light load, resulting in highest efficiency |
+| JU2 | SKIP PIN | OPERATIONAL MODE |
+| - | - | - |
+| 1 and 2 (default) | Connected to V CC | Low-noise mode, forced- PWM operation |
+| 2 and 3 | Connected to GND | Normal operation; allows automatic PWM/PFM switchover for pulse skipping at light load, resulting in highest efficiency |
 
 MAX1993 regulates FB to the voltage set at REFIN. By changing the voltage at REFIN, the MAX1993 can be used in applications that require dynamic output-voltage changes between two set points. Using the GATE signal and open-drain output (OD), a resistor can be switched in and out of the REFIN resistor-divider, changing the voltage at REFIN. A logic high on GATE turns on the internal N-channel MOSFET, forcing OD to a low-impedance state. A low logic on GATE disables the N-channel MOSFET, so OD is high impedance. The
 
@@ -137,20 +137,20 @@ MAX1993 regulates FB to the voltage set at REFIN. By changing the voltage at REF
 
 Table 3. Jumper JU3 Functions (GATEMAX1993 Only)
 
-| JU3               | GATE PIN                                                         | MAX1993 OUTPUT                                                                                          |
-|-------------------|------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
-| 1 and 2           | Connected to V CC                                                | A logic high on GATE turns on the internal MOSFET, pulling OD to ground, V OUT = 1.0V.                  |
-| 2 and 3 (default) | Connected to GND                                                 | A logic low on GATE turns off the internal MOSFET so that OD appears as a high impedance, V OUT = 1.5V. |
-| Not installed     | GATE must be driven by an external signal; connected to GATE pad | V OUT depends on the external GATE signal levels.                                                       |
+| JU3 | GATE PIN | MAX1993 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to V CC | A logic high on GATE turns on the internal MOSFET, pulling OD to ground, V OUT = 1.0V. |
+| 2 and 3 (default) | Connected to GND | A logic low on GATE turns off the internal MOSFET so that OD appears as a high impedance, V OUT = 1.5V. |
+| Not installed | GATE must be driven by an external signal; connected to GATE pad | V OUT depends on the external GATE signal levels. |
 
 Table 4. Jumper JU4 Functions (Overvoltage/Undervoltage Protection Selection)
 
-| JU4               | OVP/UVP PIN       | UVP                                              | OVP/DISCHARGE MODE                                |
-|-------------------|-------------------|--------------------------------------------------|---------------------------------------------------|
+| JU4 | OVP/UVP PIN | UVP | OVP/DISCHARGE MODE |
+| - | - | - | - |
 | 1 and 2 (default) | Connected to V CC | UVP is enabled; UVP threshold is 70% of nominal. | OVP is enabled; OVP threshold is 116% of nominal. |
-| 1 and 3           | Connected to REF  | UVP is enabled.                                  | OVP and discharge mode are disabled.              |
-| 1 and 4           | Connected to GND  | UVP is disabled.                                 | OVP and discharge mode are disabled.              |
-| Not installed     | Floating          | UVP is disabled.                                 | OVP and discharge mode are enabled.               |
+| 1 and 3 | Connected to REF | UVP is enabled. | OVP and discharge mode are disabled. |
+| 1 and 4 | Connected to GND | UVP is disabled. | OVP and discharge mode are disabled. |
+| Not installed | Floating | UVP is disabled. | OVP and discharge mode are enabled. |
 
 Note: The MAX1993 detects and latches the discharge mode state set by OVP/UVP on startup.
 
@@ -168,12 +168,12 @@ VOUT(HIGH) = VREF (R7 + R8)/(R6 + R7 + R8) where VREF = 2.0V.
 
 Table 5. Jumper JU5 Functions (Switching-Frequency Selection)
 
-| JU5                     | TON PIN           | FREQUENCY (kHz)   |
-|-------------------------|-------------------|-------------------|
-| 1 and 2                 | Connected to V CC | 200               |
-| 1 and 3                 | Connected to REF  | 450               |
-| 1 and 4                 | Connected to GND  | 600               |
-| Not installed (default) | Floating          | 300 (as shipped)  |
+| JU5 | TON PIN | FREQUENCY (kHz) |
+| - | - | - |
+| 1 and 2 | Connected to V CC | 200 |
+| 1 and 3 | Connected to REF | 450 |
+| 1 and 4 | Connected to GND | 600 |
+| Not installed (default) | Floating | 300 (as shipped) |
 
 Note: Do not change the operating frequency without first recalculating component values, because the frequency has a significant effect on preferred inductor value, peak current-limit level, MOSFET heating, PFM/PWM switchover point, output noise, efficiency, and other critical parameters.
 

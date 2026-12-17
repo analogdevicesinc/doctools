@@ -49,11 +49,11 @@ Caution:  Do  not  turn  on  power  supply  until  all connections are completed
 
 ## MAX16136 EV Kit Files
 
-| FILE                   | DECRIPTION              |
-|------------------------|-------------------------|
-| MAX16136 EV BOM        | EV Kit Bill of Material |
-| MAX16136 EV PCB Layout | EV Kit Layout           |
-| MAX16136 EV Schematic  | EV Kit Schematic        |
+| FILE | DECRIPTION |
+| - | - |
+| MAX16136 EV BOM | EV Kit Bill of Material |
+| MAX16136 EV PCB Layout | EV Kit Layout |
+| MAX16136 EV Schematic | EV Kit Schematic |
 
 <!-- image -->
 
@@ -133,39 +133,39 @@ Figure 1: Graphical Description of Overvoltage Threshold
 
 ## Component Suppliers
 
-| SUPPLIER          | WEBSITE                         |
-|-------------------|---------------------------------|
-| Lite ON           | www.liteon.com                  |
-| WURTH ELECTRONICS | www.we-online.com               |
-| Panasonic         | www.na.industrial.panasonic.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Lite ON | www.liteon.com |
+| WURTH ELECTRONICS | www.we-online.com |
+| Panasonic | www.na.industrial.panasonic.com |
 
 Note: Indicate that you are using the MAX16136 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16136EVKIT# | EV Kit |
 
 #Denotes RoHS
 
 ## MAX16136 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                                                  |     |   QTY | MFG PART #                                                                                                                                                      | MANUFACTURER                                         | VALUE          | DESCRIPTION                                                                                                                                                                                            |
-|--------|----------------------------------------------------------|-----|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------|----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1, C2                                                   |     |     2 | 885012206071;CGJ3E2X7R1E104K080AA; C1608X7R1E104K080AA;C0603C104K3RAC; GRM188R71E104KA01;C1608X7R1E104K; 06033C104KAT2A;CGA3E2X7R1E104K080AA; GCJ188R71E104KA12 | WURTH ELECTRONICS INC; TDK;TDK;KEMET;AVX;TDK; MURATA | 0.1UF          | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V;10%; X7R; -55degC to + 125degC; +/-15% from -55degC to +125degC                                                                                              |
-| 2      | CLR, GND, GND1-GND3, IN, OV, RST, VDD, V_PULLUP, WDI,WDO |     |    12 | 9020 BUSS                                                                                                                                                       | WEICO WIRE                                           | MAXIMPAD       | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                                                                               |
-| 3      | CLR_SW                                                   |     |     1 | EVQ-Q2K03W                                                                                                                                                      | PANASONIC                                            | EVQ-Q2K03W     | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC                                                                                                             |
-| 4      | MH1-MH4                                                  |     |     4 | 9032 KEYSTONE                                                                                                                                                   | 9032 KEYSTONE                                        | 9032           | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                                                              |
-| 5      | OV_STATUS                                                |     |     1 | LTST-C190CKT                                                                                                                                                    | LITE-ON ELECTRONICS INC.                             | LTST-C190CKT   | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC JUMPER;                                                                                                                |
-| 6      | R1                                                       |     |     1 | CRCW06030000Z0                                                                                                                                                  | VISHAY DALE                                          |                | 0 RESISTOR; 0603; 0 OHM; 0%; 0.1W; THICK FILM                                                                                                                                                          |
-| 7      | R2, R3                                                   |     |     2 | CRCW06031K00FK;ERJ-3EKF1001                                                                                                                                     | VISHAY DALE;PANASONIC                                | 1K             | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                                      |
-| 8      | R4, R6, R7                                               |     |     3 | CRCW060310K0FK;ERJ-3EKF1002                                                                                                                                     | VISHAY DALE;PANASONIC                                | 10K            | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                                     |
-| 9      | RST_STATUS                                               |     |     1 | LTST-C191TBKT                                                                                                                                                   | LITE-ON ELECTRONICS INC                              | LTST-C191TBKT  | DIODE; LED; ; SMT (0603); PIV=5V; IF=0.02A; BLUE                                                                                                                                                       |
-| 10     | U1                                                       |     |     1 | MAX1613600/VY+                                                                                                                                                  | MAXIM                                                | MAX1613600/VY+ | EVKIT PART - IC; MAX1613600/VY+T; CS04; HIGH-PRECISION SUPERVISORY WITH WINDOW WATCHDOG AND OVERVOLTAGE INDICATOR; PACKAGE OUTLINE: 21-100185; PACKAGE LAND PATTERN: 90-100070; PACKAGE CODE: T822Y+3C |
-| 11     | PCB                                                      |     |     1 | MAX16136                                                                                                                                                        | MAXIM                                                | PCB            | PCB:MAX16136                                                                                                                                                                                           |
-| 12     | R5                                                       | DNP |     0 | N/A                                                                                                                                                             | N/A                                                  | OPEN           | PACKAGE OUTLINE 0603 RESISTOR                                                                                                                                                                          |
-| TOTAL  |                                                          |     |    29 |                                                                                                                                                                 |                                                      |                |                                                                                                                                                                                                        |
+| ITEM | REF_DES |  | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C2 |  | 2 | 885012206071;CGJ3E2X7R1E104K080AA; C1608X7R1E104K080AA;C0603C104K3RAC; GRM188R71E104KA01;C1608X7R1E104K; 06033C104KAT2A;CGA3E2X7R1E104K080AA; GCJ188R71E104KA12 | WURTH ELECTRONICS INC; TDK;TDK;KEMET;AVX;TDK; MURATA | 0.1UF | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V;10%; X7R; -55degC to + 125degC; +/-15% from -55degC to +125degC |
+| 2 | CLR, GND, GND1-GND3, IN, OV, RST, VDD, V_PULLUP, WDI,WDO |  | 12 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 3 | CLR_SW |  | 1 | EVQ-Q2K03W | PANASONIC | EVQ-Q2K03W | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC |
+| 4 | MH1-MH4 |  | 4 | 9032 KEYSTONE | 9032 KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 5 | OV_STATUS |  | 1 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | LTST-C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC JUMPER; |
+| 6 | R1 |  | 1 | CRCW06030000Z0 | VISHAY DALE |  | 0 RESISTOR; 0603; 0 OHM; 0%; 0.1W; THICK FILM |
+| 7 | R2, R3 |  | 2 | CRCW06031K00FK;ERJ-3EKF1001 | VISHAY DALE;PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |
+| 8 | R4, R6, R7 |  | 3 | CRCW060310K0FK;ERJ-3EKF1002 | VISHAY DALE;PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
+| 9 | RST_STATUS |  | 1 | LTST-C191TBKT | LITE-ON ELECTRONICS INC | LTST-C191TBKT | DIODE; LED; ; SMT (0603); PIV=5V; IF=0.02A; BLUE |
+| 10 | U1 |  | 1 | MAX1613600/VY+ | MAXIM | MAX1613600/VY+ | EVKIT PART - IC; MAX1613600/VY+T; CS04; HIGH-PRECISION SUPERVISORY WITH WINDOW WATCHDOG AND OVERVOLTAGE INDICATOR; PACKAGE OUTLINE: 21-100185; PACKAGE LAND PATTERN: 90-100070; PACKAGE CODE: T822Y+3C |
+| 11 | PCB |  | 1 | MAX16136 | MAXIM | PCB | PCB:MAX16136 |
+| 12 | R5 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
+| TOTAL |  |  | 29 |  |  |  |  |
 
 Evaluates: MAX16136
 
@@ -199,9 +199,9 @@ MAX16136 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/19           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

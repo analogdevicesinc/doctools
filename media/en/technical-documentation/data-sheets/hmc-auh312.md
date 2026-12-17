@@ -35,30 +35,30 @@ The amplifier die occupies 1.2 mm × 1.0 mm, facilitating easy integration into 
 
 ## TABLE OF CONTENTS
 
-| Features ..............................................................................................                                                                                                            | 1                                             |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|
-| Applications.......................................................................................                                                                                                                | 1                                             |
-| Functional Block Diagram ..............................................................                                                                                                                            | 1                                             |
-| General Description.........................................................................                                                                                                                       | 1                                             |
-| Revision History ...............................................................................                                                                                                                   | 2                                             |
-| Specifications.....................................................................................                                                                                                                | 3                                             |
-| 0.5 GHz to 60 GHz Frequency Range........................................                                                                                                                                          | 3                                             |
-| 60 GHz to 80 GHz Frequency Range.........................................                                                                                                                                          | 3                                             |
-| Recommended Operating Conditions                                                                                                                                                                                   | ...................................... 3      |
-| Absolute Maximum Ratings............................................................                                                                                                                               | 5                                             |
-| ESD Caution..................................................................................                                                                                                                      | 5                                             |
-| Pin Configuration and Function Descriptions.............................                                                                                                                                           | 6                                             |
-| Interface Schematics.....................................................................                                                                                                                          | 7                                             |
-| Typical Performance Characteristics .............................................                                                                                                                                  | 8                                             |
-| REVISION HISTORY 11/2019-Rev. E to Rev. F Change to Voltage Parameter, Table 4                                                                                                                                     | ........................................... 4 |
-| 11/2015-v04.0615 to Rev. E                                                                                                                                                                                         |                                               |
-| This Hittite Microwave Products data sheet has been reformatted to meet the styles and standards of Analog Devices, Inc. Updated Format..................................................................Universal | 1                                             |
-| Changes to Title of Data Sheet............................................... Page Change Vg1 to V GG 1, Vg2 toV GG 2, Vd toV DD , RFIN to RFIN/V GG 1, and RFOUT to RFOUT/V DD ..................Throughout       |                                               |
-| Changes to General Description Section ......................................                                                                                                                                      | 1                                             |
-| Changes to Gain Parameter, Table 2 .............................................. Changes to Power Dissipation Parameter and Operating                                                                             | 3                                             |
-| Temperature Parameter, Table 3.....................................................                                                                                                                                | 3                                             |
-| Changes to Power Dissipation Parameter and Operating Temperature Parameter, Table 4..................................................... Changes to Table                                                          | 4                                             |
-| 5............................................................................ Added Figure 2, Renumbered Sequentially ..................................                                                           | 5 6                                           |
+| Features .............................................................................................. | 1 |
+| - | - |
+| Applications....................................................................................... | 1 |
+| Functional Block Diagram .............................................................. | 1 |
+| General Description......................................................................... | 1 |
+| Revision History ............................................................................... | 2 |
+| Specifications..................................................................................... | 3 |
+| 0.5 GHz to 60 GHz Frequency Range........................................ | 3 |
+| 60 GHz to 80 GHz Frequency Range......................................... | 3 |
+| Recommended Operating Conditions | ...................................... 3 |
+| Absolute Maximum Ratings............................................................ | 5 |
+| ESD Caution.................................................................................. | 5 |
+| Pin Configuration and Function Descriptions............................. | 6 |
+| Interface Schematics..................................................................... | 7 |
+| Typical Performance Characteristics ............................................. | 8 |
+| REVISION HISTORY 11/2019-Rev. E to Rev. F Change to Voltage Parameter, Table 4 | ........................................... 4 |
+| 11/2015-v04.0615 to Rev. E |  |
+| This Hittite Microwave Products data sheet has been reformatted to meet the styles and standards of Analog Devices, Inc. Updated Format..................................................................Universal | 1 |
+| Changes to Title of Data Sheet............................................... Page Change Vg1 to V GG 1, Vg2 toV GG 2, Vd toV DD , RFIN to RFIN/V GG 1, and RFOUT to RFOUT/V DD ..................Throughout |  |
+| Changes to General Description Section ...................................... | 1 |
+| Changes to Gain Parameter, Table 2 .............................................. Changes to Power Dissipation Parameter and Operating | 3 |
+| Temperature Parameter, Table 3..................................................... | 3 |
+| Changes to Power Dissipation Parameter and Operating Temperature Parameter, Table 4..................................................... Changes to Table | 4 |
+| 5............................................................................ Added Figure 2, Renumbered Sequentially .................................. | 5 6 |
 
 Theory of Operation ...................................................................... 11
 
@@ -128,86 +128,86 @@ TA = 25°C, VDD = 8 V, VGG2 = 1.8 V, IDD = 60 mA, unless otherwise noted.
 
 Table 1.
 
-| Parameter                         | Symbol   |   Typ |   Max | Unit   | Test Conditions/Comments                                                   |
-|-----------------------------------|----------|-------|-------|--------|----------------------------------------------------------------------------|
-| FREQUENCY RANGE                   |          |       |    60 | GHz    |                                                                            |
-| GAIN                              |          |    10 |       | dB     |                                                                            |
-| RETURN LOSS                       |          |       |       |        |                                                                            |
-| Input                             |          |       |    15 | dB     |                                                                            |
-| Output                            |          |    17 |       | dB     |                                                                            |
-| OUTPUT                            |          |       |       |        |                                                                            |
-| Output Power for 1 dB Compression | P1dB     |  13.5 |       | dBm    |                                                                            |
-| Saturated Output Power            | P SAT    |    16 |       | dBm    |                                                                            |
-| Output Third-Order Intercept      | IP3      |    23 |       | dBm    |                                                                            |
-| NOISE FIGURE                      |          |     5 |       | dB     |                                                                            |
-| SUPPLY CURRENT                    | I DD     |    60 |       | mA     | V DD = 8V, adjustV GG 1 between -2 V and 0V to achieve I DD = 60 mAtypical |
+| Parameter | Symbol | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE |  |  | 60 | GHz |  |
+| GAIN |  | 10 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  |  | 15 | dB |  |
+| Output |  | 17 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 13.5 |  | dBm |  |
+| Saturated Output Power | P SAT | 16 |  | dBm |  |
+| Output Third-Order Intercept | IP3 | 23 |  | dBm |  |
+| NOISE FIGURE |  | 5 |  | dB |  |
+| SUPPLY CURRENT | I DD | 60 |  | mA | V DD = 8V, adjustV GG 1 between -2 V and 0V to achieve I DD = 60 mAtypical |
 
 ## 60 GHz TO 80 GHz FREQUENCY RANGE
 
 Table 2.
 
-| Parameter                         | Symbol   |   Typ |   Max | Unit   | Test Conditions/Comments                                                   |
-|-----------------------------------|----------|-------|-------|--------|----------------------------------------------------------------------------|
-| FREQUENCY RANGE                   |          |       |    80 | GHz    |                                                                            |
-| GAIN                              |          |     9 |       | dB     |                                                                            |
-| RETURN LOSS                       |          |       |       |        |                                                                            |
-| Input                             |          |    10 |       | dB     |                                                                            |
-| Output                            |          |    15 |       | dB     |                                                                            |
-| OUTPUT                            |          |       |       |        |                                                                            |
-| Output Power for 1 dB Compression | P1dB     |    13 |       | dBm    |                                                                            |
-| Saturated Output Power            | P SAT    |    15 |       | dBm    |                                                                            |
-| Output Third-Order Intercept      | IP3      |    22 |       | dBm    |                                                                            |
-| NOISE FIGURE                      |          |       |       | dB     |                                                                            |
-| SUPPLY CURRENT                    | I DD     |    60 |       | mA     | V DD = 8V, adjustV GG 1 between -2 V and 0V to achieve I DD = 60 mAtypical |
+| Parameter | Symbol | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE |  |  | 80 | GHz |  |
+| GAIN |  | 9 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 10 |  | dB |  |
+| Output |  | 15 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 13 |  | dBm |  |
+| Saturated Output Power | P SAT | 15 |  | dBm |  |
+| Output Third-Order Intercept | IP3 | 22 |  | dBm |  |
+| NOISE FIGURE |  |  |  | dB |  |
+| SUPPLY CURRENT | I DD | 60 |  | mA | V DD = 8V, adjustV GG 1 between -2 V and 0V to achieve I DD = 60 mAtypical |
 
 ## RECOMMENDED OPERATING CONDITIONS
 
 ## Table 3. Recommended Operating Conditions with Bias Tee
 
-| Parameter            | Symbol   |   Min |   Typ |   Max | Unit   |
-|----------------------|----------|-------|-------|-------|--------|
-| POSITIVE SUPPLY      |          |       |       |       |        |
-| Voltage              |          |     3 |     5 |     6 | V      |
-| Current              |          |       |    60 |    80 | mA     |
-| GATEVOLTAGE          |          |       |       |       |        |
-| Gate Voltage 1       | V GG 1   |    -1 |       |  +0.3 | V      |
-| Gate Voltage 2       | V GG 2   |       |   1.8 |       | V      |
-| POWER DISSIPATION    |          |       |   300 |       | mW     |
-| RF INPUT POWER       |          |       |       |     4 | dBm    |
-| OPERATINGTEMPERATURE |          |   -55 |   +25 |   +85 | °C     |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| POSITIVE SUPPLY |  |  |  |  |  |
+| Voltage |  | 3 | 5 | 6 | V |
+| Current |  |  | 60 | 80 | mA |
+| GATEVOLTAGE |  |  |  |  |  |
+| Gate Voltage 1 | V GG 1 | -1 |  | +0.3 | V |
+| Gate Voltage 2 | V GG 2 |  | 1.8 |  | V |
+| POWER DISSIPATION |  |  | 300 |  | mW |
+| RF INPUT POWER |  |  |  | 4 | dBm |
+| OPERATINGTEMPERATURE |  | -55 | +25 | +85 | °C |
 
 ## HMC-AUH312
 
 ## Table 4. Recommended Operating Conditions Without Bias Tee
 
-| Parameter            | Symbol            | Min               | Typ               | Max               | Unit              |
-|----------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
-| POSITIVE SUPPLY      | POSITIVE SUPPLY   | POSITIVE SUPPLY   | POSITIVE SUPPLY   | POSITIVE SUPPLY   | POSITIVE SUPPLY   |
-| Voltage              |                   | 6                 | 8                 | 8.25              | V                 |
-| Current              |                   |                   | 60                | 65                | mA                |
-| GATEVOLTAGE          | GATEVOLTAGE       | GATEVOLTAGE       | GATEVOLTAGE       | GATEVOLTAGE       | GATEVOLTAGE       |
-| Gate Voltage 1       | V GG 1            | -1                |                   | +0.5              | V                 |
-| Gate Voltage 2       | V GG 2            | 1                 | 1.8               |                   | V                 |
-| POWER DISSIPATION    | POWER DISSIPATION | POWER DISSIPATION | POWER DISSIPATION | POWER DISSIPATION | POWER DISSIPATION |
-| V DD = 6V            |                   |                   | 360               |                   | mW                |
-| V DD = 8V            |                   |                   | 480               |                   | mW                |
-| RF INPUT POWER       |                   |                   |                   | 4                 | dBm               |
-| OPERATINGTEMPERATURE |                   | -55               | +25               | +85               | °C                |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| POSITIVE SUPPLY | POSITIVE SUPPLY | POSITIVE SUPPLY | POSITIVE SUPPLY | POSITIVE SUPPLY | POSITIVE SUPPLY |
+| Voltage |  | 6 | 8 | 8.25 | V |
+| Current |  |  | 60 | 65 | mA |
+| GATEVOLTAGE | GATEVOLTAGE | GATEVOLTAGE | GATEVOLTAGE | GATEVOLTAGE | GATEVOLTAGE |
+| Gate Voltage 1 | V GG 1 | -1 |  | +0.5 | V |
+| Gate Voltage 2 | V GG 2 | 1 | 1.8 |  | V |
+| POWER DISSIPATION | POWER DISSIPATION | POWER DISSIPATION | POWER DISSIPATION | POWER DISSIPATION | POWER DISSIPATION |
+| V DD = 6V |  |  | 360 |  | mW |
+| V DD = 8V |  |  | 480 |  | mW |
+| RF INPUT POWER |  |  |  | 4 | dBm |
+| OPERATINGTEMPERATURE |  | -55 | +25 | +85 | °C |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 ## Table 5.
 
-| Parameter                                   | Rating         |
-|---------------------------------------------|----------------|
-| Drain Bias Voltage with Bias Tee (V DD )    | 7V dc          |
-| Drain Bias Voltage Without Bias Tee (V DD ) | 8.25V dc       |
-| Gain Bias Voltage (V GG 1)                  | 0.5V           |
-| Gain Bias Voltage (V GG 2)                  | 2V             |
-| RF Input Power                              | 10dBm          |
-| Channel Temperature                         | 180°C          |
-| Storage Temperature Range                   | -40°C to +85°C |
-| Operating Temperature Range                 | -55°C to +85°C |
+| Parameter | Rating |
+| - | - |
+| Drain Bias Voltage with Bias Tee (V DD ) | 7V dc |
+| Drain Bias Voltage Without Bias Tee (V DD ) | 8.25V dc |
+| Gain Bias Voltage (V GG 1) | 0.5V |
+| Gain Bias Voltage (V GG 2) | 2V |
+| RF Input Power | 10dBm |
+| Channel Temperature | 180°C |
+| Storage Temperature Range | -40°C to +85°C |
+| Operating Temperature Range | -55°C to +85°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -249,13 +249,13 @@ Figure 2. Pin Configuration
 
 ## Table 6. Pin Function Descriptions
 
-| Pin No.   | Mnemonic      | Description                                                                                                                                                                                                                                                                                                                                                                                              |
-|-----------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1         | RFIN/V GG 1   | RF Input/Gate Bias for Alternate Circuit for the Input Stage. This is a multifunction pin where theV GG 1 function is used in the alternate circuit only for biasing (see Figure 23 and Figure 25 for the alternate applications circuit and alternate assembly drawings, respectively). This pin is dc-coupled and requires a dc block. See Figure 3 for the interface schematic.                       |
-| 2, 4      | V GG 1,V GG 2 | Gate Control for Amplifier. For more information about assembly and required assembly components, see Figure 24. See Figure 4 for the interface schematic.                                                                                                                                                                                                                                               |
-| 3         | RFOUT/V DD    | RF Output/DC Bias for Alternate Application Circuit for the Output Stage. This is a multifunction pin where the V DD function is used in the alternate application circuit only for biasing (see Figure 23 and Figure 25 for the alternate applications circuit and alternate assembly diagram, respectively). This pin is dc-coupled and requires a dc block. See Figure 5 for the interface schematic. |
-| 5         | V DD          | Supply Voltage for Application Circuit. See Figure 22 and Figure 24 for the external components. See Figure 6 for the interface schematic.                                                                                                                                                                                                                                                               |
-|           | GND           | Die Bottom (Ground).The die bottom must be connected to RF/dc ground. See Figure 7 for the interface schematic.                                                                                                                                                                                                                                                                                          |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RFIN/V GG 1 | RF Input/Gate Bias for Alternate Circuit for the Input Stage. This is a multifunction pin where theV GG 1 function is used in the alternate circuit only for biasing (see Figure 23 and Figure 25 for the alternate applications circuit and alternate assembly drawings, respectively). This pin is dc-coupled and requires a dc block. See Figure 3 for the interface schematic. |
+| 2, 4 | V GG 1,V GG 2 | Gate Control for Amplifier. For more information about assembly and required assembly components, see Figure 24. See Figure 4 for the interface schematic. |
+| 3 | RFOUT/V DD | RF Output/DC Bias for Alternate Application Circuit for the Output Stage. This is a multifunction pin where the V DD function is used in the alternate application circuit only for biasing (see Figure 23 and Figure 25 for the alternate applications circuit and alternate assembly diagram, respectively). This pin is dc-coupled and requires a dc block. See Figure 5 for the interface schematic. |
+| 5 | V DD | Supply Voltage for Application Circuit. See Figure 22 and Figure 24 for the external components. See Figure 6 for the interface schematic. |
+|  | GND | Die Bottom (Ground).The die bottom must be connected to RF/dc ground. See Figure 7 for the interface schematic. |
 
 13476-002
 
@@ -502,10 +502,10 @@ Figure 28. 5-Pad Bare Die [CHIP] (C-5-5)
 
 Dimensions shown in millimeters
 
-| Model         | Temperature Range   | Package Description   | Package Option   |
-|---------------|---------------------|-----------------------|------------------|
-| HMC-AUH312    | -55°C to +85°C      | 5-Pad Bare Die [CHIP] | C-5-5            |
-| HMC-AUH312-SX | -55°C to +85°C      | 5-Pad Bare Die [CHIP] | C-5-5            |
+| Model | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC-AUH312 | -55°C to +85°C | 5-Pad Bare Die [CHIP] | C-5-5 |
+| HMC-AUH312-SX | -55°C to +85°C | 5-Pad Bare Die [CHIP] | C-5-5 |
 
 <!-- image -->
 

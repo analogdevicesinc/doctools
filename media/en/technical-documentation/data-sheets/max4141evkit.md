@@ -5,29 +5,29 @@ The MAX4141 evaluation kit (EV kit) simplifies the evaluationof theMAX4141wideba
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| U1            |     1 | MAX4141CSD                                                                        |
-| C1, C4        |     2 | 10uF,10Vtantalumcapacitors Sprague293D106X0010B2 AVXTAJB106M010                   |
-| C3, C5        |     2 | 1000pFceramiccapacitors Vishay/VitramonVJ1206Y102KXX Murata-ErieGRM42-6X7R102K025 |
-| C2, C6        |     2 | 0.1μFceramic capacitors Vishay/VitramonVJ1206Y104KXX Murata-ErieGRM42-6X7R104K025 |
-| R1-R4         |     4 | 51Ω,5%resistors                                                                   |
-| R5,R6,R7      |     3 | 10kΩ,5%resistors                                                                  |
-| SW1           |     1 | 3-position dip switch                                                             |
-| INO-IN3       |     4 | SMAjacks                                                                          |
-| OUT           |     1 | Scope-probe jack Specialty Connectors 33JR135-1                                   |
-| None          |     1 | MAX4141PCboard                                                                    |
-| None          |     1 | MAX4141datasheet                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | MAX4141CSD |
+| C1, C4 | 2 | 10uF,10Vtantalumcapacitors Sprague293D106X0010B2 AVXTAJB106M010 |
+| C3, C5 | 2 | 1000pFceramiccapacitors Vishay/VitramonVJ1206Y102KXX Murata-ErieGRM42-6X7R102K025 |
+| C2, C6 | 2 | 0.1μFceramic capacitors Vishay/VitramonVJ1206Y104KXX Murata-ErieGRM42-6X7R104K025 |
+| R1-R4 | 4 | 51Ω,5%resistors |
+| R5,R6,R7 | 3 | 10kΩ,5%resistors |
+| SW1 | 1 | 3-position dip switch |
+| INO-IN3 | 4 | SMAjacks |
+| OUT | 1 | Scope-probe jack Specialty Connectors 33JR135-1 |
+| None | 1 | MAX4141PCboard |
+| None | 1 | MAX4141datasheet |
 
 ## Component Suppliers
 
-| SUPPLIER            | PHONE          | FAX            |
-|---------------------|----------------|----------------|
-| AVX Sprague         | (207) 282-5111 | (207) 283-1941 |
-| Murata-Erie         | (814) 237-1431 | (814) 238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX Sprague | (207) 282-5111 | (207) 283-1941 |
+| Murata-Erie | (814) 237-1431 | (814) 238-0490 |
 | SpecialtyConnectors | (317) 738-2800 | (317) 738-2858 |
-|                     | (603) 224-1961 | (603) 224-1430 |
-| Vishay/Vitramon     | (203) 268-6261 | (203) 452-5670 |
+|  | (603) 224-1961 | (603) 224-1430 |
+| Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 
 ## M/IXYN/
 
@@ -40,9 +40,9 @@ The MAX4141 evaluation kit (EV kit) simplifies the evaluationof theMAX4141wideba
 
 ## Ordering Information
 
-| PART            | TEMP.RANGE   | BOARD TYPE   |
-|-----------------|--------------|--------------|
-| MAX4141EVKIT-SO | +25°℃        | SurfaceMount |
+| PART | TEMP.RANGE | BOARD TYPE |
+| - | - | - |
+| MAX4141EVKIT-SO | +25°℃ | SurfaceMount |
 
 ## Quick Start
 
@@ -73,13 +73,13 @@ Dip switchSW1allows simple control of the address linesA0andA1aswellastheenablef
 
 Figure1.MAX4141EVKitSchematicDiagram
 
-|   A1 |   A0 |   ENABLE |        |
-|------|------|----------|--------|
-|      |      |        0 | High-Z |
-|    0 |    0 |        1 | INO    |
-|    0 |    1 |        1 | IN1    |
-|    1 |    0 |        1 | IN2    |
-|    1 |    1 |        1 | IN3    |
+| A1 | A0 | ENABLE |  |
+| - | - | - | - |
+|  |  | 0 | High-Z |
+| 0 | 0 | 1 | INO |
+| 0 | 1 | 1 | IN1 |
+| 1 | 0 | 1 | IN2 |
+| 1 | 1 | 1 | IN3 |
 
 <!-- image -->
 

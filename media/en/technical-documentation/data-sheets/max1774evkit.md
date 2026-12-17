@@ -9,18 +9,18 @@ The MAX1774 EV kit demonstrates low quiescent current and high efficiency (up to
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1, C11, C14  |     0 | Not installed (0805)                                                                     |
-| C2, C8        |     2 | 10µF, 25V X5R ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM                        |
-| C3            |     1 | 47µF, 6.3V low-ESR electrolytic capacitor (POSCAP) Sanyo 6TPA47M                         |
-| C4            |     1 | 47µF, 6.3V tantalum capacitor (C) AVX TPSC476M016R0350 or Sprague-Vishay 592D476X06R3C2T |
-| C5, C10, C13  |     3 | 10µF, 6.3V X5R ceramic capacitors (1206)                                                 |
-| C6, C7        |     2 | 1µF, 25V X7R ceramic capacitors (1206)                                                   |
-| C9            |     1 | 0.22µF, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMK316BJ224KF                       |
-| C12           |     1 | 100pF, 50V, NPO ceramic capacitor (0805)                                                 |
-| D1            |     1 | 3A, 100V diode Nihon NSD03A10                                                            |
-| D2            |     1 | 0.5A, 30V Schottky diode Nihon EP05Q03L                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C11, C14 | 0 | Not installed (0805) |
+| C2, C8 | 2 | 10µF, 25V X5R ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM |
+| C3 | 1 | 47µF, 6.3V low-ESR electrolytic capacitor (POSCAP) Sanyo 6TPA47M |
+| C4 | 1 | 47µF, 6.3V tantalum capacitor (C) AVX TPSC476M016R0350 or Sprague-Vishay 592D476X06R3C2T |
+| C5, C10, C13 | 3 | 10µF, 6.3V X5R ceramic capacitors (1206) |
+| C6, C7 | 2 | 1µF, 25V X7R ceramic capacitors (1206) |
+| C9 | 1 | 0.22µF, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMK316BJ224KF |
+| C12 | 1 | 100pF, 50V, NPO ceramic capacitor (0805) |
+| D1 | 1 | 3A, 100V diode Nihon NSD03A10 |
+| D2 | 1 | 0.5A, 30V Schottky diode Nihon EP05Q03L |
 
 Component List continues on next page.
 
@@ -48,23 +48,23 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE           |
-|--------------|---------------|----------------------|
-| MAX1774EVKIT | 0°C to +70°C  | 32-Pin 7mm ✕ 7mm QFN |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1774EVKIT | 0°C to +70°C | 32-Pin 7mm ✕ 7mm QFN |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
-| AVX                   | 803-996-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-996-0690 | 803-626-3123 |
 | Central Semiconductor | 516-435-1110 | 516-435-1824 |
-| Dale-Vishay           | 402-564-3131 | 402-563-6418 |
-| Fairchild             | 408-822-2000 | 408-822-2102 |
-| Nihon USA             | 661-867-2555 | 661-867-2698 |
-| Sanyo USA             | 619-661-6835 | 619-661-1055 |
-| Sprague-Vishay        | 603-224-1961 | 603-224-1430 |
-| Sumida                | 847-956-0666 | 847-956-0702 |
-| Taiyo Yuden           | 408-573-4150 | 408-573-4159 |
+| Dale-Vishay | 402-564-3131 | 402-563-6418 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| Nihon USA | 661-867-2555 | 661-867-2698 |
+| Sanyo USA | 619-661-6835 | 619-661-1055 |
+| Sprague-Vishay | 603-224-1961 | 603-224-1430 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1774 when contacting these component suppliers.
 
@@ -72,15 +72,15 @@ Note: Please indicate that you are using the MAX1774 when contacting these compo
 
 ## MAX1774 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| D3            |     0 | Not installed, (SOT-23) recommended Central Semiconductor CMPD914                |
-| D4            |     0 | Not installed, (SOD-323) recommended Central Semiconductor CMDZ5248B             |
-| L1            |     1 | 5.0µH, 2.4A inductor Sumida CDRH6D28-5R0NC                                       |
-| L2            |     1 | 5.4µH, 1.6A inductor Sumida CDRH5D18-5R4NC                                       |
-| L3            |     1 | 22µH, 700mA inductor Sumida CDRH4D28-220                                         |
-| P1            |     1 | +30V/-20V, 5.5A/4.0A N/P- channel MOSFET (SO-8) Fairchild Semiconductor FDS8928A |
-| P2            |     1 | -30V, 1.1A P-channel MOSFET (SuperSOT-3) Fairchild Semiconductor NDS356AP        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D3 | 0 | Not installed, (SOT-23) recommended Central Semiconductor CMPD914 |
+| D4 | 0 | Not installed, (SOD-323) recommended Central Semiconductor CMDZ5248B |
+| L1 | 1 | 5.0µH, 2.4A inductor Sumida CDRH6D28-5R0NC |
+| L2 | 1 | 5.4µH, 1.6A inductor Sumida CDRH5D18-5R4NC |
+| L3 | 1 | 22µH, 700mA inductor Sumida CDRH4D28-220 |
+| P1 | 1 | +30V/-20V, 5.5A/4.0A N/P- channel MOSFET (SO-8) Fairchild Semiconductor FDS8928A |
+| P2 | 1 | -30V, 1.1A P-channel MOSFET (SuperSOT-3) Fairchild Semiconductor NDS356AP |
 
 ## Quick Start
 
@@ -95,24 +95,24 @@ The MAX1774 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Component List (continued)
 
-| DESIGNATION            |   QTY | DESCRIPTION                                            |
-|------------------------|-------|--------------------------------------------------------|
-| R1                     |     1 | 24.3k Ω ± 1% resistor (0805)                           |
-| R2                     |     1 | 30.1k Ω ± 1% resistor (0805)                           |
-| R3                     |     1 | 0.033 Ω , 0.5W ± 1% resistor (2010) Dale WSL-2010-R033 |
-| R8                     |     1 | 255k Ω ± 1% resistor (0805)                            |
-| R9                     |     1 | 22.6k Ω ± 1% resistor (0805)                           |
-| R10                    |     1 | 200k Ω ± 1% resistor (0805)                            |
-| R11, R13, R14 R15, R19 |     5 | 1M Ω ± 5% resistors (0805)                             |
-| R17                    |     1 | 66.5k Ω ± 1% resistor (0805)                           |
-| R18                    |     1 | 40.2k Ω ± 1% resistor (0805)                           |
-| R4, R5, R12, R16       |     0 | Not installed (0805)                                   |
-| U1                     |     1 | MAX1774EGJ (32-pin7mmx 7mmQFN)                         |
-| JU1, JU2               |     2 | 3-pin headers                                          |
-| None                   |     2 | Shunts (JU1, JU2)                                      |
-| None                   |     1 | MAX1774 PC board                                       |
-| None                   |     1 | MAX1774 data sheet                                     |
-| None                   |     1 | MAX1774 EV kit data sheet                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 24.3k Ω ± 1% resistor (0805) |
+| R2 | 1 | 30.1k Ω ± 1% resistor (0805) |
+| R3 | 1 | 0.033 Ω , 0.5W ± 1% resistor (2010) Dale WSL-2010-R033 |
+| R8 | 1 | 255k Ω ± 1% resistor (0805) |
+| R9 | 1 | 22.6k Ω ± 1% resistor (0805) |
+| R10 | 1 | 200k Ω ± 1% resistor (0805) |
+| R11, R13, R14 R15, R19 | 5 | 1M Ω ± 5% resistors (0805) |
+| R17 | 1 | 66.5k Ω ± 1% resistor (0805) |
+| R18 | 1 | 40.2k Ω ± 1% resistor (0805) |
+| R4, R5, R12, R16 | 0 | Not installed (0805) |
+| U1 | 1 | MAX1774EGJ (32-pin7mmx 7mmQFN) |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts (JU1, JU2) |
+| None | 1 | MAX1774 PC board |
+| None | 1 | MAX1774 data sheet |
+| None | 1 | MAX1774 EV kit data sheet |
 
 - 7) Turn off the VIN\_AC power supply, and verify that the main output (VMAIN) is +3.3V and the core output (VCORE) is +1.8V.
 
@@ -162,23 +162,23 @@ The MAX1774 EV kit's step-down switching converter main output (VMAIN) is set to
 
 ## Table 1. Jumper JU1 Function
 
-| SHUNT LOCATION   | SHDNM PIN        | MAX1774 OUTPUT               |
-|------------------|------------------|------------------------------|
-| 1 and 2          | Connected to IN  | MAX1774enabled, VMAIN =+3.3V |
-| 2 and 3          | Connected to GND | Shutdown mode, VMAIN = 0V    |
+| SHUNT LOCATION | SHDNM PIN | MAX1774 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to IN | MAX1774enabled, VMAIN =+3.3V |
+| 2 and 3 | Connected to GND | Shutdown mode, VMAIN = 0V |
 
 ## Table 2. Jumper JU2 Function
 
-| SHUNT LOCATION   | SHDNC PIN        | MAX1774 OUTPUT                  |
-|------------------|------------------|---------------------------------|
-| 1 and 2          | Connected to CVL | COREoutputenabled, VCORE =+1.8V |
-| 2 and 3          | Connected to GND | Shutdown mode, VCORE = 0V       |
+| SHUNT LOCATION | SHDNC PIN | MAX1774 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to CVL | COREoutputenabled, VCORE =+1.8V |
+| 2 and 3 | Connected to GND | Shutdown mode, VCORE = 0V |
 
 ## Table 3. Jumper JU3 Functions
 
-| PIN-HOLE TRACE                                            | INC PIN                            | OPERATING MODE                        |
-|-----------------------------------------------------------|------------------------------------|---------------------------------------|
-| 1 and 2 (PC trace shorts 1 and 2)                         | Connected to IN                    | IN voltage source feeds core input    |
+| PIN-HOLE TRACE | INC PIN | OPERATING MODE |
+| - | - | - |
+| 1 and 2 (PC trace shorts 1 and 2) | Connected to IN | IN voltage source feeds core input |
 | Shorts 2 and 3 (Cut open trace across pin-holes 1 and 2 ) | Connected to VMAIN (core cascaded) | VMAIN voltage source feeds core input |
 
 ## MAX1774 Evaluation Kit

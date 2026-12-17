@@ -82,267 +82,267 @@ Ordering Information appears at end of data sheet.
 
 <!-- image -->
 
-| TABLE OF CONTENTS                                                                                                      | TABLE OF CONTENTS   |
-|------------------------------------------------------------------------------------------------------------------------|---------------------|
-| General Description. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       | . . 1               |
-| Applications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 1               |
-| Benefits and Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . . 1               |
-| Simplified Block Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           | . . 2               |
-| Absolute Maximum Ratings. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              | . . 9               |
-| Package Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . . 9               |
-| TQFN32 5mm x 5mm. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                  | . . 9               |
-| TSSOP38 9.7mm x 4.4mm EP. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                        | . . 9               |
-| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         | . . 9               |
-| Pin Configurations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     | . 14                |
-| TMC2240 TQFN Pin Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                         | . 14                |
-| TMC2240 TSSOP Pin Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                          | . 14                |
-| Pin Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    | . 15                |
-| Functional Diagrams . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . 18                |
-| TMC2240 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . 18                |
-| Detailed Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       | . 19                |
-| Principles of Operation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             | . 19                |
-| Step and Direction Driver with Serial Interface and Diagnostic Feedback                                                | . 19                |
-| Key Concepts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               | . 20                |
-| Control Interfaces . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               | . 20                |
-| Step and Direction Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                     | . 20                |
-| Automatic Standstill Power Down . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                          | . 20                |
-| StealthChop2 and SpreadCycle Driver . . . . . . . . . . . . . . . . . . . . . . . . . . .                              | . 21                |
-| StallGuard2/4 - Mechanical Load Sensing . . . . . . . . . . . . . . . . . . . . . . . .                                | . 21                |
-| CoolStep - Load Adaptive Current Control. . . . . . . . . . . . . . . . . . . . . . . .                                | . 21                |
-| Encoder Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                | . 22                |
-| SPI Interface. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       | . 22                |
-| SPI Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                     | . 22                |
-| Selection of Write/Read (WRITE_notREAD) . . . . . . . . . . . . . . . . . . . .                                        | . 22                |
-| SPI Status Bits Transferred with Each Datagram Read Back . . . . . . .                                                 | . 23                |
-| Data Alignment. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    | . 23                |
-| SPI Signals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            | . 23                |
-| SPI Timing. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            | . 24                |
-| UART Single-Wire Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                 | . 24                |
-| Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                 | . 24                |
-| Write Access . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                   | . 24                |
-| Read Access . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    | . 25                |
-| CRC Calculation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                | . 25                |
-| C-Code Example for CRC Calculation . . . . . . . . . . . . . . . . . . . . . . . . . . .                               | . 26                |
+| TABLE OF CONTENTS | TABLE OF CONTENTS |
+| - | - |
+| General Description. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 1 |
+| Applications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 1 |
+| Benefits and Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 1 |
+| Simplified Block Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 2 |
+| Absolute Maximum Ratings. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 9 |
+| Package Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 9 |
+| TQFN32 5mm x 5mm. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 9 |
+| TSSOP38 9.7mm x 4.4mm EP. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 9 |
+| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 9 |
+| Pin Configurations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 14 |
+| TMC2240 TQFN Pin Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 14 |
+| TMC2240 TSSOP Pin Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 14 |
+| Pin Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 15 |
+| Functional Diagrams . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 18 |
+| TMC2240 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 18 |
+| Detailed Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 19 |
+| Principles of Operation. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 19 |
+| Step and Direction Driver with Serial Interface and Diagnostic Feedback | . 19 |
+| Key Concepts . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 20 |
+| Control Interfaces . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 20 |
+| Step and Direction Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 20 |
+| Automatic Standstill Power Down . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 20 |
+| StealthChop2 and SpreadCycle Driver . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 21 |
+| StallGuard2/4 - Mechanical Load Sensing . . . . . . . . . . . . . . . . . . . . . . . . | . 21 |
+| CoolStep - Load Adaptive Current Control. . . . . . . . . . . . . . . . . . . . . . . . | . 21 |
+| Encoder Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 22 |
+| SPI Interface. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 22 |
+| SPI Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 22 |
+| Selection of Write/Read (WRITE_notREAD) . . . . . . . . . . . . . . . . . . . . | . 22 |
+| SPI Status Bits Transferred with Each Datagram Read Back . . . . . . . | . 23 |
+| Data Alignment. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 23 |
+| SPI Signals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 23 |
+| SPI Timing. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 24 |
+| UART Single-Wire Interface . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 24 |
+| Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 24 |
+| Write Access . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 24 |
+| Read Access . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 25 |
+| CRC Calculation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 25 |
+| C-Code Example for CRC Calculation . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 26 |
 
 ## TMC2240
 
-| TABLE OF CONTENTS (CONTINUED)                                                  |   TABLE OF CONTENTS (CONTINUED) |
-|--------------------------------------------------------------------------------|---------------------------------|
-| UART Signals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       |                              26 |
-| Addressing Multiple Nodes . . . . . . . . . . . . . . . . . . . .              |                              26 |
-| Step/Direction Interface . . . . . . . . . . . . . . . . . . . . . . . . .     |                              27 |
-| Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |                              27 |
-| Changing Resolution. . . . . . . . . . . . . . . . . . . . . . . . .           |                              28 |
-| MicroPlyer Step Interpolator and Standstill Detection.                         |                              29 |
-| StealthChop2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |                              30 |
-| Automatic Tuning . . . . . . . . . . . . . . . . . . . . . . . . . . .         |                              30 |
-| StealthChop2 Options . . . . . . . . . . . . . . . . . . . . . . . .           |                              31 |
-| StealthChop2 Current Regulator. . . . . . . . . . . . . . . .                  |                              33 |
-| Lower Current Limit . . . . . . . . . . . . . . . . . . . . . . .              |                              35 |
-| Velocity-Based Scaling . . . . . . . . . . . . . . . . . . . . . . .           |                              36 |
-| Combining StealthChop2 and SpreadCycle . . . . . . .                           |                              37 |
-| Flags in StealthChop2. . . . . . . . . . . . . . . . . . . . . . . .           |                              39 |
-| Open Load Flags . . . . . . . . . . . . . . . . . . . . . . . . .              |                              39 |
-| PWM_SCALE_SUM Informs about the Motor State                                    |                              39 |
-| Freewheeling and Passive Braking. . . . . . . . . . . . . .                    |                              39 |
-| Parameters Controlling StealthChop2. . . . . . . . . . . .                     |                              40 |
-| SpreadCycle and Classic Chopper . . . . . . . . . . . . . . . .                |                              41 |
-| SpreadCycle Chopper. . . . . . . . . . . . . . . . . . . . . . . .             |                              43 |
-| Classic Constant Off-Time Chopper . . . . . . . . . . . . .                    |                              45 |
-| Integrated Current Sense. . . . . . . . . . . . . . . . . . . . . . . .        |                              46 |
-| Setting the Motor Current . . . . . . . . . . . . . . . . . . . . .            |                              46 |
-| Setting the Full-Scale Current Range . . . . . . . . . . . .                   |                              47 |
-| Velocity-Based Mode Control. . . . . . . . . . . . . . . . . . . . .           |                              48 |
-| StallGuard2 Load Measurement . . . . . . . . . . . . . . . . . .               |                              50 |
-| StallGuard2 Update Rate and Filter . . . . . . . . . . . . .                   |                              52 |
-| Detecting a Motor Stall . . . . . . . . . . . . . . . . . . . . . . .          |                              52 |
-| Homing with StallGuard2. . . . . . . . . . . . . . . . . . . . . .             |                              52 |
-| Limits of StallGuard2 Operation . . . . . . . . . . . . . . . .                |                              52 |
-| StallGuard4 Load Measurement . . . . . . . . . . . . . . . . . .               |                              52 |
-| Tuning StallGuard4 . . . . . . . . . . . . . . . . . . . . . . . . . .         |                              54 |
-| StallGuard4 Update Rate . . . . . . . . . . . . . . . . . . . . .              |                              54 |
-| Detecting a Motor Stall . . . . . . . . . . . . . . . . . . . . . . .          |                              55 |
-| Limits of StallGuard4 Operation . . . . . . . . . . . . . . . .                |                              55 |
-| CoolStep Load Adaptive Current Scaling. . . . . . . . . . . .                  |                              55 |
-| Setting Up for CoolStep. . . . . . . . . . . . . . . . . . . . . . .           |                              55 |
-| Tuning CoolStep . . . . . . . . . . . . . . . . . . . . . . . . . . . .        |                              57 |
-| Response Time . . . . . . . . . . . . . . . . . . . . . . . . . .              |                              57 |
+| TABLE OF CONTENTS (CONTINUED) | TABLE OF CONTENTS (CONTINUED) |
+| - | - |
+| UART Signals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 26 |
+| Addressing Multiple Nodes . . . . . . . . . . . . . . . . . . . . | 26 |
+| Step/Direction Interface . . . . . . . . . . . . . . . . . . . . . . . . . | 27 |
+| Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 27 |
+| Changing Resolution. . . . . . . . . . . . . . . . . . . . . . . . . | 28 |
+| MicroPlyer Step Interpolator and Standstill Detection. | 29 |
+| StealthChop2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 30 |
+| Automatic Tuning . . . . . . . . . . . . . . . . . . . . . . . . . . . | 30 |
+| StealthChop2 Options . . . . . . . . . . . . . . . . . . . . . . . . | 31 |
+| StealthChop2 Current Regulator. . . . . . . . . . . . . . . . | 33 |
+| Lower Current Limit . . . . . . . . . . . . . . . . . . . . . . . | 35 |
+| Velocity-Based Scaling . . . . . . . . . . . . . . . . . . . . . . . | 36 |
+| Combining StealthChop2 and SpreadCycle . . . . . . . | 37 |
+| Flags in StealthChop2. . . . . . . . . . . . . . . . . . . . . . . . | 39 |
+| Open Load Flags . . . . . . . . . . . . . . . . . . . . . . . . . | 39 |
+| PWM_SCALE_SUM Informs about the Motor State | 39 |
+| Freewheeling and Passive Braking. . . . . . . . . . . . . . | 39 |
+| Parameters Controlling StealthChop2. . . . . . . . . . . . | 40 |
+| SpreadCycle and Classic Chopper . . . . . . . . . . . . . . . . | 41 |
+| SpreadCycle Chopper. . . . . . . . . . . . . . . . . . . . . . . . | 43 |
+| Classic Constant Off-Time Chopper . . . . . . . . . . . . . | 45 |
+| Integrated Current Sense. . . . . . . . . . . . . . . . . . . . . . . . | 46 |
+| Setting the Motor Current . . . . . . . . . . . . . . . . . . . . . | 46 |
+| Setting the Full-Scale Current Range . . . . . . . . . . . . | 47 |
+| Velocity-Based Mode Control. . . . . . . . . . . . . . . . . . . . . | 48 |
+| StallGuard2 Load Measurement . . . . . . . . . . . . . . . . . . | 50 |
+| StallGuard2 Update Rate and Filter . . . . . . . . . . . . . | 52 |
+| Detecting a Motor Stall . . . . . . . . . . . . . . . . . . . . . . . | 52 |
+| Homing with StallGuard2. . . . . . . . . . . . . . . . . . . . . . | 52 |
+| Limits of StallGuard2 Operation . . . . . . . . . . . . . . . . | 52 |
+| StallGuard4 Load Measurement . . . . . . . . . . . . . . . . . . | 52 |
+| Tuning StallGuard4 . . . . . . . . . . . . . . . . . . . . . . . . . . | 54 |
+| StallGuard4 Update Rate . . . . . . . . . . . . . . . . . . . . . | 54 |
+| Detecting a Motor Stall . . . . . . . . . . . . . . . . . . . . . . . | 55 |
+| Limits of StallGuard4 Operation . . . . . . . . . . . . . . . . | 55 |
+| CoolStep Load Adaptive Current Scaling. . . . . . . . . . . . | 55 |
+| Setting Up for CoolStep. . . . . . . . . . . . . . . . . . . . . . . | 55 |
+| Tuning CoolStep . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 57 |
+| Response Time . . . . . . . . . . . . . . . . . . . . . . . . . . | 57 |
 
-| TABLE OF CONTENTS (CONTINUED)                                                           | TABLE OF CONTENTS (CONTINUED)   |
-|-----------------------------------------------------------------------------------------|---------------------------------|
-| Low Velocity and Standby Operation . . . . . . . . . . . .                              | . 57                            |
-| Diagnostic Outputs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         | . 57                            |
-| Sine Wave Lookup Table . . . . . . . . . . . . . . . . . . . . . . . . . .              | . 59                            |
-| Microstep Table. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            | . 59                            |
-| ABN Incremental Encoder Interface. . . . . . . . . . . . . . . . . .                    | . 61                            |
-| Setting the Encoder to Match Motor Resolution . . . . . .                               | . 63                            |
-| Reset, Disable/Stop and Power Down. . . . . . . . . . . . . . . .                       | . 63                            |
-| Emergency Stop . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              | . 63                            |
-| External Reset and Sleep Mode . . . . . . . . . . . . . . . . . .                       | . 63                            |
-| Restart the Stepper Motor Without Position Loss . .                                     | . 64                            |
-| Protections and Driver Diagnostics . . . . . . . . . . . . . . . . . .                  | . 64                            |
-| Overcurrent Protection . . . . . . . . . . . . . . . . . . . . . . . . .                | . 65                            |
-| Thermal Protection and Shutdown . . . . . . . . . . . . . . . .                         | . 65                            |
-| Temperature Measurement. . . . . . . . . . . . . . . . . . . . . .                      | . 65                            |
-| Chip Temperature Measurement . . . . . . . . . . . . . . .                              | . 65                            |
-| Motor Temperature Measurement . . . . . . . . . . . . . .                               | . 65                            |
-| Overvoltage Protection and OV Pin . . . . . . . . . . . . . . .                         | . 66                            |
-| Short Protection (Short to GND and Short to VS) . . . . .                               | . 67                            |
-| Open Load Diagnostics. . . . . . . . . . . . . . . . . . . . . . . . .                  | . 67                            |
-| Undervoltage Lockout Protection . . . . . . . . . . . . . . . . .                       | . 67                            |
-| ESD Protection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            | . 68                            |
-| External Analog Input AIN Monitoring . . . . . . . . . . . . . .                        | . 68                            |
-| Clock Oscillator and Clock Input . . . . . . . . . . . . . . . . . . . .                | . 68                            |
-| Using the Internal Clock . . . . . . . . . . . . . . . . . . . . . . . .                | . 68                            |
-| Using an External Clock . . . . . . . . . . . . . . . . . . . . . . . .                 | . 68                            |
-| Quick Configuration Guide . . . . . . . . . . . . . . . . . . . . . . . . .             | . 68                            |
-| Current Setting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           | . 69                            |
-| StealthChop2 Configuration . . . . . . . . . . . . . . . . . . . . .                    | . 70                            |
-| SpreadCycle Configuration . . . . . . . . . . . . . . . . . . . . . .                   | . 71                            |
-| Enabling CoolStep in Combination with StealthChop2 .                                    | . 72                            |
-| Enabling CoolStep in Combination with SpreadCycle. .                                    | . 73                            |
-| General Register Mapping and Register Information . . . . .                             | . 73                            |
-| Register Map. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 75                            |
-| TMC2240 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     | . 75                            |
-| Register Details . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      | . 79                            |
-| Typical Application Circuits . . . . . . . . . . . . . . . . . . . . . . . . . . .      | 124                             |
-| Standard Application Circuit . . . . . . . . . . . . . . . . . . . . . . . .            | 124                             |
-| High Motor Current. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         | 124                             |
-| Driver Protection and EME Circuitry. . . . . . . . . . . . . . . . . .                  | 124                             |
+| TABLE OF CONTENTS (CONTINUED) | TABLE OF CONTENTS (CONTINUED) |
+| - | - |
+| Low Velocity and Standby Operation . . . . . . . . . . . . | . 57 |
+| Diagnostic Outputs. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 57 |
+| Sine Wave Lookup Table . . . . . . . . . . . . . . . . . . . . . . . . . . | . 59 |
+| Microstep Table. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 59 |
+| ABN Incremental Encoder Interface. . . . . . . . . . . . . . . . . . | . 61 |
+| Setting the Encoder to Match Motor Resolution . . . . . . | . 63 |
+| Reset, Disable/Stop and Power Down. . . . . . . . . . . . . . . . | . 63 |
+| Emergency Stop . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 63 |
+| External Reset and Sleep Mode . . . . . . . . . . . . . . . . . . | . 63 |
+| Restart the Stepper Motor Without Position Loss . . | . 64 |
+| Protections and Driver Diagnostics . . . . . . . . . . . . . . . . . . | . 64 |
+| Overcurrent Protection . . . . . . . . . . . . . . . . . . . . . . . . . | . 65 |
+| Thermal Protection and Shutdown . . . . . . . . . . . . . . . . | . 65 |
+| Temperature Measurement. . . . . . . . . . . . . . . . . . . . . . | . 65 |
+| Chip Temperature Measurement . . . . . . . . . . . . . . . | . 65 |
+| Motor Temperature Measurement . . . . . . . . . . . . . . | . 65 |
+| Overvoltage Protection and OV Pin . . . . . . . . . . . . . . . | . 66 |
+| Short Protection (Short to GND and Short to VS) . . . . . | . 67 |
+| Open Load Diagnostics. . . . . . . . . . . . . . . . . . . . . . . . . | . 67 |
+| Undervoltage Lockout Protection . . . . . . . . . . . . . . . . . | . 67 |
+| ESD Protection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 68 |
+| External Analog Input AIN Monitoring . . . . . . . . . . . . . . | . 68 |
+| Clock Oscillator and Clock Input . . . . . . . . . . . . . . . . . . . . | . 68 |
+| Using the Internal Clock . . . . . . . . . . . . . . . . . . . . . . . . | . 68 |
+| Using an External Clock . . . . . . . . . . . . . . . . . . . . . . . . | . 68 |
+| Quick Configuration Guide . . . . . . . . . . . . . . . . . . . . . . . . . | . 68 |
+| Current Setting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 69 |
+| StealthChop2 Configuration . . . . . . . . . . . . . . . . . . . . . | . 70 |
+| SpreadCycle Configuration . . . . . . . . . . . . . . . . . . . . . . | . 71 |
+| Enabling CoolStep in Combination with StealthChop2 . | . 72 |
+| Enabling CoolStep in Combination with SpreadCycle. . | . 73 |
+| General Register Mapping and Register Information . . . . . | . 73 |
+| Register Map. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 75 |
+| TMC2240 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 75 |
+| Register Details . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 79 |
+| Typical Application Circuits . . . . . . . . . . . . . . . . . . . . . . . . . . . | 124 |
+| Standard Application Circuit . . . . . . . . . . . . . . . . . . . . . . . . | 124 |
+| High Motor Current. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 124 |
+| Driver Protection and EME Circuitry. . . . . . . . . . . . . . . . . . | 124 |
 
 TMC2240
 
-| TABLE OF CONTENTS (CONTINUED)   |   TABLE OF CONTENTS (CONTINUED) |
-|---------------------------------|---------------------------------|
-| Ordering Information            |                             126 |
-| Revision History . . .          |                             127 |
+| TABLE OF CONTENTS (CONTINUED) | TABLE OF CONTENTS (CONTINUED) |
+| - | - |
+| Ordering Information | 126 |
+| Revision History . . . | 127 |
 
 ## TMC2240
 
 ## 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| LIST OF FIGURES                                                                                                                                               | LIST OF FIGURES   |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------|
-| Figure 1. Block Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 18              |
-| Figure 2. Block Diagram with Typical External Components . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                        | . 19              |
-| Figure 3. Automatic Motor Current Control at Standstill and Ramp-Up . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                             | . 21              |
-| Figure 4. SPI Timing Diagram. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     | . 24              |
-| Figure 5. UART Daisy-Chaining Example. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              | . 27              |
-| Figure 6. STEP/DIR Signal Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . 28              |
-| Figure 7. STEP/DIR Signal Input Filter Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              | . 28              |
-| Figure 8. MicroPlyer Microstep Interpolation with Rising STEP Frequency (Example: 16 to 256) . . . . . . . . . . .                                            | . 30              |
-| Figure 9. StealthChop2 Automatic Tuning Procedure. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    | . 32              |
-| Figure 10. StealthChop2: Good Setting for PWM_REG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                       | . 33              |
-| Figure 11. StealthChop2: Too Small Setting for PWM_REG during AT#2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                  | . 34              |
-| Figure 12. Successfully Determined PWM_GRAD(_AUTO) and PWM_OFS(_AUTO) . . . . . . . . . . . . . . . . . . .                                                   | . 34              |
-| Figure 13. Example for Too Small PWM_GRAD Setting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                         | . 35              |
-| Figure 14. Velocity-Based PWM Scaling (pwm_autoscale = 0) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                           | . 37              |
-| Figure 15. TPWMTHRS for Optional Switching to SpreadCycle. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                            | . 38              |
-| Figure 16. Typical Chopper Decay Phases. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              | . 42              |
-| Figure 17. SpreadCycle Chopper Scheme Showing Coil Current during a Chopper Cycle . . . . . . . . . . . . . . . .                                             | . 44              |
-| Figure 18. Classic Constant Off-Time Chopper with Offset Showing Coil Current . . . . . . . . . . . . . . . . . . . . . . .                                   | . 45              |
-| Figure 19. Zero Crossing with Classic Chopper and Correction Using Sine Wave Offset . . . . . . . . . . . . . . . . .                                         | . 46              |
-| Figure 20. Choice of Velocity-Dependent Modes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                 | . 49              |
-| Figure 21. Function Principle of StallGuard2. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .           | . 51              |
-| Figure 22. StallGuard4 Mode of Operation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            | . 53              |
-| Figure 23. CoolStep Adapts Motor Current to the Load . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    | . 56              |
-| Figure 24. DIAG0 and DIAG1 Output Options . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                 | . 58              |
-| Figure 25. Index Signal at Positive Zero Transition of the Coil B Microstep Wave (in Open-Drain Configuration)                                                | . 59              |
-| Figure 26. LUT Programming Example. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             | . 60              |
-| Figure 27. Shifting the Cosine Wave through OFFSET_SIN90 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                            | . 61              |
-| Figure 28. Outline of ABN Signals of an Incremental Encoder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                       | . 62              |
-| Figure 29. Brake Chopper Circuit Example. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             | . 67              |
-| Figure 30. Quick Configuration Guide for Current Setting. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                   | . 69              |
-| Figure 31. Quick Configuration Guide for StealthChop2 Configuration. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                            | . 70              |
-| Figure 32. Quick Configuration Guide for SpreadCycle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                    | . 71              |
-| Figure 33. Quick Configuration Guide for CoolStep with StealthChop2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                             | . 72              |
-| Figure 34. Quick Configuration Guide for CoolStep with SpreadCycle. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                             | . 73              |
-| Figure 35. Standard Application Circuit. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | 124               |
-| Figure 36. Simple ESD Enhancement. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            | 125               |
-| Figure 37. Extended Motor Output Protection. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .              | 126               |
+| LIST OF FIGURES | LIST OF FIGURES |
+| - | - |
+| Figure 1. Block Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 18 |
+| Figure 2. Block Diagram with Typical External Components . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 19 |
+| Figure 3. Automatic Motor Current Control at Standstill and Ramp-Up . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 21 |
+| Figure 4. SPI Timing Diagram. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 24 |
+| Figure 5. UART Daisy-Chaining Example. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 27 |
+| Figure 6. STEP/DIR Signal Timing . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 28 |
+| Figure 7. STEP/DIR Signal Input Filter Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 28 |
+| Figure 8. MicroPlyer Microstep Interpolation with Rising STEP Frequency (Example: 16 to 256) . . . . . . . . . . . | . 30 |
+| Figure 9. StealthChop2 Automatic Tuning Procedure. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 32 |
+| Figure 10. StealthChop2: Good Setting for PWM_REG . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 33 |
+| Figure 11. StealthChop2: Too Small Setting for PWM_REG during AT#2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 34 |
+| Figure 12. Successfully Determined PWM_GRAD(_AUTO) and PWM_OFS(_AUTO) . . . . . . . . . . . . . . . . . . . | . 34 |
+| Figure 13. Example for Too Small PWM_GRAD Setting . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 35 |
+| Figure 14. Velocity-Based PWM Scaling (pwm_autoscale = 0) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 37 |
+| Figure 15. TPWMTHRS for Optional Switching to SpreadCycle. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 38 |
+| Figure 16. Typical Chopper Decay Phases. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 42 |
+| Figure 17. SpreadCycle Chopper Scheme Showing Coil Current during a Chopper Cycle . . . . . . . . . . . . . . . . | . 44 |
+| Figure 18. Classic Constant Off-Time Chopper with Offset Showing Coil Current . . . . . . . . . . . . . . . . . . . . . . . | . 45 |
+| Figure 19. Zero Crossing with Classic Chopper and Correction Using Sine Wave Offset . . . . . . . . . . . . . . . . . | . 46 |
+| Figure 20. Choice of Velocity-Dependent Modes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 49 |
+| Figure 21. Function Principle of StallGuard2. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 51 |
+| Figure 22. StallGuard4 Mode of Operation . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 53 |
+| Figure 23. CoolStep Adapts Motor Current to the Load . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 56 |
+| Figure 24. DIAG0 and DIAG1 Output Options . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 58 |
+| Figure 25. Index Signal at Positive Zero Transition of the Coil B Microstep Wave (in Open-Drain Configuration) | . 59 |
+| Figure 26. LUT Programming Example. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 60 |
+| Figure 27. Shifting the Cosine Wave through OFFSET_SIN90 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 61 |
+| Figure 28. Outline of ABN Signals of an Incremental Encoder . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 62 |
+| Figure 29. Brake Chopper Circuit Example. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 67 |
+| Figure 30. Quick Configuration Guide for Current Setting. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 69 |
+| Figure 31. Quick Configuration Guide for StealthChop2 Configuration. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 70 |
+| Figure 32. Quick Configuration Guide for SpreadCycle . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 71 |
+| Figure 33. Quick Configuration Guide for CoolStep with StealthChop2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 72 |
+| Figure 34. Quick Configuration Guide for CoolStep with SpreadCycle. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 73 |
+| Figure 35. Standard Application Circuit. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 124 |
+| Figure 36. Simple ESD Enhancement. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 125 |
+| Figure 37. Extended Motor Output Protection. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 126 |
 
 ## TMC2240
 
 ## 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| LIST OF TABLES                                                                                                                                                                                                                                                                        |   LIST OF TABLES |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------|
-| Table 1. SPI Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                             |               22 |
-| Table 2. SPI Read/Write Example Flow . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                  |               23 |
-| Table 3. SPI_STATUS - Status Flags Transmitted with Each SPI Access in Bits 39 to 32 . . . . . . . . . . . . . . . . .                                                                                                                                                                |               23 |
-| Table 4. UART Write Access Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                         |               24 |
-| Table 5. UART Read Access Request Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                |               25 |
-| Table 6. UART Read Access Reply Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                              |               25 |
-| Table 7. TMC2240 UART Interface Signals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                     |               26 |
-| Table 8. UART Example for Addressing up to 255 Nodes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                              |               27 |
-| Table 9. Fullstep/Half Step Lookup Table Values for Phase A/B Coil Currents . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                       |               29 |
-| Table 10. Constraints and Requirements for StealthChop2 Autotuning AT#1 and AT#2 . . . . . . . . . . . . . . . . . . .                                                                                                                                                                |               30 |
-| Table 11. Choice of PWM Frequency for StealthChop2 (Bold Font = Recommended) . . . . . . . . . . . . . . . . . . . .                                                                                                                                                                  |               32 |
-| Table 12. Parameters Controlling StealthChop2. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                      |               40 |
-| Table 13. Parameters Controlling SpreadCycle and Classic Constant Off Time Chopper . . . . . . . . . . . . . . . . . .                                                                                                                                                                |               42 |
-| Table 14. SpreadCycle Mode Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                     |               44 |
-| Table 15. Parameters Controlling Constant Off-Time Chopper Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                     |               46 |
-| Table 16. Parameters Controlling the Motor Current . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                        |               46 |
-| Table 17. I FS Full-Scale Peak Range Settings (Example for R REF = 12kΩ) . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                      |               47 |
-| Table 18. I FS Full-Scale RMS Current in Ampere (A RMS) Based on DRV_CONF Bits 1..0 Setting and Different R REF . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |               48 |
-| Table 19. Velocity-Based Mode Control Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                          |               50 |
-| Table 20. StallGuard2-Related Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                    |               51 |
-| Table 21. StallGuard4-Related Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                    |               53 |
-| Table 22. CoolStep Critical Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                |               55 |
-| Table 23. CoolStep Additional Parameters and Status Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                 |               56 |
-| Table 24. Encoder Example Settings for a 200 Fullstep Motor with 256 Microsteps . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                                           |               63 |
-| Table 25. Methods for Position Recovery . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                                 |               64 |
-| Table 26. Overcurrent Protection Thresholds Based on the Full-Scale Current Setting . . . . . . . . . . . . . . . . . . . .                                                                                                                                                           |               67 |
-| Table 27. Overview of Register Map. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                                                               |               74 |
+| LIST OF TABLES | LIST OF TABLES |
+| - | - |
+| Table 1. SPI Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 22 |
+| Table 2. SPI Read/Write Example Flow . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 23 |
+| Table 3. SPI_STATUS - Status Flags Transmitted with Each SPI Access in Bits 39 to 32 . . . . . . . . . . . . . . . . . | 23 |
+| Table 4. UART Write Access Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 24 |
+| Table 5. UART Read Access Request Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 25 |
+| Table 6. UART Read Access Reply Datagram Structure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 25 |
+| Table 7. TMC2240 UART Interface Signals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 26 |
+| Table 8. UART Example for Addressing up to 255 Nodes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 27 |
+| Table 9. Fullstep/Half Step Lookup Table Values for Phase A/B Coil Currents . . . . . . . . . . . . . . . . . . . . . . . . . . | 29 |
+| Table 10. Constraints and Requirements for StealthChop2 Autotuning AT#1 and AT#2 . . . . . . . . . . . . . . . . . . . | 30 |
+| Table 11. Choice of PWM Frequency for StealthChop2 (Bold Font = Recommended) . . . . . . . . . . . . . . . . . . . . | 32 |
+| Table 12. Parameters Controlling StealthChop2. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 40 |
+| Table 13. Parameters Controlling SpreadCycle and Classic Constant Off Time Chopper . . . . . . . . . . . . . . . . . . | 42 |
+| Table 14. SpreadCycle Mode Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 44 |
+| Table 15. Parameters Controlling Constant Off-Time Chopper Mode . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 46 |
+| Table 16. Parameters Controlling the Motor Current . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 46 |
+| Table 17. I FS Full-Scale Peak Range Settings (Example for R REF = 12kΩ) . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 47 |
+| Table 18. I FS Full-Scale RMS Current in Ampere (A RMS) Based on DRV_CONF Bits 1..0 Setting and Different R REF . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 48 |
+| Table 19. Velocity-Based Mode Control Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 50 |
+| Table 20. StallGuard2-Related Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 51 |
+| Table 21. StallGuard4-Related Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 53 |
+| Table 22. CoolStep Critical Parameters . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 55 |
+| Table 23. CoolStep Additional Parameters and Status Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 56 |
+| Table 24. Encoder Example Settings for a 200 Fullstep Motor with 256 Microsteps . . . . . . . . . . . . . . . . . . . . . . | 63 |
+| Table 25. Methods for Position Recovery . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 64 |
+| Table 26. Overcurrent Protection Thresholds Based on the Full-Scale Current Setting . . . . . . . . . . . . . . . . . . . . | 67 |
+| Table 27. Overview of Register Map. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 74 |
 
 ## 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
 ## Absolute Maximum Ratings
 
-| V S to GND................................................................ -0.3V to 41V   |
-|-------------------------------------------------------------------------------------------|
-| V DD1V8 to GND...............................-0.3V to min (2.2, V S + 0.3)V               |
-| AGND to GND....................................................... -0.3V to +0.3V         |
-| OUT1A, OUT2A, OUT1B, OUT2B...................-0.3V to V S + 0.3V                          |
-| V CP to GND.................................. V S - 0.3V to min (44, V S + 6)V            |
-| CPO to GND................................. V S - 0.3V to min (44, V S + 6)V              |
-| CPI to GND.......................................-0.3V to min (41, V S + 0.3)V            |
-| SLEEPN to GND.............................................-0.3V to V S + 0.3V             |
+| V S to GND................................................................ -0.3V to 41V |
+| - |
+| V DD1V8 to GND...............................-0.3V to min (2.2, V S + 0.3)V |
+| AGND to GND....................................................... -0.3V to +0.3V |
+| OUT1A, OUT2A, OUT1B, OUT2B...................-0.3V to V S + 0.3V |
+| V CP to GND.................................. V S - 0.3V to min (44, V S + 6)V |
+| CPO to GND................................. V S - 0.3V to min (44, V S + 6)V |
+| CPI to GND.......................................-0.3V to min (41, V S + 0.3)V |
+| SLEEPN to GND.............................................-0.3V to V S + 0.3V |
 
-| IREF, AIN to GND................... -0.3V to min (2.2, V DD1V8 + 0.3)V                  |
-|-----------------------------------------------------------------------------------------|
-| V CC_IO to GND........................................................ -0.3V to 5.5V    |
-| Logic Input/Output Voltage to GND.........-0.3V to V CC_IO + 0.3V                       |
+| IREF, AIN to GND................... -0.3V to min (2.2, V DD1V8 + 0.3)V |
+| - |
+| V CC_IO to GND........................................................ -0.3V to 5.5V |
+| Logic Input/Output Voltage to GND.........-0.3V to V CC_IO + 0.3V |
 | OV to GND.................................................................. -0.3V to 6V |
-| Operating Temperature Range.............................-40°C to 125°C                  |
-| Junction Temperature.......................................................+165°C       |
-| Storage Temperature Range..............................-65°C to +150°C                  |
-| Soldering Temperature (reflow) ........................................+260°C           |
+| Operating Temperature Range.............................-40°C to 125°C |
+| Junction Temperature.......................................................+165°C |
+| Storage Temperature Range..............................-65°C to +150°C |
+| Soldering Temperature (reflow) ........................................+260°C |
 
 ## Package Information
 
 ## TQFN32 5mm x 5mm
 
-| Package Code                            | T3255+5C                                |
-|-----------------------------------------|-----------------------------------------|
-| Outline Number                          | 21-0140                                 |
-| Land Pattern Number                     | 90-0013                                 |
+| Package Code | T3255+5C |
+| - | - |
+| Outline Number | 21-0140 |
+| Land Pattern Number | 90-0013 |
 | Thermal Resistance, Single-Layer Board: | Thermal Resistance, Single-Layer Board: |
-| Junction to Ambient (θ JA )             | 47°C/W                                  |
-| Junction to Case (θ JC )                | 1.7°C/W                                 |
-| Thermal Resistance, Four-Layer Board:   | Thermal Resistance, Four-Layer Board:   |
-| Junction to Ambient (θ JA )             | 29°C/W                                  |
-| Junction to Case (θ JC )                | 1.7°C/W                                 |
+| Junction to Ambient (θ JA ) | 47°C/W |
+| Junction to Case (θ JC ) | 1.7°C/W |
+| Thermal Resistance, Four-Layer Board: | Thermal Resistance, Four-Layer Board: |
+| Junction to Ambient (θ JA ) | 29°C/W |
+| Junction to Case (θ JC ) | 1.7°C/W |
 
 ## TSSOP38 9.7mm x 4.4mm EP
 
-| Package Code                          | U38E+3C                               |
-|---------------------------------------|---------------------------------------|
-| Outline Number                        | 21-0714                               |
-| Land Pattern Number                   | 90-0435                               |
+| Package Code | U38E+3C |
+| - | - |
+| Outline Number | 21-0714 |
+| Land Pattern Number | 90-0435 |
 | Thermal Resistance, Four-Layer Board: | Thermal Resistance, Four-Layer Board: |
-| Junction to Ambient (θ JA )           | 25°C/W                                |
-| Junction to Case (θ JC )              | 1°C/W                                 |
+| Junction to Ambient (θ JA ) | 25°C/W |
+| Junction to Case (θ JC ) | 1°C/W |
 
 For the latest package outline information and land patterns (footprints), go to www.maximintegrated.com/packages . Note that a '+', '#', or '-' in the package code indicates RoHS status only. Package drawings may show a different suffix character, but the drawing pertains to the package regardless of RoHS status.
 
@@ -352,129 +352,129 @@ Package thermal resistances were obtained using the method described in JEDEC sp
 
 (V S  = 4.5V to 36V, R REF  = from 12kΩ to 24kΩ , Typical Values assume T A  = 25ºC and V S  = 24V, Limits are 100% tested at T A  = +25°C. Limits over the operating temperature range and relevant supply voltage range are guaranteed by design and characterization.)
 
-| PARAMETER                      | SYMBOL       | CONDITIONS    | MIN          | TYP          | MAX          | UNITS        |
-|--------------------------------|--------------|---------------|--------------|--------------|--------------|--------------|
-| POWER SUPPLY                   | POWER SUPPLY | POWER SUPPLY  | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY |
-| Supply Voltage Range           | S            | V             | 4.5          |              | 36           | V            |
-| Sleep Mode Current Consumption | I VS         | V(SLEEPN) = 0 |              | 4            | 18           | μA           |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY |
+| Supply Voltage Range | S | V | 4.5 |  | 36 | V |
+| Sleep Mode Current Consumption | I VS | V(SLEEPN) = 0 |  | 4 | 18 | μA |
 
 ## Electrical Characteristics (continued)
 
 (V S  = 4.5V to 36V, R REF  = from 12kΩ to 24kΩ , Typical Values assume T A  = 25ºC and V S  = 24V, Limits are 100% tested at T A  = +25°C. Limits over the operating temperature range and relevant supply voltage range are guaranteed by design and characterization.)
 
-| PARAMETER                                     | SYMBOL                     | CONDITIONS                                | MIN                        | TYP                        | MAX                        | UNITS                      |
-|-----------------------------------------------|----------------------------|-------------------------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
-| Quiescent Current Consumption                 | I VS                       | V(SLEEPN) = 1, V(DRV_ENN) = 1             |                            | 3.5                        | 5                          | mA                         |
-| 1.8V Regulator Output Voltage                 | V VDD                      | V S = 4.5V                                |                            | 1.8                        |                            | V                          |
-| V DD Current Limit                            | IV18 LIM                   |                                           | 20                         |                            |                            | mA                         |
-| Charge Pump Voltage                           | V CP                       |                                           |                            | V S + 2.7                  |                            | V                          |
-| Logic I/O Supply Voltage Range                | V CC_IO                    |                                           | 2.2                        |                            | 5.5                        | V                          |
-| Sleep Mode Current Consumption                | I VCC_IO                   | V(SLEEPN) = 0                             |                            | 5                          | 10                         | μA                         |
-| Quiescent Current Consumption                 | I VCC_IO                   | V(SLEEPN) = 1                             |                            | 35                         | 60                         | μA                         |
-| LOGIC LEVEL INPUTS-OUTPUTS                    | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS                | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS |
-| Input Voltage Level - High                    | V IH                       |                                           | 0.7 x V CC_IO              |                            |                            | V                          |
-| Input Voltage Level - Low                     | V IL                       |                                           |                            |                            | 0.3 x V CC_IO              | V                          |
-| Input Hysteresis                              | V HYS                      |                                           |                            | 0.15 x V CC_IO             |                            | V                          |
-| Internal Pullup/Pulldown Resistance           | R PULL                     | to GND or to V CC_IO                      | 60                         | 100                        | 140                        | kΩ                         |
-| Input Leakage                                 | In Leak                    | Inputs without pullup/pulldown resistance | -1                         |                            | +1                         | μA                         |
-| Output Logic-Low Voltage                      | V OL                       | I LOAD = 5mA                              |                            |                            | 0.4                        | V                          |
-| Push-Pull Output Logic- High Voltage          | V OH                       | I LOAD = 5mA                              | V CC_IO - 400mV            |                            |                            |                            |
-| Open-Drain Output Logic High Leakage Current  | I OH                       | V(PIN) = 5.5V                             | -1                         |                            | +1                         | μA                         |
-| SLEEPN Voltage Level High                     | VIH SLEEPN                 |                                           | 0.9                        |                            |                            | V                          |
-| SLEEPN Voltage Level Low                      | VIL SLEEPN                 |                                           |                            |                            | 0.6                        | V                          |
-| SLEEPN Pulldown Input Resistance              | RPD SLEEPN                 |                                           | 0.8                        | 1.5                        |                            | MΩ                         |
-| OUTPUT SPECIFICATIONS                         | OUTPUT SPECIFICATIONS      | OUTPUT SPECIFICATIONS                     | OUTPUT SPECIFICATIONS      | OUTPUT SPECIFICATIONS      | OUTPUT SPECIFICATIONS      | OUTPUT SPECIFICATIONS      |
-| Output ON-Resistance Low Side                 | RON LS                     | Full-scale bits = 10                      |                            | 0.11                       | 0.2                        | Ω                          |
-| Output ON-Resistance Low Side                 | RON LS                     | Full-scale bits = 01                      |                            | 0.15                       | 0.28                       |                            |
-| Output ON-Resistance Low Side                 | RON LS                     | Full-scale bits = 00                      |                            | 0.28                       | 0.54                       | Ω                          |
-| Output ON-Resistance High Side Output Leakage | RON HS I LEAK              |                                           | -5                         | 0.12                       | 0.22 +5                    | Ω μA                       |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Quiescent Current Consumption | I VS | V(SLEEPN) = 1, V(DRV_ENN) = 1 |  | 3.5 | 5 | mA |
+| 1.8V Regulator Output Voltage | V VDD | V S = 4.5V |  | 1.8 |  | V |
+| V DD Current Limit | IV18 LIM |  | 20 |  |  | mA |
+| Charge Pump Voltage | V CP |  |  | V S + 2.7 |  | V |
+| Logic I/O Supply Voltage Range | V CC_IO |  | 2.2 |  | 5.5 | V |
+| Sleep Mode Current Consumption | I VCC_IO | V(SLEEPN) = 0 |  | 5 | 10 | μA |
+| Quiescent Current Consumption | I VCC_IO | V(SLEEPN) = 1 |  | 35 | 60 | μA |
+| LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS | LOGIC LEVEL INPUTS-OUTPUTS |
+| Input Voltage Level - High | V IH |  | 0.7 x V CC_IO |  |  | V |
+| Input Voltage Level - Low | V IL |  |  |  | 0.3 x V CC_IO | V |
+| Input Hysteresis | V HYS |  |  | 0.15 x V CC_IO |  | V |
+| Internal Pullup/Pulldown Resistance | R PULL | to GND or to V CC_IO | 60 | 100 | 140 | kΩ |
+| Input Leakage | In Leak | Inputs without pullup/pulldown resistance | -1 |  | +1 | μA |
+| Output Logic-Low Voltage | V OL | I LOAD = 5mA |  |  | 0.4 | V |
+| Push-Pull Output Logic- High Voltage | V OH | I LOAD = 5mA | V CC_IO - 400mV |  |  |  |
+| Open-Drain Output Logic High Leakage Current | I OH | V(PIN) = 5.5V | -1 |  | +1 | μA |
+| SLEEPN Voltage Level High | VIH SLEEPN |  | 0.9 |  |  | V |
+| SLEEPN Voltage Level Low | VIL SLEEPN |  |  |  | 0.6 | V |
+| SLEEPN Pulldown Input Resistance | RPD SLEEPN |  | 0.8 | 1.5 |  | MΩ |
+| OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS | OUTPUT SPECIFICATIONS |
+| Output ON-Resistance Low Side | RON LS | Full-scale bits = 10 |  | 0.11 | 0.2 | Ω |
+| Output ON-Resistance Low Side | RON LS | Full-scale bits = 01 |  | 0.15 | 0.28 |  |
+| Output ON-Resistance Low Side | RON LS | Full-scale bits = 00 |  | 0.28 | 0.54 | Ω |
+| Output ON-Resistance High Side Output Leakage | RON HS I LEAK |  | -5 | 0.12 | 0.22 +5 | Ω μA |
 
 ## Electrical Characteristics (continued)
 
 (V S  = 4.5V to 36V, R REF  = from 12kΩ to 24kΩ , Typical Values assume T A  = 25ºC and V S  = 24V, Limits are 100% tested at T A  = +25°C. Limits over the operating temperature range and relevant supply voltage range are guaranteed by design and characterization.)
 
-| PARAMETER                                 | SYMBOL              | CONDITIONS                                      | MIN                 | TYP                 | MAX                 | UNITS               |
-|-------------------------------------------|---------------------|-------------------------------------------------|---------------------|---------------------|---------------------|---------------------|
-|                                           | SR                  | Slew-rate bits = 00                             |                     | 100                 |                     | V/μs                |
-| Output Slew Rate                          | SR                  | Slew-rate bits = 01                             |                     | 200                 |                     | V/μs                |
-|                                           | SR                  | Slew-rate bits = 10                             |                     | 400                 |                     | V/μs                |
-|                                           | SR                  | Slew-rate bits = 11                             |                     | 800                 |                     | V/μs                |
-| PROTECTION CIRCUITS                       | PROTECTION CIRCUITS | PROTECTION CIRCUITS                             | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS |
-| Overcurrent Protection Threshold          | OCP                 | Full-scale bits = 10                            | 5.0                 |                     |                     | A                   |
-|                                           | OCP                 | Full-scale bits = 01                            | 3.33                |                     |                     | A                   |
-|                                           | OCP                 | Full-scale bits = 00                            | 1.67                |                     |                     | A                   |
-| Overcurrent Protection Blanking Time      | T OCP               |                                                 | 0.9                 | 1.5                 | 2.3                 | μs                  |
-| UVLO Threshold on V S                     | UVLO                | V S falling                                     | 3.75                | 3.9                 | 4.05                | V                   |
-| UVLO Threshold on V S Hysteris            | UVLOHYS             |                                                 |                     | 0.12                |                     | V                   |
-| UVLO Threshold on V CC_IO                 | UVLO                | V CC_IO falling                                 | 0.9                 | 1.5                 | 1.95                |                     |
-| V CC_IO UVLO Hysteresis                   | UVLOVCCH            |                                                 |                     | 100                 |                     | mV                  |
-| Thermal Protection Threshold Temperature  | TSD                 |                                                 |                     | 165                 |                     | °C                  |
-| Thermal Protection Temperature Hysteresis |                     |                                                 |                     | 20                  |                     | °C                  |
-| CURRENT REGULATION                        | CURRENT REGULATION  | CURRENT REGULATION                              | CURRENT REGULATION  | CURRENT REGULATION  | CURRENT REGULATION  | CURRENT REGULATION  |
-| IREF Pin Resistor Range                   | R REF               |                                                 | 12                  |                     | 60                  | kΩ                  |
-| IREF Output Voltage                       | V REF               |                                                 | 0.882               | 0.9                 | 0.918               | V                   |
-| Full-Scale Current Constant               | KIFS                | IFS = 1A                                        |                     | 11.75               |                     | A x kΩ              |
-| Full-Scale Current Constant               | KIFS                | IFS = 2A                                        |                     | 24                  |                     | A x kΩ              |
-| Full-Scale Current Constant               | KIFS                | IFS = 3A                                        |                     | 36                  |                     | A x kΩ              |
-| Regulation Accuracy                       | DITRIP1             | Output current from 7% to 100% FS, R REF = 12kΩ | -5                  |                     | +5                  | %                   |
-| FUNCTIONAL TIMINGS                        | FUNCTIONAL TIMINGS  | FUNCTIONAL TIMINGS                              | FUNCTIONAL TIMINGS  | FUNCTIONAL TIMINGS  | FUNCTIONAL TIMINGS  | FUNCTIONAL TIMINGS  |
-| SLEEP Time                                | t SLEEP             | SLEEPN = 0 to OUT_ three state                  |                     |                     | 50                  | μs                  |
-| Wake-Up Time from Sleep                   | TWAKE               | SLEEPN = 1 to normal operation                  |                     |                     | 2.5                 | ms                  |
-| Enable Time                               | TEN                 | Time from DRV_ENN pin falling edge to driver on |                     |                     | 1.5                 | μs                  |
-| Disable Time                              | TEN                 | Time from DRV_ENN pin rising edge to driver off |                     |                     | 6                   | μs                  |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+|  | SR | Slew-rate bits = 00 |  | 100 |  | V/μs |
+| Output Slew Rate | SR | Slew-rate bits = 01 |  | 200 |  | V/μs |
+|  | SR | Slew-rate bits = 10 |  | 400 |  | V/μs |
+|  | SR | Slew-rate bits = 11 |  | 800 |  | V/μs |
+| PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS | PROTECTION CIRCUITS |
+| Overcurrent Protection Threshold | OCP | Full-scale bits = 10 | 5.0 |  |  | A |
+|  | OCP | Full-scale bits = 01 | 3.33 |  |  | A |
+|  | OCP | Full-scale bits = 00 | 1.67 |  |  | A |
+| Overcurrent Protection Blanking Time | T OCP |  | 0.9 | 1.5 | 2.3 | μs |
+| UVLO Threshold on V S | UVLO | V S falling | 3.75 | 3.9 | 4.05 | V |
+| UVLO Threshold on V S Hysteris | UVLOHYS |  |  | 0.12 |  | V |
+| UVLO Threshold on V CC_IO | UVLO | V CC_IO falling | 0.9 | 1.5 | 1.95 |  |
+| V CC_IO UVLO Hysteresis | UVLOVCCH |  |  | 100 |  | mV |
+| Thermal Protection Threshold Temperature | TSD |  |  | 165 |  | °C |
+| Thermal Protection Temperature Hysteresis |  |  |  | 20 |  | °C |
+| CURRENT REGULATION | CURRENT REGULATION | CURRENT REGULATION | CURRENT REGULATION | CURRENT REGULATION | CURRENT REGULATION | CURRENT REGULATION |
+| IREF Pin Resistor Range | R REF |  | 12 |  | 60 | kΩ |
+| IREF Output Voltage | V REF |  | 0.882 | 0.9 | 0.918 | V |
+| Full-Scale Current Constant | KIFS | IFS = 1A |  | 11.75 |  | A x kΩ |
+| Full-Scale Current Constant | KIFS | IFS = 2A |  | 24 |  | A x kΩ |
+| Full-Scale Current Constant | KIFS | IFS = 3A |  | 36 |  | A x kΩ |
+| Regulation Accuracy | DITRIP1 | Output current from 7% to 100% FS, R REF = 12kΩ | -5 |  | +5 | % |
+| FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS | FUNCTIONAL TIMINGS |
+| SLEEP Time | t SLEEP | SLEEPN = 0 to OUT_ three state |  |  | 50 | μs |
+| Wake-Up Time from Sleep | TWAKE | SLEEPN = 1 to normal operation |  |  | 2.5 | ms |
+| Enable Time | TEN | Time from DRV_ENN pin falling edge to driver on |  |  | 1.5 | μs |
+| Disable Time | TEN | Time from DRV_ENN pin rising edge to driver off |  |  | 6 | μs |
 
 ## Electrical Characteristics (continued)
 
 (V S  = 4.5V to 36V, R REF  = from 12kΩ to 24kΩ , Typical Values assume T A  = 25ºC and V S  = 24V, Limits are 100% tested at T A  = +25°C. Limits over the operating temperature range and relevant supply voltage range are guaranteed by design and characterization.)
 
-| PARAMETER                                                       | SYMBOL   | CONDITIONS              | MIN        | TYP   | MAX               | UNITS   |
-|-----------------------------------------------------------------|----------|-------------------------|------------|-------|-------------------|---------|
-| CLOCK                                                           |          |                         |            |       |                   |         |
-| Internal Clock Frequency                                        | f CLKOSC |                         | 11.9       | 12.5  | 13.2              | MHz     |
-| External Clock Frequency                                        | f CLK    |                         | 8          | 16    | 20                | MHz     |
-| External Clock Duty- Cycle                                      | t CLKL   |                         | 40         |       | 60                | %       |
-| External Clock Detection in Cycles                              |          |                         | 4          |       | 8                 |         |
-| External Clock Timeout Detection in Cycles of Internal f CLKOSC |          |                         | 12         |       | 16                |         |
-| External Clock Detection Lower Frequency Threshold              | f CLKLO  |                         | 4          |       |                   | MHz     |
-| SPI TIMINGS                                                     |          |                         |            |       |                   |         |
-| SCK Valid Before or After Change of CSN                         | t CC     |                         | T SCLK     |       |                   | ns      |
-| CSN High Time                                                   | t CSH    |                         | 4 x T CLK  |       |                   | ns      |
-| SCK Low Time                                                    | t CL     |                         | 20         |       |                   | ns      |
-| SCK High Time                                                   | t CH     |                         | 20         |       |                   | ns      |
-| SCK Frequency                                                   | f SCK    |                         |            |       | 10                | MHz     |
-| SDI Setup Time Before SCK Rising Edge                           | t DU     |                         | 10         |       |                   | ns      |
-| SDI Hold Time After SCK Rising Edge                             | t DH     |                         | 10         |       |                   | ns      |
-| Data Out Valid Time After SCK Falling Edge                      | t DO     | V CC_IO = 3.3V          |            | 27    | 40                | ns      |
-| SDI, SCK, and CSN Filter Delay Time                             | t FILT   | Rising and falling edge |            | 10    |                   | ns      |
-| STEP/DIR TIMINGS                                                |          |                         |            |       |                   |         |
-| Step Frequency                                                  | f STEP   | dedge = 1 dedge = 0     |            |       | f CLK /8 f CLK /4 |         |
-| Fullstep Frequency                                              | f FS     |                         |            |       | f CLK /512        |         |
-| STEP High Time                                                  | t SH     |                         | t CLK + 20 |       |                   | ns      |
-| STEP Low Time                                                   | t SL     |                         | t CLK + 20 |       |                   | ns      |
-| DIR/STEP to CLK Setup Time                                      | t SU     |                         | 10         |       |                   | ns      |
-| DIR/STEP to CLK Hold Time                                       | t SH     |                         | 10         |       |                   | ns      |
-| DIR to STEP Setup Time                                          | t SU     |                         | 20         |       |                   | ns      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| CLOCK |  |  |  |  |  |  |
+| Internal Clock Frequency | f CLKOSC |  | 11.9 | 12.5 | 13.2 | MHz |
+| External Clock Frequency | f CLK |  | 8 | 16 | 20 | MHz |
+| External Clock Duty- Cycle | t CLKL |  | 40 |  | 60 | % |
+| External Clock Detection in Cycles |  |  | 4 |  | 8 |  |
+| External Clock Timeout Detection in Cycles of Internal f CLKOSC |  |  | 12 |  | 16 |  |
+| External Clock Detection Lower Frequency Threshold | f CLKLO |  | 4 |  |  | MHz |
+| SPI TIMINGS |  |  |  |  |  |  |
+| SCK Valid Before or After Change of CSN | t CC |  | T SCLK |  |  | ns |
+| CSN High Time | t CSH |  | 4 x T CLK |  |  | ns |
+| SCK Low Time | t CL |  | 20 |  |  | ns |
+| SCK High Time | t CH |  | 20 |  |  | ns |
+| SCK Frequency | f SCK |  |  |  | 10 | MHz |
+| SDI Setup Time Before SCK Rising Edge | t DU |  | 10 |  |  | ns |
+| SDI Hold Time After SCK Rising Edge | t DH |  | 10 |  |  | ns |
+| Data Out Valid Time After SCK Falling Edge | t DO | V CC_IO = 3.3V |  | 27 | 40 | ns |
+| SDI, SCK, and CSN Filter Delay Time | t FILT | Rising and falling edge |  | 10 |  | ns |
+| STEP/DIR TIMINGS |  |  |  |  |  |  |
+| Step Frequency | f STEP | dedge = 1 dedge = 0 |  |  | f CLK /8 f CLK /4 |  |
+| Fullstep Frequency | f FS |  |  |  | f CLK /512 |  |
+| STEP High Time | t SH |  | t CLK + 20 |  |  | ns |
+| STEP Low Time | t SL |  | t CLK + 20 |  |  | ns |
+| DIR/STEP to CLK Setup Time | t SU |  | 10 |  |  | ns |
+| DIR/STEP to CLK Hold Time | t SH |  | 10 |  |  | ns |
+| DIR to STEP Setup Time | t SU |  | 20 |  |  | ns |
 
 ## Electrical Characteristics (continued)
 
 (V S  = 4.5V to 36V, R REF  = from 12kΩ to 24kΩ , Typical Values assume T A  = 25ºC and V S  = 24V, Limits are 100% tested at T A  = +25°C. Limits over the operating temperature range and relevant supply voltage range are guaranteed by design and characterization.)
 
-| PARAMETER                           | SYMBOL                       | CONDITIONS                                                                                                                                                              | MIN                          | TYP                          | MAX                          | UNITS                        |
-|-------------------------------------|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|
-| DIR to STEP HoldTime                | t H                          |                                                                                                                                                                         | 20                           |                              |                              | ns                           |
-| ENCODER TIMING                      | ENCODER TIMING               | ENCODER TIMING                                                                                                                                                          | ENCODER TIMING               | ENCODER TIMING               | ENCODER TIMING               | ENCODER TIMING               |
-| Encoder Counting Frequency          | f CNT                        |                                                                                                                                                                         |                              | < 2/3 f CLK                  | f CLK                        |                              |
-| A/B/N Input Low Time                | t ABNL                       |                                                                                                                                                                         | 3t CLK + 20                  |                              |                              | ns                           |
-| A/B/N Input High Time               | t ABNH                       |                                                                                                                                                                         | 3t CLK + 20                  |                              |                              | ns                           |
-| A/B/N Spike Filtering Time          | t FILTABN                    | Rising and falling edge                                                                                                                                                 | 3t                           | CLK                          |                              |                              |
-| ADC/Analog Input/Temperature        | ADC/Analog Input/Temperature | ADC/Analog Input/Temperature                                                                                                                                            | ADC/Analog Input/Temperature | ADC/Analog Input/Temperature | ADC/Analog Input/Temperature | ADC/Analog Input/Temperature |
-| ADC Resolution                      |                              | 12 bit + sign                                                                                                                                                           |                              | 13                           |                              | Bit                          |
-| Analog Input Voltage Range          | V AIN                        |                                                                                                                                                                         | 0                            |                              | 1.25                         | V                            |
-| Analog Input Leakage                | I AIN,leak                   |                                                                                                                                                                         | -1                           |                              | +1                           | uA                           |
-| Analog Input Frequency              | f AIN                        | Assuming undersampling at AIN is accepted, the AIN input frequency needs to be lower than the given max value for a meaningful ADC conversion for a single ADC channel. |                              |                              | 70                           | kHz                          |
-| Driver Temperature Accuracy         | T DRIVER                     |                                                                                                                                                                         |                              | ±10                          |                              | °C                           |
-| Supply Voltage Measurement Accuracy |                              |                                                                                                                                                                         | -5                           |                              | +5                           | %                            |
-| ADC Sample Rate                     | f SAMPLE, ADC                |                                                                                                                                                                         | f CLK 2048                   | f CLK 2048                   | f CLK 2048                   |                              |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| DIR to STEP HoldTime | t H |  | 20 |  |  | ns |
+| ENCODER TIMING | ENCODER TIMING | ENCODER TIMING | ENCODER TIMING | ENCODER TIMING | ENCODER TIMING | ENCODER TIMING |
+| Encoder Counting Frequency | f CNT |  |  | < 2/3 f CLK | f CLK |  |
+| A/B/N Input Low Time | t ABNL |  | 3t CLK + 20 |  |  | ns |
+| A/B/N Input High Time | t ABNH |  | 3t CLK + 20 |  |  | ns |
+| A/B/N Spike Filtering Time | t FILTABN | Rising and falling edge | 3t | CLK |  |  |
+| ADC/Analog Input/Temperature | ADC/Analog Input/Temperature | ADC/Analog Input/Temperature | ADC/Analog Input/Temperature | ADC/Analog Input/Temperature | ADC/Analog Input/Temperature | ADC/Analog Input/Temperature |
+| ADC Resolution |  | 12 bit + sign |  | 13 |  | Bit |
+| Analog Input Voltage Range | V AIN |  | 0 |  | 1.25 | V |
+| Analog Input Leakage | I AIN,leak |  | -1 |  | +1 | uA |
+| Analog Input Frequency | f AIN | Assuming undersampling at AIN is accepted, the AIN input frequency needs to be lower than the given max value for a meaningful ADC conversion for a single ADC channel. |  |  | 70 | kHz |
+| Driver Temperature Accuracy | T DRIVER |  |  | ±10 |  | °C |
+| Supply Voltage Measurement Accuracy |  |  | -5 |  | +5 | % |
+| ADC Sample Rate | f SAMPLE, ADC |  | f CLK 2048 | f CLK 2048 | f CLK 2048 |  |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
@@ -492,55 +492,55 @@ Package thermal resistances were obtained using the method described in JEDEC sp
 
 ## Pin Description
 
-| PIN            | PIN        | NAME    | FUNCTION                                                                                                                                                             | REF     | TYPE                      |
-|----------------|------------|---------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|---------------------------|
-| TQFN32         | TSSOP38    |         |                                                                                                                                                                      | SUPPLY  |                           |
-| 4              | 10         | AGND    | Analog Ground. Connect to ground plane.                                                                                                                              |         | GND                       |
-| 27, 31         |            | PGND    | Power ground. Connect to ground plane.                                                                                                                               |         | GND                       |
-| 17, 20, 21, 24 | 25, 29, 33 | V S     | Motor supply voltage. Provide filtering capacity near pin with shortest loop to GND plane/exposed pad.                                                               |         | Supply                    |
-| 3              | 9          | V DD1V8 | Output of internal 1.8V regulator. Attach 2.2µF or larger ceramic capacitor to AGND near to pin for best performance.                                                |         | Supply                    |
-| 16             | 23         | V CP    | Charge pump voltage. Tie to V S using 1.0µF capacitor. Connect positive end of capacitor close to V S pin to avoid inductive peaks.                                  |         | Analog Output             |
-| 5              | 11         | V CC_IO | Digital IO supply voltage provided from external source to define circuit IO level. Required for proper voltage level settings on output pins.                       | V CC_IO | Analog Input              |
-| 15             | 22         | CPO     | Charge pump capacitor output.                                                                                                                                        |         | Analog Output             |
-| 14             | 20         | CPI     | Charge pump capacitor input. Tie to CPO using 22nF 50V capacitor.                                                                                                    |         | Analog Output             |
-| 30             | 3          | CLK     | CLK input. Tie to GND using short wire for internal clock or supply external clock. Internal clock-fail over circuit protects against loss of external clock signal. | V CC_IO | Digital Input             |
-| 31             | 5          | STEP    | STEP input.                                                                                                                                                          | V CC_IO | Digital Input             |
-| 32             | 6          | DIR     | Direction input.                                                                                                                                                     | V CC_IO | Digital Input             |
-| 26             | 36         | CSN/AD2 | SPI chip select input (negative active) (UART_EN = 0) or Address input 2 (+4) in UART mode (UART_EN = 1).                                                            | V CC_IO | Digital Input (pull up)   |
-| 27             | 38         | SCK/AD1 | SPI serial clock input (UART_EN = 0) or address input 1 (+2) in UART mode (UART_EN = 1).                                                                             | V CC_IO | Digital Input (pull up)   |
-| 28             | 1          | SDI/AD0 | SPI data input (UART_EN = 0) or address input 0 (+1) in UART mode (UART_EN = 1).                                                                                     | V CC_IO | Digital Input (pull up)   |
-| 29             | 2          | SDO/NAO | SPI data output (three-state) (UART_EN = 0) or next address output (NAO) in UART mode (UART_EN = 1).                                                                 | V CC_IO | Digital Output            |
-| 1              | 7          | IREF    | Analog reference current for current scaling. Provide external resistor to GND.                                                                                      | V CC_IO | Analog Input              |
-| 10             | 16         | UART_EN | Interface selection pin. When tied low, the SPI interface is enabled. When tied high, the UART interface is enabled. Integrated pull-down resistor.                  | V CC_IO | Digital Input (pull down) |
-| 7              | 13         | ENCB    | Encoder B-channel input.                                                                                                                                             | V CC_IO | Digital Input (pull up)   |
+| PIN | PIN | NAME | FUNCTION | REF | TYPE |
+| - | - | - | - | - | - |
+| TQFN32 | TSSOP38 |  |  | SUPPLY |  |
+| 4 | 10 | AGND | Analog Ground. Connect to ground plane. |  | GND |
+| 27, 31 |  | PGND | Power ground. Connect to ground plane. |  | GND |
+| 17, 20, 21, 24 | 25, 29, 33 | V S | Motor supply voltage. Provide filtering capacity near pin with shortest loop to GND plane/exposed pad. |  | Supply |
+| 3 | 9 | V DD1V8 | Output of internal 1.8V regulator. Attach 2.2µF or larger ceramic capacitor to AGND near to pin for best performance. |  | Supply |
+| 16 | 23 | V CP | Charge pump voltage. Tie to V S using 1.0µF capacitor. Connect positive end of capacitor close to V S pin to avoid inductive peaks. |  | Analog Output |
+| 5 | 11 | V CC_IO | Digital IO supply voltage provided from external source to define circuit IO level. Required for proper voltage level settings on output pins. | V CC_IO | Analog Input |
+| 15 | 22 | CPO | Charge pump capacitor output. |  | Analog Output |
+| 14 | 20 | CPI | Charge pump capacitor input. Tie to CPO using 22nF 50V capacitor. |  | Analog Output |
+| 30 | 3 | CLK | CLK input. Tie to GND using short wire for internal clock or supply external clock. Internal clock-fail over circuit protects against loss of external clock signal. | V CC_IO | Digital Input |
+| 31 | 5 | STEP | STEP input. | V CC_IO | Digital Input |
+| 32 | 6 | DIR | Direction input. | V CC_IO | Digital Input |
+| 26 | 36 | CSN/AD2 | SPI chip select input (negative active) (UART_EN = 0) or Address input 2 (+4) in UART mode (UART_EN = 1). | V CC_IO | Digital Input (pull up) |
+| 27 | 38 | SCK/AD1 | SPI serial clock input (UART_EN = 0) or address input 1 (+2) in UART mode (UART_EN = 1). | V CC_IO | Digital Input (pull up) |
+| 28 | 1 | SDI/AD0 | SPI data input (UART_EN = 0) or address input 0 (+1) in UART mode (UART_EN = 1). | V CC_IO | Digital Input (pull up) |
+| 29 | 2 | SDO/NAO | SPI data output (three-state) (UART_EN = 0) or next address output (NAO) in UART mode (UART_EN = 1). | V CC_IO | Digital Output |
+| 1 | 7 | IREF | Analog reference current for current scaling. Provide external resistor to GND. | V CC_IO | Analog Input |
+| 10 | 16 | UART_EN | Interface selection pin. When tied low, the SPI interface is enabled. When tied high, the UART interface is enabled. Integrated pull-down resistor. | V CC_IO | Digital Input (pull down) |
+| 7 | 13 | ENCB | Encoder B-channel input. | V CC_IO | Digital Input (pull up) |
 
 ## Pin Description (continued)
 
-| PIN    | PIN     | NAME     | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | REF     | TYPE                     |
-|--------|---------|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|--------------------------|
-| TQFN32 | TSSOP38 |          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | SUPPLY  |                          |
-| 8      | 14      | ENCA     | Encoder A-channel input.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | V CC_IO | Digital Input (pull up)  |
-| 6      | 12      | ENCN     | Encoder N-channel input.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | V CC_IO | Digital Input (pull up)  |
-| 9      | 15      | DRV_ENN  | Enable input. The power stage becomes switched off (all motor outputs floating) when this pin becomes driven to a high level.                                                                                                                                                                                                                                                                                                                                                                           | V CC_IO | Digital Input (pull up)  |
-| 11     | 17      | DIAG0    | Diagnostics output DIAG0. Use external pullup resistor in open-drain mode. In system reset state this pin is actively pulled low to indicate reset condition to external controller.                                                                                                                                                                                                                                                                                                                    | V CC_IO | Digital Output           |
-| 12     | 18      | DIAG1/SW | Diagnostics output DIAG1. Use external pullup resistor in open drain mode. Single wire I/O in UART mode.                                                                                                                                                                                                                                                                                                                                                                                                | V CC_IO | Digital IO               |
-| 25     | 35      | SLEEPN   | Low active power down input/reset input. Apply a continuous low level to bring the device to sleep mode. SLEEPN has an internal pull-down. If not used connect to V S or V CC_IO (this is a high voltage pin). Once the IC returns from sleep mode/reset, it must be reconfigured before being used again. Register content is not stored during sleep mode. While re-configuring the IC it is advised to still hold the bridge drivers disabled with DRV_ENN. Do not use while at high motor velocity! | V S     | Analog Input (pull down) |
-| 19     | 28      | OUT2B    | Motor coil B output 2                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | V S     | Analog Output            |
-| 18     | 26      | OUT1B    | Motor coil B output 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | V S     | Analog Output            |
-| 22     | 30      | OUT2A    | Motor coil A output 2                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | V S     | Analog Output            |
-| 23     | 32      | OUT1A    | Motor coil A output 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | V S     | Analog Output            |
-| EP     | EP      | GND      | Exposed die pad. Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. Serves as GND pin for power stage and internal circuitry.                                                                                                                                                                                                                                                                                                                 |         | GND                      |
+| PIN | PIN | NAME | FUNCTION | REF | TYPE |
+| - | - | - | - | - | - |
+| TQFN32 | TSSOP38 |  |  | SUPPLY |  |
+| 8 | 14 | ENCA | Encoder A-channel input. | V CC_IO | Digital Input (pull up) |
+| 6 | 12 | ENCN | Encoder N-channel input. | V CC_IO | Digital Input (pull up) |
+| 9 | 15 | DRV_ENN | Enable input. The power stage becomes switched off (all motor outputs floating) when this pin becomes driven to a high level. | V CC_IO | Digital Input (pull up) |
+| 11 | 17 | DIAG0 | Diagnostics output DIAG0. Use external pullup resistor in open-drain mode. In system reset state this pin is actively pulled low to indicate reset condition to external controller. | V CC_IO | Digital Output |
+| 12 | 18 | DIAG1/SW | Diagnostics output DIAG1. Use external pullup resistor in open drain mode. Single wire I/O in UART mode. | V CC_IO | Digital IO |
+| 25 | 35 | SLEEPN | Low active power down input/reset input. Apply a continuous low level to bring the device to sleep mode. SLEEPN has an internal pull-down. If not used connect to V S or V CC_IO (this is a high voltage pin). Once the IC returns from sleep mode/reset, it must be reconfigured before being used again. Register content is not stored during sleep mode. While re-configuring the IC it is advised to still hold the bridge drivers disabled with DRV_ENN. Do not use while at high motor velocity! | V S | Analog Input (pull down) |
+| 19 | 28 | OUT2B | Motor coil B output 2 | V S | Analog Output |
+| 18 | 26 | OUT1B | Motor coil B output 1 | V S | Analog Output |
+| 22 | 30 | OUT2A | Motor coil A output 2 | V S | Analog Output |
+| 23 | 32 | OUT1A | Motor coil A output 1 | V S | Analog Output |
+| EP | EP | GND | Exposed die pad. Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. Serves as GND pin for power stage and internal circuitry. |  | GND |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
 ## Pin Description (continued)
 
-| PIN    | PIN               | NAME   | FUNCTION                                                                                                                                                                                                         | REF     | TYPE                        |
-|--------|-------------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-----------------------------|
-| TQFN32 | TSSOP38           |        |                                                                                                                                                                                                                  | SUPPLY  |                             |
-| -      | 4, 21, 24, 34, 37 | N.C.   | No internal connection. Leave this pin open or tie it to GND for improved cooling.                                                                                                                               |         | N.C.                        |
-| 13     | 19                | OV     | Overvoltage indicator output (open-drain) with programmable threshold voltage. Attach external MOSFET with load resistor to limit supply voltage. External pullup resistor required. Updated by ADC with f CLK . | V CC_IO | Digital Output (open drain) |
-| 2      | 8                 | AIN    | 2048 General-purpose analog input measured with internal ADC with f CLK 2048 . Input range 0 to 1.25V. Value available via SPI/UART.                                                                             | V CC_IO | Analog Input                |
+| PIN | PIN | NAME | FUNCTION | REF | TYPE |
+| - | - | - | - | - | - |
+| TQFN32 | TSSOP38 |  |  | SUPPLY |  |
+| - | 4, 21, 24, 34, 37 | N.C. | No internal connection. Leave this pin open or tie it to GND for improved cooling. |  | N.C. |
+| 13 | 19 | OV | Overvoltage indicator output (open-drain) with programmable threshold voltage. Attach external MOSFET with load resistor to limit supply voltage. External pullup resistor required. Updated by ADC with f CLK . | V CC_IO | Digital Output (open drain) |
+| 2 | 8 | AIN | 2048 General-purpose analog input measured with internal ADC with f CLK 2048 . Input range 0 to 1.25V. Value available via SPI/UART. | V CC_IO | Analog Input |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
@@ -574,13 +574,13 @@ Figure 2. Block Diagram with Typical External Components
 
 The TMC2240 implements advanced features which are exclusive to ADI-Trinamic products. These features contribute toward greater precision, greater energy efficiency, higher reliability, smoother motion, and cooler operation in many stepper motor applications.
 
-| StealthChop2   | No-noise, high-precision chopper algorithm for inaudible motion and standstill of the motor                          |
-|----------------|----------------------------------------------------------------------------------------------------------------------|
-| SpreadCycle    | High-precision cycle-by-cycle current control for highest dynamic movements                                          |
-| StallGuard2    | Sensorless stall detection and mechanical load measurement                                                           |
-| StallGuard4    | Sensorless homing safes end switches and warns in case of motor overload                                             |
-| CoolStep       | Active peak current control based on StallGuard feedback for best efficiency and lowest motor and driver temperature |
-| MicroPlyer     | Microstep interpolator to run at full 256 microstepping with low resolution step input                               |
+| StealthChop2 | No-noise, high-precision chopper algorithm for inaudible motion and standstill of the motor |
+| - | - |
+| SpreadCycle | High-precision cycle-by-cycle current control for highest dynamic movements |
+| StallGuard2 | Sensorless stall detection and mechanical load measurement |
+| StallGuard4 | Sensorless homing safes end switches and warns in case of motor overload |
+| CoolStep | Active peak current control based on StallGuard feedback for best efficiency and lowest motor and driver temperature |
+| MicroPlyer | Microstep interpolator to run at full 256 microstepping with low resolution step input |
 
 In  addition  to  these  performance  enhancements,  ADI-Trinamic  motor  drivers  offer  safeguards  to  detect  and  protect against  shorted  outputs,  output  open-circuit,  overtemperature,  and  undervoltage  conditions  to  enhance  safety  and recovery from equipment malfunctions.
 
@@ -672,14 +672,14 @@ All registers are readable, most of them are read write, some read only, and som
 
 ## Table 1. SPI Datagram Structure
 
-| MSB ( TRANSMITTED FIRST)                    | MSB ( TRANSMITTED FIRST)                    | MSB ( TRANSMITTED FIRST)   | MSB ( TRANSMITTED FIRST)   | 40 BIT                 | 40 BIT                 | LSB (TRANSMITTED LAST)   | LSB (TRANSMITTED LAST)   | LSB (TRANSMITTED LAST)   | LSB (TRANSMITTED LAST)   |
-|---------------------------------------------|---------------------------------------------|----------------------------|----------------------------|------------------------|------------------------|--------------------------|--------------------------|--------------------------|--------------------------|
-| 39 ... 0                                    | 39 ... 0                                    | 39 ... 0                   | 39 ... 0                   | 39 ... 0               | 39 ... 0               | 39 ... 0                 | 39 ... 0                 | 39 ... 0                 | 39 ... 0                 |
-| write: 8 bit address read: 8 bit SPI status | write: 8 bit address read: 8 bit SPI status | read/write 32 bit data     | read/write 32 bit data     | read/write 32 bit data | read/write 32 bit data | read/write 32 bit data   | read/write 32 bit data   | read/write 32 bit data   | read/write 32 bit data   |
-| 39 ... 32                                   | 39 ... 32                                   | 31 ... 0                   | 31 ... 0                   | 31 ... 0               | 31 ... 0               | 31 ... 0                 | 31 ... 0                 | 31 ... 0                 | 31 ... 0                 |
-| write to RW + 7 bit address read from       | write to RW + 7 bit address read from       |                            |                            |                        |                        | 8 bit data               | 8 bit data               | 8 bit data               | 8 bit data               |
-| SPI status 39 / 38 ... 32                   | SPI status 39 / 38 ... 32                   | 31 ... 24                  | 31 ... 24                  | 23 ... 16              | 23 ... 16              | 15 ... 8                 | 15 ... 8                 | 7 ... 0                  | 7 ... 0                  |
-| W                                           | 38...32                                     | 31...28                    | 27...24                    | 23...20                | 19...16                | 15...12                  | 11...8                   | 7...4                    | 3...0                    |
+| MSB ( TRANSMITTED FIRST) | MSB ( TRANSMITTED FIRST) | MSB ( TRANSMITTED FIRST) | MSB ( TRANSMITTED FIRST) | 40 BIT | 40 BIT | LSB (TRANSMITTED LAST) | LSB (TRANSMITTED LAST) | LSB (TRANSMITTED LAST) | LSB (TRANSMITTED LAST) |
+| - | - | - | - | - | - | - | - | - | - |
+| 39 ... 0 | 39 ... 0 | 39 ... 0 | 39 ... 0 | 39 ... 0 | 39 ... 0 | 39 ... 0 | 39 ... 0 | 39 ... 0 | 39 ... 0 |
+| write: 8 bit address read: 8 bit SPI status | write: 8 bit address read: 8 bit SPI status | read/write 32 bit data | read/write 32 bit data | read/write 32 bit data | read/write 32 bit data | read/write 32 bit data | read/write 32 bit data | read/write 32 bit data | read/write 32 bit data |
+| 39 ... 32 | 39 ... 32 | 31 ... 0 | 31 ... 0 | 31 ... 0 | 31 ... 0 | 31 ... 0 | 31 ... 0 | 31 ... 0 | 31 ... 0 |
+| write to RW + 7 bit address read from | write to RW + 7 bit address read from |  |  |  |  | 8 bit data | 8 bit data | 8 bit data | 8 bit data |
+| SPI status 39 / 38 ... 32 | SPI status 39 / 38 ... 32 | 31 ... 24 | 31 ... 24 | 23 ... 16 | 23 ... 16 | 15 ... 8 | 15 ... 8 | 7 ... 0 | 7 ... 0 |
+| W | 38...32 | 31...28 | 27...24 | 23...20 | 19...16 | 15...12 | 11...8 | 7...4 | 3...0 |
 
 ## Selection of Write/Read (WRITE\_notREAD)
 
@@ -699,12 +699,12 @@ For a read access to the register ( XACTUAL ) with the address 0x21, the address
 
 ## Table 2. SPI Read/Write Example Flow
 
-| ACTION                  | DATA SENT TO TMC2240   | DATA RECEIVED FROM TMC2240   |
-|-------------------------|------------------------|------------------------------|
-| read XACTUAL            | 0x2100000000           | 0xSS & unused data*          |
-| read XACTUAL            | 0x2100000000           | 0xSS & XACTUAL               |
-| write VMAX = 0x00ABCDEF | 0xA700ABCDEF           | 0xSS & XACTUAL               |
-| write VMAX = 0x00123456 | 0xA700123456           | 0xSS00ABCDEF                 |
+| ACTION | DATA SENT TO TMC2240 | DATA RECEIVED FROM TMC2240 |
+| - | - | - |
+| read XACTUAL | 0x2100000000 | 0xSS & unused data* |
+| read XACTUAL | 0x2100000000 | 0xSS & XACTUAL |
+| write VMAX = 0x00ABCDEF | 0xA700ABCDEF | 0xSS & XACTUAL |
+| write VMAX = 0x00123456 | 0xA700123456 | 0xSS00ABCDEF |
 
 ## SPI Status Bits Transferred with Each Datagram Read Back
 
@@ -712,13 +712,13 @@ New status information becomes latched at the end of each access and is availabl
 
 ## Table 3. SPI\_STATUS - Status Flags Transmitted with Each SPI Access in Bits 39 to 32
 
-| BIT   | NAME         | COMMENT                                                                   |
-|-------|--------------|---------------------------------------------------------------------------|
-| 7:4   | don't care   | not used in TMC2240                                                       |
-| 3     | standstill   | DRV_STATUS [31] - 1: Signals motor stand still                            |
-| 2     | sg2          | DRV_STATUS [24] - 1: Signals StallGuard flag active                       |
-| 1     | driver_error | GSTAT [1] - 1: Signals driver 1 driver error (clear by reading GSTAT )    |
-| 0     | reset_flag   | GSTAT [0] - 1: Signals, that a reset has occurred (clear by reading GSTAT |
+| BIT | NAME | COMMENT |
+| - | - | - |
+| 7:4 | don't care | not used in TMC2240 |
+| 3 | standstill | DRV_STATUS [31] - 1: Signals motor stand still |
+| 2 | sg2 | DRV_STATUS [24] - 1: Signals StallGuard flag active |
+| 1 | driver_error | GSTAT [1] - 1: Signals driver 1 driver error (clear by reading GSTAT ) |
+| 0 | reset_flag | GSTAT [0] - 1: Signals, that a reset has occurred (clear by reading GSTAT |
 
 ## Data Alignment
 
@@ -763,13 +763,13 @@ The UART single-wire interface allows control of the TMC2240 with any microcontr
 
 ## Table 4. UART Write Access Datagram Structure
 
-| EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   |
-|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|
-| 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  | 0 …63                                                  |
-| sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | 8 bit node address                                     | 8 bit node address                                     | RW + 7 bit register addr.                              | RW + 7 bit register addr.                              | RW + 7 bit register addr.                              | RW + 7 bit register addr.                              | 32 bit data                                            | 32 bit data                                            |                                                        |                                                        | CRC                                                    | CRC                                                    |                                                        |
-| 0…7                                                    | 0…7                                                    | 0…7                                                    | 0…7                                                    | 0…7                                                    | 0…7                                                    | 8…15                                                   | 8…15                                                   |                                                        |                                                        |                                                        | 16…23                                                  | 16…23                                                  | 24…55                                                  | 24…55                                                  | 56…63                                                  | 56…63                                                  | 56…63                                                  |                                                        |
-| 1                                                      | 0                                                      | 1                                                      | 0                                                      | Reserved (don't cares but included in CRC) NODEADDR    | Reserved (don't cares but included in CRC) NODEADDR    | Reserved (don't cares but included in CRC) NODEADDR    | Reserved (don't cares but included in CRC) NODEADDR    | register address                                       | register address                                       | register address                                       | 1                                                      | data bytes 3, 2, 1, 0 (high to low byte)               | data bytes 3, 2, 1, 0 (high to low byte)               | data bytes 3, 2, 1, 0 (high to low byte)               | CRC                                                    | CRC                                                    | CRC                                                    |                                                        |
-| 0                                                      | 1                                                      | 2                                                      | 3                                                      | 5                                                      | 6                                                      | 7                                                      | 8                                                      | …                                                      | 16                                                     | …                                                      | 23                                                     | 24                                                     | …                                                      | 55                                                     | 56                                                     | …                                                      | 63                                                     |                                                        |
+| EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 | 0 …63 |
+| sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | 8 bit node address | 8 bit node address | RW + 7 bit register addr. | RW + 7 bit register addr. | RW + 7 bit register addr. | RW + 7 bit register addr. | 32 bit data | 32 bit data |  |  | CRC | CRC |  |
+| 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 8…15 | 8…15 |  |  |  | 16…23 | 16…23 | 24…55 | 24…55 | 56…63 | 56…63 | 56…63 |  |
+| 1 | 0 | 1 | 0 | Reserved (don't cares but included in CRC) NODEADDR | Reserved (don't cares but included in CRC) NODEADDR | Reserved (don't cares but included in CRC) NODEADDR | Reserved (don't cares but included in CRC) NODEADDR | register address | register address | register address | 1 | data bytes 3, 2, 1, 0 (high to low byte) | data bytes 3, 2, 1, 0 (high to low byte) | data bytes 3, 2, 1, 0 (high to low byte) | CRC | CRC | CRC |  |
+| 0 | 1 | 2 | 3 | 5 | 6 | 7 | 8 | … | 16 | … | 23 | 24 | … | 55 | 56 | … | 63 |  |
 
 A sync nibble precedes each transmission to and from the TMC2240 and is embedded into the first transmitted byte, followed by an addressing byte. Each transmission allows a synchronization of the internal baud rate divider to the UART host clock. The actual baud rate is adapted and variations of the internal clock frequency are compensated. Thus, the baud rate can be freely chosen within the valid range. Each transmitted byte starts with a start bit (logic 0, low level on DIAG1/SW) and ends with a stop bit (logic 1, high level on DIAG1/SW). The bit time is calculated by measuring the time from the beginning of start bit (1 to 0 transition) to the end of the sync frame (1 to 0 transition from bit 2 to bit 3). All data
 
@@ -793,12 +793,12 @@ Each accepted write  datagram  becomes acknowledged by the receiver by increment
 
 ## Table 5. UART Read Access Request Datagram Structure
 
-| EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   |
-|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|
-| sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | 8 bit node address                                     | 8 bit node address                                     | 8 bit node address                                     | RW + 7 bit register address                            | RW + 7 bit register address                            | RW + 7 bit register address                            | CRC                                                    | CRC                                                    | CRC                                                    |                                                        |                                                        |
-| 0...7                                                  | 0...7                                                  | 0...7                                                  | 0...7                                                  | 0...7                                                  | 0...7                                                  | 8…15                                                   | 8…15                                                   | 8…15                                                   | 16…23                                                  | 16…23                                                  | 16…23                                                  | 24…31                                                  | 24…31                                                  | 24…31                                                  |                                                        |                                                        |
-| 1                                                      | 0                                                      | 1                                                      | 0                                                      | Reserved (don't cares but included in CRC)             |                                                        | NODEADDR                                               | NODEADDR                                               | NODEADDR                                               | register address                                       | register address                                       | 0                                                      | CRC                                                    | CRC                                                    | CRC                                                    |                                                        |                                                        |
-| 0                                                      | 1                                                      | 2                                                      | 3                                                      | 4 5 6                                                  | 7                                                      | 8                                                      | …                                                      | 15                                                     | 16                                                     | …                                                      | 23                                                     | 24                                                     | …                                                      | 31                                                     |                                                        |                                                        |
+| EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | 8 bit node address | 8 bit node address | 8 bit node address | RW + 7 bit register address | RW + 7 bit register address | RW + 7 bit register address | CRC | CRC | CRC |  |  |
+| 0...7 | 0...7 | 0...7 | 0...7 | 0...7 | 0...7 | 8…15 | 8…15 | 8…15 | 16…23 | 16…23 | 16…23 | 24…31 | 24…31 | 24…31 |  |  |
+| 1 | 0 | 1 | 0 | Reserved (don't cares but included in CRC) |  | NODEADDR | NODEADDR | NODEADDR | register address | register address | 0 | CRC | CRC | CRC |  |  |
+| 0 | 1 | 2 | 3 | 4 5 6 | 7 | 8 | … | 15 | 16 | … | 23 | 24 | … | 31 |  |  |
 
 The read access request datagram structure is identical to the write access datagram structure, but uses a lower number of user bits. Its function is the addressing of the UART node and the transmission of the desired register address for the read access. The TMC2240 responds with the same baud rate as the UART host uses for the read request.
 
@@ -806,14 +806,14 @@ In order to ensure a clean bus transition from the host to the node, the TMC2240
 
 ## Table 6. UART Read Access Reply Datagram Structure
 
-| EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST   |
-|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|
-| 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            | 0 ...... 63                                            |
-| sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | sync + reserved                                        | 8 bit node address                                     | 8 bit node address                                     | 8 bit node address                                     | RW + 7 bit register addr.                              | 32 bit data                                            | 32 bit data                                            | 32 bit data                                            | CRC                                                    | CRC                                                    | CRC                                                    | CRC                                                    |                                                        |                                                        |                                                        |
-| 0…7                                                    | 0…7                                                    | 0…7                                                    | 0…7                                                    | 0…7                                                    | 0…7                                                    | 8…15                                                   | 8…15                                                   | 8…15                                                   | 16…23                                                  | 24…55                                                  | 24…55                                                  | 24…55                                                  | 56…63                                                  | 56…63                                                  | 56…63                                                  | 56…63                                                  |                                                        |                                                        |                                                        |
-| 1                                                      | 0                                                      | 1                                                      | 0                                                      | reserved (0)                                           | reserved (0)                                           | 0xFF                                                   | 0xFF                                                   | 0xFF                                                   | register address                                       | 0                                                      | data bytes 3, 2, 1, 0 (high to low byte)               | data bytes 3, 2, 1, 0 (high to low byte)               | data bytes 3, 2, 1, 0 (high to low byte)               | CRC                                                    | CRC                                                    | CRC                                                    |                                                        |                                                        |                                                        |
-| 0                                                      |                                                        |                                                        |                                                        | 5                                                      | 6                                                      | 7                                                      | 8                                                      |                                                        | 15                                                     | 23                                                     | 24                                                     | …                                                      | 55                                                     | 56                                                     | …                                                      | 63                                                     |                                                        |                                                        |                                                        |
-|                                                        | 1                                                      | 2                                                      | 3                                                      |                                                        |                                                        |                                                        |                                                        | …                                                      |                                                        |                                                        |                                                        |                                                        |                                                        |                                                        |                                                        |                                                        |                                                        |                                                        |                                                        |
+| EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST | EACH BYTE IS LSB…MSB, HIGHEST BYTE TRANSMITTED FIRST |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 | 0 ...... 63 |
+| sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | sync + reserved | 8 bit node address | 8 bit node address | 8 bit node address | RW + 7 bit register addr. | 32 bit data | 32 bit data | 32 bit data | CRC | CRC | CRC | CRC |  |  |  |
+| 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 0…7 | 8…15 | 8…15 | 8…15 | 16…23 | 24…55 | 24…55 | 24…55 | 56…63 | 56…63 | 56…63 | 56…63 |  |  |  |
+| 1 | 0 | 1 | 0 | reserved (0) | reserved (0) | 0xFF | 0xFF | 0xFF | register address | 0 | data bytes 3, 2, 1, 0 (high to low byte) | data bytes 3, 2, 1, 0 (high to low byte) | data bytes 3, 2, 1, 0 (high to low byte) | CRC | CRC | CRC |  |  |  |
+| 0 |  |  |  | 5 | 6 | 7 | 8 |  | 15 | 23 | 24 | … | 55 | 56 | … | 63 |  |  |  |
+|  | 1 | 2 | 3 |  |  |  |  | … |  |  |  |  |  |  |  |  |  |  |  |
 
 The read response is sent to the UART host using address code %11111111. The transmitter becomes switched inactive four bit times after the last bit is sent.
 
@@ -847,13 +847,13 @@ The UART interface on the TMC2240 comprises five signals. In UART mode, each nod
 
 ## Table 7. TMC2240 UART Interface Signals
 
-| SIGNAL   | DESCRIPTION                                                              |
-|----------|--------------------------------------------------------------------------|
-| DIAG1/SW | Data input and output                                                    |
-| CSN/AD2  | Bit 2 of UART address increment (+4)                                     |
-| SCK/AD1  | Bit 1 of UART address increment (+2)                                     |
-| SDI/AD0  | Bit 0 of UART address increment (+1), tie to NAO of previous IC in chain |
-| SDO/NAO  | NAO pin for chained sequential addressing scheme (reset default = high)  |
+| SIGNAL | DESCRIPTION |
+| - | - |
+| DIAG1/SW | Data input and output |
+| CSN/AD2 | Bit 2 of UART address increment (+4) |
+| SCK/AD1 | Bit 1 of UART address increment (+2) |
+| SDI/AD0 | Bit 0 of UART address increment (+1), tie to NAO of previous IC in chain |
+| SDO/NAO | NAO pin for chained sequential addressing scheme (reset default = high) |
 
 ## Addressing Multiple Nodes
 
@@ -877,13 +877,13 @@ Figure 5. UART Daisy-Chaining Example
 
 ## Table 8. UART Example for Addressing up to 255 Nodes
 
-| PHASE              | NODE #1                              | NODE #2                              | NODE #3                              |
-|--------------------|--------------------------------------|--------------------------------------|--------------------------------------|
-| Addressing phase 1 | address 0, NAO is high               | address 1                            | address 1                            |
-| Addressing phase 2 | program to address 254 & set NAO low | address 0, NAO is high               | address 1                            |
-| Addressing phase 3 | address 254                          | program to address 253 & set NAO low | address 0                            |
-| Addressing phase 4 | address 254                          | address 253                          | program to address 252 & set NAO low |
-| Addressing phase x | continue procedure                   |                                      |                                      |
+| PHASE | NODE #1 | NODE #2 | NODE #3 |
+| - | - | - | - |
+| Addressing phase 1 | address 0, NAO is high | address 1 | address 1 |
+| Addressing phase 2 | program to address 254 & set NAO low | address 0, NAO is high | address 1 |
+| Addressing phase 3 | address 254 | program to address 253 & set NAO low | address 0 |
+| Addressing phase 4 | address 254 | address 253 | program to address 252 & set NAO low |
+| Addressing phase x | continue procedure |  |  |
 
 ## Step/Direction Interface
 
@@ -927,20 +927,20 @@ current (table entry 0, 0°) as well as full current (90°) within the step tabl
 
 ## Table 9. Fullstep/Half Step Lookup Table Values for Phase A/B Coil Currents
 
-| STEP POSITION   |   TABLE POSITION | CURRENT COIL A   | CURRENT COIL B   |
-|-----------------|------------------|------------------|------------------|
-| Half step 0     |               64 | 38.3%            | 92.4%            |
-| Fullstep 0      |              128 | 70.7%            | 70.7%            |
-| Half step 1     |              192 | 92.4%            | 38.3%            |
-| Half step 2     |              320 | 92.4%            | -38.3%           |
-| Fullstep 1      |              384 | 70.7%            | -70.7%           |
-| Half step 3     |              448 | 38.3%            | -92.4%           |
-| Half step 4     |              576 | -38.3%           | -92.4%           |
-| Fullstep 2      |              640 | -70.7%           | -70.7%           |
-| Half step 5     |              704 | -92.4%           | -38.3%           |
-| Half step 6     |              832 | -92.4%           | 38.3%            |
-| Fullstep 3      |              896 | -70.7%           | 70.7%            |
-| Half step 7     |              960 | -38.3%           | 92.4%            |
+| STEP POSITION | TABLE POSITION | CURRENT COIL A | CURRENT COIL B |
+| - | - | - | - |
+| Half step 0 | 64 | 38.3% | 92.4% |
+| Fullstep 0 | 128 | 70.7% | 70.7% |
+| Half step 1 | 192 | 92.4% | 38.3% |
+| Half step 2 | 320 | 92.4% | -38.3% |
+| Fullstep 1 | 384 | 70.7% | -70.7% |
+| Half step 3 | 448 | 38.3% | -92.4% |
+| Half step 4 | 576 | -38.3% | -92.4% |
+| Fullstep 2 | 640 | -70.7% | -70.7% |
+| Half step 5 | 704 | -92.4% | -38.3% |
+| Half step 6 | 832 | -92.4% | 38.3% |
+| Fullstep 3 | 896 | -70.7% | 70.7% |
+| Half step 7 | 960 | -38.3% | 92.4% |
 
 ## MicroPlyer Step Interpolator and Standstill Detection
 
@@ -972,16 +972,16 @@ StealthChop2 integrates an automatic tuning (AT) procedure, which adapts the mos
 
 ## Table 10. Constraints and Requirements for StealthChop2 Autotuning AT#1 and AT#2
 
-| STEP   | PARAMETER CONDITIONS   | REQUIRED DURATION   |
-|--------|------------------------|---------------------|
+| STEP | PARAMETER CONDITIONS | REQUIRED DURATION |
+| - | - | - |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
 ## Table 10. Constraints and Requirements for StealthChop2 Autotuning AT#1 and AT#2 (continued)
 
-| AT#1   | PWM_ OFS_AUTO   | ● Motor in standstill and actual current scale ( CS ) is identical to run current ( IRUN ). ● If standstill reduction is enabled, an initial step pulse switches the drive back to run current, or set IHOLD to IRUN . ● Pin V S at operating level.                                                | ≤ 2 20 + 2 x 2 18 t CLK , ≤ 130ms (with internal clock)                                                                                                                         |
-|--------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| AT#2   | PWM_ GRAD_AUTO  | ● Move motor at a velocity, where a significant amount of back EMF is generated and where the full run current can be reached. Conditions: ● 1.5 x PWM_OFS_AUTO x ( IRUN +1)/32 < PWM_SCALE_SUM < 4 x PWM_OFS_AUTO x ( IRUN +1)/32 ● PWM_SCALE_SUM < 255 Hint : A typical range is 60RPM to 300RPM. | 8 fullsteps are required for a change of ±1. For a typical motor with PWM_GRAD_AUTO optimum at 50 or less, up to 400 fullsteps are required when starting from default value 0. |
+| AT#1 | PWM_ OFS_AUTO | ● Motor in standstill and actual current scale ( CS ) is identical to run current ( IRUN ). ● If standstill reduction is enabled, an initial step pulse switches the drive back to run current, or set IHOLD to IRUN . ● Pin V S at operating level. | ≤ 2 20 + 2 x 2 18 t CLK , ≤ 130ms (with internal clock) |
+| - | - | - | - |
+| AT#2 | PWM_ GRAD_AUTO | ● Move motor at a velocity, where a significant amount of back EMF is generated and where the full run current can be reached. Conditions: ● 1.5 x PWM_OFS_AUTO x ( IRUN +1)/32 < PWM_SCALE_SUM < 4 x PWM_OFS_AUTO x ( IRUN +1)/32 ● PWM_SCALE_SUM < 255 Hint : A typical range is 60RPM to 300RPM. | 8 fullsteps are required for a change of ±1. For a typical motor with PWM_GRAD_AUTO optimum at 50 or less, up to 400 fullsteps are required when starting from default value 0. |
 
 ## Hint :
 
@@ -1017,20 +1017,20 @@ Figure 9. StealthChop2 Automatic Tuning Procedure
 
 ## Table 11. Choice of PWM Frequency for StealthChop2 (Bold Font = Recommended)
 
-| CLOCK FREQUENCY f CLK   | PWM_FREQ = %00 f PWM = 2/1024 f CLK   | PWM_FREQ = %01 f PWM = 2/683 f CLK   | PWM_FREQ = %10 f PWM = 2/512 f CLK   | PWM_FREQ = %11 f PWM = 2/410 f CLK   |
-|-------------------------|---------------------------------------|--------------------------------------|--------------------------------------|--------------------------------------|
-| 20MHz                   | 39.1kHz                               | 58.1kHz                              | 78.1kHz                              | 97.6kHz                              |
-| 18MHz                   | 35.2kHz                               | 52.7kHz                              | 70.3kHz                              | 87.8kHz                              |
-| 16MHz                   | 31.3kHz                               | 46.9kHz                              | 62.5kHz                              | 78.0kHz                              |
+| CLOCK FREQUENCY f CLK | PWM_FREQ = %00 f PWM = 2/1024 f CLK | PWM_FREQ = %01 f PWM = 2/683 f CLK | PWM_FREQ = %10 f PWM = 2/512 f CLK | PWM_FREQ = %11 f PWM = 2/410 f CLK |
+| - | - | - | - | - |
+| 20MHz | 39.1kHz | 58.1kHz | 78.1kHz | 97.6kHz |
+| 18MHz | 35.2kHz | 52.7kHz | 70.3kHz | 87.8kHz |
+| 16MHz | 31.3kHz | 46.9kHz | 62.5kHz | 78.0kHz |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
 ## Table 11. Choice of PWM Frequency for StealthChop2 (Bold Font = Recommended) (continued)
 
-| 12.5MHz (internal)   | 24.4kHz   | 36.6kHz   | 48.8kHz   | 61.0kHz   |
-|----------------------|-----------|-----------|-----------|-----------|
-| 10MHz                | 19.5kHz   | 29.3kHz   | 39.1kHz   | 48.8kHz   |
-| 8MHz                 | 15.6kHz   | 23.4kHz   | 31.2kHz   | 39.0kHz   |
+| 12.5MHz (internal) | 24.4kHz | 36.6kHz | 48.8kHz | 61.0kHz |
+| - | - | - | - | - |
+| 10MHz | 19.5kHz | 29.3kHz | 39.1kHz | 48.8kHz |
+| 8MHz | 15.6kHz | 23.4kHz | 31.2kHz | 39.0kHz |
 
 ## StealthChop2 Current Regulator
 
@@ -1207,46 +1207,46 @@ The following table contains all parameters related to the StealthChop2 chopper 
 
 ## Table 12. Parameters Controlling StealthChop2
 
-| PARAMETER          | DESCRIPTION                                                                                                                                                                     | SETTING    | COMMENT                                                                                                                       |
-|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|-------------------------------------------------------------------------------------------------------------------------------|
-| en_pwm_ mode       | General enable for use of StealthChop2 (register GCONF). Default = 0                                                                                                            | 0          | StealthChop2 disabled. SpreadCycle active.                                                                                    |
-| en_pwm_ mode       | General enable for use of StealthChop2 (register GCONF). Default = 0                                                                                                            | 1          | StealthChop2 enabled (depending on velocity thresholds). Enable only while in stand-still and at IHOLD= nominal IRUN current. |
-| pwm_meas_sd_enable | Control of current measurement during slow decay phase. Default = 0                                                                                                             | 0          | Current measured during on-phases only. Lower current limit applies.                                                          |
-| pwm_meas_sd_enable | Control of current measurement during slow decay phase. Default = 0                                                                                                             | 1          | Current measured during slow decay phases additionally to overcome lower current limit.                                       |
-| pwm_dis_reg_stst   | This option eliminates any regulation noise during standstill. Default = 0                                                                                                      | 0          | Current regulation always on.                                                                                                 |
-| pwm_dis_reg_stst   | This option eliminates any regulation noise during standstill. Default = 0                                                                                                      | 1          | Disable current regulation when motor is in standstill and current is reduced (less than IRUN).                               |
-| TPWMTHRS           | Specifies the upper velocity for operation in StealthChop2. Enter the TSTEP reading (time between two microsteps) when operating at the desired threshold velocity. Default = 0 | 0… 1048575 | StealthChop2 is disabled if TSTEP falls under TPWMTHRS                                                                        |
-| PWM_LIM            | Limiting value for limiting the current jerk when switching from SpreadCycle to StealthChop2. Reduce the value to yield a lower current jerk. Default = 12                      | 0 …15      | Upper four bits of 8 bit amplitude limit                                                                                      |
-| pwm_ autoscale     | Enable automatic current scaling using current measurement. If off, use forward controlled velocity-based mode. Default = 1                                                     | 0          | Forward controlled mode                                                                                                       |
-| pwm_ autoscale     | Enable automatic current scaling using current measurement. If off, use forward controlled velocity-based mode. Default = 1                                                     | 1          | Automatic scaling with current regulator                                                                                      |
-| pwm_ autograd      | Enable automatic tuning of PWM_GRAD_AUTO Default = 1                                                                                                                            | 0          | disable, use PWM_GRAD from register instead                                                                                   |
-| pwm_ autograd      | Enable automatic tuning of PWM_GRAD_AUTO Default = 1                                                                                                                            | 1          | enable                                                                                                                        |
-| PWM_FREQ           | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM .   | 0          | f PWM = 2/1024 f CLK                                                                                                          |
-| PWM_FREQ           | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM .   | 1          | f PWM = 2/683 f CLK                                                                                                           |
-| PWM_FREQ           | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM .   | 2          | f PWM = 2/512 f CLK                                                                                                           |
-| PWM_FREQ           | Default = 0                                                                                                                                                                     | 3          | f PWM = 2/410 f CLK                                                                                                           |
+| PARAMETER | DESCRIPTION | SETTING | COMMENT |
+| - | - | - | - |
+| en_pwm_ mode | General enable for use of StealthChop2 (register GCONF). Default = 0 | 0 | StealthChop2 disabled. SpreadCycle active. |
+| en_pwm_ mode | General enable for use of StealthChop2 (register GCONF). Default = 0 | 1 | StealthChop2 enabled (depending on velocity thresholds). Enable only while in stand-still and at IHOLD= nominal IRUN current. |
+| pwm_meas_sd_enable | Control of current measurement during slow decay phase. Default = 0 | 0 | Current measured during on-phases only. Lower current limit applies. |
+| pwm_meas_sd_enable | Control of current measurement during slow decay phase. Default = 0 | 1 | Current measured during slow decay phases additionally to overcome lower current limit. |
+| pwm_dis_reg_stst | This option eliminates any regulation noise during standstill. Default = 0 | 0 | Current regulation always on. |
+| pwm_dis_reg_stst | This option eliminates any regulation noise during standstill. Default = 0 | 1 | Disable current regulation when motor is in standstill and current is reduced (less than IRUN). |
+| TPWMTHRS | Specifies the upper velocity for operation in StealthChop2. Enter the TSTEP reading (time between two microsteps) when operating at the desired threshold velocity. Default = 0 | 0… 1048575 | StealthChop2 is disabled if TSTEP falls under TPWMTHRS |
+| PWM_LIM | Limiting value for limiting the current jerk when switching from SpreadCycle to StealthChop2. Reduce the value to yield a lower current jerk. Default = 12 | 0 …15 | Upper four bits of 8 bit amplitude limit |
+| pwm_ autoscale | Enable automatic current scaling using current measurement. If off, use forward controlled velocity-based mode. Default = 1 | 0 | Forward controlled mode |
+| pwm_ autoscale | Enable automatic current scaling using current measurement. If off, use forward controlled velocity-based mode. Default = 1 | 1 | Automatic scaling with current regulator |
+| pwm_ autograd | Enable automatic tuning of PWM_GRAD_AUTO Default = 1 | 0 | disable, use PWM_GRAD from register instead |
+| pwm_ autograd | Enable automatic tuning of PWM_GRAD_AUTO Default = 1 | 1 | enable |
+| PWM_FREQ | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM . | 0 | f PWM = 2/1024 f CLK |
+| PWM_FREQ | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM . | 1 | f PWM = 2/683 f CLK |
+| PWM_FREQ | PWM frequency selection. Use the lowest setting giving good results. The frequency measured at each of the chopper outputs is half of the effective chopper frequency f PWM . | 2 | f PWM = 2/512 f CLK |
+| PWM_FREQ | Default = 0 | 3 | f PWM = 2/410 f CLK |
 
 ## TMC2240
 
 Table 12. Parameters Controlling StealthChop2 (continued)
 
-| PWM_REG                      | User defined PWM amplitude regulation loop P-coefficient. A higher value leads to a higher adaptation speed when pwm_autoscale = 1. Default = 4                                                                             | 1 …15      | Results in 0.5 to 7.5 steps for PWM_SCALE_AUTO regulator per fullstep   |
-|------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|-------------------------------------------------------------------------|
-| PWM_OFS                      | User defined PWM amplitude (offset) for velocity-based scaling and initialization value for automatic tuning of PWM_OFFS_AUTO. Default = 0x1D                                                                               | 0 …255     | PWM_OFS = 0 disables linear current scaling based on current setting    |
-| PWM_GRAD                     | User defined PWM amplitude (gradient) for velocity-based scaling and initialization value for automatic tuning of PWM_GRAD_AUTO. Default = 0                                                                                | 0 …255     |                                                                         |
-| PWM_SCALE_SUM                | Actual PWM scaling as determined by the actual settings. This value is shown in higher precision (10 Bit) compared to 8 bit for PWM_GRAD/OFS_AUTO values. Default = 0                                                       | 0 ... 1023 |                                                                         |
-| FREEWHEEL                    | Standstill option when motor current setting is zero (I_HOLD = 0). Only available with StealthChop2 enabled. The freewheeling option makes the motor easily movable, while both coil short options realize a passive brake. | 0          | Normal operation                                                        |
-| FREEWHEEL                    | Standstill option when motor current setting is zero (I_HOLD = 0). Only available with StealthChop2 enabled. The freewheeling option makes the motor easily movable, while both coil short options realize a passive brake. | 1          | Freewheeling                                                            |
-| FREEWHEEL                    | Standstill option when motor current setting is zero (I_HOLD = 0). Only available with StealthChop2 enabled. The freewheeling option makes the motor easily movable, while both coil short options realize a passive brake. | 2          | Coil short via LS drivers                                               |
-| FREEWHEEL                    | Default = 0                                                                                                                                                                                                                 | 3          | Coil short via HS drivers                                               |
-| PWM_SCALE _AUTO              | Read back of the actual StealthChop2 voltage PWM scaling correction as determined by the current regulator. Shall regulate close to 0 during tuning. Default = 0                                                            | -255… 255  | (read-only) Scaling value becomes frozen when operating in SpreadCycle  |
-| PWM_GRAD _AUTO PWM_OFS _AUTO | Allow monitoring of the automatic tuning and determination of initial values for PWM_OFS and PWM_GRAD. Default = 0                                                                                                          | 0 …255     | (read-only)                                                             |
-| TOFF                         | General enable for the motor driver, the actual value does not influence StealthChop2 Default = 0                                                                                                                           | 0          | Driver off                                                              |
-| TOFF                         | General enable for the motor driver, the actual value does not influence StealthChop2 Default = 0                                                                                                                           | 1 …15      | Driver enabled                                                          |
-| TBL                          | Comparator blank time. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. Lower settings allow StealthChop2 to regulate down to lower coil current values.                | 0          | 16 t CLK                                                                |
-| TBL                          | Comparator blank time. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. Lower settings allow StealthChop2 to regulate down to lower coil current values.                | 1          | 24 t CLK                                                                |
-| TBL                          | Comparator blank time. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. Lower settings allow StealthChop2 to regulate down to lower coil current values.                | 2          | 36 t CLK                                                                |
-| TBL                          | Default = 2                                                                                                                                                                                                                 | 3          | 54 t CLK                                                                |
+| PWM_REG | User defined PWM amplitude regulation loop P-coefficient. A higher value leads to a higher adaptation speed when pwm_autoscale = 1. Default = 4 | 1 …15 | Results in 0.5 to 7.5 steps for PWM_SCALE_AUTO regulator per fullstep |
+| - | - | - | - |
+| PWM_OFS | User defined PWM amplitude (offset) for velocity-based scaling and initialization value for automatic tuning of PWM_OFFS_AUTO. Default = 0x1D | 0 …255 | PWM_OFS = 0 disables linear current scaling based on current setting |
+| PWM_GRAD | User defined PWM amplitude (gradient) for velocity-based scaling and initialization value for automatic tuning of PWM_GRAD_AUTO. Default = 0 | 0 …255 |  |
+| PWM_SCALE_SUM | Actual PWM scaling as determined by the actual settings. This value is shown in higher precision (10 Bit) compared to 8 bit for PWM_GRAD/OFS_AUTO values. Default = 0 | 0 ... 1023 |  |
+| FREEWHEEL | Standstill option when motor current setting is zero (I_HOLD = 0). Only available with StealthChop2 enabled. The freewheeling option makes the motor easily movable, while both coil short options realize a passive brake. | 0 | Normal operation |
+| FREEWHEEL | Standstill option when motor current setting is zero (I_HOLD = 0). Only available with StealthChop2 enabled. The freewheeling option makes the motor easily movable, while both coil short options realize a passive brake. | 1 | Freewheeling |
+| FREEWHEEL | Standstill option when motor current setting is zero (I_HOLD = 0). Only available with StealthChop2 enabled. The freewheeling option makes the motor easily movable, while both coil short options realize a passive brake. | 2 | Coil short via LS drivers |
+| FREEWHEEL | Default = 0 | 3 | Coil short via HS drivers |
+| PWM_SCALE _AUTO | Read back of the actual StealthChop2 voltage PWM scaling correction as determined by the current regulator. Shall regulate close to 0 during tuning. Default = 0 | -255… 255 | (read-only) Scaling value becomes frozen when operating in SpreadCycle |
+| PWM_GRAD _AUTO PWM_OFS _AUTO | Allow monitoring of the automatic tuning and determination of initial values for PWM_OFS and PWM_GRAD. Default = 0 | 0 …255 | (read-only) |
+| TOFF | General enable for the motor driver, the actual value does not influence StealthChop2 Default = 0 | 0 | Driver off |
+| TOFF | General enable for the motor driver, the actual value does not influence StealthChop2 Default = 0 | 1 …15 | Driver enabled |
+| TBL | Comparator blank time. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. Lower settings allow StealthChop2 to regulate down to lower coil current values. | 0 | 16 t CLK |
+| TBL | Comparator blank time. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. Lower settings allow StealthChop2 to regulate down to lower coil current values. | 1 | 24 t CLK |
+| TBL | Comparator blank time. Choose a setting of 1 or 2 for typical applications. For higher capacitive loads, 3 may be required. Lower settings allow StealthChop2 to regulate down to lower coil current values. | 2 | 36 t CLK |
+| TBL | Default = 2 | 3 | 54 t CLK |
 
 ## SpreadCycle and Classic Chopper
 
@@ -1272,22 +1272,22 @@ Hint : A chopper frequency in the range of 25kHz to 40kHz gives a good result fo
 
 ## Table 13. Parameters Controlling SpreadCycle and Classic Constant Off Time Chopper
 
-| PARAMETER DESCRIPTION   | SETTING COMMENT   |
-|-------------------------|-------------------|
+| PARAMETER DESCRIPTION | SETTING COMMENT |
+| - | - |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
 ## Table 13. Parameters Controlling SpreadCycle and Classic Constant Off Time Chopper (continued)
 
-| TOFF   | Sets the slow decay time ( off time ). This setting also limits the maximum chopper frequency. For operation with StealthChop2, this parameter is not used, but it is required to enable the motor. In case of operation with StealthChop2 only, any setting is OK. Setting this parameter to zero completely disables all driver transistors and the motor can free-wheel. Default = 0   | 0    | chopper off                                                                                               |
-|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------|-----------------------------------------------------------------------------------------------------------|
-| TOFF   | Sets the slow decay time ( off time ). This setting also limits the maximum chopper frequency. For operation with StealthChop2, this parameter is not used, but it is required to enable the motor. In case of operation with StealthChop2 only, any setting is OK. Setting this parameter to zero completely disables all driver transistors and the motor can free-wheel. Default = 0   | 1…15 | off time setting N CLK = 24 + 32 x TOFF (1 works with minimum blank time of 24 clocks)                    |
-| TBL    | Selects the comparator blank time . This time needs to safely cover the switching event and the duration of the ringing. For most applications, a setting of 1 or 2 is good. For highly capacitive loads, e.g., when filter networks are used, a setting of 2 or 3 is required. Default = 2                                                                                               | 0    | 16 t CLK Restriction: Use this setting only in combination with external clock oscillator <=8MHz          |
-| TBL    | Selects the comparator blank time . This time needs to safely cover the switching event and the duration of the ringing. For most applications, a setting of 1 or 2 is good. For highly capacitive loads, e.g., when filter networks are used, a setting of 2 or 3 is required. Default = 2                                                                                               | 1    | 24 t CLK Restriction: May be used with internal clock, or if external clock frequency <=13MHz is applied. |
-| TBL    | Selects the comparator blank time . This time needs to safely cover the switching event and the duration of the ringing. For most applications, a setting of 1 or 2 is good. For highly capacitive loads, e.g., when filter networks are used, a setting of 2 or 3 is required. Default = 2                                                                                               | 2    | 36 t CLK                                                                                                  |
-| TBL    | Selects the comparator blank time . This time needs to safely cover the switching event and the duration of the ringing. For most applications, a setting of 1 or 2 is good. For highly capacitive loads, e.g., when filter networks are used, a setting of 2 or 3 is required. Default = 2                                                                                               | 3    | 54 t CLK                                                                                                  |
-| chm    | Selection of the chopper mode                                                                                                                                                                                                                                                                                                                                                             | 0    | SpreadCycle                                                                                               |
-| chm    | Default = 0                                                                                                                                                                                                                                                                                                                                                                               | 1    | classic const. off time                                                                                   |
+| TOFF | Sets the slow decay time ( off time ). This setting also limits the maximum chopper frequency. For operation with StealthChop2, this parameter is not used, but it is required to enable the motor. In case of operation with StealthChop2 only, any setting is OK. Setting this parameter to zero completely disables all driver transistors and the motor can free-wheel. Default = 0 | 0 | chopper off |
+| - | - | - | - |
+| TOFF | Sets the slow decay time ( off time ). This setting also limits the maximum chopper frequency. For operation with StealthChop2, this parameter is not used, but it is required to enable the motor. In case of operation with StealthChop2 only, any setting is OK. Setting this parameter to zero completely disables all driver transistors and the motor can free-wheel. Default = 0 | 1…15 | off time setting N CLK = 24 + 32 x TOFF (1 works with minimum blank time of 24 clocks) |
+| TBL | Selects the comparator blank time . This time needs to safely cover the switching event and the duration of the ringing. For most applications, a setting of 1 or 2 is good. For highly capacitive loads, e.g., when filter networks are used, a setting of 2 or 3 is required. Default = 2 | 0 | 16 t CLK Restriction: Use this setting only in combination with external clock oscillator <=8MHz |
+| TBL | Selects the comparator blank time . This time needs to safely cover the switching event and the duration of the ringing. For most applications, a setting of 1 or 2 is good. For highly capacitive loads, e.g., when filter networks are used, a setting of 2 or 3 is required. Default = 2 | 1 | 24 t CLK Restriction: May be used with internal clock, or if external clock frequency <=13MHz is applied. |
+| TBL | Selects the comparator blank time . This time needs to safely cover the switching event and the duration of the ringing. For most applications, a setting of 1 or 2 is good. For highly capacitive loads, e.g., when filter networks are used, a setting of 2 or 3 is required. Default = 2 | 2 | 36 t CLK |
+| TBL | Selects the comparator blank time . This time needs to safely cover the switching event and the duration of the ringing. For most applications, a setting of 1 or 2 is good. For highly capacitive loads, e.g., when filter networks are used, a setting of 2 or 3 is required. Default = 2 | 3 | 54 t CLK |
+| chm | Selection of the chopper mode | 0 | SpreadCycle |
+| chm | Default = 0 | 1 | classic const. off time |
 
 ## SpreadCycle Chopper
 
@@ -1324,18 +1324,18 @@ Figure 17. SpreadCycle Chopper Scheme Showing Coil Current during a Chopper Cycl
 
 ## Table 14. SpreadCycle Mode Parameters
 
-| PARAMETER   | DESCRIPTION                                                                                                                                                                                                           | SETTING   | COMMENT                              |
-|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|--------------------------------------|
-| HSTRT       | Hysteresis start setting. This value is an offset from the hysteresis end value HEND . Default = 5                                                                                                                    | 0…7       | HSTRT = 1…8 This value adds to HEND. |
-| HEND        | Hysteresis end setting. Sets the hysteresis end value after a number of decrements. The sum HSTRT + HEND must be ≤16. At a current setting of max. 30 (amplitude reduced to 240), the sum is not limited. Default = 2 | 0…2       | -3…-1: negative HEND                 |
-| HEND        | Hysteresis end setting. Sets the hysteresis end value after a number of decrements. The sum HSTRT + HEND must be ≤16. At a current setting of max. 30 (amplitude reduced to 240), the sum is not limited. Default = 2 | 3         | 0: zero HEND                         |
+| PARAMETER | DESCRIPTION | SETTING | COMMENT |
+| - | - | - | - |
+| HSTRT | Hysteresis start setting. This value is an offset from the hysteresis end value HEND . Default = 5 | 0…7 | HSTRT = 1…8 This value adds to HEND. |
+| HEND | Hysteresis end setting. Sets the hysteresis end value after a number of decrements. The sum HSTRT + HEND must be ≤16. At a current setting of max. 30 (amplitude reduced to 240), the sum is not limited. Default = 2 | 0…2 | -3…-1: negative HEND |
+| HEND | Hysteresis end setting. Sets the hysteresis end value after a number of decrements. The sum HSTRT + HEND must be ≤16. At a current setting of max. 30 (amplitude reduced to 240), the sum is not limited. Default = 2 | 3 | 0: zero HEND |
 
 ## TMC2240
 
 Table 14. SpreadCycle Mode Parameters (continued)
 
-| 4…15   | 1…12: positive HEND   |
-|--------|-----------------------|
+| 4…15 | 1…12: positive HEND |
+| - | - |
 
 Even at HSTRT = 0 and HEND = 0, the TMC2240 sets a minimum hysteresis via analog circuitry.
 
@@ -1373,15 +1373,15 @@ Figure 19. Zero Crossing with Classic Chopper and Correction Using Sine Wave Off
 
 ## Table 15. Parameters Controlling Constant Off-Time Chopper Mode
 
-| PARAMETER             | DESCRIPTION                                                                                                                                                                                                                               | SETTING   | COMMENT                                           |
-|-----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|---------------------------------------------------|
-| TFD ( fd3 and HSTRT ) | Fast decay time setting. With CHM = 1, these bits control the portion of fast decay for each chopper cycle.                                                                                                                               | 0         | slow decay only                                   |
-| TFD ( fd3 and HSTRT ) | Fast decay time setting. With CHM = 1, these bits control the portion of fast decay for each chopper cycle.                                                                                                                               | 1…15      | duration of fast decay phase                      |
-| OFFSET ( HEND )       | Sine wave offset . With CHM = 1, these bits control the sine wave offset. A positive offset corrects for zero crossing error.                                                                                                             | 0…2       | negative offset: -3…-1                            |
-| OFFSET ( HEND )       | Sine wave offset . With CHM = 1, these bits control the sine wave offset. A positive offset corrects for zero crossing error.                                                                                                             | 3         | no offset: 0                                      |
-| OFFSET ( HEND )       | Sine wave offset . With CHM = 1, these bits control the sine wave offset. A positive offset corrects for zero crossing error.                                                                                                             | 4…15      | positive offset 1…12                              |
-| disfdcc               | Selects usage of the current comparator for termination of the fast decay cycle. If current comparator is enabled, it terminates the fast decay cycle in case the current reaches a higher negative value than the actual positive value. | 0         | Enable comparator termination of fast decay cycle |
-| disfdcc               | Selects usage of the current comparator for termination of the fast decay cycle. If current comparator is enabled, it terminates the fast decay cycle in case the current reaches a higher negative value than the actual positive value. | 1         | end by time only                                  |
+| PARAMETER | DESCRIPTION | SETTING | COMMENT |
+| - | - | - | - |
+| TFD ( fd3 and HSTRT ) | Fast decay time setting. With CHM = 1, these bits control the portion of fast decay for each chopper cycle. | 0 | slow decay only |
+| TFD ( fd3 and HSTRT ) | Fast decay time setting. With CHM = 1, these bits control the portion of fast decay for each chopper cycle. | 1…15 | duration of fast decay phase |
+| OFFSET ( HEND ) | Sine wave offset . With CHM = 1, these bits control the sine wave offset. A positive offset corrects for zero crossing error. | 0…2 | negative offset: -3…-1 |
+| OFFSET ( HEND ) | Sine wave offset . With CHM = 1, these bits control the sine wave offset. A positive offset corrects for zero crossing error. | 3 | no offset: 0 |
+| OFFSET ( HEND ) | Sine wave offset . With CHM = 1, these bits control the sine wave offset. A positive offset corrects for zero crossing error. | 4…15 | positive offset 1…12 |
+| disfdcc | Selects usage of the current comparator for termination of the fast decay cycle. If current comparator is enabled, it terminates the fast decay cycle in case the current reaches a higher negative value than the actual positive value. | 0 | Enable comparator termination of fast decay cycle |
+| disfdcc | Selects usage of the current comparator for termination of the fast decay cycle. If current comparator is enabled, it terminates the fast decay cycle in case the current reaches a higher negative value than the actual positive value. | 1 | end by time only |
 
 ## Integrated Current Sense
 
@@ -1393,20 +1393,20 @@ The TMC2240 allows to set the motor phase current. The parameters given in the t
 
 ## Table 16. Parameters Controlling the Motor Current
 
-| PARAMETER   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                   | SETTING   | COMMENT                           |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|-----------------------------------|
-| IRUN        | Current scale when motor is running. Scales coil current values as taken from the internal sine wave table. For high precision motor operation, work with a current scaling factor in the range 16 to 31, because scaling down the current values reduces the effective microstep resolution by making microsteps coarser. This setting also controls the maximum current value set by CoolStep. Default = 31 | 0…31      | scaling factor 1/32, 2/32,… 32/32 |
+| PARAMETER | DESCRIPTION | SETTING | COMMENT |
+| - | - | - | - |
+| IRUN | Current scale when motor is running. Scales coil current values as taken from the internal sine wave table. For high precision motor operation, work with a current scaling factor in the range 16 to 31, because scaling down the current values reduces the effective microstep resolution by making microsteps coarser. This setting also controls the maximum current value set by CoolStep. Default = 31 | 0…31 | scaling factor 1/32, 2/32,… 32/32 |
 
 ## TMC2240
 
 Table 16. Parameters Controlling the Motor Current (continued)
 
-| IHOLD      | Identical to IRUN, but for motor in standstill. Lower values <16 are OK with IHOLD in comparison to IRUN. Default = 8                                                                                                                                                                                                                                                                                                                                                                                                                     |        |                                                                        |
-|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|------------------------------------------------------------------------|
-| IHOLDDELAY | Allows smooth current reduction from run current to hold current. IHOLDDELAY controls the number of clock cycles for motor power down after TZEROWAIT in increments of 2 18 clocks: 0 = instant power down, 1..15: Current reduction delay per current step in multiple of 2 18 clocks. Example: When using IRUN = 31 and IHOLD = 16, 15 current steps are required for hold current reduction. A IHOLDDELAY setting of 4 thus results in a power down time of 4 x 15 x 2 18 clock cycles, e.g., roughly one second at 16MHz. Default = 1 | 0      | instant power down to IHOLD                                            |
-| IHOLDDELAY | Allows smooth current reduction from run current to hold current. IHOLDDELAY controls the number of clock cycles for motor power down after TZEROWAIT in increments of 2 18 clocks: 0 = instant power down, 1..15: Current reduction delay per current step in multiple of 2 18 clocks. Example: When using IRUN = 31 and IHOLD = 16, 15 current steps are required for hold current reduction. A IHOLDDELAY setting of 4 thus results in a power down time of 4 x 15 x 2 18 clock cycles, e.g., roughly one second at 16MHz. Default = 1 | 1…15   | 1 x 2 18 …15 x 2 18 clocks per current decrement                       |
-| IRUNDELAY  | Controls the number of clock cycles for motor power up after start is detected.                                                                                                                                                                                                                                                                                                                                                                                                                                                           | 0      | instant power up to IRUN                                               |
-| IRUNDELAY  | Allows smooth current increment upon start of a motion from hold current (IHOLD) to run current (IRUN). While a quick power-up is important to establish full motor torque, a small delay time helps to reduce acoustic noise and avoids a jump on the power supply current. Default = 4                                                                                                                                                                                                                                                  | 1...15 | Delay per current increment step in multiple of IRUNDELAY x 512 clocks |
+| IHOLD | Identical to IRUN, but for motor in standstill. Lower values <16 are OK with IHOLD in comparison to IRUN. Default = 8 |  |  |
+| - | - | - | - |
+| IHOLDDELAY | Allows smooth current reduction from run current to hold current. IHOLDDELAY controls the number of clock cycles for motor power down after TZEROWAIT in increments of 2 18 clocks: 0 = instant power down, 1..15: Current reduction delay per current step in multiple of 2 18 clocks. Example: When using IRUN = 31 and IHOLD = 16, 15 current steps are required for hold current reduction. A IHOLDDELAY setting of 4 thus results in a power down time of 4 x 15 x 2 18 clock cycles, e.g., roughly one second at 16MHz. Default = 1 | 0 | instant power down to IHOLD |
+| IHOLDDELAY | Allows smooth current reduction from run current to hold current. IHOLDDELAY controls the number of clock cycles for motor power down after TZEROWAIT in increments of 2 18 clocks: 0 = instant power down, 1..15: Current reduction delay per current step in multiple of 2 18 clocks. Example: When using IRUN = 31 and IHOLD = 16, 15 current steps are required for hold current reduction. A IHOLDDELAY setting of 4 thus results in a power down time of 4 x 15 x 2 18 clock cycles, e.g., roughly one second at 16MHz. Default = 1 | 1…15 | 1 x 2 18 …15 x 2 18 clocks per current decrement |
+| IRUNDELAY | Controls the number of clock cycles for motor power up after start is detected. | 0 | instant power up to IRUN |
+| IRUNDELAY | Allows smooth current increment upon start of a motion from hold current (IHOLD) to run current (IRUN). While a quick power-up is important to establish full motor torque, a small delay time helps to reduce acoustic noise and avoids a jump on the power supply current. Default = 4 | 1...15 | Delay per current increment step in multiple of IRUNDELAY x 512 clocks |
 
 ## Setting the Full-Scale Current Range
 
@@ -1432,37 +1432,37 @@ I FS = K IFS (KV) / R REF (kΩ)
 
 Table 17. I FS  Full-Scale Peak Range Settings (Example for R REF  = 12kΩ)
 
-|   REGISTER CONFIG DRV_CONF bits 1..0 |   K IFS (A x kΩ) | MAX. FS SETTING (PEAK)   | TYPICAL R DS(ON) (HS + LS)   | NOTES                                                                                  |
-|--------------------------------------|------------------|--------------------------|------------------------------|----------------------------------------------------------------------------------------|
-|                                   11 |               36 | 3A                       | 0.23Ω                        | Optimized efficiency and extended operating range up to 3A FS.                         |
-|                                   10 |               36 | 3A                       | 0.23Ω                        | Optimized efficiency and extended operating range up to 3A FS.                         |
-|                                   01 |               24 | 2A                       | 0.27Ω                        | Reduced operating range up to 2A FS . When high accuracy at lower current is required. |
+| REGISTER CONFIG DRV_CONF bits 1..0 | K IFS (A x kΩ) | MAX. FS SETTING (PEAK) | TYPICAL R DS(ON) (HS + LS) | NOTES |
+| - | - | - | - | - |
+| 11 | 36 | 3A | 0.23Ω | Optimized efficiency and extended operating range up to 3A FS. |
+| 10 | 36 | 3A | 0.23Ω | Optimized efficiency and extended operating range up to 3A FS. |
+| 01 | 24 | 2A | 0.27Ω | Reduced operating range up to 2A FS . When high accuracy at lower current is required. |
 
 ## Table 17. I FS  Full-Scale Peak Range Settings (Example for R REF  = 12kΩ) (continued)
 
-| 00 (default)   | 11.75   | 1A   | 0.40Ω   | Reduced operating range up to 1A FS . When high accuracy at low current is required.   |
-|----------------|---------|------|---------|----------------------------------------------------------------------------------------|
+| 00 (default) | 11.75 | 1A | 0.40Ω | Reduced operating range up to 1A FS . When high accuracy at low current is required. |
+| - | - | - | - | - |
 
 The following table is a matrix of different reference resistor values (at pin IREF) versus the different pin configurations for the full-scale current. The resulting maximum RMS current is given in each cell.
 
 ## Table 18. I FS  Full-Scale RMS Current in Ampere (A RMS) Based on DRV\_CONF Bits 1..0 Setting and Different R REF
 
-|          | MAX FULL SCALE CURRENT (A RMS) BASED ON DRV_CONF BITS 1..0 SETTING AND K IFS (A x kΩ)   | MAX FULL SCALE CURRENT (A RMS) BASED ON DRV_CONF BITS 1..0 SETTING AND K IFS (A x kΩ)   | MAX FULL SCALE CURRENT (A RMS) BASED ON DRV_CONF BITS 1..0 SETTING AND K IFS (A x kΩ)   | MAX FULL SCALE CURRENT (A RMS) BASED ON DRV_CONF BITS 1..0 SETTING AND K IFS (A x kΩ)   |
-|----------|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------|
-| REF (kΩ) | DRV_CONF BITS 1..0 = 11                                                                 | DRV_CONF BITS 1..0 = 10                                                                 | DRV_CONF BITS 1..0 = 01                                                                 | DRV_CONF BITS 1..0 = 00                                                                 |
-|          | K IFS = 36                                                                              | K IFS = 36                                                                              | K IFS = 24                                                                              | K IFS = 11.75                                                                           |
-| 12       | 2,12                                                                                    | 2,12                                                                                    | 1,41                                                                                    | 0,69                                                                                    |
-| 15       | 1,70                                                                                    | 1,70                                                                                    | 1,13                                                                                    | 0,55                                                                                    |
-| 16       | 1,59                                                                                    | 1,59                                                                                    | 1,06                                                                                    | 0,52                                                                                    |
-| 18       | 1,41                                                                                    | 1,41                                                                                    | 0,94                                                                                    | 0,46                                                                                    |
-| 22       | 1,16                                                                                    | 1,16                                                                                    | 0,77                                                                                    | 0,38                                                                                    |
-| 24       | 1,06                                                                                    | 1,06                                                                                    | 0,71                                                                                    | 0,35                                                                                    |
-| 27       | 0,94                                                                                    | 0,94                                                                                    | 0,63                                                                                    | 0,31                                                                                    |
-| 33       | 0,77                                                                                    | 0,77                                                                                    | 0,51                                                                                    | 0,25                                                                                    |
-| 39       | 0,65                                                                                    | 0,65                                                                                    | 0,44                                                                                    | 0,21                                                                                    |
-| 47       | 0,54                                                                                    | 0,54                                                                                    | 0,36                                                                                    | 0,18                                                                                    |
-| 48       | 0,53                                                                                    | 0,53                                                                                    | 0,35                                                                                    | 0,17                                                                                    |
-| 56       | 0,45                                                                                    | 0,45                                                                                    | 0,30                                                                                    | 0,15                                                                                    |
+|  | MAX FULL SCALE CURRENT (A RMS) BASED ON DRV_CONF BITS 1..0 SETTING AND K IFS (A x kΩ) | MAX FULL SCALE CURRENT (A RMS) BASED ON DRV_CONF BITS 1..0 SETTING AND K IFS (A x kΩ) | MAX FULL SCALE CURRENT (A RMS) BASED ON DRV_CONF BITS 1..0 SETTING AND K IFS (A x kΩ) | MAX FULL SCALE CURRENT (A RMS) BASED ON DRV_CONF BITS 1..0 SETTING AND K IFS (A x kΩ) |
+| - | - | - | - | - |
+| REF (kΩ) | DRV_CONF BITS 1..0 = 11 | DRV_CONF BITS 1..0 = 10 | DRV_CONF BITS 1..0 = 01 | DRV_CONF BITS 1..0 = 00 |
+|  | K IFS = 36 | K IFS = 36 | K IFS = 24 | K IFS = 11.75 |
+| 12 | 2,12 | 2,12 | 1,41 | 0,69 |
+| 15 | 1,70 | 1,70 | 1,13 | 0,55 |
+| 16 | 1,59 | 1,59 | 1,06 | 0,52 |
+| 18 | 1,41 | 1,41 | 0,94 | 0,46 |
+| 22 | 1,16 | 1,16 | 0,77 | 0,38 |
+| 24 | 1,06 | 1,06 | 0,71 | 0,35 |
+| 27 | 0,94 | 0,94 | 0,63 | 0,31 |
+| 33 | 0,77 | 0,77 | 0,51 | 0,25 |
+| 39 | 0,65 | 0,65 | 0,44 | 0,21 |
+| 47 | 0,54 | 0,54 | 0,36 | 0,18 |
+| 48 | 0,53 | 0,53 | 0,35 | 0,17 |
+| 56 | 0,45 | 0,45 | 0,30 | 0,15 |
 
 ## Velocity-Based Mode Control
 
@@ -1482,22 +1482,22 @@ Using automatic velocity thresholds allows tuning the application for different 
 
 Table 19. Velocity-Based Mode Control Parameters
 
-| PARAMETER         | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                            | SETTING    | COMMENT                                                                                                                        |
-|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|--------------------------------------------------------------------------------------------------------------------------------|
-| stst              | Indicates motor standstill in each operation mode. Time is 2^20 clocks after the last step pulse.                                                                                                                                                                                                                                                                                                                      | 0/1        | Status bit, read only                                                                                                          |
-| TPOWER DOWN       | This is the delay time after standstill ( stst ) of the motor to motor current power down. Time range is about 0 to 4 seconds. Setting 0 is no delay, 1 a one clock cycle delay. Further increment is in discrete steps of 2^18 clock cycles.                                                                                                                                                                          | 0…255      | Time in multiples of 2^18 t CLK                                                                                                |
-| TSTEP             | Actual measured time between two 1/256 microsteps derived from the step input frequency in units of 1/fCLK. Measured value is (2^20)-1 in case of overflow or standstill.                                                                                                                                                                                                                                              | 0… 1048575 | Status register, read only. Actual measured step time in multiple of t CLK                                                     |
-| TPWMTHRS          | TSTEP ≥ TPWMTHRS ● StealthChop2 PWM mode is enabled, if configured                                                                                                                                                                                                                                                                                                                                                     | 0… 1048575 | Setting to control the upper velocity threshold for operation in StealthChop2                                                  |
-| TCOOLTHRS         | TCOOLTHRS ≥ TSTEP ≥ THIGH : ● CoolStep is enabled, if configured ● StealthChop2 voltage PWM mode is disabled TCOOLTHRS ≥ TSTEP ● Stall output signal is enabled, if configured                                                                                                                                                                                                                                         | 0… 1048575 | Setting to control the lower velocity threshold for operation with CoolStep and StallGuard2                                    |
-| THIGH             | TSTEP ≤ THIGH : ● CoolStep is disabled (motor runs with normal current scale) ● StealthChop2 voltage PWM mode is disabled ● If vhighchm is set, the chopper switches to chm = 1 with TFD = 0 (constant off time with slow decay, only). ● chopper sync is switched off ( SYNC = 0) ● If vhighfs is set, the motor operates in fullstep mode and the stall detection becomes switched over to fullstep stall detection. | 0… 1048575 | Setting to control the upper threshold for operation with CoolStep and StallGuard2 as well as optional high velocity step mode |
-| small_ hysteresis | Hysteresis for step frequency comparison based on TSTEP (lower velocity threshold) and ( TSTEP x 15/16) - 1, respectively ( TSTEP x 31/ 32) - 1 (upper velocity threshold)                                                                                                                                                                                                                                             | 0          | Hysteresis is 1/16                                                                                                             |
-| small_ hysteresis | Hysteresis for step frequency comparison based on TSTEP (lower velocity threshold) and ( TSTEP x 15/16) - 1, respectively ( TSTEP x 31/ 32) - 1 (upper velocity threshold)                                                                                                                                                                                                                                             | 1          | Hysteresis is 1/32                                                                                                             |
-| vhighfs           | This bit enables switching to fullstep, when VHIGH is exceeded. Switching takes place only at 45° position. The fullstep target current uses the current value from the microstep table at the 45° position.                                                                                                                                                                                                           | 0          | No switch to fullstep                                                                                                          |
-| vhighfs           | This bit enables switching to fullstep, when VHIGH is exceeded. Switching takes place only at 45° position. The fullstep target current uses the current value from the microstep table at the 45° position.                                                                                                                                                                                                           | 1          | Fullstep at high velocities                                                                                                    |
-| vhighchm          | This bit enables switching to chm = 1 and fd = 0, when VHIGH is exceeded. This way, a higher velocity can be achieved. Can be combined with vhighfs = 1. If set, the TOFF setting automatically becomes doubled during high velocity operation in order to avoid doubling of the chopper frequency.                                                                                                                    | 0          | No change of chopper mode                                                                                                      |
-| vhighchm          | This bit enables switching to chm = 1 and fd = 0, when VHIGH is exceeded. This way, a higher velocity can be achieved. Can be combined with vhighfs = 1. If set, the TOFF setting automatically becomes doubled during high velocity operation in order to avoid doubling of the chopper frequency.                                                                                                                    | 1          | Classic const. Toff chopper at high velocities                                                                                 |
-| en_pwm_ mode      | StealthChop2 voltage PWM enable flag (depending on velocity thresholds). Switch from off to on state while in standstill, only.                                                                                                                                                                                                                                                                                        | 0          | No StealthChop2                                                                                                                |
-| en_pwm_ mode      | StealthChop2 voltage PWM enable flag (depending on velocity thresholds). Switch from off to on state while in standstill, only.                                                                                                                                                                                                                                                                                        | 1          | StealthChop2 below VPWMTHRS                                                                                                    |
+| PARAMETER | DESCRIPTION | SETTING | COMMENT |
+| - | - | - | - |
+| stst | Indicates motor standstill in each operation mode. Time is 2^20 clocks after the last step pulse. | 0/1 | Status bit, read only |
+| TPOWER DOWN | This is the delay time after standstill ( stst ) of the motor to motor current power down. Time range is about 0 to 4 seconds. Setting 0 is no delay, 1 a one clock cycle delay. Further increment is in discrete steps of 2^18 clock cycles. | 0…255 | Time in multiples of 2^18 t CLK |
+| TSTEP | Actual measured time between two 1/256 microsteps derived from the step input frequency in units of 1/fCLK. Measured value is (2^20)-1 in case of overflow or standstill. | 0… 1048575 | Status register, read only. Actual measured step time in multiple of t CLK |
+| TPWMTHRS | TSTEP ≥ TPWMTHRS ● StealthChop2 PWM mode is enabled, if configured | 0… 1048575 | Setting to control the upper velocity threshold for operation in StealthChop2 |
+| TCOOLTHRS | TCOOLTHRS ≥ TSTEP ≥ THIGH : ● CoolStep is enabled, if configured ● StealthChop2 voltage PWM mode is disabled TCOOLTHRS ≥ TSTEP ● Stall output signal is enabled, if configured | 0… 1048575 | Setting to control the lower velocity threshold for operation with CoolStep and StallGuard2 |
+| THIGH | TSTEP ≤ THIGH : ● CoolStep is disabled (motor runs with normal current scale) ● StealthChop2 voltage PWM mode is disabled ● If vhighchm is set, the chopper switches to chm = 1 with TFD = 0 (constant off time with slow decay, only). ● chopper sync is switched off ( SYNC = 0) ● If vhighfs is set, the motor operates in fullstep mode and the stall detection becomes switched over to fullstep stall detection. | 0… 1048575 | Setting to control the upper threshold for operation with CoolStep and StallGuard2 as well as optional high velocity step mode |
+| small_ hysteresis | Hysteresis for step frequency comparison based on TSTEP (lower velocity threshold) and ( TSTEP x 15/16) - 1, respectively ( TSTEP x 31/ 32) - 1 (upper velocity threshold) | 0 | Hysteresis is 1/16 |
+| small_ hysteresis | Hysteresis for step frequency comparison based on TSTEP (lower velocity threshold) and ( TSTEP x 15/16) - 1, respectively ( TSTEP x 31/ 32) - 1 (upper velocity threshold) | 1 | Hysteresis is 1/32 |
+| vhighfs | This bit enables switching to fullstep, when VHIGH is exceeded. Switching takes place only at 45° position. The fullstep target current uses the current value from the microstep table at the 45° position. | 0 | No switch to fullstep |
+| vhighfs | This bit enables switching to fullstep, when VHIGH is exceeded. Switching takes place only at 45° position. The fullstep target current uses the current value from the microstep table at the 45° position. | 1 | Fullstep at high velocities |
+| vhighchm | This bit enables switching to chm = 1 and fd = 0, when VHIGH is exceeded. This way, a higher velocity can be achieved. Can be combined with vhighfs = 1. If set, the TOFF setting automatically becomes doubled during high velocity operation in order to avoid doubling of the chopper frequency. | 0 | No change of chopper mode |
+| vhighchm | This bit enables switching to chm = 1 and fd = 0, when VHIGH is exceeded. This way, a higher velocity can be achieved. Can be combined with vhighfs = 1. If set, the TOFF setting automatically becomes doubled during high velocity operation in order to avoid doubling of the chopper frequency. | 1 | Classic const. Toff chopper at high velocities |
+| en_pwm_ mode | StealthChop2 voltage PWM enable flag (depending on velocity thresholds). Switch from off to on state while in standstill, only. | 0 | No StealthChop2 |
+| en_pwm_ mode | StealthChop2 voltage PWM enable flag (depending on velocity thresholds). Switch from off to on state while in standstill, only. | 1 | StealthChop2 below VPWMTHRS |
 
 ## StallGuard2 Load Measurement
 
@@ -1519,19 +1519,19 @@ Figure 21. Function Principle of StallGuard2
 
 ## Table 20. StallGuard2-Related Parameters
 
-| PARAMETER   | DESCRIPTION                                                                                                                                                                                                                                                                                                                     | SETTING   | COMMENT            |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|--------------------|
-| SGT         | This signed value controls the StallGuard2 threshold level for stall detection and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. A higher value makes StallGuard2 less sensitive and requires more torque to indicate a stall. | 0         | indifferent value  |
-| SGT         | This signed value controls the StallGuard2 threshold level for stall detection and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. A higher value makes StallGuard2 less sensitive and requires more torque to indicate a stall. | +1…+63    | less sensitivity   |
-| SGT         | This signed value controls the StallGuard2 threshold level for stall detection and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. A higher value makes StallGuard2 less sensitive and requires more torque to indicate a stall. | -1…-64    | higher sensitivity |
-| sfilt       | Enables the StallGuard2 filter for more precision of the measurement. If set, reduces the measurement frequency to one measurement per electrical period of the motor (4 fullsteps).                                                                                                                                            | 0         | standard mode      |
-| sfilt       | Enables the StallGuard2 filter for more precision of the measurement. If set, reduces the measurement frequency to one measurement per electrical period of the motor (4 fullsteps).                                                                                                                                            | 1         | filtered mode      |
-| STATUS WORD | DESCRIPTION                                                                                                                                                                                                                                                                                                                     | RANGE     | COMMENT            |
+| PARAMETER | DESCRIPTION | SETTING | COMMENT |
+| - | - | - | - |
+| SGT | This signed value controls the StallGuard2 threshold level for stall detection and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. A higher value makes StallGuard2 less sensitive and requires more torque to indicate a stall. | 0 | indifferent value |
+| SGT | This signed value controls the StallGuard2 threshold level for stall detection and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. A higher value makes StallGuard2 less sensitive and requires more torque to indicate a stall. | +1…+63 | less sensitivity |
+| SGT | This signed value controls the StallGuard2 threshold level for stall detection and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. A higher value makes StallGuard2 less sensitive and requires more torque to indicate a stall. | -1…-64 | higher sensitivity |
+| sfilt | Enables the StallGuard2 filter for more precision of the measurement. If set, reduces the measurement frequency to one measurement per electrical period of the motor (4 fullsteps). | 0 | standard mode |
+| sfilt | Enables the StallGuard2 filter for more precision of the measurement. If set, reduces the measurement frequency to one measurement per electrical period of the motor (4 fullsteps). | 1 | filtered mode |
+| STATUS WORD | DESCRIPTION | RANGE | COMMENT |
 
 ## Table 20. StallGuard2-Related Parameters (continued)
 
-| SG_RESULT   | This is the StallGuard2 result. A higher reading indicates less mechanical load. A lower reading indicates a higher load and thus a higher load angle. Tune the SGT setting to show a SG_RESULT reading of roughly 0 to 100 at maximum load before motor stall.   | 0…1023   | 0: highest load low value: high load high value: less load   |
-|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|--------------------------------------------------------------|
+| SG_RESULT | This is the StallGuard2 result. A higher reading indicates less mechanical load. A lower reading indicates a higher load and thus a higher load angle. Tune the SGT setting to show a SG_RESULT reading of roughly 0 to 100 at maximum load before motor stall. | 0…1023 | 0: highest load low value: high load high value: less load |
+| - | - | - | - |
 
 ## StallGuard2 Update Rate and Filter
 
@@ -1575,20 +1575,20 @@ Figure 22. StallGuard4 Mode of Operation
 
 ## Table 21. StallGuard4-Related Parameters
 
-| PARAMETER   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                  | SETTING   | COMMENT                                                                                                     |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|-------------------------------------------------------------------------------------------------------------|
-| SG4_THRS    | This value controls the StallGuard4 threshold level for stall detection. It compensates for motor-specific characteristics and controls sensitivity. A higher value gives a higher sensitivity. A higher value makes StallGuard4 more sensitive and requires less torque to indicate a stall.                                                                                                                                | 0… 255    | This value is compared to SG4_RESULT. The stall output becomes active if SG4_RESULT falls below this value. |
-| STATUS WORD | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                  | RANGE     | COMMENT                                                                                                     |
-| SG4_RESULT  | This is the StallGuard4 result . A higher reading indicates less mechanical load. A lower reading indicates a higher load and thus a higher load angle. This value becomes generated independent of the enabling conditions like the actual chopper mode and velocity thresholds like VCOOLTHRS. The result is calculated from SG4_IND_x measurements, adding one bit for higher precision and similar range as StallGuard2. | 0…510     | Low value: highest load High value: low/no load                                                             |
+| PARAMETER | DESCRIPTION | SETTING | COMMENT |
+| - | - | - | - |
+| SG4_THRS | This value controls the StallGuard4 threshold level for stall detection. It compensates for motor-specific characteristics and controls sensitivity. A higher value gives a higher sensitivity. A higher value makes StallGuard4 more sensitive and requires less torque to indicate a stall. | 0… 255 | This value is compared to SG4_RESULT. The stall output becomes active if SG4_RESULT falls below this value. |
+| STATUS WORD | DESCRIPTION | RANGE | COMMENT |
+| SG4_RESULT | This is the StallGuard4 result . A higher reading indicates less mechanical load. A lower reading indicates a higher load and thus a higher load angle. This value becomes generated independent of the enabling conditions like the actual chopper mode and velocity thresholds like VCOOLTHRS. The result is calculated from SG4_IND_x measurements, adding one bit for higher precision and similar range as StallGuard2. | 0…510 | Low value: highest load High value: low/no load |
 
 ## TMC2240
 
 Table 21. StallGuard4-Related Parameters (continued)
 
-| SG4_IND_3 SG4_IND_2 SG4_IND_1 SG4_IND_0   | Individual measurements for motor phase A falling ( SG4_IND_0 ) / rising ( SG4_IND_1 ) transition resp. phase B falling ( SG4_IND_2 )/rising ( SG4_IND_3 ) transition. Individual measurements are available in filtered mode, only ( sg4_filt_en = 1). SG4_IND_0 covers all cases in unfiltered mode ( sg4_filt_en = 0)                                             | 0....255   | Low value: highest load High value: low/no load                                    |
-|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|------------------------------------------------------------------------------------|
-| sg4_filt_en                               | 0: Unfiltered operation, SG4_RESULT updates with each fullstep 1: Filtered operation, SG4_IND_0...3 available, SG4_RESULT gives the average of last four SG4_IND_x measurements                                                                                                                                                                                      | 0 1        | 0: filter off 1: filtered operation, SG4_IND values available                      |
-| sg_angle_offset                           | This flag enables optimized switching between StealthChop2 and SpreadCycle, by using the SG4_RESULT to determine the phase lag in StealthChop2 and compensate for the phase jump when switching from voltage-controlled to current-controlled operation in SpreadCycle. The phase offset becomes stored and is subtracted again when switching back to StealthChop2. | 0 1        | 0: No angle correction 1: Optimized switching between StealthChop2 and SpreadCycle |
+| SG4_IND_3 SG4_IND_2 SG4_IND_1 SG4_IND_0 | Individual measurements for motor phase A falling ( SG4_IND_0 ) / rising ( SG4_IND_1 ) transition resp. phase B falling ( SG4_IND_2 )/rising ( SG4_IND_3 ) transition. Individual measurements are available in filtered mode, only ( sg4_filt_en = 1). SG4_IND_0 covers all cases in unfiltered mode ( sg4_filt_en = 0) | 0....255 | Low value: highest load High value: low/no load |
+| - | - | - | - |
+| sg4_filt_en | 0: Unfiltered operation, SG4_RESULT updates with each fullstep 1: Filtered operation, SG4_IND_0...3 available, SG4_RESULT gives the average of last four SG4_IND_x measurements | 0 1 | 0: filter off 1: filtered operation, SG4_IND values available |
+| sg_angle_offset | This flag enables optimized switching between StealthChop2 and SpreadCycle, by using the SG4_RESULT to determine the phase lag in StealthChop2 and compensate for the phase jump when switching from voltage-controlled to current-controlled operation in SpreadCycle. The phase offset becomes stored and is subtracted again when switching back to StealthChop2. | 0 1 | 0: No angle correction 1: Optimized switching between StealthChop2 and SpreadCycle |
 
 ## Tuning StallGuard4
 
@@ -1638,11 +1638,11 @@ CoolStep is controlled by several parameters, but two are critical for understan
 
 ## Table 22. CoolStep Critical Parameters
 
-| PARAMETER   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                     | RANGE   | COMMENT                                |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------------------------------------|
-| SEMIN       | 4-bit unsigned integer that sets a lower threshold . If SG_RESULT goes below this threshold (indicating a large load), CoolStep increases the current to both coils. The 4-bit SEMIN value is scaled by 32 to cover the lower half of the range of the 10-bit SG_RESULT value. (The name of this parameter is derived from smartEnergy, which is an earlier name for CoolStep.) | 0       | disable CoolStep                       |
-| SEMIN       | 4-bit unsigned integer that sets a lower threshold . If SG_RESULT goes below this threshold (indicating a large load), CoolStep increases the current to both coils. The 4-bit SEMIN value is scaled by 32 to cover the lower half of the range of the 10-bit SG_RESULT value. (The name of this parameter is derived from smartEnergy, which is an earlier name for CoolStep.) | 1…15    | threshold is SEMIN x 32                |
-| SEMAX       | 4-bit unsigned integer that controls an upper threshold . If SG_RESULT is sampled equal to or above this threshold enough times (indicating a light load), CoolStep decreases the current to both coils. The upper threshold is ( SEMIN + SEMAX + 1) x 32.                                                                                                                      | 0…15    | threshold is ( SEMIN + SEMAX + 1) x 32 |
+| PARAMETER | DESCRIPTION | RANGE | COMMENT |
+| - | - | - | - |
+| SEMIN | 4-bit unsigned integer that sets a lower threshold . If SG_RESULT goes below this threshold (indicating a large load), CoolStep increases the current to both coils. The 4-bit SEMIN value is scaled by 32 to cover the lower half of the range of the 10-bit SG_RESULT value. (The name of this parameter is derived from smartEnergy, which is an earlier name for CoolStep.) | 0 | disable CoolStep |
+| SEMIN | 4-bit unsigned integer that sets a lower threshold . If SG_RESULT goes below this threshold (indicating a large load), CoolStep increases the current to both coils. The 4-bit SEMIN value is scaled by 32 to cover the lower half of the range of the 10-bit SG_RESULT value. (The name of this parameter is derived from smartEnergy, which is an earlier name for CoolStep.) | 1…15 | threshold is SEMIN x 32 |
+| SEMAX | 4-bit unsigned integer that controls an upper threshold . If SG_RESULT is sampled equal to or above this threshold enough times (indicating a light load), CoolStep decreases the current to both coils. The upper threshold is ( SEMIN + SEMAX + 1) x 32. | 0…15 | threshold is ( SEMIN + SEMAX + 1) x 32 |
 
 The figure below shows the operating regions of CoolStep:
 
@@ -1660,22 +1660,22 @@ Figure 23. CoolStep Adapts Motor Current to the Load
 
 ## Table 23. CoolStep Additional Parameters and Status Information
 
-| PARAMETER   | DESCRIPTION                                                                                                                                                                                                                                                                                                             | RANGE       | COMMENT                                                                     |
-|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|-----------------------------------------------------------------------------|
-| SEUP        | Sets the current increment step . The motor current becomes incremented by this setting whenever a new StallGuard2 or StallGuard4 value is measured that lies below the lower threshold as set by SEMIN .                                                                                                               | 0…3         | step width of CS value CS_ACTUAL is 1, 2, 4, 8                              |
-| SEDN        | Sets the number of StallGuard2 / StallGuard4 readings above the upper threshold necessary for each current decrement of the motor current.                                                                                                                                                                              | 0…3         | number of StallGuard2 measurements per decrement: 32, 8, 2, 1               |
-| SEIMIN      | Sets the lower motor current limit for CoolStep operation by scaling the IRUN current setting. When using StealthChop2, make sure to operate well above the minimum motor current as determined for StealthChop2 current regulation, especially when a reduction down to 25% is desired.                                | 0           | 0: 1/2 of IRUN (when used with StealthChop requires IRUN ≥ 16)              |
-| SEIMIN      | Sets the lower motor current limit for CoolStep operation by scaling the IRUN current setting. When using StealthChop2, make sure to operate well above the minimum motor current as determined for StealthChop2 current regulation, especially when a reduction down to 25% is desired.                                | 1           | 1: 1/4 of IRUN (when used with StealthChop requires IRUN ≥ 28)              |
-| TCOOLTHRS   | Lower velocity threshold for switching on CoolStep. Below this velocity CoolStep becomes disabled. Adapt to the lower limit of the velocity range where StallGuard2 gives a stable result. Hint: May be adapted to disable CoolStep during acceleration and deceleration phase by setting VCOOLTHRS identical to VMAX . | 1… 2 20 - 1 | Specifies lower CoolStep velocity by comparing the threshold value to TSTEP |
-| THIGH       | Upper velocity threshold value for CoolStep. Above this velocity CoolStep becomes disabled. Adapt to the velocity range where StallGuard2 / StallGuard4 gives a stable result.                                                                                                                                          | 1… 2 20 - 1 | Also controls additional functions like switching to fullstepping.          |
-| STATUS WORD | DESCRIPTION                                                                                                                                                                                                                                                                                                             | RANGE       | COMMENT                                                                     |
+| PARAMETER | DESCRIPTION | RANGE | COMMENT |
+| - | - | - | - |
+| SEUP | Sets the current increment step . The motor current becomes incremented by this setting whenever a new StallGuard2 or StallGuard4 value is measured that lies below the lower threshold as set by SEMIN . | 0…3 | step width of CS value CS_ACTUAL is 1, 2, 4, 8 |
+| SEDN | Sets the number of StallGuard2 / StallGuard4 readings above the upper threshold necessary for each current decrement of the motor current. | 0…3 | number of StallGuard2 measurements per decrement: 32, 8, 2, 1 |
+| SEIMIN | Sets the lower motor current limit for CoolStep operation by scaling the IRUN current setting. When using StealthChop2, make sure to operate well above the minimum motor current as determined for StealthChop2 current regulation, especially when a reduction down to 25% is desired. | 0 | 0: 1/2 of IRUN (when used with StealthChop requires IRUN ≥ 16) |
+| SEIMIN | Sets the lower motor current limit for CoolStep operation by scaling the IRUN current setting. When using StealthChop2, make sure to operate well above the minimum motor current as determined for StealthChop2 current regulation, especially when a reduction down to 25% is desired. | 1 | 1: 1/4 of IRUN (when used with StealthChop requires IRUN ≥ 28) |
+| TCOOLTHRS | Lower velocity threshold for switching on CoolStep. Below this velocity CoolStep becomes disabled. Adapt to the lower limit of the velocity range where StallGuard2 gives a stable result. Hint: May be adapted to disable CoolStep during acceleration and deceleration phase by setting VCOOLTHRS identical to VMAX . | 1… 2 20 - 1 | Specifies lower CoolStep velocity by comparing the threshold value to TSTEP |
+| THIGH | Upper velocity threshold value for CoolStep. Above this velocity CoolStep becomes disabled. Adapt to the velocity range where StallGuard2 / StallGuard4 gives a stable result. | 1… 2 20 - 1 | Also controls additional functions like switching to fullstepping. |
+| STATUS WORD | DESCRIPTION | RANGE | COMMENT |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
 ## Table 23. CoolStep Additional Parameters and Status Information (continued)
 
-| CS_ACTUAL   | This status value provides the actual motor current scale as controlled by CoolStep. The value goes up to the IRUN value and down to the portion of IRUN as specified by SEIMIN .   | 0…31   | 1/32, 2/32, …32/32   |
-|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|----------------------|
+| CS_ACTUAL | This status value provides the actual motor current scale as controlled by CoolStep. The value goes up to the IRUN value and down to the portion of IRUN as specified by SEIMIN . | 0…31 | 1/32, 2/32, …32/32 |
+| - | - | - | - |
 
 ## Tuning CoolStep
 
@@ -1834,16 +1834,16 @@ Encoder example settings for motor parameters:
 
 ## Table 24. Encoder Example Settings for a 200 Fullstep Motor with 256 Microsteps
 
-|   ENCODER RESOLUTION | REQUIRED ENCODER FACTOR                           | COMMENT                          |
-|----------------------|---------------------------------------------------|----------------------------------|
-|                  200 | 256                                               |                                  |
-|                  360 | 142.2222 = 9320675.5555/2 16 = 1422222.2222/10000 | No exact match possible!         |
-|                  500 | 102.4 = 6710886.4/2 16 = 1024000/10000            | Exact match with decimal setting |
-|                 1000 | 51.2                                              | Exact match with decimal setting |
-|                 1024 | 50                                                |                                  |
-|                 4000 | 12.8                                              | Exact match with decimal setting |
-|                 4096 | 12.5                                              |                                  |
-|                16384 | 3.125                                             |                                  |
+| ENCODER RESOLUTION | REQUIRED ENCODER FACTOR | COMMENT |
+| - | - | - |
+| 200 | 256 |  |
+| 360 | 142.2222 = 9320675.5555/2 16 = 1422222.2222/10000 | No exact match possible! |
+| 500 | 102.4 = 6710886.4/2 16 = 1024000/10000 | Exact match with decimal setting |
+| 1000 | 51.2 | Exact match with decimal setting |
+| 1024 | 50 |  |
+| 4000 | 12.8 | Exact match with decimal setting |
+| 4096 | 12.5 |  |
+| 16384 | 3.125 |  |
 
 ## Example:
 
@@ -1889,10 +1889,10 @@ When powering up the driver, all registers become reset to zero. This also affec
 
 Table 25. Methods for Position Recovery
 
-| ENABLE PIN DRV_ENN   | ACTIONS PRIOR TO POWER DOWN                                                                                                                                                                                                 | ACTIONS AT POWER-UP                                                                                                                                                                                                                                                                                                                                                                      |
-|----------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Fixed (to GND)       | Keep track of the motor position by counting steps following initial power-up. Prior to power down, move to a position that can be divided by 4 x microstep resolution. At these positions, MSCNT is 0. Store the position. | MSCNT is cleared to 0 automatically. Start moving the motor as desired.                                                                                                                                                                                                                                                                                                                  |
-| Controlled by CPU    | Read out MSCNT and store it (together with the absolute motor position).                                                                                                                                                    | Apply a number of steps to restore MSCNT to the stored value prior to enabling the motor driver. number of step pulses = position modulo (4 x microstep resolution) Example: at 32 microstep setting, each step pulse increments MSCNT by 256/32 = 8. Calculate position modulo 128 to yield the required number of steps. Apply 10 steps with DIR = 0 increases MSCNT to a value of 80. |
+| ENABLE PIN DRV_ENN | ACTIONS PRIOR TO POWER DOWN | ACTIONS AT POWER-UP |
+| - | - | - |
+| Fixed (to GND) | Keep track of the motor position by counting steps following initial power-up. Prior to power down, move to a position that can be divided by 4 x microstep resolution. At these positions, MSCNT is 0. Store the position. | MSCNT is cleared to 0 automatically. Start moving the motor as desired. |
+| Controlled by CPU | Read out MSCNT and store it (together with the absolute motor position). | Apply a number of steps to restore MSCNT to the stored value prior to enabling the motor driver. number of step pulses = position modulo (4 x microstep resolution) Example: at 32 microstep setting, each step pulse increments MSCNT by 256/32 = 8. Calculate position modulo 128 to yield the required number of steps. Apply 10 steps with DIR = 0 increases MSCNT to a value of 80. |
 
 ## Protections and Driver Diagnostics
 
@@ -2022,11 +2022,11 @@ Depending  on  the  full-scale  current  setting,  the  low-side  short  protect
 
 ## Table 26. Overcurrent Protection Thresholds Based on the Full-Scale Current Setting
 
-| FULL-SCALE CURRENT SETTING (BITS)   |   OVERCURRENT PROTECTION THRESHOLD [A] |
-|-------------------------------------|----------------------------------------|
-| 10 (and 11)                         |                                   5    |
-| 01                                  |                                   3.33 |
-| 00                                  |                                   1.67 |
+| FULL-SCALE CURRENT SETTING (BITS) | OVERCURRENT PROTECTION THRESHOLD [A] |
+| - | - |
+| 10 (and 11) | 5 |
+| 01 | 3.33 |
+| 00 | 1.67 |
 
 ## Open Load Diagnostics
 
@@ -2158,216 +2158,216 @@ Details on all registers and their content are given in the register map section
 
 ## Table 27. Overview of Register Map
 
-| REGISTER                                               | DESCRIPTION                                                                                                                                                                                                                  |
-|--------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| General Configuration Registers                        | These registers contain ● global configuration ● global status flags ● interface configuration ● and I/O signal configuration                                                                                                |
-| Velocity Dependent Driver Feature Control Register Set | This register group offers registers for ● driver current control ● setting thresholds for CoolStep operation ● setting thresholds for different chopper modes                                                               |
-| Direct Mode Registers                                  | This register group offers registers used for the direct coil current control mode.                                                                                                                                          |
-| Encoder Register Set                                   | The encoder register group offers all registers needed for proper ABN encoder operation.                                                                                                                                     |
-| ADC Registers                                          | This register group offers registers to control and read the internal ADC.                                                                                                                                                   |
-| Motor Driver Register Set                              | This register group offers registers for ● setting/reading out microstep table and counter ● chopper and driver configuration ● CoolStep and StallGuard configuration ● reading out StallGuard values and driver error flags |
+| REGISTER | DESCRIPTION |
+| - | - |
+| General Configuration Registers | These registers contain ● global configuration ● global status flags ● interface configuration ● and I/O signal configuration |
+| Velocity Dependent Driver Feature Control Register Set | This register group offers registers for ● driver current control ● setting thresholds for CoolStep operation ● setting thresholds for different chopper modes |
+| Direct Mode Registers | This register group offers registers used for the direct coil current control mode. |
+| Encoder Register Set | The encoder register group offers all registers needed for proper ABN encoder operation. |
+| ADC Registers | This register group offers registers to control and read the internal ADC. |
+| Motor Driver Register Set | This register group offers registers for ● setting/reading out microstep table and counter ● chopper and driver configuration ● CoolStep and StallGuard configuration ● reading out StallGuard values and driver error flags |
 
 ## Register Map
 
 ## TMC2240
 
-| ADDRESS                                    | NAME                                       | MSB                                        |                                            |                                            |                                            |                                            |                                            |                                            | LSB                                        |
-|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| General Configuration Registers            | General Configuration Registers            | General Configuration Registers            | General Configuration Registers            | General Configuration Registers            | General Configuration Registers            | General Configuration Registers            | General Configuration Registers            | General Configuration Registers            | General Configuration Registers            |
-| 0x00                                       | GCONF[31:24]                               | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x00                                       | GCONF[23:16]                               | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | direct_m ode                               |
-| 0x00                                       | GCONF[15:8]                                | stop_ena ble                               | small_hy steresis                          | diag1_pu shpull                            | diag0_pu shpull                            | -                                          | diag1_on state                             | diag1_in dex                               | diag1_st all                               |
-| 0x00                                       | GCONF[7:0]                                 | diag0_st all                               | diag0_ot pw                                | diag0_er ror                               | shaft                                      | multistep _filt                            | en_pwm _mode                               | fast_stan dstill                           | -                                          |
-| 0x01                                       | GSTAT[31:24]                               | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x01                                       | GSTAT[23:16]                               | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x01                                       | GSTAT[15:8]                                | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x01                                       | GSTAT[7:0]                                 | -                                          | -                                          | -                                          | vm_uvlo                                    | register_ reset                            | uv_cp                                      | drv_err                                    | reset                                      |
-| 0x02                                       | IFCNT[31:24]                               | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x02                                       | IFCNT[23:16]                               | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x02                                       | IFCNT[15:8]                                | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x02                                       | IFCNT[7:0]                                 |                                            |                                            |                                            | IFCNT[7:0]                                 |                                            |                                            |                                            |                                            |
-| 0x03                                       | NODECONF[31:24]                            | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x03                                       | NODECONF[23:16]                            | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x03                                       | NODECONF[15:8]                             | -                                          | -                                          | -                                          | -                                          |                                            | SENDDELAY[3:0]                             |                                            |                                            |
-| 0x03                                       | NODECONF[7:0]                              |                                            |                                            |                                            | NODEADDR[7:0]                              |                                            |                                            |                                            |                                            |
-| 0x04                                       | IOIN[31:24]                                |                                            |                                            |                                            | VERSION[7:0]                               |                                            |                                            |                                            |                                            |
-| 0x04                                       | IOIN[23:16]                                | -                                          | -                                          | -                                          | -                                          | -                                          | SILICON_RV[2:0]                            | SILICON_RV[2:0]                            | SILICON_RV[2:0]                            |
-| 0x04                                       | IOIN[15:8]                                 | ADC_ER R                                   | EXT_CL K                                   | EXT_RE S_DET                               | OUTPUT                                     | COMP_ B1_B2                                | COMP_ A1_A2                                | COMP_ B                                    | COMP_ A                                    |
-| 0x04                                       | IOIN[7:0]                                  | reserved                                   | UART_E N                                   | ENCN                                       | DRV_EN N                                   | ENCA                                       | ENCB                                       | DIR                                        | STEP                                       |
-| 0x0A                                       | DRV_CONF[31:24]                            | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x0A                                       | DRV_CONF[23:16]                            | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x0A                                       | DRV_CONF[15:8]                             | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x0A                                       | DRV_CONF[7:0]                              | -                                          | -                                          | SLOPE_CONTROL[ 1:0]                        | SLOPE_CONTROL[ 1:0]                        | -                                          | -                                          | CURRENT_RANGE[ 1:0]                        | CURRENT_RANGE[ 1:0]                        |
-| 0x0B                                       | GLOBAL SCALER[31:24]                       | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x0B                                       | GLOBAL SCALER[23:16]                       | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x0B                                       | GLOBAL SCALER[15:8]                        | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          | -                                          |
-| 0x0B                                       | GLOBAL SCALER[7:0]                         |                                            |                                            |                                            | GLOBALSCALER[7:0]                          |                                            |                                            |                                            |                                            |
+| ADDRESS | NAME | MSB |  |  |  |  |  |  | LSB |
+| - | - | - | - | - | - | - | - | - | - |
+| General Configuration Registers | General Configuration Registers | General Configuration Registers | General Configuration Registers | General Configuration Registers | General Configuration Registers | General Configuration Registers | General Configuration Registers | General Configuration Registers | General Configuration Registers |
+| 0x00 | GCONF[31:24] | - | - | - | - | - | - | - | - |
+| 0x00 | GCONF[23:16] | - | - | - | - | - | - | - | direct_m ode |
+| 0x00 | GCONF[15:8] | stop_ena ble | small_hy steresis | diag1_pu shpull | diag0_pu shpull | - | diag1_on state | diag1_in dex | diag1_st all |
+| 0x00 | GCONF[7:0] | diag0_st all | diag0_ot pw | diag0_er ror | shaft | multistep _filt | en_pwm _mode | fast_stan dstill | - |
+| 0x01 | GSTAT[31:24] | - | - | - | - | - | - | - | - |
+| 0x01 | GSTAT[23:16] | - | - | - | - | - | - | - | - |
+| 0x01 | GSTAT[15:8] | - | - | - | - | - | - | - | - |
+| 0x01 | GSTAT[7:0] | - | - | - | vm_uvlo | register_ reset | uv_cp | drv_err | reset |
+| 0x02 | IFCNT[31:24] | - | - | - | - | - | - | - | - |
+| 0x02 | IFCNT[23:16] | - | - | - | - | - | - | - | - |
+| 0x02 | IFCNT[15:8] | - | - | - | - | - | - | - | - |
+| 0x02 | IFCNT[7:0] |  |  |  | IFCNT[7:0] |  |  |  |  |
+| 0x03 | NODECONF[31:24] | - | - | - | - | - | - | - | - |
+| 0x03 | NODECONF[23:16] | - | - | - | - | - | - | - | - |
+| 0x03 | NODECONF[15:8] | - | - | - | - |  | SENDDELAY[3:0] |  |  |
+| 0x03 | NODECONF[7:0] |  |  |  | NODEADDR[7:0] |  |  |  |  |
+| 0x04 | IOIN[31:24] |  |  |  | VERSION[7:0] |  |  |  |  |
+| 0x04 | IOIN[23:16] | - | - | - | - | - | SILICON_RV[2:0] | SILICON_RV[2:0] | SILICON_RV[2:0] |
+| 0x04 | IOIN[15:8] | ADC_ER R | EXT_CL K | EXT_RE S_DET | OUTPUT | COMP_ B1_B2 | COMP_ A1_A2 | COMP_ B | COMP_ A |
+| 0x04 | IOIN[7:0] | reserved | UART_E N | ENCN | DRV_EN N | ENCA | ENCB | DIR | STEP |
+| 0x0A | DRV_CONF[31:24] | - | - | - | - | - | - | - | - |
+| 0x0A | DRV_CONF[23:16] | - | - | - | - | - | - | - | - |
+| 0x0A | DRV_CONF[15:8] | - | - | - | - | - | - | - | - |
+| 0x0A | DRV_CONF[7:0] | - | - | SLOPE_CONTROL[ 1:0] | SLOPE_CONTROL[ 1:0] | - | - | CURRENT_RANGE[ 1:0] | CURRENT_RANGE[ 1:0] |
+| 0x0B | GLOBAL SCALER[31:24] | - | - | - | - | - | - | - | - |
+| 0x0B | GLOBAL SCALER[23:16] | - | - | - | - | - | - | - | - |
+| 0x0B | GLOBAL SCALER[15:8] | - | - | - | - | - | - | - | - |
+| 0x0B | GLOBAL SCALER[7:0] |  |  |  | GLOBALSCALER[7:0] |  |  |  |  |
 | Velocity Dependent Configuration Registers | Velocity Dependent Configuration Registers | Velocity Dependent Configuration Registers | Velocity Dependent Configuration Registers | Velocity Dependent Configuration Registers | Velocity Dependent Configuration Registers | Velocity Dependent Configuration Registers | Velocity Dependent Configuration Registers | Velocity Dependent Configuration Registers | Velocity Dependent Configuration Registers |
-| 0x10                                       | IHOLD_IRUN[31:24]                          | -                                          | -                                          | -                                          | -                                          |                                            | IRUNDELAY[3:0]                             | IRUNDELAY[3:0]                             | IRUNDELAY[3:0]                             |
-|                                            | IHOLD_IRUN[23:16]                          | -                                          | -                                          | -                                          | -                                          | IHOLDDELAY[3:0]                            | IHOLDDELAY[3:0]                            | IHOLDDELAY[3:0]                            | IHOLDDELAY[3:0]                            |
+| 0x10 | IHOLD_IRUN[31:24] | - | - | - | - |  | IRUNDELAY[3:0] | IRUNDELAY[3:0] | IRUNDELAY[3:0] |
+|  | IHOLD_IRUN[23:16] | - | - | - | - | IHOLDDELAY[3:0] | IHOLDDELAY[3:0] | IHOLDDELAY[3:0] | IHOLDDELAY[3:0] |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| ADDRESS              | NAME                 | MSB              |                   |                  |                    |                    |                    |                    | LSB                |
-|----------------------|----------------------|------------------|-------------------|------------------|--------------------|--------------------|--------------------|--------------------|--------------------|
-|                      | IHOLD_IRUN[15:8]     | -                | -                 | -                | IRUN[4:0]          | IRUN[4:0]          | IRUN[4:0]          | IRUN[4:0]          | IRUN[4:0]          |
-|                      | IHOLD_IRUN[7:0]      | -                | -                 | -                |                    |                    | IHOLD[4:0]         |                    |                    |
-| 0x11                 | TPOWERDOWN[31:24]    | -                | -                 | -                | -                  | -                  | -                  | -                  | -                  |
-| 0x11                 | TPOWERDOWN[23:16]    | -                | -                 | -                | -                  | -                  | -                  | -                  | -                  |
-| 0x11                 | TPOWERDOWN[15:8]     | -                | -                 | -                | -                  | -                  | -                  | -                  | -                  |
-| 0x11                 | TPOWERDOWN[7:0]      |                  |                   |                  | TPOWERDOWN[7:0]    | TPOWERDOWN[7:0]    | TPOWERDOWN[7:0]    | TPOWERDOWN[7:0]    | TPOWERDOWN[7:0]    |
-| 0x12                 | TSTEP[31:24]         | -                | -                 | -                | -                  | -                  | -                  | -                  | -                  |
-| 0x12                 | TSTEP[23:16]         | -                | -                 | -                | -                  |                    | TSTEP[19:16]       | TSTEP[19:16]       | TSTEP[19:16]       |
-| 0x12                 | TSTEP[15:8]          |                  |                   |                  | TSTEP[15:8]        | TSTEP[15:8]        | TSTEP[15:8]        | TSTEP[15:8]        | TSTEP[15:8]        |
-| 0x12                 | TSTEP[7:0]           |                  |                   |                  | TSTEP[7:0]         | TSTEP[7:0]         |                    |                    |                    |
-| 0x13                 | TPWMTHRS[31:24]      | -                | -                 | -                | -                  | -                  | -                  | -                  | -                  |
-| 0x13                 | TPWMTHRS[23:16]      | -                | -                 | -                | -                  |                    | TPWMTHRS[19:16]    | TPWMTHRS[19:16]    | TPWMTHRS[19:16]    |
-| 0x13                 | TPWMTHRS[15:8]       |                  |                   |                  | TPWMTHRS[15:8]     | TPWMTHRS[15:8]     | TPWMTHRS[15:8]     | TPWMTHRS[15:8]     | TPWMTHRS[15:8]     |
-| 0x13                 | TPWMTHRS[7:0]        |                  |                   |                  | TPWMTHRS[7:0]      | TPWMTHRS[7:0]      |                    |                    |                    |
-| 0x14                 | TCOOLTHRS[31:24]     | -                | -                 | -                | -                  | -                  | -                  | -                  | -                  |
-| 0x14                 | TCOOLTHRS[23:16]     | -                | -                 | -                | -                  |                    | TCOOLTHRS[19:16]   | TCOOLTHRS[19:16]   | TCOOLTHRS[19:16]   |
-| 0x14                 | TCOOLTHRS[15:8]      |                  |                   |                  | TCOOLTHRS[15:8]    | TCOOLTHRS[15:8]    | TCOOLTHRS[15:8]    | TCOOLTHRS[15:8]    | TCOOLTHRS[15:8]    |
-| 0x14                 | TCOOLTHRS[7:0]       |                  |                   |                  | TCOOLTHRS[7:0]     | TCOOLTHRS[7:0]     |                    |                    |                    |
-| 0x15                 | THIGH[31:24]         | -                | -                 | -                | -                  | -                  | -                  | -                  | -                  |
-| 0x15                 | THIGH[23:16]         | -                | -                 | -                | -                  |                    | THIGH[19:16]       | THIGH[19:16]       | THIGH[19:16]       |
-| 0x15                 | THIGH[15:8]          |                  |                   |                  | THIGH[15:8]        | THIGH[15:8]        | THIGH[15:8]        | THIGH[15:8]        | THIGH[15:8]        |
-| 0x15                 | THIGH[7:0]           |                  |                   |                  | THIGH[7:0]         | THIGH[7:0]         |                    |                    |                    |
-| Direct Mode Register | Direct Mode Register |                  |                   |                  |                    |                    |                    |                    |                    |
-| 0x2D                 | DIRECT_MODE[31:24]   | -                | -                 | -                | -                  | -                  | -                  | -                  | DIRECT _COIL_B [8] |
-| 0x2D                 | DIRECT_MODE[23:16]   |                  |                   |                  | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] |
-| 0x2D                 | DIRECT_MODE[15:8]    | -                | -                 | -                | -                  | -                  | -                  | -                  | DIRECT _COIL_A [8] |
-| 0x2D                 | DIRECT_MODE[7:0]     |                  |                   |                  | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] |
-| Encoder Registers    | Encoder Registers    |                  |                   |                  |                    |                    |                    |                    |                    |
-| 0x38                 | ENCMODE[31:24]       | -                | -                 | -                | -                  | -                  | -                  | -                  | -                  |
-| 0x38                 | ENCMODE[23:16]       | -                | -                 | -                | -                  | -                  | -                  | -                  | -                  |
-| 0x38                 | ENCMODE[15:8]        | -                | -                 | -                | -                  | -                  | enc_sel_ decimal   | -                  | clr_enc_ x         |
-| 0x38                 | ENCMODE[7:0]         |                  | pos_neg_edge[1:0] | clr_once         | clr_cont           | ignore_A B         | pol_N              | pol_B              | pol_A              |
-| 0x39                 | X_ENC[31:24]         |                  |                   |                  | X_ENC[31:24]       | X_ENC[31:24]       | X_ENC[31:24]       | X_ENC[31:24]       | X_ENC[31:24]       |
-| 0x39                 | X_ENC[23:16]         | X_ENC[23:16]     | X_ENC[23:16]      | X_ENC[23:16]     | X_ENC[23:16]       | X_ENC[23:16]       | X_ENC[23:16]       | X_ENC[23:16]       | X_ENC[23:16]       |
-| 0x39                 | X_ENC[15:8]          | X_ENC[15:8]      | X_ENC[15:8]       | X_ENC[15:8]      | X_ENC[15:8]        | X_ENC[15:8]        | X_ENC[15:8]        | X_ENC[15:8]        | X_ENC[15:8]        |
-| 0x39                 | X_ENC[7:0]           | X_ENC[7:0]       | X_ENC[7:0]        | X_ENC[7:0]       | X_ENC[7:0]         | X_ENC[7:0]         | X_ENC[7:0]         | X_ENC[7:0]         | X_ENC[7:0]         |
-| 0x3A                 | ENC_CONST[31:24]     | ENC_CONST[31:24] | ENC_CONST[31:24]  | ENC_CONST[31:24] | ENC_CONST[31:24]   | ENC_CONST[31:24]   | ENC_CONST[31:24]   | ENC_CONST[31:24]   | ENC_CONST[31:24]   |
-|                      | ENC_CONST[23:16]     | ENC_CONST[23:16] | ENC_CONST[23:16]  | ENC_CONST[23:16] | ENC_CONST[23:16]   | ENC_CONST[23:16]   | ENC_CONST[23:16]   | ENC_CONST[23:16]   | ENC_CONST[23:16]   |
+| ADDRESS | NAME | MSB |  |  |  |  |  |  | LSB |
+| - | - | - | - | - | - | - | - | - | - |
+|  | IHOLD_IRUN[15:8] | - | - | - | IRUN[4:0] | IRUN[4:0] | IRUN[4:0] | IRUN[4:0] | IRUN[4:0] |
+|  | IHOLD_IRUN[7:0] | - | - | - |  |  | IHOLD[4:0] |  |  |
+| 0x11 | TPOWERDOWN[31:24] | - | - | - | - | - | - | - | - |
+| 0x11 | TPOWERDOWN[23:16] | - | - | - | - | - | - | - | - |
+| 0x11 | TPOWERDOWN[15:8] | - | - | - | - | - | - | - | - |
+| 0x11 | TPOWERDOWN[7:0] |  |  |  | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] |
+| 0x12 | TSTEP[31:24] | - | - | - | - | - | - | - | - |
+| 0x12 | TSTEP[23:16] | - | - | - | - |  | TSTEP[19:16] | TSTEP[19:16] | TSTEP[19:16] |
+| 0x12 | TSTEP[15:8] |  |  |  | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8] |
+| 0x12 | TSTEP[7:0] |  |  |  | TSTEP[7:0] | TSTEP[7:0] |  |  |  |
+| 0x13 | TPWMTHRS[31:24] | - | - | - | - | - | - | - | - |
+| 0x13 | TPWMTHRS[23:16] | - | - | - | - |  | TPWMTHRS[19:16] | TPWMTHRS[19:16] | TPWMTHRS[19:16] |
+| 0x13 | TPWMTHRS[15:8] |  |  |  | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8] |
+| 0x13 | TPWMTHRS[7:0] |  |  |  | TPWMTHRS[7:0] | TPWMTHRS[7:0] |  |  |  |
+| 0x14 | TCOOLTHRS[31:24] | - | - | - | - | - | - | - | - |
+| 0x14 | TCOOLTHRS[23:16] | - | - | - | - |  | TCOOLTHRS[19:16] | TCOOLTHRS[19:16] | TCOOLTHRS[19:16] |
+| 0x14 | TCOOLTHRS[15:8] |  |  |  | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] |
+| 0x14 | TCOOLTHRS[7:0] |  |  |  | TCOOLTHRS[7:0] | TCOOLTHRS[7:0] |  |  |  |
+| 0x15 | THIGH[31:24] | - | - | - | - | - | - | - | - |
+| 0x15 | THIGH[23:16] | - | - | - | - |  | THIGH[19:16] | THIGH[19:16] | THIGH[19:16] |
+| 0x15 | THIGH[15:8] |  |  |  | THIGH[15:8] | THIGH[15:8] | THIGH[15:8] | THIGH[15:8] | THIGH[15:8] |
+| 0x15 | THIGH[7:0] |  |  |  | THIGH[7:0] | THIGH[7:0] |  |  |  |
+| Direct Mode Register | Direct Mode Register |  |  |  |  |  |  |  |  |
+| 0x2D | DIRECT_MODE[31:24] | - | - | - | - | - | - | - | DIRECT _COIL_B [8] |
+| 0x2D | DIRECT_MODE[23:16] |  |  |  | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] |
+| 0x2D | DIRECT_MODE[15:8] | - | - | - | - | - | - | - | DIRECT _COIL_A [8] |
+| 0x2D | DIRECT_MODE[7:0] |  |  |  | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] |
+| Encoder Registers | Encoder Registers |  |  |  |  |  |  |  |  |
+| 0x38 | ENCMODE[31:24] | - | - | - | - | - | - | - | - |
+| 0x38 | ENCMODE[23:16] | - | - | - | - | - | - | - | - |
+| 0x38 | ENCMODE[15:8] | - | - | - | - | - | enc_sel_ decimal | - | clr_enc_ x |
+| 0x38 | ENCMODE[7:0] |  | pos_neg_edge[1:0] | clr_once | clr_cont | ignore_A B | pol_N | pol_B | pol_A |
+| 0x39 | X_ENC[31:24] |  |  |  | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] |
+| 0x39 | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] |
+| 0x39 | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] |
+| 0x39 | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] |
+| 0x3A | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] |
+|  | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| ADDRESS                | NAME                         | MSB                          |                              |                              |                              |                              |                              |                              | LSB                          |
-|------------------------|------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|
-|                        | ENC_CONST[15:8]              | ENC_CONST[15:8]              | ENC_CONST[15:8]              | ENC_CONST[15:8]              | ENC_CONST[15:8]              | ENC_CONST[15:8]              | ENC_CONST[15:8]              | ENC_CONST[15:8]              | ENC_CONST[15:8]              |
-|                        | ENC_CONST[7:0]               | ENC_CONST[7:0]               | ENC_CONST[7:0]               | ENC_CONST[7:0]               | ENC_CONST[7:0]               | ENC_CONST[7:0]               | ENC_CONST[7:0]               | ENC_CONST[7:0]               | ENC_CONST[7:0]               |
-|                        | ENC_STATUS[31:24]            | -                            | -                            | -                            | -                            | -                            | -                            | -                            | -                            |
-| 0x3B                   | ENC_STATUS[23:16]            | -                            | -                            | -                            | -                            | -                            | -                            | -                            | -                            |
-|                        | ENC_STATUS[15:8]             | -                            | -                            | -                            | -                            | -                            | -                            | -                            | -                            |
-|                        | ENC_STATUS[7:0]              | -                            | -                            | -                            | -                            | -                            | -                            | -                            | n_event                      |
-| 0x3C                   | ENC_LATCH[31:24]             |                              |                              |                              | ENC_LATCH[31:24]             | ENC_LATCH[31:24]             | ENC_LATCH[31:24]             | ENC_LATCH[31:24]             | ENC_LATCH[31:24]             |
-| 0x3C                   | ENC_LATCH[23:16]             |                              |                              |                              | ENC_LATCH[23:16]             | ENC_LATCH[23:16]             | ENC_LATCH[23:16]             | ENC_LATCH[23:16]             | ENC_LATCH[23:16]             |
-| 0x3C                   | ENC_LATCH[15:8]              |                              |                              |                              | ENC_LATCH[15:8]              | ENC_LATCH[15:8]              | ENC_LATCH[15:8]              | ENC_LATCH[15:8]              | ENC_LATCH[15:8]              |
-| 0x3C                   | ENC_LATCH[7:0]               |                              |                              |                              | ENC_LATCH[7:0]               | ENC_LATCH[7:0]               | ENC_LATCH[7:0]               | ENC_LATCH[7:0]               | ENC_LATCH[7:0]               |
-| ADC Registers          | ADC Registers                | ADC Registers                | ADC Registers                | ADC Registers                | ADC Registers                | ADC Registers                | ADC Registers                | ADC Registers                | ADC Registers                |
-| 0x50                   | ADC_VSUPPLY_AIN[3 1:24]      | -                            | -                            | -                            | ADC_AIN[12:8]                | ADC_AIN[12:8]                | ADC_AIN[12:8]                | ADC_AIN[12:8]                | ADC_AIN[12:8]                |
-| 0x50                   | ADC_VSUPPLY_AIN[2 3:16]      | ADC_AIN[7:0]                 | ADC_AIN[7:0]                 | ADC_AIN[7:0]                 | ADC_AIN[7:0]                 | ADC_AIN[7:0]                 | ADC_AIN[7:0]                 | ADC_AIN[7:0]                 | ADC_AIN[7:0]                 |
-| 0x50                   | ADC_VSUPPLY_AIN[1 5:8]       | -                            | -                            | -                            | ADC_VSUPPLY[12:8]            | ADC_VSUPPLY[12:8]            | ADC_VSUPPLY[12:8]            | ADC_VSUPPLY[12:8]            | ADC_VSUPPLY[12:8]            |
-| 0x50                   | ADC_VSUPPLY_AIN[7: 0]        | ADC_VSUPPLY[7:0]             | ADC_VSUPPLY[7:0]             | ADC_VSUPPLY[7:0]             | ADC_VSUPPLY[7:0]             | ADC_VSUPPLY[7:0]             | ADC_VSUPPLY[7:0]             | ADC_VSUPPLY[7:0]             | ADC_VSUPPLY[7:0]             |
-| 0x51                   | ADC_TEMP[31:24]              | -                            | -                            | -                            | RESERVED[12:8]               | RESERVED[12:8]               | RESERVED[12:8]               | RESERVED[12:8]               | RESERVED[12:8]               |
-| 0x51                   | ADC_TEMP[23:16]              | RESERVED[7:0]                | RESERVED[7:0]                | RESERVED[7:0]                | RESERVED[7:0]                | RESERVED[7:0]                | RESERVED[7:0]                | RESERVED[7:0]                | RESERVED[7:0]                |
-| 0x51                   | ADC_TEMP[15:8]               | -                            | -                            | -                            | ADC_TEMP[12:8]               | ADC_TEMP[12:8]               | ADC_TEMP[12:8]               | ADC_TEMP[12:8]               | ADC_TEMP[12:8]               |
-| 0x51                   | ADC_TEMP[7:0]                | ADC_TEMP[7:0]                | ADC_TEMP[7:0]                | ADC_TEMP[7:0]                | ADC_TEMP[7:0]                | ADC_TEMP[7:0]                | ADC_TEMP[7:0]                | ADC_TEMP[7:0]                | ADC_TEMP[7:0]                |
-| 0x52                   | OTW_OV_VTH[31:24]            | -                            | -                            | -                            | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] |
-| 0x52                   | OTW_OV_VTH[23:16]            | OVERTEMPPREWARNING_VTH[7:0]  | OVERTEMPPREWARNING_VTH[7:0]  | OVERTEMPPREWARNING_VTH[7:0]  | OVERTEMPPREWARNING_VTH[7:0]  | OVERTEMPPREWARNING_VTH[7:0]  | OVERTEMPPREWARNING_VTH[7:0]  | OVERTEMPPREWARNING_VTH[7:0]  | OVERTEMPPREWARNING_VTH[7:0]  |
-| 0x52                   | OTW_OV_VTH[15:8]             | -                            | -                            | -                            |                              | OVERVOLTAGE_VTH[12:8]        | OVERVOLTAGE_VTH[12:8]        | OVERVOLTAGE_VTH[12:8]        | OVERVOLTAGE_VTH[12:8]        |
-| 0x52                   | OTW_OV_VTH[7:0]              | OVERVOLTAGE_VTH[7:0]         | OVERVOLTAGE_VTH[7:0]         | OVERVOLTAGE_VTH[7:0]         | OVERVOLTAGE_VTH[7:0]         | OVERVOLTAGE_VTH[7:0]         | OVERVOLTAGE_VTH[7:0]         | OVERVOLTAGE_VTH[7:0]         | OVERVOLTAGE_VTH[7:0]         |
-| Motor Driver Registers | Motor Driver Registers       | Motor Driver Registers       | Motor Driver Registers       | Motor Driver Registers       | Motor Driver Registers       | Motor Driver Registers       | Motor Driver Registers       | Motor Driver Registers       | Motor Driver Registers       |
-| 0x60                   | MSLUT_0[31:24]               | MSLUT_0[31:24]               | MSLUT_0[31:24]               | MSLUT_0[31:24]               | MSLUT_0[31:24]               | MSLUT_0[31:24]               | MSLUT_0[31:24]               | MSLUT_0[31:24]               | MSLUT_0[31:24]               |
-| 0x60                   | MSLUT_0[23:16]               | MSLUT_0[23:16]               | MSLUT_0[23:16]               | MSLUT_0[23:16]               | MSLUT_0[23:16]               | MSLUT_0[23:16]               | MSLUT_0[23:16]               | MSLUT_0[23:16]               | MSLUT_0[23:16]               |
-| 0x60                   | MSLUT_0[15:8]                | MSLUT_0[15:8]                | MSLUT_0[15:8]                | MSLUT_0[15:8]                | MSLUT_0[15:8]                | MSLUT_0[15:8]                | MSLUT_0[15:8]                | MSLUT_0[15:8]                | MSLUT_0[15:8]                |
-| 0x60                   | MSLUT_0[7:0]                 | MSLUT_0[7:0]                 | MSLUT_0[7:0]                 | MSLUT_0[7:0]                 | MSLUT_0[7:0]                 | MSLUT_0[7:0]                 | MSLUT_0[7:0]                 | MSLUT_0[7:0]                 | MSLUT_0[7:0]                 |
-| 0x61                   | MSLUT_1[31:24]               | MSLUT_1[31:24]               | MSLUT_1[31:24]               | MSLUT_1[31:24]               | MSLUT_1[31:24]               | MSLUT_1[31:24]               | MSLUT_1[31:24]               | MSLUT_1[31:24]               | MSLUT_1[31:24]               |
-| 0x61                   | MSLUT_1[15:8]                | MSLUT_1[15:8]                | MSLUT_1[15:8]                | MSLUT_1[15:8]                | MSLUT_1[15:8]                | MSLUT_1[15:8]                | MSLUT_1[15:8]                | MSLUT_1[15:8]                | MSLUT_1[15:8]                |
-| 0x62                   | MSLUT_1[7:0]                 | MSLUT_1[7:0]                 | MSLUT_1[7:0]                 | MSLUT_1[7:0]                 | MSLUT_1[7:0]                 | MSLUT_1[7:0]                 | MSLUT_1[7:0]                 | MSLUT_1[7:0]                 | MSLUT_1[7:0]                 |
-|                        | MSLUT_2[31:24]               | MSLUT_2[31:24]               | MSLUT_2[31:24]               | MSLUT_2[31:24]               | MSLUT_2[31:24]               | MSLUT_2[31:24]               | MSLUT_2[31:24]               | MSLUT_2[31:24]               | MSLUT_2[31:24]               |
-|                        | MSLUT_2[23:16]               | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] |
-|                        | MSLUT_2[15:8] MSLUT_2[7:0]   |                              |                              |                              |                              |                              |                              |                              |                              |
-|                        |                              | MSLUT_2[7:0]                 | MSLUT_2[7:0]                 | MSLUT_2[7:0]                 | MSLUT_2[7:0]                 | MSLUT_2[7:0]                 | MSLUT_2[7:0]                 | MSLUT_2[7:0]                 | MSLUT_2[7:0]                 |
-| 0x63                   | MSLUT_3[31:24]               | MSLUT_3[31:24]               | MSLUT_3[31:24]               | MSLUT_3[31:24]               | MSLUT_3[31:24]               | MSLUT_3[31:24]               | MSLUT_3[31:24]               | MSLUT_3[31:24]               | MSLUT_3[31:24]               |
-|                        | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] |
+| ADDRESS | NAME | MSB |  |  |  |  |  |  | LSB |
+| - | - | - | - | - | - | - | - | - | - |
+|  | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] |
+|  | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] |
+|  | ENC_STATUS[31:24] | - | - | - | - | - | - | - | - |
+| 0x3B | ENC_STATUS[23:16] | - | - | - | - | - | - | - | - |
+|  | ENC_STATUS[15:8] | - | - | - | - | - | - | - | - |
+|  | ENC_STATUS[7:0] | - | - | - | - | - | - | - | n_event |
+| 0x3C | ENC_LATCH[31:24] |  |  |  | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] |
+| 0x3C | ENC_LATCH[23:16] |  |  |  | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] |
+| 0x3C | ENC_LATCH[15:8] |  |  |  | ENC_LATCH[15:8] | ENC_LATCH[15:8] | ENC_LATCH[15:8] | ENC_LATCH[15:8] | ENC_LATCH[15:8] |
+| 0x3C | ENC_LATCH[7:0] |  |  |  | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] |
+| ADC Registers | ADC Registers | ADC Registers | ADC Registers | ADC Registers | ADC Registers | ADC Registers | ADC Registers | ADC Registers | ADC Registers |
+| 0x50 | ADC_VSUPPLY_AIN[3 1:24] | - | - | - | ADC_AIN[12:8] | ADC_AIN[12:8] | ADC_AIN[12:8] | ADC_AIN[12:8] | ADC_AIN[12:8] |
+| 0x50 | ADC_VSUPPLY_AIN[2 3:16] | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] |
+| 0x50 | ADC_VSUPPLY_AIN[1 5:8] | - | - | - | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] |
+| 0x50 | ADC_VSUPPLY_AIN[7: 0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] |
+| 0x51 | ADC_TEMP[31:24] | - | - | - | RESERVED[12:8] | RESERVED[12:8] | RESERVED[12:8] | RESERVED[12:8] | RESERVED[12:8] |
+| 0x51 | ADC_TEMP[23:16] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] |
+| 0x51 | ADC_TEMP[15:8] | - | - | - | ADC_TEMP[12:8] | ADC_TEMP[12:8] | ADC_TEMP[12:8] | ADC_TEMP[12:8] | ADC_TEMP[12:8] |
+| 0x51 | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] |
+| 0x52 | OTW_OV_VTH[31:24] | - | - | - | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] |
+| 0x52 | OTW_OV_VTH[23:16] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] |
+| 0x52 | OTW_OV_VTH[15:8] | - | - | - |  | OVERVOLTAGE_VTH[12:8] | OVERVOLTAGE_VTH[12:8] | OVERVOLTAGE_VTH[12:8] | OVERVOLTAGE_VTH[12:8] |
+| 0x52 | OTW_OV_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] |
+| Motor Driver Registers | Motor Driver Registers | Motor Driver Registers | Motor Driver Registers | Motor Driver Registers | Motor Driver Registers | Motor Driver Registers | Motor Driver Registers | Motor Driver Registers | Motor Driver Registers |
+| 0x60 | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] |
+| 0x60 | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] |
+| 0x60 | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] |
+| 0x60 | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] |
+| 0x61 | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] |
+| 0x61 | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] |
+| 0x62 | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] |
+|  | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] |
+|  | MSLUT_2[23:16] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] | MSLUT_2[23:16] MSLUT_2[15:8] |
+|  | MSLUT_2[15:8] MSLUT_2[7:0] |  |  |  |  |  |  |  |  |
+|  |  | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] |
+| 0x63 | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] |
+|  | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] | MSLUT_3[23:16] MSLUT_3[15:8] |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| ADDRESS   | NAME              | MSB               |                   |                   |                   |                   |                   | LSB               |                   |
-|-----------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
-| 0x64      | MSLUT_4[31:24]    | MSLUT_4[31:24]    | MSLUT_4[31:24]    | MSLUT_4[31:24]    | MSLUT_4[31:24]    | MSLUT_4[31:24]    | MSLUT_4[31:24]    | MSLUT_4[31:24]    | MSLUT_4[31:24]    |
-| 0x64      | MSLUT_4[23:16]    | MSLUT_4[23:16]    | MSLUT_4[23:16]    | MSLUT_4[23:16]    | MSLUT_4[23:16]    | MSLUT_4[23:16]    | MSLUT_4[23:16]    | MSLUT_4[23:16]    | MSLUT_4[23:16]    |
-| 0x64      | MSLUT_4[15:8]     | MSLUT_4[15:8]     | MSLUT_4[15:8]     | MSLUT_4[15:8]     | MSLUT_4[15:8]     | MSLUT_4[15:8]     | MSLUT_4[15:8]     | MSLUT_4[15:8]     | MSLUT_4[15:8]     |
-| 0x64      | MSLUT_4[7:0]      | MSLUT_4[7:0]      | MSLUT_4[7:0]      | MSLUT_4[7:0]      | MSLUT_4[7:0]      | MSLUT_4[7:0]      | MSLUT_4[7:0]      | MSLUT_4[7:0]      | MSLUT_4[7:0]      |
-| 0x65      | MSLUT_5[31:24]    | MSLUT_5[31:24]    | MSLUT_5[31:24]    | MSLUT_5[31:24]    | MSLUT_5[31:24]    | MSLUT_5[31:24]    | MSLUT_5[31:24]    | MSLUT_5[31:24]    | MSLUT_5[31:24]    |
-| 0x65      | MSLUT_5[23:16]    | MSLUT_5[23:16]    | MSLUT_5[23:16]    | MSLUT_5[23:16]    | MSLUT_5[23:16]    | MSLUT_5[23:16]    | MSLUT_5[23:16]    | MSLUT_5[23:16]    | MSLUT_5[23:16]    |
-| 0x65      | MSLUT_5[15:8]     | MSLUT_5[15:8]     | MSLUT_5[15:8]     | MSLUT_5[15:8]     | MSLUT_5[15:8]     | MSLUT_5[15:8]     | MSLUT_5[15:8]     | MSLUT_5[15:8]     | MSLUT_5[15:8]     |
-| 0x65      | MSLUT_5[7:0]      | MSLUT_5[7:0]      | MSLUT_5[7:0]      | MSLUT_5[7:0]      | MSLUT_5[7:0]      | MSLUT_5[7:0]      | MSLUT_5[7:0]      | MSLUT_5[7:0]      | MSLUT_5[7:0]      |
-| 0x66      | MSLUT_6[31:24]    | MSLUT_6[31:24]    | MSLUT_6[31:24]    | MSLUT_6[31:24]    | MSLUT_6[31:24]    | MSLUT_6[31:24]    | MSLUT_6[31:24]    | MSLUT_6[31:24]    | MSLUT_6[31:24]    |
-| 0x66      | MSLUT_6[23:16]    | MSLUT_6[23:16]    | MSLUT_6[23:16]    | MSLUT_6[23:16]    | MSLUT_6[23:16]    | MSLUT_6[23:16]    | MSLUT_6[23:16]    | MSLUT_6[23:16]    | MSLUT_6[23:16]    |
-| 0x66      | MSLUT_6[15:8]     | MSLUT_6[15:8]     | MSLUT_6[15:8]     | MSLUT_6[15:8]     | MSLUT_6[15:8]     | MSLUT_6[15:8]     | MSLUT_6[15:8]     | MSLUT_6[15:8]     | MSLUT_6[15:8]     |
-| 0x66      | MSLUT_6[7:0]      | MSLUT_6[7:0]      | MSLUT_6[7:0]      | MSLUT_6[7:0]      | MSLUT_6[7:0]      | MSLUT_6[7:0]      | MSLUT_6[7:0]      | MSLUT_6[7:0]      | MSLUT_6[7:0]      |
-| 0x67      | MSLUT_7[31:24]    | MSLUT_7[31:24]    | MSLUT_7[31:24]    | MSLUT_7[31:24]    | MSLUT_7[31:24]    | MSLUT_7[31:24]    | MSLUT_7[31:24]    | MSLUT_7[31:24]    | MSLUT_7[31:24]    |
-| 0x67      | MSLUT_7[23:16]    | MSLUT_7[23:16]    | MSLUT_7[23:16]    | MSLUT_7[23:16]    | MSLUT_7[23:16]    | MSLUT_7[23:16]    | MSLUT_7[23:16]    | MSLUT_7[23:16]    | MSLUT_7[23:16]    |
-| 0x67      | MSLUT_7[15:8]     | MSLUT_7[15:8]     | MSLUT_7[15:8]     | MSLUT_7[15:8]     | MSLUT_7[15:8]     | MSLUT_7[15:8]     | MSLUT_7[15:8]     | MSLUT_7[15:8]     | MSLUT_7[15:8]     |
-| 0x67      | MSLUT_7[7:0]      | MSLUT_7[7:0]      | MSLUT_7[7:0]      | MSLUT_7[7:0]      | MSLUT_7[7:0]      | MSLUT_7[7:0]      | MSLUT_7[7:0]      | MSLUT_7[7:0]      | MSLUT_7[7:0]      |
-| 0x68      | MSLUTSEL[31:24]   | X3[7:0]           | X3[7:0]           | X3[7:0]           | X3[7:0]           | X3[7:0]           | X3[7:0]           | X3[7:0]           | X3[7:0]           |
-| 0x68      | MSLUTSEL[23:16]   | X2[7:0]           | X2[7:0]           | X2[7:0]           | X2[7:0]           | X2[7:0]           | X2[7:0]           | X2[7:0]           | X2[7:0]           |
-| 0x68      | MSLUTSEL[15:8]    | X1[7:0]           | X1[7:0]           | X1[7:0]           | X1[7:0]           | X1[7:0]           | X1[7:0]           | X1[7:0]           | X1[7:0]           |
-| 0x68      | MSLUTSEL[7:0]     | W3[1:0] W2[1:0]   | W3[1:0] W2[1:0]   | W3[1:0] W2[1:0]   | W1[1:0]           | W1[1:0]           | W0[1:0]           | W0[1:0]           | W0[1:0]           |
-| 0x69      | MSLUTSTART[31:24] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] |
-| 0x69      | MSLUTSTART[23:16] | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  |
-| 0x69      | MSLUTSTART[15:8]  | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| 0x69      | MSLUTSTART[7:0]   | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    |
-| 0x6A      | MSCNT[31:24]      | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| 0x6A      | MSCNT[23:16]      | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| 0x6A      | MSCNT[15:8]       | -                 | -                 | -                 | -                 | -                 | -                 | MSCNT[9:8]        | MSCNT[9:8]        |
-| 0x6A      | MSCNT[7:0]        | MSCNT[7:0]        | MSCNT[7:0]        | MSCNT[7:0]        | MSCNT[7:0]        | MSCNT[7:0]        | MSCNT[7:0]        | MSCNT[7:0]        | MSCNT[7:0]        |
-| 0x6B      | MSCURACT[31:24]   | -                 | -                 | -                 | -                 | -                 | -                 | -                 | CUR_A[ 8]         |
-| 0x6B      | MSCURACT[23:16]   | CUR_A[7:0]        | CUR_A[7:0]        | CUR_A[7:0]        | CUR_A[7:0]        | CUR_A[7:0]        | CUR_A[7:0]        | CUR_A[7:0]        | CUR_A[7:0]        |
-| 0x6B      | MSCURACT[15:8]    | -                 | -                 | -                 | -                 | -                 | -                 | -                 | CUR_B[ 8]         |
-| 0x6B      | MSCURACT[7:0]     | CUR_B[7:0]        | CUR_B[7:0]        | CUR_B[7:0]        | CUR_B[7:0]        | CUR_B[7:0]        | CUR_B[7:0]        | CUR_B[7:0]        | CUR_B[7:0]        |
-| 0x6C      | CHOPCONF[31:24]   | diss2vs           | diss2g            | dedge             | intpol            | MRES[3:0]         | MRES[3:0]         | MRES[3:0]         | MRES[3:0]         |
-| 0x6C      | CHOPCONF[23:16]   | TPFD[3:0]         | TPFD[3:0]         | TPFD[3:0]         | TPFD[3:0]         | vhighch m         | vhighfs           | -                 | TBL[1]            |
-| 0x6C      | CHOPCONF[15:8]    | TBL[0]            | chm               | -                 | disfdcc           | fd3               | HEND_OFFSET[3:1]  | HEND_OFFSET[3:1]  | HEND_OFFSET[3:1]  |
-| 0x6C      | CHOPCONF[7:0]     | HEND_O FFSET[0 ]  | HSTRT_TFD210[2:0] | HSTRT_TFD210[2:0] | HSTRT_TFD210[2:0] | TOFF[3:0]         | TOFF[3:0]         | TOFF[3:0]         | TOFF[3:0]         |
-| 0x6D      | COOLCONF[31:24]   | -                 | -                 | -                 | -                 | -                 | -                 | -                 | sfilt             |
-| 0x6D      | COOLCONF[23:16]   | -                 | sgt[6:0]          | sgt[6:0]          | sgt[6:0]          | sgt[6:0]          | sgt[6:0]          | sgt[6:0]          | sgt[6:0]          |
-|           | COOLCONF[15:8]    | seimin            | sedn[1:0] -       | sedn[1:0] -       | sedn[1:0] -       | semax[3:0]        | semax[3:0]        | semax[3:0]        | semax[3:0]        |
+| ADDRESS | NAME | MSB |  |  |  |  |  | LSB |  |
+| - | - | - | - | - | - | - | - | - | - |
+| 0x64 | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] |
+| 0x64 | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] |
+| 0x64 | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] |
+| 0x64 | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] |
+| 0x65 | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] |
+| 0x65 | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] |
+| 0x65 | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] |
+| 0x65 | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] |
+| 0x66 | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] |
+| 0x66 | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] |
+| 0x66 | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] |
+| 0x66 | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] |
+| 0x67 | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] |
+| 0x67 | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] |
+| 0x67 | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] |
+| 0x67 | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] |
+| 0x68 | MSLUTSEL[31:24] | X3[7:0] | X3[7:0] | X3[7:0] | X3[7:0] | X3[7:0] | X3[7:0] | X3[7:0] | X3[7:0] |
+| 0x68 | MSLUTSEL[23:16] | X2[7:0] | X2[7:0] | X2[7:0] | X2[7:0] | X2[7:0] | X2[7:0] | X2[7:0] | X2[7:0] |
+| 0x68 | MSLUTSEL[15:8] | X1[7:0] | X1[7:0] | X1[7:0] | X1[7:0] | X1[7:0] | X1[7:0] | X1[7:0] | X1[7:0] |
+| 0x68 | MSLUTSEL[7:0] | W3[1:0] W2[1:0] | W3[1:0] W2[1:0] | W3[1:0] W2[1:0] | W1[1:0] | W1[1:0] | W0[1:0] | W0[1:0] | W0[1:0] |
+| 0x69 | MSLUTSTART[31:24] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] |
+| 0x69 | MSLUTSTART[23:16] | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] |
+| 0x69 | MSLUTSTART[15:8] | - | - | - | - | - | - | - | - |
+| 0x69 | MSLUTSTART[7:0] | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] |
+| 0x6A | MSCNT[31:24] | - | - | - | - | - | - | - | - |
+| 0x6A | MSCNT[23:16] | - | - | - | - | - | - | - | - |
+| 0x6A | MSCNT[15:8] | - | - | - | - | - | - | MSCNT[9:8] | MSCNT[9:8] |
+| 0x6A | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] |
+| 0x6B | MSCURACT[31:24] | - | - | - | - | - | - | - | CUR_A[ 8] |
+| 0x6B | MSCURACT[23:16] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] |
+| 0x6B | MSCURACT[15:8] | - | - | - | - | - | - | - | CUR_B[ 8] |
+| 0x6B | MSCURACT[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] |
+| 0x6C | CHOPCONF[31:24] | diss2vs | diss2g | dedge | intpol | MRES[3:0] | MRES[3:0] | MRES[3:0] | MRES[3:0] |
+| 0x6C | CHOPCONF[23:16] | TPFD[3:0] | TPFD[3:0] | TPFD[3:0] | TPFD[3:0] | vhighch m | vhighfs | - | TBL[1] |
+| 0x6C | CHOPCONF[15:8] | TBL[0] | chm | - | disfdcc | fd3 | HEND_OFFSET[3:1] | HEND_OFFSET[3:1] | HEND_OFFSET[3:1] |
+| 0x6C | CHOPCONF[7:0] | HEND_O FFSET[0 ] | HSTRT_TFD210[2:0] | HSTRT_TFD210[2:0] | HSTRT_TFD210[2:0] | TOFF[3:0] | TOFF[3:0] | TOFF[3:0] | TOFF[3:0] |
+| 0x6D | COOLCONF[31:24] | - | - | - | - | - | - | - | sfilt |
+| 0x6D | COOLCONF[23:16] | - | sgt[6:0] | sgt[6:0] | sgt[6:0] | sgt[6:0] | sgt[6:0] | sgt[6:0] | sgt[6:0] |
+|  | COOLCONF[15:8] | seimin | sedn[1:0] - | sedn[1:0] - | sedn[1:0] - | semax[3:0] | semax[3:0] | semax[3:0] | semax[3:0] |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| ADDRESS   | NAME              | MSB                 |                      |                     |                     |                     |                     |                     | LSB                 |
-|-----------|-------------------|---------------------|----------------------|---------------------|---------------------|---------------------|---------------------|---------------------|---------------------|
-|           | COOLCONF[7:0]     | -                   | seup[1:0]            | seup[1:0]           | -                   | semin[3:0]          | semin[3:0]          | semin[3:0]          | semin[3:0]          |
-| 0x6F      | DRV_STATUS[31:24] | stst                | olb                  | ola                 | s2gb                | s2ga                | otpw                | ot                  | stallguar d         |
-| 0x6F      | DRV_STATUS[23:16] | -                   | -                    | -                   | CS_ACTUAL[4:0]      | CS_ACTUAL[4:0]      | CS_ACTUAL[4:0]      | CS_ACTUAL[4:0]      | CS_ACTUAL[4:0]      |
-| 0x6F      | DRV_STATUS[15:8]  | fsactive            | stealth              | s2vsb               | s2vsa               | -                   | -                   | SG_RESULT[9:8]      | SG_RESULT[9:8]      |
-| 0x6F      | DRV_STATUS[7:0]   | SG_RESULT[7:0]      | SG_RESULT[7:0]       | SG_RESULT[7:0]      | SG_RESULT[7:0]      | SG_RESULT[7:0]      | SG_RESULT[7:0]      | SG_RESULT[7:0]      | SG_RESULT[7:0]      |
-| 0x70      | PWMCONF[31:24]    | PWM_LIM[3:0]        | PWM_LIM[3:0]         | PWM_LIM[3:0]        | PWM_LIM[3:0]        | PWM_REG[3:0]        | PWM_REG[3:0]        | PWM_REG[3:0]        | PWM_REG[3:0]        |
-| 0x70      | PWMCONF[23:16]    | pwm_dis _reg_stst   | pwm_me as_sd_e nable | FREEWHEEL[1:0]      | FREEWHEEL[1:0]      | pwm_aut ograd       | pwm_aut oscale      | PWM_FREQ[1:0]       | PWM_FREQ[1:0]       |
-| 0x70      | PWMCONF[15:8]     | PWM_GRAD[7:0]       | PWM_GRAD[7:0]        | PWM_GRAD[7:0]       | PWM_GRAD[7:0]       | PWM_GRAD[7:0]       | PWM_GRAD[7:0]       | PWM_GRAD[7:0]       | PWM_GRAD[7:0]       |
-| 0x70      | PWMCONF[7:0]      | PWM_OFS[7:0]        | PWM_OFS[7:0]         | PWM_OFS[7:0]        | PWM_OFS[7:0]        | PWM_OFS[7:0]        | PWM_OFS[7:0]        | PWM_OFS[7:0]        | PWM_OFS[7:0]        |
-| 0x71      | PWM_SCALE[31:24]  | -                   | -                    | -                   | -                   | -                   | -                   | -                   | PWM_S CALE_A UTO[8] |
-| 0x71      | PWM_SCALE[23:16]  | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0]  | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] |
-| 0x71      | PWM_SCALE[15:8]   | -                   | -                    | -                   | -                   | -                   | -                   | PWM_SCALE_SUM[ 9:8] | PWM_SCALE_SUM[ 9:8] |
-| 0x71      | PWM_SCALE[7:0]    | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]   | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  |
-| 0x72      | PWM_AUTO[31:24]   | -                   | -                    | -                   | -                   | -                   | -                   | -                   | -                   |
-| 0x72      | PWM_AUTO[23:16]   | PWM_GRAD_AUTO[7:0]  | PWM_GRAD_AUTO[7:0]   | PWM_GRAD_AUTO[7:0]  | PWM_GRAD_AUTO[7:0]  | PWM_GRAD_AUTO[7:0]  | PWM_GRAD_AUTO[7:0]  | PWM_GRAD_AUTO[7:0]  | PWM_GRAD_AUTO[7:0]  |
-| 0x72      | PWM_AUTO[15:8]    | -                   | -                    | -                   | -                   | -                   | -                   | -                   | -                   |
-| 0x72      | PWM_AUTO[7:0]     | PWM_OFS_AUTO[7:0]   | PWM_OFS_AUTO[7:0]    | PWM_OFS_AUTO[7:0]   | PWM_OFS_AUTO[7:0]   | PWM_OFS_AUTO[7:0]   | PWM_OFS_AUTO[7:0]   | PWM_OFS_AUTO[7:0]   | PWM_OFS_AUTO[7:0]   |
-| 0x74      | SG4_THRS[31:24]   | -                   | -                    | -                   | -                   | -                   | -                   | -                   | -                   |
-| 0x74      | SG4_THRS[23:16]   | -                   | -                    | -                   | -                   | -                   | -                   | -                   | -                   |
-| 0x74      | SG4_THRS[15:8]    | -                   | -                    | -                   | -                   | -                   | -                   | sg_angle _offset    | sg4_filt_ en        |
-| 0x74      | SG4_THRS[7:0]     | SG4_THRS[7:0]       | SG4_THRS[7:0]        | SG4_THRS[7:0]       | SG4_THRS[7:0]       | SG4_THRS[7:0]       | SG4_THRS[7:0]       | SG4_THRS[7:0]       | SG4_THRS[7:0]       |
-| 0x75      | SG4_RESULT[31:24] | -                   | -                    | -                   | -                   | -                   | -                   | -                   | -                   |
-| 0x75      | SG4_RESULT[23:16] | -                   | -                    | -                   | -                   | -                   | -                   | -                   | -                   |
-| 0x75      | SG4_RESULT[15:8]  | -                   | -                    | -                   | -                   | -                   | -                   | SG4_RESULT[9:8]     | SG4_RESULT[9:8]     |
-| 0x75      | SG4_RESULT[7:0]   | SG4_RESULT[7:0]     | SG4_RESULT[7:0]      | SG4_RESULT[7:0]     | SG4_RESULT[7:0]     | SG4_RESULT[7:0]     | SG4_RESULT[7:0]     | SG4_RESULT[7:0]     | SG4_RESULT[7:0]     |
-| 0x76      | SG4_IND[31:24]    | SG4_IND_3[7:0]      | SG4_IND_3[7:0]       | SG4_IND_3[7:0]      | SG4_IND_3[7:0]      | SG4_IND_3[7:0]      | SG4_IND_3[7:0]      | SG4_IND_3[7:0]      | SG4_IND_3[7:0]      |
-| 0x76      | SG4_IND[23:16]    | SG4_IND_2[7:0]      | SG4_IND_2[7:0]       | SG4_IND_2[7:0]      | SG4_IND_2[7:0]      | SG4_IND_2[7:0]      | SG4_IND_2[7:0]      | SG4_IND_2[7:0]      | SG4_IND_2[7:0]      |
-| 0x76      | SG4_IND[15:8]     | SG4_IND_1[7:0]      | SG4_IND_1[7:0]       | SG4_IND_1[7:0]      | SG4_IND_1[7:0]      | SG4_IND_1[7:0]      | SG4_IND_1[7:0]      | SG4_IND_1[7:0]      | SG4_IND_1[7:0]      |
-| 0x76      | SG4_IND[7:0]      | SG4_IND_0[7:0]      | SG4_IND_0[7:0]       | SG4_IND_0[7:0]      | SG4_IND_0[7:0]      | SG4_IND_0[7:0]      | SG4_IND_0[7:0]      | SG4_IND_0[7:0]      | SG4_IND_0[7:0]      |
+| ADDRESS | NAME | MSB |  |  |  |  |  |  | LSB |
+| - | - | - | - | - | - | - | - | - | - |
+|  | COOLCONF[7:0] | - | seup[1:0] | seup[1:0] | - | semin[3:0] | semin[3:0] | semin[3:0] | semin[3:0] |
+| 0x6F | DRV_STATUS[31:24] | stst | olb | ola | s2gb | s2ga | otpw | ot | stallguar d |
+| 0x6F | DRV_STATUS[23:16] | - | - | - | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] |
+| 0x6F | DRV_STATUS[15:8] | fsactive | stealth | s2vsb | s2vsa | - | - | SG_RESULT[9:8] | SG_RESULT[9:8] |
+| 0x6F | DRV_STATUS[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] |
+| 0x70 | PWMCONF[31:24] | PWM_LIM[3:0] | PWM_LIM[3:0] | PWM_LIM[3:0] | PWM_LIM[3:0] | PWM_REG[3:0] | PWM_REG[3:0] | PWM_REG[3:0] | PWM_REG[3:0] |
+| 0x70 | PWMCONF[23:16] | pwm_dis _reg_stst | pwm_me as_sd_e nable | FREEWHEEL[1:0] | FREEWHEEL[1:0] | pwm_aut ograd | pwm_aut oscale | PWM_FREQ[1:0] | PWM_FREQ[1:0] |
+| 0x70 | PWMCONF[15:8] | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] |
+| 0x70 | PWMCONF[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] |
+| 0x71 | PWM_SCALE[31:24] | - | - | - | - | - | - | - | PWM_S CALE_A UTO[8] |
+| 0x71 | PWM_SCALE[23:16] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] |
+| 0x71 | PWM_SCALE[15:8] | - | - | - | - | - | - | PWM_SCALE_SUM[ 9:8] | PWM_SCALE_SUM[ 9:8] |
+| 0x71 | PWM_SCALE[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] |
+| 0x72 | PWM_AUTO[31:24] | - | - | - | - | - | - | - | - |
+| 0x72 | PWM_AUTO[23:16] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] |
+| 0x72 | PWM_AUTO[15:8] | - | - | - | - | - | - | - | - |
+| 0x72 | PWM_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] |
+| 0x74 | SG4_THRS[31:24] | - | - | - | - | - | - | - | - |
+| 0x74 | SG4_THRS[23:16] | - | - | - | - | - | - | - | - |
+| 0x74 | SG4_THRS[15:8] | - | - | - | - | - | - | sg_angle _offset | sg4_filt_ en |
+| 0x74 | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] |
+| 0x75 | SG4_RESULT[31:24] | - | - | - | - | - | - | - | - |
+| 0x75 | SG4_RESULT[23:16] | - | - | - | - | - | - | - | - |
+| 0x75 | SG4_RESULT[15:8] | - | - | - | - | - | - | SG4_RESULT[9:8] | SG4_RESULT[9:8] |
+| 0x75 | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] |
+| 0x76 | SG4_IND[31:24] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] |
+| 0x76 | SG4_IND[23:16] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] |
+| 0x76 | SG4_IND[15:8] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] |
+| 0x76 | SG4_IND[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] |
 
 ## Register Details
 
@@ -2377,46 +2377,46 @@ Global Configuration Flags
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 31          | 30                | 29              | 28              | 27              | 26             | 25               | 24          |
-|-------------|-------------|-------------------|-----------------|-----------------|-----------------|----------------|------------------|-------------|
-| Field       | -           | -                 | -               | -               | -               | -              | -                | -           |
-| Reset       | -           | -                 | -               | -               | -               | -              | -                | -           |
-| Access Type | -           | -                 | -               | -               | -               | -              | -                | -           |
-| BIT 23      |             | 22                | 21              | 20              | 19              | 18             | 17               | 16          |
-| Field       | -           | -                 | -               | -               | -               | -              | -                | direct_mode |
-| Reset       | -           | -                 | -               | -               | -               | -              | -                | 0x0         |
-| Access Type | -           | -                 | -               | -               | -               | -              | -                | Write, Read |
-| BIT         | 15          | 14                | 13              | 12              | 11              | 10             | 9                | 8           |
-| Field       | stop_enable | small_hyste resis | diag1_push pull | diag0_push pull | -               | diag1_onsta te | diag1_index      | diag1_stall |
-| Reset       | 0x0         | 0x0               | 0x0             | 0x0             | -               | 0x0            | 0x0              | 0x0         |
-| Access Type | Write, Read | Write, Read       | Write, Read     | Write, Read     | -               | Write, Read    | Write, Read      | Write, Read |
-| BIT         | 7           | 6                 | 5               | 4               | 3               | 2              | 1                | 0           |
-| Field       | diag0_stall | diag0_otpw        | diag0_error     | shaft           | multistep_fil t | en_pwm_m ode   | fast_standst ill | -           |
-| Reset       | 0x0         | 0x0               | 0x0             | 0x0             | 0x1             | 0x0            | 0x0              | -           |
-| Access Type | Write, Read | Write, Read       | Write, Read     | Write, Read     | Write, Read     | Write, Read    | Write, Read      | -           |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT 23 |  | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | - | - | - | direct_mode |
+| Reset | - | - | - | - | - | - | - | 0x0 |
+| Access Type | - | - | - | - | - | - | - | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | stop_enable | small_hyste resis | diag1_push pull | diag0_push pull | - | diag1_onsta te | diag1_index | diag1_stall |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | - | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | - | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | diag0_stall | diag0_otpw | diag0_error | shaft | multistep_fil t | en_pwm_m ode | fast_standst ill | - |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x1 | 0x0 | 0x0 | - |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | - |
 
-| BITFIELD          |   BITS | DESCRIPTION                                                     | DECODE                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-|-------------------|--------|-----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| direct_mode       |     16 | Enable direct motor phase current control via serial interface. | 0x0: Normal operation 0x1: Motor coil currents and polarity directly programmed via serial interface: Register DIRECT_MODE (0x2D) specifies signed coil A current (bits 8..0) and coil B current (bits 24..16). In this mode, the current is scaled by IHOLD setting. Velocity based current regulation of StealthChop2 is not available in this mode. The automatic StealthChop2 current regulation will work only for low stepper motor velocities. |
-| stop_enable       |     15 | Motor hard stop function enable.                                | 0x0: Normal operation 0x1: Emergency stop: ENCA stops the sequencer when tied high (no steps become executed by the sequencer, motor goes to standstill state).                                                                                                                                                                                                                                                                                       |
-| small_hyster esis |     14 |                                                                 | 0x0: Hysteresis for step frequency comparison is 1/ 16 0x1: Hysteresis for step frequency comparison is 1/ 32                                                                                                                                                                                                                                                                                                                                         |
-| diag1_pushp ull   |     13 | DIAG1 output type configuration.                                | 0x0: DIAG1 is open collector output (active low) 0x1: Enable DIAG1 push pull output (active high)                                                                                                                                                                                                                                                                                                                                                     |
-| diag0_pushp ull   |     12 | DIAG0 output type configuration.                                | 0x0: DIAG0_SW is open collector output (active low) 0x1: Enable DIAG0_SW push pull output (active high)                                                                                                                                                                                                                                                                                                                                               |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| direct_mode | 16 | Enable direct motor phase current control via serial interface. | 0x0: Normal operation 0x1: Motor coil currents and polarity directly programmed via serial interface: Register DIRECT_MODE (0x2D) specifies signed coil A current (bits 8..0) and coil B current (bits 24..16). In this mode, the current is scaled by IHOLD setting. Velocity based current regulation of StealthChop2 is not available in this mode. The automatic StealthChop2 current regulation will work only for low stepper motor velocities. |
+| stop_enable | 15 | Motor hard stop function enable. | 0x0: Normal operation 0x1: Emergency stop: ENCA stops the sequencer when tied high (no steps become executed by the sequencer, motor goes to standstill state). |
+| small_hyster esis | 14 |  | 0x0: Hysteresis for step frequency comparison is 1/ 16 0x1: Hysteresis for step frequency comparison is 1/ 32 |
+| diag1_pushp ull | 13 | DIAG1 output type configuration. | 0x0: DIAG1 is open collector output (active low) 0x1: Enable DIAG1 push pull output (active high) |
+| diag0_pushp ull | 12 | DIAG0 output type configuration. | 0x0: DIAG0_SW is open collector output (active low) 0x1: Enable DIAG0_SW push pull output (active high) |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD        |   BITS | DESCRIPTION                                                                                                 | DECODE                                                                                                                                                                                         |
-|-----------------|--------|-------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| diag1_onstat e  |     10 | DIAG1 output configuration.                                                                                 | 0x0: Disable DIAG1active on chopper on. 0x1: diag1_onstate Enable DIAG1 active when chopper is on (for the coil which is in the second half of the fullstep)                                   |
-| diag1_index     |      9 | DIAG1 output configuration.                                                                                 | 0x0: Disable DIAG1 active on index position. 0x1: diag1_index Enable DIAG1 active on index position (microstep look up table position 0)                                                       |
-| diag1_stall     |      8 | DIAG1 output configuration.                                                                                 | 0x0: diag1_stall Motor stall not indicated at DIAG1 0x1: diag1_stall Enable DIAG1 active on motor stall (set TCOOLTHRS before using this feature)                                              |
-| diag0_stall     |      7 | DIAG0 output configuration.                                                                                 | 0x0: diag0_stall Motor stall not indicated at DIAG0 0x1: diag0_stall Enable DIAG0 active on motor stall (set TCOOLTHRS before using this feature)                                              |
-| diag0_otpw      |      6 | DIAG0 output configuration.                                                                                 | 0x0: Disable DIAG0 active on driver over temperature prewarning 0x1: Enable DIAG0 active on driver over temperature prewarning ( otpw )                                                        |
-| diag0_error     |      5 | DIAG0 output configuration. DIAG0 always shows the reset-status, i.e. is active low during reset condition. | 0x0: Disable DIAG0 active on driver errors. 0x1: Enable DIAG0 active on driver errors: Over temperature ( ot ), short to GND ( s2g ), undervoltage chargepump ( uv_cp )                        |
-| shaft           |      4 | Change motor direction / direction sign                                                                     | 0x0: Default motor direction 0x1: Inverse motor direction                                                                                                                                      |
-| multistep_filt  |      3 | Enable step input filtering for StealthChop2                                                                | 0x0: no StealthChop2 0x1: StealthChop2 voltage PWM mode enabled (depending on velocity thresholds). Switch from off to on state while in stand-still and at IHOLD= nominal IRUN current, only. |
-| en_pwm_mo de    |      2 | Enable the StealthChop2 mode                                                                                | 0x0: no StealthChop2 0x1: StealthChop2 voltage PWM mode enabled (depending on velocity thresholds). Switch from off to on state while in stand-still and at IHOLD= nominal IRUN current, only. |
-| fast_standstill |      1 | Timeout for step execution until standstill detection                                                       | 0x0: Normal time: 2^20 clocks 0x1: Short time: 2^18 clocks                                                                                                                                     |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| diag1_onstat e | 10 | DIAG1 output configuration. | 0x0: Disable DIAG1active on chopper on. 0x1: diag1_onstate Enable DIAG1 active when chopper is on (for the coil which is in the second half of the fullstep) |
+| diag1_index | 9 | DIAG1 output configuration. | 0x0: Disable DIAG1 active on index position. 0x1: diag1_index Enable DIAG1 active on index position (microstep look up table position 0) |
+| diag1_stall | 8 | DIAG1 output configuration. | 0x0: diag1_stall Motor stall not indicated at DIAG1 0x1: diag1_stall Enable DIAG1 active on motor stall (set TCOOLTHRS before using this feature) |
+| diag0_stall | 7 | DIAG0 output configuration. | 0x0: diag0_stall Motor stall not indicated at DIAG0 0x1: diag0_stall Enable DIAG0 active on motor stall (set TCOOLTHRS before using this feature) |
+| diag0_otpw | 6 | DIAG0 output configuration. | 0x0: Disable DIAG0 active on driver over temperature prewarning 0x1: Enable DIAG0 active on driver over temperature prewarning ( otpw ) |
+| diag0_error | 5 | DIAG0 output configuration. DIAG0 always shows the reset-status, i.e. is active low during reset condition. | 0x0: Disable DIAG0 active on driver errors. 0x1: Enable DIAG0 active on driver errors: Over temperature ( ot ), short to GND ( s2g ), undervoltage chargepump ( uv_cp ) |
+| shaft | 4 | Change motor direction / direction sign | 0x0: Default motor direction 0x1: Inverse motor direction |
+| multistep_filt | 3 | Enable step input filtering for StealthChop2 | 0x0: no StealthChop2 0x1: StealthChop2 voltage PWM mode enabled (depending on velocity thresholds). Switch from off to on state while in stand-still and at IHOLD= nominal IRUN current, only. |
+| en_pwm_mo de | 2 | Enable the StealthChop2 mode | 0x0: no StealthChop2 0x1: StealthChop2 voltage PWM mode enabled (depending on velocity thresholds). Switch from off to on state while in stand-still and at IHOLD= nominal IRUN current, only. |
+| fast_standstill | 1 | Timeout for step execution until standstill detection | 0x0: Normal time: 2^20 clocks 0x1: Short time: 2^18 clocks |
 
 ## GSTAT (0x1)
 
@@ -2424,35 +2424,35 @@ Global Status Flags
 
 (Re-Write with '1' bit to clear respective flags)
 
-| BIT         | 31   | 30   | 29   | 28   | 27   | 26   | 25   | 24   |
-|-------------|------|------|------|------|------|------|------|------|
-| Field       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Reset       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | -    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 23   | 22   | 21   | 20                     | 19                     | 18                     | 17                     | 16                     |
-|-------------|------|------|------|------------------------|------------------------|------------------------|------------------------|------------------------|
-| Field       | -    | -    | -    | -                      | -                      | -                      | -                      | -                      |
-| Reset       | -    | -    | -    | -                      | -                      | -                      | -                      | -                      |
-| Access Type | -    | -    | -    | -                      | -                      | -                      | -                      | -                      |
-| BIT         | 15   | 14   | 13   | 12                     | 11                     | 10                     | 9                      | 8                      |
-| Field       | -    | -    | -    | -                      | -                      | -                      | -                      | -                      |
-| Reset       | -    | -    | -    | -                      | -                      | -                      | -                      | -                      |
-| Access Type | -    | -    | -    | -                      | -                      | -                      | -                      | -                      |
-| BIT         | 7    | 6    | 5    | 4                      | 3                      | 2                      | 1                      | 0                      |
-| Field       | -    | -    | -    | vm_uvlo                | register_res et        | uv_cp                  | drv_err                | reset                  |
-| Reset       | -    | -    | -    | 0x1                    | 0x1                    | 0x1                    | 0x0                    | 0x1                    |
-| Access Type | -    | -    | -    | Write 1 to Clear, Read | Write 1 to Clear, Read | Write 1 to Clear, Read | Write 1 to Clear, Read | Write 1 to Clear, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | - | - | - | vm_uvlo | register_res et | uv_cp | drv_err | reset |
+| Reset | - | - | - | 0x1 | 0x1 | 0x1 | 0x0 | 0x1 |
+| Access Type | - | - | - | Write 1 to Clear, Read | Write 1 to Clear, Read | Write 1 to Clear, Read | Write 1 to Clear, Read | Write 1 to Clear, Read |
 
-| BITFIELD        |   BITS | DESCRIPTION                                                                                                                                                     | DECODE                                                                                                                                                                                                                              |
-|-----------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| vm_uvlo         |      4 | 1: V S undervoltage has occured since last reset. (Hint: will be active after initial bootup. Clear flag after bootup to detect fault when device is operating) |                                                                                                                                                                                                                                     |
-| register_rese t |      3 | Hint: will be active after initial bootup. Clear flag after bootup to detect regmap reset when device is operating                                              | 0x0: normal operation 0x1: Indicates that the registermap has been reset. All registers have been cleared to reset values.                                                                                                          |
-| uv_cp           |      2 | Charge pump undervoltage condition flag. (Hint: will be active after initial bootup. Clear flag after bootup to detect fault when device is operating)          | 0x0: normal operation 0x1: Indicates an undervoltage on the charge pump. The driver is disabled during undervoltage. This flag is latched for information.                                                                          |
-| drv_err         |      1 | Driver error flag                                                                                                                                               | 0x0: normal operation 0x1: Indicates, that the driver has been shut down due to overtemperature or short circuit detection. Read DRV_STATUS for details. The flag can only be cleared when the temperature is below the limit again |
-| reset           |      0 | Reset flag (Hint: will be active after initial bootup. Clear flag after bootup to detect device was reset during operation)                                     | 0x0: normal operation 0x1: Indicates that the IC has been reset.                                                                                                                                                                    |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| vm_uvlo | 4 | 1: V S undervoltage has occured since last reset. (Hint: will be active after initial bootup. Clear flag after bootup to detect fault when device is operating) |  |
+| register_rese t | 3 | Hint: will be active after initial bootup. Clear flag after bootup to detect regmap reset when device is operating | 0x0: normal operation 0x1: Indicates that the registermap has been reset. All registers have been cleared to reset values. |
+| uv_cp | 2 | Charge pump undervoltage condition flag. (Hint: will be active after initial bootup. Clear flag after bootup to detect fault when device is operating) | 0x0: normal operation 0x1: Indicates an undervoltage on the charge pump. The driver is disabled during undervoltage. This flag is latched for information. |
+| drv_err | 1 | Driver error flag | 0x0: normal operation 0x1: Indicates, that the driver has been shut down due to overtemperature or short circuit detection. Read DRV_STATUS for details. The flag can only be cleared when the temperature is below the limit again |
+| reset | 0 | Reset flag (Hint: will be active after initial bootup. Clear flag after bootup to detect device was reset during operation) | 0x0: normal operation 0x1: Indicates that the IC has been reset. |
 
 ## IFCNT (0x2)
 
@@ -2460,435 +2460,435 @@ Interface transmission counter.
 
 This register becomes incremented with each successful UART interface write access. It can be read out to check the serial transmission for lost data. Read accesses do not change the content. Disabled in SPI operation. The counter wraps around from 255 to 0.
 
-| BIT         | 31   | 30   | 29   | 28   | 27   | 26   | 25   | 24   |
-|-------------|------|------|------|------|------|------|------|------|
-| Field       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Reset       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | -    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 23         | 22         | 21         | 20         | 19         | 18         | 17         | 16         |
-|-------------|------------|------------|------------|------------|------------|------------|------------|------------|
-| Field       | -          | -          | -          | -          | -          | -          | -          | -          |
-| Reset       | -          | -          | -          | -          | -          | -          | -          | -          |
-| Access Type | -          | -          | -          | -          | -          | -          | -          | -          |
-| BIT         | 15         | 14         | 13         | 12         | 11         | 10         | 9          | 8          |
-| Field       | -          | -          | -          | -          | -          | -          | -          | -          |
-| Reset       | -          | -          | -          | -          | -          | -          | -          | -          |
-| Access Type | -          | -          | -          | -          | -          | -          | -          | -          |
-| BIT         | 7          | 6          | 5          | 4          | 3          | 2          | 1          | 0          |
-| Field       | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] |
-| Reset       | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        |
-| Access Type | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] | IFCNT[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                        |
-|------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| IFCNT      | 7:0    | Interface transmission counter. This register becomes incremented with each successful UART interface write access. It can be read out to check the serial transmission for lost data. Read accesses do not change the content. Disabled in SPI operation. The counter wraps around from 255 to 0. |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| IFCNT | 7:0 | Interface transmission counter. This register becomes incremented with each successful UART interface write access. It can be read out to check the serial transmission for lost data. Read accesses do not change the content. Disabled in SPI operation. The counter wraps around from 255 to 0. |
 
 ## NODECONF (0x3)
 
-| BIT         | 31            | 30            | 29            | 28            | 27             | 26             | 25             | 24             |
-|-------------|---------------|---------------|---------------|---------------|----------------|----------------|----------------|----------------|
-| Field       | -             | -             | -             | -             | -              | -              | -              | -              |
-| Reset       | -             | -             | -             | -             | -              | -              | -              | -              |
-| Access Type | -             | -             | -             | -             | -              | -              | -              | -              |
-| BIT 23      |               | 22            | 21            | 20            | 19             | 18             | 17             | 16             |
-| Field       | -             | -             | -             | -             | -              | -              | -              | -              |
-| Reset       | -             | -             | -             | -             | -              | -              | -              | -              |
-| Access Type | -             | -             | -             | -             | -              | -              | -              | -              |
-| BIT         | 15            | 14            | 13            | 12            | 11             | 10             | 9              | 8              |
-| Field       | -             | -             | -             | -             | SENDDELAY[3:0] | SENDDELAY[3:0] | SENDDELAY[3:0] | SENDDELAY[3:0] |
-| Reset       | -             | -             | -             | -             | 0x0            | 0x0            | 0x0            | 0x0            |
-| Access Type | -             | -             | -             | -             | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 7             | 6             | 5             | 4             | 3              | 2              | 1              | 0              |
-| Field       | NODEADDR[7:0] | NODEADDR[7:0] | NODEADDR[7:0] | NODEADDR[7:0] | NODEADDR[7:0]  | NODEADDR[7:0]  | NODEADDR[7:0]  | NODEADDR[7:0]  |
-| Reset       | 0x0           | 0x0           | 0x0           | 0x0           | 0x0            | 0x0            | 0x0            | 0x0            |
-| Access Type | Write, Read   | Write, Read   | Write, Read   | Write, Read   | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT 23 |  | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | SENDDELAY[3:0] | SENDDELAY[3:0] | SENDDELAY[3:0] | SENDDELAY[3:0] |
+| Reset | - | - | - | - | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | - | - | - | - | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | NODEADDR[7:0] | NODEADDR[7:0] | NODEADDR[7:0] | NODEADDR[7:0] | NODEADDR[7:0] | NODEADDR[7:0] | NODEADDR[7:0] | NODEADDR[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                          | DECODE                                                                                                                                                                                                   |
-|------------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SENDDELAY  | 11:8   | SWUART Node Configuration                                                                                                                                                                                                                                                            | 0x0: 8 bit times (not allowed with multiple nodes) 0x2: 3 x 8 bit times 0x4: 5 x 8 bit times 0x6: 7 x 8 bit times 0x8: 9 x 8 bit times 0xA: 11 x 8 bit times 0xC: 13 x 8 bit times 0xE: 15 x 8 bit times |
-| NODEADDR   | 7:0    | NODEADDR : These eight bits set the address of unit for the UART interface. The address becomes incremented by one up to seven as defined by SDI, SCK, CSN. CSN, SCK, SDI 000: +0 001: +1 010: +2 011: +3 100: +4 101: +5 110: +6 111: +7 Range: 0-254 (do not increment beyond 254) |                                                                                                                                                                                                          |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| SENDDELAY | 11:8 | SWUART Node Configuration | 0x0: 8 bit times (not allowed with multiple nodes) 0x2: 3 x 8 bit times 0x4: 5 x 8 bit times 0x6: 7 x 8 bit times 0x8: 9 x 8 bit times 0xA: 11 x 8 bit times 0xC: 13 x 8 bit times 0xE: 15 x 8 bit times |
+| NODEADDR | 7:0 | NODEADDR : These eight bits set the address of unit for the UART interface. The address becomes incremented by one up to seven as defined by SDI, SCK, CSN. CSN, SCK, SDI 000: +0 001: +1 010: +2 011: +3 100: +4 101: +5 110: +6 111: +7 Range: 0-254 (do not increment beyond 254) |  |
 
 ## IOIN (0x4)
 
 Reads the state of all input pins available and returns IC revision in highest byte
 
-| BIT         | 31           | 30           | 29           | 28           | 27           | 26              | 25              | 24              |
-|-------------|--------------|--------------|--------------|--------------|--------------|-----------------|-----------------|-----------------|
-| Field       | VERSION[7:0] | VERSION[7:0] | VERSION[7:0] | VERSION[7:0] | VERSION[7:0] | VERSION[7:0]    | VERSION[7:0]    | VERSION[7:0]    |
-| Reset       |              |              |              |              |              |                 |                 |                 |
-| Access Type | Read Only    | Read Only    | Read Only    | Read Only    | Read Only    | Read Only       | Read Only       | Read Only       |
-| BIT         | 23           | 22           | 21           | 20           | 19           | 18              | 17              | 16              |
-| Field       | -            | -            | -            | -            | -            | SILICON_RV[2:0] | SILICON_RV[2:0] | SILICON_RV[2:0] |
-| Reset       | -            | -            | -            | -            | -            | 0x0             | 0x0             | 0x0             |
-| Access Type | -            | -            | -            | -            | -            | Read Only       | Read Only       | Read Only       |
-| BIT         | 15           | 14           | 13           | 12           | 11           | 10              | 9               | 8               |
-| Field       | ADC_ERR      | EXT_CLK      | EXT_RES_ DET | OUTPUT       | COMP_B1_ B2  | COMP_A1_ A2     | COMP_B          | COMP_A          |
-| Reset       | 0x0          | 0x0          | 0x0          | 0x1          | 0x0          | 0x0             | 0x0             | 0x0             |
-| Access Type | Read Only    | Read Only    | Read Only    | Write, Read  | Read Only    | Read Only       | Read Only       | Read Only       |
-| BIT         | 7            | 6            | 5            | 4            | 3            | 2               | 1               | 0               |
-| Field       | reserved     | UART_EN      | ENCN         | DRV_ENN      | ENCA         | ENCB            | DIR             | STEP            |
-| Reset       |              | 0x0          |              | 0x0          | 0x0          | 0x0             | 0x0             | 0x0             |
-| Access Type | Read Only    | Read Only    | Read Only    | Read Only    | Read Only    | Read Only       | Read Only       | Read Only       |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | VERSION[7:0] | VERSION[7:0] | VERSION[7:0] | VERSION[7:0] | VERSION[7:0] | VERSION[7:0] | VERSION[7:0] | VERSION[7:0] |
+| Reset |  |  |  |  |  |  |  |  |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | - | SILICON_RV[2:0] | SILICON_RV[2:0] | SILICON_RV[2:0] |
+| Reset | - | - | - | - | - | 0x0 | 0x0 | 0x0 |
+| Access Type | - | - | - | - | - | Read Only | Read Only | Read Only |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | ADC_ERR | EXT_CLK | EXT_RES_ DET | OUTPUT | COMP_B1_ B2 | COMP_A1_ A2 | COMP_B | COMP_A |
+| Reset | 0x0 | 0x0 | 0x0 | 0x1 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Write, Read | Read Only | Read Only | Read Only | Read Only |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | reserved | UART_EN | ENCN | DRV_ENN | ENCA | ENCB | DIR | STEP |
+| Reset |  | 0x0 |  | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD    | BITS   | DESCRIPTION                                                                                                                                                                                                                                        |
-|-------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VERSION     | 31:24  | 0x40 = first version of the IC Identical numbers mean full digital compatibility.                                                                                                                                                                  |
-| SILICON_RV  | 18:16  | Silicon revision number                                                                                                                                                                                                                            |
-| ADC_ERR     | 15     | 1: Signals that the ADC is not working correctly. Do not utilize ADC-features.                                                                                                                                                                     |
-| EXT_CLK     | 14     | 0: The internal oscillator is used for generating the clock-signal (12.5 MHz). 1: The external oscillator is used for generating the clock-signal.                                                                                                 |
-| EXT_RES_DET | 13     | 1: External resistor between REF and GND 0: No external resistor detected                                                                                                                                                                          |
-| OUTPUT      | 12     | Output polarity of SDO pin when UART is enabled via pin UART_EN. Its main purpose it to use SDO as NAO next address output signal for chain addressing of multiple ICs. Attention: Reset Value is 1 for use as NAO to next IC in single wire chain |
-| COMP_B1_B2  | 11     | COMP_B1_B2 (StallGuard4 comparator B, for IC test)                                                                                                                                                                                                 |
-| COMP_A1_A2  | 10     | COMP_A1_A2 (StallGuard4 comparator A, for IC test)                                                                                                                                                                                                 |
-| COMP_B      | 9      | COMP_B (chopper comparator B, for IC test)                                                                                                                                                                                                         |
-| COMP_A      | 8      | COMP_A (chopper comparator A, for IC test)                                                                                                                                                                                                         |
-| reserved    | 7      |                                                                                                                                                                                                                                                    |
-| UART_EN     | 6      | 1 = UART interface is enabled                                                                                                                                                                                                                      |
-| ENCN        | 5      | N-channel state                                                                                                                                                                                                                                    |
-| DRV_ENN     | 4      | Driver disabled/enabled state.                                                                                                                                                                                                                     |
-| ENCA        | 3      | A-channel state                                                                                                                                                                                                                                    |
-| ENCB        | 2      | B-channel state                                                                                                                                                                                                                                    |
-| DIR         | 1      |                                                                                                                                                                                                                                                    |
-| STEP        | 0      |                                                                                                                                                                                                                                                    |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| VERSION | 31:24 | 0x40 = first version of the IC Identical numbers mean full digital compatibility. |
+| SILICON_RV | 18:16 | Silicon revision number |
+| ADC_ERR | 15 | 1: Signals that the ADC is not working correctly. Do not utilize ADC-features. |
+| EXT_CLK | 14 | 0: The internal oscillator is used for generating the clock-signal (12.5 MHz). 1: The external oscillator is used for generating the clock-signal. |
+| EXT_RES_DET | 13 | 1: External resistor between REF and GND 0: No external resistor detected |
+| OUTPUT | 12 | Output polarity of SDO pin when UART is enabled via pin UART_EN. Its main purpose it to use SDO as NAO next address output signal for chain addressing of multiple ICs. Attention: Reset Value is 1 for use as NAO to next IC in single wire chain |
+| COMP_B1_B2 | 11 | COMP_B1_B2 (StallGuard4 comparator B, for IC test) |
+| COMP_A1_A2 | 10 | COMP_A1_A2 (StallGuard4 comparator A, for IC test) |
+| COMP_B | 9 | COMP_B (chopper comparator B, for IC test) |
+| COMP_A | 8 | COMP_A (chopper comparator A, for IC test) |
+| reserved | 7 |  |
+| UART_EN | 6 | 1 = UART interface is enabled |
+| ENCN | 5 | N-channel state |
+| DRV_ENN | 4 | Driver disabled/enabled state. |
+| ENCA | 3 | A-channel state |
+| ENCB | 2 | B-channel state |
+| DIR | 1 |  |
+| STEP | 0 |  |
 
 ## DRV\_CONF (0xA)
 
-| BIT         | 31   | 30   | 29   | 28   | 27   | 26   | 25   | 24   |
-|-------------|------|------|------|------|------|------|------|------|
-| Field       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Reset       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | -    |
-| BIT         | 23   | 22   | 21   | 20   | 19   | 18   | 17   | 16   |
-| Field       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Reset       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | -    |
-| BIT         | 15   | 14   | 13   | 12   | 11   | 10   | 9    | 8    |
-| Field       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Reset       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | -    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 7   | 6   | 5                  | 4   | 3   | 2 1 0              |
-|-------------|-----|-----|--------------------|-----|-----|--------------------|
-| Field       | -   | -   | SLOPE_CONTROL[1:0] | -   | -   | CURRENT_RANGE[1:0] |
-| Reset       | -   | -   | 0x0                | -   | -   | 0x0                |
-| Access Type | -   | -   | Write, Read        | -   | -   | Write, Read        |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 1 0 |
+| - | - | - | - | - | - | - |
+| Field | - | - | SLOPE_CONTROL[1:0] | - | - | CURRENT_RANGE[1:0] |
+| Reset | - | - | 0x0 | - | - | 0x0 |
+| Access Type | - | - | Write, Read | - | - | Write, Read |
 
-| BITFIELD       | BITS   | DESCRIPTION                                                                                                                                                                                                | DECODE                                              |
-|----------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|
-| SLOPE_CO NTROL | 5:4    | Slope Control Setting                                                                                                                                                                                      | 0x0: 100V/μs 0x1: 200V/μs 0x2: 400V/μs 0x3: 800V/μs |
-| CURRENT_ RANGE | 1:0    | This setting allows a basic adaptation of the drivers RDSon current sensing to the motor current range. Select the lowest fitting range for best current precision. The value is the peak current setting. | 0x0: 1A 0x1: 2A 0x2: 3A 0x3: 3A                     |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| SLOPE_CO NTROL | 5:4 | Slope Control Setting | 0x0: 100V/μs 0x1: 200V/μs 0x2: 400V/μs 0x3: 800V/μs |
+| CURRENT_ RANGE | 1:0 | This setting allows a basic adaptation of the drivers RDSon current sensing to the motor current range. Select the lowest fitting range for best current precision. The value is the peak current setting. | 0x0: 1A 0x1: 2A 0x2: 3A 0x3: 3A |
 
 ## GLOBAL SCALER (0xB)
 
-| BIT         | 31                | 30                | 29                | 28                | 27                | 26                | 25                | 24                |
-|-------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
-| Field       | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| Reset       | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| Access Type | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| BIT 23      |                   | 22                | 21                | 20                | 19                | 18                | 17                | 16                |
-| Field       | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| Reset       | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| Access Type | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| BIT         | 15                | 14                | 13                | 12                | 11                | 10                | 9                 | 8                 |
-| Field       | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| Reset       | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| Access Type | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| BIT         | 7                 | 6                 | 5                 | 4                 | 3                 | 2                 | 1                 | 0                 |
-| Field       | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] |
-| Reset       | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               |
-| Access Type | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT 23 |  | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] | GLOBALSCALER[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD     | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|--------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GLOBALSCALER | 7:0    | Global scaling of Motor current. This value is multiplied to the current scaling in order to adapt a drive to a certain motor type. This value should be chosen before tuning other settings, because it also influences chopper hysteresis. This value is just intended for finetuning the motor current. 0: Full Scale (or write 256) 1 …31: Not allowed for operation 32 …255: 32/256 …255/256 of maximum current. Hint: Values >128 recommended for best results |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| GLOBALSCALER | 7:0 | Global scaling of Motor current. This value is multiplied to the current scaling in order to adapt a drive to a certain motor type. This value should be chosen before tuning other settings, because it also influences chopper hysteresis. This value is just intended for finetuning the motor current. 0: Full Scale (or write 256) 1 …31: Not allowed for operation 32 …255: 32/256 …255/256 of maximum current. Hint: Values >128 recommended for best results |
 
 ## IHOLD\_IRUN (0x10)
 
-| BIT         | 31   | 30   | 29   | 28          | 27              | 26              | 25              | 24              |
-|-------------|------|------|------|-------------|-----------------|-----------------|-----------------|-----------------|
-| Field       | -    | -    | -    | -           | IRUNDELAY[3:0]  | IRUNDELAY[3:0]  | IRUNDELAY[3:0]  | IRUNDELAY[3:0]  |
-| Reset       | -    | -    | -    | -           | 0x4             | 0x4             | 0x4             | 0x4             |
-| Access Type | -    | -    | -    | -           | Write, Read     | Write, Read     | Write, Read     | Write, Read     |
-| BIT 23      |      | 22   | 21   | 20          | 19              | 18              | 17              | 16              |
-| Field       | -    | -    | -    | -           | IHOLDDELAY[3:0] | IHOLDDELAY[3:0] | IHOLDDELAY[3:0] | IHOLDDELAY[3:0] |
-| Reset       | -    | -    | -    | -           | 0x1             | 0x1             | 0x1             | 0x1             |
-| Access Type | -    | -    | -    | -           | Write, Read     | Write, Read     | Write, Read     | Write, Read     |
-| BIT         | 15   | 14   | 13   | 12          | 11              | 10              | 9               | 8               |
-| Field       | -    | -    | -    | IRUN[4:0]   | IRUN[4:0]       | IRUN[4:0]       | IRUN[4:0]       | IRUN[4:0]       |
-| Reset       | -    | -    | -    | 0b11111     | 0b11111         | 0b11111         | 0b11111         | 0b11111         |
-| Access Type | -    | -    | -    | Write, Read | Write, Read     | Write, Read     | Write, Read     | Write, Read     |
-| BIT         | 7    | 6    | 5    | 4           | 3               | 2               | 1               | 0               |
-| Field       | -    | -    | -    | IHOLD[4:0]  | IHOLD[4:0]      | IHOLD[4:0]      | IHOLD[4:0]      | IHOLD[4:0]      |
-| Reset       | -    | -    | -    | 0b01000     | 0b01000         | 0b01000         | 0b01000         | 0b01000         |
-| Access Type | -    | -    | -    | Write, Read | Write, Read     | Write, Read     | Write, Read     | Write, Read     |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | IRUNDELAY[3:0] | IRUNDELAY[3:0] | IRUNDELAY[3:0] | IRUNDELAY[3:0] |
+| Reset | - | - | - | - | 0x4 | 0x4 | 0x4 | 0x4 |
+| Access Type | - | - | - | - | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT 23 |  | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | IHOLDDELAY[3:0] | IHOLDDELAY[3:0] | IHOLDDELAY[3:0] | IHOLDDELAY[3:0] |
+| Reset | - | - | - | - | 0x1 | 0x1 | 0x1 | 0x1 |
+| Access Type | - | - | - | - | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | IRUN[4:0] | IRUN[4:0] | IRUN[4:0] | IRUN[4:0] | IRUN[4:0] |
+| Reset | - | - | - | 0b11111 | 0b11111 | 0b11111 | 0b11111 | 0b11111 |
+| Access Type | - | - | - | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | - | - | - | IHOLD[4:0] | IHOLD[4:0] | IHOLD[4:0] | IHOLD[4:0] | IHOLD[4:0] |
+| Reset | - | - | - | 0b01000 | 0b01000 | 0b01000 | 0b01000 | 0b01000 |
+| Access Type | - | - | - | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                          |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| IRUNDELAY  | 27:24  | Controls the number of clock cycles for motor power up after start is detected. 0: instant power up 1..15: Delay per current increment step in multiple of IRUNDELAY * 512 clocks                                                                                                                    |
-| IHOLDDELAY | 19:16  | Controls the number of clock cycles for motor power down after a motion as soon as standstill is detected ( stst =1) and TPOWERDOWN has expired. The smooth transition avoids a motor jerk upon power down. 0: instant power down 1..15: Delay per current reduction step in multiple of 2^18 clocks |
-| IRUN       | 12:8   | Motor run current (0=1/32…31=32/32) Hint: Choose sense resistors in a way, that normal IRUN is 16 to 31 for best microstep performance.                                                                                                                                                              |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| IRUNDELAY | 27:24 | Controls the number of clock cycles for motor power up after start is detected. 0: instant power up 1..15: Delay per current increment step in multiple of IRUNDELAY * 512 clocks |
+| IHOLDDELAY | 19:16 | Controls the number of clock cycles for motor power down after a motion as soon as standstill is detected ( stst =1) and TPOWERDOWN has expired. The smooth transition avoids a motor jerk upon power down. 0: instant power down 1..15: Delay per current reduction step in multiple of 2^18 clocks |
+| IRUN | 12:8 | Motor run current (0=1/32…31=32/32) Hint: Choose sense resistors in a way, that normal IRUN is 16 to 31 for best microstep performance. |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                             |
-|------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| IHOLD      | 4:0    | Standstill current (0=1/32…31=32/32) In combination with StealthChop2 mode, setting IHOLD =0 allows to choose freewheeling or coil short circuit for motor stand still. |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| IHOLD | 4:0 | Standstill current (0=1/32…31=32/32) In combination with StealthChop2 mode, setting IHOLD =0 allows to choose freewheeling or coil short circuit for motor stand still. |
 
 ## TPOWERDOWN (0x11)
 
-| BIT         | 31              | 30              | 29              | 28              | 27              | 26              | 25              | 24              |
-|-------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|
-| Field       | -               | -               | -               | -               | -               | -               | -               | -               |
-| Reset       | -               | -               | -               | -               | -               | -               | -               | -               |
-| Access Type | -               | -               | -               | -               | -               | -               | -               | -               |
-| BIT         | 23              | 22              | 21              | 20              | 19              | 18              | 17              | 16              |
-| Field       | -               | -               | -               | -               | -               | -               | -               | -               |
-| Reset       | -               | -               | -               | -               | -               | -               | -               | -               |
-| Access Type | -               | -               | -               | -               | -               | -               | -               | -               |
-| BIT         | 15              | 14              | 13              | 12              | 11              | 10              | 9               | 8               |
-| Field       | -               | -               | -               | -               | -               | -               | -               | -               |
-| Reset       | -               | -               | -               | -               | -               | -               | -               | -               |
-| Access Type | -               | -               | -               | -               | -               | -               | -               | -               |
-| BIT         | 7               | 6               | 5               | 4               | 3               | 2               | 1               | 0               |
-| Field       | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] |
-| Reset       | 0xA             | 0xA             | 0xA             | 0xA             | 0xA             | 0xA             | 0xA             | 0xA             |
-| Access Type | Write, Read     | Write, Read     | Write, Read     | Write, Read     | Write, Read     | Write, Read     | Write, Read     | Write, Read     |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] | TPOWERDOWN[7:0] |
+| Reset | 0xA | 0xA | 0xA | 0xA | 0xA | 0xA | 0xA | 0xA |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                  |
-|------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TPOWERDOWN | 7:0    | TPOWERDOWN sets the delay time after stand still ( stst ) of the motor to motor current power down. Time range is about 0 to 4 seconds. Attention: A minimum setting of 2 is required to allow automatic tuning of StealthChop2 PWM_OFFS_AUTO. Reset Default = 10 0…((2^8) - 1) x 2^18 t CLK |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| TPOWERDOWN | 7:0 | TPOWERDOWN sets the delay time after stand still ( stst ) of the motor to motor current power down. Time range is about 0 to 4 seconds. Attention: A minimum setting of 2 is required to allow automatic tuning of StealthChop2 PWM_OFFS_AUTO. Reset Default = 10 0…((2^8) - 1) x 2^18 t CLK |
 
 ## TSTEP (0x12)
 
-| BIT         | 31   | 30   | 29   | 28   | 27   | 26   | 25   | 24   |
-|-------------|------|------|------|------|------|------|------|------|
-| Field       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Reset       | -    | -    | -    | -    | -    | -    | -    | -    |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | -    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 23          | 22          | 21          | 20          | 19           | 18           | 17           | 16           |
-|-------------|-------------|-------------|-------------|-------------|--------------|--------------|--------------|--------------|
-| Field       | -           | -           | -           | -           | TSTEP[19:16] | TSTEP[19:16] | TSTEP[19:16] | TSTEP[19:16] |
-| Reset       | -           | -           | -           | -           | 0x0          | 0x0          | 0x0          | 0x0          |
-| Access Type | -           | -           | -           | -           | Read Only    | Read Only    | Read Only    | Read Only    |
-| BIT         | 15          | 14          | 13          | 12          | 11           | 10           | 9            | 8            |
-| Field       | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8]  | TSTEP[15:8]  | TSTEP[15:8]  | TSTEP[15:8]  |
-| Reset       | 0x0         | 0x0         | 0x0         | 0x0         | 0x0          | 0x0          | 0x0          | 0x0          |
-| Access Type | Read Only   | Read Only   | Read Only   | Read Only   | Read Only    | Read Only    | Read Only    | Read Only    |
-| BIT         | 7           | 6           | 5           | 4           | 3            | 2            | 1            | 0            |
-| Field       | TSTEP[7:0]  | TSTEP[7:0]  | TSTEP[7:0]  | TSTEP[7:0]  | TSTEP[7:0]   | TSTEP[7:0]   | TSTEP[7:0]   | TSTEP[7:0]   |
-| Reset       | 0x0         | 0x0         | 0x0         | 0x0         | 0x0          | 0x0          | 0x0          | 0x0          |
-| Access Type | Read Only   | Read Only   | Read Only   | Read Only   | Read Only    | Read Only    | Read Only    | Read Only    |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | TSTEP[19:16] | TSTEP[19:16] | TSTEP[19:16] | TSTEP[19:16] |
+| Reset | - | - | - | - | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | - | - | - | - | Read Only | Read Only | Read Only | Read Only |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8] | TSTEP[15:8] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | TSTEP[7:0] | TSTEP[7:0] | TSTEP[7:0] | TSTEP[7:0] | TSTEP[7:0] | TSTEP[7:0] | TSTEP[7:0] | TSTEP[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TSTEP      | 19:0   | Actual measured time between two 1/256 microsteps derived from the step input frequency in units of 1/fCLK. Measured value is (2^20)-1 in case of overflow or stand still. All TSTEP related thresholds use a hysteresis of 1/16 of the compare value to compensate for jitter in the clock or the step frequency. The flag small_hysteresis modifies the hysteresis to a smaller value of 1/32. ( Txxx x 15/16) - 1 or ( Txxx x 31/32) - 1 is used as a second compare value for each comparison value. This means, that the lower switching velocity equals the calculated setting, but the upper switching velocity is higher as defined by the hysteresis setting. |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| TSTEP | 19:0 | Actual measured time between two 1/256 microsteps derived from the step input frequency in units of 1/fCLK. Measured value is (2^20)-1 in case of overflow or stand still. All TSTEP related thresholds use a hysteresis of 1/16 of the compare value to compensate for jitter in the clock or the step frequency. The flag small_hysteresis modifies the hysteresis to a smaller value of 1/32. ( Txxx x 15/16) - 1 or ( Txxx x 31/32) - 1 is used as a second compare value for each comparison value. This means, that the lower switching velocity equals the calculated setting, but the upper switching velocity is higher as defined by the hysteresis setting. |
 
 ## TPWMTHRS (0x13)
 
-| BIT         | 31             | 30             | 29             | 28             | 27              | 26              | 25              | 24              |
-|-------------|----------------|----------------|----------------|----------------|-----------------|-----------------|-----------------|-----------------|
-| Field       | -              | -              | -              | -              | -               | -               | -               | -               |
-| Reset       | -              | -              | -              | -              | -               | -               | -               | -               |
-| Access Type | -              | -              | -              | -              | -               | -               | -               | -               |
-| BIT         | 23             | 22             | 21             | 20             | 19              | 18              | 17              | 16              |
-| Field       | -              | -              | -              | -              | TPWMTHRS[19:16] | TPWMTHRS[19:16] | TPWMTHRS[19:16] | TPWMTHRS[19:16] |
-| Reset       | -              | -              | -              | -              | 0x0             | 0x0             | 0x0             | 0x0             |
-| Access Type | -              | -              | -              | -              | Write, Read     | Write, Read     | Write, Read     | Write, Read     |
-| BIT         | 15             | 14             | 13             | 12             | 11              | 10              | 9               | 8               |
-| Field       | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8]  | TPWMTHRS[15:8]  | TPWMTHRS[15:8]  | TPWMTHRS[15:8]  |
-| Reset       | 0x0            | 0x0            | 0x0            | 0x0            | 0x0             | 0x0             | 0x0             | 0x0             |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read     | Write, Read     | Write, Read     | Write, Read     |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | TPWMTHRS[19:16] | TPWMTHRS[19:16] | TPWMTHRS[19:16] | TPWMTHRS[19:16] |
+| Reset | - | - | - | - | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | - | - | - | - | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8] | TPWMTHRS[15:8] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 7             | 6             | 5             | 4             | 3             | 2             | 1             | 0             |
-|-------------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|
-| Field       | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] |
-| Reset       | 0x0           | 0x0           | 0x0           | 0x0           | 0x0           | 0x0           | 0x0           | 0x0           |
-| Access Type | Write, Read   | Write, Read   | Write, Read   | Write, Read   | Write, Read   | Write, Read   | Write, Read   | Write, Read   |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Field | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] | TPWMTHRS[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                      |
-|------------|--------|----------------------------------------------------------------------------------------------------------------------------------|
-| TPWMTHRS   | 19:0   | This is the upper velocity for StealthChop2 voltage PWM mode. TSTEP ≥ TPWMTHRS ● StealthChop2 PWM mode is enabled, if configured |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| TPWMTHRS | 19:0 | This is the upper velocity for StealthChop2 voltage PWM mode. TSTEP ≥ TPWMTHRS ● StealthChop2 PWM mode is enabled, if configured |
 
 ## TCOOLTHRS (0x14)
 
-| BIT         | 31              | 30              | 29              | 28              | 27               | 26               | 25               | 24               |
-|-------------|-----------------|-----------------|-----------------|-----------------|------------------|------------------|------------------|------------------|
-| Field       | -               | -               | -               | -               | -                | -                | -                | -                |
-| Reset       | -               | -               | -               | -               | -                | -                | -                | -                |
-| Access Type | -               | -               | -               | -               | -                | -                | -                | -                |
-| BIT         | 23              | 22              | 21              | 20              | 19               | 18               | 17               | 16               |
-| Field       | -               | -               | -               | -               | TCOOLTHRS[19:16] | TCOOLTHRS[19:16] | TCOOLTHRS[19:16] | TCOOLTHRS[19:16] |
-| Reset       | -               | -               | -               | -               | 0x0              | 0x0              | 0x0              | 0x0              |
-| Access Type | -               | -               | -               | -               | Write, Read      | Write, Read      | Write, Read      | Write, Read      |
-| BIT         | 15              | 14              | 13              | 12              | 11               | 10               | 9                | 8                |
-| Field       | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8]  | TCOOLTHRS[15:8]  | TCOOLTHRS[15:8]  | TCOOLTHRS[15:8]  |
-| Reset       | 0x0             | 0x0             | 0x0             | 0x0             | 0x0              | 0x0              | 0x0              | 0x0              |
-| Access Type | Write, Read     | Write, Read     | Write, Read     | Write, Read     | Write, Read      | Write, Read      | Write, Read      | Write, Read      |
-| BIT         | 7               | 6               | 5               | 4               | 3                | 2                | 1                | 0                |
-| Field       | TCOOLTHRS[7:0]  | TCOOLTHRS[7:0]  | TCOOLTHRS[7:0]  | TCOOLTHRS[7:0]  | TCOOLTHRS[7:0]   | TCOOLTHRS[7:0]   | TCOOLTHRS[7:0]   | TCOOLTHRS[7:0]   |
-| Reset       | 0x0             | 0x0             | 0x0             | 0x0             | 0x0              | 0x0              | 0x0              | 0x0              |
-| Access Type | Write, Read     | Write, Read     | Write, Read     | Write, Read     | Write, Read      | Write, Read      | Write, Read      | Write, Read      |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | TCOOLTHRS[19:16] | TCOOLTHRS[19:16] | TCOOLTHRS[19:16] | TCOOLTHRS[19:16] |
+| Reset | - | - | - | - | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | - | - | - | - | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] | TCOOLTHRS[15:8] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | TCOOLTHRS[7:0] | TCOOLTHRS[7:0] | TCOOLTHRS[7:0] | TCOOLTHRS[7:0] | TCOOLTHRS[7:0] | TCOOLTHRS[7:0] | TCOOLTHRS[7:0] | TCOOLTHRS[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-|------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TCOOLTHRS  | 19:0   | This is the lower threshold velocity for switching on smart energy CoolStep and StallGuard feature. (unsigned) Set this parameter to disable CoolStep at low speeds, where it cannot work reliably. The stall output signal become enabled when exceeding this velocity. It becomes disabled again once the velocity falls below this threshold. TCOOLTHRS ≥ TSTEP ≥ THIGH : ● CoolStep is enabled, if configured TCOOLTHRS ≥ TSTEP ● Stall output signal (DIAG0/1) is enabled, if configured |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| TCOOLTHRS | 19:0 | This is the lower threshold velocity for switching on smart energy CoolStep and StallGuard feature. (unsigned) Set this parameter to disable CoolStep at low speeds, where it cannot work reliably. The stall output signal become enabled when exceeding this velocity. It becomes disabled again once the velocity falls below this threshold. TCOOLTHRS ≥ TSTEP ≥ THIGH : ● CoolStep is enabled, if configured TCOOLTHRS ≥ TSTEP ● Stall output signal (DIAG0/1) is enabled, if configured |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
 ## THIGH (0x15)
 
-| BIT         | 31          | 30          | 29          | 28          | 27           | 26           | 25           | 24           |
-|-------------|-------------|-------------|-------------|-------------|--------------|--------------|--------------|--------------|
-| Field       | -           | -           | -           | -           | -            | -            | -            | -            |
-| Reset       | -           | -           | -           | -           | -            | -            | -            | -            |
-| Access Type | -           | -           | -           | -           | -            | -            | -            | -            |
-| BIT         | 23          | 22          | 21          | 20          | 19           | 18           | 17           | 16           |
-| Field       | -           | -           | -           | -           | THIGH[19:16] | THIGH[19:16] | THIGH[19:16] | THIGH[19:16] |
-| Reset       | -           | -           | -           | -           | 0x0          | 0x0          | 0x0          | 0x0          |
-| Access Type | -           | -           | -           | -           | Write, Read  | Write, Read  | Write, Read  | Write, Read  |
-| BIT         | 15          | 14          | 13          | 12          | 11           | 10           | 9            | 8            |
-| Field       | THIGH[15:8] | THIGH[15:8] | THIGH[15:8] | THIGH[15:8] | THIGH[15:8]  | THIGH[15:8]  | THIGH[15:8]  | THIGH[15:8]  |
-| Reset       | 0x0         | 0x0         | 0x0         | 0x0         | 0x0          | 0x0          | 0x0          | 0x0          |
-| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read  | Write, Read  | Write, Read  | Write, Read  |
-| BIT         | 7           | 6           | 5           | 4           | 3            | 2            | 1            | 0            |
-| Field       | THIGH[7:0]  | THIGH[7:0]  | THIGH[7:0]  | THIGH[7:0]  | THIGH[7:0]   | THIGH[7:0]   | THIGH[7:0]   | THIGH[7:0]   |
-| Reset       | 0x0         | 0x0         | 0x0         | 0x0         | 0x0          | 0x0          | 0x0          | 0x0          |
-| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read  | Write, Read  | Write, Read  | Write, Read  |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | THIGH[19:16] | THIGH[19:16] | THIGH[19:16] | THIGH[19:16] |
+| Reset | - | - | - | - | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | - | - | - | - | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | THIGH[15:8] | THIGH[15:8] | THIGH[15:8] | THIGH[15:8] | THIGH[15:8] | THIGH[15:8] | THIGH[15:8] | THIGH[15:8] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | THIGH[7:0] | THIGH[7:0] | THIGH[7:0] | THIGH[7:0] | THIGH[7:0] | THIGH[7:0] | THIGH[7:0] | THIGH[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-|------------|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| THIGH      | 19:0   | This velocity setting allows velocity dependent switching into a different chopper mode and fullstepping to maximize torque. (unsigned) The stall detection feature becomes switched off for 2-3 electrical periods whenever passing THIGH threshold to compensate for the effect of switching modes. TSTEP ≤ THIGH : ● CoolStep is disabled (motor runs with normal current scale) ● StealthChop2 voltage PWM mode is disabled ● If vhighchm is set, the chopper switches to chm = 1 with TFD =0 (constant off time with slow decay, only). ● If vhighfs is set, the motor operates in fullstep mode and the stall detection becomes switched over to fullstep mode stall detection. |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| THIGH | 19:0 | This velocity setting allows velocity dependent switching into a different chopper mode and fullstepping to maximize torque. (unsigned) The stall detection feature becomes switched off for 2-3 electrical periods whenever passing THIGH threshold to compensate for the effect of switching modes. TSTEP ≤ THIGH : ● CoolStep is disabled (motor runs with normal current scale) ● StealthChop2 voltage PWM mode is disabled ● If vhighchm is set, the chopper switches to chm = 1 with TFD =0 (constant off time with slow decay, only). ● If vhighfs is set, the motor operates in fullstep mode and the stall detection becomes switched over to fullstep mode stall detection. |
 
 ## DIRECT\_MODE (0x2D)
 
-| BIT         | 31   | 30   | 29   | 28   | 27   | 26   | 25   | 24                |
-|-------------|------|------|------|------|------|------|------|-------------------|
-| Field       | -    | -    | -    | -    | -    | -    | -    | DIRECT_C OIL_B[8] |
-| Reset       | -    | -    | -    | -    | -    | -    | -    |                   |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | Write, Read       |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | DIRECT_C OIL_B[8] |
+| Reset | - | - | - | - | - | - | - |  |
+| Access Type | - | - | - | - | - | - | - | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 23                 | 22                 | 21                 | 20                 | 19                 | 18                 | 17                 | 16                 |
-|-------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|
-| Field       | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] |
-| Reset       |                    |                    |                    |                    |                    |                    |                    |                    |
-| Access Type | Write, Read        | Write, Read        | Write, Read        | Write, Read        | Write, Read        | Write, Read        | Write, Read        | Write, Read        |
-| BIT         | 15                 | 14                 | 13                 | 12                 | 11                 | 10                 | 9                  | 8                  |
-| Field       | -                  | -                  | -                  | -                  | -                  | -                  | -                  | DIRECT_C OIL_A[8]  |
-| Reset       | -                  | -                  | -                  | -                  | -                  | -                  | -                  |                    |
-| Access Type | -                  | -                  | -                  | -                  | -                  | -                  | -                  | Write, Read        |
-| BIT         | 7                  | 6                  | 5                  | 4                  | 3                  | 2                  | 1                  | 0                  |
-| Field       | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] |
-| Reset       |                    |                    |                    |                    |                    |                    |                    |                    |
-| Access Type | Write, Read        | Write, Read        | Write, Read        | Write, Read        | Write, Read        | Write, Read        | Write, Read        | Write, Read        |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| - | - | - | - | - | - | - | - | - |
+| Field | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] | DIRECT_COIL_B[7:0] |
+| Reset |  |  |  |  |  |  |  |  |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | - | DIRECT_C OIL_A[8] |
+| Reset | - | - | - | - | - | - | - |  |
+| Access Type | - | - | - | - | - | - | - | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] | DIRECT_COIL_A[7:0] |
+| Reset |  |  |  |  |  |  |  |  |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD      | BITS   | DESCRIPTION                                                  |
-|---------------|--------|--------------------------------------------------------------|
-| DIRECT_COIL_B | 24:16  | When direct mode in GCONF is selected: Signed coil B current |
-| DIRECT_COIL_A | 8:0    | When direct mode in GCONF is selected: Signed coil A current |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| DIRECT_COIL_B | 24:16 | When direct mode in GCONF is selected: Signed coil B current |
+| DIRECT_COIL_A | 8:0 | When direct mode in GCONF is selected: Signed coil A current |
 
 ## ENCMODE (0x38)
 
-| BIT         | 31                | 30                | 29          | 28          | 27          | 26               | 25          | 24          |
-|-------------|-------------------|-------------------|-------------|-------------|-------------|------------------|-------------|-------------|
-| Field       | -                 | -                 | -           | -           | -           | -                | -           | -           |
-| Reset       | -                 | -                 | -           | -           | -           | -                | -           | -           |
-| Access Type | -                 | -                 | -           | -           | -           | -                | -           | -           |
-| BIT         | 23                | 22                | 21          | 20          | 19          | 18               | 17          | 16          |
-| Field       | -                 | -                 | -           | -           | -           | -                | -           | -           |
-| Reset       | -                 | -                 | -           | -           | -           | -                | -           | -           |
-| Access Type | -                 | -                 | -           | -           | -           | -                | -           | -           |
-| BIT         | 15                | 14                | 13          | 12          | 11          | 10               | 9           | 8           |
-| Field       | -                 | -                 | -           | -           | -           | enc_sel_de cimal | -           | clr_enc_x   |
-| Reset       | -                 | -                 | -           | -           | -           | 0x0              | -           | 0x0         |
-| Access Type | -                 | -                 | -           | -           | -           | Write, Read      | -           | Write, Read |
-| BIT         | 7                 | 6                 | 5           | 4           | 3           | 2                | 1           | 0           |
-| Field       | pos_neg_edge[1:0] | pos_neg_edge[1:0] | clr_once    | clr_cont    | ignore_AB   | pol_N            | pol_B       | pol_A       |
-| Reset       | 0x0               | 0x0               |             | 0x0         | 0x0         | 0x0              | 0x0         | 0x0         |
-| Access Type | Write, Read       | Write, Read       | Write, Read | Write, Read | Write, Read | Write, Read      | Write, Read | Write, Read |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | enc_sel_de cimal | - | clr_enc_x |
+| Reset | - | - | - | - | - | 0x0 | - | 0x0 |
+| Access Type | - | - | - | - | - | Write, Read | - | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | pos_neg_edge[1:0] | pos_neg_edge[1:0] | clr_once | clr_cont | ignore_AB | pol_N | pol_B | pol_A |
+| Reset | 0x0 | 0x0 |  | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD         | BITS   | DESCRIPTION                                | DECODE                                                                                                                                                                                                                                   |
-|------------------|--------|--------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| enc_sel_deci mal | 10     | Encoder prescaler mode selection           | 0x0: Encoder prescaler divisor binary mode: Counts ENC_CONST(fractional part) /65536 0x1: Encoder prescaler divisor decimal mode: Counts in ENC_CONST(fractional part) /10000                                                            |
-| clr_enc_x        | 8      | Encoder latch configuration                | 0x0: Upon N event, X_ENC becomes latched to ENC_LATCH only 0x1: Latch and additionally clear encoder counter X_ENC at N-event                                                                                                            |
-| pos_neg_edg e    | 7:6    | N channel event sensitivity                | 0x0: N channel event is active during an active N event level 0x1: N channel is valid upon active going N event 0x2: N channel is valid upon inactive going N event 0x3: N channel is valid upon active going and inactive going N event |
-| clr_once         | 5      | Position latch configuration               | 0x0: disabled 0x1: Latch or latch and clear X_ENC on the next N event following the write access                                                                                                                                         |
-| clr_cont         | 4      | Position latch configuration               | 0x0: disabled 0x1: Always latch or latch and clear X_ENC upon an N event (once per revolution, it is recommended to combine this setting with edge sensitive N event)                                                                    |
-| ignore_AB        | 3      | N event configuration                      | 0x0: An N event occurs only when polarities given by pol_N , pol_A and pol_B match. 0x1: Ignore A and B polarity for N channel event                                                                                                     |
-| pol_N            | 2      | Defines active polarity of N               | 0x0: low active 0x1: high active                                                                                                                                                                                                         |
-| pol_B            | 1      | Required B polarity for an N channel event | 0x0: neg 0x1: pos                                                                                                                                                                                                                        |
-| pol_A            | 0      | Required A polarity for an N channel event | 0x0: neg 0x1: pos                                                                                                                                                                                                                        |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| enc_sel_deci mal | 10 | Encoder prescaler mode selection | 0x0: Encoder prescaler divisor binary mode: Counts ENC_CONST(fractional part) /65536 0x1: Encoder prescaler divisor decimal mode: Counts in ENC_CONST(fractional part) /10000 |
+| clr_enc_x | 8 | Encoder latch configuration | 0x0: Upon N event, X_ENC becomes latched to ENC_LATCH only 0x1: Latch and additionally clear encoder counter X_ENC at N-event |
+| pos_neg_edg e | 7:6 | N channel event sensitivity | 0x0: N channel event is active during an active N event level 0x1: N channel is valid upon active going N event 0x2: N channel is valid upon inactive going N event 0x3: N channel is valid upon active going and inactive going N event |
+| clr_once | 5 | Position latch configuration | 0x0: disabled 0x1: Latch or latch and clear X_ENC on the next N event following the write access |
+| clr_cont | 4 | Position latch configuration | 0x0: disabled 0x1: Always latch or latch and clear X_ENC upon an N event (once per revolution, it is recommended to combine this setting with edge sensitive N event) |
+| ignore_AB | 3 | N event configuration | 0x0: An N event occurs only when polarities given by pol_N , pol_A and pol_B match. 0x1: Ignore A and B polarity for N channel event |
+| pol_N | 2 | Defines active polarity of N | 0x0: low active 0x1: high active |
+| pol_B | 1 | Required B polarity for an N channel event | 0x0: neg 0x1: pos |
+| pol_A | 0 | Required A polarity for an N channel event | 0x0: neg 0x1: pos |
 
 ## X\_ENC (0x39)
 
-| BIT         | 31           | 30           | 29           | 28           | 27           | 26           | 25           | 24           |
-|-------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|
-| Field       | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] |
-| Reset       | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          |
-| Access Type | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  |
-| BIT         | 23           | 22           | 21           | 20           | 19           | 18           | 17           | 16           |
-| Field       | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] |
-| Reset       | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          |
-| Access Type | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  |
-| BIT         | 15           | 14           | 13           | 12           | 11           | 10           | 9            | 8            |
-| Field       | X_ENC[15:8]  | X_ENC[15:8]  | X_ENC[15:8]  | X_ENC[15:8]  | X_ENC[15:8]  | X_ENC[15:8]  | X_ENC[15:8]  | X_ENC[15:8]  |
-| Reset       | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          | 0x0          |
-| Access Type | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] | X_ENC[31:24] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] | X_ENC[23:16] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] | X_ENC[15:8] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 7           | 6           | 5           | 4           | 3           | 2           | 1           | 0           |
-|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
-| Field       | X_ENC[7:0]  | X_ENC[7:0]  | X_ENC[7:0]  | X_ENC[7:0]  | X_ENC[7:0]  | X_ENC[7:0]  | X_ENC[7:0]  | X_ENC[7:0]  |
-| Reset       | 0x0         | 0x0         | 0x0         | 0x0         | 0x0         | 0x0         | 0x0         | 0x0         |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Field | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] | X_ENC[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
 | Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD   | BITS   | DESCRIPTION                      |
-|------------|--------|----------------------------------|
-| X_ENC      | 31:0   | Actual encoder position (signed) |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| X_ENC | 31:0 | Actual encoder position (signed) |
 
 ## ENC\_CONST (0x3A)
 
-| BIT         | 31               | 30               | 29               | 28               | 27               | 26               | 25               | 24               |
-|-------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|
-| Field       | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] |
-| Reset       | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          |
-| Access Type | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      |
-| BIT         | 23               | 22               | 21               | 20               | 19               | 18               | 17               | 16               |
-| Field       | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] |
-| Reset       | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          |
-| Access Type | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      |
-| BIT         | 15               | 14               | 13               | 12               | 11               | 10               | 9                | 8                |
-| Field       | ENC_CONST[15:8]  | ENC_CONST[15:8]  | ENC_CONST[15:8]  | ENC_CONST[15:8]  | ENC_CONST[15:8]  | ENC_CONST[15:8]  | ENC_CONST[15:8]  | ENC_CONST[15:8]  |
-| Reset       | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          |
-| Access Type | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      |
-| BIT         | 7                | 6                | 5                | 4                | 3                | 2                | 1                | 0                |
-| Field       | ENC_CONST[7:0]   | ENC_CONST[7:0]   | ENC_CONST[7:0]   | ENC_CONST[7:0]   | ENC_CONST[7:0]   | ENC_CONST[7:0]   | ENC_CONST[7:0]   | ENC_CONST[7:0]   |
-| Reset       | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          | 0x10000          |
-| Access Type | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      | Write, Read      |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] | ENC_CONST[31:24] |
+| Reset | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] | ENC_CONST[23:16] |
+| Reset | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] | ENC_CONST[15:8] |
+| Reset | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] | ENC_CONST[7:0] |
+| Reset | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 | 0x10000 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ENC_CONST  | 31:0   | Accumulation constant (signed) 16 bit integer part, 16 bit fractional part X_ENC accumulates +/- ENC_CONST / (2^16 x X_ENC ) (binary) or +/- ENC_CONST / (10^4 x X_ENC ) (decimal) ENCMODE bit enc_sel_decimal switches between decimal and binary setting. Use the sign, to match rotation direction! binary: ± [µsteps/2^16] ±(0… 32767.999847) decimal: ±(0.0 …32767.9999) reset default = 1.0 (=65536) |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| ENC_CONST | 31:0 | Accumulation constant (signed) 16 bit integer part, 16 bit fractional part X_ENC accumulates +/- ENC_CONST / (2^16 x X_ENC ) (binary) or +/- ENC_CONST / (10^4 x X_ENC ) (decimal) ENCMODE bit enc_sel_decimal switches between decimal and binary setting. Use the sign, to match rotation direction! binary: ± [µsteps/2^16] ±(0… 32767.999847) decimal: ±(0.0 …32767.9999) reset default = 1.0 (=65536) |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
@@ -2896,658 +2896,658 @@ Reads the state of all input pins available and returns IC revision in highest b
 
 ## Encoder status information
 
-| BIT         | 31   | 30   | 29   | 28   | 27   | 26   | 25   | 24                     |
-|-------------|------|------|------|------|------|------|------|------------------------|
-| Field       | -    | -    | -    | -    | -    | -    | -    | -                      |
-| Reset       | -    | -    | -    | -    | -    | -    | -    | -                      |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | -                      |
-| BIT 23      |      | 22   | 21   | 20   | 19   | 18   | 17   | 16                     |
-| Field       | -    | -    | -    | -    | -    | -    | -    | -                      |
-| Reset       | -    | -    | -    | -    | -    | -    | -    | -                      |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | -                      |
-| BIT         | 15   | 14   | 13   | 12   | 11   | 10   | 9    | 8                      |
-| Field       | -    | -    | -    | -    | -    | -    | -    | -                      |
-| Reset       | -    | -    | -    | -    | -    | -    | -    | -                      |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | -                      |
-| BIT         | 7    | 6    | 5    | 4    | 3    | 2    | 1    | 0                      |
-| Field       | -    | -    | -    | -    | -    | -    | -    | n_event                |
-| Reset       | -    | -    | -    | -    | -    | -    | -    | 0x0                    |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | Write 1 to Clear, Read |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT 23 |  | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | - | - | - | - | - | - | - | n_event |
+| Reset | - | - | - | - | - | - | - | 0x0 |
+| Access Type | - | - | - | - | - | - | - | Write 1 to Clear, Read |
 
-| BITFIELD   |   BITS | DECODE                                                                                                        |
-|------------|--------|---------------------------------------------------------------------------------------------------------------|
-| n_event    |      0 | 0x0: no event 0x1: Event detected. To clear the status bit, write with a 1 bit at the corresponding position. |
+| BITFIELD | BITS | DECODE |
+| - | - | - |
+| n_event | 0 | 0x0: no event 0x1: Event detected. To clear the status bit, write with a 1 bit at the corresponding position. |
 
 ## ENC\_LATCH (0x3C)
 
-| BIT         | 31               | 30               | 29               | 28               | 27               | 26               | 25               | 24               |
-|-------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|
-| Field       | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] |
-| Reset       | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              |
-| Access Type | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        |
-| BIT         | 23               | 22               | 21               | 20               | 19               | 18               | 17               | 16               |
-| Field       | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] |
-| Reset       | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              |
-| Access Type | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        |
-| BIT         | 15               | 14               | 13               | 12               | 11               | 10               | 9                | 8                |
-| Field       | ENC_LATCH[15:8]  | ENC_LATCH[15:8]  | ENC_LATCH[15:8]  | ENC_LATCH[15:8]  | ENC_LATCH[15:8]  | ENC_LATCH[15:8]  | ENC_LATCH[15:8]  | ENC_LATCH[15:8]  |
-| Reset       | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              | 0x0              |
-| Access Type | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        | Read Only        |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] | ENC_LATCH[31:24] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] | ENC_LATCH[23:16] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | ENC_LATCH[15:8] | ENC_LATCH[15:8] | ENC_LATCH[15:8] | ENC_LATCH[15:8] | ENC_LATCH[15:8] | ENC_LATCH[15:8] | ENC_LATCH[15:8] | ENC_LATCH[15:8] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 7              | 6              | 5              | 4              | 3              | 2              | 1              | 0              |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] |
-| Reset       | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            |
-| Access Type | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Field | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] | ENC_LATCH[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
-| BITFIELD   | BITS   | DESCRIPTION                               |
-|------------|--------|-------------------------------------------|
-| ENC_LATCH  | 31:0   | Encoder position X_ENC latched on N event |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| ENC_LATCH | 31:0 | Encoder position X_ENC latched on N event |
 
 ## ADC\_VSUPPLY\_AIN (0x50)
 
-| BIT         | 31               | 30               | 29               | 28                | 27                | 26                | 25                | 24                |
-|-------------|------------------|------------------|------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
-| Field       | -                | -                | -                | ADC_AIN[12:8]     | ADC_AIN[12:8]     | ADC_AIN[12:8]     | ADC_AIN[12:8]     | ADC_AIN[12:8]     |
-| Reset       | -                | -                | -                |                   |                   |                   |                   |                   |
-| Access Type | -                | -                | -                | Read Only         | Read Only         | Read Only         | Read Only         | Read Only         |
-| BIT         | 23               | 22               | 21               | 20                | 19                | 18                | 17                | 16                |
-| Field       | ADC_AIN[7:0]     | ADC_AIN[7:0]     | ADC_AIN[7:0]     | ADC_AIN[7:0]      | ADC_AIN[7:0]      | ADC_AIN[7:0]      | ADC_AIN[7:0]      | ADC_AIN[7:0]      |
-| Reset       |                  |                  |                  |                   |                   |                   |                   |                   |
-| Access Type | Read Only        | Read Only        | Read Only        | Read Only         | Read Only         | Read Only         | Read Only         | Read Only         |
-| BIT         | 15               | 14               | 13               | 12                | 11                | 10                | 9                 | 8                 |
-| Field       | -                | -                | -                | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] |
-| Reset       | -                | -                | -                |                   |                   |                   |                   |                   |
-| Access Type | -                | -                | -                | Read Only         | Read Only         | Read Only         | Read Only         | Read Only         |
-| BIT         | 7                | 6                | 5                | 4                 | 3                 | 2                 | 1                 | 0                 |
-| Field       | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0]  | ADC_VSUPPLY[7:0]  | ADC_VSUPPLY[7:0]  | ADC_VSUPPLY[7:0]  | ADC_VSUPPLY[7:0]  |
-| Reset       |                  |                  |                  |                   |                   |                   |                   |                   |
-| Access Type | Read Only        | Read Only        | Read Only        | Read Only         | Read Only         | Read Only         | Read Only         | Read Only         |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | ADC_AIN[12:8] | ADC_AIN[12:8] | ADC_AIN[12:8] | ADC_AIN[12:8] | ADC_AIN[12:8] |
+| Reset | - | - | - |  |  |  |  |  |
+| Access Type | - | - | - | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] | ADC_AIN[7:0] |
+| Reset |  |  |  |  |  |  |  |  |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] | ADC_VSUPPLY[12:8] |
+| Reset | - | - | - |  |  |  |  |  |
+| Access Type | - | - | - | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] | ADC_VSUPPLY[7:0] |
+| Reset |  |  |  |  |  |  |  |  |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
-| BITFIELD    | BITS   | DESCRIPTION                                                                                                              |
-|-------------|--------|--------------------------------------------------------------------------------------------------------------------------|
-| ADC_AIN     | 28:16  | Value of voltage at AIN pin in integer. Update rate = each 2048 clocks V AIN = ADC_AIN * 305.2uV                         |
-| ADC_VSUPPLY | 12:0   | Actual Value of voltage on VS (filtered with low pass filter). Update rate: each 2048 clocks V S = ADC_VSUPPLY * 9.732mV |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| ADC_AIN | 28:16 | Value of voltage at AIN pin in integer. Update rate = each 2048 clocks V AIN = ADC_AIN * 305.2uV |
+| ADC_VSUPPLY | 12:0 | Actual Value of voltage on VS (filtered with low pass filter). Update rate: each 2048 clocks V S = ADC_VSUPPLY * 9.732mV |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
 ## ADC\_TEMP (0x51)
 
-| BIT         | 31            | 30            | 29            | 28             | 27             | 26             | 25             | 24             |
-|-------------|---------------|---------------|---------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | -             | -             | -             | RESERVED[12:8] | RESERVED[12:8] | RESERVED[12:8] | RESERVED[12:8] | RESERVED[12:8] |
-| Reset       | -             | -             | -             |                |                |                |                |                |
-| Access Type | -             | -             | -             | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
-| BIT         | 23            | 22            | 21            | 20             | 19             | 18             | 17             | 16             |
-| Field       | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0]  | RESERVED[7:0]  | RESERVED[7:0]  | RESERVED[7:0]  | RESERVED[7:0]  |
-| Reset       |               |               |               |                |                |                |                |                |
-| Access Type | Read Only     | Read Only     | Read Only     | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
-| BIT         | 15            | 14            | 13            | 12             | 11             | 10             | 9              | 8              |
-| Field       | -             | -             | -             | ADC_TEMP[12:8] | ADC_TEMP[12:8] | ADC_TEMP[12:8] | ADC_TEMP[12:8] | ADC_TEMP[12:8] |
-| Reset       | -             | -             | -             |                |                |                |                |                |
-| Access Type | -             | -             | -             | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
-| BIT         | 7             | 6             | 5             | 4              | 3              | 2              | 1              | 0              |
-| Field       | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0]  | ADC_TEMP[7:0]  | ADC_TEMP[7:0]  | ADC_TEMP[7:0]  | ADC_TEMP[7:0]  |
-| Reset       |               |               |               |                |                |                |                |                |
-| Access Type | Read Only     | Read Only     | Read Only     | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | RESERVED[12:8] | RESERVED[12:8] | RESERVED[12:8] | RESERVED[12:8] | RESERVED[12:8] |
+| Reset | - | - | - |  |  |  |  |  |
+| Access Type | - | - | - | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] | RESERVED[7:0] |
+| Reset |  |  |  |  |  |  |  |  |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | ADC_TEMP[12:8] | ADC_TEMP[12:8] | ADC_TEMP[12:8] | ADC_TEMP[12:8] | ADC_TEMP[12:8] |
+| Reset | - | - | - |  |  |  |  |  |
+| Access Type | - | - | - | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] | ADC_TEMP[7:0] |
+| Reset |  |  |  |  |  |  |  |  |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                    |
-|------------|--------|----------------------------------------------------------------------------------------------------------------|
-| RESERVED   |        | 28:16                                                                                                          |
-| ADC_TEMP   | 12:0   | Actual Temperature(filtered with low pass filter) Udate rate: each 2048 clocks TEMP[ ° C ] = ADC_TEMP-2038 7.7 |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| RESERVED |  | 28:16 |
+| ADC_TEMP | 12:0 | Actual Temperature(filtered with low pass filter) Udate rate: each 2048 clocks TEMP[ ° C ] = ADC_TEMP-2038 7.7 |
 
 ## OTW\_OV\_VTH (0x52)
 
-| BIT         | 31                          | 30                          | 29                          | 28                           | 27                           | 26                           | 25                           | 24                           |
-|-------------|-----------------------------|-----------------------------|-----------------------------|------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|
-| Field       | -                           | -                           | -                           | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] |
-| Reset       | -                           | -                           | -                           | 0xB92                        | 0xB92                        | 0xB92                        | 0xB92                        | 0xB92                        |
-| Access Type | -                           | -                           | -                           | Write, Read                  | Write, Read                  | Write, Read                  | Write, Read                  | Write, Read                  |
-| BIT         | 23                          | 22                          | 21                          | 20                           | 19                           | 18                           | 17                           | 16                           |
-| Field       | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0]  | OVERTEMPPREWARNING_VTH[7:0]  | OVERTEMPPREWARNING_VTH[7:0]  | OVERTEMPPREWARNING_VTH[7:0]  | OVERTEMPPREWARNING_VTH[7:0]  |
-| Reset       | 0xB92                       | 0xB92                       | 0xB92                       | 0xB92                        | 0xB92                        | 0xB92                        | 0xB92                        | 0xB92                        |
-| Access Type | Write, Read                 | Write, Read                 | Write, Read                 | Write, Read                  | Write, Read                  | Write, Read                  | Write, Read                  | Write, Read                  |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] | OVERTEMPPREWARNING_VTH[12:8] |
+| Reset | - | - | - | 0xB92 | 0xB92 | 0xB92 | 0xB92 | 0xB92 |
+| Access Type | - | - | - | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] | OVERTEMPPREWARNING_VTH[7:0] |
+| Reset | 0xB92 | 0xB92 | 0xB92 | 0xB92 | 0xB92 | 0xB92 | 0xB92 | 0xB92 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 15                   | 14                   | 13                      | 12                      | 11                      | 10                      | 9                       | 8                       |
-|-------------|----------------------|----------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|
-| Field       | -                    | -                    | - OVERVOLTAGE_VTH[12:8] | - OVERVOLTAGE_VTH[12:8] | - OVERVOLTAGE_VTH[12:8] | - OVERVOLTAGE_VTH[12:8] | - OVERVOLTAGE_VTH[12:8] | - OVERVOLTAGE_VTH[12:8] |
-| Reset       | -                    | -                    | -                       | 0xF25                   | 0xF25                   | 0xF25                   | 0xF25                   | 0xF25                   |
-| Access Type | -                    | -                    | -                       | Write, Read             | Write, Read             | Write, Read             | Write, Read             | Write, Read             |
-| BIT         | 7                    | 6                    | 5                       | 4                       | 3                       | 2                       | 1                       | 0                       |
-| Field       | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0]    | OVERVOLTAGE_VTH[7:0]    | OVERVOLTAGE_VTH[7:0]    | OVERVOLTAGE_VTH[7:0]    | OVERVOLTAGE_VTH[7:0]    | OVERVOLTAGE_VTH[7:0]    |
-| Reset       | 0xF25                | 0xF25                | 0xF25                   | 0xF25                   | 0xF25                   | 0xF25                   | 0xF25                   | 0xF25                   |
-| Access Type | Write, Read          | Write, Read          | Write, Read             | Write, Read             | Write, Read             | Write, Read             | Write, Read             | Write, Read             |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - OVERVOLTAGE_VTH[12:8] | - OVERVOLTAGE_VTH[12:8] | - OVERVOLTAGE_VTH[12:8] | - OVERVOLTAGE_VTH[12:8] | - OVERVOLTAGE_VTH[12:8] | - OVERVOLTAGE_VTH[12:8] |
+| Reset | - | - | - | 0xF25 | 0xF25 | 0xF25 | 0xF25 | 0xF25 |
+| Access Type | - | - | - | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] | OVERVOLTAGE_VTH[7:0] |
+| Reset | 0xF25 | 0xF25 | 0xF25 | 0xF25 | 0xF25 | 0xF25 | 0xF25 | 0xF25 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD                | BITS   | DESCRIPTION                                                                                                                                            |
-|-------------------------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OVERTEMPPREWARN ING_VTH | 28:16  | Overtemperature warning threshold register: ADC_TEMP >= OVERTEMPPREWARNING_VTH Overtemperatureprewarning will be triggered (Reset: 0xB92 equals 120°C) |
-| OVERVOLTAGE_VTH         | 12:0   | Overvoltage threshold for output OV. Default: 38V, 36 V equals 1.125 V at ADC inputs                                                                   |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| OVERTEMPPREWARN ING_VTH | 28:16 | Overtemperature warning threshold register: ADC_TEMP >= OVERTEMPPREWARNING_VTH Overtemperatureprewarning will be triggered (Reset: 0xB92 equals 120°C) |
+| OVERVOLTAGE_VTH | 12:0 | Overvoltage threshold for output OV. Default: 38V, 36 V equals 1.125 V at ADC inputs |
 
 ## MSLUT\_0 (0x60)
 
 ## Microstep table entries 0…31
 
-| BIT         | 31             | 30             | 29             | 28             | 27             | 26             | 25             | 24             |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] |
-| Reset       | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 23             | 22             | 21             | 20             | 19             | 18             | 17             | 16             |
-| Field       | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] |
-| Reset       | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 15             | 14             | 13             | 12             | 11             | 10             | 9              | 8              |
-| Field       | MSLUT_0[15:8]  | MSLUT_0[15:8]  | MSLUT_0[15:8]  | MSLUT_0[15:8]  | MSLUT_0[15:8]  | MSLUT_0[15:8]  | MSLUT_0[15:8]  | MSLUT_0[15:8]  |
-| Reset       | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 7              | 6              | 5              | 4              | 3              | 2              | 1              | 0              |
-| Field       | MSLUT_0[7:0]   | MSLUT_0[7:0]   | MSLUT_0[7:0]   | MSLUT_0[7:0]   | MSLUT_0[7:0]   | MSLUT_0[7:0]   | MSLUT_0[7:0]   | MSLUT_0[7:0]   |
-| Reset       | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     | 0xAAAAB554     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] | MSLUT_0[31:24] |
+| Reset | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] | MSLUT_0[23:16] |
+| Reset | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] | MSLUT_0[15:8] |
+| Reset | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] | MSLUT_0[7:0] |
+| Reset | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 | 0xAAAAB554 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MSLUT_0    | 31:0   | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| MSLUT_0 | 31:0 | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
 
 ## MSLUT\_1 (0x61)
 
 ## Microstep table entries 32…63
 
-| BIT         | 31             | 30             | 29             | 28             | 27             | 26             | 25             | 24             |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] |
-| Reset       | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 23             | 22             | 21             | 20             | 19             | 18             | 17             | 16             |
-| Field       | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] |
-| Reset       | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 15             | 14             | 13             | 12             | 11             | 10             | 9              | 8              |
-| Field       | MSLUT_1[15:8]  | MSLUT_1[15:8]  | MSLUT_1[15:8]  | MSLUT_1[15:8]  | MSLUT_1[15:8]  | MSLUT_1[15:8]  | MSLUT_1[15:8]  | MSLUT_1[15:8]  |
-| Reset       | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 7              | 6              | 5              | 4              | 3              | 2              | 1              | 0              |
-| Field       | MSLUT_1[7:0]   | MSLUT_1[7:0]   | MSLUT_1[7:0]   | MSLUT_1[7:0]   | MSLUT_1[7:0]   | MSLUT_1[7:0]   | MSLUT_1[7:0]   | MSLUT_1[7:0]   |
-| Reset       | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     | 0x4A9554AA     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] | MSLUT_1[31:24] |
+| Reset | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] | MSLUT_1[23:16] |
+| Reset | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] | MSLUT_1[15:8] |
+| Reset | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] | MSLUT_1[7:0] |
+| Reset | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA | 0x4A9554AA |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MSLUT_1    | 31:0   | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| MSLUT_1 | 31:0 | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
 
 ## MSLUT\_2 (0x62)
 
 ## Microstep table entries 64…95
 
-| BIT         | 31             | 30             | 29             | 28             | 27             | 26             | 25             | 24             |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] |
-| Reset       | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 23             | 22             | 21             | 20             | 19             | 18             | 17             | 16             |
-| Field       | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] |
-| Reset       | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 15             | 14             | 13             | 12             | 11             | 10             | 9              | 8              |
-| Field       | MSLUT_2[15:8]  | MSLUT_2[15:8]  | MSLUT_2[15:8]  | MSLUT_2[15:8]  | MSLUT_2[15:8]  | MSLUT_2[15:8]  | MSLUT_2[15:8]  | MSLUT_2[15:8]  |
-| Reset       | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 7              | 6              | 5              | 4              | 3              | 2              | 1              | 0              |
-| Field       | MSLUT_2[7:0]   | MSLUT_2[7:0]   | MSLUT_2[7:0]   | MSLUT_2[7:0]   | MSLUT_2[7:0]   | MSLUT_2[7:0]   | MSLUT_2[7:0]   | MSLUT_2[7:0]   |
-| Reset       | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     | 0x24492929     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] | MSLUT_2[31:24] |
+| Reset | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] | MSLUT_2[23:16] |
+| Reset | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | MSLUT_2[15:8] | MSLUT_2[15:8] | MSLUT_2[15:8] | MSLUT_2[15:8] | MSLUT_2[15:8] | MSLUT_2[15:8] | MSLUT_2[15:8] | MSLUT_2[15:8] |
+| Reset | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] | MSLUT_2[7:0] |
+| Reset | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 | 0x24492929 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MSLUT_2    | 31:0   | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| MSLUT_2 | 31:0 | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
 
 ## MSLUT\_3 (0x63)
 
 ## Microstep table entries 96…127
 
-| BIT         | 31             | 30             | 29             | 28             | 27             | 26             | 25             | 24             |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] |
-| Reset       | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 23             | 22             | 21             | 20             | 19             | 18             | 17             | 16             |
-| Field       | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] |
-| Reset       | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 15             | 14             | 13             | 12             | 11             | 10             | 9              | 8              |
-| Field       | MSLUT_3[15:8]  | MSLUT_3[15:8]  | MSLUT_3[15:8]  | MSLUT_3[15:8]  | MSLUT_3[15:8]  | MSLUT_3[15:8]  | MSLUT_3[15:8]  | MSLUT_3[15:8]  |
-| Reset       | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 7              | 6              | 5              | 4              | 3              | 2              | 1              | 0              |
-| Field       | MSLUT_3[7:0]   | MSLUT_3[7:0]   | MSLUT_3[7:0]   | MSLUT_3[7:0]   | MSLUT_3[7:0]   | MSLUT_3[7:0]   | MSLUT_3[7:0]   | MSLUT_3[7:0]   |
-| Reset       | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     | 0x10104222     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] | MSLUT_3[31:24] |
+| Reset | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] | MSLUT_3[23:16] |
+| Reset | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | MSLUT_3[15:8] | MSLUT_3[15:8] | MSLUT_3[15:8] | MSLUT_3[15:8] | MSLUT_3[15:8] | MSLUT_3[15:8] | MSLUT_3[15:8] | MSLUT_3[15:8] |
+| Reset | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | MSLUT_3[7:0] | MSLUT_3[7:0] | MSLUT_3[7:0] | MSLUT_3[7:0] | MSLUT_3[7:0] | MSLUT_3[7:0] | MSLUT_3[7:0] | MSLUT_3[7:0] |
+| Reset | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 | 0x10104222 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MSLUT_3    | 31:0   | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| MSLUT_3 | 31:0 | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
 
 ## MSLUT\_4 (0x64)
 
 ## Microstep table entries 128…159
 
-| BIT         | 31             | 30             | 29             | 28             | 27             | 26             | 25             | 24             |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] |
-| Reset       | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 23             | 22             | 21             | 20             | 19             | 18             | 17             | 16             |
-| Field       | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] |
-| Reset       | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 15             | 14             | 13             | 12             | 11             | 10             | 9              | 8              |
-| Field       | MSLUT_4[15:8]  | MSLUT_4[15:8]  | MSLUT_4[15:8]  | MSLUT_4[15:8]  | MSLUT_4[15:8]  | MSLUT_4[15:8]  | MSLUT_4[15:8]  | MSLUT_4[15:8]  |
-| Reset       | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 7              | 6              | 5              | 4              | 3              | 2              | 1              | 0              |
-| Field       | MSLUT_4[7:0]   | MSLUT_4[7:0]   | MSLUT_4[7:0]   | MSLUT_4[7:0]   | MSLUT_4[7:0]   | MSLUT_4[7:0]   | MSLUT_4[7:0]   | MSLUT_4[7:0]   |
-| Reset       | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     | 0xFBFFFFFF     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] | MSLUT_4[31:24] |
+| Reset | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] | MSLUT_4[23:16] |
+| Reset | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] | MSLUT_4[15:8] |
+| Reset | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] | MSLUT_4[7:0] |
+| Reset | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF | 0xFBFFFFFF |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MSLUT_4    | 31:0   | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| MSLUT_4 | 31:0 | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
 
 ## MSLUT\_5 (0x65)
 
 ## Microstep table entries 160…191
 
-| BIT         | 31             | 30             | 29             | 28             | 27             | 26             | 25             | 24             |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] |
-| Reset       | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 23             | 22             | 21             | 20             | 19             | 18             | 17             | 16             |
-| Field       | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] |
-| Reset       | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 15             | 14             | 13             | 12             | 11             | 10             | 9              | 8              |
-| Field       | MSLUT_5[15:8]  | MSLUT_5[15:8]  | MSLUT_5[15:8]  | MSLUT_5[15:8]  | MSLUT_5[15:8]  | MSLUT_5[15:8]  | MSLUT_5[15:8]  | MSLUT_5[15:8]  |
-| Reset       | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 7              | 6              | 5              | 4              | 3              | 2              | 1              | 0              |
-| Field       | MSLUT_5[7:0]   | MSLUT_5[7:0]   | MSLUT_5[7:0]   | MSLUT_5[7:0]   | MSLUT_5[7:0]   | MSLUT_5[7:0]   | MSLUT_5[7:0]   | MSLUT_5[7:0]   |
-| Reset       | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     | 0xB5BB777D     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] | MSLUT_5[31:24] |
+| Reset | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] | MSLUT_5[23:16] |
+| Reset | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] | MSLUT_5[15:8] |
+| Reset | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] | MSLUT_5[7:0] |
+| Reset | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D | 0xB5BB777D |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MSLUT_5    | 31:0   | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| MSLUT_5 | 31:0 | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
 
 ## MSLUT\_6 (0x66)
 
 ## Microstep table entries 192…223
 
-| BIT         | 31             | 30             | 29             | 28             | 27             | 26             | 25             | 24             |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] |
-| Reset       | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 23             | 22             | 21             | 20             | 19             | 18             | 17             | 16             |
-| Field       | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] |
-| Reset       | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 15             | 14             | 13             | 12             | 11             | 10             | 9              | 8              |
-| Field       | MSLUT_6[15:8]  | MSLUT_6[15:8]  | MSLUT_6[15:8]  | MSLUT_6[15:8]  | MSLUT_6[15:8]  | MSLUT_6[15:8]  | MSLUT_6[15:8]  | MSLUT_6[15:8]  |
-| Reset       | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 7              | 6              | 5              | 4              | 3              | 2              | 1              | 0              |
-| Field       | MSLUT_6[7:0]   | MSLUT_6[7:0]   | MSLUT_6[7:0]   | MSLUT_6[7:0]   | MSLUT_6[7:0]   | MSLUT_6[7:0]   | MSLUT_6[7:0]   | MSLUT_6[7:0]   |
-| Reset       | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     | 0x49295556     |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] | MSLUT_6[31:24] |
+| Reset | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] | MSLUT_6[23:16] |
+| Reset | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] | MSLUT_6[15:8] |
+| Reset | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] | MSLUT_6[7:0] |
+| Reset | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 | 0x49295556 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MSLUT_6    | 31:0   | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| MSLUT_6 | 31:0 | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
 
 ## MSLUT\_7 (0x67)
 
 Microstep table entries 224…255
 
-| BIT         | 31             | 30             | 29             | 28             | 27             | 26             | 25             | 24             |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] |
-| Reset       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 23             | 22             | 21             | 20             | 19             | 18             | 17             | 16             |
-| Field       | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] |
-| Reset       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 15             | 14             | 13             | 12             | 11             | 10             | 9              | 8              |
-| Field       | MSLUT_7[15:8]  | MSLUT_7[15:8]  | MSLUT_7[15:8]  | MSLUT_7[15:8]  | MSLUT_7[15:8]  | MSLUT_7[15:8]  | MSLUT_7[15:8]  | MSLUT_7[15:8]  |
-| Reset       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
-| BIT         | 7              | 6              | 5              | 4              | 3              | 2              | 1              | 0              |
-| Field       | MSLUT_7[7:0]   | MSLUT_7[7:0]   | MSLUT_7[7:0]   | MSLUT_7[7:0]   | MSLUT_7[7:0]   | MSLUT_7[7:0]   | MSLUT_7[7:0]   | MSLUT_7[7:0]   |
-| Reset       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       | 0x404222       |
-| Access Type | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    | Write, Read    |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] | MSLUT_7[31:24] |
+| Reset | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] | MSLUT_7[23:16] |
+| Reset | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] | MSLUT_7[15:8] |
+| Reset | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] | MSLUT_7[7:0] |
+| Reset | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 | 0x404222 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MSLUT_7    | 31:0   | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| MSLUT_7 | 31:0 | Each bit gives the difference between entry x and entry x+1 when combined with the corresponding MSLUTSELW bits: 0: W = %00: -1 %01: +0 %10: +1 %11: +2 1: W = %00: +0 %01: +1 %10: +2 %11: +3 This is the differential coding for the first quarter of a wave. Start values for CUR_A and CUR_B are stored for MSCNT position 0 in START_SIN and START_SIN90 . ofs31, ofs30, …, ofs01, ofs00 … ofs255, ofs254, …, ofs225, ofs224 reset default= sine wave table |
 
 ## MSLUTSEL (0x68)
 
-| BIT         | 31          | 30          | 29          | 28          | 27          | 26          | 25          | 24          |
-|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|-------------|
-| Field       | X3[7:0]     | X3[7:0]     | X3[7:0]     | X3[7:0]     | X3[7:0]     | X3[7:0]     | X3[7:0]     | X3[7:0]     |
-| Reset       | 0xFF        | 0xFF        | 0xFF        | 0xFF        | 0xFF        | 0xFF        | 0xFF        | 0xFF        |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | X3[7:0] | X3[7:0] | X3[7:0] | X3[7:0] | X3[7:0] | X3[7:0] | X3[7:0] | X3[7:0] |
+| Reset | 0xFF | 0xFF | 0xFF | 0xFF | 0xFF | 0xFF | 0xFF | 0xFF |
 | Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
-| BIT         | 23          | 22          | 21          | 20          | 19          | 18          | 17          | 16          |
-| Field       | X2[7:0]     | X2[7:0]     | X2[7:0]     | X2[7:0]     | X2[7:0]     | X2[7:0]     | X2[7:0]     | X2[7:0]     |
-| Reset       | 0xFF        | 0xFF        | 0xFF        | 0xFF        | 0xFF        | 0xFF        | 0xFF        | 0xFF        |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | X2[7:0] | X2[7:0] | X2[7:0] | X2[7:0] | X2[7:0] | X2[7:0] | X2[7:0] | X2[7:0] |
+| Reset | 0xFF | 0xFF | 0xFF | 0xFF | 0xFF | 0xFF | 0xFF | 0xFF |
 | Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
-| BIT         | 15          | 14          | 13          | 12          | 11          | 10          | 9           | 8           |
-| Field       | X1[7:0]     | X1[7:0]     | X1[7:0]     | X1[7:0]     | X1[7:0]     | X1[7:0]     | X1[7:0]     | X1[7:0]     |
-| Reset       | 0x80        | 0x80        | 0x80        | 0x80        | 0x80        | 0x80        | 0x80        | 0x80        |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | X1[7:0] | X1[7:0] | X1[7:0] | X1[7:0] | X1[7:0] | X1[7:0] | X1[7:0] | X1[7:0] |
+| Reset | 0x80 | 0x80 | 0x80 | 0x80 | 0x80 | 0x80 | 0x80 | 0x80 |
 | Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
-| BIT         | 7           | 6           | 5           | 4           | 3           | 2           | 1           | 0           |
-| Field       | W3[1:0]     | W3[1:0]     | W2[1:0]     | W2[1:0]     | W1[1:0]     | W1[1:0]     | W0[1:0]     | W0[1:0]     |
-| Reset       | 0x1         | 0x1         | 0x1         | 0x1         | 0x1         | 0x1         | 0x2         | 0x2         |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | W3[1:0] | W3[1:0] | W2[1:0] | W2[1:0] | W1[1:0] | W1[1:0] | W0[1:0] | W0[1:0] |
+| Reset | 0x1 | 0x1 | 0x1 | 0x1 | 0x1 | 0x1 | 0x2 | 0x2 |
 | Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                    |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| X3         | 31:24  | LUT segment 1 start The sine wave look up table can be divided into up to four segments using an individual step width control entry Wx . The segment borders are selected by X1 , X2 and X3 . Segment 0 goes from 0 to X1 -1. Segment 1 goes from X1 to X2 -1. Segment 2 goes from X2 to X3 -1. Segment 3 goes from X3 to 255. For defined response the values shall satisfy: 0< X1 < X2 < X3 |
-| X2         | 23:16  | LUT segment 1 start The sine wave look up table can be divided into up to four segments using an individual step width control entry Wx . The segment borders are selected by X1 , X2 and X3 . Segment 0 goes from 0 to X1 -1. Segment 1 goes from X1 to X2 -1. Segment 2 goes from X2 to X3 -1. Segment 3 goes from X3 to 255. For defined response the values shall satisfy: 0< X1 < X2 < X3 |
-| X1         | 15:8   | LUT segment 1 start The sine wave look up table can be divided into up to four segments using an individual step width control entry Wx . The segment borders are selected by X1 , X2 and X3 . Segment 0 goes from 0 to X1 -1. Segment 1 goes from X1 to X2 -1. Segment 2 goes from X2 to X3 -1. Segment 3 goes from X3 to 255. For defined response the values shall satisfy: 0< X1 < X2 < X3 |
-| W3         | 7:6    | LUT width select from ofs(X3) to ofs255 Width control bit coding W0 … W3 : %00: MSLUT entry 0, 1 select: -1, +0 %01: MSLUT entry 0, 1 select: +0, +1 %10: MSLUT entry 0, 1 select: +1, +2 %11: MSLUT entry 0, 1 select: +2, +3                                                                                                                                                                 |
-| W2         | 5:4    | LUT width select from ofs(X2) to ofs(X3-1) Width control bit coding W0 … W3 : %00: MSLUT entry 0, 1 select: -1, +0 %01: MSLUT entry 0, 1 select: +0, +1 %10: MSLUT entry 0, 1 select: +1, +2 %11: MSLUT entry 0, 1 select: +2, +3                                                                                                                                                              |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| X3 | 31:24 | LUT segment 1 start The sine wave look up table can be divided into up to four segments using an individual step width control entry Wx . The segment borders are selected by X1 , X2 and X3 . Segment 0 goes from 0 to X1 -1. Segment 1 goes from X1 to X2 -1. Segment 2 goes from X2 to X3 -1. Segment 3 goes from X3 to 255. For defined response the values shall satisfy: 0< X1 < X2 < X3 |
+| X2 | 23:16 | LUT segment 1 start The sine wave look up table can be divided into up to four segments using an individual step width control entry Wx . The segment borders are selected by X1 , X2 and X3 . Segment 0 goes from 0 to X1 -1. Segment 1 goes from X1 to X2 -1. Segment 2 goes from X2 to X3 -1. Segment 3 goes from X3 to 255. For defined response the values shall satisfy: 0< X1 < X2 < X3 |
+| X1 | 15:8 | LUT segment 1 start The sine wave look up table can be divided into up to four segments using an individual step width control entry Wx . The segment borders are selected by X1 , X2 and X3 . Segment 0 goes from 0 to X1 -1. Segment 1 goes from X1 to X2 -1. Segment 2 goes from X2 to X3 -1. Segment 3 goes from X3 to 255. For defined response the values shall satisfy: 0< X1 < X2 < X3 |
+| W3 | 7:6 | LUT width select from ofs(X3) to ofs255 Width control bit coding W0 … W3 : %00: MSLUT entry 0, 1 select: -1, +0 %01: MSLUT entry 0, 1 select: +0, +1 %10: MSLUT entry 0, 1 select: +1, +2 %11: MSLUT entry 0, 1 select: +2, +3 |
+| W2 | 5:4 | LUT width select from ofs(X2) to ofs(X3-1) Width control bit coding W0 … W3 : %00: MSLUT entry 0, 1 select: -1, +0 %01: MSLUT entry 0, 1 select: +0, +1 %10: MSLUT entry 0, 1 select: +1, +2 %11: MSLUT entry 0, 1 select: +2, +3 |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                       |
-|------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| W1         | 3:2    | LUT width select from ofs(X1) to ofs(X2-1) Width control bit coding W0 … W3 : %00: MSLUT entry 0, 1 select: -1, +0 %01: MSLUT entry 0, 1 select: +0, +1 %10: MSLUT entry 0, 1 select: +1, +2 %11: MSLUT entry 0, 1 select: +2, +3 |
-| W0         | 1:0    | LUT width select from ofs00 to ofs(X1-1) Width control bit coding W0 … W3 : %00: MSLUT entry 0, 1 select: -1, +0 %01: MSLUT entry 0, 1 select: +0, +1 %10: MSLUT entry 0, 1 select: +1, +2 %11: MSLUT entry 0, 1 select: +2, +3   |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| W1 | 3:2 | LUT width select from ofs(X1) to ofs(X2-1) Width control bit coding W0 … W3 : %00: MSLUT entry 0, 1 select: -1, +0 %01: MSLUT entry 0, 1 select: +0, +1 %10: MSLUT entry 0, 1 select: +1, +2 %11: MSLUT entry 0, 1 select: +2, +3 |
+| W0 | 1:0 | LUT width select from ofs00 to ofs(X1-1) Width control bit coding W0 … W3 : %00: MSLUT entry 0, 1 select: -1, +0 %01: MSLUT entry 0, 1 select: +0, +1 %10: MSLUT entry 0, 1 select: +1, +2 %11: MSLUT entry 0, 1 select: +2, +3 |
 
 ## MSLUTSTART (0x69)
 
 Start values are transferred to the microstep registers CUR\_A and CUR\_B , whenever the reference position MSCNT =0 is passed.
 
-| BIT         | 31                | 30                | 29                | 28                | 27                | 26                | 25                | 24                |
-|-------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
-| Field       | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] |
-| Reset       | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               |
-| Access Type | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       |
-| BIT         | 23                | 22                | 21                | 20                | 19                | 18                | 17                | 16                |
-| Field       | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  | START_SIN90[7:0]  |
-| Reset       | 0d247             | 0d247             | 0d247             | 0d247             | 0d247             | 0d247             | 0d247             | 0d247             |
-| Access Type | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       |
-| BIT         | 15                | 14                | 13                | 12                | 11                | 10                | 9                 | 8                 |
-| Field       | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| Reset       | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| Access Type | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| BIT         | 7                 | 6                 | 5                 | 4                 | 3                 | 2                 | 1                 | 0                 |
-| Field       | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    | START_SIN[7:0]    |
-| Reset       | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               |
-| Access Type | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       | Write, Read       |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] | OFFSET_SIN90[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] | START_SIN90[7:0] |
+| Reset | 0d247 | 0d247 | 0d247 | 0d247 | 0d247 | 0d247 | 0d247 | 0d247 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] | START_SIN[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD     | BITS   | DESCRIPTION                                                                                                                 |
-|--------------|--------|-----------------------------------------------------------------------------------------------------------------------------|
-| OFFSET_SIN90 | 31:24  | Signed offset for cosine wave +-127 microsteps. Adapt START_SIN90 to match the microstep wave table at position MSCNT =0    |
-| START_SIN90  | 23:16  | START_SIN90 gives the absolute value for cosine wave microstep table entry at MSCNT =0 (table position 256+ OFFSET_SIN90 ). |
-| START_SIN    | 7:0    | START_SIN gives the absolute value at microstep table entry 0.                                                              |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| OFFSET_SIN90 | 31:24 | Signed offset for cosine wave +-127 microsteps. Adapt START_SIN90 to match the microstep wave table at position MSCNT =0 |
+| START_SIN90 | 23:16 | START_SIN90 gives the absolute value for cosine wave microstep table entry at MSCNT =0 (table position 256+ OFFSET_SIN90 ). |
+| START_SIN | 7:0 | START_SIN gives the absolute value at microstep table entry 0. |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
 ## MSCNT (0x6A)
 
-| BIT         | 31         | 30         | 29         | 28         | 27         | 26         | 25         | 24         |
-|-------------|------------|------------|------------|------------|------------|------------|------------|------------|
-| Field       | -          | -          | -          | -          | -          | -          | -          | -          |
-| Reset       | -          | -          | -          | -          | -          | -          | -          | -          |
-| Access Type | -          | -          | -          | -          | -          | -          | -          | -          |
-| BIT         | 23         | 22         | 21         | 20         | 19         | 18         | 17         | 16         |
-| Field       | -          | -          | -          | -          | -          | -          | -          | -          |
-| Reset       | -          | -          | -          | -          | -          | -          | -          | -          |
-| Access Type | -          | -          | -          | -          | -          | -          | -          | -          |
-| BIT         | 15         | 14         | 13         | 12         | 11         | 10         | 9          | 8          |
-| Field       | -          | -          | -          | -          | -          | -          | MSCNT[9:8] | MSCNT[9:8] |
-| Reset       | -          | -          | -          | -          | -          | -          | 0x0        | 0x0        |
-| Access Type | -          | -          | -          | -          | -          | -          | Read Only  | Read Only  |
-| BIT         | 7          | 6          | 5          | 4          | 3          | 2          | 1          | 0          |
-| Field       | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] |
-| Reset       | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        |
-| Access Type | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | MSCNT[9:8] | MSCNT[9:8] |
+| Reset | - | - | - | - | - | - | 0x0 | 0x0 |
+| Access Type | - | - | - | - | - | - | Read Only | Read Only |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] | MSCNT[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                         |
-|------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MSCNT      | 9:0    | Microstep counter. Indicates actual position in the microstep table for CUR_B . CUR_A uses an offset of 256 (2 phase motor). Hint: Move to a position where MSCNT is zero before re-initializing MSLUTSTART or MSLUT and MSLUTSEL . |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| MSCNT | 9:0 | Microstep counter. Indicates actual position in the microstep table for CUR_B . CUR_A uses an offset of 256 (2 phase motor). Hint: Move to a position where MSCNT is zero before re-initializing MSLUTSTART or MSLUT and MSLUTSEL . |
 
 ## MSCURACT (0x6B)
 
-| BIT         | 31         | 30         | 29         | 28         | 27         | 26         | 25         | 24         |
-|-------------|------------|------------|------------|------------|------------|------------|------------|------------|
-| Field       | -          | -          | -          | -          | -          | -          | -          | CUR_A[8]   |
-| Reset       | -          | -          | -          | -          | -          | -          | -          | 0xF7       |
-| Access Type | -          | -          | -          | -          | -          | -          | -          | Read Only  |
-| BIT         | 23         | 22         | 21         | 20         | 19         | 18         | 17         | 16         |
-| Field       | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] |
-| Reset       | 0xF7       | 0xF7       | 0xF7       | 0xF7       | 0xF7       | 0xF7       | 0xF7       | 0xF7       |
-| Access Type | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  |
-| BIT         | 15         | 14         | 13         | 12         | 11         | 10         | 9          | 8          |
-| Field       | -          | -          | -          | -          | -          | -          | -          | CUR_B[8]   |
-| Reset       | -          | -          | -          | -          | -          | -          | -          | 0x0        |
-| Access Type | -          | -          | -          | -          | -          | -          | -          | Read Only  |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | CUR_A[8] |
+| Reset | - | - | - | - | - | - | - | 0xF7 |
+| Access Type | - | - | - | - | - | - | - | Read Only |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] | CUR_A[7:0] |
+| Reset | 0xF7 | 0xF7 | 0xF7 | 0xF7 | 0xF7 | 0xF7 | 0xF7 | 0xF7 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | - | CUR_B[8] |
+| Reset | - | - | - | - | - | - | - | 0x0 |
+| Access Type | - | - | - | - | - | - | - | Read Only |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 7          | 6          | 5          | 4          | 3          | 2          | 1          | 0          |
-|-------------|------------|------------|------------|------------|------------|------------|------------|------------|
-| Field       | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] |
-| Reset       | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        | 0x0        |
-| Access Type | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  | Read Only  |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| - | - | - | - | - | - | - | - | - |
+| Field | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] | CUR_B[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                          |
-|------------|--------|------------------------------------------------------------------------------------------------------|
-| CUR_A      | 24:16  | Actual microstep current for motor phase A (co-sine wave) as read from MSLUT (not scaled by current) |
-| CUR_B      | 8:0    | Actual microstep current for motor phase B (sine wave) as read from MSLUT (not scaled by current)    |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| CUR_A | 24:16 | Actual microstep current for motor phase A (co-sine wave) as read from MSLUT (not scaled by current) |
+| CUR_B | 8:0 | Actual microstep current for motor phase B (sine wave) as read from MSLUT (not scaled by current) |
 
 ## CHOPCONF (0x6C)
 
-| BIT         | 31                                | 30                                | 29                                | 28                                | 27          | 26               | 25               | 24               |
-|-------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-------------|------------------|------------------|------------------|
-| Field       | diss2vs                           | diss2g                            | dedge                             | intpol                            | MRES[3:0]   | MRES[3:0]        | MRES[3:0]        | MRES[3:0]        |
-| Reset       | 0x0                               | 0x0                               | 0x0                               | 0x1                               | 0x0         | 0x0              | 0x0              | 0x0              |
-| Access Type | Write, Read                       | Write, Read                       | Write, Read                       | Write, Read                       | Write, Read | Write, Read      | Write, Read      | Write, Read      |
-| BIT         | 23                                | 22                                | 21                                | 20                                | 19          | 18               | 17               | 16               |
-| Field       | TPFD[3:0]                         | TPFD[3:0]                         | TPFD[3:0]                         | TPFD[3:0]                         | vhighchm    | vhighfs          | -                | TBL[1]           |
-| Reset       | 0x4                               | 0x4                               | 0x4                               | 0x4                               |             |                  | -                | 0b10             |
-| Access Type | Write, Read                       | Write, Read                       | Write, Read                       | Write, Read                       | Write, Read | Write, Read      | -                | Write, Read      |
-| BIT 15      |                                   | 14                                | 13                                | 12                                | 11          | 10               | 9                | 8                |
-| Field       | TBL[0]                            | chm                               | -                                 | disfdcc                           | fd3         | HEND_OFFSET[3:1] | HEND_OFFSET[3:1] | HEND_OFFSET[3:1] |
-| Reset       | 0b10                              |                                   | -                                 | 0x0                               |             | 0x2              | 0x2              | 0x2              |
-| Access Type | Write, Read                       | Write, Read                       | -                                 | Write, Read                       | Write, Read | Write, Read      | Write, Read      | Write, Read      |
-| BIT         | 7                                 | 6                                 | 5                                 | 4                                 | 3           | 2                | 1                | 0                |
-| Field       | HEND_OFF SET[0] HSTRT_TFD210[2:0] | HEND_OFF SET[0] HSTRT_TFD210[2:0] | HEND_OFF SET[0] HSTRT_TFD210[2:0] | HEND_OFF SET[0] HSTRT_TFD210[2:0] | TOFF[3:0]   | TOFF[3:0]        | TOFF[3:0]        | TOFF[3:0]        |
-| Reset       | 0x2 0x5                           | 0x2 0x5                           | 0x2 0x5                           | 0x2 0x5                           | 0x0         | 0x0              | 0x0              | 0x0              |
-| Access Type | Write, Read Write, Read           | Write, Read Write, Read           | Write, Read Write, Read           | Write, Read Write, Read           | Write, Read | Write, Read      | Write, Read      | Write, Read      |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | diss2vs | diss2g | dedge | intpol | MRES[3:0] | MRES[3:0] | MRES[3:0] | MRES[3:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x1 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | TPFD[3:0] | TPFD[3:0] | TPFD[3:0] | TPFD[3:0] | vhighchm | vhighfs | - | TBL[1] |
+| Reset | 0x4 | 0x4 | 0x4 | 0x4 |  |  | - | 0b10 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | - | Write, Read |
+| BIT 15 |  | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | TBL[0] | chm | - | disfdcc | fd3 | HEND_OFFSET[3:1] | HEND_OFFSET[3:1] | HEND_OFFSET[3:1] |
+| Reset | 0b10 |  | - | 0x0 |  | 0x2 | 0x2 | 0x2 |
+| Access Type | Write, Read | Write, Read | - | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | HEND_OFF SET[0] HSTRT_TFD210[2:0] | HEND_OFF SET[0] HSTRT_TFD210[2:0] | HEND_OFF SET[0] HSTRT_TFD210[2:0] | HEND_OFF SET[0] HSTRT_TFD210[2:0] | TOFF[3:0] | TOFF[3:0] | TOFF[3:0] | TOFF[3:0] |
+| Reset | 0x2 0x5 | 0x2 0x5 | 0x2 0x5 | 0x2 0x5 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read Write, Read | Write, Read Write, Read | Write, Read Write, Read | Write, Read Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD   |   BITS | DESCRIPTION                        | DECODE                                                                                                                                   |
-|------------|--------|------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------|
-| diss2vs    |     31 | short to supply protection disable | 0x0: Short to VS protection is on 0x1: Short to VS protection is disabled                                                                |
-| diss2g     |     30 | short to GND protection disable    | 0x0: Short to GND protection is on 0x1: Short to GND protection is disabled                                                              |
-| dedge      |     29 | enable double edge step pulses     | 0x0: disabled 0x1: Enable step impulse at each step edge to reduce step frequency requirement.                                           |
-| intpol     |     28 | interpolation to 256 microsteps    | 0x0: no interpolation 0x1: The actual microstep resolution ( MRES ) becomes extrapolated to 256 microsteps for smoothest motor operation |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| diss2vs | 31 | short to supply protection disable | 0x0: Short to VS protection is on 0x1: Short to VS protection is disabled |
+| diss2g | 30 | short to GND protection disable | 0x0: Short to GND protection is on 0x1: Short to GND protection is disabled |
+| dedge | 29 | enable double edge step pulses | 0x0: disabled 0x1: Enable step impulse at each step edge to reduce step frequency requirement. |
+| intpol | 28 | interpolation to 256 microsteps | 0x0: no interpolation 0x1: The actual microstep resolution ( MRES ) becomes extrapolated to 256 microsteps for smoothest motor operation |
 
 ## TMC2240
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                        | DECODE                                                                                                                                                                                      |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MRES       | 27:24  | Micro step resolution selection The resolution gives the number of microstep entries per sine quarter wave. The driver automatically uses microstep positions which result in a symmetrical wave, when choosing a lower microstep resolution. step width=2^ MRES [microsteps]                                                      | 0x0: Native 256 microstep setting. 0x1: 128 0x2: 64 0x3: 32 0x4: 16 0x5: 8 0x6: 4 0x7: 2 0x8: FULLSTEP 0x9: unused                                                                          |
-| TPFD       | 23:20  | passive fast decay time TPFD allows dampening of motor mid-range resonances. Passive fast decay time setting controls duration of the fast decay phase inserted after bridge polarity change N CLK = 128 x TPFD %0000: Disable %0001 …%1111: 1 …15                                                                                 |                                                                                                                                                                                             |
-| vhighchm   | 19     | high velocity chopper mode This bit enables switching to chm =1 and fd =0, when VHIGH is exceeded. This way, a higher velocity can be achieved. Can be combined with vhighfs =1. If set, the TOFF setting automatically becomes doubled during high velocity operation in order to avoid doubling of the chopper frequency.        |                                                                                                                                                                                             |
-| vhighfs    | 18     | high velocity fullstep selection This bit enables switching to fullstep, when VHIGH is exceeded. Switching takes place only at 45° position. The fullstep target current uses the current value from the microstep table at the 45° position.                                                                                      |                                                                                                                                                                                             |
-| TBL        | 16:15  | TBL blank time setting. Sets comparator blank time in numbers of clock cycles. Hint : 24 or 36 clocks are recommended for most applications. Restriction for TBL = 0x0 : Use only in combination with external clock oscillator <=8MHz Restriction for TBL = 0x1 : May be used with internal clock, or if external clock frequency | 0x0: 16 clocks 0x1: 24 clocks 0x2: 36 clocks 0x3: 54 clocks                                                                                                                                 |
-| chm        | 14     | Chopper mode selection. This is only effective if en_pwm_mode is set to 0 or TSTEP < TPWMTHRS                                                                                                                                                                                                                                      | 0x0: Standard mode (SpreadCycle) 0x1: Constant off time with fast decay time. Fast decay time is also terminated when the negative nominal current is reached. Fast decay is after on time. |
-| disfdcc    | 12     | fast decay mode for chm = 1                                                                                                                                                                                                                                                                                                        | 0x0: enables current comparator usage for termi- nation of the fast decay cycle 0x1: disables current comparator usage for termi- nation of the fast decay cycle                            |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| MRES | 27:24 | Micro step resolution selection The resolution gives the number of microstep entries per sine quarter wave. The driver automatically uses microstep positions which result in a symmetrical wave, when choosing a lower microstep resolution. step width=2^ MRES [microsteps] | 0x0: Native 256 microstep setting. 0x1: 128 0x2: 64 0x3: 32 0x4: 16 0x5: 8 0x6: 4 0x7: 2 0x8: FULLSTEP 0x9: unused |
+| TPFD | 23:20 | passive fast decay time TPFD allows dampening of motor mid-range resonances. Passive fast decay time setting controls duration of the fast decay phase inserted after bridge polarity change N CLK = 128 x TPFD %0000: Disable %0001 …%1111: 1 …15 |  |
+| vhighchm | 19 | high velocity chopper mode This bit enables switching to chm =1 and fd =0, when VHIGH is exceeded. This way, a higher velocity can be achieved. Can be combined with vhighfs =1. If set, the TOFF setting automatically becomes doubled during high velocity operation in order to avoid doubling of the chopper frequency. |  |
+| vhighfs | 18 | high velocity fullstep selection This bit enables switching to fullstep, when VHIGH is exceeded. Switching takes place only at 45° position. The fullstep target current uses the current value from the microstep table at the 45° position. |  |
+| TBL | 16:15 | TBL blank time setting. Sets comparator blank time in numbers of clock cycles. Hint : 24 or 36 clocks are recommended for most applications. Restriction for TBL = 0x0 : Use only in combination with external clock oscillator <=8MHz Restriction for TBL = 0x1 : May be used with internal clock, or if external clock frequency | 0x0: 16 clocks 0x1: 24 clocks 0x2: 36 clocks 0x3: 54 clocks |
+| chm | 14 | Chopper mode selection. This is only effective if en_pwm_mode is set to 0 or TSTEP < TPWMTHRS | 0x0: Standard mode (SpreadCycle) 0x1: Constant off time with fast decay time. Fast decay time is also terminated when the negative nominal current is reached. Fast decay is after on time. |
+| disfdcc | 12 | fast decay mode for chm = 1 | 0x0: enables current comparator usage for termi- nation of the fast decay cycle 0x1: disables current comparator usage for termi- nation of the fast decay cycle |
 
 ## TMC2240
 
 ## 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD      | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                              | DECODE   |
-|---------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
-| fd3           | 11     | TFD[3] with chm =1: MSB of fast decay time setting TFD                                                                                                                                                                                                                                                                                                                                                                                   |          |
-| HEND_OFFS ET  | 10:7   | with chm =0: HEND hysteresis low value %0000 …%1111: Hysteresis is -3, -2, -1, 0, 1, …, 12 (1/512 of this setting adds to current setting) This is the hysteresis value which becomes used for the hysteresis chopper. with chm =1: OFFSET sine wave offset %0000 …%1111: Offset is -3, -2, -1, 0, 1, …, 12 This is the sine wave offset and 1/512 of the value becomes added to the absolute value of each sine wave entry.             |          |
-| HSTRT_TFD 210 | 6:4    | with chm =0: H STRT hysteresis start value added to HEND %000 …%111: Add 1, 2, …, 8 to hysteresis low value HEND (1/512 of this setting adds to current setting) Attention: Effective HEND + HSTRT ≤ 16. Hint: Hysteresis decrement is done each 16 clocks with chm =1: TFD [2..0] fast decay time setting Fast decay time setting (MSB: fd3 ): %0000 …%1111: Fast decay time setting TFD with N CLK = 32 x TFD (%0000: slow decay only) |          |
-| TOFF          | 3:0    | TOFF off time and driver enable Off time setting controls duration of slow decay phase N CLK = 24 + 32 x TOFF %0000: Driver disable, all bridges off %0001: 1 - use only with TBL ≥ 2 %0010 …%1111: 2 …15                                                                                                                                                                                                                                |          |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| fd3 | 11 | TFD[3] with chm =1: MSB of fast decay time setting TFD |  |
+| HEND_OFFS ET | 10:7 | with chm =0: HEND hysteresis low value %0000 …%1111: Hysteresis is -3, -2, -1, 0, 1, …, 12 (1/512 of this setting adds to current setting) This is the hysteresis value which becomes used for the hysteresis chopper. with chm =1: OFFSET sine wave offset %0000 …%1111: Offset is -3, -2, -1, 0, 1, …, 12 This is the sine wave offset and 1/512 of the value becomes added to the absolute value of each sine wave entry. |  |
+| HSTRT_TFD 210 | 6:4 | with chm =0: H STRT hysteresis start value added to HEND %000 …%111: Add 1, 2, …, 8 to hysteresis low value HEND (1/512 of this setting adds to current setting) Attention: Effective HEND + HSTRT ≤ 16. Hint: Hysteresis decrement is done each 16 clocks with chm =1: TFD [2..0] fast decay time setting Fast decay time setting (MSB: fd3 ): %0000 …%1111: Fast decay time setting TFD with N CLK = 32 x TFD (%0000: slow decay only) |  |
+| TOFF | 3:0 | TOFF off time and driver enable Off time setting controls duration of slow decay phase N CLK = 24 + 32 x TOFF %0000: Driver disable, all bridges off %0001: 1 - use only with TBL ≥ 2 %0010 …%1111: 2 …15 |  |
 
 ## COOLCONF (0x6D)
 
-| BIT         | 31   | 30   | 29   | 28   | 27   | 26   | 25   | 24          |
-|-------------|------|------|------|------|------|------|------|-------------|
-| Field       | -    | -    | -    | -    | -    | -    | -    | sfilt       |
-| Reset       | -    | -    | -    | -    | -    | -    | -    | 0x0         |
-| Access Type | -    | -    | -    | -    | -    | -    | -    | Write, Read |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | sfilt |
+| Reset | - | - | - | - | - | - | - | 0x0 |
+| Access Type | - | - | - | - | - | - | - | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 23            | 22                                                                                                                                                                                                                                                                                                                         | 21                                                                                                                                                                                                                                                                                                                         | 20                                                                                                                                                                                                                                                                                                                         | 19                                                                                                                                                                                                                                                                                                                         | 18                                                                                                                                                                    | 17                                                                                                                                                                    | 16                                                                                                                                                                    |
-|-------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Field       | - sgt[6:0]    | - sgt[6:0]                                                                                                                                                                                                                                                                                                                 | - sgt[6:0]                                                                                                                                                                                                                                                                                                                 | - sgt[6:0]                                                                                                                                                                                                                                                                                                                 | - sgt[6:0]                                                                                                                                                                                                                                                                                                                 | - sgt[6:0]                                                                                                                                                            | - sgt[6:0]                                                                                                                                                            | - sgt[6:0]                                                                                                                                                            |
-| Reset       | - 0x0         | - 0x0                                                                                                                                                                                                                                                                                                                      | - 0x0                                                                                                                                                                                                                                                                                                                      | - 0x0                                                                                                                                                                                                                                                                                                                      | - 0x0                                                                                                                                                                                                                                                                                                                      | - 0x0                                                                                                                                                                 | - 0x0                                                                                                                                                                 | - 0x0                                                                                                                                                                 |
-| Access Type | - Write, Read | - Write, Read                                                                                                                                                                                                                                                                                                              | - Write, Read                                                                                                                                                                                                                                                                                                              | - Write, Read                                                                                                                                                                                                                                                                                                              | - Write, Read                                                                                                                                                                                                                                                                                                              | - Write, Read                                                                                                                                                         | - Write, Read                                                                                                                                                         | - Write, Read                                                                                                                                                         |
-| BIT         | 15            | 14                                                                                                                                                                                                                                                                                                                         | 13                                                                                                                                                                                                                                                                                                                         | 12                                                                                                                                                                                                                                                                                                                         | 11                                                                                                                                                                                                                                                                                                                         | 10                                                                                                                                                                    | 9                                                                                                                                                                     | 8                                                                                                                                                                     |
-| Field       | seimin        | sedn[1:0]                                                                                                                                                                                                                                                                                                                  | sedn[1:0]                                                                                                                                                                                                                                                                                                                  | -                                                                                                                                                                                                                                                                                                                          | semax[3:0]                                                                                                                                                                                                                                                                                                                 | semax[3:0]                                                                                                                                                            | semax[3:0]                                                                                                                                                            | semax[3:0]                                                                                                                                                            |
-| Reset       | 0x0           | 0x0                                                                                                                                                                                                                                                                                                                        | 0x0                                                                                                                                                                                                                                                                                                                        | -                                                                                                                                                                                                                                                                                                                          | 0x0                                                                                                                                                                                                                                                                                                                        | 0x0                                                                                                                                                                   | 0x0                                                                                                                                                                   | 0x0                                                                                                                                                                   |
-| Access Type | Write, Read   | Write, Read                                                                                                                                                                                                                                                                                                                | Write, Read                                                                                                                                                                                                                                                                                                                | -                                                                                                                                                                                                                                                                                                                          | Write, Read                                                                                                                                                                                                                                                                                                                | Write, Read                                                                                                                                                           | Write, Read                                                                                                                                                           | Write, Read                                                                                                                                                           |
-| BIT         | 7             | 6                                                                                                                                                                                                                                                                                                                          | 5                                                                                                                                                                                                                                                                                                                          | 4                                                                                                                                                                                                                                                                                                                          | 3 2                                                                                                                                                                                                                                                                                                                        | 3 2                                                                                                                                                                   | 1                                                                                                                                                                     | 0                                                                                                                                                                     |
-| Field       | -             | seup[1:0]                                                                                                                                                                                                                                                                                                                  | seup[1:0]                                                                                                                                                                                                                                                                                                                  | -                                                                                                                                                                                                                                                                                                                          | semin[3:0]                                                                                                                                                                                                                                                                                                                 | semin[3:0]                                                                                                                                                            | semin[3:0]                                                                                                                                                            | semin[3:0]                                                                                                                                                            |
-| Reset       | -             | 0x0                                                                                                                                                                                                                                                                                                                        | 0x0                                                                                                                                                                                                                                                                                                                        | -                                                                                                                                                                                                                                                                                                                          | 0x0                                                                                                                                                                                                                                                                                                                        | 0x0                                                                                                                                                                   | 0x0                                                                                                                                                                   | 0x0                                                                                                                                                                   |
-| Access Type | -             | Write, Read                                                                                                                                                                                                                                                                                                                | Write, Read                                                                                                                                                                                                                                                                                                                | -                                                                                                                                                                                                                                                                                                                          | Write, Read                                                                                                                                                                                                                                                                                                                | Write, Read                                                                                                                                                           | Write, Read                                                                                                                                                           | Write, Read                                                                                                                                                           |
-| BITFIELD    | BITS          | DESCRIPTION                                                                                                                                                                                                                                                                                                                | DESCRIPTION                                                                                                                                                                                                                                                                                                                | DESCRIPTION                                                                                                                                                                                                                                                                                                                | DESCRIPTION                                                                                                                                                                                                                                                                                                                | DECODE                                                                                                                                                                | DECODE                                                                                                                                                                | DECODE                                                                                                                                                                |
-| sfilt       | 24            | StallGuard2 filter enable 0x1:                                                                                                                                                                                                                                                                                             | StallGuard2 filter enable 0x1:                                                                                                                                                                                                                                                                                             | StallGuard2 filter enable 0x1:                                                                                                                                                                                                                                                                                             | StallGuard2 filter enable 0x1:                                                                                                                                                                                                                                                                                             | 0x0: Standard mode, high time resolution for StallGuard Filtered mode, StallGuard signal updated for each four fullsteps only to compensate for motor pole tolerances | 0x0: Standard mode, high time resolution for StallGuard Filtered mode, StallGuard signal updated for each four fullsteps only to compensate for motor pole tolerances | 0x0: Standard mode, high time resolution for StallGuard Filtered mode, StallGuard signal updated for each four fullsteps only to compensate for motor pole tolerances |
-| sgt         | 22:16         | StallGuard2 threshold value This signed value controls StallGuard2 level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. -64 to +63: A higher value makes StallGuard2 less sensitive and requires more | StallGuard2 threshold value This signed value controls StallGuard2 level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. -64 to +63: A higher value makes StallGuard2 less sensitive and requires more | StallGuard2 threshold value This signed value controls StallGuard2 level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. -64 to +63: A higher value makes StallGuard2 less sensitive and requires more | StallGuard2 threshold value This signed value controls StallGuard2 level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. -64 to +63: A higher value makes StallGuard2 less sensitive and requires more |                                                                                                                                                                       |                                                                                                                                                                       |                                                                                                                                                                       |
-| seimin      | 15            | minimum current for smart current control 1/2 of (when                                                                                                                                                                                                                                                                     | minimum current for smart current control 1/2 of (when                                                                                                                                                                                                                                                                     | minimum current for smart current control 1/2 of (when                                                                                                                                                                                                                                                                     | minimum current for smart current control 1/2 of (when                                                                                                                                                                                                                                                                     | 0x0: current setting ( IRUN ) used with StealthChop requires IRUN ≥ 16) 0x1: 1/4 of current setting ( IRUN )                                                          | 0x0: current setting ( IRUN ) used with StealthChop requires IRUN ≥ 16) 0x1: 1/4 of current setting ( IRUN )                                                          | 0x0: current setting ( IRUN ) used with StealthChop requires IRUN ≥ 16) 0x1: 1/4 of current setting ( IRUN )                                                          |
-| sedn        | 14:13         | current down step speed %00: For each 32 StallGuard2 values decrease by one %01: For each 8 StallGuard2 values decrease by one %10: For each 2 StallGuard2 values decrease by one %11: For each StallGuard2 value decrease by one                                                                                          | current down step speed %00: For each 32 StallGuard2 values decrease by one %01: For each 8 StallGuard2 values decrease by one %10: For each 2 StallGuard2 values decrease by one %11: For each StallGuard2 value decrease by one                                                                                          | current down step speed %00: For each 32 StallGuard2 values decrease by one %01: For each 8 StallGuard2 values decrease by one %10: For each 2 StallGuard2 values decrease by one %11: For each StallGuard2 value decrease by one                                                                                          | current down step speed %00: For each 32 StallGuard2 values decrease by one %01: For each 8 StallGuard2 values decrease by one %10: For each 2 StallGuard2 values decrease by one %11: For each StallGuard2 value decrease by one                                                                                          |                                                                                                                                                                       |                                                                                                                                                                       |                                                                                                                                                                       |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - sgt[6:0] | - sgt[6:0] | - sgt[6:0] | - sgt[6:0] | - sgt[6:0] | - sgt[6:0] | - sgt[6:0] | - sgt[6:0] |
+| Reset | - 0x0 | - 0x0 | - 0x0 | - 0x0 | - 0x0 | - 0x0 | - 0x0 | - 0x0 |
+| Access Type | - Write, Read | - Write, Read | - Write, Read | - Write, Read | - Write, Read | - Write, Read | - Write, Read | - Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | seimin | sedn[1:0] | sedn[1:0] | - | semax[3:0] | semax[3:0] | semax[3:0] | semax[3:0] |
+| Reset | 0x0 | 0x0 | 0x0 | - | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | - | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 2 | 3 2 | 1 | 0 |
+| Field | - | seup[1:0] | seup[1:0] | - | semin[3:0] | semin[3:0] | semin[3:0] | semin[3:0] |
+| Reset | - | 0x0 | 0x0 | - | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | - | Write, Read | Write, Read | - | Write, Read | Write, Read | Write, Read | Write, Read |
+| BITFIELD | BITS | DESCRIPTION | DESCRIPTION | DESCRIPTION | DESCRIPTION | DECODE | DECODE | DECODE |
+| sfilt | 24 | StallGuard2 filter enable 0x1: | StallGuard2 filter enable 0x1: | StallGuard2 filter enable 0x1: | StallGuard2 filter enable 0x1: | 0x0: Standard mode, high time resolution for StallGuard Filtered mode, StallGuard signal updated for each four fullsteps only to compensate for motor pole tolerances | 0x0: Standard mode, high time resolution for StallGuard Filtered mode, StallGuard signal updated for each four fullsteps only to compensate for motor pole tolerances | 0x0: Standard mode, high time resolution for StallGuard Filtered mode, StallGuard signal updated for each four fullsteps only to compensate for motor pole tolerances |
+| sgt | 22:16 | StallGuard2 threshold value This signed value controls StallGuard2 level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. -64 to +63: A higher value makes StallGuard2 less sensitive and requires more | StallGuard2 threshold value This signed value controls StallGuard2 level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. -64 to +63: A higher value makes StallGuard2 less sensitive and requires more | StallGuard2 threshold value This signed value controls StallGuard2 level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. -64 to +63: A higher value makes StallGuard2 less sensitive and requires more | StallGuard2 threshold value This signed value controls StallGuard2 level for stall output and sets the optimum measurement range for readout. A lower value gives a higher sensitivity. Zero is the starting value working with most motors. -64 to +63: A higher value makes StallGuard2 less sensitive and requires more |  |  |  |
+| seimin | 15 | minimum current for smart current control 1/2 of (when | minimum current for smart current control 1/2 of (when | minimum current for smart current control 1/2 of (when | minimum current for smart current control 1/2 of (when | 0x0: current setting ( IRUN ) used with StealthChop requires IRUN ≥ 16) 0x1: 1/4 of current setting ( IRUN ) | 0x0: current setting ( IRUN ) used with StealthChop requires IRUN ≥ 16) 0x1: 1/4 of current setting ( IRUN ) | 0x0: current setting ( IRUN ) used with StealthChop requires IRUN ≥ 16) 0x1: 1/4 of current setting ( IRUN ) |
+| sedn | 14:13 | current down step speed %00: For each 32 StallGuard2 values decrease by one %01: For each 8 StallGuard2 values decrease by one %10: For each 2 StallGuard2 values decrease by one %11: For each StallGuard2 value decrease by one | current down step speed %00: For each 32 StallGuard2 values decrease by one %01: For each 8 StallGuard2 values decrease by one %10: For each 2 StallGuard2 values decrease by one %11: For each StallGuard2 value decrease by one | current down step speed %00: For each 32 StallGuard2 values decrease by one %01: For each 8 StallGuard2 values decrease by one %10: For each 2 StallGuard2 values decrease by one %11: For each StallGuard2 value decrease by one | current down step speed %00: For each 32 StallGuard2 values decrease by one %01: For each 8 StallGuard2 values decrease by one %10: For each 2 StallGuard2 values decrease by one %11: For each StallGuard2 value decrease by one |  |  |  |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                  | DECODE   |
-|------------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
-| semax      | 11:8   | StallGuard2 hysteresis value for smart current control If the StallGuard2 result is equal to or above ( SEMIN + SEMAX + 1) x 32, the motor current becomes decreased to save energy. %0000 …%1111: 0 …15                                                     |          |
-| seup       | 6:5    | current up step width Current increment steps per measured StallGuard2 value %00 …%11: 1, 2, 4, 8                                                                                                                                                            |          |
-| semin      | 3:0    | minimum StallGuard2 value for smart current control and smart current enable If the StallGuard2 result falls below SEMIN x 32, the motor current becomes increased to reduce motor load angle. %0000: smart current control CoolStep off %0001 …%1111: 1 …15 |          |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| semax | 11:8 | StallGuard2 hysteresis value for smart current control If the StallGuard2 result is equal to or above ( SEMIN + SEMAX + 1) x 32, the motor current becomes decreased to save energy. %0000 …%1111: 0 …15 |  |
+| seup | 6:5 | current up step width Current increment steps per measured StallGuard2 value %00 …%11: 1, 2, 4, 8 |  |
+| semin | 3:0 | minimum StallGuard2 value for smart current control and smart current enable If the StallGuard2 result falls below SEMIN x 32, the motor current becomes increased to reduce motor load angle. %0000: smart current control CoolStep off %0001 …%1111: 1 …15 |  |
 
 ## DRV\_STATUS (0x6F)
 
-| BIT         | 31             | 30             | 29             | 28             | 27             | 26             | 25             | 24             |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | stst           | olb            | ola            | s2gb           | s2ga           | otpw           | ot             | stallguard     |
-| Reset       |                |                |                |                |                |                |                |                |
-| Access Type | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
-| BIT 23      |                | 22             | 21             | 20             | 19             | 18             | 17             | 16             |
-| Field       | -              | -              | -              | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] |
-| Reset       | -              | -              | -              |                |                |                |                |                |
-| Access Type | -              | -              | -              | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
-| BIT         | 15             | 14             | 13             | 12             | 11             | 10             | 9              | 8              |
-| Field       | fsactive       | stealth        | s2vsb          | s2vsa          | -              | -              | SG_RESULT[9:8] | SG_RESULT[9:8] |
-| Reset       |                |                |                |                | -              | -              |                |                |
-| Access Type | Read Only      | Read Only      | Read Only      | Read Only      | -              | -              | Read Only      | Read Only      |
-| BIT         | 7              | 6              | 5              | 4              | 3              | 2              | 1              | 0              |
-| Field       | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] |
-| Reset       |                |                |                |                |                |                |                |                |
-| Access Type | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | stst | olb | ola | s2gb | s2ga | otpw | ot | stallguard |
+| Reset |  |  |  |  |  |  |  |  |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT 23 |  | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] | CS_ACTUAL[4:0] |
+| Reset | - | - | - |  |  |  |  |  |
+| Access Type | - | - | - | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | fsactive | stealth | s2vsb | s2vsa | - | - | SG_RESULT[9:8] | SG_RESULT[9:8] |
+| Reset |  |  |  |  | - | - |  |  |
+| Access Type | Read Only | Read Only | Read Only | Read Only | - | - | Read Only | Read Only |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] | SG_RESULT[7:0] |
+| Reset |  |  |  |  |  |  |  |  |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
 ## TMC2240
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                            | DECODE                                                                                                                                                                                                                         |
-|------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| stst       | 31     | standstill indicator This flag indicates motor stand still in each operation mode. This occurs 2^20 clocks after the last step pulse.                                                                                                  |                                                                                                                                                                                                                                |
-| olb        | 30     | open load indicator phase B                                                                                                                                                                                                            | 0x0: normal operation 0x1: Open load detected on phase B. Hint: This is just an informative flag. The driver takes no action upon it. False detection may occur in fast motion and standstill. Check during slow motion, only. |
-| ola        | 29     | open load indicator phase A                                                                                                                                                                                                            | 0x0: normal operation 0x1: Open load detected on phase A. Hint: This is just an informative flag. The driver takes no action upon it. False detection may occur in fast motion and standstill. Check during slow motion, only. |
-| s2gb       | 28     | short to ground indicator phase B                                                                                                                                                                                                      | 0x0: normal operation 0x1: Short to GND detected on phase B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( TOFF =0) or by the ENN input.                                      |
-| s2ga       | 27     | short to ground indicator phase A                                                                                                                                                                                                      | 0x0: normal operation 0x1: Short to GND detected on phase A. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( TOFF =0) or by the ENN input.                                      |
-| otpw       | 26     | overtemperature pre-warning flag                                                                                                                                                                                                       | 0x0: normal operation 0x1: Overtemperature pre-warning threshold is exceeded. The overtemperature pre-warning flag is common for both bridges.                                                                                 |
-| ot         | 25     | overtemperature flag                                                                                                                                                                                                                   | 0x0: normal operation 0x1: Overtemperature limit has been reached. Drivers become disabled until otpw is also cleared due to cooling down of the IC. The overtemperature flag is common for both bridges.                      |
-| stallguard | 24     | StallGuard2/StallGuard4 status                                                                                                                                                                                                         | 0x0: normal operation 0x1: Motor stall detected by StallGuard2 (in SpreadCycle operation) resp. by StallGuard4 (in StealthChop2 operatoin) or fullstep stall (in fullstep mode).                                               |
-| CS_ACTUAL  | 20:16  | actual motor current / smart energy current Actual current control scaling, for monitoring smart energy current scaling controlled via settings in register COOLCONF , or for monitoring the function of the automatic current scaling |                                                                                                                                                                                                                                |
-| fsactive   | 15     | full step active indicator                                                                                                                                                                                                             | 0x0: microstepping active 0x1: Indicates that the driver has switched to fullstep as defined by chopper mode settings and velocity thresholds                                                                                  |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| stst | 31 | standstill indicator This flag indicates motor stand still in each operation mode. This occurs 2^20 clocks after the last step pulse. |  |
+| olb | 30 | open load indicator phase B | 0x0: normal operation 0x1: Open load detected on phase B. Hint: This is just an informative flag. The driver takes no action upon it. False detection may occur in fast motion and standstill. Check during slow motion, only. |
+| ola | 29 | open load indicator phase A | 0x0: normal operation 0x1: Open load detected on phase A. Hint: This is just an informative flag. The driver takes no action upon it. False detection may occur in fast motion and standstill. Check during slow motion, only. |
+| s2gb | 28 | short to ground indicator phase B | 0x0: normal operation 0x1: Short to GND detected on phase B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( TOFF =0) or by the ENN input. |
+| s2ga | 27 | short to ground indicator phase A | 0x0: normal operation 0x1: Short to GND detected on phase A. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( TOFF =0) or by the ENN input. |
+| otpw | 26 | overtemperature pre-warning flag | 0x0: normal operation 0x1: Overtemperature pre-warning threshold is exceeded. The overtemperature pre-warning flag is common for both bridges. |
+| ot | 25 | overtemperature flag | 0x0: normal operation 0x1: Overtemperature limit has been reached. Drivers become disabled until otpw is also cleared due to cooling down of the IC. The overtemperature flag is common for both bridges. |
+| stallguard | 24 | StallGuard2/StallGuard4 status | 0x0: normal operation 0x1: Motor stall detected by StallGuard2 (in SpreadCycle operation) resp. by StallGuard4 (in StealthChop2 operatoin) or fullstep stall (in fullstep mode). |
+| CS_ACTUAL | 20:16 | actual motor current / smart energy current Actual current control scaling, for monitoring smart energy current scaling controlled via settings in register COOLCONF , or for monitoring the function of the automatic current scaling |  |
+| fsactive | 15 | full step active indicator | 0x0: microstepping active 0x1: Indicates that the driver has switched to fullstep as defined by chopper mode settings and velocity thresholds |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | DECODE                                                                                                                                                                               |
-|------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| stealth    | 14     | StealthChop2 indicator                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | 0x0: StealthChop2 not active 0x1: Driver operates in StealthChop2 mode                                                                                                               |
-| s2vsb      | 13     | short to supply indicator phase B                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | 0x0: no error 0x1: Short to supply detected on phase B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( TOFF =0) or by the ENN input. |
-| s2vsa      | 12     | short to supply indicator phase A                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | 0x0: no error 0x1: Short to supply detected on phase A. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( TOFF =0) or by the ENN input. |
-| SG_RESULT  | 9:0    | StallGuard2 result respectively StallGuard4 result (depending on actual chopper mode) resp. PWM on time for coil A in stand still with SpreadCycle for motor temperature detection. Mechanical load measurement: The StallGuard2/4 result gives a means to measure mechanical motor load. A higher value means lower mechanical load. For StallGuard2, a value of 0 signals highest load. With optimum SGT setting, this is an indicator for a motor stall. The stall detection compares SG_RESULT to 0 in order to detect a stall. SG_RESULT is used as a base for CoolStep operation, by comparing it to a programmable upper and a lower limit. It is not applicable in StealthChop2 mode. StallGuard2 works best with microstep operation. Temperature measurement during SpreadCycle mode: In standstill, no StallGuard2 result can be obtained. SG_RESULT shows the chopper on-time for motor coil A instead. Move the motor to a determined microstep position at a certain current setting to get a rough estimation of motor temperature by a reading the chopper on-time. As the motor heats up, its coil resistance rises and the chopper on- time increases. For StallGuard4 specifics, please refer SG4_RESULT . |                                                                                                                                                                                      |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| stealth | 14 | StealthChop2 indicator | 0x0: StealthChop2 not active 0x1: Driver operates in StealthChop2 mode |
+| s2vsb | 13 | short to supply indicator phase B | 0x0: no error 0x1: Short to supply detected on phase B. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( TOFF =0) or by the ENN input. |
+| s2vsa | 12 | short to supply indicator phase A | 0x0: no error 0x1: Short to supply detected on phase A. The driver becomes disabled. The flags stay active, until the driver is disabled by software ( TOFF =0) or by the ENN input. |
+| SG_RESULT | 9:0 | StallGuard2 result respectively StallGuard4 result (depending on actual chopper mode) resp. PWM on time for coil A in stand still with SpreadCycle for motor temperature detection. Mechanical load measurement: The StallGuard2/4 result gives a means to measure mechanical motor load. A higher value means lower mechanical load. For StallGuard2, a value of 0 signals highest load. With optimum SGT setting, this is an indicator for a motor stall. The stall detection compares SG_RESULT to 0 in order to detect a stall. SG_RESULT is used as a base for CoolStep operation, by comparing it to a programmable upper and a lower limit. It is not applicable in StealthChop2 mode. StallGuard2 works best with microstep operation. Temperature measurement during SpreadCycle mode: In standstill, no StallGuard2 result can be obtained. SG_RESULT shows the chopper on-time for motor coil A instead. Move the motor to a determined microstep position at a certain current setting to get a rough estimation of motor temperature by a reading the chopper on-time. As the motor heats up, its coil resistance rises and the chopper on- time increases. For StallGuard4 specifics, please refer SG4_RESULT . |  |
 
 ## PWMCONF (0x70)
 
-| BIT         | 31           | 30           | 29           | 28           | 27           | 26           | 25           | 24           |
-|-------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|
-| Field       | PWM_LIM[3:0] | PWM_LIM[3:0] | PWM_LIM[3:0] | PWM_LIM[3:0] | PWM_REG[3:0] | PWM_REG[3:0] | PWM_REG[3:0] | PWM_REG[3:0] |
-| Reset       | 0xC          | 0xC          | 0xC          | 0xC          | 0x4          | 0x4          | 0x4          | 0x4          |
-| Access Type | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  | Write, Read  |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | PWM_LIM[3:0] | PWM_LIM[3:0] | PWM_LIM[3:0] | PWM_LIM[3:0] | PWM_REG[3:0] | PWM_REG[3:0] | PWM_REG[3:0] | PWM_REG[3:0] |
+| Reset | 0xC | 0xC | 0xC | 0xC | 0x4 | 0x4 | 0x4 | 0x4 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 23                | 22                  | 21             | 20             | 19            | 18             | 17            | 16            |
-|-------------|-------------------|---------------------|----------------|----------------|---------------|----------------|---------------|---------------|
-| Field       | pwm_dis_re g_stst | pwm_meas _sd_enable | FREEWHEEL[1:0] | FREEWHEEL[1:0] | pwm_autogr ad | pwm_autos cale | PWM_FREQ[1:0] | PWM_FREQ[1:0] |
-| Reset       | 0x0               | 0x0                 | 0x0            | 0x0            | 0x1           | 0x1            | 0x0           | 0x0           |
-| Access Type | Write, Read       | Write, Read         | Write, Read    | Write, Read    | Write, Read   | Write, Read    | Write, Read   | Write, Read   |
-| BIT         | 15                | 14                  | 13             | 12             | 11            | 10             | 9             | 8             |
-| Field       | PWM_GRAD[7:0]     | PWM_GRAD[7:0]       | PWM_GRAD[7:0]  | PWM_GRAD[7:0]  | PWM_GRAD[7:0] | PWM_GRAD[7:0]  | PWM_GRAD[7:0] | PWM_GRAD[7:0] |
-| Reset       | 0x0               | 0x0                 | 0x0            | 0x0            | 0x0           | 0x0            | 0x0           | 0x0           |
-| Access Type | Write, Read       | Write, Read         | Write, Read    | Write, Read    | Write, Read   | Write, Read    | Write, Read   | Write, Read   |
-| BIT         | 7                 | 6                   | 5              | 4              | 3             | 2              | 1             | 0             |
-| Field       | PWM_OFS[7:0]      | PWM_OFS[7:0]        | PWM_OFS[7:0]   | PWM_OFS[7:0]   | PWM_OFS[7:0]  | PWM_OFS[7:0]   | PWM_OFS[7:0]  | PWM_OFS[7:0]  |
-| Reset       | 0x1D              | 0x1D                | 0x1D           | 0x1D           | 0x1D          | 0x1D           | 0x1D          | 0x1D          |
-| Access Type | Write, Read       | Write, Read         | Write, Read    | Write, Read    | Write, Read   | Write, Read    | Write, Read   | Write, Read   |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| - | - | - | - | - | - | - | - | - |
+| Field | pwm_dis_re g_stst | pwm_meas _sd_enable | FREEWHEEL[1:0] | FREEWHEEL[1:0] | pwm_autogr ad | pwm_autos cale | PWM_FREQ[1:0] | PWM_FREQ[1:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x1 | 0x1 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] | PWM_GRAD[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] | PWM_OFS[7:0] |
+| Reset | 0x1D | 0x1D | 0x1D | 0x1D | 0x1D | 0x1D | 0x1D | 0x1D |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD            | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                        | DECODE   |
-|---------------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
-| PWM_LIM             | 31:28  | PWM automatic scale amplitude limit when switching on Limit for PWM_SCALE_AUTO when switching back from SpreadCycle to StealthChop2. This value defines the upper limit for bits 7 to 4 of the automatic current control when switching back. It can be set to reduce the current jerk during mode change back to StealthChop2. It does not limit PWM_GRAD or PWM_GRAD_AUTO offset. (Default = 12) |          |
-| PWM_REG             | 27:24  | Regulation loop gradient User defined maximum PWM amplitude change per half wave when using pwm_autoscale =1 . (1…15): 1: 0.5 increments (slowest regulation) 2: 1 increment 3: 1.5 increments 4: 2 increments (Reset default) ) … 8: 4 increments ... 15: 7.5 increments (fastest regulation)                                                                                                     |          |
-| pwm_dis_reg _stst   | 23     | 1= Disable current regulation when motor is in standstill and current is reduced (less than IRUN). This option eliminates any regulation noise during standstill.                                                                                                                                                                                                                                  |          |
-| pwm_meas_ sd_enable | 22     | Default=0; 1: Uses slow decay phases on low side to measure the motor current to reduce the lower current limit.                                                                                                                                                                                                                                                                                   |          |
-
-## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
-
-| BITFIELD       | BITS   | DESCRIPTION                                                                                                                                                                                                         | DECODE                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-|----------------|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| FREEWHEE L     | 21:20  | Allows different standstill modes Stand still option when motor current setting is zero ( I_HOLD =0). %00: Normal operation %01: Freewheeling %10: Coil shorted using LS drivers %11: Coil shorted using HS drivers |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| pwm_autogra d  | 19     | PWM automatic gradient adaptation                                                                                                                                                                                   | 0x0: Fixed value for PWM_GRAD ( PWM_GRAD_AUTO = PWM_GRAD ) 0x1: Automatic tuning (only with pwm_autoscale =1) ( Reset default ) PWM_GRAD_AUTO is initialized with PWM_GRAD while pwm_autograd =0 and becomes optimized automatically during motion. Preconditions 1. PWM_OFS_AUTO has been automatically initialized. This requires standstill at IRUN for >130ms in order to a) detect standstill b) wait > 128 chopper cycles at IRUN and c) regulate PWM_OFS_AUTO so that -1 < PWM_SCALE_AUTO < 1 2. Motor running and 1.5 x PWM_OFS_AUTO x ( IRUN +1)/32 < PWM_SCALE_SUM < 4 x PWM_OFS_AUTO x ( IRUN +1)/32 and PWM_SCALE_SUM < 255. Time required for tuning PWM_GRAD_AUTO About 8 fullsteps per change of +/-1. Also enables use of reduced chopper frequency for tuning PWM_OFS_AUTO. |
-| pwm_autosc ale | 18     | PWM automatic amplitude scaling                                                                                                                                                                                     | 0x0: User defined feed forward PWM amplitude. The current settings IRUN and IHOLD have no influence! The resulting PWM amplitude (limited to 0…255) is: PWM_OFS x ((CS_ACTUAL+1) / 32) + PWM_GRAD x 256 / TSTEP 0x1: Enable automatic current control (Reset default)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| PWM_FREQ       | 17:16  | PWM frequency selection: %00: f PWM =2/1024 f CLK (Reset default) %01: f PWM =2/683 f CLK %10: f PWM =2/512 f CLK %11: f PWM =2/410 f CLK                                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| PWM_LIM | 31:28 | PWM automatic scale amplitude limit when switching on Limit for PWM_SCALE_AUTO when switching back from SpreadCycle to StealthChop2. This value defines the upper limit for bits 7 to 4 of the automatic current control when switching back. It can be set to reduce the current jerk during mode change back to StealthChop2. It does not limit PWM_GRAD or PWM_GRAD_AUTO offset. (Default = 12) |  |
+| PWM_REG | 27:24 | Regulation loop gradient User defined maximum PWM amplitude change per half wave when using pwm_autoscale =1 . (1…15): 1: 0.5 increments (slowest regulation) 2: 1 increment 3: 1.5 increments 4: 2 increments (Reset default) ) … 8: 4 increments ... 15: 7.5 increments (fastest regulation) |  |
+| pwm_dis_reg _stst | 23 | 1= Disable current regulation when motor is in standstill and current is reduced (less than IRUN). This option eliminates any regulation noise during standstill. |  |
+| pwm_meas_ sd_enable | 22 | Default=0; 1: Uses slow decay phases on low side to measure the motor current to reduce the lower current limit. |  |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | DECODE   |
-|------------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|
-| PWM_GRAD   | 15:8   | Velocity dependent gradient for PWM amplitude: PWM_GRAD x 256 / TSTEP This value is added to PWM_OFS to compensate for the velocity-dependent motor back-EMF. Use PWM_GRAD as initial value for automatic scaling to speed up the automatic tuning process. To do this, set PWM_GRAD to the determined, application specific value, with pwm_autoscale =0. Only afterwards, set pwm_autoscale =1. Enable StealthChop2 when finished. Hint: After initial tuning, the required initial value can be read out from PWM_GRAD_AUTO.                                                                                                                                                                                                                                                                                                                                                                                                                                                            |          |
-| PWM_OFS    | 7:0    | User defined PWM amplitude offset (0-255) related to full motor current ( CS_ACTUAL =31) in stand still. ( Reset default=30 ) Use PWM_OFS as initial value for automatic scaling to speed up the automatic tuning process. To do this, set PWM_OFS to the determined, application specific value, with pwm_autoscale =0. Only afterwards, set pwm_autoscale =1. Enable StealthChop2 when finished. PWM_OFS = 0 will disable scaling down motor current below a motor specific lower measurement threshold. This setting should only be used under certain conditions, i.e. when the power supply voltage can vary up and down by a factor of two or more. It prevents the motor going out of regulation, but it also prevents power down below the regulation limit. PWM_OFS > 0 allows automatic scaling to low PWM duty cycles even below the lower regulation threshold. This allows low (standstill) current settings based on the actual (hold) current scale (register IHOLD_IRUN ). |          |
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| FREEWHEE L | 21:20 | Allows different standstill modes Stand still option when motor current setting is zero ( I_HOLD =0). %00: Normal operation %01: Freewheeling %10: Coil shorted using LS drivers %11: Coil shorted using HS drivers |  |
+| pwm_autogra d | 19 | PWM automatic gradient adaptation | 0x0: Fixed value for PWM_GRAD ( PWM_GRAD_AUTO = PWM_GRAD ) 0x1: Automatic tuning (only with pwm_autoscale =1) ( Reset default ) PWM_GRAD_AUTO is initialized with PWM_GRAD while pwm_autograd =0 and becomes optimized automatically during motion. Preconditions 1. PWM_OFS_AUTO has been automatically initialized. This requires standstill at IRUN for >130ms in order to a) detect standstill b) wait > 128 chopper cycles at IRUN and c) regulate PWM_OFS_AUTO so that -1 < PWM_SCALE_AUTO < 1 2. Motor running and 1.5 x PWM_OFS_AUTO x ( IRUN +1)/32 < PWM_SCALE_SUM < 4 x PWM_OFS_AUTO x ( IRUN +1)/32 and PWM_SCALE_SUM < 255. Time required for tuning PWM_GRAD_AUTO About 8 fullsteps per change of +/-1. Also enables use of reduced chopper frequency for tuning PWM_OFS_AUTO. |
+| pwm_autosc ale | 18 | PWM automatic amplitude scaling | 0x0: User defined feed forward PWM amplitude. The current settings IRUN and IHOLD have no influence! The resulting PWM amplitude (limited to 0…255) is: PWM_OFS x ((CS_ACTUAL+1) / 32) + PWM_GRAD x 256 / TSTEP 0x1: Enable automatic current control (Reset default) |
+| PWM_FREQ | 17:16 | PWM frequency selection: %00: f PWM =2/1024 f CLK (Reset default) %01: f PWM =2/683 f CLK %10: f PWM =2/512 f CLK %11: f PWM =2/410 f CLK |  |
+
+## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
+
+| BITFIELD | BITS | DESCRIPTION | DECODE |
+| - | - | - | - |
+| PWM_GRAD | 15:8 | Velocity dependent gradient for PWM amplitude: PWM_GRAD x 256 / TSTEP This value is added to PWM_OFS to compensate for the velocity-dependent motor back-EMF. Use PWM_GRAD as initial value for automatic scaling to speed up the automatic tuning process. To do this, set PWM_GRAD to the determined, application specific value, with pwm_autoscale =0. Only afterwards, set pwm_autoscale =1. Enable StealthChop2 when finished. Hint: After initial tuning, the required initial value can be read out from PWM_GRAD_AUTO. |  |
+| PWM_OFS | 7:0 | User defined PWM amplitude offset (0-255) related to full motor current ( CS_ACTUAL =31) in stand still. ( Reset default=30 ) Use PWM_OFS as initial value for automatic scaling to speed up the automatic tuning process. To do this, set PWM_OFS to the determined, application specific value, with pwm_autoscale =0. Only afterwards, set pwm_autoscale =1. Enable StealthChop2 when finished. PWM_OFS = 0 will disable scaling down motor current below a motor specific lower measurement threshold. This setting should only be used under certain conditions, i.e. when the power supply voltage can vary up and down by a factor of two or more. It prevents the motor going out of regulation, but it also prevents power down below the regulation limit. PWM_OFS > 0 allows automatic scaling to low PWM duty cycles even below the lower regulation threshold. This allows low (standstill) current settings based on the actual (hold) current scale (register IHOLD_IRUN ). |  |
 
 ## PWM\_SCALE (0x71)
 
@@ -3555,145 +3555,145 @@ Results of StealthChop2 amplitude regulator. These values can be used to monitor
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 31                  | 30                  | 29                  | 28                  | 27                  | 26                  | 25                  | 24                  |
-|-------------|---------------------|---------------------|---------------------|---------------------|---------------------|---------------------|---------------------|---------------------|
-| Field       | -                   | -                   | -                   | -                   | -                   | -                   | -                   | PWM_SCA LE_AUTO[8 ] |
-| Reset       | -                   | -                   | -                   | -                   | -                   | -                   | -                   | 0x0                 |
-| Access Type | -                   | -                   | -                   | -                   | -                   | -                   | -                   | Read Only           |
-| BIT         | 23                  | 22                  | 21                  | 20                  | 19                  | 18                  | 17                  | 16                  |
-| Field       | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] |
-| Reset       | 0x0                 | 0x0                 | 0x0                 | 0x0                 | 0x0                 | 0x0                 | 0x0                 | 0x0                 |
-| Access Type | Read Only           | Read Only           | Read Only           | Read Only           | Read Only           | Read Only           | Read Only           | Read Only           |
-| BIT         | 15                  | 14                  | 13                  | 12                  | 11                  | 10                  | 9                   | 8                   |
-| Field       | -                   | -                   | -                   | -                   | -                   | -                   | PWM_SCALE_SUM[9:8]  | PWM_SCALE_SUM[9:8]  |
-| Reset       | -                   | -                   | -                   | -                   | -                   | -                   | 0x0                 | 0x0                 |
-| Access Type | -                   | -                   | -                   | -                   | -                   | -                   | Read Only           | Read Only           |
-| BIT         | 7                   | 6                   | 5                   | 4                   | 3                   | 2                   | 1                   | 0                   |
-| Field       | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  | PWM_SCALE_SUM[7:0]  |
-| Reset       | 0x0                 | 0x0                 | 0x0                 | 0x0                 | 0x0                 | 0x0                 | 0x0                 | 0x0                 |
-| Access Type | Read Only           | Read Only           | Read Only           | Read Only           | Read Only           | Read Only           | Read Only           | Read Only           |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | PWM_SCA LE_AUTO[8 ] |
+| Reset | - | - | - | - | - | - | - | 0x0 |
+| Access Type | - | - | - | - | - | - | - | Read Only |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] | PWM_SCALE_AUTO[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | PWM_SCALE_SUM[9:8] | PWM_SCALE_SUM[9:8] |
+| Reset | - | - | - | - | - | - | 0x0 | 0x0 |
+| Access Type | - | - | - | - | - | - | Read Only | Read Only |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] | PWM_SCALE_SUM[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
-| BITFIELD       | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                               |
-|----------------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PWM_SCALE_AUTO | 24:16  |                                                                                                                                                                                                                                                                                                                                                           |
-| PWM_SCALE_SUM  | 9:0    | Bits: 9...0: [0...1023]PWM_SCALE_SUM: Actual PWM duty cycle. This value is used for scaling the values CUR_A and CUR_B read from the sine wave table. 1023: maximum duty cycle. This value is extended by two bits [1,0] for higher precision of duty cycle read out. Bits 9..2 correspond to the 8 bit values in other PWM duty cycle related registers. |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| PWM_SCALE_AUTO | 24:16 |  |
+| PWM_SCALE_SUM | 9:0 | Bits: 9...0: [0...1023]PWM_SCALE_SUM: Actual PWM duty cycle. This value is used for scaling the values CUR_A and CUR_B read from the sine wave table. 1023: maximum duty cycle. This value is extended by two bits [1,0] for higher precision of duty cycle read out. Bits 9..2 correspond to the 8 bit values in other PWM duty cycle related registers. |
 
 ## PWM\_AUTO (0x72)
 
 These automatically generated values can be read out in order to determine a default / power up setting for PWM\_GRAD and PWM\_OFS .
 
-| BIT         | 31                 | 30                 | 29                 | 28                 | 27                 | 26                 | 25                 | 24                 |
-|-------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|
-| Field       | -                  | -                  | -                  | -                  | -                  | -                  | -                  | -                  |
-| Reset       | -                  | -                  | -                  | -                  | -                  | -                  | -                  | -                  |
-| Access Type | -                  | -                  | -                  | -                  | -                  | -                  | -                  | -                  |
-| BIT         | 23                 | 22                 | 21                 | 20                 | 19                 | 18                 | 17                 | 16                 |
-| Field       | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] |
-| Reset       | 0x0                | 0x0                | 0x0                | 0x0                | 0x0                | 0x0                | 0x0                | 0x0                |
-| Access Type | Read Only          | Read Only          | Read Only          | Read Only          | Read Only          | Read Only          | Read Only          | Read Only          |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] | PWM_GRAD_AUTO[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 15                | 14                | 13                | 12                | 11                | 10                | 9                 | 8                 |
-|-------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|-------------------|
-| Field       | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| Reset       | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| Access Type | -                 | -                 | -                 | -                 | -                 | -                 | -                 | -                 |
-| BIT         | 7                 | 6                 | 5                 | 4                 | 3                 | 2                 | 1                 | 0                 |
-| Field       | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] |
-| Reset       | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               | 0x0               |
-| Access Type | Read Only         | Read Only         | Read Only         | Read Only         | Read Only         | Read Only         | Read Only         | Read Only         |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] | PWM_OFS_AUTO[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
-| BITFIELD      | BITS   | DESCRIPTION                             |
-|---------------|--------|-----------------------------------------|
-| PWM_GRAD_AUTO | 23:16  | Automatically determined gradient value |
-| PWM_OFS_AUTO  | 7:0    | Automatically determined offset value   |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| PWM_GRAD_AUTO | 23:16 | Automatically determined gradient value |
+| PWM_OFS_AUTO | 7:0 | Automatically determined offset value |
 
 ## SG4\_THRS (0x74)
 
-| BIT         | 31            | 30            | 29            | 28            | 27            | 26            | 25               | 24            |
-|-------------|---------------|---------------|---------------|---------------|---------------|---------------|------------------|---------------|
-| Field       | -             | -             | -             | -             | -             | -             | -                | -             |
-| Reset       | -             | -             | -             | -             | -             | -             | -                | -             |
-| Access Type | -             | -             | -             | -             | -             | -             | -                | -             |
-| BIT         | 23            | 22            | 21            | 20            | 19            | 18            | 17               | 16            |
-| Field       | -             | -             | -             | -             | -             | -             | -                | -             |
-| Reset       | -             | -             | -             | -             | -             | -             | -                | -             |
-| Access Type | -             | -             | -             | -             | -             | -             | -                | -             |
-| BIT         | 15            | 14            | 13            | 12            | 11            | 10            | 9                | 8             |
-| Field       | -             | -             | -             | -             | -             | -             | sg_angle_of fset | sg4_filt_en   |
-| Reset       | -             | -             | -             | -             | -             | -             | 0x1              | 0x0           |
-| Access Type | -             | -             | -             | -             | -             | -             | Write, Read      | Write, Read   |
-| BIT         | 7             | 6             | 5             | 4             | 3             | 2             | 1                | 0             |
-| Field       | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0]    | SG4_THRS[7:0] |
-| Reset       | 0x0           | 0x0           | 0x0           | 0x0           | 0x0           | 0x0           | 0x0              | 0x0           |
-| Access Type | Write, Read   | Write, Read   | Write, Read   | Write, Read   | Write, Read   | Write, Read   | Write, Read      | Write, Read   |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | sg_angle_of fset | sg4_filt_en |
+| Reset | - | - | - | - | - | - | 0x1 | 0x0 |
+| Access Type | - | - | - | - | - | - | Write, Read | Write, Read |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] | SG4_THRS[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read | Write, Read |
 
-| BITFIELD        |   BITS | DESCRIPTION                                                                                                                         |
-|-----------------|--------|-------------------------------------------------------------------------------------------------------------------------------------|
-| sg_angle_offset |      9 | 1: Automatic phase shift compensation based on StallGuard4, when switching from StealthChop2 to SpreadCycle controlled via TPWMTHRS |
-| sg4_filt_en     |      8 | 1: enable SG4 filter, 0: disable SG4 filter                                                                                         |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| sg_angle_offset | 9 | 1: Automatic phase shift compensation based on StallGuard4, when switching from StealthChop2 to SpreadCycle controlled via TPWMTHRS |
+| sg4_filt_en | 8 | 1: enable SG4 filter, 0: disable SG4 filter |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                              |
-|------------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SG4_THRS   | 7:0    | Detection threshold for stall. The StallGuard4 value SG4_RESULT becomes compared to this threshold. A stall is signaled with SG4_RESULT ≤ SG4_THRS SG4_THRS covers half of the possible SG4_RESULT range |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| SG4_THRS | 7:0 | Detection threshold for stall. The StallGuard4 value SG4_RESULT becomes compared to this threshold. A stall is signaled with SG4_RESULT ≤ SG4_THRS SG4_THRS covers half of the possible SG4_RESULT range |
 
 ## SG4\_RESULT (0x75)
 
-| BIT         | 31              | 30              | 29              | 28              | 27              | 26              | 25              | 24              |
-|-------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|
-| Field       | -               | -               | -               | -               | -               | -               | -               | -               |
-| Reset       | -               | -               | -               | -               | -               | -               | -               | -               |
-| Access Type | -               | -               | -               | -               | -               | -               | -               | -               |
-| BIT 23      |                 | 22              | 21              | 20              | 19              | 18              | 17              | 16              |
-| Field       | -               | -               | -               | -               | -               | -               | -               | -               |
-| Reset       | -               | -               | -               | -               | -               | -               | -               | -               |
-| Access Type | -               | -               | -               | -               | -               | -               | -               | -               |
-| BIT         | 15              | 14              | 13              | 12              | 11              | 10              | 9               | 8               |
-| Field       | -               | -               | -               | -               | -               | -               | SG4_RESULT[9:8] | SG4_RESULT[9:8] |
-| Reset       | -               | -               | -               | -               | -               | -               | 0x0             | 0x0             |
-| Access Type | -               | -               | -               | -               | -               | -               | Read Only       | Read Only       |
-| BIT         | 7               | 6               | 5               | 4               | 3               | 2               | 1               | 0               |
-| Field       | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] |
-| Reset       | 0x0             | 0x0             | 0x0             | 0x0             | 0x0             | 0x0             | 0x0             | 0x0             |
-| Access Type | Read Only       | Read Only       | Read Only       | Read Only       | Read Only       | Read Only       | Read Only       | Read Only       |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT 23 |  | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| Field | - | - | - | - | - | - | - | - |
+| Reset | - | - | - | - | - | - | - | - |
+| Access Type | - | - | - | - | - | - | - | - |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | - | - | - | - | - | - | SG4_RESULT[9:8] | SG4_RESULT[9:8] |
+| Reset | - | - | - | - | - | - | 0x0 | 0x0 |
+| Access Type | - | - | - | - | - | - | Read Only | Read Only |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] | SG4_RESULT[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                                                                                                                                                                                                                                                        |
-|------------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SG4_RESULT | 9:0    | StallGuard result for StallGuard4, only. . SG4_RESULT becomes updated with each fullstep, independent of TCOOLTHRS and SG4THRS . A higher value signals a lower motor load and more torque headroom. Intended for StealthChop2 mode, only. Bits 9 and 0 will always show 0. Scaling to 10 bit is for compatibility to StallGuard2. |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| SG4_RESULT | 9:0 | StallGuard result for StallGuard4, only. . SG4_RESULT becomes updated with each fullstep, independent of TCOOLTHRS and SG4THRS . A higher value signals a lower motor load and more torque headroom. Intended for StealthChop2 mode, only. Bits 9 and 0 will always show 0. Scaling to 10 bit is for compatibility to StallGuard2. |
 
 ## SG4\_IND (0x76)
 
-| BIT         | 31             | 30             | 29             | 28             | 27             | 26             | 25             | 24             |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] |
-| Reset       | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            |
-| Access Type | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
+| BIT | 31 | 30 | 29 | 28 | 27 | 26 | 25 | 24 |
+| - | - | - | - | - | - | - | - | - |
+| Field | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] | SG4_IND_3[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
-| BIT         | 23             | 22             | 21             | 20             | 19             | 18             | 17             | 16             |
-|-------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| Field       | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] |
-| Reset       | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            |
-| Access Type | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
-| BIT         | 15             | 14             | 13             | 12             | 11             | 10             | 9              | 8              |
-| Field       | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] |
-| Reset       | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            |
-| Access Type | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
-| BIT         | 7              | 6              | 5              | 4              | 3              | 2              | 1              | 0              |
-| Field       | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] |
-| Reset       | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            | 0x0            |
-| Access Type | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      | Read Only      |
+| BIT | 23 | 22 | 21 | 20 | 19 | 18 | 17 | 16 |
+| - | - | - | - | - | - | - | - | - |
+| Field | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] | SG4_IND_2[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 15 | 14 | 13 | 12 | 11 | 10 | 9 | 8 |
+| Field | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] | SG4_IND_1[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
+| BIT | 7 | 6 | 5 | 4 | 3 | 2 | 1 | 0 |
+| Field | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] | SG4_IND_0[7:0] |
+| Reset | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 | 0x0 |
+| Access Type | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only | Read Only |
 
-| BITFIELD   | BITS   | DESCRIPTION                                                                                    |
-|------------|--------|------------------------------------------------------------------------------------------------|
-| SG4_IND_3  | 31:24  | When SG4_filt_en = 1: Displays SG4 measurement 3 used as filter input                          |
-| SG4_IND_2  | 23:16  | When SG4_filt_en = 1: Displays SG4 measurement 2 used as filter input                          |
-| SG4_IND_1  | 15:8   | When SG4_filt_en = 1: Displays SG4 measurement 1 used as filter input                          |
-| SG4_IND_0  | 7:0    | displays SG4 measurement When SG4_filt_en = 1: Displays SG4 measurement 0 used as filter input |
+| BITFIELD | BITS | DESCRIPTION |
+| - | - | - |
+| SG4_IND_3 | 31:24 | When SG4_filt_en = 1: Displays SG4 measurement 3 used as filter input |
+| SG4_IND_2 | 23:16 | When SG4_filt_en = 1: Displays SG4 measurement 2 used as filter input |
+| SG4_IND_1 | 15:8 | When SG4_filt_en = 1: Displays SG4 measurement 1 used as filter input |
+| SG4_IND_0 | 7:0 | displays SG4 measurement When SG4_filt_en = 1: Displays SG4 measurement 0 used as filter input |
 
 ## TMC2240 36V 2A RMS + Smart Integrated Stepper Driver with S/D and SPI
 
@@ -3743,20 +3743,20 @@ Figure 37. Extended Motor Output Protection
 
 ## Ordering Information
 
-| PART NUMBER   | TEMPERATURE RANGE   | PIN-PACKAGE               |
-|---------------|---------------------|---------------------------|
-| TMC2240ATJ+   | -40°C to +125°C     | 32 TQFN - 5mm x 5mm       |
-| TMC2240ATJ+T  | -40°C to +125°C     | 32 TQFN - 5mm x 5mm       |
-| TMC2240AUU+   | -40°C to +125°C     | 38 TSSOP-EP 4.4mm x 9.7mm |
-| TMC2240AUU+T  | -40°C to +125°C     | 38 TSSOP-EP 4.4mm x 9.7mm |
+| PART NUMBER | TEMPERATURE RANGE | PIN-PACKAGE |
+| - | - | - |
+| TMC2240ATJ+ | -40°C to +125°C | 32 TQFN - 5mm x 5mm |
+| TMC2240ATJ+T | -40°C to +125°C | 32 TQFN - 5mm x 5mm |
+| TMC2240AUU+ | -40°C to +125°C | 38 TSSOP-EP 4.4mm x 9.7mm |
+| TMC2240AUU+T | -40°C to +125°C | 38 TSSOP-EP 4.4mm x 9.7mm |
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                   | PAGES CHANGED                                                                                                            |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-|                 0 | 7/22            | Release for Market Intro                                                                                                                                                                                                                                                                                                                                                                                                                                      | -                                                                                                                        |
-|                 1 | 2/23            | Changes in Electrical Characteristics; Pin Description; Register Map; Ordering Information . Updated Figures 2, 9, 12, 22 Updated Tables 11-16 and 18-22 Updated StealthChop2 , Setting the Full-Scale Current Range , StallGuard4 Load Measurement, CoolStep Load Adaptive Current Scaling, Overvoltage Protection and OV Pin; changes in Typical Application Circuits . New sections External Analog Input AIN Monitoring, Quick Configuration Guide added. | 9-13, 15-17, 75-123, 126 19, 32, 34, 53 32, 40, 42, 44, 46, 48, 50, 51, 53, 55 30-41, 47-48, 52-57, 66, 124 67-68, 68-73 |
-|                 2 | 11/23           | Updated the Open Load Flags section - Added additional explanation; Updated Table 18 and Table 23; Note added in Tuning CoolStep section; Updated Overvoltage Protection and OV Pin section; Updated Figure 33; Updated COOLCONF Register                                                                                                                                                                                                                     | 39, 48, 56, 57, 66, 72, 113                                                                                              |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/22 | Release for Market Intro | - |
+| 1 | 2/23 | Changes in Electrical Characteristics; Pin Description; Register Map; Ordering Information . Updated Figures 2, 9, 12, 22 Updated Tables 11-16 and 18-22 Updated StealthChop2 , Setting the Full-Scale Current Range , StallGuard4 Load Measurement, CoolStep Load Adaptive Current Scaling, Overvoltage Protection and OV Pin; changes in Typical Application Circuits . New sections External Analog Input AIN Monitoring, Quick Configuration Guide added. | 9-13, 15-17, 75-123, 126 19, 32, 34, 53 32, 40, 42, 44, 46, 48, 50, 51, 53, 55 30-41, 47-48, 52-57, 66, 124 67-68, 68-73 |
+| 2 | 11/23 | Updated the Open Load Flags section - Added additional explanation; Updated Table 18 and Table 23; Note added in Tuning CoolStep section; Updated Overvoltage Protection and OV Pin section; Updated Figure 33; Updated COOLCONF Register | 39, 48, 56, 57, 66, 72, 113 |
 
 <!-- image -->
 

@@ -101,11 +101,11 @@ The  MAXM17632  supports  a  0.9V  to  12V  adjustable output  voltage  range.  
 
 ## Table 1. (EN/UVLO) Enable/Disable Configuration (JU101, JU201 and JU301)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                                                                     | OUTPUT                                               |
-|------------------|-----------------------------------------------------------------------------------------------------------------|------------------------------------------------------|
-| Not installed*   | Connected to the center nodes of the respective resistor-dividers (R101 and R102; R201 and R202; R301 and R302) | Programmed to startup at desired input-voltage level |
-| 1-2              | Connected to V IN                                                                                               | Enabled if V IN is greater than V IN(MIN)            |
-| 2-3              | Connected to GND                                                                                                | Disabled                                             |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| Not installed* | Connected to the center nodes of the respective resistor-dividers (R101 and R102; R201 and R202; R301 and R302) | Programmed to startup at desired input-voltage level |
+| 1-2 | Connected to V IN | Enabled if V IN is greater than V IN(MIN) |
+| 2-3 | Connected to GND | Disabled |
 
 * Default position.
 
@@ -127,11 +127,11 @@ Powering  V CC   from  EXTVCC  increases  the  efficiency of  the  module  at  h
 
 Table 2. MODE/SYNC Operation (JU102, JU202, JU302)
 
-| SHUNT POSITION   | MODE/SYNC PIN     | MODE                  |
-|------------------|-------------------|-----------------------|
-| Not installed*   | Unconnected       | PFM mode of operation |
-| 1-2              | Connected to V CC | DCM mode of operation |
-| 2-3              | Connected to GND  | PWM mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MODE |
+| - | - | - |
+| Not installed* | Unconnected | PFM mode of operation |
+| 1-2 | Connected to V CC | DCM mode of operation |
+| 2-3 | Connected to GND | PWM mode of operation |
 
 ## MAXM17630/MAXM17631/ MAXM17632 Evaluation Kits
 
@@ -277,11 +277,11 @@ RE 30MHz-1GHz\_0-360Deg\_90Deg step\_1-4mtr Height\_Quick Scan\_Config 6.TIL
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Murata Americas | www.murata.com    |
-| Taiyo Yuden     | www.yuden.co.jp   |
-| Vishay          | www.vishay.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Taiyo Yuden | www.yuden.co.jp |
+| Vishay | www.vishay.com |
 | Panasonic Corp. | www.panasonic.com |
 
 Note: Indicate that you are using the MAXM17630/ MAXM17631/MAXM17632 modules when contacting these component suppliers.
@@ -304,8 +304,8 @@ RE 30MHz-1GHz\_0-360deg\_90 dge step\_1-4 mtr height\_Quick Scan\_MAXM17639\_Tes
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17630EVKIT# | EV Kit |
 | MAXM17631EVKIT# | EV Kit |
 | MAXM17632EVKIT# | EV Kit |
@@ -318,36 +318,36 @@ RE 30MHz-1GHz\_0-360deg\_90 dge step\_1-4 mtr height\_Quick Scan\_MAXM17639\_Tes
 
 ## MAXM17630/MAXM17631/MAXM17632 EV Kits Bill of Materials
 
-|   ITEM |   QTY | DESIGNATOR                         | DESCRIPTION                                              | MANUFACTURER PART NUMBER   |
-|--------|-------|------------------------------------|----------------------------------------------------------|----------------------------|
-|      1 |     3 | C101, C201, C301                   | 10µF±20%,50V, Aluminimum-Electrolytic Capacitor          | PANASONIC EEE-FK1H100P     |
-|      2 |     3 | C102, C202, C302                   | 4.7µF±10%, 50V, X7R ceramic capacitor (1206)             | MURATA GRM31CR71H475KA12   |
-|      3 |     3 | C103, C203, C303                   | 0.1µF±10%, 50V, X7R ceramic capacitor (0603)             | MURATA GCJ188R71H104KA12   |
-|      4 |     3 | C104, C204, C304                   | 2.2µF±10%, 6.3V, X7R ceramic capacitor (0603)            | TDK CGA3E1X7R0J225K080AC   |
-|      5 |     3 | C105, C205, C305                   | 0.1µF±10%, 50V, X7R ceramic capacitor (0402)             | MURATA GRM155R71H104KE14   |
-|      6 |     3 | C106, C206, C306                   | 5600pF±10%, 25V, X7R ceramic capacitor (0402)            | MURATA GRM155R71E562KA01   |
-|      7 |     2 | C107, C207                         | 22µF±10%, 25V, X7R ceramic capacitor (1210)              | MURATA GRM32ER71E226KE15   |
-|      8 |     3 | C108, C208, C308                   | 0.1µF±10%, 25V, X7R ceramic capacitor (0603)             | MURATA GRM188R71E104KA01   |
-|      9 |     3 | C109, C209, C309                   | 220pF±10%,100V, X7R ceramic capacitor (0402)             | MURATA GRM155R72A221KA01   |
-|     10 |     3 | C110, C210, C310                   | 0.1µF±10%, 100V, X7R ceramic capacitor (0603)            | MURATA GRM188R72A104KA35   |
-|     11 |     1 | C307                               | 10µF±10%, 50V, X7R ceramic capacitor (1210)              | MURATA GRM32ER71H106KA12   |
-|     15 |     3 | R101, R201, R301                   | 3.3MΩ ±1% resistor (0402)                                | VISHAY DALE CRCW04023M30FK |
-|     16 |     1 | R102                               | 1.27MΩ ±1% resistor (0402)                               | VISHAY DALE CRCW04021M27FK |
-|     17 |     1 | R103                               | 21kΩ ±1% resistor (0402)                                 | PANASONIC ERJ-2RKF2102     |
-|     18 |     3 | R104, R204, R304                   | 100kΩ ±1% resistor (0402)                                | VISHAY CRCW0402100KFK      |
-|     19 |     1 | R202                               | 715kΩ ±1% resistor (0402)                                | PANASONIC ERJ-2RKF7153     |
-|     20 |     1 | R203                               | 15kΩ ±1% resistor (0402)                                 | VISHAY DALE CRCW040215K0FK |
-|     21 |     1 | R205                               | 0Ω±0% resistor (0402)                                    | PANASONIC ERJ-2GE0R00      |
-|     22 |     1 | R302                               | 215kΩ ±1% resistor (0402)                                | VISHAY DALE CRCW0402215KFK |
-|     23 |     1 | R303                               | 8.2kΩ ±1% resistor (0402)                                | VISHAY DALE CRCW04028K20FK |
-|     24 |     1 | R305                               | 634kΩ ±1% resistor (0402)                                | VISHAY DALE CRCW0402634KFK |
-|     25 |     1 | R306                               | 51kΩ ±1% resistor (0402)                                 | PANASONIC ERJ-2RKF5102     |
-|     27 |     1 | U101                               | MAXM17630, 16-pin uSLIC™ Step down Power Module          | MAXIM MAXM17630AME+        |
-|     28 |     1 | U201                               | MAXM17631, 16-pin uSLIC™ Step down Power Module          | MAXIM MAXM17631AME+        |
-|     29 |     1 | U301                               | MAXM17632, 16-pin uSLIC™ Step down Power Module          | MAXIM MAXM17632AME+        |
-|     31 |     6 | C111, C112, C211, C212, C311, C312 | OPTIONAL : 0.22µF±10%, 50V, X7R ceramic capacitor (1206) | KEMET C1206C224J5RAC       |
-|     32 |     3 | L101, L201, L301                   | OPTIONAL : 10µH Ferrite Wirewound Inductor(1008)         | MURATA LQH2HPZ100MJR       |
-|     33 |     1 | R206                               | Package Outline 0402 resistor                            | OPEN                       |
+| ITEM | QTY | DESIGNATOR | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 3 | C101, C201, C301 | 10µF±20%,50V, Aluminimum-Electrolytic Capacitor | PANASONIC EEE-FK1H100P |
+| 2 | 3 | C102, C202, C302 | 4.7µF±10%, 50V, X7R ceramic capacitor (1206) | MURATA GRM31CR71H475KA12 |
+| 3 | 3 | C103, C203, C303 | 0.1µF±10%, 50V, X7R ceramic capacitor (0603) | MURATA GCJ188R71H104KA12 |
+| 4 | 3 | C104, C204, C304 | 2.2µF±10%, 6.3V, X7R ceramic capacitor (0603) | TDK CGA3E1X7R0J225K080AC |
+| 5 | 3 | C105, C205, C305 | 0.1µF±10%, 50V, X7R ceramic capacitor (0402) | MURATA GRM155R71H104KE14 |
+| 6 | 3 | C106, C206, C306 | 5600pF±10%, 25V, X7R ceramic capacitor (0402) | MURATA GRM155R71E562KA01 |
+| 7 | 2 | C107, C207 | 22µF±10%, 25V, X7R ceramic capacitor (1210) | MURATA GRM32ER71E226KE15 |
+| 8 | 3 | C108, C208, C308 | 0.1µF±10%, 25V, X7R ceramic capacitor (0603) | MURATA GRM188R71E104KA01 |
+| 9 | 3 | C109, C209, C309 | 220pF±10%,100V, X7R ceramic capacitor (0402) | MURATA GRM155R72A221KA01 |
+| 10 | 3 | C110, C210, C310 | 0.1µF±10%, 100V, X7R ceramic capacitor (0603) | MURATA GRM188R72A104KA35 |
+| 11 | 1 | C307 | 10µF±10%, 50V, X7R ceramic capacitor (1210) | MURATA GRM32ER71H106KA12 |
+| 15 | 3 | R101, R201, R301 | 3.3MΩ ±1% resistor (0402) | VISHAY DALE CRCW04023M30FK |
+| 16 | 1 | R102 | 1.27MΩ ±1% resistor (0402) | VISHAY DALE CRCW04021M27FK |
+| 17 | 1 | R103 | 21kΩ ±1% resistor (0402) | PANASONIC ERJ-2RKF2102 |
+| 18 | 3 | R104, R204, R304 | 100kΩ ±1% resistor (0402) | VISHAY CRCW0402100KFK |
+| 19 | 1 | R202 | 715kΩ ±1% resistor (0402) | PANASONIC ERJ-2RKF7153 |
+| 20 | 1 | R203 | 15kΩ ±1% resistor (0402) | VISHAY DALE CRCW040215K0FK |
+| 21 | 1 | R205 | 0Ω±0% resistor (0402) | PANASONIC ERJ-2GE0R00 |
+| 22 | 1 | R302 | 215kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402215KFK |
+| 23 | 1 | R303 | 8.2kΩ ±1% resistor (0402) | VISHAY DALE CRCW04028K20FK |
+| 24 | 1 | R305 | 634kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402634KFK |
+| 25 | 1 | R306 | 51kΩ ±1% resistor (0402) | PANASONIC ERJ-2RKF5102 |
+| 27 | 1 | U101 | MAXM17630, 16-pin uSLIC™ Step down Power Module | MAXIM MAXM17630AME+ |
+| 28 | 1 | U201 | MAXM17631, 16-pin uSLIC™ Step down Power Module | MAXIM MAXM17631AME+ |
+| 29 | 1 | U301 | MAXM17632, 16-pin uSLIC™ Step down Power Module | MAXIM MAXM17632AME+ |
+| 31 | 6 | C111, C112, C211, C212, C311, C312 | OPTIONAL : 0.22µF±10%, 50V, X7R ceramic capacitor (1206) | KEMET C1206C224J5RAC |
+| 32 | 3 | L101, L201, L301 | OPTIONAL : 10µH Ferrite Wirewound Inductor(1008) | MURATA LQH2HPZ100MJR |
+| 33 | 1 | R206 | Package Outline 0402 resistor | OPEN |
 
 ## MAXM17630/MAXM17631/MAXM17632 EV Kits Schematic Diagrams
 
@@ -407,9 +407,9 @@ MAXM17630/MAXM17631/MAXM17632 EV Kits-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

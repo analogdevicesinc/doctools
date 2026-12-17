@@ -39,8 +39,8 @@ Evaluates: DS4422/DS4424
 
 ## DS4424 EV Kit Files
 
-| FILE                           | DESCRIPTION         |
-|--------------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | DS4424EVKitSoftwareInstall.EXE | Application program |
 
 Note: The .EXE file is downloaded as a .ZIP file.
@@ -113,29 +113,29 @@ The slave  address  for  the  DS4424  can  be  changed  by changing the configur
 
 ## Table 1. Slave Addresses
 
-| SLAVE ADDRESS   | A1   | A0   |
-|-----------------|------|------|
-| 20h             | GND  | GND  |
-| 60h             | GND  | V CC |
-| A0h             | V CC | GND  |
-| E0h             | V CC | V CC |
+| SLAVE ADDRESS | A1 | A0 |
+| - | - | - |
+| 20h | GND | GND |
+| 60h | GND | V CC |
+| A0h | V CC | GND |
+| E0h | V CC | V CC |
 
 ## Table 2. Description of LEDs
 
-| LED         | COLOR   | DESCRIPTION                                                                                                            |
-|-------------|---------|------------------------------------------------------------------------------------------------------------------------|
-| D20 (Power) | Red     | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit.                           |
-| D20 (Power) | Green   | USB Power: USB power supply is on.                                                                                     |
-| D21 (Com)   | Red     | Communication: After the software has initialized the hardware, the LED flashes red when an I 2 C command is received. |
-| D21 (Com)   | Green   | Initialized: Hardware has been initialized by software.                                                                |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D20 (Power) | Red | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit. |
+| D20 (Power) | Green | USB Power: USB power supply is on. |
+| D21 (Com) | Red | Communication: After the software has initialized the hardware, the LED flashes red when an I 2 C command is received. |
+| D21 (Com) | Green | Initialized: Hardware has been initialized by software. |
 
 ## Table 3. Troubleshooting
 
-| SYMPTOM                     | CHECK                                                        | SOLUTION                                                                                                                                                                                                                                                               |
-|-----------------------------|--------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI says hardware not found | Is the LED labeled D20 red?                                  | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface.                                                                                                      |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI says hardware not found | Is the LED labeled D20 red? | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
 | GUI says hardware not found | Does the LED labeled D21 turn green when the GUI is running? | If not, then exit the GUI and try running it again. If D20 still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message that states the hardware is ready to use. Run the GUI again. |
-| GUI says hardware not found | Are any of the LEDs illuminated?                             | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port.                                                                                                                                                         |
+| GUI says hardware not found | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port. |
 
 │
 
@@ -149,46 +149,46 @@ All efforts have been made to ensure that each kit works on the first try, right
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                 |
-|------------------|-------|---------------------------------------------------------------------------------------------|
-| C1, C212         |     2 | 0.1μF ±10%, 100V ceramic capacitors (0805) TDK CGA4J2X7R2A104K                              |
-| C201, C202, C204 |     3 | 10μF ±10%, 16V ceramic capacitors (0805) Taiyo Yuden EMK212ABJ106KD-T                       |
-| C203, C214       |     2 | 0.01μF ±10%, 100V ceramic capacitors (0805) Murata GRM21BR72A103K                           |
-| C211             |     1 | 1.0μF ±10%, 50V ceramic capacitor (0805) TDK C2012X7R1H105K/SOFT                            |
-| C213             |     1 | 0.22μF ±10%, 50V ceramic capacitor (0805) TDK C2012X7R1H224K                                |
-| C215             |     1 | Do not populate, ceramic capacitor                                                          |
-| D20, D21         |     2 | Dual red/green LEDs (0805) Knightbright APHBM2012SURKCGKC                                   |
-| D22              |     1 | 30V, 3A Schottky diode (MINI2) Panasonic SSG DB2W31900L                                     |
-| HDR1             |     1 | 6-pin, dual-row header 3M 961206-6404-AR                                                    |
-| J20              |     1 | USB micro-B receptical Molex 105017-0001                                                    |
-| J21              |     1 | 2-pin, single-row header 3M 961102-6404-AR                                                  |
-| R1, R2, R210     |     3 | 4.7kΩ ±1% resistors (0805)                                                                  |
-| R3               |     1 | 38.3kΩ ±1% resistor (0805)                                                                  |
-| R4               |     1 | 154kΩ ±1% resistor (0805)                                                                   |
-| R5, R6           |     0 | Not populated, to allow user to select the full-scale calibration current for these outputs |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C212 | 2 | 0.1μF ±10%, 100V ceramic capacitors (0805) TDK CGA4J2X7R2A104K |
+| C201, C202, C204 | 3 | 10μF ±10%, 16V ceramic capacitors (0805) Taiyo Yuden EMK212ABJ106KD-T |
+| C203, C214 | 2 | 0.01μF ±10%, 100V ceramic capacitors (0805) Murata GRM21BR72A103K |
+| C211 | 1 | 1.0μF ±10%, 50V ceramic capacitor (0805) TDK C2012X7R1H105K/SOFT |
+| C213 | 1 | 0.22μF ±10%, 50V ceramic capacitor (0805) TDK C2012X7R1H224K |
+| C215 | 1 | Do not populate, ceramic capacitor |
+| D20, D21 | 2 | Dual red/green LEDs (0805) Knightbright APHBM2012SURKCGKC |
+| D22 | 1 | 30V, 3A Schottky diode (MINI2) Panasonic SSG DB2W31900L |
+| HDR1 | 1 | 6-pin, dual-row header 3M 961206-6404-AR |
+| J20 | 1 | USB micro-B receptical Molex 105017-0001 |
+| J21 | 1 | 2-pin, single-row header 3M 961102-6404-AR |
+| R1, R2, R210 | 3 | 4.7kΩ ±1% resistors (0805) |
+| R3 | 1 | 38.3kΩ ±1% resistor (0805) |
+| R4 | 1 | 154kΩ ±1% resistor (0805) |
+| R5, R6 | 0 | Not populated, to allow user to select the full-scale calibration current for these outputs |
 
 Evaluates: DS4422/DS4424
 
 * EP = Exposed pad.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                      |
-|------------------|-------|----------------------------------------------------------------------------------|
-| R201, R202, R214 |     3 | 0Ω ±1% resistors (0805)                                                          |
-| R203, R205       |     2 | 560Ω ±1% resistors (0805)                                                        |
-| R204             |     1 | 100kΩ ±1% resistor (0805)                                                        |
-| R206             |     1 | 45.3kΩ ±1% resistor (0805)                                                       |
-| R207             |     1 | 10kΩ ± 1% resistor (0805)                                                        |
-| R211, R212       |     2 | 330Ω ±1% resistors (0805)                                                        |
-| R213             |     1 | 2.2kΩ ±1% resistor (0805)                                                        |
-| Ref1             |     0 | Do not populate                                                                  |
-| TP1, TP9, TP10   |     3 | Red test points Keystone 5010                                                    |
-| TP2              |     1 | Black test point Keystone 5011                                                   |
-| TP3-TP8          |     6 | White test points Keystone 5012                                                  |
-| U1               |     1 | 2-/4-channel, I 2 C, 7-bit sink/ source current DAC (10 TDFN-EP*) Maxim DS4424N+ |
-| U20              |     1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO                               |
-| U21              |     1 | 50mA to 600mA programmable current-limit switch (6 SOT23) Maxim MAX4995AAUT+     |
-| U22              |     1 | 500mA low-noise LDO regulator 8 TDFN-EP*) Maxim MAX8902BATA+                     |
-| X1               |     1 | 48MHz, 3.3V oscillator, 3.2mm x 2.5mm SMD AVX KC3225A48.0000C30E00               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R201, R202, R214 | 3 | 0Ω ±1% resistors (0805) |
+| R203, R205 | 2 | 560Ω ±1% resistors (0805) |
+| R204 | 1 | 100kΩ ±1% resistor (0805) |
+| R206 | 1 | 45.3kΩ ±1% resistor (0805) |
+| R207 | 1 | 10kΩ ± 1% resistor (0805) |
+| R211, R212 | 2 | 330Ω ±1% resistors (0805) |
+| R213 | 1 | 2.2kΩ ±1% resistor (0805) |
+| Ref1 | 0 | Do not populate |
+| TP1, TP9, TP10 | 3 | Red test points Keystone 5010 |
+| TP2 | 1 | Black test point Keystone 5011 |
+| TP3-TP8 | 6 | White test points Keystone 5012 |
+| U1 | 1 | 2-/4-channel, I 2 C, 7-bit sink/ source current DAC (10 TDFN-EP*) Maxim DS4424N+ |
+| U20 | 1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO |
+| U21 | 1 | 50mA to 600mA programmable current-limit switch (6 SOT23) Maxim MAX4995AAUT+ |
+| U22 | 1 | 500mA low-noise LDO regulator 8 TDFN-EP*) Maxim MAX8902BATA+ |
+| X1 | 1 | 48MHz, 3.3V oscillator, 3.2mm x 2.5mm SMD AVX KC3225A48.0000C30E00 |
 
 │
 
@@ -210,8 +210,8 @@ Figure 4. DS4244 EV Kit PCB Layout-Bottom
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS4424EVKIT# | EV Kit |
 
 # Denotes an RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
@@ -220,9 +220,9 @@ Figure 4. DS4244 EV Kit PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

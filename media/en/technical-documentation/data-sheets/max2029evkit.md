@@ -115,17 +115,17 @@ The MAX2029 evaluation board can be a guide for the board layout. Pay close atte
 
 ## Component List
 
-| PART                          |   QTY | DESCRIPTION                                                           |
-|-------------------------------|-------|-----------------------------------------------------------------------|
-| C1, C2, C7, C8, C10, C11, C12 |     7 | 82pF ±5% 50V C0G CER CAP (0603) Murata: GRM1885C1H820J                |
-| C3, C6, C9                    |     3 | 0.01µF ±10% 50V X7R CER CAP (0603) Murata: GRM188R71H103K             |
-| C5                            |     1 | 3.3pF ±0.1pF 50V C0G CER CAP (0603) Murata: GRM1885C1H3R3B            |
-| C4                            |     0 | Not Installed                                                         |
-| L1                            |     0 | Not Installed                                                         |
-| R1                            |     1 | 523Ω ± 1% Resistor (0603) Any, Lead-free only                         |
-| R2                            |     1 | 47kΩ ± 5% Resistor (0603) Any, Lead-free only                         |
-| J1, J2, J3, J4                |     4 | PCB Edge Mount SMARF Connector (Flat tab launch) Johnson: 142-0741-85 |
-| T1                            |     1 | 1:1 Transformer (50:50) M/A-COM: MABAES0029                           |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C7, C8, C10, C11, C12 | 7 | 82pF ±5% 50V C0G CER CAP (0603) Murata: GRM1885C1H820J |
+| C3, C6, C9 | 3 | 0.01µF ±10% 50V X7R CER CAP (0603) Murata: GRM188R71H103K |
+| C5 | 1 | 3.3pF ±0.1pF 50V C0G CER CAP (0603) Murata: GRM1885C1H3R3B |
+| C4 | 0 | Not Installed |
+| L1 | 0 | Not Installed |
+| R1 | 1 | 523Ω ± 1% Resistor (0603) Any, Lead-free only |
+| R2 | 1 | 47kΩ ± 5% Resistor (0603) Any, Lead-free only |
+| J1, J2, J3, J4 | 4 | PCB Edge Mount SMARF Connector (Flat tab launch) Johnson: 142-0741-85 |
+| T1 | 1 | 1:1 Transformer (50:50) M/A-COM: MABAES0029 |
 
 ground plane on the PC board. Alternatively, the EP can be connected to an internal or bottom-side ground plane using an array of plated vias directly below the EP. The MAX2029 EV kit uses nine evenly spaced 0.016in diameter, plated-through holes to connect the EP to the lower ground planes.
 
@@ -137,20 +137,20 @@ The  RF,  LO,  and  IF  ports  are  broadband  matched,  so there is no need to 
 
 The DC current of the device can be lowered if reduced performance  is  acceptable.  Reducing  the  current  is accomplished  by  increasing  the  value  of  R1.  Doubling the value of R1 reduces the DC current approximately by half. Approximately 10% of the overall IC current is used for  basic  operation  of  the  device  (R1  set  at  523Ω)  and cannot be reduced.
 
-| PART   |   QTY | DESCRIPTION                                                                                                                                                                                                                      |
-|--------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| U1     |     1 | Active Mixer IC (5x5mm QFN20 exp paddle) Maxim: MAX2029ETP+ NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR WHICH REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN |
-| TP1    |     1 | Large Test Point for 0.062' PCB (Red) Kobiconn: 151-107-RC Mouser: 151-107-R                                                                                                                                                     |
-| TP2    |     1 | Large Test Point for 0.062' PCB (Black) Kobiconn: 151-103-RC Mouser: 151-103-RC                                                                                                                                                  |
-| TP3    |     1 | Large Test Point for 0.062' PCB (White) Kobiconn: 151-101-RC Mouser: 151-101-R                                                                                                                                                   |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Active Mixer IC (5x5mm QFN20 exp paddle) Maxim: MAX2029ETP+ NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR WHICH REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN |
+| TP1 | 1 | Large Test Point for 0.062' PCB (Red) Kobiconn: 151-107-RC Mouser: 151-107-R |
+| TP2 | 1 | Large Test Point for 0.062' PCB (Black) Kobiconn: 151-103-RC Mouser: 151-103-RC |
+| TP3 | 1 | Large Test Point for 0.062' PCB (White) Kobiconn: 151-101-RC Mouser: 151-101-R |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE                   |
-|------------|--------------|---------------------------|
-| Johnson    | 507-833-8822 | www.johnsoncomponents.com |
-| M/A-Com    | 800-366-2266 | www.macom.com             |
-| Murata     | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| M/A-Com | 800-366-2266 | www.macom.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 Note:
 
@@ -158,8 +158,8 @@ Indicate that you are using the MAX2029 when contacting these component supplier
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2029EVKIT# | EV KIT |
 
 Evaluates: MAX2029
@@ -218,9 +218,9 @@ MAX2029 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

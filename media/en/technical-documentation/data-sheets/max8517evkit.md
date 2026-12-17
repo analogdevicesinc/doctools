@@ -7,11 +7,11 @@ The EV kit can also be used to evaluate the MAX8518, which features a POR output
 
 Although the EV kit is optimized for 1A output current, the part is capable of supporting up to 1.6A output current (limited by power dissipation and dropout).
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K Murata GRM188R60J105K  |
-| C2            |     1 | 4.7µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475K Murata GRM31CR71C475K |
-| JU1           |     1 | 3-pin header                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K Murata GRM188R60J105K |
+| C2 | 1 | 4.7µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475K Murata GRM31CR71C475K |
+| JU1 | 1 | 3-pin header |
 
 <!-- image -->
 
@@ -27,28 +27,28 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8517EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                  |
-|---------------|-------|----------------------------------------------|
-| R1            |     1 | 698 Ω ±1% resistor (0603)                    |
-| R2            |     1 | 499 Ω ±1% resistor (0603)                    |
-| R3            |     1 | Not installed, resistor (0603)               |
-| R4            |     1 | 100k Ω ±5% resistor (0603)                   |
-| U1            |     1 | LDO regulator (10 µMAX ® ) Maxim MAX8517EUB+ |
-| -             |     1 | Shunts                                       |
-| -             |     1 | PCB: MAX8517 Evaluation Kit+                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 698 Ω ±1% resistor (0603) |
+| R2 | 1 | 499 Ω ±1% resistor (0603) |
+| R3 | 1 | Not installed, resistor (0603) |
+| R4 | 1 | 100k Ω ±5% resistor (0603) |
+| U1 | 1 | LDO regulator (10 µMAX ® ) Maxim MAX8517EUB+ |
+| - | 1 | Shunts |
+| - | 1 | PCB: MAX8517 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8516, MAX8517, or MAX8518 when contacting these component suppliers.
 
@@ -94,10 +94,10 @@ where VFB is 0.5V. Choose R2 &lt; 1k Ω to optimize quiescent current, accuracy,
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | EN PIN           | MODE             |
-|------------------|------------------|------------------|
-| 1-2*             | Connected to IN  | Normal operation |
-| 2-3              | Connected to GND | Shutdown mode    |
+| SHUNT POSITION | EN PIN | MODE |
+| - | - | - |
+| 1-2* | Connected to IN | Normal operation |
+| 2-3 | Connected to GND | Shutdown mode |
 
 ## Shutdown Mode
 

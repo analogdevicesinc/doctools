@@ -3,21 +3,21 @@
 
 The MAX7456 evaluation kit (EV kit) is a fully assembled and tested printed-circuit board (PCB) that evaluates the MAX7456 single-channel monochrome on-screen display (OSD) with integrated video driver. The EV kit includes a stand-alone NTSC/PAL demo mode (no PC required) that demonstrates the OSD capabilities of the MAX7456. The Windows ® -based MAX7456 EV kit software can be used to create display memory files and character memory files, and uploads their contents into the MAX7456's memory. The EV kit software also allows easy manipulation of all the MAX7456's functions.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                              |
-|-----------------|-------|----------------------------------------------------------|
-| C1              |     1 | 100µF ±20%, 6.3V X5R capacitor (1210) TDK C3225X5R0J107M |
-| C2              |     1 | 22µF ±10%, 6.3V X5R capacitor (0805) TDK C2012X5R0J226K  |
-| C3, C4, C5      |     3 | 10µF ±20%, 10V X5R capacitors (1206) TDK C3216X5R1A106M  |
-| C6              |     1 | 4.7µF ±10%, 6.3V X5R capacitor (0603) TDK C1608X5R0J475K |
-| C7-C18          |    12 | 0.1µF ±10%, 10V X5R capacitors (0402) TDK C1005X5R1A104K |
-| C19, C20        |     2 | 10pF ±5%, 50V C0G capacitors (0402) TDK C1005C0G1H100J   |
-| D1              |     1 | Green LED                                                |
-| J1              |     0 | Not installed (2 x 5-pin header)                         |
-| J2              |     0 | Not installed (2 x 4-pin header)                         |
-| JU1, JU2        |     2 | 3-pin headers                                            |
-| JU3             |     1 | 4-pin header                                             |
-| CVBSIN, CVBSOUT |     2 | Female R/A BNCs A/D Electronics 591-071-00               |
-| P1              |     1 | Female DB9                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100µF ±20%, 6.3V X5R capacitor (1210) TDK C3225X5R0J107M |
+| C2 | 1 | 22µF ±10%, 6.3V X5R capacitor (0805) TDK C2012X5R0J226K |
+| C3, C4, C5 | 3 | 10µF ±20%, 10V X5R capacitors (1206) TDK C3216X5R1A106M |
+| C6 | 1 | 4.7µF ±10%, 6.3V X5R capacitor (0603) TDK C1608X5R0J475K |
+| C7-C18 | 12 | 0.1µF ±10%, 10V X5R capacitors (0402) TDK C1005X5R1A104K |
+| C19, C20 | 2 | 10pF ±5%, 50V C0G capacitors (0402) TDK C1005C0G1H100J |
+| D1 | 1 | Green LED |
+| J1 | 0 | Not installed (2 x 5-pin header) |
+| J2 | 0 | Not installed (2 x 4-pin header) |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 1 | 4-pin header |
+| CVBSIN, CVBSOUT | 2 | Female R/A BNCs A/D Electronics 591-071-00 |
+| P1 | 1 | Female DB9 |
 
 Windows is a registered trademark of Microsoft Corp. µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -29,33 +29,33 @@ Windows is a registered trademark of Microsoft Corp. µMAX is a registered trade
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
-| MAX7456EVKIT  | EV Kit |
+| PART | TYPE |
+| - | - |
+| MAX7456EVKIT | EV Kit |
 | MAX7456EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| R1, R2        |     2 | 75 Ω ±1% resistors (0603)                                                |
-| R3, R4, R5    |     3 | 1k Ω ±5% resistors (0402)                                                |
-| R6            |     1 | 100k Ω ±5% resistor (0402)                                               |
-| R7            |     1 | 470 Ω ±5% resistor (0603)                                                |
-| S1            |     1 | SPST switch E-Switch EG1218                                              |
-| S2            |     1 | Momentary switch Omron B3F-1000                                          |
-| TP1           |     1 | Not installed (test point)                                               |
-| U1            |     1 | Single-channel OSD MAX7456EUI+ (28-pin TSSOP EP)                         |
-| U2            |     1 | Low-power microcontroller (µC) MAXQ2000-RAX+ (68-pin QFN-EP 10mm x 10mm) |
-| U3            |     1 | Level translator MAX3002EUP+ (20-pin TSSOP)                              |
-| U4            |     1 | 2.5V LDO linear regulator MAX8881EUT25+ (6-pin SOT23)                    |
-| U5            |     1 | RS-232 transceiver MAX3311EUB+ (10-pin µMAX ® )                          |
-| Y1            |     1 | 27MHz crystal Citizen HC49US27.000MABJU                                  |
-| Y2            |     1 | 20MHz crystal Citizen HC49US20.000MABJU                                  |
-| -             |     1 | DB9 I/O extension cable                                                  |
-| -             |     2 | Shunts                                                                   |
-| -             |     4 | Bumps                                                                    |
-| -             |     1 | PCB: MAX7456 Evaluation Kit+                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 75 Ω ±1% resistors (0603) |
+| R3, R4, R5 | 3 | 1k Ω ±5% resistors (0402) |
+| R6 | 1 | 100k Ω ±5% resistor (0402) |
+| R7 | 1 | 470 Ω ±5% resistor (0603) |
+| S1 | 1 | SPST switch E-Switch EG1218 |
+| S2 | 1 | Momentary switch Omron B3F-1000 |
+| TP1 | 1 | Not installed (test point) |
+| U1 | 1 | Single-channel OSD MAX7456EUI+ (28-pin TSSOP EP) |
+| U2 | 1 | Low-power microcontroller (µC) MAXQ2000-RAX+ (68-pin QFN-EP 10mm x 10mm) |
+| U3 | 1 | Level translator MAX3002EUP+ (20-pin TSSOP) |
+| U4 | 1 | 2.5V LDO linear regulator MAX8881EUT25+ (6-pin SOT23) |
+| U5 | 1 | RS-232 transceiver MAX3311EUB+ (10-pin µMAX ® ) |
+| Y1 | 1 | 27MHz crystal Citizen HC49US27.000MABJU |
+| Y2 | 1 | 20MHz crystal Citizen HC49US20.000MABJU |
+| - | 1 | DB9 I/O extension cable |
+| - | 2 | Shunts |
+| - | 4 | Bumps |
+| - | 1 | PCB: MAX7456 Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,10 +69,10 @@ Windows is a registered trademark of Microsoft Corp. µMAX is a registered trade
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE                |
-|-----------------------------|--------------|------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Citizen America Corporation | 949-428-3700 | www.citizencrystal.com |
-| TDK                         | 847-803-6100 | www.component.tdk.com  |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX7456 when contacting these component suppliers
 
@@ -156,12 +156,12 @@ On the EV kit, the MAXQ2000 µC supplies the master SPI interface to the MAX7456
 
 ## Table 1. Master SPI Interface Lines
 
-| INTERFACE   | PIN   |
-|-------------|-------|
-| MISO        | J2-2  |
-| SCLK        | J2-4  |
-| MOSI        | J2-6  |
-| CS          | J2-8  |
+| INTERFACE | PIN |
+| - | - |
+| MISO | J2-2 |
+| SCLK | J2-4 |
+| MOSI | J2-6 |
+| CS | J2-8 |
 
 SPI is a trademark of Motorola, Inc.
 
@@ -191,12 +191,12 @@ To use the EV kit board as the master SPI interface for a  different  MAX7456 th
 
 ## Table 2. Slave SPI Interface Lines
 
-| INTERFACE   | PIN   |
-|-------------|-------|
-| SDOUT       | J2-1  |
-| SCLK        | J2-3  |
-| SDIN        | J2-5  |
-| CS          | J2-7  |
+| INTERFACE | PIN |
+| - | - |
+| SDOUT | J2-1 |
+| SCLK | J2-3 |
+| SDIN | J2-5 |
+| CS | J2-7 |
 
 ## Demo Mode
 
@@ -234,17 +234,17 @@ If  the Options|Poll Status Register menu item is checked, the MAX7456 status re
 
 ## Table 3. PVDD Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                   |
-|----------|------------------|-------------------------------|
-| JU1      | 1-2              | Supply PVDD from the PVDD pad |
-| JU1      | 2-3*             | Supply PVDD from the DVDD pad |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Supply PVDD from the PVDD pad |
+| JU1 | 2-3* | Supply PVDD from the DVDD pad |
 
 ## Table 4. AVDD Select
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                   |
-|----------|------------------|-------------------------------|
-| JU2      | 1-2              | Supply AVDD from the AVDD pad |
-| JU2      | 2-3*             | Supply AVDD from the DVDD pad |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2 | Supply AVDD from the AVDD pad |
+| JU2 | 2-3* | Supply AVDD from the DVDD pad |
 
 * Default configuration
 
@@ -358,10 +358,10 @@ Figure 12. MAX7456 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | REVISION DESCRIPTION                                                                  | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/07            | Initial release                                                                       | -               |
-|                 1 | 11/07           | Added MAX7456EVKIT to ordering info and changed component U3 from MAX3007 to MAX3002. | 1, 3, 10        |
+| REVISION NUMBER | REVISION DATE | REVISION DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/07 | Initial release | - |
+| 1 | 11/07 | Added MAX7456EVKIT to ordering info and changed component U3 from MAX3007 to MAX3002. | 1, 3, 10 |
 
 14
 

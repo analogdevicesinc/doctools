@@ -9,14 +9,14 @@
 
 The  MAX17501H  EV  kit  provides  a  proven  design  to evaluate  the  MAX17501H  high-efficiency,  high-voltage, synchronous  step-down  DC-DC  converter  in  a  TDFN package.  The  EV  kit  uses  the  MAX17501H  device  to generate 2.5V at load currents up to 500mA from a 4.5V to 60V input supply. The MAX17501H features a forcedPWM control scheme that provides constant switchingfrequency operation at all load and line conditions.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     1 | 2.2 F F Q 10%, 100V X7R ceramic capacitor (1210) Murata GRM32ER72A225K |
-| C2            |     1 | 1 F F Q 10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K   |
-| C3            |     1 | 6800pF Q 10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E682K   |
-| C4            |     1 | 22 F F Q 10%, 10V X7R ceramic capacitor (1210) Murata GRM32ER71A226K   |
-| C5            |     1 | 2200pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H222K   |
-| C7            |     1 | 33 F F 80V aluminum electrolytic (D = 8mm) Panasonic EEEFK1K330P       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2 F F Q 10%, 100V X7R ceramic capacitor (1210) Murata GRM32ER72A225K |
+| C2 | 1 | 1 F F Q 10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K |
+| C3 | 1 | 6800pF Q 10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E682K |
+| C4 | 1 | 22 F F Q 10%, 10V X7R ceramic capacitor (1210) Murata GRM32ER71A226K |
+| C5 | 1 | 2200pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H222K |
+| C7 | 1 | 33 F F 80V aluminum electrolytic (D = 8mm) Panasonic EEEFK1K330P |
 
 ## Features
 
@@ -37,21 +37,21 @@ Ordering Information appears at end of data sheet.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C9            |     1 | 47pF Q 10%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H470J |
-| JU1           |     1 | 3-pin header                                                       |
-| L1            |     1 | 47 F H, 1.2A inductor (6mm x 6mm x 3.5mm) Coilcraft LPS6235-473ML  |
-| R1            |     1 | 3.32M I Q 1% resistor (0402)                                       |
-| R2            |     1 | 1M I Q 1% resistor (0402)                                          |
-| R3            |     1 | 20k I Q 1% resistor (0402)                                         |
-| R4            |     1 | 69.8k I Q 1% resistor (0402)                                       |
-| R5            |     1 | 39.2k I Q 1% resistor (0402)                                       |
-| R6            |     1 | 10k I Q 1% resistor (0402)                                         |
-| TP1, TP2      |     0 | Not installed, test points                                         |
-| U1            |     1 | Buck converter (10 TDFN-EP*) Maxim MAX17501HATB+                   |
-| -             |     1 | Shunt                                                              |
-| -             |     1 | PCB: MAX17501HT EVALUATION KIT                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9 | 1 | 47pF Q 10%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H470J |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 47 F H, 1.2A inductor (6mm x 6mm x 3.5mm) Coilcraft LPS6235-473ML |
+| R1 | 1 | 3.32M I Q 1% resistor (0402) |
+| R2 | 1 | 1M I Q 1% resistor (0402) |
+| R3 | 1 | 20k I Q 1% resistor (0402) |
+| R4 | 1 | 69.8k I Q 1% resistor (0402) |
+| R5 | 1 | 39.2k I Q 1% resistor (0402) |
+| R6 | 1 | 10k I Q 1% resistor (0402) |
+| TP1, TP2 | 0 | Not installed, test points |
+| U1 | 1 | Buck converter (10 TDFN-EP*) Maxim MAX17501HATB+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX17501HT EVALUATION KIT |
 
 ## MAX17501H Evaluation Kit
 
@@ -59,11 +59,11 @@ Ordering Information appears at end of data sheet.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17501 when contacting these component suppliers.
 
@@ -143,11 +143,11 @@ Calculate R5 as follows:
 
 Table 1. Regulator Enable (EN/UVLO) Jumper JU1 Description
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17501_ OUTPUT                                               |
-|------------------|------------------------------------------------------------|----------------------------------------------------------------|
-| 1-2*             | Connected to IN                                            | Enabled                                                        |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
-| 2-3              | Connected to GND                                           | Disabled                                                       |
+| SHUNT POSITION | EN/UVLO PIN | MAX17501_ OUTPUT |
+| - | - | - |
+| 1-2* | Connected to IN | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
+| 2-3 | Connected to GND | Disabled |
 
 ## MAX17501H Evaluation Kit
 
@@ -217,8 +217,8 @@ Figure 11. MAX17501H EV Kit PCB Layout-Bottom Solder Mask
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17501HTEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -229,9 +229,9 @@ Figure 11. MAX17501H EV Kit PCB Layout-Bottom Solder Mask
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/12           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/12 | Initial release | - |
 
 <!-- image -->
 

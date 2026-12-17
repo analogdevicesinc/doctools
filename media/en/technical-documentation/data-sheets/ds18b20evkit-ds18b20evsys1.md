@@ -60,20 +60,20 @@ The main window of the DS18B20 EV system software contains controls to evaluate 
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                               |
-|----------|------------------|-------------------------------------------------------------------------------------------|
-| J2       | Not installed    | Disconnects J1-4 from SCL of the DS2482. External 1-wire option only.                     |
-| J2       | Installed*       | Connects J1-4 to SCL of the DS2482. External I 2 C option only.                           |
-| J3       | 1-2*             | Connects J1-3 to SDApin of the DS2482. External I 2 C option only.                        |
-| J3       | 1-3              | Connects J1-3 to DQ pin of the DS18B20. External 1-wire option only.                      |
-| J4       | Not installed*   | Disconnects IO pin of the DS2482 from DQ pin of the DS18B20. External 1-wire option only. |
-| J4       | Installed        | Connects IO pin of the DS2482 to DQ pin of the DS18B20. External I 2 C option only.       |
-| J5       | 1-2              | Connects AD0 address pin of the DS2482 to V DD .                                          |
-| J5       | 1-3*             | Controls AD0 address pin of the DS2482 through GUI.                                       |
-| J5       | 1-4              | Connects AD0 address pin of the DS2482 to GND.                                            |
-| J6       | 1-2              | Connects AD1 address pin of the DS2482 to V DD .                                          |
-| J6       | 1-3*             | Controls AD1 address pin of the DS2482 through GUI.                                       |
-| J6       | 1-4              | Connects AD1 address pin of the DS2482 to GND.                                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J2 | Not installed | Disconnects J1-4 from SCL of the DS2482. External 1-wire option only. |
+| J2 | Installed* | Connects J1-4 to SCL of the DS2482. External I 2 C option only. |
+| J3 | 1-2* | Connects J1-3 to SDApin of the DS2482. External I 2 C option only. |
+| J3 | 1-3 | Connects J1-3 to DQ pin of the DS18B20. External 1-wire option only. |
+| J4 | Not installed* | Disconnects IO pin of the DS2482 from DQ pin of the DS18B20. External 1-wire option only. |
+| J4 | Installed | Connects IO pin of the DS2482 to DQ pin of the DS18B20. External I 2 C option only. |
+| J5 | 1-2 | Connects AD0 address pin of the DS2482 to V DD . |
+| J5 | 1-3* | Controls AD0 address pin of the DS2482 through GUI. |
+| J5 | 1-4 | Connects AD0 address pin of the DS2482 to GND. |
+| J6 | 1-2 | Connects AD1 address pin of the DS2482 to V DD . |
+| J6 | 1-3* | Controls AD1 address pin of the DS2482 through GUI. |
+| J6 | 1-4 | Connects AD1 address pin of the DS2482 to GND. |
 
 * Default Position
 
@@ -131,43 +131,43 @@ Figure 1. DS18B20 EV System Main Window
 
 ## Ordering Information
 
-| PART           | TYPE          |
-|----------------|---------------|
-| DS18B20EVSYS1# | EV System     |
-| DS18B20EVKIT#  | EV Kit        |
-| USB2PMB2#      | Adapter Board |
+| PART | TYPE |
+| - | - |
+| DS18B20EVSYS1# | EV System |
+| DS18B20EVKIT# | EV Kit |
+| USB2PMB2# | Adapter Board |
 
 │
 
 ## DS18B20 EV System Bill of Materials
 
-| ITEM   |   QTY | REF DES                | MFG PART #                                              | MANUFACTURER              | VALUE             | DESCRIPTION                                                                                                                                                                       |
-|--------|-------|------------------------|---------------------------------------------------------|---------------------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1      |     5 | DQ, AD0, AD1, SCL, SDA | 5007 KEYSTONE                                           | 5007 KEYSTONE             | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-| 2      |     2 | C1, C2                 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AE | MURATA; TDK               | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                                                                                  |
-| 3      |     1 | GND                    | 5006 KEYSTONE                                           | 5006 KEYSTONE             | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-| 4      |     1 | J1                     | TSW-106-08-S-S-RA                                       | SAMTEC                    | TSW-106-08-S-S-RA | CONNECTOR; MALE; THROUGH HOLE; 0.025 INCH SQUARE POST HEADER; RIGHT ANGLE; 6PINS                                                                                                  |
-| 5      |     2 | J2, J4                 | PCC02SAAN                                               | SULLINS                   | PCC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                                                                          |
-| 6      |     1 | J3                     | PCC03SAAN                                               | SULLINS                   | PCC03SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                                                                          |
-| 7      |     2 | J5, J6                 | PEC04SAAN                                               | SULLINS ELECTRONICS CORP. | PEC04SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                                                                                         |
-| 8      |     3 | R1-R3                  | CRCW06034K70FK                                          | VISHAY DALE               | 4.7K              | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                               |
-| 9      |     5 | SU1-SU5                | STC02SYAN                                               | SULLINS ELECTRONICS CORP. | STC02SYAN         | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                                                           |
-| 10     |     1 | U1                     | DS18B20U                                                | MAXIM                     | DS18B20U          | IC; DTHM; PROGRAMMABLE RESOLUTION 1-WIRE DIGITAL THERMOMETER; USOP8                                                                                                               |
-| 11     |     1 | U2                     | DS2482S-100+                                            | MAXIM                     | DS2482S-100+      | IC; INFC; SINGLE-CHANNEL 1-WIRE MASTER; NSOIC8                                                                                                                                    |
-| 12     |     1 | VDD                    | 5005 KEYSTONE                                           | 5005 KEYSTONE             | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN                      |
-| 13     |     1 |                        | EPCBDS18B20                                             | MAXDS18B20                | MAXIM             | PCB                                                                                                                                                                               |
-| TOTAL  |    26 |                        |                                                         |                           |                   |                                                                                                                                                                                   |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 5 | DQ, AD0, AD1, SCL, SDA | 5007 KEYSTONE | 5007 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 2 | 2 | C1, C2 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AE | MURATA; TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |
+| 3 | 1 | GND | 5006 KEYSTONE | 5006 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 4 | 1 | J1 | TSW-106-08-S-S-RA | SAMTEC | TSW-106-08-S-S-RA | CONNECTOR; MALE; THROUGH HOLE; 0.025 INCH SQUARE POST HEADER; RIGHT ANGLE; 6PINS |
+| 5 | 2 | J2, J4 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 6 | 1 | J3 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 7 | 2 | J5, J6 | PEC04SAAN | SULLINS ELECTRONICS CORP. | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| 8 | 3 | R1-R3 | CRCW06034K70FK | VISHAY DALE | 4.7K | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM |
+| 9 | 5 | SU1-SU5 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 10 | 1 | U1 | DS18B20U | MAXIM | DS18B20U | IC; DTHM; PROGRAMMABLE RESOLUTION 1-WIRE DIGITAL THERMOMETER; USOP8 |
+| 11 | 1 | U2 | DS2482S-100+ | MAXIM | DS2482S-100+ | IC; INFC; SINGLE-CHANNEL 1-WIRE MASTER; NSOIC8 |
+| 12 | 1 | VDD | 5005 KEYSTONE | 5005 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |
+| 13 | 1 |  | EPCBDS18B20 | MAXDS18B20 | MAXIM | PCB |
+| TOTAL | 26 |  |  |  |  |  |
 
 PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)
 
-| ITEM   |   QTY | REF DES   | MFG PART #    | MANUFACTURER   | VALUE   | DESCRIPTION                                                |
-|--------|-------|-----------|---------------|----------------|---------|------------------------------------------------------------|
-| 1      |     1 | PACKOUT   | 88-00711-SML  | N/A            | ?       | BOX;SMALL BROWN 9 3/16X7X1 1/4 - PACKOUT                   |
-| 2      |     1 | PACKOUT   | 87-02162-00   | N/A            | ?       | ESD BAG;BAG;STATIC SHIELD ZIP 4inX6in;W/ESD LOGO - PACKOUT |
-| 3      |     1 | PACKOUT   | 85-MAXKIT-PNK | N/A            | ?       | PINK FOAM;FOAM;ANTI-STATIC PE 12inX12inX5MM - PACKOUT      |
-| 4      |     1 | PACKOUT   | EVINSERT      | N/A            | ?       | WEB INSTRUCTIONS FOR MAXIM DATA SHEET                      |
-| 5      |     1 | PACKOUT   | 85-84003-006  | N/A            | ?       | LABEL(EV KIT BOX) - PACKOUT                                |
-| TOTAL  |     5 |           |               |                |         |                                                            |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 1 | PACKOUT | 88-00711-SML | N/A | ? | BOX;SMALL BROWN 9 3/16X7X1 1/4 - PACKOUT |
+| 2 | 1 | PACKOUT | 87-02162-00 | N/A | ? | ESD BAG;BAG;STATIC SHIELD ZIP 4inX6in;W/ESD LOGO - PACKOUT |
+| 3 | 1 | PACKOUT | 85-MAXKIT-PNK | N/A | ? | PINK FOAM;FOAM;ANTI-STATIC PE 12inX12inX5MM - PACKOUT |
+| 4 | 1 | PACKOUT | EVINSERT | N/A | ? | WEB INSTRUCTIONS FOR MAXIM DATA SHEET |
+| 5 | 1 | PACKOUT | 85-84003-006 | N/A | ? | LABEL(EV KIT BOX) - PACKOUT |
+| TOTAL | 5 |  |  |  |  |  |
 
 Evaluates: DS18B20
 
@@ -203,9 +203,9 @@ DS18B20 EV System-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

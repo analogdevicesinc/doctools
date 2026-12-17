@@ -91,21 +91,21 @@ The EV kit includes a jumper (JU3) to select the mode of operation of the conver
 
 ## Table 1. Converter EN/UVLO Jumpers (JU1, JU2) Settings
 
-| SHUNT POSITION   | SHUNT POSITION   |                                                  |                     |
-|------------------|------------------|--------------------------------------------------|---------------------|
-| JU1              | JU2              | EN/UVLO PIN                                      | OUTPUT              |
-| 1-2              | Open             | Connected to VIN                                 | Enabled             |
-| Open             | 1-2              | Connected to GND                                 | Disabled            |
-| 1-2*             | 1-2*             | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 6V |
+| SHUNT POSITION | SHUNT POSITION |  |  |
+| - | - | - | - |
+| JU1 | JU2 | EN/UVLO PIN | OUTPUT |
+| 1-2 | Open | Connected to VIN | Enabled |
+| Open | 1-2 | Connected to GND | Disabled |
+| 1-2* | 1-2* | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 6V |
 
 * Default position.
 
 ## Table 2. Mode Selection Jumper (JU3) Settings
 
-| SHUNT POSITION   | MODE PIN         | MODE OF OPERATION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to GND | Forced PWM          |
-| Open*            | Unconnected      | PFM                 |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | Forced PWM |
+| Open* | Unconnected | PFM |
 
 * Default position.
 
@@ -169,12 +169,12 @@ The MAX17552AEVKIT# EV kit PCB layout provides an optional  electrolytic  capaci
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Coilcraft       | www.coilcraft.com |
-| Murata Americas | www.murata.com    |
-| Panasonic       | www.panasonic.com |
-| TDK corp.       | www.tdk.com       |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Panasonic | www.panasonic.com |
+| TDK corp. | www.tdk.com |
 
 Evaluates: MAX17552A (TDFN) in
 
@@ -182,8 +182,8 @@ Evaluates: MAX17552A (TDFN) in
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17552AEVKIT# | EV Kit |
 
 # Denotes RoHS compliance
@@ -192,30 +192,30 @@ Note: Indicate that you are using the MAX17552AATB when contacting these compone
 
 ## MAX17552A 5V EV Kit (TDFN) Bill of Materials
 
-|   S.No | DESIGNATOR   | DESCRIPTION                                                                                                                  |   QTY | MANUFACTURER PART NUMBER       |
-|--------|--------------|------------------------------------------------------------------------------------------------------------------------------|-------|--------------------------------|
-|      1 | C1           | 22μF, 100V Electrolytic Capacitor (8.3mm x 8.3mm)                                                                            |     1 | PANASONIC EEVFK2A220P          |
-|      2 | C2           | 1µF±10%; 100V; X7R; Ceramic Capacitor (1206)                                                                                 |     1 | TDK C3216X7R2A105K160AA        |
-|      3 | C3           | 10µF±10%; 25V; X7R; Ceramic Capacitor (1206)                                                                                 |     1 | TDK C3216X7R1E106K160AB        |
-|      4 | C5           | 0.22µF±10%; 16V; X7R; Ceramic Capacitor (0402)                                                                               |     1 | MURATA GRM155R71C224KA12       |
-|      5 | JU1-JU3      | 2-Pin Headers                                                                                                                |     3 | SAMTEC TSW-102-07-T-S          |
-|      6 | L1           | 220µH±20%; IRMS = 0.235A; Inductor (4.8mmx4.8mm)                                                                             |     1 | COILCRAFT LPS5030-224MR        |
-|      7 | R1           | 3.01MΩ ±1%; 0.063W, Resistor (0402)                                                                                          |     1 |                                |
-|      8 | R2           | 787kΩ ±1%; 0.063W, Resistor (0402)                                                                                           |     1 |                                |
-|      9 | R3           | 191kΩ ±1%; 0.063W, Resistor (0402)                                                                                           |     1 |                                |
-|     10 | R4           | 261kΩ ±1%; 0.063W, Resistor (0402)                                                                                           |     1 |                                |
-|     11 | R5           | 49.9kΩ ±1%; 0.063W, Resistor (0402)                                                                                          |     1 |                                |
-|     12 | R6           | 100kΩ ±1%; 0.063W, Resistor (0402)                                                                                           |     1 |                                |
-|     13 | R7           | 22.1Ω ±1%; 0.063W, Resistor (0402)                                                                                           |     1 |                                |
-|     14 | SU1-SU3      | Jumper Socket (2.54mm)                                                                                                       |     3 | SULLINS STC02SYAN              |
-|     15 | U1           | 60V, 100mA, ultra-small, highefficiency, synchronous step-down DC-DC converter with 22μA noload supply current (10 TDFN-EP*) |     1 | MAXIM INTEGRATED MAX17552AATB+ |
-|     16 | C4           | Open: Capacitor (0402)                                                                                                       |     0 |                                |
+| S.No | DESIGNATOR | DESCRIPTION | QTY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C1 | 22μF, 100V Electrolytic Capacitor (8.3mm x 8.3mm) | 1 | PANASONIC EEVFK2A220P |
+| 2 | C2 | 1µF±10%; 100V; X7R; Ceramic Capacitor (1206) | 1 | TDK C3216X7R2A105K160AA |
+| 3 | C3 | 10µF±10%; 25V; X7R; Ceramic Capacitor (1206) | 1 | TDK C3216X7R1E106K160AB |
+| 4 | C5 | 0.22µF±10%; 16V; X7R; Ceramic Capacitor (0402) | 1 | MURATA GRM155R71C224KA12 |
+| 5 | JU1-JU3 | 2-Pin Headers | 3 | SAMTEC TSW-102-07-T-S |
+| 6 | L1 | 220µH±20%; IRMS = 0.235A; Inductor (4.8mmx4.8mm) | 1 | COILCRAFT LPS5030-224MR |
+| 7 | R1 | 3.01MΩ ±1%; 0.063W, Resistor (0402) | 1 |  |
+| 8 | R2 | 787kΩ ±1%; 0.063W, Resistor (0402) | 1 |  |
+| 9 | R3 | 191kΩ ±1%; 0.063W, Resistor (0402) | 1 |  |
+| 10 | R4 | 261kΩ ±1%; 0.063W, Resistor (0402) | 1 |  |
+| 11 | R5 | 49.9kΩ ±1%; 0.063W, Resistor (0402) | 1 |  |
+| 12 | R6 | 100kΩ ±1%; 0.063W, Resistor (0402) | 1 |  |
+| 13 | R7 | 22.1Ω ±1%; 0.063W, Resistor (0402) | 1 |  |
+| 14 | SU1-SU3 | Jumper Socket (2.54mm) | 3 | SULLINS STC02SYAN |
+| 15 | U1 | 60V, 100mA, ultra-small, highefficiency, synchronous step-down DC-DC converter with 22μA noload supply current (10 TDFN-EP*) | 1 | MAXIM INTEGRATED MAX17552AATB+ |
+| 16 | C4 | Open: Capacitor (0402) | 0 |  |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| JU1, JU2               | 1-2                    |
-| JU3                    | Open                   |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1, JU2 | 1-2 |
+| JU3 | Open |
 
 │
 
@@ -243,10 +243,10 @@ MAX17552A 5V EV Kit (TDFN)-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                        | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/21            | Release for Market Intro                                                                                           | -               |
-|                 1 | 9/21            | Updated General Description , EV Kit Performance Report , Bill of Materials Title, and PCB Layout Diagram Captions | 1, 3-5, 7       |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/21 | Release for Market Intro | - |
+| 1 | 9/21 | Updated General Description , EV Kit Performance Report , Bill of Materials Title, and PCB Layout Diagram Captions | 1, 3-5, 7 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

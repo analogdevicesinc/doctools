@@ -5,24 +5,24 @@ The MAX8662 evaluation kit (EV kit) is a fully assembled and tested printed-circ
 
 Smart Power Selector is a trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                                                          |
-|----------------------|-------|----------------------------------------------------------------------------------------------------------------------|
-| C1, C4, C6, C10, C11 |     5 | 10µF ±10%, 16V X5R ceramic capacitors (0805) Taiyo Yuden EMK212BJ106KG                                               |
-| C2, C3               |     2 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM 155R61A104KA01 TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104KV |
-| C5_1, C5_2           |     2 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM219R60J106KE19                                               |
-| C7_1                 |     1 | 47µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ476MG-B                                             |
-| C7_2, C24            |     0 | Not installed, capacitors (0805)                                                                                     |
-| C8, C9, C13          |     3 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105KA93B Taiyo Yuden EMK107 BJ105KA                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C6, C10, C11 | 5 | 10µF ±10%, 16V X5R ceramic capacitors (0805) Taiyo Yuden EMK212BJ106KG |
+| C2, C3 | 2 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM 155R61A104KA01 TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104KV |
+| C5_1, C5_2 | 2 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM219R60J106KE19 |
+| C7_1 | 1 | 47µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ476MG-B |
+| C7_2, C24 | 0 | Not installed, capacitors (0805) |
+| C8, C9, C13 | 3 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105KA93B Taiyo Yuden EMK107 BJ105KA |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------|
-| C12           |     1 | 680pF ±10%, 50V X7R ceramic capacitor (0402) Murata GMD155R71H681KA                              |
-| C14           |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104KA93 Taiyo Yuden UMK107BJ104KA  |
-| C15           |     1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A224KE19                           |
-| C16           |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475KE19 Taiyo Yuden JMK107BJ475MA |
-| C17, C19      |     2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105KA01                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12 | 1 | 680pF ±10%, 50V X7R ceramic capacitor (0402) Murata GMD155R71H681KA |
+| C14 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104KA93 Taiyo Yuden UMK107BJ104KA |
+| C15 | 1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A224KE19 |
+| C16 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475KE19 Taiyo Yuden JMK107BJ475MA |
+| C17, C19 | 2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105KA01 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -44,66 +44,66 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE                           |
-|---------------|---------------|--------------------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8662EVKIT+ | 0°C to +70°C* | 48 Thin QFN-EP** (6mm x 6mm x 0.8mm) |
 
 ## MAX8662 Evaluation Kit
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                                                                      |
-|------------------------------------------|-------|--------------------------------------------------------------------------------------------------|
-| C18                                      |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM185R60J225KE26 Taiyo Yuden JMK107BJ225KA |
-| C20                                      |     1 | 4.7pF ±5%, 50V C0G ceramic capacitor (0402) Murata GJM1555C1H4R7BB01B                            |
-| C21                                      |     1 | 33pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1535C1H330JDD5                              |
-| C22, C25                                 |     0 | Not installed, capacitors (1210)                                                                 |
-| C23                                      |     1 | 10pF ±5%, 50V C0G ceramic capacitor (0402) Murata GJM1555C1H100JB01 TDK C1005C0G1H100D           |
-| C26                                      |     0 | Not installed, capacitor (0402)                                                                  |
-| C27, C28, C29                            |     3 | 0.068µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C683KA                           |
-| CEN , EN1-EN7, PEN1, PEN2, PWM, SL1, SL2 |    13 | 3-pin headers                                                                                    |
-| D1                                       |     1 | 30V, 200mA Schottky diode (SOD323) Central CMDSH2-3                                              |
-| D2-D8                                    |     7 | 30mA surface-mount WLEDs Nichia #NSCW215T                                                        |
-| D9, D10                                  |     2 | Green LEDs Agilent HSMG-C150                                                                     |
-| D11                                      |     1 | 75V, 250mA silicon switching diode (SOD523) Central CMOD4448                                     |
-| JU1, JU2, JU5-JU11                       |     9 | 2-pin headers                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM185R60J225KE26 Taiyo Yuden JMK107BJ225KA |
+| C20 | 1 | 4.7pF ±5%, 50V C0G ceramic capacitor (0402) Murata GJM1555C1H4R7BB01B |
+| C21 | 1 | 33pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1535C1H330JDD5 |
+| C22, C25 | 0 | Not installed, capacitors (1210) |
+| C23 | 1 | 10pF ±5%, 50V C0G ceramic capacitor (0402) Murata GJM1555C1H100JB01 TDK C1005C0G1H100D |
+| C26 | 0 | Not installed, capacitor (0402) |
+| C27, C28, C29 | 3 | 0.068µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C683KA |
+| CEN , EN1-EN7, PEN1, PEN2, PWM, SL1, SL2 | 13 | 3-pin headers |
+| D1 | 1 | 30V, 200mA Schottky diode (SOD323) Central CMDSH2-3 |
+| D2-D8 | 7 | 30mA surface-mount WLEDs Nichia #NSCW215T |
+| D9, D10 | 2 | Green LEDs Agilent HSMG-C150 |
+| D11 | 1 | 75V, 250mA silicon switching diode (SOD523) Central CMOD4448 |
+| JU1, JU2, JU5-JU11 | 9 | 2-pin headers |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| JU3           |     0 | Not installed, jumper (cut here-short)                                      |
-| JU4           |     0 | Not installed, jumper (cut here-open)                                       |
-| L1            |     1 | 3.3µH inductor TOKO DE2818C 1072AS-3R3M (1.6A, 50m Ω , 2.8mm x 3mmx1.8mm)   |
-| L2            |     1 | 4.7µH inductor TOKO DE2818C 1072AS-4R7M (1.3A, 70m Ω , 2.8mmx3mm x 1.8mm)   |
-| L3            |     1 | 22µH inductor Murata LQH32CN220K53 (250mA, 0.71 Ω , 3.2mm x 2.5mm x 1.55mm) |
-| R1, R7        |     2 | 2k Ω ±1% resistors (0805)                                                   |
-| R2            |     1 | 464k Ω ±1% resistor (0402)                                                  |
-| R3, R5, R12   |     3 | 200k Ω ±1% resistors (0402)                                                 |
-| R4            |     1 | 60.4k Ω ±1% resistor (0402)                                                 |
-| R6            |     1 | 10k Ω ±1% resistor (0805)                                                   |
-| R8            |     1 | 3k Ω ±1% resistor (0402)                                                    |
-| R9            |     1 | 7.87k Ω ±1% resistor (0402)                                                 |
-| R10           |     1 | 1.3M Ω ±1% resistor (0402)                                                  |
-| R11           |     1 | 100k Ω ±1% resistor (0402)                                                  |
-| R13           |     1 | 1k Ω resistor (0402)                                                        |
-| R14, R15, R16 |     0 | Not installed, resistors (0402)                                             |
-| R17           |     1 | 5.23k Ω ±1% resistor (0603)                                                 |
-| R18           |     1 | 4.64k Ω ±1% resistor (0603)                                                 |
-| R19, R20      |     2 | 6.04k Ω ±1% resistors (0402)                                                |
-| R21, R22      |     2 | 0 Ω resistors (0805)                                                        |
-| U1            |     1 | MAX8662ETM+ (48-pin thin QFN-EP, 6mmx6mmx0.8mm)                             |
-| -             |     1 | PCB: MAX8662 Evaluation Kit+                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3 | 0 | Not installed, jumper (cut here-short) |
+| JU4 | 0 | Not installed, jumper (cut here-open) |
+| L1 | 1 | 3.3µH inductor TOKO DE2818C 1072AS-3R3M (1.6A, 50m Ω , 2.8mm x 3mmx1.8mm) |
+| L2 | 1 | 4.7µH inductor TOKO DE2818C 1072AS-4R7M (1.3A, 70m Ω , 2.8mmx3mm x 1.8mm) |
+| L3 | 1 | 22µH inductor Murata LQH32CN220K53 (250mA, 0.71 Ω , 3.2mm x 2.5mm x 1.55mm) |
+| R1, R7 | 2 | 2k Ω ±1% resistors (0805) |
+| R2 | 1 | 464k Ω ±1% resistor (0402) |
+| R3, R5, R12 | 3 | 200k Ω ±1% resistors (0402) |
+| R4 | 1 | 60.4k Ω ±1% resistor (0402) |
+| R6 | 1 | 10k Ω ±1% resistor (0805) |
+| R8 | 1 | 3k Ω ±1% resistor (0402) |
+| R9 | 1 | 7.87k Ω ±1% resistor (0402) |
+| R10 | 1 | 1.3M Ω ±1% resistor (0402) |
+| R11 | 1 | 100k Ω ±1% resistor (0402) |
+| R13 | 1 | 1k Ω resistor (0402) |
+| R14, R15, R16 | 0 | Not installed, resistors (0402) |
+| R17 | 1 | 5.23k Ω ±1% resistor (0603) |
+| R18 | 1 | 4.64k Ω ±1% resistor (0603) |
+| R19, R20 | 2 | 6.04k Ω ±1% resistors (0402) |
+| R21, R22 | 2 | 0 Ω resistors (0805) |
+| U1 | 1 | MAX8662ETM+ (48-pin thin QFN-EP, 6mmx6mmx0.8mm) |
+| - | 1 | PCB: MAX8662 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Agilent Technologies  | 877-424-4536 | www.agilent.com       |
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com   |
-| Murata Mfg. Co., Ltd. | 814-237-1431 | www.murata.com        |
-| Nichia Corp.          | 248-349-9800 | www.nichia.com        |
-| Taiyo Yuden           | 847-925-0888 | www.yuden.co.jp       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
-| TOKO                  | 847-297-0070 | www.toko.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Agilent Technologies | 877-424-4536 | www.agilent.com |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Murata Mfg. Co., Ltd. | 814-237-1431 | www.murata.com |
+| Nichia Corp. | 248-349-9800 | www.nichia.com |
+| Taiyo Yuden | 847-925-0888 | www.yuden.co.jp |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.toko.com |
 
 Note:
 
@@ -158,16 +158,16 @@ Figure 1. Test Procedure Setup
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | POSITION     | POSITION     | POSITION                          |
-|----------|--------------|--------------|-----------------------------------|
-| JUMPER   | 1-2          | 2-3          | OPEN                              |
-| EN1      | Enable OUT1* | Disable OUT1 | Drive EN1 with an external source |
-| EN2      | Enable OUT2* | Disable OUT2 | Drive EN2 with an external source |
-| EN3      | Enable OUT3* | Disable OUT3 | Drive EN3 with an external source |
-| EN4      | Enable OUT4* | Disable OUT4 | Drive EN4 with an external source |
-| EN5      | Enable OUT5* | Disable OUT5 | Drive EN5 with an external source |
-| EN6      | Enable OUT6* | Disable OUT6 | Drive EN6 with an external source |
-| EN7      | Enable OUT7* | Disable OUT7 | Drive EN7 with an external source |
+| JUMPER | POSITION | POSITION | POSITION |
+| - | - | - | - |
+| JUMPER | 1-2 | 2-3 | OPEN |
+| EN1 | Enable OUT1* | Disable OUT1 | Drive EN1 with an external source |
+| EN2 | Enable OUT2* | Disable OUT2 | Drive EN2 with an external source |
+| EN3 | Enable OUT3* | Disable OUT3 | Drive EN3 with an external source |
+| EN4 | Enable OUT4* | Disable OUT4 | Drive EN4 with an external source |
+| EN5 | Enable OUT5* | Disable OUT5 | Drive EN5 with an external source |
+| EN6 | Enable OUT6* | Disable OUT6 | Drive EN6 with an external source |
+| EN7 | Enable OUT7* | Disable OUT7 | Drive EN7 with an external source |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -175,14 +175,14 @@ Figure 1. Test Procedure Setup
 
 ## Table 2. Default EV Kit Output Voltages and Maximum Currents
 
-| OUTPUT   |   VOLTAGE (V) |   MAXIMUM CURRENT (mA) |
-|----------|---------------|------------------------|
-| OUT1     |           3.3 |                   1200 |
-| OUT2     |           1.3 |                    900 |
-| OUT4     |           3.3 |                    500 |
-| OUT5     |           3.3 |                    150 |
-| OUT6     |           3.3 |                    300 |
-| OUT7     |           3.3 |                    150 |
+| OUTPUT | VOLTAGE (V) | MAXIMUM CURRENT (mA) |
+| - | - | - |
+| OUT1 | 3.3 | 1200 |
+| OUT2 | 1.3 | 900 |
+| OUT4 | 3.3 | 500 |
+| OUT5 | 3.3 | 150 |
+| OUT6 | 3.3 | 300 |
+| OUT7 | 3.3 | 150 |
 
 ## Detailed Description
 
@@ -198,17 +198,17 @@ SPS seamlessly distributes power between the external input, the battery, and th
 
 Table 3. SL1 and SL2 Output-Voltage Selection
 
-| SL1   | SL2   |   OUT4 (V) |   OUT5 (V) |   OUT6 (V) |   OUT7 (V) |
-|-------|-------|------------|------------|------------|------------|
-| Open  | Open  |        3.3 |        3.3 |        3.3 |        3.3 |
-| 2-3   | Open  |        3.3 |       2.85 |       1.85 |       1.85 |
-| 1-2   | Open  |       2.85 |       2.85 |       1.85 |       1.85 |
-| Open  | 2-3   |        3.3 |       2.85 |       2.85 |       1.85 |
-| 2-3   | 2-3   |        2.5 |        3.3 |        1.5 |        1.5 |
-| 1-2   | 2-3   |        2.5 |        3.3 |        1.5 |        1.3 |
-| Open  | 1-2   |        1.2 |        1.8 |        1.1 |        1.3 |
-| 2-3   | 1-2   |        3.3 |       2.85 |        1.5 |        1.5 |
-| 1-2   | 1-2   |        1.8 |        2.5 |        3.3 |       2.85 |
+| SL1 | SL2 | OUT4 (V) | OUT5 (V) | OUT6 (V) | OUT7 (V) |
+| - | - | - | - | - | - |
+| Open | Open | 3.3 | 3.3 | 3.3 | 3.3 |
+| 2-3 | Open | 3.3 | 2.85 | 1.85 | 1.85 |
+| 1-2 | Open | 2.85 | 2.85 | 1.85 | 1.85 |
+| Open | 2-3 | 3.3 | 2.85 | 2.85 | 1.85 |
+| 2-3 | 2-3 | 2.5 | 3.3 | 1.5 | 1.5 |
+| 1-2 | 2-3 | 2.5 | 3.3 | 1.5 | 1.3 |
+| Open | 1-2 | 1.2 | 1.8 | 1.1 | 1.3 |
+| 2-3 | 1-2 | 3.3 | 2.85 | 1.5 | 1.5 |
+| 1-2 | 1-2 | 1.8 | 2.5 | 3.3 | 2.85 |
 
 ## DC Input Current-Limit Selection (PEN1/PEN2)
 
@@ -218,14 +218,14 @@ The input current limit can be set to a variety of values, as shown in Table 4. 
 
 ## Table 4. DC Input Current and Charger Current Limit Select
 
-| CEN   | PEN1   | PEN2   | DC INPUT CURRENT LIMIT   | EXPECTED INPUT TYPE   | CHARGER CURRENT LIMIT   |
-|-------|--------|--------|--------------------------|-----------------------|-------------------------|
-| 2-3   | 2-3    | 2-3    | 95mA                     | 100mA USB             | 1556 x (1.5V / R ISET ) |
-| 2-3   | 2-3    | 1-2    | 475mA                    | 500mA USB             | 1556 x (1.5V / R ISET ) |
-| 2-3   | 1-2    | X      | 2000 x (1.5V / R PSET )  | AC adapter            | 1556 x (1.5V / R ISET ) |
-| 1-2   | X      | 2-3    | Off                      | USB suspend           | Off                     |
-| 1-2   | 2-3    | 1-2    | 475mA                    | 500mA USB             | Off                     |
-| 1-2   | 1-2    | 1-2    | 2000 x (1.5V / R PSET )  | AC adapter            | Off                     |
+| CEN | PEN1 | PEN2 | DC INPUT CURRENT LIMIT | EXPECTED INPUT TYPE | CHARGER CURRENT LIMIT |
+| - | - | - | - | - | - |
+| 2-3 | 2-3 | 2-3 | 95mA | 100mA USB | 1556 x (1.5V / R ISET ) |
+| 2-3 | 2-3 | 1-2 | 475mA | 500mA USB | 1556 x (1.5V / R ISET ) |
+| 2-3 | 1-2 | X | 2000 x (1.5V / R PSET ) | AC adapter | 1556 x (1.5V / R ISET ) |
+| 1-2 | X | 2-3 | Off | USB suspend | Off |
+| 1-2 | 2-3 | 1-2 | 475mA | 500mA USB | Off |
+| 1-2 | 1-2 | 1-2 | 2000 x (1.5V / R PSET ) | AC adapter | Off |
 
 X = Don't care.
 
@@ -241,13 +241,13 @@ An exception is when the battery charger is disabled ( CEN high) with PEN2 low, 
 
 ## Table 5. DC Input Current-Limit Setting
 
-| JUMPER POSITION   | JUMPER POSITION   | CHARGE CURRENT (A)   |
-|-------------------|-------------------|----------------------|
-| JU7               | JU8               | CHARGE CURRENT (A)   |
-| Open              | Open              | 1.0                  |
-| Open              | Short             | 1.5                  |
-| Short             | Open              | 1.5                  |
-| Short             | Short             | 2.0                  |
+| JUMPER POSITION | JUMPER POSITION | CHARGE CURRENT (A) |
+| - | - | - |
+| JU7 | JU8 | CHARGE CURRENT (A) |
+| Open | Open | 1.0 |
+| Open | Short | 1.5 |
+| Short | Open | 1.5 |
+| Short | Short | 2.0 |
 
 ## Power-OK Output ( POK )
 
@@ -277,13 +277,13 @@ See Table 6 for the charge-current setting and configurations for jumpers JU5 an
 
 ## Table 6. Charge-Current Setting
 
-| JUMPER POSITION   | JUMPER POSITION   | CHARGE CURRENT (A)   |
-|-------------------|-------------------|----------------------|
-| JU5               | JU6               | CHARGE CURRENT (A)   |
-| Open              | Open              | 0.30                 |
-| Open              | Short             | 0.75                 |
-| Short             | Open              | 0.80                 |
-| Short             | Short             | 1.25                 |
+| JUMPER POSITION | JUMPER POSITION | CHARGE CURRENT (A) |
+| - | - | - |
+| JU5 | JU6 | CHARGE CURRENT (A) |
+| Open | Open | 0.30 |
+| Open | Short | 0.75 |
+| Short | Open | 0.80 |
+| Short | Short | 1.25 |
 
 ## Charge Timer
 
@@ -299,12 +299,12 @@ See Table 7 for the charge-timer setting and configurations for jumpers JU9, JU1
 
 Table 7. Charge-Timer Setting
 
-| JUMPERPOSITION (JU9, JU10, and JU11)   |   PREQUALIFICATION CHARGETIMER (min) |   FAST-CHARGE TIMER (min) |
-|----------------------------------------|--------------------------------------|---------------------------|
-| All open                               |                                  0.3 |                         3 |
-| Only one jumper                        |                                 30.3 |                       303 |
-| Two jumpers short                      |                                 60.3 |                       603 |
-| All short                              |                                 90.3 |                       903 |
+| JUMPERPOSITION (JU9, JU10, and JU11) | PREQUALIFICATION CHARGETIMER (min) | FAST-CHARGE TIMER (min) |
+| - | - | - |
+| All open | 0.3 | 3 |
+| Only one jumper | 30.3 | 303 |
+| Two jumpers short | 60.3 | 603 |
+| All short | 90.3 | 903 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -5,38 +5,38 @@ The MAX105 evaluation kit (EV kit) is a fully assembled and tested circuit board
 
 ## Component List
 
-| DESIGNATION                                        |   QTY | DESCRIPTION                                                              |
-|----------------------------------------------------|-------|--------------------------------------------------------------------------|
-| C1, C5, C9, C13, C16, C18, C20, C22                |     8 | 47pF ±10%, +50V COG ceramic capacitors (0402) Murata GRM36COG470K050AD   |
-| C2, C6, C10, C14, C15, C17, C19, C21, C24-C28, C30 |    14 | 0.01µF ±10%, +16V X7R ceramic capacitors (0402) Murata GRM36X7R103K016AD |
-| C3, C4, C7, C8, C11, C12                           |     6 | 100pF ±5%, +50V COG ceramic capacitors (0402) Murata GRM36COG101J050AD   |
-| C23, C29                                           |     2 | 10µF ±10%, +25V tantalum capacitors (CASE D) AVX TAJD106K025R            |
-| L1-L4                                              |     4 | Ferrite beads 600 Ω at 100MHz, 500mA , 0.3 Ω DCR Murata BLM21A601R       |
-| R1-R6                                              |     6 | 51.1 Ω ±1% resistors (0402)                                              |
-| R7-R32                                             |    26 | 100 Ω ±1% resistors (0402)                                               |
-| J1-J6                                              |     6 | SMA connectors (edge-mounted)                                            |
-| JU1, JU2                                           |     0 | Not installed 2-pin headers                                              |
-| JU4-JU55                                           |    52 | 2-pin headers                                                            |
-| JU3                                                |     0 | Not installed 3-pin header                                               |
-| AVCC, AGND, OVCC, OGND                             |     4 | Test point hooks                                                         |
-| U1                                                 |     1 | MAX105ECS (80-pin TQFP-EP)                                               |
-| None                                               |     1 | MAX105 PC board                                                          |
-| None                                               |     1 | MAX105 data sheet                                                        |
-| None                                               |     1 | MAX105 EV kit data sheet                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5, C9, C13, C16, C18, C20, C22 | 8 | 47pF ±10%, +50V COG ceramic capacitors (0402) Murata GRM36COG470K050AD |
+| C2, C6, C10, C14, C15, C17, C19, C21, C24-C28, C30 | 14 | 0.01µF ±10%, +16V X7R ceramic capacitors (0402) Murata GRM36X7R103K016AD |
+| C3, C4, C7, C8, C11, C12 | 6 | 100pF ±5%, +50V COG ceramic capacitors (0402) Murata GRM36COG101J050AD |
+| C23, C29 | 2 | 10µF ±10%, +25V tantalum capacitors (CASE D) AVX TAJD106K025R |
+| L1-L4 | 4 | Ferrite beads 600 Ω at 100MHz, 500mA , 0.3 Ω DCR Murata BLM21A601R |
+| R1-R6 | 6 | 51.1 Ω ±1% resistors (0402) |
+| R7-R32 | 26 | 100 Ω ±1% resistors (0402) |
+| J1-J6 | 6 | SMA connectors (edge-mounted) |
+| JU1, JU2 | 0 | Not installed 2-pin headers |
+| JU4-JU55 | 52 | 2-pin headers |
+| JU3 | 0 | Not installed 3-pin header |
+| AVCC, AGND, OVCC, OGND | 4 | Test point hooks |
+| U1 | 1 | MAX105ECS (80-pin TQFP-EP) |
+| None | 1 | MAX105 PC board |
+| None | 1 | MAX105 data sheet |
+| None | 1 | MAX105 EV kit data sheet |
 
 ## ADC Selection Table
 
-| PART      |   SPEED (Msps) |
-|-----------|----------------|
-| MAX105ECS |            800 |
-| MAX107ECS |            400 |
+| PART | SPEED (Msps) |
+| - | - |
+| MAX105ECS | 800 |
+| MAX107ECS | 400 |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Murata     | 814-237-1431 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Murata | 814-237-1431 | 814-238-0490 |
 
 Note: Please indicate that you are using the MAX105 when contacting these component suppliers.
 
@@ -59,9 +59,9 @@ Maxim Integrated Products
 
 ## Ordering Information
 
-| PART        | TEMP. RANGE     | IC PACKAGE   |
-|-------------|-----------------|--------------|
-| MAX105EVKIT | 0 ° C to 70 ° C | 80 TQFP-EP*  |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX105EVKIT | 0 ° C to 70 ° C | 80 TQFP-EP* |
 
 ## MAX105 Evaluation Kit
 
@@ -117,17 +117,17 @@ The EV kit's PC board incorporates a four-layer board design to optimize the per
 
 Table 1. LVDS Outputs and Functional Description
 
-| LVDS OUTPUT SIGNALS                                                                                 | EV KIT HEADER LOCATION                                                                | FUNCTIONAL DESCRIPTION                                                                                                                                                                                                                                    |
-|-----------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| P5I+, P5I- (MSB) P4I+, P4I- P3I+, P3I- P2I+, P2I- P1I+, P1I- P0I+, P0I- (LSB)                       | JU52, JU53 JU48, JU49 JU44, JU45 JU12, JU13 JU40, JU41 JU36, JU37                     | Primary in-phase differential outputs from MSB to LSB. '+' indicates the true value, '-' denotes the complementary outputs                                                                                                                                |
+| LVDS OUTPUT SIGNALS | EV KIT HEADER LOCATION | FUNCTIONAL DESCRIPTION |
+| - | - | - |
+| P5I+, P5I- (MSB) P4I+, P4I- P3I+, P3I- P2I+, P2I- P1I+, P1I- P0I+, P0I- (LSB) | JU52, JU53 JU48, JU49 JU44, JU45 JU12, JU13 JU40, JU41 JU36, JU37 | Primary in-phase differential outputs from MSB to LSB. '+' indicates the true value, '-' denotes the complementary outputs |
 | A3I+, A3I- A2I+, A2I- A1I+, A1I- A0I+, A0I- (LSB) P5Q+, P5Q- (MSB) P4Q+, P4Q- P3Q+, P3Q- P2Q+, P2Q- | JU46, JU47 JU18, JU19 JU42, JU43 JU38, JU39 JU6, JU7 JU10, JU11 JU16, JU17 JU22, JU23 | Auxiliary in-phase differential outputs from MSB to LSB. '+' indicates the true value, '-' denotes the complementary outputs Primary quadrature differential outputs from MSB to LSB. '+' indicates the true value, '-' denotes the complementary outputs |
-| P1Q+, P1Q- P0Q+, P0Q- (LSB) A5Q+, A5Q- (MSB) A4Q+, A4Q-                                             | JU27, JU26 JU31, JU30 JU4, JU5 JU8, JU9 JU14, JU15 JU20, JU21                         |                                                                                                                                                                                                                                                           |
-| A3Q+, A3Q- A2Q+, A2Q- A1Q+, A1Q- A0Q+, A0Q- (LSB)                                                   | JU25, JU24 JU29, JU28                                                                 | Auxiliary quadrature differential outputs from MSB to LSB. '+' indicates the true value, '-' denotes the complementary outputs                                                                                                                            |
-|                                                                                                     | JU33, JU32                                                                            | Out-of-range signal's true and complementary outputs                                                                                                                                                                                                      |
-| DOR+, DOR-                                                                                          |                                                                                       |                                                                                                                                                                                                                                                           |
-| DREADY+,                                                                                            | JU34, JU35                                                                            | Data Ready LVDS output latch clock. Output data changes on the rising edge                                                                                                                                                                                |
-| DREADY-                                                                                             |                                                                                       | DREADY+                                                                                                                                                                                                                                                   |
-|                                                                                                     |                                                                                       | of                                                                                                                                                                                                                                                        |
+| P1Q+, P1Q- P0Q+, P0Q- (LSB) A5Q+, A5Q- (MSB) A4Q+, A4Q- | JU27, JU26 JU31, JU30 JU4, JU5 JU8, JU9 JU14, JU15 JU20, JU21 |  |
+| A3Q+, A3Q- A2Q+, A2Q- A1Q+, A1Q- A0Q+, A0Q- (LSB) | JU25, JU24 JU29, JU28 | Auxiliary quadrature differential outputs from MSB to LSB. '+' indicates the true value, '-' denotes the complementary outputs |
+|  | JU33, JU32 | Out-of-range signal's true and complementary outputs |
+| DOR+, DOR- |  |  |
+| DREADY+, | JU34, JU35 | Data Ready LVDS output latch clock. Output data changes on the rising edge |
+| DREADY- |  | DREADY+ |
+|  |  | of |
 
 ## Power Supplies
 
@@ -177,12 +177,12 @@ The MAX105 EV kit is a four-layer PC board design (Figure 4), optimized for high
 
 ## Table 2. MAX105 EV kit Layers
 
-| LAYER                  | DESCRIPTION                                                                                                                       |
-|------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| Layer I, Top Layer     | Components, Headers, Connectors, Test Pads, AV CC , OV CC , AGND, OGND, Analog 50 Ω microstrip lines. 100 Ω Termination Resistors |
-| Layer II, Ground Plane | AGND, AGNDI, AGNDQ, AGNDR, OGND, OGNDI, OGNDQ                                                                                     |
-| Layer III, Power Plane | AV CC , AV CC I, AV CC Q, AV CC R, OV CC , OV CC I, OV CCQ                                                                        |
-| Layer IV, Bottom Layer | AGND, Components                                                                                                                  |
+| LAYER | DESCRIPTION |
+| - | - |
+| Layer I, Top Layer | Components, Headers, Connectors, Test Pads, AV CC , OV CC , AGND, OGND, Analog 50 Ω microstrip lines. 100 Ω Termination Resistors |
+| Layer II, Ground Plane | AGND, AGNDI, AGNDQ, AGNDR, OGND, OGNDI, OGNDQ |
+| Layer III, Power Plane | AV CC , AV CC I, AV CC Q, AV CC R, OV CC , OV CC I, OV CCQ |
+| Layer IV, Bottom Layer | AGND, Components |
 
 ## Special Layout Considerations
 

@@ -17,36 +17,36 @@ The MAX4470 evaluation kit (EV kit) is a fully assembled and  tested  circuit  b
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4470EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1, C2        |     2 | 0.22F -20% to +80%, 3.3V super capacitors (6.8mm)                      |
-| C3            |     1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105K   |
-| C4            |     1 | 0.1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C104K  |
-| C5            |     1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
-| C6            |     0 | Not installed, ceramic capacitor (0603)                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.22F -20% to +80%, 3.3V super capacitors (6.8mm) |
+| C3 | 1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105K |
+| C4 | 1 | 0.1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C104K |
+| C5 | 1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
+| C6 | 0 | Not installed, ceramic capacitor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| JU1, JU3      |     2 | 2-pin headers                                                         |
-| JU2           |     1 | 3-pin header                                                          |
-| R1, R6        |     0 | Not installed, resistors (0603) R1 is short (PC trace) and R6 is open |
-| R2            |     1 | 0 I Q 5% resistor (0603)                                              |
-| R3, R4        |     2 | 2M I Q 5% resistors (0603)                                            |
-| R5            |     1 | 10 I Q 5% resistor (0603)                                             |
-| U1            |     1 | Rail-to-rail op amp (6 WLP) Maxim MAX4470EWT+ (Top Mark: +BP)         |
-| -             |     3 | Shunts (JU1, JU2, JU3)                                                |
-| -             |     1 | PCB: MAX4470 EVALUATION KIT+                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU3 | 2 | 2-pin headers |
+| JU2 | 1 | 3-pin header |
+| R1, R6 | 0 | Not installed, resistors (0603) R1 is short (PC trace) and R6 is open |
+| R2 | 1 | 0 I Q 5% resistor (0603) |
+| R3, R4 | 2 | 2M I Q 5% resistors (0603) |
+| R5 | 1 | 10 I Q 5% resistor (0603) |
+| U1 | 1 | Rail-to-rail op amp (6 WLP) Maxim MAX4470EWT+ (Top Mark: +BP) |
+| - | 3 | Shunts (JU1, JU2, JU3) |
+| - | 1 | PCB: MAX4470 EVALUATION KIT+ |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -80,22 +80,22 @@ The  EV  kit  is  fully  assembled  and  tested.  Follow  the steps below to ver
 
 ## Table 1. Default Shunt Positions
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION            |
-|----------|------------------|------------------------|
-| JU1      | Not installed    | IN- = OUT (through R2) |
-| JU2      | 2-3              | IN+ = VDD/2            |
-| JU3      | Installed        | IN+ = VDD/2            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Not installed | IN- = OUT (through R2) |
+| JU2 | 2-3 | IN+ = VDD/2 |
+| JU3 | Installed | IN+ = VDD/2 |
 
 ## Table 2. JU1, JU2, JU3 Jumper Functions (IN-, IN+, REF)
 
-| OP-AMP CONFIGURATION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   |
-|------------------------|------------------|------------------|------------------|
-| OP-AMP CONFIGURATION   | JU1              | JU2              | JU3              |
-| Inverting              | Installed        | 1-2              | Not installed    |
-| Differential           | Installed        | 1-2              | Not installed    |
-| Noninverting           | Not installed    | 1-2              | Not installed    |
-| Buffer                 | Not installed    | 1-2              | Not installed    |
-| Super-capacitor buffer | Not installed    | 2-3              | Installed        |
+| OP-AMP CONFIGURATION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION |
+| - | - | - | - |
+| OP-AMP CONFIGURATION | JU1 | JU2 | JU3 |
+| Inverting | Installed | 1-2 | Not installed |
+| Differential | Installed | 1-2 | Not installed |
+| Noninverting | Not installed | 1-2 | Not installed |
+| Buffer | Not installed | 1-2 | Not installed |
+| Super-capacitor buffer | Not installed | 2-3 | Installed |
 
 ## Detailed Description of Hardware
 
@@ -187,10 +187,10 @@ Figure 4. MAX4470 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                    | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------|-----------------|
-|                 0 | 9/10            | Initial release                                | -               |
-|                 1 | 11/10           | Updated Component List and Component Suppliers | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/10 | Initial release | - |
+| 1 | 11/10 | Updated Component List and Component Suppliers | 1 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

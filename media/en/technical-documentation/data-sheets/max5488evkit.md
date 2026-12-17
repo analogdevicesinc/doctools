@@ -5,14 +5,14 @@ The MAX5488 evaluation kit (EV kit) is an assembled and tested printed-circuit b
 
 The tiny 16-pin, 3mm x 3mm, thin QFN-packaged device is socketed, allowing for easy evaluation of the MAX5487 (10k Ω end-to-end resistance), MAX5488 (50k Ω end-to-end resistance), or MAX5489 (100k Ω end-to-end resistance) ICs. To evaluate the MAX5487 or  the  MAX5489, request a free sample (ETE suffix) along with the MAX5488 EV kit.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                                                       |
-|--------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------------|
-| C1, C5-C9, C17, C18, C37 |     9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104K                  |
-| C2                       |     0 | Not installed, capacitor (1206)                                                                                                   |
-| C4                       |     1 | 0.033µF ±10%, 16V (min) X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA Murata GRM188R71E333K TDK C1608X7R1E333K           |
-| C15, C16                 |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J Taiyo Yuden UMK107CG100DZ                    |
-| C30, C31                 |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J Taiyo Yuden UMK107CG220KZ                    |
-| C38, C40                 |     2 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M TDK C3216X5R1C106M Panasonic ECJ3YB1C106M KEMET C1206C106M4PAC |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5-C9, C17, C18, C37 | 9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104K |
+| C2 | 0 | Not installed, capacitor (1206) |
+| C4 | 1 | 0.033µF ±10%, 16V (min) X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA Murata GRM188R71E333K TDK C1608X7R1E333K |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J Taiyo Yuden UMK107CG100DZ |
+| C30, C31 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J Taiyo Yuden UMK107CG220KZ |
+| C38, C40 | 2 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M TDK C3216X5R1C106M Panasonic ECJ3YB1C106M KEMET C1206C106M4PAC |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -31,69 +31,69 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE   | PC INTERFACE   |
-|---------------|--------|----------------|
-| MAX5488EVKIT# | EV kit | USB            |
+| PART | TYPE | PC INTERFACE |
+| - | - | - |
+| MAX5488EVKIT# | EV kit | USB |
 
 #Denotes an RoHS-compliant EV kit.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------|
-| C39           |     1 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K Murata GRM188R61C105K AVX 0603YD105MAT KEMET C0603C105K4PAC |
-| D1            |     1 | Red LED (0805) Lumex Opto SML-LX0805SIC-TR                                                                                 |
-| H1, H2        |     2 | 4-pin headers                                                                                                              |
-| J1            |     1 | USB series B right-angle PC-mount receptacle Assmann Electric AU-Y1007-R                                                   |
-| J2            |     0 | Not installed, header                                                                                                      |
-| J3            |     0 | Not installed, 2 x 5-pin JTAG header                                                                                       |
-| JU1           |     1 | 3-pin header                                                                                                               |
-| L6            |     1 | 70 Ω , 4A ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1                                                       |
-| R1, R2        |     2 | 27 Ω ±5% resistors (0603)                                                                                                  |
-| R3            |     1 | 1.5k Ω ±5% resistor (0603)                                                                                                 |
-| R4, R7        |     2 | 470 Ω ±5% resistors (0603)                                                                                                 |
-| R5            |     1 | 2.2k Ω ±5% resistor (0603)                                                                                                 |
-| R6            |     1 | 10k Ω ±5% resistor (0603)                                                                                                  |
-| R8, R26       |     2 | 0 Ω resistors (0603)                                                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C39 | 1 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K Murata GRM188R61C105K AVX 0603YD105MAT KEMET C0603C105K4PAC |
+| D1 | 1 | Red LED (0805) Lumex Opto SML-LX0805SIC-TR |
+| H1, H2 | 2 | 4-pin headers |
+| J1 | 1 | USB series B right-angle PC-mount receptacle Assmann Electric AU-Y1007-R |
+| J2 | 0 | Not installed, header |
+| J3 | 0 | Not installed, 2 x 5-pin JTAG header |
+| JU1 | 1 | 3-pin header |
+| L6 | 1 | 70 Ω , 4A ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1 |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R4, R7 | 2 | 470 Ω ±5% resistors (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R8, R26 | 2 | 0 Ω resistors (0603) |
 
 1
 
 ## MAX5488 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| R9, R10, R11  |     0 | Not installed, resistors (0603)                                         |
-| R12-R16       |     0 | Not installed, resistors-short by PC trace (0402)                       |
-| U1            |     1 | MAX5488SOCKET (16-pin thin QFN- EP, 3mm x 3mm) Plastronics 16QN50K23030 |
-| U2            |     1 | MAX3390EEUD+ (14-pin TSSOP)                                             |
-| U4            |     1 | MAXQ2000-RAX+ (68-pin QFN-EP, 10mm x 10mm)                              |
-| U5            |     1 | USB UART FTDI FT232BL (32-pin TQFP, 7mm x 7mm)                          |
-| U6            |     1 | 93C46 type 3-wire EEPROM Atmel AT93C46A-10SU-2.7 (8-pin SO)             |
-| U7            |     1 | MAX8511EXK25+ LDO regulator (5-pin SC70)                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R9, R10, R11 | 0 | Not installed, resistors (0603) |
+| R12-R16 | 0 | Not installed, resistors-short by PC trace (0402) |
+| U1 | 1 | MAX5488SOCKET (16-pin thin QFN- EP, 3mm x 3mm) Plastronics 16QN50K23030 |
+| U2 | 1 | MAX3390EEUD+ (14-pin TSSOP) |
+| U4 | 1 | MAXQ2000-RAX+ (68-pin QFN-EP, 10mm x 10mm) |
+| U5 | 1 | USB UART FTDI FT232BL (32-pin TQFP, 7mm x 7mm) |
+| U6 | 1 | 93C46 type 3-wire EEPROM Atmel AT93C46A-10SU-2.7 (8-pin SO) |
+| U7 | 1 | MAX8511EXK25+ LDO regulator (5-pin SC70) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| Y2            |     1 | 20MHz crystal SunTsu SCD20B-20.000MHZ-I Citizen HCM49-20.000MABJ-UT       |
-| Y3            |     0 | Not installed, 32.768kHz crystal                                          |
-| Y4            |     1 | 6MHz crystal Citizen HCM49-6.000MABJ-UT SunTsu SCD22B-6.000MHZ-I          |
-| -             |     4 | Bumps 3M SJ-5003BK                                                        |
-| -             |     1 | Shunt (JU1)                                                               |
-| -             |     1 | Maxim sample box containing three ICs MAX5488ETE#G16 (16-pin thin QFN-EP) |
-| -             |     1 | USB high-speed A-to-B cables 5ft (1.5m)                                   |
-| -             |     1 | PCB: MAX5488 Evaluation Kit#                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y2 | 1 | 20MHz crystal SunTsu SCD20B-20.000MHZ-I Citizen HCM49-20.000MABJ-UT |
+| Y3 | 0 | Not installed, 32.768kHz crystal |
+| Y4 | 1 | 6MHz crystal Citizen HCM49-6.000MABJ-UT SunTsu SCD22B-6.000MHZ-I |
+| - | 4 | Bumps 3M SJ-5003BK |
+| - | 1 | Shunt (JU1) |
+| - | 1 | Maxim sample box containing three ICs MAX5488ETE#G16 (16-pin thin QFN-EP) |
+| - | 1 | USB high-speed A-to-B cables 5ft (1.5m) |
+| - | 1 | PCB: MAX5488 Evaluation Kit# |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| AVX Corp.             | 843-946-0238 | www.avxcorp.com       |
-| KEMET Corp.           | 864-963-6300 | www.kemet.com         |
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Panasonic Corp.       | 800-344-2112 | www.panasonic.com     |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5488 when contacting these component suppliers.
 
@@ -123,11 +123,11 @@ The MAX5488 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1.  JU1 Jumper Functions
 
-| SIGNAL   | SHUNT POSITION   | EV KIT FUNCTION                            |
-|----------|------------------|--------------------------------------------|
-| VDD      | 1-2*             | Power device V+ from USB 5V supply         |
-| VDD      | Open             | Do not use-device will not be powered      |
-| VDD      | 2-3              | Power device V+ from user- provided supply |
+| SIGNAL | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| VDD | 1-2* | Power device V+ from USB 5V supply |
+| VDD | Open | Do not use-device will not be powered |
+| VDD | 2-3 | Power device V+ from user- provided supply |
 
 <!-- image -->
 

@@ -28,11 +28,11 @@ Order the EV system (MAX187EVC16-DIP) for comprehensive evaluation of the MAX187
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART             | TEMP. RANGE   | BOARD TYPE   |
-|------------------|---------------|--------------|
-| MAX187EVC16-DIP  | 0°C to +70°C  | Through-Hole |
-| MAX187EVKIT-DIP  | 0°C to +70°C  | Through-Hole |
-| 68HC16MODULE-DIP | 0°C to +70°C  | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX187EVC16-DIP | 0°C to +70°C | Through-Hole |
+| MAX187EVKIT-DIP | 0°C to +70°C | Through-Hole |
+| 68HC16MODULE-DIP | 0°C to +70°C | Through-Hole |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_EV System
 
@@ -48,10 +48,10 @@ Call toll free 1-800-998-8800 for free samples or literature.
 
 ## \_\_\_\_\_\_\_EV System Component List
 
-|   QTY | DESCRIPTION                             |
-|-------|-----------------------------------------|
-|     1 | MAX187 evaluation kit (MAX187EVKIT-DIP) |
-|     1 | 68HC16 µC module (68HC16MODULE-DIP)     |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MAX187 evaluation kit (MAX187EVKIT-DIP) |
+| 1 | 68HC16 µC module (68HC16MODULE-DIP) |
 
 ## \_\_MAX187 EV System Quick Start
 
@@ -69,18 +69,18 @@ This section applies only to the use of the MAX187 EV kit operating with Maxim's
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_EV Kit Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                   |
-|---------------|-------|-------------------------------|
-| C1            |     1 | 0.1µF ceramic capacitor       |
-| C2, C3        |     2 | 4.7µF electrolytic capacitors |
-| J1            |     1 | Female 40-pin data connector  |
-| J4            |     1 | 6-pin header                  |
-| JU1           |     1 | 3-pin header                  |
-| R1            |     1 | 10k Ω resistor                |
-| U1            |     1 | Maxim MAX187ACPA              |
-| None          |     4 | Rubber feet                   |
-| None          |     1 | 8-pin socket for U1           |
-| None          |     1 | MAX187 printed circuit board  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ceramic capacitor |
+| C2, C3 | 2 | 4.7µF electrolytic capacitors |
+| J1 | 1 | Female 40-pin data connector |
+| J4 | 1 | 6-pin header |
+| JU1 | 1 | 3-pin header |
+| R1 | 1 | 10k Ω resistor |
+| U1 | 1 | Maxim MAX187ACPA |
+| None | 4 | Rubber feet |
+| None | 1 | 8-pin socket for U1 |
+| None | 1 | MAX187 printed circuit board |
 
 the program will display a logon banner. The LED is a status indicator, not a power indicator; it will flash to indicate module readiness. Refer to the 68HC16 module self-check system.
 
@@ -114,18 +114,18 @@ KIT187.S19 and MIN187.S19 are 68HC16 RAM-resident programs that are transferred 
 
 ## Table 1.  Commands Available when KIT187.S19 is Running
 
-| KEY   | FUNCTION                                                                                                      |
-|-------|---------------------------------------------------------------------------------------------------------------|
-| Space | Read the MAX187 and print result in decimal.                                                                  |
-| V     | Repeatedly read the MAX187 and print result in decimal.                                                       |
-| R     | Read the MAX187 and print result in hexadecimal.                                                              |
-| O     | Oscilloscope test; observe system timing by operat- ing the MAX187 at high speed without processing the data. |
-| S     | Set the state of the SHDN pin.                                                                                |
-| L     | Display low-power menu.                                                                                       |
-| D     | Set power-up delay and sleep time (low-power menu only).                                                      |
-| T     | Test the accuracy using the current power-up delay and sleep time settings (low-power menu only).             |
-| M     | Return to main menu (low-power menu only).                                                                    |
-| ?     | List the available commands.                                                                                  |
+| KEY | FUNCTION |
+| - | - |
+| Space | Read the MAX187 and print result in decimal. |
+| V | Repeatedly read the MAX187 and print result in decimal. |
+| R | Read the MAX187 and print result in hexadecimal. |
+| O | Oscilloscope test; observe system timing by operat- ing the MAX187 at high speed without processing the data. |
+| S | Set the state of the SHDN pin. |
+| L | Display low-power menu. |
+| D | Set power-up delay and sleep time (low-power menu only). |
+| T | Test the accuracy using the current power-up delay and sleep time settings (low-power menu only). |
+| M | Return to main menu (low-power menu only). |
+| ? | List the available commands. |
 
 <!-- image -->
 
@@ -143,12 +143,12 @@ The program SAMPL187.BAS samples the MAX187 and draws a graph of voltage over ti
 
 ## Table 2.  Commands Available after MIN187 has been Downloaded
 
-| KEY   | FUNCTION                                                                                                                                                                                                                                                                                                 |
-|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ?     | Print RAM resident program version and list of com- mands available.                                                                                                                                                                                                                                     |
-| r     | Read the MAX187 and display the value as a 2-byte hexadecimal number.                                                                                                                                                                                                                                    |
-| c     | Collect and upload a number of data samples to the host PC. Samples can be collected at full speed, or collected with a fixed delay, or collected in accor- dance with an external clock. Approximately 16,000 samples may be collected and they can be dis- played in either decimal or in hexadecimal. |
-| ESC   | Exit the evaluation software.                                                                                                                                                                                                                                                                            |
+| KEY | FUNCTION |
+| - | - |
+| ? | Print RAM resident program version and list of com- mands available. |
+| r | Read the MAX187 and display the value as a 2-byte hexadecimal number. |
+| c | Collect and upload a number of data samples to the host PC. Samples can be collected at full speed, or collected with a fixed delay, or collected in accor- dance with an external clock. Approximately 16,000 samples may be collected and they can be dis- played in either decimal or in hexadecimal. |
+| ESC | Exit the evaluation software. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -156,32 +156,32 @@ The program SAMPL187.BAS samples the MAX187 and draws a graph of voltage over ti
 
 ## Table 3.  Commands Available in MAX187.EXE Terminal Program
 
-| KEY   | FUNCTION                              |
-|-------|---------------------------------------|
+| KEY | FUNCTION |
+| - | - |
 | ALT+L | Load and run resident code on 68HC16. |
-| ALT+X | Exit to DOS.                          |
-| ALT+P | Change port (COM1, COM2).             |
-| ALT+R | Send RESET command to 68HC16.         |
-| ALT+O | Open a log file.                      |
-| ALT+C | Close the log file.                   |
-| ALT+B | Display baud rate menu.               |
-| ALT+1 | 1200 baud                             |
-| ALT+4 | 4800 baud                             |
-| ALT+9 | 9600 baud                             |
-| ALT+2 | 19200 baud                            |
+| ALT+X | Exit to DOS. |
+| ALT+P | Change port (COM1, COM2). |
+| ALT+R | Send RESET command to 68HC16. |
+| ALT+O | Open a log file. |
+| ALT+C | Close the log file. |
+| ALT+B | Display baud rate menu. |
+| ALT+1 | 1200 baud |
+| ALT+4 | 4800 baud |
+| ALT+9 | 9600 baud |
+| ALT+2 | 19200 baud |
 
 ## Table 4.  Compiled Program Dependencies
 
-| PROGRAM    | PROGRAM SECTION          | SOURCE FILES             |
-|------------|--------------------------|--------------------------|
-| SIMPLE.EXE | main program             | simple.c                 |
-| SIMPLE.EXE | 68HC16 command interface | sercmd.c, sercmd.h       |
-| SIMPLE.EXE | MAX187 EV kit commands   | max187.c, max187.h       |
-| MAX187.EXE | main program             | shell.cpp, global.h      |
-| MAX187.EXE | custom controls          | meters.cpp, meters.hpp   |
-| MAX187.EXE | terminal + downloader    | download.cpp, download.h |
-| MAX187.EXE | 68HC16 command interface | sercmd.c, sercmd.h       |
-| MAX187.EXE | MAX187 EV kit commands   | max187.c, max187.h       |
+| PROGRAM | PROGRAM SECTION | SOURCE FILES |
+| - | - | - |
+| SIMPLE.EXE | main program | simple.c |
+| SIMPLE.EXE | 68HC16 command interface | sercmd.c, sercmd.h |
+| SIMPLE.EXE | MAX187 EV kit commands | max187.c, max187.h |
+| MAX187.EXE | main program | shell.cpp, global.h |
+| MAX187.EXE | custom controls | meters.cpp, meters.hpp |
+| MAX187.EXE | terminal + downloader | download.cpp, download.h |
+| MAX187.EXE | 68HC16 command interface | sercmd.c, sercmd.h |
+| MAX187.EXE | MAX187 EV kit commands | max187.c, max187.h |
 
 ## DOS Development Platform
 
@@ -283,14 +283,14 @@ The central component of the evaluation board is the MAX187 analog-to-digital co
 
 Table 5.  Data-Interface Connections for 68HC16
 
-| PIN No.   | 68HC16 SIGNAL   | MAX187 SIGNAL   | FUNCTION                              |
-|-----------|-----------------|-----------------|---------------------------------------|
-| 1-4       | GND             | AGND            | Ground                                |
-| 7-8       | +5V             | +5V             | +5V Supply to MAX187 Evaluation Board |
-| 30        | OC1             | SHDN            | Shutdown Pin                          |
-| 35        | MISO            | DOUT            | Serial Data Output from MAX187        |
-| 37        | SCK             | SCLK            | Serial Clock from 68HC16              |
-| 38        | PSC0            | CS              | Chip Select from 68HC16               |
+| PIN No. | 68HC16 SIGNAL | MAX187 SIGNAL | FUNCTION |
+| - | - | - | - |
+| 1-4 | GND | AGND | Ground |
+| 7-8 | +5V | +5V | +5V Supply to MAX187 Evaluation Board |
+| 30 | OC1 | SHDN | Shutdown Pin |
+| 35 | MISO | DOUT | Serial Data Output from MAX187 |
+| 37 | SCK | SCLK | Serial Clock from 68HC16 |
+| 38 | PSC0 | CS | Chip Select from 68HC16 |
 
 All other pins are reserved.
 
@@ -315,13 +315,13 @@ The 68HC16 and MAX187 communicate through the QSPI port on the 40-pin data conne
 
 ## Table 6.  68HC11/SPI Interface Connections
 
-| SPI SIGNAL   | MAX187 SIGNAL   | FUNCTION                                               |
-|--------------|-----------------|--------------------------------------------------------|
-| SPARE I/O    | SHDN            | Shutdown Pin                                           |
-| SPARE OUTPUT | CS              | Chip Select from 68HC11                                |
-| MISO         | DOUT            | Serial Data Output from MAX187                         |
-| SCK          | SCLK            | Serial Clock from 68HC11                               |
-| SS           | -               | Slave Select Input to 68HC11; must be pulled up to 5V. |
+| SPI SIGNAL | MAX187 SIGNAL | FUNCTION |
+| - | - | - |
+| SPARE I/O | SHDN | Shutdown Pin |
+| SPARE OUTPUT | CS | Chip Select from 68HC11 |
+| MISO | DOUT | Serial Data Output from MAX187 |
+| SCK | SCLK | Serial Clock from 68HC11 |
+| SS | - | Slave Select Input to 68HC11; must be pulled up to 5V. |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_SPI Interface
 
@@ -390,14 +390,14 @@ Figure 5.  TMS320 Interface Schematic
 
 Table 7.  TMS320C3X EVM Interface Connections
 
-| TMS320C30 SIGNAL   |   TMS320C3X EVM CONNECTOR PIN No. | MAX187 SIGNAL   | FUNCTION                         |
-|--------------------|-----------------------------------|-----------------|----------------------------------|
-| GND                |                                 1 | AGND            | Signal Ground                    |
-| DR                 |                                 4 | DOUT            | Data Received from MAX187        |
-| XF1                |                                 8 | CS              | Active-Low Chip Select to MAX187 |
-| FSR                |                                 2 | DOUT            | Frame-Start Input to TMS320      |
-| CLKR               |                                 9 | SCLK            | Serial Clock to MAX187           |
-| GND                |                                10 | AGND            | Signal Ground                    |
+| TMS320C30 SIGNAL | TMS320C3X EVM CONNECTOR PIN No. | MAX187 SIGNAL | FUNCTION |
+| - | - | - | - |
+| GND | 1 | AGND | Signal Ground |
+| DR | 4 | DOUT | Data Received from MAX187 |
+| XF1 | 8 | CS | Active-Low Chip Select to MAX187 |
+| FSR | 2 | DOUT | Frame-Start Input to TMS320 |
+| CLKR | 9 | SCLK | Serial Clock to MAX187 |
+| GND | 10 | AGND | Signal Ground |
 
 Note:  TMS320 FSR and DR both connected to MAX187 DOUT.
 
@@ -457,28 +457,28 @@ Figure 10.  MAX187 EV Kit PC Board Layout-Solder Side
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_68HC16 Module Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| C1, C2, C3    |     3 | 1µF ceramic capacitors                                     |
-| C4, C5        |     2 | 22µF, 25V radial-lead electrolytic capacitors              |
-| C6, C7        |     2 | 22pF capacitors                                            |
-| C8            |     1 | 0.01µF capacitor                                           |
-| C9            |     0 | Reference designator, not used                             |
-| C10-C14       |     5 | 0.1µF capacitors                                           |
-| D1            |     1 | 1N4001 diode                                               |
-| J1            |     1 | 40-pin right-angle male connector                          |
-| J2            |     1 | 2-circuit terminal block                                   |
-| J3            |     1 | Right-angle printed circuit board mount, DB9 female socket |
-| J4            |     0 | Empty                                                      |
-| JU1           |     0 | Empty                                                      |
-| JU2           |     0 | Reference designator, not used                             |
-| JU3           |     0 | Empty                                                      |
-| JU4           |     0 | Empty                                                      |
-| JU5           |     0 | Empty                                                      |
-| L1            |     0 | Empty                                                      |
-| L2            |     0 | Empty                                                      |
-| LED1          |     1 | Light-emitting diode                                       |
-| R1            |     1 | 10M Ω , 5% resistor                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 1µF ceramic capacitors |
+| C4, C5 | 2 | 22µF, 25V radial-lead electrolytic capacitors |
+| C6, C7 | 2 | 22pF capacitors |
+| C8 | 1 | 0.01µF capacitor |
+| C9 | 0 | Reference designator, not used |
+| C10-C14 | 5 | 0.1µF capacitors |
+| D1 | 1 | 1N4001 diode |
+| J1 | 1 | 40-pin right-angle male connector |
+| J2 | 1 | 2-circuit terminal block |
+| J3 | 1 | Right-angle printed circuit board mount, DB9 female socket |
+| J4 | 0 | Empty |
+| JU1 | 0 | Empty |
+| JU2 | 0 | Reference designator, not used |
+| JU3 | 0 | Empty |
+| JU4 | 0 | Empty |
+| JU5 | 0 | Empty |
+| L1 | 0 | Empty |
+| L2 | 0 | Empty |
+| LED1 | 1 | Light-emitting diode |
+| R1 | 1 | 10M Ω , 5% resistor |
 
 ## 68HC16 Module \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_General Description
 
@@ -490,27 +490,27 @@ Maxim's 68HC16 module is provided to allow customers to evaluate selected Maxim 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| R2            |     1 | 330k Ω , 5% resistor                                               |
-| R3, R4        |     2 | 10k Ω , 5% resistor                                                |
-| R5            |     1 | 470 Ω , 5% resistor                                                |
-| R6            |     1 | 10k Ω SIP resistor                                                 |
-| SW1           |     1 | Slide switch                                                       |
-| SW2           |     1 | Momentary pushbutton switch                                        |
-| U1            |     1 | 68HC16 µC, part # MC68HC16Z1CFC16 (132-pin plastic quad flat pack) |
-| U2            |     1 | Maxim MAX233CPP                                                    |
-| U3            |     1 | 27C256 EPROM containing monitor program                            |
-| U4            |     1 | 7805 regulator, TO-220 size                                        |
-| U5            |     1 | 62256 (32K x 8) static RAM                                         |
-| U6            |     1 | 74HCT245 bidirectional buffer                                      |
-| U7            |     1 | Maxim MAX707CPA                                                    |
-| Y1            |     1 | 32.768kHz watch crystal                                            |
-| None          |     4 | Rubber feet                                                        |
-| None          |     1 | 28-pin socket for U3                                               |
-| None          |     1 | 20-pin socket for U6                                               |
-| None          |     1 | 3" x 5" printed circuit board                                      |
-| None          |     1 | Heatsink for U4, thermalloy # 6078                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 330k Ω , 5% resistor |
+| R3, R4 | 2 | 10k Ω , 5% resistor |
+| R5 | 1 | 470 Ω , 5% resistor |
+| R6 | 1 | 10k Ω SIP resistor |
+| SW1 | 1 | Slide switch |
+| SW2 | 1 | Momentary pushbutton switch |
+| U1 | 1 | 68HC16 µC, part # MC68HC16Z1CFC16 (132-pin plastic quad flat pack) |
+| U2 | 1 | Maxim MAX233CPP |
+| U3 | 1 | 27C256 EPROM containing monitor program |
+| U4 | 1 | 7805 regulator, TO-220 size |
+| U5 | 1 | 62256 (32K x 8) static RAM |
+| U6 | 1 | 74HCT245 bidirectional buffer |
+| U7 | 1 | Maxim MAX707CPA |
+| Y1 | 1 | 32.768kHz watch crystal |
+| None | 4 | Rubber feet |
+| None | 1 | 28-pin socket for U3 |
+| None | 1 | 20-pin socket for U6 |
+| None | 1 | 3" x 5" printed circuit board |
+| None | 1 | Heatsink for U4, thermalloy # 6078 |
 
 ## 68HC16 Module \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Detailed Description
 
@@ -552,51 +552,51 @@ The 68HC16 µC generates various enable signals for different address ranges. Th
 
 Table 8.  Serial Communications Port J3
 
-|   PIN | NAME   | FUNCTION                                         |
-|-------|--------|--------------------------------------------------|
-|     1 | DCD    | Handshake; hard-wired to DTR and DSR             |
-|     2 | RXD    | RS-232-compatible data output from 68HC16 module |
-|     3 | TXD    | RS-232-compatible data input to 68HC16 module    |
-|     4 | DTR    | Handshake; hard-wired to DCD and DSR             |
-|     5 | GND    | Signal ground connection                         |
-|     6 | DSR    | Handshake; hard-wired to DCD and DTR             |
-|     7 | RTS    | Handshake; hard-wired to CTS                     |
-|     8 | CTS    | Handshake; hard-wired to RTS                     |
-|     9 | None   | Unused                                           |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | DCD | Handshake; hard-wired to DTR and DSR |
+| 2 | RXD | RS-232-compatible data output from 68HC16 module |
+| 3 | TXD | RS-232-compatible data input to 68HC16 module |
+| 4 | DTR | Handshake; hard-wired to DCD and DSR |
+| 5 | GND | Signal ground connection |
+| 6 | DSR | Handshake; hard-wired to DCD and DTR |
+| 7 | RTS | Handshake; hard-wired to CTS |
+| 8 | CTS | Handshake; hard-wired to RTS |
+| 9 | None | Unused |
 
 Table 9.  40-Pin Data-Connector Signals
 
-| PIN   | NAME    | FUNCTION                     |
-|-------|---------|------------------------------|
-| 1-4   | GND     | Ground                       |
-| 5, 6  | VPREREG | Unregulated input voltage    |
-| 7, 8  | VCC     | +5V from on-board regulator  |
-| 9     | RD      | Read strobe                  |
-| 10    | WR      | Write strobe                 |
-| 11    | 7E000   | Chip select for 7E000-7E7FF  |
-| 12    | 7E800   | Chip select for 7E800-7EFFF  |
-| 13    | 7F000   | Chip select for 7F000-7F7FF  |
-| 14    | 7F800   | Chip select for 7F800-7FFFF  |
-| 15    | A00     | Address bit 0 (LSB)          |
-| 16    | A01     | Address bit 1                |
-| 17    | A02     | Address bit 2                |
-| 18    | A03     | Address bit 3                |
-| 19    | EXTD0   | Buffered data bus 0 (LSB)    |
-| 20-26 | EXTD1-7 | Buffered data bus bits 1-7   |
-| 27    | IC1     | General I/O port bit 0 (LSB) |
-| 28    | IC2     | General I/O port bit 1       |
-| 29    | IC3     | General I/O port bit 2       |
-| 30    | OC1     | General I/O port bit 3       |
-| 31    | OC2     | General I/O port bit 4       |
-| 32    | OC3     | General I/O port bit 5       |
-| 33    | OC4     | General I/O port bit 6       |
-| 34    | IC4     | General I/O port bit 7       |
-| 35    | MISO    | QSPI master-in, slave-out    |
-| 36    | MOSI    | QSPI master-out, slave-in    |
-| 37    | SCK     | QSPI serial clock            |
-| 38    | PCS0/SS | QSPI chip-select output      |
-| 39    | CLKOUT  | System clock output          |
-| 40    | PWMA    | Pulse-width-modulator output |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1-4 | GND | Ground |
+| 5, 6 | VPREREG | Unregulated input voltage |
+| 7, 8 | VCC | +5V from on-board regulator |
+| 9 | RD | Read strobe |
+| 10 | WR | Write strobe |
+| 11 | 7E000 | Chip select for 7E000-7E7FF |
+| 12 | 7E800 | Chip select for 7E800-7EFFF |
+| 13 | 7F000 | Chip select for 7F000-7F7FF |
+| 14 | 7F800 | Chip select for 7F800-7FFFF |
+| 15 | A00 | Address bit 0 (LSB) |
+| 16 | A01 | Address bit 1 |
+| 17 | A02 | Address bit 2 |
+| 18 | A03 | Address bit 3 |
+| 19 | EXTD0 | Buffered data bus 0 (LSB) |
+| 20-26 | EXTD1-7 | Buffered data bus bits 1-7 |
+| 27 | IC1 | General I/O port bit 0 (LSB) |
+| 28 | IC2 | General I/O port bit 1 |
+| 29 | IC3 | General I/O port bit 2 |
+| 30 | OC1 | General I/O port bit 3 |
+| 31 | OC2 | General I/O port bit 4 |
+| 32 | OC3 | General I/O port bit 5 |
+| 33 | OC4 | General I/O port bit 6 |
+| 34 | IC4 | General I/O port bit 7 |
+| 35 | MISO | QSPI master-in, slave-out |
+| 36 | MOSI | QSPI master-out, slave-in |
+| 37 | SCK | QSPI serial clock |
+| 38 | PCS0/SS | QSPI chip-select output |
+| 39 | CLKOUT | System clock output |
+| 40 | PWMA | Pulse-width-modulator output |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -604,30 +604,30 @@ Table 9.  40-Pin Data-Connector Signals
 
 ## Table 10. 68HC16 Module Memory Map (all address values are in 20-bit hex)
 
-| PIN         | FUNCTION                                      |
-|-------------|-----------------------------------------------|
-| 00000-07FFF | Boot ROM (U3, strobed by CSBOOT)              |
-| 08000-0FFFF | Shadow of boot ROM                            |
-| 10000-17FFF | User RAM (U5, strobed by CS0 and CS2)         |
-| 18000-1FFFF | Shadow of user RAM                            |
-| 20000-203FF | Internal standby RAM; 1kbyte                  |
-| 20400-7DFFF | Unused                                        |
-| 7E000-7E7FF | External chip select (J1 pin 11) (CS7)        |
-| 7E800-7EFFF | External chip select (J1 pin 12) (CS8)        |
-| 7F000-7F7FF | External chip select (J1 pin 13) (CS9)        |
-| 7F800-7FFFF | External chip select (J1 pin 14) (CS10)       |
-| 80000-F7FFF | Not accessed by the 68HC16                    |
-| F8000-FF6FF | Unused                                        |
-| FF700-FF73F | 68HC16's built-in ADC (not used)              |
-| FF740-FF8FF | Unused                                        |
-| FF900-FF93F | General-purpose timer module (GPT)            |
-| FF940-FF9FF | Unused                                        |
-| FFA00-FFA7F | System integration module (SIM)               |
-| FFA80-FFAFF | Unused                                        |
+| PIN | FUNCTION |
+| - | - |
+| 00000-07FFF | Boot ROM (U3, strobed by CSBOOT) |
+| 08000-0FFFF | Shadow of boot ROM |
+| 10000-17FFF | User RAM (U5, strobed by CS0 and CS2) |
+| 18000-1FFFF | Shadow of user RAM |
+| 20000-203FF | Internal standby RAM; 1kbyte |
+| 20400-7DFFF | Unused |
+| 7E000-7E7FF | External chip select (J1 pin 11) (CS7) |
+| 7E800-7EFFF | External chip select (J1 pin 12) (CS8) |
+| 7F000-7F7FF | External chip select (J1 pin 13) (CS9) |
+| 7F800-7FFFF | External chip select (J1 pin 14) (CS10) |
+| 80000-F7FFF | Not accessed by the 68HC16 |
+| F8000-FF6FF | Unused |
+| FF700-FF73F | 68HC16's built-in ADC (not used) |
+| FF740-FF8FF | Unused |
+| FF900-FF93F | General-purpose timer module (GPT) |
+| FF940-FF9FF | Unused |
+| FFA00-FFA7F | System integration module (SIM) |
+| FFA80-FFAFF | Unused |
 | FFB00-FFB07 | Internal standby RAM (SRAM) control registers |
-| FFB08-FFBFF | Unused                                        |
-| FFC00-FFDFF | Queued serial module (QSM)                    |
-| FFE00-FFFFF | Unused                                        |
+| FFB08-FFBFF | Unused |
+| FFC00-FFDFF | Queued serial module (QSM) |
+| FFE00-FFFFF | Unused |
 
 ## Boot ROM
 
@@ -653,19 +653,19 @@ If the LED remains on and does not flash, then the problem is either U3 (the EPR
 
 Table 11.  68HC16 Chip-Select Outputs Truth Table
 
-| ADDRESS RANGE   | CSBOOT   | CS0   | CS1   | CS2   | CS5   | CS6   | CS7   | CS8   | CS9   | CS10   |
-|-----------------|----------|-------|-------|-------|-------|-------|-------|-------|-------|--------|
-| 0xxxx read      | L        | H     | H     | H     | H     | H     | H     | H     | H     | H      |
-| 1xxxx read      | H        | H     | H     | L     | H     | H     | H     | H     | H     | H      |
-| 1xxxx write     | H        | L     | H     | H     | H     | H     | H     | H     | H     | H      |
-| 7E0xx read      | H        | H     | L     | H     | H     | L     | L     | H     | H     | H      |
-| 7E0xx write     | H        | H     | H     | H     | L     | L     | L     | H     | H     | H      |
-| 7E8xx read      | H        | H     | L     | H     | H     | L     | H     | L     | H     | H      |
-| 7E8xx write     | H        | H     | H     | H     | L     | L     | H     | L     | H     | H      |
-| 7F0xx read      | H        | H     | L     | H     | H     | L     | H     | H     | L     | H      |
-| 7F0xx write     | H        | H     | H     | H     | L     | L     | H     | H     | L     | H      |
-| 7F8xx read      | H        | H     | L     | H     | H     | L     | H     | H     | H     | L      |
-| 7F8xx write     | H        | H     | H     | H     | L     | L     | H     | H     | H     | L      |
+| ADDRESS RANGE | CSBOOT | CS0 | CS1 | CS2 | CS5 | CS6 | CS7 | CS8 | CS9 | CS10 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| 0xxxx read | L | H | H | H | H | H | H | H | H | H |
+| 1xxxx read | H | H | H | L | H | H | H | H | H | H |
+| 1xxxx write | H | L | H | H | H | H | H | H | H | H |
+| 7E0xx read | H | H | L | H | H | L | L | H | H | H |
+| 7E0xx write | H | H | H | H | L | L | L | H | H | H |
+| 7E8xx read | H | H | L | H | H | L | H | L | H | H |
+| 7E8xx write | H | H | H | H | L | L | H | L | H | H |
+| 7F0xx read | H | H | L | H | H | L | H | H | L | H |
+| 7F0xx write | H | H | H | H | L | L | H | H | L | H |
+| 7F8xx read | H | H | L | H | H | L | H | H | H | L |
+| 7F8xx write | H | H | H | H | L | L | H | H | H | L |
 
 <!-- image -->
 

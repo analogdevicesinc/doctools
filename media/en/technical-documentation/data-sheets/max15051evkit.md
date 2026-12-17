@@ -18,47 +18,47 @@ The EV kit PCB comes with a MAX15051EWE+ installed.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15051EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C4        |     2 | 22 F F Q 10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A226K                     |
-| C2, C6        |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
-| C3            |     0 | Not installed, capacitor (0805)                                                           |
-| C5            |     0 | Not Installed, capacitor (1206)                                                           |
-| C7            |     1 | 820pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H821K                       |
-| C8            |     1 | 33pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J                         |
-| C9            |     1 | 680pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H681K                       |
-| C10           |     1 | 2.2 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 22 F F Q 10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A226K |
+| C2, C6 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C3 | 0 | Not installed, capacitor (0805) |
+| C5 | 0 | Not Installed, capacitor (1206) |
+| C7 | 1 | 820pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H821K |
+| C8 | 1 | 33pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J |
+| C9 | 1 | 680pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H681K |
+| C10 | 1 | 2.2 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C11           |     1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
-| C12           |     0 | Not installed, capacitor (0603)                                         |
-| JU1           |     1 | 2-pin header                                                            |
-| L1            |     1 | 0.47 F H, 16A inductor Würth 744312047                                  |
-| R1            |     1 | 8.06k I Q 1% resistor (0603)                                            |
-| R2            |     1 | 4.02k I Q 1% resistor (0603)                                            |
-| R3            |     1 | 6.19k I Q 1% resistor (0603)                                            |
-| R4            |     1 | 20k I Q 5% resistor (0603)                                              |
-| R5            |     1 | 48.7 I Q 1% resistor (0603)                                             |
-| R6            |     1 | 100k I Q 5% resistor (0603)                                             |
-| R8            |     0 | Not installed, resistor (0603)                                          |
-| U1            |     1 | Synchronous buck regulator (16 WLP) Maxim MAX15051EWE+                  |
-| -             |     1 | Shunt                                                                   |
-| -             |     1 | PCB: MAX15051 EVALUATION KIT+                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C12 | 0 | Not installed, capacitor (0603) |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 0.47 F H, 16A inductor Würth 744312047 |
+| R1 | 1 | 8.06k I Q 1% resistor (0603) |
+| R2 | 1 | 4.02k I Q 1% resistor (0603) |
+| R3 | 1 | 6.19k I Q 1% resistor (0603) |
+| R4 | 1 | 20k I Q 5% resistor (0603) |
+| R5 | 1 | 48.7 I Q 1% resistor (0603) |
+| R6 | 1 | 100k I Q 5% resistor (0603) |
+| R8 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | Synchronous buck regulator (16 WLP) Maxim MAX15051EWE+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX15051 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Würth Electronik GmbH & Co. KG         | 201-785-8800 | www.we-online.com           |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note: Indicate that you are using the MAX15051 when contacting these component suppliers.
 
@@ -99,10 +99,10 @@ PWRGD  is  an  open-drain output that goes high impedance when VFB is above 92.5
 
 ## Table 1. Regulator Enable (EN) Jumper JU1 Description
 
-| SHUNT POSITION   | DESCRIPTION      |
-|------------------|------------------|
-| Installed        | Disables the IC  |
-| Not installed*   | Normal operation |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed | Disables the IC |
+| Not installed* | Normal operation |
 
 ## Procedure
 
@@ -178,9 +178,9 @@ Figure 6. MAX15051 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

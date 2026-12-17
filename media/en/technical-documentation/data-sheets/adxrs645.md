@@ -37,13 +37,13 @@ A temperature output is provided for compensation techniques. Two digital self-t
 
 ## TABLE OF CONTENTS
 
-| Features................................................................ 1 Applications........................................................... 1 Functional Block Diagram......................................1 General Description...............................................1 Specifications........................................................ 3 Absolute Maximum Ratings...................................5 Recommended Soldering Profile........................5 Rate Sensitive Axis............................................ 5 ESD Caution.......................................................5 Pin Configuration and Function Descriptions........ 6   | Theory of Operation.............................................10 Setting Bandwidth............................................ 10 Temperature Output and Calibration................10 Supply Ratiometricity........................................10 Range Extension..............................................10 Self-Test Function.............................................10 Continuous Self-Test........................................10 Outline Dimensions..............................................11 Ordering Guide.................................................11   |
-|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | Evaluation Boards............................................ 11                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| Typical Performance Characteristics.....................7                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| REVISION HISTORY                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| 2/2022-Rev. B to Rev. C                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| Added Recommended Soldering Profile Change to Setting Bandwidth Section...........................................................................................................                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | Section.............................................................................................5 10                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| Features................................................................ 1 Applications........................................................... 1 Functional Block Diagram......................................1 General Description...............................................1 Specifications........................................................ 3 Absolute Maximum Ratings...................................5 Recommended Soldering Profile........................5 Rate Sensitive Axis............................................ 5 ESD Caution.......................................................5 Pin Configuration and Function Descriptions........ 6 | Theory of Operation.............................................10 Setting Bandwidth............................................ 10 Temperature Output and Calibration................10 Supply Ratiometricity........................................10 Range Extension..............................................10 Self-Test Function.............................................10 Continuous Self-Test........................................10 Outline Dimensions..............................................11 Ordering Guide.................................................11 |
+| - | - |
+|  | Evaluation Boards............................................ 11 |
+| Typical Performance Characteristics.....................7 |  |
+| REVISION HISTORY |  |
+| 2/2022-Rev. B to Rev. C |  |
+| Added Recommended Soldering Profile Change to Setting Bandwidth Section........................................................................................................... | Section.............................................................................................5 10 |
 
 <!-- image -->
 
@@ -53,48 +53,48 @@ All minimum and maximum specifications are guaranteed. Typical specifications ar
 
 Table 1.
 
-| Parameter                  | Test Conditions/Comments                       |   Min | Typ    |   Max | Unit       |
-|----------------------------|------------------------------------------------|-------|--------|-------|------------|
-| SENSITIVITY 1              | Clockwise rotation is positive output          |       |        |       |            |
-| Measurement Range 2, 3     |                                                |       | ±2000  |       | °/sec      |
-| Initial                    | T A = 25°C                                     |       | 1      |       | mV/°/sec   |
-| Temperature Drift          | Uncompensated, -40°C to +150°C 4               |       | ±5     |       | %          |
-|                            | Uncompensated, 150°C to 175°C                  |       | -35    |       | %          |
-| Nonlinearity               | Best fit straight line                         |       | 0.1    |       | %of FS     |
-| NULL 1                     |                                                |       |        |       |            |
-| Initial                    | T A = 25°C                                     |   2.4 | 2.5    |   2.6 | V          |
-| Temperature Drift          | Uncompensated, -40°C to +150°C 4               |       | ±50    |       | °/sec      |
-|                            | Uncompensated, 150°C to 175°C                  |       | ±150   |       | °/sec      |
-| Linear Acceleration Effect | Any axis                                       |       | 0.1    |       | °/sec/ g   |
-| Vibration Rectification    | 25 g rms, 50 Hz to 5 kHz                       |       | 0.0006 |       | °/sec/ g 2 |
-| NOISE PERFORMANCE          |                                                |       |        |       |            |
-| Rate Noise Density         | T A ≤ 25°C                                     |       | 0.25   |       | °/sec/√Hz  |
-| Resolution Floor           | T A = 25°C, 1 minute to 1 hour in-run          |       | 100    |       | °/hr       |
-|                            | T A = 150°C, 1 minute to 1 hour in-run         |       | 150    |       | °/hr       |
-| FREQUENCY RESPONSE         |                                                |       |        |       |            |
-| Bandwidth (±3 dB) 5        | No external filter                             |       | 2000   |       | Hz         |
-| Sensor Resonant Frequency  |                                                |  15.5 | 17.5   |    20 | kHz        |
-| SELF-TEST 1                |                                                |       |        |       |            |
-| ST1 RATEOUT Response       | ST1 pin from Logic 0 to Logic 1                |       | -1300  |       | °/sec      |
-| ST2 RATEOUT Response       | ST2 pin from Logic 0 to Logic 1                |       | 1300   |       | °/sec      |
-| ST1 to ST2 Mismatch 6      |                                                |       | ±2     |       | %          |
-| Logic 1 Input Voltage      |                                                |   3.3 |        |       | V          |
-| Logic 0 Input Voltage      |                                                |       |        |   1.7 | V          |
-| Input Impedance            | To common                                      |    40 | 50     |   100 | kΩ         |
-| TEMPERATURE SENSOR 1       |                                                |       |        |       |            |
-| V TEMP at 25°C             | Load = 10 MΩ                                   |   2.3 | 2.4    |   2.5 | V          |
-| Scale Factor 7             | 25°C, V RATIO = 5 V                            |       | 9      |       | mV/°C      |
-| TURN-ON TIME 8             | Power on to ±2°/sec of final with CP5 = 100 nF |       | 50     |       | ms         |
-| OUTPUT DRIVE CAPABILITY    |                                                |       |        |       |            |
-| Current Drive              | For rated specifications                       |       |        |   200 | µA         |
-| Capacitive Load Drive      |                                                |       |        |  1000 | pF         |
-| POWER SUPPLY               |                                                |       |        |       |            |
-| Operating Voltage (V S )   |                                                |  4.75 | 5.00   |  5.25 | V          |
-| Quiescent Supply Current   |                                                |       | 3.5    |       | mA         |
-| TEMPERATURE RANGE          |                                                |       |        |       |            |
-| Specified Performance      |                                                |   -40 |        |  +175 | °C         |
-| LIFESPAN                   |                                                |       |        |       |            |
-| Usable Life Expectancy     | T A = 175°C                                    |  1000 |        |       | Hours      |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| SENSITIVITY 1 | Clockwise rotation is positive output |  |  |  |  |
+| Measurement Range 2, 3 |  |  | ±2000 |  | °/sec |
+| Initial | T A = 25°C |  | 1 |  | mV/°/sec |
+| Temperature Drift | Uncompensated, -40°C to +150°C 4 |  | ±5 |  | % |
+|  | Uncompensated, 150°C to 175°C |  | -35 |  | % |
+| Nonlinearity | Best fit straight line |  | 0.1 |  | %of FS |
+| NULL 1 |  |  |  |  |  |
+| Initial | T A = 25°C | 2.4 | 2.5 | 2.6 | V |
+| Temperature Drift | Uncompensated, -40°C to +150°C 4 |  | ±50 |  | °/sec |
+|  | Uncompensated, 150°C to 175°C |  | ±150 |  | °/sec |
+| Linear Acceleration Effect | Any axis |  | 0.1 |  | °/sec/ g |
+| Vibration Rectification | 25 g rms, 50 Hz to 5 kHz |  | 0.0006 |  | °/sec/ g 2 |
+| NOISE PERFORMANCE |  |  |  |  |  |
+| Rate Noise Density | T A ≤ 25°C |  | 0.25 |  | °/sec/√Hz |
+| Resolution Floor | T A = 25°C, 1 minute to 1 hour in-run |  | 100 |  | °/hr |
+|  | T A = 150°C, 1 minute to 1 hour in-run |  | 150 |  | °/hr |
+| FREQUENCY RESPONSE |  |  |  |  |  |
+| Bandwidth (±3 dB) 5 | No external filter |  | 2000 |  | Hz |
+| Sensor Resonant Frequency |  | 15.5 | 17.5 | 20 | kHz |
+| SELF-TEST 1 |  |  |  |  |  |
+| ST1 RATEOUT Response | ST1 pin from Logic 0 to Logic 1 |  | -1300 |  | °/sec |
+| ST2 RATEOUT Response | ST2 pin from Logic 0 to Logic 1 |  | 1300 |  | °/sec |
+| ST1 to ST2 Mismatch 6 |  |  | ±2 |  | % |
+| Logic 1 Input Voltage |  | 3.3 |  |  | V |
+| Logic 0 Input Voltage |  |  |  | 1.7 | V |
+| Input Impedance | To common | 40 | 50 | 100 | kΩ |
+| TEMPERATURE SENSOR 1 |  |  |  |  |  |
+| V TEMP at 25°C | Load = 10 MΩ | 2.3 | 2.4 | 2.5 | V |
+| Scale Factor 7 | 25°C, V RATIO = 5 V |  | 9 |  | mV/°C |
+| TURN-ON TIME 8 | Power on to ±2°/sec of final with CP5 = 100 nF |  | 50 |  | ms |
+| OUTPUT DRIVE CAPABILITY |  |  |  |  |  |
+| Current Drive | For rated specifications |  |  | 200 | µA |
+| Capacitive Load Drive |  |  |  | 1000 | pF |
+| POWER SUPPLY |  |  |  |  |  |
+| Operating Voltage (V S ) |  | 4.75 | 5.00 | 5.25 | V |
+| Quiescent Supply Current |  |  | 3.5 |  | mA |
+| TEMPERATURE RANGE |  |  |  |  |  |
+| Specified Performance |  | -40 |  | +175 | °C |
+| LIFESPAN |  |  |  |  |  |
+| Usable Life Expectancy | T A = 175°C | 1000 |  |  | Hours |
 
 1 Parameter is linearly ratiometric with V RATIO .
 
@@ -108,8 +108,8 @@ Table 1.
 
 Table 1.
 
-| Parameter   | Test Conditions/Comments   | Min   | Typ   | Max   | Unit   |
-|-------------|----------------------------|-------|-------|-------|--------|
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
 
 <!-- image -->
 
@@ -117,18 +117,18 @@ Table 1.
 
 ## Table 2.
 
-| Parameter                                 | Rating           |
-|-------------------------------------------|------------------|
-| Acceleration (Any Axis, 0.5 ms)           |                  |
-| Unpowered                                 | 10,000 g         |
-| Powered                                   | 10,000 g         |
-| V DD , AV CC                              | -0.3 V to +6.6 V |
-| V RATIO                                   | AV CC            |
-| ST1, ST2                                  | AV CC            |
-| Output Short-Circuit Duration (Any Pin to | Indefinite       |
-| Common)                                   |                  |
-| Operating Temperature Range               | -55°C to +175°C  |
-| Storage Temperature Range                 | -65°C to +185°C  |
+| Parameter | Rating |
+| - | - |
+| Acceleration (Any Axis, 0.5 ms) |  |
+| Unpowered | 10,000 g |
+| Powered | 10,000 g |
+| V DD , AV CC | -0.3 V to +6.6 V |
+| V RATIO | AV CC |
+| ST1, ST2 | AV CC |
+| Output Short-Circuit Duration (Any Pin to | Indefinite |
+| Common) |  |
+| Operating Temperature Range | -55°C to +175°C |
+| Storage Temperature Range | -65°C to +185°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -160,23 +160,23 @@ Figure 3. Pin Configuration (Top View)
 
 Table 3. Pin Function Descriptions
 
-| Pin Number   | Mnemonic   | Description                             |
-|--------------|------------|-----------------------------------------|
-| A1           | CP3        | Charge pump capacitor, 22 nF            |
-| A2           | CP5        | HV filter capacitor, 100 nF             |
-| A3           | ST1        | Positive self-test                      |
-| B1           | CP4        | Charge pump capacitor, 22 nF            |
-| B2           | V DD       | Positive charge pump supply             |
-| B3           | ST2        | Negative self-test                      |
-| C1           | CP1        | Charge pump capacitor, 22 nF            |
-| C2           | PGND       | Charge pump supply return               |
-| C3           | TEMP       | Temperature voltage output              |
-| D1           | CP2        | Charge pump capacitor, 22 nF            |
-| D2           | RATEOUT    | Rate signal output                      |
-| E1           | AV CC      | Positive analog supply                  |
-| E2           | SUMJ       | Output amplifier summing junction       |
-| F1           | AGND       | Analog supply return                    |
-| F2           | V RATIO    | Reference supply for ratiometric output |
+| Pin Number | Mnemonic | Description |
+| - | - | - |
+| A1 | CP3 | Charge pump capacitor, 22 nF |
+| A2 | CP5 | HV filter capacitor, 100 nF |
+| A3 | ST1 | Positive self-test |
+| B1 | CP4 | Charge pump capacitor, 22 nF |
+| B2 | V DD | Positive charge pump supply |
+| B3 | ST2 | Negative self-test |
+| C1 | CP1 | Charge pump capacitor, 22 nF |
+| C2 | PGND | Charge pump supply return |
+| C3 | TEMP | Temperature voltage output |
+| D1 | CP2 | Charge pump capacitor, 22 nF |
+| D2 | RATEOUT | Rate signal output |
+| E1 | AV CC | Positive analog supply |
+| E2 | SUMJ | Output amplifier summing junction |
+| F1 | AGND | Analog supply return |
+| F2 | V RATIO | Reference supply for ratiometric output |
 
 Figure 4. Pin Configuration (3D View)
 
@@ -302,14 +302,14 @@ The on-chip integration of the ADXRS645 gives it higher reliability than is obta
 
 ## ORDERING GUIDE
 
-| Model 1      | Temperature Range   | Package Description               | Packing Quantity   | Package Option   |
-|--------------|---------------------|-----------------------------------|--------------------|------------------|
-| ADXRS645HDYZ | -40°C to +175°C     | 15-Lead Ceramic DIP Vertical Form | Tray, 96           | DY-15-1          |
+| Model 1 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| ADXRS645HDYZ | -40°C to +175°C | 15-Lead Ceramic DIP Vertical Form | Tray, 96 | DY-15-1 |
 
 ## EVALUATION BOARDS
 
-| Model 1        | Description      |
-|----------------|------------------|
+| Model 1 | Description |
+| - | - |
 | EVAL-ADXRS645Z | Evaluation Board |
 
 <!-- image -->

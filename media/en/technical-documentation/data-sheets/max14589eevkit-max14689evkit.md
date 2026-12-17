@@ -56,21 +56,21 @@ The EV kits are powered by a user-supplied 1.6V to 5.5V external  DC  power  sup
 
 ## Table 1. Jumper Settings (J6, J7, JU1-JU4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                         |
-|----------|------------------|-------------------------------------------------------------------------------------|
-| J6       | 1-2              | Connects NC1 on U2 to DC bias applied at test point T7 through a 475kΩ resistor     |
-| J6       | 3-4              | Connects COM1 on U2 to DC bias applied at test point T7 through a 475kΩ resistor    |
-| J7       | 1-2              | Connects NC2 on U2 to DC bias applied at test point T8 through a 475kΩ resistor     |
-| J7       | 3-4              | Connects COM2 on U2 to DC bias applied at test point T8 through a 475kΩ resistor    |
-| JU1      | 1-2              | Connects V CC of U1 to GND; places U1 in shutdown mode                              |
-| JU1      | 2-3*             | Connects V CC of U1 to the power-supply bus; places U1 in normal, powered operation |
-| JU2      | 1-2              | Connects the external power supply applied at T2 to the power-supply bus            |
-| JU2      | 3-4*             | Connects the regulated LDO output to the power-supply bus                           |
-| JU2      | 5-6              | Connects raw V BUS voltage from the USB to the power-supply bus                     |
-| JU3      | 1-2*             | Connects CB of U1 and U2 to GND; NC_ and COM_ are electrically connected            |
-| JU3      | 2-3              | Connects CB of U1 and U2 to V CC ; NO_ and COM_ are electrically connected          |
-| JU4      | 1-2              | Connects V CC of U2 to GND; places U3 in shutdown mode                              |
-| JU4      | 2-3*             | Connects V CC of U2 to power supply bus; places U3 in normal, powered operation     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J6 | 1-2 | Connects NC1 on U2 to DC bias applied at test point T7 through a 475kΩ resistor |
+| J6 | 3-4 | Connects COM1 on U2 to DC bias applied at test point T7 through a 475kΩ resistor |
+| J7 | 1-2 | Connects NC2 on U2 to DC bias applied at test point T8 through a 475kΩ resistor |
+| J7 | 3-4 | Connects COM2 on U2 to DC bias applied at test point T8 through a 475kΩ resistor |
+| JU1 | 1-2 | Connects V CC of U1 to GND; places U1 in shutdown mode |
+| JU1 | 2-3* | Connects V CC of U1 to the power-supply bus; places U1 in normal, powered operation |
+| JU2 | 1-2 | Connects the external power supply applied at T2 to the power-supply bus |
+| JU2 | 3-4* | Connects the regulated LDO output to the power-supply bus |
+| JU2 | 5-6 | Connects raw V BUS voltage from the USB to the power-supply bus |
+| JU3 | 1-2* | Connects CB of U1 and U2 to GND; NC_ and COM_ are electrically connected |
+| JU3 | 2-3 | Connects CB of U1 and U2 to V CC ; NO_ and COM_ are electrically connected |
+| JU4 | 1-2 | Connects V CC of U2 to GND; places U3 in shutdown mode |
+| JU4 | 2-3* | Connects V CC of U2 to power supply bus; places U3 in normal, powered operation |
 
 ## Evaluate: MAX14589E/MAX14594E/ MAX14689
 
@@ -88,37 +88,37 @@ An  indicator  diode  (D1)  is  included  on  the  EV  kits, indicating  that  a
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                      |
-|---------------|-------|--------------------------------------------------|
-| C1, C4        |     2 | 0.01µF ±10%, 16V X7R ceramic capacitors (0603)   |
-| C2            |     1 | 4.7µF ±10%, 10V X7R ceramic capacitor (0805)     |
-| C3, C5-C7     |     4 | 1µF ±10%, 10V X5R ceramic capacitors (0603)      |
-| D1            |     1 | Green LED (1206) Lumex SML-LX1206GW-TR           |
-| J1            |     1 | Micro-USB, type-B receptacle Hirose ZX62D-B-5PA8 |
-| J2-J5         |     4 | Side-mount SMAconnectors Johnson 142-0701-851    |
-| J6, J7        |     2 | 4-pin, single-row headers                        |
-| JU1, JU3, JU4 |     3 | 3-pin, single-row headers                        |
-| JU2           |     1 | 6-pin, dual-row header                           |
-| P1-P3         |     3 | 3.5mm audio connectors CUI Inc. SJ1-3523NG       |
-| R1            |     1 | 31.6kΩ ±1% resistor (0805)                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 0.01µF ±10%, 16V X7R ceramic capacitors (0603) |
+| C2 | 1 | 4.7µF ±10%, 10V X7R ceramic capacitor (0805) |
+| C3, C5-C7 | 4 | 1µF ±10%, 10V X5R ceramic capacitors (0603) |
+| D1 | 1 | Green LED (1206) Lumex SML-LX1206GW-TR |
+| J1 | 1 | Micro-USB, type-B receptacle Hirose ZX62D-B-5PA8 |
+| J2-J5 | 4 | Side-mount SMAconnectors Johnson 142-0701-851 |
+| J6, J7 | 2 | 4-pin, single-row headers |
+| JU1, JU3, JU4 | 3 | 3-pin, single-row headers |
+| JU2 | 1 | 6-pin, dual-row header |
+| P1-P3 | 3 | 3.5mm audio connectors CUI Inc. SJ1-3523NG |
+| R1 | 1 | 31.6kΩ ±1% resistor (0805) |
 
 ## EV Kit-Specific Component List
 
-| PART            | DESIGNATION   | DESCRIPTION                                                   |
-|-----------------|---------------|---------------------------------------------------------------|
-| MAX14589EEVKIT# | U1, U3        | High-density DPDT analog switches (9 WLP) Maxim MAX14589EEWL+ |
-| MAX14594EEVKIT# | U1, U3        | High-density DPDT analog switches (9 WLP) Maxim MAX14594EEWL+ |
-| MAX14689EVKIT#  | U1, U3        | High-density DPDT analog switches (9 WLP) Maxim MAX14689EWL+  |
+| PART | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX14589EEVKIT# | U1, U3 | High-density DPDT analog switches (9 WLP) Maxim MAX14589EEWL+ |
+| MAX14594EEVKIT# | U1, U3 | High-density DPDT analog switches (9 WLP) Maxim MAX14594EEWL+ |
+| MAX14689EVKIT# | U1, U3 | High-density DPDT analog switches (9 WLP) Maxim MAX14689EWL+ |
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE              | WEBSITE                    |
-|---------------------------|--------------------|----------------------------|
-| Bourns, Inc.              | 951-781-5500 x2778 | www.bourns.com/            |
-| CUI Inc.                  | 800-275-4899       | www.cui.com/               |
-| Hirose Electric Co. Ltd.  | -                  | www.hirose-connectors.com/ |
-| Johnson Components        | 507-833-8822       | johnsoncomponents.com/     |
-| Lumex Optocomponents Inc. | 800-278-5666       | www.lumex.com/             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bourns, Inc. | 951-781-5500 x2778 | www.bourns.com/ |
+| CUI Inc. | 800-275-4899 | www.cui.com/ |
+| Hirose Electric Co. Ltd. | - | www.hirose-connectors.com/ |
+| Johnson Components | 507-833-8822 | johnsoncomponents.com/ |
+| Lumex Optocomponents Inc. | 800-278-5666 | www.lumex.com/ |
 
 Note: Indicate that you are using the MAX14589/MAX14594/MAX14689 when contacting these component suppliers.
 
@@ -126,21 +126,21 @@ Note: Indicate that you are using the MAX14589/MAX14594/MAX14689 when contacting
 
 Evaluate: MAX14589E/MAX14594E/ MAX14689
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| R2            |     1 | 7.32kΩ ±1% resistor (0805)                                                      |
-| R3            |     1 | 100kΩ ±10%, 0.5W potentiometer Bourns 3296W-1-104LF                             |
-| R4            |     1 | 100kΩ ±1% resistor (0805)                                                       |
-| R5            |     1 | 1kΩ ±5% resistor (0805)                                                         |
-| R6, R7        |     2 | 49.9Ω ±1% resistors (0805)                                                      |
-| R8-R11        |     4 | 475kΩ ±1% resistors (0805)                                                      |
-| T1, T4-T6     |     4 | Black test points                                                               |
-| T2, T3        |     2 | Red test points                                                                 |
-| T7, T8        |     2 | White test points                                                               |
-| U1, U3        |     2 | See the EV Kit-Specific Component List                                          |
-| U2            |     1 | Ultra-low-I Q , low-dropout linear regulator with POK (6 SOT) Maxim MAX8880EUT+ |
-| -             |     8 | Shunts                                                                          |
-| -             |     1 | PCB: MAX14589/94/689 EVKIT                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 7.32kΩ ±1% resistor (0805) |
+| R3 | 1 | 100kΩ ±10%, 0.5W potentiometer Bourns 3296W-1-104LF |
+| R4 | 1 | 100kΩ ±1% resistor (0805) |
+| R5 | 1 | 1kΩ ±5% resistor (0805) |
+| R6, R7 | 2 | 49.9Ω ±1% resistors (0805) |
+| R8-R11 | 4 | 475kΩ ±1% resistors (0805) |
+| T1, T4-T6 | 4 | Black test points |
+| T2, T3 | 2 | Red test points |
+| T7, T8 | 2 | White test points |
+| U1, U3 | 2 | See the EV Kit-Specific Component List |
+| U2 | 1 | Ultra-low-I Q , low-dropout linear regulator with POK (6 SOT) Maxim MAX8880EUT+ |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX14589/94/689 EVKIT |
 
 Figure 1a. MAX14589E/MAX14594E/MAX14689 EV Kit Schematic (Sheet 1 of 2)
 
@@ -182,11 +182,11 @@ Figure 6. MAX14589E/MAX14594E/MAX14689 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14589E EVKIT# | EV Kit |
 | MAX14594E EVKIT# | EV Kit |
-| MAX14689 EVKIT#  | EV Kit |
+| MAX14689 EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
@@ -198,9 +198,9 @@ Evaluate: MAX14589E/MAX14594E/ MAX14689
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

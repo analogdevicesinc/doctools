@@ -51,10 +51,10 @@ Place a shunt across pins 1-2 on jumper JU2 for normal operation. To place the d
 
 ## Table 1. EN Configuration (JU1)
 
-| SHUNT POSITION   | DESCRIPTION                                                     |
-|------------------|-----------------------------------------------------------------|
-| Pins 1-2*        | Connects the EN pin to the voltage at PVDD for normal operation |
-| Pins 2-3         | Connects the EN pin to ground to enter shutdown mode            |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Pins 1-2* | Connects the EN pin to the voltage at PVDD for normal operation |
+| Pins 2-3 | Connects the EN pin to ground to enter shutdown mode |
 
 *Default position.
 
@@ -76,24 +76,24 @@ The EV kit  provides  a  PGOOD  test  point  to  monitor  the status  of  the  d
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1-C3         |     3 | 47μF ±10%, 6.3V X7R ceramic capacitors (1210) Murata GCM32ER70J476K       |
-| C4            |     0 | Not installed, ceramic capacitors                                         |
-| C5            |     1 | 10μF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C106K            |
-| C6            |     1 | 4.7μF ±10%, 16V X7R ceramic capacitor (0805) Murata GCM21BR71C475K        |
-| C7            |     1 | 68μF ±20%, 10V, aluminum electrolytic capacitor Murata ECASD61A686M015K00 |
-| C8            |     1 | 1μF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H105K             |
-| J1            |     1 | 20-pin (2 x 10) right-angle receptacle, 0.1in                             |
-| JU1, JU2      |     2 | 3-pin headers, 2.54mm                                                     |
-| JU3           |     1 | 2-pin header, 2.54mm                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C3 | 3 | 47μF ±10%, 6.3V X7R ceramic capacitors (1210) Murata GCM32ER70J476K |
+| C4 | 0 | Not installed, ceramic capacitors |
+| C5 | 1 | 10μF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C106K |
+| C6 | 1 | 4.7μF ±10%, 16V X7R ceramic capacitor (0805) Murata GCM21BR71C475K |
+| C7 | 1 | 68μF ±20%, 10V, aluminum electrolytic capacitor Murata ECASD61A686M015K00 |
+| C8 | 1 | 1μF ±10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H105K |
+| J1 | 1 | 20-pin (2 x 10) right-angle receptacle, 0.1in |
+| JU1, JU2 | 2 | 3-pin headers, 2.54mm |
+| JU3 | 1 | 2-pin header, 2.54mm |
 
 ## Evaluates: MAX20010C, MAX20010D, MAX20010E
 
 ## Table 2. SYNC Settings
 
-| BIT     | BIT DESCRIPTION                                                                                                                                                       |
-|---------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| BIT | BIT DESCRIPTION |
+| - | - |
 | SO[1:0] | SYNC I/O Select 00 - Master: Input, rising edge starts cycle 01 - Master: Input, falling edge starts cycle 10 - Master: Output, falling edge starts cycle 11 - Unused |
 
 ## Output Voltage
@@ -106,19 +106,19 @@ Careful PCB layout is critical to performance.  Place the input capacitor (C5) n
 
 *EP = Exposed pad. /V denotes an automotive qualified part
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| L1            |     1 | 0.22μH inductor Coilcraft XAL4020-221ME                             |
-| R1            |     1 | 0Ω ±1% resistor (0402)                                              |
-| R2            |     1 | 100Ω ±1% resistor (0402)                                            |
-| R3, R6-R9     |     5 | 1kΩ ±1% resistors (0402)                                            |
-| R4            |     1 | 100kΩ ±1% resistor (0402)                                           |
-| R5            |     1 | 10kΩ ±5% resistor (0402)                                            |
-| R10           |     1 | 100Ω ±5% resistor (0402)                                            |
-| U1            |     1 | Automotive step-down converter (20 TQFN-EP*) Maxim MAX20010DATPN/V+ |
-| -             |     1 | 0.25in U-shaped wire loop, 20G plated solid copper                  |
-| -             |     1 | Shunts                                                              |
-| -             |     1 | PCB: MAX20010 EVALUATION KIT                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 0.22μH inductor Coilcraft XAL4020-221ME |
+| R1 | 1 | 0Ω ±1% resistor (0402) |
+| R2 | 1 | 100Ω ±1% resistor (0402) |
+| R3, R6-R9 | 5 | 1kΩ ±1% resistors (0402) |
+| R4 | 1 | 100kΩ ±1% resistor (0402) |
+| R5 | 1 | 10kΩ ±5% resistor (0402) |
+| R10 | 1 | 100Ω ±5% resistor (0402) |
+| U1 | 1 | Automotive step-down converter (20 TQFN-EP*) Maxim MAX20010DATPN/V+ |
+| - | 1 | 0.25in U-shaped wire loop, 20G plated solid copper |
+| - | 1 | Shunts |
+| - | 1 | PCB: MAX20010 EVALUATION KIT |
 
 │
 
@@ -152,8 +152,8 @@ Figure 6. MAX20010 EV Kit PCB Layout-Solder Side
 
 #Denotes RoHS compliant.
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20010EVKIT# | EV Kit |
 
 │
@@ -162,14 +162,14 @@ Figure 6. MAX20010 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                              | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 4/15            | Initial release                                                                          | -               |
-|                 1 | 6/15            | Updated Figure 1                                                                         | 3               |
-|                 2 | 11/17           | Updated the Component List (C1, C2, C3, C4, and U1)                                      | 2               |
-|                 3 | 3/19            | Updated references to MAX20010 to indicate that EV kit evaluates MAX20010C and MAX20010D | 1-5             |
-|                 4 | 5/19            | Updated General Description and Quick Start                                              | 1               |
-|                 5 | 8/20            | Added MAX20010E                                                                          | 1-5             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/15 | Initial release | - |
+| 1 | 6/15 | Updated Figure 1 | 3 |
+| 2 | 11/17 | Updated the Component List (C1, C2, C3, C4, and U1) | 2 |
+| 3 | 3/19 | Updated references to MAX20010 to indicate that EV kit evaluates MAX20010C and MAX20010D | 1-5 |
+| 4 | 5/19 | Updated General Description and Quick Start | 1 |
+| 5 | 8/20 | Added MAX20010E | 1-5 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

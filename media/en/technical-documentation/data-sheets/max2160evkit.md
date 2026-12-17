@@ -5,42 +5,42 @@ The MAX2160 evaluation kit (EV kit) simplifies the testing and evaluation of the
 
 This document provides a list of equipment required to evaluate the device, a straightforward test procedure to verify functionality, a description of the EV kit circuit, the circuit  schematic,  a  bill  of  materials  (BOM)  for  the  kit, and artwork for each layer of the PC board.
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                                                   |
-|------------------------------------------------|-------|---------------------------------------------------------------|
-| C1, C14, C15, C20-C24, C34, C35, C36, C38, C39 |    13 | 0.01µF ± 10% ceramic capacitors (0402) Murata GRM155R71E103K  |
-| C2                                             |     1 | 27pF ± 5% ceramic capacitor (0402) Murata GRM1555C1H270J      |
-| C3, C4, C5, C7-C10, C12, C16, C17, C19         |    11 | 100pF ± 5% ceramic capacitors (0402) Murata GRM1555C1H101J    |
-| C6, C18                                        |     2 | 1000pF ceramic capacitors (0402) Murata GRM155R71H102K        |
-| C11                                            |     1 | 0 Ω resistor (0402)                                           |
-| C13                                            |     0 | Not installed                                                 |
-| C25, C26                                       |     2 | 1µF ± 10% ceramic capacitors (0402) Murata GRM155R60J105K     |
-| C27                                            |     1 | 0.1µF ± 10% ceramic capacitor (0402) Murata GRM155R71C104K    |
-| C28                                            |     1 | 0.047µF ceramic capacitor (0402) Murata GRM155R71A473K        |
-| C29                                            |     1 | 470pF ± 5% ceramic capacitor (0402) Murata GRM1555C1H471J     |
-| C30                                            |     1 | 220pF ± 5% ceramic capacitor (0402) Murata GRM1555C1H221J     |
-| C31, C32, C33                                  |     3 | 10µF ± 10% tantalum capacitors (C case) AVX TAJC106K016       |
-| C37                                            |     1 | 470nF ± 10% ceramic capacitor (0402) Murata GRM155R60J474K    |
-| J1, J2, J3, J5, J8, J9                         |     6 | Edge-mount SMA connectors-round contacts Johnson 142-0701-801 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C14, C15, C20-C24, C34, C35, C36, C38, C39 | 13 | 0.01µF ± 10% ceramic capacitors (0402) Murata GRM155R71E103K |
+| C2 | 1 | 27pF ± 5% ceramic capacitor (0402) Murata GRM1555C1H270J |
+| C3, C4, C5, C7-C10, C12, C16, C17, C19 | 11 | 100pF ± 5% ceramic capacitors (0402) Murata GRM1555C1H101J |
+| C6, C18 | 2 | 1000pF ceramic capacitors (0402) Murata GRM155R71H102K |
+| C11 | 1 | 0 Ω resistor (0402) |
+| C13 | 0 | Not installed |
+| C25, C26 | 2 | 1µF ± 10% ceramic capacitors (0402) Murata GRM155R60J105K |
+| C27 | 1 | 0.1µF ± 10% ceramic capacitor (0402) Murata GRM155R71C104K |
+| C28 | 1 | 0.047µF ceramic capacitor (0402) Murata GRM155R71A473K |
+| C29 | 1 | 470pF ± 5% ceramic capacitor (0402) Murata GRM1555C1H471J |
+| C30 | 1 | 220pF ± 5% ceramic capacitor (0402) Murata GRM1555C1H221J |
+| C31, C32, C33 | 3 | 10µF ± 10% tantalum capacitors (C case) AVX TAJC106K016 |
+| C37 | 1 | 470nF ± 10% ceramic capacitor (0402) Murata GRM155R60J474K |
+| J1, J2, J3, J5, J8, J9 | 6 | Edge-mount SMA connectors-round contacts Johnson 142-0701-801 |
 
 ## Component List
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                             |
-|-------------------------------------------------|-------|-------------------------------------------------------------------------|
-| J4                                              |     1 | DB25 connector-right-angle male AMP 747238-4                            |
-| J6                                              |     0 | 2-pin in-line header-0.100in centers Sullins PTC36SAAN                  |
-| J7                                              |     1 | 2-pin in-line header-0.100in centers Sullins PTC36SAAN                  |
-| J7, J27                                         |     2 | Shorting jumpers Sullins STC02SYAN                                      |
-| J10                                             |     0 | Scope probe Tektronix 131-4244-00 (not installed)                       |
-| J11, J12                                        |     2 | PC-mount SMA connectors Johnson 142-0701-201                            |
-| J13-J17, TP1-TP4                                |     9 | Mini red test points Keystone 5000                                      |
-| J18-J26                                         |     0 | 2-pin in-line headers-0.100in centers Sullins PTC36SAAN (not installed) |
-| J27                                             |     1 | 3-pin in-line header-0.100in centers Sullins PTC36SAAN                  |
-| L1                                              |     0 | 10nH ± 5% inductor (0402) Murata LQG15HN10NJ00 (not installed)          |
-| R1, R2, R4, R6, R7, R8, R18, R27, R28, R31, R33 |    11 | 0 Ω resistors (0402)                                                    |
-| R3, R5, R19                                     |     0 | Not installed                                                           |
-| R9-R13, R32                                     |     6 | 4.7k Ω ± 5% resistors (0402)                                            |
-| R16, R17                                        |     2 | 20k Ω ± 5% resistors (0402)                                             |
-| R20                                             |     1 | 1.2k Ω ± 5% resistor (0402)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J4 | 1 | DB25 connector-right-angle male AMP 747238-4 |
+| J6 | 0 | 2-pin in-line header-0.100in centers Sullins PTC36SAAN |
+| J7 | 1 | 2-pin in-line header-0.100in centers Sullins PTC36SAAN |
+| J7, J27 | 2 | Shorting jumpers Sullins STC02SYAN |
+| J10 | 0 | Scope probe Tektronix 131-4244-00 (not installed) |
+| J11, J12 | 2 | PC-mount SMA connectors Johnson 142-0701-201 |
+| J13-J17, TP1-TP4 | 9 | Mini red test points Keystone 5000 |
+| J18-J26 | 0 | 2-pin in-line headers-0.100in centers Sullins PTC36SAAN (not installed) |
+| J27 | 1 | 3-pin in-line header-0.100in centers Sullins PTC36SAAN |
+| L1 | 0 | 10nH ± 5% inductor (0402) Murata LQG15HN10NJ00 (not installed) |
+| R1, R2, R4, R6, R7, R8, R18, R27, R28, R31, R33 | 11 | 0 Ω resistors (0402) |
+| R3, R5, R19 | 0 | Not installed |
+| R9-R13, R32 | 6 | 4.7k Ω ± 5% resistors (0402) |
+| R16, R17 | 2 | 20k Ω ± 5% resistors (0402) |
+| R20 | 1 | 1.2k Ω ± 5% resistor (0402) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,33 +60,33 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE      |
-|--------------|----------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX2160EVKIT | -40°C to +85°C | 40 Thin QFN-EP* |
 
 ## MAX2160 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| R21, R22      |     2 | 5.6k Ω ± 5% resistors (0402)                                                         |
-| R23, R24, R26 |     3 | 10k Ω ± 5% resistors (0402)                                                          |
-| R29, R30      |     2 | 49.9 Ω ± 1% resistors (0402)                                                         |
-| U1            |     1 | ISDB-T receiver MAX2160 40-pin TQFN Maxim MAX2160ETL                                 |
-| U2            |     1 | Hex buffer/driver 14-pin SO Texas Instruments SN74LV07ADR                            |
-| U3            |     1 | High-speed, single-supply, rail-to-rail buffer MAX4217 8-pin µMAX  Maxim MAX4217EUA |
-| Y1            |     1 | 16MHz surface-mount crystal Kyocera Kineski Corporation CX3225SB16000D0FLJ08         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R21, R22 | 2 | 5.6k Ω ± 5% resistors (0402) |
+| R23, R24, R26 | 3 | 10k Ω ± 5% resistors (0402) |
+| R29, R30 | 2 | 49.9 Ω ± 1% resistors (0402) |
+| U1 | 1 | ISDB-T receiver MAX2160 40-pin TQFN Maxim MAX2160ETL |
+| U2 | 1 | Hex buffer/driver 14-pin SO Texas Instruments SN74LV07ADR |
+| U3 | 1 | High-speed, single-supply, rail-to-rail buffer MAX4217 8-pin µMAX  Maxim MAX4217EUA |
+| Y1 | 1 | 16MHz surface-mount crystal Kyocera Kineski Corporation CX3225SB16000D0FLJ08 |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE                   |
-|------------|--------------|---------------------------|
-| AVX        | 803-946-0690 | www.avxcorp.com           |
-| Johnson    | 507-833-8822 | www.johnsoncomponents.com |
-| Murata     | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX | 803-946-0690 | www.avxcorp.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX2160 when contacting these suppliers.
 
@@ -165,12 +165,12 @@ In  addition,  the  ground  returns  for  the  VCO,  VTUNE, and charge pump requ
 
 ## Table 1. MAX2160 EV Kit Jumper Settings
 
-| JUMPER   | FUNCTION                         | JUMPER POSITION                                                                                                                                                                                   |
-|----------|----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J6       | Sets control of the ENTCXO pin   | OPEN: ENTCXO pin is controlled by the PC software. SHORT: ENTCXO pin is pulled low (remove R31 in this mode).                                                                                     |
-| J7       | Sets control of the GC2 pin      | OPEN: GC2 is controlled with an external voltage source applied to TP4 (remove R18 in this mode). SHORT: GC2 is controlled by the voltage set by potentiometer R17.                               |
-| J18-J26  | Set control of VCC1 through VCC9 | OPEN: VCC1 through VCC9 can be individually applied. SHORT: VCC1 through VCC9 are connected to the board's main supply voltage, VCC. (Note: These jumpers are hardwired as a short on the board.) |
-| J27      | Sets control of the GC1 pin      | 1-2: GC1 is controlled by the voltage set by potentiometer R16. 2-3: GC1 is controlled by the RF power-detector output (power detector must be enabled).                                          |
+| JUMPER | FUNCTION | JUMPER POSITION |
+| - | - | - |
+| J6 | Sets control of the ENTCXO pin | OPEN: ENTCXO pin is controlled by the PC software. SHORT: ENTCXO pin is pulled low (remove R31 in this mode). |
+| J7 | Sets control of the GC2 pin | OPEN: GC2 is controlled with an external voltage source applied to TP4 (remove R18 in this mode). SHORT: GC2 is controlled by the voltage set by potentiometer R17. |
+| J18-J26 | Set control of VCC1 through VCC9 | OPEN: VCC1 through VCC9 can be individually applied. SHORT: VCC1 through VCC9 are connected to the board's main supply voltage, VCC. (Note: These jumpers are hardwired as a short on the board.) |
+| J27 | Sets control of the GC1 pin | 1-2: GC1 is controlled by the voltage set by potentiometer R16. 2-3: GC1 is controlled by the RF power-detector output (power detector must be enabled). |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -99,17 +99,17 @@ The Measurement Mode group  box  provides  the  measured  voltages  at  IMEAS  a
 
 ## Table 1. Settings and Functions of the GUI Bits
 
-| SETTING           | FUNCTION                                                                                                                    |
-|-------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| VGAGain           | This horizontal scrollbar controls the gain and polarity of the variable gain amplifiers (VGA).                             |
-| Range             | This horizontal scrollbar controls the full-scale current range for either FI (force current) or MI (measure current) mode. |
-| FMODE             | This checkbox selects DPS mode (FV, FI, FI slave, and Hi-Z).                                                                |
-| CLEN              | This checkbox enables or disables the voltage and current clamps.                                                           |
-| HIZFRCB           | This checkbox along with FMODE selects DPS mode (FV, FI, FI slave, and Hi-Z).                                               |
-| HIZMSB            | This checkbox controls the measure output's high-impedance state.                                                           |
-| HIZCMPB           | This checkbox controls the comparator output's high-impedance state.                                                        |
-| LCOMP1 and LCOMP0 | These checkboxes enable or disable compensation capacitors.                                                                 |
-| BCOMP1 and BCOMP0 | These checkboxes enable or disable bypass capacitors.                                                                       |
+| SETTING | FUNCTION |
+| - | - |
+| VGAGain | This horizontal scrollbar controls the gain and polarity of the variable gain amplifiers (VGA). |
+| Range | This horizontal scrollbar controls the full-scale current range for either FI (force current) or MI (measure current) mode. |
+| FMODE | This checkbox selects DPS mode (FV, FI, FI slave, and Hi-Z). |
+| CLEN | This checkbox enables or disables the voltage and current clamps. |
+| HIZFRCB | This checkbox along with FMODE selects DPS mode (FV, FI, FI slave, and Hi-Z). |
+| HIZMSB | This checkbox controls the measure output's high-impedance state. |
+| HIZCMPB | This checkbox controls the comparator output's high-impedance state. |
+| LCOMP1 and LCOMP0 | These checkboxes enable or disable compensation capacitors. |
+| BCOMP1 and BCOMP0 | These checkboxes enable or disable bypass capacitors. |
 
 │
 
@@ -131,12 +131,12 @@ Data  flow  control  bits  specify  how  data  transfers  from the  shift  regis
 
 ## Table 2. Data Flow Control Settings
 
-|   SETTING | DESCRIPTION                                                 |
-|-----------|-------------------------------------------------------------|
-|        00 | Input and DPS registers remain unchanged                    |
-|        01 | DPS registers get loaded from input register                |
-|        10 | Input registers get loaded from shift register              |
-|        11 | Both DPS and input registers get loaded from shift register |
+| SETTING | DESCRIPTION |
+| - | - |
+| 00 | Input and DPS registers remain unchanged |
+| 01 | DPS registers get loaded from input register |
+| 10 | Input registers get loaded from shift register |
+| 11 | Both DPS and input registers get loaded from shift register |
 
 ## DAC Settings
 
@@ -170,23 +170,23 @@ Connect the power supplies using the high-current banana jacks, VEE (-12V), VCC 
 
 ## Table 3. Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                           |
-|----------|------------------|-------------------------------------------------------------------------------------------------------|
-| J1       | Open*            | Connects SENSE to DUT_NODE                                                                            |
-| J2       | Open*            | Connects DUTGSNS to GND                                                                               |
-| J3       | Open* 4          | Connects VTHR to GND                                                                                  |
-| J4       | Open*            | Provides various signals (AMPOUT, IPAR, VINS, EXTSEL, and VTHR) on the header for external connection |
-| J5       | 1-2*             | Turns on the fan on heatsink                                                                          |
-| JU12     | 2-3              | Turns off the fan on heatsink                                                                         |
-| J6       | Open*            | Connects to 5V supply of fan                                                                          |
-| J7       | 1-2*             | Connects VCC from power jack to VCC of the MAX9959                                                    |
-| J8       | 1-2*             | Connects VEE from power jack to VEE of the MAX9959                                                    |
-| J9       | 1-2*             | Connects VDD from power jack to VDD of the MAX9959                                                    |
-| J11      | Open*            | MAX32625PICO signals (TEMP, ILIMLO, ILIMHI, and HITEMP)                                               |
-| J12      | Closed*          | MAX32625PICO SPI signals (LOADB, SCLK, DIN, DOUT, SS_MAX9959, SS_ADC, SS_ DAC3, and SS_DAC1)          |
-| J13      | Closed*          | MAX9959 SPI signals (LOADB, SCLK, DIN, DOUT, SS_MAX9959)                                              |
-| J14      | Closed*          | MAX9959 DAC signals                                                                                   |
-| J15      | Closed*          | MAX5322 DAC signals                                                                                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | Open* | Connects SENSE to DUT_NODE |
+| J2 | Open* | Connects DUTGSNS to GND |
+| J3 | Open* 4 | Connects VTHR to GND |
+| J4 | Open* | Provides various signals (AMPOUT, IPAR, VINS, EXTSEL, and VTHR) on the header for external connection |
+| J5 | 1-2* | Turns on the fan on heatsink |
+| JU12 | 2-3 | Turns off the fan on heatsink |
+| J6 | Open* | Connects to 5V supply of fan |
+| J7 | 1-2* | Connects VCC from power jack to VCC of the MAX9959 |
+| J8 | 1-2* | Connects VEE from power jack to VEE of the MAX9959 |
+| J9 | 1-2* | Connects VDD from power jack to VDD of the MAX9959 |
+| J11 | Open* | MAX32625PICO signals (TEMP, ILIMLO, ILIMHI, and HITEMP) |
+| J12 | Closed* | MAX32625PICO SPI signals (LOADB, SCLK, DIN, DOUT, SS_MAX9959, SS_ADC, SS_ DAC3, and SS_DAC1) |
+| J13 | Closed* | MAX9959 SPI signals (LOADB, SCLK, DIN, DOUT, SS_MAX9959) |
+| J14 | Closed* | MAX9959 DAC signals |
+| J15 | Closed* | MAX5322 DAC signals |
 
 * Indicates default jumper state.
 
@@ -202,26 +202,26 @@ Table  3  shows  the  jumper  header,  shunt  position,  and description.
 
 ## Table 4. Test Points
 
-| JUMPER                                 | DESCRIPTION                                                                                                              |
-|----------------------------------------|--------------------------------------------------------------------------------------------------------------------------|
-| VCC                                    | Power Input: Apply positive voltage from DC power supply in range of +12V to +18V                                        |
-| VEE                                    | Power Input: Apply negative voltage from DC power supply in range of -12V to -15V                                        |
-| VDD                                    | Power Input: Apply positive voltage from DC power supply +5V                                                             |
-| VDAC1, VDAC2                           | LDO output voltage for DACs                                                                                              |
-| VL                                     | LDO output voltage for VL power domain of the MAX9959                                                                    |
-| OUT_DAC1, OUT_DAC2, OUT_DAC3, OUT_DAC4 | DAC output voltage                                                                                                       |
-| RA, RB, RC, RD                         | Test point to measure the voltage across sense resistors connected to the MAX9959 for different current ranges           |
-| DUT_NODE                               | Range A/B/C/D output to which load resistor gets connected                                                               |
-| VTHR                                   | Threshold voltage input. Sets the input logic threshold level of all digital inputs.                                     |
-| EXTSEL                                 | External Select Output. Selects the external range.                                                                      |
-| HITEMP                                 | Temperature Monitor Output. Temp outputs a voltage proportional to die temperature at 10mV/K.                            |
-| ILIMHI, ILIMLO                         | Low-Current and High-Current Limit Output. This output is triggered if the load current is above ILIMHI or below ILIMLO. |
-| AMPOUT                                 | Main Amplifier Output. Drives the external buffer when using the external range mode.                                    |
+| JUMPER | DESCRIPTION |
+| - | - |
+| VCC | Power Input: Apply positive voltage from DC power supply in range of +12V to +18V |
+| VEE | Power Input: Apply negative voltage from DC power supply in range of -12V to -15V |
+| VDD | Power Input: Apply positive voltage from DC power supply +5V |
+| VDAC1, VDAC2 | LDO output voltage for DACs |
+| VL | LDO output voltage for VL power domain of the MAX9959 |
+| OUT_DAC1, OUT_DAC2, OUT_DAC3, OUT_DAC4 | DAC output voltage |
+| RA, RB, RC, RD | Test point to measure the voltage across sense resistors connected to the MAX9959 for different current ranges |
+| DUT_NODE | Range A/B/C/D output to which load resistor gets connected |
+| VTHR | Threshold voltage input. Sets the input logic threshold level of all digital inputs. |
+| EXTSEL | External Select Output. Selects the external range. |
+| HITEMP | Temperature Monitor Output. Temp outputs a voltage proportional to die temperature at 10mV/K. |
+| ILIMHI, ILIMLO | Low-Current and High-Current Limit Output. This output is triggered if the load current is above ILIMHI or below ILIMLO. |
+| AMPOUT | Main Amplifier Output. Drives the external buffer when using the external range mode. |
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9959EVKIT# | EV Kit |
 
 # Denotes RoHS complaint
@@ -232,82 +232,82 @@ Evaluates: MAX95
 
 ## MAX9959 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                                | DNI/DNP   |   QTY | MFG PART #                                                                                    | MANUFACTURER                                  | VALUE                                                         | DESCRIPTION                                                                                                             | COMMENTS                                                      |
-|--------|--------------------------------------------------------|-----------|-------|-----------------------------------------------------------------------------------------------|-----------------------------------------------|---------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------|
-|      1 | AMPOUT, EXTSEL, HITMP, TP9-TP13, TP17-TP20, VRXP, VTHR |           |    14 | 5012 KEYSTONE                                                                                 | 5012 KEYSTONE                                 | N/A                                                           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |                                                               |
-|      2 | C1-C3, C76                                             |           |     4 | C1210C106K3RAC; GRM32DR71E106K; GCM32ER71E106KA57; CGA6P1X7R1E106K250AC; GCJ32ER71E106KA18    | KEMET;MURATA;MURATA; TDK;MURATA               | 10UF                                                          | CAP; SMT (1210); 10UF; 10%; 25V; X7R; CERAMIC                                                                           |                                                               |
-|      3 | C4, C7, C69, C74, C75                                  |           |     5 | TMK107B7105KA; 06033C105KAT2A; C1608X7R1E105K080AE                                            | MURATA;TAIYO YUDEN; AVX;TAIYO YUDEN           | 1UF                                                           | CAP; SMT (0603); 1UF; 10%; 25V; X7R; CERAMIC                                                                            |                                                               |
-|      4 | C5, C8                                                 |           |     2 | C0603C102K1GAC; C1608C0G2A102K080AA                                                           | KEMET;TDK                                     | 1000PF                                                        | CAP; SMT (0603); 1000PF; 10%; 100V; C0G; CERAMIC                                                                        |                                                               |
-|      5 | C6, C9, C63, C65                                       |           |     4 | C1608X5R1E475K080AC; GRM188R61E475KE11                                                        | TDK;MURATA                                    | 4.7UF                                                         | CAP; SMT (0603); 4.7UF; 10%; 25V; X5R; CERAMIC                                                                          |                                                               |
-|      6 | C10, C12-C16, C25-C36                                  |           |    18 | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | TDK;SAMSUNG ELECTRONICS; MURATA;MURATA;MURATA | 10UF                                                          | CAP; SMT (0603); 10UF; 20%; 25V; X5R; CERAMIC                                                                           |                                                               |
-|      7 | C11                                                    |           |     1 | C0603C473K5RAC; GRM188R71H473KA61; GCM188R71H473KA55; CGA3E2X7R1H473K080AA                    | KEMET;MURATA;MURATA;TDK                       | 0.047UF                                                       | CAP; SMT (0603); 0.047UF; 10%; 50V; X7R; CERAMIC                                                                        |                                                               |
-|      8 | C17-C24, C37-C48, C64, C66-C68, C70-C73                |           |    28 | 06033C104JAT2A                                                                                | AVX                                           | 0.1UF                                                         | CAP; SMT (0603); 0.1UF; 5%; 25V; X7R; CERAMIC                                                                           |                                                               |
-|      9 | C49                                                    |           |     1 | GCM188R71H332KA37                                                                             | MURATA                                        | 3300PF                                                        | CAP; SMT (0603); 3300PF; 10%; 50V; X7R; CERAMIC                                                                         |                                                               |
-|     10 | C50                                                    |           |     1 | C0603C223K5RAC; GRM188R71H223K; C1608X7R1H223K080AA;                                          | KEMET;MURATA;TDK;MURATA                       | 0.022UF                                                       | CAP; SMT (0603); 0.022UF; 10%; 50V; X7R; CERAMIC                                                                        |                                                               |
-|     11 | C51, C54, C60                                          |           |     3 | GCJ188R71H223KA01 CC0603KRX7R9BB331                                                           | YAGEO                                         | 330PF                                                         | CAP; SMT (0603); 330PF; 10%; 50V; X7R; CERAMIC                                                                          |                                                               |
-|     12 | C52, C56                                               |           |     2 | C0603X7R500-472KNE; GRM188R71H472KA01                                                         | VENKEL LTD.;MURATA                            | 4700PF                                                        | CAP; SMT (0603); 4700PF; 10%; 50V; X7R; CERAMIC                                                                         |                                                               |
-|     13 | C53                                                    |           |     1 | C0603X7R500103JNP; C0603C103J5RAC                                                             | VENKEL LTD;KEMET                              | 0.01UF                                                        | CAP; SMT (0603); 0.01UF; 5%; 50V; X7R; CERAMIC                                                                          |                                                               |
-|     14 | C55, C58                                               |           |     2 | C0603C152K5RAC; C0603X7R500-15                                                                | KEMET;VENKEL LTD                              | 1500PF                                                        | CAP; SMT (0603); 1500PF; 10%; 50V; X7R; CERAMIC                                                                         |                                                               |
-|     15 | C57, C59                                               |           |     2 | 06035C101JAT                                                                                  | AVX                                           | 100PF                                                         | CAP; SMT (0603); 100PF; 5%; 50V; X7R; CERAMIC                                                                           |                                                               |
-|     16 | C61, C62                                               |           |     2 | C0603C0G500-271JNE; GRM1885C1H271JA01                                                         | VENKEL LTD.;MURATA                            | 270PF                                                         | CAP; SMT (0603); 270PF; 5%; 50V; C0G; CERAMIC                                                                           |                                                               |
-|     17 | DS1-DS3                                                |           |     3 | LTST-C190CKT                                                                                  | LITE-ON ELECTRONICS INC.                      | LTST-C190CKT                                                  | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC                                         | RED                                                           |
-|     18 | DS4, DS5, DS6, DS8-DS11                                |           |     7 | LTST-C193KGKT-5A                                                                              | LITE-ON ELECTRONICS INC.                      | LTST-C193KGKT-5A                                              | DIODE; LED; STANDARD; YELLOW-GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC                               | (DS4,DS5:GREEN)                                               |
-|     19 | DUT_NODE, TP14                                         |           |     2 | 575-4                                                                                         | KEYSTONE                                      | 575-4                                                         | RECEPTACLE; JACK; BANANA; 0.203IN [5.2MM] DIA X 0.218IN [5.5MM] L; 0.203D/0.218L; NICKEL PLATED BRASS                   |                                                               |
-|     20 | FB1-FB6                                                |           |     6 | MPZ1608S221ATA00                                                                              | TDK                                           | 220 INDUCTOR; SMT (0603); FERRITE-BEAD; 220; TOL=+/-25%; 2.2A | 220 INDUCTOR; SMT (0603); FERRITE-BEAD; 220; TOL=+/-25%; 2.2A                                                           | 220 INDUCTOR; SMT (0603); FERRITE-BEAD; 220; TOL=+/-25%; 2.2A |
-|     21 | GND, TEMP, VCC, VDD, VEE                               |           |     5 | 9020 BUSS                                                                                     | WEICO WIRE                                    | MAXIMPAD                                                      | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                |                                                               |
-|     22 | HITEMP, ILIMHI, ILIMLO, RA, RB, RC, RD                 |           |     7 | 5000                                                                                          | KEYSTONE                                      | N/A                                                           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |                                                               |
-|     23 | IMEAS, VMEAS                                           |           |     2 | 5002                                                                                          | KEYSTONE                                      | N/A                                                           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                   |                                                               |
-|     24 | J1-J3, J6-J9                                           |           |     7 | PCC02SAAN                                                                                     | SULLINS                                       | PCC02SAAN                                                     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                |                                                               |
-|     25 | J4                                                     |           |     1 | PBC04DAAN                                                                                     | SULLINS ELECTRONICS CORP.                     | PBC04DAAN                                                     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65 DEGC TO +125 DEGC                                        |                                                               |
-|     26 | J5                                                     |           |     1 | PEC03SAAN                                                                                     | SULLINS                                       | PEC03SAAN                                                     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                               |                                                               |
-|     27 | J10                                                    |           |     1 | ATS-61400D-C1-R0                                                                              | ADVANCED THERMAL SOLUTIONS INC.               | ATS-61400D-C1-R0                                              | MACHINE FABRICATED; HSINK; 39.25X39.25X9.5MM BGA HEAT SINK ASSEMBLY                                                     |                                                               |
-|     28 | J11                                                    |           |     1 | PBC04SAAN                                                                                     | SULLINS ELECTRONICS CORP.                     | PBC04SAAN                                                     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS; -65 DEGC TO +125 DEGC                                        |                                                               |
-|     29 | J12                                                    |           |     1 | PBC08SAAN                                                                                     | SULLINS ELECTRONICS CORP.                     | PBC08SAAN                                                     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65 DEGC TO +125 DEGC                                        |                                                               |
-|     30 | J13                                                    |           |     1 | PBC05SAAN                                                                                     | SULLINS ELECTRONICS CORP.                     | PBC05SAAN                                                     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC                                        |                                                               |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | AMPOUT, EXTSEL, HITMP, TP9-TP13, TP17-TP20, VRXP, VTHR |  | 14 | 5012 KEYSTONE | 5012 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 2 | C1-C3, C76 |  | 4 | C1210C106K3RAC; GRM32DR71E106K; GCM32ER71E106KA57; CGA6P1X7R1E106K250AC; GCJ32ER71E106KA18 | KEMET;MURATA;MURATA; TDK;MURATA | 10UF | CAP; SMT (1210); 10UF; 10%; 25V; X7R; CERAMIC |  |
+| 3 | C4, C7, C69, C74, C75 |  | 5 | TMK107B7105KA; 06033C105KAT2A; C1608X7R1E105K080AE | MURATA;TAIYO YUDEN; AVX;TAIYO YUDEN | 1UF | CAP; SMT (0603); 1UF; 10%; 25V; X7R; CERAMIC |  |
+| 4 | C5, C8 |  | 2 | C0603C102K1GAC; C1608C0G2A102K080AA | KEMET;TDK | 1000PF | CAP; SMT (0603); 1000PF; 10%; 100V; C0G; CERAMIC |  |
+| 5 | C6, C9, C63, C65 |  | 4 | C1608X5R1E475K080AC; GRM188R61E475KE11 | TDK;MURATA | 4.7UF | CAP; SMT (0603); 4.7UF; 10%; 25V; X5R; CERAMIC |  |
+| 6 | C10, C12-C16, C25-C36 |  | 18 | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | TDK;SAMSUNG ELECTRONICS; MURATA;MURATA;MURATA | 10UF | CAP; SMT (0603); 10UF; 20%; 25V; X5R; CERAMIC |  |
+| 7 | C11 |  | 1 | C0603C473K5RAC; GRM188R71H473KA61; GCM188R71H473KA55; CGA3E2X7R1H473K080AA | KEMET;MURATA;MURATA;TDK | 0.047UF | CAP; SMT (0603); 0.047UF; 10%; 50V; X7R; CERAMIC |  |
+| 8 | C17-C24, C37-C48, C64, C66-C68, C70-C73 |  | 28 | 06033C104JAT2A | AVX | 0.1UF | CAP; SMT (0603); 0.1UF; 5%; 25V; X7R; CERAMIC |  |
+| 9 | C49 |  | 1 | GCM188R71H332KA37 | MURATA | 3300PF | CAP; SMT (0603); 3300PF; 10%; 50V; X7R; CERAMIC |  |
+| 10 | C50 |  | 1 | C0603C223K5RAC; GRM188R71H223K; C1608X7R1H223K080AA; | KEMET;MURATA;TDK;MURATA | 0.022UF | CAP; SMT (0603); 0.022UF; 10%; 50V; X7R; CERAMIC |  |
+| 11 | C51, C54, C60 |  | 3 | GCJ188R71H223KA01 CC0603KRX7R9BB331 | YAGEO | 330PF | CAP; SMT (0603); 330PF; 10%; 50V; X7R; CERAMIC |  |
+| 12 | C52, C56 |  | 2 | C0603X7R500-472KNE; GRM188R71H472KA01 | VENKEL LTD.;MURATA | 4700PF | CAP; SMT (0603); 4700PF; 10%; 50V; X7R; CERAMIC |  |
+| 13 | C53 |  | 1 | C0603X7R500103JNP; C0603C103J5RAC | VENKEL LTD;KEMET | 0.01UF | CAP; SMT (0603); 0.01UF; 5%; 50V; X7R; CERAMIC |  |
+| 14 | C55, C58 |  | 2 | C0603C152K5RAC; C0603X7R500-15 | KEMET;VENKEL LTD | 1500PF | CAP; SMT (0603); 1500PF; 10%; 50V; X7R; CERAMIC |  |
+| 15 | C57, C59 |  | 2 | 06035C101JAT | AVX | 100PF | CAP; SMT (0603); 100PF; 5%; 50V; X7R; CERAMIC |  |
+| 16 | C61, C62 |  | 2 | C0603C0G500-271JNE; GRM1885C1H271JA01 | VENKEL LTD.;MURATA | 270PF | CAP; SMT (0603); 270PF; 5%; 50V; C0G; CERAMIC |  |
+| 17 | DS1-DS3 |  | 3 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | LTST-C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC | RED |
+| 18 | DS4, DS5, DS6, DS8-DS11 |  | 7 | LTST-C193KGKT-5A | LITE-ON ELECTRONICS INC. | LTST-C193KGKT-5A | DIODE; LED; STANDARD; YELLOW-GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC | (DS4,DS5:GREEN) |
+| 19 | DUT_NODE, TP14 |  | 2 | 575-4 | KEYSTONE | 575-4 | RECEPTACLE; JACK; BANANA; 0.203IN [5.2MM] DIA X 0.218IN [5.5MM] L; 0.203D/0.218L; NICKEL PLATED BRASS |  |
+| 20 | FB1-FB6 |  | 6 | MPZ1608S221ATA00 | TDK | 220 INDUCTOR; SMT (0603); FERRITE-BEAD; 220; TOL=+/-25%; 2.2A | 220 INDUCTOR; SMT (0603); FERRITE-BEAD; 220; TOL=+/-25%; 2.2A | 220 INDUCTOR; SMT (0603); FERRITE-BEAD; 220; TOL=+/-25%; 2.2A |
+| 21 | GND, TEMP, VCC, VDD, VEE |  | 5 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |  |
+| 22 | HITEMP, ILIMHI, ILIMLO, RA, RB, RC, RD |  | 7 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 23 | IMEAS, VMEAS |  | 2 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |  |
+| 24 | J1-J3, J6-J9 |  | 7 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 25 | J4 |  | 1 | PBC04DAAN | SULLINS ELECTRONICS CORP. | PBC04DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65 DEGC TO +125 DEGC |  |
+| 26 | J5 |  | 1 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |  |
+| 27 | J10 |  | 1 | ATS-61400D-C1-R0 | ADVANCED THERMAL SOLUTIONS INC. | ATS-61400D-C1-R0 | MACHINE FABRICATED; HSINK; 39.25X39.25X9.5MM BGA HEAT SINK ASSEMBLY |  |
+| 28 | J11 |  | 1 | PBC04SAAN | SULLINS ELECTRONICS CORP. | PBC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS; -65 DEGC TO +125 DEGC |  |
+| 29 | J12 |  | 1 | PBC08SAAN | SULLINS ELECTRONICS CORP. | PBC08SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65 DEGC TO +125 DEGC |  |
+| 30 | J13 |  | 1 | PBC05SAAN | SULLINS ELECTRONICS CORP. | PBC05SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC |  |
 
 Evaluates: MAX95
 
 ## MAX9959 EV Kit Bill of Materials (continued)
 
-|   ITEM | REF_DES                                     | QTY              | MFG PART #                                                    | MANUFACTURER                      | VALUE          | DESCRIPTION                                                                                                            | COMMENTS   |
-|--------|---------------------------------------------|------------------|---------------------------------------------------------------|-----------------------------------|----------------|------------------------------------------------------------------------------------------------------------------------|------------|
-|     31 | J14, J15                                    | 2                | PEC07SAAN                                                     | SULLINS ELECTRONICS CORP.         | PEC07SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65 DEGC TO +125 DEGC                                       |            |
-|     32 | MH1-MH8                                     | 8                | 9032 KEYSTONE                                                 | 9032 KEYSTONE                     | 9032           | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                              |            |
-|     33 | R4, R7                                      | 2                | ERJ-3GEYJ394                                                  | PANASONIC                         | 390K           | RES; SMT (0603); 390K; 5%; +/-200PPM/DEGC; 0.1000W                                                                     |            |
-|     34 | R5, R8                                      | 2                | PNM0603E5002BS                                                | VISHAY DALE                       | 50K            | RES; SMT (0603); 50K; 0.10%; +/-25PPM/DEGC; 0.1500W                                                                    |            |
-|     35 | R6, R9, R36, R40                            | 4                | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY DALE;PANASONIC; YAGEO      | 10K            | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W                                                                      |            |
-|     36 | R10-R13, R15, R17                           | 6 CRCW06030000Z0 |                                                               | VISHAY DALE                       |                | 0 RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                                          |            |
-|     37 | R14, R16, R35, R39, R42, R44, R47, R48, R50 | 9 ERJ-3EKF1001;  | CRCW06031K00FK; CR0603AFX-1001ELF                             | VISHAY; PANASONIC;BOURNS          | 1K             | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W                                                                       |            |
-|     38 | R18-R25                                     | 8                | CRCW060322K0FK                                                | VISHAY DALE                       | 22K            | RES; SMT (0603); 22K; 1%; +/-100PPM/DEGC; 0.1000W                                                                      |            |
-|     39 | R31, R33                                    | 2                | CRCW121010R0FKEAHP; CRGP1210F10R                              | VISHAY DRALORIC; TE CONNECTIVITY  |                | 10 RES; SMT (1210); 10; 1%; +/-100PPM/DEGK; 0.7500W                                                                    |            |
-|     40 | R32, R34                                    | 2                | ERJ-8BQF3R3                                                   | PANASONIC                         |                | 3.3 RES; SMT (1206); 3.3; 1%; +/-200PPM/DEGC; 0.5000W                                                                  |            |
-|     41 | R37, R38                                    | 2                | CRCW1210100RFK                                                | VISHAY DALE                       |                | 100 RES; SMT (1210); 100; 1%; +/-100PPM/DEGC; 0.5000W                                                                  |            |
-|     42 | R41, R43, R45, R46, R49                     | 5                | TNPW060310K0BE; RN731JTTD1002B                                | VISHAY DALE;KOA SPEER ELECTRONICS | 10K            | RES; SMT (0603); 10K; 0.10%; +/-25PPM/DEGK; 0.1000W                                                                    |            |
-|     43 | R51                                         | 1                | RCW06033K30FK; RC0603FR-073K3L; RK73H1J3301F                  | VISHAY;YAGEO;VISHAY               | 3.3K           | RES; SMT (0603); 3.3K; 1%; +/-100PPM/DEGC; 0.1000W                                                                     |            |
-|     44 | R53, R55                                    | 2                | ERJ-3GEYJ102                                                  | PANASONIC                         | 1K             | RES; SMT (0603); 1K; 5%; +/-200PPM/DEGC; 0.1000W                                                                       |            |
-|     45 | R54, R68                                    | 2                | CRCW06032K70FK; ERJ-3EKF2701                                  | VISHAY DALE;PANASONIC             | 2.7K           | RES; SMT (0603); 2.7K; 1%; +/-100PPM/DEGC; 0.1000W                                                                     |            |
-|     46 | R56, R57, R60, R61                          | 4 ERJ-3EKF3481   |                                                               | PANASONIC                         | 3.48K          | RES; SMT (0603); 3.48K; 1%; +/-100PPM/DEGC; 0.1000W                                                                    |            |
-|     47 | R58, R59, R62, R63                          | 4                | RNCP0603FTD2K00                                               | STACKPOLE ELECTRONICS INC.        | 2K             | RES; SMT (0603); 2K; 1%; +/-100PPM/DEGC; 0.1250W                                                                       |            |
-|     48 | SU1-SU21                                    | 21               | NPC02SXON-RC                                                  | SULLINS ELECTRONICS CORP.         | NPC02SXON-RC   | CONNECTOR; FEMALE; MINI SHUNT; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS                                           |            |
-|     49 | TP1-TP4                                     | 4                | 3267 POMONA ELECTRONICS                                       | 3267 POMONA ELECTRONICS           | 3267           | CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN                                          |            |
-|     50 | TP5, TP8, TP22, VDAC, VL                    | 5                | 5005                                                          | KEYSTONE                          | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |            |
-|     51 | TP6, TP7, TP21                              | 3                | 5006                                                          | KEYSTONE                          | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|     52 | U1, U2                                      | 2 MAX16910CATA8+ |                                                               | MAXIM                             | MAX16910CATA8+ | IC; VREG; 0.2A; ULTRA-LOW QUIESCENT CURRENT; LINEAR REGULATOR; TDFN8-EP 3X3                                            |            |
-|     53 | U3                                          | 1                | MAX38903AATB+                                                 | MAXIM                             | MAX38903AATB+  | EVKIT PART-IC; PKG. CODE: T1033+1C; PKG. OUTLINE NO.: 21-0137; PACKAGE LAND PATTERN: 90-0003                           |            |
-|     54 | U4, U5                                      | 2 MAX6126AASA50+ |                                                               | MAXIM                             | MAX6126AASA50+ | IC; VREF; ULTRA-HIGH PRECISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; NSOIC8 150MIL                               |            |
-|     55 | U6, U7                                      | 2                | MAX6126B21+                                                   | MAXIM                             | MAX6126B21+    | IC; VREF; ULTRA-HIGH PRECISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; UMAX8                                       |            |
-|     56 | U8-U11                                      | 4                | MAX5322EAI+                                                   | MAXIM                             | MAX5322EAI+    | IC; DAC; +/-10V, DUAL, 12-BIT, SERIAL, VOLTAGE-OUTPUT DAC; SSOP28                                                      |            |
-|     57 | U12                                         | 1 MAX9959DCCQ+   |                                                               | MAXIM                             | MAX9959DCCQ+   | IC; PWRMOD; 25V SPAN; 800 MILLIAMPERE DEVICE POWER SUPPLY (DPS); TQFP100-IDP                                           |            |
-|     58 | U13                                         | 1                | MAX32625PICO                                                  | MAXIM                             | MAX32625PICO   | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD;       |            |
-|     59 | U14                                         | 1                | MAX44245AUD+                                                  | MAXIM                             | MAX44245AUD+   | IC; OPAMP; 36V; PRECISION; LOW-POWER; 90MICRO- AMPERE; QUAD OP AMPS; TSSOP14                                           |            |
-|     60 | U15                                         | 1                | MAX14759ETA+                                                  | MAXIM                             | MAX14759ETA+   | IC; ASW; ABOVE- AND BELOW-THE-RAILS LOW ON- RESISTANCE ANALOG SWITCH; TDFN8-EP                                         |            |
-|     61 | U16                                         | 1                | MAX1033BEUP+                                                  | MAXIM                             | MAX1033BEUP+   | IC; ADC; 4-CHANNEL; +/-3 X VREF MULTIRANGE INPUTS; SERIAL 14-BIT ANALOG-TO-DIGITAL CONVERTER; TSSOP20                  |            |
-|     62 | PCB                                         | 1 MAX9959        |                                                               | MAXIM                             | PCB            | PCB:MAX9959 -                                                                                                          |            |
-|     63 | J10                                         | 1                | MF40200V3-1000U-A99                                           | SUNON                             | N/A            | FAN;PANELMOUNT 40MMX40MMX20MM; 5V                                                                                      |            |
-|     64 | MISC1                                       | 1                | 3025010-03                                                    | QUALTEK ELECTRONICS CORP          | 3025010-03     | CONNECTOR; MALE; USB-A_MINI-B; USB 4P(A)/M - USB MINI 5P(B)/M; STRAIGHT; 36IN                                          |            |
-|     65 | D1-D3                                       | 0 1N5250B        |                                                               | FAIRCHILD SEMICONDUCTOR           | 20V            | DIODE, ZENER, DO-35, Pd=0.5W, Vz=20V@Iz=6.2mA                                                                          |            |
-|     66 |                                             | 0                |                                                               |                                   |                |                                                                                                                        |            |
-|        | R1-R3, R26-R30                              |                  | N/A                                                           | N/A                               | OPEN           | PACKAGE OUTLINE 0603 RESISTOR                                                                                          |            |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 31 | J14, J15 | 2 | PEC07SAAN | SULLINS ELECTRONICS CORP. | PEC07SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65 DEGC TO +125 DEGC |  |
+| 32 | MH1-MH8 | 8 | 9032 KEYSTONE | 9032 KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |  |
+| 33 | R4, R7 | 2 | ERJ-3GEYJ394 | PANASONIC | 390K | RES; SMT (0603); 390K; 5%; +/-200PPM/DEGC; 0.1000W |  |
+| 34 | R5, R8 | 2 | PNM0603E5002BS | VISHAY DALE | 50K | RES; SMT (0603); 50K; 0.10%; +/-25PPM/DEGC; 0.1500W |  |
+| 35 | R6, R9, R36, R40 | 4 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY DALE;PANASONIC; YAGEO | 10K | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 36 | R10-R13, R15, R17 | 6 CRCW06030000Z0 |  | VISHAY DALE |  | 0 RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |  |
+| 37 | R14, R16, R35, R39, R42, R44, R47, R48, R50 | 9 ERJ-3EKF1001; | CRCW06031K00FK; CR0603AFX-1001ELF | VISHAY; PANASONIC;BOURNS | 1K | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 38 | R18-R25 | 8 | CRCW060322K0FK | VISHAY DALE | 22K | RES; SMT (0603); 22K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 39 | R31, R33 | 2 | CRCW121010R0FKEAHP; CRGP1210F10R | VISHAY DRALORIC; TE CONNECTIVITY |  | 10 RES; SMT (1210); 10; 1%; +/-100PPM/DEGK; 0.7500W |  |
+| 40 | R32, R34 | 2 | ERJ-8BQF3R3 | PANASONIC |  | 3.3 RES; SMT (1206); 3.3; 1%; +/-200PPM/DEGC; 0.5000W |  |
+| 41 | R37, R38 | 2 | CRCW1210100RFK | VISHAY DALE |  | 100 RES; SMT (1210); 100; 1%; +/-100PPM/DEGC; 0.5000W |  |
+| 42 | R41, R43, R45, R46, R49 | 5 | TNPW060310K0BE; RN731JTTD1002B | VISHAY DALE;KOA SPEER ELECTRONICS | 10K | RES; SMT (0603); 10K; 0.10%; +/-25PPM/DEGK; 0.1000W |  |
+| 43 | R51 | 1 | RCW06033K30FK; RC0603FR-073K3L; RK73H1J3301F | VISHAY;YAGEO;VISHAY | 3.3K | RES; SMT (0603); 3.3K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 44 | R53, R55 | 2 | ERJ-3GEYJ102 | PANASONIC | 1K | RES; SMT (0603); 1K; 5%; +/-200PPM/DEGC; 0.1000W |  |
+| 45 | R54, R68 | 2 | CRCW06032K70FK; ERJ-3EKF2701 | VISHAY DALE;PANASONIC | 2.7K | RES; SMT (0603); 2.7K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 46 | R56, R57, R60, R61 | 4 ERJ-3EKF3481 |  | PANASONIC | 3.48K | RES; SMT (0603); 3.48K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 47 | R58, R59, R62, R63 | 4 | RNCP0603FTD2K00 | STACKPOLE ELECTRONICS INC. | 2K | RES; SMT (0603); 2K; 1%; +/-100PPM/DEGC; 0.1250W |  |
+| 48 | SU1-SU21 | 21 | NPC02SXON-RC | SULLINS ELECTRONICS CORP. | NPC02SXON-RC | CONNECTOR; FEMALE; MINI SHUNT; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS |  |
+| 49 | TP1-TP4 | 4 | 3267 POMONA ELECTRONICS | 3267 POMONA ELECTRONICS | 3267 | CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN |  |
+| 50 | TP5, TP8, TP22, VDAC, VL | 5 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 51 | TP6, TP7, TP21 | 3 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 52 | U1, U2 | 2 MAX16910CATA8+ |  | MAXIM | MAX16910CATA8+ | IC; VREG; 0.2A; ULTRA-LOW QUIESCENT CURRENT; LINEAR REGULATOR; TDFN8-EP 3X3 |  |
+| 53 | U3 | 1 | MAX38903AATB+ | MAXIM | MAX38903AATB+ | EVKIT PART-IC; PKG. CODE: T1033+1C; PKG. OUTLINE NO.: 21-0137; PACKAGE LAND PATTERN: 90-0003 |  |
+| 54 | U4, U5 | 2 MAX6126AASA50+ |  | MAXIM | MAX6126AASA50+ | IC; VREF; ULTRA-HIGH PRECISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; NSOIC8 150MIL |  |
+| 55 | U6, U7 | 2 | MAX6126B21+ | MAXIM | MAX6126B21+ | IC; VREF; ULTRA-HIGH PRECISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; UMAX8 |  |
+| 56 | U8-U11 | 4 | MAX5322EAI+ | MAXIM | MAX5322EAI+ | IC; DAC; +/-10V, DUAL, 12-BIT, SERIAL, VOLTAGE-OUTPUT DAC; SSOP28 |  |
+| 57 | U12 | 1 MAX9959DCCQ+ |  | MAXIM | MAX9959DCCQ+ | IC; PWRMOD; 25V SPAN; 800 MILLIAMPERE DEVICE POWER SUPPLY (DPS); TQFP100-IDP |  |
+| 58 | U13 | 1 | MAX32625PICO | MAXIM | MAX32625PICO | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD; |  |
+| 59 | U14 | 1 | MAX44245AUD+ | MAXIM | MAX44245AUD+ | IC; OPAMP; 36V; PRECISION; LOW-POWER; 90MICRO- AMPERE; QUAD OP AMPS; TSSOP14 |  |
+| 60 | U15 | 1 | MAX14759ETA+ | MAXIM | MAX14759ETA+ | IC; ASW; ABOVE- AND BELOW-THE-RAILS LOW ON- RESISTANCE ANALOG SWITCH; TDFN8-EP |  |
+| 61 | U16 | 1 | MAX1033BEUP+ | MAXIM | MAX1033BEUP+ | IC; ADC; 4-CHANNEL; +/-3 X VREF MULTIRANGE INPUTS; SERIAL 14-BIT ANALOG-TO-DIGITAL CONVERTER; TSSOP20 |  |
+| 62 | PCB | 1 MAX9959 |  | MAXIM | PCB | PCB:MAX9959 - |  |
+| 63 | J10 | 1 | MF40200V3-1000U-A99 | SUNON | N/A | FAN;PANELMOUNT 40MMX40MMX20MM; 5V |  |
+| 64 | MISC1 | 1 | 3025010-03 | QUALTEK ELECTRONICS CORP | 3025010-03 | CONNECTOR; MALE; USB-A_MINI-B; USB 4P(A)/M - USB MINI 5P(B)/M; STRAIGHT; 36IN |  |
+| 65 | D1-D3 | 0 1N5250B |  | FAIRCHILD SEMICONDUCTOR | 20V | DIODE, ZENER, DO-35, Pd=0.5W, Vz=20V@Iz=6.2mA |  |
+| 66 |  | 0 |  |  |  |  |  |
+|  | R1-R3, R26-R30 |  | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |  |
 
 ## MAX9959 EV Kit Schematic
 
@@ -387,11 +387,11 @@ Evaluates: MAX95
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                               | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 9/09            | Initial release                                                                           | -               |
-|                 1 | 10/20           | Updated Ordering Information and Component List tables, removed Component Suppliers table | 1, 3            |
-|                 2 | 1/22            | Revised entire EV kit data sheet                                                          | 1-17            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/09 | Initial release | - |
+| 1 | 10/20 | Updated Ordering Information and Component List tables, removed Component Suppliers table | 1, 3 |
+| 2 | 1/22 | Revised entire EV kit data sheet | 1-17 |
 
 <!-- image -->
 

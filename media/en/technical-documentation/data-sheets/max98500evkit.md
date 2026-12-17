@@ -20,36 +20,36 @@ The MAX98500 evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX98500EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION         | QTY                 | DESCRIPTION                                                                                  |
-|---------------------|---------------------|----------------------------------------------------------------------------------------------|
-| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS                                                                          |
-| C1                  | 1                   | 10 F F Q 10%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K TDK C2012X7R0J106K     |
-| C2                  | 1                   | 22 F F Q 20%, 16V X5R ceramic capacitor (1206) Murata GRM31CR61226M Taiyo Yuden EMK316BJ226M |
-| C3, C4              | 2                   | 1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K Murata GRM188R71E105M   |
-| C5                  | 1                   | 22 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J226M TDK C2012X5R0J226K     |
-| C8                  | 1                   | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K TDK C1005X7R1C104K     |
-| C9, C10             | 0                   | Not installed, ceramic capacitors (0402)                                                     |
-| C12, C13            | 0                   | Not installed, ceramic capacitors (0603)                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS |
+| C1 | 1 | 10 F F Q 10%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K TDK C2012X7R0J106K |
+| C2 | 1 | 22 F F Q 20%, 16V X5R ceramic capacitor (1206) Murata GRM31CR61226M Taiyo Yuden EMK316BJ226M |
+| C3, C4 | 2 | 1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K Murata GRM188R71E105M |
+| C5 | 1 | 22 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J226M TDK C2012X5R0J226K |
+| C8 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
+| C9, C10 | 0 | Not installed, ceramic capacitors (0402) |
+| C12, C13 | 0 | Not installed, ceramic capacitors (0603) |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                                                                              |
-|-------------------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C14-C18                 |     5 | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K TDK C1608X7R1E224K                                                               |
-| FB1                     |     1 | 0 I resistor (0603)                                                                                                                                      |
-| FB2, FB3                |     0 | Not installed, ferrite beads (0603)                                                                                                                      |
-| J1                      |     1 | Phono jack, black (side-entry PCB mount)                                                                                                                 |
-| JU1, JU2, JU3           |     3 | 3-pin headers                                                                                                                                            |
-| JU4                     |     1 | 2-pin header                                                                                                                                             |
-| L1                      |     1 | 2.2 F H, 34m I , 4.5A inductor TOKO FDV0530S-2R2M (5mm x 5mm x 3mm) TDK LTF5022T-2R2N3R2-LC (5mm x 5mm x 2.2mm) NEC MPLC0525L2R2 (5.2mm x 6.2mm x 2.5mm) |
-| L2, L3                  |     0 | Not installed, inductors TOKO A916CY-220M (provided with EV kit)                                                                                         |
-| OUT-, OUT+, PGND, RKNEE |     4 | Test points                                                                                                                                              |
-| R1                      |     1 | 27.4kω Q 1% resistor (0603)                                                                                                                              |
-| R2, R3                  |     2 | 22ω Q 5% resistors (0603)                                                                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14-C18 | 5 | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
+| FB1 | 1 | 0 I resistor (0603) |
+| FB2, FB3 | 0 | Not installed, ferrite beads (0603) |
+| J1 | 1 | Phono jack, black (side-entry PCB mount) |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4 | 1 | 2-pin header |
+| L1 | 1 | 2.2 F H, 34m I , 4.5A inductor TOKO FDV0530S-2R2M (5mm x 5mm x 3mm) TDK LTF5022T-2R2N3R2-LC (5mm x 5mm x 2.2mm) NEC MPLC0525L2R2 (5.2mm x 6.2mm x 2.5mm) |
+| L2, L3 | 0 | Not installed, inductors TOKO A916CY-220M (provided with EV kit) |
+| OUT-, OUT+, PGND, RKNEE | 4 | Test points |
+| R1 | 1 | 27.4kω Q 1% resistor (0603) |
+| R2, R3 | 2 | 22ω Q 5% resistors (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,26 +57,26 @@ The MAX98500 evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| U1            |     1 | Boosted Class D amplifier (16 WLP) Maxim MAX98500EWE+ |
-| VCCOUT        |     0 | Not installed, test point                             |
-| -             |     4 | Shunts                                                |
-| -             |     1 | PCB: MAX98500 EVALUATION KIT+                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Boosted Class D amplifier (16 WLP) Maxim MAX98500EWE+ |
+| VCCOUT | 0 | Not installed, test point |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX98500 EVALUATION KIT+ |
 
-| DESIGNATION         | QTY                 | DESCRIPTION                                           |
-|---------------------|---------------------|-------------------------------------------------------|
-| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS                                   |
-| L2, L3              | 2                   | 22 F H Q 20%, 0.7A inductors (D63CB) TOKO A916CY-220M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS |
+| L2, L3 | 2 | 22 F H Q 20%, 0.7A inductors (D63CB) TOKO A916CY-220M |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| NEC TOKIN America, Inc.                | 408-324-1790 | www.nec-tokinamerica.com    |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| NEC TOKIN America, Inc. | 408-324-1790 | www.nec-tokinamerica.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX98500 when contacting these component suppliers.
 
@@ -137,22 +137,22 @@ Jumper JU4 provides the option to select between a differential or single-ended 
 
 Table 1. Gain Input (JU1)
 
-| SHUNT POSITION   | GAIN PIN          |   GAIN SETTING (dB) |
-|------------------|-------------------|---------------------|
-| 2-3              | Connected to AGND |                   6 |
-| Not installed*   | Unconnected       |                15.5 |
-| 1-2              | Connected to VBAT |                  20 |
+| SHUNT POSITION | GAIN PIN | GAIN SETTING (dB) |
+| - | - | - |
+| 2-3 | Connected to AGND | 6 |
+| Not installed* | Unconnected | 15.5 |
+| 1-2 | Connected to VBAT | 20 |
 
 * Default position.
 
 Table 2. Shutdown Configuration (JU2, JU3)
 
-| SDSPK PIN (JU2)   | SDBST PIN (JU3)   | BOOST STATUS   | SPEAKER STATUS   |
-|-------------------|-------------------|----------------|------------------|
-| 2-3 (low)         | 2-3 (low)         | Off            | Off              |
-| 1-2 (high)        | 2-3 (high)        | Off            | Off              |
-| 2-3 (low)         | 1-2 (low)         | On             | Off              |
-| 1-2* (high)       | 1-2* (high)       | On             | On               |
+| SDSPK PIN (JU2) | SDBST PIN (JU3) | BOOST STATUS | SPEAKER STATUS |
+| - | - | - | - |
+| 2-3 (low) | 2-3 (low) | Off | Off |
+| 1-2 (high) | 2-3 (high) | Off | Off |
+| 2-3 (low) | 1-2 (low) | On | Off |
+| 1-2* (high) | 1-2* (high) | On | On |
 
 <!-- image -->
 
@@ -164,18 +164,18 @@ The EV kit  also  features  PCB  pads  for  a  lowpass  filter that can be added
 
 Table 3. Input Mode (JU4)
 
-| SHUNT POSITION   | IN- PIN                                                  | INPUT MODE                     |
-|------------------|----------------------------------------------------------|--------------------------------|
-| Installed*       | Connected to AGND                                        | Single-ended/ unbalanced input |
-| Not installed    | Connected to user- supplied negative differential output | Differential input             |
+| SHUNT POSITION | IN- PIN | INPUT MODE |
+| - | - | - |
+| Installed* | Connected to AGND | Single-ended/ unbalanced input |
+| Not installed | Connected to user- supplied negative differential output | Differential input |
 
 * Default position.
 
 Table 4. Suggested Filtering Components for 8 I Load
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| L2, L3        |     2 | 22 F H Q 20%, 0.7A inductor (D63CB) TOKO A916CY-220M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2, L3 | 2 | 22 F H Q 20%, 0.7A inductor (D63CB) TOKO A916CY-220M |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -211,9 +211,9 @@ Figure 4. MAX98500 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

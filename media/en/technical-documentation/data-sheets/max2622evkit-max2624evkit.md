@@ -9,22 +9,22 @@ The MAX2622/MAX2623/MAX2624 evaluation kits (EV kits) simplify evaluation of the
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                              |
-|----------------|-------|--------------------------------------------------------------------------|
-| C2, C3, C4, C8 |     4 | 220pF ±5% ceramic capacitors (0603) Murata GRM39COH0G221J50              |
-| C6             |     1 | 0 Ω resistor (0603)                                                      |
-| C7             |     1 | 0.1µF ±5% ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA             |
-| R1, R2         |     2 | 1k Ω ±5% resistors (0603)                                                |
-| OUT            |     1 | SMA connector (PC edge mount) EFJohnson 142-0701-801 or Digi-Key J502-ND |
-| JU1            |     4 | 3-pin headers                                                            |
-| U1             |     1 | MAX2622EUA, MAX2623EUA, or MAX2624EUA                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C3, C4, C8 | 4 | 220pF ±5% ceramic capacitors (0603) Murata GRM39COH0G221J50 |
+| C6 | 1 | 0 Ω resistor (0603) |
+| C7 | 1 | 0.1µF ±5% ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA |
+| R1, R2 | 2 | 1k Ω ±5% resistors (0603) |
+| OUT | 1 | SMA connector (PC edge mount) EFJohnson 142-0701-801 or Digi-Key J502-ND |
+| JU1 | 4 | 3-pin headers |
+| U1 | 1 | MAX2622EUA, MAX2623EUA, or MAX2624EUA |
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          |
-|--------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Murata Electronics | 800-831-9172 | 814-238-0490 |
-| Taiyo Yuden        | 408-573-4150 | 408-573-4159 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 NOTE: Please indicate that you are using the MAX2622, MAX2623, or MAX2624 when contacting these component suppliers.
 
@@ -41,11 +41,11 @@ The MAX2622/MAX2623/MAX2624 EV kits are fully assembled and factory tested. Foll
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE    | IC-PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2622 EVKIT | -40°C to +85°C | 8 µMAX       |
-| MAX2623 EVKIT | -40°C to +85°C | 8 µMAX       |
-| MAX2624 EVKIT | -40°C to +85°C | 8 µMAX       |
+| PART | TEMP. RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX2622 EVKIT | -40°C to +85°C | 8 µMAX |
+| MAX2623 EVKIT | -40°C to +85°C | 8 µMAX |
+| MAX2624 EVKIT | -40°C to +85°C | 8 µMAX |
 
 ## Test Equipment Required
 

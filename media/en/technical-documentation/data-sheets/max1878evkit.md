@@ -3,33 +3,33 @@
 
 The MAX1878 evaluation kit (EV kit) is a fully assembled and tested surface-mount circuit board that demonstrates the MAX1878 dual-output, step-up, and step-down DCDC converter. The main output is configured for 1.8V and provides up to 400mA of current. The LCD bias output is configured for 18V and provides up to 10mA. The EV kit can support the dual output with an input voltage range of 2.0V to 5.5V.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ± 10%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106KT or Taiyo Yuden JMK316BJ106KL |
-| C2            |     1 | 1.0µF ± 10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105KA or TDK C1608X5R1A105K |
-| C3            |     1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0805) Taiyo Yuden UMK212BJ104KG or TDK C2012X7R1H104KT |
-| C4            |     1 | 22µF ± 10%, 10V tantalum capacitor (B) AVX TPSB226K010R0500                                    |
-| C5            |     1 | 5.0pF, 50V COG ceramic capacitor (0603) TDK C1608COG1H050C or Murata GRM1885C1H5R0JA01         |
-| C6            |     1 | 22pF, 50V COG ceramic capacitor (0603) TDK C1608COG1H220JT or Murata GRM1885C1H220KA01         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ± 10%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106KT or Taiyo Yuden JMK316BJ106KL |
+| C2 | 1 | 1.0µF ± 10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105KA or TDK C1608X5R1A105K |
+| C3 | 1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0805) Taiyo Yuden UMK212BJ104KG or TDK C2012X7R1H104KT |
+| C4 | 1 | 22µF ± 10%, 10V tantalum capacitor (B) AVX TPSB226K010R0500 |
+| C5 | 1 | 5.0pF, 50V COG ceramic capacitor (0603) TDK C1608COG1H050C or Murata GRM1885C1H5R0JA01 |
+| C6 | 1 | 22pF, 50V COG ceramic capacitor (0603) TDK C1608COG1H220JT or Murata GRM1885C1H220KA01 |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| D1            |     1 | 200mA diode (SOT23) Fairchild MMBD4148 (Top mark - 5H)  |
-| JU1, JU2      |     2 | 3-pin headers                                           |
-| L1, L2        |     2 | 10µH, 550mA inductors                                   |
-| R1            |     1 | 28k Ω ± 1% resistor (0603)                              |
-| R2            |     1 | 63.4k Ω ± 1% resistor (0603)                            |
-| R3            |     1 | 3.65M Ω ± 1% resistor (0603) Venkel CR0603-16W-3654-F-T |
-| R4            |     1 | 267k Ω ± 1% resistor (0603)                             |
-| R5            |     1 | 10 Ω ± 5% resistor (0603)                               |
-| R6            |     1 | 2M Ω ± 5% resistor (0603)                               |
-| U1            |     1 | MAX1878EGC (12-pin QFN 4 x 4 EP) Top mark-AAAO          |
-| None          |     2 | Shunts (JU1, JU2)                                       |
-| None          |     1 | MAX1878 PC board                                        |
-| None          |     1 | MAX1878 data sheet                                      |
-| None          |     1 | MAX1878 EV kit data sheet                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 200mA diode (SOT23) Fairchild MMBD4148 (Top mark - 5H) |
+| JU1, JU2 | 2 | 3-pin headers |
+| L1, L2 | 2 | 10µH, 550mA inductors |
+| R1 | 1 | 28k Ω ± 1% resistor (0603) |
+| R2 | 1 | 63.4k Ω ± 1% resistor (0603) |
+| R3 | 1 | 3.65M Ω ± 1% resistor (0603) Venkel CR0603-16W-3654-F-T |
+| R4 | 1 | 267k Ω ± 1% resistor (0603) |
+| R5 | 1 | 10 Ω ± 5% resistor (0603) |
+| R6 | 1 | 2M Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX1878EGC (12-pin QFN 4 x 4 EP) Top mark-AAAO |
+| None | 2 | Shunts (JU1, JU2) |
+| None | 1 | MAX1878 PC board |
+| None | 1 | MAX1878 data sheet |
+| None | 1 | MAX1878 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ 1
 
@@ -47,23 +47,23 @@ Features
 
 * EP = Exposed pad
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1878EVKIT | 0°C to +70°C  | 12 QFN-EP*   |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1878EVKIT | 0°C to +70°C | 12 QFN-EP* |
 
 ## MAX1878 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| AVX         | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Fairchild   | 888-522-5372 | 408-822-2104 | www.fairchildsemi.com |
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Sumida      | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-803-6296 | www.component.tdk.com |
-| Venkel      | 800-950-8365 | 512-794-0087 | www.venkel.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Fairchild | 888-522-5372 | 408-822-2104 | www.fairchildsemi.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-803-6296 | www.component.tdk.com |
+| Venkel | 800-950-8365 | 512-794-0087 | www.venkel.com |
 
 Note:
 
@@ -81,12 +81,12 @@ The MAX1878 EV kit is a fully assembled and tested surface-mount board.  Follow 
 
 ## Table 1. Jumper Table
 
-| JUMPER   | STATUS   | PIN CONNECTION         | EV KIT OPERATION      |
-|----------|----------|------------------------|-----------------------|
-| JU1      | 1 and 2  | ONLCD connected to AIN | VLCD output enabled   |
-| JU1      | 2 and 3  | ONLCD connected to GND | VLCD output disabled  |
-| JU2      | 1 and 2  | ON connected to AIN    | VMAIN output enabled  |
-| JU2      | 2 and 3  | ON connected to GND    | VMAIN output disabled |
+| JUMPER | STATUS | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| JU1 | 1 and 2 | ONLCD connected to AIN | VLCD output enabled |
+| JU1 | 2 and 3 | ONLCD connected to GND | VLCD output disabled |
+| JU2 | 1 and 2 | ON connected to AIN | VMAIN output enabled |
+| JU2 | 2 and 3 | ON connected to GND | VMAIN output disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

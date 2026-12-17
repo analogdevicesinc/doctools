@@ -9,13 +9,13 @@ Warning: The MAX5035 EV kit is designed to operate with high voltages. Dangerous
 
 Under severe fault or failure conditions, this EV kit may dissipate large amounts of power, which could result in the mechanical ejection of a component or of component debris at high velocity. Operate this EV kit with care to avoid possible personal injury.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                           |
-|---------------|-------|-------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 68µF ±20%, 100V electrolytic capacitor (12.5 x 13.5) Panasonic EEVFK2A680Q                            |
-| C2            |     1 | 68µF ±20%,10Vtantalum capacitor (C) AVX TPSD686M010R0100 (0.100 ESR) or Vishay594D686X0010C2T(0.1ESR) |
-| C3, C4        |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K                                      |
-| C5            |     0 | Not installed, capacitor (0805)                                                                       |
-| C6            |     1 | 0.2µF ±10%, 100V X7R ceramic capacitor (1206) AVX 12061C224KAZ                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 68µF ±20%, 100V electrolytic capacitor (12.5 x 13.5) Panasonic EEVFK2A680Q |
+| C2 | 1 | 68µF ±20%,10Vtantalum capacitor (C) AVX TPSD686M010R0100 (0.100 ESR) or Vishay594D686X0010C2T(0.1ESR) |
+| C3, C4 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C5 | 0 | Not installed, capacitor (0805) |
+| C6 | 1 | 0.2µF ±10%, 100V X7R ceramic capacitor (1206) AVX 12061C224KAZ |
 
 - ♦ 8V to 76V Input Voltage Range
 - ♦ 5V Output at Up to 1A
@@ -33,25 +33,25 @@ Under severe fault or failure conditions, this EV kit may dissipate large amount
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC-PACKAGE   |
-|--------------|--------------|--------------|
-| MAX5035EVKIT | 0°C to +70°C | 8 SO         |
+| PART | TEMP RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX5035EVKIT | 0°C to +70°C | 8 SO |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| D1            |     1 | 80V, 5A Schottky diode (D0-204AR) International Rectifier 50SQ080 |
-| L1            |     1 | 100µH, 1.8A inductor Coilcraft, Inc. DO5022P-104                  |
-| R1            |     1 | 41.2k Ω ±1% resistor (0805)                                       |
-| R2            |     1 | 13.3k Ω ±1% resistor (0805)                                       |
-| R3            |     1 | 130k Ω ±1% resistor (0805)                                        |
-| R4            |     0 | Not installed, resistor (0805)                                    |
-| R5            |     1 | 45.3k Ω ±1% resistor (0603)                                       |
-| U1            |     1 | MAX5035DUSA (8-pin SO)                                            |
-| JU1           |     1 | 3-pin header                                                      |
-| -             |     1 | Shunt (JU1)                                                       |
-| -             |     1 | PCB: MAX5035 evaluation kit                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 80V, 5A Schottky diode (D0-204AR) International Rectifier 50SQ080 |
+| L1 | 1 | 100µH, 1.8A inductor Coilcraft, Inc. DO5022P-104 |
+| R1 | 1 | 41.2k Ω ±1% resistor (0805) |
+| R2 | 1 | 13.3k Ω ±1% resistor (0805) |
+| R3 | 1 | 130k Ω ±1% resistor (0805) |
+| R4 | 0 | Not installed, resistor (0805) |
+| R5 | 1 | 45.3k Ω ±1% resistor (0603) |
+| U1 | 1 | MAX5035DUSA (8-pin SO) |
+| JU1 | 1 | 3-pin header |
+| - | 1 | Shunt (JU1) |
+| - | 1 | PCB: MAX5035 evaluation kit |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,14 +67,14 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| AVX Corp.               | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Coilcraft, Inc.         | 847-639-6400 | 847-639-1469 | www.coilcraft.com     |
-| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com           |
-| Panasonic Corp.         | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| TDK Corp.               | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay                  | 402-563-6866 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX Corp. | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Coilcraft, Inc. | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com |
+| Panasonic Corp. | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | 402-563-6866 | 402-563-6296 | www.vishay.com |
 
 Note: Indicate that you are using the MAX5035 when contacting these component suppliers.
 
@@ -107,11 +107,11 @@ The MAX5035 EV kit features a shutdown mode that reduces the MAX5035 quiescent c
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN                                  | MAX5035 EV KIT OUTPUT                      |
-|------------------|-------------------------------------------|--------------------------------------------|
-| 1 and 2          | Connected to VIN through R3               | MAX5035 enabled                            |
-| 2 and 3          | Connected to GND                          | MAX5035 disabled                           |
-| None             | External controller connected to SHDN pad | Logic high = enabled, Logic low = disabled |
+| SHUNT LOCATION | SHDN PIN | MAX5035 EV KIT OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VIN through R3 | MAX5035 enabled |
+| 2 and 3 | Connected to GND | MAX5035 disabled |
+| None | External controller connected to SHDN pad | Logic high = enabled, Logic low = disabled |
 
 Caution: Do not connect an external controller to the SHDN pad while a shunt is on jumper JU1 since the external controller may be damaged.
 

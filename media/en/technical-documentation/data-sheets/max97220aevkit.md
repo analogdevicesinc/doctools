@@ -22,39 +22,39 @@ The EV kit provides an externally set gain, is powered  from  a  2.5V  to  5.5V 
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX97220AEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1, C2, C7    |     3 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K  |
-| C3-C6         |     4 | 0.47 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E474K TDK C1608X5R1E474K |
-| C8, C9        |     2 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K    |
-| C10           |     1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M TDK C1608X5R0J106M   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C7 | 3 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| C3-C6 | 4 | 0.47 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E474K TDK C1608X5R1E474K |
+| C8, C9 | 2 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K |
+| C10 | 1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M TDK C1608X5R0J106M |
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                          |
-|-----------------|-------|----------------------------------------------------------------------|
-| C11-C16         |     0 | Not installed, ceramic capacitors (0603)                             |
-| HP_OUT          |     1 | 3.5mm stereo headphone jack                                          |
-| JU1             |     1 | 2-pin header                                                         |
-| OUTL, OUTR, GND |     3 | Test points                                                          |
-| OUTL            |     1 | White headphone jack                                                 |
-| OUTR            |     1 | Red headphone jack                                                   |
-| R1-R8           |     8 | 10k I Q 1% resistors (0603)                                          |
-| R9              |     1 | 100k I Q 5% resistor (0603)                                          |
-| U1              |     1 | Differential input headphone amplifier (16 TQFN) Maxim MAX97220AETE+ |
-| -               |     1 | Shunts                                                               |
-| -               |     1 | PCB MAX97220A EVALUATION KIT+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11-C16 | 0 | Not installed, ceramic capacitors (0603) |
+| HP_OUT | 1 | 3.5mm stereo headphone jack |
+| JU1 | 1 | 2-pin header |
+| OUTL, OUTR, GND | 3 | Test points |
+| OUTL | 1 | White headphone jack |
+| OUTR | 1 | Red headphone jack |
+| R1-R8 | 8 | 10k I Q 1% resistors (0603) |
+| R9 | 1 | 100k I Q 5% resistor (0603) |
+| U1 | 1 | Differential input headphone amplifier (16 TQFN) Maxim MAX97220AETE+ |
+| - | 1 | Shunts |
+| - | 1 | PCB MAX97220A EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX97220\_ when contacting these component suppliers.
 
@@ -96,10 +96,10 @@ When replacing the MAX97220A with either the MAX97220C  or  MAX97220D,  several 
 
 ## Table 1. Shutdown Input (JU1)
 
-| SHUNT POSITION   | SHDN PIN                    | AMPLIFIER   |
-|------------------|-----------------------------|-------------|
-| Installed*       | Connected to VDD            | Enabled     |
-| Not installed    | Connected to GND through R9 | Disabled    |
+| SHUNT POSITION | SHDN PIN | AMPLIFIER |
+| - | - | - |
+| Installed* | Connected to VDD | Enabled |
+| Not installed | Connected to GND through R9 | Disabled |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -148,8 +148,8 @@ Figure 4. MAX97220A EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

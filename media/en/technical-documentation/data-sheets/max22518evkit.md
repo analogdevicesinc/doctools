@@ -44,9 +44,9 @@ Figure 1. MAX22518EVKIT#
 
 ## Table 1. EV Kit Information
 
-| EVKIT PART #   | DEFAULT DEVICE   | PACKAGE TYPE     | POPULATED IC                                   |
-|----------------|------------------|------------------|------------------------------------------------|
-| MAX22518EVKIT# | MAX22518AWA+     | 8-SOIC Wide Body | With Input Charge Pumps and Open-Drain Outputs |
+| EVKIT PART # | DEFAULT DEVICE | PACKAGE TYPE | POPULATED IC |
+| - | - | - | - |
+| MAX22518EVKIT# | MAX22518AWA+ | 8-SOIC Wide Body | With Input Charge Pumps and Open-Drain Outputs |
 
 │
 
@@ -86,33 +86,33 @@ Evaluate  0$;22517௅0$;2251
 
 Table 2. MAX22518 EV Kit Connectors and Shunt Positions
 
-| CONNECTOR   | SHUNT POSITION   | DESCRIPTION                                                                                                     |
-|-------------|------------------|-----------------------------------------------------------------------------------------------------------------|
-| FIELD SIDE  | FIELD SIDE       | FIELD SIDE                                                                                                      |
-| J1          | 1-2*             | Connect U1 V DDF to field-side inputs through 27kΩ resistors                                                    |
-| J1          | Open             | Disconnect U1 V DDF from field-side inputs through 27kΩ resistors                                               |
-| T1          | 1                | Connector or test point for U1 field-side input IN1F; same as IN1F test point                                   |
-| T1          | 2                | Connector or test point for U1 field-side ground GNDF; same as GNDF test point                                  |
-| T1          | 3                | Connector or test point for U1 field-side input IN2F; same as IN2F test point                                   |
-| T1          | 4                | Connector or test point for U1 field-side ground GNDF; same as GNDF test point                                  |
-| VDDF        | N/A              | Test point for U1 field-side supply V DDF                                                                       |
-| GNDF        | N/A              | Test point for U1 field-side ground GNDF                                                                        |
-| IN1F        | N/A              | Test point for U1 field-side input IN1F                                                                         |
-| IN2F        | N/A              | Test point for U1 field-side input IN2F                                                                         |
-| LOGIC SIDE  | LOGIC SIDE       | LOGIC SIDE                                                                                                      |
-| J2          | 1-2*             | Connect the 2kΩ pullup resistor to U1 logic-side output OUT1L; required when U1 is MAX22518AWA+ or MAX22519AWA+ |
-| J2          | Open             | Disconnect the 2kΩ pullup resistor from U1 logic-side output OUT1L; Used when U1 is MAX22517AWA+                |
-| J3          | 1-2*             | Connect the 2kΩ pullup resistor to U1 logic-side output OUT2L; required when U1 is MAX22518AWA+ or MAX22519AWA+ |
-| J3          | Open             | Disconnect the 2kΩ pullup resistor from U1 logic-side output OUT2L; Used when U1 is MAX22517AWA+                |
-| T2          | 1                | Connector or test point for U1 logic-side ground GNDL; same as GNDL test point                                  |
-| T2          | 2                | Connector or test point for U1 logic-side output OUT2L; same as OUT2L test point                                |
-| T2          | 3                | Connector or test point for U1 logic-side ground GNDL; same as GNDL test point                                  |
-| T2          | 4                | Connector or test point for U1 logic-side output OUT1L; same as OUT1L test point                                |
-| VDDL        | N/A              | Test point for U1 logic-side supply V DDL                                                                       |
-| GNDL        | N/A              | Test point for U1 logic-side ground GNDL                                                                        |
-| OUT1L       | N/A              | Test point for U1 logic-side output OUT1L                                                                       |
-| OUT2L       | N/A              | Test point for U1 logic-side output OUT2L                                                                       |
-| EARTH       | N/A              | Test point for protective earth on the EV kit                                                                   |
+| CONNECTOR | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| FIELD SIDE | FIELD SIDE | FIELD SIDE |
+| J1 | 1-2* | Connect U1 V DDF to field-side inputs through 27kΩ resistors |
+| J1 | Open | Disconnect U1 V DDF from field-side inputs through 27kΩ resistors |
+| T1 | 1 | Connector or test point for U1 field-side input IN1F; same as IN1F test point |
+| T1 | 2 | Connector or test point for U1 field-side ground GNDF; same as GNDF test point |
+| T1 | 3 | Connector or test point for U1 field-side input IN2F; same as IN2F test point |
+| T1 | 4 | Connector or test point for U1 field-side ground GNDF; same as GNDF test point |
+| VDDF | N/A | Test point for U1 field-side supply V DDF |
+| GNDF | N/A | Test point for U1 field-side ground GNDF |
+| IN1F | N/A | Test point for U1 field-side input IN1F |
+| IN2F | N/A | Test point for U1 field-side input IN2F |
+| LOGIC SIDE | LOGIC SIDE | LOGIC SIDE |
+| J2 | 1-2* | Connect the 2kΩ pullup resistor to U1 logic-side output OUT1L; required when U1 is MAX22518AWA+ or MAX22519AWA+ |
+| J2 | Open | Disconnect the 2kΩ pullup resistor from U1 logic-side output OUT1L; Used when U1 is MAX22517AWA+ |
+| J3 | 1-2* | Connect the 2kΩ pullup resistor to U1 logic-side output OUT2L; required when U1 is MAX22518AWA+ or MAX22519AWA+ |
+| J3 | Open | Disconnect the 2kΩ pullup resistor from U1 logic-side output OUT2L; Used when U1 is MAX22517AWA+ |
+| T2 | 1 | Connector or test point for U1 logic-side ground GNDL; same as GNDL test point |
+| T2 | 2 | Connector or test point for U1 logic-side output OUT2L; same as OUT2L test point |
+| T2 | 3 | Connector or test point for U1 logic-side ground GNDL; same as GNDL test point |
+| T2 | 4 | Connector or test point for U1 logic-side output OUT1L; same as OUT1L test point |
+| VDDL | N/A | Test point for U1 logic-side supply V DDL |
+| GNDL | N/A | Test point for U1 logic-side ground GNDL |
+| OUT1L | N/A | Test point for U1 logic-side output OUT1L |
+| OUT2L | N/A | Test point for U1 logic-side output OUT2L |
+| EARTH | N/A | Test point for protective earth on the EV kit |
 
 *Default configuration
 
@@ -195,39 +195,39 @@ Figure 4. MAX22518 EV Kit Radiated Emission, Vertical Scan
 
 #Denotes RoHS compliance.
 
-| PART           | TYPE                               |
-|----------------|------------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX22518EVKIT# | EV Kit with installed MAX22518AWA+ |
 
 │
 
 ## MAX22518 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                              |     |   QTY | MFG PART #                                                                                             | MANUFACTURER                                    | VALUE        | DESCRIPTION                                                                                                                    |
-|--------|--------------------------------------|-----|-------|--------------------------------------------------------------------------------------------------------|-------------------------------------------------|--------------|--------------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C4                               |     |     2 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO; MURATA; MURATA; TAIYO YUDEN; AVX; MURATA | 0.1µF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                    |
-|      2 | C2, C3                               |     |     2 | GRM1555C1H102JA01; C1005C0G1H102J050                                                                   | MURATA;TDK                                      | 1000PF       | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL = 5%; TG = -55°C TO +125°C                                               |
-|      3 | C5                                   |     |     1 | UMK107AB7105KA; CC0603KRX7R9BB105                                                                      | TAIYO YUDEN; YAGEO                              | 1µF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                       |
-|      4 | C6, C8                               |     |     2 | C2012X7S2A105K125AB; GRJ21BC72A105KE11; CGA4J3X7S2A105K125AB; GRM21BC72A105KE01                        | TDK;MURATA;TDK                                  | 1µF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S                                      |
-|      5 | C10, C11                             |     |     2 | DK1E3EA102M86RAH01                                                                                     | MURATA                                          | 1000PF       | CAP; SMT; 1000PF; 20%; 250V; E; CERAMIC CHIP                                                                                   |
-|      6 | D1                                   |     |     1 | BAQ34-GS08                                                                                             | VISHAY                                          | BAQ34-GS08   | DIODE; SS; SMT (MINIMELF); PIV = 70V; IF = 0.2A                                                                                |
-|      7 | D2, D3                               |     |     2 | SMBJ36CA                                                                                               | FAIRCHILD SEMICONDUCTOR                         | 36V          | DIODE; TVS; SMB (DO-214AA); VRM = 36V; IPP = 10.3A                                                                             |
-|      8 | EARTH                                |     |     1 | 5012                                                                                                   | KEYSTONE                                        | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|      9 | GNDF_TP1-GNDF_TP3, GNDL_TP1-GNDL_TP4 |     |     7 | 5011                                                                                                   | KEYSTONE                                        | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|     10 | IN1F, IN2F, OUT1L, OUT2L             |     |     4 | 5014                                                                                                   | KEYSTONE                                        | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|     11 | J1-J3                                |     |     3 | PEC02SAAN                                                                                              | SULLINS                                         | PEC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                      |
-|     12 | R1, R2                               |     |     2 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00                                                             | VISHAY DALE; ROHM;PANASONIC                     | 0            | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM                                                                            |
-|     13 | R3, R5                               |     |     2 | CRCW060327K0FK                                                                                         | VISHAY DALE                                     | 27K          | RESISTOR, 0603, 27KΩ, 1%, 100PPM, 0.10W, THICK FILM                                                                            |
-|     14 | R4, R6                               |     |     2 | CRCW060310K0FK; ERJ-3EKF1002                                                                           | VISHAY DALE; PANASONIC                          | 10K          | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                             |
-|     15 | R8, R9                               |     |     2 | CRCW06032K0FK; ERJ-3EKF2001; RC0603FR-072KL                                                            | VISHAY DALE; PANASONIC; YAGEO                   | 2K           | RESISTOR, 0603, 2KΩ, 1%, 100PPM, 0.10W, THICK FILM                                                                             |
-|     16 | SU1-SU3                              |     |     3 | S1100-B;SX1100-B; STC02SYAN                                                                            | KYCON;KYCON; SULLINS ELECTRONICS CORP.          | SX1100-B     | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT = GOLD PLATED                 |
-|     17 | T1, T2                               |     |     2 | 1935187                                                                                                | PHOENIX CONTACT                                 | 1935187      | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 4PINS                                                         |
-|     18 | U1                                   |     |     1 | MAX22518AWA+                                                                                           | MAXIM                                           | MAX22518AWA+ | EVKIT PART - IC; 2-CHANNEL MICRO-POWERED DIGITAL ISOLATOR; PACKAGE OUTLINE DRAWING: 21-0262; PACKAGE LAND PATTERN: 90-0258     |
-|     19 | VDDF, VDDL                           |     |     2 | 5010                                                                                                   | KEYSTONE                                        | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                    |
-|     20 | PCB                                  |     |     1 | MAX22518                                                                                               | MAXIM                                           | PCB          | PCB:MAX22518                                                                                                                   |
-|     21 | MTH1-MTH4                            | DNI |     4 | 9032                                                                                                   | KEYSTONE                                        | 9032         | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                      |
-|     22 | R7                                   | DNP |     0 | N/A                                                                                                    | N/A                                             | OPEN         | PACKAGE OUTLINE 2512 RESISTOR                                                                                                  |
-|     23 | C7, C9                               | DNP |     0 | N/A                                                                                                    | N/A                                             | OPEN         | PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR                                                                                       |
+| ITEM | REF_DES |  | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C4 |  | 2 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO; MURATA; MURATA; TAIYO YUDEN; AVX; MURATA | 0.1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 2 | C2, C3 |  | 2 | GRM1555C1H102JA01; C1005C0G1H102J050 | MURATA;TDK | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL = 5%; TG = -55°C TO +125°C |
+| 3 | C5 |  | 1 | UMK107AB7105KA; CC0603KRX7R9BB105 | TAIYO YUDEN; YAGEO | 1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 4 | C6, C8 |  | 2 | C2012X7S2A105K125AB; GRJ21BC72A105KE11; CGA4J3X7S2A105K125AB; GRM21BC72A105KE01 | TDK;MURATA;TDK | 1µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S |
+| 5 | C10, C11 |  | 2 | DK1E3EA102M86RAH01 | MURATA | 1000PF | CAP; SMT; 1000PF; 20%; 250V; E; CERAMIC CHIP |
+| 6 | D1 |  | 1 | BAQ34-GS08 | VISHAY | BAQ34-GS08 | DIODE; SS; SMT (MINIMELF); PIV = 70V; IF = 0.2A |
+| 7 | D2, D3 |  | 2 | SMBJ36CA | FAIRCHILD SEMICONDUCTOR | 36V | DIODE; TVS; SMB (DO-214AA); VRM = 36V; IPP = 10.3A |
+| 8 | EARTH |  | 1 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 9 | GNDF_TP1-GNDF_TP3, GNDL_TP1-GNDL_TP4 |  | 7 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 10 | IN1F, IN2F, OUT1L, OUT2L |  | 4 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 11 | J1-J3 |  | 3 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 12 | R1, R2 |  | 2 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00 | VISHAY DALE; ROHM;PANASONIC | 0 | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM |
+| 13 | R3, R5 |  | 2 | CRCW060327K0FK | VISHAY DALE | 27K | RESISTOR, 0603, 27KΩ, 1%, 100PPM, 0.10W, THICK FILM |
+| 14 | R4, R6 |  | 2 | CRCW060310K0FK; ERJ-3EKF1002 | VISHAY DALE; PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
+| 15 | R8, R9 |  | 2 | CRCW06032K0FK; ERJ-3EKF2001; RC0603FR-072KL | VISHAY DALE; PANASONIC; YAGEO | 2K | RESISTOR, 0603, 2KΩ, 1%, 100PPM, 0.10W, THICK FILM |
+| 16 | SU1-SU3 |  | 3 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT = GOLD PLATED |
+| 17 | T1, T2 |  | 2 | 1935187 | PHOENIX CONTACT | 1935187 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 4PINS |
+| 18 | U1 |  | 1 | MAX22518AWA+ | MAXIM | MAX22518AWA+ | EVKIT PART - IC; 2-CHANNEL MICRO-POWERED DIGITAL ISOLATOR; PACKAGE OUTLINE DRAWING: 21-0262; PACKAGE LAND PATTERN: 90-0258 |
+| 19 | VDDF, VDDL |  | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 20 | PCB |  | 1 | MAX22518 | MAXIM | PCB | PCB:MAX22518 |
+| 21 | MTH1-MTH4 | DNI | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 22 | R7 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 2512 RESISTOR |
+| 23 | C7, C9 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR |
 
 ## MAX22518 EV Kit Schematic Diagram
 
@@ -271,11 +271,11 @@ MAX22518 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                            | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------|-----------------|
-|                 0 | 6/20            | Initial release                                        | -               |
-|                 1 | 6/20            | Changed part number from MAX22517-MAX22519 to MAX22518 | 1-13            |
-|                 2 | 8/20            | Updated the Radiated Emissions section and Figures 3-4 | 6-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/20 | Initial release | - |
+| 1 | 6/20 | Changed part number from MAX22517-MAX22519 to MAX22518 | 1-13 |
+| 2 | 8/20 | Updated the Radiated Emissions section and Figures 3-4 | 6-7 |
 
 <!-- image -->
 

@@ -13,10 +13,10 @@ The Maxim CMAXQUSB+ command module provides the I 2 C/SMBus interface and is con
 
 ## MAX17105 EV System (MAX17105EVCMAXQU+)
 
-| DESIGNATION    |   QTY | DESCRIPTION          |
-|----------------|-------|----------------------|
-| MAX17105EVKIT+ |     1 | MAX17105 EV kit      |
-| CMAXQUSB+      |     1 | Maxim command module |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| MAX17105EVKIT+ | 1 | MAX17105 EV kit |
+| CMAXQUSB+ | 1 | Maxim command module |
 
 Features
 
@@ -31,9 +31,9 @@ Features
 
 ## Ordering Information
 
-| PART               | TYPE      |
-|--------------------|-----------|
-| MAX17105EVKIT +    | EV Kit    |
+| PART | TYPE |
+| - | - |
+| MAX17105EVKIT + | EV Kit |
 | MAX17105EVCMAXQU + | EV System |
 
 Note: The Maxim CMAXQUSB+ command module is required when using the MAX17105 EV kit software.
@@ -42,11 +42,11 @@ Note: The Maxim CMAXQUSB+ command module is required when using the MAX17105 EV 
 
 ## MAX17105 EV Kit (MAX17105EVKIT+)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K   |
-| C2            |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K TDK C1608X7R1H223K |
-| C3            |     1 | 4.7µF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM319R61E475K                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C2 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K TDK C1608X7R1H223K |
+| C3 | 1 | 4.7µF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM319R61E475K |
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp. SMBus is a trademark of Intel Corp.
 
@@ -56,45 +56,45 @@ Windows and Windows Vista are registered trademarks of Microsoft Corp. SMBus is 
 
 ## MAX17105 EV Kit (MAX17105EVKIT+) (continued)
 
-| DESIGNATION                                                                    |   QTY | DESCRIPTION                                                                                |
-|--------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------------------|
-| C4                                                                             |     0 | Not installed, through-hole OSCON capacitor (OSCON-B)                                      |
-| C5, C6                                                                         |     2 | 1µF ±10%,10V X7R ceramic capacitors (0603) Taiyo Yuden LMK107BJ105KA Murata GRM188R71A105K |
-| C7-C11                                                                         |     5 | 1µF ±10%, 50V X7R ceramic capacitors (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K      |
-| C12, C32-C37                                                                   |     0 | Not installed, capacitors (1206)                                                           |
-| C13-C20, C22-C31                                                               |     0 | Not installed, ceramic capacitors (0603)                                                   |
-| C21                                                                            |     1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K      |
-| D1, D98                                                                        |     2 | 2A, 40V Schottky diodes (M-Flat) Toshiba CMS11 Nihon EC21QS04                              |
-| D2-D11, D14- D23, D26-D35, D38-D47, D50- D59, D62-D71, D74-D83, D86-D95        |    80 | White LEDs Nichia NSSW008CT-P1 OPTEK OVSRWACR6                                             |
-| D12, D13, D24, D25, D36, D37, D48, D49, D60, D61, D72, D73, D84, D85, D96, D97 |     0 | Not installed, white LEDs                                                                  |
-| D99                                                                            |     1 | Dual Schottky diode (SOT23) Zetex BAT54C Diodes, Inc. BAT54C-7-F                           |
-| J1                                                                             |     1 | 2 x 10 right-angle receptacle                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4 | 0 | Not installed, through-hole OSCON capacitor (OSCON-B) |
+| C5, C6 | 2 | 1µF ±10%,10V X7R ceramic capacitors (0603) Taiyo Yuden LMK107BJ105KA Murata GRM188R71A105K |
+| C7-C11 | 5 | 1µF ±10%, 50V X7R ceramic capacitors (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K |
+| C12, C32-C37 | 0 | Not installed, capacitors (1206) |
+| C13-C20, C22-C31 | 0 | Not installed, ceramic capacitors (0603) |
+| C21 | 1 | 220pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K |
+| D1, D98 | 2 | 2A, 40V Schottky diodes (M-Flat) Toshiba CMS11 Nihon EC21QS04 |
+| D2-D11, D14- D23, D26-D35, D38-D47, D50- D59, D62-D71, D74-D83, D86-D95 | 80 | White LEDs Nichia NSSW008CT-P1 OPTEK OVSRWACR6 |
+| D12, D13, D24, D25, D36, D37, D48, D49, D60, D61, D72, D73, D84, D85, D96, D97 | 0 | Not installed, white LEDs |
+| D99 | 1 | Dual Schottky diode (SOT23) Zetex BAT54C Diodes, Inc. BAT54C-7-F |
+| J1 | 1 | 2 x 10 right-angle receptacle |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                           |
-|-------------------------|-------|-----------------------------------------------------------------------|
-| J2-J9                   |     8 | 11-pin headers                                                        |
-| JU1-JU4, JU11, JU13     |     6 | 3-pin headers                                                         |
-| JU5-JU8, JU10           |     0 | Not installed, 3-pin headers- shorted by PCB                          |
-| JU9, JU12               |     2 | 2-pin headers                                                         |
-| JU14                    |     0 | Not installed, 2-pin header                                           |
-| L1                      |     1 | 10µH, 1.5A power inductor TDK VLP6812T-100M1R5                        |
-| OSC, OVP, TP1-TP18, VCC |    21 | Test points                                                           |
-| Q1                      |     1 | 30V, 65m p-channel MOSFET (6 TSOP) Vishay Si3481DV Fairchild FDC658AP |
-| R1                      |     1 | 10k ±5% resistor (0603)                                               |
-| R2                      |     1 | 2.21M ±1% resistor (0603)                                             |
-| R3                      |     1 | 71.5k ±1% resistor (0603)                                             |
-| R4                      |     1 | 33k ±5% resistor (0603)                                               |
-| R5, R6                  |     2 | 100k ±1% resistors (0603)                                             |
-| R7, R8                  |     2 | 500k multiturn potentiometers                                         |
-| R9, R12                 |     0 | Not installed, resistors (0603)                                       |
-| R10                     |     1 | 5.1k ±5% resistor (0603)                                              |
-| R11                     |     1 | 1M ±5% resistor (0603)                                                |
-| R13                     |     1 | 200k ±5% resistor (0603)                                              |
-| R14                     |     1 | 10 ±5% resistor (0603)                                                |
-| R15-R22                 |     0 | Not installed, resistors-shorted by PCB (0603)                        |
-| U1                      |     1 | White LED driver with boost regulator (24 TQFN) Maxim MAX17105ETG+    |
-| -                       |     8 | Shunts                                                                |
-| -                       |     1 | PCB: MAX17105EVALUATIONKIT+                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2-J9 | 8 | 11-pin headers |
+| JU1-JU4, JU11, JU13 | 6 | 3-pin headers |
+| JU5-JU8, JU10 | 0 | Not installed, 3-pin headers- shorted by PCB |
+| JU9, JU12 | 2 | 2-pin headers |
+| JU14 | 0 | Not installed, 2-pin header |
+| L1 | 1 | 10µH, 1.5A power inductor TDK VLP6812T-100M1R5 |
+| OSC, OVP, TP1-TP18, VCC | 21 | Test points |
+| Q1 | 1 | 30V, 65m p-channel MOSFET (6 TSOP) Vishay Si3481DV Fairchild FDC658AP |
+| R1 | 1 | 10k ±5% resistor (0603) |
+| R2 | 1 | 2.21M ±1% resistor (0603) |
+| R3 | 1 | 71.5k ±1% resistor (0603) |
+| R4 | 1 | 33k ±5% resistor (0603) |
+| R5, R6 | 2 | 100k ±1% resistors (0603) |
+| R7, R8 | 2 | 500k multiturn potentiometers |
+| R9, R12 | 0 | Not installed, resistors (0603) |
+| R10 | 1 | 5.1k ±5% resistor (0603) |
+| R11 | 1 | 1M ±5% resistor (0603) |
+| R13 | 1 | 200k ±5% resistor (0603) |
+| R14 | 1 | 10 ±5% resistor (0603) |
+| R15-R22 | 0 | Not installed, resistors-shorted by PCB (0603) |
+| U1 | 1 | White LED driver with boost regulator (24 TQFN) Maxim MAX17105ETG+ |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX17105EVALUATIONKIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -102,28 +102,28 @@ Windows and Windows Vista are registered trademarks of Microsoft Corp. SMBus is 
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Diodes, Inc.                                | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Nichia Corp.                                | 248-352-6575 | www.nichia.com              |
-| Nihon Inter Electronics Corp.               | 847-843-7500 | www.niec.co.jp              |
-| OPTEK Technologies                          | 972-323-2200 | www.optek.com               |
-| Taiyo Yuden                                 | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
-| Vishay                                      | 402-563-6866 | www.vishay.com              |
-| Zetex Semiconductors                        | 631-543-7100 | www.zetex.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp |
+| OPTEK Technologies | 972-323-2200 | www.optek.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
+| Vishay | 402-563-6866 | www.vishay.com |
+| Zetex Semiconductors | 631-543-7100 | www.zetex.com |
 
 Note: Indicate that you are using the MAX17105 when contacting these component suppliers.
 
 ## MAX17105 EV Kit Files
 
-| FILE         | DESCRIPTION                                |
-|--------------|--------------------------------------------|
-| INSTALL.EXE  | Installs the EV kit files on your computer |
-| MAX17105.EXE | Application program                        |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX17105.EXE | Application program |
 
 ## Quick Start
 
@@ -137,12 +137,12 @@ Note: In  the  following  sections, software-related items are identified by bol
 
 ## Table 1. Default Jumper Positions (JU1-JU10, JU12, JU13)
 
-| JUMPER              | DEFAULT SHUNT POSITION   |
-|---------------------|--------------------------|
-| JU1-JU4             | 1-2                      |
-| JU5-JU8, JU10, JU12 | Not installed            |
-| JU9                 | Installed                |
-| JU13                | 2-3                      |
+| JUMPER | DEFAULT SHUNT POSITION |
+| - | - |
+| JU1-JU4 | 1-2 |
+| JU5-JU8, JU10, JU12 | Not installed |
+| JU9 | Installed |
+| JU13 | 2-3 |
 
 <!-- image -->
 
@@ -155,10 +155,10 @@ The MAX17105 EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Table 2. Jumper JU11 Function
 
-| SHUNT POSITION   | MODE            |
-|------------------|-----------------|
-| 1-2              | Direct PWM mode |
-| 2-3*             | SMBus mode      |
+| SHUNT POSITION | MODE |
+| - | - |
+| 1-2 | Direct PWM mode |
+| 2-3* | SMBus mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -194,11 +194,11 @@ Figure 1. MAX17105 EV Kit Software Main Window
 
 Table 3. Operating Modes Selected by Device Control Register
 
-| PWM_MD   |   PWM_SEL | OPERATING MODE       |
-|----------|-----------|----------------------|
-| X        |         1 | PWM mode             |
-| 1        |         0 | SMBus mode           |
-| 0        |         0 | SMBus mode with DPST |
+| PWM_MD | PWM_SEL | OPERATING MODE |
+| - | - | - |
+| X | 1 | PWM mode |
+| 1 | 0 | SMBus mode |
+| 0 | 0 | SMBus mode with DPST |
 
 ## Detailed Description of Software
 
@@ -255,11 +255,11 @@ To evaluate 12 WLEDs per string, remove R15-R22 and populate the corresponding W
 
 ## Table 4. Jumper JU1-JU8 Function
 
-| SHUNT POSITION   | FB_ PIN                             | STRING_                       |
-|------------------|-------------------------------------|-------------------------------|
-| 1-2              | Connected to cathode of WLED string | Enabled                       |
-| 2-3              | Connected to GND                    | Disabled                      |
-| Not installed    | Connect to an external WLED string  | On-board WLED string not used |
+| SHUNT POSITION | FB_ PIN | STRING_ |
+| - | - | - |
+| 1-2 | Connected to cathode of WLED string | Enabled |
+| 2-3 | Connected to GND | Disabled |
+| Not installed | Connect to an external WLED string | On-board WLED string not used |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -285,10 +285,10 @@ where RDFSET equals R1 + R8. The acceptable resistance range is 10k Ω &lt; RDF
 
 Table 5. Jumper JU9 Function
 
-| SHUNT POSITION   | VOUT                                         |
-|------------------|----------------------------------------------|
-| Installed*       | Connected to anodes of on-board WLED strings |
-| Not installed    | Connect to anodes of off-board WLED strings  |
+| SHUNT POSITION | VOUT |
+| - | - |
+| Installed* | Connected to anodes of on-board WLED strings |
+| Not installed | Connect to anodes of off-board WLED strings |
 
 <!-- image -->
 
@@ -316,10 +316,10 @@ where ROSC is R5. The acceptable resistance range is 50k Ω &lt; ROSC &lt; 200k
 
 Table 6. Jumper JU13 Function
 
-| SHUNT POSITION   | Q1 FAULT PROTECTION   |
-|------------------|-----------------------|
-| 1-2              | Bypassed              |
-| 2-3*             | Enabled               |
+| SHUNT POSITION | Q1 FAULT PROTECTION |
+| - | - |
+| 1-2 | Bypassed |
+| 2-3* | Enabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -7,17 +7,17 @@ The MAX1864 EV kit includes a current-mode synchronous step-down controller and 
 
 This EV kit is a fully assembled and tested circuit board. It also allows the evaluation of other main output voltages in the 1.236V to 5.5V range by installing feedback resistors R8 and R9.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                              |
-|-----------------|-------|------------------------------------------------------------------------------------------|
-| C1              |     1 | 100µF, 35V aluminum electrolytic capacitor Sanyo 35MV100AX                               |
-| C2, C9          |     2 | 470µF, 10V aluminum electrolytic capacitors Sanyo 10MV470AX                              |
-| C3              |     1 | 0.1µF ceramic capacitor (0805)                                                           |
-| C4              |     1 | 1µF, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105MG                          |
-| C5              |     1 | 8200pF ceramic capacitor (0805)                                                          |
-| C6, C7, C8, C12 |     4 | 10µF, 6.3V X5R ceramic capacitors (1210) Taiyo Yuden JMK325BJ106MN or TDK C3216X5R0J106M |
-| C10             |     1 | 4700pF ceramic capacitor (0805)                                                          |
-| C11             |     1 | 2200pF ceramic capacitor (0805)                                                          |
-| C13             |     1 | 1µF, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMK316BJ105ML or TDK C3216X7R1E105M    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100µF, 35V aluminum electrolytic capacitor Sanyo 35MV100AX |
+| C2, C9 | 2 | 470µF, 10V aluminum electrolytic capacitors Sanyo 10MV470AX |
+| C3 | 1 | 0.1µF ceramic capacitor (0805) |
+| C4 | 1 | 1µF, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105MG |
+| C5 | 1 | 8200pF ceramic capacitor (0805) |
+| C6, C7, C8, C12 | 4 | 10µF, 6.3V X5R ceramic capacitors (1210) Taiyo Yuden JMK325BJ106MN or TDK C3216X5R0J106M |
+| C10 | 1 | 4700pF ceramic capacitor (0805) |
+| C11 | 1 | 2200pF ceramic capacitor (0805) |
+| C13 | 1 | 1µF, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMK316BJ105ML or TDK C3216X7R1E105M |
 
 - ♦ 8V to 24V Input Voltage Range
 - ♦ Preset 3.3V Main Output Voltage
@@ -33,26 +33,26 @@ This EV kit is a fully assembled and tested circuit board. It also allows the ev
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1864EVKIT | 0°C to +70°C  | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1864EVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| R1            |     1 | 47k Ω ±5% resistor (0805)                                                   |
-| R2, R5        |     2 | 220 Ω ±5% resistors (0805)                                                  |
-| R3, R4, R12   |     3 | 10k Ω ±1% resistors (0805)                                                  |
-| R6            |     1 | 30.1k Ω ±1% resistor (0805)                                                 |
-| R7            |     1 | 100k Ω ±5% resistor (0805)                                                  |
-| R8, R10, R11  |     0 | Not installed (0805)                                                        |
-| R9            |     0 | Not installed (short PC trace)                                              |
-| R13, R14      |     2 | 10 Ω ±5% resistors (0805)                                                   |
-| D1            |     1 | Schottky diode Central Semiconductor CMPSH-3                                |
-| D2            |     1 | 0.5A Schottky diode Nihon EP05Q03L or ON Semiconductor (Motorola) MBR0540   |
-| N1A, N1B      |     1 | Dual N-channel MOSFET International Rectifier IRF7303 or Fairchild NDS9956A |
-| Q1            |     1 | PNP transistor (DPAK) Fairchild KSH30                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 47k Ω ±5% resistor (0805) |
+| R2, R5 | 2 | 220 Ω ±5% resistors (0805) |
+| R3, R4, R12 | 3 | 10k Ω ±1% resistors (0805) |
+| R6 | 1 | 30.1k Ω ±1% resistor (0805) |
+| R7 | 1 | 100k Ω ±5% resistor (0805) |
+| R8, R10, R11 | 0 | Not installed (0805) |
+| R9 | 0 | Not installed (short PC trace) |
+| R13, R14 | 2 | 10 Ω ±5% resistors (0805) |
+| D1 | 1 | Schottky diode Central Semiconductor CMPSH-3 |
+| D2 | 1 | 0.5A Schottky diode Nihon EP05Q03L or ON Semiconductor (Motorola) MBR0540 |
+| N1A, N1B | 1 | Dual N-channel MOSFET International Rectifier IRF7303 or Fairchild NDS9956A |
+| Q1 | 1 | PNP transistor (DPAK) Fairchild KSH30 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,29 +68,29 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| Q2            |     1 | PNP transistor (TO-92) Fairchild 2N3905 or On Semiconductor (Motorola) 2N3905 |
-| T1            |     1 | Transformer Coiltronics VP3-0047 ICE Components (Alternate Supplier)          |
-| U1            |     1 | MAX1864TEEE (16-QSOP)                                                         |
-| None          |     1 | MAX1864 PC board                                                              |
-| None          |     1 | MAX1864 data sheet                                                            |
-| None          |     1 | MAX1864 EV kit data sheet                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q2 | 1 | PNP transistor (TO-92) Fairchild 2N3905 or On Semiconductor (Motorola) 2N3905 |
+| T1 | 1 | Transformer Coiltronics VP3-0047 ICE Components (Alternate Supplier) |
+| U1 | 1 | MAX1864TEEE (16-QSOP) |
+| None | 1 | MAX1864 PC board |
+| None | 1 | MAX1864 data sheet |
+| None | 1 | MAX1864 EV kit data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | FAX          |
-|-----------------------------|--------------|--------------|
-| Central Semiconductor       | 631-435-1110 | 631-435-1824 |
-| Coilcraft                   | 847-639-6400 | 847-639-1469 |
-| Coiltronics                 | 561-639-5000 | 561-742-0134 |
-| ICE Components              | 703-257-7740 | 703-257-7547 |
-| International Rectifier     | 310-322-3331 | 310-252-7175 |
-| Fairchild                   | 888-522-5372 | 972-910-8036 |
-| Nihon                       | 661-867-2555 | 661-867-2698 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Coiltronics | 561-639-5000 | 561-742-0134 |
+| ICE Components | 703-257-7740 | 703-257-7547 |
+| International Rectifier | 310-322-3331 | 310-252-7175 |
+| Fairchild | 888-522-5372 | 972-910-8036 |
+| Nihon | 661-867-2555 | 661-867-2698 |
 | On Semiconductor (Motorola) | 602-303-5454 | 602-994-6430 |
-| Taiyo Yuden                 | 408-573-4150 | 408-573-4159 |
-| TDK                         | 547-803-6100 | 847-390-4405 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| TDK | 547-803-6100 | 847-390-4405 |
 
 ## Quick Start
 
@@ -108,10 +108,10 @@ Jumper Settings
 
 ## Table 1. Jumper JU1 Functions (Fixed/Adj. Current-Limit Selection)
 
-| JU1                 | ILIM PIN                                                                                                                                                | CURRENT-LIMIT THRESHOLD   |
-|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------|
-| Short (PC trace)    | Connected                                                                                                                                               | 250mV (default)           |
-| Open (cut PC trace) | Connected to VL via voltage divider R10/R11. Refer to the Current-Limit Circuit section in the MAX1864 data sheet for information on selecting R10/R11. | Adjustable                |
+| JU1 | ILIM PIN | CURRENT-LIMIT THRESHOLD |
+| - | - | - |
+| Short (PC trace) | Connected | 250mV (default) |
+| Open (cut PC trace) | Connected to VL via voltage divider R10/R11. Refer to the Current-Limit Circuit section in the MAX1864 data sheet for information on selecting R10/R11. | Adjustable |
 
 ## Evaluating Other Output Voltages
 

@@ -110,12 +110,12 @@ There  is  also  a  3.3V  supply  on  the  EV  board  and  is intended for the o
 
 ## Table 1. Resistor Selection for +VLED Supply
 
-| +VLED   | R10 (kΩ)   |
-|---------|------------|
-| 2.5V    | 14.3       |
-| 3.3V    | 23.2       |
-| 4.0V    | 31.6       |
-| 4.5V    | 36.5*      |
+| +VLED | R10 (kΩ) |
+| - | - |
+| 2.5V | 14.3 |
+| 3.3V | 23.2 |
+| 4.0V | 31.6 |
+| 4.5V | 36.5* |
 
 * Default
 
@@ -179,10 +179,10 @@ Figure 13. USBOSMB Mother Board PCB Layout-Solder Side
 
 ## MAX30105 EV Kit
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX30105DBEVKIT# |     1 | MAX30105 Daughter Board       |
-| USBOSMB#         |     1 | Serial Interface Mother Board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX30105DBEVKIT# | 1 | MAX30105 Daughter Board |
+| USBOSMB# | 1 | Serial Interface Mother Board |
 
 ## Component Information
 
@@ -193,8 +193,8 @@ See the following links for component information.
 
 ## Ordering Information
 
-| PART              | TYPE   | LED            |
-|-------------------|--------|----------------|
+| PART | TYPE | LED |
+| - | - | - |
 | MAX30105ACCEVKIT# | EV Kit | IR, Red, Green |
 
 # Denotes RoHS compliant.
@@ -207,10 +207,10 @@ Evaluates: MAX30105
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                             | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------|-----------------|
-|                 0 | 5/16            | Initial Release                         | -               |
-|                 1 | 7/16            | Updated schematic and bill of materials | 1, 4-6, 10      |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/16 | Initial Release | - |
+| 1 | 7/16 | Updated schematic and bill of materials | 1, 4-6, 10 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -236,27 +236,27 @@ max30105\_db\_evkit\_a
 
 DO NOT INSTALL ; DNP -- &gt; DO NOT PROCURE
 
-| REF_DES    | DNI/DNP   | QTY MFG PART #                                            | MANUFACTURER            | VALUE   | DESCRIPTION                                                                                                 |
-|------------|-----------|-----------------------------------------------------------|-------------------------|---------|-------------------------------------------------------------------------------------------------------------|
-| 1 C6       | -         | 1 C1608X5R1A106K                                          | TDK                     | 10UF    | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=; TG= - 55 DEGC TO +85 DEGC; TC=X5R          |
-| 2 C7, C16  | -         | 2 C1608X5R1E106M080AC; CL10A106MA8NRNC                    | TDK/SAMSUNG ELECTRONICS | 10UF    | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL=20%; TG= - 55 DEGC TO +85 DEGC; TC=X5R                  |
-| 3 C12      | -         | 1 C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK; MURATA             | 0.01UF  | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG= - 55 DEGC to +125 DEGC; TC=C0G                |
-| 4 C13      | -         | 1 UMK107AB7105KA                                          | TAIYO YUDEN             | 1UF     | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R                  |
-| 5 C14      | -         | 1 C1608X5R1E475K080AC                                     | TDK                     | 4.7UF   | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; MODEL=C SERIES; TG= - 55 DEGC TO +85 DEGC; TC=X5R |
-| 6 C15      | -         | 1 C0603C104K4RACAUTO                                      | KEMET                   | 0.1UF   | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R AUTO           |
-| 7 DS1, DS4 | -         | 2 SMT660N                                                 | EPITEX                  | SMT660N | DIODE; LED; HIGH PERFORMANCE TOP LED; RED; SMT; VF=2V; IF=0.02A                                             |
-| 8 DS2, DS3 | -         | 2 SMT880                                                  | EPITEX                  | SMT880  | DIODE; LED; HIGH PERFORMANCE TOP IR LED; INFRARED; SMT; VF=1.45V; IF=0.05A                                  |
-| 9 DS5, DS6 | -         | 2 SMT525                                                  | EPITEX                  | SMT525  | DIODE; LED; HIGH PERFORMANCE TOP LED; GREEN; SMT; VF=3.2V; IF=0.02A                                         |
+| REF_DES | DNI/DNP | QTY MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| 1 C6 | - | 1 C1608X5R1A106K | TDK | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=; TG= - 55 DEGC TO +85 DEGC; TC=X5R |
+| 2 C7, C16 | - | 2 C1608X5R1E106M080AC; CL10A106MA8NRNC | TDK/SAMSUNG ELECTRONICS | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL=20%; TG= - 55 DEGC TO +85 DEGC; TC=X5R |
+| 3 C12 | - | 1 C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK; MURATA | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG= - 55 DEGC to +125 DEGC; TC=C0G |
+| 4 C13 | - | 1 UMK107AB7105KA | TAIYO YUDEN | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R |
+| 5 C14 | - | 1 C1608X5R1E475K080AC | TDK | 4.7UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; MODEL=C SERIES; TG= - 55 DEGC TO +85 DEGC; TC=X5R |
+| 6 C15 | - | 1 C0603C104K4RACAUTO | KEMET | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG= - 55 DEGC TO +125 DEGC; TC=X7R AUTO |
+| 7 DS1, DS4 | - | 2 SMT660N | EPITEX | SMT660N | DIODE; LED; HIGH PERFORMANCE TOP LED; RED; SMT; VF=2V; IF=0.02A |
+| 8 DS2, DS3 | - | 2 SMT880 | EPITEX | SMT880 | DIODE; LED; HIGH PERFORMANCE TOP IR LED; INFRARED; SMT; VF=1.45V; IF=0.05A |
+| 9 DS5, DS6 | - | 2 SMT525 | EPITEX | SMT525 | DIODE; LED; HIGH PERFORMANCE TOP LED; GREEN; SMT; VF=3.2V; IF=0.02A |
 
-| 10 J1       | -   | 1 68711014522                                         | WURTH ELECTRONICS INC.               | 6.87E+10       | CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM CONTACTWR - FPC; RIGHT ANGLE; 10PINS                                |
-|-------------|-----|-------------------------------------------------------|--------------------------------------|----------------|-------------------------------------------------------------------------------------------------------------------------|
-| 11 R2, R12, | -   | 3 CRCW06030000ZS; MCR03EZPJ000; ERJ - 3GEY0R00        | VISHAY DALE/ROHM/PAN ASONIC          | 0              | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                    |
-| 12 U4       | -   | 1 MAX30105EFD+                                        | MAXIM                                | MAX3010 5EFD+  | IC; SNSR; HIGH - SENSITIVITY OPTICAL SENSOR FOR SMOKE DETECTION APPLICATIONS; OLGA14                                    |
-| 13 U6       | -   | 1 LIS2DH                                              | ST MICROELECTRONI CS                 | LIS2DH         | IC; MEMS; MEMS DIGITAL OUTPUT MOTION SENSOR; ULTRA LOW - POWER HIGH PERFORMANCE 3 - AXIS FEMTO ACCELEROMETER; LGA14 2X2 |
-| 14 U7       | -   | 1 MAX8510EXK33+                                       | MAXIM                                | MAX8510 EXK33+ | IC; VREG; ULTRA - LOW - NOISE; HIGH PSRR; LOW - DROPOUT; 0.12A LINEAR REGULATOR; SC70 - 5                               |
-| 15 R1       | DNP | 0 RC1608J000CS; CR0603 - J/ - 000ELF;RC0603JR - 070RL | SAMSUNG ELECTRONICS/BO URNS/YAGEO PH | 0              | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                    |
-| 16 PCB      | -   | 1 MAX                                                 | MAXIM                                | PCB            | PCB Board:MAX30105 DB EVALUATION KIT                                                                                    |
-| TOTAL       |     | 21                                                    |                                      |                |                                                                                                                         |
+| 10 J1 | - | 1 68711014522 | WURTH ELECTRONICS INC. | 6.87E+10 | CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM CONTACTWR - FPC; RIGHT ANGLE; 10PINS |
+| - | - | - | - | - | - |
+| 11 R2, R12, | - | 3 CRCW06030000ZS; MCR03EZPJ000; ERJ - 3GEY0R00 | VISHAY DALE/ROHM/PAN ASONIC | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| 12 U4 | - | 1 MAX30105EFD+ | MAXIM | MAX3010 5EFD+ | IC; SNSR; HIGH - SENSITIVITY OPTICAL SENSOR FOR SMOKE DETECTION APPLICATIONS; OLGA14 |
+| 13 U6 | - | 1 LIS2DH | ST MICROELECTRONI CS | LIS2DH | IC; MEMS; MEMS DIGITAL OUTPUT MOTION SENSOR; ULTRA LOW - POWER HIGH PERFORMANCE 3 - AXIS FEMTO ACCELEROMETER; LGA14 2X2 |
+| 14 U7 | - | 1 MAX8510EXK33+ | MAXIM | MAX8510 EXK33+ | IC; VREG; ULTRA - LOW - NOISE; HIGH PSRR; LOW - DROPOUT; 0.12A LINEAR REGULATOR; SC70 - 5 |
+| 15 R1 | DNP | 0 RC1608J000CS; CR0603 - J/ - 000ELF;RC0603JR - 070RL | SAMSUNG ELECTRONICS/BO URNS/YAGEO PH | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |
+| 16 PCB | - | 1 MAX | MAXIM | PCB | PCB Board:MAX30105 DB EVALUATION KIT |
+| TOTAL |  | 21 |  |  |  |
 
 TITLE:
 
@@ -274,26 +274,26 @@ Rev
 
 usbosmb\_evkit\_a
 
-| ITEM       | QTY                                  | REF DES MFG PART MANUFACTURER        | VALUE                                                                                            | DESCRIPTION                                                                                                                                                        | STATUS               |
-|------------|--------------------------------------|--------------------------------------|--------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
-| 1          | 1 C1                                 | C0603C104KEMET                       | 0.1UF CAPACITOR; SMT (0603); CERAMIC 55 DEGC TO +125 DEGC; TC=X7R CAPACITOR; SMT (1210); CERAMIC | CHIP; 0.1UF; 16V; TOL=10%; TG= - AUTO EVKIT - NOT FOR TEST CHIP; 10UF; 50V; TOL=10%; TG= -                                                                         |                      |
-| 2          | 1 C2                                 | GRM32ER7MURATA; SAMSUNG ELECTRONICS  | 10UF                                                                                             | 55 DEGC TO +125 DEGC; TC=X7R CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG= -                                                                         | ACTIVE               |
-| 3          | 3 C3, C4, C8 UMK107ABTAIYO YUDEN     | 3 C3, C4, C8 UMK107ABTAIYO YUDEN     | 1UF 55                                                                                           | DEGC TO +125 DEGC; TC=X7R                                                                                                                                          | ACTIVE               |
-| 4          | 3 C5, C9, C11C1608X5R1TDK            | 3 C5, C9, C11C1608X5R1TDK            | 4.7UF CAPACITOR; SMT (0603); CERAMIC CHIP; MODEL=C SERIES; TG= - 55 DEGC TO +85                  | 4.7UF; 25V; TOL=10%; DEGC; TC=X5R CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG= -                                                                  | ACTIVE               |
-| 5          | 1 C10                                | C1608C0G1TDK; MURATA                 | 0.01UF                                                                                           | 55 DEGC to +125 DEGC; TC=C0G DIODE; LED; SURFACE MOUNT CHIP LED; RED; SMT (0603); PIV=1.8V;                                                                        | ACTIVE               |
-| 6          | 1 DS1                                | HSMH - C19AVAGO TECHNOLOGIES         | HSMH - C190                                                                                      | IF=0.02A                                                                                                                                                           | EVKIT - NOT FOR TEST |
-| 7          | 1 DS2                                | HSMG - C19AVAGO TECHNOLOGIES         | HSMG - C190                                                                                      | DIODE; LED; SURFACE MOUNT CHIP LED; GREEN; SMT (0603); PIV=2.2V; IF=0.02A CONNECTOR; MALE; SMT; MICRO - USB CONNECTOR MEETING                                      | EVKIT - NOT FOR TEST |
-| 8          | 1 J1                                 | ZX62RD - ABHIROSE ELECTRIC CO LTD.   | ZX62RD - AB - 5P8                                                                                | REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS                                                                                                               | ACTIVE               |
-| 9          | 1 J2                                 | GRPB031VW SULLINS ELECTRONICS CORP.  | GRPB031VWVN - RC                                                                                 | CONNECTOR; MALE; THROUGH HOLE; 0.050" SINGLE ROWMALE HEADER CONNECTOR; STRAIGHT; 3PINS; - 40 DEGC TO +105 DEGC CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM | EVKIT - NOT FOR TEST |
-| 10         | 1 J3                                 | 6.87E+10 WURTH ELECTRONICS INC.      | 68711014522                                                                                      | CONTACTWR - FPC; RIGHT ANGLE; 10PINS                                                                                                                               | EVKIT - NOT FOR TEST |
-| 11         | 3 R1, R4, R5 ERJ - 2GEJ47PANASONIC   | 3 R1, R4, R5 ERJ - 2GEJ47PANASONIC   | 470                                                                                              | RESISTOR; 0402; 470 OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                                                             | EVKIT - NOT FOR TEST |
-| 12         | 6 R2, R3, R6 - ERJ - 2GEJ47PANASONIC | 6 R2, R3, R6 - ERJ - 2GEJ47PANASONIC | 4.7K                                                                                             | RESISTOR; 0402; 4.7K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                                                            | EVKIT - NOT FOR TEST |
-| 13         | 1 R9                                 | CRCW0402VISHAY DALE                  | 13.7K                                                                                            | RESISTOR; 0402; 13.7K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                                                          | ACTIVE               |
-| 14         | 1 R10                                | CRCW0402PANASONIC                    | 36.5K                                                                                            | RESISTOR; 0402; 36.5K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                                                          | EVKIT - NOT FOR TEST |
-| 15         | 1 U1                                 | C8051F321SILICON LABORATORIES        | C8051F321                                                                                        | IC; CTRL; FULL SPEED USB, 16K ISP FLASH MCU FAMILY; QFN28 - EP IC; PROT; DUAL, QUAD, AND HEX HIGH - SPEED DIFFERENTIAL ESD -                                       | EVKIT - NOT FOR TEST |
-| 16         | 1 U2                                 | MAX3207EMAXIM                        | MAX3207EAUT                                                                                      | PROTECTION IC; SOT23 - 6 IC; VREG; ULTRA - LOW - NOISE; HIGH PSRR; LOW - DROPOUT; 0.12A                                                                            | ACTIVE               |
-| 17         | 1 U3                                 | MAX8510EMAXIM                        | MAX8510EXK18                                                                                     | LINEAR REGULATOR; SC70 - 5                                                                                                                                         | ACTIVE               |
-| 18         | 1 U5                                 | MAX8512EMAXIM                        | MAX8512EXK                                                                                       | IC, VREG, Ultra - Low - Noise, High PSRR, Adjustable Vout, SC70 - 5                                                                                                | ACTIVE               |
-| 19         | 1                                    | EPCB MAX                             | MAXIM                                                                                            | PCB                                                                                                                                                                | PCB: MAX             |
-| TOTAL      | 30                                   |                                      |                                                                                                  |                                                                                                                                                                    |                      |
-| PACK_OUT 1 | 1                                    | 6.88E+11 WURTH ELECTRONICS INC.      |                                                                                                  | WR_FFC 0.50mm TYPE 1 CABLE                                                                                                                                         |                      |
+| ITEM | QTY | REF DES MFG PART MANUFACTURER | VALUE | DESCRIPTION | STATUS |
+| - | - | - | - | - | - |
+| 1 | 1 C1 | C0603C104KEMET | 0.1UF CAPACITOR; SMT (0603); CERAMIC 55 DEGC TO +125 DEGC; TC=X7R CAPACITOR; SMT (1210); CERAMIC | CHIP; 0.1UF; 16V; TOL=10%; TG= - AUTO EVKIT - NOT FOR TEST CHIP; 10UF; 50V; TOL=10%; TG= - |  |
+| 2 | 1 C2 | GRM32ER7MURATA; SAMSUNG ELECTRONICS | 10UF | 55 DEGC TO +125 DEGC; TC=X7R CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG= - | ACTIVE |
+| 3 | 3 C3, C4, C8 UMK107ABTAIYO YUDEN | 3 C3, C4, C8 UMK107ABTAIYO YUDEN | 1UF 55 | DEGC TO +125 DEGC; TC=X7R | ACTIVE |
+| 4 | 3 C5, C9, C11C1608X5R1TDK | 3 C5, C9, C11C1608X5R1TDK | 4.7UF CAPACITOR; SMT (0603); CERAMIC CHIP; MODEL=C SERIES; TG= - 55 DEGC TO +85 | 4.7UF; 25V; TOL=10%; DEGC; TC=X5R CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG= - | ACTIVE |
+| 5 | 1 C10 | C1608C0G1TDK; MURATA | 0.01UF | 55 DEGC to +125 DEGC; TC=C0G DIODE; LED; SURFACE MOUNT CHIP LED; RED; SMT (0603); PIV=1.8V; | ACTIVE |
+| 6 | 1 DS1 | HSMH - C19AVAGO TECHNOLOGIES | HSMH - C190 | IF=0.02A | EVKIT - NOT FOR TEST |
+| 7 | 1 DS2 | HSMG - C19AVAGO TECHNOLOGIES | HSMG - C190 | DIODE; LED; SURFACE MOUNT CHIP LED; GREEN; SMT (0603); PIV=2.2V; IF=0.02A CONNECTOR; MALE; SMT; MICRO - USB CONNECTOR MEETING | EVKIT - NOT FOR TEST |
+| 8 | 1 J1 | ZX62RD - ABHIROSE ELECTRIC CO LTD. | ZX62RD - AB - 5P8 | REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS | ACTIVE |
+| 9 | 1 J2 | GRPB031VW SULLINS ELECTRONICS CORP. | GRPB031VWVN - RC | CONNECTOR; MALE; THROUGH HOLE; 0.050" SINGLE ROWMALE HEADER CONNECTOR; STRAIGHT; 3PINS; - 40 DEGC TO +105 DEGC CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM | EVKIT - NOT FOR TEST |
+| 10 | 1 J3 | 6.87E+10 WURTH ELECTRONICS INC. | 68711014522 | CONTACTWR - FPC; RIGHT ANGLE; 10PINS | EVKIT - NOT FOR TEST |
+| 11 | 3 R1, R4, R5 ERJ - 2GEJ47PANASONIC | 3 R1, R4, R5 ERJ - 2GEJ47PANASONIC | 470 | RESISTOR; 0402; 470 OHM; 5%; 200PPM; 0.10W; THICK FILM | EVKIT - NOT FOR TEST |
+| 12 | 6 R2, R3, R6 - ERJ - 2GEJ47PANASONIC | 6 R2, R3, R6 - ERJ - 2GEJ47PANASONIC | 4.7K | RESISTOR; 0402; 4.7K OHM; 5%; 200PPM; 0.10W; THICK FILM | EVKIT - NOT FOR TEST |
+| 13 | 1 R9 | CRCW0402VISHAY DALE | 13.7K | RESISTOR; 0402; 13.7K OHM; 1%; 100PPM; 0.063W; THICK FILM | ACTIVE |
+| 14 | 1 R10 | CRCW0402PANASONIC | 36.5K | RESISTOR; 0402; 36.5K OHM; 1%; 100PPM; 0.063W; THICK FILM | EVKIT - NOT FOR TEST |
+| 15 | 1 U1 | C8051F321SILICON LABORATORIES | C8051F321 | IC; CTRL; FULL SPEED USB, 16K ISP FLASH MCU FAMILY; QFN28 - EP IC; PROT; DUAL, QUAD, AND HEX HIGH - SPEED DIFFERENTIAL ESD - | EVKIT - NOT FOR TEST |
+| 16 | 1 U2 | MAX3207EMAXIM | MAX3207EAUT | PROTECTION IC; SOT23 - 6 IC; VREG; ULTRA - LOW - NOISE; HIGH PSRR; LOW - DROPOUT; 0.12A | ACTIVE |
+| 17 | 1 U3 | MAX8510EMAXIM | MAX8510EXK18 | LINEAR REGULATOR; SC70 - 5 | ACTIVE |
+| 18 | 1 U5 | MAX8512EMAXIM | MAX8512EXK | IC, VREG, Ultra - Low - Noise, High PSRR, Adjustable Vout, SC70 - 5 | ACTIVE |
+| 19 | 1 | EPCB MAX | MAXIM | PCB | PCB: MAX |
+| TOTAL | 30 |  |  |  |  |
+| PACK_OUT 1 | 1 | 6.88E+11 WURTH ELECTRONICS INC. |  | WR_FFC 0.50mm TYPE 1 CABLE |  |

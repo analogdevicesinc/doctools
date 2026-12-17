@@ -43,12 +43,12 @@ AutoShutdown is a trademark of Maxim Integrated Products.
 
 ## Ordering Information
 
-| PART       | TEMP. RANGE   | PIN-PACKAGE   |
-|------------|---------------|---------------|
-| MAX221ECUE | 0°C to +70°C  | 16 TSSOP      |
-| MAX221ECAE | 0°C to +70°C  | 16 SSOP       |
-| MAX221EEUE | 40°C to +85°C | 16 TSSOP      |
-| MAX221EEAE | 40°C to +85°C | 16 SSOP       |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX221ECUE | 0°C to +70°C | 16 TSSOP |
+| MAX221ECAE | 0°C to +70°C | 16 SSOP |
+| MAX221EEUE | 40°C to +85°C | 16 TSSOP |
+| MAX221EEAE | 40°C to +85°C | 16 SSOP |
 
 ## Typical Operating Circuit
 
@@ -120,28 +120,28 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +5V ±10%, C1-C4 = 0.1µF, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                                               | SYMBOL             | CONDITIONS                   |                              | MIN                | TYP                | MAX                | UNITS              |
-|---------------------------------------------------------|--------------------|------------------------------|------------------------------|--------------------|--------------------|--------------------|--------------------|
-| DC CHARACTERISTICS                                      | DC CHARACTERISTICS | DC CHARACTERISTICS           | DC CHARACTERISTICS           | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS |
-| V CC Supply Current                                     | I CC               | No load, T A = +25°C         | No load, T A = +25°C         |                    | 5                  | 10                 | mA                 |
-| Shutdown Supply Current                                 | I SHDN             | T A = +25°C, Figure 1        | T A = +25°C, Figure 1        |                    | 1                  | 10                 | µA                 |
-| AutoShutdown Supply Current                             | I AS               |                              |                              |                    | 1                  | 10                 | µA                 |
-| LOGIC INPUTS                                            | LOGIC INPUTS       | LOGIC INPUTS                 | LOGIC INPUTS                 | LOGIC INPUTS       | LOGIC INPUTS       | LOGIC INPUTS       | LOGIC INPUTS       |
-| Input Leakage Current                                   |                    | TIN = 0 to V CC              | TIN = 0 to V CC              |                    |                    | ±1                 | µA                 |
-| Input Threshold Low                                     | V IL               | TIN, EN , FORCEOFF , FORCEON | TIN, EN , FORCEOFF , FORCEON |                    |                    | 0.8                | V                  |
-| Input Threshold High                                    | V IH               | EN , FORCEOFF , TIN          | EN , FORCEOFF , TIN          | 2.4                |                    |                    | V                  |
-| Output Voltage Low                                      | V OL               | ROUT; I SINK = 3.2mA         | ROUT; I SINK = 3.2mA         |                    |                    | 0.4                | V                  |
-| Output Voltage High                                     | V OH               | ROUT; I SOURCE = 1.0mA       | ROUT; I SOURCE = 1.0mA       | 3.5                |                    |                    | V                  |
-| Output Leakage Current                                  |                    | EN = V CC , 0 ≤ ROUT ≤ V CC  | EN = V CC , 0 ≤ ROUT ≤ V CC  |                    | ±0.05              | ±10                | µA                 |
-| AUTOSHUTDOWN                                            | AUTOSHUTDOWN       | AUTOSHUTDOWN                 | AUTOSHUTDOWN                 | AUTOSHUTDOWN       | AUTOSHUTDOWN       | AUTOSHUTDOWN       | AUTOSHUTDOWN       |
-| Receiver Input Threshold,                               |                    | Figure 3                     | Positive threshold           |                    |                    | 2.7                | V                  |
-| Transmitter Enabled                                     |                    | Figure 3                     | Negative threshold           | -2.7               |                    |                    |                    |
-| Receiver Input Threshold, Transmitter Disabled          |                    | I CC = 1µA, Figure 3         | I CC = 1µA, Figure 3         | -0.3               |                    | 0.3                | V                  |
-| INVALID Output Voltage Low                              |                    | I SINK = 1.6mA               | I SINK = 1.6mA               |                    |                    | 0.4                | V                  |
-| INVALID Output Voltage High                             |                    | I SOURCE = 1.0mA             | I SOURCE = 1.0mA             | V CC - 0.6         |                    |                    | V                  |
-| Receiver Threshold to Transmitter Enabled               | t WU               | Figure 3                     | Figure 3                     |                    | 250                |                    | µs                 |
-| Receiver Positive or Negative Threshold to INVALID High | t INVH             | Figure 3                     | Figure 3                     | 1                  |                    |                    | µs                 |
-| Receiver Positive or Negative Threshold to INVALID Low  | t INVL             | Figure 3                     | Figure 3                     |                    | 30                 |                    | µs                 |
+| PARAMETER | SYMBOL | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS | DC CHARACTERISTICS |
+| V CC Supply Current | I CC | No load, T A = +25°C | No load, T A = +25°C |  | 5 | 10 | mA |
+| Shutdown Supply Current | I SHDN | T A = +25°C, Figure 1 | T A = +25°C, Figure 1 |  | 1 | 10 | µA |
+| AutoShutdown Supply Current | I AS |  |  |  | 1 | 10 | µA |
+| LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS | LOGIC INPUTS |
+| Input Leakage Current |  | TIN = 0 to V CC | TIN = 0 to V CC |  |  | ±1 | µA |
+| Input Threshold Low | V IL | TIN, EN , FORCEOFF , FORCEON | TIN, EN , FORCEOFF , FORCEON |  |  | 0.8 | V |
+| Input Threshold High | V IH | EN , FORCEOFF , TIN | EN , FORCEOFF , TIN | 2.4 |  |  | V |
+| Output Voltage Low | V OL | ROUT; I SINK = 3.2mA | ROUT; I SINK = 3.2mA |  |  | 0.4 | V |
+| Output Voltage High | V OH | ROUT; I SOURCE = 1.0mA | ROUT; I SOURCE = 1.0mA | 3.5 |  |  | V |
+| Output Leakage Current |  | EN = V CC , 0 ≤ ROUT ≤ V CC | EN = V CC , 0 ≤ ROUT ≤ V CC |  | ±0.05 | ±10 | µA |
+| AUTOSHUTDOWN | AUTOSHUTDOWN | AUTOSHUTDOWN | AUTOSHUTDOWN | AUTOSHUTDOWN | AUTOSHUTDOWN | AUTOSHUTDOWN | AUTOSHUTDOWN |
+| Receiver Input Threshold, |  | Figure 3 | Positive threshold |  |  | 2.7 | V |
+| Transmitter Enabled |  | Figure 3 | Negative threshold | -2.7 |  |  |  |
+| Receiver Input Threshold, Transmitter Disabled |  | I CC = 1µA, Figure 3 | I CC = 1µA, Figure 3 | -0.3 |  | 0.3 | V |
+| INVALID Output Voltage Low |  | I SINK = 1.6mA | I SINK = 1.6mA |  |  | 0.4 | V |
+| INVALID Output Voltage High |  | I SOURCE = 1.0mA | I SOURCE = 1.0mA | V CC - 0.6 |  |  | V |
+| Receiver Threshold to Transmitter Enabled | t WU | Figure 3 | Figure 3 |  | 250 |  | µs |
+| Receiver Positive or Negative Threshold to INVALID High | t INVH | Figure 3 | Figure 3 | 1 |  |  | µs |
+| Receiver Positive or Negative Threshold to INVALID Low | t INVL | Figure 3 | Figure 3 |  | 30 |  | µs |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -151,36 +151,36 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +5V ±10%, C1-C4 = 0.1µF, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                    | SYMBOL   | CONDITIONS                           | MIN   | TYP   | MAX   | UNITS   |
-|------------------------------|----------|--------------------------------------|-------|-------|-------|---------|
-| RECEIVER INPUT               |          |                                      |       |       |       |         |
-| Input Voltage Range          |          |                                      | -25   |       | 25    | V       |
-| Input Threshold Low          |          | T A = +25°C, V CC = 5V               | 0.8   | 1.2   |       | V       |
-| Input Threshold High         |          | T A = +25°C, V CC = 5V               |       | 1.7   | 2.4   | V       |
-| Input Hysteresis             |          | V CC = 5V, no hysteresis in shutdown |       | 0.5   |       | V       |
-| Input Resistance             |          | T A = +25°C, V CC = 5V               | 3     | 5     | 7     | k Ω     |
-| TRANSMITTER OUTPUT           |          |                                      |       |       |       |         |
-| Output Voltage Swing         |          | Driver loaded with 3k Ω to ground    | ±5    | ±9    |       | V       |
-| Output Resistance            |          | V CC = V+ = V- = 0, V OUT = ±2V      | 300   |       |       | Ω       |
-| Output Short-Circuit Current |          |                                      |       | ±10   | ±60   | mA      |
-| ESD PROTECTION               |          |                                      |       |       |       |         |
-| RIN, TOUT                    |          | IEC 1000-4-2 Air-Gap Discharge       |       | ±15   |       | kV      |
-| RIN, TOUT                    |          | IEC 1000-4-2 Contact Discharge       |       | ±8    |       | kV      |
-| RIN, TOUT                    |          | Human Body Model                     |       | ±15   |       | kV      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| RECEIVER INPUT |  |  |  |  |  |  |
+| Input Voltage Range |  |  | -25 |  | 25 | V |
+| Input Threshold Low |  | T A = +25°C, V CC = 5V | 0.8 | 1.2 |  | V |
+| Input Threshold High |  | T A = +25°C, V CC = 5V |  | 1.7 | 2.4 | V |
+| Input Hysteresis |  | V CC = 5V, no hysteresis in shutdown |  | 0.5 |  | V |
+| Input Resistance |  | T A = +25°C, V CC = 5V | 3 | 5 | 7 | k Ω |
+| TRANSMITTER OUTPUT |  |  |  |  |  |  |
+| Output Voltage Swing |  | Driver loaded with 3k Ω to ground | ±5 | ±9 |  | V |
+| Output Resistance |  | V CC = V+ = V- = 0, V OUT = ±2V | 300 |  |  | Ω |
+| Output Short-Circuit Current |  |  |  | ±10 | ±60 | mA |
+| ESD PROTECTION |  |  |  |  |  |  |
+| RIN, TOUT |  | IEC 1000-4-2 Air-Gap Discharge |  | ±15 |  | kV |
+| RIN, TOUT |  | IEC 1000-4-2 Contact Discharge |  | ±8 |  | kV |
+| RIN, TOUT |  | Human Body Model |  | ±15 |  | kV |
 
 ## TIMING CHARACTERISTICS
 
 (VCC = +5V ±10%, C1-C4 = 0.1µF, TA = TMIN to TMAX, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                    | SYMBOL                    | CONDITIONS                                                                                                 |   MIN |   TYP |   MAX | UNITS   |
-|------------------------------|---------------------------|------------------------------------------------------------------------------------------------------------|-------|-------|-------|---------|
-| Maximum Data Rate            |                           | R L = 3k Ω to 7k Ω , CL = 50pF to 1000pF, V CC = 4.5V                                                      |   250 |       |       | kbps    |
-| Receiver Propagation Delay   | t PHL, t PLH              | C L = 150pF                                                                                                |       |  0.15 |       | ms      |
-| Receiver Output Enable Time  |                           | Normal operation                                                                                           |       |   300 |       | ns      |
-| Receiver Output Disable Time |                           | Normal operation                                                                                           |       |   200 |       | ns      |
-| Transmitter Skew             | &#124; t PHL t PLH &#124; | (Note 1)                                                                                                   |       |   200 |       | ns      |
-| Receiver Skew                | &#124; t PHL t PLH &#124; |                                                                                                            |       |    50 |       | ns      |
-| Transition-Region Slew Rate  |                           | T A = +25°C, V CC = 5V, R L = 3k Ω to 7k Ω , C L = 500pF to 1000pF, measured from -3V to +3V or +3V to -3V |     3 |     6 |    30 | V/µs    |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Maximum Data Rate |  | R L = 3k Ω to 7k Ω , CL = 50pF to 1000pF, V CC = 4.5V | 250 |  |  | kbps |
+| Receiver Propagation Delay | t PHL, t PLH | C L = 150pF |  | 0.15 |  | ms |
+| Receiver Output Enable Time |  | Normal operation |  | 300 |  | ns |
+| Receiver Output Disable Time |  | Normal operation |  | 200 |  | ns |
+| Transmitter Skew | &#124; t PHL t PLH &#124; | (Note 1) |  | 200 |  | ns |
+| Receiver Skew | &#124; t PHL t PLH &#124; |  |  | 50 |  | ns |
+| Transition-Region Slew Rate |  | T A = +25°C, V CC = 5V, R L = 3k Ω to 7k Ω , C L = 500pF to 1000pF, measured from -3V to +3V or +3V to -3V | 3 | 6 | 30 | V/µs |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -198,24 +198,24 @@ Note 1: Transmitter skew is measured at the transmitter zero crosspoints.
 
 ## Pin Description
 
-|   PIN | NAME     | FUNCTION                                                                                                                                                           |
-|-------|----------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | EN       | Receiver Enable Control. Drive low for normal operation. Drive high to force the receiver output (ROUT) into a high-impedance state.                               |
-|     2 | C1+      | Positive Terminal of the Voltage Doubler Charge-Pump Capacitor                                                                                                     |
-|     3 | V+       | Positive Voltage Generated by the Charge Pump                                                                                                                      |
-|     4 | C1-      | Negative Terminal of the Voltage Doubler Charge-Pump Capacitor                                                                                                     |
-|     5 | C2+      | Positive Terminal of the Inverting Charge-Pump Capacitor                                                                                                           |
-|     6 | C2-      | Negative Terminal of the Inverting Charge-Pump Capacitor                                                                                                           |
-|     7 | V-       | Negative Voltage Generated by the Charge Pump                                                                                                                      |
-|     8 | RIN      | RS-232 Receiver Input, ±15kV ESD protected                                                                                                                         |
-|     9 | ROUT     | TTL/CMOS Receiver Output                                                                                                                                           |
-|    10 | INVALID  | Output of the Invalid Signal Detector. INVALID is pulled low if no valid RS-232 level is present on the receiver input.                                            |
-|    11 | TIN      | TTL/CMOS Transmitter Input                                                                                                                                         |
-|    12 | FORCEON  | Drive high to override automatic circuitry, keeping transmitter and charge pump on. FORCEOFF must be high (Table 1).                                               |
-|    13 | TOUT     | RS-232 Transmitter Output, ±15kV ESD Protected                                                                                                                     |
-|    14 | GND      | Ground                                                                                                                                                             |
-|    15 | V CC     | +4.5V to +5.5V Supply Voltage                                                                                                                                      |
-|    16 | FORCEOFF | Force-Off Input, active low. Drive low to shut down transmitter, receiver, and on-board charge pump. This overrides all automatic circuitry and FORCEON (Table 1). |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | EN | Receiver Enable Control. Drive low for normal operation. Drive high to force the receiver output (ROUT) into a high-impedance state. |
+| 2 | C1+ | Positive Terminal of the Voltage Doubler Charge-Pump Capacitor |
+| 3 | V+ | Positive Voltage Generated by the Charge Pump |
+| 4 | C1- | Negative Terminal of the Voltage Doubler Charge-Pump Capacitor |
+| 5 | C2+ | Positive Terminal of the Inverting Charge-Pump Capacitor |
+| 6 | C2- | Negative Terminal of the Inverting Charge-Pump Capacitor |
+| 7 | V- | Negative Voltage Generated by the Charge Pump |
+| 8 | RIN | RS-232 Receiver Input, ±15kV ESD protected |
+| 9 | ROUT | TTL/CMOS Receiver Output |
+| 10 | INVALID | Output of the Invalid Signal Detector. INVALID is pulled low if no valid RS-232 level is present on the receiver input. |
+| 11 | TIN | TTL/CMOS Transmitter Input |
+| 12 | FORCEON | Drive high to override automatic circuitry, keeping transmitter and charge pump on. FORCEOFF must be high (Table 1). |
+| 13 | TOUT | RS-232 Transmitter Output, ±15kV ESD Protected |
+| 14 | GND | Ground |
+| 15 | V CC | +4.5V to +5.5V Supply Voltage |
+| 16 | FORCEOFF | Force-Off Input, active low. Drive low to shut down transmitter, receiver, and on-board charge pump. This overrides all automatic circuitry and FORCEON (Table 1). |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -263,16 +263,16 @@ When shut down, the device's charge pumps turn off, V+ is pulled to VCC, V- is p
 
 Table 1.  Output Control Truth Table
 
-| OPERATION STATUS                | FORCEON   |   FORCEOFF |   EN | VALID RECEIVER   | TOUT   | ROUT   |
-|---------------------------------|-----------|------------|------|------------------|--------|--------|
-| Shutdown (Forced Off)           | X         |          0 |    0 | X                | High-Z | Active |
-| Shutdown (Forced Off)           | X         |          0 |    1 | X                | High-Z | High-Z |
-| Normal Operation (Forced On)    | 1         |          1 |    0 | X                | Active | Active |
-| Normal Operation (Forced On)    | 1         |          1 |    1 | X                | Active | High-Z |
-| Normal Operation (AutoShutdown) | 0         |          1 |    0 | Yes              | Active | Active |
-| Normal Operation (AutoShutdown) | 0         |          1 |    1 | Yes              | Active | High-Z |
-| Shutdown (AutoShutdown)         | 0         |          1 |    0 | No               | High-Z | Active |
-| Shutdown (AutoShutdown)         | 0         |          1 |    1 | No               | High-Z | High-Z |
+| OPERATION STATUS | FORCEON | FORCEOFF | EN | VALID RECEIVER | TOUT | ROUT |
+| - | - | - | - | - | - | - |
+| Shutdown (Forced Off) | X | 0 | 0 | X | High-Z | Active |
+| Shutdown (Forced Off) | X | 0 | 1 | X | High-Z | High-Z |
+| Normal Operation (Forced On) | 1 | 1 | 0 | X | Active | Active |
+| Normal Operation (Forced On) | 1 | 1 | 1 | X | Active | High-Z |
+| Normal Operation (AutoShutdown) | 0 | 1 | 0 | Yes | Active | Active |
+| Normal Operation (AutoShutdown) | 0 | 1 | 1 | Yes | Active | High-Z |
+| Shutdown (AutoShutdown) | 0 | 1 | 0 | No | High-Z | Active |
+| Shutdown (AutoShutdown) | 0 | 1 | 1 | No | High-Z | High-Z |
 
 x = Don't care
 
@@ -294,10 +294,10 @@ Figure 2c. AutoShutdown Logic
 
 Table 2. INVALID Truth Table
 
-| RS-232 SIGNAL PRESENT AT RECEIVER INPUT   | INVALID OUTPUT   |
-|-------------------------------------------|------------------|
-| Yes                                       | High             |
-| No                                        | Low              |
+| RS-232 SIGNAL PRESENT AT RECEIVER INPUT | INVALID OUTPUT |
+| - | - |
+| Yes | High |
+| No | Low |
 
 ## ±15kV ESD-Protected, +5V, 1µA, Single RS-232 Transceiver with AutoShutdown
 

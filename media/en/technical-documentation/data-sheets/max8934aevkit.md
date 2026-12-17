@@ -32,29 +32,29 @@ DC Input-Current Limit Up to 2A (R2)
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8934AEVKIT+ | EV KIT |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1            |     1 | 10 F F Q 10%, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ106KG    |
-| C2            |     1 | 0.1 F F Q 10%, 10V X5R ceramic capacitor (0402) Taiyo Yuden LMK105BJ104KV   |
-| C3            |     1 | 0.068 F F Q 10%, 16V X5R ceramic capacitor (0402) Taiyo Yuden EMK105BJ683KV |
-| C4, C5, C10   |     0 | Not installed, ceramic capacitors (0402)                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 F F Q 10%, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ106KG |
+| C2 | 1 | 0.1 F F Q 10%, 10V X5R ceramic capacitor (0402) Taiyo Yuden LMK105BJ104KV |
+| C3 | 1 | 0.068 F F Q 10%, 16V X5R ceramic capacitor (0402) Taiyo Yuden EMK105BJ683KV |
+| C4, C5, C10 | 0 | Not installed, ceramic capacitors (0402) |
 
 Smart Power Selector is a trademark of Maxim Integrated
 
 Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C6            |     1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105BJ105KV   |
-| C7            |     1 | 4.7 F F Q 10%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ475KD  |
-| C8            |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475KD |
-| C9            |     0 | Not installed, ceramic capacitor (1206)                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6 | 1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105BJ105KV |
+| C7 | 1 | 4.7 F F Q 10%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ475KD |
+| C8 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475KD |
+| C9 | 0 | Not installed, ceramic capacitor (1206) |
 
 ## Evaluates: MAX8934A-MAX8934E MAX8934A Evaluation Kit
 
@@ -62,44 +62,44 @@ Products, Inc.
 
 * EP = Exposed pad.
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                               |
-|-------------------------|-------|---------------------------------------------------------------------------|
-| C11                     |     1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ106KD |
-| D1-D6                   |     6 | Red LEDs (0603) Panasonic LNJ208R8ARA or Green LEDs Avago HSMG-C190       |
-| J1, J2                  |     2 | USB type-AB mini jacks, right angle Molex 56579-0576                      |
-| JU1, JU2, JU3, JU6, JU8 |     5 | 3-pin headers, 0.1in centers Sullins PEC36SAAN Digi-Key S1012E-36-ND      |
-| JU4, JU5, JU7, JU9-JU17 |    12 | 2-pin headers, 0.1in centers Sullins PEC36SAAN Digi-Key S1012E-36-ND      |
-| R1, R9-R13              |     6 | 4.7k I Q 5% resistors (0402), lead free                                   |
-| R2                      |     1 | 1.5k I Q 1% resistor (0402), lead free                                    |
-| R3, R4                  |     2 | 4k I Q 1% resistors (0402), lead free                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ106KD |
+| D1-D6 | 6 | Red LEDs (0603) Panasonic LNJ208R8ARA or Green LEDs Avago HSMG-C190 |
+| J1, J2 | 2 | USB type-AB mini jacks, right angle Molex 56579-0576 |
+| JU1, JU2, JU3, JU6, JU8 | 5 | 3-pin headers, 0.1in centers Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| JU4, JU5, JU7, JU9-JU17 | 12 | 2-pin headers, 0.1in centers Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| R1, R9-R13 | 6 | 4.7k I Q 5% resistors (0402), lead free |
+| R2 | 1 | 1.5k I Q 1% resistor (0402), lead free |
+| R3, R4 | 2 | 4k I Q 1% resistors (0402), lead free |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| R5, R21       |     0 | Not installed, resistors (0402)                                                     |
-| R6            |     0 | Not installed, NTC thermistor (0603) Vishay NTHS0603N01N1003FF Murata NCP15WF104F03 |
-| R7, R8        |     2 | 100k I Q 1% resistors (0402), lead free                                             |
-| R14-R19       |     6 | 1M I Q 5% resistors (0402), lead free                                               |
-| R20           |     1 | 500k I , 25-turn potentiometer Bourns 3296Y-1-504 LF                                |
-| R22           |     1 | 0 I Q 1% resistor (0402), lead free                                                 |
-| U1            |     1 | Dual-input linear battery charger (28 TQFN-EP*) Maxim MAX8934AETI+                  |
-| -             |    14 | Shunts Sullins STC02SYAN, Mouser 151-8000, or Digi-Key S9000-ND                     |
-| -             |     1 | PCB: MAX8934A EVALUATION KIT+                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5, R21 | 0 | Not installed, resistors (0402) |
+| R6 | 0 | Not installed, NTC thermistor (0603) Vishay NTHS0603N01N1003FF Murata NCP15WF104F03 |
+| R7, R8 | 2 | 100k I Q 1% resistors (0402), lead free |
+| R14-R19 | 6 | 1M I Q 5% resistors (0402), lead free |
+| R20 | 1 | 500k I , 25-turn potentiometer Bourns 3296Y-1-504 LF |
+| R22 | 1 | 0 I Q 1% resistor (0402), lead free |
+| U1 | 1 | Dual-input linear battery charger (28 TQFN-EP*) Maxim MAX8934AETI+ |
+| - | 14 | Shunts Sullins STC02SYAN, Mouser 151-8000, or Digi-Key S9000-ND |
+| - | 1 | PCB: MAX8934A EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Avago Technologies                     | 877-673-9442 | www.avagotech.com           |
-| Bourns, Inc.                           | 408-496-0706 | www.bourns.com              |
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
-| Molex                                  | 800-768-6539 | www.molex.com               |
-| Mouser Electronics                     | 800-346-6873 | www.mouser.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Avago Technologies | 877-673-9442 | www.avagotech.com |
+| Bourns, Inc. | 408-496-0706 | www.bourns.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Molex | 800-768-6539 | www.molex.com |
+| Mouser Electronics | 800-346-6873 | www.mouser.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -163,36 +163,36 @@ Figure 2. Connection Diagram and Default Jumper Connections
 
 Table 1. Jumper Functions
 
-| JUMPER   | NODE OR FUNCTION                      | POSITION               | FUNCTION                                                                                                                                                            |
-|----------|---------------------------------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | CEN                                   | Positive (+) to CEN    | Charger disabled                                                                                                                                                    |
-| JU1      | CEN                                   | Negative (-) to CEN *  | Charger enabled                                                                                                                                                     |
-| JU2      | PEN1                                  | Positive (+) to PEN1*  | See Tables 2 and 3                                                                                                                                                  |
-| JU3      | PEN2                                  | Positive (+) to PEN2*  | See Tables 2 and 3                                                                                                                                                  |
-| JU4      | VLOGIC                                | Open                   | V LOGIC must be powered externally and cannot exceed 5.5V                                                                                                           |
-| JU4      | VLOGIC                                | Shunt*                 | V LOGIC = V LDO                                                                                                                                                     |
-| JU5      | ISET (fast-charge current adjustment) | Open*                  | Fast-charge current = 750mA, R3 is connected from ISET to GND and R4 is not connected                                                                               |
-| JU5      | ISET (fast-charge current adjustment) | Shunt                  | Fast-charge current = 1.5A, R3 and R4 are in parallel from ISET to GND                                                                                              |
-| JU6      | USUS                                  | Positive (+) to USUS   | USB suspend; an external supply is required for V LOGIC                                                                                                             |
-| JU6      | USUS                                  | Negative (-) to USUS*  | Not in USB suspend                                                                                                                                                  |
-| JU7      | THM forced 'hot'                      | Open* Shunt            | THM not connected to GND Connects THM to GND; forces a THM 'hot' state                                                                                              |
-| JU8      | THMEN                                 | Positive (+) to THMEN* | Connects THMEN to the V LOGIC rail; enables the thermistor circuit in discharge mode and enables the internal THMSW switch, pulling up R7 to THMSW                  |
-| JU8      | THMEN                                 | Negative (-) to THMEN  | Connects THMEN to GND; disables the internal THMSW switch in discharge mode and disables the thermistor monitoring circuit                                          |
-| JU9      | DONE LED indicator                    | Open Shunt*            | Disconnects indicator LED D1 from DONE Connects indicator LED D1 to                                                                                                 |
-| JU10     | CHG LED indicator                     | Open Shunt*            | DONE Disconnects indicator LED D2 from CHG Connects indicator LED D2 to CHG                                                                                         |
-| JU11     | OT LED indicator                      | Open                   | Disconnects indicator LED D3 from OT                                                                                                                                |
-| JU12     | DOK LED indicator                     | Shunt* Open            | Connects indicator LED D3 to OT Disconnects indicator LED D4 from DOK                                                                                               |
-| JU13     |                                       | Shunt*                 | Connects indicator LED D4 to DOK                                                                                                                                    |
-|          | UOK LED indicator                     | Open Shunt*            | Disconnects indicator LED D5 from UOK Connects indicator LED D5 to UOK                                                                                              |
-| JU14     | FLT LED indicator                     | Shunt*                 | FLT Connects indicator LED D6 to FLT                                                                                                                                |
-| JU14     | FLT LED indicator                     | Open                   | Disconnects indicator LED D6 from                                                                                                                                   |
-| JU15     | OT pullup resistor                    | Open*                  | Disconnects the OT pullup resistor (R16) from V LDO                                                                                                                 |
-| JU15     | OT pullup resistor                    | Shunt                  | Connects the OT pullup resistor (R16) to V                                                                                                                          |
-| JU16     |                                       |                        | LDO Disconnects R8 from THM                                                                                                                                         |
-| JU16     |                                       | Open                   | Connects a 500k I resistor (R8) from THM to GND; R8 = R7 and                                                                                                        |
-| JU17     | THM to GND fixed resistor             | Shunt* Open*           | sets VTHM = 1/2 x V THMSW; ensures that JU7 and JU17 are not shunted Disconnects the 500k I potentiometer (R20) from THM; ensures that JU7 and JU16 are not shunted |
-| JU17     | potentiometer                         | Shunt                  | Connects a 500k I potentiometer (R20) from THM to GND; this evaluation of battery temperature monitoring thresholds;                                                |
-| JU17     | THM to GND fixed resistor             |                        | allows ensures that JU7 and JU16 are not shunted                                                                                                                    |
+| JUMPER | NODE OR FUNCTION | POSITION | FUNCTION |
+| - | - | - | - |
+| JU1 | CEN | Positive (+) to CEN | Charger disabled |
+| JU1 | CEN | Negative (-) to CEN * | Charger enabled |
+| JU2 | PEN1 | Positive (+) to PEN1* | See Tables 2 and 3 |
+| JU3 | PEN2 | Positive (+) to PEN2* | See Tables 2 and 3 |
+| JU4 | VLOGIC | Open | V LOGIC must be powered externally and cannot exceed 5.5V |
+| JU4 | VLOGIC | Shunt* | V LOGIC = V LDO |
+| JU5 | ISET (fast-charge current adjustment) | Open* | Fast-charge current = 750mA, R3 is connected from ISET to GND and R4 is not connected |
+| JU5 | ISET (fast-charge current adjustment) | Shunt | Fast-charge current = 1.5A, R3 and R4 are in parallel from ISET to GND |
+| JU6 | USUS | Positive (+) to USUS | USB suspend; an external supply is required for V LOGIC |
+| JU6 | USUS | Negative (-) to USUS* | Not in USB suspend |
+| JU7 | THM forced 'hot' | Open* Shunt | THM not connected to GND Connects THM to GND; forces a THM 'hot' state |
+| JU8 | THMEN | Positive (+) to THMEN* | Connects THMEN to the V LOGIC rail; enables the thermistor circuit in discharge mode and enables the internal THMSW switch, pulling up R7 to THMSW |
+| JU8 | THMEN | Negative (-) to THMEN | Connects THMEN to GND; disables the internal THMSW switch in discharge mode and disables the thermistor monitoring circuit |
+| JU9 | DONE LED indicator | Open Shunt* | Disconnects indicator LED D1 from DONE Connects indicator LED D1 to |
+| JU10 | CHG LED indicator | Open Shunt* | DONE Disconnects indicator LED D2 from CHG Connects indicator LED D2 to CHG |
+| JU11 | OT LED indicator | Open | Disconnects indicator LED D3 from OT |
+| JU12 | DOK LED indicator | Shunt* Open | Connects indicator LED D3 to OT Disconnects indicator LED D4 from DOK |
+| JU13 |  | Shunt* | Connects indicator LED D4 to DOK |
+|  | UOK LED indicator | Open Shunt* | Disconnects indicator LED D5 from UOK Connects indicator LED D5 to UOK |
+| JU14 | FLT LED indicator | Shunt* | FLT Connects indicator LED D6 to FLT |
+| JU14 | FLT LED indicator | Open | Disconnects indicator LED D6 from |
+| JU15 | OT pullup resistor | Open* | Disconnects the OT pullup resistor (R16) from V LDO |
+| JU15 | OT pullup resistor | Shunt | Connects the OT pullup resistor (R16) to V |
+| JU16 |  |  | LDO Disconnects R8 from THM |
+| JU16 |  | Open | Connects a 500k I resistor (R8) from THM to GND; R8 = R7 and |
+| JU17 | THM to GND fixed resistor | Shunt* Open* | sets VTHM = 1/2 x V THMSW; ensures that JU7 and JU17 are not shunted Disconnects the 500k I potentiometer (R20) from THM; ensures that JU7 and JU16 are not shunted |
+| JU17 | potentiometer | Shunt | Connects a 500k I potentiometer (R20) from THM to GND; this evaluation of battery temperature monitoring thresholds; |
+| JU17 | THM to GND fixed resistor |  | allows ensures that JU7 and JU16 are not shunted |
 
 ## Evaluates: MAX8934A-MAX8934E MAX8934A Evaluation Kit
 
@@ -216,16 +216,16 @@ The USB charging path can be programmed only as a USB  input.  Jumper  JU3  (PEN
 
 Table 2. Charger Control Signal Truth Table (MAX8934A/B/C/E) (THM Cold Threshold (T2) &gt; THM Hot Threshold (T3))
 
-| POWER SOURCE                           | DOK   | UOK   | PEN1 (JU2)   | PEN2 (JU3)   | USUS (JU6)   | DC INPUT- CURRENT LIMIT   | USB INPUT- CURRENT LIMIT             | MAXIMUM CHARGE CURRENT**   |
-|----------------------------------------|-------|-------|--------------|--------------|--------------|---------------------------|--------------------------------------|----------------------------|
-| AC adapter at DC input                 | L     | X     | H*           | X            | X            | 3000V/R PSET              | USB input off; DC input has priority | 3000V/R ISET               |
-| USB power at DC input                  | L     | X     | L            | H*           | L*           | 475mA                     | USB input off; DC input has priority | 475mA                      |
-| USB power at DC input                  | L     | X     | L            | L            | L            | 95mA                      | USB input off; DC input has priority | 95mA                       |
-| USB power at DC input                  | L     | X     | L            | X            | H            | USB suspend               | USB input off; DC input has priority | 0                          |
-| USB power at USB input; DC unconnected | H     | L     | X            | H            | L            | No DC input               | 475mA                                | 3000V/R ISET               |
-| USB power at USB input; DC unconnected | H     | L     | X            | L            | L            | No DC input               | 95mA                                 | 3000V/R ISET               |
-| USB power at USB input; DC unconnected | H     | L     | X            | X            | H            | No DC input               | USB suspend                          | 0                          |
-| DC and USB unconnected                 | H     | H     | X            | X            | X            | No DC input               | No USB input                         | 0                          |
+| POWER SOURCE | DOK | UOK | PEN1 (JU2) | PEN2 (JU3) | USUS (JU6) | DC INPUT- CURRENT LIMIT | USB INPUT- CURRENT LIMIT | MAXIMUM CHARGE CURRENT** |
+| - | - | - | - | - | - | - | - | - |
+| AC adapter at DC input | L | X | H* | X | X | 3000V/R PSET | USB input off; DC input has priority | 3000V/R ISET |
+| USB power at DC input | L | X | L | H* | L* | 475mA | USB input off; DC input has priority | 475mA |
+| USB power at DC input | L | X | L | L | L | 95mA | USB input off; DC input has priority | 95mA |
+| USB power at DC input | L | X | L | X | H | USB suspend | USB input off; DC input has priority | 0 |
+| USB power at USB input; DC unconnected | H | L | X | H | L | No DC input | 475mA | 3000V/R ISET |
+| USB power at USB input; DC unconnected | H | L | X | L | L | No DC input | 95mA | 3000V/R ISET |
+| USB power at USB input; DC unconnected | H | L | X | X | H | No DC input | USB suspend | 0 |
+| DC and USB unconnected | H | H | X | X | X | No DC input | No USB input | 0 |
 
 H = A shunt from the positive pin to the center pin of the respective jumper (e.g., H on PEN1 is a jumper from positive to the center pin of PEN1).
 
@@ -241,22 +241,22 @@ X = Don't care.
 
 Table 3. Charger Control Signal Truth Table (MAX8934D) (THM Cold Threshold (T2) &gt; VTHM &gt; THM Hot Threshold (T3))
 
-| FEATURE                   | FEATURE                 | DC INPUT                                      | DC INPUT                                      | DC INPUT                                      | USB INPUT                                       | USB INPUT                                       | NOTES                                                       | NOTES                                                       |
-|---------------------------|-------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------------------|-------------------------------------------------------------|
-| Absolute maximum rating   | Absolute maximum rating | 16V                                           | 16V                                           | 16V                                           | 9V                                              | 9V                                              | -                                                           | -                                                           |
-| Input-current limit       | Input-current limit     | Set by RPSET , PEN1, PEN2, and USUS; 2A (max) | Set by RPSET , PEN1, PEN2, and USUS; 2A (max) | Set by RPSET , PEN1, PEN2, and USUS; 2A (max) | Set by RPSET , PEN1, PEN2, and USUS; 1.5A (max) | Set by RPSET , PEN1, PEN2, and USUS; 1.5A (max) | PSET sets the same input-current limit for DC and USB paths | PSET sets the same input-current limit for DC and USB paths |
-| POWER SOURCE              | DOK                     | UOK                                           | PEN1 (JU2)                                    | PEN2 (JU3)                                    | USUS (JU6)                                      | DC INPUT- CURRENT LIMIT                         | USB INPUT- CURRENT LIMIT                                    | MAXIMUM CHARGE CURRENT                                      |
-| AC adapter at DC          | L                       | X                                             | H*                                            | X                                             | X                                               | 3000V/R PSET                                    | DC input has priority                                       | 3000V/R ISET                                                |
-| AC adapter at DC          | L                       | X                                             | H                                             | X                                             | X                                               | 3000V/R PSET                                    | DC input has priority                                       | 3000V/R ISET                                                |
-| USB power at DC           | L                       | X                                             | L                                             | H*                                            | L*                                              | 475mA                                           | DC input has priority                                       | 475mA                                                       |
-| AC adapter at DC          | L                       | X                                             | L                                             | L                                             | L                                               | 95mA                                            | DC input has priority                                       | 95mA                                                        |
-| AC adapter at DC          | L                       | X                                             | L                                             | X                                             | H                                               | USB suspend                                     | DC input has priority                                       | 0                                                           |
-| USB power at USB; DC open | H                       | L                                             | H                                             | H                                             | L                                               | No DC input                                     | 3000V/R PSET                                                | 3000V/R ISET                                                |
-| USB power at USB; DC open | H                       | L                                             | H                                             | L                                             | L                                               | No DC input                                     | 600V/R PSET                                                 | 3000V/R ISET                                                |
-| USB power at USB; DC open | H                       | L                                             | L                                             | H                                             | L                                               | No DC input                                     | 475mA                                                       | 475mA                                                       |
-| USB power at USB; DC open | H                       | L                                             | L                                             | L                                             | L                                               | No DC input                                     | 95mA                                                        | 95mA                                                        |
-| USB power at USB; DC open | H                       | L                                             | X                                             | X                                             | H                                               | No DC input                                     | USB suspend                                                 | 0                                                           |
-| DC and USB open           | H                       | H                                             | X                                             | X                                             | X                                               | No DC input                                     | No USB input                                                | 0                                                           |
+| FEATURE | FEATURE | DC INPUT | DC INPUT | DC INPUT | USB INPUT | USB INPUT | NOTES | NOTES |
+| - | - | - | - | - | - | - | - | - |
+| Absolute maximum rating | Absolute maximum rating | 16V | 16V | 16V | 9V | 9V | - | - |
+| Input-current limit | Input-current limit | Set by RPSET , PEN1, PEN2, and USUS; 2A (max) | Set by RPSET , PEN1, PEN2, and USUS; 2A (max) | Set by RPSET , PEN1, PEN2, and USUS; 2A (max) | Set by RPSET , PEN1, PEN2, and USUS; 1.5A (max) | Set by RPSET , PEN1, PEN2, and USUS; 1.5A (max) | PSET sets the same input-current limit for DC and USB paths | PSET sets the same input-current limit for DC and USB paths |
+| POWER SOURCE | DOK | UOK | PEN1 (JU2) | PEN2 (JU3) | USUS (JU6) | DC INPUT- CURRENT LIMIT | USB INPUT- CURRENT LIMIT | MAXIMUM CHARGE CURRENT |
+| AC adapter at DC | L | X | H* | X | X | 3000V/R PSET | DC input has priority | 3000V/R ISET |
+| AC adapter at DC | L | X | H | X | X | 3000V/R PSET | DC input has priority | 3000V/R ISET |
+| USB power at DC | L | X | L | H* | L* | 475mA | DC input has priority | 475mA |
+| AC adapter at DC | L | X | L | L | L | 95mA | DC input has priority | 95mA |
+| AC adapter at DC | L | X | L | X | H | USB suspend | DC input has priority | 0 |
+| USB power at USB; DC open | H | L | H | H | L | No DC input | 3000V/R PSET | 3000V/R ISET |
+| USB power at USB; DC open | H | L | H | L | L | No DC input | 600V/R PSET | 3000V/R ISET |
+| USB power at USB; DC open | H | L | L | H | L | No DC input | 475mA | 475mA |
+| USB power at USB; DC open | H | L | L | L | L | No DC input | 95mA | 95mA |
+| USB power at USB; DC open | H | L | X | X | H | No DC input | USB suspend | 0 |
+| DC and USB open | H | H | X | X | X | No DC input | No USB input | 0 |
 
 ## Setting the Fast-Charge Current
 
@@ -360,10 +360,10 @@ Figure 8. MAX8934A EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                       | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------|-----------------|
-|                 0 | 6/10            | Initial release                   | -               |
-|                 1 | 1/14            | Added a ground symbol in Figure 3 | 9               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/10 | Initial release | - |
+| 1 | 1/14 | Added a ground symbol in Figure 3 | 9 |
 
 <!-- image -->
 

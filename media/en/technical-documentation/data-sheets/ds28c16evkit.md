@@ -20,14 +20,14 @@ The DS28C16 evaluation kit (EV kit) provides the hardware and  software  necessa
 
 ## EV Kit Contents
 
-|   QTY | DESCRIPTION                                             |
-|-------|---------------------------------------------------------|
-|     5 | DS28C16 DeepCover SHA-3 I 2 CAuthenticator (8-pin TDFN) |
-|     5 | DS2477Q+ DeepCover SHA-3 Coprocessor (6-pin TDFN)       |
-|     1 | DS9121BQ+ Socket Board (6-pin TDFN)                     |
-|     1 | DS9121DQ+ Socket Board (8-pin TDFN)                     |
-|     1 | DS9481P-300# USB to 1-Wire/I2C Adapter                  |
-|     1 | USB Type-A to Micro-USB Type-B Cable                    |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | DS28C16 DeepCover SHA-3 I 2 CAuthenticator (8-pin TDFN) |
+| 5 | DS2477Q+ DeepCover SHA-3 Coprocessor (6-pin TDFN) |
+| 1 | DS9121BQ+ Socket Board (6-pin TDFN) |
+| 1 | DS9121DQ+ Socket Board (8-pin TDFN) |
+| 1 | DS9481P-300# USB to 1-Wire/I2C Adapter |
+| 1 | USB Type-A to Micro-USB Type-B Cable |
 
 Windows is a registered trademark and service mark of Microsoft Corporation.
 
@@ -94,30 +94,30 @@ Figure 4. Main Program Screen
 
 ## Table 1. Program Flows
 
-| FLOW                          | DESCRIPTION                                                                                                                     |
-|-------------------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| Configure Device              | Configure DS28C16 memory page data, memory page protections, and disable device setup.                                          |
-| Read Device                   | Read all available information from the device including memory page data, memory page protections, MAN ID, and device version. |
-| Configure Coprocessor         | Configure DS2477 coprocessor with Master Secret for the Authenticate with Coprocessor flow.                                     |
-| Authenticate with Coprocessor | Authenticate DS28C16 with DS2477 coprocessor used for cryptographic and I 2 C operations.                                       |
-| Authenticate with Software    | Authenticate DS28C16 with software used for cryptographic operations.                                                           |
-| Decrement Counter             | Decrement the DS28C16 counter. Page 2 must have been set in the Configure Device flow.                                          |
-| Disable Device                | Permanently disable DS28C16 device. The disable device password must have been set in the Configure Device flow.                |
+| FLOW | DESCRIPTION |
+| - | - |
+| Configure Device | Configure DS28C16 memory page data, memory page protections, and disable device setup. |
+| Read Device | Read all available information from the device including memory page data, memory page protections, MAN ID, and device version. |
+| Configure Coprocessor | Configure DS2477 coprocessor with Master Secret for the Authenticate with Coprocessor flow. |
+| Authenticate with Coprocessor | Authenticate DS28C16 with DS2477 coprocessor used for cryptographic and I 2 C operations. |
+| Authenticate with Software | Authenticate DS28C16 with software used for cryptographic operations. |
+| Decrement Counter | Decrement the DS28C16 counter. Page 2 must have been set in the Configure Device flow. |
+| Disable Device | Permanently disable DS28C16 device. The disable device password must have been set in the Configure Device flow. |
 
 ## Table 2. I 2 C Communication Legend
 
-| NOTATION   | DETAILS                  |
-|------------|--------------------------|
-| HH         | Written byte             |
-| [HH]       | Read byte                |
-| S          | Start condition          |
-| P          | Stop condition           |
-| <DELAYn>   | Delay for n milliseconds |
+| NOTATION | DETAILS |
+| - | - |
+| HH | Written byte |
+| [HH] | Read byte |
+| S | Start condition |
+| P | Stop condition |
+| <DELAYn> | Delay for n milliseconds |
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28C16EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -128,15 +128,15 @@ Evaluates: DS28C16 and DS2477
 
 ## DS28C16 EV Kit Bill of Materials
 
-| COMMENT                    | DESCRIPTION                     | DESIGNATOR   | PART NUMBER       |   QUANTITY | MANUFACTURE NAME                |
-|----------------------------|---------------------------------|--------------|-------------------|------------|---------------------------------|
-| DS28C16 8P TDFN 2x2 Socket | DS28C16 8P TDFN 2x2 Socket      | U1           | 08QN50T22020      |          1 | Plastronics                     |
-| 0.47uF                     | CAP+,0.47uF,10%,16V,X7R,0603    | C1           | C0603C474K4RACTU  |          1 | KEMET CORPORATION               |
-| PMOD Input                 | CONN RCPT .100" 6POS R/A SGL SN | J1           | SSW-106-02-T-S-RA |          1 | Samtec Inc.                     |
-| PMOD Output                | CONN HEADER 6POS .1" GOLD       | J2           | TSW-150-08-G-S-RA |          1 | Samtec                          |
-| I2C PORT (DNP)             | CONN RCPT 4POS 0.1 TIN PCB R/A  | J3           | SSQ-104-02-T-S-RA |          1 | Samtec                          |
-| Extra Port (DNP)           | CONN HEADER VERT 2POS 2.54MM    | J4           | PEC02SAAN         |          1 | Sullins Connector Solutions     |
-| DNP                        | RES SMD 10K OHM 1% 1/10W 0603   | R1, R2       | ERJ-3EKF1002V     |          2 | Panasonic Electronic Components |
+| COMMENT | DESCRIPTION | DESIGNATOR | PART NUMBER | QUANTITY | MANUFACTURE NAME |
+| - | - | - | - | - | - |
+| DS28C16 8P TDFN 2x2 Socket | DS28C16 8P TDFN 2x2 Socket | U1 | 08QN50T22020 | 1 | Plastronics |
+| 0.47uF | CAP+,0.47uF,10%,16V,X7R,0603 | C1 | C0603C474K4RACTU | 1 | KEMET CORPORATION |
+| PMOD Input | CONN RCPT .100" 6POS R/A SGL SN | J1 | SSW-106-02-T-S-RA | 1 | Samtec Inc. |
+| PMOD Output | CONN HEADER 6POS .1" GOLD | J2 | TSW-150-08-G-S-RA | 1 | Samtec |
+| I2C PORT (DNP) | CONN RCPT 4POS 0.1 TIN PCB R/A | J3 | SSQ-104-02-T-S-RA | 1 | Samtec |
+| Extra Port (DNP) | CONN HEADER VERT 2POS 2.54MM | J4 | PEC02SAAN | 1 | Sullins Connector Solutions |
+| DNP | RES SMD 10K OHM 1% 1/10W 0603 | R1, R2 | ERJ-3EKF1002V | 2 | Panasonic Electronic Components |
 
 ## DS28C16 EV Kit Schematic
 
@@ -148,9 +148,9 @@ Evaluates: DS28C16 and DS2477
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

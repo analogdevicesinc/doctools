@@ -27,14 +27,14 @@ See Appendix 1 of General Specification ADI-M-1000: package outline:
 
 ## 1.3 Absolute Maximum Ratings. (TA = +25°C unless otherwise noted)
 
-| Supply Voltage .... .                         | ...±18V      |
-|-----------------------------------------------|--------------|
-| Internal Power Dissipation                    | ...650 mW    |
-| Input Common-Mode Voltage, Range              | ....±Vs      |
-| Differential Input Voltage.........           | ...±25V      |
-| Rated OperatingTemperatureRange               | -55℃to+125°℃ |
-| Storage Temperature Range ....... .           | -65℃to+150℃  |
-| Lead Temperature Range (Soldering 10 seconds) | ..+300℃      |
+| Supply Voltage .... . | ...±18V |
+| - | - |
+| Internal Power Dissipation | ...650 mW |
+| Input Common-Mode Voltage, Range | ....±Vs |
+| Differential Input Voltage......... | ...±25V |
+| Rated OperatingTemperatureRange | -55℃to+125°℃ |
+| Storage Temperature Range ....... . | -65℃to+150℃ |
+| Lead Temperature Range (Soldering 10 seconds) | ..+300℃ |
 
 ## NOTE
 
@@ -64,22 +64,22 @@ TwX:710/394-6577
 
 Table 1.
 
-| Test                   | Symbol   |   Device | Design Limit @-55°℃ &+125℃   | Sub Group 1   | Sub Group 2,3   | Test Conditions1            | Unit    |
-|------------------------|----------|----------|------------------------------|---------------|-----------------|-----------------------------|---------|
-| Gain Error, G = 1      | GE       |       -1 |                              | 0.1           | 0.6             | G = 1, V。 = ±10 V           | ±% max  |
-| Gain Error, G = 100    | GE100    |       -1 |                              | 0.3           | 0.8             | G =100,V。= ±10 V            | ±% max  |
-| Gain Error, G = 1000   | GE1000   |       -1 | 1.2                          |               |                 | G =1000,V。= ±10 V           | xw %+   |
-| Input Offset Voltage   | VosI     |       -1 |                              | 125           | 225             | VIN +O V                    | ±μV max |
-| Output Offset Voltage  | Voso     |       -1 |                              | 1000          | 2000            | VIN = 0 V                   | ±μV max |
-| Input Bias Current     | IB       |       -1 |                              | 2             | 4               | G=1                         | ±nA max |
-| Input Offset Current   | Ios      |       -1 |                              | 1             | 2               | G=1                         | ±nA max |
-| Common-Mode Rejection  | +CMRR    |       -1 |                              | 73            | 73              | G = 1, VIn = 0 V to +10 V   | dBmin   |
-| Common-Mode Rejection  | -CMRR,   |       -1 |                              | 73            | 73              | G = 1, Vn = 0 V to -10 V    | dB min  |
-| Common-Mode Rejection  | +CMRR100 |       -1 |                              | 110           | 110             | G = 100, VIN = 0 V to +10 V | dB min  |
-| Common-Mode Rejection  | -CMRR100 |       -1 |                              | 110           | 110             | G = 100,VIN= 0 V to-10 V    | dB min  |
-| Power Supply Current   | Icc      |       -1 |                              | 1.3           | 1.6             | G = 1,Vs = ±15 V            | mA max  |
-| Power Supply Rejection | PSRR1    |       -1 |                              | 80            | 70              | G=1,Vs=±2.3Vto±18V          | dBmin   |
-| Power Supply Rejection | PSRR100  |       -1 |                              | 110           | 100             | G=100,Vs=±2.3Vto±18V        | dBmin   |
+| Test | Symbol | Device | Design Limit @-55°℃ &+125℃ | Sub Group 1 | Sub Group 2,3 | Test Conditions1 | Unit |
+| - | - | - | - | - | - | - | - |
+| Gain Error, G = 1 | GE | -1 |  | 0.1 | 0.6 | G = 1, V。 = ±10 V | ±% max |
+| Gain Error, G = 100 | GE100 | -1 |  | 0.3 | 0.8 | G =100,V。= ±10 V | ±% max |
+| Gain Error, G = 1000 | GE1000 | -1 | 1.2 |  |  | G =1000,V。= ±10 V | xw %+ |
+| Input Offset Voltage | VosI | -1 |  | 125 | 225 | VIN +O V | ±μV max |
+| Output Offset Voltage | Voso | -1 |  | 1000 | 2000 | VIN = 0 V | ±μV max |
+| Input Bias Current | IB | -1 |  | 2 | 4 | G=1 | ±nA max |
+| Input Offset Current | Ios | -1 |  | 1 | 2 | G=1 | ±nA max |
+| Common-Mode Rejection | +CMRR | -1 |  | 73 | 73 | G = 1, VIn = 0 V to +10 V | dBmin |
+| Common-Mode Rejection | -CMRR, | -1 |  | 73 | 73 | G = 1, Vn = 0 V to -10 V | dB min |
+| Common-Mode Rejection | +CMRR100 | -1 |  | 110 | 110 | G = 100, VIN = 0 V to +10 V | dB min |
+| Common-Mode Rejection | -CMRR100 | -1 |  | 110 | 110 | G = 100,VIN= 0 V to-10 V | dB min |
+| Power Supply Current | Icc | -1 |  | 1.3 | 1.6 | G = 1,Vs = ±15 V | mA max |
+| Power Supply Rejection | PSRR1 | -1 |  | 80 | 70 | G=1,Vs=±2.3Vto±18V | dBmin |
+| Power Supply Rejection | PSRR100 | -1 |  | 110 | 100 | G=100,Vs=±2.3Vto±18V | dBmin |
 
 ## NOTE
 
@@ -113,23 +113,23 @@ ESD (electrostatic discharge) sensitive device. Electrostatic charges as high as
 
 <!-- image -->
 
-|        | INCHES    | INCHES    | MILLIMETERS   | MILLIMETERS   |       |
-|--------|-----------|-----------|---------------|---------------|-------|
-| SYMBOL | MIN       | MAX       | MIN           | MAX           | NOTES |
-| A      |           | 0.200     |               | 5.08          |       |
-| b      | 0.014     | 0.023     | 0.36          | 0.58          | 7     |
-| b1     | 0.038     | 0.065     | 0.96          | 1.65          | 2, 7  |
-| C      | 0.008     | 0.015     | 0.20          | 0.38          | 7     |
-| D      |           | 0.405     |               | 10.29         | 4     |
-| E      | 0.220     | 0.310     | 5.59          | 7.87          | 4     |
-| E1     | 0.290     | 0.320     | 7.37          | 8.13          | 6     |
-| e      | 0.100 BSC | 0.100 BSC | 2.54 BSC      | 2.54 BSC      | 8     |
-| L      | 0.125     | 0.200     | 3.18          | 5.08          |       |
-| L      | 0.150     |           | 3.81          |               |       |
-| Q      | 0.015     | 0.060     | 0.38          | 1.52          | 3     |
-| S      |           | 0.055     |               | 1.35          | 5     |
-| S1     | 0.005     |           | 0.13          |               | 5     |
-| α      | 0°        | 15°       | 0°            | 15°           |       |
+|  | INCHES | INCHES | MILLIMETERS | MILLIMETERS |  |
+| - | - | - | - | - | - |
+| SYMBOL | MIN | MAX | MIN | MAX | NOTES |
+| A |  | 0.200 |  | 5.08 |  |
+| b | 0.014 | 0.023 | 0.36 | 0.58 | 7 |
+| b1 | 0.038 | 0.065 | 0.96 | 1.65 | 2, 7 |
+| C | 0.008 | 0.015 | 0.20 | 0.38 | 7 |
+| D |  | 0.405 |  | 10.29 | 4 |
+| E | 0.220 | 0.310 | 5.59 | 7.87 | 4 |
+| E1 | 0.290 | 0.320 | 7.37 | 8.13 | 6 |
+| e | 0.100 BSC | 0.100 BSC | 2.54 BSC | 2.54 BSC | 8 |
+| L | 0.125 | 0.200 | 3.18 | 5.08 |  |
+| L | 0.150 |  | 3.81 |  |  |
+| Q | 0.015 | 0.060 | 0.38 | 1.52 | 3 |
+| S |  | 0.055 |  | 1.35 | 5 |
+| S1 | 0.005 |  | 0.13 |  | 5 |
+| α | 0° | 15° | 0° | 15° |  |
 
 ## NOTES
 

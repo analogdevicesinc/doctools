@@ -48,8 +48,8 @@ Ordering Information appears at end of data sheet.
 
 ## MAX14912/MAX14913EV Kit Files
 
-| FILE                       | DECRIPTION                |
-|----------------------------|---------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX14912EVKITSetupV1.0.exe | Application Program (GUI) |
 
 ## Quick Start
@@ -84,67 +84,67 @@ Evaluates: MAX14912/MAX14913
 
 Table 1. MAX14912/MAX14913 Board Shunt Positions and Settings
 
-| HEADER   | SHUNT POSITION   | DESCIPTION                                                                            |
-|----------|------------------|---------------------------------------------------------------------------------------|
-| J3       | Open*            | Set IN8 high or low/select 16-bit or 8-bit SPI operation in GUI                       |
-| J3       | 1-2              | Set IN8 high and OUT8 on/high (stand-alone parallel mode)                             |
-| J3       | 2-3              | Set IN8 low and OUT8 off/low (stand-alone parallel mode)                              |
-| J4       | Open*            | Set push-pull or high-side mode in GUI                                                |
-| J4       | 1-2              | Set push-pull mode (stand-alone parallel mode)                                        |
-| J4       | 2-3              | Set high-side mode (stand-alone parallel mode)                                        |
-| J5       | Open*            | Enable/disable outputs in GUI                                                         |
-| J5       | 1-2              | Enable outputs (stand-alone parallel mode)                                            |
-| J5       | 2-3              | Disable (three-state) outputs (stand-alone parallel mode)                             |
-| J6       | Open*            | Set IN2 high or low/enable command mode                                               |
-| J6       | 1-2              | Set IN2 high and OUT2 on/high (stand-alone parallel mode)                             |
-| J6       | 2-3              | Set IN2 low and OUT2 off/low (stand-alone parallel mode)                              |
-| J7       | 1-2*             | Enable glitch filtering on all parallel logic inputs and CS                           |
-| J7       | Open             | Disable parallel logic glitch filtering                                               |
-| J8       | Open*            | Set IN7 high or low/Enable configuration command in GUI                               |
-| J8       | 1-2              | Set IN7 high and OUT7 on/high (stand-alone parallel mode)                             |
-| J8       | 2-3              | Set IN7 low and OUT7 off/low (stand-alone parallel mode)                              |
-| J9       | Open*            | Select serial or parallel interface active in GUI                                     |
-| J9       | 1-2              | Enable serial peripheral interface (SPI)                                              |
-| J9       | 2-3              | Enable parallel interface (stand-alone parallel mode)                                 |
-| J10      | Open*            | Enable/disable open-load detection/Set IN1 in GUI                                     |
-| J10      | 1-2              | Set IN1 high and OUT1 on/high (stand-alone parallel mode)                             |
-| J10      | 2-3              | Set IN1 low and OUT1 off/low (stand-alone parallel mode)                              |
-| J11      | Open*            | Enable watchdog timer/set IN5 in GUI                                                  |
-| J11      | 1-2              | Set IN5 high and OUT5 on/high (stand-alone parallel mode)                             |
-| J11      | 2-3              | Set IN5 low and OUT5 off/low (stand-alone parallel mode)                              |
-| J12      | Open*            | Enable or disable CRC detection/set IN3 in GUI                                        |
-| J12      | 1-2              | Set IN3 high and OUT3 on/high (stand-alone parallel mode)                             |
-|          | 2-3              | Set IN3 low and OUT3 off/low (stand-alone parallel mode)                              |
-|          | 2-3              | Select 3.3V logic level                                                               |
-| J13      | 1-2*             | Select 5V logic                                                                       |
-| J15      | 1-2*             | level 5V supply. Replace J15 shunt with a current meter to measure power consumption. |
-|          | 1-2*             | Connect Status and Fault LED anodes for outputs 1 and 5 to the driver                 |
-| J16      | Open             | Disconnect Status and Fault LED anodes for outputs 1 and 5 to the driver              |
+| HEADER | SHUNT POSITION | DESCIPTION |
+| - | - | - |
+| J3 | Open* | Set IN8 high or low/select 16-bit or 8-bit SPI operation in GUI |
+| J3 | 1-2 | Set IN8 high and OUT8 on/high (stand-alone parallel mode) |
+| J3 | 2-3 | Set IN8 low and OUT8 off/low (stand-alone parallel mode) |
+| J4 | Open* | Set push-pull or high-side mode in GUI |
+| J4 | 1-2 | Set push-pull mode (stand-alone parallel mode) |
+| J4 | 2-3 | Set high-side mode (stand-alone parallel mode) |
+| J5 | Open* | Enable/disable outputs in GUI |
+| J5 | 1-2 | Enable outputs (stand-alone parallel mode) |
+| J5 | 2-3 | Disable (three-state) outputs (stand-alone parallel mode) |
+| J6 | Open* | Set IN2 high or low/enable command mode |
+| J6 | 1-2 | Set IN2 high and OUT2 on/high (stand-alone parallel mode) |
+| J6 | 2-3 | Set IN2 low and OUT2 off/low (stand-alone parallel mode) |
+| J7 | 1-2* | Enable glitch filtering on all parallel logic inputs and CS |
+| J7 | Open | Disable parallel logic glitch filtering |
+| J8 | Open* | Set IN7 high or low/Enable configuration command in GUI |
+| J8 | 1-2 | Set IN7 high and OUT7 on/high (stand-alone parallel mode) |
+| J8 | 2-3 | Set IN7 low and OUT7 off/low (stand-alone parallel mode) |
+| J9 | Open* | Select serial or parallel interface active in GUI |
+| J9 | 1-2 | Enable serial peripheral interface (SPI) |
+| J9 | 2-3 | Enable parallel interface (stand-alone parallel mode) |
+| J10 | Open* | Enable/disable open-load detection/Set IN1 in GUI |
+| J10 | 1-2 | Set IN1 high and OUT1 on/high (stand-alone parallel mode) |
+| J10 | 2-3 | Set IN1 low and OUT1 off/low (stand-alone parallel mode) |
+| J11 | Open* | Enable watchdog timer/set IN5 in GUI |
+| J11 | 1-2 | Set IN5 high and OUT5 on/high (stand-alone parallel mode) |
+| J11 | 2-3 | Set IN5 low and OUT5 off/low (stand-alone parallel mode) |
+| J12 | Open* | Enable or disable CRC detection/set IN3 in GUI |
+| J12 | 1-2 | Set IN3 high and OUT3 on/high (stand-alone parallel mode) |
+|  | 2-3 | Set IN3 low and OUT3 off/low (stand-alone parallel mode) |
+|  | 2-3 | Select 3.3V logic level |
+| J13 | 1-2* | Select 5V logic |
+| J15 | 1-2* | level 5V supply. Replace J15 shunt with a current meter to measure power consumption. |
+|  | 1-2* | Connect Status and Fault LED anodes for outputs 1 and 5 to the driver |
+| J16 | Open | Disconnect Status and Fault LED anodes for outputs 1 and 5 to the driver |
 
 ## Table 1. MAX14912/MAX14913 Board Shunt Positions and Settings (continued)
 
-| HEADER   | SHUNT POSITION   | DESCIPTION                                                                                  |
-|----------|------------------|---------------------------------------------------------------------------------------------|
-| J17      | 1-2*             | Connect Status and Fault LED anodes for outputs 2 and 6 to the driver                       |
-| J17      | Open             | Disconnect Status and Fault LED anodes for outputs 2 and 6 to the driver                    |
-| J18      | 1-2*             | Connect Status and Fault LED anodes for outputs 3 and 7 to the driver                       |
-| J18      | Open             | Disconnect Status and Fault LED anodes for outputs 3 and 7 to the driver                    |
-| J19      | 1-2*             | Connect Status and Fault LED anodes for outputs 4 and 8 to the driver                       |
-| J19      | Open             | Disconnect Status and Fault LED anodes for outputs 4 and 8 to the driver                    |
-| J22      | 1-2              | Select 5V power to U4 from USB port (CON1)                                                  |
-| J22      | 2-3*             | Select 5V power to U4 from integrated buck regulator (U1)                                   |
-| J26      | 1-2*             | Disable daisy-chain communication                                                           |
-| J26      | 2-3              | Enable daisy-chaining of two boards and use GUI to send a command                           |
-| JMP1     | Open*            | Enable CRC Error Detection output/Set IN4 high or low in GUI                                |
-| JMP1     | 1-2              | Set IN4 high and OUT4 on/high (stand-alone parallel mode)                                   |
-| JMP1     | 1-4              | Set IN4 low and OUT4 off/low (stand-alone parallel mode)                                    |
-| JMP1     | 1-3              | Connect CERR LED (DS1) to U1 to indicate communication error if CRC is enabled on J12       |
-| JMP2     | Open*            | Enable watchdog fault output/set IN6 high or low in GUI                                     |
-| JMP2     | 1-2              | Set IN6 high and OUT6 on/high (stand-alone parallel mode)                                   |
-| JMP2     | 1-4              | Set IN6 low and OUT6 off/low (stand-alone parallel mode)                                    |
-| JMP2     | 1-3              | Connect WDFLT LED (DS2) to U1 to indicate communication error if Watchdog is enabled on J11 |
-| SW1      | 2-3, 5-6*        | Enable buck regulator of U1 to generate 5V (ON position)                                    |
-| SW1      | 1-2, 4-5         | Disable buck regulator of U1. Provide an external +5V to TP1.                               |
+| HEADER | SHUNT POSITION | DESCIPTION |
+| - | - | - |
+| J17 | 1-2* | Connect Status and Fault LED anodes for outputs 2 and 6 to the driver |
+| J17 | Open | Disconnect Status and Fault LED anodes for outputs 2 and 6 to the driver |
+| J18 | 1-2* | Connect Status and Fault LED anodes for outputs 3 and 7 to the driver |
+| J18 | Open | Disconnect Status and Fault LED anodes for outputs 3 and 7 to the driver |
+| J19 | 1-2* | Connect Status and Fault LED anodes for outputs 4 and 8 to the driver |
+| J19 | Open | Disconnect Status and Fault LED anodes for outputs 4 and 8 to the driver |
+| J22 | 1-2 | Select 5V power to U4 from USB port (CON1) |
+| J22 | 2-3* | Select 5V power to U4 from integrated buck regulator (U1) |
+| J26 | 1-2* | Disable daisy-chain communication |
+| J26 | 2-3 | Enable daisy-chaining of two boards and use GUI to send a command |
+| JMP1 | Open* | Enable CRC Error Detection output/Set IN4 high or low in GUI |
+| JMP1 | 1-2 | Set IN4 high and OUT4 on/high (stand-alone parallel mode) |
+| JMP1 | 1-4 | Set IN4 low and OUT4 off/low (stand-alone parallel mode) |
+| JMP1 | 1-3 | Connect CERR LED (DS1) to U1 to indicate communication error if CRC is enabled on J12 |
+| JMP2 | Open* | Enable watchdog fault output/set IN6 high or low in GUI |
+| JMP2 | 1-2 | Set IN6 high and OUT6 on/high (stand-alone parallel mode) |
+| JMP2 | 1-4 | Set IN6 low and OUT6 off/low (stand-alone parallel mode) |
+| JMP2 | 1-3 | Connect WDFLT LED (DS2) to U1 to indicate communication error if Watchdog is enabled on J11 |
+| SW1 | 2-3, 5-6* | Enable buck regulator of U1 to generate 5V (ON position) |
+| SW1 | 1-2, 4-5 | Disable buck regulator of U1. Provide an external +5V to TP1. |
 
 ## MAX14912/MAX14913 Evaluation Kit
 
@@ -231,8 +231,8 @@ Both EV Kit variations use the same PCB and bill of materials, and the only vari
 
 ## Table 3. Products supported with MAX14912/MAX14913 EV kit
 
-| PART #   | DESCRIPTION                    |
-|----------|--------------------------------|
+| PART # | DESCRIPTION |
+| - | - |
 | MAX14912 | Octal High-Speed Output Driver |
 | MAX14913 | Octal High-Speed Output Driver |
 
@@ -264,10 +264,10 @@ See the following links for component information, PCB layout diagrams, and sche
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
-| MAX14912EVKIT#* | EVKIT  |
-| MAX14913EVKIT#  | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX14912EVKIT#* | EVKIT |
+| MAX14913EVKIT# | EVKIT |
 
 *Future Product-Contact factory for availability.
 
@@ -277,9 +277,9 @@ See the following links for component information, PCB layout diagrams, and sche
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -291,34 +291,34 @@ TITLE: Bill of Materials DATE: 12/11/2015 DESIGN: max14912\_evkit\_b
 
 ## NOTE: DNI--&gt; DO NOT INSTALL ; DNP--&gt; DO NOT PROCURE
 
-| REF_DES                                   | DNI/ DNP   | QTY MFG PART #                          | MANUFAC TURER              | VALUE           | DESCRIPTION                                                                                               | COMMENTS   |
-|-------------------------------------------|------------|-----------------------------------------|----------------------------|-----------------|-----------------------------------------------------------------------------------------------------------|------------|
-| 1 C2                                      | -          | 1 C3225X7S1H106K250AB                   | TDK                        | 10UF            | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                 |            |
-| 2 C3-C6, C8, C10, C12, C13, C15, C16, C20 | -          | 11 GMK212B7105KG                        | TAIYO YUDEN                | 1.0UF           | CAPACITOR; SMT (0805); CERAMIC; 1UF; 35V; TOL=10%; MODEL=GMK SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R     |            |
-| 3 C7, C9, C18, C21, C25, C28, C30-C36     | -          | 13 GRM188R72A104KA35; CC0603KRX7R0BB104 | MURATA; TDK                | 0.1UF           | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R               |            |
-| 4 C11, C17, C19, C22                      | -          | 4 CGA4J1X7S1C106K125                    | TDK                        | 10UF            | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO           |            |
-| 5 C14                                     | -          | 1 GRM188F51H224ZA01D                    | MURATA                     | 0.22UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 50V; TOL=20%; MODEL=Y5V; TG=-55 DEGC TO +125 DEGC; TC=+      |            |
-| 6 C23, C24, C29                           | -          | 3 C1608X5R1E475K080AC                   | TDK                        | 4.7UF           | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |            |
-| 7 C26, C27                                | -          | 2 C0603HQN101-180FNP                    | KEMET/VE NKEL              | 18PF            | CAPACITOR; SMT; 0603; CERAMIC; 18pF; 50V; 0.25%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC               |            |
-| 8 CON1                                    | -          | 1 ZX62RD-AB-5P8                         | HIROSE ELECTRIC CO LTD.    | ZX62RD- AB-5P8  | CONNECTOR; MALE; SMT; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS    | MICRO-USB  |
-| 9 D1                                      | -          | 1 SMDJ36CA                              | LITTELFU SE                | 36V             | DIODE; TVS; SMC (DO-214AB); VRM=36V; IPP=51.6A                                                            |            |
-| 10 D2                                     | -          | 1 RB751S40                              | FAIRCHIL D SEMICON DUCTOR  | RB751S 40       | DIODE; SCH; SMT (SOD-523F); PIV=40V; IF=0.03A                                                             |            |
-| 11 D11                                    | -          | 1 BZX84-A7V5                            | NXP                        | 7.5V            | DIODE; ZNR; SMT (SOT-23); VZ=7.5V; IZ=0.005A                                                              |            |
-| 12 DS1-DS4, DS13- DS20                    | -          | 12 LTST-C171KRKT                        | LITE-ON ELECTRO NICS; INC. | LTST- C171KR KT | DIODE; LED; STANDARD; RED; SMT (0805); PIV=5.0V; IF=0.08A; -55 DEGC TO +85 DEGC                           |            |
+| REF_DES | DNI/ DNP | QTY MFG PART # | MANUFAC TURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - |
+| 1 C2 | - | 1 C3225X7S1H106K250AB | TDK | 10UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 2 C3-C6, C8, C10, C12, C13, C15, C16, C20 | - | 11 GMK212B7105KG | TAIYO YUDEN | 1.0UF | CAPACITOR; SMT (0805); CERAMIC; 1UF; 35V; TOL=10%; MODEL=GMK SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 C7, C9, C18, C21, C25, C28, C30-C36 | - | 13 GRM188R72A104KA35; CC0603KRX7R0BB104 | MURATA; TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 4 C11, C17, C19, C22 | - | 4 CGA4J1X7S1C106K125 | TDK | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO |  |
+| 5 C14 | - | 1 GRM188F51H224ZA01D | MURATA | 0.22UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 50V; TOL=20%; MODEL=Y5V; TG=-55 DEGC TO +125 DEGC; TC=+ |  |
+| 6 C23, C24, C29 | - | 3 C1608X5R1E475K080AC | TDK | 4.7UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 7 C26, C27 | - | 2 C0603HQN101-180FNP | KEMET/VE NKEL | 18PF | CAPACITOR; SMT; 0603; CERAMIC; 18pF; 50V; 0.25%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC |  |
+| 8 CON1 | - | 1 ZX62RD-AB-5P8 | HIROSE ELECTRIC CO LTD. | ZX62RD- AB-5P8 | CONNECTOR; MALE; SMT; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS | MICRO-USB |
+| 9 D1 | - | 1 SMDJ36CA | LITTELFU SE | 36V | DIODE; TVS; SMC (DO-214AB); VRM=36V; IPP=51.6A |  |
+| 10 D2 | - | 1 RB751S40 | FAIRCHIL D SEMICON DUCTOR | RB751S 40 | DIODE; SCH; SMT (SOD-523F); PIV=40V; IF=0.03A |  |
+| 11 D11 | - | 1 BZX84-A7V5 | NXP | 7.5V | DIODE; ZNR; SMT (SOT-23); VZ=7.5V; IZ=0.005A |  |
+| 12 DS1-DS4, DS13- DS20 | - | 12 LTST-C171KRKT | LITE-ON ELECTRO NICS; INC. | LTST- C171KR KT | DIODE; LED; STANDARD; RED; SMT (0805); PIV=5.0V; IF=0.08A; -55 DEGC TO +85 DEGC |  |
 
-| 13 DS5-DS12                | -   | 8 LTST-C171GKT      | LITE-ON ELECTRO NICS;        | INC. LTST- T        | C171GK DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=5.0V; IF=0.12A; -55 DEGC TO +85 DEGC   |       |
-|----------------------------|-----|---------------------|------------------------------|---------------------|--------------------------------------------------------------------------------------------|-------|
-| 14 J1, J2                  | -   | 2                   | 3267 POMONA ELECTRO NICS     | 3267                | CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN              |       |
-| 15 J3-J6, J8-J13, J22, J26 | -   | 12 PCC03SAAN        | SULLINS                      | PCC03S AAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC   |       |
-| 16 J7, J15-J19             | -   | 6 PCC02SAAN         | SULLINS                      | PCC02S AAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC   |       |
-| 17 J20, J21                | -   | 2 OSTTE080104       | ON- SHORE TECHNOL OGY INC.   | OSTTE0 80104        | CONNECTOR; MALE; THROUGH HOLE; TERMINAL BLOCKS-WIRE TO BOARD; STRAIGHT; 8PINS              |       |
-| 18 J23                     | -   | 1 SSQ-105-02-L-S-RA | SAMTEC                       | SSQ- 105-02- L-S-RA | CONNECTOR; FEMALE; THROUGH HOLE; SSQ SERIES; 0.025IN SQ POST SOCKET; RIGHT ANGLE; 5PINS    |       |
-| 19 J24                     | -   | 1 TSW-105-25-T-S-RA | SAMTEC                       | TSW- 105-25- T-S-RA | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 5PINS                  |       |
-| 20 J25                     | -   | 1 PBC05SAAN         | SULLINS ELECTRO NICS CORP.   | PBC05S AAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC           |       |
-| 21 JMP1, JMP2              | -   | 2 PEC04SAAN         | SULLINS ELECTRO NICS CORP.   | PEC04S AAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                  |       |
-| 22 L1                      | -   | 1 LPS4018-104MR     | COILCRAF T                   | 100UH               | INDUCTOR; SMT; FERRITE BOBBIN CORE; 100UH; TOL=+/-20%; 0.56A                               | 100UH |
-| 23 L2                      | -   | 1 MMZ1608B601C      | TDK                          | 600                 | INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/- 25%; 0.5A; -55 DEGC TO +125 DEGC          |       |
-| 24 Q1                      | -   | 1 AON6452           | ALPHA & OMEGA SEMICON DUCTOR | AON645 2            | TRAN; N-CHANNEL SDMOS POWER TRANSISTOR; NCH; DFN8-EP; PD-(2W); I-(26A); V-(100V)           |       |
+| 13 DS5-DS12 | - | 8 LTST-C171GKT | LITE-ON ELECTRO NICS; | INC. LTST- T | C171GK DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=5.0V; IF=0.12A; -55 DEGC TO +85 DEGC |  |
+| - | - | - | - | - | - | - |
+| 14 J1, J2 | - | 2 | 3267 POMONA ELECTRO NICS | 3267 | CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN |  |
+| 15 J3-J6, J8-J13, J22, J26 | - | 12 PCC03SAAN | SULLINS | PCC03S AAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |  |
+| 16 J7, J15-J19 | - | 6 PCC02SAAN | SULLINS | PCC02S AAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 17 J20, J21 | - | 2 OSTTE080104 | ON- SHORE TECHNOL OGY INC. | OSTTE0 80104 | CONNECTOR; MALE; THROUGH HOLE; TERMINAL BLOCKS-WIRE TO BOARD; STRAIGHT; 8PINS |  |
+| 18 J23 | - | 1 SSQ-105-02-L-S-RA | SAMTEC | SSQ- 105-02- L-S-RA | CONNECTOR; FEMALE; THROUGH HOLE; SSQ SERIES; 0.025IN SQ POST SOCKET; RIGHT ANGLE; 5PINS |  |
+| 19 J24 | - | 1 TSW-105-25-T-S-RA | SAMTEC | TSW- 105-25- T-S-RA | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 5PINS |  |
+| 20 J25 | - | 1 PBC05SAAN | SULLINS ELECTRO NICS CORP. | PBC05S AAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC |  |
+| 21 JMP1, JMP2 | - | 2 PEC04SAAN | SULLINS ELECTRO NICS CORP. | PEC04S AAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |  |
+| 22 L1 | - | 1 LPS4018-104MR | COILCRAF T | 100UH | INDUCTOR; SMT; FERRITE BOBBIN CORE; 100UH; TOL=+/-20%; 0.56A | 100UH |
+| 23 L2 | - | 1 MMZ1608B601C | TDK | 600 | INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/- 25%; 0.5A; -55 DEGC TO +125 DEGC |  |
+| 24 Q1 | - | 1 AON6452 | ALPHA & OMEGA SEMICON DUCTOR | AON645 2 | TRAN; N-CHANNEL SDMOS POWER TRANSISTOR; NCH; DFN8-EP; PD-(2W); I-(26A); V-(100V) |  |
 
 - 25 R1, R2, R7, R8
 
@@ -478,23 +478,23 @@ E-SWITCH EG2207
 
 SWITCH; DPDT; THROUGH HOLE; STRAIGHT; 30V; 0.2A; SWITCH SLIDE DPDT 200MA 30V; RCOIL=0 OHM; RINSULATION=0 OHM
 
-| 38 TP1, TP18, TP19, TP29     | -   | 4             | 5010 KEYSTON E                       |                      | N/A            | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                       |
-|------------------------------|-----|---------------|--------------------------------------|----------------------|----------------|--------------------------------------------------------------------------------------------------------------------------|
-| 39 TP2, TP9-TP12, TP20, TP30 | -   | 7             | 5011 KEYSTON E N/A                   |                      |                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| 40 TP3-TP8, TP13-TP17        | -   | 11            | 5014 KEYSTON E N/A                   |                      |                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 41 TP21-TP28                 | -   | 8             | KEYSTON E                            | 5013                 | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 42 U1                        | -   | 1             | MAXIM                                | MAX14912AKN+         | MAX149 12AKN+  | IC; SWTC; OCTAL HIGH-SPEED; HIGH-SIDE SWITCH/PUSH-PULL DRIVER; TQFN56-EP                                                 |
-| 43 U2                        | -   | 1             | MAXIM                                | MAX16910CATA8/V+     | 10CATA 8/V+    | MAX169 IC; VREG; EXPOSED PAD 0.2A, AUTOMOTIVE, ULTRA- LOW QUIESCENT CURRENT, LINEAR REGULATOR; TDFN8-EP 150MIL           |
-| 44 U3                        | -   | 1             | MICROCHI P                           | 93LC66BT-I/OT        | 93LC66 BT-I/OT | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23- 6                                                                          |
-| 45 U4                        | -   | 1             | FUTURE TECHNOL OGY DEVICES INTL LTD. | FT2232HL             | FT2232 HL      | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64                                                          |
-| 46 Y1                        | -   | 1             | ABRACON                              | ABM7-12.000MHZ-D2Y-T | 12MHZ          | CRYSTAL; SMT ; 18PF; 12MHZ; +/-20PPM; +/-30PPM                                                                           |
-| 47 MICRO_USB_CABLE           | DNI | 1 AK67421-1-R | ASSMANN                              |                      | AK6742 1-1-R   | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS               |
-| 48 SU12-SU20                 | DNI | 9 SX1100-B    | KYCON                                |                      | SX1100- B      | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                  |
-| 49 C1                        | DNP | 1             | PANASONI C                           | EEV-TG1H102M         | 1000UF         | CAPACITOR; SMT (CASE_K16); ALUMINUM- ELECTROLYTIC; 1000UF; 50V; TOL=20%; TG=-40 DEGC TO +125 DEGC                        |
+| 38 TP1, TP18, TP19, TP29 | - | 4 | 5010 KEYSTON E |  | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| - | - | - | - | - | - | - |
+| 39 TP2, TP9-TP12, TP20, TP30 | - | 7 | 5011 KEYSTON E N/A |  |  | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 40 TP3-TP8, TP13-TP17 | - | 11 | 5014 KEYSTON E N/A |  |  | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 41 TP21-TP28 | - | 8 | KEYSTON E | 5013 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 42 U1 | - | 1 | MAXIM | MAX14912AKN+ | MAX149 12AKN+ | IC; SWTC; OCTAL HIGH-SPEED; HIGH-SIDE SWITCH/PUSH-PULL DRIVER; TQFN56-EP |
+| 43 U2 | - | 1 | MAXIM | MAX16910CATA8/V+ | 10CATA 8/V+ | MAX169 IC; VREG; EXPOSED PAD 0.2A, AUTOMOTIVE, ULTRA- LOW QUIESCENT CURRENT, LINEAR REGULATOR; TDFN8-EP 150MIL |
+| 44 U3 | - | 1 | MICROCHI P | 93LC66BT-I/OT | 93LC66 BT-I/OT | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23- 6 |
+| 45 U4 | - | 1 | FUTURE TECHNOL OGY DEVICES INTL LTD. | FT2232HL | FT2232 HL | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64 |
+| 46 Y1 | - | 1 | ABRACON | ABM7-12.000MHZ-D2Y-T | 12MHZ | CRYSTAL; SMT ; 18PF; 12MHZ; +/-20PPM; +/-30PPM |
+| 47 MICRO_USB_CABLE | DNI | 1 AK67421-1-R | ASSMANN |  | AK6742 1-1-R | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS |
+| 48 SU12-SU20 | DNI | 9 SX1100-B | KYCON |  | SX1100- B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 49 C1 | DNP | 1 | PANASONI C | EEV-TG1H102M | 1000UF | CAPACITOR; SMT (CASE_K16); ALUMINUM- ELECTROLYTIC; 1000UF; 50V; TOL=20%; TG=-40 DEGC TO +125 DEGC |
 
-| 50 D3-D10           | DNP   | 8 STPS0560Z                                | ST MICROEL ECTRONI CS                       | STPS05 60Z   | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD-123); PIV=60V; IF=0.5A   |
-|---------------------|-------|--------------------------------------------|---------------------------------------------|--------------|-------------------------------------------------------------------|
-| 51 R16-R18, R20-R22 | DNP   | 6 CRCW060310K0FK; 9C06031A1002FK; 3EKF1002 | ERJ- VISHAY DALE/YAG EO PHICOMP/ PANASONI C | 10K          | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                |
+| 50 D3-D10 | DNP | 8 STPS0560Z | ST MICROEL ECTRONI CS | STPS05 60Z | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD-123); PIV=60V; IF=0.5A |
+| - | - | - | - | - | - |
+| 51 R16-R18, R20-R22 | DNP | 6 CRCW060310K0FK; 9C06031A1002FK; 3EKF1002 | ERJ- VISHAY DALE/YAG EO PHICOMP/ PANASONI C | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
 
 <!-- image -->
 

@@ -9,10 +9,10 @@ Order  the  DS2484EVKIT#  for  the  complete  EV  system to evaluate the DS2484 
 
 ## EV System Contents
 
-|   QTY | DESCRIPTION                              |
-|-------|------------------------------------------|
-|     1 | DS2484 Evaluation Board                  |
-|     1 | DS9400 USB-to-I 2 CAdapter Maxim DS9400# |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | DS2484 Evaluation Board |
+| 1 | DS9400 USB-to-I 2 CAdapter Maxim DS9400# |
 
 ## DS2484 Evaluation Kit Board
 
@@ -35,10 +35,10 @@ Windows and Windows XP are registered trademarks and registered service marks of
 
 Ordering Information appears at end of data sheet.
 
-|   QTY | DESCRIPTION                                            |
-|-------|--------------------------------------------------------|
-|     1 | USB Type A to USB-Mini Type B Cable Qualtek 3021003-03 |
-|     1 | 1024-Bit 1-Wire EEPROM (3 TO-92) Maxim DS2431+         |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | USB Type A to USB-Mini Type B Cable Qualtek 3021003-03 |
+| 1 | 1024-Bit 1-Wire EEPROM (3 TO-92) Maxim DS2431+ |
 
 Evaluates: DS2484
 
@@ -222,13 +222,13 @@ Figure 9. Multiple Slaves Group Box
 
 ## Table 1. I 2 C Communication Key
 
-| KEY                                      | FUNCTION                                                                                                                                                                                                                   |
-|------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| S - Start                                | I 2 C START command represented by a single 'S' in a line.                                                                                                                                                                 |
-| Sr - Repeated Start                      | I 2 C repeated START command represented by 'Sr' in a line.                                                                                                                                                                |
-| P - Stop                                 | I 2 C STOP command represented by a single 'P' in a line.                                                                                                                                                                  |
-| HH - Write to device                     | (hex) I 2 C write from master to device represented by a pair of hex digits showing the byte that was transmitted.                                                                                                         |
-| [HH] - Read from device with ACK (hex)   | I 2 C read from device represented by a pair of hex digits bounded by brackets '[ ]' showing that the byte that was received. This byte was ACKed by the master.                                                           |
+| KEY | FUNCTION |
+| - | - |
+| S - Start | I 2 C START command represented by a single 'S' in a line. |
+| Sr - Repeated Start | I 2 C repeated START command represented by 'Sr' in a line. |
+| P - Stop | I 2 C STOP command represented by a single 'P' in a line. |
+| HH - Write to device | (hex) I 2 C write from master to device represented by a pair of hex digits showing the byte that was transmitted. |
+| [HH] - Read from device with ACK (hex) | I 2 C read from device represented by a pair of hex digits bounded by brackets '[ ]' showing that the byte that was received. This byte was ACKed by the master. |
 | [HH*] - Read from device with NACK (hex) | I 2 C read from device represented by a pair of hex digits and an asterisk '*' bounded by brackets '[ ]' showing the byte that was received. This byte was NACKed by the master indicated that the master is done reading. |
 
 │
@@ -249,13 +249,13 @@ The 1-Wire Data Log group  box  (Figure  11)  allows  the user to view all the 1
 
 Figure 11. 1-Wire Data Log Group Box
 
-| KEY                                   | FUNCTION                                                                                                                                      |
-|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|
-| RP - Reset + Presence                 | 1-Wire reset and presence pulse response.                                                                                                     |
-| RN - Reset + No Presence              | 1-Wire reset and no presence pulse response.                                                                                                  |
-| HH - Write to device (hex)            | 1-Wire write from master to device represented by a pair of hex digits showing the byte that was transmitted.                                 |
-| [HH] - Read from device (hex)         | 1-Wire read from device represented by a pair of hex digits bounded by brackets '[ ]' showing the byte that was received.                     |
-| 1b/0b - Write to device (binary)      | 1-Wire write bit from master to device represented by a single binary digit (1/0).                                                            |
+| KEY | FUNCTION |
+| - | - |
+| RP - Reset + Presence | 1-Wire reset and presence pulse response. |
+| RN - Reset + No Presence | 1-Wire reset and no presence pulse response. |
+| HH - Write to device (hex) | 1-Wire write from master to device represented by a pair of hex digits showing the byte that was transmitted. |
+| [HH] - Read from device (hex) | 1-Wire read from device represented by a pair of hex digits bounded by brackets '[ ]' showing the byte that was received. |
+| 1b/0b - Write to device (binary) | 1-Wire write bit from master to device represented by a single binary digit (1/0). |
 | [1b]/[0b] - Read from device (binary) | 1-Wire read bit from master to device represented by a single binary digit (1/0) bounded by brackets '[ ]' showing the bit that was received. |
 
 <!-- image -->
@@ -316,14 +316,14 @@ Figure 15. 1-Wire RJ11 Port
 
 ## Table 3. 1-Wire RJ11 Pinout
 
-|   CONNECTOR PIN # | SIGNAL NAME   |
-|-------------------|---------------|
-|                 1 | VCC           |
-|                 2 | GND           |
-|                 3 | 1-WIRE        |
-|                 4 | GND_RTN       |
-|                 5 | NC            |
-|                 6 | NC            |
+| CONNECTOR PIN # | SIGNAL NAME |
+| - | - |
+| 1 | VCC |
+| 2 | GND |
+| 3 | 1-WIRE |
+| 4 | GND_RTN |
+| 5 | NC |
+| 6 | NC |
 
 │
 
@@ -349,12 +349,12 @@ The EV kit has three jumpers that are needed to select power-supply  inputs  for
 
 Figure 18. 1.8V I 2 C I/F and 1.8V 1-Wire
 
-|   CONNECTOR PIN # | SIGNAL NAME   |
-|-------------------|---------------|
-|                 1 | VCC3.3        |
-|                 2 | SDA_PORT      |
-|                 3 | GND           |
-|                 4 | SCL_PORT      |
+| CONNECTOR PIN # | SIGNAL NAME |
+| - | - |
+| 1 | VCC3.3 |
+| 2 | SDA_PORT |
+| 3 | GND |
+| 4 | SCL_PORT |
 
 <!-- image -->
 
@@ -370,28 +370,28 @@ Evaluates: DS2484
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 10V ceramic capacitors (0603) TDK Corporation C1608X5R1A105K         |
-| C3-C5         |     3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) KEMET C0603C104K4RACTU           |
-| J1            |     1 | 3-position connector socket strip LOPRO Samtec SSA-132-S-G                     |
-| J2            |     1 | 4-pin 100-mil female connector Samtec SSQ-104-02-T-S-RA                        |
-| JP1, JP2, JP3 |     3 | 0.100, 3-position vertical 0.318 breakaway headers Tyco Electronics 9-146276-0 |
-| R1, R2        |     2 | 3.3kΩ ±1% resistors (0603) Yageo RC0603FR-073K3L                               |
-| R3, R4        |     2 | 5.11Ω ±1% resistors (0603) Panasonic ERJ-8GEYJ5R1V                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 10V ceramic capacitors (0603) TDK Corporation C1608X5R1A105K |
+| C3-C5 | 3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) KEMET C0603C104K4RACTU |
+| J1 | 1 | 3-position connector socket strip LOPRO Samtec SSA-132-S-G |
+| J2 | 1 | 4-pin 100-mil female connector Samtec SSQ-104-02-T-S-RA |
+| JP1, JP2, JP3 | 3 | 0.100, 3-position vertical 0.318 breakaway headers Tyco Electronics 9-146276-0 |
+| R1, R2 | 2 | 3.3kΩ ±1% resistors (0603) Yageo RC0603FR-073K3L |
+| R3, R4 | 2 | 5.11Ω ±1% resistors (0603) Panasonic ERJ-8GEYJ5R1V |
 
 Evaluates: DS2484
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| RJ1           |     1 | Connector mod jack, 6-6 PCB 50AU Tyco Electronics 5555165-1                 |
-| TP1-TP7       |     7 | Test points Keystone Electronics 5011                                       |
-| U1            |     1 | High PSRR, low-dropout, 150mA linear regulator (5 SC70) Maxim MAX8891EXK18+ |
-| U2            |     1 | Dual-channel level translator (8 TDFN-EP*) Maxim MAX3394EETA+T              |
-| U3            |     1 | I 2 C-to1-Wire master (6 SOT23) Maxim DS2484R+T                             |
-| U4            |     1 | 2-/4-/6-/8-channel ±30kV ESD protectors (6/8/10 µDFN) Maxim MAX13202        |
-| -             |     3 | LP with handle, 2-position shunt, 30AU TE Connectivity 881545-2             |
-| -             |     1 | PCB: DS2484 EVKit Rev A                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| RJ1 | 1 | Connector mod jack, 6-6 PCB 50AU Tyco Electronics 5555165-1 |
+| TP1-TP7 | 7 | Test points Keystone Electronics 5011 |
+| U1 | 1 | High PSRR, low-dropout, 150mA linear regulator (5 SC70) Maxim MAX8891EXK18+ |
+| U2 | 1 | Dual-channel level translator (8 TDFN-EP*) Maxim MAX3394EETA+T |
+| U3 | 1 | I 2 C-to1-Wire master (6 SOT23) Maxim DS2484R+T |
+| U4 | 1 | 2-/4-/6-/8-channel ±30kV ESD protectors (6/8/10 µDFN) Maxim MAX13202 |
+| - | 3 | LP with handle, 2-position shunt, 30AU TE Connectivity 881545-2 |
+| - | 1 | PCB: DS2484 EVKit Rev A |
 
 Figure 20. DS2484 EV Kit Schematic
 
@@ -405,8 +405,8 @@ Figure 21. DS2484 EV Kit Composite Layout
 
 ## Ordering Information
 
-| PART         | TYPE      |
-|--------------|-----------|
+| PART | TYPE |
+| - | - |
 | DS2484EVKIT# | EV System |
 
 # Denotes RoHS compliant.
@@ -417,9 +417,9 @@ Evaluates: DS2484
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

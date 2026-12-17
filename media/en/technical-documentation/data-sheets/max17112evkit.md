@@ -7,14 +7,14 @@ The MAX17112 evaluation kit (EV kit) provides a proven design to evaluate the MA
 
 The EV kit operates from a DC supply voltage of 4.5V to 5.5V and is configured to operate with a switching frequency of 1MHz. The high switching frequency allows the use of small, surface-mount components. The stepup switching regulator is configured for a 15V output and provides 600mA with a 4.5V input.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1, C2        |     2 | 4.7µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A475K     |
-| C3, C9, C10   |     3 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K   |
-| C4            |     1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
-| C5            |     1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J    |
-| C6            |     0 | Not installed, capacitor                                             |
-| C7, C8        |     2 | 10µF ±10%, 25V X5R ceramic capacitors (1210) Murata GRM32DR61E106K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 4.7µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A475K |
+| C3, C9, C10 | 3 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K |
+| C4 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C5 | 1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J |
+| C6 | 0 | Not installed, capacitor |
+| C7, C8 | 2 | 10µF ±10%, 25V X5R ceramic capacitors (1210) Murata GRM32DR61E106K |
 
 Features
 
@@ -28,34 +28,34 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17112EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| D1            |     1 | 3A, 30V Schottky diode (M-Flat) Toshiba CMS03                            |
-| JU1           |     1 | 3-pin header                                                             |
-| L1            |     1 | 2.7µH ±20% power inductor (65m Ω , 3.9A) TOKO FDV0630-2R7 (27m Ω , 4.4A) |
-| R1            |     1 | 0 Ω ±5% resistor (0603)                                                  |
-| R2            |     1 | 47k Ω ±5% resistor (0603)                                                |
-| R3            |     1 | 20k Ω ±1% resistor (0603)                                                |
-| R4            |     1 | 221k Ω ±1% resistor (0603)                                               |
-| R5            |     1 | 10k Ω ±5% resistor (0603)                                                |
-| U1            |     1 | High-performance step-up converter (10 TDFN-EP*) Maxim MAX17112ETB+      |
-| -             |     1 | Shunt                                                                    |
-| -             |     1 | PCB: MAX17112 Evaluation Kit+                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 3A, 30V Schottky diode (M-Flat) Toshiba CMS03 |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 2.7µH ±20% power inductor (65m Ω , 3.9A) TOKO FDV0630-2R7 (27m Ω , 4.4A) |
+| R1 | 1 | 0 Ω ±5% resistor (0603) |
+| R2 | 1 | 47k Ω ±5% resistor (0603) |
+| R3 | 1 | 20k Ω ±1% resistor (0603) |
+| R4 | 1 | 221k Ω ±1% resistor (0603) |
+| R5 | 1 | 10k Ω ±5% resistor (0603) |
+| U1 | 1 | High-performance step-up converter (10 TDFN-EP*) Maxim MAX17112ETB+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX17112 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                          | 847-297-0070 | www.tokoam.com              |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
 
 Note:
 
@@ -111,11 +111,11 @@ where VFB = 1.24V. For significantly different operation points, the EV kit migh
 
 ## Table 1. Jumper JU1 Functions.
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                    |
-|----------|------------------|----------------------------------------------------------------|
-| JU1      | Open             | Connects the external shutdown signal to the on-board SHDN pad |
-| JU1      | 1-2*             | MAX17112 enabled (VOUT = 15V)                                  |
-| JU1      | 2-3              | Shutdown mode (VOUT = VIN - VDIODE)                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Open | Connects the external shutdown signal to the on-board SHDN pad |
+| JU1 | 1-2* | MAX17112 enabled (VOUT = 15V) |
+| JU1 | 2-3 | Shutdown mode (VOUT = VIN - VDIODE) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

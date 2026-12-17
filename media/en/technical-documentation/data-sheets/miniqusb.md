@@ -13,11 +13,11 @@ For  Windows ® 95  or  Windows  NT  support,  the CMOD232 or CMAXQ232* should b
 
 ## Contents of MINIQUSB Box
 
-|   QTY | DESCRIPTION                                  |
-|-------|----------------------------------------------|
-|     1 | MINIQUSB circuit board assembly              |
-|     1 | MINIQUSB-XHV expander circuit board assembly |
-|     1 | USB high-speed A-to-B cable 5ft (1.5m)       |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MINIQUSB circuit board assembly |
+| 1 | MINIQUSB-XHV expander circuit board assembly |
+| 1 | USB high-speed A-to-B cable 5ft (1.5m) |
 
 SMBus is a trademark of Intel Corp.
 
@@ -38,22 +38,22 @@ Features
 
 ## Ordering Information
 
-| PART      | TYPE   |
-|-----------|--------|
+| PART | TYPE |
+| - | - |
 | MINIQUSB+ | EV Kit |
 
 ## Component Lists
 
 ## MINIQUSB PC Board Assembly
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                              |
-|------------------|-------|------------------------------------------------------------------------------------------|
-| C1, C12, C14     |     3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M or TDK C3216X5R1C106M |
-| C2, C3           |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J  |
-| C4               |     1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA                 |
-| C5-C10, C17, C18 |     8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K                         |
-| C11, C13         |     2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K                           |
-| C15, C16         |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14 | 3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M or TDK C3216X5R1C106M |
+| C2, C3 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
+| C4 | 1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C5-C10, C17, C18 | 8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C11, C13 | 2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J |
 
 Component Lists continued on next page.
 
@@ -63,27 +63,27 @@ Component Lists continued on next page.
 
 ## MINIQUSB-X Expander Board PC Board Assembly
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| D1, D2        |     2 | Schottky diodes, common anode (SOT23) Fairchild BAT54A |
-| H1, H2        |     0 | Not installed (8-pin headers)                          |
-| J1, J2        |     0 | Not installed (2-pin headers)                          |
-| J3            |     1 | Vertical header, 2 x 8 pins                            |
-| J4            |     1 | 8-pin straight single-row female receptacle            |
-| P3            |     1 | 2 x10 right-angle male header                          |
-| Q1, Q2        |     2 | 2N7002 FETs (SOT23) Central Semiconductor 2N7002FC     |
-| R1, R2        |     2 | 4.7k Ω ±5% resistors (0805)                            |
-| R3, R4        |     2 | 0 Ω ±5% resistors (0805)                               |
-| R5, R6        |     2 | 10k Ω ±5% resistors (0805)                             |
-| R7, R8        |     0 | Not installed, resistors (0805)                        |
-| -             |     1 | PCB, MINIQUSB-XHV                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1, D2 | 2 | Schottky diodes, common anode (SOT23) Fairchild BAT54A |
+| H1, H2 | 0 | Not installed (8-pin headers) |
+| J1, J2 | 0 | Not installed (2-pin headers) |
+| J3 | 1 | Vertical header, 2 x 8 pins |
+| J4 | 1 | 8-pin straight single-row female receptacle |
+| P3 | 1 | 2 x10 right-angle male header |
+| Q1, Q2 | 2 | 2N7002 FETs (SOT23) Central Semiconductor 2N7002FC |
+| R1, R2 | 2 | 4.7k Ω ±5% resistors (0805) |
+| R3, R4 | 2 | 0 Ω ±5% resistors (0805) |
+| R5, R6 | 2 | 10k Ω ±5% resistors (0805) |
+| R7, R8 | 0 | Not installed, resistors (0805) |
+| - | 1 | PCB, MINIQUSB-XHV |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| Murata     | 770-436-1300 | www.murata.com        |
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MINIQUSB or MAXQ2000 when contacting these component suppliers.
 
@@ -93,31 +93,31 @@ Maxim EV systems with ordering numbers ending in EVMINIQU are two-board sets, co
 
 ## MINIQUSB PC Board Assembly
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| J1            |     1 | USB series-B right-angle PC mount receptacle                 |
-| J2            |     0 | Not installed, 2 x 5-pin JTAG header                         |
-| J3            |     1 | 2 x 8-pin straight double-row female receptacle              |
-| J4            |     1 | 8-pin header                                                 |
-| L1            |     1 | Ferrite bead (0603) TDK MMZ1608R301A                         |
-| R1, R2        |     2 | 27 Ω ±5% resistors (0603)                                    |
-| R3            |     1 | 1.5k Ω ±5% resistor (0603)                                   |
-| R4            |     1 | 470 Ω ±5% resistor (0603)                                    |
-| R5            |     1 | 2.2k Ω ±5% resistor (0603)                                   |
-| R6            |     1 | 10k Ω ±5% resistor (0603)                                    |
-| R7, R8, R9    |     3 | 3.3k Ω ±5% resistors (0603)                                  |
-| R10           |     1 | 169k Ω ±1% resistor (0603)                                   |
-| R11           |     1 | 100k Ω ±1% resistor (0603)                                   |
-| R12-R16       |     0 | Not installed; shorted by PCB trace (0402)                   |
-| U1            |     1 | Microcontroller (68, 10mm x 10mm QFN-EP) Maxim MAXQ2000-RAX+ |
-| U2            |     1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+T  |
-| U3            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T                  |
-| U4            |     1 | USB UART (32, 7mm x 7mm TQFP) FTDI FT232BL                   |
-| U5            |     1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7      |
-| Y1            |     1 | 16.000MHz crystal Parallel resonant, 20pF load               |
-| Y2            |     1 | 6.000MHz crystal Parallel resonant, 20pF load                |
-| Y3            |     0 | Not installed (32.768kHz crystal)                            |
-| -             |     1 | PCB, MINIQUSB                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | USB series-B right-angle PC mount receptacle |
+| J2 | 0 | Not installed, 2 x 5-pin JTAG header |
+| J3 | 1 | 2 x 8-pin straight double-row female receptacle |
+| J4 | 1 | 8-pin header |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R4 | 1 | 470 Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R7, R8, R9 | 3 | 3.3k Ω ±5% resistors (0603) |
+| R10 | 1 | 169k Ω ±1% resistor (0603) |
+| R11 | 1 | 100k Ω ±1% resistor (0603) |
+| R12-R16 | 0 | Not installed; shorted by PCB trace (0402) |
+| U1 | 1 | Microcontroller (68, 10mm x 10mm QFN-EP) Maxim MAXQ2000-RAX+ |
+| U2 | 1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+T |
+| U3 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T |
+| U4 | 1 | USB UART (32, 7mm x 7mm TQFP) FTDI FT232BL |
+| U5 | 1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7 |
+| Y1 | 1 | 16.000MHz crystal Parallel resonant, 20pF load |
+| Y2 | 1 | 6.000MHz crystal Parallel resonant, 20pF load |
+| Y3 | 0 | Not installed (32.768kHz crystal) |
+| - | 1 | PCB, MINIQUSB |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -185,18 +185,18 @@ The J2 connector pinout is identical to the MAXQ2000 Evaluation Kit, MAXQ2000-K0
 
 ## Table 1. MINIQUSB Connector J2 Description (JTAG)
 
-|   J2 | LABEL   | FUNCTION                                  |
-|------|---------|-------------------------------------------|
-|    1 | TCK     | TCK to MAXQ2000 test access port (P4.0)   |
-|    2 | GND     | Ground return                             |
-|    3 | TDO     | TDO to MAXQ2000 test access port (P4.3)   |
-|    4 | VDDIO   | MAXQ2000 VDDIO power supply               |
-|    5 | TMS     | TMS to MAXQ2000 test access port (P4.2)   |
-|    6 | RESET   | Active-low RESET to MAXQ2000              |
-|    7 | KEY     | No connection (pin is physically removed) |
-|    8 | +5V     | No connection                             |
-|    9 | TDI     | TDI from MAXQ2000 test access port (P4.1) |
-|   10 | GND     | Ground return                             |
+| J2 | LABEL | FUNCTION |
+| - | - | - |
+| 1 | TCK | TCK to MAXQ2000 test access port (P4.0) |
+| 2 | GND | Ground return |
+| 3 | TDO | TDO to MAXQ2000 test access port (P4.3) |
+| 4 | VDDIO | MAXQ2000 VDDIO power supply |
+| 5 | TMS | TMS to MAXQ2000 test access port (P4.2) |
+| 6 | RESET | Active-low RESET to MAXQ2000 |
+| 7 | KEY | No connection (pin is physically removed) |
+| 8 | +5V | No connection |
+| 9 | TDI | TDI from MAXQ2000 test access port (P4.1) |
+| 10 | GND | Ground return |
 
 ## Detailed Description of MINIQUSB-XHV
 
@@ -230,49 +230,49 @@ A small prototype area allows custom utilization of the MINIQUSB for devices tha
 
 ## Table 2. MINIQUSB-XHV Connector P3 Description
 
-|   P3 | LABEL   | FUNCTION                                                                                                                                                                                 |
-|------|---------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|    1 | EXTVDD  | External logic level power supply between 3.3V and 5V. MINIQUSB will supply 3.3V at 80mA through Schottky diode D1. Can be overdriven by external power supply in the 3.3V to 22V range. |
-|    2 | GND     | Ground return                                                                                                                                                                            |
-|    3 | SDA     | SMBus/I 2 C SDA (data), level-shifted to EXTVDD                                                                                                                                          |
-|    4 | GND     | Ground return                                                                                                                                                                            |
-|    5 | GND     | Ground return                                                                                                                                                                            |
-|    6 | GND     | Ground return                                                                                                                                                                            |
-|    7 | SCL     | SMBus/I 2 C SCL (clock), level-shifted to EXTVDD                                                                                                                                         |
-|    8 | GND     | Ground return                                                                                                                                                                            |
+| P3 | LABEL | FUNCTION |
+| - | - | - |
+| 1 | EXTVDD | External logic level power supply between 3.3V and 5V. MINIQUSB will supply 3.3V at 80mA through Schottky diode D1. Can be overdriven by external power supply in the 3.3V to 22V range. |
+| 2 | GND | Ground return |
+| 3 | SDA | SMBus/I 2 C SDA (data), level-shifted to EXTVDD |
+| 4 | GND | Ground return |
+| 5 | GND | Ground return |
+| 6 | GND | Ground return |
+| 7 | SCL | SMBus/I 2 C SCL (clock), level-shifted to EXTVDD |
+| 8 | GND | Ground return |
 
-|   P3 | LABEL   | FUNCTION                                                                   |
-|------|---------|----------------------------------------------------------------------------|
-|    9 | K6      | General-purpose I/O designated as K6, can be used for SMBus SUSPEND output |
-|   10 | GND     | Ground return                                                              |
-|   11 | K1      | General-purpose I/O designated as K1, can be used for SMBus ALERT input    |
-|   12 | GND     | Ground return                                                              |
-|   13 | K2      | General-purpose I/O designated as K2                                       |
-|   14 | GND     | Ground return                                                              |
-|   15 | K3      | General-purpose I/O designated as K3                                       |
-|   16 | GND     | Ground return                                                              |
-|   17 | K4      | General-purpose I/O designated as K4                                       |
-|   18 | GND     | Ground return                                                              |
-|   19 | GND     | Ground return                                                              |
-|   20 | -       | Reserved, do not connect this pin                                          |
+| P3 | LABEL | FUNCTION |
+| - | - | - |
+| 9 | K6 | General-purpose I/O designated as K6, can be used for SMBus SUSPEND output |
+| 10 | GND | Ground return |
+| 11 | K1 | General-purpose I/O designated as K1, can be used for SMBus ALERT input |
+| 12 | GND | Ground return |
+| 13 | K2 | General-purpose I/O designated as K2 |
+| 14 | GND | Ground return |
+| 15 | K3 | General-purpose I/O designated as K3 |
+| 16 | GND | Ground return |
+| 17 | K4 | General-purpose I/O designated as K4 |
+| 18 | GND | Ground return |
+| 19 | GND | Ground return |
+| 20 | - | Reserved, do not connect this pin |
 
 ## Table 3. MINIQUSB-XHV Connector H1 Description
 
-| H1   | J3    | LABEL   | GPIO DESIGNATOR   | FUNCTION                |
-|------|-------|---------|-------------------|-------------------------|
-| H1-1 | J3-16 | SDA     | -                 | I 2 C SDA/SMBus SMBDATA |
-| H1-2 | J3-14 | SCL     | -                 | I 2 C SCL/SMBus SMBCLK  |
-| H1-3 | J3-12 | -       | K6                | General-purpose I/O     |
+| H1 | J3 | LABEL | GPIO DESIGNATOR | FUNCTION |
+| - | - | - | - | - |
+| H1-1 | J3-16 | SDA | - | I 2 C SDA/SMBus SMBDATA |
+| H1-2 | J3-14 | SCL | - | I 2 C SCL/SMBus SMBCLK |
+| H1-3 | J3-12 | - | K6 | General-purpose I/O |
 
 <!-- image -->
 
-| H1   | J3    | LABEL   | GPIO DESIGNATOR   | FUNCTION            |
-|------|-------|---------|-------------------|---------------------|
-| H1-4 | J3-10 | -       | K1                | General-purpose I/O |
-| H1-5 | J3-8  | -       | K2                | General-purpose I/O |
-| H1-6 | J3-6  | -       | K3                | General-purpose I/O |
-| H1-7 | J3-4  | -       | K4                | General-purpose I/O |
-| H1-8 | J3-2  | -       | K5                | General-purpose I/O |
+| H1 | J3 | LABEL | GPIO DESIGNATOR | FUNCTION |
+| - | - | - | - | - |
+| H1-4 | J3-10 | - | K1 | General-purpose I/O |
+| H1-5 | J3-8 | - | K2 | General-purpose I/O |
+| H1-6 | J3-6 | - | K3 | General-purpose I/O |
+| H1-7 | J3-4 | - | K4 | General-purpose I/O |
+| H1-8 | J3-2 | - | K5 | General-purpose I/O |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -280,16 +280,16 @@ A small prototype area allows custom utilization of the MINIQUSB for devices tha
 
 ## Table 4. MINIQUSB-XHV Connector H2 Description
 
-| H2   | J3    | LABEL   | GPIO DESIGNATOR   | FUNCTION                             |
-|------|-------|---------|-------------------|--------------------------------------|
-| H2-1 | J3-15 | +3.3V   | -                 | +3.3V at 80mA power from MINIQUSB    |
-| H2-2 | J3-13 | MISO    | K11               | SPI master-in, slave-out (MISO) data |
-| H2-3 | J3-11 | SCLK    | K10               | SPI SCLK clock                       |
-| H2-4 | J3-9  | CS      | K9                | SPI CS chip select                   |
-| H2-5 | J3-7  | MOSI    | K12               | SPI master-out, slave-in (MOSI) data |
-| H2-6 | J3-5  | -       | K8                | General-purpose I/O                  |
-| H2-7 | J3-3  | -       | K7                | General-purpose I/O                  |
-| H2-8 | J3-5  | GND     | -                 | Ground return                        |
+| H2 | J3 | LABEL | GPIO DESIGNATOR | FUNCTION |
+| - | - | - | - | - |
+| H2-1 | J3-15 | +3.3V | - | +3.3V at 80mA power from MINIQUSB |
+| H2-2 | J3-13 | MISO | K11 | SPI master-in, slave-out (MISO) data |
+| H2-3 | J3-11 | SCLK | K10 | SPI SCLK clock |
+| H2-4 | J3-9 | CS | K9 | SPI CS chip select |
+| H2-5 | J3-7 | MOSI | K12 | SPI master-out, slave-in (MOSI) data |
+| H2-6 | J3-5 | - | K8 | General-purpose I/O |
+| H2-7 | J3-3 | - | K7 | General-purpose I/O |
+| H2-8 | J3-5 | GND | - | Ground return |
 
 ## Detailed Description of Firmware
 
@@ -379,9 +379,9 @@ Figure 9. MINIQUSB-XHV Expander PCB Layout- Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                       | PAGES CHANGED       |
-|-------------------|-----------------|---------------------------------------------------|---------------------|
-|                 0 | 8/06            | Initial release                                   | -                   |
-|                 1 | 3/08            | Replaced MINIQUSB-X board with MINIQUSB-XHV board | 1, 2, 4, 5, 6, 8, 9 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/06 | Initial release | - |
+| 1 | 3/08 | Replaced MINIQUSB-X board with MINIQUSB-XHV board | 1, 2, 4, 5, 6, 8, 9 |
 
 Maxim Integrated Products, 120 San Gabriel Drive, Sunnyvale, CA  94086 408-737-7600  \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ 11

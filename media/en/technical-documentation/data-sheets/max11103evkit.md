@@ -21,18 +21,18 @@ The MAX11103 evaluation kit (EV kit) is  a  fully  assembled  and  tested  PCB  
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11103EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                                    |   QTY | DESCRIPTION           |
-|----------------------------------------------------------------|-------|-----------------------|
-| AIN1_AC, AIN1_DC, AIN2_AC, AIN2_DC, CHSEL, CS, DOUT, REF, SCLK |     9 | White test points     |
-| AIN1_AC_SMA, AIN1_DC_SMA, AIN2_AC_SMA, AIN2_DC_SMA, 10MHZCLK   |     5 | 50 I SMA female jacks |
-| AVDD, OP+, OVDD, VIN                                           |     4 | Red test points       |
-| BUTTON, CPU_RESET, RECONFIGURE                                 |     3 | Pushbutton switches   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AIN1_AC, AIN1_DC, AIN2_AC, AIN2_DC, CHSEL, CS, DOUT, REF, SCLK | 9 | White test points |
+| AIN1_AC_SMA, AIN1_DC_SMA, AIN2_AC_SMA, AIN2_DC_SMA, 10MHZCLK | 5 | 50 I SMA female jacks |
+| AVDD, OP+, OVDD, VIN | 4 | Red test points |
+| BUTTON, CPU_RESET, RECONFIGURE | 3 | Pushbutton switches |
 
 SPI is a trademark of Motorola, Inc.
 
@@ -42,13 +42,13 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                                                                                                    |   QTY | DESCRIPTION                                                            |
-|----------------------------------------------------------------------------------------------------------------|-------|------------------------------------------------------------------------|
-| C1, C3                                                                                                         |     2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K  |
-| C2, C4, C31, C34, C36, C42, C43, C47, C51, C55-C72, C78, C79, C80, C82, C84, C86, C88, C89, C90, C92, C98, C99 |    39 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
-| C5-C29                                                                                                         |    25 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
-| C30, C35, C91, C94, C95, C96, CB1, CB2, CB3                                                                    |     9 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K   |
-| C32                                                                                                            |     1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K |
+| C2, C4, C31, C34, C36, C42, C43, C47, C51, C55-C72, C78, C79, C80, C82, C84, C86, C88, C89, C90, C92, C98, C99 | 39 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
+| C5-C29 | 25 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| C30, C35, C91, C94, C95, C96, CB1, CB2, CB3 | 9 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C32 | 1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
 
 Maxim Integrated Products 1
 
@@ -56,52 +56,52 @@ Maxim Integrated Products 1
 
 ## Component List (continued)
 
-| DESIGNATION                                                     |   QTY | DESCRIPTION                                                             |
-|-----------------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| C33, C38, C39, C40, C97                                         |     5 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
-| C37, C41, C44, C45, C46, C48, C50, C52, C87, C73, C93, CP2, CP3 |    13 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M  |
-| C49, C53, C74, C100, C102, C105, C106                           |     0 | Not installed, ceramic capacitors (0603)                                |
-| C54, C101                                                       |     0 | Not installed, ceramic capacitors (through hole)                        |
-| C75, C76                                                        |     2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J      |
-| C77, C81                                                        |     2 | 10 F F Q 20%, 10V capacitors (Tant B) KEMET T491B106M010AT              |
-| C83, C85                                                        |     2 | 4.7 F F Q 20%, 25V capacitors (Tant B) AVX TAJB475M025R                 |
-| C103                                                            |     1 | 10 F F Q 10%,10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K     |
-| C104                                                            |     0 | Not installed, ceramic capacitor (0805)                                 |
-| CC1-CC4                                                         |     4 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J      |
-| CP1                                                             |     1 | 100 F F Q 20%, 6.3V X5R ceramic capacitor (1210) Murata GRM32ER60J107M  |
-| GND                                                             |     9 | Black test points                                                       |
-| J1                                                              |     0 | Not installed, dual-row, 32-pin (2 x 16) header                         |
-| J2                                                              |     1 | USB type-B right-angle PC-mount receptacle                              |
-| JTAG1, JTAG2                                                    |     0 | Not installed, dual-row, 10-pin (2 x 5) headers                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C33, C38, C39, C40, C97 | 5 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
+| C37, C41, C44, C45, C46, C48, C50, C52, C87, C73, C93, CP2, CP3 | 13 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C49, C53, C74, C100, C102, C105, C106 | 0 | Not installed, ceramic capacitors (0603) |
+| C54, C101 | 0 | Not installed, ceramic capacitors (through hole) |
+| C75, C76 | 2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J |
+| C77, C81 | 2 | 10 F F Q 20%, 10V capacitors (Tant B) KEMET T491B106M010AT |
+| C83, C85 | 2 | 4.7 F F Q 20%, 25V capacitors (Tant B) AVX TAJB475M025R |
+| C103 | 1 | 10 F F Q 10%,10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K |
+| C104 | 0 | Not installed, ceramic capacitor (0805) |
+| CC1-CC4 | 4 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| CP1 | 1 | 100 F F Q 20%, 6.3V X5R ceramic capacitor (1210) Murata GRM32ER60J107M |
+| GND | 9 | Black test points |
+| J1 | 0 | Not installed, dual-row, 32-pin (2 x 16) header |
+| J2 | 1 | USB type-B right-angle PC-mount receptacle |
+| JTAG1, JTAG2 | 0 | Not installed, dual-row, 10-pin (2 x 5) headers |
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                  |
-|---------------------------------------|-------|----------------------------------------------|
-| JU1-JU4, JU10-JU16, JU18, JU21        |    13 | 3-pin headers                                |
-| JU5-JU8, JU17, JU19, JU20, JU22, JU23 |     9 | 2-pin headers                                |
-| JUC1-JUC7                             |     0 | Not installed, headers-shorted by PCB trace  |
-| L1                                    |     1 | Ferrite bead (0603) TDK MMZ1608R301A         |
-| L3                                    |     0 | Not installed, inductor-shorted by PCB trace |
-| LED1-LED4                             |     4 | Red LEDs (0603)                              |
-| OP-                                   |     1 | Brown test point                             |
-| R1, R2, R5, R6, R7                    |     5 | 100k I Q 5% resistors (0603)                 |
-| R3, R4, R38, R39, R40, R44, R45, R47  |     8 | 1k I Q 5% resistors (through hole)           |
-| R10, R33                              |     2 | 22 I Q 5% resistors (0603)                   |
-| R11-R21                               |    11 | 5.1k I Q 5% resistors (0603)                 |
-| R22-R25, R28, R34, R35, R41           |     8 | 10k I Q 1% resistors (0603)                  |
-| R26                                   |     1 | 16.5k I Q 1% resistor (0603)                 |
-| R27                                   |     1 | 4.42k I Q 1% resistor (0603)                 |
-| R29                                   |     1 | 20k I Q 1% resistor (0603)                   |
-| R30, RC1-RC7                          |     8 | 10k I Q 5% resistors (0603)                  |
-| R31, R37, R46                         |     0 | Not installed, resistors (0603)              |
-| R32                                   |     1 | 12.1k I Q 1% resistor (0603)                 |
-| R36                                   |     1 | 0 I Q 5% resistor (0603)                     |
-| R42, R43                              |     2 | 10 I Q 1% resistors (0603)                   |
-| RC8, RC9, RC10                        |     3 | 1k I Q 5% resistors (0603)                   |
-| RL1-RL4                               |     4 | 120 I Q 5% resistors (0603)                  |
-| RN14-RN21                             |     8 | 22 I , 8-pin SMT resistor networks           |
-| RN22                                  |     1 | 5.1k I , 8-pin SMT resistor network          |
-| RN25                                  |     1 | 10k I , 8-pin SMT resistor network           |
-| RSENSE1, RSENSE2                      |     2 | 0.1 I Q 1% 1/2W sensing resistors (1206)     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU4, JU10-JU16, JU18, JU21 | 13 | 3-pin headers |
+| JU5-JU8, JU17, JU19, JU20, JU22, JU23 | 9 | 2-pin headers |
+| JUC1-JUC7 | 0 | Not installed, headers-shorted by PCB trace |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| L3 | 0 | Not installed, inductor-shorted by PCB trace |
+| LED1-LED4 | 4 | Red LEDs (0603) |
+| OP- | 1 | Brown test point |
+| R1, R2, R5, R6, R7 | 5 | 100k I Q 5% resistors (0603) |
+| R3, R4, R38, R39, R40, R44, R45, R47 | 8 | 1k I Q 5% resistors (through hole) |
+| R10, R33 | 2 | 22 I Q 5% resistors (0603) |
+| R11-R21 | 11 | 5.1k I Q 5% resistors (0603) |
+| R22-R25, R28, R34, R35, R41 | 8 | 10k I Q 1% resistors (0603) |
+| R26 | 1 | 16.5k I Q 1% resistor (0603) |
+| R27 | 1 | 4.42k I Q 1% resistor (0603) |
+| R29 | 1 | 20k I Q 1% resistor (0603) |
+| R30, RC1-RC7 | 8 | 10k I Q 5% resistors (0603) |
+| R31, R37, R46 | 0 | Not installed, resistors (0603) |
+| R32 | 1 | 12.1k I Q 1% resistor (0603) |
+| R36 | 1 | 0 I Q 5% resistor (0603) |
+| R42, R43 | 2 | 10 I Q 1% resistors (0603) |
+| RC8, RC9, RC10 | 3 | 1k I Q 5% resistors (0603) |
+| RL1-RL4 | 4 | 120 I Q 5% resistors (0603) |
+| RN14-RN21 | 8 | 22 I , 8-pin SMT resistor networks |
+| RN22 | 1 | 5.1k I , 8-pin SMT resistor network |
+| RN25 | 1 | 10k I , 8-pin SMT resistor network |
+| RSENSE1, RSENSE2 | 2 | 0.1 I Q 1% 1/2W sensing resistors (1206) |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -111,40 +111,40 @@ Maxim Integrated Products 1
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| S1            |     1 | 4-position SMT half-pitch DIP switch                               |
-| U1            |     1 | 12-bit, 3Msps ADC (10 F MAX-EP) Maxim MAX11103AUB+                 |
-| U2            |     1 | Altera Cyclone III FPGA Altera EP3C25F324C8N                       |
-| U5            |     1 | 256Kx36 SSRAM (100 TQFP) ISSI IS61LPS25636A-200TQLI                |
-| U6            |     0 | Not installed, 32Mx16 Flash (64 EBGA) Numonyx/Intel PC28F256P30BFA |
-| U7            |     1 | EPCS16 (8 SO) Altera EPCS16SI8N                                    |
-| U8, U20       |     2 | Current-sense amplifiers (8 F MAX) Maxim MAX9929FAUA+              |
-| U9, U16       |     2 | Op amps (5 SOT23) Maxim MAX4430EUK+                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| S1 | 1 | 4-position SMT half-pitch DIP switch |
+| U1 | 1 | 12-bit, 3Msps ADC (10 F MAX-EP) Maxim MAX11103AUB+ |
+| U2 | 1 | Altera Cyclone III FPGA Altera EP3C25F324C8N |
+| U5 | 1 | 256Kx36 SSRAM (100 TQFP) ISSI IS61LPS25636A-200TQLI |
+| U6 | 0 | Not installed, 32Mx16 Flash (64 EBGA) Numonyx/Intel PC28F256P30BFA |
+| U7 | 1 | EPCS16 (8 SO) Altera EPCS16SI8N |
+| U8, U20 | 2 | Current-sense amplifiers (8 F MAX) Maxim MAX9929FAUA+ |
+| U9, U16 | 2 | Op amps (5 SOT23) Maxim MAX4430EUK+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                      |
-|---------------|-------|--------------------------------------------------|
-| U10, U11, U12 |     3 | LDOs (16 TSSOP-EP) Maxim MAX1793EUE50+           |
-| U13           |     1 | LDO (6 SOT23) Maxim MAX1983EUT+                  |
-| U14           |     1 | SRAM (48 TSOP) Cypress CY62167DV30LL-55ZXI       |
-| U15           |     1 | USB PHY (SOT617-1) ST Ericsson ISP1504ABS        |
-| U17           |     1 | 3V voltage reference (8 SO) Maxim MAX6126AASA30+ |
-| U18, U19      |     2 | Dual buffers (6 SC70)                            |
-| Y1            |     1 | 50MHz oscillator                                 |
-| Y2            |     1 | 19.2MHz, 18pF SMD crystal                        |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                |
-| -             |    22 | Shunts                                           |
-| -             |     1 | PCB: MAX11103 EVALUATION KIT+                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U10, U11, U12 | 3 | LDOs (16 TSSOP-EP) Maxim MAX1793EUE50+ |
+| U13 | 1 | LDO (6 SOT23) Maxim MAX1983EUT+ |
+| U14 | 1 | SRAM (48 TSOP) Cypress CY62167DV30LL-55ZXI |
+| U15 | 1 | USB PHY (SOT617-1) ST Ericsson ISP1504ABS |
+| U17 | 1 | 3V voltage reference (8 SO) Maxim MAX6126AASA30+ |
+| U18, U19 | 2 | Dual buffers (6 SC70) |
+| Y1 | 1 | 50MHz oscillator |
+| Y2 | 1 | 19.2MHz, 18pF SMD crystal |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 22 | Shunts |
+| - | 1 | PCB: MAX11103 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Altera Corp.                           | 800-800-3753 | www.altera.com              |
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Altera Corp. | 800-800-3753 | www.altera.com |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -152,14 +152,14 @@ Indicate that you are using the MAX11103 when contacting these component supplie
 
 ## MAX11103 EV Kit Files
 
-| FILE                        | DESCRIPTION                                   |
-|-----------------------------|-----------------------------------------------|
-| INSTALL.EXE                 | Installs the EV system files on your computer |
-| MAX11103.EXE                | Application program                           |
-| SLSUSB.DLL                  | Software library file                         |
-| SLSUSB.INF                  | USB device driver file                        |
-| SLSUSB.SYS                  | USB device driver file                        |
-| SLS_USB_Driver_Help_100.PDF | USB driver installation file                  |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV system files on your computer |
+| MAX11103.EXE | Application program |
+| SLSUSB.DLL | Software library file |
+| SLSUSB.INF | USB device driver file |
+| SLSUSB.SYS | USB device driver file |
+| SLS_USB_Driver_Help_100.PDF | USB driver installation file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -319,24 +319,24 @@ For a user-supplied SPI interface, first move the shunts on jumpers JU12-JU15 to
 
 ## Table 1. Jumper Settings (JU1-JU8, JU10-JU23)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                |
-|----------|------------------|----------------------------------------------------------------------------|
-| JU1      | 1-2              | Connects the USB power to the input of the on-board LDO (U10).             |
-| JU1      | 2-3*             | Connects the external power supply to the input of the on-board LDO (U10). |
-| JU2      | 1-2              | Connects the USB power to the input of the on-board LDO (U11).             |
-| JU2      | 2-3*             | Connects the external power supply to the input of the on-board LDO (U11). |
-| JU3      | 1-2              | Connects the USB power to the input of the on-board LDO (U12).             |
-| JU3      | 2-3*             | Connects the external power supply to the input of the on-board LDO (U12). |
-| JU4      | 1-2              | Connects the USB power to the input of the on-board LDO (U13).             |
-| JU4      | 2-3*             | Connects the external power supply to the input of the on-board LDO (U13). |
-| JU5      | 1-2*             | The on-board LDO (U10) provides 3.3V output to the EV kit.                 |
-| JU5      | Open             | Disconnects the output of the on-board LDO (U10).                          |
-| JU6      | 1-2*             | The on-board LDO (U11) provides 1.8V output to the EV kit.                 |
-| JU6      | Open             | Disconnects the output of the on-board LDO (U11).                          |
-| JU7      | 1-2*             | The on-board LDO (U12) provides 2.5V output to the EV kit.                 |
-| JU7      | Open             | Disconnects the output of the on-board LDO (U12).                          |
-| JU8      | 1-2*             | The on-board LDO (U13) provides 1.2V output to the EV kit.                 |
-| JU8      | Open             | Disconnects the output of the on-board LDO (U13).                          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Connects the USB power to the input of the on-board LDO (U10). |
+| JU1 | 2-3* | Connects the external power supply to the input of the on-board LDO (U10). |
+| JU2 | 1-2 | Connects the USB power to the input of the on-board LDO (U11). |
+| JU2 | 2-3* | Connects the external power supply to the input of the on-board LDO (U11). |
+| JU3 | 1-2 | Connects the USB power to the input of the on-board LDO (U12). |
+| JU3 | 2-3* | Connects the external power supply to the input of the on-board LDO (U12). |
+| JU4 | 1-2 | Connects the USB power to the input of the on-board LDO (U13). |
+| JU4 | 2-3* | Connects the external power supply to the input of the on-board LDO (U13). |
+| JU5 | 1-2* | The on-board LDO (U10) provides 3.3V output to the EV kit. |
+| JU5 | Open | Disconnects the output of the on-board LDO (U10). |
+| JU6 | 1-2* | The on-board LDO (U11) provides 1.8V output to the EV kit. |
+| JU6 | Open | Disconnects the output of the on-board LDO (U11). |
+| JU7 | 1-2* | The on-board LDO (U12) provides 2.5V output to the EV kit. |
+| JU7 | Open | Disconnects the output of the on-board LDO (U12). |
+| JU8 | 1-2* | The on-board LDO (U13) provides 1.2V output to the EV kit. |
+| JU8 | Open | Disconnects the output of the on-board LDO (U13). |
 
 <!-- image -->
 
@@ -346,36 +346,36 @@ For a user-supplied SPI interface, first move the shunts on jumpers JU12-JU15 to
 
 ## Table 1. Jumper Settings (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                        |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------|
-| JU10     | 1-2*             | Connects the OVDD input of the ADC (U1) to the output of the on-board 3.3V LDO.                                                    |
-| JU10     | 2-3              | Connects the OVDD input of the ADC (U1) to the OVDD connector.                                                                     |
-| JU11     | 1-2*             | Connects the output of U17 (3.0V) to the REF input of the device.                                                                  |
-| JU11     | 2-3              | Connects the REF pin of the ADC (U1) to the REF connector.                                                                         |
-|          | 1-2*             | Connects the SCLK signal of the ADC (U1) to the FPGA.                                                                              |
-| JU12     | 2-3              | Connects the SCLK signal of the ADC (U1) to the SCLK connector.                                                                    |
-| JU13     | 1-2*             | Connects the DOUT signal of the ADC (U1) to the FPGA.                                                                              |
-| JU13     | 2-3              | Connects the DOUT signal of the ADC (U1) to the DOUT connector.                                                                    |
-| JU14     | 1-2*             | Connects the CS signal of the ADC (U1) to the FPGA.                                                                                |
-| JU14     | 2-3              | Connects the CS signal of the ADC (U1) to the CS connector.                                                                        |
-| JU15     | 1-2*             | Connects the CHSEL signal of the ADC (U1) to the FPGA.                                                                             |
-| JU15     | 2-3              | Connects the CHSEL signal of the ADC (U1) to the CHSEL connector.                                                                  |
-|          | 1-2*             | Connects the AVDD input of the ADC (U1) to the output of the on-board 3.3V LDO.                                                    |
-| JU16     | 2-3              | Connects the AVDD input of the ADC (U1) to the AVDD connector.                                                                     |
-| JU17     | 1-2              | Connects OP- to GND. Use this jumper if the negative supply is not available.                                                      |
-| JU17     | Open*            | Disconnects OP- from GND.                                                                                                          |
-| JU18     | 1-2*             | Bypasses the on-board input buffer. Connects the AIN1_DC_SMA or the AIN1_DC connector to the AIN1 input of the ADC (U1).           |
-| JU18     | 2-3              | Connects the AIN1 input of the ADC (U1) to the output of the on-board buffer (U9).                                                 |
-| JU19     | 1-2              | Shorts the AC signal input to GND.                                                                                                 |
-| JU19     | Open*            | Connects the signal from the AIN1_AC_SMA connector to the inverting input of the on-board buffer (U9) through a 1k I resistor.     |
-|          | 1-2              | Shorts the DC signal input to GND.                                                                                                 |
-| JU20     | Open*            | Connects the signal from the AIN1_DC_SMA connector to the noninverting input of the on-board buffer (U9) through a 1k I resistor.  |
-| JU21     | 1-2*             | Bypassing the on-board input buffer. Connects the AIN2_DC_SMA or the AIN2_DC connector to the AIN2 input of the ADC (U1).          |
-| JU21     | 2-3              | Connects the AIN2 input of the ADC (U1) to the output of the on-board buffer (U16).                                                |
-| JU22     | 1-2              | Shorts the DC signal input to GND.                                                                                                 |
-| JU22     | Open*            | Connects the signal from the AIN2_DC_SMA connector to the noninverting input of the on-board buffer (U16) through a 1k I resistor. |
-| JU23     | 1-2              | Shorts the AC signal input to GND.                                                                                                 |
-| JU23     | Open*            | Connects the signal from the AIN2_AC_SMA connector to the inverting input of the on-board buffer (U16) through a 1k I resistor.    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU10 | 1-2* | Connects the OVDD input of the ADC (U1) to the output of the on-board 3.3V LDO. |
+| JU10 | 2-3 | Connects the OVDD input of the ADC (U1) to the OVDD connector. |
+| JU11 | 1-2* | Connects the output of U17 (3.0V) to the REF input of the device. |
+| JU11 | 2-3 | Connects the REF pin of the ADC (U1) to the REF connector. |
+|  | 1-2* | Connects the SCLK signal of the ADC (U1) to the FPGA. |
+| JU12 | 2-3 | Connects the SCLK signal of the ADC (U1) to the SCLK connector. |
+| JU13 | 1-2* | Connects the DOUT signal of the ADC (U1) to the FPGA. |
+| JU13 | 2-3 | Connects the DOUT signal of the ADC (U1) to the DOUT connector. |
+| JU14 | 1-2* | Connects the CS signal of the ADC (U1) to the FPGA. |
+| JU14 | 2-3 | Connects the CS signal of the ADC (U1) to the CS connector. |
+| JU15 | 1-2* | Connects the CHSEL signal of the ADC (U1) to the FPGA. |
+| JU15 | 2-3 | Connects the CHSEL signal of the ADC (U1) to the CHSEL connector. |
+|  | 1-2* | Connects the AVDD input of the ADC (U1) to the output of the on-board 3.3V LDO. |
+| JU16 | 2-3 | Connects the AVDD input of the ADC (U1) to the AVDD connector. |
+| JU17 | 1-2 | Connects OP- to GND. Use this jumper if the negative supply is not available. |
+| JU17 | Open* | Disconnects OP- from GND. |
+| JU18 | 1-2* | Bypasses the on-board input buffer. Connects the AIN1_DC_SMA or the AIN1_DC connector to the AIN1 input of the ADC (U1). |
+| JU18 | 2-3 | Connects the AIN1 input of the ADC (U1) to the output of the on-board buffer (U9). |
+| JU19 | 1-2 | Shorts the AC signal input to GND. |
+| JU19 | Open* | Connects the signal from the AIN1_AC_SMA connector to the inverting input of the on-board buffer (U9) through a 1k I resistor. |
+|  | 1-2 | Shorts the DC signal input to GND. |
+| JU20 | Open* | Connects the signal from the AIN1_DC_SMA connector to the noninverting input of the on-board buffer (U9) through a 1k I resistor. |
+| JU21 | 1-2* | Bypassing the on-board input buffer. Connects the AIN2_DC_SMA or the AIN2_DC connector to the AIN2 input of the ADC (U1). |
+| JU21 | 2-3 | Connects the AIN2 input of the ADC (U1) to the output of the on-board buffer (U16). |
+| JU22 | 1-2 | Shorts the DC signal input to GND. |
+| JU22 | Open* | Connects the signal from the AIN2_DC_SMA connector to the noninverting input of the on-board buffer (U16) through a 1k I resistor. |
+| JU23 | 1-2 | Shorts the AC signal input to GND. |
+| JU23 | Open* | Connects the signal from the AIN2_AC_SMA connector to the inverting input of the on-board buffer (U16) through a 1k I resistor. |
 
 12      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -643,6 +643,6 @@ Figure 20. MAX11103 EV Kit Component Placement Guide-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/11 | Initial release | - |

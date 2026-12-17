@@ -72,10 +72,10 @@ To  use  one  transducer,  make  sure  only  TRANSD1  is mounted and TRANSD2 is 
 
 ## Table 2. EV Kit Connector JP2 Description
 
-|   JP2 PIN # | LABEL   | FUNCTION                                                                                                                                                                                                      |
-|-------------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|           1 | +       | External transducer 1 + (only if on-board transducer is removed). If R21 and R22 are populated, then transmit and receive. Do not mount transducer 2 in that case (R23 should not be populated in that mode). |
-|           2 | -       | External transducer 1 - (only if on-board transducer is removed). If R21 and R22 are populated, then transmit and receive. Do not mount transducer 2 in that case (R23 should not be populated in that mode). |
+| JP2 PIN # | LABEL | FUNCTION |
+| - | - | - |
+| 1 | + | External transducer 1 + (only if on-board transducer is removed). If R21 and R22 are populated, then transmit and receive. Do not mount transducer 2 in that case (R23 should not be populated in that mode). |
+| 2 | - | External transducer 1 - (only if on-board transducer is removed). If R21 and R22 are populated, then transmit and receive. Do not mount transducer 2 in that case (R23 should not be populated in that mode). |
 
 To  use  two  transducers,  make  sure  TRANSD1  and TRANSD2 are populated. R21 and R22 have to be open and R23 has to be populated.
 
@@ -83,75 +83,75 @@ The MAXQ7667 can be powered with an external supply voltage up to 25V. To do tha
 
 ## Table 1. EV Kit Connector JP1 Description
 
-|   JP1 PIN # | LABEL   | FUNCTION                                                            |
-|-------------|---------|---------------------------------------------------------------------|
-|           1 | V+      | If R2 is not mounted, 6V to 25V supply. If R2 is mounted, 5V supply |
-|           2 | GND     | Ground pin.                                                         |
+| JP1 PIN # | LABEL | FUNCTION |
+| - | - | - |
+| 1 | V+ | If R2 is not mounted, 6V to 25V supply. If R2 is mounted, 5V supply |
+| 2 | GND | Ground pin. |
 
 ## Table 3. EV Kit Connector JP3 Description
 
-|   JP3 PIN # | LABEL   | FUNCTION                                                                                                                                   |
-|-------------|---------|--------------------------------------------------------------------------------------------------------------------------------------------|
-|           1 | +       | External transducer 2 + (only if on-board transducer is removed). Use transducer 2 only if R22 is mounted and R21 and R22 are not mounted. |
-|           2 | -       | External transducer 2 - (only if on-board transducer is removed). Use transducer 2 only if R22 is mounted and R21 and R22 are not mounted. |
+| JP3 PIN # | LABEL | FUNCTION |
+| - | - | - |
+| 1 | + | External transducer 2 + (only if on-board transducer is removed). Use transducer 2 only if R22 is mounted and R21 and R22 are not mounted. |
+| 2 | - | External transducer 2 - (only if on-board transducer is removed). Use transducer 2 only if R22 is mounted and R21 and R22 are not mounted. |
 
 ## MAXQ7667 Evaluation Kit
 
 Table 4. EV Kit Connector J5 Description
 
-|   J5 PIN # | LABEL              | FUNCTION                                         |
-|------------|--------------------|--------------------------------------------------|
-|          1 | DVDDIO             | 5V DVDDIO supply (output up to ~150mA)           |
-|          2 | AVDD               | 3.3VAVDD supply (output up to ~30mA)             |
-|          3 | P1.4 / MOSI        | GPIO port 1 bit 4 or SPI MOSI                    |
-|          4 | AIN1               | Analog In 1 for SARADC                           |
-|          5 | P1.5 / MISO        | GPIO port 1 bit 5 or SPI MISO                    |
-|          6 | AIN0               | Analog In 0 for SARADC                           |
-|          7 | P1.6 / SCLK        | GPIO port 1 bit 6 or SPI SCLK                    |
-|          8 | P0.2               | GPIO port 0 bit 2                                |
-|          9 | P1.7 / SS          | GPIO port 1 bit 7 or SPI CS                      |
-|         10 | P0.3 / T0 / ADCCTL | GPIO port 0 bit 3 or Timer0 or ADC control input |
-|         11 | P0.4 / T0B         | GPIO port 0 bit 4 or Timer0                      |
-|         12 | GND                | Ground pin                                       |
+| J5 PIN # | LABEL | FUNCTION |
+| - | - | - |
+| 1 | DVDDIO | 5V DVDDIO supply (output up to ~150mA) |
+| 2 | AVDD | 3.3VAVDD supply (output up to ~30mA) |
+| 3 | P1.4 / MOSI | GPIO port 1 bit 4 or SPI MOSI |
+| 4 | AIN1 | Analog In 1 for SARADC |
+| 5 | P1.5 / MISO | GPIO port 1 bit 5 or SPI MISO |
+| 6 | AIN0 | Analog In 0 for SARADC |
+| 7 | P1.6 / SCLK | GPIO port 1 bit 6 or SPI SCLK |
+| 8 | P0.2 | GPIO port 0 bit 2 |
+| 9 | P1.7 / SS | GPIO port 1 bit 7 or SPI CS |
+| 10 | P0.3 / T0 / ADCCTL | GPIO port 0 bit 3 or Timer0 or ADC control input |
+| 11 | P0.4 / T0B | GPIO port 0 bit 4 or Timer0 |
+| 12 | GND | Ground pin |
 
 ## Component List
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                    |
-|------------------------------|-------|------------------------------------------------|
-| C1, C4                       |     2 | 10µF ±10%, 16V X5R ceramic capacitors (0805)   |
-| C2, C3, C6, C7, C11-C18, C31 |    13 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603)  |
-| C5                           |     1 | 2.2µF ±10%, 25V X5R ceramic capacitor (0805)   |
-| C19, C20                     |     2 | 0.47µF ±10%, 25V X7R ceramic capacitors (0805) |
-| C21                          |     1 | 330pF ±10%, 50V X7R ceramic capacitor (0603)   |
-| C22                          |     1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) |
-| C23, C24                     |     2 | 470pF ±10%, 200V ceramic capacitors (0805)     |
-| C25, C26                     |     2 | 0.01µF ±5%, 25V C0G ceramic capacitors (0603)  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 10µF ±10%, 16V X5R ceramic capacitors (0805) |
+| C2, C3, C6, C7, C11-C18, C31 | 13 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) |
+| C5 | 1 | 2.2µF ±10%, 25V X5R ceramic capacitor (0805) |
+| C19, C20 | 2 | 0.47µF ±10%, 25V X7R ceramic capacitors (0805) |
+| C21 | 1 | 330pF ±10%, 50V X7R ceramic capacitor (0603) |
+| C22 | 1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) |
+| C23, C24 | 2 | 470pF ±10%, 200V ceramic capacitors (0805) |
+| C25, C26 | 2 | 0.01µF ±5%, 25V C0G ceramic capacitors (0603) |
 
 Evaluates: MAXQ7667
 
 Table 5. EV Kit Connector JTAG Description
 
-|   JTAG PIN # | LABEL   | FUNCTION                          |
-|--------------|---------|-----------------------------------|
-|            1 | TCK     | Test clock                        |
-|            2 | GND     | Digital ground pin                |
-|            3 | TDO     | Test data output                  |
-|            4 | +5      | Supply voltage for reference only |
-|            5 | TMS     | Test mode select                  |
-|            6 | RST     | Microcontroller MAXQ610 reset pin |
-|            7 | N.C.    | No connect                        |
-|            8 | N.C.    | No connect                        |
-|            9 | TDI     | Test data Input                   |
-|           10 | GND     | Digital ground pin                |
+| JTAG PIN # | LABEL | FUNCTION |
+| - | - | - |
+| 1 | TCK | Test clock |
+| 2 | GND | Digital ground pin |
+| 3 | TDO | Test data output |
+| 4 | +5 | Supply voltage for reference only |
+| 5 | TMS | Test mode select |
+| 6 | RST | Microcontroller MAXQ610 reset pin |
+| 7 | N.C. | No connect |
+| 8 | N.C. | No connect |
+| 9 | TDI | Test data Input |
+| 10 | GND | Digital ground pin |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                  |
-|---------------|-------|----------------------------------------------|
-| C27, C28      |     2 | 470pF ±5%, 50V C0G ceramic capacitors (0603) |
-| C29, C30      |     2 | 22pF ±5%, 25V NP0 ceramic capacitors (0603)  |
-| D2            |     1 | BAS28 high-speed dual diode (SOT143)         |
-| D4            |     1 | MBRS140T3G Schottky diode (SMB)              |
-| IC1           |     1 | Ultrasound PSoC Maxim MAXQ7667AACM/V+        |
-| IC2           |     1 | FT232RQ FTDI USB-to-UART (QFN)               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C27, C28 | 2 | 470pF ±5%, 50V C0G ceramic capacitors (0603) |
+| C29, C30 | 2 | 22pF ±5%, 25V NP0 ceramic capacitors (0603) |
+| D2 | 1 | BAS28 high-speed dual diode (SOT143) |
+| D4 | 1 | MBRS140T3G Schottky diode (SMB) |
+| IC1 | 1 | Ultrasound PSoC Maxim MAXQ7667AACM/V+ |
+| IC2 | 1 | FT232RQ FTDI USB-to-UART (QFN) |
 
 │
 
@@ -159,37 +159,37 @@ Table 5. EV Kit Connector JTAG Description
 
 ## Component List (continued)
 
-| DESIGNATION         |   QTY | DESCRIPTION                           |
-|---------------------|-------|---------------------------------------|
-| LED1                |     1 | Green LED LG L29K-G2J1-24-Z           |
-| LED2                |     1 | Yellow LED LY L29K-H1K2-26-Z          |
-| LED3                |     1 | Red LED LS L29K-G1J2-1-Z              |
-| PTC                 |     1 | 4.7kΩ ERA-S27J472V Panasonic PTC 0805 |
-| Q1                  |     1 | 16MHz crystal Package: FA-20H         |
-| R1-R4, R9, R10, R23 |     7 | 0Ω resistors (0603)                   |
-| R5-R7               |     3 | 3.24kΩ ±1%, resistors (0402)          |
-| R8                  |     1 | 100Ω ±1% resistor (0603)              |
-| R9-R10              |     2 | 0Ω ±1% resistors (0603)               |
-| R11                 |     1 | 10kΩ ±5% resistor (0603)              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| LED1 | 1 | Green LED LG L29K-G2J1-24-Z |
+| LED2 | 1 | Yellow LED LY L29K-H1K2-26-Z |
+| LED3 | 1 | Red LED LS L29K-G1J2-1-Z |
+| PTC | 1 | 4.7kΩ ERA-S27J472V Panasonic PTC 0805 |
+| Q1 | 1 | 16MHz crystal Package: FA-20H |
+| R1-R4, R9, R10, R23 | 7 | 0Ω resistors (0603) |
+| R5-R7 | 3 | 3.24kΩ ±1%, resistors (0402) |
+| R8 | 1 | 100Ω ±1% resistor (0603) |
+| R9-R10 | 2 | 0Ω ±1% resistors (0603) |
+| R11 | 1 | 10kΩ ±5% resistor (0603) |
 
 Evaluates: MAXQ7667
 
-| DESIGNATION      |   QTY | DESCRIPTION                             |
-|------------------|-------|-----------------------------------------|
-| R12              |     1 | Res, ±5%, 6.8kΩ, 0603                   |
-| R13              |     1 | 8.25kΩ ±1% resistor (0603)              |
-| R14              |     1 | 1.78kΩ ±1% resistor (0603)              |
-| R15              |     1 | 24.0kΩ ±1% resistor (0603)              |
-| R16, R17         |     2 | 0Ω resistors (1206)                     |
-| R24              |     1 | 49.9Ω ±1% resistor (0805)               |
-| R25              |     1 | 1.00kΩ ±1% resistor (0603)              |
-| T1               |     1 | BSP129 n-channel MOSFET (SOT223)        |
-| T2               |     1 | IRLML6346PBF n-channel MOS- FET (SOT23) |
-| TRANSD1, TRANSD2 |     2 | 16mm, 40kHz transducers                 |
-| TR1              |     1 | K4000004 transformer                    |
-| X2               |     1 | MINI-USB connector (Type B)             |
-| RESET            |     1 | 6.2mm x 6.5mm SMD button                |
-| -                |     1 | PCB: MAXQ7667 EV Kit                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R12 | 1 | Res, ±5%, 6.8kΩ, 0603 |
+| R13 | 1 | 8.25kΩ ±1% resistor (0603) |
+| R14 | 1 | 1.78kΩ ±1% resistor (0603) |
+| R15 | 1 | 24.0kΩ ±1% resistor (0603) |
+| R16, R17 | 2 | 0Ω resistors (1206) |
+| R24 | 1 | 49.9Ω ±1% resistor (0805) |
+| R25 | 1 | 1.00kΩ ±1% resistor (0603) |
+| T1 | 1 | BSP129 n-channel MOSFET (SOT223) |
+| T2 | 1 | IRLML6346PBF n-channel MOS- FET (SOT23) |
+| TRANSD1, TRANSD2 | 2 | 16mm, 40kHz transducers |
+| TR1 | 1 | K4000004 transformer |
+| X2 | 1 | MINI-USB connector (Type B) |
+| RESET | 1 | 6.2mm x 6.5mm SMD button |
+| - | 1 | PCB: MAXQ7667 EV Kit |
 
 Evaluates: MAXQ7667
 
@@ -225,8 +225,8 @@ Figure 7. MAXQ7667 PCB Layout -Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXQ7667EVKIT+ | EV Kit |
 
 + Denotes lead(Pb)-free and RoHS-compliant.
@@ -237,10 +237,10 @@ Evaluates: MAXQ7667
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION               | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------|-----------------|
-|                 0 | 9/13            | Initial release           | -               |
-|                 1 | 5/14            | New version of data sheet | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/13 | Initial release | - |
+| 1 | 5/14 | New version of data sheet | All |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

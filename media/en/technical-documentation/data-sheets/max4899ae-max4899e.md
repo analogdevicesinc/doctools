@@ -52,10 +52,10 @@ KVM
 
 Pin Configurations appear at end of data sheet.
 
-| PART           | PIN-PACKAGE   | MUX CONFIGURATION   | TOP MARK   | PKG CODE   |
-|----------------|---------------|---------------------|------------|------------|
-| MAX4899E ETE+  | 16 TQFN-EP*   | DUAL 3:1            | AEY        | T1633-4    |
-| MAX4899AE ETE+ | 16 TQFN-EP*   | DUAL 4:1            | AEZ        | T1633-4    |
+| PART | PIN-PACKAGE | MUX CONFIGURATION | TOP MARK | PKG CODE |
+| - | - | - | - | - |
+| MAX4899E ETE+ | 16 TQFN-EP* | DUAL 3:1 | AEY | T1633-4 |
+| MAX4899AE ETE+ | 16 TQFN-EP* | DUAL 4:1 | AEZ | T1633-4 |
 
 Note: All devices are specified over the -40°C to +85°C operating temperature range.
 
@@ -75,20 +75,20 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| (All Voltages Referenced to GND.)                                                                                     |
-|-----------------------------------------------------------------------------------------------------------------------|
-| QP , EN , C 0 , C 1 , (Note 1) ..........................................-0.3V to +4V                                 |
+| (All Voltages Referenced to GND.) |
+| - |
+| QP , EN , C 0 , C 1 , (Note 1) ..........................................-0.3V to +4V |
 | COMA+ , COMA _, USB0+, USB0-, USB1+, USB1-, USB2+, USB2-, USB3+, USB3- ......................................-0.3V to |
-| +5.5V                                                                                                                 |
-| Continuous Current (COM A _ to USB_)...........................±120mA Current (COM A _ to USB_)                       |
-| Peak (pulsed at 1ms, 10% duty cycle).................................±240mA                                           |
+| +5.5V |
+| Continuous Current (COM A _ to USB_)...........................±120mA Current (COM A _ to USB_) |
+| Peak (pulsed at 1ms, 10% duty cycle).................................±240mA |
 
-| Continuous Power Dissipation (T A = +70°C) 16-Pin TQFN (derate 20.8mW/°C above +70°C) ........1667mW   |
-|--------------------------------------------------------------------------------------------------------|
-| Operating Temperature Range ...........................-40°C to +85°C                                  |
-| Storage Temperature Range.............................-65°C to +150°C                                  |
-| Junction Temperature......................................................+150°C                       |
-| Lead Temperature (soldering, 10s) .................................+300°C                              |
+| Continuous Power Dissipation (T A = +70°C) 16-Pin TQFN (derate 20.8mW/°C above +70°C) ........1667mW |
+| - |
+| Operating Temperature Range ...........................-40°C to +85°C |
+| Storage Temperature Range.............................-65°C to +150°C |
+| Junction Temperature......................................................+150°C |
+| Lead Temperature (soldering, 10s) .................................+300°C |
 
 Note 1: Signals exceeding GND are clamped by internal diodes. Limit forward-diode current to maximum current rating.
 
@@ -98,27 +98,27 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = +2.7V to +3.6V, TA = -40°C to +85°C, QP = low, EN = low, unless otherwise noted. Typical values are at V+ = +3.3V and TA = +25°C.) (Note 2)
 
-| PARAMETER                            | SYMBOL      | CONDITIONS                                                    | CONDITIONS                                           | MIN   | TYP   | MAX   | UNITS   |
-|--------------------------------------|-------------|---------------------------------------------------------------|------------------------------------------------------|-------|-------|-------|---------|
-| ANALOG SWITCH (COM A _, USB__)       |             |                                                               |                                                      |       |       |       |         |
-| On-Resistance                        | R           | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = low      | T A = +25°C                                          |       | 4     | 5     | Ω       |
-| On-Resistance                        | R           | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = low      | T A = -40°C to +85°C                                 |       |       | 6     | Ω       |
-| On-Resistance                        | R           | V+ = 2.7V, I COMA_ = -10mA, V COM_ = 0V, 1.5V, 2.7V, QP = low | T A = +25°C                                          |       | 4     | 7     | Ω       |
-| On-Resistance                        | R           | V+ = 2.7V, I COMA_ = -10mA, V COM_ = 0V, 1.5V, 2.7V, QP = low | T A = -40°C to +85°C                                 |       |       | 8     | Ω       |
-| On-Resistance                        | ON          | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = high     | T A = +25°C                                          |       | 8     | 17    | Ω       |
-| On-Resistance                        | ON          | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = high     | T A = -40°C to +85°C                                 |       |       | 18    | Ω       |
-| On-Resistance                        |             | V+ = 3.0V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = high     | T A = +25°C                                          |       | 4     | 12    | Ω       |
-| On-Resistance                        |             | V+ = 3.0V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = high     | T A = -40°C to +85°C                                 |       |       | 13    | Ω       |
-| On-Resistance Match Between Channels | ∆ R ON      | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, 2.7V          | T A = +25°C                                          |       | 0.5   | 0.8   | Ω       |
-| On-Resistance Match Between Channels | ∆ R ON      | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, 2.7V          | T A = -40°C to +85°C                                 |       |       | 1.0   | Ω       |
-| On-Resistance Flatness               | R FLAT (ON) | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, 2.7V          | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, 2.7V |       | 0.5   | 1.1   | Ω       |
-| Off-Leakage Current                  | I L(OFF)    | V+ = 3.6V, V COMA_ = V USB__ = 0.3V, 3.3V                     | V+ = 3.6V, V COMA_ = V USB__ = 0.3V, 3.3V            | -1    |       | +1    | µA      |
-| On-Leakage Current                   | I L(ON)     | V+ = 3.6V, V COMA_ = V USB__ = 0.3V, 3.3V                     | V+ = 3.6V, V COMA_ = V USB__ = 0.3V, 3.3V            | -1    |       | +1    | µA      |
-| Quiescent Supply Current             | I+          | V+ = 3.6V, C0 = C1 = 0 or V+                                  | QP = low                                             |       | 250   | 600   | µA      |
-| Quiescent Supply Current             | I+          | V+ = 3.6V, C0 = C1 = 0 or V+                                  | QP = high                                            |       |       | 3     | µA      |
-| Fault-Protection Trip Threshold      | V FP        | V+ = 3.3V                                                     | V+ = 3.3V                                            | 3.6   | 3.9   | 4.2   | V       |
-| ESD PROTECTION                       |             |                                                               |                                                      |       |       |       |         |
-| COMA+, COMA-                         |             | Human Body Model                                              | Human Body Model                                     | ±15   | ±15   | ±15   | kV      |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| ANALOG SWITCH (COM A _, USB__) |  |  |  |  |  |  |  |
+| On-Resistance | R | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = low | T A = +25°C |  | 4 | 5 | Ω |
+| On-Resistance | R | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = low | T A = -40°C to +85°C |  |  | 6 | Ω |
+| On-Resistance | R | V+ = 2.7V, I COMA_ = -10mA, V COM_ = 0V, 1.5V, 2.7V, QP = low | T A = +25°C |  | 4 | 7 | Ω |
+| On-Resistance | R | V+ = 2.7V, I COMA_ = -10mA, V COM_ = 0V, 1.5V, 2.7V, QP = low | T A = -40°C to +85°C |  |  | 8 | Ω |
+| On-Resistance | ON | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = high | T A = +25°C |  | 8 | 17 | Ω |
+| On-Resistance | ON | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = high | T A = -40°C to +85°C |  |  | 18 | Ω |
+| On-Resistance |  | V+ = 3.0V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = high | T A = +25°C |  | 4 | 12 | Ω |
+| On-Resistance |  | V+ = 3.0V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, QP = high | T A = -40°C to +85°C |  |  | 13 | Ω |
+| On-Resistance Match Between Channels | ∆ R ON | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, 2.7V | T A = +25°C |  | 0.5 | 0.8 | Ω |
+| On-Resistance Match Between Channels | ∆ R ON | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, 2.7V | T A = -40°C to +85°C |  |  | 1.0 | Ω |
+| On-Resistance Flatness | R FLAT (ON) | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, 2.7V | V+ = 2.7V, I COMA_ = -10mA, V COMA_ = 0V, 1.5V, 2.7V |  | 0.5 | 1.1 | Ω |
+| Off-Leakage Current | I L(OFF) | V+ = 3.6V, V COMA_ = V USB__ = 0.3V, 3.3V | V+ = 3.6V, V COMA_ = V USB__ = 0.3V, 3.3V | -1 |  | +1 | µA |
+| On-Leakage Current | I L(ON) | V+ = 3.6V, V COMA_ = V USB__ = 0.3V, 3.3V | V+ = 3.6V, V COMA_ = V USB__ = 0.3V, 3.3V | -1 |  | +1 | µA |
+| Quiescent Supply Current | I+ | V+ = 3.6V, C0 = C1 = 0 or V+ | QP = low |  | 250 | 600 | µA |
+| Quiescent Supply Current | I+ | V+ = 3.6V, C0 = C1 = 0 or V+ | QP = high |  |  | 3 | µA |
+| Fault-Protection Trip Threshold | V FP | V+ = 3.3V | V+ = 3.3V | 3.6 | 3.9 | 4.2 | V |
+| ESD PROTECTION |  |  |  |  |  |  |  |
+| COMA+, COMA- |  | Human Body Model | Human Body Model | ±15 | ±15 | ±15 | kV |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -130,30 +130,30 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = +2.7V to +3.6V, TA = -40°C to +85°C, QP = low, EN = low, unless otherwise noted. Typical values are at V+ = +3.3V and TA = +25°C.) (Note 2)
 
-| PARAMETER                            | SYMBOL                             | CONDITIONS                                                             | MIN                                | TYP                                | MAX                                | UNITS                              |
-|--------------------------------------|------------------------------------|------------------------------------------------------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|
-| SWITCH AC PERFORMANCE (Note 3)       | SWITCH AC PERFORMANCE (Note 3)     | SWITCH AC PERFORMANCE (Note 3)                                         | SWITCH AC PERFORMANCE (Note 3)     | SWITCH AC PERFORMANCE (Note 3)     | SWITCH AC PERFORMANCE (Note 3)     | SWITCH AC PERFORMANCE (Note 3)     |
-| On-Loss                              | ONLOSS                             | f = 10MHz, 0 < V IN < 1V, Figure 1                                     |                                    | 0.5                                |                                    | dB                                 |
-| Crosstalk                            | V CT1 , V DCT1                     | f = 50MHz, Figure 1                                                    |                                    | -50                                |                                    | dB                                 |
-| Off-Isolation                        | V ISO                              | f = 50MHz, Figure 1                                                    |                                    | -45                                |                                    | dB                                 |
-| Charge-Pump Noise                    | V QP                               | COMA_, USB_, R L = R S = 50 Ω (Note 4)                                 |                                    | 100                                |                                    | µV                                 |
-| Bandwidth -3dB                       | BW                                 | R S = R L = unbalanced 50 Ω                                            |                                    | 425                                |                                    | MHz                                |
-| Off-Capacitance                      | COFF                               | f = 1MHz, COMA_, USB_, Figure 2                                        |                                    | 10.5                               |                                    | pF                                 |
-| On-Capacitance                       | CON                                | f = 1MHz, COMA_, USB_, Figure 2                                        |                                    | 15                                 |                                    | pF                                 |
-| Propagation Delay                    | t PD                               | R L = R S = 50 Ω , Figure 3                                            |                                    | 200                                |                                    | ps                                 |
-| Output Skew Same Switch              | t SK                               | Skew between opposite transitions in same switch, Figure 3             |                                    | 100                                |                                    | ps                                 |
-| Fault-Protection Response Time       | t FP                               | V COMA_ = 0V to 5V to V USB__ = 2.5V, R L = 50 Ω , CL = 10pF, Figure 4 |                                    | 1                                  |                                    | µs                                 |
-| Fault-Protection Recovery Time       | t FPR                              | V COMA_ = 5V to 3V to V USB__ = 1.5V, R L = 50 Ω , CL = 10pF, Figure 4 |                                    | 1                                  |                                    | µs                                 |
-| Charge Injection                     | Q                                  | V GEN = 0, CL = 1000pF, Figure 5                                       |                                    | 25                                 |                                    | pC                                 |
-| Enable Turn-On Time                  | t ON                               | V USB0+ = V+, R L = 50 Ω , C L = 10pF, Figure 6                        |                                    | 2.8                                |                                    | µs                                 |
-| Enable Turn-Off Time                 | t OFF                              | V USB0+ = V+, R L = 50 Ω , C L = 10pF, Figure 6                        |                                    | 3                                  |                                    | ns                                 |
-| Address Transition Time              | t TRANS                            | V USB0+ = V+, R L = 50 Ω , C L = 10pF, Figure 7                        |                                    | 1.2                                |                                    | µs                                 |
-| Total Harmonic Distortion Plus Noise | THD+N                              | f = 20Hz to 20kHz, V COMA_ = 1V P-P , R L = 600 Ω                      |                                    | 0.02                               |                                    | %                                  |
-| SWITCH LOGIC ( QP , EN , C0 , C1 )   | SWITCH LOGIC ( QP , EN , C0 , C1 ) | SWITCH LOGIC ( QP , EN , C0 , C1 )                                     | SWITCH LOGIC ( QP , EN , C0 , C1 ) | SWITCH LOGIC ( QP , EN , C0 , C1 ) | SWITCH LOGIC ( QP , EN , C0 , C1 ) | SWITCH LOGIC ( QP , EN , C0 , C1 ) |
-| Logic-Input Voltage Low              | V IL                               |                                                                        |                                    |                                    | 0.4                                | V                                  |
-| Logic-Input Voltage High             | V IH                               |                                                                        | 1.4                                |                                    |                                    | V                                  |
-| Input Logic Hysteresis               | V HYST                             |                                                                        |                                    | 100                                |                                    | mV                                 |
-| Input Leakage Current                | I LEAK                             | V+ = 3.6V, C0 = 0 or V+, C1 = 0 or V+                                  | -1                                 |                                    | 1                                  | µA                                 |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| SWITCH AC PERFORMANCE (Note 3) | SWITCH AC PERFORMANCE (Note 3) | SWITCH AC PERFORMANCE (Note 3) | SWITCH AC PERFORMANCE (Note 3) | SWITCH AC PERFORMANCE (Note 3) | SWITCH AC PERFORMANCE (Note 3) | SWITCH AC PERFORMANCE (Note 3) |
+| On-Loss | ONLOSS | f = 10MHz, 0 < V IN < 1V, Figure 1 |  | 0.5 |  | dB |
+| Crosstalk | V CT1 , V DCT1 | f = 50MHz, Figure 1 |  | -50 |  | dB |
+| Off-Isolation | V ISO | f = 50MHz, Figure 1 |  | -45 |  | dB |
+| Charge-Pump Noise | V QP | COMA_, USB_, R L = R S = 50 Ω (Note 4) |  | 100 |  | µV |
+| Bandwidth -3dB | BW | R S = R L = unbalanced 50 Ω |  | 425 |  | MHz |
+| Off-Capacitance | COFF | f = 1MHz, COMA_, USB_, Figure 2 |  | 10.5 |  | pF |
+| On-Capacitance | CON | f = 1MHz, COMA_, USB_, Figure 2 |  | 15 |  | pF |
+| Propagation Delay | t PD | R L = R S = 50 Ω , Figure 3 |  | 200 |  | ps |
+| Output Skew Same Switch | t SK | Skew between opposite transitions in same switch, Figure 3 |  | 100 |  | ps |
+| Fault-Protection Response Time | t FP | V COMA_ = 0V to 5V to V USB__ = 2.5V, R L = 50 Ω , CL = 10pF, Figure 4 |  | 1 |  | µs |
+| Fault-Protection Recovery Time | t FPR | V COMA_ = 5V to 3V to V USB__ = 1.5V, R L = 50 Ω , CL = 10pF, Figure 4 |  | 1 |  | µs |
+| Charge Injection | Q | V GEN = 0, CL = 1000pF, Figure 5 |  | 25 |  | pC |
+| Enable Turn-On Time | t ON | V USB0+ = V+, R L = 50 Ω , C L = 10pF, Figure 6 |  | 2.8 |  | µs |
+| Enable Turn-Off Time | t OFF | V USB0+ = V+, R L = 50 Ω , C L = 10pF, Figure 6 |  | 3 |  | ns |
+| Address Transition Time | t TRANS | V USB0+ = V+, R L = 50 Ω , C L = 10pF, Figure 7 |  | 1.2 |  | µs |
+| Total Harmonic Distortion Plus Noise | THD+N | f = 20Hz to 20kHz, V COMA_ = 1V P-P , R L = 600 Ω |  | 0.02 |  | % |
+| SWITCH LOGIC ( QP , EN , C0 , C1 ) | SWITCH LOGIC ( QP , EN , C0 , C1 ) | SWITCH LOGIC ( QP , EN , C0 , C1 ) | SWITCH LOGIC ( QP , EN , C0 , C1 ) | SWITCH LOGIC ( QP , EN , C0 , C1 ) | SWITCH LOGIC ( QP , EN , C0 , C1 ) | SWITCH LOGIC ( QP , EN , C0 , C1 ) |
+| Logic-Input Voltage Low | V IL |  |  |  | 0.4 | V |
+| Logic-Input Voltage High | V IH |  | 1.4 |  |  | V |
+| Input Logic Hysteresis | V HYST |  |  | 100 |  | mV |
+| Input Leakage Current | I LEAK | V+ = 3.6V, C0 = 0 or V+, C1 = 0 or V+ | -1 |  | 1 | µA |
 
 Note 4: Charge-pump noise is specified as a peak-to-peak value.
 
@@ -173,27 +173,27 @@ MAX4899E/MAX4899AE
 
 ## Pin Description
 
-| PIN      | PIN       | NAME   | FUNCTION                                                                                                                                                                                           |
-|----------|-----------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX4899E | MAX4899AE | NAME   | FUNCTION                                                                                                                                                                                           |
-| 1        | 1         | GND    | Ground                                                                                                                                                                                             |
-| 2        | 2         | COMA+  | Analog Switch Common D+ Terminal                                                                                                                                                                   |
-| 3        | 3         | COMA-  | Analog Switch Common D- Terminal                                                                                                                                                                   |
-| 4        | 4         | V+     | Positive Supply-Voltage Input. Connect V+ to a 2.7V to 3.6V supply voltage. Bypass V+ to GND with a 0.1µF capacitor placed as close as possible to the device.                                     |
-| 5        | 5         | C1     | Digital Control Input 1. C1 and C0 control the analog signal path as shown in the Functional Diagrams section .                                                                                    |
-| 6        | 6         | C0     | Digital Control Input 0. C1 and C0 control the analog signal path as shown in the Functional Diagrams section .                                                                                    |
-| 7, 8     | -         | N.C.   | No Connection. Not internally connected.                                                                                                                                                           |
-| -        | 7         | USB3-  | Analog Switch 3 D- Terminal                                                                                                                                                                        |
-| -        | 8         | USB3+  | Analog Switch 3 D+ Terminal                                                                                                                                                                        |
-| 9        | 9         | USB2-  | Analog Switch 2 D- Terminal                                                                                                                                                                        |
-| 10       | 10        | USB2+  | Analog Switch 2 D+ Terminal                                                                                                                                                                        |
-| 11       | 11        | USB1+  | Analog Switch 1 D+ Terminal                                                                                                                                                                        |
-| 12       | 12        | USB1-  | Analog Switch 1 D- Terminal                                                                                                                                                                        |
-| 13       | 13        | USB0+  | Analog Switch 0 D+ Terminal                                                                                                                                                                        |
-| 14       | 14        | USB0-  | Analog Switch 0 D- Terminal                                                                                                                                                                        |
-| 15       | 15        | EN     | Active-Low Enable Input. For normal operation, drive EN low. Drive EN high to place all channels in a high-impedance state. The internal charge pump is turned off when EN is a logic-high.        |
-| 16       | 16        | QP     | Active-Low Charge-Pump Enable Input. Drive QP low for normal operation. Drive QP high to disable the charge pump with the switches still active at a reduced analog signal range and higher R ON . |
-| -        | -         | EP     | Exposed Paddle. Connect EP to GND.                                                                                                                                                                 |
+| PIN | PIN | NAME | FUNCTION |
+| - | - | - | - |
+| MAX4899E | MAX4899AE | NAME | FUNCTION |
+| 1 | 1 | GND | Ground |
+| 2 | 2 | COMA+ | Analog Switch Common D+ Terminal |
+| 3 | 3 | COMA- | Analog Switch Common D- Terminal |
+| 4 | 4 | V+ | Positive Supply-Voltage Input. Connect V+ to a 2.7V to 3.6V supply voltage. Bypass V+ to GND with a 0.1µF capacitor placed as close as possible to the device. |
+| 5 | 5 | C1 | Digital Control Input 1. C1 and C0 control the analog signal path as shown in the Functional Diagrams section . |
+| 6 | 6 | C0 | Digital Control Input 0. C1 and C0 control the analog signal path as shown in the Functional Diagrams section . |
+| 7, 8 | - | N.C. | No Connection. Not internally connected. |
+| - | 7 | USB3- | Analog Switch 3 D- Terminal |
+| - | 8 | USB3+ | Analog Switch 3 D+ Terminal |
+| 9 | 9 | USB2- | Analog Switch 2 D- Terminal |
+| 10 | 10 | USB2+ | Analog Switch 2 D+ Terminal |
+| 11 | 11 | USB1+ | Analog Switch 1 D+ Terminal |
+| 12 | 12 | USB1- | Analog Switch 1 D- Terminal |
+| 13 | 13 | USB0+ | Analog Switch 0 D+ Terminal |
+| 14 | 14 | USB0- | Analog Switch 0 D- Terminal |
+| 15 | 15 | EN | Active-Low Enable Input. For normal operation, drive EN low. Drive EN high to place all channels in a high-impedance state. The internal charge pump is turned off when EN is a logic-high. |
+| 16 | 16 | QP | Active-Low Charge-Pump Enable Input. Drive QP low for normal operation. Drive QP high to disable the charge pump with the switches still active at a reduced analog signal range and higher R ON . |
+| - | - | EP | Exposed Paddle. Connect EP to GND. |
 
 <!-- image -->
 
@@ -345,35 +345,35 @@ PROCESS: BiCMOS
 
 ## Functional Diagrams
 
-| MAX4899AE   | MAX4899AE   | MAX4899AE   | MAX4899AE   | MAX4899AE                   | MAX4899AE        |
-|-------------|-------------|-------------|-------------|-----------------------------|------------------|
-| QP          | EN          | C1          | C0          | FUNCTION                    | COMMENT          |
-| 0           | 0           | 0           | 0           | COMA+ → USB0+ COMA- → USB0- | NORMAL OPERATION |
-| 0           | 0           | 0           | 1           | COMA+ → USB1+ COMA- → USB1- | NORMAL OPERATION |
-| 0           | 0           | 1           | 0           | COMA+ → USB2+ COMA- → USB2- | NORMAL OPERATION |
-| 0           | 0           | 1           | 1           | COMA+ → USB3+ COMA- → USB3- | NORMAL OPERATION |
-| 0           | 1           | X           | X           | HIGH-Z                      | ALL OFF          |
-| 1           | 1           | X           | X           | HIGH-Z                      | ALL OFF          |
-| 1           | 0           | 0           | 0           | COMA+ → USB0+ COMA- → USB0- | LARGER RON       |
-| 1           | 0           | 0           | 1           | COMA+ → USB1+ COMA- → USB1- | LARGER RON       |
-| 1           | 0           | 1           | 0           | COMA+ → USB2+ COMA- → USB2- | LARGER RON       |
-| 1           | 0           | 1           | 1           | COMA+ → USB3+ COMA- → USB3- | LARGER RON       |
+| MAX4899AE | MAX4899AE | MAX4899AE | MAX4899AE | MAX4899AE | MAX4899AE |
+| - | - | - | - | - | - |
+| QP | EN | C1 | C0 | FUNCTION | COMMENT |
+| 0 | 0 | 0 | 0 | COMA+ → USB0+ COMA- → USB0- | NORMAL OPERATION |
+| 0 | 0 | 0 | 1 | COMA+ → USB1+ COMA- → USB1- | NORMAL OPERATION |
+| 0 | 0 | 1 | 0 | COMA+ → USB2+ COMA- → USB2- | NORMAL OPERATION |
+| 0 | 0 | 1 | 1 | COMA+ → USB3+ COMA- → USB3- | NORMAL OPERATION |
+| 0 | 1 | X | X | HIGH-Z | ALL OFF |
+| 1 | 1 | X | X | HIGH-Z | ALL OFF |
+| 1 | 0 | 0 | 0 | COMA+ → USB0+ COMA- → USB0- | LARGER RON |
+| 1 | 0 | 0 | 1 | COMA+ → USB1+ COMA- → USB1- | LARGER RON |
+| 1 | 0 | 1 | 0 | COMA+ → USB2+ COMA- → USB2- | LARGER RON |
+| 1 | 0 | 1 | 1 | COMA+ → USB3+ COMA- → USB3- | LARGER RON |
 
 <!-- image -->
 
-| MAX4899E   | MAX4899E   | MAX4899E   | MAX4899E   | MAX4899E                    | MAX4899E         |
-|------------|------------|------------|------------|-----------------------------|------------------|
-| QP         | EN         | C1         | C0         | FUNCTION                    | COMMENT          |
-| 0          | 0          | 0          | 0          | COMA+ → USB0+ COMA- → USB0- | NORMAL OPERATION |
-| 0          | 0          | 0          | 1          | COMA+ → USB1+ COMA- → USB1- | NORMAL OPERATION |
-| 0          | 0          | 1          | 0          | COMA+ → USB2+ COMA- → USB2- | NORMAL OPERATION |
-| 0          | 0          | 1          | 1          | HIGH-Z                      | ALL OFF          |
-| 0          | 1          | X          | X          | HIGH-Z                      | ALL OFF          |
-| 1          | 1          | X          | X          | HIGH-Z                      | ALL OFF          |
-| 1          | 0          | 0          | 0          | COMA+ → USB0+ COMA- → USB0- | LARGER R ON      |
-| 1          | 0          | 0          | 1          | COMA+ → USB1+ COMA- → USB1- | LARGER R ON      |
-| 1          | 0          | 1          | 0          | COMA+ → USB2+ COMA- → USB2- | LARGER R ON      |
-| 1          | 0          | 1          | 1          | HIGH-Z                      | ALL OFF          |
+| MAX4899E | MAX4899E | MAX4899E | MAX4899E | MAX4899E | MAX4899E |
+| - | - | - | - | - | - |
+| QP | EN | C1 | C0 | FUNCTION | COMMENT |
+| 0 | 0 | 0 | 0 | COMA+ → USB0+ COMA- → USB0- | NORMAL OPERATION |
+| 0 | 0 | 0 | 1 | COMA+ → USB1+ COMA- → USB1- | NORMAL OPERATION |
+| 0 | 0 | 1 | 0 | COMA+ → USB2+ COMA- → USB2- | NORMAL OPERATION |
+| 0 | 0 | 1 | 1 | HIGH-Z | ALL OFF |
+| 0 | 1 | X | X | HIGH-Z | ALL OFF |
+| 1 | 1 | X | X | HIGH-Z | ALL OFF |
+| 1 | 0 | 0 | 0 | COMA+ → USB0+ COMA- → USB0- | LARGER R ON |
+| 1 | 0 | 0 | 1 | COMA+ → USB1+ COMA- → USB1- | LARGER R ON |
+| 1 | 0 | 1 | 0 | COMA+ → USB2+ COMA- → USB2- | LARGER R ON |
+| 1 | 0 | 1 | 1 | HIGH-Z | ALL OFF |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

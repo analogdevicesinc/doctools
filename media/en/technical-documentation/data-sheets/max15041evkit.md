@@ -23,39 +23,39 @@ The  MAX15041  EV  kit  requires  a  4.5V  to  28V  power supply that provides u
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15041EVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1            |     1 | 47 F F Q 20%, 35V electrolytic ceram- ic capacitor (6.3mm x 5.8mm) Panasonic EEEFK1V470P |
-| C2            |     1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K                      |
-| C3            |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K                    |
-| C4, C7        |     2 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K                  |
-| C5            |     1 | 22 F F Q 10%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J226K                    |
-| C6            |     0 | Not installed, ceramic capacitor (1206)                                                  |
-| C8            |     1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885CIH101J                       |
-| C9            |     1 | 12000pF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C123K                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47 F F Q 20%, 35V electrolytic ceram- ic capacitor (6.3mm x 5.8mm) Panasonic EEEFK1V470P |
+| C2 | 1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K |
+| C3 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C4, C7 | 2 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C5 | 1 | 22 F F Q 10%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J226K |
+| C6 | 0 | Not installed, ceramic capacitor (1206) |
+| C8 | 1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885CIH101J |
+| C9 | 1 | 12000pF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C123K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| C10           |     0 | Not installed, ceramic capacitor (0603)                                         |
-| D1            |     1 | 150mA, 75V diode (SOD323) Diodes, Inc. 1N4148WS-7-F (Top Mark: T4 or T6)        |
-| JU1           |     1 | 3-pin header                                                                    |
-| L1            |     1 | 4.7 F H, 6.4A inductor Sumida CDRH105RNP-4R7N                                   |
-| R1, R2, R6    |     3 | 10k I Q 1% resistors (0603)                                                     |
-| R3            |     1 | 1.8k I Q 1% resistor (0603)                                                     |
-| R5            |     1 | 45.3k I Q 1% resistor (0603)                                                    |
-| R7            |     0 | Not installed, resistor (0603)                                                  |
-| R8            |     1 | 47 I Q 5% resistor (0603)                                                       |
-| U1            |     1 | Internal switch buck converter (16 TQFN-EP*) Maxim MAX15041ETE+ (Top Mark: AGV) |
-| -             |     1 | Shunt (JU1)                                                                     |
-| -             |     1 | PCB: MAX15041 EVALUATION KIT+                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 0 | Not installed, ceramic capacitor (0603) |
+| D1 | 1 | 150mA, 75V diode (SOD323) Diodes, Inc. 1N4148WS-7-F (Top Mark: T4 or T6) |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 4.7 F H, 6.4A inductor Sumida CDRH105RNP-4R7N |
+| R1, R2, R6 | 3 | 10k I Q 1% resistors (0603) |
+| R3 | 1 | 1.8k I Q 1% resistor (0603) |
+| R5 | 1 | 45.3k I Q 1% resistor (0603) |
+| R7 | 0 | Not installed, resistor (0603) |
+| R8 | 1 | 47 I Q 5% resistor (0603) |
+| U1 | 1 | Internal switch buck converter (16 TQFN-EP*) Maxim MAX15041ETE+ (Top Mark: AGV) |
+| - | 1 | Shunt (JU1) |
+| - | 1 | PCB: MAX15041 EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -65,12 +65,12 @@ Maxim Integrated Products 1
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes, Inc.                           | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
 | Murata North America Electronics, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
 
 Note: Indicate that you are using the MAX15041 when contacting these component suppliers.
 
@@ -129,11 +129,11 @@ Jumper JU1 configures the MAX15041 EV kit output for turn-on/turn-off control. I
 
 ## Table 1. Enable Control (JU1)
 
-| SHUNT POSITION   | EN PIN                      | EV KIT FUNCTION                                |
-|------------------|-----------------------------|------------------------------------------------|
-| 1-2              | Connected to VIN through R1 | VOUT enabled                                   |
-| 2-3              | Connected to GND            | VOUT disabled                                  |
-| Not installed    | Externally con- trolled     | Voltage source applied at EN and SGND PCB pads |
+| SHUNT POSITION | EN PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to VIN through R1 | VOUT enabled |
+| 2-3 | Connected to GND | VOUT disabled |
+| Not installed | Externally con- trolled | Voltage source applied at EN and SGND PCB pads |
 
 <!-- image -->
 

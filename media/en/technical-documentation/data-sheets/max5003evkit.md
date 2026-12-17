@@ -9,45 +9,45 @@ WARNING: Dangerous voltages are present on this EV kit and on equipment connecte
 
 Under severe fault or failure conditions, this EV kit may dissipate large amounts of power, which could result in the mechanical ejection of a component or of component debris at high velocity. Operate this kit with care to avoid possible personal injury.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                 |
-|----------------|-------|-------------------------------------------------------------|
-| DESIGNATION C1 |     1 | 33µF, 100V electrolytic capacitor Sanyo 100MV33CZ           |
-| C2, C3         |     2 | 22µF, 10V ceramic capacitors Taiyo Yuden LMK432BJ226MM      |
-| C5             |     1 | 2200pF ±10% ceramic capacitor                               |
-| C6             |     1 | 3900pF ±10% ceramic capacitor                               |
-| C7             |     1 | 0.01µF ceramic capacitor                                    |
-| C8             |     1 | 10µF, 16V ceramic capacitor Taiyo Yuden EMK325BJ106MN       |
-| C9             |     1 | 100pF ±10% ceramic capacitor                                |
-| C10            |     1 | 0.47µF ceramic capacitor                                    |
-| C11, C13, C17  |     3 | 0.1µF ceramic capacitors                                    |
-| C12            |     1 | 390pF ±10% ceramic capacitor                                |
-| C16            |     1 | 4.7µF, 25V tantalum capacitor AVX TAJB475M025               |
-| D1             |     1 | 30V, 1A Schottky diode Fairchild MBRS130L                   |
-| D2             |     1 | Small-signal switching diode Central Semiconductor CMSD4448 |
-| N1             |     1 | 200V, 5.2A N-channel MOSFET International Rectifier IRF620S |
-| Q1             |     0 | Not installed                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| DESIGNATION C1 | 1 | 33µF, 100V electrolytic capacitor Sanyo 100MV33CZ |
+| C2, C3 | 2 | 22µF, 10V ceramic capacitors Taiyo Yuden LMK432BJ226MM |
+| C5 | 1 | 2200pF ±10% ceramic capacitor |
+| C6 | 1 | 3900pF ±10% ceramic capacitor |
+| C7 | 1 | 0.01µF ceramic capacitor |
+| C8 | 1 | 10µF, 16V ceramic capacitor Taiyo Yuden EMK325BJ106MN |
+| C9 | 1 | 100pF ±10% ceramic capacitor |
+| C10 | 1 | 0.47µF ceramic capacitor |
+| C11, C13, C17 | 3 | 0.1µF ceramic capacitors |
+| C12 | 1 | 390pF ±10% ceramic capacitor |
+| C16 | 1 | 4.7µF, 25V tantalum capacitor AVX TAJB475M025 |
+| D1 | 1 | 30V, 1A Schottky diode Fairchild MBRS130L |
+| D2 | 1 | Small-signal switching diode Central Semiconductor CMSD4448 |
+| N1 | 1 | 200V, 5.2A N-channel MOSFET International Rectifier IRF620S |
+| Q1 | 0 | Not installed |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| Q2            |     1 | 2N3904-type NPN transistor Central Semiconductor CMPT3904 or equivalent |
-| R1            |     1 | 41.2k Ω ±1% resistor                                                    |
-| R2            |     1 | 17.4k Ω ±1% resistor                                                    |
-| R3            |     1 | 68k Ω ±5% resistor                                                      |
-| R4, R22, R23  |     3 | 1M Ω ±5% resistors                                                      |
-| R5            |     1 | 39k Ω ±5% resistor                                                      |
-| R6            |     1 | 51k Ω ±5% resistor                                                      |
-| R7            |     1 | 200k Ω ±5% resistor                                                     |
-| R8, R15       |     2 | 43 Ω ±5% resistors                                                      |
-| R9            |     1 | 0.11 Ω ±1%, 1/4W resistor Dale WSL-1206/0.11 Ω /1%                      |
-| R10           |     1 | 100 Ω ±5% resistor                                                      |
-| R11           |     1 | 100k Ω ±5% resistor                                                     |
-| R12           |     1 | 20k Ω ±5% resistor                                                      |
-| R13           |     1 | 1.3k Ω ±5% resistor                                                     |
-| R14           |     1 | 240k Ω ±5% resistor                                                     |
-| R16, R17      |     2 | 24.9k Ω ±1% resistors                                                   |
-| R18           |     0 | Not installed                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q2 | 1 | 2N3904-type NPN transistor Central Semiconductor CMPT3904 or equivalent |
+| R1 | 1 | 41.2k Ω ±1% resistor |
+| R2 | 1 | 17.4k Ω ±1% resistor |
+| R3 | 1 | 68k Ω ±5% resistor |
+| R4, R22, R23 | 3 | 1M Ω ±5% resistors |
+| R5 | 1 | 39k Ω ±5% resistor |
+| R6 | 1 | 51k Ω ±5% resistor |
+| R7 | 1 | 200k Ω ±5% resistor |
+| R8, R15 | 2 | 43 Ω ±5% resistors |
+| R9 | 1 | 0.11 Ω ±1%, 1/4W resistor Dale WSL-1206/0.11 Ω /1% |
+| R10 | 1 | 100 Ω ±5% resistor |
+| R11 | 1 | 100k Ω ±5% resistor |
+| R12 | 1 | 20k Ω ±5% resistor |
+| R13 | 1 | 1.3k Ω ±5% resistor |
+| R14 | 1 | 240k Ω ±5% resistor |
+| R16, R17 | 2 | 24.9k Ω ±1% resistors |
+| R18 | 0 | Not installed |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -71,9 +71,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX5003EVKIT | 0°C to +70°C* | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5003EVKIT | 0°C to +70°C* | 16 QSOP |
 
 *With air flow.
 
@@ -81,35 +81,35 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                       |
-|---------------|-------|---------------------------------------------------|
-| R19           |     0 | Not installed                                     |
-| R20           |     1 | 680 Ω ±5% resistor                                |
-| R21           |     1 | 15 Ω ±5% resistor                                 |
-| SW1           |     1 | DPDT switch                                       |
-| SW2           |     1 | SPDT switch                                       |
-| T1            |     1 | 65µH, 8:1:2.5 transformer Coiltronics CTX03-14502 |
-| U1            |     1 | MAX5003EEE (16-pin QSOP)                          |
-| U2            |     1 | 2.5V voltage reference Motorola TL431BCD          |
-| U3            |     1 | Low-current optocoupler QT Opto MOC217            |
-| None          |     1 | MAX5003 PC board                                  |
-| None          |     1 | MAX5003 data sheet                                |
-| None          |     1 | MAX5003 EV kit data sheet                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R19 | 0 | Not installed |
+| R20 | 1 | 680 Ω ±5% resistor |
+| R21 | 1 | 15 Ω ±5% resistor |
+| SW1 | 1 | DPDT switch |
+| SW2 | 1 | SPDT switch |
+| T1 | 1 | 65µH, 8:1:2.5 transformer Coiltronics CTX03-14502 |
+| U1 | 1 | MAX5003EEE (16-pin QSOP) |
+| U2 | 1 | 2.5V voltage reference Motorola TL431BCD |
+| U3 | 1 | Low-current optocoupler QT Opto MOC217 |
+| None | 1 | MAX5003 PC board |
+| None | 1 | MAX5003 data sheet |
+| None | 1 | MAX5003 EV kit data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| AVX                     | 803-946-0690 | 803-626-3123 |
-| Central Semiconductor   | 516-435-1110 | 516-435-1824 |
-| Coiltronics             | 561-241-7876 | 561-241-9339 |
-| Dale-Vishay             | 402-564-3131 | 402-563-6418 |
-| Fairchild               | 408-822-2000 | 408-822-2102 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Central Semiconductor | 516-435-1110 | 516-435-1824 |
+| Coiltronics | 561-241-7876 | 561-241-9339 |
+| Dale-Vishay | 402-564-3131 | 402-563-6418 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
 | International Rectifier | 310-322-3331 | 310-322-3332 |
-| Motorola                | 303-675-2140 | 303-675-2150 |
-| QT Optoelectronics      | 408-720-1440 | 408-720-0848 |
-| Sanyo                   | 619-661-6835 | 619-661-1055 |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 |
+| Motorola | 303-675-2140 | 303-675-2150 |
+| QT Optoelectronics | 408-720-1440 | 408-720-0848 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX5003 when contacting the above component suppliers.
 
@@ -125,17 +125,17 @@ The MAX5003 EV kit is fully assembled and tested. Follow these steps to verify b
 
 Table 1. Switch/Jumper Functions
 
-| FUNCTION                                                                       | SWITCH/ JUMPER   | POSITION                |
-|--------------------------------------------------------------------------------|------------------|-------------------------|
-| Nonisolated, Non-level-shifted Feedback Mode (e.g., +48V input and +5V output) | SW1              | NON                     |
-| Nonisolated, Non-level-shifted Feedback Mode (e.g., +48V input and +5V output) | SW2              | DIR                     |
-| Nonisolated, Non-level-shifted Feedback Mode (e.g., +48V input and +5V output) | JU1              | Closed* (default trace) |
-| Nonisolated, Level-Shifted Feedback Mode (e.g., -48V input and +5V output)     | SW1              | NON                     |
-| Nonisolated, Level-Shifted Feedback Mode (e.g., -48V input and +5V output)     | SW2              | LVL                     |
-| Nonisolated, Level-Shifted Feedback Mode (e.g., -48V input and +5V output)     | JU1              | Open (Cut)              |
-| Isolated Feedback Mode (input and output supplies isolated from one another)   | SW1              | ISO                     |
-| Isolated Feedback Mode (input and output supplies isolated from one another)   | SW2              | LVL                     |
-| Isolated Feedback Mode (input and output supplies isolated from one another)   | JU1              | Open (Cut)              |
+| FUNCTION | SWITCH/ JUMPER | POSITION |
+| - | - | - |
+| Nonisolated, Non-level-shifted Feedback Mode (e.g., +48V input and +5V output) | SW1 | NON |
+| Nonisolated, Non-level-shifted Feedback Mode (e.g., +48V input and +5V output) | SW2 | DIR |
+| Nonisolated, Non-level-shifted Feedback Mode (e.g., +48V input and +5V output) | JU1 | Closed* (default trace) |
+| Nonisolated, Level-Shifted Feedback Mode (e.g., -48V input and +5V output) | SW1 | NON |
+| Nonisolated, Level-Shifted Feedback Mode (e.g., -48V input and +5V output) | SW2 | LVL |
+| Nonisolated, Level-Shifted Feedback Mode (e.g., -48V input and +5V output) | JU1 | Open (Cut) |
+| Isolated Feedback Mode (input and output supplies isolated from one another) | SW1 | ISO |
+| Isolated Feedback Mode (input and output supplies isolated from one another) | SW2 | LVL |
+| Isolated Feedback Mode (input and output supplies isolated from one another) | JU1 | Open (Cut) |
 
 ## Detailed Description
 

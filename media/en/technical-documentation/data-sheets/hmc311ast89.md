@@ -43,15 +43,15 @@ Data taken with broadband bias tee on device output.
 
 Table 1. Electrical Specifications
 
-| Parameter                          | Test Conditions/Comments                                        | Min            | Typ               | Max               | Unit              |
-|------------------------------------|-----------------------------------------------------------------|----------------|-------------------|-------------------|-------------------|
-| GAIN                               | DC to 1.0GHz 1.0GHz to 4.0GHz 4.0GHz to 6.0GHz                  | 14.0 13.0 12.5 | 16.0 15.0 14.5    |                   | dB dB dB          |
-| GAIN VARIATION OVER TEMPERATURE    | DC to 2.0GHz 2.0GHz to 4.0GHz 4.0GHz to 6.0GHz                  |                | 0.004 0.007 0.012 | 0.007 0.012 0.016 | dB/°C dB/°C dB/°C |
-| RETURN LOSS INPUT AND OUTPUT       | DC to 2.0GHz 2.0GHz to 5.0GHz 5.0GHz to 6.0GHz                  |                | 8 7 8             |                   | dB dB dB          |
-| REVERSE ISOLATION                  | DC to 6GHz                                                      |                | 20                |                   | dB                |
-| OUTPUT POWER FOR 1dB COMPRESSION   | DC to 2.0GHz 2.0GHz to 4.0GHz 4.0GHz to 6.0GHz                  | 13.5 12.0 10.0 | 15.5 15.0 13.0    |                   | dBm dBm dBm       |
-| OUTPUT THIRD-ORDER INTERCEPT (IP3) | DC to 1.0GHz 1.0GHz to 2.0GHz 2.0GHz to 4.0GHz 4.0GHz to 6.0GHz |                | 31.5 30 27 24     |                   | dBm dBm dBm dBm   |
-| NOISE FIGURE                       | DC to 4GHz 4.0GHz to 6.0GHz                                     |                | 4.5 5             |                   | dB dB             |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| GAIN | DC to 1.0GHz 1.0GHz to 4.0GHz 4.0GHz to 6.0GHz | 14.0 13.0 12.5 | 16.0 15.0 14.5 |  | dB dB dB |
+| GAIN VARIATION OVER TEMPERATURE | DC to 2.0GHz 2.0GHz to 4.0GHz 4.0GHz to 6.0GHz |  | 0.004 0.007 0.012 | 0.007 0.012 0.016 | dB/°C dB/°C dB/°C |
+| RETURN LOSS INPUT AND OUTPUT | DC to 2.0GHz 2.0GHz to 5.0GHz 5.0GHz to 6.0GHz |  | 8 7 8 |  | dB dB dB |
+| REVERSE ISOLATION | DC to 6GHz |  | 20 |  | dB |
+| OUTPUT POWER FOR 1dB COMPRESSION | DC to 2.0GHz 2.0GHz to 4.0GHz 4.0GHz to 6.0GHz | 13.5 12.0 10.0 | 15.5 15.0 13.0 |  | dBm dBm dBm |
+| OUTPUT THIRD-ORDER INTERCEPT (IP3) | DC to 1.0GHz 1.0GHz to 2.0GHz 2.0GHz to 4.0GHz 4.0GHz to 6.0GHz |  | 31.5 30 27 24 |  | dBm dBm dBm dBm |
+| NOISE FIGURE | DC to 4GHz 4.0GHz to 6.0GHz |  | 4.5 5 |  | dB dB |
 
 ## PIN CONFIGURATION AND FUNCTION DESCRIPTIONS
 
@@ -61,19 +61,19 @@ Figure 2. Pin Configuration
 
 Table 2. Pin Function Descriptions
 
-| Pin Number   | Mnemonic   | Description                                                                          |
-|--------------|------------|--------------------------------------------------------------------------------------|
-| 1            | RFIN       | RF Input. The RFIN pin is DC-coupled. An off-chip DC blocking capacitor is required. |
-| 2, 4         | GND        | Ground. The GND pins and package bottom must be connected to RF and DC ground.       |
-| 3            | RFOUT      | RF Output and DC Bias for the Output Stage.                                          |
+| Pin Number | Mnemonic | Description |
+| - | - | - |
+| 1 | RFIN | RF Input. The RFIN pin is DC-coupled. An off-chip DC blocking capacitor is required. |
+| 2, 4 | GND | Ground. The GND pins and package bottom must be connected to RF and DC ground. |
+| 3 | RFOUT | RF Output and DC Bias for the Output Stage. |
 
 OUT
 
 ## OUTLINE DIMENSIONS
 
-| Package Drawing Option   | Package Type   | Package Description                     |
-|--------------------------|----------------|-----------------------------------------|
-| RK-3                     | SOT-89         | 3-Lead Small Outline Transistor Package |
+| Package Drawing Option | Package Type | Package Description |
+| - | - | - |
+| RK-3 | SOT-89 | 3-Lead Small Outline Transistor Package |
 
 For the latest package outline information and land patterns (footprints), go to Package Index.
 

@@ -38,18 +38,18 @@ The  HMC361S8G  &amp;  HMC361S8GE  are  low  noise Divide-by-2  Static  Dividers
 
 ## Electrical Specifications, T A = +25° C, 50 Ohm System, Vcc= 5V
 
-| Parameter                        | Conditions                  |   Min. |   Typ. |   Max. | Units   |
-|----------------------------------|-----------------------------|--------|--------|--------|---------|
-| Maximum Input Frequency          |                             |     10 |     11 |        | GHz     |
-| Minimum Input Frequency          | Sine Wave Input. [1]        |        |    0.2 |    0.5 | GHz     |
-| Input Power Range                | Fin = 1 to 8 GHz            |    -15 |        |    +10 | dBm     |
-|                                  | Fin = 8 to 10 GHz           |    -10 |        |     +2 | dBm     |
-| Output Power                     | Fin = 6 GHz                 |      0 |      3 |        | dBm     |
-|                                  | Fin = 10 GHz                |     -6 |        |        | dBm     |
-| Reverse Leakage                  | Both RF Outputs Terminated  |        |     45 |        | dB      |
-| SSB Phase Noise (100 kHz offset) | Pin = 0 dBm, Fin = 6 GHz    |        |   -148 |        | dBc/Hz  |
-| Output Transition Time           | Pin = 0 dBm, Fout = 882 MHz |        |    100 |        | ps      |
-| Supply Current (Icc)             |                             |        |     83 |        | mA      |
+| Parameter | Conditions | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - |
+| Maximum Input Frequency |  | 10 | 11 |  | GHz |
+| Minimum Input Frequency | Sine Wave Input. [1] |  | 0.2 | 0.5 | GHz |
+| Input Power Range | Fin = 1 to 8 GHz | -15 |  | +10 | dBm |
+|  | Fin = 8 to 10 GHz | -10 |  | +2 | dBm |
+| Output Power | Fin = 6 GHz | 0 | 3 |  | dBm |
+|  | Fin = 10 GHz | -6 |  |  | dBm |
+| Reverse Leakage | Both RF Outputs Terminated |  | 45 |  | dB |
+| SSB Phase Noise (100 kHz offset) | Pin = 0 dBm, Fin = 6 GHz |  | -148 |  | dBc/Hz |
+| Output Transition Time | Pin = 0 dBm, Fout = 882 MHz |  | 100 |  | ps |
+| Supply Current (Icc) |  |  | 83 |  | mA |
 
 v09.0421
 
@@ -107,15 +107,15 @@ DIVIDE-BY-2, DC - 10 GHz
 
 ## Absolute Maximum Ratings
 
-| RF Input (Vcc = +5V)                                         | +13 dBm                |
-|--------------------------------------------------------------|------------------------|
-| Vcc                                                          | +5.5V                  |
-| VLogic                                                       | Vcc -1.6V to Vcc -1.2V |
-| Junction Temperature (T J )                                  | 135 °C                 |
-| Continuous Pdiss (T = 85 °C) (derate 15.9 mW/°C above 85 °C) | 0.79W                  |
-| Thermal Resistance (R TH ) (junction to ground paddle)       | 63 °C/W                |
-| Storage Temperature                                          | -65 to +150 °C         |
-| Operating Temperature                                        | -40 to +85 °C          |
+| RF Input (Vcc = +5V) | +13 dBm |
+| - | - |
+| Vcc | +5.5V |
+| VLogic | Vcc -1.6V to Vcc -1.2V |
+| Junction Temperature (T J ) | 135 °C |
+| Continuous Pdiss (T = 85 °C) (derate 15.9 mW/°C above 85 °C) | 0.79W |
+| Thermal Resistance (R TH ) (junction to ground paddle) | 63 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -40 to +85 °C |
 
 ## Typical Supply Current vs. Vcc
 
@@ -125,11 +125,11 @@ ELECTROSTATIC SENSITIVE DEVICE OBSERVE HANDLING PRECAUTIONS
 
 Narrow Body, Low Stand-off
 
-| Vcc (V)              |   Icc (mA) |
-|----------------------|------------|
-| 4.75                 |         74 |
-| 5.0                  |         83 |
-| 5.25 Pad [SOIC_N_EP] |         89 |
+| Vcc (V) | Icc (mA) |
+| - | - |
+| 4.75 | 74 |
+| 5.0 | 83 |
+| 5.25 Pad [SOIC_N_EP] | 89 |
 
 (RD-8-3)
 
@@ -161,25 +161,25 @@ Dimensions shown in millimeters.
 
 ## Package Information
 
-| Part Number       | Package Body Material                              | Lead Finish   | MSL Rating   | Package Marking [3]   |
-|-------------------|----------------------------------------------------|---------------|--------------|-----------------------|
-| HMC361S8G         | Low Stress Injection Molded Plastic                | Sn/Pb Solder  | MSL1 [1]     | H361 XXXX             |
-| HMC361S8GE        | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2]     | H361 XXXX             |
-| HMC361S8GETR      | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2]     | H361 XXXX             |
-| HMC361S8GTR       | Low Stress Injection Molded Plastic                | Sn/Pb Solder  | MSL1 [1]     | H361 XXXX             |
-| 104631- HMC361S8G | Eval Board                                         |               |              |                       |
+| Part Number | Package Body Material | Lead Finish | MSL Rating | Package Marking [3] |
+| - | - | - | - | - |
+| HMC361S8G | Low Stress Injection Molded Plastic | Sn/Pb Solder | MSL1 [1] | H361 XXXX |
+| HMC361S8GE | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2] | H361 XXXX |
+| HMC361S8GETR | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2] | H361 XXXX |
+| HMC361S8GTR | Low Stress Injection Molded Plastic | Sn/Pb Solder | MSL1 [1] | H361 XXXX |
+| 104631- HMC361S8G | Eval Board |  |  |  |
 
 ## Pin Description
 
-| Pin Number   | Function   | Description                                                                                             | Interface Schematic   |
-|--------------|------------|---------------------------------------------------------------------------------------------------------|-----------------------|
-| 1            | OUT        | Divided output 180° out of phase with pin 3.                                                            |                       |
-| 2, 6         | N/C        | No connection. These pins must not be grounded.                                                         |                       |
-| 3            | OUT        | Divided Output.                                                                                         |                       |
-| 4            | VCC        | Supply voltage 5V ± 0.25V.                                                                              |                       |
-| 5            | IN         | RF Input must be DC blocked.                                                                            |                       |
-| 7            | IN         | RF Input 180° out of phase with pin 5 for differential operation. A/C ground for single ended operation |                       |
-| 8            | GND        | Ground Backside of package has exposed metal ground slug which must be connected to ground.             |                       |
+| Pin Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1 | OUT | Divided output 180° out of phase with pin 3. |  |
+| 2, 6 | N/C | No connection. These pins must not be grounded. |  |
+| 3 | OUT | Divided Output. |  |
+| 4 | VCC | Supply voltage 5V ± 0.25V. |  |
+| 5 | IN | RF Input must be DC blocked. |  |
+| 7 | IN | RF Input 180° out of phase with pin 5 for differential operation. A/C ground for single ended operation |  |
+| 8 | GND | Ground Backside of package has exposed metal ground slug which must be connected to ground. |  |
 
 v09.0421
 
@@ -199,14 +199,14 @@ DIVIDE-BY-2, DC - 10 GHz
 
 ## List of Materials for Evaluation PCB 104631  [1]
 
-| Item    | Description                        |
-|---------|------------------------------------|
-| J1 - J3 | PCB Mount SMA RF Connector         |
-| C1 - C4 | 100 pF Capacitor, 0402 Pkg.        |
-| C5      | 1000 pF Capacitor, 0603 Pkg.       |
-| C6      | 10 µF Tantalum Capacitor           |
-| U1      | HMC361S8G / HMC361S8GE Divide-by-2 |
-| PCB [2] | 104627 Eval Board                  |
+| Item | Description |
+| - | - |
+| J1 - J3 | PCB Mount SMA RF Connector |
+| C1 - C4 | 100 pF Capacitor, 0402 Pkg. |
+| C5 | 1000 pF Capacitor, 0603 Pkg. |
+| C6 | 10 µF Tantalum Capacitor |
+| U1 | HMC361S8G / HMC361S8GE Divide-by-2 |
+| PCB [2] | 104627 Eval Board |
 
 [2] Circuit Board Material: Rogers 4350
 

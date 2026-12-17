@@ -5,29 +5,29 @@ The MAX3890 evaluation kit (EV kit) is an assembled surface-mount demonstration 
 
 ## Component List
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                      |
-|--------------------------------|-------|--------------------------------------------------|
-| C1-C6, C10, C11, C13, C14, C15 |    11 | 0.1µF ±10%, 25V min ceramic capacitors           |
-| C7                             |     1 | 0.33µF ±10%, 16V min, X7R type ceramic capacitor |
-| C8, C9, R1, R2, R23, JU6-JU9   |     0 | Not installed                                    |
-| C12                            |     1 | 33µF capacitor Sprague 593D336X9020D             |
-| J1-J6                          |     6 | SMA connectors (edge mount)                      |
-| J7-J22, J24-J43                |    36 | SMB connectors (PC mount)                        |
-| J44, J45                       |     2 | SMA connectors (PC mount)                        |
-| J46, J47                       |     2 | Test points                                      |
-| JU1-JU5                        |     5 | 2-pin headers                                    |
-| L1-L4                          |     4 | 56nH inductors Coilcraft 0805CS-560XKBC          |
-| R3                             |     1 | 10k Ω ±5% resistor                               |
-| R4, R8, R12, R16               |     4 | 27 Ω ±5% resistors                               |
-| R5, R9, R13, R17               |     4 | 24 Ω ±5% resistors                               |
-| R6, R10, R14, R18              |     4 | 220 Ω ±5% resistors                              |
-| R7, R11, R15, R19              |     4 | 130 Ω ±5% resistors                              |
-| R20, R21                       |     2 | 4.99k Ω ±1% resistors                            |
-| R22                            |     1 | 20k Ω ±5% resistor                               |
-| U1                             |     1 | MAX3890 (64-pin TQFP-EP)                         |
-| None                           |     1 | MAX3890 PC board                                 |
-| None                           |     1 | MAX3890 data sheet                               |
-| None                           |     3 | Shunts for JU1-JU3                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6, C10, C11, C13, C14, C15 | 11 | 0.1µF ±10%, 25V min ceramic capacitors |
+| C7 | 1 | 0.33µF ±10%, 16V min, X7R type ceramic capacitor |
+| C8, C9, R1, R2, R23, JU6-JU9 | 0 | Not installed |
+| C12 | 1 | 33µF capacitor Sprague 593D336X9020D |
+| J1-J6 | 6 | SMA connectors (edge mount) |
+| J7-J22, J24-J43 | 36 | SMB connectors (PC mount) |
+| J44, J45 | 2 | SMA connectors (PC mount) |
+| J46, J47 | 2 | Test points |
+| JU1-JU5 | 5 | 2-pin headers |
+| L1-L4 | 4 | 56nH inductors Coilcraft 0805CS-560XKBC |
+| R3 | 1 | 10k Ω ±5% resistor |
+| R4, R8, R12, R16 | 4 | 27 Ω ±5% resistors |
+| R5, R9, R13, R17 | 4 | 24 Ω ±5% resistors |
+| R6, R10, R14, R18 | 4 | 220 Ω ±5% resistors |
+| R7, R11, R15, R19 | 4 | 130 Ω ±5% resistors |
+| R20, R21 | 2 | 4.99k Ω ±1% resistors |
+| R22 | 1 | 20k Ω ±5% resistor |
+| U1 | 1 | MAX3890 (64-pin TQFP-EP) |
+| None | 1 | MAX3890 PC board |
+| None | 1 | MAX3890 data sheet |
+| None | 3 | Shunts for JU1-JU3 |
 
 <!-- image -->
 
@@ -39,16 +39,16 @@ The MAX3890 evaluation kit (EV kit) is an assembled surface-mount demonstration 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3890EVKIT | -40°C to +85°C | 64 TQFP-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3890EVKIT | -40°C to +85°C | 64 TQFP-EP* |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Sprague    | 207-324-4140 | 603-224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Sprague | 207-324-4140 | 603-224-1430 |
 
 Note: Please indicate that you are using the MAX3890 when contacting these suppliers.
 
@@ -90,12 +90,12 @@ The exposed pad (EP) 64-pin TQFP incorporates features that provide a very low t
 
 ## Table 1. CLKSET Jumper Functions
 
-|   f RCLK (MHz) | JU3                | JU4                       | JU5                 |
-|----------------|--------------------|---------------------------|---------------------|
-|         155.52 | Shorted (to V CC ) | Open                      | Open                |
-|          77.76 | Open               | Open                      | Open                |
-|          51.84 | Open               | Shorted (20k Ω to ground) | Open                |
-|          38.88 | Open               | Open                      | Shorted (to ground) |
+| f RCLK (MHz) | JU3 | JU4 | JU5 |
+| - | - | - | - |
+| 155.52 | Shorted (to V CC ) | Open | Open |
+| 77.76 | Open | Open | Open |
+| 51.84 | Open | Shorted (20k Ω to ground) | Open |
+| 38.88 | Open | Open | Shorted (to ground) |
 
 <!-- image -->
 

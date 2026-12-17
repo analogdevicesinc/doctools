@@ -17,11 +17,11 @@ The  DS28E05  features  112  bytes  of  user  memory organized as seven pages of
 
 ## Table 1. Required Hardware for PC Evaluation
 
-| PART         |   QTY | DESCRIPTION                       |
-|--------------|-------|-----------------------------------|
-| DS9120P+     |     1 | EV board with RJ11 cable          |
-| DS9481R-3C7+ |     1 | 1-Wire USB adapter with USB cable |
-| DS28E05+     |     5 | in a TSOC package                 |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| DS9120P+ | 1 | EV board with RJ11 cable |
+| DS9481R-3C7+ | 1 | 1-Wire USB adapter with USB cable |
+| DS28E05+ | 5 | in a TSOC package |
 
 1-Wire is a registered trademark of Maxim Integrated Products, Inc. Windows, Widows Vista, and Windows XP are registered trademarks and registered service marks of Microsoft Corporation.
 
@@ -188,18 +188,18 @@ The Log group  box  consists  of  a  scrollable  output  field and  a Key to  ex
 
 ## Table 2. Log Key
 
-| KEY                   | DESCRIPTION                                                                                                                                                                                                                      |
-|-----------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RP                    | 1-Wire reset and presence pulse response. Color-coded blue for the reset pulse and red for the response.                                                                                                                         |
-| RN                    | 1-Wire reset and no-presence pulse response. Color-coded blue for the reset pulse and red for the response.                                                                                                                      |
-| <SP_ON>/<SP_OFF>      | 1-Wire strong pullup on/1-Wire strong pullup off. Strong pullup is used to provide additional current to the device during operations such as EEPROM write.                                                                      |
-| HH - write to device  | 1-Wire write from master to device represented by a pair of hex digits showing the byte that was transmitted. Valid for a line that does not begin with a comment symbol '//'. Color-coded blue.                                 |
-| [HH] - read to device | 1-Wire read from device represented by a pair of hex digits bounded by brackets '[ ]' showing the byte that was received. Valid for a line that does not begin with a comment symbol '//'. Color-coded red.                      |
-| B                     | 1-Wire write bit from master to device, represented by a single binary digit (1/0). Valid for a line that does not begin with a comment symbol '//'. Color-coded blue.                                                           |
-| [B]                   | 1-Wire read bit from master to device, represented by a single binary digit (1/0) bounded by brackets '[ ]' showing the bit that was received. Valid for a line that does not begin with a comment symbol '//'. Color-coded red. |
-| <<>>                  | Indicates an error with the error message between the '<< >>'. Color-coded purple.                                                                                                                                               |
-| <STD>/<OVR>           | Indicates 1-Wire line speed: <STD> for standard and <OVR> for overdrive. This symbol is logged before every 1-Wire reset pulse and when the speed changes as in an Overdrive Match command. Color-coded blue.                    |
-| // line comment       | Indicates a line that is not 1-Wire communication, but is instead commentary on the operation performed. Color-coded black.                                                                                                      |
+| KEY | DESCRIPTION |
+| - | - |
+| RP | 1-Wire reset and presence pulse response. Color-coded blue for the reset pulse and red for the response. |
+| RN | 1-Wire reset and no-presence pulse response. Color-coded blue for the reset pulse and red for the response. |
+| <SP_ON>/<SP_OFF> | 1-Wire strong pullup on/1-Wire strong pullup off. Strong pullup is used to provide additional current to the device during operations such as EEPROM write. |
+| HH - write to device | 1-Wire write from master to device represented by a pair of hex digits showing the byte that was transmitted. Valid for a line that does not begin with a comment symbol '//'. Color-coded blue. |
+| [HH] - read to device | 1-Wire read from device represented by a pair of hex digits bounded by brackets '[ ]' showing the byte that was received. Valid for a line that does not begin with a comment symbol '//'. Color-coded red. |
+| B | 1-Wire write bit from master to device, represented by a single binary digit (1/0). Valid for a line that does not begin with a comment symbol '//'. Color-coded blue. |
+| [B] | 1-Wire read bit from master to device, represented by a single binary digit (1/0) bounded by brackets '[ ]' showing the bit that was received. Valid for a line that does not begin with a comment symbol '//'. Color-coded red. |
+| <<>> | Indicates an error with the error message between the '<< >>'. Color-coded purple. |
+| <STD>/<OVR> | Indicates 1-Wire line speed: <STD> for standard and <OVR> for overdrive. This symbol is logged before every 1-Wire reset pulse and when the speed changes as in an Overdrive Match command. Color-coded blue. |
+| // line comment | Indicates a line that is not 1-Wire communication, but is instead commentary on the operation performed. Color-coded black. |
 
 │
 
@@ -254,8 +254,8 @@ Refer to the DS9481R-3C7 and DS9120P IC data sheets for detailed hardware descri
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28E05EVKIT# | EV Kit |
 
 #Denotes an RoHS-compliant device that may include lead(Pb), which is exempt under the RoHS requirements.
@@ -264,9 +264,9 @@ Refer to the DS9481R-3C7 and DS9120P IC data sheets for detailed hardware descri
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

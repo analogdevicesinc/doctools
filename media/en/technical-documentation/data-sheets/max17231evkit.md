@@ -55,13 +55,13 @@ The EV kit is fully assembled and tested. Follow the steps below to activate the
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER        | DEFAULT SHUNT POSITION   | FUNCTION                                            |
-|---------------|--------------------------|-----------------------------------------------------|
-| JU1, JU2      | Installed                | PGOOD_ pulls up to BIAS when OUT_ is in regulation. |
-| JU3           | Installed                | Preboost on-indicator enabled.                      |
-| JU5           | 1-4                      | Switches to EXTVCC. Internal regulator disabled.    |
-| JU6           | 1-2                      | Forced-PWM mode.                                    |
-| JU7, JU8, JU9 | 1-2                      | Buck outputs, preboost enabled.                     |
+| JUMPER | DEFAULT SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1, JU2 | Installed | PGOOD_ pulls up to BIAS when OUT_ is in regulation. |
+| JU3 | Installed | Preboost on-indicator enabled. |
+| JU5 | 1-4 | Switches to EXTVCC. Internal regulator disabled. |
+| JU6 | 1-2 | Forced-PWM mode. |
+| JU7, JU8, JU9 | 1-2 | Buck outputs, preboost enabled. |
 
 ## Detailed Description of Hardware
 
@@ -79,20 +79,20 @@ To  obtain  a  logic  signal,  pull  up  PGOOD\_  to  BIAS  by installing shunts
 
 ## Table 2. EXTVCC (JU5)
 
-| SHUNT POSITION   | EXTVCC PIN         | BIAS                                                |
-|------------------|--------------------|-----------------------------------------------------|
-| 1-2              | Connected to VOUT2 | Switches to EXTVCC. Internal regulator disabled.    |
-| 1-3              | Connected to PGND  | Internal regulator enabled to generate BIAS supply. |
-| 1-4*             | Connected to VOUT1 | Switches to EXTVCC. Internal regulator disabled.    |
+| SHUNT POSITION | EXTVCC PIN | BIAS |
+| - | - | - |
+| 1-2 | Connected to VOUT2 | Switches to EXTVCC. Internal regulator disabled. |
+| 1-3 | Connected to PGND | Internal regulator enabled to generate BIAS supply. |
+| 1-4* | Connected to VOUT1 | Switches to EXTVCC. Internal regulator disabled. |
 
 * Default configuration.
 
 ## Table 3. Mode of Operation (JU6)
 
-| SHUNT POSITION   | FSYNC PIN         | MODE            |
-|------------------|-------------------|-----------------|
-| 1-2*             | Connected to BIAS | Forced-PWM mode |
-| 2-3              | Connected toAGND  | Skip mode       |
+| SHUNT POSITION | FSYNC PIN | MODE |
+| - | - | - |
+| 1-2* | Connected to BIAS | Forced-PWM mode |
+| 2-3 | Connected toAGND | Skip mode |
 
 * Default configuration.
 
@@ -153,10 +153,10 @@ Contact  Technical  Support  at www.maximintegrated. com/support for any further
 
 ## Table 4. Enable Control (JU7, JU8, JU9)
 
-| SHUNT POSITION   | EN_ PIN           | CONTROLLER_   |
-|------------------|-------------------|---------------|
-| 1-2*             | Connected to VIN  | Enabled       |
-| 2-3              | Connected to PGND | Disabled      |
+| SHUNT POSITION | EN_ PIN | CONTROLLER_ |
+| - | - | - |
+| 1-2* | Connected to VIN | Enabled |
+| 2-3 | Connected to PGND | Disabled |
 
 * Default configuration.
 
@@ -164,17 +164,17 @@ Contact  Technical  Support  at www.maximintegrated. com/support for any further
 
 ## Component Suppliers
 
-| SUPPLIER                               | WEBSITE               |
-|----------------------------------------|-----------------------|
-| Fairchild Semiconductor                | www.fairchildsemi.com |
-| Murata Electronics North America, Inc. | www.murata.com        |
-| NXP Semiconductors                     | www.nxp.com           |
-| Panasonic Corp.                        | www.panasonic.com     |
-| Stackpole Electronics                  | www.seielect.com      |
-| TDK Corp.                              | www.component.tdk.com |
-| Taiyo Yuden                            | www.t-yuden.com       |
-| TT Electronics                         | www.ttelectronics.com |
-| Vishay                                 | www.vishay.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Fairchild Semiconductor | www.fairchildsemi.com |
+| Murata Electronics North America, Inc. | www.murata.com |
+| NXP Semiconductors | www.nxp.com |
+| Panasonic Corp. | www.panasonic.com |
+| Stackpole Electronics | www.seielect.com |
+| TDK Corp. | www.component.tdk.com |
+| Taiyo Yuden | www.t-yuden.com |
+| TT Electronics | www.ttelectronics.com |
+| Vishay | www.vishay.com |
 
 Note:
 
@@ -186,36 +186,36 @@ Evaluates: MAX17231, MAX17230
 
 ## MAX17231 EV Kit Bill of Materials
 
-| REF_DES                             |   QTY | DESCRIPTION                                                                                                      |
-|-------------------------------------|-------|------------------------------------------------------------------------------------------------------------------|
-| BSTON, FSYNC, PGOOD1, PGOOD2        |     4 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| C2-C4, C33, C41                     |     5 | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                      |
-| C5, C48-C51, C53-C55, C74           |     9 | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;AUTO                  |
-| C34, C35, C42, C43                  |     4 | CAPACITOR; SMT (1210); CERAMIC; 47UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R           |
-| C36, C44                            |     2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 4700PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R-                     |
-| C37                                 |     1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 22PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                         |
-| C39                                 |     1 | CAPACITOR; SMT (1206); CERAMIC CHIP; 6.8UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                       |
-| C40                                 |     1 | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                       |
-| C45                                 |     1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 10PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G                         |
-| C46                                 |     1 | CAPACITOR; SMT (CASE_F); ALUMINUM-ELECTROLYTIC; 150UF; 35V; TOL=20%; TG=- 55 DEGC TO +105 DEGC;AUTO              |
-| C47                                 |     1 | CAPACITOR; SMT (CASE_G); ALUMINUM-ELECTROLYTIC; 270UF; 35V; TOL=20%; TG=- 55 DEGC TO +105 DEGC;AUTO              |
-| C57                                 |     1 | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.022UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                     |
-| D1, D2                              |     2 | DIODE; SCH; SMT (SOD-128); PIV=40V; IF=5A                                                                        |
-| D7, D12                             |     2 | DIODE; SCH; SMT (SOT-23); PIV=30V; IF=0.2A                                                                       |
-| D16                                 |     1 | DIODE; SCH; SMT (SOT-1289); PIV=45V; IF=15A                                                                      |
-| JU1-JU3                             |     3 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                        |
-| JU5                                 |     1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                        |
-| JU6-JU9                             |     4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                        |
-| L4, L5                              |     2 | INDUCTOR; SMT; SHIELDED; 2.2UH; TOL=+/-20%; 9A                                                                   |
-| L6                                  |     1 | INDUCTOR; SMT; SHIELDED; 0.47UH; TOL=+/-20%; 17.5A                                                               |
-| Q8-Q11                              |     4 | TRAN; N-CHANNELPOWER TRENCH MOSFET; NCH; MLP8-EP; PD-(24W); I-(18A); V-(40V)                                     |
-| Q12                                 |     1 | TRAN; N-CHANNEL 40-V (D-S) MOSFET; NCH; SO-8; PD-(41.7W); I-(30A); V-(40V)                                       |
-| R1-R3                               |     3 | RESISTOR; 0603; 1K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                            |
-| R5, R52-R54, R61, R64-R66, R73, R82 |    10 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM                                                              |
-| R55, R67                            |     2 | RESISTOR; 2010; 0.012 OHM; 1%; 100PPM; 1W; THICK FILM                                                            |
-| R62                                 |     1 | RESISTOR, 0603, 22.1KOHMS, 1%,100PPM, 0.1W, THICK FILM                                                           |
-| R63                                 |     1 | RESISTOR; 0603; 1 OHM; 5%; 200PPM; 0.1W; THICK FILM                                                              |
-| R74                                 |     1 | RESISTOR; 0603; 14K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                            |
+| REF_DES | QTY | DESCRIPTION |
+| - | - | - |
+| BSTON, FSYNC, PGOOD1, PGOOD2 | 4 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| C2-C4, C33, C41 | 5 | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |
+| C5, C48-C51, C53-C55, C74 | 9 | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;AUTO |
+| C34, C35, C42, C43 | 4 | CAPACITOR; SMT (1210); CERAMIC; 47UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C36, C44 | 2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 4700PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R- |
+| C37 | 1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 22PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| C39 | 1 | CAPACITOR; SMT (1206); CERAMIC CHIP; 6.8UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C40 | 1 | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C45 | 1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 10PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| C46 | 1 | CAPACITOR; SMT (CASE_F); ALUMINUM-ELECTROLYTIC; 150UF; 35V; TOL=20%; TG=- 55 DEGC TO +105 DEGC;AUTO |
+| C47 | 1 | CAPACITOR; SMT (CASE_G); ALUMINUM-ELECTROLYTIC; 270UF; 35V; TOL=20%; TG=- 55 DEGC TO +105 DEGC;AUTO |
+| C57 | 1 | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.022UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| D1, D2 | 2 | DIODE; SCH; SMT (SOD-128); PIV=40V; IF=5A |
+| D7, D12 | 2 | DIODE; SCH; SMT (SOT-23); PIV=30V; IF=0.2A |
+| D16 | 1 | DIODE; SCH; SMT (SOT-1289); PIV=45V; IF=15A |
+| JU1-JU3 | 3 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| JU5 | 1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| JU6-JU9 | 4 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| L4, L5 | 2 | INDUCTOR; SMT; SHIELDED; 2.2UH; TOL=+/-20%; 9A |
+| L6 | 1 | INDUCTOR; SMT; SHIELDED; 0.47UH; TOL=+/-20%; 17.5A |
+| Q8-Q11 | 4 | TRAN; N-CHANNELPOWER TRENCH MOSFET; NCH; MLP8-EP; PD-(24W); I-(18A); V-(40V) |
+| Q12 | 1 | TRAN; N-CHANNEL 40-V (D-S) MOSFET; NCH; SO-8; PD-(41.7W); I-(30A); V-(40V) |
+| R1-R3 | 3 | RESISTOR; 0603; 1K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| R5, R52-R54, R61, R64-R66, R73, R82 | 10 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM |
+| R55, R67 | 2 | RESISTOR; 2010; 0.012 OHM; 1%; 100PPM; 1W; THICK FILM |
+| R62 | 1 | RESISTOR, 0603, 22.1KOHMS, 1%,100PPM, 0.1W, THICK FILM |
+| R63 | 1 | RESISTOR; 0603; 1 OHM; 5%; 200PPM; 0.1W; THICK FILM |
+| R74 | 1 | RESISTOR; 0603; 14K OHM; 1%; 100PPM; 0.1W; THICK FILM |
 
 │
 
@@ -223,30 +223,30 @@ Evaluates: MAX17231, MAX17230
 
 ## MAX17231 EV Kit Bill of Materials (Continued)
 
-| REF_DES                              |   QTY | DESCRIPTION                                                                                                        |
-|--------------------------------------|-------|--------------------------------------------------------------------------------------------------------------------|
-| R75                                  |     1 | RESISTOR; 0603; 15.4K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                            |
-| R76                                  |     1 | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM                                                                |
-| R77                                  |     1 | RESISTOR; 2728; 0.005 OHM; 1%; 25PPM; 4W; METAL FOIL                                                               |
-| R78                                  |     1 | RESISTOR; 0603; 140K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                             |
-| R79, R81                             |     2 | RESISTOR; 0603; 20K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                              |
-| R80                                  |     1 | RESISTOR; 0603; 133K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                            |
-| R95-R97                              |     3 | RESISTOR; 0603; 51.1K; 1%; 100PPM; 0.10W; THICK FILM                                                               |
-| SU1-SU8                              |     8 | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED            |
-| U1                                   |     1 | EVKIT PART-IC; 2MHZ; 36V; DUAL BUCK WITH PREBOOSTAND 20UA QUIESCENT CURRENT; TQFN40-EP                             |
-| X1                                   |     1 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN                                                            |
-| X4                                   |     1 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN                                                            |
-| X5, X9, X11                          |     3 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN                                                            |
-| X6                                   |     1 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| X8                                   |     1 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN                                                            |
-| X10                                  |     1 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN                                                            |
-| X22                                  |     1 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN                                                            |
-| C1, C6-C10, C56, C60, C61            |     0 | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                           |
-| L1                                   |     0 | PACKAGE OUTLINE 1806 INDUCTOR                                                                                      |
-| VIN, PGND, VBAT, VBATF, VOUT1, VOUT2 |     0 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                           |
-| R4, R58, R59, R70, R71               |     0 | PACKAGE OUTLINE 0603 RESISTOR                                                                                      |
-| X3, X7                               |     0 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                           |
-| PCB                                  |     1 | PCB Board:MAX17231 EVALUATION KIT                                                                                  |
+| REF_DES | QTY | DESCRIPTION |
+| - | - | - |
+| R75 | 1 | RESISTOR; 0603; 15.4K OHM; 1%; 100PPM; 0.1W; THICK FILM |
+| R76 | 1 | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM |
+| R77 | 1 | RESISTOR; 2728; 0.005 OHM; 1%; 25PPM; 4W; METAL FOIL |
+| R78 | 1 | RESISTOR; 0603; 140K OHM; 1%; 100PPM; 0.1W; THICK FILM |
+| R79, R81 | 2 | RESISTOR; 0603; 20K OHM; 1%; 100PPM; 0.1W; THICK FILM |
+| R80 | 1 | RESISTOR; 0603; 133K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| R95-R97 | 3 | RESISTOR; 0603; 51.1K; 1%; 100PPM; 0.10W; THICK FILM |
+| SU1-SU8 | 8 | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| U1 | 1 | EVKIT PART-IC; 2MHZ; 36V; DUAL BUCK WITH PREBOOSTAND 20UA QUIESCENT CURRENT; TQFN40-EP |
+| X1 | 1 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN |
+| X4 | 1 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN |
+| X5, X9, X11 | 3 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN |
+| X6 | 1 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| X8 | 1 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN |
+| X10 | 1 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN |
+| X22 | 1 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN |
+| C1, C6-C10, C56, C60, C61 | 0 | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| L1 | 0 | PACKAGE OUTLINE 1806 INDUCTOR |
+| VIN, PGND, VBAT, VBATF, VOUT1, VOUT2 | 0 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| R4, R58, R59, R70, R71 | 0 | PACKAGE OUTLINE 0603 RESISTOR |
+| X3, X7 | 0 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| PCB | 1 | PCB Board:MAX17231 EVALUATION KIT |
 
 │
 
@@ -292,17 +292,17 @@ MAX17231 EV Kit-Bottom
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17231EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

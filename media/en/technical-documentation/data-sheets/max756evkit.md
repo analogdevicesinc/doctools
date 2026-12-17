@@ -26,9 +26,9 @@ EV Kit
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX756EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX756EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## Quick Reference
 
@@ -49,18 +49,18 @@ The MAX756 EV kit is a fully assembled and tested surface-mount board.  Follow t
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                                                |
-|--------------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| C1                 |     1 | 0.1µF, 50V ceramic capacitor                                                                                                               |
-| C2, C3             |     2 | 100µF, 10V, low-ESR tantalum capacitors; Sprague 595D107X0010D7                                                                            |
-| R1, R2, R3, R4, R5 |     0 | Open                                                                                                                                       |
-| L1                 |     1 | 22µH power inductor; Sumida CD54-220, CoilCraft DT3316-223, Coiltronix CTX-20, Murata Erie LQH4N150K0M00 (lower-current 30mA applications) |
-| D1                 |     1 | 1A, 20V Schottky diode (1N5817) Nihon EC15QS02L, Motorola MBRS130T3 Collmer SE014, SE024                                                   |
-| U1                 |     1 | MAX756CSA (8-pin SO)                                                                                                                       |
-| None               |     2 | 3-pin headers                                                                                                                              |
-| None               |     2 | Shunts                                                                                                                                     |
-| None               |     1 | 2.00" x 2.00" PC board                                                                                                                     |
-| None               |     1 | MAX756 data sheet                                                                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF, 50V ceramic capacitor |
+| C2, C3 | 2 | 100µF, 10V, low-ESR tantalum capacitors; Sprague 595D107X0010D7 |
+| R1, R2, R3, R4, R5 | 0 | Open |
+| L1 | 1 | 22µH power inductor; Sumida CD54-220, CoilCraft DT3316-223, Coiltronix CTX-20, Murata Erie LQH4N150K0M00 (lower-current 30mA applications) |
+| D1 | 1 | 1A, 20V Schottky diode (1N5817) Nihon EC15QS02L, Motorola MBRS130T3 Collmer SE014, SE024 |
+| U1 | 1 | MAX756CSA (8-pin SO) |
+| None | 2 | 3-pin headers |
+| None | 2 | Shunts |
+| None | 1 | 2.00" x 2.00" PC board |
+| None | 1 | MAX756 data sheet |
 
 Refer to MAX756/MAX757 data sheet for component suppliers' phone numbers.
 
@@ -100,12 +100,12 @@ The MAX756 has an additional comparator useful for monitoring the input source's
 
 ## Table 1.  Jumper Selection
 
-| J1 Shunt Location   | J2 Shunt Location   | SHDN Pin Connection   | 3V/ Pin Connection   | MAX756 Output   |
-|---------------------|---------------------|-----------------------|----------------------|-----------------|
-| 1 & 2               | 1 & 2               | VOUT                  | GND                  | 5.0V            |
-| 1 & 2               | 2 & 3               | VOUT                  | VOUT                 | 3.3V            |
-| 2 & 3               | 1 & 2               | GND                   | GND                  | VIN -0.3V       |
-| 2 & 3               | 2 & 3               | GND                   | VOUT                 | VIN -0.3V       |
+| J1 Shunt Location | J2 Shunt Location | SHDN Pin Connection | 3V/ Pin Connection | MAX756 Output |
+| - | - | - | - | - |
+| 1 & 2 | 1 & 2 | VOUT | GND | 5.0V |
+| 1 & 2 | 2 & 3 | VOUT | VOUT | 3.3V |
+| 2 & 3 | 1 & 2 | GND | GND | VIN -0.3V |
+| 2 & 3 | 2 & 3 | GND | VOUT | VIN -0.3V |
 
 <!-- image -->
 

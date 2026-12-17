@@ -7,25 +7,25 @@ The MAX9986A evaluation kit (EV kit) simplifies the evaluation of the MAX9986A 8
 
 This document provides a list of test equipment required to evaluate the device, a straightforward test procedure to  verify  functionality,  a  description  of  the  EV  kit  circuit, the circuit schematic, a bill of materials (BOM) for the kit, and artwork for each layer of the PCB.
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                             |
-|-------------------------------|-------|-------------------------------------------------------------------------|
-| C1                            |     1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J        |
-| C2, C4, C7, C8, C10, C11, C12 |     7 | 82pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H820J       |
-| C3, C5, C6, C9, C13, C14      |     6 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K    |
-| C15                           |     1 | 220pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H221J       |
-| J1- J4                        |     4 | PCB edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J |
+| C2, C4, C7, C8, C10, C11, C12 | 7 | 82pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H820J |
+| C3, C5, C6, C9, C13, C14 | 6 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C15 | 1 | 220pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H221J |
+| J1- J4 | 4 | PCB edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| L1, L2        |     2 | 330nH ±5% wire-wound inductors (0805) Coilcraft 0805CS-331XJBC |
-| L3 †          |     1 | 30nH ±5% wire-wound inductor (0603) Coilcraft 0603CS-30NXJBC   |
-| R1            |     1 | 953 Ω ±1% resistor (0603) Any                                  |
-| R2            |     1 | 619 Ω ±1% resistor (0603) Any                                  |
-| R3            |     1 | 0 Ω resistor (1206) Any                                        |
-| R4            |     1 | 47k Ω ± 5% resistor (0603)                                     |
-| T1            |     1 | 4:1 transformer (200:50) Mini-Circuits TC4-1W-7A               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 330nH ±5% wire-wound inductors (0805) Coilcraft 0805CS-331XJBC |
+| L3 † | 1 | 30nH ±5% wire-wound inductor (0603) Coilcraft 0603CS-30NXJBC |
+| R1 | 1 | 953 Ω ±1% resistor (0603) Any |
+| R2 | 1 | 619 Ω ±1% resistor (0603) Any |
+| R3 | 1 | 0 Ω resistor (1206) Any |
+| R4 | 1 | 47k Ω ± 5% resistor (0603) |
+| T1 | 1 | 4:1 transformer (200:50) Mini-Circuits TC4-1W-7A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -47,32 +47,32 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP RANGE             | IC PACKAGE      |
-|---------------|------------------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9986AEVKIT | T C = -40°C to +85°C** | 20 Thin QFN-EP* |
 
 ## MAX9986A Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                                                                               |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TP1           |     1 | Large test point for 0.062in PCB (red) Mouser 151-107-RC or equivalent                                                                                                                                                    |
-| TP2           |     1 | Large test point for 0.062in PCB (black) Mouser 151-103-RC or equivalent                                                                                                                                                  |
-| TP3           |     1 | Large test point for 0.062in PCB (white) Mouser 151-101-RC or equivalent                                                                                                                                                  |
-| U1            |     1 | Active mixer IC (5mm x 5mm, 20-pin QFN, EP) Maxim MAX9986AETP+ NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE PCB TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TP1 | 1 | Large test point for 0.062in PCB (red) Mouser 151-107-RC or equivalent |
+| TP2 | 1 | Large test point for 0.062in PCB (black) Mouser 151-103-RC or equivalent |
+| TP3 | 1 | Large test point for 0.062in PCB (white) Mouser 151-101-RC or equivalent |
+| U1 | 1 | Active mixer IC (5mm x 5mm, 20-pin QFN, EP) Maxim MAX9986AETP+ NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE PCB TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
 
 + Denotes lead-free package.
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | WEBSITE                   |
-|---------------|--------------|---------------------------|
-| Coilcraft     | 800-322-2645 | www.coilcraft.com         |
-| Digi-Key      | 800-344-4539 | www.digikey.com           |
-| Johnson       | 507-833-8822 | www.johnsoncomponents.com |
-| Mini-Circuits | 718-934-4500 | www.minicircuits.com      |
-| Murata        | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 800-322-2645 | www.coilcraft.com |
+| Digi-Key | 800-344-4539 | www.digikey.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX9986A when contacting these component suppliers.
 

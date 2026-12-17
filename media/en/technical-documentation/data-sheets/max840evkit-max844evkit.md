@@ -20,25 +20,25 @@ The MAX840 evaluation kit (EV kit) is a fully assembled and tested surface-mount
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 0.22µF ceramic capacitors Vitramon VJ1206Y224KXX Murata GRM42-6X7R224M025         |
-| C4            |     1 | 4.7µF, 16V low-ESR tantalum capacitor, Sprague 595D475X0016A Matsuo 267E 2002 475 |
-| R1, R2        |     0 | Open                                                                              |
-| J1            |     1 | 3-pin header                                                                      |
-| J3            |     1 | Scope probe connector, Specialty Connectors 33JR135-1                             |
-| U1            |     1 | Maxim MAX840ISA 8-pin SO                                                          |
-| None          |     1 | Shunt                                                                             |
-| None          |     1 | Printed circuit board                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 0.22µF ceramic capacitors Vitramon VJ1206Y224KXX Murata GRM42-6X7R224M025 |
+| C4 | 1 | 4.7µF, 16V low-ESR tantalum capacitor, Sprague 595D475X0016A Matsuo 267E 2002 475 |
+| R1, R2 | 0 | Open |
+| J1 | 1 | 3-pin header |
+| J3 | 1 | Scope probe connector, Specialty Connectors 33JR135-1 |
+| U1 | 1 | Maxim MAX840ISA 8-pin SO |
+| None | 1 | Shunt |
+| None | 1 | Printed circuit board |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER             | PHONE          | FAX            |
-|----------------------|----------------|----------------|
-| Matsuo               | (714) 969-2491 | (714) 960-6492 |
-| Murata-Erie          | (814) 237-1431 | (814) 238-0490 |
-| Sprague              | (603) 224-1961 | (603) 224-1430 |
-| Vishay/Vitramon      | (203) 268-6261 | (203) 452-5670 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Matsuo | (714) 969-2491 | (714) 960-6492 |
+| Murata-Erie | (814) 237-1431 | (814) 238-0490 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 | Specialty Connectors | (317) 738-2800 | (317) 738-2858 |
 
 <!-- image -->
@@ -86,11 +86,11 @@ For example, if R1 = R2, then VOUT = -VCTRL. The maximum  | VOUT | will be at le
 
 Figure 3.  MAX840 EV Kit Component Placement GuideSolder Side (not shown to scale)
 
-| SHUNT POSITION   | PIN 4 CONNECTION   | MAX840 FUNCTION                                                 |
-|------------------|--------------------|-----------------------------------------------------------------|
-| 1 & 2            | V IN               | S - H - D - N - high, device enabled                            |
-| 2 & 3            | GND                | S - H - D - N - low, device disabled                            |
-| Open             | Connected to pad   | Pin 4 is driven by user signal connected to S - H - D - N - pad |
+| SHUNT POSITION | PIN 4 CONNECTION | MAX840 FUNCTION |
+| - | - | - |
+| 1 & 2 | V IN | S - H - D - N - high, device enabled |
+| 2 & 3 | GND | S - H - D - N - low, device disabled |
+| Open | Connected to pad | Pin 4 is driven by user signal connected to S - H - D - N - pad |
 
 <!-- image -->
 

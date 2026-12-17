@@ -5,14 +5,14 @@
 
 The MAX8568A evaluation kit (EV kit) is a fully assembled and tested circuit board that evaluates the MAX8568A and MAX8568B complete backup-management ICs for lithium and NiMH batteries. The MAX8568A EV kit can charge both NiMH and rechargeable lithium battery types; the EV kit default setting is for NiMH charging. Two on-board p-channel MOSFETs allow the evaluation of backup switchover from the primary source. Low-voltage backup cells can be stepped up by the on-chip synchronous-rectified step-up DC-DC converter, which has a default setting of 3.3V on the EV kit and is capable of 50mA output current. A secondary output provided by an on-chip LDO has a 2.5V output voltage for the MAX8568A and is capable of providing 10mA output current. When the main battery is connected, these two voltages are typically provided by a MAX1586/MAX1587 multi-output complete system power supply. The MAX8568A EV kit can also evaluate the MAX8568B. To evaluate the MAX8568B, order a free sample along with this EV kit.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1, C4        |     2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
-| C2, C3        |     2 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM219R60J106K  |
-| C5            |     1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J224K |
-| JU1           |     1 | 3-pin header                                                         |
-| L1            |     1 | 10µH inductor Murata LQH32CN100K53                                   |
-| Q1, Q2        |     2 | -12V, 50m Ω (max), SOT23 Fairchild Semiconductor FDN306P             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475K |
+| C2, C3 | 2 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM219R60J106K |
+| C5 | 1 | 0.22µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J224K |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 10µH inductor Murata LQH32CN100K53 |
+| Q1, Q2 | 2 | -12V, 50m Ω (max), SOT23 Fairchild Semiconductor FDN306P |
 
 ## Features
 
@@ -26,33 +26,33 @@ The MAX8568A evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE            |
-|---------------|--------------|-----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8568AEVKIT | 0°C to +70°C | 16 Thin QFN 3mm x 3mm |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                 |
-|---------------|-------|-----------------------------|
-| R1            |     0 | Open, resistor (0402)       |
-| R2, R7        |     2 | 0 Ω resistors (0402)        |
-| R3, R4        |     2 | 100k Ω ±1% resistors (0402) |
-| R5            |     1 | 169k Ω ±1% resistor (0402)  |
-| R6            |     1 | 49.9k Ω ±1% resistor (0402) |
-| R8            |     1 | 1.2M Ω ±5% resistor (0402)  |
-| R9            |     1 | 357k Ω ±1% resistor (0402)  |
-| R10           |     1 | 1M Ω ±1% resistor (0402)    |
-| U1            |     1 | MAX8568A                    |
-| None          |     1 | Shunts                      |
-| None          |     1 | MAX8568A PC board           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 0 | Open, resistor (0402) |
+| R2, R7 | 2 | 0 Ω resistors (0402) |
+| R3, R4 | 2 | 100k Ω ±1% resistors (0402) |
+| R5 | 1 | 169k Ω ±1% resistor (0402) |
+| R6 | 1 | 49.9k Ω ±1% resistor (0402) |
+| R8 | 1 | 1.2M Ω ±5% resistor (0402) |
+| R9 | 1 | 357k Ω ±1% resistor (0402) |
+| R10 | 1 | 1M Ω ±1% resistor (0402) |
+| U1 | 1 | MAX8568A |
+| None | 1 | Shunts |
+| None | 1 | MAX8568A PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                | COMPONENT           | PHONE        | WEBSITE               |
-|-------------------------|---------------------|--------------|-----------------------|
-| Fairchild Semiconductor | MOSFET              | 972-910-8000 | www.fairchildsemi.com |
-| Kamaya                  | Resistors           | 260-489-1533 | www.kamaya.com        |
-| Murata                  | Capacitor, Inductor | 814-237-1431 | www.murata.com        |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Fairchild Semiconductor | MOSFET | 972-910-8000 | www.fairchildsemi.com |
+| Kamaya | Resistors | 260-489-1533 | www.kamaya.com |
+| Murata | Capacitor, Inductor | 814-237-1431 | www.murata.com |
 
 Note:
 

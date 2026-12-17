@@ -64,62 +64,62 @@ Ordering Information appears at end of data sheet.
 
 ## 16-Bit Microcontroller with Infrared Module
 
-| TABLE OF CONTENTS                                                                            | TABLE OF CONTENTS   |
-|----------------------------------------------------------------------------------------------|---------------------|
-| General Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . 1                 |
-| Applications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   | . 1                 |
-| Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1                 |
-| Block Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      | . 1                 |
-| Absolute Maximum Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . .               | . 4                 |
-| Recommended Operating Conditions . . . . . . . . . . . . . . . . . . .                       | . 4                 |
-| Pin Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      | . 7                 |
-| Pin Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .    | . 7                 |
-| Detailed Description. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . 9                 |
-| Microprocessor. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      | . 9                 |
-| Memory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   | 10                  |
-| Stack Memory. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .            | .10                 |
-| Utility ROM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | .10                 |
-| Watchdog Timer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       | 10                  |
-| IR Carrier Generation and Modulation Timer . . . . . . . . . . . . . .                       | 11                  |
-| Carrier Generation Module . . . . . . . . . . . . . . . . . . . . . . . . .                  | . 11                |
-| IR Transmission . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          | . 11                |
-| IR Receive. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | .13                 |
-| Carrier Burst-Count Mode. . . . . . . . . . . . . . . . . . . . . . . . . .                  | .13                 |
-| 16-Bit Timers/Counters. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          | 14                  |
-| USART . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .  | 15                  |
-| General-Purpose I/O . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          | 15                  |
-| On-Chip Oscillator . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       | 15                  |
-| Operating Modes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | 15                  |
-| Power-Fail Detection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .             | .16                 |
-| Applications Information. . . . . . . . . . . . . . . . . . . . . . . . . . . . . .          | 20                  |
-| Grounds and Bypassing . . . . . . . . . . . . . . . . . . . . . . . . . . .                  | .20                 |
-| Additional Documentation . . . . . . . . . . . . . . . . . . . . . . . . . . . .             | 20                  |
-| Deviations from the MAXQ610 User's Guide for the MAXQ614.                                    | .21                 |
-| Development and Technical Support. . . . . . . . . . . . . . . . . . . .                     | 21                  |
-| Ordering Information/Selector Guide . . . . . . . . . . . . . . . . . . . .                  | 21                  |
-| Package Information. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         | 21                  |
-| Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     | 22                  |
+| TABLE OF CONTENTS | TABLE OF CONTENTS |
+| - | - |
+| General Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| Applications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| Block Diagram . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| Absolute Maximum Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 4 |
+| Recommended Operating Conditions . . . . . . . . . . . . . . . . . . . | . 4 |
+| Pin Configuration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 7 |
+| Pin Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 7 |
+| Detailed Description. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 9 |
+| Microprocessor. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 9 |
+| Memory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+| Stack Memory. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .10 |
+| Utility ROM . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .10 |
+| Watchdog Timer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 10 |
+| IR Carrier Generation and Modulation Timer . . . . . . . . . . . . . . | 11 |
+| Carrier Generation Module . . . . . . . . . . . . . . . . . . . . . . . . . | . 11 |
+| IR Transmission . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 11 |
+| IR Receive. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .13 |
+| Carrier Burst-Count Mode. . . . . . . . . . . . . . . . . . . . . . . . . . | .13 |
+| 16-Bit Timers/Counters. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 14 |
+| USART . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 15 |
+| General-Purpose I/O . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 15 |
+| On-Chip Oscillator . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 15 |
+| Operating Modes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 15 |
+| Power-Fail Detection . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | .16 |
+| Applications Information. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 20 |
+| Grounds and Bypassing . . . . . . . . . . . . . . . . . . . . . . . . . . . | .20 |
+| Additional Documentation . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 20 |
+| Deviations from the MAXQ610 User's Guide for the MAXQ614. | .21 |
+| Development and Technical Support. . . . . . . . . . . . . . . . . . . . | 21 |
+| Ordering Information/Selector Guide . . . . . . . . . . . . . . . . . . . . | 21 |
+| Package Information. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 21 |
+| Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 22 |
 
 ## MAXQ614
 
 ## 16-Bit Microcontroller with Infrared Module
 
-| LIST OF FIGURES                                                                                                       | LIST OF FIGURES   |
-|-----------------------------------------------------------------------------------------------------------------------|-------------------|
-| Figure 1. IR Transmit Frequency Shifting Example (IRCFME = 0) . . . . . . . . . . . . . .                             | . 12              |
-| Figure 2. IR Transmit Carrier Generation and Carrier Modulator Control. . . . . . . . .                               | . 12              |
-| Figure 3. IR Capture. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 13              |
-| Figure 4. Receive Burst-Count Example . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .               | . 14              |
-| Figure 5. On-Chip Oscillator. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .     | . 15              |
-| Figure 6. Power-Fail Detection During Normal Operation . . . . . . . . . . . . . . . . . . . .                        | . 16              |
-| Figure 7. Stop Mode Power-Fail Detection States with Power-Fail Monitor Enabled                                       | . 18              |
-| Figure 8. Stop Mode Power-Fail Detection with Power-Fail Monitor Disabled. . . . .                                    | . 19              |
-| LIST OF TABLES                                                                                                        | LIST OF TABLES    |
-| Table 1. Watchdog Interrupt Timeout (Sysclk = 12MHz, CD[1:0] = 00). . . . . . . . . .                                 | . 10              |
-| Table 2. USART Mode Details . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .         | . 15              |
-| Table 3. Power-Fail Detection States During Normal Operation . . . . . . . . . . . . . . .                            | . 17              |
-| Table 4. Stop Mode Power-Fail Detection States with Power-Fail Monitor Enabled.                                       | . 18              |
-| Table 5. Stop Mode Power-Fail Detection States with Power-Fail Monitor Disabled                                       | . 19              |
+| LIST OF FIGURES | LIST OF FIGURES |
+| - | - |
+| Figure 1. IR Transmit Frequency Shifting Example (IRCFME = 0) . . . . . . . . . . . . . . | . 12 |
+| Figure 2. IR Transmit Carrier Generation and Carrier Modulator Control. . . . . . . . . | . 12 |
+| Figure 3. IR Capture. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 13 |
+| Figure 4. Receive Burst-Count Example . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 14 |
+| Figure 5. On-Chip Oscillator. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 15 |
+| Figure 6. Power-Fail Detection During Normal Operation . . . . . . . . . . . . . . . . . . . . | . 16 |
+| Figure 7. Stop Mode Power-Fail Detection States with Power-Fail Monitor Enabled | . 18 |
+| Figure 8. Stop Mode Power-Fail Detection with Power-Fail Monitor Disabled. . . . . | . 19 |
+| LIST OF TABLES | LIST OF TABLES |
+| Table 1. Watchdog Interrupt Timeout (Sysclk = 12MHz, CD[1:0] = 00). . . . . . . . . . | . 10 |
+| Table 2. USART Mode Details . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 15 |
+| Table 3. Power-Fail Detection States During Normal Operation . . . . . . . . . . . . . . . | . 17 |
+| Table 4. Stop Mode Power-Fail Detection States with Power-Fail Monitor Enabled. | . 18 |
+| Table 5. Stop Mode Power-Fail Detection States with Power-Fail Monitor Disabled | . 19 |
 
 ## MAXQ614
 
@@ -151,31 +151,31 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V DD  = V RST  to 3.6V, T A  = -20 N C to +70 N C, unless otherwise noted.) (Note 1)
 
-| PARAMETER                                                    | SYMBOL     | CONDITIONS               |                      | MIN        | TYP                                              | MAX        | UNITS   |
-|--------------------------------------------------------------|------------|--------------------------|----------------------|------------|--------------------------------------------------|------------|---------|
-| Supply Voltage                                               | V DD       |                          |                      | V RST      |                                                  | 3.6        | V       |
-| 1.8V Internal Regulator                                      | V REG18    |                          |                      | 1.62       | 1.8                                              | 1.98       | V       |
-| Power-Fail Warning Voltage for Supply                        | V PFW      | Monitors V DD (Note      | 2)                   | 1.75       | 1.8                                              | 1.85       | V       |
-| Power-Fail Reset Voltage                                     | V RST      | Monitors V DD (Note      | 3)                   | 1.64       | 1.67                                             | 1.70       | V       |
-| POR Voltage                                                  | V POR      | Monitors V DD            |                      | 1.0        |                                                  | 1.42       | V       |
-| RAM Data-Retention Voltage                                   |            |                          |                      |            | 1.0                                              |            | V       |
-| Active Current                                               | I DD_1     | Sysclk = 12MHz           | (Note 5)             |            | 2.5                                              | 3.75       | mA      |
-| Stop-Mode Current                                            | I          | Power-fail off           | T A = +25 N C        |            | 0.15                                             | 2.0        | F A     |
-| Stop-Mode Current                                            | S1         |                          | T A = 0 ° C +70 N C  |            | 0.15                                             | 8          |         |
-| Stop-Mode Current                                            |            |                          | T A = +25 N C        |            | 22                                               | 31         |         |
-| Stop-Mode Current                                            | I S2       | Power-fail on            | T A = 0 ° C to +70 N |            | 27.6                                             | 38         |         |
-| Current Consumption During Power-Fail                        | I PFR      | (Note 6)                 |                      |            | [(3 x I S2 ) + ((PCI - 3) x (I S1 I NANO ))]/PCI | +          | F A     |
-| Power Consumption During POR                                 | I POR      | (Note 7)                 |                      |            | 100                                              |            | nA      |
-| Stop-Mode Resume Time                                        | t ON       |                          |                      | 375        | + (8192 x t                                      | HFXIN)     | F s     |
-| Power-Fail Monitor Startup Time                              | t PFM_ON   | (Note 4)                 |                      |            | 150                                              |            | F s     |
-| Power-Fail Warning Detection Time                            | t PFW      | (Note 8)                 |                      |            | 10                                               |            | F s     |
-| Input Low Voltage for IRTX, IRRX, RESET , and All Port Pins  | V IL       |                          |                      | V GND      |                                                  | 0.3 x V DD | V       |
-| Input High Voltage for IRTX, IRRX, RESET , and All Port Pins | V IH       |                          |                      | 0.7 x V DD |                                                  | V DD       | V       |
-| Input Hysteresis (Schmitt)                                   | V IHYS     | V DD = 3.3V, T A = +25 N | C                    |            | 300                                              |            | mV      |
-| Input Low Voltage for HFXIN                                  | V IL_HFXIN |                          |                      | V GND      |                                                  | 0.3 x V DD | V       |
-| Input High Voltage for HFXIN                                 | V IH_HFXIN |                          |                      | 0.7 x V DD |                                                  | V DD       | V       |
-| IRRX Input Filter Pulse-Width Reject                         | t IRRX_R   |                          |                      |            |                                                  | 50         | ns      |
-| IRRX Input Filter Pulse-Width Accept                         | t IRRX_A   |                          |                      | 300        |                                                  |            | ns      |
+| PARAMETER | SYMBOL | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Supply Voltage | V DD |  |  | V RST |  | 3.6 | V |
+| 1.8V Internal Regulator | V REG18 |  |  | 1.62 | 1.8 | 1.98 | V |
+| Power-Fail Warning Voltage for Supply | V PFW | Monitors V DD (Note | 2) | 1.75 | 1.8 | 1.85 | V |
+| Power-Fail Reset Voltage | V RST | Monitors V DD (Note | 3) | 1.64 | 1.67 | 1.70 | V |
+| POR Voltage | V POR | Monitors V DD |  | 1.0 |  | 1.42 | V |
+| RAM Data-Retention Voltage |  |  |  |  | 1.0 |  | V |
+| Active Current | I DD_1 | Sysclk = 12MHz | (Note 5) |  | 2.5 | 3.75 | mA |
+| Stop-Mode Current | I | Power-fail off | T A = +25 N C |  | 0.15 | 2.0 | F A |
+| Stop-Mode Current | S1 |  | T A = 0 ° C +70 N C |  | 0.15 | 8 |  |
+| Stop-Mode Current |  |  | T A = +25 N C |  | 22 | 31 |  |
+| Stop-Mode Current | I S2 | Power-fail on | T A = 0 ° C to +70 N |  | 27.6 | 38 |  |
+| Current Consumption During Power-Fail | I PFR | (Note 6) |  |  | [(3 x I S2 ) + ((PCI - 3) x (I S1 I NANO ))]/PCI | + | F A |
+| Power Consumption During POR | I POR | (Note 7) |  |  | 100 |  | nA |
+| Stop-Mode Resume Time | t ON |  |  | 375 | + (8192 x t | HFXIN) | F s |
+| Power-Fail Monitor Startup Time | t PFM_ON | (Note 4) |  |  | 150 |  | F s |
+| Power-Fail Warning Detection Time | t PFW | (Note 8) |  |  | 10 |  | F s |
+| Input Low Voltage for IRTX, IRRX, RESET , and All Port Pins | V IL |  |  | V GND |  | 0.3 x V DD | V |
+| Input High Voltage for IRTX, IRRX, RESET , and All Port Pins | V IH |  |  | 0.7 x V DD |  | V DD | V |
+| Input Hysteresis (Schmitt) | V IHYS | V DD = 3.3V, T A = +25 N | C |  | 300 |  | mV |
+| Input Low Voltage for HFXIN | V IL_HFXIN |  |  | V GND |  | 0.3 x V DD | V |
+| Input High Voltage for HFXIN | V IH_HFXIN |  |  | 0.7 x V DD |  | V DD | V |
+| IRRX Input Filter Pulse-Width Reject | t IRRX_R |  |  |  |  | 50 | ns |
+| IRRX Input Filter Pulse-Width Accept | t IRRX_A |  |  | 300 |  |  | ns |
 
 ## MAXQ614
 
@@ -187,38 +187,38 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 <!-- image -->
 
-| PARAMETER                                               | SYMBOL                     | CONDITIONS                                      | MIN                        | TYP                        | MAX                        | UNITS                      |
-|---------------------------------------------------------|----------------------------|-------------------------------------------------|----------------------------|----------------------------|----------------------------|----------------------------|
-|                                                         | V                          | V DD = 3.6V, I OL = 25mA (Note 4)               |                            |                            | 1.0                        | V                          |
-| Output Low Voltage for IRTX                             | OL_IRTX                    | V DD = 2.35V, I OL = 10mA (Note 4)              |                            |                            | 1.0                        | V                          |
-|                                                         |                            | V DD = 1.85V, I OL = 4.5mA                      |                            |                            | 1.0                        | V                          |
-|                                                         |                            | V DD = 3.6V, I OL = 11mA (Note 4)               |                            | 0.4                        | 0.5                        | V                          |
-| Output Low Voltage for RESET and All Port Pins (Note 9) | V OL                       | V DD = 2.35V, I OL = 8mA (Note 4)               |                            | 0.4                        | 0.5                        | V                          |
-|                                                         |                            | V DD = 1.85V, I OL = 4.5mA                      |                            | 0.4                        | 0.5                        | V                          |
-| Output High Voltage for IRTX and All Port Pins          | V OH                       | I OH = -2mA, V DD = 1.85V                       | V DD - 0.5                 |                            | V DD                       | V                          |
-| Input/Output Pin Capacitance for All Port Pins          | C IO                       | (Note 4)                                        |                            | 10                         |                            | pF                         |
-| Input Leakage Current                                   | I L                        | Internal pullup disabled                        | -100                       |                            | +100                       | nA                         |
-| Input Pullup Resistor for                               |                            | V DD = 3.0V, V OL = 0.4V (Note 4)               | 16                         | 28                         | 39                         | k W                        |
-| RESET , IRTX, IRRX, P0, P1, P2                          | R PU                       | V DD = 2.0V, V OL = 0.4V                        | 17                         | 30                         | 41                         | k W                        |
-| EXTERNAL CRYSTAL/RESONATOR                              | EXTERNAL CRYSTAL/RESONATOR | EXTERNAL CRYSTAL/RESONATOR                      | EXTERNAL CRYSTAL/RESONATOR | EXTERNAL CRYSTAL/RESONATOR | EXTERNAL CRYSTAL/RESONATOR | EXTERNAL CRYSTAL/RESONATOR |
-| Crystal/Resonator                                       | f HFXIN                    |                                                 | 1                          |                            | 12                         | MHz                        |
-| Crystal/Resonator Period                                | t HFXIN                    |                                                 |                            | 1/f HFXIN                  |                            | ns                         |
-| Crystal/Resonator Warmup Time                           | t XTAL_RDY                 | From initial oscillation                        |                            | 8192 x t HFXIN             |                            | ms                         |
-| Oscillator Feedback Resistor                            | R OSCF                     | (Note 4)                                        | 0.5                        | 1.0                        | 1.5                        | M W                        |
-| EXTERNAL CLOCK INPUT                                    | EXTERNAL CLOCK INPUT       | EXTERNAL CLOCK INPUT                            | EXTERNAL CLOCK INPUT       | EXTERNAL CLOCK INPUT       | EXTERNAL CLOCK INPUT       | EXTERNAL CLOCK INPUT       |
-| External Clock Frequency                                | f XCLK                     |                                                 | DC                         |                            | 12                         | MHz                        |
-| External Clock Period                                   | t XCLK                     |                                                 |                            | 1/f XCLK                   |                            | ns                         |
-| System Clock Frequency                                  | f CK                       |                                                 |                            | f HFXIN                    |                            | MHz                        |
-|                                                         |                            | HFXOUT = GND                                    |                            | f XCLK                     |                            |                            |
-| System Clock Period                                     | t CK                       |                                                 |                            | 1/f CK                     |                            | ns                         |
-| NANOPOWER RING                                          | NANOPOWER RING             | NANOPOWER RING                                  | NANOPOWER RING             | NANOPOWER RING             | NANOPOWER RING             | NANOPOWER RING             |
-| Nanopower Ring Frequency                                | f NANO                     | T A = +25 N C                                   | 3.0                        | 8.0                        | 20.0                       | kHz                        |
-|                                                         |                            | T A = +25 N C, V DD = POR voltage (Note 4)      | 1.7                        | 2.4                        |                            |                            |
-| Nanopower Ring Current                                  | I NANO                     | Typical at V DD = 1.64V, T A = +25 ° C (Note 4) |                            | 40                         | 400                        | nA                         |
-| FLASH MEMORY (Note 10)                                  | FLASH MEMORY (Note 10)     | FLASH MEMORY (Note 10)                          | FLASH MEMORY (Note 10)     | FLASH MEMORY (Note 10)     | FLASH MEMORY (Note 10)     | FLASH MEMORY (Note 10)     |
-| System Clock During Flash Programming/Erase             | f FPSYSCLK                 |                                                 | 6                          |                            |                            | MHz                        |
-| Flash Erase Time                                        | t ME                       | Mass erase                                      | 20                         |                            | 40                         |                            |
-|                                                         | t ERASE                    | Page erase                                      | 20                         |                            | 40                         | ms                         |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+|  | V | V DD = 3.6V, I OL = 25mA (Note 4) |  |  | 1.0 | V |
+| Output Low Voltage for IRTX | OL_IRTX | V DD = 2.35V, I OL = 10mA (Note 4) |  |  | 1.0 | V |
+|  |  | V DD = 1.85V, I OL = 4.5mA |  |  | 1.0 | V |
+|  |  | V DD = 3.6V, I OL = 11mA (Note 4) |  | 0.4 | 0.5 | V |
+| Output Low Voltage for RESET and All Port Pins (Note 9) | V OL | V DD = 2.35V, I OL = 8mA (Note 4) |  | 0.4 | 0.5 | V |
+|  |  | V DD = 1.85V, I OL = 4.5mA |  | 0.4 | 0.5 | V |
+| Output High Voltage for IRTX and All Port Pins | V OH | I OH = -2mA, V DD = 1.85V | V DD - 0.5 |  | V DD | V |
+| Input/Output Pin Capacitance for All Port Pins | C IO | (Note 4) |  | 10 |  | pF |
+| Input Leakage Current | I L | Internal pullup disabled | -100 |  | +100 | nA |
+| Input Pullup Resistor for |  | V DD = 3.0V, V OL = 0.4V (Note 4) | 16 | 28 | 39 | k W |
+| RESET , IRTX, IRRX, P0, P1, P2 | R PU | V DD = 2.0V, V OL = 0.4V | 17 | 30 | 41 | k W |
+| EXTERNAL CRYSTAL/RESONATOR | EXTERNAL CRYSTAL/RESONATOR | EXTERNAL CRYSTAL/RESONATOR | EXTERNAL CRYSTAL/RESONATOR | EXTERNAL CRYSTAL/RESONATOR | EXTERNAL CRYSTAL/RESONATOR | EXTERNAL CRYSTAL/RESONATOR |
+| Crystal/Resonator | f HFXIN |  | 1 |  | 12 | MHz |
+| Crystal/Resonator Period | t HFXIN |  |  | 1/f HFXIN |  | ns |
+| Crystal/Resonator Warmup Time | t XTAL_RDY | From initial oscillation |  | 8192 x t HFXIN |  | ms |
+| Oscillator Feedback Resistor | R OSCF | (Note 4) | 0.5 | 1.0 | 1.5 | M W |
+| EXTERNAL CLOCK INPUT | EXTERNAL CLOCK INPUT | EXTERNAL CLOCK INPUT | EXTERNAL CLOCK INPUT | EXTERNAL CLOCK INPUT | EXTERNAL CLOCK INPUT | EXTERNAL CLOCK INPUT |
+| External Clock Frequency | f XCLK |  | DC |  | 12 | MHz |
+| External Clock Period | t XCLK |  |  | 1/f XCLK |  | ns |
+| System Clock Frequency | f CK |  |  | f HFXIN |  | MHz |
+|  |  | HFXOUT = GND |  | f XCLK |  |  |
+| System Clock Period | t CK |  |  | 1/f CK |  | ns |
+| NANOPOWER RING | NANOPOWER RING | NANOPOWER RING | NANOPOWER RING | NANOPOWER RING | NANOPOWER RING | NANOPOWER RING |
+| Nanopower Ring Frequency | f NANO | T A = +25 N C | 3.0 | 8.0 | 20.0 | kHz |
+|  |  | T A = +25 N C, V DD = POR voltage (Note 4) | 1.7 | 2.4 |  |  |
+| Nanopower Ring Current | I NANO | Typical at V DD = 1.64V, T A = +25 ° C (Note 4) |  | 40 | 400 | nA |
+| FLASH MEMORY (Note 10) | FLASH MEMORY (Note 10) | FLASH MEMORY (Note 10) | FLASH MEMORY (Note 10) | FLASH MEMORY (Note 10) | FLASH MEMORY (Note 10) | FLASH MEMORY (Note 10) |
+| System Clock During Flash Programming/Erase | f FPSYSCLK |  | 6 |  |  | MHz |
+| Flash Erase Time | t ME | Mass erase | 20 |  | 40 |  |
+|  | t ERASE | Page erase | 20 |  | 40 | ms |
 
 ## MAXQ614
 
@@ -228,15 +228,15 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V DD  = V RST  to 3.6V, T A  = -20 N C to +70 N C, unless otherwise noted.) (Note 1)
 
-| PARAMETER                       | SYMBOL   | CONDITIONS    | MIN      | TYP   | MAX            | UNITS   |
-|---------------------------------|----------|---------------|----------|-------|----------------|---------|
-| Flash Programming Time per Word | t PROG   | (Note 11)     | 20       |       | 100            | F s     |
-| Write/Erase Cycles              |          |               | 20,000   |       |                | Cycles  |
-| Data Retention                  |          | T A = +25 N C | 100      |       |                | Years   |
-| WAKE-UP TIMER                   |          |               |          |       |                |         |
-| Wake-Up Timer Interval          | t WAKEUP |               | 1/f NANO |       | 65,535/ f NANO | s       |
-| IR                              |          |               |          |       |                |         |
-| Carrier Frequency               | f IR     | (Note 4)      |          |       | f CK /2        | Hz      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Flash Programming Time per Word | t PROG | (Note 11) | 20 |  | 100 | F s |
+| Write/Erase Cycles |  |  | 20,000 |  |  | Cycles |
+| Data Retention |  | T A = +25 N C | 100 |  |  | Years |
+| WAKE-UP TIMER |  |  |  |  |  |  |
+| Wake-Up Timer Interval | t WAKEUP |  | 1/f NANO |  | 65,535/ f NANO | s |
+| IR |  |  |  |  |  |  |
+| Carrier Frequency | f IR | (Note 4) |  |  | f CK /2 | Hz |
 
 Note 1: Specifications to -20 N C are guaranteed by design and are not production tested. Typical = +25 N C, V DD  = +3.3V, unless otherwise noted.
 
@@ -270,17 +270,17 @@ Note 11: Programming time does not include overhead associated with utility ROM 
 
 ## Bump Description
 
-| BUMP       | NAME       | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-|------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| POWER PINS | POWER PINS | POWER PINS                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| A5         | V DD       | Supply Voltage                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| B1, B5     | GND        | Ground. Connect directly to the ground plane.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| B4         | REGOUT     | 1.8V Regulator Output. This pin must be connected to ground through a 1.0 F F external ceramic-chip capacitor. The capacitor must be placed as close as possible to this pin. No devices other than the capacitor should be connected to this pin.                                                                                                                                                                                                                                                                                                                      |
-| RESET PINS | RESET PINS | RESET PINS                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| A4         | RESET      | Digital, Active-Low Reset Input/Output. The device remains in reset as long as this pin is low and begins executing from the utility ROM at address 8000h when this pin returns to a high state. The pin includes pullup current source; if this pin is driven by an external device, it should be driven by an open-drain source capable of sinking in excess of 4mA. This pin can be left unconnected if there is no need to place the device in a reset state using an external signal. This pin is driven low as an output when an internal reset condition occurs. |
-| CLOCK PINS | CLOCK PINS | CLOCK PINS                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| C5         | HFXIN      | High-Frequency Crystal Input. Connect an external crystal or resonator between HFXIN and HFXOUT for use as the high-frequency system clock. Alternatively, HFXIN is the input for an external, high- frequency clock source when HFXOUT is connected to ground. It is recommended that a duty cycle                                                                                                                                                                                                                                                                     |
-| D5         | HFXOUT     | between 45% and 55% be used if an external clock source is supplied.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| BUMP | NAME | FUNCTION |
+| - | - | - |
+| POWER PINS | POWER PINS | POWER PINS |
+| A5 | V DD | Supply Voltage |
+| B1, B5 | GND | Ground. Connect directly to the ground plane. |
+| B4 | REGOUT | 1.8V Regulator Output. This pin must be connected to ground through a 1.0 F F external ceramic-chip capacitor. The capacitor must be placed as close as possible to this pin. No devices other than the capacitor should be connected to this pin. |
+| RESET PINS | RESET PINS | RESET PINS |
+| A4 | RESET | Digital, Active-Low Reset Input/Output. The device remains in reset as long as this pin is low and begins executing from the utility ROM at address 8000h when this pin returns to a high state. The pin includes pullup current source; if this pin is driven by an external device, it should be driven by an open-drain source capable of sinking in excess of 4mA. This pin can be left unconnected if there is no need to place the device in a reset state using an external signal. This pin is driven low as an output when an internal reset condition occurs. |
+| CLOCK PINS | CLOCK PINS | CLOCK PINS |
+| C5 | HFXIN | High-Frequency Crystal Input. Connect an external crystal or resonator between HFXIN and HFXOUT for use as the high-frequency system clock. Alternatively, HFXIN is the input for an external, high- frequency clock source when HFXOUT is connected to ground. It is recommended that a duty cycle |
+| D5 | HFXOUT | between 45% and 55% be used if an external clock source is supplied. |
 
 ## MAXQ614
 
@@ -288,33 +288,33 @@ Note 11: Programming time does not include overhead associated with utility ROM 
 
 ## Bump Description (continued)
 
-| BUMP                                          | NAME                                          | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                                  | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| IR FUNCTION PINS                              | IR FUNCTION PINS                              | IR FUNCTION PINS                                                                                                                                                                                                                                                                                                                                                                                                                                          | IR FUNCTION PINS                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| B2                                            | IRTX                                          | IR Transmit Output. IR transmission pin capable of sinking 25mA. This pin defaults to a high-impedance input with the weak pullup disabled during all forms of reset. Software must configure this pin after release from reset to remove the high-impedance input condition.                                                                                                                                                                             | IR Transmit Output. IR transmission pin capable of sinking 25mA. This pin defaults to a high-impedance input with the weak pullup disabled during all forms of reset. Software must configure this pin after release from reset to remove the high-impedance input condition.                                                                                                                                                                             |
-| A1                                            | IRRX                                          | IR Receive Input. This pin defaults to a high-impedance input with the weak pullup disabled during all forms of reset. Software must configure this pin after release from reset to remove the high-impedance input condition.                                                                                                                                                                                                                            | IR Receive Input. This pin defaults to a high-impedance input with the weak pullup disabled during all forms of reset. Software must configure this pin after release from reset to remove the high-impedance input condition.                                                                                                                                                                                                                            |
-| GENERAL-PURPOSE I/O AND SPECIAL FUNCTION PINS | GENERAL-PURPOSE I/O AND SPECIAL FUNCTION PINS | GENERAL-PURPOSE I/O AND SPECIAL FUNCTION PINS                                                                                                                                                                                                                                                                                                                                                                                                             | GENERAL-PURPOSE I/O AND SPECIAL FUNCTION PINS                                                                                                                                                                                                                                                                                                                                                                                                             |
-|                                               |                                               | Port 0 General-Purpose, Digital I/O Pins. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD0, PO0, and PI0 registers. All port pins default to high- impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All special functions must be enabled from software before they can be used.                            | Port 0 General-Purpose, Digital I/O Pins. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD0, PO0, and PI0 registers. All port pins default to high- impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All special functions must be enabled from software before they can be used.                            |
-|                                               |                                               | GPIO PORT PIN                                                                                                                                                                                                                                                                                                                                                                                                                                             | SPECIAL FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| B3                                            | P0.1/RX0                                      | P0.1                                                                                                                                                                                                                                                                                                                                                                                                                                                      | USART 0 Receive                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| A2                                            | P0.2/TX0                                      | P0.2                                                                                                                                                                                                                                                                                                                                                                                                                                                      | USART 0 Transmit                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| C4                                            | P0.3/RX1                                      | P0.3                                                                                                                                                                                                                                                                                                                                                                                                                                                      | USART 1 Receive                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| A3                                            | P0.4/TX1                                      | P0.4                                                                                                                                                                                                                                                                                                                                                                                                                                                      | USART 1 Transmit                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|                                               |                                               | Port 1 General-Purpose, Digital I/O Pins with Interrupt Capability. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD1, PO1, and PI1 registers. All port pins default to high-impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All external interrupts must be enabled from software before they can be used. | Port 1 General-Purpose, Digital I/O Pins with Interrupt Capability. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD1, PO1, and PI1 registers. All port pins default to high-impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All external interrupts must be enabled from software before they can be used. |
-|                                               |                                               | GPIO PORT PIN                                                                                                                                                                                                                                                                                                                                                                                                                                             | EXTERNAL INTERRUPT                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| E2                                            | P1.0/INT0                                     | P1.0                                                                                                                                                                                                                                                                                                                                                                                                                                                      | INT0                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| E1                                            | P1.1/INT1                                     | P1.1                                                                                                                                                                                                                                                                                                                                                                                                                                                      | INT1                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| D1                                            | P1.2/INT2                                     | P1.2                                                                                                                                                                                                                                                                                                                                                                                                                                                      | INT2                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| D2                                            | P1.3/INT3                                     | P1.3                                                                                                                                                                                                                                                                                                                                                                                                                                                      | INT3                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| D3                                            | P1.4/INT4                                     | P1.4                                                                                                                                                                                                                                                                                                                                                                                                                                                      | INT4                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| C1                                            | P1.5/INT5                                     | P1.5                                                                                                                                                                                                                                                                                                                                                                                                                                                      | INT5                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| C2                                            | P1.6/INT6                                     | P1.6                                                                                                                                                                                                                                                                                                                                                                                                                                                      | INT6                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| C3                                            | P1.7/INT7                                     | P1.7                                                                                                                                                                                                                                                                                                                                                                                                                                                      | INT7                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|                                               |                                               | Port 2 General-Purpose, Digital I/O Pins. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD2, PO2, and PI2 registers. All port pins default to high- impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All special functions must be enabled from software before they can be used.                            | Port 2 General-Purpose, Digital I/O Pins. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD2, PO2, and PI2 registers. All port pins default to high- impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All special functions must be enabled from software before they can be used.                            |
-|                                               |                                               | GPIO PORT PIN                                                                                                                                                                                                                                                                                                                                                                                                                                             | SPECIAL FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| E4                                            | P2.4/TCK                                      | P2.4                                                                                                                                                                                                                                                                                                                                                                                                                                                      | JTAG: Test Clock                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| E5                                            | P2.5/TDI                                      | P2.5                                                                                                                                                                                                                                                                                                                                                                                                                                                      | JTAG: Test Data In                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| D4                                            | P2.6/TMS                                      | P2.6                                                                                                                                                                                                                                                                                                                                                                                                                                                      | JTAG: Test Mode Select                                                                                                                                                                                                                                                                                                                                                                                                                                    |
+| BUMP | NAME | FUNCTION | FUNCTION |
+| - | - | - | - |
+| IR FUNCTION PINS | IR FUNCTION PINS | IR FUNCTION PINS | IR FUNCTION PINS |
+| B2 | IRTX | IR Transmit Output. IR transmission pin capable of sinking 25mA. This pin defaults to a high-impedance input with the weak pullup disabled during all forms of reset. Software must configure this pin after release from reset to remove the high-impedance input condition. | IR Transmit Output. IR transmission pin capable of sinking 25mA. This pin defaults to a high-impedance input with the weak pullup disabled during all forms of reset. Software must configure this pin after release from reset to remove the high-impedance input condition. |
+| A1 | IRRX | IR Receive Input. This pin defaults to a high-impedance input with the weak pullup disabled during all forms of reset. Software must configure this pin after release from reset to remove the high-impedance input condition. | IR Receive Input. This pin defaults to a high-impedance input with the weak pullup disabled during all forms of reset. Software must configure this pin after release from reset to remove the high-impedance input condition. |
+| GENERAL-PURPOSE I/O AND SPECIAL FUNCTION PINS | GENERAL-PURPOSE I/O AND SPECIAL FUNCTION PINS | GENERAL-PURPOSE I/O AND SPECIAL FUNCTION PINS | GENERAL-PURPOSE I/O AND SPECIAL FUNCTION PINS |
+|  |  | Port 0 General-Purpose, Digital I/O Pins. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD0, PO0, and PI0 registers. All port pins default to high- impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All special functions must be enabled from software before they can be used. | Port 0 General-Purpose, Digital I/O Pins. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD0, PO0, and PI0 registers. All port pins default to high- impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All special functions must be enabled from software before they can be used. |
+|  |  | GPIO PORT PIN | SPECIAL FUNCTION |
+| B3 | P0.1/RX0 | P0.1 | USART 0 Receive |
+| A2 | P0.2/TX0 | P0.2 | USART 0 Transmit |
+| C4 | P0.3/RX1 | P0.3 | USART 1 Receive |
+| A3 | P0.4/TX1 | P0.4 | USART 1 Transmit |
+|  |  | Port 1 General-Purpose, Digital I/O Pins with Interrupt Capability. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD1, PO1, and PI1 registers. All port pins default to high-impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All external interrupts must be enabled from software before they can be used. | Port 1 General-Purpose, Digital I/O Pins with Interrupt Capability. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD1, PO1, and PI1 registers. All port pins default to high-impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All external interrupts must be enabled from software before they can be used. |
+|  |  | GPIO PORT PIN | EXTERNAL INTERRUPT |
+| E2 | P1.0/INT0 | P1.0 | INT0 |
+| E1 | P1.1/INT1 | P1.1 | INT1 |
+| D1 | P1.2/INT2 | P1.2 | INT2 |
+| D2 | P1.3/INT3 | P1.3 | INT3 |
+| D3 | P1.4/INT4 | P1.4 | INT4 |
+| C1 | P1.5/INT5 | P1.5 | INT5 |
+| C2 | P1.6/INT6 | P1.6 | INT6 |
+| C3 | P1.7/INT7 | P1.7 | INT7 |
+|  |  | Port 2 General-Purpose, Digital I/O Pins. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD2, PO2, and PI2 registers. All port pins default to high- impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All special functions must be enabled from software before they can be used. | Port 2 General-Purpose, Digital I/O Pins. These port pins function as general-purpose I/O pins with their input and output states controlled by the PD2, PO2, and PI2 registers. All port pins default to high- impedance mode after a reset. Software must configure these pins after release from reset to remove the high-impedance condition. All special functions must be enabled from software before they can be used. |
+|  |  | GPIO PORT PIN | SPECIAL FUNCTION |
+| E4 | P2.4/TCK | P2.4 | JTAG: Test Clock |
+| E5 | P2.5/TDI | P2.5 | JTAG: Test Data In |
+| D4 | P2.6/TMS | P2.6 | JTAG: Test Mode Select |
 
 ## MAXQ614
 
@@ -371,12 +371,12 @@ The watchdog timer functions as the source of both the watchdog timer  timeout  
 
 Table 1. Watchdog Interrupt Timeout (Sysclk = 12MHz, CD[1:0] = 00)
 
-|   WD[1:0] | WATCHDOG CLOCK   | WATCHDOG INTERRUPT TIMEOUT   |   WATCHDOG RESET AFTER WATCHDOG INTERRUPT (µs) |
-|-----------|------------------|------------------------------|------------------------------------------------|
-|        00 | Sysclk/2 15      | 2.7ms                        |                                           42.7 |
-|        01 | Sysclk/2 18      | 21.9ms                       |                                           42.7 |
-|        10 | Sysclk/2 21      | 174.7ms                      |                                           42.7 |
-|        11 | Sysclk/2 24      | 1.4s                         |                                           42.7 |
+| WD[1:0] | WATCHDOG CLOCK | WATCHDOG INTERRUPT TIMEOUT | WATCHDOG RESET AFTER WATCHDOG INTERRUPT (µs) |
+| - | - | - | - |
+| 00 | Sysclk/2 15 | 2.7ms | 42.7 |
+| 01 | Sysclk/2 18 | 21.9ms | 42.7 |
+| 10 | Sysclk/2 21 | 174.7ms | 42.7 |
+| 11 | Sysclk/2 24 | 1.4s | 42.7 |
 
 ## MAXQ614
 
@@ -523,12 +523,12 @@ An external quartz crystal or a ceramic resonator can be connected between HFXIN
 
 ## Table 2. USART Mode Details
 
-| MODE   | TYPE         | START BITS   | DATA BITS   | STOP BITS   |
-|--------|--------------|--------------|-------------|-------------|
-| Mode 0 | Synchronous  | N/A          | 8           | N/A         |
-| Mode 1 | Asynchronous | 1            | 8           | 1           |
-| Mode 2 | Asynchronous | 1            | 8 + 1       | 1           |
-| Mode 3 | Asynchronous | 1            | 8 + 1       | 1           |
+| MODE | TYPE | START BITS | DATA BITS | STOP BITS |
+| - | - | - | - | - |
+| Mode 0 | Synchronous | N/A | 8 | N/A |
+| Mode 1 | Asynchronous | 1 | 8 | 1 |
+| Mode 2 | Asynchronous | 1 | 8 + 1 | 1 |
+| Mode 3 | Asynchronous | 1 | 8 + 1 | 1 |
 
 Noise  at  HFXIN  and  HFXOUT  can  adversely  affect  onchip clock timing. It is good design practice to place the crystal  and  capacitors  near  the  oscillator  circuitry  and connect  HFXIN  and  HFXOUT  to  ground  with  a  direct short trace. The typical values of external capacitors vary with the type of crystal to be used and should be initially selected  based  on  load  capacitance  as  suggested  by the manufacturer.
 
@@ -576,17 +576,17 @@ Figure 6. Power-Fail Detection During Normal Operation
 
 ## Table 3. Power-Fail Detection States During Normal Operation
 
-| STATE   | POWER-FAIL        | INTERNAL REGULATOR   | CRYSTAL OSCILLATOR   | SRAM RETENTION   | COMMENTS                                                                                                                                                                                                  |
-|---------|-------------------|----------------------|----------------------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| A       | On                | Off                  | Off                  | -                | V DD < V POR .                                                                                                                                                                                            |
-| B       | On                | On                   | On                   | -                | V POR < V DD < V RST . Crystal warmup time, t XTAL_RDY . CPU held in reset.                                                                                                                               |
-| C       | On                | On                   | On                   | -                | V DD > V RST . CPU normal operation.                                                                                                                                                                      |
-| D       | On                | On                   | On                   | -                | Power drop too short. Power-fail not detected.                                                                                                                                                            |
-| E       | On                | On                   | On                   | -                | V RST < V DD < V PFW . PFI is set when V RST < V DD < V PFW and maintains this state for at least t PFW , at which time a power-fail interrupt is generated (if enabled). CPU continues normal operation. |
-| F       | On (Periodically) | Off                  | Off                  | Yes              | V POR < V DD < V RST . Power-fail detected. CPU goes into reset. Power-fail monitor turns on periodically.                                                                                                |
-| G       | On                | On                   | On                   | -                | V DD > V RST . Crystal warmup time, t XTAL_RDY . CPU resumes normal operation from 8000h.                                                                                                                 |
-| H       | On (Periodically) | Off                  | Off                  | Yes              | V POR < V DD < V RST . Power-fail detected. CPU goes into reset. Power-fail monitor turns on periodically.                                                                                                |
-| I       | Off               | Off                  | Off                  | -                | V DD < V POR . Device held in reset. No operation allowed.                                                                                                                                                |
+| STATE | POWER-FAIL | INTERNAL REGULATOR | CRYSTAL OSCILLATOR | SRAM RETENTION | COMMENTS |
+| - | - | - | - | - | - |
+| A | On | Off | Off | - | V DD < V POR . |
+| B | On | On | On | - | V POR < V DD < V RST . Crystal warmup time, t XTAL_RDY . CPU held in reset. |
+| C | On | On | On | - | V DD > V RST . CPU normal operation. |
+| D | On | On | On | - | Power drop too short. Power-fail not detected. |
+| E | On | On | On | - | V RST < V DD < V PFW . PFI is set when V RST < V DD < V PFW and maintains this state for at least t PFW , at which time a power-fail interrupt is generated (if enabled). CPU continues normal operation. |
+| F | On (Periodically) | Off | Off | Yes | V POR < V DD < V RST . Power-fail detected. CPU goes into reset. Power-fail monitor turns on periodically. |
+| G | On | On | On | - | V DD > V RST . Crystal warmup time, t XTAL_RDY . CPU resumes normal operation from 8000h. |
+| H | On (Periodically) | Off | Off | Yes | V POR < V DD < V RST . Power-fail detected. CPU goes into reset. Power-fail monitor turns on periodically. |
+| I | Off | Off | Off | - | V DD < V POR . Device held in reset. No operation allowed. |
 
 ## MAXQ614
 
@@ -598,14 +598,14 @@ Figure 7. Stop Mode Power-Fail Detection States with Power-Fail Monitor Enabled
 
 ## Table 4. Stop Mode Power-Fail Detection States with Power-Fail Monitor Enabled
 
-| STATE   | POWER-FAIL        | INTERNAL REGULATOR   | CRYSTAL OSCILLATOR   | SRAM RETENTION   | COMMENTS                                                                                                                             |
-|---------|-------------------|----------------------|----------------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| A       | On                | Off                  | Off                  | Yes              | Application enters stop mode. V DD > V RST . CPU in stop mode.                                                                       |
-| B       | On                | Off                  | Off                  | Yes              | Power drop too short. Power-fail not detected.                                                                                       |
-| C       | On                | On                   | On                   | Yes              | V RST < V DD < V PFW . Power-fail warning detected. Turn on regulator and crystal. Crystal warmup time, t XTAL_RDY . Exit stop mode. |
-| D       | On                | Off                  | Off                  | Yes              | Application enters stop mode. V DD > V RST . CPU in stop mode.                                                                       |
-| E       | On (Periodically) | Off                  | Off                  | Yes              | V POR < V DD < V RST . Power-fail detected. CPU goes into reset. Power-fail monitor turns on periodically.                           |
-| F       | Off               | Off                  | Off                  | -                | V DD < V POR . Device held in reset. No operation allowed.                                                                           |
+| STATE | POWER-FAIL | INTERNAL REGULATOR | CRYSTAL OSCILLATOR | SRAM RETENTION | COMMENTS |
+| - | - | - | - | - | - |
+| A | On | Off | Off | Yes | Application enters stop mode. V DD > V RST . CPU in stop mode. |
+| B | On | Off | Off | Yes | Power drop too short. Power-fail not detected. |
+| C | On | On | On | Yes | V RST < V DD < V PFW . Power-fail warning detected. Turn on regulator and crystal. Crystal warmup time, t XTAL_RDY . Exit stop mode. |
+| D | On | Off | Off | Yes | Application enters stop mode. V DD > V RST . CPU in stop mode. |
+| E | On (Periodically) | Off | Off | Yes | V POR < V DD < V RST . Power-fail detected. CPU goes into reset. Power-fail monitor turns on periodically. |
+| F | Off | Off | Off | - | V DD < V POR . Device held in reset. No operation allowed. |
 
 ## MAXQ614
 
@@ -617,11 +617,11 @@ Figure 8. Stop Mode Power-Fail Detection with Power-Fail Monitor Disabled
 
 ## Table 5. Stop Mode Power-Fail Detection States with Power-Fail Monitor Disabled
 
-| STATE   | POWER-FAIL   | INTERNAL REGULATOR   | CRYSTAL OSCILLATOR   | SRAM RETENTION   | COMMENTS                                                                                                                                                                                                                                                                                                                                                                    |
-|---------|--------------|----------------------|----------------------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| A       | Off          | Off                  | Off                  | Yes              | Application enters stop mode. V DD > V RST . CPU in stop mode.                                                                                                                                                                                                                                                                                                              |
-| B       | Off          | Off                  | Off                  | Yes              | V DD < V PFW . Power-fail not detected because the power- fail monitor is disabled.                                                                                                                                                                                                                                                                                         |
-| C       | On           | On                   | On                   | Yes              | V RST < V DD < V PFW . An interrupt occurs that causes the CPU to exit stop mode. Power-fail monitor is turned on, detects a power-fail warning, and sets the power-fail interrupt flag. Turn on regulator and crystal. Crystal warmup time, t XTAL_RDY . On stop mode exit, CPU vectors to the higher priority of power-fail and the interrupt that causes stop mode exit. |
+| STATE | POWER-FAIL | INTERNAL REGULATOR | CRYSTAL OSCILLATOR | SRAM RETENTION | COMMENTS |
+| - | - | - | - | - | - |
+| A | Off | Off | Off | Yes | Application enters stop mode. V DD > V RST . CPU in stop mode. |
+| B | Off | Off | Off | Yes | V DD < V PFW . Power-fail not detected because the power- fail monitor is disabled. |
+| C | On | On | On | Yes | V RST < V DD < V PFW . An interrupt occurs that causes the CPU to exit stop mode. Power-fail monitor is turned on, detects a power-fail warning, and sets the power-fail interrupt flag. Turn on regulator and crystal. Crystal warmup time, t XTAL_RDY . On stop mode exit, CPU vectors to the higher priority of power-fail and the interrupt that causes stop mode exit. |
 
 ## MAXQ614
 
@@ -629,11 +629,11 @@ Figure 8. Stop Mode Power-Fail Detection with Power-Fail Monitor Disabled
 
 Table 5. Stop Mode Power-Fail Detection States with Power-Fail Monitor Disabled (continued)
 
-| STATE   | POWER-FAIL        | INTERNAL REGULATOR   | CRYSTAL OSCILLATOR   | SRAM RETENTION   | COMMENTS                                                                                                                                                                                                      |
-|---------|-------------------|----------------------|----------------------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| D       | Off               | Off                  | Off                  | Yes              | Application enters stop mode. V DD > V RST . CPU in stop mode.                                                                                                                                                |
-| E       | On (Periodically) | Off                  | Off                  | Yes              | V POR < V DD < V RST . An interrupt occurs that causes the CPU to exit stop mode. Power-fail monitor is turned on, detects a power-fail, and puts CPU in reset. Power-fail monitor is turned on periodically. |
-| F       | Off               | Off                  | Off                  | -                | V DD < V POR . Device held in reset. No operation allowed.                                                                                                                                                    |
+| STATE | POWER-FAIL | INTERNAL REGULATOR | CRYSTAL OSCILLATOR | SRAM RETENTION | COMMENTS |
+| - | - | - | - | - | - |
+| D | Off | Off | Off | Yes | Application enters stop mode. V DD > V RST . CPU in stop mode. |
+| E | On (Periodically) | Off | Off | Yes | V POR < V DD < V RST . An interrupt occurs that causes the CPU to exit stop mode. Power-fail monitor is turned on, detects a power-fail, and puts CPU in reset. Power-fail monitor is turned on periodically. |
+| F | Off | Off | Off | - | V DD < V POR . Device held in reset. No operation allowed. |
 
 ## Applications Information
 
@@ -684,9 +684,9 @@ For technical support, go to https://support. maximintegrated.com/micro .
 
 ## Ordering Information/Selector Guide
 
-| PART            | TEMP RANGE         | OPERATING VOLTAGE (V)   | PROGRAM MEMORY (KB)   |   DATA MEMORY (KB) |   GPIO | PIN-PACKAGE   |
-|-----------------|--------------------|-------------------------|-----------------------|--------------------|--------|---------------|
-| MAXQ614V-XXXX+T | -20 N C to +70 N C | 1.7 to 3.6              | 80 Flash              |                  2 |     16 | 25 WLP        |
+| PART | TEMP RANGE | OPERATING VOLTAGE (V) | PROGRAM MEMORY (KB) | DATA MEMORY (KB) | GPIO | PIN-PACKAGE |
+| - | - | - | - | - | - | - |
+| MAXQ614V-XXXX+T | -20 N C to +70 N C | 1.7 to 3.6 | 80 Flash | 2 | 16 | 25 WLP |
 
 Note: The 4-digit suffix '-XXXX' indicates a device preprogrammed at Maxim with proprietary customer-supplied software. For more information on factory preprogramming of these devices, contact Maxim at https://support.maximintegrated.com/micro . + Denotes a lead(Pb)-free/RoHS-compliant package.
 
@@ -696,9 +696,9 @@ Note: The 4-digit suffix '-XXXX' indicates a device preprogrammed at Maxim with 
 
 For the latest package outline information and land patterns (footprints), go to www.maximintegrated.com/packages . Note that a '+', '#', or '-' in the package code indicates RoHS status only. Package drawings may show a different suffix character, but the drawing pertains to the package regardless of RoHS status.
 
-| PACKAGE TYPE   | PACKAGE CODE   | OUTLINE NO.   | LAND PATTERN NO.               |
-|----------------|----------------|---------------|--------------------------------|
-| 25 WLP         | W251A2+1       | 21-0630       | Refer to Application Note 1891 |
+| PACKAGE TYPE | PACKAGE CODE | OUTLINE NO. | LAND PATTERN NO. |
+| - | - | - | - |
+| 25 WLP | W251A2+1 | 21-0630 | Refer to Application Note 1891 |
 
 ## MAXQ614
 
@@ -706,11 +706,11 @@ For the latest package outline information and land patterns (footprints), go to
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------|-----------------|
-|                 0 | 6/12            | Initial release                                                             | -               |
-|                 1 | 9/12            | Changed the operating temperature range from 0°C to +70°C to -20°C to +70°C | 1, 4, 5, 21     |
-|                 2 | 10/12           | Added MAXQ614V-L000+T to Ordering Information                               | 21              |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/12 | Initial release | - |
+| 1 | 9/12 | Changed the operating temperature range from 0°C to +70°C to -20°C to +70°C | 1, 4, 5, 21 |
+| 2 | 10/12 | Added MAXQ614V-L000+T to Ordering Information | 21 |
 
 <!-- image -->
 

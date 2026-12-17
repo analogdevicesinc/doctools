@@ -41,10 +41,10 @@ Figure 1. MAX22701EVKIT#
 
 ## Table 1. EV Kit Options
 
-| EVKIT PART #   | DEFAULT DEVICE   | PACKAGE TYPE       | POPULATED IC                                       |
-|----------------|------------------|--------------------|----------------------------------------------------|
-| MAX22701EVKIT# | MAX22701EASA+    | 8-SOIC Narrow-Body | Single-Ended Inputs with Miller Clamp on side B    |
-| MAX22702EVKIT# | MAX22702EASA+    | 8-SOIC Narrow-Body | Single-Ended Inputs with Adjustable UVLO on side B |
+| EVKIT PART # | DEFAULT DEVICE | PACKAGE TYPE | POPULATED IC |
+| - | - | - | - |
+| MAX22701EVKIT# | MAX22701EASA+ | 8-SOIC Narrow-Body | Single-Ended Inputs with Miller Clamp on side B |
+| MAX22702EVKIT# | MAX22702EASA+ | 8-SOIC Narrow-Body | Single-Ended Inputs with Adjustable UVLO on side B |
 
 │
 
@@ -100,40 +100,40 @@ MAX22700E-MAX22702E
 
 ## Table 2. MAX22701 and MAX22702 EV Kits Connectors and Shunt Positions
 
-| CONNECTOR   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                               |
-|-------------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SIDE A      | SIDE A           | SIDE A                                                                                                                                                                                    |
-| J1          | 1-2*             | Connect U1 GNDAand U2 GNDA                                                                                                                                                                |
-| J1          | Open             | Disconnect U1 GNDAand U2 GNDA                                                                                                                                                             |
-| J1          | 1-2*             | Connect U1 V DDA and U2 V DDA                                                                                                                                                             |
-| J2          | Open             | Disconnect U1 V DDA and U2 V DDA                                                                                                                                                          |
-| JA1         | 1                | Test point or input header for U1 V DDA                                                                                                                                                   |
-| JA1         | 2                | Test point or input header for U1 INP (D versions) or IN (E versions); same as INP_IN1 SMAconnector                                                                                       |
-| JA1         | 3                | Test point or input header for U1 INN (D versions) or EN (E versions); same as INN_ENB1 SMAconnector                                                                                      |
-| JA1         | 4                | Test point or input header for U1 GNDA                                                                                                                                                    |
-| JA2         | 5                | Test point or input header for U2 V DDA                                                                                                                                                   |
-| JA2         | 6                | Test point or input header for U2 INP (D versions) or IN (E versions); same as INP_IN2 SMAconnector                                                                                       |
-| JA2         | 7                | Test point or input header for U2 INN (D versions) or EN (E versions); same as INN_ENB2 SMAconnector                                                                                      |
-| JA2         | 8                | Test point or input header for U2 GNDA                                                                                                                                                    |
-| INP_IN1     | n/a              | SMAconnector for U1 INP input (D versions) or IN input (E versions)                                                                                                                       |
-| INN_ENB1    | n/a              | SMAconnector for U1 INN input (D versions) or EN input (E versions)                                                                                                                       |
-| INP_IN2     | n/a              | SMAconnector for U2 INP input (D versions) or IN input (E versions)                                                                                                                       |
-| INN_ENB2    | n/a              | SMAconnector for U2 INN input (D versions) or EN input (E versions)                                                                                                                       |
-| SIDE B      | SIDE B           | SIDE B                                                                                                                                                                                    |
-| T1          | 1                | (MAX22701 EV kit) Test point or connector for U1 output                                                                                                                                   |
-| T1          |                  | (MAX22702 EV kit) Test point or connector for U1 adjustable UVLO resistor-divider reference ground (MAX22702), or U1 GNDB (MAX22700); Connect to the external power transistor source pin |
-| T1          | 2                | (MAX22701 EV kit) Test point or connector for U1 V SSB                                                                                                                                    |
-| T1          | 2                | (MAX22702 EV kit) Test point or connector for U1 output                                                                                                                                   |
-| T1          | 3                | (MAX22702 EV kit only) Test point or connector for U1 V SSB                                                                                                                               |
-| T2          | 1                | (MAX22701 EV kit) Test point or connector for U2 output                                                                                                                                   |
-| T2          | 1                | (MAX22702 EV kit) Test point or connector for U2 adjustable UVLO resistor-divider reference ground (MAX22702), or U2 GNDB (MAX22700); Connect to the external power transistor source pin |
-| T2          | 2                | (MAX22701 EV kit) Test point or connector for U2 V SSB                                                                                                                                    |
-| T2          | 2                | (MAX22702 EV kit) Test point or connector for U2 output                                                                                                                                   |
-| T2          | 3                | (MAX22702 EV kit only) Test point or connector for U2 V SSB                                                                                                                               |
-| J3          | 1-2*             | (MAX22702 EV kit only) Connect U1 V SSB and U1 GNDB (MAX22700) or U1 adjustable UVLO resistor-divider reference ground (MAX22702)                                                         |
-| J3          | Open             | (MAX22702 EV kit only) Disconnect U1 V SSB and U1 GNDB (MAX22700) or U1 adjustable UVLO resistor-divider reference ground (MAX22702)                                                      |
-| J4          | 1-2*             | (MAX22702 EV kit only) Connect U2 V SSB and U2 GNDB (MAX22700) or U2 adjustable UVLO resistor-divider reference ground (MAX22702)                                                         |
-| J4          | Open             | (MAX22702 EV kit only) Disconnect U2 V SSB and U2 GNDB (MAX22700) or U2 adjustable UVLO resistor-divider reference ground (MAX22702)                                                      |
+| CONNECTOR | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| SIDE A | SIDE A | SIDE A |
+| J1 | 1-2* | Connect U1 GNDAand U2 GNDA |
+| J1 | Open | Disconnect U1 GNDAand U2 GNDA |
+| J1 | 1-2* | Connect U1 V DDA and U2 V DDA |
+| J2 | Open | Disconnect U1 V DDA and U2 V DDA |
+| JA1 | 1 | Test point or input header for U1 V DDA |
+| JA1 | 2 | Test point or input header for U1 INP (D versions) or IN (E versions); same as INP_IN1 SMAconnector |
+| JA1 | 3 | Test point or input header for U1 INN (D versions) or EN (E versions); same as INN_ENB1 SMAconnector |
+| JA1 | 4 | Test point or input header for U1 GNDA |
+| JA2 | 5 | Test point or input header for U2 V DDA |
+| JA2 | 6 | Test point or input header for U2 INP (D versions) or IN (E versions); same as INP_IN2 SMAconnector |
+| JA2 | 7 | Test point or input header for U2 INN (D versions) or EN (E versions); same as INN_ENB2 SMAconnector |
+| JA2 | 8 | Test point or input header for U2 GNDA |
+| INP_IN1 | n/a | SMAconnector for U1 INP input (D versions) or IN input (E versions) |
+| INN_ENB1 | n/a | SMAconnector for U1 INN input (D versions) or EN input (E versions) |
+| INP_IN2 | n/a | SMAconnector for U2 INP input (D versions) or IN input (E versions) |
+| INN_ENB2 | n/a | SMAconnector for U2 INN input (D versions) or EN input (E versions) |
+| SIDE B | SIDE B | SIDE B |
+| T1 | 1 | (MAX22701 EV kit) Test point or connector for U1 output |
+| T1 |  | (MAX22702 EV kit) Test point or connector for U1 adjustable UVLO resistor-divider reference ground (MAX22702), or U1 GNDB (MAX22700); Connect to the external power transistor source pin |
+| T1 | 2 | (MAX22701 EV kit) Test point or connector for U1 V SSB |
+| T1 | 2 | (MAX22702 EV kit) Test point or connector for U1 output |
+| T1 | 3 | (MAX22702 EV kit only) Test point or connector for U1 V SSB |
+| T2 | 1 | (MAX22701 EV kit) Test point or connector for U2 output |
+| T2 | 1 | (MAX22702 EV kit) Test point or connector for U2 adjustable UVLO resistor-divider reference ground (MAX22702), or U2 GNDB (MAX22700); Connect to the external power transistor source pin |
+| T2 | 2 | (MAX22701 EV kit) Test point or connector for U2 V SSB |
+| T2 | 2 | (MAX22702 EV kit) Test point or connector for U2 output |
+| T2 | 3 | (MAX22702 EV kit only) Test point or connector for U2 V SSB |
+| J3 | 1-2* | (MAX22702 EV kit only) Connect U1 V SSB and U1 GNDB (MAX22700) or U1 adjustable UVLO resistor-divider reference ground (MAX22702) |
+| J3 | Open | (MAX22702 EV kit only) Disconnect U1 V SSB and U1 GNDB (MAX22700) or U1 adjustable UVLO resistor-divider reference ground (MAX22702) |
+| J4 | 1-2* | (MAX22702 EV kit only) Connect U2 V SSB and U2 GNDB (MAX22700) or U2 adjustable UVLO resistor-divider reference ground (MAX22702) |
+| J4 | Open | (MAX22702 EV kit only) Disconnect U2 V SSB and U2 GNDB (MAX22700) or U2 adjustable UVLO resistor-divider reference ground (MAX22702) |
 
 │
 
@@ -145,22 +145,22 @@ MAX22700E-MAX22702E
 
 Figure 3. MAX22701 and MAX22702 EV Kits Typical Test Setup
 
-| COMPONENTS             | CONFIGURATIONS         | CONFIGURATIONS   | CONFIGURATIONS   | CONFIGURATIONS   | CONFIGURATIONS   | CONFIGURATIONS   |
-|------------------------|------------------------|------------------|------------------|------------------|------------------|------------------|
-| COMPONENTS             | MAX22700D              | MAX22700E        | MAX22701D        | MAX22701E        | MAX22702D        | MAX22702E        |
-| SIDE A                 |                        |                  |                  |                  |                  |                  |
-| INP_IN1, INP_IN2       | INP                    | IN               | INP              | IN               | INP              | IN               |
-| INN_ENB1, INN_ENB2     | INN                    | EN               | INN              | EN               | INN              | EN               |
-| JA1 PIN 2, JA2 PIN 2   | INP                    | IN               | INP              | IN               | INP              | IN               |
-| JA1 PIN 3, JA2 PIN 3   | INN                    | EN               | INN              | EN               | INN              | EN               |
-| SIDE B, MAX22701EVKIT# | SIDE B, MAX22701EVKIT# |                  |                  |                  |                  |                  |
-| T1 PIN1, T2 PIN 1      | -                      | -                | Output           | Output           | -                | -                |
-| SIDE B, MAX22702EVKIT# | SIDE B, MAX22702EVKIT# |                  |                  |                  |                  |                  |
-| T1 PIN 1, T2 PIN 1     | GNDB                   | GNDB             | -                | -                | ADJ Reference    | ADJ Reference    |
-| T1 PIN 2, T2 PIN 2     | Output                 | Output           | -                | -                | Output           | Output           |
-| R5, R7                 | DNI                    | DNI              | -                | -                | 20kΩ             | 20kΩ             |
-| D3, D4                 | DNI                    | DNI              | -                | -                | 6.2V Zener Diode | 6.2V Zener Diode |
-| R6, R8                 | 0Ω                     | 0Ω               | -                | -                | 110kΩ            | 110kΩ            |
+| COMPONENTS | CONFIGURATIONS | CONFIGURATIONS | CONFIGURATIONS | CONFIGURATIONS | CONFIGURATIONS | CONFIGURATIONS |
+| - | - | - | - | - | - | - |
+| COMPONENTS | MAX22700D | MAX22700E | MAX22701D | MAX22701E | MAX22702D | MAX22702E |
+| SIDE A |  |  |  |  |  |  |
+| INP_IN1, INP_IN2 | INP | IN | INP | IN | INP | IN |
+| INN_ENB1, INN_ENB2 | INN | EN | INN | EN | INN | EN |
+| JA1 PIN 2, JA2 PIN 2 | INP | IN | INP | IN | INP | IN |
+| JA1 PIN 3, JA2 PIN 3 | INN | EN | INN | EN | INN | EN |
+| SIDE B, MAX22701EVKIT# | SIDE B, MAX22701EVKIT# |  |  |  |  |  |
+| T1 PIN1, T2 PIN 1 | - | - | Output | Output | - | - |
+| SIDE B, MAX22702EVKIT# | SIDE B, MAX22702EVKIT# |  |  |  |  |  |
+| T1 PIN 1, T2 PIN 1 | GNDB | GNDB | - | - | ADJ Reference | ADJ Reference |
+| T1 PIN 2, T2 PIN 2 | Output | Output | - | - | Output | Output |
+| R5, R7 | DNI | DNI | - | - | 20kΩ | 20kΩ |
+| D3, D4 | DNI | DNI | - | - | 6.2V Zener Diode | 6.2V Zener Diode |
+| R6, R8 | 0Ω | 0Ω | - | - | 110kΩ | 110kΩ |
 
 <!-- image -->
 
@@ -234,8 +234,8 @@ Refer  to  the MAX22701  EV  Kit  Schematic and  the MAX22702 EV Kit Schematic f
 
 ## Ordering Information
 
-| PART           | TYPE                                |
-|----------------|-------------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX22701EVKIT# | EV Kit with installed MAX22701EASA+ |
 | MAX22702EVKIT# | EV Kit with installed MAX22702EASA+ |
 
@@ -245,29 +245,29 @@ Refer  to  the MAX22701  EV  Kit  Schematic and  the MAX22702 EV Kit Schematic f
 
 ## MAX22701 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                                          |     |   QTY | MFG PART #                                                                    | MANUFACTURER           | VALUE          | DESCRIPTION                                                                                                                                                   |
-|--------|------------------------------------------------------------------|-----|-------|-------------------------------------------------------------------------------|------------------------|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C4, C8, C11                                                  |     |     4 | C0603H102J1GAC                                                                | KEMET                  | 1000PF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL = 5%; MODEL = HT SERIES; TG = -55°C TO +200°C; TC = C0G                                                |
-|      2 | C2, C6, C9, C13                                                  |     |     4 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01                       | YAGEO; MURATA;MURATA   | 0.1µF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                                                   |
-|      3 | C3, C5, C10, C12                                                 |     |     4 | C2012X7S2A105K125; GRJ21BC72A105KE11; CGA4J3X7S2A105K125AB; GRM21BC72A105KE01 | TDK;MURATA; TDK;MURATA | 1µF            | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S                                                                     |
-|      4 | C7, C14                                                          |     |     2 | C0603C221K1GAC                                                                | KEMET                  | 220PF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 220PF; 100V; TOL = 10%; MODEL = C0G; TG = -55°C TO +125°C; TC = +                                                        |
-|      5 | C15, C16                                                         |     |     2 | T591D106M050ATE090                                                            | KEMET                  | 10µF           | CAP; SMT (7343-31); 10µF; 20%; 50V; TANTALUM CHIP                                                                                                             |
-|      6 | GNDA1, GNDA2, VSSB1, VSSB2                                       |     |     4 | 5011                                                                          | KEYSTONE               | N/A            | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                 |
-|      7 | INN_ENB1, INN_ENB2, INP_IN1, INP_IN2, REFA1, REFA2, REFB1, REFB2 |     |     8 | 142-0701-851                                                                  | JOHNSON COMPONENTS     | 142-0701-851   | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                                                   |
-|      8 | J1, J2                                                           |     |     2 | TSW-202-07-G-S                                                                | SAMTEC                 | TSW-202-07-G-S | CONNECTOR; MALE; THROUGH HOLE; SQUARE POST HEADER; STRAIGHT; 2PINS                                                                                            |
-|      9 | JA1, JA2                                                         |     |     2 | " 5-146128-2"                                                                 | TE CONNECTIVITY        | " 5-146128-2"  | CONNECTOR; HEADER ASSEMBLY; BREAKAWAY MALE; SMT; STRAIGHT; 4PINS                                                                                              |
-|     10 | OUT1, OUT2, VSSB1_TP, VSSB2_TP                                   |     |     4 | 1508-0-57-15-00-00-03-0                                                       | MILL-MAX               | N/A            | TEST POINT; SMT; PIN DIA = 0.110IN; TOTAL LENGTH = 0.17IN                                                                                                     |
-|     11 | R2, R4                                                           |     |     2 | CRCW120610R0FKEBHP                                                            | VISHAY                 | 10             | RES; SMT (1206); 10; 1%; ± 100PPM/°K; 0.75W ;                                                                                                                 |
-|     12 | R5, R6                                                           |     |     2 | CRCW06030000Z0                                                                | VISHAY DALE            | 0              | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.1W; THICK FILM                                                                                                            |
-|     13 | SU1, SU2                                                         |     |     2 | 531230-4                                                                      | TE CONNECTIVITY        | 531230-4       | TEST POINT; ECONOMY SHUNT ASSEMBLY; STR; TOTAL LENGTH = 2IN; BLACK; CONTACT BASE MATERIAL= BERYLLIUM COPPER                                                   |
-|     14 | T1, T2                                                           |     |     2 | 1984617                                                                       | PHOENIX CONTACT        | 1984617        | CONNECTOR; FEMALE; SMT; PCB TERMINAL BLOCK; RIGHT ANGLE; 2PINS                                                                                                |
-|     15 | U1, U2                                                           |     |     2 | MAX22701                                                                      | MAXIM                  | MAX22701       | EVKIT PART -IC; MAX22701; ULTRA-HIGH CMTI SILICON-CARBIDE (SIC) GATE DRIVER; PACKAGE OUTLINE: 21-0041; PACKAGE CODE: S8M+5; LAND PATTERN NO.: 90-0096; NSOIC8 |
-|     16 | VDDA1, VDDA2, VDDB1, VDDB2                                       |     |     4 | 5010                                                                          | KEYSTONE               | N/A            | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                   |
-|     17 | PCB                                                              |     |     1 | MAX22701                                                                      | MAXIM                  | PCB            | PCB:MAX22701                                                                                                                                                  |
-|     18 | MTH1-MTH4                                                        | DNI |     4 | 1902B                                                                         | GENERIC PART           | N/A            | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 3/8IN; NYLON                                                                                                          |
-|     19 | MTH1-MTH4                                                        | DNI |     4 | P440.375                                                                      | GENERIC PART           | N/A            | MACHINE SCREW; SLOTTED; PAN; 4-40IN; 3/8IN; NYLON                                                                                                             |
-|     20 | D1, D2                                                           | DNI |     2 | SL04                                                                          | VISHAY                 | SL04           | DIODE; SCH; SMT (DO-219AB); PIV = 40V; IF = 1.1A                                                                                                              |
-|     21 | R1, R3                                                           | DNI |     2 | CRCW12062R49FKEAHP                                                            | VISHAY                 | 2.49           | RES; SMT (1206); 2.49; 1%; ±100PPM/°K; 0.75W                                                                                                                  |
+| ITEM | REF_DES |  | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C4, C8, C11 |  | 4 | C0603H102J1GAC | KEMET | 1000PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL = 5%; MODEL = HT SERIES; TG = -55°C TO +200°C; TC = C0G |
+| 2 | C2, C6, C9, C13 |  | 4 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01 | YAGEO; MURATA;MURATA | 0.1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 3 | C3, C5, C10, C12 |  | 4 | C2012X7S2A105K125; GRJ21BC72A105KE11; CGA4J3X7S2A105K125AB; GRM21BC72A105KE01 | TDK;MURATA; TDK;MURATA | 1µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S |
+| 4 | C7, C14 |  | 2 | C0603C221K1GAC | KEMET | 220PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 220PF; 100V; TOL = 10%; MODEL = C0G; TG = -55°C TO +125°C; TC = + |
+| 5 | C15, C16 |  | 2 | T591D106M050ATE090 | KEMET | 10µF | CAP; SMT (7343-31); 10µF; 20%; 50V; TANTALUM CHIP |
+| 6 | GNDA1, GNDA2, VSSB1, VSSB2 |  | 4 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 7 | INN_ENB1, INN_ENB2, INP_IN1, INP_IN2, REFA1, REFA2, REFB1, REFB2 |  | 8 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 8 | J1, J2 |  | 2 | TSW-202-07-G-S | SAMTEC | TSW-202-07-G-S | CONNECTOR; MALE; THROUGH HOLE; SQUARE POST HEADER; STRAIGHT; 2PINS |
+| 9 | JA1, JA2 |  | 2 | " 5-146128-2" | TE CONNECTIVITY | " 5-146128-2" | CONNECTOR; HEADER ASSEMBLY; BREAKAWAY MALE; SMT; STRAIGHT; 4PINS |
+| 10 | OUT1, OUT2, VSSB1_TP, VSSB2_TP |  | 4 | 1508-0-57-15-00-00-03-0 | MILL-MAX | N/A | TEST POINT; SMT; PIN DIA = 0.110IN; TOTAL LENGTH = 0.17IN |
+| 11 | R2, R4 |  | 2 | CRCW120610R0FKEBHP | VISHAY | 10 | RES; SMT (1206); 10; 1%; ± 100PPM/°K; 0.75W ; |
+| 12 | R5, R6 |  | 2 | CRCW06030000Z0 | VISHAY DALE | 0 | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.1W; THICK FILM |
+| 13 | SU1, SU2 |  | 2 | 531230-4 | TE CONNECTIVITY | 531230-4 | TEST POINT; ECONOMY SHUNT ASSEMBLY; STR; TOTAL LENGTH = 2IN; BLACK; CONTACT BASE MATERIAL= BERYLLIUM COPPER |
+| 14 | T1, T2 |  | 2 | 1984617 | PHOENIX CONTACT | 1984617 | CONNECTOR; FEMALE; SMT; PCB TERMINAL BLOCK; RIGHT ANGLE; 2PINS |
+| 15 | U1, U2 |  | 2 | MAX22701 | MAXIM | MAX22701 | EVKIT PART -IC; MAX22701; ULTRA-HIGH CMTI SILICON-CARBIDE (SIC) GATE DRIVER; PACKAGE OUTLINE: 21-0041; PACKAGE CODE: S8M+5; LAND PATTERN NO.: 90-0096; NSOIC8 |
+| 16 | VDDA1, VDDA2, VDDB1, VDDB2 |  | 4 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 17 | PCB |  | 1 | MAX22701 | MAXIM | PCB | PCB:MAX22701 |
+| 18 | MTH1-MTH4 | DNI | 4 | 1902B | GENERIC PART | N/A | STANDOFF; FEMALE-THREADED; HEX; 4-40IN; 3/8IN; NYLON |
+| 19 | MTH1-MTH4 | DNI | 4 | P440.375 | GENERIC PART | N/A | MACHINE SCREW; SLOTTED; PAN; 4-40IN; 3/8IN; NYLON |
+| 20 | D1, D2 | DNI | 2 | SL04 | VISHAY | SL04 | DIODE; SCH; SMT (DO-219AB); PIV = 40V; IF = 1.1A |
+| 21 | R1, R3 | DNI | 2 | CRCW12062R49FKEAHP | VISHAY | 2.49 | RES; SMT (1206); 2.49; 1%; ±100PPM/°K; 0.75W |
 
 Evaluates  MAX22700D-MAX22702D
 
@@ -317,35 +317,35 @@ MAX22701 EV Kit PCB Layout-Bottom Silkscreen
 
 ## MAX22702 EV Kit Bill of Materials
 
-| ITEM     | REF_DES                                                          |     | QTY   | MFG PART #                                                                             | MANUFACTURER                           | VALUE          | DESCRIPTION                                                                                                                                                                             |
-|----------|------------------------------------------------------------------|-----|-------|----------------------------------------------------------------------------------------|----------------------------------------|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1        | C1, C4, C8, C11                                                  |     | 4     | C0603H102J1GAC                                                                         | KEMET                                  | 1000PF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL = 5%; MODEL = HT SERIES; TG = -55°C TO +200°C; TC = C0G                                                                          |
-| 2        | C2, C6, C9, C13                                                  |     | 4     | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A | YAGEO;MURATA; MURATA;TAIYO YUDEN; AVX  | 0.1µF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125 DEGC; TC = X7R                                                                                          |
-| 3        | C3, C5, C10, C12                                                 |     | 4     | C2012X7S2A105K125AB; GRJ21BC72A105KE11; CGA4J3X7S2A105K125AB; GRM21BC72A105KE01        | TDK;MURATA;TDK                         | 1µF            | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S                                                                                               |
-| 4        | C7, C14                                                          |     | 2     | C0603C221K1GAC                                                                         | KEMET                                  | 220PF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 220PF; 100V; TOL = 10%; MODEL = C0G; TG = -55°C TO +125°C; TC = +                                                                                  |
-| 5        | C15, C16                                                         |     | 2     | T591D106M050ATE090                                                                     | KEMET                                  | 10µF           | CAP; SMT (7343-31); 10µF; 20%; 50V; TANTALUM CHIP                                                                                                                                       |
-| 6        | D3, D4                                                           |     | 2     | MMSZ5234B-7-F                                                                          | DIODES INCORPORATED                    | 6.2V           | DIODE; ZNR; SMT (SOD-123); VZ = 6.2V; IZ = 0.02A                                                                                                                                        |
-| 7        | GNDA1, GNDA2, VSSB1, VSSB2                                       |     | 4     | 5011                                                                                   | KEYSTONE                               | N/A            | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                           |
-| 8        | INN_ENB1, INN_ENB2, INP_IN1, INP_IN2, REFA1, REFA2, REFB1, REFB2 |     | 8     | 142-0701-851                                                                           | JOHNSON COMPONENTS                     | 142-0701-851   | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                                                                             |
-| 9        | J1, J2                                                           |     | 2     | TSW-202-07-G-S                                                                         | SAMTEC                                 | TSW-202-07-G-S | CONNECTOR; MALE; THROUGH HOLE; SQUARE POST HEADER; STRAIGHT; 2PINS                                                                                                                      |
-| 10       | J3, J4                                                           |     | 2     | PEC02SAAN                                                                              | SULLINS                                | PEC02SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                                               |
-| 11       | JA1, JA2                                                         |     | 2     | 5-146128-2                                                                             | TE CONNECTIVITY                        | 5-146128-2     | CONNECTOR; HEADER ASSEMBLY; BREAKAWAY MALE; SMT; STRAIGHT; 4PINS                                                                                                                        |
-| 12       | MTH1-MTH4                                                        |     | 4     | 9032                                                                                   | KEYSTONE                               | 9032           | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                                               |
-| 13       | OUT1, OUT2, VSSB1_TP, VSSB2_TP                                   |     | 4     | 1508-0-57-15-00-00-03-0                                                                | MILL-MAX                               | N/A            | TEST POINT; SMT; PIN DIA = 0.110IN; TOTAL LENGTH=0.17IN                                                                                                                                 |
-| 14       | R2, R4                                                           |     | 2     | CRCW120610R0FKEBHP                                                                     | VISHAY                                 | 10             | RES; SMT (1206); 10; 1%; ± 100PPM/°K; 0.75W ;                                                                                                                                           |
-| 15       | R5, R7                                                           |     | 2     | MCR03EZPFX2002; ERJ-3EKF2002; CR0603-FX-2002ELF; CRCW060320K0FK                        | ROHM;PANASONIC; BOURNS; VISHAY DALE    | 20K            | RESISTOR; 0603; 20K Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                   |
-| 16       | R6, R8                                                           |     | 2     | CRCW0603110KFK                                                                         | VISHAY DALE                            | 110K           | RESISTOR, 0603, 110K, 1%, 100PPM, 0.10W, THICK FILM                                                                                                                                     |
-| 17       | R9, R10                                                          |     | 2     | CRCW06030000Z0                                                                         | VISHAY DALE                            | 0              | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.1W; THICK FILM                                                                                                                                      |
-| 18       | SU1, SU2                                                         |     | 2     | 531230-4                                                                               | TE CONNECTIVITY                        | 531230-4       | TEST POINT; ECONOMY SHUNT ASSEMBLY; STR; TOTAL LENGTH = 2IN; BLACK; CONTACT BASE MATERIAL= BERYLLIUM COPPER                                                                             |
-| 19       | SU3, SU4                                                         |     | 2     | S1100-B;SX1100-B; STC02SYAN                                                            | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B       | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                            |
-| 20       | T1, T2                                                           |     | 2     | 1984620                                                                                | PHOENIX CONTACT                        | 1984620        | CONNECTOR; FEMALE; SMT; COMBICON COMPACT; RIGHT ANGLE; 3PINS                                                                                                                            |
-| 21       | U1, U2                                                           |     | 2     | MAX22702                                                                               | MAXIM                                  | MAX22702       | EVKIT PART -IC; MAX22702; ULTRA-HIGH CMTI SILICON-CARBIDE (SIC) AND GALLIUM NITRIDE (GAN) GATE DRIVER; PACKAGE OUTLINE: 21-0041; PACKAGE CODE: S8M+5; LAND PATTERN NO.: 90-0096; NSOIC8 |
-| 22       | VDDA1, VDDA2, VDDB1, VDDB2                                       |     | 4     | 5010                                                                                   | KEYSTONE                               | N/A            | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                                               |
-| 23       | PCB                                                              |     | 1     | MAX22702                                                                               | MAXIM                                  | PCB            | PCB:MAX22702                                                                                                                                                                            |
-| 24       | D1, D2                                                           | DNI | 2     | SL04                                                                                   | VISHAY                                 | SL04           | DIODE; SCH; SMT (DO-219AB); PIV = 40V; IF = 1.1A                                                                                                                                        |
-| 25       | R1, R3                                                           | DNI | 2     | CRCW12062R49FKEAHP                                                                     | VISHAY                                 | 2.49           | RES; SMT (1206); 2.49; 1%; ± 100PPM/°K; 0.75W                                                                                                                                           |
-| 26       | C19, C20                                                         | DNP | 0     | N/A                                                                                    | N/A                                    | OPEN           | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                                                                                |
-| 27 TOTAL | C17, C18                                                         | DNP | 0 69  | N/A                                                                                    | N/A                                    | OPEN           | PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR                                                                                                                                                |
+| ITEM | REF_DES |  | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C4, C8, C11 |  | 4 | C0603H102J1GAC | KEMET | 1000PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 100V; TOL = 5%; MODEL = HT SERIES; TG = -55°C TO +200°C; TC = C0G |
+| 2 | C2, C6, C9, C13 |  | 4 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01; HMK107B7104KA; 06031C104KAT2A | YAGEO;MURATA; MURATA;TAIYO YUDEN; AVX | 0.1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125 DEGC; TC = X7R |
+| 3 | C3, C5, C10, C12 |  | 4 | C2012X7S2A105K125AB; GRJ21BC72A105KE11; CGA4J3X7S2A105K125AB; GRM21BC72A105KE01 | TDK;MURATA;TDK | 1µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S |
+| 4 | C7, C14 |  | 2 | C0603C221K1GAC | KEMET | 220PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 220PF; 100V; TOL = 10%; MODEL = C0G; TG = -55°C TO +125°C; TC = + |
+| 5 | C15, C16 |  | 2 | T591D106M050ATE090 | KEMET | 10µF | CAP; SMT (7343-31); 10µF; 20%; 50V; TANTALUM CHIP |
+| 6 | D3, D4 |  | 2 | MMSZ5234B-7-F | DIODES INCORPORATED | 6.2V | DIODE; ZNR; SMT (SOD-123); VZ = 6.2V; IZ = 0.02A |
+| 7 | GNDA1, GNDA2, VSSB1, VSSB2 |  | 4 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 8 | INN_ENB1, INN_ENB2, INP_IN1, INP_IN2, REFA1, REFA2, REFB1, REFB2 |  | 8 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 9 | J1, J2 |  | 2 | TSW-202-07-G-S | SAMTEC | TSW-202-07-G-S | CONNECTOR; MALE; THROUGH HOLE; SQUARE POST HEADER; STRAIGHT; 2PINS |
+| 10 | J3, J4 |  | 2 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 11 | JA1, JA2 |  | 2 | 5-146128-2 | TE CONNECTIVITY | 5-146128-2 | CONNECTOR; HEADER ASSEMBLY; BREAKAWAY MALE; SMT; STRAIGHT; 4PINS |
+| 12 | MTH1-MTH4 |  | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 13 | OUT1, OUT2, VSSB1_TP, VSSB2_TP |  | 4 | 1508-0-57-15-00-00-03-0 | MILL-MAX | N/A | TEST POINT; SMT; PIN DIA = 0.110IN; TOTAL LENGTH=0.17IN |
+| 14 | R2, R4 |  | 2 | CRCW120610R0FKEBHP | VISHAY | 10 | RES; SMT (1206); 10; 1%; ± 100PPM/°K; 0.75W ; |
+| 15 | R5, R7 |  | 2 | MCR03EZPFX2002; ERJ-3EKF2002; CR0603-FX-2002ELF; CRCW060320K0FK | ROHM;PANASONIC; BOURNS; VISHAY DALE | 20K | RESISTOR; 0603; 20K Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| 16 | R6, R8 |  | 2 | CRCW0603110KFK | VISHAY DALE | 110K | RESISTOR, 0603, 110K, 1%, 100PPM, 0.10W, THICK FILM |
+| 17 | R9, R10 |  | 2 | CRCW06030000Z0 | VISHAY DALE | 0 | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.1W; THICK FILM |
+| 18 | SU1, SU2 |  | 2 | 531230-4 | TE CONNECTIVITY | 531230-4 | TEST POINT; ECONOMY SHUNT ASSEMBLY; STR; TOTAL LENGTH = 2IN; BLACK; CONTACT BASE MATERIAL= BERYLLIUM COPPER |
+| 19 | SU3, SU4 |  | 2 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 20 | T1, T2 |  | 2 | 1984620 | PHOENIX CONTACT | 1984620 | CONNECTOR; FEMALE; SMT; COMBICON COMPACT; RIGHT ANGLE; 3PINS |
+| 21 | U1, U2 |  | 2 | MAX22702 | MAXIM | MAX22702 | EVKIT PART -IC; MAX22702; ULTRA-HIGH CMTI SILICON-CARBIDE (SIC) AND GALLIUM NITRIDE (GAN) GATE DRIVER; PACKAGE OUTLINE: 21-0041; PACKAGE CODE: S8M+5; LAND PATTERN NO.: 90-0096; NSOIC8 |
+| 22 | VDDA1, VDDA2, VDDB1, VDDB2 |  | 4 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 23 | PCB |  | 1 | MAX22702 | MAXIM | PCB | PCB:MAX22702 |
+| 24 | D1, D2 | DNI | 2 | SL04 | VISHAY | SL04 | DIODE; SCH; SMT (DO-219AB); PIV = 40V; IF = 1.1A |
+| 25 | R1, R3 | DNI | 2 | CRCW12062R49FKEAHP | VISHAY | 2.49 | RES; SMT (1206); 2.49; 1%; ± 100PPM/°K; 0.75W |
+| 26 | C19, C20 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 27 TOTAL | C17, C18 | DNP | 0 69 | N/A | N/A | OPEN | PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR |
 
 │
 
@@ -399,10 +399,10 @@ MAX22702 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                              | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 10/19           | Initial release                                                                          | -               |
-|                 1 | 3/20            | Removed future product designation from MAX22702EVKIT# in the Ordering Information table | 7               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/19 | Initial release | - |
+| 1 | 3/20 | Removed future product designation from MAX22702EVKIT# in the Ordering Information table | 7 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

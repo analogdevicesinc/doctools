@@ -35,8 +35,8 @@ Call toll free 1-800-998-8800 for free samples or literature.
 
 Features
 
-| (TA = +25°C. Note 1.)   |
-|-------------------------|
+| (TA = +25°C. Note 1.) |
+| - |
 
 <!-- image -->
 

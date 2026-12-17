@@ -94,11 +94,11 @@ This process takes less than 10 minutes after download -ing the software package
 
 ## Table 1. MAX1471 EV Kit Installed Files and Folders
 
-| FILE NAME             | DESCRIPTION                                |
-|-----------------------|--------------------------------------------|
-| ISM RADIO GUI.exe     | Application GUI                            |
-| MaximStyle.dll        | Supporting DLL file for software operation |
-| MAX1471_Registers.xml | Register definition file                   |
+| FILE NAME | DESCRIPTION |
+| - | - |
+| ISM RADIO GUI.exe | Application GUI |
+| MaximStyle.dll | Supporting DLL file for software operation |
+| MAX1471_Registers.xml | Register definition file |
 
 *required for operation of the MAX1471 EV kit with the GUI software.
 
@@ -125,10 +125,10 @@ No changes are needed for the FTHR board when first receiving  the  MAX1471EVKIT
 
 ## Table 2. MAX1471 EV Kit Jumper Settings
 
-| JUMPERS   | POSITION   | EV KIT FUNCTION                               |
-|-----------|------------|-----------------------------------------------|
-| J4        | 1-2*       | Power from L3OUT (FTHR board)                 |
-| J4        | 2-3        | Power from PMOD interface (VDD, pin 6 of JU4) |
+| JUMPERS | POSITION | EV KIT FUNCTION |
+| - | - | - |
+| J4 | 1-2* | Power from L3OUT (FTHR board) |
+| J4 | 2-3 | Power from PMOD interface (VDD, pin 6 of JU4) |
 
 *Default position.
 
@@ -149,12 +149,12 @@ Evaluates: MAX1471
 
 Figure 3. MAX1471 EV Kit Orientation to FTHR Board
 
-| NAME   | COLOR   | EVKIT FUNCTION                |
-|--------|---------|-------------------------------|
-| VDD    | Red     | 2.4V to 5.5V power supply pin |
-| GND    | Black   | Ground                        |
-| FDATA  | Yellow  | FSK Demodulated data output   |
-| ADATA  | Green   | ASK Demodulated data output   |
+| NAME | COLOR | EVKIT FUNCTION |
+| - | - | - |
+| VDD | Red | 2.4V to 5.5V power supply pin |
+| GND | Black | Ground |
+| FDATA | Yellow | FSK Demodulated data output |
+| ADATA | Green | ASK Demodulated data output |
 
 <!-- image -->
 
@@ -423,12 +423,12 @@ Figure 19. DRX Timers
 
 Figure 20. OFF Timer Configuration
 
-|   PRESCALE1 |   PRESCALE0 | t OFF TIME BASE (1 LSB)   | MIN t OFF REG 0x4 = 0x00 REG 0x5 = 0x01   | MAX t OFF REG 0x4 = 0xFF REG 0x5 = 0xFF   |
-|-------------|-------------|---------------------------|-------------------------------------------|-------------------------------------------|
-|           0 |           0 | 120µs                     | 120µs                                     | 7.86s                                     |
-|           0 |           1 | 480µs                     | 480µs                                     | 31.46s                                    |
-|           1 |           0 | 1920µs                    | 1.92ms                                    | 2 min 6s                                  |
-|           1 |           1 | 7680µs                    | 7.68ms                                    | 8 min 23s                                 |
+| PRESCALE1 | PRESCALE0 | t OFF TIME BASE (1 LSB) | MIN t OFF REG 0x4 = 0x00 REG 0x5 = 0x01 | MAX t OFF REG 0x4 = 0xFF REG 0x5 = 0xFF |
+| - | - | - | - | - |
+| 0 | 0 | 120µs | 120µs | 7.86s |
+| 0 | 1 | 480µs | 480µs | 31.46s |
+| 1 | 0 | 1920µs | 1.92ms | 2 min 6s |
+| 1 | 1 | 7680µs | 7.68ms | 8 min 23s |
 
 <!-- image -->
 
@@ -460,17 +460,17 @@ This  portion  of  the  GUI  contains  a  Log  File  text  block, which is used 
 
 ## Table 5. RF-Timer Configuration
 
-| TIME BASE (1 LSB)   | MIN t RF REG 0x7 = 0x00 REG 0x8 = 0x01   | MAX t RF REG 0x7 = 0xFF REG 0x8 = 0xFF   |
-|---------------------|------------------------------------------|------------------------------------------|
-| 120µs               | 120µs                                    | 7.86s                                    |
+| TIME BASE (1 LSB) | MIN t RF REG 0x7 = 0x00 REG 0x8 = 0x01 | MAX t RF REG 0x7 = 0xFF REG 0x8 = 0xFF |
+| - | - | - |
+| 120µs | 120µs | 7.86s |
 
 ## Table 6. CPU-Timer Configuration
 
 Figure 22. RF Settle Timer Configuration
 
-| TIME BASE (1 LSB)   | MIN t CPU REG 0x6 = 0X01   | MAX t CPU REG 0x6 = 0XFF   |
-|---------------------|----------------------------|----------------------------|
-| 120µs               | 120µs                      | 30.72ms                    |
+| TIME BASE (1 LSB) | MIN t CPU REG 0x6 = 0X01 | MAX t CPU REG 0x6 = 0XFF |
+| - | - | - |
+| 120µs | 120µs | 30.72ms |
 
 <!-- image -->
 
@@ -522,22 +522,22 @@ Most of the registers in the MAX1471 are both readable and  writable.  The  read
 
 ## Ordering Information
 
-| PART             | TYPE                         |
-|------------------|------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX1471EVKIT-315 | MAX1471EVKIT tuned to 315MHz |
 | MAX1471EVKIT-433 | MAX1471EVKIT tuned to 433MHz |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE               |
-|----------------------------------------|--------------|-----------------------|
-| YXC Crystal                            | -            | www.yxcxtal.com       |
-| Johnson Components/Cinch               | -            | www.belfuse.com/cinch |
-| Keystone                               | 800-221-5510 | www.keyelco.com       |
-| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com        |
-| Panasonic                              | -            | -                     |
-| Sullins                                | 760-744-0125 | www.sullinscorp.com   |
-| Vishay Dale                            | 800-433-5700 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| YXC Crystal | - | www.yxcxtal.com |
+| Johnson Components/Cinch | - | www.belfuse.com/cinch |
+| Keystone | 800-221-5510 | www.keyelco.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com |
+| Panasonic | - | - |
+| Sullins | 760-744-0125 | www.sullinscorp.com |
+| Vishay Dale | 800-433-5700 | www.vishay.com |
 
 Note: Indicate that you are using the MAX1471 when contacting these component suppliers.
 
@@ -761,51 +761,51 @@ Evaluates: MAX1471
 
 ## MAX1471 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                  | DNI/DNP   |   QTY | MFG PART #                                                                                                      | MANUFACTURER                                               | VALUE          | DESCRIPTION                                                                                                                                                    |
-|--------|------------------------------------------|-----------|-------|-----------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | ADATA                                    | -         |     1 | 5116 KEYSTONE                                                                                                   | 5116 KEYSTONE                                              | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                             |
-|      2 | C1, C2, C14, C15, C19, C20, C23, C29-C33 | -         |    12 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN                                          | KEMET;MURATA;TDK; SAMSUNG ELECTRONIC                       | 0.01UF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                    |
-|      3 | C3                                       | -         |     1 | C0402C0G500-151JNP; GCM1555C1H151JA16                                                                           | VENKEL LTD.;MURATA                                         | 150PF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 150PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                      |
-|      4 | C4                                       | -         |     1 | C0402C331J5GAC; GRM1555C1H331JA01                                                                               | KEMET;MURATA                                               | 330PF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 330PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                      |
-|      5 | C5, C27                                  | -         |     2 | GRM155R71C473KA01                                                                                               | MURATA                                                     | 0.047UF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                   |
-|      6 | C6, C26                                  | -         |     2 | CGA2B3X7R1H104K050BB; C1005X7R1H104K050BB; GRM155R71H104KE14; GCM155R71H104KE02; C1005X7R1H104K050BE            | TDK;TDK;MURATA; MURATA;TDK                                 | 0.1UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                     |
-|      7 | C7, C8, C11                              | -         |     3 | C0402C101J5GAC; NMC0402NPO101J; CC0402JRNPO9BN101; GRM1555C1H101JA01; C1005C0G1H101J050BA; CGA2B2C0G1H101J050BA | KEMET; NIC COMPONENTS CORP.; YAGEO PHICOMP; MURATA;TDK;TDK | 100PF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                      |
-|      8 | C9                                       | -         |     1 | GJM1555C1H1R0BB01                                                                                               | MURATA                                                     | 1PF            | CAP; SMT (0402); 1PF; +/-0.1PF; 50V; C0G; CERAMIC CHIP                                                                                                         |
-|      9 | C10                                      | -         |     1 | GRM1555C1H221FA01                                                                                               | MURATA                                                     | 220PF          | CAP; SMT (0402); 220PF; 1%; 50V; C0G; CERAMIC CHIP                                                                                                             |
-|     10 | C12                                      | -         |     1 | C0402C152K5RAC; GRM155R71H152KA01                                                                               | KEMET;MURATA                                               | 1500PF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 1500PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                    |
-|     11 | C21                                      | -         |     1 | C0402C0G500-560JNE; CC0402JRNPO9BN560; GCM1555C1H560JA16                                                        | VENKEL LTD; YAGEO PHICOMP; MURATA                          | 56PF           | CAPACITOR; SMT (0402); CERAMIC CHIP; 56PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                       |
-|     12 | C22                                      | -         |     1 | C0402C121J5GAC; GCM1555C1H121JA16                                                                               | KEMET;MURATA                                               | 120PF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 120PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                      |
-|     13 | FDATA                                    | -         |     1 | 5004                                                                                                            | KEYSTONE                                                   | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                            |
-|     14 | GND                                      | -         |     1 | 5011                                                                                                            | KEYSTONE                                                   | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                        |
-|     15 | GND1                                     | -         |     1 | 5001                                                                                                            | KEYSTONE                                                   | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; |
-|     16 | H1                                       | -         |     1 | PRPC016SFAN-RC                                                                                                  | SULLINS ELECTRONICS CORP                                   | PRPC016SFAN-RC | STRAIGHT; 16PINS                                                                                                                                               |
-|     17 | H2                                       | -         |     1 | PRPC012SFAN-RC                                                                                                  | SULLINS ELECTRONICS CORP                                   | PRPC012SFAN-RC | CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; STRAIGHT; 12PINS                                                                                                   |
-|     19 | L1                                       | -         |     1 | LQW18AN56NJ00                                                                                                   | MURATA                                                     | 56NH           | INDUCTOR; SMT (0603); WIREWOUND; 56NH; 5%; 0.36A                                                                                                               |
-|     20 | L2                                       | -         |     1 | LQW15AN16NG00                                                                                                   | MURATA                                                     | 16NH           | INDUCTOR; SMT (0402); WIREWOUND CHIP; 16NH; TOL=+/-2%; 0.37A                                                                                                   |
-|        | R1, R2, R6, R7                           | -         |     4 | CRCW0402100KFK;                                                                                                 | VISHAY;YAGEO                                               | 100K           | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                          |
-|     21 |                                          |           |       | RC0402FR-07100KL                                                                                                |                                                            |                |                                                                                                                                                                |
-|     22 | R3, R8                                   | -         |     2 | PNM0402E2502BS                                                                                                  | VISHAY DALE                                                | 25K            | RESISTOR; 0402; 25K OHM; 0.1%; 25PPM; 0.05W; THIN FILM                                                                                                         |
-|     23 | R4, R9, R11, R12, R14, R16, R17, R19     | -         |     8 | RC0402JR-070RL; CR0402-16W-000RJT                                                                               | YAGEO PHYCOMP; VENKEL LTD.                                 |                | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                                                                                        |
-|     24 | RF_IN                                    | -         |     1 | 142-0701-851                                                                                                    | JOHNSON COMPONENTS                                         | 142-0701-851   | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                                                    |
-|     25 | SU1                                      | -         |     1 | STC02SYAN                                                                                                       | SULLINS ELECTRONICS CORP                                   | STC02SYAN      | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                                        |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | ADATA | - | 1 | 5116 KEYSTONE | 5116 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | C1, C2, C14, C15, C19, C20, C23, C29-C33 | - | 12 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN | KEMET;MURATA;TDK; SAMSUNG ELECTRONIC | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | C3 | - | 1 | C0402C0G500-151JNP; GCM1555C1H151JA16 | VENKEL LTD.;MURATA | 150PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 150PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 4 | C4 | - | 1 | C0402C331J5GAC; GRM1555C1H331JA01 | KEMET;MURATA | 330PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 330PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 5 | C5, C27 | - | 2 | GRM155R71C473KA01 | MURATA | 0.047UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 6 | C6, C26 | - | 2 | CGA2B3X7R1H104K050BB; C1005X7R1H104K050BB; GRM155R71H104KE14; GCM155R71H104KE02; C1005X7R1H104K050BE | TDK;TDK;MURATA; MURATA;TDK | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 7 | C7, C8, C11 | - | 3 | C0402C101J5GAC; NMC0402NPO101J; CC0402JRNPO9BN101; GRM1555C1H101JA01; C1005C0G1H101J050BA; CGA2B2C0G1H101J050BA | KEMET; NIC COMPONENTS CORP.; YAGEO PHICOMP; MURATA;TDK;TDK | 100PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 8 | C9 | - | 1 | GJM1555C1H1R0BB01 | MURATA | 1PF | CAP; SMT (0402); 1PF; +/-0.1PF; 50V; C0G; CERAMIC CHIP |
+| 9 | C10 | - | 1 | GRM1555C1H221FA01 | MURATA | 220PF | CAP; SMT (0402); 220PF; 1%; 50V; C0G; CERAMIC CHIP |
+| 10 | C12 | - | 1 | C0402C152K5RAC; GRM155R71H152KA01 | KEMET;MURATA | 1500PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1500PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 11 | C21 | - | 1 | C0402C0G500-560JNE; CC0402JRNPO9BN560; GCM1555C1H560JA16 | VENKEL LTD; YAGEO PHICOMP; MURATA | 56PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 56PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 12 | C22 | - | 1 | C0402C121J5GAC; GCM1555C1H121JA16 | KEMET;MURATA | 120PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 120PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 13 | FDATA | - | 1 | 5004 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 14 | GND | - | 1 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 15 | GND1 | - | 1 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; |
+| 16 | H1 | - | 1 | PRPC016SFAN-RC | SULLINS ELECTRONICS CORP | PRPC016SFAN-RC | STRAIGHT; 16PINS |
+| 17 | H2 | - | 1 | PRPC012SFAN-RC | SULLINS ELECTRONICS CORP | PRPC012SFAN-RC | CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; STRAIGHT; 12PINS |
+| 19 | L1 | - | 1 | LQW18AN56NJ00 | MURATA | 56NH | INDUCTOR; SMT (0603); WIREWOUND; 56NH; 5%; 0.36A |
+| 20 | L2 | - | 1 | LQW15AN16NG00 | MURATA | 16NH | INDUCTOR; SMT (0402); WIREWOUND CHIP; 16NH; TOL=+/-2%; 0.37A |
+|  | R1, R2, R6, R7 | - | 4 | CRCW0402100KFK; | VISHAY;YAGEO | 100K | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM |
+| 21 |  |  |  | RC0402FR-07100KL |  |  |  |
+| 22 | R3, R8 | - | 2 | PNM0402E2502BS | VISHAY DALE | 25K | RESISTOR; 0402; 25K OHM; 0.1%; 25PPM; 0.05W; THIN FILM |
+| 23 | R4, R9, R11, R12, R14, R16, R17, R19 | - | 8 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD. |  | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+| 24 | RF_IN | - | 1 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 25 | SU1 | - | 1 | STC02SYAN | SULLINS ELECTRONICS CORP | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
 
 ## MAX1471 EV Kit Bill of Materials (continued)
 
-| ITEM   | REF_DES           | DNI/DNP   |   QTY | MFG PART #                        | MANUFACTURER                       | VALUE             | DESCRIPTION                                                                                           |
-|--------|-------------------|-----------|-------|-----------------------------------|------------------------------------|-------------------|-------------------------------------------------------------------------------------------------------|
-| 26     | U1                | -         |     1 | MAX1471ATJ+                       | MAXIM                              | MAX1471ATJ+       | IC; RECV; 315MHZ/434MHZ LOW-POWER, 3V/5V ASK/FSK SUPERHETERODYNE RECEIVER; QFN32-EP 5X5               |
-| 27     | VDD               | -         |     1 | 5010                              | KEYSTONE                           | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
-| 28     | Y1                | -         |     1 | X503213225625MED4SI               | YXC                                | 13.225625MHZ      | EVKIT PART -CRYSTAL; SMT; 3PF; 13.225625MHZ; +/-20PPM;                                                |
-| 29     | Y2                | -         |     1 | SFECF10M7EA00                     | MURATA                             | SFECF10M7EA00     | FILTER; BNDPS; SMT; 10.7MHZ; 3DB BANDWIDTH=330KHZ                                                     |
-| 30     | PCB               | -         |     1 | MAX1471433MHZ                     | MAXIM                              | PCB               | PCB:MAX1471433MHZ                                                                                     |
-| 31     | J1                | DNI       |     1 | PPPC161LFBN-RC                    | SULLINS ELECTRONICS CORP           | PPPC161LFBN-RC    | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS                  |
-| 32     | J2                | DNI       |     1 | PPPC121LFBN-RC                    | SULLINS ELECTRONICS CORP           | PPPC121LFBN-RC    | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS                                      |
-| 33     | U2                | DNI       |     1 | MAX32630FTHR#                     | MAXIM                              | MAX32620FTHR#     | EVKIT PART - MODULE; BOARD ASSEMBLY; THROUGH HOLE; RAPID DEVELOPMENT PLATFORM;                        |
-| 34     | H3                | DNP       |     0 | TSW-106-25-T-S-RA                 | SAMTEC                             | TSW-106-25-T-S-RA | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 6PINS                             |
-| 35     | R5, R10, R15, R18 | DNP       |     0 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD.         |                   | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                               |
-| 36     | R13               | DNP       |     0 | CRCW0402200KFK; RF73H1ELTP2003    | VISHAY DALE; KOA SPEER ELECTRONICS | 200K              | RESISTOR; 0402; 200K; 1%; 100PPM; 0.0625W; THICK FILM                                                 |
-| 37     | C16, C17          | DNP       |     0 | N/A                               | N/A                                | OPEN              | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                              |
-| TOTAL  |                   |           |    59 |                                   |                                    |                   |                                                                                                       |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 26 | U1 | - | 1 | MAX1471ATJ+ | MAXIM | MAX1471ATJ+ | IC; RECV; 315MHZ/434MHZ LOW-POWER, 3V/5V ASK/FSK SUPERHETERODYNE RECEIVER; QFN32-EP 5X5 |
+| 27 | VDD | - | 1 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 28 | Y1 | - | 1 | X503213225625MED4SI | YXC | 13.225625MHZ | EVKIT PART -CRYSTAL; SMT; 3PF; 13.225625MHZ; +/-20PPM; |
+| 29 | Y2 | - | 1 | SFECF10M7EA00 | MURATA | SFECF10M7EA00 | FILTER; BNDPS; SMT; 10.7MHZ; 3DB BANDWIDTH=330KHZ |
+| 30 | PCB | - | 1 | MAX1471433MHZ | MAXIM | PCB | PCB:MAX1471433MHZ |
+| 31 | J1 | DNI | 1 | PPPC161LFBN-RC | SULLINS ELECTRONICS CORP | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS |
+| 32 | J2 | DNI | 1 | PPPC121LFBN-RC | SULLINS ELECTRONICS CORP | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS |
+| 33 | U2 | DNI | 1 | MAX32630FTHR# | MAXIM | MAX32620FTHR# | EVKIT PART - MODULE; BOARD ASSEMBLY; THROUGH HOLE; RAPID DEVELOPMENT PLATFORM; |
+| 34 | H3 | DNP | 0 | TSW-106-25-T-S-RA | SAMTEC | TSW-106-25-T-S-RA | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 6PINS |
+| 35 | R5, R10, R15, R18 | DNP | 0 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD. |  | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+| 36 | R13 | DNP | 0 | CRCW0402200KFK; RF73H1ELTP2003 | VISHAY DALE; KOA SPEER ELECTRONICS | 200K | RESISTOR; 0402; 200K; 1%; 100PPM; 0.0625W; THICK FILM |
+| 37 | C16, C17 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |
+| TOTAL |  |  | 59 |  |  |  |  |
 
 ## MAX1471 EV Kit Schematics
 
@@ -839,11 +839,11 @@ MAX1471 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                             | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 9/16            | Initial release                                                                                                                         | -               |
-|                 1 | 1/19            | Adjusted text to correlate with component corrections, Corrected schematic component value to match the BOM table: C3, C4, C21, and C22 | 3, 11           |
-|                 2 | 10/20           | Updated EV kit with a new hardware description                                                                                          | 1-33            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/16 | Initial release | - |
+| 1 | 1/19 | Adjusted text to correlate with component corrections, Corrected schematic component value to match the BOM table: C3, C4, C21, and C22 | 3, 11 |
+| 2 | 10/20 | Updated EV kit with a new hardware description | 1-33 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -9,23 +9,23 @@ The MAX5072 includes a power-good output for converter  1,  a  reset  output,  a
 
 The MAX5072 is available in a thermally enhanced 32-pin thin QFN package.
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                 |
-|-------------------|-------|-----------------------------------------------------------------------------|
-| C1, C16           |     2 | 10µF ±20%, 16V X5R ceramic capacitors (1206) TDK C3216X5R1C106M             |
-| C2                |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K               |
-| C3, C13, C15, C17 |     4 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K            |
-| C4                |     1 | 47µF ±20%, 10V aluminum electrolytic capacitor (6.3mmx6.0mm) Sanyo 10CV47EX |
-| C5, C6            |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101J             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C16 | 2 | 10µF ±20%, 16V X5R ceramic capacitors (1206) TDK C3216X5R1C106M |
+| C2 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K |
+| C3, C13, C15, C17 | 4 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C4 | 1 | 47µF ±20%, 10V aluminum electrolytic capacitor (6.3mmx6.0mm) Sanyo 10CV47EX |
+| C5, C6 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101J |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C7, C12       |     2 | 560pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H561J   |
-| C8            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K  |
-| C9, C20       |     2 | 0.22µF ±20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224M |
-| C10           |     1 | 2200pF ±10%, 50V C0G ceramic capacitor (0603) TDK C1608X7R1H222K  |
-| C11           |     1 | 22pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H220J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7, C12 | 2 | 560pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H561J |
+| C8 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K |
+| C9, C20 | 2 | 0.22µF ±20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224M |
+| C10 | 1 | 2200pF ±10%, 50V C0G ceramic capacitor (0603) TDK C1608X7R1H222K |
+| C11 | 1 | 22pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H220J |
 
 Component List continued on next page.
 
@@ -51,60 +51,60 @@ Maxim Integrated Products
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX5072EVKIT | 0°C to +70°C | 32 TQFN-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5072EVKIT | 0°C to +70°C | 32 TQFN-EP* |
 
 1
 
 ## MAX5072 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                          |
-|---------------|-------|------------------------------------------------------------------------------------------------------|
-| C14           |     1 | 22µF ±10%, 16V X5R ceramic capacitor (1210) TDK 3225X5R1C226K                                        |
-| C18           |     1 | 1µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K                                        |
-| C19           |     1 | 150µF ±20%, 25V aluminum electrolytic capacitor (case size F or 8.3mm x 8.3mm) Panasonic EEVFK1E151P |
-| D1            |     1 | 200mA 30V Schottky diode (SOD-123) Diodes Inc. BAT42W                                                |
-| D2            |     1 | 3A 40V Schottky rectifier (SMB) Diodes Inc. B340LB                                                   |
-| D3            |     1 | 2A 40V Schottky rectifier (SMB) Diodes Inc. B240                                                     |
-| JU1           |     0 | Not installed, 3-pin header                                                                          |
-| JU2           |     0 | Not installed, 2-pin header                                                                          |
-| JU3, JU4, JU5 |     3 | 2-pin headers                                                                                        |
-| J1            |     1 | 6-pin header                                                                                         |
-| L1            |     1 | 4.7µH, 4.8A, 18m Ω inductor Pulse P0751.472 Sumida CDR95NP-4R7MC                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 22µF ±10%, 16V X5R ceramic capacitor (1210) TDK 3225X5R1C226K |
+| C18 | 1 | 1µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K |
+| C19 | 1 | 150µF ±20%, 25V aluminum electrolytic capacitor (case size F or 8.3mm x 8.3mm) Panasonic EEVFK1E151P |
+| D1 | 1 | 200mA 30V Schottky diode (SOD-123) Diodes Inc. BAT42W |
+| D2 | 1 | 3A 40V Schottky rectifier (SMB) Diodes Inc. B340LB |
+| D3 | 1 | 2A 40V Schottky rectifier (SMB) Diodes Inc. B240 |
+| JU1 | 0 | Not installed, 3-pin header |
+| JU2 | 0 | Not installed, 2-pin header |
+| JU3, JU4, JU5 | 3 | 2-pin headers |
+| J1 | 1 | 6-pin header |
+| L1 | 1 | 4.7µH, 4.8A, 18m Ω inductor Pulse P0751.472 Sumida CDR95NP-4R7MC |
 
 ## Component List (continued)
 
-| DESIGNATION            |   QTY | DESCRIPTION                                  |
-|------------------------|-------|----------------------------------------------|
-| L2                     |     1 | 4.7µH, 1.8A, 90m Ω inductor Pulse PG0063.472 |
-| R1                     |     1 | 133k Ω ±1% resistor (0603)                   |
-| R2                     |     1 | 42.2k Ω ±1% resistor (0603)                  |
-| R3                     |     1 | 2.21k Ω ±1% resistor (0603)                  |
-| R4, R11, R12, R13, R17 |     5 | 10.0k Ω ±1% resistors (0603)                 |
-| R5                     |     1 | 5.62k Ω ±1% resistor (0603)                  |
-| R6                     |     1 | 22.1k Ω ±1% resistor (0603)                  |
-| R7                     |     1 | 1k Ω ±1% resistor (0603)                     |
-| R8                     |     1 | 68.1k Ω ±1% resistor (0603)                  |
-| R9                     |     1 | 4.87k Ω ±1% resistor (0603)                  |
-| R10                    |     1 | 110k Ω ±1% resistor (0603)                   |
-| R14, R15, R16          |     3 | 100k Ω ±5% resistors (0603)                  |
-| R18                    |     1 | 4.7 Ω ±5% resistor (0603)                    |
-| U1                     |     1 | MAX5072ETJ (32-pin TQFN, 5mm x 5mm)          |
-| SW1                    |     1 | Pushbutton switch (normally open)            |
-| None                   |     3 | Shunts                                       |
-| None                   |     1 | MAX5072 PC board                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2 | 1 | 4.7µH, 1.8A, 90m Ω inductor Pulse PG0063.472 |
+| R1 | 1 | 133k Ω ±1% resistor (0603) |
+| R2 | 1 | 42.2k Ω ±1% resistor (0603) |
+| R3 | 1 | 2.21k Ω ±1% resistor (0603) |
+| R4, R11, R12, R13, R17 | 5 | 10.0k Ω ±1% resistors (0603) |
+| R5 | 1 | 5.62k Ω ±1% resistor (0603) |
+| R6 | 1 | 22.1k Ω ±1% resistor (0603) |
+| R7 | 1 | 1k Ω ±1% resistor (0603) |
+| R8 | 1 | 68.1k Ω ±1% resistor (0603) |
+| R9 | 1 | 4.87k Ω ±1% resistor (0603) |
+| R10 | 1 | 110k Ω ±1% resistor (0603) |
+| R14, R15, R16 | 3 | 100k Ω ±5% resistors (0603) |
+| R18 | 1 | 4.7 Ω ±5% resistor (0603) |
+| U1 | 1 | MAX5072ETJ (32-pin TQFN, 5mm x 5mm) |
+| SW1 | 1 | Pushbutton switch (normally open) |
+| None | 3 | Shunts |
+| None | 1 | MAX5072 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | FAX          | WEBSITE               |
-|---------------------------------------------|--------------|--------------|-----------------------|
-| Diodes, Inc.                                | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Panasonic                                   | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Pulse Engineering                           | 858-674-8100 | 858-674-8262 | www.pulseeng.com      |
-| Sanyo Electronic Device (U.S.A) Corporation | 619-661-6835 | 619-661-1055 | www.sanyodevice.com   |
-| Sumida                                      | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK                                         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Diodes, Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Pulse Engineering | 858-674-8100 | 858-674-8262 | www.pulseeng.com |
+| Sanyo Electronic Device (U.S.A) Corporation | 619-661-6835 | 619-661-1055 | www.sanyodevice.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -197,10 +197,10 @@ Note that jumper JU1 is not installed and is shorted between pin holes 1 and 2 b
 
 ## Table 1. Jumper JU1 Functions
 
-| SHORT LOCATION         | CONVERTER 2 INPUT SOURCE   |
-|------------------------|----------------------------|
-| 1-2 (Shorted, default) | VOUT1                      |
-| 2-3                    | VIN                        |
+| SHORT LOCATION | CONVERTER 2 INPUT SOURCE |
+| - | - |
+| 1-2 (Shorted, default) | VOUT1 |
+| 2-3 | VIN |
 
 ## Input Voltage Range (JU2)
 
@@ -210,10 +210,10 @@ Note that jumper JU2 is not installed. To utilize jumper JU2, install a shorting
 
 Table 2. Jumper JU2 Functions
 
-| SHORT LOCATION          | EV KIT INPUT VOLTAGE RANGE (V)   |
-|-------------------------|----------------------------------|
-| Not Installed (Default) | 5.5 to 16                        |
-| Installed               | 4.5 to 5.5                       |
+| SHORT LOCATION | EV KIT INPUT VOLTAGE RANGE (V) |
+| - | - |
+| Not Installed (Default) | 5.5 to 16 |
+| Installed | 4.5 to 5.5 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -229,10 +229,10 @@ The MAX5072 EV kit provides an option to disable converter 1. Use jumper JU4 to 
 
 ## Table 3. Jumper JU3 Functions
 
-| SHUNT LOCATION          | FSEL1 CONNECTED TO        | CONVERTER 1'S SWITCHING FREQUENCY   |
-|-------------------------|---------------------------|-------------------------------------|
-| Not Installed (Default) | VL (through resistor R16) | Same as Converter 2                 |
-| Installed               | SGND                      | One-half of Converter 2             |
+| SHUNT LOCATION | FSEL1 CONNECTED TO | CONVERTER 1'S SWITCHING FREQUENCY |
+| - | - | - |
+| Not Installed (Default) | VL (through resistor R16) | Same as Converter 2 |
+| Installed | SGND | One-half of Converter 2 |
 
 <!-- image -->
 
@@ -244,17 +244,17 @@ The MAX5072 EV kit provides an option to disable converter 2. Use jumper JU5 to 
 
 ## Table 4. Jumper JU4 Functions
 
-| SHUNT LOCATION          | EN1 CONNECTED TO          | CONVERTER 1   |
-|-------------------------|---------------------------|---------------|
-| Not Installed (Default) | VL (through resistor R14) | Enabled       |
-| Installed               | SGND                      | Disabled      |
+| SHUNT LOCATION | EN1 CONNECTED TO | CONVERTER 1 |
+| - | - | - |
+| Not Installed (Default) | VL (through resistor R14) | Enabled |
+| Installed | SGND | Disabled |
 
 ## Table 5. Jumper JU5 Functions
 
-| SHUNT LOCATION          | EN2 CONNECTED TO          | CONVERTER 2   |
-|-------------------------|---------------------------|---------------|
-| Not Installed (Default) | VL (through resistor R15) | Enabled       |
-| Installed               | SGND                      | Disabled      |
+| SHUNT LOCATION | EN2 CONNECTED TO | CONVERTER 2 |
+| - | - | - |
+| Not Installed (Default) | VL (through resistor R15) | Enabled |
+| Installed | SGND | Disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

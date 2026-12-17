@@ -46,21 +46,21 @@ test point.
 
 ## Table 1. DG120X EV Kit Shunt Positions
 
-| JUMPER       | SHUNT POSITION   | DESCRIPTION                         |
-|--------------|------------------|-------------------------------------|
-| NO_ CHANNELS | NO_ CHANNELS     | NO_ CHANNELS                        |
-| J26          | Open             | Disconnect NO1 to SMA connector J16 |
-| J26          | 1-2*             | Connect NO1 to SMA connector J16    |
-| J25          | Open*            | Disconnect NO2 to SMA connector J16 |
-| J25          | 1-2              | Connect NO2 to SMA connector J16    |
-| J24          | Open*            | Disconnect NO3 to SMA connector J16 |
-| J24          | 1-2              | Connect NO3 to SMA connector J16    |
-| J23          | Open*            | Disconnect NO4 to SMA connector J16 |
-| J23          | 1-2              | Connect NO4 to SMA connector J16    |
-| J22          | Open*            | Disconnect NO5 to SMA connector J15 |
-| J22          | 1-2              | Connect NO5 to SMA connector J15    |
-| J21          | Open*            | Disconnect NO6 to SMA connector J15 |
-| J21          | 1-2              | Connect NO6 to SMA connector J15    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| NO_ CHANNELS | NO_ CHANNELS | NO_ CHANNELS |
+| J26 | Open | Disconnect NO1 to SMA connector J16 |
+| J26 | 1-2* | Connect NO1 to SMA connector J16 |
+| J25 | Open* | Disconnect NO2 to SMA connector J16 |
+| J25 | 1-2 | Connect NO2 to SMA connector J16 |
+| J24 | Open* | Disconnect NO3 to SMA connector J16 |
+| J24 | 1-2 | Connect NO3 to SMA connector J16 |
+| J23 | Open* | Disconnect NO4 to SMA connector J16 |
+| J23 | 1-2 | Connect NO4 to SMA connector J16 |
+| J22 | Open* | Disconnect NO5 to SMA connector J15 |
+| J22 | 1-2 | Connect NO5 to SMA connector J15 |
+| J21 | Open* | Disconnect NO6 to SMA connector J15 |
+| J21 | 1-2 | Connect NO6 to SMA connector J15 |
 
 │
 
@@ -82,39 +82,39 @@ Evaluates: DG1206, DG1207
 
 ## Table 1. DG120X EV Kit Shunt Positions (continued)
 
-| J20            | Open*          | Disconnect NO7 to SMA connector J15               |
-|----------------|----------------|---------------------------------------------------|
-| J20            | 1-2            | Connect NO7 to SMA connector J15                  |
-| J19            | Open*          | Disconnect NO8 to SMA connector J15               |
-| J19            | 1-2            | Connect NO8 to SMA connector J15                  |
-| JUMPER         | SHUNT POSITION | DESCRIPTION                                       |
-| J12            | Open*          | Disconnect NO9 to SMA connector J2                |
-| J12            | 1-2            | Connect NO9 to SMA connector J2                   |
-| J11            | Open*          | Disconnect NO10 to SMA connector J2               |
-| J11            | 1-2            | Connect NO10 to SMA connector J2                  |
-| J10            | Open*          | Disconnect NO11 to SMA connector J2               |
-| J10            | 1-2            | Connect NO11 to SMA connector J2                  |
-| J9             | Open*          | Disconnect NO12 to SMA connector J2               |
-|                | 1-2            | Connect NO12 to SMA connector J2                  |
-| J8             | Open*          | Disconnect NO13 to SMA connector J1               |
-| J8             | 1-2            | Connect NO13 to SMA connector J1                  |
-| J7             | Open*          | Disconnect NO14 to SMA connector J1               |
-| J7             | 1-2            | Connect NO14 to SMA connector J1                  |
-| J6             | Open*          | Disconnect NO15 to SMA connector J1               |
-| J6             | 1-2            | Connect NO15 to SMA connector J1                  |
-| J5             | Open*          | Disconnect NO16 to SMA connector J1               |
-| J5             | 1-2            | Connect NO16 to SMA connector J1                  |
-| CONTROL INPUTS | CONTROL INPUTS | CONTROL INPUTS                                    |
-| J4             | 1-2            | Connect the selection input A3 to high            |
-| J4             | 2-3*           | Connect the selection input A3 to low             |
-| J13            | 1-2            | Connect the selection input A2 to high            |
-| J13            | 2-3*           | Connect the selection input A2 to low             |
-| J14            | 1-2            | Connect the selection input A1 to high            |
-|                | 2-3*           | Connect the selection input A1 to low             |
-| J18            | 1-2            | Connect the selection input A0 to high            |
-| J18            | 2-3*           | Connect the selection input A0 to low             |
-| J27            | 1-2            | Enable the device                                 |
-| J27            | 2-3*           | Disable the device; all channels are switched off |
+| J20 | Open* | Disconnect NO7 to SMA connector J15 |
+| - | - | - |
+| J20 | 1-2 | Connect NO7 to SMA connector J15 |
+| J19 | Open* | Disconnect NO8 to SMA connector J15 |
+| J19 | 1-2 | Connect NO8 to SMA connector J15 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| J12 | Open* | Disconnect NO9 to SMA connector J2 |
+| J12 | 1-2 | Connect NO9 to SMA connector J2 |
+| J11 | Open* | Disconnect NO10 to SMA connector J2 |
+| J11 | 1-2 | Connect NO10 to SMA connector J2 |
+| J10 | Open* | Disconnect NO11 to SMA connector J2 |
+| J10 | 1-2 | Connect NO11 to SMA connector J2 |
+| J9 | Open* | Disconnect NO12 to SMA connector J2 |
+|  | 1-2 | Connect NO12 to SMA connector J2 |
+| J8 | Open* | Disconnect NO13 to SMA connector J1 |
+| J8 | 1-2 | Connect NO13 to SMA connector J1 |
+| J7 | Open* | Disconnect NO14 to SMA connector J1 |
+| J7 | 1-2 | Connect NO14 to SMA connector J1 |
+| J6 | Open* | Disconnect NO15 to SMA connector J1 |
+| J6 | 1-2 | Connect NO15 to SMA connector J1 |
+| J5 | Open* | Disconnect NO16 to SMA connector J1 |
+| J5 | 1-2 | Connect NO16 to SMA connector J1 |
+| CONTROL INPUTS | CONTROL INPUTS | CONTROL INPUTS |
+| J4 | 1-2 | Connect the selection input A3 to high |
+| J4 | 2-3* | Connect the selection input A3 to low |
+| J13 | 1-2 | Connect the selection input A2 to high |
+| J13 | 2-3* | Connect the selection input A2 to low |
+| J14 | 1-2 | Connect the selection input A1 to high |
+|  | 2-3* | Connect the selection input A1 to low |
+| J18 | 1-2 | Connect the selection input A0 to high |
+| J18 | 2-3* | Connect the selection input A0 to low |
+| J27 | 1-2 | Enable the device |
+| J27 | 2-3* | Disable the device; all channels are switched off |
 
 Evaluates: DG1206, DG1207
 
@@ -132,25 +132,25 @@ The  DG120XEVKit#  can  be  used  to  evaluate  either DG1206  or  DG1207.  The 
 
 ## Table 2. DG120X EV Kit Control Logic
 
-| A3   | A2   | A1   | A0   |   EN | CH. SWITCH ON            |
-|------|------|------|------|------|--------------------------|
-| X    | X    | X    | X    |    0 | All Channel Switched Off |
-| 0    | 0    | 0    | 0    |    1 | 1                        |
-| 0    | 0    | 0    | 1    |    1 | 2                        |
-| 0    | 0    | 1    | 0    |    1 | 3                        |
-| 0    | 0    | 1    | 1    |    1 | 4                        |
-| 0    | 1    | 0    | 0    |    1 | 5                        |
-| 0    | 1    | 0    | 1    |    1 | 6                        |
-| 0    | 1    | 1    | 0    |    1 | 7                        |
-| 0    | 1    | 1    | 1    |    1 | 8                        |
-| 1    | 0    | 0    | 0    |    1 | 9                        |
-| 1    | 0    | 0    | 1    |    1 | 10                       |
-| 1    | 0    | 1    | 0    |    1 | 11                       |
-| 1    | 0    | 1    | 1    |    1 | 12                       |
-| 1    | 1    | 0    | 0    |    1 | 13                       |
-| 1    | 1    | 0    | 1    |    1 | 14                       |
-| 1    | 1    | 1    | 0    |    1 | 15                       |
-| 1    | 1    | 1    | 1    |    1 | 16                       |
+| A3 | A2 | A1 | A0 | EN | CH. SWITCH ON |
+| - | - | - | - | - | - |
+| X | X | X | X | 0 | All Channel Switched Off |
+| 0 | 0 | 0 | 0 | 1 | 1 |
+| 0 | 0 | 0 | 1 | 1 | 2 |
+| 0 | 0 | 1 | 0 | 1 | 3 |
+| 0 | 0 | 1 | 1 | 1 | 4 |
+| 0 | 1 | 0 | 0 | 1 | 5 |
+| 0 | 1 | 0 | 1 | 1 | 6 |
+| 0 | 1 | 1 | 0 | 1 | 7 |
+| 0 | 1 | 1 | 1 | 1 | 8 |
+| 1 | 0 | 0 | 0 | 1 | 9 |
+| 1 | 0 | 0 | 1 | 1 | 10 |
+| 1 | 0 | 1 | 0 | 1 | 11 |
+| 1 | 0 | 1 | 1 | 1 | 12 |
+| 1 | 1 | 0 | 0 | 1 | 13 |
+| 1 | 1 | 0 | 1 | 1 | 14 |
+| 1 | 1 | 1 | 0 | 1 | 15 |
+| 1 | 1 | 1 | 1 | 1 | 16 |
 
 │
 
@@ -168,26 +168,26 @@ The DG120X EV kit uses four selection inputs A3, A2, A1, A0, and an enable input
 
 ## Table 3. DG120XEVKIT# Test Points
 
-| TEST POINTS      | EVALUATE DG1206                | EVALUATE DG1207                |
-|------------------|--------------------------------|--------------------------------|
-| COMA             | COM output channel             | COMA output channel            |
-| COMB             | Do not use                     | COMB output channel            |
-| GND              | Ground reference               | Ground reference               |
-| VPOS             | Positive power supply          | Positive power supply          |
-| VNEG             | Negative power supply          | Negative power supply          |
-| A3               | Address selection inputs A3    | Do not use                     |
-| A2, A1, A0       | Address selection inputs A2-A0 | Address selection inputs A2-A0 |
-| EN               | Enable input                   | Enable input                   |
-| NO16 - NO9       | NO16-NO9 input channels.       | NO8B-NO1B input channels       |
-| NO8 - NO1        | NO8-NO1 input channels.        | NO8A-NO1A input channels       |
-| SMA CONNECTORS   | EVALUATE DG1206                | EVALUATE DG1207                |
-| J1, J2, J15, J16 | SMA connectors for NO_ inputs  | SMA connectors for NO_ inputs  |
-| J3, J17          | SMA connectors for COM outputs | SMA connectors for COM outputs |
+| TEST POINTS | EVALUATE DG1206 | EVALUATE DG1207 |
+| - | - | - |
+| COMA | COM output channel | COMA output channel |
+| COMB | Do not use | COMB output channel |
+| GND | Ground reference | Ground reference |
+| VPOS | Positive power supply | Positive power supply |
+| VNEG | Negative power supply | Negative power supply |
+| A3 | Address selection inputs A3 | Do not use |
+| A2, A1, A0 | Address selection inputs A2-A0 | Address selection inputs A2-A0 |
+| EN | Enable input | Enable input |
+| NO16 - NO9 | NO16-NO9 input channels. | NO8B-NO1B input channels |
+| NO8 - NO1 | NO8-NO1 input channels. | NO8A-NO1A input channels |
+| SMA CONNECTORS | EVALUATE DG1206 | EVALUATE DG1207 |
+| J1, J2, J15, J16 | SMA connectors for NO_ inputs | SMA connectors for NO_ inputs |
+| J3, J17 | SMA connectors for COM outputs | SMA connectors for COM outputs |
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DG120XEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -198,26 +198,26 @@ Evaluates: DG1206, DG1207
 
 ## DG120X EV Kit Bill of Materials
 
-| ITEM   | REF_DES                |       |   QTY | MFG PART #                                              | MANUFACTURER                           | VALUE        | DESCRIPTION                                                                                                                    |
-|--------|------------------------|-------|-------|---------------------------------------------------------|----------------------------------------|--------------|--------------------------------------------------------------------------------------------------------------------------------|
-| 1      | A0-A3, EN              |       |     5 | 5014                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 2      | C21, C23               |       |     2 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA | MURATA; MURATA;TDK                     | 0.1µF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO                               |
-| 3      | C22, C24               |       |     2 | UMK107AB7105KA; CC0603KRX7R9BB105                       | TAIYO YUDEN; YAGEO                     | 1µF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                                       |
-| 4      | COMA, NO1-NO16         |       |    17 | 5013                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 5      | GND, GND1, GND2        |       |     3 | 5011                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| 6      | J1-J3, J15, J16        |       |     5 | 142-0701-851                                            | JOHNSON COMPONENTS                     | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                    |
-| 7      | J4, J13, J14, J18, J27 |       |     5 | PCC03SAAN                                               | SULLINS                                | PCC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65°C TO +125°C                                             |
-| 8      | J5-J12, J19-J26        |       |    16 | PBC02SAAN                                               | SULLINS ELECTRONICS CORP.              | PBC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                      |
-| 9      | SPACER1- SPACER4       |       |     4 | 9032                                                    | KEYSTONE                               | 9032         | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                      |
-| 10     | SU1-SU6                |       |     6 | S1100-B; SX1100-B; STC02SYAN                            | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B     | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT = GOLD PLATED                 |
-| 11     | U1                     |       |     1 | DG1206                                                  | MAXIM                                  | DG1206       | EVKIT PART -IC; MUX; LOW LEAKAGE 16:1 AND DUAL 8:1 MULTIPLEXER; TSSOP28                                                        |
-| 12     | VNEG                   |       |     1 | 5012                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| 13     | VPOS                   |       |     1 | 5010                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                    |
-| 14     | PCB                    |       |     1 | MAXDG120X                                               | MAXIM                                  | PCB          | PCB:MAXDG120X                                                                                                                  |
-| 15     | COMB                   | DNI   |     1 | 5013                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 16     | J17                    | DNI   |     1 | 142-0701-851                                            | JOHNSON COMPONENTS                     | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                    |
-| 17     | C1-C20                 | DNP   |     0 | N/A                                                     | N/A                                    | OPEN         | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                       |
-| TOTAL  | TOTAL                  | TOTAL |    71 |                                                         |                                        |              |                                                                                                                                |
+| ITEM | REF_DES |  | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | A0-A3, EN |  | 5 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | C21, C23 |  | 2 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA | MURATA; MURATA;TDK | 0.1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO |
+| 3 | C22, C24 |  | 2 | UMK107AB7105KA; CC0603KRX7R9BB105 | TAIYO YUDEN; YAGEO | 1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 4 | COMA, NO1-NO16 |  | 17 | 5013 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 5 | GND, GND1, GND2 |  | 3 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 6 | J1-J3, J15, J16 |  | 5 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 7 | J4, J13, J14, J18, J27 |  | 5 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65°C TO +125°C |
+| 8 | J5-J12, J19-J26 |  | 16 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 9 | SPACER1- SPACER4 |  | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 10 | SU1-SU6 |  | 6 | S1100-B; SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT = GOLD PLATED |
+| 11 | U1 |  | 1 | DG1206 | MAXIM | DG1206 | EVKIT PART -IC; MUX; LOW LEAKAGE 16:1 AND DUAL 8:1 MULTIPLEXER; TSSOP28 |
+| 12 | VNEG |  | 1 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 13 | VPOS |  | 1 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 14 | PCB |  | 1 | MAXDG120X | MAXIM | PCB | PCB:MAXDG120X |
+| 15 | COMB | DNI | 1 | 5013 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 16 | J17 | DNI | 1 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 17 | C1-C20 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| TOTAL | TOTAL | TOTAL | 71 |  |  |  |  |
 
 Evaluates: DG1206, DG1207
 
@@ -251,9 +251,9 @@ DG1206-1207 EV Kit PCB Layout - Bottom View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

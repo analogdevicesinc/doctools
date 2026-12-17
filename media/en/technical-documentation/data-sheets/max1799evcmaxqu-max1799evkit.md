@@ -15,21 +15,21 @@ Order the MAX1799EVCMAXQU for complete PC-based evaluation of the MAX1799. Order
 
 ## Component Lists MAX1799 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1-C4         |     4 | 4.7µF, 10V X5R ceramic capacitors Taiyo Yuden LMK316BJ475ML or Murata GRM42-6X5R475K10 |
-| C5-C8         |     4 | 2.2µF, 16V X5R ceramic capacitors Taiyo Yuden EMK316BJ225ML or Murata GRM42-6X7R225K16 |
-| C9            |     1 | 0.01µF, 16V X7R ceramic capacitor                                                      |
-| J1            |     1 | 2 X 10 right-angle female receptacle                                                   |
-| JU1           |     1 | 3-pin header                                                                           |
-| JU2, JU3      |     2 | 2-pin headers                                                                          |
-| JU4, JU5      |     0 | Not installed                                                                          |
-| LED1, LED2    |     2 | Light-emitting diodes (green)                                                          |
-| R1            |     1 | 100k Ω ± 5% resistor                                                                   |
-| R2            |     1 | 10k Ω ± 5% resistor                                                                    |
-| R3, R4        |     2 | 470 Ω ± 5% resistors                                                                   |
-| SW1, SW2      |     2 | Momentary switches (normally open)                                                     |
-| U1            |     1 | MAX1799EUP                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 4.7µF, 10V X5R ceramic capacitors Taiyo Yuden LMK316BJ475ML or Murata GRM42-6X5R475K10 |
+| C5-C8 | 4 | 2.2µF, 16V X5R ceramic capacitors Taiyo Yuden EMK316BJ225ML or Murata GRM42-6X7R225K16 |
+| C9 | 1 | 0.01µF, 16V X7R ceramic capacitor |
+| J1 | 1 | 2 X 10 right-angle female receptacle |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3 | 2 | 2-pin headers |
+| JU4, JU5 | 0 | Not installed |
+| LED1, LED2 | 2 | Light-emitting diodes (green) |
+| R1 | 1 | 100k Ω ± 5% resistor |
+| R2 | 1 | 10k Ω ± 5% resistor |
+| R3, R4 | 2 | 470 Ω ± 5% resistors |
+| SW1, SW2 | 2 | Momentary switches (normally open) |
+| U1 | 1 | MAX1799EUP |
 
 ## Features
 
@@ -50,26 +50,26 @@ Four 150mA Regulators
 
 ## Ordering Information
 
-| PART            | SMBus INTERFACE TYPE   | IC PACKAGE   |
-|-----------------|------------------------|--------------|
-| MAX1799EVKIT    | Not Included           | 20 TSSOP-EP* |
-| MAX1799EVCMAXQU | CMAXQUSB               | 20 TSSOP-EP  |
+| PART | SMBus INTERFACE TYPE | IC PACKAGE |
+| - | - | - |
+| MAX1799EVKIT | Not Included | 20 TSSOP-EP* |
+| MAX1799EVCMAXQU | CMAXQUSB | 20 TSSOP-EP |
 
 The MAX1799 EV kit software is provided with MAX1799EVKIT. However, the CMAXQUSB board is required to interface the EV kit to the computer when using the software.
 
 ## MAX1799 EV System
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX1799EVKIT |     1 | MAX1799 EV kit         |
-| CMAXQUSB+    |     1 | Serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1799EVKIT | 1 | MAX1799 EV kit |
+| CMAXQUSB+ | 1 | Serial-interface board |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE         |
-|-----------------------|--------------|-----------------|
-| Murata Mfg. Co., Ltd. | 814-237-1431 | www.murata.com  |
-| Taiyo Yuden           | 408-573-4150 | www.t-yuden.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 814-237-1431 | www.murata.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX1799 when contacting these component suppliers.
 
@@ -160,11 +160,11 @@ Note: In places where the slave address asks for an 8bit  value,  it  must  be  
 
 ## Table 1. JU1 Shunt Settings for SMBus Address
 
-| JU1 SHUNT LOCATION   | MAX1799 ADDRESS   | MAX1799 ADDRESS   |
-|----------------------|-------------------|-------------------|
-|                      | BINARY            | HEXADECIMAL       |
-| 1-2*                 | 0111 1110         | 7E                |
-| 2-3                  | 1001 1110         | 9E                |
+| JU1 SHUNT LOCATION | MAX1799 ADDRESS | MAX1799 ADDRESS |
+| - | - | - |
+|  | BINARY | HEXADECIMAL |
+| 1-2* | 0111 1110 | 7E |
+| 2-3 | 1001 1110 | 9E |
 
 *Default position.
 

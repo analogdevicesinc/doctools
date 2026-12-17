@@ -58,28 +58,28 @@ The shield is fully assembled and tested. Use the following steps to verify boar
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                              |
-|----------|------------------|----------------------------------------------------------|
-| JU1      | 1-2*             | Connect SCL for I2C communication                        |
-| JU1      | Open             | Disconnect SCL                                           |
-| JU2      | 1-2*             | Connect SDA for I2C communication                        |
-| JU2      | Open             | Disconnect SDA                                           |
-| JU4      | 1-2*             | Connect VCC to MAX31328 IC                               |
-| JU4      | Open             | Disconnect VCC to MAX31328 IC                            |
-| JU5      | 1-2*             | Connect 32kHz output for Arduino ®/Mbed™                 |
-| JU5      | Open             | Disconnect 32kHz output                                  |
-| JU6      | 1-2*             | Connect square wave output or interrupt for Arduino/Mbed |
-| JU6      | Open             | Disconnect square wave output                            |
-| JU7      | 1-2*             | Connect reset pinout for Arduino/Mbed                    |
-| JU7      | Open             | Disconnect reset pinout                                  |
-| JU8      | 1-2              | Connect VCC supply to external DC supply                 |
-| JU8      | 1-3*             | Connect VCC supply to +3.3V on board supply              |
-| JU8      | 1-4              | Connect VCC supply to +5.0V on board supply              |
-| JU8      | Open             | VCC open                                                 |
-| JU9      | 1-2              | Connect VBAT supply to external DC supply                |
-| JU9      | 1-3              | Connect VBAT supply to +3.0V coin cell battery           |
-| JU9      | 1-4*             | Connect VBAT supply to ground                            |
-| JU9      | Open             | VBAT open                                                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connect SCL for I2C communication |
+| JU1 | Open | Disconnect SCL |
+| JU2 | 1-2* | Connect SDA for I2C communication |
+| JU2 | Open | Disconnect SDA |
+| JU4 | 1-2* | Connect VCC to MAX31328 IC |
+| JU4 | Open | Disconnect VCC to MAX31328 IC |
+| JU5 | 1-2* | Connect 32kHz output for Arduino ®/Mbed™ |
+| JU5 | Open | Disconnect 32kHz output |
+| JU6 | 1-2* | Connect square wave output or interrupt for Arduino/Mbed |
+| JU6 | Open | Disconnect square wave output |
+| JU7 | 1-2* | Connect reset pinout for Arduino/Mbed |
+| JU7 | Open | Disconnect reset pinout |
+| JU8 | 1-2 | Connect VCC supply to external DC supply |
+| JU8 | 1-3* | Connect VCC supply to +3.3V on board supply |
+| JU8 | 1-4 | Connect VCC supply to +5.0V on board supply |
+| JU8 | Open | VCC open |
+| JU9 | 1-2 | Connect VBAT supply to external DC supply |
+| JU9 | 1-3 | Connect VBAT supply to +3.0V coin cell battery |
+| JU9 | 1-4* | Connect VBAT supply to ground |
+| JU9 | Open | VBAT open |
 
 *Default position
 
@@ -135,39 +135,39 @@ Figure 3. MAX31328 RTC Shield Software-Registers Page
 
 <!-- image -->
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31328SHLD# | Shield |
 
 #Denotes RoHS compliance.
 
 ## MAX31328 Shield Bill of Materials
 
-| PART                                           |   QTY | DESCRIPTION                                                                                                                                                                                   |
-|------------------------------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C2, C6, C11, C13, C15, C18, C20, C21, C23, C25 |    10 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                                    |
-| C3, C14, C16, C17, C19, C22, C24               |     7 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                                    |
-| C7, C10                                        |     2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=5%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                                                       |
-| C9                                             |     1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                                                      |
-| C12                                            |     1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                                                     |
-| C26                                            |     1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                           |
-| JU1, JU2, JU4-JU7                              |     6 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125 DEGC                                                                                                     |
-| JU3                                            |     1 | BATTERY HOLDER; SMT; CR1225 BATTERY STRAP                                                                                                                                                     |
-| JU8, JU9                                       |     2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                                                                                                     |
-| P1                                             |     1 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS ;                                                                                                                    |
-| P2, P4                                         |     2 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS                                                                                                                       |
-| P3                                             |     1 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 6PINS                                                                                                                       |
-| P5, P6                                         |     2 | CONNECTOR; FEMALE; THROUGH HOLE; HEADER CONNECTOR; STRAIGHT; 10PINS                                                                                                                           |
-| R1-R4, R6-R8                                   |     7 | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                                                                                        |
-| R5                                             |     1 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                                                          |
-| SW1                                            |     1 | SWITCH; SPST; SMT; 32V; 0.05A; KSR SERIES; SUBMINIATURE TACT SWITCH; RCOIL=0.1 OHM; RINSULATION=10G OHM; C&K COMPONENTS                                                                       |
-| TP3, TP6                                       |     2 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN;                              |
-| TP4, TP5                                       |     2 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN;                              |
-| TP1-TP2, TP7-TP9                               |     5 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN;                              |
-| U1                                             |     1 | EVKIT PART - IC; MAX31328; +/-3.5PPM; I2C RTC WITH INTEGRATED CRYSTAL AND POWER MANAGEMENT; PACKAGE CODE:L1055M-1; PACKAGE OUTLINE DRAWING: 21-100481; PACKAGE LAND PATTERN: 90-100169; LGA10 |
-| U2, U3                                         |     2 | IC; TRANS; 2-BIT 20 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; NSOIC8                                                                                                                                 |
-| U4                                             |     1 | IC; TRANS; 1-BIT 20 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; UDFN6                                                                                                                                  |
-| CR1225 3V Lithium Battery                      |     1 | CR1225 3V Lithium Battery                                                                                                                                                                     |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C6, C11, C13, C15, C18, C20, C21, C23, C25 | 10 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C3, C14, C16, C17, C19, C22, C24 | 7 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C7, C10 | 2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=5%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C9 | 1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C12 | 1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C26 | 1 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| JU1, JU2, JU4-JU7 | 6 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125 DEGC |
+| JU3 | 1 | BATTERY HOLDER; SMT; CR1225 BATTERY STRAP |
+| JU8, JU9 | 2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| P1 | 1 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS ; |
+| P2, P4 | 2 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS |
+| P3 | 1 | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 6PINS |
+| P5, P6 | 2 | CONNECTOR; FEMALE; THROUGH HOLE; HEADER CONNECTOR; STRAIGHT; 10PINS |
+| R1-R4, R6-R8 | 7 | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| R5 | 1 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| SW1 | 1 | SWITCH; SPST; SMT; 32V; 0.05A; KSR SERIES; SUBMINIATURE TACT SWITCH; RCOIL=0.1 OHM; RINSULATION=10G OHM; C&K COMPONENTS |
+| TP3, TP6 | 2 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; |
+| TP4, TP5 | 2 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; |
+| TP1-TP2, TP7-TP9 | 5 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; |
+| U1 | 1 | EVKIT PART - IC; MAX31328; +/-3.5PPM; I2C RTC WITH INTEGRATED CRYSTAL AND POWER MANAGEMENT; PACKAGE CODE:L1055M-1; PACKAGE OUTLINE DRAWING: 21-100481; PACKAGE LAND PATTERN: 90-100169; LGA10 |
+| U2, U3 | 2 | IC; TRANS; 2-BIT 20 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; NSOIC8 |
+| U4 | 1 | IC; TRANS; 1-BIT 20 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; UDFN6 |
+| CR1225 3V Lithium Battery | 1 | CR1225 3V Lithium Battery |
 
 ## MAX31328 Shield Schematics
 
@@ -201,9 +201,9 @@ MAX31328 Shield PCB Layout- Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/20 | Initial release | - |
 
 Windows is a registered trademark and registered service mark of Microsoft Corporation. Arduino is a registered trademark of Arduino, LLC.
 

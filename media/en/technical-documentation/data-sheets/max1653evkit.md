@@ -7,26 +7,26 @@ This EV kit can be used to evaluate other output voltages in the +2.5V to +5.5V 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1            |     1 | 22µF, 35V, low-ESR tantalum capacitor AVX TPSE226M035R0300 or Sprague 593D226X0035E2W  |
-| C2, C4        |     1 | 0.1µF ceramic capacitor                                                                |
-| C3            |     1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2T                                  |
-| C5            |     1 | 0.33µF ceramic capacitor                                                               |
-| C6            |     1 | 0.01µF ceramic capacitor                                                               |
-| C7            |     1 | 220µF, 10V, low-ESR tantalum capacitor AVX TPSE227M010R0100 or Sprague 594D227X0010D2T |
-| D1            |     1 | 100mA, 30V Schottky diode Central Semiconductor CMPSH-3                                |
-| D2            |     1 | 0.5A, 30V Schottky diode Motorola MBR0530                                              |
-| L1            |     1 | 15µH inductor Sumida CDRH104-150, or Coiltronics UP2B-150, or Coilcraft D03316P-153    |
-| N1            |     1 | Dual, 30V, N-channel MOSFET International Rectifier IRF 7303 or Fairchild NDS8936      |
-| R1            |     1 | 0.033 Ω , 1%, 1/2W resistor (2010) Dale WSL-2010-R033-F or IRC LR2010-R033-F           |
-| R2            |     0 | Not installed                                                                          |
-| R3            |     1 | 100k Ω , 1% resistor                                                                   |
-| U1            |     1 | MAX1653EEE                                                                             |
-| JU1-JU4       |     4 | 3-pin headers                                                                          |
-| None          |     4 | Shunts                                                                                 |
-| None          |     1 | MAX1653 PC board                                                                       |
-| None          |     1 | MAX1652-MAX1655 data sheet                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 35V, low-ESR tantalum capacitor AVX TPSE226M035R0300 or Sprague 593D226X0035E2W |
+| C2, C4 | 1 | 0.1µF ceramic capacitor |
+| C3 | 1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2T |
+| C5 | 1 | 0.33µF ceramic capacitor |
+| C6 | 1 | 0.01µF ceramic capacitor |
+| C7 | 1 | 220µF, 10V, low-ESR tantalum capacitor AVX TPSE227M010R0100 or Sprague 594D227X0010D2T |
+| D1 | 1 | 100mA, 30V Schottky diode Central Semiconductor CMPSH-3 |
+| D2 | 1 | 0.5A, 30V Schottky diode Motorola MBR0530 |
+| L1 | 1 | 15µH inductor Sumida CDRH104-150, or Coiltronics UP2B-150, or Coilcraft D03316P-153 |
+| N1 | 1 | Dual, 30V, N-channel MOSFET International Rectifier IRF 7303 or Fairchild NDS8936 |
+| R1 | 1 | 0.033 Ω , 1%, 1/2W resistor (2010) Dale WSL-2010-R033-F or IRC LR2010-R033-F |
+| R2 | 0 | Not installed |
+| R3 | 1 | 100k Ω , 1% resistor |
+| U1 | 1 | MAX1653EEE |
+| JU1-JU4 | 4 | 3-pin headers |
+| None | 4 | Shunts |
+| None | 1 | MAX1653 PC board |
+| None | 1 | MAX1652-MAX1655 data sheet |
 
 <!-- image -->
 
@@ -43,29 +43,29 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | PIN-PACKAGE   |
-|--------------|---------------|---------------|
-| MAX1653EVKIT | 0°C to +70°C  | 16 QSOP       |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX1653EVKIT | 0°C to +70°C | 16 QSOP |
 
 Note: To evaluate the MAX1655, request a MAX1655EEE free sample when ordering the MAX1653EVKIT.
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| AVX                     | 803-946-0690 | 803-626-3123 |
-| Central Semiconductor   | 516-435-1110 | 516-435-1824 |
-| Coilcraft               | 708-639-6400 | 708-639-1469 |
-| Coiltronics             | 561-241-7876 | 561-241-9339 |
-| Dale-Vishay             | 402-564-3131 | 402-563-6418 |
-| Fairchild               | 408-822-2000 | 408-822-2102 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Central Semiconductor | 516-435-1110 | 516-435-1824 |
+| Coilcraft | 708-639-6400 | 708-639-1469 |
+| Coiltronics | 561-241-7876 | 561-241-9339 |
+| Dale-Vishay | 402-564-3131 | 402-563-6418 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
 | International Rectifier | 310-322-3331 | 310-322-3332 |
-| IRC                     | 512-992-7900 | 512-992-3377 |
-| Motorola                | 602-303-5454 | 602-994-6430 |
-| Sprague                 | 603-224-1961 | 603-224-1430 |
-| Sumida                  | 708-956-0666 | 708-956-0702 |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 |
-| Vishay/Vitramon         | 203-268-6261 | 203-452-5670 |
+| IRC | 512-992-7900 | 512-992-3377 |
+| Motorola | 602-303-5454 | 602-994-6430 |
+| Sprague | 603-224-1961 | 603-224-1430 |
+| Sumida | 708-956-0666 | 708-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| Vishay/Vitramon | 203-268-6261 | 203-452-5670 |
 
 Note: Please indicate that you are using the MAX1653 when contacting these component suppliers.
 
@@ -106,33 +106,33 @@ For high-input-voltage and low-output-voltage combinations, you may need to oper
 
 Table 1. Jumper JU1 (Shutdown)
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1653 OUTPUT                       |
-|------------------|------------------|--------------------------------------|
-| 1 and 2          | Connected to GND | Shutdown mode, VOUT = 0V             |
-| 2 and 3          | Connected to VIN | MAX1653 enabled, VOUT = +3.3V or +5V |
+| SHUNT LOCATION | SHDN PIN | MAX1653 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to GND | Shutdown mode, VOUT = 0V |
+| 2 and 3 | Connected to VIN | MAX1653 enabled, VOUT = +3.3V or +5V |
 
 ## Table 2. Jumper JU2 (Skip Mode)
 
-| SHUNT LOCATION   | SKIP PIN         | MODE OF OPERATION                                                       |
-|------------------|------------------|-------------------------------------------------------------------------|
-| 1 and 2          | Connected to GND | Idle mode, pulse-skip- ping operation for highest light-load efficiency |
-| 2 and 3          | Connected to VL  | Low-noise mode, fixed 300kHz frequency PWM operation                    |
+| SHUNT LOCATION | SKIP PIN | MODE OF OPERATION |
+| - | - | - |
+| 1 and 2 | Connected to GND | Idle mode, pulse-skip- ping operation for highest light-load efficiency |
+| 2 and 3 | Connected to VL | Low-noise mode, fixed 300kHz frequency PWM operation |
 
 ## Table 3. Jumper JU3 (Output Voltage)
 
-| SHUNT LOCATION   | FB PIN                                    | MAX1653 OUTPUT                          |
-|------------------|-------------------------------------------|-----------------------------------------|
-| 1 and 2          | Connected to GND                          | V OUT = +3.3V                           |
-| 2 and 3          | Connected to VL                           | V OUT = +5V                             |
-| Not installed    | Connected to feedback resistors R2 and R3 | V OUT = adjustable +2.5V to +5.5V range |
+| SHUNT LOCATION | FB PIN | MAX1653 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to GND | V OUT = +3.3V |
+| 2 and 3 | Connected to VL | V OUT = +5V |
+| Not installed | Connected to feedback resistors R2 and R3 | V OUT = adjustable +2.5V to +5.5V range |
 
 ## Table 4. Jumper JU4 (Switching Frequency)
 
-| SHUNT LOCATION   | SYNC PIN         | FREQUENCY (kHz)   |
-|------------------|------------------|-------------------|
-| 1 and 2          | Connected to GND | 150               |
-| 2 and 3          | Connected to REF | 300               |
-| Not installed    | Drive externally | 190 to 340        |
+| SHUNT LOCATION | SYNC PIN | FREQUENCY (kHz) |
+| - | - | - |
+| 1 and 2 | Connected to GND | 150 |
+| 2 and 3 | Connected to REF | 300 |
+| Not installed | Drive externally | 190 to 340 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

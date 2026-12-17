@@ -16,8 +16,8 @@ The MAX22200 evaluation kit provides a proven design to evaluate the MAX22200 so
 
 ## MAX22200 EV Kit Files
 
-| FILE                                              | DECRIPTION   |
-|---------------------------------------------------|--------------|
+| FILE | DECRIPTION |
+| - | - |
 | Setup MAX22200 Solenoid Driver EV Kit 1.1.2.0.exe | GUI Software |
 
 Ordering Information appears at end of data sheet.
@@ -130,51 +130,51 @@ Figure 2. Channel Configuration tab
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX22200EVKIT# | EV KIT |
 
 ## MAX22200 EV Kit Bill of Materials
 
-| ITEM     | REF_DES              | QTY   | MFG PART #                                                            | MANUFACTURER                        | VALUE              | DESCRIPTION                                                                                                             | COMMENTS   |
-|----------|----------------------|-------|-----------------------------------------------------------------------|-------------------------------------|--------------------|-------------------------------------------------------------------------------------------------------------------------|------------|
-| 1        | C1, C6, C8-C10       | 5     | GRM188R71E105KA12; TMK107B7105KA; 06033C105KAT2A; C1608X7R1E105K080AE | MURATA;TAIYO YUDEN; AVX;TAIYO YUDEN | 1UF                | CAP; SMT (0603); 1UF; 10%; 25V; X7R; CERAMIC                                                                            |            |
-| 2        | C2, C5               | 2     | C1608X5R1A106K080AC                                                   | TDK                                 | 10UF               | CAP; SMT (0603); 10UF; 10%; 10V; X5R; CERAMIC                                                                           |            |
-| 3        | C3, C4               | 2     | 04026D226MAT2A; CL05A226MQ5QUNC                                       | AVX;SAMSUNG                         | 22UF               | CAP; SMT (0402); 22UF; 20%; 6.3V; X5R; CERAMIC                                                                          |            |
-| 4        | C7                   | 1     | C1005X5R1A104K050BA; LMK105BJ104KV                                    | TDK;TAIYO YUDEN                     | 0.1UF              | CAP; SMT (0402); 0.1UF; 10%; 10V; X5R; CERAMIC                                                                          |            |
-| 5        | C17, C18             | 2     | UMK105BJ224KV                                                         | TAIYO YUDEN                         | 0.22UF             | CAP; SMT (0402); 0.22UF; 10%; 50V; X5R; CERAMIC                                                                         |            |
-| 6        | C19                  | 1     | C1005X7S0J225K050BC; GRM155C70J225KE11                                | TDK;MURATA                          | 2.2UF              | CAP; SMT (0402); 2.2UF; 10%; 6.3V; X7S; CERAMIC                                                                         |            |
-| 7        | C20                  | 1     | C0402C105K8PAC; CC0402KRX5R6BB105                                     | KEMET;YAGEO                         | 1UF                | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC                                                                            |            |
-| 8        | C21                  | 1     | GRM155R71H223KA12                                                     | MURATA                              | 0.022UF            | CAP; SMT (0402); 0.022UF; 10%; 50V; X7R; CERAMIC                                                                        |            |
-| 9        | C23                  | 1     | EEE-1HA220WAP                                                         | PANASONIC                           | 22UF               | CAP; SMT (CASE_D); 22UF; 20%; 50V; ALUMINUM-ELECTROLYTIC                                                                |            |
-| 10       | D1, D9               | 2     | SML-P11MTT86                                                          | ROHM                                | SML-P11MTT86       | DIODE; LED; SMT; PIV=5V; IF=0.02A                                                                                       | GREEN LED  |
-| 11       | D2-D8, D10, D13      | 9     | SML-P11UTT86                                                          | ROHM                                | SML-P11UTT86       | DIODE; LED; SMT; PIV=1.8V; IF=0.02A                                                                                     | RED LED    |
-| 12       | D11                  | 1     | VS-10BQ040-M3                                                         | VISHAY                              | VS-10BQ040-M3      | DIODE; SCH; SMT (DO-214AA); HIGH PERFORMANCE SCHOTTKY RECTIFIER; PIV=40V; IF=1.0A                                       |            |
-| 13       | D12                  | 1     | SML-LX0404SIUPGUSB                                                    | LUMEX OPTOCOMPONENTS INC            | SML-LX0404SIUPGUSB | DIODE; LED; SML; FULL COLOR; WATER CLEAR LENS; RED-GREEN-BLUE; SMT; VF=2.95V; IF=0.1A                                   |            |
-| 14       | J1                   | 1     | 10118193-0001LF                                                       | FCI CONNECT                         | 10118193-0001LF    | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS                                                 |            |
-| 15       | J2                   | 1     | FTS-105-01-L-DV                                                       | SAMTEC                              | FTS-105-01-L-DV    | CONNECTOR; MALE; SMT; MICRO LOW PROFILE TERMINAL STRIP; STRAIGHT; 10PINS;                                               |            |
-| 16       | J3, J6               | 2     | 5010                                                                  | KEYSTONE                            | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                   |            |
-| 17       | J4                   | 1     | 1727010                                                               | PHOENIX CONTACT                     | 1727010            | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 2PINS                                               |            |
-| 18       | J7, J8, J13-J15      | 5     | 5011                                                                  | KEYSTONE                            | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-| 19       | J9, J10              | 2     | OSTVN04A150                                                           | ON-SHORE TECHNOLOGY INC             | OSTVN04A150        | CONNECTOR; TERMINAL BLOCK; FEMALE; THROUGH HOLE; STRAIGHT; 4PINS                                                        |            |
-| 20       | J11                  | 1     | PEC10DAAN                                                             | SULLINS ELECTRONICS CORP            | PEC10DAAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 20PINS                                                              |            |
-| 21       | J12                  | 1     | OSTVN08A150                                                           | ON-SHORE TECHNOLOGY INC.            | OSTVN08A150        | CONNECTOR; FEMALE; THROUGH HOLE; SCREW TYPE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 8PINS                                   |            |
-| 22       | J16                  | 1     | PBC02SAAN                                                             | SULLINS ELECTRONICS CORP.           | PBC02SAAN          | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; - 65 DEGC TO +125 DEGC;                           |            |
-| 23       | L1                   | 1     | VLS201612HBX-2R2M-1                                                   | TDK                                 | 2.2UH              | INDUCTOR; SMT; WIREWOUND CHIP; 2.2UH; TOL=+/-20%; 1.97A                                                                 |            |
-| 24       | L2                   | 1     | VLS201610CX-4R7M                                                      | TDK                                 | 4.7UH              | INDUCTOR; SMT (2016); FERRITE CORE; 4.7UH; TOL=+/-20%; 0.92A                                                            |            |
-| 25       | R1                   | 1     | CR0402-16W-3091FT; ERJ-2RKF3091                                       | VENKEL LTD.;PANASONIC               | 3.09K              | RES; SMT (0402); 3.09K; 1%; +/-100PPM/DEGC; 0.0630W                                                                     |            |
-| 26       | R2                   | 1     | CRCW04021K10FK                                                        | VISHAY DALE                         | 1.1K               | RES; SMT (0402); 1.1K; 1%; +/-100PPM/DEGC; 0.0630W                                                                      |            |
-| 27       | R3, R6-R12, R15, R20 | 10    | CRCW04021K40FK; RC0402FR-071K4L                                       | VISHAY DALE;YAGEO PHICOMP           | 1.4K               | RES; SMT (0402); 1.4K; 1%; +/-100PPM/DEGC; 0.0630W                                                                      |            |
-| 28       | R5, R13              | 2     | RC0402FR-071K5L                                                       | YAGEO PHYCOMP                       | 1.5K               | RES; SMT (0402); 1.5K; 1%; +/-100PPM/DEGC; 0.0630W                                                                      |            |
-| 29       | R14                  | 1     | ERJ-3GEYJ102                                                          | PANASONIC                           | 1K                 | RES; SMT (0603); 1K; 5%; +/-200PPM/DEGC; 0.1000W                                                                        |            |
-| 30       | R17, R18             | 2     | CRCW060315K0FK                                                        | VISHAY DALE                         | 15K                | RES; SMT (0603); 15K; 1%; +/-100PPM/DEGC; 0.1000W                                                                       |            |
-| 31       | SW1                  | 1     | B3U-1000P                                                             | OMRON                               | B3U-1000P          | SWITCH; SPST; SMT; STRAIGHT; 12V; 0.05A; ULTRA-SMALL TACTILE SWITCH                                                     |            |
-| 32       | U1                   | 1     | MAX22200                                                              | MAXIM                               | MAX22200           | EVKIT PART - IC; MAX22200; TQFN32-EP; PACKAGE OUTLINE DRAWING: 21-0140; PACKAGE LAND PATTERN: 90-0013                   |            |
-| 33       | U2                   | 1     | MAX32625ITK+                                                          | MAXIM                               | MAX32625ITK+       | IC; UCON; ULTRA-LOW POWER; HIGH-PERFORMANCE CORTEX-M4 MICROCONTROLLER FOR WEARABLES; FLASH=512KB; SRAM=160KB; TQFN68-EP |            |
-| 34       | U3                   | 1     | MAX14750BEWA+                                                         | MAXIM                               | MAX14750BEWA+      | IC; PWRM; POWER-MANAGEMENT SOLUTI0N; WLP25                                                                              |            |
-|          |                      |       |                                                                       |                                     |                    | CRYSTAL; SMT 2.0 MMX1.2 MM; 6PF; 32.768KHZ; +/-10PPM;                                                                   |            |
-| 35       | X1                   | 1     | ECS-.327-6-12-C                                                       | ECS INC                             | 32.768KHZ          | -0.03PPM/DEGC2                                                                                                          |            |
-| 36 TOTAL | PCB                  | 1 69  | MAX22200                                                              | MAXIM                               | PCB                | PCB:MAX22200                                                                                                            | -          |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C6, C8-C10 | 5 | GRM188R71E105KA12; TMK107B7105KA; 06033C105KAT2A; C1608X7R1E105K080AE | MURATA;TAIYO YUDEN; AVX;TAIYO YUDEN | 1UF | CAP; SMT (0603); 1UF; 10%; 25V; X7R; CERAMIC |  |
+| 2 | C2, C5 | 2 | C1608X5R1A106K080AC | TDK | 10UF | CAP; SMT (0603); 10UF; 10%; 10V; X5R; CERAMIC |  |
+| 3 | C3, C4 | 2 | 04026D226MAT2A; CL05A226MQ5QUNC | AVX;SAMSUNG | 22UF | CAP; SMT (0402); 22UF; 20%; 6.3V; X5R; CERAMIC |  |
+| 4 | C7 | 1 | C1005X5R1A104K050BA; LMK105BJ104KV | TDK;TAIYO YUDEN | 0.1UF | CAP; SMT (0402); 0.1UF; 10%; 10V; X5R; CERAMIC |  |
+| 5 | C17, C18 | 2 | UMK105BJ224KV | TAIYO YUDEN | 0.22UF | CAP; SMT (0402); 0.22UF; 10%; 50V; X5R; CERAMIC |  |
+| 6 | C19 | 1 | C1005X7S0J225K050BC; GRM155C70J225KE11 | TDK;MURATA | 2.2UF | CAP; SMT (0402); 2.2UF; 10%; 6.3V; X7S; CERAMIC |  |
+| 7 | C20 | 1 | C0402C105K8PAC; CC0402KRX5R6BB105 | KEMET;YAGEO | 1UF | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC |  |
+| 8 | C21 | 1 | GRM155R71H223KA12 | MURATA | 0.022UF | CAP; SMT (0402); 0.022UF; 10%; 50V; X7R; CERAMIC |  |
+| 9 | C23 | 1 | EEE-1HA220WAP | PANASONIC | 22UF | CAP; SMT (CASE_D); 22UF; 20%; 50V; ALUMINUM-ELECTROLYTIC |  |
+| 10 | D1, D9 | 2 | SML-P11MTT86 | ROHM | SML-P11MTT86 | DIODE; LED; SMT; PIV=5V; IF=0.02A | GREEN LED |
+| 11 | D2-D8, D10, D13 | 9 | SML-P11UTT86 | ROHM | SML-P11UTT86 | DIODE; LED; SMT; PIV=1.8V; IF=0.02A | RED LED |
+| 12 | D11 | 1 | VS-10BQ040-M3 | VISHAY | VS-10BQ040-M3 | DIODE; SCH; SMT (DO-214AA); HIGH PERFORMANCE SCHOTTKY RECTIFIER; PIV=40V; IF=1.0A |  |
+| 13 | D12 | 1 | SML-LX0404SIUPGUSB | LUMEX OPTOCOMPONENTS INC | SML-LX0404SIUPGUSB | DIODE; LED; SML; FULL COLOR; WATER CLEAR LENS; RED-GREEN-BLUE; SMT; VF=2.95V; IF=0.1A |  |
+| 14 | J1 | 1 | 10118193-0001LF | FCI CONNECT | 10118193-0001LF | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |  |
+| 15 | J2 | 1 | FTS-105-01-L-DV | SAMTEC | FTS-105-01-L-DV | CONNECTOR; MALE; SMT; MICRO LOW PROFILE TERMINAL STRIP; STRAIGHT; 10PINS; |  |
+| 16 | J3, J6 | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |  |
+| 17 | J4 | 1 | 1727010 | PHOENIX CONTACT | 1727010 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 2PINS |  |
+| 18 | J7, J8, J13-J15 | 5 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 19 | J9, J10 | 2 | OSTVN04A150 | ON-SHORE TECHNOLOGY INC | OSTVN04A150 | CONNECTOR; TERMINAL BLOCK; FEMALE; THROUGH HOLE; STRAIGHT; 4PINS |  |
+| 20 | J11 | 1 | PEC10DAAN | SULLINS ELECTRONICS CORP | PEC10DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 20PINS |  |
+| 21 | J12 | 1 | OSTVN08A150 | ON-SHORE TECHNOLOGY INC. | OSTVN08A150 | CONNECTOR; FEMALE; THROUGH HOLE; SCREW TYPE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 8PINS |  |
+| 22 | J16 | 1 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; - 65 DEGC TO +125 DEGC; |  |
+| 23 | L1 | 1 | VLS201612HBX-2R2M-1 | TDK | 2.2UH | INDUCTOR; SMT; WIREWOUND CHIP; 2.2UH; TOL=+/-20%; 1.97A |  |
+| 24 | L2 | 1 | VLS201610CX-4R7M | TDK | 4.7UH | INDUCTOR; SMT (2016); FERRITE CORE; 4.7UH; TOL=+/-20%; 0.92A |  |
+| 25 | R1 | 1 | CR0402-16W-3091FT; ERJ-2RKF3091 | VENKEL LTD.;PANASONIC | 3.09K | RES; SMT (0402); 3.09K; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 26 | R2 | 1 | CRCW04021K10FK | VISHAY DALE | 1.1K | RES; SMT (0402); 1.1K; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 27 | R3, R6-R12, R15, R20 | 10 | CRCW04021K40FK; RC0402FR-071K4L | VISHAY DALE;YAGEO PHICOMP | 1.4K | RES; SMT (0402); 1.4K; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 28 | R5, R13 | 2 | RC0402FR-071K5L | YAGEO PHYCOMP | 1.5K | RES; SMT (0402); 1.5K; 1%; +/-100PPM/DEGC; 0.0630W |  |
+| 29 | R14 | 1 | ERJ-3GEYJ102 | PANASONIC | 1K | RES; SMT (0603); 1K; 5%; +/-200PPM/DEGC; 0.1000W |  |
+| 30 | R17, R18 | 2 | CRCW060315K0FK | VISHAY DALE | 15K | RES; SMT (0603); 15K; 1%; +/-100PPM/DEGC; 0.1000W |  |
+| 31 | SW1 | 1 | B3U-1000P | OMRON | B3U-1000P | SWITCH; SPST; SMT; STRAIGHT; 12V; 0.05A; ULTRA-SMALL TACTILE SWITCH |  |
+| 32 | U1 | 1 | MAX22200 | MAXIM | MAX22200 | EVKIT PART - IC; MAX22200; TQFN32-EP; PACKAGE OUTLINE DRAWING: 21-0140; PACKAGE LAND PATTERN: 90-0013 |  |
+| 33 | U2 | 1 | MAX32625ITK+ | MAXIM | MAX32625ITK+ | IC; UCON; ULTRA-LOW POWER; HIGH-PERFORMANCE CORTEX-M4 MICROCONTROLLER FOR WEARABLES; FLASH=512KB; SRAM=160KB; TQFN68-EP |  |
+| 34 | U3 | 1 | MAX14750BEWA+ | MAXIM | MAX14750BEWA+ | IC; PWRM; POWER-MANAGEMENT SOLUTI0N; WLP25 |  |
+|  |  |  |  |  |  | CRYSTAL; SMT 2.0 MMX1.2 MM; 6PF; 32.768KHZ; +/-10PPM; |  |
+| 35 | X1 | 1 | ECS-.327-6-12-C | ECS INC | 32.768KHZ | -0.03PPM/DEGC2 |  |
+| 36 TOTAL | PCB | 1 69 | MAX22200 | MAXIM | PCB | PCB:MAX22200 | - |
 
 Evaluates: MAX22200
 
@@ -226,9 +226,9 @@ MAX22200 EV Kit PCB-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

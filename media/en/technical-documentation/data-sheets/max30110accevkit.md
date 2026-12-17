@@ -181,76 +181,76 @@ Under the &lt;Options&gt; pull-down menu is a direct register write  button.  Th
 
 ## MAX30110\_UC\_EVKIT
 
-|   ITEM |   QTY | REF DES             | MFG PART #                                              | MANUFACTURER                | VALUE          | DESCRIPTION                                                                                                |
-|--------|-------|---------------------|---------------------------------------------------------|-----------------------------|----------------|------------------------------------------------------------------------------------------------------------|
-|      1 |     5 | C1, C6, C7, C9, C13 | C0603C104K4RACAUTO                                      | KEMET                       | 0.1UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R AUTO            |
-|      2 |     1 | C2                  | GRM32ER71H106KA12L; CL32B106KBJNNN                      | MURATA; SAMSUNG ELECTRONICS | 10UF           | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                  |
-|      3 |     4 | C3, C4, C8, C14     | UMK107AB7105KA                                          | TAIYO YUDEN                 | 1UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                   |
-|      4 |     2 | C5, C12             | C1608X5R1E475K080AC; GRM188R61E475KE11                  | TDK; MURATA                 | 4.7UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R                  |
-|      5 |     1 | C10                 | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK; MURATA                 | 0.01UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL = 5%; TG = -55°C to +125°C; TC = C0G                 |
-|      6 |     1 | C11                 | C1608X5R1E106M080AC; CL10A106MA8NRNC                    | TDK/SAMSUNG ELECTRONICS     | 10UF           | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R                   |
-|      7 |     1 | DS1                 | HSMH-C190                                               | AVAGO TECHNOLOGIES          | HSMH-C190      | DIODE; LED; SURFACE MOUNT CHIP LED; RED; SMT (0603); PIV = 1.8V; IF = 0.02A                                |
-|      8 |     1 | DS2                 | HSMG-C190                                               | AVAGO TECHNOLOGIES          | HSMG-C190      | DIODE; LED; SURFACE MOUNT CHIP LED; GREEN; SMT (0603); PIV = 2.2V; IF = 0.02A                              |
-|      9 |     1 | J1                  | ZX62RD-AB-5P8                                           | HIROSE ELECTRIC CO LTD.     | ZX62RD-AB-5P8  | CONNECTOR; MALE; SMT; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS     |
-|     10 |     1 | J2                  | GRPB031VWVN-RC                                          | SULLINS ELECTRONICS CORP.   | GRPB031VWVN-RC | CONNECTOR; MALE; THROUGH HOLE; 0.050 SINGLEROW MALE HEADER CONNECTOR; STRAIGHT; 3PINS; -40°C TO +105°C     |
-|     11 |     1 | J3                  | 68711014522                                             | WURTH ELECTRONICS INC.      | 68711014522    | CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM CONTACT WR-FPC; RIGHT ANGLE; 10PINS                    |
-|     12 |     3 | R1, R4, R5          | ERJ-2GEJ471X                                            | PANASONIC                   | 470            | RESISTOR; 0402; 470 Ω ; 5%; 200PPM; 0.10W; THICK FILM                                                      |
-|     13 |     2 | R2, R3              | ERJ-2GEJ472X                                            | PANASONIC                   | 4.7K           | RESISTOR; 0402; 4.7K Ω ; 5%; 200PPM; 0.10W; THICK FILM                                                     |
-|     14 |     2 | R6, R7              | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00              | VISHAY DALE/ROHM/PANASONIC  | 0              | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM                                                        |
-|     15 |     2 | R8, R11             | N/A                                                     | N/A                         | OPEN           | PACKAGE OUTLINE 0603 RESISTOR - EVKIT                                                                      |
-|     16 |     1 | R9                  | CRCW040213K7FK                                          | VISHAY DALE                 | 13.7K          | RESISTOR; 0402; 13.7K Ω ; 1%; 100PPM; 0.063W; THICK FILM                                                   |
-|     17 |     1 | R10                 | CRCW040236K5FK                                          | PANASONIC                   | 36.5K          | RESISTOR; 0402; 36.5K Ω ; 1%; 100PPM; 0.063W; THICK FILM                                                   |
-|     18 |     2 | R12, R13            | CRCW06034K70FK                                          | VISHAY DALE                 | 4.7K           | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM                                                        |
-|     19 |     4 | R14-R17             | CRCW0603100RFK; ERJ-3EKF1000                            | VISHAY DALE/ PANASONIC      | 100            | RESISTOR; 0603; 100 Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                      |
-|     20 |     1 | R18                 | RC0201FR-078R2                                          | YAGEO PHYCOMP               | 8.2            | RESISTOR; 0201; 8.2 Ω ; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE                                    |
-|     21 |     1 | U1                  | C8051F321                                               | SILICON LABORATORIES        | C8051F321      | IC; CTRL; FULL SPEED USB, 16K ISP FLASH MCU FAMILY; QFN28-EP                                               |
-|     22 |     1 | U2                  | MAX3207EAUT+                                            | MAXIM                       | MAX3207EAUT    | IC; PROT; DUAL, QUAD, AND HEX HIGH-SPEED DIFFERENTIAL ESD-PROTECTION IC; SOT23-6                           |
-|     23 |     1 | U3                  | MAX8510EXK18                                            | MAXIM                       | MAX8510EXK18   | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR; SC70-5                          |
-|     24 |     1 | U4                  | 74AVC4TD245GU                                           | NXP                         | 74AVC4TD245GU  | IC; TXRX; 4-BIT DUAL SUPPLY TRANSLATING TRANSCEIVER WITH CONFIGURABLE VOLTAGE TRANSLATION; 3-STATE; XQFN16 |
-|     25 |     1 | U5                  | MAX8512EXK                                              | MAXIM                       | MAX8512EXK     | IC, VREG, Ultra-Low-Noise, High PSRR, Adjustable V OUT , SC70-5                                            |
-|     26 |     1 | U6                  | 74AVCH2T45DC                                            | PHILIPS SEMICONDUCTORS/NXP  | 74AVCH2T45DC   | IC; TXRX; DUAL-BIT, DUAL-SUPPLY VOLTAGE LEVEL TRANSLATOR/TRANSCEIVER; 3-STATE; VSSOP8                      |
-|     27 |     1 |                     | MAX                                                     | MAXIM                       | PCB            | PCB: MAX                                                                                                   |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 5 | C1, C6, C7, C9, C13 | C0603C104K4RACAUTO | KEMET | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R AUTO |
+| 2 | 1 | C2 | GRM32ER71H106KA12L; CL32B106KBJNNN | MURATA; SAMSUNG ELECTRONICS | 10UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 3 | 4 | C3, C4, C8, C14 | UMK107AB7105KA | TAIYO YUDEN | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 4 | 2 | C5, C12 | C1608X5R1E475K080AC; GRM188R61E475KE11 | TDK; MURATA | 4.7UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R |
+| 5 | 1 | C10 | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK; MURATA | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL = 5%; TG = -55°C to +125°C; TC = C0G |
+| 6 | 1 | C11 | C1608X5R1E106M080AC; CL10A106MA8NRNC | TDK/SAMSUNG ELECTRONICS | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R |
+| 7 | 1 | DS1 | HSMH-C190 | AVAGO TECHNOLOGIES | HSMH-C190 | DIODE; LED; SURFACE MOUNT CHIP LED; RED; SMT (0603); PIV = 1.8V; IF = 0.02A |
+| 8 | 1 | DS2 | HSMG-C190 | AVAGO TECHNOLOGIES | HSMG-C190 | DIODE; LED; SURFACE MOUNT CHIP LED; GREEN; SMT (0603); PIV = 2.2V; IF = 0.02A |
+| 9 | 1 | J1 | ZX62RD-AB-5P8 | HIROSE ELECTRIC CO LTD. | ZX62RD-AB-5P8 | CONNECTOR; MALE; SMT; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS |
+| 10 | 1 | J2 | GRPB031VWVN-RC | SULLINS ELECTRONICS CORP. | GRPB031VWVN-RC | CONNECTOR; MALE; THROUGH HOLE; 0.050 SINGLEROW MALE HEADER CONNECTOR; STRAIGHT; 3PINS; -40°C TO +105°C |
+| 11 | 1 | J3 | 68711014522 | WURTH ELECTRONICS INC. | 68711014522 | CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM CONTACT WR-FPC; RIGHT ANGLE; 10PINS |
+| 12 | 3 | R1, R4, R5 | ERJ-2GEJ471X | PANASONIC | 470 | RESISTOR; 0402; 470 Ω ; 5%; 200PPM; 0.10W; THICK FILM |
+| 13 | 2 | R2, R3 | ERJ-2GEJ472X | PANASONIC | 4.7K | RESISTOR; 0402; 4.7K Ω ; 5%; 200PPM; 0.10W; THICK FILM |
+| 14 | 2 | R6, R7 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00 | VISHAY DALE/ROHM/PANASONIC | 0 | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM |
+| 15 | 2 | R8, R11 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR - EVKIT |
+| 16 | 1 | R9 | CRCW040213K7FK | VISHAY DALE | 13.7K | RESISTOR; 0402; 13.7K Ω ; 1%; 100PPM; 0.063W; THICK FILM |
+| 17 | 1 | R10 | CRCW040236K5FK | PANASONIC | 36.5K | RESISTOR; 0402; 36.5K Ω ; 1%; 100PPM; 0.063W; THICK FILM |
+| 18 | 2 | R12, R13 | CRCW06034K70FK | VISHAY DALE | 4.7K | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM |
+| 19 | 4 | R14-R17 | CRCW0603100RFK; ERJ-3EKF1000 | VISHAY DALE/ PANASONIC | 100 | RESISTOR; 0603; 100 Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| 20 | 1 | R18 | RC0201FR-078R2 | YAGEO PHYCOMP | 8.2 | RESISTOR; 0201; 8.2 Ω ; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE |
+| 21 | 1 | U1 | C8051F321 | SILICON LABORATORIES | C8051F321 | IC; CTRL; FULL SPEED USB, 16K ISP FLASH MCU FAMILY; QFN28-EP |
+| 22 | 1 | U2 | MAX3207EAUT+ | MAXIM | MAX3207EAUT | IC; PROT; DUAL, QUAD, AND HEX HIGH-SPEED DIFFERENTIAL ESD-PROTECTION IC; SOT23-6 |
+| 23 | 1 | U3 | MAX8510EXK18 | MAXIM | MAX8510EXK18 | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR; SC70-5 |
+| 24 | 1 | U4 | 74AVC4TD245GU | NXP | 74AVC4TD245GU | IC; TXRX; 4-BIT DUAL SUPPLY TRANSLATING TRANSCEIVER WITH CONFIGURABLE VOLTAGE TRANSLATION; 3-STATE; XQFN16 |
+| 25 | 1 | U5 | MAX8512EXK | MAXIM | MAX8512EXK | IC, VREG, Ultra-Low-Noise, High PSRR, Adjustable V OUT , SC70-5 |
+| 26 | 1 | U6 | 74AVCH2T45DC | PHILIPS SEMICONDUCTORS/NXP | 74AVCH2T45DC | IC; TXRX; DUAL-BIT, DUAL-SUPPLY VOLTAGE LEVEL TRANSLATOR/TRANSCEIVER; 3-STATE; VSSOP8 |
+| 27 | 1 |  | MAX | MAXIM | PCB | PCB: MAX |
 
 ## MAX30110 EV Kit Bill of Materials (continued)
 
 ## MAX30110\_OSB\_EVKIT
 
-|   ITEM |   QTY | REF DES        | MFG PART #                            | MANUFACTURER           | VALUE             | DESCRIPTION                                                                                                                                            |
-|--------|-------|----------------|---------------------------------------|------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     4 | C2, C3, C8, C9 | C0402X5R100-105KNE; GRM155R61A105KE15 | VENKEL LTD./MURATA     | 1UF               | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL = 10%; MODEL=; TG = -55°C TO +85°C; TC = X5R                                                        |
-|      2 |     3 | C4, C5, C15    | C0603X5R1C104K030BC                   | TDK                    | 0.1UF             | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1UF; 16V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R                                                              |
-|      3 |     1 | C7             | CL05A106MP5NUNC                       | SAMSUNG ELECTRONICS    | 10UF              | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TG = -55°C TO +85°C; TC = X5R                                                                          |
-|      4 |     3 | C11, C13, C14  | C1005X5R1A475K050                     | TDK                    | 4.7UF             | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R                                                              |
-|      5 |     1 | C12            | GRM033R61C103KA12                     | MURATA                 | 0.01UF            | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R                                                             |
-|      6 |     1 | D1             | TEMD5010X01                           | VISHAY SEMICONDUCTORS  | TEMD5010X01       | DIODE; PIN; SILICON PIN PHOTODIODE; SMT; PIV = 60V; IF = 0.000055A                                                                                     |
-|      7 |     2 | DS7, DS8       | LT P4SG-V1AB-36-F                     | OSRAM                  | LT P4SG-V1AB-36-F | DIODE; LED; POINTLED; GREEN; SMT; VF = 3.2V; IF = 0.02A                                                                                                |
-|      8 |     1 | J1             | 68711014522                           | WURTH ELECTRONICS INC. | 68711014522       | CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM CONTACT WR-FPC; RIGHT ANGLE; 10PINS                                                                |
-|      9 |     3 | R1, R2, R5     | CRCW02010000ZS; ERJ-1GN0R00C          | VISHAY DALE/ PANASONIC | 0                 | RESISTOR; 0201; 0 Ω ; 0%; JUMPER; 0.05W; THICK FILM                                                                                                    |
-|     10 |     1 | U1             | MAX30110EWG+T                         | MAXIM                  | MAX30110EWG+T     | EVKIT PART-IC; COMPLETE OPTICAL ANALOG FRONT-END WITH DATA CONVERTER; LED DRIVER AND CONTROL; MAX30110; 0.4MM PITCH; PACKAGE OUTLINE: 21-100088; WLP24 |
-|     11 |     1 | U6             | LIS2DH                                | ST MICROELECTRONICS    | LIS2DH            | IC; MEMS; MEMS DIGITAL OUTPUT MOTION SENSOR; ULTRA LOW-POWER HIGH PERFORMANCE 3-AXIS FEMTO ACCELEROMETER; LGA14 2X2                                    |
-|     12 |     1 | U7             | MAX8510EXK18                          | MAXIM                  | MAX8510EXK18      | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR; SC70-5                                                                      |
-|     13 |     1 | PCB            | MAX                                   | MAXIM                  | PCB               | PCB:MAX                                                                                                                                                |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 4 | C2, C3, C8, C9 | C0402X5R100-105KNE; GRM155R61A105KE15 | VENKEL LTD./MURATA | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL = 10%; MODEL=; TG = -55°C TO +85°C; TC = X5R |
+| 2 | 3 | C4, C5, C15 | C0603X5R1C104K030BC | TDK | 0.1UF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1UF; 16V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R |
+| 3 | 1 | C7 | CL05A106MP5NUNC | SAMSUNG ELECTRONICS | 10UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TG = -55°C TO +85°C; TC = X5R |
+| 4 | 3 | C11, C13, C14 | C1005X5R1A475K050 | TDK | 4.7UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R |
+| 5 | 1 | C12 | GRM033R61C103KA12 | MURATA | 0.01UF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R |
+| 6 | 1 | D1 | TEMD5010X01 | VISHAY SEMICONDUCTORS | TEMD5010X01 | DIODE; PIN; SILICON PIN PHOTODIODE; SMT; PIV = 60V; IF = 0.000055A |
+| 7 | 2 | DS7, DS8 | LT P4SG-V1AB-36-F | OSRAM | LT P4SG-V1AB-36-F | DIODE; LED; POINTLED; GREEN; SMT; VF = 3.2V; IF = 0.02A |
+| 8 | 1 | J1 | 68711014522 | WURTH ELECTRONICS INC. | 68711014522 | CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM CONTACT WR-FPC; RIGHT ANGLE; 10PINS |
+| 9 | 3 | R1, R2, R5 | CRCW02010000ZS; ERJ-1GN0R00C | VISHAY DALE/ PANASONIC | 0 | RESISTOR; 0201; 0 Ω ; 0%; JUMPER; 0.05W; THICK FILM |
+| 10 | 1 | U1 | MAX30110EWG+T | MAXIM | MAX30110EWG+T | EVKIT PART-IC; COMPLETE OPTICAL ANALOG FRONT-END WITH DATA CONVERTER; LED DRIVER AND CONTROL; MAX30110; 0.4MM PITCH; PACKAGE OUTLINE: 21-100088; WLP24 |
+| 11 | 1 | U6 | LIS2DH | ST MICROELECTRONICS | LIS2DH | IC; MEMS; MEMS DIGITAL OUTPUT MOTION SENSOR; ULTRA LOW-POWER HIGH PERFORMANCE 3-AXIS FEMTO ACCELEROMETER; LGA14 2X2 |
+| 12 | 1 | U7 | MAX8510EXK18 | MAXIM | MAX8510EXK18 | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR; SC70-5 |
+| 13 | 1 | PCB | MAX | MAXIM | PCB | PCB:MAX |
 
 ## MAX30110 EV Kit Bill of Materials (continued)
 
 ## MAX30110\_SFH7050\_EVKIT
 
-|   ITEM |   QTY | REF DES       | MFG PART #                                              | MANUFACTURER                          | VALUE        | DESCRIPTION                                                                                                         |
-|--------|-------|---------------|---------------------------------------------------------|---------------------------------------|--------------|---------------------------------------------------------------------------------------------------------------------|
-|      1 |     2 | C2, C3        | UMK107AB7105KA                                          | TAIYO YUDEN                           | 1UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                            |
-|      2 |     3 | C4, C5, C15   | C0603C104K4RACAUTO                                      | KEMET                                 | 0.1UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R AUTO                     |
-|      3 |     1 | C7            | C1608X5R1E106M080AC; CL10A106MA8NRNC                    | TDK/SAMSUNG ELECTRONICS               | 10UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R                            |
-|      4 |     3 | C11, C13, C14 | C1608X5R1E475K080AC; GRM188R61E475KE11                  | TDK; MURATA                           | 4.7UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R                           |
-|      5 |     1 | C12           | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK; MURATA                           | 0.01UF       | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL = 5%; TG = -55°C to +125°C; TC = C0G                          |
-|      6 |     1 | J1            | 68711014522                                             | WURTH ELECTRONICS INC.                | 68711014522  | CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM CONTACT WR-FPC; RIGHT ANGLE; 10PINS                             |
-|      7 |     2 | R2, R3        | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL          | SAMSUNG ELECTRONICS/ BOURNS/YAGEO PH  | 0            | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM                                                                 |
-|      8 |     3 | R11, R14, R15 | CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL        | VISHAY DALE; PANASONIC; YAGEO PHYCOMP | 100          | RESISTOR; 0402; 100 Ω ; 1%; 100PPM; 0.063W; THICK FILM                                                              |
-|      9 |     2 | R13, R16      | CRCW04020000Z0EDHP                                      | VISHAY DRALORIC                       | 0            | RESISTOR; 0402; 0 Ω ; 0%; JUMPER; 0.2W; THICK FILM                                                                  |
-|     10 |     1 | U1            | MAX30111                                                | MAXIM                                 | MAX30111     | EVKIT PART-IC; MAX30111; OPEN FRAME DIP ECONOMY; 0.4MM PITCH; PACKAGE OUTLINE: 21-100088; WLP24                     |
-|     11 |     1 | U2            | Q65111A6271                                             | OSRAM                                 | Q65111A6271  | IC; SNSR; BIOMON SENSOR; MULTICHIP PACKAGE FEATURING THREE EMITTERS AND ONE DETECTOR; SMT                           |
-|     12 |     1 | U6            | LIS2DH                                                  | ST MICROELECTRONICS                   | LIS2DH       | IC; MEMS; MEMS DIGITAL OUTPUT MOTION SENSOR; ULTRA LOW-POWER HIGH PERFORMANCE 3-AXIS FEMTO ACCELEROMETER; LGA14 2X2 |
-|     13 |     1 | U7            | MAX8510EXK18                                            | MAXIM                                 | MAX8510EXK18 | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR; SC70-5                                   |
-|     14 |     1 |               | MAX                                                     | MAXIM                                 | PCB          | PCB: MAX                                                                                                            |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 2 | C2, C3 | UMK107AB7105KA | TAIYO YUDEN | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 2 | 3 | C4, C5, C15 | C0603C104K4RACAUTO | KEMET | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R AUTO |
+| 3 | 1 | C7 | C1608X5R1E106M080AC; CL10A106MA8NRNC | TDK/SAMSUNG ELECTRONICS | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R |
+| 4 | 3 | C11, C13, C14 | C1608X5R1E475K080AC; GRM188R61E475KE11 | TDK; MURATA | 4.7UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R |
+| 5 | 1 | C12 | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK; MURATA | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL = 5%; TG = -55°C to +125°C; TC = C0G |
+| 6 | 1 | J1 | 68711014522 | WURTH ELECTRONICS INC. | 68711014522 | CONNECTOR; FEMALE; SMT; 0.5MM ZIF HORIZONTAL BOTTOM CONTACT WR-FPC; RIGHT ANGLE; 10PINS |
+| 7 | 2 | R2, R3 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS/ BOURNS/YAGEO PH | 0 | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM |
+| 8 | 3 | R11, R14, R15 | CRCW0402100RFK; 9C04021A1000FL; RC0402FR-07100RL | VISHAY DALE; PANASONIC; YAGEO PHYCOMP | 100 | RESISTOR; 0402; 100 Ω ; 1%; 100PPM; 0.063W; THICK FILM |
+| 9 | 2 | R13, R16 | CRCW04020000Z0EDHP | VISHAY DRALORIC | 0 | RESISTOR; 0402; 0 Ω ; 0%; JUMPER; 0.2W; THICK FILM |
+| 10 | 1 | U1 | MAX30111 | MAXIM | MAX30111 | EVKIT PART-IC; MAX30111; OPEN FRAME DIP ECONOMY; 0.4MM PITCH; PACKAGE OUTLINE: 21-100088; WLP24 |
+| 11 | 1 | U2 | Q65111A6271 | OSRAM | Q65111A6271 | IC; SNSR; BIOMON SENSOR; MULTICHIP PACKAGE FEATURING THREE EMITTERS AND ONE DETECTOR; SMT |
+| 12 | 1 | U6 | LIS2DH | ST MICROELECTRONICS | LIS2DH | IC; MEMS; MEMS DIGITAL OUTPUT MOTION SENSOR; ULTRA LOW-POWER HIGH PERFORMANCE 3-AXIS FEMTO ACCELEROMETER; LGA14 2X2 |
+| 13 | 1 | U7 | MAX8510EXK18 | MAXIM | MAX8510EXK18 | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR; SC70-5 |
+| 14 | 1 |  | MAX | MAXIM | PCB | PCB: MAX |
 
 ## MAX30110\_UC\_EVKIT Schematic
 
@@ -384,17 +384,17 @@ MAX30110 EV Kit-Bottom Silkscreen
 
 ## MAX30110 EV Kit
 
-| PART                      |   QTY | DESCRIPTION                  |
-|---------------------------|-------|------------------------------|
-| MAX30110 _ UC_EVKIT       |     1 | MAX30110 EV Kit Micro PCB    |
-| MAX30110 _ OSB_EVKIT      |     1 | MAX30110 EV Kit Sensor PCB 1 |
-| MAX30110 _ SFH7050_ EVKIT |     1 | MAX30110 EV Kit Sensor PCB 2 |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX30110 _ UC_EVKIT | 1 | MAX30110 EV Kit Micro PCB |
+| MAX30110 _ OSB_EVKIT | 1 | MAX30110 EV Kit Sensor PCB 1 |
+| MAX30110 _ SFH7050_ EVKIT | 1 | MAX30110 EV Kit Sensor PCB 2 |
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
-| MAX30110ACCEVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX30110ACCEVKIT# | EVKIT |
 
 #Denotes RoHS compliant.
 
@@ -402,10 +402,10 @@ MAX30110 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------|-----------------|
-|                 0 | 6/17            | Initial release                                             | -               |
-|                 1 | 7/17            | Updated orderable part number in Ordering Informaiton table | 26              |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/17 | Initial release | - |
+| 1 | 7/17 | Updated orderable part number in Ordering Informaiton table | 26 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8629-462, or visit Maxim Integrated's website at www.maximintegrated.com.
 

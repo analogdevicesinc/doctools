@@ -21,15 +21,15 @@ The MAX125/MAX126 EV systems operate from a usersupplied +13V to +20V DC power s
 
 ## Table 1. Power-Supply and Timing Signal Connections
 
-| PIN   | POWER SUPPLY SIGNAL              |
-|-------|----------------------------------|
-| P1-1  | AVX Ground                       |
-| P1-5  | AVX Positive Supply, +8V to +20V |
-| P1-9  | AVX Negative Supply, -8V to -20V |
-| P1-35 | AVX Chip Select                  |
-| P1-36 | AVX Convert-Start                |
-| P1-37 | AVX Write Strobe                 |
-| P1-38 | AVX Read Strobe                  |
+| PIN | POWER SUPPLY SIGNAL |
+| - | - |
+| P1-1 | AVX Ground |
+| P1-5 | AVX Positive Supply, +8V to +20V |
+| P1-9 | AVX Negative Supply, -8V to -20V |
+| P1-35 | AVX Chip Select |
+| P1-36 | AVX Convert-Start |
+| P1-37 | AVX Write Strobe |
+| P1-38 | AVX Read Strobe |
 
 Windows 3.1 and Windows 95 are trademarks of Microsoft Corp.
 
@@ -43,26 +43,26 @@ Windows 3.1 and Windows 95 are trademarks of Microsoft Corp.
 
 ## Ordering Information*
 
-| PART         | TEMP. RANGE   | INTERFACE TYPE   |
-|--------------|---------------|------------------|
-| MAX125 EVKIT | 0°C to +70°C  | User Supplied    |
-| MAX125EVB16  | 0°C to +70°C  | Windows Software |
-| MAX126 EVKIT | 0°C to +70°C  | User Supplied    |
-| MAX126EVB16  | 0°C to +70°C  | Windows Software |
+| PART | TEMP. RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX125 EVKIT | 0°C to +70°C | User Supplied |
+| MAX125EVB16 | 0°C to +70°C | Windows Software |
+| MAX126 EVKIT | 0°C to +70°C | User Supplied |
+| MAX126EVB16 | 0°C to +70°C | Windows Software |
 
 ## MAX125EVB16 System Component List
 
-| PART             |   QTY | DESCRIPTION                                     |
-|------------------|-------|-------------------------------------------------|
-| MAX125EVKIT      |     1 | MAX125 evaluation kit                           |
-| 68HC16MOD-16WIDE |     1 | 68HC16 µC module with 16-bit parallel interface |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX125EVKIT | 1 | MAX125 evaluation kit |
+| 68HC16MOD-16WIDE | 1 | 68HC16 µC module with 16-bit parallel interface |
 
 ## MAX126EVB16 System Component List
 
-| PART             |   QTY | DESCRIPTION                                     |
-|------------------|-------|-------------------------------------------------|
-| MAX126EVKIT      |     1 | MAX126 evaluation kit                           |
-| 68HC16MOD-16WIDE |     1 | 68HC16 µC module with 16-bit parallel interface |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX126EVKIT | 1 | MAX126 evaluation kit |
+| 68HC16MOD-16WIDE | 1 | 68HC16 µC module with 16-bit parallel interface |
 
 1
 
@@ -70,34 +70,34 @@ Windows 3.1 and Windows 95 are trademarks of Microsoft Corp.
 
 ## MAX125EVKIT/MAX126EVKIT Component List
 
-| DESIGNATION                 |   QTY | DESCRIPTION                          |
-|-----------------------------|-------|--------------------------------------|
-| C1, C2, C4, C5, C6, C9, C10 |     7 | 0.1µF ceramic capacitors             |
-| C3, C8                      |     2 | 10µF, 25V tantalum capacitors        |
-| C7                          |     1 | 4.7µF, 6.3V tantalum capacitor       |
-| C11                         |     1 | 100pF ceramic capacitor              |
-| P1, P2                      |     2 | 2x20 right-angle connectors          |
-| R1, R6                      |     2 | 100 Ω , 1% resistors                 |
-| R2-R5                       |     4 | 10k Ω , 5% resistors                 |
-| R7, R8                      |     2 | 10 Ω , 5% resistors                  |
-| U1                          |     1 | Maxim MAX125 or MAX126               |
-| U2                          |     1 | 78L05 voltage regulator              |
-| U3                          |     1 | 74HCT244                             |
-| U4                          |     1 | 79L05 negative-voltage regulator     |
-| U5                          |     1 | 16MHz clock-oscillator module        |
-| None                        |     1 | PC board                             |
-| None                        |     1 | Software disk: MAX125 Evaluation Kit |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C5, C6, C9, C10 | 7 | 0.1µF ceramic capacitors |
+| C3, C8 | 2 | 10µF, 25V tantalum capacitors |
+| C7 | 1 | 4.7µF, 6.3V tantalum capacitor |
+| C11 | 1 | 100pF ceramic capacitor |
+| P1, P2 | 2 | 2x20 right-angle connectors |
+| R1, R6 | 2 | 100 Ω , 1% resistors |
+| R2-R5 | 4 | 10k Ω , 5% resistors |
+| R7, R8 | 2 | 10 Ω , 5% resistors |
+| U1 | 1 | Maxim MAX125 or MAX126 |
+| U2 | 1 | 78L05 voltage regulator |
+| U3 | 1 | 74HCT244 |
+| U4 | 1 | 79L05 negative-voltage regulator |
+| U5 | 1 | 16MHz clock-oscillator module |
+| None | 1 | PC board |
+| None | 1 | Software disk: MAX125 Evaluation Kit |
 
 ## List of Files in MAX125 EV Kit
 
-| FILE        | FUNCTION                                 |
-|-------------|------------------------------------------|
+| FILE | FUNCTION |
+| - | - |
 | INSTALL.EXE | Installs EV kit files onto your computer |
-| MAX125.EXE  | Application program                      |
-| MAX125.HLP  | Help file                                |
-| KIT125.B16  | Loads software into the 68HC16 µC        |
-| MAX125.INI  | Program settings                         |
-| UNINST.EXE  | Removes EV kit files from your computer  |
+| MAX125.EXE | Application program |
+| MAX125.HLP | Help file |
+| KIT125.B16 | Loads software into the 68HC16 µC |
+| MAX125.INI | Program settings |
+| UNINST.EXE | Removes EV kit files from your computer |
 
 ## Quick Start
 
@@ -150,13 +150,13 @@ The 'Scan Rate' combo box controls the rate at which measurements are made. Read
 
 Table 2. Keyboard-Navigation Shortcuts
 
-| KEY             | FUNCTION                                               |
-|-----------------|--------------------------------------------------------|
-| TAB             | Selects next control                                   |
-| ALT+W           | Window menu                                            |
-| ALT+space       | System menu of main program window                     |
-| ALT+minus       | System menu of child window                            |
-| Spacebar        | Clicks on the selected button                          |
+| KEY | FUNCTION |
+| - | - |
+| TAB | Selects next control |
+| ALT+W | Window menu |
+| ALT+space | System menu of main program window |
+| ALT+minus | System menu of child window |
+| Spacebar | Clicks on the selected button |
 | ALT+PrintScreen | Copies the image of the main window onto the clipboard |
 
 <!-- image -->
@@ -215,8 +215,8 @@ To monitor supply current, measure the voltage across resistor R1 (for the +5V s
 
 ## Table 3. Troubleshooting Guide
 
-| PROBLEM                                                                                    | CORRECTIVE ACTIONS                                                                                                                                                                                                                             |
-|--------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| PROBLEM | CORRECTIVE ACTIONS |
+| - | - |
 | No output measurement. System seems to report zero voltage or fails to make a measurement. | • Check the +5V and -5V sup- ply voltages. • Check the 2.5V REFOUT ref- erence voltage using a digi- tal voltmeter. • Use an oscilloscope to verify that the 16MHz clock is run- ning and that the conver- sion-start signal is being strobed. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -263,26 +263,26 @@ Evaluate:  MAX125/MAX126 NOTES
 
 8
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                |
-|-----------------|-------|------------------------------------------------------------|
-| C1              |     1 | 10µF, 25V electrolytic capacitor                           |
-| C2, C8-C12, C14 |     7 | 0.1µF ceramic capacitors                                   |
-| C3              |     1 | 1µF ceramic capacitor                                      |
-| C4, C5          |     2 | 22µF, 25V electrolytic capacitors                          |
-| C6, C7          |     2 | 22pF ceramic capacitors                                    |
-| C13             |     1 | 100µF, 25V electrolytic capacitor                          |
-| D1              |     1 | 1N4001 diode                                               |
-| D2              |     1 | 1N4742A 12V, 1W zener diode                                |
-| J2              |     1 | 2-circuit terminal block                                   |
-| J3              |     1 | Right-angle printed circuit board mount, DB9 female socket |
-| LED1            |     1 | Light-emitting diode                                       |
-| P1, P2          |     2 | 40-pin right-angle male connectors                         |
-| R1              |     1 | 10M Ω , 5% resistor                                        |
-| R2              |     1 | 330k Ω , 5% resistor                                       |
-| R3, R4          |     2 | 10k Ω , 5% resistors                                       |
-| R5              |     1 | 470 Ω , 5% resistor                                        |
-| R6              |     1 | 10k Ω , SIP resistor                                       |
-| R7              |     1 | 100 Ω , 5% resistor                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF, 25V electrolytic capacitor |
+| C2, C8-C12, C14 | 7 | 0.1µF ceramic capacitors |
+| C3 | 1 | 1µF ceramic capacitor |
+| C4, C5 | 2 | 22µF, 25V electrolytic capacitors |
+| C6, C7 | 2 | 22pF ceramic capacitors |
+| C13 | 1 | 100µF, 25V electrolytic capacitor |
+| D1 | 1 | 1N4001 diode |
+| D2 | 1 | 1N4742A 12V, 1W zener diode |
+| J2 | 1 | 2-circuit terminal block |
+| J3 | 1 | Right-angle printed circuit board mount, DB9 female socket |
+| LED1 | 1 | Light-emitting diode |
+| P1, P2 | 2 | 40-pin right-angle male connectors |
+| R1 | 1 | 10M Ω , 5% resistor |
+| R2 | 1 | 330k Ω , 5% resistor |
+| R3, R4 | 2 | 10k Ω , 5% resistors |
+| R5 | 1 | 470 Ω , 5% resistor |
+| R6 | 1 | 10k Ω , SIP resistor |
+| R7 | 1 | 100 Ω , 5% resistor |
 
 ## General Description
 
@@ -300,24 +300,24 @@ QSPI is a trademark of Motorola Corp.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| SW1           |     1 | Slide switch                                                            |
-| SW2           |     1 | Momentary pushbutton switch                                             |
-| U1            |     1 | 68HC16 microcontroller MC68HC16Z1CFC16 (132-pin plastic quad flat pack) |
-| U2            |     1 | Maxim MAX233CPP                                                         |
-| U3            |     1 | 27C256 EPROM containing monitor program                                 |
-| U3            |     1 | 28-pin socket                                                           |
-| U4            |     1 | 7805 regulator, TO-220 size                                             |
-| U4            |     1 | Heatsink, thermalloy # 6078                                             |
-| U5, U8        |     2 | 62256 (32K x 8) static RAMs                                             |
-| U6, U9        |     2 | 74HCT245 bidirectional buffers                                          |
-| U6, U9        |     2 | 20-pin sockets                                                          |
-| U7            |     1 | Maxim MAX707CPA                                                         |
-| U10           |     1 | Maxim ICL7662CPA                                                        |
-| Y1            |     1 | 32.768kHz watch crystal                                                 |
-| None          |     4 | Rubber feet                                                             |
-| None          |     1 | 5" x 5" printed circuit board                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1 | 1 | Slide switch |
+| SW2 | 1 | Momentary pushbutton switch |
+| U1 | 1 | 68HC16 microcontroller MC68HC16Z1CFC16 (132-pin plastic quad flat pack) |
+| U2 | 1 | Maxim MAX233CPP |
+| U3 | 1 | 27C256 EPROM containing monitor program |
+| U3 | 1 | 28-pin socket |
+| U4 | 1 | 7805 regulator, TO-220 size |
+| U4 | 1 | Heatsink, thermalloy # 6078 |
+| U5, U8 | 2 | 62256 (32K x 8) static RAMs |
+| U6, U9 | 2 | 74HCT245 bidirectional buffers |
+| U6, U9 | 2 | 20-pin sockets |
+| U7 | 1 | Maxim MAX707CPA |
+| U10 | 1 | Maxim ICL7662CPA |
+| Y1 | 1 | 32.768kHz watch crystal |
+| None | 4 | Rubber feet |
+| None | 1 | 5" x 5" printed circuit board |
 
 ## Detailed Description
 
@@ -361,17 +361,17 @@ The 68HC16 µC generates various enable signals for different address ranges. Th
 
 ## Table 1.  Serial Communications Port J3
 
-|   PIN | NAME   | FUNCTION                                                   |
-|-------|--------|------------------------------------------------------------|
-|     1 | DCD    | Handshake; hard-wired to DTR and DSR                       |
-|     2 | RXD    | RS-232-compatible data output from 68HC16MOD-16WIDE module |
-|     3 | TXD    | RS-232-compatible data input to 68HC16MOD-16WIDE module    |
-|     4 | DTR    | Handshake; hard-wired to DCD and DSR                       |
-|     5 | GND    | Signal ground connection                                   |
-|     6 | DSR    | Handshake; hard-wired to DCD and DTR                       |
-|     7 | RTS    | Handshake; hard-wired to CTS                               |
-|     8 | CTS    | Handshake; hard-wired to RTS                               |
-|     9 | None   | Unused                                                     |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | DCD | Handshake; hard-wired to DTR and DSR |
+| 2 | RXD | RS-232-compatible data output from 68HC16MOD-16WIDE module |
+| 3 | TXD | RS-232-compatible data input to 68HC16MOD-16WIDE module |
+| 4 | DTR | Handshake; hard-wired to DCD and DSR |
+| 5 | GND | Signal ground connection |
+| 6 | DSR | Handshake; hard-wired to DCD and DTR |
+| 7 | RTS | Handshake; hard-wired to CTS |
+| 8 | CTS | Handshake; hard-wired to RTS |
+| 9 | None | Unused |
 
 ## Boot ROM
 
@@ -393,32 +393,32 @@ If the LED flashes with a 50% duty cycle, then the module passed its self check.
 
 Table 2.  P1 and P2 Data-Connector Signals
 
-| HEADER   | PIN   | NAME    | 68HC16-16WIDE MODULE FUNCTION                               |
-|----------|-------|---------|-------------------------------------------------------------|
-| P1       | 1, 4  | GND     | Ground return                                               |
-|          | 5, 6  | VPREREG | +12V from wall cube                                         |
-|          | 7, 8  | +5V     | +5V from 78M05                                              |
-|          | 9, 10 | -12V    | -12V from ICL7662 (typically -8V at 15mA load)              |
-|          | 11    | PCS2    | QSPI peripheral chip select 2                               |
-|          | 12    | PCS3    | QSPI peripheral chip select 3                               |
-|          | 13    | PCS0/SS | QSPI peripheral chip select 0                               |
-|          | 14    | PCS1    | QSPI peripheral chip select 1                               |
-|          | 15    | MOSI    | QSPI Master Output, Slave Input                             |
-|          | 16    | SCK     | QSPI Serial Clock                                           |
-|          | 17    | -       | Not used                                                    |
-|          | 18    | MISO    | QSPI Master Input, Slave Output                             |
-|          | 19    | IC2     | General purpose I/O; Input Capture 2; can be used as an IRQ |
-|          | 20    | IC1     | General purpose I/O; Input Capture 1; can be used as an IRQ |
-|          | 21    | OC1     | General purpose I/O; Output Compare 1                       |
-|          | 22    | IC3     | General purpose I/O; Input Capture 3; can be used as an IRQ |
-|          | 23    | -       | Not used                                                    |
-|          | 24    | OC2     | General purpose I/O; Output Compare 2                       |
-|          | 25    | OC4     | General purpose I/O; Output Compare 4                       |
-|          | 26    | OC3     | General purpose I/O; Output Compare 3                       |
-|          | 27    | PAI     | Pulse Accumulator Input                                     |
-|          | 28    | IC4     | General purpose I/O; Input Capture 4; can be used as an IRQ |
-|          | 29    | PWMB    | Pulse-Width Modulator B output (drives the status LED)      |
-|          | 30    | PWMA    | Pulse-Width Modulator A output                              |
+| HEADER | PIN | NAME | 68HC16-16WIDE MODULE FUNCTION |
+| - | - | - | - |
+| P1 | 1, 4 | GND | Ground return |
+|  | 5, 6 | VPREREG | +12V from wall cube |
+|  | 7, 8 | +5V | +5V from 78M05 |
+|  | 9, 10 | -12V | -12V from ICL7662 (typically -8V at 15mA load) |
+|  | 11 | PCS2 | QSPI peripheral chip select 2 |
+|  | 12 | PCS3 | QSPI peripheral chip select 3 |
+|  | 13 | PCS0/SS | QSPI peripheral chip select 0 |
+|  | 14 | PCS1 | QSPI peripheral chip select 1 |
+|  | 15 | MOSI | QSPI Master Output, Slave Input |
+|  | 16 | SCK | QSPI Serial Clock |
+|  | 17 | - | Not used |
+|  | 18 | MISO | QSPI Master Input, Slave Output |
+|  | 19 | IC2 | General purpose I/O; Input Capture 2; can be used as an IRQ |
+|  | 20 | IC1 | General purpose I/O; Input Capture 1; can be used as an IRQ |
+|  | 21 | OC1 | General purpose I/O; Output Compare 1 |
+|  | 22 | IC3 | General purpose I/O; Input Capture 3; can be used as an IRQ |
+|  | 23 | - | Not used |
+|  | 24 | OC2 | General purpose I/O; Output Compare 2 |
+|  | 25 | OC4 | General purpose I/O; Output Compare 4 |
+|  | 26 | OC3 | General purpose I/O; Output Compare 3 |
+|  | 27 | PAI | Pulse Accumulator Input |
+|  | 28 | IC4 | General purpose I/O; Input Capture 4; can be used as an IRQ |
+|  | 29 | PWMB | Pulse-Width Modulator B output (drives the status LED) |
+|  | 30 | PWMA | Pulse-Width Modulator A output |
 
 <!-- image -->
 
@@ -434,26 +434,26 @@ If the LED remains on and does not flash, then the problem is either U3 (the EPR
 
 Table 2.  P1 and P2 Data-Connector Signals (continued)
 
-| HEADER   | PIN    | NAME       | 68HC16-16WIDE MODULE FUNCTION          |
-|----------|--------|------------|----------------------------------------|
-| P1       | 31     | -          | Not used                               |
-| P1       | 32     | PCLK       | Pulse Accumulator Clock Input          |
-| P1       | 33     | CS10/7F800 | Chip select strobe for I/O area $7F800 |
-| P1       | 34     | CS9/7F000  | Chip select strobe for I/O area $7F000 |
-| P1       | 35     | CS7/7E000  | Chip select strobe for I/O area $7E000 |
-| P1       | 36     | CS8/7E800  | Chip select strobe for I/O area $7E800 |
-| P1       | 37     | CS5/WRIO   | Active low write strobe for I/O area   |
-| P1       | 38     | CS1/RDIO   | Active low read strobe for I/O area    |
-| P1       | 39, 40 | -          | Not used                               |
-| P2       | 1      | EXTD0      | External I/O data bus LSB              |
-| P2       | 2-15   | EXTD1-14   | External I/O data bus                  |
-| P2       | 16     | EXTD15     | External I/O data bus MSB              |
-| P2       | 17, 18 | -          | Not used                               |
-| P2       | 19     | A01        | Word address LSB                       |
-| P2       | 20     | A02        | Word address                           |
-| P2       | 21     | A03        | Word address                           |
-| P2       | 22     | A04        | Word address                           |
-| P2       | 23-40  | -          | Not used                               |
+| HEADER | PIN | NAME | 68HC16-16WIDE MODULE FUNCTION |
+| - | - | - | - |
+| P1 | 31 | - | Not used |
+| P1 | 32 | PCLK | Pulse Accumulator Clock Input |
+| P1 | 33 | CS10/7F800 | Chip select strobe for I/O area $7F800 |
+| P1 | 34 | CS9/7F000 | Chip select strobe for I/O area $7F000 |
+| P1 | 35 | CS7/7E000 | Chip select strobe for I/O area $7E000 |
+| P1 | 36 | CS8/7E800 | Chip select strobe for I/O area $7E800 |
+| P1 | 37 | CS5/WRIO | Active low write strobe for I/O area |
+| P1 | 38 | CS1/RDIO | Active low read strobe for I/O area |
+| P1 | 39, 40 | - | Not used |
+| P2 | 1 | EXTD0 | External I/O data bus LSB |
+| P2 | 2-15 | EXTD1-14 | External I/O data bus |
+| P2 | 16 | EXTD15 | External I/O data bus MSB |
+| P2 | 17, 18 | - | Not used |
+| P2 | 19 | A01 | Word address LSB |
+| P2 | 20 | A02 | Word address |
+| P2 | 21 | A03 | Word address |
+| P2 | 22 | A04 | Word address |
+| P2 | 23-40 | - | Not used |
 
 Table 3.  Memory Map (all address values are in 20-bit hex)
 
@@ -503,35 +503,35 @@ External chip select (P1 pin 33) (CS10)
 
 Not accessed by the 68HC16
 
-| PIN         | FUNCTION                                      |
-|-------------|-----------------------------------------------|
-| F8000-FF6FF | Unused                                        |
-| FF700-FF73F | 68HC16's built-in ADC (not used)              |
-| FF740-FF8FF | Unused                                        |
-| FF900-FF93F | General-purpose timer module (GPT)            |
-| FF940-FF9FF | Unused                                        |
-| FFA00-FFA7F | System integration module (SIM)               |
-| FFA80-FFAFF | Unused                                        |
+| PIN | FUNCTION |
+| - | - |
+| F8000-FF6FF | Unused |
+| FF700-FF73F | 68HC16's built-in ADC (not used) |
+| FF740-FF8FF | Unused |
+| FF900-FF93F | General-purpose timer module (GPT) |
+| FF940-FF9FF | Unused |
+| FFA00-FFA7F | System integration module (SIM) |
+| FFA80-FFAFF | Unused |
 | FFB00-FFB07 | Internal standby RAM (SRAM) control registers |
-| FFB08-FFBFF | Unused                                        |
-| FFC00-FFDFF | Queued serial module (QSM)                    |
-| FFE00-FFFFF | Unused                                        |
+| FFB08-FFBFF | Unused |
+| FFC00-FFDFF | Queued serial module (QSM) |
+| FFE00-FFFFF | Unused |
 
 Figure 1.  68HC16MOD-16WIDE Module Schematic
 
-| ADDRESS RANGE   | CSBOOT   | CS0   | CS1   | CS2   | CS5   | CS6   | CS7   | CS8   | CS9   | CS10   |
-|-----------------|----------|-------|-------|-------|-------|-------|-------|-------|-------|--------|
-| 0xxxx read      | L        | H     | H     | H     | H     | H     | H     | H     | H     | H      |
-| 1xxxx read      | H        | H     | H     | L     | H     | H     | H     | H     | H     | H      |
-| 1xxxx write     | H        | L     | H     | H     | H     | H     | H     | H     | H     | H      |
-| 7E0xx read      | H        | H     | L     | H     | H     | L     | L     | H     | H     | H      |
-| 7E0xx write     | H        | H     | H     | H     | L     | L     | L     | H     | H     | H      |
-| 7E8xx read      | H        | H     | L     | H     | H     | L     | H     | L     | H     | H      |
-| 7E8xx write     | H        | H     | H     | H     | L     | L     | H     | L     | H     | H      |
-| 7F0xx read      | H        | H     | L     | H     | H     | L     | H     | H     | L     | H      |
-| 7F0xx write     | H        | H     | H     | H     | L     | L     | H     | H     | L     | H      |
-| 7F8xx read      | H        | H     | L     | H     | H     | L     | H     | H     | H     | L      |
-| 7F8xx write     | H        | H     | H     | H     | L     | L     | H     | H     | H     | L      |
+| ADDRESS RANGE | CSBOOT | CS0 | CS1 | CS2 | CS5 | CS6 | CS7 | CS8 | CS9 | CS10 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| 0xxxx read | L | H | H | H | H | H | H | H | H | H |
+| 1xxxx read | H | H | H | L | H | H | H | H | H | H |
+| 1xxxx write | H | L | H | H | H | H | H | H | H | H |
+| 7E0xx read | H | H | L | H | H | L | L | H | H | H |
+| 7E0xx write | H | H | H | H | L | L | L | H | H | H |
+| 7E8xx read | H | H | L | H | H | L | H | L | H | H |
+| 7E8xx write | H | H | H | H | L | L | H | L | H | H |
+| 7F0xx read | H | H | L | H | H | L | H | H | L | H |
+| 7F0xx write | H | H | H | H | L | L | H | H | L | H |
+| 7F8xx read | H | H | L | H | H | L | H | H | H | L |
+| 7F8xx write | H | H | H | H | L | L | H | H | H | L |
 
 Table 4.  Chip-Select Outputs Truth Table
 

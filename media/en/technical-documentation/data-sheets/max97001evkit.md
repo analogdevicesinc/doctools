@@ -22,21 +22,21 @@ Windows M 2000-, Windows XP M -,  and Windows Vista M -compatible  software  is 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX97001EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                            |
-|-----------------------------|-------|------------------------------------------------------------------------|
-| C1, C3-C10, C17             |    10 | 0.1 F F Q 10%,16V X7R ceramic capacitors (0603) Murata GRM188R71C104K  |
-| C2                          |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
-| C11, C12                    |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J     |
-| C13, C15, C32, C34          |     4 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
-| C14, C16, C22- C25, C35-C38 |    10 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K   |
-| C18, C19                    |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J     |
-| C20                         |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17 | 10 | 0.1 F F Q 10%,16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C11, C12 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C13, C15, C32, C34 | 4 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C14, C16, C22- C25, C35-C38 | 10 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K |
+| C18, C19 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C20 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K |
 
 DirectDrive is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -44,21 +44,21 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                             |
-|------------------|-------|-------------------------------------------------------------------------|
-| C26-C29, C39-C42 |     0 | Not installed, ceramic capacitors (0402)                                |
-| C31, C33         |     2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K  |
-| C43-C47          |     5 | 0.22 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A224K |
-| D1               |     1 | Green LED (0603)                                                        |
-| GND              |     1 | Black miniature test point                                              |
-| HPJK             |     1 | 3.5mm stereo phone jack, SMT (3 positions, nonswitch)                   |
-| HPL              |     1 | White miniature test point                                              |
-| HPR              |     1 | Red miniature test point                                                |
-| JINA1, JINB1     |     2 | White RCA jacks (left)                                                  |
-| JINA2, JINB2     |     2 | Red RCA jacks (right)                                                   |
-| JU1, JU2         |     2 | 2-pin headers                                                           |
-| L1, L2           |     0 | Not installed, inductors (provided with EV kit) TOKO A916CY-220M        |
-| OUT-, OUT+       |     2 | 1-pin headers                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C26-C29, C39-C42 | 0 | Not installed, ceramic capacitors (0402) |
+| C31, C33 | 2 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| C43-C47 | 5 | 0.22 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A224K |
+| D1 | 1 | Green LED (0603) |
+| GND | 1 | Black miniature test point |
+| HPJK | 1 | 3.5mm stereo phone jack, SMT (3 positions, nonswitch) |
+| HPL | 1 | White miniature test point |
+| HPR | 1 | Red miniature test point |
+| JINA1, JINB1 | 2 | White RCA jacks (left) |
+| JINA2, JINB2 | 2 | Red RCA jacks (right) |
+| JU1, JU2 | 2 | 2-pin headers |
+| L1, L2 | 0 | Not installed, inductors (provided with EV kit) TOKO A916CY-220M |
+| OUT-, OUT+ | 2 | 1-pin headers |
 
 ## MAX97001 Evaluation Kit
 
@@ -66,42 +66,42 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 * EP = Exposed pad.
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                          |
-|-----------------------|-------|--------------------------------------------------------------------------------------|
-| P1                    |     1 | USB mini type-B receptacle con- nector                                               |
-| R1, R10-R13, R18, R19 |     7 | 0 I Q 5% resistors (0402)                                                            |
-| R2                    |     1 | 220 I Q 5% resistor (0603)                                                           |
-| R3                    |     1 | 10k I Q 5% resistor (0603)                                                           |
-| R4                    |     1 | 2.2k I Q 5% resistor (0603)                                                          |
-| R5, R8, R9            |     3 | 1.5k I Q 5% resistors (0603)                                                         |
-| R6, R7                |     2 | 27 I Q 5% resistors (0603)                                                           |
-| R14, R15              |     2 | 10 I Q 1% resistors (0402)                                                           |
-| R16, R17              |     0 | Not installed, resistors (0603)                                                      |
-| R20, R21              |     2 | 0 I Q 5% resistors (0603)                                                            |
-| R22, R23              |     2 | 22 I Q 5% resistors (0402)                                                           |
-| TP1, TP2              |     0 | Not installed, multipurpose test points                                              |
-| U1                    |     1 | Mono Class H speaker and DirectDrive headphone amplifier (20 WLP) Maxim MAX97001EWP+ |
-| U2                    |     1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P1 | 1 | USB mini type-B receptacle con- nector |
+| R1, R10-R13, R18, R19 | 7 | 0 I Q 5% resistors (0402) |
+| R2 | 1 | 220 I Q 5% resistor (0603) |
+| R3 | 1 | 10k I Q 5% resistor (0603) |
+| R4 | 1 | 2.2k I Q 5% resistor (0603) |
+| R5, R8, R9 | 3 | 1.5k I Q 5% resistors (0603) |
+| R6, R7 | 2 | 27 I Q 5% resistors (0603) |
+| R14, R15 | 2 | 10 I Q 1% resistors (0402) |
+| R16, R17 | 0 | Not installed, resistors (0603) |
+| R20, R21 | 2 | 0 I Q 5% resistors (0603) |
+| R22, R23 | 2 | 22 I Q 5% resistors (0402) |
+| TP1, TP2 | 0 | Not installed, multipurpose test points |
+| U1 | 1 | Mono Class H speaker and DirectDrive headphone amplifier (20 WLP) Maxim MAX97001EWP+ |
+| U2 | 1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| U3            |     1 | 93C46 type 3-wire EEPROM (8 SO)                             |
-| U4            |     1 | UART-to-USB converter (32 TQFP)                             |
-| U5            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI) |
-| U6            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0  |
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0   |
-| -             |     1 | USB high-speed A-to-mini B cable, 2m                        |
-| -             |     2 | Shunts                                                      |
-| -             |     1 | PCB: MAX97001 EVALUATION KIT+                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | 93C46 type 3-wire EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
+| U5 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI) |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 1 | USB high-speed A-to-mini B cable, 2m |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX97001 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note : Indicate that you are using the MAX97001 when contacting these component suppliers.
 
@@ -115,13 +115,13 @@ Note : Indicate that you are using the MAX97001 when contacting these component 
 
 - 4) Verify that a shunt is installed on jumper JU3.
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX97000_1_2.EXE    | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX97000_1_2.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -277,12 +277,12 @@ The  MAX97001 EV kit's  filterless  outputs  (OUT+/OUT-) can  be  connected  dir
 
 ## Table 1. Jumper Table
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                   |
-|----------|------------------|-------------------------------------------------------------------------------|
-| JU1      | Closed*          | On-board I 2 C (connects on-board SCL signal to the SCL pad)                  |
-| JU1      | Open             | User-supplied I 2 C (open the jumper and apply the SCL signal to the SCL pad) |
-| JU2      | Closed*          | On-board I 2 C (connects on-board SDA signal to the SDA pad)                  |
-| JU2      | Open             | User-supplied I 2 C (open the jumper and apply the SDA signal to the SDA pad) |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Closed* | On-board I 2 C (connects on-board SCL signal to the SCL pad) |
+| JU1 | Open | User-supplied I 2 C (open the jumper and apply the SCL signal to the SCL pad) |
+| JU2 | Closed* | On-board I 2 C (connects on-board SDA signal to the SDA pad) |
+| JU2 | Open | User-supplied I 2 C (open the jumper and apply the SDA signal to the SDA pad) |
 
 *Default position.
 

@@ -15,15 +15,15 @@ Do not short the -VIN pad to the 'EV kit Ground' when the hot-swap MOSFET N1 is 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1            |     1 | 220µF ±20%, 100V electrolytic capacitor (18 x 16.5) Panasonic EEVFK2A221M |
-| C2            |     1 | 0.033µF ±10%, 250V ceramic capacitor (1206) TDK C3216X7R2E333K            |
-| C3, C10       |     2 | 1.0µF ±10%, 16V X5R ceramic capacitors (0805) Taiyo Yuden EMK212BJ105KG   |
-| C4            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Taiyo Yuden UMK212BJ104KG    |
-| C5            |     1 | 0.0047µF ±10%, 250VAC X7R ceramic capacitor (2220) Murata GA355DR7GC472KY |
-| C6, C12, C15  |     3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM39X7R104K016AD    |
-| C7            |     1 | 1.0µF ±10%, 50V X7R ceramic capacitor (1210) Taiyo Yuden UMK325BJ105KH    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 220µF ±20%, 100V electrolytic capacitor (18 x 16.5) Panasonic EEVFK2A221M |
+| C2 | 1 | 0.033µF ±10%, 250V ceramic capacitor (1206) TDK C3216X7R2E333K |
+| C3, C10 | 2 | 1.0µF ±10%, 16V X5R ceramic capacitors (0805) Taiyo Yuden EMK212BJ105KG |
+| C4 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Taiyo Yuden UMK212BJ104KG |
+| C5 | 1 | 0.0047µF ±10%, 250VAC X7R ceramic capacitor (2220) Murata GA355DR7GC472KY |
+| C6, C12, C15 | 3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM39X7R104K016AD |
+| C7 | 1 | 1.0µF ±10%, 50V X7R ceramic capacitor (1210) Taiyo Yuden UMK325BJ105KH |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -51,67 +51,67 @@ Maxim Integrated Products 1
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX5042EVKIT | 0°C to +50°C* | 56 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5042EVKIT | 0°C to +50°C* | 56 QFN |
 
 * With 100LFM airflow.
 
 ## MAX5042 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C8            |     1 | 0.33µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ334KA   |
-| C9            |     1 | 220pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM39C0G221J050AD      |
-| C11           |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM40X7R104K050AD     |
-| C13           |     1 | 1.0µF ±10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105KA   |
-| C14           |     1 | 100pF ±2%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101GA01D     |
-| C16           |     1 | 0.001µF, 200V X7R ceramic capacitor (0603) Murata GRM39-X7R102K200        |
-| C17, C18      |     2 | 150µF, 6.3V aluminum organic capacitors (X case) Kemet A700X157M006ATE015 |
-| C19           |     1 | 0.15µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ154KA   |
-| C20-C23       |     4 | 0.68µF ±10%, 100V X7R ceramic capacitors (1812) TDK C4532X7R2A684K        |
-| C24           |     0 | Not installed, ceramic capacitor (0603)                                   |
-| C25           |     1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1C224K          |
-| C26           |     1 | 1000pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H102J           |
-| D1, D2        |     2 | 100V, 1A Schottky diodes (SMA) Diodes Incorporated B1100                  |
-| D3            |     1 | 40V, 20A Schottky diode (TO-220AB) Vishay/General Semiconductor SBL2040CT |
-| D4            |     1 | 75V, 200mA ultra-fast diode (SOT-23) Fairchild MMBD4148                   |
-| L1            |     1 | 4.4µH, 15A inductor Pulse Engineering PA1494.442                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 0.33µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ334KA |
+| C9 | 1 | 220pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM39C0G221J050AD |
+| C11 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM40X7R104K050AD |
+| C13 | 1 | 1.0µF ±10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105KA |
+| C14 | 1 | 100pF ±2%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101GA01D |
+| C16 | 1 | 0.001µF, 200V X7R ceramic capacitor (0603) Murata GRM39-X7R102K200 |
+| C17, C18 | 2 | 150µF, 6.3V aluminum organic capacitors (X case) Kemet A700X157M006ATE015 |
+| C19 | 1 | 0.15µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ154KA |
+| C20-C23 | 4 | 0.68µF ±10%, 100V X7R ceramic capacitors (1812) TDK C4532X7R2A684K |
+| C24 | 0 | Not installed, ceramic capacitor (0603) |
+| C25 | 1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1C224K |
+| C26 | 1 | 1000pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H102J |
+| D1, D2 | 2 | 100V, 1A Schottky diodes (SMA) Diodes Incorporated B1100 |
+| D3 | 1 | 40V, 20A Schottky diode (TO-220AB) Vishay/General Semiconductor SBL2040CT |
+| D4 | 1 | 75V, 200mA ultra-fast diode (SOT-23) Fairchild MMBD4148 |
+| L1 | 1 | 4.4µH, 15A inductor Pulse Engineering PA1494.442 |
 
 ## Component List (continued)
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                     |
-|------------------|-------|-------------------------------------------------------------------------------------------------|
-| N1               |     1 | 100V, 4.6A N-channel MOSFET (SO-8) Vishay Siliconix Si4482DY                                    |
-| R1               |     1 | 25.5k, Ω ±1% resistor (0603)                                                                    |
-| R2               |     1 | 8.25k Ω ±1% resistor (0603)                                                                     |
-| R3               |     1 | 150 Ω ±1% resistor (0805)                                                                       |
-| R4, R5           |     2 | 10 Ω ±5% resistors (0805)                                                                       |
-| R6               |     1 | 200 Ω ±1% resistor (0603)                                                                       |
-| R7, R8, R16, R17 |     0 | Not installed, resistors (0603)                                                                 |
-| R9               |     1 | 15 Ω ±5% resistor (0805)                                                                        |
-| R10              |     1 | 0.025 Ω , 0.5W ±1% resistor (2010) IRC LRC-2010-R025F or Dale WSL-2010 0.025 1%                 |
-| R11              |     1 | 20 Ω ±5% resistor (1206)                                                                        |
-| R12              |     1 | 200k Ω ±1% resistor (0603)                                                                      |
-| R13              |     1 | 1M Ω ±5% resistor (0603)                                                                        |
-| R14              |     1 | 27 Ω ±5% resistor (0805)                                                                        |
-| R15              |     1 | 24.9k Ω ±1% resistor (0603)                                                                     |
-| R18, R19         |     2 | 5.1 Ω ±5% resistors (0603)                                                                      |
-| R20              |     1 | 10k Ω ±5% resistor (1206)                                                                       |
-| R21              |     1 | 1.24k Ω ±1% resistor (0603)                                                                     |
-| R22              |     1 | 2k Ω ±5% resistor (0603)                                                                        |
-| R23              |     1 | 10k Ω ±1% resistor (0603)                                                                       |
-| R24              |     1 | 51 Ω ±5% resistor (0603)                                                                        |
-| R25              |     1 | 100k Ω ±5% resistor (0805)                                                                      |
-| R26              |     1 | 0 Ω ±5% resistor (0603)                                                                         |
-| T1               |     1 | 200µH, 50W planar transformer Pulse Engineering PA0365                                          |
-| U1               |     1 | MAX5042ATN (56-pin QFN)                                                                         |
-| U2               |     1 | 30V, 100% to 200% CTR optically isolated error amplifier (SO-8) Fairchild Semiconductor FOD2712 |
-| None             |     1 | MAX5042 PC board                                                                                |
-| None             |     2 | Metal screws, 4-40 x 3/8                                                                        |
-| None             |     1 | Nylon screw, 6-32 x 1/4                                                                         |
-| None             |     1 | TO-220 thermally conductive insulating pad                                                      |
-| None             |     1 | L-shaped aluminum heatsink                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1 | 1 | 100V, 4.6A N-channel MOSFET (SO-8) Vishay Siliconix Si4482DY |
+| R1 | 1 | 25.5k, Ω ±1% resistor (0603) |
+| R2 | 1 | 8.25k Ω ±1% resistor (0603) |
+| R3 | 1 | 150 Ω ±1% resistor (0805) |
+| R4, R5 | 2 | 10 Ω ±5% resistors (0805) |
+| R6 | 1 | 200 Ω ±1% resistor (0603) |
+| R7, R8, R16, R17 | 0 | Not installed, resistors (0603) |
+| R9 | 1 | 15 Ω ±5% resistor (0805) |
+| R10 | 1 | 0.025 Ω , 0.5W ±1% resistor (2010) IRC LRC-2010-R025F or Dale WSL-2010 0.025 1% |
+| R11 | 1 | 20 Ω ±5% resistor (1206) |
+| R12 | 1 | 200k Ω ±1% resistor (0603) |
+| R13 | 1 | 1M Ω ±5% resistor (0603) |
+| R14 | 1 | 27 Ω ±5% resistor (0805) |
+| R15 | 1 | 24.9k Ω ±1% resistor (0603) |
+| R18, R19 | 2 | 5.1 Ω ±5% resistors (0603) |
+| R20 | 1 | 10k Ω ±5% resistor (1206) |
+| R21 | 1 | 1.24k Ω ±1% resistor (0603) |
+| R22 | 1 | 2k Ω ±5% resistor (0603) |
+| R23 | 1 | 10k Ω ±1% resistor (0603) |
+| R24 | 1 | 51 Ω ±5% resistor (0603) |
+| R25 | 1 | 100k Ω ±5% resistor (0805) |
+| R26 | 1 | 0 Ω ±5% resistor (0603) |
+| T1 | 1 | 200µH, 50W planar transformer Pulse Engineering PA0365 |
+| U1 | 1 | MAX5042ATN (56-pin QFN) |
+| U2 | 1 | 30V, 100% to 200% CTR optically isolated error amplifier (SO-8) Fairchild Semiconductor FOD2712 |
+| None | 1 | MAX5042 PC board |
+| None | 2 | Metal screws, 4-40 x 3/8 |
+| None | 1 | Nylon screw, 6-32 x 1/4 |
+| None | 1 | TO-220 thermally conductive insulating pad |
+| None | 1 | L-shaped aluminum heatsink |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -119,20 +119,20 @@ Maxim Integrated Products 1
 
 ## Component Suppliers
 
-| SUPPLIER                     | PHONE        | FAX          | WEBSITE               |
-|------------------------------|--------------|--------------|-----------------------|
-| Diodes Inc.                  | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fairchild Semiconductor      | 888-522-5372 | -            | www.fairchildsemi.com |
-| IRC                          | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Kemet                        | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Murata                       | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Panasonic                    | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Pulse Engineering            | 858-674-8100 | 858-674-8262 | www.pulseeng.com      |
-| Taiyo Yuden                  | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                          | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay/Dale                  | 402-564-3131 | 402-563-6296 | www.vishay.com        |
-| Vishay/General Semiconductor | 760-804-9258 | 760-804-9259 | www.vishay.com        |
-| Vishay/Siliconix             | 610-644-1300 | -            | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | - | www.fairchildsemi.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Pulse Engineering | 858-674-8100 | 858-674-8262 | www.pulseeng.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay/Dale | 402-564-3131 | 402-563-6296 | www.vishay.com |
+| Vishay/General Semiconductor | 760-804-9258 | 760-804-9259 | www.vishay.com |
+| Vishay/Siliconix | 610-644-1300 | - | www.vishay.com |
 
 Note: Please indicate that you are using the MAX5042 when contacting these component suppliers.
 

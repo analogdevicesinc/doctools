@@ -5,14 +5,14 @@ The MAX9552 evaluation kit (EV kit) is a fully assembled and  tested  surface-mo
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 25V X5R ceramic capacitor (1210) TDK C3225X5R1E106M  |
-| C2            |     1 | 0.1µF ±10%, 25V X5R ceramic capacitor (0402) TDK C1005X5R1E104K |
-| C3-C6         |     4 | 1µF ±20%, 25V X5R ceramic capacitors (0603) TDK C1608X5R1E105M  |
-| R1-R8         |     8 | 10k Ω ±1% resistors (0603)                                      |
-| U1            |     1 | MAX9552EUD+ (14-pin TSSOP-EP)                                   |
-| -             |     1 | MAX9552 EV kit PCB                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 25V X5R ceramic capacitor (1210) TDK C3225X5R1E106M |
+| C2 | 1 | 0.1µF ±10%, 25V X5R ceramic capacitor (0402) TDK C1005X5R1E104K |
+| C3-C6 | 4 | 1µF ±20%, 25V X5R ceramic capacitors (0603) TDK C1608X5R1E105M |
+| R1-R8 | 8 | 10k Ω ±1% resistors (0603) |
+| U1 | 1 | MAX9552EUD+ (14-pin TSSOP-EP) |
+| - | 1 | MAX9552 EV kit PCB |
 
 <!-- image -->
 
@@ -27,15 +27,15 @@ The MAX9552 evaluation kit (EV kit) is a fully assembled and  tested  surface-mo
 
 ## Ordering Information
 
-| PART          | TEMP RANGE        | IC PACKAGE   |
-|---------------|-------------------|--------------|
-| MAX9552EVKIT+ | 0 ° C to +70 ° C* | 14 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9552EVKIT+ | 0 ° C to +70 ° C* | 14 TSSOP |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9552 when contacting this component supplier.
 

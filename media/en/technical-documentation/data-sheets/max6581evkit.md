@@ -21,19 +21,19 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6581EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                 |
-|--------------------------|-------|---------------------------------------------------------------------------------------------|
-| C1, C4-C8, C12, C17, C19 |     9 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Murata GRM188R71C104K   |
-| C2, C13, C15             |     3 | 10 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M or TDK C3216X5R1C106M |
-| C3                       |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K Murata GRM188R60J475K   |
-| C9                       |     1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R71E333K TDK C1608X7R1E333K  |
-| C10, C11                 |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4-C8, C12, C17, C19 | 9 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Murata GRM188R71C104K |
+| C2, C13, C15 | 3 | 10 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M or TDK C3216X5R1C106M |
+| C3 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K Murata GRM188R60J475K |
+| C9 | 1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R71E333K TDK C1608X7R1E333K |
+| C10, C11 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -41,17 +41,17 @@ SMBus is a trademark of Intel Corp.
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maximintegrated.com.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C14           |     1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K Murata GRM188R61C105K |
-| C16, C18      |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J  |
-| C20-C26       |     7 | 100pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C2A101J TDK C1608C0G1H101J |
-| D1, D2        |     2 | Red LEDs (0805)                                                                        |
-| D3            |     1 | Green LED (0805)                                                                       |
-| FB1           |     1 | 70 I , 4A ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1                   |
-| H1            |     0 | Not installed, 2 x 5-pin JTAG header                                                   |
-| JU1-JU8       |     8 | 2-pin headers                                                                          |
-| JU9           |     1 | 3-pin header                                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K Murata GRM188R61C105K |
+| C16, C18 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J |
+| C20-C26 | 7 | 100pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C2A101J TDK C1608C0G1H101J |
+| D1, D2 | 2 | Red LEDs (0805) |
+| D3 | 1 | Green LED (0805) |
+| FB1 | 1 | 70 I , 4A ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1 |
+| H1 | 0 | Not installed, 2 x 5-pin JTAG header |
+| JU1-JU8 | 8 | 2-pin headers |
+| JU9 | 1 | 3-pin header |
 
 ## Evaluates:  MAX6581 MAX6581 Evaluation Kit
 
@@ -59,52 +59,52 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 * EP = Exposed pad.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                       |
-|------------------|-------|-----------------------------------------------------------------------------------|
-| P1               |     1 | USB type-B right-angle PC-mount receptacle                                        |
-| Q1-Q7            |     7 | 2N3906-type pnp transistors (SOT23) Central Semi CMPT3906 Diodes Inc. MMBT3906    |
-| R1, R2           |     2 | 27 I Q 5% resistors (0603)                                                        |
-| R3, R17, R18     |     3 | 1.5k I Q 5% resistors (0603)                                                      |
-| R4, R7, R19, R20 |     4 | 470 I Q 5% resistors (0603)                                                       |
-| R5               |     1 | 2.2k I Q 5% resistor (0603)                                                       |
-| R6, R21          |     2 | 10k I Q 5% resistors (0603)                                                       |
-| R8               |     1 | 0 I resistor (0603)                                                               |
-| R9, R10, R11-R16 |     0 | Not installed, resistors (0603) R9, R10, R11 are open; R12-R16 are short PC trace |
-| U1               |     1 | 8-channel temp sensor (24 TQFN) Maxim MAX6581TG9A+                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P1 | 1 | USB type-B right-angle PC-mount receptacle |
+| Q1-Q7 | 7 | 2N3906-type pnp transistors (SOT23) Central Semi CMPT3906 Diodes Inc. MMBT3906 |
+| R1, R2 | 2 | 27 I Q 5% resistors (0603) |
+| R3, R17, R18 | 3 | 1.5k I Q 5% resistors (0603) |
+| R4, R7, R19, R20 | 4 | 470 I Q 5% resistors (0603) |
+| R5 | 1 | 2.2k I Q 5% resistor (0603) |
+| R6, R21 | 2 | 10k I Q 5% resistors (0603) |
+| R8 | 1 | 0 I resistor (0603) |
+| R9, R10, R11-R16 | 0 | Not installed, resistors (0603) R9, R10, R11 are open; R12-R16 are short PC trace |
+| U1 | 1 | 8-channel temp sensor (24 TQFN) Maxim MAX6581TG9A+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| U2            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK33+              |
-| U3            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+        |
-| U4            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+              |
-| U5            |     1 | USB-to-UART converter (32 TQFP)                         |
-| U6            |     1 | 93C46-type 3-wire EEPROM (8 SO)                         |
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL600000E18FAF   |
-| -             |     9 | Shunts (JU1-JU9)                                        |
-| -             |     1 | PCB: MAX6581 EVALUATION KIT+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK33+ |
+| U3 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U4 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U5 | 1 | USB-to-UART converter (32 TQFP) |
+| U6 | 1 | 93C46-type 3-wire EEPROM (8 SO) |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL600000E18FAF |
+| - | 9 | Shunts (JU1-JU9) |
+| - | 1 | PCB: MAX6581 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6581 when contacting these component suppliers.
 
 ## MAX6581 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX6581.EXE         | Application program                        |
-| FTD2XX.INF          | USB driver file                            |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX6581.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -127,14 +127,14 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Description (JU1-JU9)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                         |
-|----------|------------------|-------------------------------------------------------------------------------------|
-| JU1-JU7  | Installed*       | The EV kit uses the 2N3906 transistors as the external diode-connected transistors. |
-| JU1-JU7  | Not installed    | The EV kit uses user-supplied external diode-connected transistors.                 |
-| JU8      | Installed        | STBY logic-low places the device in standby mode.                                   |
-| JU8      | Not installed*   | STBY logic-high places the device in normal mode.                                   |
-| JU9      | 1-2*             | Connects the device to the on-board 3.3V supply.                                    |
-| JU9      | 2-3              | Connects the device to the user-supplied (3V to 3.6V) supply.                       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1-JU7 | Installed* | The EV kit uses the 2N3906 transistors as the external diode-connected transistors. |
+| JU1-JU7 | Not installed | The EV kit uses user-supplied external diode-connected transistors. |
+| JU8 | Installed | STBY logic-low places the device in standby mode. |
+| JU8 | Not installed* | STBY logic-high places the device in normal mode. |
+| JU9 | 1-2* | Connects the device to the on-board 3.3V supply. |
+| JU9 | 2-3 | Connects the device to the user-supplied (3V to 3.6V) supply. |
 
 ## Evaluates:  MAX6581 MAX6581 Evaluation Kit
 
@@ -204,105 +204,105 @@ Figure 2. MAX6581 EV Kit Software Main Window (Configuration Tab)
 
 Table 2. Configuration Register Checkboxes
 
-|   BIT | NAME     | STATE      | DESCRIPTION                                                                                                                                                                 |
-|-------|----------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | STOP     | Checked    | Places the device in software standby mode.                                                                                                                                 |
-|     7 | STOP     | Unchecked* | Places the device in operational mode.                                                                                                                                      |
-|     6 | POR      | Checked    | Resets all registers to their default values, including the global con- figuration register. After selecting the POR checkbox, the checkbox returns to the unchecked state. |
-|     6 | POR      | Unchecked* | Normal operation.                                                                                                                                                           |
-|     5 | TIMEOUT  | Checked    | Disables SMBus timeout.                                                                                                                                                     |
-|     5 | TIMEOUT  | Unchecked* | Enables the SMBus timeout.                                                                                                                                                  |
-|     4 | RESERVED | N/A        | Not used.                                                                                                                                                                   |
-|     3 | RESERVED | N/A        | Not used.                                                                                                                                                                   |
-|     2 | RESERVED | N/A        | Not used.                                                                                                                                                                   |
-|     1 | EXTRANGE | Checked    | Temperature and limit data range set to -64 N C to +191 N C.                                                                                                                |
-|     1 | EXTRANGE | Unchecked* | Temperature and limit data range set to 0 to +255 N C.                                                                                                                      |
-|     0 | RESERVED | N/A        | Not used.                                                                                                                                                                   |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | STOP | Checked | Places the device in software standby mode. |
+| 7 | STOP | Unchecked* | Places the device in operational mode. |
+| 6 | POR | Checked | Resets all registers to their default values, including the global con- figuration register. After selecting the POR checkbox, the checkbox returns to the unchecked state. |
+| 6 | POR | Unchecked* | Normal operation. |
+| 5 | TIMEOUT | Checked | Disables SMBus timeout. |
+| 5 | TIMEOUT | Unchecked* | Enables the SMBus timeout. |
+| 4 | RESERVED | N/A | Not used. |
+| 3 | RESERVED | N/A | Not used. |
+| 2 | RESERVED | N/A | Not used. |
+| 1 | EXTRANGE | Checked | Temperature and limit data range set to -64 N C to +191 N C. |
+| 1 | EXTRANGE | Unchecked* | Temperature and limit data range set to 0 to +255 N C. |
+| 0 | RESERVED | N/A | Not used. |
 
 ## Table 3. ALERT Mask Register Checkboxes
 
-|   BIT | NAME             | STATE      | DESCRIPTION                                  |
-|-------|------------------|------------|----------------------------------------------|
-|     7 | Mask ALERT 7     | Checked    | Disables the remote-diode 7 ALERT interrupt. |
-|     7 | Mask ALERT 7     | Unchecked* | Enables the remote-diode 7 ALERT interrupt.  |
-|     6 | Mask Local ALERT | Checked    | Disables the local ALERT interrupt.          |
-|     6 | Mask Local ALERT | Unchecked* | Enables the local ALERT interrupt.           |
-|     5 | Mask ALERT 6     | Checked    | Disables the remote-diode 6 ALERT interrupt. |
-|     5 | Mask ALERT 6     | Unchecked* | Enables the remote-diode 6 ALERT interrupt.  |
-|     4 | Mask ALERT 5     | Checked    | Disables the remote-diode 5 ALERT interrupt. |
-|     4 | Mask ALERT 5     | Unchecked* | Enables the remote-diode 5 ALERT interrupt.  |
-|     3 | Mask ALERT 4     | Checked    | Disables the remote-diode 4 ALERT interrupt. |
-|     3 | Mask ALERT 4     | Unchecked* | Enables the remote-diode 4 ALERT interrupt.  |
-|     2 | Mask ALERT 3     | Checked    | Disables the remote-diode 3 ALERT interrupt. |
-|     2 | Mask ALERT 3     | Unchecked* | Enables the remote-diode 3 ALERT interrupt.  |
-|     1 | Mask ALERT 2     | Checked    | Disables the remote-diode 2 ALERT interrupt. |
-|     1 | Mask ALERT 2     | Unchecked* | Enables the remote-diode 2 ALERT interrupt.  |
-|     0 | Mask ALERT 1     | Checked    | Disables the remote-diode 1 ALERT interrupt. |
-|     0 | Mask ALERT 1     | Unchecked* | Enables the remote-diode 1 ALERT interrupt.  |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | Mask ALERT 7 | Checked | Disables the remote-diode 7 ALERT interrupt. |
+| 7 | Mask ALERT 7 | Unchecked* | Enables the remote-diode 7 ALERT interrupt. |
+| 6 | Mask Local ALERT | Checked | Disables the local ALERT interrupt. |
+| 6 | Mask Local ALERT | Unchecked* | Enables the local ALERT interrupt. |
+| 5 | Mask ALERT 6 | Checked | Disables the remote-diode 6 ALERT interrupt. |
+| 5 | Mask ALERT 6 | Unchecked* | Enables the remote-diode 6 ALERT interrupt. |
+| 4 | Mask ALERT 5 | Checked | Disables the remote-diode 5 ALERT interrupt. |
+| 4 | Mask ALERT 5 | Unchecked* | Enables the remote-diode 5 ALERT interrupt. |
+| 3 | Mask ALERT 4 | Checked | Disables the remote-diode 4 ALERT interrupt. |
+| 3 | Mask ALERT 4 | Unchecked* | Enables the remote-diode 4 ALERT interrupt. |
+| 2 | Mask ALERT 3 | Checked | Disables the remote-diode 3 ALERT interrupt. |
+| 2 | Mask ALERT 3 | Unchecked* | Enables the remote-diode 3 ALERT interrupt. |
+| 1 | Mask ALERT 2 | Checked | Disables the remote-diode 2 ALERT interrupt. |
+| 1 | Mask ALERT 2 | Unchecked* | Enables the remote-diode 2 ALERT interrupt. |
+| 0 | Mask ALERT 1 | Checked | Disables the remote-diode 1 ALERT interrupt. |
+| 0 | Mask ALERT 1 | Unchecked* | Enables the remote-diode 1 ALERT interrupt. |
 
 ## Evaluates:  MAX6581 MAX6581 Evaluation Kit
 
 Table 4. OVERT Mask Register Checkboxes
 
-|   BIT | NAME             | STATE      | DESCRIPTION                                  |
-|-------|------------------|------------|----------------------------------------------|
-|     7 | Mask OVERT 7     | Checked    | Disables the remote-diode 7 OVERT interrupt. |
-|     7 | Mask OVERT 7     | Unchecked* | Enables the remote-diode 7 OVERT interrupt.  |
-|     6 | Mask Local OVERT | Checked    | Disables the local OVERT interrupt.          |
-|     6 | Mask Local OVERT | Unchecked* | Enables the local OVERT interrupt.           |
-|     5 | Mask OVERT 6     | Checked    | Disables the remote-diode 6 OVERT interrupt. |
-|     5 | Mask OVERT 6     | Unchecked* | Enables the remote-diode 6 OVERT interrupt.  |
-|     4 | Mask OVERT 5     | Checked    | Disables the remote-diode 5 OVERT interrupt. |
-|     4 | Mask OVERT 5     | Unchecked* | Enables the remote-diode 5 OVERT interrupt.  |
-|     3 | Mask OVERT 4     | Checked    | Disables the remote-diode 4 OVERT interrupt. |
-|     3 | Mask OVERT 4     | Unchecked* | Enables the remote-diode 4 OVERT interrupt.  |
-|     2 | Mask OVERT 3     | Checked    | Disables the remote-diode 3 OVERT interrupt. |
-|     2 | Mask OVERT 3     | Unchecked* | Enables the remote-diode 3 OVERT interrupt.  |
-|     1 | Mask OVERT 2     | Checked    | Disables the remote-diode 2 OVERT interrupt. |
-|     1 | Mask OVERT 2     | Unchecked* | Enables the remote-diode 2 OVERT interrupt.  |
-|     0 | Mask OVERT 1     | Checked    | Disables the remote-diode 1 OVERT interrupt. |
-|     0 | Mask OVERT 1     | Unchecked* | Enables the remote-diode 1 OVERT interrupt.  |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | Mask OVERT 7 | Checked | Disables the remote-diode 7 OVERT interrupt. |
+| 7 | Mask OVERT 7 | Unchecked* | Enables the remote-diode 7 OVERT interrupt. |
+| 6 | Mask Local OVERT | Checked | Disables the local OVERT interrupt. |
+| 6 | Mask Local OVERT | Unchecked* | Enables the local OVERT interrupt. |
+| 5 | Mask OVERT 6 | Checked | Disables the remote-diode 6 OVERT interrupt. |
+| 5 | Mask OVERT 6 | Unchecked* | Enables the remote-diode 6 OVERT interrupt. |
+| 4 | Mask OVERT 5 | Checked | Disables the remote-diode 5 OVERT interrupt. |
+| 4 | Mask OVERT 5 | Unchecked* | Enables the remote-diode 5 OVERT interrupt. |
+| 3 | Mask OVERT 4 | Checked | Disables the remote-diode 4 OVERT interrupt. |
+| 3 | Mask OVERT 4 | Unchecked* | Enables the remote-diode 4 OVERT interrupt. |
+| 2 | Mask OVERT 3 | Checked | Disables the remote-diode 3 OVERT interrupt. |
+| 2 | Mask OVERT 3 | Unchecked* | Enables the remote-diode 3 OVERT interrupt. |
+| 1 | Mask OVERT 2 | Checked | Disables the remote-diode 2 OVERT interrupt. |
+| 1 | Mask OVERT 2 | Unchecked* | Enables the remote-diode 2 OVERT interrupt. |
+| 0 | Mask OVERT 1 | Checked | Disables the remote-diode 1 OVERT interrupt. |
+| 0 | Mask OVERT 1 | Unchecked* | Enables the remote-diode 1 OVERT interrupt. |
 
 ## Table 5. ALERT High Status Register
 
-|   BIT | NAME           | FUNCTION                                                                                                                             |
-|-------|----------------|--------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | Remote ALERT 7 | The channel 7 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 7 ALERT High Limit register. |
-|     6 | Local ALERT    | The local temperature exceeds the temperature threshold limit in the local ALERT High Limit register.                                |
-|     5 | Remote ALERT 6 | The channel 6 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 6 ALERT High Limit register. |
-|     4 | Remote ALERT 5 | The channel 5 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 5 ALERT High Limit register. |
-|     3 | Remote ALERT 4 | The channel 4 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 4 ALERT High Limit register. |
-|     2 | Remote ALERT 3 | The channel 3 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 3 ALERT High Limit register. |
-|     1 | Remote ALERT 2 | The channel 2 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 2 ALERT High Limit register. |
-|     0 | Remote ALERT 1 | The channel 1 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 1 ALERT High Limit register. |
+| BIT | NAME | FUNCTION |
+| - | - | - |
+| 7 | Remote ALERT 7 | The channel 7 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 7 ALERT High Limit register. |
+| 6 | Local ALERT | The local temperature exceeds the temperature threshold limit in the local ALERT High Limit register. |
+| 5 | Remote ALERT 6 | The channel 6 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 6 ALERT High Limit register. |
+| 4 | Remote ALERT 5 | The channel 5 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 5 ALERT High Limit register. |
+| 3 | Remote ALERT 4 | The channel 4 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 4 ALERT High Limit register. |
+| 2 | Remote ALERT 3 | The channel 3 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 3 ALERT High Limit register. |
+| 1 | Remote ALERT 2 | The channel 2 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 2 ALERT High Limit register. |
+| 0 | Remote ALERT 1 | The channel 1 remote-diode temperature exceeds the programmed temperature threshold limit in the remote 1 ALERT High Limit register. |
 
 ## Evaluates:  MAX6581 MAX6581 Evaluation Kit
 
 Table 6. OVERT Status Register
 
-|   BIT | NAME           | FUNCTION                                                                                                                                                                          |
-|-------|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | Remote OVERT 7 | The channel 7 remote-diode temperature exceeds the temperature threshold limit in the remote 7 OVERT High Limit register.                                                         |
-|     6 | Local OVERT    | Local Channel Overtemperature Status Bit. This bit is set to logic 1 when the local temper- ature exceeds the temperature threshold limit in the local OVERT High Limit register. |
-|     5 | Remote OVERT 6 | The channel 6 remote-diode temperature exceeds the temperature threshold limit in the remote 6 OVERT High Limit register.                                                         |
-|     4 | Remote OVERT 5 | The channel 5 remote-diode temperature exceeds the temperature threshold limit in the remote 5 OVERT High Limit register.                                                         |
-|     3 | Remote OVERT 4 | The channel 4 remote-diode temperature exceeds the temperature threshold limit in the remote 4 OVERT High Limit register.                                                         |
-|     2 | Remote OVERT 3 | The channel 3 remote-diode temperature exceeds the temperature threshold limit in the remote 3 OVERT High Limit register.                                                         |
-|     1 | Remote OVERT 2 | The channel 2 remote-diode temperature exceeds the temperature threshold limit in the remote 2 OVERT High Limit register.                                                         |
-|     0 | Remote OVERT 1 | The channel 1 remote-diode temperature exceeds the temperature threshold limit in the remote 1 OVERT High Limit register.                                                         |
+| BIT | NAME | FUNCTION |
+| - | - | - |
+| 7 | Remote OVERT 7 | The channel 7 remote-diode temperature exceeds the temperature threshold limit in the remote 7 OVERT High Limit register. |
+| 6 | Local OVERT | Local Channel Overtemperature Status Bit. This bit is set to logic 1 when the local temper- ature exceeds the temperature threshold limit in the local OVERT High Limit register. |
+| 5 | Remote OVERT 6 | The channel 6 remote-diode temperature exceeds the temperature threshold limit in the remote 6 OVERT High Limit register. |
+| 4 | Remote OVERT 5 | The channel 5 remote-diode temperature exceeds the temperature threshold limit in the remote 5 OVERT High Limit register. |
+| 3 | Remote OVERT 4 | The channel 4 remote-diode temperature exceeds the temperature threshold limit in the remote 4 OVERT High Limit register. |
+| 2 | Remote OVERT 3 | The channel 3 remote-diode temperature exceeds the temperature threshold limit in the remote 3 OVERT High Limit register. |
+| 1 | Remote OVERT 2 | The channel 2 remote-diode temperature exceeds the temperature threshold limit in the remote 2 OVERT High Limit register. |
+| 0 | Remote OVERT 1 | The channel 1 remote-diode temperature exceeds the temperature threshold limit in the remote 1 OVERT High Limit register. |
 
 Table 7. Diode Fault Status Register
 
-|   BIT | NAME          | FUNCTION                                                          |
-|-------|---------------|-------------------------------------------------------------------|
-|     7 | RESERVED      | Not used.                                                         |
-|     6 | Diode Fault 7 | DXP7 and DXN7 are open circuit or when DXP7 is connected to VCC.  |
-|     5 | Diode Fault 6 | DXP6 and DXN6 are open circuit or when DXP6 is connected to V CC. |
-|     4 | Diode Fault 5 | DXP5 and DXN5 are open circuit or when DXP5 is connected to V CC. |
-|     3 | Diode Fault 4 | DXP4 and DXN4 are open circuit or when DXP4 is connected to V CC. |
-|     2 | Diode Fault 3 | DXP3 and DXN3 are open circuit or when DXP3 is connected to V CC. |
-|     1 | Diode Fault 2 | DXP2 and DXN2 are open circuit or when DXP2 is connected to V CC. |
-|     0 | Diode Fault 1 | DXP1 and DXN1 are open circuit or shorted together.               |
+| BIT | NAME | FUNCTION |
+| - | - | - |
+| 7 | RESERVED | Not used. |
+| 6 | Diode Fault 7 | DXP7 and DXN7 are open circuit or when DXP7 is connected to VCC. |
+| 5 | Diode Fault 6 | DXP6 and DXN6 are open circuit or when DXP6 is connected to V CC. |
+| 4 | Diode Fault 5 | DXP5 and DXN5 are open circuit or when DXP5 is connected to V CC. |
+| 3 | Diode Fault 4 | DXP4 and DXN4 are open circuit or when DXP4 is connected to V CC. |
+| 2 | Diode Fault 3 | DXP3 and DXN3 are open circuit or when DXP3 is connected to V CC. |
+| 1 | Diode Fault 2 | DXP2 and DXN2 are open circuit or when DXP2 is connected to V CC. |
+| 0 | Diode Fault 1 | DXP1 and DXN1 are open circuit or shorted together. |
 
 The Diode  Fault  Status  (0x46) group  box  indicates whether there is a diode fault (open or short) in any of the remote-sensing channels.
 
@@ -316,36 +316,36 @@ Read  the  register  by  clicking  on  the Read button. Change  the  register  b
 
 ## Table 8. ALERT Low Status Register
 
-|   BIT | NAME           | FUNCTION                                                                                                                                 |
-|-------|----------------|------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | Remote ALERT 7 | The channel 7 remote-diode temperature falls below the programmed temperature threshold limit in the remote 7 ALERT Low Limit register.  |
-|     6 | Local ALERT    | The local channel remote-diode temperature falls below the programmed temperature threshold limit in the local ALERT Low Limit register. |
-|     5 | Remote ALERT 6 | The channel 6 remote-diode temperature falls below the programmed temperature threshold limit in the remote 6 ALERT Low Limit register.  |
-|     4 | Remote ALERT 5 | The channel 5 remote-diode temperature falls below the programmed temperature threshold limit in the remote 5 ALERT Low Limit register.  |
-|     3 | Remote ALERT 4 | The channel 4 remote-diode temperature falls below the programmed temperature threshold limit in the remote 4 ALERT Low Limit register.  |
-|     2 | Remote ALERT 3 | The channel 3 remote-diode temperature falls below the programmed temperature threshold limit in the remote 3 ALERT Low Limit register.  |
-|     1 | Remote ALERT 2 | The channel 2 remote-diode temperature falls below the programmed temperature threshold limit in the remote 2 ALERT Low Limit register.  |
-|     0 | Remote ALERT 1 | The channel 1 remote-diode temperature falls below the programmed temperature threshold limit in the remote 1 ALERT Low Limit register.  |
+| BIT | NAME | FUNCTION |
+| - | - | - |
+| 7 | Remote ALERT 7 | The channel 7 remote-diode temperature falls below the programmed temperature threshold limit in the remote 7 ALERT Low Limit register. |
+| 6 | Local ALERT | The local channel remote-diode temperature falls below the programmed temperature threshold limit in the local ALERT Low Limit register. |
+| 5 | Remote ALERT 6 | The channel 6 remote-diode temperature falls below the programmed temperature threshold limit in the remote 6 ALERT Low Limit register. |
+| 4 | Remote ALERT 5 | The channel 5 remote-diode temperature falls below the programmed temperature threshold limit in the remote 5 ALERT Low Limit register. |
+| 3 | Remote ALERT 4 | The channel 4 remote-diode temperature falls below the programmed temperature threshold limit in the remote 4 ALERT Low Limit register. |
+| 2 | Remote ALERT 3 | The channel 3 remote-diode temperature falls below the programmed temperature threshold limit in the remote 3 ALERT Low Limit register. |
+| 1 | Remote ALERT 2 | The channel 2 remote-diode temperature falls below the programmed temperature threshold limit in the remote 2 ALERT Low Limit register. |
+| 0 | Remote ALERT 1 | The channel 1 remote-diode temperature falls below the programmed temperature threshold limit in the remote 1 ALERT Low Limit register. |
 
 ## Table 9. Resistance Cancellation Register (4Ah)
 
-|   BIT | NAME                      | STATE      | DESCRIPTION                                 |
-|-------|---------------------------|------------|---------------------------------------------|
-|     7 | X                         | -          | Not used.                                   |
-|     6 | RESISTANCE CANCELLATION 7 | Checked    | Enables channel 7 resistance cancellation.  |
-|     6 | RESISTANCE CANCELLATION 7 | Unchecked* | Disables channel 7 resistance cancellation. |
-|     5 | RESISTANCE CANCELLATION 6 | Checked    | Enables channel 6 resistance cancellation.  |
-|     5 | RESISTANCE CANCELLATION 6 | Unchecked* | Disables channel 6 resistance cancellation. |
-|     4 | RESISTANCE CANCELLATION 5 | Checked    | Enables channel 5 resistance cancellation.  |
-|     4 | RESISTANCE CANCELLATION 5 | Unchecked* | Disables channel 5 resistance cancellation. |
-|     3 | RESISTANCE CANCELLATION 4 | Checked    | Enables channel 4 resistance cancellation.  |
-|     3 | RESISTANCE CANCELLATION 4 | Unchecked* | Disables channel 4 resistance cancellation. |
-|     2 | RESISTANCE CANCELLATION 3 | Checked    | Enables channel 3 resistance cancellation.  |
-|     2 | RESISTANCE CANCELLATION 3 | Unchecked* | Disables channel 3 resistance cancellation. |
-|     1 | RESISTANCE CANCELLATION 2 | Checked    | Enables channel 2 resistance cancellation.  |
-|     1 | RESISTANCE CANCELLATION 2 | Unchecked* | Disables channel 2 resistance cancellation. |
-|     0 | RESISTANCE CANCELLATION 1 | Checked    | Enables channel 1 resistance cancellation.  |
-|     0 | RESISTANCE CANCELLATION 1 | Unchecked* | Disables channel 1 resistance cancellation. |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | X | - | Not used. |
+| 6 | RESISTANCE CANCELLATION 7 | Checked | Enables channel 7 resistance cancellation. |
+| 6 | RESISTANCE CANCELLATION 7 | Unchecked* | Disables channel 7 resistance cancellation. |
+| 5 | RESISTANCE CANCELLATION 6 | Checked | Enables channel 6 resistance cancellation. |
+| 5 | RESISTANCE CANCELLATION 6 | Unchecked* | Disables channel 6 resistance cancellation. |
+| 4 | RESISTANCE CANCELLATION 5 | Checked | Enables channel 5 resistance cancellation. |
+| 4 | RESISTANCE CANCELLATION 5 | Unchecked* | Disables channel 5 resistance cancellation. |
+| 3 | RESISTANCE CANCELLATION 4 | Checked | Enables channel 4 resistance cancellation. |
+| 3 | RESISTANCE CANCELLATION 4 | Unchecked* | Disables channel 4 resistance cancellation. |
+| 2 | RESISTANCE CANCELLATION 3 | Checked | Enables channel 3 resistance cancellation. |
+| 2 | RESISTANCE CANCELLATION 3 | Unchecked* | Disables channel 3 resistance cancellation. |
+| 1 | RESISTANCE CANCELLATION 2 | Checked | Enables channel 2 resistance cancellation. |
+| 1 | RESISTANCE CANCELLATION 2 | Unchecked* | Disables channel 2 resistance cancellation. |
+| 0 | RESISTANCE CANCELLATION 1 | Checked | Enables channel 1 resistance cancellation. |
+| 0 | RESISTANCE CANCELLATION 1 | Unchecked* | Disables channel 1 resistance cancellation. |
 
 ## Evaluates:  MAX6581 MAX6581 Evaluation Kit
 
@@ -410,9 +410,9 @@ Figure 7. MAX6581 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/10 | Initial release | - |
 
 <!-- image -->
 

@@ -59,9 +59,9 @@ Figure 1.
 
 <!-- image -->
 
-| Data Sheet ADXRS646-EP                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Data Sheet ADXRS646-EP                                                                                                                                                                                                                                                                                                                                                                     |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TABLE OF CONTENTS                                                                                                                                                                                                                                                                                                                                                                                                                                                                           | TABLE OF CONTENTS                                                                                                                                                                                                                                                                                                                                                                          |
+| Data Sheet ADXRS646-EP | Data Sheet ADXRS646-EP |
+| - | - |
+| TABLE OF CONTENTS | TABLE OF CONTENTS |
 | Features................................................................ 1 Enhanced Product Features..................................1 Applications........................................................... 1 General Description...............................................1 Functional Block Diagram......................................1 Specifications........................................................ 3 Absolute Maximum Ratings...................................5 | Rate Sensitive Axis............................................ 5 ESD Caution.......................................................5 Pin Configuration and Function Descriptions........ 6 Typical Performance Characteristics.....................7 Outline Dimensions............................................. 10 Ordering Guide.................................................10 |
 
 ## SPECIFICATIONS
@@ -72,46 +72,46 @@ TA = 25°C, V S = AV CC = V DD = 6 V, V RATIO = AV CC , angular rate = 0°/sec, 
 
 Table 1.
 
-| Parameter                  | Test Conditions/Comments                         | Min   | Typ    |   Max | Unit       |
-|----------------------------|--------------------------------------------------|-------|--------|-------|------------|
-| SENSITIVITY 1              | Clockwise rotation is positive output            |       |        |       |            |
-| Measurement Range 2        | Full-scale range over specifications range       | ±250  | ±300   |       | °/sec      |
-| Initial                    |                                                  | 8.5   | 9      |   9.5 | mV/°/sec   |
-| Temperature Drift 3        |                                                  |       | ±3     |       | %          |
-| Nonlinearity               | Best fit straight line                           |       | 0.01   |       | % of FS    |
-| NULL 1                     |                                                  |       |        |       |            |
-| Null                       | -40°C to +105°C                                  | 2.7   | 3.0    |   3.3 | V          |
-| Temperature Drift 3        |                                                  |       | ±3     |       | °/sec      |
-| Linear Acceleration Effect | Any axis                                         |       | 0.015  |       | °/sec/ g   |
-| Vibration Rectification    | 25 g rms, 50 Hz to 5 kHz                         |       | 0.0001 |       | °/sec/ g 2 |
-| NOISE PERFORMANCE          |                                                  |       |        |       |            |
-| Rate Noise Density         | T A ≤ 25°C                                       |       | 0.01   |       | °/sec/√Hz  |
-| Rate Noise Density         | T A ≤ 105°C                                      |       | 0.015  |       | °/sec/√Hz  |
-| Resolution Floor           | T A = 25°C, 1 minute to 1 hour in-run            |       | 12     |       | °/hr       |
-| FREQUENCY RESPONSE         |                                                  |       |        |       |            |
-| Bandwidth 4                | ±3 dB user adjustable up to specification        |       | 1000   |       | Hz         |
-| Sensor Resonant Frequency  |                                                  | 15.5  | 17.5   |    20 | kHz        |
-| SELF-TEST 1                |                                                  |       |        |       |            |
-| ST1 RATEOUT Response       | ST1 pin from Logic 0 to Logic 1                  |       | -50    |       | °/sec      |
-| ST2 RATEOUT Response       | ST2 pin from Logic 0 to Logic 1                  |       | 50     |       | °/sec      |
-| ST1 to ST2 Mismatch 5      |                                                  | -5    | ±0.5   |    +5 | %          |
-| Logic 1 Input Voltage      | ST1 pin or ST2 pin                               | 4     |        |       | V          |
-| Logic 0 Input Voltage      |                                                  |       |        |     2 | V          |
-| Input Impedance            | ST1 pin or ST2 pin to common                     | 40    | 50     |   100 | kΩ         |
-| TEMPERATURE SENSOR 1       |                                                  |       |        |       |            |
-| V OUT at 25°C              | Load = 10 MΩ                                     | 2.8   | 2.9    |   3.0 | V          |
-| Scale Factor 6             | 25°C, V RATIO = 6 V                              |       | 10     |       | mV/°C      |
-| Load to V S                |                                                  |       | 25     |       | kΩ         |
-| Load to Common             |                                                  |       | 25     |       | kΩ         |
-| TURN-ON TIME 6             | Power on to ±0.5°/sec of final with CP5 = 100 nF |       |        |    50 | ms         |
-| OUTPUT DRIVE CAPABILITY    |                                                  |       |        |       |            |
-| Current Drive              | For rated specifications                         |       |        |   200 | µA         |
-| Capacitive Load Drive      |                                                  |       |        |  1000 | pF         |
-| POWER SUPPLY               |                                                  |       |        |       |            |
-| Operating Voltage (V S )   |                                                  | 5.75  | 6.00   |  6.25 | V          |
-| Quiescent Supply Current   |                                                  |       | 4      |       | mA         |
-| TEMPERATURE RANGE          |                                                  |       |        |       |            |
-| Specified Performance      |                                                  | -55   |        |  +105 | °C         |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| SENSITIVITY 1 | Clockwise rotation is positive output |  |  |  |  |
+| Measurement Range 2 | Full-scale range over specifications range | ±250 | ±300 |  | °/sec |
+| Initial |  | 8.5 | 9 | 9.5 | mV/°/sec |
+| Temperature Drift 3 |  |  | ±3 |  | % |
+| Nonlinearity | Best fit straight line |  | 0.01 |  | % of FS |
+| NULL 1 |  |  |  |  |  |
+| Null | -40°C to +105°C | 2.7 | 3.0 | 3.3 | V |
+| Temperature Drift 3 |  |  | ±3 |  | °/sec |
+| Linear Acceleration Effect | Any axis |  | 0.015 |  | °/sec/ g |
+| Vibration Rectification | 25 g rms, 50 Hz to 5 kHz |  | 0.0001 |  | °/sec/ g 2 |
+| NOISE PERFORMANCE |  |  |  |  |  |
+| Rate Noise Density | T A ≤ 25°C |  | 0.01 |  | °/sec/√Hz |
+| Rate Noise Density | T A ≤ 105°C |  | 0.015 |  | °/sec/√Hz |
+| Resolution Floor | T A = 25°C, 1 minute to 1 hour in-run |  | 12 |  | °/hr |
+| FREQUENCY RESPONSE |  |  |  |  |  |
+| Bandwidth 4 | ±3 dB user adjustable up to specification |  | 1000 |  | Hz |
+| Sensor Resonant Frequency |  | 15.5 | 17.5 | 20 | kHz |
+| SELF-TEST 1 |  |  |  |  |  |
+| ST1 RATEOUT Response | ST1 pin from Logic 0 to Logic 1 |  | -50 |  | °/sec |
+| ST2 RATEOUT Response | ST2 pin from Logic 0 to Logic 1 |  | 50 |  | °/sec |
+| ST1 to ST2 Mismatch 5 |  | -5 | ±0.5 | +5 | % |
+| Logic 1 Input Voltage | ST1 pin or ST2 pin | 4 |  |  | V |
+| Logic 0 Input Voltage |  |  |  | 2 | V |
+| Input Impedance | ST1 pin or ST2 pin to common | 40 | 50 | 100 | kΩ |
+| TEMPERATURE SENSOR 1 |  |  |  |  |  |
+| V OUT at 25°C | Load = 10 MΩ | 2.8 | 2.9 | 3.0 | V |
+| Scale Factor 6 | 25°C, V RATIO = 6 V |  | 10 |  | mV/°C |
+| Load to V S |  |  | 25 |  | kΩ |
+| Load to Common |  |  | 25 |  | kΩ |
+| TURN-ON TIME 6 | Power on to ±0.5°/sec of final with CP5 = 100 nF |  |  | 50 | ms |
+| OUTPUT DRIVE CAPABILITY |  |  |  |  |  |
+| Current Drive | For rated specifications |  |  | 200 | µA |
+| Capacitive Load Drive |  |  |  | 1000 | pF |
+| POWER SUPPLY |  |  |  |  |  |
+| Operating Voltage (V S ) |  | 5.75 | 6.00 | 6.25 | V |
+| Quiescent Supply Current |  |  | 4 |  | mA |
+| TEMPERATURE RANGE |  |  |  |  |  |
+| Specified Performance |  | -55 |  | +105 | °C |
 
 1 Parameter is linearly ratiometric with V RATIO .
 
@@ -127,24 +127,24 @@ Table 1.
 
 Table 1.
 
-| Parameter   | Test Conditions/Comments   | Min   | Typ   | Max   | Unit   |
-|-------------|----------------------------|-------|-------|-------|--------|
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 ## Table 2.
 
-| Parameter                                         | Rating                          |
-|---------------------------------------------------|---------------------------------|
-| Acceleration (Any Axis, 0.5 ms)                   | Acceleration (Any Axis, 0.5 ms) |
-| Unpowered                                         | 10,000 g                        |
-| Powered                                           | 10,000 g                        |
-| V DD , AV CC                                      | -0.3 V to +6.6 V                |
-| V RATIO                                           | AV CC                           |
-| ST1, ST2                                          | AV CC                           |
-| Output Short-Circuit Duration (Any Pin to Common) | Indefinite                      |
-| Operating Temperature Range                       | -65°C to +125°C                 |
-| Storage Temperature Range                         | -65°C to +150°C                 |
+| Parameter | Rating |
+| - | - |
+| Acceleration (Any Axis, 0.5 ms) | Acceleration (Any Axis, 0.5 ms) |
+| Unpowered | 10,000 g |
+| Powered | 10,000 g |
+| V DD , AV CC | -0.3 V to +6.6 V |
+| V RATIO | AV CC |
+| ST1, ST2 | AV CC |
+| Output Short-Circuit Duration (Any Pin to Common) | Indefinite |
+| Operating Temperature Range | -65°C to +125°C |
+| Storage Temperature Range | -65°C to +150°C |
 
 Stresses at or above those listed under the Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -172,24 +172,24 @@ Figure 3. Pin Configuration
 
 Table 3. Pin Function Descriptions
 
-| Pin No.   | Mnemonic   | Description                              |
-|-----------|------------|------------------------------------------|
-| 6D, 7D    | CP5        | HV Filter Capacitor, 100 nF (±5%).       |
-| 6A, 7B    | CP4        | Charge Pump Capacitor, 22 nF (±5%).      |
-| 6C, 7C    | CP3        | Charge Pump Capacitor, 22 nF (±5%).      |
-| 5A, 5B    | CP1        | Charge Pump Capacitor, 22 nF (±5%).      |
-| 4A, 4B    | CP2        | Charge Pump Capacitor, 22 nF (±5%).      |
-| 3A, 3B    | AV CC      | Positive Analog Supply.                  |
-| 1B, 2A    | RATEOUT    | Rate Signal Output.                      |
-| 1C, 2C    | SUMJ       | Output Amp Summing Junction.             |
-| 1D, 2D    | DNC        | Do Not Connect to this Pin.              |
-| 1E, 2E    | V RATIO    | Reference Supply for Ratiometric Output. |
-| 1F, 2G    | AGND       | Analog Supply Return.                    |
-| 3F, 3G    | TEMP       | Temperature Voltage Output.              |
-| 4F, 4G    | ST2        | Self-Test for Sensor 2.                  |
-| 5F, 5G    | ST1        | Self-Test for Sensor 1.                  |
-| 6G, 7F    | PGND       | Charge Pump Supply Return.               |
-| 6E, 7E    | V DD       | Positive Charge Pump Supply.             |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 6D, 7D | CP5 | HV Filter Capacitor, 100 nF (±5%). |
+| 6A, 7B | CP4 | Charge Pump Capacitor, 22 nF (±5%). |
+| 6C, 7C | CP3 | Charge Pump Capacitor, 22 nF (±5%). |
+| 5A, 5B | CP1 | Charge Pump Capacitor, 22 nF (±5%). |
+| 4A, 4B | CP2 | Charge Pump Capacitor, 22 nF (±5%). |
+| 3A, 3B | AV CC | Positive Analog Supply. |
+| 1B, 2A | RATEOUT | Rate Signal Output. |
+| 1C, 2C | SUMJ | Output Amp Summing Junction. |
+| 1D, 2D | DNC | Do Not Connect to this Pin. |
+| 1E, 2E | V RATIO | Reference Supply for Ratiometric Output. |
+| 1F, 2G | AGND | Analog Supply Return. |
+| 3F, 3G | TEMP | Temperature Voltage Output. |
+| 4F, 4G | ST2 | Self-Test for Sensor 2. |
+| 5F, 5G | ST1 | Self-Test for Sensor 1. |
+| 6G, 7F | PGND | Charge Pump Supply Return. |
+| 6E, 7E | V DD | Positive Charge Pump Supply. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -309,10 +309,10 @@ Figure 18. Current Consumption at 25°C (V RATIO = 5 V)
 
 ## ORDERING GUIDE
 
-| Model 1            | Temperature Range   | Package Description                           | Packing Quantity   | Package Option   |
-|--------------------|---------------------|-----------------------------------------------|--------------------|------------------|
-| ADXRS646TBGZ-EP    | -55°C to +105°C     | 32-Ball Ceramic BGA (6.85mm x 6.85mm x 3.8mm) | Tray, 20           | BG-32-3          |
-| ADXRS646TBGZ-EP-RL | -55°C to +105°C     | 32-Ball Ceramic BGA (6.85mm x 6.85mm x 3.8mm) | Reel, 500          | BG-32-3          |
+| Model 1 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| ADXRS646TBGZ-EP | -55°C to +105°C | 32-Ball Ceramic BGA (6.85mm x 6.85mm x 3.8mm) | Tray, 20 | BG-32-3 |
+| ADXRS646TBGZ-EP-RL | -55°C to +105°C | 32-Ball Ceramic BGA (6.85mm x 6.85mm x 3.8mm) | Reel, 500 | BG-32-3 |
 
 <!-- image -->
 

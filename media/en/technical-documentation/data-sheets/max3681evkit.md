@@ -5,33 +5,33 @@ The MAX3681 evaluation kit (EV kit) simplifies evaluation of the MAX3681 622Mbps
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE    | BOARD TYPE    |
-|-----------------|----------------|---------------|
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
 | MAX3681EVKIT-SO | -40°C to +85°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                          |
-|----------------|-------|------------------------------------------------------|
-| C1-C4, C7      |     5 | 0.1µF ceramic capacitors                             |
-| C5             |     1 | 33µF, 6.3V tantalum capacitor Sprague 293D336X06R3C2 |
-| C6             |     1 | 2.2µF ceramic capacitor                              |
-| C8-C11         |     4 | 100pF ceramic capacitors                             |
-| J1-J16         |    16 | SMA connectors (PC edge mount)                       |
-| L1             |     1 | 56nH inductor Coilcraft 0805CS-560                   |
-| R1, R3, R5, R7 |     4 | 130 Ω , 5% resistors                                 |
-| R2, R4, R6, R8 |     4 | 82 Ω , 5% resistors                                  |
-| R9-R13         |     5 | 100 Ω , 5%resistors                                  |
-| U1             |     1 | MAX3681EAG                                           |
-| +3.3V, GND     |     2 | 2-pin headers                                        |
-| None           |     1 | MAX3681 data sheet                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C7 | 5 | 0.1µF ceramic capacitors |
+| C5 | 1 | 33µF, 6.3V tantalum capacitor Sprague 293D336X06R3C2 |
+| C6 | 1 | 2.2µF ceramic capacitor |
+| C8-C11 | 4 | 100pF ceramic capacitors |
+| J1-J16 | 16 | SMA connectors (PC edge mount) |
+| L1 | 1 | 56nH inductor Coilcraft 0805CS-560 |
+| R1, R3, R5, R7 | 4 | 130 Ω , 5% resistors |
+| R2, R4, R6, R8 | 4 | 82 Ω , 5% resistors |
+| R9-R13 | 5 | 100 Ω , 5%resistors |
+| U1 | 1 | MAX3681EAG |
+| +3.3V, GND | 2 | 2-pin headers |
+| None | 1 | MAX3681 data sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE          | FAX            |
-|------------|----------------|----------------|
-| Coilcraft  | (847) 639-6400 | (847) 639-1469 |
-| Sprague    | (603) 224-1961 | (603) 224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 
 <!-- image -->
 

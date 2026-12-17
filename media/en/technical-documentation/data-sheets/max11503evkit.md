@@ -7,19 +7,19 @@ The MAX11503 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                           |
-|-----------------|-------|-------------------------------------------------------------------------------------------------------|
-| C1              |     1 | 10µF ±20%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K TDK C2012X7R0J106K or equivalent   |
-| C2, C3, C4      |     3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104KT or equivalent |
-| C5, C6          |     0 | Not installed, aluminum electrolytic capacitors (6.3mm x 6mm)                                         |
-| C_IN, OUT, Y_IN |     3 | 75 Ω BNC PCB-mount jack connectors                                                                    |
-| JU1, JU2        |     2 | 3-pin headers                                                                                         |
-| JU3, JU4        |     2 | 2-pin headers                                                                                         |
-| R1, R2, R3      |     3 | 75 Ω ±1% resistors (0603)                                                                             |
-| R5, R6          |     2 | 0 Ω resistors (0603)                                                                                  |
-| U1              |     1 | Video filter amplifier (8-pin µMAX ® ) Maxim MAX11503EUA+                                             |
-| -               |     4 | Shunts                                                                                                |
-| -               |     1 | PCB: MAX11503 Evaluation Kit+                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K TDK C2012X7R0J106K or equivalent |
+| C2, C3, C4 | 3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104KT or equivalent |
+| C5, C6 | 0 | Not installed, aluminum electrolytic capacitors (6.3mm x 6mm) |
+| C_IN, OUT, Y_IN | 3 | 75 Ω BNC PCB-mount jack connectors |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3, JU4 | 2 | 2-pin headers |
+| R1, R2, R3 | 3 | 75 Ω ±1% resistors (0603) |
+| R5, R6 | 2 | 0 Ω resistors (0603) |
+| U1 | 1 | Video filter amplifier (8-pin µMAX ® ) Maxim MAX11503EUA+ |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX11503 Evaluation Kit+ |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -33,16 +33,16 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11503EVKIT+ | EV Kit |
 
 ## Component Suppliers
 
-| SUPPLER               | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX11503 when contacting these component suppliers.
 
@@ -89,19 +89,19 @@ The EV kit incorporates jumper JU1 to control the PSAVE pin. The PSAVE pin puts 
 
 ## Table 1. Jumper JU1 Settings
 
-| SHUNT POSITION   | PSAVE PIN        | MAX11503 OUTPUT   |
-|------------------|------------------|-------------------|
-| 1-2*             | Connected to VCC | Enabled           |
-| 2-3              | Connected to GND | Disabled          |
+| SHUNT POSITION | PSAVE PIN | MAX11503 OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VCC | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 The EV kit incorporates jumper JU2 to control the CMUTE pin. The CMUTE pin provides options to enable or  disable  the  chroma input signal from the summer. See Table 2 for jumper JU2 settings.
 
 ## Table 2. Jumper JU2 Settings
 
-| SHUNT POSITION   | CMUTE PIN        | MAX11503 OUTPUT       |
-|------------------|------------------|-----------------------|
-| 1-2              | Connected to VCC | Y (luma) signal       |
-| 2-3*             | Connected to GND | Composite CVBS signal |
+| SHUNT POSITION | CMUTE PIN | MAX11503 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VCC | Y (luma) signal |
+| 2-3* | Connected to GND | Composite CVBS signal |
 
 ## Input Signals
 
@@ -109,10 +109,10 @@ The MAX11503 accepts either DC- or AC-coupled luma input signals that are select
 
 ## Table 3. Jumper JU3, JU4 Settings
 
-| SHUNT POSITION   | MAX11503 INPUT   |
-|------------------|------------------|
-| Installed        | DC-coupled       |
-| Not installed*   | AC-coupled       |
+| SHUNT POSITION | MAX11503 INPUT |
+| - | - |
+| Installed | DC-coupled |
+| Not installed* | AC-coupled |
 
 ## MAX11503 Evaluation Kit
 

@@ -7,25 +7,25 @@ The EV kit comes with the MAX4188 installed. To evaluate the MAX4189, order a fr
 
 ## \_\_\_\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ Component List
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                                 |
-|------------------------------------|-------|-----------------------------------------------------------------------------|
-| C1, C4                             |     2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
-| C2, C5                             |     2 | 0.33µF, 10% ceramic capacitors                                              |
-| C3, C6                             |     2 | 0.01µF, 10% ceramic capacitors                                              |
-| R1-R6                              |     6 | 49.9 Ω , 1% resistors                                                       |
-| RF1, RF2, RF3, RG1, RG2, RG3       |     6 | 390 Ω , 1% resistors                                                        |
-| IN1+, IN2+, IN3+, OUT1, OUT2, OUT3 |     6 | SMA connectors                                                              |
-| JU1, JU2, JU3                      |     3 | 2-pin header                                                                |
-| U1                                 |     1 | MAX4188ESD                                                                  |
-| None                               |     1 | MAX4188 EV kit PC board                                                     |
-| None                               |     3 | Shunts for JU1, JU2, JU3                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
+| C2, C5 | 2 | 0.33µF, 10% ceramic capacitors |
+| C3, C6 | 2 | 0.01µF, 10% ceramic capacitors |
+| R1-R6 | 6 | 49.9 Ω , 1% resistors |
+| RF1, RF2, RF3, RG1, RG2, RG3 | 6 | 390 Ω , 1% resistors |
+| IN1+, IN2+, IN3+, OUT1, OUT2, OUT3 | 6 | SMA connectors |
+| JU1, JU2, JU3 | 3 | 2-pin header |
+| U1 | 1 | MAX4188ESD |
+| None | 1 | MAX4188 EV kit PC board |
+| None | 3 | Shunts for JU1, JU2, JU3 |
 
 ## Component Suppliers
 
-| SUPPLIER*   | PHONE          | FAX            |
-|-------------|----------------|----------------|
-| AVX         | (803) 946-0690 | (803) 626-3123 |
-| Sprague     | (603) 224-1961 | (603) 224-1430 |
+| SUPPLIER* | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -44,9 +44,9 @@ The EV kit comes with the MAX4188 installed. To evaluate the MAX4189, order a fr
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART**       | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX4188EVKIT | -40°C to +85°C | 14 SO        |
+| PART** | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4188EVKIT | -40°C to +85°C | 14 SO |
 
 ## Quick Start
 

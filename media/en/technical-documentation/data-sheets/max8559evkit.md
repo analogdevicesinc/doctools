@@ -5,22 +5,22 @@ The MAX8559 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                         |
-|---------------------------------|-------|---------------------------------------------------------------------|
-| C1, C4, C5                      |     3 | 4.7µF, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475KE19  |
-| C3, C8                          |     2 | 0.01µF, 25V X7R ceramic capacitors (0402) Taiyo Yuden TMK105BJ103KV |
-| C7, C9, C10                     |     3 | 2.2µF, 6.3V X5R ceramic capacitors (0603) Murata GRM185R60J225K     |
-| SHDNA , SHDNB , SHDNA2 , SHDNB2 |     4 | 3-pin headers                                                       |
-| Shunts                          |     4 | Shunts                                                              |
-| U1                              |     1 | MAX8559ETA (TDFN)                                                   |
-| U2                              |     1 | MAX8559EBA (UCSP)                                                   |
-| None                            |     1 | MAX8559 EV kit PC board                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C5 | 3 | 4.7µF, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475KE19 |
+| C3, C8 | 2 | 0.01µF, 25V X7R ceramic capacitors (0402) Taiyo Yuden TMK105BJ103KV |
+| C7, C9, C10 | 3 | 2.2µF, 6.3V X5R ceramic capacitors (0603) Murata GRM185R60J225K |
+| SHDNA , SHDNB , SHDNA2 , SHDNB2 | 4 | 3-pin headers |
+| Shunts | 4 | Shunts |
+| U1 | 1 | MAX8559ETA (TDFN) |
+| U2 | 1 | MAX8559EBA (UCSP) |
+| None | 1 | MAX8559 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE         |
-|-------------|--------------|-----------------|
-| Murata      | 814-237-1431 | www.murata.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 814-237-1431 | www.murata.com |
 | Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX8559 when contacting these component suppliers.
@@ -40,8 +40,8 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE    |
-|--------------|------------------|---------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8559EVKIT | 0 ° C to +70 ° C | 8 TDFN 8 UCSP |
 
 ## Quick Start
@@ -103,12 +103,12 @@ The MAX8559 has two SHDN\_ inputs. A logic low on SHDNA shuts down regulator A, 
 
 ## Table 1. Shutdown Selection (MAX8559ETA, TDFN Package)
 
-| SHDNA JUMPER POSITION   | SHDNA            | SHDNB JUMPER POSITION   | SHDNB            | DESCRIPTION                                                    |
-|-------------------------|------------------|-------------------------|------------------|----------------------------------------------------------------|
-| 1 and 2                 | Connected to GND | 1 and 2                 | Connected to GND | Both regulators are shut down. Typical supply current is 10nA. |
-| 2 and 3                 | Connected to VIN | 1 and 2                 | Connected to GND | Regulator A is enabled, regulator B is shut down.              |
-| 1 and 2                 | Connected to GND | 2 and 3                 | Connected to VIN | Regulator A is shut down, regulator B is enabled.              |
-| 2 and 3*                | Connected to VIN | 2 and 3*                | Connected to VIN | Both outputs are enabled.                                      |
+| SHDNA JUMPER POSITION | SHDNA | SHDNB JUMPER POSITION | SHDNB | DESCRIPTION |
+| - | - | - | - | - |
+| 1 and 2 | Connected to GND | 1 and 2 | Connected to GND | Both regulators are shut down. Typical supply current is 10nA. |
+| 2 and 3 | Connected to VIN | 1 and 2 | Connected to GND | Regulator A is enabled, regulator B is shut down. |
+| 1 and 2 | Connected to GND | 2 and 3 | Connected to VIN | Regulator A is shut down, regulator B is enabled. |
+| 2 and 3* | Connected to VIN | 2 and 3* | Connected to VIN | Both outputs are enabled. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -116,12 +116,12 @@ The MAX8559 has two SHDN\_ inputs. A logic low on SHDNA shuts down regulator A, 
 
 Table 2. Shutdown Selection (MAX8559EBA, UCSP Package)
 
-| SHDNA2 JUMPER POSITION   | SHDNA             | SHDNB2 JUMPER POSITION   | SHDNB             | DESCRIPTION                                                 |
-|--------------------------|-------------------|--------------------------|-------------------|-------------------------------------------------------------|
-| 1 and 2                  | Connected to GND2 | 1 and 2                  | Connected to GND2 | Both outputs are shut down. Typical supply current is 10nA. |
-| 2 and 3                  | Connected to VIN2 | 1 and 2                  | Connected to GND2 | Regulator A is enabled, regulator B is shut down.           |
-| 1 and 2                  | Connected to GND2 | 2 and 3                  | Connected to VIN2 | Regulator A is shut down, regulator B is enabled.           |
-| 2 and 3*                 | Connected to VIN2 | 2 and 3*                 | Connected to VIN2 | Both outputs are enabled.                                   |
+| SHDNA2 JUMPER POSITION | SHDNA | SHDNB2 JUMPER POSITION | SHDNB | DESCRIPTION |
+| - | - | - | - | - |
+| 1 and 2 | Connected to GND2 | 1 and 2 | Connected to GND2 | Both outputs are shut down. Typical supply current is 10nA. |
+| 2 and 3 | Connected to VIN2 | 1 and 2 | Connected to GND2 | Regulator A is enabled, regulator B is shut down. |
+| 1 and 2 | Connected to GND2 | 2 and 3 | Connected to VIN2 | Regulator A is shut down, regulator B is enabled. |
+| 2 and 3* | Connected to VIN2 | 2 and 3* | Connected to VIN2 | Both outputs are enabled. |
 
 <!-- image -->
 

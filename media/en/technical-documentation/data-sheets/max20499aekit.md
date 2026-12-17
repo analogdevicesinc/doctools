@@ -90,35 +90,35 @@ Table 1 below contains detail of all connectors, jumpers, switches, and test poi
 
 ## Table 1. Serializer Jumper/Connector/Switch/Test Point Descriptions
 
-| JUMPER   | SIGNAL   | DEFAULT POSITION   | FUNCTION                                                        |
-|----------|----------|--------------------|-----------------------------------------------------------------|
-| J1       | NA       | NA                 | I 2 C communication connections                                 |
-| J2       | EN       | NA                 | Test point for monitoring the device enable (EN) signal         |
-| J3       | SYNC     | NA                 | Test point for monitoring the device sync (SYNC) signal         |
-| J4       | SYNC     | NA                 | Connection point for apply an external synchronization signal   |
-| J5       | EN       | OFF                | Jumper for activating the device enable (EN) signal             |
-| J6       | SDA      | NA                 | Test point for monitoring the I 2 C SDAsignal                   |
-| J7       | SCL      | NA                 | Test point for monitoring the I 2 C SCL signal                  |
-| J8       | RESETB   | NA                 | Test point for monitoring the device power-good (RESETB) signal |
-| J9       | BODE±    | NA                 | Test point for loop measurements                                |
-| J10      | RS+      | NA                 | Test point for measuring the output voltage at the sense point  |
-| J11      | PV       | NA                 | Test point for making voltage efficiency measurements           |
-| J12      | V OUT    | NA                 | Test point for output voltage                                   |
-| J13      | GND      | NA                 | Ground test point (see schematic)                               |
-| J18      | V DD     | NA                 | V DD to PV connection (Not required for MINIQUSB)               |
-| J19      | PV       | NA                 | Test point for monitoring the device input voltage (PV) signal  |
-| J20      | PV       | NA                 | Test point for measuring input voltage                          |
-| J21      | GND      | NA                 | Ground test point (see schematic)                               |
-| J22      | GND      | NA                 | Ground test point (see schematic)                               |
-| J23      | GND      | NA                 | Ground test point (see schematic)                               |
-| J24      | V OUT    | NA                 | Test point for output voltage                                   |
-| J25      | GND      | NA                 | Ground test point (see schematic)                               |
-| J26      | LX       | NA                 | Test point for measuring the LX signal                          |
+| JUMPER | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| J1 | NA | NA | I 2 C communication connections |
+| J2 | EN | NA | Test point for monitoring the device enable (EN) signal |
+| J3 | SYNC | NA | Test point for monitoring the device sync (SYNC) signal |
+| J4 | SYNC | NA | Connection point for apply an external synchronization signal |
+| J5 | EN | OFF | Jumper for activating the device enable (EN) signal |
+| J6 | SDA | NA | Test point for monitoring the I 2 C SDAsignal |
+| J7 | SCL | NA | Test point for monitoring the I 2 C SCL signal |
+| J8 | RESETB | NA | Test point for monitoring the device power-good (RESETB) signal |
+| J9 | BODE± | NA | Test point for loop measurements |
+| J10 | RS+ | NA | Test point for measuring the output voltage at the sense point |
+| J11 | PV | NA | Test point for making voltage efficiency measurements |
+| J12 | V OUT | NA | Test point for output voltage |
+| J13 | GND | NA | Ground test point (see schematic) |
+| J18 | V DD | NA | V DD to PV connection (Not required for MINIQUSB) |
+| J19 | PV | NA | Test point for monitoring the device input voltage (PV) signal |
+| J20 | PV | NA | Test point for measuring input voltage |
+| J21 | GND | NA | Ground test point (see schematic) |
+| J22 | GND | NA | Ground test point (see schematic) |
+| J23 | GND | NA | Ground test point (see schematic) |
+| J24 | V OUT | NA | Test point for output voltage |
+| J25 | GND | NA | Ground test point (see schematic) |
+| J26 | LX | NA | Test point for measuring the LX signal |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20499AEKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -127,30 +127,30 @@ Table 1 below contains detail of all connectors, jumpers, switches, and test poi
 
 ## MAX20499A EV Kit Bill of Materials
 
-| REFERENCE                                        | QTY   | VALUE   | MANUFACTURER                         | MFG PART #                        | DESCRIPTION                                                            |
-|--------------------------------------------------|-------|---------|--------------------------------------|-----------------------------------|------------------------------------------------------------------------|
-| C1, C3, C15, C16                                 | 4     | 10µF    | TDK                                  | CGA4J3X7S1A106M125AB              | CAPACITOR, 0805, CERAMIC, 10µF, 10V, X7S                               |
-| C2, C4                                           | 2     | 1µF     | TDK                                  | CGA3E1X7R1E105K                   | CAPACITOR, 0603, CERAMIC, 1µF, 25V, X7R                                |
-| C5                                               | 1     | 2.2µF   | TDK                                  | CGA3E3X7S1A225K080AE              | CAPACITOR, 0603,CERAMIC, 2.2µF, 10V, X7S                               |
-| C6                                               | 1     | 0.1µF   | TDK                                  | C1608X7R1E104K080AA               | CAPACITOR, 0603, CERAMIC, 0.1µF, 25V, X7R                              |
-| C7 - C10                                         | 4     | 47µF    | TDK                                  | CGA5L1X7T0E476M                   | CAPACITOR, 1206, CERAMIC, 47µF, 2.5V, X7S                              |
-| C17                                              | 1     | 470µF   | KEMET                                | T530X477M006ATE004                | CAPACITOR, 7343, TANTALUM POLYMER, 470µF, 6.3V                         |
-| C18 - C21                                        | 4     | 47µF    | TDK                                  | CGA6P1X7S1A476M                   | CAPACITOR, 1210, CERAMIC, 47µF, 10V, X7S                               |
-| J1                                               | 1     |         | SULLINS ELECTRONIC CORP              | PPTC102LJBN-RC                    | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS |
-| J2, J3, J6-J8, J10, J11, J18, J19, J22, J23, J26 | 12    |         | SAMTEC                               | TSW-101-07-L-D                    | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS |
-| J4, J5, J9                                       | 3     |         | SAMTEC                               | TSW-103-23-G-S                    | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55°C TO +125°C  |
-| L1                                               | 1     | 100nH   | TDK, COILCRAFT                       | HPL505028FR10MRD3P, XEL4030-101ME | INDUCTOR, SMT, 100nH, 34A/30A                                          |
-| R1, R2, R8                                       | 3     | 1K      | PANASONIC                            | ERJ-3EKF1001V                     | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                      |
-| R3                                               | 1     | 2.2     | PANASONIC                            | ERJ-3RQF2R2V                      | RESISTOR, 0603, 2.2 Ω , 1%, 100PPM, 0.10W, THICK FILM                  |
-| R4, R5                                           | 2     | 10K     | PANASONIC                            | ERJ-3EKF1002V                     | RESISTOR; 0603; 10K; 1%, 100PPM, 0.10W, THICK FILM                     |
-| R6                                               | 1     | 10      | VISHAY DALE                          | CRCW040210R0FKEDC                 | RESISTOR; 0402; 10Ω, 1%; 100PPM; 0.063W, THICK FILM                    |
-| R7                                               | 1     | 0       | PANASONIC                            | ERJ-2GE0R00X                      | RESISTOR; 0402; 0Ω; 0%, 0.10W, THICK FILM                              |
-| TP1                                              | 1     |         | KEYSTONE                             | 7006                              | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED       |
-| TP2                                              | 1     |         | KEYSTONE                             | 7007                              | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK     |
-| TP3, TP4                                         | 2     |         | CINCH CONNECTIVITY SOLUTIONS JOHNSON | 108-0740-001                      | BANANA JACK CONNECTOR STANDARD BANANA THREADED, EXTERNAL (NUT)         |
-| U1                                               | 1     |         | MAXIM INTEGRATED                     | MAX20499AFOG                      | IC; AUTOMOTIVE SINGLE 8A STEP-DOWN CONVERTER FAMILY                    |
-| C11-C14                                          | NP    | 47µF    | TDK                                  | CGA5L1X7S0E476M                   | CAP; SMT (1206); 47µF; 20%; 2.5V; CERAMIC CHIP                         |
-| J12, J13, J20, J21, J24, J25                     | NP    |         | SAMTEC                               | TSW-101-07-L-D                    | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS |
+| REFERENCE | QTY | VALUE | MANUFACTURER | MFG PART # | DESCRIPTION |
+| - | - | - | - | - | - |
+| C1, C3, C15, C16 | 4 | 10µF | TDK | CGA4J3X7S1A106M125AB | CAPACITOR, 0805, CERAMIC, 10µF, 10V, X7S |
+| C2, C4 | 2 | 1µF | TDK | CGA3E1X7R1E105K | CAPACITOR, 0603, CERAMIC, 1µF, 25V, X7R |
+| C5 | 1 | 2.2µF | TDK | CGA3E3X7S1A225K080AE | CAPACITOR, 0603,CERAMIC, 2.2µF, 10V, X7S |
+| C6 | 1 | 0.1µF | TDK | C1608X7R1E104K080AA | CAPACITOR, 0603, CERAMIC, 0.1µF, 25V, X7R |
+| C7 - C10 | 4 | 47µF | TDK | CGA5L1X7T0E476M | CAPACITOR, 1206, CERAMIC, 47µF, 2.5V, X7S |
+| C17 | 1 | 470µF | KEMET | T530X477M006ATE004 | CAPACITOR, 7343, TANTALUM POLYMER, 470µF, 6.3V |
+| C18 - C21 | 4 | 47µF | TDK | CGA6P1X7S1A476M | CAPACITOR, 1210, CERAMIC, 47µF, 10V, X7S |
+| J1 | 1 |  | SULLINS ELECTRONIC CORP | PPTC102LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS |
+| J2, J3, J6-J8, J10, J11, J18, J19, J22, J23, J26 | 12 |  | SAMTEC | TSW-101-07-L-D | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS |
+| J4, J5, J9 | 3 |  | SAMTEC | TSW-103-23-G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55°C TO +125°C |
+| L1 | 1 | 100nH | TDK, COILCRAFT | HPL505028FR10MRD3P, XEL4030-101ME | INDUCTOR, SMT, 100nH, 34A/30A |
+| R1, R2, R8 | 3 | 1K | PANASONIC | ERJ-3EKF1001V | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |
+| R3 | 1 | 2.2 | PANASONIC | ERJ-3RQF2R2V | RESISTOR, 0603, 2.2 Ω , 1%, 100PPM, 0.10W, THICK FILM |
+| R4, R5 | 2 | 10K | PANASONIC | ERJ-3EKF1002V | RESISTOR; 0603; 10K; 1%, 100PPM, 0.10W, THICK FILM |
+| R6 | 1 | 10 | VISHAY DALE | CRCW040210R0FKEDC | RESISTOR; 0402; 10Ω, 1%; 100PPM; 0.063W, THICK FILM |
+| R7 | 1 | 0 | PANASONIC | ERJ-2GE0R00X | RESISTOR; 0402; 0Ω; 0%, 0.10W, THICK FILM |
+| TP1 | 1 |  | KEYSTONE | 7006 | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; RED |
+| TP2 | 1 |  | KEYSTONE | 7007 | CONNECTOR; PANELMOUNT; BINDING POST; STRAIGHT THROUGH; 1PIN; BLACK |
+| TP3, TP4 | 2 |  | CINCH CONNECTIVITY SOLUTIONS JOHNSON | 108-0740-001 | BANANA JACK CONNECTOR STANDARD BANANA THREADED, EXTERNAL (NUT) |
+| U1 | 1 |  | MAXIM INTEGRATED | MAX20499AFOG | IC; AUTOMOTIVE SINGLE 8A STEP-DOWN CONVERTER FAMILY |
+| C11-C14 | NP | 47µF | TDK | CGA5L1X7S0E476M | CAP; SMT (1206); 47µF; 20%; 2.5V; CERAMIC CHIP |
+| J12, J13, J20, J21, J24, J25 | NP |  | SAMTEC | TSW-101-07-L-D | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS |
 
 │
 
@@ -258,10 +258,10 @@ Evaluates: MAX2049
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                  | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------|-----------------|
-|                 0 | 1/20            | Initial release              | -               |
-|                 1 | 3/20            | Updated Ordering Information | 3               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/20 | Initial release | - |
+| 1 | 3/20 | Updated Ordering Information | 3 |
 
 <!-- image -->
 

@@ -38,47 +38,47 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9888EVKIT+ | EV Kit |
 
 ## MAX9888 Evaluation Kit
 
 ## Component List
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                               |
-|-------------------------------------------------|-------|---------------------------------------------------------------------------|
-| C1, C2, C52, C70                                |     4 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M       |
-| C3, C11, C12, C16                               |     4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K       |
-| C4-C9, C122-C125                                |    10 | 10pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J        |
-| C14, C15, C23, C25, C43, C50, C53, C54          |     8 | 1 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107B7105MA |
-| C19, C20, C31, C32, C57                         |     5 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K   |
-| C21, C22, C27, C29, C35, C40, C42, C44-C47, C51 |    12 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) TDK C1608X5R1H104K       |
-| C24, C26                                        |     2 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225K   |
-| C28                                             |     1 | 47000pF Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K     |
-| C30                                             |     1 | 0.47 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J474K   |
-| C36, C41, C73, C74                              |     4 | 8pF Q 0.5pF, 50V C0H ceramic capacitors (0402) Taiyo Yuden UMK105CH080DV  |
-| C38, C58-C65, C119, C120, C132, C133            |     0 | Not installed, ceramic capacitors (0402)                                  |
-| C39                                             |     1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C52, C70 | 4 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C3, C11, C12, C16 | 4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C4-C9, C122-C125 | 10 | 10pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J |
+| C14, C15, C23, C25, C43, C50, C53, C54 | 8 | 1 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Taiyo Yuden JMK107B7105MA |
+| C19, C20, C31, C32, C57 | 5 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C21, C22, C27, C29, C35, C40, C42, C44-C47, C51 | 12 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) TDK C1608X5R1H104K |
+| C24, C26 | 2 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225K |
+| C28 | 1 | 47000pF Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K |
+| C30 | 1 | 0.47 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J474K |
+| C36, C41, C73, C74 | 4 | 8pF Q 0.5pF, 50V C0H ceramic capacitors (0402) Taiyo Yuden UMK105CH080DV |
+| C38, C58-C65, C119, C120, C132, C133 | 0 | Not installed, ceramic capacitors (0402) |
+| C39 | 1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
 
-| DESIGNATION                                                                      |   QTY | DESCRIPTION                                                                |
-|----------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------|
-| C48, C49                                                                         |     2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J            |
-| C55, C56, C69                                                                    |     3 | 0.1 F F Q 10%, 10V X7R ceramic capacitors (0402) KEMET C0402C104K8RAC      |
-| C66, C72                                                                         |     2 | 47 F F Q 20%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J476M     |
-| C67, C68, C71, C77, C78, C92, C93, C100- C104, C114- C118, C121, C126-C129, C131 |    23 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K         |
-| C88-C91, C134-C139                                                               |    10 | 0.22 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J224K      |
-| C130                                                                             |     1 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105BJ225MV |
-| D1                                                                               |     1 | Yellow LED (0603)                                                          |
-| D2                                                                               |     1 | Red LED (0603)                                                             |
-| EXTMICN, EXTMICP, HPL, HPR                                                       |     0 | Not installed, multipurpose test points                                    |
-| FB1, FB2                                                                         |     2 | Ferrite beads (0603) Murata BLM18PG221SN1                                  |
-| FB3-FB10                                                                         |     8 | Ferrite beads (0402) Murata BLM15HD182SN1                                  |
-| FB11, FB12, FB14, FB15                                                           |     4 | 0 I Q 5% resistors (0603)                                                  |
-| FB13, FB16                                                                       |     2 | 0 I Q 5% resistors (0402)                                                  |
-| J1, J10                                                                          |     2 | USB mini-B right-angle PC-mount receptacles                                |
-| J3                                                                               |     1 | 3.5mm surface-mount stereo headphone jack                                  |
-| J5                                                                               |     1 | Digital audio optical transmitter Toshiba TOTX147L                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C48, C49 | 2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J |
+| C55, C56, C69 | 3 | 0.1 F F Q 10%, 10V X7R ceramic capacitors (0402) KEMET C0402C104K8RAC |
+| C66, C72 | 2 | 47 F F Q 20%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J476M |
+| C67, C68, C71, C77, C78, C92, C93, C100- C104, C114- C118, C121, C126-C129, C131 | 23 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K |
+| C88-C91, C134-C139 | 10 | 0.22 F F Q 10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J224K |
+| C130 | 1 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105BJ225MV |
+| D1 | 1 | Yellow LED (0603) |
+| D2 | 1 | Red LED (0603) |
+| EXTMICN, EXTMICP, HPL, HPR | 0 | Not installed, multipurpose test points |
+| FB1, FB2 | 2 | Ferrite beads (0603) Murata BLM18PG221SN1 |
+| FB3-FB10 | 8 | Ferrite beads (0402) Murata BLM15HD182SN1 |
+| FB11, FB12, FB14, FB15 | 4 | 0 I Q 5% resistors (0603) |
+| FB13, FB16 | 2 | 0 I Q 5% resistors (0402) |
+| J1, J10 | 2 | USB mini-B right-angle PC-mount receptacles |
+| J3 | 1 | 3.5mm surface-mount stereo headphone jack |
+| J5 | 1 | Digital audio optical transmitter Toshiba TOTX147L |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -88,50 +88,50 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List (continued)
 
-| DESIGNATION                                                           |   QTY | DESCRIPTION                                                         |
-|-----------------------------------------------------------------------|-------|---------------------------------------------------------------------|
-| J6                                                                    |     1 | Digital audio optical receiver Toshiba TORX147L                     |
-| J12-J15                                                               |     4 | Red RCA jacks                                                       |
-| JU12                                                                  |     1 | 5-pin header                                                        |
-| JU13, JU19                                                            |     2 | 12-pin (3 x 4) headers                                              |
-| JU14-JU17, JU22, JU27, JU28, JU30, JU32, JU34- JU37, JU40, JU41, JU42 |    16 | 2-pin headers                                                       |
-| JU20                                                                  |     1 | 6-pin (2 x 3) header                                                |
-| L1                                                                    |     1 | 47 F H, 220mA ferrite bead (1812) Murata LQH43MN470J03L             |
-| L2-L5                                                                 |     0 | Not installed, inductors (6.2mm x 6.3mm) TOKO D63CB series (22 F H) |
-| Q1                                                                    |     1 | n-channel 2N7002 MOSFET (SOT23)                                     |
-| R1, R9-R14, R31, R32, R33, R56, R59, R60, R61                         |    14 | 0 I Q 5% resistors (0402)                                           |
-| R2, R15, R16, R29                                                     |     0 | Not installed, resistors (0402)                                     |
-| R3                                                                    |     1 | 1M I Q 5% resistor (0603)                                           |
-| R4, R28                                                               |     2 | 10k I Q 5% resistors (0603)                                         |
-| R5                                                                    |     1 | 10k I Q 5% resistor (0402)                                          |
-| R17                                                                   |     1 | 402 I Q 1% resistor (0603)                                          |
-| R18                                                                   |     1 | 47k I Q 5% resistor (0603)                                          |
-| R19, R20                                                              |     2 | 220 I Q 5% resistors (0603)                                         |
-| R21, R22, R23                                                         |     3 | 1.5k I Q 5% resistors (0603)                                        |
-| R24, R25                                                              |     2 | 27 I Q 5% resistors (0603)                                          |
-| R26                                                                   |     1 | 470 I Q 5% resistor (0603)                                          |
-| R27                                                                   |     1 | 2.2k I Q 5% resistor (0603)                                         |
-| R34, R37                                                              |     2 | 1.5k I Q 5% resistors (0402)                                        |
-| R35, R36, R39, R41, R42, R43                                          |     6 | 22 I Q 5% resistors (0402)                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J6 | 1 | Digital audio optical receiver Toshiba TORX147L |
+| J12-J15 | 4 | Red RCA jacks |
+| JU12 | 1 | 5-pin header |
+| JU13, JU19 | 2 | 12-pin (3 x 4) headers |
+| JU14-JU17, JU22, JU27, JU28, JU30, JU32, JU34- JU37, JU40, JU41, JU42 | 16 | 2-pin headers |
+| JU20 | 1 | 6-pin (2 x 3) header |
+| L1 | 1 | 47 F H, 220mA ferrite bead (1812) Murata LQH43MN470J03L |
+| L2-L5 | 0 | Not installed, inductors (6.2mm x 6.3mm) TOKO D63CB series (22 F H) |
+| Q1 | 1 | n-channel 2N7002 MOSFET (SOT23) |
+| R1, R9-R14, R31, R32, R33, R56, R59, R60, R61 | 14 | 0 I Q 5% resistors (0402) |
+| R2, R15, R16, R29 | 0 | Not installed, resistors (0402) |
+| R3 | 1 | 1M I Q 5% resistor (0603) |
+| R4, R28 | 2 | 10k I Q 5% resistors (0603) |
+| R5 | 1 | 10k I Q 5% resistor (0402) |
+| R17 | 1 | 402 I Q 1% resistor (0603) |
+| R18 | 1 | 47k I Q 5% resistor (0603) |
+| R19, R20 | 2 | 220 I Q 5% resistors (0603) |
+| R21, R22, R23 | 3 | 1.5k I Q 5% resistors (0603) |
+| R24, R25 | 2 | 27 I Q 5% resistors (0603) |
+| R26 | 1 | 470 I Q 5% resistor (0603) |
+| R27 | 1 | 2.2k I Q 5% resistor (0603) |
+| R34, R37 | 2 | 1.5k I Q 5% resistors (0402) |
+| R35, R36, R39, R41, R42, R43 | 6 | 22 I Q 5% resistors (0402) |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                    |
-|--------------------|-------|--------------------------------------------------------------------------------|
-| R38                |     1 | 1M I Q 5% resistor (0402)                                                      |
-| R50, R53           |     2 | 0 I Q 5% resistors (0603)                                                      |
-| R54, R55, R57, R58 |     4 | 2.2k I Q 5% resistors (0402)                                                   |
-| SPKLN, SPKRN       |     2 | Black multipurpose test points                                                 |
-| SPKLP, SPKRP       |     2 | Red multipurpose test points                                                   |
-| U1                 |     1 | Stereo audio codec (63 WLP) Maxim MAX9888EWY+                                  |
-| U2                 |     1 | 1.8V low-noise linear regulator (5 SC70) Maxim MAX8510EXK18+ (Top Mark: AEA)   |
-| U3                 |     1 | 1.8V low-noise linear regulator (5 SOT23) Maxim MAX8887EZK18+ (Top Mark: ADPX) |
-| U4                 |     1 | Digital audio transceiver (28 SO) Cirrus Logic CS8427-CSZ                      |
-| U5                 |     1 | USB audio codec (32 QFP) Texas Instruments PCM2707PJT                          |
-| U7                 |     1 | UART-to-USB converter (32 QFN)                                                 |
-| U8                 |     1 | Low-power microcontroller (56 TQFN-EP*) Maxim MAXQ2000-RBX+                    |
-| U9, U16            |     2 | 3.3V low-noise linear regulators (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI)  |
-| U10                |     1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO)                            |
-| U11                |     1 | 2.5V low-noise linear regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV)   |
-| U12                |     1 | 1.8V digital microphone (6 LGA) Akustica AKU2002C (Top Mark: A2002C)           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R38 | 1 | 1M I Q 5% resistor (0402) |
+| R50, R53 | 2 | 0 I Q 5% resistors (0603) |
+| R54, R55, R57, R58 | 4 | 2.2k I Q 5% resistors (0402) |
+| SPKLN, SPKRN | 2 | Black multipurpose test points |
+| SPKLP, SPKRP | 2 | Red multipurpose test points |
+| U1 | 1 | Stereo audio codec (63 WLP) Maxim MAX9888EWY+ |
+| U2 | 1 | 1.8V low-noise linear regulator (5 SC70) Maxim MAX8510EXK18+ (Top Mark: AEA) |
+| U3 | 1 | 1.8V low-noise linear regulator (5 SOT23) Maxim MAX8887EZK18+ (Top Mark: ADPX) |
+| U4 | 1 | Digital audio transceiver (28 SO) Cirrus Logic CS8427-CSZ |
+| U5 | 1 | USB audio codec (32 QFP) Texas Instruments PCM2707PJT |
+| U7 | 1 | UART-to-USB converter (32 QFN) |
+| U8 | 1 | Low-power microcontroller (56 TQFN-EP*) Maxim MAXQ2000-RBX+ |
+| U9, U16 | 2 | 3.3V low-noise linear regulators (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI) |
+| U10 | 1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO) |
+| U11 | 1 | 2.5V low-noise linear regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
+| U12 | 1 | 1.8V digital microphone (6 LGA) Akustica AKU2002C (Top Mark: A2002C) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -141,33 +141,33 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 * EP = Exposed pad.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                      |
-|--------------------|-------|------------------------------------------------------------------|
-| U13                |     0 | Not installed, 1.8V digital microphone (6 LGA) Akustica AKU2002C |
-| U14, U17, U23, U24 |     4 | Dual SPDT switches (10 F DFN) Maxim MAX4906ELB+                  |
-| Y2                 |     1 | 13MHz crystal oscillator (3.2mm x 2.5mm)                         |
-| Y3                 |     1 | 16MHz crystal oscillator (3.2mm x 2.5mm)                         |
-| Y4                 |     1 | 12MHz crystal oscillator (3.2mm x 2.5mm)                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U13 | 0 | Not installed, 1.8V digital microphone (6 LGA) Akustica AKU2002C |
+| U14, U17, U23, U24 | 4 | Dual SPDT switches (10 F DFN) Maxim MAX4906ELB+ |
+| Y2 | 1 | 13MHz crystal oscillator (3.2mm x 2.5mm) |
+| Y3 | 1 | 16MHz crystal oscillator (3.2mm x 2.5mm) |
+| Y4 | 1 | 12MHz crystal oscillator (3.2mm x 2.5mm) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| Y5            |     1 | 6MHz crystal (HC49) Hong Kong X'tals SSL60000N1HK188F0-0 |
-| -             |     4 | 22 F H, 1A inductor (6.2mm x 6.3mm) TOKO #A916C4-220M    |
-| -             |     2 | USB high-speed A-to-mini-B cables, 6ft                   |
-| -             |    18 | Shunts                                                   |
-| -             |     1 | PCB: MAX9888 EVALUATION KIT+                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y5 | 1 | 6MHz crystal (HC49) Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 4 | 22 F H, 1A inductor (6.2mm x 6.3mm) TOKO #A916C4-220M |
+| - | 2 | USB high-speed A-to-mini-B cables, 6ft |
+| - | 18 | Shunts |
+| - | 1 | PCB: MAX9888 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Akustica, Inc.                         | 412-390-1730 | www.akustica.com            |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Akustica, Inc. | 412-390-1730 | www.akustica.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX9888 when contacting these component suppliers.
 
@@ -329,31 +329,31 @@ The PCM2707 USB DAC generates I 2 S audio data from a  USB  connection  to  the 
 
 ## Table 1. Jumper Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                     |
-|----------|------------------|---------------------------------------------------------------------------------|
-| JU12     | -                | See Table 2                                                                     |
-| JU13     | -                | See Table 3                                                                     |
-| JU14     | 1-2*             | Connects 1.8V to DVDD                                                           |
-| JU14     | Open             | Allows external powering of DVDD                                                |
-| JU15     | 1-2*             | Connects 1.8V to AVDD                                                           |
-| JU15     | Open             | Allows external powering of AVDD                                                |
-| JU16     | 1-2*             | Connects 1.8V to HPVDD                                                          |
-| JU16     | Open             | Allows external powering of HPVDD                                               |
-| JU17     | 1-2*             | Connects 3.3V to DVDDS1                                                         |
-| JU17     | Open             | Allows external powering of DVDDS1                                              |
-| JU19     | -                | See Table 3                                                                     |
-| JU20     | 2-3*, 5-6*       | Connects the on-board I 2 C master to the device                                |
-| JU20     | Open             | Allows external control of the device over I 2 C                                |
-| JU22     | 1-2*             | Connects 3.3V to DVDDS2                                                         |
-| JU22     | Open             | Allows external powering of DVDDS2                                              |
-| JU27     | 1-2              | Connects the digital microphone data output to the device                       |
-|          | Open*            | Disconnects the digital microphone data output from the device                  |
-| JU28     | 1-2*             | Connects the device interrupt output ( IRQ ) to the on-board microcontroller    |
-| JU28     | Open             | Disconnects the device interrupt output ( IRQ ) to the on-board microcontroller |
-| JU30     | 1-2              | Connects JACKSNS to MIC1 for jack detection                                     |
-| JU30     | Open*            | Disconnects JACKSNS from MIC1                                                   |
-| JU32     | 1-2              | Connects the digital microphone clock input to the device                       |
-| JU32     | Open*            | Disconnects the digital microphone clock input from the device                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU12 | - | See Table 2 |
+| JU13 | - | See Table 3 |
+| JU14 | 1-2* | Connects 1.8V to DVDD |
+| JU14 | Open | Allows external powering of DVDD |
+| JU15 | 1-2* | Connects 1.8V to AVDD |
+| JU15 | Open | Allows external powering of AVDD |
+| JU16 | 1-2* | Connects 1.8V to HPVDD |
+| JU16 | Open | Allows external powering of HPVDD |
+| JU17 | 1-2* | Connects 3.3V to DVDDS1 |
+| JU17 | Open | Allows external powering of DVDDS1 |
+| JU19 | - | See Table 3 |
+| JU20 | 2-3*, 5-6* | Connects the on-board I 2 C master to the device |
+| JU20 | Open | Allows external control of the device over I 2 C |
+| JU22 | 1-2* | Connects 3.3V to DVDDS2 |
+| JU22 | Open | Allows external powering of DVDDS2 |
+| JU27 | 1-2 | Connects the digital microphone data output to the device |
+|  | Open* | Disconnects the digital microphone data output from the device |
+| JU28 | 1-2* | Connects the device interrupt output ( IRQ ) to the on-board microcontroller |
+| JU28 | Open | Disconnects the device interrupt output ( IRQ ) to the on-board microcontroller |
+| JU30 | 1-2 | Connects JACKSNS to MIC1 for jack detection |
+| JU30 | Open* | Disconnects JACKSNS from MIC1 |
+| JU32 | 1-2 | Connects the digital microphone clock input to the device |
+| JU32 | Open* | Disconnects the digital microphone clock input from the device |
 
 10      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -371,22 +371,22 @@ The EV kit includes 20 jumpers to adjust various hardware  configuration  option
 
 Table 1. Jumper Selection (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                 |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------|
-| JU34     | 1-2              | Connects a 2.2k I resistor from MIC1N to ground for microphone biasing                                      |
-| JU34     | Open*            | Disconnects MIC1N from ground                                                                               |
-| JU35     | 1-2              | Connects a 2.2k I resistor from MIC2N to ground for microphone biasing                                      |
-| JU35     | Open*            | Disconnects MIC2N from ground                                                                               |
-| JU36     | 1-2              | Grounds MIC1N for single-ended operation on MIC1                                                            |
-| JU36     | Open*            | Enables differential operation on MIC1                                                                      |
-| JU37     | 1-2              | Grounds MIC2N for single-ended operation on MIC2                                                            |
-| JU37     | Open*            | Enables differential operation on MIC2                                                                      |
-| JU40     | 1-2              | Connects MIC1P to MICBIAS through a 2.2k I resistor                                                         |
-| JU40     | Open*            | Disconnects MIC1P from MICBIAS                                                                              |
-| JU41     | 1-2              | Connects MIC2P to MICBIAS through a 2.2k I resistor                                                         |
-| JU41     | Open*            | Disconnects MIC2P from MICBIAS                                                                              |
-| JU42     | 1-2*             | Allows software to sense that a voltage is applied to SPKVDD (through SPKVDD_ POWERED net driving MAXQ2000) |
-| JU42     | Open             | Disconnects Q1 for accurate SPKVDD supply current measurement                                               |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU34 | 1-2 | Connects a 2.2k I resistor from MIC1N to ground for microphone biasing |
+| JU34 | Open* | Disconnects MIC1N from ground |
+| JU35 | 1-2 | Connects a 2.2k I resistor from MIC2N to ground for microphone biasing |
+| JU35 | Open* | Disconnects MIC2N from ground |
+| JU36 | 1-2 | Grounds MIC1N for single-ended operation on MIC1 |
+| JU36 | Open* | Enables differential operation on MIC1 |
+| JU37 | 1-2 | Grounds MIC2N for single-ended operation on MIC2 |
+| JU37 | Open* | Enables differential operation on MIC2 |
+| JU40 | 1-2 | Connects MIC1P to MICBIAS through a 2.2k I resistor |
+| JU40 | Open* | Disconnects MIC1P from MICBIAS |
+| JU41 | 1-2 | Connects MIC2P to MICBIAS through a 2.2k I resistor |
+| JU41 | Open* | Disconnects MIC2P from MICBIAS |
+| JU42 | 1-2* | Allows software to sense that a voltage is applied to SPKVDD (through SPKVDD_ POWERED net driving MAXQ2000) |
+| JU42 | Open | Disconnects Q1 for accurate SPKVDD supply current measurement |
 
 ## Master Clock Selection
 
@@ -398,12 +398,12 @@ Jumpers JU13 and JU19 provide access to the digital audio interfaces on the devi
 
 ## Table 2. Clock Sources (JU12)
 
-| SHUNT POSITION   | CLOCK SOURCE                   |
-|------------------|--------------------------------|
-| 1-2              | Disabled                       |
-| 1-3              | CS8427 recovered master clock  |
-| 1-4              | 13MHz oscillator               |
-| 1-5*             | PCM2707 recovered master clock |
+| SHUNT POSITION | CLOCK SOURCE |
+| - | - |
+| 1-2 | Disabled |
+| 1-3 | CS8427 recovered master clock |
+| 1-4 | 13MHz oscillator |
+| 1-5* | PCM2707 recovered master clock |
 
 <!-- image -->
 
@@ -425,16 +425,16 @@ To enable microphone detection on MIC1, install a shunt on JU30.
 
 Table 3. Digital Audio Interface (JU13, JU19)
 
-| JUMPER   | POSITION 1   | POSITION 2       | POSITION 3          |
-|----------|--------------|------------------|---------------------|
-| JU13     | GND          | BCLKS1 (device)  | BCLK (I 2 S1)       |
-| JU13     | GND          | LRCLKS1 (device) | LRCLK (I 2 S1)      |
-| JU13     | GND          | SDINS1 (device)  | DAC Input (I 2 S1)  |
-| JU13     | GND          | SDOUTS1 (device) | ADC Output (I 2 S1) |
-| JU19     | GND          | BCLKS2 (device)  | BCLK (I 2 S2)       |
-| JU19     | GND          | LRCLKS2 (device) | LRCLK (I 2 S2)      |
-| JU19     | GND          | SDINS2 (device)  | DAC Input (I 2 S2)  |
-| JU19     | GND          | SDOUTS2 (device) | ADC Output (I 2 S2) |
+| JUMPER | POSITION 1 | POSITION 2 | POSITION 3 |
+| - | - | - | - |
+| JU13 | GND | BCLKS1 (device) | BCLK (I 2 S1) |
+| JU13 | GND | LRCLKS1 (device) | LRCLK (I 2 S1) |
+| JU13 | GND | SDINS1 (device) | DAC Input (I 2 S1) |
+| JU13 | GND | SDOUTS1 (device) | ADC Output (I 2 S1) |
+| JU19 | GND | BCLKS2 (device) | BCLK (I 2 S2) |
+| JU19 | GND | LRCLKS2 (device) | LRCLK (I 2 S2) |
+| JU19 | GND | SDINS2 (device) | DAC Input (I 2 S2) |
+| JU19 | GND | SDOUTS2 (device) | ADC Output (I 2 S2) |
 
 Note:
 
@@ -564,8 +564,8 @@ Figure 12. MAX9888 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

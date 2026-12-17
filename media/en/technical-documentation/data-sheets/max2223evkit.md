@@ -97,73 +97,73 @@ A good PCB is an essential part of an RF circuit design. The  EV  kit  PCB  can 
 
 ## Component Suppliers
 
-| SUPPLIER                  | WEBSITE                    |
-|---------------------------|----------------------------|
-| Murata Mfg. Co., Ltd.     | www.murata.com             |
-| Kemet Electronics Pvt Ltd | www.kemet.com              |
-| Citizen America Corp.     | www.citizencrystal.com     |
-| Keystone Electronics Corp | www.keyelco.com            |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Mfg. Co., Ltd. | www.murata.com |
+| Kemet Electronics Pvt Ltd | www.kemet.com |
+| Citizen America Corp. | www.citizencrystal.com |
+| Keystone Electronics Corp | www.keyelco.com |
 | Sullins Electronics Corp. | www.sullinselectronics.com |
-| Maxim Integrated          | www.maximintegrated.com    |
+| Maxim Integrated | www.maximintegrated.com |
 
 beneath the exposed paddle and between RF traces to minimize  undesired  RF  coupling.  To  minimize  coupling between different sections of the IC, each VCC pin must have a bypass capacitor with low impedance to the closest ground at the frequency of interest. Do not share ground vias  among  multiple  connections  to  the  PCB  ground plane. Refer to the Layout Considerations section of the MAX2223 IC data sheet for more information
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2223EVKIT# | EV Kit |
 
 # Denotes RoHS-compliant.
 
 ## MAX2223 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                    | DNI/DNP   |   QTY | MFG PART #                                                                                                              | MANUFACTURER                                 | VALUE                     | DESCRIPTION                                                                                                             | COMMENTS                  |
-|--------|----------------------------|-----------|-------|-------------------------------------------------------------------------------------------------------------------------|----------------------------------------------|---------------------------|-------------------------------------------------------------------------------------------------------------------------|---------------------------|
-|      1 | 5V, EXT_GC                 | -         |     2 | 5005 KEYSTONE                                                                                                           | 5005 KEYSTONE                                | N/A                       | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;    |                           |
-|      2 | C1                         | -         |     1 | C1005C0G1H330J050BA; GRM1555C1H330JA01                                                                                  | TDK;MURATA                                   | 33PF                      | CAPACITOR; SMT; 0402; CERAMIC; 33pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC                                |                           |
-|      3 | C2                         | -         |     1 | C0402X7R500-222KNE; GRM155R71H222KA01                                                                                   | VENKEL LTD.;MURATA                           | 2200PF                    | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                             |                           |
-|      4 | C3                         | -         |     1 | C0402C333K4RAC                                                                                                          | KEMET                                        | 0.033UF                   | CAPACITOR; SMT; 0402; CERAMIC; 0.033uF; 16V; 10%; X7R; -55degC to + 125degC; 0 +/-15% degC                              |                           |
-|      5 | C4                         | -         |     1 | ECJ-0EB1H101K; CC0402KRX7R9BB101                                                                                        | PANASONIC;YAGEO PHYCOMP                      | 100PF                     | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=10%; MODEL=ECJ SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R            |                           |
-|      6 | C5, C12, C19, C21, C25     | -         |     5 | CGA2B3X7R1H104K050BB; C1005X7R1H104K050BB; GRM155R71H104KE14; GCM155R71H104KE02; C1005X7R1H104K050BE; UMK105B7104KV-FR; | TDK;TDK;MURATA;MURATA; TDK;TAIYO YUDEN;TDK   | 0.1UF                     | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                              |                           |
-|      7 | C6, C22                    | -         |     2 | GRM155R60J106ME44; GRM155R60J106ME47; C1005X5R0J106M050BC; CL05A106MQ5NUN; C0402C106M9PAC                               | MURATA;MURATA;TDK; SAMSUNG ELECTRONICS;KEMET | 10UF                      | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                               |                           |
-|      8 | C8-C11, C13, C14, C16, C26 | -         |     8 | GRM155R71H102JA01                                                                                                       | MURATA                                       | 1000PF                    | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=5%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R            |                           |
-|      9 | C15, C18                   | -         |     2 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55                                                                  | TDK;MURATA;MURATA                            | 0.047UF                   | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC                                    |                           |
-|     10 | C23, C24                   | -         |     2 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN                                                  | KEMET;MURATA;TDK; SAMSUNG ELECTRONIC         | 0.01UF                    | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                             |                           |
-|     11 | C34-C37                    | -         |     4 | C1005X7R1H473K; CGA2B3X7R1H473K050BB; GCM155R71H473KE02                                                                 | TDK;TDK;MURATA                               | 0.047UF                   | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                    |                           |
-|     12 | CPOUT                      | -         |     1 | 5000                                                                                                                    | KEYSTONE                                     | N/A                       | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |                           |
-|     13 | GND, GND2, TP1             | -         |     3 | 5011                                                                                                                    | KEYSTONE                                     | N/A                       | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |                           |
-|     14 | IOUT+, IOUT-, QOUT+, QOUT- | -         |     4 | 142-0701-201                                                                                                            | JOHNSON COMPONENTS                           | 142-0701-201              | CONNECTOR; FEMALE THREADED; THROUGH HOLE; SMA; STRAIGHT THROUGH; 5PINS                                                  |                           |
-|     15 | J1-J3, VCO                 | -         |     4 | PEC02SAAN                                                                                                               | SULLINS                                      | PEC02SAAN                 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                               |                           |
-|     16 | J5                         | -         |     1 | PBC03SAAN                                                                                                               | SULLINS                                      | PBC03SAAN                 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; - 65 DEGC TO +125 DEGC                                       |                           |
-|     17 | MH1-MH4                    | -         |     4 | 9032                                                                                                                    | KEYSTONE                                     |                           | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                          |                           |
-|     18 | R1                         | -         |     1 | VISHAY DALE                                                                                                             | VISHAY DALE                                  | RESISTOR; 0402; 43.2 OHM; | RESISTOR; 0402; 43.2 OHM;                                                                                               | RESISTOR; 0402; 43.2 OHM; |
-|        |                            |           |       | CRCW040243R2FK                                                                                                          |                                              | 43.2                      | 1%; 100PPM; 0.0625W; THICK FILM                                                                                         |                           |
-|     19 | R2                         | -         |     1 | CRCW040286R6FK                                                                                                          | VISHAY DALE                                  |                           | 86.6 RESISTOR; 0402; 86.6 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                                          |                           |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 5V, EXT_GC | - | 2 | 5005 KEYSTONE | 5005 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 2 | C1 | - | 1 | C1005C0G1H330J050BA; GRM1555C1H330JA01 | TDK;MURATA | 33PF | CAPACITOR; SMT; 0402; CERAMIC; 33pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC |  |
+| 3 | C2 | - | 1 | C0402X7R500-222KNE; GRM155R71H222KA01 | VENKEL LTD.;MURATA | 2200PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 2200PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 4 | C3 | - | 1 | C0402C333K4RAC | KEMET | 0.033UF | CAPACITOR; SMT; 0402; CERAMIC; 0.033uF; 16V; 10%; X7R; -55degC to + 125degC; 0 +/-15% degC |  |
+| 5 | C4 | - | 1 | ECJ-0EB1H101K; CC0402KRX7R9BB101 | PANASONIC;YAGEO PHYCOMP | 100PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=10%; MODEL=ECJ SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 6 | C5, C12, C19, C21, C25 | - | 5 | CGA2B3X7R1H104K050BB; C1005X7R1H104K050BB; GRM155R71H104KE14; GCM155R71H104KE02; C1005X7R1H104K050BE; UMK105B7104KV-FR; | TDK;TDK;MURATA;MURATA; TDK;TAIYO YUDEN;TDK | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 7 | C6, C22 | - | 2 | GRM155R60J106ME44; GRM155R60J106ME47; C1005X5R0J106M050BC; CL05A106MQ5NUN; C0402C106M9PAC | MURATA;MURATA;TDK; SAMSUNG ELECTRONICS;KEMET | 10UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 8 | C8-C11, C13, C14, C16, C26 | - | 8 | GRM155R71H102JA01 | MURATA | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=5%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 9 | C15, C18 | - | 2 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55 | TDK;MURATA;MURATA | 0.047UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC |  |
+| 10 | C23, C24 | - | 2 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN | KEMET;MURATA;TDK; SAMSUNG ELECTRONIC | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 11 | C34-C37 | - | 4 | C1005X7R1H473K; CGA2B3X7R1H473K050BB; GCM155R71H473KE02 | TDK;TDK;MURATA | 0.047UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 12 | CPOUT | - | 1 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 13 | GND, GND2, TP1 | - | 3 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 14 | IOUT+, IOUT-, QOUT+, QOUT- | - | 4 | 142-0701-201 | JOHNSON COMPONENTS | 142-0701-201 | CONNECTOR; FEMALE THREADED; THROUGH HOLE; SMA; STRAIGHT THROUGH; 5PINS |  |
+| 15 | J1-J3, VCO | - | 4 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 16 | J5 | - | 1 | PBC03SAAN | SULLINS | PBC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; - 65 DEGC TO +125 DEGC |  |
+| 17 | MH1-MH4 | - | 4 | 9032 | KEYSTONE |  | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |  |
+| 18 | R1 | - | 1 | VISHAY DALE | VISHAY DALE | RESISTOR; 0402; 43.2 OHM; | RESISTOR; 0402; 43.2 OHM; | RESISTOR; 0402; 43.2 OHM; |
+|  |  |  |  | CRCW040243R2FK |  | 43.2 | 1%; 100PPM; 0.0625W; THICK FILM |  |
+| 19 | R2 | - | 1 | CRCW040286R6FK | VISHAY DALE |  | 86.6 RESISTOR; 0402; 86.6 OHM; 1%; 100PPM; 0.0625W; THICK FILM |  |
 
 ## MAX2223 EV Kit Bill of Materials (continued)
 
-| ITEM   | REF_DES                | DNI/DNP   |   QTY | MFG PART #                                    | MANUFACTURER                          | VALUE        | DESCRIPTION                                                                                                                                                                      | COMMENTS   |
-|--------|------------------------|-----------|-------|-----------------------------------------------|---------------------------------------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 21     | R4                     | -         |     1 | CRCW0402390RFK                                | VISHAY DALE                           | 390          | RESISTOR, 0402, 390 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                                                         |            |
-| 22     | R5, R10                | -         |     2 | CRCW04021K00FK; RC0402FR-071KL; MCR01MZPF1001 | VISHAY DALE;YAGEO PHICOMP; ROHMSEMI   | 1K           | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                                              |            |
-| 23     | R6, R7                 | -         |     2 | ERJ-2RKF4701                                  | PANASONIC                             | 4.7K         | RESISTOR; 0402; 4.7K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                          |            |
-| 24     | R8                     | -         |     1 | ERJ-2GE0R00                                   | PANASONIC                             |              | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                                           |            |
-| 25     | R9                     | -         |     1 | CRCW04021K50FK                                | VISHAY DALE                           | 1.5K         | RESISTOR, 0402, 1.5K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                                                        |            |
-| 26     | R11                    | -         |     1 | ERJ-2RKF1004                                  | PANASONIC                             | 1M           | RESISTOR; 0402; 1M OHM;1%; 100PPM; 0.10W; THICK FILM                                                                                                                             |            |
-| 27     | REF_IN, REF_OUT, RF_IN | -         |     3 | 142-0701-801                                  | JOHNSON COMPONENTS                    | 142-0701-801 | CONNECTOR; FEMALE; BOARDMOUNT; END LAUNCH JACK RECEPTACLE- ROUND CONTACT; STRAIGHT; 2PINS                                                                                        |            |
-| 28     | SU1-SU5                | -         |     5 | S1100-B;SX1100-B; STC02SYAN                   | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B     | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                          |            |
-| 29     | U1                     | -         |     1 | MAX2223ETI+                                   | MAXIM                                 | MAX2223ETI+  | EVKIT PART-IC; MAX2223ETI+; WG28 - COMPLETE DIRECT- CONVERSION L-BAND TUNER; TQFN28- EP; PACKAGE OUTLINE DRAWING: 21- 0140; PACKAGE CODE: T2855+3; PACKAGE LAND PATTERN: 90-0023 |            |
-| 30     | U2                     | -         |     1 | MAX32625PICO                                  | MAXIM                                 | MAX32625PICO | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARMCORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD;                                                                  |            |
-| 31     | U3                     | -         |     1 | MAX515ESA+                                    | MAXIM                                 | MAX515ESA+   | IC; DAC; 5V LOW-POWER VOLTAGE-OUTPUT SERIAL 10-BIT DIGITAL-TO-ANALOG CONVERTER; NSOIC8                                                                                           |            |
-| 32     | VCC                    | -         |     1 |                                               | 5010 KEYSTONE                         | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                                            |            |
-| 33     | Y1                     | -         |     1 | HCM49-27.000MABJ-UT                           | CITIZEN                               | 27MHZ        | CRYSTAL; SMT; 10PF; 27MHZ; +/-30PPM; +/-5PPM                                                                                                                                     |            |
-| 34     | PCB                    | -         |     1 | MAX2223                                       | MAXIM                                 | PCB          | PCB:MAX2223                                                                                                                                                                      |            |
-| 35     | KIT1                   | DNI       |     1 | MAX32625PICO                                  | MAXIM                                 | MAX32625PICO | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARMCORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD;                                                                  |            |
-| 36     | C17                    | DNP       |     0 | GRM155R71H102JA01                             | MURATA                                | 1000PF       | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=5%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                     |            |
-| 37     | C7, C20                | DNP       |     0 | N/A                                           | N/A                                   | OPEN         | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                                                                                         |            |
-| 38     | RL                     | DNP       |     0 | N/A                                           | N/A                                   | OPEN         | PACKAGE OUTLINE 0402 RESISTOR                                                                                                                                                    |            |
-| TOTAL  |                        |           |    72 |                                               |                                       |              |                                                                                                                                                                                  |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 21 | R4 | - | 1 | CRCW0402390RFK | VISHAY DALE | 390 | RESISTOR, 0402, 390 OHM, 1%, 100PPM, 0.0625W, THICK FILM |  |
+| 22 | R5, R10 | - | 2 | CRCW04021K00FK; RC0402FR-071KL; MCR01MZPF1001 | VISHAY DALE;YAGEO PHICOMP; ROHMSEMI | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| 23 | R6, R7 | - | 2 | ERJ-2RKF4701 | PANASONIC | 4.7K | RESISTOR; 0402; 4.7K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 24 | R8 | - | 1 | ERJ-2GE0R00 | PANASONIC |  | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |  |
+| 25 | R9 | - | 1 | CRCW04021K50FK | VISHAY DALE | 1.5K | RESISTOR, 0402, 1.5K OHM, 1%, 100PPM, 0.0625W, THICK FILM |  |
+| 26 | R11 | - | 1 | ERJ-2RKF1004 | PANASONIC | 1M | RESISTOR; 0402; 1M OHM;1%; 100PPM; 0.10W; THICK FILM |  |
+| 27 | REF_IN, REF_OUT, RF_IN | - | 3 | 142-0701-801 | JOHNSON COMPONENTS | 142-0701-801 | CONNECTOR; FEMALE; BOARDMOUNT; END LAUNCH JACK RECEPTACLE- ROUND CONTACT; STRAIGHT; 2PINS |  |
+| 28 | SU1-SU5 | - | 5 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 29 | U1 | - | 1 | MAX2223ETI+ | MAXIM | MAX2223ETI+ | EVKIT PART-IC; MAX2223ETI+; WG28 - COMPLETE DIRECT- CONVERSION L-BAND TUNER; TQFN28- EP; PACKAGE OUTLINE DRAWING: 21- 0140; PACKAGE CODE: T2855+3; PACKAGE LAND PATTERN: 90-0023 |  |
+| 30 | U2 | - | 1 | MAX32625PICO | MAXIM | MAX32625PICO | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARMCORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD; |  |
+| 31 | U3 | - | 1 | MAX515ESA+ | MAXIM | MAX515ESA+ | IC; DAC; 5V LOW-POWER VOLTAGE-OUTPUT SERIAL 10-BIT DIGITAL-TO-ANALOG CONVERTER; NSOIC8 |  |
+| 32 | VCC | - | 1 |  | 5010 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |  |
+| 33 | Y1 | - | 1 | HCM49-27.000MABJ-UT | CITIZEN | 27MHZ | CRYSTAL; SMT; 10PF; 27MHZ; +/-30PPM; +/-5PPM |  |
+| 34 | PCB | - | 1 | MAX2223 | MAXIM | PCB | PCB:MAX2223 |  |
+| 35 | KIT1 | DNI | 1 | MAX32625PICO | MAXIM | MAX32625PICO | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARMCORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD; |  |
+| 36 | C17 | DNP | 0 | GRM155R71H102JA01 | MURATA | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=5%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 37 | C7, C20 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |  |
+| 38 | RL | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 RESISTOR |  |
+| TOTAL |  |  | 72 |  |  |  |  |  |
 
 ## MAX2223 EV Kit Schematic
 
@@ -209,9 +209,9 @@ MAX2223 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

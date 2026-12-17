@@ -82,28 +82,28 @@ Headers J5, J6, and J9 can be configured to either drive one  or  both  MAX22202
 
 ## Table 1. Full Bridge PHASE, ENBL, and MODE Truth Table
 
-| PHASE   |   ENBL | MODE   | OUT1   | OUT2   | DESCRIPTION                                                                                         |
-|---------|--------|--------|--------|--------|-----------------------------------------------------------------------------------------------------|
-| 1       |      1 | X      | H      | L      | Forward (current from OUT1 to OUT2)                                                                 |
-| 0       |      1 | X      | L      | H      | Reverse (current from OUT2 to OUT1)                                                                 |
-| X       |      0 | 1      | L      | L      | Brake (slow decay)                                                                                  |
-| 1       |      0 | 0      | L      | H      | Fast-decay synchronous rectification (*) Sleep mode if following a longer than t SLEEP brake status |
-| 0       |      0 | 0      | H      | L      | Fast-decay synchronous rectification (*) Sleep mode if following a longer than t SLEEP brake status |
+| PHASE | ENBL | MODE | OUT1 | OUT2 | DESCRIPTION |
+| - | - | - | - | - | - |
+| 1 | 1 | X | H | L | Forward (current from OUT1 to OUT2) |
+| 0 | 1 | X | L | H | Reverse (current from OUT2 to OUT1) |
+| X | 0 | 1 | L | L | Brake (slow decay) |
+| 1 | 0 | 0 | L | H | Fast-decay synchronous rectification (*) Sleep mode if following a longer than t SLEEP brake status |
+| 0 | 0 | 0 | H | L | Fast-decay synchronous rectification (*) Sleep mode if following a longer than t SLEEP brake status |
 
 ## Table 2. On-Board PWM Configuration Table (Default Configuration)
 
-| HEADER   | OUT2                 | DESCRIPTION                                               |
-|----------|----------------------|-----------------------------------------------------------|
-| J5       | 1-2                  | MAX22202 input PH connected to +3.3V                      |
-| J5       | 2-3*                 | MAX22202 input PH connected to GND                        |
-| J6       | J6 pin 1 to J5 pin 2 | On-board PWM signal connected to the MAX22202 input PH    |
-| J6       | J6 pin 1 to J5 pin 2 | On-board PWM signal connected to the MAX22202 input EN    |
-| J9       | 1-2                  | MAX22202 input EN connected to +3.3V                      |
-| J9       | 2-3*                 | MAX22202 input EN connected to GND                        |
-| J8       | 1-2                  | User customizable PWM frequency with the population of C4 |
-| J8       | 2-3*                 | Selects the default PWM frequency of 16.5kHz              |
-| J7       | 1-2                  | MAX22202 input MODE connected to +3.3V                    |
-| J7       | 2-3*                 | MAX22202 input MODE connected to GND                      |
+| HEADER | OUT2 | DESCRIPTION |
+| - | - | - |
+| J5 | 1-2 | MAX22202 input PH connected to +3.3V |
+| J5 | 2-3* | MAX22202 input PH connected to GND |
+| J6 | J6 pin 1 to J5 pin 2 | On-board PWM signal connected to the MAX22202 input PH |
+| J6 | J6 pin 1 to J5 pin 2 | On-board PWM signal connected to the MAX22202 input EN |
+| J9 | 1-2 | MAX22202 input EN connected to +3.3V |
+| J9 | 2-3* | MAX22202 input EN connected to GND |
+| J8 | 1-2 | User customizable PWM frequency with the population of C4 |
+| J8 | 2-3* | Selects the default PWM frequency of 16.5kHz |
+| J7 | 1-2 | MAX22202 input MODE connected to +3.3V |
+| J7 | 2-3* | MAX22202 input MODE connected to GND |
 
 *Default shunt position.
 
@@ -141,50 +141,50 @@ Figure 4. PWM Signal Measured at Test Point TP3 with a 95% Duty Cycle
 
 #Denotes RoHS compliance.
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX22202EVKIT# | EV Kit |
 
 ## MAX22202 EV Kit Bill of Materials
 
-| ITEM   | REF_DES          | DNI/DNP   | QTY             | MFG PART #                                                                           | MANUFACTURER                                 | VALUE               | DESCRIPTION                                                                                                              |
-|--------|------------------|-----------|-----------------|--------------------------------------------------------------------------------------|----------------------------------------------|---------------------|--------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1               | -         | 1               | UMK107BJ105KA;C1608X5R1H105K080AB; CL10A105KB8NNN;GRM188R61H105KAAL; UMK107ABJ105KAH | TAIYO YUDEN;TDK;SAMSUNG; MURATA;TAIYO YUDEN  | 1UF                 | CAP; SMT (0603); 1UF; 10%; 50V; X5R; CERAMIC                                                                             |
-| 2      | C2               | -         | 1               | C0402C105K8PAC;CC0402KRX5R6BB105                                                     | KEMET;YAGEO                                  | 1UF                 | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC                                                                             |
-| 3      | C3, C6, C10      | -         | 3               | C1608C0G1H103J080AA; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01                         | TDK;TDK;MURATA                               | 0.01UF              | CAP; SMT (0603); 0.01UF; 5%; 50V; C0G; CERAMIC                                                                           |
-| 4      | C5               | -         | 1               | C0603C104J4RAC;X7R0603CTTD104J; GRM188R71C104JA01;0603YC104JAT2A                     | KEMET; KOA SPEER ELECTRONICS INC; MURATA;AVX | 0.1UF               | CAP; SMT (0603); 0.1UF; 5%; 16V; X7R; CERAMIC;                                                                           |
-| 5      | C7               | -         | 1               | GRM1885C1E102JA01                                                                    | MURATA                                       | 0.001UF             | CAP; SMT (0603); 0.001UF; 5%; 25V; C0G; CERAMIC                                                                          |
-| 6      | C8               | -         | 1               | C1608X5R1H104K080AA                                                                  | TDK                                          | 0.1UF               | CAP; SMT (0603); 0.1UF; 10%; 50V; X5R; CERAMIC                                                                           |
-| 7      | C9               | -         | 1               | C1608X5R1E225K;TMK107ABJ225KA; TMK107BJ225KA;GRM188R61E225KA12                       | TDK;TAIYO YUDEN; TAIYO YUDEN;MURATA          | 2.2UF               | CAP; SMT (0603); 2.2UF; 10%; 25V; X5R; CERAMIC                                                                           |
-| 8      | C11              | -         | 1               | EEE-FK1H470P                                                                         | PANASONIC                                    | 47UF                | CAP; SMT (CASE_E); 47UF; 20%; 50V; ALUMINUM-ELECTROLYTIC                                                                 |
-| 9      | C12              | -         | 1               | C0805C104J1RAC;08051C104JAT2A; GCM21BR72A104JA37                                     | KEMET;AVX;MURATA                             | 0.1UF               | CAP; SMT (0805); 0.1UF; 5%; 100V; X7R; CERAMIC                                                                           |
-| 10     | D1, D2           | -         | 2               | SML-P11UTT86R                                                                        | ROHM SEMICONDUCTOR                           | SML-P11UTT86R       | DIODE; LED; RED CLEAR; PICOLED; SMT; VF=1.8V; IF=0.001A                                                                  |
-| 11     | J1, J4           | -         | 2               | 1727010                                                                              | PHOENIX CONTACT                              | 1727010             | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 2PINS                                                |
-| 12     | J3               | -         | 1               | PCC02SAAN                                                                            | SULLINS                                      | PCC02SAAN           | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                 |
-| 13     | J5, J7-J9        | -         | 4               | PCC03SAAN                                                                            | SULLINS                                      | PCC03SAAN           | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                 |
-| 14     | J6               | -         | 1               | PEC01SAAN                                                                            | SULLINS ELECTRONICS CORP                     | PEC01SAAN           | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 1PIN                                                                 |
-| 15     | R1               | -         | 1               | CRCW06031K40FK                                                                       | VISHAY DALE                                  | 1.4K                | RES; SMT (0603); 1.4K; 1%; +/-100PPM/DEGC; 0.1000W                                                                       |
-| 16     | R2               | -         | 1               | MCT06030E2501B                                                                       | VISHAY DALE                                  | 2.5K                | RES; SMT (0603); 2.5K; 0.10%; +/-15PPM/DEGC; 0.1000W                                                                     |
-| 17     | R4               | -         | 1               | 3386P-1-104TLF                                                                       | BOURNS                                       | 100K                | RES; THROUGH HOLE-RADIAL LEAD; 100K; 10%; +/-100PPM/DEGC; 0.5W                                                           |
-| 18     | R5, R9           | -         | 2               | TNPW060315K0BE;ERA-3AEB153                                                           | VISHAY DALE;PANASONIC                        | 15K                 | RES; SMT (0603); 15K; 0.10%; +/-25PPM/DEGK; 0.1000W                                                                      |
-| 19     | R8               | -         | 1               | 3386P-1-204TLF                                                                       | BOURNS                                       | 200K                | RES; THROUGH HOLE-RADIAL LEAD; 200K; 10%; +/-100PPM/DEGC; 0.5W                                                           |
-| 20     | R10              | -         | 1               | CRCW08056K80FK                                                                       | VISHAY DALE                                  | 6.8K                | RES; SMT (0805); 6.8K; 1%; +/-100PPM/DEGC; 0.1250W                                                                       |
-| 21     | R11              | -         | 1               | CRCW0603187RFK;ERJ-3EKF1870                                                          | VISHAY DALE;PANASONIC                        |                     | 187 RES; SMT (0603); 187; 1%; +/-100PPM/DEGC; 0.1000W                                                                    |
-| 22     | R12              | -         | 1               | TNPW06031K50BE;ERA-3YEB152V                                                          | VISHAY DALE;PANASONIC                        | 1.5K                | RES; SMT (0603); 1.5K; 0.10%; +/-25PPM/DEGK; 0.1000W                                                                     |
-| 23     | R13              | -         | 1               | 3386P-1-503TLF                                                                       | BOURNS                                       | 50K                 | RES; THROUGH HOLE-RADIAL LEAD; 50K; 10%; +/-100PPM/DEGC; 0.5W                                                            |
-| 24     | R15              | -         | 1               | CRCW06030000Z0                                                                       | VISHAY DALE                                  | 0                   | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                                              |
-| 25     | TP1-TP9          | -         | 9               | 5014                                                                                 | KEYSTONE                                     | N/A                 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 26     | TP10, TP13       | -         | 2               |                                                                                      | 5010 KEYSTONE                                | N/A                 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                    |
-| 27     | TP11, TP12, TP14 | -         | 3               | 5011                                                                                 | KEYSTONE                                     | N/A                 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| 28     | U1               | -         | 1               | MAX22202ATC+                                                                         | MAXIM                                        | MAX22202ATC+        | IC; DRV; 36V BRUSHED MOTOR DRIVER WITH INTEGRATED CURRENT SENSE; TDFN12-EP                                               |
-| 29     | U2               | -         | 1               | MAX15006AATT+                                                                        | MAXIM                                        | MAX15006AATT+       | IC; VREG; ULTRA-LOW QUIESCENT-CURRENT LINEAR REGULATOR; TDFN6-EP 3X3                                                     |
-| 30 31  | U3 PCB           | - -       | 1 ICM7556ISD+ 1 |                                                                                      | MAXIM                                        | ICM7556ISD+ IC; PCB | TIMR; GENERAL PURPOSE TIMER; NSOIC14 150MIL                                                                              |
-|        |                  |           |                 | MAX22202                                                                             | MAXIM                                        |                     | PCB:MAX22202                                                                                                             |
-| 32     | C4               | DNP       | 0               | N/A                                                                                  | N/A                                          | OPEN                | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                 |
-| 33     | R3               | DNP       | 0               | N/A                                                                                  | N/A                                          | N/A                 | RESISTOR; 0603 PACKAGE; GENERIC                                                                                          |
-| 34     | R6               | DNP       | 0               | TNPW060315K0BE;ERA-3AEB153 CRCW06031K40FK                                            | VISHAY DALE;PANASONIC                        | 15K                 | RES; SMT (0603); 15K; 0.10%; +/-25PPM/DEGK; 0.1000W RES; SMT (0603); 1.4K; 1%; +/-100PPM/DEGC; 0.1000W                   |
-| 35 36  | R7               | DNP       | 0               |                                                                                      | VISHAY DALE                                  | 1.4K                |                                                                                                                          |
-| TOTAL  | R14, R16         | DNP       | 0 50            | CRCW06030000Z0                                                                       | VISHAY DALE                                  |                     | 0 RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                                            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | UMK107BJ105KA;C1608X5R1H105K080AB; CL10A105KB8NNN;GRM188R61H105KAAL; UMK107ABJ105KAH | TAIYO YUDEN;TDK;SAMSUNG; MURATA;TAIYO YUDEN | 1UF | CAP; SMT (0603); 1UF; 10%; 50V; X5R; CERAMIC |
+| 2 | C2 | - | 1 | C0402C105K8PAC;CC0402KRX5R6BB105 | KEMET;YAGEO | 1UF | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC |
+| 3 | C3, C6, C10 | - | 3 | C1608C0G1H103J080AA; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK;TDK;MURATA | 0.01UF | CAP; SMT (0603); 0.01UF; 5%; 50V; C0G; CERAMIC |
+| 4 | C5 | - | 1 | C0603C104J4RAC;X7R0603CTTD104J; GRM188R71C104JA01;0603YC104JAT2A | KEMET; KOA SPEER ELECTRONICS INC; MURATA;AVX | 0.1UF | CAP; SMT (0603); 0.1UF; 5%; 16V; X7R; CERAMIC; |
+| 5 | C7 | - | 1 | GRM1885C1E102JA01 | MURATA | 0.001UF | CAP; SMT (0603); 0.001UF; 5%; 25V; C0G; CERAMIC |
+| 6 | C8 | - | 1 | C1608X5R1H104K080AA | TDK | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 50V; X5R; CERAMIC |
+| 7 | C9 | - | 1 | C1608X5R1E225K;TMK107ABJ225KA; TMK107BJ225KA;GRM188R61E225KA12 | TDK;TAIYO YUDEN; TAIYO YUDEN;MURATA | 2.2UF | CAP; SMT (0603); 2.2UF; 10%; 25V; X5R; CERAMIC |
+| 8 | C11 | - | 1 | EEE-FK1H470P | PANASONIC | 47UF | CAP; SMT (CASE_E); 47UF; 20%; 50V; ALUMINUM-ELECTROLYTIC |
+| 9 | C12 | - | 1 | C0805C104J1RAC;08051C104JAT2A; GCM21BR72A104JA37 | KEMET;AVX;MURATA | 0.1UF | CAP; SMT (0805); 0.1UF; 5%; 100V; X7R; CERAMIC |
+| 10 | D1, D2 | - | 2 | SML-P11UTT86R | ROHM SEMICONDUCTOR | SML-P11UTT86R | DIODE; LED; RED CLEAR; PICOLED; SMT; VF=1.8V; IF=0.001A |
+| 11 | J1, J4 | - | 2 | 1727010 | PHOENIX CONTACT | 1727010 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 2PINS |
+| 12 | J3 | - | 1 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 13 | J5, J7-J9 | - | 4 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 14 | J6 | - | 1 | PEC01SAAN | SULLINS ELECTRONICS CORP | PEC01SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 1PIN |
+| 15 | R1 | - | 1 | CRCW06031K40FK | VISHAY DALE | 1.4K | RES; SMT (0603); 1.4K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 16 | R2 | - | 1 | MCT06030E2501B | VISHAY DALE | 2.5K | RES; SMT (0603); 2.5K; 0.10%; +/-15PPM/DEGC; 0.1000W |
+| 17 | R4 | - | 1 | 3386P-1-104TLF | BOURNS | 100K | RES; THROUGH HOLE-RADIAL LEAD; 100K; 10%; +/-100PPM/DEGC; 0.5W |
+| 18 | R5, R9 | - | 2 | TNPW060315K0BE;ERA-3AEB153 | VISHAY DALE;PANASONIC | 15K | RES; SMT (0603); 15K; 0.10%; +/-25PPM/DEGK; 0.1000W |
+| 19 | R8 | - | 1 | 3386P-1-204TLF | BOURNS | 200K | RES; THROUGH HOLE-RADIAL LEAD; 200K; 10%; +/-100PPM/DEGC; 0.5W |
+| 20 | R10 | - | 1 | CRCW08056K80FK | VISHAY DALE | 6.8K | RES; SMT (0805); 6.8K; 1%; +/-100PPM/DEGC; 0.1250W |
+| 21 | R11 | - | 1 | CRCW0603187RFK;ERJ-3EKF1870 | VISHAY DALE;PANASONIC |  | 187 RES; SMT (0603); 187; 1%; +/-100PPM/DEGC; 0.1000W |
+| 22 | R12 | - | 1 | TNPW06031K50BE;ERA-3YEB152V | VISHAY DALE;PANASONIC | 1.5K | RES; SMT (0603); 1.5K; 0.10%; +/-25PPM/DEGK; 0.1000W |
+| 23 | R13 | - | 1 | 3386P-1-503TLF | BOURNS | 50K | RES; THROUGH HOLE-RADIAL LEAD; 50K; 10%; +/-100PPM/DEGC; 0.5W |
+| 24 | R15 | - | 1 | CRCW06030000Z0 | VISHAY DALE | 0 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
+| 25 | TP1-TP9 | - | 9 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 26 | TP10, TP13 | - | 2 |  | 5010 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 27 | TP11, TP12, TP14 | - | 3 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 28 | U1 | - | 1 | MAX22202ATC+ | MAXIM | MAX22202ATC+ | IC; DRV; 36V BRUSHED MOTOR DRIVER WITH INTEGRATED CURRENT SENSE; TDFN12-EP |
+| 29 | U2 | - | 1 | MAX15006AATT+ | MAXIM | MAX15006AATT+ | IC; VREG; ULTRA-LOW QUIESCENT-CURRENT LINEAR REGULATOR; TDFN6-EP 3X3 |
+| 30 31 | U3 PCB | - - | 1 ICM7556ISD+ 1 |  | MAXIM | ICM7556ISD+ IC; PCB | TIMR; GENERAL PURPOSE TIMER; NSOIC14 150MIL |
+|  |  |  |  | MAX22202 | MAXIM |  | PCB:MAX22202 |
+| 32 | C4 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 33 | R3 | DNP | 0 | N/A | N/A | N/A | RESISTOR; 0603 PACKAGE; GENERIC |
+| 34 | R6 | DNP | 0 | TNPW060315K0BE;ERA-3AEB153 CRCW06031K40FK | VISHAY DALE;PANASONIC | 15K | RES; SMT (0603); 15K; 0.10%; +/-25PPM/DEGK; 0.1000W RES; SMT (0603); 1.4K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 35 36 | R7 | DNP | 0 |  | VISHAY DALE | 1.4K |  |
+| TOTAL | R14, R16 | DNP | 0 50 | CRCW06030000Z0 | VISHAY DALE |  | 0 RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
 
 Evaluates: MAX22202
 
@@ -236,9 +236,9 @@ MAX22202 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/23            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/23 | Initial release | - |
 
 <!-- image -->
 

@@ -5,24 +5,24 @@ The MAX3271 evaluation kit (EV kit) allows complete evaluation of the MAX3271 tr
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3271 when contacting these component suppliers.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                     |
-|----------------|-------|-------------------------------------------------------------------------------------------------|
-| C1, C5, C6, C8 |     4 | 0.01µF ± 10% ceramic capacitors (0402) Murata GRM36X7R103K016A                                  |
-| C2-C4, C9, C10 |     5 | 0.1µF ± 10% ceramic capacitors (0402) Murata GRM36X5R104K010AD                                  |
-| C7             |     1 | 10µF ± 10% tantalum capacitor AVX TAJC106K010R                                                  |
-| C11            |     1 | 100pF ± 10% ceramic capacitor (0402) Murata GRM36X7R102K050AD                                   |
-| J1-J3, J6, J7  |     5 | SMA connectors (edge-mount, round contact) Note: Cut center pin to approximately 1/16in length. |
-| JU1            |     1 | 1 × 2-pin header (0.1in centers)                                                                |
-| L1             |     1 | 56nH inductor Coilcraft 0805HS-560XKBC                                                          |
-| L2, L3         |     2 | 0 Ω resistors                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5, C6, C8 | 4 | 0.01µF ± 10% ceramic capacitors (0402) Murata GRM36X7R103K016A |
+| C2-C4, C9, C10 | 5 | 0.1µF ± 10% ceramic capacitors (0402) Murata GRM36X5R104K010AD |
+| C7 | 1 | 10µF ± 10% tantalum capacitor AVX TAJC106K010R |
+| C11 | 1 | 100pF ± 10% ceramic capacitor (0402) Murata GRM36X7R102K050AD |
+| J1-J3, J6, J7 | 5 | SMA connectors (edge-mount, round contact) Note: Cut center pin to approximately 1/16in length. |
+| JU1 | 1 | 1 × 2-pin header (0.1in centers) |
+| L1 | 1 | 56nH inductor Coilcraft 0805HS-560XKBC |
+| L2, L3 | 2 | 0 Ω resistors |
 
 <!-- image -->
 
@@ -34,23 +34,23 @@ Note: Please indicate that you are using the MAX3271 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE    |
-|--------------|----------------|---------------|
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
 | MAX3271EVKIT | -40°C to +85°C | Chip-On-Board |
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                             |
-|--------------------------|-------|---------------------------------------------------------|
-| R1A, R1B, R5A, R5B       |     4 | 499 Ω ± 1% resistors (0402)                             |
-| R3, R7                   |     2 | 4.99k Ω ± 1% resistors (0402)                           |
-| R4, R8                   |     2 | 49.9 Ω ± 1% resistors (0402)                            |
-| TP1, J4, J5              |     3 | Test points Digi-Key 5000K-ND                           |
-| U1                       |     1 | MAX3271E/D die                                          |
-| Outside Vendor to Supply |     0 | 1mil Au wire (8 bonds) American Fine Wire EL4-7 TS8 AW8 |
-| Outside Vendor to Supply |     0 | Epoxy, Ablefilm 84-1 LMI                                |
-| None                     |     1 | MAX3271 EV kit circuit board                            |
-| None                     |     1 | MAX3271 data sheet                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1A, R1B, R5A, R5B | 4 | 499 Ω ± 1% resistors (0402) |
+| R3, R7 | 2 | 4.99k Ω ± 1% resistors (0402) |
+| R4, R8 | 2 | 49.9 Ω ± 1% resistors (0402) |
+| TP1, J4, J5 | 3 | Test points Digi-Key 5000K-ND |
+| U1 | 1 | MAX3271E/D die |
+| Outside Vendor to Supply | 0 | 1mil Au wire (8 bonds) American Fine Wire EL4-7 TS8 AW8 |
+| Outside Vendor to Supply | 0 | Epoxy, Ablefilm 84-1 LMI |
+| None | 1 | MAX3271 EV kit circuit board |
+| None | 1 | MAX3271 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -98,10 +98,10 @@ Remove R1A and R1B before attempting noise measurements to minimize input capaci
 
 ## Adjustment and Control Descriptions (see Quick Start)
 
-| COMPONENT   | NAME              | FUNCTION                                             |
-|-------------|-------------------|------------------------------------------------------|
-| JU1         | OFFSET CORRECTION | Install a shunt on JU1 to disable offset correction. |
-| TP1         | DC CURRENT INPUT  | Apply DC current for photodiode emulation.           |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU1 | OFFSET CORRECTION | Install a shunt on JU1 to disable offset correction. |
+| TP1 | DC CURRENT INPUT | Apply DC current for photodiode emulation. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

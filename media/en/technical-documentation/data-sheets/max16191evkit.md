@@ -7,12 +7,12 @@ The MAX16191 evaluation kit (EV kit) is a fully tested and assembled circuit tha
 
 ## MAX16191 EV Kit Files
 
-| FILE                           | DESCRIPTION             |
-|--------------------------------|-------------------------|
-| max16191_evkit_a_Schematic     | EVKIT schematic         |
-| MAX16191_EVKIT_A_MARKETING_PCB | EVKIT PCB LAYOUT        |
-| build_bom_max16191_evkit_a     | EVKIT Bill of Materials |
-| max16191_evkit_a_odb           | EVKIT ODB               |
+| FILE | DESCRIPTION |
+| - | - |
+| max16191_evkit_a_Schematic | EVKIT schematic |
+| MAX16191_EVKIT_A_MARKETING_PCB | EVKIT PCB LAYOUT |
+| build_bom_max16191_evkit_a | EVKIT Bill of Materials |
+| max16191_evkit_a_odb | EVKIT ODB |
 
 ## MAX16191 EV Kit Board Photo
 
@@ -66,10 +66,10 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper, JP1, Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION               |
-|----------|------------------|---------------------------|
-| JP1      | 1-2*             | RST is pulled up to VDD.  |
-| JP1      | 2-3              | RST is pulled up to VEXT. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JP1 | 1-2* | RST is pulled up to VDD. |
+| JP1 | 2-3 | RST is pulled up to VEXT. |
 
 * Default Jumper Position
 
@@ -116,19 +116,19 @@ Figure 1. Undervoltage/Overvoltage Threshold Accuracy
 
 ## Component Suppliers
 
-| SUPPLIER                 | PHONE             | WEBSITE                     |
-|--------------------------|-------------------|-----------------------------|
-| TDK                      | +81 3 67 78 10 00 | www.tdk-electronics.tdk.com |
-| KEYSTONE                 | (516) 328-7500    | www.keyelco.com             |
-| WURTH ELECTRONICS INC    | +1 877 6902207    | www.we-ics.com              |
-| KEMET                    | +91-95131-45888   | www.kemet.com/en/us.html    |
-| AVX                      | +1 (864) 967-2150 | www.avx.com                 |
-| LITE-ON ELECTRONICS INC. | 0515-83368598     | www.liteon.com/en-us        |
-| SAMTEC                   | 1-800-726-8329    | www.samtec.com              |
-| VISHAY                   | 1-800-344-4539    | www.vishay.com              |
-| PANASONIC                | 0571-87257895     | www.panasonic.cn            |
-| BOURNS                   | +1 951-781-5500   | www.bourns.com              |
-| YAGEO                    | +886 2 6629 9999  | www.yageo.com/en/Home       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | +81 3 67 78 10 00 | www.tdk-electronics.tdk.com |
+| KEYSTONE | (516) 328-7500 | www.keyelco.com |
+| WURTH ELECTRONICS INC | +1 877 6902207 | www.we-ics.com |
+| KEMET | +91-95131-45888 | www.kemet.com/en/us.html |
+| AVX | +1 (864) 967-2150 | www.avx.com |
+| LITE-ON ELECTRONICS INC. | 0515-83368598 | www.liteon.com/en-us |
+| SAMTEC | 1-800-726-8329 | www.samtec.com |
+| VISHAY | 1-800-344-4539 | www.vishay.com |
+| PANASONIC | 0571-87257895 | www.panasonic.cn |
+| BOURNS | +1 951-781-5500 | www.bourns.com |
+| YAGEO | +886 2 6629 9999 | www.yageo.com/en/Home |
 
 Note:
 
@@ -136,8 +136,8 @@ Indicate that you are using the MAX16191 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16191EVKIT# | EV Kit |
 
 # Denotes RoHS compliance.
@@ -146,23 +146,23 @@ Indicate that you are using the MAX16191 when contacting these component supplie
 
 ## MAX16191 EV Kit Bill of Materials
 
-| ITEM                                                                                      | QTY                                                                                       | REF DES                                                                                   | VAR STATUS                                                                                | MAXINV                                                                                    | MFG PART #                                                                                        | MANUFACTURER                                                                              | VALUE                                                                                     | DESCRIPTION                                                                                                                                                                     | COMMENTS                                                                                  |
-|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| 1                                                                                         | 1                                                                                         | C1                                                                                        | Pref                                                                                      | 20-000U1-03                                                                               | 885012206071;C1608X7R1E104K080AA; C0603C104K3RAC;GRM188R71E104KA01; C1608X7R1E104K;06033C104KAT2A | WURTH ELECTRONICS INC;TDK;KEMET; MURATA;TDK;AVX                                           | 0.1UF                                                                                     | CAP; SMT (0603); 0.1UF; 10%; 25V; X7R; CERAMIC                                                                                                                                  |                                                                                           |
-| 2                                                                                         | 4                                                                                         | GND_TP, RST, VDD_TP, VMON_TP                                                              | Pref                                                                                      | EH111000004178                                                                            | 20-2137                                                                                           | VERO TECHNOLOGIES                                                                         | N/A                                                                                       | TEST POINT; PIN DIA=1.65MM; TOTAL LENGTH=7.5MM; BOARD HOLE=1.02; BLACK; PHOSPHOR BRONZE WIRE; RECOMMENDED FOR BOARD THICKNESS=1.6MM ;NOTE:PURCHASE DIRECT FROM THE MANUFACTURER |                                                                                           |
-| 3                                                                                         | 1                                                                                         | JP1                                                                                       | Pref                                                                                      | 01-PEC03SAAN3P-21                                                                         | PEC03SAAN                                                                                         | SULLINS                                                                                   | PEC03SAAN                                                                                 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                       |                                                                                           |
-| 4                                                                                         | 1                                                                                         | R1                                                                                        | Pref                                                                                      | 80-0100R-CA18                                                                             | RNCP0603FTD100R                                                                                   | STACKPOLE ELECTRONICS INC                                                                 | 100 RES; SMT (0603); 100; 1%; +/- 100PPM/DEGC; 0.1250W                                    | 100 RES; SMT (0603); 100; 1%; +/- 100PPM/DEGC; 0.1250W                                                                                                                          |                                                                                           |
-| 5                                                                                         | 1                                                                                         | R2                                                                                        | Pref                                                                                      | 80-0010K-53                                                                               | CRCW060310K0JN;ERJ-3GEYJ103                                                                       | VISHAY DALE;PANASONIC                                                                     | 10K                                                                                       | RES; SMT (0603); 10K; 5%; +/- 200PPM/DEGK; 0.1000W                                                                                                                              |                                                                                           |
-| 6                                                                                         | 1                                                                                         | SU1                                                                                       | Pref                                                                                      | 02-JMPFS1100B-00                                                                          | S1100-B;SX1100-B;STC02SYAN                                                                        | KYCON;KYCON;SULLINS ELECTRONICS CORP.                                                     | SX1100-B                                                                                  | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                         |                                                                                           |
-| 7                                                                                         | 1                                                                                         | U1                                                                                        | Pref                                                                                      | 00-SAMPLE-01                                                                              | MAX16191ATA00/VY+                                                                                 | MAXIM                                                                                     | MAX16191ATA00 /VY+                                                                        | EVKIT PART - IC; 0.3%; ACCURACY SUPERVISORY CIRCUIT; PACKAGE OUTLINE: 21-100341; PACKAGE LAND PATTERN: 90-100117; PACKAGE CODE: T822CY-2; TDFN8                                 |                                                                                           |
-| 8                                                                                         | 1                                                                                         | PCB                                                                                       | -                                                                                         | EPCB16191                                                                                 | MAX16191                                                                                          | MAXIM                                                                                     | PCB                                                                                       | PCB:MAX16191                                                                                                                                                                    | -                                                                                         |
-| TOTAL                                                                                     | 11                                                                                        |                                                                                           |                                                                                           |                                                                                           |                                                                                                   |                                                                                           |                                                                                           |                                                                                                                                                                                 |                                                                                           |
-| DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                              | DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                      | DO NOT PURCHASE(DNP)                                                                                                                                                            | DO NOT PURCHASE(DNP)                                                                      |
-| ITEM                                                                                      | QTY                                                                                       | REF DES                                                                                   | VAR STATUS                                                                                | MAXINV                                                                                    | MFG PART #                                                                                        | MANUFACTURER                                                                              | VALUE                                                                                     | DESCRIPTION                                                                                                                                                                     | COMMENTS                                                                                  |
-| TOTAL                                                                                     | 0                                                                                         |                                                                                           |                                                                                           |                                                                                           |                                                                                                   |                                                                                           |                                                                                           |                                                                                                                                                                                 |                                                                                           |
-| PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)         | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)                                                                                       | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) |
-| ITEM                                                                                      | QTY                                                                                       | REF DES                                                                                   | VAR STATUS                                                                                | MAXINV                                                                                    | MFG PART #                                                                                        | MANUFACTURER                                                                              | VALUE                                                                                     | DESCRIPTION                                                                                                                                                                     | COMMENTS                                                                                  |
-| TOTAL                                                                                     | 0                                                                                         |                                                                                           |                                                                                           |                                                                                           |                                                                                                   |                                                                                           |                                                                                           |                                                                                                                                                                                 |                                                                                           |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - | - |
+| 1 | 1 | C1 | Pref | 20-000U1-03 | 885012206071;C1608X7R1E104K080AA; C0603C104K3RAC;GRM188R71E104KA01; C1608X7R1E104K;06033C104KAT2A | WURTH ELECTRONICS INC;TDK;KEMET; MURATA;TDK;AVX | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 25V; X7R; CERAMIC |  |
+| 2 | 4 | GND_TP, RST, VDD_TP, VMON_TP | Pref | EH111000004178 | 20-2137 | VERO TECHNOLOGIES | N/A | TEST POINT; PIN DIA=1.65MM; TOTAL LENGTH=7.5MM; BOARD HOLE=1.02; BLACK; PHOSPHOR BRONZE WIRE; RECOMMENDED FOR BOARD THICKNESS=1.6MM ;NOTE:PURCHASE DIRECT FROM THE MANUFACTURER |  |
+| 3 | 1 | JP1 | Pref | 01-PEC03SAAN3P-21 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |  |
+| 4 | 1 | R1 | Pref | 80-0100R-CA18 | RNCP0603FTD100R | STACKPOLE ELECTRONICS INC | 100 RES; SMT (0603); 100; 1%; +/- 100PPM/DEGC; 0.1250W | 100 RES; SMT (0603); 100; 1%; +/- 100PPM/DEGC; 0.1250W |  |
+| 5 | 1 | R2 | Pref | 80-0010K-53 | CRCW060310K0JN;ERJ-3GEYJ103 | VISHAY DALE;PANASONIC | 10K | RES; SMT (0603); 10K; 5%; +/- 200PPM/DEGK; 0.1000W |  |
+| 6 | 1 | SU1 | Pref | 02-JMPFS1100B-00 | S1100-B;SX1100-B;STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 7 | 1 | U1 | Pref | 00-SAMPLE-01 | MAX16191ATA00/VY+ | MAXIM | MAX16191ATA00 /VY+ | EVKIT PART - IC; 0.3%; ACCURACY SUPERVISORY CIRCUIT; PACKAGE OUTLINE: 21-100341; PACKAGE LAND PATTERN: 90-100117; PACKAGE CODE: T822CY-2; TDFN8 |  |
+| 8 | 1 | PCB | - | EPCB16191 | MAX16191 | MAXIM | PCB | PCB:MAX16191 | - |
+| TOTAL | 11 |  |  |  |  |  |  |  |  |
+| DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| TOTAL | 0 |  |  |  |  |  |  |  |  |
+| PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| TOTAL | 0 |  |  |  |  |  |  |  |  |
 
 ## MAX16191 EV Kit Schematic Diagram
 
@@ -194,9 +194,9 @@ MAX16191 EV Kit PCB Layout--Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

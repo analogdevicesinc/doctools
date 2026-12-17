@@ -5,39 +5,39 @@ The MAX3804 DC-coupled evaluation kit (EV kit) simplifies  evaluation of the MAX
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3804EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## Component List
 
-| DESIGNATION                                 |   QTY | DESCRIPTION                                                        |
-|---------------------------------------------|-------|--------------------------------------------------------------------|
-| C1-C5                                       |     5 | 0.1µF ±10% ceramic capacitors (0402)                               |
-| C6                                          |     1 | 0.1µF ±10% ceramic capacitor (0603)                                |
-| C7-C10                                      |     4 | 33µF ±10% tantalum capacitors (case-B)                             |
-| J1-J4                                       |     4 | SMA connectors, tab contact                                        |
-| JP1, JP2, JP3                               |     3 | 2-pin headers, 0.1in centers                                       |
-| JPEQ1, JPEQ2, JPEQ3                         |     3 | 3-pin headers, 0.1in centers                                       |
-| R3                                          |     1 | 10k resistor (0402)                                                |
-| R4                                          |     1 | 12k resistor (0402)                                                |
-| R5                                          |     1 | 8k resistor (0402)                                                 |
-| GND, V CC , V CC1 , V CC2 , V EE , TP4, TP5 |     7 | Test points                                                        |
-| U1                                          |     1 | 12.5Gbps settable receive equalizer (16 TQFN) Maxim MAX3804ETE#G16 |
-| None                                        |     5 | Shunts                                                             |
-| None                                        |     1 | PCB: MAX3804 EV kit board#                                         |
-| None                                        |     1 | MAX3804 data sheet                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5 | 5 | 0.1µF ±10% ceramic capacitors (0402) |
+| C6 | 1 | 0.1µF ±10% ceramic capacitor (0603) |
+| C7-C10 | 4 | 33µF ±10% tantalum capacitors (case-B) |
+| J1-J4 | 4 | SMA connectors, tab contact |
+| JP1, JP2, JP3 | 3 | 2-pin headers, 0.1in centers |
+| JPEQ1, JPEQ2, JPEQ3 | 3 | 3-pin headers, 0.1in centers |
+| R3 | 1 | 10k resistor (0402) |
+| R4 | 1 | 12k resistor (0402) |
+| R5 | 1 | 8k resistor (0402) |
+| GND, V CC , V CC1 , V CC2 , V EE , TP4, TP5 | 7 | Test points |
+| U1 | 1 | 12.5Gbps settable receive equalizer (16 TQFN) Maxim MAX3804ETE#G16 |
+| None | 5 | Shunts |
+| None | 1 | PCB: MAX3804 EV kit board# |
+| None | 1 | MAX3804 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                      |
-|----------------------------------------|--------------|------------------------------|
-| AVX                                    | 803-946-0238 | www.avxcorp.com              |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX | 803-946-0238 | www.avxcorp.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata- northamerica.com |
-| Zetex Semiconductors                   | 631-543-7100 | www.zetex.com                |
+| Zetex Semiconductors | 631-543-7100 | www.zetex.com |
 
 <!-- image -->
 
@@ -60,16 +60,16 @@ Note: The MAX3804 EV kit is a DC-coupled evaluation board. Care must be taken to
 
 ## Table 1. Relationship Between Nominal Path Loss and FR-4 Microstrip Path Length
 
-|   JPEQ3 |   JPEQ2 |   JPEQ1 |   NOMINAL 6-mil FR-4 MICROSTRIP LENGTH (in) |
-|---------|---------|---------|---------------------------------------------|
-|       0 |       0 |       0 |                                           2 |
-|       0 |       0 |       1 |                                           6 |
-|       0 |       1 |       0 |                                          10 |
-|       0 |       1 |       1 |                                          14 |
-|       1 |       0 |       0 |                                          18 |
-|       1 |       0 |       1 |                                          22 |
-|       1 |       1 |       0 |                                          26 |
-|       1 |       1 |       1 |                                          30 |
+| JPEQ3 | JPEQ2 | JPEQ1 | NOMINAL 6-mil FR-4 MICROSTRIP LENGTH (in) |
+| - | - | - | - |
+| 0 | 0 | 0 | 2 |
+| 0 | 0 | 1 | 6 |
+| 0 | 1 | 0 | 10 |
+| 0 | 1 | 1 | 14 |
+| 1 | 0 | 0 | 18 |
+| 1 | 0 | 1 | 22 |
+| 1 | 1 | 0 | 26 |
+| 1 | 1 | 1 | 30 |
 
 Note: 0 refers to pins 2 and 3 shunted. 1 refers to pins 1 and 2 shunted.
 
@@ -81,11 +81,11 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Adjustment and Control Descriptions (see Quick Start)
 
-| COMPONENT   | NAME   | FUNCTION                                |
-|-------------|--------|-----------------------------------------|
-| JPEQ1       | EQ1    | Equalizer boost control logic input LSB |
-| JPEQ2       | EQ2    | Equalizer boost control logic input     |
-| JPEQ3       | EQ3    | Equalizer boost control logic input MSB |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JPEQ1 | EQ1 | Equalizer boost control logic input LSB |
+| JPEQ2 | EQ2 | Equalizer boost control logic input |
+| JPEQ3 | EQ3 | Equalizer boost control logic input MSB |
 
 ## Alternative Supply Configurations
 
@@ -153,12 +153,12 @@ Figure 6. MAX3804 PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                    | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------|-----------------|
-|                 0 | 4/03            | Initial release.                                               | -               |
-|                 1 | 2/09            | Changed the Ordering Information to include RoHS compliance.   | 1               |
-|                 1 | 2/09            | Updated the MAX3804 part number for U1 in the Component List . | 1               |
-|                 1 | 2/09            | Replaced figures 2 to 6.                                       | 3, 4, 5         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/03 | Initial release. | - |
+| 1 | 2/09 | Changed the Ordering Information to include RoHS compliance. | 1 |
+| 1 | 2/09 | Updated the MAX3804 part number for U1 in the Component List . | 1 |
+| 1 | 2/09 | Replaced figures 2 to 6. | 3, 4, 5 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

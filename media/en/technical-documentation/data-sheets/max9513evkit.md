@@ -11,11 +11,11 @@ The MAX9513 includes a SmartSleep feature that reduces the supply current when n
 
 The EV kit has two video input signals, one DC-coupled and one AC-coupled. The video output signals from the EV kit can be DC- or AC-coupled. The MAX9513 video input terminals have a 75 Ω termination resistor to ground and the output terminals have a 75 Ω back termination resistor. The EV kit operates from a single 2.7V to 3.6VDC power supply.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                 |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K or equivalent                              |
-| C4            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M or equivalent                               |
-| C5, C6        |     0 | Not installed, 220µF ±20%, 6.3V aluminum electrolytic capacitors (6.3mm x 6mm) SANYO 6CE220BS (recommended) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K or equivalent |
+| C4 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M or equivalent |
+| C5, C6 | 0 | Not installed, 220µF ±20%, 6.3V aluminum electrolytic capacitors (6.3mm x 6mm) SANYO 6CE220BS (recommended) |
 
 <!-- image -->
 
@@ -33,27 +33,27 @@ The EV kit has two video input signals, one DC-coupled and one AC-coupled. The v
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE               |
-|---------------|---------------|--------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9513EVKIT+ | 0°C to +70°C* | 16 TQFN-EP** (3mm x 3mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| J1-J6         |     6 | 75 Ω BNC PCB-mount jack connectors                                        |
-| JU1-JU4       |     4 | 3-pin headers                                                             |
-| R1-R6         |     6 | 75 Ω ±1% resistors (0603)                                                 |
-| U1            |     1 | Maxim CVBS video filter amplifier MAX9513ATE+ (16-pin TQFN-EP, 3mm x 3mm) |
-| -             |     4 | Shunts                                                                    |
-| -             |     1 | PCB: MAX9513 Evaluation Kit+                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1-J6 | 6 | 75 Ω BNC PCB-mount jack connectors |
+| JU1-JU4 | 4 | 3-pin headers |
+| R1-R6 | 6 | 75 Ω ±1% resistors (0603) |
+| U1 | 1 | Maxim CVBS video filter amplifier MAX9513ATE+ (16-pin TQFN-EP, 3mm x 3mm) |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX9513 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE        | WEBSITE               |
-|---------------------------|--------------|-----------------------|
-| SANYO North America Corp. | 619-661-6835 | www.sanyodevice.com   |
-| TDK Corp.                 | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| SANYO North America Corp. | 619-661-6835 | www.sanyodevice.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -109,10 +109,10 @@ Jumper JU1 controls the shutdown pin ( SHDN )  of  the MAX9513 IC. See Table 1 f
 
 ## Table 1. JU1 Jumper Selection ( SHDN )
 
-| SHUNT POSITION   | SHDN PIN CONNECTED TO   | EV KIT FUNCTION   |
-|------------------|-------------------------|-------------------|
-| 1-2*             | VDD                     | Enabled           |
-| 2-3              | GND                     | Shutdown mode     |
+| SHUNT POSITION | SHDN PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| 1-2* | VDD | Enabled |
+| 2-3 | GND | Shutdown mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -124,10 +124,10 @@ Jumper JU2 provides an option to set the MAX9513 IC into SmartSleep mode. See Ta
 
 ## Table 2. JU2 Jumper Selection (SMARTSLEEP)
 
-| SHUNT POSITION   | SMARTSLEEP PIN CONNECTED TO   | EV KIT FUNCTION   |
-|------------------|-------------------------------|-------------------|
-| 1-2              | VDD                           | SmartSleep mode   |
-| 2-3*             | GND                           | Normal mode       |
+| SHUNT POSITION | SMARTSLEEP PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | VDD | SmartSleep mode |
+| 2-3* | GND | Normal mode |
 
 ## Internal/External Video Input Signal ( INT /EXT)
 
@@ -135,10 +135,10 @@ Jumper JU3 provides an option that allows the MAX9513 to select between internal
 
 ## Table 3. JU3 Jumper Selection ( INT /EXT)
 
-| SHUNT POSITION   | INT /EXT PIN CONNECTED TO   | VIDEO INPUT SIGNAL SOURCE   |
-|------------------|-----------------------------|-----------------------------|
-| 1-2              | VDD                         | External                    |
-| 2-3*             | GND                         | Internal                    |
+| SHUNT POSITION | INT /EXT PIN CONNECTED TO | VIDEO INPUT SIGNAL SOURCE |
+| - | - | - |
+| 1-2 | VDD | External |
+| 2-3* | GND | Internal |
 
 <!-- image -->
 
@@ -150,10 +150,10 @@ Jumper JU4 provides an option to select the external video signal to be processe
 
 ## Table 4. JU4 Jumper Selection (EXTCVBSIN)
 
-| SHUNT POSITION   | EXTCVBSIN PIN CONNECTED TO     | EXTERNAL VIDEO SIGNAL SOURCE   |
-|------------------|--------------------------------|--------------------------------|
-| 1-2*             | EXTERNAL_CVBS (through C2)     | External                       |
-| 2-3              | CVBS_OUT1B (through C5 and C2) | Bidirectional                  |
+| SHUNT POSITION | EXTCVBSIN PIN CONNECTED TO | EXTERNAL VIDEO SIGNAL SOURCE |
+| - | - | - |
+| 1-2* | EXTERNAL_CVBS (through C2) | External |
+| 2-3 | CVBS_OUT1B (through C5 and C2) | Bidirectional |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

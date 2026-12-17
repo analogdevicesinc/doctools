@@ -17,11 +17,11 @@ The MAX38904B TDFN evaluation kit (EV kit) evaluates the  MAX38904B in a TDFN pa
 
 ## MAX38904B TDFN EV Kit Files
 
-| FILE                             | DECRIPTION              |
-|----------------------------------|-------------------------|
-| MAX38904B TDFN EV Kit BOM        | EV Kit Bill of Material |
-| MAX38904B TDFN EV Kit PCB Layout | EV Kit Layout           |
-| MAX38904B TDFN EV Kit Schematic  | EV Kit Schematic        |
+| FILE | DECRIPTION |
+| - | - |
+| MAX38904B TDFN EV Kit BOM | EV Kit Bill of Material |
+| MAX38904B TDFN EV Kit PCB Layout | EV Kit Layout |
+| MAX38904B TDFN EV Kit Schematic | EV Kit Schematic |
 
 Ordering Information appears at end of data sheet.
 
@@ -62,11 +62,11 @@ The  MAX38904B  TDFN  EV  kit  operates  over  an  input range  of  1.7V  to  5.
 
 ## Component Suppliers
 
-| SUPPLIER                                | WEBSITE            |
-|-----------------------------------------|--------------------|
-| Kemet                                   | www.kemet.com      |
-| Murata/TOKO                             | www.murata.com     |
-| TDK                                     | www.tdk.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Kemet | www.kemet.com |
+| Murata/TOKO | www.murata.com |
+| TDK | www.tdk.com |
 | Samsung Electro-Mechanics America. Inc. | www.samsungsem.com |
 
 Note: Indicate that you are using the MAX38904B when contacting these component suppliers.
@@ -77,15 +77,15 @@ The EV kit provides a jumper JU101 to enable or disable the  MAX38904B. Refer to
 
 ## Table 1. EN (JU101)
 
-| SHUNT POSITION   | DESCRIPTION        |
-|------------------|--------------------|
-| 1-2*             | Enabled. EN = IN*  |
-| 2-3              | Disabled. EN = GND |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN* |
+| 2-3 | Disabled. EN = GND |
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX38904BEVK#TDFN | EV Kit |
 
 #Denotes RoHS
@@ -94,26 +94,26 @@ Evaluates: MAX38904B
 
 ## MAX38904B TDFN EV Kit Bill of Materials
 
-| ITEM   | REF_DES                  | DNI/DNP   |   QTY | MFG PART #                                                                         | MANUFACTURER                         | VALUE          | DESCRIPTION                                                                                                                   |
-|--------|--------------------------|-----------|-------|------------------------------------------------------------------------------------|--------------------------------------|----------------|-------------------------------------------------------------------------------------------------------------------------------|
-| 1      | C101                     | -         |     1 | C0603C473K5RAC; GRM188R71H473KA61; GCM188R71H473KA55; CGA3E2X7R1H473K080AA         | KEMET;MURATA; MURATA;TDK             | 0.047µF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047µUF; 50V; TOL = 10%; MODEL = X7R; TG = -55°C TO +125°C; TC = X7R                    |
-| 2      | C102, C103               | -         |     2 | GRM31CR70J226K                                                                     | MURATA                               | 22µF           | CAPACITOR; SMT (1206); CERAMIC CHIP; 22µF; 6.3V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R                |
-| 3      | GND, IN, OUT             | -         |     3 | 108-0740-001                                                                       | EMERSON NETWORK POWER                | 108-0740-001   | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                      |
-| 4      | GND_PAD, IN_PAD, OUT_PAD | -         |     3 | 9020 BUSS                                                                          | WEICO WIRE                           | MAXIMPAD       | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                      |
-| 5      | JU101                    | -         |     1 | PEC03SAAN                                                                          | SULLINS                              | PEC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                     |
-| 6      | POK                      | -         |     1 | 5002                                                                               | KEYSTONE                             | N/A            | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                   |
-| 7      | R101                     | -         |     1 | CRCW0603909KFK                                                                     | VISHAY DALE                          | 909K           | RESISTOR; 0603; 909K Ω ; 1%; 100PPM; 0.1W; THICK FILM                                                                         |
-| 8      | R102                     | -         |     1 | ERJ-3EKF2003                                                                       | PANASONIC                            | 200K           | RESISTOR; 0603; 200K Ω ; 1%; 100PPM; 0.1W; THICK FILM                                                                         |
-| 9      | R103                     | -         |     1 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY;YAGEO; YAGEO;PANASONIC; YAGEO | 100K           | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM                                                                           |
-| 10     | SU1                      | -         |     1 | STC02SYAN                                                                          | SULLINS ELECTRONICS CORP.            | STC02SYAN      | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
-| 11     | TP_GND                   | -         |     1 | 5001                                                                               | KEYSTONE                             | N/A            | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;      |
-| 12     | TP_OUT                   | -         |     1 | 5000                                                                               | KEYSTONE                             | N/A            | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |
-| 13     | U1                       | -         |     1 | MAX38904B-ATD+                                                                     | MAXIM                                | MAX38904B-ATD+ | EVKIT PART - IC; MAX38904B-ATD+; 2A LOW NOISE LDO LINEAR REGULATOR; PACKAGE OUTLINE DEVICE: 21-0137                           |
-| 14     | PCB                      | -         |     1 | MAX38904BTDFN                                                                      | MAXIM                                | PCB            | PCB:MAX38904BTDFN                                                                                                             |
-| 15     | C104                     | DNP       |     0 | N/A                                                                                | N/A                                  | OPEN           | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                      |
-| 16     | R104                     | DNP       |     0 | N/A                                                                                | N/A                                  | OPEN           | PACKAGE OUTLINE 0603 RESISTOR                                                                                                 |
-| 17     | R105                     | DNP       |     0 | N/A                                                                                | N/A                                  | SHORT          | PACKAGE OUTLINE 0603 RESISTOR                                                                                                 |
-| TOTAL  |                          |           |    19 |                                                                                    |                                      |                |                                                                                                                               |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C101 | - | 1 | C0603C473K5RAC; GRM188R71H473KA61; GCM188R71H473KA55; CGA3E2X7R1H473K080AA | KEMET;MURATA; MURATA;TDK | 0.047µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047µUF; 50V; TOL = 10%; MODEL = X7R; TG = -55°C TO +125°C; TC = X7R |
+| 2 | C102, C103 | - | 2 | GRM31CR70J226K | MURATA | 22µF | CAPACITOR; SMT (1206); CERAMIC CHIP; 22µF; 6.3V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R |
+| 3 | GND, IN, OUT | - | 3 | 108-0740-001 | EMERSON NETWORK POWER | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 4 | GND_PAD, IN_PAD, OUT_PAD | - | 3 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 5 | JU101 | - | 1 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 6 | POK | - | 1 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| 7 | R101 | - | 1 | CRCW0603909KFK | VISHAY DALE | 909K | RESISTOR; 0603; 909K Ω ; 1%; 100PPM; 0.1W; THICK FILM |
+| 8 | R102 | - | 1 | ERJ-3EKF2003 | PANASONIC | 200K | RESISTOR; 0603; 200K Ω ; 1%; 100PPM; 0.1W; THICK FILM |
+| 9 | R103 | - | 1 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY;YAGEO; YAGEO;PANASONIC; YAGEO | 100K | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM |
+| 10 | SU1 | - | 1 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 11 | TP_GND | - | 1 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 12 | TP_OUT | - | 1 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 13 | U1 | - | 1 | MAX38904B-ATD+ | MAXIM | MAX38904B-ATD+ | EVKIT PART - IC; MAX38904B-ATD+; 2A LOW NOISE LDO LINEAR REGULATOR; PACKAGE OUTLINE DEVICE: 21-0137 |
+| 14 | PCB | - | 1 | MAX38904BTDFN | MAXIM | PCB | PCB:MAX38904BTDFN |
+| 15 | C104 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 16 | R104 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
+| 17 | R105 | DNP | 0 | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 RESISTOR |
+| TOTAL |  |  | 19 |  |  |  |  |
 
 Evaluates: MAX38904B
 
@@ -141,9 +141,9 @@ MAX38904B TDFN EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

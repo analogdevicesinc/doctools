@@ -72,17 +72,17 @@ For developing applications for the DS1925 Thermochron, Maxim offers three softw
 
 ## EV Kit Contents
 
-| PART         |   QTY | DESCRIPTION                                                         |
-|--------------|-------|---------------------------------------------------------------------|
-| DS1925L-F5#  |     1 | iButton High-Capacity Temperature Logger with 122KB Data-Log Memory |
-| DS9093AB+    |     1 | iButton Key Ring Mounts (blue)                                      |
-| DS1402D-DR8+ |     1 | Blue Dot Receptor Cable                                             |
-| DS9490R#     |     1 | USB to 1-Wire Adapter                                               |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| DS1925L-F5# | 1 | iButton High-Capacity Temperature Logger with 122KB Data-Log Memory |
+| DS9093AB+ | 1 | iButton Key Ring Mounts (blue) |
+| DS1402D-DR8+ | 1 | Blue Dot Receptor Cable |
+| DS9490R# | 1 | USB to 1-Wire Adapter |
 
 ## Ordering Information
 
-| PART         | TYPE      |
-|--------------|-----------|
+| PART | TYPE |
+| - | - |
 | DS1925EVKIT# | EV System |
 
 Evaluates: DS1925
@@ -93,9 +93,9 @@ Evaluates: DS1925
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

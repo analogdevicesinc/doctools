@@ -9,9 +9,9 @@ The MAx734 uses current-mode pulse-width modulation (PWM) control to provideprec
 
 ## Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX734EVKIT-SO | 0°℃ to +70°℃  | Surface-Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX734EVKIT-SO | 0°℃ to +70°℃ | Surface-Mount |
 
 ## MAX734 Evaluation Kit
 
@@ -29,17 +29,17 @@ Theturn-ontimefor theMAx734iscontrolledby the capacitance on the soft-start pin(
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                             | MANUFACTURER                               |
-|---------------|-------|-----------------------------------------|--------------------------------------------|
-| C1, C5        |     2 | 33uF16Vlow-ESRtantalumcapacitor         | Sprague595D336X9016A7or Matsuo267M1602336M |
-| C2            |     1 | 0.1uFceramic1206SMDchip capacitors      |                                            |
-| C3            |     1 | 0.01μF ceramic 1206 SMD chip capacitors |                                            |
-| C4            |     1 | 0.001uFceramic 1206SMD chip capacitors  |                                            |
-| D1            |     1 | 1N5817diode                             | PhilipsPRLL5817or Nihon EC15QS02L          |
-| L1            |     1 | 18 μH SMT inductor                      | Sumida CD54-180                            |
-| U1            |     1 | MAX734CSA                               |                                            |
-| None          |     1 | MAX734datasheet                         |                                            |
-| None          |     1 | printed circuit board                   |                                            |
+| DESIGNATION | QTY | DESCRIPTION | MANUFACTURER |
+| - | - | - | - |
+| C1, C5 | 2 | 33uF16Vlow-ESRtantalumcapacitor | Sprague595D336X9016A7or Matsuo267M1602336M |
+| C2 | 1 | 0.1uFceramic1206SMDchip capacitors |  |
+| C3 | 1 | 0.01μF ceramic 1206 SMD chip capacitors |  |
+| C4 | 1 | 0.001uFceramic 1206SMD chip capacitors |  |
+| D1 | 1 | 1N5817diode | PhilipsPRLL5817or Nihon EC15QS02L |
+| L1 | 1 | 18 μH SMT inductor | Sumida CD54-180 |
+| U1 | 1 | MAX734CSA |  |
+| None | 1 | MAX734datasheet |  |
+| None | 1 | printed circuit board |  |
 
 Surface Mount Low-ESR Tantalum Capacitors.
 
@@ -97,11 +97,11 @@ Figure 4.MAX734EVKit SchematicDiagram
 
 ## Table 3.Troubleshooting Chart
 
-| SYMPTOM                                    | POSSIBLE CAUSE                                                                                                                                                                                |
-|--------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| whenloadisap- Output collapses plied       | 2. 1. Input supply cannot support demand. SHDN is floating. Use500mA5V source. 3. Load too heavy:reduce to 120mA or less.                                                                     |
-| Excessiveoutput noise or spikes            | 1. Scope ground lead is picking up radiatedEMl;shortenit. 2. Filtercapacitorhashighinductance. Addafilterconsistingofa0.5Ωseries resistoranda 0.1μFcapacitortothe output. 3 SHDN is floating. |
-| Input supply has noise,orspike on start-up | Inadequate input filtering:increase C1 value/reduceESRoraddaseries inductor. 2. Needs soft-start. Add a 47nF SS capacitor.                                                                    |
+| SYMPTOM | POSSIBLE CAUSE |
+| - | - |
+| whenloadisap- Output collapses plied | 2. 1. Input supply cannot support demand. SHDN is floating. Use500mA5V source. 3. Load too heavy:reduce to 120mA or less. |
+| Excessiveoutput noise or spikes | 1. Scope ground lead is picking up radiatedEMl;shortenit. 2. Filtercapacitorhashighinductance. Addafilterconsistingofa0.5Ωseries resistoranda 0.1μFcapacitortothe output. 3 SHDN is floating. |
+| Input supply has noise,orspike on start-up | Inadequate input filtering:increase C1 value/reduceESRoraddaseries inductor. 2. Needs soft-start. Add a 47nF SS capacitor. |
 
 <!-- image -->
 

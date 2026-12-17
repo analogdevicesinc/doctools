@@ -21,16 +21,16 @@ Document Revision V1.00 • 2019-Nov-14
 
 ## Pin List
 
-| Left     | Signal                      | Right   | Signal                     |
-|----------|-----------------------------|---------|----------------------------|
-| +VBAT_FB | Supply feedback to MCU ADC  | n.c.    | not used                   |
-| RESETn   | not used                    | DIAG    | diagnosis signal to MCU    |
-| STEP     | Step signal to TMC2300      | UART_RX | UART receive line from MCU |
-| DIR      | Direction signal to TMC2300 | UART_TX | UART transmit line to MCU  |
-| STDBY    | Standby control to TMC2300  | n.c.    | not used                   |
-| EN       | Enable control to TMC2300   | n.c     | not used                   |
-| +3.3V    | VCCIO                       | +5V     | not used                   |
-| GND      | Ground                      | GND     | Ground                     |
+| Left | Signal | Right | Signal |
+| - | - | - | - |
+| +VBAT_FB | Supply feedback to MCU ADC | n.c. | not used |
+| RESETn | not used | DIAG | diagnosis signal to MCU |
+| STEP | Step signal to TMC2300 | UART_RX | UART receive line from MCU |
+| DIR | Direction signal to TMC2300 | UART_TX | UART transmit line to MCU |
+| STDBY | Standby control to TMC2300 | n.c. | not used |
+| EN | Enable control to TMC2300 | n.c | not used |
+| +3.3V | VCCIO | +5V | not used |
+| GND | Ground | GND | Ground |
 
 <!-- image -->
 

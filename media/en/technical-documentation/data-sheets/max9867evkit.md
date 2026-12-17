@@ -24,8 +24,8 @@ The  EV  kit  includes  Windows M 2000-,  Windows  XP M -, and Windows Vista M -
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9867EVKIT+ | EV Kit |
 
 ## System Diagram
@@ -38,104 +38,104 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List
 
-| DESIGNATION                                     | QTY                 | DESCRIPTION                                                             |
-|-------------------------------------------------|---------------------|-------------------------------------------------------------------------|
-| REQUIRED COMPONENTS                             | REQUIRED COMPONENTS | REQUIRED COMPONENTS                                                     |
-| C1-C8, C10, C12, C13, C16, C17                  | 13                  | 1.0 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K |
-| C9                                              | 1                   | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J225M  |
-| SUPPORT COMPONENTS                              | SUPPORT COMPONENTS  | SUPPORT COMPONENTS                                                      |
-| C11, C18                                        | 2                   | 220 F F Q 20%, 4V tantalum capacitors (1206) Nichicon F950G227MSAAQ2    |
-| C14, C15                                        | 2                   | 1.0 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K |
-| C19, C20, C31- C34, C37, C38                    | 8                   | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C103K |
-| C21, C22, C27, C29, C35, C40, C42, C44-C47, C51 | 12                  | 0.1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C104K  |
-| C23-C26, C43, C50, C53, C54                     | 8                   | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K    |
-| C28                                             | 1                   | 0.047 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C473K |
-| C30                                             | 1                   | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K  |
-| C36, C41                                        | 2                   | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J      |
-| C39                                             | 1                   | 0.033 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K |
-| C48, C49                                        | 2                   | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J      |
-| C52                                             | 1                   | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM219R60J106K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS |
+| C1-C8, C10, C12, C13, C16, C17 | 13 | 1.0 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K |
+| C9 | 1 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J225M |
+| SUPPORT COMPONENTS | SUPPORT COMPONENTS | SUPPORT COMPONENTS |
+| C11, C18 | 2 | 220 F F Q 20%, 4V tantalum capacitors (1206) Nichicon F950G227MSAAQ2 |
+| C14, C15 | 2 | 1.0 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K |
+| C19, C20, C31- C34, C37, C38 | 8 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C103K |
+| C21, C22, C27, C29, C35, C40, C42, C44-C47, C51 | 12 | 0.1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C104K |
+| C23-C26, C43, C50, C53, C54 | 8 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C28 | 1 | 0.047 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C473K |
+| C30 | 1 | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K |
+| C36, C41 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C39 | 1 | 0.033 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K |
+| C48, C49 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C52 | 1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM219R60J106K |
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                            |
-|------------------------|-------|------------------------------------------------------------------------|
-| C55, C56               |     2 | 0.1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K |
-| C57-C61                |     0 | Not installed, ceramic capacitors (0402)                               |
-| D1                     |     1 | Surface-mount yellow LED (0603)                                        |
-| D2                     |     1 | Surface-mount red LED (0603)                                           |
-| FB1, FB2               |     2 | 0.1 I DCR, 60 I at 100MHz ferrite beads Murata BLM18PG600SN1           |
-| J1                     |     1 | White phono jack (side entry, PCB mount)                               |
-| J2                     |     1 | Red phono jack (side entry, PCB mount)                                 |
-| J3, J4                 |     2 | Surface-mount 3.5mm stereo headphone jacks                             |
-| J5                     |     1 | Digital audio fiber optic transmitter module Toshiba TOTX147L(F,T)     |
-| J6                     |     1 | Digital audio fiber optic receiver module Toshiba TORX147L(F,T)        |
-| J7                     |     1 | Mini-B USB jack                                                        |
-| JU1-JU11, JU14-JU18    |    16 | 2-pin headers                                                          |
-| JU12                   |     1 | 3-pin header                                                           |
-| JU13                   |     1 | 21-pin header (3 x 7)                                                  |
-| L1                     |     1 | 47 F H Q 5%, 200mA inductor (1812) Coilcraft 1812LS-473XJLB            |
-| R1-R4                  |     4 | 2.2k I Q 5% resistors (0402)                                           |
-| R5, R6, R8             |     3 | 10k I Q 5% resistors (0402)                                            |
-| R7, R11, R15, R16, R29 |     0 | Not installed, resistors (0402)                                        |
-| R9, R10, R12, R13, R14 |     5 | 75 I Q 5% resistors (0402)                                             |
-| R17                    |     1 | 402 I Q 5% resistor (0603)                                             |
-| R18                    |     1 | 47k I Q 5% resistor (0603)                                             |
-| R19, R20               |     2 | 220 I Q 5% resistors (0603)                                            |
-| R21, R22, R23          |     3 | 1.5k I Q 5% resistors (0603)                                           |
-| R24, R25               |     2 | 27 I Q 5% resistors (0603)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C55, C56 | 2 | 0.1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K |
+| C57-C61 | 0 | Not installed, ceramic capacitors (0402) |
+| D1 | 1 | Surface-mount yellow LED (0603) |
+| D2 | 1 | Surface-mount red LED (0603) |
+| FB1, FB2 | 2 | 0.1 I DCR, 60 I at 100MHz ferrite beads Murata BLM18PG600SN1 |
+| J1 | 1 | White phono jack (side entry, PCB mount) |
+| J2 | 1 | Red phono jack (side entry, PCB mount) |
+| J3, J4 | 2 | Surface-mount 3.5mm stereo headphone jacks |
+| J5 | 1 | Digital audio fiber optic transmitter module Toshiba TOTX147L(F,T) |
+| J6 | 1 | Digital audio fiber optic receiver module Toshiba TORX147L(F,T) |
+| J7 | 1 | Mini-B USB jack |
+| JU1-JU11, JU14-JU18 | 16 | 2-pin headers |
+| JU12 | 1 | 3-pin header |
+| JU13 | 1 | 21-pin header (3 x 7) |
+| L1 | 1 | 47 F H Q 5%, 200mA inductor (1812) Coilcraft 1812LS-473XJLB |
+| R1-R4 | 4 | 2.2k I Q 5% resistors (0402) |
+| R5, R6, R8 | 3 | 10k I Q 5% resistors (0402) |
+| R7, R11, R15, R16, R29 | 0 | Not installed, resistors (0402) |
+| R9, R10, R12, R13, R14 | 5 | 75 I Q 5% resistors (0402) |
+| R17 | 1 | 402 I Q 5% resistor (0603) |
+| R18 | 1 | 47k I Q 5% resistor (0603) |
+| R19, R20 | 2 | 220 I Q 5% resistors (0603) |
+| R21, R22, R23 | 3 | 1.5k I Q 5% resistors (0603) |
+| R24, R25 | 2 | 27 I Q 5% resistors (0603) |
 
 ## Evaluates:  MAX9867 MAX9867 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                               |
-|---------------|-------|-----------------------------------------------------------|
-| R26           |     1 | 470 I Q 5% resistor (0603)                                |
-| R27           |     1 | 2.2k I Q 5% resistor (0603)                               |
-| R28           |     1 | 10k I Q 5% resistor (0603)                                |
-| R30           |     1 | 0 I Q 5% resistor (0402)                                  |
-| U1            |     1 | Stereo audio codec (30 WLP) Maxim MAX9867EWV+             |
-| U2, U3        |     2 | Low-noise linear regulators (5 SC70) Maxim MAX8510EXK18+  |
-| U4            |     1 | Digital audio transceiver (28 SO) Cirrus Logic CS8427-CSZ |
-| U5, U6        |     2 | 2:1 high-speed muxes (6 SC70)                             |
-| U7            |     1 | USB-to-UART converter (32 TQFP)                           |
-| U8            |     1 | Microcontroller (56 TQFN-EP*) Maxim MAXQ2000-RBX+         |
-| U9            |     1 | Low-noise linear regulator (5 SC70) Maxim MAX8511EXK33+   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R26 | 1 | 470 I Q 5% resistor (0603) |
+| R27 | 1 | 2.2k I Q 5% resistor (0603) |
+| R28 | 1 | 10k I Q 5% resistor (0603) |
+| R30 | 1 | 0 I Q 5% resistor (0402) |
+| U1 | 1 | Stereo audio codec (30 WLP) Maxim MAX9867EWV+ |
+| U2, U3 | 2 | Low-noise linear regulators (5 SC70) Maxim MAX8510EXK18+ |
+| U4 | 1 | Digital audio transceiver (28 SO) Cirrus Logic CS8427-CSZ |
+| U5, U6 | 2 | 2:1 high-speed muxes (6 SC70) |
+| U7 | 1 | USB-to-UART converter (32 TQFP) |
+| U8 | 1 | Microcontroller (56 TQFN-EP*) Maxim MAXQ2000-RBX+ |
+| U9 | 1 | Low-noise linear regulator (5 SC70) Maxim MAX8511EXK33+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| U10           |     1 | 93C46 type 3-wire EEPROM (8 SO)                             |
-| U11           |     1 | Low-noise linear regulator (5 SC70) Maxim MAX8511EXK25+     |
-| U12, U13      |     2 | Digital microphones (6 LGA) Akustika AKU2002C               |
-| Y1            |     1 | 12.288MHz clock oscillator                                  |
-| Y2            |     1 | 13MHz clock oscillator Hong Kong X'tals C4M13000NSMI02601-0 |
-| Y3            |     1 | 16MHz surface-mount crystal oscillator                      |
-| Y5            |     1 | 6MHz surface-mount crystal oscillator                       |
-| -             |     1 | USB high-speed A-to-mini-B cable, 6ft                       |
-| -             |    24 | Shunts                                                      |
-| -             |     1 | PCB: MAX9867 EVALUATION KIT+                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U10 | 1 | 93C46 type 3-wire EEPROM (8 SO) |
+| U11 | 1 | Low-noise linear regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U12, U13 | 2 | Digital microphones (6 LGA) Akustika AKU2002C |
+| Y1 | 1 | 12.288MHz clock oscillator |
+| Y2 | 1 | 13MHz clock oscillator Hong Kong X'tals C4M13000NSMI02601-0 |
+| Y3 | 1 | 16MHz surface-mount crystal oscillator |
+| Y5 | 1 | 6MHz surface-mount crystal oscillator |
+| - | 1 | USB high-speed A-to-mini-B cable, 6ft |
+| - | 24 | Shunts |
+| - | 1 | PCB: MAX9867 EVALUATION KIT+ |
 
 * EP = Exposed pad.
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                             | 847-639-6400 | www.coilcraft.com           |
-| Hong Kong X'tals Ltd.                       | 852-35112388 | www.hongkongcrystal.com     |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX9867 when contacting these component suppliers.
 
 ## MAX9867 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX9867.EXE         | Application program                        |
-| FTDIBUS.INF         | USB device driver file                     |
-| UNINST.EXE          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9867.EXE | Application program |
+| FTDIBUS.INF | USB device driver file |
+| UNINST.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Evaluates:  MAX9867 MAX9867 Evaluation Kit
 
@@ -367,40 +367,40 @@ Use  J5  for  single-ended  output  configuration.  Remove the  shunts  on  jump
 
 Table 1. Jumper Descriptions (JU1-JU18)
 
-| JUMPER     | SHUNT POSITON   | DESCRIPTION                                                              |
-|------------|-----------------|--------------------------------------------------------------------------|
-| JU1        | Open*           | MICRN disconnected from GND                                              |
-| JU1        | 1-2             | MICRN connected to GND through a 2.2k I resistor                         |
-| JU2        | Open*           | MICRN disconnected from GND                                              |
-| JU2        | 1 - 2           | MICRN connected to GND                                                   |
-| JU3        | Open*           | MICRP disconnected from MICBIAS                                          |
-| JU3        | 1-2             | MICRP connected to MICBIAS through a 2.2k I resistor                     |
-| JU4        | Open*           | MICLP disconnected from MICBIAS                                          |
-| JU4        | 1-2             | MICLP connected to MICBIAS through a 2.2k I resistor                     |
-| JU5        | Open*           | MICLN disconnected from GND                                              |
-| JU5        | 1 - 2           | MICLN connected to GND                                                   |
-| JU6        | Open*           | MICLN disconnected from GND                                              |
-| JU6        | 1-2             | MICLN connected to GND through a 2.2k I resistor                         |
-| JU7        | Open*           | JACKSNS/AUX used for jack detection                                      |
-|            | 1-2             | JACKSNS/AUX used for AUX DC measurement                                  |
-| JU8, JU9   | Open*           | MICLP/MICLN disconnected from digital microphone                         |
-| JU8, JU9   | 1-2             | MICLP/MICLN connected to digital microphone                              |
-| JU10       | Open*           | ROUTN connected to GND through a 1 F F capacitor                         |
-| JU10       | 1-2             | ROUTN disconnected from GND                                              |
-| JU11       | Open*           | LOUTN connected to GND through a 1 F F capacitor                         |
-| JU11       | 1-2             | LOUTN disconnected from GND                                              |
-| JU12, JU13 | 2-3* (all rows) | MAX9867 connected to on-board I 2 S and I 2 C interfaces                 |
-| JU12, JU13 | Open            | MAX9867 I 2 S and I 2 C interfaces available for user-supplied equipment |
-| JU14       | 1-2*            | MAX9867 DVDD connected to on-board 1.8V supply                           |
-| JU14       | Open            | MAX9867 DVDD applied externally on DVDD pad                              |
-| JU15       | 1-2*            | MAX9867 AVDD connected to on-board 1.8V supply                           |
-| JU15       | Open            | MAX9867 AVDD applied externally on AVDD pad                              |
-| JU16       | 1-2*            | MAX9867 PDD connected to on-board 1.8V supply                            |
-| JU16       | Open            | MAX9867 PVDD applied externally on PVDD pad                              |
-| JU17       |                 |                                                                          |
-| JU17       | 1-2*            | MAX9867 DVDDIO connected to on-board 3.3V supply                         |
-| JU18       | Open            | MAX9867 DVDDIO applied externally on DVDDIO pad                          |
-| JU18       | 1-2*            | CS8427 powered by 5V USB supply                                          |
+| JUMPER | SHUNT POSITON | DESCRIPTION |
+| - | - | - |
+| JU1 | Open* | MICRN disconnected from GND |
+| JU1 | 1-2 | MICRN connected to GND through a 2.2k I resistor |
+| JU2 | Open* | MICRN disconnected from GND |
+| JU2 | 1 - 2 | MICRN connected to GND |
+| JU3 | Open* | MICRP disconnected from MICBIAS |
+| JU3 | 1-2 | MICRP connected to MICBIAS through a 2.2k I resistor |
+| JU4 | Open* | MICLP disconnected from MICBIAS |
+| JU4 | 1-2 | MICLP connected to MICBIAS through a 2.2k I resistor |
+| JU5 | Open* | MICLN disconnected from GND |
+| JU5 | 1 - 2 | MICLN connected to GND |
+| JU6 | Open* | MICLN disconnected from GND |
+| JU6 | 1-2 | MICLN connected to GND through a 2.2k I resistor |
+| JU7 | Open* | JACKSNS/AUX used for jack detection |
+|  | 1-2 | JACKSNS/AUX used for AUX DC measurement |
+| JU8, JU9 | Open* | MICLP/MICLN disconnected from digital microphone |
+| JU8, JU9 | 1-2 | MICLP/MICLN connected to digital microphone |
+| JU10 | Open* | ROUTN connected to GND through a 1 F F capacitor |
+| JU10 | 1-2 | ROUTN disconnected from GND |
+| JU11 | Open* | LOUTN connected to GND through a 1 F F capacitor |
+| JU11 | 1-2 | LOUTN disconnected from GND |
+| JU12, JU13 | 2-3* (all rows) | MAX9867 connected to on-board I 2 S and I 2 C interfaces |
+| JU12, JU13 | Open | MAX9867 I 2 S and I 2 C interfaces available for user-supplied equipment |
+| JU14 | 1-2* | MAX9867 DVDD connected to on-board 1.8V supply |
+| JU14 | Open | MAX9867 DVDD applied externally on DVDD pad |
+| JU15 | 1-2* | MAX9867 AVDD connected to on-board 1.8V supply |
+| JU15 | Open | MAX9867 AVDD applied externally on AVDD pad |
+| JU16 | 1-2* | MAX9867 PDD connected to on-board 1.8V supply |
+| JU16 | Open | MAX9867 PVDD applied externally on PVDD pad |
+| JU17 |  |  |
+| JU17 | 1-2* | MAX9867 DVDDIO connected to on-board 3.3V supply |
+| JU18 | Open | MAX9867 DVDDIO applied externally on DVDDIO pad |
+| JU18 | 1-2* | CS8427 powered by 5V USB supply |
 
 * Default position.
 
@@ -464,10 +464,10 @@ Figure 18. MAX9867 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                             | PAGES CHANGED      |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------|--------------------|
-|                 0 | 12/09           | Initial release                                                                         | -                  |
-|                 1 | 7/16            | Updated Quick Start section, Figure 1, Tools Menu section, Figures 2 - 10, 11a, 12 - 18 | 4 - 15, 18, 22, 23 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/09 | Initial release | - |
+| 1 | 7/16 | Updated Quick Start section, Figure 1, Tools Menu section, Figures 2 - 10, 11a, 12 - 18 | 4 - 15, 18, 22, 23 |
 
 <!-- image -->
 

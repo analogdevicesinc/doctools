@@ -47,56 +47,56 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX5318 EV System
 
-| PART             |   QTY | DESCRIPTION            |
-|------------------|-------|------------------------|
-| MAX5318EVKIT#    |     1 | MAX5318 EV kit         |
-| MAXUSB2XILINXMB# |     1 | Serial interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5318EVKIT# | 1 | MAX5318 EV kit |
+| MAXUSB2XILINXMB# | 1 | Serial interface board |
 
 ## MAX5318 EV Kit
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                |
-|---------------------------|-------|----------------------------------------------------------------------------|
-| JU3, JU4, JU6             |     3 | 3-pin headers                                                              |
-| JU5                       |     1 | 5-pin header                                                               |
-| R1, R5, R9-R30            |    24 | 22 I Q 5% resistors (0402)                                                 |
-| R2                        |     1 | 100k I Q 5% resistor (0603)                                                |
-| R3                        |     1 | 10k I Q 5% resistors (0603)                                                |
-| R4                        |     1 | 1k I Q 5% resistor (0603)                                                  |
-| R6                        |     1 | 0 I Q 5% resistor (0603)                                                   |
-| R7                        |     1 | 12.4k I Q 1% resistor (0603)                                               |
-| R8                        |     1 | 10k I Q 1% resistor (0603)                                                 |
-| TP1, TP2, TP3, TP8        |     4 | Orange multipurpose test points                                            |
-| TP4, TP5, TP10            |     3 | Red multipurpose test points                                               |
-| TP6, TP9, TP11, TP25-TP27 |     6 | Black multipurpose test points                                             |
-| TP7                       |     1 | White multipurpose test point                                              |
-| TP12-TP24                 |    13 | Orange miniature test points                                               |
-| U1                        |     1 | 18-bit DAC (24 TQFN-EP*) Maxim MAX5318GTG+                                 |
-| U2                        |     1 | +4.096V ultra-high-precision voltage reference (8 SO) Maxim MAX6126AASA41+ |
-| U4                        |     1 | SPI serial flash (8 SO8W)                                                  |
-| U5                        |     1 | Negative output LDO (5 SOT23) Maxim MAX1735EUK30+                          |
-| U6, U7, U8                |     3 | 2-bit level translators (8 SSOP)                                           |
-| U9                        |     1 | 8-bit level translator (24 TSSOP)                                          |
-| U10                       |     1 | 300mA LDO (6 SOT23) Maxim MAX1983EUT+                                      |
-| -                         |     6 | Shunts                                                                     |
-| -                         |     1 | PCB: MAX5318 EVALUATION KIT                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3, JU4, JU6 | 3 | 3-pin headers |
+| JU5 | 1 | 5-pin header |
+| R1, R5, R9-R30 | 24 | 22 I Q 5% resistors (0402) |
+| R2 | 1 | 100k I Q 5% resistor (0603) |
+| R3 | 1 | 10k I Q 5% resistors (0603) |
+| R4 | 1 | 1k I Q 5% resistor (0603) |
+| R6 | 1 | 0 I Q 5% resistor (0603) |
+| R7 | 1 | 12.4k I Q 1% resistor (0603) |
+| R8 | 1 | 10k I Q 1% resistor (0603) |
+| TP1, TP2, TP3, TP8 | 4 | Orange multipurpose test points |
+| TP4, TP5, TP10 | 3 | Red multipurpose test points |
+| TP6, TP9, TP11, TP25-TP27 | 6 | Black multipurpose test points |
+| TP7 | 1 | White multipurpose test point |
+| TP12-TP24 | 13 | Orange miniature test points |
+| U1 | 1 | 18-bit DAC (24 TQFN-EP*) Maxim MAX5318GTG+ |
+| U2 | 1 | +4.096V ultra-high-precision voltage reference (8 SO) Maxim MAX6126AASA41+ |
+| U4 | 1 | SPI serial flash (8 SO8W) |
+| U5 | 1 | Negative output LDO (5 SOT23) Maxim MAX1735EUK30+ |
+| U6, U7, U8 | 3 | 2-bit level translators (8 SSOP) |
+| U9 | 1 | 8-bit level translator (24 TSSOP) |
+| U10 | 1 | 300mA LDO (6 SOT23) Maxim MAX1983EUT+ |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX5318 EVALUATION KIT |
 
 * EP = Exposed pad.
 
-| DESIGNATION                                                     |   QTY | DESCRIPTION                                                             |
-|-----------------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| C1, C5, C14, C15, C16, C19, C21, C23, C30-C37                   |    16 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K  |
-| C2, C4, C6, C8, C17, C20, C27, C28, C29, C63                    |    10 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C103K |
-| C3, C9, C10, C11, C38-C40                                       |     7 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K    |
-| C7, C60                                                         |     2 | 100pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J     |
-| C12, C22, C42, C44, C46, C48, C50, C52, C55, C56, C58, C62, C65 |    13 | 180pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H181J     |
-| C13, C41, C43, C45, C47, C49, C51, C53, C54, C57, C59, C61, C64 |    13 | 1000pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM155R71H102J    |
-| C18                                                             |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K  |
-| C24, C25, C26                                                   |     3 | 10 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K   |
-| D1                                                              |     1 | 30V, 500mA Schottky diode (SOD123)                                      |
-| FB1-FB8                                                         |     8 | 600 I Q 25% 500mA ferrite beads (0603) TDK MMZ1608B601C                 |
-| J1                                                              |     1 | 50 I SMA connector, vertical mount                                      |
-| J2                                                              |     1 | Self-mating hermaphroditic strip (2x20)                                 |
-| JU1, JU2                                                        |     2 | 2-pin headers                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5, C14, C15, C16, C19, C21, C23, C30-C37 | 16 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| C2, C4, C6, C8, C17, C20, C27, C28, C29, C63 | 10 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C103K |
+| C3, C9, C10, C11, C38-C40 | 7 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C7, C60 | 2 | 100pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J |
+| C12, C22, C42, C44, C46, C48, C50, C52, C55, C56, C58, C62, C65 | 13 | 180pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H181J |
+| C13, C41, C43, C45, C47, C49, C51, C53, C54, C57, C59, C61, C64 | 13 | 1000pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM155R71H102J |
+| C18 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C24, C25, C26 | 3 | 10 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K |
+| D1 | 1 | 30V, 500mA Schottky diode (SOD123) |
+| FB1-FB8 | 8 | 600 I Q 25% 500mA ferrite beads (0603) TDK MMZ1608B601C |
+| J1 | 1 | 50 I SMA connector, vertical mount |
+| J2 | 1 | Self-mating hermaphroditic strip (2x20) |
+| JU1, JU2 | 2 | 2-pin headers |
 
 - MAX5318 EV kit
 - MAXUSB2XILINXMB  interface  board  (USB  cable included)
@@ -118,10 +118,10 @@ Note: The EV system has two operation modes: standalone mode and GUI mode. See t
 
 ## Component Suppliers
 
-| SUPPLIER                              | PHONE        | WEBSITE                     |
-|---------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                             | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -129,13 +129,13 @@ Indicate that you are using the MAX5318 when contacting these component supplier
 
 ## MAX5318 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX5318EVKIT.EXE        | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINSTALL.EXE           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5318EVKIT.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -155,29 +155,29 @@ Indicate that you are using the MAX5318 when contacting these component supplier
 
 Table 1. LED4-LED11 Relationship With DAC Output Frequency Controlled by SW3
 
-| SINGLE LED TURNED ON   |   PINC VALUE |   DAC OUTPUT SINE WAVEFORM FREQUENCY (Hz) |
-|------------------------|--------------|-------------------------------------------|
-| LED4                   |       83,886 |                                999.999046 |
-| LED5                   |       83,968 |                               1000.976563 |
-| LED6                   |       38,858 |                                463.223457 |
-| LED7                   |          419 |                                  4.994869 |
-| LED8                   |      838,861 |                              10000.002384 |
-| LED9                   |      838,912 |                              10000.610351 |
-| LED10                  |       65,536 |                                781.250000 |
-| LED11                  |          256 |                                  3.051758 |
+| SINGLE LED TURNED ON | PINC VALUE | DAC OUTPUT SINE WAVEFORM FREQUENCY (Hz) |
+| - | - | - |
+| LED4 | 83,886 | 999.999046 |
+| LED5 | 83,968 | 1000.976563 |
+| LED6 | 38,858 | 463.223457 |
+| LED7 | 419 | 4.994869 |
+| LED8 | 838,861 | 10000.002384 |
+| LED9 | 838,912 | 10000.610351 |
+| LED10 | 65,536 | 781.250000 |
+| LED11 | 256 | 3.051758 |
 
 ## Table 2. LED4-LED11 Relationship With DAC Output Frequency Controlled by SW4
 
-| SINGLE LED TURNED OFF   |   PINC VALUE |   DAC OUTPUT SINE WAVEFORM FREQUENCY (Hz) |
-|-------------------------|--------------|-------------------------------------------|
-| LED4                    |    1,048,576 |                              12500.000000 |
-| LED5                    |      262,144 |                               3125.000000 |
-| LED6                    |       65,536 |                                781.250000 |
-| LED7                    |       16,384 |                                195.312500 |
-| LED8                    |         4096 |                                 48.828125 |
-| LED9                    |         1024 |                                 12.207031 |
-| LED10                   |          256 |                                  3.051758 |
-| LED11                   |           64 |                                  0.762939 |
+| SINGLE LED TURNED OFF | PINC VALUE | DAC OUTPUT SINE WAVEFORM FREQUENCY (Hz) |
+| - | - | - |
+| LED4 | 1,048,576 | 12500.000000 |
+| LED5 | 262,144 | 3125.000000 |
+| LED6 | 65,536 | 781.250000 |
+| LED7 | 16,384 | 195.312500 |
+| LED8 | 4096 | 48.828125 |
+| LED9 | 1024 | 12.207031 |
+| LED10 | 256 | 3.051758 |
+| LED11 | 64 | 0.762939 |
 
 ## GUI Mode Procedure
 
@@ -299,80 +299,80 @@ TC/ SB IC Pin Logic-Level Select Button (SW5): Press and  release  this  button 
 
 Table 3. MAXUSB2XILINXMB Interface Board Jumper Descriptions (JU1-JU13)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                   |
-|----------|------------------|-------------------------------------------------------------------------------|
-| JU1      | 1-2              | IOVDD = 1.8V from U9. Do not use.                                             |
-| JU1      | 1-3*             | IOVDD = 3.3V from U7.                                                         |
-| JU1      | 1-4              | IOVDD = external user- supplied IOVDD from test point TPEXTIOVDD. Do not use. |
-| JU2      | Pin 1 only*      | FPGA mode signal M0 = 1.                                                      |
-| JU2      | 1-2              | FPGA mode signal M0 = 0. Do not use.                                          |
-| JU3      | Pin 1 only       | FPGA mode signal M1 = 1. Do not use.                                          |
-| JU3      | 1-2*             | FPGA mode signal M1 = 0.                                                      |
-| JU4      | Pin 1 only       | FPGA mode signal M2 = 1. Do not use.                                          |
-| JU4      | 1-2*             | FPGA mode signal M2 = 0.                                                      |
-| JU5      | Pin 1 only*      | FPGA VS2 = 1.                                                                 |
-| JU5      | 1-2              | FPGA VS2 = 0. Do not use.                                                     |
-| JU6      | Pin 1 only*      | FPGA VS1 = 1.                                                                 |
-| JU6      | 1-2              | FPGA VS1 = 0. Do not use.                                                     |
-| JU7      | Pin 1 only*      | FPGA VS0 = 1.                                                                 |
-| JU7      | 1-2              | FPGA VS0 = 0. Do not use.                                                     |
-| JU8      | 1-2*             | HOLD1 is connected to ground.                                                 |
-| JU8      | 2-3              | HOLD2 is connected to ground.                                                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | IOVDD = 1.8V from U9. Do not use. |
+| JU1 | 1-3* | IOVDD = 3.3V from U7. |
+| JU1 | 1-4 | IOVDD = external user- supplied IOVDD from test point TPEXTIOVDD. Do not use. |
+| JU2 | Pin 1 only* | FPGA mode signal M0 = 1. |
+| JU2 | 1-2 | FPGA mode signal M0 = 0. Do not use. |
+| JU3 | Pin 1 only | FPGA mode signal M1 = 1. Do not use. |
+| JU3 | 1-2* | FPGA mode signal M1 = 0. |
+| JU4 | Pin 1 only | FPGA mode signal M2 = 1. Do not use. |
+| JU4 | 1-2* | FPGA mode signal M2 = 0. |
+| JU5 | Pin 1 only* | FPGA VS2 = 1. |
+| JU5 | 1-2 | FPGA VS2 = 0. Do not use. |
+| JU6 | Pin 1 only* | FPGA VS1 = 1. |
+| JU6 | 1-2 | FPGA VS1 = 0. Do not use. |
+| JU7 | Pin 1 only* | FPGA VS0 = 1. |
+| JU7 | 1-2 | FPGA VS0 = 0. Do not use. |
+| JU8 | 1-2* | HOLD1 is connected to ground. |
+| JU8 | 2-3 | HOLD2 is connected to ground. |
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                           |
-|----------|------------------|-------------------------------------------------------------------------------------------------------|
-|          | 1-2*             | U7 powers the 3.3V supply rail.                                                                       |
-| JU9      | Open             | Measure the MAXUSB2XILINXMB 3.3V supply current by putting a current meter in series with the jumper. |
-|          | 1-2*             | U8 powers the 0.9V supply rail.                                                                       |
-| JU10     | Open             | Measure the MAXUSB2XILINXMB 0.9V supply current by putting a current meter in series with the jumper. |
-|          | 1-2*             | U10 powers the 1.2V supply rail.                                                                      |
-| JU11     | Open             | Measure the MAXUSB2XILINXMB 1.2V supply current by putting a current meter in series with the jumper. |
-|          | 1-2*             | U9 powers the 1.8V supply rail.                                                                       |
-| JU12     | Open             | Measure the MAXUSB2XILINXMB 1.8V supply current by putting a current meter in series with the jumper. |
-|          | 1-2*             | Power U7-U10 from external user-supplied +5V DC supply (from test point TP1).                         |
-| JU13     | 2-3              | Power U7-U10 from USB (for FPGA configurations with sufficiently low power). Do not use.              |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+|  | 1-2* | U7 powers the 3.3V supply rail. |
+| JU9 | Open | Measure the MAXUSB2XILINXMB 3.3V supply current by putting a current meter in series with the jumper. |
+|  | 1-2* | U8 powers the 0.9V supply rail. |
+| JU10 | Open | Measure the MAXUSB2XILINXMB 0.9V supply current by putting a current meter in series with the jumper. |
+|  | 1-2* | U10 powers the 1.2V supply rail. |
+| JU11 | Open | Measure the MAXUSB2XILINXMB 1.2V supply current by putting a current meter in series with the jumper. |
+|  | 1-2* | U9 powers the 1.8V supply rail. |
+| JU12 | Open | Measure the MAXUSB2XILINXMB 1.8V supply current by putting a current meter in series with the jumper. |
+|  | 1-2* | Power U7-U10 from external user-supplied +5V DC supply (from test point TP1). |
+| JU13 | 2-3 | Power U7-U10 from USB (for FPGA configurations with sufficiently low power). Do not use. |
 
 ## MAX5318 Evaluation System Evaluates: MAX5318
 
 ## Table 3. MAXUSB2XILINXMB Interface Board Jumper Descriptions (JU1-JU13) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                         |
-|----------|------------------|-------------------------------------|
-| JUTCK    | 1-2              | Do not use.                         |
-| JUTCK    | 2-3              | Do not use.                         |
-| JUTCK    | Pin 1 only*      | USB bridge does not drive J2 or J3. |
-| JUTDI    | 1-2              | Do not use.                         |
-| JUTDI    | 2-3              | Do not use.                         |
-| JUTDI    | Pin 1 only*      | USB bridge does not drive J2 or J3. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JUTCK | 1-2 | Do not use. |
+| JUTCK | 2-3 | Do not use. |
+| JUTCK | Pin 1 only* | USB bridge does not drive J2 or J3. |
+| JUTDI | 1-2 | Do not use. |
+| JUTDI | 2-3 | Do not use. |
+| JUTDI | Pin 1 only* | USB bridge does not drive J2 or J3. |
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                         |
-|----------|------------------|-------------------------------------|
-| JUTDO    | 1-2              | Do not use.                         |
-| JUTDO    | 2-3              | Do not use.                         |
-| JUTDO    | Pin 1 only*      | USB bridge does not drive J2 or J3. |
-| JUTMS    | 1-2              | Do not use.                         |
-| JUTMS    | 2-3              | Do not use.                         |
-| JUTMS    | Pin 1 only*      | USB bridge does not drive J2 or J3. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JUTDO | 1-2 | Do not use. |
+| JUTDO | 2-3 | Do not use. |
+| JUTDO | Pin 1 only* | USB bridge does not drive J2 or J3. |
+| JUTMS | 1-2 | Do not use. |
+| JUTMS | 2-3 | Do not use. |
+| JUTMS | Pin 1 only* | USB bridge does not drive J2 or J3. |
 
 ## Table 4. EV Kit Jumper Descriptions (JU1-JU6)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                     |
-|----------|------------------|-------------------------------------------------|
-| JU1      | 1-2*             | AVDD is connected to TP5 (+5V).                 |
-| JU1      | Pin 1 only       | AVDD is connected to external supply on TP4.    |
-| JU2      | 1-2*             | RFB is connected to OUT.                        |
-| JU2      | Pin 1 only       | RFB is disconnected from OUT.                   |
-| JU3      | 1-2              | AVSS is connected to analog ground.             |
-| JU3      | 2-3*             | AVSS is connected to on-board -1.25V reference. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | AVDD is connected to TP5 (+5V). |
+| JU1 | Pin 1 only | AVDD is connected to external supply on TP4. |
+| JU2 | 1-2* | RFB is connected to OUT. |
+| JU2 | Pin 1 only | RFB is disconnected from OUT. |
+| JU3 | 1-2 | AVSS is connected to analog ground. |
+| JU3 | 2-3* | AVSS is connected to on-board -1.25V reference. |
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                     |
-|----------|------------------|-------------------------------------------------|
-| JU4, JU6 | 1-2*             | REF is connected to on-board +4.096V reference. |
-| JU4, JU6 | 2-3              | REF is connected to external reference on TP8.  |
-| JU5      | 1-2              | VDDIO is connected to 1.8V power supply.        |
-| JU5      | 1-3*             | VDDIO is connected to 3.3V power supply.        |
-| JU5      | 1-4              | VDDIO is connected to 5V power supply.          |
-| JU5      | 1-5              | VDDIO is connected to external supply on TP10.  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4, JU6 | 1-2* | REF is connected to on-board +4.096V reference. |
+| JU4, JU6 | 2-3 | REF is connected to external reference on TP8. |
+| JU5 | 1-2 | VDDIO is connected to 1.8V power supply. |
+| JU5 | 1-3* | VDDIO is connected to 3.3V power supply. |
+| JU5 | 1-4 | VDDIO is connected to 5V power supply. |
+| JU5 | 1-5 | VDDIO is connected to external supply on TP10. |
 
 ## MAX5318 Evaluation System Evaluates: MAX5318
 
@@ -416,8 +416,8 @@ Figure 8. MAX5318 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE      |
-|---------------|-----------|
+| PART | TYPE |
+| - | - |
 | MAX5318EVSYS# | EV System |
 
 # Denotes RoHS compliant.
@@ -426,9 +426,9 @@ Figure 8. MAX5318 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/12 | Initial release | - |
 
 <!-- image -->
 

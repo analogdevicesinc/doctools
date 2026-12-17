@@ -13,18 +13,18 @@ This system can also evaluate the MAX1146/MAX1147/ MAX1148. See the Detailed Des
 
 ## MAX1149EVCMODU System Component List
 
-| PART         |   QTY | DESCRIPTION        |
-|--------------|-------|--------------------|
-| MAX1149EVKIT |     1 | MAX1149 EV kit     |
-| CMODUSB      |     1 | USB command module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1149EVKIT | 1 | MAX1149 EV kit |
+| CMODUSB | 1 | USB command module |
 
 ## MAX1149EVKIT Parts List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------|
-| C1-C9, C11    |    10 | 0.01µF, 10V (min) X7R ceramic capacitors (0805) TDK C2012X7R2A103K Kemet C0805C103K5RAC Taiyo Yuden UMK212B103KQ                        |
-| C10           |     1 | 2.2µF, 10V (min) X7R ceramic capacitor (1206) TDK C3216X7R1C225M TDK C3216X7R1E225K Taiyo Yuden EMK316BJ225ML Taiyo Yuden LMK316BJ225MD |
-| C12           |     1 | 0.1µF, 10V (min) X7R ceramic capacitor (0805) TDK C2012X7R1E104K Murata GRM219R71C104K Taiyo Yuden UMK212BJ104KG                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C9, C11 | 10 | 0.01µF, 10V (min) X7R ceramic capacitors (0805) TDK C2012X7R2A103K Kemet C0805C103K5RAC Taiyo Yuden UMK212B103KQ |
+| C10 | 1 | 2.2µF, 10V (min) X7R ceramic capacitor (1206) TDK C3216X7R1C225M TDK C3216X7R1E225K Taiyo Yuden EMK316BJ225ML Taiyo Yuden LMK316BJ225MD |
+| C12 | 1 | 0.1µF, 10V (min) X7R ceramic capacitor (0805) TDK C2012X7R1E104K Murata GRM219R71C104K Taiyo Yuden UMK212BJ104KG |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -41,28 +41,28 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART                      | TEMP RANGE                             | INTERFACE TYPE   |
-|---------------------------|----------------------------------------|------------------|
-| MAX1149EVKIT 0°C to +70°C | User-supplied                          |                  |
-| MAX1149EVCMODU 0°C to     | +70°C Windows 98/2000/XP software; USB |                  |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1149EVKIT 0°C to +70°C | User-supplied |  |
+| MAX1149EVCMODU 0°C to | +70°C Windows 98/2000/XP software; USB |  |
 
 Note: The MAX1149 software is designed for use with the complete EV system MAX1149EVCMODU (includes the CMODUSB module together with the MAX1149EVKIT). If the MAX1149 evaluation software will not be used, the MAX1149EVKIT board can be purchased without the µC.
 
 ## Component Lists
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C13           |     1 | 4.7µF, 10V (min) X7R ceramic capacitor (1206) TDK C3216X7R1C475K Taiyo Yuden LMK316BJ475ML |
-| H1            |     1 | 8-pin header                                                                               |
-| J1            |     1 | 2 x 20 right-angle socket                                                                  |
-| JU1, JU3      |     2 | 2-pin headers                                                                              |
-| JU2           |     1 | 3-pin header                                                                               |
-| R1-R9         |     9 | 47 Ω ±5% resistors (1206)                                                                  |
-| R10           |     1 | 10 Ω ±1% resistor (1206)                                                                   |
-| TB1           |     1 | 9-circuit, 0.200in (5.08mm) terminal block                                                 |
-| U1            |     1 | MAX1149BEUP (20-pin TSSOP)                                                                 |
-| None          |     2 | Shunts                                                                                     |
-| None          |     1 | MAX1149 EV kit PC board                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 4.7µF, 10V (min) X7R ceramic capacitor (1206) TDK C3216X7R1C475K Taiyo Yuden LMK316BJ475ML |
+| H1 | 1 | 8-pin header |
+| J1 | 1 | 2 x 20 right-angle socket |
+| JU1, JU3 | 2 | 2-pin headers |
+| JU2 | 1 | 3-pin header |
+| R1-R9 | 9 | 47 Ω ±5% resistors (1206) |
+| R10 | 1 | 10 Ω ±1% resistor (1206) |
+| TB1 | 1 | 9-circuit, 0.200in (5.08mm) terminal block |
+| U1 | 1 | MAX1149BEUP (20-pin TSSOP) |
+| None | 2 | Shunts |
+| None | 1 | MAX1149 EV kit PC board |
 
 Maxim Integrated Products
 
@@ -70,12 +70,12 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Kemet       | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -175,14 +175,14 @@ Power-supply current can be monitored by measuring the voltage across resistor R
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                                                                                                                     |
-|----------|------------|------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed*    | Analog common (COM) is connected to analog ground (AGND).                                                                    |
-| JU1      | Open       | COM is disconnected from AGND. All analog inputs, including COM, must still be within the MAX1149's common-mode input range. |
-| JU2      | 1-2*       | Operate                                                                                                                      |
-| JU2      | 2-3        | Shutdown                                                                                                                     |
-| JU3      | Closed     | External reference                                                                                                           |
-| JU3      | Open*      | Internal reference                                                                                                           |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | Analog common (COM) is connected to analog ground (AGND). |
+| JU1 | Open | COM is disconnected from AGND. All analog inputs, including COM, must still be within the MAX1149's common-mode input range. |
+| JU2 | 1-2* | Operate |
+| JU2 | 2-3 | Shutdown |
+| JU3 | Closed | External reference |
+| JU3 | Open* | Internal reference |
 
 ## MAX1149 Evaluation Kit/Evaluation System
 

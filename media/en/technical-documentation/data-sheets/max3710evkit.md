@@ -5,27 +5,27 @@
 
 The  MAX3710  evaluation  kit  (EV  kit)  is  an  assembled demonstration  board  that  provides  electrical  and  optical  evaluation  of  the  MAX3710  125Mbps  to  2.5Gbps integrated limiting amplifier/burst mode laser driver with dual-loop  power  control.  The  controlling  software  communicates  with  the  EV  kit  through  the  USB  port  of  the included card and provides simplified control of all functions of the MAX3710. The EV kit can be fully powered by the USB port, or the user can choose to power the MAX3710 by an external 3.3V supply while the USB port supplies  the  included  HFRD46-1  USB  daughter  card. The laser connection on the EV board allows attachment of lasers in TO-header packages.
 
-| DESIGNATION                                                      |   QTY | DESCRIPTION                             |
-|------------------------------------------------------------------|-------|-----------------------------------------|
-| C1, C4, C5, C8, C26, C27, C38                                    |     7 | 1000pF ±10% ceramic capacitors (0402)   |
-| C2, C3, C6, C7                                                   |     4 | 1 F F ±10% ceramic capacitors (0402)    |
-| C9                                                               |     1 | 1pF ±0.25pF ceramic capacitor (0402)    |
-| C10                                                              |     1 | 6.8pF ±5% ceramic capacitor (0402)      |
-| C11                                                              |     1 | 22pF ±10% ceramic capacitor (0402)      |
-| C12, C13, C28, C30                                               |     4 | 0.01 F F ±10% ceramic capacitors (0402) |
-| C14                                                              |     1 | 8.2pF ±0.25pF ceramic capacitor (0402)  |
-| C15                                                              |     1 | 100pF ±5% ceramic capacitor (0402)      |
-| C23, C29                                                         |     2 | 10 F F ±20% ceramic capacitors (0603)   |
-| C24, C25, C31, C35, C37                                          |     5 | 0.1 F F ±10% ceramic capacitors (0402)  |
-| D1, D2, D3                                                       |     3 | Red LEDs                                |
-| D4, D7                                                           |     2 | Green LEDs                              |
-| D5                                                               |     1 | Laser, user installed                   |
-| J1-J8                                                            |     8 | SMA connectors, edge mount              |
-| J9, J10                                                          |     8 | SMB connectors, PC mount                |
-| J13, J15, TP1- TP6, TP9-TP13, TP17, TP18, TP19, TP21, TP22, TP25 |    19 | Test points                             |
-| J14                                                              |     1 | Micro-pitch connector                   |
-| JU19, JU20, JU21                                                 |     3 | 2 -in headers, 0.1in centers            |
-| JU26                                                             |     1 | 3-pin header, 0.1in centers             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C5, C8, C26, C27, C38 | 7 | 1000pF ±10% ceramic capacitors (0402) |
+| C2, C3, C6, C7 | 4 | 1 F F ±10% ceramic capacitors (0402) |
+| C9 | 1 | 1pF ±0.25pF ceramic capacitor (0402) |
+| C10 | 1 | 6.8pF ±5% ceramic capacitor (0402) |
+| C11 | 1 | 22pF ±10% ceramic capacitor (0402) |
+| C12, C13, C28, C30 | 4 | 0.01 F F ±10% ceramic capacitors (0402) |
+| C14 | 1 | 8.2pF ±0.25pF ceramic capacitor (0402) |
+| C15 | 1 | 100pF ±5% ceramic capacitor (0402) |
+| C23, C29 | 2 | 10 F F ±20% ceramic capacitors (0603) |
+| C24, C25, C31, C35, C37 | 5 | 0.1 F F ±10% ceramic capacitors (0402) |
+| D1, D2, D3 | 3 | Red LEDs |
+| D4, D7 | 2 | Green LEDs |
+| D5 | 1 | Laser, user installed |
+| J1-J8 | 8 | SMA connectors, edge mount |
+| J9, J10 | 8 | SMB connectors, PC mount |
+| J13, J15, TP1- TP6, TP9-TP13, TP17, TP18, TP19, TP21, TP22, TP25 | 19 | Test points |
+| J14 | 1 | Micro-pitch connector |
+| JU19, JU20, JU21 | 3 | 2 -in headers, 0.1in centers |
+| JU26 | 1 | 3-pin header, 0.1in centers |
 
 ## MAX3710 Evaluation Kit
 
@@ -45,29 +45,29 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                     |
-|--------------------------------|-------|-----------------------------------------------------------------|
-| L1                             |     1 | Ferrite bead (0402) Murata BLM15HG102                           |
-| L3, L5, L6                     |     3 | 4.7 F H ±20% inductors                                          |
-| Q1, Q2, Q3                     |     3 | npn transistors                                                 |
-| R1, R3, R19                    |     3 | 4.7k I ±5% resistors (0402)                                     |
-| R2, R26, R32, R35-R38, R43-R46 |    11 | Not installed, resistors                                        |
-| R4, R51                        |     2 | 10.0k I ±1% resistors (0402)                                    |
-| R5, R6, R39-R42                |     6 | 0 I resistors (0402)                                            |
-| R7                             |     1 | 10 I ±5% resistor (0402)                                        |
-| R8                             |     1 | 6.04k I ±1% resistor (0402)                                     |
-| R9                             |     1 | 470 I ±5% resistor (0402)                                       |
-| R10                            |     1 | 82 I ±5% resistor (0402)                                        |
-| R12                            |     1 | 39 I ±5% resistor (0402)                                        |
-| R14                            |     1 | 22 I ±5% resistor (0402)                                        |
-| R15                            |     1 | 27 I ±5% resistor (0402)                                        |
-| R17, R50, R52-R55              |     6 | 1.00k I ±1% resistors (0402)                                    |
-| R24, R25                       |     2 | 100 I ±1% resistors (0402)                                      |
-| S1, S2                         |     2 | SP3T switches                                                   |
-| U1                             |     1 | Limiting amplifier/laser driver (24 TQFN-EP*) Maxim MAX3710ETG+ |
-| U2                             |     1 | EEPROM Atmel                                                    |
-| -                              |     1 | HFRD46-1 USB interface card                                     |
-| -                              |     1 | PCB: MAX3710 EVALUATION BOARD+, REV A                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | Ferrite bead (0402) Murata BLM15HG102 |
+| L3, L5, L6 | 3 | 4.7 F H ±20% inductors |
+| Q1, Q2, Q3 | 3 | npn transistors |
+| R1, R3, R19 | 3 | 4.7k I ±5% resistors (0402) |
+| R2, R26, R32, R35-R38, R43-R46 | 11 | Not installed, resistors |
+| R4, R51 | 2 | 10.0k I ±1% resistors (0402) |
+| R5, R6, R39-R42 | 6 | 0 I resistors (0402) |
+| R7 | 1 | 10 I ±5% resistor (0402) |
+| R8 | 1 | 6.04k I ±1% resistor (0402) |
+| R9 | 1 | 470 I ±5% resistor (0402) |
+| R10 | 1 | 82 I ±5% resistor (0402) |
+| R12 | 1 | 39 I ±5% resistor (0402) |
+| R14 | 1 | 22 I ±5% resistor (0402) |
+| R15 | 1 | 27 I ±5% resistor (0402) |
+| R17, R50, R52-R55 | 6 | 1.00k I ±1% resistors (0402) |
+| R24, R25 | 2 | 100 I ±1% resistors (0402) |
+| S1, S2 | 2 | SP3T switches |
+| U1 | 1 | Limiting amplifier/laser driver (24 TQFN-EP*) Maxim MAX3710ETG+ |
+| U2 | 1 | EEPROM Atmel |
+| - | 1 | HFRD46-1 USB interface card |
+| - | 1 | PCB: MAX3710 EVALUATION BOARD+, REV A |
 
 ## Quick Start
 
@@ -207,8 +207,8 @@ Figure 9. MAX3710 EV Kit PC Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3710EVKIT+ | EV Kit |
 
 ## MAX3710 Evaluation Kit
@@ -221,10 +221,10 @@ Figure 9. MAX3710 EV Kit PC Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                           | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------|-----------------|
-|                 0 | 8/11            | Initial release                       | -               |
-|                 1 | 10/12           | Updated resistor R2 in Component List | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/11 | Initial release | - |
+| 1 | 10/12 | Updated resistor R2 in Component List | 1 |
 
 <!-- image -->
 

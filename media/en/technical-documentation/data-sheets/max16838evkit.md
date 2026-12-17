@@ -23,33 +23,33 @@ The MAX16838 EV kit operates from a DC supply voltage of 7V up to the HB LED str
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16838EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| C1            |     1 | 10 F F, 50V electrolytic capacitor (6.3mm x 6.0mm case) SANYO 50CE10KX          |
-| C2            |     1 | 47 F F, 50V electrolytic capacitor (6.3mm x 7.7mm case) SANYO 50CE47KX          |
-| C3, C6        |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H104K          |
-| C4, C5, C9    |     3 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K            |
-| C7            |     1 | 47 F F, 50V electrolytic capacitor (6.3mm x 7.7mm case) Panasonic EEE-FK1H470XP |
-| C8            |     1 | 33 F F, 50V electrolytic capacitor (6.3mm x 7.7mm case) SANYO 50CE33KX          |
-| C10           |     1 | 1000pF Q 10%, 25V X7R ceramic capacitor (0805) Murata GRM216R71E102K            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 F F, 50V electrolytic capacitor (6.3mm x 6.0mm case) SANYO 50CE10KX |
+| C2 | 1 | 47 F F, 50V electrolytic capacitor (6.3mm x 7.7mm case) SANYO 50CE47KX |
+| C3, C6 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H104K |
+| C4, C5, C9 | 3 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K |
+| C7 | 1 | 47 F F, 50V electrolytic capacitor (6.3mm x 7.7mm case) Panasonic EEE-FK1H470XP |
+| C8 | 1 | 33 F F, 50V electrolytic capacitor (6.3mm x 7.7mm case) SANYO 50CE33KX |
+| C10 | 1 | 1000pF Q 10%, 25V X7R ceramic capacitor (0805) Murata GRM216R71E102K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C11           |     1 | 0.22 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H224K     |
-| C12, C13      |     0 | Not installed, ceramic capacitors (0603)                                   |
-| C14           |     1 | 4700pF Q 5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C2A472JA       |
-| C15, C16      |     2 | 2200pF Q 5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C2A222JA      |
-| D1            |     1 | 40V, 3A Schottky diode (SMA) Diodes Inc. B340LA                            |
-| D2            |     1 | 75V, 250mA high-speed diode (SOT23) Central Semi CMPD914E (Top Mark: C5DE) |
-| JU1           |     1 | 3-pin header                                                               |
-| JU2, JU3      |     2 | 2-pin headers                                                              |
-| L1            |     1 | 10 F H Q 20%, 3.5A inductor Coilcraft MSS734-103ML                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 0.22 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H224K |
+| C12, C13 | 0 | Not installed, ceramic capacitors (0603) |
+| C14 | 1 | 4700pF Q 5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C2A472JA |
+| C15, C16 | 2 | 2200pF Q 5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C2A222JA |
+| D1 | 1 | 40V, 3A Schottky diode (SMA) Diodes Inc. B340LA |
+| D2 | 1 | 75V, 250mA high-speed diode (SOT23) Central Semi CMPD914E (Top Mark: C5DE) |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3 | 2 | 2-pin headers |
+| L1 | 1 | 10 F H Q 20%, 3.5A inductor Coilcraft MSS734-103ML |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -59,42 +59,42 @@ The MAX16838 EV kit operates from a DC supply voltage of 7V up to the HB LED str
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| L2            |     1 | 33 F H Q 20%, 2.9A inductor Coilcraft MSS1246-333ML              |
-| R1            |     1 | 169k I Q 1% resistor (0805) Use lead-free only                   |
-| R2, R4        |     2 | 40.2k I Q 1% resistors (0805) Use lead-free only                 |
-| R3            |     1 | 172k I Q 1% resistor (0805) Use lead-free only                   |
-| R5, R6        |     2 | 2.2 I Q 5% resistors (0805) Use lead-free only                   |
-| R7            |     1 | 0.12 I Q 1%, 1W sense resistor (2010) IRC LRC-LR2010LF-01-R120-F |
-| R8            |     1 | 22.1k I Q 1% resistor (0805)                                     |
-| R9            |     1 | 619k I Q 1% resistor (0805)                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2 | 1 | 33 F H Q 20%, 2.9A inductor Coilcraft MSS1246-333ML |
+| R1 | 1 | 169k I Q 1% resistor (0805) Use lead-free only |
+| R2, R4 | 2 | 40.2k I Q 1% resistors (0805) Use lead-free only |
+| R3 | 1 | 172k I Q 1% resistor (0805) Use lead-free only |
+| R5, R6 | 2 | 2.2 I Q 5% resistors (0805) Use lead-free only |
+| R7 | 1 | 0.12 I Q 1%, 1W sense resistor (2010) IRC LRC-LR2010LF-01-R120-F |
+| R8 | 1 | 22.1k I Q 1% resistor (0805) |
+| R9 | 1 | 619k I Q 1% resistor (0805) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| R10           |     1 | 10k I Q 5% resistor (0805)                               |
-| R11           |     1 | 11k I Q 5% resistor (0805)                               |
-| R12           |     1 | 1.6k I Q 5% resistor (0805)                              |
-| R13           |     1 | 15k I Q 1% resistor (0805)                               |
-| R14           |     1 | 21k I Q 1% resistor (0805)                               |
-| R15           |     1 | 30.1k I Q 1% resistor (0805)                             |
-| SGND          |     1 | Black miniature PC test point                            |
-| U1            |     1 | Dual-channel LED driver (20 TQFN-EP*) Maxim MAX16838ATP+ |
-| VCC           |     1 | Red miniature PC test point                              |
-| -             |     3 | Shunts (JU1, JU2, JU3)                                   |
-| -             |     1 | PCB: MAX16838 EVALUATION KIT+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R10 | 1 | 10k I Q 5% resistor (0805) |
+| R11 | 1 | 11k I Q 5% resistor (0805) |
+| R12 | 1 | 1.6k I Q 5% resistor (0805) |
+| R13 | 1 | 15k I Q 1% resistor (0805) |
+| R14 | 1 | 21k I Q 1% resistor (0805) |
+| R15 | 1 | 30.1k I Q 1% resistor (0805) |
+| SGND | 1 | Black miniature PC test point |
+| U1 | 1 | Dual-channel LED driver (20 TQFN-EP*) Maxim MAX16838ATP+ |
+| VCC | 1 | Red miniature PC test point |
+| - | 3 | Shunts (JU1, JU2, JU3) |
+| - | 1 | PCB: MAX16838 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
 
 Note: Indicate that you are using the MAX16838 when contacting these component suppliers.
 
@@ -160,17 +160,17 @@ To reconfigure the circuit for another current-sink threshold, replace resistor 
 
 Table 1. Enable and UVLO (JU1)
 
-| SHUNT POSITION   | EN PIN                              | EV KIT OPERATION                               |
-|------------------|-------------------------------------|------------------------------------------------|
-| 1-2              | Connected to EN PCB pad             | External controller enabled (no on-board UVLO) |
-| 2-3              | Connected to UVLO R1 and R2 divider | Enabled (UVLO operating)                       |
+| SHUNT POSITION | EN PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2 | Connected to EN PCB pad | External controller enabled (no on-board UVLO) |
+| 2-3 | Connected to UVLO R1 and R2 divider | Enabled (UVLO operating) |
 
 ## Table 2. HB LED Current (JU2)
 
-| SHUNT POSITION   | ISET PIN                 |   HB LED CURRENT SINK (mA) |
-|------------------|--------------------------|----------------------------|
-| Not installed    | Connected to R13         |                        100 |
-| Installed        | Connected to R13 and R15 |                        150 |
+| SHUNT POSITION | ISET PIN | HB LED CURRENT SINK (mA) |
+| - | - | - |
+| Not installed | Connected to R13 | 100 |
+| Installed | Connected to R13 and R15 | 150 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -201,10 +201,10 @@ The MAX16838 EV kit features a FLT signal that is pulled up to VCC by resistor R
 
 Table 3. Configuration for Higher Rated LEDs Current (JU3)
 
-| SHUNT POSITION   | CHANNEL OPERATION                   |
-|------------------|-------------------------------------|
-| Not installed    | LED maximum current = 150mA/channel |
-| Installed        | LED string maximum current = 300mA  |
+| SHUNT POSITION | CHANNEL OPERATION |
+| - | - |
+| Not installed | LED maximum current = 150mA/channel |
+| Installed | LED string maximum current = 300mA |
 
 Note: The series-connected HB LED string must be rated no less than 200mA.
 

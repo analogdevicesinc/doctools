@@ -164,14 +164,14 @@ The  high-speed  digital  inputs  (DATA\_  and  RCV\_)  are intended for use wit
 
 ## Table 1. Power Supplies Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                 |
-|----------|------------------|-------------------------------------------------------------|
-| J2       | 1-2*             | Connects VEE to the negative power-supply input banana jack |
-| J2       | Open†            | Disconnects VEE from the negative input power supply        |
-| J3       | 1-2*             | Connects VCC to the positive power-supply input banana jack |
-| J3       | Open†            | Disconnects VCC from the positive input power supply        |
-| J4       | Open*            | Disconnects EP from GND                                     |
-| J4       | 1-2              | Connects EP to GND                                          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J2 | 1-2* | Connects VEE to the negative power-supply input banana jack |
+| J2 | Open† | Disconnects VEE from the negative input power supply |
+| J3 | 1-2* | Connects VCC to the positive power-supply input banana jack |
+| J3 | Open† | Disconnects VCC from the positive input power supply |
+| J4 | Open* | Disconnects EP from GND |
+| J4 | 1-2 | Connects EP to GND |
 
 *Indicates default jumper state.
 
@@ -201,146 +201,146 @@ Tables 1, 2 and 3 provide a list for jumper settings.
 
 Table 2. Digital Interface Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                       |
-|----------|------------------|---------------------------------------------------|
-| DHV1     | 1-2*             | Connects channel 1 DHV to MAX5734 DAC output      |
-| DHV1     | Open             | Disconnects channel 1 DHV from MAX5734 DAC output |
-| DLV1     | 1-2*             | Connects channel 1 DLV to MAX5734 DAC output      |
-| DLV1     | Open             | Disconnects channel 1 DLV from MAX5734 DAC output |
-| DTV1     | 1-2*             | Connects channel 1 DTV to MAX5734 DAC output      |
-| DTV1     | Open             | Disconnects channel 1 DTV from MAX5734 DAC output |
-| CHV1     | 1-2*             | Connects channel 1 CHV to MAX5734 DAC output      |
-| CHV1     | Open             | Disconnects channel 1 CHV from MAX5734 DAC output |
-| CLV1     | 1-2*             | Connects channel 1 CLV to MAX5734 DAC output      |
-| CLV1     | Open             | Disconnects channel 1 CLV from MAX5734 DAC output |
-| LDV1     | 1-2*             | Connects channel 1 LDV to MAX5734 DAC output      |
-| LDV1     | Open             | Disconnects channel 1 LDV from MAX5734 DAC output |
-| COMPHI   | 1-2*             | Connects COMPHI to MAX5734 DAC output             |
-| COMPHI   | Open             | Disconnects COMPHI from MAX5734 DAC output        |
-|          | 1-2*             | Connects COMPLO to MAX5734 DAC output             |
-| COMPLO   | Open             | Disconnects COMPLO from MAX5734 DAC output        |
-| DHV2     | 1-2*             | Connects channel 2 DHV to MAX5734 DAC output      |
-| DHV2     | Open             | Disconnects channel 2 DHV from MAX5734 DAC output |
-| DLV2     | 1-2*             | Connects channel 2 DLV to MAX5734 DAC output      |
-| DLV2     | Open             | Disconnects channel 2 DLV from MAX5734 DAC output |
-| DTV2     | 1-2*             | Connects channel 2 DTV to MAX5734 DAC output      |
-| DTV2     | Open             | Disconnects channel 2 DTV from MAX5734 DAC output |
-| CHV2     | 1-2*             | Connects channel 2 CHV to MAX5734 DAC output      |
-| CHV2     | Open             | Disconnects channel 2 CHV from MAX5734 DAC output |
-| CLV2     | 1-2*             | Connects channel 2 CLV to MAX5734 DAC output      |
-| CLV2     | Open             | Disconnects channel 2 CLV from MAX5734 DAC output |
-| LDV2     | 1-2*             | Connects channel 2 LDV to MAX5734 DAC output      |
-| LDV2     | Open             | Disconnects channel 2 LDV from MAX5734 DAC output |
-|          | 1-2*             | Connects channel 3 DHV to MAX5734 DAC output      |
-| DHV3     | Open             | Disconnects channel 3 DHV from MAX5734 DAC output |
-| DLV3     | 1-2*             | Connects channel 3 DLV to MAX5734 DAC output      |
-| DLV3     | Open             | Disconnects channel 3 DLV from MAX5734 DAC output |
-| DTV3     | 1-2*             | Connects channel 3 DTV to MAX5734 DAC output      |
-| DTV3     | Open             | Disconnects channel 3 DTV from MAX5734 DAC output |
-| CHV3     | 1-2*             | Connects channel 3 CHV to MAX5734 DAC output      |
-| CHV3     | Open             | Disconnects channel 3 CHV from MAX5734 DAC output |
-| CLV3     | 1-2*             | Connects channel 3 CLV to MAX5734 DAC output      |
-| CLV3     |                  | Disconnects channel 3 CLV from MAX5734 DAC        |
-|          | Open             | output                                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| DHV1 | 1-2* | Connects channel 1 DHV to MAX5734 DAC output |
+| DHV1 | Open | Disconnects channel 1 DHV from MAX5734 DAC output |
+| DLV1 | 1-2* | Connects channel 1 DLV to MAX5734 DAC output |
+| DLV1 | Open | Disconnects channel 1 DLV from MAX5734 DAC output |
+| DTV1 | 1-2* | Connects channel 1 DTV to MAX5734 DAC output |
+| DTV1 | Open | Disconnects channel 1 DTV from MAX5734 DAC output |
+| CHV1 | 1-2* | Connects channel 1 CHV to MAX5734 DAC output |
+| CHV1 | Open | Disconnects channel 1 CHV from MAX5734 DAC output |
+| CLV1 | 1-2* | Connects channel 1 CLV to MAX5734 DAC output |
+| CLV1 | Open | Disconnects channel 1 CLV from MAX5734 DAC output |
+| LDV1 | 1-2* | Connects channel 1 LDV to MAX5734 DAC output |
+| LDV1 | Open | Disconnects channel 1 LDV from MAX5734 DAC output |
+| COMPHI | 1-2* | Connects COMPHI to MAX5734 DAC output |
+| COMPHI | Open | Disconnects COMPHI from MAX5734 DAC output |
+|  | 1-2* | Connects COMPLO to MAX5734 DAC output |
+| COMPLO | Open | Disconnects COMPLO from MAX5734 DAC output |
+| DHV2 | 1-2* | Connects channel 2 DHV to MAX5734 DAC output |
+| DHV2 | Open | Disconnects channel 2 DHV from MAX5734 DAC output |
+| DLV2 | 1-2* | Connects channel 2 DLV to MAX5734 DAC output |
+| DLV2 | Open | Disconnects channel 2 DLV from MAX5734 DAC output |
+| DTV2 | 1-2* | Connects channel 2 DTV to MAX5734 DAC output |
+| DTV2 | Open | Disconnects channel 2 DTV from MAX5734 DAC output |
+| CHV2 | 1-2* | Connects channel 2 CHV to MAX5734 DAC output |
+| CHV2 | Open | Disconnects channel 2 CHV from MAX5734 DAC output |
+| CLV2 | 1-2* | Connects channel 2 CLV to MAX5734 DAC output |
+| CLV2 | Open | Disconnects channel 2 CLV from MAX5734 DAC output |
+| LDV2 | 1-2* | Connects channel 2 LDV to MAX5734 DAC output |
+| LDV2 | Open | Disconnects channel 2 LDV from MAX5734 DAC output |
+|  | 1-2* | Connects channel 3 DHV to MAX5734 DAC output |
+| DHV3 | Open | Disconnects channel 3 DHV from MAX5734 DAC output |
+| DLV3 | 1-2* | Connects channel 3 DLV to MAX5734 DAC output |
+| DLV3 | Open | Disconnects channel 3 DLV from MAX5734 DAC output |
+| DTV3 | 1-2* | Connects channel 3 DTV to MAX5734 DAC output |
+| DTV3 | Open | Disconnects channel 3 DTV from MAX5734 DAC output |
+| CHV3 | 1-2* | Connects channel 3 CHV to MAX5734 DAC output |
+| CHV3 | Open | Disconnects channel 3 CHV from MAX5734 DAC output |
+| CLV3 | 1-2* | Connects channel 3 CLV to MAX5734 DAC output |
+| CLV3 |  | Disconnects channel 3 CLV from MAX5734 DAC |
+|  | Open | output |
 
 Evaluates: MAX9972
 
 Table 2. Digital Interface Jumper Settings (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                       |
-|----------|------------------|---------------------------------------------------|
-| LDV3     | 1-2*             | Connects channel 3 LDV to MAX5734 DAC output      |
-| LDV3     | Open             | Disconnects channel 3 LDV from MAX5734 DAC output |
-| DHV4     | 1-2*             | Connects channel 4 DHV to MAX5734 DAC output      |
-| DHV4     | Open             | Disconnects channel 4 DHV from MAX5734 DAC output |
-| DLV4     | 1-2*             | Connects channel 4 DLV to MAX5734 DAC output      |
-| DLV4     | Open             | Disconnects channel 4 DLV from MAX5734 DAC output |
-| DTV4     | 1-2*             | Connects channel 4 DTV to MAX5734 DAC output      |
-| DTV4     | Open             | Disconnects channel 4 DTV from MAX5734 DAC output |
-| CHV4     | 1-2*             | Connects channel 4 CHV to MAX5734 DAC output      |
-| CHV4     | Open             | Disconnects channel 4 CHV from MAX5734 DAC output |
-| CLV4     | 1-2*             | Connects channel 4 CLV to MAX5734 DAC output      |
-| CLV4     | Open             | Disconnects channel 4 CLV from MAX5734 DAC output |
-| LDV4     | 1-2*             | Connects channel 4 LDV to MAX5734 DAC output      |
-| LDV4     | Open             | Disconnects channel 4 LDV from MAX5734 DAC output |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| LDV3 | 1-2* | Connects channel 3 LDV to MAX5734 DAC output |
+| LDV3 | Open | Disconnects channel 3 LDV from MAX5734 DAC output |
+| DHV4 | 1-2* | Connects channel 4 DHV to MAX5734 DAC output |
+| DHV4 | Open | Disconnects channel 4 DHV from MAX5734 DAC output |
+| DLV4 | 1-2* | Connects channel 4 DLV to MAX5734 DAC output |
+| DLV4 | Open | Disconnects channel 4 DLV from MAX5734 DAC output |
+| DTV4 | 1-2* | Connects channel 4 DTV to MAX5734 DAC output |
+| DTV4 | Open | Disconnects channel 4 DTV from MAX5734 DAC output |
+| CHV4 | 1-2* | Connects channel 4 CHV to MAX5734 DAC output |
+| CHV4 | Open | Disconnects channel 4 CHV from MAX5734 DAC output |
+| CLV4 | 1-2* | Connects channel 4 CLV to MAX5734 DAC output |
+| CLV4 | Open | Disconnects channel 4 CLV from MAX5734 DAC output |
+| LDV4 | 1-2* | Connects channel 4 LDV to MAX5734 DAC output |
+| LDV4 | Open | Disconnects channel 4 LDV from MAX5734 DAC output |
 
 *Indicates default jumper state.
 
 ## Table 3. Test Points and Their Functions
 
-| TEST POINT   | DESCRIPTION                                                         |
-|--------------|---------------------------------------------------------------------|
-| RSTB         | Active-Low Serial-Port Reset Input                                  |
-| LOADB        | Active-Low Serial-Port Load Input                                   |
-| CSB          | Active-Low Serial-Port Chip-Select Input for MAX9972                |
-| SCLK         | Serial-Port Clock Input                                             |
-| DIN          | Serial-Port Data Input                                              |
-| DOUT         | Serial-Port Data Output                                             |
-| CS_DAC       | Active-Low Serial-Port Chip-Select Input for MAX5734 32-Channel DAC |
-| DSP          | Digital Serial-Interface Select Input                               |
-| TEMP         | Temperature Sensor Output                                           |
-| SENSE1       | Channel 1 PMU Sense Connection                                      |
-| FORCE1       | Channel 1 PMU Force Connection                                      |
-| PMU1         | Channel 1 Parametric Measurement Connection                         |
-| SENSE2       | Channel 2 PMU Sense Connection                                      |
-| FORCE2       | Channel 2 PMU Force Connection                                      |
-| PMU2         | Channel 2 Parametric Measurement Connection                         |
-| SENSE3       | Channel 3 PMU Sense Connection                                      |
-| FORCE3       | Channel 3 PMU Force Connection                                      |
-| PMU3         | Channel 3 Parametric Measurement Connection                         |
-| SENSE4       | Channel 4 PMU Sense Connection                                      |
-| FORCE4       | Channel 4 PMU Force Connection                                      |
-| PMU4         | Channel 4 Parametric Measurement Connection                         |
+| TEST POINT | DESCRIPTION |
+| - | - |
+| RSTB | Active-Low Serial-Port Reset Input |
+| LOADB | Active-Low Serial-Port Load Input |
+| CSB | Active-Low Serial-Port Chip-Select Input for MAX9972 |
+| SCLK | Serial-Port Clock Input |
+| DIN | Serial-Port Data Input |
+| DOUT | Serial-Port Data Output |
+| CS_DAC | Active-Low Serial-Port Chip-Select Input for MAX5734 32-Channel DAC |
+| DSP | Digital Serial-Interface Select Input |
+| TEMP | Temperature Sensor Output |
+| SENSE1 | Channel 1 PMU Sense Connection |
+| FORCE1 | Channel 1 PMU Force Connection |
+| PMU1 | Channel 1 Parametric Measurement Connection |
+| SENSE2 | Channel 2 PMU Sense Connection |
+| FORCE2 | Channel 2 PMU Force Connection |
+| PMU2 | Channel 2 Parametric Measurement Connection |
+| SENSE3 | Channel 3 PMU Sense Connection |
+| FORCE3 | Channel 3 PMU Force Connection |
+| PMU3 | Channel 3 Parametric Measurement Connection |
+| SENSE4 | Channel 4 PMU Sense Connection |
+| FORCE4 | Channel 4 PMU Force Connection |
+| PMU4 | Channel 4 Parametric Measurement Connection |
 
 Evaluates: MAX9972
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9972EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
 
 ## MAX9972 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                                                                 |   QTY | MFG PART #                                                                                    | MANUFACTURER                              | VALUE        | DESCRIPTION                                                                                                             |
-|--------|-----------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------------------------------|-------------------------------------------|--------------|-------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1-C17                                                                                  |    17 | C1608C0G1H103J080AA; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01                                  | TDK; TDK; MURATA                          | 0.01UF       | CAP; SMT (0603); 0.01UF; 5%; 50V; C0G; CERAMIC                                                                          |
-|      2 | C18, C21, C23-C25, C27                                                                  |     6 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA; CGA3E2X7R1H104K080AD; CL10B104KB8WPN | MURATA; MURATA; TDK; TDK; SAMSUNG         | 0.1UF        | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC                                                                          |
-|      3 | C19, C20, C26, C29-C32                                                                  |     7 | UMK107BJ105KA; C1608X5R1H105K080AB; CL10A105KB8NNN; GRM188R61H105KAAL                         | TAIYO YUDEN; TDK; SAMSUNG; MURATA         | 1UF          | CAP; SMT (0603); 1UF; 10%; 50V; X5R; CERAMIC                                                                            |
-|      4 | C22, C28                                                                                |     2 | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | TDK; SAMSUNG ELECTRONICS; MURATA;; MURATA | 10UF         | CAP; SMT (0603); 10UF; 20%; 25V; X5R; CERAMIC                                                                           |
-|      5 | CHV1-CHV4, CLV1-CLV4, COMPHI, COMPLO, DHV1-DHV4, DLV1-DLV4, DTV1-DTV4, J2-J4, LDV1-LDV4 |    29 | PEC02SAAN                                                                                     | SULLINS                                   | PEC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                               |
-|      6 | CMPH1-CMPH4, CMPL1-CMPL4, DATA1-DATA4, DUT1-DUT4, RCV1-RCV4                             |    20 | 142-0701-851                                                                                  | JOHNSON COMPONENTS                        | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                             |
-|      7 | GND, VCC, VEE                                                                           |     3 | 3267                                                                                          | POMONA ELECTRONICS                        | 3267         | CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN                                           |
-|      8 | GND2                                                                                    |     1 | 5012                                                                                          | KEYSTONE                                  | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      9 | J1                                                                                      |     1 | PEC10DAAN                                                                                     | SULLINS ELECTRONICS CORP                  | PEC10DAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 20PINS                                                              |
-|     10 | J16, J51                                                                                |     2 | PBC10SAAN                                                                                     | SULLINS ELECTRONICS CORP                  | PBC10SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC                                       |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | C1-C17 | 17 | C1608C0G1H103J080AA; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK; TDK; MURATA | 0.01UF | CAP; SMT (0603); 0.01UF; 5%; 50V; C0G; CERAMIC |
+| 2 | C18, C21, C23-C25, C27 | 6 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA; CGA3E2X7R1H104K080AD; CL10B104KB8WPN | MURATA; MURATA; TDK; TDK; SAMSUNG | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| 3 | C19, C20, C26, C29-C32 | 7 | UMK107BJ105KA; C1608X5R1H105K080AB; CL10A105KB8NNN; GRM188R61H105KAAL | TAIYO YUDEN; TDK; SAMSUNG; MURATA | 1UF | CAP; SMT (0603); 1UF; 10%; 50V; X5R; CERAMIC |
+| 4 | C22, C28 | 2 | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | TDK; SAMSUNG ELECTRONICS; MURATA;; MURATA | 10UF | CAP; SMT (0603); 10UF; 20%; 25V; X5R; CERAMIC |
+| 5 | CHV1-CHV4, CLV1-CLV4, COMPHI, COMPLO, DHV1-DHV4, DLV1-DLV4, DTV1-DTV4, J2-J4, LDV1-LDV4 | 29 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 6 | CMPH1-CMPH4, CMPL1-CMPL4, DATA1-DATA4, DUT1-DUT4, RCV1-RCV4 | 20 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 7 | GND, VCC, VEE | 3 | 3267 | POMONA ELECTRONICS | 3267 | CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN |
+| 8 | GND2 | 1 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 9 | J1 | 1 | PEC10DAAN | SULLINS ELECTRONICS CORP | PEC10DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 20PINS |
+| 10 | J16, J51 | 2 | PBC10SAAN | SULLINS ELECTRONICS CORP | PBC10SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; -65 DEGC TO +125 DEGC |
 
 Evaluates: MAX9972
 
 ## MAX9972 EV Kit Schematic Diagrams (continued)
 
-| ITEM   | REF_DES   |       |   QTY | MFG PART #                                                   | MANUFACTURER                                | VALUE          | DESCRIPTION                                                                                                      |
-|--------|-----------|-------|-------|--------------------------------------------------------------|---------------------------------------------|----------------|------------------------------------------------------------------------------------------------------------------|
-| 11     | L2, L3    |       |     2 | DFE252012F-100M                                              | MURATA                                      | 10UH           | INDUCTOR; SMT (1008); SHIELDED; 10UH; 20%; 0.95A                                                                 |
-| 12     | MH1-MH4   |       |     4 | 9032                                                         | KEYSTONE                                    | 9032           | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                        |
-| 13     | R1        |       |     1 | CRCW06031M69FK                                               | VISHAY DALE                                 | 1.69M          | RES; SMT (0603); 1.69M; 1%; +/-100PPM/DEGK; 0.1000W                                                              |
-| 14     | R2        |       |     1 | CRCW06031M20FK                                               | VISHAY DALE                                 | 1.2M           | RES; SMT (0603); 1.2M; 1%; +/-100PPM/DEGC; 0.1000W                                                               |
-| 15     | R8        |       |     1 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF              | VISHAY; PANASONIC; BOURNS                   | 1K             | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W                                                                 |
-| 16     | R9        |       |     1 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00; CR0603AJ/-000ELF | VISHAY; ROHMSEMICONDUCTOR; PANASONIC;BOURNS | 0              | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                                      |
-| 17     | U1        |       |     1 | MAX40026ATA+                                                 | MAXIM                                       | MAX40026ATA+   | IC; COMP; 280PS HIGH-SPEED COMPARATOR; ULTRA-LOWDISPERSION WITH LVDS OUTPUTS; TDFN8-EP                           |
-| 18     | U2        |       |     1 | MAX32625PICO                                                 | MAXIM                                       | MAX32625PICO   | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD; |
-| 19     | U3        |       |     1 | MAX1735EUK30+                                                | MAXIM                                       | MAX1735EUK30+  | IC; VREG; NEGATIVE-OUTPUT LOW-DROPOUT LINEAR REGULATOR; SOT23-5                                                  |
-| 20     | U4, U8    |       |     2 | MAX1726EUK50+                                                | MAXIM                                       | MAX1726EUK50+  | IC; VREG; ULTRA-LOW IQ LOW-DROPOUT LINEAR REGULATOR; SOT23-5                                                     |
-| 21     | U5        |       |     1 | MAX1725EUK+                                                  | MAXIM                                       | MAX1725EUK+    | IC; REG; 12V; ULTRA-LOW IQ; LOW-DROPOUT LINEAR REGULATOR; SOT23-5                                                |
-| 22     | U6        |       |     1 | MAX5734AUTN+                                                 | MAXIM                                       | MAX5734AUTN+   | IC; DAC; 32-CHANNEL; 16-BIT; +/-8 MAX INL; VOLTAGE-OUTPUT DAC WITH SERIAL INTERFACE; TQFN56-EP 8X8               |
-| 23     | U7        |       |     1 | MAX6126AASA30+                                               | MAXIM                                       | MAX6126AASA30+ | IC; VREF;VOLTAGE REFERENCE;NSOIC8                                                                                |
-| 24     | U9        |       |     1 | MAX9972ACCS+                                                 | MAXIM                                       | MAX9972ACCS+   | IC; DRV; QUAD ULTRA-LOW-POWER 300MBPS ATE DRIVER/COMPARATOR; TQFP80-EP 12X12                                     |
-| 25     | Z1        |       |     1 | 10-6327-01G                                                  | AAVID                                       | 10-6327-01G    | MACHINE FABRICATED; Q-PUSHPIN; 28.5MMX28.5MMX10MM; BGA SPRING TYPE; BLACK ANNODIZED ALUMINUM                     |
-| 26     | PCB       |       |     1 | MAX9972                                                      | MAXIM                                       | PCB            | PCB:MAX9972                                                                                                      |
-| 27     | MISC1     | DNI   |     1 | 3025010-03                                                   | QUALTEK ELECTRONICS CORP                    | 3025010-03     | CONNECTOR; MALE; USB-A_MINI-B; USB 4P(A)/M - USB MINI 5P(B)/M; STRAIGHT; 36IN                                    |
-| TOTAL  | TOTAL     | TOTAL |   110 |                                                              |                                             |                |                                                                                                                  |
+| ITEM | REF_DES |  | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 11 | L2, L3 |  | 2 | DFE252012F-100M | MURATA | 10UH | INDUCTOR; SMT (1008); SHIELDED; 10UH; 20%; 0.95A |
+| 12 | MH1-MH4 |  | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 13 | R1 |  | 1 | CRCW06031M69FK | VISHAY DALE | 1.69M | RES; SMT (0603); 1.69M; 1%; +/-100PPM/DEGK; 0.1000W |
+| 14 | R2 |  | 1 | CRCW06031M20FK | VISHAY DALE | 1.2M | RES; SMT (0603); 1.2M; 1%; +/-100PPM/DEGC; 0.1000W |
+| 15 | R8 |  | 1 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF | VISHAY; PANASONIC; BOURNS | 1K | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 16 | R9 |  | 1 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00; CR0603AJ/-000ELF | VISHAY; ROHMSEMICONDUCTOR; PANASONIC;BOURNS | 0 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
+| 17 | U1 |  | 1 | MAX40026ATA+ | MAXIM | MAX40026ATA+ | IC; COMP; 280PS HIGH-SPEED COMPARATOR; ULTRA-LOWDISPERSION WITH LVDS OUTPUTS; TDFN8-EP |
+| 18 | U2 |  | 1 | MAX32625PICO | MAXIM | MAX32625PICO | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD; |
+| 19 | U3 |  | 1 | MAX1735EUK30+ | MAXIM | MAX1735EUK30+ | IC; VREG; NEGATIVE-OUTPUT LOW-DROPOUT LINEAR REGULATOR; SOT23-5 |
+| 20 | U4, U8 |  | 2 | MAX1726EUK50+ | MAXIM | MAX1726EUK50+ | IC; VREG; ULTRA-LOW IQ LOW-DROPOUT LINEAR REGULATOR; SOT23-5 |
+| 21 | U5 |  | 1 | MAX1725EUK+ | MAXIM | MAX1725EUK+ | IC; REG; 12V; ULTRA-LOW IQ; LOW-DROPOUT LINEAR REGULATOR; SOT23-5 |
+| 22 | U6 |  | 1 | MAX5734AUTN+ | MAXIM | MAX5734AUTN+ | IC; DAC; 32-CHANNEL; 16-BIT; +/-8 MAX INL; VOLTAGE-OUTPUT DAC WITH SERIAL INTERFACE; TQFN56-EP 8X8 |
+| 23 | U7 |  | 1 | MAX6126AASA30+ | MAXIM | MAX6126AASA30+ | IC; VREF;VOLTAGE REFERENCE;NSOIC8 |
+| 24 | U9 |  | 1 | MAX9972ACCS+ | MAXIM | MAX9972ACCS+ | IC; DRV; QUAD ULTRA-LOW-POWER 300MBPS ATE DRIVER/COMPARATOR; TQFP80-EP 12X12 |
+| 25 | Z1 |  | 1 | 10-6327-01G | AAVID | 10-6327-01G | MACHINE FABRICATED; Q-PUSHPIN; 28.5MMX28.5MMX10MM; BGA SPRING TYPE; BLACK ANNODIZED ALUMINUM |
+| 26 | PCB |  | 1 | MAX9972 | MAXIM | PCB | PCB:MAX9972 |
+| 27 | MISC1 | DNI | 1 | 3025010-03 | QUALTEK ELECTRONICS CORP | 3025010-03 | CONNECTOR; MALE; USB-A_MINI-B; USB 4P(A)/M - USB MINI 5P(B)/M; STRAIGHT; 36IN |
+| TOTAL | TOTAL | TOTAL | 110 |  |  |  |  |
 
 Evaluates: MAX9972
 
@@ -424,9 +424,9 @@ Evaluates: MAX9972
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 12/20           | Release for market intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/20 | Release for market intro | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

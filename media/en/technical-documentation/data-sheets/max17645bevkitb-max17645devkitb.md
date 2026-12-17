@@ -90,11 +90,11 @@ The EN/UVLO PCB pads on the EV kits support external Enable/Disable control of t
 
 ## Table 1. Converter EN/UVLO Jumper (JU101, JU201) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                                             | OUTPUT                                               |
-|------------------|-----------------------------------------------------------------------------------------|------------------------------------------------------|
-| 1-2              | Connected to VIN                                                                        | Enabled                                              |
-| 2-3              | Connected to SGND                                                                       | Disabled                                             |
-| Not installed*   | Connected to center node of respective resistive divider (R101 and R102, R201 and R202) | Programmed to startup at desired input voltage level |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VIN | Enabled |
+| 2-3 | Connected to SGND | Disabled |
+| Not installed* | Connected to center node of respective resistive divider (R101 and R102, R201 and R202) | Programmed to startup at desired input voltage level |
 
 *Default position
 
@@ -172,8 +172,8 @@ Application
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17645BEVKITB# | EV Kit |
 | MAX17645DEVKITB# | EV Kit |
 
@@ -181,15 +181,15 @@ Application
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE             |
-|-----------------|---------------------|
-| Murata Americas | www.murata.com      |
-| TDK Corp        | www.tdk.com         |
-| Vishay          | www.vishay.com      |
-| Panasonic       | www.panasonic.com   |
-| Coilcraft       | www.coilcraft.com   |
-| Taiyo yuden     | www.ty-top.com      |
-| SullinsCorp     | www.sullinscorp.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| TDK Corp | www.tdk.com |
+| Vishay | www.vishay.com |
+| Panasonic | www.panasonic.com |
+| Coilcraft | www.coilcraft.com |
+| Taiyo yuden | www.ty-top.com |
+| SullinsCorp | www.sullinscorp.com |
 
 Note: Indicate that you are using the MAX17645B/MAX17645D when contacting these component suppliers.
 
@@ -207,28 +207,28 @@ Evaluates: MAX17645 in
 
 ## MAX17645BEVKITB#/MAX17645DEVKITB# EV Kits Bill of Materials
 
-|   Sl. No. | DESIGNATOR             | DESCRIPTION                                                               |   QTY | PART NUMBER                  |
-|-----------|------------------------|---------------------------------------------------------------------------|-------|------------------------------|
-|         1 | C101, C201             | 2.2µF, 10%, 50V, X7R, Ceramic capacitor (1206)                            |     2 | TDK C3216X7R1H225K160AE      |
-|         2 | C102, C202             | 1µF, 10%, 16V, X7R, Ceramic capacitor (0603)                              |     2 | TDK C1608X7R1C105K080AC      |
-|         3 | C103, C203             | 22µF, 20%, 16V, X7R, Ceramic capacitor (1206)                             |     2 | MURATA GRM31CZ71C226ME15     |
-|         4 | C104, C110, C204, C210 | 150pF, 5%, 100V, COG, Ceramic capacitor (0402)                            |     4 | TDK C1005C0G2A151J050BA      |
-|         5 | C105, C109, C205, C209 | 0.1µF, 10%, 50V, X7R, Ceramic capacitor (0402)                            |     4 | TDK C1005X7R1H104K050BE      |
-|         6 | C106, C206             | 22µF, 20%, 50V, Electrolytic capacitor                                    |     2 | PANASONIC EEE-TG1H220P       |
-|         7 | C112, C212             | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402)                            |     2 | TAIYO YUDEN EMK105B7104KV    |
-|         8 | L102, L202             | INDUCTOR, 10µH; 20%; 2.8A (4mm x 4mm)                                     |     2 | COILCRAFT XGL4040-103ME      |
-|         9 | R101, R201             | 3.32MΩ ±1%, 1/16W, resistor (0402)                                        |     2 | VISHAY DALE CRCW04023M32FK   |
-|        10 | R102, R202             | 715kΩ ±1%, 1/10W, resistor (0402)                                         |     2 | PANASONIC ERJ-2RKF7153       |
-|        11 | R103, R203             | 102kΩ ±1%, 1/16W, resistor (0402)                                         |     2 | VISHAY DALE CRCW0402102KFK   |
-|        12 | R104, R204             | 22.1kΩ ±1%, 1/16W, resistor (0402)                                        |     2 | VISHAY DALE CRCW040222K1FK   |
-|        13 | R105, R205             | 10kΩ ±1%, 1/16W, resistor (0402)                                          |     2 | YAGEO RC0402FR-0710KL        |
-|        14 | U101                   | High-efficiency; Synchronous step-down DC-DC Converter (8 TDFN 2mm x 2mm) |     1 | ANALOG DEVICES MAX17645BATA+ |
-|        15 | U201                   | High-efficiency; Synchronous step-down DC-DC Converter (8 TDFN 2mm x 2mm) |     1 | ANALOG DEVICES MAX17645DATA+ |
-|        16 | JU101, JU201           | 3-pin header                                                              |     2 | SULLINS PEC03SAAN            |
-|        17 |                        | Shunts                                                                    |     2 | SULLINS NPB02SVAN-RC         |
-|        18 | C107, C108, C207, C208 | OPEN: Capacitor (1206)                                                    |     0 | MURATA GRM31CR71H475KA12     |
-|        19 | C111, C113, C211, C213 | OPEN: Capacitor (0402)                                                    |     0 |                              |
-|        20 | L101, L201             | OPEN: Inductor (4mm x 4mm)                                                |     0 | COILCRAFT XGL4040-103ME      |
+| Sl. No. | DESIGNATOR | DESCRIPTION | QTY | PART NUMBER |
+| - | - | - | - | - |
+| 1 | C101, C201 | 2.2µF, 10%, 50V, X7R, Ceramic capacitor (1206) | 2 | TDK C3216X7R1H225K160AE |
+| 2 | C102, C202 | 1µF, 10%, 16V, X7R, Ceramic capacitor (0603) | 2 | TDK C1608X7R1C105K080AC |
+| 3 | C103, C203 | 22µF, 20%, 16V, X7R, Ceramic capacitor (1206) | 2 | MURATA GRM31CZ71C226ME15 |
+| 4 | C104, C110, C204, C210 | 150pF, 5%, 100V, COG, Ceramic capacitor (0402) | 4 | TDK C1005C0G2A151J050BA |
+| 5 | C105, C109, C205, C209 | 0.1µF, 10%, 50V, X7R, Ceramic capacitor (0402) | 4 | TDK C1005X7R1H104K050BE |
+| 6 | C106, C206 | 22µF, 20%, 50V, Electrolytic capacitor | 2 | PANASONIC EEE-TG1H220P |
+| 7 | C112, C212 | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402) | 2 | TAIYO YUDEN EMK105B7104KV |
+| 8 | L102, L202 | INDUCTOR, 10µH; 20%; 2.8A (4mm x 4mm) | 2 | COILCRAFT XGL4040-103ME |
+| 9 | R101, R201 | 3.32MΩ ±1%, 1/16W, resistor (0402) | 2 | VISHAY DALE CRCW04023M32FK |
+| 10 | R102, R202 | 715kΩ ±1%, 1/10W, resistor (0402) | 2 | PANASONIC ERJ-2RKF7153 |
+| 11 | R103, R203 | 102kΩ ±1%, 1/16W, resistor (0402) | 2 | VISHAY DALE CRCW0402102KFK |
+| 12 | R104, R204 | 22.1kΩ ±1%, 1/16W, resistor (0402) | 2 | VISHAY DALE CRCW040222K1FK |
+| 13 | R105, R205 | 10kΩ ±1%, 1/16W, resistor (0402) | 2 | YAGEO RC0402FR-0710KL |
+| 14 | U101 | High-efficiency; Synchronous step-down DC-DC Converter (8 TDFN 2mm x 2mm) | 1 | ANALOG DEVICES MAX17645BATA+ |
+| 15 | U201 | High-efficiency; Synchronous step-down DC-DC Converter (8 TDFN 2mm x 2mm) | 1 | ANALOG DEVICES MAX17645DATA+ |
+| 16 | JU101, JU201 | 3-pin header | 2 | SULLINS PEC03SAAN |
+| 17 |  | Shunts | 2 | SULLINS NPB02SVAN-RC |
+| 18 | C107, C108, C207, C208 | OPEN: Capacitor (1206) | 0 | MURATA GRM31CR71H475KA12 |
+| 19 | C111, C113, C211, C213 | OPEN: Capacitor (0402) | 0 |  |
+| 20 | L101, L201 | OPEN: Inductor (4mm x 4mm) | 0 | COILCRAFT XGL4040-103ME |
 
 ## MAX17645BEVKITB#/ MAX17645DEVKITB# Evaluation Kits
 
@@ -300,10 +300,10 @@ MAX17645BEVKITB#/MAX17645DEVKITB# EV Kits Component Placement Guide-Bottom Silks
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION             | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------|-----------------|
-|                 0 | 03/22           | Initial release         | -               |
-|                 1 | 06/22           | Updated datasheet title | 1-12            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 03/22 | Initial release | - |
+| 1 | 06/22 | Updated datasheet title | 1-12 |
 
 <!-- image -->
 

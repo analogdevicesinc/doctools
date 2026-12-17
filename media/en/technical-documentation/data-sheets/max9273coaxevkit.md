@@ -15,12 +15,12 @@ For  evaluation  using  a  standard  Rosenberger  twistedpair  cable,  order bot
 
 ## Component List
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                          |
-|-------------------------------------------------|-------|----------------------------------------------------------------------|
-| C1-C5                                           |     5 | 1000pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H102J  |
-| C6-C10, C101-C105, C111, C121, C131, C141, C151 |    15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K     |
-| C15, C16                                        |     2 | 0.22µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224K |
-| C21                                             |     1 | 4.7µF ±20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5 | 5 | 1000pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H102J |
+| C6-C10, C101-C105, C111, C121, C131, C141, C151 | 15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C15, C16 | 2 | 0.22µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H224K |
+| C21 | 1 | 4.7µF ±20%, 25V X7R ceramic capacitor (1206) Murata GCM31CR71E475M |
 
 Windows, Windows XP, and Windows Vista are registered trademarks and registered service marks of Microsoft Corporation.
 
@@ -39,13 +39,13 @@ with FAKRA Coaxial Cable
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                          |
-|------------------------|-------|----------------------------------------------------------------------|
-| C22, C24-C26, C109     |     5 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M   |
-| C23                    |     0 | Not installed, ceramic capacitor (1206)                              |
-| C106, C107, C122, C123 |     4 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J    |
-| C108                   |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K        |
-| C110                   |     1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C22, C24-C26, C109 | 5 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C23 | 0 | Not installed, ceramic capacitor (1206) |
+| C106, C107, C122, C123 | 4 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C108 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K |
+| C110 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
 
 <!-- image -->
 
@@ -53,28 +53,28 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION                                                                      |   QTY | DESCRIPTION                                                                            |
-|----------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------------------|
-| H_DIN6_0                                                                         |     1 | 14-pin (2 x 7) header                                                                  |
-| H_DIN15_7                                                                        |     1 | 18-pin (2 x 9) header                                                                  |
-| H_DIN21_16                                                                       |     1 | 12-pin (2 x 6) header                                                                  |
-| H_GPIO1, H_GPO, H_PCLKIN                                                         |     3 | 2-pin headers                                                                          |
-| J2, J3                                                                           |     2 | 50Ω right-angle FAKRA male plugs Rosenberger 59S2AX-400A5-Y or Amphenol FA1-NCRP-PCB-9 |
-| JU_AUTOS, JU_DRS, JU_MS, JU_PWDN, JU_RXSDA, JU_TXSCL, JU121, JU122, JU151, JU152 |    10 | 3-pin headers                                                                          |
-| JU21-JU23, JU153, JU154, JU_USB+5V                                               |     6 | 2-pin headers                                                                          |
-| JU_CONF0, JU_CONF1                                                               |     2 | 4-pin headers                                                                          |
-| JU101-JU108, JU141-JU144                                                         |     0 | Not installed, 2-pin headers- short (PCB trace)                                        |
-| L21-L23, L101                                                                    |     4 | 300Ω ±25%, 500mA ferrite beads (0603) TDK MMZ1608R301A                                 |
-| LED120, LED127, LED151-LED158                                                    |    10 | Red LEDs (0805)                                                                        |
-| LED126                                                                           |     1 | Green LED (0805)                                                                       |
-| R1, R2                                                                           |     0 | Not installed, 49.9kΩ 1% resistors                                                     |
-| R3, R4                                                                           |     0 | Not installed, 0Ω resistors (0603)                                                     |
-| R5, R6                                                                           |     2 | 49.9Ω ±1% resistors (0603)                                                             |
-| R101, R102                                                                       |     2 | 27Ω ±5% resistors (0603)                                                               |
-| R103                                                                             |     1 | 1.5kΩ ±5% resistor (0603)                                                              |
-| R104                                                                             |     1 | 470Ω ±5% resistor (0603)                                                               |
-| R111                                                                             |     1 | 2.2kΩ ±5% resistor (0603)                                                              |
-| R112, R122                                                                       |     2 | 10kΩ ±5% resistors (0603)                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H_DIN6_0 | 1 | 14-pin (2 x 7) header |
+| H_DIN15_7 | 1 | 18-pin (2 x 9) header |
+| H_DIN21_16 | 1 | 12-pin (2 x 6) header |
+| H_GPIO1, H_GPO, H_PCLKIN | 3 | 2-pin headers |
+| J2, J3 | 2 | 50Ω right-angle FAKRA male plugs Rosenberger 59S2AX-400A5-Y or Amphenol FA1-NCRP-PCB-9 |
+| JU_AUTOS, JU_DRS, JU_MS, JU_PWDN, JU_RXSDA, JU_TXSCL, JU121, JU122, JU151, JU152 | 10 | 3-pin headers |
+| JU21-JU23, JU153, JU154, JU_USB+5V | 6 | 2-pin headers |
+| JU_CONF0, JU_CONF1 | 2 | 4-pin headers |
+| JU101-JU108, JU141-JU144 | 0 | Not installed, 2-pin headers- short (PCB trace) |
+| L21-L23, L101 | 4 | 300Ω ±25%, 500mA ferrite beads (0603) TDK MMZ1608R301A |
+| LED120, LED127, LED151-LED158 | 10 | Red LEDs (0805) |
+| LED126 | 1 | Green LED (0805) |
+| R1, R2 | 0 | Not installed, 49.9kΩ 1% resistors |
+| R3, R4 | 0 | Not installed, 0Ω resistors (0603) |
+| R5, R6 | 2 | 49.9Ω ±1% resistors (0603) |
+| R101, R102 | 2 | 27Ω ±5% resistors (0603) |
+| R103 | 1 | 1.5kΩ ±5% resistor (0603) |
+| R104 | 1 | 470Ω ±5% resistor (0603) |
+| R111 | 1 | 2.2kΩ ±5% resistor (0603) |
+| R112, R122 | 2 | 10kΩ ±5% resistors (0603) |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -84,26 +84,26 @@ with FAKRA  Coaxial Cable
 
 * EP = Exposed pad.
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                   |
-|-----------------------------|-------|-------------------------------------------------------------------------------|
-| R121                        |     1 | 1.1kΩ ±5% resistor (0603)                                                     |
-| R123, R126, R127, R151-R158 |    11 | 1kΩ ±5% resistors (0603)                                                      |
-| RESETU12                    |     1 | Momentary pushbutton switch (6mm)                                             |
-| SWU15                       |     1 | DIP switch                                                                    |
-| U1                          |     1 | GMSL serializer (40 TQFN-EP*) Maxim MAX9273GTL/V+                             |
-| U2                          |     1 | 1.8V, 500mALDO regulator (8 µMAX ® -EP*) Maxim MAX1792EUA18+ (Top Mark: AAAA) |
-| U10                         |     1 | UART-to-USB converter (32 TQFP)                                               |
-| U11                         |     0 | Not installed, 93C46-type 3-wire EEPROM 16-bit architecture (8 SO)            |
-| U12                         |     1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+                |
-| U13                         |     1 | Quad three-state buffer (14 SO) ON Semi MC74AC125DR2                          |
-| U14                         |     1 | Level translator (14 TSSOP) Maxim MAX3378EEUD+                                |
-| U15                         |     1 | I 2 C I/O expander (24 QSOP) Maxim MAX7324AEG+                                |
-| USB1                        |     1 | USB type-B right-angle female receptacle                                      |
-| Y10                         |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0                     |
-| Y12                         |     1 | 14.7456MHz crystal (HCM49) Hong Kong X'tals SSM1474518AFHHF0                  |
-| -                           |     1 | USB high-speed A-to-B cables, 6ft                                             |
-| -                           |    17 | Shunts                                                                        |
-| -                           |     1 | PCB: MAX9273 COAX EVALUATION KIT                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R121 | 1 | 1.1kΩ ±5% resistor (0603) |
+| R123, R126, R127, R151-R158 | 11 | 1kΩ ±5% resistors (0603) |
+| RESETU12 | 1 | Momentary pushbutton switch (6mm) |
+| SWU15 | 1 | DIP switch |
+| U1 | 1 | GMSL serializer (40 TQFN-EP*) Maxim MAX9273GTL/V+ |
+| U2 | 1 | 1.8V, 500mALDO regulator (8 µMAX ® -EP*) Maxim MAX1792EUA18+ (Top Mark: AAAA) |
+| U10 | 1 | UART-to-USB converter (32 TQFP) |
+| U11 | 0 | Not installed, 93C46-type 3-wire EEPROM 16-bit architecture (8 SO) |
+| U12 | 1 | Ultra-high-speed microcontroller (44 TQFP) Maxim DS89C450-ENL+ |
+| U13 | 1 | Quad three-state buffer (14 SO) ON Semi MC74AC125DR2 |
+| U14 | 1 | Level translator (14 TSSOP) Maxim MAX3378EEUD+ |
+| U15 | 1 | I 2 C I/O expander (24 QSOP) Maxim MAX7324AEG+ |
+| USB1 | 1 | USB type-B right-angle female receptacle |
+| Y10 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0 |
+| Y12 | 1 | 14.7456MHz crystal (HCM49) Hong Kong X'tals SSM1474518AFHHF0 |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 17 | Shunts |
+| - | 1 | PCB: MAX9273 COAX EVALUATION KIT |
 
 │
 
@@ -111,14 +111,14 @@ with FAKRA  Coaxial Cable
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE             | WEBSITE                     |
-|----------------------------------------|-------------------|-----------------------------|
-| Amphenol RF                            | 800-627-7100      | www.amphenolrf.com          |
-| Hong Kong X'tals Ltd.                  | 852-35112388      | www.hongkongcrystal.com     |
-| Murata Electronics North America, Inc. | 770-436-1300      | www.murata-northamerica.com |
-| ON Semiconductor                       | 602-244-6600      | www.onsemi.com              |
-| Rosenberger Hochfrequenztechnik GmbH   | 011-49-86 84-18-0 | www.rosenberger.de          |
-| TDK Corp.                              | 847-803-6100      | www.component.tdk.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Amphenol RF | 800-627-7100 | www.amphenolrf.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Rosenberger Hochfrequenztechnik GmbH | 011-49-86 84-18-0 | www.rosenberger.de |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -126,13 +126,13 @@ Indicate that you are using the MAX9273 when contacting these component supplier
 
 ## MAX9273 Coax EV Kit Files
 
-| FILE                    | DESCRIPTION                                              |
-|-------------------------|----------------------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer               |
-| MAX9271.EXE             | Application program for both MAX9273 and MAX9272 devices |
-| CDM20600.EXE            | Installs the USB device driver                           |
-| UNINSTALL.EXE           | Uninstalls the EV kit software                           |
-| USB_Driver_Help_200.PDF | USB driver installation help file                        |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9271.EXE | Application program for both MAX9273 and MAX9272 devices |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -286,44 +286,44 @@ The  firmware  also  supports  a  small  set  of  commands, available  when  RTS
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER    | SIGNAL    | SHUNT POSITION   | DESCRIPTION                                                                 |
-|-----------|-----------|------------------|-----------------------------------------------------------------------------|
-| JU_AUTOS  | AUTOS     | 1-2              | AUTOS = high.                                                               |
-| JU_AUTOS  | AUTOS     | 2-3*             | AUTOS = low.                                                                |
-| JU_CONF0  | CONF0     | 1-2              | CONF0 = high (see Table 2).                                                 |
-| JU_CONF0  | CONF0     | 1-3              | CONF0 = unconnected (see Table 2).                                          |
-| JU_CONF0  | CONF0     | 1-4*             | CONF0 = low (see Table 2).                                                  |
-| JU_CONF1  | CONF1     | 1-2              | CONF1 = high (see Table 2).                                                 |
-| JU_CONF1  | CONF1     | 1-3*             | CONF1 = unconnected (see Table 2).                                          |
-| JU_CONF1  | CONF1     | 1-4              | CONF1 = low (see Table 2).                                                  |
-| JU_DRS    | DRS       | 1-2              | DRS = high.                                                                 |
-| JU_DRS    | DRS       | 2-3              | DRS = low.                                                                  |
-| JU_MS     | MS        | 1-2              | MS = high. Full-duplex bypass mode. Device registers not accessible.        |
-| JU_MS     | MS        | 2-3*             | MS = low. Half-duplex base mode. Required when writing to device registers. |
-| JU_PWDN   | PWDN      | 1-2*             | PWDN = high. Normal operation.                                              |
-| JU_PWDN   | PWDN      | 2-3              | PWDN = low. Power-down.                                                     |
-| JU_RXSDA  | RX/SDA    | 1-2* 2-3         | RX/SDA = RX from U14. RX/SDA = SDAfrom U14.                                 |
-| JU_TXSCL  | TX/SCL    | 1-2*             | TX/SCL = TX from U14.                                                       |
-| JU_TXSCL  | TX/SCL    | 2-3              | TX/SCL = SCL from U14.                                                      |
-| JU_USB+5V | Bus power | 1-2*             | VIN connects to USB+5V.                                                     |
-| JU_USB+5V | Bus power | Open             | USB power is not connected to link cable power.                             |
-| JU21      | AVDD      | 1-2*             | AVDD power from 1.8V LDO U2, powered by VIN.                                |
-| JU21      | AVDD      | Open             | AVDD must be provided from an external source.                              |
-| JU22      | DVDD      | 1-2*             | DVDD power from 1.8V LDO U2, powered by VIN.                                |
-| JU22      | DVDD      | Open             | DVDD must be provided from an external source.                              |
-| JU23      | IOVDD     | 1-2*             | IOVDD power from 1.8V LDO U2, powered by VIN.                               |
-| JU23      | IOVDD     | Open             | IOVDD must be provided from an external source.                             |
-| JU101     | Reserved  | Not installed*   | Reserved for factory diagnostic tests.                                      |
-| JU102     | Reserved  | Not installed*   | Reserved for factory diagnostic tests.                                      |
-| JU103     | Reserved  | Not installed*   | Reserved for factory diagnostic tests.                                      |
-| JU104     | Reserved  | Not installed*   | Reserved for factory diagnostic tests.                                      |
-| JU105     | Reserved  | Not installed*   | Reserved for factory diagnostic tests.                                      |
-| JU106     | Reserved  | Not installed*   | Reserved for factory diagnostic tests.                                      |
-| JU107     | Reserved  | Not installed*   | Reserved for factory diagnostic tests.                                      |
-| JU108     | Reserved  | Not installed*   | Reserved for factory diagnostic tests.                                      |
-| JU121     | Reserved  | Not installed*   | Reserved for factory diagnostic tests.                                      |
-| JU122     | Reserved  | Pin 1 only*      | Reserved for factory diagnostic tests.                                      |
-| JU141     | TX/SCL    | Not installed*   | Connects U1 to U12 through level translator U14.                            |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU_AUTOS | AUTOS | 1-2 | AUTOS = high. |
+| JU_AUTOS | AUTOS | 2-3* | AUTOS = low. |
+| JU_CONF0 | CONF0 | 1-2 | CONF0 = high (see Table 2). |
+| JU_CONF0 | CONF0 | 1-3 | CONF0 = unconnected (see Table 2). |
+| JU_CONF0 | CONF0 | 1-4* | CONF0 = low (see Table 2). |
+| JU_CONF1 | CONF1 | 1-2 | CONF1 = high (see Table 2). |
+| JU_CONF1 | CONF1 | 1-3* | CONF1 = unconnected (see Table 2). |
+| JU_CONF1 | CONF1 | 1-4 | CONF1 = low (see Table 2). |
+| JU_DRS | DRS | 1-2 | DRS = high. |
+| JU_DRS | DRS | 2-3 | DRS = low. |
+| JU_MS | MS | 1-2 | MS = high. Full-duplex bypass mode. Device registers not accessible. |
+| JU_MS | MS | 2-3* | MS = low. Half-duplex base mode. Required when writing to device registers. |
+| JU_PWDN | PWDN | 1-2* | PWDN = high. Normal operation. |
+| JU_PWDN | PWDN | 2-3 | PWDN = low. Power-down. |
+| JU_RXSDA | RX/SDA | 1-2* 2-3 | RX/SDA = RX from U14. RX/SDA = SDAfrom U14. |
+| JU_TXSCL | TX/SCL | 1-2* | TX/SCL = TX from U14. |
+| JU_TXSCL | TX/SCL | 2-3 | TX/SCL = SCL from U14. |
+| JU_USB+5V | Bus power | 1-2* | VIN connects to USB+5V. |
+| JU_USB+5V | Bus power | Open | USB power is not connected to link cable power. |
+| JU21 | AVDD | 1-2* | AVDD power from 1.8V LDO U2, powered by VIN. |
+| JU21 | AVDD | Open | AVDD must be provided from an external source. |
+| JU22 | DVDD | 1-2* | DVDD power from 1.8V LDO U2, powered by VIN. |
+| JU22 | DVDD | Open | DVDD must be provided from an external source. |
+| JU23 | IOVDD | 1-2* | IOVDD power from 1.8V LDO U2, powered by VIN. |
+| JU23 | IOVDD | Open | IOVDD must be provided from an external source. |
+| JU101 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU102 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU103 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU104 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU105 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU106 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU107 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU108 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU121 | Reserved | Not installed* | Reserved for factory diagnostic tests. |
+| JU122 | Reserved | Pin 1 only* | Reserved for factory diagnostic tests. |
+| JU141 | TX/SCL | Not installed* | Connects U1 to U12 through level translator U14. |
 
 │
 
@@ -335,35 +335,35 @@ with FAKRA  Coaxial Cable
 
 ## Table 1. Jumper Descriptions (continued)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|----------|------------------|---------------------------------------------------------------|
-| JU142    | RX/SDA   | Not installed*   | Connects U1 to U12 through level translator U14.              |
-| JU143    | LFLT     | Not installed*   | Connects U1 to USB through level translator U14.              |
-| JU144    | INT      | Not installed*   | Connects U1 to USB through level translator U14.              |
-| JU151    | U15 AD2  | 1-2*             | Selects U15 I 2 C device address.                             |
-| JU151    | U15 AD2  | 2-3              | Selects U15 I 2 C device address.                             |
-| JU151    | U15 AD2  | Open             | Reserved for factory diagnostic tests.                        |
-| JU152    | U15 AD0  | 1-2*             | Selects U15 I 2 C device address.                             |
-| JU152    | U15 AD0  | 2-3              | Selects U15 I 2 C device address.                             |
-| JU152    | U15 AD0  | Open             | Reserved for factory diagnostic tests.                        |
-| JU153    | U15 SDA  | 1-2*             | Connects U15 MAX7324 to I 2 C bus.                            |
-| JU153    | U15 SDA  | Open             | Disconnects U15 MAX7324 from I 2 C bus. MS can be high (SW1). |
-| JU154    | U15 SCL  | 1-2*             | Connects U15 MAX7324 to I 2 C bus.                            |
-| JU154    | U15 SCL  | Open             | Disconnects U15 MAX7324 from I 2 C bus. MS can be high (SW1). |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU142 | RX/SDA | Not installed* | Connects U1 to U12 through level translator U14. |
+| JU143 | LFLT | Not installed* | Connects U1 to USB through level translator U14. |
+| JU144 | INT | Not installed* | Connects U1 to USB through level translator U14. |
+| JU151 | U15 AD2 | 1-2* | Selects U15 I 2 C device address. |
+| JU151 | U15 AD2 | 2-3 | Selects U15 I 2 C device address. |
+| JU151 | U15 AD2 | Open | Reserved for factory diagnostic tests. |
+| JU152 | U15 AD0 | 1-2* | Selects U15 I 2 C device address. |
+| JU152 | U15 AD0 | 2-3 | Selects U15 I 2 C device address. |
+| JU152 | U15 AD0 | Open | Reserved for factory diagnostic tests. |
+| JU153 | U15 SDA | 1-2* | Connects U15 MAX7324 to I 2 C bus. |
+| JU153 | U15 SDA | Open | Disconnects U15 MAX7324 from I 2 C bus. MS can be high (SW1). |
+| JU154 | U15 SCL | 1-2* | Connects U15 MAX7324 to I 2 C bus. |
+| JU154 | U15 SCL | Open | Disconnects U15 MAX7324 from I 2 C bus. MS can be high (SW1). |
 
 ## Table 2. Jumper Descriptions (MAX9273 Coax EV Kit Configurations)
 
-| JU_CONF1   | CONF1   | JU_CONF0   | CONF0   | OUTPUT CONNECTION   | PCLKIN LATCH EDGE   | CONTROL CHANNEL    |
-|------------|---------|------------|---------|---------------------|---------------------|--------------------|
-| 1-4        | Low     | 1-4        | Low     | Coax                | Falling             | I 2 C-to-I 2 C     |
-| 1-4        | Low     | 1-3        | Mid     | Coax                | Falling             | UART-to-I 2 C/UART |
-| 1-4        | Low     | 1-2        | High    | Coax                | Rising              | I 2 C-to-I 2 C     |
-| 1-3*       | Mid     | 1-4*       | Low     | Coax                | Rising              | UART-to-I 2 C/UART |
-| 1-3*       | Mid     | 1-3        | Mid     | Do not use          | Do not use          | Do not use         |
-| 1-3*       | Mid     | 1-2        | High    | Do not use          | Do not use          | Do not use         |
-| 1-2        | High    | 1-4        | Low     | Do not use          | Do not use          | Do not use         |
-| 1-2        | High    | 1-3        | Mid     | Do not use          | Do not use          | Do not use         |
-| 1-2        | High    | 1-2        | High    | Reserved            | Reserved            | Reserved           |
+| JU_CONF1 | CONF1 | JU_CONF0 | CONF0 | OUTPUT CONNECTION | PCLKIN LATCH EDGE | CONTROL CHANNEL |
+| - | - | - | - | - | - | - |
+| 1-4 | Low | 1-4 | Low | Coax | Falling | I 2 C-to-I 2 C |
+| 1-4 | Low | 1-3 | Mid | Coax | Falling | UART-to-I 2 C/UART |
+| 1-4 | Low | 1-2 | High | Coax | Rising | I 2 C-to-I 2 C |
+| 1-3* | Mid | 1-4* | Low | Coax | Rising | UART-to-I 2 C/UART |
+| 1-3* | Mid | 1-3 | Mid | Do not use | Do not use | Do not use |
+| 1-3* | Mid | 1-2 | High | Do not use | Do not use | Do not use |
+| 1-2 | High | 1-4 | Low | Do not use | Do not use | Do not use |
+| 1-2 | High | 1-3 | Mid | Do not use | Do not use | Do not use |
+| 1-2 | High | 1-2 | High | Reserved | Reserved | Reserved |
 
 Evaluates: MAX9272/MAX9273
 
@@ -443,8 +443,8 @@ Figure 15. MAX9273 Coax EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9273COAXEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -459,9 +459,9 @@ with FAKRA  Coaxial Cable
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

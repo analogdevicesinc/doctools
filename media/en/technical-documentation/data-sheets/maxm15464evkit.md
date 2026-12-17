@@ -111,19 +111,19 @@ Figure 1. EMI Filter Components
 
 ## Table 1. UVLO Enable/Disable Configuration (J1)
 
-| POSITION       | EN/UVLO PIN                                                 | MAXM15464_ OUTPUT                                     |
-|----------------|-------------------------------------------------------------|-------------------------------------------------------|
+| POSITION | EN/UVLO PIN | MAXM15464_ OUTPUT |
+| - | - | - |
 | Not Installed* | Connected to the center node of resistor-divider R1 and R2. | Programmed to startup at desired input-voltage level. |
-| 1-2            | Connected to V IN                                           | Enabled if V IN is greater than V IN(MIN).            |
-| 2-3            | Connected to GND                                            | Disabled                                              |
+| 1-2 | Connected to V IN | Enabled if V IN is greater than V IN(MIN). |
+| 2-3 | Connected to GND | Disabled |
 
 *Default position
 
 ## Table 2. Mode of Operation (J2)
 
-| POSITION       | MODE PIN                                       |
-|----------------|------------------------------------------------|
-| 1-2            | Operates in PWM mode.                          |
+| POSITION | MODE PIN |
+| - | - |
+| 1-2 | Operates in PWM mode. |
 | Not Installed* | Operates in PFM mode at light-load conditions. |
 
 *Default position
@@ -176,30 +176,30 @@ LOAD TRANSIENT RESPONSE (VIN  = 24V, FIXED V OUT  = 5V, PFM MODE ) (LOAD CURRENT
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM15464EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAXM15464 5V EV Kit Bill of Materials
 
-|   ITEM |   QT | DESIGNATIO   | Description                                                   | Manufacturer Partnumber-1   | Manufacturer Partnumber-2      |
-|--------|------|--------------|---------------------------------------------------------------|-----------------------------|--------------------------------|
-|      1 |    1 | C1           | 0.1µF±10%,50V, X7R ceramic capacitor (0603)                   | TDK C1608X7R1H104K080AA     |                                |
-|      2 |    1 | C2           | 4.7µF±20%,50V, Aluminimum Capacitor                           | NICHICON UUD1H4R7MCL        |                                |
-|      3 |    1 | C3           | 1µF±10%,50V, X7R ceramic capacitor (1206)                     | MURATA GRM21BR71H105KA12    | TDK C2012X7R1H105K085AC        |
-|      4 |    1 | C4           | 1µF±10%,16V, X7R ceramic capacitor (0603)                     | MURATA GRM188R71C105KA12    | TDK C1608X7R1C105K             |
-|      5 |    1 | C5           | 10µF±10%,6.3V, X7R ceramic capacitor (1206)                   | MURATA GRM31CR70J106K       |                                |
-|      6 |    1 | C6           | OPEN (OPTIONAL : 0.1μF±10%,50V, X7R ceramic capacitor (0603)) | Murata GRM188R71H104KA93    |                                |
-|      7 |    1 | R1           | 2.2MΩ ±1% resistor (0402)                                     | VISHAY DALE CRCW04022M20FK  |                                |
-|      8 |    1 | R2           | 249kΩ ±1% resistor (0402)                                     | VISHAY DALE CRCW0402249KFK  |                                |
-|      9 |    1 | R3           | 100kΩ ±1% resistor (0402)                                     | VISHAY DALE CRCW0402100KFK  | YAGEO PHICOMP RC0402FR-07100KL |
-|     10 |    1 | U1           | MAXM15464, 10-pin micro-SLIC Power Module                     | MAXIM MAXM15464AMB+T        |                                |
-|     11 |    1 | L1           | OPTIONAL : 82µH Shielded Wirewound Inductor(2016)             | Murata LQH2MPN820MGRL       |                                |
-|     12 |    1 | C7           | OPTIONAL : 0.1μF±10%,50V, X7R ceramic capacitor (0603)        | Murata GRM188R71H104KA93    |                                |
-|     13 |    1 | C8           | OPTIONAL : 0.68μF±10%,50V, X7R ceramic capacitor (0805)       | Murata GRM21BR71H684KAC4L   |                                |
-|     14 |    1 | C9           | OPTIONAL : 1μF±10%,50V, X7R ceramic capacitor (0805)          | Murata GRM21BR71H105KA12    |                                |
+| ITEM | QT | DESIGNATIO | Description | Manufacturer Partnumber-1 | Manufacturer Partnumber-2 |
+| - | - | - | - | - | - |
+| 1 | 1 | C1 | 0.1µF±10%,50V, X7R ceramic capacitor (0603) | TDK C1608X7R1H104K080AA |  |
+| 2 | 1 | C2 | 4.7µF±20%,50V, Aluminimum Capacitor | NICHICON UUD1H4R7MCL |  |
+| 3 | 1 | C3 | 1µF±10%,50V, X7R ceramic capacitor (1206) | MURATA GRM21BR71H105KA12 | TDK C2012X7R1H105K085AC |
+| 4 | 1 | C4 | 1µF±10%,16V, X7R ceramic capacitor (0603) | MURATA GRM188R71C105KA12 | TDK C1608X7R1C105K |
+| 5 | 1 | C5 | 10µF±10%,6.3V, X7R ceramic capacitor (1206) | MURATA GRM31CR70J106K |  |
+| 6 | 1 | C6 | OPEN (OPTIONAL : 0.1μF±10%,50V, X7R ceramic capacitor (0603)) | Murata GRM188R71H104KA93 |  |
+| 7 | 1 | R1 | 2.2MΩ ±1% resistor (0402) | VISHAY DALE CRCW04022M20FK |  |
+| 8 | 1 | R2 | 249kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402249KFK |  |
+| 9 | 1 | R3 | 100kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402100KFK | YAGEO PHICOMP RC0402FR-07100KL |
+| 10 | 1 | U1 | MAXM15464, 10-pin micro-SLIC Power Module | MAXIM MAXM15464AMB+T |  |
+| 11 | 1 | L1 | OPTIONAL : 82µH Shielded Wirewound Inductor(2016) | Murata LQH2MPN820MGRL |  |
+| 12 | 1 | C7 | OPTIONAL : 0.1μF±10%,50V, X7R ceramic capacitor (0603) | Murata GRM188R71H104KA93 |  |
+| 13 | 1 | C8 | OPTIONAL : 0.68μF±10%,50V, X7R ceramic capacitor (0805) | Murata GRM21BR71H684KAC4L |  |
+| 14 | 1 | C9 | OPTIONAL : 1μF±10%,50V, X7R ceramic capacitor (0805) | Murata GRM21BR71H105KA12 |  |
 
 │
 
@@ -211,14 +211,14 @@ Output-Voltage Application
 
 ## Component Suppliers
 
-| SUPPLIER                 | WEBSITE                  |
-|--------------------------|--------------------------|
-| Murata Americas          | www.murata.com           |
-| NEC TOKIN America, Inc.  | www.nec-tokinamerica.com |
-| Panasonic Corp.          | www.panasonic.com        |
-| SANYO Electric Co., Ltd. | www.sanyodevice.com      |
-| TDK Corp.                | www.component.tdk.com    |
-| TOKOAmerica, Inc.        | www.tokoam.com           |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| NEC TOKIN America, Inc. | www.nec-tokinamerica.com |
+| Panasonic Corp. | www.panasonic.com |
+| SANYO Electric Co., Ltd. | www.sanyodevice.com |
+| TDK Corp. | www.component.tdk.com |
+| TOKOAmerica, Inc. | www.tokoam.com |
 
 Note: Indicate that you are using the MAXM15464 when contacting these component suppliers.
 
@@ -266,9 +266,9 @@ MAXM15464 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

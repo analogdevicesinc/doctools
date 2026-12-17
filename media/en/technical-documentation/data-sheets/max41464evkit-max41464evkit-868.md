@@ -94,11 +94,11 @@ This  process  should  take  less  than  10  minutes  after downloading the soft
 
 ## Table 1. MAX4146x EV Kit Installed Files and Folders
 
-| FILE NAME        | DESCRIPTION                                |
-|------------------|--------------------------------------------|
-| MAX4146x.exe     | Application GUI                            |
-| MaximStyle.dll   | Supporting DLL file for software operation |
-| RegisterSet8.xml | Register definition file                   |
+| FILE NAME | DESCRIPTION |
+| - | - |
+| MAX4146x.exe | Application GUI |
+| MaximStyle.dll | Supporting DLL file for software operation |
+| RegisterSet8.xml | Register definition file |
 
 │
 
@@ -112,19 +112,19 @@ No changes are needed for the FTHR board when first receiving a MAX4146x EV kit-
 
 ## Table 2. MAX4146x EV kit Jumper Settings
 
-| JUMPERS   | POSITION        | EV KIT FUNCTION                               | EV KIT FUNCTION                               |
-|-----------|-----------------|-----------------------------------------------|-----------------------------------------------|
-| JU1       | 1-2*            | Power from L3OUT (FTHR board)                 | Power from L3OUT (FTHR board)                 |
-| JU1       | 2-3             | Power from PMOD interface (VDD, pin 6 of JU4) | Power from PMOD interface (VDD, pin 6 of JU4) |
-| JU2       | 1-2             | SEL1 to VDD                                   | SEL1 - See Table 3 for preset modes           |
-| JU2       | 2-3 †           | SEL1 to GND                                   | SEL1 - See Table 3 for preset modes           |
-| JU2       | Not Installed ‡ | SEL1 open                                     | SEL1 - See Table 3 for preset modes           |
-| JU3       | 1-2             | SEL0 to VDD                                   | SEL0 - See Table 3 for present modes          |
-| JU3       | 2-3 †           | SEL0 to GND                                   | SEL0 - See Table 3 for present modes          |
-| JU3       | Not Installed ‡ | SEL0 open                                     | SEL0 - See Table 3 for present modes          |
-| JU5       | 1-2 †           | I 2 C pullup resistor R14 connected to VDD    | I 2 C pullup resistor R14 connected to VDD    |
-| JU5       | 3-4 †           | I 2 C pullup resistor R15 connected to VDD    | I 2 C pullup resistor R15 connected to VDD    |
-| JU5       | Not Installed*  | Pullup resistors disconnected                 | Pullup resistors disconnected                 |
+| JUMPERS | POSITION | EV KIT FUNCTION | EV KIT FUNCTION |
+| - | - | - | - |
+| JU1 | 1-2* | Power from L3OUT (FTHR board) | Power from L3OUT (FTHR board) |
+| JU1 | 2-3 | Power from PMOD interface (VDD, pin 6 of JU4) | Power from PMOD interface (VDD, pin 6 of JU4) |
+| JU2 | 1-2 | SEL1 to VDD | SEL1 - See Table 3 for preset modes |
+| JU2 | 2-3 † | SEL1 to GND | SEL1 - See Table 3 for preset modes |
+| JU2 | Not Installed ‡ | SEL1 open | SEL1 - See Table 3 for preset modes |
+| JU3 | 1-2 | SEL0 to VDD | SEL0 - See Table 3 for present modes |
+| JU3 | 2-3 † | SEL0 to GND | SEL0 - See Table 3 for present modes |
+| JU3 | Not Installed ‡ | SEL0 open | SEL0 - See Table 3 for present modes |
+| JU5 | 1-2 † | I 2 C pullup resistor R14 connected to VDD | I 2 C pullup resistor R14 connected to VDD |
+| JU5 | 3-4 † | I 2 C pullup resistor R15 connected to VDD | I 2 C pullup resistor R15 connected to VDD |
+| JU5 | Not Installed* | Pullup resistors disconnected | Pullup resistors disconnected |
 
 Evaluates: MAX41463
 
@@ -316,31 +316,31 @@ Figure 17. Preset Data
 
 ## Table 3a. MAX41461 EV Kit Preset States, ASK Modulation
 
-| SEL1 (JU2)   | SEL0 (JU3)   | MODE/CENTER FREQUENCY (MHz)   |
-|--------------|--------------|-------------------------------|
-| GND          | GND          | I 2 C Interface               |
-| GND          | Open         | 315.0*                        |
-| GND          | VDD          | 318.0                         |
-| Open         | GND          | 319.51                        |
-| Open         | Open         | 345.0                         |
-| Open         | VDD          | 908.0                         |
-| VDD          | GND          | 915.0                         |
-| VDD          | Open         | 433.92                        |
-| VDD          | VDD          | 433.42                        |
+| SEL1 (JU2) | SEL0 (JU3) | MODE/CENTER FREQUENCY (MHz) |
+| - | - | - |
+| GND | GND | I 2 C Interface |
+| GND | Open | 315.0* |
+| GND | VDD | 318.0 |
+| Open | GND | 319.51 |
+| Open | Open | 345.0 |
+| Open | VDD | 908.0 |
+| VDD | GND | 915.0 |
+| VDD | Open | 433.92 |
+| VDD | VDD | 433.42 |
 
 ## Table 3b. MAX41462 EV Kit Preset States, ASK Modulation
 
-| SEL1 (JU2)   | SEL0 (JU3)   | MODE/CENTER FREQUENCY (MHz)   |
-|--------------|--------------|-------------------------------|
-| GND          | GND          | I 2 C Interface               |
-| GND          | Open         | 315.0                         |
-| GND          | VDD          | 433.92*                       |
-| Open         | GND          | 433.0                         |
-| Open         | Open         | 434.0                         |
-| Open         | VDD          | 868.3                         |
-| VDD          | GND          | 868.0                         |
-| VDD          | Open         | 868.5                         |
-| VDD          | VDD          | 868.35                        |
+| SEL1 (JU2) | SEL0 (JU3) | MODE/CENTER FREQUENCY (MHz) |
+| - | - | - |
+| GND | GND | I 2 C Interface |
+| GND | Open | 315.0 |
+| GND | VDD | 433.92* |
+| Open | GND | 433.0 |
+| Open | Open | 434.0 |
+| Open | VDD | 868.3 |
+| VDD | GND | 868.0 |
+| VDD | Open | 868.5 |
+| VDD | VDD | 868.35 |
 
 Evaluates: MAX41463
 
@@ -357,31 +357,31 @@ MAX41464
 
 ## Table 3c. MAX41463 EV Kit Preset States, FSK Modulation
 
-| SEL1 (JU2)   | SEL0 (JU3)   | MODE/CENTER FREQUENCY (MHz)   |
-|--------------|--------------|-------------------------------|
-| GND          | GND          | I 2 C Interface               |
-| GND          | Open         | 315.0                         |
-| GND          | VDD          | 916.0                         |
-| Open         | GND          | 908.42                        |
-| Open         | Open         | 908.8                         |
-| Open         | VDD          | 908.0                         |
-| VDD          | GND          | 915.0*                        |
-| VDD          | Open         | 433.92                        |
-| VDD          | VDD          | 433.42                        |
+| SEL1 (JU2) | SEL0 (JU3) | MODE/CENTER FREQUENCY (MHz) |
+| - | - | - |
+| GND | GND | I 2 C Interface |
+| GND | Open | 315.0 |
+| GND | VDD | 916.0 |
+| Open | GND | 908.42 |
+| Open | Open | 908.8 |
+| Open | VDD | 908.0 |
+| VDD | GND | 915.0* |
+| VDD | Open | 433.92 |
+| VDD | VDD | 433.42 |
 
 ## Table 3d. MAX41464 EV Kit Preset States, FSK Modulation
 
-| SEL1 (JU2)   | SEL0 (JU3)   | MODE/CENTER FREQUENCY (MHz)   |
-|--------------|--------------|-------------------------------|
-| GND          | GND          | I 2 C Interface               |
-| GND          | Open         | 315.0                         |
-| GND          | VDD          | 433.92*                       |
-| Open         | GND          | 868.42                        |
-| Open         | Open         | 868.95                        |
-| Open         | VDD          | 868.30*                       |
-| VDD          | GND          | 869.85                        |
-| VDD          | Open         | 868.5                         |
-| VDD          | VDD          | 868.35                        |
+| SEL1 (JU2) | SEL0 (JU3) | MODE/CENTER FREQUENCY (MHz) |
+| - | - | - |
+| GND | GND | I 2 C Interface |
+| GND | Open | 315.0 |
+| GND | VDD | 433.92* |
+| Open | GND | 868.42 |
+| Open | Open | 868.95 |
+| Open | VDD | 868.30* |
+| VDD | GND | 869.85 |
+| VDD | Open | 868.5 |
+| VDD | VDD | 868.35 |
 
 *default position ; the MAX41464EVKIT# is tuned to 433.92MHz, the MAX41464EVKIT-868 is tuned to 868.3MHz.
 
@@ -391,12 +391,12 @@ MAX41464
 
 ## Table 4. MAX4146x EV Kit Test Points
 
-| NAME       | COLOR   | EVKIT FUNCTION                                |
-|------------|---------|-----------------------------------------------|
-| VDD        | Red     | 1.8V to 3.6V Power Supply pin                 |
-| GND        | Black   | Ground                                        |
-| DATAIN/SDI | Yellow  | TX data or SDI (MAX41460 only) interface      |
-| CLKOUT/SDO | Green   | Clock output or SDO (MAX41460 only) interface |
+| NAME | COLOR | EVKIT FUNCTION |
+| - | - | - |
+| VDD | Red | 1.8V to 3.6V Power Supply pin |
+| GND | Black | Ground |
+| DATAIN/SDI | Yellow | TX data or SDI (MAX41460 only) interface |
+| CLKOUT/SDO | Green | Clock output or SDO (MAX41460 only) interface |
 
 ## Detailed Description
 
@@ -588,13 +588,13 @@ Using  the  following  equation  and  the  default  crystal frequency, the BCLK\
 
 ## Table 5. Baud Rate Programming
 
-|   BCLK_POSTDIV | MIN BAUD (BCLK_PREDIV = 255)   | MAX BAUD (BCLK_PREDIV = 3)   | BCLK_PREDIV RESOLUTION   |
-|----------------|--------------------------------|------------------------------|--------------------------|
-|              1 | 3125Hz                         | 200kHz                       | ~12Hz to 40kHz           |
-|              2 | 1562.5Hz                       | 100kHz                       | ~6Hz to 20kHz            |
-|              3 | ~781.3Hz                       | 50kHz                        | ~3Hz to 10kHz            |
-|              4 | ~390.6Hz                       | 25kHz                        | ~1.5Hz to 5kHz           |
-|              5 | ~195.3Hz                       | 12.5kHz                      | ~0.8Hz to 2.5kHz         |
+| BCLK_POSTDIV | MIN BAUD (BCLK_PREDIV = 255) | MAX BAUD (BCLK_PREDIV = 3) | BCLK_PREDIV RESOLUTION |
+| - | - | - | - |
+| 1 | 3125Hz | 200kHz | ~12Hz to 40kHz |
+| 2 | 1562.5Hz | 100kHz | ~6Hz to 20kHz |
+| 3 | ~781.3Hz | 50kHz | ~3Hz to 10kHz |
+| 4 | ~390.6Hz | 25kHz | ~1.5Hz to 5kHz |
+| 5 | ~195.3Hz | 12.5kHz | ~0.8Hz to 2.5kHz |
 
 │
 
@@ -778,22 +778,22 @@ To  switch  from  the  default  ring-oscillator  VCO  to  the LC  VCO,  click  o
 
 ## Table 6. VCO Divider Settings
 
-| VCO              | LOMODE SETTING   | FREQUENCY RANGE (MHz)   | LODIV[1:0] SETTING   |
-|------------------|------------------|-------------------------|----------------------|
-| Ring Oscillator* | 0b               | 286~960MHz              | 00b                  |
-| LC VCO           | 1b               | 286~320                 | 11b                  |
-| LC VCO           | 1b               | 425~480                 | 10b                  |
-| LC VCO           | 1b               | 860~960                 | 01b                  |
+| VCO | LOMODE SETTING | FREQUENCY RANGE (MHz) | LODIV[1:0] SETTING |
+| - | - | - | - |
+| Ring Oscillator* | 0b | 286~960MHz | 00b |
+| LC VCO | 1b | 286~320 | 11b |
+| LC VCO | 1b | 425~480 | 10b |
+| LC VCO | 1b | 860~960 | 01b |
 
 *default
 
 ## Ordering Information
 
-| PART              | TYPE                   |
-|-------------------|------------------------|
-| MAX41464EVKIT-868 | Preset/I 2 C           |
-| MAX41464EVKIT#    | Preset/I 2 C at 434    |
-| MAX32630FTHR#     | ARM mBed FTHR Platform |
+| PART | TYPE |
+| - | - |
+| MAX41464EVKIT-868 | Preset/I 2 C |
+| MAX41464EVKIT# | Preset/I 2 C at 434 |
+| MAX32630FTHR# | ARM mBed FTHR Platform |
 
 # RoHs-compliant device.
 
@@ -813,35 +813,35 @@ The  ID2  register  (0x1C)  provides  a  readable  revision number for the devic
 
 ## MAX4146x EV Component List
 
-| PART         |   QTY | DESCRIPTION                                                |
-|--------------|-------|------------------------------------------------------------|
-| C1, C2       |     2 | 5pF ± 0.25pF Capacitor (01005) muRata GRM0225C1H5R0CA03    |
-| C3           |     1 | 0.47µF ± 10% Capacitor (0603) muRata GRM188R71C474K        |
-| C4           |     1 | 0.01µF ± 5% Capacitor (0603) muRata GRM1885C1H103JA01      |
-| C5           |     1 | 220pF ± 5% Capacitor (0603) muRata GRM1885C1H221JA01       |
-| C6           |     1 | 3.3pF ±0.25% Capacitor (0402) muRata GRM1555C1H3R3BA01D    |
-| C7           |     1 | 100pF ± 5% Capacitor (0402) muRata GRM1555C1H101JA01       |
-| C8           |     1 | 4.7pF ± 0.1% Capacitor (0402) muRata GJM1555C1H4R7BB01     |
-| C9, C10      |     1 | DNP                                                        |
-| CLKOUT       |     1 | Test Point Keystone 5126                                   |
-| D1           |     1 | DNP                                                        |
-| DATAIN       |     1 | Test Point Keystone 5014                                   |
-| GND, GND1    |     2 | Test Point Keystone 5011                                   |
-| H1           |     1 | Connector Male Through Hole Sullins PRPC016SFAN-RC         |
-| H2           |     1 | Connector Male Through Hole Sullins PRPC012SFAN-RC         |
-| JU1-JU3, JU5 |     3 | Connectors Male Through Hole Sullins PEC03SAAN / PEC02SAAN |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 5pF ± 0.25pF Capacitor (01005) muRata GRM0225C1H5R0CA03 |
+| C3 | 1 | 0.47µF ± 10% Capacitor (0603) muRata GRM188R71C474K |
+| C4 | 1 | 0.01µF ± 5% Capacitor (0603) muRata GRM1885C1H103JA01 |
+| C5 | 1 | 220pF ± 5% Capacitor (0603) muRata GRM1885C1H221JA01 |
+| C6 | 1 | 3.3pF ±0.25% Capacitor (0402) muRata GRM1555C1H3R3BA01D |
+| C7 | 1 | 100pF ± 5% Capacitor (0402) muRata GRM1555C1H101JA01 |
+| C8 | 1 | 4.7pF ± 0.1% Capacitor (0402) muRata GJM1555C1H4R7BB01 |
+| C9, C10 | 1 | DNP |
+| CLKOUT | 1 | Test Point Keystone 5126 |
+| D1 | 1 | DNP |
+| DATAIN | 1 | Test Point Keystone 5014 |
+| GND, GND1 | 2 | Test Point Keystone 5011 |
+| H1 | 1 | Connector Male Through Hole Sullins PRPC016SFAN-RC |
+| H2 | 1 | Connector Male Through Hole Sullins PRPC012SFAN-RC |
+| JU1-JU3, JU5 | 3 | Connectors Male Through Hole Sullins PEC03SAAN / PEC02SAAN |
 
 ## Component Suppliers
 
-| SUPPLIER                               | WEBSITE              |
-|----------------------------------------|----------------------|
-| Epson America                          | www5.epsondevice.com |
-| Johnson Components/Cinch               | belfuse.com/cinch    |
-| Keystone                               | www.keyelco.com      |
-| Murata Electronics North America, Inc. | www.murata.com       |
-| Panasonic                              |                      |
-| Sullins                                | www.sullinscorp.com  |
-| Vishay Dale                            | www.vishay.com       |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Epson America | www5.epsondevice.com |
+| Johnson Components/Cinch | belfuse.com/cinch |
+| Keystone | www.keyelco.com |
+| Murata Electronics North America, Inc. | www.murata.com |
+| Panasonic |  |
+| Sullins | www.sullinscorp.com |
+| Vishay Dale | www.vishay.com |
 
 Note:
 
@@ -851,71 +851,71 @@ Evaluates: MAX41463
 
 MAX41464
 
-| PART            |   QTY | DESCRIPTION                                         |
-|-----------------|-------|-----------------------------------------------------|
-| JU4             |     1 | DNP                                                 |
-| L1A             |     1 | 5.6nH ± 5% Inductor (0603) muRata LQW18AS5N6J0Z     |
-| L1B             |     1 | DNP                                                 |
-| L2              |     1 | 18nH ± 5% Inductor (0603) muRata LQW18AN18NJ80      |
-| R1-R5           |     5 | DNP (MAX41464)                                      |
-| R6-R8           |     3 | 0 Ω ± 0% Resistor (0603) Vishay Dale CRCW06030000Z0 |
-| R9-R13, R17-R18 |     7 | DNP                                                 |
-| R14, R15        |     2 | 4.7k Ω ± 5% Resistor (0603) Panasonic ERJ-3GEYJ472V |
-| R16             |     1 | 100k Ω ± 1% Resistor (0603) Panasonic ERJ-3EKF1003  |
-| RFOUT           |     1 | SMAConnector Johnson Components 142-0701-851        |
-| SU1-SU3, SU5    |     4 | Test Point Jumpers Sullins STC02SYAN                |
-| U1              |     1 | MAX41464GUB+ TSSOP10                                |
-| VDD             |     1 | Test Point Keystone 5013                            |
-| Y1              |     1 | 16 MHz Crystal Epson TSX-3225 16.0000MF18X-AC0      |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| JU4 | 1 | DNP |
+| L1A | 1 | 5.6nH ± 5% Inductor (0603) muRata LQW18AS5N6J0Z |
+| L1B | 1 | DNP |
+| L2 | 1 | 18nH ± 5% Inductor (0603) muRata LQW18AN18NJ80 |
+| R1-R5 | 5 | DNP (MAX41464) |
+| R6-R8 | 3 | 0 Ω ± 0% Resistor (0603) Vishay Dale CRCW06030000Z0 |
+| R9-R13, R17-R18 | 7 | DNP |
+| R14, R15 | 2 | 4.7k Ω ± 5% Resistor (0603) Panasonic ERJ-3GEYJ472V |
+| R16 | 1 | 100k Ω ± 1% Resistor (0603) Panasonic ERJ-3EKF1003 |
+| RFOUT | 1 | SMAConnector Johnson Components 142-0701-851 |
+| SU1-SU3, SU5 | 4 | Test Point Jumpers Sullins STC02SYAN |
+| U1 | 1 | MAX41464GUB+ TSSOP10 |
+| VDD | 1 | Test Point Keystone 5013 |
+| Y1 | 1 | 16 MHz Crystal Epson TSX-3225 16.0000MF18X-AC0 |
 
 │
 
 ## MAX4146x EV Kit Bill of Materials
 
-|   ITEM | REF_DES   | DNI/DNP   |   QTY | MFGPART#                                                                                                   | MANUFACTURER                                             | VALUE             | DESCRIPTION                                                                                                                                                                    |
-|--------|-----------|-----------|-------|------------------------------------------------------------------------------------------------------------|----------------------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C2    | -         |     2 | GRM0225C1H5R0CA03                                                                                          | MURATA                                                   | 5PF               | CAP; SMT (01005); 5PF; ±0.25PF; 50V; C0G; CERAMIC CHIP;                                                                                                                        |
-|      2 | C3        | -         |     1 | C0603C474K4RAC; GRM188R71C474K                                                                             | KEMET;MURATA                                             | 0.47UF            | CAPACITOR; SMT; 0603; CERAMIC; 0.47uF; 16V; 10%; X7R; -55°C to + 125°C; 0 ±15%°C MAX.                                                                                          |
-|      3 | C4        | -         |     1 | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01                                                    | TDK;TDK;MURATA                                           | 0.01UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL = 5%; TG = -55°C to +125°C; TC = C0G                                                                                     |
-|      4 | C5        | -         |     1 | GRM1885C1H221JA01                                                                                          | MURATA                                                   | 220PF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 220PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G                                                                                      |
-|      5 | C6        | -         |     1 | GRM1555C1H3R3BA01                                                                                          | MURATA                                                   | 3.3PF             | CAP; SMT (0402); 3.3PF; ±0.1PF; 50V; C0G; CERAMIC CHIP                                                                                                                         |
-|      6 | C7        | -         |     1 | C0402C101J5GAC;NMC0402NPO101J; CC0402JRNPO9BN101;GRM1555C1H101JA01; C1005C0G1H101J050;CGA2B2C0G1H101J050BA | KEMET;NIC COMPONENTS CORP.; YAGEO PHICOMP;MURATA;TDK;TDK | 100PF             | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G                                                                                      |
-|      7 | C8        | -         |     1 | GJM1555C1H4R7BB01                                                                                          | MURATA                                                   | 4.7PF             | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7PF; 50V; TOL = 0.1PF; TG = -55°C TO +125°C; TC = C0G                                                                                   |
-|      8 | CLKOUT    | -         |     1 | 5126                                                                                                       | KEYSTONE                                                 | N/A               | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                  |
-|      9 | DATAIN    | -         |     1 | 5014                                                                                                       | KEYSTONE                                                 | N/A               | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                 |
-|     10 | GND, GND1 | -         |     2 | 5011                                                                                                       | KEYSTONE                                                 | N/A               | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                  |
-|     11 | H1        | -         |     1 | PRPC016SFAN-RC                                                                                             | SULLINS ELECTRONICS CORP                                 | PRPC016SFAN-RC    | CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; STRAIGHT; 16PINS                                                                                                                   |
-|     12 | H2        | -         |     1 | PRPC012SFAN-RC                                                                                             | SULLINS ELECTRONICS CORP                                 | PRPC012SFAN-RC    | CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; STRAIGHT; 12PINS                                                                                                                   |
-|     13 | JU1-JU3   | -         |     3 | PEC03SAAN                                                                                                  | SULLINS                                                  | PEC03SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                      |
-|     14 | JU5       | -         |     1 | PEC02DAAN                                                                                                  | SULLINS ELECTRONIC CORP.                                 | PEC02DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                                                                                      |
-|     15 | L1A       | -         |     1 | LQW18AS5N6J0Z                                                                                              | MURATA                                                   | 5.6NH             | INDUCTOR; SMT (0603); WIREWOUND; 5.6NH; 5%; 0.7A                                                                                                                               |
-|     16 | L2        | -         |     1 | LQW18AN18NJ80                                                                                              | MURATA                                                   | 18NH              | INDUCTOR; SMT (0603); WIREWOUND; 18NH; 5%; 1.4A                                                                                                                                |
-|     17 | R6-R8     | -         |     3 | CRCW06030000Z0                                                                                             | VISHAY DALE                                              | 0                 | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.1W; THICK FILM                                                                                                                             |
-|     18 | R14, R15  | -         |     2 | ERJ-3GEYJ472V                                                                                              | PANASONIC                                                | 4.7K              | RESISTOR; 0603; 4.7K Ω ; 5%; 200PPM; 0.10W; THICK FILM                                                                                                                         |
-|     19 | R16       | -         |     1 | ERJ-3EKF1003                                                                                               | PANASONIC                                                | 100K              | RESISTOR; 0603; 100K Ω ; 1%; 100PPM; 0.1W; THICK FILM                                                                                                                          |
-|     20 | RFOUT     | -         |     1 | 142-0701-851                                                                                               | JOHNSON COMPONENTS                                       | 142-0701-851      | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                                                                    |
-|     21 | SU1-SU5   | -         |     5 | NPC02SXON-RC                                                                                               | SULLINS ELECTRONICS CORP.                                | NPC02SXON-RC      | CONNECTOR; FEMALE; MINI SHUNT; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS                                                                                                   |
-|     22 | U1        | -         |     1 | MAX41464GUB+                                                                                               | MAXIM                                                    | MAX41464GUB+      | EVKIT PART - IC; MAX41464GUB+; TSSOP10; 300-960MHZ (G)FSK TRANSMITTER WITH I2C INTERFACE; PACKAGE OUTLINE DRAWING: 21-0061; PACKAGE CODE: U10+2; PACKAGE LAND PATTERN: 90-0330 |
-|     23 | VDD       | -         |     1 | 5010                                                                                                       | KEYSTONE                                                 | N/A               | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                                    |
-|     24 | Y1        | -         |     1 | TSX-3225 16.0000MF18X-AC0                                                                                  | EPSON                                                    | 16MHZ             | CRYSTAL; SMT (3225) 3.2X2.5; 9PF; 16MHZ; +/-10PPM; +/-18PPM                                                                                                                    |
-|     25 | U2        | -         |     1 | MAXREFDES100HDK#                                                                                           | MAXIM                                                    |                   | ASSEMBLY; MOD; HEALTH SENSOR PLATFORM; MAXREFDES100HDK#                                                                                                                        |
-|     26 | U2        | -         |     1 | 1675                                                                                                       | ADAFRUIT INDUSTRIES                                      |                   | CONNECTOR; FEMALE-FEMALE; WIREMOUNT; 1.27MM IDC CABLE-150MM; WIREMOUNT; 10PINS                                                                                                 |
-|     27 | U2        | -         |     1 | 3025010-03                                                                                                 | QUALTEK ELECTRONICS CORP                                 |                   | CONNECTOR; MALE-MALE; WIREMOUNT; USB 4P-MICRO USB 5P 915MM; WIREMOUNT; 5PINS                                                                                                   |
-|     28 | PCB       | -         |     1 | MAX41464868MHZ                                                                                             | MAXIM                                                    | PCB               | PCB:MAX41464868MHZ                                                                                                                                                             |
-|     29 | U2        | DNI       |     1 | MAX32630FTHR                                                                                               | MAXIM                                                    | MAX32630FTHR      | EVKIT PART-MODULE; MAX32630FTHR; RAPID DEVELOPMENT PLATFORM;                                                                                                                   |
-|     30 | J1        | DNI       |     1 | PPPC161LFBN-RC                                                                                             | SULLINS ELECTRONICS CORP.                                | PPPC161LFBN-RC    | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS                                                                                           |
-|     31 | J3        | DNI       |     1 | PPPC121LFBN-RC                                                                                             | SULLINS ELECTRONICS CORP                                 | PPPC121LFBN-RC    | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS                                                                                                               |
-|     32 | MISC1     | DNI       |     1 | 3025010-03                                                                                                 | QUALTEK ELECTRONICS CORP                                 | 3025010-03        | CONNECTOR; MALE; USB-A_MINI-B; USB 4P(A)/M - USB MINI 5P(B)/M; STRAIGHT; 36IN                                                                                                  |
-|     33 | C9        | DNP       |     0 | C0603C474K4RAC; GRM188R71C474K                                                                             | KEMET;MURATA                                             | 0.47UF            | CAPACITOR; SMT; 0603; CERAMIC; 0.47uF; 16V; 10%; X7R; -55°C to + 125°C; 0 ± 15% degC MAX.                                                                                      |
-|     34 | C10       | DNP       |     0 | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01                                                    | TDK;TDK;MURATA                                           | 0.01UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL = 5%; TG = -55°C to +125°C; TC = C0G                                                                                     |
-|     35 | D1        | DNP       |     0 | LTST-C193KRKT-5A                                                                                           | LITE-ON ELECTRONICS INC                                  | LTST-C193KRKT-5A  | DIODE; LED; WATER CLEAR; RED; SMT; VF=2V; IF=0.005A                                                                                                                            |
-|     36 | JU4       | DNP       |     0 | TSW-106-25-T-S-RA                                                                                          | SAMTEC                                                   | TSW-106-25-T-S-RA | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 6PINS                                                                                                      |
-|     37 | L1B       | DNP       |     0 | LQW18AS5N1J0Z                                                                                              | MURATA                                                   | 5.1NH             | INDUCTOR; SMT (0603); WIREWOUND; 5.1NH; 5%; 0.70A                                                                                                                              |
-|     38 | R1-R5     | DNP       |     0 | CRCW06030000Z0                                                                                             | VISHAY DALE                                              | 0                 | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.1W; THICK FILM                                                                                                                             |
-|     39 | R9        | DNP       |     0 | CRCW0603470RFK;ERJ-3EKF4700                                                                                | VISHAY DALE;PANASONIC                                    | 470               | RESISTOR, 0603, 470 Ω , 1%, 100PPM, 0.10W, THICK FILM                                                                                                                          |
-|     40 | R10-R13   | DNP       |     0 | CRCW06031M00JN                                                                                             | VISHAY DALE                                              | 1M                | RESISTOR; 0603; 1M Ω ; 5%; 200PPM; 0.10W; METAL FILM                                                                                                                           |
-|     41 | R17       | DNP       |     0 | ERJ-3GEYJ472V                                                                                              | PANASONIC                                                | 4.7K              | RESISTOR; 0603; 4.7K Ω ; 5%; 200PPM; 0.10W; THICK FILM                                                                                                                         |
-|     42 | R18       | DNP       |     0 | CRCW040210R0JN                                                                                             | VISHAY DALE                                              | 10                | RESISTOR; 0402; 10 Ω ; 5%; 200PPM; 0.063W; THICK FILM                                                                                                                          |
+| ITEM | REF_DES | DNI/DNP | QTY | MFGPART# | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C2 | - | 2 | GRM0225C1H5R0CA03 | MURATA | 5PF | CAP; SMT (01005); 5PF; ±0.25PF; 50V; C0G; CERAMIC CHIP; |
+| 2 | C3 | - | 1 | C0603C474K4RAC; GRM188R71C474K | KEMET;MURATA | 0.47UF | CAPACITOR; SMT; 0603; CERAMIC; 0.47uF; 16V; 10%; X7R; -55°C to + 125°C; 0 ±15%°C MAX. |
+| 3 | C4 | - | 1 | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK;TDK;MURATA | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL = 5%; TG = -55°C to +125°C; TC = C0G |
+| 4 | C5 | - | 1 | GRM1885C1H221JA01 | MURATA | 220PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 220PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G |
+| 5 | C6 | - | 1 | GRM1555C1H3R3BA01 | MURATA | 3.3PF | CAP; SMT (0402); 3.3PF; ±0.1PF; 50V; C0G; CERAMIC CHIP |
+| 6 | C7 | - | 1 | C0402C101J5GAC;NMC0402NPO101J; CC0402JRNPO9BN101;GRM1555C1H101JA01; C1005C0G1H101J050;CGA2B2C0G1H101J050BA | KEMET;NIC COMPONENTS CORP.; YAGEO PHICOMP;MURATA;TDK;TDK | 100PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G |
+| 7 | C8 | - | 1 | GJM1555C1H4R7BB01 | MURATA | 4.7PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7PF; 50V; TOL = 0.1PF; TG = -55°C TO +125°C; TC = C0G |
+| 8 | CLKOUT | - | 1 | 5126 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 9 | DATAIN | - | 1 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 10 | GND, GND1 | - | 2 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 11 | H1 | - | 1 | PRPC016SFAN-RC | SULLINS ELECTRONICS CORP | PRPC016SFAN-RC | CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; STRAIGHT; 16PINS |
+| 12 | H2 | - | 1 | PRPC012SFAN-RC | SULLINS ELECTRONICS CORP | PRPC012SFAN-RC | CONNECTOR; MALE; THROUGH HOLE; PRPC SERIES; STRAIGHT; 12PINS |
+| 13 | JU1-JU3 | - | 3 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 14 | JU5 | - | 1 | PEC02DAAN | SULLINS ELECTRONIC CORP. | PEC02DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| 15 | L1A | - | 1 | LQW18AS5N6J0Z | MURATA | 5.6NH | INDUCTOR; SMT (0603); WIREWOUND; 5.6NH; 5%; 0.7A |
+| 16 | L2 | - | 1 | LQW18AN18NJ80 | MURATA | 18NH | INDUCTOR; SMT (0603); WIREWOUND; 18NH; 5%; 1.4A |
+| 17 | R6-R8 | - | 3 | CRCW06030000Z0 | VISHAY DALE | 0 | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.1W; THICK FILM |
+| 18 | R14, R15 | - | 2 | ERJ-3GEYJ472V | PANASONIC | 4.7K | RESISTOR; 0603; 4.7K Ω ; 5%; 200PPM; 0.10W; THICK FILM |
+| 19 | R16 | - | 1 | ERJ-3EKF1003 | PANASONIC | 100K | RESISTOR; 0603; 100K Ω ; 1%; 100PPM; 0.1W; THICK FILM |
+| 20 | RFOUT | - | 1 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 21 | SU1-SU5 | - | 5 | NPC02SXON-RC | SULLINS ELECTRONICS CORP. | NPC02SXON-RC | CONNECTOR; FEMALE; MINI SHUNT; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS |
+| 22 | U1 | - | 1 | MAX41464GUB+ | MAXIM | MAX41464GUB+ | EVKIT PART - IC; MAX41464GUB+; TSSOP10; 300-960MHZ (G)FSK TRANSMITTER WITH I2C INTERFACE; PACKAGE OUTLINE DRAWING: 21-0061; PACKAGE CODE: U10+2; PACKAGE LAND PATTERN: 90-0330 |
+| 23 | VDD | - | 1 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 24 | Y1 | - | 1 | TSX-3225 16.0000MF18X-AC0 | EPSON | 16MHZ | CRYSTAL; SMT (3225) 3.2X2.5; 9PF; 16MHZ; +/-10PPM; +/-18PPM |
+| 25 | U2 | - | 1 | MAXREFDES100HDK# | MAXIM |  | ASSEMBLY; MOD; HEALTH SENSOR PLATFORM; MAXREFDES100HDK# |
+| 26 | U2 | - | 1 | 1675 | ADAFRUIT INDUSTRIES |  | CONNECTOR; FEMALE-FEMALE; WIREMOUNT; 1.27MM IDC CABLE-150MM; WIREMOUNT; 10PINS |
+| 27 | U2 | - | 1 | 3025010-03 | QUALTEK ELECTRONICS CORP |  | CONNECTOR; MALE-MALE; WIREMOUNT; USB 4P-MICRO USB 5P 915MM; WIREMOUNT; 5PINS |
+| 28 | PCB | - | 1 | MAX41464868MHZ | MAXIM | PCB | PCB:MAX41464868MHZ |
+| 29 | U2 | DNI | 1 | MAX32630FTHR | MAXIM | MAX32630FTHR | EVKIT PART-MODULE; MAX32630FTHR; RAPID DEVELOPMENT PLATFORM; |
+| 30 | J1 | DNI | 1 | PPPC161LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC161LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; LFB SERIES; 2.54MM CONTACT CENTER; STRAIGHT; 16PINS |
+| 31 | J3 | DNI | 1 | PPPC121LFBN-RC | SULLINS ELECTRONICS CORP | PPPC121LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER FEMALE; STRAIGHT; 12PINS |
+| 32 | MISC1 | DNI | 1 | 3025010-03 | QUALTEK ELECTRONICS CORP | 3025010-03 | CONNECTOR; MALE; USB-A_MINI-B; USB 4P(A)/M - USB MINI 5P(B)/M; STRAIGHT; 36IN |
+| 33 | C9 | DNP | 0 | C0603C474K4RAC; GRM188R71C474K | KEMET;MURATA | 0.47UF | CAPACITOR; SMT; 0603; CERAMIC; 0.47uF; 16V; 10%; X7R; -55°C to + 125°C; 0 ± 15% degC MAX. |
+| 34 | C10 | DNP | 0 | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK;TDK;MURATA | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL = 5%; TG = -55°C to +125°C; TC = C0G |
+| 35 | D1 | DNP | 0 | LTST-C193KRKT-5A | LITE-ON ELECTRONICS INC | LTST-C193KRKT-5A | DIODE; LED; WATER CLEAR; RED; SMT; VF=2V; IF=0.005A |
+| 36 | JU4 | DNP | 0 | TSW-106-25-T-S-RA | SAMTEC | TSW-106-25-T-S-RA | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 6PINS |
+| 37 | L1B | DNP | 0 | LQW18AS5N1J0Z | MURATA | 5.1NH | INDUCTOR; SMT (0603); WIREWOUND; 5.1NH; 5%; 0.70A |
+| 38 | R1-R5 | DNP | 0 | CRCW06030000Z0 | VISHAY DALE | 0 | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.1W; THICK FILM |
+| 39 | R9 | DNP | 0 | CRCW0603470RFK;ERJ-3EKF4700 | VISHAY DALE;PANASONIC | 470 | RESISTOR, 0603, 470 Ω , 1%, 100PPM, 0.10W, THICK FILM |
+| 40 | R10-R13 | DNP | 0 | CRCW06031M00JN | VISHAY DALE | 1M | RESISTOR; 0603; 1M Ω ; 5%; 200PPM; 0.10W; METAL FILM |
+| 41 | R17 | DNP | 0 | ERJ-3GEYJ472V | PANASONIC | 4.7K | RESISTOR; 0603; 4.7K Ω ; 5%; 200PPM; 0.10W; THICK FILM |
+| 42 | R18 | DNP | 0 | CRCW040210R0JN | VISHAY DALE | 10 | RESISTOR; 0402; 10 Ω ; 5%; 200PPM; 0.063W; THICK FILM |
 
 TOTAL
 
@@ -1219,16 +1219,16 @@ Evaluates: MAX41463
 
 *PA boost mode enabled through the SHDN register (0x05), PA\_BOOST bit [0]
 
-| KIT                                             | fC                     | POUT   | BOOST*   | LOAD IMPEDANCE   | C7    | C8    | L2    | C6    | L1A   |
-|-------------------------------------------------|------------------------|--------|----------|------------------|-------|-------|-------|-------|-------|
-| MAX41461EVKIT-315                               | 315MHz                 | +13dBm | -        | 165Ω             | 100pF | 8.2pF | 51nH  | 4.7pF | 47nH  |
-|                                                 | 315MHz High-Power      | +16dBm | 0        | 68Ω              | 100pF | 8.0pF | 27nH  | 8.0pF | 30nH  |
-| MAX41462EVKIT-434 MAX41460EVKIT# MAX41464EVKIT# | 434MHz                 | +13dBm | -        | 180Ω             | 100pF | 8.2pF | 30nH  | 5.6pF | 24nH  |
-|                                                 | 434MHz High-Power      | +16dBm | 0        | 57Ω              | 100pF | 8.0pF | 19nH  | 7.0pF | 24nH  |
-| MAX41464EVKIT-868                               | 868MHz                 | +11dBm | -        | 190Ω             | 100pF | 4.7pF | 18nH  | 3.3pF | 5.6nH |
-|                                                 | 868MHz High-Power      | +16dBm | 1        | 33Ω              | 100pF | 3.0pF | 9.1nH | 3.3pF | 3.0nH |
-| MAX41463EVKIT-915                               | 915MHz                 | +11dBm | -        | 190Ω             | 100pF | 3.9pF | 12nH  | open  | 5.1nH |
-| MAX41460EVKIT-915                               | 863-928MHz High-Power* | +16dBm | 1        | 34Ω              | 100pF | 10pF  | 5.6nH | 10pF  | 6.2nH |
+| KIT | fC | POUT | BOOST* | LOAD IMPEDANCE | C7 | C8 | L2 | C6 | L1A |
+| - | - | - | - | - | - | - | - | - | - |
+| MAX41461EVKIT-315 | 315MHz | +13dBm | - | 165Ω | 100pF | 8.2pF | 51nH | 4.7pF | 47nH |
+|  | 315MHz High-Power | +16dBm | 0 | 68Ω | 100pF | 8.0pF | 27nH | 8.0pF | 30nH |
+| MAX41462EVKIT-434 MAX41460EVKIT# MAX41464EVKIT# | 434MHz | +13dBm | - | 180Ω | 100pF | 8.2pF | 30nH | 5.6pF | 24nH |
+|  | 434MHz High-Power | +16dBm | 0 | 57Ω | 100pF | 8.0pF | 19nH | 7.0pF | 24nH |
+| MAX41464EVKIT-868 | 868MHz | +11dBm | - | 190Ω | 100pF | 4.7pF | 18nH | 3.3pF | 5.6nH |
+|  | 868MHz High-Power | +16dBm | 1 | 33Ω | 100pF | 3.0pF | 9.1nH | 3.3pF | 3.0nH |
+| MAX41463EVKIT-915 | 915MHz | +11dBm | - | 190Ω | 100pF | 3.9pF | 12nH | open | 5.1nH |
+| MAX41460EVKIT-915 | 863-928MHz High-Power* | +16dBm | 1 | 34Ω | 100pF | 10pF | 5.6nH | 10pF | 6.2nH |
 
 ## Additional Harmonic Filtering
 
@@ -1238,11 +1238,11 @@ Operating  the  MAX4146x  in  a  high-power  mode  may impact  ESTI  compliance 
 
 Figure A2-3. External Filter
 
-| EXTERNAL PART   |   QTY | DESCRIPTION                                              |
-|-----------------|-------|----------------------------------------------------------|
-| C1-C2           |     2 | 7.5pF ± 0.25pF Capacitor (0402) muRata GRM1555C1H7R5FZ01 |
-| L1, L3          |     2 | 19nH ± 5% Inductor (0402) Coilcraft 0402CS-19NXJB        |
-| L2              |     1 | 36nH ± 5% Inductor (0402) Coilcraft 0402CS-19NXJB        |
+| EXTERNAL PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C2 | 2 | 7.5pF ± 0.25pF Capacitor (0402) muRata GRM1555C1H7R5FZ01 |
+| L1, L3 | 2 | 19nH ± 5% Inductor (0402) Coilcraft 0402CS-19NXJB |
+| L2 | 1 | 36nH ± 5% Inductor (0402) Coilcraft 0402CS-19NXJB |
 
 <!-- image -->
 
@@ -1322,10 +1322,10 @@ Evaluates: MAX41463
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                        | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------|-----------------|
-|                 0 | 8/18            | Initial release                    | -               |
-|                 1 | 9/18            | Updated Ordering Information table | 19              |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/18 | Initial release | - |
+| 1 | 9/18 | Updated Ordering Information table | 19 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

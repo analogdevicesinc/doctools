@@ -7,19 +7,19 @@ The MAX8645Y evaluation kit (EV kit) is a fully assembled and tested circuit for
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8645YEVKIT | EV Kit |
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                               |
-|----------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C5         |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M or Murata GRM219R60J106M |
-| C3, C4, C6, C7 |     4 | 1µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M or Murata GRM155R60J105K  |
-| C8             |     1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103K or Murata GRM155R71E103K |
-| C9             |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H102K or Murata GRM155R71H102K |
-| C10            |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K or Murata GRM185R60J225K |
-| D1-D6          |     6 | White LEDs Nichia NSCW215T                                                                |
-| D7             |     1 | LED Nichia NBCW011T                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M or Murata GRM219R60J106M |
+| C3, C4, C6, C7 | 4 | 1µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M or Murata GRM155R60J105K |
+| C8 | 1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103K or Murata GRM155R71E103K |
+| C9 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0402) TDK C1005X7R1H102K or Murata GRM155R71H102K |
+| C10 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K or Murata GRM185R60J225K |
+| D1-D6 | 6 | White LEDs Nichia NSCW215T |
+| D7 | 1 | LED Nichia NBCW011T |
 
 ## Features
 
@@ -38,22 +38,22 @@ The MAX8645Y evaluation kit (EV kit) is a fully assembled and tested circuit for
 
 *EP = Exposed pad.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                            |
-|--------------------|-------|--------------------------------------------------------|
-| D8                 |     1 | SOD-523 Central Semiconductor CMOSH-3                  |
-| JU1, JU2, JU3, JU5 |     4 | 3-pin headers                                          |
-| JU4                |     1 | 2-pin header                                           |
-| JU6, JU7           |     0 | Not installed, PCB short                               |
-| R1                 |     1 | 6.81k Ω ±1% resistor (0402)                            |
-| R2                 |     1 | 5.11k Ω ±1% resistor (0402)                            |
-| R3                 |     1 | 22.1k Ω ±1% resistor (0402)                            |
-| R4                 |     1 | 100k Ω ±1% resistor (0402)                             |
-| R5                 |     1 | 2.2k Ω ±1% resistor (0402)                             |
-| S1, S2             |     2 | Momentary pushbutton switches Panasonic EVQ-PHP03T     |
-| U1                 |     1 | White LED charge pump (28 TQFN-EP*) Maxim MAX8645YETI+ |
-| U2                 |     1 | 6-channel PMIC (40 TQFN) Maxim MAX6816EUS-T            |
-| -                  |     5 | Shunts, 2-position                                     |
-| -                  |     1 | PCB: MAX8645Y Evaluation Kit                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D8 | 1 | SOD-523 Central Semiconductor CMOSH-3 |
+| JU1, JU2, JU3, JU5 | 4 | 3-pin headers |
+| JU4 | 1 | 2-pin header |
+| JU6, JU7 | 0 | Not installed, PCB short |
+| R1 | 1 | 6.81k Ω ±1% resistor (0402) |
+| R2 | 1 | 5.11k Ω ±1% resistor (0402) |
+| R3 | 1 | 22.1k Ω ±1% resistor (0402) |
+| R4 | 1 | 100k Ω ±1% resistor (0402) |
+| R5 | 1 | 2.2k Ω ±1% resistor (0402) |
+| S1, S2 | 2 | Momentary pushbutton switches Panasonic EVQ-PHP03T |
+| U1 | 1 | White LED charge pump (28 TQFN-EP*) Maxim MAX8645YETI+ |
+| U2 | 1 | 6-channel PMIC (40 TQFN) Maxim MAX6816EUS-T |
+| - | 5 | Shunts, 2-position |
+| - | 1 | PCB: MAX8645Y Evaluation Kit |
 
 1
 
@@ -77,13 +77,13 @@ The MAX8645Y EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Nichia Corp.                           | 248-352-6575 | www.nichia.com              |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8645Y or MAX8645X when contacting these component suppliers.
 
@@ -184,18 +184,18 @@ When evaluating the MAX8645X, see Table 1.
 
 ## Table 1. P1, P2, and LDO Output Voltage Selection for MAX8645X/MAX8645Y
 
-| P1   | P2   | MAX8645X   | MAX8645X   | MAX8645Y   | MAX8645Y   |
-|------|------|------------|------------|------------|------------|
-| P1   | P2   | LDO1 (V)   | LDO2 (V)   | LDO1 (V)   | LDO2 (V)   |
-| IN   | IN   | 3.3        | 1.8        | 2.8        | 2.6        |
-| IN   | OPEN | 3.0        | 1.5        | 2.8        | 2.8        |
-| IN   | GND  | 2.8        | 1.5        | 2.9        | 1.5        |
-| OPEN | IN   | 3.3        | 1.5        | 2.6        | 1.9        |
-| OPEN | OPEN | 2.6        | 1.8        | 2.6        | 2.6        |
-| OPEN | GND  | 2.6        | 1.5        | 2.8        | 1.9        |
-| GND  | IN   | 3.0        | 1.8        | 2.9        | 1.8        |
-| GND  | OPEN | 2.8        | 1.8        | 2.9        | 1.9        |
-| GND  | GND  | 2.5        | 1.8        | 2.9        | 2.9        |
+| P1 | P2 | MAX8645X | MAX8645X | MAX8645Y | MAX8645Y |
+| - | - | - | - | - | - |
+| P1 | P2 | LDO1 (V) | LDO2 (V) | LDO1 (V) | LDO2 (V) |
+| IN | IN | 3.3 | 1.8 | 2.8 | 2.6 |
+| IN | OPEN | 3.0 | 1.5 | 2.8 | 2.8 |
+| IN | GND | 2.8 | 1.5 | 2.9 | 1.5 |
+| OPEN | IN | 3.3 | 1.5 | 2.6 | 1.9 |
+| OPEN | OPEN | 2.6 | 1.8 | 2.6 | 2.6 |
+| OPEN | GND | 2.6 | 1.5 | 2.8 | 1.9 |
+| GND | IN | 3.0 | 1.8 | 2.9 | 1.8 |
+| GND | OPEN | 2.8 | 1.8 | 2.9 | 1.9 |
+| GND | GND | 2.5 | 1.8 | 2.9 | 2.9 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -243,10 +243,10 @@ Figure 5. MAX8645Y EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                          | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------|-----------------|
-|                 0 | 8/06            | Initial release                      | -               |
-|                 1 | 5/08            | Removed PWM dimming control feature. | 3               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/06 | Initial release | - |
+| 1 | 5/08 | Removed PWM dimming control feature. | 3 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

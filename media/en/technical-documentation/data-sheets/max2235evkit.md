@@ -7,25 +7,25 @@ The MAX2235 EV kit is assembled with a MAX2235 and incorporates input and output
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          |
-|--------------------|--------------|--------------|
-| ATC                | 516-622-4700 | 516-622-4748 |
-| Kamaya             | 219-489-1533 | 219-489-2261 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| ATC | 516-622-4700 | 516-622-4748 |
+| Kamaya | 219-489-1533 | 219-489-2261 |
 | Murata Electronics | 800-831-9172 | 814-238-0490 |
-| Toko               | 408-432-8281 | 408-943-9790 |
+| Toko | 408-432-8281 | 408-943-9790 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| C1            |     1 | 100pF, 5% ceramic capacitor (0603) Murata GRM39COG101J050V    |
-| C2            |     1 | 68pF, 5% ceramic capacitor (0603) Murata GRM39COG680J050V     |
-| C3, C4        |     2 | 1000pF, 10% ceramic capacitors (0603) Murata GRM39X7R102K050V |
-| C5, C6        |     2 | 100pF, 5% ceramic capacitors (0402) Murata GRM36COG101J050V   |
-| C7            |     1 | 22pF, 5% ceramic capacitor (0603) Murata GRM39COG220J050V     |
-| C8            |     1 | 0.068µF, 10% Murata GRM39X7R683K016V                          |
-| C9, C10       |     2 | 470pF, 10% ceramic capacitors (0603) Murata GRM39X7R471K050V  |
-| C11           |     1 | 220pF, 5% ceramic capacitor (0603) Murata GRM39COG221J050V    |
-| C12           |     1 | 1500pF, 10% ceramic capacitor (0603) Murata GRM39X7R152K0504  |
-| C13           |     1 | 47pF, 5% ceramic capacitor ATC 100A470JW150X                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100pF, 5% ceramic capacitor (0603) Murata GRM39COG101J050V |
+| C2 | 1 | 68pF, 5% ceramic capacitor (0603) Murata GRM39COG680J050V |
+| C3, C4 | 2 | 1000pF, 10% ceramic capacitors (0603) Murata GRM39X7R102K050V |
+| C5, C6 | 2 | 100pF, 5% ceramic capacitors (0402) Murata GRM36COG101J050V |
+| C7 | 1 | 22pF, 5% ceramic capacitor (0603) Murata GRM39COG220J050V |
+| C8 | 1 | 0.068µF, 10% Murata GRM39X7R683K016V |
+| C9, C10 | 2 | 470pF, 10% ceramic capacitors (0603) Murata GRM39X7R471K050V |
+| C11 | 1 | 220pF, 5% ceramic capacitor (0603) Murata GRM39COG221J050V |
+| C12 | 1 | 1500pF, 10% ceramic capacitor (0603) Murata GRM39X7R152K0504 |
+| C13 | 1 | 47pF, 5% ceramic capacitor ATC 100A470JW150X |
 
 <!-- image -->
 
@@ -38,27 +38,27 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2235EVKIT | -40°C to +85°C | 20 TSSOP-EP  |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2235EVKIT | -40°C to +85°C | 20 TSSOP-EP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C14           |     1 | 11pF, 5% ceramic capacitor ATC 100A110JW150X                       |
-| C15           |     1 | 0.01µF, 10% ceramic capacitor (0805) Murata GRM40X7R103K050V       |
-| C16           |     1 | 1µF, +80%, -20% ceramic capacitor (1206) Murata GRM42-6Y5V105Z025V |
-| C17, C18      |     2 | 1000pF, 10% ceramic capacitors (0805) Murata GRM40X7R102K050V      |
-| L1            |     1 | 8.2nH (0603) inductor Toko LL1608-FH8N2K                           |
-| L3            |     1 | 30-gauge wire short                                                |
-| J1, J2        |     2 | SMA connectors (PC edge mount) E.F. Johnson 142-0701-801           |
-| J3, J4        |     2 | Test points                                                        |
-| JU1           |     1 | 3-pin header (0.1" centers)                                        |
-| R1            |     1 | 0 Ω resistor (0603) Kamaya RMC16-000T                              |
-| VCTRL         |     1 | 1-pin header                                                       |
-| U1            |     1 | MAX2235EUP (TSSOP-20)                                              |
-| None          |     1 | MAX2235 EV kit PC board                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 11pF, 5% ceramic capacitor ATC 100A110JW150X |
+| C15 | 1 | 0.01µF, 10% ceramic capacitor (0805) Murata GRM40X7R103K050V |
+| C16 | 1 | 1µF, +80%, -20% ceramic capacitor (1206) Murata GRM42-6Y5V105Z025V |
+| C17, C18 | 2 | 1000pF, 10% ceramic capacitors (0805) Murata GRM40X7R102K050V |
+| L1 | 1 | 8.2nH (0603) inductor Toko LL1608-FH8N2K |
+| L3 | 1 | 30-gauge wire short |
+| J1, J2 | 2 | SMA connectors (PC edge mount) E.F. Johnson 142-0701-801 |
+| J3, J4 | 2 | Test points |
+| JU1 | 1 | 3-pin header (0.1" centers) |
+| R1 | 1 | 0 Ω resistor (0603) Kamaya RMC16-000T |
+| VCTRL | 1 | 1-pin header |
+| U1 | 1 | MAX2235EUP (TSSOP-20) |
+| None | 1 | MAX2235 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

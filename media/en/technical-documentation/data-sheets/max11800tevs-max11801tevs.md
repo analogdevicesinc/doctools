@@ -19,12 +19,12 @@ The EV kit provides a proven PCB to facilitate evaluation of the TSCs directly b
 
 ## EV System Contents List
 
-|   QTY | DESCRIPTION                                                                                                                                                       |
-|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | Software and driver CD-ROM.                                                                                                                                       |
-|     1 | EV kit (with the TSCs mounted on it, but can be separated from the TEVS for evaluation of the TSCs in the user setup).                                            |
-|     1 | USB interface board (UTIB+). This acts as a gateway converting and accepting data from the USB port to SPI/I 2 C for the EV kit. The EV kit plugs into the UTIB+. |
-|     1 | USB cable for power and communication.                                                                                                                            |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | Software and driver CD-ROM. |
+| 1 | EV kit (with the TSCs mounted on it, but can be separated from the TEVS for evaluation of the TSCs in the user setup). |
+| 1 | USB interface board (UTIB+). This acts as a gateway converting and accepting data from the USB port to SPI/I 2 C for the EV kit. The EV kit plugs into the UTIB+. |
+| 1 | USB cable for power and communication. |
 
 Windows and Windows XP are registered trademarks of Microsoft Corp.
 
@@ -46,10 +46,10 @@ Windows and Windows XP are registered trademarks of Microsoft Corp.
 
 ## Ordering Information
 
-| PART           | TYPE      | INTERFACE TYPE/ PACKAGE   |
-|----------------|-----------|---------------------------|
-| MAX11800TEVS + | EV System | SPI/TQFN                  |
-| MAX11801TEVS + | EV System | I 2 C/TQFN                |
+| PART | TYPE | INTERFACE TYPE/ PACKAGE |
+| - | - | - |
+| MAX11800TEVS + | EV System | SPI/TQFN |
+| MAX11801TEVS + | EV System | I 2 C/TQFN |
 
 SPI is a trademark of Motorola, Inc.
 
@@ -67,36 +67,36 @@ SPI is a trademark of Motorola, Inc.
 
 ## MAX11800-MAX11803 Interface Board
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                |
-|------------------------------------|-------|------------------------------------------------------------|
-| C26, C27                           |     0 | Not installed, capacitors (0603)                           |
-| EN1B, EN2B                         |     0 | Not installed, headers                                     |
-| FB1, FB2                           |     2 | 1A, 19 I SMD ferrite beads (1206) Steward HF1206J150R-10   |
-| J1-J5, J11-J17                     |     0 | Not installed, headers                                     |
-| J6, J7                             |     2 | 2-pin headers, 0.1in centers                               |
-| J8, J9, J18, J19                   |     4 | 3-pin headers, 0.1in centers                               |
-| J10                                |     1 | 21-position SMD female connector Hirose DF9-21S-1V(32)     |
-| J20                                |     1 | 5-position mini-USB connector Hirose UX60A-MB-5ST          |
-| J21                                |     1 | Dual-row header, 0.1in centers, gold plated                |
-| LED2, LED3, LED4                   |     3 | Red clear SMD LEDs (0603) Lite-On LTST-C190CKT             |
-| PGND103, PGND104                   |     2 | Loops for test with 2 vias (use 20 AWG wire to make loops) |
-| R1, R2                             |     2 | 4.7k I resistors (0805)                                    |
-| R3, R4, R10, R19, R32-R36, R37-R41 |     0 | Not installed, resistors (0603)                            |
-| R5                                 |     1 | 196k I Q 1% resistor (0805)                                |
-| R6                                 |     1 | 590k I Q % resistor (0805)                                 |
-| R7                                 |     1 | 61.9k I Q 1% resistor (0805)                               |
-| R8, R22                            |     2 | 100k I Q 1% resistors (0805)                               |
-| R9, R16, R17                       |     3 | 215 I resistors (0805)                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C26, C27 | 0 | Not installed, capacitors (0603) |
+| EN1B, EN2B | 0 | Not installed, headers |
+| FB1, FB2 | 2 | 1A, 19 I SMD ferrite beads (1206) Steward HF1206J150R-10 |
+| J1-J5, J11-J17 | 0 | Not installed, headers |
+| J6, J7 | 2 | 2-pin headers, 0.1in centers |
+| J8, J9, J18, J19 | 4 | 3-pin headers, 0.1in centers |
+| J10 | 1 | 21-position SMD female connector Hirose DF9-21S-1V(32) |
+| J20 | 1 | 5-position mini-USB connector Hirose UX60A-MB-5ST |
+| J21 | 1 | Dual-row header, 0.1in centers, gold plated |
+| LED2, LED3, LED4 | 3 | Red clear SMD LEDs (0603) Lite-On LTST-C190CKT |
+| PGND103, PGND104 | 2 | Loops for test with 2 vias (use 20 AWG wire to make loops) |
+| R1, R2 | 2 | 4.7k I resistors (0805) |
+| R3, R4, R10, R19, R32-R36, R37-R41 | 0 | Not installed, resistors (0603) |
+| R5 | 1 | 196k I Q 1% resistor (0805) |
+| R6 | 1 | 590k I Q % resistor (0805) |
+| R7 | 1 | 61.9k I Q 1% resistor (0805) |
+| R8, R22 | 2 | 100k I Q 1% resistors (0805) |
+| R9, R16, R17 | 3 | 215 I resistors (0805) |
 
-| DESIGNATION                                                                                                                                                |   QTY | DESCRIPTION                                                            |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|------------------------------------------------------------------------|
-| A0/CSB, A1/DOUT, CSB, GPIO_K1- GPIO_K8, MISO, MOSI, P1_4- P1_7, P3_4-P3_7, PGND2, PGND3, PIRQB, SCL, SCL/CLK, SCLK, SDA, SDA/DIN, TIRQB, U2-PIN1, U2-PIN20 |    32 | Test points                                                            |
-| C1, C2, C11, C13                                                                                                                                           |     4 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K      |
-| C3, C6, C12, C14                                                                                                                                           |     4 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J106M    |
-| C4, C5, C9, C10, C15-C19, C23, C24, C25                                                                                                                    |    12 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K    |
-| C7, C8                                                                                                                                                     |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J        |
-| C20, C21                                                                                                                                                   |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J        |
-| C22                                                                                                                                                        |     1 | 33nF Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| A0/CSB, A1/DOUT, CSB, GPIO_K1- GPIO_K8, MISO, MOSI, P1_4- P1_7, P3_4-P3_7, PGND2, PGND3, PIRQB, SCL, SCL/CLK, SCLK, SDA, SDA/DIN, TIRQB, U2-PIN1, U2-PIN20 | 32 | Test points |
+| C1, C2, C11, C13 | 4 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C3, C6, C12, C14 | 4 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J106M |
+| C4, C5, C9, C10, C15-C19, C23, C24, C25 | 12 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C7, C8 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C20, C21 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C22 | 1 | 33nF Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -110,60 +110,60 @@ SPI is a trademark of Motorola, Inc.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| R11-R14       |     4 | 0 I resistors (0805)                                        |
-| R15, R18      |     2 | 51k I resistors (0805)                                      |
-| R20           |     1 | 100k I resistor (0805)                                      |
-| R21           |     1 | 169k I Q 1% resistor (0805)                                 |
-| R23, R24      |     2 | 27 I resistors (0805)                                       |
-| R25           |     1 | 1.5k I resistor (0805)                                      |
-| R26           |     1 | 2.2k I resistor (0805)                                      |
-| R27           |     1 | 470 I resistor (0805)                                       |
-| R28           |     1 | 10k I resistor (0805)                                       |
-| R29, R30, R31 |     3 | 3.3k I resistors (0805)                                     |
-| U1, U7        |     2 | Adjustable output LDO regulators (5 SC70) Maxim MAX8512EXK+ |
-| U2            |     1 | 8-channel level translator (20 TSSOP) Maxim MAX3001EEUP+    |
-| U3            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+                  |
-| U4            |     1 | USB-to-serial UART (32 LQFP) FTDI FT232BL                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R11-R14 | 4 | 0 I resistors (0805) |
+| R15, R18 | 2 | 51k I resistors (0805) |
+| R20 | 1 | 100k I resistor (0805) |
+| R21 | 1 | 169k I Q 1% resistor (0805) |
+| R23, R24 | 2 | 27 I resistors (0805) |
+| R25 | 1 | 1.5k I resistor (0805) |
+| R26 | 1 | 2.2k I resistor (0805) |
+| R27 | 1 | 470 I resistor (0805) |
+| R28 | 1 | 10k I resistor (0805) |
+| R29, R30, R31 | 3 | 3.3k I resistors (0805) |
+| U1, U7 | 2 | Adjustable output LDO regulators (5 SC70) Maxim MAX8512EXK+ |
+| U2 | 1 | 8-channel level translator (20 TSSOP) Maxim MAX3001EEUP+ |
+| U3 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U4 | 1 | USB-to-serial UART (32 LQFP) FTDI FT232BL |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| U5            |     1 | 1Kb, 1.8V SRL EEPROM (8 SO) Atmel AT93C46EN-SH-B            |
-| U6            |     1 | Microcontroller (68 QFN-EP*) Maxim MAX2000-RAX+             |
-| U8            |     1 | Octal-level translator (12 TQFN-EP*) Maxim MAX3395EETC+     |
-| U9            |     0 | Not installed                                               |
-| Y1            |     1 | 16MHz crystal ECS ECS-160-20-5PXDN-TR                       |
-| Y2            |     1 | 6MHz crystal ECS ECS-60-20-5G3XDS-TR                        |
-| Y3            |     0 | Not installed, crystal                                      |
-| -             |     5 | Bumpers (rubber feet, on bottom of board) 3M SJ-5003 (GRAY) |
-| -             |     4 | Shunts (J8, J9, J18, and J19) Sullins STC02SYAN             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | 1Kb, 1.8V SRL EEPROM (8 SO) Atmel AT93C46EN-SH-B |
+| U6 | 1 | Microcontroller (68 QFN-EP*) Maxim MAX2000-RAX+ |
+| U8 | 1 | Octal-level translator (12 TQFN-EP*) Maxim MAX3395EETC+ |
+| U9 | 0 | Not installed |
+| Y1 | 1 | 16MHz crystal ECS ECS-160-20-5PXDN-TR |
+| Y2 | 1 | 6MHz crystal ECS ECS-60-20-5G3XDS-TR |
+| Y3 | 0 | Not installed, crystal |
+| - | 5 | Bumpers (rubber feet, on bottom of board) 3M SJ-5003 (GRAY) |
+| - | 4 | Shunts (J8, J9, J18, and J19) Sullins STC02SYAN |
 
 ## MAX11800/MAX11801 EV Kit Daughter Board
 
 * EP = Exposed pad.
 
-| DESIGNATION                                                        |   QTY | DESCRIPTION                                                           |
-|--------------------------------------------------------------------|-------|-----------------------------------------------------------------------|
-| A0/CSB, A1/DOUT, AUX, SCL/CLK, SDA/DIN, TIRQB, VDD, X-, X+, Y-, Y+ |    11 | Test points                                                           |
-| C1-C5                                                              |     0 | Not installed, capacitors (0603)                                      |
-| C6                                                                 |     1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M    |
-| C7                                                                 |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
-| J1                                                                 |     1 | 4-position SMD connector FCI SFW4R-1STE1LF                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| A0/CSB, A1/DOUT, AUX, SCL/CLK, SDA/DIN, TIRQB, VDD, X-, X+, Y-, Y+ | 11 | Test points |
+| C1-C5 | 0 | Not installed, capacitors (0603) |
+| C6 | 1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M |
+| C7 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| J1 | 1 | 4-position SMD connector FCI SFW4R-1STE1LF |
 
 <!-- image -->
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| J2            |     1 | 21-position SMD male connector Hirose DF9-21P-1V(32)                           |
-| J3            |     1 | 4-position SMD connector, gold Hirose FH19C-4S-0.5SH(25)                       |
-| J4            |     0 | Not installed, jumpers                                                         |
-| LED1          |     1 | Red clear SMD LED (0603) Lite-On LTST-C190CKT                                  |
-| R1-R5, R9     |     6 | 0 I resistors (0603)                                                           |
-| R6            |     1 | 215 I resistor (0603)                                                          |
-| R7            |     1 | 1 I Q 1% resistor (0603)                                                       |
-| R11-R15       |     0 | Not installed, resistors (0603)                                                |
-| U1            |     1 | Touch-screen controller (12 TQFN-EP*) Maxim MAX11800ETC+ or Maxim MAX11801ETC+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2 | 1 | 21-position SMD male connector Hirose DF9-21P-1V(32) |
+| J3 | 1 | 4-position SMD connector, gold Hirose FH19C-4S-0.5SH(25) |
+| J4 | 0 | Not installed, jumpers |
+| LED1 | 1 | Red clear SMD LED (0603) Lite-On LTST-C190CKT |
+| R1-R5, R9 | 6 | 0 I resistors (0603) |
+| R6 | 1 | 215 I resistor (0603) |
+| R7 | 1 | 1 I Q 1% resistor (0603) |
+| R11-R15 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | Touch-screen controller (12 TQFN-EP*) Maxim MAX11800ETC+ or Maxim MAX11801ETC+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -177,29 +177,29 @@ Densitron  and  Fujitsu  are  approved  panel  vendors for  resistive  touch-scr
 
 Table 1. Densitron 4-Wire Resistive Touch-Panel Specification
 
-| Part Number             | DTS408-0380-00       | DTS408-0280-00       |
-|-------------------------|----------------------|----------------------|
-| Screen Diagonal         | 3.8in                | 2.8in                |
-| Dimension (W x H x D)   | 91mm x 72mm x 0.95mm | 70mm x 55mm x 1.4 mm |
-| Viewing Area            | 81mm x 63mm          | 59.6mm x 46.1mm      |
-| Active Area Width (mm)  | 79mm                 | 58mm                 |
-| Active Area Height (mm) | 58mm                 | 44mm                 |
-| Package Mode            | Film glass           | Film glass           |
-| Transparency            | 80%                  | 80%                  |
+| Part Number | DTS408-0380-00 | DTS408-0280-00 |
+| - | - | - |
+| Screen Diagonal | 3.8in | 2.8in |
+| Dimension (W x H x D) | 91mm x 72mm x 0.95mm | 70mm x 55mm x 1.4 mm |
+| Viewing Area | 81mm x 63mm | 59.6mm x 46.1mm |
+| Active Area Width (mm) | 79mm | 58mm |
+| Active Area Height (mm) | 58mm | 44mm |
+| Package Mode | Film glass | Film glass |
+| Transparency | 80% | 80% |
 
 Table 2. Fujitsu 4-Wire Resistive TouchPanel Specification
 
 Figure 1. Complete MAX11800/MAX11801 Touch Evaluation System (TEVS) Photo
 
-| Part Number       | T010-1401-T670   |
-|-------------------|------------------|
-| Outer Dimension   | 61.4mm x 80.3mm  |
-| Transparent Area  | 54.4mm x 71.2mm  |
-| Active Area       | 51.4mm x 68.2mm  |
-| Flex Tail         | 30mm             |
-| Glass Thickness   | 0.7mm            |
-| PET Film Features | Clear            |
-| Transparency      | 80%              |
+| Part Number | T010-1401-T670 |
+| - | - |
+| Outer Dimension | 61.4mm x 80.3mm |
+| Transparent Area | 54.4mm x 71.2mm |
+| Active Area | 51.4mm x 68.2mm |
+| Flex Tail | 30mm |
+| Glass Thickness | 0.7mm |
+| PET Film Features | Clear |
+| Transparency | 80% |
 
 <!-- image -->
 
@@ -443,9 +443,9 @@ Figure 13. MAX11800/MAX11801 EV Kit Schematic
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

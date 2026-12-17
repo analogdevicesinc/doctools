@@ -124,10 +124,10 @@ The MAXM17575 EV kit PCB provides an optional elec -trolytic  capacitor  (C2,  1
 
 ## Table 1. UVLO Enable/Disable Configuration (J1)
 
-| POSITION       | EN/UVLO PIN                                                             | MAXM17575 OUTPUT                                     |
-|----------------|-------------------------------------------------------------------------|------------------------------------------------------|
+| POSITION | EN/UVLO PIN | MAXM17575 OUTPUT |
+| - | - | - |
 | Not installed* | Connected to the center node of resistor-divider 3.3MΩ(internal) and R3 | Programmed to startup at desired input voltage level |
-| 1-2            | Connected to SGND                                                       | Disabled                                             |
+| 1-2 | Connected to SGND | Disabled |
 
 * Default position
 
@@ -145,49 +145,49 @@ Evaluates: MAXM17575
 
 ## MAXM17575 5V EV Kit Bill of Materials
 
-|   S NO | DESIGNATION   |   QTY | DESCRIPTION                                       | MANUFACTURER PARTNUMBER-1      | MANUFACTURER PARTNUMBER-2   |
-|--------|---------------|-------|---------------------------------------------------|--------------------------------|-----------------------------|
-|      1 | C1            |     1 | 100pF±10%, 50V, C0G Ceramic Capacitor (0402)      | KEMET C0402C101K5GAC           | TDK C1005C0G1H101K050BA     |
-|      2 | C2            |     1 | 10µF±20%,100V, Aluminum Capacitor                 | PANASONIC EEE-TG2A100P         |                             |
-|      3 | C3            |     1 | OPEN ,4.7µF±10%,10V, X7R Ceramic Capacitor (0805) | TDK C2012X7R1A475K085AC        |                             |
-|      4 | C4            |     1 | 0.1µF±10%,100V, X7R Ceramic Capacitor(0603)       | MURATA GRM188R72A104KA35       | YAGEO CC0603KRX7R0BB104     |
-|      5 | C5            |     1 | 2.2µF±10%,100V, X7R Ceramic Capacitor (1210)      | MURATA GRM32ER72A225KA35       | TDK CGA6N3X7R2A225K230      |
-|      6 | C6            |     1 | 47pF±5%,50V, C0G Ceramic Capacitor (0402)         | VENKEL LTD C0402C0G500-470JNE  | MURATA GRM1555C1H470JA01    |
-|      7 | C7            |     1 | OPEN ,1µF±10%,100V, X7R Ceramic Capacitor (1210)  | MURATA GRM32CR72A105KA35       |                             |
-|      8 | C8            |     1 | OPEN ,1µF±10%,100V, X7R Ceramic Capacitor (1210)  | MURATA GRM32CR72A105KA35       |                             |
-|      9 | C9            |     1 | OPEN ,1µF±10%,100V, X7R Ceramic Capacitor (1210)  | MURATA GRM32CR72A105KA35       |                             |
-|     10 | C10           |     1 | OPEN (0603)                                       |                                |                             |
-|     11 | C11           |     1 | OPEN (0603)                                       |                                |                             |
-|     12 | C12           |     1 | OPEN (0603)                                       |                                |                             |
-|     13 | C13           |     1 | 22µF±10%,10V, X7R Ceramic Capacitor (1210)        | MURATA GRM32ER71A226K          |                             |
-|     14 | C14           |     1 | OPEN(0603)                                        |                                |                             |
-|     15 | R1            |     1 | 21.5k Ω ±1% Resistor (0402)                       | PANASONIC ERJ-2RKF2152         |                             |
-|     16 | R3            |     1 | 698k Ω ±1% Resistor (0402)                        | PANASONIC ERJ-2RKF6983         |                             |
-|     17 | R4            |     1 | 1k Ω ±1% Resistor (0402)                          | VISHAY DALE CRCW04021K00FK     | YAGEO RC0402FR-071KL        |
-|     18 | R5            |     1 | 10k Ω ±1% Resistor (0402)                         | VISHAY DALE CRCW040210K0FK     | YAGEO RC0402FR-0710K        |
-|     19 | R6            |     1 | 0 Ω Resistor (0402)                               | VISHAY DALE CRCW04020000Z0EDHP | VISHAY DALE RCS04020000Z0   |
-|     20 | R7            |     1 | 75k Ω ±1% Resistor (0402)                         | VISHAY DALE CRCW040275K0FK     |                             |
-|     21 | R8            |     1 | 16.2k Ω ±1% Resistor (0402)                       | PANASONIC ERJ2RKF1622          |                             |
-|     22 | FB1           |     1 | OPEN                                              | OPEN                           |                             |
-|     23 | L1            |     1 | OPEN (10µH ±20%,2A Inductor)                      | PULSE PA4332.103NLT            |                             |
-|     24 | U1            |     1 | MAXM17575, 28-pin SIP Power Module                | MAXM17575ALI#                  |                             |
+| S NO | DESIGNATION | QTY | DESCRIPTION | MANUFACTURER PARTNUMBER-1 | MANUFACTURER PARTNUMBER-2 |
+| - | - | - | - | - | - |
+| 1 | C1 | 1 | 100pF±10%, 50V, C0G Ceramic Capacitor (0402) | KEMET C0402C101K5GAC | TDK C1005C0G1H101K050BA |
+| 2 | C2 | 1 | 10µF±20%,100V, Aluminum Capacitor | PANASONIC EEE-TG2A100P |  |
+| 3 | C3 | 1 | OPEN ,4.7µF±10%,10V, X7R Ceramic Capacitor (0805) | TDK C2012X7R1A475K085AC |  |
+| 4 | C4 | 1 | 0.1µF±10%,100V, X7R Ceramic Capacitor(0603) | MURATA GRM188R72A104KA35 | YAGEO CC0603KRX7R0BB104 |
+| 5 | C5 | 1 | 2.2µF±10%,100V, X7R Ceramic Capacitor (1210) | MURATA GRM32ER72A225KA35 | TDK CGA6N3X7R2A225K230 |
+| 6 | C6 | 1 | 47pF±5%,50V, C0G Ceramic Capacitor (0402) | VENKEL LTD C0402C0G500-470JNE | MURATA GRM1555C1H470JA01 |
+| 7 | C7 | 1 | OPEN ,1µF±10%,100V, X7R Ceramic Capacitor (1210) | MURATA GRM32CR72A105KA35 |  |
+| 8 | C8 | 1 | OPEN ,1µF±10%,100V, X7R Ceramic Capacitor (1210) | MURATA GRM32CR72A105KA35 |  |
+| 9 | C9 | 1 | OPEN ,1µF±10%,100V, X7R Ceramic Capacitor (1210) | MURATA GRM32CR72A105KA35 |  |
+| 10 | C10 | 1 | OPEN (0603) |  |  |
+| 11 | C11 | 1 | OPEN (0603) |  |  |
+| 12 | C12 | 1 | OPEN (0603) |  |  |
+| 13 | C13 | 1 | 22µF±10%,10V, X7R Ceramic Capacitor (1210) | MURATA GRM32ER71A226K |  |
+| 14 | C14 | 1 | OPEN(0603) |  |  |
+| 15 | R1 | 1 | 21.5k Ω ±1% Resistor (0402) | PANASONIC ERJ-2RKF2152 |  |
+| 16 | R3 | 1 | 698k Ω ±1% Resistor (0402) | PANASONIC ERJ-2RKF6983 |  |
+| 17 | R4 | 1 | 1k Ω ±1% Resistor (0402) | VISHAY DALE CRCW04021K00FK | YAGEO RC0402FR-071KL |
+| 18 | R5 | 1 | 10k Ω ±1% Resistor (0402) | VISHAY DALE CRCW040210K0FK | YAGEO RC0402FR-0710K |
+| 19 | R6 | 1 | 0 Ω Resistor (0402) | VISHAY DALE CRCW04020000Z0EDHP | VISHAY DALE RCS04020000Z0 |
+| 20 | R7 | 1 | 75k Ω ±1% Resistor (0402) | VISHAY DALE CRCW040275K0FK |  |
+| 21 | R8 | 1 | 16.2k Ω ±1% Resistor (0402) | PANASONIC ERJ2RKF1622 |  |
+| 22 | FB1 | 1 | OPEN | OPEN |  |
+| 23 | L1 | 1 | OPEN (10µH ±20%,2A Inductor) | PULSE PA4332.103NLT |  |
+| 24 | U1 | 1 | MAXM17575, 28-pin SIP Power Module | MAXM17575ALI# |  |
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17575EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE               |
-|-----------------|-----------------------|
-| Murata Americas | www.murata.com        |
-| Panasonic Corp. | www.panasonic.com     |
-| Vishay          | www.vishay.com        |
-| TDK Corp.       | www.component.tdk.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| Vishay | www.vishay.com |
+| TDK Corp. | www.component.tdk.com |
 
 Note: Indicate that you are using MAXM17575 when contacting these component suppliers.
 
@@ -237,9 +237,9 @@ Evaluates: MAXM17575
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

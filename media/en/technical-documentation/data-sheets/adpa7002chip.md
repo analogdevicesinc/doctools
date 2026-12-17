@@ -35,12 +35,12 @@ Figure 1.
 
 ## TABLE OF CONTENTS
 
-| Features................................................................ 1 Applications........................................................... 1 Functional Block Diagram......................................1 General Description...............................................1 Specifications........................................................ 3 20 GHz to 34 GHz Frequency Range................ 3 34 GHz to 44 GHz Frequency Range................ 3 Absolute Maximum Ratings...................................4 Thermal Resistance........................................... 4 ESD Caution.......................................................4 Pin Configuration and Function Descriptions........ 5 Interface Schematics..........................................5 Typical Performance Characteristics.....................6   | Constant Drain Current (I DD ) Operation........... 13 Theory of Operation.............................................14 ADPA7002CHIP Assembly and Circuit Diagrams........................................................15 Alternate Assembly Diagram............................16 Biasing Procedures..........................................17 Biasing the ADPA7002CHIP with the HMC980LP4E................................................ 17 Mounting and Bonding Techniques for Millimeter Wave GaAs MMICs........................20 Outline Dimensions............................................. 22 Ordering Guide.................................................22   |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| REVISION HISTORY                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 7/2023-Rev. C to Rev. Changes to Table                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | 47.................................................................................................................................... 12                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| D                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          | 3..........................................................................................................................................4                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| Changes to Figure                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Features................................................................ 1 Applications........................................................... 1 Functional Block Diagram......................................1 General Description...............................................1 Specifications........................................................ 3 20 GHz to 34 GHz Frequency Range................ 3 34 GHz to 44 GHz Frequency Range................ 3 Absolute Maximum Ratings...................................4 Thermal Resistance........................................... 4 ESD Caution.......................................................4 Pin Configuration and Function Descriptions........ 5 Interface Schematics..........................................5 Typical Performance Characteristics.....................6 | Constant Drain Current (I DD ) Operation........... 13 Theory of Operation.............................................14 ADPA7002CHIP Assembly and Circuit Diagrams........................................................15 Alternate Assembly Diagram............................16 Biasing Procedures..........................................17 Biasing the ADPA7002CHIP with the HMC980LP4E................................................ 17 Mounting and Bonding Techniques for Millimeter Wave GaAs MMICs........................20 Outline Dimensions............................................. 22 Ordering Guide.................................................22 |
+| - | - |
+| REVISION HISTORY |  |
+| 7/2023-Rev. C to Rev. Changes to Table | 47.................................................................................................................................... 12 |
+| D | 3..........................................................................................................................................4 |
+| Changes to Figure |  |
 
 ## ADPA7002CHIP
 
@@ -52,23 +52,23 @@ TA = 25°C, drain voltage (V DD ) = 5 V, and quiescent drain current (I DQ ) = 6
 
 Table 1.
 
-| Parameter                         | Symbol   | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                       |
-|-----------------------------------|----------|-------|-------|-------|--------|----------------------------------------------------------------|
-| FREQUENCY RANGE                   |          | 20    |       | 34    | GHz    |                                                                |
-| GAIN                              |          | 15    | 17    |       | dB     |                                                                |
-| Gain Flatness                     |          |       | ±0.5  |       | dB     |                                                                |
-| Gain Variation over Temperature   |          |       | 0.012 |       | dB/°C  |                                                                |
-| NOISE FIGURE                      |          |       | 6     |       | dB     |                                                                |
-| RETURN LOSS                       |          |       |       |       |        |                                                                |
-| Input                             |          |       | 20    |       | dB     |                                                                |
-| Output                            |          |       | 20    |       | dB     |                                                                |
-| OUTPUT                            |          |       |       |       |        |                                                                |
-| Output Power for 1 dB Compression | P1dB     | 26    | 28.5  |       | dBm    |                                                                |
-| Saturated Output Power            | P SAT    |       | 30    |       | dBm    |                                                                |
-| Output Third-Order Intercept      | IP3      |       | 40    |       | dBm    | Measurement taken at output power (P OUT ) per tone = 14 dBm   |
-| SUPPLY                            |          |       |       |       |        |                                                                |
-| Quiescent Drain Current           | I DQ     |       | 600   |       | mA     | Adjust V GG1 between -1.5 V to 0 V to achieve the desired I DQ |
-| Drain Voltage                     | V DD     | 4     | 5     |       | V      |                                                                |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 20 |  | 34 | GHz |  |
+| GAIN |  | 15 | 17 |  | dB |  |
+| Gain Flatness |  |  | ±0.5 |  | dB |  |
+| Gain Variation over Temperature |  |  | 0.012 |  | dB/°C |  |
+| NOISE FIGURE |  |  | 6 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 20 |  | dB |  |
+| Output |  |  | 20 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 26 | 28.5 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 30 |  | dBm |  |
+| Output Third-Order Intercept | IP3 |  | 40 |  | dBm | Measurement taken at output power (P OUT ) per tone = 14 dBm |
+| SUPPLY |  |  |  |  |  |  |
+| Quiescent Drain Current | I DQ |  | 600 |  | mA | Adjust V GG1 between -1.5 V to 0 V to achieve the desired I DQ |
+| Drain Voltage | V DD | 4 | 5 |  | V |  |
 
 ## 34 GHZ TO 44 GHZ FREQUENCY RANGE
 
@@ -76,40 +76,40 @@ TA = 25°C, V DD = 5 V, and I DQ = 600 mA for nominal operation, unless otherwis
 
 Table 2.
 
-| Parameter                         | Symbol   | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                       |
-|-----------------------------------|----------|-------|-------|-------|--------|----------------------------------------------------------------|
-| FREQUENCY RANGE                   |          | 34    |       | 44    | GHz    |                                                                |
-| GAIN                              |          | 12    | 15    |       | dB     |                                                                |
-| Gain Flatness                     |          |       | ±0.7  |       | dB     |                                                                |
-| Gain Variation over Temperature   |          |       | 0.024 |       | dB/°C  |                                                                |
-| NOISE FIGURE                      |          |       | 5     |       | dB     |                                                                |
-| RETURN LOSS                       |          |       |       |       |        |                                                                |
-| Input                             |          |       | 25    |       | dB     |                                                                |
-| Output                            |          |       | 16    |       | dB     |                                                                |
-| OUTPUT                            |          |       |       |       |        |                                                                |
-| Output Power for 1 dB Compression | P1dB     | 25    | 28    |       | dBm    |                                                                |
-| Saturated Output Power            | P SAT    |       | 28.5  |       | dBm    |                                                                |
-| Output Third-Order Intercept      | IP3      |       | 40    |       | dBm    | Measurement taken at P OUT per tone = 14 dBm                   |
-| SUPPLY                            |          |       |       |       |        |                                                                |
-| Quiescent Drain Current           | I DQ     |       | 600   |       | mA     | Adjust V GG1 between -1.5 V to 0 V to achieve the desired I DQ |
-| Drain Voltage                     | V DD     | 4     | 5     |       | V      |                                                                |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 34 |  | 44 | GHz |  |
+| GAIN |  | 12 | 15 |  | dB |  |
+| Gain Flatness |  |  | ±0.7 |  | dB |  |
+| Gain Variation over Temperature |  |  | 0.024 |  | dB/°C |  |
+| NOISE FIGURE |  |  | 5 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 25 |  | dB |  |
+| Output |  |  | 16 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 25 | 28 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 28.5 |  | dBm |  |
+| Output Third-Order Intercept | IP3 |  | 40 |  | dBm | Measurement taken at P OUT per tone = 14 dBm |
+| SUPPLY |  |  |  |  |  |  |
+| Quiescent Drain Current | I DQ |  | 600 |  | mA | Adjust V GG1 between -1.5 V to 0 V to achieve the desired I DQ |
+| Drain Voltage | V DD | 4 | 5 |  | V |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 3.                                                                          |                         |
-|-----------------------------------------------------------------------------------|-------------------------|
-| Parameter                                                                         | Rating                  |
-| V DDx                                                                             | 6.0 V                   |
-| V GG1                                                                             | -1.6 V to 0 V           |
-| RF Input Power (RFIN)                                                             | 25 dBm                  |
-| Continuous Power Dissipation (P DISS ), T A = 85°C (Derate 75.2 mW/°C above 85°C) | 6.77W                   |
-| Temperature                                                                       |                         |
-| Storage Range                                                                     | -65°C to +150°C         |
-| Operating Range                                                                   | -55°C to +85°C          |
-| Nominal Junction (T A = 85°C, V DD = 5 V, I DQ = 600 mA)                          | 124.9°C                 |
-| Maximum Channel Temperature                                                       | 175°C                   |
-| Electrostatic Discharge (ESD) Sensitivity                                         |                         |
-| Human Body Model (HBM)                                                            | Class 0A (passed 125 V) |
+| Table 3. |  |
+| - | - |
+| Parameter | Rating |
+| V DDx | 6.0 V |
+| V GG1 | -1.6 V to 0 V |
+| RF Input Power (RFIN) | 25 dBm |
+| Continuous Power Dissipation (P DISS ), T A = 85°C (Derate 75.2 mW/°C above 85°C) | 6.77W |
+| Temperature |  |
+| Storage Range | -65°C to +150°C |
+| Operating Range | -55°C to +85°C |
+| Nominal Junction (T A = 85°C, V DD = 5 V, I DQ = 600 mA) | 124.9°C |
+| Maximum Channel Temperature | 175°C |
+| Electrostatic Discharge (ESD) Sensitivity |  |
+| Human Body Model (HBM) | Class 0A (passed 125 V) |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -121,9 +121,9 @@ Thermal performance is directly linked to system design and operating environmen
 
 ## Table 4. Thermal Resistance
 
-| Package Type   |   θ JC | Unit   |
-|----------------|--------|--------|
-| C-22-3 1       |   13.3 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| C-22-3 1 | 13.3 | °C/W |
 
 1 θ JC was determined by simulation under the following conditions: the heat transfer is due solely to thermal conduction from the channel through the ground pad to the PCB, and the ground pad is held constant at the operating temperature of 85°C.
 
@@ -141,18 +141,18 @@ Figure 2. Pad Configuration
 
 Table 5. Pad Function Descriptions
 
-| Pad No.                    | Mnemonic                 | Description                                                                                                                                                                                                                                                                                                                            |
-|----------------------------|--------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1                          | RFIN                     | RF Signal Input. This pad is ac-coupled and matched to 50 Ω.                                                                                                                                                                                                                                                                           |
-| 2, 4, 7, 9, 14, 16, 19, 21 | DNB                      | Do Not Bond. These pads are not bonded.                                                                                                                                                                                                                                                                                                |
-| 3                          | V GG1A                   | Gate Control for the Amplifier. V GG1A is used with the alternate assembly configuration. External bypass capacitors of 4.7 µF and 0.01 µF are required (see Figure 57).                                                                                                                                                               |
-| 5, 6, 8                    | V DD1A , V DD2A , V DD3A | Drain Biases for the Amplifier. V DD1A , V DD2A , and V DD3A, are used with the alternate assembly configuration. External bypass capacitors of 4.7 µF and 0.01 µF are required (see Figure 57).                                                                                                                                       |
-| 10                         | V REF                    | Reference Diode for Temperature Compensation of V DET RF Output Power Measurements.                                                                                                                                                                                                                                                    |
-| 11, 22, Die Bottom         | GND                      | Grounds. These pads and the die bottom must be connected to RF and dc ground.                                                                                                                                                                                                                                                          |
-| 12                         | RFOUT                    | RF Signal Output. This pad is ac-coupled and matched to 50 Ω.                                                                                                                                                                                                                                                                          |
-| 13                         | V DET                    | Detector Diode to Measure RF Output Power. Output power detection via this pad requires the application of a dc bias voltage through an external series resistor. Used in combination with the V REF pad, the difference voltage (V REF - V DET ) is a temperature compensated dc voltage that is proportional to the RF output power. |
-| 15, 17, 18                 | V DD1B , V DD2B , V DD3B | Drain Biases for the Amplifier. External bypass capacitors of 4.7 µF and 0.01 µF are required (see Figure 53).                                                                                                                                                                                                                         |
-| 20                         | V GG1B                   | Gate Control for the Amplifier. External bypass capacitors of 4.7 µF and 0.01 µF are required (see Figure 53).                                                                                                                                                                                                                         |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RFIN | RF Signal Input. This pad is ac-coupled and matched to 50 Ω. |
+| 2, 4, 7, 9, 14, 16, 19, 21 | DNB | Do Not Bond. These pads are not bonded. |
+| 3 | V GG1A | Gate Control for the Amplifier. V GG1A is used with the alternate assembly configuration. External bypass capacitors of 4.7 µF and 0.01 µF are required (see Figure 57). |
+| 5, 6, 8 | V DD1A , V DD2A , V DD3A | Drain Biases for the Amplifier. V DD1A , V DD2A , and V DD3A, are used with the alternate assembly configuration. External bypass capacitors of 4.7 µF and 0.01 µF are required (see Figure 57). |
+| 10 | V REF | Reference Diode for Temperature Compensation of V DET RF Output Power Measurements. |
+| 11, 22, Die Bottom | GND | Grounds. These pads and the die bottom must be connected to RF and dc ground. |
+| 12 | RFOUT | RF Signal Output. This pad is ac-coupled and matched to 50 Ω. |
+| 13 | V DET | Detector Diode to Measure RF Output Power. Output power detection via this pad requires the application of a dc bias voltage through an external series resistor. Used in combination with the V REF pad, the difference voltage (V REF - V DET ) is a temperature compensated dc voltage that is proportional to the RF output power. |
+| 15, 17, 18 | V DD1B , V DD2B , V DD3B | Drain Biases for the Amplifier. External bypass capacitors of 4.7 µF and 0.01 µF are required (see Figure 53). |
+| 20 | V GG1B | Gate Control for the Amplifier. External bypass capacitors of 4.7 µF and 0.01 µF are required (see Figure 53). |
 
 ## INTERFACE SCHEMATICS
 
@@ -451,11 +451,11 @@ Simplified bias pad connections to dedicated gain stages are shown in Figure 54.
 
 Table 6. Power Selection Table 1, 2
 
-|   I DQ (mA) |   Gain (dB) |   P1dB (dBm) |   Output IP3 (dBm) |   P DISS (W) |   V GG1 (V) |
-|-------------|-------------|--------------|--------------------|--------------|-------------|
-|         600 |        17.2 |        30.04 |               40.6 |          3   |       -0.73 |
-|         700 |        17.7 |        30.24 |               38.7 |          3.5 |       -0.67 |
-|         800 |        18   |        30.25 |               37   |          4   |       -0.62 |
+| I DQ (mA) | Gain (dB) | P1dB (dBm) | Output IP3 (dBm) | P DISS (W) | V GG1 (V) |
+| - | - | - | - | - | - |
+| 600 | 17.2 | 30.04 | 40.6 | 3 | -0.73 |
+| 700 | 17.7 | 30.24 | 38.7 | 3.5 | -0.67 |
+| 800 | 18 | 30.25 | 37 | 4 | -0.62 |
 
 The V DD = 5 V and I DQ = 600 mA recommended bias conditions are to optimize overall performance. Unless otherwise noted, the data shown in the Typical Performance Characteristics section is taken using the recommended bias conditions. Operating the ADPA7002CHIP at different bias conditions can provide performance that differs from what is shown in Table 1 and Table 2. Table 6 shows how gain, OP1dB, and OIP3 vary with the bias current at 34 GHz.
 
@@ -616,9 +616,9 @@ Figure 69. 22-Pad Bare Die [CHIP] (C-22-3) Dimensions shown in millimeters
 
 ## ORDERING GUIDE
 
-| Model 1, 2    | Temperature Range   | Package Description   | Package Option   |
-|---------------|---------------------|-----------------------|------------------|
-| ADPA7002CHIP  | -55°C to +85°C      | CHIPS OR DIE          | C-22-3           |
-| ADPA7002C-KIT | -55°C to +85°C      | CHIPS OR DIE          | C-22-3           |
+| Model 1, 2 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADPA7002CHIP | -55°C to +85°C | CHIPS OR DIE | C-22-3 |
+| ADPA7002C-KIT | -55°C to +85°C | CHIPS OR DIE | C-22-3 |
 
 <!-- image -->

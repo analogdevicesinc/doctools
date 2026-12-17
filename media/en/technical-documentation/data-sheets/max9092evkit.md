@@ -9,17 +9,17 @@ The EV kit comes with a MAX9092AKA+ installed. Contact the factory for the pin-c
 
 ## Component List
 
-| DESIGNATION                                                                     |   QTY | DESCRIPTION                                                        |
-|---------------------------------------------------------------------------------|-------|--------------------------------------------------------------------|
-| C1                                                                              |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C104K |
-| C2                                                                              |     1 | 4.7µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C475K |
-| JU1-JU5                                                                         |     5 | 2-pin headers                                                      |
-| INA-, INA+, INAM, INAP, INB-, INB+, INBM, INBP, OUTA, OUTB, VDD, VPULLA, VPULLB |    13 | Red multipurpose test points                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C104K |
+| C2 | 1 | 4.7µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C475K |
+| JU1-JU5 | 5 | 2-pin headers |
+| INA-, INA+, INAM, INAP, INB-, INB+, INBM, INBP, OUTA, OUTB, VDD, VPULLA, VPULLB | 13 | Red multipurpose test points |
 
 ## Component Supplier
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Americas | 800-241-6574 | www.murataamericas.com |
 
 Note: Indicate that you are using the MAX9092 when contacting this component supplier.
@@ -35,15 +35,15 @@ Evaluates: MAX9092/MAX9093
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                 |
-|----------------|-------|---------------------------------------------|
-| VSS            |     4 | Black multipurpose test points              |
-| R1-R4          |     4 | 0Ω ±5% resistors (0603)                     |
-| R5, R6, R9-R11 |     0 | Not installed, resistors (0603)             |
-| R7, R8         |     2 | 100kΩ ±5% resistors (0603)                  |
-| U1             |     1 | Dual comparator (8 SOT23) Maxim MAX9092AKA+ |
-| -              |     5 | Shunts                                      |
-| -              |     1 | PCB: MAX9092 EVKIT                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| VSS | 4 | Black multipurpose test points |
+| R1-R4 | 4 | 0Ω ±5% resistors (0603) |
+| R5, R6, R9-R11 | 0 | Not installed, resistors (0603) |
+| R7, R8 | 2 | 100kΩ ±5% resistors (0603) |
+| U1 | 1 | Dual comparator (8 SOT23) Maxim MAX9092AKA+ |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX9092 EVKIT |
 
 <!-- image -->
 
@@ -73,18 +73,18 @@ The	 EV	 kit	 is	 fully	 assembled	 and	 tested.	 Follow	 the steps below to ver
 
 ## Table 1. EV Kit Jumper Settings (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                        |
-|----------|------------------|----------------------------------------------------------------------------------------------------|
-| JU1      | Installed        | Window detection configuration. Connects the OUTAto OUTB pin of the device.                        |
-| JU1      | Not installed*   | Disconnects the OUTAfrom OUTB pin of the device.                                                   |
-| JU2      | Installed*       | Pulls up to VDD through resistor R7.                                                               |
-| JU2      | Not installed    | Pulls up to VPULLAthrough resistor R7. External voltage must be applied at the VPULLAtest point.   |
-| JU3      | Installed*       | Pulls up to VDD through resistor R8.                                                               |
-| JU3      | Not installed    | Pulls up to VPULLB through resistor R8. External voltage must be applied at the VPULLB test point. |
-| JU4      | Installed        | Window detection configuration. Connects the INA- to INB+ pin of the device.                       |
-| JU4      | Not installed*   | Disconnects the INA- from INB+ pin of the device.                                                  |
-| JU5      | Installed        | PWM generator configuration. Connects the INA- to INB- pin of the device.                          |
-| JU5      | Not installed*   | Disconnects the INA- from INB- pin of the device.                                                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed | Window detection configuration. Connects the OUTAto OUTB pin of the device. |
+| JU1 | Not installed* | Disconnects the OUTAfrom OUTB pin of the device. |
+| JU2 | Installed* | Pulls up to VDD through resistor R7. |
+| JU2 | Not installed | Pulls up to VPULLAthrough resistor R7. External voltage must be applied at the VPULLAtest point. |
+| JU3 | Installed* | Pulls up to VDD through resistor R8. |
+| JU3 | Not installed | Pulls up to VPULLB through resistor R8. External voltage must be applied at the VPULLB test point. |
+| JU4 | Installed | Window detection configuration. Connects the INA- to INB+ pin of the device. |
+| JU4 | Not installed* | Disconnects the INA- from INB+ pin of the device. |
+| JU5 | Installed | PWM generator configuration. Connects the INA- to INB- pin of the device. |
+| JU5 | Not installed* | Disconnects the INA- from INB- pin of the device. |
 
 ## Evaluates: MAX9092/MAX9093
 
@@ -140,10 +140,10 @@ Where  V UTH is  the  desired  undervoltage  threshold. Obtain	the	R1	resistor	v
 
 ## Table 2. Window Detection Circuit Jumper Configuration
 
-| JUMPER        | SHUNT POSITION   |
-|---------------|------------------|
-| JU1, JU2, JU4 | Installed        |
-| JU3, JU5      | Not installed    |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1, JU2, JU4 | Installed |
+| JU3, JU5 | Not installed |
 
 Figure 2. Window Detector Circuit
 
@@ -165,10 +165,10 @@ Jumper	 JU5	 connects	 the	 sawtooth	 waveform	 gener -ated on comparator A's in
 
 ## Table 3. PWM Generation Circuit Jumper Configuration
 
-| JUMPER        | SHUNT POSITION   |
-|---------------|------------------|
-| JU1, JU4      | No installed     |
-| JU2, JU3, JU5 | Installed        |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1, JU4 | No installed |
+| JU2, JU3, JU5 | Installed |
 
 ## Evaluates: MAX9092/MAX9093
 
@@ -196,8 +196,8 @@ Figure 7. MAX9092 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9092EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -206,9 +206,9 @@ Evaluates: MAX9092/MAX9093
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

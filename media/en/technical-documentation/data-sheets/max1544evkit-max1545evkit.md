@@ -44,27 +44,27 @@ Mobile P4: 0.60V to 1.75V Output Range Desktop P4: 1.10V to 1.85V Output Range A
 
 ## Ordering Information
 
-| PART                        | TEMP RANGE       | IC PACKAGE                        |
-|-----------------------------|------------------|-----------------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1544 EVKIT MAX1545 EVKIT | 0 ° C to +70 ° C | 40 QFN (MAX154_) 20 QFN (MAX1980) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                                  |   QTY | DESCRIPTION                                                       |
-|----------------------------------------------|-------|-------------------------------------------------------------------|
-| C1-C4, C7, C20, C25, C26, C33, C35, C62, C64 |     0 | Not Installed (0603)                                              |
-| C5, C24, C36, C49                            |     4 | 100pF 5% 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J   |
-| C6, C21, C23, C38, C39, C51, C60             |     7 | 0.22µF 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ224KG |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C7, C20, C25, C26, C33, C35, C62, C64 | 0 | Not Installed (0603) |
+| C5, C24, C36, C49 | 4 | 100pF 5% 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
+| C6, C21, C23, C38, C39, C51, C60 | 7 | 0.22µF 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ224KG |
 
 ## Component List
 
-| DESIGNATION           | QTY   | DESCRIPTION                                                                        |
-|-----------------------|-------|------------------------------------------------------------------------------------|
-| C8-C12, C31, C32, C47 | 8     | 330µF, 2.5V 9m Ω Low-ESR polymer capacitor (D case) Sanyo 2R5TPE330M9              |
-| or                    | or    |                                                                                    |
-| C8-C12, C31, C32, C47 | 8     | 330µF, 2V 7m Ω Low-ESR specialty polymer capacitor (D case) Panasonic EEFSD0D331XR |
-| C13                   | 0     | Not installed (E case)                                                             |
-| C14, C29, C58, C59    | 4     | 1000pF 10% 50V C0G ceramic capacitor (0603) Murata GRM188R71H102K                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8-C12, C31, C32, C47 | 8 | 330µF, 2.5V 9m Ω Low-ESR polymer capacitor (D case) Sanyo 2R5TPE330M9 |
+| or | or |  |
+| C8-C12, C31, C32, C47 | 8 | 330µF, 2V 7m Ω Low-ESR specialty polymer capacitor (D case) Panasonic EEFSD0D331XR |
+| C13 | 0 | Not installed (E case) |
+| C14, C29, C58, C59 | 4 | 1000pF 10% 50V C0G ceramic capacitor (0603) Murata GRM188R71H102K |
 
 ## MAXIM
 
@@ -76,57 +76,57 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                                 |   QTY | DESCRIPTION                                                                                           |
-|---------------------------------------------|-------|-------------------------------------------------------------------------------------------------------|
-| C15, C22, C34, C45                          |     4 | 4700pF 10% 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K (Not installed when using Si7442DP) |
-| C16                                         |     1 | 2.2µF 10V X5R ceramic capacitor (0612) TDK C1632X5R1A225KTB09N                                        |
-| C17, C18, C19, C41, C42, C43, C53, C54, C65 |     9 | 15µF 20% 25V X5R ceramic capacitor (1812) TDK C4532X5R1E156M                                          |
-| C27, C40, C52                               |     3 | 1µF 20% 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X7R1C105MKT            |
-| C28                                         |     1 | 47pF 5% 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J                                        |
-| C30, C37, C50, C56, C63                     |     5 | 470pF 10% 50V X7R ceramic capacitor (0603) Murata GRM188R71H471K                                      |
-| C44, C48, C55, C57                          |     4 | 1µF 10% 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K                                           |
-| C61                                         |     1 | 0.1µF 10% 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K                                      |
-| C67, C69, C70, C83, C84, C85, C87, C97-C101 |    12 | 10µF 20% 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M or Taiyo Yuden AMK212BJ106MG            |
-| C71-C78, C80- C82, C88-C92                  |    16 | 22µF 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J226MT                                            |
-| D1                                          |     1 | 100mA, 30V Dual Schottky Diode Central Semiconductor CMPSH-3A                                         |
-| D2, D3, D4, D12                             |     4 | 5A Schottky Diode Central Semiconductor CMSH5-40                                                      |
-| D5, D13                                     |     2 | 100mA, 30V Schottky Diode Central Semiconductor CMPSH-3                                               |
-| D6, D11                                     |     2 | 200mA Switching Diode Central Semiconductor CMPD2838                                                  |
-| D7, D10                                     |     0 | Not Installed 100mA, 30V Dual Schottky Diode Central Semiconductor CMPSH-3C                           |
-| J2                                          |     1 | 4-pin header Molex 39-29-3046                                                                         |
-| JUA0-JUA5                                   |     6 | 2-pin header                                                                                          |
-| JU1, JU3, JU4                               |     3 | 4-pin header                                                                                          |
-| JU13                                        |     0 | 2-pin header                                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15, C22, C34, C45 | 4 | 4700pF 10% 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K (Not installed when using Si7442DP) |
+| C16 | 1 | 2.2µF 10V X5R ceramic capacitor (0612) TDK C1632X5R1A225KTB09N |
+| C17, C18, C19, C41, C42, C43, C53, C54, C65 | 9 | 15µF 20% 25V X5R ceramic capacitor (1812) TDK C4532X5R1E156M |
+| C27, C40, C52 | 3 | 1µF 20% 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X7R1C105MKT |
+| C28 | 1 | 47pF 5% 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J |
+| C30, C37, C50, C56, C63 | 5 | 470pF 10% 50V X7R ceramic capacitor (0603) Murata GRM188R71H471K |
+| C44, C48, C55, C57 | 4 | 1µF 10% 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K |
+| C61 | 1 | 0.1µF 10% 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104K |
+| C67, C69, C70, C83, C84, C85, C87, C97-C101 | 12 | 10µF 20% 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M or Taiyo Yuden AMK212BJ106MG |
+| C71-C78, C80- C82, C88-C92 | 16 | 22µF 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J226MT |
+| D1 | 1 | 100mA, 30V Dual Schottky Diode Central Semiconductor CMPSH-3A |
+| D2, D3, D4, D12 | 4 | 5A Schottky Diode Central Semiconductor CMSH5-40 |
+| D5, D13 | 2 | 100mA, 30V Schottky Diode Central Semiconductor CMPSH-3 |
+| D6, D11 | 2 | 200mA Switching Diode Central Semiconductor CMPD2838 |
+| D7, D10 | 0 | Not Installed 100mA, 30V Dual Schottky Diode Central Semiconductor CMPSH-3C |
+| J2 | 1 | 4-pin header Molex 39-29-3046 |
+| JUA0-JUA5 | 6 | 2-pin header |
+| JU1, JU3, JU4 | 3 | 4-pin header |
+| JU13 | 0 | 2-pin header |
 
 ## Component List (continued)
 
-| DESIGNATION                                                                                         | QTY   | DESCRIPTION                                                                                                           |
-|-----------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------------------------------------------------------|
-| JU2                                                                                                 | 1     | 3-pin header                                                                                                          |
-| L1-L4                                                                                               | 4     | 0.6µH 26A 0.9m Ω Power Inductors Panasonic ETQP1H0R6BFA or Sumida CDEP134H-0R6                                        |
-| N1, N2, N5, N6, N7, N10, N15, N16                                                                   | 8     | N-channel MOSFET (SO-8) International Rectifier IRF7811W or Fairchild FDS6694                                         |
-| or                                                                                                  | or    |                                                                                                                       |
-| N2, N7, N10, N16                                                                                    | 4     | Vishay/Siliconix Si7886DP (Power PAK)                                                                                 |
-| N3, N4, N8, N9, N11, N12, N13, N14                                                                  | 8     | N-channel MOSFET (SO-8) International Rectifier IRF7822 or Fairchild FDS6688 or Vishay/Siliconix Si7442DP (Power PAK) |
-| Q1, Q2                                                                                              | 2     | N-channel MOSFET Central Semiconductor 2N7002                                                                         |
-| R1, R8, R11, R14, R15, R17, R20, R37, R50, R52, R63, R64, R78, R98, R102                            | 0     | Not Installed, (short PC trace) (0603)                                                                                |
-| R2, R9, R39, R45                                                                                    | 4     | 0.001 Ω ±1% 1W resistor (2512) Panasonic ERJM1WTF1M0U                                                                 |
-| R3, R33-R35, R40, R44, R46, R48, R49, R107                                                          | 10    | 100 Ω ±5% resistor (0603)                                                                                             |
-| R5, R6, R18, R24                                                                                    | 4     | 1k Ω ±1% resistor (0603)                                                                                              |
-| R7                                                                                                  | 1     | 60.4k Ω ±1% resistor (0603)                                                                                           |
-| R10                                                                                                 | 1     | 100k Ω ±1% resistor (0603)                                                                                            |
-| R12                                                                                                 | 1     | 20k Ω ±1% resistor (0603)                                                                                             |
-| R16, R83, R84                                                                                       | 3     | 10 Ω ±5% resistor (0603)                                                                                              |
-| R19, R21, R27, R30, R36, R51, R53, R61, R62, R65-R67, R74, R75, R81, R87, R92, R99-R101, R103-R106, | 0     | Not Installed (0603)                                                                                                  |
-| R26, R28, R73, R76, R77, R79, R80                                                                   | 7     | 0 Ω ±5% resistor (0603)                                                                                               |
-| R29, R31                                                                                            | 2     | 30.1k Ω ±1% resistor (0603)                                                                                           |
-| R32, R42                                                                                            | 2     | 150k Ω ±1% resistor (0603)                                                                                            |
-| R41, R47                                                                                            | 2     | 20 Ω ±5% resistor (0603)                                                                                              |
-| R43, R38                                                                                            | 2     | 10k Ω ±5% resistor (0603)                                                                                             |
-| R54-R59, R70, R95-R97, R110                                                                         | 11    | 100k Ω ±5% resistor (0603)                                                                                            |
-| R60                                                                                                 | 1     | 11k Ω ±1% resistor (0603)                                                                                             |
-| R82                                                                                                 | 1     | 1M Ω ±5% resistor (0603)                                                                                              |
-| U2, U3                                                                                              | 2     | MAX1980ETP (20-TQFN)                                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2 | 1 | 3-pin header |
+| L1-L4 | 4 | 0.6µH 26A 0.9m Ω Power Inductors Panasonic ETQP1H0R6BFA or Sumida CDEP134H-0R6 |
+| N1, N2, N5, N6, N7, N10, N15, N16 | 8 | N-channel MOSFET (SO-8) International Rectifier IRF7811W or Fairchild FDS6694 |
+| or | or |  |
+| N2, N7, N10, N16 | 4 | Vishay/Siliconix Si7886DP (Power PAK) |
+| N3, N4, N8, N9, N11, N12, N13, N14 | 8 | N-channel MOSFET (SO-8) International Rectifier IRF7822 or Fairchild FDS6688 or Vishay/Siliconix Si7442DP (Power PAK) |
+| Q1, Q2 | 2 | N-channel MOSFET Central Semiconductor 2N7002 |
+| R1, R8, R11, R14, R15, R17, R20, R37, R50, R52, R63, R64, R78, R98, R102 | 0 | Not Installed, (short PC trace) (0603) |
+| R2, R9, R39, R45 | 4 | 0.001 Ω ±1% 1W resistor (2512) Panasonic ERJM1WTF1M0U |
+| R3, R33-R35, R40, R44, R46, R48, R49, R107 | 10 | 100 Ω ±5% resistor (0603) |
+| R5, R6, R18, R24 | 4 | 1k Ω ±1% resistor (0603) |
+| R7 | 1 | 60.4k Ω ±1% resistor (0603) |
+| R10 | 1 | 100k Ω ±1% resistor (0603) |
+| R12 | 1 | 20k Ω ±1% resistor (0603) |
+| R16, R83, R84 | 3 | 10 Ω ±5% resistor (0603) |
+| R19, R21, R27, R30, R36, R51, R53, R61, R62, R65-R67, R74, R75, R81, R87, R92, R99-R101, R103-R106, | 0 | Not Installed (0603) |
+| R26, R28, R73, R76, R77, R79, R80 | 7 | 0 Ω ±5% resistor (0603) |
+| R29, R31 | 2 | 30.1k Ω ±1% resistor (0603) |
+| R32, R42 | 2 | 150k Ω ±1% resistor (0603) |
+| R41, R47 | 2 | 20 Ω ±5% resistor (0603) |
+| R43, R38 | 2 | 10k Ω ±5% resistor (0603) |
+| R54-R59, R70, R95-R97, R110 | 11 | 100k Ω ±5% resistor (0603) |
+| R60 | 1 | 11k Ω ±1% resistor (0603) |
+| R82 | 1 | 1M Ω ±5% resistor (0603) |
+| U2, U3 | 2 | MAX1980ETP (20-TQFN) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -134,33 +134,33 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION              |
-|---------------|-------|--------------------------|
-| U4            |     1 | MAX6509HAUK-T (5-SOT23)  |
-| U5            |     0 | MAX6509HAUK-T (5-SOT23)  |
-| None          |    10 | Shunts                   |
-| None          |     1 | MAX1544/MAX1545 PC Board |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4 | 1 | MAX6509HAUK-T (5-SOT23) |
+| U5 | 0 | MAX6509HAUK-T (5-SOT23) |
+| None | 10 | Shunts |
+| None | 1 | MAX1544/MAX1545 PC Board |
 
 ## MAX1544 EV Kit
 
 ## Additional Components
 
-| DESIGNATION   |   QTY | DESCRIPTION                 |
-|---------------|-------|-----------------------------|
-| R4, R23       |     2 | 2.61k Ω ±1% resistor (0603) |
-| R22           |     1 | 24.9k Ω ±1% resistor (0603) |
-| R25           |     1 | 100k Ω ±1% resistor (0603)  |
-| U1            |     1 | MAX1544ETL (40-TQFN)        |
-| U8            |     1 | Socket 754                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4, R23 | 2 | 2.61k Ω ±1% resistor (0603) |
+| R22 | 1 | 24.9k Ω ±1% resistor (0603) |
+| R25 | 1 | 100k Ω ±1% resistor (0603) |
+| U1 | 1 | MAX1544ETL (40-TQFN) |
+| U8 | 1 | Socket 754 |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                       |
-|---------------|-------|-----------------------------------|
-| None          |     1 | MAX1544/MAX1545 EV kit data sheet |
-| None          |     1 | MAX1544/MAX1545 data sheet        |
-| None          |     1 | MAX1980 data sheet                |
-| None          |     1 | MAX6509 data sheet                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| None | 1 | MAX1544/MAX1545 EV kit data sheet |
+| None | 1 | MAX1544/MAX1545 data sheet |
+| None | 1 | MAX1980 data sheet |
+| None | 1 | MAX6509 data sheet |
 
 ## MAX1545 EV Kit
 
@@ -168,13 +168,13 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                 |
-|---------------|-------|-----------------------------|
-| R4, R23       |     2 | 3.01k Ω ±1% resistor (0603) |
-| R22           |     1 | 182k Ω ±1% resistor (0603)  |
-| R25           |     1 | 20k Ω ±1% resistor (0603)   |
-| U1            |     1 | MAX1545ETL (40-TQFN)        |
-| U8            |     1 | None                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4, R23 | 2 | 3.01k Ω ±1% resistor (0603) |
+| R22 | 1 | 182k Ω ±1% resistor (0603) |
+| R25 | 1 | 20k Ω ±1% resistor (0603) |
+| U1 | 1 | MAX1545ETL (40-TQFN) |
+| U8 | 1 | None |
 
 *Contact  Intel  for  the  Mobile  P4  specifications  and  contact Maxim for a reference schematic.
 
@@ -182,16 +182,16 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor   | 516-435-1110 | 516-435-1824 | www.centralsemi.com   |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 516-435-1110 | 516-435-1824 | www.centralsemi.com |
 | Fairchild Semiconductor | 408-721-2181 | 408-721-1635 | www.fairchildsemi.com |
-| International Rectifier | 310-322-3331 | 310-322-3332 | www.irf.com           |
-| Panasonic               | 714-373-7939 | 714-373-7183 | www.panasonic.com     |
-| Sumida                  | 708-956-0666 | 708-956-0702 | www.sumida.com        |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 | www.t-yuden.com       |
-| TDK                     | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
-| Vishay/Siliconix        | 203-268-6261 | 203-268-6296 | www.vishay.com        |
+| International Rectifier | 310-322-3331 | 310-322-3332 | www.irf.com |
+| Panasonic | 714-373-7939 | 714-373-7183 | www.panasonic.com |
+| Sumida | 708-956-0666 | 708-956-0702 | www.sumida.com |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 | www.t-yuden.com |
+| TDK | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| Vishay/Siliconix | 203-268-6261 | 203-268-6296 | www.vishay.com |
 
 Note: Please indicate that you are using the MAX1544 and MAX1545 when contacting these component suppliers.
 
@@ -241,101 +241,101 @@ D4 inputs are at logic 1 (connected to VID\_VCC). When JUA0-JUA4 are installed, 
 
 Table 1. MAX1544/MAX1545 Output Voltage Adjustment Settings (SUS=GND)
 
-|   D4 |   D3 |   D2 |   D1 |   D0 |   MAX1544 VOUT (V) |   MAX1545 CODE=VCC VOUT (V) |   MAX1545 CODE=GND VOUT (V) |
-|------|------|------|------|------|--------------------|-----------------------------|-----------------------------|
-|    0 |    0 |    0 |    0 |    0 |              1.550 |                       1.750 |                       1.850 |
-|    0 |    0 |    0 |    0 |    1 |              1.525 |                       1.700 |                       1.825 |
-|    0 |    0 |    0 |    1 |    0 |              1.500 |                       1.650 |                       1.800 |
-|    0 |    0 |    0 |    1 |    1 |              1.475 |                       1.600 |                       1.775 |
-|    0 |    0 |    1 |    0 |    0 |              1.450 |                       1.550 |                       1.750 |
-|    0 |    0 |    1 |    0 |    1 |              1.425 |                       1.500 |                       1.725 |
-|    0 |    0 |    1 |    1 |    0 |              1.400 |                       1.450 |                       1.700 |
-|    0 |    0 |    1 |    1 |    1 |              1.375 |                       1.400 |                       1.675 |
-|    0 |    1 |    0 |    0 |    0 |              1.350 |                       1.350 |                       1.650 |
-|    0 |    1 |    0 |    0 |    1 |              1.325 |                       1.300 |                       1.625 |
-|    0 |    1 |    0 |    1 |    0 |              1.300 |                       1.250 |                       1.600 |
-|    0 |    1 |    0 |    1 |    1 |              1.275 |                       1.200 |                       1.575 |
-|    0 |    1 |    1 |    0 |    0 |              1.250 |                       1.150 |                       1.550 |
-|    0 |    1 |    1 |    0 |    1 |              1.225 |                       1.100 |                       1.525 |
-|    0 |    1 |    1 |    1 |    0 |              1.200 |                       1.050 |                       1.500 |
-|    0 |    1 |    1 |    1 |    1 |              1.175 |                       1.000 |                       1.475 |
+| D4 | D3 | D2 | D1 | D0 | MAX1544 VOUT (V) | MAX1545 CODE=VCC VOUT (V) | MAX1545 CODE=GND VOUT (V) |
+| - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 1.550 | 1.750 | 1.850 |
+| 0 | 0 | 0 | 0 | 1 | 1.525 | 1.700 | 1.825 |
+| 0 | 0 | 0 | 1 | 0 | 1.500 | 1.650 | 1.800 |
+| 0 | 0 | 0 | 1 | 1 | 1.475 | 1.600 | 1.775 |
+| 0 | 0 | 1 | 0 | 0 | 1.450 | 1.550 | 1.750 |
+| 0 | 0 | 1 | 0 | 1 | 1.425 | 1.500 | 1.725 |
+| 0 | 0 | 1 | 1 | 0 | 1.400 | 1.450 | 1.700 |
+| 0 | 0 | 1 | 1 | 1 | 1.375 | 1.400 | 1.675 |
+| 0 | 1 | 0 | 0 | 0 | 1.350 | 1.350 | 1.650 |
+| 0 | 1 | 0 | 0 | 1 | 1.325 | 1.300 | 1.625 |
+| 0 | 1 | 0 | 1 | 0 | 1.300 | 1.250 | 1.600 |
+| 0 | 1 | 0 | 1 | 1 | 1.275 | 1.200 | 1.575 |
+| 0 | 1 | 1 | 0 | 0 | 1.250 | 1.150 | 1.550 |
+| 0 | 1 | 1 | 0 | 1 | 1.225 | 1.100 | 1.525 |
+| 0 | 1 | 1 | 1 | 0 | 1.200 | 1.050 | 1.500 |
+| 0 | 1 | 1 | 1 | 1 | 1.175 | 1.000 | 1.475 |
 
-|   D4 |   D3 |   D2 |   D1 |   D0 | MAX1544 VOUT (V)   |   MAX1545 CODE=VCC VOUT (V) | MAX1545 CODE=GND VOUT (V)   |
-|------|------|------|------|------|--------------------|-----------------------------|-----------------------------|
-|    1 |    0 |    0 |    0 |    0 | 1.150              |                       0.975 | 1.450                       |
-|    1 |    0 |    0 |    0 |    1 | 1.125              |                       0.950 | 1.425                       |
-|    1 |    0 |    0 |    1 |    0 | 1.100              |                       0.925 | 1.400                       |
-|    1 |    0 |    0 |    1 |    1 | 1.075              |                       0.900 | 1.375                       |
-|    1 |    0 |    1 |    0 |    0 | 1.050              |                       0.875 | 1.350                       |
-|    1 |    0 |    1 |    0 |    1 | 1.025              |                       0.850 | 1.325                       |
-|    1 |    0 |    1 |    1 |    0 | 1.000              |                       0.825 | 1.300                       |
-|    1 |    0 |    1 |    1 |    1 | 0.975              |                       0.800 | 1.275                       |
-|    1 |    1 |    0 |    0 |    0 | 0.950              |                       0.775 | 1.250                       |
-|    1 |    1 |    0 |    0 |    1 | 0.925              |                       0.750 | 1.225                       |
-|    1 |    1 |    0 |    1 |    0 | 0.900              |                       0.725 | 1.200                       |
-|    1 |    1 |    0 |    1 |    1 | 0.875              |                       0.700 | 1.175                       |
-|    1 |    1 |    1 |    0 |    0 | 0.850              |                       0.675 | 1.150                       |
-|    1 |    1 |    1 |    0 |    1 | 0.825              |                       0.650 | 1.125                       |
-|    1 |    1 |    1 |    1 |    0 | 0.800              |                       0.625 | 1.100                       |
-|    1 |    1 |    1 |    1 |    1 | OFF                |                       0.600 | OFF                         |
+| D4 | D3 | D2 | D1 | D0 | MAX1544 VOUT (V) | MAX1545 CODE=VCC VOUT (V) | MAX1545 CODE=GND VOUT (V) |
+| - | - | - | - | - | - | - | - |
+| 1 | 0 | 0 | 0 | 0 | 1.150 | 0.975 | 1.450 |
+| 1 | 0 | 0 | 0 | 1 | 1.125 | 0.950 | 1.425 |
+| 1 | 0 | 0 | 1 | 0 | 1.100 | 0.925 | 1.400 |
+| 1 | 0 | 0 | 1 | 1 | 1.075 | 0.900 | 1.375 |
+| 1 | 0 | 1 | 0 | 0 | 1.050 | 0.875 | 1.350 |
+| 1 | 0 | 1 | 0 | 1 | 1.025 | 0.850 | 1.325 |
+| 1 | 0 | 1 | 1 | 0 | 1.000 | 0.825 | 1.300 |
+| 1 | 0 | 1 | 1 | 1 | 0.975 | 0.800 | 1.275 |
+| 1 | 1 | 0 | 0 | 0 | 0.950 | 0.775 | 1.250 |
+| 1 | 1 | 0 | 0 | 1 | 0.925 | 0.750 | 1.225 |
+| 1 | 1 | 0 | 1 | 0 | 0.900 | 0.725 | 1.200 |
+| 1 | 1 | 0 | 1 | 1 | 0.875 | 0.700 | 1.175 |
+| 1 | 1 | 1 | 0 | 0 | 0.850 | 0.675 | 1.150 |
+| 1 | 1 | 1 | 0 | 1 | 0.825 | 0.650 | 1.125 |
+| 1 | 1 | 1 | 1 | 0 | 0.800 | 0.625 | 1.100 |
+| 1 | 1 | 1 | 1 | 1 | OFF | 0.600 | OFF |
 
 ## MAX1544/MAX1545 Evaluation Kits
 
 Table 2. MAX1544/MAX1545 Output Voltage Adjustment Settings (SUS=High or REF)
 
-| LOWER SUSPEND CODES   | LOWER SUSPEND CODES   | LOWER SUSPEND CODES   | LOWER SUSPEND CODES   |
-|-----------------------|-----------------------|-----------------------|-----------------------|
-| SUS*                  | S1                    | S0                    | VOUT (V)              |
-| High                  | GND                   | GND                   | 0.675                 |
-| High                  | GND                   | REF                   | 0.700                 |
-| High                  | GND                   | OPEN                  | 0.725                 |
-| High                  | GND                   | VCC                   | 0.750                 |
-| High                  | REF                   | GND                   | 0.775                 |
-| High                  | REF                   | REF                   | 0.800                 |
-| High                  | REF                   | OPEN                  | 0.825                 |
-| High                  | REF                   | VCC                   | 0.850                 |
-| High                  | OPEN                  | GND                   | 0.875                 |
-| High                  | OPEN                  | REF                   | 0.900                 |
-| High                  | OPEN                  | OPEN                  | 0.925                 |
-| High                  | OPEN                  | VCC                   | 0.950                 |
-| High                  | VCC                   | GND                   | 0.975                 |
-| High                  | VCC                   | REF                   | 1.000                 |
-| High                  | VCC                   | OPEN                  | 1.025                 |
-| High                  | VCC                   | VCC                   | 1.050                 |
+| LOWER SUSPEND CODES | LOWER SUSPEND CODES | LOWER SUSPEND CODES | LOWER SUSPEND CODES |
+| - | - | - | - |
+| SUS* | S1 | S0 | VOUT (V) |
+| High | GND | GND | 0.675 |
+| High | GND | REF | 0.700 |
+| High | GND | OPEN | 0.725 |
+| High | GND | VCC | 0.750 |
+| High | REF | GND | 0.775 |
+| High | REF | REF | 0.800 |
+| High | REF | OPEN | 0.825 |
+| High | REF | VCC | 0.850 |
+| High | OPEN | GND | 0.875 |
+| High | OPEN | REF | 0.900 |
+| High | OPEN | OPEN | 0.925 |
+| High | OPEN | VCC | 0.950 |
+| High | VCC | GND | 0.975 |
+| High | VCC | REF | 1.000 |
+| High | VCC | OPEN | 1.025 |
+| High | VCC | VCC | 1.050 |
 
-| UPPER SUSPEND CODES   | UPPER SUSPEND CODES   | UPPER SUSPEND CODES   | UPPER SUSPEND CODES   |
-|-----------------------|-----------------------|-----------------------|-----------------------|
-| SUS*                  | S1                    | S0                    | VOUT (V)              |
-| REF                   | GND                   | GND                   | 1.075                 |
-| REF                   | GND                   | REF                   | 1.100                 |
-| REF                   | GND                   | OPEN                  | 1.125                 |
-| REF                   | GND                   | VCC                   | 1.150                 |
-| REF                   | REF                   | GND                   | 1.175                 |
-| REF                   | REF                   | REF                   | 1.200                 |
-| REF                   | REF                   | OPEN                  | 1.225                 |
-| REF                   | REF                   | VCC                   | 1.250                 |
-| REF                   | OPEN                  | GND                   | 1.275                 |
-| REF                   | OPEN                  | REF                   | 1.300                 |
-| REF                   | OPEN                  | OPEN                  | 1.325                 |
-| REF                   | OPEN                  | VCC                   | 1.350                 |
-| REF                   | VCC                   | GND                   | 1.375                 |
-| REF                   | VCC                   | REF                   | 1.400                 |
-| REF                   | VCC                   | OPEN                  | 1.425                 |
-| REF                   | VCC                   | VCC                   | 1.450                 |
+| UPPER SUSPEND CODES | UPPER SUSPEND CODES | UPPER SUSPEND CODES | UPPER SUSPEND CODES |
+| - | - | - | - |
+| SUS* | S1 | S0 | VOUT (V) |
+| REF | GND | GND | 1.075 |
+| REF | GND | REF | 1.100 |
+| REF | GND | OPEN | 1.125 |
+| REF | GND | VCC | 1.150 |
+| REF | REF | GND | 1.175 |
+| REF | REF | REF | 1.200 |
+| REF | REF | OPEN | 1.225 |
+| REF | REF | VCC | 1.250 |
+| REF | OPEN | GND | 1.275 |
+| REF | OPEN | REF | 1.300 |
+| REF | OPEN | OPEN | 1.325 |
+| REF | OPEN | VCC | 1.350 |
+| REF | VCC | GND | 1.375 |
+| REF | VCC | REF | 1.400 |
+| REF | VCC | OPEN | 1.425 |
+| REF | VCC | VCC | 1.450 |
 
 * Note:
 
 Connect the 3-level SUS input to a 2.7V or greater supply (3.3V or VCC) for an input logic level high.
 
-| SHDN   | SUS         | SKIP   | OFS                       | OUTPUT VOLTAGE               | OPERATING MODE                                                                                                                                                                                                                                                                  |
-|--------|-------------|--------|---------------------------|------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GND    | x           | x      | x                         | GND                          | Low-Power Shutdown Mode. DL_ is forced high, DH_ is forced low, and the PWM controller is disabled. The supply current drops to 1 µ A (typ).                                                                                                                                    |
-| V CC   | GND         | V CC   | GND or REF                | D0-D4 (No offset)            | Normal Operation. The no load output voltage is determined by the selected VID DAC code (D0-D4, Table 1).                                                                                                                                                                       |
-| V CC   | x           | REF    | GND or REF                | D0-D4 (No offset)            | Dual-Phase Pulse Skipping Operation. When SKIP is set to 2V, the MAX1544/MAX1545 immediately enters dual-phase pulse skipping operation allowing automatic PWM/PFM switchover under light loads. Both MAX1980 slaves are disabled. The VROK upper threshold is blanked.         |
-| V CC   | x           | GND    | GND or REF                | D0-D4 (No offset)            | Single-Phase Pulse Skipping Operation. When SKIP is pulled to GND, the MAX1544/MAX1545 immediately enters single-phase pulse skipping operation allowing automatic PWM/PFM switchover under light loads. Both MAX1980 slaves are disabled. The VROK upper threshold is blanked. |
-| V CC   | GND         | x      | 0 to 0.8V or 1.2V to 2.0V | D0-D4 (Plus offset)          | Deep Sleep Mode. The no load output voltage is determined by the selected VID DAC code (D0-D4, Table 1) plus the offset voltage set by OFS.                                                                                                                                     |
-| V CC   | REF or High | x      | x                         | SUS, S0-S1 (Offset disabled) | Suspend Mode. The no load output voltage is determined by the selected suspend code (SUS, S0-S1, Table 2), overriding all other active modes of operation.                                                                                                                      |
-| V CC   | x           | x      | x                         | GND                          | Fault Mode. The fault latch has been set by either UVP, OVP (if enabled), or thermal shutdown. The controller will remain in FAULT mode until V CC power is cycled or SHDN toggled.                                                                                             |
+| SHDN | SUS | SKIP | OFS | OUTPUT VOLTAGE | OPERATING MODE |
+| - | - | - | - | - | - |
+| GND | x | x | x | GND | Low-Power Shutdown Mode. DL_ is forced high, DH_ is forced low, and the PWM controller is disabled. The supply current drops to 1 µ A (typ). |
+| V CC | GND | V CC | GND or REF | D0-D4 (No offset) | Normal Operation. The no load output voltage is determined by the selected VID DAC code (D0-D4, Table 1). |
+| V CC | x | REF | GND or REF | D0-D4 (No offset) | Dual-Phase Pulse Skipping Operation. When SKIP is set to 2V, the MAX1544/MAX1545 immediately enters dual-phase pulse skipping operation allowing automatic PWM/PFM switchover under light loads. Both MAX1980 slaves are disabled. The VROK upper threshold is blanked. |
+| V CC | x | GND | GND or REF | D0-D4 (No offset) | Single-Phase Pulse Skipping Operation. When SKIP is pulled to GND, the MAX1544/MAX1545 immediately enters single-phase pulse skipping operation allowing automatic PWM/PFM switchover under light loads. Both MAX1980 slaves are disabled. The VROK upper threshold is blanked. |
+| V CC | GND | x | 0 to 0.8V or 1.2V to 2.0V | D0-D4 (Plus offset) | Deep Sleep Mode. The no load output voltage is determined by the selected VID DAC code (D0-D4, Table 1) plus the offset voltage set by OFS. |
+| V CC | REF or High | x | x | SUS, S0-S1 (Offset disabled) | Suspend Mode. The no load output voltage is determined by the selected suspend code (SUS, S0-S1, Table 2), overriding all other active modes of operation. |
+| V CC | x | x | x | GND | Fault Mode. The fault latch has been set by either UVP, OVP (if enabled), or thermal shutdown. The controller will remain in FAULT mode until V CC power is cycled or SHDN toggled. |
 
 Table 3. MAX1544/MAX1545 Operating Mode Truth Table
 
@@ -363,19 +363,19 @@ There  are  two  other  methods  to  create  an  output  voltage transition. Sel
 
 Table 4. Jumper JU4 Function (TON Setting)
 
-| SHUNT POSITION    | TON PIN                         | MAX1544/MAX1545 SWITCHING FREQUENCY                                                                                           |
-|-------------------|---------------------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| 1 and 2           | Connected to GND                | 550kHz. Short R104 and R108 to set the MAX1980s to 550kHz.                                                                    |
-| 1 and 3 (Default) | Connected to REF                | 300kHz.                                                                                                                       |
-| 1 and 4           | Connected to V CC               | 200kHz. Short R105 and R109 to set the MAX1980s to 200kHz.                                                                    |
-| Not installed     | VR_ON driven by external signal | 100kHz. Not supported by MAX1980. Disable MAX1980 when setting MAX1544/MAX1545 at 100kHz for highest suspend mode efficiency. |
+| SHUNT POSITION | TON PIN | MAX1544/MAX1545 SWITCHING FREQUENCY |
+| - | - | - |
+| 1 and 2 | Connected to GND | 550kHz. Short R104 and R108 to set the MAX1980s to 550kHz. |
+| 1 and 3 (Default) | Connected to REF | 300kHz. |
+| 1 and 4 | Connected to V CC | 200kHz. Short R105 and R109 to set the MAX1980s to 200kHz. |
+| Not installed | VR_ON driven by external signal | 100kHz. Not supported by MAX1980. Disable MAX1980 when setting MAX1544/MAX1545 at 100kHz for highest suspend mode efficiency. |
 
 Table 5. PIN19 Function and Setting
 
-| PIN 19   | MAX1544 (OVP PIN)               | MAX1545 (CODE PIN)              |
-|----------|---------------------------------|---------------------------------|
-| High     | Overvoltage Protection Enabled  | Selects Mobile P4 VID code set  |
-| Low      | Overvoltage Protection Disabled | Selects Desktop P4 VID code set |
+| PIN 19 | MAX1544 (OVP PIN) | MAX1545 (CODE PIN) |
+| - | - | - |
+| High | Overvoltage Protection Enabled | Selects Mobile P4 VID code set |
+| Low | Overvoltage Protection Disabled | Selects Desktop P4 VID code set |
 
 ## Load-Transient Experiment
 

@@ -5,14 +5,14 @@ The MAX4338 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 This MAX4338 EV kit can also be used to evaluate the MAX4233 high-output-drive, Rail-to-Rail ® op amp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1, C3        |     2 | 100pF ±10%, 10V ceramic capacitors (0402) TDK C1005C0G1H101K                                 |
-| C2, C4        |     2 | Through-hole capacitors (not installed)                                                      |
-| C5, C6        |     2 | 0.47µF ±10%, 20V tantalum capacitors (R-case) AVX TAJR474M020R                               |
-| C7            |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A104K                                |
-| C8            |     1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A104K                              |
-| C9, C10, C11  |     3 | 220µF ±10%, 10V tantalum capacitors (Y-case) AVX TPSY227M010R0200 or Sprague 592D227X0010V2T |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 100pF ±10%, 10V ceramic capacitors (0402) TDK C1005C0G1H101K |
+| C2, C4 | 2 | Through-hole capacitors (not installed) |
+| C5, C6 | 2 | 0.47µF ±10%, 20V tantalum capacitors (R-case) AVX TAJR474M020R |
+| C7 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A104K |
+| C8 | 1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A104K |
+| C9, C10, C11 | 3 | 220µF ±10%, 10V tantalum capacitors (Y-case) AVX TPSY227M010R0200 or Sprague 592D227X0010V2T |
 
 Rail-to-Rail is a registered trademark of Nippon Motorola, Ltd.
 
@@ -43,28 +43,28 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4338EVKIT | 0°C to +70°C | 10 µMAX      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4338EVKIT | 0°C to +70°C | 10 µMAX |
 
 Note: To evaluate the MAX4233, request a MAX4233AUB free sample with the MAX4338EVKIT.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                  |
-|---------------|-------|----------------------------------------------|
-| J1            |     1 | Phono jack (side-entry PC board mount) red   |
-| J2            |     1 | Phono jack (side-entry PC board mount) white |
-| J3            |     1 | Stereo headphone jack (3.5mm dia.)           |
-| JU1-JU5       |     5 | 2-pin headers                                |
-| R1, R2        |     2 | 22.1k Ω ±1% resistors (0603)                 |
-| R3, R4,       |     6 | 100k Ω ±5% resistors (0603)                  |
-| R5, R6        |     2 | 47.5k Ω ±1% resistors (0603)                 |
-| R7, R8        |     2 | Through-hole resistors (not installed)       |
-| U1            |     1 | MAX4338EUB (10-pin µMAX)                     |
-| None          |     5 | Shunts                                       |
-| None          |     1 | MAX4338 EV kit PC board                      |
-| None          |     1 | MAX4335-MAX4338 data sheet                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Phono jack (side-entry PC board mount) red |
+| J2 | 1 | Phono jack (side-entry PC board mount) white |
+| J3 | 1 | Stereo headphone jack (3.5mm dia.) |
+| JU1-JU5 | 5 | 2-pin headers |
+| R1, R2 | 2 | 22.1k Ω ±1% resistors (0603) |
+| R3, R4, | 6 | 100k Ω ±5% resistors (0603) |
+| R5, R6 | 2 | 47.5k Ω ±1% resistors (0603) |
+| R7, R8 | 2 | Through-hole resistors (not installed) |
+| U1 | 1 | MAX4338EUB (10-pin µMAX) |
+| None | 5 | Shunts |
+| None | 1 | MAX4338 EV kit PC board |
+| None | 1 | MAX4335-MAX4338 data sheet |
 
 ## MAX4338 Evaluation Kit
 
@@ -86,11 +86,11 @@ The MAX4338 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| AVX        | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Sprague    | 402-563-6866 | 402-563-6296 | www.vishay.com        |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Sprague | 402-563-6866 | 402-563-6296 | www.vishay.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX4338 when contacting these component suppliers.
 
@@ -110,15 +110,15 @@ The MAX4338 EV kit provides two SHDN pins to disable the left  and  right  outpu
 
 Table 1. Shutdown Selection
 
-| JUMPER        | JUMPER        | JUMPER        | DESCRIPTION                     |
-|---------------|---------------|---------------|---------------------------------|
-| JU1           | JU2           | JU3           |                                 |
-| Not Installed | Not Installed | Don't Care    | Left and right channels enabled |
-| Installed     | Not Installed | Not Installed | Right channel disabled          |
-| Not Installed | Installed     | Not Installed | Left channel disabled           |
-| Installed     | Installed     | Don't Care    | channels disabled               |
-| Installed     | Not Installed | Installed     | channels disabled               |
-| Not Installed | Installed     | Installed     | channels disabled               |
+| JUMPER | JUMPER | JUMPER | DESCRIPTION |
+| - | - | - | - |
+| JU1 | JU2 | JU3 |  |
+| Not Installed | Not Installed | Don't Care | Left and right channels enabled |
+| Installed | Not Installed | Not Installed | Right channel disabled |
+| Not Installed | Installed | Not Installed | Left channel disabled |
+| Installed | Installed | Don't Care | channels disabled |
+| Installed | Not Installed | Installed | channels disabled |
+| Not Installed | Installed | Installed | channels disabled |
 
 ## Shutdown Current Measurements
 
@@ -136,12 +136,12 @@ The maximum shutdown current of the MAX4338 is 0.5µA.
 
 ## Table 2. DC-Blocking Capacitor Jumpers
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                 |
-|----------|------------------|--------------------------|
-| JU4      | Installed        | C9 removed from circuit  |
-| JU4      | Not Installed    | C9 remains in circuit    |
-| JU5      | Installed        | C10 removed from circuit |
-| JU5      | Not Installed    | C10 remains in circuit   |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU4 | Installed | C9 removed from circuit |
+| JU4 | Not Installed | C9 remains in circuit |
+| JU5 | Installed | C10 removed from circuit |
+| JU5 | Not Installed | C10 remains in circuit |
 
 ## Output Capacitor Jumper Selection
 

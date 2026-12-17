@@ -42,11 +42,11 @@ The HVDS output stage is designed to directly drive 1.9 V each side into 50 Ω 
 
 The ADCLK914 is available in a 16-lead LFCSP. It is specified for operation over the extended industrial temperature range of -40°C to +125°C.
 
-| Data Sheet ADCLK914                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Data Sheet ADCLK914                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TABLE OF CONTENTS                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                | TABLE OF CONTENTS                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Data Sheet ADCLK914 | Data Sheet ADCLK914 |
+| - | - |
+| TABLE OF CONTENTS | TABLE OF CONTENTS |
 | Features................................................................ 1 Applications........................................................... 1 Functional Block Diagram......................................1 General Description...............................................1 Specifications........................................................ 3 Electrical Characteristics....................................3 Absolute Maximum Ratings...................................5 Thermal Performance.........................................5 ESD Caution.......................................................5 Pin Configuration and Function Descriptions........ 6 Typical Performance Characteristics.....................7 | Applications Information........................................ 9 Power/Ground Layout and Bypassing................9 HVDS Output Stage...........................................9 Interfacing to High Speed DACs........................ 9 Optimizing High Speed Performance.................9 Random Jitter.....................................................9 Typical Application Circuits...............................10 Outline Dimensions..............................................11 Ordering Guide.................................................11 Evaluation Boards............................................ 11 |
-| REVISION HISTORY                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 | REVISION HISTORY                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| REVISION HISTORY | REVISION HISTORY |
 
 ## SPECIFICATIONS
 
@@ -56,67 +56,67 @@ VCC  = 3.3 V, V EE = 0 V, T A = -40°C to +125°C. All outputs terminated throug
 
 Table 1.
 
-| Parameter                                     | Symbol   | Min         | Typ          | Max         | Unit   | Test Conditions/Comments                             |
-|-----------------------------------------------|----------|-------------|--------------|-------------|--------|------------------------------------------------------|
-| DC INPUT CHARACTERISTICS                      |          |             |              |             |        |                                                      |
-| Input High Voltage                            | V IH     | V EE + 1.65 |              | V CC        | V      |                                                      |
-| Input Low Voltage                             | V IL     | V EE        |              | V CC - 0.2  | V      |                                                      |
-| Input Differential Range                      | V ID     | 0.2         |              | 3.4         | V p-p  | T A = -40°C to +85°C (±1.7 V between input pins)     |
-|                                               |          | 0.2         |              | 2.8         | V p-p  | T A = 85°C to 125°C (±1.4 V between input pins)      |
-| Input Capacitance                             | C IN     |             | 0.4          |             | pF     |                                                      |
-| Input Resistance                              |          |             | 50           |             | Ω      |                                                      |
-| Differential Mode                             |          |             | 100          |             | Ω      |                                                      |
-| Common Mode                                   |          |             | 50           |             | kΩ     | Open termination                                     |
-| Input Bias Current                            |          |             | 20           |             | µA     |                                                      |
-| DC OUTPUT CHARACTERISTICS                     |          |             |              |             |        |                                                      |
-| Output High Voltage                           | V OH     | V CC - 0.55 | V CC - 0.40  | V CC - 0.20 | V      |                                                      |
-| Output Low Voltage                            | V OL     | V CC - 2.75 | V CC - 2.35  | V CC - 1.7  | V      |                                                      |
-| Output Differential Range                     | V OD     | 1.45        | 1.95         | 2.22        | V      |                                                      |
-| Reference Voltage                             | V REF    |             |              |             |        |                                                      |
-| Output Voltage                                |          |             | (V CC + 1)/2 |             | V      | -500 μA to +500 μA                                   |
-| Output Resistance                             |          |             | 250          |             | Ω      |                                                      |
-| AC PERFORMANCE                                |          |             |              |             |        |                                                      |
-| Operating Frequency                           |          |             | 7.5          |             | GHz    | >1.1 V differential output swing, V CC = 3.3 V ± 10% |
-| Propagation Delay                             | t PD     | 127         | 158          | 202         | ps     | V CC = 3.3 V ± 10%, V ICM = V REF , V ID = 1.6 V p-p |
-| Propagation Delay Temperature                 |          |             | 140          |             | fs/°C  |                                                      |
-| Coefficient Propagation Delay Skew (Device to |          |             |              | 65          | ps     |                                                      |
-| Device)                                       |          |             |              |             |        | V ID = 1.6 V p-p                                     |
-| Output Rise Time                              | t R      |             | 100          | 125         | ps     | 20%/80%                                              |
-| Output Fall Time                              | t F      |             | 80           | 95          | ps     | 80%/20%                                              |
-| Wideband Random Jitter 1                      | RJ       |             | 110          |             | fs rms | V ID = 1.6 V p-p, 6 V/ns, V ICM = 1.85 V             |
-| Additive Phase Noise                          |          |             |              |             |        |                                                      |
-| 622.08 MHz                                    |          |             | -132         |             | dBc/Hz | @10 Hz offset                                        |
-|                                               |          |             | -143         |             | dBc/Hz | @100 Hz offset                                       |
-|                                               |          |             | -151         |             | dBc/Hz | @1 kHz offset                                        |
-|                                               |          |             | -156         |             | dBc/Hz | @10 kHz offset                                       |
-|                                               |          |             | -157         |             | dBc/Hz | @100 kHz offset                                      |
-|                                               |          |             | -156         |             | dBc/Hz | >1 MHz offset                                        |
-| 245.76 MHz                                    |          |             | -133         |             | dBc/Hz | @10 Hz offset                                        |
-|                                               |          |             | -143         |             | dBc/Hz | @100 Hz offset                                       |
-|                                               |          |             | -153         |             | dBc/Hz | @1 kHz offset                                        |
-|                                               |          |             | -158         |             | dBc/Hz | @10 kHz offset                                       |
-|                                               |          |             | -159         |             | dBc/Hz | @100 kHz offset                                      |
-|                                               |          |             | -158         |             | dBc/Hz | >1 MHz offset                                        |
-| 122.88 MHz                                    |          |             | -150         |             | dBc/Hz | @10 Hz offset                                        |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| DC INPUT CHARACTERISTICS |  |  |  |  |  |  |
+| Input High Voltage | V IH | V EE + 1.65 |  | V CC | V |  |
+| Input Low Voltage | V IL | V EE |  | V CC - 0.2 | V |  |
+| Input Differential Range | V ID | 0.2 |  | 3.4 | V p-p | T A = -40°C to +85°C (±1.7 V between input pins) |
+|  |  | 0.2 |  | 2.8 | V p-p | T A = 85°C to 125°C (±1.4 V between input pins) |
+| Input Capacitance | C IN |  | 0.4 |  | pF |  |
+| Input Resistance |  |  | 50 |  | Ω |  |
+| Differential Mode |  |  | 100 |  | Ω |  |
+| Common Mode |  |  | 50 |  | kΩ | Open termination |
+| Input Bias Current |  |  | 20 |  | µA |  |
+| DC OUTPUT CHARACTERISTICS |  |  |  |  |  |  |
+| Output High Voltage | V OH | V CC - 0.55 | V CC - 0.40 | V CC - 0.20 | V |  |
+| Output Low Voltage | V OL | V CC - 2.75 | V CC - 2.35 | V CC - 1.7 | V |  |
+| Output Differential Range | V OD | 1.45 | 1.95 | 2.22 | V |  |
+| Reference Voltage | V REF |  |  |  |  |  |
+| Output Voltage |  |  | (V CC + 1)/2 |  | V | -500 μA to +500 μA |
+| Output Resistance |  |  | 250 |  | Ω |  |
+| AC PERFORMANCE |  |  |  |  |  |  |
+| Operating Frequency |  |  | 7.5 |  | GHz | >1.1 V differential output swing, V CC = 3.3 V ± 10% |
+| Propagation Delay | t PD | 127 | 158 | 202 | ps | V CC = 3.3 V ± 10%, V ICM = V REF , V ID = 1.6 V p-p |
+| Propagation Delay Temperature |  |  | 140 |  | fs/°C |  |
+| Coefficient Propagation Delay Skew (Device to |  |  |  | 65 | ps |  |
+| Device) |  |  |  |  |  | V ID = 1.6 V p-p |
+| Output Rise Time | t R |  | 100 | 125 | ps | 20%/80% |
+| Output Fall Time | t F |  | 80 | 95 | ps | 80%/20% |
+| Wideband Random Jitter 1 | RJ |  | 110 |  | fs rms | V ID = 1.6 V p-p, 6 V/ns, V ICM = 1.85 V |
+| Additive Phase Noise |  |  |  |  |  |  |
+| 622.08 MHz |  |  | -132 |  | dBc/Hz | @10 Hz offset |
+|  |  |  | -143 |  | dBc/Hz | @100 Hz offset |
+|  |  |  | -151 |  | dBc/Hz | @1 kHz offset |
+|  |  |  | -156 |  | dBc/Hz | @10 kHz offset |
+|  |  |  | -157 |  | dBc/Hz | @100 kHz offset |
+|  |  |  | -156 |  | dBc/Hz | >1 MHz offset |
+| 245.76 MHz |  |  | -133 |  | dBc/Hz | @10 Hz offset |
+|  |  |  | -143 |  | dBc/Hz | @100 Hz offset |
+|  |  |  | -153 |  | dBc/Hz | @1 kHz offset |
+|  |  |  | -158 |  | dBc/Hz | @10 kHz offset |
+|  |  |  | -159 |  | dBc/Hz | @100 kHz offset |
+|  |  |  | -158 |  | dBc/Hz | >1 MHz offset |
+| 122.88 MHz |  |  | -150 |  | dBc/Hz | @10 Hz offset |
 
 ## SPECIFICATIONS
 
 Table 1. (Continued)
 
-| Parameter                       | Symbol               | Min                  | Typ                  | Max                  | Unit                 | Test Conditions/Comments   |
-|---------------------------------|----------------------|----------------------|----------------------|----------------------|----------------------|----------------------------|
-|                                 |                      |                      | -156                 |                      | dBc/Hz               | @100 Hz offset             |
-|                                 |                      |                      | -160                 |                      | dBc/Hz               | @1 kHz offset              |
-|                                 |                      |                      | -161                 |                      | dBc/Hz               | @10 kHz offset             |
-|                                 |                      |                      | -161                 |                      | dBc/Hz               | @100 kHz offset            |
-|                                 |                      |                      | -160                 |                      | dBc/Hz               | >1 MHz offset              |
-| POWER SUPPLY                    | POWER SUPPLY         | POWER SUPPLY         | POWER SUPPLY         | POWER SUPPLY         | POWER SUPPLY         | POWER SUPPLY               |
-| Supply Voltage Requirement      | V CC                 | 2.97                 |                      | 3.63                 | V                    |                            |
-| Power Supply Current            | Power Supply Current | Power Supply Current | Power Supply Current | Power Supply Current | Power Supply Current | Power Supply Current       |
-| Negative Supply Current         | I VEE                | 66                   | 111                  | 150                  | mA                   | Includes output current    |
-| Positive Supply Current         | I VCC                | 34                   | 55                   | 73                   | mA                   |                            |
-| Power Supply Rejection 2        | PSR VCC              |                      | 13                   |                      | ps/V                 | V CC = 3.3 V ± 10%         |
-| Output Swing Supply Rejection 3 |                      |                      | -15                  |                      | dB                   | V CC = 3.3 V ± 10%         |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+|  |  |  | -156 |  | dBc/Hz | @100 Hz offset |
+|  |  |  | -160 |  | dBc/Hz | @1 kHz offset |
+|  |  |  | -161 |  | dBc/Hz | @10 kHz offset |
+|  |  |  | -161 |  | dBc/Hz | @100 kHz offset |
+|  |  |  | -160 |  | dBc/Hz | >1 MHz offset |
+| POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY |
+| Supply Voltage Requirement | V CC | 2.97 |  | 3.63 | V |  |
+| Power Supply Current | Power Supply Current | Power Supply Current | Power Supply Current | Power Supply Current | Power Supply Current | Power Supply Current |
+| Negative Supply Current | I VEE | 66 | 111 | 150 | mA | Includes output current |
+| Positive Supply Current | I VCC | 34 | 55 | 73 | mA |  |
+| Power Supply Rejection 2 | PSR VCC |  | 13 |  | ps/V | V CC = 3.3 V ± 10% |
+| Output Swing Supply Rejection 3 |  |  | -15 |  | dB | V CC = 3.3 V ± 10% |
 
 1 Calculated from SNR of ADC method. See Figure 8 for rms jitter vs. input slew rate.
 
@@ -128,17 +128,17 @@ Table 1. (Continued)
 
 Table 2.
 
-| Parameter                            | Rating                 |
-|--------------------------------------|------------------------|
-| Supply Voltage (V CC to GND)         | 6.0 V                  |
-| Input Voltage                        | -0.5 V to V CC + 0.5 V |
-| Maximum Output Voltage               | V CC + 0.5 V           |
-| Minimum Output Voltage               | V EE - 0.5 V           |
-| Input Termination                    | ±2 V                   |
-| Voltage Reference                    | V CC - V EE            |
-| Operating Temperature Range, Ambient | -40°C to +125°C        |
-| Operating Temperature, Junction      | 150°C                  |
-| Storage Temperature Range            | -65°C to +150°C        |
+| Parameter | Rating |
+| - | - |
+| Supply Voltage (V CC to GND) | 6.0 V |
+| Input Voltage | -0.5 V to V CC + 0.5 V |
+| Maximum Output Voltage | V CC + 0.5 V |
+| Minimum Output Voltage | V EE - 0.5 V |
+| Input Termination | ±2 V |
+| Voltage Reference | V CC - V EE |
+| Operating Temperature Range, Ambient | -40°C to +125°C |
+| Operating Temperature, Junction | 150°C |
+| Storage Temperature Range | -65°C to +150°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -172,14 +172,14 @@ Values of θ JB are provided for package comparison and PCB design consideration
 
 Table 3. Thermal Parameters for ADCLK914 16-Lead LFCSP
 
-| Symbol   | Description 1                                                                                                   |   Value | Units   |
-|----------|-----------------------------------------------------------------------------------------------------------------|---------|---------|
-| θ JA     | Junction-to-ambient thermal resistance, 0.0 meters per sec air flow per JEDEC JESD51-2 (still air)              |    78.4 | °C/W    |
-| θ JMA    | Junction-to-ambient thermal resistance, 1.0 meter per sec air flow per JEDEC JESD51-6 (moving air)              |    68.5 | °C/W    |
-| θ JMA    | Junction-to-ambient thermal resistance, 2.5 m/s air flow per JEDEC JESD51-6 (moving air)                        |    61.4 | °C/W    |
-| θ JB     | Junction-to-board thermal resistance, 1.0 meter per sec air flowper JEDEC JESD51-8 (moving air)                 |    48.8 | °C/W    |
-| θ JC     | Junction-to-case thermal resistance (die-to- heatsink) per MIL-Std 883, Method 1012.1                           |     1.5 | °C/W    |
-| Ψ JT     | Junction-to-top-of-package characterization parameter, 0 meters per sec air flow per JEDEC JESD51-2 (still air) |     2   | °C/W    |
+| Symbol | Description 1 | Value | Units |
+| - | - | - | - |
+| θ JA | Junction-to-ambient thermal resistance, 0.0 meters per sec air flow per JEDEC JESD51-2 (still air) | 78.4 | °C/W |
+| θ JMA | Junction-to-ambient thermal resistance, 1.0 meter per sec air flow per JEDEC JESD51-6 (moving air) | 68.5 | °C/W |
+| θ JMA | Junction-to-ambient thermal resistance, 2.5 m/s air flow per JEDEC JESD51-6 (moving air) | 61.4 | °C/W |
+| θ JB | Junction-to-board thermal resistance, 1.0 meter per sec air flowper JEDEC JESD51-8 (moving air) | 48.8 | °C/W |
+| θ JC | Junction-to-case thermal resistance (die-to- heatsink) per MIL-Std 883, Method 1012.1 | 1.5 | °C/W |
+| Ψ JT | Junction-to-top-of-package characterization parameter, 0 meters per sec air flow per JEDEC JESD51-2 (still air) | 2 | °C/W |
 
 ## ESD CAUTION
 
@@ -195,18 +195,18 @@ Figure 2. Pin Configuration
 
 Table 4. Pin Function Descriptions
 
-| Pin No.               | Mnemonic   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-|-----------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1                     | D          | Noninverting Input.                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| 2                     | D          | Inverting Input.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| 3, 4, 5, 6, 9, 10     | NC         | No Connect. No physical connection to the die.                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| 7, 14                 | V EE       | Negative Supply Voltage.                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 8, 13                 | V CC       | Positive Supply Voltage.                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 11                    | Q          | Inverting Output.                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| 12                    | Q          | Noninverting Output.                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| 15                    | V REF      | Reference Voltage. Reference voltage for biasing ac-coupled inputs.                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| 16                    | V T        | Center Tap. Center tap of 100 Ω input resistor.                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| Heat Sink/Exposed Pad | NC         | No Connect. The metallic back surface of the package is not electrically connected to any part of the circuit. It can be left floating for optimal electrical isolation between the package handle and the substrate of the die. It can also be soldered to ground on the application board if improved thermal and/or mechanical stability is needed. Exposed metal at the corners of the package is connected to this back surface. Allow sufficient clearance for vias and other components. |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | D | Noninverting Input. |
+| 2 | D | Inverting Input. |
+| 3, 4, 5, 6, 9, 10 | NC | No Connect. No physical connection to the die. |
+| 7, 14 | V EE | Negative Supply Voltage. |
+| 8, 13 | V CC | Positive Supply Voltage. |
+| 11 | Q | Inverting Output. |
+| 12 | Q | Noninverting Output. |
+| 15 | V REF | Reference Voltage. Reference voltage for biasing ac-coupled inputs. |
+| 16 | V T | Center Tap. Center tap of 100 Ω input resistor. |
+| Heat Sink/Exposed Pad | NC | No Connect. The metallic back surface of the package is not electrically connected to any part of the circuit. It can be left floating for optimal electrical isolation between the package handle and the substrate of the die. It can also be soldered to ground on the application board if improved thermal and/or mechanical stability is needed. Exposed metal at the corners of the package is connected to this back surface. Allow sufficient clearance for vias and other components. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -326,24 +326,24 @@ Figure 19. Interfacing to AC-Coupled, Single-Ended Inputs
 
 ## OUTLINE DIMENSIONS
 
-| Package Drawing (Option)   | Package Type   | Package Description              |
-|----------------------------|----------------|----------------------------------|
-| CP-16-22                   | LFCSP          | 16-Lead Lead Frame Scale Package |
+| Package Drawing (Option) | Package Type | Package Description |
+| - | - | - |
+| CP-16-22 | LFCSP | 16-Lead Lead Frame Scale Package |
 
 For the latest package outline information and land patterns (footprints), go to Package Index.
 
 ## ORDERING GUIDE
 
-| Model 1         | Temperature Range   | Package Description                           | Package Option   |
-|-----------------|---------------------|-----------------------------------------------|------------------|
-| ADCLK914BCPZ-WP | -40°C to +125°C     | 16-Lead Lead Frame Chip Scale Package [LFCSP] | CP-16-22         |
-| ADCLK914BCPZ-R7 | -40°C to +125°C     | 16-Lead Lead Frame Chip Scale Package [LFCSP] | CP-16-22         |
-| ADCLK914BCPZ-R2 | -40°C to +125°C     | 16-Lead Lead Frame Chip Scale Package [LFCSP] | CP-16-22         |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADCLK914BCPZ-WP | -40°C to +125°C | 16-Lead Lead Frame Chip Scale Package [LFCSP] | CP-16-22 |
+| ADCLK914BCPZ-R7 | -40°C to +125°C | 16-Lead Lead Frame Chip Scale Package [LFCSP] | CP-16-22 |
+| ADCLK914BCPZ-R2 | -40°C to +125°C | 16-Lead Lead Frame Chip Scale Package [LFCSP] | CP-16-22 |
 
 ## EVALUATION BOARDS
 
-| Model 1       | Description      |
-|---------------|------------------|
+| Model 1 | Description |
+| - | - |
 | ADCLK914/PCBZ | Evaluation Board |
 
 ## Legal Terms and Conditions

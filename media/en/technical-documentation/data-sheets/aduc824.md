@@ -69,58 +69,58 @@ The part operates from a single 3 V or 5 V supply. When operating from 3 V suppl
 
 ## TABLE OF CONTENTS
 
-| FEATURES..........................................................................     |   1 |
-|----------------------------------------------------------------------------------------|-----|
-| GENERAL DESCRIPTION.................................................                   |   1 |
-| SPECIFICATIONS ..............................................................          |   3 |
-| TIMING SPECIFICATIONS ..............................................                   |   8 |
-| ABSOLUTE MAXIMUM RATINGS.................................                              |  18 |
-| PIN CONFIGURATION ....................................................                 |  18 |
-| ORDERING GUIDE..........................................................               |  18 |
-| PIN FUNCTION DESCRIPTIONS...................................                           |  19 |
-| ADuC824 BLOCK DIAGRAM ..........................................                       |  21 |
-| MEMORY ORGANIZATION............................................                        |  22 |
-| OVERVIEW OF MCU-RELATED SFRS...........................                                |  23 |
-| Accumulator (ACC) ........................................................             |  23 |
-| B SFR (B) .......................................................................      |  23 |
-| Stack Pointer (SP) ...........................................................         |  23 |
-| Data Pointer (DPTR) ......................................................             |  23 |
-| Program Status Word (PSW) ...........................................                  |  23 |
-| Power Control (PCON) ...................................................               |  23 |
-| SPECIAL FUNCTION REGISTERS.................................                            |  24 |
-| SFR INTERFACE TO THE PRIMARY AND                                                       |     |
-| AUXILIARY ADCs.........................................................                |  25 |
-| ADCSTAT......................................................................          |  25 |
-| ADCMODE....................................................................            |  26 |
-| ADC0CON .....................................................................          |  27 |
-| ADC1CON .....................................................................          |  28 |
-| SF ................................................................................... |  28 |
-| ICON ..............................................................................    |  29 |
-| ADC0H/ADC0M/ADC0L...............................................                       |  29 |
-| ADC1H/ADC1L .............................................................              |  29 |
-| OF0H/OF0M/OF0L ........................................................                |  30 |
-| OF1H/OF1L ...................................................................          |  30 |
-| GN0H/GN0M/GN0L......................................................                   |  30 |
-| GN1H/GN1L ..................................................................           |  30 |
-| PRIMARY AND AUXILIARY ADC DESCRIPTION........                                          |  31 |
-| Overview .........................................................................     |  31 |
-| Primary ADC ..................................................................         |  31 |
-| Auxiliary ADC.................................................................         |  32 |
-| PRIMARY AND AUXILIARY ADC NOISE                                                        |     |
-| PERFORMANCE ............................................................               |  33 |
-| Analog Input Channels ....................................................             |  33 |
-| Primary and Auxiliary ADC Inputs ..................................                    |  33 |
-| Analog Input Ranges........................................................            |  33 |
-| Programmable Gain Amplifier..........................................                  |  34 |
-| Bipolar/Unipolar Inputs ...................................................            |  34 |
-| Burnout Currents.............................................................          |  34 |
-| Excitation Currents..........................................................          |  35 |
-| Reference Input ...............................................................        |  35 |
-| Reference Detect .............................................................         |  35 |
-| Sigma-Delta Modulator ...................................................              |  35 |
-| Digital Filter ....................................................................    |  35 |
-| ADC Chopping ...............................................................           |  36 |
-| Calibration ......................................................................     |  37 |
+| FEATURES.......................................................................... | 1 |
+| - | - |
+| GENERAL DESCRIPTION................................................. | 1 |
+| SPECIFICATIONS .............................................................. | 3 |
+| TIMING SPECIFICATIONS .............................................. | 8 |
+| ABSOLUTE MAXIMUM RATINGS................................. | 18 |
+| PIN CONFIGURATION .................................................... | 18 |
+| ORDERING GUIDE.......................................................... | 18 |
+| PIN FUNCTION DESCRIPTIONS................................... | 19 |
+| ADuC824 BLOCK DIAGRAM .......................................... | 21 |
+| MEMORY ORGANIZATION............................................ | 22 |
+| OVERVIEW OF MCU-RELATED SFRS........................... | 23 |
+| Accumulator (ACC) ........................................................ | 23 |
+| B SFR (B) ....................................................................... | 23 |
+| Stack Pointer (SP) ........................................................... | 23 |
+| Data Pointer (DPTR) ...................................................... | 23 |
+| Program Status Word (PSW) ........................................... | 23 |
+| Power Control (PCON) ................................................... | 23 |
+| SPECIAL FUNCTION REGISTERS................................. | 24 |
+| SFR INTERFACE TO THE PRIMARY AND |  |
+| AUXILIARY ADCs......................................................... | 25 |
+| ADCSTAT...................................................................... | 25 |
+| ADCMODE.................................................................... | 26 |
+| ADC0CON ..................................................................... | 27 |
+| ADC1CON ..................................................................... | 28 |
+| SF ................................................................................... | 28 |
+| ICON .............................................................................. | 29 |
+| ADC0H/ADC0M/ADC0L............................................... | 29 |
+| ADC1H/ADC1L ............................................................. | 29 |
+| OF0H/OF0M/OF0L ........................................................ | 30 |
+| OF1H/OF1L ................................................................... | 30 |
+| GN0H/GN0M/GN0L...................................................... | 30 |
+| GN1H/GN1L .................................................................. | 30 |
+| PRIMARY AND AUXILIARY ADC DESCRIPTION........ | 31 |
+| Overview ......................................................................... | 31 |
+| Primary ADC .................................................................. | 31 |
+| Auxiliary ADC................................................................. | 32 |
+| PRIMARY AND AUXILIARY ADC NOISE |  |
+| PERFORMANCE ............................................................ | 33 |
+| Analog Input Channels .................................................... | 33 |
+| Primary and Auxiliary ADC Inputs .................................. | 33 |
+| Analog Input Ranges........................................................ | 33 |
+| Programmable Gain Amplifier.......................................... | 34 |
+| Bipolar/Unipolar Inputs ................................................... | 34 |
+| Burnout Currents............................................................. | 34 |
+| Excitation Currents.......................................................... | 35 |
+| Reference Input ............................................................... | 35 |
+| Reference Detect ............................................................. | 35 |
+| Sigma-Delta Modulator ................................................... | 35 |
+| Digital Filter .................................................................... | 35 |
+| ADC Chopping ............................................................... | 36 |
+| Calibration ...................................................................... | 37 |
 
 NONVOLATILE FLASH/EE MEMORY...........................  37
 
@@ -210,59 +210,59 @@ Revision History ...............................................................
 
 unless otherwise noted.)
 
-| Parameter                           | ADuC824BS                       | Test Conditions/Comments                                              | Unit           |
-|-------------------------------------|---------------------------------|-----------------------------------------------------------------------|----------------|
-| ADC SPECIFICATIONS                  |                                 |                                                                       |                |
-| Conversion Rate                     | 5.4                             | On Both Channels                                                      | Hz min         |
-|                                     | 105                             | Programmable in 0.732 ms Increments                                   | Hz max         |
-| Primary ADC                         |                                 |                                                                       |                |
-| No Missing Codes 2                  | 24                              | 20 Hz Update Rate                                                     | Bits min       |
-| Resolution                          | 13                              | Range = ± 20 mV, 20 Hz Update Rate                                    | Bits p-p typ   |
-| Output Noise                        | 18 See Tables IX and X          | Range = ± 2.56 V, 20 Hz Update Rate Output Noise Varies with Selected | Bits p-p typ   |
-| Integral Nonlinearity               | in ADC Description ± 15         | Update Rate and Gain Range                                            | ppm of FSR max |
-| 3                                   |                                 |                                                                       | µ V typ        |
-| Offset Error                        | ± 3                             |                                                                       |                |
-| Offset Error Drift                  | ± 10                            |                                                                       | nV/ ° C typ    |
-| Full-Scale Error 4                  | ± 10                            |                                                                       | µ V typ        |
-| Gain Error Drift 5                  | ± 0.5                           |                                                                       | ppm/ ° C typ   |
-| ADC Range Matching                  | ± 2                             | AIN = 18mV                                                            | µ V typ        |
-| Power Supply Rejection (PSR)        | 113                             | AIN = 7.8 mV, Range = ± 20mV                                          | dBs typ        |
-|                                     | 80                              | AIN = 1 V, Range = ± 2.56 V                                           | dBs min        |
-| Common-Mode DC Rejection            |                                 |                                                                       |                |
-| On AIN                              | 95                              | At DC, AIN = 7.8 mV, Range = ± 20mV                                   | dBs min        |
-| On AIN                              | 113                             | At DC, AIN = 1 V, Range = ± 2.56 V                                    | dBs typ        |
-| On REFIN                            | 125                             | At DC, AIN = 1 V, Range = ± 2.56                                      | dBs typ        |
-| Common-Mode 50 Hz/60Hz Rejection 2  |                                 | V 20 Hz Update Rate                                                   |                |
-| On AIN                              | 95                              | 50 Hz/60 Hz ± 1 Hz, AIN = 7.8 mV,                                     | dBs min        |
-|                                     | 90                              | Range = ± 20mV 50 Hz/60 Hz ± 1 Hz, AIN = 1 V, Range = ± 2.56 V        | dBs min        |
-| On REFIN                            | 90                              | 50 Hz/60 Hz ± 1 Hz, AIN = 1 V, Range = ± 2.56 V                       | dBs min        |
-| Normal Mode 50 Hz/60 Hz Rejection 2 |                                 |                                                                       |                |
-| On AIN                              | 60                              | 50 Hz/60 Hz ± 1 Hz, 20 Hz Update Rate                                 | dBs min        |
-| On REFIN                            | 60                              | 50 Hz/60 Hz ± 1 Hz, 20 Hz Update Rate                                 | dBs min        |
-| Auxiliary ADC                       |                                 |                                                                       |                |
-| No Missing Codes 2                  | 16                              |                                                                       | Bits min       |
-| Resolution                          | 16                              | Range = ± 2.5 V, 20 Hz Update Rate                                    | Bits p-p typ   |
-| Output Noise                        | See Table XI in ADC Description | Output Noise Varies with Selected Update Rate                         |                |
-| Integral Nonlinearity               | ± 15                            |                                                                       | ppm of FSR max |
-| Offset Error 3                      | -2                              |                                                                       | LSB typ        |
-| Offset Error Drift                  | 1                               |                                                                       | µ V/ ° C typ   |
-| Full-Scale Error 6                  | -2.5                            |                                                                       | LSB typ        |
-| Gain Error Drift 5                  | ± 0.5                           |                                                                       | ppm/ ° C typ   |
-| Power Supply Rejection (PSR) 2      | 80                              | AIN = 1 V, 20 Hz Update Rate                                          | dBs min        |
-| Normal Mode 50 Hz/60 Hz Rejection   |                                 |                                                                       |                |
-| On AIN                              | 60                              | 50 Hz/60 Hz ± 1 Hz                                                    | dBs min        |
-| On REFIN                            | 60                              | 50 Hz/60 Hz ± 1 Hz, 20 Hz Update Rate                                 | dBs min        |
-| DAC PERFORMANCE                     |                                 |                                                                       |                |
-| DC Specifications 7                 |                                 |                                                                       |                |
-| Resolution                          | 12                              |                                                                       | Bits           |
-| Relative Accuracy                   | ± 3                             |                                                                       | LSB typ        |
-| Differential Nonlinearity           | -1                              | Guaranteed 12-Bit Monotonic                                           | LSB max        |
-| Offset Error                        | ± 50                            |                                                                       | mV max         |
-| Gain Error 8                        | ± 1                             | AV DD Range                                                           | % max          |
-|                                     | ± 1                             | V REF Range                                                           | %typ           |
-| AC Specifications 2, 7              |                                 |                                                                       |                |
-| Voltage Output Settling Time        | 15                              | Settling Time to 1 LSB of Final Value                                 | µ s typ        |
-| Digital-to-Analog Glitch Energy     | 10                              | 1 LSB Change at Major Carry                                           | nVs typ        |
+| Parameter | ADuC824BS | Test Conditions/Comments | Unit |
+| - | - | - | - |
+| ADC SPECIFICATIONS |  |  |  |
+| Conversion Rate | 5.4 | On Both Channels | Hz min |
+|  | 105 | Programmable in 0.732 ms Increments | Hz max |
+| Primary ADC |  |  |  |
+| No Missing Codes 2 | 24 | 20 Hz Update Rate | Bits min |
+| Resolution | 13 | Range = ± 20 mV, 20 Hz Update Rate | Bits p-p typ |
+| Output Noise | 18 See Tables IX and X | Range = ± 2.56 V, 20 Hz Update Rate Output Noise Varies with Selected | Bits p-p typ |
+| Integral Nonlinearity | in ADC Description ± 15 | Update Rate and Gain Range | ppm of FSR max |
+| 3 |  |  | µ V typ |
+| Offset Error | ± 3 |  |  |
+| Offset Error Drift | ± 10 |  | nV/ ° C typ |
+| Full-Scale Error 4 | ± 10 |  | µ V typ |
+| Gain Error Drift 5 | ± 0.5 |  | ppm/ ° C typ |
+| ADC Range Matching | ± 2 | AIN = 18mV | µ V typ |
+| Power Supply Rejection (PSR) | 113 | AIN = 7.8 mV, Range = ± 20mV | dBs typ |
+|  | 80 | AIN = 1 V, Range = ± 2.56 V | dBs min |
+| Common-Mode DC Rejection |  |  |  |
+| On AIN | 95 | At DC, AIN = 7.8 mV, Range = ± 20mV | dBs min |
+| On AIN | 113 | At DC, AIN = 1 V, Range = ± 2.56 V | dBs typ |
+| On REFIN | 125 | At DC, AIN = 1 V, Range = ± 2.56 | dBs typ |
+| Common-Mode 50 Hz/60Hz Rejection 2 |  | V 20 Hz Update Rate |  |
+| On AIN | 95 | 50 Hz/60 Hz ± 1 Hz, AIN = 7.8 mV, | dBs min |
+|  | 90 | Range = ± 20mV 50 Hz/60 Hz ± 1 Hz, AIN = 1 V, Range = ± 2.56 V | dBs min |
+| On REFIN | 90 | 50 Hz/60 Hz ± 1 Hz, AIN = 1 V, Range = ± 2.56 V | dBs min |
+| Normal Mode 50 Hz/60 Hz Rejection 2 |  |  |  |
+| On AIN | 60 | 50 Hz/60 Hz ± 1 Hz, 20 Hz Update Rate | dBs min |
+| On REFIN | 60 | 50 Hz/60 Hz ± 1 Hz, 20 Hz Update Rate | dBs min |
+| Auxiliary ADC |  |  |  |
+| No Missing Codes 2 | 16 |  | Bits min |
+| Resolution | 16 | Range = ± 2.5 V, 20 Hz Update Rate | Bits p-p typ |
+| Output Noise | See Table XI in ADC Description | Output Noise Varies with Selected Update Rate |  |
+| Integral Nonlinearity | ± 15 |  | ppm of FSR max |
+| Offset Error 3 | -2 |  | LSB typ |
+| Offset Error Drift | 1 |  | µ V/ ° C typ |
+| Full-Scale Error 6 | -2.5 |  | LSB typ |
+| Gain Error Drift 5 | ± 0.5 |  | ppm/ ° C typ |
+| Power Supply Rejection (PSR) 2 | 80 | AIN = 1 V, 20 Hz Update Rate | dBs min |
+| Normal Mode 50 Hz/60 Hz Rejection |  |  |  |
+| On AIN | 60 | 50 Hz/60 Hz ± 1 Hz | dBs min |
+| On REFIN | 60 | 50 Hz/60 Hz ± 1 Hz, 20 Hz Update Rate | dBs min |
+| DAC PERFORMANCE |  |  |  |
+| DC Specifications 7 |  |  |  |
+| Resolution | 12 |  | Bits |
+| Relative Accuracy | ± 3 |  | LSB typ |
+| Differential Nonlinearity | -1 | Guaranteed 12-Bit Monotonic | LSB max |
+| Offset Error | ± 50 |  | mV max |
+| Gain Error 8 | ± 1 | AV DD Range | % max |
+|  | ± 1 | V REF Range | %typ |
+| AC Specifications 2, 7 |  |  |  |
+| Voltage Output Settling Time | 15 | Settling Time to 1 LSB of Final Value | µ s typ |
+| Digital-to-Analog Glitch Energy | 10 | 1 LSB Change at Major Carry | nVs typ |
 
 ## ADuC824
 
@@ -270,148 +270,148 @@ unless otherwise noted.)
 
 ## ADuC824
 
-| Parameter                                                                                                                                                                                                                                                                    | ADuC824BS                                                                                                                                     | Test Conditions/Comments                                                                                                                                                                                                                                                                                                                                                                                                                              | Unit                                                                                      |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| INTERNAL REFERENCE                                                                                                                                                                                                                                                           |                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                                                                           |
-| ADC Reference                                                                                                                                                                                                                                                                |                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                                                                           |
-| Reference Voltage Power Supply Rejection Reference Tempco DAC Reference Reference Voltage Power Supply Rejection Reference Tempco                                                                                                                                            | 1.25 ± 1% 45 100 2.5 ± 1% 50 ± 100                                                                                                            | Initial Tolerance @25 ° C, V DD = 5 V Initial Tolerance @25 ° C, V DD = 5 V                                                                                                                                                                                                                                                                                                                                                                           | V min/max dBs typ ppm/ ° C typ V min/max dBs typ ppm/ ° C typ                             |
-| ANALOG INPUTS/REFERENCE INPUTS                                                                                                                                                                                                                                               |                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                                                                           |
+| Parameter | ADuC824BS | Test Conditions/Comments | Unit |
+| - | - | - | - |
+| INTERNAL REFERENCE |  |  |  |
+| ADC Reference |  |  |  |
+| Reference Voltage Power Supply Rejection Reference Tempco DAC Reference Reference Voltage Power Supply Rejection Reference Tempco | 1.25 ± 1% 45 100 2.5 ± 1% 50 ± 100 | Initial Tolerance @25 ° C, V DD = 5 V Initial Tolerance @25 ° C, V DD = 5 V | V min/max dBs typ ppm/ ° C typ V min/max dBs typ ppm/ ° C typ |
+| ANALOG INPUTS/REFERENCE INPUTS |  |  |  |
 | Bipolar Mode (ADC0CON3 = 0) Analog Input Current 2 Analog Input Current Drift Absolute AIN Voltage Limits Auxiliary ADC Input Voltage Range 9, 10 Average Analog Input Current Average Analog Input Current Drift 2 Absolute AIN Voltage Limits 11 External Reference Inputs | ± 20 ± 40 ± 80 ± 160 ± 320 ± 640 ± 1.28 ± 2.56 ± 1 ± 5 AGND + 100mV AV DD - 100mV 0 to V REF 125 ± 2 AGND - 30mV AV DD + 30mV 1 AV DD 1 ± 0.1 | RN2, RN1, RN0 of ADC0CON Set to 0 0 0 (Unipolar Mode 0 to 20 mV) 0 0 1 (Unipolar Mode 0 to 40 mV) 0 1 0 (Unipolar Mode 0 to 80 mV) 0 1 1 (Unipolar Mode 0 to 160 mV) 1 0 0 (Unipolar Mode 0 to 320 mV) 1 0 1 (Unipolar Mode 0 to 640 mV) 1 1 0 (Unipolar Mode 0 to 1.28 V) 1 1 1 (Unipolar Mode 0 to 2.56 V) Unipolar Mode, for Bipolar Mode See Note 11 Input Current Will Vary with Input Voltage on the Unbuffered Auxiliary ADC Both ADCs Enabled | mV mV mV mV mV mV V V nA max pA/ ° C typ V min V max V nA/V typ pA/V/ ° C typ V min V max |
-| REFIN(+) to REFIN(-) Range 2 Average Reference Input Current Average Reference Input Current Drift 'NO Ext. REF' Trigger Voltage SYSTEM CALIBRATION Full-Scale Calibration Limit Zero-Scale Calibration Limit Input Span                                                     | 0.3 0.65 +1.05 × FS -1.05 × FS +0.8 × FS +2.1 × FS                                                                                            | NOXREF Bit Active if V REF < 0.3 V NOXREF Bit Inactive if V REF > 0.65 V                                                                                                                                                                                                                                                                                                                                                                              | V min V max µ A/V typ nA/V/ ° C typ V min V max V max V min V min                         |
-| ADC                                                                                                                                                                                                                                                                          |                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                                                                           |
-| Voltage Range Resistive Load Capacitive Load Output Impedance I SINK                                                                                                                                                                                                         | 0 to V REF 0 to AV DD 10 100 0.5 50                                                                                                           | DACRN = 0 in DACCON SFR DACRN = 1 in DACCON SFR From DAC Output to AGND From DAC Output to AGND                                                                                                                                                                                                                                                                                                                                                       | V typ V typ k Ω typ pF typ Ω typ µ A typ                                                  |
-|                                                                                                                                                                                                                                                                              |                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                                                                                                                                       | V max                                                                                     |
-| ANALOG (DAC) OUTPUTS                                                                                                                                                                                                                                                         |                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                                                                           |
-| Accuracy                                                                                                                                                                                                                                                                     | 2                                                                                                                                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                                                                           |
-| TEMPERATURE SENSOR                                                                                                                                                                                                                                                           |                                                                                                                                               |                                                                                                                                                                                                                                                                                                                                                                                                                                                       |                                                                                           |
-|                                                                                                                                                                                                                                                                              | ±                                                                                                                                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                       | ° C typ                                                                                   |
-| Thermal Impedance ( θ JA )                                                                                                                                                                                                                                                   | 90                                                                                                                                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                       | ° C/W typ                                                                                 |
+| REFIN(+) to REFIN(-) Range 2 Average Reference Input Current Average Reference Input Current Drift 'NO Ext. REF' Trigger Voltage SYSTEM CALIBRATION Full-Scale Calibration Limit Zero-Scale Calibration Limit Input Span | 0.3 0.65 +1.05 × FS -1.05 × FS +0.8 × FS +2.1 × FS | NOXREF Bit Active if V REF < 0.3 V NOXREF Bit Inactive if V REF > 0.65 V | V min V max µ A/V typ nA/V/ ° C typ V min V max V max V min V min |
+| ADC |  |  |  |
+| Voltage Range Resistive Load Capacitive Load Output Impedance I SINK | 0 to V REF 0 to AV DD 10 100 0.5 50 | DACRN = 0 in DACCON SFR DACRN = 1 in DACCON SFR From DAC Output to AGND From DAC Output to AGND | V typ V typ k Ω typ pF typ Ω typ µ A typ |
+|  |  |  | V max |
+| ANALOG (DAC) OUTPUTS |  |  |  |
+| Accuracy | 2 |  |  |
+| TEMPERATURE SENSOR |  |  |  |
+|  | ± |  | ° C typ |
+| Thermal Impedance ( θ JA ) | 90 |  | ° C/W typ |
 
 ## ADuC824
 
-| Parameter                                  | ADuC824BS                          | Test Conditions/Comments                                 | Unit             |
-|--------------------------------------------|------------------------------------|----------------------------------------------------------|------------------|
-| TRANSDUCER BURNOUT CURRENT SOURCES         | TRANSDUCER BURNOUT CURRENT SOURCES |                                                          |                  |
-| AIN+ Current                               | -100                               | AIN+ is the Selected Positive Input to the Primary ADC   | nA typ           |
-| AIN- Current                               | +100                               | AIN- is the Selected Negative Input to the Auxiliary ADC | nA typ           |
-| Initial Tolerance @ 25 ° C Drift           | ± 10                               |                                                          | %typ             |
-| Drift                                      | 0.03                               |                                                          | %/ ° C typ       |
-| EXCITATION CURRENT SOURCES                 |                                    |                                                          |                  |
-| Output Current                             | -200                               | Available from Each Current Source                       | µ A typ          |
-| Initial Tolerance @ 25 ° C                 | ± 10                               |                                                          | %typ             |
-| Drift                                      | 200                                |                                                          | ppm/ ° C typ     |
-| Initial Current Matching @ 25 ° C          | ± 1                                | Matching Between Both Current Sources                    | %typ             |
-| Drift Matching                             | 20                                 |                                                          | ppm/ ° C typ     |
-| Line Regulation (AV DD )                   | 1                                  | AV DD = 5 V + 5%                                         | µ A/V typ        |
-| Load Regulation                            | 0.1                                |                                                          | µ A/V typ        |
-| Output Compliance                          | AV DD - 0.6 AGND                   |                                                          | V max min        |
-| LOGIC INPUTS                               |                                    |                                                          |                  |
-| All Inputs Except SCLOCK, RESET, and XTAL1 |                                    |                                                          |                  |
-| V INL , Input Low Voltage                  | 0.8                                | DV DD = 5 V                                              | V max            |
-|                                            | 0.4                                | DV DD = 3 V                                              | V max            |
-| V INH , Input High Voltage                 | 2.0                                |                                                          | V min            |
-| SCLOCK and RESET Only                      |                                    |                                                          |                  |
-| (Schmitt-Triggered Inputs) 2               |                                    |                                                          |                  |
-| V T+                                       | 1.3/3                              | DV DD = 5 V                                              | V min/V max      |
-|                                            | 0.95/2.5                           | DV DD = 3 V                                              | V min/V max      |
-| V T-                                       | 0.8/1.4                            | DV DD = 5 V                                              | V min/V max      |
-|                                            | 0.4/1.1                            | DV DD = 3 V                                              | V min/V max      |
-| V T+ - V T-                                | 0.3/0.85                           | DV DD = 5 V                                              | V min/V max      |
-|                                            | 0.3/0.85                           | DV DD = 3 V                                              | V min/V max      |
-| Input Currents                             |                                    |                                                          |                  |
-| Port 0, P1.2-P1.7, EA                      | ± 10                               | V IN = 0 V or V DD                                       | µ A max          |
-| SCLOCK, SDATA/MOSI, MISO, SS 12            | -10 min, -40 max                   | V IN = 0 V, DV DD = 5 V, Internal Pull-Up                | µ A min/ µ A max |
-|                                            | ± 10                               | V IN = V DD , DV DD = V                                  | µ A max          |
-| RESET                                      | ± 10                               | 5 V IN = 0 V, DV DD = 5 V                                | µ A max          |
-|                                            | 35 min, 105 max                    | V IN = V DD , DV DD = 5 V, Internal Pull-Down            | µ A min/ µ A max |
-| P1.0, P1.1, Ports 2 and 3                  | ± 10                               | V IN = V DD , DV DD = 5 V V IN = 2 V, DV DD = 5 V        | µ A max µ A min  |
-|                                            | -180 -660                          |                                                          | µ A max          |
-|                                            | -20                                | V IN = 450 mV, DV DD = 5 V                               | µ A min          |
-|                                            | -75                                |                                                          | µ A max          |
-| Input Capacitance                          | 5                                  | All Digital Inputs                                       | pF typ           |
-| CRYSTAL OSCILLATOR (XTAL1 AND XTAL2)       |                                    |                                                          |                  |
-| Logic Inputs, XTAL1 Only                   |                                    |                                                          |                  |
-| V INL , Input Low Voltage                  | 0.8                                | DV DD = 5 V                                              | V max            |
-|                                            | 0.4                                | DV DD = 3 V                                              | V max            |
-| V INH , Input High Voltage                 | 3.5                                | DV DD = 5 V                                              | V min            |
-| XTAL1 Input Capacitance                    | 2.5 18                             | DV DD = 3 V                                              | V min pF typ     |
-| XTAL2 Output Capacitance                   | 18                                 |                                                          | pF typ           |
+| Parameter | ADuC824BS | Test Conditions/Comments | Unit |
+| - | - | - | - |
+| TRANSDUCER BURNOUT CURRENT SOURCES | TRANSDUCER BURNOUT CURRENT SOURCES |  |  |
+| AIN+ Current | -100 | AIN+ is the Selected Positive Input to the Primary ADC | nA typ |
+| AIN- Current | +100 | AIN- is the Selected Negative Input to the Auxiliary ADC | nA typ |
+| Initial Tolerance @ 25 ° C Drift | ± 10 |  | %typ |
+| Drift | 0.03 |  | %/ ° C typ |
+| EXCITATION CURRENT SOURCES |  |  |  |
+| Output Current | -200 | Available from Each Current Source | µ A typ |
+| Initial Tolerance @ 25 ° C | ± 10 |  | %typ |
+| Drift | 200 |  | ppm/ ° C typ |
+| Initial Current Matching @ 25 ° C | ± 1 | Matching Between Both Current Sources | %typ |
+| Drift Matching | 20 |  | ppm/ ° C typ |
+| Line Regulation (AV DD ) | 1 | AV DD = 5 V + 5% | µ A/V typ |
+| Load Regulation | 0.1 |  | µ A/V typ |
+| Output Compliance | AV DD - 0.6 AGND |  | V max min |
+| LOGIC INPUTS |  |  |  |
+| All Inputs Except SCLOCK, RESET, and XTAL1 |  |  |  |
+| V INL , Input Low Voltage | 0.8 | DV DD = 5 V | V max |
+|  | 0.4 | DV DD = 3 V | V max |
+| V INH , Input High Voltage | 2.0 |  | V min |
+| SCLOCK and RESET Only |  |  |  |
+| (Schmitt-Triggered Inputs) 2 |  |  |  |
+| V T+ | 1.3/3 | DV DD = 5 V | V min/V max |
+|  | 0.95/2.5 | DV DD = 3 V | V min/V max |
+| V T- | 0.8/1.4 | DV DD = 5 V | V min/V max |
+|  | 0.4/1.1 | DV DD = 3 V | V min/V max |
+| V T+ - V T- | 0.3/0.85 | DV DD = 5 V | V min/V max |
+|  | 0.3/0.85 | DV DD = 3 V | V min/V max |
+| Input Currents |  |  |  |
+| Port 0, P1.2-P1.7, EA | ± 10 | V IN = 0 V or V DD | µ A max |
+| SCLOCK, SDATA/MOSI, MISO, SS 12 | -10 min, -40 max | V IN = 0 V, DV DD = 5 V, Internal Pull-Up | µ A min/ µ A max |
+|  | ± 10 | V IN = V DD , DV DD = V | µ A max |
+| RESET | ± 10 | 5 V IN = 0 V, DV DD = 5 V | µ A max |
+|  | 35 min, 105 max | V IN = V DD , DV DD = 5 V, Internal Pull-Down | µ A min/ µ A max |
+| P1.0, P1.1, Ports 2 and 3 | ± 10 | V IN = V DD , DV DD = 5 V V IN = 2 V, DV DD = 5 V | µ A max µ A min |
+|  | -180 -660 |  | µ A max |
+|  | -20 | V IN = 450 mV, DV DD = 5 V | µ A min |
+|  | -75 |  | µ A max |
+| Input Capacitance | 5 | All Digital Inputs | pF typ |
+| CRYSTAL OSCILLATOR (XTAL1 AND XTAL2) |  |  |  |
+| Logic Inputs, XTAL1 Only |  |  |  |
+| V INL , Input Low Voltage | 0.8 | DV DD = 5 V | V max |
+|  | 0.4 | DV DD = 3 V | V max |
+| V INH , Input High Voltage | 3.5 | DV DD = 5 V | V min |
+| XTAL1 Input Capacitance | 2.5 18 | DV DD = 3 V | V min pF typ |
+| XTAL2 Output Capacitance | 18 |  | pF typ |
 
 ## ADuC824
 
-| Parameter                                   | ADuC824BS   | Test Conditions/Comments                                                       | Unit       |
-|---------------------------------------------|-------------|--------------------------------------------------------------------------------|------------|
-| LOGIC OUTPUTS (Not Including XTAL2) 2       |             |                                                                                |            |
-| V OH , Output High Voltage                  | 2.4         | V DD = 5 V, I SOURCE = 80 µ A                                                  | V min      |
-|                                             | 2.4         | V DD = 3 V, I SOURCE = 20 µ A                                                  | V min      |
-| V OL , Output Low Voltage 13                | 0.4         | I SINK = 8 mA, SCLOCK, SDATA/MOSI                                              | V max      |
-|                                             | 0.4         | I SINK = 10 mA, P1.0 and P1.1                                                  | V max      |
-|                                             | 0.4         | I SINK = 1.6 mA, All Other Outputs                                             | V max      |
-| Floating State Leakage Current              | ± 10        |                                                                                | µ A max    |
-| Floating State Output Capacitance           | 5           |                                                                                | pF typ     |
-| POWER SUPPLY MONITOR (PSM)                  |             |                                                                                |            |
-| AV DD Trip Point Selection Range            | 2.63        | Four Trip Points Selectable in This Range                                      | V min      |
-|                                             | 4.63        | Programmed via TPA1-0 in PSMCON                                                | V max      |
-| AV DD Power Supply Trip Point Accuracy      | ± 3.5       |                                                                                | % max      |
-| DV DD Trip Point Selection Range            | 2.63        | Four Trip Points Selectable in This Range                                      | V min      |
-|                                             | 4.63        | Programmed via TPD1-0 in PSMCON                                                | V max      |
-| DV DD Power Supply Trip Point Accuracy      | ± 3.5       |                                                                                | % max      |
-| WATCHDOG TIMER (WDT)                        |             |                                                                                |            |
-| Timeout Period                              | 0           | Nine Timeout Periods in This Range Programmed via PRE3-0 in WDCON              | ms min     |
-|                                             | 2000        |                                                                                | ms max     |
-| MCU CORE CLOCK RATE MCU Clock Rate 2        | 98.3        | Clock Rate Generated via On-Chip PLL Programmable via CD2-0 Bits in PLLCON SFR | kHz min    |
-|                                             | 12.58       |                                                                                | MHz max    |
-| START-UP TIME                               |             |                                                                                |            |
-| At Power-On                                 | 300         |                                                                                | ms typ     |
-| From Idle Mode                              | 1           |                                                                                | ms typ     |
-| From Power-Down Mode                        |             |                                                                                |            |
-| Oscillator Running                          |             | OSC_PD Bit = 0 in PLLCON SFR                                                   |            |
-| Wakeup with INT0 Interrupt                  | 1           |                                                                                | ms typ     |
-| Wakeup with SPI/I 2 C Interrupt             | 1           |                                                                                | ms typ     |
-| Wakeup with TIC Interrupt                   | 1           |                                                                                | ms typ     |
-| Wakeup with External RESET                  | 3.4         |                                                                                | ms typ     |
-| Oscillator Powered Down                     |             |                                                                                |            |
-| Wakeup with External RESET                  | 0.9         | OSC_PD Bit = 1 in PLLCON SFR                                                   | sec typ    |
-| After External RESET in Normal Mode         | 3.3         |                                                                                | ms typ     |
-| After WDT Reset in Normal Mode              | 3.3         | Controlled via WDCON SFR                                                       | ms typ     |
-| FLASH/EE MEMORY RELIABILITY CHARACTERISTICS | 14          |                                                                                |            |
-| Endurance 15                                | 100,000     |                                                                                | Cycles min |
-| Data Retention 16                           | 100         |                                                                                | Years min  |
-| POWER REQUIREMENTS                          |             | DV DD and AV DD Can Be Set                                                     |            |
-| Power Supply Voltages                       |             | Independently                                                                  |            |
-| AV DD , 3 V Nominal Operation               | 2.7         |                                                                                | V min      |
-|                                             | 3.6         |                                                                                | V max      |
-| AV DD , 5 V Nominal Operation               | 4.75        |                                                                                | V min      |
-|                                             | 5.25        |                                                                                | V max      |
-| DV DD , 3 V Nominal Operation               | 2.7         |                                                                                | V min      |
-|                                             | 3.6         |                                                                                | V max      |
-| DV DD , 5 V Nominal Operation               | 4.75        |                                                                                | V min      |
-|                                             | 5.25        |                                                                                | V max      |
+| Parameter | ADuC824BS | Test Conditions/Comments | Unit |
+| - | - | - | - |
+| LOGIC OUTPUTS (Not Including XTAL2) 2 |  |  |  |
+| V OH , Output High Voltage | 2.4 | V DD = 5 V, I SOURCE = 80 µ A | V min |
+|  | 2.4 | V DD = 3 V, I SOURCE = 20 µ A | V min |
+| V OL , Output Low Voltage 13 | 0.4 | I SINK = 8 mA, SCLOCK, SDATA/MOSI | V max |
+|  | 0.4 | I SINK = 10 mA, P1.0 and P1.1 | V max |
+|  | 0.4 | I SINK = 1.6 mA, All Other Outputs | V max |
+| Floating State Leakage Current | ± 10 |  | µ A max |
+| Floating State Output Capacitance | 5 |  | pF typ |
+| POWER SUPPLY MONITOR (PSM) |  |  |  |
+| AV DD Trip Point Selection Range | 2.63 | Four Trip Points Selectable in This Range | V min |
+|  | 4.63 | Programmed via TPA1-0 in PSMCON | V max |
+| AV DD Power Supply Trip Point Accuracy | ± 3.5 |  | % max |
+| DV DD Trip Point Selection Range | 2.63 | Four Trip Points Selectable in This Range | V min |
+|  | 4.63 | Programmed via TPD1-0 in PSMCON | V max |
+| DV DD Power Supply Trip Point Accuracy | ± 3.5 |  | % max |
+| WATCHDOG TIMER (WDT) |  |  |  |
+| Timeout Period | 0 | Nine Timeout Periods in This Range Programmed via PRE3-0 in WDCON | ms min |
+|  | 2000 |  | ms max |
+| MCU CORE CLOCK RATE MCU Clock Rate 2 | 98.3 | Clock Rate Generated via On-Chip PLL Programmable via CD2-0 Bits in PLLCON SFR | kHz min |
+|  | 12.58 |  | MHz max |
+| START-UP TIME |  |  |  |
+| At Power-On | 300 |  | ms typ |
+| From Idle Mode | 1 |  | ms typ |
+| From Power-Down Mode |  |  |  |
+| Oscillator Running |  | OSC_PD Bit = 0 in PLLCON SFR |  |
+| Wakeup with INT0 Interrupt | 1 |  | ms typ |
+| Wakeup with SPI/I 2 C Interrupt | 1 |  | ms typ |
+| Wakeup with TIC Interrupt | 1 |  | ms typ |
+| Wakeup with External RESET | 3.4 |  | ms typ |
+| Oscillator Powered Down |  |  |  |
+| Wakeup with External RESET | 0.9 | OSC_PD Bit = 1 in PLLCON SFR | sec typ |
+| After External RESET in Normal Mode | 3.3 |  | ms typ |
+| After WDT Reset in Normal Mode | 3.3 | Controlled via WDCON SFR | ms typ |
+| FLASH/EE MEMORY RELIABILITY CHARACTERISTICS | 14 |  |  |
+| Endurance 15 | 100,000 |  | Cycles min |
+| Data Retention 16 | 100 |  | Years min |
+| POWER REQUIREMENTS |  | DV DD and AV DD Can Be Set |  |
+| Power Supply Voltages |  | Independently |  |
+| AV DD , 3 V Nominal Operation | 2.7 |  | V min |
+|  | 3.6 |  | V max |
+| AV DD , 5 V Nominal Operation | 4.75 |  | V min |
+|  | 5.25 |  | V max |
+| DV DD , 3 V Nominal Operation | 2.7 |  | V min |
+|  | 3.6 |  | V max |
+| DV DD , 5 V Nominal Operation | 4.75 |  | V min |
+|  | 5.25 |  | V max |
 
 D
 
-| Parameter                                                   | ADuC824BS                                | Test Conditions/Comments                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             | Unit                                                                                                                                                    |
-|-------------------------------------------------------------|------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| POWER REQUIREMENTS (continued)                              |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| Power Supply Currents Normal Mode 17, 18 DV DD Current      | 4 2.1 15 8 750 2 1 50 20 1 20 5 50 1 500 | DV DD = 4.75 V to 5.25 V, Core CLK = 1.57MHz DV DD = 2.7 V to 3.6 V, Core CLK = 1.57MHz AV DD = 5.25 V, Core CLK = 1.57MHz DV DD = 4.75 V to 5.25 V, Core CLK = 12.58MHz DV DD = 2.7 V to 3.6 V, Core CLK = 12.58MHz AV DD = 5.25 V, Core CLK = 12.58MHz DV DD = 4.75 V to 5.25 V, Core CLK = 1.57MHz DV DD = 2.7 V to 3.6 V, Core CLK = 1.57MHz Measured @AV DD = 5.25 V, Core CLK = 1.57MHz DV DD = 4.75 V to 5.25 V, Core CLK = 12.58MHz DV DD = 2.7 V to 3.6 V, Core CLK = 12.58MHz Measured at AV DD = 5.25 V, Core CLK = 12.58MHz Core CLK = 1.57MHz or 12.58MHz DV DD = 4.75 V to 5.25 V, Osc. On, TIC On DV DD = 2.7V to 3.6 V, Osc. On, TIC On Measured at AV DD = 5.25 V, Osc. On or Osc. Off DV DD = 4.75 V to 5.25 V, Osc. Off DV DD = 2.7 V to 3.6 V, Osc. Off Core CLK = 1.57 MHz, AV DD = DV DD = 5 V | mA max mA max µ A max mA max mA max µ A max mA max µ A typ µ A typ mA typ mA typ µ A typ µ A max µ A max µ A max µ A max µ A typ µ A typ mA typ µ A typ |
-| AV Current                                                  | 170                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| DD DV DD Current                                            |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| AV DD Current                                               |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| 17,                                                         | 170                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| Power Supply Currents Idle Mode 18                          |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| DV DD Current                                               | 1.2                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| AV DD Current                                               | 140                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| DV DD Current                                               |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| AV DD Current                                               | 140                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| Power Supply Currents Power-Down Mode 17, 18 DV DD Current  |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| AV DD Current                                               |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| DV DD Current                                               |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| Typical Additional Power Supply Currents (AI DD and DI DD ) |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| PSM Peripheral                                              |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| Primary ADC Auxiliary ADC                                   |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |                                                                                                                                                         |
-| DAC                                                         | 150                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | µ typ                                                                                                                                                   |
-| Dual Current                                                | 400                                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | A                                                                                                                                                       |
-| Sources                                                     |                                          |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | µ A typ                                                                                                                                                 |
+| Parameter | ADuC824BS | Test Conditions/Comments | Unit |
+| - | - | - | - |
+| POWER REQUIREMENTS (continued) |  |  |  |
+| Power Supply Currents Normal Mode 17, 18 DV DD Current | 4 2.1 15 8 750 2 1 50 20 1 20 5 50 1 500 | DV DD = 4.75 V to 5.25 V, Core CLK = 1.57MHz DV DD = 2.7 V to 3.6 V, Core CLK = 1.57MHz AV DD = 5.25 V, Core CLK = 1.57MHz DV DD = 4.75 V to 5.25 V, Core CLK = 12.58MHz DV DD = 2.7 V to 3.6 V, Core CLK = 12.58MHz AV DD = 5.25 V, Core CLK = 12.58MHz DV DD = 4.75 V to 5.25 V, Core CLK = 1.57MHz DV DD = 2.7 V to 3.6 V, Core CLK = 1.57MHz Measured @AV DD = 5.25 V, Core CLK = 1.57MHz DV DD = 4.75 V to 5.25 V, Core CLK = 12.58MHz DV DD = 2.7 V to 3.6 V, Core CLK = 12.58MHz Measured at AV DD = 5.25 V, Core CLK = 12.58MHz Core CLK = 1.57MHz or 12.58MHz DV DD = 4.75 V to 5.25 V, Osc. On, TIC On DV DD = 2.7V to 3.6 V, Osc. On, TIC On Measured at AV DD = 5.25 V, Osc. On or Osc. Off DV DD = 4.75 V to 5.25 V, Osc. Off DV DD = 2.7 V to 3.6 V, Osc. Off Core CLK = 1.57 MHz, AV DD = DV DD = 5 V | mA max mA max µ A max mA max mA max µ A max mA max µ A typ µ A typ mA typ mA typ µ A typ µ A max µ A max µ A max µ A max µ A typ µ A typ mA typ µ A typ |
+| AV Current | 170 |  |  |
+| DD DV DD Current |  |  |  |
+| AV DD Current |  |  |  |
+| 17, | 170 |  |  |
+| Power Supply Currents Idle Mode 18 |  |  |  |
+| DV DD Current | 1.2 |  |  |
+| AV DD Current | 140 |  |  |
+| DV DD Current |  |  |  |
+| AV DD Current | 140 |  |  |
+| Power Supply Currents Power-Down Mode 17, 18 DV DD Current |  |  |  |
+| AV DD Current |  |  |  |
+| DV DD Current |  |  |  |
+| Typical Additional Power Supply Currents (AI DD and DI DD ) |  |  |  |
+| PSM Peripheral |  |  |  |
+| Primary ADC Auxiliary ADC |  |  |  |
+| DAC | 150 |  | µ typ |
+| Dual Current | 400 |  | A |
+| Sources |  |  | µ A typ |
 
 ## NOTES
 
@@ -459,18 +459,18 @@ Power Supply current consumption is measured in Normal, Idle, and Power-Down Mod
 
 ## TIMING SPECIFICATIONS 1, 2, 3 (AV DD = 2.7 V to 3.6 V or 4.75 V to 5.25 V, DV DD = 2.7 V to 3.6 V or 4.75 V to 5.25 V; all specifications T MIN to T MAX unless otherwise noted.)
 
-|                                    |                                | 32.768 kHz External Crystal   | 32.768 kHz External Crystal   | 32.768 kHz External Crystal   |      |        |
-|------------------------------------|--------------------------------|-------------------------------|-------------------------------|-------------------------------|------|--------|
-| Parameter                          |                                | Min                           | Typ                           | Max                           | Unit | Figure |
-| CLOCK INPUT (External Clock Driven | XTAL1)                         |                               |                               |                               |      |        |
-| t CK                               | XTAL1 Period                   |                               | 30.52                         |                               | µ s  | 1      |
-| t CKL                              | XTAL1 Width Low                |                               | 15.24                         |                               | µ s  | 1      |
-| t CKH                              | XTAL1 Width High               |                               | 15.24                         |                               | µ s  | 1      |
-| t CKR                              | XTAL1 Rise Time                |                               | 20                            |                               | ns   | 1      |
-| t CKF                              | XTAL1 Fall Time                |                               | 20                            |                               | ns   | 1      |
-| 1/t CORE                           | ADuC824 Core Clock Frequency 4 | 0.098                         |                               | 12.58                         | MHz  |        |
-| t CORE                             | ADuC824 Core Clock Period 5    |                               | 0.636                         |                               | µ s  |        |
-| t CYC                              | ADuC824 Machine Cycle Time 6   | 0.95                          | 7.6                           | 122.45                        | µ s  |        |
+|  |  | 32.768 kHz External Crystal | 32.768 kHz External Crystal | 32.768 kHz External Crystal |  |  |
+| - | - | - | - | - | - | - |
+| Parameter |  | Min | Typ | Max | Unit | Figure |
+| CLOCK INPUT (External Clock Driven | XTAL1) |  |  |  |  |  |
+| t CK | XTAL1 Period |  | 30.52 |  | µ s | 1 |
+| t CKL | XTAL1 Width Low |  | 15.24 |  | µ s | 1 |
+| t CKH | XTAL1 Width High |  | 15.24 |  | µ s | 1 |
+| t CKR | XTAL1 Rise Time |  | 20 |  | ns | 1 |
+| t CKF | XTAL1 Fall Time |  | 20 |  | ns | 1 |
+| 1/t CORE | ADuC824 Core Clock Frequency 4 | 0.098 |  | 12.58 | MHz |  |
+| t CORE | ADuC824 Core Clock Period 5 |  | 0.636 |  | µ s |  |
+| t CYC | ADuC824 Machine Cycle Time 6 | 0.95 | 7.6 | 122.45 | µ s |  |
 
 ## NOTES
 
@@ -500,22 +500,22 @@ Figure 2. Timing Waveform Characteristics
 
 Figure 3. External Program Memory Read Cycle
 
-|                         | 12.58MHz                           | 12.58MHz   | Core_Clk   | Core_Clk     | Variable Core_Clk Max   | Variable Core_Clk Max   |             |
-|-------------------------|------------------------------------|------------|------------|--------------|-------------------------|-------------------------|-------------|
-| Parameter               | Parameter                          | Min        | Max        | Min          |                         |                         | Unit Figure |
-| EXTERNAL PROGRAM MEMORY | EXTERNAL PROGRAM MEMORY            |            |            |              |                         |                         |             |
-| t LHLL                  | ALE Pulsewidth                     | 119        |            | 2t CORE - 40 |                         | ns                      | 3           |
-| t AVLL                  | Address Valid to ALE Low           | 39         |            | t CORE - 40  |                         | ns                      | 3           |
-| t LLAX                  | Address Hold after ALE Low         | 49         |            | t CORE - 30  |                         | ns                      | 3           |
-| t LLIV                  | ALE Low to Valid Instruction In    |            | 218        |              | 4t CORE - 100           | ns                      | 3           |
-| t LLPL                  | ALE Low to PSEN Low                | 49         |            | t CORE - 30  |                         | ns                      | 3           |
-| t PLPH                  | PSEN Pulsewidth                    | 193        |            | 3t CORE - 45 |                         | ns                      | 3           |
-| t PLIV                  | PSEN Low to Valid Instruction In   |            | 133        |              | 3t CORE - 105           | ns                      | 3           |
-| t PXIX                  | Input Instruction Hold after PSEN  | 0          |            | 0            |                         | ns                      | 3           |
-| t PXIZ                  | Input Instruction Float after PSEN |            | 54         |              | t CORE - 25             | ns                      | 3           |
-| t AVIV                  | Address to Valid Instruction In    |            | 292        |              | 5t CORE - 105           | ns                      | 3           |
-| t PLAZ                  | PSEN Low to Address Float          |            | 25         |              | 25                      | ns                      | 3           |
-| t PHAX                  | Address Hold after PSEN High       | 0          |            | 0            |                         | ns                      | 3           |
+|  | 12.58MHz | 12.58MHz | Core_Clk | Core_Clk | Variable Core_Clk Max | Variable Core_Clk Max |  |
+| - | - | - | - | - | - | - | - |
+| Parameter | Parameter | Min | Max | Min |  |  | Unit Figure |
+| EXTERNAL PROGRAM MEMORY | EXTERNAL PROGRAM MEMORY |  |  |  |  |  |  |
+| t LHLL | ALE Pulsewidth | 119 |  | 2t CORE - 40 |  | ns | 3 |
+| t AVLL | Address Valid to ALE Low | 39 |  | t CORE - 40 |  | ns | 3 |
+| t LLAX | Address Hold after ALE Low | 49 |  | t CORE - 30 |  | ns | 3 |
+| t LLIV | ALE Low to Valid Instruction In |  | 218 |  | 4t CORE - 100 | ns | 3 |
+| t LLPL | ALE Low to PSEN Low | 49 |  | t CORE - 30 |  | ns | 3 |
+| t PLPH | PSEN Pulsewidth | 193 |  | 3t CORE - 45 |  | ns | 3 |
+| t PLIV | PSEN Low to Valid Instruction In |  | 133 |  | 3t CORE - 105 | ns | 3 |
+| t PXIX | Input Instruction Hold after PSEN | 0 |  | 0 |  | ns | 3 |
+| t PXIZ | Input Instruction Float after PSEN |  | 54 |  | t CORE - 25 | ns | 3 |
+| t AVIV | Address to Valid Instruction In |  | 292 |  | 5t CORE - 105 | ns | 3 |
+| t PLAZ | PSEN Low to Address Float |  | 25 |  | 25 | ns | 3 |
+| t PHAX | Address Hold after PSEN High | 0 |  | 0 |  | ns | 3 |
 
 <!-- image -->
 
@@ -523,22 +523,22 @@ Figure 3. External Program Memory Read Cycle
 
 Figure 4.  External Data Memory Read Cycle
 
-|                                 | 12.58MHz                        | 12.58MHz   | Core_Clk   | Core_Clk      | Variable Core_Clk   | Variable Core_Clk   |        |
-|---------------------------------|---------------------------------|------------|------------|---------------|---------------------|---------------------|--------|
-| Parameter                       | Parameter                       | Min        | Max        | Min           | Max                 | Unit                | Figure |
-| EXTERNAL DATA MEMORY READ CYCLE | EXTERNAL DATA MEMORY READ CYCLE |            |            |               |                     |                     |        |
-| t RLRH                          | RD Pulsewidth                   | 377        |            | 6t CORE - 100 |                     | ns                  | 4      |
-| t AVLL                          | Address Valid after ALE Low     | 39         |            | t CORE - 40   |                     | ns                  | 4      |
-| t LLAX                          | Address Hold after ALE Low      | 44         |            | t CORE - 35   |                     | ns                  | 4      |
-| t RLDV                          | RD Low to Valid Data In         |            | 232        |               | 5t CORE - 165       | ns                  | 4      |
-| t RHDX                          | Data and Address Hold after RD  | 0          |            | 0             |                     | ns                  | 4      |
-| t RHDZ                          | Data Float after RD             |            | 89         |               | 2t CORE - 70        | ns                  | 4      |
-| t LLDV                          | ALE Low to Valid Data In        |            | 486        |               | 8t CORE - 150       | ns                  | 4      |
-| t AVDV                          | Address to Valid Data In        |            | 550        |               | 9t CORE - 165       | ns                  | 4      |
-| t LLWL                          | ALE Low to RD Low               | 188        | 288        | 3t CORE - 50  | 3t CORE + 50        | ns                  | 4      |
-| t AVWL                          | Address Valid to RD Low         | 188        |            | 4t CORE - 130 |                     | ns                  | 4      |
-| t RLAZ                          | RD Low to Address Float         |            | 0          |               | 0                   | ns                  | 4      |
-| t WHLH                          | RD High to ALE High             | 39         | 119        | t CORE - 40   | t CORE +            | 40 ns               | 4      |
+|  | 12.58MHz | 12.58MHz | Core_Clk | Core_Clk | Variable Core_Clk | Variable Core_Clk |  |
+| - | - | - | - | - | - | - | - |
+| Parameter | Parameter | Min | Max | Min | Max | Unit | Figure |
+| EXTERNAL DATA MEMORY READ CYCLE | EXTERNAL DATA MEMORY READ CYCLE |  |  |  |  |  |  |
+| t RLRH | RD Pulsewidth | 377 |  | 6t CORE - 100 |  | ns | 4 |
+| t AVLL | Address Valid after ALE Low | 39 |  | t CORE - 40 |  | ns | 4 |
+| t LLAX | Address Hold after ALE Low | 44 |  | t CORE - 35 |  | ns | 4 |
+| t RLDV | RD Low to Valid Data In |  | 232 |  | 5t CORE - 165 | ns | 4 |
+| t RHDX | Data and Address Hold after RD | 0 |  | 0 |  | ns | 4 |
+| t RHDZ | Data Float after RD |  | 89 |  | 2t CORE - 70 | ns | 4 |
+| t LLDV | ALE Low to Valid Data In |  | 486 |  | 8t CORE - 150 | ns | 4 |
+| t AVDV | Address to Valid Data In |  | 550 |  | 9t CORE - 165 | ns | 4 |
+| t LLWL | ALE Low to RD Low | 188 | 288 | 3t CORE - 50 | 3t CORE + 50 | ns | 4 |
+| t AVWL | Address Valid to RD Low | 188 |  | 4t CORE - 130 |  | ns | 4 |
+| t RLAZ | RD Low to Address Float |  | 0 |  | 0 | ns | 4 |
+| t WHLH | RD High to ALE High | 39 | 119 | t CORE - 40 | t CORE + | 40 ns | 4 |
 
 <!-- image -->
 
@@ -546,19 +546,19 @@ Figure 4.  External Data Memory Read Cycle
 
 Figure 5. External Data Memory Write Cycle
 
-|                                  | 12.58MHz Core_Clk                | 12.58MHz Core_Clk   |   Variable Core_Clk | Variable Core_Clk   |              |      |        |
-|----------------------------------|----------------------------------|---------------------|---------------------|---------------------|--------------|------|--------|
-| Parameter                        | Min                              | Max                 |                     | Min                 | Max          | Unit | Figure |
-| EXTERNAL DATA MEMORY WRITE CYCLE | EXTERNAL DATA MEMORY WRITE CYCLE |                     |                     |                     |              |      |        |
-| t WLWH                           | WR Pulsewidth                    | 377                 |                     | 6t CORE - 100       |              | ns   | 5      |
-| t AVLL                           | Address Valid after ALE Low      | 39                  |                     | t CORE - 40         |              | ns   | 5      |
-| t LLAX                           | Address Hold after ALE Low       | 44                  |                     | t CORE - 35         |              | ns   | 5      |
-| t LLWL                           | ALE Low to WR Low                | 188                 |                 288 | 3t CORE - 50        | 3t CORE + 50 | ns   | 5      |
-| t AVWL                           | Address Valid to WR Low          | 188                 |                     | 4t CORE - 130       |              | ns   | 5      |
-| t QVWX                           | Data Valid to WR Transition      | 29                  |                     | t CORE - 50         |              | ns   | 5      |
-| t QVWH                           | Data Setup before WR             | 406                 |                     | 7t CORE - 150       |              | ns   | 5      |
-| t WHQX                           | Data and Address Hold after WR   | 29                  |                     | t CORE - 50         |              | ns   | 5      |
-| t WHLH                           | WR High to ALE High              | 39                  |                 119 | t CORE - 40         | t CORE + 40  | ns   | 5      |
+|  | 12.58MHz Core_Clk | 12.58MHz Core_Clk | Variable Core_Clk | Variable Core_Clk |  |  |  |
+| - | - | - | - | - | - | - | - |
+| Parameter | Min | Max |  | Min | Max | Unit | Figure |
+| EXTERNAL DATA MEMORY WRITE CYCLE | EXTERNAL DATA MEMORY WRITE CYCLE |  |  |  |  |  |  |
+| t WLWH | WR Pulsewidth | 377 |  | 6t CORE - 100 |  | ns | 5 |
+| t AVLL | Address Valid after ALE Low | 39 |  | t CORE - 40 |  | ns | 5 |
+| t LLAX | Address Hold after ALE Low | 44 |  | t CORE - 35 |  | ns | 5 |
+| t LLWL | ALE Low to WR Low | 188 | 288 | 3t CORE - 50 | 3t CORE + 50 | ns | 5 |
+| t AVWL | Address Valid to WR Low | 188 |  | 4t CORE - 130 |  | ns | 5 |
+| t QVWX | Data Valid to WR Transition | 29 |  | t CORE - 50 |  | ns | 5 |
+| t QVWH | Data Setup before WR | 406 |  | 7t CORE - 150 |  | ns | 5 |
+| t WHQX | Data and Address Hold after WR | 29 |  | t CORE - 50 |  | ns | 5 |
+| t WHLH | WR High to ALE High | 39 | 119 | t CORE - 40 | t CORE + 40 | ns | 5 |
 
 <!-- image -->
 
@@ -568,32 +568,32 @@ Figure 5. External Data Memory Write Cycle
 
 Figure 6. UART Timing in Shift Register Mode
 
-|                                   | 12.58MHz                          | Core_Clk   | Core_Clk   | Core_Clk   | Variable Core_Clk   | Variable Core_Clk   | Variable Core_Clk   |             |
-|-----------------------------------|-----------------------------------|------------|------------|------------|---------------------|---------------------|---------------------|-------------|
-| Parameter                         | Parameter                         | Min        | Typ        | Max        | Min                 | Typ                 | Max                 | Unit Figure |
-| UART TIMING (Shift Register Mode) | UART TIMING (Shift Register Mode) |            |            |            |                     |                     |                     |             |
-| t XLXL                            | Serial Port Clock Cycle Time      |            | 0.95       |            |                     | 12t CORE            | µ s                 | 6           |
-| t QVXH                            | Output Data Setup to Clock        | 662        |            |            | 10t CORE - 133      |                     | ns                  | 6           |
-| t DVXH                            | Input Data Setup to Clock         | 292        |            |            | 2t CORE + 133       |                     | ns                  | 6           |
-| t XHDX                            | Input Data Hold after Clock       | 0          |            |            | 0                   |                     | ns                  | 6           |
-| t XHQX                            | Output Data Hold after Clock      | 42         |            |            | 2t CORE - 117       |                     | ns                  | 6           |
+|  | 12.58MHz | Core_Clk | Core_Clk | Core_Clk | Variable Core_Clk | Variable Core_Clk | Variable Core_Clk |  |
+| - | - | - | - | - | - | - | - | - |
+| Parameter | Parameter | Min | Typ | Max | Min | Typ | Max | Unit Figure |
+| UART TIMING (Shift Register Mode) | UART TIMING (Shift Register Mode) |  |  |  |  |  |  |  |
+| t XLXL | Serial Port Clock Cycle Time |  | 0.95 |  |  | 12t CORE | µ s | 6 |
+| t QVXH | Output Data Setup to Clock | 662 |  |  | 10t CORE - 133 |  | ns | 6 |
+| t DVXH | Input Data Setup to Clock | 292 |  |  | 2t CORE + 133 |  | ns | 6 |
+| t XHDX | Input Data Hold after Clock | 0 |  |  | 0 |  | ns | 6 |
+| t XHQX | Output Data Hold after Clock | 42 |  |  | 2t CORE - 117 |  | ns | 6 |
 
 <!-- image -->
 
-| Parameter                         | Min                                |   Max | Unit   |   Figure |
-|-----------------------------------|------------------------------------|-------|--------|----------|
-| I 2 C-COMPATIBLE INTERFACE TIMING |                                    |       |        |          |
-| t L SCLOCK Low                    | Pulsewidth 4.7                     |       | µ s    |        7 |
-| t H SCLOCK High                   | Pulsewidth 4.0                     |       | µ s    |        7 |
-| t SHD Start Condition             | Hold Time 0.6                      |       | µ s    |        7 |
-| t DSU Data Setup Time             | 100                                |       | µ s    |        7 |
-| t DHD Data Hold Time              |                                    |   0.9 | µ s    |        7 |
-| t RSU Setup Time for              | Repeated Start 0.6                 |       | µ s    |        7 |
-| t PSU Stop Condition              | Setup Time 0.6                     |       | µ s    |        7 |
-| t BUF Bus Free Time               | between a STOP 1.3                 |       | µ s    |        7 |
-| t R Rise Time of Both             | SCLOCK and SDATA                   |   300 | ns     |        7 |
-| t F                               | Fall Time of Both SCLOCK and SDATA |   300 | ns     |        7 |
-| t SUP *                           | Pulsewidth of Spike Suppressed     |    50 | ns     |        7 |
+| Parameter | Min | Max | Unit | Figure |
+| - | - | - | - | - |
+| I 2 C-COMPATIBLE INTERFACE TIMING |  |  |  |  |
+| t L SCLOCK Low | Pulsewidth 4.7 |  | µ s | 7 |
+| t H SCLOCK High | Pulsewidth 4.0 |  | µ s | 7 |
+| t SHD Start Condition | Hold Time 0.6 |  | µ s | 7 |
+| t DSU Data Setup Time | 100 |  | µ s | 7 |
+| t DHD Data Hold Time |  | 0.9 | µ s | 7 |
+| t RSU Setup Time for | Repeated Start 0.6 |  | µ s | 7 |
+| t PSU Stop Condition | Setup Time 0.6 |  | µ s | 7 |
+| t BUF Bus Free Time | between a STOP 1.3 |  | µ s | 7 |
+| t R Rise Time of Both | SCLOCK and SDATA | 300 | ns | 7 |
+| t F | Fall Time of Both SCLOCK and SDATA | 300 | ns | 7 |
+| t SUP * | Pulsewidth of Spike Suppressed | 50 | ns | 7 |
 
 * Input filtering on both the SCLOCK and SDATA inputs suppresses noise spikes less than 50 ns.
 
@@ -603,36 +603,36 @@ Figure 7. I 2 C-Compatible Interface Timing
 
 ## ADuC824
 
-| Parameter                         | Parameter                                |   Min |   Typ |   Max | Unit   |   Figure |
-|-----------------------------------|------------------------------------------|-------|-------|-------|--------|----------|
-| SPI MASTER MODE TIMING (CPHA = 1) | SPI MASTER MODE TIMING (CPHA = 1)        |       |       |       |        |          |
-| t SL                              | SCLOCK Low Pulsewidth *                  |       |   630 |       | ns     |        8 |
-| t SH                              | SCLOCK High Pulsewidth *                 |       |   630 |       | ns     |        8 |
-| t DAV                             | Data Output Valid after SCLOCK Edge      |       |       |    50 | ns     |        8 |
-| t DSU                             | Data Input Setup Time before SCLOCK Edge |   100 |       |       | ns     |        8 |
-| t DHD                             | Data Input Hold Time after SCLOCK Edge   |   100 |       |       | ns     |        8 |
-| t DF                              | Data Output Fall Time                    |       |    10 |    25 | ns     |        8 |
-| t DR                              | Data Output Rise Time                    |       |    10 |    25 | ns     |        8 |
-| t SR                              | SCLOCK Rise Time                         |       |    10 |    25 | ns     |        8 |
-| t SF                              | SCLOCK Fall Time                         |       |    10 |    25 | ns     |        8 |
+| Parameter | Parameter | Min | Typ | Max | Unit | Figure |
+| - | - | - | - | - | - | - |
+| SPI MASTER MODE TIMING (CPHA = 1) | SPI MASTER MODE TIMING (CPHA = 1) |  |  |  |  |  |
+| t SL | SCLOCK Low Pulsewidth * |  | 630 |  | ns | 8 |
+| t SH | SCLOCK High Pulsewidth * |  | 630 |  | ns | 8 |
+| t DAV | Data Output Valid after SCLOCK Edge |  |  | 50 | ns | 8 |
+| t DSU | Data Input Setup Time before SCLOCK Edge | 100 |  |  | ns | 8 |
+| t DHD | Data Input Hold Time after SCLOCK Edge | 100 |  |  | ns | 8 |
+| t DF | Data Output Fall Time |  | 10 | 25 | ns | 8 |
+| t DR | Data Output Rise Time |  | 10 | 25 | ns | 8 |
+| t SR | SCLOCK Rise Time |  | 10 | 25 | ns | 8 |
+| t SF | SCLOCK Fall Time |  | 10 | 25 | ns | 8 |
 
 Figure 8. SPI Master Mode Timing (CPHA = 1)
 
 <!-- image -->
 
-| Parameter                         | Parameter                                |   Min |   Typ |   Max | Unit   |   Figure |
-|-----------------------------------|------------------------------------------|-------|-------|-------|--------|----------|
-| SPI MASTER MODE TIMING (CPHA = 0) | SPI MASTER MODE TIMING (CPHA = 0)        |       |       |       |        |          |
-| t SL                              | SCLOCK Low Pulsewidth *                  |       |   630 |       | ns     |        9 |
-| t SH                              | SCLOCK High Pulsewidth *                 |       |   630 |       | ns     |        9 |
-| t DAV                             | Data Output Valid after SCLOCK Edge      |       |       |    50 | ns     |        9 |
-| t DOSU                            | Data Output Setup before SCLOCK Edge     |       |       |   150 | ns     |        9 |
-| t DSU                             | Data Input Setup Time before SCLOCK Edge |   100 |       |       | ns     |        9 |
-| t DHD                             | Data Input Hold Time after SCLOCK Edge   |   100 |       |       | ns     |        9 |
-| t DF                              | Data Output Fall Time                    |       |    10 |    25 | ns     |        9 |
-| t DR                              | Data Output Rise Time                    |       |    10 |    25 | ns     |        9 |
-| t SR                              | SCLOCK Rise Time                         |       |    10 |    25 | ns     |        9 |
-| t SF                              | SCLOCK Fall Time                         |       |    10 |    25 | ns     |        9 |
+| Parameter | Parameter | Min | Typ | Max | Unit | Figure |
+| - | - | - | - | - | - | - |
+| SPI MASTER MODE TIMING (CPHA = 0) | SPI MASTER MODE TIMING (CPHA = 0) |  |  |  |  |  |
+| t SL | SCLOCK Low Pulsewidth * |  | 630 |  | ns | 9 |
+| t SH | SCLOCK High Pulsewidth * |  | 630 |  | ns | 9 |
+| t DAV | Data Output Valid after SCLOCK Edge |  |  | 50 | ns | 9 |
+| t DOSU | Data Output Setup before SCLOCK Edge |  |  | 150 | ns | 9 |
+| t DSU | Data Input Setup Time before SCLOCK Edge | 100 |  |  | ns | 9 |
+| t DHD | Data Input Hold Time after SCLOCK Edge | 100 |  |  | ns | 9 |
+| t DF | Data Output Fall Time |  | 10 | 25 | ns | 9 |
+| t DR | Data Output Rise Time |  | 10 | 25 | ns | 9 |
+| t SR | SCLOCK Rise Time |  | 10 | 25 | ns | 9 |
+| t SF | SCLOCK Fall Time |  | 10 | 25 | ns | 9 |
 
 Figure 9. SPI Master Mode Timing (CPHA = 0)
 
@@ -642,41 +642,41 @@ Figure 9. SPI Master Mode Timing (CPHA = 0)
 
 Figure 10. SPI Slave Mode Timing (CPHA = 1)
 
-| Parameter                        | Parameter                                |   Min |   Typ |   Max | Unit   |   Figure |
-|----------------------------------|------------------------------------------|-------|-------|-------|--------|----------|
-| SPI SLAVE MODE TIMING (CPHA = 1) | SPI SLAVE MODE TIMING (CPHA = 1)         |       |       |       |        |          |
-| t SS                             | SS to SCLOCK Edge                        |     0 |       |       | ns     |       10 |
-| t SL                             | SCLOCK Low Pulsewidth                    |       |   330 |       | ns     |       10 |
-| t SH                             | SCLOCK High Pulsewidth                   |       |   330 |       | ns     |       10 |
-| t DAV                            | Data Output Valid after SCLOCK Edge      |       |       |    50 | ns     |       10 |
-| t DSU                            | Data Input Setup Time before SCLOCK Edge |   100 |       |       | ns     |       10 |
-| t DHD                            | Data Input Hold Time after SCLOCK Edge   |   100 |       |       | ns     |       10 |
-| t DF                             | Data Output Fall Time                    |       |    10 |    25 | ns     |       10 |
-| t DR                             | Data Output Rise Time                    |       |    10 |    25 | ns     |       10 |
-| t SR                             | SCLOCK Rise Time                         |       |    10 |    25 | ns     |       10 |
-| t SF                             | SCLOCK Fall Time                         |       |    10 |    25 | ns     |       10 |
-| t SFS                            | SS High after SCLOCK Edge                |     0 |       |       | ns     |       10 |
+| Parameter | Parameter | Min | Typ | Max | Unit | Figure |
+| - | - | - | - | - | - | - |
+| SPI SLAVE MODE TIMING (CPHA = 1) | SPI SLAVE MODE TIMING (CPHA = 1) |  |  |  |  |  |
+| t SS | SS to SCLOCK Edge | 0 |  |  | ns | 10 |
+| t SL | SCLOCK Low Pulsewidth |  | 330 |  | ns | 10 |
+| t SH | SCLOCK High Pulsewidth |  | 330 |  | ns | 10 |
+| t DAV | Data Output Valid after SCLOCK Edge |  |  | 50 | ns | 10 |
+| t DSU | Data Input Setup Time before SCLOCK Edge | 100 |  |  | ns | 10 |
+| t DHD | Data Input Hold Time after SCLOCK Edge | 100 |  |  | ns | 10 |
+| t DF | Data Output Fall Time |  | 10 | 25 | ns | 10 |
+| t DR | Data Output Rise Time |  | 10 | 25 | ns | 10 |
+| t SR | SCLOCK Rise Time |  | 10 | 25 | ns | 10 |
+| t SF | SCLOCK Fall Time |  | 10 | 25 | ns | 10 |
+| t SFS | SS High after SCLOCK Edge | 0 |  |  | ns | 10 |
 
 <!-- image -->
 
 Figure 11. SPI Slave Mode Timing (CPHA = 0)
 
-| Parameter                     | Min                                      |   Typ |   Max |   Unit |    |   Figure |
-|-------------------------------|------------------------------------------|-------|-------|--------|----|----------|
-| SPI SLAVE MODE TIMING (CPHA = | 0)                                       |       |       |        |    |          |
-| t SS                          | SS to SCLOCK Edge                        |     0 |       |        | ns |       11 |
-| t SL                          | SCLOCK Low Pulsewidth                    |       |   330 |        | ns |       11 |
-| t SH                          | SCLOCK High Pulsewidth                   |       |   330 |        | ns |       11 |
-| t DAV                         | Data Output Valid after SCLOCK Edge      |       |       |     50 | ns |       11 |
-| t DSU                         | Data Input Setup Time before SCLOCK Edge |   100 |       |        | ns |       11 |
-| t DHD                         | Data Input Hold Time after SCLOCK Edge   |   100 |       |        | ns |       11 |
-| t DF                          | Data Output Fall Time                    |       |    10 |     25 | ns |       11 |
-| t DR                          | Data Output Rise Time                    |       |    10 |     25 | ns |       11 |
-| t SR                          | SCLOCK Rise Time                         |       |    10 |     25 | ns |       11 |
-| t SF                          | SCLOCK Fall Time                         |       |    10 |     25 | ns |       11 |
-| t SSR                         | SS to SCLOCK Edge                        |       |       |     50 | ns |       11 |
-| t DOSS                        | Data Output Valid after SS Edge          |       |       |     20 | ns |       11 |
-| t SFS                         | SS High after SCLOCK Edge                |     0 |       |        | ns |       11 |
+| Parameter | Min | Typ | Max | Unit |  | Figure |
+| - | - | - | - | - | - | - |
+| SPI SLAVE MODE TIMING (CPHA = | 0) |  |  |  |  |  |
+| t SS | SS to SCLOCK Edge | 0 |  |  | ns | 11 |
+| t SL | SCLOCK Low Pulsewidth |  | 330 |  | ns | 11 |
+| t SH | SCLOCK High Pulsewidth |  | 330 |  | ns | 11 |
+| t DAV | Data Output Valid after SCLOCK Edge |  |  | 50 | ns | 11 |
+| t DSU | Data Input Setup Time before SCLOCK Edge | 100 |  |  | ns | 11 |
+| t DHD | Data Input Hold Time after SCLOCK Edge | 100 |  |  | ns | 11 |
+| t DF | Data Output Fall Time |  | 10 | 25 | ns | 11 |
+| t DR | Data Output Rise Time |  | 10 | 25 | ns | 11 |
+| t SR | SCLOCK Rise Time |  | 10 | 25 | ns | 11 |
+| t SF | SCLOCK Fall Time |  | 10 | 25 | ns | 11 |
+| t SSR | SS to SCLOCK Edge |  |  | 50 | ns | 11 |
+| t DOSS | Data Output Valid after SS Edge |  |  | 20 | ns | 11 |
+| t SFS | SS High after SCLOCK Edge | 0 |  |  | ns | 11 |
 
 <!-- image -->
 
@@ -684,25 +684,25 @@ Figure 11. SPI Slave Mode Timing (CPHA = 0)
 
 ## ABSOLUTE MAXIMUM RATINGS 1
 
-| (T A = 25 ° C unless otherwise noted.)                         | .                                                    |
-|----------------------------------------------------------------|------------------------------------------------------|
-| AV DD to AGND . . . . . . . . . . . . .                        | . . . . . . -0.3 V to +7 V                           |
-| AV DD to DGND . . . . . . . . . . . . .                        | . . . . . . . -0.3 V to +7 V                         |
-| DV DD to AGND . . . . . . . . . . . . .                        | . . . . . . . -0.3 V to +7 V                         |
-| DV DD to DGND . . . . . . . . . . . . .                        | . . . . . . . -0.3 V to +7 V                         |
-| AGND to DGND 2 . . . . . . . . . . .                           | . . . . . -0.3 V to +0.3 V                           |
-| AV DD to DV DD . . . . . . . . . . . . . .                     | . . . . . . . . -2 V to +5 V                         |
-| Analog Input Voltage to AGND 3 .                               | -0.3 V to AV DD + 0.3 V                              |
+| (T A = 25 ° C unless otherwise noted.) | . |
+| - | - |
+| AV DD to AGND . . . . . . . . . . . . . | . . . . . . -0.3 V to +7 V |
+| AV DD to DGND . . . . . . . . . . . . . | . . . . . . . -0.3 V to +7 V |
+| DV DD to AGND . . . . . . . . . . . . . | . . . . . . . -0.3 V to +7 V |
+| DV DD to DGND . . . . . . . . . . . . . | . . . . . . . -0.3 V to +7 V |
+| AGND to DGND 2 . . . . . . . . . . . | . . . . . -0.3 V to +0.3 V |
+| AV DD to DV DD . . . . . . . . . . . . . . | . . . . . . . . -2 V to +5 V |
+| Analog Input Voltage to AGND 3 . | -0.3 V to AV DD + 0.3 V |
 | Reference Input Voltage to AGND AIN/REFIN Current (Indefinite) | -0.3 V to AV DD + 0.3 V . . . . . . . . . . . . 30mA |
-|                                                                | .                                                    |
-| Digital Input Voltage to DGND . Digital Output Voltage to DGND | -0.3 V to DV DD + 0.3 V -0.3 V to DV + 0.3 V         |
-| Operating Temperature Range . .                                | DD . . . . . . -40 ° C to +85 ° C                    |
-| Storage Temperature Range . . . .                              | . . . . . -65 ° C to +150 ° C                        |
-| Junction Temperature . . . . . . . . .                         | . . . . . . . . . . . . . 150 ° C                    |
-| θ JA Thermal Impedance . . . . . . . .                         | . . . . . . . . . . . . 90 ° C/W                     |
-| Lead Temperature, Soldering                                    |                                                      |
-| Vapor Phase (60 sec) . . . . . . . .                           | . . . . . . . . . . . . . 215 ° C                    |
-| Infrared (15 sec) . . . . . . . . . . .                        | . . . . . . . . . . . . . 220 ° C                    |
+|  | . |
+| Digital Input Voltage to DGND . Digital Output Voltage to DGND | -0.3 V to DV DD + 0.3 V -0.3 V to DV + 0.3 V |
+| Operating Temperature Range . . | DD . . . . . . -40 ° C to +85 ° C |
+| Storage Temperature Range . . . . | . . . . . -65 ° C to +150 ° C |
+| Junction Temperature . . . . . . . . . | . . . . . . . . . . . . . 150 ° C |
+| θ JA Thermal Impedance . . . . . . . . | . . . . . . . . . . . . 90 ° C/W |
+| Lead Temperature, Soldering |  |
+| Vapor Phase (60 sec) . . . . . . . . | . . . . . . . . . . . . . 215 ° C |
+| Infrared (15 sec) . . . . . . . . . . . | . . . . . . . . . . . . . 220 ° C |
 
 NOTES
 
@@ -714,13 +714,13 @@ NOTES
 
 ## ORDERING GUIDE
 
-| Model     | Temperature Range   | Package Description           | Package Option   |
-|-----------|---------------------|-------------------------------|------------------|
-| ADuC824BS | -40 ° C to +85 ° C  | 52-Lead Plastic Quad Flatpack | S-52             |
+| Model | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADuC824BS | -40 ° C to +85 ° C | 52-Lead Plastic Quad Flatpack | S-52 |
 
-| QuickStart Development System Model   | Description                                                                                                                                                                                                                                                                                                                                                                 |
-|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| EVAL-ADUC824QS                        | Development System for the ADuC824 MicroConverter, containing: Evaluation Board Serial Port Cable Plug-In Power Supply Windows ® Serial Downloader(WSD) * Windows Debugger (DeBug) Windows ADuC824 Simulator (ADSIM) Windows ADC Analysis Software Program (WASP) 8051 Assembler (Metalink) C-Compiler (Keil) Evaluation Copy Limited to 2 Kcode Example Code Documentation |
+| QuickStart Development System Model | Description |
+| - | - |
+| EVAL-ADUC824QS | Development System for the ADuC824 MicroConverter, containing: Evaluation Board Serial Port Cable Plug-In Power Supply Windows ® Serial Downloader(WSD) * Windows Debugger (DeBug) Windows ADuC824 Simulator (ADSIM) Windows ADC Analysis Software Program (WASP) 8051 Assembler (Metalink) C-Compiler (Keil) Evaluation Copy Limited to 2 Kcode Example Code Documentation |
 
 ## PIN CONFIGURATION
 
@@ -736,50 +736,50 @@ ESD (electrostatic  discharge)  sensitive  device.  Electrostatic  charges  as  
 
 ## PIN FUNCTION DESCRIPTIONS
 
-| Pin No.    | Mnemonic              | Type *   | Description                                                                                                                                                                                                                                                                                                                                                                                                                               |
-|------------|-----------------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1          | P1.0/T2               | I/O      | Port 1.0 can function as a digital input or digital output and has a pull-up configuration as described below for Port 3. P1.0 has an increased current drive sink capability of 10mA and can also be used to provide a clock input to Timer 2. When Enabled, Counter 2 is incremented in response to a negative transition on the T2 input pin.                                                                                          |
-| 2          | P1.1/T2EX             | I/O      | Port 1.1 can function as a digital input or digital output and has a pull-up configuration as described below for Port 3. P1.1 has an increased current drive sink capability of 10mA and can also be used to provide a control input to Timer 2. When Enabled, a negative transition on the T2EX input pin will cause a Timer 2 capture or reload event.                                                                                 |
-| 3          | P1.2/DAC/IEXC1        | I/O      | Port 1.2. This pin has no digital output driver; it can function as a digital input for which '0' must be written to the port bit. As a digital input, P1.2 must be driven high or low externally. The voltage output from the DAC can also be configured to appear at this pin. If the DAC output is not being used, one or both of the excitation current sources (200 µ A or 2 × 200 µ A) can be programmed to be sourced at this pin. |
-| 4          | P1.3/AIN5/IEXC2       | I        | Port 1.3. This pin has no digital output driver; it can function as a digital input for which '0' must be written to the port bit. As a digital input, P1.3 must be driven high or low externally. This pin can provide an analog input (AIN5) to the auxiliary ADC and one or both of the excitation current sources (200 µ A or 2 × 200 µ A) can be programmed to be sourced at this pin.                                               |
-| 5          | AV DD                 | S        | Analog Supply Voltage, 3 V or 5 V                                                                                                                                                                                                                                                                                                                                                                                                         |
-| 6          | AGND                  | S        | Analog Ground. Ground reference pin for the analog circuitry                                                                                                                                                                                                                                                                                                                                                                              |
-| 7          | REFIN(-)              | I        | Reference Input, Negative Terminal                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 8          | REFIN(+)              | I        | Reference Input, Positive Terminal                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 9-11       | P1.4-P1.6             | I        | Port 1.4 to P1.6. These pins have no digital output drivers; they can function as digital inputs, for which '0' must be written to the respective port bit. As a digital input, these pins must be driven high or low externally. These port pins also have the following analog functionality:                                                                                                                                           |
-| 12         | P1.4/AIN1 P1.5/AIN2   | I        | Primary ADC Channel, Positive Analog Input Primary ADC Channel, Negative Analog Input Auxiliary ADC Input or muxed Primary ADC Channel, Positive Analog Input                                                                                                                                                                                                                                                                             |
-|            | P1.6/AIN3             | I I      | 1.7. This pin has no digital output driver; it can function as a digital input for which '0' must be to the port bit. As a digital input, P1.7 must be driven high or low externally. This pin can an analog input (AIN4) to the auxiliary ADC or muxed Primary ADC Channel, Negative Input. The voltage output from the DAC can also be configured to appear at this pin.                                                                |
-|            | P1.7/AIN4/DAC         | I/O      | Port written provide Analog                                                                                                                                                                                                                                                                                                                                                                                                               |
-| 13         | SS                    | I        | Slave Select Input for the SPI Interface. A weak pull-up is present on this pin.                                                                                                                                                                                                                                                                                                                                                          |
-| 14         | MISO                  | I/O      | Master Input/Slave Output for the SPI Interface. There is a weak pull-up on this input pin.                                                                                                                                                                                                                                                                                                                                               |
-| 16-19      |                       |          | the device. There is a weak pull-down and a Schmitt trigger input stage on this pin. External POR (power-on reset) circuitry must be added to drive the RESET pin as described later in this data sheet. P3.0-P3.3 are bidirectional port pins with internal pull-up resistors. Port 3 pins that have 1s written                                                                                                                          |
-|            | P3.0-P3.3             | I/O      | to them are pulled high by the internal pull-up resistors, and in that state can be used as inputs. As inputs, Port 3 pins being pulled externally low will source current because of the internal pull-up resistors. When driving a 0-to-1 output transition, a strong pull-up is active for two core clock periods of the instruction cycle. Port 3 pins also have various secondary functions described below.                         |
-|            | P3.0/RXD              | I/O      | Receiver Data Input (asynchronous) or Data Input/Output (synchronous) of serial (UART) port.                                                                                                                                                                                                                                                                                                                                              |
-|            | P3.1/TXD              | I/O      | Transmitter Data Output (asynchronous) or Clock Output (synchronous) of serial (UART) port.                                                                                                                                                                                                                                                                                                                                               |
-|            | P3.2/ INT0 P3.3/ INT1 | I/O I/O  | Interrupt 0, programmable edge or level triggered Interrupt input, which can be programmed to one of two priority levels. This pin can also be used as a gate control input to Timer0. Interrupt 1, programmable edge-or level-triggered Interrupt input, which can be programmed                                                                                                                                                         |
-| 20, 34, 48 | DV DD                 | S        | Digital supply, 3 V or 5 V                                                                                                                                                                                                                                                                                                                                                                                                                |
-| 21, 35, 47 | DGND                  | S        | Digital ground, ground reference point for the digital circuitry                                                                                                                                                                                                                                                                                                                                                                          |
+| Pin No. | Mnemonic | Type * | Description |
+| - | - | - | - |
+| 1 | P1.0/T2 | I/O | Port 1.0 can function as a digital input or digital output and has a pull-up configuration as described below for Port 3. P1.0 has an increased current drive sink capability of 10mA and can also be used to provide a clock input to Timer 2. When Enabled, Counter 2 is incremented in response to a negative transition on the T2 input pin. |
+| 2 | P1.1/T2EX | I/O | Port 1.1 can function as a digital input or digital output and has a pull-up configuration as described below for Port 3. P1.1 has an increased current drive sink capability of 10mA and can also be used to provide a control input to Timer 2. When Enabled, a negative transition on the T2EX input pin will cause a Timer 2 capture or reload event. |
+| 3 | P1.2/DAC/IEXC1 | I/O | Port 1.2. This pin has no digital output driver; it can function as a digital input for which '0' must be written to the port bit. As a digital input, P1.2 must be driven high or low externally. The voltage output from the DAC can also be configured to appear at this pin. If the DAC output is not being used, one or both of the excitation current sources (200 µ A or 2 × 200 µ A) can be programmed to be sourced at this pin. |
+| 4 | P1.3/AIN5/IEXC2 | I | Port 1.3. This pin has no digital output driver; it can function as a digital input for which '0' must be written to the port bit. As a digital input, P1.3 must be driven high or low externally. This pin can provide an analog input (AIN5) to the auxiliary ADC and one or both of the excitation current sources (200 µ A or 2 × 200 µ A) can be programmed to be sourced at this pin. |
+| 5 | AV DD | S | Analog Supply Voltage, 3 V or 5 V |
+| 6 | AGND | S | Analog Ground. Ground reference pin for the analog circuitry |
+| 7 | REFIN(-) | I | Reference Input, Negative Terminal |
+| 8 | REFIN(+) | I | Reference Input, Positive Terminal |
+| 9-11 | P1.4-P1.6 | I | Port 1.4 to P1.6. These pins have no digital output drivers; they can function as digital inputs, for which '0' must be written to the respective port bit. As a digital input, these pins must be driven high or low externally. These port pins also have the following analog functionality: |
+| 12 | P1.4/AIN1 P1.5/AIN2 | I | Primary ADC Channel, Positive Analog Input Primary ADC Channel, Negative Analog Input Auxiliary ADC Input or muxed Primary ADC Channel, Positive Analog Input |
+|  | P1.6/AIN3 | I I | 1.7. This pin has no digital output driver; it can function as a digital input for which '0' must be to the port bit. As a digital input, P1.7 must be driven high or low externally. This pin can an analog input (AIN4) to the auxiliary ADC or muxed Primary ADC Channel, Negative Input. The voltage output from the DAC can also be configured to appear at this pin. |
+|  | P1.7/AIN4/DAC | I/O | Port written provide Analog |
+| 13 | SS | I | Slave Select Input for the SPI Interface. A weak pull-up is present on this pin. |
+| 14 | MISO | I/O | Master Input/Slave Output for the SPI Interface. There is a weak pull-up on this input pin. |
+| 16-19 |  |  | the device. There is a weak pull-down and a Schmitt trigger input stage on this pin. External POR (power-on reset) circuitry must be added to drive the RESET pin as described later in this data sheet. P3.0-P3.3 are bidirectional port pins with internal pull-up resistors. Port 3 pins that have 1s written |
+|  | P3.0-P3.3 | I/O | to them are pulled high by the internal pull-up resistors, and in that state can be used as inputs. As inputs, Port 3 pins being pulled externally low will source current because of the internal pull-up resistors. When driving a 0-to-1 output transition, a strong pull-up is active for two core clock periods of the instruction cycle. Port 3 pins also have various secondary functions described below. |
+|  | P3.0/RXD | I/O | Receiver Data Input (asynchronous) or Data Input/Output (synchronous) of serial (UART) port. |
+|  | P3.1/TXD | I/O | Transmitter Data Output (asynchronous) or Clock Output (synchronous) of serial (UART) port. |
+|  | P3.2/ INT0 P3.3/ INT1 | I/O I/O | Interrupt 0, programmable edge or level triggered Interrupt input, which can be programmed to one of two priority levels. This pin can also be used as a gate control input to Timer0. Interrupt 1, programmable edge-or level-triggered Interrupt input, which can be programmed |
+| 20, 34, 48 | DV DD | S | Digital supply, 3 V or 5 V |
+| 21, 35, 47 | DGND | S | Digital ground, ground reference point for the digital circuitry |
 
 ## PIN FUNCTION DESCRIPTIONS (continued)
 
-| Pin No.   | Mnemonic                | Type *   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-|-----------|-------------------------|----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 22-25     | P3.4-P3.7               | I/O      | P3.4-P3.7 are bidirectional port pins with internal pull-up resistors. Port 3 pins that have 1s written to them are pulled high by the internal pull-up resistors, and in that state can be used as inputs. As inputs, Port 3 pins being pulled externally low will source current because of the internal pull-up resistors. When driving a 0-to-1 output transition, a strong pull-up is active for two core clock periods of the instruction cycle. The secondary functions of Port 3 pins are:                                                                                                                                                              |
-|           | P3.4/T0                 | I/O      | Timer/Counter 0 Input                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-|           | P3.5/T1                 | I/O      | Timer/Counter 1 Input                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-|           | P3.6/ WR                | I/O      | Write Control Signal, Logic Output. Latches the data byte from Port 0 into an external data memory.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-|           | P3.7/ RD                | I/O      | Read Control Signal, Logic Output. Enables the data from an external data memory to Port 0.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| 26        | SCLK                    | I/O      | Serial interface clock for either the I 2 C-compatible or SPI interface. As an input this pin is a Schmitt- triggered input and a weak internal pull-up is present on this pin unless it is outputting logic low.                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| 27        | SDATA/MOSI              | I/O      | Serial data I/O for the I 2 C compatible interface or master output/slave input for the SPI interface. A weak internal pull-up is present on this pin unless it is outputting logic low.                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 28 - 31   | P2.0 - P2.3             | I/O      | Port 2 is a bidirectional port with internal pull-up resistors. Port 2 pins that have 1s (A8-A11) written to them are pulled high by the internal pull-up resistors, and in that state can (A16-A19) be used as inputs. As inputs, Port 2 pins being pulled externally low will source current because of the internal pull-up resistors. Port 2 emits the high order address bytes during fetches from external program memory and middle and high order address bytes during accesses to the 24-bit external data memory space.                                                                                                                               |
-| 32        | XTAL1                   | I        | Input to the crystal oscillator inverter                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 33        | XTAL2                   | O        | Output from the crystal oscillator inverter                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| 36 - 39   | P2.4 - P2.7             | I/O      | Port 2 is a bidirectional port with internal pull-up resistors. Port 2 pins that have 1s (A12-A15) written to them are pulled high by the internal pull-up resistors, and in that state they (A20-A23) can be used as inputs. As inputs, Port 2 pins being pulled externally low will source current because of the internal pull-up resistors. Port 2 emits the high order address bytes during fetches from external program memory and middle and high order address bytes during accesses to the 24-bit external data memory space.                                                                                                                         |
-| 40        | EA                      | I/O      | External Access Enable, Logic Input. When held high, this input enables the device to fetch code from internal program memory locations 0000H to 1FFFH. When held low, this input enables the device to fetch all instructions from external program memory. To determine the mode of code execution, i.e., internal or external, the EA pin is sampled at the end of an external RESET assertion or as part of a device power cycle. EA may also be used as an external emula- tion I/O pin and therefore the voltage level at this pin must not be changed during normal mode operation as it may cause an emulation interrupt that will halt code execution. |
-| 41        | PSEN                    | O        | Program Store Enable, Logic Output. This output is a control signal that enables the external program memory to the bus during external fetch operations. It is active every six oscillator periods except during external data memory accesses. This pin remains high during internal program execution. PSEN can also be used to enable serial download mode when pulled low through a resistor at the end of an external RESET assertion or as part of a device power cycle.                                                                                                                                                                                 |
-| 42        | ALE                     | O        | Address Latch Enable, Logic Output. This output is used to latch the low byte (and page byte for 24-bit data address space accesses) of the address to external memory during external code or data memory access cycles. It is activated every six oscillator periods except during an external data memory access. It can be disabled by setting the PCON.4 bit in the PCON SFR.                                                                                                                                                                                                                                                                              |
-| 43 - 46   | P0.0 - P0.3 (AD0 - AD3) | I/O      | P0.0 - P0.3 pins are part of Port 0, which is an 8-bit open-drain bidirectional. I/O port. Port 0 pins that have 1s written to them float and in that state can be used as high impedance inputs. An external pull-up resistor will be required on P0 outputsto force a valid logic high level                                                                                                                                                                                                                                                                                                                                                                  |
-| 49 - 52   | P0.4 - P0.7 (AD4 - AD7) | I/O      | program or data memory. In this application it uses strong internal pull-ups when emitting 1s. P0.4 - P0.7 pins are part of Port 0, which is an 8-bit open drain bidirectional. I/O port. Port 0 pins that have 1s written to them float and in that state can be used as high impedance inputs. Port 0 is also the multiplexed low-order address and data bus during accesses to external program or data memory. In this application it uses strong internal pull-ups when emitting 1s.                                                                                                                                                                       |
+| Pin No. | Mnemonic | Type * | Description |
+| - | - | - | - |
+| 22-25 | P3.4-P3.7 | I/O | P3.4-P3.7 are bidirectional port pins with internal pull-up resistors. Port 3 pins that have 1s written to them are pulled high by the internal pull-up resistors, and in that state can be used as inputs. As inputs, Port 3 pins being pulled externally low will source current because of the internal pull-up resistors. When driving a 0-to-1 output transition, a strong pull-up is active for two core clock periods of the instruction cycle. The secondary functions of Port 3 pins are: |
+|  | P3.4/T0 | I/O | Timer/Counter 0 Input |
+|  | P3.5/T1 | I/O | Timer/Counter 1 Input |
+|  | P3.6/ WR | I/O | Write Control Signal, Logic Output. Latches the data byte from Port 0 into an external data memory. |
+|  | P3.7/ RD | I/O | Read Control Signal, Logic Output. Enables the data from an external data memory to Port 0. |
+| 26 | SCLK | I/O | Serial interface clock for either the I 2 C-compatible or SPI interface. As an input this pin is a Schmitt- triggered input and a weak internal pull-up is present on this pin unless it is outputting logic low. |
+| 27 | SDATA/MOSI | I/O | Serial data I/O for the I 2 C compatible interface or master output/slave input for the SPI interface. A weak internal pull-up is present on this pin unless it is outputting logic low. |
+| 28 - 31 | P2.0 - P2.3 | I/O | Port 2 is a bidirectional port with internal pull-up resistors. Port 2 pins that have 1s (A8-A11) written to them are pulled high by the internal pull-up resistors, and in that state can (A16-A19) be used as inputs. As inputs, Port 2 pins being pulled externally low will source current because of the internal pull-up resistors. Port 2 emits the high order address bytes during fetches from external program memory and middle and high order address bytes during accesses to the 24-bit external data memory space. |
+| 32 | XTAL1 | I | Input to the crystal oscillator inverter |
+| 33 | XTAL2 | O | Output from the crystal oscillator inverter |
+| 36 - 39 | P2.4 - P2.7 | I/O | Port 2 is a bidirectional port with internal pull-up resistors. Port 2 pins that have 1s (A12-A15) written to them are pulled high by the internal pull-up resistors, and in that state they (A20-A23) can be used as inputs. As inputs, Port 2 pins being pulled externally low will source current because of the internal pull-up resistors. Port 2 emits the high order address bytes during fetches from external program memory and middle and high order address bytes during accesses to the 24-bit external data memory space. |
+| 40 | EA | I/O | External Access Enable, Logic Input. When held high, this input enables the device to fetch code from internal program memory locations 0000H to 1FFFH. When held low, this input enables the device to fetch all instructions from external program memory. To determine the mode of code execution, i.e., internal or external, the EA pin is sampled at the end of an external RESET assertion or as part of a device power cycle. EA may also be used as an external emula- tion I/O pin and therefore the voltage level at this pin must not be changed during normal mode operation as it may cause an emulation interrupt that will halt code execution. |
+| 41 | PSEN | O | Program Store Enable, Logic Output. This output is a control signal that enables the external program memory to the bus during external fetch operations. It is active every six oscillator periods except during external data memory accesses. This pin remains high during internal program execution. PSEN can also be used to enable serial download mode when pulled low through a resistor at the end of an external RESET assertion or as part of a device power cycle. |
+| 42 | ALE | O | Address Latch Enable, Logic Output. This output is used to latch the low byte (and page byte for 24-bit data address space accesses) of the address to external memory during external code or data memory access cycles. It is activated every six oscillator periods except during an external data memory access. It can be disabled by setting the PCON.4 bit in the PCON SFR. |
+| 43 - 46 | P0.0 - P0.3 (AD0 - AD3) | I/O | P0.0 - P0.3 pins are part of Port 0, which is an 8-bit open-drain bidirectional. I/O port. Port 0 pins that have 1s written to them float and in that state can be used as high impedance inputs. An external pull-up resistor will be required on P0 outputsto force a valid logic high level |
+| 49 - 52 | P0.4 - P0.7 (AD4 - AD7) | I/O | program or data memory. In this application it uses strong internal pull-ups when emitting 1s. P0.4 - P0.7 pins are part of Port 0, which is an 8-bit open drain bidirectional. I/O port. Port 0 pins that have 1s written to them float and in that state can be used as high impedance inputs. Port 0 is also the multiplexed low-order address and data bus during accesses to external program or data memory. In this application it uses strong internal pull-ups when emitting 1s. |
 
 * I = Input, O = Output, S = Supply
 
@@ -859,55 +859,55 @@ The Data Pointer is made up of three 8-bit registers, named DPP (page byte), DPH
 
 The PSW register is the Program Status Word which contains several bits reflecting the current status of the CPU as detailed in Table I.
 
-| SFR Address            | D0H   |
-|------------------------|-------|
-| Power ON Default Value | 00H   |
-| Bit Addressable        | Yes   |
+| SFR Address | D0H |
+| - | - |
+| Power ON Default Value | 00H |
+| Bit Addressable | Yes |
 
-| CY   | AC   | F0   | RS1   | RS0   | OV   | F1   | P   |
-|------|------|------|-------|-------|------|------|-----|
+| CY | AC | F0 | RS1 | RS0 | OV | F1 | P |
+| - | - | - | - | - | - | - | - |
 
 Table I. PSW SFR Bit Designations
 
-|   Bit | Name   | Description               | Description               | Description               |
-|-------|--------|---------------------------|---------------------------|---------------------------|
-|     7 | CY     | Carry Flag                | Carry Flag                | Carry Flag                |
-|     6 | AC     | Auxiliary Carry Flag      | Auxiliary Carry Flag      | Auxiliary Carry Flag      |
-|     5 | F0     | General-Purpose Flag      | General-Purpose Flag      | General-Purpose Flag      |
-|     4 | RS1    | Register Bank Select Bits | Register Bank Select Bits | Register Bank Select Bits |
-|     3 | RS0    | RS1                       | RS0                       | Selected Bank             |
-|       |        | 0                         | 0                         | 0                         |
-|       |        | 0                         | 1                         | 1                         |
-|       |        | 1                         | 0                         | 2                         |
-|       |        | 1                         | 1                         | 3                         |
-|     2 | OV     | Overflow Flag             | Overflow Flag             | Overflow Flag             |
-|     1 | F1     | General-Purpose Flag      | General-Purpose Flag      | General-Purpose Flag      |
-|     0 | P      | Parity Bit                | Parity Bit                | Parity Bit                |
+| Bit | Name | Description | Description | Description |
+| - | - | - | - | - |
+| 7 | CY | Carry Flag | Carry Flag | Carry Flag |
+| 6 | AC | Auxiliary Carry Flag | Auxiliary Carry Flag | Auxiliary Carry Flag |
+| 5 | F0 | General-Purpose Flag | General-Purpose Flag | General-Purpose Flag |
+| 4 | RS1 | Register Bank Select Bits | Register Bank Select Bits | Register Bank Select Bits |
+| 3 | RS0 | RS1 | RS0 | Selected Bank |
+|  |  | 0 | 0 | 0 |
+|  |  | 0 | 1 | 1 |
+|  |  | 1 | 0 | 2 |
+|  |  | 1 | 1 | 3 |
+| 2 | OV | Overflow Flag | Overflow Flag | Overflow Flag |
+| 1 | F1 | General-Purpose Flag | General-Purpose Flag | General-Purpose Flag |
+| 0 | P | Parity Bit | Parity Bit | Parity Bit |
 
 ## Power Control SFR
 
 The Power Control (PCON) register contains bits for powersaving options and general-purpose status flags as shown in Table II.
 
-| SFR Address            | 87H   |
-|------------------------|-------|
-| Power ON Default Value | 00H   |
-| Bit Addressable        | No    |
+| SFR Address | 87H |
+| - | - |
+| Power ON Default Value | 00H |
+| Bit Addressable | No |
 
-| SMOD   | SERIPD   | INT0PD   | ALEOFF   | GF1   | GF0   | PD   | IDL   |
-|--------|----------|----------|----------|-------|-------|------|-------|
+| SMOD | SERIPD | INT0PD | ALEOFF | GF1 | GF0 | PD | IDL |
+| - | - | - | - | - | - | - | - |
 
 Table II. PCON SFR Bit Designations
 
-|   Bit | Name   | Description                           |
-|-------|--------|---------------------------------------|
-|     7 | SMOD   | Double UART Baud Rate                 |
-|     6 | SERIPD | I 2 C/SPI Power-Down Interrupt Enable |
-|     5 | INT0PD | INT0 Power-Down Interrupt Enable      |
-|     4 | ALEOFF | Disable ALE Output                    |
-|     3 | GF1    | General-Purpose Flag Bit              |
-|     2 | GF0    | General-Purpose Flag Bit              |
-|     1 | PD     | Power-Down Mode Enable                |
-|     0 | IDL    | Idle Mode Enable                      |
+| Bit | Name | Description |
+| - | - | - |
+| 7 | SMOD | Double UART Baud Rate |
+| 6 | SERIPD | I 2 C/SPI Power-Down Interrupt Enable |
+| 5 | INT0PD | INT0 Power-Down Interrupt Enable |
+| 4 | ALEOFF | Disable ALE Output |
+| 3 | GF1 | General-Purpose Flag Bit |
+| 2 | GF0 | General-Purpose Flag Bit |
+| 1 | PD | Power-Down Mode Enable |
+| 0 | IDL | Idle Mode Enable |
 
 ## ADuC824
 
@@ -919,26 +919,26 @@ Figure 17 shows a full SFR memory map and SFR contents on RESET NOT USED indicat
 
 <!-- image -->
 
-| ISPI FFH 0 WCOL FEH 0 SPE FDH 0 SPIM FCH 0 CPOL FBH 0 CPHA FAH SPR1 F9H 0 SPR0 F8H 0 BITS 1   | SPICON F8H 04H                            | RESERVED RESERVED   | DACL FBH 00H FCH              | DACH 00H DACCON FDH 00H   | RESERVED       | RESERVED       |
-|-----------------------------------------------------------------------------------------------|-------------------------------------------|---------------------|-------------------------------|---------------------------|----------------|----------------|
-| F7H 0 F6H 0 F5H 0 F4H 0 F3H 0 F2H F1H 0 F0H 0                                                 | RESERVED B F0H 00H 0 BITS                 | RESERVED            | NOT USED RESERVED             | RESERVED                  | RESERVED       | SPIDAT F7H 00H |
-| MDO EFH 0 MDE EEH 0 MCO EDH 0 MDI ECH 0 I2CM EBH 0 I2CRS EAH I2CTX E9H 0 E8H 0                | I2CCON E8H 00H E9H 55H GN0L * I2CI 0 BITS | EAH 55H GN0M *      | EBH 53H GN1L * ECH 9AH GN0H * | GN1H * EDH 59H            | RESERVED       | RESERVED       |
-| E7H 0 E6H 0 E5H 0 E4H 0 E3H 0 E2H E1H 0 E0H 0                                                 | ACC E0H 00H OF0L * E1H 00H 0 BITS         | OF0M * E2H 00H      | OF0H * E3H 80H OF1L E4H       | * 00H OF1H * E5H 80H      | RESERVED       | RESERVED       |
-| RDY0 DFH 0 RDY1 DEH 0 CAL DDH 0 NOXREF DCH 0 ERR0 DBH 0 ERR1 DAH D9H 0 D8H 0                  | ADCSTAT D8H 00H ADC0L D9H 00H 0 BITS      | ADC0M DAH 00H       | ADC0H DBH 00H DCH             | ADC1L 00H ADC1H DDH 00H   | RESERVED       | PSMCON DFH DEH |
-| CY D7H 0 AC D6H 0 F0 D5H 0 RSI D4H 0 RS0 D3H 0 OV D2H FI D1H 0 P D0H 0                        | PSW 00H ADCMODE D1H 00H 0 BITS            | ADC0CON D2H 07H     | ADC1CON 00H SF D4H            | ICON D5H 00H              | RESERVED       | PLLCON         |
-| TF2                                                                                           | D0H T2CON                                 | RCAP2L              | D3H RCAP2H CBH 00H            | 45H TH2                   |                | D7H 03H        |
-| CFH 0 EXF2 CEH 0 RCLK CDH 0 TCLK CCH 0 EXEN2 CBH 0 TR2 CAH CNT2 C9H 0 C8H 0                   | RESERVED 00H C8H CAP2 0 BITS              | CAH 00H             | TL2 CCH 00H                   | CDH 00H                   | RESERVED       | RESERVED       |
-| PRE2 C7H 0 PRE1 C6H 0 PRE0 C5H 0 C4H 1 WDIR C3H 0 WDS C2H WDE C1H 0 WDWR C0H 0 BITS 0 PRE3    | RESERVED WDCON C0H 10H                    | CHIPID C2H 06H      | RESERVED RESERVED             | RESERVED                  | EADRL C6H 00H  | RESERVED       |
-| BFH 0 PADC BEH 0 PT2 BDH 0 PS BCH 0 PT1 BBH 0 PX1 BAH PT0 B9H 0 PX0 B8H 0 BITS                | IP B8H 00H ECON B9H 00H                   | RESERVED            | RESERVED EDATA1 BCH 00H       | EDATA2 BDH 00H            | EDATA3 BEH 00H | EDATA4 BFH 00H |
-| RD B7H 1 WR B6H 1 T1 B5H 1 T0 B4H 1 INT1 B3H 1 INT0 B2H TXD B1H 1 RXD B0H 1 BITS 1            | P3 B0H FFH NOT USED                       | NOT USED            | NOT USED NOT USED             | RESERVED                  | RESERVED       | NOT USED       |
-| EA AFH EADC AEH ET2 ADH ES ACH 0 ET1 ABH 0 EX1 AAH ET0 A9H 0 EX0 A8H 0 BITS 0 0 0 0           | IE IEIP2                                  | RESERVED            | RESERVED RESERVED             | RESERVED                  | RESERVED       | RESERVED       |
-|                                                                                               | A8H 00H P2 A9H A0H TIMECON                | HTHSEC              | SEC                           | HOUR                      | INTVAL         |                |
-| A7H A6H A5H 1 A4H 1 A3H 1 A2H A1H 1 A0H 1 BITS 1 1 1                                          | A0H FFH A1H 00H SBUF                      | A2H 00H             | A3H 00H MIN A4H 00H           | A5H 00H                   | A6H 00H        | NOT USED       |
-| SM0 9FH 0 SM1 9EH 0 SM2 9DH 0 REN 9CH 0 TB8 9BH 0 RB8 9AH T1 99H 0 R1 98H 0 BITS 0            | SCON 98H 00H 99H 00H                      | I2CDAT 9AH 00H      | NOT USED I2CDAT 00H 9AH       | NOT USED                  | NOT USED       | NOT USED       |
-| 97H 1 96H 1 95H 1 94H 1 93H 1 92H T2EX 91H 1 T2 90H 1 BITS 1                                  | NOT USED P1 90H FFH                       | NOT USED            | NOT USED NOT USED             | NOT USED                  | NOT USED       | NOT USED       |
-| TF1 8FH 0 TR1 8EH 0 TF0 8DH 0 TR0 8CH 0 IE1 8BH 0 IT1 8AH IE0 89H 0 IT0 88H 0 BITS 0          | TCON 00H TMOD 89H 00H                     | TL0 8AH 00H         | TL1 TH0 8CH 00H               | TH1 8DH 00H               | RESERVED       | RESERVED       |
-| 88H                                                                                           | SP                                        | DPL                 | DPP                           | RESERVED                  |                | PCON           |
-| 80H 87H 1 86H 1 85H 1 84H 1 83H 1 82H 81H 1 80H 1 BITS 1                                      | P0 FFH 81H                                | 07H 82H 00H         | 8BH 00H DPH 83H 00H 84H       | 00H                       | RESERVED       | 87H 00H        |
+| ISPI FFH 0 WCOL FEH 0 SPE FDH 0 SPIM FCH 0 CPOL FBH 0 CPHA FAH SPR1 F9H 0 SPR0 F8H 0 BITS 1 | SPICON F8H 04H | RESERVED RESERVED | DACL FBH 00H FCH | DACH 00H DACCON FDH 00H | RESERVED | RESERVED |
+| - | - | - | - | - | - | - |
+| F7H 0 F6H 0 F5H 0 F4H 0 F3H 0 F2H F1H 0 F0H 0 | RESERVED B F0H 00H 0 BITS | RESERVED | NOT USED RESERVED | RESERVED | RESERVED | SPIDAT F7H 00H |
+| MDO EFH 0 MDE EEH 0 MCO EDH 0 MDI ECH 0 I2CM EBH 0 I2CRS EAH I2CTX E9H 0 E8H 0 | I2CCON E8H 00H E9H 55H GN0L * I2CI 0 BITS | EAH 55H GN0M * | EBH 53H GN1L * ECH 9AH GN0H * | GN1H * EDH 59H | RESERVED | RESERVED |
+| E7H 0 E6H 0 E5H 0 E4H 0 E3H 0 E2H E1H 0 E0H 0 | ACC E0H 00H OF0L * E1H 00H 0 BITS | OF0M * E2H 00H | OF0H * E3H 80H OF1L E4H | * 00H OF1H * E5H 80H | RESERVED | RESERVED |
+| RDY0 DFH 0 RDY1 DEH 0 CAL DDH 0 NOXREF DCH 0 ERR0 DBH 0 ERR1 DAH D9H 0 D8H 0 | ADCSTAT D8H 00H ADC0L D9H 00H 0 BITS | ADC0M DAH 00H | ADC0H DBH 00H DCH | ADC1L 00H ADC1H DDH 00H | RESERVED | PSMCON DFH DEH |
+| CY D7H 0 AC D6H 0 F0 D5H 0 RSI D4H 0 RS0 D3H 0 OV D2H FI D1H 0 P D0H 0 | PSW 00H ADCMODE D1H 00H 0 BITS | ADC0CON D2H 07H | ADC1CON 00H SF D4H | ICON D5H 00H | RESERVED | PLLCON |
+| TF2 | D0H T2CON | RCAP2L | D3H RCAP2H CBH 00H | 45H TH2 |  | D7H 03H |
+| CFH 0 EXF2 CEH 0 RCLK CDH 0 TCLK CCH 0 EXEN2 CBH 0 TR2 CAH CNT2 C9H 0 C8H 0 | RESERVED 00H C8H CAP2 0 BITS | CAH 00H | TL2 CCH 00H | CDH 00H | RESERVED | RESERVED |
+| PRE2 C7H 0 PRE1 C6H 0 PRE0 C5H 0 C4H 1 WDIR C3H 0 WDS C2H WDE C1H 0 WDWR C0H 0 BITS 0 PRE3 | RESERVED WDCON C0H 10H | CHIPID C2H 06H | RESERVED RESERVED | RESERVED | EADRL C6H 00H | RESERVED |
+| BFH 0 PADC BEH 0 PT2 BDH 0 PS BCH 0 PT1 BBH 0 PX1 BAH PT0 B9H 0 PX0 B8H 0 BITS | IP B8H 00H ECON B9H 00H | RESERVED | RESERVED EDATA1 BCH 00H | EDATA2 BDH 00H | EDATA3 BEH 00H | EDATA4 BFH 00H |
+| RD B7H 1 WR B6H 1 T1 B5H 1 T0 B4H 1 INT1 B3H 1 INT0 B2H TXD B1H 1 RXD B0H 1 BITS 1 | P3 B0H FFH NOT USED | NOT USED | NOT USED NOT USED | RESERVED | RESERVED | NOT USED |
+| EA AFH EADC AEH ET2 ADH ES ACH 0 ET1 ABH 0 EX1 AAH ET0 A9H 0 EX0 A8H 0 BITS 0 0 0 0 | IE IEIP2 | RESERVED | RESERVED RESERVED | RESERVED | RESERVED | RESERVED |
+|  | A8H 00H P2 A9H A0H TIMECON | HTHSEC | SEC | HOUR | INTVAL |  |
+| A7H A6H A5H 1 A4H 1 A3H 1 A2H A1H 1 A0H 1 BITS 1 1 1 | A0H FFH A1H 00H SBUF | A2H 00H | A3H 00H MIN A4H 00H | A5H 00H | A6H 00H | NOT USED |
+| SM0 9FH 0 SM1 9EH 0 SM2 9DH 0 REN 9CH 0 TB8 9BH 0 RB8 9AH T1 99H 0 R1 98H 0 BITS 0 | SCON 98H 00H 99H 00H | I2CDAT 9AH 00H | NOT USED I2CDAT 00H 9AH | NOT USED | NOT USED | NOT USED |
+| 97H 1 96H 1 95H 1 94H 1 93H 1 92H T2EX 91H 1 T2 90H 1 BITS 1 | NOT USED P1 90H FFH | NOT USED | NOT USED NOT USED | NOT USED | NOT USED | NOT USED |
+| TF1 8FH 0 TR1 8EH 0 TF0 8DH 0 TR0 8CH 0 IE1 8BH 0 IT1 8AH IE0 89H 0 IT0 88H 0 BITS 0 | TCON 00H TMOD 89H 00H | TL0 8AH 00H | TL1 TH0 8CH 00H | TH1 8DH 00H | RESERVED | RESERVED |
+| 88H | SP | DPL | DPP | RESERVED |  | PCON |
+| 80H 87H 1 86H 1 85H 1 84H 1 83H 1 82H 81H 1 80H 1 BITS 1 | P0 FFH 81H | 07H 82H 00H | 8BH 00H DPH 83H 00H 84H | 00H | RESERVED | 87H 00H |
 
 * CALIBRATION COEFFICIENTS ARE PRECONFIGURED AT POWER-UP TO FACTORY CALIBRATED VALUES.
 
@@ -948,39 +948,39 @@ Figure 17. Special Function Register Locations and Reset Values
 
 ## ADuC824
 
-| SFR INTERFACE TO THE PRIMARY AND AUXILIARY ADCS Both ADCs are controlled and configured via a number of SFRs   | SFR INTERFACE TO THE PRIMARY AND AUXILIARY ADCS Both ADCs are controlled and configured via a number of SFRs                     | ICON:      | Current Source Control Register. Allows user control of the various on-chip current source options.   |
-|----------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|------------|-------------------------------------------------------------------------------------------------------|
-| that are mentioned here and described in more detail in the following pages.                                   | that are mentioned here and described in more detail in the following pages.                                                     | ADC0L/M/H: | Primary ADC 24-bit conversion result held in these three 8-bit registers.                             |
-| ADCSTAT:                                                                                                       | ADC Status Register. Holds general status of the Primary and Auxiliary ADCs.                                                     | ADC1L/H:   | Auxiliary ADC 16-bit conversion result held in these two 8-bit registers.                             |
-| ADCMODE:                                                                                                       | ADC Mode Register. Controls general modes of operation for Primary and Auxiliary ADCs.                                           | OF0L/M/H:  | Primary ADC 24-bit Offset Calibration Coefficient held in these three 8-bit registers.                |
-| ADC0CON:                                                                                                       | Primary ADC Control Register. Controls specific configuration of Primary ADC.                                                    | OF1L/H:    | Auxiliary ADC16-bit Offset Calibration Coefficient held in these two 8-bit registers.                 |
-| ADC1CON:                                                                                                       | Auxiliary ADC Control Register. Controls specific configuration of Auxiliary ADC.                                                | GN0L/M/H:  | Primary ADC 24-bit Gain Calibration Coefficient held in these three 8-bit registers.                  |
-| SF:                                                                                                            | Sinc Filter Register. Configures the decimation factor for the Sinc3 filter and thus the Primary and Auxiliary ADC update rates. | GN1L/H:    | Auxiliary ADC 16-bit Gain Calibration Coefficient held in these two 8-bit registers.                  |
+| SFR INTERFACE TO THE PRIMARY AND AUXILIARY ADCS Both ADCs are controlled and configured via a number of SFRs | SFR INTERFACE TO THE PRIMARY AND AUXILIARY ADCS Both ADCs are controlled and configured via a number of SFRs | ICON: | Current Source Control Register. Allows user control of the various on-chip current source options. |
+| - | - | - | - |
+| that are mentioned here and described in more detail in the following pages. | that are mentioned here and described in more detail in the following pages. | ADC0L/M/H: | Primary ADC 24-bit conversion result held in these three 8-bit registers. |
+| ADCSTAT: | ADC Status Register. Holds general status of the Primary and Auxiliary ADCs. | ADC1L/H: | Auxiliary ADC 16-bit conversion result held in these two 8-bit registers. |
+| ADCMODE: | ADC Mode Register. Controls general modes of operation for Primary and Auxiliary ADCs. | OF0L/M/H: | Primary ADC 24-bit Offset Calibration Coefficient held in these three 8-bit registers. |
+| ADC0CON: | Primary ADC Control Register. Controls specific configuration of Primary ADC. | OF1L/H: | Auxiliary ADC16-bit Offset Calibration Coefficient held in these two 8-bit registers. |
+| ADC1CON: | Auxiliary ADC Control Register. Controls specific configuration of Auxiliary ADC. | GN0L/M/H: | Primary ADC 24-bit Gain Calibration Coefficient held in these three 8-bit registers. |
+| SF: | Sinc Filter Register. Configures the decimation factor for the Sinc3 filter and thus the Primary and Auxiliary ADC update rates. | GN1L/H: | Auxiliary ADC 16-bit Gain Calibration Coefficient held in these two 8-bit registers. |
 
 ## ADCSTAT-(ADC Status Register)
 
 This SFR reflects the status of both ADCs including data ready, calibration and various (ADC-related) error and warning conditions including reference detect and conversion overflow/underflow flags.
 
-| SFR Address            | D8H   |
-|------------------------|-------|
-| Power-On Default Value | 00H   |
-| Bit Addressable        | Yes   |
+| SFR Address | D8H |
+| - | - |
+| Power-On Default Value | 00H |
+| Bit Addressable | Yes |
 
-| RDY0   | RDY1   | CAL   | NOXREF   | ERR0   | ERR1   | -   | -   |
-|--------|--------|-------|----------|--------|--------|-----|-----|
+| RDY0 | RDY1 | CAL | NOXREF | ERR0 | ERR1 | - | - |
+| - | - | - | - | - | - | - | - |
 
 ## Table III. ADCSTAT SFR Bit Designations
 
-|   Bit | Name   | Description                                                                                                                                                                                                                                                                                                                                                                                                        |
-|-------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | RDY0   | Ready Bit for Primary ADC Set by hardware on completion of ADC conversion or calibration cycle. Cleared directly by the user or indirectly by write to the mode bits to start another Primary ADC conversion or calibration. The Primary ADC is inhibited from writing further results to its data or calibration registers until the RDY0 bit is cleared.                                                         |
-|     6 | RDY1   | Ready Bit for Auxiliary ADC Same definition as RDY0 referred to the Auxiliary ADC.                                                                                                                                                                                                                                                                                                                                 |
-|     5 | CAL    | Calibration Status Bit Set by hardware on completion of calibration.                                                                                                                                                                                                                                                                                                                                               |
-|     4 | NOXREF | Cleared indirectly by a write to the mode bits to start another ADC conversion or calibration. No External Reference Bit (only active if Primary or Auxiliary ADC is active). Set to indicate that one or both of the REFIN pins is floating or the applied voltage is below a specified threshold. When Set conversion results are clamped to all ones,if using ext. reference. Cleared to indicate valid V REF . |
-|     3 | ERR0   | Primary ADC Error Bit Set by hardware to indicate that the result written to the Primary ADC data registers has been clamped to all zeros or all ones. After a calibration this bit also flags error conditions that caused the calibration registers not to be written. Cleared by a write to the mode bits to initiate a conversion or calibration.                                                              |
-|     2 | ERR1   | Auxiliary ADC Error Bit                                                                                                                                                                                                                                                                                                                                                                                            |
-|     1 | -      | Reserved for Future Use                                                                                                                                                                                                                                                                                                                                                                                            |
-|     0 | -      | Reserved for Future Use                                                                                                                                                                                                                                                                                                                                                                                            |
+| Bit | Name | Description |
+| - | - | - |
+| 7 | RDY0 | Ready Bit for Primary ADC Set by hardware on completion of ADC conversion or calibration cycle. Cleared directly by the user or indirectly by write to the mode bits to start another Primary ADC conversion or calibration. The Primary ADC is inhibited from writing further results to its data or calibration registers until the RDY0 bit is cleared. |
+| 6 | RDY1 | Ready Bit for Auxiliary ADC Same definition as RDY0 referred to the Auxiliary ADC. |
+| 5 | CAL | Calibration Status Bit Set by hardware on completion of calibration. |
+| 4 | NOXREF | Cleared indirectly by a write to the mode bits to start another ADC conversion or calibration. No External Reference Bit (only active if Primary or Auxiliary ADC is active). Set to indicate that one or both of the REFIN pins is floating or the applied voltage is below a specified threshold. When Set conversion results are clamped to all ones,if using ext. reference. Cleared to indicate valid V REF . |
+| 3 | ERR0 | Primary ADC Error Bit Set by hardware to indicate that the result written to the Primary ADC data registers has been clamped to all zeros or all ones. After a calibration this bit also flags error conditions that caused the calibration registers not to be written. Cleared by a write to the mode bits to initiate a conversion or calibration. |
+| 2 | ERR1 | Auxiliary ADC Error Bit |
+| 1 | - | Reserved for Future Use |
+| 0 | - | Reserved for Future Use |
 
 ## ADuC824
 
@@ -988,18 +988,18 @@ This SFR reflects the status of both ADCs including data ready, calibration and 
 
 Used to control the operational mode of both ADCs.
 
-| SFR Address            | D1H   |
-|------------------------|-------|
-| Power-On Default Value | 00H   |
-| Bit Addressable        | No    |
+| SFR Address | D1H |
+| - | - |
+| Power-On Default Value | 00H |
+| Bit Addressable | No |
 
-| -   | -   | ADC0EN   | ADC1EN   | -   | MD2   | MD1   | MD0   |
-|-----|-----|----------|----------|-----|-------|-------|-------|
+| - | - | ADC0EN | ADC1EN | - | MD2 | MD1 | MD0 |
+| - | - | - | - | - | - | - | - |
 
 Table IV. ADCMODE SFR Bit Designations
 
-| Bit             | Name                            | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|-----------------|---------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Bit | Name | Description |
+| - | - | - |
 | 7 6 5 4 3 2 1 0 | - - ADC0EN ADC1EN - MD2 MD1 MD0 | Reserved for Future Use Reserved for Future Use Primary ADC Enable Set by the user to enable the Primary ADC and place it in the mode selected in MD2-MD0 below Cleared by the user to place the Primary ADC in power-down mode. Auxiliary ADC Enable Set by the user to enable the Auxiliary ADC and place it in the mode selected in MD2-MD0 below Cleared by the user to place the Auxiliary ADC in power-down mode. Reserved for Future Use Primary and Auxiliary ADC Mode bits. These bits select the operational mode of the enabled ADC as follows: MD2 MD1 MD0 0 0 0 Power-Down Mode (Power-On Default) 0 0 1 Idle Mode In Idle Mode the ADC filter and modulator are held in a reset state although the modulator clocks are still provided. 0 1 0 Single Conversion Mode In Single Conversion Mode, a single conversion is performed on the enabled ADC. On completion of the conversion, the ADC data regis- ters (ADC0H/M/L and/or ADC1H/L) are updated, the relevant flags in the ADCSTAT SFR are written, and power-down is re-entered with the MD2-MD0 accordingly being written to 000. 0 1 1 Continuous Conversion In continuous conversion mode the ADC data registers are regularly updated at the selected update rate (see SF register) 1 0 0 Internal Zero-Scale Calibration Internal short is automatically connected to the enabled ADC(s) 1 0 1 Internal Full-Scale Calibration Internal or External V REF (as determined by XREF0 and XREF1 bits in ADC0/1CON) is automatically connected to the ADC input for this calibration. 1 1 0 System Zero-Scale Calibration User should connect system zero-scale input to the ADC input pins as selected by CH1/CH0 and ACH1/ACH0 bits in the ADC0/1CON register. 1 1 1 System Full-Scale Calibration User should connect system full-scale input to the ADC input pins as selected by CH1/CH0 and ACH1/ACH0 bits in the ADC0/1CON register. |
 
 ## NOTES
@@ -1022,33 +1022,33 @@ Used to configure the Primary ADC for range, channel selection, external Ref ena
 
 SFR Address D2H Power-On Default Value 07H Bit Addressable No
 
-| -   | XREF0   | CH1   | CH0   | UNI0   | RN2   | RN1   | RN0   |
-|-----|---------|-------|-------|--------|-------|-------|-------|
+| - | XREF0 | CH1 | CH0 | UNI0 | RN2 | RN1 | RN0 |
+| - | - | - | - | - | - | - | - |
 
 Table V. ADC0CON SFR Bit Designations
 
-|   Bit | Name    | Description                                                                                                                      | Description                                                                                                                      | Description                                                                                                                      | Description                                                                                                                      |
-|-------|---------|----------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
-|     7 | - XREF0 | Reserved for Future Use Primary ADC External Reference Select Bit                                                                | Reserved for Future Use Primary ADC External Reference Select Bit                                                                | Reserved for Future Use Primary ADC External Reference Select Bit                                                                | Reserved for Future Use Primary ADC External Reference Select Bit                                                                |
-|     6 |         |                                                                                                                                  |                                                                                                                                  |                                                                                                                                  |                                                                                                                                  |
-|     5 | CH1     | Primary ADC Channel Selection Bits                                                                                               | Primary ADC Channel Selection Bits                                                                                               | Primary ADC Channel Selection Bits                                                                                               | Primary ADC Channel Selection Bits                                                                                               |
-|     4 | CH0     | Written by the user to select the differential input pairs used by the Primary ADC as follows:                                   | Written by the user to select the differential input pairs used by the Primary ADC as follows:                                   | Written by the user to select the differential input pairs used by the Primary ADC as follows:                                   | Written by the user to select the differential input pairs used by the Primary ADC as follows:                                   |
-|       |         | CH1                                                                                                                              | CH0                                                                                                                              | Positive                                                                                                                         | Input Negative Input                                                                                                             |
-|       |         | 0                                                                                                                                | 0                                                                                                                                | AIN1                                                                                                                             | AIN2                                                                                                                             |
-|       |         | 0                                                                                                                                | 1                                                                                                                                | AIN3                                                                                                                             | AIN4                                                                                                                             |
-|       |         | 1 1                                                                                                                              | 0 1                                                                                                                              | AIN2 AIN3                                                                                                                        | AIN2 (Internal Short) AIN2                                                                                                       |
-|     3 | UNI0    | Primary ADC Unipolar Bit. Set by user to enable unipolar coding, i.e., zero differential input will result in 000000 hex output. | Primary ADC Unipolar Bit. Set by user to enable unipolar coding, i.e., zero differential input will result in 000000 hex output. | Primary ADC Unipolar Bit. Set by user to enable unipolar coding, i.e., zero differential input will result in 000000 hex output. | Primary ADC Unipolar Bit. Set by user to enable unipolar coding, i.e., zero differential input will result in 000000 hex output. |
-|     2 | RN2     | Primary ADC Range Bits                                                                                                           | Primary ADC Range Bits                                                                                                           | Primary ADC Range Bits                                                                                                           | Primary ADC Range Bits                                                                                                           |
-|     1 | RN1     | Written by the user to select the Primary ADC input range as follows:                                                            | Written by the user to select the Primary ADC input range as follows:                                                            | Written by the user to select the Primary ADC input range as follows:                                                            | Written by the user to select the Primary ADC input range as follows:                                                            |
-|     0 | RN0     | RN2                                                                                                                              | RN1                                                                                                                              | RN0                                                                                                                              | Selected Primary ADC Input Range (V REF = 2.5 V)                                                                                 |
-|       |         | 0                                                                                                                                | 0                                                                                                                                | 0                                                                                                                                | ± 20mV                                                                                                                           |
-|       |         | 0                                                                                                                                | 0                                                                                                                                | 1                                                                                                                                | ± 40mV                                                                                                                           |
-|       |         | 0                                                                                                                                | 1                                                                                                                                | 0                                                                                                                                | ± 80mV                                                                                                                           |
-|       |         | 0                                                                                                                                | 1                                                                                                                                | 1                                                                                                                                | ± 160mV                                                                                                                          |
-|       |         | 1                                                                                                                                | 0                                                                                                                                | 0                                                                                                                                | ± 320mV                                                                                                                          |
-|       |         | 1                                                                                                                                | 0                                                                                                                                | 1                                                                                                                                | ± 640mV                                                                                                                          |
-|       |         | 1                                                                                                                                | 1                                                                                                                                | 0                                                                                                                                | ± 1.28 V                                                                                                                         |
-|       |         | 1                                                                                                                                | 1                                                                                                                                | 1                                                                                                                                | ± 2.56 V                                                                                                                         |
+| Bit | Name | Description | Description | Description | Description |
+| - | - | - | - | - | - |
+| 7 | - XREF0 | Reserved for Future Use Primary ADC External Reference Select Bit | Reserved for Future Use Primary ADC External Reference Select Bit | Reserved for Future Use Primary ADC External Reference Select Bit | Reserved for Future Use Primary ADC External Reference Select Bit |
+| 6 |  |  |  |  |  |
+| 5 | CH1 | Primary ADC Channel Selection Bits | Primary ADC Channel Selection Bits | Primary ADC Channel Selection Bits | Primary ADC Channel Selection Bits |
+| 4 | CH0 | Written by the user to select the differential input pairs used by the Primary ADC as follows: | Written by the user to select the differential input pairs used by the Primary ADC as follows: | Written by the user to select the differential input pairs used by the Primary ADC as follows: | Written by the user to select the differential input pairs used by the Primary ADC as follows: |
+|  |  | CH1 | CH0 | Positive | Input Negative Input |
+|  |  | 0 | 0 | AIN1 | AIN2 |
+|  |  | 0 | 1 | AIN3 | AIN4 |
+|  |  | 1 1 | 0 1 | AIN2 AIN3 | AIN2 (Internal Short) AIN2 |
+| 3 | UNI0 | Primary ADC Unipolar Bit. Set by user to enable unipolar coding, i.e., zero differential input will result in 000000 hex output. | Primary ADC Unipolar Bit. Set by user to enable unipolar coding, i.e., zero differential input will result in 000000 hex output. | Primary ADC Unipolar Bit. Set by user to enable unipolar coding, i.e., zero differential input will result in 000000 hex output. | Primary ADC Unipolar Bit. Set by user to enable unipolar coding, i.e., zero differential input will result in 000000 hex output. |
+| 2 | RN2 | Primary ADC Range Bits | Primary ADC Range Bits | Primary ADC Range Bits | Primary ADC Range Bits |
+| 1 | RN1 | Written by the user to select the Primary ADC input range as follows: | Written by the user to select the Primary ADC input range as follows: | Written by the user to select the Primary ADC input range as follows: | Written by the user to select the Primary ADC input range as follows: |
+| 0 | RN0 | RN2 | RN1 | RN0 | Selected Primary ADC Input Range (V REF = 2.5 V) |
+|  |  | 0 | 0 | 0 | ± 20mV |
+|  |  | 0 | 0 | 1 | ± 40mV |
+|  |  | 0 | 1 | 0 | ± 80mV |
+|  |  | 0 | 1 | 1 | ± 160mV |
+|  |  | 1 | 0 | 0 | ± 320mV |
+|  |  | 1 | 0 | 1 | ± 640mV |
+|  |  | 1 | 1 | 0 | ± 1.28 V |
+|  |  | 1 | 1 | 1 | ± 2.56 V |
 
 ## ADuC824
 
@@ -1056,31 +1056,31 @@ Table V. ADC0CON SFR Bit Designations
 
 Used to configure the Auxiliary ADC for channel selection, external Ref enable and unipolar or bipolar coding. It should be noted that the Auxiliary ADC only operates on a fixed input range of ± VREF.
 
-| SFR Address            | D3H   |
-|------------------------|-------|
-| Power-On Default Value | 00H   |
-| Bit Addressable        | No    |
+| SFR Address | D3H |
+| - | - |
+| Power-On Default Value | 00H |
+| Bit Addressable | No |
 
-| -   | XREF1   | ACH1   | ACH0   | UNI1   | -   | -   | -   |
-|-----|---------|--------|--------|--------|-----|-----|-----|
+| - | XREF1 | ACH1 | ACH0 | UNI1 | - | - | - |
+| - | - | - | - | - | - | - | - |
 
 ## Table VI. ADC1CON SFR Bit Designations
 
-|   Bit | Name   | Description                                                                                                                                                                                                          | Description                                                                                                                                                                                                          | Description                                                                                                                                                                                                          | Description                                                                                                                                                                                                          |
-|-------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | -      | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              |
-|     6 | XREF1  | Auxiliary ADC External Reference Bit Set by user to enable the Auxiliary ADC to use the external reference via REFIN(+)/REFIN(-). Cleared by user to enable the Auxiliary ADC to use the internal bandgap reference. | Auxiliary ADC External Reference Bit Set by user to enable the Auxiliary ADC to use the external reference via REFIN(+)/REFIN(-). Cleared by user to enable the Auxiliary ADC to use the internal bandgap reference. | Auxiliary ADC External Reference Bit Set by user to enable the Auxiliary ADC to use the external reference via REFIN(+)/REFIN(-). Cleared by user to enable the Auxiliary ADC to use the internal bandgap reference. | Auxiliary ADC External Reference Bit Set by user to enable the Auxiliary ADC to use the external reference via REFIN(+)/REFIN(-). Cleared by user to enable the Auxiliary ADC to use the internal bandgap reference. |
-|     5 | ACH1   | Auxiliary ADC Channel Selection Bits                                                                                                                                                                                 | Auxiliary ADC Channel Selection Bits                                                                                                                                                                                 | Auxiliary ADC Channel Selection Bits                                                                                                                                                                                 | Auxiliary ADC Channel Selection Bits                                                                                                                                                                                 |
-|     4 | ACH0   | Written by the user to select the single-ended input pins used to drive the Auxiliary ADC as follows:                                                                                                                | Written by the user to select the single-ended input pins used to drive the Auxiliary ADC as follows:                                                                                                                | Written by the user to select the single-ended input pins used to drive the Auxiliary ADC as follows:                                                                                                                | Written by the user to select the single-ended input pins used to drive the Auxiliary ADC as follows:                                                                                                                |
-|       |        | ACH1                                                                                                                                                                                                                 | ACH0                                                                                                                                                                                                                 | Positive Input                                                                                                                                                                                                       | Negative Input                                                                                                                                                                                                       |
-|       |        | 0                                                                                                                                                                                                                    | 0                                                                                                                                                                                                                    | AIN3                                                                                                                                                                                                                 | AGND                                                                                                                                                                                                                 |
-|       |        | 0                                                                                                                                                                                                                    | 1                                                                                                                                                                                                                    | AIN4                                                                                                                                                                                                                 | AGND                                                                                                                                                                                                                 |
-|       |        | 1                                                                                                                                                                                                                    | 0                                                                                                                                                                                                                    | Temp Sensor *                                                                                                                                                                                                        | AGND (Temp. Sensor routed to the ADC input)                                                                                                                                                                          |
-|       |        | 1                                                                                                                                                                                                                    | 1                                                                                                                                                                                                                    | AIN5                                                                                                                                                                                                                 | AGND                                                                                                                                                                                                                 |
-|     3 | UNI1   | Auxiliary ADC Unipolar Bit                                                                                                                                                                                           | Auxiliary ADC Unipolar Bit                                                                                                                                                                                           | Auxiliary ADC Unipolar Bit                                                                                                                                                                                           | Auxiliary ADC Unipolar Bit                                                                                                                                                                                           |
-|     2 | -      | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              |
-|     1 | -      | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              |
-|     0 | -      | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              | Reserved for Future Use                                                                                                                                                                                              |
+| Bit | Name | Description | Description | Description | Description |
+| - | - | - | - | - | - |
+| 7 | - | Reserved for Future Use | Reserved for Future Use | Reserved for Future Use | Reserved for Future Use |
+| 6 | XREF1 | Auxiliary ADC External Reference Bit Set by user to enable the Auxiliary ADC to use the external reference via REFIN(+)/REFIN(-). Cleared by user to enable the Auxiliary ADC to use the internal bandgap reference. | Auxiliary ADC External Reference Bit Set by user to enable the Auxiliary ADC to use the external reference via REFIN(+)/REFIN(-). Cleared by user to enable the Auxiliary ADC to use the internal bandgap reference. | Auxiliary ADC External Reference Bit Set by user to enable the Auxiliary ADC to use the external reference via REFIN(+)/REFIN(-). Cleared by user to enable the Auxiliary ADC to use the internal bandgap reference. | Auxiliary ADC External Reference Bit Set by user to enable the Auxiliary ADC to use the external reference via REFIN(+)/REFIN(-). Cleared by user to enable the Auxiliary ADC to use the internal bandgap reference. |
+| 5 | ACH1 | Auxiliary ADC Channel Selection Bits | Auxiliary ADC Channel Selection Bits | Auxiliary ADC Channel Selection Bits | Auxiliary ADC Channel Selection Bits |
+| 4 | ACH0 | Written by the user to select the single-ended input pins used to drive the Auxiliary ADC as follows: | Written by the user to select the single-ended input pins used to drive the Auxiliary ADC as follows: | Written by the user to select the single-ended input pins used to drive the Auxiliary ADC as follows: | Written by the user to select the single-ended input pins used to drive the Auxiliary ADC as follows: |
+|  |  | ACH1 | ACH0 | Positive Input | Negative Input |
+|  |  | 0 | 0 | AIN3 | AGND |
+|  |  | 0 | 1 | AIN4 | AGND |
+|  |  | 1 | 0 | Temp Sensor * | AGND (Temp. Sensor routed to the ADC input) |
+|  |  | 1 | 1 | AIN5 | AGND |
+| 3 | UNI1 | Auxiliary ADC Unipolar Bit | Auxiliary ADC Unipolar Bit | Auxiliary ADC Unipolar Bit | Auxiliary ADC Unipolar Bit |
+| 2 | - | Reserved for Future Use | Reserved for Future Use | Reserved for Future Use | Reserved for Future Use |
+| 1 | - | Reserved for Future Use | Reserved for Future Use | Reserved for Future Use | Reserved for Future Use |
+| 0 | - | Reserved for Future Use | Reserved for Future Use | Reserved for Future Use | Reserved for Future Use |
 
 ## * NOTES
 
@@ -1096,61 +1096,61 @@ The number in this register sets the decimation factor and thus the output updat
 
 <!-- formula-not-decoded -->
 
-| Where:   | f ADC =   | ADC Output Update Rate                 |
-|----------|-----------|----------------------------------------|
-| Where:   | f MOD =   | Modulator Clock Frequency = 32.768 kHz |
-| Where:   | SF =      | Decimal Value of SF Register           |
+| Where: | f ADC = | ADC Output Update Rate |
+| - | - | - |
+| Where: | f MOD = | Modulator Clock Frequency = 32.768 kHz |
+| Where: | SF = | Decimal Value of SF Register |
 
 The allowable range for SF is 0Dhex to FFhex. Examples of SF values and corresponding conversion update rate (fADC) and con- version time (tADC) are shown in Table VII, the power-on default value for the SF register is 45hex, resulting in a default ADC update rate of just under 20 Hz. Both ADC inputs are chopped to minimize offset errors, which means that the settling time for a single conversion or the time to a first conversion result in continuous conversion mode is 2 × tADC. As mentioned earlier, all calibration cycles will be carried out automatically with a maximum, i.e., FFhex, SF value to ensure optimum calibration performance. Once a calibration cycle has completed, the value in the SF register will be that programmed by user software.
 
 ## Table VII. SF SFR Bit Designations
 
-|   SF(dec) | SF(hex)   |   f ADC (Hz) |   t ADC (ms) |
-|-----------|-----------|--------------|--------------|
-|        13 | 0D        |        105.3 |         9.52 |
-|        69 | 45        |        19.79 |        50.34 |
-|       255 | FF        |         5.35 |       186.77 |
+| SF(dec) | SF(hex) | f ADC (Hz) | t ADC (ms) |
+| - | - | - | - |
+| 13 | 0D | 105.3 | 9.52 |
+| 69 | 45 | 19.79 | 50.34 |
+| 255 | FF | 5.35 | 186.77 |
 
 ## ICON (Current Sources Control Register)
 
 Used to control and configure the various excitation and burnout current source options available on-chip.
 
-| SFR Address            | D5H   |
-|------------------------|-------|
-| Power-On Default Value | 00H   |
-| Bit Addressable        | No    |
+| SFR Address | D5H |
+| - | - |
+| Power-On Default Value | 00H |
+| Bit Addressable | No |
 
-| -   | BO   | ADC1IC   | ADC0IC   | I2PIN   | I1PIN   | I2EN   | I1EN   |
-|-----|------|----------|----------|---------|---------|--------|--------|
+| - | BO | ADC1IC | ADC0IC | I2PIN | I1PIN | I2EN | I1EN |
+| - | - | - | - | - | - | - | - |
 
 ## Table VIII. ICON SFR Bit Designations
 
-|   Bit | Name    | Description                                                                                                                                                                                                                                                                                              |
-|-------|---------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | -       | Reserved for Future Use                                                                                                                                                                                                                                                                                  |
-|     6 | BO      | Burnout Current Enable Bit Set by user to enable both transducer burnout current sources in the primary ADC signal paths. Cleared by user to disable both transducer burnout current sources.                                                                                                            |
-|     5 | ADC1IC  | Auxiliary ADC Current Correction Bit Set by user to allow scaling of the Auxiliary ADC by an internal current source calibration word.                                                                                                                                                                   |
-|     4 | ADC0IC  | Primary ADC Current Correction Bit Set by user to allow scaling of the Primary ADC by an internal current source calibration word.                                                                                                                                                                       |
-|     3 | I2PIN * | Current Source-2 Pin Select Bit Set by user to enable current source-2 (200 µ A) to external pin 3 (P1.2/DAC/IEXC1).                                                                                                                                                                                     |
-|     2 | I1PIN * | Cleared by user to enable current source-2 (200 µ A) to external pin 4 (P1.3/AIN5/IEXC2). Current Source-1 Pin Select Bit Set by user to enable current source-1 (200 µ A) to external pin 4 (P1.3/AIN5/IEXC2). Cleared by user to enable current source-1 (200 µ A) to external pin 3 (P1.2/DAC/IEXC1). |
-|     1 | I2EN    | Current Source-2 Enable Bit Set by user to turn on excitation current source-2 (200 µ A). Cleared by user to turn off excitation current source-2 (200 µ A).                                                                                                                                             |
-|     0 | I1EN    | Current Source-1 Enable Bit Set by user to turn on excitation current source-1 (200 µ A). Cleared by user to turn off excitation current source-1 (200 µ A).                                                                                                                                             |
+| Bit | Name | Description |
+| - | - | - |
+| 7 | - | Reserved for Future Use |
+| 6 | BO | Burnout Current Enable Bit Set by user to enable both transducer burnout current sources in the primary ADC signal paths. Cleared by user to disable both transducer burnout current sources. |
+| 5 | ADC1IC | Auxiliary ADC Current Correction Bit Set by user to allow scaling of the Auxiliary ADC by an internal current source calibration word. |
+| 4 | ADC0IC | Primary ADC Current Correction Bit Set by user to allow scaling of the Primary ADC by an internal current source calibration word. |
+| 3 | I2PIN * | Current Source-2 Pin Select Bit Set by user to enable current source-2 (200 µ A) to external pin 3 (P1.2/DAC/IEXC1). |
+| 2 | I1PIN * | Cleared by user to enable current source-2 (200 µ A) to external pin 4 (P1.3/AIN5/IEXC2). Current Source-1 Pin Select Bit Set by user to enable current source-1 (200 µ A) to external pin 4 (P1.3/AIN5/IEXC2). Cleared by user to enable current source-1 (200 µ A) to external pin 3 (P1.2/DAC/IEXC1). |
+| 1 | I2EN | Current Source-2 Enable Bit Set by user to turn on excitation current source-2 (200 µ A). Cleared by user to turn off excitation current source-2 (200 µ A). |
+| 0 | I1EN | Current Source-1 Enable Bit Set by user to turn on excitation current source-1 (200 µ A). Cleared by user to turn off excitation current source-1 (200 µ A). |
 
 ## ADC0H/ADC0M/ADC0L (Primary ADC Conversion Result Registers)
 
 These three 8-bit registers hold the 24-bit conversion result from the Primary ADC.
 
-| SFR Address                                                                                                                                 | ADC0H                                                                                                                                       | High Data Byte                                                                                                                              | DBH                                                                                                                                         |
-|---------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-|                                                                                                                                             | ADC0M                                                                                                                                       | Middle Data Byte                                                                                                                            | DAH                                                                                                                                         |
-|                                                                                                                                             | ADC0L                                                                                                                                       | Low Data Byte                                                                                                                               | D9H                                                                                                                                         |
-| Power-On Default Value                                                                                                                      | 00H                                                                                                                                         | All Three registers                                                                                                                         |                                                                                                                                             |
-| Bit Addressable                                                                                                                             | No                                                                                                                                          | All Three registers                                                                                                                         |                                                                                                                                             |
+| SFR Address | ADC0H | High Data Byte | DBH |
+| - | - | - | - |
+|  | ADC0M | Middle Data Byte | DAH |
+|  | ADC0L | Low Data Byte | D9H |
+| Power-On Default Value | 00H | All Three registers |  |
+| Bit Addressable | No | All Three registers |  |
 | ADC1H/ADC1L (Auxiliary ADC Conversion Result Registers) These two 8-bit registers hold the 16-bit conversion result from the Auxiliary ADC. | ADC1H/ADC1L (Auxiliary ADC Conversion Result Registers) These two 8-bit registers hold the 16-bit conversion result from the Auxiliary ADC. | ADC1H/ADC1L (Auxiliary ADC Conversion Result Registers) These two 8-bit registers hold the 16-bit conversion result from the Auxiliary ADC. | ADC1H/ADC1L (Auxiliary ADC Conversion Result Registers) These two 8-bit registers hold the 16-bit conversion result from the Auxiliary ADC. |
-| SFR Address                                                                                                                                 | ADC1H                                                                                                                                       | High Data Byte                                                                                                                              | DDH                                                                                                                                         |
-|                                                                                                                                             | ADC1L                                                                                                                                       | Low Data Byte                                                                                                                               | DCH                                                                                                                                         |
-| Power-On Default Value                                                                                                                      | 00H                                                                                                                                         | Both Registers                                                                                                                              |                                                                                                                                             |
-| Bit Addressable                                                                                                                             | No                                                                                                                                          | Both Registers                                                                                                                              |                                                                                                                                             |
+| SFR Address | ADC1H | High Data Byte | DDH |
+|  | ADC1L | Low Data Byte | DCH |
+| Power-On Default Value | 00H | Both Registers |  |
+| Bit Addressable | No | Both Registers |  |
 
 ## ADuC824
 
@@ -1158,43 +1158,43 @@ These three 8-bit registers hold the 24-bit conversion result from the Primary A
 
 These three 8-bit registers hold the 24-bit offset calibration coefficient for the Primary ADC. These registers are configured at poweron with a factory default value of 800000Hex. However, these bytes will be automatically overwritten if an internal or system zero-scale calibration is initiated by the user via MD2-0 bits in the ADCMODE register.
 
-| SFR Address            | OF0H    | Primary ADC Offset Coefficient High Byte   | E3H   |
-|------------------------|---------|--------------------------------------------|-------|
-|                        | OF0M    | Primary ADC Offset Coefficient Middle Byte | E2H   |
-|                        | OF0L    | Primary ADC Offset Coefficient Low Byte    | E1H   |
-| Power-On Default Value | 800000H | OF0H, OF0M, and OF0L, Respectively         |       |
-| Bit Addressable        | No      | All Three Registers                        |       |
+| SFR Address | OF0H | Primary ADC Offset Coefficient High Byte | E3H |
+| - | - | - | - |
+|  | OF0M | Primary ADC Offset Coefficient Middle Byte | E2H |
+|  | OF0L | Primary ADC Offset Coefficient Low Byte | E1H |
+| Power-On Default Value | 800000H | OF0H, OF0M, and OF0L, Respectively |  |
+| Bit Addressable | No | All Three Registers |  |
 
 ## OF1H/OF1L (Auxiliary ADC Offset Calibration Registers * )
 
 These two 8-bit registers hold the 16-bit offset calibration coefficient for the Auxiliary ADC. These registers are configured at power-on with a factory default value of 8000Hex. However, these bytes will be automatically overwritten if an internal or system zero-scale calibration is initiated by the user via the MD2-0 bits in the ADCMODE register.
 
-| SFR Address            | OF1H   | Auxiliary ADC Offset Coefficient High Byte   | E5H   |
-|------------------------|--------|----------------------------------------------|-------|
-|                        | OF1L   | Auxiliary ADC Offset Coefficient Low Byte    | E4H   |
-| Power-On Default Value | 8000H  | OF1H and OF1L Respectively                   |       |
-| Bit Addressable        | No     | Both Registers                               |       |
+| SFR Address | OF1H | Auxiliary ADC Offset Coefficient High Byte | E5H |
+| - | - | - | - |
+|  | OF1L | Auxiliary ADC Offset Coefficient Low Byte | E4H |
+| Power-On Default Value | 8000H | OF1H and OF1L Respectively |  |
+| Bit Addressable | No | Both Registers |  |
 
 ## GN0H/GN0M/GN0L (Primary ADC Gain Calibration Registers * )
 
 These three 8-bit registers hold the 24-bit gain calibration coefficient for the Primary ADC. These registers are configured at power-on with a factory-calculated internal full-scale calibration coefficient. Every device will have an individual coefficient. However, these bytes will be automatically overwritten if an internal or system full-scale calibration is initiated by the user via MD2-0 bits in the ADCMODE register.
 
-| SFR Address            | GN0H   | Primary ADC Gain Coefficient High Byte             | EBH   |
-|------------------------|--------|----------------------------------------------------|-------|
-|                        | GN0M   | Primary ADC Gain Coefficient Middle Byte           | EAH   |
-|                        | GN0L   | Primary ADC Gain Coefficient Low Byte              | E9H   |
-| Power-On Default Value |        | Configured at factory final test, see notes above. |       |
-| Bit Addressable        | No     | All Three Registers                                |       |
+| SFR Address | GN0H | Primary ADC Gain Coefficient High Byte | EBH |
+| - | - | - | - |
+|  | GN0M | Primary ADC Gain Coefficient Middle Byte | EAH |
+|  | GN0L | Primary ADC Gain Coefficient Low Byte | E9H |
+| Power-On Default Value |  | Configured at factory final test, see notes above. |  |
+| Bit Addressable | No | All Three Registers |  |
 
 ## GN1H/GN1L (Auxiliary ADC Gain Calibration Registers * )
 
 These two 8-bit registers hold the 16-bit gain calibration coefficient for the Auxiliary ADC. These registers are configured at power-on with a factory calculated internal full-scale calibration coefficient. Every device will have an individual coefficient. However, these bytes will be automatically overwritten if an internal or system full-scale calibration is initiated by the user via MD2-0 bits in the ADCMODE register.
 
-| SFR Address            | GN1H   | Auxiliary ADC Gain Coefficient High Byte           | EDH   |
-|------------------------|--------|----------------------------------------------------|-------|
-|                        | GN1L   | Auxiliary ADC Gain Coefficient Low Byte            | ECH   |
-| Power-On Default Value |        | Configured at factory final test, see notes above. |       |
-| Bit Addressable        | No     | Both Registers                                     |       |
+| SFR Address | GN1H | Auxiliary ADC Gain Coefficient High Byte | EDH |
+| - | - | - | - |
+|  | GN1L | Auxiliary ADC Gain Coefficient Low Byte | ECH |
+| Power-On Default Value |  | Configured at factory final test, see notes above. |  |
+| Bit Addressable | No | Both Registers |  |
 
 ## PRIMARY AND AUXILIARY ADC CIRCUIT DESCRIPTION Overview
 
@@ -1234,12 +1234,12 @@ Tables IX, X, and XI below show the output rms noise in µ V and output peak-to-
 
 ## Typical Output RMS Noise vs. Input Range and Update Rate; Output RMS Noise in 𝛍 V
 
-| SF   | Data Update   | Input Range   | Input Range   | Input Range   | Input Range   | Input Range   | Input Range   | Input Range   | Input Range   |
-|------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|
-| Word | Rate (Hz)     | ± 20mV        | ± 40mV        | ± 80mV        | ± 160mV       | ± 320mV       | ± 640mV       | ± 1.28 V      | ± 2.56 V      |
-| 13   | 105.3         | 1.50          | 1.50          | 1.60          | 1.75          | 3.50          | 4.50          | 6.70          | 11.75         |
-| 69   | 19.79         | 0.60          | 0.65          | 0.65          | 0.65          | 0.65          | 0.95          | 1.40          | 2.30          |
-| 255  | 5.35          | 0.35          | 0.35          | 0.37          | 0.37          | 0.37          | 0.51          | 0.82          | 1.25          |
+| SF | Data Update | Input Range | Input Range | Input Range | Input Range | Input Range | Input Range | Input Range | Input Range |
+| - | - | - | - | - | - | - | - | - | - |
+| Word | Rate (Hz) | ± 20mV | ± 40mV | ± 80mV | ± 160mV | ± 320mV | ± 640mV | ± 1.28 V | ± 2.56 V |
+| 13 | 105.3 | 1.50 | 1.50 | 1.60 | 1.75 | 3.50 | 4.50 | 6.70 | 11.75 |
+| 69 | 19.79 | 0.60 | 0.65 | 0.65 | 0.65 | 0.65 | 0.95 | 1.40 | 2.30 |
+| 255 | 5.35 | 0.35 | 0.35 | 0.37 | 0.37 | 0.37 | 0.51 | 0.82 | 1.25 |
 
 ## Table X. Primary ADC, Peak-to-Peak Resolution (Bits)
 
@@ -1247,20 +1247,20 @@ Tables IX, X, and XI below show the output rms noise in µ V and output peak-to-
 
 Table XI. Auxiliary ADC
 
-| SF   | Data Update   | Input Range   | Input Range   | Input Range   | Input Range   | Input Range   | Input Range   | Input Range   | Input Range   |
-|------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|---------------|
-| Word | Rate (Hz)     | ± 20mV        | ± 40mV        | ± 80mV        | ± 160mV       | ± 320mV       | ± 640mV       | ± 1.28 V      | ± 2.56 V      |
-| 13   | 105.3         | 12            | 13            | 14            | 15            | 15            | 15.5          | 16            | 16            |
-| 69   | 19.79         | 13            | 14            | 15            | 16            | 17            | 17.5          | 18            | 18.5          |
-| 255  | 5.35          | 14            | 15            | 16            | 17            | 18            | 18.5          | 18.8          | 19.2          |
+| SF | Data Update | Input Range | Input Range | Input Range | Input Range | Input Range | Input Range | Input Range | Input Range |
+| - | - | - | - | - | - | - | - | - | - |
+| Word | Rate (Hz) | ± 20mV | ± 40mV | ± 80mV | ± 160mV | ± 320mV | ± 640mV | ± 1.28 V | ± 2.56 V |
+| 13 | 105.3 | 12 | 13 | 14 | 15 | 15 | 15.5 | 16 | 16 |
+| 69 | 19.79 | 13 | 14 | 15 | 16 | 17 | 17.5 | 18 | 18.5 |
+| 255 | 5.35 | 14 | 15 | 16 | 17 | 18 | 18.5 | 18.8 | 19.2 |
 
 ## Typical Output RMS Noise vs. Update Rate * Output RMS Noise in 𝛍 V
 
-|   SF Word |   Data Update Rate (Hz) |   Input Range 2.5 V |
-|-----------|-------------------------|---------------------|
-|        13 |                   105.3 |               10.75 |
-|        69 |                   19.79 |                2.00 |
-|       255 |                    5.35 |                1.15 |
+| SF Word | Data Update Rate (Hz) | Input Range 2.5 V |
+| - | - | - |
+| 13 | 105.3 | 10.75 |
+| 69 | 19.79 | 2.00 |
+| 255 | 5.35 | 1.15 |
 
 * ADC converting in bipolar mode.
 
@@ -1274,11 +1274,11 @@ Two input multiplexers switch the selected input channel to the on-chip buffer a
 
 ## Peak-to-Peak Resolution vs. Update Rate 1 Peak-to-Peak Resolution in Bits
 
-|   SF Word |   Data Update Rate (Hz) | Input Range 2.5 V   |
-|-----------|-------------------------|---------------------|
-|        13 |                   105.3 | 16 2                |
-|        69 |                   19.79 | 16                  |
-|       255 |                    5.35 | 16                  |
+| SF Word | Data Update Rate (Hz) | Input Range 2.5 V |
+| - | - | - |
+| 13 | 105.3 | 16 2 |
+| 69 | 19.79 | 16 |
+| 255 | 5.35 | 16 |
 
 NOTES
 
@@ -1498,18 +1498,18 @@ Figure 29. Flash/EE Memory Parallel Programming
 
 ## Table XII. Flash/EE Memory Parallel Programming Modes
 
-|                 | Port 3 Pins     | Port 3 Pins     | Port 3 Pins     | Port 3 Pins     | Port 3 Pins     | Port 3 Pins     | Programming                                      |
-|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|-----------------|--------------------------------------------------|
-| 0.7             | 0.6             | 0.5             | 0.4             | 0.3             | 0.2             | 0.1             | Mode                                             |
-| X               | X               | X               | X               | 0               | 0               | 0               | Erase Flash/EE Program, Data, and Security Modes |
-| X               | X               | X               | X               | 0               | 0               | 1               | Read Device Signature/ID                         |
-| X               | X               | X               | 1               | 0               | 1               | 0               | Program Code Byte                                |
-| X               | X               | X               | 0               | 0               | 1               | 0               | Program Data Byte                                |
-| X               | X               | X               | 1               | 0               | 1               | 1               | Read Code Byte                                   |
-| X               | X               | X               | 0               | 0               | 1               | 1               | Read Data Byte                                   |
-| X               | X               | X               | X               | 1               | 0               | 0               | Program Security Modes                           |
-| X               | X               | X               | X               | 1               | 0               | 1               | Read/Verify Security Modes                       |
-| All other codes | All other codes | All other codes | All other codes | All other codes | All other codes | All other codes | Redundant                                        |
+|  | Port 3 Pins | Port 3 Pins | Port 3 Pins | Port 3 Pins | Port 3 Pins | Port 3 Pins | Programming |
+| - | - | - | - | - | - | - | - |
+| 0.7 | 0.6 | 0.5 | 0.4 | 0.3 | 0.2 | 0.1 | Mode |
+| X | X | X | X | 0 | 0 | 0 | Erase Flash/EE Program, Data, and Security Modes |
+| X | X | X | X | 0 | 0 | 1 | Read Device Signature/ID |
+| X | X | X | 1 | 0 | 1 | 0 | Program Code Byte |
+| X | X | X | 0 | 0 | 1 | 0 | Program Data Byte |
+| X | X | X | 1 | 0 | 1 | 1 | Read Code Byte |
+| X | X | X | 0 | 0 | 1 | 1 | Read Data Byte |
+| X | X | X | X | 1 | 0 | 0 | Program Security Modes |
+| X | X | X | X | 1 | 0 | 1 | Read/Verify Security Modes |
+| All other codes | All other codes | All other codes | All other codes | All other codes | All other codes | All other codes | Redundant |
 
 ## Flash/EE Program Memory Security
 
@@ -1537,16 +1537,16 @@ Figure 30. Flash/EE Data Memory Configuration
 
 <!-- image -->
 
-| BYTE 1   | BYTE 2   | BYTE 3   | BYTE 4   |
-|----------|----------|----------|----------|
-| BYTE 1   | BYTE 2   | BYTE 3   | BYTE 4   |
+| BYTE 1 | BYTE 2 | BYTE 3 | BYTE 4 |
+| - | - | - | - |
+| BYTE 1 | BYTE 2 | BYTE 3 | BYTE 4 |
 
 As with other ADuC824 user-peripheral circuits, the interface to this memory space is via a group of registers mapped in the SFR space. A group of four data registers (EDATA1-4) are used to hold 4-byte page data just accessed. EADRL is used to hold the 8-bit address of the page to be accessed. Finally, ECON is an 8-bit control register that may be written with one of five Flash/EE memory access commands to trigger various read, write, erase, and verify functions. These registers can be summarized as follows:
 
-| ECON:      | SFR Address: Function: Default:   | B9H Controls access to 640 Bytes Flash/EE Data Space. 00H                                                              |
-|------------|-----------------------------------|------------------------------------------------------------------------------------------------------------------------|
-| EADRL:     | SFR Address: Function: Default:   | C6H Holds the Flash/EE Data Page Address. (640 Bytes => 160 Page Addresses.) 00H                                       |
-| EDATA 1-4: | SFR Address: Function: Default:   | BCH to BFH respectively Holds Flash/EE Data memory page write or page read data bytes. EDATA1-2 -> 00H EDATA3-4 -> 00H |
+| ECON: | SFR Address: Function: Default: | B9H Controls access to 640 Bytes Flash/EE Data Space. 00H |
+| - | - | - |
+| EADRL: | SFR Address: Function: Default: | C6H Holds the Flash/EE Data Page Address. (640 Bytes => 160 Page Addresses.) 00H |
+| EDATA 1-4: | SFR Address: Function: Default: | BCH to BFH respectively Holds Flash/EE Data memory page write or page read data bytes. EDATA1-2 -> 00H EDATA3-4 -> 00H |
 
 A block diagram of the SFR interface to the Flash/EE Data Memory array is shown in Figure 31.
 
@@ -1562,15 +1562,15 @@ This SFR acts as a command interpreter and may be written with one of five comma
 
 Table XIII. ECON-Flash/EE Memory Control Register Command Modes
 
-| Command Byte   | Command Mode                                                                                                                                                                                                                                                                        |
-|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 01H            | READ COMMAND Results in four bytes being read into                                                                                                                                                                                                                                  |
-| 02H            | EDATA1-4 from memory page address contained in EADRL. PROGRAM COMMAND Results in four bytes (EDATA1-4) being written to memory page address in EADRL. This write command assumes the designated 'write' page has                                                                    |
-| 03H            | been pre-erased. RESERVED FOR INTERNAL USE 03H should not be written to the ECON SFR.                                                                                                                                                                                               |
-| 04H            | VERIFY COMMAND Allows the user to verify if data in EDATA1-4 is contained in page address designated by EADRL. A subsequent read of the ECON SFR will result in a 'zero' being read if the verification is valid; a nonzero value will be read to indicate an invalid verification. |
-| 05H            | ERASE COMMAND Results in an erase of the 4-byte page designated in EADRL.                                                                                                                                                                                                           |
-| 06H            | ERASE-ALL COMMAND Results in erase of the full Flash/EE Data memory 160-page (640 bytes) array.                                                                                                                                                                                     |
-| 07H to FFH     | RESERVED COMMANDS Commands reserved for future use.                                                                                                                                                                                                                                 |
+| Command Byte | Command Mode |
+| - | - |
+| 01H | READ COMMAND Results in four bytes being read into |
+| 02H | EDATA1-4 from memory page address contained in EADRL. PROGRAM COMMAND Results in four bytes (EDATA1-4) being written to memory page address in EADRL. This write command assumes the designated 'write' page has |
+| 03H | been pre-erased. RESERVED FOR INTERNAL USE 03H should not be written to the ECON SFR. |
+| 04H | VERIFY COMMAND Allows the user to verify if data in EDATA1-4 is contained in page address designated by EADRL. A subsequent read of the ECON SFR will result in a 'zero' being read if the verification is valid; a nonzero value will be read to indicate an invalid verification. |
+| 05H | ERASE COMMAND Results in an erase of the 4-byte page designated in EADRL. |
+| 06H | ERASE-ALL COMMAND Results in erase of the full Flash/EE Data memory 160-page (640 bytes) array. |
+| 07H to FFH | RESERVED COMMANDS Commands reserved for future use. |
 
 ## Flash/EE Memory Timing
 
@@ -1654,21 +1654,21 @@ Bit Addressable
 
 No
 
-| -   | -   | -   | DACPIN   | DAC8   | DACRN   | DACCLR   | DACEN   |
-|-----|-----|-----|----------|--------|---------|----------|---------|
+| - | - | - | DACPIN | DAC8 | DACRN | DACCLR | DACEN |
+| - | - | - | - | - | - | - | - |
 
 ## Table XVI. DACCON SFR Bit Designations
 
-|   Bit | Name   | Description                                                                                                                                                                                                                                                 |
-|-------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | -      | Reserved for Future Use                                                                                                                                                                                                                                     |
-|     6 | -      | Reserved for Future Use                                                                                                                                                                                                                                     |
-|     5 | -      | Reserved for Future Use                                                                                                                                                                                                                                     |
-|     4 | DACPIN | DAC Output Pin Select Set by user to direct the DAC output to Pin 12 (P1.7/AIN4/DAC). Cleared by user to direct the DAC output to Pin 3 (P1.2/DAC/IEXC1).                                                                                                   |
-|     3 | DAC8   | DAC 8-Bit Mode Bit Set by user to enable 8-bit DAC operation. In this mode the 8-bits in DACL SFR are routed to the 8 MSBs of the DAC and the 4 LSBs of the DAC are set to zero. Cleared by user to operate the DAC in its normal 12-bit mode of operation. |
-|     2 | DACRN  | DAC Output Range Bit Set by user to configure DAC range of 0 -AV DD . Cleared by user to configure DAC range 0 - 2.5 V.                                                                                                                                     |
-|     1 | DACCLR | DAC Clear Bit Set to '1' by user to enable normal DAC operation. Cleared to '0' by used to reset DAC data registers DAC1/H to zero.                                                                                                                         |
-|     0 | DACEN  | DAC Enable Bit Set to '1' by user to enable normal DAC operation. Cleared to '0' by used to power-down the DAC.                                                                                                                                             |
+| Bit | Name | Description |
+| - | - | - |
+| 7 | - | Reserved for Future Use |
+| 6 | - | Reserved for Future Use |
+| 5 | - | Reserved for Future Use |
+| 4 | DACPIN | DAC Output Pin Select Set by user to direct the DAC output to Pin 12 (P1.7/AIN4/DAC). Cleared by user to direct the DAC output to Pin 3 (P1.2/DAC/IEXC1). |
+| 3 | DAC8 | DAC 8-Bit Mode Bit Set by user to enable 8-bit DAC operation. In this mode the 8-bits in DACL SFR are routed to the 8 MSBs of the DAC and the 4 LSBs of the DAC are set to zero. Cleared by user to operate the DAC in its normal 12-bit mode of operation. |
+| 2 | DACRN | DAC Output Range Bit Set by user to configure DAC range of 0 -AV DD . Cleared by user to configure DAC range 0 - 2.5 V. |
+| 1 | DACCLR | DAC Clear Bit Set to '1' by user to enable normal DAC operation. Cleared to '0' by used to reset DAC data registers DAC1/H to zero. |
+| 0 | DACEN | DAC Enable Bit Set to '1' by user to enable normal DAC operation. Cleared to '0' by used to power-down the DAC. |
 
 ## DACH/L
 
@@ -1706,33 +1706,33 @@ The 12-bit DAC data should be written into DACH/L right-justified such that DACL
 
 The ADuC824 is intended for use with a 32.768 kHz watch crystal. A PLL locks onto a multiple (384) of this to provide a stable 12.582912 MHz clock for the system. The core can operate at this frequency or at binary submultiples of it to allow power saving in cases where maximum core performance is not required. The default core clock is the PLL clock divided by 8 or 1.572864 MHz. The ADC clocks are also derived from the PLL clock, with the modulator rate being the same as the crystal oscillator frequency. The above choice of frequencies ensures that the modulators and the core will be synchronous, regardless of the core clock rate. The PLL control register is PLLCON.
 
-| PLLCON                 | PLL Control Register   |
-|------------------------|------------------------|
-| SFR Address            | D7H                    |
-| Power-On Default Value | 03H                    |
-| Bit Addressable        | No                     |
+| PLLCON | PLL Control Register |
+| - | - |
+| SFR Address | D7H |
+| Power-On Default Value | 03H |
+| Bit Addressable | No |
 
-| OSC_PD   | LOCK   | -   | LTEA   | FINT   | CD2   | CD1   | CD0   |
-|----------|--------|-----|--------|--------|-------|-------|-------|
+| OSC_PD | LOCK | - | LTEA | FINT | CD2 | CD1 | CD0 |
+| - | - | - | - | - | - | - | - |
 
 Table XV. PLLCON SFR Bit Designations
 
-| Bit   | Name               | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Description                                                                                                                                                                                                                                                                                                                    | Description                                                                                                                                                                                                                                                                                                                    |
-|-------|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 7 4   | OSC_PD LOCK - LTEA | Oscillator Power-down Bit Set by user to halt the 32 kHz oscillator in power-down mode. Cleared by user to enable the 32 kHz oscillator in power-down mode. This feature allows the TIC to continue counting even in power-down mode. PLL Lock Bit This is a read only bit. Set automatically at power-on to indicate the PLL loop is correctly tracking the crystal clock. If external crystal becomes subsequently disconnected the PLL will rail and the core will halt. Cleared automatically at power-on to indicate the PLL is not correctly tracking the crystal This may be the absence of a crystal clock or the PLL be 12.58MHz 20%. | due to output can                                                                                                                                                                                                                                                                                                              | an external crystal at power-on. In this                                                                                                                                                                                                                                                                                       |
-| 6     |                    | the clock.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | the clock.                                                                                                                                                                                                                                                                                                                     | the clock.                                                                                                                                                                                                                                                                                                                     |
-| 5     |                    | ± Reserved for future use; should be written with '0.'                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         | ± Reserved for future use; should be written with '0.'                                                                                                                                                                                                                                                                         | ± Reserved for future use; should be written with '0.'                                                                                                                                                                                                                                                                         |
-|       |                    | Reading this bit returns the state of the external EA pin latched at reset or power-on.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Reading this bit returns the state of the external EA pin latched at reset or power-on.                                                                                                                                                                                                                                        | Reading this bit returns the state of the external EA pin latched at reset or power-on.                                                                                                                                                                                                                                        |
-| 3     | FINT               | Fast Interrupt Response Bit Set by user enabling the response to any interrupt to be executed at the fastest core clock frequency, regardless of the configuration of the CD2-0 bits (see below). Once user code has returned from an interrupt, the core resumes code execution at the core clock selected by the CD2-0 bits.                                                                                                                                                                                                                                                                                                                 | Fast Interrupt Response Bit Set by user enabling the response to any interrupt to be executed at the fastest core clock frequency, regardless of the configuration of the CD2-0 bits (see below). Once user code has returned from an interrupt, the core resumes code execution at the core clock selected by the CD2-0 bits. | Fast Interrupt Response Bit Set by user enabling the response to any interrupt to be executed at the fastest core clock frequency, regardless of the configuration of the CD2-0 bits (see below). Once user code has returned from an interrupt, the core resumes code execution at the core clock selected by the CD2-0 bits. |
-| 2     | CD2                | CPU (Core Clock) Divider Bits                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | CPU (Core Clock) Divider Bits                                                                                                                                                                                                                                                                                                  | CPU (Core Clock) Divider Bits                                                                                                                                                                                                                                                                                                  |
-| 1     | CD1 CD0            | This number determines the frequency at which the microcontroller core will CD2 CD0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | CD1                                                                                                                                                                                                                                                                                                                            | operate. Core Clock Frequency (MHz)                                                                                                                                                                                                                                                                                            |
-| 0     |                    | 0 0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | 0                                                                                                                                                                                                                                                                                                                              | 12.582912                                                                                                                                                                                                                                                                                                                      |
-|       |                    | 0 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | 0                                                                                                                                                                                                                                                                                                                              | 6.291456                                                                                                                                                                                                                                                                                                                       |
-|       |                    | 0 0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | 1                                                                                                                                                                                                                                                                                                                              | 3.145728                                                                                                                                                                                                                                                                                                                       |
-|       |                    | 0 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | 1                                                                                                                                                                                                                                                                                                                              | 1.572864 (Default Core Clock Frequency)                                                                                                                                                                                                                                                                                        |
-|       |                    | 1 0                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | 0                                                                                                                                                                                                                                                                                                                              | 0.786432                                                                                                                                                                                                                                                                                                                       |
-|       |                    | 1 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | 0                                                                                                                                                                                                                                                                                                                              | 0.393216                                                                                                                                                                                                                                                                                                                       |
-|       |                    | 1 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | 1                                                                                                                                                                                                                                                                                                                              | 0.098304                                                                                                                                                                                                                                                                                                                       |
+| Bit | Name | Description | Description | Description |
+| - | - | - | - | - |
+| 7 4 | OSC_PD LOCK - LTEA | Oscillator Power-down Bit Set by user to halt the 32 kHz oscillator in power-down mode. Cleared by user to enable the 32 kHz oscillator in power-down mode. This feature allows the TIC to continue counting even in power-down mode. PLL Lock Bit This is a read only bit. Set automatically at power-on to indicate the PLL loop is correctly tracking the crystal clock. If external crystal becomes subsequently disconnected the PLL will rail and the core will halt. Cleared automatically at power-on to indicate the PLL is not correctly tracking the crystal This may be the absence of a crystal clock or the PLL be 12.58MHz 20%. | due to output can | an external crystal at power-on. In this |
+| 6 |  | the clock. | the clock. | the clock. |
+| 5 |  | ± Reserved for future use; should be written with '0.' | ± Reserved for future use; should be written with '0.' | ± Reserved for future use; should be written with '0.' |
+|  |  | Reading this bit returns the state of the external EA pin latched at reset or power-on. | Reading this bit returns the state of the external EA pin latched at reset or power-on. | Reading this bit returns the state of the external EA pin latched at reset or power-on. |
+| 3 | FINT | Fast Interrupt Response Bit Set by user enabling the response to any interrupt to be executed at the fastest core clock frequency, regardless of the configuration of the CD2-0 bits (see below). Once user code has returned from an interrupt, the core resumes code execution at the core clock selected by the CD2-0 bits. | Fast Interrupt Response Bit Set by user enabling the response to any interrupt to be executed at the fastest core clock frequency, regardless of the configuration of the CD2-0 bits (see below). Once user code has returned from an interrupt, the core resumes code execution at the core clock selected by the CD2-0 bits. | Fast Interrupt Response Bit Set by user enabling the response to any interrupt to be executed at the fastest core clock frequency, regardless of the configuration of the CD2-0 bits (see below). Once user code has returned from an interrupt, the core resumes code execution at the core clock selected by the CD2-0 bits. |
+| 2 | CD2 | CPU (Core Clock) Divider Bits | CPU (Core Clock) Divider Bits | CPU (Core Clock) Divider Bits |
+| 1 | CD1 CD0 | This number determines the frequency at which the microcontroller core will CD2 CD0 | CD1 | operate. Core Clock Frequency (MHz) |
+| 0 |  | 0 0 | 0 | 12.582912 |
+|  |  | 0 1 | 0 | 6.291456 |
+|  |  | 0 0 | 1 | 3.145728 |
+|  |  | 0 1 | 1 | 1.572864 (Default Core Clock Frequency) |
+|  |  | 1 0 | 0 | 0.786432 |
+|  |  | 1 1 | 0 | 0.393216 |
+|  |  | 1 1 | 1 | 0.098304 |
 
 ## TIME INTERVAL COUNTER (TIC)
 
@@ -1766,13 +1766,13 @@ Bit Addressable
 
 No
 
-| -   | -   | ITS1   | ITS0   | STI   | TII   | TIEN   | ICEN   |
-|-----|-----|--------|--------|-------|-------|--------|--------|
+| - | - | ITS1 | ITS0 | STI | TII | TIEN | ICEN |
+| - | - | - | - | - | - | - | - |
 
 ## Table XVI. TIMECON SFR Bit Designations
 
-| Bit   | Name     | Description                                                                                                                                                   |
-|-------|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Bit | Name | Description |
+| - | - | - |
 | 7 6 5 | - - ITS1 | Reserved for Future Use Reserved for Future Use. For future product code compatibility this bit should be written as a '1.' Interval Timebase Selection Bits. |
 
 ## INTVAL
@@ -1899,32 +1899,32 @@ Bit Addressable
 
 Yes
 
-| PRE3   | PRE2   | PRE1   | PRE0   | WDIR   | WDS   | WDE   | WDWR   |
-|--------|--------|--------|--------|--------|-------|-------|--------|
+| PRE3 | PRE2 | PRE1 | PRE0 | WDIR | WDS | WDE | WDWR |
+| - | - | - | - | - | - | - | - |
 
 ## Table XVII. WDCON SFR Bit Designations
 
-| Bit   | Name      | Description                                                                                                                                                                                                                                                                                                                                                                                                               | Description                                                                                                                                                                                                                                                                                                                                                                                                               | Description                                                                                                                                                                                                                                                                                                                                                                                                               | Description                                                                                                                                                                                                                                                                                                                                                                                                               | Description                                                                                                                                                                                                                                                                                                                                                                                                               |
-|-------|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 7     | PRE3 PRE2 | Watchdog Timer Prescale Bits                                                                                                                                                                                                                                                                                                                                                                                              | Watchdog Timer Prescale Bits                                                                                                                                                                                                                                                                                                                                                                                              | Watchdog Timer Prescale Bits                                                                                                                                                                                                                                                                                                                                                                                              | Watchdog Timer Prescale Bits                                                                                                                                                                                                                                                                                                                                                                                              | Watchdog Timer Prescale Bits                                                                                                                                                                                                                                                                                                                                                                                              |
-| 6     |           | The Watchdog timeout period is given by the equation: t WD = (2 PRE × (2 9 /f PLL ))                                                                                                                                                                                                                                                                                                                                      | The Watchdog timeout period is given by the equation: t WD = (2 PRE × (2 9 /f PLL ))                                                                                                                                                                                                                                                                                                                                      | The Watchdog timeout period is given by the equation: t WD = (2 PRE × (2 9 /f PLL ))                                                                                                                                                                                                                                                                                                                                      | The Watchdog timeout period is given by the equation: t WD = (2 PRE × (2 9 /f PLL ))                                                                                                                                                                                                                                                                                                                                      | The Watchdog timeout period is given by the equation: t WD = (2 PRE × (2 9 /f PLL ))                                                                                                                                                                                                                                                                                                                                      |
-| 5 4   | PRE1 PRE0 | (0 ≤ PRE PRE3                                                                                                                                                                                                                                                                                                                                                                                                             | ≤ 7; f PLL PRE2                                                                                                                                                                                                                                                                                                                                                                                                           | = 32.768 kHz) PRE1                                                                                                                                                                                                                                                                                                                                                                                                        | PRE0Timout Period (ms)                                                                                                                                                                                                                                                                                                                                                                                                    | Action                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|       |           | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 0 15.6                                                                                                                                                                                                                                                                                                                                                                                                                    | Reset or Interrupt                                                                                                                                                                                                                                                                                                                                                                                                        |
-|       |           | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 1 31.2                                                                                                                                                                                                                                                                                                                                                                                                                    | Reset or Interrupt                                                                                                                                                                                                                                                                                                                                                                                                        |
-|       |           | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 1                                                                                                                                                                                                                                                                                                                                                                                                                         | 0 62.5                                                                                                                                                                                                                                                                                                                                                                                                                    | Reset or Interrupt                                                                                                                                                                                                                                                                                                                                                                                                        |
-|       |           | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 1                                                                                                                                                                                                                                                                                                                                                                                                                         | 1 125                                                                                                                                                                                                                                                                                                                                                                                                                     | Reset or Interrupt                                                                                                                                                                                                                                                                                                                                                                                                        |
-|       |           | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 1                                                                                                                                                                                                                                                                                                                                                                                                                         | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 0 250                                                                                                                                                                                                                                                                                                                                                                                                                     | Reset or Interrupt                                                                                                                                                                                                                                                                                                                                                                                                        |
-|       |           | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 1                                                                                                                                                                                                                                                                                                                                                                                                                         | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 1 500                                                                                                                                                                                                                                                                                                                                                                                                                     | Reset or Interrupt                                                                                                                                                                                                                                                                                                                                                                                                        |
-|       |           | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 1                                                                                                                                                                                                                                                                                                                                                                                                                         | 1                                                                                                                                                                                                                                                                                                                                                                                                                         | 0 1000                                                                                                                                                                                                                                                                                                                                                                                                                    | Reset or Interrupt                                                                                                                                                                                                                                                                                                                                                                                                        |
-|       |           | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 1                                                                                                                                                                                                                                                                                                                                                                                                                         | 1                                                                                                                                                                                                                                                                                                                                                                                                                         | 1 2000                                                                                                                                                                                                                                                                                                                                                                                                                    | Reset or Interrupt                                                                                                                                                                                                                                                                                                                                                                                                        |
-|       |           |                                                                                                                                                                                                                                                                                                                                                                                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                           | 0                                                                                                                                                                                                                                                                                                                                                                                                                         | 0 0.0                                                                                                                                                                                                                                                                                                                                                                                                                     | Immediate Reset                                                                                                                                                                                                                                                                                                                                                                                                           |
-|       |           | 1                                                                                                                                                                                                                                                                                                                                                                                                                         | 0                                                                                                                                                                                                                                                                                                                                                                                                                         |                                                                                                                                                                                                                                                                                                                                                                                                                           |                                                                                                                                                                                                                                                                                                                                                                                                                           | Reserved                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| 3     | WDIR      | PRE3-0 > 1001 Watchdog Interrupt Response Enable Bit If this bit is set by the user, the watchdog will generate an interrupt response instead of a system reset when the watchdog timeout period has expired. This interrupt is not disabled by the CLR                                                                                                                                                                   | PRE3-0 > 1001 Watchdog Interrupt Response Enable Bit If this bit is set by the user, the watchdog will generate an interrupt response instead of a system reset when the watchdog timeout period has expired. This interrupt is not disabled by the CLR                                                                                                                                                                   | PRE3-0 > 1001 Watchdog Interrupt Response Enable Bit If this bit is set by the user, the watchdog will generate an interrupt response instead of a system reset when the watchdog timeout period has expired. This interrupt is not disabled by the CLR                                                                                                                                                                   | PRE3-0 > 1001 Watchdog Interrupt Response Enable Bit If this bit is set by the user, the watchdog will generate an interrupt response instead of a system reset when the watchdog timeout period has expired. This interrupt is not disabled by the CLR                                                                                                                                                                   | PRE3-0 > 1001 Watchdog Interrupt Response Enable Bit If this bit is set by the user, the watchdog will generate an interrupt response instead of a system reset when the watchdog timeout period has expired. This interrupt is not disabled by the CLR                                                                                                                                                                   |
-| 2     | WDS       | System section.) Watchdog Status Bit Set by the Watchdog Controller to indicate that a watchdog timeout has occurred.                                                                                                                                                                                                                                                                                                     | System section.) Watchdog Status Bit Set by the Watchdog Controller to indicate that a watchdog timeout has occurred.                                                                                                                                                                                                                                                                                                     | System section.) Watchdog Status Bit Set by the Watchdog Controller to indicate that a watchdog timeout has occurred.                                                                                                                                                                                                                                                                                                     | System section.) Watchdog Status Bit Set by the Watchdog Controller to indicate that a watchdog timeout has occurred.                                                                                                                                                                                                                                                                                                     | System section.) Watchdog Status Bit Set by the Watchdog Controller to indicate that a watchdog timeout has occurred.                                                                                                                                                                                                                                                                                                     |
-| 1     | WDE       | Cleared by writing a '0' or by an external hardware reset. It is not cleared by a watchdog reset. Watchdog Enable Bit Set by user to enable the watchdog and clear its counters. If this bit is not set by the user within the watchdog timeout period, the watchdog will generate a reset or interrupt, depending onWDIR. Cleared under the following conditions, User writes '0,' Watchdog Reset (WDIR = '0'); Hardware | Cleared by writing a '0' or by an external hardware reset. It is not cleared by a watchdog reset. Watchdog Enable Bit Set by user to enable the watchdog and clear its counters. If this bit is not set by the user within the watchdog timeout period, the watchdog will generate a reset or interrupt, depending onWDIR. Cleared under the following conditions, User writes '0,' Watchdog Reset (WDIR = '0'); Hardware | Cleared by writing a '0' or by an external hardware reset. It is not cleared by a watchdog reset. Watchdog Enable Bit Set by user to enable the watchdog and clear its counters. If this bit is not set by the user within the watchdog timeout period, the watchdog will generate a reset or interrupt, depending onWDIR. Cleared under the following conditions, User writes '0,' Watchdog Reset (WDIR = '0'); Hardware | Cleared by writing a '0' or by an external hardware reset. It is not cleared by a watchdog reset. Watchdog Enable Bit Set by user to enable the watchdog and clear its counters. If this bit is not set by the user within the watchdog timeout period, the watchdog will generate a reset or interrupt, depending onWDIR. Cleared under the following conditions, User writes '0,' Watchdog Reset (WDIR = '0'); Hardware | Cleared by writing a '0' or by an external hardware reset. It is not cleared by a watchdog reset. Watchdog Enable Bit Set by user to enable the watchdog and clear its counters. If this bit is not set by the user within the watchdog timeout period, the watchdog will generate a reset or interrupt, depending onWDIR. Cleared under the following conditions, User writes '0,' Watchdog Reset (WDIR = '0'); Hardware |
-| 0     | WDWR      | Reset; PSM Interrupt. Watchdog Write Enable Bit To write data into the WDCONSFRinvolves a double instruction sequence. The WDWRbitmust be set and the very next instruction must be a write instruction to the WDCON SFR.                                                                                                                                                                                                 | Reset; PSM Interrupt. Watchdog Write Enable Bit To write data into the WDCONSFRinvolves a double instruction sequence. The WDWRbitmust be set and the very next instruction must be a write instruction to the WDCON SFR.                                                                                                                                                                                                 | Reset; PSM Interrupt. Watchdog Write Enable Bit To write data into the WDCONSFRinvolves a double instruction sequence. The WDWRbitmust be set and the very next instruction must be a write instruction to the WDCON SFR.                                                                                                                                                                                                 | Reset; PSM Interrupt. Watchdog Write Enable Bit To write data into the WDCONSFRinvolves a double instruction sequence. The WDWRbitmust be set and the very next instruction must be a write instruction to the WDCON SFR.                                                                                                                                                                                                 | Reset; PSM Interrupt. Watchdog Write Enable Bit To write data into the WDCONSFRinvolves a double instruction sequence. The WDWRbitmust be set and the very next instruction must be a write instruction to the WDCON SFR.                                                                                                                                                                                                 |
-|       |           | e.g.,                                                                                                                                                                                                                                                                                                                                                                                                                     | CLR                                                                                                                                                                                                                                                                                                                                                                                                                       | EA                                                                                                                                                                                                                                                                                                                                                                                                                        | ; to                                                                                                                                                                                                                                                                                                                                                                                                                      | disable interrupts while writing WDT                                                                                                                                                                                                                                                                                                                                                                                      |
-|       |           |                                                                                                                                                                                                                                                                                                                                                                                                                           | SETB MOV SET B                                                                                                                                                                                                                                                                                                                                                                                                            | WDWR WDCON, #72h EA                                                                                                                                                                                                                                                                                                                                                                                                       | ; ; ;                                                                                                                                                                                                                                                                                                                                                                                                                     | allow write to WDCON enable WDT for 2.0s timeout enable interrupts again (if rqd)                                                                                                                                                                                                                                                                                                                                         |
+| Bit | Name | Description | Description | Description | Description | Description |
+| - | - | - | - | - | - | - |
+| 7 | PRE3 PRE2 | Watchdog Timer Prescale Bits | Watchdog Timer Prescale Bits | Watchdog Timer Prescale Bits | Watchdog Timer Prescale Bits | Watchdog Timer Prescale Bits |
+| 6 |  | The Watchdog timeout period is given by the equation: t WD = (2 PRE × (2 9 /f PLL )) | The Watchdog timeout period is given by the equation: t WD = (2 PRE × (2 9 /f PLL )) | The Watchdog timeout period is given by the equation: t WD = (2 PRE × (2 9 /f PLL )) | The Watchdog timeout period is given by the equation: t WD = (2 PRE × (2 9 /f PLL )) | The Watchdog timeout period is given by the equation: t WD = (2 PRE × (2 9 /f PLL )) |
+| 5 4 | PRE1 PRE0 | (0 ≤ PRE PRE3 | ≤ 7; f PLL PRE2 | = 32.768 kHz) PRE1 | PRE0Timout Period (ms) | Action |
+|  |  | 0 | 0 | 0 | 0 15.6 | Reset or Interrupt |
+|  |  | 0 | 0 | 0 | 1 31.2 | Reset or Interrupt |
+|  |  | 0 | 0 | 1 | 0 62.5 | Reset or Interrupt |
+|  |  | 0 | 0 | 1 | 1 125 | Reset or Interrupt |
+|  |  | 0 | 1 | 0 | 0 250 | Reset or Interrupt |
+|  |  | 0 | 1 | 0 | 1 500 | Reset or Interrupt |
+|  |  | 0 | 1 | 1 | 0 1000 | Reset or Interrupt |
+|  |  | 0 | 1 | 1 | 1 2000 | Reset or Interrupt |
+|  |  |  |  | 0 | 0 0.0 | Immediate Reset |
+|  |  | 1 | 0 |  |  | Reserved |
+| 3 | WDIR | PRE3-0 > 1001 Watchdog Interrupt Response Enable Bit If this bit is set by the user, the watchdog will generate an interrupt response instead of a system reset when the watchdog timeout period has expired. This interrupt is not disabled by the CLR | PRE3-0 > 1001 Watchdog Interrupt Response Enable Bit If this bit is set by the user, the watchdog will generate an interrupt response instead of a system reset when the watchdog timeout period has expired. This interrupt is not disabled by the CLR | PRE3-0 > 1001 Watchdog Interrupt Response Enable Bit If this bit is set by the user, the watchdog will generate an interrupt response instead of a system reset when the watchdog timeout period has expired. This interrupt is not disabled by the CLR | PRE3-0 > 1001 Watchdog Interrupt Response Enable Bit If this bit is set by the user, the watchdog will generate an interrupt response instead of a system reset when the watchdog timeout period has expired. This interrupt is not disabled by the CLR | PRE3-0 > 1001 Watchdog Interrupt Response Enable Bit If this bit is set by the user, the watchdog will generate an interrupt response instead of a system reset when the watchdog timeout period has expired. This interrupt is not disabled by the CLR |
+| 2 | WDS | System section.) Watchdog Status Bit Set by the Watchdog Controller to indicate that a watchdog timeout has occurred. | System section.) Watchdog Status Bit Set by the Watchdog Controller to indicate that a watchdog timeout has occurred. | System section.) Watchdog Status Bit Set by the Watchdog Controller to indicate that a watchdog timeout has occurred. | System section.) Watchdog Status Bit Set by the Watchdog Controller to indicate that a watchdog timeout has occurred. | System section.) Watchdog Status Bit Set by the Watchdog Controller to indicate that a watchdog timeout has occurred. |
+| 1 | WDE | Cleared by writing a '0' or by an external hardware reset. It is not cleared by a watchdog reset. Watchdog Enable Bit Set by user to enable the watchdog and clear its counters. If this bit is not set by the user within the watchdog timeout period, the watchdog will generate a reset or interrupt, depending onWDIR. Cleared under the following conditions, User writes '0,' Watchdog Reset (WDIR = '0'); Hardware | Cleared by writing a '0' or by an external hardware reset. It is not cleared by a watchdog reset. Watchdog Enable Bit Set by user to enable the watchdog and clear its counters. If this bit is not set by the user within the watchdog timeout period, the watchdog will generate a reset or interrupt, depending onWDIR. Cleared under the following conditions, User writes '0,' Watchdog Reset (WDIR = '0'); Hardware | Cleared by writing a '0' or by an external hardware reset. It is not cleared by a watchdog reset. Watchdog Enable Bit Set by user to enable the watchdog and clear its counters. If this bit is not set by the user within the watchdog timeout period, the watchdog will generate a reset or interrupt, depending onWDIR. Cleared under the following conditions, User writes '0,' Watchdog Reset (WDIR = '0'); Hardware | Cleared by writing a '0' or by an external hardware reset. It is not cleared by a watchdog reset. Watchdog Enable Bit Set by user to enable the watchdog and clear its counters. If this bit is not set by the user within the watchdog timeout period, the watchdog will generate a reset or interrupt, depending onWDIR. Cleared under the following conditions, User writes '0,' Watchdog Reset (WDIR = '0'); Hardware | Cleared by writing a '0' or by an external hardware reset. It is not cleared by a watchdog reset. Watchdog Enable Bit Set by user to enable the watchdog and clear its counters. If this bit is not set by the user within the watchdog timeout period, the watchdog will generate a reset or interrupt, depending onWDIR. Cleared under the following conditions, User writes '0,' Watchdog Reset (WDIR = '0'); Hardware |
+| 0 | WDWR | Reset; PSM Interrupt. Watchdog Write Enable Bit To write data into the WDCONSFRinvolves a double instruction sequence. The WDWRbitmust be set and the very next instruction must be a write instruction to the WDCON SFR. | Reset; PSM Interrupt. Watchdog Write Enable Bit To write data into the WDCONSFRinvolves a double instruction sequence. The WDWRbitmust be set and the very next instruction must be a write instruction to the WDCON SFR. | Reset; PSM Interrupt. Watchdog Write Enable Bit To write data into the WDCONSFRinvolves a double instruction sequence. The WDWRbitmust be set and the very next instruction must be a write instruction to the WDCON SFR. | Reset; PSM Interrupt. Watchdog Write Enable Bit To write data into the WDCONSFRinvolves a double instruction sequence. The WDWRbitmust be set and the very next instruction must be a write instruction to the WDCON SFR. | Reset; PSM Interrupt. Watchdog Write Enable Bit To write data into the WDCONSFRinvolves a double instruction sequence. The WDWRbitmust be set and the very next instruction must be a write instruction to the WDCON SFR. |
+|  |  | e.g., | CLR | EA | ; to | disable interrupts while writing WDT |
+|  |  |  | SETB MOV SET B | WDWR WDCON, #72h EA | ; ; ; | allow write to WDCON enable WDT for 2.0s timeout enable interrupts again (if rqd) |
 
 ## POWER SUPPLY MONITOR
 
@@ -1948,20 +1948,20 @@ Bit Addressable
 
 No
 
-| CMPD   | CMPA   | PSMI   | TPD1   | TPD0   | TPA1   | TPA0   | PSMEN   |
-|--------|--------|--------|--------|--------|--------|--------|---------|
+| CMPD | CMPA | PSMI | TPD1 | TPD0 | TPA1 | TPA0 | PSMEN |
+| - | - | - | - | - | - | - | - |
 
 ## Table XVIII. PSMCON SFR Bit Designations
 
-| Bit   | Name      | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-|-------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 7     | CMPD      | DVDD Comparator Bit This is a read-only bit and directly reflects the state of the DVDD comparator. Read '1' indicates the DVDD supply is above its selected trip point.                                                                                                                                                                                                                                                                                                                      |
-| 6     | CMPA      | AVDD Comparator Bit This is a read-only bit and directly reflects the state of the AVDD comparator. Read '1' indicates the AVDD supply is above its selected trip point. Read '0' indicates the AVDD supply is below its selected trip point.                                                                                                                                                                                                                                                 |
-| 5     | PSMI      | Power Supply Monitor Interrupt Bit This bit will be set high by the MicroConverter if either CMPA or CMPD are low, indicating low analog or digital supply. The PSMI bit can be used to interrupt the processor. Once CMPD and/or CMPA return (and remain) high, a 250 ms counter is started. When this counter times out, the PSMI interrupt is cleared. PSMI can also be written by the user. However, if either com- parator output is low, it is not possible for the user to clear PSMI. |
-| 4 3   | TPD1 TPD0 | DVDD Trip Point Selection Bits These bits select the DVDD trip-point voltage as follows: TPD1 TPD0 Selected DVDD Trip Point (V)                                                                                                                                                                                                                                                                                                                                                               |
-| 1     | TPA1 TPA0 | AVDD Trip Point Selection Bits These bits select the AVDD trip-point voltage as                                                                                                                                                                                                                                                                                                                                                                                                               |
-| 2     |           | follows: TPA1 TPA0 Selected AVDD Trip Point (V) 0 0 4.63                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| 0     | PSMEN     | Power Supply Monitor Enable Bit Set to '1' by the user to enable the Power Supply Monitor Circuit. Cleared to '0' by the user to disable the Power Supply Monitor Circuit.                                                                                                                                                                                                                                                                                                                    |
+| Bit | Name | Description |
+| - | - | - |
+| 7 | CMPD | DVDD Comparator Bit This is a read-only bit and directly reflects the state of the DVDD comparator. Read '1' indicates the DVDD supply is above its selected trip point. |
+| 6 | CMPA | AVDD Comparator Bit This is a read-only bit and directly reflects the state of the AVDD comparator. Read '1' indicates the AVDD supply is above its selected trip point. Read '0' indicates the AVDD supply is below its selected trip point. |
+| 5 | PSMI | Power Supply Monitor Interrupt Bit This bit will be set high by the MicroConverter if either CMPA or CMPD are low, indicating low analog or digital supply. The PSMI bit can be used to interrupt the processor. Once CMPD and/or CMPA return (and remain) high, a 250 ms counter is started. When this counter times out, the PSMI interrupt is cleared. PSMI can also be written by the user. However, if either com- parator output is low, it is not possible for the user to clear PSMI. |
+| 4 3 | TPD1 TPD0 | DVDD Trip Point Selection Bits These bits select the DVDD trip-point voltage as follows: TPD1 TPD0 Selected DVDD Trip Point (V) |
+| 1 | TPA1 TPA0 | AVDD Trip Point Selection Bits These bits select the AVDD trip-point voltage as |
+| 2 |  | follows: TPA1 TPA0 Selected AVDD Trip Point (V) 0 0 4.63 |
+| 0 | PSMEN | Power Supply Monitor Enable Bit Set to '1' by the user to enable the Power Supply Monitor Circuit. Cleared to '0' by the user to disable the Power Supply Monitor Circuit. |
 
 ## ADuC824
 
@@ -1981,29 +1981,29 @@ The MOSI (master out slave in) pin is configured as an output line in master mod
 
 The master clock (SCLOCK) is used to synchronize the data being transmitted and received through the MOSI and MISO data lines. A single data bit is transmitted and received in each SCLOCK period. Therefore, a byte is transmitted/received after eight SCLOCK periods. The SCLOCK pin is configured as an output in master mode and as an input in slave mode. In master mode the bit-rate, polarity and phase of the clock are controlled by the CPOL, CPHA, SPR0 and SPR1 bits in the SPICON SFR (see Table XIX). In slave mode the SPICON register will have to be configured with the phase and polarity (CPHA and CPOL) of the expected input clock. In both master and slave mode the data is transmitted on one edge of the SCLOCK signal and sampled on the other. It is important therefore that the CPHA and CPOL are configured the same for the master and slave devices.
 
-| SPICON                 | SPI Control Register   |
-|------------------------|------------------------|
-| SFR Address            | F8H                    |
-| Power-On Default Value | 04H                    |
-| Bit Addressable        | Yes                    |
+| SPICON | SPI Control Register |
+| - | - |
+| SFR Address | F8H |
+| Power-On Default Value | 04H |
+| Bit Addressable | Yes |
 
-| ISPI   | WCOL   | SPE   | SPIM   | CPOL   | CPHA   | SPR1   | SPR0   |
-|--------|--------|-------|--------|--------|--------|--------|--------|
+| ISPI | WCOL | SPE | SPIM | CPOL | CPHA | SPR1 | SPR0 |
+| - | - | - | - | - | - | - | - |
 
 Table XIX. SPICON SFR Bit Designations
 
-|   Bit | Name   | Description                                                                                                                                                                          | Description                                                                                                                                                                          | Description                                                                                                                                                                          | Description                                                                                                                                                                          |
-|-------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | ISPI   | SPI Interrupt Bit Set by MicroConverter at the end of each SPI transfer.                                                                                                             | SPI Interrupt Bit Set by MicroConverter at the end of each SPI transfer.                                                                                                             | SPI Interrupt Bit Set by MicroConverter at the end of each SPI transfer.                                                                                                             | SPI Interrupt Bit Set by MicroConverter at the end of each SPI transfer.                                                                                                             |
-|     6 | WCOL   | Cleared directly by user code or indirectly by reading the SPIDAT SFR. Write Collision Error Bit Set by MicroConverter if SPIDAT is written to while an SPI transfer is in progress. | Cleared directly by user code or indirectly by reading the SPIDAT SFR. Write Collision Error Bit Set by MicroConverter if SPIDAT is written to while an SPI transfer is in progress. | Cleared directly by user code or indirectly by reading the SPIDAT SFR. Write Collision Error Bit Set by MicroConverter if SPIDAT is written to while an SPI transfer is in progress. | Cleared directly by user code or indirectly by reading the SPIDAT SFR. Write Collision Error Bit Set by MicroConverter if SPIDAT is written to while an SPI transfer is in progress. |
-|     5 | SPE    | SPI Interface Enable Bit Set by user to enable the SPI interface. Cleared by user to enable the I 2 C interface.                                                                     | SPI Interface Enable Bit Set by user to enable the SPI interface. Cleared by user to enable the I 2 C interface.                                                                     | SPI Interface Enable Bit Set by user to enable the SPI interface. Cleared by user to enable the I 2 C interface.                                                                     | SPI Interface Enable Bit Set by user to enable the SPI interface. Cleared by user to enable the I 2 C interface.                                                                     |
-|     4 | SPIM   | SPI Master/Slave Mode Select Bit Set by user to enable Master Mode operation (SCLOCK is an output). Cleared by user to enable Slave Mode operation (SCLOCK is an input).             | SPI Master/Slave Mode Select Bit Set by user to enable Master Mode operation (SCLOCK is an output). Cleared by user to enable Slave Mode operation (SCLOCK is an input).             | SPI Master/Slave Mode Select Bit Set by user to enable Master Mode operation (SCLOCK is an output). Cleared by user to enable Slave Mode operation (SCLOCK is an input).             | SPI Master/Slave Mode Select Bit Set by user to enable Master Mode operation (SCLOCK is an output). Cleared by user to enable Slave Mode operation (SCLOCK is an input).             |
-|     3 | CPOL * | Clock Polarity Select Bit Set by user if SCLOCK idles high.                                                                                                                          | Clock Polarity Select Bit Set by user if SCLOCK idles high.                                                                                                                          | Clock Polarity Select Bit Set by user if SCLOCK idles high.                                                                                                                          | Clock Polarity Select Bit Set by user if SCLOCK idles high.                                                                                                                          |
-|     2 | CPHA * | Clock Phase Select Bit Set by user if leading SCLOCK edge is to transmit data. Cleared by user if trailing SCLOCK edge is to transmit data.                                          | Clock Phase Select Bit Set by user if leading SCLOCK edge is to transmit data. Cleared by user if trailing SCLOCK edge is to transmit data.                                          | Clock Phase Select Bit Set by user if leading SCLOCK edge is to transmit data. Cleared by user if trailing SCLOCK edge is to transmit data.                                          | Clock Phase Select Bit Set by user if leading SCLOCK edge is to transmit data. Cleared by user if trailing SCLOCK edge is to transmit data.                                          |
-|     1 | SPR1   | SPI Bit-Rate Select Bits                                                                                                                                                             | SPI Bit-Rate Select Bits                                                                                                                                                             | SPI Bit-Rate Select Bits                                                                                                                                                             | SPI Bit-Rate Select Bits                                                                                                                                                             |
-|     0 | SPR0   | These bits select the SCLOCK rate (bit-rate) in Master Mode as follows:                                                                                                              | These bits select the SCLOCK rate (bit-rate) in Master Mode as follows:                                                                                                              | These bits select the SCLOCK rate (bit-rate) in Master Mode as follows:                                                                                                              | These bits select the SCLOCK rate (bit-rate) in Master Mode as follows:                                                                                                              |
-|     0 |        | SPR1                                                                                                                                                                                 | SPR0                                                                                                                                                                                 | SPR1                                                                                                                                                                                 | Selected Bit Rate                                                                                                                                                                    |
-|     0 |        | 0 0                                                                                                                                                                                  | 0 1                                                                                                                                                                                  | 1 1                                                                                                                                                                                  | f CORE /8 f CORE /16                                                                                                                                                                 |
+| Bit | Name | Description | Description | Description | Description |
+| - | - | - | - | - | - |
+| 7 | ISPI | SPI Interrupt Bit Set by MicroConverter at the end of each SPI transfer. | SPI Interrupt Bit Set by MicroConverter at the end of each SPI transfer. | SPI Interrupt Bit Set by MicroConverter at the end of each SPI transfer. | SPI Interrupt Bit Set by MicroConverter at the end of each SPI transfer. |
+| 6 | WCOL | Cleared directly by user code or indirectly by reading the SPIDAT SFR. Write Collision Error Bit Set by MicroConverter if SPIDAT is written to while an SPI transfer is in progress. | Cleared directly by user code or indirectly by reading the SPIDAT SFR. Write Collision Error Bit Set by MicroConverter if SPIDAT is written to while an SPI transfer is in progress. | Cleared directly by user code or indirectly by reading the SPIDAT SFR. Write Collision Error Bit Set by MicroConverter if SPIDAT is written to while an SPI transfer is in progress. | Cleared directly by user code or indirectly by reading the SPIDAT SFR. Write Collision Error Bit Set by MicroConverter if SPIDAT is written to while an SPI transfer is in progress. |
+| 5 | SPE | SPI Interface Enable Bit Set by user to enable the SPI interface. Cleared by user to enable the I 2 C interface. | SPI Interface Enable Bit Set by user to enable the SPI interface. Cleared by user to enable the I 2 C interface. | SPI Interface Enable Bit Set by user to enable the SPI interface. Cleared by user to enable the I 2 C interface. | SPI Interface Enable Bit Set by user to enable the SPI interface. Cleared by user to enable the I 2 C interface. |
+| 4 | SPIM | SPI Master/Slave Mode Select Bit Set by user to enable Master Mode operation (SCLOCK is an output). Cleared by user to enable Slave Mode operation (SCLOCK is an input). | SPI Master/Slave Mode Select Bit Set by user to enable Master Mode operation (SCLOCK is an output). Cleared by user to enable Slave Mode operation (SCLOCK is an input). | SPI Master/Slave Mode Select Bit Set by user to enable Master Mode operation (SCLOCK is an output). Cleared by user to enable Slave Mode operation (SCLOCK is an input). | SPI Master/Slave Mode Select Bit Set by user to enable Master Mode operation (SCLOCK is an output). Cleared by user to enable Slave Mode operation (SCLOCK is an input). |
+| 3 | CPOL * | Clock Polarity Select Bit Set by user if SCLOCK idles high. | Clock Polarity Select Bit Set by user if SCLOCK idles high. | Clock Polarity Select Bit Set by user if SCLOCK idles high. | Clock Polarity Select Bit Set by user if SCLOCK idles high. |
+| 2 | CPHA * | Clock Phase Select Bit Set by user if leading SCLOCK edge is to transmit data. Cleared by user if trailing SCLOCK edge is to transmit data. | Clock Phase Select Bit Set by user if leading SCLOCK edge is to transmit data. Cleared by user if trailing SCLOCK edge is to transmit data. | Clock Phase Select Bit Set by user if leading SCLOCK edge is to transmit data. Cleared by user if trailing SCLOCK edge is to transmit data. | Clock Phase Select Bit Set by user if leading SCLOCK edge is to transmit data. Cleared by user if trailing SCLOCK edge is to transmit data. |
+| 1 | SPR1 | SPI Bit-Rate Select Bits | SPI Bit-Rate Select Bits | SPI Bit-Rate Select Bits | SPI Bit-Rate Select Bits |
+| 0 | SPR0 | These bits select the SCLOCK rate (bit-rate) in Master Mode as follows: | These bits select the SCLOCK rate (bit-rate) in Master Mode as follows: | These bits select the SCLOCK rate (bit-rate) in Master Mode as follows: | These bits select the SCLOCK rate (bit-rate) in Master Mode as follows: |
+| 0 |  | SPR1 | SPR0 | SPR1 | Selected Bit Rate |
+| 0 |  | 0 0 | 0 1 | 1 1 | f CORE /8 f CORE /16 |
 
 ## SS (Slave Select Input Pin), Pin#13
 
@@ -2053,44 +2053,44 @@ Transmission is also initiated by a write to SPIDAT. In slave mode, a data bit i
 
 The ADuC824 supports a 2-wire serial interface mode which is I 2 C compatible. The I 2 C-compatible interface shares its pins with the on-chip SPI interface and therefore the user can only enable one or the other interface at any given time (see SPE in
 
-| SDATA (Pin 27)   | Serial Data I/O Pin   |
-|------------------|-----------------------|
-| SCLOCK (Pin 26)  | Serial Clock          |
+| SDATA (Pin 27) | Serial Data I/O Pin |
+| - | - |
+| SCLOCK (Pin 26) | Serial Clock |
 
 Three SFRs are used to control the I 2 C-compatible interface. These are described below:
 
-| I2CCON                 | I 2 C Control Register   |
-|------------------------|--------------------------|
-| SFR Address            | E8H                      |
-| Power-On Default Value | 00H                      |
-| Bit Addressable        | Yes                      |
+| I2CCON | I 2 C Control Register |
+| - | - |
+| SFR Address | E8H |
+| Power-On Default Value | 00H |
+| Bit Addressable | Yes |
 
-| MDO   | MDE   | MCO   | MDI   | I2CM   | I2CRS   | I2CTX   | I2CI   |
-|-------|-------|-------|-------|--------|---------|---------|--------|
+| MDO | MDE | MCO | MDI | I2CM | I2CRS | I2CTX | I2CI |
+| - | - | - | - | - | - | - | - |
 
 Table XX. I2CCON SFR Bit Designations
 
-|   Bit | Name   | Description                                                                                                                                                                                                                                           |
-|-------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | MDO    | I 2 C Software Master Data Output Bit (MASTER MODE ONLY) This data bit is used to implement a master I 2 C transmitter interface in software. Data written to this bit will be outputted on the SDATA pin if the data output enable (MDE) bit is set. |
-|     6 | MDE    | I 2 C Software Master Data Output Enable Bit (MASTER MODE ONLY) Set by user to enable the SDATA pin as an output (Tx). Cleared by the user to enable SDATA pin as an input (Rx).                                                                      |
-|     5 | MCO    | I 2 C Software Master Clock Output Bit (MASTER MODE ONLY) This data bit is used to implement a master I 2 C transmitter interface in software. Data written to this bit will be outputted on the SCLOCK pin.                                          |
-|     4 | MDI    | I 2 C Software Master Data Input Bit (MASTER MODE ONLY) This data bit is used to implement a master I 2 C receiver interface in software. Data on the SDATA pin is latched into this bit on SCLOCK if the Data Output Enable (MDE) bit is '0.'        |
-|     3 | I2CM   | I 2 C Master/Slave Mode Bit Set by user to enable I 2 C software master mode. Cleared by user to enable I 2 C hardware slave mode.                                                                                                                    |
-|     2 | I2CRS  | I 2 C Reset Bit (SLAVE MODE ONLY) Set by user to reset the I 2 C interface. Cleared by user code for normal I 2 C operation.                                                                                                                          |
-|     1 | I2CTX  | I 2 C Direction Transfer Bit (SLAVE MODE ONLY) Set by the MicroConverter if the interface is transmitting. Cleared by the MicroConverter if the interface is receiving.                                                                               |
-|     0 | I2CI   | I 2 C Interrupt Bit (SLAVE MODE ONLY) Set by the MicroConverter after a byte has been transmitted or received. Cleared automatically when user code reads the I2CDAT SFR (see I2CDAT below).                                                          |
+| Bit | Name | Description |
+| - | - | - |
+| 7 | MDO | I 2 C Software Master Data Output Bit (MASTER MODE ONLY) This data bit is used to implement a master I 2 C transmitter interface in software. Data written to this bit will be outputted on the SDATA pin if the data output enable (MDE) bit is set. |
+| 6 | MDE | I 2 C Software Master Data Output Enable Bit (MASTER MODE ONLY) Set by user to enable the SDATA pin as an output (Tx). Cleared by the user to enable SDATA pin as an input (Rx). |
+| 5 | MCO | I 2 C Software Master Clock Output Bit (MASTER MODE ONLY) This data bit is used to implement a master I 2 C transmitter interface in software. Data written to this bit will be outputted on the SCLOCK pin. |
+| 4 | MDI | I 2 C Software Master Data Input Bit (MASTER MODE ONLY) This data bit is used to implement a master I 2 C receiver interface in software. Data on the SDATA pin is latched into this bit on SCLOCK if the Data Output Enable (MDE) bit is '0.' |
+| 3 | I2CM | I 2 C Master/Slave Mode Bit Set by user to enable I 2 C software master mode. Cleared by user to enable I 2 C hardware slave mode. |
+| 2 | I2CRS | I 2 C Reset Bit (SLAVE MODE ONLY) Set by user to reset the I 2 C interface. Cleared by user code for normal I 2 C operation. |
+| 1 | I2CTX | I 2 C Direction Transfer Bit (SLAVE MODE ONLY) Set by the MicroConverter if the interface is transmitting. Cleared by the MicroConverter if the interface is receiving. |
+| 0 | I2CI | I 2 C Interrupt Bit (SLAVE MODE ONLY) Set by the MicroConverter after a byte has been transmitted or received. Cleared automatically when user code reads the I2CDAT SFR (see I2CDAT below). |
 
-| I2CADD Function              | I 2 C Address Register Holds the I 2 C peripheral address for the part. It may be overwritten by user code. Technical Note uC001 at www.analog.com/microconverter describes the format of the I 2 C stan- dard 7-bit address in detail.   | I2CDAT Function        | I 2 C Data Register The I2CDAT SFR is written by the user to transmit data over the I 2 C interface or read by user code to read data just received by the I 2 Cinterface Accessing I2CDAT automatically clears any pending I 2 C interrupt and   |
-|------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SFR Address Power-On Default | 9BH 55H No                                                                                                                                                                                                                                | SFR Address            | the I2CI bit in the I2CCON SFR. software should only access once per interrupt cycle. 9AH                                                                                                                                                         |
-| Value                        |                                                                                                                                                                                                                                           |                        |                                                                                                                                                                                                                                                   |
-|                              |                                                                                                                                                                                                                                           |                        | User                                                                                                                                                                                                                                              |
-| Bit                          |                                                                                                                                                                                                                                           |                        |                                                                                                                                                                                                                                                   |
-|                              |                                                                                                                                                                                                                                           |                        | I2CDAT                                                                                                                                                                                                                                            |
-| Addressable                  |                                                                                                                                                                                                                                           |                        |                                                                                                                                                                                                                                                   |
-|                              |                                                                                                                                                                                                                                           | Power-On Default Value | 00H                                                                                                                                                                                                                                               |
-|                              |                                                                                                                                                                                                                                           | Bit Addressable        | No                                                                                                                                                                                                                                                |
+| I2CADD Function | I 2 C Address Register Holds the I 2 C peripheral address for the part. It may be overwritten by user code. Technical Note uC001 at www.analog.com/microconverter describes the format of the I 2 C stan- dard 7-bit address in detail. | I2CDAT Function | I 2 C Data Register The I2CDAT SFR is written by the user to transmit data over the I 2 C interface or read by user code to read data just received by the I 2 Cinterface Accessing I2CDAT automatically clears any pending I 2 C interrupt and |
+| - | - | - | - |
+| SFR Address Power-On Default | 9BH 55H No | SFR Address | the I2CI bit in the I2CCON SFR. software should only access once per interrupt cycle. 9AH |
+| Value |  |  |  |
+|  |  |  | User |
+| Bit |  |  |  |
+|  |  |  | I2CDAT |
+| Addressable |  |  |  |
+|  |  | Power-On Default Value | 00H |
+|  |  | Bit Addressable | No |
 
 SPICON previously). An Application Note describing the operation of this interface as implemented is available from the MicroConverter Website at www.analog.com/microconverter. This interface can be configured as a Software Master or Hardware Slave, and uses two pins in the interface.
 
@@ -2110,10 +2110,10 @@ P1.0 and P1.1 pins on Port 1 are bidirectional digital I/O pins with internal pu
 
 Table XXI. Port 1, Alternate Pin Functions
 
-| Pin   | Alternate Function                            |
-|-------|-----------------------------------------------|
-| P1.0  | T2 (Timer/Counter 2 External Input)           |
-| P1.1  | T2EX (Timer/Counter 2 Capture/Reload Trigger) |
+| Pin | Alternate Function |
+| - | - |
+| P1.0 | T2 (Timer/Counter 2 External Input) |
+| P1.1 | T2EX (Timer/Counter 2 Capture/Reload Trigger) |
 
 The remaining Port 1 pins (P1.2-P1.7) can only be configured as Analog Input (ADC), Analog Output (DAC) or Digital Input pins. By (power-on) default these pins are configured as Analog Inputs, i.e., '1' written in the corresponding Port 1 register bit. To configure any of these pins as digital inputs, the user should write a '0' to these port bits to configure the corresponding pin as a high impedance digital input.
 
@@ -2125,16 +2125,16 @@ Port 3 is a bidirectional port with internal pull-ups directly controlled via th
 
 Table XXII. Port 3, Alternate Pin Functions
 
-| Pin   | Alternate Function                                       |
-|-------|----------------------------------------------------------|
-| P3.0  | RXD (UART Input Pin) (or Serial Data I/O in Mode 0)      |
-| P3.1  | TXD (UART Output Pin) (or Serial Clock Output in Mode 0) |
-| P3.2  | INT0 (External Interrupt 0)                              |
-| P3.3  | INT1 (External Interrupt 1)                              |
-| P3.4  | T0 (Timer/Counter 0 External Input)                      |
-| P3.5  | T1 (Timer/Counter 1 External Input)                      |
-| P3.6  | WR (External Data Memory Write Strobe)                   |
-| P3.7  | RD (External Data Memory Read Strobe)                    |
+| Pin | Alternate Function |
+| - | - |
+| P3.0 | RXD (UART Input Pin) (or Serial Data I/O in Mode 0) |
+| P3.1 | TXD (UART Output Pin) (or Serial Clock Output in Mode 0) |
+| P3.2 | INT0 (External Interrupt 0) |
+| P3.3 | INT1 (External Interrupt 1) |
+| P3.4 | T0 (Timer/Counter 0 External Input) |
+| P3.5 | T1 (Timer/Counter 1 External Input) |
+| P3.6 | WR (External Data Memory Write Strobe) |
+| P3.7 | RD (External Data Memory Read Strobe) |
 
 The alternate functions of P1.0, P1.1, and Port 3 pins can only be activated if the corresponding bit latch in the P1 and P3 SFRs contains a 1. Otherwise, the port pin is stuck at 0.
 
@@ -2174,13 +2174,13 @@ Bit Addressable
 
 No
 
-| Gate   | C/ T   | M1   | M0   | Gate   | C/ T   | M1   | M0   |
-|--------|--------|------|------|--------|--------|------|------|
+| Gate | C/ T | M1 | M0 | Gate | C/ T | M1 | M0 |
+| - | - | - | - | - | - | - | - |
 
 ## Table XXIII. TMOD SFR Bit Designations
 
-| Bit             | Name                            | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-|-----------------|---------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Bit | Name | Description |
+| - | - | - |
 | 7 6 5 4 3 2 1 0 | Gate C/ T M1 M0 Gate C/ T M1 M0 | Timer 1 Gating Control Set by software to enable timer/counter 1 only while INT1 pin is high and TR1 control bit is set. Cleared by software to enable timer 1 whenever TR1 control bit is set. Timer 1 Timer or Counter Select Bit Set by software to select counter operation (input from T1 pin). Cleared by software to select timer operation (input from internal system clock). Timer 1 Mode Select Bit 1 (Used with M0 Bit) Timer 1 Mode Select Bit 0 M1 M0 0 0 TH1 operates as an 8-bit timer/counter. TL1 serves as 5-bit prescaler. 0 1 16-Bit Timer/Counter. TH1 and TL1 are cascaded; there is no prescaler. 1 0 8-Bit Auto-Reload Timer/Counter. TH1 holds a value which is to be reloaded into TL1 each time it overflows. 1 1 Timer/Counter 1 Stopped. Timer 0 Gating Control Set by software to enable timer/counter 0 only while INT0 pin is high and TR0 control bit is set. Cleared by software to enable Timer 0 whenever TR0 control bit is set. Timer 0 Timer or Counter Select Bit Set by software to select counter operation (input from T0 pin). Cleared by software to select timer operation (input from internal system clock). Timer 0 Mode Select Bit 1 Timer 0 Mode Select Bit 0 M1 M0 0 0 TH0 operates as an 8-bit timer/counter. TL0 serves as 5-bit prescaler. 0 1 16-Bit Timer/Counter. TH0 and TL0 are cascaded; there is no prescaler. |
 
 ## TCON
@@ -2197,21 +2197,21 @@ Bit Addressable
 
 Yes
 
-| TF1   | TR1   | TF0   | TR0   | IE1 *   | IT1 *   | IE0 *   | IT0 *   |
-|-------|-------|-------|-------|---------|---------|---------|---------|
+| TF1 | TR1 | TF0 | TR0 | IE1 * | IT1 * | IE0 * | IT0 * |
+| - | - | - | - | - | - | - | - |
 
 ## Table XXIV. TCON SFR Bit Designations
 
-|   Bit | Name   | Description                                                                                                                                                                                                                                                                                                                                                                                                                |
-|-------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | TF1    | Timer 1 Overflow Flag Set by hardware on a timer/counter 1 overflow. Cleared by hardware when the Program Counter (PC) vectors to the interrupt service routine.                                                                                                                                                                                                                                                           |
-|     6 | TR1    | Timer 1 Run Control Bit Set by user to turn on timer/counter 1. Cleared by user to turn off timer/counter 1.                                                                                                                                                                                                                                                                                                               |
-|     5 | TF0    | Timer 0 Overflow Flag Set by hardware on a timer/counter 0 overflow. Cleared by hardware when the PC vectors to the interrupt service routine.                                                                                                                                                                                                                                                                             |
-|     4 | TR0    | Timer 0 Run Control Bit Set by user to turn on timer/counter 0.                                                                                                                                                                                                                                                                                                                                                            |
-|     3 | IE1    | Cleared by user to turn off timer/counter 0. External Interrupt 1 ( INT1 ) Flag Set by hardware by a falling edge or zero level being applied to external interrupt pin INT1 , depending on bit IT1 state. Cleared by hardware when the when the PC vectors to the interrupt service routine only if the interrupt was transition-activated. If level-activated, the external requesting source controls the request flag, |
-|     2 | IT1    | External Interrupt 1 (IE1) Trigger Type Set by software to specify edge-sensitive detection (i.e., 1-to-0 transition). Cleared by software to specify level-sensitive detection (i.e., zero level).                                                                                                                                                                                                                        |
-|     1 | IE0    | External Interrupt 0 ( INT0 ) Flag Set by hardware by a falling edge or zero level being applied to external interrupt pin INT0 , depending on bit IT0 state. Cleared by hardware when the PC vectors to the interrupt service routine only if the interrupt was transition-activated. If level-activated, the external requesting source controls the request flag,                                                       |
-|     0 | IT0    | External Interrupt 0 (IE0) Trigger Type Set by software to specify edge-sensitive detection (i.e., 1-to-0 transition). Cleared by software to specify level-sensitive detection (i.e., zero level).                                                                                                                                                                                                                        |
+| Bit | Name | Description |
+| - | - | - |
+| 7 | TF1 | Timer 1 Overflow Flag Set by hardware on a timer/counter 1 overflow. Cleared by hardware when the Program Counter (PC) vectors to the interrupt service routine. |
+| 6 | TR1 | Timer 1 Run Control Bit Set by user to turn on timer/counter 1. Cleared by user to turn off timer/counter 1. |
+| 5 | TF0 | Timer 0 Overflow Flag Set by hardware on a timer/counter 0 overflow. Cleared by hardware when the PC vectors to the interrupt service routine. |
+| 4 | TR0 | Timer 0 Run Control Bit Set by user to turn on timer/counter 0. |
+| 3 | IE1 | Cleared by user to turn off timer/counter 0. External Interrupt 1 ( INT1 ) Flag Set by hardware by a falling edge or zero level being applied to external interrupt pin INT1 , depending on bit IT1 state. Cleared by hardware when the when the PC vectors to the interrupt service routine only if the interrupt was transition-activated. If level-activated, the external requesting source controls the request flag, |
+| 2 | IT1 | External Interrupt 1 (IE1) Trigger Type Set by software to specify edge-sensitive detection (i.e., 1-to-0 transition). Cleared by software to specify level-sensitive detection (i.e., zero level). |
+| 1 | IE0 | External Interrupt 0 ( INT0 ) Flag Set by hardware by a falling edge or zero level being applied to external interrupt pin INT0 , depending on bit IT0 state. Cleared by hardware when the PC vectors to the interrupt service routine only if the interrupt was transition-activated. If level-activated, the external requesting source controls the request flag, |
+| 0 | IT0 | External Interrupt 0 (IE0) Trigger Type Set by software to specify edge-sensitive detection (i.e., 1-to-0 transition). Cleared by software to specify level-sensitive detection (i.e., zero level). |
 
 ## Timer/Counter 0 and 1 Data Registers
 
@@ -2301,21 +2301,21 @@ Bit Addressable
 
 Yes
 
-| TF2   | EXF2   | RCLK   | TCLK   | EXEN2   | TR2   | CNT2   | CAP2   |
-|-------|--------|--------|--------|---------|-------|--------|--------|
+| TF2 | EXF2 | RCLK | TCLK | EXEN2 | TR2 | CNT2 | CAP2 |
+| - | - | - | - | - | - | - | - |
 
 ## Table XXV. T2CON SFR Bit Designations
 
-|   Bit | Name   | Description                                                                                                                                                                                                                                                                                                                                   |
-|-------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | TF2    | Timer 2 Overflow Flag Set by hardware on a Timer 2 overflow. TF2 will not be set when either RCLK or TCLK = 1. Cleared by user software.                                                                                                                                                                                                      |
-|     6 | EXF2   | Timer 2 External Flag Set by hardware when either a capture or reload is caused by a negative transition on T2EX and EXEN2 = 1.                                                                                                                                                                                                               |
-|     5 | RCLK   | Receive Clock Enable Bit Set by user to enable the serial port to use Timer 2 overflow pulses for its receive clock in serial port Modes 1 and 3.                                                                                                                                                                                             |
-|     4 | TCLK   | Cleared by user to enable Timer 1 overflow to be used for the receive clock. Transmit Clock Enable Bit Set by user to enable the serial port to use Timer 2 overflow pulses for its transmit clock in serial port Modes 1 and 3. Cleared by user to enable Timer 1 overflow to be used for the transmit clock.                                |
-|     3 | EXEN2  | Timer 2 External Enable Flag Set by user to enable a capture or reload to occur as a result of a negative transition on T2EX if Timer 2 is not being used to clock the serial port. Cleared by user for Timer 2 to ignore events at T2EX.                                                                                                     |
-|     2 | TR2    | Timer 2 Start/Stop Control Bit Set by user to start Timer 2. Cleared by user to stop Timer 2.                                                                                                                                                                                                                                                 |
-|     1 | CNT2   | Timer 2 Timer or Counter Function Select Bit Set by user to select counter function (input from external T2 pin). Cleared by user to select timer function (input from on-chip core clock).                                                                                                                                                   |
-|     0 | CAP2   | Timer 2 Capture/Reload Select Bit Set by user to enable captures on negative transitions at T2EX if EXEN2 = 1. Cleared by user to enable auto-reloads with Timer 2 overflows or negative transitions at T2EX when EXEN2 = 1. When either RCLK = 1 or TCLK = 1, this bit is ignored and the timer is forced to autoreload on Timer 2 overflow. |
+| Bit | Name | Description |
+| - | - | - |
+| 7 | TF2 | Timer 2 Overflow Flag Set by hardware on a Timer 2 overflow. TF2 will not be set when either RCLK or TCLK = 1. Cleared by user software. |
+| 6 | EXF2 | Timer 2 External Flag Set by hardware when either a capture or reload is caused by a negative transition on T2EX and EXEN2 = 1. |
+| 5 | RCLK | Receive Clock Enable Bit Set by user to enable the serial port to use Timer 2 overflow pulses for its receive clock in serial port Modes 1 and 3. |
+| 4 | TCLK | Cleared by user to enable Timer 1 overflow to be used for the receive clock. Transmit Clock Enable Bit Set by user to enable the serial port to use Timer 2 overflow pulses for its transmit clock in serial port Modes 1 and 3. Cleared by user to enable Timer 1 overflow to be used for the transmit clock. |
+| 3 | EXEN2 | Timer 2 External Enable Flag Set by user to enable a capture or reload to occur as a result of a negative transition on T2EX if Timer 2 is not being used to clock the serial port. Cleared by user for Timer 2 to ignore events at T2EX. |
+| 2 | TR2 | Timer 2 Start/Stop Control Bit Set by user to start Timer 2. Cleared by user to stop Timer 2. |
+| 1 | CNT2 | Timer 2 Timer or Counter Function Select Bit Set by user to select counter function (input from external T2 pin). Cleared by user to select timer function (input from on-chip core clock). |
+| 0 | CAP2 | Timer 2 Capture/Reload Select Bit Set by user to enable captures on negative transitions at T2EX if EXEN2 = 1. Cleared by user to enable auto-reloads with Timer 2 overflows or negative transitions at T2EX when EXEN2 = 1. When either RCLK = 1 or TCLK = 1, this bit is ignored and the timer is forced to autoreload on Timer 2 overflow. |
 
 ## Timer/Counter 2 Data Registers
 
@@ -2337,12 +2337,12 @@ The following paragraphs describe the operating modes for timer/ counter 2. The 
 
 Table XXVI. TIMECON SFR Bit Designations
 
-| RCLK (or) TCLK   | CAP2   |   TR2 | MODE              |
-|------------------|--------|-------|-------------------|
-| 0                | 0      |     1 | 16-Bit Autoreload |
-| 0                | 1      |     1 | 16-Bit Capture    |
-| 1                | X      |     1 | Baud Rate         |
-| X                | X      |     0 | OFF               |
+| RCLK (or) TCLK | CAP2 | TR2 | MODE |
+| - | - | - | - |
+| 0 | 0 | 1 | 16-Bit Autoreload |
+| 0 | 1 | 1 | 16-Bit Capture |
+| 1 | X | 1 | Baud Rate |
+| X | X | 0 | OFF |
 
 ## 16-Bit Autoreload Mode
 
@@ -2398,21 +2398,21 @@ SFR Address Power-On Default Value Bit Addressable
 
 Yes
 
-| SM0   | SM1   | SM2   | REN   | TB8   | RB8   | TI   | RI   |
-|-------|-------|-------|-------|-------|-------|------|------|
+| SM0 | SM1 | SM2 | REN | TB8 | RB8 | TI | RI |
+| - | - | - | - | - | - | - | - |
 
 ## Table XXVII. SCON SFR Bit Designations
 
-| Bit   | Name    | Description                                                                                                                                                                                                                                                                                                                                                   |
-|-------|---------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 7 6   | SM0 SM1 | UART Serial Mode Select Bits These bits select the Serial Port operating mode as follows:                                                                                                                                                                                                                                                                     |
-| 5     | SM2     | 1 1 Mode 3: 9-bit UART, variable baud rate Multiprocessor Communication Enable Bit Enables multiprocessor communication in Modes 2 and 3. In Mode 0, SM2 should be In Mode 1, if SM2 is set, RI will not be activated if a valid stop bit was not received. If SM2 cleared, RI will be set as soon as the byte of data has been received. In Modes 2 or 3, if |
-| 4     | REN     | cleared. is SM2 is set, RI will not be activated if the received ninth data bit in RB8 is 0. If SM2 is cleared, RI will be set as soon as the byte of data has been received. Serial Port Receive Enable Bit                                                                                                                                                  |
-|       |         | Set by user software to enable serial port reception. Cleared by user software to disable serial port reception. Serial Port Transmit (Bit 9)                                                                                                                                                                                                                 |
-| 3     | TB8     | The data loaded into TB8 will be the ninth data bit that will be transmitted in Modes 2 and 3. Serial Port Receiver Bit 9                                                                                                                                                                                                                                     |
-| 2     | RB8     | The ninth data bit received in Modes 2 and 3 is latched into RB8. For Mode 1 the stop bit is latched into RB8.                                                                                                                                                                                                                                                |
-| 1     | TI      | Serial Port Transmit Interrupt Flag Set by hardware at the end of the eighth bit in Mode 0, or at the beginning of the stop bit in Modes 1, 2, and 3. TI must be cleared by user software.                                                                                                                                                                    |
-| 0     | RI      | Serial Port Receiver Interrupt Flag Set by hardware at the end of the eighth bit in mode 0, or halfway through the stop bit in Modes 1, 2, and 3. RI must be cleared by software.                                                                                                                                                                             |
+| Bit | Name | Description |
+| - | - | - |
+| 7 6 | SM0 SM1 | UART Serial Mode Select Bits These bits select the Serial Port operating mode as follows: |
+| 5 | SM2 | 1 1 Mode 3: 9-bit UART, variable baud rate Multiprocessor Communication Enable Bit Enables multiprocessor communication in Modes 2 and 3. In Mode 0, SM2 should be In Mode 1, if SM2 is set, RI will not be activated if a valid stop bit was not received. If SM2 cleared, RI will be set as soon as the byte of data has been received. In Modes 2 or 3, if |
+| 4 | REN | cleared. is SM2 is set, RI will not be activated if the received ninth data bit in RB8 is 0. If SM2 is cleared, RI will be set as soon as the byte of data has been received. Serial Port Receive Enable Bit |
+|  |  | Set by user software to enable serial port reception. Cleared by user software to disable serial port reception. Serial Port Transmit (Bit 9) |
+| 3 | TB8 | The data loaded into TB8 will be the ninth data bit that will be transmitted in Modes 2 and 3. Serial Port Receiver Bit 9 |
+| 2 | RB8 | The ninth data bit received in Modes 2 and 3 is latched into RB8. For Mode 1 the stop bit is latched into RB8. |
+| 1 | TI | Serial Port Transmit Interrupt Flag Set by hardware at the end of the eighth bit in Mode 0, or at the beginning of the stop bit in Modes 1, 2, and 3. TI must be cleared by user software. |
+| 0 | RI | Serial Port Receiver Interrupt Flag Set by hardware at the end of the eighth bit in mode 0, or halfway through the stop bit in Modes 1, 2, and 3. RI must be cleared by software. |
 
 ## ADuC824
 
@@ -2512,12 +2512,12 @@ A very low baud rate can also be achieved with Timer 1 by leaving the Timer 1 in
 
 Table XXVIII. Commonly Used Baud Rates, Timer 1
 
-|   Ideal Baud |   Core CLK |   SMOD Value | TH1-Reload Value   |   Actual Baud |   % Error |
-|--------------|------------|--------------|--------------------|---------------|-----------|
-|         9600 |      12.58 |            1 | -7 (F9h)           |          9362 |       2.5 |
-|         2400 |      12.58 |            1 | -27 (E5h)          |          2427 |       1.1 |
-|         1200 |      12.58 |            1 | -55 (C9h)          |          1192 |       0.7 |
-|         1200 |       1.57 |            1 | -7 (F9h)           |          1170 |       2.5 |
+| Ideal Baud | Core CLK | SMOD Value | TH1-Reload Value | Actual Baud | % Error |
+| - | - | - | - | - | - |
+| 9600 | 12.58 | 1 | -7 (F9h) | 9362 | 2.5 |
+| 2400 | 12.58 | 1 | -27 (E5h) | 2427 | 1.1 |
+| 1200 | 12.58 | 1 | -55 (C9h) | 1192 | 0.7 |
+| 1200 | 1.57 | 1 | -7 (F9h) | 1170 | 2.5 |
 
 ## Timer 2 Generated Baud Rates
 
@@ -2537,15 +2537,15 @@ Table XXIX shows some commonly used baud rates and how they might be calculated 
 
 Table XXIX. Commonly Used Baud Rates, Timer 2
 
-|   Ideal Baud |   Core CLK | RCAP2H Value   | RCAP2L Value   |   Actual Baud |   % Error |
-|--------------|------------|----------------|----------------|---------------|-----------|
-|        19200 |      12.58 | -1 (FFh)       | -20 (ECh)      |         19661 |       2.4 |
-|         9600 |      12.58 | -1 (FFh)       | -41 (D7h)      |          9591 |       0.1 |
-|         2400 |      12.58 | -1 (FFh)       | -164 (5Ch)     |          2398 |       0.1 |
-|         1200 |      12.58 | -2 (FEh)       | -72 (B8h)      |          1199 |       0.1 |
-|         9600 |       1.57 | -1 (FFh)       | -5 (FBh)       |          9830 |       2.4 |
-|         2400 |       1.57 | -1 (FFh)       | -20 (ECh)      |          2458 |       2.4 |
-|         1200 |       1.57 | -1 (FFh)       | -41 (D7h)      |          1199 |       0.1 |
+| Ideal Baud | Core CLK | RCAP2H Value | RCAP2L Value | Actual Baud | % Error |
+| - | - | - | - | - | - |
+| 19200 | 12.58 | -1 (FFh) | -20 (ECh) | 19661 | 2.4 |
+| 9600 | 12.58 | -1 (FFh) | -41 (D7h) | 9591 | 0.1 |
+| 2400 | 12.58 | -1 (FFh) | -164 (5Ch) | 2398 | 0.1 |
+| 1200 | 12.58 | -2 (FEh) | -72 (B8h) | 1199 | 0.1 |
+| 9600 | 1.57 | -1 (FFh) | -5 (FBh) | 9830 | 2.4 |
+| 2400 | 1.57 | -1 (FFh) | -20 (ECh) | 2458 | 2.4 |
+| 1200 | 1.57 | -1 (FFh) | -41 (D7h) | 1199 | 0.1 |
 
 <!-- image -->
 
@@ -2589,21 +2589,21 @@ Bit Addressable
 
 Yes
 
-| EA   | EADC   | ET2   | ES   | ET1   | EX1   | ET0   | EX0   |
-|------|--------|-------|------|-------|-------|-------|-------|
+| EA | EADC | ET2 | ES | ET1 | EX1 | ET0 | EX0 |
+| - | - | - | - | - | - | - | - |
 
 ## Table XXX. IE SFR Bit Designations
 
-| Bit     | Name   | Description                                                             |
-|---------|--------|-------------------------------------------------------------------------|
-| 7 6 4 3 | EA     | Written by User to Enable '1' or Disable '0' All Interrupt Sources      |
-|         | EADC   | Written by User to Enable '1' or Disable '0' ADC Interrupt              |
-| 5       | ET2    | Written by User to Enable '1' or Disable '0' Timer 2 Interrupt          |
-|         | ES     | Written by User to Enable '1' or Disable '0' UART Serial Port Interrupt |
-|         | ET1    | Written by User to Enable '1' or Disable '0' Timer 1 Interrupt          |
-| 2       | EX1    | Written by User to Enable '1' or Disable '0' External Interrupt 1       |
-| 1       | ET0    | Written by User to Enable '1' or Disable '0' Timer 0 Interrupt          |
-| 0       | EX0    | Written by User to Enable '1' or Disable '0' External Interrupt 0       |
+| Bit | Name | Description |
+| - | - | - |
+| 7 6 4 3 | EA | Written by User to Enable '1' or Disable '0' All Interrupt Sources |
+|  | EADC | Written by User to Enable '1' or Disable '0' ADC Interrupt |
+| 5 | ET2 | Written by User to Enable '1' or Disable '0' Timer 2 Interrupt |
+|  | ES | Written by User to Enable '1' or Disable '0' UART Serial Port Interrupt |
+|  | ET1 | Written by User to Enable '1' or Disable '0' Timer 1 Interrupt |
+| 2 | EX1 | Written by User to Enable '1' or Disable '0' External Interrupt 1 |
+| 1 | ET0 | Written by User to Enable '1' or Disable '0' Timer 0 Interrupt |
+| 0 | EX0 | Written by User to Enable '1' or Disable '0' External Interrupt 0 |
 
 IP
 
@@ -2619,19 +2619,19 @@ Bit Addressable
 
 Yes
 
-| -   | PADC   | PT2   | PS   | PT1   | PX1   | PT0   | PX0   |
-|-----|--------|-------|------|-------|-------|-------|-------|
+| - | PADC | PT2 | PS | PT1 | PX1 | PT0 | PX0 |
+| - | - | - | - | - | - | - | - |
 
 ## Table XXXI. IP SFR Bit Designations
 
-| Bit     | Name                 | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-|---------|----------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Bit | Name | Description |
+| - | - | - |
 | 7 4 3 1 | - PT2 PS PT1 PX1 PT0 | Reserved for Future Use Written by User to Select ADC Interrupt Priority ('1' = High; '0' = Low) Written by User to Select Timer 2 Interrupt Priority ('1' = High; '0' = Low) Written by User to Select UART Serial Port Interrupt Priority ('1' = High; '0' = Written by User to Select Timer 1 Interrupt Priority ('1' = High; '0' = Low) Written by User to Select External Interrupt 1 Priority ('1' = High; '0' = Low) Written by User to Select Timer 0 Interrupt Priority ('1' = High; '0' = Low) Written by User to Select External Interrupt 0 Priority ('1' = High; '0' = Low) |
-| 6       | PADC                 |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| 5       |                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|         |                      | Low)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| 2       |                      |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| 0       | PX0                  |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| 6 | PADC |  |
+| 5 |  |  |
+|  |  | Low) |
+| 2 |  |  |
+| 0 | PX0 |  |
 
 ## IEIP2
 
@@ -2647,21 +2647,21 @@ Bit Addressable
 
 No
 
-| -   | PTI   | PPSM   | PSI   | -   | ETI   | EPSM   | ESI   |
-|-----|-------|--------|-------|-----|-------|--------|-------|
+| - | PTI | PPSM | PSI | - | ETI | EPSM | ESI |
+| - | - | - | - | - | - | - | - |
 
 ## Table XXXII. IEIP2 SFR Bit Designations
 
-| Bit   | Name   | Description                                                                                 |
-|-------|--------|---------------------------------------------------------------------------------------------|
-| 7 6 4 | -      | Reserved for Future Use                                                                     |
-|       | PTI    | Written by User to Select TIC Interrupt Priority ('1' = High; '0' = Low).                   |
-| 5     | PPSM   | Written by User to Select Power Supply Monitor Interrupt Priority ('1' = High; '0' = Low).  |
-|       | PSI    | Written by User to Select SPI/I 2 C Serial Port Interrupt Priority ('1' = High; '0' = Low). |
-| 3     | -      | Reserved, This Bit Must Be '0.'                                                             |
-| 2     | ETI    | Written by User to Enable '1' or Disable '0' TIC Interrupt.                                 |
-| 1     | EPSM   | Written by User to Enable '1' or Disable '0' Power Supply Monitor Interrupt.                |
-| 0     | ESI    | Written by User to Enable '1' or Disable '0' SPI/I 2 C Serial Port Interrupt.               |
+| Bit | Name | Description |
+| - | - | - |
+| 7 6 4 | - | Reserved for Future Use |
+|  | PTI | Written by User to Select TIC Interrupt Priority ('1' = High; '0' = Low). |
+| 5 | PPSM | Written by User to Select Power Supply Monitor Interrupt Priority ('1' = High; '0' = Low). |
+|  | PSI | Written by User to Select SPI/I 2 C Serial Port Interrupt Priority ('1' = High; '0' = Low). |
+| 3 | - | Reserved, This Bit Must Be '0.' |
+| 2 | ETI | Written by User to Enable '1' or Disable '0' TIC Interrupt. |
+| 1 | EPSM | Written by User to Enable '1' or Disable '0' Power Supply Monitor Interrupt. |
+| 0 | ESI | Written by User to Enable '1' or Disable '0' SPI/I 2 C Serial Port Interrupt. |
 
 ## Interrupt Priority
 
@@ -2669,8 +2669,8 @@ The Interrupt Enable registers are written by the user to enable individual inte
 
 ## Table XXXIII. Priority within an Interrupt Level
 
-| Source                                                                | Priority                                   | Description                                                                                                                                                                                                                                                  |
-|-----------------------------------------------------------------------|--------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Source | Priority | Description |
+| - | - | - |
 | PSMI WDS IE0 RDY0/RDY1 TF0 IE1 TF1 I2CI + ISPI RI + TI TF2 + EXF2 TII | 1 (Highest) 2 3 4 5 6 7 8 9 10 11 (Lowest) | Power Supply Monitor Interrupt Watchdog Interrupt External Interrupt 0 ADC Interrupt Timer/Counter 0 Interrupt External Interrupt 1 Timer/Counter 1 Interrupt I 2 C/SPI Interrupt Serial Interrupt Timer/Counter 2 Interrupt Time Interval Counter Interrupt |
 
 ## Interrupt Vectors
@@ -2679,10 +2679,10 @@ When an interrupt occurs the program counter is pushed onto the stack and the co
 
 ## Table XXXIV. Interrupt Vector Addresses
 
-| Source                                                                    | Vector Address                                                                            |
-|---------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
+| Source | Vector Address |
+| - | - |
 | IE0 TF0 IE1 TF1 RI + TI TF2 + EXF2 RDY0/RDY1 (ADC) II 2 C + ISPI PSMI TII | 0003 Hex 000B Hex 0013 Hex 001B Hex 0023 Hex 002B Hex 0033 Hex 003B Hex 0043 Hex 0053 Hex |
-| WDS (WDIR = 1) *                                                          | 005B Hex                                                                                  |
+| WDS (WDIR = 1) * | 005B Hex |
 
 ## ADuC824
 
@@ -2932,13 +2932,13 @@ Figure. 55. Typical Debug Session
 
 ## Revision History
 
-| Location                                                               | Page    |
-|------------------------------------------------------------------------|---------|
-| 5/02-Data Sheet changed from REV. A to REV. B.                         |         |
-| Edits to SPECIFICATIONS . . . . . . . . . . . . . . . . . .            | . . . 3 |
-| 3/01-Data Sheet changed from REV. 0 to REV. A.                         |         |
-| Edits to RESET Description . . . . . . . . . . . . . . . . . .         | . . 19  |
-| Edits to Figure 12 . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 21  |
+| Location | Page |
+| - | - |
+| 5/02-Data Sheet changed from REV. A to REV. B. |  |
+| Edits to SPECIFICATIONS . . . . . . . . . . . . . . . . . . | . . . 3 |
+| 3/01-Data Sheet changed from REV. 0 to REV. A. |  |
+| Edits to RESET Description . . . . . . . . . . . . . . . . . . | . . 19 |
+| Edits to Figure 12 . . . . . . . . . . . . . . . . . . . . . . . . . . | . . 21 |
 
 ## OUTLINE DIMENSIONS
 

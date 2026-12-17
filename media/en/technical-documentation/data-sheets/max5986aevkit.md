@@ -44,29 +44,29 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                               |
-|-------------------------|-------|-------------------------------------------------------------------------------------------|
-| AUX, GND, LX, VCC, VDRV |     5 | Miniature white test points                                                               |
-| C1, C3                  |     2 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104K                   |
-| C2, C14                 |     2 | 1 F F Q 10%, 100V X7R ceramic capacitors (1206) Murata GRM31CR72A105K                     |
-| C4, C6                  |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K                    |
-| C5                      |     1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K                       |
-| C7, C10, C15            |     3 | 22 F F Q 10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A226K                     |
-| C8                      |     1 | 10 F F Q 20%, 80V aluminum electrolytic capacitor (6.3mm x 7.7mm) Panasonic EEE-FK1K100XP |
-| C9                      |     0 | Not installed, ceramic capacitor (0402)                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AUX, GND, LX, VCC, VDRV | 5 | Miniature white test points |
+| C1, C3 | 2 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104K |
+| C2, C14 | 2 | 1 F F Q 10%, 100V X7R ceramic capacitors (1206) Murata GRM31CR72A105K |
+| C4, C6 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C5 | 1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K |
+| C7, C10, C15 | 3 | 22 F F Q 10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A226K |
+| C8 | 1 | 10 F F Q 20%, 80V aluminum electrolytic capacitor (6.3mm x 7.7mm) Panasonic EEE-FK1K100XP |
+| C9 | 0 | Not installed, ceramic capacitor (0402) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| C11           |     0 | Not installed, ceramic capacitor (0805)                        |
-| C12, C13      |     0 | Not installed, ceramic capacitors (0603)                       |
-| D1            |     0 | Not installed, Schottky diode (SMB)                            |
-| D2, D101-D104 |     5 | 100V, 2A Schottky diodes (SMB) Diodes Inc. B2100               |
-| D5            |     0 | Not installed, zener diode (SOD323)                            |
-| D6            |     0 | Not installed, transient voltage suppressor (SMB)              |
-| D105-D108     |     4 | 8.2V Q 5%, 200mW zener diodes (SOD323) Fairchild MM3Z8V2C      |
-| L1            |     1 | 47 F H, 1.15A inductor (8.3mm x 8.3mm) Sumida CDRH8D28NP-470NC |
-| L2, L3        |     0 | Not installed, common-mode chokes (9.5mm x 6mm)                |
-| N101, N102    |     2 | 100V, 3.5A dual n-channel MOSFETs (8 SO) Fairchild FDS89141    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 0 | Not installed, ceramic capacitor (0805) |
+| C12, C13 | 0 | Not installed, ceramic capacitors (0603) |
+| D1 | 0 | Not installed, Schottky diode (SMB) |
+| D2, D101-D104 | 5 | 100V, 2A Schottky diodes (SMB) Diodes Inc. B2100 |
+| D5 | 0 | Not installed, zener diode (SOD323) |
+| D6 | 0 | Not installed, transient voltage suppressor (SMB) |
+| D105-D108 | 4 | 8.2V Q 5%, 200mW zener diodes (SOD323) Fairchild MM3Z8V2C |
+| L1 | 1 | 47 F H, 1.15A inductor (8.3mm x 8.3mm) Sumida CDRH8D28NP-470NC |
+| L2, L3 | 0 | Not installed, common-mode chokes (9.5mm x 6mm) |
+| N101, N102 | 2 | 100V, 3.5A dual n-channel MOSFETs (8 SO) Fairchild FDS89141 |
 
 ## MAX5986A Evaluation Kit
 
@@ -74,36 +74,36 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| R1            |     1 | 0 I Q 5% resistor (0402)                                                   |
-| R2            |     1 | 100k I Q 1% resistor (0402)                                                |
-| R3            |     1 | 1k I Q 1% resistor (0603)                                                  |
-| R4            |     1 | 2.49k I Q 1% resistor (0402)                                               |
-| R5            |     1 | 24.9k I Q 1% resistor (0402)                                               |
-| R12           |     1 | 10 I Q 1% resistor (0603)                                                  |
-| R13           |     1 | 10 I Q 1% resistor (0402)                                                  |
-| R14           |     1 | 7.5k I Q 1% resistor (0402)                                                |
-| R19           |     0 | Not installed, resistor (0402)                                             |
-| R20-R23       |     4 | 0 I Q 5% resistors (0603)                                                  |
-| R101-R104     |     4 | 499k I Q 1% resistors (0402)                                               |
-| R105-R108     |     4 | 49.9k I Q 1% resistors (0402)                                              |
-| RJ45          |     1 | RJ45 MagJack 1G-Ethernet, 802.3af/at standard Bel Fuse Inc. 0826-1X1T-M1-F |
-| U1            |     1 | PD with integrated DC-DC converter (16 TQFN-EP*) Maxim MAX5986AETE+        |
-| -             |     1 | PCB: MAX5986A EVALUATION KIT                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0 I Q 5% resistor (0402) |
+| R2 | 1 | 100k I Q 1% resistor (0402) |
+| R3 | 1 | 1k I Q 1% resistor (0603) |
+| R4 | 1 | 2.49k I Q 1% resistor (0402) |
+| R5 | 1 | 24.9k I Q 1% resistor (0402) |
+| R12 | 1 | 10 I Q 1% resistor (0603) |
+| R13 | 1 | 10 I Q 1% resistor (0402) |
+| R14 | 1 | 7.5k I Q 1% resistor (0402) |
+| R19 | 0 | Not installed, resistor (0402) |
+| R20-R23 | 4 | 0 I Q 5% resistors (0603) |
+| R101-R104 | 4 | 499k I Q 1% resistors (0402) |
+| R105-R108 | 4 | 49.9k I Q 1% resistors (0402) |
+| RJ45 | 1 | RJ45 MagJack 1G-Ethernet, 802.3af/at standard Bel Fuse Inc. 0826-1X1T-M1-F |
+| U1 | 1 | PD with integrated DC-DC converter (16 TQFN-EP*) Maxim MAX5986AETE+ |
+| - | 1 | PCB: MAX5986A EVALUATION KIT |
 
 * EP = Exposed pad.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Bel Fuse Inc.                          | 201-432-0463 | www.belfuse.com             |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bel Fuse Inc. | 201-432-0463 | www.belfuse.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
 
 Note:
 
@@ -212,8 +212,8 @@ Figure 7. MAX5986A EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5986AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -224,9 +224,9 @@ Figure 7. MAX5986A EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

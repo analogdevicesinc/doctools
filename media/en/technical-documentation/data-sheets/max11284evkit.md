@@ -52,10 +52,10 @@ Evaluates: MAX11284
 
 ## MAX11284 EV Kit Files
 
-| FILE                       | DECRIPTION                               |
-|----------------------------|------------------------------------------|
-| MAX11284EVKitSetupVx.x.exe | Application Program (GUI)                |
-| Boot.bin                   | ZedBoard Firmware (SD Card to boot Zynq) |
+| FILE | DECRIPTION |
+| - | - |
+| MAX11284EVKitSetupVx.x.exe | Application Program (GUI) |
+| Boot.bin | ZedBoard Firmware (SD Card to boot Zynq) |
 
 │
 
@@ -128,50 +128,50 @@ Note: If an ethernet port is not available on the PC, then please use the option
 
 Table 1. MAX11284 EV Kit User Configuration Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                        |
-|----------|------------------|------------------------------------------------------------------------------------|
-| J1_A     | 1-2*             | Drive IC REFP_A pin with onboard voltage reference.                                |
-| J1_A     | 2-3              | Drive IC REFP_A pin with external voltage reference.                               |
-| J1_B     | 1-2*             | Drive IC REFP_B pin with onboard voltage reference.                                |
-| J1_B     | 2-3              | Drive IC REFP_B pin with external voltage reference.                               |
-| J2       | 1-2*             | Power oscillator (U21) with +3.3V supply.                                          |
-| J2       | Open             | Disable U21 by removing power.                                                     |
-| J2_A     | 1-2*             | Connect IC AVSS_A to GND (unipolar mode - also set J23_A for unipolar).            |
-| J2_A     | 2-3              | Connect IC AVSS_A to -1.8V (bipolar mode - also set J23_A for bipolar).            |
-| J2_B     | 1-2*             | Connect IC AVSS_B to GND (unipolar mode - also set J23_B for unipolar).            |
-| J2_B     | 2-3              | Connect IC AVSS_B to -1.8V (bipolar mode - also set J23_B for bipolar).            |
-| J3_A     | 1-2*             | Drive IC REFN_A pin with onboard voltage reference.                                |
-| J3_A     | 2-3              | Drive IC REFN_A pin with external voltage reference.                               |
-| J3_B     | 1-2*             | Drive IC REFN_B pin with onboard voltage reference.                                |
-| J3_B     | 2-3              | Drive IC REFN_B pin with external voltage reference.                               |
-| J4_A     | 1-2*             | Connect IC to the DVDD_Avoltage selection jumper J32.                              |
-| J4_A     | open             | Attach amp meter between pins 1-2 to measure current consumed by IC DVDD.          |
-|          | 1-2*             | Connect IC to the DVDD voltage selection jumper J32.                               |
-| J4_B     | open             | Attach amp meter between pins 1-2 to measure current consumed by IC DVDD.          |
-| J5_A     | 1-2              | Apply external analog signal to IN-_A.                                             |
-| J5_A     | 3-4              | Connect IN-_A to REFN_A.                                                           |
-| J5_A     | 5-6              | Connect IN-_A to GND.                                                              |
-| J5_B     | 1-2              | Apply external analog signal to IN-_B.                                             |
-| J5_B     | 3-4              | Connect IN-_B to REFN_B.                                                           |
-| J5_B     | 5-6              | Connect IN-_B to GND.                                                              |
-| J6_A     | 1-2              | Apply analog signal to IN+_A.                                                      |
-| J6_A     | 3-4              | Connect IN+_A to REFP_A.                                                           |
-| J6_A     | 5-6              | Connect IN+_A to REF/2_A.                                                          |
-| J6_B     | 1-2              | Apply analog signal to IN+_B.                                                      |
-| J6_B     | 3-4              | Connect IN+_B to REFP_B.                                                           |
-| J6_B     | 5-6              | Connect IN+_B to REF/2_B.                                                          |
-| J9       | 1-2              | Connects the +10V rail to test point +10VEXT for external power                    |
-| J9       | 2-3*             | Connects the +10V rail to LDO U4                                                   |
-| J11      | 1-2*             | Enables main power supply (U5)                                                     |
-| J11      | Open             | Disables main power supply (U5)                                                    |
-| J12      | 1-2              | Connects the +15V rail to test point +15EXT for external power (powers U4)         |
-| J12      | 2-3*             | Connects the +15V rail to isolation transformer (powers U4)                        |
-| J14      | 1-2              | Connects U7 input to GND                                                           |
-| J14      | 3-4              | Connects U7 input to test point -15VEXT for external power                         |
-| J14      | 5-6*             | Connects U7 input to isolation transformer                                         |
-| J15      | 5-6*             | Connects U7 output to GND, which sets the reference for the -10V supply            |
-| J17      | 1-2*             | Connects on-board FTDI chip to 3.3V, necessary for standalone mode                 |
-| J17      | Open             | Disconnects on-board FTDI chip power. This jumper does not interfere with ZedBoard |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1_A | 1-2* | Drive IC REFP_A pin with onboard voltage reference. |
+| J1_A | 2-3 | Drive IC REFP_A pin with external voltage reference. |
+| J1_B | 1-2* | Drive IC REFP_B pin with onboard voltage reference. |
+| J1_B | 2-3 | Drive IC REFP_B pin with external voltage reference. |
+| J2 | 1-2* | Power oscillator (U21) with +3.3V supply. |
+| J2 | Open | Disable U21 by removing power. |
+| J2_A | 1-2* | Connect IC AVSS_A to GND (unipolar mode - also set J23_A for unipolar). |
+| J2_A | 2-3 | Connect IC AVSS_A to -1.8V (bipolar mode - also set J23_A for bipolar). |
+| J2_B | 1-2* | Connect IC AVSS_B to GND (unipolar mode - also set J23_B for unipolar). |
+| J2_B | 2-3 | Connect IC AVSS_B to -1.8V (bipolar mode - also set J23_B for bipolar). |
+| J3_A | 1-2* | Drive IC REFN_A pin with onboard voltage reference. |
+| J3_A | 2-3 | Drive IC REFN_A pin with external voltage reference. |
+| J3_B | 1-2* | Drive IC REFN_B pin with onboard voltage reference. |
+| J3_B | 2-3 | Drive IC REFN_B pin with external voltage reference. |
+| J4_A | 1-2* | Connect IC to the DVDD_Avoltage selection jumper J32. |
+| J4_A | open | Attach amp meter between pins 1-2 to measure current consumed by IC DVDD. |
+|  | 1-2* | Connect IC to the DVDD voltage selection jumper J32. |
+| J4_B | open | Attach amp meter between pins 1-2 to measure current consumed by IC DVDD. |
+| J5_A | 1-2 | Apply external analog signal to IN-_A. |
+| J5_A | 3-4 | Connect IN-_A to REFN_A. |
+| J5_A | 5-6 | Connect IN-_A to GND. |
+| J5_B | 1-2 | Apply external analog signal to IN-_B. |
+| J5_B | 3-4 | Connect IN-_B to REFN_B. |
+| J5_B | 5-6 | Connect IN-_B to GND. |
+| J6_A | 1-2 | Apply analog signal to IN+_A. |
+| J6_A | 3-4 | Connect IN+_A to REFP_A. |
+| J6_A | 5-6 | Connect IN+_A to REF/2_A. |
+| J6_B | 1-2 | Apply analog signal to IN+_B. |
+| J6_B | 3-4 | Connect IN+_B to REFP_B. |
+| J6_B | 5-6 | Connect IN+_B to REF/2_B. |
+| J9 | 1-2 | Connects the +10V rail to test point +10VEXT for external power |
+| J9 | 2-3* | Connects the +10V rail to LDO U4 |
+| J11 | 1-2* | Enables main power supply (U5) |
+| J11 | Open | Disables main power supply (U5) |
+| J12 | 1-2 | Connects the +15V rail to test point +15EXT for external power (powers U4) |
+| J12 | 2-3* | Connects the +15V rail to isolation transformer (powers U4) |
+| J14 | 1-2 | Connects U7 input to GND |
+| J14 | 3-4 | Connects U7 input to test point -15VEXT for external power |
+| J14 | 5-6* | Connects U7 input to isolation transformer |
+| J15 | 5-6* | Connects U7 output to GND, which sets the reference for the -10V supply |
+| J17 | 1-2* | Connects on-board FTDI chip to 3.3V, necessary for standalone mode |
+| J17 | Open | Disconnects on-board FTDI chip power. This jumper does not interfere with ZedBoard |
 
 │
 
@@ -181,56 +181,56 @@ Evaluates: MAX11284
 
 ## Table 1. MAX11284 EV Kit User Configuration Jumper Settings (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                      |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------|
-| J23_A    | 1-2*             | Connect IC AVDD_A to 3.6V (unipolar mode)                                                                        |
-| J23_A    | 2-3              | Connect IC AVDD_A to +1.8V (bipolar mode)                                                                        |
-| J23_B    | 1-2*             | Connect IC AVDD_B to 3.6V (unipolar mode)                                                                        |
-| J23_B    | 2-3              | Connect IC AVDD_B to +1.8V (bipolar mode)                                                                        |
-| J32      | 1-2              | Set IC DVDD_Aand DVDD_B to +3.3V                                                                                 |
-| J32      | 2-3*             | Set IC DVDD_Aand DVDD_B to +2.0V                                                                                 |
-| J37_A    | 1-2, 3-4*        | Connect IN+_A and IN+_B, and IN-_A and IN-_B together. Used when both channel A and B needs same signal source.  |
-| J37_A    | open             | Disconnects IN+_A from IN+_B, and IN-_A from IN-_B. User must apply different signal sources to channel A and B. |
-| J40      | 1-2              | Drive IC CLK pin with signal from SMAconnector J35                                                               |
-| J40      | 2-3*             | Drive IC CLK pin with signal from onboard oscillator U21                                                         |
-| RST_A    | 1-2*             | Connect IC RSTB_A to DVDD (normal operation)                                                                     |
-| RST_A    | 2-3              | Connect IC RSTB_A to GND (reset state)                                                                           |
-| RST_B    | 1-2*             | Connect IC RSTB_B to DVDD (normal operation)                                                                     |
-| RST_B    | 2-3              | Connect IC RSTB_B to GND (reset state)                                                                           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J23_A | 1-2* | Connect IC AVDD_A to 3.6V (unipolar mode) |
+| J23_A | 2-3 | Connect IC AVDD_A to +1.8V (bipolar mode) |
+| J23_B | 1-2* | Connect IC AVDD_B to 3.6V (unipolar mode) |
+| J23_B | 2-3 | Connect IC AVDD_B to +1.8V (bipolar mode) |
+| J32 | 1-2 | Set IC DVDD_Aand DVDD_B to +3.3V |
+| J32 | 2-3* | Set IC DVDD_Aand DVDD_B to +2.0V |
+| J37_A | 1-2, 3-4* | Connect IN+_A and IN+_B, and IN-_A and IN-_B together. Used when both channel A and B needs same signal source. |
+| J37_A | open | Disconnects IN+_A from IN+_B, and IN-_A from IN-_B. User must apply different signal sources to channel A and B. |
+| J40 | 1-2 | Drive IC CLK pin with signal from SMAconnector J35 |
+| J40 | 2-3* | Drive IC CLK pin with signal from onboard oscillator U21 |
+| RST_A | 1-2* | Connect IC RSTB_A to DVDD (normal operation) |
+| RST_A | 2-3 | Connect IC RSTB_A to GND (reset state) |
+| RST_B | 1-2* | Connect IC RSTB_B to DVDD (normal operation) |
+| RST_B | 2-3 | Connect IC RSTB_B to GND (reset state) |
 
 ## Table 2. ZedBoard Jumper Settings (optional)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                        |
-|----------|------------------|----------------------------------------------------|
-| J18      | 1-2              | VDDIO set for 3.3V                                 |
-| JP11     | 2-3              | Boot from SD card                                  |
-| JP10     | 1-2              | Boot from SD card                                  |
-| JP9      | 1-2              | Boot from SD card                                  |
-| JP8      | 2-3              | Boot from SD card                                  |
-| JP7      | 2-3              | Boot from SD card                                  |
-| JP10     | -                | Boot from SD card                                  |
-| J12      | n/a              | SD card installed                                  |
-| J20      | n/a              | Connected to 12V wall adapter                      |
-| SW8      | Off              | ZedBoard power switch, off while connecting boards |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J18 | 1-2 | VDDIO set for 3.3V |
+| JP11 | 2-3 | Boot from SD card |
+| JP10 | 1-2 | Boot from SD card |
+| JP9 | 1-2 | Boot from SD card |
+| JP8 | 2-3 | Boot from SD card |
+| JP7 | 2-3 | Boot from SD card |
+| JP10 | - | Boot from SD card |
+| J12 | n/a | SD card installed |
+| J20 | n/a | Connected to 12V wall adapter |
+| SW8 | Off | ZedBoard power switch, off while connecting boards |
 
 │
 
 ## Table 3. MAX11284 EV Kit Connectors
 
-| JUMPER   | DESCRIPTION                                                                                                                                                               |
-|----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J8       | USB connector for standalone mode                                                                                                                                         |
-| J1       | External reference input                                                                                                                                                  |
-| J7_A     | External input forADC channel A's IN+ and IN-                                                                                                                             |
-| J7_B     | External input forADC channel B's IN+ and IN-                                                                                                                             |
+| JUMPER | DESCRIPTION |
+| - | - |
+| J8 | USB connector for standalone mode |
+| J1 | External reference input |
+| J7_A | External input forADC channel A's IN+ and IN- |
+| J7_B | External input forADC channel B's IN+ and IN- |
 | J10, J13 | External power connections, 12V. Both wall adapter and screw terminals are provided. When ZedBoard is used these connectors are not necessary if jumper J18 is installed. |
-| J20, J24 | Sync clock out                                                                                                                                                            |
-| J26      | Pmod A, connects toADCA                                                                                                                                                   |
-| J27      | Pmod B, connects toADC B                                                                                                                                                  |
-| J28      | Sync clock input, SMA                                                                                                                                                     |
-| J29      | Split Sync clock in, SMA                                                                                                                                                  |
-| J30      | FMC connector for use with ZedBoard                                                                                                                                       |
-| J35      | External clock input, SMA                                                                                                                                                 |
+| J20, J24 | Sync clock out |
+| J26 | Pmod A, connects toADCA |
+| J27 | Pmod B, connects toADC B |
+| J28 | Sync clock input, SMA |
+| J29 | Split Sync clock in, SMA |
+| J30 | FMC connector for use with ZedBoard |
+| J35 | External clock input, SMA |
 
 ## General Description of Software
 
@@ -387,11 +387,11 @@ Sync Input and Sync Output is applicable to the ZedBoard and is not used in stan
 
 ## Table 4. Analog Input Configurations
 
-| CONFIGURATION   | CONFIGURATION         | SIGNAL PATH INPUT                                                                                                                |                                                    |                                         |
-|-----------------|-----------------------|----------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|-----------------------------------------|
-| No.             | DESCRIPTION           | CONFIGURATION                                                                                                                    | INPUT CONNECTORS                                   | JUMPER POSITIONS                        |
-| 1               | External Inputs       | User-supplied signals                                                                                                            | IN+ and IN- (both channels and A and B)            | J5_A: 1-2 J6_A: 1-2 J5_B: 1-2 J6_B: 1-2 |
-| 2               | ADC Voltage Reference | Voltage Reference Input toADC from MAX6126 or external source (see J1_A and J3_A for channel A, and J1_B and J3_B for channel B) | ADC_REFP and ADC_ REFN (both channels and A and B) | J5_A: 3-4 J6_A: 3-4 J5_B: 3-4 J6_B: 3-4 |
+| CONFIGURATION | CONFIGURATION | SIGNAL PATH INPUT |  |  |
+| - | - | - | - | - |
+| No. | DESCRIPTION | CONFIGURATION | INPUT CONNECTORS | JUMPER POSITIONS |
+| 1 | External Inputs | User-supplied signals | IN+ and IN- (both channels and A and B) | J5_A: 1-2 J6_A: 1-2 J5_B: 1-2 J6_B: 1-2 |
+| 2 | ADC Voltage Reference | Voltage Reference Input toADC from MAX6126 or external source (see J1_A and J3_A for channel A, and J1_B and J3_B for channel B) | ADC_REFP and ADC_ REFN (both channels and A and B) | J5_A: 3-4 J6_A: 3-4 J5_B: 3-4 J6_B: 3-4 |
 
 │
 
@@ -439,9 +439,9 @@ Evaluates: MAX11284
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
-| MAX11284EVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX11284EVKIT# | EVKIT |
 
 # Denotes RoHS compliant.
 
@@ -451,9 +451,9 @@ Evaluates: MAX11284
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -475,103 +475,103 @@ DATE:
 
 max11284\_evkit\_b
 
-|   ITEM | REF_DES                                                                                                                                              | DNI/ DNP   |   QTY | MFG PART #                                                       | MNFCTR                         | VALUE   | DESCRIPTION                                                                                                            |
-|--------|------------------------------------------------------------------------------------------------------------------------------------------------------|------------|-------|------------------------------------------------------------------|--------------------------------|---------|------------------------------------------------------------------------------------------------------------------------|
-|      1 | +5V, +10V, +12V, +1.8V, +2.0V, +3.3V, - 1.8V, A3.6V, D3.6V, +10VEXT, +15VEXT, -                                                                      | -          |    12 | 5005                                                             | KEYSTONE                       | N/A     | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-|      2 | G1, G3, - 10V, G4_A, IN+_A, IN+_B, IN - _A, IN - _B, - 10VEXT, GPIO1_A, GPIO1_B, ADC_INN_A, ADC_INN_B, ADC_INP_A, ADC_INP_B, ADC_CAPR_A, ADC_CAPR_B, | -          |    21 | 5006                                                             | KEYSTONE                       | N/A     | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      3 | C2_A, C2_B, C3_A, C3_B, C5_A, C5_B                                                                                                                   | -          |     6 | GRM188R71C103KA01; ECJ - 1VB1C10; CL10B103KO8NNN                 | MURATA; PANASONIC; SAMSUNG     | 0.01UF  | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; TG= - 55 DEGC TO +125 DEG; TC=X7R                           |
-|      4 | C28, C32, C34, C38, C41 - C47, C51, C52, C56, C66, C67, C79, C84, C88, C93, C94, C106, C107, C110, C117, C118, C120, C170, C4_A, C4_B, C6_A,         | -          |    38 | C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K                | KEMET/MURA TA/TDK              | 0.1UF   | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; - 55degC to + 125degC; +/ - 15% from - 55degC to +125degC;        |
-|      5 | C11_A, C11_B, C12_A, C12_B                                                                                                                           | -          |     4 | GRM1885C1H102FA01                                                | MURATA                         | 1000PF  | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 50V; TOL=1%; MODEL=GRM SERIES; TG= - 55 DEGC TO +125 DEGC; TC=C0G         |
-|      6 | C60, C69, C78, C90, C91, C103, C104, C115, C116, C13_A, C13_B                                                                                        | -          |    11 | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K; EMK107B7105KA | KEMET/MURA TA/TDK/TAIY O YUDEN | 1UF     | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X7R                     |
-|      7 | C14_A, C14_B, C15_A, C15_B                                                                                                                           | -          |     4 | C1608C0G1E103J                                                   | TDK                            | 0.01UF  | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 25V; TOL=5%; MODEL=; TG= - 55 DEGC TO +125 DEGC;                          |
-|      8 | C29, C39                                                                                                                                             | -          |     2 | C0603C181K5GAC                                                   | KEMET                          | 180PF   | CAPACITOR; SMT (0603); CERAMIC CHIP; 180PF; 50V; TOL=10%; MODEL=C0G; TG= - 55 DEGC TO +125 DEGC; TC=+/                 |
+| ITEM | REF_DES | DNI/ DNP | QTY | MFG PART # | MNFCTR | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | +5V, +10V, +12V, +1.8V, +2.0V, +3.3V, - 1.8V, A3.6V, D3.6V, +10VEXT, +15VEXT, - | - | 12 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | G1, G3, - 10V, G4_A, IN+_A, IN+_B, IN - _A, IN - _B, - 10VEXT, GPIO1_A, GPIO1_B, ADC_INN_A, ADC_INN_B, ADC_INP_A, ADC_INP_B, ADC_CAPR_A, ADC_CAPR_B, | - | 21 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 3 | C2_A, C2_B, C3_A, C3_B, C5_A, C5_B | - | 6 | GRM188R71C103KA01; ECJ - 1VB1C10; CL10B103KO8NNN | MURATA; PANASONIC; SAMSUNG | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; TG= - 55 DEGC TO +125 DEG; TC=X7R |
+| 4 | C28, C32, C34, C38, C41 - C47, C51, C52, C56, C66, C67, C79, C84, C88, C93, C94, C106, C107, C110, C117, C118, C120, C170, C4_A, C4_B, C6_A, | - | 38 | C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K | KEMET/MURA TA/TDK | 0.1UF | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; - 55degC to + 125degC; +/ - 15% from - 55degC to +125degC; |
+| 5 | C11_A, C11_B, C12_A, C12_B | - | 4 | GRM1885C1H102FA01 | MURATA | 1000PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1000PF; 50V; TOL=1%; MODEL=GRM SERIES; TG= - 55 DEGC TO +125 DEGC; TC=C0G |
+| 6 | C60, C69, C78, C90, C91, C103, C104, C115, C116, C13_A, C13_B | - | 11 | C0603C105K4RAC; GRM188R71C105KA12; C1608X7R1C105K; EMK107B7105KA | KEMET/MURA TA/TDK/TAIY O YUDEN | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 16V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X7R |
+| 7 | C14_A, C14_B, C15_A, C15_B | - | 4 | C1608C0G1E103J | TDK | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 25V; TOL=5%; MODEL=; TG= - 55 DEGC TO +125 DEGC; |
+| 8 | C29, C39 | - | 2 | C0603C181K5GAC | KEMET | 180PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 180PF; 50V; TOL=10%; MODEL=C0G; TG= - 55 DEGC TO +125 DEGC; TC=+/ |
 
-|   9 | C33                                                                  | -   |   1 | GRM188R71E474KA12                                                    | MURATA                          | 0.47UF               | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.47UF; 25V; TOL=10%; MODEL=GRM SERIES; TG= - 55 DEGC TO +125 DEGC; TC=X7R                              |
-|-----|----------------------------------------------------------------------|-----|-----|----------------------------------------------------------------------|---------------------------------|----------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-|  10 | C86_A, C86_B, C109_A, C109_B                                         | -   |   4 | C0603C102J5GAC; 06035A102JAT2A                                       | KEMET/AVX/ MURATA               | 1000PF               | CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 5%; C0G; - 55degC to +125degC, USE 20 - 1000p - E4 FOR NEW DESIGN                                |
-|  11 | C111, C121                                                           | -   |   2 | C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500 - 102KNE              | KEMET/MURA TA/VENKEL            | 1000PF               | CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 10%; X7R; - 55degC to + 125degC; +/ - 15% from - 55degC to +125degC, USE 20 - 1000p - E4 FOR NEW |
-|  12 | C126, C127                                                           | -   |   2 | C0603C0G500 - 180JNE; C1608C0G1H180J; GRM1885C1H180J                 | VENKEL LTD./TDK/MU RATA         | 18PF                 | CAPACITOR; SMT (0603); CERAMIC CHIP; 18PF; 50V; TOL=5%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=C0G                                           |
-|  13 | CE1, CE2, CE4, CE5, CE10 - CE12, CE14 - CE17, CE19, CE20, CE22, CE24 | -   |  15 | C0805X7R250 - 105KNE; TMK212BJ10;TMK212B7 105KG - T;GRM21BR71E105KA9 | VENKEL LTD./TAIYO YUDEN/MUR ATA | 1UF                  | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 25V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X7R -                                         |
-|  14 | CE3, CE6, CE13, CE18, CE21, CE26                                     | -   |   6 | TMK212BBJ106KG - T; CL21A106KAFN3N                                   | TAIYO YUDEN                     | 10UF                 | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 25V; TOL=10%; MODEL=; TG= - 55 DEGC TO +85 DEGC;                                                  |
-|  15 | CE7 - CE9                                                            | -   |   3 | GRM21BR61E475KA                                                      | MURATA                          | 4.7UF                | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; MODEL=X5R; TG= - 55 DEGC TO +125 DEGC; TC=+/                                       |
-|  16 | CE23B, CE23_A                                                        | -   |   2 | C2012X7R1E475K125AB                                                  | TDK                             | 4.7UF                | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X7R                                         |
-|  17 | D1_A, D1_B, D2_A, D2_B                                               | -   |   4 | BAT54S                                                               | FAIRCHILD SEMICONDUC TOR        | BAT54S               | DIODE; SCH; SCHOTTKY DIODE; SMT (SOT - 23); PIV=30V; IF=0.2A                                                                                 |
-|  18 | D3, D4, DB1                                                          | -   |   3 | MBR0520L                                                             | FAIRCHILD SEMICONDUC TOR        | MBR05 20L            | DIODE, SCHOTTKY, SOD - 123, PIV=20V, Vf=0.385V@If=0.5A, If(ave)=0.5A                                                                         |
-|  19 | DS1, DSB1                                                            | -   |   2 | LG L29K - G2J1 - 24                                                  | OSRAM                           | LG L29K - G2J1 - 24  | DIODE; LED; SMT (0603); Vf=1.7V; If(test)=0.002A; - 40 DEGC TO +100 DEGC                                                                     |
-|  20 | DS2                                                                  | -   |   1 | LS L29K - G1J2 - 1 - Z                                               | OSRAM                           | LS L29K - G1J2 - 1 - | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; - 40 DEGC TO +100 DEGC                                                               |
+| 9 | C33 | - | 1 | GRM188R71E474KA12 | MURATA | 0.47UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.47UF; 25V; TOL=10%; MODEL=GRM SERIES; TG= - 55 DEGC TO +125 DEGC; TC=X7R |
+| - | - | - | - | - | - | - | - |
+| 10 | C86_A, C86_B, C109_A, C109_B | - | 4 | C0603C102J5GAC; 06035A102JAT2A | KEMET/AVX/ MURATA | 1000PF | CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 5%; C0G; - 55degC to +125degC, USE 20 - 1000p - E4 FOR NEW DESIGN |
+| 11 | C111, C121 | - | 2 | C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500 - 102KNE | KEMET/MURA TA/VENKEL | 1000PF | CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 10%; X7R; - 55degC to + 125degC; +/ - 15% from - 55degC to +125degC, USE 20 - 1000p - E4 FOR NEW |
+| 12 | C126, C127 | - | 2 | C0603C0G500 - 180JNE; C1608C0G1H180J; GRM1885C1H180J | VENKEL LTD./TDK/MU RATA | 18PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 18PF; 50V; TOL=5%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=C0G |
+| 13 | CE1, CE2, CE4, CE5, CE10 - CE12, CE14 - CE17, CE19, CE20, CE22, CE24 | - | 15 | C0805X7R250 - 105KNE; TMK212BJ10;TMK212B7 105KG - T;GRM21BR71E105KA9 | VENKEL LTD./TAIYO YUDEN/MUR ATA | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 25V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X7R - |
+| 14 | CE3, CE6, CE13, CE18, CE21, CE26 | - | 6 | TMK212BBJ106KG - T; CL21A106KAFN3N | TAIYO YUDEN | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 25V; TOL=10%; MODEL=; TG= - 55 DEGC TO +85 DEGC; |
+| 15 | CE7 - CE9 | - | 3 | GRM21BR61E475KA | MURATA | 4.7UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; MODEL=X5R; TG= - 55 DEGC TO +125 DEGC; TC=+/ |
+| 16 | CE23B, CE23_A | - | 2 | C2012X7R1E475K125AB | TDK | 4.7UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X7R |
+| 17 | D1_A, D1_B, D2_A, D2_B | - | 4 | BAT54S | FAIRCHILD SEMICONDUC TOR | BAT54S | DIODE; SCH; SCHOTTKY DIODE; SMT (SOT - 23); PIV=30V; IF=0.2A |
+| 18 | D3, D4, DB1 | - | 3 | MBR0520L | FAIRCHILD SEMICONDUC TOR | MBR05 20L | DIODE, SCHOTTKY, SOD - 123, PIV=20V, Vf=0.385V@If=0.5A, If(ave)=0.5A |
+| 19 | DS1, DSB1 | - | 2 | LG L29K - G2J1 - 24 | OSRAM | LG L29K - G2J1 - 24 | DIODE; LED; SMT (0603); Vf=1.7V; If(test)=0.002A; - 40 DEGC TO +100 DEGC |
+| 20 | DS2 | - | 1 | LS L29K - G1J2 - 1 - Z | OSRAM | LS L29K - G1J2 - 1 - | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; - 40 DEGC TO +100 DEGC |
 
-|   21 | G2                                                             | -   |   1 | 5001                        | KEYSTONE                   | N/A                         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-|------|----------------------------------------------------------------|-----|-----|-----------------------------|----------------------------|-----------------------------|----------------------------------------------------------------------------------------------------------------------|
-|   22 | J1, J10, J7_A, J7_B                                            | -   |   4 | OSTTA020161                 | ON - SHORE TECHNOLOGY INC. | OSTTA0 20161                | CONNECTOR; FEMALE; THROUGH HOLE;5MM TERMINAL BLOCK CONNECTOR; STRAIGHT; 2PINS                                        |
-|   23 | J32, J40, J1_A - J3_A, J1_B - J3_B, J23_A, J23_B, RST_A, RST_B | -   |  12 | PBC03SAAN                   | SULLINS                    | PBC03S AAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; - 65 DEGC TO +125 DEGC                                    |
-|   24 | J2, J11, J17, J18, J4_A, J4_B                                  | -   |   6 | PCC02SAAN                   | SULLINS                    | PCC02S AAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125                                 |
-|   25 | J14, J15, J5_A, J5_B, J6_A, J6_B                               | -   |   6 | PBC03DAAN                   | SULLINS ELECTRONICS CORP.  | PBC03D AAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; - 65 DEGC TO +125 DEGC                                    |
-|   26 | J8                                                             | -   |   1 | 10118192 - 0001LF           | FCI CONNECT                | 101181 92 -                 | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS                                              |
-|   27 | J9, J12                                                        | -   |   2 | PBC03SABN                   | SULLINS                    | PBC03S ABN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                            |
-|   28 | J13                                                            | -   |   1 | KLDX - 0202 - B             | KYCON                      | KLDX - 0202 - B             | CONNECTOR; FEMALE; THROUGH HOLE; DC POWER JACK; RIGHT ANGLE; 3PINS                                                   |
-|   29 | J16                                                            | -   |   1 | PBC06SAAN                   | SULLINS ELECTRONICS CORP.  | PBC06S AAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; - 65 DEGC TO +125 DEGC                                    |
-|   30 | J19, J21                                                       | -   |   2 | PBC10SAAN                   | SULLINS ELECTRONICS CORP.  | PBC10S AAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; - 65 DEGC TO +125 DEGC                                   |
-|   31 | J20, J24, J28, J29, J35                                        | -   |   5 | 73391 - 0060                | MOLEX                      | 73391 - 0060                | CONNECTOR; FEMALE; THROUGH HOLE; SMA JACK CONNECTOR; STRAIGHT; 5PINS                                                 |
-|   32 | J26, J27                                                       | -   |   2 | TSW - 106 - 08 - S - D - RA | SAMTEC                     | TSW - 106 - 08 - S - D - RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS;                                                            |
-|   33 | J30                                                            | -   |   1 | ASP - 134604 - 01           | SAMTEC                     | ASP - 134604 - 01           | CONNECTOR; MALE; SMT; HIGH SPEED/HIGH DENSITY OPEN PIN FIELD TERMINAL ARRAY; STRAIGHT; 160PINS                       |
+| 21 | G2 | - | 1 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| - | - | - | - | - | - | - | - |
+| 22 | J1, J10, J7_A, J7_B | - | 4 | OSTTA020161 | ON - SHORE TECHNOLOGY INC. | OSTTA0 20161 | CONNECTOR; FEMALE; THROUGH HOLE;5MM TERMINAL BLOCK CONNECTOR; STRAIGHT; 2PINS |
+| 23 | J32, J40, J1_A - J3_A, J1_B - J3_B, J23_A, J23_B, RST_A, RST_B | - | 12 | PBC03SAAN | SULLINS | PBC03S AAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; - 65 DEGC TO +125 DEGC |
+| 24 | J2, J11, J17, J18, J4_A, J4_B | - | 6 | PCC02SAAN | SULLINS | PCC02S AAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125 |
+| 25 | J14, J15, J5_A, J5_B, J6_A, J6_B | - | 6 | PBC03DAAN | SULLINS ELECTRONICS CORP. | PBC03D AAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; - 65 DEGC TO +125 DEGC |
+| 26 | J8 | - | 1 | 10118192 - 0001LF | FCI CONNECT | 101181 92 - | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |
+| 27 | J9, J12 | - | 2 | PBC03SABN | SULLINS | PBC03S ABN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 28 | J13 | - | 1 | KLDX - 0202 - B | KYCON | KLDX - 0202 - B | CONNECTOR; FEMALE; THROUGH HOLE; DC POWER JACK; RIGHT ANGLE; 3PINS |
+| 29 | J16 | - | 1 | PBC06SAAN | SULLINS ELECTRONICS CORP. | PBC06S AAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; - 65 DEGC TO +125 DEGC |
+| 30 | J19, J21 | - | 2 | PBC10SAAN | SULLINS ELECTRONICS CORP. | PBC10S AAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; - 65 DEGC TO +125 DEGC |
+| 31 | J20, J24, J28, J29, J35 | - | 5 | 73391 - 0060 | MOLEX | 73391 - 0060 | CONNECTOR; FEMALE; THROUGH HOLE; SMA JACK CONNECTOR; STRAIGHT; 5PINS |
+| 32 | J26, J27 | - | 2 | TSW - 106 - 08 - S - D - RA | SAMTEC | TSW - 106 - 08 - S - D - RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; |
+| 33 | J30 | - | 1 | ASP - 134604 - 01 | SAMTEC | ASP - 134604 - 01 | CONNECTOR; MALE; SMT; HIGH SPEED/HIGH DENSITY OPEN PIN FIELD TERMINAL ARRAY; STRAIGHT; 160PINS |
 
-|   34 | J37_A                                                                                                                                                                                   | -   |   1 | PEC02DAAN                                      | SULLINS ELECTRONIC CORP.             | PEC02D AAN   | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                           |
-|------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|-----|------------------------------------------------|--------------------------------------|--------------|-------------------------------------------------------------------------------------|
-|   35 | L1 - L5                                                                                                                                                                                 | -   |   5 | MPZ1608S601A                                   | TDK                                  | 600          | INDUCTOR; SMT (0603); FERRITE - BEAD; 600; TOL=+/ - 25%; 1A; - 55 DEGC TO +125 DEGC |
-|   36 | MECH1 - MECH4                                                                                                                                                                           | -   |   4 | 24427                                          | GENERIC PART                         | 24427        | STANDOFF; FEMALE - THREADED; HEX; M2.5; 20MM; ALUMINUM                              |
-|   37 | R16_A, R16_B, R17_A, R17_B                                                                                                                                                              | -   |   4 | CR0603 - 16W - 000T; CR0603 - 16W - 000RJT     | VENKEL LTD.                          | 0            | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                               |
-|   38 | R18_A, R18_B, R19_A, R19_B                                                                                                                                                              | -   |   4 | CRCW060310R0FK; MCR03EZPFX10R0                 | VISHAY DALE/ROHM                     | 10           | RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM                               |
-|   39 | R20_A, R20_B                                                                                                                                                                            | -   |   2 | CRCW0603100RFK; ERJ - 3EKF1000                 | VISHAY DALE/PANAS ONIC               | 100          | RESISTOR; 0603; 100 OHM; 1%; 100PPM; 0.10W; THICK FILM                              |
-|   40 | R30, R35, R61, R82, R21_A, R21_B                                                                                                                                                        | -   |   6 | CRCW06031003FK; ERJ - 3EKF1003                 | VISHAY DALE/PANAS ONIC               | 100K         | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM                                 |
-|   41 | R130, R131, R133, R136, R138, R140, R145, R146, R148, R22_A, R22_B, R23_A, R23_B                                                                                                        | -   |  13 | CRCW060310K0FK; 9C06031A1002FK; ERJ - 3EKF1002 | VISHAY DALE/YAGEO PHICOMP/PA NASONIC | 10K          | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                  |
-|   42 | R24_A, R24_B, R25_A, R25_B                                                                                                                                                              | -   |   4 | CRCW06034R99FK                                 | VISHAY DALE                          | 4.99         | RESISTOR; 0603; 4.99 OHM; 1%; 100PPM; 0.1W; THICK FILM                              |
-|   43 | R26, R27, R62, R64, R65, R68, R70, R71, R73, R76, R80, R81, R87, R89, R92, R95 - R98, R100 - R102, R105, R108, R132, R134, R137, R139, R141, R143, R144, R147, R149, R150, R152 - R154, | -   |  45 | ERJ - 3EKF28R0V                                | PANASONIC                            | 28           | RESISTOR; 0603; 28 OHM; 1%; 100PPM; 0.10W; THICK FILM                               |
-|   44 | R31, R40                                                                                                                                                                                | -   |   2 | CRCW0603715KFK                                 | VISHAY DALE                          | 715K         | RESISTOR; 0603; 715K OHM; 1%; 100PPM; 0.10W; METAL FILM                             |
-|   45 | R36, R37, R124, R125                                                                                                                                                                    | -   |   4 | CRCW06031001FK; ERJ - 3EKF1001V                | VISHAY DALE; PANASONIC               | 1K           | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                   |
+| 34 | J37_A | - | 1 | PEC02DAAN | SULLINS ELECTRONIC CORP. | PEC02D AAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| - | - | - | - | - | - | - | - |
+| 35 | L1 - L5 | - | 5 | MPZ1608S601A | TDK | 600 | INDUCTOR; SMT (0603); FERRITE - BEAD; 600; TOL=+/ - 25%; 1A; - 55 DEGC TO +125 DEGC |
+| 36 | MECH1 - MECH4 | - | 4 | 24427 | GENERIC PART | 24427 | STANDOFF; FEMALE - THREADED; HEX; M2.5; 20MM; ALUMINUM |
+| 37 | R16_A, R16_B, R17_A, R17_B | - | 4 | CR0603 - 16W - 000T; CR0603 - 16W - 000RJT | VENKEL LTD. | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+| 38 | R18_A, R18_B, R19_A, R19_B | - | 4 | CRCW060310R0FK; MCR03EZPFX10R0 | VISHAY DALE/ROHM | 10 | RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 39 | R20_A, R20_B | - | 2 | CRCW0603100RFK; ERJ - 3EKF1000 | VISHAY DALE/PANAS ONIC | 100 | RESISTOR; 0603; 100 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 40 | R30, R35, R61, R82, R21_A, R21_B | - | 6 | CRCW06031003FK; ERJ - 3EKF1003 | VISHAY DALE/PANAS ONIC | 100K | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM |
+| 41 | R130, R131, R133, R136, R138, R140, R145, R146, R148, R22_A, R22_B, R23_A, R23_B | - | 13 | CRCW060310K0FK; 9C06031A1002FK; ERJ - 3EKF1002 | VISHAY DALE/YAGEO PHICOMP/PA NASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
+| 42 | R24_A, R24_B, R25_A, R25_B | - | 4 | CRCW06034R99FK | VISHAY DALE | 4.99 | RESISTOR; 0603; 4.99 OHM; 1%; 100PPM; 0.1W; THICK FILM |
+| 43 | R26, R27, R62, R64, R65, R68, R70, R71, R73, R76, R80, R81, R87, R89, R92, R95 - R98, R100 - R102, R105, R108, R132, R134, R137, R139, R141, R143, R144, R147, R149, R150, R152 - R154, | - | 45 | ERJ - 3EKF28R0V | PANASONIC | 28 | RESISTOR; 0603; 28 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 44 | R31, R40 | - | 2 | CRCW0603715KFK | VISHAY DALE | 715K | RESISTOR; 0603; 715K OHM; 1%; 100PPM; 0.10W; METAL FILM |
+| 45 | R36, R37, R124, R125 | - | 4 | CRCW06031001FK; ERJ - 3EKF1001V | VISHAY DALE; PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |
 
-|   46 | R48, R77, R151                                      | -   |   3 | CRCW06030000ZS; MCR03EZPJ000; ERJ - 3GEY0R00   | VISHAY DALE/ROHM/ PANASONIC   | 0     | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                            |
-|------|-----------------------------------------------------|-----|-----|------------------------------------------------|-------------------------------|-------|---------------------------------------------------------------------------------------------------------------------------------|
-|   47 | R49, R50                                            | -   |   2 | CRCW06036K04FK                                 | VISHAY DALE                   | 6.04K | RESISTOR; 0603; 6.04K; 1%; 100PPM; 0.10W; THICK FILM                                                                            |
-|   48 | R53                                                 | -   |   1 | CRCW0603150KFK                                 | VISHAY DALE                   | 150K  | RESISTOR, 0603, 150K OHM,1%, 100PPM, 0.10W, THICK FILM                                                                          |
-|   49 | R54, R55                                            | -   |   2 | ERJ - 3EKF4533V                                | PANASONIC                     | 453K  | RESISTOR; 0603; 453K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                         |
-|   50 | R57 - R59, R72                                      | -   |   4 | CRCW0603237KFK; ERJ3EKF2373V                   | VISHAY DALE/PANAS ONIC        | 237K  | RESISTOR; 0603; 237K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                         |
-|   51 | R63                                                 | -   |   1 | ERJ - 3EKF1693V                                | PANASONIC                     | 169K  | RESISTOR; 0603; 169K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                         |
-|   52 | R74                                                 | -   |   1 | CRCW0603105KFK                                 | VISHAY DALE                   | 105K  | RESISTOR; 0603; 105K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                         |
-|   53 | R83                                                 | -   |   1 | CRCW0603100RJN                                 | VISHAY DALE                   | 100   | RESISTOR; 0603; 100 OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                          |
-|   54 | R85                                                 | -   |   1 | CRCW060339K0FK                                 | VISHAY DALE                   | 39K   | RESISTOR, 0603, 39K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                          |
-|   55 | R112 - R114, R119, R122, R123, R166, R161_A, R167_A | -   |   9 | CRCW060349R9FK                                 | VISHAY DALE                   | 49.9  | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                         |
-|   56 | R128                                                | -   |   1 | CRCW060312K0FK                                 | VISHAY DALE                   | 12K   | RESISTOR, 0603, 12K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                          |
-|   57 | R129                                                | -   |   1 | CRCW060315K0FK                                 | VISHAY DALE                   | 15K   | RESISTOR, 0603, 15K OHM,1%, 100PPM, 0.10W, THICK FILM                                                                           |
-|   58 | R135                                                | -   |   1 | CRCW06032K20FK                                 | VISHAY DALE                   | 2.2K  | RESISTOR, 0603, 2.2K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                         |
-|   59 | R142                                                | -   |   1 | CRCW06034K70FK                                 | VISHAY DALE                   | 4.7K  | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK                                                                                  |
-|   60 | SCREW1 - SCREW4                                     | -   |   4 | 29301                                          | KEYSTONE                      | 29301 | MACHINE SCREW; SLOTTED; PAN; M2.5; 6MM; STEEL; ZINC PLATE                                                                       |
-|   61 | SU1 - SU27                                          | -   |  27 | STC02SYAN                                      | SULLINS ELECTRONICS CORP.     | AN    | STC02SY TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 46 | R48, R77, R151 | - | 3 | CRCW06030000ZS; MCR03EZPJ000; ERJ - 3GEY0R00 | VISHAY DALE/ROHM/ PANASONIC | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| - | - | - | - | - | - | - | - |
+| 47 | R49, R50 | - | 2 | CRCW06036K04FK | VISHAY DALE | 6.04K | RESISTOR; 0603; 6.04K; 1%; 100PPM; 0.10W; THICK FILM |
+| 48 | R53 | - | 1 | CRCW0603150KFK | VISHAY DALE | 150K | RESISTOR, 0603, 150K OHM,1%, 100PPM, 0.10W, THICK FILM |
+| 49 | R54, R55 | - | 2 | ERJ - 3EKF4533V | PANASONIC | 453K | RESISTOR; 0603; 453K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 50 | R57 - R59, R72 | - | 4 | CRCW0603237KFK; ERJ3EKF2373V | VISHAY DALE/PANAS ONIC | 237K | RESISTOR; 0603; 237K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 51 | R63 | - | 1 | ERJ - 3EKF1693V | PANASONIC | 169K | RESISTOR; 0603; 169K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 52 | R74 | - | 1 | CRCW0603105KFK | VISHAY DALE | 105K | RESISTOR; 0603; 105K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 53 | R83 | - | 1 | CRCW0603100RJN | VISHAY DALE | 100 | RESISTOR; 0603; 100 OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 54 | R85 | - | 1 | CRCW060339K0FK | VISHAY DALE | 39K | RESISTOR, 0603, 39K OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| 55 | R112 - R114, R119, R122, R123, R166, R161_A, R167_A | - | 9 | CRCW060349R9FK | VISHAY DALE | 49.9 | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 56 | R128 | - | 1 | CRCW060312K0FK | VISHAY DALE | 12K | RESISTOR, 0603, 12K OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| 57 | R129 | - | 1 | CRCW060315K0FK | VISHAY DALE | 15K | RESISTOR, 0603, 15K OHM,1%, 100PPM, 0.10W, THICK FILM |
+| 58 | R135 | - | 1 | CRCW06032K20FK | VISHAY DALE | 2.2K | RESISTOR, 0603, 2.2K OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| 59 | R142 | - | 1 | CRCW06034K70FK | VISHAY DALE | 4.7K | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK |
+| 60 | SCREW1 - SCREW4 | - | 4 | 29301 | KEYSTONE | 29301 | MACHINE SCREW; SLOTTED; PAN; M2.5; 6MM; STEEL; ZINC PLATE |
+| 61 | SU1 - SU27 | - | 27 | STC02SYAN | SULLINS ELECTRONICS CORP. | AN | STC02SY TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
 
-|   62 | SYNC_CLK_IN, SYNC_CLK_OUT   | -   |   2 | 5123            | KEYSTONE              | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; GRAY; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                           |
-|------|-----------------------------|-----|-----|-----------------|-----------------------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-|   63 | T1                          | -   |   1 | TGM - H240V8LF  | HALO ELECTRONICS, INC | TGM - H240V8 LF  | TRANSFORMER; SMT; 1:1:1.3:1.3; DC/DC CONVERTER                                                                                                  |
-|   64 | U1                          | -   |   1 | MAX11284EUG+    | MAXIM                 | MAX11 284EUG     | EVKIT PART; IC; PACKAGE CODE T4066 - 5; TQFN40 - EP                                                                                             |
-|   65 | U2_A,U2_B                   | -   |   2 | MAX6126AASA25+  | MAXIM                 | MAX61 26AASA 25  | IC; SERIES VOLTAGE REFERENCE; ULTRA HIGH PRECISION; ULTRA LOW NOISE VOLTAGE REFERENCE; SOIC8 150MIL; Vout=2.5V, 3ppm/degC max TEMPCO            |
-|   66 | U3, U6                      | -   |   2 | BAS4002A - RPP  | INFINEON              | BAS400 2A - RPP  | DIODE; SCH; LOW VF SCHOTTKY DIODE ARRAY; SMT (SOT - 143); PIV=40V; IF=0.2A                                                                      |
-|   67 | U4,U7,U23                   | -   |   3 | MAX15006CATT+   | MAXIM                 | MAX15 006CAT     | IC; VREG; ULTRA - LOW QUIESCENT - CURRENT LINEAR REGULATOR; TDFN6 - EP 3X3                                                                      |
-|   68 | U5                          | -   |   1 | MAX13256ATB+    | MAXIM                 | MAX13 256ATB     | IC; DRV; 36V H - BRIDGE TRANSFORMER DRIVER FOR ISOLATED SUPPLIES; TDFN10 - EP 3X3                                                               |
-|   69 | U8                          | -   |   1 | MAX15006BATT+   | MAXIM                 | MAX15 006BAT     | IC; VREG; ULTRA - LOW QUIESCENT - CURRENT LINEAR REGULATOR; TDFN6 - EP 3X3                                                                      |
-|   70 | U9 - U11,U13                | -   |   4 | MAX8842ELT+     | MAXIM INTEGRATED      | MAX88 42ELT+     | IC; VREG; ULTRA - LOW - NOISE; HIGH PSRR; LOW - DROPOUT; LINEAR REGULATOR; UDFN6 1.5MM X 1.0MM                                                  |
-|   71 | U12, UB1                    | -   |   2 | 93LC66BT - I/OT | MICROCHIP             | 93LC66 BT - I/OT | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23 - 6                                                                                                |
-|   72 | U14                         | -   |   1 | MAX15006AATT+   | MAXIM                 | MAX15 006AAT     | IC; VREG; ULTRA - LOW QUIESCENT - CURRENT LINEAR REGULATOR; TDFN6 - EP 3X3                                                                      |
-|   73 | U15                         | -   |   1 | MAX664ESA       | MAXIM                 | MAX66 4ESA       | IC, NEGATIVE VOLTAGE REGULATOR, DUAL MODE, 5V/PROGRAMMABLE, 2V TO 16.5V INPUT VOLTAGE RANGE,VS(MAX)= - 18V, SOIC8 - 150MIL, - 40degC TO +85degC |
-|   74 | U16,U17,U19                 | -   |   3 | MAX14934FAWE+   | MAXIM                 | MAX14 934FA      | IC; DISO; 4/0 CHANNEL; 150MBPS; DEFAULT LOW; 5KVRMS DIGITAL ISOLATOR; WSOIC16 300MIL                                                            |
-|   75 | U18, U20                    | -   |   2 | 74LVC2G125DP    | NXP                   | 74LVC2 G125DP    | IC; DRV; DUAL BUS BUFFER/LINE DRIVER; 3 - STATE; TSSOP8                                                                                         |
+| 62 | SYNC_CLK_IN, SYNC_CLK_OUT | - | 2 | 5123 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; GRAY; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| - | - | - | - | - | - | - | - |
+| 63 | T1 | - | 1 | TGM - H240V8LF | HALO ELECTRONICS, INC | TGM - H240V8 LF | TRANSFORMER; SMT; 1:1:1.3:1.3; DC/DC CONVERTER |
+| 64 | U1 | - | 1 | MAX11284EUG+ | MAXIM | MAX11 284EUG | EVKIT PART; IC; PACKAGE CODE T4066 - 5; TQFN40 - EP |
+| 65 | U2_A,U2_B | - | 2 | MAX6126AASA25+ | MAXIM | MAX61 26AASA 25 | IC; SERIES VOLTAGE REFERENCE; ULTRA HIGH PRECISION; ULTRA LOW NOISE VOLTAGE REFERENCE; SOIC8 150MIL; Vout=2.5V, 3ppm/degC max TEMPCO |
+| 66 | U3, U6 | - | 2 | BAS4002A - RPP | INFINEON | BAS400 2A - RPP | DIODE; SCH; LOW VF SCHOTTKY DIODE ARRAY; SMT (SOT - 143); PIV=40V; IF=0.2A |
+| 67 | U4,U7,U23 | - | 3 | MAX15006CATT+ | MAXIM | MAX15 006CAT | IC; VREG; ULTRA - LOW QUIESCENT - CURRENT LINEAR REGULATOR; TDFN6 - EP 3X3 |
+| 68 | U5 | - | 1 | MAX13256ATB+ | MAXIM | MAX13 256ATB | IC; DRV; 36V H - BRIDGE TRANSFORMER DRIVER FOR ISOLATED SUPPLIES; TDFN10 - EP 3X3 |
+| 69 | U8 | - | 1 | MAX15006BATT+ | MAXIM | MAX15 006BAT | IC; VREG; ULTRA - LOW QUIESCENT - CURRENT LINEAR REGULATOR; TDFN6 - EP 3X3 |
+| 70 | U9 - U11,U13 | - | 4 | MAX8842ELT+ | MAXIM INTEGRATED | MAX88 42ELT+ | IC; VREG; ULTRA - LOW - NOISE; HIGH PSRR; LOW - DROPOUT; LINEAR REGULATOR; UDFN6 1.5MM X 1.0MM |
+| 71 | U12, UB1 | - | 2 | 93LC66BT - I/OT | MICROCHIP | 93LC66 BT - I/OT | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23 - 6 |
+| 72 | U14 | - | 1 | MAX15006AATT+ | MAXIM | MAX15 006AAT | IC; VREG; ULTRA - LOW QUIESCENT - CURRENT LINEAR REGULATOR; TDFN6 - EP 3X3 |
+| 73 | U15 | - | 1 | MAX664ESA | MAXIM | MAX66 4ESA | IC, NEGATIVE VOLTAGE REGULATOR, DUAL MODE, 5V/PROGRAMMABLE, 2V TO 16.5V INPUT VOLTAGE RANGE,VS(MAX)= - 18V, SOIC8 - 150MIL, - 40degC TO +85degC |
+| 74 | U16,U17,U19 | - | 3 | MAX14934FAWE+ | MAXIM | MAX14 934FA | IC; DISO; 4/0 CHANNEL; 150MBPS; DEFAULT LOW; 5KVRMS DIGITAL ISOLATOR; WSOIC16 300MIL |
+| 75 | U18, U20 | - | 2 | 74LVC2G125DP | NXP | 74LVC2 G125DP | IC; DRV; DUAL BUS BUFFER/LINE DRIVER; 3 - STATE; TSSOP8 |
 
-|   76 | U21                        | -   |   1 | FXO - HC730 - 2.048                        | FOX                                 | FXO - HC730 - 2.048                                    | OSCILLATOR; SMT 7X5; 15PF; 2.048MHZ; +/ - 100PPM                |
-|------|----------------------------|-----|-----|--------------------------------------------|-------------------------------------|--------------------------------------------------------|-----------------------------------------------------------------|
-|   77 | UB2                        | -   |   1 | FT2232HL                                   | FUTURE TECHNOLOGY DEVICES INTL LTD. | FT2232 HL                                              | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64 |
-|   78 | YB1                        | -   |   1 | ABM7 - 12.000MHZ - D2Y - T                 | ABRACON                             | 12MHZ                                                  | CRYSTAL; SMT ; 18PF; 12MHZ; +/ - 20PPM; +/ - 30PPM              |
-|   79 | C8_A - C10_A, C8_B - C10_B | DNP |   6 | N/A                                        | N/A                                 | ?                                                      | CAPACITOR; 0603 PACKAGE; GENERIC                                |
-|   80 | R186 - R188                | DNP |   3 | CR0603 - 16W - 000T; CR0603 - 16W - 000RJT | VENKEL LTD.                         | 0                                                      | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM           |
-|   81 | -                          | -   |   1 | AK67421 - 1 - R                            | ASSMANN                             | CONNE CTOR; MALE; USB; USB2.0 MICRO CONNE CTION CABLE; |                                                                 |
-|   82 | -                          | -   |   1 | B00ET4KHJ2                                 | CABLE MATTERS                       | USB 2.0 TO 10/100                                      |                                                                 |
-|   83 | -                          | -   |   1 | SDC4/4GB                                   | KINGSTON TECHNOLOGY Y               | ACCESS ORY; MEMOR CARD;                                |                                                                 |
+| 76 | U21 | - | 1 | FXO - HC730 - 2.048 | FOX | FXO - HC730 - 2.048 | OSCILLATOR; SMT 7X5; 15PF; 2.048MHZ; +/ - 100PPM |
+| - | - | - | - | - | - | - | - |
+| 77 | UB2 | - | 1 | FT2232HL | FUTURE TECHNOLOGY DEVICES INTL LTD. | FT2232 HL | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64 |
+| 78 | YB1 | - | 1 | ABM7 - 12.000MHZ - D2Y - T | ABRACON | 12MHZ | CRYSTAL; SMT ; 18PF; 12MHZ; +/ - 20PPM; +/ - 30PPM |
+| 79 | C8_A - C10_A, C8_B - C10_B | DNP | 6 | N/A | N/A | ? | CAPACITOR; 0603 PACKAGE; GENERIC |
+| 80 | R186 - R188 | DNP | 3 | CR0603 - 16W - 000T; CR0603 - 16W - 000RJT | VENKEL LTD. | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+| 81 | - | - | 1 | AK67421 - 1 - R | ASSMANN | CONNE CTOR; MALE; USB; USB2.0 MICRO CONNE CTION CABLE; |  |
+| 82 | - | - | 1 | B00ET4KHJ2 | CABLE MATTERS | USB 2.0 TO 10/100 |  |
+| 83 | - | - | 1 | SDC4/4GB | KINGSTON TECHNOLOGY Y | ACCESS ORY; MEMOR CARD; |  |
 
 TOTA
 

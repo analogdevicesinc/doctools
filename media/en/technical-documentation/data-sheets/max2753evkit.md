@@ -5,21 +5,21 @@ The MAX2753 evaluation kit (EV kit) simplifies evaluation of the MAX2753 VCO. Th
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| C2, C3, C4    |     3 | 220pF ±5% ceramic capacitors (0603) Murata GRM39COH0G221J50   |
-| C1, C5        |     2 | 0.1µF ±5% ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA |
-| R1, R2        |     2 | 1k Ω ±5% resistors (0603)                                     |
-| OUTP, OUTN    |     2 | SMA connector (PC edge-mount) EFJohnson 142-0701-801          |
-| JU1           |     4 | 3-pin headers                                                 |
-| U1            |     1 | MAX2753EUA                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C3, C4 | 3 | 220pF ±5% ceramic capacitors (0603) Murata GRM39COH0G221J50 |
+| C1, C5 | 2 | 0.1µF ±5% ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA |
+| R1, R2 | 2 | 1k Ω ±5% resistors (0603) |
+| OUTP, OUTN | 2 | SMA connector (PC edge-mount) EFJohnson 142-0701-801 |
+| JU1 | 4 | 3-pin headers |
+| U1 | 1 | MAX2753EUA |
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          |
-|--------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Murata Electronics | 800-831-9172 | 814-238-0490 |
-| Taiyo Yuden        | 408-573-4150 | 408-573-4159 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX2753 when contacting these component suppliers.
 
@@ -48,9 +48,9 @@ This section lists  the  recommended test equipment to verify  operation of the 
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE        | PIN-PACKAGE   |
-|---------------|--------------------|---------------|
-| MAX2753 EVKIT | -40 ° C to +85 ° C | 8 µ MAX       |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX2753 EVKIT | -40 ° C to +85 ° C | 8 µ MAX |
 
 - A 50 Ω SMA cable
 - A 50 Ω SMA termination

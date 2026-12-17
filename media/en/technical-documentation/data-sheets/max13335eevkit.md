@@ -13,15 +13,15 @@ The EV kit operates from a +3.3V or +5V power supply that  provides  100mA  of  
 
 Windows XP M -, Windows Vista M -, and Windows M 7-compatible software is provided to facilitate configuration.  The  EV  kit  software  controls  the  on-board microcontroller over the USB,  which  generates  I 2 C commands.
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                            |
-|-----------------------|-------|------------------------------------------------------------------------|
-| C1-C4                 |     4 | 4.7 F F Q 10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E475K |
-| C5, C6, C7            |     3 | 1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K   |
-| C8, C102, C113, C115  |     4 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M |
-| C9                    |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K  |
-| C10-C17, C117         |     0 | Not installed, ceramic capacitors (0603)                               |
-| C101, C103-C110, C121 |    10 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C111, C112            |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 4.7 F F Q 10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E475K |
+| C5, C6, C7 | 3 | 1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K |
+| C8, C102, C113, C115 | 4 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M |
+| C9 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C10-C17, C117 | 0 | Not installed, ceramic capacitors (0603) |
+| C101, C103-C110, C121 | 10 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C111, C112 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
 
 Windows, Windows XP and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -44,18 +44,18 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                            |
-|-----------------|-------|------------------------------------------------------------------------|
-| C114, C122-C125 |     5 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K   |
-| C116            |     1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K |
-| C118, C119      |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J     |
-| C120            |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K   |
-| D1              |     1 | Bidirectional quad TVS (SOT563) ON Semi NUP4102XV6                     |
-| D101            |     1 | Green LED (0603)                                                       |
-| FB101           |     0 | Not installed, ferrite bead-short (PC trace) (0603)                    |
-| JU1             |     1 | 3-pin header                                                           |
-| JU2-JU5         |     4 | 2-pin headers                                                          |
-| P101            |     1 | -20V, -2.4A p-channel MOSFET (3 SuperSOT) Fairchild FDN304P_NL         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C114, C122-C125 | 5 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C116 | 1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K |
+| C118, C119 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C120 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K |
+| D1 | 1 | Bidirectional quad TVS (SOT563) ON Semi NUP4102XV6 |
+| D101 | 1 | Green LED (0603) |
+| FB101 | 0 | Not installed, ferrite bead-short (PC trace) (0603) |
+| JU1 | 1 | 3-pin header |
+| JU2-JU5 | 4 | 2-pin headers |
+| P101 | 1 | -20V, -2.4A p-channel MOSFET (3 SuperSOT) Fairchild FDN304P_NL |
 
 1
 
@@ -67,55 +67,55 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| U103          |     1 | UART-to-USB converter (32 TQFP, 7mmx7mm)             |
-| U104          |     1 | 3.3V, 300mA regulator (5 SOT23) Maxim MAX8888EZK33+T |
-| U105          |     1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8511EXK25+T  |
-| U106, U107    |     2 | Level translators (10 F MAX M ) Maxim MAX1840EUB+    |
-| USB           |     1 | USB type-B, right-angle female connector             |
-| Y101          |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0   |
-| Y102          |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0    |
-| -             |     1 | USB-A male to USB-B male cable, 6ft                  |
-| -             |     5 | Shunts                                               |
-| -             |     1 | PCB: MAX13335E EVALUATION KIT                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U103 | 1 | UART-to-USB converter (32 TQFP, 7mmx7mm) |
+| U104 | 1 | 3.3V, 300mA regulator (5 SOT23) Maxim MAX8888EZK33+T |
+| U105 | 1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8511EXK25+T |
+| U106, U107 | 2 | Level translators (10 F MAX M ) Maxim MAX1840EUB+ |
+| USB | 1 | USB type-B, right-angle female connector |
+| Y101 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y102 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 1 | USB-A male to USB-B male cable, 6ft |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX13335E EVALUATION KIT |
 
-| DESIGNATION                                 |   QTY | DESCRIPTION                                                                |
-|---------------------------------------------|-------|----------------------------------------------------------------------------|
-| R1-R4                                       |     4 | 1k I Q 1% resistors (0603)                                                 |
-| R5, R6, R11, R12, R19-R22, R103, R104, R109 |     0 | Not installed, resistors (0603)                                            |
-| R7, R23, R24, R25                           |     4 | 20 I Q 1% resistors (0603)                                                 |
-| R8, R9, R10                                 |     3 | 4.7k I Q 5% resistors (0603)                                               |
-| R13-R16                                     |     4 | 100k I Q 1% resistors (0603)                                               |
-| R17, R18, R101                              |     3 | 0 I Q 5% resistors (0603)                                                  |
-| R102                                        |     1 | 220 I Q 5% resistor (0603)                                                 |
-| R105                                        |     1 | 1.5k I Q 5% resistor (0603)                                                |
-| R106, R107                                  |     2 | 27 I Q 5% resistors (0603)                                                 |
-| R108                                        |     1 | 1k I Q 5% resistor (0603)                                                  |
-| U1                                          |     1 | Auxiliary input audio amplifier with I 2 C (16 QSOP) Maxim MAX13335EGEE/V+ |
-| U101                                        |     1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                    |
-| U102                                        |     0 | Not installed EEPROM (8 SO)                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1-R4 | 4 | 1k I Q 1% resistors (0603) |
+| R5, R6, R11, R12, R19-R22, R103, R104, R109 | 0 | Not installed, resistors (0603) |
+| R7, R23, R24, R25 | 4 | 20 I Q 1% resistors (0603) |
+| R8, R9, R10 | 3 | 4.7k I Q 5% resistors (0603) |
+| R13-R16 | 4 | 100k I Q 1% resistors (0603) |
+| R17, R18, R101 | 3 | 0 I Q 5% resistors (0603) |
+| R102 | 1 | 220 I Q 5% resistor (0603) |
+| R105 | 1 | 1.5k I Q 5% resistor (0603) |
+| R106, R107 | 2 | 27 I Q 5% resistors (0603) |
+| R108 | 1 | 1k I Q 5% resistor (0603) |
+| U1 | 1 | Auxiliary input audio amplifier with I 2 C (16 QSOP) Maxim MAX13335EGEE/V+ |
+| U101 | 1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U102 | 0 | Not installed EEPROM (8 SO) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| ON Semiconductor                       | 602-244-6600 | www.onsemi.com              |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
 
 Note: Indicate that you are using the MAX13335E when contacting these component suppliers.
 
 ## MAX13335E EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| Install.exe             | Installs the EV kit files on your computer |
-| MAX13335E.exe           | Application program                        |
-| CDM20600.exe            | Installs the USB device driver             |
-| Uninstall.exe           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.pdf | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| Install.exe | Installs the EV kit files on your computer |
+| MAX13335E.exe | Application program |
+| CDM20600.exe | Installs the USB device driver |
+| Uninstall.exe | Uninstalls the EV kit software |
+| USB_Driver_Help_200.pdf | USB driver installation help file |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -152,18 +152,18 @@ The  EV  kit  is  fully  assembled  and  tested.  Follow  the steps below to ver
 
 ## Table 1. Jumper Positions (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                   |
-|----------|------------------|-----------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | On-board VDD supply. Connects the on-board USB +5V to VDD.                                    |
-| JU1      | 2-3              | External VDD supply. Externally supply VDD with +3.3V or +5V.                                 |
-| JU2      | 1-2*             | On-board VL supply. Connects the on-board VDD to the logic-level translator output supply VL. |
-| JU2      | Pin 1            | External VL supply. Externally supply VL with +3.3V or +5V.                                   |
-| JU3      | 1-2*             | On-board I 2 C. Connects the IC's INT output to the on-board microcontroller.                 |
-| JU3      | Pin 1            | User-supplied I 2 C. Connects the IC's INT output to the user-supplied microcontroller.       |
-| JU4      | 1-2*             | On-board I 2 C. Connects the on-board SDA signal to the SDA PCB pad.                          |
-| JU4      | Pin 1            | User-supplied I 2 C. Open the jumper and apply the SDA signal to the SDA PCB pad.             |
-| JU5      | 1-2*             | On-board I 2 C. Connects the on-board SCL signal to the SCL PCB pad.                          |
-| JU5      | Pin 1            | User-supplied I 2 C. Open the jumper and apply the SCL signal to the SCL pad.                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | On-board VDD supply. Connects the on-board USB +5V to VDD. |
+| JU1 | 2-3 | External VDD supply. Externally supply VDD with +3.3V or +5V. |
+| JU2 | 1-2* | On-board VL supply. Connects the on-board VDD to the logic-level translator output supply VL. |
+| JU2 | Pin 1 | External VL supply. Externally supply VL with +3.3V or +5V. |
+| JU3 | 1-2* | On-board I 2 C. Connects the IC's INT output to the on-board microcontroller. |
+| JU3 | Pin 1 | User-supplied I 2 C. Connects the IC's INT output to the user-supplied microcontroller. |
+| JU4 | 1-2* | On-board I 2 C. Connects the on-board SDA signal to the SDA PCB pad. |
+| JU4 | Pin 1 | User-supplied I 2 C. Open the jumper and apply the SDA signal to the SDA PCB pad. |
+| JU5 | 1-2* | On-board I 2 C. Connects the on-board SCL signal to the SCL PCB pad. |
+| JU5 | Pin 1 | User-supplied I 2 C. Open the jumper and apply the SCL signal to the SCL pad. |
 
 * Default position.
 
@@ -338,8 +338,8 @@ Figure 8. MAX13335E EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13335EEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -352,8 +352,8 @@ Figure 8. MAX13335E EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

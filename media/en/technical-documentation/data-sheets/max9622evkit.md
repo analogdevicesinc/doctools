@@ -18,28 +18,28 @@ The MAX9622 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9622EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1            |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K TDK C1608X5R0J475K |
-| C2            |     1 | 1 F F Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E105K TDK C1608X5R1E105M    |
-| C3            |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K  |
-| C4, C5, C6    |     0 | Not installed, ceramic capacitors (0603)                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K TDK C1608X5R0J475K |
+| C2 | 1 | 1 F F Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E105K TDK C1608X5R1E105M |
+| C3 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C4, C5, C6 | 0 | Not installed, ceramic capacitors (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| IN, OUT       |     2 | 50 I BNC PCB vertical-mount connectors                  |
-| R1            |     1 | 49.9 I Q 1% resistor (0603)                             |
-| R2, R3, R8    |     0 | Not installed, resistors-PCB short (0603)               |
-| R4, R5        |     2 | 1k I Q 1% resistors (0603)                              |
-| R6, R7        |     2 | 10k I Q 1% resistors (0603)                             |
-| U1            |     1 | High-bandwidth single op amp (5 SC70) Maxim MAX9622AXK+ |
-| -             |     1 | PCB: MAX9622 EVALUATION KIT+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| IN, OUT | 2 | 50 I BNC PCB vertical-mount connectors |
+| R1 | 1 | 49.9 I Q 1% resistor (0603) |
+| R2, R3, R8 | 0 | Not installed, resistors-PCB short (0603) |
+| R4, R5 | 2 | 1k I Q 1% resistors (0603) |
+| R6, R7 | 2 | 10k I Q 1% resistors (0603) |
+| U1 | 1 | High-bandwidth single op amp (5 SC70) Maxim MAX9622AXK+ |
+| - | 1 | PCB: MAX9622 EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -49,10 +49,10 @@ The MAX9622 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note : Indicate that you are using the MAX9622 when contacting these component suppliers.
 
@@ -141,8 +141,8 @@ Figure 4. MAX9622 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/09           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/09 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

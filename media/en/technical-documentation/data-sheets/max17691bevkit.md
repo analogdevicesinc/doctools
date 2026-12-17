@@ -70,19 +70,19 @@ the isolated output voltage. The device integrates a 76V nMOSFET and reduces  th
 
 ## Table 1. Converter SYNC Jumper (JU1) Settings
 
-| SHUNT POSITION   | SYNC/DITHER PIN                                                                                                       | MAX17691B OPERATION                                   |
-|------------------|-----------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
-| 1-2*             | Connected to GND.                                                                                                     | SYNC/DITHER function disabled                         |
-| Not installed    | Need to connect JU1 to an external clock for external synchronization or implement dithering on the SYNC/ DITHER pin. | External clock synchronization or frequency dithering |
+| SHUNT POSITION | SYNC/DITHER PIN | MAX17691B OPERATION |
+| - | - | - |
+| 1-2* | Connected to GND. | SYNC/DITHER function disabled |
+| Not installed | Need to connect JU1 to an external clock for external synchronization or implement dithering on the SYNC/ DITHER pin. | External clock synchronization or frequency dithering |
 
 * Default position.
 
 ## Table 2. Converter EN/UVLO Jumper (JU2) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                 | MAX17691B                                                     |
-|------------------|-------------------------------------------------------------|---------------------------------------------------------------|
-| 1-2              | Connected to VIN.                                           | Converter is always enabled                                   |
-| Not installed*   | Connected to the center node of resistor divider R2 and R3. | UVLO level is set by the resistor divider between VIN and GND |
+| SHUNT POSITION | EN/UVLO PIN | MAX17691B |
+| - | - | - |
+| 1-2 | Connected to VIN. | Converter is always enabled |
+| Not installed* | Connected to the center node of resistor divider R2 and R3. | UVLO level is set by the resistor divider between VIN and GND |
 
 ## EV Kit Performance Report
 
@@ -176,13 +176,13 @@ MAX17691B, SOFT-START
 
 ## Component Suppliers
 
-| SUPPLIER             | WEBSITE           |
-|----------------------|-------------------|
-| Wurth Electronic     | www.we-online.com |
-| Coilcraft Inc        | www.coilcraft.com |
-| Murata Manufacturing | www.murata.com    |
-| Panasonic Corp       | www.panasonic.com |
-| Vishay Dale          | www.vishay.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Wurth Electronic | www.we-online.com |
+| Coilcraft Inc | www.coilcraft.com |
+| Murata Manufacturing | www.murata.com |
+| Panasonic Corp | www.panasonic.com |
+| Vishay Dale | www.vishay.com |
 
 Note:
 
@@ -190,8 +190,8 @@ Indicate that you are using the MAX17691B EV when contacting these component sup
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17691BEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -210,46 +210,46 @@ FREQUENCY(MHz) MEASURED ON THE MAX17691BEVKIT#WITH FB1= SHORT L1 = 15μH, C17, C
 
 ## MAX17691B EV Kit Bill of Materials
 
-|   ITEM | PART REFERENCE   |   QTY | SPECIFICATION                                                                          | MANUFACTURER PART NUMBER               |
-|--------|------------------|-------|----------------------------------------------------------------------------------------|----------------------------------------|
-|      1 | C1               |     1 | 47μF ±20% ,80V;Aluminium capacitor                                                     | Panasonic EEE-FK1K470P                 |
-|      2 | C4               |     1 | 2.2μF ±10%, 16V, X7R ceramic capacitor (0603)                                          | Murata GRM188Z71C225KE43               |
-|      3 | C5, C14          |     2 | 150pF ±5%, 100V, C0G ceramic capacitor (0402)                                          | TDK C1005C0G2A151J050BA                |
-|      4 | C7               |     1 | 0.01μF ±10%, 50V, X7R ceramic capacitor (0402)                                         | Murata GRM155R71H103KA88               |
-|      5 | C8               |     1 | 100pF ±10%, 50V, C0G ceramic capacitor (0402)                                          | Murata GRM1555C1H101JA01               |
-|      6 | C9               |     1 | 220pF ±10%, 100V, X7R ceramic capacitor (0402)                                         | Murata GRM155R72A221KA01               |
-|      7 | C10, C11         |     2 | 100μF ±20%, 6.3V, X7S ceramic capacitor (1210)                                         | Taiyo Yuden JMK325AC7107MM-P           |
-|      8 | C13              |     1 | 1000pF ±10%, 3000V, X7R ceramic capacitor (1812)                                       | Vishay HV1812Y102KXHATHV               |
-|      9 | C15              |     1 | 0.1μF ±10%, 50V, X7R ceramic capacitor (0402)                                          | Murata GRM155R71H104KE14               |
-|     10 | C16              |     1 | 0.1μF ±10%, 16V, X7R ceramic capacitor (0402)                                          | Murata GRM155R71C104KA88               |
-|     11 | C20              |     1 | 10μF ±10%, 50V, X7R ceramic capacitor (1210)                                           | Murata GRM32ER71H106KA12               |
-|     12 | C21              |     1 | 0.1μF ±10%, 100V, X7R ceramic capacitor (0603)                                         | Murata GRM188R72A104KA35               |
-|     13 | C23              |     1 | 0.1μF ±10%, 25V, X7R ceramic capacitor (0603)                                          | Murata GRM188R71E104KA01               |
-|     14 | D1               |     1 | Zener, 24V, 0.25W                                                                      | Central Semi CMDZ5252B                 |
-|     15 | D2               |     1 | Schottky diode, 60V,8A                                                                 | Diodes SBR8U60P5                       |
-|     16 | D3               |     1 | Zener, 5.6V, 500mW                                                                     | Central Semi CMZ5919B                  |
-|     17 | D4               |     1 | Schottky diode, 100V,0.25A                                                             | Nexperia BAT46WJ                       |
-|     18 | D5               |     1 | Schottky diode, 100V,1A                                                                | Diodes DFLS1100-7                      |
-|     19 | R2               |     1 | 280kΩ, 1%, 0402                                                                        | Panasonic ERJ-2RKF2803                 |
-|     20 | R3               |     1 | 22kΩ, 1%, 0402                                                                         | Vishay CRCW040222K0FK                  |
-|     21 | R4               |     1 | 169kΩ, 1%, 0603                                                                        | Panasonic ERJ-3EKF1693                 |
-|     22 | R5               |     1 | 10kΩ, 1%, 0402                                                                         | Vishay CRCW040210K0FK                  |
-|     23 | R6               |     1 | 105kΩ, 1%, 0402                                                                        | Vishay CRCW0402105KFK                  |
-|     24 | R7               |     1 | 2.2Ω, 1%, 0603                                                                         | Panasonic ERJ-3RQF2R2                  |
-|     25 | R8               |     1 | 4.7Ω, 1%, 0402                                                                         | Vishay CRCW04024R70FK                  |
-|     26 | R9               |     1 | 66.5kΩ, 1%, 0402                                                                       | Panasonic ERJ-2RKF5602                 |
-|     27 | R10              |     1 | 21kΩ, 1%, 0402                                                                         | Panasonic ERJ-2RKF2102                 |
-|     28 | R11              |     1 | 33Ω, 1%, 0603                                                                          | Vishay CRCW060333R0FK                  |
-|     29 | R12              |     1 | 0Ω, 0%, 0402                                                                           | Panasonic ERJ-2GE0R00                  |
-|     30 | R17              |     1 | 49.9Ω, 1%, 0603                                                                        | Vishay CRCW060349R9FK                  |
-|     31 | T1               |     1 | EP10,8-pin SMT, 1500VRMS Isolation, 22µH ±10% ,2.8A,(3-4):(5,6-7,8):(1-2)= 3:1:1.5,±1% | Coilcraft ZB1021-AL or Wurth 750318935 |
-|     32 | U1               |     1 | 4.2V-60V No-Opto Isolated Flyback Converter with Integrated FET                        | MAX17691BATC+                          |
-|     33 | C2, C17-C19      |     4 | OPEN: Capacitor (1210)                                                                 | NA                                     |
-|     34 | L1               |     1 | OPEN: Inductor (4mm x 4mm)                                                             | NA                                     |
-|     35 | C3, C6, C12,C22  |     4 | OPEN: Capacitor (0402)                                                                 | NA                                     |
-|     36 | R1               |     1 | OPEN: Resistor (0402)                                                                  | NA                                     |
-|     37 | R13              |     1 | OPEN: Resistor (0805)                                                                  | NA                                     |
-|     38 | FB1              |     1 | OPEN: Ferrite Bead (0805)                                                              | NA                                     |
+| ITEM | PART REFERENCE | QTY | SPECIFICATION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C1 | 1 | 47μF ±20% ,80V;Aluminium capacitor | Panasonic EEE-FK1K470P |
+| 2 | C4 | 1 | 2.2μF ±10%, 16V, X7R ceramic capacitor (0603) | Murata GRM188Z71C225KE43 |
+| 3 | C5, C14 | 2 | 150pF ±5%, 100V, C0G ceramic capacitor (0402) | TDK C1005C0G2A151J050BA |
+| 4 | C7 | 1 | 0.01μF ±10%, 50V, X7R ceramic capacitor (0402) | Murata GRM155R71H103KA88 |
+| 5 | C8 | 1 | 100pF ±10%, 50V, C0G ceramic capacitor (0402) | Murata GRM1555C1H101JA01 |
+| 6 | C9 | 1 | 220pF ±10%, 100V, X7R ceramic capacitor (0402) | Murata GRM155R72A221KA01 |
+| 7 | C10, C11 | 2 | 100μF ±20%, 6.3V, X7S ceramic capacitor (1210) | Taiyo Yuden JMK325AC7107MM-P |
+| 8 | C13 | 1 | 1000pF ±10%, 3000V, X7R ceramic capacitor (1812) | Vishay HV1812Y102KXHATHV |
+| 9 | C15 | 1 | 0.1μF ±10%, 50V, X7R ceramic capacitor (0402) | Murata GRM155R71H104KE14 |
+| 10 | C16 | 1 | 0.1μF ±10%, 16V, X7R ceramic capacitor (0402) | Murata GRM155R71C104KA88 |
+| 11 | C20 | 1 | 10μF ±10%, 50V, X7R ceramic capacitor (1210) | Murata GRM32ER71H106KA12 |
+| 12 | C21 | 1 | 0.1μF ±10%, 100V, X7R ceramic capacitor (0603) | Murata GRM188R72A104KA35 |
+| 13 | C23 | 1 | 0.1μF ±10%, 25V, X7R ceramic capacitor (0603) | Murata GRM188R71E104KA01 |
+| 14 | D1 | 1 | Zener, 24V, 0.25W | Central Semi CMDZ5252B |
+| 15 | D2 | 1 | Schottky diode, 60V,8A | Diodes SBR8U60P5 |
+| 16 | D3 | 1 | Zener, 5.6V, 500mW | Central Semi CMZ5919B |
+| 17 | D4 | 1 | Schottky diode, 100V,0.25A | Nexperia BAT46WJ |
+| 18 | D5 | 1 | Schottky diode, 100V,1A | Diodes DFLS1100-7 |
+| 19 | R2 | 1 | 280kΩ, 1%, 0402 | Panasonic ERJ-2RKF2803 |
+| 20 | R3 | 1 | 22kΩ, 1%, 0402 | Vishay CRCW040222K0FK |
+| 21 | R4 | 1 | 169kΩ, 1%, 0603 | Panasonic ERJ-3EKF1693 |
+| 22 | R5 | 1 | 10kΩ, 1%, 0402 | Vishay CRCW040210K0FK |
+| 23 | R6 | 1 | 105kΩ, 1%, 0402 | Vishay CRCW0402105KFK |
+| 24 | R7 | 1 | 2.2Ω, 1%, 0603 | Panasonic ERJ-3RQF2R2 |
+| 25 | R8 | 1 | 4.7Ω, 1%, 0402 | Vishay CRCW04024R70FK |
+| 26 | R9 | 1 | 66.5kΩ, 1%, 0402 | Panasonic ERJ-2RKF5602 |
+| 27 | R10 | 1 | 21kΩ, 1%, 0402 | Panasonic ERJ-2RKF2102 |
+| 28 | R11 | 1 | 33Ω, 1%, 0603 | Vishay CRCW060333R0FK |
+| 29 | R12 | 1 | 0Ω, 0%, 0402 | Panasonic ERJ-2GE0R00 |
+| 30 | R17 | 1 | 49.9Ω, 1%, 0603 | Vishay CRCW060349R9FK |
+| 31 | T1 | 1 | EP10,8-pin SMT, 1500VRMS Isolation, 22µH ±10% ,2.8A,(3-4):(5,6-7,8):(1-2)= 3:1:1.5,±1% | Coilcraft ZB1021-AL or Wurth 750318935 |
+| 32 | U1 | 1 | 4.2V-60V No-Opto Isolated Flyback Converter with Integrated FET | MAX17691BATC+ |
+| 33 | C2, C17-C19 | 4 | OPEN: Capacitor (1210) | NA |
+| 34 | L1 | 1 | OPEN: Inductor (4mm x 4mm) | NA |
+| 35 | C3, C6, C12,C22 | 4 | OPEN: Capacitor (0402) | NA |
+| 36 | R1 | 1 | OPEN: Resistor (0402) | NA |
+| 37 | R13 | 1 | OPEN: Resistor (0805) | NA |
+| 38 | FB1 | 1 | OPEN: Ferrite Bead (0805) | NA |
 
 ## Evaluates: MAX17691B 5V Output-Voltage Application
 
@@ -299,10 +299,10 @@ MAX17691B EV Kit Layout- Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 10/20           | Initial release                                                                                                             | -               |
-|                 1 | 4/21            | Updated the General Description , Table 2, and the Component Supplier table; added TOC07 and replaced the Bill of Materials | 1-4             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/20 | Initial release | - |
+| 1 | 4/21 | Updated the General Description , Table 2, and the Component Supplier table; added TOC07 and replaced the Bill of Materials | 1-4 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

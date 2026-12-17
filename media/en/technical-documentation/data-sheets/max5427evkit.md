@@ -9,15 +9,15 @@ This EV kit can also be used to evaluate the MAX5428 and MAX5429 digital potenti
 
 Windows is a registered trademark of Microsoft Corp. µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                          |
-|---------------|-------|------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M                                     |
-| C2            |     1 | 22µF ±20%, 16V X5R ceramic capacitor (1812) TDK C4532X7R1C226M                                       |
-| D1            |     1 | Green surface-mount LED                                                                              |
-| D2            |     1 | Dual Schottky diode (SOT23) Diodes Inc BAT54C or Fairchild BAT54C or General Semiconductor or BAT54C |
-| J1            |     1 | DB-25 right-angle plug (male)                                                                        |
-| R1            |     1 | 1.6k Ω ±5% resistor (1206)                                                                           |
-| U1            |     1 | 8-pin µMAX socket Wells-CTI 656-1082211                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M |
+| C2 | 1 | 22µF ±20%, 16V X5R ceramic capacitor (1812) TDK C4532X7R1C226M |
+| D1 | 1 | Green surface-mount LED |
+| D2 | 1 | Dual Schottky diode (SOT23) Diodes Inc BAT54C or Fairchild BAT54C or General Semiconductor or BAT54C |
+| J1 | 1 | DB-25 right-angle plug (male) |
+| R1 | 1 | 1.6k Ω ±5% resistor (1206) |
+| U1 | 1 | 8-pin µMAX socket Wells-CTI 656-1082211 |
 
 <!-- image -->
 
@@ -30,23 +30,23 @@ Windows is a registered trademark of Microsoft Corp. µMAX is a registered trade
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX5427EVKIT | 0°C to +70°C | 8 µMAX       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5427EVKIT | 0°C to +70°C | 8 µMAX |
 
 Note: To evaluate the MAX5428 or the MAX5429, request a free sample of MAX5428EUA or MAX5429EUA with the MAX5427EVKIT.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| U1*           |     5 | Digital potentiometer (8-pin µMAX) MAX5427EUA         |
-| U2            |     1 | Low-voltage, analog switch (6-pin SOT23) MAX4544EUT   |
-| U3            |     1 | Low-voltage level translator (10-pin µMAX) MAX1840EUB |
-| -             |     1 | MAX5427 PC board                                      |
-| -             |     1 | 3 1/2in software disk MAX5427 evaluation kit          |
-| -             |     1 | MAX5427 data sheet                                    |
-| -             |     1 | MAX5427 EV kit data sheet                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1* | 5 | Digital potentiometer (8-pin µMAX) MAX5427EUA |
+| U2 | 1 | Low-voltage, analog switch (6-pin SOT23) MAX4544EUT |
+| U3 | 1 | Low-voltage level translator (10-pin µMAX) MAX1840EUB |
+| - | 1 | MAX5427 PC board |
+| - | 1 | 3 1/2in software disk MAX5427 evaluation kit |
+| - | 1 | MAX5427 data sheet |
+| - | 1 | MAX5427 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -58,13 +58,13 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| Diodes Inc.             | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fairchild Semiconductor | 888-522-5372 | -            | www.fairchildsemi.com |
-| General Semiconductor   | 760-804-9258 | 760-804-9259 | www.gensemi.com       |
-| TDK                     | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Wells-CTI               | 623-581-5330 | 623-780-3987 | www.wellscti.com      |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | - | www.fairchildsemi.com |
+| General Semiconductor | 760-804-9258 | 760-804-9259 | www.gensemi.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Wells-CTI | 623-581-5330 | 623-780-3987 | www.wellscti.com |
 
 Note: Indicate that you are using the MAX5427 when contacting these component suppliers.
 

@@ -39,18 +39,18 @@ The  HMC451LP3(E)  is  an  efficient  GaAs  PHEMT MMIC Medium Power Amplifier ho
 
 ## Electrical Specifications, T A = +25° C, Vdd 1 = Vdd 2 = +5V
 
-| Parameter                                |   Min. | Typ.   |   Max. |   Min. | Typ.    |   Max. | Units   |
-|------------------------------------------|--------|--------|--------|--------|---------|--------|---------|
-| Frequency Range                          |        | 5 - 16 |        |        | 16 - 18 |        | GHz     |
-| Gain                                     |     15 | 18     |        |   12.5 | 16      |        | dB      |
-| Gain Variation Over Temperature          |        | 0.02   |   0.03 |        | 0.02    |   0.03 | dB/ °C  |
-| Input Return Loss                        |        | 13     |        |        | 13      |        | dB      |
-| Output Return Loss                       |        | 12     |        |        | 8       |        | dB      |
-| Output Power for 1 dB Compression (P1dB) |   16.5 | 19.5   |        |     16 | 19      |        | dBm     |
-| Saturated Output Power (Psat)            |        | 21     |        |        | 20      |        | dBm     |
-| Output Third Order Intercept (IP3)       |        | 28     |        |        | 25      |        | dBm     |
-| Noise Figure                             |        | 7      |        |        | 7       |        | dB      |
-| Supply Current (Idd)                     |        | 120    |    150 |        | 120     |    150 | mA      |
+| Parameter | Min. | Typ. | Max. | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - | - | - |
+| Frequency Range |  | 5 - 16 |  |  | 16 - 18 |  | GHz |
+| Gain | 15 | 18 |  | 12.5 | 16 |  | dB |
+| Gain Variation Over Temperature |  | 0.02 | 0.03 |  | 0.02 | 0.03 | dB/ °C |
+| Input Return Loss |  | 13 |  |  | 13 |  | dB |
+| Output Return Loss |  | 12 |  |  | 8 |  | dB |
+| Output Power for 1 dB Compression (P1dB) | 16.5 | 19.5 |  | 16 | 19 |  | dBm |
+| Saturated Output Power (Psat) |  | 21 |  |  | 20 |  | dBm |
+| Output Third Order Intercept (IP3) |  | 28 |  |  | 25 |  | dBm |
+| Noise Figure |  | 7 |  |  | 7 |  | dB |
+| Supply Current (Idd) |  | 120 | 150 |  | 120 | 150 | mA |
 
 v02.0121
 
@@ -116,15 +116,15 @@ Reverse Isolation vs. Temperature
 
 ## Absolute Maximum Ratings
 
-| Drain Bias Voltage (Vdd 1 = Vdd 2 )                          | +5.5V                 |
-|--------------------------------------------------------------|-----------------------|
-| RF Input Power (RFIN)(Vdd = +5Vdc)                           | +10 dBm               |
-| Channel Temperature                                          | 175 °C                |
-| Continuous Pdiss (T = 85 °C) (derate 12.8 mW/°C above 85 °C) | 1.15 W                |
-| Thermal Resistance (channel to ground paddle)                | 78 °C/W               |
-| Storage Temperature                                          | -65 to +150 °C        |
-| Operating Temperature                                        | -40 to +85 °C         |
-| ESD Sensitivity (HBM)                                        | Class 1A, passed 250V |
+| Drain Bias Voltage (Vdd 1 = Vdd 2 ) | +5.5V |
+| - | - |
+| RF Input Power (RFIN)(Vdd = +5Vdc) | +10 dBm |
+| Channel Temperature | 175 °C |
+| Continuous Pdiss (T = 85 °C) (derate 12.8 mW/°C above 85 °C) | 1.15 W |
+| Thermal Resistance (channel to ground paddle) | 78 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -40 to +85 °C |
+| ESD Sensitivity (HBM) | Class 1A, passed 250V |
 
 ## HMC451LP3 / 451LP3E
 
@@ -134,11 +134,11 @@ GaAs PHEMT MMIC MEDIUM POWER AMPLIFIER, 5 - 18 GHz
 
 ## Typical Supply Current vs. Vdd 1 = Vdd 2
 
-|   Vdd 1 = Vdd 2 (V) |   Idd 1 + Idd 2 (mA) |
-|---------------------|----------------------|
-|                +4.5 |                  120 |
-|                +5.0 |                  122 |
-|                +5.5 |                  124 |
+| Vdd 1 = Vdd 2 (V) | Idd 1 + Idd 2 (mA) |
+| - | - |
+| +4.5 | 120 |
+| +5.0 | 122 |
+| +5.5 | 124 |
 
 Note:  Amplifier will operate over full voltage range shown above
 
@@ -188,10 +188,10 @@ Dimensions shown in millimeters.
 
 ## Package Information
 
-| Part Number   | Package Body Material                              | Lead Finish   | MSL Rating   | Package Marking [3]   |
-|---------------|----------------------------------------------------|---------------|--------------|-----------------------|
-| HMC451LP3     | Low Stress Injection Molded Plastic                | Sn/Pb Solder  | MSL1 [1]     | H451 XXXX             |
-| HMC451LP3E    | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2]     | 451 XXXX              |
+| Part Number | Package Body Material | Lead Finish | MSL Rating | Package Marking [3] |
+| - | - | - | - | - |
+| HMC451LP3 | Low Stress Injection Molded Plastic | Sn/Pb Solder | MSL1 [1] | H451 XXXX |
+| HMC451LP3E | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL1 [2] | 451 XXXX |
 
 ## HMC451LP3 / 451LP3E
 
@@ -203,22 +203,22 @@ v02.0121
 
 ## Pin Descriptions
 
-| Pin Number                  | Function   | Description                                                                                                     | Interface Schematic   |
-|-----------------------------|------------|-----------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1, 2, 4 - 9, 11, 12, 14, 16 | N/C        | This pin may be connected to RF/DC ground. Performance will not be affected.                                    |                       |
-| 3                           | RFIN       | This pin is AC coupled and matched to 50 Ohms.                                                                  |                       |
-| 10                          | RFOUT      | This pin is AC coupled and matched to 50 Ohms.                                                                  |                       |
-| 13                          | Vdd2       | Power Supply Voltage for the amplifier. External bypass capacitors of 100 pF, 1,000 pF and 2.2 µF are required. |                       |
-| 15                          | Vdd1       | Power Supply Voltage for the amplifier. External bypass capacitors of 100 pF, 1,000 pF and 2.2 µF are required. |                       |
-|                             | GND        | Package bottom must be connected to RF/DC ground.                                                               |                       |
+| Pin Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1, 2, 4 - 9, 11, 12, 14, 16 | N/C | This pin may be connected to RF/DC ground. Performance will not be affected. |  |
+| 3 | RFIN | This pin is AC coupled and matched to 50 Ohms. |  |
+| 10 | RFOUT | This pin is AC coupled and matched to 50 Ohms. |  |
+| 13 | Vdd2 | Power Supply Voltage for the amplifier. External bypass capacitors of 100 pF, 1,000 pF and 2.2 µF are required. |  |
+| 15 | Vdd1 | Power Supply Voltage for the amplifier. External bypass capacitors of 100 pF, 1,000 pF and 2.2 µF are required. |  |
+|  | GND | Package bottom must be connected to RF/DC ground. |  |
 
 ## Application Circuit
 
-| Component   | Value    |
-|-------------|----------|
-| C1, C2      | 100 pF   |
-| C3, C4      | 1,000 pF |
-| C5, C6      | 2.2 µF   |
+| Component | Value |
+| - | - |
+| C1, C2 | 100 pF |
+| C3, C4 | 1,000 pF |
+| C5, C6 | 2.2 µF |
 
 <!-- image -->
 
@@ -236,15 +236,15 @@ v02.0121
 
 ## List of Materials for Evaluation PCB 120202  [1]
 
-| Item    | Description                  |
-|---------|------------------------------|
-| J1 - J2 | PCB Mount SMA Connector      |
-| J3 - J5 | DC Pin                       |
-| C1, C2  | 100 pF Capacitor, 0402 Pkg.  |
-| C3, C4  | 1000 pF Capacitor, 0603 Pkg. |
-| C5, C6  | 2.2 µF Capacitor, Tantalum   |
-| U1      | HMC451LP3(E) Amplifier       |
-| PCB [2] | 120201 Evaluation PCB        |
+| Item | Description |
+| - | - |
+| J1 - J2 | PCB Mount SMA Connector |
+| J3 - J5 | DC Pin |
+| C1, C2 | 100 pF Capacitor, 0402 Pkg. |
+| C3, C4 | 1000 pF Capacitor, 0603 Pkg. |
+| C5, C6 | 2.2 µF Capacitor, Tantalum |
+| U1 | HMC451LP3(E) Amplifier |
+| PCB [2] | 120201 Evaluation PCB |
 
 [1] Reference this number when ordering complete evaluation PCB
 

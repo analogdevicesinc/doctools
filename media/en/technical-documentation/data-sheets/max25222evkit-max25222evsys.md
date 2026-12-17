@@ -29,8 +29,8 @@ The EV kit exposes an I 2 C interface which can operate in conjunction with the 
 
 ## MAX25222 EV Kit Files
 
-| FILE                    | DESCRIPTION           |
-|-------------------------|-----------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX25222GUISetupVxx.exe | Windows GUI Installer |
 
 Windows is a registered trademark of Microsoft Corporation.
@@ -129,24 +129,24 @@ See Table 3 for jumper functions SCL pullup (J3).
 
 ## Table 1. Jumper Functions (J1)
 
-| SHUNT POSITION   | DS1 POWER LED   |
-|------------------|-----------------|
-| 1-2*             | Connected       |
-| Open             | Disconnected    |
+| SHUNT POSITION | DS1 POWER LED |
+| - | - |
+| 1-2* | Connected |
+| Open | Disconnected |
 
 ## Table 2. Jumper Functions (J2)
 
-| SHUNT POSITION   | DS2 FAULT LED   |
-|------------------|-----------------|
-| 1-2*             | Connected       |
-| Open             | Disconnected    |
+| SHUNT POSITION | DS2 FAULT LED |
+| - | - |
+| 1-2* | Connected |
+| Open | Disconnected |
 
 ## Table 3. Jumper Functions SCL Pullup (J3)
 
-| SHUNT POSITION   | SCL VOLTAGE PULLUP            |
-|------------------|-------------------------------|
-| 1-2*             | On-board 1.5kΩ pullup to DVDD |
-| Open             | External pullup               |
+| SHUNT POSITION | SCL VOLTAGE PULLUP |
+| - | - |
+| 1-2* | On-board 1.5kΩ pullup to DVDD |
+| Open | External pullup |
 
 ## Evaluates: MAX25222/MAX25222C
 
@@ -170,19 +170,19 @@ The MAX25222/MAX25222C IC can be enabled or disabled acting GUI command ENABLE\_
 
 ## Table 4. Jumper Functions Enable (J4)
 
-| SHUNT POSITION   | MAX25222/MAX25222C                          |
-|------------------|---------------------------------------------|
-| 1-2*             | Enable                                      |
-| Open**           | External control from EN loop on board edge |
-| 2-3              | Disable                                     |
+| SHUNT POSITION | MAX25222/MAX25222C |
+| - | - |
+| 1-2* | Enable |
+| Open** | External control from EN loop on board edge |
+| 2-3 | Disable |
 
 ## Table 5. Jumper Functions (J5)
 
-| SHUNT POSITION   | MODE -7-BIT I 2 C SLAVE ADDRESS   |
-|------------------|-----------------------------------|
-| 1-2              | I 2 C Mode: 0x52                  |
-| 2-3*             | I 2 C Mode: 0x42                  |
-| Open             | Stand alone                       |
+| SHUNT POSITION | MODE -7-BIT I 2 C SLAVE ADDRESS |
+| - | - |
+| 1-2 | I 2 C Mode: 0x52 |
+| 2-3* | I 2 C Mode: 0x42 |
+| Open | Stand alone |
 
 * Default position. Only for MAX25222C:
 
@@ -192,10 +192,10 @@ I2C Mode: 0x42 Read/Write
 
 ## Table 6. Jumper Functions (J7)
 
-| SHUNT POSITION   | MAX25222/MAX25222C                                              |
-|------------------|-----------------------------------------------------------------|
-| 1-2*             | Enabled from GUI control EN pin                                 |
-| Open             | Externally controlled through digital signal (EN at board edge) |
+| SHUNT POSITION | MAX25222/MAX25222C |
+| - | - |
+| 1-2* | Enabled from GUI control EN pin |
+| Open | Externally controlled through digital signal (EN at board edge) |
 
 │
 
@@ -215,31 +215,31 @@ The  SCL  can  be  connected  to  MINIQUSB+  or  external device (see Table 10).
 
 ## Table 7. Jumper Functions (J8)
 
-| SHUNT POSITION   | VPROG BOOST INPUT VOLTAGE   |
-|------------------|-----------------------------|
-| 1-2              | MINIQUSB+ 3.3V              |
-| 2-3*             | VIN                         |
+| SHUNT POSITION | VPROG BOOST INPUT VOLTAGE |
+| - | - |
+| 1-2 | MINIQUSB+ 3.3V |
+| 2-3* | VIN |
 
 ## Table 8. Jumper Functions (J13)
 
-| SHUNT POSITION   | VPROG BOOST OUTPUT VOLTAGE   |
-|------------------|------------------------------|
-| 1-2*             | +8.5V power VPROG pin        |
-| open             |                              |
+| SHUNT POSITION | VPROG BOOST OUTPUT VOLTAGE |
+| - | - |
+| 1-2* | +8.5V power VPROG pin |
+| open |  |
 
 ## Table 9. Jumper Functions (J9)
 
-| SHUNT POSITION   | FLT SIGNAL                          |
-|------------------|-------------------------------------|
-| 1-2*             | MINIQUSB+ 3.3V                      |
-| open             | External signal (FLT at board edge) |
+| SHUNT POSITION | FLT SIGNAL |
+| - | - |
+| 1-2* | MINIQUSB+ 3.3V |
+| open | External signal (FLT at board edge) |
 
 ## Table 10. Jumper Functions (J10)
 
-| SHUNT POSITION   | SCL SIGNAL      |
-|------------------|-----------------|
-| 1-2*             | MINIQUSB+ 3.3V  |
-| open             | External signal |
+| SHUNT POSITION | SCL SIGNAL |
+| - | - |
+| 1-2* | MINIQUSB+ 3.3V |
+| open | External signal |
 
 ## Evaluates: MAX25222/MAX25222C
 
@@ -259,25 +259,25 @@ See Table 13 for jumper functions SDA pullup (J17).
 
 ## Table 11. Jumper Functions (J11)
 
-| SHUNT POSITION   | SDA SIGNAL      |
-|------------------|-----------------|
-| 1-2*             | MINIQUSB+ 3.3V  |
-| open             | External signal |
+| SHUNT POSITION | SDA SIGNAL |
+| - | - |
+| 1-2* | MINIQUSB+ 3.3V |
+| open | External signal |
 
 ## Table 12. Jumper Functions (J12)
 
-| SHUNT POSITION   | DIGITAL DOMAIN                        |
-|------------------|---------------------------------------|
-| 1-2              | MINIQUSB+ 3.3V                        |
-| 2-3*             | VIN                                   |
-| Open             | Externally provided (DVDD test point) |
+| SHUNT POSITION | DIGITAL DOMAIN |
+| - | - |
+| 1-2 | MINIQUSB+ 3.3V |
+| 2-3* | VIN |
+| Open | Externally provided (DVDD test point) |
 
 ## Table 13. Jumper Functions SDA Pullup (J17)
 
-| SHUNT POSITION   | SDA VOLTAGE PULLUP            |
-|------------------|-------------------------------|
-| 1-2*             | On-board 1.5kΩ pullup to DVDD |
-| open             | External pullup               |
+| SHUNT POSITION | SDA VOLTAGE PULLUP |
+| - | - |
+| 1-2* | On-board 1.5kΩ pullup to DVDD |
+| open | External pullup |
 
 │
 
@@ -299,25 +299,25 @@ For details of how to use the VCOM temperature compensation function, refer to t
 
 ## Table 14. VCOM Without Temperature Compensation Registers
 
-| REGISTER   | DESCRIPTION                                                                         | DESCRIPTION                                                                         |
-|------------|-------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------|
-| TCOMP_EN   | TCOMP_EN bit in the DELAYVCOM_LS Register [0X08 Bit1]                               | [0] disables this functionality                                                     |
-| VCOM25     | Sets the VCOM value between the range define from the registers VCOMMIN and VCOMMAX | Sets the VCOM value between the range define from the registers VCOMMIN and VCOMMAX |
-| VCOMMIN    | Define minimum value of VCOM                                                        | Define minimum value of VCOM                                                        |
-| VCOMMAX    | Define maximum value of VCOM                                                        | Define maximum value of VCOM                                                        |
+| REGISTER | DESCRIPTION | DESCRIPTION |
+| - | - | - |
+| TCOMP_EN | TCOMP_EN bit in the DELAYVCOM_LS Register [0X08 Bit1] | [0] disables this functionality |
+| VCOM25 | Sets the VCOM value between the range define from the registers VCOMMIN and VCOMMAX | Sets the VCOM value between the range define from the registers VCOMMIN and VCOMMAX |
+| VCOMMIN | Define minimum value of VCOM | Define minimum value of VCOM |
+| VCOMMAX | Define maximum value of VCOM | Define maximum value of VCOM |
 
 ## Table 15. VCOM Temperature Compensation Setting Registers
 
-| REGISTER   | DESCRIPTION                                                          | DESCRIPTION                                |
-|------------|----------------------------------------------------------------------|--------------------------------------------|
-| TCOMP_EN   | TCOMP_EN bit in the DELAYVCOM_LSB Register [0X08 Bit 1]              | [1] Enable [0] Disable                     |
-| INT_SEN    | int_sensor bit in the CONFIG register [0X07 Bit 7] select the sensor | [0] Internal Sensor [1]* External T Sensor |
+| REGISTER | DESCRIPTION | DESCRIPTION |
+| - | - | - |
+| TCOMP_EN | TCOMP_EN bit in the DELAYVCOM_LSB Register [0X08 Bit 1] | [1] Enable [0] Disable |
+| INT_SEN | int_sensor bit in the CONFIG register [0X07 Bit 7] select the sensor | [0] Internal Sensor [1]* External T Sensor |
 
 ## Ordering Information
 
-| PART           | TYPE      |
-|----------------|-----------|
-| MAX25222EVKIT# | EV kit    |
+| PART | TYPE |
+| - | - |
+| MAX25222EVKIT# | EV kit |
 | MAX25222EVSYS# | EV system |
 
 The MAX25222VKIT# and MAX25222EVSYS# are supplied in their standard configuration to evaluate the MAX25222ATJ/V+. To evaluate the MAX25222C, it also necessary to order the MAX25222CATJ/V+.
@@ -342,21 +342,21 @@ All  values  in  registers  0x07  to  0x15  are  stored  in  nonvolatile memory.
 
 ## Table 16. VTEMP Registers
 
-| REGISTER   | DESCRIPTION                                                                                          |
-|------------|------------------------------------------------------------------------------------------------------|
-| VTEMPL     | Voltage at TEMP pin corresponding to low-temperature breakpoint in VCOM com- pensation curve         |
-| VTEMP25    | Voltage at TEMP pin at 25°C                                                                          |
-| VTEMP_H1   | Voltage at TEMP pin corresponding to first high-temperature breakpoint in VCOM compensation curve    |
-| VTEMP_H2   | Voltage at TEMP pin corresponding to sec- ond high-temperature breakpoint in VCOM compensation curve |
+| REGISTER | DESCRIPTION |
+| - | - |
+| VTEMPL | Voltage at TEMP pin corresponding to low-temperature breakpoint in VCOM com- pensation curve |
+| VTEMP25 | Voltage at TEMP pin at 25°C |
+| VTEMP_H1 | Voltage at TEMP pin corresponding to first high-temperature breakpoint in VCOM compensation curve |
+| VTEMP_H2 | Voltage at TEMP pin corresponding to sec- ond high-temperature breakpoint in VCOM compensation curve |
 
 ## Table 17. VCOM Registers
 
-| REGISTER   | DESCRIPTION                                                                                                                                 |
-|------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| VCOM_L     | Delta VCOM at the temperature corre- sponding to VTEMP_L. This value sets the difference between the VCOM value at 25°C and that at VTEMP_L |
-| VCOM25     | Set the VCOM value at 25°C                                                                                                                  |
-| VCOM_H1    | Delta VCOM at VTEMP_H1. This value sets the difference between the VCOM value at 25°C and that at VTEMP_H1                                  |
-| VCOM_H2    | Delta VCOM at VTEMP_H2. This value sets the difference between the VCOM val - ue at VTEMP_H1 and that at VTEMP_H2                           |
+| REGISTER | DESCRIPTION |
+| - | - |
+| VCOM_L | Delta VCOM at the temperature corre- sponding to VTEMP_L. This value sets the difference between the VCOM value at 25°C and that at VTEMP_L |
+| VCOM25 | Set the VCOM value at 25°C |
+| VCOM_H1 | Delta VCOM at VTEMP_H1. This value sets the difference between the VCOM value at 25°C and that at VTEMP_H1 |
+| VCOM_H2 | Delta VCOM at VTEMP_H2. This value sets the difference between the VCOM val - ue at VTEMP_H1 and that at VTEMP_H2 |
 
 │
 
@@ -366,64 +366,64 @@ All  values  in  registers  0x07  to  0x15  are  stored  in  nonvolatile memory.
 
 The table below refers only to the MAX25222 f SW 2.1MHz. For f SW  420kHz, see the table that follows.
 
-| DESIGNATION                      | DNI/DNP   | QTY   | MFG PART #                           | MANUFACTURER                 | DESCRIPTION                                                                                      |
-|----------------------------------|-----------|-------|--------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------|
-| C1-C3, C7, C19, C37, C38, C40    | -         | 8     | CL10B106MQ8NRN                       | SAMSUNG ELECTRONICS          | 10UF; 20%; 6.3V; X7R; CERAMIC CAPACITOR 0603                                                     |
-| C4, C10, C11, C13, C21, C23, C39 | -         | 7     | GRM188R71E105KA12 CGA3E1X7R1E105K    | MURATA TDK                   | 1UF; 10%; 25V; X7R; CERAMIC CAPACITOR 0603                                                       |
-| C5, C9, C12, C22, C31, C52       | -         | 6     | CC0603KRX7R0BB104; GRM188R72A104KA35 | YAGEO MURATA                 | 0.1UF; 10%; 100V; X7R; CERAMIC CAPACITOR 0603                                                    |
-| C6, C8, C34, C36                 | -         | 4     | CGA3E2X7R2A223K080AA                 | TDK                          | 0.022UF; 10%; 100V; X7R; CERAMIC CAPACITOR 0603                                                  |
-| C14, C24-C26                     | -         | 4     | C0603C104K8RAC                       | KEMET                        | 0.1UF; 10%; 10V; X7R; CERAMIC CAPACITOR 0603                                                     |
-| C18                              | -         | 1     | C0603C103K5RAC GRM188R71H103K        | KEMET MURATA                 | 0.01uF; 10%; 50V; X7R; CERAMIC CAPACITOR 0603                                                    |
-| C27,C29                          | -         | 2     | C1210C106M3RAC GRM32DR71E106M        | KEMET MURATA                 | 10UF; 20%; 25V; X7R; CERAMIC CAPACITOR 1210                                                      |
-| C30                              | -         | 1     | GRM188R61H225KE11                    | MURATA                       | 2.2UF; 10%; 50V; X5R; CERAMIC CAPACITOR 0603                                                     |
-| C33,C35                          | -         | 2     | CL10A105KB8NNN                       | SAMSUNG                      | 1UF; 10%; 50V; X5R; CERAMIC CAPACITOR 0603                                                       |
-|                                  |           |       | GRM188R61H105KAAL                    | MURATA                       |                                                                                                  |
-| C47                              | -         | 1     | C0603C100K1GAC                       | KEMET                        | 10PF; 10%; 100V; COG; CERAMIC CAPACITOR 0603                                                     |
-| C50, C51                         | -         | 2     | GCM31CR71A226KE02                    | MURATA                       | 22UF; 10%; 10V; X7R; CERAMIC CAPACITOR 1206                                                      |
-| D3                               | -         | 1     | NRVTS245ESFT1G                       | ON SEMICONDUCTOR             | DIODE; V=45V; IF=2.0A; SOD-123FL                                                                 |
-| D4-D6                            | -         | 3     | BAT54S                               | FAIRCHILD SEMICONDUCTOR      | DIODE;IV=30V; IF=0.2A; SOT-23                                                                    |
-| D7                               | -         | 1     | CMDSH05-4                            | CENTRAL SEMICONDUCTOR CORP   | DIODE;V=40V; IF=0.5A; SOD-323                                                                    |
-| DS1                              | -         | 1     | LTST-C170GKT                         | LITE-ON ELECTRONICS INC      | DIODE LED; V=2.1V; IF=0.01A; 0805                                                                |
-| DS2, DS3                         | -         | 2     | LTST-C170EKT                         | LITE-ON ELECTRONICS INC      | DIODE LED ; V=2.0V; IF=0.02A; 0805                                                               |
-| J1-J3, J6, J7, J9-J11, J13, J17  | -         | 10    | PBC02SAAN                            | SULLINS ELECTRONICS CORP.    | CONNECTOR; 2PINS; STRAIGHT THROUGH HOLE; MALE                                                    |
-| J4, J5, J8, J12                  | -         | 4     | PEC03SAAN                            | SULLINS ELECTRONICS CORP.    | C0NNECTOR; 3PINS; STRAIGHT THROUGH HOLE; MALE                                                    |
-| J14                              | -         | 1     | 803-87-020-20-001101                 | PRECI-DIP SA                 | CONNECTOR; 20PINS; DOUBLE ROW RIGHT ANGLE SOLDER TAIL; FEMALE                                    |
-| J15                              | -         | 1     | 61301021121                          | WURTH ELECTRONICS INC        | CONNECTOR; 10PINS;DUAL PIN HEADER STRAIGHT THROUGH HOLE; MALE                                    |
-| J16                              |           | 1     | DF11-6DP-2DSA(24)                    | HIROSE ELECTRIC CO LTD       | CONNECTOR;STRAIGHT DOUBLE-ROW THROUGH HOLE; MALE                                                 |
-|                                  | -         |       |                                      |                              |                                                                                                  |
-| L1                               | -         | 1     | ETQ-P3M1R0YFN LQH32CN220K23          | PANASONIC                    | 1UH; 20%; 10.7A; COMPOSITE SMT                                                                   |
-| L2 L3, L4                        | - -       | 1 2   | 74437324022                          | MURATA WURTH ELECTRONICS INC | 22UH; +/-10%; 0.25A; SHIELDED SMT 2.2UH; 20%; 3.25A; SHIELDED SMT                                |
-| Q1                               | -         | 1     | BCP5516TA                            | DIODES INCORPORATED          | TRANSISTOR; I=1A; V=60V; PD=2W; SOT-223                                                          |
-| Q2                               |           | 1 1   |                                      | FAIRCHILD SEMICONDUCTOR      | MOSFET P-CHANNEL; ID=-0.13A; VDSS=-50V; PD=0.36W;SOT-23                                          |
-| Q3                               | -         |       | IRLML6346                            | INTERNATIONAL RECTIFIER      | TRANSISTOR; I=2.5A; V=30V; PD =1.3W ;SOT-23                                                      |
-|                                  | -         | 3     | BSS84                                |                              |                                                                                                  |
-| R1, R2, R26 R3                   | - -       | 1     | CR0603-FX-1001ELF CRCW06033K40FK     | BOURNS VISHAY DALE           | 1K OHM; 100PPM; 0.10W; RESISTOR 0603 3.4K OHM; 100PPM; 0.10W; RESISTOR 0603                      |
-| R4, R6 R5                        | - -       | 2 1   | CRCW06031K50FK CHPHT0603K1002FGT     | VISHAY DALE VISHAY SFERNICE  | 1.5K; 100PPM; 0.10W; RESISTOR 0603 10K OHM; 100PPM; 0.0125W; RESISTOR 0603                       |
-|                                  | -         |       | CRCW0603330RFK                       | VISHAY DALE                  | 330 OHM; 100PPM; 0.10W; RESISTOR 0603                                                            |
-| R7 R8, R14                       | -         | 1 2   | RC1608J000CS                         | SAMSUNG ELECTRONICS          | 0 OHM ;5%; 0.10W; JUMPER 0603                                                                    |
-| R10                              | -         | 1 1   | ERJ-3GEYJ242                         | PANASONIC                    | 2.4K OHM; 200PPM; 0.10W; RESISTOR 0603 1K; 100PPM; 0.10W; RESISTOR 0603                          |
-| R12                              | -         | 1     | CRCW06031K00FK ANY                   | VISHAY DALE                  | 0 OHM; JUMPER; 0.10W; RESISTOR 0603                                                              |
-| R19 R21, R22                     | -         | 2     | CRCW0603100KFK                       | ANY VISHAY DALE              | 100K; 100PPM; 0.10W; RESISTOR 0603                                                               |
-| R23                              | -         |       |                                      | VISHAY                       | 510K; 100PPM; 0.10W; RESISTOR 0603                                                               |
-|                                  | -         | 1     | CRCW0603510KFK                       | DALE                         |                                                                                                  |
-| R24                              | - -       | 1 1   | CRCW060386K6FK CRCW060310K0FK        | VISHAY DALE DALE             | 86.6K OHM; 100PPM; 0.10W; RESISTOR 0603                                                          |
-| R25                              |           |       |                                      | VISHAY                       | 10K; 100PPM; 0.10W; RESISTOR 0603                                                                |
-| RT1                              | -         | 1     | NCU18XH103F6S                        | MURATA                       | 10K; TO=+/-1%; THERMISTOR; 0603                                                                  |
-| U1                               | -         | 1     | MAX25222ATJ/V+                       | MAXIM                        | AUTOMOTIVE 4-CHANNEL TFT-LCD POWER SUPPLY WITH VCOM HIGH-EFFICIENCY LCD BOOST WITH TRUE SHUTDOWN |
-| U2 C15, C16, C48, C49            | -         | 1     |                                      |                              |                                                                                                  |
-|                                  |           |       | MAX8571EUT+                          | MAXIM                        |                                                                                                  |
-|                                  |           |       | C0603C103K5RAC                       | KEMET                        |                                                                                                  |
-|                                  | DNP       | 0     | C0603YC101KAT2A                      | AVX                          | 100PF; 10%; 16V; X7R; CERAMIC CAPACITOR 0603                                                     |
-| C17                              | DNP       | 0     | GRM188R71H103K                       | MURATA                       | 0.01uF; 10%; 50V; X7R; CERAMIC CAPACITOR 0603                                                    |
-| C20, C41, C42                    |           |       | GRM188R71E105KA12;                   | MURATA                       | 1UF; 10%; 25V; X7R; CERAMIC CAPACITOR 0603                                                       |
-|                                  | DNP       | 0     | CGA3E1X7R1E105K;                     | TDK                          | 2.2UF; 10%; 50V; X7R; CERAMIC CAPACITOR                                                          |
-| C28                              | DNP       | 0     | GRM188R61H225KE11                    | MURATA                       | 0603                                                                                             |
-| C32                              | DNP       | 0     | CC0603KRX7R0BB104 GRM188R72A104KA35  | YAGEO MURATA                 | 0.1UF; 10%; 100V; X7R; CERAMIC CAPACITOR 0603                                                    |
-| C43-C46                          | DNP       | 0     | C1210C106M3RAC                       | KEMET                        | 10UF; 20%; 25V; X7R; CERAMIC CAPACITOR 1210                                                      |
-| R9, R11, R18                     | DNP       | 0     | GRM32DR71E106M RC1608J000CS          | MURATA SAMSUNG ELECTRONICS;  | 0 OHM ;5%; 0.10W; JUMPER 0603                                                                    |
-| R15, R16, R27, R28               | DNP       | 0     | CRCW060310R0FK                       | VISHAY DALE                  | 0 OHM ;1%; 0.10W; JUMPER 0603                                                                    |
-| R17                              | DNP       | 0     | CHPHT0603K1002FGT                    | VISHAY SFERNICE              | 10K ;100PPM; 0.0125W; RESISTOR 0603                                                              |
-| R20                              | DNP       | 0     | ANY                                  | ANY                          | 0 OHM ;5%; 0.10W; JUMPER 0603                                                                    |
+| DESIGNATION | DNI/DNP | QTY | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - | - | - |
+| C1-C3, C7, C19, C37, C38, C40 | - | 8 | CL10B106MQ8NRN | SAMSUNG ELECTRONICS | 10UF; 20%; 6.3V; X7R; CERAMIC CAPACITOR 0603 |
+| C4, C10, C11, C13, C21, C23, C39 | - | 7 | GRM188R71E105KA12 CGA3E1X7R1E105K | MURATA TDK | 1UF; 10%; 25V; X7R; CERAMIC CAPACITOR 0603 |
+| C5, C9, C12, C22, C31, C52 | - | 6 | CC0603KRX7R0BB104; GRM188R72A104KA35 | YAGEO MURATA | 0.1UF; 10%; 100V; X7R; CERAMIC CAPACITOR 0603 |
+| C6, C8, C34, C36 | - | 4 | CGA3E2X7R2A223K080AA | TDK | 0.022UF; 10%; 100V; X7R; CERAMIC CAPACITOR 0603 |
+| C14, C24-C26 | - | 4 | C0603C104K8RAC | KEMET | 0.1UF; 10%; 10V; X7R; CERAMIC CAPACITOR 0603 |
+| C18 | - | 1 | C0603C103K5RAC GRM188R71H103K | KEMET MURATA | 0.01uF; 10%; 50V; X7R; CERAMIC CAPACITOR 0603 |
+| C27,C29 | - | 2 | C1210C106M3RAC GRM32DR71E106M | KEMET MURATA | 10UF; 20%; 25V; X7R; CERAMIC CAPACITOR 1210 |
+| C30 | - | 1 | GRM188R61H225KE11 | MURATA | 2.2UF; 10%; 50V; X5R; CERAMIC CAPACITOR 0603 |
+| C33,C35 | - | 2 | CL10A105KB8NNN | SAMSUNG | 1UF; 10%; 50V; X5R; CERAMIC CAPACITOR 0603 |
+|  |  |  | GRM188R61H105KAAL | MURATA |  |
+| C47 | - | 1 | C0603C100K1GAC | KEMET | 10PF; 10%; 100V; COG; CERAMIC CAPACITOR 0603 |
+| C50, C51 | - | 2 | GCM31CR71A226KE02 | MURATA | 22UF; 10%; 10V; X7R; CERAMIC CAPACITOR 1206 |
+| D3 | - | 1 | NRVTS245ESFT1G | ON SEMICONDUCTOR | DIODE; V=45V; IF=2.0A; SOD-123FL |
+| D4-D6 | - | 3 | BAT54S | FAIRCHILD SEMICONDUCTOR | DIODE;IV=30V; IF=0.2A; SOT-23 |
+| D7 | - | 1 | CMDSH05-4 | CENTRAL SEMICONDUCTOR CORP | DIODE;V=40V; IF=0.5A; SOD-323 |
+| DS1 | - | 1 | LTST-C170GKT | LITE-ON ELECTRONICS INC | DIODE LED; V=2.1V; IF=0.01A; 0805 |
+| DS2, DS3 | - | 2 | LTST-C170EKT | LITE-ON ELECTRONICS INC | DIODE LED ; V=2.0V; IF=0.02A; 0805 |
+| J1-J3, J6, J7, J9-J11, J13, J17 | - | 10 | PBC02SAAN | SULLINS ELECTRONICS CORP. | CONNECTOR; 2PINS; STRAIGHT THROUGH HOLE; MALE |
+| J4, J5, J8, J12 | - | 4 | PEC03SAAN | SULLINS ELECTRONICS CORP. | C0NNECTOR; 3PINS; STRAIGHT THROUGH HOLE; MALE |
+| J14 | - | 1 | 803-87-020-20-001101 | PRECI-DIP SA | CONNECTOR; 20PINS; DOUBLE ROW RIGHT ANGLE SOLDER TAIL; FEMALE |
+| J15 | - | 1 | 61301021121 | WURTH ELECTRONICS INC | CONNECTOR; 10PINS;DUAL PIN HEADER STRAIGHT THROUGH HOLE; MALE |
+| J16 |  | 1 | DF11-6DP-2DSA(24) | HIROSE ELECTRIC CO LTD | CONNECTOR;STRAIGHT DOUBLE-ROW THROUGH HOLE; MALE |
+|  | - |  |  |  |  |
+| L1 | - | 1 | ETQ-P3M1R0YFN LQH32CN220K23 | PANASONIC | 1UH; 20%; 10.7A; COMPOSITE SMT |
+| L2 L3, L4 | - - | 1 2 | 74437324022 | MURATA WURTH ELECTRONICS INC | 22UH; +/-10%; 0.25A; SHIELDED SMT 2.2UH; 20%; 3.25A; SHIELDED SMT |
+| Q1 | - | 1 | BCP5516TA | DIODES INCORPORATED | TRANSISTOR; I=1A; V=60V; PD=2W; SOT-223 |
+| Q2 |  | 1 1 |  | FAIRCHILD SEMICONDUCTOR | MOSFET P-CHANNEL; ID=-0.13A; VDSS=-50V; PD=0.36W;SOT-23 |
+| Q3 | - |  | IRLML6346 | INTERNATIONAL RECTIFIER | TRANSISTOR; I=2.5A; V=30V; PD =1.3W ;SOT-23 |
+|  | - | 3 | BSS84 |  |  |
+| R1, R2, R26 R3 | - - | 1 | CR0603-FX-1001ELF CRCW06033K40FK | BOURNS VISHAY DALE | 1K OHM; 100PPM; 0.10W; RESISTOR 0603 3.4K OHM; 100PPM; 0.10W; RESISTOR 0603 |
+| R4, R6 R5 | - - | 2 1 | CRCW06031K50FK CHPHT0603K1002FGT | VISHAY DALE VISHAY SFERNICE | 1.5K; 100PPM; 0.10W; RESISTOR 0603 10K OHM; 100PPM; 0.0125W; RESISTOR 0603 |
+|  | - |  | CRCW0603330RFK | VISHAY DALE | 330 OHM; 100PPM; 0.10W; RESISTOR 0603 |
+| R7 R8, R14 | - | 1 2 | RC1608J000CS | SAMSUNG ELECTRONICS | 0 OHM ;5%; 0.10W; JUMPER 0603 |
+| R10 | - | 1 1 | ERJ-3GEYJ242 | PANASONIC | 2.4K OHM; 200PPM; 0.10W; RESISTOR 0603 1K; 100PPM; 0.10W; RESISTOR 0603 |
+| R12 | - | 1 | CRCW06031K00FK ANY | VISHAY DALE | 0 OHM; JUMPER; 0.10W; RESISTOR 0603 |
+| R19 R21, R22 | - | 2 | CRCW0603100KFK | ANY VISHAY DALE | 100K; 100PPM; 0.10W; RESISTOR 0603 |
+| R23 | - |  |  | VISHAY | 510K; 100PPM; 0.10W; RESISTOR 0603 |
+|  | - | 1 | CRCW0603510KFK | DALE |  |
+| R24 | - - | 1 1 | CRCW060386K6FK CRCW060310K0FK | VISHAY DALE DALE | 86.6K OHM; 100PPM; 0.10W; RESISTOR 0603 |
+| R25 |  |  |  | VISHAY | 10K; 100PPM; 0.10W; RESISTOR 0603 |
+| RT1 | - | 1 | NCU18XH103F6S | MURATA | 10K; TO=+/-1%; THERMISTOR; 0603 |
+| U1 | - | 1 | MAX25222ATJ/V+ | MAXIM | AUTOMOTIVE 4-CHANNEL TFT-LCD POWER SUPPLY WITH VCOM HIGH-EFFICIENCY LCD BOOST WITH TRUE SHUTDOWN |
+| U2 C15, C16, C48, C49 | - | 1 |  |  |  |
+|  |  |  | MAX8571EUT+ | MAXIM |  |
+|  |  |  | C0603C103K5RAC | KEMET |  |
+|  | DNP | 0 | C0603YC101KAT2A | AVX | 100PF; 10%; 16V; X7R; CERAMIC CAPACITOR 0603 |
+| C17 | DNP | 0 | GRM188R71H103K | MURATA | 0.01uF; 10%; 50V; X7R; CERAMIC CAPACITOR 0603 |
+| C20, C41, C42 |  |  | GRM188R71E105KA12; | MURATA | 1UF; 10%; 25V; X7R; CERAMIC CAPACITOR 0603 |
+|  | DNP | 0 | CGA3E1X7R1E105K; | TDK | 2.2UF; 10%; 50V; X7R; CERAMIC CAPACITOR |
+| C28 | DNP | 0 | GRM188R61H225KE11 | MURATA | 0603 |
+| C32 | DNP | 0 | CC0603KRX7R0BB104 GRM188R72A104KA35 | YAGEO MURATA | 0.1UF; 10%; 100V; X7R; CERAMIC CAPACITOR 0603 |
+| C43-C46 | DNP | 0 | C1210C106M3RAC | KEMET | 10UF; 20%; 25V; X7R; CERAMIC CAPACITOR 1210 |
+| R9, R11, R18 | DNP | 0 | GRM32DR71E106M RC1608J000CS | MURATA SAMSUNG ELECTRONICS; | 0 OHM ;5%; 0.10W; JUMPER 0603 |
+| R15, R16, R27, R28 | DNP | 0 | CRCW060310R0FK | VISHAY DALE | 0 OHM ;1%; 0.10W; JUMPER 0603 |
+| R17 | DNP | 0 | CHPHT0603K1002FGT | VISHAY SFERNICE | 10K ;100PPM; 0.0125W; RESISTOR 0603 |
+| R20 | DNP | 0 | ANY | ANY | 0 OHM ;5%; 0.10W; JUMPER 0603 |
 
 Note: DNI-DO NOT INSTALL (PACKOUT); DNP-DO NOT PROCURE.
 
@@ -433,11 +433,11 @@ Note: DNI-DO NOT INSTALL (PACKOUT); DNP-DO NOT PROCURE.
 
 The table below refers to the changes needed for the MAX25222, MAX25222C f SW  420kHz.
 
-| DESIGNATION      | DNI/DNP   |   QTY | MFG PART #                    | MANUFACTURER          | DESCRIPTION                                     |
-|------------------|-----------|-------|-------------------------------|-----------------------|-------------------------------------------------|
-| C6, C8, C34, C36 |           |     4 | GRM188R72A104KA35D            | MURATA                | 10000 PF; 10%; 50V; X7R; CERAMIC CAPACITOR 0603 |
-| C43-C44          |           |     2 | C1210C106M3RAC GRM32DR71E106M | KEMET MURATA          | 10UF; 20%; 25V; X7R; CERAMIC CAPACITOR 1210     |
-| L3, L4           |           |     2 | 74437346100                   | WURTH ELECTRONICS INC | INDUCTOR; SHIELDED; 10UH; 20%; 3.25A            |
+| DESIGNATION | DNI/DNP | QTY | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - | - | - |
+| C6, C8, C34, C36 |  | 4 | GRM188R72A104KA35D | MURATA | 10000 PF; 10%; 50V; X7R; CERAMIC CAPACITOR 0603 |
+| C43-C44 |  | 2 | C1210C106M3RAC GRM32DR71E106M | KEMET MURATA | 10UF; 20%; 25V; X7R; CERAMIC CAPACITOR 1210 |
+| L3, L4 |  | 2 | 74437346100 | WURTH ELECTRONICS INC | INDUCTOR; SHIELDED; 10UH; 20%; 3.25A |
 
 │
 
@@ -497,10 +497,10 @@ MAX25222 EV Kit PCB Layout-Bottom Components
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                    | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 7/20            | Initial release                                                                                                                                                | -               |
-|                 1 | 8/21            | Updated Title , General Description , Features , Quick Start , Detailed Description of Hardware , Ordering Information , and MAX25222 EV Kit Bill of Materials | 1-3, 5-9        |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/20 | Initial release | - |
+| 1 | 8/21 | Updated Title , General Description , Features , Quick Start , Detailed Description of Hardware , Ordering Information , and MAX25222 EV Kit Bill of Materials | 1-3, 5-9 |
 
 <!-- image -->
 

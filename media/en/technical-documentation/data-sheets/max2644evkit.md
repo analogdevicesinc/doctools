@@ -16,33 +16,33 @@ The MAX2644 EV kit is fully assembled with the MAX2644 and incorporates matching
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | IC-PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX2644EVKIT | -40 ° C to +85 ° C | 8 SC70-6     |
+| PART | TEMP RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX2644EVKIT | -40 ° C to +85 ° C | 8 SC70-6 |
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          | WEBSITE           |
-|--------------------|--------------|--------------|-------------------|
-| Coilcraft          | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
-| Kamaya             | 219-489-1533 | 219-489-2261 | www.kamaya.com    |
-| Murata Electronics | 800-831-9172 | 814-238-0490 | www.murata.com    |
-| Taiyo Yuden        | 800-348-2496 | 408-434-0375 | www.t-yuden.com   |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| Kamaya | 219-489-1533 | 219-489-2261 | www.kamaya.com |
+| Murata Electronics | 800-831-9172 | 814-238-0490 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 408-434-0375 | www.t-yuden.com |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 33pF ± 5%, 50V ceramic capacitors (0402) Murata GRM36C0G330J050AD or Taiyo Yuden UMK105CH330JW   |
-| C3            |     1 | 2.2pF ±0.1pF, 50V ceramic capacitor (0402) Murata GRM36C0G2R2B050AD or Taiyo Yuden UMK105CH2R2CW |
-| L1            |     1 | 3.3nH ± 0.3nH inductor (0402) Murata LQG10A3N3S00 or Coilcraft 0402CS-3N3XKBG                    |
-| R1            |     1 | 1.2k Ω ± 5% resistor (0402)                                                                      |
-| RFIN, RFOUT   |     2 | SMA connectors (PC edge-mount) EFJohnson 142-0701-801 or Digi-Key J502-ND                        |
-| VCC, GND      |     2 | Test points, Mouser 151-203                                                                      |
-| U1            |     1 | MAX2644EXT (6-pin SC70)                                                                          |
-| None          |     1 | MAX2644EVKIT PC board                                                                            |
-| None          |     1 | MAX2644 EV kit data sheet                                                                        |
-| None          |     1 | MAX2644 data sheet                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 33pF ± 5%, 50V ceramic capacitors (0402) Murata GRM36C0G330J050AD or Taiyo Yuden UMK105CH330JW |
+| C3 | 1 | 2.2pF ±0.1pF, 50V ceramic capacitor (0402) Murata GRM36C0G2R2B050AD or Taiyo Yuden UMK105CH2R2CW |
+| L1 | 1 | 3.3nH ± 0.3nH inductor (0402) Murata LQG10A3N3S00 or Coilcraft 0402CS-3N3XKBG |
+| R1 | 1 | 1.2k Ω ± 5% resistor (0402) |
+| RFIN, RFOUT | 2 | SMA connectors (PC edge-mount) EFJohnson 142-0701-801 or Digi-Key J502-ND |
+| VCC, GND | 2 | Test points, Mouser 151-203 |
+| U1 | 1 | MAX2644EXT (6-pin SC70) |
+| None | 1 | MAX2644EVKIT PC board |
+| None | 1 | MAX2644 EV kit data sheet |
+| None | 1 | MAX2644 data sheet |
 
 ## Quick Start
 

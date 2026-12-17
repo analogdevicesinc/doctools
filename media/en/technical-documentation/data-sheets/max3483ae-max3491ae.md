@@ -154,23 +154,23 @@ Note 1: Package	thermal	resistances	were	obtained	using	the	method	described	in	
 
 (V CC =	+3.0V	to	+3.6V,	T A  = T MIN to T MAX , unless otherwise specified. Typical values are at V CC =	+3.3V	and	T A =	+25°C.)	(Notes	2,	3)
 
-| PARAMETER                                          | SYMBOL       | CONDITIONS                              | MIN          | TYP          | MAX          | UNITS        |
-|----------------------------------------------------|--------------|-----------------------------------------|--------------|--------------|--------------|--------------|
-| POWER SUPPLY                                       | POWER SUPPLY | POWER SUPPLY                            | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY |
-| Supply Voltage                                     | V CC         |                                         | 3.0          |              | 3.6          | V            |
-| Supply Current                                     | I CC         | DE = V CC , RE = GND, no load           |              | 1.9          | 4            | mA           |
-| Supply Current                                     | I CC         | DE = 0, RE = 0, no load, DI = 0 or V CC | 1.2          |              | 4.0          | mA           |
-| Shutdown Supply Current                            | I SHDN       | DE=GND, RE =V CC ,MAX3483AE/85AE/91AE   |              |              | 10           | µA           |
-| DRIVER                                             | DRIVER       | DRIVER                                  | DRIVER       | DRIVER       | DRIVER       | DRIVER       |
-| Differential Driver Output                         | V OD         | V CC = 3V, R L = 100Ω, Figure 1         | 2.0          |              |              | V            |
-| Differential Driver Output                         | V OD         | V CC = 3V, R L = 54Ω, Figure 1          | 1.5          |              |              | V            |
-| Change in Magnitude of Differential Output Voltage | ∆V OD        | R L = 54Ω or 100Ω, Figure 1 (Note 4)    | -0.2         |              | +0.2         | V            |
-| Driver Common-Mode Output Voltage                  | V OC         | R L = 54Ω or 100Ω, Figure 1             |              | V CC /2      | 3            | V            |
-| Change in Magnitude of Common- Mode Voltage        | ΔV OC        | R L = 54Ω or 100Ω, Figure 1 (Note 4)    | -0.2         |              | +0.2         | V            |
-| Single-Ended Driver Output High                    | V OH         | A or B output, I Aor B = -20mA          | 2.2          |              |              | V            |
-| Single-Ended Driver Output Low                     | V OL         | A or B output, I A orB = 20mA           |              |              | 0.8          | V            |
-| Driver Short-Circuit Output Current                | I OSD        | V OUT = -7V                             | -250         |              |              | mA           |
-| Driver Short-Circuit Output Current                | I OSD        | V OUT = +12V                            |              |              | 250          | mA           |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY |
+| Supply Voltage | V CC |  | 3.0 |  | 3.6 | V |
+| Supply Current | I CC | DE = V CC , RE = GND, no load |  | 1.9 | 4 | mA |
+| Supply Current | I CC | DE = 0, RE = 0, no load, DI = 0 or V CC | 1.2 |  | 4.0 | mA |
+| Shutdown Supply Current | I SHDN | DE=GND, RE =V CC ,MAX3483AE/85AE/91AE |  |  | 10 | µA |
+| DRIVER | DRIVER | DRIVER | DRIVER | DRIVER | DRIVER | DRIVER |
+| Differential Driver Output | V OD | V CC = 3V, R L = 100Ω, Figure 1 | 2.0 |  |  | V |
+| Differential Driver Output | V OD | V CC = 3V, R L = 54Ω, Figure 1 | 1.5 |  |  | V |
+| Change in Magnitude of Differential Output Voltage | ∆V OD | R L = 54Ω or 100Ω, Figure 1 (Note 4) | -0.2 |  | +0.2 | V |
+| Driver Common-Mode Output Voltage | V OC | R L = 54Ω or 100Ω, Figure 1 |  | V CC /2 | 3 | V |
+| Change in Magnitude of Common- Mode Voltage | ΔV OC | R L = 54Ω or 100Ω, Figure 1 (Note 4) | -0.2 |  | +0.2 | V |
+| Single-Ended Driver Output High | V OH | A or B output, I Aor B = -20mA | 2.2 |  |  | V |
+| Single-Ended Driver Output Low | V OL | A or B output, I A orB = 20mA |  |  | 0.8 | V |
+| Driver Short-Circuit Output Current | I OSD | V OUT = -7V | -250 |  |  | mA |
+| Driver Short-Circuit Output Current | I OSD | V OUT = +12V |  |  | 250 | mA |
 
 │
 
@@ -182,34 +182,34 @@ Note 1: Package	thermal	resistances	were	obtained	using	the	method	described	in	
 
 (V CC =	+3.0V	to	+3.6V,	T A  = T MIN to T MAX , unless otherwise specified. Typical values are at V CC =	+3.3V	and	T A =	+25°C.)	(Notes	2,	3)
 
-| PARAMETER                               | SYMBOL                            | CONDITIONS                                  | CONDITIONS                                  | MIN        | TYP   | MAX   | UNITS   |
-|-----------------------------------------|-----------------------------------|---------------------------------------------|---------------------------------------------|------------|-------|-------|---------|
-| RECEIVER                                |                                   |                                             |                                             |            |       |       |         |
-| Input Current                           | I A, B                            | DE = GND, V CC = GND V IN = +12V            | DE = GND, V CC = GND V IN = +12V            |            | 430   | 1000  | µA      |
-|                                         | I A, B                            | or +3.6V V IN = -7V                         | or +3.6V V IN = -7V                         | -450       | -300  |       |         |
-| Differential Input Capacitance          | C A, B                            | Between A and B, DE = GND, f = 4MHz         | Between A and B, DE = GND, f = 4MHz         |            | 12    |       | pF      |
-| Receiver Differential Threshold Voltage | V TH                              | -7V ≤ V CM ≤ +12V                           | -7V ≤ V CM ≤ +12V                           | -200       | -105  | -10   | mV      |
-| Receiver Input Hysteresis               | ΔV TH                             | V CM = 0V                                   | V CM = 0V                                   |            | 10    |       | mV      |
-| Receiver Input Resistance               | R IN                              | -7V ≤ V CM ≤ +12V                           | MAX3483AE/85AE                              | 12         |       |       | kΩ      |
-|                                         | R IN                              |                                             | MAX3488AE/90AE/91AE                         | 48         |       |       | kΩ      |
-| LOGIC INTERFACE (DI, DE, RE , RO)       | LOGIC INTERFACE (DI, DE, RE , RO) |                                             |                                             |            |       |       |         |
-| Input Voltage High                      | V IH                              | DE, DI, RE                                  | DE, DI, RE                                  | 2.0        |       |       | V       |
-| Input Voltage Low                       | V IL                              | DE, DI, RE                                  | DE, DI, RE                                  |            |       | 0.8   | V       |
-| Input Hysteresis                        | V HYS                             | DE, DI, RE                                  | DE, DI, RE                                  | 50         | 50    |       | mV      |
-| Input Current                           | I IN                              | DE, DI, RE                                  | DE, DI, RE                                  |            |       | ±2    | µA      |
-| Input Impedance on First Transition     |                                   | DE, RE                                      | DE, RE                                      | 1          |       | 10    | kΩ      |
-| RO Output Voltage High                  | V OHRO                            | RE = GND, I RO = -2mA, (V A - V B ) > 200mV | RE = GND, I RO = -2mA, (V A - V B ) > 200mV | V CC - 1.5 |       |       | V       |
-| RO Output Voltage Low                   | V OLRO                            | RE = GND, I RO = 2mA, (V A - V B ) < -200mV | RE = GND, I RO = 2mA, (V A - V B ) < -200mV |            |       | 0.4   | V       |
-| Receiver Three-State Output Current     | I OZR                             | RE = V CC , 0 ≤ V RO ≤ V CC                 | RE = V CC , 0 ≤ V RO ≤ V CC                 |            |       | ±1    | µA      |
-| RE Pulldown and DE Pullup Resistance    | R IN                              |                                             |                                             | 1          | 1     |       | MΩ      |
-| Receiver Output Short-Circuit Current   | I OSR                             | 0 ≤ V RO ≤ V CC                             | 0 ≤ V RO ≤ V CC                             |            |       | ±110  | mA      |
-| PROTECTION                              | PROTECTION                        | PROTECTION                                  | PROTECTION                                  |            |       |       |         |
-| Thermal Shutdown Threshold              | T SHDN                            | Temperature rising                          | Temperature rising                          |            | +160  |       | °C      |
-| Thermal Shutdown Hysteresis             |                                   |                                             |                                             |            | 15    |       | °C      |
-| ESD Protection on A, B, Z, and Y Pins   |                                   | IEC 61000-4-2 Air Gap Discharge to GND      | IEC 61000-4-2 Air Gap Discharge to GND      |            | ±15   |       | kV      |
-|                                         |                                   | IEC 61000-4-2 Contact Discharge to GND      | IEC 61000-4-2 Contact Discharge to GND      |            | ±8    |       | kV      |
-|                                         |                                   | Human Body Model to GND                     | Human Body Model to GND                     |            | ±20   |       | kV      |
-| ESD Protection, All Other Pins          |                                   | Human Body Model                            | Human Body Model                            | ±2         |       |       | kV      |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| RECEIVER |  |  |  |  |  |  |  |
+| Input Current | I A, B | DE = GND, V CC = GND V IN = +12V | DE = GND, V CC = GND V IN = +12V |  | 430 | 1000 | µA |
+|  | I A, B | or +3.6V V IN = -7V | or +3.6V V IN = -7V | -450 | -300 |  |  |
+| Differential Input Capacitance | C A, B | Between A and B, DE = GND, f = 4MHz | Between A and B, DE = GND, f = 4MHz |  | 12 |  | pF |
+| Receiver Differential Threshold Voltage | V TH | -7V ≤ V CM ≤ +12V | -7V ≤ V CM ≤ +12V | -200 | -105 | -10 | mV |
+| Receiver Input Hysteresis | ΔV TH | V CM = 0V | V CM = 0V |  | 10 |  | mV |
+| Receiver Input Resistance | R IN | -7V ≤ V CM ≤ +12V | MAX3483AE/85AE | 12 |  |  | kΩ |
+|  | R IN |  | MAX3488AE/90AE/91AE | 48 |  |  | kΩ |
+| LOGIC INTERFACE (DI, DE, RE , RO) | LOGIC INTERFACE (DI, DE, RE , RO) |  |  |  |  |  |  |
+| Input Voltage High | V IH | DE, DI, RE | DE, DI, RE | 2.0 |  |  | V |
+| Input Voltage Low | V IL | DE, DI, RE | DE, DI, RE |  |  | 0.8 | V |
+| Input Hysteresis | V HYS | DE, DI, RE | DE, DI, RE | 50 | 50 |  | mV |
+| Input Current | I IN | DE, DI, RE | DE, DI, RE |  |  | ±2 | µA |
+| Input Impedance on First Transition |  | DE, RE | DE, RE | 1 |  | 10 | kΩ |
+| RO Output Voltage High | V OHRO | RE = GND, I RO = -2mA, (V A - V B ) > 200mV | RE = GND, I RO = -2mA, (V A - V B ) > 200mV | V CC - 1.5 |  |  | V |
+| RO Output Voltage Low | V OLRO | RE = GND, I RO = 2mA, (V A - V B ) < -200mV | RE = GND, I RO = 2mA, (V A - V B ) < -200mV |  |  | 0.4 | V |
+| Receiver Three-State Output Current | I OZR | RE = V CC , 0 ≤ V RO ≤ V CC | RE = V CC , 0 ≤ V RO ≤ V CC |  |  | ±1 | µA |
+| RE Pulldown and DE Pullup Resistance | R IN |  |  | 1 | 1 |  | MΩ |
+| Receiver Output Short-Circuit Current | I OSR | 0 ≤ V RO ≤ V CC | 0 ≤ V RO ≤ V CC |  |  | ±110 | mA |
+| PROTECTION | PROTECTION | PROTECTION | PROTECTION |  |  |  |  |
+| Thermal Shutdown Threshold | T SHDN | Temperature rising | Temperature rising |  | +160 |  | °C |
+| Thermal Shutdown Hysteresis |  |  |  |  | 15 |  | °C |
+| ESD Protection on A, B, Z, and Y Pins |  | IEC 61000-4-2 Air Gap Discharge to GND | IEC 61000-4-2 Air Gap Discharge to GND |  | ±15 |  | kV |
+|  |  | IEC 61000-4-2 Contact Discharge to GND | IEC 61000-4-2 Contact Discharge to GND |  | ±8 |  | kV |
+|  |  | Human Body Model to GND | Human Body Model to GND |  | ±20 |  | kV |
+| ESD Protection, All Other Pins |  | Human Body Model | Human Body Model | ±2 |  |  | kV |
 
 │
 
@@ -223,30 +223,30 @@ Note 1: Package	thermal	resistances	were	obtained	using	the	method	described	in	
 
 (V CC =	+3V	to	+3.6V,	T A  = T MIN to T MAX , unless otherwise specified. Typical values are at V CC =	+3.3V	and	T A =	+25°C.)	(Notes	2,	3,	5)
 
-| PARAMETER                                                    | SYMBOL      | CONDITIONS                                                            |   MIN | TYP   |   MAX | UNITS   |
-|--------------------------------------------------------------|-------------|-----------------------------------------------------------------------|-------|-------|-------|---------|
-| DRIVER                                                       |             |                                                                       |       |       |       |         |
-| Driver Propagation Delay                                     | t DPLH      | R L = 54Ω, C L = 50pF,                                                |       |       |    30 | ns      |
-| Driver Propagation Delay                                     | t DPHL      | Figures 2 and 3                                                       |       |       |    30 | ns      |
-| Driver Differential Output Rise or Fall Time                 | t HL , t LH | R L = 54Ω, C L = 50pF, Figures 2 and 3                                |       |       |     7 | ns      |
-| Differential Driver Output Skew &#124;t DPLH - t DPHL &#124; | t DSKEW     | R L = 54Ω, C L = 50pF, Figures 2 and 3 (Note 6)                       |       |       |     3 | ns      |
-| Maximum Data Rate                                            | DR MAX      |                                                                       |    20 |       |       | Mbps    |
-| Driver Enable to Output High                                 | t DZH       | R L = 110Ω, C L = 50pF, MAX3485AE, MAX3491AE Figures 4 and 5 (Note 7) |       |       |    40 | ns      |
-| Driver Enable to Output Low                                  | t DZL       | R L = 110Ω, C L = 50pF, MAX3485AE, MAX3491AE Figures 4 and 5 (Note 7) |       |       |    40 | ns      |
-| Driver Disable Time from Low                                 | t DLZ       | R L = 110Ω, C L = 50pF, MAX3485AE, MAX3491AE Figures 4 and 5          |       |       |    40 | ns      |
-| Driver Disable Time from High                                | t DHZ       | R L = 110Ω, C L = 50pF, MAX3485AE, MAX3491AE Figures 4 and 5          |       |       |    40 | ns      |
-| Driver Enable from Shutdown to Output High                   | t DLZ(SHDN) | R L = 110Ω, C L = 15pF, MAX3485AE, Figures 4 and 5 (Note 7)           |       |       |     6 | µs      |
-| Driver Enable from Shutdown to Output High                   | t DLZ(SHDN) | R L = 1k Ω , C L = 15pF, MAX3491AE, Figure 8                          |       |       |   100 | µs      |
-| Driver Enable from Shutdown to Output Low                    | t DHZ(SHDN) | R L = 110Ω, C L = 15pF, MAX3485AE Figures 4 and 5 (Note 7)            |       |       |     6 | µs      |
-| Time to Shutdown                                             | t SHDN      | (Note 8)                                                              |    50 |       |   800 | ns      |
-| RECEIVER                                                     |             |                                                                       |       |       |       |         |
-| Receiver Propagation Delay                                   | t RPLH      | C L = 15pF, Figures 6 and 7                                           |       |       |    35 | ns      |
-| Receiver Propagation Delay                                   | t RPHL      | C L = 15pF, Figures 6 and 7                                           |       |       |    35 | ns      |
-| Receiver Output Skew                                         | t RSKEW     | C L = 15pF, Figures 6 and 7 (Note 6)                                  |       |       |     2 | ns      |
-| Maximum Data Rate                                            | DR MAX      |                                                                       |    20 |       |       | Mbps    |
-| Receiver Enable to Output High                               | t RZH       | R L = 1kΩ, C L = 15pF, MAX3485AE, MAX3491AE, Figure 8 (Note 7)        |       |       |    40 | ns      |
-| Receiver Enable to Output Low                                | t RZL       | R L = 1kΩ, C L = 15pF, MAX3485AE, MAX3491AE, Figure 8 (Note 7)        |       |       |    40 | ns      |
-| Receiver Disable Time from Low                               | t RLZ       | R L = 1kΩ, C L = 15pF, MAX3485AE, MAX3491AE, Figure 8                 |       |       |    40 | ns      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| DRIVER |  |  |  |  |  |  |
+| Driver Propagation Delay | t DPLH | R L = 54Ω, C L = 50pF, |  |  | 30 | ns |
+| Driver Propagation Delay | t DPHL | Figures 2 and 3 |  |  | 30 | ns |
+| Driver Differential Output Rise or Fall Time | t HL , t LH | R L = 54Ω, C L = 50pF, Figures 2 and 3 |  |  | 7 | ns |
+| Differential Driver Output Skew &#124;t DPLH - t DPHL &#124; | t DSKEW | R L = 54Ω, C L = 50pF, Figures 2 and 3 (Note 6) |  |  | 3 | ns |
+| Maximum Data Rate | DR MAX |  | 20 |  |  | Mbps |
+| Driver Enable to Output High | t DZH | R L = 110Ω, C L = 50pF, MAX3485AE, MAX3491AE Figures 4 and 5 (Note 7) |  |  | 40 | ns |
+| Driver Enable to Output Low | t DZL | R L = 110Ω, C L = 50pF, MAX3485AE, MAX3491AE Figures 4 and 5 (Note 7) |  |  | 40 | ns |
+| Driver Disable Time from Low | t DLZ | R L = 110Ω, C L = 50pF, MAX3485AE, MAX3491AE Figures 4 and 5 |  |  | 40 | ns |
+| Driver Disable Time from High | t DHZ | R L = 110Ω, C L = 50pF, MAX3485AE, MAX3491AE Figures 4 and 5 |  |  | 40 | ns |
+| Driver Enable from Shutdown to Output High | t DLZ(SHDN) | R L = 110Ω, C L = 15pF, MAX3485AE, Figures 4 and 5 (Note 7) |  |  | 6 | µs |
+| Driver Enable from Shutdown to Output High | t DLZ(SHDN) | R L = 1k Ω , C L = 15pF, MAX3491AE, Figure 8 |  |  | 100 | µs |
+| Driver Enable from Shutdown to Output Low | t DHZ(SHDN) | R L = 110Ω, C L = 15pF, MAX3485AE Figures 4 and 5 (Note 7) |  |  | 6 | µs |
+| Time to Shutdown | t SHDN | (Note 8) | 50 |  | 800 | ns |
+| RECEIVER |  |  |  |  |  |  |
+| Receiver Propagation Delay | t RPLH | C L = 15pF, Figures 6 and 7 |  |  | 35 | ns |
+| Receiver Propagation Delay | t RPHL | C L = 15pF, Figures 6 and 7 |  |  | 35 | ns |
+| Receiver Output Skew | t RSKEW | C L = 15pF, Figures 6 and 7 (Note 6) |  |  | 2 | ns |
+| Maximum Data Rate | DR MAX |  | 20 |  |  | Mbps |
+| Receiver Enable to Output High | t RZH | R L = 1kΩ, C L = 15pF, MAX3485AE, MAX3491AE, Figure 8 (Note 7) |  |  | 40 | ns |
+| Receiver Enable to Output Low | t RZL | R L = 1kΩ, C L = 15pF, MAX3485AE, MAX3491AE, Figure 8 (Note 7) |  |  | 40 | ns |
+| Receiver Disable Time from Low | t RLZ | R L = 1kΩ, C L = 15pF, MAX3485AE, MAX3491AE, Figure 8 |  |  | 40 | ns |
 
 │
 
@@ -256,32 +256,32 @@ Note 1: Package	thermal	resistances	were	obtained	using	the	method	described	in	
 
 (V CC =	+3V	to	+3.6V,	T A  = T MIN to T MAX , unless otherwise specified. Typical values are at V CC =	+3.3V	and	T A =	+25°C.)	(Notes	2,	3,	5)
 
-| PARAMETER                                   | SYMBOL      | CONDITIONS                                            |   MIN | TYP   |   MAX | UNITS   |
-|---------------------------------------------|-------------|-------------------------------------------------------|-------|-------|-------|---------|
-| Receiver Disable Time from High             | t RHZ       | R L = 1kΩ, C L = 15pF, MAX3485AE, MAX3491AE, Figure 8 |       |       |    40 | ns      |
-| Receiver Enable from Shutdown to Output     | t RLZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3485AE, Figure 8 (Note 7)   |       |       |     6 | µs      |
-| High                                        | t RLZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3491AE, Figure 8            |       |       |   100 | µs      |
-| Receiver Enable from Shutdown to Output Low | t RHZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3485AE, Figure 8 (Note 7)   |       |       |     6 | µs      |
-|                                             | t RHZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3491AE, Figure 8            |       |       |   100 | µs      |
-| Time to Shutdown                            | t SHDN      | (Note 8)                                              |    50 |       |   800 | ns      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Receiver Disable Time from High | t RHZ | R L = 1kΩ, C L = 15pF, MAX3485AE, MAX3491AE, Figure 8 |  |  | 40 | ns |
+| Receiver Enable from Shutdown to Output | t RLZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3485AE, Figure 8 (Note 7) |  |  | 6 | µs |
+| High | t RLZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3491AE, Figure 8 |  |  | 100 | µs |
+| Receiver Enable from Shutdown to Output Low | t RHZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3485AE, Figure 8 (Note 7) |  |  | 6 | µs |
+|  | t RHZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3491AE, Figure 8 |  |  | 100 | µs |
+| Time to Shutdown | t SHDN | (Note 8) | 50 |  | 800 | ns |
 
 ## Switching Characteristics (MAX3483AE/MAX3488AE)
 
 (V CC =	+3V	to	+3.6V,	T A  = T MIN to T MAX , unless otherwise specified. Typical values are at V CC =	+3.3V	and	T A =	+25°C.)	(Notes	2,	3,	5)
 
-| PARAMETER                                                    | SYMBOL      | CONDITIONS                                                 |   MIN | TYP   |   MAX | UNITS   |
-|--------------------------------------------------------------|-------------|------------------------------------------------------------|-------|-------|-------|---------|
-| DRIVER                                                       |             |                                                            |       |       |       |         |
-| Driver Propagation Delay                                     | t DPLH      | R L = 54Ω, C L = 50pF, Figures 2 and 3                     |       |       |  1000 | ns      |
-| Driver Propagation Delay                                     | t DPHL      | R L = 54Ω, C L = 50pF, Figures 2 and 3                     |       |       |  1000 | ns      |
-| Driver Differential Output Rise or Fall Time                 | t HL , t LH | R L = 54Ω, C L = 50pF, Figures 2 and 3                     |   200 |       |   900 | ns      |
-| Differential Driver Output Skew &#124;t DPLH - t DPHL &#124; | t DSKEW     | R L = 54Ω, C L = 50pF, Figures 2 and 3                     |       |       |   140 | ns      |
-| Maximum Data Rate                                            | DR MAX      |                                                            |   250 |       |       | kbps    |
-| Driver Enable to Output High                                 | t DZH       | R L = 110Ω, C L = 50pF, MAX3483AE Figures 4 and 5 (Note 6) |       |       |  2500 | ns      |
-| Driver Enable to Output Low                                  | t DZL       | R L = 110Ω, C L = 50pF, MAX3483AE Figures 4 and 5 (Note 6) |       |       |  2500 | ns      |
-| Driver Disable Time from Low                                 | t DLZ       | R L = 110Ω, C L = 50pF, MAX3483AE Figures 4 and 5          |       |       |   100 | ns      |
-| Driver Disable Time from High                                | t DHZ       | R L = 110Ω, C L = 50pF, MAX3483AE Figures 4 and 5          |       |       |   100 | ns      |
-| Driver Enable from Shutdown to Output High                   | t DLZ(SHDN) | R L = 110Ω, C L = 15pF, MAX3483AE Figures 4 and 5 (Note 6) |       |       |    10 | µs      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| DRIVER |  |  |  |  |  |  |
+| Driver Propagation Delay | t DPLH | R L = 54Ω, C L = 50pF, Figures 2 and 3 |  |  | 1000 | ns |
+| Driver Propagation Delay | t DPHL | R L = 54Ω, C L = 50pF, Figures 2 and 3 |  |  | 1000 | ns |
+| Driver Differential Output Rise or Fall Time | t HL , t LH | R L = 54Ω, C L = 50pF, Figures 2 and 3 | 200 |  | 900 | ns |
+| Differential Driver Output Skew &#124;t DPLH - t DPHL &#124; | t DSKEW | R L = 54Ω, C L = 50pF, Figures 2 and 3 |  |  | 140 | ns |
+| Maximum Data Rate | DR MAX |  | 250 |  |  | kbps |
+| Driver Enable to Output High | t DZH | R L = 110Ω, C L = 50pF, MAX3483AE Figures 4 and 5 (Note 6) |  |  | 2500 | ns |
+| Driver Enable to Output Low | t DZL | R L = 110Ω, C L = 50pF, MAX3483AE Figures 4 and 5 (Note 6) |  |  | 2500 | ns |
+| Driver Disable Time from Low | t DLZ | R L = 110Ω, C L = 50pF, MAX3483AE Figures 4 and 5 |  |  | 100 | ns |
+| Driver Disable Time from High | t DHZ | R L = 110Ω, C L = 50pF, MAX3483AE Figures 4 and 5 |  |  | 100 | ns |
+| Driver Enable from Shutdown to Output High | t DLZ(SHDN) | R L = 110Ω, C L = 15pF, MAX3483AE Figures 4 and 5 (Note 6) |  |  | 10 | µs |
 
 │
 
@@ -293,22 +293,22 @@ Note 1: Package	thermal	resistances	were	obtained	using	the	method	described	in	
 
 (V CC =	+3V	to	+3.6V,	T A  = T MIN to T MAX , unless otherwise specified. Typical values are at V CC =	+3.3V	and	T A =	+25°C.)	(Notes	2,	3,	5)
 
-| PARAMETER                                    | SYMBOL      | CONDITIONS                                                 |   MIN |   TYP |   MAX | UNITS   |
-|----------------------------------------------|-------------|------------------------------------------------------------|-------|-------|-------|---------|
-| Driver Enable from Shutdown to Output Low    | t DHZ(SHDN) | R L = 110Ω, C L = 15pF, MAX3483AE Figures 4 and 5 (Note 6) |       |       |   5.5 | µs      |
-| Time to Shutdown                             | t SHDN      | (Note 8) MAX3483AE                                         |    50 |   340 |   700 | ns      |
-| RECEIVER                                     |             |                                                            |       |       |       |         |
-| Receiver Propagation Delay                   | t RPLH      | C L = 15pF, Figures 6 and 7                                |       |       |   200 | ns      |
-| Receiver Propagation Delay                   | t RPHL      | C L = 15pF, Figures 6 and 7                                |       |       |   200 | ns      |
-| Receiver Output Skew                         | t RSKEW     | C L = 15pF, Figures 6 and 7 (Note 6)                       |       |       |    30 | ns      |
-| Maximum Data Rate                            | DR MAX      |                                                            |   250 |       |       | kbps    |
-| Receiver Enable to Output High               | t RZH       | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8 (Note 6)         |       |       |    50 | ns      |
-| Receiver Enable to Output Low                | t RZL       | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8 (Note 6)         |       |       |    50 | ns      |
-| Receiver Disable Time from Low               | t RLZ       | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8                  |       |       |    50 | ns      |
-| Receiver Disable Time from High              | t RHZ       | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8                  |       |       |    50 | ns      |
-| Receiver Enable from Shutdown to Output High | t RLZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8 (Note 6)         |       |       |    10 | µs      |
-| Receiver Enable from Shutdown to Output Low  | t RHZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8 (Note 6)         |       |       |    10 | µs      |
-| Time to Shutdown                             | t SHDN      | (Note 8) MAX3483AE                                         |    50 |   340 |   800 | ns      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Driver Enable from Shutdown to Output Low | t DHZ(SHDN) | R L = 110Ω, C L = 15pF, MAX3483AE Figures 4 and 5 (Note 6) |  |  | 5.5 | µs |
+| Time to Shutdown | t SHDN | (Note 8) MAX3483AE | 50 | 340 | 700 | ns |
+| RECEIVER |  |  |  |  |  |  |
+| Receiver Propagation Delay | t RPLH | C L = 15pF, Figures 6 and 7 |  |  | 200 | ns |
+| Receiver Propagation Delay | t RPHL | C L = 15pF, Figures 6 and 7 |  |  | 200 | ns |
+| Receiver Output Skew | t RSKEW | C L = 15pF, Figures 6 and 7 (Note 6) |  |  | 30 | ns |
+| Maximum Data Rate | DR MAX |  | 250 |  |  | kbps |
+| Receiver Enable to Output High | t RZH | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8 (Note 6) |  |  | 50 | ns |
+| Receiver Enable to Output Low | t RZL | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8 (Note 6) |  |  | 50 | ns |
+| Receiver Disable Time from Low | t RLZ | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8 |  |  | 50 | ns |
+| Receiver Disable Time from High | t RHZ | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8 |  |  | 50 | ns |
+| Receiver Enable from Shutdown to Output High | t RLZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8 (Note 6) |  |  | 10 | µs |
+| Receiver Enable from Shutdown to Output Low | t RHZ(SHDN) | R L = 1kΩ, C L = 15pF, MAX3483AE Figure 8 (Note 6) |  |  | 10 | µs |
+| Time to Shutdown | t SHDN | (Note 8) MAX3483AE | 50 | 340 | 800 | ns |
 
 Note 2: All devices 100% production tested at T A =	+25°C.	Specifications	over	temperature	are	guaranteed	by	design.
 
@@ -432,20 +432,20 @@ MAX3483AE/88AE DRIVER OUTPUT RISE AND FALL TIME vs. TEMPERATURE
 
 ## Pin Description
 
-| PIN                 | PIN                 | PIN       | NAME   |                                                                                                                                                                                                                                                                                      |
-|---------------------|---------------------|-----------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX3483AE MAX3485AE | MAX3488AE MAX3490AE | MAX3491AE | NAME   | FUNCTION                                                                                                                                                                                                                                                                             |
-| -                   | -                   | 1, 8, 13  | N.C.   | No Connection. Not internally connected.                                                                                                                                                                                                                                             |
-| 1                   | 2                   | 2         | RO     | Receiver Output. Drive RE low to enable RO. RO is always active on the MAX3488AE and MAX3490AE. RO is high when the receiver inputs (VA - VB) > -10mV and low when (VA -VB) ≤200mV. See the Function Tables.                                                                         |
-| 2                   | -                   | 3         | RE     | Receiver Output Enable. Drive RE low, or leave unconnected, to enable RO. RO is high impedance when RE is high. Drive RE high and DE low to enter low-power shutdown mode. RE has a weak pulldown to GND.                                                                            |
-| 3                   | -                   | 4         | DE     | Driver Enable. Drive DE high, or leave unconnected, to enable the driver outputs (Y and Z for full duplex, A and B for half duplex). The driver outputs are high impedance when DE is low. Drive RE high and DE low to enter low-power shutdown mode. DE has a weak pullup to V CC . |
-| 4                   | 3                   | 5         | DI     | Driver Input. A low on DI forces the noninverting output (Y or A) low and the inverting output (Z or B) high. Similarly, a high on DI forces the noninverting output (Y or A) high and the inverting output (Z or B) low. See the Function Tables.                                   |
-| 5                   | 4                   | 6, 7      | GND    | Ground                                                                                                                                                                                                                                                                               |
-| -                   | 5                   | 9         | Y      | Noninverting Driver Output                                                                                                                                                                                                                                                           |
-| -                   | 6                   | 10        | Z      | Inverting Driver Output                                                                                                                                                                                                                                                              |
-| 7                   | 7                   | 11        | B      | Inverting Receiver Input/Driver Output (MAX3483AE/MAX3485AE). Inverting Receiver Input (MAX3488AE/MAX3490AE/MAX3491AE).                                                                                                                                                              |
-| 6                   | 8                   | 12        | A      | Noninverting Receiver Input/Driver Output (MAX3483AE/MAX3485AE). Noninverting Receiver Input (MAX3488AE/MAx3490AE/MAX3491AE).                                                                                                                                                        |
-| 8                   | 1                   | 14        | V CC   | Positive Supply. Bypass V CC to GND with a 0.1µF capacitor as close as possible to the IC.                                                                                                                                                                                           |
+| PIN | PIN | PIN | NAME |  |
+| - | - | - | - | - |
+| MAX3483AE MAX3485AE | MAX3488AE MAX3490AE | MAX3491AE | NAME | FUNCTION |
+| - | - | 1, 8, 13 | N.C. | No Connection. Not internally connected. |
+| 1 | 2 | 2 | RO | Receiver Output. Drive RE low to enable RO. RO is always active on the MAX3488AE and MAX3490AE. RO is high when the receiver inputs (VA - VB) > -10mV and low when (VA -VB) ≤200mV. See the Function Tables. |
+| 2 | - | 3 | RE | Receiver Output Enable. Drive RE low, or leave unconnected, to enable RO. RO is high impedance when RE is high. Drive RE high and DE low to enter low-power shutdown mode. RE has a weak pulldown to GND. |
+| 3 | - | 4 | DE | Driver Enable. Drive DE high, or leave unconnected, to enable the driver outputs (Y and Z for full duplex, A and B for half duplex). The driver outputs are high impedance when DE is low. Drive RE high and DE low to enter low-power shutdown mode. DE has a weak pullup to V CC . |
+| 4 | 3 | 5 | DI | Driver Input. A low on DI forces the noninverting output (Y or A) low and the inverting output (Z or B) high. Similarly, a high on DI forces the noninverting output (Y or A) high and the inverting output (Z or B) low. See the Function Tables. |
+| 5 | 4 | 6, 7 | GND | Ground |
+| - | 5 | 9 | Y | Noninverting Driver Output |
+| - | 6 | 10 | Z | Inverting Driver Output |
+| 7 | 7 | 11 | B | Inverting Receiver Input/Driver Output (MAX3483AE/MAX3485AE). Inverting Receiver Input (MAX3488AE/MAX3490AE/MAX3491AE). |
+| 6 | 8 | 12 | A | Noninverting Receiver Input/Driver Output (MAX3483AE/MAX3485AE). Noninverting Receiver Input (MAX3488AE/MAx3490AE/MAX3491AE). |
+| 8 | 1 | 14 | V CC | Positive Supply. Bypass V CC to GND with a 0.1µF capacitor as close as possible to the IC. |
 
 │
 
@@ -457,45 +457,45 @@ MAX3483AE/88AE DRIVER OUTPUT RISE AND FALL TIME vs. TEMPERATURE
 
 ## Function Tables (MAX3483AE, MAX3485AE)
 
-| TRANSMITTING   | TRANSMITTING   | TRANSMITTING   | TRANSMITTING   | TRANSMITTING   | TRANSMITTING    |
-|----------------|----------------|----------------|----------------|----------------|-----------------|
-| INPUTS         | INPUTS         | INPUTS         | OUTPUTS        | OUTPUTS        | MODE            |
-| RE             | DE             | DI             | B              | A              | MODE            |
-| X              | 1              | 1              | 0              | 1              | Active          |
-| X              | 1              | 0              | 1              | 0              | Active          |
-| 0              | 0              | X              | High Impedance | High Impedance | Driver Disabled |
-| 1              | 0              | X              | High Impedance | High Impedance | Shutdown        |
+| TRANSMITTING | TRANSMITTING | TRANSMITTING | TRANSMITTING | TRANSMITTING | TRANSMITTING |
+| - | - | - | - | - | - |
+| INPUTS | INPUTS | INPUTS | OUTPUTS | OUTPUTS | MODE |
+| RE | DE | DI | B | A | MODE |
+| X | 1 | 1 | 0 | 1 | Active |
+| X | 1 | 0 | 1 | 0 | Active |
+| 0 | 0 | X | High Impedance | High Impedance | Driver Disabled |
+| 1 | 0 | X | High Impedance | High Impedance | Shutdown |
 
-| RECEIVING   | RECEIVING   | RECEIVING    | RECEIVING      | RECEIVING         |
-|-------------|-------------|--------------|----------------|-------------------|
-| INPUTS      | INPUTS      | INPUTS       | OUTPUTS        | MODE              |
-| RE          | DE          | A-B          | RO             |                   |
-| 0           | X           | ≥ -10mV      | 1              | Active            |
-| 0           | X           | ≤ -200mV     | 0              | Active            |
-| 0           | X           | Open/Shorted | 1              | Active            |
-| 1           | 1           | X            | High Impedance | Receiver Disabled |
-| 1           | 0           | X            | High Impedance | Shutdown          |
+| RECEIVING | RECEIVING | RECEIVING | RECEIVING | RECEIVING |
+| - | - | - | - | - |
+| INPUTS | INPUTS | INPUTS | OUTPUTS | MODE |
+| RE | DE | A-B | RO |  |
+| 0 | X | ≥ -10mV | 1 | Active |
+| 0 | X | ≤ -200mV | 0 | Active |
+| 0 | X | Open/Shorted | 1 | Active |
+| 1 | 1 | X | High Impedance | Receiver Disabled |
+| 1 | 0 | X | High Impedance | Shutdown |
 
 ## Function Tables MAX3491AE
 
-| TRANSMITTING   | TRANSMITTING   | TRANSMITTING   | TRANSMITTING   | TRANSMITTING   |
-|----------------|----------------|----------------|----------------|----------------|
-| INPUTS         | INPUTS         | INPUTS         | OUTPUTS        | OUTPUTS        |
-| RE *           | DE*            | DI             | Y              | Z              |
-| X              | 1              | 1              | 1              | 0              |
-| X              | 1              | 0              | 0              | 1              |
-| 0              | 0              | X              | High-Impedance | High-Impedance |
-| 1              | 0              | X              | Shutdown       | Shutdown       |
+| TRANSMITTING | TRANSMITTING | TRANSMITTING | TRANSMITTING | TRANSMITTING |
+| - | - | - | - | - |
+| INPUTS | INPUTS | INPUTS | OUTPUTS | OUTPUTS |
+| RE * | DE* | DI | Y | Z |
+| X | 1 | 1 | 1 | 0 |
+| X | 1 | 0 | 0 | 1 |
+| 0 | 0 | X | High-Impedance | High-Impedance |
+| 1 | 0 | X | Shutdown | Shutdown |
 
-| RECEIVING   | RECEIVING   | RECEIVING    | RECEIVING      |
-|-------------|-------------|--------------|----------------|
-| INPUTs      | INPUTs      | INPUTs       | OUTPUT         |
-| RE*         | DE*         | V A - V B    | RO             |
-| 0           | X           | ≥ -10mV      | 1              |
-| 0           | X           | ≤ -200mV     | 0              |
-| 0           | X           | Open/Shorted | 1              |
-| 1           | 1           | X            | High-Impedance |
-| 1           | 0           | X            | Shutdown       |
+| RECEIVING | RECEIVING | RECEIVING | RECEIVING |
+| - | - | - | - |
+| INPUTs | INPUTs | INPUTs | OUTPUT |
+| RE* | DE* | V A - V B | RO |
+| 0 | X | ≥ -10mV | 1 |
+| 0 | X | ≤ -200mV | 0 |
+| 0 | X | Open/Shorted | 1 |
+| 1 | 1 | X | High-Impedance |
+| 1 | 0 | X | Shutdown |
 
 │
 
@@ -633,13 +633,13 @@ PROCESS:	BiCMOS
 
 ## Ordering Information
 
-| PART          | DUPLEX   | DATA RATE (MAX)   | PIN-PACKAGE   | PACKAGE CODE   | TEMPERATURE RANGE   |   NODES |
-|---------------|----------|-------------------|---------------|----------------|---------------------|---------|
-| MAX3483AEASA+ | Half     | 0.25Mbps          | 8 SO          | S8+2           | -40°C to +125°C     |      32 |
-| MAX3485AEASA+ | Half     | 20Mbps            | 8 SO          | S8+2           | -40°C to +125°C     |      32 |
-| MAX3488AEGSA+ | Full     | 0.25Mbps          | 8 SO          | S8+4           | -40°C to +105°C     |     128 |
-| MAX3490AEGSA+ | Full     | 20Mbps            | 8 SO          | S8+4           | -40°C to +105°C     |     128 |
-| MAX3491AEASD+ | Full     | 20Mbps            | 14 SO         | S14+1          | -40°C to +125°C     |     128 |
+| PART | DUPLEX | DATA RATE (MAX) | PIN-PACKAGE | PACKAGE CODE | TEMPERATURE RANGE | NODES |
+| - | - | - | - | - | - | - |
+| MAX3483AEASA+ | Half | 0.25Mbps | 8 SO | S8+2 | -40°C to +125°C | 32 |
+| MAX3485AEASA+ | Half | 20Mbps | 8 SO | S8+2 | -40°C to +125°C | 32 |
+| MAX3488AEGSA+ | Full | 0.25Mbps | 8 SO | S8+4 | -40°C to +105°C | 128 |
+| MAX3490AEGSA+ | Full | 20Mbps | 8 SO | S8+4 | -40°C to +105°C | 128 |
+| MAX3491AEASD+ | Full | 20Mbps | 14 SO | S14+1 | -40°C to +125°C | 128 |
 
 ## +3.3V-Powered, ±20kV ESD-Protected, 20Mbps and Slew-Rate-Limited RS-485/RS-422 Transceivers
 
@@ -647,11 +647,11 @@ PROCESS:	BiCMOS
 
 For  the  latest  package  outline  information  and  land  patterns (footprints), go to www.maximintegrated.com/packages .	Note that	a	'+',	'#',	or	'-'	in	the	package	code	indicates	RoHS	status only.	Package	drawings	may	show	a	different	suffix	character,	but the drawing pertains to the package regardless of RoHS status.
 
-| PACKAGE TYPE   | PACKAGE CODE   | OUTLINE NO.   | LAND PATTERN NO.   |
-|----------------|----------------|---------------|--------------------|
-| 8 SOIC         | S8+2           | 21-0041       | 90-0096            |
-| 8 SOIC         | S8+4           | 21-0041       | 90-0096            |
-| 14 SOIC        | S14+1          | 21-0041       | 90-0112            |
+| PACKAGE TYPE | PACKAGE CODE | OUTLINE NO. | LAND PATTERN NO. |
+| - | - | - | - |
+| 8 SOIC | S8+2 | 21-0041 | 90-0096 |
+| 8 SOIC | S8+4 | 21-0041 | 90-0096 |
+| 14 SOIC | S14+1 | 21-0041 | 90-0112 |
 
 │
 
@@ -659,10 +659,10 @@ For  the  latest  package  outline  information  and  land  patterns (footprints
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                     | PAGES CHANGED        |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------|
-|                 0 | 3/16            | Initial release                                                                                                                                                 | -                    |
-|                 1 | 9/17            | Updated General Description , Functional Diagram , Absolute Maximum Ratings , Electrical Characteristics table, various figures, and Ordering Information table | 1-6, 8, 10-12, 15-18 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
+| 1 | 9/17 | Updated General Description , Functional Diagram , Absolute Maximum Ratings , Electrical Characteristics table, various figures, and Ordering Information table | 1-6, 8, 10-12, 15-18 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

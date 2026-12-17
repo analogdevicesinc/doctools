@@ -7,24 +7,24 @@ The MAX9759 EV kit accepts differential or singleended input signals, provides a
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX9759EVKIT | 0 ° C to +70 ° C | 16 TQFN-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9759EVKIT | 0 ° C to +70 ° C | 16 TQFN-EP* |
 
 *EP = Exposed Paddle.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ± 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K   |
-| C3, C4, C5    |     3 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
-| C6            |     1 | 1000pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
-| C7            |     1 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J   |
-| C8, C9        |     0 | Not installed, capacitors (0603)                                  |
-| C10, C11, C14 |     0 | Not installed, capacitors (0603)                                  |
-| C12, C13      |     0 | Not installed, capacitors (0603)                                  |
-| C15           |     1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M  |
-| C16, C17      |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J   |
-| JU1-JU4       |     4 | 3-pin headers                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ± 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C3, C4, C5 | 3 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C6 | 1 | 1000pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
+| C7 | 1 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J |
+| C8, C9 | 0 | Not installed, capacitors (0603) |
+| C10, C11, C14 | 0 | Not installed, capacitors (0603) |
+| C12, C13 | 0 | Not installed, capacitors (0603) |
+| C15 | 1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C16, C17 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J |
+| JU1-JU4 | 4 | 3-pin headers |
 
 <!-- image -->
 
@@ -46,18 +46,18 @@ The MAX9759 EV kit accepts differential or singleended input signals, provides a
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| JU5           |     1 | 2-pin header                                                                                   |
-| JU6           |     1 | 5-pin header                                                                                   |
-| L1, L2        |     0 | Not installed, inductors TOKO D53LC series                                                     |
-| L3, L4        |     2 | 100 Ω ±25%, 1.7A ferrite beads (0603) Taiyo Yuden BKP1608HS101                                 |
-| L5            |     1 | Ferrite bead, 100 Ω at 100MHz, 50m Ω DCR, 3A (0603) TDK MPZ1608S101A                           |
-| R1            |     1 | 49.9 Ω ± 1% resistor (0603)                                                                    |
-| R2, R3        |     0 | Not installed, resistors (0603)                                                                |
-| T1            |     0 | Not installed, common-mode choke 50VDC, 1ADC, 800 Ω at 100MHz recommended TDK ACM4532-801-2P-X |
-| U1            |     1 | MAX9759ETE (16-pin TQFN, 4mm x 4mm x 0.8mm)                                                    |
-| None          |     6 | Shunts Digikey S9000-ND or equivalent                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU5 | 1 | 2-pin header |
+| JU6 | 1 | 5-pin header |
+| L1, L2 | 0 | Not installed, inductors TOKO D53LC series |
+| L3, L4 | 2 | 100 Ω ±25%, 1.7A ferrite beads (0603) Taiyo Yuden BKP1608HS101 |
+| L5 | 1 | Ferrite bead, 100 Ω at 100MHz, 50m Ω DCR, 3A (0603) TDK MPZ1608S101A |
+| R1 | 1 | 49.9 Ω ± 1% resistor (0603) |
+| R2, R3 | 0 | Not installed, resistors (0603) |
+| T1 | 0 | Not installed, common-mode choke 50VDC, 1ADC, 800 Ω at 100MHz recommended TDK ACM4532-801-2P-X |
+| U1 | 1 | MAX9759ETE (16-pin TQFN, 4mm x 4mm x 0.8mm) |
+| None | 6 | Shunts Digikey S9000-ND or equivalent |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -89,10 +89,10 @@ Figure 1. Common-Mode Choke, T1
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9759 when contacting these component suppliers.
 
@@ -116,13 +116,13 @@ The MAX9759 EV kit provides three sets of differential outputs. The device outpu
 
 ## Table 1. Suggested Filtering Components for an 8 Ω Load and 30kHz Cutoff Frequency
 
-| COMPONENT   | VALUE   |
-|-------------|---------|
-| L1, L2      | 15µH    |
-| C10, C11    | 0.033µF |
-| C14         | 0.15µF  |
-| C12, C13    | 0.068µF |
-| R2, R3      | 22 Ω    |
+| COMPONENT | VALUE |
+| - | - |
+| L1, L2 | 15µH |
+| C10, C11 | 0.033µF |
+| C14 | 0.15µF |
+| C12, C13 | 0.068µF |
+| R2, R3 | 22 Ω |
 
 <!-- image -->
 
@@ -134,12 +134,12 @@ Jumpers JU1 and JU2 control the gain-control pins (G1 and G2) of the MAX9759 IC.
 
 ## Table 2. JU1 and JU2 Jumper Selection
 
-| G2 SHUNT POSITION   | G1 SHUNT POSTION   | EV KIT GAIN (dB)   |
-|---------------------|--------------------|--------------------|
-| 2-3                 | 2-3                | +24                |
-| 2-3                 | 1-2                | +18                |
-| 1-2                 | 2-3                | +12 (default)      |
-| 1-2                 | 1-2                | +6                 |
+| G2 SHUNT POSITION | G1 SHUNT POSTION | EV KIT GAIN (dB) |
+| - | - | - |
+| 2-3 | 2-3 | +24 |
+| 2-3 | 1-2 | +18 |
+| 1-2 | 2-3 | +12 (default) |
+| 1-2 | 1-2 | +6 |
 
 ## Shutdown Mode ( SHDN )
 
@@ -147,10 +147,10 @@ Jumper JU3 controls the shutdown pin ( SHDN )  of  the MAX9759 IC. See Table 3 f
 
 ## Table 3. JU3 Jumper Selection
 
-| SHUNT POSITION                                         | EV KIT FUNCTION                                             |
-|--------------------------------------------------------|-------------------------------------------------------------|
-| 1-2 (default)                                          | EV kit enabled.                                             |
-| 2-3                                                    | Shutdown mode.                                              |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2 (default) | EV kit enabled. |
+| 2-3 | Shutdown mode. |
 | None. External controller connected to SHDN pad (TTL). | SHDN driven by external controller. Shutdown is active low. |
 
 ## Mute Function ( MUTE )
@@ -159,10 +159,10 @@ Jumper JU4 controls the mute pin ( MUTE )  of  the MAX9759 IC. See Table 4 for s
 
 ## Table 4. JU4 Jumper Selection
 
-| SHUNT POSITION                                         | EV KIT FUNCTION                                         |
-|--------------------------------------------------------|---------------------------------------------------------|
-| 1-2 (default)                                          | EV kit unmuted.                                         |
-| 2-3                                                    | Mute.                                                   |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2 (default) | EV kit unmuted. |
+| 2-3 | Mute. |
 | None. External controller connected to MUTE pad (TTL). | MUTE driven by external controller. Mute is active low. |
 
 <!-- image -->
@@ -175,9 +175,9 @@ Jumper JU5 provides an option to select between a differential or single-ended i
 
 Table 5. JU5 Jumper Selection
 
-| SHUNT POSITION                         | EV KIT INPUT MODE       |
-|----------------------------------------|-------------------------|
-| None (default)                         | Differential input mode |
+| SHUNT POSITION | EV KIT INPUT MODE |
+| - | - |
+| None (default) | Differential input mode |
 | Installed (IN- pad AC- coupled to GND) | Single-ended input mode |
 
 ## Switching Frequency Mode (SYNC)
@@ -186,12 +186,12 @@ Jumper JU6 provides an option to select the switching frequency of the MAX9759 I
 
 Table 6. JU6 Jumper Selection
 
-| SHUNT POSITION   | MAX9759 SYNC PIN   | INTERNAL OSCILLATOR FREQUENCY                                            |
-|------------------|--------------------|--------------------------------------------------------------------------|
-| 2-1              | SYNC pin = V DD    | Spread-Spectrum Mode. Set at a switching frequency f S = 1.2MHz ± 70kHz. |
-| 2-5              | SYNC pin = FLOAT   | Fixed-Frequency Mode. Set at a switching frequency f S = 1.5MHz.         |
-| 2-3              | SYNC pin = GND     | Fixed-Frequency Mode. Set at a switching frequency f S = 1.1MHz.         |
-| 2-4              | SYNC pin = Clocked | Synchronized to an incoming TTL- compatible clock frequency.             |
+| SHUNT POSITION | MAX9759 SYNC PIN | INTERNAL OSCILLATOR FREQUENCY |
+| - | - | - |
+| 2-1 | SYNC pin = V DD | Spread-Spectrum Mode. Set at a switching frequency f S = 1.2MHz ± 70kHz. |
+| 2-5 | SYNC pin = FLOAT | Fixed-Frequency Mode. Set at a switching frequency f S = 1.5MHz. |
+| 2-3 | SYNC pin = GND | Fixed-Frequency Mode. Set at a switching frequency f S = 1.1MHz. |
+| 2-4 | SYNC pin = Clocked | Synchronized to an incoming TTL- compatible clock frequency. |
 
 ## Stereo Configuration
 

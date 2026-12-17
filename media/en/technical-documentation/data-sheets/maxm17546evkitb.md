@@ -92,20 +92,20 @@ Table  2  lists  JU2  jumper  settings  that  can  be  used  to configure  the  
 
 ## Table 1. EN/UVLO Enable/Disable Configuration (JU1)
 
-| SHUNT POSITION   | EN PIN                                                         | MAXM17546_OUTPUT                                            |
-|------------------|----------------------------------------------------------------|-------------------------------------------------------------|
-| 1-2              | Connected to GND                                               | Disabled                                                    |
-| Not installed*   | Connected to the center node of resistor-divider 3.32MΩ and R3 | Enabled, UVLO level set through the 3.32MΩ and R3 resistors |
+| SHUNT POSITION | EN PIN | MAXM17546_OUTPUT |
+| - | - | - |
+| 1-2 | Connected to GND | Disabled |
+| Not installed* | Connected to the center node of resistor-divider 3.32MΩ and R3 | Enabled, UVLO level set through the 3.32MΩ and R3 resistors |
 
 *Default position
 
 ## Table 2. MODE Description (JU2)
 
-| SHUNT POSITION   | MODE PIN          | MAXM17546_MODE        |
-|------------------|-------------------|-----------------------|
-| Not installed    | Unconnected       | PFM mode of operation |
-| 1-2              | Connected to V CC | DCM mode of operation |
-| 2-3*             | Connected to GND  | PWM mode of operation |
+| SHUNT POSITION | MODE PIN | MAXM17546_MODE |
+| - | - | - |
+| Not installed | Unconnected | PFM mode of operation |
+| 1-2 | Connected to V CC | DCM mode of operation |
+| 2-3* | Connected to GND | PWM mode of operation |
 
 *Default position
 
@@ -115,11 +115,11 @@ Table  2  lists  JU2  jumper  settings  that  can  be  used  to configure  the  
 
 ## Table 3. EXTVCC Configuration (JU3)
 
-| SHUNT POSITION   | EXTVCC PIN         | MAXM17546_EXTVCC   |
-|------------------|--------------------|--------------------|
-| Not installed    | Unconnected        | EXTVCC unused      |
-| 1-2              | Connected to GND   | EXTVCC = GND       |
-| 2-3*             | Connected to V OUT | EXTVCC = V OUT     |
+| SHUNT POSITION | EXTVCC PIN | MAXM17546_EXTVCC |
+| - | - | - |
+| Not installed | Unconnected | EXTVCC unused |
+| 1-2 | Connected to GND | EXTVCC = GND |
+| 2-3* | Connected to V OUT | EXTVCC = V OUT |
 
 *Default position
 
@@ -153,8 +153,8 @@ Table  2  lists  JU2  jumper  settings  that  can  be  used  to configure  the  
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17546EVKITB# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -165,12 +165,12 @@ Table  2  lists  JU2  jumper  settings  that  can  be  used  to configure  the  
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| TDK Corp.       | www.tdk.com       |
-| Murata Americas | www.murata.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| TDK Corp. | www.tdk.com |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
-| Vishay          | www.vishay.com    |
+| Vishay | www.vishay.com |
 
 Note: Indicate that you are using the MAXM17546 when contacting these component suppliers.
 
@@ -182,28 +182,28 @@ Note: Indicate that you are using the MAXM17546 when contacting these component 
 
 TITLE: Bill of Materials DATE: 03/16/2018 DESIGN: maxm17546\_evkit\_b
 
-|   ITEM | QTY REF DES     | Var Status   | MAXINV              | MFG PART #                                              | MANUFACTURER               | VALUE     | DESCRIPTION                                                                                                                                                                 |
-|--------|-----------------|--------------|---------------------|---------------------------------------------------------|----------------------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | 2 C1, C2        | Pref         | 20-0010U-B40        | GRM32ER71H106KA12; CL32B106KBJNNN                       | MURATA;SAMSUNG ELECTRONICS | 10UF      | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                   |
-|      2 | 1 C3            | Pref         | 20-0047U-A17        | EEE-FK1K470P                                            | PANASONIC                  | 47UF      | CAPACITOR; SMT (CASE_G); ALUMINUM-ELECTROLYTIC; 47UF; 80V; TOL=20%                                                                                                          |
-|      3 | 1 C4            | Pref         | 20-0U022-91         | C0603C223K5RAC; GRM188R71H223K; C1608X7R1H223K080AA     | KEMET;MURATA;TDK           | 0.022UF   | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.022UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                |
-|      4 | 3 C5, C6, C12   | Pref         | 20-0022U-C8         | C1210C226M4RAC;C3225X7R1C226M250AC;GR M32ER71C226MEA8   | KEMET;TDK;MURATA           | 22UF      | CAPACITOR; SMT (1210); CERAMIC CHIP; 22UF; 16V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7R; NOTE: NOT RECOMMENDED FOR NEW DESIGN-USE 20-0022u-G9                             |
-|      5 | 1 C11           | Pref         | 20-002P2-N6         | 06035J2R2BBT; GRM39C0G2R2B50V                           | AVX;MURATA                 | 2.2PF     | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2PF; 50V; TOL=+-0.1PF; MODEL=ACCU-P; TG=-55 DEGC TO +125 DEGC                                                                        |
-|      6 | 2 C19, C20      | Pref         | 20-000U1-04A        | CGA2B3X7R1H104K; C1005X7R1H104K050BB; GRM155R71H104KE14 | TDK;TDK;MURATA             | 0.1UF     | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                  |
-|      7 | 3 IN, OUT, PGND | Pref         | 01-9020BUSS20AWG-00 | 9020 BUSS                                               | WEICO WIRE                 | MAXIMPAD  | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                                                    |
-|      8 | 1 J1            | Pref         | 01-PBC02SABN2P-21   | PBC02SABN                                               | SULLINS                    | PBC02SABN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                                   |
-|      9 | 2 J2, J3        | Pref         | 01-PBC03SABN3P-21   | PBC03SABN                                               | SULLINS                    | PBC03SABN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                   |
-|     10 | 4 J4-J7         | Pref         | 02-57541P-01        | 575-4                                                   | KEYSTONE                   | 575-4     | RECEPTACLE; JACK; BANANA; 0.203IN [5.2MM] DIA X 0.218IN [5.5MM] L; 0.203D/0.218L; NICKEL PLATED BRASS                                                                       |
-|     11 | 1 R1            | Pref         | 80-0191K-24         | CRCW0603191KFK                                          | VISHAY DALE                | 191K      | RESISTOR; 0603; 191K OHM; 1%; 100PPM; 0.10W; METAL FILM                                                                                                                     |
-|     12 | 1 R2            | Pref         | 80-042K2-24         | CRCW060342K2FK                                          | VISHAY DALE                | 42.2K     | RESISTOR; 0603; 42.2K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                    |
-|     13 | 1 R3            | Pref         | 80-0665K-10         | CRCW0603665KFK                                          | VISHAY DALE                | 665K      | RES; SMT (0603); 665K; 1%; +/-100PPM/DEGK; 0.1W                                                                                                                             |
-|     14 | 1 R5            | Pref         | 80-0010K-24         | CRCW060310K0FK;ERJ-3EKF1002                             | VISHAY DALE;PANASONIC      | 10K       | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                          |
-|     15 | 1 R8            | Pref         | 80-0000R-27         | CRCW06030000ZS;MCR03EZPJ000;ERJ-3GEY0R00                | VISHAY DALE;ROHM;PANASONIC | 0         | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                                        |
-|     16 | 3 SU1-SU3       | Pref         | 02-JMPFSTC02SYAN-00 | STC02SYAN                                               | SULLINS ELECTRONICS CORP.  | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                                                     |
-|     17 | 4 TP1-TP4       | Pref         | 02-TPMINI5000-00    |                                                         | 5000 KEYSTONE              | N/A       | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-|     18 | 1 U1            | Pref         | 00-SAMPLE-01        | MAXM17546                                               | MAXIM                      | MAXM17546 | EVKIT PART-IC; LGA 15MMX9MMX4.42MM; 32LD; 1.27 PITCH                                                                                                                        |
-|     19 | 1 VCC           | Pref         | 02-TPCOMP5005-00    |                                                         | 5005 KEYSTONE              | N/A       | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN                |
-|     20 | 1 PCB           | -            | EPCBM17546          | MAXM17546                                               | MAXIM                      | PCB       | PCB:MAXM17546                                                                                                                                                               |
+| ITEM | QTY REF DES | Var Status | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | 2 C1, C2 | Pref | 20-0010U-B40 | GRM32ER71H106KA12; CL32B106KBJNNN | MURATA;SAMSUNG ELECTRONICS | 10UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 2 | 1 C3 | Pref | 20-0047U-A17 | EEE-FK1K470P | PANASONIC | 47UF | CAPACITOR; SMT (CASE_G); ALUMINUM-ELECTROLYTIC; 47UF; 80V; TOL=20% |
+| 3 | 1 C4 | Pref | 20-0U022-91 | C0603C223K5RAC; GRM188R71H223K; C1608X7R1H223K080AA | KEMET;MURATA;TDK | 0.022UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.022UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 4 | 3 C5, C6, C12 | Pref | 20-0022U-C8 | C1210C226M4RAC;C3225X7R1C226M250AC;GR M32ER71C226MEA8 | KEMET;TDK;MURATA | 22UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 22UF; 16V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7R; NOTE: NOT RECOMMENDED FOR NEW DESIGN-USE 20-0022u-G9 |
+| 5 | 1 C11 | Pref | 20-002P2-N6 | 06035J2R2BBT; GRM39C0G2R2B50V | AVX;MURATA | 2.2PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2PF; 50V; TOL=+-0.1PF; MODEL=ACCU-P; TG=-55 DEGC TO +125 DEGC |
+| 6 | 2 C19, C20 | Pref | 20-000U1-04A | CGA2B3X7R1H104K; C1005X7R1H104K050BB; GRM155R71H104KE14 | TDK;TDK;MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 7 | 3 IN, OUT, PGND | Pref | 01-9020BUSS20AWG-00 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 8 | 1 J1 | Pref | 01-PBC02SABN2P-21 | PBC02SABN | SULLINS | PBC02SABN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 9 | 2 J2, J3 | Pref | 01-PBC03SABN3P-21 | PBC03SABN | SULLINS | PBC03SABN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 10 | 4 J4-J7 | Pref | 02-57541P-01 | 575-4 | KEYSTONE | 575-4 | RECEPTACLE; JACK; BANANA; 0.203IN [5.2MM] DIA X 0.218IN [5.5MM] L; 0.203D/0.218L; NICKEL PLATED BRASS |
+| 11 | 1 R1 | Pref | 80-0191K-24 | CRCW0603191KFK | VISHAY DALE | 191K | RESISTOR; 0603; 191K OHM; 1%; 100PPM; 0.10W; METAL FILM |
+| 12 | 1 R2 | Pref | 80-042K2-24 | CRCW060342K2FK | VISHAY DALE | 42.2K | RESISTOR; 0603; 42.2K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 13 | 1 R3 | Pref | 80-0665K-10 | CRCW0603665KFK | VISHAY DALE | 665K | RES; SMT (0603); 665K; 1%; +/-100PPM/DEGK; 0.1W |
+| 14 | 1 R5 | Pref | 80-0010K-24 | CRCW060310K0FK;ERJ-3EKF1002 | VISHAY DALE;PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
+| 15 | 1 R8 | Pref | 80-0000R-27 | CRCW06030000ZS;MCR03EZPJ000;ERJ-3GEY0R00 | VISHAY DALE;ROHM;PANASONIC | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| 16 | 3 SU1-SU3 | Pref | 02-JMPFSTC02SYAN-00 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 17 | 4 TP1-TP4 | Pref | 02-TPMINI5000-00 |  | 5000 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 18 | 1 U1 | Pref | 00-SAMPLE-01 | MAXM17546 | MAXIM | MAXM17546 | EVKIT PART-IC; LGA 15MMX9MMX4.42MM; 32LD; 1.27 PITCH |
+| 19 | 1 VCC | Pref | 02-TPCOMP5005-00 |  | 5005 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |
+| 20 | 1 PCB | - | EPCBM17546 | MAXM17546 | MAXIM | PCB | PCB:MAXM17546 |
 
 ## MAXM17546 5V Output Evaluation Kit
 
@@ -251,9 +251,9 @@ Figure 5. MAXM17546 5V Output EV kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

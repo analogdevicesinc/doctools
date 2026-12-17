@@ -13,17 +13,17 @@ The Maxim CMAXQUSB+ command module provides the I 2 C/SMBus interface and is con
 
 ## MAX17061 EV System
 
-| PART           |   QTY | DESCRIPTION                          |
-|----------------|-------|--------------------------------------|
-| MAX17061EVKIT+ |     1 | MAX16061 EV kit                      |
-| CMAXQUSB+      |     1 | I 2 C/SMBus interface command module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX17061EVKIT+ | 1 | MAX16061 EV kit |
+| CMAXQUSB+ | 1 | I 2 C/SMBus interface command module |
 
 ## MAX17061 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K   |
-| C2            |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K TDK C1608X7R1H223K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C2 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K TDK C1608X7R1H223K |
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -43,84 +43,84 @@ Features
 
 ## Ordering Information
 
-| PART              | TYPE      |
-|-------------------|-----------|
-| MAX17061EVKIT+    | EV Kit    |
+| PART | TYPE |
+| - | - |
+| MAX17061EVKIT+ | EV Kit |
 | MAX17061EVCMAXQU+ | EV System |
 
 Note: The Maxim CMAXQUSB+ command module is required when using the MAX17061 EV kit software.
 
 ## Component Lists
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                    |
-|------------------|-------|------------------------------------------------------------------------------------------------|
-| C3               |     1 | 4.7µF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM319R61E475KA12D                         |
-| C4               |     0 | Not installed, ceramic capacitor (1206)                                                        |
-| C5, C6           |     2 | 1.0µF ± 10%, 10V X7R ceramic capacitors (0603) Taiyo Yuden LMK107BJ105KA Murata GRM188R71A105K |
-| C7-C12           |     6 | 0.33µF±10%, 50V X7R ceramic capacitors (1206) Murata GRM319R71H334K TDK C3216JB1H334K          |
-| C13-C20, C22-C30 |     0 | Not installed, ceramic capacitors (0603)                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C3 | 1 | 4.7µF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM319R61E475KA12D |
+| C4 | 0 | Not installed, ceramic capacitor (1206) |
+| C5, C6 | 2 | 1.0µF ± 10%, 10V X7R ceramic capacitors (0603) Taiyo Yuden LMK107BJ105KA Murata GRM188R71A105K |
+| C7-C12 | 6 | 0.33µF±10%, 50V X7R ceramic capacitors (1206) Murata GRM319R71H334K TDK C3216JB1H334K |
+| C13-C20, C22-C30 | 0 | Not installed, ceramic capacitors (0603) |
 
 ## MAX17061 Evaluation Kit/Evaluation System
 
 ## Component Lists (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| R1            |     0 | Not installed, resistor-short (PC trace) (0603)                              |
-| R2            |     1 | 2.21M Ω ±1% resistor (0603)                                                  |
-| R3            |     1 | 61.9k Ω ±1% resistor (0603)                                                  |
-| R4            |     1 | 130k Ω ±5% resistor (0603)                                                   |
-| R5            |     1 | 200k Ω multiturn potentiometer                                               |
-| R6            |     1 | 41.2k Ω ±1% resistor (0603)                                                  |
-| R7            |     1 | 500k Ω multiturn potentiometer                                               |
-| R8, R9        |     0 | Not installed, resistors (0603)                                              |
-| R10           |     1 | 5.1k Ω ±5% resistor (0603)                                                   |
-| R11           |     1 | 1M Ω resistor (0603)                                                         |
-| U1            |     1 | 8-string WLED driver (28-pin thin QFN, 4mm x 4mm x 0.8mm) Maxim MAX17061ETI+ |
-| -             |     8 | Shunts                                                                       |
-| -             |     1 | PCB: MAX17061 Evaluation Kit+                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 0 | Not installed, resistor-short (PC trace) (0603) |
+| R2 | 1 | 2.21M Ω ±1% resistor (0603) |
+| R3 | 1 | 61.9k Ω ±1% resistor (0603) |
+| R4 | 1 | 130k Ω ±5% resistor (0603) |
+| R5 | 1 | 200k Ω multiturn potentiometer |
+| R6 | 1 | 41.2k Ω ±1% resistor (0603) |
+| R7 | 1 | 500k Ω multiturn potentiometer |
+| R8, R9 | 0 | Not installed, resistors (0603) |
+| R10 | 1 | 5.1k Ω ±5% resistor (0603) |
+| R11 | 1 | 1M Ω resistor (0603) |
+| U1 | 1 | 8-string WLED driver (28-pin thin QFN, 4mm x 4mm x 0.8mm) Maxim MAX17061ETI+ |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX17061 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Nichia Corp.                                | 248-352-6575 | www.nichia.com              |
-| OPTEK Technologies                          | 972-323-2200 | www.optekinc.com            |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| Taiyo Yuden                                 | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| OPTEK Technologies | 972-323-2200 | www.optekinc.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX17061 when contacting these component suppliers.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| MAX17061 EV Kit (continued)   | MAX17061 EV Kit (continued)   | MAX17061 EV Kit (continued)                                                            |
-|-------------------------------|-------------------------------|----------------------------------------------------------------------------------------|
-| DESIGNATION                   | QTY                           | DESCRIPTION                                                                            |
-| C21                           | 1                             | 220pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K |
-| CCV                           | 0                             | Not installed, test point                                                              |
-| D1, D82                       | 2                             | 0.7A, 60V Schottky diodes (US-flat) Toshiba CUS04                                      |
-| D2-D41                        | 40                            | White LEDs Nichia NSSW008CT-P1 OPTEK OVSRWACR6                                         |
-| D42-D81                       | 0                             | Not installed, white LEDs                                                              |
-| J1                            | 1                             | 2 x 10 right-angle receptacle                                                          |
-| JU1-JU4, JU10, JU11, JU13     | 7                             | 3-pin headers                                                                          |
-| JU5-JU8                       | 0                             | Not installed, 3-pin headers-short (PC trace)                                          |
-| JU9                           | 1                             | 2-pin header                                                                           |
-| L1                            | 1                             | 10µH, 1.2A power inductor Sumida CR6D09HPNP-100MC TDK VLP6810T-100M1R2                 |
+| MAX17061 EV Kit (continued) | MAX17061 EV Kit (continued) | MAX17061 EV Kit (continued) |
+| - | - | - |
+| DESIGNATION | QTY | DESCRIPTION |
+| C21 | 1 | 220pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H221K TDK C1608X7R1H221K |
+| CCV | 0 | Not installed, test point |
+| D1, D82 | 2 | 0.7A, 60V Schottky diodes (US-flat) Toshiba CUS04 |
+| D2-D41 | 40 | White LEDs Nichia NSSW008CT-P1 OPTEK OVSRWACR6 |
+| D42-D81 | 0 | Not installed, white LEDs |
+| J1 | 1 | 2 x 10 right-angle receptacle |
+| JU1-JU4, JU10, JU11, JU13 | 7 | 3-pin headers |
+| JU5-JU8 | 0 | Not installed, 3-pin headers-short (PC trace) |
+| JU9 | 1 | 2-pin header |
+| L1 | 1 | 10µH, 1.2A power inductor Sumida CR6D09HPNP-100MC TDK VLP6810T-100M1R2 |
 
 ## MAX17061 Evaluation Kit/Evaluation System
 
 ## MAX17061 EV Kit Files
 
-| PART                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX17061.EXE        | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| PART | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX17061.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -148,10 +148,10 @@ The MAX17061 EV kit is fully assembled and tested. Follow the steps below to ver
 - 7) Set the VIN power supply to 12V and enable its output.
 - 8) Start the MAX17061 program by opening its icon in the Start menu.
 
-| JU1-JU4, JU10, JU13   | 1-2       |
-|-----------------------|-----------|
-| JU9                   | Installed |
-| JU11                  | 2-3       |
+| JU1-JU4, JU10, JU13 | 1-2 |
+| - | - |
+| JU9 | Installed |
+| JU11 | 2-3 |
 
 <!-- image -->
 
@@ -181,11 +181,11 @@ The MAX17061's device control register controls the operating mode of the backli
 
 ## Table 1. Operating Modes Selected by Device Control Register
 
-| PWM_MD   |   PWM_SEL | OPERATING MODE       |
-|----------|-----------|----------------------|
-| X        |         1 | PWM mode             |
-| 1        |         0 | SMBus mode           |
-| 0        |         0 | SMBus mode with DPST |
+| PWM_MD | PWM_SEL | OPERATING MODE |
+| - | - | - |
+| X | 1 | PWM mode |
+| 1 | 0 | SMBus mode |
+| 0 | 0 | SMBus mode with DPST |
 
 X = Don't care.
 
@@ -237,11 +237,11 @@ To evaluate the EV kit with off-board WLED strings, see the Off-Board White LED 
 
 Table 2. Jumper JU1-JU8 Function
 
-| SHUNT POSITION   | FB_ PIN                             | STRING_                       |
-|------------------|-------------------------------------|-------------------------------|
-| 1-2              | Connected to cathode of WLED string | Enabled                       |
-| 2-3              | Connected to VCC                    | Disabled                      |
-| Not installed    | Connect to an external WLED string  | On-board WLED string not used |
+| SHUNT POSITION | FB_ PIN | STRING_ |
+| - | - | - |
+| 1-2 | Connected to cathode of WLED string | Enabled |
+| 2-3 | Connected to VCC | Disabled |
+| Not installed | Connect to an external WLED string | On-board WLED string not used |
 
 ## Off-Board White LED String Configuration
 
@@ -249,10 +249,10 @@ The MAX17061 EV kit can also be used to drive offboard WLED strings. To evaluate
 
 Table 3. Jumper JU9 Function
 
-| SHUNT POSITION   | VOUT                                        |
-|------------------|---------------------------------------------|
-| Installed*       | Connected to anodes of on-boardWLED strings |
-| Not installed    | Connect to anodes of off-board WLED strings |
+| SHUNT POSITION | VOUT |
+| - | - |
+| Installed* | Connected to anodes of on-boardWLED strings |
+| Not installed | Connect to anodes of off-board WLED strings |
 
 pad. Once the external WLED strings are connected between the VOUT pad and the FB\_ pins, the EV kit can be evaluated in the same manner as the on-board WLED strings. Evaluating more than 10 WLEDs per string  may require component changes. Refer to the MAX17061 IC data sheet for component selections.
 
@@ -268,10 +268,10 @@ To utilize  two  input  power  supplies,  configure  jumper JU10 for dual-supply
 
 Table 4. Jumper JU10 Function
 
-| SHUNT POSITION   | INPUT SUPPLY                               |
-|------------------|--------------------------------------------|
-| 1-2*             | Single (7V to 21V)                         |
-| 2-3              | Dual (VIN = 7V to 21V, VCC = 4.5V to 5.5V) |
+| SHUNT POSITION | INPUT SUPPLY |
+| - | - |
+| 1-2* | Single (7V to 21V) |
+| 2-3 | Dual (VIN = 7V to 21V, VCC = 4.5V to 5.5V) |
 
 The MAX17061 EV kit is also capable of single-supply operation in the 4.5V to 5.5V range. If this operation is desired, provide an external short between IN and VCC. Refer to the MAX17061 IC data sheet for component selection in this condition.
 
@@ -291,10 +291,10 @@ where R4 is a 130k Ω resistor and R5 is a 200k Ω potentiometer. The ISET pin
 
 Table 5. Jumper JU11 Function
 
-| SHUNT POSITION   | ISET PIN                           | I LED(FS)                    |
-|------------------|------------------------------------|------------------------------|
-| 1-2              | Connected to VCC                   | 25mA                         |
-| 2-3*             | Connected to GND through R4 and R5 | Adjustable from 15mA to 30mA |
+| SHUNT POSITION | ISET PIN | I LED(FS) |
+| - | - | - |
+| 1-2 | Connected to VCC | 25mA |
+| 2-3* | Connected to GND through R4 and R5 | Adjustable from 15mA to 30mA |
 
 *Default position.
 
@@ -306,11 +306,11 @@ The MAX17061 EV kit is configured to operate at 1MHz, but provides the option to
 
 ## Table 6. Jumper JU13 Function
 
-| SHUNT POSITION   | OSC PIN          | OPERATING FREQUENCY   |
-|------------------|------------------|-----------------------|
-| 1-2*             | Connected to VCC | 1MHz                  |
-| 2-3              | Connected to GND | 500kHz                |
-| Not installed    | Unconnected      | 750kHz                |
+| SHUNT POSITION | OSC PIN | OPERATING FREQUENCY |
+| - | - | - |
+| 1-2* | Connected to VCC | 1MHz |
+| 2-3 | Connected to GND | 500kHz |
+| Not installed | Unconnected | 750kHz |
 
 *Default position.
 
@@ -366,10 +366,10 @@ Figure 6. MAX17061 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                      | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------|-----------------|
-|                 0 | 3/08            | Initial release                                  | -               |
-|                 1 | 10/08           | Nichia part number updated for components D2-D41 | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/08 | Initial release | - |
+| 1 | 10/08 | Nichia part number updated for components D2-D41 | 2 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

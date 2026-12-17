@@ -17,18 +17,18 @@ The HMC392A is ideal for:
 
 ## Electrical Specifications, T A = +25° C, Vdd = 5V
 
-| Parameter                                |   Min. | Typ.      |   Max. |   Min. | Typ.      |   Max. | Units   |
-|------------------------------------------|--------|-----------|--------|--------|-----------|--------|---------|
-| Frequency Range                          |        | 4.0 - 6.0 |        |        | 3.5 - 7.0 |        | GHz     |
-| Gain                                     |   14.5 | 17.4      |        |   14.5 | 17.2      |        | dB      |
-| Gain Variation Over Temperature          |        | 0.005     |        |        | 0.005     |        | dB/ °C  |
-| Noise Figure                             |        | 1.7       |    3.0 |        | 1.7       |    3.4 | dB      |
-| Input Return Loss                        |        | 12        |        |        | 12        |        | dB      |
-| Output Return Loss                       |        | 20        |        |        | 18        |        | dB      |
-| Output Power for 1 dB Compression (P1dB) |        | 19.5      |        |        | 19        |        | dBm     |
-| Saturated Output Power (Psat)            |        | 20.5      |        |        | 20        |        | dBm     |
-| Output Third Order Intercept (IP3)       |        | 32.5      |        |        | 32.5      |        | dBm     |
-| Supply Current (Idd)                     |        | 59        |     75 |        | 59        |     75 | mA      |
+| Parameter | Min. | Typ. | Max. | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - | - | - |
+| Frequency Range |  | 4.0 - 6.0 |  |  | 3.5 - 7.0 |  | GHz |
+| Gain | 14.5 | 17.4 |  | 14.5 | 17.2 |  | dB |
+| Gain Variation Over Temperature |  | 0.005 |  |  | 0.005 |  | dB/ °C |
+| Noise Figure |  | 1.7 | 3.0 |  | 1.7 | 3.4 | dB |
+| Input Return Loss |  | 12 |  |  | 12 |  | dB |
+| Output Return Loss |  | 20 |  |  | 18 |  | dB |
+| Output Power for 1 dB Compression (P1dB) |  | 19.5 |  |  | 19 |  | dBm |
+| Saturated Output Power (Psat) |  | 20.5 |  |  | 20 |  | dBm |
+| Output Third Order Intercept (IP3) |  | 32.5 |  |  | 32.5 |  | dBm |
+| Supply Current (Idd) |  | 59 | 75 |  | 59 | 75 | mA |
 
 Note: Data taken with pad PS2 bonded to ground (state 2) unless otherwise noted.
 
@@ -120,15 +120,15 @@ Gain &amp; Noise Figure vs. Power Select State
 
 ## Absolute Maximum Ratings
 
-| Drain Bias Voltage (Vdd)                                   | +7 Vdc         |
-|------------------------------------------------------------|----------------|
-| RF Input Power (RFIN)(Vdd = +5 Vdc)                        | +20 dBm        |
-| Channel Temperature                                        | 175 °C         |
-| Continuous Pdiss (T= 85 °C) (derate 9.3 mW/°C above 85 °C) | 0.83W          |
-| Thermal Resistance (channel to die bottom)                 | 108 °C/W       |
-| Storage Temperature                                        | -65 to +150 °C |
-| Operating Temperature                                      | -55 to +85° C  |
-| ESD                                                        | Class 1A       |
+| Drain Bias Voltage (Vdd) | +7 Vdc |
+| - | - |
+| RF Input Power (RFIN)(Vdd = +5 Vdc) | +20 dBm |
+| Channel Temperature | 175 °C |
+| Continuous Pdiss (T= 85 °C) (derate 9.3 mW/°C above 85 °C) | 0.83W |
+| Thermal Resistance (channel to die bottom) | 108 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -55 to +85° C |
+| ESD | Class 1A |
 
 <!-- image -->
 
@@ -140,9 +140,9 @@ Gain &amp; Noise Figure vs. Power Select State
 
 ## Die Packaging Information [1]
 
-| Standard            | Alternate   |
-|---------------------|-------------|
-| WP-16 (Waffle Pack) | [2]         |
+| Standard | Alternate |
+| - | - |
+| WP-16 (Waffle Pack) | [2] |
 
 [1] Refer to the 'Packaging Information' section for die packaging dimensions.
 
@@ -166,35 +166,35 @@ v02.0618
 
 ## Typical Supply Current vs. Vdd
 
-| Vdd (Vdc)          | Idd (mA)           |
-|--------------------|--------------------|
-| +4.5               | 57                 |
-| +5.0               | 59                 |
-| +5.5               | 62                 |
+| Vdd (Vdc) | Idd (mA) |
+| - | - |
+| +4.5 | 57 |
+| +5.0 | 59 |
+| +5.5 | 62 |
 | (State 2 Depicted) | (State 2 Depicted) |
 
 <!-- image -->
 
 ## Pad Descriptions
 
-| Pad Number   | Function                         | Description                                                                                                         | Interface Schematic   |
-|--------------|----------------------------------|---------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 3            | RFIN                             | This pad is AC coupled and matched to 50 Ohms                                                                       |                       |
-| 5 6 7 8 9 10 | Power Select PS1 PS2 PS3 PS4 PS5 | One of these pads must be connected to ground. See Power Select Table for selection criteria.                       |                       |
-| 1, 2         | Vdd, Vdd (alt.)                  | Power supply voltage. Connect either pad 1 or pad 2 to +5V supply. No choke inductor or bypass capacitor is needed. |                       |
-| 4            | RFOUT                            | This pad is AC coupled and matched to 50 Ohms                                                                       |                       |
-| Die Bottom   | GND                              | Die bottom must be connected to RF/DC ground.                                                                       |                       |
+| Pad Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 3 | RFIN | This pad is AC coupled and matched to 50 Ohms |  |
+| 5 6 7 8 9 10 | Power Select PS1 PS2 PS3 PS4 PS5 | One of these pads must be connected to ground. See Power Select Table for selection criteria. |  |
+| 1, 2 | Vdd, Vdd (alt.) | Power supply voltage. Connect either pad 1 or pad 2 to +5V supply. No choke inductor or bypass capacitor is needed. |  |
+| 4 | RFOUT | This pad is AC coupled and matched to 50 Ohms |  |
+| Die Bottom | GND | Die bottom must be connected to RF/DC ground. |  |
 
 ## Power Select Table
 
-|   State | Pads Bonded to Ground   |   Typical Idd (mA) |   Typical P1dB (dBm) |
-|---------|-------------------------|--------------------|----------------------|
-|       1 | PS1                     |                 69 |                 19.7 |
-|       2 | PS2                     |                 59 |                 19.4 |
-|       3 | PS3                     |                 49 |                 18.8 |
-|       4 | PS4                     |                 38 |                 17.5 |
-|       5 | PS5                     |                 27 |                 14.8 |
-|       6 | PS6                     |                 17 |                 10.3 |
+| State | Pads Bonded to Ground | Typical Idd (mA) | Typical P1dB (dBm) |
+| - | - | - | - |
+| 1 | PS1 | 69 | 19.7 |
+| 2 | PS2 | 59 | 19.4 |
+| 3 | PS3 | 49 | 18.8 |
+| 4 | PS4 | 38 | 17.5 |
+| 5 | PS5 | 27 | 14.8 |
+| 6 | PS6 | 17 | 10.3 |
 
 Application Support: Phone: 1-800-ANALOG-D
 

@@ -11,13 +11,13 @@ The  DS28E84  evaluation  system  (EV  system)  provides the  hardware  and  sof
 
 ## EV Kit Contents
 
-|   QTY | DESCRIPTION                                                         |
-|-------|---------------------------------------------------------------------|
-|     5 | DS28E84 DeepCover Radiation Resistant 1-Wire Authenticator (6 TDFN) |
-|     5 | DS2476Q+ DeepCover Secure Coprocessor (6 TDFN)                      |
-|     2 | DS9121AQ+ Socket Board (6 TDFN)                                     |
-|     1 | DS9481P-300# USB to 1W/I 2 CAdapter                                 |
-|     1 | USB Type-A to Micro-USB Type-B Cable                                |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | DS28E84 DeepCover Radiation Resistant 1-Wire Authenticator (6 TDFN) |
+| 5 | DS2476Q+ DeepCover Secure Coprocessor (6 TDFN) |
+| 2 | DS9121AQ+ Socket Board (6 TDFN) |
+| 1 | DS9481P-300# USB to 1W/I 2 CAdapter |
+| 1 | USB Type-A to Micro-USB Type-B Cable |
 
 Windows is a registered trademark and registered service mark of Microsoft Corporation.
 
@@ -169,21 +169,21 @@ The DS28E84 EV kit hardware includes the MAXQ1010 microcontroller  with  USB  an
 
 Table 1. GUI Setup and Usage Flows Supported
 
-| FLOW*                       | DS2476 SUPPORT   | DESCRIPTION                                                                                                                                                                                                            |
-|-----------------------------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Auth w/ECDSA; Setup         | X                | Use at factory to set up ECDSAauthentication.                                                                                                                                                                          |
-| Auth w/ECDSA; Read          | X                | Use in field to authenticate with ECDSAfor a read page of memory.                                                                                                                                                      |
-| Auth w/ECDSA; Write Auth KP | X                | Change a page of memory using the Write Authority Key Pair by a write authentication with ECDSA.                                                                                                                       |
-| Auth w/ECDSA; Write App KP  | X                | Change a page of memory using the Application Key Pair by a write authentication with ECDSA. Requires the master's certificate created with the Application Public Keys and signed by the Write Authority Private key. |
-| Auth w/HMAC SHA-256; Setup  |                  | Use at factory to setup authentication with HMAC.                                                                                                                                                                      |
-| Auth w/HMAC SHA-256; Read   |                  | Use in field to do an authentication with HMAC for a read page(s) of memory.                                                                                                                                           |
-| Auth w/HMAC SHA-256; Write  |                  | Use in field to do an authentication with HMAC for a write page of memory.                                                                                                                                             |
-| ECDH Encrypted; Setup       |                  | Use at factory to setup the host system to decrypt an encrypted page on the device.                                                                                                                                    |
-| ECDH Encrypted; Write       |                  | In the field, write an encrypted page to the device with ECDSAprotected by ECH.                                                                                                                                        |
-| ECDH Encrypted; Read        |                  | In the field, read encrypted data from the device with ECDSAand decrypt with the host system.                                                                                                                          |
-| Secure Boot w/ ECDSA; Setup |                  | Use to set up secure boot for the device in the factory.                                                                                                                                                               |
-| Secure Boot w/ ECDSA; Usage |                  | Usage select flow to be applied for secure boot of the device in the field.                                                                                                                                            |
-| Miscellaneous               |                  | Miscellaneous features (e.g., RNG function, ROM options, GPIO control) of the device.                                                                                                                                  |
+| FLOW* | DS2476 SUPPORT | DESCRIPTION |
+| - | - | - |
+| Auth w/ECDSA; Setup | X | Use at factory to set up ECDSAauthentication. |
+| Auth w/ECDSA; Read | X | Use in field to authenticate with ECDSAfor a read page of memory. |
+| Auth w/ECDSA; Write Auth KP | X | Change a page of memory using the Write Authority Key Pair by a write authentication with ECDSA. |
+| Auth w/ECDSA; Write App KP | X | Change a page of memory using the Application Key Pair by a write authentication with ECDSA. Requires the master's certificate created with the Application Public Keys and signed by the Write Authority Private key. |
+| Auth w/HMAC SHA-256; Setup |  | Use at factory to setup authentication with HMAC. |
+| Auth w/HMAC SHA-256; Read |  | Use in field to do an authentication with HMAC for a read page(s) of memory. |
+| Auth w/HMAC SHA-256; Write |  | Use in field to do an authentication with HMAC for a write page of memory. |
+| ECDH Encrypted; Setup |  | Use at factory to setup the host system to decrypt an encrypted page on the device. |
+| ECDH Encrypted; Write |  | In the field, write an encrypted page to the device with ECDSAprotected by ECH. |
+| ECDH Encrypted; Read |  | In the field, read encrypted data from the device with ECDSAand decrypt with the host system. |
+| Secure Boot w/ ECDSA; Setup |  | Use to set up secure boot for the device in the factory. |
+| Secure Boot w/ ECDSA; Usage |  | Usage select flow to be applied for secure boot of the device in the field. |
+| Miscellaneous |  | Miscellaneous features (e.g., RNG function, ROM options, GPIO control) of the device. |
 
 *Software supports all flows in Table 1
 
@@ -191,30 +191,30 @@ Table 1. GUI Setup and Usage Flows Supported
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28E84EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## DS9121AQ EV Kit Bill of Materials
 
-| DESIGNATOR     |   QUANTITY | DESCRIPTION                                             | MANUFACTURER                    | PART NUMBER       |
-|----------------|------------|---------------------------------------------------------|---------------------------------|-------------------|
-| J3             |          1 | 4 Pin 100mil Female Connector                           | Samtec                          | SSQ-104-02-T-S-RA |
-| R3, R4         |          2 | RES 3.3K Ω 1/10W 1% 0603 SMD                            | Panasonic Electronic Components | ERJ-3EKF3301V     |
-| R1, R2, R5, R6 |          4 | RES SMD 1K Ω 1% 1/10W 0603, RES SMD 10K Ω 1% 1/10W 0603 | Panasonic Electronic Components | ERJ-3EKF1002V     |
-| C1             |          1 | CAP CER 0.47UF 16V X7R 060                              | Kemet                           | C0603C474K4RACTU  |
-| Q1, Q2         |          2 | MOSFET N-CH 50V 200MA SOT-23                            | ON SEMICONDUCTOR                | BSS138LT1G        |
-| D1, D2         |          2 | LED INGAN GREEN CLEAR 0603 SMD                          | Dialight                        | 598-8081-107F     |
-| J1             |          1 | CONN HEADER FEMALE 6POS .1" GOLD                        | TE Connectivity                 | 9-146285-0        |
-| J2             |          1 | CONN HEADER FEMALE 6POS .1" GOLD                        | TE Connectivity                 | 9-146285-0        |
-| JP1            |          1 | HDR,BRKWAY,.100 3POS VERT,0.318"                        | Tyco Electronics                | 9-146276-0        |
-| U1             |          1 | TDFN,3MM,x2,CLAMSHELL,BURNIN                            | PLASTRONICS                     | 06QN10T23030      |
-| JB1, JB2       |          2 | JUMPER BLOCK, .100 2POS VERT,0.318"                     | Tyco Electronics                | 22-28-4363        |
-| Pack Out       |          5 | DEEPCOVER SECURE COPROCESSOR                            | Maxim Integrated                | DS2476Q+          |
-| Pack Out       |          5 | 10K OTP/15K FRAM ECC/SHA2 SECURE AUTH                   | Maxim Integrated                | DS28E84Q+         |
-| Pack Out       |          3 | SHUNT+,LP W/HANDLE 2 POS 30AU                           | Tyco Electronics                | 881545-2          |
+| DESIGNATOR | QUANTITY | DESCRIPTION | MANUFACTURER | PART NUMBER |
+| - | - | - | - | - |
+| J3 | 1 | 4 Pin 100mil Female Connector | Samtec | SSQ-104-02-T-S-RA |
+| R3, R4 | 2 | RES 3.3K Ω 1/10W 1% 0603 SMD | Panasonic Electronic Components | ERJ-3EKF3301V |
+| R1, R2, R5, R6 | 4 | RES SMD 1K Ω 1% 1/10W 0603, RES SMD 10K Ω 1% 1/10W 0603 | Panasonic Electronic Components | ERJ-3EKF1002V |
+| C1 | 1 | CAP CER 0.47UF 16V X7R 060 | Kemet | C0603C474K4RACTU |
+| Q1, Q2 | 2 | MOSFET N-CH 50V 200MA SOT-23 | ON SEMICONDUCTOR | BSS138LT1G |
+| D1, D2 | 2 | LED INGAN GREEN CLEAR 0603 SMD | Dialight | 598-8081-107F |
+| J1 | 1 | CONN HEADER FEMALE 6POS .1" GOLD | TE Connectivity | 9-146285-0 |
+| J2 | 1 | CONN HEADER FEMALE 6POS .1" GOLD | TE Connectivity | 9-146285-0 |
+| JP1 | 1 | HDR,BRKWAY,.100 3POS VERT,0.318" | Tyco Electronics | 9-146276-0 |
+| U1 | 1 | TDFN,3MM,x2,CLAMSHELL,BURNIN | PLASTRONICS | 06QN10T23030 |
+| JB1, JB2 | 2 | JUMPER BLOCK, .100 2POS VERT,0.318" | Tyco Electronics | 22-28-4363 |
+| Pack Out | 5 | DEEPCOVER SECURE COPROCESSOR | Maxim Integrated | DS2476Q+ |
+| Pack Out | 5 | 10K OTP/15K FRAM ECC/SHA2 SECURE AUTH | Maxim Integrated | DS28E84Q+ |
+| Pack Out | 3 | SHUNT+,LP W/HANDLE 2 POS 30AU | Tyco Electronics | 881545-2 |
 
 ## DS28E84 Evaluation System
 
@@ -230,9 +230,9 @@ Evaluates: DS28E84 and DS2476
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -9,12 +9,12 @@ For complete GMSL evaluation using a standard FAKRA coax  cable,  order  the  MA
 
 ## MAX9275/MAX9279 EV Kit Files
 
-| FILE                      | DESCRIPTION                                |
-|---------------------------|--------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAXSerDesEV-D_Install.EXE | Installs the EV kit files on your computer |
-| MAXSerDesEV-D.EXE         | Application program                        |
-| CDM20600.EXE              | Installs the USB device driver             |
-| USB_Driver_Help_200.PDF   | USB driver installation help file          |
+| MAXSerDesEV-D.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 Windows, Windows XP, and Windows Vista are registered trademarks and registered service marks of Microsoft Corporation.
 
@@ -273,102 +273,102 @@ The DS89C450  microcontroller (U12) runs custom firmware that ensures that no br
 
 Table 1. Jumper Descriptions
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | FUNCTION                                         |
-|----------|----------|------------------|--------------------------------------------------|
-| JU_AVDD  | AVDD     | INT*             | AVDD supplied internally                         |
-| JU_AVDD  | AVDD     | EXT              | AVDD supplied through the AVDD_EXT terminal      |
-| JU_BWS   | BWS      | L*               | PCLKIN > 12.5MHz, 32-bt mode                     |
-| JU_BWS   | BWS      | H                | PCLKIN > 12.5MHz, 32-bit mode                    |
-| JU_BWS   | BWS      | Open             | PCLKIN > 33.33MHz 27-bit high bandwidth          |
-| JU_CDS   | CDS      | L*               | μC is connected at the serializer side           |
-| JU_CDS   | CDS      | H                | μC is connected at the deserializer side         |
-| JU_CONF0 | CONF0    | L*               | (See Table 2)                                    |
-| JU_CONF0 | CONF0    | H                | (See Table 2)                                    |
-| JU_CONF0 | CONF0    | Open             | (See Table 2)                                    |
-| JU_CONF1 | CONF1    | L                | (See Table 2)                                    |
-| JU_CONF1 | CONF1    | H                | (See Table 2)                                    |
-| JU_CONF1 | CONF1    | Open*            | (See Table 2)                                    |
-| JU_CONF2 | CONF2    | L                | (See Table 3)                                    |
-| JU_CONF2 | CONF2    | H                | (See Table 3)                                    |
-| JU_CONF2 | CONF2    | Open*            | (See Table 3)                                    |
-| JU_CONF3 | CONF3    | L                | (See Table 3)                                    |
-| JU_CONF3 | CONF3    | H                | (See Table 3)                                    |
-| JU_CONF3 | CONF3    | Open*            | (See Table 3)                                    |
-| JU_DVDD  | DVDD     | INT*             | DVDD supplied internally                         |
-| JU_DVDD  | DVDD     | EXT              | DVDD supplied through the AVDD_EXT terminal      |
-| JU_HIM   | GPO/HIM  | L*               | Reverse channel in legacy mode                   |
-| JU_HIM   | GPO/HIM  | H                | Reverse channel in high-immunity mode            |
-| JU_IOVDD | IOVDD    | INT*             | IOVDD supplied internally                        |
-| JU_IOVDD | IOVDD    | EXT              | IOVDD supplied through the AVDD_EXT terminal     |
-| JU_LDO   | LDO      | 3.3V*            | Internal IOVDD = 3.3V                            |
-| JU_LDO   | LDO      | 1.8V             | Internal IOVDD = 1.8V                            |
-| JU_LINK0 | LINK0    | -                | Reserved for factory diagnostics test            |
-| JU_LINK1 | LINK1    | -                | Reserved for factory diagnostics test            |
-| JU_MS    | MS       | L*               | Base mode                                        |
-| JU_MS    | MS       | H                | Bypass mode                                      |
-| JU_PLI0  | PLI0     | L*               | Pins 1, 5, and 9 on header H1 connected to GND   |
-| JU_PLI0  | PLI0     | H                | Pins 1, 5, and 9 on header H1 connected to VDDIO |
-| JU_PLI0  | PLI0     | Open             | Pins 1, 5, and 9 on header H1 open               |
-| JU_PLI1  | PLI1     | L*               | Pin 3, 7, and 11 on header H1 connected to GND   |
-| JU_PLI1  | PLI1     | H                | Pin 3, 7, and 11 on header H1 connected to VDDIO |
-| JU_PLI1  | PLI1     | Open             | Pin 3, 7, and 11 on header H1 open               |
+| JUMPER | SIGNAL | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| JU_AVDD | AVDD | INT* | AVDD supplied internally |
+| JU_AVDD | AVDD | EXT | AVDD supplied through the AVDD_EXT terminal |
+| JU_BWS | BWS | L* | PCLKIN > 12.5MHz, 32-bt mode |
+| JU_BWS | BWS | H | PCLKIN > 12.5MHz, 32-bit mode |
+| JU_BWS | BWS | Open | PCLKIN > 33.33MHz 27-bit high bandwidth |
+| JU_CDS | CDS | L* | μC is connected at the serializer side |
+| JU_CDS | CDS | H | μC is connected at the deserializer side |
+| JU_CONF0 | CONF0 | L* | (See Table 2) |
+| JU_CONF0 | CONF0 | H | (See Table 2) |
+| JU_CONF0 | CONF0 | Open | (See Table 2) |
+| JU_CONF1 | CONF1 | L | (See Table 2) |
+| JU_CONF1 | CONF1 | H | (See Table 2) |
+| JU_CONF1 | CONF1 | Open* | (See Table 2) |
+| JU_CONF2 | CONF2 | L | (See Table 3) |
+| JU_CONF2 | CONF2 | H | (See Table 3) |
+| JU_CONF2 | CONF2 | Open* | (See Table 3) |
+| JU_CONF3 | CONF3 | L | (See Table 3) |
+| JU_CONF3 | CONF3 | H | (See Table 3) |
+| JU_CONF3 | CONF3 | Open* | (See Table 3) |
+| JU_DVDD | DVDD | INT* | DVDD supplied internally |
+| JU_DVDD | DVDD | EXT | DVDD supplied through the AVDD_EXT terminal |
+| JU_HIM | GPO/HIM | L* | Reverse channel in legacy mode |
+| JU_HIM | GPO/HIM | H | Reverse channel in high-immunity mode |
+| JU_IOVDD | IOVDD | INT* | IOVDD supplied internally |
+| JU_IOVDD | IOVDD | EXT | IOVDD supplied through the AVDD_EXT terminal |
+| JU_LDO | LDO | 3.3V* | Internal IOVDD = 3.3V |
+| JU_LDO | LDO | 1.8V | Internal IOVDD = 1.8V |
+| JU_LINK0 | LINK0 | - | Reserved for factory diagnostics test |
+| JU_LINK1 | LINK1 | - | Reserved for factory diagnostics test |
+| JU_MS | MS | L* | Base mode |
+| JU_MS | MS | H | Bypass mode |
+| JU_PLI0 | PLI0 | L* | Pins 1, 5, and 9 on header H1 connected to GND |
+| JU_PLI0 | PLI0 | H | Pins 1, 5, and 9 on header H1 connected to VDDIO |
+| JU_PLI0 | PLI0 | Open | Pins 1, 5, and 9 on header H1 open |
+| JU_PLI1 | PLI1 | L* | Pin 3, 7, and 11 on header H1 connected to GND |
+| JU_PLI1 | PLI1 | H | Pin 3, 7, and 11 on header H1 connected to VDDIO |
+| JU_PLI1 | PLI1 | Open | Pin 3, 7, and 11 on header H1 open |
 
 Evaluate: MAX9275/MAX9279
 
 Table 1. Jumper Descriptions (continued)
 
-| JUMPER     | SIGNAL   | SHUNT POSITION   | FUNCTION                                                                                      |
-|------------|----------|------------------|-----------------------------------------------------------------------------------------------|
-| JU_PWDN    | PWDN     | L                | Serializer is powered on                                                                      |
-| JU_PWDN    | PWDN     | H*               | Serializer is powered off                                                                     |
-| JU_RXSDA   | RXSDA    | RX*              | UART-to-UART or UART-to-I 2 C mode (do not install if controller is on the deserializer side) |
-| JU_RXSDA   | RXSDA    | SDA              | I 2 C-to-I 2 C mode (do not install if controller is on the deserializer side)                |
-| JU_RXSDAPU | RXSDA    | Short*           | RX/SDA pulled up to IOVDD                                                                     |
-| JU_RXSDAPU | RXSDA    | Open             | RX/SDA pulled up to IOVDD externally                                                          |
-| JU_T1      | USB_RI   | L                | U1-11 to GND (factory use only)                                                               |
-| JU_T1      | USB_RI   | H                | U1-11 to USB+5V (factory use only)                                                            |
-| JU_T2EX    | T2EX     | Open*            | U1-11 open (factory use only)                                                                 |
-| JU_T2EX    | T2EX     | L                | U1-41 to GND (factory use only)                                                               |
-| JU_T2EX    | T2EX     | H                | U1-41 to USB+5V (factory use only)                                                            |
-| JU_T2EX    | T2EX     | Open*            | U1-41 open (factory use only)                                                                 |
-| JU_TXSCL   | TXSCL    | TX*              | UART-to-UART or UART-to-I 2 C mode (do not install if controller is on the deserializer side) |
-| JU_TXSCL   | TXSCL    | SCL              | I 2 C-to-I 2 C mode (do not install if controller is on the deserializer side)                |
-| JU_VDDIO   | VDDIO    | Short*           | VDDIO applied to U1                                                                           |
-| JU_VDDIO   | VDDIO    | Open             | Connect ammeter to measure I VDDIO                                                            |
-| JU_VIN     | VIN      | USB              | 5V supplied from the USB port                                                                 |
-| JU_VIN     | VIN      | +5V*             | 5V supplied from the external supply applied on the +5V terminal                              |
-| JU_VS      | VS       | Short*           | VS/DIN19 (reserved for factory diagnostics test)                                              |
-| JU_VS      | VS       | Open             | VS/DIN19 (reserved for factory diagnostics test)                                              |
+| JUMPER | SIGNAL | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| JU_PWDN | PWDN | L | Serializer is powered on |
+| JU_PWDN | PWDN | H* | Serializer is powered off |
+| JU_RXSDA | RXSDA | RX* | UART-to-UART or UART-to-I 2 C mode (do not install if controller is on the deserializer side) |
+| JU_RXSDA | RXSDA | SDA | I 2 C-to-I 2 C mode (do not install if controller is on the deserializer side) |
+| JU_RXSDAPU | RXSDA | Short* | RX/SDA pulled up to IOVDD |
+| JU_RXSDAPU | RXSDA | Open | RX/SDA pulled up to IOVDD externally |
+| JU_T1 | USB_RI | L | U1-11 to GND (factory use only) |
+| JU_T1 | USB_RI | H | U1-11 to USB+5V (factory use only) |
+| JU_T2EX | T2EX | Open* | U1-11 open (factory use only) |
+| JU_T2EX | T2EX | L | U1-41 to GND (factory use only) |
+| JU_T2EX | T2EX | H | U1-41 to USB+5V (factory use only) |
+| JU_T2EX | T2EX | Open* | U1-41 open (factory use only) |
+| JU_TXSCL | TXSCL | TX* | UART-to-UART or UART-to-I 2 C mode (do not install if controller is on the deserializer side) |
+| JU_TXSCL | TXSCL | SCL | I 2 C-to-I 2 C mode (do not install if controller is on the deserializer side) |
+| JU_VDDIO | VDDIO | Short* | VDDIO applied to U1 |
+| JU_VDDIO | VDDIO | Open | Connect ammeter to measure I VDDIO |
+| JU_VIN | VIN | USB | 5V supplied from the USB port |
+| JU_VIN | VIN | +5V* | 5V supplied from the external supply applied on the +5V terminal |
+| JU_VS | VS | Short* | VS/DIN19 (reserved for factory diagnostics test) |
+| JU_VS | VS | Open | VS/DIN19 (reserved for factory diagnostics test) |
 
 * Default position.
 
 Table 2. Jumper Settings (JU\_CONF1, JU\_CONF0)
 
-| JU_CONF1 SHUNT POSITION   | CONF1   | JU_CONF0 SHUNT POSITION   | CONF0   | CONTROL CHANNEL (I2CSEL)   | SPREAD ENABLE (SSEN)   | DATA-RATE SELECT (DRS)   |
-|---------------------------|---------|---------------------------|---------|----------------------------|------------------------|--------------------------|
-| L*                        | Low     | L*                        | Low     | UART (0)                   | Disabled (0)           | High rate (0)            |
-| L                         | Low     | Open                      | High    | UART                       | Disabled               | Low rate (1)             |
-| H                         | High    | H                         | Low     | UART                       | Enabled (1)            | High rate                |
-| H                         | High    | L                         | High    | UART                       | Enabled                | Low rate                 |
-| Open                      | Open    | Open                      | Low/Mid | I 2 C (1)                  | Disabled               | High rate                |
-| L                         | Low     | H                         | Mid     | I 2 C                      | Disabled               | Low rate                 |
-| H                         | High    | L                         | Mid     | I 2 C                      | Enabled                | High rate                |
-| Open                      | Mid     | Open                      | High    | I 2 C                      | Enabled                | Low rate                 |
+| JU_CONF1 SHUNT POSITION | CONF1 | JU_CONF0 SHUNT POSITION | CONF0 | CONTROL CHANNEL (I2CSEL) | SPREAD ENABLE (SSEN) | DATA-RATE SELECT (DRS) |
+| - | - | - | - | - | - | - |
+| L* | Low | L* | Low | UART (0) | Disabled (0) | High rate (0) |
+| L | Low | Open | High | UART | Disabled | Low rate (1) |
+| H | High | H | Low | UART | Enabled (1) | High rate |
+| H | High | L | High | UART | Enabled | Low rate |
+| Open | Open | Open | Low/Mid | I 2 C (1) | Disabled | High rate |
+| L | Low | H | Mid | I 2 C | Disabled | Low rate |
+| H | High | L | Mid | I 2 C | Enabled | High rate |
+| Open | Mid | Open | High | I 2 C | Enabled | Low rate |
 
 Evaluate: MAX9275/MAX9279
 
 ## Table 3. Jumper Settings (JU\_CONF3, JU\_CONF2)
 
-| JU_CONF3 SHUNT POSITION   | CONF3   | JU_CONF2 SHUNT POSITION   | CONF2    | OUT± OUTPUT TYPE (CX/TP)   | AUTOSTART ( AUTOS )   | PCLKIN LATCH EDGE (ES)   |
-|---------------------------|---------|---------------------------|----------|----------------------------|-----------------------|--------------------------|
-| L                         | Low     | L                         | Low      | STP (0)                    | Autostart (0)         | Rising (0)               |
-| L                         | Low     | Open                      | High     | STP                        | Autostart             | Falling (1)              |
-| H                         | High    | H                         | Low      | STP                        | No autostart (1)      | Rising                   |
-| H                         | High    | L                         | High     | STP                        | No autostart          | Falling                  |
-| Open*                     | Open    | Open*                     | Low/Open | Coax (1)                   | Autostart             | Rising                   |
-| L                         | Low     | H                         | Open     | Coax                       | Autostart             | Falling                  |
-| H                         | High    | L                         | Open     | Coax                       | No autostart          | Rising                   |
-| Open                      | Open    | Open                      | High     | Coax                       | No autostart          | Falling                  |
+| JU_CONF3 SHUNT POSITION | CONF3 | JU_CONF2 SHUNT POSITION | CONF2 | OUT± OUTPUT TYPE (CX/TP) | AUTOSTART ( AUTOS ) | PCLKIN LATCH EDGE (ES) |
+| - | - | - | - | - | - | - |
+| L | Low | L | Low | STP (0) | Autostart (0) | Rising (0) |
+| L | Low | Open | High | STP | Autostart | Falling (1) |
+| H | High | H | Low | STP | No autostart (1) | Rising |
+| H | High | L | High | STP | No autostart | Falling |
+| Open* | Open | Open* | Low/Open | Coax (1) | Autostart | Rising |
+| L | Low | H | Open | Coax | Autostart | Falling |
+| H | High | L | Open | Coax | No autostart | Rising |
+| Open | Open | Open | High | Coax | No autostart | Falling |
 
 ## Component List, Schematics, and PCB Layout Diagrams
 
@@ -380,11 +380,11 @@ Click  on  the  links  below  for  component  information, schematics, and PCB l
 
 ## Ordering Information
 
-| PART               | TYPE        |
-|--------------------|-------------|
-| MAX9275 COAXEVKIT# | EV Kit      |
-| MAX9279 COAXEVKIT# | EV Kit      |
-| MAXCOAX2STP-HSD#   | Adapter Kit |
+| PART | TYPE |
+| - | - |
+| MAX9275 COAXEVKIT# | EV Kit |
+| MAX9279 COAXEVKIT# | EV Kit |
+| MAXCOAX2STP-HSD# | Adapter Kit |
 
 # Denotes RoHS compliant.
 
@@ -397,10 +397,10 @@ Note: The MAX9275 and MAX9279 serializer coax EV kits are usually ordered with a
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                   | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------|-----------------|
-|                 0 | 7/15            | Initial release                                               | -               |
-|                 1 | 2/16            | Removed MAX9276A and MAX9280A from Ordering Information table | 19              |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/15 | Initial release | - |
+| 1 | 2/16 | Removed MAX9276A and MAX9280A from Ordering Information table | 19 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -410,36 +410,36 @@ Evaluate: MAX9275/MAX9279
 
 Part Report for max9275\_79\_evkit\_a.pcb on 6/19/2014 7:12:11 AM
 
-| Name        | Part Type           | PCB Decal           | Value   | Voltage   |
-|-------------|---------------------|---------------------|---------|-----------|
-| +5VIN       | MAXIMPAD            | INPUT\OUTPUT        |         |           |
-| AVDD_EXT C1 | MAXIMPAD CAP\CER\SM | INPUT\OUTPUT CC0402 | 0.001uF |           |
-| C2          | CAP\CER\SM          | CC0402              | 0.001uF |           |
-| C3          | CAP\CER\SM          | CC0402              | 0.001uF |           |
-| C4          | CAP\CER\SM          | CC0402              | 0.001uF |           |
-| C5          | CAP\CER\SM          | CC0402              | 0.001uF |           |
-| C6          | CAP\CER\SM          | CC0402              | 0.001uF |           |
-| C7          | CAP\CER\SM          | CC0402              | 0.001uF |           |
-| C8          | CAP\CER\SM          | CC0603              | 0.1uF   |           |
-| C9          | CAP\CER\SM          | CC0603              | 0.1uF   |           |
-| C10         | CAP\CER\SM          | CC0603              | 0.1uF   |           |
-| C11         | CAP\CER\SM          | CC0603              | 0.1uF   |           |
-| C12         | CAP\CER\SM          | CC0603              | 0.1uF   |           |
-| C13         | CAP\CER\SM          | CC0603              | 0.1uF   |           |
-| C14         | CAP\CER\SM          | CC0603              | 0.1uF   |           |
-| C15         | CAP\CER\SM          | CC0805              | 0.22uF  | 50V       |
-| C16         | CAP\CER\SM          | CC0805              | 0.22uF  | 50V       |
-| C17         | CAP\CER\MED         | CC1206              | 10uF    |           |
-| C18         | CAP\CER\SM          | CC0603              | 0.1uF   |           |
-| C19         | CAP\CER\MED         | CC1206              | 4.7uF   |           |
-| C20         | CAP\CER\MED         | CC1206              | 10uF    |           |
-| C21         | CAP\CER\MED         | CC1206              | 4.7uF   |           |
-| C22         | CAP\CER\MED         | CC1206              | 10uF    |           |
-| C23         | CAP\CER\MED         | CC1206              | 10uF    |           |
-| C24         | CAP\CER\MED         | CC1206              | 10uF    |           |
-| C25         | CAP\CER\MED         | CC1206              | 10uF    |           |
-| C26         | CAP\CER\MED         | CC1206              | 10uF    |           |
-| C101        | CAP\CER\SM          | CC0603              | 0.1uF   |           |
+| Name | Part Type | PCB Decal | Value | Voltage |
+| - | - | - | - | - |
+| +5VIN | MAXIMPAD | INPUT\OUTPUT |  |  |
+| AVDD_EXT C1 | MAXIMPAD CAP\CER\SM | INPUT\OUTPUT CC0402 | 0.001uF |  |
+| C2 | CAP\CER\SM | CC0402 | 0.001uF |  |
+| C3 | CAP\CER\SM | CC0402 | 0.001uF |  |
+| C4 | CAP\CER\SM | CC0402 | 0.001uF |  |
+| C5 | CAP\CER\SM | CC0402 | 0.001uF |  |
+| C6 | CAP\CER\SM | CC0402 | 0.001uF |  |
+| C7 | CAP\CER\SM | CC0402 | 0.001uF |  |
+| C8 | CAP\CER\SM | CC0603 | 0.1uF |  |
+| C9 | CAP\CER\SM | CC0603 | 0.1uF |  |
+| C10 | CAP\CER\SM | CC0603 | 0.1uF |  |
+| C11 | CAP\CER\SM | CC0603 | 0.1uF |  |
+| C12 | CAP\CER\SM | CC0603 | 0.1uF |  |
+| C13 | CAP\CER\SM | CC0603 | 0.1uF |  |
+| C14 | CAP\CER\SM | CC0603 | 0.1uF |  |
+| C15 | CAP\CER\SM | CC0805 | 0.22uF | 50V |
+| C16 | CAP\CER\SM | CC0805 | 0.22uF | 50V |
+| C17 | CAP\CER\MED | CC1206 | 10uF |  |
+| C18 | CAP\CER\SM | CC0603 | 0.1uF |  |
+| C19 | CAP\CER\MED | CC1206 | 4.7uF |  |
+| C20 | CAP\CER\MED | CC1206 | 10uF |  |
+| C21 | CAP\CER\MED | CC1206 | 4.7uF |  |
+| C22 | CAP\CER\MED | CC1206 | 10uF |  |
+| C23 | CAP\CER\MED | CC1206 | 10uF |  |
+| C24 | CAP\CER\MED | CC1206 | 10uF |  |
+| C25 | CAP\CER\MED | CC1206 | 10uF |  |
+| C26 | CAP\CER\MED | CC1206 | 10uF |  |
+| C101 | CAP\CER\SM | CC0603 | 0.1uF |  |
 
 C102 CAP\CER\SM CC0603 0.1uF C103 CAP\CER\SM CC0603 0.1uF C104 CAP\CER\SM CC0603 0.1uF C105 CAP\CER\SM CC0603 0.1uF C106 CAP\CER\SM CC0603 22pF C107 CAP\CER\SM CC0603 22pF C108 CAP\CER\SM CC0603 1uF C109 CAP\CER\MED CC1206 10uF C110 CAP\CER\SM CC0603 0.033uF C121 CAP\CER\SM CC0603 0.1uF C122 CAP\CER\SM CC0603 22pF C123 CAP\CER\SM CC0603 22pF C131 CAP\CER\SM CC0603 0.1uF C141 CAP\CER\SM CC0603 0.1uF DVDD\_EXT MAXIMPAD INPUT\OUTPUT FB1 FERRITE CC0603 FB2 FERRITE CC0603 FB3 FERRITE CC0603 FB4 FERRITE CC0603 GND MAXIMPAD INPUT\OUTPUT H1 HEADER\2X36-H-MIRRORED HEADER\2X36-H-MIRRORED H2 HEADER2X8 HEADER2X8 H\_I/O JUMPER2\SIP3 SIP\3P IOVDD\_EXT MAXIMPAD INPUT\OUTPUT J10 CONN\_USB-B CON-USB-B JU\_AVDD JUMPER2\SIP3 SIP\3P JU\_BWS JUMPER2\SIP3 SIP\3P JU\_CDS JUMPER2\SIP3 SIP\3P JU\_CONF0 JUMPER2\SIP3 SIP\3P JU\_CONF1 JUMPER2\SIP3 SIP\3P JU\_CONF2 JUMPER2\SIP3 SIP\3P JU\_CONF3 JUMPER2\SIP3 SIP\3P
 

@@ -9,12 +9,12 @@ The IC supports dynamic adjustment of the output voltage through its I 2 C inter
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                        |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K Murata GRM155R61A105K                               |
-| C2            |     1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104KV Murata GRM155R61A104K    |
-| C3, C4        |     2 | 2.2µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A225K Taiyo Yuden LMK107BJ225KA-T Murata GRM188R61A225K |
-| C5, C6        |     2 | 10µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A106KT Taiyo Yuden LMK107BBJ106MALT                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K Murata GRM155R61A105K |
+| C2 | 1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104KV Murata GRM155R61A104K |
+| C3, C4 | 2 | 2.2µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A225K Taiyo Yuden LMK107BJ225KA-T Murata GRM188R61A225K |
+| C5, C6 | 2 | 10µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A106KT Taiyo Yuden LMK107BBJ106MALT |
 
 ## Features
 
@@ -29,14 +29,14 @@ The IC supports dynamic adjustment of the output voltage through its I 2 C inter
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                         |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------|
-| C7, C8        |     2 | 22µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226K Murata GRM21BR60J226M Taiyo Yuden JMK212ABJ226MG-T |
-| C9-C16        |     8 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K Murata GRM188R71A105K                                |
-| J1            |     1 | 20-pin (2 x 10) right-angle receptacle Samtec INC SSW-110-02-S-D-RA                                                 |
-| JU1           |     1 | 3-pin header Digi-Key S1012E-36-ND                                                                                  |
-| JU2-JU9       |     8 | 2-pin headers Digi-Key S1012E-36-ND                                                                                 |
-| L1, L2        |     2 | 1µH, 2.8A inductors (2.5mm x 2.0mm x 1.0mm) TOKO DFE252010R-H-1R0N                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7, C8 | 2 | 22µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226K Murata GRM21BR60J226M Taiyo Yuden JMK212ABJ226MG-T |
+| C9-C16 | 8 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K Murata GRM188R71A105K |
+| J1 | 1 | 20-pin (2 x 10) right-angle receptacle Samtec INC SSW-110-02-S-D-RA |
+| JU1 | 1 | 3-pin header Digi-Key S1012E-36-ND |
+| JU2-JU9 | 8 | 2-pin headers Digi-Key S1012E-36-ND |
+| L1, L2 | 2 | 1µH, 2.8A inductors (2.5mm x 2.0mm x 1.0mm) TOKO DFE252010R-H-1R0N |
 
 <!-- image -->
 
@@ -46,34 +46,34 @@ Evaluates: MAX8967
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| R1, R2        |     2 | 2.2kΩ ±5% resistors (0402)                                      |
-| R3            |     1 | 100kΩ ±5% resistor (0402)                                       |
-| R5-R9         |     5 | 0Ω ±5% resistors (0402)                                         |
-| U1            |     1 | Dual step-down converter, 6 LDO PMIC (30 WLP) Maxim MAX8967EWV+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 2.2kΩ ±5% resistors (0402) |
+| R3 | 1 | 100kΩ ±5% resistor (0402) |
+| R5-R9 | 5 | 0Ω ±5% resistors (0402) |
+| U1 | 1 | Dual step-down converter, 6 LDO PMIC (30 WLP) Maxim MAX8967EWV+ |
 
 ## Component Suppliers
 
-| SUPPLIER                              | PHONE        | WEB                         |
-|---------------------------------------|--------------|-----------------------------|
-| Digi-Key Corp.                        | 800-344-4539 | www.digikey.com             |
+| SUPPLIER | PHONE | WEB |
+| - | - | - |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
 | Murata Electronics North America, In. | 770-436-1300 | www.murata-northamerica.com |
-| Samtec, Inc.                          | 800-726-8329 | www.samtec.com              |
-| Taiyo Yuden                           | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                             | 847-803-6100 | www.component.tdk.com       |
-| TOKOAmerica, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| Samtec, Inc. | 800-726-8329 | www.samtec.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKOAmerica, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8967 when contacting these component suppliers.
 
 ## MAX8967 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX8967.EXE         | Application program                        |
-| UNINSTALL.EXE       | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX8967.EXE | Application program |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -100,10 +100,10 @@ The EV kit is a fully assembled and tested surface-mount board.	Follow	the	steps
 
 Evaluates: MAX8967
 
-| DESIGNATION   |   QTY | DESCRIPTION                            |
-|---------------|-------|----------------------------------------|
-| U2            |     1 | 150mALDO (5 SC70) Maxim MAX8891EXK18+T |
-| -             |     1 | PCB: MAX8967EVKIT+                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | 150mALDO (5 SC70) Maxim MAX8891EXK18+T |
+| - | 1 | PCB: MAX8967EVKIT+ |
 
 30s,	remove	the	USB	cable	from	the	board	and	recon -nect it. Administrator privileges are required to install the	USB	device	driver	on	Windows.
 
@@ -122,17 +122,17 @@ Evaluates: MAX8967
 
 ## Table 1. Default Jumper Settings (JU1-JU9)
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                  |
-|----------|------------------|-------------------------------------------|
-| JU1      | 1-2              | Enables 1.8V LDO output for circuit logic |
-| JU2      | Installed        | Connects INA to IN1/IN2                   |
-| JU3      | Installed        | Connects INB to IN1/IN2                   |
-| JU4      | Installed        | Connects EN1 to 1.8V                      |
-| JU5      | Installed        | Connects EN2 to 1.8V                      |
-| JU6      | Not installed    | Connects VID1 to 1.8V                     |
-| JU7      | Not installed    | Connects VID2 to 1.8V                     |
-| JU8      | Installed        | Connects SCL to 1.8V                      |
-| JU9      | Installed        | Connects SDAto 1.8V                       |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | Enables 1.8V LDO output for circuit logic |
+| JU2 | Installed | Connects INA to IN1/IN2 |
+| JU3 | Installed | Connects INB to IN1/IN2 |
+| JU4 | Installed | Connects EN1 to 1.8V |
+| JU5 | Installed | Connects EN2 to 1.8V |
+| JU6 | Not installed | Connects VID1 to 1.8V |
+| JU7 | Not installed | Connects VID2 to 1.8V |
+| JU8 | Installed | Connects SCL to 1.8V |
+| JU9 | Installed | Connects SDAto 1.8V |
 
 - 17) Turn off EL1.
 - 18) Disconnect	EL1	and	DMM1	and	install	on	OUT2.
@@ -213,8 +213,8 @@ Figure 7. MAX8967 EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8967EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -223,9 +223,9 @@ Figure 7. MAX8967 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/12           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/12 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

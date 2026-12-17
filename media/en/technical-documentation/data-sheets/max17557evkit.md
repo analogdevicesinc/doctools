@@ -75,24 +75,24 @@ Figure 1. Setting the Input Under Voltage Lockout
 
 ## Table 1. JU1: MODE/SYNC Selection
 
-| JUMPER   | SHUNT POSITION   | MODE/SYNC PIN        | MAX17557_MODE         |
-|----------|------------------|----------------------|-----------------------|
-| JU1      | 1-2              | Connected to V CCINT | DCM Mode of Operation |
-| JU1      | 2-3              | Connected to GND     | PWM Mode of Operation |
+| JUMPER | SHUNT POSITION | MODE/SYNC PIN | MAX17557_MODE |
+| - | - | - | - |
+| JU1 | 1-2 | Connected to V CCINT | DCM Mode of Operation |
+| JU1 | 2-3 | Connected to GND | PWM Mode of Operation |
 
 ## Table 2. JU2: Overcurrent Protection Mode Select
 
-| JUMPER   | SHUNT POSITION   | ILIMSEL              | MODE           |
-|----------|------------------|----------------------|----------------|
-| JU2      | 1-2              | Connected to V CCINT | Latch-off Mode |
-| JU2      | 2-3              | Connected to GND     | Foldback Mode  |
+| JUMPER | SHUNT POSITION | ILIMSEL | MODE |
+| - | - | - | - |
+| JU2 | 1-2 | Connected to V CCINT | Latch-off Mode |
+| JU2 | 2-3 | Connected to GND | Foldback Mode |
 
 ## Table 3. JU3: Controller Enable/Under Voltage Lock Out (EN) Description
 
-| JUMPER   | SHUNT POSITION   | EN                                            | MAX17557 OUTPUT                                                      |
-|----------|------------------|-----------------------------------------------|----------------------------------------------------------------------|
-| JU3      | 1-2              | Connected to the input UVLO divider midpoint. | Enabled, UVLO level is set by the resistor divider from V IN to GND. |
-| JU3      | 2-3              | Connected to GND                              | Disabled                                                             |
+| JUMPER | SHUNT POSITION | EN | MAX17557 OUTPUT |
+| - | - | - | - |
+| JU3 | 1-2 | Connected to the input UVLO divider midpoint. | Enabled, UVLO level is set by the resistor divider from V IN to GND. |
+| JU3 | 2-3 | Connected to GND | Disabled |
 
 ## MODE/SYNC
 
@@ -138,10 +138,10 @@ The device's soft-stop enable pin (SSTPEN) enables or disables the soft-stop fun
 
 ## Table 4. JU4: SSTPEN Selection
 
-| JUMPER   | SHUNT POSITION   | MODE/SYNC PIN        | MAX17557 CONDITION        |
-|----------|------------------|----------------------|---------------------------|
-| JU4      | 1-2              | Connected to V CCINT | ENABLE Soft-Stop Function |
-| JU4      | 2-3              | Connected to GND     | No Soft-Stop Function     |
+| JUMPER | SHUNT POSITION | MODE/SYNC PIN | MAX17557 CONDITION |
+| - | - | - | - |
+| JU4 | 1-2 | Connected to V CCINT | ENABLE Soft-Stop Function |
+| JU4 | 2-3 | Connected to GND | No Soft-Stop Function |
 
 ## Evaluates: MAX17557 5V Output-Voltage Application
 
@@ -187,13 +187,13 @@ CONDITIONS: LOAD CURRENT STEPPED  FROM 0.1A TO 5A
 
 ## Component List
 
-| SUPPLIER            | WEBSITE                |
-|---------------------|------------------------|
-| Coilcraft, Inc.     | www.coilcraft.com      |
-| Murata Americas     | www.murataamericas.com |
-| Panasonic Corp.     | www.panasonic.com      |
-| Renesas Electronics | www.renesas.com        |
-| Diodes Inc.         | www.diodes.com         |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| Murata Americas | www.murataamericas.com |
+| Panasonic Corp. | www.panasonic.com |
+| Renesas Electronics | www.renesas.com |
+| Diodes Inc. | www.diodes.com |
 
 Note:
 
@@ -201,40 +201,40 @@ Indicate that you are using the MAX17557 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
-| MAX17557EVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX17557EVKIT# | EVKIT |
 
 ## MAX17557 EV System Bill of Materials
 
-|   No. | Description                                              |   Quantity | Designator                   | Part Number                    |
-|-------|----------------------------------------------------------|------------|------------------------------|--------------------------------|
-|     1 | 0.1µF 10%, 100V ,X7R,Ceramic capacitor (0603)            |          2 | C1,C2                        | MURATA GRM188R72A104KA35       |
-|     2 | 4.7µF 20%, 80V ,X7R,Ceramic capacitor (1210)             |          2 | C3,C4                        | MURATA GRM32ER71K475ME14       |
-|     3 | 150µF,20%,80V,ELECT,13mm                                 |          1 | C5                           | PANASONIC EEV-FK1K151Q         |
-|     4 | 1µF 10%, 16V ,X7R,Ceramic capacitor (0603)               |          1 | C6                           | MURATA GRM188R71C105KA12       |
-|     5 | 10µF 10%, 10V ,X7R,Ceramic capacitor (0805)              |          1 | C7                           | MURATA GGRM21BR71A106KE51      |
-|     6 | 15000pF,10%,50V,X7R,0402,Ceramic capacitor(0402)         |          1 | C8                           | MURATA GRM155R71H153KA12       |
-|     7 | 0.47µF,10%,16V,X7R, Ceramic capacitor(0603)              |          1 | C9                           | MURATA GRM188R71C474KA88       |
-|     8 | 0.1µF,10%,50V,X7R, Ceramic capacitor(0402)               |          1 | C10                          | MURATA GRM155R71H104KE14       |
-|     9 | 180µF 20%, 6.3V ,X7R,Ceramic capacitor (1210)            |          1 | C11                          | PANASONIC EEFSE0J181R          |
-|    10 | 10µF 10%, 10V ,X7R,Ceramic capacitor (1210)              |          2 | C13,C14                      | MURATA GRM32DR71A106KA01       |
-|    11 | 1000pF,10%,100V,X7R,0402,Ceramic capacitor(0402)         |          1 | C15                          | MURATA GRM155R72A102KA01       |
-|    12 | 10nF,10%,50V,X7R,0402,Ceramic capacitor(0402)            |          1 | C18                          | MURATA GRM155R71H103JA88       |
-|    13 | 120pF,2%,50V,X7R,0402,Ceramic capacitor(0402)            |          1 | C19                          | MURATA GRM1555C1H121GA01       |
-|    14 | Diode PIV=100V; IF=1A                                    |          1 | D1                           | DIODES INCORPORATED DFLS1100-7 |
-|    15 | 3-pin header (36-pin header 0.1' centers )               |          4 | JU1,JU2,JU3,JU4              | Sullins: PEC03SAAN             |
-|    16 | INDUCTOR, 3.3µH, 19.4A                                   |          1 | L1                           | COILCRAFT XAL7070-332ME        |
-|    17 | N-CHANNEL POWER MOSFET(LFPAK) PD-(45W); I-(25A); V-(60V) |          1 | Q1                           | RENESAS RJK0651DPB-00#J5       |
-|    18 | N-CHANNEL POWER MOSFET(LFPAK) D-(65W); I-(45A); V-(60V)  |          1 | Q2                           | RENESAS RJK0653DPB-00#J5       |
-|    19 | RES+,0 Ω ,1%,0402                                        |          8 | R1, R4, R7, R9, R12-R14, R19 |                                |
-|    20 | RES+,2.2 Ω ,1%,0402                                      |          1 | R2                           |                                |
-|    21 | RES+,0.005 Ω ,1%,1.5W,2010                               |          1 | R8                           | TT ELECTRONICS LRMAT2010-R005F |
-|    22 | RES+,7.5K Ω OHM,1%,0402                                  |          1 | R17                          |                                |
-|    23 | RES+,100K Ω OHM,1%,0402                                  |          1 | R18                          |                                |
-|    24 | RES+,95.3K Ω OHM,1%,0402                                 |          1 | R20                          |                                |
-|    25 | RES+,17.8K Ω OHM,1%,0402                                 |          1 | R21                          |                                |
-|    26 | Buck Controller MAX17557ATP+                             |          1 | U1                           | MAX17557ATP+                   |
+| No. | Description | Quantity | Designator | Part Number |
+| - | - | - | - | - |
+| 1 | 0.1µF 10%, 100V ,X7R,Ceramic capacitor (0603) | 2 | C1,C2 | MURATA GRM188R72A104KA35 |
+| 2 | 4.7µF 20%, 80V ,X7R,Ceramic capacitor (1210) | 2 | C3,C4 | MURATA GRM32ER71K475ME14 |
+| 3 | 150µF,20%,80V,ELECT,13mm | 1 | C5 | PANASONIC EEV-FK1K151Q |
+| 4 | 1µF 10%, 16V ,X7R,Ceramic capacitor (0603) | 1 | C6 | MURATA GRM188R71C105KA12 |
+| 5 | 10µF 10%, 10V ,X7R,Ceramic capacitor (0805) | 1 | C7 | MURATA GGRM21BR71A106KE51 |
+| 6 | 15000pF,10%,50V,X7R,0402,Ceramic capacitor(0402) | 1 | C8 | MURATA GRM155R71H153KA12 |
+| 7 | 0.47µF,10%,16V,X7R, Ceramic capacitor(0603) | 1 | C9 | MURATA GRM188R71C474KA88 |
+| 8 | 0.1µF,10%,50V,X7R, Ceramic capacitor(0402) | 1 | C10 | MURATA GRM155R71H104KE14 |
+| 9 | 180µF 20%, 6.3V ,X7R,Ceramic capacitor (1210) | 1 | C11 | PANASONIC EEFSE0J181R |
+| 10 | 10µF 10%, 10V ,X7R,Ceramic capacitor (1210) | 2 | C13,C14 | MURATA GRM32DR71A106KA01 |
+| 11 | 1000pF,10%,100V,X7R,0402,Ceramic capacitor(0402) | 1 | C15 | MURATA GRM155R72A102KA01 |
+| 12 | 10nF,10%,50V,X7R,0402,Ceramic capacitor(0402) | 1 | C18 | MURATA GRM155R71H103JA88 |
+| 13 | 120pF,2%,50V,X7R,0402,Ceramic capacitor(0402) | 1 | C19 | MURATA GRM1555C1H121GA01 |
+| 14 | Diode PIV=100V; IF=1A | 1 | D1 | DIODES INCORPORATED DFLS1100-7 |
+| 15 | 3-pin header (36-pin header 0.1' centers ) | 4 | JU1,JU2,JU3,JU4 | Sullins: PEC03SAAN |
+| 16 | INDUCTOR, 3.3µH, 19.4A | 1 | L1 | COILCRAFT XAL7070-332ME |
+| 17 | N-CHANNEL POWER MOSFET(LFPAK) PD-(45W); I-(25A); V-(60V) | 1 | Q1 | RENESAS RJK0651DPB-00#J5 |
+| 18 | N-CHANNEL POWER MOSFET(LFPAK) D-(65W); I-(45A); V-(60V) | 1 | Q2 | RENESAS RJK0653DPB-00#J5 |
+| 19 | RES+,0 Ω ,1%,0402 | 8 | R1, R4, R7, R9, R12-R14, R19 |  |
+| 20 | RES+,2.2 Ω ,1%,0402 | 1 | R2 |  |
+| 21 | RES+,0.005 Ω ,1%,1.5W,2010 | 1 | R8 | TT ELECTRONICS LRMAT2010-R005F |
+| 22 | RES+,7.5K Ω OHM,1%,0402 | 1 | R17 |  |
+| 23 | RES+,100K Ω OHM,1%,0402 | 1 | R18 |  |
+| 24 | RES+,95.3K Ω OHM,1%,0402 | 1 | R20 |  |
+| 25 | RES+,17.8K Ω OHM,1%,0402 | 1 | R21 |  |
+| 26 | Buck Controller MAX17557ATP+ | 1 | U1 | MAX17557ATP+ |
 
 Evaluates: MAX17557 5V
 
@@ -276,11 +276,11 @@ MAX17557 EV Kit Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                   | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/17            | Initial release                                                                                                                                                                                                                                                                                                                                                               | -               |
-|                 1 | 3/18            | Changed the document title. Updated the following sections: General Description, Features, Quick Start, and Detailed Description of Hardware . Added Table 1 and Table 4, and updated Table 2 and Table 3. Updated the MAX17557 EV Kit Performance Report, the MAX17557 EV System Bill of Materials, the MAX17557 EV System Schematic, and the MAX17557 EV System PCB Layout. | 1-10            |
-|               1.5 |                 | Corrected typo.                                                                                                                                                                                                                                                                                                                                                               | 7               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/17 | Initial release | - |
+| 1 | 3/18 | Changed the document title. Updated the following sections: General Description, Features, Quick Start, and Detailed Description of Hardware . Added Table 1 and Table 4, and updated Table 2 and Table 3. Updated the MAX17557 EV Kit Performance Report, the MAX17557 EV System Bill of Materials, the MAX17557 EV System Schematic, and the MAX17557 EV System PCB Layout. | 1-10 |
+| 1.5 |  | Corrected typo. | 7 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

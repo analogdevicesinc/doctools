@@ -75,8 +75,8 @@ Stand-alone  control  causes  all  outputs  to  enable/disable simultaneously,  
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20087EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -89,20 +89,20 @@ The EV kit's layout is a good example to use as a basis for application design. 
 
 ## MAX20087 EV Kit Bill of Materials
 
-| QTY   | REFERENCE DESIGNATOR                             | DESCRIPTION                             | MFG. PART NUMBER         |
-|-------|--------------------------------------------------|-----------------------------------------|--------------------------|
-| 3     | ADDR, EN, V_LOGIC                                | pin header (cut to fit)                 | TE 4-103327-0            |
-| 4     | C1-C4                                            | 1uF ceramic cap, 100V, X7S, 0805        | TDK CGA4J3X7S2A105K125AB |
-| 1     | C5                                               | 0.1uF ceramic cap, 50V, X7R, 0402       | TDK CGA2B3X7R1H104K      |
-| 1     | C6                                               | 1uF ceramic cap, 16V, X7R, 0603         | TDK CGA3E1X7R1C105K080AC |
-| 1     | C7                                               | 4.7uF ceramic cap, 35V, X7R, 0805       | TDK CGA4J1X7R1V475M125AE |
-| 11    | EN, INT, ISET, OUT1S-OUT4S, PGND, SCL, SDA, VEXT | test point, yellow, 0.040" drill        | Keystone 5014 or similar |
-| 6     | OUT1-OUT4, PGND, VIN                             | wire loop, 18AWG solid                  | N/A                      |
-| 1     | R1                                               | 100kohm resistor, 1%, 0402              | any                      |
-| 3     | R2,R3,R4                                         | 4.99kohm resistor, 1%, 0603             | any                      |
-| 1     | U1 (A/B)                                         | MAX20087 quad power protector           | Maxim M AX20087ATPA/VY + |
-| 1     | X1                                               | 2x10-pin connector, female, right-angle | Samtec SSW-110-02-S-D-RA |
-| -     | -                                                | PCB: MAX20087 EVKIT                     | MAX20087EVKIT#           |
+| QTY | REFERENCE DESIGNATOR | DESCRIPTION | MFG. PART NUMBER |
+| - | - | - | - |
+| 3 | ADDR, EN, V_LOGIC | pin header (cut to fit) | TE 4-103327-0 |
+| 4 | C1-C4 | 1uF ceramic cap, 100V, X7S, 0805 | TDK CGA4J3X7S2A105K125AB |
+| 1 | C5 | 0.1uF ceramic cap, 50V, X7R, 0402 | TDK CGA2B3X7R1H104K |
+| 1 | C6 | 1uF ceramic cap, 16V, X7R, 0603 | TDK CGA3E1X7R1C105K080AC |
+| 1 | C7 | 4.7uF ceramic cap, 35V, X7R, 0805 | TDK CGA4J1X7R1V475M125AE |
+| 11 | EN, INT, ISET, OUT1S-OUT4S, PGND, SCL, SDA, VEXT | test point, yellow, 0.040" drill | Keystone 5014 or similar |
+| 6 | OUT1-OUT4, PGND, VIN | wire loop, 18AWG solid | N/A |
+| 1 | R1 | 100kohm resistor, 1%, 0402 | any |
+| 3 | R2,R3,R4 | 4.99kohm resistor, 1%, 0603 | any |
+| 1 | U1 (A/B) | MAX20087 quad power protector | Maxim M AX20087ATPA/VY + |
+| 1 | X1 | 2x10-pin connector, female, right-angle | Samtec SSW-110-02-S-D-RA |
+| - | - | PCB: MAX20087 EVKIT | MAX20087EVKIT# |
 
 │
 
@@ -136,9 +136,9 @@ MAX20087 EV Kit PCB Layout-Bottom Copper
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

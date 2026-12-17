@@ -128,19 +128,19 @@ Use CHEN to enable the IC's host-charging port-detection circuit. See Table 1 fo
 
 ## Table 1. Jumper/Switch Descriptions (SW1-EN, SW1-CHEN, JU7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                          |
-|----------|------------------|----------------------------------------------------------------------|
-| SW1-EN   | 0*               | EN or EN is set to logic-low                                         |
-| SW1-EN   | 1                | EN or EN is set to logic-high                                        |
-| SW1-CHEN | 0*               | CHEN is set to logic-low                                             |
-| SW1-CHEN | 1                | CHEN is set to logic-high                                            |
-| JU7      | 1-2*             | IN pin 3.3V input is connected to the on-board 3.3V regulator output |
-| JU7      | 2-3              | IN pin 3.3V input is connected to the EXT_VIN test point             |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| SW1-EN | 0* | EN or EN is set to logic-low |
+| SW1-EN | 1 | EN or EN is set to logic-high |
+| SW1-CHEN | 0* | CHEN is set to logic-low |
+| SW1-CHEN | 1 | CHEN is set to logic-high |
+| JU7 | 1-2* | IN pin 3.3V input is connected to the on-board 3.3V regulator output |
+| JU7 | 2-3 | IN pin 3.3V input is connected to the EXT_VIN test point |
 
 ## Ordering Information
 
-| PART              | TYPE                  |
-|-------------------|-----------------------|
+| PART | TYPE |
+| - | - |
 | MAX16972AGTEVKIT# | EV Kit - TQFN Version |
 | MAX16972AGEEVKIT# | EV Kit - QSOP Version |
 
@@ -160,37 +160,37 @@ The  fault-condition  pin  ( FAULT )  is  active-low.  A  pullup resistor (R5) i
 
 ## MAX16972A EV Kit Bill of Materials
 
-| DESGINATION            |   QTY | DESCRIPTION                                                                              |
-|------------------------|-------|------------------------------------------------------------------------------------------|
-| C1                     |     1 | 10μF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106KE83L                    |
-| C2, C11                |     2 | 0.1μF ±10%, 25V X7R ceramic capacitors (0603) Kemet C0603C104K3RALTU                     |
-| C4                     |     1 | 100μF ±20%, 6.3V X6S ceramic capacitor (1210) Taiyo Yuden JMK325AC6107MM-T               |
-| C6                     |     1 | 1μF ±10%, 16V X7R ceramic capacitor (0805) Taiyo Yuden EMK107B7105KA-T                   |
-| C8,C9                  |     2 | 3.3μF ±10%, 25V X5R ceramic capacitor (0805) TDK CGA4J3X5R1E335M125AB                    |
-| C12                    |     1 | Not installed, ceramic capacitor (0603)                                                  |
-| C14, C15               |     2 | Not installed, ceramic capacitor (0402)                                                  |
-| C16, C17               |     2 | Not installed, ceramic capacitor (0402)                                                  |
-| D2                     |     1 | Not installed, zener diode (SOD123)                                                      |
-| D_DMOS, G_DMOS, S_DMOS |     3 | Orange Miniature Test Points                                                             |
-| EXT_VIN, HVBUS, VBUS   |     3 | Red Multipurpose PCB Test Points                                                         |
-| GND1, GND2             |     2 | Black Multipurpose PCB Test Points                                                       |
-| J1                     |     1 | USB type-A right-angle receptacle                                                        |
-| J2                     |     1 | USB type-A right-angle plug                                                              |
-| JU7                    |     1 | 3-pin header                                                                             |
-| L1, L2                 |     2 | 0Ω 0402 resistors                                                                        |
-| L3, L4                 |     2 | 0Ω 0402 resistors                                                                        |
-| Q1                     |     1 | n-channel powermosfet 6TSOP                                                              |
-| R1                     |     1 | 15.4kΩ ±1% 0603 resistor                                                                 |
-| R2, R3, R5             |     3 | 100kΩ ±1% 0603 resistor                                                                  |
-| R4                     |     1 | 1Ω ±5% 0603 resistor                                                                     |
-| R6                     |     1 | 1kΩ ±5% 0603 resistor                                                                    |
-| R7                     |     1 | 0Ω 0603 resistor                                                                         |
-| SW1                    |     1 | 2-position miniature DIP Switch                                                          |
-| U1                     |     1 | Automotive USB Protector 16 TQFN: Maxim MAX16972AGTEB/V+ 16 QSOP: Maxim MAX16972AGTEB/V+ |
-| U2                     |     1 | Automotive 3.3V Regulator (8-SO-EP*) Maxim MAX15007AASA+                                 |
-| FAULT, EN, CHEN, GND   |     4 | Thru-hole mount test point                                                               |
-| -                      |     1 | Shunt                                                                                    |
-| -                      |     1 | PCB: MAX16972 EVALUATION KIT+                                                            |
+| DESGINATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10μF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106KE83L |
+| C2, C11 | 2 | 0.1μF ±10%, 25V X7R ceramic capacitors (0603) Kemet C0603C104K3RALTU |
+| C4 | 1 | 100μF ±20%, 6.3V X6S ceramic capacitor (1210) Taiyo Yuden JMK325AC6107MM-T |
+| C6 | 1 | 1μF ±10%, 16V X7R ceramic capacitor (0805) Taiyo Yuden EMK107B7105KA-T |
+| C8,C9 | 2 | 3.3μF ±10%, 25V X5R ceramic capacitor (0805) TDK CGA4J3X5R1E335M125AB |
+| C12 | 1 | Not installed, ceramic capacitor (0603) |
+| C14, C15 | 2 | Not installed, ceramic capacitor (0402) |
+| C16, C17 | 2 | Not installed, ceramic capacitor (0402) |
+| D2 | 1 | Not installed, zener diode (SOD123) |
+| D_DMOS, G_DMOS, S_DMOS | 3 | Orange Miniature Test Points |
+| EXT_VIN, HVBUS, VBUS | 3 | Red Multipurpose PCB Test Points |
+| GND1, GND2 | 2 | Black Multipurpose PCB Test Points |
+| J1 | 1 | USB type-A right-angle receptacle |
+| J2 | 1 | USB type-A right-angle plug |
+| JU7 | 1 | 3-pin header |
+| L1, L2 | 2 | 0Ω 0402 resistors |
+| L3, L4 | 2 | 0Ω 0402 resistors |
+| Q1 | 1 | n-channel powermosfet 6TSOP |
+| R1 | 1 | 15.4kΩ ±1% 0603 resistor |
+| R2, R3, R5 | 3 | 100kΩ ±1% 0603 resistor |
+| R4 | 1 | 1Ω ±5% 0603 resistor |
+| R6 | 1 | 1kΩ ±5% 0603 resistor |
+| R7 | 1 | 0Ω 0603 resistor |
+| SW1 | 1 | 2-position miniature DIP Switch |
+| U1 | 1 | Automotive USB Protector 16 TQFN: Maxim MAX16972AGTEB/V+ 16 QSOP: Maxim MAX16972AGTEB/V+ |
+| U2 | 1 | Automotive 3.3V Regulator (8-SO-EP*) Maxim MAX15007AASA+ |
+| FAULT, EN, CHEN, GND | 4 | Thru-hole mount test point |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX16972 EVALUATION KIT+ |
 
 Figure 1. MAX16972A EV Kit Schematic (TQFN)
 
@@ -246,9 +246,9 @@ MAX16972A EV Kit PCB Layout (QSOP)-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

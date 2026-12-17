@@ -7,30 +7,30 @@ The MAX8648 EV kit can also evaluate the MAX8647 when using the Maxim CMAXQUSB+ 
 
 SMBus is a trademark of Intel Corp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1-C5         |     5 | 1µF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K    |
-| C6, C8, C10   |     3 | 1000pF ±10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H102K |
-| C7, C9, C11   |     3 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K |
-| D1-D6         |     6 | White LEDs Nichia NSCW215T                                        |
-| D7            |     1 | RGB LED Lumex SML-LX2832SISUGSBC                                  |
-| D8, D9, D10   |     3 | 100mA, 30V Schottky diodes (SOD523) Central Semiconductor CMOSH-3 |
-| J1            |     1 | Dual 2 x 10-pin right-angle receptacle                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5 | 5 | 1µF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C6, C8, C10 | 3 | 1000pF ±10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H102K |
+| C7, C9, C11 | 3 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K |
+| D1-D6 | 6 | White LEDs Nichia NSCW215T |
+| D7 | 1 | RGB LED Lumex SML-LX2832SISUGSBC |
+| D8, D9, D10 | 3 | 100mA, 30V Schottky diodes (SOD523) Central Semiconductor CMOSH-3 |
+| J1 | 1 | Dual 2 x 10-pin right-angle receptacle |
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                 |
-|------------------------|-------|-------------------------------------------------------------|
-| JU1-JU9, JU11          |    10 | 3-pin headers                                               |
-| JU10, JU12, JU13, JU14 |     4 | 2-pin headers                                               |
-| R1, R2                 |     2 | 24 Ω ±1% resistors (0402)                                   |
-| R3, R4                 |     2 | Not installed, resistors (0402)                             |
-| R5, R6, R7             |     3 | 2.2k Ω ±1% resistors (0402)                                 |
-| S1, S2, S3             |     3 | Momentary pushbutton switches                               |
-| U1                     |     1 | MAX8648ETE+ (16-pin, 3mm x 3mm thin QFN-EP) (Top Mark: AFE) |
-| U2, U3, U4             |     3 | MAX6816EUS+T (4-pin SOT143) (Top Mark: KABA)                |
-| -                      |     7 | Shunts, 2 position                                          |
-| -                      |     1 | PCB: MAX8648 Evaluation Kit+                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU9, JU11 | 10 | 3-pin headers |
+| JU10, JU12, JU13, JU14 | 4 | 2-pin headers |
+| R1, R2 | 2 | 24 Ω ±1% resistors (0402) |
+| R3, R4 | 2 | Not installed, resistors (0402) |
+| R5, R6, R7 | 3 | 2.2k Ω ±1% resistors (0402) |
+| S1, S2, S3 | 3 | Momentary pushbutton switches |
+| U1 | 1 | MAX8648ETE+ (16-pin, 3mm x 3mm thin QFN-EP) (Top Mark: AFE) |
+| U2, U3, U4 | 3 | MAX6816EUS+T (4-pin SOT143) (Top Mark: KABA) |
+| - | 7 | Shunts, 2 position |
+| - | 1 | PCB: MAX8648 Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -51,8 +51,8 @@ SMBus is a trademark of Intel Corp.
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE                   |
-|---------------|---------------|------------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8648EVKIT+ | 0°C to +70°C* | 16 Thin QFN-EP** (3mm x 3mm) |
 
 ## MAX8648 Evaluation Kit
@@ -77,36 +77,36 @@ The MAX8648 EV kit is fully assembled and tested. Follow the steps below to veri
 
 Table 1. MAX8648 EV Kit Default Jumper Settings
 
-| JUMPER                      | SHUNT POSITION              |
-|-----------------------------|-----------------------------|
+| JUMPER | SHUNT POSITION |
+| - | - |
 | USING EV KIT PULSE CIRCUITS | USING EV KIT PULSE CIRCUITS |
-| JU1                         | Pins 2-3                    |
-| JU2                         | Open                        |
-| JU3                         | Pins 1-2                    |
-| JU4                         | Pins 2-3                    |
-| JU5                         | Open                        |
-| JU6                         | Pins 1-2                    |
-| JU7                         | Pins 2-3                    |
-| JU8                         | Open                        |
-| JU9                         | Pins 1-2                    |
-| JU10                        | Open                        |
-| WLED                        | WLED                        |
-| JU11                        | Pins 2-3                    |
-| JU12                        | Open                        |
-| JU13                        | Open                        |
-| JU14                        | Open                        |
+| JU1 | Pins 2-3 |
+| JU2 | Open |
+| JU3 | Pins 1-2 |
+| JU4 | Pins 2-3 |
+| JU5 | Open |
+| JU6 | Pins 1-2 |
+| JU7 | Pins 2-3 |
+| JU8 | Open |
+| JU9 | Pins 1-2 |
+| JU10 | Open |
+| WLED | WLED |
+| JU11 | Pins 2-3 |
+| JU12 | Open |
+| JU13 | Open |
+| JU14 | Open |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com   |
-| Kamaya, Inc.          | 260-489-1533 | www.kamaya.com        |
-| Lumex Inc.            | 800-278-5666 | www.lumex.com         |
-| Nichia Corp.          | 248-352-6575 | www.nichia.com        |
-| Panasonic Corp.       | 714-373-7939 | www.panasonic.com     |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
-| Vishay                | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Kamaya, Inc. | 260-489-1533 | www.kamaya.com |
+| Lumex Inc. | 800-278-5666 | www.lumex.com |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| Panasonic Corp. | 714-373-7939 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8648 when contacting these component suppliers.
 
@@ -132,40 +132,40 @@ If  dimming control is not required, EN\_ work as simple 100% brightness or off 
 
 Table 2. MAX8648 Pulse-Dimming Steps vs. LED Currents
 
-| MAX8648 PULSE-DIMMING STEPS   |   LED CURRENTS (mA) |
-|-------------------------------|---------------------|
-| Startup or EN_ high           |                  24 |
-| 1                             |                22.4 |
-| 2                             |                20.8 |
-| 3                             |                19.2 |
-| 4                             |                17.6 |
-| 5                             |                  16 |
-| 6                             |                14.4 |
-| 7                             |                12.8 |
-| 8                             |                11.2 |
-| 9                             |                 9.6 |
-| 10                            |                   8 |
-| 11                            |                 6.4 |
-| 12                            |                 5.6 |
-| 13                            |                 4.8 |
-| 14                            |                   4 |
-| 15                            |                 3.2 |
-| 16                            |                 2.8 |
-| 17                            |                 2.4 |
-| 18                            |                   2 |
-| 19                            |                 1.6 |
-| 20                            |                 1.4 |
-| 21                            |                 1.2 |
-| 22                            |                   1 |
-| 23                            |                 0.8 |
-| 24                            |                 0.7 |
-| 25                            |                 0.6 |
-| 26                            |                 0.5 |
-| 27                            |                 0.4 |
-| 28                            |                 0.3 |
-| 29                            |                 0.2 |
-| 30                            |                 0.1 |
-| 31                            |                  24 |
+| MAX8648 PULSE-DIMMING STEPS | LED CURRENTS (mA) |
+| - | - |
+| Startup or EN_ high | 24 |
+| 1 | 22.4 |
+| 2 | 20.8 |
+| 3 | 19.2 |
+| 4 | 17.6 |
+| 5 | 16 |
+| 6 | 14.4 |
+| 7 | 12.8 |
+| 8 | 11.2 |
+| 9 | 9.6 |
+| 10 | 8 |
+| 11 | 6.4 |
+| 12 | 5.6 |
+| 13 | 4.8 |
+| 14 | 4 |
+| 15 | 3.2 |
+| 16 | 2.8 |
+| 17 | 2.4 |
+| 18 | 2 |
+| 19 | 1.6 |
+| 20 | 1.4 |
+| 21 | 1.2 |
+| 22 | 1 |
+| 23 | 0.8 |
+| 24 | 0.7 |
+| 25 | 0.6 |
+| 26 | 0.5 |
+| 27 | 0.4 |
+| 28 | 0.3 |
+| 29 | 0.2 |
+| 30 | 0.1 |
+| 31 | 24 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -189,35 +189,35 @@ Figure 2. EN\_ Serial Pulse-Dimming Timing Diagram
 
 ## Table 3. MAX8648 Jumper Connections for Different Evaluation Methods
 
-|        | SHUNT POSITION              | SHUNT POSITION                    | SHUNT POSITION             |
-|--------|-----------------------------|-----------------------------------|----------------------------|
+|  | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION |
+| - | - | - | - |
 | JUMPER | USING EV KIT PULSE CIRCUITS | USING JUMPERS FOR 100% BRIGHTNESS | USING ENA/ENB/ENC I/O PADS |
-| JU1    | Pins 2-3                    | Open                              | Open                       |
-| JU2    | Open                        | Pins 1-2                          | Open                       |
-| JU3    | Pins 1-2                    | Open                              | Open                       |
-| JU4    | Pins 2-3                    | Open                              | Open                       |
-| JU5    | Open                        | Pins 1-2                          | Open                       |
-| JU6    | Pins 1-2                    | Open                              | Open                       |
-| JU7    | Pins 2-3                    | Open                              | Open                       |
-| JU8    | Open                        | Pins 1-2                          | Open                       |
-| JU9    | Pins 1-2                    | Open                              | Open                       |
-| JU10   | Open                        | Open                              | Open                       |
+| JU1 | Pins 2-3 | Open | Open |
+| JU2 | Open | Pins 1-2 | Open |
+| JU3 | Pins 1-2 | Open | Open |
+| JU4 | Pins 2-3 | Open | Open |
+| JU5 | Open | Pins 1-2 | Open |
+| JU6 | Pins 1-2 | Open | Open |
+| JU7 | Pins 2-3 | Open | Open |
+| JU8 | Open | Pins 1-2 | Open |
+| JU9 | Pins 1-2 | Open | Open |
+| JU10 | Open | Open | Open |
 
 ## Table 4. MAX8648 Shutdown Table
 
-|        | SHUNT POSITION              | SHUNT POSITION         |
-|--------|-----------------------------|------------------------|
+|  | SHUNT POSITION | SHUNT POSITION |
+| - | - | - |
 | JUMPER | USING EV KIT PULSE CIRCUITS | USING JUMPERS FROM EN_ |
-| JU1    | Pins 2-3                    | Open                   |
-| JU2    | Open                        | Pins 2-3               |
-| JU3    | Pins 2-3                    | Open                   |
-| JU4    | Pins 2-3                    | Open                   |
-| JU5    | Open                        | Pins 2-3               |
-| JU6    | Pins 2-3                    | Open                   |
-| JU7    | Pins 2-3                    | Open                   |
-| JU8    | Open                        | Pins 2-3               |
-| JU9    | Pins 2-3                    | Open                   |
-| JU10   | Open                        | Open                   |
+| JU1 | Pins 2-3 | Open |
+| JU2 | Open | Pins 2-3 |
+| JU3 | Pins 2-3 | Open |
+| JU4 | Pins 2-3 | Open |
+| JU5 | Open | Pins 2-3 |
+| JU6 | Pins 2-3 | Open |
+| JU7 | Pins 2-3 | Open |
+| JU8 | Open | Pins 2-3 |
+| JU9 | Pins 2-3 | Open |
+| JU10 | Open | Open |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -229,12 +229,12 @@ To drive the RGB, move the shunt on jumper JU11 from pins 2-3 to pins 1-2. Also,
 
 ## Table 5. RGB Jumper Settings
 
-| JUMPER   | SHUNT POSITION   |
-|----------|------------------|
-| JU11     | Pins 1-2         |
-| JU12     | Shunted          |
-| JU13     | Shunted          |
-| JU14     | Shunted          |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU11 | Pins 1-2 |
+| JU12 | Shunted |
+| JU13 | Shunted |
+| JU14 | Shunted |
 
 ## Evaluating the MAX8647
 
@@ -256,19 +256,19 @@ When driving the SDA, SCL, and VDD pads externally, observe all voltage and timi
 
 ## Table 6. Jumper Connections for Evaluating the MAX8647
 
-|        | SHUNT POSITION      | SHUNT POSITION             |
-|--------|---------------------|----------------------------|
+|  | SHUNT POSITION | SHUNT POSITION |
+| - | - | - |
 | JUMPER | USING THE CMAXQUSB+ | USING VDD/SDA/SCL I/O PADS |
-| JU1    | Pins 1-2            | Open                       |
-| JU2    | Open                | Open                       |
-| JU3    | Open                | Open                       |
-| JU4    | Pins 1-2            | Open                       |
-| JU5    | Open                | Open                       |
-| JU6    | Open                | Open                       |
-| JU7    | Pins 1-2            | Open                       |
-| JU8    | Open                | Open                       |
-| JU9    | Open                | Open                       |
-| JU10   | Shunted             | Open                       |
+| JU1 | Pins 1-2 | Open |
+| JU2 | Open | Open |
+| JU3 | Open | Open |
+| JU4 | Pins 1-2 | Open |
+| JU5 | Open | Open |
+| JU6 | Open | Open |
+| JU7 | Pins 1-2 | Open |
+| JU8 | Open | Open |
+| JU9 | Open | Open |
+| JU10 | Shunted | Open |
 
 Windows is a registered trademark of Microsoft Corp.
 

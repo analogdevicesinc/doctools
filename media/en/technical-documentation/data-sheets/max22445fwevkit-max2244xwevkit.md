@@ -27,10 +27,10 @@ Note :  When ordering the MAX2244XW EV kit, the engineer should request a sample
 
 ## Table 1. EV Kit Options
 
-| EVKIT PART #     | TARGET DEVICE   | PACKAGE TYPE      | COMMENT                                     |
-|------------------|-----------------|-------------------|---------------------------------------------|
-| MAX22445FWEVKIT# | MAX22445FAWE+   | 16-SOIC Wide-Body | 200Mbps IC Populated                        |
-| MAX2244XWEVKIT#  | Not Populated   | 16-SOIC Wide-Body | Request Samples of Target Device from Maxim |
+| EVKIT PART # | TARGET DEVICE | PACKAGE TYPE | COMMENT |
+| - | - | - | - |
+| MAX22445FWEVKIT# | MAX22445FAWE+ | 16-SOIC Wide-Body | 200Mbps IC Populated |
+| MAX2244XWEVKIT# | Not Populated | 16-SOIC Wide-Body | Request Samples of Target Device from Maxim |
 
 <!-- image -->
 
@@ -88,25 +88,25 @@ Note: It is also possible to power the EV kits from a single power supply to tes
 
 ## Table 2. MAX2244XW EV Kits Board Connectors and Shunt Positions
 
-| CONNECTOR   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                             |
-|-------------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SIDE A      | SIDE A           | SIDE A                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| J3          | 1                | Test point or input header for V DDA                                                                                                                                                                                                                                                                                                                                                                                    |
-| J3          | 2                | Test point or input header for GNDA                                                                                                                                                                                                                                                                                                                                                                                     |
-| J3          | 3                | Test point or input header for I/O; same as A1 SMA                                                                                                                                                                                                                                                                                                                                                                      |
-| J3          | 4                | Test point or input header for I/O; same as A2 SMA                                                                                                                                                                                                                                                                                                                                                                      |
-| J3          | 5                | Test point or input header for I/O; same as A3 SMA                                                                                                                                                                                                                                                                                                                                                                      |
-| J3          | 6                | Test point or input header for I/O; same as A4 SMA                                                                                                                                                                                                                                                                                                                                                                      |
-| J3          | 7                | Test point or input header for side A enable or default control; same as J5 pin 2                                                                                                                                                                                                                                                                                                                                       |
-| J3          | 8                | Test point or input header for GNDA                                                                                                                                                                                                                                                                                                                                                                                     |
-| A1 (SMA)    | n/a              | I/O on side A                                                                                                                                                                                                                                                                                                                                                                                                           |
-| A2 (SMA)    | n/a              | I/O on side A                                                                                                                                                                                                                                                                                                                                                                                                           |
-| A3 (SMA)    | n/a              | I/O on side A                                                                                                                                                                                                                                                                                                                                                                                                           |
-| A4 (SMA)    | n/a              | I/O on side A                                                                                                                                                                                                                                                                                                                                                                                                           |
-| J1          | Open             | Use current meter to measure current of side A                                                                                                                                                                                                                                                                                                                                                                          |
-| J1          | 1-2*             | Connect power supply to V DDA                                                                                                                                                                                                                                                                                                                                                                                           |
-| J5          | 1-2*             | Connect side A enable pin ENAor ENA , or default control pin DEFA to V DDA . If U1 is installed with MAX2244_B/C/E/F, outputs are enabled when ENAis connected to V DDA . If U1 is installed with MAX22445R/S/U/V, outputs are high-impedance when ENA is connected to V DDA . If U1 is installed with MAX2244_M/N, output default is set to high when DEFA is connected to V DDA . Default setting on MAX22445FWEVKIT# |
-| J5          | 2-3              | Connect side A enable pin ENAor ENA , or default control pin DEFA to GNDA; If U1 is installed with MAX2244_B/C/E/F, outputs are high-impedance when ENAis connected to GNDA. If U1 is installed with MAX22445R/S/U/V, outputs are enabled when ENA is con- nected to GNDA. If U1 is installed with MAX2244_M/N, output default is set to low when DEFA is connected to GNDA                                             |
+| CONNECTOR | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| SIDE A | SIDE A | SIDE A |
+| J3 | 1 | Test point or input header for V DDA |
+| J3 | 2 | Test point or input header for GNDA |
+| J3 | 3 | Test point or input header for I/O; same as A1 SMA |
+| J3 | 4 | Test point or input header for I/O; same as A2 SMA |
+| J3 | 5 | Test point or input header for I/O; same as A3 SMA |
+| J3 | 6 | Test point or input header for I/O; same as A4 SMA |
+| J3 | 7 | Test point or input header for side A enable or default control; same as J5 pin 2 |
+| J3 | 8 | Test point or input header for GNDA |
+| A1 (SMA) | n/a | I/O on side A |
+| A2 (SMA) | n/a | I/O on side A |
+| A3 (SMA) | n/a | I/O on side A |
+| A4 (SMA) | n/a | I/O on side A |
+| J1 | Open | Use current meter to measure current of side A |
+| J1 | 1-2* | Connect power supply to V DDA |
+| J5 | 1-2* | Connect side A enable pin ENAor ENA , or default control pin DEFA to V DDA . If U1 is installed with MAX2244_B/C/E/F, outputs are enabled when ENAis connected to V DDA . If U1 is installed with MAX22445R/S/U/V, outputs are high-impedance when ENA is connected to V DDA . If U1 is installed with MAX2244_M/N, output default is set to high when DEFA is connected to V DDA . Default setting on MAX22445FWEVKIT# |
+| J5 | 2-3 | Connect side A enable pin ENAor ENA , or default control pin DEFA to GNDA; If U1 is installed with MAX2244_B/C/E/F, outputs are high-impedance when ENAis connected to GNDA. If U1 is installed with MAX22445R/S/U/V, outputs are enabled when ENA is con- nected to GNDA. If U1 is installed with MAX2244_M/N, output default is set to low when DEFA is connected to GNDA |
 
 │
 
@@ -116,45 +116,45 @@ Note: It is also possible to power the EV kits from a single power supply to tes
 
 Table 2. MAX2244XW EV Kits Board Connectors and Shunt Positions (continued)
 
-| CONNECTOR   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                                                                                                                                         |
-|-------------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SIDE B      | SIDE B           | SIDE B                                                                                                                                                                                                                                                                                                              |
-| J4          | 1                | Test point or input header for V DDB                                                                                                                                                                                                                                                                                |
-| J4          | 2                | Test point or input header for GNDB                                                                                                                                                                                                                                                                                 |
-| J4          | 3                | Test point or input header for I/O; same as B1 SMA                                                                                                                                                                                                                                                                  |
-| J4          | 4                | Test point or input header for I/O; same as B2 SMA                                                                                                                                                                                                                                                                  |
-| J4          | 5                | Test point or input header for I/O; same as B3 SMA                                                                                                                                                                                                                                                                  |
-| J4          | 6                | Test point or input header for I/O; same as B4 SMA                                                                                                                                                                                                                                                                  |
-| J4          | 7                | Test point or input header for side B enable, or default control; same as J6 pin 2                                                                                                                                                                                                                                  |
-| J4          | 8                | Test point or input header for GNDB                                                                                                                                                                                                                                                                                 |
-| B1 (SMA)    | n/a              | I/O on side B                                                                                                                                                                                                                                                                                                       |
-| B2 (SMA)    | n/a              | I/O on side B                                                                                                                                                                                                                                                                                                       |
-| B3 (SMA)    | n/a              | I/O on side B                                                                                                                                                                                                                                                                                                       |
-| B4 (SMA)    | n/a              | I/O on side B                                                                                                                                                                                                                                                                                                       |
-| J2          | Open             | Use current meter to measure current of side B                                                                                                                                                                                                                                                                      |
-| J2          | 1-2*             | Connect power supply to V DDB                                                                                                                                                                                                                                                                                       |
-| J6          | 1-2*             | Connect side B enable pin ENB or default control pin DEFB to V DDB ; If U1 is installed with MAX2244_B/C/E/F/R/S/U/V, outputs are enabled when ENB is connected to V DDB . If U1 is installed with MAX2244_M/N, output default is set to high when DEFB is connected to V DDB . Default setting on MAX22445FWEVKIT# |
-| J6          | 2-3              | Connect side B enable pin ENB or default control pin DEFB to GNDB; If U1 is installed with MAX2244_B/C/E/F/R/S/U/V, outputs are high-impedance when ENB is connected to GNDB. If U1 is installed with MAX2244_M/N, output default is set to low when DEFB is connected toGNDB                                       |
+| CONNECTOR | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| SIDE B | SIDE B | SIDE B |
+| J4 | 1 | Test point or input header for V DDB |
+| J4 | 2 | Test point or input header for GNDB |
+| J4 | 3 | Test point or input header for I/O; same as B1 SMA |
+| J4 | 4 | Test point or input header for I/O; same as B2 SMA |
+| J4 | 5 | Test point or input header for I/O; same as B3 SMA |
+| J4 | 6 | Test point or input header for I/O; same as B4 SMA |
+| J4 | 7 | Test point or input header for side B enable, or default control; same as J6 pin 2 |
+| J4 | 8 | Test point or input header for GNDB |
+| B1 (SMA) | n/a | I/O on side B |
+| B2 (SMA) | n/a | I/O on side B |
+| B3 (SMA) | n/a | I/O on side B |
+| B4 (SMA) | n/a | I/O on side B |
+| J2 | Open | Use current meter to measure current of side B |
+| J2 | 1-2* | Connect power supply to V DDB |
+| J6 | 1-2* | Connect side B enable pin ENB or default control pin DEFB to V DDB ; If U1 is installed with MAX2244_B/C/E/F/R/S/U/V, outputs are enabled when ENB is connected to V DDB . If U1 is installed with MAX2244_M/N, output default is set to high when DEFB is connected to V DDB . Default setting on MAX22445FWEVKIT# |
+| J6 | 2-3 | Connect side B enable pin ENB or default control pin DEFB to GNDB; If U1 is installed with MAX2244_B/C/E/F/R/S/U/V, outputs are high-impedance when ENB is connected to GNDB. If U1 is installed with MAX2244_M/N, output default is set to low when DEFB is connected toGNDB |
 
 *Default configuration
 
 Table 3. MAX2244XW EV Kits Connector Configurations
 
-|                    | U1 DEVICE        | U1 DEVICE    | U1 DEVICE        | U1 DEVICE    | U1 DEVICE        | U1 DEVICE        | U1 DEVICE    |
-|--------------------|------------------|--------------|------------------|--------------|------------------|------------------|--------------|
-| CONNECTOR          | MAX22444 B/C/E/F | MAX22444 M/N | MAX22445 B/C/E/F | MAX22445 M/N | MAX22445 R/S/U/V | MAX22446 B/C/E/F | MAX22446 M/N |
-| SIDE A             |                  |              |                  |              |                  |                  |              |
-| A1 (SMA)           | IN1              | IN1          | IN1              | IN1          | IN1              | IN1              | IN1          |
-| A2 (SMA)           | IN2              | IN2          | IN2              | IN2          | IN2              | IN2              | IN2          |
-| A3 (SMA)           | IN3              | IN3          | IN3              | IN3          | IN3              | OUT3             | OUT3         |
-| A4 (SMA)           | IN4              | IN4          | OUT4             | OUT4         | OUT4             | OUT4             | OUT4         |
-| J3 PIN 7, J5 PIN 2 | ENA              | DEFA         | ENA              | DEFA         | ENA              | ENA              | DEFA         |
-| SIDE B             |                  |              |                  |              |                  |                  |              |
-| B1 (SMA)           | OUT1             | OUT1         | OUT1             | OUT1         | OUT1             | OUT1             | OUT1         |
-| B2 (SMA)           | OUT2             | OUT2         | OUT2             | OUT2         | OUT2             | OUT2             | OUT2         |
-| B3 (SMA)           | OUT3             | OUT3         | OUT3             | OUT3         | OUT3             | IN3              | IN3          |
-| B4 (SMA)           | OUT4             | OUT4         | IN4              | IN4          | IN4              | IN4              | IN4          |
-| J4 PIN 7, J6 PIN 2 | ENB              | DEFB         | ENB              | DEFB         | ENB              | ENB              | DEFB         |
+|  | U1 DEVICE | U1 DEVICE | U1 DEVICE | U1 DEVICE | U1 DEVICE | U1 DEVICE | U1 DEVICE |
+| - | - | - | - | - | - | - | - |
+| CONNECTOR | MAX22444 B/C/E/F | MAX22444 M/N | MAX22445 B/C/E/F | MAX22445 M/N | MAX22445 R/S/U/V | MAX22446 B/C/E/F | MAX22446 M/N |
+| SIDE A |  |  |  |  |  |  |  |
+| A1 (SMA) | IN1 | IN1 | IN1 | IN1 | IN1 | IN1 | IN1 |
+| A2 (SMA) | IN2 | IN2 | IN2 | IN2 | IN2 | IN2 | IN2 |
+| A3 (SMA) | IN3 | IN3 | IN3 | IN3 | IN3 | OUT3 | OUT3 |
+| A4 (SMA) | IN4 | IN4 | OUT4 | OUT4 | OUT4 | OUT4 | OUT4 |
+| J3 PIN 7, J5 PIN 2 | ENA | DEFA | ENA | DEFA | ENA | ENA | DEFA |
+| SIDE B |  |  |  |  |  |  |  |
+| B1 (SMA) | OUT1 | OUT1 | OUT1 | OUT1 | OUT1 | OUT1 | OUT1 |
+| B2 (SMA) | OUT2 | OUT2 | OUT2 | OUT2 | OUT2 | OUT2 | OUT2 |
+| B3 (SMA) | OUT3 | OUT3 | OUT3 | OUT3 | OUT3 | IN3 | IN3 |
+| B4 (SMA) | OUT4 | OUT4 | IN4 | IN4 | IN4 | IN4 | IN4 |
+| J4 PIN 7, J6 PIN 2 | ENB | DEFB | ENB | DEFB | ENB | ENB | DEFB |
 
 │
 
@@ -200,10 +200,10 @@ The input and output traces of all four isolation channels have an impedance con
 
 ## Ordering Information
 
-| PART             | TYPE                                |
-|------------------|-------------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX22445FWEVKIT# | EV Kit with installed MAX22445FAWE+ |
-| MAX2244XWEVKIT#  | EV Kit for wide-body SOIC package   |
+| MAX2244XWEVKIT# | EV Kit for wide-body SOIC package |
 
 #Denotes RoHS compliant.
 
@@ -223,25 +223,25 @@ When  installing  U1,  make  sure  pin  1  of  the  device  is mounted onto pin 
 
 ## MAX22444-MAX22446 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                                  |     |   QTY | MFG PART #                                                             | MANUFACTURER                               | VALUE        | DESCRIPTION                                                                                                                     | COMMENTS   |
-|--------|------------------------------------------|-----|-------|------------------------------------------------------------------------|--------------------------------------------|--------------|---------------------------------------------------------------------------------------------------------------------------------|------------|
-| 1      | A1-A4, B1-B4, REFA1, REFA2, REFB1, REFB2 |     |    12 | 142-0701-851                                                           | JOHNSON COMPONENTS                         | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                     |            |
-| 2      | C1, C2                                   |     |     2 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA                | MURATA;MURATA;TDK                          | 0.1µF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO                                |            |
-| 3      | C3, C4                                   |     |     2 | GRM21BR71H105KA12; CL21B105KBFNNNE; C2012X7R1H105K085AC; UMK212B7105KG | MURATA;SAMSUNG ELECTRONICS;TDK;TAIYO YUDEN | 1µF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 50V; TOL = 10%; TG=-55°C TO +125°C; TC = X7R                                          |            |
-| 4      | J1, J2                                   |     |     2 | PEC02SAAN                                                              | SULLINS                                    | PEC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                       |            |
-| 5      | J3, J4                                   |     |     2 | 5-146128-6                                                             | TE CONNECTIVITY                            | 5-146128-6   | CONNECTOR; MALE; SMT; BREAKAWAY; STRAIGHT; 8PINS                                                                                |            |
-| 6      | J5, J6                                   |     |     2 | PEC03SAAN                                                              | SULLINS                                    | PEC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                       |            |
-| 7      | R1-R8                                    |     |     8 | CRCW040220R0FK                                                         | VISHAY DALE                                | 20           | RESISTOR; 0402; 20 OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                          |            |
-| 8      | SU1-SU4                                  |     |     4 | STC02SYAN                                                              | SULLINS ELECTRONICS CORP.                  | STC02SYAN    | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL   |            |
-| 9      | TP1_GNDA, TP1_GNDB, TP2_GNDA, TP2_GNDB   |     |     4 | 5011                                                                   | KEYSTONE                                   | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |            |
-| 10     | TP_VDDA, TP_VDDB                         |     |     2 | 5013                                                                   | KEYSTONE                                   | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH   |            |
-| 11     | U1                                       |     |     1 | MAX2244X                                                               | MAXIM                                      | MAX2244X     | EVKIT PART-IC; MAX2244X SERIES; PACKAGE DRAWING NUMBER: 21-0042; PACKAGE LAND PATTERN: 90-0107; PACKAGE CODE: W16MS+12; WSOIC16 |            |
-| 12     | PCB                                      |     |     1 | MAX2244XW                                                              | MAXIM                                      | PCB          | PCB:MAX2244XW                                                                                                                   |            |
-| 13     | MTH1-MTH4                                | DNI |     4 | 1902B                                                                  | GENERIC PART                               | N/A          | STANDOFF; FEMALE-THREADED; HEX;4- 40IN; 3/8IN; NYLON                                                                            |            |
-| 14     | MTH1-MTH4                                | DNI |     4 | P440.375                                                               | GENERIC PART                               | N/A          | MACHINE SCREW; SLOTTED; PAN;4-40IN; 3/8IN; NYLON                                                                                |            |
-| 15     | RA1-RA4, RB1- RB4                        | DNP |     0 | N/A                                                                    | N/A                                        | OPEN         | PACKAGE OUTLINE 0402 RESISTOR                                                                                                   |            |
-| 16     | CA1-CA4, CB1- CB4                        | DNP |     0 | N/A                                                                    | N/A                                        | OPEN         | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                                        |            |
-| TOTAL  |                                          |     |    50 |                                                                        |                                            |              |                                                                                                                                 |            |
+| ITEM | REF_DES |  | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | A1-A4, B1-B4, REFA1, REFA2, REFB1, REFB2 |  | 12 | 142-0701-851 | JOHNSON COMPONENTS | 142-0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |  |
+| 2 | C1, C2 |  | 2 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA | MURATA;MURATA;TDK | 0.1µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 50V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO |  |
+| 3 | C3, C4 |  | 2 | GRM21BR71H105KA12; CL21B105KBFNNNE; C2012X7R1H105K085AC; UMK212B7105KG | MURATA;SAMSUNG ELECTRONICS;TDK;TAIYO YUDEN | 1µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1µF; 50V; TOL = 10%; TG=-55°C TO +125°C; TC = X7R |  |
+| 4 | J1, J2 |  | 2 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 5 | J3, J4 |  | 2 | 5-146128-6 | TE CONNECTIVITY | 5-146128-6 | CONNECTOR; MALE; SMT; BREAKAWAY; STRAIGHT; 8PINS |  |
+| 6 | J5, J6 |  | 2 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |  |
+| 7 | R1-R8 |  | 8 | CRCW040220R0FK | VISHAY DALE | 20 | RESISTOR; 0402; 20 OHM; 1%; 100PPM; 0.063W; THICK FILM |  |
+| 8 | SU1-SU4 |  | 4 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |  |
+| 9 | TP1_GNDA, TP1_GNDB, TP2_GNDA, TP2_GNDB |  | 4 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 10 | TP_VDDA, TP_VDDB |  | 2 | 5013 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |  |
+| 11 | U1 |  | 1 | MAX2244X | MAXIM | MAX2244X | EVKIT PART-IC; MAX2244X SERIES; PACKAGE DRAWING NUMBER: 21-0042; PACKAGE LAND PATTERN: 90-0107; PACKAGE CODE: W16MS+12; WSOIC16 |  |
+| 12 | PCB |  | 1 | MAX2244XW | MAXIM | PCB | PCB:MAX2244XW |  |
+| 13 | MTH1-MTH4 | DNI | 4 | 1902B | GENERIC PART | N/A | STANDOFF; FEMALE-THREADED; HEX;4- 40IN; 3/8IN; NYLON |  |
+| 14 | MTH1-MTH4 | DNI | 4 | P440.375 | GENERIC PART | N/A | MACHINE SCREW; SLOTTED; PAN;4-40IN; 3/8IN; NYLON |  |
+| 15 | RA1-RA4, RB1- RB4 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 RESISTOR |  |
+| 16 | CA1-CA4, CB1- CB4 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |  |
+| TOTAL |  |  | 50 |  |  |  |  |  |
 
 │
 
@@ -287,9 +287,9 @@ MAX22444-MAX22446 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

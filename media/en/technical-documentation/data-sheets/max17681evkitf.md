@@ -70,12 +70,12 @@ The  iso-buck  is  a  synchronous-buck-converter-based topology,  useful  for  g
 
 ## Table 1. Enable Control (EN/UVLO) (J1) Jumper Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                      | VOUT                    |
-|------------------|--------------------------------------------------|-------------------------|
-| J1               |                                                  |                         |
-| 1-2              | Connected to V IN                                | Always Enabled          |
-| 2-3              | Connected to GND                                 | Always Disabled         |
-| Open*            | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15.5V |
+| SHUNT POSITION | EN/UVLO PIN | VOUT |
+| - | - | - |
+| J1 |  |  |
+| 1-2 | Connected to V IN | Always Enabled |
+| 2-3 | Connected to GND | Always Disabled |
+| Open* | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15.5V |
 
 *Default position.
 
@@ -97,11 +97,11 @@ The  iso-buck  is  a  synchronous-buck-converter-based topology,  useful  for  g
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE           |
-|------------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Wurth Electronik | www.we-online.com |
-| Murata Americas  | www.murata.com    |
-| Panasonic Corp.  | www.panasonic.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17681 when contacting these component suppliers.
 
@@ -109,9 +109,9 @@ Note: Indicate that you are using the MAX17681 when contacting these component s
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
-| MAX17681EVKITF# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX17681EVKITF# | EVKIT |
 
 #Denotes RoHS compliant.
 
@@ -121,14 +121,14 @@ Note: Indicate that you are using the MAX17681 when contacting these component s
 
 ## MAX17681 EV Kit Bill of Materials
 
-| Manufacturer Partnumber-4   |                                             | TAIYO YUDEN EMK107B7105KA                                                           |                                                          |                                             |                                              |                                                 |                                         |                                                             |                                                                        |                                    |                                                                                                         |                              |                                                          |                                                                                 |                                    |                                                  |                         |
-|-----------------------------|---------------------------------------------|-------------------------------------------------------------------------------------|----------------------------------------------------------|---------------------------------------------|----------------------------------------------|-------------------------------------------------|-----------------------------------------|-------------------------------------------------------------|------------------------------------------------------------------------|------------------------------------|---------------------------------------------------------------------------------------------------------|------------------------------|----------------------------------------------------------|---------------------------------------------------------------------------------|------------------------------------|--------------------------------------------------|-------------------------|
-| Manufacturer Partnumber-3   | Murata GRM31MR71H105KA88                    | TDK C1608X7R1C105K                                                                  |                                                          |                                             |                                              |                                                 |                                         |                                                             |                                                                        |                                    |                                                                                                         |                              |                                                          |                                                                                 |                                    |                                                  |                         |
-| Manufacturer Partnumber-2   | KEMET C1206C105K5RAC                        | KEMET C0603C105K4RAC                                                                | KEMET C0402C823K4RAC                                     | KEMET C0402C821K5RAC                        |                                              | KEMET C0402C103K5RAC                            |                                         | TAIYO YUDEN UMK316B7225K                                    |                                                                        |                                    |                                                                                                         |                              |                                                          |                                                                                 |                                    |                                                  |                         |
-| Manufacturer Partnumber-1   | Murata GRM31CR71H105KA61                    | Murata GRM188R71C105KA12                                                            | Murata GRM155R71E333KA88 Murata GRM155R71C823K           | Murata GRM155R71H821K                       | Murata GRM31CR71C106KAC7                     | Murata GRM155R71H103KA88                        | Panasonic EEEFK1H220P                   | (1206) Murata GRM31CR71H225KA88                             | AVX 1206SC102KAT Diode Inc. DFLS2100-7                                 | SULLINS ELECTRONICS CORP PEC03SAAN | VISHAY DALE CRCW04023M01FK VISHAY DALE CRCW0402261KFK VISHAY DALE CRCW0402110KFK PANASONIC ERJ-2RKF1052 | PANASONIC ERJ2RKF3741        | PANASONIC ERJ-2GEJ104X                                   | VISHAY DALE CRCW040222R0FK PANASONIC ERJ-2RKF9092X VISHAY DALE CRCW040210K0JN   | WURTH ELECTRONICS INC. 750342860   | MAX17681ATB+                                     | Diode Inc. TL431BW5     |
-| Description                 | 1 1µF±10%, 50V,X7R Ceramic capacitor (1206) | 1µF±10% 16V X7R Ceramic capacitor (0603) 1 0.033UFnF±10%,25V, X7R ceramic capacitor | (0402) 1 0.082UFnF±10%,16V, X7R ceramic capacitor (0402) | 1 820pF±5%,50V,X7R ceramic capacitor (0402) | 1 10uF±10%,16V, X7R ceramic capacitor (1206) | 1 0.01uF±10%, 50V, X7R ceramic capacitor (0402) | 1 22uF, 20%, 50V, ALUMINUM ELECTROLYTIC | CAPACITOR 6.60*6.60mm, 2.2uF±10%,50V, X7R ceramic capacitor | 1 1000pF±10%, 1500V, X7R ceramic capacitor (1206) 200V/1A, PowerDI®123 | 1 3-pin headers                    | 1 3.01M Ohm±1% resistor (0402) 1 261K Ohm±1% resistor (0402) 1 110K Ohm±1% resistor (0402)              | 1 10.5kΩ ±1% resistor (0402) | 1 3.74kΩ ±1% resistor (0402) 1 100kΩ ±5% resistor (0402) | 1 22Ω ±1% resistor (0402) 1 90.9kΩ ±1% resistor (0402) 10kΩ ±1% resistor (0402) | 1 EP10, 8-pin SMT, 80µH,1.2A,2.4:1 | 1 MAX17681 TDFN10 3*2mm Iso buck DC-DC converter | 1 Shunt regulator SOT25 |
-| Qty                         |                                             | 1                                                                                   |                                                          |                                             |                                              |                                                 |                                         | 1                                                           | 1                                                                      |                                    | R3                                                                                                      |                              | R6                                                       | 1                                                                               |                                    |                                                  |                         |
-| SNO Designation             | 1 C1                                        | 2 C2 3                                                                              | C3 4 C4                                                  | 5 C5                                        | 6 C6                                         | 7 C7                                            | 8 C8                                    | 9 C9                                                        | 10 C10 11 D1                                                           | 12 J1                              | 13 R1 14 R2 15                                                                                          | 16 R4 17                     | R5 18                                                    | 20 R8 21 R9 22 R10                                                              | 23 T1                              | 24 U1                                            | 25 U2                   |
+| Manufacturer Partnumber-4 |  | TAIYO YUDEN EMK107B7105KA |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Manufacturer Partnumber-3 | Murata GRM31MR71H105KA88 | TDK C1608X7R1C105K |  |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
+| Manufacturer Partnumber-2 | KEMET C1206C105K5RAC | KEMET C0603C105K4RAC | KEMET C0402C823K4RAC | KEMET C0402C821K5RAC |  | KEMET C0402C103K5RAC |  | TAIYO YUDEN UMK316B7225K |  |  |  |  |  |  |  |  |  |
+| Manufacturer Partnumber-1 | Murata GRM31CR71H105KA61 | Murata GRM188R71C105KA12 | Murata GRM155R71E333KA88 Murata GRM155R71C823K | Murata GRM155R71H821K | Murata GRM31CR71C106KAC7 | Murata GRM155R71H103KA88 | Panasonic EEEFK1H220P | (1206) Murata GRM31CR71H225KA88 | AVX 1206SC102KAT Diode Inc. DFLS2100-7 | SULLINS ELECTRONICS CORP PEC03SAAN | VISHAY DALE CRCW04023M01FK VISHAY DALE CRCW0402261KFK VISHAY DALE CRCW0402110KFK PANASONIC ERJ-2RKF1052 | PANASONIC ERJ2RKF3741 | PANASONIC ERJ-2GEJ104X | VISHAY DALE CRCW040222R0FK PANASONIC ERJ-2RKF9092X VISHAY DALE CRCW040210K0JN | WURTH ELECTRONICS INC. 750342860 | MAX17681ATB+ | Diode Inc. TL431BW5 |
+| Description | 1 1µF±10%, 50V,X7R Ceramic capacitor (1206) | 1µF±10% 16V X7R Ceramic capacitor (0603) 1 0.033UFnF±10%,25V, X7R ceramic capacitor | (0402) 1 0.082UFnF±10%,16V, X7R ceramic capacitor (0402) | 1 820pF±5%,50V,X7R ceramic capacitor (0402) | 1 10uF±10%,16V, X7R ceramic capacitor (1206) | 1 0.01uF±10%, 50V, X7R ceramic capacitor (0402) | 1 22uF, 20%, 50V, ALUMINUM ELECTROLYTIC | CAPACITOR 6.60*6.60mm, 2.2uF±10%,50V, X7R ceramic capacitor | 1 1000pF±10%, 1500V, X7R ceramic capacitor (1206) 200V/1A, PowerDI®123 | 1 3-pin headers | 1 3.01M Ohm±1% resistor (0402) 1 261K Ohm±1% resistor (0402) 1 110K Ohm±1% resistor (0402) | 1 10.5kΩ ±1% resistor (0402) | 1 3.74kΩ ±1% resistor (0402) 1 100kΩ ±5% resistor (0402) | 1 22Ω ±1% resistor (0402) 1 90.9kΩ ±1% resistor (0402) 10kΩ ±1% resistor (0402) | 1 EP10, 8-pin SMT, 80µH,1.2A,2.4:1 | 1 MAX17681 TDFN10 3*2mm Iso buck DC-DC converter | 1 Shunt regulator SOT25 |
+| Qty |  | 1 |  |  |  |  |  | 1 | 1 |  | R3 |  | R6 | 1 |  |  |  |
+| SNO Designation | 1 C1 | 2 C2 3 | C3 4 C4 | 5 C5 | 6 C6 | 7 C7 | 8 C8 | 9 C9 | 10 C10 11 D1 | 12 J1 | 13 R1 14 R2 15 | 16 R4 17 | R5 18 | 20 R8 21 R9 22 R10 | 23 T1 | 24 U1 | 25 U2 |
 
 ## Evaluates: MAX17681 for Isolated +24V Output Configuration
 
@@ -162,11 +162,11 @@ MAX17681 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                  | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 3/16            | Initial release                                                                                                              | -               |
-|                 1 | 4/16            | Updated General Description, Test Procedure, Detailed Description, and Enable Con- trol (J1) sections, and Bill of Materials | 1-2             |
-|                 2 | 5/18            | Updated title and the Bill of Materials                                                                                      | 1-9             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
+| 1 | 4/16 | Updated General Description, Test Procedure, Detailed Description, and Enable Con- trol (J1) sections, and Bill of Materials | 1-2 |
+| 2 | 5/18 | Updated title and the Bill of Materials | 1-9 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

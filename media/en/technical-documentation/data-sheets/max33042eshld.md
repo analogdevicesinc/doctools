@@ -77,121 +77,121 @@ The MAX33042E shield has a microSD card socket for easy use in OBD applications.
 
 Table 1. Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                     |
-|----------|------------------|-----------------------------------------------------------------|
-| JU1      | -                | See Table 2                                                     |
-| JU5      | 1-2              | Connects TVS diode (optional, not populated) to CANH            |
-| JU5      | Open*            | Disconnects TVS diode (optional, not populated) from CANH       |
-| JU6      | 1-2              | Connects TVS diode (optional, not populated) to CANL            |
-| JU6      | Open*            | Disconnects TVS diode (optional, not populated) to CANL         |
-| JU7, JU8 | 1-2              | Connects 120Ω between CANH and CANL                             |
-| JU7, JU8 | 2-3*             | Connects 60Ω between CANH and CANL                              |
-| JU7, JU8 | Open             | No load is connected between CANH and CANL                      |
-| JU9      | 1-2*             | Connects SHDN to D7 of P2                                       |
-| JU9      | Open             | Disconnects SHDN from D7 of P2                                  |
-| JU10     | 1-2*             | Connects STBY to D6 of P2                                       |
-| JU10     | Open             | Disconnects STBY from D6 of P2                                  |
-| JU11     | 1-2              | VDD is shorted to 5 V supply                                    |
-| JU11     | 2-3*             | VDD is shorted to VDD_EXT supply                                |
-| JU11     | Open             | VDD is open                                                     |
-| JU12     | 1-2*             | Connects STBY to ground                                         |
-| JU12     | 1-3              | Connects STBY to a 39.2kΩ resistor to ground                    |
-| JU12     | 1-4              | Connects STBY to U2's OUTB1 pin used for Arduino/Mbed interface |
-| JU12     | Open             | Internal pullup for standby mode                                |
-| JU20     | 1-2*             | Connects VDD pin of U1 to VDD supply rail                       |
-| JU20     | Open             | Disconnects VDD pin of U1 to VDD supply rail                    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | - | See Table 2 |
+| JU5 | 1-2 | Connects TVS diode (optional, not populated) to CANH |
+| JU5 | Open* | Disconnects TVS diode (optional, not populated) from CANH |
+| JU6 | 1-2 | Connects TVS diode (optional, not populated) to CANL |
+| JU6 | Open* | Disconnects TVS diode (optional, not populated) to CANL |
+| JU7, JU8 | 1-2 | Connects 120Ω between CANH and CANL |
+| JU7, JU8 | 2-3* | Connects 60Ω between CANH and CANL |
+| JU7, JU8 | Open | No load is connected between CANH and CANL |
+| JU9 | 1-2* | Connects SHDN to D7 of P2 |
+| JU9 | Open | Disconnects SHDN from D7 of P2 |
+| JU10 | 1-2* | Connects STBY to D6 of P2 |
+| JU10 | Open | Disconnects STBY from D6 of P2 |
+| JU11 | 1-2 | VDD is shorted to 5 V supply |
+| JU11 | 2-3* | VDD is shorted to VDD_EXT supply |
+| JU11 | Open | VDD is open |
+| JU12 | 1-2* | Connects STBY to ground |
+| JU12 | 1-3 | Connects STBY to a 39.2kΩ resistor to ground |
+| JU12 | 1-4 | Connects STBY to U2's OUTB1 pin used for Arduino/Mbed interface |
+| JU12 | Open | Internal pullup for standby mode |
+| JU20 | 1-2* | Connects VDD pin of U1 to VDD supply rail |
+| JU20 | Open | Disconnects VDD pin of U1 to VDD supply rail |
 
 *Default jumper state .
 
 ## Table 2. TXD and RXD Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION         |
-|----------|------------------|---------------------|
-| JU1      | 1-2              | Connects TXD to D0  |
-| JU1      | 4-5*             | Connects TXD to D1  |
-| JU1      | 7-8              | Connects TXD to D2  |
-| JU1      | 10-11            | Connects TXD to D3  |
-| JU1      | 13-14            | Connects TXD to D4  |
-| JU1      | 16-17            | Connects TXD to D5  |
-| JU1      | 19-20            | Connects TXD to D6  |
-| JU1      | 22-23            | Connects TXD to D7  |
-| JU1      | 25-26            | Connects TXD to D8  |
-| JU1      | 28-29            | Connects TXD to D9  |
-| JU1      | 31-32            | Connects TXD to D10 |
-| JU1      | 34-35            | Connects TXD to D11 |
-| JU1      | 37-38            | Connects TXD to D12 |
-| JU1      | 40-41            | Connects TXD to D13 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Connects TXD to D0 |
+| JU1 | 4-5* | Connects TXD to D1 |
+| JU1 | 7-8 | Connects TXD to D2 |
+| JU1 | 10-11 | Connects TXD to D3 |
+| JU1 | 13-14 | Connects TXD to D4 |
+| JU1 | 16-17 | Connects TXD to D5 |
+| JU1 | 19-20 | Connects TXD to D6 |
+| JU1 | 22-23 | Connects TXD to D7 |
+| JU1 | 25-26 | Connects TXD to D8 |
+| JU1 | 28-29 | Connects TXD to D9 |
+| JU1 | 31-32 | Connects TXD to D10 |
+| JU1 | 34-35 | Connects TXD to D11 |
+| JU1 | 37-38 | Connects TXD to D12 |
+| JU1 | 40-41 | Connects TXD to D13 |
 
 ## Evaluates: MAX33042E
 
-| 43-44   | Connects TXD to D14   |
-|---------|-----------------------|
-| 46-47   | Connects TXD to D15   |
-| 2-3*    | Connects RXD to D0    |
-| 5-6     | Connects RXD to D1    |
-| 8-9     | Connects RXD to D2    |
-| 11-12   | Connects RXD to D3    |
-| 14-15   | Connects RXD to D4    |
-| 17-18   | Connects RXD to D5    |
-| 20-21   | Connects RXD to D6    |
-| 23-24   | Connects RXD to D7    |
-| 26-27   | Connects RXD to D8    |
-| 29-30   | Connects RXD to D9    |
-| 32-33   | Connects RXD to D10   |
-| 35-36   | Connects RXD to D11   |
-| 38-39   | Connects RXD to D12   |
-| 41-42   | Connects RXD to D13   |
-| 44-45   | Connects RXD to D14   |
-| 47-48   | Connects RXD to D15   |
+| 43-44 | Connects TXD to D14 |
+| - | - |
+| 46-47 | Connects TXD to D15 |
+| 2-3* | Connects RXD to D0 |
+| 5-6 | Connects RXD to D1 |
+| 8-9 | Connects RXD to D2 |
+| 11-12 | Connects RXD to D3 |
+| 14-15 | Connects RXD to D4 |
+| 17-18 | Connects RXD to D5 |
+| 20-21 | Connects RXD to D6 |
+| 23-24 | Connects RXD to D7 |
+| 26-27 | Connects RXD to D8 |
+| 29-30 | Connects RXD to D9 |
+| 32-33 | Connects RXD to D10 |
+| 35-36 | Connects RXD to D11 |
+| 38-39 | Connects RXD to D12 |
+| 41-42 | Connects RXD to D13 |
+| 44-45 | Connects RXD to D14 |
+| 47-48 | Connects RXD to D15 |
 
 *Default jumper state .
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX33042ESHLD# | EV Kit |
 
 #Denotes RoHS compliance.
 
 ## MAX33042E Shield Bill of Materials
 
-| REF DES                          |   QTY | MFG PART #                                                                                                    | VALUE                   | DESCRIPTION                                                                                                             |
-|----------------------------------|-------|---------------------------------------------------------------------------------------------------------------|-------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| C1-C3                            |     3 | C0402C104J4RAC; GCM155R71C104JA55                                                                             | 0.1UF                   | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                       |
-| C4                               |     1 | C0402X7R160-103JNP; X7R0402CTT; 0402YC103JAT2A                                                                | 0.01UF                  | CAPACITOR; SMT; 0402; CERAMIC; 0.01uF; 16V; 5%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX.                           |
-| C6                               |     1 | C0402C101J5GAC;NMC0402NPO1 01J;CC0402JRNPO9BN101;GRM1 555C1H101JA01;C1005C0G1H101 J050BA;CGA2B2C0G1H101J050BA | 100PF                   | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                               |
-| C7, C8                           |     2 | GRM21BR61A106KE19; ECJ- FB1A106;CL21A106KPCLQNC; GRM219R61A106KE44                                            | 10UF                    | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R                        |
-| CANH, CANL, RXD, SHDN, STBY, TXD |     6 | 5012                                                                                                          | N/A                     | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| IOREF, VDD_EXT                   |     2 | 5010                                                                                                          | N/A                     | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                   |
-| J3                               |     1 | 502570-0893;5025700893                                                                                        | 502570-0893; 5025700893 | CONNECTOR; FEMALE; SMT; MICROSD CARD CONNECTOR; RIGHT ANGLE; 10PINS                                                     |
-| J7                               |     1 | 182-009-113R531                                                                                               | 182-009-113R531         | CONNECTOR; MALE; THROUGH HOLE; D-SUBMINIATURE CONNECTOR; RIGHT ANGLE; 9PINS                                             |
-| J13                              |     1 | OSTTA024163                                                                                                   | OSTTA024163             | CONNECTOR; FEMALE; THROUGH HOLE; 5.08MM TERM BLOCK CONNECTOR; STRAIGHT; 2PINS; -30 DEGC TO +105 DEGC                    |
-| JU1                              |     1 | TSW-116-07-T-T                                                                                                | TSW-116-07-T-T          | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS                                                 |
-| JU5, JU6, JU9, JU10, JU20        |     5 | PBC02SAAN                                                                                                     | PBC02SAAN               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                               |
-| JU7, JU8                         |     2 | PBC03SAAN                                                                                                     | PBC03SAAN               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC                                        |
-| JU11                             |     1 | PCC03SAAN                                                                                                     | PCC03SAAN               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                |
-| JU12                             |     1 | TSW-104-07-L-S                                                                                                | TSW-104-07-L-S          | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS                                       |
+| REF DES | QTY | MFG PART # | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| C1-C3 | 3 | C0402C104J4RAC; GCM155R71C104JA55 | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C4 | 1 | C0402X7R160-103JNP; X7R0402CTT; 0402YC103JAT2A | 0.01UF | CAPACITOR; SMT; 0402; CERAMIC; 0.01uF; 16V; 5%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX. |
+| C6 | 1 | C0402C101J5GAC;NMC0402NPO1 01J;CC0402JRNPO9BN101;GRM1 555C1H101JA01;C1005C0G1H101 J050BA;CGA2B2C0G1H101J050BA | 100PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| C7, C8 | 2 | GRM21BR61A106KE19; ECJ- FB1A106;CL21A106KPCLQNC; GRM219R61A106KE44 | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| CANH, CANL, RXD, SHDN, STBY, TXD | 6 | 5012 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| IOREF, VDD_EXT | 2 | 5010 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| J3 | 1 | 502570-0893;5025700893 | 502570-0893; 5025700893 | CONNECTOR; FEMALE; SMT; MICROSD CARD CONNECTOR; RIGHT ANGLE; 10PINS |
+| J7 | 1 | 182-009-113R531 | 182-009-113R531 | CONNECTOR; MALE; THROUGH HOLE; D-SUBMINIATURE CONNECTOR; RIGHT ANGLE; 9PINS |
+| J13 | 1 | OSTTA024163 | OSTTA024163 | CONNECTOR; FEMALE; THROUGH HOLE; 5.08MM TERM BLOCK CONNECTOR; STRAIGHT; 2PINS; -30 DEGC TO +105 DEGC |
+| JU1 | 1 | TSW-116-07-T-T | TSW-116-07-T-T | CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; STRAIGHT; 48PINS |
+| JU5, JU6, JU9, JU10, JU20 | 5 | PBC02SAAN | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| JU7, JU8 | 2 | PBC03SAAN | PBC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC |
+| JU11 | 1 | PCC03SAAN | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| JU12 | 1 | TSW-104-07-L-S | TSW-104-07-L-S | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS |
 
 ## Evaluates: MAX33042E
 
-| P1               |   1 | SSQ-110-24-G-S                                         | SSQ-110-24-G-S   | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 10PINS ;                                                                                                                                         |
-|------------------|-----|--------------------------------------------------------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| P2, P4           |   2 | SSQ-108-24-G-S                                         | SSQ-108-24-G-S   | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 8PINS ;                                                                                                                                          |
-| P3               |   1 | SSQ-106-24-G-S                                         | SSQ-106-24-G-S   | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 6PINS ;                                                                                                                                          |
-| R2, R3           |   2 | CRCW060360R4FK                                         | 60.4             | RESISTOR; 0603; 60.4 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                                              |
-| R4               |   1 | CRCW121060R4FKEAHP                                     | 60.4             | RES; SMT (1210); 60.4R; 1%; +/- 100PPM/DEGK; 0.75W                                                                                                                                                                   |
-| R5               |   1 | CRCW040226K1FK                                         | 26.1K            | RESISTOR; 0402; 26.1K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                                                                                                            |
-| R6, R8, R10, R12 |   4 | CRCW04021K80FK; RC0402FR-071K8L                        | 1.8K             | RESISTOR, 0402, 1.8K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                                                                                            |
-| R7, R9, R11, R13 |   4 | CRCW04023K30FK                                         | 3.3K             | RESISTOR, 0402, 3.3K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                                                                                            |
-| R14-R17          |   4 | RC1608J000CS;CR0603-J/- 000ELF;RC0603JR-070RL          | 0                | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                                                                                                                 |
-| TP8, TP9         |   2 | 5011                                                   | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                                              |
-| U1               |   1 | MAX33042EAKA+                                          | MAX33042EAKA+    | EVKIT PART - IC; MAX33042EAKA+; +5V; 5MBPS CAN TRANSCEIVER WITH +/-40V FAULT PROTECTION; +/-25VCMR; AND +/- 40KV ESD; PACKAGE OUTLINE DRAWING: 21-0078; PACKAGE CODE: K8CN+2; LAND PATTERN DRAWING: 90-0176; SOT23-8 |
-| U2               |   1 | MAX14931FASE+                                          | MAX14931FASE+    | IC; DISO; 3/1 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL ISOLATOR; NSOIC16 150MIL                                                                                                                              |
-| PCB              |   1 | MAX33042ESHIELD                                        | PCB              | PCB:MAX33042ESHIELD                                                                                                                                                                                                  |
-| C5               |   0 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55 | 0.047UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC                                                                                                                                 |
-| D1, D2           |   0 | SM15T30CA                                              | 25.6V            | DIODE; TVS; SMC (DO-214AB); VRM=25.6V; IPP=36A                                                                                                                                                                       |
-| R1               |   0 | N/A                                                    | OPEN             | RESISTOR; 0402; OPEN; FORMFACTOR                                                                                                                                                                                     |
+| P1 | 1 | SSQ-110-24-G-S | SSQ-110-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 10PINS ; |
+| - | - | - | - | - |
+| P2, P4 | 2 | SSQ-108-24-G-S | SSQ-108-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 8PINS ; |
+| P3 | 1 | SSQ-106-24-G-S | SSQ-106-24-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 6PINS ; |
+| R2, R3 | 2 | CRCW060360R4FK | 60.4 | RESISTOR; 0603; 60.4 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| R4 | 1 | CRCW121060R4FKEAHP | 60.4 | RES; SMT (1210); 60.4R; 1%; +/- 100PPM/DEGK; 0.75W |
+| R5 | 1 | CRCW040226K1FK | 26.1K | RESISTOR; 0402; 26.1K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R6, R8, R10, R12 | 4 | CRCW04021K80FK; RC0402FR-071K8L | 1.8K | RESISTOR, 0402, 1.8K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R7, R9, R11, R13 | 4 | CRCW04023K30FK | 3.3K | RESISTOR, 0402, 3.3K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R14-R17 | 4 | RC1608J000CS;CR0603-J/- 000ELF;RC0603JR-070RL | 0 | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |
+| TP8, TP9 | 2 | 5011 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| U1 | 1 | MAX33042EAKA+ | MAX33042EAKA+ | EVKIT PART - IC; MAX33042EAKA+; +5V; 5MBPS CAN TRANSCEIVER WITH +/-40V FAULT PROTECTION; +/-25VCMR; AND +/- 40KV ESD; PACKAGE OUTLINE DRAWING: 21-0078; PACKAGE CODE: K8CN+2; LAND PATTERN DRAWING: 90-0176; SOT23-8 |
+| U2 | 1 | MAX14931FASE+ | MAX14931FASE+ | IC; DISO; 3/1 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL ISOLATOR; NSOIC16 150MIL |
+| PCB | 1 | MAX33042ESHIELD | PCB | PCB:MAX33042ESHIELD |
+| C5 | 0 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55 | 0.047UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.047UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC |
+| D1, D2 | 0 | SM15T30CA | 25.6V | DIODE; TVS; SMC (DO-214AB); VRM=25.6V; IPP=36A |
+| R1 | 0 | N/A | OPEN | RESISTOR; 0402; OPEN; FORMFACTOR |
 
 ## MAX33042E Shield Schematic
 
@@ -215,9 +215,9 @@ MAX33042E Shield PCB Layouts-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/20 | Initial release | - |
 
 Mbed is a trademark of Arm Limited (and its subsidiaries) in the US and elsewhere. Arduino is a registered trademark of Arduino, LLC.
 

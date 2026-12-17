@@ -91,10 +91,10 @@ The  module  includes  an  open-drain RESET output  to monitor output voltage. R
 
 ## Table 1. Mode Configuration (J1)
 
-| POSITION      | MODE PIN         | MAXM17900 OPERATION   |
-|---------------|------------------|-----------------------|
-| 1-2           | Connected to GND | PWM mode              |
-| Not Installed | Open             | PFM mode              |
+| POSITION | MODE PIN | MAXM17900 OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | PWM mode |
+| Not Installed | Open | PFM mode |
 
 ## EV Kit Performance Report
 
@@ -206,35 +206,35 @@ COUPLED)
 
 ## MAXM17900 EV Kit Bill of Materials
 
-| S NO DESIGNATION   | QTY DESCRIPTION                                                                                      | MANUFACTURER PARTNUMBER - 1             | MANUFACTURER PARTNUMBER - 1                |
-|--------------------|------------------------------------------------------------------------------------------------------|-----------------------------------------|--------------------------------------------|
-| 1 C1               | 1 CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK C2012X7R1H225K                      |                                            |
-| 2 C2               | 1 CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +105 DEGC; TC=X6S          | MURATA GRM21BC81C106KA73                |                                            |
-| 3 C5               | 1 CAPACITOR; SMT (CASE_D); ALUMINUM- ELECTROLYTIC; 22UF; 50V; TOL=20%; TG=-40 DEGC TO +85 DEGC; AUTO | PANASONIC EEE-1HA220WAP                 |                                            |
-| 4 C7, C11          | 2 CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R         | TDK CGA2B3X7R1H104K;C1005X7R1H104K050BB | MURATA GRM155R71H104KE14;GCM155R71H104KE02 |
-| 8 R1               | 1 RESISTOR; 0402; 261K OHM; 1%; 100PPM; 0.063W; METAL FILM                                           | VISHAY DALE CRCW0402261KFK              |                                            |
-| 9 R2               | 1 RESISTOR; 0402; 49.9K; 1%; 100PPM; 0.0625W; THICK FILM                                             | VISHAY DALE CRCW040249K9FK              | YAGEO 9C04021A4992FLHF3                    |
-| 10 R3              | 1 RESISTOR; 0402; 69.8K OHM; 1%; 100PPM; 0.10W; THICK FILM                                           | PANASONIC ERJ-2RKF6982X                 |                                            |
-| 11 R4              | 1 RESISTOR; 0402; 3.01M OHM; 1%; 100PPM; 0.063W; METAL FILM                                          | VISHAY DALE CRCW04023M01FK              |                                            |
-| 12 R5              | 1 RESISTOR; 0402; 422K OHM; 1%; 100PPM; 0.063W; METAL FILM                                           | VISHAY DALE CRCW0402422KFK              |                                            |
-| 13 R7              | 1 RESISTOR; 0402; 100K OHM; 1%; 100PPM; 0.10W; THICK FILM                                            | PANASONIC ERJ-2RKF1003X                 |                                            |
-| 16 U1              | 1 EVKIT PART-IC; PACKAGE. CODE: M102A3+1                                                             | MAXM17900AMB+                           |                                            |
-| 18 C4              | 0 PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR                                                           | N/A                                     | N/A                                        |
-| 19 C3              | 0 PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                           | N/A                                     | N/A                                        |
+| S NO DESIGNATION | QTY DESCRIPTION | MANUFACTURER PARTNUMBER - 1 | MANUFACTURER PARTNUMBER - 1 |
+| - | - | - | - |
+| 1 C1 | 1 CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK C2012X7R1H225K |  |
+| 2 C2 | 1 CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +105 DEGC; TC=X6S | MURATA GRM21BC81C106KA73 |  |
+| 3 C5 | 1 CAPACITOR; SMT (CASE_D); ALUMINUM- ELECTROLYTIC; 22UF; 50V; TOL=20%; TG=-40 DEGC TO +85 DEGC; AUTO | PANASONIC EEE-1HA220WAP |  |
+| 4 C7, C11 | 2 CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK CGA2B3X7R1H104K;C1005X7R1H104K050BB | MURATA GRM155R71H104KE14;GCM155R71H104KE02 |
+| 8 R1 | 1 RESISTOR; 0402; 261K OHM; 1%; 100PPM; 0.063W; METAL FILM | VISHAY DALE CRCW0402261KFK |  |
+| 9 R2 | 1 RESISTOR; 0402; 49.9K; 1%; 100PPM; 0.0625W; THICK FILM | VISHAY DALE CRCW040249K9FK | YAGEO 9C04021A4992FLHF3 |
+| 10 R3 | 1 RESISTOR; 0402; 69.8K OHM; 1%; 100PPM; 0.10W; THICK FILM | PANASONIC ERJ-2RKF6982X |  |
+| 11 R4 | 1 RESISTOR; 0402; 3.01M OHM; 1%; 100PPM; 0.063W; METAL FILM | VISHAY DALE CRCW04023M01FK |  |
+| 12 R5 | 1 RESISTOR; 0402; 422K OHM; 1%; 100PPM; 0.063W; METAL FILM | VISHAY DALE CRCW0402422KFK |  |
+| 13 R7 | 1 RESISTOR; 0402; 100K OHM; 1%; 100PPM; 0.10W; THICK FILM | PANASONIC ERJ-2RKF1003X |  |
+| 16 U1 | 1 EVKIT PART-IC; PACKAGE. CODE: M102A3+1 | MAXM17900AMB+ |  |
+| 18 C4 | 0 PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR | N/A | N/A |
+| 19 C3 | 0 PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR | N/A | N/A |
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17900EVKIT# | EV KIT |
 
 #Denotes RoHS compliant.
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Murata Americas | www.murata.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
 
 Evaluates: MAXM17900
@@ -295,11 +295,11 @@ MAXM17900 EV Kit PCB-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 9/17            | Initial release                                                                                                                                                                                                                             | -               |
-|                 1 | 8/18            | Updated the General Description, Features, Quick Start , and Detailed Description sections; added the Mode Selection (MODE) section and Table 1; replaced EV Kit Performance Report charts, Bill of Materials, Schematic , and PCB Layout . | 1-6             |
-|               1.1 |                 | Corrected 24V and overbar typos                                                                                                                                                                                                             | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/17 | Initial release | - |
+| 1 | 8/18 | Updated the General Description, Features, Quick Start , and Detailed Description sections; added the Mode Selection (MODE) section and Table 1; replaced EV Kit Performance Report charts, Bill of Materials, Schematic , and PCB Layout . | 1-6 |
+| 1.1 |  | Corrected 24V and overbar typos | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

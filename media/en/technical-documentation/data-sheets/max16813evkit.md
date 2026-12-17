@@ -11,13 +11,13 @@ The MAX16813 EV kit can also be used to evaluate the MAX16813B with simple IC re
 
 ## Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                          |
-|-----------------|-------|----------------------------------------------------------------------|
-| C1, C23         |     2 | 4.7µF ±10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K  |
-| C2              |     1 | 47µF, 50V electrolytic capacitor (6.3mm x 7.7mm Case) SANYO 50CE47KX |
-| C3, C4, C7, C12 |     4 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K    |
-| C5              |     1 | 33µF, 50V electrolytic capacitor (6.3mm x 7.7mm Case) SANYO 50CE33KX |
-| C6              |     0 | Not installed, electrolytic capacitor (6.3mm x 7.7mm Case)           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C23 | 2 | 4.7µF ±10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475K |
+| C2 | 1 | 47µF, 50V electrolytic capacitor (6.3mm x 7.7mm Case) SANYO 50CE47KX |
+| C3, C4, C7, C12 | 4 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K |
+| C5 | 1 | 33µF, 50V electrolytic capacitor (6.3mm x 7.7mm Case) SANYO 50CE33KX |
+| C6 | 0 | Not installed, electrolytic capacitor (6.3mm x 7.7mm Case) |
 
 Evaluates: MAX16813/MAX16813B
 
@@ -35,13 +35,13 @@ Evaluates: MAX16813/MAX16813B
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C8, C13-C16   |     0 | Not installed, ceramic capacitors (0603)                             |
-| C9, C11       |     2 | 1000pF ±5%, 25V C0G ceramic capacitors (0603) Murata GRM1885C1E102J  |
-| C10           |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K |
-| C17           |     1 | 47pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J     |
-| C18-C21       |     4 | 2200pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H222J  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8, C13-C16 | 0 | Not installed, ceramic capacitors (0603) |
+| C9, C11 | 2 | 1000pF ±5%, 25V C0G ceramic capacitors (0603) Murata GRM1885C1E102J |
+| C10 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K |
+| C17 | 1 | 47pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J |
+| C18-C21 | 4 | 2200pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H222J |
 
 <!-- image -->
 
@@ -49,49 +49,49 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                |
-|-----------------|-------|----------------------------------------------------------------------------|
-| C22             |     1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K       |
-| D1, D3          |     2 | 60V 1A Schottky diodes (SMB) Diodes Inc. B160B-13-F                        |
-| D2              |     1 | 75V, 250mA high-speed diode (SOT23) Central Semi CMPD914E (Top Mark: C5DE) |
-| D4              |     1 | 18V zener diode (DO-214AC) Vishay BZG03C18TR                               |
-| FB1             |     1 | 0Ω resistor (1210)                                                         |
-| JU3-JU11        |     9 | 2-pin headers                                                              |
-| JU2             |     1 | 3-pin header                                                               |
-| L1              |     1 | 10µH ±20%, 3A inductor Coilcraft MSS1048-103ML                             |
-| L2              |     1 | 22µH ±20%, 5A inductor Coilcraft MSS1260-223Ml                             |
-| OVP, PGATE, VCC |     3 | Miniature red PC test points                                               |
-| Q1              |     1 | 40V, 200mA pnp transistor (3 SOT23) Diodes Inc. MMBT3906-7-F               |
-| Q2              |     1 | 60V, 55A p-channel MOSFET (D2PAK) Vishay SUM55P06-19L-E3                   |
-| Q3              |     1 | 40V, 9A n-channel MOSFET (8 SO) International Rectifier IRF7469            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C22 | 1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K |
+| D1, D3 | 2 | 60V 1A Schottky diodes (SMB) Diodes Inc. B160B-13-F |
+| D2 | 1 | 75V, 250mA high-speed diode (SOT23) Central Semi CMPD914E (Top Mark: C5DE) |
+| D4 | 1 | 18V zener diode (DO-214AC) Vishay BZG03C18TR |
+| FB1 | 1 | 0Ω resistor (1210) |
+| JU3-JU11 | 9 | 2-pin headers |
+| JU2 | 1 | 3-pin header |
+| L1 | 1 | 10µH ±20%, 3A inductor Coilcraft MSS1048-103ML |
+| L2 | 1 | 22µH ±20%, 5A inductor Coilcraft MSS1260-223Ml |
+| OVP, PGATE, VCC | 3 | Miniature red PC test points |
+| Q1 | 1 | 40V, 200mA pnp transistor (3 SOT23) Diodes Inc. MMBT3906-7-F |
+| Q2 | 1 | 60V, 55A p-channel MOSFET (D2PAK) Vishay SUM55P06-19L-E3 |
+| Q3 | 1 | 40V, 9A n-channel MOSFET (8 SO) International Rectifier IRF7469 |
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| R1            |     1 | 10kΩ ±5% resistor (0603)                                               |
-| R2            |     1 | 1MΩ ±5% resistor (0603)                                                |
-| R3            |     1 | 22Ω ±5% resistor (0805)                                                |
-| R4            |     1 | 0.1Ω ±1%, 0.5W resistor (2010) IRC LRC-LRF2010LF-01-R100-F             |
-| R5            |     1 | 2.4kΩ ±1% resistor (0805)                                              |
-| R6            |     1 | 261kΩ 1% resistor (0805)                                               |
-| R7            |     1 | 10kΩ ±1% resistor (0805)                                               |
-| R8, R9        |     2 | 10kΩ ±5% resistors (0805)                                              |
-| R10           |     1 | 30.1kΩ ±1% resistor (0805)                                             |
-| R11           |     1 | 20kΩ ±1% resistor (0805)                                               |
-| R12           |     1 | 200Ω ±1% resistor (0603)                                               |
-| R13           |     1 | 21kΩ ±1% resistor (0603)                                               |
-| R14, R15      |     2 | 15kΩ ±1% resistors (0805)                                              |
-| R16           |     1 | 30.1kΩ ±1% resistor (0805)                                             |
-| R17           |     0 | Not installed, resistor (0603)                                         |
-| R18           |     1 | 1kΩ ±5% resistor (0805)                                                |
-| R19           |     1 | 1.4kΩ ±1% resistor (0805)                                              |
-| R20           |     0 | Not installed, resistor                                                |
-| R21           |     1 | 0.1Ω ±1, 0.5W current-sense resistor (1206) IRC LRC-LR1206LF-01-R100-F |
-| SGND          |     1 | Miniature black PC test point                                          |
-| U1            |     1 | 4-channel HB LED driver controller (20 TQFN-EP*) Maxim MAX16813ATP/V+  |
-| -             |     7 | Shunts                                                                 |
-| -             |     1 | PCB: MAX16813 EVKIT                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 10kΩ ±5% resistor (0603) |
+| R2 | 1 | 1MΩ ±5% resistor (0603) |
+| R3 | 1 | 22Ω ±5% resistor (0805) |
+| R4 | 1 | 0.1Ω ±1%, 0.5W resistor (2010) IRC LRC-LRF2010LF-01-R100-F |
+| R5 | 1 | 2.4kΩ ±1% resistor (0805) |
+| R6 | 1 | 261kΩ 1% resistor (0805) |
+| R7 | 1 | 10kΩ ±1% resistor (0805) |
+| R8, R9 | 2 | 10kΩ ±5% resistors (0805) |
+| R10 | 1 | 30.1kΩ ±1% resistor (0805) |
+| R11 | 1 | 20kΩ ±1% resistor (0805) |
+| R12 | 1 | 200Ω ±1% resistor (0603) |
+| R13 | 1 | 21kΩ ±1% resistor (0603) |
+| R14, R15 | 2 | 15kΩ ±1% resistors (0805) |
+| R16 | 1 | 30.1kΩ ±1% resistor (0805) |
+| R17 | 0 | Not installed, resistor (0603) |
+| R18 | 1 | 1kΩ ±5% resistor (0805) |
+| R19 | 1 | 1.4kΩ ±1% resistor (0805) |
+| R20 | 0 | Not installed, resistor |
+| R21 | 1 | 0.1Ω ±1, 0.5W current-sense resistor (1206) IRC LRC-LR1206LF-01-R100-F |
+| SGND | 1 | Miniature black PC test point |
+| U1 | 1 | 4-channel HB LED driver controller (20 TQFN-EP*) Maxim MAX16813ATP/V+ |
+| - | 7 | Shunts |
+| - | 1 | PCB: MAX16813 EVKIT |
 
 │
 
@@ -165,20 +165,20 @@ where I LED  is the desired HB LED current in amps and R15
 
 ## Table 1. Enable (JU2)
 
-| SHUNT POSITION                                            | EN PIN                              | EV KIT OPERATION            |
-|-----------------------------------------------------------|-------------------------------------|-----------------------------|
-| 1-2*                                                      | Connected to IN                     | Enabled                     |
-| 2-3 (ENABLE test pad shorted to SGND)                     | Connected to SGND                   | Disabled                    |
+| SHUNT POSITION | EN PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2* | Connected to IN | Enabled |
+| 2-3 (ENABLE test pad shorted to SGND) | Connected to SGND | Disabled |
 | 2-3 (ENABLE test pad connected to an external controller) | Connected to an external controller | External controller enabled |
 
 *Default position.
 
 ## Table 2. HB LED Current (JU3)
 
-| SHUNT POSITION   | SETI PIN                 |   HB LED CURRENT-SINK LIMITS (mA) |
-|------------------|--------------------------|-----------------------------------|
-| Not installed    | Connected to R15         |                               100 |
-| Installed*       | Connected to R15 and R16 |                               150 |
+| SHUNT POSITION | SETI PIN | HB LED CURRENT-SINK LIMITS (mA) |
+| - | - | - |
+| Not installed | Connected to R15 | 100 |
+| Installed* | Connected to R15 and R16 | 150 |
 
 *Default position.
 
@@ -222,16 +222,16 @@ The VOUT PCB pad can also be shorted to PGND at any time during normal operation
 
 ## Table 3. Disabling Channel 1-Channel 4 (JU4-JU7)
 
-| OUT_   | JUMPER   | SHUNT POSITION   | CHANNEL OPERATION                                                  |
-|--------|----------|------------------|--------------------------------------------------------------------|
-| OUT1   | JU4      | Not installed    | Channel 1 operational, connect an HB LED string* to VOUT and OUT1. |
-| OUT1   | JU4      | Installed        | Channel 1 OUT1 not used.                                           |
-| OUT2   | JU5      | Not installed    | Channel 2 operational, connect an HB LED string* to VOUT and OUT2. |
-| OUT2   | JU5      | Installed        | Channel 2 OUT2 not used.                                           |
-| OUT3   | JU6      | Not installed    | Channel 3 operational, connect an HB LED string* to VOUT and OUT3. |
-| OUT3   | JU6      | Installed        | Channel 3 OUT3 not used.                                           |
-| OUT4   | JU7      | Not installed    | Channel 4 operational, connect an HB LED string* to VOUT and OUT4. |
-| OUT4   | JU7      | Installed        | Channel 4 OUT4 not used.                                           |
+| OUT_ | JUMPER | SHUNT POSITION | CHANNEL OPERATION |
+| - | - | - | - |
+| OUT1 | JU4 | Not installed | Channel 1 operational, connect an HB LED string* to VOUT and OUT1. |
+| OUT1 | JU4 | Installed | Channel 1 OUT1 not used. |
+| OUT2 | JU5 | Not installed | Channel 2 operational, connect an HB LED string* to VOUT and OUT2. |
+| OUT2 | JU5 | Installed | Channel 2 OUT2 not used. |
+| OUT3 | JU6 | Not installed | Channel 3 operational, connect an HB LED string* to VOUT and OUT3. |
+| OUT3 | JU6 | Installed | Channel 3 OUT3 not used. |
+| OUT4 | JU7 | Not installed | Channel 4 operational, connect an HB LED string* to VOUT and OUT4. |
+| OUT4 | JU7 | Installed | Channel 4 OUT4 not used. |
 
 │
 
@@ -261,18 +261,18 @@ Figure 6. MAX16813 EV Kit PCB Layout-VCC and PGND Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16813EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------|-----------------|
-|                 0 | 8/13            | Initial release                                                            | -               |
-|                 1 | 12/17           | Added MAX16813B as a new part that can be evaluated by the MAX16813 EV kit | 1-10            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/13 | Initial release | - |
+| 1 | 12/17 | Added MAX16813B as a new part that can be evaluated by the MAX16813 EV kit | 1-10 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

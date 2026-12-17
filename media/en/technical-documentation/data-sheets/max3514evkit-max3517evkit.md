@@ -11,20 +11,20 @@ Access to the device input and output is provided through 50 Ω SMA connectors.
 
 Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                   |
-|-----------------------------|-------|---------------------------------------------------------------|
-| C1, C6                      |     2 | Leave site open                                               |
-| C2, C5, C8, C9, C11         |     5 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM39X7R104K016A  |
-| C3, C4                      |     2 | 1000pF ±10% ceramic capacitors (0603) Murata GRM39X7R102K050A |
-| C7                          |     1 | 10µF ±10%, 16V min tantalum capacitor AVX TAJC106K016         |
-| R1                          |     1 | 49.9 Ω ±1% resistor (0603)                                    |
-| R2, R3, R4, R6-R13, R16-R19 |    15 | Leave site open                                               |
-| R5                          |     1 | 43.2 Ω ±1% resistor (0805)                                    |
-| R14, R15                    |     2 | 100k Ω ±5% resistors (0603)                                   |
-| R21                         |     1 | 86.6 Ω ±1% resistor (0805)                                    |
-| L1                          |     1 | 0 Ω resistor (0805)                                           |
-| B3-B6                       |     4 | Murata BLM21A601RPT                                           |
-| T1                          |     1 | Transformer 1 to 1 Macom ECT1-1T                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | Leave site open |
+| C2, C5, C8, C9, C11 | 5 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM39X7R104K016A |
+| C3, C4 | 2 | 1000pF ±10% ceramic capacitors (0603) Murata GRM39X7R102K050A |
+| C7 | 1 | 10µF ±10%, 16V min tantalum capacitor AVX TAJC106K016 |
+| R1 | 1 | 49.9 Ω ±1% resistor (0603) |
+| R2, R3, R4, R6-R13, R16-R19 | 15 | Leave site open |
+| R5 | 1 | 43.2 Ω ±1% resistor (0805) |
+| R14, R15 | 2 | 100k Ω ±5% resistors (0603) |
+| R21 | 1 | 86.6 Ω ±1% resistor (0805) |
+| L1 | 1 | 0 Ω resistor (0805) |
+| B3-B6 | 4 | Murata BLM21A601RPT |
+| T1 | 1 | Transformer 1 to 1 Macom ECT1-1T |
 
 ## Features
 
@@ -38,27 +38,27 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TEMP RANGE         | IC PACKAGE   |
-|---------------|--------------------|--------------|
-| MAX3514 EVKIT | -40 ° C to +85 ° C | 20 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3514 EVKIT | -40 ° C to +85 ° C | 20 QSOP |
 | MAX3516 EVKIT | -40 ° C to +85 ° C | 20 TSSOP-EP* |
-| MAX3517 EVKIT | -40 ° C to +85 ° C | 20 QSOP      |
+| MAX3517 EVKIT | -40 ° C to +85 ° C | 20 QSOP |
 
 ## Component List-MAX3514
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| T2            |     1 | Transformer 2 to 1 voltage ratio, type B5F Toko 348PT-1087             |
-| U1            |     1 | MAX3514EEP 20-pin QSOP                                                 |
-| J1            |     1 | SMA connector (PC mount) Johnson 142-0701-201 or Digi-Key J502-ND      |
-| J2            |     1 | DB25 connector, right angle - female Digi-Key A2102-ND or AMP 745783-4 |
-| JU1-JU7       |     7 | 1 ✕ 3 pin headers (0.1in centers) Digi-Key S1012-36-ND                 |
-| JU1-JU7       |     7 | Shunts, Digi-Key S9000-ND                                              |
-| IN1, IN2      |     2 | Test points, Digi-Key 5000K-ND                                         |
-| None          |     1 | MAX3514/MAX3517 EV kit circuit board, Rev. 2                           |
-| None          |     1 | MAX3514/MAX3516/MAX3517 software disk                                  |
-| None          |     1 | MAX3514/MAX3516/MAX3517 data sheet                                     |
-| None          |     1 | MAX3514/MAX3516/MAX3517 EV kit data sheet                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| T2 | 1 | Transformer 2 to 1 voltage ratio, type B5F Toko 348PT-1087 |
+| U1 | 1 | MAX3514EEP 20-pin QSOP |
+| J1 | 1 | SMA connector (PC mount) Johnson 142-0701-201 or Digi-Key J502-ND |
+| J2 | 1 | DB25 connector, right angle - female Digi-Key A2102-ND or AMP 745783-4 |
+| JU1-JU7 | 7 | 1 ✕ 3 pin headers (0.1in centers) Digi-Key S1012-36-ND |
+| JU1-JU7 | 7 | Shunts, Digi-Key S9000-ND |
+| IN1, IN2 | 2 | Test points, Digi-Key 5000K-ND |
+| None | 1 | MAX3514/MAX3517 EV kit circuit board, Rev. 2 |
+| None | 1 | MAX3514/MAX3516/MAX3517 software disk |
+| None | 1 | MAX3514/MAX3516/MAX3517 data sheet |
+| None | 1 | MAX3514/MAX3516/MAX3517 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -70,60 +70,60 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List-MAX3516
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                                                                              |
-|---------------------------------------|-------|--------------------------------------------------------------------------------------------------------------------------|
-| C1, C4, C6, C8, C9                    |     5 | 0.1 µ F ± 10% ceramic capacitors (0805) Murata GRM40X7R104K016A                                                          |
-| C2, C3                                |     2 | 1000pF ± 10% ceramic capacitors (0805) Murata GRM40102K050A                                                              |
-| C5, C10                               |     2 | Open                                                                                                                     |
-| C7                                    |     1 | 10 µ F tantalum capacitor ± 10%, 16V min AVX TAJC106K016                                                                 |
-| R1                                    |     1 | 49.9 Ω ± 1% resistor (0402)                                                                                              |
-| R2, R3, R4, R6-R13, R16-R19, R22, R23 |    17 | Open                                                                                                                     |
-| R5                                    |     1 | 43.2 Ω ± 1% resistor (0805)                                                                                              |
-| R14, R15                              |     2 | 100k Ω ± 5% resistors (0805)                                                                                             |
-| R21                                   |     1 | 86.6 Ω ± 1% resistor (0805)                                                                                              |
-| B1, B2                                |     2 | 0 Ω resistors (0805)                                                                                                     |
-| B3-B6                                 |     4 | BLM21A601RPT Murata                                                                                                      |
-| T1                                    |     1 | 1-to-1 transformer Macom ETC1-1T                                                                                         |
-| T2                                    |     1 | 4-to-1 transformer type B5F TOKO 458PT-1087                                                                              |
-| U1                                    |     1 | MAX3516EUP, 20-pin TSSOP-EP                                                                                              |
-| J2                                    |     1 | DB25 connector, right angle, female Digi-Key A2102-ND                                                                    |
-| J1, J3                                |     2 | SMA connectors (edge mount) EFJohnson 142-0701-801 Digi-Key J502-ND Note: Cut center pin to approximately 1/16in length. |
-| JU1-JU7                               |     7 | 1 x 3 pin headers (0.1in centers) Digi-Key S1012-36-ND                                                                   |
-| JU1-JU7                               |     7 | Shunts Digi-Key S9000-ND                                                                                                 |
-| IN1, IN2                              |     2 | Test points Digi-Key 5000K-ND                                                                                            |
-| None                                  |     1 | MAX3516 EV kit circuit board, Rev A                                                                                      |
-| None                                  |     1 | MAX3514 software disk                                                                                                    |
-| None                                  |     1 | MAX3516 data sheet                                                                                                       |
-| None                                  |     1 | MAX3516 EV kit data sheet                                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C6, C8, C9 | 5 | 0.1 µ F ± 10% ceramic capacitors (0805) Murata GRM40X7R104K016A |
+| C2, C3 | 2 | 1000pF ± 10% ceramic capacitors (0805) Murata GRM40102K050A |
+| C5, C10 | 2 | Open |
+| C7 | 1 | 10 µ F tantalum capacitor ± 10%, 16V min AVX TAJC106K016 |
+| R1 | 1 | 49.9 Ω ± 1% resistor (0402) |
+| R2, R3, R4, R6-R13, R16-R19, R22, R23 | 17 | Open |
+| R5 | 1 | 43.2 Ω ± 1% resistor (0805) |
+| R14, R15 | 2 | 100k Ω ± 5% resistors (0805) |
+| R21 | 1 | 86.6 Ω ± 1% resistor (0805) |
+| B1, B2 | 2 | 0 Ω resistors (0805) |
+| B3-B6 | 4 | BLM21A601RPT Murata |
+| T1 | 1 | 1-to-1 transformer Macom ETC1-1T |
+| T2 | 1 | 4-to-1 transformer type B5F TOKO 458PT-1087 |
+| U1 | 1 | MAX3516EUP, 20-pin TSSOP-EP |
+| J2 | 1 | DB25 connector, right angle, female Digi-Key A2102-ND |
+| J1, J3 | 2 | SMA connectors (edge mount) EFJohnson 142-0701-801 Digi-Key J502-ND Note: Cut center pin to approximately 1/16in length. |
+| JU1-JU7 | 7 | 1 x 3 pin headers (0.1in centers) Digi-Key S1012-36-ND |
+| JU1-JU7 | 7 | Shunts Digi-Key S9000-ND |
+| IN1, IN2 | 2 | Test points Digi-Key 5000K-ND |
+| None | 1 | MAX3516 EV kit circuit board, Rev A |
+| None | 1 | MAX3514 software disk |
+| None | 1 | MAX3516 data sheet |
+| None | 1 | MAX3516 EV kit data sheet |
 
 ## Component List-MAX3517
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                             |
-|------------------------------|-------|-------------------------------------------------------------------------|
-| C1, C6                       |     2 | Leave site open                                                         |
-| C2, C5, C8, C9, C11          |     5 | 0.1µF ±10% ceramic caps (0603) Murata GRM39X7R104K016A                  |
-| C3, C4                       |     2 | 1000pF ±10% ceramic caps (0603) Murata GRM39X7R102K050A                 |
-| C7                           |     1 | 10µF ±10%, 16V min tantalum cap AVX TAJC106K016                         |
-| R1                           |     1 | 49.9 Ω ±1% resistor (0603)                                              |
-| R2, R3, R4, R6-R13, R18, R19 |    13 | Leave site open                                                         |
-| R5                           |     1 | 43.2 Ω ±1% resistor (0805)                                              |
-| R14, R15                     |     2 | 100k Ω ±5% resistors (0603)                                             |
-| R16, R17                     |     2 | 300 Ω ±5% resistors (0603)                                              |
-| R21                          |     1 | 86.6 Ω ±1% resistor (0805)                                              |
-| L1                           |     1 | 0 Ω resistor (0805)                                                     |
-| B3-B6                        |     4 | Murata BLM21A601RPT                                                     |
-| T1                           |     1 | Transformer 1 to 1 Macom ECT1-1T                                        |
-| T2                           |     1 | Transformer 2 to 1 voltage ratio, type B5F, Toko 348PT-1087             |
-| U1                           |     1 | MAX3517EEP 20-pin QSOP                                                  |
-| J1, J3                       |     2 | SMA connectors (PC mount) Johnson 142-0701-201 or Digi-Key J502-ND      |
-| J2                           |     1 | DB25 connector, right angle - female, Digi-Key A2102-ND or AMP 745783-4 |
-| JU1-JU7                      |     7 | 1 ✕ 3 pin headers (0.1in centers) Digi-Key S1012-36-ND                  |
-| JU1-JU7                      |     7 | Shunts, Digi-Key S9000-ND                                               |
-| IN1, IN2                     |     2 | Test points, Digi-Key 5000K-ND                                          |
-| None                         |     1 | MAX3514/MAX3517 EV kit circuit board, Rev. 2                            |
-| None                         |     1 | MAX3514/MAX3516/MAX3517 software disk                                   |
-| None                         |     1 | MAX3514/MAX3516/MAX3517 data sheet                                      |
-| None                         |     1 | MAX3514/MAX3516/MAX3517 EV kit data sheet                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | Leave site open |
+| C2, C5, C8, C9, C11 | 5 | 0.1µF ±10% ceramic caps (0603) Murata GRM39X7R104K016A |
+| C3, C4 | 2 | 1000pF ±10% ceramic caps (0603) Murata GRM39X7R102K050A |
+| C7 | 1 | 10µF ±10%, 16V min tantalum cap AVX TAJC106K016 |
+| R1 | 1 | 49.9 Ω ±1% resistor (0603) |
+| R2, R3, R4, R6-R13, R18, R19 | 13 | Leave site open |
+| R5 | 1 | 43.2 Ω ±1% resistor (0805) |
+| R14, R15 | 2 | 100k Ω ±5% resistors (0603) |
+| R16, R17 | 2 | 300 Ω ±5% resistors (0603) |
+| R21 | 1 | 86.6 Ω ±1% resistor (0805) |
+| L1 | 1 | 0 Ω resistor (0805) |
+| B3-B6 | 4 | Murata BLM21A601RPT |
+| T1 | 1 | Transformer 1 to 1 Macom ECT1-1T |
+| T2 | 1 | Transformer 2 to 1 voltage ratio, type B5F, Toko 348PT-1087 |
+| U1 | 1 | MAX3517EEP 20-pin QSOP |
+| J1, J3 | 2 | SMA connectors (PC mount) Johnson 142-0701-201 or Digi-Key J502-ND |
+| J2 | 1 | DB25 connector, right angle - female, Digi-Key A2102-ND or AMP 745783-4 |
+| JU1-JU7 | 7 | 1 ✕ 3 pin headers (0.1in centers) Digi-Key S1012-36-ND |
+| JU1-JU7 | 7 | Shunts, Digi-Key S9000-ND |
+| IN1, IN2 | 2 | Test points, Digi-Key 5000K-ND |
+| None | 1 | MAX3514/MAX3517 EV kit circuit board, Rev. 2 |
+| None | 1 | MAX3514/MAX3516/MAX3517 software disk |
+| None | 1 | MAX3514/MAX3516/MAX3517 data sheet |
+| None | 1 | MAX3514/MAX3516/MAX3517 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -131,15 +131,15 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Table 1. Jumper Setting Functions
 
-| JUMPER   | FUNCTION                             | SHORT PIN1 TO PIN2    | SHORT PIN2 TO PIN3         |
-|----------|--------------------------------------|-----------------------|----------------------------|
-| JU1      | Set the method of control of SHDN    | PC port control       | Manual control through JU2 |
-| JU2      | Set the manual control state of SHDN | Logic 1 state (V CC ) | Logic 0 state (GND)        |
-| JU3      | Set the method of control of TXEN    | PC port control       | Manual control through JU4 |
-| JU4      | Set the manual control state of TXEN | Logic 1 state (V CC ) | Logic 0 state (GND)        |
-| JU5      | CS input                             | PC port control       | N/A                        |
-| JU6      | SDA input                            | PC port control       | N/A                        |
-| JU7      | SCLK input                           | PC port control       | N/A                        |
+| JUMPER | FUNCTION | SHORT PIN1 TO PIN2 | SHORT PIN2 TO PIN3 |
+| - | - | - | - |
+| JU1 | Set the method of control of SHDN | PC port control | Manual control through JU2 |
+| JU2 | Set the manual control state of SHDN | Logic 1 state (V CC ) | Logic 0 state (GND) |
+| JU3 | Set the method of control of TXEN | PC port control | Manual control through JU4 |
+| JU4 | Set the manual control state of TXEN | Logic 1 state (V CC ) | Logic 0 state (GND) |
+| JU5 | CS input | PC port control | N/A |
+| JU6 | SDA input | PC port control | N/A |
+| JU7 | SCLK input | PC port control | N/A |
 
 ## Quick Start
 
@@ -171,12 +171,12 @@ Note: The input transformer is supplied to allow differential input drive from a
 
 ## Table 2. MAX3514/MAX3616/MAX3517 EV Kit Software
 
-| FILENAME     | DESCRIPTION                       |
-|--------------|-----------------------------------|
-| Max3514.txt  | 'Read Me' text file               |
-| Max3514.exe  | Windows executable                |
-| Max3510.dll  | DLL file for printer port control |
-| Msvbvm50.dll | DLL file                          |
+| FILENAME | DESCRIPTION |
+| - | - |
+| Max3514.txt | 'Read Me' text file |
+| Max3514.exe | Windows executable |
+| Max3510.dll | DLL file for printer port control |
+| Msvbvm50.dll | DLL file |
 
 pins labeled +5V and GND on the circuit board. Connect a 50 Ω signal source to INPUT (preset the signal source for -13dBm (+34dBmV across a 50 Ω load)), and terminate OUTPUT with a spectrum analyzer or network analyzer having a 50 Ω input impedance. If using a signal source with a source impedance other than 50 Ω ,  or  if  a  different  input  impedance is required, be sure to replace resistor R1 with the appropriate value resistor.
 
@@ -325,12 +325,12 @@ The MAX3514/MAX3516/MAX3517 evaluation board can serve as a guide for your board
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| M/A-COM    | 978-442-5000 | 978-442-4178 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| TOKO       | 847-297-0076 | 847-297-7864 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| M/A-COM | 978-442-5000 | 978-442-4178 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| TOKO | 847-297-0076 | 847-297-7864 |
 
 The output circuit that connects OUT+ and OUT- (pins 15 and 16) to the output transformer (T2) should be as symmetrical as possible to reduce second-order distortion. In addition, the capacitance of this path should be kept low to minimize gain rolloff at high frequencies.
 

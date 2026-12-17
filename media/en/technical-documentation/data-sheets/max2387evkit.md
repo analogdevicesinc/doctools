@@ -9,18 +9,18 @@ The MAX2387/MAX2388/MAX2389 evaluation kits (EV kits)  simplify  evaluation of t
 
 The MAX2387/MAX2388/MAX2389 are assembled with an associated IC and incorporate input- and outputmatching components optimized for RF frequencies from 2.11GHz to 2.17GHz and an IF frequency of 190MHz.
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                   |
-|-------------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1, C18, C19, C22       |     4 | 6800pF ±10%, 10V ceramic capacitors (0402) Murata GRM36X7R682K025                             |
-| C2, C27                 |     2 | 0.8pF ± 0.1pF, 50V ceramic capacitors (0402) Murata GRM36COG0R8B050                           |
-| C3, C5                  |     2 | 82pF ±5%, 10V ceramic capacitors (0402) Murata GRM36COG820J050                                |
-| C4                      |     1 | 0.068µF ±10%, 10V ceramic capacitor (0402) Murata GRM36X5R683K010                             |
-| C6, C7, C8, C17         |     0 | Not installed                                                                                 |
-| C11                     |     1 | 0.5pF ±0.1pF, 50V ceramic capacitor (0402) Murata GRM36COG0R5B050                             |
-| C12, C13, C24, C25, C26 |     5 | 0.01µF ±10%, 16V ceramic capacitors (0402) Murata GRM36X7R103K016 or Taiyo Yuden EMK105B103KW |
-| C14, C15                |     2 | 39pF ±5%, 50V ceramic capacitors (0402) Murata GRM36COG390J050                                |
-| C16, C23                |     2 | 22pF ±5%, 050 ceramic capacitors (0402) Murata GRM36COG220J050 or Taiyo Yuden UMK105CH220JW   |
-| C20                     |     1 | 0.01µF ±10%, 16V ceramic capacitor (0603) Murata GRM39X7R103K016                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C18, C19, C22 | 4 | 6800pF ±10%, 10V ceramic capacitors (0402) Murata GRM36X7R682K025 |
+| C2, C27 | 2 | 0.8pF ± 0.1pF, 50V ceramic capacitors (0402) Murata GRM36COG0R8B050 |
+| C3, C5 | 2 | 82pF ±5%, 10V ceramic capacitors (0402) Murata GRM36COG820J050 |
+| C4 | 1 | 0.068µF ±10%, 10V ceramic capacitor (0402) Murata GRM36X5R683K010 |
+| C6, C7, C8, C17 | 0 | Not installed |
+| C11 | 1 | 0.5pF ±0.1pF, 50V ceramic capacitor (0402) Murata GRM36COG0R5B050 |
+| C12, C13, C24, C25, C26 | 5 | 0.01µF ±10%, 16V ceramic capacitors (0402) Murata GRM36X7R103K016 or Taiyo Yuden EMK105B103KW |
+| C14, C15 | 2 | 39pF ±5%, 50V ceramic capacitors (0402) Murata GRM36COG390J050 |
+| C16, C23 | 2 | 22pF ±5%, 050 ceramic capacitors (0402) Murata GRM36COG220J050 or Taiyo Yuden UMK105CH220JW |
+| C20 | 1 | 0.01µF ±10%, 16V ceramic capacitor (0603) Murata GRM39X7R103K016 |
 
 ## Features
 
@@ -31,31 +31,31 @@ The MAX2387/MAX2388/MAX2389 are assembled with an associated IC and incorporate 
 
 ## Ordering Information
 
-| PART          | TEMP RANGE     | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2387 EVKIT | -40°C to +85°C | 12 QFN       |
-| MAX2388 EVKIT | -40°C to +85°C | 12 QFN       |
-| MAX2389 EVKIT | -40°C to +85°C | 12 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2387 EVKIT | -40°C to +85°C | 12 QFN |
+| MAX2388 EVKIT | -40°C to +85°C | 12 QFN |
+| MAX2389 EVKIT | -40°C to +85°C | 12 QFN |
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                               |
-|---------------------------------|-------|---------------------------------------------------------------------------|
-| C21                             |     1 | 10µF ±20%, 10V tantalum capacitor (B case) AVX TAJB106M010R               |
-| L1, L4                          |     2 | 2.2nH ±10% inductors (0402) Coilcraft 0402CS-2N2XKBG                      |
-| L2, L3                          |     2 | 27nH ±5% inductors (0603) Coilcraft 0603CS-27NXJBC                        |
-| C9, L5, L6                      |     3 | 0 Ω resistors (0402)                                                      |
-| L7                              |     1 | 5.6nH ±5% inductor (0402) Coilcraft 0402CS-5N6XJBG                        |
-| R1                              |     1 | 20 Ω ±5% resistor (0402)                                                  |
-| R2, R3                          |     2 | 10k Ω ±5% resistors (0402)                                                |
-| R4                              |     1 | 10k Ω ±1% resistor (0402)                                                 |
-| R5                              |     1 | 24k Ω ±1% resistor (0402)                                                 |
-| T1                              |     1 | Balun transformer (B4F type) Toko 617DB-1018                              |
-| T2                              |     1 | Balun transformer Murata LDB15C201A2400                                   |
-| LNA_IN, LNA_OUT, LO, MIX_IN, IF |     5 | SMA connectors (PC-edge mount) EFJohnson 142-0701-801 or Digi-Key J502-ND |
-| JU1, JU2                        |     2 | 3-pin headers Digi-Key S1012-36-ND or equivalent                          |
-| None                            |     2 | Shunts for JU1-JU12 Digi-Key S9000-ND or equivalent                       |
-| VCC, GND                        |     2 | Test points Mouser 151-203 or equivalent                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C21 | 1 | 10µF ±20%, 10V tantalum capacitor (B case) AVX TAJB106M010R |
+| L1, L4 | 2 | 2.2nH ±10% inductors (0402) Coilcraft 0402CS-2N2XKBG |
+| L2, L3 | 2 | 27nH ±5% inductors (0603) Coilcraft 0603CS-27NXJBC |
+| C9, L5, L6 | 3 | 0 Ω resistors (0402) |
+| L7 | 1 | 5.6nH ±5% inductor (0402) Coilcraft 0402CS-5N6XJBG |
+| R1 | 1 | 20 Ω ±5% resistor (0402) |
+| R2, R3 | 2 | 10k Ω ±5% resistors (0402) |
+| R4 | 1 | 10k Ω ±1% resistor (0402) |
+| R5 | 1 | 24k Ω ±1% resistor (0402) |
+| T1 | 1 | Balun transformer (B4F type) Toko 617DB-1018 |
+| T2 | 1 | Balun transformer Murata LDB15C201A2400 |
+| LNA_IN, LNA_OUT, LO, MIX_IN, IF | 5 | SMA connectors (PC-edge mount) EFJohnson 142-0701-801 or Digi-Key J502-ND |
+| JU1, JU2 | 2 | 3-pin headers Digi-Key S1012-36-ND or equivalent |
+| None | 2 | Shunts for JU1-JU12 Digi-Key S9000-ND or equivalent |
+| VCC, GND | 2 | Test points Mouser 151-203 or equivalent |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,12 +67,12 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 847-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 770-436-1300 | 770-436-3030 |
-| Toko       | 708-297-0070 | 708-699-1194 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 847-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 770-436-1300 | 770-436-3030 |
+| Toko | 708-297-0070 | 708-699-1194 |
 
 Note: Please indicate that you are using the MAX2387/ MAX2388/MAX2389 when contacting these component suppliers.
 
@@ -99,13 +99,13 @@ This section provides a step-by-step guide to operating the  EV  kits  and  test
 
 ## Table 1. Test Equipment
 
-| EQUIPMENT            | DESCRIPTION                                                                                                          |
-|----------------------|----------------------------------------------------------------------------------------------------------------------|
-| RF Signal Generators | Capable of delivering at least 0dBm of output power up to 2.5GHz (HP 8648C or equivalent)                            |
+| EQUIPMENT | DESCRIPTION |
+| - | - |
+| RF Signal Generators | Capable of delivering at least 0dBm of output power up to 2.5GHz (HP 8648C or equivalent) |
 | RF Spectrum Analyzer | Capable of covering the operating frequency range of the devices as well as a few harmonics (HP 8561E or equivalent) |
-| Power Supply         | Capable of up to 40mA at +2.7V to +3.3V                                                                              |
-| Ammeter              | To measure supply current (optional)                                                                                 |
-| Network Analyzer     | To measure small-signal return loss and gain (optional, HP 8753D or equivalent)                                      |
+| Power Supply | Capable of up to 40mA at +2.7V to +3.3V |
+| Ammeter | To measure supply current (optional) |
+| Network Analyzer | To measure small-signal return loss and gain (optional, HP 8753D or equivalent) |
 
 - 7) Activate the RF generator's output. A 2.14GHz signal shown on the spectrum analyzer display should indicate a magnitude of approximately -15dBm in highgain mode. In low-gain mode the magnitude should read approximately -46.5dBm for the MAX2387 and -33dBm for the MAX2388/MAX2389. Be sure to account for cable losses (between 0.5dB and 2dB) and circuit board losses (approximately 0.5dB) when computing gain and noise figure.
 - 8) (Optional) Another method for determining gain is by using a network analyzer. This has the advantage of displaying gain over a swept frequency band, in addition to displaying input and output return loss. Refer to the network analyzer manufacturer's user manual for setup details.

@@ -64,19 +64,19 @@ where A V is the gain and I LOAD  is the current load applied to the device. Nor
 
 ## MAX40010 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                     | DNI/DNP   |   QTY | MFG PART #                                                                            | MANUFACTURER                  | VALUE         | DESCRIPTION                                                                                                             | COMMENTS   |
-|--------|-----------------------------|-----------|-------|---------------------------------------------------------------------------------------|-------------------------------|---------------|-------------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | C1                          | -         |     1 | C0603C104K4RAC; GCM188R71C104KA37; C1608X7R1C104K; GRM188R71C104K; C0603X7R160-104KNE | KEMET/MURATA/TDK/ VENKEL LTD. | 0.1UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                             |            |
-|      2 | C2                          | -         |     1 | GRM21BR71C475KA73                                                                     | MURATA                        | 4.7UF         | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R            |            |
-|      3 | GND, TP1-TP4                | -         |     5 | 5011                                                                                  | KEYSTONE                      | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|      4 | R1                          | -         |     1 | LVK12R050DE                                                                           | OHMITE MFG CO.                | 0.05          | RESISTOR; 1206; 0.05 OHM; 0.5%; 50PPM; 0.5W; METAL FILM                                                                 |            |
-|      5 | RS+, RS-                    | -         |     2 | 5000                                                                                  | KEYSTONE                      | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |            |
-|      6 | U1                          | -         |     1 | MAX40010TAUT+                                                                         | MAXIM                         | MAX40010TAUT+ | EVKIT PART-IC; MAX40010TAUT+; PACKAGE OUTLINE: 21-0058; PACKAGE CODE: U6SN-1; SOT6                                      |            |
-|      7 | VDD, VOUT, VSENSE+, VSENSE- | -         |     4 | 5010                                                                                  | KEYSTONE                      | N/A           | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                      |            |
-|      8 | C3, C4, C7                  | DNP       |     0 | C1206C102K1RAC                                                                        | KEMET                         | 1000PF        | CAPACITOR; SMT (1206); CERAMIC CHIP; 1000PF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                            |            |
-|      9 | C9                          | DNP       |     0 | C0603C181K5GAC                                                                        | KEMET                         | 180PF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 180PF; 50V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+/                    |            |
-|     10 | R3, R4, R7                  | DNP       |     0 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00                                            | VISHAY DALE/ROHM /PANASONIC   | 0             | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                    |            |
-|     11 | PCB                         | -         |     1 | MAX40010                                                                              | MAXIM                         | PCB           | PCB Board:MAX40010 EVALUATION KIT                                                                                       |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | C0603C104K4RAC; GCM188R71C104KA37; C1608X7R1C104K; GRM188R71C104K; C0603X7R160-104KNE | KEMET/MURATA/TDK/ VENKEL LTD. | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |  |
+| 2 | C2 | - | 1 | GRM21BR71C475KA73 | MURATA | 4.7UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | GND, TP1-TP4 | - | 5 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 4 | R1 | - | 1 | LVK12R050DE | OHMITE MFG CO. | 0.05 | RESISTOR; 1206; 0.05 OHM; 0.5%; 50PPM; 0.5W; METAL FILM |  |
+| 5 | RS+, RS- | - | 2 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 6 | U1 | - | 1 | MAX40010TAUT+ | MAXIM | MAX40010TAUT+ | EVKIT PART-IC; MAX40010TAUT+; PACKAGE OUTLINE: 21-0058; PACKAGE CODE: U6SN-1; SOT6 |  |
+| 7 | VDD, VOUT, VSENSE+, VSENSE- | - | 4 | 5010 | KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |  |
+| 8 | C3, C4, C7 | DNP | 0 | C1206C102K1RAC | KEMET | 1000PF | CAPACITOR; SMT (1206); CERAMIC CHIP; 1000PF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 9 | C9 | DNP | 0 | C0603C181K5GAC | KEMET | 180PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 180PF; 50V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+/ |  |
+| 10 | R3, R4, R7 | DNP | 0 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00 | VISHAY DALE/ROHM /PANASONIC | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |  |
+| 11 | PCB | - | 1 | MAX40010 | MAXIM | PCB | PCB Board:MAX40010 EVALUATION KIT |  |
 
 ## Measuring the Load Current
 
@@ -108,8 +108,8 @@ MAX40010 EV Kit-Bottom Silkscreen
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40010EVKIT# | EV Kit |
 
 # RoHS-compliant.
@@ -118,9 +118,9 @@ Evaluates: MAX40010
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/16           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

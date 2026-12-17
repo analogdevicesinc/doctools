@@ -20,36 +20,36 @@ The MAX15053 evaluation kit (EV kit) provides a proven design  to  evaluate  the
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15053EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C8        |     0 | Not installed, ceramic capacitors (1206)                                                  |
-| C2, C7        |     2 | 22 F F Q 20%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J226K TDK C3216X5R0J226M |
-| C3            |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K Murata GRM188R71H102K   |
-| C4            |     1 | 22000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K TDK C1608X7R1H223K  |
-| C5            |     0 | Not installed, ceramic capacitor (0603)                                                   |
-| C6            |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K TDK C1608X7R1H332K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8 | 0 | Not installed, ceramic capacitors (1206) |
+| C2, C7 | 2 | 22 F F Q 20%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J226K TDK C3216X5R0J226M |
+| C3 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K Murata GRM188R71H102K |
+| C4 | 1 | 22000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K TDK C1608X7R1H223K |
+| C5 | 0 | Not installed, ceramic capacitor (0603) |
+| C6 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K TDK C1608X7R1H332K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                           |
-|---------------|-------|-------------------------------------------------------------------------------------------------------|
-| C9            |     1 | 100pF Q 10%, 6.3V X7R ceramic capacitor (0603) TDK C1608X7R1H101K                                     |
-| JU1, JU3      |     2 | 3-pin headers                                                                                         |
-| JU2           |     1 | 2-pin header                                                                                          |
-| L1            |     1 | 1 F H, 9A, 13.1m I inductor (5.2mm x 5.5mm x 3mm) Vishay IHLP2020CZER1R0M11 Vishay IHLP2020CZER1R0M01 |
-| R1            |     1 | 8.06k I Q 1% resistor (0603)                                                                          |
-| R2            |     1 | 4.02k I Q 1% resistor (0603)                                                                          |
-| R3            |     1 | 2.32k I Q 1% resistor (0603)                                                                          |
-| R4            |     1 | 20k I Q 5% resistor (0603)                                                                            |
-| R5            |     1 | 1 I Q 1% resistor (0603)                                                                              |
-| R6            |     1 | 1k I Q 5% resistor (0603)                                                                             |
-| U1            |     1 | 2A step-down regulator (9 WLP) Maxim MAX15053EWL+                                                     |
-| -             |     3 | Shunts                                                                                                |
-| -             |     1 | PCB MAX15053 EVALUATION KIT+                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9 | 1 | 100pF Q 10%, 6.3V X7R ceramic capacitor (0603) TDK C1608X7R1H101K |
+| JU1, JU3 | 2 | 3-pin headers |
+| JU2 | 1 | 2-pin header |
+| L1 | 1 | 1 F H, 9A, 13.1m I inductor (5.2mm x 5.5mm x 3mm) Vishay IHLP2020CZER1R0M11 Vishay IHLP2020CZER1R0M01 |
+| R1 | 1 | 8.06k I Q 1% resistor (0603) |
+| R2 | 1 | 4.02k I Q 1% resistor (0603) |
+| R3 | 1 | 2.32k I Q 1% resistor (0603) |
+| R4 | 1 | 20k I Q 5% resistor (0603) |
+| R5 | 1 | 1 I Q 1% resistor (0603) |
+| R6 | 1 | 1k I Q 5% resistor (0603) |
+| U1 | 1 | 2A step-down regulator (9 WLP) Maxim MAX15053EWL+ |
+| - | 3 | Shunts |
+| - | 1 | PCB MAX15053 EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,11 +57,11 @@ The MAX15053 evaluation kit (EV kit) provides a proven design  to  evaluate  the
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -125,28 +125,28 @@ The  MAX15053  EV  kit  provides  a  proven  design  to evaluate the MAX15053 hi
 
 Table 1. Regulator Enable (EN) Jumper JU1 Description
 
-| SHUNT POSITION   | MAX15053 OUTPUT   |
-|------------------|-------------------|
-| 1-2*             | Enabled           |
-| 2-3              | Disabled          |
+| SHUNT POSITION | MAX15053 OUTPUT |
+| - | - |
+| 1-2* | Enabled |
+| 2-3 | Disabled |
 
 * Default position.
 
 Table 2. Skip-Mode Input (SKIP) Jumper JU2 Description
 
-| SHUNT POSITION   | SKIP PIN        | MODE                |
-|------------------|-----------------|---------------------|
-| Installed        | Connected to EN | Skip-mode operation |
-| Not installed*   | Unconnected     | Forced PWM          |
+| SHUNT POSITION | SKIP PIN | MODE |
+| - | - | - |
+| Installed | Connected to EN | Skip-mode operation |
+| Not installed* | Unconnected | Forced PWM |
 
 * Default position.
 
 Table 3. R4 Pullup Reference Jumper JU3 Description
 
-| SHUNT POSITION   | R4 PULLUP REFERENCE            |
-|------------------|--------------------------------|
-| 1-2              | External user-supplied voltage |
-| 2-3*             | On-board IN supply             |
+| SHUNT POSITION | R4 PULLUP REFERENCE |
+| - | - |
+| 1-2 | External user-supplied voltage |
+| 2-3* | On-board IN supply |
 
 <!-- image -->
 
@@ -206,8 +206,8 @@ Figure 6. MAX15053 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

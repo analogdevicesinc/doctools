@@ -7,36 +7,36 @@ This data sheet provides a list of equipment required to evaluate the device, a 
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE                   |
-|------------|--------------|---------------------------|
-| Coilcraft  | 847-639-6400 | www.coilcraft.com         |
-| Johnson    | 507-833-8822 | www.johnsoncomponents.com |
-| Murata     | 770-436-1300 | www.murata.com            |
-| TOKO       | 800-745-8656 | www.tokoam.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Murata | 770-436-1300 | www.murata.com |
+| TOKO | 800-745-8656 | www.tokoam.com |
 
 Note: When contacting these component suppliers, please specify you are using the MAX2055.
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                         |
-|-----------------------------|-------|---------------------------------------------------------------------|
-| C1, C3-C6, C8, C9, C10, C12 |     9 | 1000pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H102J |
-| C2, C11                     |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J  |
-| C7                          |     1 | Not used                                                            |
-| R1                          |     1 | 1.13k Ω ±1% resistor (0603)                                         |
-| R2-R6                       |     5 | 47k Ω ±5% resistors (0603)                                          |
-| R7                          |     1 | 10 Ω ±5% resistor (0603)                                            |
-| L1, L3                      |     2 | 330nH ±5%, wire-wound inductors (0603) Coilcraft 0603LS-331XJBC     |
-| L2                          |     1 | 100nH ±5%, wire-wound inductor (0603) Coilcraft 0603LS-101XJBC      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C6, C8, C9, C10, C12 | 9 | 1000pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H102J |
+| C2, C11 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J |
+| C7 | 1 | Not used |
+| R1 | 1 | 1.13k Ω ±1% resistor (0603) |
+| R2-R6 | 5 | 47k Ω ±5% resistors (0603) |
+| R7 | 1 | 10 Ω ±5% resistor (0603) |
+| L1, L3 | 2 | 330nH ±5%, wire-wound inductors (0603) Coilcraft 0603LS-331XJBC |
+| L2 | 1 | 100nH ±5%, wire-wound inductor (0603) Coilcraft 0603LS-101XJBC |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| L4, L5        |     2 | 680nH ±5%, wire-wound inductors (1008) Coilcraft 1008CS-681XJBC or TOKO FSLM2520-R68J |
-| J1, J2        |     2 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856          |
-| J3            |     1 | Header 5 x 2 (0.100 spacing for 0.062in thick board) Molex 10-88-1101 or equivalent   |
-| J4, J5, J6    |     0 | Not installed                                                                         |
-| T1, T2        |     2 | MiniCircuit TC1-50-4 transformers                                                     |
-| U1            |     1 | MAX2055EUP-T                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L4, L5 | 2 | 680nH ±5%, wire-wound inductors (1008) Coilcraft 1008CS-681XJBC or TOKO FSLM2520-R68J |
+| J1, J2 | 2 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| J3 | 1 | Header 5 x 2 (0.100 spacing for 0.062in thick board) Molex 10-88-1101 or equivalent |
+| J4, J5, J6 | 0 | Not installed |
+| T1, T2 | 2 | MiniCircuit TC1-50-4 transformers |
+| U1 | 1 | MAX2055EUP-T |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -58,8 +58,8 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | IC PACKAGE   |
-|--------------|--------------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX2055EVKIT | -40 ° C to +85 ° C | 20 TSSOP-EP* |
 
 ## MAX2055 Evaluation Kit
@@ -97,32 +97,32 @@ Connect the header pins for B4-B0 to GND for maximum gain (20dB typ). See Table 
 
 ## Table 1. Attenuation Setting vs. GainControl Bits
 
-|   ATTENUATION (dB) |   B4 (16dB) | B3* (8dB)   |   B2 (4dB) |   B1 (2dB) |   B0 (1dB) |
-|--------------------|-------------|-------------|------------|------------|------------|
-|                  0 |           0 | 0           |          0 |          0 |          0 |
-|                  1 |           0 | 0           |          0 |          0 |          1 |
-|                  2 |           0 | 0           |          0 |          1 |          0 |
-|                  3 |           0 | 0           |          0 |          1 |          1 |
-|                  4 |           0 | 0           |          1 |          0 |          0 |
-|                  5 |           0 | 0           |          1 |          0 |          1 |
-|                  6 |           0 | 0           |          1 |          1 |          0 |
-|                  7 |           0 | 0           |          1 |          1 |          1 |
-|                  8 |           0 | 1           |          0 |          0 |          0 |
-|                  9 |           0 | 1           |          0 |          0 |          1 |
-|                 10 |           0 | 1           |          0 |          1 |          0 |
-|                 11 |           0 | 1           |          0 |          1 |          1 |
-|                 12 |           0 | 1           |          1 |          0 |          0 |
-|                 13 |           0 | 1           |          1 |          0 |          1 |
-|                 14 |           0 | 1           |          1 |          1 |          0 |
-|                 15 |           0 | 1           |          1 |          1 |          1 |
-|                 16 |           1 | X           |          0 |          0 |          0 |
-|                 17 |           1 | X           |          0 |          0 |          1 |
-|                 18 |           1 | X           |          0 |          1 |          0 |
-|                 19 |           1 | X           |          0 |          1 |          1 |
-|                 20 |           1 | X           |          1 |          0 |          0 |
-|                 21 |           1 | X           |          1 |          0 |          1 |
-|                 22 |           1 | X           |          1 |          1 |          0 |
-|                 23 |           1 | X           |          1 |          1 |          1 |
+| ATTENUATION (dB) | B4 (16dB) | B3* (8dB) | B2 (4dB) | B1 (2dB) | B0 (1dB) |
+| - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 0 |
+| 1 | 0 | 0 | 0 | 0 | 1 |
+| 2 | 0 | 0 | 0 | 1 | 0 |
+| 3 | 0 | 0 | 0 | 1 | 1 |
+| 4 | 0 | 0 | 1 | 0 | 0 |
+| 5 | 0 | 0 | 1 | 0 | 1 |
+| 6 | 0 | 0 | 1 | 1 | 0 |
+| 7 | 0 | 0 | 1 | 1 | 1 |
+| 8 | 0 | 1 | 0 | 0 | 0 |
+| 9 | 0 | 1 | 0 | 0 | 1 |
+| 10 | 0 | 1 | 0 | 1 | 0 |
+| 11 | 0 | 1 | 0 | 1 | 1 |
+| 12 | 0 | 1 | 1 | 0 | 0 |
+| 13 | 0 | 1 | 1 | 0 | 1 |
+| 14 | 0 | 1 | 1 | 1 | 0 |
+| 15 | 0 | 1 | 1 | 1 | 1 |
+| 16 | 1 | X | 0 | 0 | 0 |
+| 17 | 1 | X | 0 | 0 | 1 |
+| 18 | 1 | X | 0 | 1 | 0 |
+| 19 | 1 | X | 0 | 1 | 1 |
+| 20 | 1 | X | 1 | 0 | 0 |
+| 21 | 1 | X | 1 | 0 | 1 |
+| 22 | 1 | X | 1 | 1 | 0 |
+| 23 | 1 | X | 1 | 1 | 1 |
 
 the generator to an output frequency of 70MHz, and set the generator power level to -15dBm.
 

@@ -55,29 +55,29 @@ Follow the steps below to test the MAX33076E Shield as a standalone evaluation b
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                      |
-|----------|------------------|--------------------------------------------------|
-| JU1      | 1-2              | V CC is shorted to +5V supply.                   |
-| JU1      | 1-3*             | V CC is shorted to V CC_EXT supply.              |
-| JU1      | 1-4              | V CC is shorted to +3.3V supply.                 |
-| JU1      | Open             | V CC is open.                                    |
-| JU2      | 1-2*             | Connects 120Ω between CH1 A and B inputs         |
-| JU2      | Open             | No load is connected between CH1 A and B         |
-| JU3      | 1-2*             | Connects 120Ω between CH2 A and B inputs         |
-| JU3      | Open             | No load is connected between CH2 A and B         |
-| JU4      | 1-2*             | Connects 120Ω between CH3 A and B inputs         |
-| JU4      | Open             | No load is connected between CH3 A and B inputs  |
-| JU5      | 1-2*             | Connects 120Ω between CH4 A and B inputs         |
-| JU5      | Open             | No load is connected between CH4 A and B inputs  |
-| JU6      | 1-2*             | V CC is shorted to V CC_1 of MAX33076E IC supply |
-| JU6      | Open             | V CC_1 of MAX33076E is open                      |
-| JU7      | 1-2*             | Enable input (G) is connected to V CC            |
-| JU7      | 1-3              | Enable input (G) is connected to GND             |
-| JU7      | Open             | Enable input (G) is open                         |
-| JU8      | 1-2              | Enable input ( G ) is connected to V CC          |
-| JU8      | 1-3*             | Enable input ( G ) is connected to GND           |
-| JU8      | Open             | Enable input ( G ) is open                       |
-| JU9      | 1-2*             | IRQ is connected to D2 of Arduino connector      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | V CC is shorted to +5V supply. |
+| JU1 | 1-3* | V CC is shorted to V CC_EXT supply. |
+| JU1 | 1-4 | V CC is shorted to +3.3V supply. |
+| JU1 | Open | V CC is open. |
+| JU2 | 1-2* | Connects 120Ω between CH1 A and B inputs |
+| JU2 | Open | No load is connected between CH1 A and B |
+| JU3 | 1-2* | Connects 120Ω between CH2 A and B inputs |
+| JU3 | Open | No load is connected between CH2 A and B |
+| JU4 | 1-2* | Connects 120Ω between CH3 A and B inputs |
+| JU4 | Open | No load is connected between CH3 A and B inputs |
+| JU5 | 1-2* | Connects 120Ω between CH4 A and B inputs |
+| JU5 | Open | No load is connected between CH4 A and B inputs |
+| JU6 | 1-2* | V CC is shorted to V CC_1 of MAX33076E IC supply |
+| JU6 | Open | V CC_1 of MAX33076E is open |
+| JU7 | 1-2* | Enable input (G) is connected to V CC |
+| JU7 | 1-3 | Enable input (G) is connected to GND |
+| JU7 | Open | Enable input (G) is open |
+| JU8 | 1-2 | Enable input ( G ) is connected to V CC |
+| JU8 | 1-3* | Enable input ( G ) is connected to GND |
+| JU8 | Open | Enable input ( G ) is open |
+| JU9 | 1-2* | IRQ is connected to D2 of Arduino connector |
 
 Evaluates: MAX33076E
 
@@ -85,9 +85,9 @@ Evaluates: MAX33076E
 
 Evaluates: MAX33076E
 
-| 1-3   | IRQ is connected to D3 of Arduino connector   |
-|-------|-----------------------------------------------|
-| Open  | IRQ is open                                   |
+| 1-3 | IRQ is connected to D3 of Arduino connector |
+| - | - |
+| Open | IRQ is open |
 
 Note : * indicates default jumper state.
 
@@ -107,8 +107,8 @@ The MAX33076E converts RS-485 differential signals  (A  and B)  to  single ended
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX33076ESHLD# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -117,16 +117,16 @@ The MAX33076E converts RS-485 differential signals  (A  and B)  to  single ended
 
 ## MAX33076E Shield Bill of Materials
 
-|   ITEM |   QTY | REF DES                      | MFG PART #                                                                                     | DESCRIPTION                                                                                                                                                      | MANUFACTURER                                  | STATUS   | VALUE        |
-|--------|-------|------------------------------|------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------|----------|--------------|
-|      1 |    12 | A1- A4, B1- B4, Y1- Y4       | 5000                                                                                           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN;        | KEYSTONE                                      |          | N/A          |
-|      2 |    10 | C1, C3, C5, C6, C8- C12, C14 | C0402C104J4R AC;GCM155R71 C104JA55                                                             | CAP; SMT (0402); 0.1UF; 5%; 16V; X7R; CERAMIC                                                                                                                    | KEMET;MURATA                                  |          | 0.1UF        |
-|      3 |     2 | C2, C4                       | C0402X7R160- 103JNP; X7R0402CTT;                                                               | CAP; SMT (0402); 0.01UF; 5%; 16V; X7R; CERAMIC;                                                                                                                  | VENKEL LTD;KOA SPEER ELECTRONICS              |          | 0.01UF       |
-|      4 |     2 | C7, C13                      | EMK105BJ105K V                                                                                 | CAP; SMT (0402); 1UF; 10%; 16V; X5R; CERAMIC;                                                                                                                    | TAIYO YUDEN                                   |          | 1UF          |
-|      5 |     1 | C15                          | GRM155R60J10 6ME44; GRM155R60J10 6ME47; C1005X5R0J106 M050BC; CL05A106MQ5N UN; C0402C106M9P AC | CAP; SMT (0402); 10UF; 20%; 6.3V; X5R; CERAMIC                                                                                                                   | MURATA;MURATA;TD K;SAMSUNG ELECTRONICS;KEME T |          | 10UF         |
-|      6 |     3 | GND, GND 1, GND 2            | 5011                                                                                           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; | KEYSTONE                                      |          | N/A          |
-|      7 |     2 | IORE F, VCC_ EXT             | 5010                                                                                           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                            | KEYSTONE                                      |          | N/A          |
-|      8 |     4 | J1-J4                        | OSTVN02A150                                                                                    | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK; RIGHT ANGLE; COLOR: GREEN; 2PINS                                                                                | ON-SHORE TECHNOLOGY INC                       |          | OSTVN02A1 50 |
+| ITEM | QTY | REF DES | MFG PART # | DESCRIPTION | MANUFACTURER | STATUS | VALUE |
+| - | - | - | - | - | - | - | - |
+| 1 | 12 | A1- A4, B1- B4, Y1- Y4 | 5000 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; | KEYSTONE |  | N/A |
+| 2 | 10 | C1, C3, C5, C6, C8- C12, C14 | C0402C104J4R AC;GCM155R71 C104JA55 | CAP; SMT (0402); 0.1UF; 5%; 16V; X7R; CERAMIC | KEMET;MURATA |  | 0.1UF |
+| 3 | 2 | C2, C4 | C0402X7R160- 103JNP; X7R0402CTT; | CAP; SMT (0402); 0.01UF; 5%; 16V; X7R; CERAMIC; | VENKEL LTD;KOA SPEER ELECTRONICS |  | 0.01UF |
+| 4 | 2 | C7, C13 | EMK105BJ105K V | CAP; SMT (0402); 1UF; 10%; 16V; X5R; CERAMIC; | TAIYO YUDEN |  | 1UF |
+| 5 | 1 | C15 | GRM155R60J10 6ME44; GRM155R60J10 6ME47; C1005X5R0J106 M050BC; CL05A106MQ5N UN; C0402C106M9P AC | CAP; SMT (0402); 10UF; 20%; 6.3V; X5R; CERAMIC | MURATA;MURATA;TD K;SAMSUNG ELECTRONICS;KEME T |  | 10UF |
+| 6 | 3 | GND, GND 1, GND 2 | 5011 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; | KEYSTONE |  | N/A |
+| 7 | 2 | IORE F, VCC_ EXT | 5010 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; | KEYSTONE |  | N/A |
+| 8 | 4 | J1-J4 | OSTVN02A150 | CONNECTOR; FEMALE; THROUGH HOLE; TERMINAL BLOCK; RIGHT ANGLE; COLOR: GREEN; 2PINS | ON-SHORE TECHNOLOGY INC |  | OSTVN02A1 50 |
 
 Evaluates: MAX33076E
 
@@ -134,32 +134,32 @@ Evaluates: MAX33076E
 
 Evaluates: MAX33076E
 
-|   9 |   2 | J5, J8   | SSQ-108-24-G- S                                 | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 8PINS                                                     | SAMTEC                                 | SSQ-108-24- G-S   |
-|-----|-----|----------|-------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------|----------------------------------------|-------------------|
-|  10 |   1 | J6       | SSQ-106-24-G- S                                 | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 6PINS ;                                                   | SAMTEC                                 | SSQ-106-24- G-S   |
-|  11 |   1 | J7       | SSQ-110-24-G- S                                 | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 10PINS                                                    | SAMTEC                                 | SSQ-110-24- G-S   |
-|  12 |   1 | JU1      | PEC04SAAN                                       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                                     | SULLINS ELECTRONICS CORP.              | PEC04SAAN         |
-|  13 |   5 | JU2- JU6 | PCC02SAAN                                       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                      | SULLINS                                | PCC02SAAN         |
-|  14 |   3 | JU7- JU9 | PBC03SAAN                                       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC                                              | SULLINS                                | PBC03SAAN         |
-|  15 |   4 | R1- R4   | CRCW1206120 RFK; MCR18EZPF120 0;ERJ- 8ENF1200   | RES; SMT (1206); 120; 1%; +/-100PPM/DEGC; 0.2500W                                                                             | VISHAY DALE;ROHM;PANASO NIC            | 120               |
-|  16 |   9 | R5- R13  | RC1608J000CS; CR0603-J/- 000ELF;RC0603 JR-070RL | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                                       | SAMSUNG ELECTRONICS;BOUR NS;YAGEO PH   | 0                 |
-|  17 |   9 | SU1- SU9 | S1100- B;SX1100- B;STC02SYAN                    | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSP HOR BRONZE CONTACT=GOLD PLATED                      | KYCON;KYCON;SULLI NS ELECTRONICS CORP. | SX1100-B          |
-|  18 |   1 | U1       | MAX33076EASA +                                  | IC; RECV; MAX33076EASA+; PACKAGE OUTLINE NUMBER: 21-0041; PACKAGE LAND PATTERN NUMBERL 90- 0097; PACKAGE CODE: S16+1C; SOIC16 | MAXIM                                  | MAX33076E ASA+    |
-|  19 |   1 | U3       | MAX14930FASE +                                  | IC; DISO; 4/0 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL                                                                | MAXIM                                  | MAX14930F ASE+    |
+| 9 | 2 | J5, J8 | SSQ-108-24-G- S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 8PINS | SAMTEC | SSQ-108-24- G-S |
+| - | - | - | - | - | - | - |
+| 10 | 1 | J6 | SSQ-106-24-G- S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 6PINS ; | SAMTEC | SSQ-106-24- G-S |
+| 11 | 1 | J7 | SSQ-110-24-G- S | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 10PINS | SAMTEC | SSQ-110-24- G-S |
+| 12 | 1 | JU1 | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS | SULLINS ELECTRONICS CORP. | PEC04SAAN |
+| 13 | 5 | JU2- JU6 | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC | SULLINS | PCC02SAAN |
+| 14 | 3 | JU7- JU9 | PBC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC | SULLINS | PBC03SAAN |
+| 15 | 4 | R1- R4 | CRCW1206120 RFK; MCR18EZPF120 0;ERJ- 8ENF1200 | RES; SMT (1206); 120; 1%; +/-100PPM/DEGC; 0.2500W | VISHAY DALE;ROHM;PANASO NIC | 120 |
+| 16 | 9 | R5- R13 | RC1608J000CS; CR0603-J/- 000ELF;RC0603 JR-070RL | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W | SAMSUNG ELECTRONICS;BOUR NS;YAGEO PH | 0 |
+| 17 | 9 | SU1- SU9 | S1100- B;SX1100- B;STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSP HOR BRONZE CONTACT=GOLD PLATED | KYCON;KYCON;SULLI NS ELECTRONICS CORP. | SX1100-B |
+| 18 | 1 | U1 | MAX33076EASA + | IC; RECV; MAX33076EASA+; PACKAGE OUTLINE NUMBER: 21-0041; PACKAGE LAND PATTERN NUMBERL 90- 0097; PACKAGE CODE: S16+1C; SOIC16 | MAXIM | MAX33076E ASA+ |
+| 19 | 1 | U3 | MAX14930FASE + | IC; DISO; 4/0 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL | MAXIM | MAX14930F ASE+ |
 
 ## MAX33076E Shield
 
 ## Evaluates: MAX33076E
 
-|    |    |        |                  | ISOLATOR; NSOIC16 150MIL                                                                                                                    |                       |                |
-|----|----|--------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|----------------|
-| 20 |  1 | U4     | MAX14830ETM +    | IC; UART; QUAD SERIAL UART WITH 128-WORD FIFOS; TQFN48-EP                                                                                   | MAXIM                 | MAX14830E TM+  |
-| 21 |  1 | U5     | MAX14931FASE +   | IC; DISO; 3/1 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL ISOLATOR; NSOIC16 150MIL                                                     | MAXIM                 | MAX14931F ASE+ |
-| 22 |  1 | U6     | MAX13046EELT +   | IC; TRANS; SINGLE- BIDIRECTIONAL LOW- LEVEL TRANSLATOR; UDFN6 1X1.5                                                                         | MAXIM                 | MAX13046E ELT+ |
-| 23 |  1 | Y5     | LFXTAL030798     | CRYSTAL; SMT; 3.68640MHZ; 16PF; TOL = +/-30PPM                                                                                              | IQD FREQUENCY PRODUCT | LFXTAL0307 98  |
-| 24 |  1 | PCB    | MAX33076ESHI ELD | PCB:MAX33076ESHIELD                                                                                                                         | MAXIM                 | PCB            |
-| 25 |  0 | D1- D8 | P6SMB18CA        | DIODE; TVS; SMB (DO- 214AA); VRM=15.3V; IPP=24.2A                                                                                           | LITTELFUSE            | 15.3V          |
-| 26 |  0 | U2     | MAX33076EAEE +   | EVKIT PART - IC; RECV; MAX33076EAEE+; PACKAGE OUTLINE NUMBER: 21-0055; PACKAGE LAND PATTERN NUMBERL 90- 0167; PACKAGE CODE: E16+11C; QSOP16 | MAXIM                 | MAX33076E AEE+ |
+|  |  |  |  | ISOLATOR; NSOIC16 150MIL |  |  |
+| - | - | - | - | - | - | - |
+| 20 | 1 | U4 | MAX14830ETM + | IC; UART; QUAD SERIAL UART WITH 128-WORD FIFOS; TQFN48-EP | MAXIM | MAX14830E TM+ |
+| 21 | 1 | U5 | MAX14931FASE + | IC; DISO; 3/1 CHANNEL; 150MBPS; DEFAULT LOW; 2.75KVRMS DIGITAL ISOLATOR; NSOIC16 150MIL | MAXIM | MAX14931F ASE+ |
+| 22 | 1 | U6 | MAX13046EELT + | IC; TRANS; SINGLE- BIDIRECTIONAL LOW- LEVEL TRANSLATOR; UDFN6 1X1.5 | MAXIM | MAX13046E ELT+ |
+| 23 | 1 | Y5 | LFXTAL030798 | CRYSTAL; SMT; 3.68640MHZ; 16PF; TOL = +/-30PPM | IQD FREQUENCY PRODUCT | LFXTAL0307 98 |
+| 24 | 1 | PCB | MAX33076ESHI ELD | PCB:MAX33076ESHIELD | MAXIM | PCB |
+| 25 | 0 | D1- D8 | P6SMB18CA | DIODE; TVS; SMB (DO- 214AA); VRM=15.3V; IPP=24.2A | LITTELFUSE | 15.3V |
+| 26 | 0 | U2 | MAX33076EAEE + | EVKIT PART - IC; RECV; MAX33076EAEE+; PACKAGE OUTLINE NUMBER: 21-0055; PACKAGE LAND PATTERN NUMBERL 90- 0167; PACKAGE CODE: E16+11C; QSOP16 | MAXIM | MAX33076E AEE+ |
 
 ## MAX33076E Shield
 
@@ -215,9 +215,9 @@ MAX33076E Shield Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 09/21           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 09/21 | Initial release | - |
 
 <!-- image -->
 

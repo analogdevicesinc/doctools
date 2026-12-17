@@ -17,20 +17,20 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX6966 EV System
 
-| PART         |   QTY | DESCRIPTION          |
-|--------------|-------|----------------------|
-| MAX6966EVKIT |     1 | MAX6966 EV kit       |
-| CMAXQUSB     |     1 | Maxim command module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6966EVKIT | 1 | MAX6966 EV kit |
+| CMAXQUSB | 1 | Maxim command module |
 
 ## MAX6966 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 6.3V X5R capacitor (0402) TDK C1005X5R0J104K |
-| C2            |     1 | 10µF ±10%, 6.3V X5R capacitor (0603) TDK C1608X5R0J106K  |
-| D1, D2, D3    |     3 | RGB LEDs Stanley FRGB1304B Lumex SML-LX2832SISUGSBC      |
-| D4            |     1 | White LED Osram LW T67C-S2U1-5K8L                        |
-| J1            |     1 | 2 x 20 right-angle receptacle                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 6.3V X5R capacitor (0402) TDK C1005X5R0J104K |
+| C2 | 1 | 10µF ±10%, 6.3V X5R capacitor (0603) TDK C1608X5R0J106K |
+| D1, D2, D3 | 3 | RGB LEDs Stanley FRGB1304B Lumex SML-LX2832SISUGSBC |
+| D4 | 1 | White LED Osram LW T67C-S2U1-5K8L |
+| J1 | 1 | 2 x 20 right-angle receptacle |
 
 ## Features
 
@@ -42,10 +42,10 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART            | TYPE                        | INTERFACE           |
-|-----------------|-----------------------------|---------------------|
-| EV Kit          | User-supplied SPI interface | MAX6966EVKIT        |
-| MAX6966EVCMAXQU | CMAXQUSB board              | EV System interface |
+| PART | TYPE | INTERFACE |
+| - | - | - |
+| EV Kit | User-supplied SPI interface | MAX6966EVKIT |
+| MAX6966EVCMAXQU | CMAXQUSB board | EV System interface |
 
 Note: The MAX6966 EV kit software is included with the MAX6966 EV kit, but is designed for use with the complete EV system. The EV system includes both the Maxim CMAXQUSB and the EV kit. If Windows software will not be used, the EV kit board can be purchased without the CMAXQUSB.
 
@@ -53,28 +53,28 @@ Note: The MAX6966 EV kit software is included with the MAX6966 EV kit, but is de
 
 ## MAX6966 EV Kit (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| J2            |     1 | 2 x 10-pin header                               |
-| JU1           |     1 | 2-pin header                                    |
-| JU2           |     1 | 3-pin header                                    |
-| JU3           |     0 | Not installed (5-pin header)                    |
-| R1            |     1 | 4.7k Ω ±5% resistor (0402)                      |
-| R2-R11        |     0 | Not installed, resistors (0402)                 |
-| SW1           |     0 | Not installed (momentary switch) Omron B3F-1000 |
-| U1            |     1 | LED driver (16 TQFN) Maxim MAX6966ATE           |
-| -             |    12 | Shunts                                          |
-| -             |     1 | MAX6966 evaluation kit software, CD-ROM*        |
-| -             |     1 | PCB: MAX6966 Evaluation Kit                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2 | 1 | 2 x 10-pin header |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| JU3 | 0 | Not installed (5-pin header) |
+| R1 | 1 | 4.7k Ω ±5% resistor (0402) |
+| R2-R11 | 0 | Not installed, resistors (0402) |
+| SW1 | 0 | Not installed (momentary switch) Omron B3F-1000 |
+| U1 | 1 | LED driver (16 TQFN) Maxim MAX6966ATE |
+| - | 12 | Shunts |
+| - | 1 | MAX6966 evaluation kit software, CD-ROM* |
+| - | 1 | PCB: MAX6966 Evaluation Kit |
 
 ## MAX6966 Evaluation Kit/Evaluation System
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | WEBSITE                    |
-|------------------|--------------|----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Stanley Electric | 800-533-5231 | www.stanley-components.com |
-| TDK Corp.        | 847-803-6100 | www.component.tdk.com      |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6966 or MAX6967 when contacting these component suppliers.
 
@@ -108,12 +108,12 @@ The MAX6966 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## MAX6966 EV Kit Files
 
-| INSTALL.EXE             | Installs the EV kit files on your computer   |
-|-------------------------|----------------------------------------------|
-| MAX6966.EXE             | Executes the application program             |
-| UNINST.INI              | Uninstalls the EV kit software               |
-| Ftd2xx.INF              | USB device driver file                       |
-| Troubleshooting_USB.PDF | Opens the USB Troubleshooting Guide          |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| - | - |
+| MAX6966.EXE | Executes the application program |
+| UNINST.INI | Uninstalls the EV kit software |
+| Ftd2xx.INF | USB device driver file |
+| Troubleshooting_USB.PDF | Opens the USB Troubleshooting Guide |
 
 - obtained from the Maxim website or the included CD. The program files are copied and icons are created for them in the Windows Start menu.
 - 6) Connect the USB cable between the PC's USB port and the CMAXQUSB's USB connector (P2). A New Hardware Found window pops up. If you don't see this  window after 30 seconds, remove the USB cable from the CMAXQUSB and reconnect it again. Administrator privileges are required to install the USB device driver on Windows 2000/XP. Refer to the Troubleshooting\_USB.PDF file if problems are experienced during this step.
@@ -176,17 +176,17 @@ Tables 1 and 2 explain the functionality of the jumpers on the MAX6966 EV kit.
 
 ## Table 1. Select IN Source
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                    |
-|----------|------------------|--------------------------------|
-| JU1      | Short*           | MISO connected to DOUT/OSC     |
-| JU1      | Open             | MISO not connected to DOUT/OSC |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Short* | MISO connected to DOUT/OSC |
+| JU1 | Open | MISO not connected to DOUT/OSC |
 
 ## Table 2. Select IN Source
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                              |
-|----------|------------------|------------------------------------------|
-| JU2      | 1-2*             | MAX6966 V+ supplied from CMAXQUSB (3.3V) |
-| JU2      | 2-3              | MAX6966 V+ supplied from V+ pad          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | MAX6966 V+ supplied from CMAXQUSB (3.3V) |
+| JU2 | 2-3 | MAX6966 V+ supplied from V+ pad |
 
 <!-- image -->
 
@@ -240,10 +240,10 @@ Figure 6. MAX6966 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | REVISION DESCRIPTION                                            | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------|-----------------|
-|                 0 | 2/06            | Initial release                                                 | -               |
-|                 1 | 5/08            | Component D4 became obsolete and a replacement part was needed. | 1               |
+| REVISION NUMBER | REVISION DATE | REVISION DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/06 | Initial release | - |
+| 1 | 5/08 | Component D4 became obsolete and a replacement part was needed. | 1 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

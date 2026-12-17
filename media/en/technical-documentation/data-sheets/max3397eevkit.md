@@ -7,19 +7,19 @@ The MAX3397E evaluation kit (EV kit) is a fully assembled and tested printed-cir
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1, C2        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C3            |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K    |
-| JU1           |     1 | 3-pin header                                                        |
-| R1            |     1 | 10k Ω ±5% resistor (0603)                                           |
-| U1            |     1 | MAX3397EELA+ (8-pin µDFN, 2mm x 2mm)                                |
-| -             |     1 | PCB: MAX3397E Evaluation Kit+                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C3 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K |
+| JU1 | 1 | 3-pin header |
+| R1 | 1 | 10k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX3397EELA+ (8-pin µDFN, 2mm x 2mm) |
+| - | 1 | PCB: MAX3397E Evaluation Kit+ |
 
 ## Component Supplier
 
-| SUPPLIER              | PHONE        | WEBSITE        |
-|-----------------------|--------------|----------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX3397E when contact- ing this component supplier.
@@ -34,8 +34,8 @@ Note: Indicate that you are using the MAX3397E when contact- ing this component 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3397EEVKIT+ | EV Kit |
 
 ## MAX3397E Evaluation Kit
@@ -61,10 +61,10 @@ Place the shunt on pin 1-2 of JU1 (as shown in Table 1) to drive the EN pin of t
 
 ## Table 1. Jumper JU1 Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION   |
-|----------|------------------|---------------|
-| JU1      | 1-2*             | Enable        |
-| JU1      | 2-3              | Shutdown      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Enable |
+| JU1 | 2-3 | Shutdown |
 
 ## Procedure
 

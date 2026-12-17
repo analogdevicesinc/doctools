@@ -13,16 +13,16 @@ The  EV  kit  circuit  output  is  configured  for  an  isolated +5V and provide
 
 The EV kit operates from a +18V to +36V power supply capable of providing up to 1A.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| C1            |     1 | 47µF Q 20%, 63V electrolytic capacitor (8mm x 10.2mm) Panasonic EEE-FK1J470P |
-| C2, C4        |     2 | 4.7µF Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475KA88L     |
-| C3            |     1 | 33nF Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM219R71H333K           |
-| C5            |     1 | 0.22µF Q 10%, 50V X7R ceramic capacitor (0603) Murata GCM188R71H224KA64D     |
-| C6            |     1 | 2.2µF Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C225KA12L      |
-| C7            |     1 | 47pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J            |
-| C8, C18       |     0 | Not installed, capacitors (0603) C8 is short (PC trace) and C18 is open      |
-| C9            |     1 | 68nF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C683K           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47µF Q 20%, 63V electrolytic capacitor (8mm x 10.2mm) Panasonic EEE-FK1J470P |
+| C2, C4 | 2 | 4.7µF Q 10%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475KA88L |
+| C3 | 1 | 33nF Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM219R71H333K |
+| C5 | 1 | 0.22µF Q 10%, 50V X7R ceramic capacitor (0603) Murata GCM188R71H224KA64D |
+| C6 | 1 | 2.2µF Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C225KA12L |
+| C7 | 1 | 47pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J |
+| C8, C18 | 0 | Not installed, capacitors (0603) C8 is short (PC trace) and C18 is open |
+| C9 | 1 | 68nF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C683K |
 
 <!-- image -->
 
@@ -44,18 +44,18 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C10           |     1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101JA01D  |
-| C11           |     1 | 2.2µF Q 10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A225KA01L |
-| C12, C13, C14 |     3 | 22µF Q 10%, 16V X7R ceramic capacitors (1210) TDK C3225X7R1C226K        |
-| C15           |     1 | 4.7nF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472KA01D |
-| C16           |     1 | 33pF Q 5%, 50V X7R ceramic capacitor (0603) Murata GRM1885C1H330JA01D   |
-| C17           |     0 | Not installed, capacitor (0805)                                         |
-| D1            |     1 | 150V, 1A rectifier (SMA) Diodes Inc. ES1C-13-F                          |
-| D2            |     1 | 40V, 300mA rectifier (SOD123) Diodes Inc. SD103AW-13-F                  |
-| D3            |     1 | 50V, 5A rectifier (SMC) Diodes Inc. B550C-13-F                          |
-| D4            |     0 | Not installed, diode (SOT323)                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101JA01D |
+| C11 | 1 | 2.2µF Q 10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A225KA01L |
+| C12, C13, C14 | 3 | 22µF Q 10%, 16V X7R ceramic capacitors (1210) TDK C3225X7R1C226K |
+| C15 | 1 | 4.7nF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472KA01D |
+| C16 | 1 | 33pF Q 5%, 50V X7R ceramic capacitor (0603) Murata GRM1885C1H330JA01D |
+| C17 | 0 | Not installed, capacitor (0805) |
+| D1 | 1 | 150V, 1A rectifier (SMA) Diodes Inc. ES1C-13-F |
+| D2 | 1 | 40V, 300mA rectifier (SOD123) Diodes Inc. SD103AW-13-F |
+| D3 | 1 | 50V, 5A rectifier (SMC) Diodes Inc. B550C-13-F |
+| D4 | 0 | Not installed, diode (SOT323) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -65,30 +65,30 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| R15           |     1 | 1k I Q 1% resistor (0603)                                                     |
-| R20           |     1 | 30.1k I Q 1% resistor (0603)                                                  |
-| T1            |     1 | 30W transformer (1:2:4) Coilcraft MA5237-AL                                   |
-| U1            |     1 | Offline 500kHz peak current-mode controller (16 TQFN-EP*) Maxim MAX17498BATE+ |
-| U2            |     1 | Phototransistor/optocoupler (6 Dip Gull Wing) Avago 4N35-300E                 |
-| U3            |     1 | 1.24V shunt regulator (3 SOT23) Diodes Inc. TLV431BFTA                        |
-| -             |     1 | PCB: MAX17498B EVALUATION KIT                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R15 | 1 | 1k I Q 1% resistor (0603) |
+| R20 | 1 | 30.1k I Q 1% resistor (0603) |
+| T1 | 1 | 30W transformer (1:2:4) Coilcraft MA5237-AL |
+| U1 | 1 | Offline 500kHz peak current-mode controller (16 TQFN-EP*) Maxim MAX17498BATE+ |
+| U2 | 1 | Phototransistor/optocoupler (6 Dip Gull Wing) Avago 4N35-300E |
+| U3 | 1 | 1.24V shunt regulator (3 SOT23) Diodes Inc. TLV431BFTA |
+| - | 1 | PCB: MAX17498B EVALUATION KIT |
 
 * EP = Exposed pad.
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                             |
-|----------------------------------|-------|-------------------------------------------------------------------------|
-| R1                               |     1 | 7.5k I Q 1%, 1/2W resistor (1206) Stackpole Electronics RNCP1206FTD7K50 |
-| R3                               |     1 | 348k I Q 1% resistor (0603)                                             |
-| R4                               |     1 | 20k I Q 1% resistor (0603)                                              |
-| R5, R9, R19                      |     3 | 10k I Q 1% resistors (0603)                                             |
-| R6                               |     1 | 86.6k I Q 1% resistor (0603)                                            |
-| R7                               |     1 | 0 I Q 5% resistor (0603)                                                |
-| R8, R10, R14, R16, R17, R21, R22 |     0 | Not installed, resistors (0603)                                         |
-| R11, R18                         |     2 | 15k I Q 1% resistors (0603)                                             |
-| R12                              |     1 | 10k I Q 5% resistor (0603)                                              |
-| R13                              |     1 | 511 I Q 1% resistor (0603)                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 7.5k I Q 1%, 1/2W resistor (1206) Stackpole Electronics RNCP1206FTD7K50 |
+| R3 | 1 | 348k I Q 1% resistor (0603) |
+| R4 | 1 | 20k I Q 1% resistor (0603) |
+| R5, R9, R19 | 3 | 10k I Q 1% resistors (0603) |
+| R6 | 1 | 86.6k I Q 1% resistor (0603) |
+| R7 | 1 | 0 I Q 5% resistor (0603) |
+| R8, R10, R14, R16, R17, R21, R22 | 0 | Not installed, resistors (0603) |
+| R11, R18 | 2 | 15k I Q 1% resistors (0603) |
+| R12 | 1 | 10k I Q 5% resistor (0603) |
+| R13 | 1 | 511 I Q 1% resistor (0603) |
 
 - MAX17498B EV kit
 - +18V to +36V power supply capable of providing up to 1A
@@ -107,13 +107,13 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp                               | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX17498B when contacting these component suppliers.
 
@@ -211,8 +211,8 @@ Figure 4. MAX17498B EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17498BEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -223,8 +223,8 @@ Figure 4. MAX17498B EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

@@ -30,31 +30,31 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX7360EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                             |
-|-------------------------------|-------|-------------------------------------------------------------------------|
-| C1, C5-C9, C12, C17, C18, C37 |    10 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K  |
-| C2                            |     0 | Not installed, ceramic capacitor (0603)                                 |
-| C3, C13                       |     0 | Not installed, ceramic capaci- tors (1206)                              |
-| C4                            |     1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
-| C10, C39                      |     2 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K       |
-| C11, C38, C40                 |     3 | 10 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5-C9, C12, C17, C18, C37 | 10 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2 | 0 | Not installed, ceramic capacitor (0603) |
+| C3, C13 | 0 | Not installed, ceramic capaci- tors (1206) |
+| C4 | 1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C10, C39 | 2 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C11, C38, C40 | 3 | 10 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                     |
-|-----------------------|-------|-----------------------------------------------------------------|
-| C15, C16              |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
-| C30, C31              |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
-| H1, H2                |     2 | 20-pin headers                                                  |
-| J1                    |     1 | USB type-B right-angle female receptacle                        |
-| J3                    |     0 | Not installed, dual-row (2 x 5) 10-pin header                   |
-| JU1                   |     1 | Dual-row (2 x 4) 8-pin header                                   |
-| JU2, JU9, JU15, JU16  |     4 | 3-pin headers                                                   |
-| JU10-JU14, JU24, JU25 |     0 | Not installed, headers-short (PC trace)                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15, C16 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C30, C31 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| H1, H2 | 2 | 20-pin headers |
+| J1 | 1 | USB type-B right-angle female receptacle |
+| J3 | 0 | Not installed, dual-row (2 x 5) 10-pin header |
+| JU1 | 1 | Dual-row (2 x 4) 8-pin header |
+| JU2, JU9, JU15, JU16 | 4 | 3-pin headers |
+| JU10-JU14, JU24, JU25 | 0 | Not installed, headers-short (PC trace) |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maximintegrated.com.
 
@@ -64,47 +64,47 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 * EP = Exposed pad.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                |
-|--------------------|-------|----------------------------------------------------------------------------|
-| JU3-JU8, JU17-JU23 |    13 | 2-pin headers                                                              |
-| KEY0-KEY63, SW1    |    65 | Momentary, normally open switches                                          |
-| L1                 |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                       |
-| LED1, LED6-LED15   |    11 | Red LEDs (0805)                                                            |
-| LED2, LED3, LED4   |     3 | White LEDs (PLCC2)                                                         |
-| LED5               |     1 | RGB LED (PLCC4)                                                            |
-| R1, R2             |     2 | 27 I Q 5% resistors (0603)                                                 |
-| R3                 |     1 | 1.5k I Q 5% resistor (0603)                                                |
-| R4                 |     1 | 470 I Q 5% resistor (0603)                                                 |
-| R5, R18            |     2 | 2.2k I Q 5% resistors (0603)                                               |
-| R6, R26-R29        |     5 | 10k I Q 5% resistors (0603)                                                |
-| R7, R8             |     2 | 4.7k I Q 5% resistors (0603)                                               |
-| R9, R25            |     2 | 33k I Q 5% resistors (0603)                                                |
-| R10-R17, R24       |     9 | 330 I Q 5% resistors (0603)                                                |
-| R19-R23            |     0 | Not installed, resistors-short (PC trace) (0402)                           |
-| RE67               |     1 | Rotary encoder                                                             |
-| U1                 |     1 | I 2 C-interfaced low-EMI key- switch controller (36 WLP) Maxim MAX7360EWX+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3-JU8, JU17-JU23 | 13 | 2-pin headers |
+| KEY0-KEY63, SW1 | 65 | Momentary, normally open switches |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| LED1, LED6-LED15 | 11 | Red LEDs (0805) |
+| LED2, LED3, LED4 | 3 | White LEDs (PLCC2) |
+| LED5 | 1 | RGB LED (PLCC4) |
+| R1, R2 | 2 | 27 I Q 5% resistors (0603) |
+| R3 | 1 | 1.5k I Q 5% resistor (0603) |
+| R4 | 1 | 470 I Q 5% resistor (0603) |
+| R5, R18 | 2 | 2.2k I Q 5% resistors (0603) |
+| R6, R26-R29 | 5 | 10k I Q 5% resistors (0603) |
+| R7, R8 | 2 | 4.7k I Q 5% resistors (0603) |
+| R9, R25 | 2 | 33k I Q 5% resistors (0603) |
+| R10-R17, R24 | 9 | 330 I Q 5% resistors (0603) |
+| R19-R23 | 0 | Not installed, resistors-short (PC trace) (0402) |
+| RE67 | 1 | Rotary encoder |
+| U1 | 1 | I 2 C-interfaced low-EMI key- switch controller (36 WLP) Maxim MAX7360EWX+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| U2            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
-| U3            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
-| U4            |     1 | Low-power microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+   |
-| U5            |     1 | UART-to-USB converter (32 TQFP)                              |
-| U6            |     1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO)          |
-| Y2            |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0           |
-| Y3            |     0 | Not installed, crystal (CMR200T)                             |
-| Y4            |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0            |
-| -             |    18 | Shunts                                                       |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                            |
-| -             |     1 | PCB: MAX7360 EVALUATION KIT+                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
+| U3 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| U4 | 1 | Low-power microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U5 | 1 | UART-to-USB converter (32 TQFP) |
+| U6 | 1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO) |
+| Y2 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y3 | 0 | Not installed, crystal (CMR200T) |
+| Y4 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 18 | Shunts |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 1 | PCB: MAX7360 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -112,10 +112,10 @@ Indicate that you are using the MAX7360 when contacting these component supplier
 
 ## MAX7360 EV Kit Files
 
-| FILE                | DESCRIPTION                       |
-|---------------------|-----------------------------------|
-| MAX7360.EXE         | Application program               |
-| FTD2XX.INF          | USB device driver file            |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX7360.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
 | USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
@@ -245,68 +245,68 @@ The  MAX7360  (U1)  scans  a  matrix  of  keys  (KEY0KEY63). The EV kit provides
 
 Table 1. MAX7360 EV Kit Jumper Descriptions (JU1-JU25)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION     | DESCRIPTION                                                  |
-|----------|----------|--------------------|--------------------------------------------------------------|
-| JU1      | AD0      | 1-2*               | AD0 = GND, selecting I 2 C address 0x70                      |
-| JU1      | AD0      | 3-4                | AD0 = SCL, selecting I 2 C address 0x74                      |
-| JU1      | AD0      | 5-6                | AD0 = VCC, selecting I 2 C address 0x78                      |
-| JU1      | AD0      | 7-8                | AD0 = SDA, selecting I 2 C address 0x7C                      |
-| JU2      | VCC      | 1-2*               | Power VCC from 3.3V LDO                                      |
-| JU2      | VCC      | 2-3                | Power VCC from external user-supplied power supply           |
-| JU3      | GPO2     | 1-2                | COL2 drives GPO2 LED                                         |
-| JU3      | GPO2     | Open*              | COL2 connects to key matrix                                  |
-| JU4      | GPO3     | 1-2                | COL3 drives GPO3 LED                                         |
-| JU4      | GPO3     | Open*              | COL3 connects to key matrix                                  |
-| JU5      | GPO4     | 1-2                | COL4 drives GPO4 LED                                         |
-| JU5      | GPO4     | Open*              | COL4 connects to key matrix                                  |
-| JU6      | GPO5     | 1-2                | COL5 drives GPO5 LED                                         |
-| JU6      | GPO5     | Open*              | COL5 connects to key matrix                                  |
-| JU7      | GPO6     | 1-2                | COL6 drives GPO6 LED                                         |
-| JU7      | GPO6     | Open*              | COL6 connects to key matrix                                  |
-| JU8      | GPO7     | 1-2                | COL7 drives GPO7 LED                                         |
-| JU8      | GPO7     | Open*              | COL7 connects to key matrix                                  |
-| JU9      | VH       | 1-2*               | Power VH from external user-supplied power supply (VH < 14V) |
-| JU9      | VH       | 2-3                | Power VH from USB+5V supply                                  |
-| JU10     | SDA      | PCB trace shorted* | SDA connected to on-board I 2 C bus                          |
-| JU10     | SDA      | PCB trace cut open | SDA must be connected to an external I 2 C bus               |
-| JU11     | SCL      | PCB trace shorted* | SCL connected to on-board I 2 C bus                          |
-| JU11     | SCL      | PCB trace cut open | SCL must be connected to an external I 2 C bus               |
-| JU12     | SDA      | PCB trace shorted* | SDA connected to on-board pullup resistor                    |
-| JU12     | SDA      | PCB trace cut open | SDA pullup resistor must be provided externally              |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | AD0 | 1-2* | AD0 = GND, selecting I 2 C address 0x70 |
+| JU1 | AD0 | 3-4 | AD0 = SCL, selecting I 2 C address 0x74 |
+| JU1 | AD0 | 5-6 | AD0 = VCC, selecting I 2 C address 0x78 |
+| JU1 | AD0 | 7-8 | AD0 = SDA, selecting I 2 C address 0x7C |
+| JU2 | VCC | 1-2* | Power VCC from 3.3V LDO |
+| JU2 | VCC | 2-3 | Power VCC from external user-supplied power supply |
+| JU3 | GPO2 | 1-2 | COL2 drives GPO2 LED |
+| JU3 | GPO2 | Open* | COL2 connects to key matrix |
+| JU4 | GPO3 | 1-2 | COL3 drives GPO3 LED |
+| JU4 | GPO3 | Open* | COL3 connects to key matrix |
+| JU5 | GPO4 | 1-2 | COL4 drives GPO4 LED |
+| JU5 | GPO4 | Open* | COL4 connects to key matrix |
+| JU6 | GPO5 | 1-2 | COL5 drives GPO5 LED |
+| JU6 | GPO5 | Open* | COL5 connects to key matrix |
+| JU7 | GPO6 | 1-2 | COL6 drives GPO6 LED |
+| JU7 | GPO6 | Open* | COL6 connects to key matrix |
+| JU8 | GPO7 | 1-2 | COL7 drives GPO7 LED |
+| JU8 | GPO7 | Open* | COL7 connects to key matrix |
+| JU9 | VH | 1-2* | Power VH from external user-supplied power supply (VH < 14V) |
+| JU9 | VH | 2-3 | Power VH from USB+5V supply |
+| JU10 | SDA | PCB trace shorted* | SDA connected to on-board I 2 C bus |
+| JU10 | SDA | PCB trace cut open | SDA must be connected to an external I 2 C bus |
+| JU11 | SCL | PCB trace shorted* | SCL connected to on-board I 2 C bus |
+| JU11 | SCL | PCB trace cut open | SCL must be connected to an external I 2 C bus |
+| JU12 | SDA | PCB trace shorted* | SDA connected to on-board pullup resistor |
+| JU12 | SDA | PCB trace cut open | SDA pullup resistor must be provided externally |
 
 ## Evaluates:  MAX7360 MAX7360 Evaluation Kit
 
 Table 1. MAX7360 EV Kit Jumper Descriptions (JU1-JU25) (continued)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION     | DESCRIPTION                                                                     |
-|----------|----------|--------------------|---------------------------------------------------------------------------------|
-| JU13     | SCL      | PCB trace shorted* | SCL connected to on-board pullup resistor                                       |
-| JU13     | SCL      | PCB trace cut open | SCL pullup resistor must be provided externally                                 |
-| JU14     | TEST     | PCB trace shorted* | U1 pin A1 is connected to GND                                                   |
-| JU14     | TEST     | PCB trace cut open | U1 pin A1 is not connected                                                      |
-| JU15     | VLED     | 1-2*               | Power GPO2-GPO7 LEDs from 3.3V LDO                                              |
-| JU15     | VLED     | 2-3                | Power GPO2-GPO7 LEDs from external user-supplied 3.3V power supply              |
-| JU16     | PORT0    | 1-2*               | PORT0 drives single red LED                                                     |
-| JU16     | PORT0    | 2-3                | PORT0 drives 3 series-connected white LEDs (requires VH = 14V)                  |
-| JU16     | PORT0    | Open               | PORT0 unconnected                                                               |
-| JU17     | PORT5    | 1-2*               | PORT5 is pulled high by 2.2k I resistor, and pulled low by momentary switch SW1 |
-| JU17     | PORT5    | Open               | PORT5 not connected unless momentary switch SW1 is pressed                      |
-| JU18     | PORT1    | 1-2*               | PORT1 drives red channel of RGB color LED                                       |
-| JU18     | PORT1    | Open               | PORT1 unconnected                                                               |
-| JU19     | PORT2    | 1-2*               | PORT2 drives green channel of RGB color LED                                     |
-| JU19     | PORT2    | Open               | PORT2 unconnected                                                               |
-| JU20     | PORT3    | 1-2*               | PORT3 drives blue channel of RGB color LED                                      |
-| JU20     | PORT3    | Open               | PORT3 unconnected                                                               |
-| JU21     | PORT4    | 1-2*               | PORT4 drives single red LED                                                     |
-| JU21     | PORT4    | Open               | PORT4 unconnected                                                               |
-| JU22     | PORT6    | 1-2*               | PORT6 connects to rotary encoder RE67                                           |
-| JU22     | PORT6    | Open               | PORT6 unconnected                                                               |
-| JU23     | PORT7    | 1-2*               | PORT7 connects to rotary encoder RE67                                           |
-| JU23     | PORT7    | Open               | PORT7 unconnected                                                               |
-| JU24     | INTI     | PCB trace shorted* | INTI connected to MINIQUSB GPIO K1 input                                        |
-| JU24     | INTI     | PCB trace cut open | INTI not connected to MINIQUSB                                                  |
-| JU25     | INTK     | PCB trace shorted* | INTK connected to MINIQUSB GPIO K6 input                                        |
-| JU25     | INTK     | PCB trace cut open | INTK not connected to MINIQUSB                                                  |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU13 | SCL | PCB trace shorted* | SCL connected to on-board pullup resistor |
+| JU13 | SCL | PCB trace cut open | SCL pullup resistor must be provided externally |
+| JU14 | TEST | PCB trace shorted* | U1 pin A1 is connected to GND |
+| JU14 | TEST | PCB trace cut open | U1 pin A1 is not connected |
+| JU15 | VLED | 1-2* | Power GPO2-GPO7 LEDs from 3.3V LDO |
+| JU15 | VLED | 2-3 | Power GPO2-GPO7 LEDs from external user-supplied 3.3V power supply |
+| JU16 | PORT0 | 1-2* | PORT0 drives single red LED |
+| JU16 | PORT0 | 2-3 | PORT0 drives 3 series-connected white LEDs (requires VH = 14V) |
+| JU16 | PORT0 | Open | PORT0 unconnected |
+| JU17 | PORT5 | 1-2* | PORT5 is pulled high by 2.2k I resistor, and pulled low by momentary switch SW1 |
+| JU17 | PORT5 | Open | PORT5 not connected unless momentary switch SW1 is pressed |
+| JU18 | PORT1 | 1-2* | PORT1 drives red channel of RGB color LED |
+| JU18 | PORT1 | Open | PORT1 unconnected |
+| JU19 | PORT2 | 1-2* | PORT2 drives green channel of RGB color LED |
+| JU19 | PORT2 | Open | PORT2 unconnected |
+| JU20 | PORT3 | 1-2* | PORT3 drives blue channel of RGB color LED |
+| JU20 | PORT3 | Open | PORT3 unconnected |
+| JU21 | PORT4 | 1-2* | PORT4 drives single red LED |
+| JU21 | PORT4 | Open | PORT4 unconnected |
+| JU22 | PORT6 | 1-2* | PORT6 connects to rotary encoder RE67 |
+| JU22 | PORT6 | Open | PORT6 unconnected |
+| JU23 | PORT7 | 1-2* | PORT7 connects to rotary encoder RE67 |
+| JU23 | PORT7 | Open | PORT7 unconnected |
+| JU24 | INTI | PCB trace shorted* | INTI connected to MINIQUSB GPIO K1 input |
+| JU24 | INTI | PCB trace cut open | INTI not connected to MINIQUSB |
+| JU25 | INTK | PCB trace shorted* | INTK connected to MINIQUSB GPIO K6 input |
+| JU25 | INTK | PCB trace cut open | INTK not connected to MINIQUSB |
 
 * Default position.
 

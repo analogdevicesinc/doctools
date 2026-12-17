@@ -38,8 +38,8 @@ The EV kit provides an I 2 C interface that can operate in conjunction with the 
 
 ## MAX25561 EV Kit Files
 
-| FILE                       | DESCRIPTION                         |
-|----------------------------|-------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX25561SetupV1_0_0000.exe | Installs EV kit files onto computer |
 
 Ordering Information appears at end of data sheet.
@@ -140,11 +140,11 @@ Caution : When using a supply higher than 3.3V for SDA and SCL pins, keep the EV
 
 Table 1. SDA and SCL Supply (J3, J6, J20)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SDA AND SCL SUPPLY    |
-|------------------|------------------|------------------|-----------------------|
-| J3               | J6               | J20              | -                     |
-| Closed*          | 2-3*             | Closed*          | 3.3V (PICO connected) |
-| Closed           | 1-2              | Closed           | External              |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SDA AND SCL SUPPLY |
+| - | - | - | - |
+| J3 | J6 | J20 | - |
+| Closed* | 2-3* | Closed* | 3.3V (PICO connected) |
+| Closed | 1-2 | Closed | External |
 
 *Default position.
 
@@ -154,10 +154,10 @@ A green LED (DS2) is used to indicate that the EV kit is powered on. The LED can
 
 ## Table 2. DS1 Enable (J19)
 
-| SHUNT POSITION   | DS2 POWER LED   |
-|------------------|-----------------|
-| Closed*          | Connected       |
-| Open             | Disconnected    |
+| SHUNT POSITION | DS2 POWER LED |
+| - | - |
+| Closed* | Connected |
+| Open | Disconnected |
 
 ## Enable (EN)
 
@@ -165,10 +165,10 @@ The EV kit features an enable input that can be used to enable/disable the devic
 
 ## Table 3. Enable (J1)
 
-| SHUNT POSITION   | EN PIN                  | EV KIT OPERATION                          |
-|------------------|-------------------------|-------------------------------------------|
-| 1-2*             | Connected to BATT_IN    | Enabled when BATT_IN is powered.          |
-| 2-3              | Connected to EN PCB pad | Enabled/disabled by signal on EN PCB pad. |
+| SHUNT POSITION | EN PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2* | Connected to BATT_IN | Enabled when BATT_IN is powered. |
+| 2-3 | Connected to EN PCB pad | Enabled/disabled by signal on EN PCB pad. |
 
 ## Switching Frequency
 
@@ -186,10 +186,10 @@ Refer to the Oscillator Frequency/External Synchronization section in the MAX255
 
 ## Table 4. Switching Frequency (J18)
 
-| SHUNT POSITION   | EN PIN                                  | EV KIT OPERATION           |
-|------------------|-----------------------------------------|----------------------------|
-| Closed*          | RT connected to GND through 15kΩ/64.9kΩ | 2.2MHz switching frequency |
-| Open             | RT connected to GND through 64.9kΩ      | 400kHz switching frequency |
+| SHUNT POSITION | EN PIN | EV KIT OPERATION |
+| - | - | - |
+| Closed* | RT connected to GND through 15kΩ/64.9kΩ | 2.2MHz switching frequency |
+| Open | RT connected to GND through 64.9kΩ | 400kHz switching frequency |
 
 *Default position.
 
@@ -203,18 +203,18 @@ Refer to the LED Current Control section in the MAX25561 IC and MAX25560 IC data
 
 ## Table 5. LED Current Initial Setting through ISET Resistor (J2 and J7-J14)
 
-| ISET RESISTOR VALUE (kΩ)   | JUMPER   | SHUNT POSITION   | OUT_CURRENT (mA)             |
-|----------------------------|----------|------------------|------------------------------|
-| ISET shorted to V18*       | J2       | 1-2              | ISET function disabled       |
-| ISET shorted to GND        | J2       | 2-3              | Test ISETOOR fault detection |
-| 4.3k Ω                     | J7       | Closed           | 96                           |
-| 9.1k Ω                     | J8       | Closed           | 106.5                        |
-| 15k Ω                      | J9       | Closed           | 118.5                        |
-| 24k Ω                      | J10      | Closed           | 130.5                        |
-| 33k Ω                      | J11      | Closed           | 145.5                        |
-| 43k Ω                      | J12      | Closed           | 162                          |
-| 56k Ω                      | J13      | Closed           | 180                          |
-| 68k Ω                      | J14      | Closed           | 199.5                        |
+| ISET RESISTOR VALUE (kΩ) | JUMPER | SHUNT POSITION | OUT_CURRENT (mA) |
+| - | - | - | - |
+| ISET shorted to V18* | J2 | 1-2 | ISET function disabled |
+| ISET shorted to GND | J2 | 2-3 | Test ISETOOR fault detection |
+| 4.3k Ω | J7 | Closed | 96 |
+| 9.1k Ω | J8 | Closed | 106.5 |
+| 15k Ω | J9 | Closed | 118.5 |
+| 24k Ω | J10 | Closed | 130.5 |
+| 33k Ω | J11 | Closed | 145.5 |
+| 43k Ω | J12 | Closed | 162 |
+| 56k Ω | J13 | Closed | 180 |
+| 68k Ω | J14 | Closed | 199.5 |
 
 *Default position.
 
@@ -236,26 +236,26 @@ large LED strings even when the DIM signal is low. Note that OUT2-OUT6 channels 
 
 Table 6. Selecting OUT\_ Channels Operating State (JMP2-JMP7)
 
-| OUT_   | JUMPER   | SHUNT POSITION   | CHANNEL OPERATION                                                                                  |
-|--------|----------|------------------|----------------------------------------------------------------------------------------------------|
-| OUT1   | JMP3     | 1-2*             | Channel 1 operational; connect an HB LED string** between VOUT and OUT1. Bleed resistor connected. |
-| OUT1   | JMP3     | 1-3              | Channel 1 not used. OUT1 current sink disabled.                                                    |
-| OUT1   | JMP3     | 1-4              | Channel 1 shorted to GND to simulate a fault.                                                      |
-| OUT2   | JMP4     | 1-2*             | Channel 2 operational; connect an HB LED string** between VOUT and OUT2. Bleed resistor connected. |
-| OUT2   | JMP4     | 1-3              | Channel 2 not used. OUT2 current sink disabled.                                                    |
-| OUT2   | JMP4     | 1-4              | Channel 2 shorted to GND to simulate a fault.                                                      |
-| OUT3   | JMP2     | 1-2*             | Channel 3 operational; connect an HB LED string** between VOUT and OUT3. Bleed resistor connected. |
-| OUT3   | JMP2     | 1-3              | Channel 3 not used. OUT3 current sink disabled.                                                    |
-| OUT3   | JMP2     | 1-4              | Channel 3 shorted to GND to simulate a fault.                                                      |
-| OUT4   | JMP5     | 1-2*             | Channel 4 operational; connect an HB LED string** between VOUT and OUT4. Bleed resistor connected. |
-| OUT4   | JMP5     | 1-3              | Channel 4 not used. OUT4 current sink disabled.                                                    |
-| OUT4   | JMP5     | 1-4              | Channel 4 shorted to GND to simulate a fault.                                                      |
-| OUT5   | JMP7     | 1-2*             | Channel 5 operational; connect an HB LED string** between VOUT and OUT5. Bleed resistor connected. |
-| OUT5   | JMP7     | 1-3              | Channel 5 not used. OUT5 current sink disabled.                                                    |
-| OUT5   | JMP7     | 1-4              | Channel 5 shorted to GND to simulate a fault.                                                      |
-| OUT6   | JMP6     | 1-2*             | Channel 6 operational; connect an HB LED string** between VOUT and OUT6. Bleed resistor connected. |
-| OUT6   | JMP6     | 1-3              | Channel 6 not used. OUT6 current sink disabled.                                                    |
-| OUT6   | JMP6     | 1-4              | Channel 6 shorted to GND to simulate a fault.                                                      |
+| OUT_ | JUMPER | SHUNT POSITION | CHANNEL OPERATION |
+| - | - | - | - |
+| OUT1 | JMP3 | 1-2* | Channel 1 operational; connect an HB LED string** between VOUT and OUT1. Bleed resistor connected. |
+| OUT1 | JMP3 | 1-3 | Channel 1 not used. OUT1 current sink disabled. |
+| OUT1 | JMP3 | 1-4 | Channel 1 shorted to GND to simulate a fault. |
+| OUT2 | JMP4 | 1-2* | Channel 2 operational; connect an HB LED string** between VOUT and OUT2. Bleed resistor connected. |
+| OUT2 | JMP4 | 1-3 | Channel 2 not used. OUT2 current sink disabled. |
+| OUT2 | JMP4 | 1-4 | Channel 2 shorted to GND to simulate a fault. |
+| OUT3 | JMP2 | 1-2* | Channel 3 operational; connect an HB LED string** between VOUT and OUT3. Bleed resistor connected. |
+| OUT3 | JMP2 | 1-3 | Channel 3 not used. OUT3 current sink disabled. |
+| OUT3 | JMP2 | 1-4 | Channel 3 shorted to GND to simulate a fault. |
+| OUT4 | JMP5 | 1-2* | Channel 4 operational; connect an HB LED string** between VOUT and OUT4. Bleed resistor connected. |
+| OUT4 | JMP5 | 1-3 | Channel 4 not used. OUT4 current sink disabled. |
+| OUT4 | JMP5 | 1-4 | Channel 4 shorted to GND to simulate a fault. |
+| OUT5 | JMP7 | 1-2* | Channel 5 operational; connect an HB LED string** between VOUT and OUT5. Bleed resistor connected. |
+| OUT5 | JMP7 | 1-3 | Channel 5 not used. OUT5 current sink disabled. |
+| OUT5 | JMP7 | 1-4 | Channel 5 shorted to GND to simulate a fault. |
+| OUT6 | JMP6 | 1-2* | Channel 6 operational; connect an HB LED string** between VOUT and OUT6. Bleed resistor connected. |
+| OUT6 | JMP6 | 1-3 | Channel 6 not used. OUT6 current sink disabled. |
+| OUT6 | JMP6 | 1-4 | Channel 6 shorted to GND to simulate a fault. |
 
 *Default position. **The series-connected HB LED string must be rated to no less than 225mA.
 
@@ -293,10 +293,10 @@ For additional information on the device's temperature foldback operation, refer
 
 ## Table 7. TEMP Pin Connection (J4)
 
-| SHUNT POSITION   | TEMP PIN                                    | EV KIT OPERATION              |
-|------------------|---------------------------------------------|-------------------------------|
-| 1-2*             | TEMP connected to V18                       | Temperature foldback disabled |
-| 2-3              | TEMP connected to NTC through 2k Ω resistor | Temperature foldback enabled  |
+| SHUNT POSITION | TEMP PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2* | TEMP connected to V18 | Temperature foldback disabled |
+| 2-3 | TEMP connected to NTC through 2k Ω resistor | Temperature foldback enabled |
 
 *Default position.
 
@@ -308,11 +308,11 @@ Refer to the Diagnostic and FLTB Output section  in  the  MAX25561 IC and MAX255
 
 ## Table 8. FLTB Pull-up Voltage Selection (J6, J23, J24)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | FLTB PULL-UP VOLTAGE             |
-|------------------|------------------|------------------|----------------------------------|
-| J6               | J23              | J24              |                                  |
-| 1-2              | Closed           | Closed           | External, DS4 signaling enabled  |
-| 1-2              | Open             | Closed           | External, DS4 signaling disabled |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | FLTB PULL-UP VOLTAGE |
+| - | - | - | - |
+| J6 | J23 | J24 |  |
+| 1-2 | Closed | Closed | External, DS4 signaling enabled |
+| 1-2 | Open | Closed | External, DS4 signaling disabled |
 
 *Default position.
 
@@ -350,8 +350,8 @@ Refer to the Automatic Fade-In/Fade-Out During Dimming section in the MAX25561 I
 
 ## Ordering Information
 
-| PART            | TYPE                 |
-|-----------------|----------------------|
+| PART | TYPE |
+| - | - |
 | MAX25561EVKITA# | EV Kit (MAX25561 IC) |
 | MAX25561EVKITB# | EV Kit (MAX25560 IC) |
 
@@ -359,13 +359,13 @@ Refer to the Automatic Fade-In/Fade-Out During Dimming section in the MAX25561 I
 
 ## MAX25561 EV Kit Bill of Materials
 
-| PART                                           | DNI   | MFG PART #                        |   QTY | DESCRIPTION                                                                                                          |
-|------------------------------------------------|-------|-----------------------------------|-------|----------------------------------------------------------------------------------------------------------------------|
-| 1V8PICO, 3V3PICO, BATT, NGATE, NTC, SENSE, V18 | -     | 5005                              |     7 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| BATT_IN, PGND                                  | -     | 6095                              |     2 | CONNECTOR; FEMALE; PANELMOUNT; NON- INSULATED RECESSED HEAD BANANA JACK; STRAIGHT THROUGH; 1PIN                      |
-| C2, C14, C18                                   | -     | UMK107AB7105KA; CC0603KRX7R9BB105 |     3 | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC                                                                         |
-| C3                                             | -     | GRM188C71E225KE11                 |     1 | CAP; SMT (0603); 2.2UF; 10%; 25V; X7S; CERAMIC                                                                       |
-| C4, C5                                         | -     | C0603C223K5RAC; GRM188R71H223K;   |     2 | CAP; SMT (0603); 0.022UF; 10%; 50V; X7R; CERAMIC                                                                     |
+| PART | DNI | MFG PART # | QTY | DESCRIPTION |
+| - | - | - | - | - |
+| 1V8PICO, 3V3PICO, BATT, NGATE, NTC, SENSE, V18 | - | 5005 | 7 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| BATT_IN, PGND | - | 6095 | 2 | CONNECTOR; FEMALE; PANELMOUNT; NON- INSULATED RECESSED HEAD BANANA JACK; STRAIGHT THROUGH; 1PIN |
+| C2, C14, C18 | - | UMK107AB7105KA; CC0603KRX7R9BB105 | 3 | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC |
+| C3 | - | GRM188C71E225KE11 | 1 | CAP; SMT (0603); 2.2UF; 10%; 25V; X7S; CERAMIC |
+| C4, C5 | - | C0603C223K5RAC; GRM188R71H223K; | 2 | CAP; SMT (0603); 0.022UF; 10%; 50V; X7R; CERAMIC |
 
 www.analog.com
 
@@ -375,84 +375,84 @@ www.analog.com
 
 ## MAX25561 Evaluation Kit
 
-|                                                                                         |    | C1608X7R1H223K080AA; GCJ188R71H223KA01                                              |    |                                                                                          |
-|-----------------------------------------------------------------------------------------|----|-------------------------------------------------------------------------------------|----|------------------------------------------------------------------------------------------|
-| C6, C52                                                                                 | -  | C0603C100K1GAC                                                                      |  2 | CAP; SMT (0603); 10PF; 10%; 100V; C0G; CERAMIC                                           |
-| C8                                                                                      | -  | C0603H101J5GAC                                                                      |  1 | CAP; SMT (0603); 100PF; 5%; 50V; C0G; CERAMIC                                            |
-| C9, C15, C19, C35, C38, C53, C68                                                        | -  | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K |  7 | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                                          |
-| C11                                                                                     | -  | C0603C683J5RAC; C0603X683J5RAC                                                      |  1 | CAP; SMT (0603); 0.068UF; 5%; 50V; X7R; CERAMIC                                          |
-| C20, C34                                                                                | -  | C2012X7R1H225K125AC                                                                 |  2 | CAP; SMT (0805); 2.2UF; 10%; 50V; X7R; CERAMIC                                           |
-| C22                                                                                     | -  | EEE-TG1H470UP                                                                       |  1 | CAP; SMT (CASE_F); 47UF; 20%; 50V; ALUMINUM- ELECTROLYTIC                                |
-| C36, C37                                                                                | -  | GRM32ER71H106KA12; CL32B106KBJNNN; UMJ325KB7106KMH; 12105C106K4Z2A                  |  2 | CAP; SMT (1210); 10UF; 10%; 50V; X7R; CERAMIC                                            |
-| C49                                                                                     | -  | 06035C101JAT                                                                        |  1 | CAP; SMT (0603); 100PF; 5%; 50V; X7R; CERAMIC                                            |
-| C71                                                                                     | -  | 50HVP56M                                                                            |  1 | CAP; SMT; 56UF; 20%; 50V; ALUMINUM-                                                      |
-| D9                                                                                      | -  | B160B-13-F                                                                          |  1 | DIODE; SCH; SMB (DO-214AA); PIV=60V; IF=1A                                               |
-| D10                                                                                     | -  | PMEG100T050ELPE-Q                                                                   |  1 | DIODE; SCH; SMT (SOT-1289); PIV=100V; IF=5A                                              |
-| D11                                                                                     | -  | CMPD914E                                                                            |  1 | DIODE; SWT; SMT (SOT23-3); PIV=150V; IF=0.1A                                             |
-| D13                                                                                     | -  | 1N4148WT                                                                            |  1 | DIODE; SWT; SMT (SOD-523); PIV=75V; IF=0.25A                                             |
-| DIM, EN, EXT_PU, FLT, GND7-GND9, GND11-GND14, OUT1-OUT6, SCL, SDA, SYNC, VBOOST1, VTEMP | -  | 9020 BUSS                                                                           | 22 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
-| DS2                                                                                     | -  | LGL29K-F2J1-24-Z                                                                    |  1 | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A                                     |
-| DS4                                                                                     | -  | LTST-C170EKT                                                                        |  1 | DIODE; LED; STANDARD; RED; SMT (0805); PIV=2.0V; IF=0.02A;                               |
-| J1, J2, J4-J6                                                                           | -  | PEC03SAAN                                                                           |  5 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                |
-| J3, J7-J14, J18- J21, J23, J24                                                          | -  | PBC02SAAN                                                                           | 15 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                |
-| J16                                                                                     | -  | DF11-6DP-2DSA(24)                                                                   |  1 | CONNECTOR; MALE; THROUGH HOLE; DF11 SERIES; DOUBLE-ROW CONNECTOR; STRAIGHT; 6PINS;       |
-| J25                                                                                     | -  | HTSW-112-11-G-S-RA                                                                  |  1 | CONNECTOR; MALE; THROUGH HOLE; SQUARE POST HEADER; RIGHT ANGLE; 12PINS ;                 |
+|  |  | C1608X7R1H223K080AA; GCJ188R71H223KA01 |  |  |
+| - | - | - | - | - |
+| C6, C52 | - | C0603C100K1GAC | 2 | CAP; SMT (0603); 10PF; 10%; 100V; C0G; CERAMIC |
+| C8 | - | C0603H101J5GAC | 1 | CAP; SMT (0603); 100PF; 5%; 50V; C0G; CERAMIC |
+| C9, C15, C19, C35, C38, C53, C68 | - | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | 7 | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |
+| C11 | - | C0603C683J5RAC; C0603X683J5RAC | 1 | CAP; SMT (0603); 0.068UF; 5%; 50V; X7R; CERAMIC |
+| C20, C34 | - | C2012X7R1H225K125AC | 2 | CAP; SMT (0805); 2.2UF; 10%; 50V; X7R; CERAMIC |
+| C22 | - | EEE-TG1H470UP | 1 | CAP; SMT (CASE_F); 47UF; 20%; 50V; ALUMINUM- ELECTROLYTIC |
+| C36, C37 | - | GRM32ER71H106KA12; CL32B106KBJNNN; UMJ325KB7106KMH; 12105C106K4Z2A | 2 | CAP; SMT (1210); 10UF; 10%; 50V; X7R; CERAMIC |
+| C49 | - | 06035C101JAT | 1 | CAP; SMT (0603); 100PF; 5%; 50V; X7R; CERAMIC |
+| C71 | - | 50HVP56M | 1 | CAP; SMT; 56UF; 20%; 50V; ALUMINUM- |
+| D9 | - | B160B-13-F | 1 | DIODE; SCH; SMB (DO-214AA); PIV=60V; IF=1A |
+| D10 | - | PMEG100T050ELPE-Q | 1 | DIODE; SCH; SMT (SOT-1289); PIV=100V; IF=5A |
+| D11 | - | CMPD914E | 1 | DIODE; SWT; SMT (SOT23-3); PIV=150V; IF=0.1A |
+| D13 | - | 1N4148WT | 1 | DIODE; SWT; SMT (SOD-523); PIV=75V; IF=0.25A |
+| DIM, EN, EXT_PU, FLT, GND7-GND9, GND11-GND14, OUT1-OUT6, SCL, SDA, SYNC, VBOOST1, VTEMP | - | 9020 BUSS | 22 | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| DS2 | - | LGL29K-F2J1-24-Z | 1 | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A |
+| DS4 | - | LTST-C170EKT | 1 | DIODE; LED; STANDARD; RED; SMT (0805); PIV=2.0V; IF=0.02A; |
+| J1, J2, J4-J6 | - | PEC03SAAN | 5 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| J3, J7-J14, J18- J21, J23, J24 | - | PBC02SAAN | 15 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| J16 | - | DF11-6DP-2DSA(24) | 1 | CONNECTOR; MALE; THROUGH HOLE; DF11 SERIES; DOUBLE-ROW CONNECTOR; STRAIGHT; 6PINS; |
+| J25 | - | HTSW-112-11-G-S-RA | 1 | CONNECTOR; MALE; THROUGH HOLE; SQUARE POST HEADER; RIGHT ANGLE; 12PINS ; |
 
 ## Evaluates: MAX25561, MAX25560
 
 ## MAX25561 Evaluation Kit
 
-| JMP2-JMP7                                  | -   | 22-28-4043                                                                        |   6 | CONNECTOR; MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 4PINS                                          |
-|--------------------------------------------|-----|-----------------------------------------------------------------------------------|-----|------------------------------------------------------------------------------------------------------------------|
-| L1                                         | -   | SRP1238A-R60M                                                                     |   1 | INDUCTOR; SMT; SHIELDED; 0.6UH; 20%; 29A                                                                         |
-| L2                                         | -   | XAL1510-472ME                                                                     |   1 | INDUCTOR; SMT; COMPOSITE; 4.7UH; 20%; 29A                                                                        |
-| Q1                                         | -   | BSS84                                                                             |   1 | ENHANCEMENT MODE FIELD EFFECT TRANSISTOR, P-CHANNEL, SOT-23, PD=0.36W, ID=-0.13A, VDSS=-50V, -55degC TO +150degC |
-| Q2                                         | -   | NTMFS5C673NLT1G                                                                   |   1 | TRAN; NCH; MOSFET; SO-8FL; PD-(46W); I-(50A); V- (60V)                                                           |
-| Q3                                         | -   | NVMFS5C677NLT1G                                                                   |   1 | TRAN; NCH; POWER MOSFET; SO-8FL; PD-(3.5W); I-(36A); V-(60V)                                                     |
-| R1                                         | -   | CRCW06036K04FK                                                                    |   1 | RES; SMT (0603); 6.04K; 1%; +/-100PPM/DEGC; 0.1000W                                                              |
-| R2                                         | -   | CRCW06033K00FK                                                                    |   1 | RES; SMT (0603); 3K; 1%; +/-100PPM/DEGC; 0.1000W                                                                 |
-| R3                                         | -   | CRCW06030000Z0                                                                    |   1 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                                      |
-| R4, R20, R52-R54, R56                      | -   | MCR03EZPFX2002; ERJ- 3EKF2002; CR0603-FX- 2002ELF; CRCW060320K0FK; RMCF0603FT20K0 |   6 | RES; SMT (0603); 20K; 1%; +/-100PPM/DEGC; 0.1000W                                                                |
-| R5, R35                                    | -   | CRCW060315K0FK                                                                    |   2 | RES; SMT (0603); 15K; 1%; +/-100PPM/DEGC; 0.1000W                                                                |
-| R6, R11                                    | -   | CRCW06031K50FK                                                                    |   2 | RES; SMT (0603); 1.5K; 1%; +/-100PPM/DEGC; 0.1000W                                                               |
-| R7                                         | -   | ERJ-3EKF6492                                                                      |   1 | RES; SMT (0603); 64.9K; 1%; +/-100PPM/DEGC; 0.1000W                                                              |
-| R10                                        | -   | LRC-LRZ2010LF-R000                                                                |   1 | RES; SMT (2010); 0; JUMPER; CURRENT SENSE                                                                        |
-| R12                                        | -   | CRCW06032K00FKEAHP                                                                |   1 | RES; SMT (0603); 2K; 1%; +/-100PPM/DEGK; 0.2500W                                                                 |
-| R14, R16                                   | -   | CHPHT0603K1002FGT                                                                 |   2 | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.0125W                                                                |
-| R15                                        | -   | CR0603-FX- 1001ELF;RC0603FR-071KL                                                 |   1 | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W                                                                 |
-| R17                                        | -   | CRCW06031M00FK; MCR03EZPFX1004                                                    |   1 | RES; SMT (0603); 1M; 1%; +/-100PPM/DEGC; 0.1000W                                                                 |
-| R18, R22, R26, R27, R48, R50, R51, R63-R74 | -   | CRCW06030000ZS; MCR03EZPJ000; ERJ- 3GEY0R00; CR0603AJ/-000ELF                     |  19 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                                      |
-| R21                                        | -   | TNPW060310K0BE; RN731JTTD1002B                                                    |   1 | RES; SMT (0603); 10K; 0.10%; +/-25PPM/DEGK; 0.1000W                                                              |
-| R23, R24                                   | -   | TLRP3A30DR012F                                                                    |   2 | RES; SMT (2512); 0.012; 1%; +/-50PPM/DEGC; 3W;                                                                   |
-| R29, R34, R36- R39, R61                    | -   | CRCW06039K10FKEAC                                                                 |   7 | RES; SMT (0603); 9.1K; 1%; +/-100PPM/DEGK; 0.1000W                                                               |
+| JMP2-JMP7 | - | 22-28-4043 | 6 | CONNECTOR; MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 4PINS |
+| - | - | - | - | - |
+| L1 | - | SRP1238A-R60M | 1 | INDUCTOR; SMT; SHIELDED; 0.6UH; 20%; 29A |
+| L2 | - | XAL1510-472ME | 1 | INDUCTOR; SMT; COMPOSITE; 4.7UH; 20%; 29A |
+| Q1 | - | BSS84 | 1 | ENHANCEMENT MODE FIELD EFFECT TRANSISTOR, P-CHANNEL, SOT-23, PD=0.36W, ID=-0.13A, VDSS=-50V, -55degC TO +150degC |
+| Q2 | - | NTMFS5C673NLT1G | 1 | TRAN; NCH; MOSFET; SO-8FL; PD-(46W); I-(50A); V- (60V) |
+| Q3 | - | NVMFS5C677NLT1G | 1 | TRAN; NCH; POWER MOSFET; SO-8FL; PD-(3.5W); I-(36A); V-(60V) |
+| R1 | - | CRCW06036K04FK | 1 | RES; SMT (0603); 6.04K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R2 | - | CRCW06033K00FK | 1 | RES; SMT (0603); 3K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R3 | - | CRCW06030000Z0 | 1 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
+| R4, R20, R52-R54, R56 | - | MCR03EZPFX2002; ERJ- 3EKF2002; CR0603-FX- 2002ELF; CRCW060320K0FK; RMCF0603FT20K0 | 6 | RES; SMT (0603); 20K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R5, R35 | - | CRCW060315K0FK | 2 | RES; SMT (0603); 15K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R6, R11 | - | CRCW06031K50FK | 2 | RES; SMT (0603); 1.5K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R7 | - | ERJ-3EKF6492 | 1 | RES; SMT (0603); 64.9K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R10 | - | LRC-LRZ2010LF-R000 | 1 | RES; SMT (2010); 0; JUMPER; CURRENT SENSE |
+| R12 | - | CRCW06032K00FKEAHP | 1 | RES; SMT (0603); 2K; 1%; +/-100PPM/DEGK; 0.2500W |
+| R14, R16 | - | CHPHT0603K1002FGT | 2 | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.0125W |
+| R15 | - | CR0603-FX- 1001ELF;RC0603FR-071KL | 1 | RES; SMT (0603); 1K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R17 | - | CRCW06031M00FK; MCR03EZPFX1004 | 1 | RES; SMT (0603); 1M; 1%; +/-100PPM/DEGC; 0.1000W |
+| R18, R22, R26, R27, R48, R50, R51, R63-R74 | - | CRCW06030000ZS; MCR03EZPJ000; ERJ- 3GEY0R00; CR0603AJ/-000ELF | 19 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
+| R21 | - | TNPW060310K0BE; RN731JTTD1002B | 1 | RES; SMT (0603); 10K; 0.10%; +/-25PPM/DEGK; 0.1000W |
+| R23, R24 | - | TLRP3A30DR012F | 2 | RES; SMT (2512); 0.012; 1%; +/-50PPM/DEGC; 3W; |
+| R29, R34, R36- R39, R61 | - | CRCW06039K10FKEAC | 7 | RES; SMT (0603); 9.1K; 1%; +/-100PPM/DEGK; 0.1000W |
 
 ## Evaluates: MAX25561, MAX25560
 
 ## MAX25561 Evaluation Kit
 
-| R31              | -   | CRCW06034K30FK                                |   1 | RES; SMT (0603); 4.3K; 1%; +/-100PPM/DEGK; 0.1000W                                                                                                                                           |
-|------------------|-----|-----------------------------------------------|-----|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R32              | -   | CRCW06031K80FK                                |   1 | RES; SMT (0603); 1.8K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                           |
-| R33              | -   | ERJ-3RQF4R7                                   |   1 | RES; SMT (0603); 4.7; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                            |
-| R40              | -   | CRCW060310R0FK; MCR03EZPFX10R0; ERJ- 3EKF10R0 |   1 | RES; SMT (0603); 10; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                             |
-| R43              | -   | CRCW08050000ZS; RC2012J000                    |   1 | RES; SMT (0805); 0; JUMPER; JUMPER; 0.1250W                                                                                                                                                  |
-| R44              | -   | RT0805BRD0736KL                               |   1 | RES; SMT (0805); 36K; 0.10%; +/-25PPM/DEGC; 0.1250W;                                                                                                                                         |
-| R45              | -   | TNPW08051K00BE; RN732ATTD1001B                |   1 | RES; SMT (0805); 1K; 0.10%; +/-25PPM/DEGK; 0.1250W                                                                                                                                           |
-| R46              | -   | CPF0603B22KE                                  |   1 | RES; SMT (0603); 22K; 0.10%; +/-25PPM/DEGC; 0.0630W                                                                                                                                          |
-| R75              | -   | ERJ-3EKF2402                                  |   1 | RES; SMT (0603); 24K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                            |
-| R76, R77, R79    | -   | WSR5R0660D                                    |   3 | RES; SMT (4527); 0.066; 0.5%; +/-75PPM/DEGC; 5W;                                                                                                                                             |
-| R78              | -   | CRCW060333K0FK                                |   1 | RES; SMT (0603); 33K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                            |
-| R80              | -   | CRCW060343K0FK                                |   1 | RES; SMT (0603); 43K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                            |
-| R81              | -   | CRCW060356K0FK                                |   1 | RES; SMT (0603); 56K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                            |
-| R82              | -   | CRCW060368K0FK                                |   1 | RES; SMT (0603); 68K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                            |
-| RT1              | -   | NTCLE100E3103G                                |   1 | THERMISTOR; THROUGH HOLE-RADIAL LEAD; 10K OHM; TOL=+/-2%                                                                                                                                     |
-| SPACER1- SPACER4 | -   | 9032                                          |   4 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                                                    |
-| TP1, TP2         | -   | 5011                                          |   2 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                      |
-| U1               | -   | MAX25561ATJ/V+/MAX25560AT J/V+                |   1 | EVKIT PART - IC; 6-CHANNEL HIGH-CURRENT WHITE LED BACKLIGHT DRIVER WITH BOOST CONTROLLER; PACKAGE OUTLINE DRAWING 21- 0140; LAND PATTERN DRAWING: 90-0603; PACKAGE CODE: T3255-6C; TQFN32-EP |
-| U3               | -   | MAX32625PICO                                  |   1 | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD;                                                                             |
-| PCB              | -   | MAX25561                                      |   1 | PCB:MAX25561                                                                                                                                                                                 |
-| C16, C25, C42    | DNI | C2012X7R1H225K125AC                           |   0 | CAP; SMT (0805); 2.2UF; 10%; 50V; X7R; CERAMIC                                                                                                                                               |
-| C21, C74         | DNI | CGA3EANP02A103J080AC                          |   0 | CAP; SMT (0603); 0.01UF; 5%; 100V; C0G; CERAMIC                                                                                                                                              |
+| R31 | - | CRCW06034K30FK | 1 | RES; SMT (0603); 4.3K; 1%; +/-100PPM/DEGK; 0.1000W |
+| - | - | - | - | - |
+| R32 | - | CRCW06031K80FK | 1 | RES; SMT (0603); 1.8K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R33 | - | ERJ-3RQF4R7 | 1 | RES; SMT (0603); 4.7; 1%; +/-100PPM/DEGC; 0.1000W |
+| R40 | - | CRCW060310R0FK; MCR03EZPFX10R0; ERJ- 3EKF10R0 | 1 | RES; SMT (0603); 10; 1%; +/-100PPM/DEGC; 0.1000W |
+| R43 | - | CRCW08050000ZS; RC2012J000 | 1 | RES; SMT (0805); 0; JUMPER; JUMPER; 0.1250W |
+| R44 | - | RT0805BRD0736KL | 1 | RES; SMT (0805); 36K; 0.10%; +/-25PPM/DEGC; 0.1250W; |
+| R45 | - | TNPW08051K00BE; RN732ATTD1001B | 1 | RES; SMT (0805); 1K; 0.10%; +/-25PPM/DEGK; 0.1250W |
+| R46 | - | CPF0603B22KE | 1 | RES; SMT (0603); 22K; 0.10%; +/-25PPM/DEGC; 0.0630W |
+| R75 | - | ERJ-3EKF2402 | 1 | RES; SMT (0603); 24K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R76, R77, R79 | - | WSR5R0660D | 3 | RES; SMT (4527); 0.066; 0.5%; +/-75PPM/DEGC; 5W; |
+| R78 | - | CRCW060333K0FK | 1 | RES; SMT (0603); 33K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R80 | - | CRCW060343K0FK | 1 | RES; SMT (0603); 43K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R81 | - | CRCW060356K0FK | 1 | RES; SMT (0603); 56K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R82 | - | CRCW060368K0FK | 1 | RES; SMT (0603); 68K; 1%; +/-100PPM/DEGC; 0.1000W |
+| RT1 | - | NTCLE100E3103G | 1 | THERMISTOR; THROUGH HOLE-RADIAL LEAD; 10K OHM; TOL=+/-2% |
+| SPACER1- SPACER4 | - | 9032 | 4 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| TP1, TP2 | - | 5011 | 2 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| U1 | - | MAX25561ATJ/V+/MAX25560AT J/V+ | 1 | EVKIT PART - IC; 6-CHANNEL HIGH-CURRENT WHITE LED BACKLIGHT DRIVER WITH BOOST CONTROLLER; PACKAGE OUTLINE DRAWING 21- 0140; LAND PATTERN DRAWING: 90-0603; PACKAGE CODE: T3255-6C; TQFN32-EP |
+| U3 | - | MAX32625PICO | 1 | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD; |
+| PCB | - | MAX25561 | 1 | PCB:MAX25561 |
+| C16, C25, C42 | DNI | C2012X7R1H225K125AC | 0 | CAP; SMT (0805); 2.2UF; 10%; 50V; X7R; CERAMIC |
+| C21, C74 | DNI | CGA3EANP02A103J080AC | 0 | CAP; SMT (0603); 0.01UF; 5%; 100V; C0G; CERAMIC |
 
 www.analog.com
 
@@ -462,22 +462,22 @@ Analog Devices | 12
 
 ## MAX25561 Evaluation Kit
 
-| C23, C24                                   | DNI   | GRM32ER71H106KA12; CL32B106KBJNNN; UMJ325KB7106KMH; 12105C106K4Z2A                  |   0 | CAP; SMT (1210); 10UF; 10%; 50V; X7R; CERAMIC                         |
-|--------------------------------------------|-------|-------------------------------------------------------------------------------------|-----|-----------------------------------------------------------------------|
-| C26-C30, C32, C33, C75, C77, C79, C81, C83 | DNI   | GRM1885C1H102FA01                                                                   |   0 | CAP; SMT (0603); 1000PF; 1%; 50V; C0G; CERAMIC                        |
-| C31, C76, C78, C80, C82, C84               | DNI   | GRM1885C1H102JA01; C1608C0G1H102J080AA; GCM1885C1H102JA16                           |   0 | CAP; SMT (0603); 1000PF; 5%; 50V; C0G; CERAMIC                        |
-| C39, C40                                   | DNI   | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K |   0 | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                       |
-| C59, C64                                   | DNI   | C1608X8R1H152K080; GCM188R91H152KA01                                                |   0 | CAP; SMT (0603); 1500PF; 10%; 50V; X8R; CERAMIC                       |
-| R8                                         | DNI   | CRCW06031M00FK; MCR03EZPFX1004                                                      |   0 | RES; SMT (0603); 1M; 1%; +/-100PPM/DEGC; 0.1000W                      |
-| R9, R13, R25                               | DNI   | SLN5TTED68L0D                                                                       |   0 | RES; SMT (4527); 0.068; 0.5%; +/-75PPM/DEGC; 7W                       |
-| R19                                        | DNI   | CHPHT0603K1002FGT                                                                   |   0 | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.0125W                     |
-| R28                                        | DNI   | TLRP3A30DR012F                                                                      |   0 | RES; SMT (2512); 0.012; 1%; +/-50PPM/DEGC; 3W;                        |
-| R30                                        | DNI   | LRC-LRZ2010LF-R000                                                                  |   0 | RES; SMT (2010); 0; JUMPER; CURRENT SENSE                             |
-| R41, R42                                   | DNI   | ERJ-3RQF4R7                                                                         |   0 | RES; SMT (0603); 4.7; 1%; +/-100PPM/DEGC; 0.1000W                     |
-| R47, R49, R57- R60                         | DNI   | CRCW060347R0FK                                                                      |   0 | RES; SMT (0603); 47; 1%; +/-100PPM/DEGC; 0.1000W                      |
-| C1                                         | DNI   | N/A                                                                                 |   0 | CAPACITOR; SMT (0603); OPEN; FORMFACTOR                               |
-| C7                                         | DNI   | N/A                                                                                 |   0 | EVKIT USE ONLY;DUAL PACKAGE OUTLINE 0603 AND 0805 NON-POLAR CAPACITOR |
-| C63                                        | DNI   | N/A                                                                                 |   0 | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                              |
+| C23, C24 | DNI | GRM32ER71H106KA12; CL32B106KBJNNN; UMJ325KB7106KMH; 12105C106K4Z2A | 0 | CAP; SMT (1210); 10UF; 10%; 50V; X7R; CERAMIC |
+| - | - | - | - | - |
+| C26-C30, C32, C33, C75, C77, C79, C81, C83 | DNI | GRM1885C1H102FA01 | 0 | CAP; SMT (0603); 1000PF; 1%; 50V; C0G; CERAMIC |
+| C31, C76, C78, C80, C82, C84 | DNI | GRM1885C1H102JA01; C1608C0G1H102J080AA; GCM1885C1H102JA16 | 0 | CAP; SMT (0603); 1000PF; 5%; 50V; C0G; CERAMIC |
+| C39, C40 | DNI | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | 0 | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |
+| C59, C64 | DNI | C1608X8R1H152K080; GCM188R91H152KA01 | 0 | CAP; SMT (0603); 1500PF; 10%; 50V; X8R; CERAMIC |
+| R8 | DNI | CRCW06031M00FK; MCR03EZPFX1004 | 0 | RES; SMT (0603); 1M; 1%; +/-100PPM/DEGC; 0.1000W |
+| R9, R13, R25 | DNI | SLN5TTED68L0D | 0 | RES; SMT (4527); 0.068; 0.5%; +/-75PPM/DEGC; 7W |
+| R19 | DNI | CHPHT0603K1002FGT | 0 | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.0125W |
+| R28 | DNI | TLRP3A30DR012F | 0 | RES; SMT (2512); 0.012; 1%; +/-50PPM/DEGC; 3W; |
+| R30 | DNI | LRC-LRZ2010LF-R000 | 0 | RES; SMT (2010); 0; JUMPER; CURRENT SENSE |
+| R41, R42 | DNI | ERJ-3RQF4R7 | 0 | RES; SMT (0603); 4.7; 1%; +/-100PPM/DEGC; 0.1000W |
+| R47, R49, R57- R60 | DNI | CRCW060347R0FK | 0 | RES; SMT (0603); 47; 1%; +/-100PPM/DEGC; 0.1000W |
+| C1 | DNI | N/A | 0 | CAPACITOR; SMT (0603); OPEN; FORMFACTOR |
+| C7 | DNI | N/A | 0 | EVKIT USE ONLY;DUAL PACKAGE OUTLINE 0603 AND 0805 NON-POLAR CAPACITOR |
+| C63 | DNI | N/A | 0 | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
 
 DNI → Do Not Install
 
@@ -539,10 +539,10 @@ MAX25561 EV Kit Component Placement Guide -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION       | PAGES CHANGED   |
-|-------------------|-----------------|-------------------|-----------------|
-|                 0 | 12/23           | Initial release   | -               |
-|                 1 | 2/24            | Added MAX25560 IC | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/23 | Initial release | - |
+| 1 | 2/24 | Added MAX25560 IC | All |
 
 <!-- image -->
 

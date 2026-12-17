@@ -9,21 +9,21 @@ The MAX686 requires a +2.7V to +5.5V supply at VIN, but the inductor can be powe
 
 ## Ordering Information
 
-| PART        | TEMP. RANGE   | IC PACKAGE   |
-|-------------|---------------|--------------|
-| MAX686EVKIT | 0°C to +70°C  | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX686EVKIT | 0°C to +70°C | 16 QSOP |
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                   |
-|-----------------------|-------|-------------------------------------------------------------------------------|
-| C1, C8                |     2 | 15µF, 35V tantalum capacitors AVX TPSD156M035R0300 or Sprague 593D156X0035E2W |
-| C2                    |     1 | 4.7µF, 35V tantalum capacitor AVX TPSC475M035R0600 or Sprague 595D475X0035C   |
-| C3                    |     1 | 1µF ceramic capacitor                                                         |
-| C4, C5, C11, C12, C13 |     5 | 0.1µF ceramic capacitors                                                      |
-| C6                    |     1 | 2.2µF, 25V ceramic capacitor United Chemi-Con/Marcon THCR30E1E225Z            |
-| C7                    |     1 | 22pF ceramic capacitor                                                        |
-| C9                    |     1 | 2.2µF, 35V tantalum capacitor AVX TAJB225M035R or Sprague 595D225X0035B       |
-| C10                   |     1 | 100pF ceramic capacitor                                                       |
-| D1, D2, D3            |     3 | Schottky diodes Motorola MBR0540T1                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8 | 2 | 15µF, 35V tantalum capacitors AVX TPSD156M035R0300 or Sprague 593D156X0035E2W |
+| C2 | 1 | 4.7µF, 35V tantalum capacitor AVX TPSC475M035R0600 or Sprague 595D475X0035C |
+| C3 | 1 | 1µF ceramic capacitor |
+| C4, C5, C11, C12, C13 | 5 | 0.1µF ceramic capacitors |
+| C6 | 1 | 2.2µF, 25V ceramic capacitor United Chemi-Con/Marcon THCR30E1E225Z |
+| C7 | 1 | 22pF ceramic capacitor |
+| C9 | 1 | 2.2µF, 35V tantalum capacitor AVX TAJB225M035R or Sprague 595D225X0035B |
+| C10 | 1 | 100pF ceramic capacitor |
+| D1, D2, D3 | 3 | Schottky diodes Motorola MBR0540T1 |
 
 <!-- image -->
 
@@ -50,22 +50,22 @@ The MAX686 requires a +2.7V to +5.5V supply at VIN, but the inductor can be powe
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                    |
-|--------------------------|-------|--------------------------------|
-| D4                       |     0 | Not installed                  |
-| L1, L2                   |     2 | 22µH inductors Sumida CD54-220 |
-| R1, R9                   |     2 | 1M Ω , 1%resistors             |
-| R2, R3, R10, R11         |     4 | 110k Ω , 1% resistors          |
-| R4, R5, R16, R17, Q1     |     0 | Not installed                  |
-| R6, R7, R8, R12 R13, R14 |     6 | 100k Ω , 5% resistors          |
-| R15                      |     1 | 2 Ω , 5% resistor              |
-| R18                      |     1 | 100 Ω , 5% resistor            |
-| U1, U2                   |     2 | MAX686EEE                      |
-| JU1, JU4                 |     2 | 3-pin headers                  |
-| JU2, JU3, JU5, JU6       |     4 | 2-pin headers                  |
-| None                     |     2 | Shunt                          |
-| None                     |     1 | MAX686 PC board                |
-| None                     |     1 | MAX686 data sheet              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D4 | 0 | Not installed |
+| L1, L2 | 2 | 22µH inductors Sumida CD54-220 |
+| R1, R9 | 2 | 1M Ω , 1%resistors |
+| R2, R3, R10, R11 | 4 | 110k Ω , 1% resistors |
+| R4, R5, R16, R17, Q1 | 0 | Not installed |
+| R6, R7, R8, R12 R13, R14 | 6 | 100k Ω , 5% resistors |
+| R15 | 1 | 2 Ω , 5% resistor |
+| R18 | 1 | 100 Ω , 5% resistor |
+| U1, U2 | 2 | MAX686EEE |
+| JU1, JU4 | 2 | 3-pin headers |
+| JU2, JU3, JU5, JU6 | 4 | 2-pin headers |
+| None | 2 | Shunt |
+| None | 1 | MAX686 PC board |
+| None | 1 | MAX686 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -77,17 +77,17 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## Component Suppliers
 
-| SUPPLIER                 | PHONE          | FAX            |
-|--------------------------|----------------|----------------|
-| AVX                      | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft                | (708) 639-6400 | (708) 639-1469 |
-| Coiltronics              | (561) 241-7876 | (561) 241-9339 |
-| Dale-Vishay              | (402) 564-3131 | (402) 563-6418 |
-| Motorola                 | (602) 303-5454 | (602) 994-6430 |
-| Sprague                  | (603) 224-1961 | (603) 224-1430 |
-| Sumida                   | (708) 956-0666 | (708) 956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (708) 639-6400 | (708) 639-1469 |
+| Coiltronics | (561) 241-7876 | (561) 241-9339 |
+| Dale-Vishay | (402) 564-3131 | (402) 563-6418 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (708) 956-0666 | (708) 956-0702 |
 | United Chemi-Con/ Marcon | (847) 696-2000 | (847) 696-9278 |
-| Vishay/Vitramon          | (203) 268-6261 | (203) 452-5670 |
+| Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 
 Note: Please indicate that you are using the MAX686 when contacting these component suppliers.
 
@@ -139,10 +139,10 @@ The 2-pin header JU2 selects the current limit for the positive output circuit, 
 
 ## Table 1. Jumper JU1 Functions (Positive Output)
 
-| SHUNT LOCATION   | SHDN PIN         | MAX686 OUTPUT                          |
-|------------------|------------------|----------------------------------------|
-| 1 & 2            | Connected to GND | Shutdown mode V OUT = V BATT - V DIODE |
-| 2 & 3            | Connected to VIN | MAX686 enabled, V OUT = +18V           |
+| SHUNT LOCATION | SHDN PIN | MAX686 OUTPUT |
+| - | - | - |
+| 1 & 2 | Connected to GND | Shutdown mode V OUT = V BATT - V DIODE |
+| 2 & 3 | Connected to VIN | MAX686 enabled, V OUT = +18V |
 
 <!-- image -->
 
@@ -150,17 +150,17 @@ The 2-pin header JU2 selects the current limit for the positive output circuit, 
 
 Table 2. Jumper JU4 Functions (Negative Output)
 
-| SHUNT LOCATION   | SHDN PIN         | MAX686 OUTPUT                |
-|------------------|------------------|------------------------------|
-| 1 & 2            | Connected to GND | Shutdown mode, V OUT = 0V    |
-| 2 & 3            | Connected to VIN | MAX686 enabled, V OUT = -17V |
+| SHUNT LOCATION | SHDN PIN | MAX686 OUTPUT |
+| - | - | - |
+| 1 & 2 | Connected to GND | Shutdown mode, V OUT = 0V |
+| 2 & 3 | Connected to VIN | MAX686 enabled, V OUT = -17V |
 
 Table 3. Jumpers JU2 and JU3 Functions
 
-| SHUNT LOCATION   | ISET PIN         |   CURRENT LIMIT (mA) |
-|------------------|------------------|----------------------|
-| On               | Connected to GND |                  250 |
-| Off              | Connected to VIN |                  500 |
+| SHUNT LOCATION | ISET PIN | CURRENT LIMIT (mA) |
+| - | - | - |
+| On | Connected to GND | 250 |
+| Off | Connected to VIN | 500 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

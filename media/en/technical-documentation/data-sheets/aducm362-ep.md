@@ -103,29 +103,29 @@ Tel: 781.329.4700
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1   |
-|-------------------------------------------------------------------------------------------------------------|
-| Enhanced Product Features ............................................................ 1                    |
-| Applications....................................................................................... 1       |
-| Revision History ............................................................................... 2          |
-| General Description......................................................................... 3              |
-| Functional Block Diagram .............................................................. 4                   |
-| Specifications..................................................................................... 5       |
-| Microcontroller Electrical Specifications.................................. 5                               |
-| Absolute Maximum Ratings..........................................................10                        |
+| Features .............................................................................................. 1 |
+| - |
+| Enhanced Product Features ............................................................ 1 |
+| Applications....................................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| General Description......................................................................... 3 |
+| Functional Block Diagram .............................................................. 4 |
+| Specifications..................................................................................... 5 |
+| Microcontroller Electrical Specifications.................................. 5 |
+| Absolute Maximum Ratings..........................................................10 |
 
 ## REVISION HISTORY
 
 1/2021-Revision 0: Initial Version
 
-| Thermal Resistance....................................................................      |   10 |
-|---------------------------------------------------------------------------------------------|------|
-| Electrostatic Discharge (ESD) Ratings....................................                   |   10 |
-| ESD Caution................................................................................ |   10 |
-| Pin Configuration and Function Descriptions...........................                      |   11 |
-| Typical Performance Characteristics ...........................................             |   14 |
-| Outline Dimensions.......................................................................   |   15 |
-| Ordering Guide ..........................................................................   |   15 |
+| Thermal Resistance.................................................................... | 10 |
+| - | - |
+| Electrostatic Discharge (ESD) Ratings.................................... | 10 |
+| ESD Caution................................................................................ | 10 |
+| Pin Configuration and Function Descriptions........................... | 11 |
+| Typical Performance Characteristics ........................................... | 14 |
+| Outline Dimensions....................................................................... | 15 |
+| Ordering Guide .......................................................................... | 15 |
 
 ## GENERAL DESCRIPTION
 
@@ -169,224 +169,224 @@ AVDD/IOVDD = 1.8 V to 3.6 V , internal 1.2 V reference, core frequency (fCORE) =
 
 ## Table 1.
 
-| Parameter                                  | Test Conditions/Comments                                                                                                                               | Min        | Typ       | Max        | Unit          |
-|--------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|------------|-----------|------------|---------------|
-| ADC SPECIFICATIONS                         | ADC0 and ADC1                                                                                                                                          |            |           |            |               |
-| Conversion Rate 1                          | Chop off                                                                                                                                               | 3.5        |           | 3906       | Hz            |
-|                                            | Chop on                                                                                                                                                | 3.5        |           | 1302       | Hz            |
-| No Missing Codes 1                         | Chop off, ADC frequency (f ADC ) ≤ 500 Hz                                                                                                              | 24         |           |            | Bits          |
-|                                            | Chop on, f ADC ≤ 250 Hz                                                                                                                                | 24         |           |            | Bits          |
-| Integral Nonlinearity 1                    | Gain = 1, input buffer off                                                                                                                             |            | ±10       |            | ppmofFSR      |
-|                                            | Gain = 2, 4, 8, or 16                                                                                                                                  |            | ±15       |            | ppmofFSR      |
-|                                            | Gain = 32, 64, or 128                                                                                                                                  |            | ±20       |            | ppmofFSR      |
-| Offset Error 2, 3, 4, 5, 6                 | Chop off, and the offset error is in the order of the noise for the programmed gain and update rate following calibration                              |            | ±230/gain |            | µV            |
-|                                            | Chop on 1                                                                                                                                              |            | ±1.0      |            | µV            |
-| Offset Error Drift vs. Temperature 1, 4, 5 | Chop off, gain ≤ 4                                                                                                                                     |            | 1/gain    |            | µV/°C         |
-| Offset Error Lifetime Stability 7          | Chop on Gain = 128                                                                                                                                     |            | 10 1      |            | nV/°C         |
-| Full-Scale Error 1, 4, 5, 6, 8             |                                                                                                                                                        |            | ±0.5/gain |            | µV/1000 Hr mV |
-| Full-Scale Error Lifetime Stability 7      | Gain = 128                                                                                                                                             |            | 70        |            | µV/1000 Hr    |
-| Gain Error Drift vs. Temperature 1, 4, 5   |                                                                                                                                                        |            |           |            | ppm/°C        |
-|                                            | External reference Gain = 1, 2, 4, 8, or 16                                                                                                            |            | ±3        |            |               |
-| PGA Gain Mismatch Error                    | Gain = 32, 64, or 128                                                                                                                                  |            | ±6        |            | ppm/°C        |
-| 1                                          |                                                                                                                                                        |            | ±0.15     |            | %             |
-| Power Supply Rejection                     | External reference Chop on, ADC input = 0.25 V, gain = 4                                                                                               | 95         |           |            | dB            |
-|                                            | Chop off, ADCinput =7.8 mV, gain=128                                                                                                                   | 80         |           |            | dB            |
-| Absolute Input Voltage Range               | Chop off, ADC input = 1 V, gain = 1                                                                                                                    | 90         |           |            | dB            |
-| Unbuffered Mode Buffered Mode              |                                                                                                                                                        | AGND       |           | AVDD       | V             |
-|                                            | Available for all gain settings,G=1to128                                                                                                               | AGND + 0.1 |           | AVDD - 0.1 | V             |
-| Differential Input Voltage Ranges 1        |                                                                                                                                                        |            |           |            |               |
-| Differential Input Voltage Ranges 1        | Gain = 1                                                                                                                                               |            |           | ±V REF     | V             |
-| Differential Input Voltage Ranges 1        | Gain = 2                                                                                                                                               |            |           | ±500       | mV            |
-| Differential Input Voltage Ranges 1        | Gain = 4                                                                                                                                               |            |           | ±250       | mV            |
-| Differential Input Voltage Ranges 1        | Gain = 8                                                                                                                                               |            |           | ±125       | mV            |
-|                                            | Gain = 16                                                                                                                                              |            |           | ±62.5      | mV            |
-| Common-ModeVoltage,V CM 1                  | Ideally,V CM =((AIN+) +(AIN-))/2and gain =2to128,whereAIN+orAIN-refers to any ADC input pin in which the sign indicates a positive or negative voltage | AGND       |           | AVDD       | V             |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| ADC SPECIFICATIONS | ADC0 and ADC1 |  |  |  |  |
+| Conversion Rate 1 | Chop off | 3.5 |  | 3906 | Hz |
+|  | Chop on | 3.5 |  | 1302 | Hz |
+| No Missing Codes 1 | Chop off, ADC frequency (f ADC ) ≤ 500 Hz | 24 |  |  | Bits |
+|  | Chop on, f ADC ≤ 250 Hz | 24 |  |  | Bits |
+| Integral Nonlinearity 1 | Gain = 1, input buffer off |  | ±10 |  | ppmofFSR |
+|  | Gain = 2, 4, 8, or 16 |  | ±15 |  | ppmofFSR |
+|  | Gain = 32, 64, or 128 |  | ±20 |  | ppmofFSR |
+| Offset Error 2, 3, 4, 5, 6 | Chop off, and the offset error is in the order of the noise for the programmed gain and update rate following calibration |  | ±230/gain |  | µV |
+|  | Chop on 1 |  | ±1.0 |  | µV |
+| Offset Error Drift vs. Temperature 1, 4, 5 | Chop off, gain ≤ 4 |  | 1/gain |  | µV/°C |
+| Offset Error Lifetime Stability 7 | Chop on Gain = 128 |  | 10 1 |  | nV/°C |
+| Full-Scale Error 1, 4, 5, 6, 8 |  |  | ±0.5/gain |  | µV/1000 Hr mV |
+| Full-Scale Error Lifetime Stability 7 | Gain = 128 |  | 70 |  | µV/1000 Hr |
+| Gain Error Drift vs. Temperature 1, 4, 5 |  |  |  |  | ppm/°C |
+|  | External reference Gain = 1, 2, 4, 8, or 16 |  | ±3 |  |  |
+| PGA Gain Mismatch Error | Gain = 32, 64, or 128 |  | ±6 |  | ppm/°C |
+| 1 |  |  | ±0.15 |  | % |
+| Power Supply Rejection | External reference Chop on, ADC input = 0.25 V, gain = 4 | 95 |  |  | dB |
+|  | Chop off, ADCinput =7.8 mV, gain=128 | 80 |  |  | dB |
+| Absolute Input Voltage Range | Chop off, ADC input = 1 V, gain = 1 | 90 |  |  | dB |
+| Unbuffered Mode Buffered Mode |  | AGND |  | AVDD | V |
+|  | Available for all gain settings,G=1to128 | AGND + 0.1 |  | AVDD - 0.1 | V |
+| Differential Input Voltage Ranges 1 |  |  |  |  |  |
+| Differential Input Voltage Ranges 1 | Gain = 1 |  |  | ±V REF | V |
+| Differential Input Voltage Ranges 1 | Gain = 2 |  |  | ±500 | mV |
+| Differential Input Voltage Ranges 1 | Gain = 4 |  |  | ±250 | mV |
+| Differential Input Voltage Ranges 1 | Gain = 8 |  |  | ±125 | mV |
+|  | Gain = 16 |  |  | ±62.5 | mV |
+| Common-ModeVoltage,V CM 1 | Ideally,V CM =((AIN+) +(AIN-))/2and gain =2to128,whereAIN+orAIN-refers to any ADC input pin in which the sign indicates a positive or negative voltage | AGND |  | AVDD | V |
 
 ## [ADuCM362-EP](https://www.analog.com/ADuCM362?doc=ADuCM362-EP.pdf)
 
 ## Enhanced Product
 
-| Parameter                           | Test Conditions/Comments                             | Min    | Typ   | Max        | Unit    |
-|-------------------------------------|------------------------------------------------------|--------|-------|------------|---------|
-| Input Current 9                     |                                                      |        |       |            |         |
-| Buffered Mode                       | Gain > 1 (excluding AIN4, AIN5, AIN6, and AIN7 pins) |        | 1     |            | nA      |
-|                                     | Gain >1(AIN4, AIN5, AIN6, andAIN7pins)               |        | 2     |            | nA      |
-| Unbuffered Mode                     | Input current varies with input voltage              |        | 860   |            | nA/V    |
-| Average Input Current Drift 1       |                                                      |        |       |            |         |
-| Buffered Mode                       | AIN1, AIN3, AIN5, AIN7, and AIN11                    |        | ±5    |            | pA/°C   |
-|                                     | AIN0, AIN4, AIN9, and AIN10                          |        | ±9    |            | pA/°C   |
-|                                     | AIN2, AIN6, and AIN8                                 |        | ±15   |            | pA/°C   |
-| Unbuffered Mode                     |                                                      |        | ±250  |            | pA/V/°C |
-| Common-Mode Rejection, DC 1         | On ADC input                                         |        |       |            |         |
-|                                     | ADC gain = 1, AVDD < 2V                              | 65     | 100   |            | dB      |
-|                                     | ADC gain = 1, AVDD > 2V                              | 80     | 100   |            | dB      |
-|                                     | ADC gain = 2 to 128                                  | 80     |       |            | dB      |
-| Common-Mode Rejection,              | 50 Hz/60 Hz ± 1 Hz, f ADC = 16.67 Hz with            |        |       |            |         |
-| 50 Hz/60 Hz 1                       | chop on, and f ADC = 50 Hz with chop off             |        |       |            |         |
-|                                     | ADC gain = 1                                         | 97     |       |            | dB      |
-|                                     | ADC gain = 2 to 128                                  | 90     |       |            | dB      |
-| Normal ModeRejection, 50 Hz/60 Hz 1 | On ADC input                                         |        |       |            |         |
-|                                     | 50 Hz/60 Hz ± 1 Hz, f ADC = 16.67 Hz with            | 60     | 80    |            | dB      |
-| TEMPERATURE SENSOR 1                | After user calibration                               |        |       |            |         |
-| Voltage Output at 25°C              | Processor powered down or in standby                 |        | 82.1  |            | mV      |
-| Voltage Temperature Coefficient     | mode before measurement                              |        | 250   |            | µV/°C   |
-| Accuracy                            |                                                      |        | 6     |            | °C      |
-| GROUND SWITCH                       |                                                      |        |       |            |         |
-| On Resistance (R ON )               |                                                      | 3.7    | 10    | 19         | Ω       |
-| Allowable Current 1                 | 20kΩ resistor off, direct short to ground            |        |       | 20         | mA      |
-| VOLTAGE REFERENCE                   | ADC internal reference                               |        |       |            |         |
-| Internal Reference Voltage (V REF ) |                                                      |        | 1.2   |            | V       |
-| Initial Accuracy                    | Measured at T A = 25°C                               | -0.1   |       | +0.1       | %       |
-| ReferenceTemperature Coefficient 1, |                                                      | -15    | ±5    | +15        | ppm/°C  |
-| Power Supply Rejection 1            |                                                      | 82     | 90    |            | dB      |
-| EXTERNAL REFERENCE INPUTS           |                                                      |        |       |            |         |
-| Input Range                         |                                                      |        |       |            |         |
-|                                     |                                                      | 0.1    |       |            |         |
-| Buffered Mode                       |                                                      | AGND + |       | AVDD - 0.1 | V       |
-| Unbuffered Mode                     | Minimum differential voltage between                 | 0      |       | AVDD       | V       |
-| Input Current                       | VREF+ andVREF- pins is 400mV                         |        |       |            |         |
-| Buffered Mode                       |                                                      | -20    | +10   | +27        | nA      |
-| Unbuffered Mode                     |                                                      |        | 500   |            | nA/V    |
-| Normal Mode Rejection 1             |                                                      |        | 80    |            | dB      |
-| Common-Mode Rejection 1             |                                                      | 85     | 100   |            | dB      |
-| Reference Detect Levels 1           |                                                      |        | 400   |            | mV      |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| Input Current 9 |  |  |  |  |  |
+| Buffered Mode | Gain > 1 (excluding AIN4, AIN5, AIN6, and AIN7 pins) |  | 1 |  | nA |
+|  | Gain >1(AIN4, AIN5, AIN6, andAIN7pins) |  | 2 |  | nA |
+| Unbuffered Mode | Input current varies with input voltage |  | 860 |  | nA/V |
+| Average Input Current Drift 1 |  |  |  |  |  |
+| Buffered Mode | AIN1, AIN3, AIN5, AIN7, and AIN11 |  | ±5 |  | pA/°C |
+|  | AIN0, AIN4, AIN9, and AIN10 |  | ±9 |  | pA/°C |
+|  | AIN2, AIN6, and AIN8 |  | ±15 |  | pA/°C |
+| Unbuffered Mode |  |  | ±250 |  | pA/V/°C |
+| Common-Mode Rejection, DC 1 | On ADC input |  |  |  |  |
+|  | ADC gain = 1, AVDD < 2V | 65 | 100 |  | dB |
+|  | ADC gain = 1, AVDD > 2V | 80 | 100 |  | dB |
+|  | ADC gain = 2 to 128 | 80 |  |  | dB |
+| Common-Mode Rejection, | 50 Hz/60 Hz ± 1 Hz, f ADC = 16.67 Hz with |  |  |  |  |
+| 50 Hz/60 Hz 1 | chop on, and f ADC = 50 Hz with chop off |  |  |  |  |
+|  | ADC gain = 1 | 97 |  |  | dB |
+|  | ADC gain = 2 to 128 | 90 |  |  | dB |
+| Normal ModeRejection, 50 Hz/60 Hz 1 | On ADC input |  |  |  |  |
+|  | 50 Hz/60 Hz ± 1 Hz, f ADC = 16.67 Hz with | 60 | 80 |  | dB |
+| TEMPERATURE SENSOR 1 | After user calibration |  |  |  |  |
+| Voltage Output at 25°C | Processor powered down or in standby |  | 82.1 |  | mV |
+| Voltage Temperature Coefficient | mode before measurement |  | 250 |  | µV/°C |
+| Accuracy |  |  | 6 |  | °C |
+| GROUND SWITCH |  |  |  |  |  |
+| On Resistance (R ON ) |  | 3.7 | 10 | 19 | Ω |
+| Allowable Current 1 | 20kΩ resistor off, direct short to ground |  |  | 20 | mA |
+| VOLTAGE REFERENCE | ADC internal reference |  |  |  |  |
+| Internal Reference Voltage (V REF ) |  |  | 1.2 |  | V |
+| Initial Accuracy | Measured at T A = 25°C | -0.1 |  | +0.1 | % |
+| ReferenceTemperature Coefficient 1, |  | -15 | ±5 | +15 | ppm/°C |
+| Power Supply Rejection 1 |  | 82 | 90 |  | dB |
+| EXTERNAL REFERENCE INPUTS |  |  |  |  |  |
+| Input Range |  |  |  |  |  |
+|  |  | 0.1 |  |  |  |
+| Buffered Mode |  | AGND + |  | AVDD - 0.1 | V |
+| Unbuffered Mode | Minimum differential voltage between | 0 |  | AVDD | V |
+| Input Current | VREF+ andVREF- pins is 400mV |  |  |  |  |
+| Buffered Mode |  | -20 | +10 | +27 | nA |
+| Unbuffered Mode |  |  | 500 |  | nA/V |
+| Normal Mode Rejection 1 |  |  | 80 |  | dB |
+| Common-Mode Rejection 1 |  | 85 | 100 |  | dB |
+| Reference Detect Levels 1 |  |  | 400 |  | mV |
 
 ## Enhanced Product
 
 ## [ADuCM362-EP](https://www.analog.com/ADuCM362?doc=ADuCM362-EP.pdf)
 
-| Parameter                          | Test Conditions/Comments                                                                                                         | Min       | Typ    | Max        | Unit   |
-|------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|-----------|--------|------------|--------|
-| EXCITATION CURRENT SOURCES         |                                                                                                                                  |           |        |            |        |
-| Output Current                     | Available from each current source, value programmable from10µAto1mA                                                             | 10        |        | 1000       | µA     |
-| Initial Tolerance at 25°C 1        | Output current (I OUT ) ≥ 50 µA                                                                                                  |           | ±5     |            | %      |
-| Drift 1                            | Using internal reference resistor                                                                                                |           | 100    | 400        | ppm/°C |
-|                                    | Using external 150 kΩ reference resistor between IREF pin and AGND, and the resistor must have a drift specification of 5 ppm/°C |           | 75     | 400        | ppm/°C |
-| Initial Current Matching at 25°C 1 | Matching between both current sources                                                                                            |           | ±0.5   |            | %      |
-| Drift Matching 1                   |                                                                                                                                  |           | 50     |            | ppm/°C |
-| Load Regulation, AVDD 1            | AVDD = 3.3V                                                                                                                      |           | 0.2    |            | %/V    |
-| Output Compliance 1                | I OUT = 10 µA to 210 µA                                                                                                          | AGND-0.03 |        | AVDD-0.85  | V      |
-|                                    | I OUT > 210 µA                                                                                                                   | AGND-0.03 |        | AVDD - 1.1 | V      |
-| DAC CHANNEL SPECIFICATIONS         | Load resistance (R L ) = 5 kΩ and load capacitance (C ) = 100 pF                                                                 |           |        |            |        |
-| Voltage Range                      | Internal reference                                                                                                               | 0         |        | V REF      | V      |
-|                                    | External reference                                                                                                               | 0         |        | 1.8        | V      |
-| DC Specifications 11               |                                                                                                                                  |           |        |            |        |
-| Resolution                         |                                                                                                                                  | 12        |        |            | Bits   |
-| Differential Nonlinearity          | Guaranteed monotonic                                                                                                             |           | ±0.5   |            | LSB    |
-| Error                              |                                                                                                                                  |           | ±2     | ±1         |        |
-| Offset                             | 1.2V internal reference                                                                                                          |           |        | ±10        | mV     |
-| Gain Error                         | V REF range (reference = 1.2 V)                                                                                                  |           |        | ±0.5       | %      |
-| NPN Mode 1                         |                                                                                                                                  |           |        |            |        |
-| Resolution                         |                                                                                                                                  | 12        |        |            | Bits   |
-| Relative Accuracy                  |                                                                                                                                  |           | ±3     |            | LSB    |
-| Differential Nonlinearity          |                                                                                                                                  |           | ±0.5   |            | LSB    |
-| Offset Error                       |                                                                                                                                  |           | ±0.35  |            | mA     |
-| Gain Error                         |                                                                                                                                  |           | ±0.75  |            | mA     |
-| Output Current Range               |                                                                                                                                  | 0.008     |        | 23.6       | mA     |
-| Interpolation Mode 1, 12           | Only monotonic to 14 bits                                                                                                        |           |        |            |        |
-| Resolution                         |                                                                                                                                  |           | 14     |            | Bits   |
-| Relative Accuracy                  | For 14-bit resolution                                                                                                            |           | ±6     |            | LSB    |
-| Differential Nonlinearity          | Monotonic (14 bits)                                                                                                              |           | ±0.6   |            | LSB    |
-| Offset Error                       | 1.2V internal reference                                                                                                          |           | ±2     |            | mV     |
-| Gain Error                         | V REF range (reference = 1.2 V)                                                                                                  |           | ±1     |            | %      |
-|                                    | AVDD range                                                                                                                       |           | ±1     |            | %      |
-| DAC AC CHARACTERISTICS 1           |                                                                                                                                  |           |        |            |        |
-| Voltage Output Settling Time       |                                                                                                                                  |           | 10     |            | µs     |
-| Digital-to-Analog Glitch Energy    | 1 LSB change at major carry (maximum number of bits changes simultaneously in the DACDAT register)                               |           | ±20    |            | nV-sec |
-| POWER-ON RESET (POR)               |                                                                                                                                  |           |        |            |        |
-| PORTrip Level                      | Voltage at IOVDD pin                                                                                                             |           | 1.65   |            | V      |
-|                                    | Power-on level Power-down level                                                                                                  |           | 1.65   |            | V      |
-| Timeout from POR 1                 |                                                                                                                                  |           | 50     |            | ms     |
-| WATCHDOGTIMER (WDT) 1              |                                                                                                                                  |           |        |            |        |
-| Timeout Period                     |                                                                                                                                  | 0.00003   |        | 8192       | sec    |
-| Timeout Step Size                  | Register T3CON, Bits[3:2] (PRE) = 10                                                                                             |           | 7.8125 |            | ms     |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| EXCITATION CURRENT SOURCES |  |  |  |  |  |
+| Output Current | Available from each current source, value programmable from10µAto1mA | 10 |  | 1000 | µA |
+| Initial Tolerance at 25°C 1 | Output current (I OUT ) ≥ 50 µA |  | ±5 |  | % |
+| Drift 1 | Using internal reference resistor |  | 100 | 400 | ppm/°C |
+|  | Using external 150 kΩ reference resistor between IREF pin and AGND, and the resistor must have a drift specification of 5 ppm/°C |  | 75 | 400 | ppm/°C |
+| Initial Current Matching at 25°C 1 | Matching between both current sources |  | ±0.5 |  | % |
+| Drift Matching 1 |  |  | 50 |  | ppm/°C |
+| Load Regulation, AVDD 1 | AVDD = 3.3V |  | 0.2 |  | %/V |
+| Output Compliance 1 | I OUT = 10 µA to 210 µA | AGND-0.03 |  | AVDD-0.85 | V |
+|  | I OUT > 210 µA | AGND-0.03 |  | AVDD - 1.1 | V |
+| DAC CHANNEL SPECIFICATIONS | Load resistance (R L ) = 5 kΩ and load capacitance (C ) = 100 pF |  |  |  |  |
+| Voltage Range | Internal reference | 0 |  | V REF | V |
+|  | External reference | 0 |  | 1.8 | V |
+| DC Specifications 11 |  |  |  |  |  |
+| Resolution |  | 12 |  |  | Bits |
+| Differential Nonlinearity | Guaranteed monotonic |  | ±0.5 |  | LSB |
+| Error |  |  | ±2 | ±1 |  |
+| Offset | 1.2V internal reference |  |  | ±10 | mV |
+| Gain Error | V REF range (reference = 1.2 V) |  |  | ±0.5 | % |
+| NPN Mode 1 |  |  |  |  |  |
+| Resolution |  | 12 |  |  | Bits |
+| Relative Accuracy |  |  | ±3 |  | LSB |
+| Differential Nonlinearity |  |  | ±0.5 |  | LSB |
+| Offset Error |  |  | ±0.35 |  | mA |
+| Gain Error |  |  | ±0.75 |  | mA |
+| Output Current Range |  | 0.008 |  | 23.6 | mA |
+| Interpolation Mode 1, 12 | Only monotonic to 14 bits |  |  |  |  |
+| Resolution |  |  | 14 |  | Bits |
+| Relative Accuracy | For 14-bit resolution |  | ±6 |  | LSB |
+| Differential Nonlinearity | Monotonic (14 bits) |  | ±0.6 |  | LSB |
+| Offset Error | 1.2V internal reference |  | ±2 |  | mV |
+| Gain Error | V REF range (reference = 1.2 V) |  | ±1 |  | % |
+|  | AVDD range |  | ±1 |  | % |
+| DAC AC CHARACTERISTICS 1 |  |  |  |  |  |
+| Voltage Output Settling Time |  |  | 10 |  | µs |
+| Digital-to-Analog Glitch Energy | 1 LSB change at major carry (maximum number of bits changes simultaneously in the DACDAT register) |  | ±20 |  | nV-sec |
+| POWER-ON RESET (POR) |  |  |  |  |  |
+| PORTrip Level | Voltage at IOVDD pin |  | 1.65 |  | V |
+|  | Power-on level Power-down level |  | 1.65 |  | V |
+| Timeout from POR 1 |  |  | 50 |  | ms |
+| WATCHDOGTIMER (WDT) 1 |  |  |  |  |  |
+| Timeout Period |  | 0.00003 |  | 8192 | sec |
+| Timeout Step Size | Register T3CON, Bits[3:2] (PRE) = 10 |  | 7.8125 |  | ms |
 
 ## [ADuCM362-EP](https://www.analog.com/ADuCM362?doc=ADuCM362-EP.pdf)
 
 ## Enhanced Product
 
-| Parameter                                              | Test Conditions/Comments                                       | Min        | Typ    | Max       | Unit    |
-|--------------------------------------------------------|----------------------------------------------------------------|------------|--------|-----------|---------|
-| FLASH/EE MEMORY 1                                      |                                                                |            |        |           |         |
-| Endurance 13                                           | T A = -40°C to +125°C                                          | 10,000     |        |           | Cycles  |
-| Read                                                   | T A = -55°C to +125°C                                          | 10,000     |        |           | Cycles  |
-| Write                                                  | T A = -55°C to -40°C                                           | 1000       |        |           | Cycles  |
-| Data Retention 14                                      | T J = 85°C                                                     | 10         |        |           | Years   |
-| DIGITAL INPUTS                                         | All digital inputs                                             |            |        |           |         |
-| Input Leakage Current                                  | Digital inputs except for the RESET, SWCLK, and SWDIO pins     |            |        |           |         |
-| Logic 1                                                | High input voltage (V INH ) = IOVDD or V INH = 1.8V            |            | 140    |           | μA      |
-|                                                        | Internal pull-up disabled                                      |            | 1      |           | nA      |
-| Logic 0                                                | Low input voltage (V INL ) = 0V                                |            | 160    |           | μA      |
-| Input Leakage Current                                  | RESET, SWCLK, and SWDIO pins                                   |            |        |           | μA      |
-| Logic 1                                                |                                                                |            | 140    |           |         |
-| Logic 0                                                |                                                                |            | 160    |           | μA      |
-| Input Capacitance 1                                    |                                                                |            | 10     |           | pF      |
-| Logic Input Voltage                                    |                                                                |            |        |           |         |
-| V INL                                                  |                                                                |            |        | 0.2×IOVDD | V       |
-| V INH                                                  |                                                                | 0.7×IOVDD  |        |           | V       |
-| Logic Output Voltage                                   |                                                                |            |        |           |         |
-| High (V OH )                                           | Source current (I SOURCE )=1mA                                 | IOVDD -0.4 |        |           | V       |
-| Low (V OL )                                            | Sink current (I SINK )=1mA                                     |            |        | 0.4       | V       |
-| CRYSTAL OSCILLATOR 1                                   | 32.768 kHz crystal inputs                                      |            |        |           |         |
-| Logic Input Voltage, XTALI Only 15                     |                                                                |            |        |           |         |
-| V INL                                                  |                                                                |            |        | 0.8       | V       |
-| V INH                                                  |                                                                | 1.7        |        |           | V       |
-| XTALI Capacitance                                      |                                                                |            | 6      |           | pF      |
-| XTALO Capacitance                                      |                                                                |            | 6      |           | pF      |
-| ON-CHIP LOWPOWEROSCILLATOR                             |                                                                |            |        |           |         |
-| Oscillator Frequency                                   |                                                                |            | 32.768 |           | kHz     |
-| Accuracy                                               |                                                                | -30        | ±10    | +30       | %       |
-| ON-CHIP HIGH FREQUENCY OSCILLATOR                      |                                                                |            |        |           |         |
-| Oscillator Frequency                                   |                                                                |            | 16     |           | MHz     |
-| Accuracy                                               | -55°C to +125°C                                                | -1.8       |        | +1.4      | %       |
-| Long-Term Stability 7                                  |                                                                |            | 0.8    |           | °C/1000 |
-| PROCESSOR CLOCK RATE 1                                 | Nine programmable core clock selections within specified range | 0.0625     | 0.5    | 16        | MHz     |
-| Using an External Clock                                |                                                                | 0.032768   |        | 16        | MHz     |
-| PROCESSOR START-UP TIME 1                              |                                                                |            |        |           |         |
-| At Power-On                                            | Includes kernel power-on execution time                        |            | 41     |           | ms      |
-| After Reset Event                                      | Includes kernel power-on execution time                        |            | 1.44   |           | ms      |
-| From Processor Power-Down (Mode 1, Mode 2, and Mode 3) | Clock frequency (f CLK ) is the Cortex-M3 core clock           |            | 3 to 5 |           | f CLK   |
-| FromTotal Halt or Hibernate Mode (Mode 4 or Mode 5)    |                                                                |            | 30.8   |           | µs      |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| FLASH/EE MEMORY 1 |  |  |  |  |  |
+| Endurance 13 | T A = -40°C to +125°C | 10,000 |  |  | Cycles |
+| Read | T A = -55°C to +125°C | 10,000 |  |  | Cycles |
+| Write | T A = -55°C to -40°C | 1000 |  |  | Cycles |
+| Data Retention 14 | T J = 85°C | 10 |  |  | Years |
+| DIGITAL INPUTS | All digital inputs |  |  |  |  |
+| Input Leakage Current | Digital inputs except for the RESET, SWCLK, and SWDIO pins |  |  |  |  |
+| Logic 1 | High input voltage (V INH ) = IOVDD or V INH = 1.8V |  | 140 |  | μA |
+|  | Internal pull-up disabled |  | 1 |  | nA |
+| Logic 0 | Low input voltage (V INL ) = 0V |  | 160 |  | μA |
+| Input Leakage Current | RESET, SWCLK, and SWDIO pins |  |  |  | μA |
+| Logic 1 |  |  | 140 |  |  |
+| Logic 0 |  |  | 160 |  | μA |
+| Input Capacitance 1 |  |  | 10 |  | pF |
+| Logic Input Voltage |  |  |  |  |  |
+| V INL |  |  |  | 0.2×IOVDD | V |
+| V INH |  | 0.7×IOVDD |  |  | V |
+| Logic Output Voltage |  |  |  |  |  |
+| High (V OH ) | Source current (I SOURCE )=1mA | IOVDD -0.4 |  |  | V |
+| Low (V OL ) | Sink current (I SINK )=1mA |  |  | 0.4 | V |
+| CRYSTAL OSCILLATOR 1 | 32.768 kHz crystal inputs |  |  |  |  |
+| Logic Input Voltage, XTALI Only 15 |  |  |  |  |  |
+| V INL |  |  |  | 0.8 | V |
+| V INH |  | 1.7 |  |  | V |
+| XTALI Capacitance |  |  | 6 |  | pF |
+| XTALO Capacitance |  |  | 6 |  | pF |
+| ON-CHIP LOWPOWEROSCILLATOR |  |  |  |  |  |
+| Oscillator Frequency |  |  | 32.768 |  | kHz |
+| Accuracy |  | -30 | ±10 | +30 | % |
+| ON-CHIP HIGH FREQUENCY OSCILLATOR |  |  |  |  |  |
+| Oscillator Frequency |  |  | 16 |  | MHz |
+| Accuracy | -55°C to +125°C | -1.8 |  | +1.4 | % |
+| Long-Term Stability 7 |  |  | 0.8 |  | °C/1000 |
+| PROCESSOR CLOCK RATE 1 | Nine programmable core clock selections within specified range | 0.0625 | 0.5 | 16 | MHz |
+| Using an External Clock |  | 0.032768 |  | 16 | MHz |
+| PROCESSOR START-UP TIME 1 |  |  |  |  |  |
+| At Power-On | Includes kernel power-on execution time |  | 41 |  | ms |
+| After Reset Event | Includes kernel power-on execution time |  | 1.44 |  | ms |
+| From Processor Power-Down (Mode 1, Mode 2, and Mode 3) | Clock frequency (f CLK ) is the Cortex-M3 core clock |  | 3 to 5 |  | f CLK |
+| FromTotal Halt or Hibernate Mode (Mode 4 or Mode 5) |  |  | 30.8 |  | µs |
 
 ## Enhanced Product
 
 ## [ADuCM362-EP](https://www.analog.com/ADuCM362?doc=ADuCM362-EP.pdf)
 
-| Parameter                                            | Test Conditions/Comments                                                                                         |   Min |   Typ |   Max | Unit   |
-|------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|-------|-------|-------|--------|
-| POWER REQUIREMENTS                                   |                                                                                                                  |       |       |       |        |
-| Power Supply Voltage Range,V DD                      | AVDD, IOVDD                                                                                                      |   1.8 |       |   3.6 | V      |
-| Power Consumption                                    |                                                                                                                  |       |       |       |        |
-| I DD (Microcontroller Unit (MCU) Active Mode) 16, 17 | Processor clock rate = 16 MHz, all peripherals on (CLKSYSDIV = 0)                                                |       |   5.5 |       | mA     |
-|                                                      | Processor clock rate = 8 MHz, all peripherals on (CLKSYSDIV = 1)                                                 |       |     3 |       | mA     |
-|                                                      | Processor clock rate = 500 kHz, both ADCs on (input buffers off) with PGA gain =4, 1×SPIport on,and all timerson |       |     1 |       | mA     |
-| I DD (MCU Powered Down)                              | Full temperature range, total halt mode (Mode 4)                                                                 |       |     4 |       | μA     |
-| I DD , Total (ADC0) 17                               | PGA enabled, gain ≥ 32                                                                                           |       |   320 |       | μA     |
-| PGA                                                  | Gain = 4, 8, or 16, PGA only                                                                                     |       |   130 |       | μA     |
-|                                                      | Gain = 32, 64, or 128, PGA only                                                                                  |       |   180 |       | μA     |
-| Input Buffers                                        | 2 × input buffers = 70 μA                                                                                        |       |    70 |       | μA     |
-| Digital Interface and Modulator                      |                                                                                                                  |       |    70 |       | μA     |
-| I DD (ADC1)                                          | Input buffers off, gain = 4, 8, or 16 only                                                                       |       |   200 |       | μA     |
-| External Reference Input Buffers                     | 60 μA each                                                                                                       |       |   120 |       | μA     |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| POWER REQUIREMENTS |  |  |  |  |  |
+| Power Supply Voltage Range,V DD | AVDD, IOVDD | 1.8 |  | 3.6 | V |
+| Power Consumption |  |  |  |  |  |
+| I DD (Microcontroller Unit (MCU) Active Mode) 16, 17 | Processor clock rate = 16 MHz, all peripherals on (CLKSYSDIV = 0) |  | 5.5 |  | mA |
+|  | Processor clock rate = 8 MHz, all peripherals on (CLKSYSDIV = 1) |  | 3 |  | mA |
+|  | Processor clock rate = 500 kHz, both ADCs on (input buffers off) with PGA gain =4, 1×SPIport on,and all timerson |  | 1 |  | mA |
+| I DD (MCU Powered Down) | Full temperature range, total halt mode (Mode 4) |  | 4 |  | μA |
+| I DD , Total (ADC0) 17 | PGA enabled, gain ≥ 32 |  | 320 |  | μA |
+| PGA | Gain = 4, 8, or 16, PGA only |  | 130 |  | μA |
+|  | Gain = 32, 64, or 128, PGA only |  | 180 |  | μA |
+| Input Buffers | 2 × input buffers = 70 μA |  | 70 |  | μA |
+| Digital Interface and Modulator |  |  | 70 |  | μA |
+| I DD (ADC1) | Input buffers off, gain = 4, 8, or 16 only |  | 200 |  | μA |
+| External Reference Input Buffers | 60 μA each |  | 120 |  | μA |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 ## Table 2.
 
-| Parameter                             | Rating          |
-|---------------------------------------|-----------------|
-| AVDD toAGND                           | -0.3V to +3.96V |
-| IOVDD toDGND 1                        | -0.3V to +3.96V |
-| Digital Input Voltage toDGND 1        | -0.3V to +3.96V |
-| Digital Output Voltage toDGND 1       | -0.3V to +3.96V |
-| Analog Inputs toAGND                  | -0.3V to +3.96V |
-| Temperature                           |                 |
-| Operating Range                       | -55°C to +125°C |
-| Storage Range                         | -65°C to +150°C |
-| Junction                              | 150°C           |
-| Peak Solder Reflow                    |                 |
-| SnPb Assemblies (10 sec to 30 sec)    | 240°C           |
-| Pb-Free Assemblies (20 sec to 40 sec) | 260°C           |
+| Parameter | Rating |
+| - | - |
+| AVDD toAGND | -0.3V to +3.96V |
+| IOVDD toDGND 1 | -0.3V to +3.96V |
+| Digital Input Voltage toDGND 1 | -0.3V to +3.96V |
+| Digital Output Voltage toDGND 1 | -0.3V to +3.96V |
+| Analog Inputs toAGND | -0.3V to +3.96V |
+| Temperature |  |
+| Operating Range | -55°C to +125°C |
+| Storage Range | -65°C to +150°C |
+| Junction | 150°C |
+| Peak Solder Reflow |  |
+| SnPb Assemblies (10 sec to 30 sec) | 240°C |
+| Pb-Free Assemblies (20 sec to 40 sec) | 260°C |
 
 1  DGND is the digital system ground reference.
 
@@ -400,9 +400,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 3. Thermal Resistance
 
-| PackageType 1   |   θ JA |   θ JC | Unit   |
-|-----------------|--------|--------|--------|
-| CP-48-4         |     28 |    9.5 | °C/W   |
+| PackageType 1 | θ JA | θ JC | Unit |
+| - | - | - | - |
+| CP-48-4 | 28 | 9.5 | °C/W |
 
 1  Thermal impedance simulated values are based on a JEDEC 2S2P thermal test board with 25 thermal vias. See JEDEC JESD-51.
 
@@ -418,10 +418,10 @@ Field induced charged device model (FICDM) per ANSI/ESDA/JEDEC JS-002.
 
 ## Table 4. ADuCM362-EP, 48-Lead LFCSP
 
-| ESD Model   | WithstandThreshold   | Class   |
-|-------------|----------------------|---------|
-| HBM         | ±2 kV                | 2       |
-| FICDM       | ±1000V               | C3      |
+| ESD Model | WithstandThreshold | Class |
+| - | - | - |
+| HBM | ±2 kV | 2 |
+| FICDM | ±1000V | C3 |
 
 ## ESD CAUTION
 
@@ -439,70 +439,70 @@ Figure 2. Pin Configuration
 
 ## Table 5. Pin Function Descriptions
 
-|   Pin No. | Mnemonic                  | Description                                                                                                                                                                                                                                                     |
-|-----------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|         1 | RESET                     | Reset Pin, Active Low Input. An internal pull-up is provided.                                                                                                                                                                                                   |
-|         2 | P2.1/SDA/UART1DCD/UARTDCD | General-Purpose Input/Output P2.1/I 2 C Serial Data Pin/UART1 Data Carrier Detect Pin/UART Data Carrier Detect Pin.                                                                                                                                             |
-|         3 | P2.2/BM                   | General-Purpose Input/Output P2.2/Boot Mode Input Select Pin. WhentheP2.2/BM pin is held low during andfor a short time after any reset sequence, the device entersUARTdownloadmode.                                                                            |
-|         4 | XTALO                     | External Crystal Oscillator Output Pin. Optional 32.768 kHz source for real-time clock.                                                                                                                                                                         |
-|         5 | XTALI                     | External Crystal Oscillator Input Pin. Optional 32.768 kHz source for real-time clock.                                                                                                                                                                          |
-|         6 | IOVDD                     | Digital System Supply Pin. IOVDD must be connected to the digital system ground reference (DGND) via a 0.1 µF capacitor.                                                                                                                                        |
-|         7 | DVDD_REG                  | Digital Regulator Supply. DVDD_REG must be connected to DGNDvia a 470 nF capacitor and to AVDD_REG (Pin 18).                                                                                                                                                    |
-|         8 | AIN0                      | ADC Analog Input 0. AIN0 can be configured as a positive or negative input to either ADC in differential or single-ended mode.                                                                                                                                  |
-|         9 | AIN1                      | ADC Analog Input 1. AIN1 can be configured as a positive or negative input to either ADC in differential or single-ended mode.                                                                                                                                  |
-|        10 | AIN2                      | ADC Analog Input 2. AIN2 can be configured as a positive or negative input to either ADC in differential or single-ended mode.                                                                                                                                  |
-|        11 | AIN3                      | ADC Analog Input 3. AIN3 can be configured as a positive or negative input to either ADC in differential or single-ended mode.                                                                                                                                  |
-|        12 | AIN4/IEXC                 | ADC Analog Input 4/Excitation Current Source. AIN4 can be configured as a positive or negative input to either ADC in differential or single-ended mode. IEXC can be configured as the output pin for Excitation Current Source 0orExcitation Current Source 1. |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RESET | Reset Pin, Active Low Input. An internal pull-up is provided. |
+| 2 | P2.1/SDA/UART1DCD/UARTDCD | General-Purpose Input/Output P2.1/I 2 C Serial Data Pin/UART1 Data Carrier Detect Pin/UART Data Carrier Detect Pin. |
+| 3 | P2.2/BM | General-Purpose Input/Output P2.2/Boot Mode Input Select Pin. WhentheP2.2/BM pin is held low during andfor a short time after any reset sequence, the device entersUARTdownloadmode. |
+| 4 | XTALO | External Crystal Oscillator Output Pin. Optional 32.768 kHz source for real-time clock. |
+| 5 | XTALI | External Crystal Oscillator Input Pin. Optional 32.768 kHz source for real-time clock. |
+| 6 | IOVDD | Digital System Supply Pin. IOVDD must be connected to the digital system ground reference (DGND) via a 0.1 µF capacitor. |
+| 7 | DVDD_REG | Digital Regulator Supply. DVDD_REG must be connected to DGNDvia a 470 nF capacitor and to AVDD_REG (Pin 18). |
+| 8 | AIN0 | ADC Analog Input 0. AIN0 can be configured as a positive or negative input to either ADC in differential or single-ended mode. |
+| 9 | AIN1 | ADC Analog Input 1. AIN1 can be configured as a positive or negative input to either ADC in differential or single-ended mode. |
+| 10 | AIN2 | ADC Analog Input 2. AIN2 can be configured as a positive or negative input to either ADC in differential or single-ended mode. |
+| 11 | AIN3 | ADC Analog Input 3. AIN3 can be configured as a positive or negative input to either ADC in differential or single-ended mode. |
+| 12 | AIN4/IEXC | ADC Analog Input 4/Excitation Current Source. AIN4 can be configured as a positive or negative input to either ADC in differential or single-ended mode. IEXC can be configured as the output pin for Excitation Current Source 0orExcitation Current Source 1. |
 
 22534-007
 
 ## [ADuCM362-EP](https://www.analog.com/ADuCM362?doc=ADuCM362-EP.pdf)
 
-|   Pin No. | Mnemonic                     | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-|-----------|------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|        13 | GND_SW                       | Sensor Power Switch to Analog Ground Reference.                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|        14 | VREF+                        | External Reference Positive Input. An external reference can be applied between theVREF+ andVREF- pins.                                                                                                                                                                                                                                                                                                                                                                                                  |
-|        15 | VREF-                        | External Reference Negative Input. An external reference can be applied between theVREF+ andVREF- pins.                                                                                                                                                                                                                                                                                                                                                                                                  |
-|        16 | AGND                         | Analog System Ground Reference Pin.                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-|        17 | AVDD                         | Analog System Supply Pin. AVDD must be connected to AGNDvia a 0.1 µF capacitor.                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|        18 | AVDD_REG                     | Internal Analog Regulator Supply Output. AVDD_REG must be connected toAGND via a 470 nF capacitor and to DVDD_REG (Pin 7).                                                                                                                                                                                                                                                                                                                                                                               |
-|        19 | DAC                          | DACVoltage Output.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-|        20 | INT_REF                      | Internal Reference. INT_REF must be connected to ground via a 470 nF decoupling capacitor.                                                                                                                                                                                                                                                                                                                                                                                                               |
-|        21 | IREF                         | Optional Reference Current Resistor Connection for the Excitation Current Sources. The reference current used for the excitation current sources is set by a low drift (5 ppm/°C) external resistor connected to IREF.                                                                                                                                                                                                                                                                                   |
-|        22 | AIN5/IEXC                    | ADC Analog Input 5/Excitation Current Source. AIN5canbeconfigured as a positive or negative input to either ADC in differential or single-ended mode. IEXC can also be configured as the output pin for Excitation Current Source 0orExcitation Current Source 1.                                                                                                                                                                                                                                        |
-|        23 | AIN6/IEXC                    | ADC Analog Input 6/Excitation Current Source. AIN6canbeconfigured as a positive or negative input to either ADC in differential or single-ended mode. IEXC can also be configured as the output pin for Excitation Current Source 0orExcitation Current Source 1.                                                                                                                                                                                                                                        |
-|        24 | AIN7/VBIAS0/IEXC/EXTREF2IN+  | ADCAnalog Input 7/BiasVoltage Output/Excitation Current Source/External Reference 2 Positive Input. AIN7 can be configured as a positive or negative input to either an ADC in differential or single-ended mode.VBIAS0 can be configured as an analog output pin to generate the bias voltage,VBIAS0, of AVDD_REG/2. IEXC can beconfigured as the output pin for Excitation Current Source 0orExcitation Current Source 1. EXTREF2IN+ can be configured as the positive input for External Reference 2. |
-|        25 | AIN8/EXTREF2IN-              | ADC Analog Input 8/External Reference 2 Negative Input. AIN8 can beconfigured as a positive or negative input to either an ADC in differential or single-ended mode. EXTREF2IN- can be configured as the negative input for External Reference 2.                                                                                                                                                                                                                                                        |
-|        26 | AIN9/DACBUFF+                | ADC Analog Input 9/Noninverting Input to the DAC Output Buffer. AIN9 can be configured as a positive or negative input to either an ADC in differential or single-ended mode. DACBUFF+ can beconfigured as the noninverting input to the DACoutputbuffer whentheDACisconfigured for NPN mode.                                                                                                                                                                                                            |
-|        27 | AIN10                        | ADC Analog Input 10. AIN10 can be configured as a positive or negative input to either ADC in differential or single-ended mode.                                                                                                                                                                                                                                                                                                                                                                         |
-|        28 | AIN11/VBIAS1                 | ADC Analog Input 11/Bias Voltage Output. AIN11 can be configured as a positive or negative input to either an ADC in differential or single-ended mode.VBIAS1 can be configured as an analog output pin to generate the bias voltage, VBIAS1, of AVDD_REG/2 .                                                                                                                                                                                                                                            |
-|        29 | P0.0/MISO1/UART1DCD/ UARTDCD | General-Purpose Input/Output P0.0/SPI1 Master Input, Slave Output Pin/UART1 Data Carrier Detect Pin/UART Data Carrier Detect Pin.                                                                                                                                                                                                                                                                                                                                                                        |
-|        30 | P0.1/SCLK1/SCL/RxD           | General-Purpose Input/Output P0.1/SPI1 Serial Clock Pin/I 2 CSerial Clock Pin/UART Serial Input (Data Input for the UART Downloader).                                                                                                                                                                                                                                                                                                                                                                    |
-|        31 | P0.2/MOSI1/SDA/TxD           | General-Purpose Input/Output P0.2/SPI1 Master Output, Slave Input Pin/I 2 C Serial Data Pin/ UART Serial Output (Data Output for the UART Downloader).                                                                                                                                                                                                                                                                                                                                                   |
-|        32 | P0.3/IRQ0/CS1/RTS1/RTS       | General-Purpose Input/Output P0.3/External Interrupt Request 0/SPI1 Chip Select Pin, Active Low (When Using SPI1, Configure as CS1)/UART1 Request to Send Signal/UART Request toSend Signal.                                                                                                                                                                                                                                                                                                             |
-|        33 | P0.4/RTS/ECLKO/RTS1          | General-Purpose Input/Output P0.4/UART Request to Send Signal/External Clock Output Pin for Test Purposes/UART1 Request to Send Signal.                                                                                                                                                                                                                                                                                                                                                                  |
-|        34 | P0.5/IRQ1/CTS                | General-Purpose Input/Output P0.5/External Interrupt Request 1/UART Clear to Send Signal.                                                                                                                                                                                                                                                                                                                                                                                                                |
-|        35 | P0.6/IRQ2/RxD1               | General-Purpose Input/Output P0.6/External Interrupt Request 2/UART1 Serial Input.                                                                                                                                                                                                                                                                                                                                                                                                                       |
-|        36 | P0.7/POR/TxD1                | General-Purpose Input/Output P0.7/Power-On Reset Pin (Active High)/UART1 Serial Output.                                                                                                                                                                                                                                                                                                                                                                                                                  |
-|        37 | IOVDD                        | Digital System Supply Pin. IOVDD must be connected to DGNDvia a 0.1 µF capacitor.                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 13 | GND_SW | Sensor Power Switch to Analog Ground Reference. |
+| 14 | VREF+ | External Reference Positive Input. An external reference can be applied between theVREF+ andVREF- pins. |
+| 15 | VREF- | External Reference Negative Input. An external reference can be applied between theVREF+ andVREF- pins. |
+| 16 | AGND | Analog System Ground Reference Pin. |
+| 17 | AVDD | Analog System Supply Pin. AVDD must be connected to AGNDvia a 0.1 µF capacitor. |
+| 18 | AVDD_REG | Internal Analog Regulator Supply Output. AVDD_REG must be connected toAGND via a 470 nF capacitor and to DVDD_REG (Pin 7). |
+| 19 | DAC | DACVoltage Output. |
+| 20 | INT_REF | Internal Reference. INT_REF must be connected to ground via a 470 nF decoupling capacitor. |
+| 21 | IREF | Optional Reference Current Resistor Connection for the Excitation Current Sources. The reference current used for the excitation current sources is set by a low drift (5 ppm/°C) external resistor connected to IREF. |
+| 22 | AIN5/IEXC | ADC Analog Input 5/Excitation Current Source. AIN5canbeconfigured as a positive or negative input to either ADC in differential or single-ended mode. IEXC can also be configured as the output pin for Excitation Current Source 0orExcitation Current Source 1. |
+| 23 | AIN6/IEXC | ADC Analog Input 6/Excitation Current Source. AIN6canbeconfigured as a positive or negative input to either ADC in differential or single-ended mode. IEXC can also be configured as the output pin for Excitation Current Source 0orExcitation Current Source 1. |
+| 24 | AIN7/VBIAS0/IEXC/EXTREF2IN+ | ADCAnalog Input 7/BiasVoltage Output/Excitation Current Source/External Reference 2 Positive Input. AIN7 can be configured as a positive or negative input to either an ADC in differential or single-ended mode.VBIAS0 can be configured as an analog output pin to generate the bias voltage,VBIAS0, of AVDD_REG/2. IEXC can beconfigured as the output pin for Excitation Current Source 0orExcitation Current Source 1. EXTREF2IN+ can be configured as the positive input for External Reference 2. |
+| 25 | AIN8/EXTREF2IN- | ADC Analog Input 8/External Reference 2 Negative Input. AIN8 can beconfigured as a positive or negative input to either an ADC in differential or single-ended mode. EXTREF2IN- can be configured as the negative input for External Reference 2. |
+| 26 | AIN9/DACBUFF+ | ADC Analog Input 9/Noninverting Input to the DAC Output Buffer. AIN9 can be configured as a positive or negative input to either an ADC in differential or single-ended mode. DACBUFF+ can beconfigured as the noninverting input to the DACoutputbuffer whentheDACisconfigured for NPN mode. |
+| 27 | AIN10 | ADC Analog Input 10. AIN10 can be configured as a positive or negative input to either ADC in differential or single-ended mode. |
+| 28 | AIN11/VBIAS1 | ADC Analog Input 11/Bias Voltage Output. AIN11 can be configured as a positive or negative input to either an ADC in differential or single-ended mode.VBIAS1 can be configured as an analog output pin to generate the bias voltage, VBIAS1, of AVDD_REG/2 . |
+| 29 | P0.0/MISO1/UART1DCD/ UARTDCD | General-Purpose Input/Output P0.0/SPI1 Master Input, Slave Output Pin/UART1 Data Carrier Detect Pin/UART Data Carrier Detect Pin. |
+| 30 | P0.1/SCLK1/SCL/RxD | General-Purpose Input/Output P0.1/SPI1 Serial Clock Pin/I 2 CSerial Clock Pin/UART Serial Input (Data Input for the UART Downloader). |
+| 31 | P0.2/MOSI1/SDA/TxD | General-Purpose Input/Output P0.2/SPI1 Master Output, Slave Input Pin/I 2 C Serial Data Pin/ UART Serial Output (Data Output for the UART Downloader). |
+| 32 | P0.3/IRQ0/CS1/RTS1/RTS | General-Purpose Input/Output P0.3/External Interrupt Request 0/SPI1 Chip Select Pin, Active Low (When Using SPI1, Configure as CS1)/UART1 Request to Send Signal/UART Request toSend Signal. |
+| 33 | P0.4/RTS/ECLKO/RTS1 | General-Purpose Input/Output P0.4/UART Request to Send Signal/External Clock Output Pin for Test Purposes/UART1 Request to Send Signal. |
+| 34 | P0.5/IRQ1/CTS | General-Purpose Input/Output P0.5/External Interrupt Request 1/UART Clear to Send Signal. |
+| 35 | P0.6/IRQ2/RxD1 | General-Purpose Input/Output P0.6/External Interrupt Request 2/UART1 Serial Input. |
+| 36 | P0.7/POR/TxD1 | General-Purpose Input/Output P0.7/Power-On Reset Pin (Active High)/UART1 Serial Output. |
+| 37 | IOVDD | Digital System Supply Pin. IOVDD must be connected to DGNDvia a 0.1 µF capacitor. |
 
 ## Enhanced Product
 
 <!-- image -->
 
-|   Pin No. | Mnemonic                 | Description                                                                                                                                           |
-|-----------|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-|        38 | P1.0/IRQ3/PWMSYNC/EXTCLK | General-Purpose Input/Output P1.0/External Interrupt Request 3/PWMExternal Synchronization Input/External Clock Input Pin.                            |
-|        39 | P1.1/IRQ4/PWMTRIP/DTR    | General-Purpose Input/Output P1.1/External Interrupt Request 4/PWM External Trip Input/ UART Data Terminal Ready Pin.                                 |
-|        40 | P1.2/PWM0/RI             | General-Purpose Input/Output P1.2/PWM0 Output/UART Ring Indicator Pin.                                                                                |
-|        41 | P1.3/PWM1/DSR            | General-Purpose Input/Output P1.3/PWM1 Output/UART Data Set Ready Pin.                                                                                |
-|        42 | P1.4/PWM2/MISO0/SDA      | General-Purpose Input/Output P1.4/PWM2 Output/SPI0 Master Input, Slave Output Pin/I 2 C Serial Data Pin.                                              |
-|        43 | P1.5/IRQ5/PWM3/SCLK0     | General-Purpose Input/Output P1.5/External Interrupt Request 5/PWM3 Output/SPI0 Serial Clock Pin.                                                     |
-|        44 | P1.6/IRQ6/PWM4/MOSI0     | General-Purpose Input/Output P1.6/External Interrupt Request 6/PWM4 Output/SPI0 Master Output, Slave Input Pin.                                       |
-|        45 | P1.7/IRQ7/PWM5/CS0       | General-Purpose Input/Output P1.7/External Interrupt Request 7/PWM5 Output/SPI0 Chip Select Pin, Active Low (When Using SPI0, Configure as CS0).      |
-|        46 | P2.0/SCL/UARTCLK         | General-Purpose Input/Output P2.0/I 2 C Serial Clock Pin/Input Clock Pin for UART Block Only.                                                         |
-|        47 | SWCLK                    | Serial Wire Debug Clock Input Pin.                                                                                                                    |
-|        48 | SWDIO EP                 | Serial Wire Debug Data Input/Output Pin. Exposed Pad. The exposed pad must be soldered to a metal plate on the PCB and to DGNDfor mechanical reasons. |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 38 | P1.0/IRQ3/PWMSYNC/EXTCLK | General-Purpose Input/Output P1.0/External Interrupt Request 3/PWMExternal Synchronization Input/External Clock Input Pin. |
+| 39 | P1.1/IRQ4/PWMTRIP/DTR | General-Purpose Input/Output P1.1/External Interrupt Request 4/PWM External Trip Input/ UART Data Terminal Ready Pin. |
+| 40 | P1.2/PWM0/RI | General-Purpose Input/Output P1.2/PWM0 Output/UART Ring Indicator Pin. |
+| 41 | P1.3/PWM1/DSR | General-Purpose Input/Output P1.3/PWM1 Output/UART Data Set Ready Pin. |
+| 42 | P1.4/PWM2/MISO0/SDA | General-Purpose Input/Output P1.4/PWM2 Output/SPI0 Master Input, Slave Output Pin/I 2 C Serial Data Pin. |
+| 43 | P1.5/IRQ5/PWM3/SCLK0 | General-Purpose Input/Output P1.5/External Interrupt Request 5/PWM3 Output/SPI0 Serial Clock Pin. |
+| 44 | P1.6/IRQ6/PWM4/MOSI0 | General-Purpose Input/Output P1.6/External Interrupt Request 6/PWM4 Output/SPI0 Master Output, Slave Input Pin. |
+| 45 | P1.7/IRQ7/PWM5/CS0 | General-Purpose Input/Output P1.7/External Interrupt Request 7/PWM5 Output/SPI0 Chip Select Pin, Active Low (When Using SPI0, Configure as CS0). |
+| 46 | P2.0/SCL/UARTCLK | General-Purpose Input/Output P2.0/I 2 C Serial Clock Pin/Input Clock Pin for UART Block Only. |
+| 47 | SWCLK | Serial Wire Debug Clock Input Pin. |
+| 48 | SWDIO EP | Serial Wire Debug Data Input/Output Pin. Exposed Pad. The exposed pad must be soldered to a metal plate on the PCB and to DGNDfor mechanical reasons. |
 
 <!-- image -->
 
@@ -526,9 +526,9 @@ Figure 4. 48-Lead Lead Frame Chip Scale Package [LFCSP]
 
 ## ORDERING GUIDE
 
-| Model 1            | ADCs        | Flash/EEandSRAM   | TemperatureRange   | Package Description   | Package Option   |
-|--------------------|-------------|-------------------|--------------------|-----------------------|------------------|
-| ADuCM362TCPZ56EPR7 | Dual 24-Bit | 256 kB and 24 kB  | -55°C to +125°C    | 48-Lead LFCSP         | CP-48-4          |
+| Model 1 | ADCs | Flash/EEandSRAM | TemperatureRange | Package Description | Package Option |
+| - | - | - | - | - | - |
+| ADuCM362TCPZ56EPR7 | Dual 24-Bit | 256 kB and 24 kB | -55°C to +125°C | 48-Lead LFCSP | CP-48-4 |
 
 I 2 C refers to a communications protocol originally developed by Philips Semiconductors (now NXP Semiconductors).
 

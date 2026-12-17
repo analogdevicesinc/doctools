@@ -9,14 +9,14 @@ Order the MAX1236EVKIT for comprehensive evaluation of  the  MAX1236 using a per
 
 Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C1-C4         |     4 | 0.22µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224KT                   |
-| C5            |     1 | 100pF ±5%, 50V COG ceramic capacitor (0603) TDK C1608C0G1H101JT                      |
-| C6, C9        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT                    |
-| C7, C8        |     2 | 10µF ±20%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C106M                      |
-| D1-D4         |     4 | Zener diodes, Vz = 5.1V (3-pin SOT23) Diodes Inc. BZX84C5V1 3-pin SOT23 top mark KZ2 |
-| FB1           |     1 | Surface-mount ferrite bead (0603) TDK MMZ1608B601C                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 0.22µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C224KT |
+| C5 | 1 | 100pF ±5%, 50V COG ceramic capacitor (0603) TDK C1608C0G1H101JT |
+| C6, C9 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT |
+| C7, C8 | 2 | 10µF ±20%, 16V X5R ceramic capacitors (1210) TDK C3225X5R1C106M |
+| D1-D4 | 4 | Zener diodes, Vz = 5.1V (3-pin SOT23) Diodes Inc. BZX84C5V1 3-pin SOT23 top mark KZ2 |
+| FB1 | 1 | Surface-mount ferrite bead (0603) TDK MMZ1608B601C |
 
 - ♦ Proven PC Board Layout
 - ♦ Windows 95/98 Software
@@ -25,41 +25,41 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1236EVKIT | 0°C to +70°C | 8 µMAX       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1236EVKIT | 0°C to +70°C | 8 µMAX |
 
 ## MAX1236 EV Kit Files
 
-| FILE        | DESCRIPTION          |
-|-------------|----------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | INSTALL.EXE | Installation program |
-| MAX1236.EXE | Application program  |
+| MAX1236.EXE | Application program |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Diodes Inc. | 805-446-4800 | www.diodes.com        |
-| TDK         | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Please indicate you are using the MAX1236 when contacting these component suppliers.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                        |
-|--------------------|-------|----------------------------------------------------|
-| J1                 |     1 | Male DB-25 right-angle plug Mouser 152-3325        |
-| R1-R4              |     4 | 14 Ω ±1% resistors (0603)                          |
-| R5, R7             |     2 | Open (1206) (not installed)                        |
-| R6, R8, R9, R13    |     4 | 47k Ω ±5% resistors (1206)                         |
-| R10, R12, R14, R16 |     4 | 100 Ω ±5% resistors (1206)                         |
-| R11, R15           |     2 | 4.7k Ω ±5% resistors (0603)                        |
-| U1                 |     1 | MAX1236EUA (8-µMAX)                                |
-| U2                 |     1 | Open-collector logic inverter (14-pin SO) SN74HC05 |
-| None               |     1 | PC board, MAX1236 evaluation kit                   |
-| None               |     1 | 3.5in software disk, MAX1236 evaluation kit        |
-| None               |     1 | MAX1236 data sheet                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Male DB-25 right-angle plug Mouser 152-3325 |
+| R1-R4 | 4 | 14 Ω ±1% resistors (0603) |
+| R5, R7 | 2 | Open (1206) (not installed) |
+| R6, R8, R9, R13 | 4 | 47k Ω ±5% resistors (1206) |
+| R10, R12, R14, R16 | 4 | 100 Ω ±5% resistors (1206) |
+| R11, R15 | 2 | 4.7k Ω ±5% resistors (0603) |
+| U1 | 1 | MAX1236EUA (8-µMAX) |
+| U2 | 1 | Open-collector logic inverter (14-pin SO) SN74HC05 |
+| None | 1 | PC board, MAX1236 evaluation kit |
+| None | 1 | 3.5in software disk, MAX1236 evaluation kit |
+| None | 1 | MAX1236 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -108,10 +108,10 @@ Figure 3. MAX17597 EV Kit PCB Layout-Solder Side
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Coilcraft, Inc. | www.coilcraft.com |
-| Murata Americas | www.murata.com    |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17597 when contacting these component suppliers.
@@ -129,8 +129,8 @@ Flyback Configuration
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17597FBEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -141,9 +141,9 @@ Flyback Configuration
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-462, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -161,17 +161,17 @@ Flyback Configuration
 
 <!-- image -->
 
-|   32 | R21   |   1 | 470Ω ± 5% 0.5W resistor (1210)                     | PANASONIC ERJ- 14YJ470U           |                          |                         |
-|------|-------|-----|----------------------------------------------------|-----------------------------------|--------------------------|-------------------------|
-|   33 | R22   |   1 | 100Ω ± 5% 0.66W resistor (1206)                    | PANASONIC ERJP08J101V             |                          |                         |
-|   34 | R23   |   1 | 0Ω ± 5% resistor (0603)                            | SAMSUNG ELECTRONICS RC1608J000CS  | BOURNS CR0603-J/- 000ELF | YAGEO PH RC0603JR-070RL |
-|   35 | T1    |   1 | 33µH, (3,4-1,2):(7,8- 5,6)=0.5416:1                | COILCRAFT CU8758-AL               |                          |                         |
-|   36 | U1    |   1 | MAX17597 TQFN16-EP 3X3                             | MAX17597ATE+                      |                          |                         |
-|   37 | U2    |   1 | 0.1A ADJUSTABLE PRECISION SHUNT REGULATOR(SOT-23)  | TEXAS INSTRUMENTS TL431AQDBZRQ1   |                          |                         |
-|   38 | U3    |   1 | 6V/0.05A,0.2W PHOTOTRANSISTOR OPTOCOUPLER (NSOIC4) | AVAGO TECHNOLOGIES ACPL- 217-56AE |                          |                         |
+| 32 | R21 | 1 | 470Ω ± 5% 0.5W resistor (1210) | PANASONIC ERJ- 14YJ470U |  |  |
+| - | - | - | - | - | - | - |
+| 33 | R22 | 1 | 100Ω ± 5% 0.66W resistor (1206) | PANASONIC ERJP08J101V |  |  |
+| 34 | R23 | 1 | 0Ω ± 5% resistor (0603) | SAMSUNG ELECTRONICS RC1608J000CS | BOURNS CR0603-J/- 000ELF | YAGEO PH RC0603JR-070RL |
+| 35 | T1 | 1 | 33µH, (3,4-1,2):(7,8- 5,6)=0.5416:1 | COILCRAFT CU8758-AL |  |  |
+| 36 | U1 | 1 | MAX17597 TQFN16-EP 3X3 | MAX17597ATE+ |  |  |
+| 37 | U2 | 1 | 0.1A ADJUSTABLE PRECISION SHUNT REGULATOR(SOT-23) | TEXAS INSTRUMENTS TL431AQDBZRQ1 |  |  |
+| 38 | U3 | 1 | 6V/0.05A,0.2W PHOTOTRANSISTOR OPTOCOUPLER (NSOIC4) | AVAGO TECHNOLOGIES ACPL- 217-56AE |  |  |
 
-|   DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP)   |   DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP)   |
-|------------------------|------------------------|------------------------|------------------------|
-|                      1 | C12,C13                |                      2 | N/A                    |
-|                      2 | C21                    |                      1 | N/A                    |
-|                      3 | R2,R18-R20             |                      4 | N/A                    |
+| DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) |
+| - | - | - | - |
+| 1 | C12,C13 | 2 | N/A |
+| 2 | C21 | 1 | N/A |
+| 3 | R2,R18-R20 | 4 | N/A |

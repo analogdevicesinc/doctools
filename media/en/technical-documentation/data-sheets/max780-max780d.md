@@ -11,12 +11,12 @@ The MAX780A incorporates two 0V/+5V/+12V/highimpedance power outputs for flash V
 
 The MAX780B has all the features of the MAX780A but omits the reference and V PP valid indicators.  The MAX780C has all the features of the MAX780A but omits the registers for the digital inputs.  The MAX780D omits the reference, the V PP valid  indicators,  and  the digital input registers.
 
-| Part Number   |   Reference & V PP Status Indicators |   Registers for Direct Connection to CPU Data Bus |   Dual V PP Switches & Level Shifters for V CC Switching |
-|---------------|--------------------------------------|---------------------------------------------------|----------------------------------------------------------|
-| MAX780A       |                                    4 |                                                 4 |                                                        4 |
-| MAX780B       |                                      |                                                 4 |                                                        4 |
-| MAX780C       |                                    4 |                                                   |                                                        4 |
-| MAX780D       |                                      |                                                   |                                                        4 |
+| Part Number | Reference & V PP Status Indicators | Registers for Direct Connection to CPU Data Bus | Dual V PP Switches & Level Shifters for V CC Switching |
+| - | - | - | - |
+| MAX780A | 4 | 4 | 4 |
+| MAX780B |  | 4 | 4 |
+| MAX780C | 4 |  | 4 |
+| MAX780D |  |  | 4 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Applications
 
@@ -42,13 +42,13 @@ Bar-Code Readers
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART        | TEMP. RANGE    | PIN-PACKAGE           |
-|-------------|----------------|-----------------------|
-| MAX780A CNG | 0°C to +70°C   | 24 Narrow Plastic DIP |
-| MAX780ACAG  | 0°C to +70°C   | 24 SSOP               |
-| MAX780AC/D  | 0°C to +70°C   | Dice*                 |
-| MAX780AENG  | -40°C to +85°C | 24 Narrow Plastic DIP |
-| MAX780AEAG  | -40°C to +85°C | 24 SSOP               |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX780A CNG | 0°C to +70°C | 24 Narrow Plastic DIP |
+| MAX780ACAG | 0°C to +70°C | 24 SSOP |
+| MAX780AC/D | 0°C to +70°C | Dice* |
+| MAX780AENG | -40°C to +85°C | 24 Narrow Plastic DIP |
+| MAX780AEAG | -40°C to +85°C | 24 SSOP |
 
 Ordering Information continued on last page.
 
@@ -102,33 +102,33 @@ Stresses beyond those listed under 'Absolute Maximum Ratings" may cause permanen
 
 (VCCIN = +5V, VPPIN = +12V, T A = T MIN to T MAX , unless otherwise noted.)
 
-| PARAMETER                                     | CONDITIONS                                   | CONDITIONS                                   |   MIN |   TYP |   MAX | UNITS   |
-|-----------------------------------------------|----------------------------------------------|----------------------------------------------|-------|-------|-------|---------|
-| POWER REQUIREMENTS                            |                                              |                                              |       |       |       |         |
-| VCCIN Input Voltage Range                     |                                              |                                              |  2.85 |       |   5.5 | V       |
-| VPPIN Input Voltage Range                     |                                              |                                              |     0 |       |  12.6 | V       |
-| VCCIN Supply Current                          | 5V mode                                      | 5V mode                                      |       |   130 |   300 | µA      |
-| VCCIN Supply Current                          | 12V or 0V mode                               | 12V or 0V mode                               |       |    60 |       | µA      |
-| VPPIN Supply Current                          | VPPIN = 12.6V                                | 12V mode                                     |       |   185 |   450 | µA      |
-| VPPIN Supply Current                          | VPPIN = 12.6V                                | 5V mode                                      |       |    10 |       | µA      |
-| VCCIN Standby Current                         | SHDN = 0V, all logic inputs at GND or VCCIN  | SHDN = 0V, all logic inputs at GND or VCCIN  |       |   3.5 |    10 | µA      |
-| VPPIN Standby Current                         | SHDN = 0V, VPPIN = 4.75V                     | SHDN = 0V, VPPIN = 4.75V                     |       |   0.1 |     1 | µA      |
-| DC CHARACTERISTICS                            |                                              |                                              |       |       |       |         |
-| AVPP, BVPP Switch Resistance                  | VPPIN = 11.4V, 0mA < I LOAD < 60mA, 12V mode | VPPIN = 11.4V, 0mA < I LOAD < 60mA, 12V mode |       |   1.6 |  2.45 | Ω       |
-| AVPP, BVPP Switch Resistance                  | VCCIN = 4.5V, 0mA < I LOAD < 1mA, 5V mode    | VCCIN = 4.5V, 0mA < I LOAD < 1mA, 5V mode    |       |    30 |    50 | Ω       |
-| AVPP, BVPP Switch Resistance                  | VPPIN = 11.4V, 0mA < I LOAD < 1mA, 0V mode   | VPPIN = 11.4V, 0mA < I LOAD < 1mA, 0V mode   |       |   140 |   300 | Ω       |
-| ADRV3, ADRV5, BDRV3, BDRV5 Leakage Current    | High-impedance mode                          | High-impedance mode                          |       |     1 |    50 | nA      |
-| ADRV3, ADRV5, BDRV3, BDRV5 Output Voltage Low | I LOAD = 1mA                                 | I LOAD = 1mA                                 |       |   0.1 |   0.4 | V       |
-| VOLTAGE REFERENCE (MAX780A and MAX780C        | only)                                        |                                              |       |       |       |         |
-| REF Voltage                                   | I LOAD = 0µA                                 | MAX780_C                                     |  1.22 |  1.25 |  1.28 | V       |
-| REF Voltage                                   |                                              | MAX780_E                                     |  1.21 |  1.25 |  1.29 | V       |
-| REF Temperature Coefficient                   |                                              |                                              |       |    20 |       | ppm/°C  |
-| REF Line Regulation                           | VCCIN = 2.85V to 5.5V                        | VCCIN = 2.85V to 5.5V                        |       |   0.5 |       | mV/V    |
-| REF Load Regulation                           | I LOAD = 0µA to 100µA                        | I LOAD = 0µA to 100µA                        |       |     2 |       | µV/µA   |
-| AGPI , BGPI Power-Ready Threshold             | MAX780_C                                     | MAX780_C                                     | 10.72 | 11.05 | 11.40 | V       |
-| AGPI , BGPI Power-Ready Threshold             | MAX780_E                                     | MAX780_E                                     | 10.68 | 11.05 | 11.40 | V       |
-| AGPI , BGPI Power-Ready Hysteresis            | 12V mode                                     | VPPIN fl                                     |       |   130 |       | mV      |
-| AGPI , BGPI Power-Ready Hysteresis            |                                              | VPPIN ›                                      |       |     0 |       | mV      |
+| PARAMETER | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| POWER REQUIREMENTS |  |  |  |  |  |  |
+| VCCIN Input Voltage Range |  |  | 2.85 |  | 5.5 | V |
+| VPPIN Input Voltage Range |  |  | 0 |  | 12.6 | V |
+| VCCIN Supply Current | 5V mode | 5V mode |  | 130 | 300 | µA |
+| VCCIN Supply Current | 12V or 0V mode | 12V or 0V mode |  | 60 |  | µA |
+| VPPIN Supply Current | VPPIN = 12.6V | 12V mode |  | 185 | 450 | µA |
+| VPPIN Supply Current | VPPIN = 12.6V | 5V mode |  | 10 |  | µA |
+| VCCIN Standby Current | SHDN = 0V, all logic inputs at GND or VCCIN | SHDN = 0V, all logic inputs at GND or VCCIN |  | 3.5 | 10 | µA |
+| VPPIN Standby Current | SHDN = 0V, VPPIN = 4.75V | SHDN = 0V, VPPIN = 4.75V |  | 0.1 | 1 | µA |
+| DC CHARACTERISTICS |  |  |  |  |  |  |
+| AVPP, BVPP Switch Resistance | VPPIN = 11.4V, 0mA < I LOAD < 60mA, 12V mode | VPPIN = 11.4V, 0mA < I LOAD < 60mA, 12V mode |  | 1.6 | 2.45 | Ω |
+| AVPP, BVPP Switch Resistance | VCCIN = 4.5V, 0mA < I LOAD < 1mA, 5V mode | VCCIN = 4.5V, 0mA < I LOAD < 1mA, 5V mode |  | 30 | 50 | Ω |
+| AVPP, BVPP Switch Resistance | VPPIN = 11.4V, 0mA < I LOAD < 1mA, 0V mode | VPPIN = 11.4V, 0mA < I LOAD < 1mA, 0V mode |  | 140 | 300 | Ω |
+| ADRV3, ADRV5, BDRV3, BDRV5 Leakage Current | High-impedance mode | High-impedance mode |  | 1 | 50 | nA |
+| ADRV3, ADRV5, BDRV3, BDRV5 Output Voltage Low | I LOAD = 1mA | I LOAD = 1mA |  | 0.1 | 0.4 | V |
+| VOLTAGE REFERENCE (MAX780A and MAX780C | only) |  |  |  |  |  |
+| REF Voltage | I LOAD = 0µA | MAX780_C | 1.22 | 1.25 | 1.28 | V |
+| REF Voltage |  | MAX780_E | 1.21 | 1.25 | 1.29 | V |
+| REF Temperature Coefficient |  |  |  | 20 |  | ppm/°C |
+| REF Line Regulation | VCCIN = 2.85V to 5.5V | VCCIN = 2.85V to 5.5V |  | 0.5 |  | mV/V |
+| REF Load Regulation | I LOAD = 0µA to 100µA | I LOAD = 0µA to 100µA |  | 2 |  | µV/µA |
+| AGPI , BGPI Power-Ready Threshold | MAX780_C | MAX780_C | 10.72 | 11.05 | 11.40 | V |
+| AGPI , BGPI Power-Ready Threshold | MAX780_E | MAX780_E | 10.68 | 11.05 | 11.40 | V |
+| AGPI , BGPI Power-Ready Hysteresis | 12V mode | VPPIN fl |  | 130 |  | mV |
+| AGPI , BGPI Power-Ready Hysteresis |  | VPPIN › |  | 0 |  | mV |
 
 2
 
@@ -140,25 +140,25 @@ Stresses beyond those listed under 'Absolute Maximum Ratings" may cause permanen
 
 (VCCIN = +5V, VPPIN = +12V, T A = T MIN to T MAX , unless otherwise noted.)
 
-| PARAMETER                     | CONDITIONS    | MIN           | TYP           | MAX           | UNITS         |
-|-------------------------------|---------------|---------------|---------------|---------------|---------------|
-| LOGIC SECTION                 | LOGIC SECTION | LOGIC SECTION | LOGIC SECTION | LOGIC SECTION | LOGIC SECTION |
-| Logic Input Leakage Current   |               |               |               | 1             | µA            |
-| Logic Input High              |               | 2.4           |               |               | V             |
-| Logic Input Low               |               |               |               | 0.8           | V             |
-| AGPI , BGPI Logic Output High | I LOAD = 1mA  | VCCIN -0.4    | VCCIN -0.2    |               | V             |
-| AGPI , BGPI Logic Output Low  | I LOAD = 1mA  |               | 0.06          | 0.4           | V             |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| LOGIC SECTION | LOGIC SECTION | LOGIC SECTION | LOGIC SECTION | LOGIC SECTION | LOGIC SECTION |
+| Logic Input Leakage Current |  |  |  | 1 | µA |
+| Logic Input High |  | 2.4 |  |  | V |
+| Logic Input Low |  |  |  | 0.8 | V |
+| AGPI , BGPI Logic Output High | I LOAD = 1mA | VCCIN -0.4 | VCCIN -0.2 |  | V |
+| AGPI , BGPI Logic Output Low | I LOAD = 1mA |  | 0.06 | 0.4 | V |
 
 ## TIMING CHARACTERISTICS - MAX780A and MAX780B only
 
 (VCCIN = +3.3V or +5.0V, VPPIN = +12.0V, see Figure 4, T A = T MIN to T MAX , unless otherwise noted.)
 
-| PARAMETER                        | SYMBOL   | CONDITIONS   |   MIN |   TYP | MAX   | UNITS   |
-|----------------------------------|----------|--------------|-------|-------|-------|---------|
-| WR Pulse Width                   | t LA     |              |   125 |       |       | ns      |
-| _VPP_, _VCC_ Setup Time          | t AS     |              |   100 |       |       | ns      |
-| _VPP_, _VCC_ Hold Time           | t AH     | (Note 1)     |     0 |       |       | ns      |
-| _VCC_ to _DRV_ Propagation Delay |          |              |       |    50 |       | ns      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| WR Pulse Width | t LA |  | 125 |  |  | ns |
+| _VPP_, _VCC_ Setup Time | t AS |  | 100 |  |  | ns |
+| _VPP_, _VCC_ Hold Time | t AH | (Note 1) | 0 |  |  | ns |
+| _VCC_ to _DRV_ Propagation Delay |  |  |  | 50 |  | ns |
 
 Note 1: Guaranteed by design, not production tested.
 
@@ -212,28 +212,28 @@ MAX780
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-| PIN         | PIN     | NAME         | FUNCTION                                                                                                                                                                                                                                                                                                                          |
-|-------------|---------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX780A/B/C | MAX780D |              |                                                                                                                                                                                                                                                                                                                                   |
-| 1           |         | C2           | Pin-strap input that selects edge-triggered register or direct digital inputs. Tying C2 to VCCIN makes the logic inputs edge triggered; inputs to pins 4-11 are clocked in on the rising edge of WR . Tying C2 to GND allows control signals to be directly applied to the logic inputs on pins 4-11. Connect to GND for MAX780C. |
-| 2           | 1       | C1           | Pin-strap input that selects one of two logic decode modes for the digital inputs. See Tables 1-3.                                                                                                                                                                                                                                |
-| 3           |         | WR           | Write pulse input. When C2 is tied to VCCIN, a rising edge on WR clocks in the V CC and V PP enables. When C2 is tied to GND, inputs to WR have no effect. Connect to GND for MAX780C.                                                                                                                                            |
-| 4, 5        | 2, 3    | AVPP1, AVPP0 | Logic inputs that control the voltage on AVPP.                                                                                                                                                                                                                                                                                    |
-| 6, 7        | 4, 5    | BVPP1, BVPP0 | Logic inputs that control the voltage on BVPP.                                                                                                                                                                                                                                                                                    |
-| 8, 9        | 6, 7    | AVCC1, AVCC0 | Logic inputs that control the state of the MOSFET gate drivers ADRV3 and ADRV5.                                                                                                                                                                                                                                                   |
-| 10, 11      | 8, 9    | BVCC1, BVCC0 | Logic inputs that control the state of the MOSFET gate drivers BDRV3 and BDRV5.                                                                                                                                                                                                                                                   |
-| 12, 13      | 10, 11  | BDRV5, BDRV3 | Open-drain gate driver outputs that control the MOSFETs that switch the V CC pin of slot B to 0V, 3.0V/3.3V, or 5V.                                                                                                                                                                                                               |
-| 14, 15      | 12, 13  | ADRV5, ADRV3 | Open-drain gate driver outputs that control the MOSFETs that switch the V CC pin of slot A to 0V, 3.0V/3.3V, or 5V.                                                                                                                                                                                                               |
-| 16          |         | BGPI         | Logic-level power-ready output that stays low as long as BVPP is greater than 11.05V (MAX780A and MAX780C only). Make no connection to this pin for MAX780B.                                                                                                                                                                      |
-| 17          |         | AGPI         | Logic-level power-ready output that stays low as long as AVPP is greater than 11.05V (MAX780A and MAX780C only). Make no connection to this pin for MAX780B.                                                                                                                                                                      |
-| 18          | 14      | SHDN         | Logic input that shuts the MAX780 down to a low supply-current state when brought low. Asserting SHDN forces ADRV3, BDRV3, ADRV5, BDRV5, REF, AGPI , and BGPI low. All V PP inputs and outputs are functional for either state of SHDN . Program AVPP and BVPP to 0V for lowest power consumption.                                |
-|             | 15      | N.C.         | No connect. Not internally connected.                                                                                                                                                                                                                                                                                             |
-| 19          |         | REF          | 1.25V reference voltage output (MAX780A and MAX780C only). Make no connection to this pin for MAX780B.)                                                                                                                                                                                                                           |
-| 20          | 16      | BVPP         | Switched output that provides 0V, 5V, or 12V to the V PP pins of slot B.                                                                                                                                                                                                                                                          |
-| 21          | 17      | AVPP         | Switched output that provides 0V, 5V, or 12V to the V PP pins of slot A.                                                                                                                                                                                                                                                          |
-| 22          | 18      | VCCIN        | +5V power input                                                                                                                                                                                                                                                                                                                   |
-| 23          | 19      | VPPIN        | +12V power input. VPPIN can have 0V or 5V applied as long as VCCIN = 5V.                                                                                                                                                                                                                                                          |
-| 24          | 20      | GND          | Ground                                                                                                                                                                                                                                                                                                                            |
+| PIN | PIN | NAME | FUNCTION |
+| - | - | - | - |
+| MAX780A/B/C | MAX780D |  |  |
+| 1 |  | C2 | Pin-strap input that selects edge-triggered register or direct digital inputs. Tying C2 to VCCIN makes the logic inputs edge triggered; inputs to pins 4-11 are clocked in on the rising edge of WR . Tying C2 to GND allows control signals to be directly applied to the logic inputs on pins 4-11. Connect to GND for MAX780C. |
+| 2 | 1 | C1 | Pin-strap input that selects one of two logic decode modes for the digital inputs. See Tables 1-3. |
+| 3 |  | WR | Write pulse input. When C2 is tied to VCCIN, a rising edge on WR clocks in the V CC and V PP enables. When C2 is tied to GND, inputs to WR have no effect. Connect to GND for MAX780C. |
+| 4, 5 | 2, 3 | AVPP1, AVPP0 | Logic inputs that control the voltage on AVPP. |
+| 6, 7 | 4, 5 | BVPP1, BVPP0 | Logic inputs that control the voltage on BVPP. |
+| 8, 9 | 6, 7 | AVCC1, AVCC0 | Logic inputs that control the state of the MOSFET gate drivers ADRV3 and ADRV5. |
+| 10, 11 | 8, 9 | BVCC1, BVCC0 | Logic inputs that control the state of the MOSFET gate drivers BDRV3 and BDRV5. |
+| 12, 13 | 10, 11 | BDRV5, BDRV3 | Open-drain gate driver outputs that control the MOSFETs that switch the V CC pin of slot B to 0V, 3.0V/3.3V, or 5V. |
+| 14, 15 | 12, 13 | ADRV5, ADRV3 | Open-drain gate driver outputs that control the MOSFETs that switch the V CC pin of slot A to 0V, 3.0V/3.3V, or 5V. |
+| 16 |  | BGPI | Logic-level power-ready output that stays low as long as BVPP is greater than 11.05V (MAX780A and MAX780C only). Make no connection to this pin for MAX780B. |
+| 17 |  | AGPI | Logic-level power-ready output that stays low as long as AVPP is greater than 11.05V (MAX780A and MAX780C only). Make no connection to this pin for MAX780B. |
+| 18 | 14 | SHDN | Logic input that shuts the MAX780 down to a low supply-current state when brought low. Asserting SHDN forces ADRV3, BDRV3, ADRV5, BDRV5, REF, AGPI , and BGPI low. All V PP inputs and outputs are functional for either state of SHDN . Program AVPP and BVPP to 0V for lowest power consumption. |
+|  | 15 | N.C. | No connect. Not internally connected. |
+| 19 |  | REF | 1.25V reference voltage output (MAX780A and MAX780C only). Make no connection to this pin for MAX780B.) |
+| 20 | 16 | BVPP | Switched output that provides 0V, 5V, or 12V to the V PP pins of slot B. |
+| 21 | 17 | AVPP | Switched output that provides 0V, 5V, or 12V to the V PP pins of slot A. |
+| 22 | 18 | VCCIN | +5V power input |
+| 23 | 19 | VPPIN | +12V power input. VPPIN can have 0V or 5V applied as long as VCCIN = 5V. |
+| 24 | 20 | GND | Ground |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -243,55 +243,55 @@ MAX780
 
 Table 1.  AVPP Control Logic
 
-|   C1 |   AVPP1 |   AVPP0 | AVPP   |
-|------|---------|---------|--------|
-|    0 |       0 |       0 | 0V     |
-|    0 |       0 |       1 | VCCIN  |
-|    0 |       1 |       0 | VPPIN  |
-|    0 |       1 |       1 | High-Z |
-|    1 |       0 |       0 | 0V     |
-|    1 |       0 |       1 | 0V     |
-|    1 |       1 |       0 | VCCIN  |
-|    1 |       1 |       1 | VPPIN  |
+| C1 | AVPP1 | AVPP0 | AVPP |
+| - | - | - | - |
+| 0 | 0 | 0 | 0V |
+| 0 | 0 | 1 | VCCIN |
+| 0 | 1 | 0 | VPPIN |
+| 0 | 1 | 1 | High-Z |
+| 1 | 0 | 0 | 0V |
+| 1 | 0 | 1 | 0V |
+| 1 | 1 | 0 | VCCIN |
+| 1 | 1 | 1 | VPPIN |
 
 Table 2.  BVPP Control Logic
 
-|   C1 |   BVPP1 |   BVPP0 | BVPP   |
-|------|---------|---------|--------|
-|    0 |       0 |       0 | 0V     |
-|    0 |       0 |       1 | VCCIN  |
-|    0 |       1 |       0 | VPPIN  |
-|    0 |       1 |       1 | High-Z |
-|    1 |       0 |       0 | 0V     |
-|    1 |       0 |       1 | 0V     |
-|    1 |       1 |       0 | VCCIN  |
-|    1 |       1 |       1 | VPPIN  |
+| C1 | BVPP1 | BVPP0 | BVPP |
+| - | - | - | - |
+| 0 | 0 | 0 | 0V |
+| 0 | 0 | 1 | VCCIN |
+| 0 | 1 | 0 | VPPIN |
+| 0 | 1 | 1 | High-Z |
+| 1 | 0 | 0 | 0V |
+| 1 | 0 | 1 | 0V |
+| 1 | 1 | 0 | VCCIN |
+| 1 | 1 | 1 | VPPIN |
 
 Table 3.  ADRV3 and ADRV5 Control Logic
 
-|   C1 |   AVCC1 |   AVCC0 | ADRV3   | ADRV5   |
-|------|---------|---------|---------|---------|
-|    0 |       0 |       0 | 0V      | 0V      |
-|    0 |       0 |       1 | Hi-Z    | 0V      |
-|    0 |       1 |       0 | 0V      | Hi-Z    |
-|    0 |       1 |       1 | 0V      | 0V      |
-|    1 |       0 |       0 | 0V      | 0V      |
-|    1 |       0 |       1 | 0V      | 0V      |
-|    1 |       1 |       0 | 0V      | Hi-Z    |
-|    1 |       1 |       1 | Hi-Z    | 0V      |
+| C1 | AVCC1 | AVCC0 | ADRV3 | ADRV5 |
+| - | - | - | - | - |
+| 0 | 0 | 0 | 0V | 0V |
+| 0 | 0 | 1 | Hi-Z | 0V |
+| 0 | 1 | 0 | 0V | Hi-Z |
+| 0 | 1 | 1 | 0V | 0V |
+| 1 | 0 | 0 | 0V | 0V |
+| 1 | 0 | 1 | 0V | 0V |
+| 1 | 1 | 0 | 0V | Hi-Z |
+| 1 | 1 | 1 | Hi-Z | 0V |
 
 Table 4.  BDRV3 and BDRV5 Control Logic
 
-|   C1 |   BVCC1 |   BVCC0 | BDRV3   | BDRV5   |
-|------|---------|---------|---------|---------|
-|    0 |       0 |       0 | 0V      | 0V      |
-|    0 |       0 |       1 | Hi-Z    | 0V      |
-|    0 |       1 |       0 | 0V      | Hi-Z    |
-|    0 |       1 |       1 | 0V      | 0V      |
-|    1 |       0 |       0 | 0V      | 0V      |
-|    1 |       0 |       1 | 0V      | 0V      |
-|    1 |       1 |       0 | 0V      | Hi-Z    |
-|    1 |       1 |       1 | Hi-Z    | 0V      |
+| C1 | BVCC1 | BVCC0 | BDRV3 | BDRV5 |
+| - | - | - | - | - |
+| 0 | 0 | 0 | 0V | 0V |
+| 0 | 0 | 1 | Hi-Z | 0V |
+| 0 | 1 | 0 | 0V | Hi-Z |
+| 0 | 1 | 1 | 0V | 0V |
+| 1 | 0 | 0 | 0V | 0V |
+| 1 | 0 | 1 | 0V | 0V |
+| 1 | 1 | 0 | 0V | Hi-Z |
+| 1 | 1 | 1 | Hi-Z | 0V |
 
 6
 
@@ -381,23 +381,23 @@ Figure 5.  Alternative Gate-Drive Charge-Pump Supplies
 
 ## \_\_Ordering Information (continued)
 
-| PART        | TEMP. RANGE    | PIN-PACKAGE           |
-|-------------|----------------|-----------------------|
-| MAX780B CNG | 0°C to +70°C   | 24 Narrow Plastic DIP |
-| MAX780BCAG  | 0°C to +70°C   | 24 SSOP               |
-| MAX780BC/D  | 0°C to +70°C   | Dice*                 |
-| MAX780BENG  | -40°C to +85°C | 24 Narrow Plastic DIP |
-| MAX780BEAG  | -40°C to +85°C | 24 SSOP               |
-| MAX780C CNG | 0°C to +70°C   | 24 Narrow Plastic DIP |
-| MAX780CCAG  | 0°C to +70°C   | 24 SSOP               |
-| MAX780CC/D  | 0°C to +70°C   | Dice*                 |
-| MAX780CENG  | -40°C to +85°C | 24 Narrow Plastic DIP |
-| MAX780CEAG  | -40°C to +85°C | 24 SSOP               |
-| MAX780D CPP | 0°C to +70°C   | 20 Plastic DIP        |
-| MAX780DCAP  | 0°C to +70°C   | 20 SSOP               |
-| MAX780DC/D  | 0°C to +70°C   | Dice*                 |
-| MAX780DEPP  | -40°C to +85°C | 20 Plastic DIP        |
-| MAX780DEAP  | -40°C to +85°C | 20 SSOP               |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX780B CNG | 0°C to +70°C | 24 Narrow Plastic DIP |
+| MAX780BCAG | 0°C to +70°C | 24 SSOP |
+| MAX780BC/D | 0°C to +70°C | Dice* |
+| MAX780BENG | -40°C to +85°C | 24 Narrow Plastic DIP |
+| MAX780BEAG | -40°C to +85°C | 24 SSOP |
+| MAX780C CNG | 0°C to +70°C | 24 Narrow Plastic DIP |
+| MAX780CCAG | 0°C to +70°C | 24 SSOP |
+| MAX780CC/D | 0°C to +70°C | Dice* |
+| MAX780CENG | -40°C to +85°C | 24 Narrow Plastic DIP |
+| MAX780CEAG | -40°C to +85°C | 24 SSOP |
+| MAX780D CPP | 0°C to +70°C | 20 Plastic DIP |
+| MAX780DCAP | 0°C to +70°C | 20 SSOP |
+| MAX780DC/D | 0°C to +70°C | Dice* |
+| MAX780DEPP | -40°C to +85°C | 20 Plastic DIP |
+| MAX780DEAP | -40°C to +85°C | 20 SSOP |
 
 * Contact factory for dice specifications.
 

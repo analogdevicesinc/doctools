@@ -13,24 +13,24 @@ Contact the factory for free samples of the pin-compatible  MAX7408-MAX7415/MAX7
 
 ## Part Selection Table
 
-| PART        | OPERATING VOLTAGE   | FILTER TYPE   |
-|-------------|---------------------|---------------|
-| MAX7408CUA+ | 5V                  | Elliptic      |
-| MAX7409CUA+ | 5V                  | Bessel        |
-| MAX7410CUA+ | 5V                  | Butterworth   |
-| MAX7411CUA+ | 5V                  | Elliptic      |
-| MAX7412CUA+ | 3V                  | Elliptic      |
-| MAX7413CUA+ | 3V                  | Bessel        |
-| MAX7414CUA+ | 3V                  | Butterworth   |
-| MAX7415CUA+ | 3V                  | Elliptic      |
-| MAX7418CUA+ | 5V                  | Elliptic      |
-| MAX7419CUA+ | 5V                  | Bessel        |
-| MAX7420CUA+ | 5V                  | Butterworth   |
-| MAX7421CUA+ | 5V                  | Elliptic      |
-| MAX7422CUA+ | 3V                  | Elliptic      |
-| MAX7423CUA+ | 3V                  | Bessel        |
-| MAX7424CUA+ | 3V                  | Butterworth   |
-| MAX7425CUA+ | 3V                  | Elliptic      |
+| PART | OPERATING VOLTAGE | FILTER TYPE |
+| - | - | - |
+| MAX7408CUA+ | 5V | Elliptic |
+| MAX7409CUA+ | 5V | Bessel |
+| MAX7410CUA+ | 5V | Butterworth |
+| MAX7411CUA+ | 5V | Elliptic |
+| MAX7412CUA+ | 3V | Elliptic |
+| MAX7413CUA+ | 3V | Bessel |
+| MAX7414CUA+ | 3V | Butterworth |
+| MAX7415CUA+ | 3V | Elliptic |
+| MAX7418CUA+ | 5V | Elliptic |
+| MAX7419CUA+ | 5V | Bessel |
+| MAX7420CUA+ | 5V | Butterworth |
+| MAX7421CUA+ | 5V | Elliptic |
+| MAX7422CUA+ | 3V | Elliptic |
+| MAX7423CUA+ | 3V | Bessel |
+| MAX7424CUA+ | 3V | Butterworth |
+| MAX7425CUA+ | 3V | Elliptic |
 
 Note: Contact the factory to order a free sample of any of the SCF parts.
 
@@ -42,26 +42,26 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXFILTERBRD+ | EV Kit |
 
 ## Component List (Suggested Components)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------|
-| C1            |     0 | Not installed, 47pF Q 5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C1H470J or similar      |
-| C2            |     0 | Not installed, 2200pF Q 5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C1H222J or similar    |
-| C3, C4        |     0 | Not installed, 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GCM188R71C104K or similar |
-| JU1, JU2      |     0 | Not installed, 2-pin headers- shorted by PC trace                                                |
-| R1            |     0 | Not installed, 10k I Q 1% resistor (0805)                                                        |
-| U1            |     0 | Not installed, lowpass SCF (8 F MAX M ) See the Part Selection Table                             |
-| -             |     1 | PCB: MAXFILTERBRD+                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, 47pF Q 5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C1H470J or similar |
+| C2 | 0 | Not installed, 2200pF Q 5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C1H222J or similar |
+| C3, C4 | 0 | Not installed, 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GCM188R71C104K or similar |
+| JU1, JU2 | 0 | Not installed, 2-pin headers- shorted by PC trace |
+| R1 | 0 | Not installed, 10k I Q 1% resistor (0805) |
+| U1 | 0 | Not installed, lowpass SCF (8 F MAX M ) See the Part Selection Table |
+| - | 1 | PCB: MAXFILTERBRD+ |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:

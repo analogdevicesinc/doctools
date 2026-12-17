@@ -13,13 +13,13 @@ The MAX15034B EV kit is a fully assembled and tested circuit  board.  Both  outp
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                               |
-|------------------------|-------|-------------------------------------------------------------------------------------------|
-| AGND (x2), CLKIN, VREG |     4 | 20G tinned copper bus wire formed into U-shaped loops (0.25in off the PCB)                |
-| C1                     |     1 | 470 F F, 35V electrolytic capacitor SANYO 35CE470KX Panasonic EEVFK1V471Q                 |
-| C2, C25, C26, C27      |     4 | 22 F F Q 10%, 25V X5R ceramic capacitors (1210) Murata GRM32ER61E226K                     |
-| C3                     |     1 | 4.7 F F Q 10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A475K TDK C2012X5R1A475K  |
-| C4, C5, C24            |     3 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AGND (x2), CLKIN, VREG | 4 | 20G tinned copper bus wire formed into U-shaped loops (0.25in off the PCB) |
+| C1 | 1 | 470 F F, 35V electrolytic capacitor SANYO 35CE470KX Panasonic EEVFK1V471Q |
+| C2, C25, C26, C27 | 4 | 22 F F Q 10%, 25V X5R ceramic capacitors (1210) Murata GRM32ER61E226K |
+| C3 | 1 | 4.7 F F Q 10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A475K TDK C2012X5R1A475K |
+| C4, C5, C24 | 3 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
 
 - S 5V to 16V Input-Voltage Range (Design Optimized for 12V Input)
 - S Output Voltages
@@ -41,8 +41,8 @@ The MAX15034B EV kit is a fully assembled and tested circuit  board.  Both  outp
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15034BEVKIT+ | EV Kit |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -53,37 +53,37 @@ The MAX15034B EV kit is a fully assembled and tested circuit  board.  Both  outp
 
 ## Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                |
-|--------------------|-------|--------------------------------------------------------------------------------------------|
-| C6, C7             |     2 | 0.47 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E474K TDK C1068X5R1E474K |
-| C8, C13, C14       |     3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X7R1C105K    |
-| C9, C20            |     2 | 560 F F, 4V, 9m I electrolytic capaci- tors (E12) SANYO 4SVPC560MX Nichicon PCJ0G561MCL9GS |
-| C10, C11, C21, C22 |     4 | 100 F F Q 20%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J107ME39L                |
-| C16, C18           |     2 | 470pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H471K                       |
-| C17, C19           |     2 | 0.033 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E333K                   |
-| C28, C30           |     0 | Not installed, ceramic capacitors (0603)                                                   |
-| C29, C31           |     2 | 1200pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H122J TDK C1608C0G1H122J    |
-| C32, C35           |     2 | 1 F F Q 10%,16V X5R ceramic capac- itors (0603) Murata GRM188R61C105K                      |
-| C33, C36           |     0 | Not installed, ceramic capacitors (0603)                                                   |
-| C34, C37           |     2 | 100pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J TDK C1005C0G1H101J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6, C7 | 2 | 0.47 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E474K TDK C1068X5R1E474K |
+| C8, C13, C14 | 3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X7R1C105K |
+| C9, C20 | 2 | 560 F F, 4V, 9m I electrolytic capaci- tors (E12) SANYO 4SVPC560MX Nichicon PCJ0G561MCL9GS |
+| C10, C11, C21, C22 | 4 | 100 F F Q 20%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J107ME39L |
+| C16, C18 | 2 | 470pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H471K |
+| C17, C19 | 2 | 0.033 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E333K |
+| C28, C30 | 0 | Not installed, ceramic capacitors (0603) |
+| C29, C31 | 2 | 1200pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H122J TDK C1608C0G1H122J |
+| C32, C35 | 2 | 1 F F Q 10%,16V X5R ceramic capac- itors (0603) Murata GRM188R61C105K |
+| C33, C36 | 0 | Not installed, ceramic capacitors (0603) |
+| C34, C37 | 2 | 100pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J TDK C1005C0G1H101J |
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                                      |
-|------------------------------|-------|----------------------------------------------------------------------------------|
-| C38, C39                     |     0 | Not installed, ceramic capacitors (0805)                                         |
-| C40, C43                     |     2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M           |
-| C41, C42                     |     2 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K            |
-| C44, C45                     |     0 | Not installed, ceramic capacitors (0603)                                         |
-| D1, D2                       |     2 | 100mA, 30V Schottky diodes (SOT23) Central Semi CMPSH-3 (Top Mark: D95)          |
-| JU1, JU2, JU3                |     3 | 3-pin headers, 0.1in centers Sullins PEC36SAAN                                   |
-| L1, L2                       |     2 | 0.56 F H, 1m I , 30A power inductors Cooper Bussmann (Coiltronics) HCF1305-R56-R |
-| N1, N2                       |     2 | 20V, 20A, 11.5m I n-channel MOSFETs (PowerPAK 8 SO) Vishay Siliconix SiR484DP    |
-| N3, N4                       |     2 | 20V, 50A, 4m I n-channel MOSFETs (PowerPAK 8 SO) Vishay Siliconix SiR890DP       |
-| PGND (x3), VIN, VOUT1, VOUT2 |     6 | Binding posts Johnson 111-2223-001                                               |
-| R1, R2                       |     0 | Not installed, sense resistors-short (PC trace) (2512)                           |
-| R3                           |     1 | 1 I Q 5% resistor (1206)                                                         |
-| R4, R6                       |     2 | 2.05k I Q 1% resistors (0603)                                                    |
-| R5, R7                       |     2 | 2k I Q 1% resistors (0603)                                                       |
-| R8, R9                       |     2 | 10k I Q 1% resistors (0603)                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C38, C39 | 0 | Not installed, ceramic capacitors (0805) |
+| C40, C43 | 2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C41, C42 | 2 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K |
+| C44, C45 | 0 | Not installed, ceramic capacitors (0603) |
+| D1, D2 | 2 | 100mA, 30V Schottky diodes (SOT23) Central Semi CMPSH-3 (Top Mark: D95) |
+| JU1, JU2, JU3 | 3 | 3-pin headers, 0.1in centers Sullins PEC36SAAN |
+| L1, L2 | 2 | 0.56 F H, 1m I , 30A power inductors Cooper Bussmann (Coiltronics) HCF1305-R56-R |
+| N1, N2 | 2 | 20V, 20A, 11.5m I n-channel MOSFETs (PowerPAK 8 SO) Vishay Siliconix SiR484DP |
+| N3, N4 | 2 | 20V, 50A, 4m I n-channel MOSFETs (PowerPAK 8 SO) Vishay Siliconix SiR890DP |
+| PGND (x3), VIN, VOUT1, VOUT2 | 6 | Binding posts Johnson 111-2223-001 |
+| R1, R2 | 0 | Not installed, sense resistors-short (PC trace) (2512) |
+| R3 | 1 | 1 I Q 5% resistor (1206) |
+| R4, R6 | 2 | 2.05k I Q 1% resistors (0603) |
+| R5, R7 | 2 | 2k I Q 1% resistors (0603) |
+| R8, R9 | 2 | 10k I Q 1% resistors (0603) |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -93,39 +93,39 @@ The MAX15034B EV kit is a fully assembled and tested circuit  board.  Both  outp
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                     |
-|---------------|-------|---------------------------------|
-| R10, R11      |     2 | 4.7 I resistors (0603)          |
-| R12           |     1 | 41.2k I Q 1% resistor (0603)    |
-| R13, R14      |     2 | 5.1k I Q 5% resistors (0603)    |
-| R15, R16      |     2 | 1k I Q 1% resistors (0603)      |
-| R17, R19      |     0 | Not installed, resistors (1206) |
-| R18, R20      |     2 | 2.2 I Q 5% resistors (1206)     |
-| R21           |     1 | 33.2k I Q 1% resistor (0603)    |
-| R22           |     1 | 10k I Q 1% resistor (0603)      |
-| R23-R26       |     4 | 806 I Q 1% resistors (0603)     |
-| R27, R28      |     2 | 49.9 I Q 1% resistors (0402)    |
-| R29, R30      |     0 | Not installed, resistors (0603) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R10, R11 | 2 | 4.7 I resistors (0603) |
+| R12 | 1 | 41.2k I Q 1% resistor (0603) |
+| R13, R14 | 2 | 5.1k I Q 5% resistors (0603) |
+| R15, R16 | 2 | 1k I Q 1% resistors (0603) |
+| R17, R19 | 0 | Not installed, resistors (1206) |
+| R18, R20 | 2 | 2.2 I Q 5% resistors (1206) |
+| R21 | 1 | 33.2k I Q 1% resistor (0603) |
+| R22 | 1 | 10k I Q 1% resistor (0603) |
+| R23-R26 | 4 | 806 I Q 1% resistors (0603) |
+| R27, R28 | 2 | 49.9 I Q 1% resistors (0402) |
+| R29, R30 | 0 | Not installed, resistors (0603) |
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                        |
-|---------------------|-------|------------------------------------------------------------------------------------|
-| U1                  |     1 | Single-/dual-output synchronous buck controller (28 TSSOP-EP*) Maxim MAX15034BAUI+ |
-| TP1-TP8, TP1A- TP4A |    12 | Miniature test points Keystone 5000                                                |
-| -                   |     3 | Shunts (see Tables 1, 2, 3) Sullins STC02SYAN                                      |
-| -                   |     1 | PCB: MAX15034B EVALUATION KIT+                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Single-/dual-output synchronous buck controller (28 TSSOP-EP*) Maxim MAX15034BAUI+ |
+| TP1-TP8, TP1A- TP4A | 12 | Miniature test points Keystone 5000 |
+| - | 3 | Shunts (see Tables 1, 2, 3) Sullins STC02SYAN |
+| - | 1 | PCB: MAX15034B EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Cooper Bussmann                        | 916-941-1117 | www.cooperet.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Cooper Bussmann | 916-941-1117 | www.cooperet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Nichicon USA                           | 858-824-1515 | www.nichicon-us.com         |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Nichicon USA | 858-824-1515 | www.nichicon-us.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX15034B when contacting these component suppliers.
 
@@ -163,10 +163,10 @@ The MAX15034B EV kit is configured for a clock frequency of 300kHz. The EV kit c
 
 ## Table 3. Jumper JU3 Functions (Mode Function)
 
-| SHUNT POSITION   | MODE PIN          | OUT1                                                              |
-|------------------|-------------------|-------------------------------------------------------------------|
-| 1-2              | Connected to VREG | MAX15034B operates as a single-output, dual- phase buck regulator |
-| 2-3*             | Connected to GND  | MAX15034B operates as a dual-output, out-of- phase buck regulator |
+| SHUNT POSITION | MODE PIN | OUT1 |
+| - | - | - |
+| 1-2 | Connected to VREG | MAX15034B operates as a single-output, dual- phase buck regulator |
+| 2-3* | Connected to GND | MAX15034B operates as a dual-output, out-of- phase buck regulator |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -191,17 +191,17 @@ Jumper Settings
 
 ## Table 1. Jumper JU1 Functions (Output 1 Enable Control)
 
-| SHUNT POSITION   | EN1 PIN           | OUT1                           |
-|------------------|-------------------|--------------------------------|
-| 1-2*             | Connected to VREG | OUT1 is enabled, V OUT1 = 1.2V |
-| 2-3              | Connected to GND  | OUT1 is disabled, V OUT1 = 0V  |
+| SHUNT POSITION | EN1 PIN | OUT1 |
+| - | - | - |
+| 1-2* | Connected to VREG | OUT1 is enabled, V OUT1 = 1.2V |
+| 2-3 | Connected to GND | OUT1 is disabled, V OUT1 = 0V |
 
 ## Table 2. Jumper JU2 Functions (Output 2 Enable Control)
 
-| SHUNT POSITION   | EN2 PIN           | OUT1                           |
-|------------------|-------------------|--------------------------------|
-| 1-2*             | Connected to VREG | OUT2 is enabled, V OUT2 = 1.2V |
-| 2-3              | Connected to GND  | OUT2 is disabled, V OUT2 = 0V  |
+| SHUNT POSITION | EN2 PIN | OUT1 |
+| - | - | - |
+| 1-2* | Connected to VREG | OUT2 is enabled, V OUT2 = 1.2V |
+| 2-3 | Connected to GND | OUT2 is disabled, V OUT2 = 0V |
 
 <!-- image -->
 
@@ -219,22 +219,22 @@ As  configured,  the  MAX15034B  EV  kit  utilizes  lossless inductor sensing to
 
 Table 4. Suggested Components for High DC Output Accuracy
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C44, C45      |     2 | 4700pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H472KA01D |
-| R8, R9        |     2 | 100pF Q 10%, 50V C0G ceramic capacitors (0603) Murata GRM188R71H472KA01D  |
-| R29, R30      |     2 | 12.1k I Q 1% resistors (0603)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C44, C45 | 2 | 4700pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H472KA01D |
+| R8, R9 | 2 | 100pF Q 10%, 50V C0G ceramic capacitors (0603) Murata GRM188R71H472KA01D |
+| R29, R30 | 2 | 12.1k I Q 1% resistors (0603) |
 
 Table 5. Sense Resistor Configuration
 
-| COMPONENT     | COMPONENT     | DESCRIPTION                     |
-|---------------|---------------|---------------------------------|
-| VOUT1         | VOUT2         | DESCRIPTION                     |
-| C32, C33, C34 | C35, C36, C37 | Not installed                   |
-| R1            | R2            | Install current-sense resistor* |
-| R23, R24      | R25, R26      | Not installed, resistors        |
-| TP3, TP3A,    | TP1, TP1A,    | Miniature test points           |
-| TP4, TP4A     | TP2, TP2A     | Miniature test points           |
+| COMPONENT | COMPONENT | DESCRIPTION |
+| - | - | - |
+| VOUT1 | VOUT2 | DESCRIPTION |
+| C32, C33, C34 | C35, C36, C37 | Not installed |
+| R1 | R2 | Install current-sense resistor* |
+| R23, R24 | R25, R26 | Not installed, resistors |
+| TP3, TP3A, | TP1, TP1A, | Miniature test points |
+| TP4, TP4A | TP2, TP2A | Miniature test points |
 
 <!-- image -->
 
@@ -248,28 +248,28 @@ The MAX15034B EV kit can also be used to evaluate the MAX5066. To evaluate the E
 
 Table 6. Alternate Components List
 
-| DESIGNATION        | DESCRIPTION                           |
-|--------------------|---------------------------------------|
-| N1, N2 (high side) | Fairchild Semiconductor FDD8780       |
-| N1, N2 (high side) | Fairchild Semiconductor FDD8782       |
-| N1, N2 (high side) | Infineon IPD075N03LG                  |
-| N1, N2 (high side) | ON Semiconductor NTD60N20R            |
-| N1, N2 (high side) | International Rectifier IRLR7821      |
-| N3, N4 (low side)  | Infineon IPD031N03MG                  |
-| N3, N4 (low side)  | International Rectifier IRLR8743      |
-| N3, N4 (low side)  | Fairchild Semiconductor FDD8870       |
-| L1, L2 (3 lead)    | Sumida CEP125NP-0R6N-D                |
-| L1, L2 (3 lead)    | NEC TOKIN C-PI-1250-0R6S              |
-| L1, L2 (3 lead)    | Reisetech L510-R68MF                  |
-| L1, L2 (3 lead)    | Reisetech L816-R68MF                  |
-| L1, L2 (2 lead)    | Panasonic ETQP5LR50XFA                |
-| L1, L2 (2 lead)    | Vishay (Dale) IHLP-5050EZ-ER-1R0-M-01 |
+| DESIGNATION | DESCRIPTION |
+| - | - |
+| N1, N2 (high side) | Fairchild Semiconductor FDD8780 |
+| N1, N2 (high side) | Fairchild Semiconductor FDD8782 |
+| N1, N2 (high side) | Infineon IPD075N03LG |
+| N1, N2 (high side) | ON Semiconductor NTD60N20R |
+| N1, N2 (high side) | International Rectifier IRLR7821 |
+| N3, N4 (low side) | Infineon IPD031N03MG |
+| N3, N4 (low side) | International Rectifier IRLR8743 |
+| N3, N4 (low side) | Fairchild Semiconductor FDD8870 |
+| L1, L2 (3 lead) | Sumida CEP125NP-0R6N-D |
+| L1, L2 (3 lead) | NEC TOKIN C-PI-1250-0R6S |
+| L1, L2 (3 lead) | Reisetech L510-R68MF |
+| L1, L2 (3 lead) | Reisetech L816-R68MF |
+| L1, L2 (2 lead) | Panasonic ETQP5LR50XFA |
+| L1, L2 (2 lead) | Vishay (Dale) IHLP-5050EZ-ER-1R0-M-01 |
 
 Table 7. MAX5066 Evaluation Configuration
 
-| DESIGNATION                         | DESCRIPTION                                      |
-|-------------------------------------|--------------------------------------------------|
-| R21, R22                            | Not installed, resistors                         |
+| DESIGNATION | DESCRIPTION |
+| - | - |
+| R21, R22 | Not installed, resistors |
 | C15 (installed in the R22 location) | 0.22 F F Q 20%, 10V X7R ceramic capacitor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    5

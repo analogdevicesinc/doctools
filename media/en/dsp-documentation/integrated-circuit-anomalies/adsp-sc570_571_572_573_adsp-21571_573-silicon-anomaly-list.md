@@ -17,10 +17,10 @@ These anomalies represent the currently known differences between revisions of t
 
 A silicon revision number with the form "-x.x" is branded on all parts. The REVID bits &lt;31:28&gt; of the TAPC0\_IDCODE register can be used to differentiate the revisions as shown below.
 
-|   Silicon REVISION | TAPC0_IDCODE.REVID   |
-|--------------------|----------------------|
-|                0.2 | b#0010               |
-|                0.0 | b#0000               |
+| Silicon REVISION | TAPC0_IDCODE.REVID |
+| - | - |
+| 0.2 | b#0010 |
+| 0.0 | b#0000 |
 
 ## APPLICABILITY
 
@@ -28,28 +28,28 @@ Peripheral-specific anomalies may not apply to all processors. See the table bel
 
 ## Non-Automotive:
 
-| Peripheral/Core   | SC570W   | SC571W   | SC572W   | SC573W   | 21571W   | 21573W   | Anomalies         |
-|-------------------|----------|----------|----------|----------|----------|----------|-------------------|
-| ARM Cortex-A5     | x        | x        | x        | x        |          |          | 20000082,20000085 |
+| Peripheral/Core | SC570W | SC571W | SC572W | SC573W | 21571W | 21573W | Anomalies |
+| - | - | - | - | - | - | - | - |
+| ARM Cortex-A5 | x | x | x | x |  |  | 20000082,20000085 |
 
 ## Automotive:
 
-| Peripheral/Core   | SC570W   | SC571W   | SC572W   | SC573W   | 21571W   | 21573W   | Anomalies         |
-|-------------------|----------|----------|----------|----------|----------|----------|-------------------|
-| MLB 6-pin mode    |          |          | x        | x        |          | x        | 20000079          |
-| ARM Cortex-A5     | x        | x        | x        | x        |          |          | 20000082,20000085 |
+| Peripheral/Core | SC570W | SC571W | SC572W | SC573W | 21571W | 21573W | Anomalies |
+| - | - | - | - | - | - | - | - |
+| MLB 6-pin mode |  |  | x | x |  | x | 20000079 |
+| ARM Cortex-A5 | x | x | x | x |  |  | 20000082,20000085 |
 
 ## ANOMALY LIST REVISION HISTORY
 
 The following revision history lists the anomaly list revisions and major changes for each anomaly list revision.
 
-| Date       | Anomaly List Revision   | Data Sheet Revision   | Additions and Changes                                                                                                 |
-|------------|-------------------------|-----------------------|-----------------------------------------------------------------------------------------------------------------------|
-| 04/14/2023 | G                       | B                     | Added Anomaly 20000123                                                                                                |
-| 07/27/2020 | F                       | B                     | Added Anomaly 20000108 Revised Anomalies 20000096, 20000031 for Clarity Fixed Anomaly 20000067 Workaround Description |
-| 05/08/2019 | E                       | B                     | Added Anomaly 20000101                                                                                                |
-| 10/23/2018 | D                       | B                     | Added Anomaly 20000096                                                                                                |
-| 08/24/2018 | C                       | B                     | Added Silicon Revision 0.2 Added Anomalies 20000090, 20000091, 20000093, 20000094                                     |
+| Date | Anomaly List Revision | Data Sheet Revision | Additions and Changes |
+| - | - | - | - |
+| 04/14/2023 | G | B | Added Anomaly 20000123 |
+| 07/27/2020 | F | B | Added Anomaly 20000108 Revised Anomalies 20000096, 20000031 for Clarity Fixed Anomaly 20000067 Workaround Description |
+| 05/08/2019 | E | B | Added Anomaly 20000101 |
+| 10/23/2018 | D | B | Added Anomaly 20000096 |
+| 08/24/2018 | C | B | Added Silicon Revision 0.2 Added Anomalies 20000090, 20000091, 20000093, 20000094 |
 
 SHARC+ and SHARC are registered trademarks of Analog Devices, Inc.
 
@@ -61,40 +61,40 @@ Information furnished by Analog Devices is believed to be accurate and reliable.
 
 The following table provides a summary of ADSP-SC570/571/572/573/ADSP-21571/573 anomalies and the applicable silicon revision(s) for each anomaly.
 
-|   No. |       ID | Description                                                                             | Rev 0.0   | Rev 0.2   |
-|-------|----------|-----------------------------------------------------------------------------------------|-----------|-----------|
-|     1 | 20000002 | Data Forwarding from Rn/Sn to DAG Register May Fail in Presence of Stalls               | x         | x         |
-|     2 | 20000003 | Transactions on SPU and SMPU MMR Regions May Cause Errors                               | x         | x         |
-|     3 | 20000031 | GP Timer Generates First Interrupt/Trigger One Edge Late in EXTCLK Mode                 | x         | x         |
-|     4 | 20000037 | DMC Read State Machine May Not Be in a Correct State after DMC Initialization           | x         | x         |
-|     5 | 20000043 | Key Unwrapping on the SHARC+ Core Fails when Using ROM API                              | x         | x         |
-|     6 | 20000051 | Secure SPI Master Boot Only Supported from Memory-Mapped SPI Devices on SPI2            | x         | x         |
-|     7 | 20000062 | Writes to the SPI_SLVSEL Register Do Not Take Effect                                    | x         | x         |
-|     8 | 20000067 | DMC Clock Signal May Violate JEDEC Timing Specification in Self-Refresh Mode            | x         | x         |
-|     9 | 20000069 | PCSTK and MODE1STK Loads Do Not Occur If Next Instruction Is L2 or L3 Access            | x         | x         |
-|    10 | 20000071 | Burst Mode in IIR Accelerator May Not Work Properly                                     | x         | x         |
-|    11 | 20000072 | Floating-Point Computes Targeting F0 Register Can Cause Pipeline Stalls                 | x         | x         |
-|    12 | 20000073 | DDR Frequency Is Limited to 300 MHz When Using OTP for DMC Programming                  | x         | x         |
-|    13 | 20000074 | Peripheral Interrupt Request for Link Port DMA Is Not Supported                         | x         | x         |
-|    14 | 20000076 | SPI Slave Transmit DMA Peripheral Interrupt Is Generated Prematurely                    | x         | x         |
-|    15 | 20000077 | Bit Clear Instructions Affecting IRPTL Register Can Cause Core Hang when Single-Stepped | x         | x         |
-|    16 | 20000078 | Bit-Reversed Addressing Mode May Fail for Non-L1 Addresses                              | x         | x         |
-|    17 | 20000079 | MLB Operation at 3072x Fs and 4096x Fs Is Not Functional                                | x         | x         |
-|    18 | 20000080 | Quad-SPI Master Boot Modes Are Not Functional                                           | x         | x         |
-|    19 | 20000081 | SEC Interrupts Do Not Latch when Aligned with an Explicit Core Write to IRPTL Register  | x         | x         |
-|    20 | 20000082 | Unaligned Half-Word Reads of Non-Cacheable Memory Locations Return Incomplete Data      | x         | x         |
-|    21 | 20000083 | Speculatively Executed Pre-Modify DM Reads Can Cause Processor Malfunction              | x         | x         |
-|    22 | 20000084 | Simultaneous OTP Accesses by Multiple Cores Can Cause Core Hang                         | x         | x         |
-|    23 | 20000085 | SPU Protection for Peripherals Doesn't Work Against Accesses from Cortex-A5 Core        | x         | x         |
-|    24 | 20000088 | High Leakage Current During Reset when HADC Is Used                                     | x         | x         |
-|    25 | 20000090 | Single-Ended Clock/DQS Measurements May Violate JESD79-3E/-2E Vix and VSWING Specs      | x         | x         |
-|    26 | 20000091 | Accesses to DMC_CPHY_CTL Register Do Not Function As Expected                           | x         | x         |
-|    27 | 20000093 | Power-Up Sequencing May Cause Pins to Be Unexpectedly Driven                            | x         | .         |
-|    28 | 20000094 | SPDIF Receiver Output Clock Is Unreliable                                               | x         | x         |
-|    29 | 20000096 | Type 18a USTAT Instructions Fail When Following Specific Code Sequence                  | x         | x         |
-|    30 | 20000101 | SMPU Hang when Exclusive Read Arrives While Non-Exclusive Write Is Pending              | x         | x         |
-|    31 | 20000108 | Factory Serial Number Cannot Be Read When Device Is Locked                              | x         | x         |
-|    32 | 20000123 | Boot failure with Ignore Block in Page Mode                                             | x         | x         |
+| No. | ID | Description | Rev 0.0 | Rev 0.2 |
+| - | - | - | - | - |
+| 1 | 20000002 | Data Forwarding from Rn/Sn to DAG Register May Fail in Presence of Stalls | x | x |
+| 2 | 20000003 | Transactions on SPU and SMPU MMR Regions May Cause Errors | x | x |
+| 3 | 20000031 | GP Timer Generates First Interrupt/Trigger One Edge Late in EXTCLK Mode | x | x |
+| 4 | 20000037 | DMC Read State Machine May Not Be in a Correct State after DMC Initialization | x | x |
+| 5 | 20000043 | Key Unwrapping on the SHARC+ Core Fails when Using ROM API | x | x |
+| 6 | 20000051 | Secure SPI Master Boot Only Supported from Memory-Mapped SPI Devices on SPI2 | x | x |
+| 7 | 20000062 | Writes to the SPI_SLVSEL Register Do Not Take Effect | x | x |
+| 8 | 20000067 | DMC Clock Signal May Violate JEDEC Timing Specification in Self-Refresh Mode | x | x |
+| 9 | 20000069 | PCSTK and MODE1STK Loads Do Not Occur If Next Instruction Is L2 or L3 Access | x | x |
+| 10 | 20000071 | Burst Mode in IIR Accelerator May Not Work Properly | x | x |
+| 11 | 20000072 | Floating-Point Computes Targeting F0 Register Can Cause Pipeline Stalls | x | x |
+| 12 | 20000073 | DDR Frequency Is Limited to 300 MHz When Using OTP for DMC Programming | x | x |
+| 13 | 20000074 | Peripheral Interrupt Request for Link Port DMA Is Not Supported | x | x |
+| 14 | 20000076 | SPI Slave Transmit DMA Peripheral Interrupt Is Generated Prematurely | x | x |
+| 15 | 20000077 | Bit Clear Instructions Affecting IRPTL Register Can Cause Core Hang when Single-Stepped | x | x |
+| 16 | 20000078 | Bit-Reversed Addressing Mode May Fail for Non-L1 Addresses | x | x |
+| 17 | 20000079 | MLB Operation at 3072x Fs and 4096x Fs Is Not Functional | x | x |
+| 18 | 20000080 | Quad-SPI Master Boot Modes Are Not Functional | x | x |
+| 19 | 20000081 | SEC Interrupts Do Not Latch when Aligned with an Explicit Core Write to IRPTL Register | x | x |
+| 20 | 20000082 | Unaligned Half-Word Reads of Non-Cacheable Memory Locations Return Incomplete Data | x | x |
+| 21 | 20000083 | Speculatively Executed Pre-Modify DM Reads Can Cause Processor Malfunction | x | x |
+| 22 | 20000084 | Simultaneous OTP Accesses by Multiple Cores Can Cause Core Hang | x | x |
+| 23 | 20000085 | SPU Protection for Peripherals Doesn't Work Against Accesses from Cortex-A5 Core | x | x |
+| 24 | 20000088 | High Leakage Current During Reset when HADC Is Used | x | x |
+| 25 | 20000090 | Single-Ended Clock/DQS Measurements May Violate JESD79-3E/-2E Vix and VSWING Specs | x | x |
+| 26 | 20000091 | Accesses to DMC_CPHY_CTL Register Do Not Function As Expected | x | x |
+| 27 | 20000093 | Power-Up Sequencing May Cause Pins to Be Unexpectedly Driven | x | . |
+| 28 | 20000094 | SPDIF Receiver Output Clock Is Unreliable | x | x |
+| 29 | 20000096 | Type 18a USTAT Instructions Fail When Following Specific Code Sequence | x | x |
+| 30 | 20000101 | SMPU Hang when Exclusive Read Arrives While Non-Exclusive Write Is Pending | x | x |
+| 31 | 20000108 | Factory Serial Number Cannot Be Read When Device Is Locked | x | x |
+| 32 | 20000123 | Boot failure with Ignore Block in Page Mode | x | x |
 
 Key: x = anomaly exists in revision
 
@@ -764,9 +764,9 @@ The Factory Serial Number (FSN) in the One-Time Programmable (OTP) memory space 
 
 Prior to locking the device, application software must first read the FSN from OTP space and store it to OTP memory that can be accessed on a locked device, such as the General Purpose region described in the following table:
 
-| Name              | Byte Address      |   Size (Bits) |
-|-------------------|-------------------|---------------|
-| General Purpose 1 | 0x300 + 0 - 0x33C |           512 |
+| Name | Byte Address | Size (Bits) |
+| - | - | - |
+| General Purpose 1 | 0x300 + 0 - 0x33C | 512 |
 
 ## APPLIES TO REVISION(S):
 

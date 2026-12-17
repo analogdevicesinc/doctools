@@ -19,11 +19,11 @@ The MAX1499 EV kit provides a proven PC board layout to facilitate evaluation of
 
 The MAX1499 EV system operates from a user-supplied 7VDC to 20VDC power supply. The evaluation software runs under Windows 95/98/2000/XP on a PC, interfacing to the EV system board through the computer's  serial  communications port. See the Quick Start section for setup and operating instructions.
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                 |
-|-------------------------|-------|---------------------------------------------------------------------------------------------|
-| AIN+, AIN-, REF+, REF-  |     4 | Noninsulated banana jacks Mouser 530-108-0740-1                                             |
-| C1, C2, C11             |     3 | 10µF ± 20%, 10V X7R ceramic capacitors (1210) TDK C3225X7R1C106M Taiyo Yuden LMK325BJ106MN  |
-| C3, C4, C5, C7-C10, C12 |     8 | 0.1µF ± 20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104MA |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AIN+, AIN-, REF+, REF- | 4 | Noninsulated banana jacks Mouser 530-108-0740-1 |
+| C1, C2, C11 | 3 | 10µF ± 20%, 10V X7R ceramic capacitors (1210) TDK C3225X7R1C106M Taiyo Yuden LMK325BJ106MN |
+| C3, C4, C5, C7-C10, C12 | 8 | 0.1µF ± 20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104MA |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -37,28 +37,28 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX1499EVKIT | 0°C to +70°C | User supplied    |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1499EVKIT | 0°C to +70°C | User supplied |
 | MAX1499EVC16 | 0°C to +70°C | Windows software |
 
 Note: The MAX1499 evaluation software is designed for use with the complete evaluation system MAX1499EVC16 (includes 68HC16MODULE-DIP module together with MAX1499EVKIT). If the MAX1499 evaluation software will not be used, the MAX1499EVKIT board can be purchased by itself, without the µC.
 
 ## MAX1499EVC16 System Component List
 
-| PART             |   QTY | DESCRIPTION      |
-|------------------|-------|------------------|
-| MAX1499EVKIT     |     1 | MAX1499 EV kit   |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1499EVKIT | 1 | MAX1499 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
 
 ## MAX1499 EV Kit Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                             |
-|---------------|-------|---------------------------------------------------------------------------------------------------------|
-| C6            |     1 | 4.7µF ± 10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475K                                        |
-| CLK           |     1 | BNC 50 Ω PC board vertical mount A/D Electronics 580-002-00                                             |
-| DIG0-DIG4     |     5 | Bicolor seven-segment LED displays, common cathode (DIP-10-0.600in) Kingbright Corporation SBC56-21EGWA |
-| J1            |     1 | 2 x 20 right-angle socket                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6 | 1 | 4.7µF ± 10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475K |
+| CLK | 1 | BNC 50 Ω PC board vertical mount A/D Electronics 580-002-00 |
+| DIG0-DIG4 | 5 | Bicolor seven-segment LED displays, common cathode (DIP-10-0.600in) Kingbright Corporation SBC56-21EGWA |
+| J1 | 1 | 2 x 20 right-angle socket |
 
 Maxim Integrated Products
 
@@ -72,25 +72,25 @@ Features
 
 ## MAX1499 EV Kit Component List (continued)
 
-| REFERENCE   |   QTY | DESCRIPTION                                     |
-|-------------|-------|-------------------------------------------------|
-| JU10-JU14   |     5 | 3 pins                                          |
-| JU1-JU9     |     9 | 2 pins                                          |
-| R1          |     1 | 133k Ω 1% resistor (1206)                       |
-| R2, R12     |     2 | 100k Ω 1% resistors (1206)                      |
-| R3-R7       |     5 | 1k Ω 5% resistors (1206)                        |
-| R8, R9      |     0 | Do not install-shorted trace on PC board (1206) |
-| R10         |     1 | 500k Ω potentiometer                            |
-| R11         |     1 | 24k Ω 5% resistor (1206)                        |
-| R13, R14    |     2 | 10 Ω 5% resistors (1206)                        |
-| TB1         |     1 | 0.200in two-circuit screw terminal block        |
-| TP1-TP4     |     4 | 8 pins                                          |
-| U1          |     1 | MAX1499ECJ                                      |
-| U2          |     1 | MAX1659ESA                                      |
-| U3, U4      |     2 | MAX1840EUB or MAX1841EUB                        |
-| U5          |     1 | MAX6062AEUR-T, FZFY                             |
-| -           |     1 | PC board, MAX1499 EV kit                        |
-| -           |    13 | Shunts                                          |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| JU10-JU14 | 5 | 3 pins |
+| JU1-JU9 | 9 | 2 pins |
+| R1 | 1 | 133k Ω 1% resistor (1206) |
+| R2, R12 | 2 | 100k Ω 1% resistors (1206) |
+| R3-R7 | 5 | 1k Ω 5% resistors (1206) |
+| R8, R9 | 0 | Do not install-shorted trace on PC board (1206) |
+| R10 | 1 | 500k Ω potentiometer |
+| R11 | 1 | 24k Ω 5% resistor (1206) |
+| R13, R14 | 2 | 10 Ω 5% resistors (1206) |
+| TB1 | 1 | 0.200in two-circuit screw terminal block |
+| TP1-TP4 | 4 | 8 pins |
+| U1 | 1 | MAX1499ECJ |
+| U2 | 1 | MAX1659ESA |
+| U3, U4 | 2 | MAX1840EUB or MAX1841EUB |
+| U5 | 1 | MAX6062AEUR-T, FZFY |
+| - | 1 | PC board, MAX1499 EV kit |
+| - | 13 | Shunts |
 
 ## Quick Start
 
@@ -118,11 +118,11 @@ Before you begin, you need the following equipment:
 
 ## Component Suppliers
 
-| SUPPLIER               | PHONE                  | FAX          | WEBSITE               |
-|------------------------|------------------------|--------------|-----------------------|
-| Kingbright Corporation | 909-468-0500 (ext 126) | 909-468-0505 | www.kingbright.com    |
-| Taiyo Yuden            | 800-348-2496           | 847-925-0899 | www.t-yuden.com       |
-| TDK                    | 847-803-6100           | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Kingbright Corporation | 909-468-0500 (ext 126) | 909-468-0505 | www.kingbright.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX1499 when contacting these component suppliers.
 
@@ -203,25 +203,25 @@ The EV kit includes a MAX1659 high-current 5V linear regulator (U2) and a set of
 
 <!-- image -->
 
-| TOOL   | FUNCTION                                                 |
-|--------|----------------------------------------------------------|
-|        | Show the entire available input range.                   |
-|        | Expand the graph data to fill the window.                |
-|        | Move the view left or right.                             |
-|        | Move the view up or down.                                |
-|        | Expand or contract the x-axis.                           |
-|        | Expand or contract the y-axis.                           |
-|        | Load data from a file.                                   |
-|        | Save data to a file.                                     |
-|        | Option to write a header line when saving data.          |
-|        | Option to write line numbers when saving data.           |
-|        | View code vs. time plot.                                 |
-|        | View histogram plot (cumulative frequency of each code). |
-|        | View table.                                              |
-|        | Show minimum in tabular view.                            |
-|        | Show maximum in tabular view.                            |
-|        | Show span in tabular view. Span = maximum - minimum.     |
-|        | Show number of samples in tabular view.                  |
+| TOOL | FUNCTION |
+| - | - |
+|  | Show the entire available input range. |
+|  | Expand the graph data to fill the window. |
+|  | Move the view left or right. |
+|  | Move the view up or down. |
+|  | Expand or contract the x-axis. |
+|  | Expand or contract the y-axis. |
+|  | Load data from a file. |
+|  | Save data to a file. |
+|  | Option to write a header line when saving data. |
+|  | Option to write line numbers when saving data. |
+|  | View code vs. time plot. |
+|  | View histogram plot (cumulative frequency of each code). |
+|  | View table. |
+|  | Show minimum in tabular view. |
+|  | Show maximum in tabular view. |
+|  | Show span in tabular view. Span = maximum - minimum. |
+|  | Show number of samples in tabular view. |
 
 <!-- image -->
 
@@ -229,43 +229,43 @@ The EV kit includes a MAX1659 high-current 5V linear regulator (U2) and a set of
 
 <!-- image -->
 
-| TOOL   | FUNCTION                                                                                                       |
-|--------|----------------------------------------------------------------------------------------------------------------|
-|        | Show sum of the samples in tabular view.                                                                       |
-|        | Show sum of the squares of the samples in tabular view.                                                        |
-|        | Show arithmetic mean in tabular view: Mean n = ∑ × ( )                                                         |
-|        | Show standard deviation in tabular view: S dard deviation n n n n n tan = × ( ) ∑×       ∑ ( ) 2 2 1 - - |
-|        | Show root of the mean of the squares (RMS) in tabular view: RMS n = ∑ × ( ) 2                                  |
-|        | Channel 0 enable (16-bit ADC result).                                                                          |
-|        | Channel 1 enable (math result).                                                                                |
-|        | Channel 2 enable (20-bit ADC result).                                                                          |
+| TOOL | FUNCTION |
+| - | - |
+|  | Show sum of the samples in tabular view. |
+|  | Show sum of the squares of the samples in tabular view. |
+|  | Show arithmetic mean in tabular view: Mean n = ∑ × ( ) |
+|  | Show standard deviation in tabular view: S dard deviation n n n n n tan = × ( ) ∑×       ∑ ( ) 2 2 1 - - |
+|  | Show root of the mean of the squares (RMS) in tabular view: RMS n = ∑ × ( ) 2 |
+|  | Channel 0 enable (16-bit ADC result). |
+|  | Channel 1 enable (math result). |
+|  | Channel 2 enable (20-bit ADC result). |
 
 ## MAX1499 Evaluation Kit/MAX1499 Evaluation System
 
 Table 2. Jumper Functions Table
 
-| JUMPER     | SHUNT POSITION   | FUNCTION                                            |
-|------------|------------------|-----------------------------------------------------|
-| JU1        | Closed*          | LED displays are powered by U2.                     |
-| JU1        | Open             | VLED must be supplied by an external power source.  |
-| JU2        | Closed*          | VDISP = GND.                                        |
-| JU2        | Open             | Apply VDISP voltage at VDISP pad.                   |
-| JU3        | Closed*          | Banana jack AIN+ connects to AIN+ input pin.        |
-| JU3        | Open             | Insert custom filtering between JU3 pins 1 and 2.   |
-| JU4        | Closed*          | Banana jack AIN- connects to AIN- input pin.        |
-| JU4        | Open             | Insert custom filtering between JU4 pins 1 and 2.   |
-| JU5        | Closed*          | REF- = GND.                                         |
-| JU5        | Open             | REF- must be provided by user.                      |
-| JU6        | Closed*          | REF+ = 2.048V from U5, MAX6062.                     |
-| JU6        | Open             | REF+ must be provided by user.                      |
-| JU7        | Closed*          | REF+ is bypassed by C6.                             |
-| JU7        | Open             | C6 is disconnected.                                 |
-| JU8        | Closed*          | GLED return current flows to DV DD .                |
-| JU8        | Open             | GLED return current flows to external power source. |
-| JU9        | Closed           | LED_EN = low; LED displays are blanked.             |
-| JU9        | Open*            | LED_EN = high; LED displays are enabled.            |
-| JU10- JU14 | 1-2*             | Display color = red.                                |
-| JU10- JU14 | 2-3              | Display color = green.                              |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | LED displays are powered by U2. |
+| JU1 | Open | VLED must be supplied by an external power source. |
+| JU2 | Closed* | VDISP = GND. |
+| JU2 | Open | Apply VDISP voltage at VDISP pad. |
+| JU3 | Closed* | Banana jack AIN+ connects to AIN+ input pin. |
+| JU3 | Open | Insert custom filtering between JU3 pins 1 and 2. |
+| JU4 | Closed* | Banana jack AIN- connects to AIN- input pin. |
+| JU4 | Open | Insert custom filtering between JU4 pins 1 and 2. |
+| JU5 | Closed* | REF- = GND. |
+| JU5 | Open | REF- must be provided by user. |
+| JU6 | Closed* | REF+ = 2.048V from U5, MAX6062. |
+| JU6 | Open | REF+ must be provided by user. |
+| JU7 | Closed* | REF+ is bypassed by C6. |
+| JU7 | Open | C6 is disconnected. |
+| JU8 | Closed* | GLED return current flows to DV DD . |
+| JU8 | Open | GLED return current flows to external power source. |
+| JU9 | Closed | LED_EN = low; LED displays are blanked. |
+| JU9 | Open* | LED_EN = high; LED displays are enabled. |
+| JU10- JU14 | 1-2* | Display color = red. |
+| JU10- JU14 | 2-3 | Display color = green. |
 
 <!-- image -->
 
@@ -273,15 +273,15 @@ Table 2. Jumper Functions Table
 
 Table 3. Stand-Alone Interface Pin Functions
 
-|   U1 PIN | MAX1499 FUNCTION   | MAX1498 FUNCTION   |
-|----------|--------------------|--------------------|
-|        8 | CLK                | INTREF             |
-|        9 | EOC                | RANGE              |
-|       10 | CS                 | DPSET1             |
-|       11 | DIN                | DPSET2             |
-|       12 | SCLK               | PEAK               |
-|       13 | DOUT               | HOLD               |
-|       30 | LOWBATT            | DPON               |
+| U1 PIN | MAX1499 FUNCTION | MAX1498 FUNCTION |
+| - | - | - |
+| 8 | CLK | INTREF |
+| 9 | EOC | RANGE |
+| 10 | CS | DPSET1 |
+| 11 | DIN | DPSET2 |
+| 12 | SCLK | PEAK |
+| 13 | DOUT | HOLD |
+| 30 | LOWBATT | DPON |
 
 ## Evaluating the MAX1498
 

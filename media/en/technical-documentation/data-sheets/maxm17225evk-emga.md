@@ -53,18 +53,18 @@ The EV kit is fully assembled and tested. Use the following steps to verify boar
 
 ## MAXM17225 EV Kit Files
 
-| FILE                    | DESCRIPTION              |
-|-------------------------|--------------------------|
-| MAXM17225 EV BOM        | EV Kit Bill of Materials |
-| MAXM17225 EV PCB layout | EV Kit Layout            |
-| MAXM17225 EV Schematic  | EV Kit Schematic Diagram |
+| FILE | DESCRIPTION |
+| - | - |
+| MAXM17225 EV BOM | EV Kit Bill of Materials |
+| MAXM17225 EV PCB layout | EV Kit Layout |
+| MAXM17225 EV Schematic | EV Kit Schematic Diagram |
 
 ## Table 1. EN Jumper Connection Guide
 
-| JU1 SHUNT POSITION   | DESCRIPTION        |
-|----------------------|--------------------|
-| 1-2*                 | Enabled. EN = IN   |
-| 2-3                  | Disabled. EN = GND |
+| JU1 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN |
+| 2-3 | Disabled. EN = GND |
 
 <!-- image -->
 
@@ -103,8 +103,8 @@ The output capacitors C3 and C4 are required to keep the output voltage ripple s
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17225EVK#EMGA | EV Kit |
 
 #Denotes RoHS-compliant.
@@ -117,23 +117,23 @@ MAXM17225 EV Kit Schematic Diagram
 
 ## MAXM17225 EV Kit Bill of Materials
 
-| ITEM   | QTY   | REF DES               | MAX INV#           | MFG PART#                    | MFR                   | DESCRIPTION                                                                           |
-|--------|-------|-----------------------|--------------------|------------------------------|-----------------------|---------------------------------------------------------------------------------------|
-| 1      | 2     | C2, C3                | 20-0010U-R1A       | CL10B106MQ8NRN               | SAMSUNG ELECTRONICS   | CAP; SMT (0603); 10UF; 20%; 6.3V; X7R; CERAMIC                                        |
-| 2      | 1     | EN                    | 02-TPMINI5002-00   | 5002                         | KEYSTONE              | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE;              |
-| 3      | 4     | GND, GND2, IN, OUT1   | 01-10807400011P-80 | 108-0740-001                 | EMERSON NETWORK POWER | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                              |
-| 4      | 4     | GND5, GND6, IN1, OUT2 | 02-15142-00        | 1514-2                       | KEYSTONE              | TERMINAL; TURRET; PIN DIA = 0.090IN; TOTAL LENGTH=0.105IN, RECOMMENDED FOR 0.062' PCB |
-| 5      | 1     | JU1                   | 01-PEC03SAAN3P-21  | PEC03SAAN                    | SULLINS               | 3- PIN BERG CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS, BLACK          |
-| 6      | 2     | LX, OUT               | 01-131435300-10    | 131-4353-00                  | TEKTRONICS            | TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS; NOTE: CUSTOM FOOTPRINT                   |
-| 7      | 1     | R1                    | 80-080K6-23        | ERJ-2RKF8062                 | PANASONIC             | RES; SMT (0402); 80.6K; 1%;                                                           |
-| 8      | 1     | R6                    | ER111000004224     | RC0603FR-070RL               | YAGEO                 | RES; SMT (0603); 0; 1%; JUMPER;                                                       |
-| 9      | 1     | SU1                   | 02-JMPFS1100B-00   | S1100-B; SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK                                   |
-| 10     | 1     | TP1                   | 02-TPMINI5001-00   | 5001                         | KEYSTONE              | GND TEST POINT; BLACK, PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN;          |
-| 11     | 1     | U1                    | MAXM17225AMB+T     | MAXM17225AMB+T               | MAXIM INTEGRATED      | EVKIT PART - IC; TINY 0.4V - 5.5V INPUT; 300nA IQ; 1A PEAK NANOPOWER BOOST MODULE     |
-| 12     | 4     | MH1-MH4               | 02-SOM35016H-00    | 9032                         | KEYSTONE              | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON             |
-| 13     | 1     | PCB                   | MAXM17225EVK#EMGA  | MAXM17225EVK#EMGA            | MAXIM INTEGRATED      | MAXM17225_EVKIT_REV B, BOOST MODULE MAXM17225                                         |
-| 14     | 0**   | C1, C4                | 20-0010U-R1A       | CL10B106MQ8NRN               | SAMSUNG ELECTRONICS   | CAP; SMT (0603); 10UF; 20%; 6.3V; X7R; CERAMIC                                        |
-| TOTAL  | 24    |                       |                    |                              |                       |                                                                                       |
+| ITEM | QTY | REF DES | MAX INV# | MFG PART# | MFR | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 2 | C2, C3 | 20-0010U-R1A | CL10B106MQ8NRN | SAMSUNG ELECTRONICS | CAP; SMT (0603); 10UF; 20%; 6.3V; X7R; CERAMIC |
+| 2 | 1 | EN | 02-TPMINI5002-00 | 5002 | KEYSTONE | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; |
+| 3 | 4 | GND, GND2, IN, OUT1 | 01-10807400011P-80 | 108-0740-001 | EMERSON NETWORK POWER | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 4 | 4 | GND5, GND6, IN1, OUT2 | 02-15142-00 | 1514-2 | KEYSTONE | TERMINAL; TURRET; PIN DIA = 0.090IN; TOTAL LENGTH=0.105IN, RECOMMENDED FOR 0.062' PCB |
+| 5 | 1 | JU1 | 01-PEC03SAAN3P-21 | PEC03SAAN | SULLINS | 3- PIN BERG CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS, BLACK |
+| 6 | 2 | LX, OUT | 01-131435300-10 | 131-4353-00 | TEKTRONICS | TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS; NOTE: CUSTOM FOOTPRINT |
+| 7 | 1 | R1 | 80-080K6-23 | ERJ-2RKF8062 | PANASONIC | RES; SMT (0402); 80.6K; 1%; |
+| 8 | 1 | R6 | ER111000004224 | RC0603FR-070RL | YAGEO | RES; SMT (0603); 0; 1%; JUMPER; |
+| 9 | 1 | SU1 | 02-JMPFS1100B-00 | S1100-B; SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK |
+| 10 | 1 | TP1 | 02-TPMINI5001-00 | 5001 | KEYSTONE | GND TEST POINT; BLACK, PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; |
+| 11 | 1 | U1 | MAXM17225AMB+T | MAXM17225AMB+T | MAXIM INTEGRATED | EVKIT PART - IC; TINY 0.4V - 5.5V INPUT; 300nA IQ; 1A PEAK NANOPOWER BOOST MODULE |
+| 12 | 4 | MH1-MH4 | 02-SOM35016H-00 | 9032 | KEYSTONE | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 13 | 1 | PCB | MAXM17225EVK#EMGA | MAXM17225EVK#EMGA | MAXIM INTEGRATED | MAXM17225_EVKIT_REV B, BOOST MODULE MAXM17225 |
+| 14 | 0** | C1, C4 | 20-0010U-R1A | CL10B106MQ8NRN | SAMSUNG ELECTRONICS | CAP; SMT (0603); 10UF; 20%; 6.3V; X7R; CERAMIC |
+| TOTAL | 24 |  |  |  |  |  |
 
 ## MAXM17225 EV Kit PCB Layout Diagrams
 
@@ -157,9 +157,9 @@ MAXM17225 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 05/21           | Release for Market Intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 05/21 | Release for Market Intro | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

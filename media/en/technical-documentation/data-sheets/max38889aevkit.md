@@ -20,11 +20,11 @@ Once the supercapacitor is charged, the circuit draws only 4μA of current while
 
 ## MAX38889A EV Kit Files
 
-| FILE                    | DESCRIPTION              |
-|-------------------------|--------------------------|
-| MAX38889A EV BOM        | EV Kit Bill of Materials |
-| MAX38889A EV PCB Layout | EV Kit Layout            |
-| MAX38889A EV Schematic  | EV Kit Schematic         |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX38889A EV BOM | EV Kit Bill of Materials |
+| MAX38889A EV PCB Layout | EV Kit Layout |
+| MAX38889A EV Schematic | EV Kit Schematic |
 
 Ordering Information appears at end of data sheet.
 
@@ -74,10 +74,10 @@ The MAX38889A EV kit provides a jumper (ENC) to enable or disable the supercapac
 
 ## Table 1. ENC
 
-| SHUNT POSITION   | DESCRIPTION                  |
-|------------------|------------------------------|
-| 1-2*             | EN = VSYS. Charging Enabled  |
-| 2-3              | EN = PGND. Charging Disabled |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | EN = VSYS. Charging Enabled |
+| 2-3 | EN = PGND. Charging Disabled |
 
 ## System Backup (ENB)
 
@@ -85,10 +85,10 @@ The MAX38889A EV kit provides a jumper (ENB) to enable or disable the MAX38889 s
 
 ## Table 2. ENB
 
-| SHUNT POSITION   | DESCRIPTION                |
-|------------------|----------------------------|
-| 1-2*             | EN = VSYS. Backup Enabled  |
-| 2-3              | EN = PGND. Backup Disabled |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | EN = VSYS. Backup Enabled |
+| 2-3 | EN = PGND. Backup Disabled |
 
 ## VSYS Load (LOAD)
 
@@ -96,10 +96,10 @@ The MAX38889A EV kit provides a jumper (LOAD) to connect a 4.02Ω resistive load
 
 ## Table 3.  LOAD
 
-| SHUNT POSITION   | DESCRIPTION                                                         |
-|------------------|---------------------------------------------------------------------|
-| 1-2              | Test mode: A 4.02Ω resistive load is connected across VSYS and PGND |
-| Any 1 pin only*  | Normal operating mode                                               |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Test mode: A 4.02Ω resistive load is connected across VSYS and PGND |
+| Any 1 pin only* | Normal operating mode |
 
 ## Charge Mode
 
@@ -129,19 +129,19 @@ Set R4 to 33kΩ to ensure accurate current compliance.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX38889AEVKIT# | EV Kit |
 
 #Denotes RoHS-compliant.
 
 ## Component Suppliers
 
-| SUPPLIER          | WEBSITE           |
-|-------------------|-------------------|
-| AVX               | www.avx.com       |
-| Kemet             | www.kemet.com     |
-| Murata/TOKO       | www.murata.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| AVX | www.avx.com |
+| Kemet | www.kemet.com |
+| Murata/TOKO | www.murata.com |
 | Wurth Electronics | www.we-online.com |
 
 Note: Indicate that you are using the MAX38889A when contacting these component suppliers.
@@ -150,39 +150,39 @@ Note: Indicate that you are using the MAX38889A when contacting these component 
 
 ## MAX38889A EV Kit Bill of Materials
 
-|   ITEM | REF_DES        |   QTY | VALUE        | DESCRIPTION                                                                                                        | MFG PART #                                                                                | MANUFACTURER                              |
-|--------|----------------|-------|--------------|--------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|-------------------------------------------|
-|      1 | BKB, RDY       |     2 | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;              | 5002                                                                                      | KEYSTONE                                  |
-|      2 | C1, C6, C7     |     3 | 22µF         | CAP; SMT (1206); 22µF; 10%; 10V; X7R; CERAMIC                                                                      | GCM31CR71A226KE02                                                                         | MURATA                                    |
-|      3 | C2             |     1 | 11F          | CAP; THROUGH HOLE- RADIAL LEAD; 11F; +30%/- 10%; 2.7V; ALUMINUM- ELECTROLYTIC;                                     | SCCS30B116SRBA1                                                                           | AVX                                       |
-|      4 | C3             |     1 | 0.47µF       | CAP; SMT (0603); 0.47µF; 10%; 16V; X7R; CERAMIC                                                                    | C0603C474K4RAC; GRM188R71C474K; EMK107B7474KA; C1608X7R1C474K080AC                        | KEMET; MURATA; TAIYO YUDEN; TDK           |
-|      5 | C4, C5         |     2 | 47µF         | CAP; SMT (1210); 47uF; 10%; 10V; X7R; CERAMIC                                                                      | GRM32ER71A476KE15                                                                         | MURATA                                    |
-|      6 | C8             |     1 | 1µF          | CAP; SMT (0603); 1µF; 10%; 16V; X7R; CERAMIC                                                                       | C0603C105K4RAC; C1608X7R1C105K080AC; EMK107B7105KA; CGA3E1X7R1C105K080AC ; 0603YC105KAT2A | KEMET; MURATA; TDK; TAIYO YUDEN; TDK; AVX |
-|      7 | C11            |     1 | 2200pF       | CAP; SMT (0603); 2200pF; 10%; 100V; X7R; CERAMIC                                                                   | C0603C222K1RAC                                                                            | KEMET                                     |
-|      8 | ENB, ENC       |     2 | PEC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                          | PEC03SAAN                                                                                 | SULLINS                                   |
-|      9 | GND            |     1 | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5001                                                                                      | KEYSTONE                                  |
-|     10 | L1             |     1 | 0.47µH       | INDUCTOR; SMT (1008); METAL; 0.47µH; 20%; 4.9A                                                                     | DFE252012F-R47M                                                                           | MURATA                                    |
-|     11 | LOAD           |     1 | PEC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                          | PEC02SAAN                                                                                 | SULLINS                                   |
-|     12 | LX, VCAP, VSYS |     3 | 131-4353-00  | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS                                    | 131-4353-00                                                                               | TEKTRONICS                                |
-|     13 | PGND, TP1-TP3  |     4 | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                           | 108-0740-001                                                                              | EMERSON NETWORK POWER                     |
-|     14 | R1             |     1 | 499kΩ        | RES; SMT (0603); 499kΩ; 1%; +/-100PPM/DEGC; 0.1000W                                                                | CRCW0603499KFK; ERJ- 3EKF4993; RC0603FR- 07499KL                                          | VISHAY DALE; PANASONIC;                   |
-|     15 | R2             |     1 | 402kΩ        | RES; SMT (0603); 402kΩ; 1%; +/-100PPM/DEGC; 0.1000W                                                                | CRCW06034023FK; ERJ- 3EKF4023                                                             | YAGEO VISHAY; PANASONIC                   |
+| ITEM | REF_DES | QTY | VALUE | DESCRIPTION | MFG PART # | MANUFACTURER |
+| - | - | - | - | - | - | - |
+| 1 | BKB, RDY | 2 | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; | 5002 | KEYSTONE |
+| 2 | C1, C6, C7 | 3 | 22µF | CAP; SMT (1206); 22µF; 10%; 10V; X7R; CERAMIC | GCM31CR71A226KE02 | MURATA |
+| 3 | C2 | 1 | 11F | CAP; THROUGH HOLE- RADIAL LEAD; 11F; +30%/- 10%; 2.7V; ALUMINUM- ELECTROLYTIC; | SCCS30B116SRBA1 | AVX |
+| 4 | C3 | 1 | 0.47µF | CAP; SMT (0603); 0.47µF; 10%; 16V; X7R; CERAMIC | C0603C474K4RAC; GRM188R71C474K; EMK107B7474KA; C1608X7R1C474K080AC | KEMET; MURATA; TAIYO YUDEN; TDK |
+| 5 | C4, C5 | 2 | 47µF | CAP; SMT (1210); 47uF; 10%; 10V; X7R; CERAMIC | GRM32ER71A476KE15 | MURATA |
+| 6 | C8 | 1 | 1µF | CAP; SMT (0603); 1µF; 10%; 16V; X7R; CERAMIC | C0603C105K4RAC; C1608X7R1C105K080AC; EMK107B7105KA; CGA3E1X7R1C105K080AC ; 0603YC105KAT2A | KEMET; MURATA; TDK; TAIYO YUDEN; TDK; AVX |
+| 7 | C11 | 1 | 2200pF | CAP; SMT (0603); 2200pF; 10%; 100V; X7R; CERAMIC | C0603C222K1RAC | KEMET |
+| 8 | ENB, ENC | 2 | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS | PEC03SAAN | SULLINS |
+| 9 | GND | 1 | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5001 | KEYSTONE |
+| 10 | L1 | 1 | 0.47µH | INDUCTOR; SMT (1008); METAL; 0.47µH; 20%; 4.9A | DFE252012F-R47M | MURATA |
+| 11 | LOAD | 1 | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS | PEC02SAAN | SULLINS |
+| 12 | LX, VCAP, VSYS | 3 | 131-4353-00 | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS | 131-4353-00 | TEKTRONICS |
+| 13 | PGND, TP1-TP3 | 4 | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN | 108-0740-001 | EMERSON NETWORK POWER |
+| 14 | R1 | 1 | 499kΩ | RES; SMT (0603); 499kΩ; 1%; +/-100PPM/DEGC; 0.1000W | CRCW0603499KFK; ERJ- 3EKF4993; RC0603FR- 07499KL | VISHAY DALE; PANASONIC; |
+| 15 | R2 | 1 | 402kΩ | RES; SMT (0603); 402kΩ; 1%; +/-100PPM/DEGC; 0.1000W | CRCW06034023FK; ERJ- 3EKF4023 | YAGEO VISHAY; PANASONIC |
 
 Evaluates: MAX38889
 
-| 16    | R3, R6   |   2 | 1.82MΩ         | RES; SMT (0603); 1.82MΩ; 1%; +/-100PPM/DEGK; 0.1000W                                                     | CRCW06031M82FK                                                    | VISHAY                                  |
-|-------|----------|-----|----------------|----------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|-----------------------------------------|
-| 17    | R4       |   1 | 33kΩ           | RES; SMT (0603); 33kΩ; 1%; +/-100PPM/DEGC; 0.1000W                                                       | CRCW060333K0FK                                                    | VISHAY DALE                             |
-| 18    | R5       |   1 | 1.21MΩ         | RES; SMT (0603); 1.21MΩ; 1%; +/-100PPM/DEGK; 0.1000W                                                     | CRCW06031M21FK                                                    | VISHAY                                  |
-| 19    | R7, R8   |   2 | 1MΩ            | RES; SMT (0603); 1MΩ; 5%; +/-200PPM/DEGC; 0.1000W                                                        | CRCW06031M00JN                                                    | VISHAY DALE                             |
-| 20    | R9       |   1 | 0Ω             | RES; SMT (0603); 0Ω; JUMPER; JUMPER; 0.1000W                                                             | CRCW06030000Z0                                                    | VISHAY DALE                             |
-| 21    | R10      |   1 | 4.02Ω          | RES; SMT (2512); 4.02Ω; 1%; +/-200PPM/DEGK; 1W                                                           | CRCW25124R02FN                                                    | VISHAY DALE                             |
-| 22    | R11      |   1 | 20kΩ           | RES; SMT (0603); 20kΩ; 1%; +/-100PPM/DEGC; 0.1000W                                                       | MCR03EZPFX2002; ERJ- 3EKF2002; CR0603-FX- 2002ELF; CRCW060320K0FK | ROHM; PANASONIC; BOURNS; VISHAY DALE    |
-| 23    | SU1-SU3  |   3 | SX1100-B       | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED | S1100-B; SX1100-B; STC02SYAN                                      | KYCON; KYCON; SULLINS ELECTRONICS CORP. |
-| 24    | U1       |   1 | MAX38889AA TE+ | IC; REG; REVERSIBLE BUCK/BOOST REGULATOR; TQFN16-EP                                                      | MAX38889AATE+                                                     | MAXIM                                   |
-| 25    | PCB      |   1 | PCB            | PCB:MAX38889A                                                                                            | MAX38889A                                                         | MAXIM                                   |
-| 26    | J2-J5    |   0 | MAXIMPAD       | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                 | 9020 BUSS                                                         | WEICO WIRE                              |
-| TOTAL |          |  39 |                |                                                                                                          |                                                                   |                                         |
+| 16 | R3, R6 | 2 | 1.82MΩ | RES; SMT (0603); 1.82MΩ; 1%; +/-100PPM/DEGK; 0.1000W | CRCW06031M82FK | VISHAY |
+| - | - | - | - | - | - | - |
+| 17 | R4 | 1 | 33kΩ | RES; SMT (0603); 33kΩ; 1%; +/-100PPM/DEGC; 0.1000W | CRCW060333K0FK | VISHAY DALE |
+| 18 | R5 | 1 | 1.21MΩ | RES; SMT (0603); 1.21MΩ; 1%; +/-100PPM/DEGK; 0.1000W | CRCW06031M21FK | VISHAY |
+| 19 | R7, R8 | 2 | 1MΩ | RES; SMT (0603); 1MΩ; 5%; +/-200PPM/DEGC; 0.1000W | CRCW06031M00JN | VISHAY DALE |
+| 20 | R9 | 1 | 0Ω | RES; SMT (0603); 0Ω; JUMPER; JUMPER; 0.1000W | CRCW06030000Z0 | VISHAY DALE |
+| 21 | R10 | 1 | 4.02Ω | RES; SMT (2512); 4.02Ω; 1%; +/-200PPM/DEGK; 1W | CRCW25124R02FN | VISHAY DALE |
+| 22 | R11 | 1 | 20kΩ | RES; SMT (0603); 20kΩ; 1%; +/-100PPM/DEGC; 0.1000W | MCR03EZPFX2002; ERJ- 3EKF2002; CR0603-FX- 2002ELF; CRCW060320K0FK | ROHM; PANASONIC; BOURNS; VISHAY DALE |
+| 23 | SU1-SU3 | 3 | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED | S1100-B; SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS ELECTRONICS CORP. |
+| 24 | U1 | 1 | MAX38889AA TE+ | IC; REG; REVERSIBLE BUCK/BOOST REGULATOR; TQFN16-EP | MAX38889AATE+ | MAXIM |
+| 25 | PCB | 1 | PCB | PCB:MAX38889A | MAX38889A | MAXIM |
+| 26 | J2-J5 | 0 | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG | 9020 BUSS | WEICO WIRE |
+| TOTAL |  | 39 |  |  |  |  |
 
 ## MAX38889A EV Kit Schematic
 
@@ -210,9 +210,9 @@ MAX38889A EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

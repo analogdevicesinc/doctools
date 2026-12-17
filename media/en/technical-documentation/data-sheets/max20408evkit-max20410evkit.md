@@ -76,11 +76,11 @@ The IC can operate in two modes: forced-PWM (FPWM) or  skip  mode.  Skip  mode  
 
 Figure 1. MAX20408 EV Kit Adjustable Output Voltage Setting
 
-| JUMPER   | DEFAULT SHUNT POSITION   | FUNCTIONS               |
-|----------|--------------------------|-------------------------|
-| ENABLE   | 1-2                      | Buck enabled            |
-| J1       | 1-2                      | Forced-PWM mode         |
-| J2       | Installed                | PGOOD pulled up to bias |
+| JUMPER | DEFAULT SHUNT POSITION | FUNCTIONS |
+| - | - | - |
+| ENABLE | 1-2 | Buck enabled |
+| J1 | 1-2 | Forced-PWM mode |
+| J2 | Installed | PGOOD pulled up to bias |
 
 <!-- image -->
 
@@ -106,10 +106,10 @@ To  use  the  2.1MHz  devices  on  the  MAX20410EVKIT#, change  inductor  L2  to
 
 ## Ordering Information
 
-| PART           | TYPE               |
-|----------------|--------------------|
+| PART | TYPE |
+| - | - |
 | MAX20408EVKIT# | 3.3V/2.1MHz EV Kit |
-| MAX20410EVKIT# | 5V/400kHz EV Kit   |
+| MAX20410EVKIT# | 5V/400kHz EV Kit |
 
 #Denotes RoHS compliance.
 
@@ -121,50 +121,50 @@ To  use  the  2.1MHz  devices  on  the  MAX20410EVKIT#, change  inductor  L2  to
 
 ## MAX20408/MAX20410 EV Kit BOM-400kHz
 
-| REF_DES                                                                  | MFG PART #           | MANUFACTURER      | DESCRIPTION                                     |
-|--------------------------------------------------------------------------|----------------------|-------------------|-------------------------------------------------|
-| BIAS, FBR, GND2, GNDS, GNDS1- GNDS3, PGOOD, SYNCOUT, VEA, VOUT_TP, VSUPS | 5012                 | KEYSTONE          | TEST POINT                                      |
-| C0                                                                       | GCM32EC71H106KA03    | MURATA            | 10 µF ±10% 50V Ceramic Capacitor X7S 1210       |
-| C1, C2, C7, C8, C10, C17                                                 | CGA3E2X7R1H104K080AE | TDK               | 0.1 µF ±10% 50V Ceramic Capacitor X7R 0603      |
-| C3                                                                       | EEH-ZA1H101P         | PANASONIC         | 100UF ±20% 50V ALUMINUM-ELECTROLYTIC            |
-| C4, C5                                                                   | C1206C475K5RACAUTO   | KEMET             | 4.7 µF ±10% 50V Ceramic Capacitor X7R 1206      |
-| C6, C9                                                                   | C0603C105K9RACAUTO   | KEMET             | 1 µF ±10% 6.3V Ceramic Capacitor X7R 0603       |
-| C11                                                                      | CGA3E3X7S1A225K080AE | TDK               | 2.2 µF ±10% 10V Ceramic Capacitor X7S 0603      |
-| C12-C15                                                                  | CGA6P1X7S1A476M250AC | TDK               | 47 µF ±20% 10V Ceramic Capacitor X7S 1210       |
-| ENABLE, J1                                                               | PEC03SAAN            | SULLINS           | Connector Header Through Hole 3 position 0.100" |
-| GND, GND3, VOUT, VSUP_FILTER                                             | 575-4                | KEYSTONE          | Banana Jack Connector Standard Banana Solder    |
-| J2                                                                       | PEC02SAAN            | SULLINS           | Connector Header Through Hole 2 position 0.100" |
-| L0                                                                       | 74279226101          | WURTH ELECTRONICS | 100 Ohms @100 MHz 1 Ferrite Bead 1812 8A 6mOhm  |
-| L1                                                                       | XEL5030-102ME        | COILCRAFT         | 1 µH Shielded Molded Inductor 17.8 A 5.8mOhm    |
-| L2                                                                       | XGL6060-222ME        | COILCRAFT         | 2.2 µH Shielded Molded Inductor 12.5 A 4.9mOhm  |
-| R2                                                                       | ERA-2AEB103          | PANASONIC         | 10 kOhms ±0.1% 0.063W, 1/16W Chip Resistor 0402 |
-| R4, R5                                                                   | ERJ-2GE0R00          | PANASONIC         | 0 Ohms Jumper Chip Resistor 0402                |
-| U1                                                                       | MAX20410AFOC/VY+     | ANALOG DEVICES    | IC STEP DOWNCONVERTER 17L-FC2QFN                |
-| R6, R7, R8, C16                                                          | -                    | -                 | Do not Install                                  |
+| REF_DES | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - |
+| BIAS, FBR, GND2, GNDS, GNDS1- GNDS3, PGOOD, SYNCOUT, VEA, VOUT_TP, VSUPS | 5012 | KEYSTONE | TEST POINT |
+| C0 | GCM32EC71H106KA03 | MURATA | 10 µF ±10% 50V Ceramic Capacitor X7S 1210 |
+| C1, C2, C7, C8, C10, C17 | CGA3E2X7R1H104K080AE | TDK | 0.1 µF ±10% 50V Ceramic Capacitor X7R 0603 |
+| C3 | EEH-ZA1H101P | PANASONIC | 100UF ±20% 50V ALUMINUM-ELECTROLYTIC |
+| C4, C5 | C1206C475K5RACAUTO | KEMET | 4.7 µF ±10% 50V Ceramic Capacitor X7R 1206 |
+| C6, C9 | C0603C105K9RACAUTO | KEMET | 1 µF ±10% 6.3V Ceramic Capacitor X7R 0603 |
+| C11 | CGA3E3X7S1A225K080AE | TDK | 2.2 µF ±10% 10V Ceramic Capacitor X7S 0603 |
+| C12-C15 | CGA6P1X7S1A476M250AC | TDK | 47 µF ±20% 10V Ceramic Capacitor X7S 1210 |
+| ENABLE, J1 | PEC03SAAN | SULLINS | Connector Header Through Hole 3 position 0.100" |
+| GND, GND3, VOUT, VSUP_FILTER | 575-4 | KEYSTONE | Banana Jack Connector Standard Banana Solder |
+| J2 | PEC02SAAN | SULLINS | Connector Header Through Hole 2 position 0.100" |
+| L0 | 74279226101 | WURTH ELECTRONICS | 100 Ohms @100 MHz 1 Ferrite Bead 1812 8A 6mOhm |
+| L1 | XEL5030-102ME | COILCRAFT | 1 µH Shielded Molded Inductor 17.8 A 5.8mOhm |
+| L2 | XGL6060-222ME | COILCRAFT | 2.2 µH Shielded Molded Inductor 12.5 A 4.9mOhm |
+| R2 | ERA-2AEB103 | PANASONIC | 10 kOhms ±0.1% 0.063W, 1/16W Chip Resistor 0402 |
+| R4, R5 | ERJ-2GE0R00 | PANASONIC | 0 Ohms Jumper Chip Resistor 0402 |
+| U1 | MAX20410AFOC/VY+ | ANALOG DEVICES | IC STEP DOWNCONVERTER 17L-FC2QFN |
+| R6, R7, R8, C16 | - | - | Do not Install |
 
 ## MAX20408/MAX20410 EV Kit BOM-2.1MHz
 
-| REF_DES                                                                  | MFG PART #           | MANUFACTURER      | DESCRIPTION                                     |
-|--------------------------------------------------------------------------|----------------------|-------------------|-------------------------------------------------|
-| BIAS, FBR, GND2, GNDS, GNDS1- GNDS3, PGOOD, SYNCOUT, VEA, VOUT_TP, VSUPS | 5012                 | KEYSTONE          | TEST POINT                                      |
-| C0                                                                       | GCM32EC71H106KA03    | MURATA            | 10 µF ±10% 50V Ceramic Capacitor X7S 1210       |
-| C1, C2, C7, C8, C10, C17                                                 | CGA3E2X7R1H104K080AE | TDK               | 0.1 µF ±10% 50V Ceramic Capacitor X7R 0603      |
-| C3                                                                       | EEH-ZA1H101P         | PANASONIC         | 100UF ±20% 50V ALUMINUM-ELECTROLYTIC            |
-| C4, C5                                                                   | C1206C475K5RACAUTO   | KEMET             | 4.7 µF ±10% 50V Ceramic Capacitor X7R 1206      |
-| C6, C9                                                                   | C0603C105K9RACAUTO   | KEMET             | 1 µF ±10% 6.3V Ceramic Capacitor X7R 0603       |
-| C11                                                                      | CGA3E3X7S1A225K080AE | TDK               | 2.2 µF ±10% 10V Ceramic Capacitor X7S 0603      |
-| C12, C15                                                                 | CGA6P1X7S1A476M250AC | TDK               | 47 µF ±20% 10V Ceramic Capacitor X7S 1210       |
-| ENABLE, J1                                                               | PEC03SAAN            | SULLINS           | Connector Header Through Hole 3 position 0.100" |
-| GND, GND3, VOUT, VSUP_FILTER                                             | 575-4                | KEYSTONE          | Banana Jack Connector Standard Banana Solder    |
-| J2                                                                       | PEC02SAAN            | SULLINS           | Connector Header Through Hole 2 position 0.100" |
-| L0                                                                       | 74279226101          | WURTH ELECTRONICS | 100 Ohms @100 MHz 1 Ferrite Bead 1812 8A 6mOhm  |
-| L1                                                                       | XEL5030-102ME        | COILCRAFT         | 1 µH Shielded Molded Inductor 17.8 A 5.8mOhm    |
-| L2                                                                       | XGL6030-471ME        | COILCRAFT         | 470 nH Shielded Molded Inductor 25 A 2.7mOhm    |
-| R2                                                                       | ERA-2AEB103          | PANASONIC         | 10 kOhms ±0.1% 0.063W, 1/16W Chip Resistor 0402 |
-| R4, R5                                                                   | ERJ-2GE0R00          | PANASONIC         | 0 Ohms Jumper Chip Resistor 0402                |
-| U1                                                                       | MAX20408AFOD/VY+     | ANALOG DEVICES    | IC STEP DOWNCONVERTER 17L-FC2QFN                |
-| C13, C14                                                                 | -                    | -                 | Do not install                                  |
-| R6, R7, R8, C16                                                          | -                    | -                 | Do not install                                  |
+| REF_DES | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - |
+| BIAS, FBR, GND2, GNDS, GNDS1- GNDS3, PGOOD, SYNCOUT, VEA, VOUT_TP, VSUPS | 5012 | KEYSTONE | TEST POINT |
+| C0 | GCM32EC71H106KA03 | MURATA | 10 µF ±10% 50V Ceramic Capacitor X7S 1210 |
+| C1, C2, C7, C8, C10, C17 | CGA3E2X7R1H104K080AE | TDK | 0.1 µF ±10% 50V Ceramic Capacitor X7R 0603 |
+| C3 | EEH-ZA1H101P | PANASONIC | 100UF ±20% 50V ALUMINUM-ELECTROLYTIC |
+| C4, C5 | C1206C475K5RACAUTO | KEMET | 4.7 µF ±10% 50V Ceramic Capacitor X7R 1206 |
+| C6, C9 | C0603C105K9RACAUTO | KEMET | 1 µF ±10% 6.3V Ceramic Capacitor X7R 0603 |
+| C11 | CGA3E3X7S1A225K080AE | TDK | 2.2 µF ±10% 10V Ceramic Capacitor X7S 0603 |
+| C12, C15 | CGA6P1X7S1A476M250AC | TDK | 47 µF ±20% 10V Ceramic Capacitor X7S 1210 |
+| ENABLE, J1 | PEC03SAAN | SULLINS | Connector Header Through Hole 3 position 0.100" |
+| GND, GND3, VOUT, VSUP_FILTER | 575-4 | KEYSTONE | Banana Jack Connector Standard Banana Solder |
+| J2 | PEC02SAAN | SULLINS | Connector Header Through Hole 2 position 0.100" |
+| L0 | 74279226101 | WURTH ELECTRONICS | 100 Ohms @100 MHz 1 Ferrite Bead 1812 8A 6mOhm |
+| L1 | XEL5030-102ME | COILCRAFT | 1 µH Shielded Molded Inductor 17.8 A 5.8mOhm |
+| L2 | XGL6030-471ME | COILCRAFT | 470 nH Shielded Molded Inductor 25 A 2.7mOhm |
+| R2 | ERA-2AEB103 | PANASONIC | 10 kOhms ±0.1% 0.063W, 1/16W Chip Resistor 0402 |
+| R4, R5 | ERJ-2GE0R00 | PANASONIC | 0 Ohms Jumper Chip Resistor 0402 |
+| U1 | MAX20408AFOD/VY+ | ANALOG DEVICES | IC STEP DOWNCONVERTER 17L-FC2QFN |
+| C13, C14 | - | - | Do not install |
+| R6, R7, R8, C16 | - | - | Do not install |
 
 │
 
@@ -214,15 +214,15 @@ MAX20408/MAX20410 EV Kit Component Placement GuideBottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                      | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/20            | Initial release                                                                                                                                                                                                  | -               |
-|                 1 | 5/21            | Replaced part number MAX20408 with MAX20408/MAX20410, updated General Description , Quick Start , Detailed Description of Hardware sections, and MAX20408/MAX20410 EV Kit Bill of Materials                      | 1-7             |
-|                 2 | 5/21            | Updated General Description , Quick Start , Detailed Description of Hardware sections, Table 1, Ordering Information table, MAX20408/MAX20410 EV Kit Bill of Materials, and MAX20408/MAX20410 EV Kit PCB Layouts | 1-3, 5, 6       |
-|                 3 | 7/21            | Updated General Description , Detailed Description of Hardware sections, Ordering Information table, and MAX20408/MAX20410 EV Kit Bill of Materials                                                              | 1-3             |
-|                 4 | 7/21            | Updated General Description , Features , Quick Start, and Detailed Description of Hardware sections                                                                                                              | 1-3             |
-|                 5 | 7/24            | Added E variant to all sections and updated MAX20408/MAX20410 EV Kit Schematic and MAX20408/MAX20410 EV Kit PCB Layouts                                                                                          | All             |
-|                 6 | 4/25            | Added MAX26408E/MAX26410E                                                                                                                                                                                        | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/20 | Initial release | - |
+| 1 | 5/21 | Replaced part number MAX20408 with MAX20408/MAX20410, updated General Description , Quick Start , Detailed Description of Hardware sections, and MAX20408/MAX20410 EV Kit Bill of Materials | 1-7 |
+| 2 | 5/21 | Updated General Description , Quick Start , Detailed Description of Hardware sections, Table 1, Ordering Information table, MAX20408/MAX20410 EV Kit Bill of Materials, and MAX20408/MAX20410 EV Kit PCB Layouts | 1-3, 5, 6 |
+| 3 | 7/21 | Updated General Description , Detailed Description of Hardware sections, Ordering Information table, and MAX20408/MAX20410 EV Kit Bill of Materials | 1-3 |
+| 4 | 7/21 | Updated General Description , Features , Quick Start, and Detailed Description of Hardware sections | 1-3 |
+| 5 | 7/24 | Added E variant to all sections and updated MAX20408/MAX20410 EV Kit Schematic and MAX20408/MAX20410 EV Kit PCB Layouts | All |
+| 6 | 4/25 | Added MAX26408E/MAX26410E | All |
 
 <!-- image -->
 

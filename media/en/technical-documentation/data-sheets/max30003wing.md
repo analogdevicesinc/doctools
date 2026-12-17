@@ -66,29 +66,29 @@ Additionally,  the  two  demo  programs  have  been  developed  to  expedite  pr
 
 ## Table 1. DIP Header H1 Pins
 
-| PIN        | PORT   | DESCRIPTION                         |
-|------------|--------|-------------------------------------|
-| 1, 3, 5-10 | N.C.   | No Connection                       |
-| 2          | 3V3    | 3.3V supply voltage                 |
-| 4, 16      | GND    | Ground                              |
-| 11         | SCK    | MAX30003 SCLK                       |
-| 12         | MOSI   | MAX30003 SDI                        |
-| 13         | MISO   | MAX30003 SDO                        |
-| 14         | Rx     | UART Receive (with respect to MCU)  |
-| 15         | Tx     | UART Transmit (with respect to MCU) |
+| PIN | PORT | DESCRIPTION |
+| - | - | - |
+| 1, 3, 5-10 | N.C. | No Connection |
+| 2 | 3V3 | 3.3V supply voltage |
+| 4, 16 | GND | Ground |
+| 11 | SCK | MAX30003 SCLK |
+| 12 | MOSI | MAX30003 SDI |
+| 13 | MISO | MAX30003 SDO |
+| 14 | Rx | UART Receive (with respect to MCU) |
+| 15 | Tx | UART Transmit (with respect to MCU) |
 
 ## Table 2. DIP Header H3 Pins
 
-| PIN   | PORT   | DESCRIPTION                                              |
-|-------|--------|----------------------------------------------------------|
-| 1-5   | N.C.   | No Connection                                            |
-| 6     | INT2B  | Default No Connection. Install 0Ω resistor R6 for INT2B. |
-| 7     | INTB   | MAX30003 Interrupt                                       |
-| 8     | SSEL   | MAX30003 CSB                                             |
-| 9     | EN     | PMOD Enable                                              |
-| 10    | INT1   | PMOD Interrupt                                           |
-| 11    | SCL    | PMOD/Grove I 2 C SCL                                     |
-| 12    | SDA    | PMOD/Grove I 2 C SDA                                     |
+| PIN | PORT | DESCRIPTION |
+| - | - | - |
+| 1-5 | N.C. | No Connection |
+| 6 | INT2B | Default No Connection. Install 0Ω resistor R6 for INT2B. |
+| 7 | INTB | MAX30003 Interrupt |
+| 8 | SSEL | MAX30003 CSB |
+| 9 | EN | PMOD Enable |
+| 10 | INT1 | PMOD Interrupt |
+| 11 | SCL | PMOD/Grove I 2 C SCL |
+| 12 | SDA | PMOD/Grove I 2 C SDA |
 
 Mbed is a trademark of Arm Limited (or its subsidiaries) in the US and/or elsewhere.
 
@@ -104,37 +104,37 @@ Evaluates: MAX30003
 
 ## Table 3. PMOD Socket H2 Pins
 
-|   PIN | PORT   | DESCRIPTION               |
-|-------|--------|---------------------------|
-|     1 | EN     | Optional Enable (GPIO)    |
-|     2 | INT1   | Optional Interrupt (GPIO) |
-|     3 | SCL    | I 2 C Serial Clock        |
-|     4 | SDA    | I 2 C Serial Data         |
-|     5 | GND    | Ground                    |
-|     6 | 3V3    | 3.3V Supply (Output)      |
+| PIN | PORT | DESCRIPTION |
+| - | - | - |
+| 1 | EN | Optional Enable (GPIO) |
+| 2 | INT1 | Optional Interrupt (GPIO) |
+| 3 | SCL | I 2 C Serial Clock |
+| 4 | SDA | I 2 C Serial Data |
+| 5 | GND | Ground |
+| 6 | 3V3 | 3.3V Supply (Output) |
 
 ## Table 4. Grove Socket H4 Pins
 
-|   PIN | PORT   | DESCRIPTION                         |
-|-------|--------|-------------------------------------|
-|     1 | Rx     | UART Receive (with Respect to MCU)  |
-|     2 | Tx     | UART Transmit (with Respect to MCU) |
-|     3 | 3V3    | 3.3V Supply (Output)                |
-|     4 | GND    | Ground                              |
+| PIN | PORT | DESCRIPTION |
+| - | - | - |
+| 1 | Rx | UART Receive (with Respect to MCU) |
+| 2 | Tx | UART Transmit (with Respect to MCU) |
+| 3 | 3V3 | 3.3V Supply (Output) |
+| 4 | GND | Ground |
 
 ## Table 5. Grove Socket H5 Pins
 
-|   PIN | PORT   | DESCRIPTION          |
-|-------|--------|----------------------|
-|     1 | SCL    | I 2 C Serial Clock   |
-|     2 | SDA    | I 2 C Serial Data    |
-|     3 | 3V3    | 3.3V Supply (output) |
-|     4 | GND    | Ground               |
+| PIN | PORT | DESCRIPTION |
+| - | - | - |
+| 1 | SCL | I 2 C Serial Clock |
+| 2 | SDA | I 2 C Serial Data |
+| 3 | 3V3 | 3.3V Supply (output) |
+| 4 | GND | Ground |
 
 ## Ordering Information
 
-| PART          | TYPE            |
-|---------------|-----------------|
+| PART | TYPE |
+| - | - |
 | MAX30003WING# | Expansion Board |
 
 #Denotes RoHS compliance.
@@ -143,21 +143,21 @@ Evaluates: MAX30003
 
 ## MAX30003WING EV Kit Bill of Materials
 
-|   QTY | REF_DES              | MFG                 | PART NUMBER        | DESCRIPTION                                                                                             |
-|-------|----------------------|---------------------|--------------------|---------------------------------------------------------------------------------------------------------|
-|     5 | C1, C2, C4, C10, C11 | SAMSUNG             | CL05B105KQ5NQNC    | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R               |
-|     3 | C3, C5, C13          | MURATA              | GRM188R61A106KE69  | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                |
-|     2 | C6, C7               | MURATA              | GRM1555C1H102JA01  | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC                      |
-|     2 | C8, C9               | KEMET               | C0402C100D5GAC     | CAPACITOR; SMT (0402); CERAMIC CHIP; 10PF; 50V; TOL=0.5PF; TG=-55 DEGC TO +125 DEGC; TC=C0G             |
-|     1 | C12                  | MURATA              | GRM155R71A104JA01  | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R               |
-|     1 | H2                   | SAMTEC              | SSQ-106-02-T-S-RA  | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; RIGHTANGLE; 6PINS                             |
-|     1 | J1                   | SWITCHCRAFT         | 35RASMT2BHNTRX     | CONNECTOR; FEMALE; SMT; 3.5MM PHONE JACK; RIGHTANGLE; 3PINS                                             |
-|     2 | R3, R4               | YAGEO               | RC0603FR-0749K9L   | RESISTOR; 0603; 49.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                |
-|     1 | R5                   | SAMSUNG ELECTRONICS | RC1608J000CS       | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                    |
-|     1 | R7                   | VISHAY DALE         | CRCW0603499KFK     | RESISTOR; 0603; 499K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                  |
-|     1 | U1                   | MAXIM               | MAX1726EUK18+      | IC; REG; 12V; ULTRA-LOW IQ; LOW-DROPOUT LINEAR REGULATOR; SOT23-5                                       |
-|     1 | U2                   | MAXIM               | MAX30003CTI+       | IC; AFEC; ULTRA-LOW POWER; SINGLE-CHANNEL INTEGRATED BIOPOTENTIAL (ECG R TO R DETECTION) AFE; TQFN28-EP |
-|     1 | Y1                   | SARONIX             | KX3211A0032.768000 | CRYSTAL; SMT 3.2X2.5; 15PF; 32.768KHZ; +/-20PPM; +/-50PPM                                               |
+| QTY | REF_DES | MFG | PART NUMBER | DESCRIPTION |
+| - | - | - | - | - |
+| 5 | C1, C2, C4, C10, C11 | SAMSUNG | CL05B105KQ5NQNC | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | C3, C5, C13 | MURATA | GRM188R61A106KE69 | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 2 | C6, C7 | MURATA | GRM1555C1H102JA01 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC |
+| 2 | C8, C9 | KEMET | C0402C100D5GAC | CAPACITOR; SMT (0402); CERAMIC CHIP; 10PF; 50V; TOL=0.5PF; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 1 | C12 | MURATA | GRM155R71A104JA01 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 1 | H2 | SAMTEC | SSQ-106-02-T-S-RA | CONNECTOR; FEMALE; THROUGH HOLE; .025INCH SQ POST SOCKET; RIGHTANGLE; 6PINS |
+| 1 | J1 | SWITCHCRAFT | 35RASMT2BHNTRX | CONNECTOR; FEMALE; SMT; 3.5MM PHONE JACK; RIGHTANGLE; 3PINS |
+| 2 | R3, R4 | YAGEO | RC0603FR-0749K9L | RESISTOR; 0603; 49.9K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 1 | R5 | SAMSUNG ELECTRONICS | RC1608J000CS | RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |
+| 1 | R7 | VISHAY DALE | CRCW0603499KFK | RESISTOR; 0603; 499K OHM; 1%; 100PPM; 0.1W; THICK FILM |
+| 1 | U1 | MAXIM | MAX1726EUK18+ | IC; REG; 12V; ULTRA-LOW IQ; LOW-DROPOUT LINEAR REGULATOR; SOT23-5 |
+| 1 | U2 | MAXIM | MAX30003CTI+ | IC; AFEC; ULTRA-LOW POWER; SINGLE-CHANNEL INTEGRATED BIOPOTENTIAL (ECG R TO R DETECTION) AFE; TQFN28-EP |
+| 1 | Y1 | SARONIX | KX3211A0032.768000 | CRYSTAL; SMT 3.2X2.5; 15PF; 32.768KHZ; +/-20PPM; +/-50PPM |
 
 │
 
@@ -179,9 +179,9 @@ Evaluates: MAX30003
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

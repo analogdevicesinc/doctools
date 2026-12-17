@@ -7,25 +7,25 @@ The second circuit (right side) uses a MAX1763 in a high-power 16-pin TSSOP-EP (
 
 The MAX1763 features an internal n-channel MOSFET switch, a P-channel MOSFET synchronous rectifier, and pulse-width modulation (PWM) operation for maximum efficiency. The MAX1763 EV kit demonstrates low quiescent current and high efficiency up to 96% for maximum battery life. Operation at 1MHz allows the use of tiny surface-mount components.
 
-| DESIGNATION                |   QTY* | DESCRIPTION                                                                                   |
-|----------------------------|--------|-----------------------------------------------------------------------------------------------|
-| C1, C11                    |      2 | 33µF, 16V low-ESR electrolytic capacitors (POSCAP) Sanyo 16TPC33M                             |
-| C2, C3, C12, C13           |      4 | 100µF, 6.3V low-ESR electrolytic capacitors (POSCAP) Sanyo 6TPC100M                           |
-| C4                         |      1 | 68µF, 10V low-ESR electrolytic capacitor (POSCAP) Sanyo 10TPC68M                              |
-| C5, C8, C10, C14, C15, C18 |      6 | 1µF, 10V X5R ceramic caps (0805) Murata GRM219R61A105M or Taiyo Yuden LMK212BJ105MG           |
-| C6, C16                    |      2 | 0.22µF, 25V X7R ceramic capacitors (1206) Panasonic ECJ3VB1E224K or Taiyo Yuden TMK316BJ224KF |
+| DESIGNATION | QTY* | DESCRIPTION |
+| - | - | - |
+| C1, C11 | 2 | 33µF, 16V low-ESR electrolytic capacitors (POSCAP) Sanyo 16TPC33M |
+| C2, C3, C12, C13 | 4 | 100µF, 6.3V low-ESR electrolytic capacitors (POSCAP) Sanyo 6TPC100M |
+| C4 | 1 | 68µF, 10V low-ESR electrolytic capacitor (POSCAP) Sanyo 10TPC68M |
+| C5, C8, C10, C14, C15, C18 | 6 | 1µF, 10V X5R ceramic caps (0805) Murata GRM219R61A105M or Taiyo Yuden LMK212BJ105MG |
+| C6, C16 | 2 | 0.22µF, 25V X7R ceramic capacitors (1206) Panasonic ECJ3VB1E224K or Taiyo Yuden TMK316BJ224KF |
 
 ## Component List
 
-| DESIGNATION                           |   QTY* | DESCRIPTION                                                                                     |
-|---------------------------------------|--------|-------------------------------------------------------------------------------------------------|
-| C7, C9, C17, C19                      |      0 | Not installed (0805)                                                                            |
-| D1                                    |      1 | 2.2A, 40V Schottky diode Nihon EC31QS04                                                         |
-| D2                                    |      0 | 2.2A, 40V Schottky diode; not installed, but recommended for low-voltage startup Nihon EC31QS04 |
-| JU1-JU8                               |      8 | 3-pin headers                                                                                   |
-| L1, L2                                |      2 | 1.5µH inductors Coilcraft DS3316P-152MLD                                                        |
-| P1                                    |      1 | -20V, 4.5A P-channel MOSFET (SuperSOT-6) Fairchild Semiconductor FDC638P_NL                     |
-| R1, R2, R3, R6, R7, R9, R10, R14, R15 |      0 | Not installed (0805)                                                                            |
+| DESIGNATION | QTY* | DESCRIPTION |
+| - | - | - |
+| C7, C9, C17, C19 | 0 | Not installed (0805) |
+| D1 | 1 | 2.2A, 40V Schottky diode Nihon EC31QS04 |
+| D2 | 0 | 2.2A, 40V Schottky diode; not installed, but recommended for low-voltage startup Nihon EC31QS04 |
+| JU1-JU8 | 8 | 3-pin headers |
+| L1, L2 | 2 | 1.5µH inductors Coilcraft DS3316P-152MLD |
+| P1 | 1 | -20V, 4.5A P-channel MOSFET (SuperSOT-6) Fairchild Semiconductor FDC638P_NL |
+| R1, R2, R3, R6, R7, R9, R10, R14, R15 | 0 | Not installed (0805) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -51,41 +51,41 @@ Features
 
 ## Ordering Information
 
-| PART               | TEMP RANGE IC PACKAGE               |
-|--------------------|-------------------------------------|
-| 0°C to +70°C*      | MAX1763EVKIT 16 QSOP, 16 TSSOP-EP** |
-| MAX1763EVKIT + 0°C | to +70°C* 16 QSOP, 16 TSSOP-EP**    |
+| PART | TEMP RANGE IC PACKAGE |
+| - | - |
+| 0°C to +70°C* | MAX1763EVKIT 16 QSOP, 16 TSSOP-EP** |
+| MAX1763EVKIT + 0°C | to +70°C* 16 QSOP, 16 TSSOP-EP** |
 
 ## MAX1763 Evaluation Kit
 
-| DESIGNATION R4   |   QTY* 1 | DESCRIPTION 100k Ω ±1% resistor (0805)   |
-|------------------|----------|------------------------------------------|
-| R5, R13          |        2 | 4.7 Ω ±5% resistors (0805)               |
-| R8               |        1 | 20k Ω ±5% resistor (0805)                |
-| R11              |        1 | 182k Ω ±1% resistor (0805)               |
-| R12              |        1 | 90.9k Ω ±1% resistor (0805)              |
+| DESIGNATION R4 | QTY* 1 | DESCRIPTION 100k Ω ±1% resistor (0805) |
+| - | - | - |
+| R5, R13 | 2 | 4.7 Ω ±5% resistors (0805) |
+| R8 | 1 | 20k Ω ±5% resistor (0805) |
+| R11 | 1 | 182k Ω ±1% resistor (0805) |
+| R12 | 1 | 90.9k Ω ±1% resistor (0805) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY* | DESCRIPTION                   |
-|---------------|--------|-------------------------------|
-| R16           |      1 | 100k Ω ±5% resistor (0805)    |
-| U1            |      1 | MAX1763EEE+ (16-pin QSOP)     |
-| U2            |      1 | MAX1763EUE+ (16-pin TSSOP-EP) |
-| -             |      8 | Shunts for JU1-JU8            |
-| -             |      1 | PCB: MAX1763 Evaluation Kit   |
+| DESIGNATION | QTY* | DESCRIPTION |
+| - | - | - |
+| R16 | 1 | 100k Ω ±5% resistor (0805) |
+| U1 | 1 | MAX1763EEE+ (16-pin QSOP) |
+| U2 | 1 | MAX1763EUE+ (16-pin TSSOP-EP) |
+| - | 8 | Shunts for JU1-JU8 |
+| - | 1 | PCB: MAX1763 Evaluation Kit |
 
 ## Component Suppliers
 
-| SUPPLIER                      | PHONE        | WEBSITE               |
-|-------------------------------|--------------|-----------------------|
-| Coilcraft, Inc.               | 847-639-6400 | www.coilcraft.com     |
-| Fairchild Semiconductor       | 408-822-2000 | www.fairchildsemi.com |
-| Murata Mfg. Co., Ltd.         | 770-436-1300 | www.murata.com        |
-| Nihon Inter Electronics Corp. | 661-867-2555 | www.niec.co.jp        |
-| Panasonic Corp.               | 714-373-7366 | www.panasonic.com     |
-| SANYO North America Corp.     | 619-661-6835 | www.sanyodevice.com   |
-| Taiyo Yuden                   | 800-348-2496 | www.t-yuden.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Fairchild Semiconductor | 408-822-2000 | www.fairchildsemi.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Nihon Inter Electronics Corp. | 661-867-2555 | www.niec.co.jp |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
+| SANYO North America Corp. | 619-661-6835 | www.sanyodevice.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX1763 when contacting these component suppliers.
 
@@ -150,34 +150,34 @@ CLK/SEL Mode (MAX1763 left and right sides) Jumpers JU3 and JU7 control the CLK/
 
 ## Table 1. Jumper JU1 Function
 
-| SHUNT POSITION   | ONB PIN           | MAX1763 OUTPUT                       |
-|------------------|-------------------|--------------------------------------|
-| 1-2              | Connected to POUT | Shutdown mode, POUT = V IN - V DIODE |
-| 2-3              | Connected to GND  | MAX1763 enabled, POUT = +3.3V        |
+| SHUNT POSITION | ONB PIN | MAX1763 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to POUT | Shutdown mode, POUT = V IN - V DIODE |
+| 2-3 | Connected to GND | MAX1763 enabled, POUT = +3.3V |
 
 Table 2. Jumper JU2 Function
 
-| SHUNT POSITION   | ONB PIN           | MAX1763 OUTPUT                       |
-|------------------|-------------------|--------------------------------------|
-| 1-2              | Connected to POUT | Shutdown mode, POUT = V IN - V DIODE |
-| 2-3              | Connected to GND  | MAX1763 enabled, POUT = +3.3V        |
+| SHUNT POSITION | ONB PIN | MAX1763 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to POUT | Shutdown mode, POUT = V IN - V DIODE |
+| 2-3 | Connected to GND | MAX1763 enabled, POUT = +3.3V |
 
 Table 3. Jumper JU5 and JU6 Functions
 
-| JU5 SHUNT POSITION   | ONB PIN   | JU6 SHUNT POSITION   | ONA PIN   | MAX1763 OUTPUT             |
-|----------------------|-----------|----------------------|-----------|----------------------------|
-| 2-3                  | GND       | 2-3                  | GND       | On, VOUT = 3.3V            |
-| 2-3                  | GND       | 1-2                  | POUT      | On, VOUT = 3.3V            |
-| 1-2                  | POUT      | 2-3                  | GND       | Off, VOUT = V IN - V DIODE |
-| 1-2                  | POUT      | 1-2                  | POUT      | On, VOUT = 3.3V            |
+| JU5 SHUNT POSITION | ONB PIN | JU6 SHUNT POSITION | ONA PIN | MAX1763 OUTPUT |
+| - | - | - | - | - |
+| 2-3 | GND | 2-3 | GND | On, VOUT = 3.3V |
+| 2-3 | GND | 1-2 | POUT | On, VOUT = 3.3V |
+| 1-2 | POUT | 2-3 | GND | Off, VOUT = V IN - V DIODE |
+| 1-2 | POUT | 1-2 | POUT | On, VOUT = 3.3V |
 
 ## Table 4. Jumpers JU3, JU7 Functions
 
-| SHUNT POSITION   | CLK/SEL PIN                    | MAX1763 OUTPUT                                                  |
-|------------------|--------------------------------|-----------------------------------------------------------------|
-| 1-2              | Connected to VOUT              | Forced PWM mode: PWM operation at all loads                     |
-| 2-3              | Connected to GND               | Normal mode: PFM at light load and PWM at medium and heavy load |
-| -                | Clock connected to CLK/SEL pad | PWM mode synchronized to external 500kHz to 1200kHz range clock |
+| SHUNT POSITION | CLK/SEL PIN | MAX1763 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VOUT | Forced PWM mode: PWM operation at all loads |
+| 2-3 | Connected to GND | Normal mode: PFM at light load and PWM at medium and heavy load |
+| - | Clock connected to CLK/SEL pad | PWM mode synchronized to external 500kHz to 1200kHz range clock |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -185,17 +185,17 @@ Table 3. Jumper JU5 and JU6 Functions
 
 ## Table 5. Jumper JU4 Function
 
-| SHUNT POSITION   | CLK/SEL PIN                           | BATTERY MONITOR   |
-|------------------|---------------------------------------|-------------------|
-| 1-2              | Connected to resistor dividers R3, R4 | Enabled           |
-| 2-3              | Connected to OUT                      | Disabled          |
+| SHUNT POSITION | CLK/SEL PIN | BATTERY MONITOR |
+| - | - | - |
+| 1-2 | Connected to resistor dividers R3, R4 | Enabled |
+| 2-3 | Connected to OUT | Disabled |
 
 ## Table 6. Jumper JU8 Function
 
-| SHUNT POSITION   | CLK/SEL PIN                             | VOUT PAD                               |
-|------------------|-----------------------------------------|----------------------------------------|
-| 1-2              | Connected to resistor dividers R11, R12 | Linear regulator enabled, VOUT = +2.8V |
-| 2-3              | Connected to OUT                        | Linear regulator disabled, VOUT = 0V   |
+| SHUNT POSITION | CLK/SEL PIN | VOUT PAD |
+| - | - | - |
+| 1-2 | Connected to resistor dividers R11, R12 | Linear regulator enabled, VOUT = +2.8V |
+| 2-3 | Connected to OUT | Linear regulator disabled, VOUT = 0V |
 
 ## Battery Monitor Enable (MAX1763, left side)
 

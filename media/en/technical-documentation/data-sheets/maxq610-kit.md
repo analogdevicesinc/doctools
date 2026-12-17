@@ -89,31 +89,31 @@ The  MAXQ610  EV  kit  board  includes  circuitry  for  both receiving  and  tra
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | SETTING     | EFFECT                                                                                        |
-|----------|-------------|-----------------------------------------------------------------------------------------------|
-| JH1      | 1-2 Closed  | Connects pin 3 (FORCEON) of the RS-232 level translator U1 to MAXQ610 pin 28 (port pin P3.5). |
-| JH1      | 2-3 Closed* | Connects pin 3 (FORCEON) of the RS-232 level translator U1 to the board's VDD.                |
-| JH1      | Open        | Connects pin 3 (FORCEON) to ground.                                                           |
-| JH2      | 1-2 Closed  | Connects pin 4 ( FFORCEOFF ) of the RS-232 level translator U1 to MAXQ610 pin 33 (P3.6).      |
-| JH2      | 2-3 Closed* | Connects pin 4 ( FORCEOFF ) of the RS-232 level translator U1 to the board's VDD.             |
-| JH2      | Open        | Connects pin 4 ( FORCEOFF ) to ground.                                                        |
-| JH3      | 1-2 Closed  | Connects pin 7 (T1IN) of the RS-232 level translator U1 to the board's VDD.                   |
-| JH3      | 2-3 Closed* | Connects pin 7 (T1IN) of the RS-232 level translator U1 to MAXQ610 pin 5 (TX0, P0.2).         |
-| JH3      | Open        | Pin 7 (T1IN) is floating.                                                                     |
-| JH4      | 1-2 Closed  | Connects pin 8 (T2IN) of the RS-232 level translator U1 to the board's VDD.                   |
-| JH4      | 2-3 Closed* | Connects pin 8 (T2IN) of the RS-232 level translator U1 to MAXQ610 pin 7 (TX1, P0.4).         |
-| JH4      | Open        | Pin 8 (T2IN) is floating.                                                                     |
-| JH5      | 1-2 Closed* | Connects the board's VDD source to U2's pin 5 (3.3V OUT).                                     |
-| JH5      | 2-3 Closed  | Connects the board's VDD source to GND.                                                       |
-| JH5      | Open        | VDD is floating.                                                                              |
-| JH14     | Open        | Disconnects the MAXQ610's pin 38 (VDD input) from the board's VDD source.                     |
-| JH14     | Closed*     | Connects the MAXQ610's pin 38 (VDD input) to the board's VDD source.                          |
-| JH15     | Open        | Disconnects the board's D1 LED IR emitter from the MAXQ610's pin 39 (IRTX).                   |
-| JH15     | Closed*     | Connects the board's D1 LED IR emitter to the MAXQ610's pin 39 (IRTX).                        |
-| JH16     | Open        | Disconnects the board's D2 LED IR receiver amplified signal from the MAXQ610's pin 40 (IRRX). |
-| JH16     | Closed*     | Connects the board's D2 LED IR receiver amplified signal to the MAXQ610's pin 40 (IRRX).      |
-| JH17     | Open        | Disconnects the IR Rx enable from the MAXQ610's pin 10 (P0.7).                                |
-| JH17     | Closed*     | Connects the IR Rx enable to the MAXQ610's P0.7 pin 10 (P0.7).                                |
+| JUMPER | SETTING | EFFECT |
+| - | - | - |
+| JH1 | 1-2 Closed | Connects pin 3 (FORCEON) of the RS-232 level translator U1 to MAXQ610 pin 28 (port pin P3.5). |
+| JH1 | 2-3 Closed* | Connects pin 3 (FORCEON) of the RS-232 level translator U1 to the board's VDD. |
+| JH1 | Open | Connects pin 3 (FORCEON) to ground. |
+| JH2 | 1-2 Closed | Connects pin 4 ( FFORCEOFF ) of the RS-232 level translator U1 to MAXQ610 pin 33 (P3.6). |
+| JH2 | 2-3 Closed* | Connects pin 4 ( FORCEOFF ) of the RS-232 level translator U1 to the board's VDD. |
+| JH2 | Open | Connects pin 4 ( FORCEOFF ) to ground. |
+| JH3 | 1-2 Closed | Connects pin 7 (T1IN) of the RS-232 level translator U1 to the board's VDD. |
+| JH3 | 2-3 Closed* | Connects pin 7 (T1IN) of the RS-232 level translator U1 to MAXQ610 pin 5 (TX0, P0.2). |
+| JH3 | Open | Pin 7 (T1IN) is floating. |
+| JH4 | 1-2 Closed | Connects pin 8 (T2IN) of the RS-232 level translator U1 to the board's VDD. |
+| JH4 | 2-3 Closed* | Connects pin 8 (T2IN) of the RS-232 level translator U1 to MAXQ610 pin 7 (TX1, P0.4). |
+| JH4 | Open | Pin 8 (T2IN) is floating. |
+| JH5 | 1-2 Closed* | Connects the board's VDD source to U2's pin 5 (3.3V OUT). |
+| JH5 | 2-3 Closed | Connects the board's VDD source to GND. |
+| JH5 | Open | VDD is floating. |
+| JH14 | Open | Disconnects the MAXQ610's pin 38 (VDD input) from the board's VDD source. |
+| JH14 | Closed* | Connects the MAXQ610's pin 38 (VDD input) to the board's VDD source. |
+| JH15 | Open | Disconnects the board's D1 LED IR emitter from the MAXQ610's pin 39 (IRTX). |
+| JH15 | Closed* | Connects the board's D1 LED IR emitter to the MAXQ610's pin 39 (IRTX). |
+| JH16 | Open | Disconnects the board's D2 LED IR receiver amplified signal from the MAXQ610's pin 40 (IRRX). |
+| JH16 | Closed* | Connects the board's D2 LED IR receiver amplified signal to the MAXQ610's pin 40 (IRRX). |
+| JH17 | Open | Disconnects the IR Rx enable from the MAXQ610's pin 10 (P0.7). |
+| JH17 | Closed* | Connects the IR Rx enable to the MAXQ610's P0.7 pin 10 (P0.7). |
 
 │
 
@@ -129,24 +129,24 @@ Evaluates: MAXQ610
 
 Table 1. Jumper Functions (continued)
 
-| JUMPER   | SETTING   | EFFECT                                                                                                                     |
-|----------|-----------|----------------------------------------------------------------------------------------------------------------------------|
-| JH18     | Open*     | Connects pin 2 ( INVALID ) of the RS-232 level translator U1 to the MAXQ610's pin 27 (P3.4).                               |
-| JH18     | Closed    | Disconnects pin 2 ( INVALID ) of the RS-232 level translator U1 from the MAXQ610's pin 27 (P3.4).                          |
-| JH20     | Open      | Disconnects pin 9 (R1OUT) of the RS-232 level translator U1 from the MAXQ610's pin 3 (RX0, P0.1).                          |
-| JH20     | Closed*   | Connects pin 9 (R1OUT) of the RS-232 level translator U1 to the MAXQ610's pin 3 (RX0, P0.1).                               |
-| JH21     | Open      | Disconnects pin 10 (R2OUT) of the RS-232 level translator U1 from the MAXQ610's pin 6 (RX1, P0.3).                         |
-| JH21     | Closed*   | Connects pin 10 (R2OUT) of the RS-232 level translator U1 to the MAXQ610's pin 6 (RX1, P0.3).                              |
-| JH22     | Open      | Disconnects the board's DS1 LED cathode from the MAXQ610's pin 2 (P3.0).                                                   |
-| JH22     | Closed*   | Connects the board's DS1 LED cathode to the MAXQ610's pin 2 P3.0.                                                          |
-| JH23     | Open      | Disconnects the board's DS2 LED cathode from the MAXQ610's pin 4 (P3.1).                                                   |
-| JH23     | Closed*   | Connects the board's DS2 LED cathode to the MAXQ610's pin 4 (P3.1).                                                        |
-| JH24     | Open      | Disconnects the board's DS3 LED cathode from the MAXQ610's pin 15 (P3.2).                                                  |
-| JH24     | Closed*   | Connects the board's DS3 LED cathode to the MAXQ610's pin 15 (P3.2).                                                       |
-| JH25     | Open      | Disconnects the board's DS4 LED cathode from the MAXQ610's pin 16 (P3.3).                                                  |
-| JH25     | Closed*   | Connects the board's DS4 LED cathode to the MAXQ610's pin 16 (P3.3).                                                       |
-| JH26     | Open      | Disconnects the board's V50 source from pin 8 of the JTAG connector (VCC5).                                                |
-| JH26     | Closed*   | Connects the board's V50 source to pin 8 of the JTAG connector (VCC5) allowing the JTAG connection to source the 5V power. |
+| JUMPER | SETTING | EFFECT |
+| - | - | - |
+| JH18 | Open* | Connects pin 2 ( INVALID ) of the RS-232 level translator U1 to the MAXQ610's pin 27 (P3.4). |
+| JH18 | Closed | Disconnects pin 2 ( INVALID ) of the RS-232 level translator U1 from the MAXQ610's pin 27 (P3.4). |
+| JH20 | Open | Disconnects pin 9 (R1OUT) of the RS-232 level translator U1 from the MAXQ610's pin 3 (RX0, P0.1). |
+| JH20 | Closed* | Connects pin 9 (R1OUT) of the RS-232 level translator U1 to the MAXQ610's pin 3 (RX0, P0.1). |
+| JH21 | Open | Disconnects pin 10 (R2OUT) of the RS-232 level translator U1 from the MAXQ610's pin 6 (RX1, P0.3). |
+| JH21 | Closed* | Connects pin 10 (R2OUT) of the RS-232 level translator U1 to the MAXQ610's pin 6 (RX1, P0.3). |
+| JH22 | Open | Disconnects the board's DS1 LED cathode from the MAXQ610's pin 2 (P3.0). |
+| JH22 | Closed* | Connects the board's DS1 LED cathode to the MAXQ610's pin 2 P3.0. |
+| JH23 | Open | Disconnects the board's DS2 LED cathode from the MAXQ610's pin 4 (P3.1). |
+| JH23 | Closed* | Connects the board's DS2 LED cathode to the MAXQ610's pin 4 (P3.1). |
+| JH24 | Open | Disconnects the board's DS3 LED cathode from the MAXQ610's pin 15 (P3.2). |
+| JH24 | Closed* | Connects the board's DS3 LED cathode to the MAXQ610's pin 15 (P3.2). |
+| JH25 | Open | Disconnects the board's DS4 LED cathode from the MAXQ610's pin 16 (P3.3). |
+| JH25 | Closed* | Connects the board's DS4 LED cathode to the MAXQ610's pin 16 (P3.3). |
+| JH26 | Open | Disconnects the board's V50 source from pin 8 of the JTAG connector (VCC5). |
+| JH26 | Closed* | Connects the board's V50 source to pin 8 of the JTAG connector (VCC5) allowing the JTAG connection to source the 5V power. |
 
 * Default setting.
 
@@ -156,16 +156,16 @@ The  MAXQ610  EV  kit  board  provides  eight  momentary contact  switches  inte
 
 ## Table 2. Switch Input Connections
 
-| PORT PIN   | SWITCH   |
-|------------|----------|
-| P1.0       | SW2      |
-| P1.1       | SW3      |
-| P1.2       | SW4      |
-| P1.3       | SW5      |
-| P1.4       | SW6      |
-| P1.5       | SW7      |
-| P1.6       | SW8      |
-| P1.7       | SW9      |
+| PORT PIN | SWITCH |
+| - | - |
+| P1.0 | SW2 |
+| P1.1 | SW3 |
+| P1.2 | SW4 |
+| P1.3 | SW5 |
+| P1.4 | SW6 |
+| P1.5 | SW7 |
+| P1.6 | SW8 |
+| P1.7 | SW9 |
 
 │
 
@@ -189,12 +189,12 @@ IAR Embedded Workbench ®  is the primary IDE used for coding in C with the MAXQ
 
 Figure 3. MAXQ USB-to-JTAG/1-Wire Adapter
 
-| LED   | JUMPER   | PORT PIN   |
-|-------|----------|------------|
-| DS1   | JH22     | P3.0       |
-| DS2   | JH23     | P3.1       |
-| DS3   | JH24     | P3.2       |
-| DS4   | JH25     | P3.3       |
+| LED | JUMPER | PORT PIN |
+| - | - | - |
+| DS1 | JH22 | P3.0 |
+| DS2 | JH23 | P3.1 |
+| DS3 | JH24 | P3.2 |
+| DS4 | JH25 | P3.3 |
 
 <!-- image -->
 
@@ -340,48 +340,48 @@ Figure 16b. MAXQ610 EV Kit Board Schematic-Pushbuttons (Sheet 2 of 2)
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                         |
-|----------------------|-------|---------------------------------------------------------------------|
-| C1, C2, C5, C8, C11  |     5 | 0.1µF, 16V X7R ceramic capacitors (0603)                            |
-| C3, C4               |     2 | Capacitors, DNI                                                     |
-| C6, C7, C9, C12, C19 |     5 | 1.0µF, 16V X7R ceramic capacitors (0805)                            |
-| C10                  |     1 | 0.47µF, 16V X7R ceramic capacitor (0603)                            |
-| C13                  |     1 | 4.7µF, 10V X7R ceramic capacitor (0805)                             |
-| C14, C15             |     2 | 2.2µF, 16V X7R ceramic capacitors (0805)                            |
-| C16                  |     1 | 10,000pF, 16V X7R ceramic capacitor (0603)                          |
-| C20                  |     1 | Capacitor, DNI                                                      |
-| D1                   |     1 | High-power AlGaAS IR (870nm) T-1 3/4 (5mm) LED                      |
-| D2                   |     1 | PIN photodiode 60°                                                  |
-| D3                   |     1 | 1A, 20V Schottky diode (DO-41 case)                                 |
-| D4                   |     1 | 1500W, 5.0V SMC TVS Zener Unidir                                    |
-| DS1-DS4              |     4 | 660nm super red LEDs (water clear lens) (SMD 1206)                  |
-| F1                   |     1 | 0.500A, 125V fast PICO-SMD fuse                                     |
-| J1, J2               |     2 | Right-angle, 9-position connectors, female socket receptacle (gold) |
-| J3                   |     1 | 2.5mm power jack PCB circ                                           |
-| JH1-JH5              |     5 | 3-position 0.100in single-strip connectors                          |
-| JH14-JH18, JH20-JH26 |    12 | 2-position 0.100in single-strip connectors                          |
-| L1                   |     1 | 15µH SMD power inductor                                             |
-| P1-P4                |     4 | 8-position 0.100in single-strip connectors                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C5, C8, C11 | 5 | 0.1µF, 16V X7R ceramic capacitors (0603) |
+| C3, C4 | 2 | Capacitors, DNI |
+| C6, C7, C9, C12, C19 | 5 | 1.0µF, 16V X7R ceramic capacitors (0805) |
+| C10 | 1 | 0.47µF, 16V X7R ceramic capacitor (0603) |
+| C13 | 1 | 4.7µF, 10V X7R ceramic capacitor (0805) |
+| C14, C15 | 2 | 2.2µF, 16V X7R ceramic capacitors (0805) |
+| C16 | 1 | 10,000pF, 16V X7R ceramic capacitor (0603) |
+| C20 | 1 | Capacitor, DNI |
+| D1 | 1 | High-power AlGaAS IR (870nm) T-1 3/4 (5mm) LED |
+| D2 | 1 | PIN photodiode 60° |
+| D3 | 1 | 1A, 20V Schottky diode (DO-41 case) |
+| D4 | 1 | 1500W, 5.0V SMC TVS Zener Unidir |
+| DS1-DS4 | 4 | 660nm super red LEDs (water clear lens) (SMD 1206) |
+| F1 | 1 | 0.500A, 125V fast PICO-SMD fuse |
+| J1, J2 | 2 | Right-angle, 9-position connectors, female socket receptacle (gold) |
+| J3 | 1 | 2.5mm power jack PCB circ |
+| JH1-JH5 | 5 | 3-position 0.100in single-strip connectors |
+| JH14-JH18, JH20-JH26 | 12 | 2-position 0.100in single-strip connectors |
+| L1 | 1 | 15µH SMD power inductor |
+| P1-P4 | 4 | 8-position 0.100in single-strip connectors |
 
 ## MAXQ610 Evaluation Kit
 
-| DESIGNATION   | QTY   | DESCRIPTION                                                                                                  |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------|
-| P5            | 1     | 10-position 0.100in dual-strip connector                                                                     |
-| Q1            | 1     | General-purpose small-signal npn transistor (40V, 200mATO-92)                                                |
-| R1            | 1     | 82Ω ±5%, 1/4W SMD resistor (1206)                                                                            |
-| R2            | 1     | 3.32kΩ ±1%, 1/10W SMD resistor (0603)                                                                        |
-| R3            | 1     | 10kΩ ±1%, 1/10W SMD resistor (0603)                                                                          |
-| R4            | 1     | 1.0Ω ±1%, 1/10W SMD resistor (0603)                                                                          |
-| R5, R6        | 2     | 1.0MΩ ±1%, 1/10W SMD resistors (0603)                                                                        |
-| R13-R17       | 4     | 100Ω ±1%, 1/10W SMD resistors (0603)                                                                         |
-| SW1-SW9       | 9     | SPST normally open pushbutton switches                                                                       |
-| TP1-TP14      | 14    | Multipurpose white PC test points                                                                            |
-| U1            | 1     | 1µA supply current, 1.8V to 4.25V powered RS- 232 transceiver with AutoShutdown™ (20 SSOP) Maxim MAX3218CAP+ |
-| U2            | 1     | Low-dropout, 300mA linear regulator in SOT23 (5 SOT23) Maxim MAX8887EZK33+                                   |
-| U4            | 1     | 16-bit microcontroller with infrared module (40 TQFN) Maxim MAXQ610B-0000+                                   |
-| Y1            | 1     | 12.00MHz ceramic resonator with capacitor                                                                    |
-| -             | -     | PCB: MAXQ610 EV KIT                                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P5 | 1 | 10-position 0.100in dual-strip connector |
+| Q1 | 1 | General-purpose small-signal npn transistor (40V, 200mATO-92) |
+| R1 | 1 | 82Ω ±5%, 1/4W SMD resistor (1206) |
+| R2 | 1 | 3.32kΩ ±1%, 1/10W SMD resistor (0603) |
+| R3 | 1 | 10kΩ ±1%, 1/10W SMD resistor (0603) |
+| R4 | 1 | 1.0Ω ±1%, 1/10W SMD resistor (0603) |
+| R5, R6 | 2 | 1.0MΩ ±1%, 1/10W SMD resistors (0603) |
+| R13-R17 | 4 | 100Ω ±1%, 1/10W SMD resistors (0603) |
+| SW1-SW9 | 9 | SPST normally open pushbutton switches |
+| TP1-TP14 | 14 | Multipurpose white PC test points |
+| U1 | 1 | 1µA supply current, 1.8V to 4.25V powered RS- 232 transceiver with AutoShutdown™ (20 SSOP) Maxim MAX3218CAP+ |
+| U2 | 1 | Low-dropout, 300mA linear regulator in SOT23 (5 SOT23) Maxim MAX8887EZK33+ |
+| U4 | 1 | 16-bit microcontroller with infrared module (40 TQFN) Maxim MAXQ610B-0000+ |
+| Y1 | 1 | 12.00MHz ceramic resonator with capacitor |
+| - | - | PCB: MAXQ610 EV KIT |
 
 AutoShutdown is a trademark of Maxim Integrated Products, Inc.
 
@@ -389,8 +389,8 @@ AutoShutdown is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXQ610-KIT# | EV Kit |
 
 # Denotes a RoHS-compliant device that may include lead that is exempt under the RoHS requirements
@@ -399,12 +399,12 @@ Evaluates: MAXQ610
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                   | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 10/08           | Initial release                                                                               | -               |
-|                 1 | 2/11            | Updated Features , changed 'serial' to 'USB'                                                  | 1, 4, 7         |
-|                 2 | 7/13            | Changed reference of 'JTAG board' to 'USB-to-JTAG/1-Wire Adapter' per board revision change   | 1, 5, 6, 7      |
-|                 3 | 10/13           | Updated Figure 1, Table 1, Component List , and schematics; added the Getting Started section | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/08 | Initial release | - |
+| 1 | 2/11 | Updated Features , changed 'serial' to 'USB' | 1, 4, 7 |
+| 2 | 7/13 | Changed reference of 'JTAG board' to 'USB-to-JTAG/1-Wire Adapter' per board revision change | 1, 5, 6, 7 |
+| 3 | 10/13 | Updated Figure 1, Table 1, Component List , and schematics; added the Getting Started section | All |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

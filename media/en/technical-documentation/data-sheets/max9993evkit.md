@@ -9,39 +9,39 @@ Contact MaximDirect sales at 888-629-4642 to check on pricing and availibility f
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | WEBSITE                   |
-|---------------|--------------|---------------------------|
-| Coilcraft     | 800-322-2645 | www.coilcraft.com         |
-| Digi-key      | 800-344-4539 | www.digikey.com           |
-| Johnson       | 507-833-8822 | www.johnsoncomponents.com |
-| Mini-Circuits | 718-934-4500 | www.minicircuits.com      |
-| Murata        | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 800-322-2645 | www.coilcraft.com |
+| Digi-key | 800-344-4539 | www.digikey.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Murata | 770-436-1300 | www.murata.com |
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                  |
-|---------------------|-------|------------------------------------------------------------------------------|
-| C1                  |     1 | 4.0pF ±0.25pF, 50V C0G-type ceramic capacitor (0603) Murata GRM1885C1H4R0C   |
-| C2, C6, C7, C9, C10 |     5 | 22pF ±5%, 50V C0G-type ceramic capacitors (0603) Murata GRM1885C1H220J       |
-| C3, C5, C8          |     3 | 0.01µF ±10%, 50V X7R-type ceramic capacitor (0603) Murata GRM188R71H103K     |
-| C4                  |     1 | 10pF ±5%, 50V C0G-type ceramic capacitor (0603) Murata GRM1885C1H100J        |
-| C11, C12, C13       |     3 | 150pF ±5%, 50V C0G-type ceramic capacitors (0603) Murata GRM1885C1H151J      |
-| J1-J4               |     4 | PC board edge-mount SMA RF connectors (flat tab launch) Johnson 142-0741-856 |
-| L1, L2              |     2 | 470nH ±5%wire-wound inductors (1008) Coilcraft 1008CS-471XJBC                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.0pF ±0.25pF, 50V C0G-type ceramic capacitor (0603) Murata GRM1885C1H4R0C |
+| C2, C6, C7, C9, C10 | 5 | 22pF ±5%, 50V C0G-type ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C3, C5, C8 | 3 | 0.01µF ±10%, 50V X7R-type ceramic capacitor (0603) Murata GRM188R71H103K |
+| C4 | 1 | 10pF ±5%, 50V C0G-type ceramic capacitor (0603) Murata GRM1885C1H100J |
+| C11, C12, C13 | 3 | 150pF ±5%, 50V C0G-type ceramic capacitors (0603) Murata GRM1885C1H151J |
+| J1-J4 | 4 | PC board edge-mount SMA RF connectors (flat tab launch) Johnson 142-0741-856 |
+| L1, L2 | 2 | 470nH ±5%wire-wound inductors (1008) Coilcraft 1008CS-471XJBC |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| L3            |     1 | 10nH ±5% wire-wound inductor (0805) Coilcraft 0805CS-100XJBC |
-| R1            |     1 | 523 Ω ±1% resistor (0603)                                    |
-| R2            |     1 | 383 Ω ±1% resistor (0603)                                    |
-| R3, R4        |     2 | 7.15 Ω ±1% resistors (1206) Digi-key 311-7.15FCT-ND          |
-| R5            |     1 | 200 Ω ±5% resistor (0603)                                    |
-| R6            |     1 | 47k Ω ±5% resistor (0603)                                    |
-| T1            |     1 | 4:1 transformer (200:50) Mini-Circuits TC4-1W-7A             |
-| TP1           |     1 | Large test point for 0.062in PC board (red) Mouser 151-107   |
-| TP2           |     1 | Large test point for 0.062in PC board (black) Mouser 151-103 |
-| TP3           |     1 | Large test point for 0.062in PC board (white) Mouser 151-101 |
-| U1            |     1 | MAX9993ETP-T**                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L3 | 1 | 10nH ±5% wire-wound inductor (0805) Coilcraft 0805CS-100XJBC |
+| R1 | 1 | 523 Ω ±1% resistor (0603) |
+| R2 | 1 | 383 Ω ±1% resistor (0603) |
+| R3, R4 | 2 | 7.15 Ω ±1% resistors (1206) Digi-key 311-7.15FCT-ND |
+| R5 | 1 | 200 Ω ±5% resistor (0603) |
+| R6 | 1 | 47k Ω ±5% resistor (0603) |
+| T1 | 1 | 4:1 transformer (200:50) Mini-Circuits TC4-1W-7A |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107 |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103 |
+| TP3 | 1 | Large test point for 0.062in PC board (white) Mouser 151-101 |
+| U1 | 1 | MAX9993ETP-T** |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,8 +67,8 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE                  |
-|--------------|----------------|-----------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9993EVKIT | -40°C to +85°C | Thin QFN 20-EP* (5mm x 5mm) |
 
 ## MAX9993 Evaluation Kit
@@ -104,16 +104,16 @@ This procedure is specific to operation in the U.S. PCS band (reverse channel: 1
 
 ## Table 1. Test Equipment
 
-| EQUIPMENT          |   QTY | DESCRIPTION                    |
-|--------------------|-------|--------------------------------|
-| HP E3631A          |     1 | DC power supply                |
-| Fluke 75 Series II |     1 | Digital multimeter (ammeter)   |
-| HP/Agilent 8648B   |     3 | RF signal generators           |
-| HP 437B            |     1 | RF power meter                 |
-| HP 8482A           |     1 | High-power sensor (power head) |
-| HP 8561            |     1 | Spectrum analyzer              |
-| 3dB Pad            |     4 | 3dB attenuators                |
-| 50 Ω Termination   |     1 | 50 Ω (1W) termination          |
+| EQUIPMENT | QTY | DESCRIPTION |
+| - | - | - |
+| HP E3631A | 1 | DC power supply |
+| Fluke 75 Series II | 1 | Digital multimeter (ammeter) |
+| HP/Agilent 8648B | 3 | RF signal generators |
+| HP 437B | 1 | RF power meter |
+| HP 8482A | 1 | High-power sensor (power head) |
+| HP 8561 | 1 | Spectrum analyzer |
+| 3dB Pad | 4 | 3dB attenuators |
+| 50 Ω Termination | 1 | 50 Ω (1W) termination |
 
 ## Testing the Mixer
 

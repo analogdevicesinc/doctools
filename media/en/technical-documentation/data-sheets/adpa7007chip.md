@@ -31,41 +31,41 @@ order intercept (IP3) of 41 dBm. The ADPA7007CHIP requires 1400 mA from a 5 V su
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1   |
-|-------------------------------------------------------------------------------------------------------------|
-| Applications....................................................................................... 1       |
-| Functional Block Diagram .............................................................. 1                   |
-| General Description......................................................................... 1              |
-| Revision History ............................................................................... 2          |
-| Specifications..................................................................................... 3       |
-| 18 GHz to 22 GHz Frequency Range......................................... 3                                 |
-| 22 GHz to 36 GHz Frequency Range......................................... 3                                 |
-| 36 GHz to 44 GHz Frequency Range......................................... 4                                 |
-| Absolute Maximum Ratings............................................................ 5                      |
-| Thermal Resistance ...................................................................... 5                 |
-| Electrostatic Discharge (ESD) Ratings ...................................... 5                              |
-| ESD Caution.................................................................................. 5             |
-| Pin Configuration and Function Descriptions............................. 6                                  |
-| Interface Schematics..................................................................... 7                 |
-| Typical Performance Characteristics ............................................. 8                         |
+| Features .............................................................................................. 1 |
+| - |
+| Applications....................................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| 18 GHz to 22 GHz Frequency Range......................................... 3 |
+| 22 GHz to 36 GHz Frequency Range......................................... 3 |
+| 36 GHz to 44 GHz Frequency Range......................................... 4 |
+| Absolute Maximum Ratings............................................................ 5 |
+| Thermal Resistance ...................................................................... 5 |
+| Electrostatic Discharge (ESD) Ratings ...................................... 5 |
+| ESD Caution.................................................................................. 5 |
+| Pin Configuration and Function Descriptions............................. 6 |
+| Interface Schematics..................................................................... 7 |
+| Typical Performance Characteristics ............................................. 8 |
 
 ## REVISION HISTORY
 
 4/2020-Revision 0: Initial Version
 
-| Constant I DD Operation.............................................................                                                                       |   15 |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
-| Theory of Operation ......................................................................                                                                 |   16 |
-| Applications Information..............................................................                                                                     |   17 |
-| Mounting and Bonding Techniques for Millimeterwave GaAs MMICs.........................................................................................     |   18 |
-| Biasing ADPA7007CHIP with the HMC980LP4E....................                                                                                               |   19 |
-| Application Circuit Setup..........................................................                                                                        |   19 |
-| Limiting VGATE for ADPA7007CHIPV GGx Absolute Maximum Rating Requirement................................................                                   |   19 |
-| Constant Drain Current Biasing vs. Constant Gate Voltage Biasing.......................................................................................... |   21 |
-| Typical Application Circuit...........................................................                                                                     |   23 |
-| Assembly Diagram.........................................................................                                                                  |   24 |
-| Outline Dimensions.......................................................................                                                                  |   25 |
-| Ordering Guide ..........................................................................                                                                  |   25 |
+| Constant I DD Operation............................................................. | 15 |
+| - | - |
+| Theory of Operation ...................................................................... | 16 |
+| Applications Information.............................................................. | 17 |
+| Mounting and Bonding Techniques for Millimeterwave GaAs MMICs......................................................................................... | 18 |
+| Biasing ADPA7007CHIP with the HMC980LP4E.................... | 19 |
+| Application Circuit Setup.......................................................... | 19 |
+| Limiting VGATE for ADPA7007CHIPV GGx Absolute Maximum Rating Requirement................................................ | 19 |
+| Constant Drain Current Biasing vs. Constant Gate Voltage Biasing.......................................................................................... | 21 |
+| Typical Application Circuit........................................................... | 23 |
+| Assembly Diagram......................................................................... | 24 |
+| Outline Dimensions....................................................................... | 25 |
+| Ordering Guide .......................................................................... | 25 |
 
 ## SPECIFICATIONS
 
@@ -75,22 +75,22 @@ TA = 25°C, VDD = 5 V , and quiescent supply current (IDQ) = 1400 mA for nominal
 
 ## Table 1.
 
-| Parameter                                          | Symbol   |   Min | Typ           |   Max | Unit        | Test Conditions/Comments                                                                          |
-|----------------------------------------------------|----------|-------|---------------|-------|-------------|---------------------------------------------------------------------------------------------------|
-| FREQUENCY RANGE                                    |          |    18 |               |    22 | GHz         |                                                                                                   |
-| GAIN Gain Flatness Gain Variation Over Temperature |          |    20 | 23 ±0.1 0.011 |       | dB dB dB/°C |                                                                                                   |
-| NOISE FIGURE                                       |          |       |               |       |             |                                                                                                   |
-|                                                    |          |       | 6.5           |       | dB          |                                                                                                   |
-| RETURN LOSS                                        |          |       |               |       |             |                                                                                                   |
-| Input                                              |          |       | 15.5          |       | dB          |                                                                                                   |
-| Output                                             |          |       | 26.5          |       | dB          |                                                                                                   |
-| OUTPUT                                             |          |       |               |       |             |                                                                                                   |
-| Output Power for 1 dB Compression                  | P1dB     |    26 | 28.5          |       | dBm         |                                                                                                   |
-| Saturated Output Power                             | P SAT    |       | 30            |       | dBm         |                                                                                                   |
-| Output Third-Order Intercept                       | IP3      |       | 37            |       | dBm         | Measurement taken at output power (P OUT ) per tone = 16 dBm                                      |
-| SUPPLY                                             |          |       |               |       |             |                                                                                                   |
-| Quiescent Current                                  | I DQ     |       | 1400          |       | mA          | Adjust the gate bias voltage (V GG1 andV GG2 ) between -1.5V up to 0V to achieve the desired I DQ |
-| Voltage                                            | V DD     |     4 | 5             |       | V           |                                                                                                   |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 18 |  | 22 | GHz |  |
+| GAIN Gain Flatness Gain Variation Over Temperature |  | 20 | 23 ±0.1 0.011 |  | dB dB dB/°C |  |
+| NOISE FIGURE |  |  |  |  |  |  |
+|  |  |  | 6.5 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 15.5 |  | dB |  |
+| Output |  |  | 26.5 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 26 | 28.5 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 30 |  | dBm |  |
+| Output Third-Order Intercept | IP3 |  | 37 |  | dBm | Measurement taken at output power (P OUT ) per tone = 16 dBm |
+| SUPPLY |  |  |  |  |  |  |
+| Quiescent Current | I DQ |  | 1400 |  | mA | Adjust the gate bias voltage (V GG1 andV GG2 ) between -1.5V up to 0V to achieve the desired I DQ |
+| Voltage | V DD | 4 | 5 |  | V |  |
 
 ## 22 GHz TO 36 GHz FREQUENCY RANGE
 
@@ -98,23 +98,23 @@ TA = 25°C, VDD = 5 V , and IDQ = 1400 mA for nominal operation, unless otherwis
 
 ## Table 2.
 
-| Parameter                         | Symbol   |   Min | Typ   |   Max | Unit   | Test Conditions/Comments                                                       |
-|-----------------------------------|----------|-------|-------|-------|--------|--------------------------------------------------------------------------------|
-| FREQUENCY RANGE                   |          |    22 |       |    36 | GHz    |                                                                                |
-| GAIN                              |          |  19.5 | 21.5  |       | dB     |                                                                                |
-| Gain Flatness                     |          |       | ±1.4  |       | dB     |                                                                                |
-| Gain Variation Over Temperature   |          |       | 0.026 |       | dB/°C  |                                                                                |
-| NOISE FIGURE                      |          |       | 5.5   |       | dB     |                                                                                |
-| RETURN LOSS                       |          |       |       |       |        |                                                                                |
-| Input                             |          |       | 17    |       | dB     |                                                                                |
-| Output                            |          |       | 22    |       | dB     |                                                                                |
-| OUTPUT                            |          |       |       |       |        |                                                                                |
-| Output Power for 1 dB Compression | P1dB     |    29 | 31    |       | dBm    |                                                                                |
-| Saturated Output Power            | P SAT    |       | 32    |       | dBm    |                                                                                |
-| Output Third-Order Intercept      | IP3      |       | 41    |       | dBm    | Measurement taken at P OUT per tone = 16 dBm                                   |
-| SUPPLY                            |          |       |       |       |        |                                                                                |
-| Quiescent Current                 | I DQ     |       | 1400  |       | mA     | Adjust the (V GG1 andV GG2 ) between -1.5V up to0V to achieve the desired I DQ |
-| Voltage                           | V DD     |     4 | 5     |       | V      |                                                                                |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 22 |  | 36 | GHz |  |
+| GAIN |  | 19.5 | 21.5 |  | dB |  |
+| Gain Flatness |  |  | ±1.4 |  | dB |  |
+| Gain Variation Over Temperature |  |  | 0.026 |  | dB/°C |  |
+| NOISE FIGURE |  |  | 5.5 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 17 |  | dB |  |
+| Output |  |  | 22 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 29 | 31 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 32 |  | dBm |  |
+| Output Third-Order Intercept | IP3 |  | 41 |  | dBm | Measurement taken at P OUT per tone = 16 dBm |
+| SUPPLY |  |  |  |  |  |  |
+| Quiescent Current | I DQ |  | 1400 |  | mA | Adjust the (V GG1 andV GG2 ) between -1.5V up to0V to achieve the desired I DQ |
+| Voltage | V DD | 4 | 5 |  | V |  |
 
 ## [ADPA7007CHIP](https://www.analog.com/ADPA7007?doc=ADPA7007CHIP.pdf)
 
@@ -124,37 +124,37 @@ TA = 25°C, VDD = 5 V , and IDQ = 1400 mA for nominal operation, unless otherwis
 
 ## Table 3.
 
-| Parameter                         | Symbol   |   Min | Typ   |   Max | Unit   | Test Conditions/Comments                                                    |
-|-----------------------------------|----------|-------|-------|-------|--------|-----------------------------------------------------------------------------|
-| FREQUENCY RANGE                   |          |    36 |       |    44 | GHz    |                                                                             |
-| GAIN                              |          |    18 | 21    |       | dB     |                                                                             |
-| Gain Flatness                     |          |       | ±0.7  |       | dB     |                                                                             |
-| Gain Variation Over Temperature   |          |       | 0.039 |       | dB/°C  |                                                                             |
-| NOISE FIGURE                      |          |       | 6.5   |       | dB     |                                                                             |
-| RETURN LOSS                       |          |       |       |       |        |                                                                             |
-| Input                             |          |       | 21    |       | dB     |                                                                             |
-| Output                            |          |       | 18    |       | dB     |                                                                             |
-| OUTPUT                            |          |       |       |       |        |                                                                             |
-| Output Power for 1 dB Compression | P1dB     |    27 | 30    |       | dBm    |                                                                             |
-| Saturated Output Power            | P SAT    |       | 31.5  |       | dBm    |                                                                             |
-| Output Third-Order Intercept      | IP3      |       | 41    |       | dBm    | Measurement taken at P OUT per tone = 16 dBm                                |
-| SUPPLY                            |          |       |       |       |        |                                                                             |
-| Quiescent Current                 | I DQ     |       | 1400  |       | mA     | Adjust (V GG1 andV GG2 ) between -1.5V up to 0V to achieve the desired I DQ |
-| Voltage                           | V DD     |     4 | 5     |       | V      |                                                                             |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 36 |  | 44 | GHz |  |
+| GAIN |  | 18 | 21 |  | dB |  |
+| Gain Flatness |  |  | ±0.7 |  | dB |  |
+| Gain Variation Over Temperature |  |  | 0.039 |  | dB/°C |  |
+| NOISE FIGURE |  |  | 6.5 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 21 |  | dB |  |
+| Output |  |  | 18 |  | dB |  |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 27 | 30 |  | dBm |  |
+| Saturated Output Power | P SAT |  | 31.5 |  | dBm |  |
+| Output Third-Order Intercept | IP3 |  | 41 |  | dBm | Measurement taken at P OUT per tone = 16 dBm |
+| SUPPLY |  |  |  |  |  |  |
+| Quiescent Current | I DQ |  | 1400 |  | mA | Adjust (V GG1 andV GG2 ) between -1.5V up to 0V to achieve the desired I DQ |
+| Voltage | V DD | 4 | 5 |  | V |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 4.
 
-| Parameter                                                                    | Rating          |
-|------------------------------------------------------------------------------|-----------------|
-| Drain Bias Voltage (V DDx )                                                  | 6.0V            |
-| V GGx                                                                        | -1.5 to 0V      |
-| RF Input Power (RFIN)                                                        | 18 dBm          |
-| Continuous Power Dissipation (P DISS ), T A =85°C(Derate149.2mW/°CAbove85°C) | 13.6W           |
-| Temperature Range                                                            |                 |
-| Storage                                                                      | -65°C to +150°C |
-| Operating                                                                    | -55°C to +85°C  |
+| Parameter | Rating |
+| - | - |
+| Drain Bias Voltage (V DDx ) | 6.0V |
+| V GGx | -1.5 to 0V |
+| RF Input Power (RFIN) | 18 dBm |
+| Continuous Power Dissipation (P DISS ), T A =85°C(Derate149.2mW/°CAbove85°C) | 13.6W |
+| Temperature Range |  |
+| Storage | -65°C to +150°C |
+| Operating | -55°C to +85°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -166,16 +166,16 @@ Thermal performance is directly linked to system design and operating environmen
 
 ## Table 5. Thermal Resistance
 
-| PackageType   |   θ JC | Unit   |
-|---------------|--------|--------|
-| C-10-11       |    6.6 | °C/W   |
+| PackageType | θ JC | Unit |
+| - | - | - |
+| C-10-11 | 6.6 | °C/W |
 
 ## Table 6. Reliability Information
 
-| Parameter                                                                  |   Temperature(°C) |
-|----------------------------------------------------------------------------|-------------------|
-| Junction Temperature to Maintain 1,000,000 Hour MeanTime to Failure (MTTF) |               175 |
-| Nominal Junction Temperature (T J = 85°C, V DD = 5 V, I DQ = 1400 mA)      |             131.2 |
+| Parameter | Temperature(°C) |
+| - | - |
+| Junction Temperature to Maintain 1,000,000 Hour MeanTime to Failure (MTTF) | 175 |
+| Nominal Junction Temperature (T J = 85°C, V DD = 5 V, I DQ = 1400 mA) | 131.2 |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -187,9 +187,9 @@ Human body model (HBM) per ANSI/ESDA/JEDDEC JS-001.
 
 ## Table 7. ADPA7007CHIP, 10-Pad CHIP
 
-| ESD Model   | WithstandThreshold (V)   | Class   |
-|-------------|--------------------------|---------|
-| HBM         | ±250                     | 1A      |
+| ESD Model | WithstandThreshold (V) | Class |
+| - | - | - |
+| HBM | ±250 | 1A |
 
 ## ESD CAUTION
 
@@ -203,15 +203,15 @@ Figure 2. Pin Configuration
 
 ## Table 8. Pin Function Descriptions
 
-| Pin No.     | Mnemonic                   | Description                                                                                                                                                                                                                                                                                                      |
-|-------------|----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1           | RFIN                       | RF Signal Input. This pad is ac-coupled and matched to 50 Ω.                                                                                                                                                                                                                                                     |
-| 2, 10       | V GG1 ,V GG2               | Amplifier Gate Controls. External bypass capacitors of 4.7 µF, 0.01 µF, and 100 pF are required for these pads. ESD protection diodes are included and turn on below -1.5 V.                                                                                                                                     |
-| 3, 4, 8, 9, | V DD1 ,V DD3 ,V DD4 ,V DD2 | Drain Biases for the Amplifier. External bypass capacitors of 4.7 µF, 0.01 µF, and 100 pF are required for these pads.                                                                                                                                                                                           |
-| 5           | VREF                       | Reference Diode Voltage. Use this pad for temperature compensation of theVDET RF output power measurements. Used in combination with VDET, this voltage provides temperature compensation to theVDET RF output power measurements.                                                                               |
-| 6           | RFOUT                      | RF Signal Output. This pad is ac-coupled and matched to 50 Ω.                                                                                                                                                                                                                                                    |
-| 7           | VDET                       | Detector Diode Used for Measuring the RF Output Power. Detection via this pad requires the application of a dc bias voltage through an external series resistor. Used in combination with VREF, the difference voltage, VREF -VDET, is a temperature compensated dc voltage proportional to the RF output power. |
-| Die Bottom  | GND                        | Die bottom must be connected to RF and dc ground.                                                                                                                                                                                                                                                                |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RFIN | RF Signal Input. This pad is ac-coupled and matched to 50 Ω. |
+| 2, 10 | V GG1 ,V GG2 | Amplifier Gate Controls. External bypass capacitors of 4.7 µF, 0.01 µF, and 100 pF are required for these pads. ESD protection diodes are included and turn on below -1.5 V. |
+| 3, 4, 8, 9, | V DD1 ,V DD3 ,V DD4 ,V DD2 | Drain Biases for the Amplifier. External bypass capacitors of 4.7 µF, 0.01 µF, and 100 pF are required for these pads. |
+| 5 | VREF | Reference Diode Voltage. Use this pad for temperature compensation of theVDET RF output power measurements. Used in combination with VDET, this voltage provides temperature compensation to theVDET RF output power measurements. |
+| 6 | RFOUT | RF Signal Output. This pad is ac-coupled and matched to 50 Ω. |
+| 7 | VDET | Detector Diode Used for Measuring the RF Output Power. Detection via this pad requires the application of a dc bias voltage through an external series resistor. Used in combination with VREF, the difference voltage, VREF -VDET, is a temperature compensated dc voltage proportional to the RF output power. |
+| Die Bottom | GND | Die bottom must be connected to RF and dc ground. |
 
 ## INTERFACE SCHEMATICS
 
@@ -472,13 +472,13 @@ The following is the recommended bias sequence during power-down:
 
 ## Table 9. Power Selection Table 1, 2
 
-|   I DQ (mA) |   Gain (dB) |   P1dB (dBm) |   Output IP3 (dBm) |   P DISS (W) |   V GGx (V) |
-|-------------|-------------|--------------|--------------------|--------------|-------------|
-|        1200 |        21.7 |         30.7 |               38.9 |          5.9 |       -0.62 |
-|        1300 |        22.1 |         30.9 |               39.7 |          6.4 |       -0.59 |
-|        1400 |        22.6 |         31.0 |               39.8 |          6.8 |       -0.56 |
-|        1500 |        23.1 |         31.1 |               39.4 |          7.3 |       -0.54 |
-|        1600 |        23.5 |         31.2 |               38.6 |          7.7 |       -0.51 |
+| I DQ (mA) | Gain (dB) | P1dB (dBm) | Output IP3 (dBm) | P DISS (W) | V GGx (V) |
+| - | - | - | - | - | - |
+| 1200 | 21.7 | 30.7 | 38.9 | 5.9 | -0.62 |
+| 1300 | 22.1 | 30.9 | 39.7 | 6.4 | -0.59 |
+| 1400 | 22.6 | 31.0 | 39.8 | 6.8 | -0.56 |
+| 1500 | 23.1 | 31.1 | 39.4 | 7.3 | -0.54 |
+| 1600 | 23.5 | 31.2 | 38.6 | 7.7 | -0.51 |
 
 Simplified bias pad connections to dedicated gain stages and dependence and independence among pads are shown in Figure 52.
 
@@ -654,10 +654,10 @@ Figure 66. 10-Pad Bare Die [CHIP]
 
 Dimensions shown in millimeters
 
-| Model 1       | Temperature Range   | Package Description    | Package Option   |
-|---------------|---------------------|------------------------|------------------|
-| ADPA7007CHIP  | -55°C to +85°C      | 10-Pad Bare Die [CHIP] | C-10-11          |
-| ADPA7007C-KIT | -55°C to +85°C      | 10-Pad Bare Die [CHIP] | C-10-11          |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADPA7007CHIP | -55°C to +85°C | 10-Pad Bare Die [CHIP] | C-10-11 |
+| ADPA7007C-KIT | -55°C to +85°C | 10-Pad Bare Die [CHIP] | C-10-11 |
 
 ## ORDERING GUIDE
 

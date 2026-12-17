@@ -3,17 +3,17 @@
 
 The MAX3892 evaluation kit (EV kit) is an assembled surface-mount demonstration board that provides easy evaluation of the MAX3892 2.7Gbps 4:1 serializer with clock synthesis and low-voltage differential signal (LVDS) inputs.
 
-| DESIGNATION                                                                     |   QTY | DESCRIPTION                                                   |
-|---------------------------------------------------------------------------------|-------|---------------------------------------------------------------|
-| C1-C8, C10, C21, C23-C31                                                        |    19 | 0.1µF ± 10%, 10V ceramic capacitors (0402)                    |
-| C9, C22                                                                         |     2 | 10µF ± 10%, 10V tantalum capacitors                           |
-| C11-C20                                                                         |    10 | Short                                                         |
-| D1, D2                                                                          |     2 | Red LEDs T1                                                   |
-| J1-J6                                                                           |     6 | SMA connectors, edge-mount, tab center EFJohnson 142-0701-851 |
-| J7, J8, J21, J26                                                                |     4 | Test points                                                   |
-| J9-J20, J22, J23                                                                |    14 | SMB connectors, PC mount EFJohnson 131-1701-201               |
-| J24, J25                                                                        |     2 | SMA connectors, PC mount EFJohnson 142-0701-201               |
-| JU1, JU2, JU3, JU11, JU12, JU17, JU21, JU25, JU29, JU33, JU37, JU41, JU45, JU56 |    14 | 1 × 3-pin headers, 0.1in centers Digi-Key S1012-36-ND         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8, C10, C21, C23-C31 | 19 | 0.1µF ± 10%, 10V ceramic capacitors (0402) |
+| C9, C22 | 2 | 10µF ± 10%, 10V tantalum capacitors |
+| C11-C20 | 10 | Short |
+| D1, D2 | 2 | Red LEDs T1 |
+| J1-J6 | 6 | SMA connectors, edge-mount, tab center EFJohnson 142-0701-851 |
+| J7, J8, J21, J26 | 4 | Test points |
+| J9-J20, J22, J23 | 14 | SMB connectors, PC mount EFJohnson 131-1701-201 |
+| J24, J25 | 2 | SMA connectors, PC mount EFJohnson 142-0701-201 |
+| JU1, JU2, JU3, JU11, JU12, JU17, JU21, JU25, JU29, JU33, JU37, JU41, JU45, JU56 | 14 | 1 × 3-pin headers, 0.1in centers Digi-Key S1012-36-ND |
 
 - ♦ 3.3V Single Supply
 - ♦ Selectable Reference Clock Frequencies: 622.08MHz, 155.52MHz, 77.76MHz, 38.88MHz 666.51MHz, 166.63MHz, 83.31MHz, 41.66MHz
@@ -22,22 +22,22 @@ The MAX3892 evaluation kit (EV kit) is an assembled surface-mount demonstration 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3892EVKIT | -40°C to +85°C | 44 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3892EVKIT | -40°C to +85°C | 44 QFN |
 
 ## Component List
 
-| DESIGNATION                                                                          |   QTY | DESCRIPTION                                           |
-|--------------------------------------------------------------------------------------|-------|-------------------------------------------------------|
-| JU1, JU2, JU4, JU8, JU13, JU17, JU21, JU25, JU29, JU33, JU37, JU41, JU45, JU53, JU56 |    15 | Shunts                                                |
-| JU4, JU8, JU9, JU10, JU13, JU53, JU54, JU55                                          |     8 | 1 × 2-pin headers, 0.1in centers Digi-Key S1012-36-ND |
-| JU11, JU12, JU17, JU21, JU25, JU29, JU33, JU37, JU41, JU45                           |    10 | 1 × 1-pin headers, 0.1in centers Digi-Key S1012-36-ND |
-| L1, L2, L3                                                                           |     0 | DO NOT INSTALL                                        |
-| R1-R6                                                                                |     0 | DO NOT INSTALL                                        |
-| R7, R8                                                                               |     2 | 768 Ω ± 1% resistors (0402)                           |
-| R10, R57                                                                             |     2 | 30k Ω ± 5% resistors (0402)                           |
-| R11, R18, R20, R21, R24, R25, R26, R28, R29, R42                                     |    10 | 2k Ω ± 1% resistors (0402)                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU4, JU8, JU13, JU17, JU21, JU25, JU29, JU33, JU37, JU41, JU45, JU53, JU56 | 15 | Shunts |
+| JU4, JU8, JU9, JU10, JU13, JU53, JU54, JU55 | 8 | 1 × 2-pin headers, 0.1in centers Digi-Key S1012-36-ND |
+| JU11, JU12, JU17, JU21, JU25, JU29, JU33, JU37, JU41, JU45 | 10 | 1 × 1-pin headers, 0.1in centers Digi-Key S1012-36-ND |
+| L1, L2, L3 | 0 | DO NOT INSTALL |
+| R1-R6 | 0 | DO NOT INSTALL |
+| R7, R8 | 2 | 768 Ω ± 1% resistors (0402) |
+| R10, R57 | 2 | 30k Ω ± 5% resistors (0402) |
+| R11, R18, R20, R21, R24, R25, R26, R28, R29, R42 | 10 | 2k Ω ± 1% resistors (0402) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -51,24 +51,24 @@ The MAX3892 evaluation kit (EV kit) is an assembled surface-mount demonstration 
 
 ## Component List (continued)
 
-| DESIGNATION                 |   QTY | DESCRIPTION                             |
-|-----------------------------|-------|-----------------------------------------|
-| R12-R17, R19, R22, R23, R27 |    10 | 0 Ω ± 1% resistors (0402)               |
-| R54, R56                    |     2 | 100 Ω ± 5% resistors (0402)             |
-| R55                         |     1 | 165 Ω ± 1% resistor (0402)              |
-| U1                          |     1 | MAX3892EGH 44-pin QFN                   |
-| U2                          |     1 | MAX4429ESA 8-pin SO                     |
-| None                        |     1 | MAX3892 evaluation circuit board, rev A |
-| None                        |     1 | MAX3892 EV kit data sheet               |
-| None                        |     1 | MAX3892 data sheet                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R12-R17, R19, R22, R23, R27 | 10 | 0 Ω ± 1% resistors (0402) |
+| R54, R56 | 2 | 100 Ω ± 5% resistors (0402) |
+| R55 | 1 | 165 Ω ± 1% resistor (0402) |
+| U1 | 1 | MAX3892EGH 44-pin QFN |
+| U2 | 1 | MAX4429ESA 8-pin SO |
+| None | 1 | MAX3892 evaluation circuit board, rev A |
+| None | 1 | MAX3892 EV kit data sheet |
+| None | 1 | MAX3892 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Murata     | 415-964-6321 | 415-964-8165 |
-| Venkel     | 800-950-8365 | 512-794-0087 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Murata | 415-964-6321 | 415-964-8165 |
+| Venkel | 800-950-8365 | 512-794-0087 |
 
 Note: Please indicate that you are using the MAX3892 when contacting these component suppliers.
 
@@ -91,29 +91,29 @@ Note: Please indicate that you are using the MAX3892 when contacting these compo
 
 ## Control Descriptions (see Quick Start first)
 
-| COMPONENT                                      | NAME             | FUNCTION                                                                                                             |
-|------------------------------------------------|------------------|----------------------------------------------------------------------------------------------------------------------|
-| J1, J2                                         | SCLKO ±          | Serial Clock Output, CML, Differential 2.5GHz/2.7GHz Clock                                                           |
-| J3, J4                                         | SDO ±            | Serial Data Output, CML, Differential 2.5Gbps/2.7Gbps Data                                                           |
-| J5, J6                                         | SLBO ±           | Serial Loopback/Data Output, CML, Data, or Clock                                                                     |
-| J7                                             | V CC             | Supply Voltage                                                                                                       |
-| J8, J26                                        | GND              | Supply Ground                                                                                                        |
-| J9                                             | RESET            | External Reset Connection, TTL Input                                                                                 |
-| J10                                            | FIFOERROR        | External FIFOERROR Connection, TTL Output                                                                            |
-| J11, J12                                       | PCLKI ±          | Parallel Clock Input, LVDS                                                                                           |
-| J13-J20                                        | PDI ±            | Parallel Data Input, LVDS                                                                                            |
-| J21                                            | CMV              | Common-Mode Voltage. Not required for DC-coupled LVDS inputs. Set to approximately 1.2V when C11-C20 are installed.  |
-| J22, J23                                       | PCLKO ±          | Parallel Clock Output, LVDS                                                                                          |
-| J24, J25                                       | RCLK ±           | Reference Clock Input, LVPECL                                                                                        |
-| JU1                                            | SLBPD            | Powers down the system loopback outputs when low. Loopback outputs are enabled when high.                            |
-| JU2                                            | SLBEN            | Loopback Enable Input. SLBEN high enables serial data. SLBEN low enables a 622MHz/666MHz clock.                      |
-| JU3                                            | RESET            | FIFO Error Reset. Pull high to unlatch FIFOERROR output, and center the FIFO in its elastic range.                   |
-| JU4                                            | FIFOERROR        | FIFO Error Indicator. Connect FIFOERROR to RESET to reset the FIFO automatically.                                    |
-| JU8, JU9, JU10                                 | MODE             | Select PCLKI Frequency 622MHz/311MHz, and Enable/Disable SCLKO. Install only one jumper or leave open. See Figure 1. |
-| JU13                                           | STATIC DATA      | Install JU13 when using the static data jumpers below.                                                               |
-| JU17, JU21, JU25, JU29, JU33, JU37, JU41, JU45 | PDI0 ± to PDI3 ± | Parallel Data Input Static Level Setup. Install PDI+ to the opposite state of PDI-.                                  |
-| JU53, JU54, JU55                               | CLKSET           | Select RCLK Frequency (622MHz, 155MHz, 77MHz, 38MHz). Install one jumper or leave open. See Figure 1.                |
-| JU56                                           | RATESET          | SONET or FEC Data Rate Select. Set high for FEC or low for SONET.                                                    |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| J1, J2 | SCLKO ± | Serial Clock Output, CML, Differential 2.5GHz/2.7GHz Clock |
+| J3, J4 | SDO ± | Serial Data Output, CML, Differential 2.5Gbps/2.7Gbps Data |
+| J5, J6 | SLBO ± | Serial Loopback/Data Output, CML, Data, or Clock |
+| J7 | V CC | Supply Voltage |
+| J8, J26 | GND | Supply Ground |
+| J9 | RESET | External Reset Connection, TTL Input |
+| J10 | FIFOERROR | External FIFOERROR Connection, TTL Output |
+| J11, J12 | PCLKI ± | Parallel Clock Input, LVDS |
+| J13-J20 | PDI ± | Parallel Data Input, LVDS |
+| J21 | CMV | Common-Mode Voltage. Not required for DC-coupled LVDS inputs. Set to approximately 1.2V when C11-C20 are installed. |
+| J22, J23 | PCLKO ± | Parallel Clock Output, LVDS |
+| J24, J25 | RCLK ± | Reference Clock Input, LVPECL |
+| JU1 | SLBPD | Powers down the system loopback outputs when low. Loopback outputs are enabled when high. |
+| JU2 | SLBEN | Loopback Enable Input. SLBEN high enables serial data. SLBEN low enables a 622MHz/666MHz clock. |
+| JU3 | RESET | FIFO Error Reset. Pull high to unlatch FIFOERROR output, and center the FIFO in its elastic range. |
+| JU4 | FIFOERROR | FIFO Error Indicator. Connect FIFOERROR to RESET to reset the FIFO automatically. |
+| JU8, JU9, JU10 | MODE | Select PCLKI Frequency 622MHz/311MHz, and Enable/Disable SCLKO. Install only one jumper or leave open. See Figure 1. |
+| JU13 | STATIC DATA | Install JU13 when using the static data jumpers below. |
+| JU17, JU21, JU25, JU29, JU33, JU37, JU41, JU45 | PDI0 ± to PDI3 ± | Parallel Data Input Static Level Setup. Install PDI+ to the opposite state of PDI-. |
+| JU53, JU54, JU55 | CLKSET | Select RCLK Frequency (622MHz, 155MHz, 77MHz, 38MHz). Install one jumper or leave open. See Figure 1. |
+| JU56 | RATESET | SONET or FEC Data Rate Select. Set high for FEC or low for SONET. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -7,13 +7,13 @@ The MAX17024 evaluation kit (EV kit) is a fully assembled and tested printed-cir
 
 The MAX17024 EV kit provides a dynamically adjustable 1.5V/1.05V output voltage from a 7V to 24V battery input range. It delivers up to 10A output current while achieving greater than 92% efficiency. Programmed by a single resistor, the EV kit operates at 300kHz switching frequency and has superior line- and load-transient response. The EV kit also allows the evaluation of other dynamically adjustable output voltages by varying the external reference input, which can be realized by changing resistors R1, R2, and R3.
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                               |
-|----------------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C2               |     2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K KEMET C0402C105K9PAC      |
-| C3                   |     1 | 1000pF ±5%, 50V, C0G ceramic capacitor (0402) Murata GRM1555C1H102J TDK C1005X7R1H102K    |
-| C4, C5               |     2 | 10µF ±20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M Taiyo Yuden TMK325BJ106MM |
-| C6, C8, C9, C13, C14 |     0 | Not installed, ceramic capacitors (0603)                                                  |
-| C7                   |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K Murata GRM188R71E104K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K KEMET C0402C105K9PAC |
+| C3 | 1 | 1000pF ±5%, 50V, C0G ceramic capacitor (0402) Murata GRM1555C1H102J TDK C1005X7R1H102K |
+| C4, C5 | 2 | 10µF ±20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M Taiyo Yuden TMK325BJ106MM |
+| C6, C8, C9, C13, C14 | 0 | Not installed, ceramic capacitors (0603) |
+| C7 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K Murata GRM188R71E104K |
 
 ## Features
 
@@ -30,65 +30,65 @@ The MAX17024 EV kit provides a dynamically adjustable 1.5V/1.05V output voltage 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17024EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| C10, C11      |     2 | 330µF, 2.5V, 6m Ω polymer capacitors (D case) Panasonic EEFSX0D331XR (6m Ω ESR, 1.9mm height) NEC/TOKIN PSGD0E337M7 (7m Ω ESR, 2.8mm height) |
-| C12           |     1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K TDK C2012X5R0J106M                                                         |
-| D1            |     1 | 30V, 2A Schottky diode (SMA case) Nihon EC21QS03L Central Semiconductor CMSH2- 40M, lead free                                                |
-| D2            |     1 | Green surface-mount LED (0805)                                                                                                               |
-| JU1           |     1 | 3-pin header                                                                                                                                 |
-| JU2           |     1 | 2-pin header                                                                                                                                 |
-| L1            |     1 | 1µH, 3.25m Ω , 16A power inductor Würth 744 355 2100                                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10, C11 | 2 | 330µF, 2.5V, 6m Ω polymer capacitors (D case) Panasonic EEFSX0D331XR (6m Ω ESR, 1.9mm height) NEC/TOKIN PSGD0E337M7 (7m Ω ESR, 2.8mm height) |
+| C12 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K TDK C2012X5R0J106M |
+| D1 | 1 | 30V, 2A Schottky diode (SMA case) Nihon EC21QS03L Central Semiconductor CMSH2- 40M, lead free |
+| D2 | 1 | Green surface-mount LED (0805) |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| L1 | 1 | 1µH, 3.25m Ω , 16A power inductor Würth 744 355 2100 |
 
 ## MAX17024 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                         |
-|---------------|-------|-----------------------------------------------------------------------------------------------------|
-| N1            |     1 | 30V, 27A, 9m Ω n-channel MOSFET (SOP Advance) Toshiba TPCA8023-H Fairchild FDMS8690                 |
-| N2            |     1 | 30V, 21A, 3.1m Ω n-channel MOSFET (SOP Advance) Toshiba TPCA8019-H Fairchild FDS8670                |
-| N3            |     1 | n-channel logic-level MOSFET (SOT23) Fairchild 2N7002 (Top Mark: 702) Zetex ZVN3306F (Top Mark: MC) |
-| R1            |     1 | 49.9k Ω ±1% resistor (0603)                                                                         |
-| R2            |     1 | 54.9k Ω ±1% resistor (0603)                                                                         |
-| R3            |     1 | 97.6k Ω ±1% resistor (0603)                                                                         |
-| R4            |     1 | 1k Ω ±5% resistor (0603)                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1 | 1 | 30V, 27A, 9m Ω n-channel MOSFET (SOP Advance) Toshiba TPCA8023-H Fairchild FDMS8690 |
+| N2 | 1 | 30V, 21A, 3.1m Ω n-channel MOSFET (SOP Advance) Toshiba TPCA8019-H Fairchild FDS8670 |
+| N3 | 1 | n-channel logic-level MOSFET (SOT23) Fairchild 2N7002 (Top Mark: 702) Zetex ZVN3306F (Top Mark: MC) |
+| R1 | 1 | 49.9k Ω ±1% resistor (0603) |
+| R2 | 1 | 54.9k Ω ±1% resistor (0603) |
+| R3 | 1 | 97.6k Ω ±1% resistor (0603) |
+| R4 | 1 | 1k Ω ±5% resistor (0603) |
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                        |
-|------------------------|-------|------------------------------------------------------------------------------------|
-| R5, R9                 |     2 | 0 Ω resistors (0603)                                                               |
-| R6                     |     1 | 200k Ω ±1% resistor (0603)                                                         |
-| R7, R8, R10            |     0 | Not installed, resistors (0603) R7 is shorted by PCB trace; R8 and R10 are open    |
-| R11                    |     1 | 0.002 Ω ±1%,1Wsense resistor (2512) Panasonic ERJM1WTF2M0U IRC LRF2512LF-01-R002-J |
-| R12                    |     1 | 100k Ω ±5% resistor (0603), use lead-free onl y                                    |
-| U1                     |     1 | MAX17024ETD+ (14-pin TDFN)                                                         |
-| EN, GATE, PGOOD, REFIN |     4 | Test points                                                                        |
-| -                      |     2 | Shunts                                                                             |
-| -                      |     1 | PCB: MAX17024 Evaluation Kit+                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5, R9 | 2 | 0 Ω resistors (0603) |
+| R6 | 1 | 200k Ω ±1% resistor (0603) |
+| R7, R8, R10 | 0 | Not installed, resistors (0603) R7 is shorted by PCB trace; R8 and R10 are open |
+| R11 | 1 | 0.002 Ω ±1%,1Wsense resistor (2512) Panasonic ERJM1WTF2M0U IRC LRF2512LF-01-R002-J |
+| R12 | 1 | 100k Ω ±5% resistor (0603), use lead-free onl y |
+| U1 | 1 | MAX17024ETD+ (14-pin TDFN) |
+| EN, GATE, PGOOD, REFIN | 4 | Test points |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX17024 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE               |
-|---------------------------------------------|--------------|-----------------------|
-| Central Semiconductor Corp.                 | 516-435-1110 | www.centralsemi.com   |
-| Fairchild Semiconductor                     | 408-822-2000 | www.fairchildsemi.com |
-| IRC/TT Electronics                          | 361-992-7900 | www.irctt.com         |
-| KEMET Corp.                                 | 864-963-6300 | www.kemet.com         |
-| Murata Mfg. Co., Ltd.                       | 770-436-1300 | www.murata.com        |
-| NEC TOKIN Corp.                             | 408-432-8020 | www.nec-tokin.com     |
-| Nihon Inter Electronics Corp.               | 661-867-2555 | www.niec.co.jp        |
-| Panasonic Corp.                             | 714-373-7366 | www.panasonic.com     |
-| Taiyo Yuden                                 | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.                                   | 847-390-4373 | www.component.tdk.com |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec  |
-| Würth Electronik GmbH & Co. KG              | 201-785-8800 | www.we-online.com     |
-| Zetex                                       | 631-360-2222 | www.zetex.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 516-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 408-822-2000 | www.fairchildsemi.com |
+| IRC/TT Electronics | 361-992-7900 | www.irctt.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| NEC TOKIN Corp. | 408-432-8020 | www.nec-tokin.com |
+| Nihon Inter Electronics Corp. | 661-867-2555 | www.niec.co.jp |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-390-4373 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
+| Zetex | 631-360-2222 | www.zetex.com |
 
 Note:
 
@@ -112,20 +112,20 @@ Before beginning, the following equipment is needed:
 - Digital multimeter (DMM)
 - 100MHz dual-trace oscilloscope
 
-| JUMPER POSITION   | EN PIN                                                                  | MAX17024 OUTPUT                                              |
-|-------------------|-------------------------------------------------------------------------|--------------------------------------------------------------|
-| 1-2*              | Connected to VDD.                                                       | MAX17024 enabled, V OUT = 1.5V/1.05V.                        |
-| 2-3               | Connected to GND.                                                       | Shutdown mode, V OUT = 0V.                                   |
-| Not installed     | EN must be driven by an external signal connected to the EN test point. | MAX17024 operation depends on the external EN signal levels. |
+| JUMPER POSITION | EN PIN | MAX17024 OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VDD. | MAX17024 enabled, V OUT = 1.5V/1.05V. |
+| 2-3 | Connected to GND. | Shutdown mode, V OUT = 0V. |
+| Not installed | EN must be driven by an external signal connected to the EN test point. | MAX17024 operation depends on the external EN signal levels. |
 
 *Default position.
 
 ## Table2. Jumper JU2 Functions
 
-| JUMPER POSITION   | EXTERNAL GATE    | MAX17024 OUTPUT                                                                                                                 |
-|-------------------|------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| Installed         | Connected to VDD | A logic-high on gate turns on the external MOSFET, effectively shorting R3. V OUT = 1.05V through resistor- dividers R1 and R2. |
-| Not installed*    | Pulled to ground | A logic-low on gate turns off the external MOSFET. V OUT = 1.5V through resistor-dividers R1 and (R2 + R3).                     |
+| JUMPER POSITION | EXTERNAL GATE | MAX17024 OUTPUT |
+| - | - | - |
+| Installed | Connected to VDD | A logic-high on gate turns on the external MOSFET, effectively shorting R3. V OUT = 1.05V through resistor- dividers R1 and R2. |
+| Not installed* | Pulled to ground | A logic-low on gate turns off the external MOSFET. V OUT = 1.5V through resistor-dividers R1 and (R2 + R3). |
 
 *Default position.
 

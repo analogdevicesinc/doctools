@@ -9,16 +9,16 @@ The video input and output signals on the EV kit can be AC- or DC-coupled. The M
 
 The MAX11506 EV kit can also evaluate the MAX11507 after IC replacement (U1). The EV kit is shipped with a MAX11506 IC installed.
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                                               |
-|------------------------------|-------|-------------------------------------------------------------------------------------------|
-| C1                           |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG |
-| C2-C8, C15-C20               |    13 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K    |
-| C9-C14                       |     6 | 220µF ±20%, 6.3V aluminum electrolytic capacitors (6.3mm x 6mm) SANYO 6CE220BS            |
-| JU1-JU19                     |    19 | 2-pin headers                                                                             |
-| R1-R12                       |    12 | 75 Ω ±1% resistors (0603)                                                                 |
-| R13, R14, R15, R19, R20, R21 |     6 | 820k Ω ±5% resistors (0603)                                                               |
-| R16, R17, R18, R22, R23, R24 |     6 | 120k Ω ±5% resistors (0603)                                                               |
-| R25                          |     1 | 100k Ω ±5% resistors (0603)                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG |
+| C2-C8, C15-C20 | 13 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
+| C9-C14 | 6 | 220µF ±20%, 6.3V aluminum electrolytic capacitors (6.3mm x 6mm) SANYO 6CE220BS |
+| JU1-JU19 | 19 | 2-pin headers |
+| R1-R12 | 12 | 75 Ω ±1% resistors (0603) |
+| R13, R14, R15, R19, R20, R21 | 6 | 820k Ω ±5% resistors (0603) |
+| R16, R17, R18, R22, R23, R24 | 6 | 120k Ω ±5% resistors (0603) |
+| R25 | 1 | 100k Ω ±5% resistors (0603) |
 
 ## Features
 
@@ -34,19 +34,19 @@ The MAX11506 EV kit can also evaluate the MAX11507 after IC replacement (U1). Th
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11506EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                                                                                            |   QTY | DESCRIPTION                                                     |
-|------------------------------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------|
-| SD_IN1, SD_IN2, SD_IN3, SD/HD_IN1, SD/HD_IN2, SD/HD_IN3, SD_OUT1, SD_OUT2, SD_OUT3, SD/HD_OUT1, SD/HD_OUT2, SD/HD_OUT3 |    12 | 75 Ω BNC PCB vertical-mount connectors                          |
-| TP1-TP12                                                                                                               |    12 | Test points                                                     |
-| U1                                                                                                                     |     1 | Six-channel SDTV/HDTV video filter (16 QSOP) Maxim MAX11506CEE+ |
-| -                                                                                                                      |    19 | Shunts                                                          |
-| -                                                                                                                      |     1 | PCB: MAX11506 Evaluation Kit+                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SD_IN1, SD_IN2, SD_IN3, SD/HD_IN1, SD/HD_IN2, SD/HD_IN3, SD_OUT1, SD_OUT2, SD_OUT3, SD/HD_OUT1, SD/HD_OUT2, SD/HD_OUT3 | 12 | 75 Ω BNC PCB vertical-mount connectors |
+| TP1-TP12 | 12 | Test points |
+| U1 | 1 | Six-channel SDTV/HDTV video filter (16 QSOP) Maxim MAX11506CEE+ |
+| - | 19 | Shunts |
+| - | 1 | PCB: MAX11506 Evaluation Kit+ |
 
 1
 
@@ -54,12 +54,12 @@ The MAX11506 EV kit can also evaluate the MAX11507 after IC replacement (U1). Th
 
 ## Component Suppliers
 
-| SUPPLER                                | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX11506 or MAX11507 when contacting these component suppliers.
 
@@ -106,10 +106,10 @@ The MAX11506 EV kit provides three fixed 5th-order 9MHz and three selectable 6th
 
 ## Table 1. JU1 Jumper Selection (FSEL)
 
-| SHUNT POSITION   | FSEL PIN         | OUTPUT FILTER BANDWIDTH (MHz)   |
-|------------------|------------------|---------------------------------|
-| Installed*       | Connected to VCC | 33 (HD output)                  |
-| Not installed    | Connected to GND | 9 (SD output)                   |
+| SHUNT POSITION | FSEL PIN | OUTPUT FILTER BANDWIDTH (MHz) |
+| - | - | - |
+| Installed* | Connected to VCC | 33 (HD output) |
+| Not installed | Connected to GND | 9 (SD output) |
 
 ## Input Coupling
 
@@ -125,10 +125,10 @@ The MAX11506 EV kit provides an option to configure the MAX11506 inputs to AC- o
 
 Table 2. Jumpers JU2-JU7 Settings
 
-| SHUNT POSITION   | MAX11506 INPUT   |
-|------------------|------------------|
-| Installed        | DC-coupled       |
-| Not installed*   | AC-coupled       |
+| SHUNT POSITION | MAX11506 INPUT |
+| - | - |
+| Installed | DC-coupled |
+| Not installed* | AC-coupled |
 
 ## DC Bias for YPbPr Signals
 
@@ -136,10 +136,10 @@ When configuring the EV kit video inputs for AC-coupled operation, the correct D
 
 ## Table 4. Input Clamp Operation (JU14-JU19)
 
-| SHUNT POSITION   | EV KIT FUNCTION                              |
-|------------------|----------------------------------------------|
-| Installed        | DC bias enabled: Use for Pb, Pr signals      |
-| Not installed*   | DC bias disabled: Use for R, G, B, Y signals |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Installed | DC bias enabled: Use for Pb, Pr signals |
+| Not installed* | DC bias disabled: Use for R, G, B, Y signals |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -149,10 +149,10 @@ The MAX11506 EV kit provides an option to configure the MAX11506 outputs to AC- 
 
 Table 3. Jumpers JU8-JU13 Settings
 
-| SHUNT POSITION   | MAX11506 OUTPUT   |
-|------------------|-------------------|
-| Installed        | DC-coupled        |
-| Not installed*   | AC-coupled        |
+| SHUNT POSITION | MAX11506 OUTPUT |
+| - | - |
+| Installed | DC-coupled |
+| Not installed* | AC-coupled |
 
 <!-- image -->
 

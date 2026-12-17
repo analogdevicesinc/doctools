@@ -29,36 +29,36 @@ Jumpers JU1-JU4 allow the SEL1-SEL4 pins to be attached to VCC or GND. These pin
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX3640EVKIT | 0 ° C to +85 ° C | 48 TQFP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3640EVKIT | 0 ° C to +85 ° C | 48 TQFP |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| Murata     | 814-237-1431 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Murata | 814-237-1431 | 814-238-0490 |
 
 Note: Please indicate that you are using the MAX3640 when contacting these component suppliers.
 
 ## Component List
 
-| DESIGNATION              | QTY   | DESCRIPTION                                         |
-|--------------------------|-------|-----------------------------------------------------|
-| C1 - C20                 | 20    | 0.01 µ F ± 10%, 16V min X7R type ceramic capacitors |
-| C21, C22                 | 2     | 10 µ F ± 10%, 16V min tantalum capacitors           |
-| J1-J4, J9-J24            | -     | Not installed                                       |
-| J5 - J8, J25 - J32       | 12    | SMA connectors, PC mount Digi-Key J500-ND           |
-| J33, J34                 | 2     | Test points Digi-Key 5000K-ND                       |
-| JU1 - JU4, JU6, JU7, JU8 | 7     | 1 × 3 headers (0.1in centers) Digi-Key S1012-36-ND  |
-| R1 - R8                  | 8     | 100 Ω ± 1% resistors (0603)                         |
-| R9 - R15                 | 7     | 1k Ω± 5% resistors (0603)                           |
-| U1                       | 1     | MAX3640UCM (48-pin TQFP)                            |
-| None                     | 1     | MAX3640 data sheet                                  |
-| None                     | 1     | MAX3640 EV kit data sheet                           |
-| None                     | 1     | MAX3640 PC board (Rev B)                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 - C20 | 20 | 0.01 µ F ± 10%, 16V min X7R type ceramic capacitors |
+| C21, C22 | 2 | 10 µ F ± 10%, 16V min tantalum capacitors |
+| J1-J4, J9-J24 | - | Not installed |
+| J5 - J8, J25 - J32 | 12 | SMA connectors, PC mount Digi-Key J500-ND |
+| J33, J34 | 2 | Test points Digi-Key 5000K-ND |
+| JU1 - JU4, JU6, JU7, JU8 | 7 | 1 × 3 headers (0.1in centers) Digi-Key S1012-36-ND |
+| R1 - R8 | 8 | 100 Ω ± 1% resistors (0603) |
+| R9 - R15 | 7 | 1k Ω± 5% resistors (0603) |
+| U1 | 1 | MAX3640UCM (48-pin TQFP) |
+| None | 1 | MAX3640 data sheet |
+| None | 1 | MAX3640 EV kit data sheet |
+| None | 1 | MAX3640 PC board (Rev B) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

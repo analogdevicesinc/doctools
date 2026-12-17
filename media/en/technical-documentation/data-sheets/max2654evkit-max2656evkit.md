@@ -11,24 +11,24 @@ The MAX2654/MAX2655/MAX2656 EV kits are fully assembled with the MAX2654/MAX2655
 
 ## Component List MAX2654
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 6pF ±0.5pF ceramic capacitor (0402), MurataGRM36COG060D050A     |
-| C2            |     1 | 1.6pF ±0.1pF ceramic capacitor (0402), MurataGRM36COG1R6B050A   |
-| C3, C8        |     2 | 100pF ±5% ceramic capacitors (0603),MurataGRM36COG101J050       |
-| C4            |     1 | 22pF ±5% ceramic capacitor (0603),MurataGRM36COG220J050         |
-| C5            |     1 | 4.7µF tantalum capacitor 'C' case AVX TAJC475K020               |
-| C6            |     1 | Not installed                                                   |
-| R4            |     1 | 0 Ω resistor (0603)                                             |
-| R5            |     1 | 10k Ω ±1% resistor (0402)                                       |
-| L1            |     1 | 5.6nH inductor Murata LQW1608A5N6C00T1                          |
-| L2            |     1 | 0nH inductor (0402)                                             |
-| U1            |     1 | MAX2654EXT 6-pin SC70                                           |
-| RFIN, RFOUT   |     2 | SMA connectors (edge mount) tab contact, EFJohnson 142-0701-851 |
-| VCC, GND      |     2 | Test points, Digi-Key 5000K-ND                                  |
-| JU1           |     1 | 1 ✕ 3 header (0.1in centers) Digi-Key S1012-36-ND               |
-| JU1           |     1 | Shunt, Digi-Key S9000-ND                                        |
-| -             |     1 | MAX2654 EV kit circuit board, rev A                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 6pF ±0.5pF ceramic capacitor (0402), MurataGRM36COG060D050A |
+| C2 | 1 | 1.6pF ±0.1pF ceramic capacitor (0402), MurataGRM36COG1R6B050A |
+| C3, C8 | 2 | 100pF ±5% ceramic capacitors (0603),MurataGRM36COG101J050 |
+| C4 | 1 | 22pF ±5% ceramic capacitor (0603),MurataGRM36COG220J050 |
+| C5 | 1 | 4.7µF tantalum capacitor 'C' case AVX TAJC475K020 |
+| C6 | 1 | Not installed |
+| R4 | 1 | 0 Ω resistor (0603) |
+| R5 | 1 | 10k Ω ±1% resistor (0402) |
+| L1 | 1 | 5.6nH inductor Murata LQW1608A5N6C00T1 |
+| L2 | 1 | 0nH inductor (0402) |
+| U1 | 1 | MAX2654EXT 6-pin SC70 |
+| RFIN, RFOUT | 2 | SMA connectors (edge mount) tab contact, EFJohnson 142-0701-851 |
+| VCC, GND | 2 | Test points, Digi-Key 5000K-ND |
+| JU1 | 1 | 1 ✕ 3 header (0.1in centers) Digi-Key S1012-36-ND |
+| JU1 | 1 | Shunt, Digi-Key S9000-ND |
+| - | 1 | MAX2654 EV kit circuit board, rev A |
 
 ## Features
 
@@ -40,29 +40,29 @@ The MAX2654/MAX2655/MAX2656 EV kits are fully assembled with the MAX2654/MAX2655
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE             | ICPACKAGE   |
-|---------------|-------------------------|-------------|
-| MAX2654 EVKIT | -40°C to +85°C 6 SC70-6 |             |
-| MAX2655 EVKIT | -40°C to +85°C          | 6 SC70-6    |
-| MAX2656 EVKIT | -40°C to +85°C          | 6 SC70-6    |
+| PART | TEMP. RANGE | ICPACKAGE |
+| - | - | - |
+| MAX2654 EVKIT | -40°C to +85°C 6 SC70-6 |  |
+| MAX2655 EVKIT | -40°C to +85°C | 6 SC70-6 |
+| MAX2656 EVKIT | -40°C to +85°C | 6 SC70-6 |
 
 ## Component List MAX2655
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| C1            |     1 | 1800pF ±10% ceramic capacitor (0402), MurataGRM36X7R182K050A  |
-| C2            |     1 | 1.5pF ±0.1pF ceramic capacitor (0603), MurataGRM39COG1R5B050A |
-| C3, C8        |     2 | 100pF ±5% ceramic capacitors (0402), MurataGRM36COG101J050A   |
-| C4            |     1 | 12pF ±5% ceramic capacitor (0603) MurataGRM39COG120J050A      |
-| C5            |     1 | 4.7µF tantalum capacitor 'C' case AVX TAJC475K025             |
-| C6            |     1 | Not installed                                                 |
-| C7            |     1 | 27pF ±5% ceramic capacitor (0402) MurataGRM36COG270J050A      |
-| R1            |     1 | 698 Ω ±1% resistor (0603)                                     |
-| R2            |     1 | 511 Ω ±1% resistor (0603)                                     |
-| R3            |     1 | 357 Ω ±1% resistor (0603)                                     |
-| R4            |     1 | 0 Ω resistor (0603)                                           |
-| R5            |     1 | 10k Ω ±1% resistor (0402)                                     |
-| L1            |     1 | 5.6nH inductor Murata LQW1608A5N6C00T1                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1800pF ±10% ceramic capacitor (0402), MurataGRM36X7R182K050A |
+| C2 | 1 | 1.5pF ±0.1pF ceramic capacitor (0603), MurataGRM39COG1R5B050A |
+| C3, C8 | 2 | 100pF ±5% ceramic capacitors (0402), MurataGRM36COG101J050A |
+| C4 | 1 | 12pF ±5% ceramic capacitor (0603) MurataGRM39COG120J050A |
+| C5 | 1 | 4.7µF tantalum capacitor 'C' case AVX TAJC475K025 |
+| C6 | 1 | Not installed |
+| C7 | 1 | 27pF ±5% ceramic capacitor (0402) MurataGRM36COG270J050A |
+| R1 | 1 | 698 Ω ±1% resistor (0603) |
+| R2 | 1 | 511 Ω ±1% resistor (0603) |
+| R3 | 1 | 357 Ω ±1% resistor (0603) |
+| R4 | 1 | 0 Ω resistor (0603) |
+| R5 | 1 | 10k Ω ±1% resistor (0402) |
+| L1 | 1 | 5.6nH inductor Murata LQW1608A5N6C00T1 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -76,47 +76,47 @@ For price, delivery, and to place orders, please contact Maxim Distribution at 1
 
 ## (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                     |
-|--------------------|-------|-----------------------------------------------------------------|
-| L2                 |     1 | 0nH inductor (0402)                                             |
-| L3                 |     1 | 3.3nH inductor Toko LL1005-FH3N3J                               |
-| U1                 |     1 | MAX2655EXT, 6-pin SC70                                          |
-| RFIN, RFOUT        |     2 | SMA connectors (edge mount) tab contact, EFJohnson 142-0701-851 |
-| VCC, GND           |     2 | Test points, Digi-Key 5000K-ND                                  |
-| JU1                |     1 | 1 ✕ 3 header (0.1in centers) Digi-Key S1012-36-ND               |
-| JU2, JU3, JU4      |     3 | 1 ✕ 2 header (0.1in centers) Digi-Key S1012-36-ND               |
-| JU1, JU2, JU3, JU4 |     4 | Shunts Digi-Key S9000-ND                                        |
-| -                  |     1 | MAX2655 EV kit circuit board, rev B                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L2 | 1 | 0nH inductor (0402) |
+| L3 | 1 | 3.3nH inductor Toko LL1005-FH3N3J |
+| U1 | 1 | MAX2655EXT, 6-pin SC70 |
+| RFIN, RFOUT | 2 | SMA connectors (edge mount) tab contact, EFJohnson 142-0701-851 |
+| VCC, GND | 2 | Test points, Digi-Key 5000K-ND |
+| JU1 | 1 | 1 ✕ 3 header (0.1in centers) Digi-Key S1012-36-ND |
+| JU2, JU3, JU4 | 3 | 1 ✕ 2 header (0.1in centers) Digi-Key S1012-36-ND |
+| JU1, JU2, JU3, JU4 | 4 | Shunts Digi-Key S9000-ND |
+| - | 1 | MAX2655 EV kit circuit board, rev B |
 
 ## Component List MAX2656
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| C1            |     1 | 1800pF ±10% ceramic capacitor (0402), Murata GRM36X7R182K050 |
-| C2            |     1 | 1.2pF ±0.1pF ceramic capacitor (0402)                        |
-| C3, C7, C8    |     3 | 100pF ±5% ceramic capacitors (0402), MurataGRM36COG101J050   |
-| C4            |     1 | 680pF ±10% ceramic capacitor (0603), Murata GRM39X7R681K050  |
-| C5            |     1 | 4.7µF tantalum capacitor 'C' case AVX TAJC475K025            |
-| C6            |     1 | Not installed                                                |
-| R1            |     1 | 715 Ω ±1% resistor (0603)                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1800pF ±10% ceramic capacitor (0402), Murata GRM36X7R182K050 |
+| C2 | 1 | 1.2pF ±0.1pF ceramic capacitor (0402) |
+| C3, C7, C8 | 3 | 100pF ±5% ceramic capacitors (0402), MurataGRM36COG101J050 |
+| C4 | 1 | 680pF ±10% ceramic capacitor (0603), Murata GRM39X7R681K050 |
+| C5 | 1 | 4.7µF tantalum capacitor 'C' case AVX TAJC475K025 |
+| C6 | 1 | Not installed |
+| R1 | 1 | 715 Ω ±1% resistor (0603) |
 
 ## Component List MAX2656 (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                   |
-|--------------------|-------|---------------------------------------------------------------|
-| R2                 |     1 | 511 Ω ±1% resistor (0603)                                     |
-| R3                 |     1 | 392 Ω ±1% resistor (0603)                                     |
-| R4                 |     1 | 0 Ω resistor (0603)                                           |
-| R5                 |     1 | 12k Ω ±1% resistor (0402)                                     |
-| L1                 |     1 | 4.7nH inductor Murata LQW1608A4N7C00T1                        |
-| L2                 |     1 | 0nH inductor (0402)                                           |
-| U1                 |     1 | MAX2656EXT, 6-pin SC70                                        |
-| RFIN, RFOUT        |     2 | SMA connectors (edge mount) tab contact, Johnson 142-0701-851 |
-| VCC, GND           |     2 | Test points, Digi-Key 5000K-ND                                |
-| JU1                |     1 | 1 ✕ 3 header (0.1in centers) Digi-Key S1012-36-ND             |
-| JU2, JU3, JU4      |     3 | 1 ✕ 2 headers (0.1in centers) Digi-Key S1012-36-ND            |
-| JU1, JU2, JU3, JU4 |     4 | Shunts Digi-Key S9000-ND                                      |
-| -                  |     1 | MAX2655/MAX2656 EV kit circuit board, rev A                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 511 Ω ±1% resistor (0603) |
+| R3 | 1 | 392 Ω ±1% resistor (0603) |
+| R4 | 1 | 0 Ω resistor (0603) |
+| R5 | 1 | 12k Ω ±1% resistor (0402) |
+| L1 | 1 | 4.7nH inductor Murata LQW1608A4N7C00T1 |
+| L2 | 1 | 0nH inductor (0402) |
+| U1 | 1 | MAX2656EXT, 6-pin SC70 |
+| RFIN, RFOUT | 2 | SMA connectors (edge mount) tab contact, Johnson 142-0701-851 |
+| VCC, GND | 2 | Test points, Digi-Key 5000K-ND |
+| JU1 | 1 | 1 ✕ 3 header (0.1in centers) Digi-Key S1012-36-ND |
+| JU2, JU3, JU4 | 3 | 1 ✕ 2 headers (0.1in centers) Digi-Key S1012-36-ND |
+| JU1, JU2, JU3, JU4 | 4 | Shunts Digi-Key S9000-ND |
+| - | 1 | MAX2655/MAX2656 EV kit circuit board, rev A |
 
 ## MAX2654/MAX2655/MAX2656 Evaluation Kits
 
@@ -158,11 +158,11 @@ Good PC board layout is an essential part of an RF circuit's  design.  The  EV  
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          | WEB                |
-|--------------------|--------------|--------------|--------------------|
-| Coilcraft          | 847-639-6400 | 847-639-1469 | www. coilcraft.com |
-| Murata Electronics | 800-831-9172 | 814-238-0490 | www. murata.com    |
-| Taiyo Yuden        | 800-348-2496 | 408-434-0375 | www. t-yuden.com   |
+| SUPPLIER | PHONE | FAX | WEB |
+| - | - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www. coilcraft.com |
+| Murata Electronics | 800-831-9172 | 814-238-0490 | www. murata.com |
+| Taiyo Yuden | 800-348-2496 | 408-434-0375 | www. t-yuden.com |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

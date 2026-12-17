@@ -147,47 +147,47 @@ Figure 6. MAX14001PMB PCB Layout-Silkscreen Bottom
 
 ## MAX14001PMB Bill of Materials
 
-|   ITEM | REF_DES                      | DNI/DNP   |   QTY | MFG PART #                                                | MANUFACTURER                                    | VALUE              | DESCRIPTION                                                                                                  |
-|--------|------------------------------|-----------|-------|-----------------------------------------------------------|-------------------------------------------------|--------------------|--------------------------------------------------------------------------------------------------------------|
-|      1 | C10                          | -         |     1 | TMK105BJ682KVH                                            | TAIYO YUDEN                                     | 6800PF             | CAPACITOR; SMT (0402); CERAMIC CHIP; 6800PF; 25V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R; AUTO             |
-|      2 | C11, C13, C53                | -         |     3 | CGA2B3X7R1V104K050BB                                      | TDK                                             | 0.1UF              | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 35V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO             |
-|      3 | C12, C52                     | -         |     2 | C1005X7R1C103K050BA                                       | TDK                                             | 0.01UF             | CAPACITOR; SMT (0402); CERAMIC; 0.01UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                       |
-|      4 | C14, C15, C17, C54, C55, C57 | -         |     6 | GRM1555C1E102JA01D; C1005C0G1E102J050BA                   | MURATA; TDK                                     | 1000PF             | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                   |
-|      5 | C18, C58                     | -         |     2 | CL21B106KOQNNN                                            | SAMSUNG ELECTRONICS                             | 10UF               | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                    |
-|      6 | C50                          | -         |     1 | C0805C474K3RAC; GRM21BR71E474KA01; C2012X7R1E474K         | KEMET; MURATA; TDK                              | 0.47UF             | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.47UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                 |
-|      7 | C51                          | -         |     1 | GRM155R71E104KE14                                         | MURATA                                          | 0.1UF              | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
-|      8 | C56                          | -         |     1 | C0402X7R500822KNP                                         | VENKEL LTD.                                     | 8200PF             | CAPACITOR; SMT; 0402; CERAMIC; 8200pF; 50V; 10%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX.               |
-|      9 | F1                           | -         |     1 | 0685F8000                                                 | BEL FUSE                                        | 8A                 | FUSE; SMT (1206); FAST ACTING; IC=8A; VC=125V                                                                |
-|     10 | LED1                         | -         |     1 | SML-P12PT                                                 | ROHM                                            | SML- P12PT         | DIODE; LED; SML-P1 SERIES; ULTRA COMPACT HIGH BRIGHTNESS LED; GREEN; SMT (0402); VF=2.2V; IF=0.02A           |
-|     11 | R1                           | -         |     1 | CRCW02011K00FK                                            | VISHAY DALE                                     | 1K                 | RESISTOR; 0201; 1K OHM; 1%; 100PPM; 0.05W; THICK FILM                                                        |
-|     12 | R12                          | -         |     1 | ERJ-1GNF2492C                                             | PANASONIC                                       | 24.9K              | RESISTOR; 0201; 24.9K OHM; 1%; 200PPM; 0.05W; THICK FILM                                                     |
-|     13 | R13, R14                     | -         |     2 | CRCW080522K0FK                                            | VISHAY DALE                                     | 22K                | RESISTOR; 0805; 22K OHM; 1%; 100PPM; 0.125W; THICK FILM                                                      |
-|     14 | R15, R55                     | -         |     2 | ERJ-1GNF1203                                              | PANASONIC                                       | 120K               | RESISTOR; 0201; 120K OHM; 1%; 200PPM; 0.05W; THICK FILM                                                      |
-|     15 | R17, R57                     | -         |     2 | MCR006YRTF4701                                            | ROHM SEMICONDUCTOR                              | 4.7K               | RESISTOR; 0201; 4.7K OHM; 1%; 250PPM; 0.05W; THICK FILM                                                      |
-|     16 | R21-R26                      | -         |     6 | ERJ-2RKF1004                                              | PANASONIC                                       | 1M                 | RESISTOR; 0402;1M OHM;1%; 100PPM; 0.10W; THICK FILM                                                          |
-|     17 | R50                          | -         |     1 | PMR18EZPFU10L0                                            | ROHM SEMICONDUCTOR                              | 0.01               | RESISTOR; 1206; 0.01 OHM; 1%; 100PPM; 1W; METAL FILM                                                         |
-|     18 | R51, R58, R59                | -         |     3 | CRCW08050000ZS; ERJ-6GEY0R00V; RC2012J000; RMCF0805ZT0R00 | VISHAY DALE/PANASONIC/STACKPOLE ELECTRONICS INC | 0                  | RESISTOR; 0805; 0 OHM; JUMPER; 0.125W; THICK FILM                                                            |
-|     19 | R52                          | -         |     1 | ERJ-1GEF3902C                                             | PANASONIC                                       | 39K                | RESISTOR; 0201; 39K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE                                     |
-|     20 | R53, R54                     | -         |     2 | CRCW08051M00FK; RC0805FR-071ML                            | VISHAY DALE/YAGEO PHICOMP                       | 1M                 | RESISTOR; 0805; 1M; 1%; 100PPM; 0.125W; THICK FILM                                                           |
-|     21 | R56                          | -         |     1 | ERJ-1GEF5601C                                             | PANASONIC                                       | 5.6K               | RESISTOR; 0201; 5.6K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE                                    |
-|     22 | R60, R61                     | -         |     2 | ERJ-1GEF2202C                                             | PANASONIC                                       | 22K                | RESISTOR; 0201; 22K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE                                     |
-|     23 | R62                          | -         |     1 | ERJ-1GEF2203C                                             | PANASONIC                                       | 220K               | RESISTOR; 0201; 220K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE                                    |
-|     24 | U11, U51                     | -         |     2 | MAX14001                                                  | MAXIM                                           | MAX1400 1          | EVKIT PART - IC; MAX14001; PACKAGE OUTLINE DEVICE: 21-0056; PACKAGE CODE AS20-6                              |
-|     25 | U12, U52                     | -         |     2 | MAX6006AEUR+                                              | MAXIM                                           | MAX6006 AEUR+      | IC; VREF; 1UA SOT23 PRECISION SHUNT VOLTAGE REFERENCE; SOT23                                                 |
-|     26 | U53                          | -         |     1 | MAX44265EWT+                                              | MAXIM                                           | MAX4426 5EWT+      | IC; OPAMP; RAIL-TO-RAIL; 200KHZ OP AMP WITH SHUTDOWN; WLP6 0.9X1.3                                           |
-|     27 | X1                           | -         |     1 | TSW-106-08-S-D-RA                                         | SAMTEC                                          | TSW-106- 08-S-D-RA | CONNECTOR; THROUGH HOLE; POST TERMINAL STRIP ASSEMBLY; RIGHT ANGLE; 12PINS;                                  |
-|     28 | X2                           | -         |     1 | 1727036                                                   | PHOENIX CONTACT                                 | 1727036            | CONNECTOR; FEMALE; THROUGH HOLE; GREEN PCB TERMINAL BLOCK; STRAIGHT; 4PINS                                   |
-|     29 | PCB                          | -         |     1 | MAX14001_DEMO_A                                           | MAXIM                                           | PCB                | PCB:MAX14001_DEMO_A                                                                                          |
-|     30 | J1                           | DNP       |     0 | CRCW08050000Z0EAHP                                        | VISHAY DRALORIC                                 | 0                  | RESISTOR; 0805; 0 OHM; 0%; JUMPER; 0.5W; THICK FILM                                                          |
-|     31 | J2                           | DNP       |     0 | CRCW06030000ZS; MCR03EZPJ000; ERJ- 3GEY0R00               | VISHAY DALE/ROHM/PANASONIC                      | 0                  | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                         |
-|     32 | R27                          | DNP       |     0 | ERJ-2RKF6803X                                             | PANASONIC                                       | 680K               | RESISTOR, 0402, 680K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                    |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C10 | - | 1 | TMK105BJ682KVH | TAIYO YUDEN | 6800PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 6800PF; 25V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R; AUTO |
+| 2 | C11, C13, C53 | - | 3 | CGA2B3X7R1V104K050BB | TDK | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 35V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |
+| 3 | C12, C52 | - | 2 | C1005X7R1C103K050BA | TDK | 0.01UF | CAPACITOR; SMT (0402); CERAMIC; 0.01UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 4 | C14, C15, C17, C54, C55, C57 | - | 6 | GRM1555C1E102JA01D; C1005C0G1E102J050BA | MURATA; TDK | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 5 | C18, C58 | - | 2 | CL21B106KOQNNN | SAMSUNG ELECTRONICS | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 6 | C50 | - | 1 | C0805C474K3RAC; GRM21BR71E474KA01; C2012X7R1E474K | KEMET; MURATA; TDK | 0.47UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.47UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |
+| 7 | C51 | - | 1 | GRM155R71E104KE14 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 8 | C56 | - | 1 | C0402X7R500822KNP | VENKEL LTD. | 8200PF | CAPACITOR; SMT; 0402; CERAMIC; 8200pF; 50V; 10%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX. |
+| 9 | F1 | - | 1 | 0685F8000 | BEL FUSE | 8A | FUSE; SMT (1206); FAST ACTING; IC=8A; VC=125V |
+| 10 | LED1 | - | 1 | SML-P12PT | ROHM | SML- P12PT | DIODE; LED; SML-P1 SERIES; ULTRA COMPACT HIGH BRIGHTNESS LED; GREEN; SMT (0402); VF=2.2V; IF=0.02A |
+| 11 | R1 | - | 1 | CRCW02011K00FK | VISHAY DALE | 1K | RESISTOR; 0201; 1K OHM; 1%; 100PPM; 0.05W; THICK FILM |
+| 12 | R12 | - | 1 | ERJ-1GNF2492C | PANASONIC | 24.9K | RESISTOR; 0201; 24.9K OHM; 1%; 200PPM; 0.05W; THICK FILM |
+| 13 | R13, R14 | - | 2 | CRCW080522K0FK | VISHAY DALE | 22K | RESISTOR; 0805; 22K OHM; 1%; 100PPM; 0.125W; THICK FILM |
+| 14 | R15, R55 | - | 2 | ERJ-1GNF1203 | PANASONIC | 120K | RESISTOR; 0201; 120K OHM; 1%; 200PPM; 0.05W; THICK FILM |
+| 15 | R17, R57 | - | 2 | MCR006YRTF4701 | ROHM SEMICONDUCTOR | 4.7K | RESISTOR; 0201; 4.7K OHM; 1%; 250PPM; 0.05W; THICK FILM |
+| 16 | R21-R26 | - | 6 | ERJ-2RKF1004 | PANASONIC | 1M | RESISTOR; 0402;1M OHM;1%; 100PPM; 0.10W; THICK FILM |
+| 17 | R50 | - | 1 | PMR18EZPFU10L0 | ROHM SEMICONDUCTOR | 0.01 | RESISTOR; 1206; 0.01 OHM; 1%; 100PPM; 1W; METAL FILM |
+| 18 | R51, R58, R59 | - | 3 | CRCW08050000ZS; ERJ-6GEY0R00V; RC2012J000; RMCF0805ZT0R00 | VISHAY DALE/PANASONIC/STACKPOLE ELECTRONICS INC | 0 | RESISTOR; 0805; 0 OHM; JUMPER; 0.125W; THICK FILM |
+| 19 | R52 | - | 1 | ERJ-1GEF3902C | PANASONIC | 39K | RESISTOR; 0201; 39K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE |
+| 20 | R53, R54 | - | 2 | CRCW08051M00FK; RC0805FR-071ML | VISHAY DALE/YAGEO PHICOMP | 1M | RESISTOR; 0805; 1M; 1%; 100PPM; 0.125W; THICK FILM |
+| 21 | R56 | - | 1 | ERJ-1GEF5601C | PANASONIC | 5.6K | RESISTOR; 0201; 5.6K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE |
+| 22 | R60, R61 | - | 2 | ERJ-1GEF2202C | PANASONIC | 22K | RESISTOR; 0201; 22K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE |
+| 23 | R62 | - | 1 | ERJ-1GEF2203C | PANASONIC | 220K | RESISTOR; 0201; 220K OHM; 1%; 100PPM; 0.05W; THICK FILM 3-LAYER ELECTRODE |
+| 24 | U11, U51 | - | 2 | MAX14001 | MAXIM | MAX1400 1 | EVKIT PART - IC; MAX14001; PACKAGE OUTLINE DEVICE: 21-0056; PACKAGE CODE AS20-6 |
+| 25 | U12, U52 | - | 2 | MAX6006AEUR+ | MAXIM | MAX6006 AEUR+ | IC; VREF; 1UA SOT23 PRECISION SHUNT VOLTAGE REFERENCE; SOT23 |
+| 26 | U53 | - | 1 | MAX44265EWT+ | MAXIM | MAX4426 5EWT+ | IC; OPAMP; RAIL-TO-RAIL; 200KHZ OP AMP WITH SHUTDOWN; WLP6 0.9X1.3 |
+| 27 | X1 | - | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106- 08-S-D-RA | CONNECTOR; THROUGH HOLE; POST TERMINAL STRIP ASSEMBLY; RIGHT ANGLE; 12PINS; |
+| 28 | X2 | - | 1 | 1727036 | PHOENIX CONTACT | 1727036 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN PCB TERMINAL BLOCK; STRAIGHT; 4PINS |
+| 29 | PCB | - | 1 | MAX14001_DEMO_A | MAXIM | PCB | PCB:MAX14001_DEMO_A |
+| 30 | J1 | DNP | 0 | CRCW08050000Z0EAHP | VISHAY DRALORIC | 0 | RESISTOR; 0805; 0 OHM; 0%; JUMPER; 0.5W; THICK FILM |
+| 31 | J2 | DNP | 0 | CRCW06030000ZS; MCR03EZPJ000; ERJ- 3GEY0R00 | VISHAY DALE/ROHM/PANASONIC | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| 32 | R27 | DNP | 0 | ERJ-2RKF6803X | PANASONIC | 680K | RESISTOR, 0402, 680K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
 
 NOTE: DNI--&gt; DO NOT INSTALL(PACKOUT) ; DNP--&gt; DO NOT PROCURE
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX14001PMB# | Peripheral Module |
 
 #Denotes RoHS compliant.
@@ -196,9 +196,9 @@ NOTE: DNI--&gt; DO NOT INSTALL(PACKOUT) ; DNP--&gt; DO NOT PROCURE
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

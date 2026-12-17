@@ -11,38 +11,38 @@ The  MAX3945 evaluation  kit  (EV  kit)  is  an  assembled electrical  demonstra
 
 * EP = Exposed pad.
 
-| DESIGNATION                                  |   QTY | DESCRIPTION                                      |
-|----------------------------------------------|-------|--------------------------------------------------|
-| C1-C4, C10, C12, C20, C25, C26, C27, C49 C52 |    12 | 0.1 F F ceramic capacitors (0402)                |
-| C5, C6, C8, C9, C11, C19                     |     6 | 1000pF ceramic capacitors (0402)                 |
-| C7                                           |     1 | 100pF ceramic capacitor (0402)                   |
-| C13                                          |     1 | 0.1 F F ceramic capacitor (0603)                 |
-| C14                                          |     1 | 0.1 F F ceramic capacitor (0805)                 |
-| C15                                          |     1 | 22 F F tantalum capacitor (B case)               |
-| C18, C22                                     |     2 | 33pF ceramic capacitors (0402)                   |
-| C34, C55                                     |     2 | 1 F F ceramic capacitors (0603)                  |
-| C35, C37, C38                                |     3 | 4.7 F F ceramic capacitors (0805)                |
-| D6                                           |     1 | Green LED                                        |
-| J1                                           |     1 | 1 x 2, 0.1in pitch header Digi-Key S1012-36-ND   |
-| J2, J4, J5, J9                               |     4 | SMA PCB-mount RF connectors Johnson 142-0701-851 |
-| J3                                           |     1 | USB connector Tyco 1734035-1                     |
-| J6, J10, TP1, TP2, TP3, TP7, TP8, TP10-TP13  |    11 | Test points Digi-Key 5000K-ND                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C10, C12, C20, C25, C26, C27, C49 C52 | 12 | 0.1 F F ceramic capacitors (0402) |
+| C5, C6, C8, C9, C11, C19 | 6 | 1000pF ceramic capacitors (0402) |
+| C7 | 1 | 100pF ceramic capacitor (0402) |
+| C13 | 1 | 0.1 F F ceramic capacitor (0603) |
+| C14 | 1 | 0.1 F F ceramic capacitor (0805) |
+| C15 | 1 | 22 F F tantalum capacitor (B case) |
+| C18, C22 | 2 | 33pF ceramic capacitors (0402) |
+| C34, C55 | 2 | 1 F F ceramic capacitors (0603) |
+| C35, C37, C38 | 3 | 4.7 F F ceramic capacitors (0805) |
+| D6 | 1 | Green LED |
+| J1 | 1 | 1 x 2, 0.1in pitch header Digi-Key S1012-36-ND |
+| J2, J4, J5, J9 | 4 | SMA PCB-mount RF connectors Johnson 142-0701-851 |
+| J3 | 1 | USB connector Tyco 1734035-1 |
+| J6, J10, TP1, TP2, TP3, TP7, TP8, TP10-TP13 | 11 | Test points Digi-Key 5000K-ND |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                  |
-|-------------------------|-------|--------------------------------------------------------------|
-| L1                      |     1 | 4.7 F H inductor Taiyo Yuden CBC3225T4R7MR                   |
-| L2, L3                  |     2 | 1 F H inductors (0603) Taiyo Yuden FB MH1608HM102-T          |
-| L13                     |     1 | 22 F H, 520mA inductor Taiyo Yuden CBC3225T220M              |
-| R1                      |     1 | 1k I resistor (0402)                                         |
-| R7, R50                 |     2 | 4.7k I resistors (0402)                                      |
-| R24                     |     1 | 1.5k I resistor (0402)                                       |
-| R25, R29, R52, R62, R66 |     5 | 499 I resistors (0402)                                       |
-| R30, R31, R51, R53      |     4 | 10k I resistors (0402)                                       |
-| R91                     |     1 | 680 I resistor (0402)                                        |
-| U1                      |     1 | Limiting amplifier (16 TQFN-EP*) Maxim MAX3945ETE+           |
-| U10                     |     1 | 8-bit CMOS microcontroller with USB Microchip PIC16C745-I/SO |
-| Y1                      |     1 | 6MHz crystal ECS Inc. ECS-60-32-5 PXDN                       |
-| -                       |     1 | PCB: MAX3945 EVALUATION BOARD                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 4.7 F H inductor Taiyo Yuden CBC3225T4R7MR |
+| L2, L3 | 2 | 1 F H inductors (0603) Taiyo Yuden FB MH1608HM102-T |
+| L13 | 1 | 22 F H, 520mA inductor Taiyo Yuden CBC3225T220M |
+| R1 | 1 | 1k I resistor (0402) |
+| R7, R50 | 2 | 4.7k I resistors (0402) |
+| R24 | 1 | 1.5k I resistor (0402) |
+| R25, R29, R52, R62, R66 | 5 | 499 I resistors (0402) |
+| R30, R31, R51, R53 | 4 | 10k I resistors (0402) |
+| R91 | 1 | 680 I resistor (0402) |
+| U1 | 1 | Limiting amplifier (16 TQFN-EP*) Maxim MAX3945ETE+ |
+| U10 | 1 | 8-bit CMOS microcontroller with USB Microchip PIC16C745-I/SO |
+| Y1 | 1 | 6MHz crystal ECS Inc. ECS-60-32-5 PXDN |
+| - | 1 | PCB: MAX3945 EVALUATION BOARD |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -58,8 +58,8 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3945EVKIT+ | EV Kit |
 
 1
@@ -76,18 +76,18 @@ Note: In  the  following  sections,  software-related  items are  identified  by
 
 Table 1. Default Mode
 
-| FUNCTION                                      | CONTROL               |
-|-----------------------------------------------|-----------------------|
-| Receive circuitry enabled                     | RX_EN = 1             |
-| High bandwidth signal path                    | RATE_SEL = 1          |
-| Differential output signal level (400mV P-P ) | SET_CML[7:0] = 92d    |
-| No deemphasis                                 | RXDE_EN = 0           |
-| Signal-loss detect enabled                    | LOS1_EN = 1           |
-| LOS assert threshold of approximately 15mVP-P | SET_LOS[5:0] = 12d    |
-| LOS timer period                              | SET_LOSTIMER[6:0] = 0 |
-| Noninverted signal polarity                   | RX_POL = 1            |
-| Squelch disabled                              | SQ_EN = 0             |
-| Autozero loop enabled                         | AZ_EN = 1             |
+| FUNCTION | CONTROL |
+| - | - |
+| Receive circuitry enabled | RX_EN = 1 |
+| High bandwidth signal path | RATE_SEL = 1 |
+| Differential output signal level (400mV P-P ) | SET_CML[7:0] = 92d |
+| No deemphasis | RXDE_EN = 0 |
+| Signal-loss detect enabled | LOS1_EN = 1 |
+| LOS assert threshold of approximately 15mVP-P | SET_LOS[5:0] = 12d |
+| LOS timer period | SET_LOSTIMER[6:0] = 0 |
+| Noninverted signal polarity | RX_POL = 1 |
+| Squelch disabled | SQ_EN = 0 |
+| Autozero loop enabled | AZ_EN = 1 |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -206,6 +206,6 @@ Figures 9a and 9b. The MAX3945 EV kit GUI showing the dialog box (Figure 9a) wit
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/10 | Initial release | - |

@@ -88,19 +88,19 @@ Where  V INU\_   is  the  input  voltage  at  which  the  desired converter is r
 
 ## Table 1. Regulator Enable (EN/UVLO1) Description (JU4)
 
-| SHUNT POSITION   | EN/UVLO1 PIN                                               | MAX17524_ OUTPUT1                                       |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2*             | Connected to V IN1                                         | Enabled                                                 |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO1 PIN | MAX17524_ OUTPUT1 |
+| - | - | - |
+| 1-2* | Connected to V IN1 | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 ## Table 2. Regulator Enable (EN/UVLO2) Description (JU5)
 
-| SHUNT POSITION   | EN/UVLO2 PIN                                               | MAX17524_ OUTPUT2                                       |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2*             | Connected to V IN2                                         | Enabled                                                 |
-| Not installed    | Connected to the center node of resistor-divider R3 and R4 | Enabled, UVLO level set through the R3 and R4 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO2 PIN | MAX17524_ OUTPUT2 |
+| - | - | - |
+| 1-2* | Connected to V IN2 | Enabled |
+| Not installed | Connected to the center node of resistor-divider R3 and R4 | Enabled, UVLO level set through the R3 and R4 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 ## MAX17524 Dual Output Evaluation Kit
 
@@ -110,20 +110,20 @@ The  device's  MODE/SYNC  pins  can  be  used  to  select among  PWM,  PFM,  or 
 
 ## Table 3. MODE/SYNC1 Description (JU1)
 
-| SHUNT POSITION   | MODE/ SYNC1 PIN   | MAX17524_ MODE1       |
-|------------------|-------------------|-----------------------|
-| Not installed    | Unconnected       | PFM mode of operation |
-| 1-2*             | Connected to SGND | PWM mode of operation |
-| 2-3              | Connected to V CC | DCM mode of operation |
+| SHUNT POSITION | MODE/ SYNC1 PIN | MAX17524_ MODE1 |
+| - | - | - |
+| Not installed | Unconnected | PFM mode of operation |
+| 1-2* | Connected to SGND | PWM mode of operation |
+| 2-3 | Connected to V CC | DCM mode of operation |
 
 * Default position
 
 ## Table 5. VIN2 Connection (JU3)
 
-| SHUNT POSITION   | V IN2 PIN                 | MAX17524_ OUTPUT      |
-|------------------|---------------------------|-----------------------|
-| Not installed    | Not powered up from V IN1 | No output at V OUT2   |
-| 1-2*             | Powered up from V IN1     | 3.3V Output at V OUT2 |
+| SHUNT POSITION | V IN2 PIN | MAX17524_ OUTPUT |
+| - | - | - |
+| Not installed | Not powered up from V IN1 | No output at V OUT2 |
+| 1-2* | Powered up from V IN1 | 3.3V Output at V OUT2 |
 
 * Default position
 
@@ -135,11 +135,11 @@ The internal clock of each converter can be synchronized to  an  external  clock
 
 ## Table 4. MODE/SYNC2 Description (JU2)
 
-| SHUNT POSITION   | MODE/ SYNC2 PIN   | MAX17524_ MODE2       |
-|------------------|-------------------|-----------------------|
-| Not installed    | Unconnected       | PFM mode of operation |
-| 1-2*             | Connected to SGND | PWM mode of operation |
-| 2-3              | Connected to V CC | DCM mode of operation |
+| SHUNT POSITION | MODE/ SYNC2 PIN | MAX17524_ MODE2 |
+| - | - | - |
+| Not installed | Unconnected | PFM mode of operation |
+| 1-2* | Connected to SGND | PWM mode of operation |
+| 2-3 | Connected to V CC | DCM mode of operation |
 
 ## MAX17524 Dual Output Evaluation Kit
 
@@ -639,45 +639,45 @@ MAX17524, 5V OUTPUT SOFT-START WITH PREBIAS VOLTAGE OF 2.5V (PWM MODE, 5mA LOAD,
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17524EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAX17524 EV Kit Bill of Materials
 
-|   No. | Description                                    |   Quantity | Designator         | Part Number                      |
-|-------|------------------------------------------------|------------|--------------------|----------------------------------|
-|     1 | 47uF, 20%, 80V, Electrolytic capacitor         |          1 | C1                 | PANASONIC EEE-FK1K470P           |
-|     2 | 2.2μF, 10%, 100V, X7R,Ceramic capacitor (1210) |          2 | C2, C5             | MURATA GRM32ER72A225KA35         |
-|     3 | 0.1μF, 10%, 100V, X7R,Ceramic capacitor (0603) |          2 | C3, C4             | MURATA GRM188R72A104KA35         |
-|     4 | 22μF, 10%, 10V, X7R,Ceramic capacitor (1210)   |          2 | C6, C18            | MURATA GRM32ER71A226K            |
-|     5 | 47μF, 10%, 10V, X7R,Ceramic capacitor (1210)   |          2 | C7, C19            | MURATA GRM32ER71A476KE15         |
-|     6 | 2.2μF, 10%, 10V, X7R,Ceramic capacitor (0603)  |          2 | C8, C9             | MURATA GRM188R71A225KE15         |
-|     7 | 5600pF, 10%, 25V, X7R,Ceramic capacitor (0402) |          2 | C10, C11           | MURATA GRM155R71E562KA01         |
-|     8 | 0.1μF, 10%, 16V, X7R,Ceramic capacitor (0402)  |          2 | C12, C13           | MURATA GRM155R71C104KA88         |
-|     9 | 0.1μF, 10%, 50V, X7R,Ceramic capacitor (0402)  |          2 | C16, C17           | MURATA GRM155R71H104KE14         |
-|    10 | 3-pin header (36-pin header 0.1' centers)      |          4 | JU1, JU2, JU4, JU5 | SULLINS PEC03SAAN                |
-|    11 | 2-pin header (36-pin header 0.1' centers)      |          1 | JU3                | SULLINS PEC02SAAN                |
-|    12 | INDUCTOR, 10μH, 7A                             |          1 | L1                 | COILCRAFT XAL6060-103ME          |
-|    13 | INDUCTOR, 6.8μH, 9A                            |          1 | L2                 | COILCRAFT XAL6060-682ME          |
-|    14 | MOSFET (80V, 30A)                              |          2 | Q1, Q2             | VISHAY SILICONIX SIS468DN-T1-GE3 |
-|    15 | 3.32MΩ, ±1%, 1/10W, resistor (0603)            |          2 | R1, R3             | Any                              |
-|    16 | 768kΩ, ±1%, 1/10W, resistor (0603)             |          2 | R2, R4             | Any                              |
-|    17 | 140kΩ, ±1%, 1/10W, resistor (0402)             |          1 | R5                 | Any                              |
-|    18 | 30.9kΩ, ±1%, 1/16W, resistor (0402)            |          1 | R6                 | Any                              |
-|    19 | 100kΩ, ±1%, 1/16W, resistor (0402)             |          1 | R7                 | Any                              |
-|    20 | 37.4kΩ, ±1%, 1/16W, resistor (0402)            |          1 | R8                 | Any                              |
-|    21 | 10kΩ, ±1%, 1/16W, resistor (0402)              |          4 | R9, R10, R16, R17  | Any                              |
-|    22 | 0Ω, ±5%, 1/16W, resistor (0402)                |          2 | R12, R13           | Any                              |
-|    23 | 4.7Ω, ±1%, 1/16W, resistor (0402)              |          2 | R14, R15           | Any                              |
-|    24 | Dual Buck Converter, MAX17524                  |          1 | U1                 | MAXIM MAX17524ATJ+               |
+| No. | Description | Quantity | Designator | Part Number |
+| - | - | - | - | - |
+| 1 | 47uF, 20%, 80V, Electrolytic capacitor | 1 | C1 | PANASONIC EEE-FK1K470P |
+| 2 | 2.2μF, 10%, 100V, X7R,Ceramic capacitor (1210) | 2 | C2, C5 | MURATA GRM32ER72A225KA35 |
+| 3 | 0.1μF, 10%, 100V, X7R,Ceramic capacitor (0603) | 2 | C3, C4 | MURATA GRM188R72A104KA35 |
+| 4 | 22μF, 10%, 10V, X7R,Ceramic capacitor (1210) | 2 | C6, C18 | MURATA GRM32ER71A226K |
+| 5 | 47μF, 10%, 10V, X7R,Ceramic capacitor (1210) | 2 | C7, C19 | MURATA GRM32ER71A476KE15 |
+| 6 | 2.2μF, 10%, 10V, X7R,Ceramic capacitor (0603) | 2 | C8, C9 | MURATA GRM188R71A225KE15 |
+| 7 | 5600pF, 10%, 25V, X7R,Ceramic capacitor (0402) | 2 | C10, C11 | MURATA GRM155R71E562KA01 |
+| 8 | 0.1μF, 10%, 16V, X7R,Ceramic capacitor (0402) | 2 | C12, C13 | MURATA GRM155R71C104KA88 |
+| 9 | 0.1μF, 10%, 50V, X7R,Ceramic capacitor (0402) | 2 | C16, C17 | MURATA GRM155R71H104KE14 |
+| 10 | 3-pin header (36-pin header 0.1' centers) | 4 | JU1, JU2, JU4, JU5 | SULLINS PEC03SAAN |
+| 11 | 2-pin header (36-pin header 0.1' centers) | 1 | JU3 | SULLINS PEC02SAAN |
+| 12 | INDUCTOR, 10μH, 7A | 1 | L1 | COILCRAFT XAL6060-103ME |
+| 13 | INDUCTOR, 6.8μH, 9A | 1 | L2 | COILCRAFT XAL6060-682ME |
+| 14 | MOSFET (80V, 30A) | 2 | Q1, Q2 | VISHAY SILICONIX SIS468DN-T1-GE3 |
+| 15 | 3.32MΩ, ±1%, 1/10W, resistor (0603) | 2 | R1, R3 | Any |
+| 16 | 768kΩ, ±1%, 1/10W, resistor (0603) | 2 | R2, R4 | Any |
+| 17 | 140kΩ, ±1%, 1/10W, resistor (0402) | 1 | R5 | Any |
+| 18 | 30.9kΩ, ±1%, 1/16W, resistor (0402) | 1 | R6 | Any |
+| 19 | 100kΩ, ±1%, 1/16W, resistor (0402) | 1 | R7 | Any |
+| 20 | 37.4kΩ, ±1%, 1/16W, resistor (0402) | 1 | R8 | Any |
+| 21 | 10kΩ, ±1%, 1/16W, resistor (0402) | 4 | R9, R10, R16, R17 | Any |
+| 22 | 0Ω, ±5%, 1/16W, resistor (0402) | 2 | R12, R13 | Any |
+| 23 | 4.7Ω, ±1%, 1/16W, resistor (0402) | 2 | R14, R15 | Any |
+| 24 | Dual Buck Converter, MAX17524 | 1 | U1 | MAXIM MAX17524ATJ+ |
 
-| Jumper Table            | Jumper Table   |
-|-------------------------|----------------|
-| Jumper                  | Shunt Position |
-| JU1, JU2, JU3, JU4, JU5 | 1-2 Short      |
+| Jumper Table | Jumper Table |
+| - | - |
+| Jumper | Shunt Position |
+| JU1, JU2, JU3, JU4, JU5 | 1-2 Short |
 
 Evaluates: MAX17524 Dual-Output
 
@@ -685,12 +685,12 @@ Voltage 3.3V and 5V Application
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE                |
-|-----------------|------------------------|
-| Coilcraft, Inc. | www.coilcraft.com      |
-| MurataAmericas  | www.murataamericas.com |
-| Panasonic Corp. | www.panasonic.com      |
-| Vishay          | www.vishay.com         |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| MurataAmericas | www.murataamericas.com |
+| Panasonic Corp. | www.panasonic.com |
+| Vishay | www.vishay.com |
 
 Note: Indicate that you are using the MAX17524 when contacting these component suppliers.
 
@@ -730,9 +730,9 @@ MAX17524 EV Kit PCB-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/17           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

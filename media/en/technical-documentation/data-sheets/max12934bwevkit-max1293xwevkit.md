@@ -11,13 +11,13 @@ The  MAX1293XWEVKIT#  comes  with  U1  populated  and supports  the  following  
 
 ## Table 1. EV Kit Options
 
-| EVKIT PART #     | TARGET DEVICE   | PACKAGE TYPE      | COMMENT                                                                                 |
-|------------------|-----------------|-------------------|-----------------------------------------------------------------------------------------|
-| MAX12934BWEVKIT# | MAX12934BAWE+   | 16 SOIC Wide-Body | 2 channel, 2/0, 25Mbps IC                                                               |
-| MAX12934FWEVKIT# | MAX12934FAWE+   | 16 SOIC Wide-Body | 2 channel, 2/0, 200Mbps IC                                                              |
-| MAX12935BWEVKIT# | MAX12935BAWE+   | 16 SOIC Wide-Body | 2 channel, 1/1, 25Mbps IC                                                               |
-| MAX12935FWEVKIT# | MAX12935FAWE+   | 16 SOIC Wide-Body | 2 channel, 1/1, 200Mbps IC                                                              |
-| MAX1293XWEVKIT#  | MAX1293_AWE+    | 16 SOIC Wide-Body | Unpopulated EV kit. Supports any isolator in the family; U1 must be ordered separately. |
+| EVKIT PART # | TARGET DEVICE | PACKAGE TYPE | COMMENT |
+| - | - | - | - |
+| MAX12934BWEVKIT# | MAX12934BAWE+ | 16 SOIC Wide-Body | 2 channel, 2/0, 25Mbps IC |
+| MAX12934FWEVKIT# | MAX12934FAWE+ | 16 SOIC Wide-Body | 2 channel, 2/0, 200Mbps IC |
+| MAX12935BWEVKIT# | MAX12935BAWE+ | 16 SOIC Wide-Body | 2 channel, 1/1, 25Mbps IC |
+| MAX12935FWEVKIT# | MAX12935FAWE+ | 16 SOIC Wide-Body | 2 channel, 1/1, 200Mbps IC |
+| MAX1293XWEVKIT# | MAX1293_AWE+ | 16 SOIC Wide-Body | Unpopulated EV kit. Supports any isolator in the family; U1 must be ordered separately. |
 
 <!-- image -->
 
@@ -62,39 +62,39 @@ The MAX12934XW and MAX12935XW EV kits are fully assembled  and  ready  for  eval
 
 ## Table 2. MAX12934xS, MAX12935xS, and MAX12935BW Board Connectors and Shunt Positions
 
-| CONNECTOR   | SHUNT POSITION   | DESCIPTION                                         |
-|-------------|------------------|----------------------------------------------------|
-| J1          | 1                | Test point or input header for V DDA               |
-| J1          | 2                | Test point or input header for I/O; same as J2 SMA |
-| J1          | 3                | Test point or input header for I/O; same as J3 SMA |
-| J1          | 4                | Test point or input header for GNDA                |
-| J2 (SMA)    | n/a              | I/O on side A                                      |
-| J3 (SMA)    | n/a              | I/O on side A                                      |
-| J4          | Open             | Use ampere meter to measure current of side A      |
-| J4          | 1-2*             | Connect power supply to V DDA                      |
-| J5          | Open             | Use ampere meter to measure current of side B      |
-| J5          | 1-2*             | Connect power supply to V DDB                      |
-| J6 (SMA)    | n/a              | I/O on side B                                      |
-| J7 (SMA)    | n/a              | I/O on side B                                      |
-| J8          | 1                | Test point or input header for V DDB               |
-| J8          | 2                | Test point or input header for I/O; same as J6 SMA |
-| J8          | 3                | Test point or input header for I/O; same as J7 SMA |
-| J8          | 4                | Test point or input header for GNDB                |
+| CONNECTOR | SHUNT POSITION | DESCIPTION |
+| - | - | - |
+| J1 | 1 | Test point or input header for V DDA |
+| J1 | 2 | Test point or input header for I/O; same as J2 SMA |
+| J1 | 3 | Test point or input header for I/O; same as J3 SMA |
+| J1 | 4 | Test point or input header for GNDA |
+| J2 (SMA) | n/a | I/O on side A |
+| J3 (SMA) | n/a | I/O on side A |
+| J4 | Open | Use ampere meter to measure current of side A |
+| J4 | 1-2* | Connect power supply to V DDA |
+| J5 | Open | Use ampere meter to measure current of side B |
+| J5 | 1-2* | Connect power supply to V DDB |
+| J6 (SMA) | n/a | I/O on side B |
+| J7 (SMA) | n/a | I/O on side B |
+| J8 | 1 | Test point or input header for V DDB |
+| J8 | 2 | Test point or input header for I/O; same as J6 SMA |
+| J8 | 3 | Test point or input header for I/O; same as J7 SMA |
+| J8 | 4 | Test point or input header for GNDB |
 
 *Default configuration
 
 ## Table 3. MAX12934xS, MAX12935xS, and MAX12935BW Test Points
 
-| TEST POINT   | DESCIPTION                     |
-|--------------|--------------------------------|
-| TP1          | Test point for V DDA           |
-| TP1A         | Test point for SMAconnector J2 |
-| TP1B         | Test point for SMAconnector J6 |
-| TP2, TP3     | Test point for GNDA            |
-| TP2A         | Test point for SMAconnector J3 |
-| TP2B         | Test point for SMAconnector J7 |
-| TP4, TP5     | Test point for GNDB            |
-| TP6          | Test point for V DDB           |
+| TEST POINT | DESCIPTION |
+| - | - |
+| TP1 | Test point for V DDA |
+| TP1A | Test point for SMAconnector J2 |
+| TP1B | Test point for SMAconnector J6 |
+| TP2, TP3 | Test point for GNDA |
+| TP2A | Test point for SMAconnector J3 |
+| TP2B | Test point for SMAconnector J7 |
+| TP4, TP5 | Test point for GNDB |
+| TP6 | Test point for V DDB |
 
 │
 
@@ -126,13 +126,13 @@ Figure 2. Typical Application Diagram
 
 ## Ordering Information
 
-| PART               | TYPE                                                                               |
-|--------------------|------------------------------------------------------------------------------------|
-| MAX12934 BWEVKIT#* | EV Kit with installed MAX12934BAWE+                                                |
-| MAX12934FWEVKIT#*  | EV Kit with installed MAX12934FAWE+                                                |
-| MAX12935 BWEVKIT#  | EV Kit with installed MAX12935BAWE+                                                |
-| MAX12935FWEVKIT#*  | EV Kit with installed MAX12935FAWE+                                                |
-| MAX1293X WEVKIT#   | EV Kit without installed isolator. U1 digital isolator must be ordered separately. |
+| PART | TYPE |
+| - | - |
+| MAX12934 BWEVKIT#* | EV Kit with installed MAX12934BAWE+ |
+| MAX12934FWEVKIT#* | EV Kit with installed MAX12934FAWE+ |
+| MAX12935 BWEVKIT# | EV Kit with installed MAX12935BAWE+ |
+| MAX12935FWEVKIT#* | EV Kit with installed MAX12935FAWE+ |
+| MAX1293X WEVKIT# | EV Kit without installed isolator. U1 digital isolator must be ordered separately. |
 
 │
 
@@ -174,10 +174,10 @@ MAX1293XW EV Kit -Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                  | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------|-----------------|
-|                 0 | 11/17           | Initial release                              | -               |
-|                 1 | 8/20            | Updated Table 1 and the Ordering Information | 1, 4            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/17 | Initial release | - |
+| 1 | 8/20 | Updated Table 1 and the Ordering Information | 1, 4 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

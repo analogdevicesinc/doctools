@@ -66,13 +66,13 @@ When VSRC &lt; VDRN + 20mV, the MAX16173's GATE pin is driven to low and reduces
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE NUMBER   | WEBSITE               |
-|-----------------------|----------------|-----------------------|
-| MURATA                | 770-436-1300   | www.murata.com        |
-| TDK                   | 847-803-6100   | www.component.tdk.com |
-| STMICROELECTRONICS    |                | www.st.com            |
-| PANASONIC             | 800-344-2112   | www.panasonic.com     |
-| VISHAY SEMICONDUCTORS | 402-563-6866   | www.vishay.com        |
+| SUPPLIER | PHONE NUMBER | WEBSITE |
+| - | - | - |
+| MURATA | 770-436-1300 | www.murata.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| STMICROELECTRONICS |  | www.st.com |
+| PANASONIC | 800-344-2112 | www.panasonic.com |
+| VISHAY SEMICONDUCTORS | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -80,8 +80,8 @@ Indicate using the MAX16173 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16173EVKIT# | EV Kit |
 
 #Denotes RoHS
@@ -102,10 +102,10 @@ Note: These optional components are not necessary for the proper operation of th
 
 ## Table 1. NR (JP1)
 
-| JP1 SHUNT POSITION   | DESCRIPTION         |
-|----------------------|---------------------|
-| Short 1 to 2*        | Enabled. VEN = VIN  |
-| Short 2 to 3         | Disabled. VEN = GND |
+| JP1 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Short 1 to 2* | Enabled. VEN = VIN |
+| Short 2 to 3 | Disabled. VEN = GND |
 
 * Default position.
 
@@ -113,23 +113,23 @@ Note: These optional components are not necessary for the proper operation of th
 
 ## MAX16137EV Kit Bill of Materials
 
-| PART                                                        | QTY       | DESCRIPTION                                                                                                                  |
-|-------------------------------------------------------------|-----------|------------------------------------------------------------------------------------------------------------------------------|
-| SHDN , CD, DRN, FETOK, GATE, PG, PGND, SRC, VEXT, VIN, VOUT | 12        | TEST POINT KEYSTONE:5000                                                                                                     |
-| C1, C3                                                      | 2         | 1µF, 10%, 100V, X7R MURATA: GRM31CR72A105KA01 TDK: C3216X7R2A105K160AA MURATA: GCH31CR72A105KE01 TAIYO YUDEN: HMK316B7105KLH |
-| C2, C5                                                      | 2         | 0.1µF, 10%, 100V, X7R KEMET: C1206C104K1RAC TDK: C3216X7R2A104K160AA MURATA: GRM319R72A104KA01                               |
-| C4                                                          | 1         | 1µF, 10%, 50V, X7R, CERAMIC MURATA: GRM21BR71H105KA12 SAMSUNG: CL21B105KBFNNN TDK: C2012X7R1H105K085AC                       |
-| C6                                                          | 1         | 470µF, 20%, 80V, ALUMINUM-ELECTROLYTIC PANASONIC: EEV-TG1K471M                                                               |
-| D3                                                          | 1         | DIODE STMicroelectronics: STPS2H100ZF PANJIT:SS10100FL                                                                       |
-| L1                                                          | 1         | INDUCTOR MURATA: LQH3NPN181MGRL                                                                                              |
-| PGND, VIN, VOUT                                             | 4         | BANANAJACK EMERSON NETWORK POWER: 108-0740-001                                                                               |
-| PGND, VIN, VOUT                                             | 4         | WEICO WIRE: 9020 BUS                                                                                                         |
-| Q1                                                          | 1         | MOSFET VISHAY: SQM70060EL_GE3                                                                                                |
-| R1, R2                                                      | 2         | 10K; ±5% (0603)                                                                                                              |
-| U1                                                          | 1         | MAX16173                                                                                                                     |
-| D1                                                          | uninstall | LITTELFUSE: SLD8S36A                                                                                                         |
-| D2                                                          | uninstall | STMicroelectronics: SM30T23AY                                                                                                |
-| PCB                                                         | 1         | PCB: MAX16173 EVALUATION KIT                                                                                                 |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| SHDN , CD, DRN, FETOK, GATE, PG, PGND, SRC, VEXT, VIN, VOUT | 12 | TEST POINT KEYSTONE:5000 |
+| C1, C3 | 2 | 1µF, 10%, 100V, X7R MURATA: GRM31CR72A105KA01 TDK: C3216X7R2A105K160AA MURATA: GCH31CR72A105KE01 TAIYO YUDEN: HMK316B7105KLH |
+| C2, C5 | 2 | 0.1µF, 10%, 100V, X7R KEMET: C1206C104K1RAC TDK: C3216X7R2A104K160AA MURATA: GRM319R72A104KA01 |
+| C4 | 1 | 1µF, 10%, 50V, X7R, CERAMIC MURATA: GRM21BR71H105KA12 SAMSUNG: CL21B105KBFNNN TDK: C2012X7R1H105K085AC |
+| C6 | 1 | 470µF, 20%, 80V, ALUMINUM-ELECTROLYTIC PANASONIC: EEV-TG1K471M |
+| D3 | 1 | DIODE STMicroelectronics: STPS2H100ZF PANJIT:SS10100FL |
+| L1 | 1 | INDUCTOR MURATA: LQH3NPN181MGRL |
+| PGND, VIN, VOUT | 4 | BANANAJACK EMERSON NETWORK POWER: 108-0740-001 |
+| PGND, VIN, VOUT | 4 | WEICO WIRE: 9020 BUS |
+| Q1 | 1 | MOSFET VISHAY: SQM70060EL_GE3 |
+| R1, R2 | 2 | 10K; ±5% (0603) |
+| U1 | 1 | MAX16173 |
+| D1 | uninstall | LITTELFUSE: SLD8S36A |
+| D2 | uninstall | STMicroelectronics: SM30T23AY |
+| PCB | 1 | PCB: MAX16173 EVALUATION KIT |
 
 Evaluates: MAX16173
 
@@ -165,9 +165,9 @@ Figure 4. MAX16173 EV Kit PCB Layout-Bottom Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/21 | Initial release | - |
 
 <!-- image -->
 

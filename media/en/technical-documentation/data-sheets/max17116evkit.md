@@ -9,13 +9,13 @@
 
 The  MAX17116  evaluation  kit  (EV  kit)  is  a  fully  assembled  and  tested  surface-mount  PCB  that  evaluates  the MAX17116 dual-output  DC/DC  power  supply  for  activematrix  organic  light-emitting  diode  (AMOLED)  displays, available  in  a  12-pin  UTDFN  package  with  an  exposed pad. The EV kit includes dual switch-mode power-supply (SMPS) outputs, a fixed 4.6V PWM step-up regulator, and an  adjustable  (-5.4V  to  -1.5V)  PWM  inverting  regulator. The EV kit operates from a +2.3V to +4.2V single power supply.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C1, C3        |     2 | 4.7 F F Q 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A475K   |
-| C2, C4        |     2 | 10 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K |
-| C5, C6        |     0 | Not installed, ceramic capacitors (0805)                              |
-| JU1           |     1 | 3-pin header                                                          |
-| L1, L2        |     2 | 4.7 F H, 0.9A low-profile inductors Sumida CDH36D07HF-4R7MC           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 4.7 F F Q 10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A475K |
+| C2, C4 | 2 | 10 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K |
+| C5, C6 | 0 | Not installed, ceramic capacitors (0805) |
+| JU1 | 1 | 3-pin header |
+| L1, L2 | 2 | 4.7 F H, 0.9A low-profile inductors Sumida CDH36D07HF-4R7MC |
 
 ## Features
 
@@ -31,20 +31,20 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| R1            |     0 | Not installed, resistor-short PC trace (0603)                                       |
-| U1            |     1 | Dual-output DC/DC power supply for AMOLED displays (12 UTDFN-EP) Maxim MAX17116EVC+ |
-| -             |     1 | Shunt                                                                               |
-| -             |     1 | PCB: MAX17116 EVALUATION KIT                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 0 | Not installed, resistor-short PC trace (0603) |
+| U1 | 1 | Dual-output DC/DC power supply for AMOLED displays (12 UTDFN-EP) Maxim MAX17116EVC+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX17116 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -75,11 +75,11 @@ The MAX17116  EV  kit  includes two current-mode 1.4MHz  SMPS  regulators  for  
 
 ## Table 1. Jumper JU1 Function
 
-| SHUNT POSITION   | EN PIN                                             | SMPS REGULATORS                                               |
-|------------------|----------------------------------------------------|---------------------------------------------------------------|
-| 1-2*             | Connected to IN                                    | V ELVDD = +4.6V V ELVSS = -4.9V                               |
-| 2-3              | Connected to AGND                                  | V ELVDD = 0V V ELVSS = 0V                                     |
-| Not installed    | External pulses must be applied to the EN test pad | V ELVDD = +4.6V V ELVSS = -5.4V to -1.5V (based on EN pulses) |
+| SHUNT POSITION | EN PIN | SMPS REGULATORS |
+| - | - | - |
+| 1-2* | Connected to IN | V ELVDD = +4.6V V ELVSS = -4.9V |
+| 2-3 | Connected to AGND | V ELVDD = 0V V ELVSS = 0V |
+| Not installed | External pulses must be applied to the EN test pad | V ELVDD = +4.6V V ELVSS = -5.4V to -1.5V (based on EN pulses) |
 
 <!-- image -->
 
@@ -143,8 +143,8 @@ Figure 4. MAX17116 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17116EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -155,9 +155,9 @@ Figure 4. MAX17116 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

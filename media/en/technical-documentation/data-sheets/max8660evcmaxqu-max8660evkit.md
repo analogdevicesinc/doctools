@@ -13,13 +13,13 @@ The MAX8660 EV kit comes with the MAX8660 installed, but can also be used to eva
 
 ## Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                             |
-|-------------------|-------|-----------------------------------------------------------------------------------------|
-| C1-C9             |     9 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M Murata GRM21BR60J106K  |
-| C10, C21          |     2 | 0.1µF ±10%, X5R ceramic capacitors (0402) TDK C1005X5R1A104K Murata GRM155R61A104K      |
-| C11, C12, C15-C18 |     6 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M Murata GRM188R60J475K |
-| C13               |     1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M Murata GRM188R60J225K  |
-| C19, C20          |     2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105M Murata GRM188R60J105K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C9 | 9 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M Murata GRM21BR60J106K |
+| C10, C21 | 2 | 0.1µF ±10%, X5R ceramic capacitors (0402) TDK C1005X5R1A104K Murata GRM155R61A104K |
+| C11, C12, C15-C18 | 6 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M Murata GRM188R60J475K |
+| C13 | 1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M Murata GRM188R60J225K |
+| C19, C20 | 2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105M Murata GRM188R60J105K |
 
 Component List continued on next page.
 
@@ -41,10 +41,10 @@ Windows and Windows XP are registered trademarks of Microsoft Corp.
 
 ## Ordering Information
 
-| PART              | TYPE      | I 2 C INTERFACE BOARD   |
-|-------------------|-----------|-------------------------|
-| MAX8660EVKIT +    | EV Kit    | Not included            |
-| MAX8660EVCMAXQU + | EV System | CMAXQUSB+               |
+| PART | TYPE | I 2 C INTERFACE BOARD |
+| - | - | - |
+| MAX8660EVKIT + | EV Kit | Not included |
+| MAX8660EVCMAXQU + | EV System | CMAXQUSB+ |
 
 Note: The MAX8660 EV kit software is included with the MAX8660 EV kit, but is designed for use with the complete EV system. The EV system includes both the Maxim CMAXQUSB+ board and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim CMAXQUSB+ board.
 
@@ -58,36 +58,36 @@ Figure 1. MAX8660 EV Kit Photo
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------------------------|
-| C22           |     1 | 0.47µF ±10%, X5R ceramic capacitor (0402) Murata GRM155R60J474K                                                             |
-| J1            |     1 | 2 x 10 r i g ht- ang l e r ecep tacl e ( 0.1i n) S am tec S S W- 110- 02- S - D - RA M ethod e E l ectr oni cs RS 2R- 20- G |
-| JU1-JU7       |     7 | 3-pin headers                                                                                                               |
-| L1, L3        |     2 | 1.2µH, 2.1A, 50m Ω inductors (3mm x 2.8mm x 1.2mm max) TOKO 1098AS-1R2 (DE2812C)                                            |
-| L2            |     1 | 2.0µH, 1.9A, 67m Ω inductor (3mm x 2.8mm x 1.2mm max) TOKO 1098AS-2R0 (DE2812C)                                             |
-| L4            |     1 | 4.7µH, 1.3A, 130m Ω inductor (3mm x 2.8mm x 1.2mm max) TOKO 1098AS-4R7 (DE2812C)                                            |
-| R1            |     1 | 1.82M Ω ±1% resistor (0402)                                                                                                 |
-| R2            |     1 | 80.6k Ω ±1% resistor (0402)                                                                                                 |
-| R3            |     1 | 1M Ω ±1% resistor (0402)                                                                                                    |
-| R4            |     1 | 56.2k Ω ±1% resistor (0402)                                                                                                 |
-| R5, R6, R7    |     3 | 300k Ω ±5% resistors (0805)                                                                                                 |
-| R8, R9, R16   |     0 | Not installed, resistors (0805)                                                                                             |
-| R10           |     1 | 20 Ω ±5% resistor (0402)                                                                                                    |
-| R11, R12      |     2 | 0 Ω resistors (0402)                                                                                                        |
-| R13, R14, R15 |     0 | Not installed, resistors-PCB short                                                                                          |
-| S1            |     1 | Momentary pushbutton switch Panasonic EVQ-PHP03T                                                                            |
-| U1            |     1 | Power-management IC (40 TQFN) Maxim MAX8660ETL+                                                                             |
-| -             |     7 | Shunts, 2-position                                                                                                          |
-| -             |     1 | PCB: MAX8660 EVALUATION KIT+                                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C22 | 1 | 0.47µF ±10%, X5R ceramic capacitor (0402) Murata GRM155R60J474K |
+| J1 | 1 | 2 x 10 r i g ht- ang l e r ecep tacl e ( 0.1i n) S am tec S S W- 110- 02- S - D - RA M ethod e E l ectr oni cs RS 2R- 20- G |
+| JU1-JU7 | 7 | 3-pin headers |
+| L1, L3 | 2 | 1.2µH, 2.1A, 50m Ω inductors (3mm x 2.8mm x 1.2mm max) TOKO 1098AS-1R2 (DE2812C) |
+| L2 | 1 | 2.0µH, 1.9A, 67m Ω inductor (3mm x 2.8mm x 1.2mm max) TOKO 1098AS-2R0 (DE2812C) |
+| L4 | 1 | 4.7µH, 1.3A, 130m Ω inductor (3mm x 2.8mm x 1.2mm max) TOKO 1098AS-4R7 (DE2812C) |
+| R1 | 1 | 1.82M Ω ±1% resistor (0402) |
+| R2 | 1 | 80.6k Ω ±1% resistor (0402) |
+| R3 | 1 | 1M Ω ±1% resistor (0402) |
+| R4 | 1 | 56.2k Ω ±1% resistor (0402) |
+| R5, R6, R7 | 3 | 300k Ω ±5% resistors (0805) |
+| R8, R9, R16 | 0 | Not installed, resistors (0805) |
+| R10 | 1 | 20 Ω ±5% resistor (0402) |
+| R11, R12 | 2 | 0 Ω resistors (0402) |
+| R13, R14, R15 | 0 | Not installed, resistors-PCB short |
+| S1 | 1 | Momentary pushbutton switch Panasonic EVQ-PHP03T |
+| U1 | 1 | Power-management IC (40 TQFN) Maxim MAX8660ETL+ |
+| - | 7 | Shunts, 2-position |
+| - | 1 | PCB: MAX8660 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                        | PHONE        | WEBSITE                            |
-|-------------------------------------------------|--------------|------------------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | M urata E l ectr oni cs N orth Am er i ca, Inc. | 770-436-1300 | w w w.m urata-nor tham er i ca.com |
-| P anasoni c Cor p .                             | 800-344-2112 | www.panasonic.com                  |
-| TDK Corp.                                       | 847-803-6100 | www.component.tdk.com              |
-| TOKO America, Inc.                              | 847-297-0070 | www.tokoam.com                     |
+| P anasoni c Cor p . | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8660 when contacting these component suppliers.
 
@@ -128,16 +128,16 @@ The MAX8660 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | PIN   | POSITION                                                                                             | POSITION              | POSITION                                    |
-|----------|-------|------------------------------------------------------------------------------------------------------|-----------------------|---------------------------------------------|
-| JUMPER   | PIN   | 1-2                                                                                                  | 2-3                   | OPEN                                        |
-| JU1      | EN1   | Shutdown REG1                                                                                        | Enable REG1           | D r i ve E N 1 w i th an exter nal sour ce. |
-| JU2      | EN2   | Shutdown REG2                                                                                        | Enable REG2           | D r i ve E N 2 w i th an exter nal sour ce. |
-| JU3      | EN34  | REG3 and REG4 enables are controlled individually through the I 2 C interface (shutdown by default). | Enable REG3 and REG4  | Drive EN34 with an external source.         |
-| JU4      | EN5   | Shutdown REG5                                                                                        | Enable REG5           | D r i ve E N 5 w i th an exter nal sour ce. |
-| JU5*     | SET1  | V1 is 2.85V                                                                                          | V1 is 3.3V            | V1 is 3.0V                                  |
-| JU6*     | SET2  | V2 is 1.8V                                                                                           | V2 is 3.3V            | V2 is 2.5V                                  |
-| JU7      | SRAD  | I 2 C address is 0x68                                                                                | I 2 C address is 0x6A | -                                           |
+| JUMPER | PIN | POSITION | POSITION | POSITION |
+| - | - | - | - | - |
+| JUMPER | PIN | 1-2 | 2-3 | OPEN |
+| JU1 | EN1 | Shutdown REG1 | Enable REG1 | D r i ve E N 1 w i th an exter nal sour ce. |
+| JU2 | EN2 | Shutdown REG2 | Enable REG2 | D r i ve E N 2 w i th an exter nal sour ce. |
+| JU3 | EN34 | REG3 and REG4 enables are controlled individually through the I 2 C interface (shutdown by default). | Enable REG3 and REG4 | Drive EN34 with an external source. |
+| JU4 | EN5 | Shutdown REG5 | Enable REG5 | D r i ve E N 5 w i th an exter nal sour ce. |
+| JU5* | SET1 | V1 is 2.85V | V1 is 3.3V | V1 is 3.0V |
+| JU6* | SET2 | V2 is 1.8V | V2 is 3.3V | V2 is 2.5V |
+| JU7 | SRAD | I 2 C address is 0x68 | I 2 C address is 0x6A | - |
 
 EV kit pad labeled PGND4.
 
@@ -326,10 +326,10 @@ Figure 9. MAX8660 EV Kit PCB Layout-Ground Layer 4
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/06           | Initial release | -               |
-|                 1 | 6/09            | Added MAX8660B  | 1-12            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/06 | Initial release | - |
+| 1 | 6/09 | Added MAX8660B | 1-12 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

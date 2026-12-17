@@ -25,26 +25,26 @@ The  MAX17122  IC  operates  from  +10V  to  +14V  input voltages  and  is  opti
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17122EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                                    |
-|------------------|-------|------------------------------------------------------------------------------------------------|
-| C1, C2           |     2 | 22 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C226M Taiyo Yuden EMK316BJ226M |
-| C3, C9, C11, C13 |     4 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K      |
-| C4               |     1 | 22 F F Q 20%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J226M TDK C2012X5R0J226K       |
-| C5, C10          |     2 | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K TDK C1608X7R1E224K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 22 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C226M Taiyo Yuden EMK316BJ226M |
+| C3, C9, C11, C13 | 4 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C4 | 1 | 22 F F Q 20%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J226M TDK C2012X5R0J226K |
+| C5, C10 | 2 | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K TDK C1608X7R1E224K |
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                                               |
-|----------------------------|-------|-------------------------------------------------------------------------------------------|
-| C6, C16                    |     2 | 1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105K TDK C1608X5R1E105M   |
-| C7, C8, C15, C23, C24, C25 |     0 | Not installed, ceramic capacitors (0603)                                                  |
-| C12                        |     1 | 2.2 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C225K TDK C1608Y5V1C225ZT |
-| C14                        |     1 | 1 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K   |
-| C17                        |     1 | 470pF Q 10% 50V X7R ceramic capacitor (0603) Murata GRM188R71H471K TDK C1608X7R1H471K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6, C16 | 2 | 1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105K TDK C1608X5R1E105M |
+| C7, C8, C15, C23, C24, C25 | 0 | Not installed, ceramic capacitors (0603) |
+| C12 | 1 | 2.2 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C225K TDK C1608Y5V1C225ZT |
+| C14 | 1 | 1 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K |
+| C17 | 1 | 470pF Q 10% 50V X7R ceramic capacitor (0603) Murata GRM188R71H471K TDK C1608X7R1H471K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -56,47 +56,47 @@ Maxim Integrated Products 1
 
 * EP = Exposed pad.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                 |
-|--------------------|-------|---------------------------------------------------------------------------------------------|
-| C18, C21, C22      |     3 | 22 F F Q 20%, 25V X5R ceramic capacitors (1210) Murata GRM32ER61E226K Murata GRM32ER61E226M |
-| C19                |     1 | 10 F F Q 10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K KEMET C0805C106K4PAC   |
-| C20                |     1 | 330pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H331K TDK C1608X7R1H331K      |
-| C26, C27           |     2 | 12pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H120J TDK C1608C0G1H120J       |
-| C28                |     1 | 15pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H150J TDK C1005C0G1H150J        |
-| C36                |     0 | Not installed, through-hole OSCON capacitor (OSCON-B)                                       |
-| D1, D2             |     2 | 30V, 3A Schottky diodes (M flat) Toshiba CMS02                                              |
-| D3                 |     1 | 50V, 1A Schottky diode (SMA) Fairchild SS15 Diodes, Inc. B150                               |
-| D4                 |     1 | Small-signal diode (SOT23) Fairchild BAT54S Diodes, Inc. BAT54S                             |
-| GATE, SS, TP1, TP2 |     4 | Test points                                                                                 |
-| JU1-JU4            |     4 | 2-pin headers                                                                               |
-| L1, L2             |     2 | 4.7 F H, 3.5A inductors TOKO FDV0620-4R7M Sumida CDRH6D26HPNP-4R7P NEC TOKIN MPLC0730L4R7   |
-| L3                 |     1 | 22 F H, 1.6A inductor Sumida CDRH8D28NP-220N                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18, C21, C22 | 3 | 22 F F Q 20%, 25V X5R ceramic capacitors (1210) Murata GRM32ER61E226K Murata GRM32ER61E226M |
+| C19 | 1 | 10 F F Q 10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K KEMET C0805C106K4PAC |
+| C20 | 1 | 330pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H331K TDK C1608X7R1H331K |
+| C26, C27 | 2 | 12pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H120J TDK C1608C0G1H120J |
+| C28 | 1 | 15pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H150J TDK C1005C0G1H150J |
+| C36 | 0 | Not installed, through-hole OSCON capacitor (OSCON-B) |
+| D1, D2 | 2 | 30V, 3A Schottky diodes (M flat) Toshiba CMS02 |
+| D3 | 1 | 50V, 1A Schottky diode (SMA) Fairchild SS15 Diodes, Inc. B150 |
+| D4 | 1 | Small-signal diode (SOT23) Fairchild BAT54S Diodes, Inc. BAT54S |
+| GATE, SS, TP1, TP2 | 4 | Test points |
+| JU1-JU4 | 4 | 2-pin headers |
+| L1, L2 | 2 | 4.7 F H, 3.5A inductors TOKO FDV0620-4R7M Sumida CDRH6D26HPNP-4R7P NEC TOKIN MPLC0730L4R7 |
+| L3 | 1 | 22 F H, 1.6A inductor Sumida CDRH8D28NP-220N |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| N1            |     1 | High-gain, +25V npn transistor (DPAK) Fairchild KSH200 On Semi MJD200 |
-| P1            |     1 | High-gain, -25V pnp transistor (DPAK) Fairchild KSH210 On Semi MJD210 |
-| Q1            |     1 | -30V, 0.056 I p-channel MOSFET (6 SC70 PowerPAK) Vishay SiA421DJ      |
-| R1            |     1 | 365k I Q 1% resistor (0603)                                           |
-| R2            |     1 | 33.2k I Q 1% resistor (0603)                                          |
-| R3            |     1 | 39.2k I Q 1% resistor (0603)                                          |
-| R4            |     1 | 324k I Q 1% resistor (0603)                                           |
-| R5            |     1 | 182k I Q 1% resistor (0603)                                           |
-| R6, R13       |     2 | 22.1k I Q 1% resistors (0603)                                         |
-| R7, R22       |     2 | 47.5k I Q 1% resistors (0603)                                         |
-| R8            |     1 | 10k I Q 1% NTC resistor (0402) Murata NCP15XH103F03RC                 |
-| R9            |     1 | 8.25k I Q 1% resistor (0603)                                          |
-| R10, R16      |     2 | 510 I Q 5% resistors (0603)                                           |
-| R11           |     1 | 226k I Q 1% resistor (0603)                                           |
-| R12           |     1 | 10.5k I Q 1% resistor (0603)                                          |
-| R14           |     1 | 82.5k I Q 1% resistor (0603)                                          |
-| R15, R20      |     2 | 10k I Q 1% resistors (0603)                                           |
-| R17, R18      |     2 | 100k I Q 5% resistors (0603)                                          |
-| R19, R21, R24 |     0 | Not installed, resistors (0603) R19 is PC short; R21 and R24 are open |
-| R23           |     1 | 7.5k I Q 1% resistor (0603)                                           |
-| U1            |     1 | TFT LCD power supply (40 TQFN-EP*) Maxim MAX17122ETL+                 |
-| -             |     4 | Shunts                                                                |
-| -             |     1 | PCB: MAX17122 EVALUATION KIT+                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1 | 1 | High-gain, +25V npn transistor (DPAK) Fairchild KSH200 On Semi MJD200 |
+| P1 | 1 | High-gain, -25V pnp transistor (DPAK) Fairchild KSH210 On Semi MJD210 |
+| Q1 | 1 | -30V, 0.056 I p-channel MOSFET (6 SC70 PowerPAK) Vishay SiA421DJ |
+| R1 | 1 | 365k I Q 1% resistor (0603) |
+| R2 | 1 | 33.2k I Q 1% resistor (0603) |
+| R3 | 1 | 39.2k I Q 1% resistor (0603) |
+| R4 | 1 | 324k I Q 1% resistor (0603) |
+| R5 | 1 | 182k I Q 1% resistor (0603) |
+| R6, R13 | 2 | 22.1k I Q 1% resistors (0603) |
+| R7, R22 | 2 | 47.5k I Q 1% resistors (0603) |
+| R8 | 1 | 10k I Q 1% NTC resistor (0402) Murata NCP15XH103F03RC |
+| R9 | 1 | 8.25k I Q 1% resistor (0603) |
+| R10, R16 | 2 | 510 I Q 5% resistors (0603) |
+| R11 | 1 | 226k I Q 1% resistor (0603) |
+| R12 | 1 | 10.5k I Q 1% resistor (0603) |
+| R14 | 1 | 82.5k I Q 1% resistor (0603) |
+| R15, R20 | 2 | 10k I Q 1% resistors (0603) |
+| R17, R18 | 2 | 100k I Q 5% resistors (0603) |
+| R19, R21, R24 | 0 | Not installed, resistors (0603) R19 is PC short; R21 and R24 are open |
+| R23 | 1 | 7.5k I Q 1% resistor (0603) |
+| U1 | 1 | TFT LCD power supply (40 TQFN-EP*) Maxim MAX17122ETL+ |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX17122 EVALUATION KIT+ |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -106,20 +106,20 @@ Maxim Integrated Products 1
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Diodes, Inc.                                | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| KEMET Corp.                                 | 864-963-6300 | www.kemet.com               |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| NEC TOKIN America, Inc.                     | 408-324-1790 | www.nec-tokinamerica.com    |
-| ON Semiconductor                            | 602-244-6600 | www.onsemi.com              |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| Taiyo Yuden                                 | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                          | 847-297-0070 | www.tokoam.com              |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
-| Vishay                                      | 402-563-6866 | www.vishay.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| NEC TOKIN America, Inc. | 408-324-1790 | www.nec-tokinamerica.com |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17122 when contacting these component suppliers.
 
@@ -156,13 +156,13 @@ The  MAX17122  EV  kit  is  fully  assembled  and  tested.  Follow  the  steps  
 
 Table 1. Jumpers JU1 and JU2 Functions (EN1, EN2)
 
-| SHUNT POSITION   | SHUNT POSITION   | EN1 PIN                | EN2 PIN                | OUTPUTS           |
-|------------------|------------------|------------------------|------------------------|-------------------|
-| JU1              | JU2              | EN1 PIN                | EN2 PIN                | OUTPUTS           |
-| Installed        | Installed        | Connected to GND       | Connected to GND       | All disabled      |
-| Installed        | Not installed    | Connected to GND       | Internally pulled high | All disabled      |
-| Not installed    | Installed        | Internally pulled high | Connected to GND       | Step-down enabled |
-| Not installed*   | Not installed*   | Internally pulled high | Internally pulled high | All enabled       |
+| SHUNT POSITION | SHUNT POSITION | EN1 PIN | EN2 PIN | OUTPUTS |
+| - | - | - | - | - |
+| JU1 | JU2 | EN1 PIN | EN2 PIN | OUTPUTS |
+| Installed | Installed | Connected to GND | Connected to GND | All disabled |
+| Installed | Not installed | Connected to GND | Internally pulled high | All disabled |
+| Not installed | Installed | Internally pulled high | Connected to GND | Step-down enabled |
+| Not installed* | Not installed* | Internally pulled high | Internally pulled high | All enabled |
 
 <!-- image -->
 
@@ -186,10 +186,10 @@ The EV kit's step-up switching-regulator output (AVDD) is set to +15V by feedbac
 
 Table 2. Jumper JU3 Function (HVS)
 
-| SHUNT POSITION   | HVS PIN                  | RHVS OUTPUT       |
-|------------------|--------------------------|-------------------|
-| Installed        | Connected to VL          | Connected to AGND |
-| Not installed*   | Internally pulled to GND | Unconnected       |
+| SHUNT POSITION | HVS PIN | RHVS OUTPUT |
+| - | - | - |
+| Installed | Connected to VL | Connected to AGND |
+| Not installed* | Internally pulled to GND | Unconnected |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -217,10 +217,10 @@ Calculate the SET pin resister RSET (R23) as follows:
 
 Table 3. Jumper JU4 Function (NTC)
 
-| SHUNT POSITION   | THERMISTOR NETWORK   | GOFF2 OUTPUT            |
-|------------------|----------------------|-------------------------|
-| Installed*       | Connected            | Varies over temperature |
-| Not installed    | Not connected        | Fixed output            |
+| SHUNT POSITION | THERMISTOR NETWORK | GOFF2 OUTPUT |
+| - | - | - |
+| Installed* | Connected | Varies over temperature |
+| Not installed | Not connected | Fixed output |
 
 <!-- image -->
 

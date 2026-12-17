@@ -32,15 +32,15 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 0.1µF ±10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104K                   |
-| C3, C4        |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K                    |
-| C5, C8, C9    |     3 | 1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K                      |
-| C6, C7        |     2 | 1µF ±10%, 100V X7R ceramic capacitors (1206) Murata GRM31CR72A105K                     |
-| C10           |     1 | 10µF ±20%, 80V aluminum electrolytic capacitor (6.3mm X 7.7mm) Panasonic EEE-FK1K100XP |
-| C11           |     0 | Not installed, ceramic capacitor (0402)                                                |
-| C12           |     1 | 100µF ±10%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J107ME39L                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF ±10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104K |
+| C3, C4 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C5, C8, C9 | 3 | 1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K |
+| C6, C7 | 2 | 1µF ±10%, 100V X7R ceramic capacitors (1206) Murata GRM31CR72A105K |
+| C10 | 1 | 10µF ±20%, 80V aluminum electrolytic capacitor (6.3mm X 7.7mm) Panasonic EEE-FK1K100XP |
+| C11 | 0 | Not installed, ceramic capacitor (0402) |
+| C12 | 1 | 100µF ±10%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J107ME39L |
 
 <!-- image -->
 
@@ -48,33 +48,33 @@ Evaluates: MAX5988A
 
 ## Component List (continued)
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                |
-|---------------------|-------|----------------------------------------------------------------------------|
-| C13, C14            |     0 | Not installed, ceramic capacitors (1206)                                   |
-| D1, D2              |     2 | LEDs (SMB) Kingbright AA3528ACGCK                                          |
-| D3-D8               |     6 | 100V, 2A Schottky diodes (SMB) Diodes Inc. B2100                           |
-| D9                  |     0 | Not installed, zener diode (SOD323)                                        |
-| D10-D13             |     4 | 12V, 200mW zener diodes (SOD323) Diodes Inc. BZT52C12S-7-F                 |
-| DM1, DM2            |     2 | 100V, 3.5A dual n-channel MOSFETs (8 SO) Fairchild FDS86141                |
-| J1                  |     1 | RJ45 MagJack 1G Ethernet, 802.3af/at standard Bel Fuse Inc. 0826-1X1T-AC-F |
-| JU1                 |     1 | 2-pin header                                                               |
-| L1                  |     1 | 47µH, 2.5A inductor (12.4mm x 12.4mm) Sumida CDRH127NP-470MC               |
-| LDO_OUT, SLEEP, ULP |     3 | Orange miniature test points                                               |
-| Q1, Q2              |     2 | Signal n-channel MOSFETs (SOT 23) Fairchild 2N7002                         |
-| R1                  |     1 | 100kΩ ±1% resistor (0402)                                                  |
-| R2-R6               |     5 | 49.9kΩ ±1% resistors (0402)                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13, C14 | 0 | Not installed, ceramic capacitors (1206) |
+| D1, D2 | 2 | LEDs (SMB) Kingbright AA3528ACGCK |
+| D3-D8 | 6 | 100V, 2A Schottky diodes (SMB) Diodes Inc. B2100 |
+| D9 | 0 | Not installed, zener diode (SOD323) |
+| D10-D13 | 4 | 12V, 200mW zener diodes (SOD323) Diodes Inc. BZT52C12S-7-F |
+| DM1, DM2 | 2 | 100V, 3.5A dual n-channel MOSFETs (8 SO) Fairchild FDS86141 |
+| J1 | 1 | RJ45 MagJack 1G Ethernet, 802.3af/at standard Bel Fuse Inc. 0826-1X1T-AC-F |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 47µH, 2.5A inductor (12.4mm x 12.4mm) Sumida CDRH127NP-470MC |
+| LDO_OUT, SLEEP, ULP | 3 | Orange miniature test points |
+| Q1, Q2 | 2 | Signal n-channel MOSFETs (SOT 23) Fairchild 2N7002 |
+| R1 | 1 | 100kΩ ±1% resistor (0402) |
+| R2-R6 | 5 | 49.9kΩ ±1% resistors (0402) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Bel Fuse Inc.                          | 201-432-0463 | www.belfuse.com             |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Kingbright Corporation                 | 909-468-0500 | www.kingbrightusa.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bel Fuse Inc. | 201-432-0463 | www.belfuse.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Kingbright Corporation | 909-468-0500 | www.kingbrightusa.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
 
 Note: Indicate that you are using the MAX5988A when contacting these component suppliers.
 
@@ -82,25 +82,25 @@ Evaluates: MAX5988A
 
 *EP = Exposed pad.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                |
-|----------------|-------|--------------------------------------------------------------------------------------------|
-| R7-R9, R12-R14 |     6 | 0Ω ±1% resistors (0603)                                                                    |
-| R10, R11       |     0 | Not installed, resistors (0603)                                                            |
-| R15-R18        |     4 | 499kΩ ±1% resistors (0402)                                                                 |
-| R19-R21        |     3 | 24.9kΩ ±1% resistors (0402)                                                                |
-| R22            |     1 | 1kΩ ±1% resistor (0603)                                                                    |
-| R23, R25, R28  |     0 | Not installed, resistors (0402)                                                            |
-| R24            |     1 | 0Ω ±1% resistor (0402)                                                                     |
-| R26            |     1 | 2.49kΩ ±1% resistor (0402)                                                                 |
-| R27            |     1 | 7.5kΩ ±1% resistor (0402)                                                                  |
-| R29, R30       |     2 | 10kΩ ±1% resistors (0402)                                                                  |
-| R31            |     1 | 60.4kΩ ±1% resistor (0603)                                                                 |
-| SW1            |     0 | Not installed, 6mm tact 160GF switch (H = 4.3MM) Omron Electronics Inc. ECB Div: B3S-1000P |
-| U1             |     1 | PD with integrated DC-DC converter (20 TQFN-EP*) Maxim MAX5988A                            |
-| VDD1, VOUT1    |     2 | Red test points                                                                            |
-| VSS            |     1 | Green miniature test point                                                                 |
-| VSS, VSS1      |     2 | Black test points                                                                          |
-| -              |     1 | PCB: MAX5988A EVALUATION KIT                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7-R9, R12-R14 | 6 | 0Ω ±1% resistors (0603) |
+| R10, R11 | 0 | Not installed, resistors (0603) |
+| R15-R18 | 4 | 499kΩ ±1% resistors (0402) |
+| R19-R21 | 3 | 24.9kΩ ±1% resistors (0402) |
+| R22 | 1 | 1kΩ ±1% resistor (0603) |
+| R23, R25, R28 | 0 | Not installed, resistors (0402) |
+| R24 | 1 | 0Ω ±1% resistor (0402) |
+| R26 | 1 | 2.49kΩ ±1% resistor (0402) |
+| R27 | 1 | 7.5kΩ ±1% resistor (0402) |
+| R29, R30 | 2 | 10kΩ ±1% resistors (0402) |
+| R31 | 1 | 60.4kΩ ±1% resistor (0603) |
+| SW1 | 0 | Not installed, 6mm tact 160GF switch (H = 4.3MM) Omron Electronics Inc. ECB Div: B3S-1000P |
+| U1 | 1 | PD with integrated DC-DC converter (20 TQFN-EP*) Maxim MAX5988A |
+| VDD1, VOUT1 | 2 | Red test points |
+| VSS | 1 | Green miniature test point |
+| VSS, VSS1 | 2 | Black test points |
+| - | 1 | PCB: MAX5988A EVALUATION KIT |
 
 │
 
@@ -162,17 +162,17 @@ Evaluates: MAX5988A
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5988AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

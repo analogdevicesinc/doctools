@@ -9,25 +9,25 @@ This document provides a list of equipment required to evaluate the device, a st
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE                   |
-|------------|--------------|---------------------------|
-| Johnson    | 507-833-8822 | www.johnsoncomponents.com |
-| Murata     | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 ## MAX9987 Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                               |
-|---------------------------------|-------|---------------------------------------------------------------------------|
-| C1, C6                          |     2 | 0.1µF ±5% capacitors (0603) Murata GRM188R71C104K                         |
-| C2, C4, C5, C7, C8, C9, C12-C15 |    10 | 47pF ±5% capacitors (0603) Murata GRM1885C1H470J                          |
-| C3                              |     1 | 100pF ±5% capacitors (0603) Murata GRM1885C1H101J                         |
-| C10, C11                        |     2 | 5pF ±0.25pF capacitors (0603) Murata GRM1885C11H5R0C                      |
-| J1-J4                           |     4 | PC board edge-mount SMA connectors (Flat tab launch) Johnson 142-0741-856 |
-| R1, R2, R4, R5                  |     4 | Not installed                                                             |
-| R3                              |     1 | 100 Ω ±5% resistor (0603)                                                 |
-| TP1                             |     1 | Large test point for 0.062in PC board (red) Mouser 151-107                |
-| TP2                             |     1 | Large test point for 0.062in PC board (black) Mouser 151-103              |
-| U1                              |     1 | MAX9987EGP-T                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 0.1µF ±5% capacitors (0603) Murata GRM188R71C104K |
+| C2, C4, C5, C7, C8, C9, C12-C15 | 10 | 47pF ±5% capacitors (0603) Murata GRM1885C1H470J |
+| C3 | 1 | 100pF ±5% capacitors (0603) Murata GRM1885C1H101J |
+| C10, C11 | 2 | 5pF ±0.25pF capacitors (0603) Murata GRM1885C11H5R0C |
+| J1-J4 | 4 | PC board edge-mount SMA connectors (Flat tab launch) Johnson 142-0741-856 |
+| R1, R2, R4, R5 | 4 | Not installed |
+| R3 | 1 | 100 Ω ±5% resistor (0603) |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107 |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103 |
+| U1 | 1 | MAX9987EGP-T |
 
 - ♦ Fully Assembled and Tested
 - ♦ Two-Way Power Splitting
@@ -42,24 +42,24 @@ This document provides a list of equipment required to evaluate the device, a st
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | IC PACKAGE   | FREQUENCY RANGE(MHz)   |
-|--------------|--------------------|--------------|------------------------|
-| MAX9987EVKIT | -40 ° C to +85 ° C | 20 QFN       | 700 to1100             |
-| MAX9988EVKIT | -40 ° C to +85 ° C | 20 QFN       | 1500 to 2200           |
+| PART | TEMP RANGE | IC PACKAGE | FREQUENCY RANGE(MHz) |
+| - | - | - | - |
+| MAX9987EVKIT | -40 ° C to +85 ° C | 20 QFN | 700 to1100 |
+| MAX9988EVKIT | -40 ° C to +85 ° C | 20 QFN | 1500 to 2200 |
 
 ## MAX9988 Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                               |
-|---------------------------------|-------|---------------------------------------------------------------------------|
-| C1, C3, C6                      |     3 | 0.1µF ±5% capacitors (0603) Murata GRM188R71C104K                         |
-| C2, C4, C5, C7, C8, C9, C12-C15 |    10 | 22pF ±5% capacitors (0603) Murata GRM1885C1H220J                          |
-| C10, C11                        |     2 | 10pF ±5% capacitors (0603) Murata GRM1885C1H100J                          |
-| J1-J4                           |     4 | PC board edge-mount SMA connectors (Flat tab launch) Johnson 142-0741-856 |
-| R1, R2, R4, R5                  |     4 | Not installed                                                             |
-| R3                              |     1 | 100 Ω ±5% resistor (0603)                                                 |
-| TP1                             |     1 | Large test point for 0.062in PC board (red) Mouser 151-107                |
-| TP2                             |     1 | Large test point for 0.062in PC board (black) Mouser 151-103              |
-| U1                              |     1 | MAX9988EGP-T                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C6 | 3 | 0.1µF ±5% capacitors (0603) Murata GRM188R71C104K |
+| C2, C4, C5, C7, C8, C9, C12-C15 | 10 | 22pF ±5% capacitors (0603) Murata GRM1885C1H220J |
+| C10, C11 | 2 | 10pF ±5% capacitors (0603) Murata GRM1885C1H100J |
+| J1-J4 | 4 | PC board edge-mount SMA connectors (Flat tab launch) Johnson 142-0741-856 |
+| R1, R2, R4, R5 | 4 | Not installed |
+| R3 | 1 | 100 Ω ±5% resistor (0603) |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107 |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103 |
+| U1 | 1 | MAX9988EGP-T |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -104,15 +104,15 @@ This section provides a step-by-step guide to testing the basic functionality of
 
 ## Table 1. List of Required Equipment
 
-| EQUIPMENT          |   QTY | DESCRIPTION                    |
-|--------------------|-------|--------------------------------|
-| HP E3631A          |     1 | Power supply                   |
-| Fluke 75 series II |     1 | Digital MultiMeter             |
-| HP/Agilent 8648B   |     1 | RF signal generator            |
-| HP 437B            |     1 | RF power meter                 |
-| HP 8482A           |     1 | High-power sensor (power head) |
-| 20dB pad           |     1 | 20dB (1W) attenuators          |
-| 50 Ω termination   |     1 | 50 Ω (1W) termination          |
+| EQUIPMENT | QTY | DESCRIPTION |
+| - | - | - |
+| HP E3631A | 1 | Power supply |
+| Fluke 75 series II | 1 | Digital MultiMeter |
+| HP/Agilent 8648B | 1 | RF signal generator |
+| HP 437B | 1 | RF power meter |
+| HP 8482A | 1 | High-power sensor (power head) |
+| 20dB pad | 1 | 20dB (1W) attenuators |
+| 50 Ω termination | 1 | 50 Ω (1W) termination |
 
 ## Layout Considerations
 

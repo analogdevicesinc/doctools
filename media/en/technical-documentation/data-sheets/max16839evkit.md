@@ -23,36 +23,36 @@ The  EV  kit  eases  evaluation  of  the  MAX16839  PWM dimming-control  feature
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16839EVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| C1            |     1 | 1 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K                |
-| C2, C3, C4    |     3 | 0.022 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM216R71H223K           |
-| C5, C6, C7    |     3 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GCM21BR71H104K             |
-| D1            |     1 | 60V, 1A Schottky diode (SMA) Central Semi CMSH1-60M LEAD FREE (Top Mark: CS60M)    |
-| D2            |     1 | 15V Q 5%, 250mW zener diode (SOD523) Central Semi CMOZ15V LEAD FREE (Top Mark: H0) |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                      |
-| JU4-JU11      |     8 | 2-pin headers                                                                      |
-| L1            |     1 | 80V, 500mA common-mode choke TDK ZJYS81R5-2P24-G01                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K |
+| C2, C3, C4 | 3 | 0.022 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM216R71H223K |
+| C5, C6, C7 | 3 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GCM21BR71H104K |
+| D1 | 1 | 60V, 1A Schottky diode (SMA) Central Semi CMSH1-60M LEAD FREE (Top Mark: CS60M) |
+| D2 | 1 | 15V Q 5%, 250mW zener diode (SOD523) Central Semi CMOZ15V LEAD FREE (Top Mark: H0) |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4-JU11 | 8 | 2-pin headers |
+| L1 | 1 | 80V, 500mA common-mode choke TDK ZJYS81R5-2P24-G01 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                   |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------|
-| P1            |     1 | 60V 1.25A p-channel MOSFET (SOT23) Fairchild FDN5618P (Top Mark: 618)                                         |
-| Q1            |     1 | 65V 100mA npn transistor (SOT23) Central Semi BC846A TR (Top Mark: 1A) or Fairchild BC846AMTF (Top Mark: 8AA) |
-| R1, R3, R5    |     3 | 4.12 I Q 1% resistors (0603)                                                                                  |
-| R2, R4, R6    |     3 | 2.05 I Q 1% resistors (0603)                                                                                  |
-| R7, R9, R10   |     3 | 10k I Q 5% resistors (1206)                                                                                   |
-| R8            |     1 | 2.2k I Q 5% resistor (2010)                                                                                   |
-| U1, U2, U3    |     3 | Programmable LED current regulators (6 TDFN-EP*) Maxim MAX16839ATT+ (Pkg. Code: T633+2)                       |
-| -             |    11 | Shunts (JU1-JU11)                                                                                             |
-| -             |     1 | PCB: MAX16839 EVALUATION KIT+                                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P1 | 1 | 60V 1.25A p-channel MOSFET (SOT23) Fairchild FDN5618P (Top Mark: 618) |
+| Q1 | 1 | 65V 100mA npn transistor (SOT23) Central Semi BC846A TR (Top Mark: 1A) or Fairchild BC846AMTF (Top Mark: 8AA) |
+| R1, R3, R5 | 3 | 4.12 I Q 1% resistors (0603) |
+| R2, R4, R6 | 3 | 2.05 I Q 1% resistors (0603) |
+| R7, R9, R10 | 3 | 10k I Q 5% resistors (1206) |
+| R8 | 1 | 2.2k I Q 5% resistor (2010) |
+| U1, U2, U3 | 3 | Programmable LED current regulators (6 TDFN-EP*) Maxim MAX16839ATT+ (Pkg. Code: T633+2) |
+| - | 11 | Shunts (JU1-JU11) |
+| - | 1 | PCB: MAX16839 EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,12 +60,12 @@ The  EV  kit  eases  evaluation  of  the  MAX16839  PWM dimming-control  feature
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16839 when contacting these component suppliers.
 
@@ -130,19 +130,19 @@ where  ILED\_  is  the  desired  HB  LED  current  in  amps ((ILED1,  ILED2,  an
 
 ## Table 1. Channel 1 HB LED Current (JU1)
 
-| SHUNT POSITION   | CS PIN          |   HB LED CURRENT (mA) |
-|------------------|-----------------|-----------------------|
-| 1-2*             | Connected to R2 |                   100 |
-| 2-3              | Connected to R1 |                    50 |
+| SHUNT POSITION | CS PIN | HB LED CURRENT (mA) |
+| - | - | - |
+| 1-2* | Connected to R2 | 100 |
+| 2-3 | Connected to R1 | 50 |
 
 * Default position.
 
 ## Table 2. Channel 2 HB LED Current (JU2)
 
-| SHUNT POSITION   | CS PIN          |   HB LED CURRENT (mA) |
-|------------------|-----------------|-----------------------|
-| 1-2*             | Connected to R4 |                   100 |
-| 2-3              | Connected to R3 |                    50 |
+| SHUNT POSITION | CS PIN | HB LED CURRENT (mA) |
+| - | - | - |
+| 1-2* | Connected to R4 | 100 |
+| 2-3 | Connected to R3 | 50 |
 
 <!-- image -->
 
@@ -160,19 +160,19 @@ The  EV  kit  features  three  independent  PWM  PCB  pads and  jumpers  for  ac
 
 ## Table 3. Channel 3 HB LED Current (JU3)
 
-| SHUNT POSITION   | CS PIN          |   HB LED CURRENT (mA) |
-|------------------|-----------------|-----------------------|
-| 1-2*             | Connected to R6 |                   100 |
-| 2-3              | Connected to R5 |                    50 |
+| SHUNT POSITION | CS PIN | HB LED CURRENT (mA) |
+| - | - | - |
+| 1-2* | Connected to R6 | 100 |
+| 2-3 | Connected to R5 | 50 |
 
 * Default position.
 
 ## Table 4. Fault FLTS1, FLTS2, FLTS3 (JU6, JU7)
 
-| SHUNT POSITION   | U1, U2, AND U3 FLTS PINS   | FAULT OPERATION   |
-|------------------|----------------------------|-------------------|
-| Installed        | Connected together         | Simultaneous      |
-| Not installed*   | Independent                | Independent       |
+| SHUNT POSITION | U1, U2, AND U3 FLTS PINS | FAULT OPERATION |
+| - | - | - |
+| Installed | Connected together | Simultaneous |
+| Not installed* | Independent | Independent |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -192,10 +192,10 @@ The EV kit features a power-supply chopper    circuit for the  VIN  input  suppl
 
 Table 5. DIM1, DIM2, DIM3 (JU4, JU5)
 
-| SHUNT POSITION   | U1, U2, AND U3 DIM PINS   | DIM OPERATION   |
-|------------------|---------------------------|-----------------|
-| Installed        | Connected together        | Synchronous     |
-| Not installed*   | Independent               | Independent     |
+| SHUNT POSITION | U1, U2, AND U3 DIM PINS | DIM OPERATION |
+| - | - | - |
+| Installed | Connected together | Synchronous |
+| Not installed* | Independent | Independent |
 
 To use the chopper circuit, connect a function generator with a digital signal to the CHOP and GND PCB pads. Use  a  3V  to  5V  low-frequency  pulse-width-modulated (PWM) signal to switch the chopper circuit on/off.
 
@@ -212,10 +212,10 @@ The EV kit features PCB pads and jumpers for cascading multiple kits. To cascade
 
 ## Table 6. Chopper-Circuit Operation (JU11)
 
-| SHUNT POSITION   | MOSFET P1/ BIASING RESISTOR R8   | CHOPPER- CIRCUIT OPERATION   |
-|------------------|----------------------------------|------------------------------|
-| Installed        | Connected to ground              | Bypassed                     |
-| Not installed*   | Connected to Q1                  | Running                      |
+| SHUNT POSITION | MOSFET P1/ BIASING RESISTOR R8 | CHOPPER- CIRCUIT OPERATION |
+| - | - | - |
+| Installed | Connected to ground | Bypassed |
+| Not installed* | Connected to Q1 | Running |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -255,10 +255,10 @@ Figure 4. MAX16839 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                        | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------|-----------------|
-|                 0 | 9/09            | Initial release                                    | -               |
-|                 1 | 5/10            | Updated data sheet based on new revision of the IC | 2, 3            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/09 | Initial release | - |
+| 1 | 5/10 | Updated data sheet based on new revision of the IC | 2, 3 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

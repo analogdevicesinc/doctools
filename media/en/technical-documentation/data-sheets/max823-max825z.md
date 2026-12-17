@@ -17,15 +17,15 @@ Computers and Controllers Embedded Controllers Intelligent Instruments Automotiv
 
 ## Reset Threshold Table
 
-| SUFFIX        |   RESET THRESHOLD (V) |
-|---------------|-----------------------|
-| L             |                  4.63 |
-| M             |                  4.38 |
-| T             |                  3.08 |
-| S             |                  2.93 |
-| R             |                  2.63 |
-| Z (SC70 only) |                  2.32 |
-| Y (SC70 only) |                  2.19 |
+| SUFFIX | RESET THRESHOLD (V) |
+| - | - |
+| L | 4.63 |
+| M | 4.38 |
+| T | 3.08 |
+| S | 2.93 |
+| R | 2.63 |
+| Z (SC70 only) | 2.32 |
+| Y (SC70 only) | 2.19 |
 
 ## Features
 
@@ -41,11 +41,11 @@ Computers and Controllers Embedded Controllers Intelligent Instruments Automotiv
 
 ## Ordering Information
 
-| PART †        | TEMP. RANGE     | PIN-PACKAGE   |
-|---------------|-----------------|---------------|
-| MAX823 _EXK-T | -40°C to +85°C  | 5 SC70-5      |
-| MAX823_EUK-T  | -40°C to +125°C | 5 SOT23-5     |
-| MAX824 _EXK-T | -40°C to +85°C  | 5 SC70-5      |
+| PART † | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX823 _EXK-T | -40°C to +85°C | 5 SC70-5 |
+| MAX823_EUK-T | -40°C to +125°C | 5 SOT23-5 |
+| MAX824 _EXK-T | -40°C to +85°C | 5 SC70-5 |
 
 † Insert the desired suffix letter (from the Reset Threshold table) into the blank to complete the part number. All devices are available in tape-and-reel only. There is a 2500 piece minimum order increment. Devices are available in both leaded and lead-free packaging. Specify lead-free by replacing '-T' with '+T' when ordering.
 
@@ -53,12 +53,12 @@ Ordering Information continued at end of data sheet.
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Selector Guide
 
-| FUNCTION           | MAX823   | MAX824   | MAX825   |
-|--------------------|----------|----------|----------|
-| Active-Low Reset   | ✔        | ✔        | ✔        |
-| Active-High Reset  | -        | ✔        | ✔        |
-| Watchdog Input     | ✔        | ✔        | -        |
-| Manual Reset Input | ✔        | -        | ✔        |
+| FUNCTION | MAX823 | MAX824 | MAX825 |
+| - | - | - | - |
+| Active-Low Reset | ✔ | ✔ | ✔ |
+| Active-High Reset | - | ✔ | ✔ |
+| Watchdog Input | ✔ | ✔ | - |
+| Manual Reset Input | ✔ | - | ✔ |
 
 Typical Operating Circuit appears at end of data sheet. Marking Information appears at end of data sheet.
 
@@ -76,13 +76,13 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| V CC ........................................................................-0.3V to +6.0V   | 5-Pin SOT23 (derate 7.1mW/ ° C above +70 ° C).............571mW                   |
-|-----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------|
-| All Other Pins..............................................-0.3V to (V CC + 0.3V)            | Operating Temperature Range                                                       |
-| Input Current, All Pins Except RESET and RESET ..............20mA                             | MAX82_EXK......................................................-40 ° C to +85 ° C |
-| Output Current, RESET, RESET ..........................................20mA                   | MAX82_EUK ...................................................-40 ° C to +125 ° C  |
-| Continuous Power Dissipation (T A = +70 ° C)                                                  | Storage Temperature Range.............................-65 ° C to +150 ° C         |
-| 5-Pin SC70 (derate 3.1mW/ ° C above +70 ° C)...............247mW                              | Lead Temperature (soldering, 10s) .................................+300 ° C       |
+| V CC ........................................................................-0.3V to +6.0V | 5-Pin SOT23 (derate 7.1mW/ ° C above +70 ° C).............571mW |
+| - | - |
+| All Other Pins..............................................-0.3V to (V CC + 0.3V) | Operating Temperature Range |
+| Input Current, All Pins Except RESET and RESET ..............20mA | MAX82_EXK......................................................-40 ° C to +85 ° C |
+| Output Current, RESET, RESET ..........................................20mA | MAX82_EUK ...................................................-40 ° C to +125 ° C |
+| Continuous Power Dissipation (T A = +70 ° C) | Storage Temperature Range.............................-65 ° C to +150 ° C |
+| 5-Pin SC70 (derate 3.1mW/ ° C above +70 ° C)...............247mW | Lead Temperature (soldering, 10s) .................................+300 ° C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -90,32 +90,32 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +4.75V to +5.5V for MAX82\_L, VCC = +4.5V to +5.5V for MAX82\_M, VCC = +3.15V to +3.6V for MAX82\_T, VCC = +3V to  +3.6V for MAX82\_S, VCC = +2.7V to +3.6V for MAX82\_R, VCC = +2.38V to +2.75V for MAX82\_Z, VCC = +2.25V to +2.75V for MAX82\_Y, TA = TMIN to TMAX, TA = -40 ° C to +85 ° C (SC70), TA = -40 ° C to +125 ° C (SOT23), unless otherwise noted. Typical values are at TA = +25 ° C.) (Note 1)
 
-| PARAMETER               | SYMBOL   | CONDITIONS             | CONDITIONS                      |   MIN |   TYP |   MAX | UNITS   |
-|-------------------------|----------|------------------------|---------------------------------|-------|-------|-------|---------|
-| Operating Voltage Range | V CC     | T A = 0°C to +70°C     | T A = 0°C to +70°C              |   1.0 |       |   5.5 | V       |
-|                         |          | T A = T MIN to T MAX   | T A = T MIN to T MAX            |   1.2 |       |       | V       |
-| Current (SOT23 Only)    | I SUPPLY | WDI and MR unconnected | MAX823L/M MAX824L/M             |       |    10 |    24 | µA      |
-| Current (SOT23 Only)    |          | WDI and MR unconnected | MAX823T/S/R/Z/Y MAX824T/S/R/Z/Y |       |     5 |    12 | µA      |
-| Current (SOT23 Only)    |          | MR unconnected         | MAX825L/M                       |       |   4.5 |    12 | µA      |
-| Current (SOT23 Only)    |          | MR unconnected         | MAX825T/S/R/Z/Y                 |       |     3 |     8 | µA      |
-| Supply Current Only)    | I SUPPLY | WDI and MR unconnected | MAX823L/M MAX824L/M             |       |     6 |    17 | µA      |
-| (SC70                   |          | WDI and MR unconnected | MAX823T/S/R/Z/Y MAX824T/S/R/Z/Y |       |     4 |    12 | µA      |
-| Supply Current Only)    |          | MR unconnected         | MAX825L/M                       |       |     3 |     8 |         |
-| Supply Current Only)    |          | MR unconnected         | MAX825T/S/R/Z/Y                 |       |     2 |     6 |         |
-| Reset Threshold         |          | MAX82_L                | T A = +25°C                     |  4.56 |  4.63 |  4.70 | V       |
-| Reset Threshold         |          |                        | T A = T MIN to T MAX            |  4.50 |       |  4.75 | V       |
-| Reset Threshold         |          | MAX82_M                | T A = +25°C                     |  4.31 |  4.38 |  4.45 |         |
-| Reset Threshold         |          | MAX82_M                | T A = T MIN to T MAX            |  4.25 |       |  4.50 |         |
-| Reset Threshold         |          | MAX82_T                | T A = +25°C                     |  3.04 |  3.08 |  3.11 |         |
-| Reset Threshold         |          | MAX82_T                | T A = T MIN to T MAX            |  3.00 |       |  3.15 |         |
-| Reset Threshold         | V RST    | MAX82_S                | T A = +25°C                     |  2.89 |  2.93 |  2.96 |         |
-| Reset Threshold         | V RST    | MAX82_S                | T A = T MIN to T MAX            |  2.85 |       |  3.00 |         |
-| Reset Threshold         |          | MAX82_R                | T A = +25°C                     |  2.59 |  2.63 |  2.66 |         |
-| Reset Threshold         |          | MAX82_R                | T A = T MIN to T MAX            |  2.55 |       |  2.70 |         |
-| Reset Threshold         |          | MAX82_Z (SC70 only)    | T A = +25°C                     |  2.28 |  2.32 |  2.35 |         |
-| Reset Threshold         |          | MAX82_Z (SC70 only)    | T A = T MIN to T MAX            |  2.25 |       |  2.38 |         |
-| Reset Threshold         |          | MAX82_Y                | T A = +25°C                     |  2.16 |  2.19 |  2.22 |         |
-| Reset Threshold         |          | (SC70 only)            | T A = T MIN to T MAX            |  2.13 |       |  2.25 |         |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Operating Voltage Range | V CC | T A = 0°C to +70°C | T A = 0°C to +70°C | 1.0 |  | 5.5 | V |
+|  |  | T A = T MIN to T MAX | T A = T MIN to T MAX | 1.2 |  |  | V |
+| Current (SOT23 Only) | I SUPPLY | WDI and MR unconnected | MAX823L/M MAX824L/M |  | 10 | 24 | µA |
+| Current (SOT23 Only) |  | WDI and MR unconnected | MAX823T/S/R/Z/Y MAX824T/S/R/Z/Y |  | 5 | 12 | µA |
+| Current (SOT23 Only) |  | MR unconnected | MAX825L/M |  | 4.5 | 12 | µA |
+| Current (SOT23 Only) |  | MR unconnected | MAX825T/S/R/Z/Y |  | 3 | 8 | µA |
+| Supply Current Only) | I SUPPLY | WDI and MR unconnected | MAX823L/M MAX824L/M |  | 6 | 17 | µA |
+| (SC70 |  | WDI and MR unconnected | MAX823T/S/R/Z/Y MAX824T/S/R/Z/Y |  | 4 | 12 | µA |
+| Supply Current Only) |  | MR unconnected | MAX825L/M |  | 3 | 8 |  |
+| Supply Current Only) |  | MR unconnected | MAX825T/S/R/Z/Y |  | 2 | 6 |  |
+| Reset Threshold |  | MAX82_L | T A = +25°C | 4.56 | 4.63 | 4.70 | V |
+| Reset Threshold |  |  | T A = T MIN to T MAX | 4.50 |  | 4.75 | V |
+| Reset Threshold |  | MAX82_M | T A = +25°C | 4.31 | 4.38 | 4.45 |  |
+| Reset Threshold |  | MAX82_M | T A = T MIN to T MAX | 4.25 |  | 4.50 |  |
+| Reset Threshold |  | MAX82_T | T A = +25°C | 3.04 | 3.08 | 3.11 |  |
+| Reset Threshold |  | MAX82_T | T A = T MIN to T MAX | 3.00 |  | 3.15 |  |
+| Reset Threshold | V RST | MAX82_S | T A = +25°C | 2.89 | 2.93 | 2.96 |  |
+| Reset Threshold | V RST | MAX82_S | T A = T MIN to T MAX | 2.85 |  | 3.00 |  |
+| Reset Threshold |  | MAX82_R | T A = +25°C | 2.59 | 2.63 | 2.66 |  |
+| Reset Threshold |  | MAX82_R | T A = T MIN to T MAX | 2.55 |  | 2.70 |  |
+| Reset Threshold |  | MAX82_Z (SC70 only) | T A = +25°C | 2.28 | 2.32 | 2.35 |  |
+| Reset Threshold |  | MAX82_Z (SC70 only) | T A = T MIN to T MAX | 2.25 |  | 2.38 |  |
+| Reset Threshold |  | MAX82_Y | T A = +25°C | 2.16 | 2.19 | 2.22 |  |
+| Reset Threshold |  | (SC70 only) | T A = T MIN to T MAX | 2.13 |  | 2.25 |  |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -127,31 +127,31 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +4.75V to +5.5V for MAX82\_L, VCC = +4.5V to +5.5V for MAX82\_M, VCC = +3.15V to +3.6V for MAX82\_T, VCC = +3V to  +3.6V for MAX82\_S, VCC = +2.7V to +3.6V for MAX82\_R, VCC = +2.38V to +2.75V for MAX82\_Z, VCC = +2.25V to +2.75V for MAX82\_Y, TA = TMIN to TMAX, TA = -40 ° C to +85 ° C (SC70), TA = -40 ° C to +125 ° C (SOT23), unless otherwise noted. Typical values are at TA = +25 ° C.) (Note 1)
 
-| PARAMETER                                   | SYMBOL                         | CONDITIONS                                                                      | MIN                            | TYP                            | MAX                            | UNITS                          |
-|---------------------------------------------|--------------------------------|---------------------------------------------------------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|
-| Reset Threshold Hysteresis                  |                                | MAX82_L/M                                                                       |                                | 10                             |                                | mV                             |
-| Reset Threshold Hysteresis                  |                                | MAX82_T/S/R/Z/Y                                                                 |                                | 5                              |                                | mV                             |
-| Reset Threshold Temperature Coefficient     |                                |                                                                                 |                                | 40                             |                                | ppm/ ° C                       |
-| Reset Timeout Period                        | t RP                           |                                                                                 | 140                            | 200                            | 280                            | ms                             |
-| V CC to RESET Delay                         |                                | V RST - V CC = 100mV                                                            |                                | 20                             |                                | µ s                            |
-|                                             | V OH                           | MAX82_L/M, V CC = V RST max, I SOURCE = 120 µ A                                 | V CC - 1.5                     | V CC - 1.5                     |                                | V                              |
-|                                             | V OH                           | MAX82_T/S/R/Z/Y, V CC = V RST max, I SOURCE = 30 µ A                            | 0.8 ✕ V CC                     | 0.8 ✕ V CC                     |                                | V                              |
-|                                             | V OL                           | MAX82_L/M, V CC = V RST min, I SINK = 3.2mA                                     |                                |                                | 0.4                            | V                              |
-| RESET Output Voltage                        | V OL                           | MAX82_T/S/R/Z/Y V CC = V RST min, I SINK = 1.2mA                                |                                |                                | 0.3                            | V                              |
-|                                             | V OL                           | T A = 0 ° C to +70 ° C, V CC = 1V, V CC falling, I SINK = 50 µ A                |                                |                                | 0.3                            | V                              |
-|                                             |                                | T A = T MIN to T MAX , V CC = 1.2V, V CC falling, V BATT = 0V, I SINK = 100 µ A |                                |                                |                                | V                              |
-| RESET Output Short-Circuit Current (Note 2) | I SOURCE                       | MAX82_L/M, RESET = 0V, V CC = 5.5V                                              |                                |                                | 800                            | µ A                            |
-| RESET Output Short-Circuit Current (Note 2) | I SOURCE                       | MAX82_T/S/R/Z/Y, RESET = 0V, V CC = 3.6V                                        |                                |                                | 400                            | µ A                            |
-| RESET Output Voltage                        | V OH                           | V CC > 1.8V, I SOURCE = 150 µ A                                                 | 0.8 ✕ V CC                     |                                |                                | V                              |
-| RESET Output Voltage                        | V OL                           | MAX824L/M, MAX825L/M, V CC = V RST max, I SINK = 3.2mA                          |                                | 0.4                            |                                | V                              |
-| RESET Output Voltage                        | V OL                           | MAX824T/S/R/Z/Y, MAX825T/S/R/Z/Y, V CC = V RST max, I SINK = 1.2mA              |                                | 0.3                            |                                | V                              |
-| WATCHDOG INPUT (MAX823/MAX824)              | WATCHDOG INPUT (MAX823/MAX824) | WATCHDOG INPUT (MAX823/MAX824)                                                  | WATCHDOG INPUT (MAX823/MAX824) | WATCHDOG INPUT (MAX823/MAX824) | WATCHDOG INPUT (MAX823/MAX824) | WATCHDOG INPUT (MAX823/MAX824) |
-| Watchdog Timeout Period                     | t WD                           |                                                                                 | 1.12                           | 1.60                           | 2.40                           | s                              |
-| WDI Pulse Width                             | t WDI                          | V IL = 0.4V, V IH = 0.8 ✕ V CC                                                  | 50                             |                                |                                | ns                             |
-| WDI Input Voltage (Note 3)                  | V IL                           |                                                                                 | 0.3 ✕ V CC                     | 0.3 ✕ V CC                     | 0.3 ✕ V CC                     | V                              |
-| WDI Input Voltage (Note 3)                  | V IH                           |                                                                                 | 0.7 ✕ V CC                     | 0.7 ✕ V CC                     |                                | V                              |
-| WDI Input Current (Note 4)                  |                                | WDI = V CC , time average                                                       | 120                            |                                | 160                            | µ A                            |
-| WDI Input Current (Note 4)                  |                                | WDI = 0, time average                                                           | -20                            | -15                            |                                | µ A                            |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Reset Threshold Hysteresis |  | MAX82_L/M |  | 10 |  | mV |
+| Reset Threshold Hysteresis |  | MAX82_T/S/R/Z/Y |  | 5 |  | mV |
+| Reset Threshold Temperature Coefficient |  |  |  | 40 |  | ppm/ ° C |
+| Reset Timeout Period | t RP |  | 140 | 200 | 280 | ms |
+| V CC to RESET Delay |  | V RST - V CC = 100mV |  | 20 |  | µ s |
+|  | V OH | MAX82_L/M, V CC = V RST max, I SOURCE = 120 µ A | V CC - 1.5 | V CC - 1.5 |  | V |
+|  | V OH | MAX82_T/S/R/Z/Y, V CC = V RST max, I SOURCE = 30 µ A | 0.8 ✕ V CC | 0.8 ✕ V CC |  | V |
+|  | V OL | MAX82_L/M, V CC = V RST min, I SINK = 3.2mA |  |  | 0.4 | V |
+| RESET Output Voltage | V OL | MAX82_T/S/R/Z/Y V CC = V RST min, I SINK = 1.2mA |  |  | 0.3 | V |
+|  | V OL | T A = 0 ° C to +70 ° C, V CC = 1V, V CC falling, I SINK = 50 µ A |  |  | 0.3 | V |
+|  |  | T A = T MIN to T MAX , V CC = 1.2V, V CC falling, V BATT = 0V, I SINK = 100 µ A |  |  |  | V |
+| RESET Output Short-Circuit Current (Note 2) | I SOURCE | MAX82_L/M, RESET = 0V, V CC = 5.5V |  |  | 800 | µ A |
+| RESET Output Short-Circuit Current (Note 2) | I SOURCE | MAX82_T/S/R/Z/Y, RESET = 0V, V CC = 3.6V |  |  | 400 | µ A |
+| RESET Output Voltage | V OH | V CC > 1.8V, I SOURCE = 150 µ A | 0.8 ✕ V CC |  |  | V |
+| RESET Output Voltage | V OL | MAX824L/M, MAX825L/M, V CC = V RST max, I SINK = 3.2mA |  | 0.4 |  | V |
+| RESET Output Voltage | V OL | MAX824T/S/R/Z/Y, MAX825T/S/R/Z/Y, V CC = V RST max, I SINK = 1.2mA |  | 0.3 |  | V |
+| WATCHDOG INPUT (MAX823/MAX824) | WATCHDOG INPUT (MAX823/MAX824) | WATCHDOG INPUT (MAX823/MAX824) | WATCHDOG INPUT (MAX823/MAX824) | WATCHDOG INPUT (MAX823/MAX824) | WATCHDOG INPUT (MAX823/MAX824) | WATCHDOG INPUT (MAX823/MAX824) |
+| Watchdog Timeout Period | t WD |  | 1.12 | 1.60 | 2.40 | s |
+| WDI Pulse Width | t WDI | V IL = 0.4V, V IH = 0.8 ✕ V CC | 50 |  |  | ns |
+| WDI Input Voltage (Note 3) | V IL |  | 0.3 ✕ V CC | 0.3 ✕ V CC | 0.3 ✕ V CC | V |
+| WDI Input Voltage (Note 3) | V IH |  | 0.7 ✕ V CC | 0.7 ✕ V CC |  | V |
+| WDI Input Current (Note 4) |  | WDI = V CC , time average | 120 |  | 160 | µ A |
+| WDI Input Current (Note 4) |  | WDI = 0, time average | -20 | -15 |  | µ A |
 
 <!-- image -->
 
@@ -163,15 +163,15 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +4.75V to +5.5V for MAX82\_L, VCC = +4.5V to +5.5V for MAX82\_M, VCC = +3.15V to +3.6V for MAX82\_T, VCC = +3V to  +3.6V for MAX82\_S, VCC = +2.7V to +3.6V for MAX82\_R, VCC = +2.38V to +2.75V for MAX82\_Z, VCC = +2.25V to +2.75V for MAX82\_Y, TA = TMIN to TMAX, TA = -40 ° C to +85 ° C (SC70), TA = -40 ° C to +125 ° C (SOT23), unless otherwise noted. Typical values are at TA = +25 ° C.) (Note 1)
 
-| PARAMETER                                     | SYMBOL                             | MIN                                | TYP                                | MAX                                | UNITS                              |                                    |
-|-----------------------------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|
-| MANUAL RESET INPUT (MAX823/MAX825)            | MANUAL RESET INPUT (MAX823/MAX825) | MANUAL RESET INPUT (MAX823/MAX825) | MANUAL RESET INPUT (MAX823/MAX825) | MANUAL RESET INPUT (MAX823/MAX825) | MANUAL RESET INPUT (MAX823/MAX825) | MANUAL RESET INPUT (MAX823/MAX825) |
-| MR Input Voltage                              | V IL                               | 0.3 ✕ V CC                         | 0.3 ✕ V CC                         | 0.3 ✕ V CC                         | V                                  |                                    |
-| MR Input Voltage                              | V IH                               | 0.7 ✕ V CC                         | 0.7 ✕ V CC                         | 0.7 ✕ V CC                         | V                                  |                                    |
-| MR Pulse Width                                |                                    | 1.0                                |                                    |                                    | µ s                                |                                    |
-| MR Noise Immunity (pulse width with no reset) |                                    | 100                                | 100                                | 100                                | ns                                 |                                    |
-| MR to Reset Delay                             |                                    | 500                                | 500                                | 500                                | ns                                 |                                    |
-| MR Pullup Resistance (internal)               |                                    | 35                                 | 52                                 | 75                                 | k Ω                                |                                    |
+| PARAMETER | SYMBOL | MIN | TYP | MAX | UNITS |  |
+| - | - | - | - | - | - | - |
+| MANUAL RESET INPUT (MAX823/MAX825) | MANUAL RESET INPUT (MAX823/MAX825) | MANUAL RESET INPUT (MAX823/MAX825) | MANUAL RESET INPUT (MAX823/MAX825) | MANUAL RESET INPUT (MAX823/MAX825) | MANUAL RESET INPUT (MAX823/MAX825) | MANUAL RESET INPUT (MAX823/MAX825) |
+| MR Input Voltage | V IL | 0.3 ✕ V CC | 0.3 ✕ V CC | 0.3 ✕ V CC | V |  |
+| MR Input Voltage | V IH | 0.7 ✕ V CC | 0.7 ✕ V CC | 0.7 ✕ V CC | V |  |
+| MR Pulse Width |  | 1.0 |  |  | µ s |  |
+| MR Noise Immunity (pulse width with no reset) |  | 100 | 100 | 100 | ns |  |
+| MR to Reset Delay |  | 500 | 500 | 500 | ns |  |
+| MR Pullup Resistance (internal) |  | 35 | 52 | 75 | k Ω |  |
 
 Note 2: The RESET short-circuit current is the maximum pullup current when RESET is driven low by a µP bidirectional reset pin.
 
@@ -223,15 +223,15 @@ vs. RESET THRESHOLD OVERDRIVE
 
 ## Pin Description
 
-| PIN    | PIN    | PIN    | NAME   | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                      |
-|--------|--------|--------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX823 | MAX824 | MAX825 | NAME   | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                      |
-| 1      | 1      | 1      | RESET  | Active-Low Reset Output. Pulses low for 200ms when triggered, and remains low whenever V CC is below the reset threshold or when MR is a logic low. It remains low for 200ms after one of the following occurs: V CC rises above the reset threshold, the watchdog triggers a reset, or MR goes low to high.                                                                                  |
-| 2      | 2      | 2      | GND    | Ground                                                                                                                                                                                                                                                                                                                                                                                        |
-| 3      | -      | 4      | MR     | Manual Reset Input. A logic low on MR asserts reset. Reset remains asserted as long as MR is held low and for 200ms after MR returns high. The active-low input has an internal 52k Ω pullup resistor. It can be driven from a CMOS logic line or shorted to ground with a switch. Leave open or connect to V CC if unused.                                                                   |
-| -      | 3      | 3      | RESET  | Active-High Reset Output. Inverse of RESET .                                                                                                                                                                                                                                                                                                                                                  |
-| 4      | 4      | -      | WDI    | Watchdog Input. If WDI remains either high or low for longer than the watch- dog timeout period, the internal watchdog timer runs out and a reset is trig- gered. The internal watchdog timer clears whenever reset is asserted, or whenever WDI sees a rising or falling edge. If WDI is left unconnected or is connected to a three-stated buffer output, the watchdog feature is disabled. |
-| 5      | 5      | 5      | V CC   | Supply Voltage                                                                                                                                                                                                                                                                                                                                                                                |
+| PIN | PIN | PIN | NAME | FUNCTION |
+| - | - | - | - | - |
+| MAX823 | MAX824 | MAX825 | NAME | FUNCTION |
+| 1 | 1 | 1 | RESET | Active-Low Reset Output. Pulses low for 200ms when triggered, and remains low whenever V CC is below the reset threshold or when MR is a logic low. It remains low for 200ms after one of the following occurs: V CC rises above the reset threshold, the watchdog triggers a reset, or MR goes low to high. |
+| 2 | 2 | 2 | GND | Ground |
+| 3 | - | 4 | MR | Manual Reset Input. A logic low on MR asserts reset. Reset remains asserted as long as MR is held low and for 200ms after MR returns high. The active-low input has an internal 52k Ω pullup resistor. It can be driven from a CMOS logic line or shorted to ground with a switch. Leave open or connect to V CC if unused. |
+| - | 3 | 3 | RESET | Active-High Reset Output. Inverse of RESET . |
+| 4 | 4 | - | WDI | Watchdog Input. If WDI remains either high or low for longer than the watch- dog timeout period, the internal watchdog timer runs out and a reset is trig- gered. The internal watchdog timer clears whenever reset is asserted, or whenever WDI sees a rising or falling edge. If WDI is left unconnected or is connected to a three-stated buffer output, the watchdog feature is disabled. |
+| 5 | 5 | 5 | V CC | Supply Voltage |
 
 Figure 1. Functional Diagram
 
@@ -317,11 +317,11 @@ Figure 5. Watchdog Flow Diagram
 
 ## Ordering Information (continued)
 
-| PART †        | TEMP. RANGE     | PIN-PACKAGE   |
-|---------------|-----------------|---------------|
-| MAX824_EUK-T  | -40°C to +125°C | 5 SOT23-5     |
-| MAX825 _EXK-T | -40°C to +85°C  | 5 SC70-5      |
-| MAX825_EUK-T  | -40°C to +125°C | 5 SOT23-5     |
+| PART † | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX824_EUK-T | -40°C to +125°C | 5 SOT23-5 |
+| MAX825 _EXK-T | -40°C to +85°C | 5 SC70-5 |
+| MAX825_EUK-T | -40°C to +125°C | 5 SOT23-5 |
 
 † Insert the desired suffix letter (from the Reset Threshold table) into the blank to complete the part number. All devices are available in tape-and-reel only. There is a 2,500 piece minimum order increment. Devices are available in both leaded and lead-free packaging. Specify lead-free by replacing '-T' with '+T' when ordering.
 

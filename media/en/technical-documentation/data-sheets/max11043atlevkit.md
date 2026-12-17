@@ -13,16 +13,16 @@ The EV kit is installed with a MAX11043ATL+ in a 40-pin TQFN package with an exp
 
 Ordering Information appears at end of data sheet
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                                                            |
-|------------------------------------------------------|-------|------------------------------------------------------------------------|
-| AGND, DGND, TP17                                     |     3 | Black multipurpose test points                                         |
-| BC5-BC18, BC20-BC29, BC40-BC56                       |    41 | 0.1 F F Q 10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61C104K |
-| C1-C8, C18-C21, C49-C54, C69, C71, C73               |    21 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K   |
-| C9-C17, C23-C30, C47, C48, C60, C63                  |    21 | 10 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K  |
-| C22, C55, C56, C57, C62, C65, C68, C70, C72, C74-C77 |    13 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C31-C34                                              |     4 | 2200pF Q 10%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H222K  |
-| C46                                                  |     1 | 100 F F Q 20%, 6.3V X5R ceramic capacitor (1210) Murata GRM32ER60J107M |
-| C58, C59                                             |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AGND, DGND, TP17 | 3 | Black multipurpose test points |
+| BC5-BC18, BC20-BC29, BC40-BC56 | 41 | 0.1 F F Q 10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61C104K |
+| C1-C8, C18-C21, C49-C54, C69, C71, C73 | 21 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C9-C17, C23-C30, C47, C48, C60, C63 | 21 | 10 F F Q 10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K |
+| C22, C55, C56, C57, C62, C65, C68, C70, C72, C74-C77 | 13 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C31-C34 | 4 | 2200pF Q 10%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H222K |
+| C46 | 1 | 100 F F Q 20%, 6.3V X5R ceramic capacitor (1210) Murata GRM32ER60J107M |
+| C58, C59 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -42,16 +42,16 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List
 
-| DESIGNATION                                                             |   QTY | DESCRIPTION                                                            |
-|-------------------------------------------------------------------------|-------|------------------------------------------------------------------------|
-| C61, C64                                                                |     2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K  |
-| C66                                                                     |     1 | 0.47 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A474K |
-| C67                                                                     |     1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J     |
-| CONVRUN, CS , DACSTEP, DIN, DOUT, EOC , SCLK, SHDN, TP14, TP15, UP/ DWN |    11 | Yellow multipurpose test points                                        |
-| D1                                                                      |     1 | Hyper-bright, low-current green LED (0603)                             |
-| D2-D5                                                                   |     4 | Hyper-bright, low-current red LEDs (0603)                              |
-| EXT_AVDD, EXT_DVDD, TP16                                                |     3 | Red multipurpose test points                                           |
-| FB1, FB2, FB3                                                           |     3 | 0.1 I DCR, 60 I at 100MHz ferrite beads (0603) TDK MMZ1608R600A        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C61, C64 | 2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K |
+| C66 | 1 | 0.47 F F Q 10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A474K |
+| C67 | 1 | 100pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
+| CONVRUN, CS , DACSTEP, DIN, DOUT, EOC , SCLK, SHDN, TP14, TP15, UP/ DWN | 11 | Yellow multipurpose test points |
+| D1 | 1 | Hyper-bright, low-current green LED (0603) |
+| D2-D5 | 4 | Hyper-bright, low-current red LEDs (0603) |
+| EXT_AVDD, EXT_DVDD, TP16 | 3 | Red multipurpose test points |
+| FB1, FB2, FB3 | 3 | 0.1 I DCR, 60 I at 100MHz ferrite beads (0603) TDK MMZ1608R600A |
 
 ## MAX11043ATL Evaluation Kit
 
@@ -59,59 +59,59 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| U4            |     1 | 1.8V LDO Maxim MAX1793EUE18+                                                        |
-| U5            |     1 | 1.2V LDO Maxim MAX1982EUT+                                                          |
-| U6            |     1 | 2.5V high-precision reference generator (8 SO) Maxim MAX6126AASA25+                 |
-| U7            |     1 | Cyclone III FPGA (324 FBGA) Altera EP3C25F324C8N                                    |
-| U8            |     1 | Ultra-precision high-side current- sense amplifier (10 F MAX M ) Maxim MAX9923HEUB+ |
-| U9            |     1 | 256K x 36-bit SSRAM (100 TQFP)                                                      |
-| U10           |     1 | 16M x 16-bit flash memory (64 Easy BGA)                                             |
-| U11           |     1 | Ultra-precision, high-side current-sense amplifier (10 F MAX) Maxim MAX9923FEUB+    |
-| U12           |     1 | ULPI Hi-Speed USB 2.0 OTG transceiver (32 HVQFN-EP*)                                |
-| Y1            |     1 | 16MHz crystal Epson MA-505 16.0000M-C0:ROHS                                         |
-| Y2            |     1 | 50MHz clock oscillator Hong Kong X'tals C4M50000NSMi02601-0                         |
-| -             |    26 | Shunts                                                                              |
-| -             |     1 | PCB: MAX11043 EVALUATION KIT                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4 | 1 | 1.8V LDO Maxim MAX1793EUE18+ |
+| U5 | 1 | 1.2V LDO Maxim MAX1982EUT+ |
+| U6 | 1 | 2.5V high-precision reference generator (8 SO) Maxim MAX6126AASA25+ |
+| U7 | 1 | Cyclone III FPGA (324 FBGA) Altera EP3C25F324C8N |
+| U8 | 1 | Ultra-precision high-side current- sense amplifier (10 F MAX M ) Maxim MAX9923HEUB+ |
+| U9 | 1 | 256K x 36-bit SSRAM (100 TQFP) |
+| U10 | 1 | 16M x 16-bit flash memory (64 Easy BGA) |
+| U11 | 1 | Ultra-precision, high-side current-sense amplifier (10 F MAX) Maxim MAX9923FEUB+ |
+| U12 | 1 | ULPI Hi-Speed USB 2.0 OTG transceiver (32 HVQFN-EP*) |
+| Y1 | 1 | 16MHz crystal Epson MA-505 16.0000M-C0:ROHS |
+| Y2 | 1 | 50MHz clock oscillator Hong Kong X'tals C4M50000NSMi02601-0 |
+| - | 26 | Shunts |
+| - | 1 | PCB: MAX11043 EVALUATION KIT |
 
 * EP = Exposed pad.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                    |
-|---------------------|-------|--------------------------------------------------------------------------------|
-| J1                  |     1 | 12-position terminal block                                                     |
-| J2                  |     1 | 6-position terminal block                                                      |
-| J3                  |     1 | 10-pin (2 x 5) dual-row header                                                 |
-| J4                  |     1 | Mini USB type-AB, right-angle receptacle                                       |
-| J5                  |     1 | 2-position terminal block                                                      |
-| JU1-JU14, JU20-JU27 |    22 | 2-pin headers                                                                  |
-| JU16-JU19           |     4 | 3-pin headers                                                                  |
-| Q1                  |     1 | n-channel low-threshold voltage MOSFET (SOT523F)                               |
-| R1, R2              |     2 | 0.1 I Q 1%, 1/2W sensing resistors (1206)                                      |
-| R3                  |     1 | 47k I Q 5% resistor (0603)                                                     |
-| R4                  |     1 | 12.1k I Q 1% resistor (0603)                                                   |
-| R5, R10-R13         |     5 | 10k I Q 5% resistors (0603)                                                    |
-| R6                  |     1 | 10 I Q 5% resistor (0603)                                                      |
-| R7, R8, R9          |     3 | 1k I Q 5% resistors (0603)                                                     |
-| R14, R61-R64        |     5 | 160 I Q 5% resistors (0603)                                                    |
-| R15                 |     1 | 0 I Q 5% resistor (0805)                                                       |
-| R31-R38             |     8 | 22 I Q 5%, 8-element chip resistor networks (0603 x 8)                         |
-| R39                 |     1 | 22 I Q 5% resistor (0603)                                                      |
-| R40-R54             |    15 | 5.1k I Q 5% resistors (0603)                                                   |
-| R55-R60             |     6 | 100k I Q 5% resistors (0603)                                                   |
-| SW1-SW6             |     6 | Light-touch switches                                                           |
-| U1                  |     1 | 4-channel, 16-bit simultaneous- sampling ADCs (40 TQFN-EP*) Maxim MAX11043ATL+ |
-| U2                  |     1 | 3.3V LDO Maxim MAX1793EUE33+                                                   |
-| U3                  |     1 | 2.5V LDO Maxim MAX1793EUE25+                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 12-position terminal block |
+| J2 | 1 | 6-position terminal block |
+| J3 | 1 | 10-pin (2 x 5) dual-row header |
+| J4 | 1 | Mini USB type-AB, right-angle receptacle |
+| J5 | 1 | 2-position terminal block |
+| JU1-JU14, JU20-JU27 | 22 | 2-pin headers |
+| JU16-JU19 | 4 | 3-pin headers |
+| Q1 | 1 | n-channel low-threshold voltage MOSFET (SOT523F) |
+| R1, R2 | 2 | 0.1 I Q 1%, 1/2W sensing resistors (1206) |
+| R3 | 1 | 47k I Q 5% resistor (0603) |
+| R4 | 1 | 12.1k I Q 1% resistor (0603) |
+| R5, R10-R13 | 5 | 10k I Q 5% resistors (0603) |
+| R6 | 1 | 10 I Q 5% resistor (0603) |
+| R7, R8, R9 | 3 | 1k I Q 5% resistors (0603) |
+| R14, R61-R64 | 5 | 160 I Q 5% resistors (0603) |
+| R15 | 1 | 0 I Q 5% resistor (0805) |
+| R31-R38 | 8 | 22 I Q 5%, 8-element chip resistor networks (0603 x 8) |
+| R39 | 1 | 22 I Q 5% resistor (0603) |
+| R40-R54 | 15 | 5.1k I Q 5% resistors (0603) |
+| R55-R60 | 6 | 100k I Q 5% resistors (0603) |
+| SW1-SW6 | 6 | Light-touch switches |
+| U1 | 1 | 4-channel, 16-bit simultaneous- sampling ADCs (40 TQFN-EP*) Maxim MAX11043ATL+ |
+| U2 | 1 | 3.3V LDO Maxim MAX1793EUE33+ |
+| U3 | 1 | 2.5V LDO Maxim MAX1793EUE25+ |
 
 ## Component Suppliers
 
-| SUPPLIER                              | PHONE        | WEBSITE                     |
-|---------------------------------------|--------------|-----------------------------|
-| Altera Corp.                          | 800-800-3753 | www.altera.com              |
-| Hong Kong X'tals Ltd.                 | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Altera Corp. | 800-800-3753 | www.altera.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                             | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -144,12 +144,12 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## MAX11043 EV Kit Files
 
-| FILE                        | DESCRIPTION                                |
-|-----------------------------|--------------------------------------------|
-| INSTALL.EXE                 | Installs the EV kit files on your computer |
-| MAX11043EVKIT.EXE           | Application program                        |
-| UNINSTALL.EXE               | Uninstalls the EV kit software             |
-| SLS_USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX11043EVKIT.EXE | Application program |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| SLS_USB_Driver_Help_200.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -342,43 +342,43 @@ For  a  user-supplied  control  interface,  first  remove  the shunts on jumpers
 
 Table 1. Jumper Descriptions (JU1-JU14, JU16-JU27)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                               |
-|----------|------------------|-----------------------------------------------------------|
-| JU1      | 1-2              | Channel A is configured for single-ended input operation. |
-| JU1      | Pin 1*           | Channel A is configured for differential input operation. |
-| JU2      | 1-2              | Channel B is configured for single-ended input operation. |
-| JU2      | Pin 1*           | Channel B is configured for differential input operation. |
-| JU3      | 1-2              | Channel C is configured for single-ended input operation. |
-| JU3      | Pin 1*           | Channel C is configured for differential input operation. |
-| JU4      | 1-2              | Channel D is configured for single-ended input operation. |
-| JU4      | Pin 1*           | Channel D is configured for differential input operation. |
-| JU5      | 1-2*             | Use the on-board UP/DOWN control.                         |
-| JU5      | Pin 1            | Use the user-supplied UP/DOWN control.                    |
-| JU6      | 1-2*             | Use the on-board DACSTEP control.                         |
-| JU6      | Pin 1            | Use the user-supplied DACSTEP control.                    |
-| JU7      | 1-2*             | Use the on-board CONVRUN control.                         |
-|          | Pin 1            | Use the user-supplied CONVRUN control.                    |
-| JU8      | 1-2*             | Use the on-board CS control.                              |
-| JU8      | Pin 1            | Use the user-supplied CS control.                         |
-| JU9      | 1-2*             | Use the on-board DOUT control.                            |
-| JU9      | Pin 1            | Use the user-supplied DOUT control.                       |
-| JU10     | 1-2*             | Use the on-board DIN control.                             |
-| JU10     | Pin 1            | Use the user-supplied DIN control.                        |
-| JU11     | 1-2*             | Use the on-board SCLK control.                            |
-| JU11     | Pin 1            | Use the user-supplied SCLK control.                       |
-| JU12     | 1-2*             | Use the on-board EOC control.                             |
-| JU12     | Pin 1            | Use the user-supplied EOC control.                        |
-| JU13     | 1-2*             | Use the on-board SHDN control.                            |
-| JU13     | Pin 1            | Use the user-supplied SHDN control.                       |
-| JU14     | 1-2              | Use the on-board 2.5V as REFBP.                           |
-| JU14     | Pin 1*           | Use the internal REFBP.                                   |
-| JU16     | 1-2              | FPGA generated 38.4MHz clock connected to the OSCIN       |
-| JU16     | 2-3*             | On-board 16MHz crystal connected to the OSCIN pin.        |
-| JU17     | 1-2*             | AVDD is connected to the on-board 3.3V DC.                |
-| JU17     | 2-3              | AVDD is connected to the user-supplied power supply.      |
-| JU18     | 1-2*             | DVDD is connected to the on-board 3.3V DC.                |
-| JU18     | 2-3              | DVDD is connected to the user-supplied power              |
-|          |                  | supply.                                                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Channel A is configured for single-ended input operation. |
+| JU1 | Pin 1* | Channel A is configured for differential input operation. |
+| JU2 | 1-2 | Channel B is configured for single-ended input operation. |
+| JU2 | Pin 1* | Channel B is configured for differential input operation. |
+| JU3 | 1-2 | Channel C is configured for single-ended input operation. |
+| JU3 | Pin 1* | Channel C is configured for differential input operation. |
+| JU4 | 1-2 | Channel D is configured for single-ended input operation. |
+| JU4 | Pin 1* | Channel D is configured for differential input operation. |
+| JU5 | 1-2* | Use the on-board UP/DOWN control. |
+| JU5 | Pin 1 | Use the user-supplied UP/DOWN control. |
+| JU6 | 1-2* | Use the on-board DACSTEP control. |
+| JU6 | Pin 1 | Use the user-supplied DACSTEP control. |
+| JU7 | 1-2* | Use the on-board CONVRUN control. |
+|  | Pin 1 | Use the user-supplied CONVRUN control. |
+| JU8 | 1-2* | Use the on-board CS control. |
+| JU8 | Pin 1 | Use the user-supplied CS control. |
+| JU9 | 1-2* | Use the on-board DOUT control. |
+| JU9 | Pin 1 | Use the user-supplied DOUT control. |
+| JU10 | 1-2* | Use the on-board DIN control. |
+| JU10 | Pin 1 | Use the user-supplied DIN control. |
+| JU11 | 1-2* | Use the on-board SCLK control. |
+| JU11 | Pin 1 | Use the user-supplied SCLK control. |
+| JU12 | 1-2* | Use the on-board EOC control. |
+| JU12 | Pin 1 | Use the user-supplied EOC control. |
+| JU13 | 1-2* | Use the on-board SHDN control. |
+| JU13 | Pin 1 | Use the user-supplied SHDN control. |
+| JU14 | 1-2 | Use the on-board 2.5V as REFBP. |
+| JU14 | Pin 1* | Use the internal REFBP. |
+| JU16 | 1-2 | FPGA generated 38.4MHz clock connected to the OSCIN |
+| JU16 | 2-3* | On-board 16MHz crystal connected to the OSCIN pin. |
+| JU17 | 1-2* | AVDD is connected to the on-board 3.3V DC. |
+| JU17 | 2-3 | AVDD is connected to the user-supplied power supply. |
+| JU18 | 1-2* | DVDD is connected to the on-board 3.3V DC. |
+| JU18 | 2-3 | DVDD is connected to the user-supplied power |
+|  |  | supply. |
 
 <!-- image -->
 
@@ -386,26 +386,26 @@ Table 1. Jumper Descriptions (JU1-JU14, JU16-JU27)
 
 ## Table 1. Jumper Descriptions (JU1-JU14, JU16-JU27) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                    |
-|----------|------------------|----------------------------------------------------------------|
-| JU19     | 1-2*             | The board is powered by the USB.                               |
-| JU19     | 2-3              | The board is powered by the user-supplied 5V DC.               |
-| JU20     | 1-2              | AINAP connected to the signal source directly.                 |
-| JU20     | Pin 1*           | AINAP coupled to the signal source through a 10 F F capacitor. |
-| JU21     | 1-2              | AINAN connected to the signal source directly.                 |
-| JU21     | Pin 1*           | AINAN coupled to the signal source through a 10 F F capacitor. |
-| JU22     | 1-2              | AINBP connected to the signal source directly.                 |
-| JU22     | Pin 1*           | AINBP coupled to the signal source through a 10 F F capacitor. |
-| JU23     | 1-2              | AINBN connected to the signal source directly.                 |
-| JU23     | Pin 1*           | AINBN coupled to the signal source through a 10 F F capacitor. |
-| JU24     | 1-2              | AINCP connected to the signal source directly.                 |
-| JU24     | Pin 1*           | AINCP coupled to the signal source through a 10 F F capacitor. |
-| JU25     | 1-2              | AINCN connected to the signal source directly.                 |
-| JU25     | Pin 1*           | AINCN coupled to the signal source through a 10 F F capacitor. |
-| JU26     | 1-2              | AINDP connected to the signal source directly.                 |
-| JU26     | Pin 1*           | AINDP coupled to the signal source through a 10 F F capacitor. |
-| JU27     | 1-2              | AINDN connected to the signal source directly.                 |
-| JU27     | Pin 1*           | AINDN coupled to the signal source through a 10 F F capacitor. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU19 | 1-2* | The board is powered by the USB. |
+| JU19 | 2-3 | The board is powered by the user-supplied 5V DC. |
+| JU20 | 1-2 | AINAP connected to the signal source directly. |
+| JU20 | Pin 1* | AINAP coupled to the signal source through a 10 F F capacitor. |
+| JU21 | 1-2 | AINAN connected to the signal source directly. |
+| JU21 | Pin 1* | AINAN coupled to the signal source through a 10 F F capacitor. |
+| JU22 | 1-2 | AINBP connected to the signal source directly. |
+| JU22 | Pin 1* | AINBP coupled to the signal source through a 10 F F capacitor. |
+| JU23 | 1-2 | AINBN connected to the signal source directly. |
+| JU23 | Pin 1* | AINBN coupled to the signal source through a 10 F F capacitor. |
+| JU24 | 1-2 | AINCP connected to the signal source directly. |
+| JU24 | Pin 1* | AINCP coupled to the signal source through a 10 F F capacitor. |
+| JU25 | 1-2 | AINCN connected to the signal source directly. |
+| JU25 | Pin 1* | AINCN coupled to the signal source through a 10 F F capacitor. |
+| JU26 | 1-2 | AINDP connected to the signal source directly. |
+| JU26 | Pin 1* | AINDP coupled to the signal source through a 10 F F capacitor. |
+| JU27 | 1-2 | AINDN connected to the signal source directly. |
+| JU27 | Pin 1* | AINDN coupled to the signal source through a 10 F F capacitor. |
 
 * Default position.
 
@@ -673,8 +673,8 @@ Figure 21. MAX11043 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11043ATLEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -685,8 +685,8 @@ Figure 21. MAX11043 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

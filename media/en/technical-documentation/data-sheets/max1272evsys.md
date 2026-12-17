@@ -13,32 +13,32 @@ The MAX1272 EV kit can also be used to evaluate the MAX1273CPA (8-pin DIP).
 
 ## MAX1272EVKIT Software
 
-| PROGRAM     | FUNCTION                                    |
-|-------------|---------------------------------------------|
+| PROGRAM | FUNCTION |
+| - | - |
 | INSTALL.EXE | Installs the EV kit files on your computer. |
-| KIT1272.C16 | Software loaded into 68HC16 µC module.      |
-| MAX1272.EXE | Application program.                        |
+| KIT1272.C16 | Software loaded into 68HC16 µC module. |
+| MAX1272.EXE | Application program. |
 
 ## MAX1272EVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                      |
-|---------------|-------|--------------------------------------------------|
-| C1, C3        |     2 | 1µF ceramic capacitors (0805) TDK C2012X5R1C105M |
-| C2            |     1 | 0.1µF ceramic capacitor (0603)                   |
-| J1            |     1 | 2 x 20 right-angle female connector              |
-| TB0           |     1 | Two-circuit terminal block                       |
-| TP1           |     1 | 6-pin header                                     |
-| U1            |     1 | MAX1272CPA (8-pin DIP)                           |
-| -             |     1 | MAX1272 EV kit PCB                               |
-| -             |     1 | MAX1272 EV kit software, CD-ROM                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 1µF ceramic capacitors (0805) TDK C2012X5R1C105M |
+| C2 | 1 | 0.1µF ceramic capacitor (0603) |
+| J1 | 1 | 2 x 20 right-angle female connector |
+| TB0 | 1 | Two-circuit terminal block |
+| TP1 | 1 | 6-pin header |
+| U1 | 1 | MAX1272CPA (8-pin DIP) |
+| - | 1 | MAX1272 EV kit PCB |
+| - | 1 | MAX1272 EV kit software, CD-ROM |
 
 ## MAX1272EVC16 System
 
-| PART             |   QTY | DESCRIPTION                   |
-|------------------|-------|-------------------------------|
-| MAX1272EVKIT     |     1 | MAX1272 EV kit                |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module              |
-| USBTO232+        |     1 | USB-to-RS-232 converter board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1272EVKIT | 1 | MAX1272 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
+| USBTO232+ | 1 | USB-to-RS-232 converter board |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -50,9 +50,9 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX1272EVKIT | 0°C to +70°C | User supplied    |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1272EVKIT | 0°C to +70°C | User supplied |
 | MAX1272EVC16 | 0°C to +70°C | Windows software |
 
 Note: The MAX1272 EV kit software is designed for use with the complete EV system. It includes the µC module, USBTO232, and the EV kit. If the Windows software is not used, the EV kit board can be purchased by itself, without the µC module.

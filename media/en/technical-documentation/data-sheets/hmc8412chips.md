@@ -38,15 +38,15 @@ The HMC8412CHIPS requires 60 mA from a 5 V supply on V DD . The HMC8412CHIPS als
 
 ## TABLE OF CONTENTS
 
-| Features................................................................ 1 Applications........................................................... 1 Functional Block Diagram......................................1 General Description...............................................1 Specifications........................................................ 3 0.4 GHz to 8 GHz Frequency Range................. 3 8 GHz to 10 GHz Frequency Range.................. 3 Absolute Maximum Ratings...................................4 Thermal Resistance........................................... 4 Electrostatic Discharge (ESD) Ratings...............4 ESD Caution.......................................................4   | Typical Performance Characteristics.....................6 Small Signal Response......................................6 Large Signal Response....................................12 Theory of Operation.............................................18 Applications Information...................................... 19 Typical Application Circuit................................ 19 Recommended Bias Sequencing.....................19 Assembly Diagram...........................................19 Mounting and Bonding Techniques for Millimeterwave GaAs MMICs.........................19 Handling Precautions.......................................20   |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Pin Configuration and Function Descriptions........ 5                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              | Outline Dimensions............................................. 21                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| Interface Schematics..........................................5                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    | Ordering Guide.................................................21                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| REVISION HISTORY                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   | REVISION HISTORY                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| 2/2022-Rev. 0 to Rev. A                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | 2/2022-Rev. 0 to Rev. A                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| Changes to Table 3..........................................................................................................................................4                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | Changes to Table 3..........................................................................................................................................4                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| Changes to Figure 74.................................................................................................................................... 19                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Changes to Figure 74.................................................................................................................................... 19                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| Changes to Figure 75.................................................................................................................................... 19                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Changes to Figure 75.................................................................................................................................... 19                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
+| Features................................................................ 1 Applications........................................................... 1 Functional Block Diagram......................................1 General Description...............................................1 Specifications........................................................ 3 0.4 GHz to 8 GHz Frequency Range................. 3 8 GHz to 10 GHz Frequency Range.................. 3 Absolute Maximum Ratings...................................4 Thermal Resistance........................................... 4 Electrostatic Discharge (ESD) Ratings...............4 ESD Caution.......................................................4 | Typical Performance Characteristics.....................6 Small Signal Response......................................6 Large Signal Response....................................12 Theory of Operation.............................................18 Applications Information...................................... 19 Typical Application Circuit................................ 19 Recommended Bias Sequencing.....................19 Assembly Diagram...........................................19 Mounting and Bonding Techniques for Millimeterwave GaAs MMICs.........................19 Handling Precautions.......................................20 |
+| - | - |
+| Pin Configuration and Function Descriptions........ 5 | Outline Dimensions............................................. 21 |
+| Interface Schematics..........................................5 | Ordering Guide.................................................21 |
+| REVISION HISTORY | REVISION HISTORY |
+| 2/2022-Rev. 0 to Rev. A | 2/2022-Rev. 0 to Rev. A |
+| Changes to Table 3..........................................................................................................................................4 | Changes to Table 3..........................................................................................................................................4 |
+| Changes to Figure 74.................................................................................................................................... 19 | Changes to Figure 74.................................................................................................................................... 19 |
+| Changes to Figure 75.................................................................................................................................... 19 | Changes to Figure 75.................................................................................................................................... 19 |
 
 ## 9/2020-Revision 0: Initial Version
 
@@ -58,25 +58,25 @@ VDD  = 5 V, supply current (I DQ ) = 60 mA, and T A = 25°C, unless otherwise no
 
 Table 1.
 
-| Parameter                            |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                                    |
-|--------------------------------------|-------|-------|-------|--------|-------------------------------------------------------------|
-| FREQUENCY RANGE                      |   0.4 |       |     8 | GHz    |                                                             |
-| GAIN (S21)                           |    13 |    15 |       | dB     |                                                             |
-| Gain Variation over Temperature      |       |  0.01 |       | dB/°C  |                                                             |
-| NOISE FIGURE                         |       |   1.5 |       | dB     |                                                             |
-| RETURN LOSS                          |       |       |       |        |                                                             |
-| Input (S11)                          |       |    17 |       | dB     |                                                             |
-| Output (S22)                         |       |    14 |       | dB     |                                                             |
-| OUTPUT                               |       |       |       |        |                                                             |
-| OP1dB                                |    17 |    19 |       | dBm    |                                                             |
-| Saturated Output Power (P SAT )      |       |    20 |       | dBm    |                                                             |
-| OIP3                                 |       |    32 |       | dBm    | Measurement taken at output power (P OUT ) per tone = 0 dBm |
-| Output Second-Order Intercept (OIP2) |       |    38 |       | dBm    | Measurement taken at P OUT per tone = 0 dBm                 |
-| POWER ADDED EFFICIENCY (PAE)         |       |       |       | %      | SAT                                                         |
-|                                      |       |    29 |       |        | Measured at P                                               |
-| SUPPLY                               |       |       |       |        |                                                             |
-| I DQ                                 |       |    60 |       | mA     |                                                             |
-| V DD                                 |     3 |     5 |     6 | V      |                                                             |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 0.4 |  | 8 | GHz |  |
+| GAIN (S21) | 13 | 15 |  | dB |  |
+| Gain Variation over Temperature |  | 0.01 |  | dB/°C |  |
+| NOISE FIGURE |  | 1.5 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input (S11) |  | 17 |  | dB |  |
+| Output (S22) |  | 14 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 17 | 19 |  | dBm |  |
+| Saturated Output Power (P SAT ) |  | 20 |  | dBm |  |
+| OIP3 |  | 32 |  | dBm | Measurement taken at output power (P OUT ) per tone = 0 dBm |
+| Output Second-Order Intercept (OIP2) |  | 38 |  | dBm | Measurement taken at P OUT per tone = 0 dBm |
+| POWER ADDED EFFICIENCY (PAE) |  |  |  | % | SAT |
+|  |  | 29 |  |  | Measured at P |
+| SUPPLY |  |  |  |  |  |
+| I DQ |  | 60 |  | mA |  |
+| V DD | 3 | 5 | 6 | V |  |
 
 ## 8 GHZ TO 10 GHZ FREQUENCY RANGE
 
@@ -84,38 +84,38 @@ VDD  = 5 V, I DQ = 60 mA, and T A = 25°C, unless otherwise noted.
 
 Table 2.
 
-| Parameter                       |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                    |
-|---------------------------------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                 |     8 |       |    10 | GHz    |                                             |
-| GAIN (S21)                      |    13 |  14.5 |       | dB     |                                             |
-| Gain Variation over Temperature |       | 0.018 |       | dB/°C  |                                             |
-| NOISE FIGURE                    |       |   1.7 |       | dB     |                                             |
-| RETURN LOSS                     |       |       |       |        |                                             |
-| Input (S11)                     |       |    20 |       | dB     |                                             |
-| Output (S22)                    |       |    15 |       | dB     |                                             |
-| OUTPUT                          |       |       |       |        |                                             |
-| OP1dB                           |  11.5 |  14.5 |       | dBm    |                                             |
-| P SAT                           |       |    19 |       | dBm    |                                             |
-| OIP3                            |       |    32 |       | dBm    | Measurement taken at P OUT per tone = 0 dBm |
-| OIP2                            |       |    43 |       | dBm    | Measurement taken at P OUT per tone = 0 dBm |
-| PAE                             |       |    15 |       | %      | Measured at P SAT                           |
-| SUPPLY                          |       |       |       |        |                                             |
-| I DQ                            |       |    60 |       | mA     |                                             |
-| V DD                            |     3 |     5 |     6 | V      |                                             |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 8 |  | 10 | GHz |  |
+| GAIN (S21) | 13 | 14.5 |  | dB |  |
+| Gain Variation over Temperature |  | 0.018 |  | dB/°C |  |
+| NOISE FIGURE |  | 1.7 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input (S11) |  | 20 |  | dB |  |
+| Output (S22) |  | 15 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 11.5 | 14.5 |  | dBm |  |
+| P SAT |  | 19 |  | dBm |  |
+| OIP3 |  | 32 |  | dBm | Measurement taken at P OUT per tone = 0 dBm |
+| OIP2 |  | 43 |  | dBm | Measurement taken at P OUT per tone = 0 dBm |
+| PAE |  | 15 |  | % | Measured at P SAT |
+| SUPPLY |  |  |  |  |  |
+| I DQ |  | 60 |  | mA |  |
+| V DD | 3 | 5 | 6 | V |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 3.                                                                          |                 |
-|-----------------------------------------------------------------------------------|-----------------|
-| Parameter                                                                         | Rating          |
-| V DD                                                                              | 7 V             |
-| RF Input Power                                                                    | 25 dBm          |
-| Continuous Power Dissipation (P DISS ), T A = 85°C (Derate 12.2 mW/°C Above 85°C) | 1.1W            |
-| Temperature                                                                       |                 |
-| Storage Range                                                                     | -65°C to +150°C |
-| Operating Range                                                                   | -55°C to +85°C  |
-| Maximum Channel Temperature                                                       | 175°C           |
-| Nominal Channel Temperature (T A = 85°C, V DD = 5 V, I DQ = 60 mA)                | 113.4°C         |
+| Table 3. |  |
+| - | - |
+| Parameter | Rating |
+| V DD | 7 V |
+| RF Input Power | 25 dBm |
+| Continuous Power Dissipation (P DISS ), T A = 85°C (Derate 12.2 mW/°C Above 85°C) | 1.1W |
+| Temperature |  |
+| Storage Range | -65°C to +150°C |
+| Operating Range | -55°C to +85°C |
+| Maximum Channel Temperature | 175°C |
+| Nominal Channel Temperature (T A = 85°C, V DD = 5 V, I DQ = 60 mA) | 113.4°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -127,9 +127,9 @@ Thermal performance is directly linked to system design and operating environmen
 
 ## Table 4. Thermal Resistance
 
-| Package Type   |   θ JC | Unit   |
-|----------------|--------|--------|
-| C-4-5          |   94.6 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| C-4-5 | 94.6 | °C/W |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -141,9 +141,9 @@ Human body model (HBM) per ANSI/ESDA/JEDDEC JS-001.
 
 ## Table 5. HMC8412CHIPS, 4-Pad Die
 
-| ESD Model   | Withstand Threshold (V)   | Class   |
-|-------------|---------------------------|---------|
-| HBM         | ±500                      | 1B      |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | ±500 | 1B |
 
 ## ESD CAUTION
 
@@ -159,13 +159,13 @@ Figure 2. Pad Configuration
 
 Table 6. Pad Function Descriptions
 
-|   Pad No. | Mnemonic   | Description                                                                                               |
-|-----------|------------|-----------------------------------------------------------------------------------------------------------|
-|         1 | RF IN      | RF Input. The RF IN pad is ac-coupled and matched to 50 Ω. See Figure 4 for the interface schematic.      |
-|           | GND        | Ground. The GND pads must be connected to the RF and dc ground. See Figure 6 for the interface schematic. |
-|         2 | R BIAS     | Bias Resistor. See Figure 3 for the interface schematic.                                                  |
-|         3 | V DD       | Drain Bias Voltage for the Amplifier. See Figure 5 for the interface schematic.                           |
-|         4 | RF OUT     | RF Output. The RF OUT pad is ac-coupled and matched to 50 Ω. See Figure 5 for the interface schematic.    |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RF IN | RF Input. The RF IN pad is ac-coupled and matched to 50 Ω. See Figure 4 for the interface schematic. |
+|  | GND | Ground. The GND pads must be connected to the RF and dc ground. See Figure 6 for the interface schematic. |
+| 2 | R BIAS | Bias Resistor. See Figure 3 for the interface schematic. |
+| 3 | V DD | Drain Bias Voltage for the Amplifier. See Figure 5 for the interface schematic. |
+| 4 | RF OUT | RF Output. The RF OUT pad is ac-coupled and matched to 50 Ω. See Figure 5 for the interface schematic. |
 
 ## INTERFACE SCHEMATICS
 
@@ -517,21 +517,21 @@ To power down, follow this bias sequence:
 
 Table 7. Recommended Bias Resistor Values
 
-|   R BIAS (Ω) |   Total Current (mA) |   I DQ (mA) |   R BIAS Current (mA) |
-|--------------|----------------------|-------------|-----------------------|
-|          604 |                82.83 |          80 |                  2.93 |
-|          802 |                75.98 |          75 |                  2.68 |
-|         1000 |                70.96 |          70 |                  2.36 |
-|         1210 |                66.95 |          65 |                  2.05 |
-|         1430 |                62.08 |          60 |                  1.98 |
-|         1800 |                57.13 |          55 |                  1.73 |
-|         2500 |                51.68 |          50 |                  1.48 |
-|         3010 |                43.74 |          45 |                  1.24 |
-|         3500 |                41.15 |          40 |                  1.05 |
-|         4990 |                35.35 |          35 |                  0.85 |
-|         6650 |                30.55 |          30 |                  0.65 |
-|         8450 |                27.37 |          25 |                  0.47 |
-|        18000 |                20.35 |          20 |                  0.25 |
+| R BIAS (Ω) | Total Current (mA) | I DQ (mA) | R BIAS Current (mA) |
+| - | - | - | - |
+| 604 | 82.83 | 80 | 2.93 |
+| 802 | 75.98 | 75 | 2.68 |
+| 1000 | 70.96 | 70 | 2.36 |
+| 1210 | 66.95 | 65 | 2.05 |
+| 1430 | 62.08 | 60 | 1.98 |
+| 1800 | 57.13 | 55 | 1.73 |
+| 2500 | 51.68 | 50 | 1.48 |
+| 3010 | 43.74 | 45 | 1.24 |
+| 3500 | 41.15 | 40 | 1.05 |
+| 4990 | 35.35 | 35 | 0.85 |
+| 6650 | 30.55 | 30 | 0.65 |
+| 8450 | 27.37 | 25 | 0.47 |
+| 18000 | 20.35 | 20 | 0.25 |
 
 ## ASSEMBLY DIAGRAM
 
@@ -573,10 +573,10 @@ To avoid permanent damage to the die, follow these storage, cleanliness, static 
 
 ## ORDERING GUIDE
 
-| Model 1         | Temperature Range   | Package Description   | Packing Quantity   | Package Option   |
-|-----------------|---------------------|-----------------------|--------------------|------------------|
-| HMC8412CHIPS    | -55°C to +85°C      | CHIPS OR DIE          | Tray, 25           | C-4-5            |
-| HMC8412CHIPS-SX | -55°C to +85°C      | CHIPS OR DIE          | Tray, 2            | C-4-5            |
+| Model 1 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| HMC8412CHIPS | -55°C to +85°C | CHIPS OR DIE | Tray, 25 | C-4-5 |
+| HMC8412CHIPS-SX | -55°C to +85°C | CHIPS OR DIE | Tray, 2 | C-4-5 |
 
 <!-- image -->
 

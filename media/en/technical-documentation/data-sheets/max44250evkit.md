@@ -23,14 +23,14 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Descriptions (JU1, JU2, JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                       |
-|----------|------------------|-------------------------------------------------------------------|
-| JU1      | Installed        | Connects INM to GND for noninverting configuration.               |
-| JU1      | Open*            | INM is not connected to GND.                                      |
-| JU2      | Installed        | Connects INP to GND for inverting configuration.                  |
-| JU2      | Open*            | INP is not connected to GND.                                      |
-| JU5      | Installed*       | Connects VSS to GND for single-supply operation.                  |
-| JU5      | Open             | VSS and GND are independently supplied for dual-supply operation. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed | Connects INM to GND for noninverting configuration. |
+| JU1 | Open* | INM is not connected to GND. |
+| JU2 | Installed | Connects INP to GND for inverting configuration. |
+| JU2 | Open* | INP is not connected to GND. |
+| JU5 | Installed* | Connects VSS to GND for single-supply operation. |
+| JU5 | Open | VSS and GND are independently supplied for dual-supply operation. |
 
 ## Features
 
@@ -122,18 +122,18 @@ Some applications require driving large capacitive loads. To improve the stabili
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1, C17       |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K                          |
-| C2, C18       |     2 | 4.7µF ±10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR61E475K                          |
-| C3-C9         |     0 | Not installed, ceramic capacitors (0805) C4, C5, C9 are short (PC trace); C3, C6-C8 are open |
-| JU1, JU2, JU5 |     3 | 2-pin headers, 0.1in centers                                                                 |
-| INM, INP, OUT |     3 | 50Ω PCB vertical-mount BNC connectors                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C17 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K |
+| C2, C18 | 2 | 4.7µF ±10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR61E475K |
+| C3-C9 | 0 | Not installed, ceramic capacitors (0805) C4, C5, C9 are short (PC trace); C3, C6-C8 are open |
+| JU1, JU2, JU5 | 3 | 2-pin headers, 0.1in centers |
+| INM, INP, OUT | 3 | 50Ω PCB vertical-mount BNC connectors |
 
 ## Component Supplier
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Americas | 770-436-1300 | www.murataamericas.com |
 
 Note:
@@ -142,16 +142,16 @@ Indicate that you are using the MAX44250 when contacting this component supplier
 
 Evaluates: MAX44250
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                      |
-|-----------------------|-------|----------------------------------------------------------------------------------|
-| INMA, INPA, OUTA, TP1 |     0 | Not installed, miniature test points                                             |
-| R1, R2                |     2 | 1kΩ ±1% resistors (0805)                                                         |
-| R3, R4, R7            |     0 | Not installed, resistors (0805)                                                  |
-| R5                    |     1 | 10kΩ ±1% resistor (0805)                                                         |
-| R6, R8                |     2 | 0Ω ±5% resistors (0805)                                                          |
-| U1                    |     1 | Low-power, rail-to-rail I/O op amp (5 SOT23) Maxim MAX44250AUK+ (Top Mark: AFMA) |
-| -                     |     3 | Shunts                                                                           |
-| -                     |     1 | PCB: MAX44250 EVALUATION KIT                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| INMA, INPA, OUTA, TP1 | 0 | Not installed, miniature test points |
+| R1, R2 | 2 | 1kΩ ±1% resistors (0805) |
+| R3, R4, R7 | 0 | Not installed, resistors (0805) |
+| R5 | 1 | 10kΩ ±1% resistor (0805) |
+| R6, R8 | 2 | 0Ω ±5% resistors (0805) |
+| U1 | 1 | Low-power, rail-to-rail I/O op amp (5 SOT23) Maxim MAX44250AUK+ (Top Mark: AFMA) |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX44250 EVALUATION KIT |
 
 │
 
@@ -177,8 +177,8 @@ Figure 4. MAX44250 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44250EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -187,9 +187,9 @@ Evaluates: MAX44250
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/13           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

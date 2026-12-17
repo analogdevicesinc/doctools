@@ -179,9 +179,9 @@ Random Number Generator (RNG) Block The random number generator is designed to p
 
 Table I. Interrupt Sources
 
-| Internal Interrupt Sources                                                                          | Internal Interrupt Sources                             | External Interrupt Sources      | External Interrupt Sources                                                                                                |
-|-----------------------------------------------------------------------------------------------------|--------------------------------------------------------|---------------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| Interrupt                                                                                           | Notes                                                  | Interrupt                       | Notes                                                                                                                     |
+| Internal Interrupt Sources | Internal Interrupt Sources | External Interrupt Sources | External Interrupt Sources |
+| - | - | - | - |
+| Interrupt | Notes | Interrupt | Notes |
 | Reset Power-Down SPORT0 Transmit SPORT0 Receive BDMA Interrupt SPORT1 Transmit SPORT1 Receive Timer | or Power-Up (PUCR = 1) Mixed with IRQ1 Mixed with IRQ0 | IRQ2 IRQL1 IRQL0 IRQE IRQ1 IRQ0 | Edge- or Level-Sensitive Level-Sensitive Level-Sensitive Edge-Sensitive Edge- or Level-Sensitive Edge- or Level-Sensitive |
 
 ## ADSP-2141L
@@ -221,84 +221,84 @@ This section describes the physical I/O hardware on the ADSP-2141L.
 
 ## PIN FUNCTION DESCRIPTIONS-I/O Hardware
 
-| Pin Name                                          | # of Pins   | Input/ Output   | Function                                                                                                                                                                                                                                                                           |
-|---------------------------------------------------|-------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| External Memory Bus                               |             |                 |                                                                                                                                                                                                                                                                                    |
-| Address [25:0]                                    | 26          | O               | Address Output Pins for Program, Data, Byte and I/O Spaces (13 Bits 2183, 13 Bits from Overlay Register) Note: A0 not used for 32-bit memory.                                                                                                                                      |
-| Data [31:0]                                       | 32          | I/O             | Data I/O Pins for Program and Data Memory Spaces D31:0 are used for wide-bus data memory. D23:0 are used for DSP Program RAM. D23:8 are used for I/O Space. D23:8 are used for DSP Data RAM. D15:8 are used for byte memory. D23:16 are also used as Byte Space Addresses OBSOLETE |
-| Interrupts                                        |             |                 |                                                                                                                                                                                                                                                                                    |
-| IRQ2                                              | 1           | I               | Edge- or Level-Sensitive Interrupt Request                                                                                                                                                                                                                                         |
-| IRQL0                                             | 1           | I               | Level-Sensitive Interrupt Requests                                                                                                                                                                                                                                                 |
-| IRQL1                                             | 1           | I               | Level-Sensitive Interrupt Requests                                                                                                                                                                                                                                                 |
-| IRQE                                              | 1           | I               | Edge-Sensitive Interrupt Request                                                                                                                                                                                                                                                   |
-| Bus Signals                                       |             |                 |                                                                                                                                                                                                                                                                                    |
-| BR                                                | 1           | I               | Bus Request Input                                                                                                                                                                                                                                                                  |
-| BG                                                | 1           | O               | Bus Grant Output                                                                                                                                                                                                                                                                   |
-| BGH                                               | 1           | O               | Bus Grant Hung Output                                                                                                                                                                                                                                                              |
-| PMS                                               | 1           | O               | Program Memory Select Output                                                                                                                                                                                                                                                       |
-| DMSL                                              | 1           | O               | Data Memory Select Output (Lower 16 Bits for 32-Bit                                                                                                                                                                                                                                |
-| DMSH                                              | 1           | O               | DM) Upper Memory Select Output (Upper 16 Bits for 32-Bit DM, Not Used for 16-Bit DM)                                                                                                                                                                                               |
-| BMS                                               | 1           | O               | Byte Memory Select Output                                                                                                                                                                                                                                                          |
-| IOMS                                              | 1           | O               | I/O Space Memory Select Output                                                                                                                                                                                                                                                     |
-| CMS                                               | 1           | O               | Combined Memory Select Output ( PMS , DMS *, IOMS , BMS )                                                                                                                                                                                                                          |
-| RD                                                | 1           | O               | Memory Read Enable Output                                                                                                                                                                                                                                                          |
-| WR                                                | 1           | O               | Memory Write Enable Output                                                                                                                                                                                                                                                         |
-| Miscellaneous                                     |             |                 |                                                                                                                                                                                                                                                                                    |
-| MMAP BMODE CLKIN, XTAL CLKOUT Serial Ports SPORT0 | 1 1 2 1 1   | I I I O I/O     | Memory Map Select Input (1 = Overlay External at 0x0000) Boot Option Control Input (0 = BDMA, 1 = IDMA) Clock or Quartz Crystal Input (1/2 of the ADSP-2141 Clock) Processor Clock Output Serial Port 0 Clock                                                                      |
-| SCLK0 DR0                                         | 1           | I               | Serial Port 0 Receive Data Input                                                                                                                                                                                                                                                   |
-|                                                   | 1           | I/O             | Serial Port 0 Receive Frame Sync                                                                                                                                                                                                                                                   |
-| RFS0 TFS0                                         | 1           | O I/O           | Serial Port 0 Transmit Frame Sync                                                                                                                                                                                                                                                  |
-| DT0                                               | 1           |                 | Serial Port 0 Transmit Data Output                                                                                                                                                                                                                                                 |
-| SPORT1                                            |             |                 |                                                                                                                                                                                                                                                                                    |
-| Port Configuration (System Control Reg) ->        |             |                 | 1 = Serial Port 0 = Other                                                                                                                                                                                                                                                          |
-| SCLK1                                             | 1           | I/O             | Serial Port 1 Clock                                                                                                                                                                                                                                                                |
-| DR1                                               | 1           | I               | Serial Port 1 Receive Data Input Flag In                                                                                                                                                                                                                                           |
-| RFS1                                              | 1           | I/O             | Serial Port 1 Receive Frame Sync IRQ0                                                                                                                                                                                                                                              |
-| DT1                                               | 1           |                 | Serial Port 1 Transmit Data Output Flag Out                                                                                                                                                                                                                                        |
-| TFS1                                              |             | O               |                                                                                                                                                                                                                                                                                    |
-| Power-Down                                        | 1           | I/O             | Serial Port 1 Transmit Frame Sync IRQ1                                                                                                                                                                                                                                             |
-| PWD PWDACK                                        | 1 1         | I O             | Power-Down Initiate Control Power-Down Acknowledge                                                                                                                                                                                                                                 |
+| Pin Name | # of Pins | Input/ Output | Function |
+| - | - | - | - |
+| External Memory Bus |  |  |  |
+| Address [25:0] | 26 | O | Address Output Pins for Program, Data, Byte and I/O Spaces (13 Bits 2183, 13 Bits from Overlay Register) Note: A0 not used for 32-bit memory. |
+| Data [31:0] | 32 | I/O | Data I/O Pins for Program and Data Memory Spaces D31:0 are used for wide-bus data memory. D23:0 are used for DSP Program RAM. D23:8 are used for I/O Space. D23:8 are used for DSP Data RAM. D15:8 are used for byte memory. D23:16 are also used as Byte Space Addresses OBSOLETE |
+| Interrupts |  |  |  |
+| IRQ2 | 1 | I | Edge- or Level-Sensitive Interrupt Request |
+| IRQL0 | 1 | I | Level-Sensitive Interrupt Requests |
+| IRQL1 | 1 | I | Level-Sensitive Interrupt Requests |
+| IRQE | 1 | I | Edge-Sensitive Interrupt Request |
+| Bus Signals |  |  |  |
+| BR | 1 | I | Bus Request Input |
+| BG | 1 | O | Bus Grant Output |
+| BGH | 1 | O | Bus Grant Hung Output |
+| PMS | 1 | O | Program Memory Select Output |
+| DMSL | 1 | O | Data Memory Select Output (Lower 16 Bits for 32-Bit |
+| DMSH | 1 | O | DM) Upper Memory Select Output (Upper 16 Bits for 32-Bit DM, Not Used for 16-Bit DM) |
+| BMS | 1 | O | Byte Memory Select Output |
+| IOMS | 1 | O | I/O Space Memory Select Output |
+| CMS | 1 | O | Combined Memory Select Output ( PMS , DMS *, IOMS , BMS ) |
+| RD | 1 | O | Memory Read Enable Output |
+| WR | 1 | O | Memory Write Enable Output |
+| Miscellaneous |  |  |  |
+| MMAP BMODE CLKIN, XTAL CLKOUT Serial Ports SPORT0 | 1 1 2 1 1 | I I I O I/O | Memory Map Select Input (1 = Overlay External at 0x0000) Boot Option Control Input (0 = BDMA, 1 = IDMA) Clock or Quartz Crystal Input (1/2 of the ADSP-2141 Clock) Processor Clock Output Serial Port 0 Clock |
+| SCLK0 DR0 | 1 | I | Serial Port 0 Receive Data Input |
+|  | 1 | I/O | Serial Port 0 Receive Frame Sync |
+| RFS0 TFS0 | 1 | O I/O | Serial Port 0 Transmit Frame Sync |
+| DT0 | 1 |  | Serial Port 0 Transmit Data Output |
+| SPORT1 |  |  |  |
+| Port Configuration (System Control Reg) -> |  |  | 1 = Serial Port 0 = Other |
+| SCLK1 | 1 | I/O | Serial Port 1 Clock |
+| DR1 | 1 | I | Serial Port 1 Receive Data Input Flag In |
+| RFS1 | 1 | I/O | Serial Port 1 Receive Frame Sync IRQ0 |
+| DT1 | 1 |  | Serial Port 1 Transmit Data Output Flag Out |
+| TFS1 |  | O |  |
+| Power-Down | 1 | I/O | Serial Port 1 Transmit Frame Sync IRQ1 |
+| PWD PWDACK | 1 1 | I O | Power-Down Initiate Control Power-Down Acknowledge |
 
 ## ADSP-2141L
 
-| Pin Name                 |   # of Pins | Input/ Output   | Function                                             |
-|--------------------------|-------------|-----------------|------------------------------------------------------|
-| Flags                    |             |                 |                                                      |
-| PF6:0                    |           7 | I/O             | Programmable I/O Pins                                |
-| PF7/ INT_H               |           1 | I/O             | Programmable I/O Pin-or-Interrupt Output (Host Mode) |
-| Emulator                 |             |                 |                                                      |
-| EE                       |           1 |                 | (Emulator Only)                                      |
-| EBR                      |           1 |                 | (Emulator Only)                                      |
-| EBG                      |           1 |                 | (Emulator Only)                                      |
-| ERESET                   |           1 |                 | (Emulator Only)                                      |
-| EMS                      |           1 |                 | (Emulator Only)                                      |
-| EINT                     |           1 |                 | (Emulator Only)                                      |
-| ECLK                     |           1 |                 | (Emulator Only)                                      |
-| ELIN                     |           1 |                 | (Emulator Only)                                      |
-| ELOUT                    |           1 |                 | (Emulator Only)                                      |
-| Serial EEPROM Interface  |             |                 |                                                      |
-| EE_DI                    |           1 | O               | Serial EEPROM Data In                                |
-| EE_DO                    |           1 | I               | Serial EEPROM Data Out                               |
-| EE_CS                    |           1 | O               | Serial EEPROM Chip Select                            |
-| EE_SK                    |           1 | O               | Serial EEPROM Clock                                  |
-| Bus Select               |             |                 |                                                      |
-| BUS_MODE                 |           1 | I               | Processor Bus Select                                 |
-| BUS_SEL                  |           1 | I               | Bus Select                                           |
-| PCI Bus (Dedicated Pins) |             |                 |                                                      |
-| PCI_CLK                  |           1 | I               | PCI Clock                                            |
-| PCI_PAR                  |           1 | I/O             | PCI Parity Bit                                       |
-| PCI_IRDY                 |           1 | I/O             | PCI Initiator Ready                                  |
-| PCI_STOP                 |           1 | I/O             | PCI Abort Transfer                                   |
+| Pin Name | # of Pins | Input/ Output | Function |
+| - | - | - | - |
+| Flags |  |  |  |
+| PF6:0 | 7 | I/O | Programmable I/O Pins |
+| PF7/ INT_H | 1 | I/O | Programmable I/O Pin-or-Interrupt Output (Host Mode) |
+| Emulator |  |  |  |
+| EE | 1 |  | (Emulator Only) |
+| EBR | 1 |  | (Emulator Only) |
+| EBG | 1 |  | (Emulator Only) |
+| ERESET | 1 |  | (Emulator Only) |
+| EMS | 1 |  | (Emulator Only) |
+| EINT | 1 |  | (Emulator Only) |
+| ECLK | 1 |  | (Emulator Only) |
+| ELIN | 1 |  | (Emulator Only) |
+| ELOUT | 1 |  | (Emulator Only) |
+| Serial EEPROM Interface |  |  |  |
+| EE_DI | 1 | O | Serial EEPROM Data In |
+| EE_DO | 1 | I | Serial EEPROM Data Out |
+| EE_CS | 1 | O | Serial EEPROM Chip Select |
+| EE_SK | 1 | O | Serial EEPROM Clock |
+| Bus Select |  |  |  |
+| BUS_MODE | 1 | I | Processor Bus Select |
+| BUS_SEL | 1 | I | Bus Select |
+| PCI Bus (Dedicated Pins) |  |  |  |
+| PCI_CLK | 1 | I | PCI Clock |
+| PCI_PAR | 1 | I/O | PCI Parity Bit |
+| PCI_IRDY | 1 | I/O | PCI Initiator Ready |
+| PCI_STOP | 1 | I/O | PCI Abort Transfer |
 
-| Bus Mode                                                                                             | # of Pins                    | Input/ Output                                   | 2183 Mode (bus_mode = 0, bus_sel = 0)             | PCI Mode (bus_mode = 1, bus_sel = 0)                                                                                                         |
-|------------------------------------------------------------------------------------------------------|------------------------------|-------------------------------------------------|---------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| MPLX_RESET MPLX1 MPLX2 MPLX3 MPLX4 MPLX5 MPLX6 MPLX7 MPLX8 MPLX9 MPLX10 MPLX11 MPLX12 MPLX_BUS[31:0] | 1 1 1 1 1 1 1 1 1 1 1 1 1 32 | I I/O I/O I/O I/O I I I/O I/O I/O I/O I/O O I/O | RESET_1 IRD IWR IS IAL IACK FL0 FL1 FL2 IAD15:0   | Pci_ rst Pci_ cbe3 Pci_ cbe2 Pci_ cbe1 Pci_ cbe0 Pci_idsel Pci_ gnt Pci_ frame Pci_ devsel Pci_ trdy Pci_ perr Pci_ serr Pci_ req Pci_ad15:0 |
-| Power                                                                                                | 24                           | N/C                                             | 31:16 Ground Pins Power Supply Pins (3.3 V)       | Pci_ad31:16                                                                                                                                  |
-| GND                                                                                                  |                              |                                                 |                                                   |                                                                                                                                              |
-|                                                                                                      |                              | -                                               |                                                   |                                                                                                                                              |
-| VDD                                                                                                  |                              |                                                 |                                                   |                                                                                                                                              |
-|                                                                                                      | 22                           | -                                               |                                                   |                                                                                                                                              |
-| Total:                                                                                               | 208                          | Includes the pins                               | from this table and the I/O Hardware Pin Function | Description table.                                                                                                                           |
+| Bus Mode | # of Pins | Input/ Output | 2183 Mode (bus_mode = 0, bus_sel = 0) | PCI Mode (bus_mode = 1, bus_sel = 0) |
+| - | - | - | - | - |
+| MPLX_RESET MPLX1 MPLX2 MPLX3 MPLX4 MPLX5 MPLX6 MPLX7 MPLX8 MPLX9 MPLX10 MPLX11 MPLX12 MPLX_BUS[31:0] | 1 1 1 1 1 1 1 1 1 1 1 1 1 32 | I I/O I/O I/O I/O I I I/O I/O I/O I/O I/O O I/O | RESET_1 IRD IWR IS IAL IACK FL0 FL1 FL2 IAD15:0 | Pci_ rst Pci_ cbe3 Pci_ cbe2 Pci_ cbe1 Pci_ cbe0 Pci_idsel Pci_ gnt Pci_ frame Pci_ devsel Pci_ trdy Pci_ perr Pci_ serr Pci_ req Pci_ad15:0 |
+| Power | 24 | N/C | 31:16 Ground Pins Power Supply Pins (3.3 V) | Pci_ad31:16 |
+| GND |  |  |  |  |
+|  |  | - |  |  |
+| VDD |  |  |  |  |
+|  | 22 | - |  |  |
+| Total: | 208 | Includes the pins | from this table and the I/O Hardware Pin Function | Description table. |
 
 *When DMS is enabled for generation of CMS , the CMS is activated for DSP access to external memory only, NOT for DMA controller accesses. Bus Mode Descriptions The Pin Function Descriptions, Bus Mode table, shows the multiplexed pins in 2183 and PCI mode. For more information on the PCI pins MPLX1-MPLX12, see the Pin Functions Description-PCI Mode Multiplex Bus table on the following page. PIN FUNCTION DESCRIPTIONS-Bus Mode OBSOLETE
 
@@ -308,20 +308,20 @@ IDMA Port (218x Mode)
 
 ## PIN FUNCTION DESCRIPTIONS-IDMA Mode Multiplex Bus
 
-| Pin Name   | IDMA Name   |   Pins | I/O   | Description                                                                                                                                       |
-|------------|-------------|--------|-------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| MPLX5      | IRD         |      1 | I I   | IDMA Port Read Input IDMA Port Write Input IDMA Port Select IDMA Port Address Latch IDMA Port Access Ready Output Flags Output Flags Output Flags |
-| MPLX6      | IWR         |      1 |       |                                                                                                                                                   |
-| MPLX7      | IS          |      1 | I     |                                                                                                                                                   |
-| MPLX8      | IAL         |      1 | I     |                                                                                                                                                   |
-| MPLX9      | IACK        |      1 | O     | Acknowledge                                                                                                                                       |
-| MPLX10     | FL0         |      1 | O     |                                                                                                                                                   |
-| MPLX11     | FL1         |      1 | O     |                                                                                                                                                   |
-| MPLX12     | FL2         |      1 | O     |                                                                                                                                                   |
-| MPLX_BUS   | IAD         |     16 | I/O   | IDMA Data I/O                                                                                                                                     |
+| Pin Name | IDMA Name | Pins | I/O | Description |
+| - | - | - | - | - |
+| MPLX5 | IRD | 1 | I I | IDMA Port Read Input IDMA Port Write Input IDMA Port Select IDMA Port Address Latch IDMA Port Access Ready Output Flags Output Flags Output Flags |
+| MPLX6 | IWR | 1 |  |  |
+| MPLX7 | IS | 1 | I |  |
+| MPLX8 | IAL | 1 | I |  |
+| MPLX9 | IACK | 1 | O | Acknowledge |
+| MPLX10 | FL0 | 1 | O |  |
+| MPLX11 | FL1 | 1 | O |  |
+| MPLX12 | FL2 | 1 | O |  |
+| MPLX_BUS | IAD | 16 | I/O | IDMA Data I/O |
 
-| Pin Name                                                                                       | PCI Name                                                                                                                                                  | Pins                         | I/O                                             | Description                                                                                                                                                                                                                                                                          |
-|------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------|-------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Pin Name | PCI Name | Pins | I/O | Description |
+| - | - | - | - | - |
 | MPLX1 MPLX2 MPLX3 MPLX4 MPLX5 MPLX6 MPLX7 MPLX8 MPLX9 MPLX10 MPLX11 MPLX12 MPLX_BUS PF7/ INT_H | Pci_ cbe3 Pci_ cbe2 Pci_ cbe1 Pci_ cbe0 Pci_idsel Pci_ gnt Pci_ frame Pci_ devsel Pci_ trdy Pci_ perr Pci_ serr Pci_ req Pci_ad15:0 Pci_ad31:16 Pci_ intA | 1 1 1 1 1 1 1 1 1 1 1 1 32 1 | I/O I/O I/O I/O I I I/O I/O I/O I/O I/O O I/O O | Bus Command / Byte Enable 3 Bus Command / Byte Enable 2 Bus Command / Byte Enable 1 Bus Command / Byte Enable 0 Initialization Device Select Bus Grant Cycle Frame Device Select Target Ready Parity Error System Error PCI Bus Request PCI Address/Data Bus PCI Interrupt A Request |
 
 The IDMA port provides an efficient means of communication between a host system and the ADSP-2141L. The port is used to access the on-chip program memory and data memory of the DSP with only one DSP cycle per word overhead. The IDMA port cannot, however, be used to write to the DSP's memorymapped control registers.
@@ -368,10 +368,10 @@ While in kernel mode, it is possible to interrupt to a protected vector location
 
 The ADSP-2141L Host Bus may be configured for one of two personalities: IDMA Mode or PCI Bus Mode. The selection of mode is made with two hardware control inputs BUS\_MODE and BUS\_SEL at boot time.
 
-| Bus Mode Pins   |   BUS_MODE |   BUS_SEL |
-|-----------------|------------|-----------|
-| IDMA Mode       |          0 |         0 |
-| PCI Bus Mode    |          1 |         0 |
+| Bus Mode Pins | BUS_MODE | BUS_SEL |
+| - | - | - |
+| IDMA Mode | 0 | 0 |
+| PCI Bus Mode | 1 | 0 |
 
 This selection may not be changed after the ADSP-2141L comes out of power-up reset. It is typically expected that the bus mode signals are tied to ground or VDD on the PC Board.
 
@@ -381,11 +381,11 @@ The ADSP-2141L may be bootstrap-loaded from one of three sources: byte-wide memo
 
 Table III. Boot Mode Selection
 
-| Boot Mode Pins             |   BMODE |   MMAP |
-|----------------------------|---------|--------|
-| Byte-Wide (BDMA) Boot Mode |       0 |      0 |
-| Host Bus (IDMA) Boot Mode  |       1 |      0 |
-| External Program Boot Mode |       0 |      1 |
+| Boot Mode Pins | BMODE | MMAP |
+| - | - | - |
+| Byte-Wide (BDMA) Boot Mode | 0 | 0 |
+| Host Bus (IDMA) Boot Mode | 1 | 0 |
+| External Program Boot Mode | 0 | 1 |
 
 The hardware pin states are not relevant after the ADSP-2141L comes out of power-up reset. Refer to the ADSP-2141L User's Manual (available from IRE) for information on BDMA, IDMA and external program boot modes.
 
@@ -435,13 +435,13 @@ Loads/Enables Extended (Downloaded) Algorithm Block Executes Extended (Downloade
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Supply Voltage . . . . . . . . . . . . . . . . . . . .   | . . . . -0.3 V to +4.6 V        |
-|----------------------------------------------------------|---------------------------------|
-| Input Voltage . . . . . . . . . . . . . . . . . . . .    | -0.5 V to V DD + 0.5 V          |
-| Output Voltage Swing . . . . . . . . . . . . .           | -0.5 V to V DD + 0.5 V          |
-| Operating Temperature Range (Ambient)                    | . . . . . 0 ° C to 70 ° C       |
-| Storage Temperature Range . . . . . . . . .              | . . . -65 ° C to +150 ° C       |
-| Lead Temperature (5 sec) MQFP . . . . .                  | . . . . . . . . . . . . 280 ° C |
+| Supply Voltage . . . . . . . . . . . . . . . . . . . . | . . . . -0.3 V to +4.6 V |
+| - | - |
+| Input Voltage . . . . . . . . . . . . . . . . . . . . | -0.5 V to V DD + 0.5 V |
+| Output Voltage Swing . . . . . . . . . . . . . | -0.5 V to V DD + 0.5 V |
+| Operating Temperature Range (Ambient) | . . . . . 0 ° C to 70 ° C |
+| Storage Temperature Range . . . . . . . . . | . . . -65 ° C to +150 ° C |
+| Lead Temperature (5 sec) MQFP . . . . . | . . . . . . . . . . . . 280 ° C |
 
 ## Frequency Dependency For Timing Specifications
 
@@ -459,26 +459,26 @@ CAUTION ESD (electrostatic discharge) sensitive device. Electrostatic charges as
 
 ## RECOMMENDED OPERATING CONDITIONS
 
-|           |                               | K Grade   | K Grade   |      |
-|-----------|-------------------------------|-----------|-----------|------|
-| Parameter |                               | Min       | Max       | Unit |
-| V DD      | Supply Voltage                | 3.0       | 3.6       | V    |
-| T AMB     | Ambient Operating Temperature | 0         | 70        | ° C  |
+|  |  | K Grade | K Grade |  |
+| - | - | - | - | - |
+| Parameter |  | Min | Max | Unit |
+| V DD | Supply Voltage | 3.0 | 3.6 | V |
+| T AMB | Ambient Operating Temperature | 0 | 70 | ° C |
 
 ## ELECTRICAL CHARACTERISTICS DC SPECIFICATIONS
 
-| Parameter           |                                                                                                                      | Min Typ                                                                                      | K Grade Test Conditions                 |   Max | Unit      |
-|---------------------|----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------|-----------------------------------------|-------|-----------|
-| V IH V IH V IL V OH | Hi-Level Input Voltage 1, 2 Hi-Level CLKIN/Reset Voltage Lo-Level Input Voltage 1, 3 Hi-Level Output Voltage 1, 4, 5 | @V DD = max @V DD = max @V DD = min @V DD = min I OH = -0.5 mA @V DD = min I OH = -100 µ A 6 | 2.0 2.4 0.4 2.4 V DD - 0.3 0.4 OBSOLETE |       | V V V V V |
-| V OL                | Lo-Level Output Voltage 1, 4, 5                                                                                      | @V DD = min I OL = 2 mA                                                                      |                                         |       | V         |
-| I IH                | Hi-Level Input Current 3                                                                                             | @V DD = max V = V max                                                                        |                                         |    10 | µ A       |
-| I IL                | Lo-Level Input Current 3                                                                                             | IN DD 3@V DD = max V = 0 V                                                                   |                                         |    10 | µ A       |
-| I OZH               | Three-State Leakage Current 7                                                                                        | IN @V DD = max V = V max 8                                                                   |                                         |    10 | µ A       |
-| I OZL               | Three-State Leakage Current 9                                                                                        | IN DD @V DD = max 9                                                                          | V IN = 0 V                              |     8 | µ A       |
-| I DD                | Supply Current (Idle) 10, 11                                                                                         | @V DD = 3.3 T AMB = 25 ° C 12                                                                | t CK = 25 ns 16 12 15                   |       | mA mA     |
-| I DD                | Supply Current (Dynamic) 11, 13                                                                                      | t CK = 30 ns @V DD = 3.3 T AMB = 25 ° C t CK = 25 ns 12 t CK = 30 ns 12                      | 195 165                                 |       | mA mA     |
-| C I                 | Input Pin Capacitance 3, 6, 14                                                                                       | @V IN = 2.5 V f IN = 1.0 MHz T AMB = 25 ° C @V IN = 2.5 V f IN = 1.0 MHz                     |                                         |     8 | pF        |
-| C O                 | Output Pin Capacitance 6, 7, 14, 15                                                                                  | T AMB = 25 ° C                                                                               |                                         |     8 | pF        |
+| Parameter |  | Min Typ | K Grade Test Conditions | Max | Unit |
+| - | - | - | - | - | - |
+| V IH V IH V IL V OH | Hi-Level Input Voltage 1, 2 Hi-Level CLKIN/Reset Voltage Lo-Level Input Voltage 1, 3 Hi-Level Output Voltage 1, 4, 5 | @V DD = max @V DD = max @V DD = min @V DD = min I OH = -0.5 mA @V DD = min I OH = -100 µ A 6 | 2.0 2.4 0.4 2.4 V DD - 0.3 0.4 OBSOLETE |  | V V V V V |
+| V OL | Lo-Level Output Voltage 1, 4, 5 | @V DD = min I OL = 2 mA |  |  | V |
+| I IH | Hi-Level Input Current 3 | @V DD = max V = V max |  | 10 | µ A |
+| I IL | Lo-Level Input Current 3 | IN DD 3@V DD = max V = 0 V |  | 10 | µ A |
+| I OZH | Three-State Leakage Current 7 | IN @V DD = max V = V max 8 |  | 10 | µ A |
+| I OZL | Three-State Leakage Current 9 | IN DD @V DD = max 9 | V IN = 0 V | 8 | µ A |
+| I DD | Supply Current (Idle) 10, 11 | @V DD = 3.3 T AMB = 25 ° C 12 | t CK = 25 ns 16 12 15 |  | mA mA |
+| I DD | Supply Current (Dynamic) 11, 13 | t CK = 30 ns @V DD = 3.3 T AMB = 25 ° C t CK = 25 ns 12 t CK = 30 ns 12 | 195 165 |  | mA mA |
+| C I | Input Pin Capacitance 3, 6, 14 | @V IN = 2.5 V f IN = 1.0 MHz T AMB = 25 ° C @V IN = 2.5 V f IN = 1.0 MHz |  | 8 | pF |
+| C O | Output Pin Capacitance 6, 7, 14, 15 | T AMB = 25 ° C |  | 8 | pF |
 
 5
 
@@ -510,19 +510,19 @@ Specifications subject to change without notice.
 
 ## DC SPECIFICATIONS- PCI Bus Pins
 
-|                                                                   |                                                                                                                                                                                                                                                                                                                          |                                                                                                                                                | K Grade                  | K Grade                                             |                                     |
-|-------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|-----------------------------------------------------|-------------------------------------|
-| Parameter                                                         |                                                                                                                                                                                                                                                                                                                          | Test Conditions                                                                                                                                | Min                      | Max                                                 | Unit                                |
+|  |  |  | K Grade | K Grade |  |
+| - | - | - | - | - | - |
+| Parameter |  | Test Conditions | Min | Max | Unit |
 | V IH V IL V OH V OL I IH I IL I OZH I OZL C I C CLK C IDSEL L PIN | Hi-Level Input Voltage 1, 2 Lo-Level Input Voltage 1, 2 Hi-Level Output Voltage 1, 3 Lo-Level Output Voltage 1, 3 Hi-Level Input Current 2 Lo-Level Input Current 2 Three-State Leakage Current 4 Three-State Leakage Current 1 Input Pin Capacitance PCI CLK Pin Capacitance PCI IDSEL Pin Capacitance 5 Pin Inductance | I OUT = -500 µ A I OUT = 1500 µ A 0 < V IN < V DD 0 < V IN < V DD 0 < V IN < V DD 0 < V IN < V DD T AMB = 25 ° C T AMB = 25 ° C T AMB = 25 ° C | 0.5 V DD -0.5 0.9 V DD 5 | V DD + 0.5 0.3 V DD 0.1 V DD 10 10 10 10 10 12 8 20 | V V V V µ A µ A µ A µ A pF pF pF nH |
 
-| Parameter             | Min                     |   Max | Unit   |
-|-----------------------|-------------------------|-------|--------|
-| Timing Requirements:  |                         |       |        |
-| t CYC CLK t CLK t LOW | Cycle Time 25 High Time |   100 | ns     |
-| HIGH                  | 11                      |       | ns     |
-| CLK                   | Low Time 11             |       | ns     |
-|                       | CLK Slew Rate 1 1       |     4 | V/ns   |
-|                       | RST Slew Rate 2 50      |       | mV/ns  |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirements: |  |  |  |
+| t CYC CLK t CLK t LOW | Cycle Time 25 High Time | 100 | ns |
+| HIGH | 11 |  | ns |
+| CLK | Low Time 11 |  | ns |
+|  | CLK Slew Rate 1 1 | 4 | V/ns |
+|  | RST Slew Rate 2 50 |  | mV/ns |
 
 <!-- image -->
 
@@ -532,16 +532,16 @@ Figure 8. Clock Waveform
 
 ## ADSP-2141L
 
-| Parameter            | Parameter                    |   Min |   Max | Unit   |
-|----------------------|------------------------------|-------|-------|--------|
-| PCI Bus Interface    | PCI Bus Interface            |       |       |        |
-| Timing Requirements: | Timing Requirements:         |       |       |        |
-| t VAL                | CLK to Signal Valid          |     2 |    11 | ns     |
-| t ON                 | CLK to Low-Z Delay           |     2 |       | ns     |
-| t OFF                | CLK to High-Z Delay          |       |    28 | ns     |
-| t SU                 | Input Setup to CLK           |     7 |       | ns     |
-| t H                  | Input Hold After CLK         |     1 |       | ns     |
-| t RST-OFF            | RST Active to Outputs High-Z |       |    40 | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| PCI Bus Interface | PCI Bus Interface |  |  |  |
+| Timing Requirements: | Timing Requirements: |  |  |  |
+| t VAL | CLK to Signal Valid | 2 | 11 | ns |
+| t ON | CLK to Low-Z Delay | 2 |  | ns |
+| t OFF | CLK to High-Z Delay |  | 28 | ns |
+| t SU | Input Setup to CLK | 7 |  | ns |
+| t H | Input Hold After CLK | 1 |  | ns |
+| t RST-OFF | RST Active to Outputs High-Z |  | 40 | ns |
 
 <!-- image -->
 
@@ -551,20 +551,20 @@ Figure 9. Output (Top) and Input Timing Measurement Conditions OBSOLETE
 
 ## ADSP-2141L
 
-| Parameter               | Min                       | Max         | Unit   |
-|-------------------------|---------------------------|-------------|--------|
-| Clock Signals and Reset |                           |             |        |
-| Timing Requirements:    |                           |             |        |
-| t CKI                   | CLKIN Period              | 50 100      | ns     |
-| t CKIL                  | CLKIN Width Low           | 15          | ns     |
-| t CKIH                  | CLKIN Width High          | 15          | ns     |
-| Switching               | Characteristics:          |             |        |
-| t CKL                   | CLKOUT Width Low          | 0.5t CK - 7 | ns     |
-| t CKH                   | CLKOUT Width High         | 0.5t CK - 7 | ns     |
-| t CKOH                  | CLKIN High to CLKOUT High | 0 20        | ns     |
-| Control Signals         |                           |             |        |
-| Timing Requirement:     | Timing Requirement:       |             |        |
-| t RSP                   | RESET Width Low 1         | 5t CK       | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Clock Signals and Reset |  |  |  |
+| Timing Requirements: |  |  |  |
+| t CKI | CLKIN Period | 50 100 | ns |
+| t CKIL | CLKIN Width Low | 15 | ns |
+| t CKIH | CLKIN Width High | 15 | ns |
+| Switching | Characteristics: |  |  |
+| t CKL | CLKOUT Width Low | 0.5t CK - 7 | ns |
+| t CKH | CLKOUT Width High | 0.5t CK - 7 | ns |
+| t CKOH | CLKIN High to CLKOUT High | 0 20 | ns |
+| Control Signals |  |  |  |
+| Timing Requirement: | Timing Requirement: |  |  |
+| t RSP | RESET Width Low 1 | 5t CK | ns |
 
 <!-- image -->
 
@@ -572,15 +572,15 @@ NOTE 1 Applies after power-up sequence is complete. Internal phase lock loop req
 
 ## ADSP-2141L
 
-| Parameter                  | Min                                                  | Max           | Unit   |
-|----------------------------|------------------------------------------------------|---------------|--------|
-| Interrupts and Flags       |                                                      |               |        |
-| Timing Requirements:       |                                                      |               |        |
-| t IFS                      | IRQx , FI, or PFx Setup Before CLKOUT Low 1, 2, 3, 4 | 0.25t CK + 15 | ns     |
-| t IFH                      | IRQx , FI, or PFx Hold After CLKOUT High 1, 2, 3, 4  | 0.25t CK      | ns     |
-| Switching Characteristics: |                                                      |               |        |
-| t FOH                      | Flag Output Hold After CLKOUT Low 5                  | 0.5t CK - 7   | ns     |
-| t FOD                      | Flag Output Delay from CLKOUT Low 5                  | 0.5t CK       | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Interrupts and Flags |  |  |  |
+| Timing Requirements: |  |  |  |
+| t IFS | IRQx , FI, or PFx Setup Before CLKOUT Low 1, 2, 3, 4 | 0.25t CK + 15 | ns |
+| t IFH | IRQx , FI, or PFx Hold After CLKOUT High 1, 2, 3, 4 | 0.25t CK | ns |
+| Switching Characteristics: |  |  |  |
+| t FOH | Flag Output Hold After CLKOUT Low 5 | 0.5t CK - 7 | ns |
+| t FOD | Flag Output Delay from CLKOUT Low 5 | 0.5t CK | ns |
 
 ## NOTES
 
@@ -592,19 +592,19 @@ NOTE 1 Applies after power-up sequence is complete. Internal phase lock loop req
 
 ## ADSP-2141L
 
-| Parameter                  | Min                                  | Max           | Unit   |
-|----------------------------|--------------------------------------|---------------|--------|
-| Bus Request/Bus Grant      |                                      |               |        |
-| Timing Requirements:       |                                      |               |        |
-| t BH                       | BR Hold After CLKOUT High 1          | 0.25t CK + 2  | ns     |
-| t BS                       | BR Setup Before CLKOUT Low 1         | 0.25t CK + 17 | ns     |
-| Switching Characteristics: | Switching Characteristics:           |               |        |
-| t SD                       | CLKOUT High to xMS , RD , WR Disable | 0.25t CK + 10 | ns     |
-| t SDB                      | xMS , RD , WR Disable to BG Low      | 0             | ns     |
-| t SE                       | BG High to xMS , RD , WR Enable      | 0             | ns     |
-| t SEC                      | xMS , RD , WR Enable to CLKOUT High  | 0.25t CK - 6  | ns     |
-| t SDBH                     | xMS , RD , WR Disable to BGH Low 2   | 0             | ns     |
-| t SEH                      | BGH High to xMS , RD , WR Enable 2   | 0             | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Bus Request/Bus Grant |  |  |  |
+| Timing Requirements: |  |  |  |
+| t BH | BR Hold After CLKOUT High 1 | 0.25t CK + 2 | ns |
+| t BS | BR Setup Before CLKOUT Low 1 | 0.25t CK + 17 | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |
+| t SD | CLKOUT High to xMS , RD , WR Disable | 0.25t CK + 10 | ns |
+| t SDB | xMS , RD , WR Disable to BG Low | 0 | ns |
+| t SE | BG High to xMS , RD , WR Enable | 0 | ns |
+| t SEC | xMS , RD , WR Enable to CLKOUT High | 0.25t CK - 6 | ns |
+| t SDBH | xMS , RD , WR Disable to BGH Low 2 | 0 | ns |
+| t SEH | BGH High to xMS , RD , WR Enable 2 | 0 | ns |
 
 <!-- image -->
 
@@ -612,22 +612,22 @@ NOTES xMS = PMS , DMSL , DMSH , CMS , IOMS , BMS. 1 BR is an asynchronous signal
 
 ## ADSP-2141L
 
-| Parameter                                       |                                       | Min             | Unit   |
-|-------------------------------------------------|---------------------------------------|-----------------|--------|
-| External Memory Write: ADSP-2141L DMA Initiated |                                       |                 |        |
-| Switching Characteristics:                      |                                       |                 |        |
-| t A                                             | Clock to Address and DMSx             | 5               | ns     |
-| t DW                                            | Data Setup Before Write Deasserted    | 0.5t CK - 2 + w | ns     |
-| t DH                                            | Data Hold After Write Deasserted      | 0.5t CK - 8     | ns     |
-| t WP                                            | Write Pulsewidth                      | 0.5t CK - 5 + w | ns     |
-| t WDE                                           | Write Low to Data Enabled             | -5              | ns     |
-| t ASW                                           | Address, DMSx Setup Before Write Low  | 1               | ns     |
-| t DDR                                           | Data Disable Before Write/Read Low    | 0               | ns     |
-| t CWR                                           | Clock High to Write Low               | 6               | ns     |
-| t AW                                            | Address, DMSx Setup Before Write High | 0.5t CK - 2 + w | ns     |
-| t AH                                            | Address and DMSx Hold After Clock     | 2               | ns     |
-| t WRA                                           | Address, DMSx Hold After Write High   | 0.5t CK - 7     | ns     |
-| t WWR                                           | Write High to Read/Write Low          | 0.5t CK - 3     | ns     |
+| Parameter |  | Min | Unit |
+| - | - | - | - |
+| External Memory Write: ADSP-2141L DMA Initiated |  |  |  |
+| Switching Characteristics: |  |  |  |
+| t A | Clock to Address and DMSx | 5 | ns |
+| t DW | Data Setup Before Write Deasserted | 0.5t CK - 2 + w | ns |
+| t DH | Data Hold After Write Deasserted | 0.5t CK - 8 | ns |
+| t WP | Write Pulsewidth | 0.5t CK - 5 + w | ns |
+| t WDE | Write Low to Data Enabled | -5 | ns |
+| t ASW | Address, DMSx Setup Before Write Low | 1 | ns |
+| t DDR | Data Disable Before Write/Read Low | 0 | ns |
+| t CWR | Clock High to Write Low | 6 | ns |
+| t AW | Address, DMSx Setup Before Write High | 0.5t CK - 2 + w | ns |
+| t AH | Address and DMSx Hold After Clock | 2 | ns |
+| t WRA | Address, DMSx Hold After Write High | 0.5t CK - 7 | ns |
+| t WWR | Write High to Read/Write Low | 0.5t CK - 3 | ns |
 
 1. If wait-state(s) added, then referenced to last wait-state clock interval.
 
@@ -639,21 +639,21 @@ Figure 13. External Memory Write: ADSP-2141L DMA Initiated OBSOLETE
 
 ## ADSP-2141L
 
-| Parameter                                                          | Min                                 | Max             | Unit   |
-|--------------------------------------------------------------------|-------------------------------------|-----------------|--------|
-| External Memory Read-ADSP-2141L DMA Initiated Timing Requirements: |                                     |                 |        |
-| t RDD                                                              | Read Low to Data Valid              | 0.5t CK         | ns     |
-| t AA                                                               | Address, DMSx Valid to Data Valid   | 0.5t CK         | ns     |
-| t SUR                                                              | Data Valid Before Read Deasserted   | 4               | ns     |
-| t RDH                                                              | Data Hold After Read Deasserted     | 1               | ns     |
-| Switching Characteristics:                                         | Switching Characteristics:          |                 |        |
-| t A                                                                | Clock to Address and DMSx Active    | 5 9             | ns     |
-| t ASR                                                              | Address, DMSx Setup Before Read Low | 2               | ns     |
-| t AH                                                               | Address and DMSx Hold After Clock   | 2               | ns     |
-| t RDA                                                              | Address, DMSx Hold After Read High  | 0.5t CK - 7     | ns     |
-| t CRD                                                              | Clock High to RD Low                | 8 12            | ns     |
-| t RP                                                               | Read Pulsewidth                     | 0.5t CK - 5 + w | ns     |
-| t RWR                                                              | RD High to Read or Write Low        | 0.5t CK - 3     | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| External Memory Read-ADSP-2141L DMA Initiated Timing Requirements: |  |  |  |
+| t RDD | Read Low to Data Valid | 0.5t CK | ns |
+| t AA | Address, DMSx Valid to Data Valid | 0.5t CK | ns |
+| t SUR | Data Valid Before Read Deasserted | 4 | ns |
+| t RDH | Data Hold After Read Deasserted | 1 | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |
+| t A | Clock to Address and DMSx Active | 5 9 | ns |
+| t ASR | Address, DMSx Setup Before Read Low | 2 | ns |
+| t AH | Address and DMSx Hold After Clock | 2 | ns |
+| t RDA | Address, DMSx Hold After Read High | 0.5t CK - 7 | ns |
+| t CRD | Clock High to RD Low | 8 12 | ns |
+| t RP | Read Pulsewidth | 0.5t CK - 5 + w | ns |
+| t RWR | RD High to Read or Write Low | 0.5t CK - 3 | ns |
 
 1. If wait-state(s) added, then referenced to last wait-state clock interval.
 
@@ -665,21 +665,21 @@ Figure 14. External Memory Read - ADSP-2141L DMA Initiated OBSOLETE
 
 ## ADSP-2141L
 
-| Parameter                                                                  | Min                                  | Max                  | Unit   |
-|----------------------------------------------------------------------------|--------------------------------------|----------------------|--------|
-| External Memory Write: ADSP-2141L DSP Initiated Switching Characteristics: |                                      |                      |        |
-| t A                                                                        | Clock to Address, xMS                | 1 6                  | ns     |
-| t DW                                                                       | Data Setup Before Write Deasserted   | 0.5t CK - 7 + w      | ns     |
-| t DH                                                                       | Data Hold After Write Deasserted     | 0.25t CK - 3.5       | ns     |
-| t WP                                                                       | Write Pulsewidth                     | 0.5t CK - 5 + w      | ns     |
-| t WDE                                                                      | Write Low to Data Enabled            | 0                    | ns     |
-| t ASW                                                                      | Address, xMS Setup Before Write Low  | 0.25t CK - 4         | ns     |
-| t DDR                                                                      | Data Disable Before Write/Read Low   | 0.25t CK - 4         | ns     |
-| t CWR                                                                      | Clock High to Write Low              | 0.25t CK 0.5t CK + 9 | ns     |
-| t AW                                                                       | Address, xMS Setup Before Write High | 0.75t CK - 6 + w     | ns     |
-| t AH                                                                       | Address, xMS Hold After Clock        | 1                    | ns     |
-| t WRA                                                                      | Address, xMS Hold After Write High   | 0.25t CK - 4         | ns     |
-| t WWR                                                                      | Write High to Read/Write Low         | 0.5t CK - 5          | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| External Memory Write: ADSP-2141L DSP Initiated Switching Characteristics: |  |  |  |
+| t A | Clock to Address, xMS | 1 6 | ns |
+| t DW | Data Setup Before Write Deasserted | 0.5t CK - 7 + w | ns |
+| t DH | Data Hold After Write Deasserted | 0.25t CK - 3.5 | ns |
+| t WP | Write Pulsewidth | 0.5t CK - 5 + w | ns |
+| t WDE | Write Low to Data Enabled | 0 | ns |
+| t ASW | Address, xMS Setup Before Write Low | 0.25t CK - 4 | ns |
+| t DDR | Data Disable Before Write/Read Low | 0.25t CK - 4 | ns |
+| t CWR | Clock High to Write Low | 0.25t CK 0.5t CK + 9 | ns |
+| t AW | Address, xMS Setup Before Write High | 0.75t CK - 6 + w | ns |
+| t AH | Address, xMS Hold After Clock | 1 | ns |
+| t WRA | Address, xMS Hold After Write High | 0.25t CK - 4 | ns |
+| t WWR | Write High to Read/Write Low | 0.5t CK - 5 | ns |
 
 1. If wait-state(s) added, then referenced to last wait-state clock interval.
 
@@ -691,21 +691,21 @@ Figure 15. External Memory Write: ADSP-2141L DSP Initiated OBSOLETE
 
 ## ADSP-2141L
 
-| Parameter                                                          | Min                                | Max                       | Unit          |
-|--------------------------------------------------------------------|------------------------------------|---------------------------|---------------|
-| External Memory Read-ADSP-2141L DSP Initiated Timing Requirements: |                                    |                           |               |
-| t RDD                                                              | Read Low to Data Valid             | 0.5t CK -                 | 10 + w ns     |
-| t AA                                                               | Address, xMS Valid to Data Valid   | 0.75t CK                  | - 11.5 + w ns |
-| t SUR                                                              | Data Valid Before Read Deasserted  | 9                         | ns            |
-| t RDH                                                              | Data Hold After Read Deasserted    | 0                         | ns            |
-| Switching Characteristics:                                         | Switching Characteristics:         |                           |               |
-| t A                                                                | Clock to Address, xMS Active       | 1 6                       | ns            |
-| t ASR                                                              | Address, xMS Setup Before Read Low | 0.25t CK - 4              | ns            |
-| t AH                                                               | Address, xMS Hold After Clock      | 1                         | ns            |
-| t RDA                                                              | Address, xMS Hold After Read High  | 0.25t CK - 3              | ns            |
-| t CRD                                                              | Clock High to RD Low               | 0.25t CK - 2 0.25t CK + 7 | ns            |
-| t RP                                                               | Read Pulsewidth                    | 0.5t CK - 5 + w           | ns            |
-| t RWR                                                              | RD High to RD or WR Low            | 0.5t CK -5                | ns            |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| External Memory Read-ADSP-2141L DSP Initiated Timing Requirements: |  |  |  |
+| t RDD | Read Low to Data Valid | 0.5t CK - | 10 + w ns |
+| t AA | Address, xMS Valid to Data Valid | 0.75t CK | - 11.5 + w ns |
+| t SUR | Data Valid Before Read Deasserted | 9 | ns |
+| t RDH | Data Hold After Read Deasserted | 0 | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |
+| t A | Clock to Address, xMS Active | 1 6 | ns |
+| t ASR | Address, xMS Setup Before Read Low | 0.25t CK - 4 | ns |
+| t AH | Address, xMS Hold After Clock | 1 | ns |
+| t RDA | Address, xMS Hold After Read High | 0.25t CK - 3 | ns |
+| t CRD | Clock High to RD Low | 0.25t CK - 2 0.25t CK + 7 | ns |
+| t RP | Read Pulsewidth | 0.5t CK - 5 + w | ns |
+| t RWR | RD High to RD or WR Low | 0.5t CK -5 | ns |
 
 1. If wait-state(s) added, then referenced to last wait-state clock interval.
 
@@ -717,25 +717,25 @@ Figure 16. External Memory Read - ADSP-2141L DSP Initiated OBSOLETE
 
 ## ADSP-2141L
 
-| Parameter            | Min                                              | Unit   |
-|----------------------|--------------------------------------------------|--------|
-| Serial Ports         |                                                  |        |
-| Timing Requirements: |                                                  |        |
-| t SCK                | SCLK Period 50                                   | ns     |
-| t SCS                | DR/TFS/RFS Setup Before SCLK Low 4               | ns     |
-| t SCH                | DR/TFS/RFS Hold After SCLK Low 7                 | ns     |
-| t SCP                | SCLK IN Width 15                                 | ns     |
-| Switching            | Characteristics:                                 |        |
-| t CC                 | CLKOUT High to SCLKOUT 0.25t CK                  | ns     |
-| t SCDE               | SCLK High to DT Enable 0                         | ns     |
-| t SCDV               | SCLK High to DT Valid                            | ns     |
-| t RH                 | TFS/RFS OUT Hold After SCLK High 0               | ns     |
-| t RD                 | TFS/RFS OUT Delay from SCLK High                 | ns     |
-| t SCDH               | DT Hold After SCLK High 0                        | ns     |
-| t TDE                | TFS (Alt) to DT Enable 0                         | ns     |
-| t TDV                | TFS (Alt) to DT Valid                            | ns     |
-| t SCDD               | SCLK High to DT Disable                          | ns     |
-| t RDV                | RFS (Multichannel, Frame Delay Zero) to DT Valid | ns     |
+| Parameter | Min | Unit |
+| - | - | - |
+| Serial Ports |  |  |
+| Timing Requirements: |  |  |
+| t SCK | SCLK Period 50 | ns |
+| t SCS | DR/TFS/RFS Setup Before SCLK Low 4 | ns |
+| t SCH | DR/TFS/RFS Hold After SCLK Low 7 | ns |
+| t SCP | SCLK IN Width 15 | ns |
+| Switching | Characteristics: |  |
+| t CC | CLKOUT High to SCLKOUT 0.25t CK | ns |
+| t SCDE | SCLK High to DT Enable 0 | ns |
+| t SCDV | SCLK High to DT Valid | ns |
+| t RH | TFS/RFS OUT Hold After SCLK High 0 | ns |
+| t RD | TFS/RFS OUT Delay from SCLK High | ns |
+| t SCDH | DT Hold After SCLK High 0 | ns |
+| t TDE | TFS (Alt) to DT Enable 0 | ns |
+| t TDV | TFS (Alt) to DT Valid | ns |
+| t SCDD | SCLK High to DT Disable | ns |
+| t RDV | RFS (Multichannel, Frame Delay Zero) to DT Valid | ns |
 
 <!-- image -->
 
@@ -745,14 +745,14 @@ Figure 17. Serial Ports
 
 ## ADSP-2141L
 
-| Parameter                                                         |   Min | Max   | Unit   |
-|-------------------------------------------------------------------|-------|-------|--------|
-| IDMA Address Latch (IDMA Mode Multiplex Bus) Timing Requirements: |       |       |        |
-| t IALP Duration of Address Latch 1, 2                             |    10 |       | ns     |
-| t IASU MPLX_BUS Address Setup Before Address                      |     5 |       | ns     |
-| t IAH MPLX_BUS Address Hold After Address                         |     3 |       | ns     |
-| t IKA MPLX9 Low Before Start of Address Latch                     |     0 |       | ns     |
-| t IALS Start of Write or Read After Address Latch                 |     4 |       | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| IDMA Address Latch (IDMA Mode Multiplex Bus) Timing Requirements: |  |  |  |
+| t IALP Duration of Address Latch 1, 2 | 10 |  | ns |
+| t IASU MPLX_BUS Address Setup Before Address | 5 |  | ns |
+| t IAH MPLX_BUS Address Hold After Address | 3 |  | ns |
+| t IKA MPLX9 Low Before Start of Address Latch | 0 |  | ns |
+| t IALS Start of Write or Read After Address Latch | 4 |  | ns |
 
 ## NOTES
 
@@ -770,15 +770,15 @@ Figure 18. IDMA Address Latch (IDMA Mode Multiplex Bus) OBSOLETE
 
 ## ADSP-2141L
 
-| Parameter                                                                     | Min                                             |   Max | Unit   |
-|-------------------------------------------------------------------------------|-------------------------------------------------|-------|--------|
-| IDMA Write, Short Write Cycle (IDMA Mode, Multiplex Bus) Timing Requirements: |                                                 |       |        |
-| t IKW                                                                         | MPLX9 Low Before Start of Write 1               |     0 | ns     |
-| t IWP                                                                         | Duration of Write 1, 2                          |    15 | ns     |
-| t IDSU                                                                        | MPLX_BUS Data Setup Before End of Write 2, 3, 4 |     5 | ns     |
-| t IDH                                                                         | MPLX_BUS Hold After End of Write 2, 3, 4        |     3 | ns     |
-| Switching                                                                     | Characteristic:                                 |       |        |
-| t IKHW                                                                        | Start of Write to MPLX9 High                    |    15 | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| IDMA Write, Short Write Cycle (IDMA Mode, Multiplex Bus) Timing Requirements: |  |  |  |
+| t IKW | MPLX9 Low Before Start of Write 1 | 0 | ns |
+| t IWP | Duration of Write 1, 2 | 15 | ns |
+| t IDSU | MPLX_BUS Data Setup Before End of Write 2, 3, 4 | 5 | ns |
+| t IDH | MPLX_BUS Hold After End of Write 2, 3, 4 | 3 | ns |
+| Switching | Characteristic: |  |  |
+| t IKHW | Start of Write to MPLX9 High | 15 | ns |
 
 NOTES
 
@@ -796,15 +796,15 @@ Figure 19. IDMA Write, Short Write Cycle (IDMA Mode, Multiplex Bus) OBSOLETE
 
 ## ADSP-2141L
 
-| Parameter                                                                    | Min                                          | Max          | Unit   |
-|------------------------------------------------------------------------------|----------------------------------------------|--------------|--------|
-| IDMA Write, Long Write Cycle (IDMA Mode, Multiplex Bus) Timing Requirements: |                                              |              |        |
-| t IKW                                                                        | MPLX9 Low Before Start of Write 1            | 0            | ns     |
-| t IKSU                                                                       | MPLX_BUS Data Setup Before MPLX9 Low 2, 3, 4 | 0.5t CK + 10 | ns     |
-| t IKH                                                                        | MPLX_BUS Data Hold After MPLX9 Low 2, 3, 4   | 2            | ns     |
-| Switching                                                                    | Characteristics:                             |              |        |
-| t IKLW                                                                       | Start of Write to MPLX9 Low 4                | 1.5t CK      | ns     |
-| t IKHW                                                                       | Start of Write to MPLX9 High                 | 15           | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| IDMA Write, Long Write Cycle (IDMA Mode, Multiplex Bus) Timing Requirements: |  |  |  |
+| t IKW | MPLX9 Low Before Start of Write 1 | 0 | ns |
+| t IKSU | MPLX_BUS Data Setup Before MPLX9 Low 2, 3, 4 | 0.5t CK + 10 | ns |
+| t IKH | MPLX_BUS Data Hold After MPLX9 Low 2, 3, 4 | 2 | ns |
+| Switching | Characteristics: |  |  |
+| t IKLW | Start of Write to MPLX9 Low 4 | 1.5t CK | ns |
+| t IKHW | Start of Write to MPLX9 High | 15 | ns |
 
 NOTES
 
@@ -816,21 +816,21 @@ NOTES
 
 ## ADSP-2141L
 
-| Parameter                                        |                                                            | Min Max     | Unit   |
-|--------------------------------------------------|------------------------------------------------------------|-------------|--------|
-| IDMA Read, Long Read Cycle (IDMA Mode, Multiplex | Bus)                                                       |             |        |
-| Timing Requirements:                             | Timing Requirements:                                       |             |        |
-| t IKR                                            | MPLX9 Low Before Start of Read 1                           | 0           | ns     |
-| t IRP                                            | Duration of Read 1                                         | 15          | ns     |
-| Switching Characteristics:                       | Switching Characteristics:                                 |             |        |
-| t IKHR                                           | MPLX9 High After Start of Read 1                           | 15          | ns     |
-| t IKDS                                           | MPLX_BUS Data Setup Before MPLX9 Low                       | 0.5t CK - 7 | ns     |
-| t IKDH                                           | MPLX_BUS Data Hold After End of Read 2                     | 0           | ns     |
-| t IKDD                                           | MPLX_BUS Data Disabled After End of Read 2                 | 14          | ns     |
-| t IRDE                                           | MPLX_BUS Previous Data Enabled After Start of Read         | 0           | ns     |
-| t IRDV                                           | MPLX_BUS Previous Data Valid After Start of Read           | 15          | ns     |
-| t IRDH1                                          | MPLX_BUS Previous Data Hold After Start of Read (DM/PM1) 3 | 2t CK - 5   | ns     |
-| t IRDH2                                          | MPLX_BUS Previous Data Hold After Start of Read (PM2) 4    | t CK - 5    | ns     |
+| Parameter |  | Min Max | Unit |
+| - | - | - | - |
+| IDMA Read, Long Read Cycle (IDMA Mode, Multiplex | Bus) |  |  |
+| Timing Requirements: | Timing Requirements: |  |  |
+| t IKR | MPLX9 Low Before Start of Read 1 | 0 | ns |
+| t IRP | Duration of Read 1 | 15 | ns |
+| Switching Characteristics: | Switching Characteristics: |  |  |
+| t IKHR | MPLX9 High After Start of Read 1 | 15 | ns |
+| t IKDS | MPLX_BUS Data Setup Before MPLX9 Low | 0.5t CK - 7 | ns |
+| t IKDH | MPLX_BUS Data Hold After End of Read 2 | 0 | ns |
+| t IKDD | MPLX_BUS Data Disabled After End of Read 2 | 14 | ns |
+| t IRDE | MPLX_BUS Previous Data Enabled After Start of Read | 0 | ns |
+| t IRDV | MPLX_BUS Previous Data Valid After Start of Read | 15 | ns |
+| t IRDH1 | MPLX_BUS Previous Data Hold After Start of Read (DM/PM1) 3 | 2t CK - 5 | ns |
+| t IRDH2 | MPLX_BUS Previous Data Hold After Start of Read (PM2) 4 | t CK - 5 | ns |
 
 ## NOTES
 
@@ -848,17 +848,17 @@ Figure 21. IDMA Read, Long Read Cycle (IDMA Mode, Multiplex Bus) OBSOLETE
 
 ## ADSP-2141L
 
-| Parameter                                                                   | Min                                                |   Max | Unit   |
-|-----------------------------------------------------------------------------|----------------------------------------------------|-------|--------|
-| IDMA Read, Short Read Cycle (IDMA Mode, Multiplex Bus) Timing Requirements: |                                                    |       |        |
-| t IKR                                                                       | MPLX9 Low Before Start of Read 1                   |     0 | ns     |
-| t IRP                                                                       | Duration of Read                                   |    15 | ns     |
-| Switching                                                                   | Characteristics:                                   |       |        |
-| t IKHR                                                                      | MPLX9 High After Start of Read 1                   |    15 | ns     |
-| t IKDH                                                                      | MPLX_BUS Data Hold After End of Read 2             |     0 | ns     |
-| t IKDD                                                                      | MPLX_BUS Data Disabled After End of Read 2         |    14 | ns     |
-| t IRDE                                                                      | MPLX_BUS Previous Data Enabled After Start of Read |     0 | ns     |
-| t IRDV                                                                      | MPLX_BUS Previous Data Valid After Start of Read   |    15 | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| IDMA Read, Short Read Cycle (IDMA Mode, Multiplex Bus) Timing Requirements: |  |  |  |
+| t IKR | MPLX9 Low Before Start of Read 1 | 0 | ns |
+| t IRP | Duration of Read | 15 | ns |
+| Switching | Characteristics: |  |  |
+| t IKHR | MPLX9 High After Start of Read 1 | 15 | ns |
+| t IKDH | MPLX_BUS Data Hold After End of Read 2 | 0 | ns |
+| t IKDD | MPLX_BUS Data Disabled After End of Read 2 | 14 | ns |
+| t IRDE | MPLX_BUS Previous Data Enabled After Start of Read | 0 | ns |
+| t IRDV | MPLX_BUS Previous Data Valid After Start of Read | 15 | ns |
 
 NOTES
 
@@ -902,11 +902,11 @@ from which
 
 Table IV. Thermal Ratings: MQFP Package
 
-| Rating Description                       | Symbol   | Value (MQFP Still Air)   | Value (MQFP 9500 fpm)   |
-|------------------------------------------|----------|--------------------------|-------------------------|
-| Thermal Resistance (Case to Ambient)     | θ CA     | 30.7 ° C/W               | 16.7 ° C/W              |
-| Thermal Resistance (Junction to Ambient) | θ JA     | 35 ° C/W                 | 21 ° C/W                |
-| Thermal Resistance (Junction to Case)    | θ JC     | 4.3 ° C/W                | 4.3 ° C/W               |
+| Rating Description | Symbol | Value (MQFP Still Air) | Value (MQFP 9500 fpm) |
+| - | - | - | - |
+| Thermal Resistance (Case to Ambient) | θ CA | 30.7 ° C/W | 16.7 ° C/W |
+| Thermal Resistance (Junction to Ambient) | θ JA | 35 ° C/W | 21 ° C/W |
+| Thermal Resistance (Junction to Case) | θ JC | 4.3 ° C/W | 4.3 ° C/W |
 
 ## ENVIRONMENTAL CONDITIONS
 
@@ -934,13 +934,13 @@ Assumptions:
 - External data memory writes occur every other cycle with 50% of the data pins switching.
 - Each address and data pin has a 10 pF total load at the pin.
 
-|                 |   # of Pins | × C                             | × V DD 2                                | × f                                 |                                       |
-|-----------------|-------------|---------------------------------|-----------------------------------------|-------------------------------------|---------------------------------------|
-| Address, DMS    |           8 | × 10 pF × 10 pF × 10 pF × 10 pF | × 3.3 2 V × 3.3 2 V × 3.3 2 V × 3.3 2 V | × 40 MHz × 20 MHz × 40 MHz × 20 MHz | = 34.8 mW = 19.6 mW = 2.2 mW = 4.4 mW |
-| Data Output, WR |           9 |                                 |                                         |                                     |                                       |
-| RD              |           1 |                                 |                                         |                                     |                                       |
-| CLKOUT          |           1 |                                 |                                         |                                     |                                       |
-|                 |             |                                 |                                         |                                     | 61.0 mW                               |
+|  | # of Pins | × C | × V DD 2 | × f |  |
+| - | - | - | - | - | - |
+| Address, DMS | 8 | × 10 pF × 10 pF × 10 pF × 10 pF | × 3.3 2 V × 3.3 2 V × 3.3 2 V × 3.3 2 V | × 40 MHz × 20 MHz × 40 MHz × 20 MHz | = 34.8 mW = 19.6 mW = 2.2 mW = 4.4 mW |
+| Data Output, WR | 9 |  |  |  |  |
+| RD | 1 |  |  |  |  |
+| CLKOUT | 1 |  |  |  |  |
+|  |  |  |  |  | 61.0 mW |
 
 <!-- image -->
 
@@ -958,50 +958,50 @@ Pin Configurations
 
 For all multiplexed pins the active sense is determined by the mode selected.
 
-|   Pin # | Pin Name     |   Pin # | Pin Name     |   Pin # | Pin Name             |   Pin # | Pin Name   |   Pin # | Pin Name   |
-|---------|--------------|---------|--------------|---------|----------------------|---------|------------|---------|------------|
-|       1 | EMS          |      43 | PCI_CLK      |      85 | VDD                  |     127 | GND        |     169 | GND        |
-|       2 | EE           |      44 | GND          |      86 | GND                  |     128 | ADDR[0]    |     170 | DATA[0]    |
-|       3 | GND          |      45 | MPLX_BUS[30] |      87 | MPLX6                |     129 | ADDR[1]    |     171 | DATA[1]    |
-|       4 | ECLK         |      46 | MPLX_BUS[29] |      88 | MPLX5                |     130 | ADDR[2]    |     172 | DATA[2]    |
-|       5 | ELOUT        |      47 | MPLX_BUS[28] |      89 | MPLX_BUS[15]         |     131 | ADDR[3]    |     173 | DATA[3]    |
-|       6 | ELIN         |      48 | MPLX_BUS[27] |      90 | MPLX_BUS[14]         |     132 | VDD        |     174 | VDD        |
-|       7 | EINT         |      49 | VDD          |      91 | MPLX_BUS[13]         |     133 | ADDR[4]    |     175 | GND        |
-|       8 | EBR          |      50 | GND          |      92 | MPLX_BUS[12]         |     134 | ADDR[5]    |     176 | DATA[4]    |
-|       9 | EBG          |      51 | MPLX_BUS[26] |      93 | VDD                  |     135 | ADDR[6]    |     177 | DATA[5]    |
-|      10 | MMAP         |      52 | MPLX_BUS[25] |      94 | GND                  |     136 | ADDR[7]    |     178 | DATA[6]    |
-|      11 | BMODE        |      53 | MPLX_BUS[24] |      95 | MPLX_BUS[11]         |     137 | ADDR[8]    |     179 | DATA[7]    |
-|      12 | BUS_MODE     |      54 | MPLX1        |      96 | MPLX_BUS[10]         |     138 | ADDR[9]    |     180 | DATA[8]    |
-|      13 | BUS_SEL      |      55 | MPLX_BUS[23] |      97 | MPLX_BUS[9]          |     139 | ADDR[10]   |     181 | DATA[9]    |
-|      14 | EE_SK        |      56 | MPLX_BUS[22] |      98 | MPLX_BUS[8]          |     140 | ADDR[11]   |     182 | DATA[10]   |
-|      15 | EE_CS        |      57 | VDD          |      99 | VDD                  |     141 | ADDR[12]   |     183 | DATA[11]   |
-|      16 | EE_DI        |      58 | GND          |     100 | GND                  |     142 | ADDR[13]   |     184 | DATA[12]   |
-|      17 | EE_DO        |      59 | MPLX_BUS[21] |     101 | MPLX4                |     143 | GND        |     185 | DATA[13]   |
-|      18 | VDD          |      60 | MPLX_BUS[20] |     102 | MPLX_BUS[7]          |     144 | ADDR[14]   |     186 | DATA[14]   |
-|      19 | GND          |      61 | MPLX_BUS[19] |     103 | MPLX_BUS[6]          |     145 | ADDR[15]   |     187 | DATA[15]   |
-|      20 | PF[7]/ INT_H |      62 | MPLX_BUS[18] |     104 | MPLX_BUS[5]          |     146 | ADDR[16]   |     188 | VDD        |
-|      21 | PF[6]        |      63 | GND          |     105 | MPLX_BUS[4]          |     147 | ADDR[17]   |     189 | GND        |
-|      22 | PF[5]        |      64 | VDD          |     106 | VDD                  |     148 | ADDR[18]   |     190 | DATA[16]   |
-|      23 | PF[4]        |      65 | VDD          |     107 | GND                  |     149 | ADDR[19]   |     191 | DATA[17]   |
-|      24 | PF[3]        |      66 | GND          |     108 | MPLX_BUS[3]          |     150 | VDD        |     192 | DATA[18]   |
-|      25 | PF[2]        |      67 | MPLX_BUS[17] |     109 | MPLX_BUS[2] OBSOLETE |     151 | ADDR[20]   |     193 | DATA[19]   |
-|      26 | PF[1]        |      68 | MPLX_BUS[16] |     110 | MPLX_BUS[1]          |     152 | ADDR[21]   |     194 | DATA[20]   |
-|      27 | PF[0]        |      69 | MPLX2        |     111 | MPLX_BUS[0]          |     153 | ADDR[22]   |     195 | DATA[21]   |
-|      28 | PWD          |      70 | PCI_ IRDY    |     112 | GND                  |     154 | ADDR[23]   |     196 | VDD        |
-|      29 | PWDACK       |      71 | VDD          |     113 | CLKOUT               |     155 | ADDR[24]   |     197 | GND        |
-|      30 | BR           |      72 | GND          |     114 | VDD                  |     156 | ADDR[25]   |     198 | DATA[22]   |
-|      31 | BG           |      73 | PCI_ STOP    |     115 | GND                  |     157 | DT0        |     199 | DATA[23]   |
-|      32 | BGH          |      74 | MPLX10       |     116 | WR                   |     158 | TFS0       |     200 | DATA[24]   |
-|      33 | IRQE         |      75 | MPLX11       |     117 | RD                   |     159 | RFS0       |     201 | DATA[25]   |
-|      34 | IRQL0        |      76 | PCI_PAR      |     118 | DMSH                 |     160 | DR0        |     202 | DATA[26]   |
-|      35 | IRQL1        |      77 | VDD          |     119 | DMSL                 |     161 | SCLK0      |     203 | DATA[27]   |
-|      36 | IRQ2         |      78 | GND          |     120 | PMS                  |     162 | DT1        |     204 | DATA[28]   |
-|      37 | VDD          |      79 | MPLX3        |     121 | BMS                  |     163 | TFS1       |     205 | DATA[29]   |
-|      38 | GND          |      80 | MPLX7        |     122 | CMS                  |     164 | RFS1       |     206 | DATA[30]   |
-|      39 | MPLX_ RESET  |      81 | MPLX9        |     123 | IOMS                 |     164 | DR1        |     207 | DATA[31]   |
-|      40 | MPLX12       |      82 | MPLX8        |     124 | VDD                  |     166 | SCLK1      |     208 | ERESET     |
-|      41 | MPLX_BUS[31] |      83 | GND          |     125 | CLKIN                |     167 | GND        |         |            |
-|      42 | VDD          |      84 | VDD          |     126 | XTAL                 |     168 | VDD        |         |            |
+| Pin # | Pin Name | Pin # | Pin Name | Pin # | Pin Name | Pin # | Pin Name | Pin # | Pin Name |
+| - | - | - | - | - | - | - | - | - | - |
+| 1 | EMS | 43 | PCI_CLK | 85 | VDD | 127 | GND | 169 | GND |
+| 2 | EE | 44 | GND | 86 | GND | 128 | ADDR[0] | 170 | DATA[0] |
+| 3 | GND | 45 | MPLX_BUS[30] | 87 | MPLX6 | 129 | ADDR[1] | 171 | DATA[1] |
+| 4 | ECLK | 46 | MPLX_BUS[29] | 88 | MPLX5 | 130 | ADDR[2] | 172 | DATA[2] |
+| 5 | ELOUT | 47 | MPLX_BUS[28] | 89 | MPLX_BUS[15] | 131 | ADDR[3] | 173 | DATA[3] |
+| 6 | ELIN | 48 | MPLX_BUS[27] | 90 | MPLX_BUS[14] | 132 | VDD | 174 | VDD |
+| 7 | EINT | 49 | VDD | 91 | MPLX_BUS[13] | 133 | ADDR[4] | 175 | GND |
+| 8 | EBR | 50 | GND | 92 | MPLX_BUS[12] | 134 | ADDR[5] | 176 | DATA[4] |
+| 9 | EBG | 51 | MPLX_BUS[26] | 93 | VDD | 135 | ADDR[6] | 177 | DATA[5] |
+| 10 | MMAP | 52 | MPLX_BUS[25] | 94 | GND | 136 | ADDR[7] | 178 | DATA[6] |
+| 11 | BMODE | 53 | MPLX_BUS[24] | 95 | MPLX_BUS[11] | 137 | ADDR[8] | 179 | DATA[7] |
+| 12 | BUS_MODE | 54 | MPLX1 | 96 | MPLX_BUS[10] | 138 | ADDR[9] | 180 | DATA[8] |
+| 13 | BUS_SEL | 55 | MPLX_BUS[23] | 97 | MPLX_BUS[9] | 139 | ADDR[10] | 181 | DATA[9] |
+| 14 | EE_SK | 56 | MPLX_BUS[22] | 98 | MPLX_BUS[8] | 140 | ADDR[11] | 182 | DATA[10] |
+| 15 | EE_CS | 57 | VDD | 99 | VDD | 141 | ADDR[12] | 183 | DATA[11] |
+| 16 | EE_DI | 58 | GND | 100 | GND | 142 | ADDR[13] | 184 | DATA[12] |
+| 17 | EE_DO | 59 | MPLX_BUS[21] | 101 | MPLX4 | 143 | GND | 185 | DATA[13] |
+| 18 | VDD | 60 | MPLX_BUS[20] | 102 | MPLX_BUS[7] | 144 | ADDR[14] | 186 | DATA[14] |
+| 19 | GND | 61 | MPLX_BUS[19] | 103 | MPLX_BUS[6] | 145 | ADDR[15] | 187 | DATA[15] |
+| 20 | PF[7]/ INT_H | 62 | MPLX_BUS[18] | 104 | MPLX_BUS[5] | 146 | ADDR[16] | 188 | VDD |
+| 21 | PF[6] | 63 | GND | 105 | MPLX_BUS[4] | 147 | ADDR[17] | 189 | GND |
+| 22 | PF[5] | 64 | VDD | 106 | VDD | 148 | ADDR[18] | 190 | DATA[16] |
+| 23 | PF[4] | 65 | VDD | 107 | GND | 149 | ADDR[19] | 191 | DATA[17] |
+| 24 | PF[3] | 66 | GND | 108 | MPLX_BUS[3] | 150 | VDD | 192 | DATA[18] |
+| 25 | PF[2] | 67 | MPLX_BUS[17] | 109 | MPLX_BUS[2] OBSOLETE | 151 | ADDR[20] | 193 | DATA[19] |
+| 26 | PF[1] | 68 | MPLX_BUS[16] | 110 | MPLX_BUS[1] | 152 | ADDR[21] | 194 | DATA[20] |
+| 27 | PF[0] | 69 | MPLX2 | 111 | MPLX_BUS[0] | 153 | ADDR[22] | 195 | DATA[21] |
+| 28 | PWD | 70 | PCI_ IRDY | 112 | GND | 154 | ADDR[23] | 196 | VDD |
+| 29 | PWDACK | 71 | VDD | 113 | CLKOUT | 155 | ADDR[24] | 197 | GND |
+| 30 | BR | 72 | GND | 114 | VDD | 156 | ADDR[25] | 198 | DATA[22] |
+| 31 | BG | 73 | PCI_ STOP | 115 | GND | 157 | DT0 | 199 | DATA[23] |
+| 32 | BGH | 74 | MPLX10 | 116 | WR | 158 | TFS0 | 200 | DATA[24] |
+| 33 | IRQE | 75 | MPLX11 | 117 | RD | 159 | RFS0 | 201 | DATA[25] |
+| 34 | IRQL0 | 76 | PCI_PAR | 118 | DMSH | 160 | DR0 | 202 | DATA[26] |
+| 35 | IRQL1 | 77 | VDD | 119 | DMSL | 161 | SCLK0 | 203 | DATA[27] |
+| 36 | IRQ2 | 78 | GND | 120 | PMS | 162 | DT1 | 204 | DATA[28] |
+| 37 | VDD | 79 | MPLX3 | 121 | BMS | 163 | TFS1 | 205 | DATA[29] |
+| 38 | GND | 80 | MPLX7 | 122 | CMS | 164 | RFS1 | 206 | DATA[30] |
+| 39 | MPLX_ RESET | 81 | MPLX9 | 123 | IOMS | 164 | DR1 | 207 | DATA[31] |
+| 40 | MPLX12 | 82 | MPLX8 | 124 | VDD | 166 | SCLK1 | 208 | ERESET |
+| 41 | MPLX_BUS[31] | 83 | GND | 125 | CLKIN | 167 | GND |  |  |
+| 42 | VDD | 84 | VDD | 126 | XTAL | 168 | VDD |  |  |
 
 ## PINOUT PCI Mode
 
@@ -1027,10 +1027,10 @@ Dimensions shown in inches and (mm).
 
 <!-- image -->
 
-| Part Number       | Ambient Temperature Range   | Instruction Rate   | Package Description   | Package Option   |
-|-------------------|-----------------------------|--------------------|-----------------------|------------------|
-| ADSP-2141LKS-N1 1 | 0 ° C to +70 ° C            | 40 MHz             | 208-Lead MQFP         | S-208            |
-| ADSP-2141LKS-E1 2 | 0 ° C to +70 ° C            | 40 MHz             | 208-Lead MQFP         | S-208            |
+| Part Number | Ambient Temperature Range | Instruction Rate | Package Description | Package Option |
+| - | - | - | - | - |
+| ADSP-2141LKS-N1 1 | 0 ° C to +70 ° C | 40 MHz | 208-Lead MQFP | S-208 |
+| ADSP-2141LKS-E1 2 | 0 ° C to +70 ° C | 40 MHz | 208-Lead MQFP | S-208 |
 
 NOTE: THE ACTUAL POSITION OF EACH LEAD IS WITHIN 0.003 (0.08) FROM ITS IDEAL POSITION WHEN MEASURED IN THE LATERAL DIRECTION. CENTER FIGURES ARE TYPICAL UNLESS OTHERWISE NOTED. THE 208 LEAD MQFP IS A METRIC PACKAGE. ENGLISH DIMENSIONS PROVIDED ARE APPROXIMATE AND MUST NOT BE USED FOR BOARD DESIGN PURPOSES ORDERING GUIDE NOTES 1 The ADSP-2141LKS-N1 is an electrically equivalent, full function, production (non x-grade) version of the product described in this data sheet. (Full function = Triple DES enabled, full 168-bit key length, full 2048-bit public key lengths, red keys allowed.) OBSOLETE
 

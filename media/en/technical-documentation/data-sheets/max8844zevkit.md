@@ -13,11 +13,11 @@ Other features include an active-low control input ( EN ) and an active-low inpu
 
 To evaluate the MAX8844Y version, sample the MAX8844YETD+ along with the MAX8844ZEVKIT+ and see the Evaluating the MAX8844Y section.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| C1, C6        |     2 | 1µF ±10%, 35V X5R ceramic capacitors (0603) Taiyo Yuden GMK107BJ105KA                           |
-| C2            |     1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ225KA Murata GRM188R61A225KE34 |
-| C3            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C683K                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 1µF ±10%, 35V X5R ceramic capacitors (0603) Taiyo Yuden GMK107BJ105KA |
+| C2 | 1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ225KA Murata GRM188R61A225KE34 |
+| C3 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C683K |
 
 Features
 
@@ -36,19 +36,19 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8844ZEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C4, C7        |     2 | 1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K   |
-| C5            |     0 | Not installed, capacitor                                            |
-| D1, D2        |     2 | Red LEDs Panasonic LNJ208R8ARA                                      |
-| JU1-JU4       |     4 | 2-pin headers, 0.1in center Sullins PEC36SAAN Digi-Key S1012E-36-ND |
-| R1            |     1 | 2.8k ±1% resistor (0402), lead free                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4, C7 | 2 | 1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K |
+| C5 | 0 | Not installed, capacitor |
+| D1, D2 | 2 | Red LEDs Panasonic LNJ208R8ARA |
+| JU1-JU4 | 4 | 2-pin headers, 0.1in center Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| R1 | 1 | 2.8k ±1% resistor (0402), lead free |
 
 ## MAX8844Z Evaluation Kit
 
@@ -56,29 +56,29 @@ Features
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                               |
-|---------------|-------|-------------------------------------------|
-| R2            |     1 | 1.74k ±1% resistor (0402), lead free      |
-| R3, R4        |     2 | 200 ±5% resistors (0402), lead free       |
-| R5            |     1 | 4.7k ±5% resistor (0402), lead free       |
-| R6, R7        |     0 | Not installed, resistors-PCB short (0402) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 1.74k ±1% resistor (0402), lead free |
+| R3, R4 | 2 | 200 ±5% resistors (0402), lead free |
+| R5 | 1 | 4.7k ±5% resistor (0402), lead free |
+| R6, R7 | 0 | Not installed, resistors-PCB short (0402) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| R8            |     1 | 200k ±5% resistor (0402), lead free                                             |
-| U1            |     1 | 28V linear Li+ battery charger (14 TDFN-EP*) Maxim MAX8844ZETD+ (Top Mark: AEK) |
-| -             |     1 | PCB: MAX8844Z Evaluation Kit+                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8 | 1 | 200k ±5% resistor (0402), lead free |
+| U1 | 1 | 28V linear Li+ battery charger (14 TDFN-EP*) Maxim MAX8844ZETD+ (Top Mark: AEK) |
+| - | 1 | PCB: MAX8844Z Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8844Z when contacting these component suppliers.
 
@@ -175,12 +175,12 @@ Figure 1. Test Procedure Setup for MAX8844Z EV Kit
 
 ## Table 1. Jumper Settings (JU1-JU4)
 
-| JUMPER   | DEFAULT SETTINGS   | FUNCTION                                                                                                                                                                                                                                                                    |
-|----------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Installed          | JU1 connects EN (active-low enable input) to VI/O (system supply). Install a shunt on JU1 to disable the IC. EN has an internal pulldown resistor to GND. Leave JU1 open to enable the IC.                                                                                  |
-| JU2      | Installed          | JU2 connects DETBAT (battery pack ID resistor detection input) to GND through R5. Install a shunt on JU2 to simulate battery present. Leave JU2 open to simulate battery absent.                                                                                            |
-| JU3      | Not installed      | Leave JU3 open when evaluating the MAX8844Z with an active-high autobooting logic output (ABO). Install a shunt on JU3 to connect ABO to the VI/O supply through R8 in order to achieve a logic-high output on the drain of the internal open-drain MOSFET (MAX8844Y only). |
-| JU4      | Not installed      | JU4 connects ABI (autobooting input) to VI/O (system supply). Install a shunt on JU4 to connect ABI to VI/O. Leave JU4 open to leave ABI unconnected and when ABI is driven by an external source.                                                                          |
+| JUMPER | DEFAULT SETTINGS | FUNCTION |
+| - | - | - |
+| JU1 | Installed | JU1 connects EN (active-low enable input) to VI/O (system supply). Install a shunt on JU1 to disable the IC. EN has an internal pulldown resistor to GND. Leave JU1 open to enable the IC. |
+| JU2 | Installed | JU2 connects DETBAT (battery pack ID resistor detection input) to GND through R5. Install a shunt on JU2 to simulate battery present. Leave JU2 open to simulate battery absent. |
+| JU3 | Not installed | Leave JU3 open when evaluating the MAX8844Z with an active-high autobooting logic output (ABO). Install a shunt on JU3 to connect ABO to the VI/O supply through R8 in order to achieve a logic-high output on the drain of the internal open-drain MOSFET (MAX8844Y only). |
+| JU4 | Not installed | JU4 connects ABI (autobooting input) to VI/O (system supply). Install a shunt on JU4 to connect ABI to VI/O. Leave JU4 open to leave ABI unconnected and when ABI is driven by an external source. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -206,12 +206,12 @@ The MAX8844Z/MAX8844Y contain an autobooting assistant circuit that generates an
 
 Table 2. Autobooting Output States
 
-| ABI   | BATT        | POK            | CHARGER STATE       | ABO (MAX8844Z)   | ABO (MAX8844Y)   |
-|-------|-------------|----------------|---------------------|------------------|------------------|
-| Low   | Present     | High impedance | Shutdown            | Low              | High impedance   |
-| High  | Present     | High impedance | Shutdown            | High             | Low              |
-| Low   | Not present | Low            | Fast charge/top off | High             | Low              |
-| Low   | Present     | Low            | Fast charge/top off | High             | Low              |
+| ABI | BATT | POK | CHARGER STATE | ABO (MAX8844Z) | ABO (MAX8844Y) |
+| - | - | - | - | - | - |
+| Low | Present | High impedance | Shutdown | Low | High impedance |
+| High | Present | High impedance | Shutdown | High | Low |
+| Low | Not present | Low | Fast charge/top off | High | Low |
+| Low | Present | Low | Fast charge/top off | High | Low |
 
 Note: Present indicates that VBATT ≥ 2V and not present indicates that battery is not connected.
 
@@ -261,13 +261,13 @@ To  evaluate  the  MAX8844Y  version,  order  the MAX8844YETD+ along with the MA
 
 Table 3. Input Power-Supply Selection
 
-| IN            | USB            | CHARGER STATE                      |
-|---------------|----------------|------------------------------------|
-| 4.25V V IN 7V | 4.25V V USB 7V | Enabled (selects IN power supply)  |
-| 4.25V V IN 7V | Not present    | Enabled (selects IN power supply)  |
-| Not present   | 4.25V V USB 7V | Enabled (selects USB power supply) |
-| V IN 7.5V     | 4.25V V USB 7V | Disabled                           |
-| 4.25V V IN 7V | V USB 7.5V     | Enabled                            |
+| IN | USB | CHARGER STATE |
+| - | - | - |
+| 4.25V V IN 7V | 4.25V V USB 7V | Enabled (selects IN power supply) |
+| 4.25V V IN 7V | Not present | Enabled (selects IN power supply) |
+| Not present | 4.25V V USB 7V | Enabled (selects USB power supply) |
+| V IN 7.5V | 4.25V V USB 7V | Disabled |
+| 4.25V V IN 7V | V USB 7.5V | Enabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

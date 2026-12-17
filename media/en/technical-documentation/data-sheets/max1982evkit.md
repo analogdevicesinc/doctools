@@ -5,13 +5,13 @@ The MAX1982 evaluation kit (EV kit) provides a regulated 1.2V output voltage whi
 
 The MAX1982 EV kit is a fully assembled and tested surface-mount printed circuit (PC) board. The board is shipped with a fixed 1.2V output MAX1982 IC, and can also be used to evaluate the MAX1983 (adjustable output). Additional pads are provided on the board's component side to accommodate the external components used with the MAX1983.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| C1            |     1 | 0.1µF ± 20%, X7R ceramic capacitor (1206) TDK C3216X7R2A104M |
-| C2, C3        |     1 | 10µF ± 20%, X5R ceramic capacitors (1210) TDK C3225X7R1C106M |
-| C4            |     1 | Not installed (0805)                                         |
-| JU1           |     1 | 3-pin header                                                 |
-| JU2           |     1 | 2-pin header                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ± 20%, X7R ceramic capacitor (1206) TDK C3216X7R2A104M |
+| C2, C3 | 1 | 10µF ± 20%, X5R ceramic capacitors (1210) TDK C3225X7R1C106M |
+| C4 | 1 | Not installed (0805) |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
 
 <!-- image -->
 
@@ -27,29 +27,29 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1982EVKIT | 0°C to +70°C | 6 SOT23      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1982EVKIT | 0°C to +70°C | 6 SOT23 |
 
 Note: To evaluate the MAX1983, request a MAX1983EUT free sample with the MAX1982EVKIT.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                              |
-|---------------|-------|------------------------------------------|
-| R1            |     1 | 100k Ω ± 5% resistor (0805)              |
-| R2, R3        |     2 | Not installed (0805)                     |
-| U1            |     1 | MAX1982EUT (6-pin SOT23) Top mark = ABEA |
-| None          |     2 | Shunts                                   |
-| None          |     1 | MAX1982 PC board                         |
-| None          |     1 | MAX1982 data sheet                       |
-| None          |     1 | MAX1982 EV kit data sheet                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 100k Ω ± 5% resistor (0805) |
+| R2, R3 | 2 | Not installed (0805) |
+| U1 | 1 | MAX1982EUT (6-pin SOT23) Top mark = ABEA |
+| None | 2 | Shunts |
+| None | 1 | MAX1982 PC board |
+| None | 1 | MAX1982 data sheet |
+| None | 1 | MAX1982 EV kit data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1982 when contacting this component supplier.
 
@@ -142,10 +142,10 @@ t must be greater than tPGprop.
 
 ## Table 1. Shutdown Selection
 
-| JUMPER   | SHUNT POSITION   | SHDN PIN          | DESCRIPTION                   |
-|----------|------------------|-------------------|-------------------------------|
-| JU1      | 1-2              | Connected to BIAS | MAX1982 enabled, V OUT = 1.2V |
-| JU1      | 2-3              | Connected to GND  | Shutdown mode, V OUT = 0V     |
+| JUMPER | SHUNT POSITION | SHDN PIN | DESCRIPTION |
+| - | - | - | - |
+| JU1 | 1-2 | Connected to BIAS | MAX1982 enabled, V OUT = 1.2V |
+| JU1 | 2-3 | Connected to GND | Shutdown mode, V OUT = 0V |
 
 <!-- image -->
 

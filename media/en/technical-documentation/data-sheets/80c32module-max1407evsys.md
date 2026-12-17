@@ -9,21 +9,21 @@ The MAX1407 evaluation system (EV system) is a complete, multichannel, data-acqu
 
 Order the complete EV system (MAX1407EVSYS) for comprehensive evaluation of the MAX1407 using a personal computer. Order the EV kit (MAX1407EVKIT) if the 80C32MODULE-DIP module has already been purchased with a previous Maxim EV system, or for custom use in other µC-based systems.
 
-| DESIGNATION          |   QTY | DESCRIPTION                                    |
-|----------------------|-------|------------------------------------------------|
-| C1, C12              |     2 | 4.7µF ±20%, 10V X7R ceramic capacitors (1206)  |
-| C2, C6, C8-C11       |     6 | 0.1µF ±10%, 16V ceramic capacitors (0805)      |
-| C3                   |     1 | 0.018µF ±10%, 10V X7R ceramic capacitor (0603) |
-| C4, C5, C7, C14, C15 |     5 | 10µF ±20%, X7R 10V ceramic capacitors (1210)   |
-| C13                  |     1 | 22pF ±5%, 50V ceramic capacitor (0603)         |
-| J1                   |     1 | 2 × 20 right-angle socket                      |
-| JU1-JU8, JU10, JU14  |    10 | 2-pin headers                                  |
-| JU10, JU11           |     2 | Shunt jumpers (installed)                      |
-| JU11, JU12, JU13     |     3 | 3-pin headers                                  |
-| L1                   |     1 | 47µH ±10%, 0.44A power inductor                |
-| L2, L3               |     2 | Ferrite beads, 90 Ω at 100MHz (1206)           |
-| R1                   |     1 | 150k Ω ±1% resistor (1206)                     |
-| R2                   |     1 | 301k Ω ±1% resistor (1206)                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12 | 2 | 4.7µF ±20%, 10V X7R ceramic capacitors (1206) |
+| C2, C6, C8-C11 | 6 | 0.1µF ±10%, 16V ceramic capacitors (0805) |
+| C3 | 1 | 0.018µF ±10%, 10V X7R ceramic capacitor (0603) |
+| C4, C5, C7, C14, C15 | 5 | 10µF ±20%, X7R 10V ceramic capacitors (1210) |
+| C13 | 1 | 22pF ±5%, 50V ceramic capacitor (0603) |
+| J1 | 1 | 2 × 20 right-angle socket |
+| JU1-JU8, JU10, JU14 | 10 | 2-pin headers |
+| JU10, JU11 | 2 | Shunt jumpers (installed) |
+| JU11, JU12, JU13 | 3 | 3-pin headers |
+| L1 | 1 | 47µH ±10%, 0.44A power inductor |
+| L2, L3 | 2 | Ferrite beads, 90 Ω at 100MHz (1206) |
+| R1 | 1 | 150k Ω ±1% resistor (1206) |
+| R2 | 1 | 301k Ω ±1% resistor (1206) |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -39,31 +39,31 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX1407EVKIT | 0°C to +70°C | User supplied    |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1407EVKIT | 0°C to +70°C | User supplied |
 | MAX1407EVSYS | 0°C to +70°C | Windows software |
 
 Note: The MAX1407 software is designed for use with the complete evaluation system (MAX1407EVSYS), which includes the 80C32MODULE-DIP together with MAX1407 EV kit. The MAX1407 EV kit board can be purchased by itself, without the microcontroller.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| R3-R9         |     7 | 100k Ω ±1% resistors (1206)                                   |
-| R13-R33       |    21 | 10k Ω ±1% resistors (1206)                                    |
-| SW1, SW2      |     2 | Momentary switches                                            |
-| TP1-TP4       |     4 | Test points                                                   |
-| U1            |     1 | MAX1407CAI (28-pin SSOP)                                      |
-| U2            |     1 | MAX1833EUT (6-pin SOT23)                                      |
-| U3            |     1 | Texas Instruments SN74LVC244A (20-pin SO)                     |
-| U4, U5        |     2 | MAX978EEE (16-pin QSOP)                                       |
-| U6            |     1 | MAX8863T/S/REUK (5-pin SOT23)                                 |
-| U7            |     1 | MAX6162AESA (8-pin SO)                                        |
-| U8            |     1 | MAX5154ACEE (16-pin QSOP) (use MAX5155ACEE with a +3V supply) |
-| Y1            |     1 | 32.768kHz, 6pF watch crystal Epson C-002RX32.768K-E           |
-| None          |     1 | 3in × 5.4in PC board MAX1407 EV kit                           |
-| None          |     1 | 3.5in software disk MAX1407 EV kit                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3-R9 | 7 | 100k Ω ±1% resistors (1206) |
+| R13-R33 | 21 | 10k Ω ±1% resistors (1206) |
+| SW1, SW2 | 2 | Momentary switches |
+| TP1-TP4 | 4 | Test points |
+| U1 | 1 | MAX1407CAI (28-pin SSOP) |
+| U2 | 1 | MAX1833EUT (6-pin SOT23) |
+| U3 | 1 | Texas Instruments SN74LVC244A (20-pin SO) |
+| U4, U5 | 2 | MAX978EEE (16-pin QSOP) |
+| U6 | 1 | MAX8863T/S/REUK (5-pin SOT23) |
+| U7 | 1 | MAX6162AESA (8-pin SO) |
+| U8 | 1 | MAX5154ACEE (16-pin QSOP) (use MAX5155ACEE with a +3V supply) |
+| Y1 | 1 | 32.768kHz, 6pF watch crystal Epson C-002RX32.768K-E |
+| None | 1 | 3in × 5.4in PC board MAX1407 EV kit |
+| None | 1 | 3.5in software disk MAX1407 EV kit |
 
 Maxim Integrated Products
 
@@ -77,54 +77,54 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| None          |     1 | Maxim 80C32 µC module monitor ROM; version 2.0 (version 1.0 ROM does not work with this EV kit) |
-| None          |     1 | MAX1407/MAX1408/MAX1409/ MAX1414 data sheet                                                     |
-| None          |     1 | MAX1407 EV system/EV kit data sheet                                                             |
-| None          |     1 | MAX186 EV system/EV kit data sheet (includes 80C32 µC module documentation)                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| None | 1 | Maxim 80C32 µC module monitor ROM; version 2.0 (version 1.0 ROM does not work with this EV kit) |
+| None | 1 | MAX1407/MAX1408/MAX1409/ MAX1414 data sheet |
+| None | 1 | MAX1407 EV system/EV kit data sheet |
+| None | 1 | MAX186 EV system/EV kit data sheet (includes 80C32 µC module documentation) |
 
 ## Windows Application Program Files
 
-| FILE                                                                                                                                | DESCRIPTION                            |
-|-------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------|
-| MAX1407.exe                                                                                                                         | Main application                       |
-| kit1407.c32                                                                                                                         | Software loaded into 80C32 µC          |
-| sc.exe                                                                                                                              | Script compiler for the Small language |
-| ADC.html, BlockDiagram.html, Clock.html, DAC.html, Graphs.html, index.html, Menus.html, Registers.html, Scripting.html, System.html | Software application help files        |
-| smalldoc.pdf                                                                                                                        | Help file for Small scripting language |
-| console.inc, core.inc, fixed.inc, float.inc, MAX1407.inc, power.inc, time.inc                                                       | Include files for Small scripts        |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX1407.exe | Main application |
+| kit1407.c32 | Software loaded into 80C32 µC |
+| sc.exe | Script compiler for the Small language |
+| ADC.html, BlockDiagram.html, Clock.html, DAC.html, Graphs.html, index.html, Menus.html, Registers.html, Scripting.html, System.html | Software application help files |
+| smalldoc.pdf | Help file for Small scripting language |
+| console.inc, core.inc, fixed.inc, float.inc, MAX1407.inc, power.inc, time.inc | Include files for Small scripts |
 
 ## 80C32 Source Code Files
 
-| FILE         | DESCRIPTION                                                                                                                                                                  |
-|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| kit1407.asm  | Main source code for the kit1407.c32 program. Provided for reference. Maxim holds the copyright, but allows customers to adapt the program for their own use without charge. |
-| protocol.txt | Text document describing the command set of the kit1407.c32 program.                                                                                                         |
+| FILE | DESCRIPTION |
+| - | - |
+| kit1407.asm | Main source code for the kit1407.c32 program. Provided for reference. Maxim holds the copyright, but allows customers to adapt the program for their own use without charge. |
+| protocol.txt | Text document describing the command set of the kit1407.c32 program. |
 
 ## MAX1407 EV System Component List
 
-| PART            |   QTY | DESCRIPTION     |
-|-----------------|-------|-----------------|
-| MAX1407EVKIT    |     1 | MAX1407 EV kit  |
-| 80C32MODULE-DIP |     1 | 80C32 µC module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1407EVKIT | 1 | MAX1407 EV kit |
+| 80C32MODULE-DIP | 1 | 80C32 µC module |
 
 ## Example Source Code Files
 
-| FILE                                                                                                                  | DESCRIPTION                                                                                        |
-|-----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| MAX1407.bpr                                                                                                           | Borland C++ 5.0 project file                                                                       |
-| AbstractMachine.c                                                                                                     | Abstract machine used to run Small scripts                                                         |
-| amx.h, amx.c, amxcons.c, amxcore.c, float.cpp                                                                         | Support functions for the Small abstract machine                                                   |
-| MAX1407.cpp                                                                                                           | Main entry point for the application                                                               |
-| Max8032Port.h, Max8032Port.cpp                                                                                        | Module used to communicate with the 80C32 µC                                                       |
-| Misc.h, Misc.cpp                                                                                                      | Miscellaneous number formatting routines                                                           |
-| NativeFunctions.h, NativeFunctions.cpp                                                                                | Functions that allow the Small abstract machine to interact with the EV kit application            |
-| ScriptRunner.h, ScriptRunner.cpp                                                                                      | Thread used to execute scripts                                                                     |
-| Serial.dfm, Serial.h, Serial.cpp                                                                                      | Form that initializes the appropriate serial port and downloads the code that runs on the 80C32 µC |
-| TFormAddLabel.dfm, TFormAddLabel.h, TFormAddLabel.cpp, TFormRemoveLabel.dfm, TFormRemoveLabel.h, TFormRemoveLabel.cpp | Forms used to add/remove labels on a graph                                                         |
-| TFormBitDefinition.dfm, TFormBitDefinition.h, TFormBitDefinition.cpp                                                  | Form used to set/clear individual bits in the MAX1407/MAX1408/ MAX1409/MAX1414s' control registers |
-| TFormFloatingGraph.h, TFormFloatingGraph.cpp                                                                          | Form that encapsulates a graph while it is detached from the main application                      |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX1407.bpr | Borland C++ 5.0 project file |
+| AbstractMachine.c | Abstract machine used to run Small scripts |
+| amx.h, amx.c, amxcons.c, amxcore.c, float.cpp | Support functions for the Small abstract machine |
+| MAX1407.cpp | Main entry point for the application |
+| Max8032Port.h, Max8032Port.cpp | Module used to communicate with the 80C32 µC |
+| Misc.h, Misc.cpp | Miscellaneous number formatting routines |
+| NativeFunctions.h, NativeFunctions.cpp | Functions that allow the Small abstract machine to interact with the EV kit application |
+| ScriptRunner.h, ScriptRunner.cpp | Thread used to execute scripts |
+| Serial.dfm, Serial.h, Serial.cpp | Form that initializes the appropriate serial port and downloads the code that runs on the 80C32 µC |
+| TFormAddLabel.dfm, TFormAddLabel.h, TFormAddLabel.cpp, TFormRemoveLabel.dfm, TFormRemoveLabel.h, TFormRemoveLabel.cpp | Forms used to add/remove labels on a graph |
+| TFormBitDefinition.dfm, TFormBitDefinition.h, TFormBitDefinition.cpp | Form used to set/clear individual bits in the MAX1407/MAX1408/ MAX1409/MAX1414s' control registers |
+| TFormFloatingGraph.h, TFormFloatingGraph.cpp | Form that encapsulates a graph while it is detached from the main application |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -134,17 +134,17 @@ Features
 
 ## Example Source Code Files (continued)
 
-| FILE                                                                                                                                                                                                 | DESCRIPTION                                                                  |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
-| TFormMax1407.dfm, TFormMax1407.h, TFormMax1407.cpp                                                                                                                                                   | Main form of the application; this form handles almost all user interaction  |
-| TLCDDisplay.dfm, TLCDDisplay.h, TLCDDisplay.cpp                                                                                                                                                      | Form that mimics an LCD display; the LCD display is only used in the scripts |
-| TMax1407Driver.h, TMax1407Driver.cpp                                                                                                                                                                 | A module used to communicate with the code that is running on the 80C32µC    |
-| ADC.bmp, Buffer.bmp, DAC.bmp, DisabledADC.bmp, DisabledBuffer.bmp, DisabledDAC.bmp, DisabledPGA.bmp, DisabledSDC.bmp, MAX1407_14.bmp, MAX1408.bmp, MAX1409.bmp, MAXIM.bmp, MUX.bmp, PGA.bmp, SDC.bmp | Images used by the project                                                   |
+| FILE | DESCRIPTION |
+| - | - |
+| TFormMax1407.dfm, TFormMax1407.h, TFormMax1407.cpp | Main form of the application; this form handles almost all user interaction |
+| TLCDDisplay.dfm, TLCDDisplay.h, TLCDDisplay.cpp | Form that mimics an LCD display; the LCD display is only used in the scripts |
+| TMax1407Driver.h, TMax1407Driver.cpp | A module used to communicate with the code that is running on the 80C32µC |
+| ADC.bmp, Buffer.bmp, DAC.bmp, DisabledADC.bmp, DisabledBuffer.bmp, DisabledDAC.bmp, DisabledPGA.bmp, DisabledSDC.bmp, MAX1407_14.bmp, MAX1408.bmp, MAX1409.bmp, MAXIM.bmp, MUX.bmp, PGA.bmp, SDC.bmp | Images used by the project |
 
 ## Install/Uninstall Program Files
 
-| FILE        | DESCRIPTION                                  |
-|-------------|----------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | INSTALL.EXE | Installs the EV kit files on your computer.* |
 
 ## MAX1407 Stand-Alone EV Kit
@@ -183,34 +183,34 @@ Obtain the following equipment before you begin:
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | STATE        | FUNCTION                                                                                                                                                   |
-|----------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed*      | Connects MAX1407 AV DD and DV DD power supplies                                                                                                            |
-| JU1      | Open         | Separates MAX1407 AV DD and DV DD or measures MAX1407 AV DD supply current                                                                                 |
-| JU2      | Closed*      | Connects MAX1407 AV DD and DV DD power supplies                                                                                                            |
-| JU2      | Open         | Separates MAX1407 AV DD and DV DD or measures MAX1407 DV DD supply current                                                                                 |
-| JU3      | Closed*      | Connects MAX1407 PLL FOUT signal to MAX978 comparator; extra loading increases MAX1407 supply current                                                      |
-| JU3      | Open         | Unloaded MAX1407 PLL FOUT signal; lower MAX1407 supply current                                                                                             |
-| JU4      | Closed*      | MAX6162 (U7) connected as MAX5154 DAC A reference voltage                                                                                                  |
-| JU4      | Open         | Allows alternate MAX5154 DAC A reference voltage                                                                                                           |
-| JU5      | Closed*      | MAX6162 (U7) connected as MAX5154 DAC B reference voltage                                                                                                  |
-| JU5      | Open         | Allows alternate MAX5154 DAC B reference voltage                                                                                                           |
-| JU6      | Closed       | MAX5154 DAC, +5V, UPO output connected to 74LVC244A level shifter to provide (+1.8V to +3.6V) V DD voltage levels                                          |
-| JU6      | Open         | MAX5154 DAC, +5V, UPO output unconnected (default)                                                                                                         |
-| JU7      | Closed*      | MAX1407 DOUT signal connected to 80C32 module, DB6, data bus signal                                                                                        |
-| JU7      | Open         | MAX1407 DOUT signal disconnected from 80C32, DB6, data bus signal                                                                                          |
-| JU8      | Closed       | MAX1407 DOUT signal connected to 80C32 module, P1.5, port signal                                                                                           |
-| JU8      | Open         | MAX1407 DOUT signal disconnected from 80C32, P1.5, port signal (default)                                                                                   |
-| JU10     | Closed**     | Connects the MAX5154 DAC A to the MAX8863 linear regulator to create a programmable, power- supply voltage                                                 |
-| JU10     | Open         | Disables programmable, power-supply voltage                                                                                                                |
-| JU11     | Closed**     | MAX1407 power-supply voltage connected to the MAX1833 power supply (pins 2 and 3 shorted) or to the MAX8863 linear regulator (pins 1 and 2 shorted)        |
-| JU11     | Open         | Disconnects both normal power-supply sources (MAX1833 and MAX8863) from the MAX1407 power- supply voltage                                                  |
-| JU12     | Closed       | MAX8863 linear regulator input voltage connected to the MAX1833 power supply (pins 2 and 3 shorted) or to the +VDC test point (pins 1 and 2 shorted)       |
-| JU12     | Open         | Disconnects MAX1833 and +VDC test point from the MAX8863 linear regulator input; allows MAX8863 linear regulator input voltage from 80C32 module (default) |
-| JU13     | Closed       | Connects the MAX1833 power-supply shutdown pin pullup/pulldown resistor to V DD (pins 1 and 2 shorted) or PSGND (pins 2 and 3 shorted)                     |
-| JU13     |              | Floats the MAX1833 power-supply shutdown pin pullup/pulldown resistor (default)                                                                            |
-| JU14     | Open Closed* | MAX8863 linear regulator input connected to the 80C32 module +5V supply                                                                                    |
-| JU14     | Open         | Disconnects MAX8863 linear regulator input from 80C32 module +5V supply                                                                                    |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | Connects MAX1407 AV DD and DV DD power supplies |
+| JU1 | Open | Separates MAX1407 AV DD and DV DD or measures MAX1407 AV DD supply current |
+| JU2 | Closed* | Connects MAX1407 AV DD and DV DD power supplies |
+| JU2 | Open | Separates MAX1407 AV DD and DV DD or measures MAX1407 DV DD supply current |
+| JU3 | Closed* | Connects MAX1407 PLL FOUT signal to MAX978 comparator; extra loading increases MAX1407 supply current |
+| JU3 | Open | Unloaded MAX1407 PLL FOUT signal; lower MAX1407 supply current |
+| JU4 | Closed* | MAX6162 (U7) connected as MAX5154 DAC A reference voltage |
+| JU4 | Open | Allows alternate MAX5154 DAC A reference voltage |
+| JU5 | Closed* | MAX6162 (U7) connected as MAX5154 DAC B reference voltage |
+| JU5 | Open | Allows alternate MAX5154 DAC B reference voltage |
+| JU6 | Closed | MAX5154 DAC, +5V, UPO output connected to 74LVC244A level shifter to provide (+1.8V to +3.6V) V DD voltage levels |
+| JU6 | Open | MAX5154 DAC, +5V, UPO output unconnected (default) |
+| JU7 | Closed* | MAX1407 DOUT signal connected to 80C32 module, DB6, data bus signal |
+| JU7 | Open | MAX1407 DOUT signal disconnected from 80C32, DB6, data bus signal |
+| JU8 | Closed | MAX1407 DOUT signal connected to 80C32 module, P1.5, port signal |
+| JU8 | Open | MAX1407 DOUT signal disconnected from 80C32, P1.5, port signal (default) |
+| JU10 | Closed** | Connects the MAX5154 DAC A to the MAX8863 linear regulator to create a programmable, power- supply voltage |
+| JU10 | Open | Disables programmable, power-supply voltage |
+| JU11 | Closed** | MAX1407 power-supply voltage connected to the MAX1833 power supply (pins 2 and 3 shorted) or to the MAX8863 linear regulator (pins 1 and 2 shorted) |
+| JU11 | Open | Disconnects both normal power-supply sources (MAX1833 and MAX8863) from the MAX1407 power- supply voltage |
+| JU12 | Closed | MAX8863 linear regulator input voltage connected to the MAX1833 power supply (pins 2 and 3 shorted) or to the +VDC test point (pins 1 and 2 shorted) |
+| JU12 | Open | Disconnects MAX1833 and +VDC test point from the MAX8863 linear regulator input; allows MAX8863 linear regulator input voltage from 80C32 module (default) |
+| JU13 | Closed | Connects the MAX1833 power-supply shutdown pin pullup/pulldown resistor to V DD (pins 1 and 2 shorted) or PSGND (pins 2 and 3 shorted) |
+| JU13 |  | Floats the MAX1833 power-supply shutdown pin pullup/pulldown resistor (default) |
+| JU14 | Open Closed* | MAX8863 linear regulator input connected to the 80C32 module +5V supply |
+| JU14 | Open | Disconnects MAX8863 linear regulator input from 80C32 module +5V supply |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

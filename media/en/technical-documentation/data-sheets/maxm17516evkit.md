@@ -80,11 +80,11 @@ where  V FB   =  0.765V.  Changes  to  output  capacitance selection are require
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT (JU1) POSITION   | V IN /V CC RANGE                                             | REGULATOR OUTPUT   |
-|------------------------|--------------------------------------------------------------|--------------------|
-| Installed              | V IN = 4.5V to 5.5V VCC = V IN                               | Enabled            |
-| Installed              | V IN = 2.4V to 5.5V Require an additional VCC = 4.5V to 5.5V | Enabled            |
-| Not installed*         | V IN = 2.4V to 5.5V VCC = V IN                               | Disabled           |
+| SHUNT (JU1) POSITION | V IN /V CC RANGE | REGULATOR OUTPUT |
+| - | - | - |
+| Installed | V IN = 4.5V to 5.5V VCC = V IN | Enabled |
+| Installed | V IN = 2.4V to 5.5V Require an additional VCC = 4.5V to 5.5V | Enabled |
+| Not installed* | V IN = 2.4V to 5.5V VCC = V IN | Disabled |
 
 ## MAXM17516 Evaluation Kit
 
@@ -106,13 +106,13 @@ where  V FB   =  0.765V.  Changes  to  output  capacitance selection are require
 
 ## Component Suppliers
 
-| SUPPLIER                   | PHONE        | WEBSITE                |
-|----------------------------|--------------|------------------------|
-| Keystone Electronics Corp. | 800-221-5510 | www.keyelco.com        |
-| Lite-On, Inc.              | 408-946-4873 | www.liteon.com         |
-| Murata Americas            | 800-241-6574 | www.murataamericas.com |
-| Panasonic Corp.            | 800-344-2112 | www.panasonic.com      |
-| TDK Corp.                  | 847-803-6100 | www.component.tdk.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Keystone Electronics Corp. | 800-221-5510 | www.keyelco.com |
+| Lite-On, Inc. | 408-946-4873 | www.liteon.com |
+| Murata Americas | 800-241-6574 | www.murataamericas.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -153,8 +153,8 @@ Figure 6. MAXM17516 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17516EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -167,9 +167,9 @@ Evaluates: MAXM17516,
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

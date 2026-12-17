@@ -15,9 +15,9 @@ This data specifically details the space grade version of this product. A more d
 
 The complete part number(s) of this specification follows:
 
-| Specific Part Number   | Description              |
-|------------------------|--------------------------|
-| ADH365R701G8           | DC to 13 GHz Divide-by-4 |
+| Specific Part Number | Description |
+| - | - |
+| ADH365R701G8 | DC to 13 GHz Divide-by-4 |
 
 ## 3.0 Case Outline
 
@@ -25,9 +25,9 @@ The case outline is as follows:
 
 Figure 1 - Functional Block Diagram
 
-| Outline Letter   | Descriptive Designator   | Terminals   | Lead Finish   | Package style                 |
-|------------------|--------------------------|-------------|---------------|-------------------------------|
-| X                | FR-8-2                   | 8 Lead      | Gold          | Glass/Metal Hermetic SMT (G8) |
+| Outline Letter | Descriptive Designator | Terminals | Lead Finish | Package style |
+| - | - | - | - | - |
+| X | FR-8-2 | 8 Lead | Gold | Glass/Metal Hermetic SMT (G8) |
 
 <!-- image -->
 
@@ -35,19 +35,19 @@ Figure 1 - Functional Block Diagram
 
 Figure 2 - Terminal Connections
 
-| Package: X     | Package: X      | Package: X   | Package: X                         | Package: X          |
-|----------------|-----------------|--------------|------------------------------------|---------------------|
-| Pin Number     | Terminal Symbol | Pin Type     | Pin Description                    | Interface Schematic |
-| 1              | RFIN            | RF Input     | Positive RF differential Input 1/  |                     |
-| 2              | N/C             |              | No Connection                      |                     |
-| 3              | RFIN            | RF Input     | Negative RF differential Input 2/  |                     |
-| 4              | GND             | Power        | RF/DC ground                       |                     |
-| 5              | RFOUT           | RF Output    | Negative RF differential Output 3/ |                     |
-| 6              | N/C             | N/C          | No Connection                      |                     |
-| 7              | RFOUT           | RF Output    | Positive RF differential Output 4/ |                     |
-| 8              | Vcc             | Power        | Supply Voltage 5/                  |                     |
-| Package Bottom | GND             | Power        | RF/DC ground 6/                    |                     |
-| Package Lid    | N/C             | NIC          | 7/                                 |                     |
+| Package: X | Package: X | Package: X | Package: X | Package: X |
+| - | - | - | - | - |
+| Pin Number | Terminal Symbol | Pin Type | Pin Description | Interface Schematic |
+| 1 | RFIN | RF Input | Positive RF differential Input 1/ |  |
+| 2 | N/C |  | No Connection |  |
+| 3 | RFIN | RF Input | Negative RF differential Input 2/ |  |
+| 4 | GND | Power | RF/DC ground |  |
+| 5 | RFOUT | RF Output | Negative RF differential Output 3/ |  |
+| 6 | N/C | N/C | No Connection |  |
+| 7 | RFOUT | RF Output | Positive RF differential Output 4/ |  |
+| 8 | Vcc | Power | Supply Voltage 5/ |  |
+| Package Bottom | GND | Power | RF/DC ground 6/ |  |
+| Package Lid | N/C | NIC | 7/ |  |
 
 1/ RF Input must be DC blocked.
 
@@ -133,26 +133,26 @@ Maximum total dose available (dose rate = 50 - 300 rads (Si)/s)…. 100k rads (S
 
 ## TABLE I - ELECTRICAL PERFORMANCE CHARACTERISTICS
 
-| Parameter See notes at end of table   | Symbol             | Conditions 1/ Unless otherwise specified   | Sub-Group          | Limits             | Limits             | Units              |
-|---------------------------------------|--------------------|--------------------------------------------|--------------------|--------------------|--------------------|--------------------|
-|                                       |                    |                                            |                    | Min                | Max                |                    |
-| RF CHARACTERISTICS                    | RF CHARACTERISTICS | RF CHARACTERISTICS                         | RF CHARACTERISTICS | RF CHARACTERISTICS | RF CHARACTERISTICS | RF CHARACTERISTICS |
-| Input Frequency                       | F IN               |                                            | 4,5,6              | 1                  | 13                 | GHz                |
-| Input Frequency                       | F IN               | M,D,P,L,R                                  | 4                  | 1                  | 13                 | GHz                |
-| Output Power 4/                       | P OUT              | F IN = 1, 10 GHz P IN = -15 dBm, +10 dBm   | 4,5,6              | 5                  |                    | dBm                |
-| Output Power 4/                       | P OUT              | M,D,P,L,R                                  | 4                  | 5                  |                    | dBm                |
-| Output Power 4/                       | P OUT              | F IN = 11 GHz P IN = -10 dBm, +5 dBm       | 4,5,6              | 5                  |                    | dBm                |
-| Output Power 4/                       | P OUT              | M,D,P,L,R                                  | 4                  | 5                  |                    | dBm                |
-| Output Power 4/                       | P OUT              | F IN = 13 GHz P IN = -5 dBm, 0 dBm         | 4,5,6              | 5                  |                    | dBm                |
-| Output Power 4/                       | P OUT              | M,D,P,L,R                                  | 4                  | 5                  |                    | dBm                |
-| SUPPLY CURRENT                        | SUPPLY CURRENT     | SUPPLY CURRENT                             | SUPPLY CURRENT     | SUPPLY CURRENT     | SUPPLY CURRENT     | SUPPLY CURRENT     |
-| Supply Current                        | Icc                | Vcc = 5.0 V                                | 1,2,3              |                    | 147                | mA                 |
-| Supply Current                        | Icc                | No RF M,D,P,L,R                            | 1                  |                    | 147                | mA                 |
-| Supply Current                        | Icc                | Vcc = 4.75 V, 5.25 V 2/ 3/ No RF           | 1,2,3              |                    | 147                | mA                 |
-| HARMONIC CONTENT                      | HARMONIC CONTENT   | HARMONIC CONTENT                           | HARMONIC CONTENT   | HARMONIC CONTENT   | HARMONIC CONTENT   | HARMONIC CONTENT   |
-| Feedthrough                           | FTHRU              | P IN = 0 dBm, F IN = 6 GHz 2/ 3/           | 4,5,6              |                    | -16                | dBm                |
-| 2nd harmonic                          | 2nd                | P IN = 0 dBm, F IN = 6 GHz 2/ 3/           | 4,5,6              |                    | -18                | dBm                |
-| 3 rd harmonic                         | 3rd                | P IN = 0 dBm, F IN = 6 GHz 2/ 3/           | 4,5,6              |                    | -2                 | dBm                |
+| Parameter See notes at end of table | Symbol | Conditions 1/ Unless otherwise specified | Sub-Group | Limits | Limits | Units |
+| - | - | - | - | - | - | - |
+|  |  |  |  | Min | Max |  |
+| RF CHARACTERISTICS | RF CHARACTERISTICS | RF CHARACTERISTICS | RF CHARACTERISTICS | RF CHARACTERISTICS | RF CHARACTERISTICS | RF CHARACTERISTICS |
+| Input Frequency | F IN |  | 4,5,6 | 1 | 13 | GHz |
+| Input Frequency | F IN | M,D,P,L,R | 4 | 1 | 13 | GHz |
+| Output Power 4/ | P OUT | F IN = 1, 10 GHz P IN = -15 dBm, +10 dBm | 4,5,6 | 5 |  | dBm |
+| Output Power 4/ | P OUT | M,D,P,L,R | 4 | 5 |  | dBm |
+| Output Power 4/ | P OUT | F IN = 11 GHz P IN = -10 dBm, +5 dBm | 4,5,6 | 5 |  | dBm |
+| Output Power 4/ | P OUT | M,D,P,L,R | 4 | 5 |  | dBm |
+| Output Power 4/ | P OUT | F IN = 13 GHz P IN = -5 dBm, 0 dBm | 4,5,6 | 5 |  | dBm |
+| Output Power 4/ | P OUT | M,D,P,L,R | 4 | 5 |  | dBm |
+| SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT | SUPPLY CURRENT |
+| Supply Current | Icc | Vcc = 5.0 V | 1,2,3 |  | 147 | mA |
+| Supply Current | Icc | No RF M,D,P,L,R | 1 |  | 147 | mA |
+| Supply Current | Icc | Vcc = 4.75 V, 5.25 V 2/ 3/ No RF | 1,2,3 |  | 147 | mA |
+| HARMONIC CONTENT | HARMONIC CONTENT | HARMONIC CONTENT | HARMONIC CONTENT | HARMONIC CONTENT | HARMONIC CONTENT | HARMONIC CONTENT |
+| Feedthrough | FTHRU | P IN = 0 dBm, F IN = 6 GHz 2/ 3/ | 4,5,6 |  | -16 | dBm |
+| 2nd harmonic | 2nd | P IN = 0 dBm, F IN = 6 GHz 2/ 3/ | 4,5,6 |  | -18 | dBm |
+| 3 rd harmonic | 3rd | P IN = 0 dBm, F IN = 6 GHz 2/ 3/ | 4,5,6 |  | -2 | dBm |
 
 ## TABLE I Notes:
 
@@ -166,14 +166,14 @@ Maximum total dose available (dose rate = 50 - 300 rads (Si)/s)…. 100k rads (S
 
 ## TABLE IIA - ELECTRICAL TEST REQUIREMENTS
 
-| Test Requirements                       | Subgroups (in accordance with MIL-PRF-38535, Table III)   |
-|-----------------------------------------|-----------------------------------------------------------|
-| Interim Electrical Parameters           | 1, 4                                                      |
-| Final Electrical Parameters             | 1, 4 1/ 2/                                                |
-| Group A Test Requirements               | 1, 2, 3, 4, 5, 6                                          |
-| Group C end-point electrical parameters | 1, 4 2/                                                   |
-| Group D end-point electrical parameters | 1, 4                                                      |
-| Group E end-point electrical parameters | 1, 4 3/                                                   |
+| Test Requirements | Subgroups (in accordance with MIL-PRF-38535, Table III) |
+| - | - |
+| Interim Electrical Parameters | 1, 4 |
+| Final Electrical Parameters | 1, 4 1/ 2/ |
+| Group A Test Requirements | 1, 2, 3, 4, 5, 6 |
+| Group C end-point electrical parameters | 1, 4 2/ |
+| Group D end-point electrical parameters | 1, 4 |
+| Group E end-point electrical parameters | 1, 4 3/ |
 
 Table IIA Notes:
 
@@ -185,10 +185,10 @@ Table IIA Notes:
 
 TABLE IIB - LIFE TEST/BURN-IN DELTA LIMITS 1/ 2/
 
-| Parameter       | Test Conditions                                                                                                                                                                                                                                        | Symbol   | Delta   | Units   |
-|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------|---------|---------|
-| Supply Current  | Vcc = 5.0 V No RF                                                                                                                                                                                                                                      | Icc      | ±10     | %       |
-| Output Power 3/ | Vcc = 5.0 V F IN = 1 GHz, P IN = -15 dBm F IN = 1 GHz, P IN = +10 dBm F IN = 10 GHz, P IN = -15 dBm F IN = 10 GHz, P IN = +10 dBm F IN = 11 GHz, P IN = -10 dBm F IN = 11 GHz, P IN = +5 dBm F IN = 13 GHz, P IN = -5 dBm F IN = 13 GHz, P IN = +0 dBm | Pout     | ±1      | dB      |
+| Parameter | Test Conditions | Symbol | Delta | Units |
+| - | - | - | - | - |
+| Supply Current | Vcc = 5.0 V No RF | Icc | ±10 | % |
+| Output Power 3/ | Vcc = 5.0 V F IN = 1 GHz, P IN = -15 dBm F IN = 1 GHz, P IN = +10 dBm F IN = 10 GHz, P IN = -15 dBm F IN = 10 GHz, P IN = +10 dBm F IN = 11 GHz, P IN = -10 dBm F IN = 11 GHz, P IN = +5 dBm F IN = 13 GHz, P IN = -5 dBm F IN = 13 GHz, P IN = +0 dBm | Pout | ±1 | dB |
 
 TABLE IIB Notes:
 
@@ -235,15 +235,15 @@ The G8 package and outline dimensions can be found at http://www.analog.com or u
 
 ## ORDERING GUIDE
 
-| Model        | Temperature Range   | Package Description             | Package Option   |
-|--------------|---------------------|---------------------------------|------------------|
-| ADH365R701G8 | -40 °C to +85 °C    | 8 Lead Glass/Metal Hermetic SMT | G8 (FR-8-2)      |
+| Model | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADH365R701G8 | -40 °C to +85 °C | 8 Lead Glass/Metal Hermetic SMT | G8 (FR-8-2) |
 
-| Revision History   | Revision History                                    | Revision History   |
-|--------------------|-----------------------------------------------------|--------------------|
-| Rev                | Description of Change                               | Date               |
-| A                  | Initial Release                                     | 7/8/2020           |
-| B                  | Revise Sections 1, 4.1 & 6.2 and Table I, IIA & IIB | 01/27/2021         |
+| Revision History | Revision History | Revision History |
+| - | - | - |
+| Rev | Description of Change | Date |
+| A | Initial Release | 7/8/2020 |
+| B | Revise Sections 1, 4.1 & 6.2 and Table I, IIA & IIB | 01/27/2021 |
 
 ©
 

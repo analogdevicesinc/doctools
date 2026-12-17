@@ -13,10 +13,10 @@ Order the DS28CM00EVKIT for the complete EV system to evaluate the DS28CM00 usin
 
 ## Contents List
 
-|   QTY | DESCRIPTION                                               |
-|-------|-----------------------------------------------------------|
-|     1 | DS28CM00 EV Board: Daughtercard containing Maxim DS28CM00 |
-|     1 | CMAXQUSB: Command module with USB cable                   |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | DS28CM00 EV Board: Daughtercard containing Maxim DS28CM00 |
+| 1 | CMAXQUSB: Command module with USB cable |
 
 Features
 
@@ -28,17 +28,17 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28CM00EVKIT | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| J1            |     1 | 100-mil centers, 20-pin female right-angle header                 |
-| U1            |     1 | I 2 C/SMBus silicon serial number (5 SOT23) Maxim DS28CM00R-A00+T |
-| -             |     1 | PCB: DS28CM00 EVAL BOARD                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 100-mil centers, 20-pin female right-angle header |
+| U1 | 1 | I 2 C/SMBus silicon serial number (5 SOT23) Maxim DS28CM00R-A00+T |
+| - | 1 | PCB: DS28CM00 EVAL BOARD |
 
 ## DS28CM00 Evaluation System
 
@@ -128,9 +128,9 @@ Figure 3. Main Software Window
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                              | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------|-----------------|
-|                 1 | 10/09           | Created newer template-style data sheet. | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 1 | 10/09 | Created newer template-style data sheet. | All |
 
 <!-- image -->
 

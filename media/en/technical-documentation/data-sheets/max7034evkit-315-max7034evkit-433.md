@@ -74,27 +74,27 @@ The MAX7034 can be controlled externally using the SHDN connector. The IC draws 
 
 ## Table 1. Jumper Function
 
-| JUMPER   | STATE    | FUNCTION                                                |
-|----------|----------|---------------------------------------------------------|
-| JU1      | 1-2      | Normal operation                                        |
-| JU1      | 2-3      | Power-down mode                                         |
-| JU1      | N.C.     | External power-down control                             |
-| JU2      | 1-2      | Crystal divide ratio = 32                               |
-| JU2      | 2-3      | Crystal divide ratio = 64                               |
-| JU3      | 1-2      | Mixer output to MIX_OUT                                 |
-| JU3      | 2-3      | External IF input                                       |
-| JU3      | N.C.     | Normal operation                                        |
-| JU4      | 1-2      | Uses PDOUTfor faster receiver startup                   |
-| JU4      | 2-3      | GND connection for peak detector filter                 |
-|          | N.C.     | Normal operation                                        |
-| JU5      | 1-2      | Enable Internal Regulator                               |
-|          | 2-3      | Disable Internal Regulator                              |
-| JU6      | 1-2      | IR centered at 433MHz                                   |
-| JU6      | 2-3      | IR centered at 315MHz                                   |
-|          | N.C.     | IR centered at 375MHz                                   |
-| JU7      | 1-2      | Connect VDD to +3.3V supply Connect VDD to +5.0V supply |
-| JU8      | N.C. 1-2 | Connect Hysteresis Capacitor C22 to GND                 |
-| JU8      | N.C.     | Normal operation                                        |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | Normal operation |
+| JU1 | 2-3 | Power-down mode |
+| JU1 | N.C. | External power-down control |
+| JU2 | 1-2 | Crystal divide ratio = 32 |
+| JU2 | 2-3 | Crystal divide ratio = 64 |
+| JU3 | 1-2 | Mixer output to MIX_OUT |
+| JU3 | 2-3 | External IF input |
+| JU3 | N.C. | Normal operation |
+| JU4 | 1-2 | Uses PDOUTfor faster receiver startup |
+| JU4 | 2-3 | GND connection for peak detector filter |
+|  | N.C. | Normal operation |
+| JU5 | 1-2 | Enable Internal Regulator |
+|  | 2-3 | Disable Internal Regulator |
+| JU6 | 1-2 | IR centered at 433MHz |
+| JU6 | 2-3 | IR centered at 315MHz |
+|  | N.C. | IR centered at 375MHz |
+| JU7 | 1-2 | Connect VDD to +3.3V supply Connect VDD to +5.0V supply |
+| JU8 | N.C. 1-2 | Connect Hysteresis Capacitor C22 to GND |
+| JU8 | N.C. | Normal operation |
 
 ## Power Supply
 
@@ -134,32 +134,32 @@ Evaluates: MAX7034
 
 ## Table 2. Test Points
 
-|   TP | DESCRIPTION                |
-|------|----------------------------|
-|    2 | Data slicer negative input |
-|    3 | Data filter output         |
-|    4 | Peak detector out          |
-|    5 | +3.3V                      |
-|    6 | GND                        |
-|    7 | Data filter feedback node  |
-|    8 | Data out                   |
-|    9 | Power-down select input    |
-|   10 | VDD                        |
-|   11 | Regulator control          |
-|   12 | Crystal select             |
+| TP | DESCRIPTION |
+| - | - |
+| 2 | Data slicer negative input |
+| 3 | Data filter output |
+| 4 | Peak detector out |
+| 5 | +3.3V |
+| 6 | GND |
+| 7 | Data filter feedback node |
+| 8 | Data out |
+| 9 | Power-down select input |
+| 10 | VDD |
+| 11 | Regulator control |
+| 12 | Crystal select |
 
 ## Table 3. I/O Connectors
 
-| SIGNAL   | DESCRIPTION                        |
-|----------|------------------------------------|
-| RF_IN    | RF input                           |
-| F_IN     | External reference frequency input |
-| MIX_OUT  | IF input/output                    |
-| GND      | Ground                             |
-| VDD      | Supply input                       |
-| DATA_OUT | Sliced data output                 |
-| SHDN     | External power-down control        |
-| EN_REG   | Internal regulator enable/disable  |
+| SIGNAL | DESCRIPTION |
+| - | - |
+| RF_IN | RF input |
+| F_IN | External reference frequency input |
+| MIX_OUT | IF input/output |
+| GND | Ground |
+| VDD | Supply input |
+| DATA_OUT | Sliced data output |
+| SHDN | External power-down control |
+| EN_REG | Internal regulator enable/disable |
 
 │
 
@@ -167,12 +167,12 @@ Evaluates: MAX7034
 
 ## Component Suppliers
 
-| SUPPLIER          | Website                  |
-|-------------------|--------------------------|
-| Coilcraft         | www.coilcraft.com/       |
-| Crystek           | www.crystek.com          |
+| SUPPLIER | Website |
+| - | - |
+| Coilcraft | www.coilcraft.com/ |
+| Crystek | www.crystek.com |
 | Hong Kong Crystal | www.hongkongcrystal.com/ |
-| Murata            | www.murata.com           |
+| Murata | www.murata.com |
 
 Note:
 
@@ -180,45 +180,45 @@ Indicate that you are using the MAX7034 when contacting these component supplier
 
 ## MAX7034 EV Kit Bill of Materials
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                                        |
-|--------------------------------------|-------|------------------------------------------------------------------------------------|
-| C1, C2, C23                          |     3 | 0.01µF ±10% ceramic capacitors (0603) Murata GRM188R71H103KA01                     |
-| C3                                   |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152KA01             |
-| C4                                   |     1 | 0.47µF 80% to 20% ceramic capacitor (0603) Murata GRM188F51C474ZA01                |
-| C5                                   |     1 | 470pF ±5% ceramic capacitor (0603) Murata GRM1885C1H471JA01                        |
-| C6, C10                              |     2 | 220pF ±5% ceramic capacitors (0603) Murata GRM1885C1H221JA01                       |
-| C7, C8, C11                          |     3 | 100pF ±5% ceramic capacitors (0603) Murata GRM1885C1H101JA01                       |
-| C9                                   |     0 | Not Installed                                                                      |
-| C12, C20, C24                        |     3 | 0.1µF ±5% ceramic capacitors (0603) Murata GRM188R71C104KA01                       |
-| C13, C16, C18, C19                   |     0 | Not installed                                                                      |
-| C14, C15                             |     2 | 15pF ±5%, 50V ceramic capacitors (0603) Murata GRM1885C1H150JZ01                   |
-| C17                                  |     0 | Not installed, 0.01µF 80% to 20% ceramic capacitor (0603) Murata GRM188R71H103KA01 |
-| C21                                  |     1 | 10pF ±5%, 50V ceramic capacitor (0603) Murata GRM1885C1H100JZ01                    |
-| C22                                  |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102KA01             |
-| F_IN                                 |     0 | Not installed, SMAconnector, edge mount Johnson 142-0701-801                       |
-| JU1, JU2, JU5, JU6                   |     4 | 3-pin headers Digi-Key S1012-36-ND or equivalent                                   |
-| JU3, JU4                             |     0 | Not installed                                                                      |
-| JU7                                  |     1 | 2-pin header                                                                       |
-| JU8                                  |     1 | Shorted                                                                            |
-| L1 (315MHz)                          |     1 | 27nH ±5% inductor (0603) Coilcraft 0603CS-27NXJB                                   |
-| L1 (433MHz)                          |     1 | 15nH ±5% inductor (0603) Coilcraft 0603CS-15NXJB                                   |
-| L2 (315MHz)                          |     1 | 120nH ±5% inductor (0603) Coilcraft 0603CS-R12XJB                                  |
-| L2 (433MHz)                          |     1 | 56nH ±5% inductor (0603) Coilcraft 0603CS-56NXJB                                   |
-| L3                                   |     1 | 15nH ±5% inductor (0603) Murata LQG18HN15NJ00                                      |
-| MIX_OUT                              |     0 | Not installed, SMAconnector, top mount Digi-Key J500-ND Johnson 142-0701-201       |
-| R1                                   |     1 | 5.1k W resistor (0603), any                                                        |
-| R2, R4, R6                           |     0 | Not installed, resistors (0603)                                                    |
-| R3                                   |     0 | Not installed, 270 W resistor (0603) any                                           |
-| R5                                   |     1 | 10k W resistor (0603), any                                                         |
-| R7                                   |     1 | 0 W resistor (0603)                                                                |
-| R8                                   |     1 | 10k W resistor (0603), any                                                         |
-| RF_IN                                |     1 | SMAconnector, top mount Digi-Key J500-ND Johnson 142-0701-201                      |
-| TP2, TP4-TP12                        |     0 | Not installed                                                                      |
-| VDD,GND, SHDN ,AGC _ C,DATA_OUT ,TP3 |     6 | Test points Mouser 151-203 or equivalent                                           |
-| Y1 (315MHz)                          |     1 | 4.754687MHz crystal Hong Kong Crystals SSL4754687E03FAFZ8A0 or Crystek 016867      |
-| Y1 (433MHz)                          |     1 | 6.6128MHz crystal Hong Kong Crystals SSL6612813E03FAFZ8A0 or Crystek 016868        |
-| Y2                                   |     1 | 10.7MHz ceramic filter Murata SFTLA10M7FA00-B0                                     |
-| U1                                   |     1 | MAX7034EUI                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C23 | 3 | 0.01µF ±10% ceramic capacitors (0603) Murata GRM188R71H103KA01 |
+| C3 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152KA01 |
+| C4 | 1 | 0.47µF 80% to 20% ceramic capacitor (0603) Murata GRM188F51C474ZA01 |
+| C5 | 1 | 470pF ±5% ceramic capacitor (0603) Murata GRM1885C1H471JA01 |
+| C6, C10 | 2 | 220pF ±5% ceramic capacitors (0603) Murata GRM1885C1H221JA01 |
+| C7, C8, C11 | 3 | 100pF ±5% ceramic capacitors (0603) Murata GRM1885C1H101JA01 |
+| C9 | 0 | Not Installed |
+| C12, C20, C24 | 3 | 0.1µF ±5% ceramic capacitors (0603) Murata GRM188R71C104KA01 |
+| C13, C16, C18, C19 | 0 | Not installed |
+| C14, C15 | 2 | 15pF ±5%, 50V ceramic capacitors (0603) Murata GRM1885C1H150JZ01 |
+| C17 | 0 | Not installed, 0.01µF 80% to 20% ceramic capacitor (0603) Murata GRM188R71H103KA01 |
+| C21 | 1 | 10pF ±5%, 50V ceramic capacitor (0603) Murata GRM1885C1H100JZ01 |
+| C22 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102KA01 |
+| F_IN | 0 | Not installed, SMAconnector, edge mount Johnson 142-0701-801 |
+| JU1, JU2, JU5, JU6 | 4 | 3-pin headers Digi-Key S1012-36-ND or equivalent |
+| JU3, JU4 | 0 | Not installed |
+| JU7 | 1 | 2-pin header |
+| JU8 | 1 | Shorted |
+| L1 (315MHz) | 1 | 27nH ±5% inductor (0603) Coilcraft 0603CS-27NXJB |
+| L1 (433MHz) | 1 | 15nH ±5% inductor (0603) Coilcraft 0603CS-15NXJB |
+| L2 (315MHz) | 1 | 120nH ±5% inductor (0603) Coilcraft 0603CS-R12XJB |
+| L2 (433MHz) | 1 | 56nH ±5% inductor (0603) Coilcraft 0603CS-56NXJB |
+| L3 | 1 | 15nH ±5% inductor (0603) Murata LQG18HN15NJ00 |
+| MIX_OUT | 0 | Not installed, SMAconnector, top mount Digi-Key J500-ND Johnson 142-0701-201 |
+| R1 | 1 | 5.1k W resistor (0603), any |
+| R2, R4, R6 | 0 | Not installed, resistors (0603) |
+| R3 | 0 | Not installed, 270 W resistor (0603) any |
+| R5 | 1 | 10k W resistor (0603), any |
+| R7 | 1 | 0 W resistor (0603) |
+| R8 | 1 | 10k W resistor (0603), any |
+| RF_IN | 1 | SMAconnector, top mount Digi-Key J500-ND Johnson 142-0701-201 |
+| TP2, TP4-TP12 | 0 | Not installed |
+| VDD,GND, SHDN ,AGC _ C,DATA_OUT ,TP3 | 6 | Test points Mouser 151-203 or equivalent |
+| Y1 (315MHz) | 1 | 4.754687MHz crystal Hong Kong Crystals SSL4754687E03FAFZ8A0 or Crystek 016867 |
+| Y1 (433MHz) | 1 | 6.6128MHz crystal Hong Kong Crystals SSL6612813E03FAFZ8A0 or Crystek 016868 |
+| Y2 | 1 | 10.7MHz ceramic filter Murata SFTLA10M7FA00-B0 |
+| U1 | 1 | MAX7034EUI |
 
 │
 
@@ -248,10 +248,10 @@ MAX7034 EV Kit PC Board Layout-Component Side
 
 ## Ordering Information
 
-| PART              | TEMP RANGE     | IC PACKAGE   |
-|-------------------|----------------|--------------|
-| MAX7034EVKIT-315# | -40°C to +85°C | 28 TSSOP     |
-| MAX7034EVKIT-433# | -40°C to +85°C | 28 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX7034EVKIT-315# | -40°C to +85°C | 28 TSSOP |
+| MAX7034EVKIT-433# | -40°C to +85°C | 28 TSSOP |
 
 │
 
@@ -259,9 +259,9 @@ MAX7034 EV Kit PC Board Layout-Component Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

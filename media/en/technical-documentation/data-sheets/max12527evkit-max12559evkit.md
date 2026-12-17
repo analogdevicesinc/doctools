@@ -7,24 +7,24 @@ The MAX12527/MAX12528/MAX12529/MAX12557/ MAX12558/MAX12559 evaluation kits (EV k
 
 ## Part Selection Table
 
-| PART        |   SAMPLING RATE (Msps) |   RESOLUTION (Bits) |
-|-------------|------------------------|---------------------|
-| MAX12559ETK |                     96 |                  14 |
-| MAX12558ETK |                     80 |                  14 |
-| MAX12557ETK |                     65 |                  14 |
-| MAX12529ETK |                     96 |                  12 |
-| MAX12528ETK |                     80 |                  12 |
-| MAX12527ETK |                     65 |                  12 |
+| PART | SAMPLING RATE (Msps) | RESOLUTION (Bits) |
+| - | - | - |
+| MAX12559ETK | 96 | 14 |
+| MAX12558ETK | 80 | 14 |
+| MAX12557ETK | 65 | 14 |
+| MAX12529ETK | 96 | 12 |
+| MAX12528ETK | 80 | 12 |
+| MAX12527ETK | 65 | 12 |
 
 ## Component List
 
-| DESIGNATION                                                          |   QTY | DESCRIPTION                                                        |
-|----------------------------------------------------------------------|-------|--------------------------------------------------------------------|
-| C1-C4                                                                |     0 | Not installed (0603)                                               |
-| C5, C6, C11, C13, C14, C16, C17, C28-C32, C45, C46, C57-C60, C62-C65 |    22 | 0.1μF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M   |
-| C7-C10                                                               |     4 | 5.6pF ±0.5pF, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H5R6D |
-| C12, C21-C27                                                         |     8 | 4.7μF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M  |
-| C15, C18, C19, C20                                                   |     4 | 0.1μF ±20%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104M  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 0 | Not installed (0603) |
+| C5, C6, C11, C13, C14, C16, C17, C28-C32, C45, C46, C57-C60, C62-C65 | 22 | 0.1μF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C7-C10 | 4 | 5.6pF ±0.5pF, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H5R6D |
+| C12, C21-C27 | 8 | 4.7μF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M |
+| C15, C18, C19, C20 | 4 | 0.1μF ±20%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104M |
 
 ## Evaluate: MAX12527/28/29/57/58/59
 
@@ -37,14 +37,14 @@ The MAX12527/MAX12528/MAX12529/MAX12557/ MAX12558/MAX12559 evaluation kits (EV k
 
 ## Ordering Information
 
-| PART           | TEMP RANGE*   | IC PACKAGE   |
-|----------------|---------------|--------------|
-| MAX12527EVKIT# | 0°C to +70°C  | 68 TQFN-EP** |
-| MAX12528EVKIT  | 0°C to +70°C  | 68 TQFN-EP** |
-| MAX12529EVKIT  | 0°C to +70°C  | 68 TQFN-EP** |
-| MAX12557EVKIT  | 0°C to +70°C  | 68 TQFN-EP** |
-| MAX12558EVKIT  | 0°C to +70°C  | 68 TQFN-EP** |
-| MAX12559EVKIT  | 0°C to +70°C  | 68 TQFN-EP** |
+| PART | TEMP RANGE* | IC PACKAGE |
+| - | - | - |
+| MAX12527EVKIT# | 0°C to +70°C | 68 TQFN-EP** |
+| MAX12528EVKIT | 0°C to +70°C | 68 TQFN-EP** |
+| MAX12529EVKIT | 0°C to +70°C | 68 TQFN-EP** |
+| MAX12557EVKIT | 0°C to +70°C | 68 TQFN-EP** |
+| MAX12558EVKIT | 0°C to +70°C | 68 TQFN-EP** |
+| MAX12559EVKIT | 0°C to +70°C | 68 TQFN-EP** |
 
 #Denotes ROHS compliant with exemption.
 
@@ -52,13 +52,13 @@ The MAX12527/MAX12528/MAX12529/MAX12557/ MAX12558/MAX12559 evaluation kits (EV k
 
 **EP = Exposed paddle.
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                        |
-|------------------------------|-------|--------------------------------------------------------------------|
-| C33-C38, C47, C53            |     8 | 220μF ±20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0250 |
-| C39, C40, C41, C55, C61, C66 |     6 | 10μF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M   |
-| C42, C43, C44, C56           |     4 | 1.0μF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M   |
-| C51, C52                     |     2 | 0.01μF ±5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J   |
-| C67                          |     1 | 1.0μF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105M   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C33-C38, C47, C53 | 8 | 220μF ±20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0250 |
+| C39, C40, C41, C55, C61, C66 | 6 | 10μF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C42, C43, C44, C56 | 4 | 1.0μF ±20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M |
+| C51, C52 | 2 | 0.01μF ±5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J |
+| C67 | 1 | 1.0μF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105M |
 
 <!-- image -->
 
@@ -70,50 +70,50 @@ The MAX12527/MAX12528/MAX12529/MAX12557/ MAX12558/MAX12559 evaluation kits (EV k
 
 ## Component List (continued)
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                                                      |
-|---------------------------------------|-------|--------------------------------------------------------------------------------------------------|
-| D1                                    |     1 | Dual Schottky diode (SOT23) Central Semiconductor CMPD6263S Vishay BAS70-04 Diodes Inc. BAS70-04 |
-| J1, J2, J7                            |     3 | SMAPC mount connectors                                                                           |
-| J3, J4, J8                            |     3 | 2-pin headers                                                                                    |
-| J5, J6                                |     2 | Dual-row, 40-pin headers (2 x 20)                                                                |
-| JU1-JU6                               |     6 | 3-pin headers                                                                                    |
-| L1-L4                                 |     4 | EMI filters Murata NFM41PC155B1E3                                                                |
-| R1-R8, R13-R16, R21-R32, R37, R40-R45 |     0 | Not installed (0603)                                                                             |
-| R9-R12                                |     4 | 75Ω ±0.5% resistors (0603)                                                                       |
-| R17-R20                               |     4 | 110Ω ±0.5% resistors (0603)                                                                      |
-| R33-R36                               |     0 | Not installed (0402)                                                                             |
-| R38, R39                              |     2 | 49.9Ω ±1% resistors (0603)                                                                       |
-| R46, R47                              |     2 | 100Ω ±1% resistors (0603)                                                                        |
-| R48                                   |     1 | 10kΩ potentiometer                                                                               |
-| R49-R52                               |     4 | 24.9Ω ±0.5% resistors (0402)                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | Dual Schottky diode (SOT23) Central Semiconductor CMPD6263S Vishay BAS70-04 Diodes Inc. BAS70-04 |
+| J1, J2, J7 | 3 | SMAPC mount connectors |
+| J3, J4, J8 | 3 | 2-pin headers |
+| J5, J6 | 2 | Dual-row, 40-pin headers (2 x 20) |
+| JU1-JU6 | 6 | 3-pin headers |
+| L1-L4 | 4 | EMI filters Murata NFM41PC155B1E3 |
+| R1-R8, R13-R16, R21-R32, R37, R40-R45 | 0 | Not installed (0603) |
+| R9-R12 | 4 | 75Ω ±0.5% resistors (0603) |
+| R17-R20 | 4 | 110Ω ±0.5% resistors (0603) |
+| R33-R36 | 0 | Not installed (0402) |
+| R38, R39 | 2 | 49.9Ω ±1% resistors (0603) |
+| R46, R47 | 2 | 100Ω ±1% resistors (0603) |
+| R48 | 1 | 10kΩ potentiometer |
+| R49-R52 | 4 | 24.9Ω ±0.5% resistors (0402) |
 
 ## EV Kit Specific Component List
 
-| EV KIT PART NUMBER   | REFERENCE DESIGNATOR   | DESCRIPTION                                              |
-|----------------------|------------------------|----------------------------------------------------------|
-| MAX12527EVKIT#       | U1                     | Maxim MAX12527ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm) |
-| MAX12528EVKIT        | U1                     | Maxim MAX12528ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm  |
-| MAX12529EVKIT        | U1                     | Maxim MAX12529ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm) |
-| MAX12557EVKIT        | U1                     | Maxim MAX12557ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm) |
-| MAX12558EVKIT        | U1                     | Maxim MAX12558ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm) |
-| MAX12559EVKIT        | U1                     | Maxim MAX12559ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm) |
+| EV KIT PART NUMBER | REFERENCE DESIGNATOR | DESCRIPTION |
+| - | - | - |
+| MAX12527EVKIT# | U1 | Maxim MAX12527ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm) |
+| MAX12528EVKIT | U1 | Maxim MAX12528ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm |
+| MAX12529EVKIT | U1 | Maxim MAX12529ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm) |
+| MAX12557EVKIT | U1 | Maxim MAX12557ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm) |
+| MAX12558EVKIT | U1 | Maxim MAX12558ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm) |
+| MAX12559EVKIT | U1 | Maxim MAX12559ETK (68-pin thin QFN, 10mm x 10mm x 0.8mm) |
 
 │
 
 Evaluate: MAX12527/28/29/57/58/59
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                |
-|---------------|-------|------------------------------------------------------------------------------------------------------------|
-| RA1-RA8       |     8 | 220Ω ±5% resistor arrays Panasonic EXB-2HV-221J                                                            |
-| T1-T4         |     4 | 1:1 RF transformers Mini-Circuits ADT1-1WT                                                                 |
-| T5            |     1 | 1:2 RF transformer Coilcraft TTWB-2-B                                                                      |
-| TP1-TP6       |     6 | Test points                                                                                                |
-| U1            |     1 | See the EV Kit Specific Component List                                                                     |
-| U2, U3        |     2 | Low-voltage 16-bit registers (48-pin TSSOP) Pericom PI74ALVTC16374 or Texas Instruments SN74ALVCH16374DGGR |
-| U4            |     1 | TinyLogic ULP-A buffer (SC70-5) Fairchild NC7SV125P5                                                       |
-| U5            |     1 | TinyLogic ULP-A inverter (SC70-6) Fairchild NC7WV04P6                                                      |
-| None          |     6 | Shunts                                                                                                     |
-| None          |     1 | MAX12527/MAX12528/MAX12529/ MAX12557/MAX12558/MAX12559 PC board                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| RA1-RA8 | 8 | 220Ω ±5% resistor arrays Panasonic EXB-2HV-221J |
+| T1-T4 | 4 | 1:1 RF transformers Mini-Circuits ADT1-1WT |
+| T5 | 1 | 1:2 RF transformer Coilcraft TTWB-2-B |
+| TP1-TP6 | 6 | Test points |
+| U1 | 1 | See the EV Kit Specific Component List |
+| U2, U3 | 2 | Low-voltage 16-bit registers (48-pin TSSOP) Pericom PI74ALVTC16374 or Texas Instruments SN74ALVCH16374DGGR |
+| U4 | 1 | TinyLogic ULP-A buffer (SC70-5) Fairchild NC7SV125P5 |
+| U5 | 1 | TinyLogic ULP-A inverter (SC70-6) Fairchild NC7WV04P6 |
+| None | 6 | Shunts |
+| None | 1 | MAX12527/MAX12528/MAX12529/ MAX12557/MAX12558/MAX12559 PC board |
 
 ## MAX12527/MAX12528/MAX12529/
 
@@ -123,18 +123,18 @@ Evaluate: MAX12527/28/29/57/58/59
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| AVX                   | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Coilcraft             | 847-639-6400 | 847-639-1469 | www.coilcraft.com     |
-| Diodes Inc.           | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fairchild             | 888-522-5372 | -            | www.fairchildsemi.com |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Panasonic             | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Pericom               | 800-435-2336 | 408-435-1100 | www.pericom.com       |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Texas Instruments     | 972-644-5580 | 214-480-7800 | www.ti.com            |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Pericom | 800-435-2336 | 408-435-1100 | www.pericom.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Texas Instruments | 972-644-5580 | 214-480-7800 | www.ti.com |
 
 Note: Indicate that you are using the MAX12527, MAX12528, MAX12529, MAX12557, MAX12558, and MAX12559 when contacting these component suppliers.
 
@@ -223,10 +223,10 @@ The  MAX12527,  MAX12528,  MAX12529,  MAX12557, MAX12558, and MAX12559 each feat
 
 ## Table 1. Power-Down Shunt Settings (JU2)
 
-| SHUNT POSITION   | PD PIN   | DESCRIPTION                   |
-|------------------|----------|-------------------------------|
-| 1-2              | OVDD     | ADC powered down              |
-| 2-3*             | GND      | ADC active (normal operation) |
+| SHUNT POSITION | PD PIN | DESCRIPTION |
+| - | - | - |
+| 1-2 | OVDD | ADC powered down |
+| 2-3* | GND | ADC active (normal operation) |
 
 * Default configuration: JU2 (2-3).
 
@@ -240,10 +240,10 @@ Jumper JU4 controls the ADC clock input. See Table 2 for jumper configuration.
 
 ## Table 2. Clock Selection Shunt Settings (JU4)
 
-| SHUNT POSITION   | DIFFCLK/ SECLK PIN   | DESCRIPTION                                                                                                           |
-|------------------|----------------------|-----------------------------------------------------------------------------------------------------------------------|
-| 1-2*             | OVDD                 | Differential clock mode.                                                                                              |
-| 2-3              | GND                  | Single-ended clock mode. See the Configuring the EV Kit for Single-Ended Clock Operation section for further details. |
+| SHUNT POSITION | DIFFCLK/ SECLK PIN | DESCRIPTION |
+| - | - | - |
+| 1-2* | OVDD | Differential clock mode. |
+| 2-3 | GND | Single-ended clock mode. See the Configuring the EV Kit for Single-Ended Clock Operation section for further details. |
 
 * Default configuration: JU4 (1-2).
 
@@ -266,13 +266,13 @@ The  MAX12527,  MAX12528,  MAX12529,  MAX12557, MAX12558, and MAX12559 each feat
 
 ## Table 3. Clock-Divider Shunt Settings (JU5, JU6)
 
-| SHUNT POSITION   | SHUNT POSITION   | PD PIN   | PD PIN   | DESCRIPTION                   |
-|------------------|------------------|----------|----------|-------------------------------|
-| JU5              | JU6              | DIV2     | DIV4     | DESCRIPTION                   |
-| 2-3*             | 2-3*             | GND      | GND      | Normal clock mode             |
-| 1-2              | 2-3              | OVDD     | GND      | Divide-by-2 clock mode (DIV2) |
-| 2-3              | 1-2              | GND      | OVDD     | Divide-by-4 clock mode (DIV4) |
-| 1-2              | 1-2              | OVDD     | OVDD     | INVALID                       |
+| SHUNT POSITION | SHUNT POSITION | PD PIN | PD PIN | DESCRIPTION |
+| - | - | - | - | - |
+| JU5 | JU6 | DIV2 | DIV4 | DESCRIPTION |
+| 2-3* | 2-3* | GND | GND | Normal clock mode |
+| 1-2 | 2-3 | OVDD | GND | Divide-by-2 clock mode (DIV2) |
+| 2-3 | 1-2 | GND | OVDD | Divide-by-4 clock mode (DIV4) |
+| 1-2 | 1-2 | OVDD | OVDD | INVALID |
 
 * Default configuration: JU5 (2-3), JU6 (2-3).
 
@@ -288,12 +288,12 @@ The EV kits are designed for excellent AC performance across a broad 3MHz to 400
 
 ## Table 4. Component Selection for Optimized AC Performance
 
-| INPUT FREQUENCY RANGE (MHz)   | C7-C10 COMPONENT VALUES (pF)   | R49-R52 COMPONENT VALUES (Ω)   |
-|-------------------------------|--------------------------------|--------------------------------|
-| 3 to 400*                     | 5.6                            | 25                             |
-| < 10                          | 12 to 22                       | 0                              |
-| 10 to 125                     | 12                             | 25 to 50                       |
-| > 125                         | 5.6 to 12                      | 0                              |
+| INPUT FREQUENCY RANGE (MHz) | C7-C10 COMPONENT VALUES (pF) | R49-R52 COMPONENT VALUES (Ω) |
+| - | - | - |
+| 3 to 400* | 5.6 | 25 |
+| < 10 | 12 to 22 | 0 |
+| 10 to 125 | 12 | 25 to 50 |
+| > 125 | 5.6 to 12 | 0 |
 
 * Default EV kit configuration.
 
@@ -325,10 +325,10 @@ To  maximize  isolation  between  the  two  input  channels, the  MAX12527,  MAX
 
 ## Table 5. Shared Reference Shunt Settings (JU1)
 
-| SHUNT POSITION   | SHREF PIN   | DESCRIPTION                                                                |
-|------------------|-------------|----------------------------------------------------------------------------|
-| 1-2              | OVDD        | Shared reference mode. Install 0Ω resistors at locations R35 and R36.      |
-| 2-3*             | GND         | Independent reference mode. Remove any component at locations R35 and R36. |
+| SHUNT POSITION | SHREF PIN | DESCRIPTION |
+| - | - | - |
+| 1-2 | OVDD | Shared reference mode. Install 0Ω resistors at locations R35 and R36. |
+| 2-3* | GND | Independent reference mode. Remove any component at locations R35 and R36. |
 
 ## Alternative Reference Mode
 
@@ -345,14 +345,14 @@ Evaluate: MAX12527/28/29/57/58/59
 
 ## Table 6. Reference Test Point Connections
 
-| TEST POINT   | CONNECTION   | DESCRIPTION                                        |
-|--------------|--------------|----------------------------------------------------|
-| TP1          | COMA         | Common-mode voltage for channel A.                 |
-| TP2          | COMB         | Common-mode voltage for channel B.                 |
-| TP3          | REFPA        | Positive voltage reference terminal for channel A. |
-| TP4          | REFNA        | Negative voltage reference terminal for channel A. |
-| TP5          | REFPB        | Positive voltage reference terminal for channel B. |
-| TP6          | REFNB        | Negative voltage reference terminal for channel B. |
+| TEST POINT | CONNECTION | DESCRIPTION |
+| - | - | - |
+| TP1 | COMA | Common-mode voltage for channel A. |
+| TP2 | COMB | Common-mode voltage for channel B. |
+| TP3 | REFPA | Positive voltage reference terminal for channel A. |
+| TP4 | REFNA | Negative voltage reference terminal for channel A. |
+| TP5 | REFPB | Positive voltage reference terminal for channel B. |
+| TP6 | REFNB | Negative voltage reference terminal for channel B. |
 
 Note: Refer to the respective ADC data sheet for REFP, REFN, and COM voltage ranges.
 
@@ -366,10 +366,10 @@ Set the digital output coding to either two's-complement or Gray code, by config
 
 ## Table 7. Output Format Shunt Settings (JU3)
 
-| SHUNT POSITION   | G/ T Pin   | DESCRIPTION                                                           |
-|------------------|------------|-----------------------------------------------------------------------|
-| 1-2              | OVDD       | Gray code selected. Digital output format is Gray code.               |
-| 2-3*             | GND        | Two's complement selected. Digital output format is two's complement. |
+| SHUNT POSITION | G/ T Pin | DESCRIPTION |
+| - | - | - |
+| 1-2 | OVDD | Gray code selected. Digital output format is Gray code. |
+| 2-3* | GND | Two's complement selected. Digital output format is two's complement. |
 
 │
 
@@ -383,25 +383,25 @@ Two drivers (U2 and U3) buffer the digital outputs of the individual ADCs. These
 
 ## Table 8. Output Bit Locations (MAX12557, MAX12558, MAX12559-14-Bit, Dual ADCs)
 
-| SIGNAL   | CHANNEL   | CHANNEL   | DESCRIPTION       |
-|----------|-----------|-----------|-------------------|
-| SIGNAL   | A         | B         | DESCRIPTION       |
-| D0       | J5-37     | J6-37     | Data Bit 0 (LSB)  |
-| D1       | J5-35     | J6-35     | Data Bit 1        |
-| D2       | J5-33     | J6-33     | Data Bit 2        |
-| D3       | J5-31     | J6-31     | Data Bit 3        |
-| D4       | J5-29     | J6-29     | Data Bit 4        |
-| D5       | J5-27     | J6-27     | Data Bit 5        |
-| D6       | J5-25     | J6-25     | Data Bit 6        |
-| D7       | J5-23     | J6-23     | Data Bit 7        |
-| D8       | J5-21     | J6-21     | Data Bit 8        |
-| D9       | J5-19     | J6-19     | Data Bit 9        |
-| D10      | J5-17     | J6-17     | Data Bit 10       |
-| D11      | J5-15     | J6-15     | Data Bit 11       |
-| D12      | J5-13     | J6-13     | Data Bit 12       |
-| D13      | J5-11     | J6-11     | Data Bit 13 (MSB) |
-| DOR      | J5-9      | J6-9      | Over Range Bit    |
-| CLK      | J5-3      | J6-3      | Clock Bit         |
+| SIGNAL | CHANNEL | CHANNEL | DESCRIPTION |
+| - | - | - | - |
+| SIGNAL | A | B | DESCRIPTION |
+| D0 | J5-37 | J6-37 | Data Bit 0 (LSB) |
+| D1 | J5-35 | J6-35 | Data Bit 1 |
+| D2 | J5-33 | J6-33 | Data Bit 2 |
+| D3 | J5-31 | J6-31 | Data Bit 3 |
+| D4 | J5-29 | J6-29 | Data Bit 4 |
+| D5 | J5-27 | J6-27 | Data Bit 5 |
+| D6 | J5-25 | J6-25 | Data Bit 6 |
+| D7 | J5-23 | J6-23 | Data Bit 7 |
+| D8 | J5-21 | J6-21 | Data Bit 8 |
+| D9 | J5-19 | J6-19 | Data Bit 9 |
+| D10 | J5-17 | J6-17 | Data Bit 10 |
+| D11 | J5-15 | J6-15 | Data Bit 11 |
+| D12 | J5-13 | J6-13 | Data Bit 12 |
+| D13 | J5-11 | J6-11 | Data Bit 13 (MSB) |
+| DOR | J5-9 | J6-9 | Over Range Bit |
+| CLK | J5-3 | J6-3 | Clock Bit |
 
 Note: Pins 1, 2, 5, 6, 39, and 40 of J5 and pins 1, 2, 5, 6, 7, 39, and 40 of J6 are open. All other pins that are not listed in Table 8 are connected to GND.
 
@@ -411,25 +411,25 @@ Note: Silkscreen markings on the EV kit PC board indicate  pin  markings  for  t
 
 ## Table 9. Output Bit Locations (MAX12527, MAX12528, MAX12529-12-Bit, Dual ADCs)
 
-| SIGNAL   | CHANNEL   | CHANNEL   | DESCRIPTION       |
-|----------|-----------|-----------|-------------------|
-| SIGNAL   | A         | B         | DESCRIPTION       |
-| N.C.     | J5-37     | J6-37     | N.C.              |
-| N.C.     | J5-35     | J6-35     | N.C.              |
-| D0       | J5-33     | J6-33     | Data Bit 0 (LSB)  |
-| D1       | J5-31     | J6-31     | Data Bit 1        |
-| D2       | J5-29     | J6-29     | Data Bit 2        |
-| D3       | J5-27     | J6-27     | Data Bit 3        |
-| D4       | J5-25     | J6-25     | Data Bit 4        |
-| D5       | J5-23     | J6-23     | Data Bit 5        |
-| D6       | J5-21     | J6-21     | Data Bit 6        |
-| D7       | J5-19     | J6-19     | Data Bit 7        |
-| D8       | J5-17     | J6-17     | Data Bit 8        |
-| D9       | J5-15     | J6-15     | Data Bit 9        |
-| D10      | J5-13     | J6-13     | Data Bit 10       |
-| D11      | J5-11     | J6-11     | Data Bit 11 (MSB) |
-| DOR      | J5-9      | J6-9      | Over Range Bit    |
-| CLK      | J5-3      | J6-3      | Clock Bit         |
+| SIGNAL | CHANNEL | CHANNEL | DESCRIPTION |
+| - | - | - | - |
+| SIGNAL | A | B | DESCRIPTION |
+| N.C. | J5-37 | J6-37 | N.C. |
+| N.C. | J5-35 | J6-35 | N.C. |
+| D0 | J5-33 | J6-33 | Data Bit 0 (LSB) |
+| D1 | J5-31 | J6-31 | Data Bit 1 |
+| D2 | J5-29 | J6-29 | Data Bit 2 |
+| D3 | J5-27 | J6-27 | Data Bit 3 |
+| D4 | J5-25 | J6-25 | Data Bit 4 |
+| D5 | J5-23 | J6-23 | Data Bit 5 |
+| D6 | J5-21 | J6-21 | Data Bit 6 |
+| D7 | J5-19 | J6-19 | Data Bit 7 |
+| D8 | J5-17 | J6-17 | Data Bit 8 |
+| D9 | J5-15 | J6-15 | Data Bit 9 |
+| D10 | J5-13 | J6-13 | Data Bit 10 |
+| D11 | J5-11 | J6-11 | Data Bit 11 (MSB) |
+| DOR | J5-9 | J6-9 | Over Range Bit |
+| CLK | J5-3 | J6-3 | Clock Bit |
 
 Note: Pins 1, 2, 5, 6, 39, and 40 of J5 and pins 1, 2, 5, 6, 7, 39, and 40 of J6 are open. All other pins that are not listed in Table 9 are connected to GND.
 
@@ -561,11 +561,11 @@ Figure 13. MAX12527/MAX12528/MAX12529/MAX12557/MAX12558/MAX12559 EV Kit PC Board
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                        | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------|-----------------|
-|                 0 | 12/05           | Initial Release                                                                    | -               |
-|                 1 | 1/21            | Updated Ordering Information , Component List , and EV Kit Specific Component List | 1-19            |
-|                 2 | 3/21            | Updated Ordering Information and Component List                                    | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/05 | Initial Release | - |
+| 1 | 1/21 | Updated Ordering Information , Component List , and EV Kit Specific Component List | 1-19 |
+| 2 | 3/21 | Updated Ordering Information and Component List | 1, 2 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

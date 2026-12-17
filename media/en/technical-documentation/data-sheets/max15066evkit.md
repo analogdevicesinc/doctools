@@ -17,37 +17,37 @@ The MAX15066 evaluation kit (EV kit) provides a proven design  to  evaluate  the
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15066EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1            |     1 | 47 F F Q 20%, 25V aluminum electrolytic capacitor (6.3mm x 5.8mm) Panasonic EEEFK1E470P |
-| C2            |     1 | 10 F F Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K                    |
-| C3            |     1 | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K                   |
-| C4            |     1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K                     |
-| C7, C8        |     2 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E103K                 |
-| C9            |     1 | 47 F F Q 10%, 10V X5R ceramic capacitor (1210) Murata GRM32ER61A476K                    |
-| C11           |     0 | Not installed, ceramic capacitor (1210)                                                 |
-| C12, C14      |     0 | Not installed, ceramic capacitors (0603)                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47 F F Q 20%, 25V aluminum electrolytic capacitor (6.3mm x 5.8mm) Panasonic EEEFK1E470P |
+| C2 | 1 | 10 F F Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K |
+| C3 | 1 | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K |
+| C4 | 1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K |
+| C7, C8 | 2 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E103K |
+| C9 | 1 | 47 F F Q 10%, 10V X5R ceramic capacitor (1210) Murata GRM32ER61A476K |
+| C11 | 0 | Not installed, ceramic capacitor (1210) |
+| C12, C14 | 0 | Not installed, ceramic capacitors (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C13           |     1 | 2.7nF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H272K |
-| C15           |     1 | 47pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J   |
-| EN            |     1 | 2-pin header Sullins PEC36SAAN                                      |
-| L1            |     1 | 2.2 F H, 15A inductor TOKO FDA1055-2R2M                             |
-| R2, R6, R8    |     3 | 10k I Q 1% resistors (0603)                                         |
-| R4            |     0 | Not installed, resistor (0603)                                      |
-| R5            |     1 | 20k I Q 1% resistor (0603)                                          |
-| R7            |     1 | 5.11k I Q 1% resistor (0603)                                        |
-| R10           |     1 | 1 I Q 1% resistor (0603)                                            |
-| U1            |     1 | Synchronous 4A buck converter (16 WLP) Maxim MAX15066EWE+           |
-| -             |     1 | Shunt                                                               |
-| -             |     1 | PCB: MAX15066 EVALUATION KIT+                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 2.7nF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H272K |
+| C15 | 1 | 47pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J |
+| EN | 1 | 2-pin header Sullins PEC36SAAN |
+| L1 | 1 | 2.2 F H, 15A inductor TOKO FDA1055-2R2M |
+| R2, R6, R8 | 3 | 10k I Q 1% resistors (0603) |
+| R4 | 0 | Not installed, resistor (0603) |
+| R5 | 1 | 20k I Q 1% resistor (0603) |
+| R7 | 1 | 5.11k I Q 1% resistor (0603) |
+| R10 | 1 | 1 I Q 1% resistor (0603) |
+| U1 | 1 | Synchronous 4A buck converter (16 WLP) Maxim MAX15066EWE+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX15066 EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -55,12 +55,12 @@ The MAX15066 evaluation kit (EV kit) provides a proven design  to  evaluate  the
 
 ## Component suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX15066 when contacting these component suppliers.
 
@@ -125,10 +125,10 @@ PGOOD  is  an  open-drain output that goes high impedance  when  VFB  exceeds  0
 
 ## Table 1. Regulator Enable (EN) Jumper EN Description
 
-| SHUNT POSITION   | DESCRIPTION         |
-|------------------|---------------------|
-| Installed        | Disables the device |
-| Not installed*   | Normal operation    |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed | Disables the device |
+| Not installed* | Normal operation |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -182,8 +182,8 @@ Figure 7. MAX15066 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

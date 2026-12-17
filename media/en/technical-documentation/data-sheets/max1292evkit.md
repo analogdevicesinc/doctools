@@ -9,20 +9,20 @@ The MAX1292 EV kit can also be used to evaluate the MAX1293. Request a free samp
 
 ## Component List
 
-| DESIGNATION                                  |   QTY | DESCRIPTION                                     |
-|----------------------------------------------|-------|-------------------------------------------------|
-| C1, C3, C8-C12                               |     7 | 0.1µF ceramic capacitors                        |
-| C2, C4, C5                                   |     3 | 4.7µF, 10V tantalum capacitors AVX TAJB475M010R |
-| C6, C7                                       |     2 | 0.01µF ceramic capacitors                       |
-| CH0-CH3, COM, CS , CLK, WR , RD , INT , HBEN |    11 | BNC connectors                                  |
-| J1                                           |     1 | 40-pin header                                   |
-| JU1, JU2                                     |     2 | 2-pin jumpers                                   |
-| R1                                           |     1 | 47k Ω , 9-resistor, 10-pin SIP                  |
-| R2, R4-R12                                   |    10 | 51 Ω ±5% resistor                               |
-| U1                                           |     1 | MAX1292BCEG (24-pin QSOP)                       |
-| None                                         |     2 | Shunts                                          |
-| None                                         |     1 | MAX1292 PC board                                |
-| None                                         |     1 | MAX1290/MAX1292 data sheet                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C8-C12 | 7 | 0.1µF ceramic capacitors |
+| C2, C4, C5 | 3 | 4.7µF, 10V tantalum capacitors AVX TAJB475M010R |
+| C6, C7 | 2 | 0.01µF ceramic capacitors |
+| CH0-CH3, COM, CS , CLK, WR , RD , INT , HBEN | 11 | BNC connectors |
+| J1 | 1 | 40-pin header |
+| JU1, JU2 | 2 | 2-pin jumpers |
+| R1 | 1 | 47k Ω , 9-resistor, 10-pin SIP |
+| R2, R4-R12 | 10 | 51 Ω ±5% resistor |
+| U1 | 1 | MAX1292BCEG (24-pin QSOP) |
+| None | 2 | Shunts |
+| None | 1 | MAX1292 PC board |
+| None | 1 | MAX1290/MAX1292 data sheet |
 
 <!-- image -->
 
@@ -40,9 +40,9 @@ The MAX1292 EV kit can also be used to evaluate the MAX1293. Request a free samp
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1292EVKIT | 0°C to +70°C | 24 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1292EVKIT | 0°C to +70°C | 24 QSOP |
 
 ## Quick Start
 
@@ -92,35 +92,35 @@ The MAX1292 evaluation board uses two ground planes to reduce noise. All digital
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | STATE   | FUNCTION                             |
-|----------|---------|--------------------------------------|
-| JU1      | Open    | REFADJ pin open or driven externally |
-| JU1      | Shorted | REFADJ pin shorted to V DD *         |
-| JU2      | Open    | COM pin open or driven externally    |
-| JU2      | Shorted | COM pin shorted to AGND              |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Open | REFADJ pin open or driven externally |
+| JU1 | Shorted | REFADJ pin shorted to V DD * |
+| JU2 | Open | COM pin open or driven externally |
+| JU2 | Shorted | COM pin shorted to AGND |
 
 * The MAX1292's 2.5V reference must be disabled before an external reference voltage is connected. Installing a shunt across JU1 connects the REFADJ pin to VDD and disables the on-board reference.
 
 Table 2. 40-Pin Header (J1) Signals
 
-| PIN NUMBER                                                                | SIGNAL   |
-|---------------------------------------------------------------------------|----------|
-| 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39 | GND      |
-| 2                                                                         | D0/D8    |
-| 4                                                                         | D1/D9    |
-| 6                                                                         | D2/D10   |
-| 8                                                                         | D3/D11   |
-| 10                                                                        | D4       |
-| 12                                                                        | D5       |
-| 14                                                                        | D6       |
-| 16                                                                        | D7       |
-| 18                                                                        | HBEN     |
-| 20                                                                        | INT      |
-| 22                                                                        | RD       |
-| 24                                                                        | WR       |
-| 26                                                                        | CLK      |
-| 28                                                                        | CS       |
-| 30, 32, 34, 36, 38, 40                                                    | N.C.     |
+| PIN NUMBER | SIGNAL |
+| - | - |
+| 1, 3, 5, 7, 9, 11, 13, 15, 17, 19, 21, 23, 25, 27, 29, 31, 33, 35, 37, 39 | GND |
+| 2 | D0/D8 |
+| 4 | D1/D9 |
+| 6 | D2/D10 |
+| 8 | D3/D11 |
+| 10 | D4 |
+| 12 | D5 |
+| 14 | D6 |
+| 16 | D7 |
+| 18 | HBEN |
+| 20 | INT |
+| 22 | RD |
+| 24 | WR |
+| 26 | CLK |
+| 28 | CS |
+| 30, 32, 34, 36, 38, 40 | N.C. |
 
 <!-- image -->
 

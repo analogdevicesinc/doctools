@@ -49,31 +49,31 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 Table 1. Jumper Description
 
-| JUMPER       | SHUNT POSITION   | DESCRIPTION                                                                                                                                       |
-|--------------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1 (I SET ) | 1-2              | Sets the full-scale output current to 50µA.                                                                                                       |
-| JU1 (I SET ) | 1-3              | Reserved                                                                                                                                          |
-| JU1 (I SET ) | 1-4*             | Sets the full-scale output current to 100µA.                                                                                                      |
-| JU2 (CAL)    | 1-2              | Enters calibration mode, sets the output current to 10µA (for I OUT , V OUT , and P OUT ) and full-scale output current set by JU1 (for the REF). |
-| JU2 (CAL)    | 1-3              | Reserved                                                                                                                                          |
-| JU2 (CAL)    | 1-4*             | Sets the device in normal operation mode and the output current full scale is set by JU1.                                                         |
-| JU3 (G0)     | 1-2              | Connects G0 to logic 1 to set the full-scale sensing voltage range (V FS ). See Table 2.                                                          |
-| JU3 (G0)     | 1-3              | Reserved                                                                                                                                          |
-| JU3 (G0)     | 1-4*             | Connects G0 to logic 0 to set the full-scale sensing voltage range (V FS ). See Table 2.                                                          |
-| JU4 (G1)     | 1-2*             | Connect G1 to logic1 to set the full-scale sensing voltage range (V FS ). See Table 2.                                                            |
-| JU4 (G1)     | 2-3              | Reserved                                                                                                                                          |
-| JU4 (G1)     | 1-4              | Connect G1 to logic 0 to set the full-scale sensing voltage range (V FS ). See Table 2.                                                           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 (I SET ) | 1-2 | Sets the full-scale output current to 50µA. |
+| JU1 (I SET ) | 1-3 | Reserved |
+| JU1 (I SET ) | 1-4* | Sets the full-scale output current to 100µA. |
+| JU2 (CAL) | 1-2 | Enters calibration mode, sets the output current to 10µA (for I OUT , V OUT , and P OUT ) and full-scale output current set by JU1 (for the REF). |
+| JU2 (CAL) | 1-3 | Reserved |
+| JU2 (CAL) | 1-4* | Sets the device in normal operation mode and the output current full scale is set by JU1. |
+| JU3 (G0) | 1-2 | Connects G0 to logic 1 to set the full-scale sensing voltage range (V FS ). See Table 2. |
+| JU3 (G0) | 1-3 | Reserved |
+| JU3 (G0) | 1-4* | Connects G0 to logic 0 to set the full-scale sensing voltage range (V FS ). See Table 2. |
+| JU4 (G1) | 1-2* | Connect G1 to logic1 to set the full-scale sensing voltage range (V FS ). See Table 2. |
+| JU4 (G1) | 2-3 | Reserved |
+| JU4 (G1) | 1-4 | Connect G1 to logic 0 to set the full-scale sensing voltage range (V FS ). See Table 2. |
 
 *Default configuration
 
 ## Table 2. Full-Scale VSENSE Range Selection
 
-| G1 (JU4)   | G0 (JU3)   | FS V SENSE                    | R SENSE = 1mΩ                 | R SENSE = 2mΩ                 | R SENSE = 10mΩ                |
-|------------|------------|-------------------------------|-------------------------------|-------------------------------|-------------------------------|
-| 0          | 1          | 5mV                           | 5A                            | 2.5A                          | 0.5A                          |
-| 1*         | 0*         | 10mV*                         | 10A                           | 5A                            | 1A                            |
-| 1          | 1          | 20mV                          | 20A                           | 10A                           | 2A                            |
-| 0          | 0          | Device enters power-down mode | Device enters power-down mode | Device enters power-down mode | Device enters power-down mode |
+| G1 (JU4) | G0 (JU3) | FS V SENSE | R SENSE = 1mΩ | R SENSE = 2mΩ | R SENSE = 10mΩ |
+| - | - | - | - | - | - |
+| 0 | 1 | 5mV | 5A | 2.5A | 0.5A |
+| 1* | 0* | 10mV* | 10A | 5A | 1A |
+| 1 | 1 | 20mV | 20A | 10A | 2A |
+| 0 | 0 | Device enters power-down mode | Device enters power-down mode | Device enters power-down mode | Device enters power-down mode |
 
 *Default configuration
 
@@ -131,8 +131,8 @@ Evaluates: MAX44299
 
 #RoHS-compliant
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44299EVKIT# | EV Kit |
 
 │
@@ -141,9 +141,9 @@ Evaluates: MAX44299
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -155,53 +155,53 @@ Evaluates: MAX44299
 
 <!-- image -->
 
-| TITLE: Bill of Materials                            | TITLE: Bill of Materials                            | TITLE: Bill of Materials                            | TITLE: Bill of Materials                            | TITLE: Bill of Materials                                                  | TITLE: Bill of Materials                            | TITLE: Bill of Materials                            | TITLE: Bill of Materials                                                                                         | TITLE: Bill of Materials                            |
-|-----------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|---------------------------------------------------------------------------|-----------------------------------------------------|-----------------------------------------------------|------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------|
-| DATE: 11/02/2015                                    | DATE: 11/02/2015                                    | DATE: 11/02/2015                                    | DATE: 11/02/2015                                    | DATE: 11/02/2015                                                          | DATE: 11/02/2015                                    | DATE: 11/02/2015                                    | DATE: 11/02/2015                                                                                                 | DATE: 11/02/2015                                    |
-| DESIGN: max44299_evkit_a                            | DESIGN: max44299_evkit_a                            | DESIGN: max44299_evkit_a                            | DESIGN: max44299_evkit_a                            | DESIGN: max44299_evkit_a                                                  | DESIGN: max44299_evkit_a                            | DESIGN: max44299_evkit_a                            | DESIGN: max44299_evkit_a                                                                                         | DESIGN: max44299_evkit_a                            |
-| NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE                       | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE                                                              | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE |
-| ITEM                                                | REF_DES                                             | DNI/DNP                                             | QTY                                                 | MFG PART #                                                                | MANUFACTURER                                        | VALUE                                               | DESCRIPTION                                                                                                      | COMMENTS                                            |
-| 1                                                   | C3-C6                                               | -                                                   | 4                                                   | C0603X7R500103JNP; C0603C103J5                                            | KEMET                                               | 0.01UF                                              | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=+/             |                                                     |
-| 2                                                   | C7                                                  | -                                                   | 1                                                   | CGA5L1C0G2A683J160                                                        | TDK                                                 | 0.068UF                                             | CAPACITOR; SMT (1206); CERAMIC CHIP; 0.068UF; 100V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G AUTO                |                                                     |
-| 3                                                   | C8                                                  | -                                                   | 1                                                   | GCM3195C2A103JA16D                                                        | MURATA                                              | 0.01UF                                              | CAPACITOR; SMT (1206); CERAMIC CHIP; 0.01UF; 100V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G              |                                                     |
-| 4                                                   | C10                                                 | -                                                   | 1                                                   | ECJ-1VB1H104K; GRM188R71H104KA; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA | PANASONIC/MURATA/ TDK                               | 0.1UF                                               | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                      |                                                     |
-| 5                                                   | C11                                                 | -                                                   | 1                                                   | C1608X5R1E475K080AC                                                       | TDK                                                 | 4.7UF                                               | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R        |                                                     |
-| 6                                                   | C13                                                 | -                                                   | 1                                                   | C0603C100K1GAC                                                            | KEMET                                               | 10PF                                                | CAPACITOR; SMT (0603); CERAMIC CHIP; 10PF; 100V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+/             |                                                     |
-| 7                                                   | CF, VIN, IOUT, POUT, VOUT, VREF                     | -                                                   | 6                                                   | 5000                                                                      | KEYSTONE                                            | N/A                                                 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |                                                     |
+| TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials |
+| - | - | - | - | - | - | - | - | - |
+| DATE: 11/02/2015 | DATE: 11/02/2015 | DATE: 11/02/2015 | DATE: 11/02/2015 | DATE: 11/02/2015 | DATE: 11/02/2015 | DATE: 11/02/2015 | DATE: 11/02/2015 | DATE: 11/02/2015 |
+| DESIGN: max44299_evkit_a | DESIGN: max44299_evkit_a | DESIGN: max44299_evkit_a | DESIGN: max44299_evkit_a | DESIGN: max44299_evkit_a | DESIGN: max44299_evkit_a | DESIGN: max44299_evkit_a | DESIGN: max44299_evkit_a | DESIGN: max44299_evkit_a |
+| NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL ; DNP--> DO NOT PROCURE |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| 1 | C3-C6 | - | 4 | C0603X7R500103JNP; C0603C103J5 | KEMET | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=+/ |  |
+| 2 | C7 | - | 1 | CGA5L1C0G2A683J160 | TDK | 0.068UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 0.068UF; 100V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G AUTO |  |
+| 3 | C8 | - | 1 | GCM3195C2A103JA16D | MURATA | 0.01UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 0.01UF; 100V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 4 | C10 | - | 1 | ECJ-1VB1H104K; GRM188R71H104KA; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA | PANASONIC/MURATA/ TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |  |
+| 5 | C11 | - | 1 | C1608X5R1E475K080AC | TDK | 4.7UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 6 | C13 | - | 1 | C0603C100K1GAC | KEMET | 10PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10PF; 100V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+/ |  |
+| 7 | CF, VIN, IOUT, POUT, VOUT, VREF | - | 6 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
 
 <!-- image -->
 
-|   8 | IN+, IN-, LOAD+, LOAD-   | -   |   4 | 108-0740-001                   | EMERSON NETWORK POWER             | 108-0740- 001   | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                |
-|-----|--------------------------|-----|-----|--------------------------------|-----------------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------|
-|   9 | JU1-JU4                  | -   |   4 | PEC04SAAN                      | SULLINS ELECTRONICS CORP.         | PEC04SAAN       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                               |
-|  10 | R1                       | -   |   1 | 1-1879417-3; CPF0603B560KE     | TE CONNECTIVITY                   | 560K            | RESISTOR; 0603; 560K OHM; 0.1%; 25PPM; 0.063W; THIN FILM                                                                |
-|  11 | R2                       | -   |   1 | TNPW060310K0BE; RN731JTTD1002B | VISHAY DALE/KOA SPEER ELECTRONICS | 10K             | RESISTOR; 0603; 10K OHM; 0.1%; 25PPM; 0.1W; THICK FILM                                                                  |
-|  12 | R3-R6                    | -   |   4 | RG1608P-243-B                  | SUSUMU CO LTD.                    | 24K             | RESISTOR; 0603; 24K OHM; 0.1%; 25PPM; 0.1W; THIN FILM                                                                   |
-|  13 | R7-R10                   | -   |   4 | ERJ-3GEYJ472V                  | PANASONIC                         | 4.7K            | RESISTOR; 0603; 4.7K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                 |
-|  14 | R12                      | -   |   1 | RG1608P-4991-B                 | SUSUMU CO LTD.                    | 4.99K           | RESISTOR; 0603; 4.99K OHM; 0.1%; 25PPM; 0.1W; THIN FILM                                                                 |
-|  15 | R13                      | -   |   1 | CRT0603-BY-10R0ELF             | BOURNS                            |                 | 10 RESISTOR; 0603; 10 OHM; 0.1%; 25PPM; 0.063W; THIN FILM                                                               |
-|  16 | R15, R18                 | -   |   2 | CRCW06030000Z0                 | VISHAY DALE                       |                 | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM                                                                   |
-|  17 | RS+, RS-, VDD, VNEG      | -   |   4 | 5010 ?                         | 5010 ?                            | 5010            | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE                                                                       |
-|  18 | SU4-SU7                  | -   |   4 | STC02SYAN                      | SULLINS ELECTRONICS CORP.         | STC02SYAN       | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
-|  19 | TP1-TP4, TP6             | -   |   5 | 5011 ?                         | 5011 ?                            | 5011            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 8 | IN+, IN-, LOAD+, LOAD- | - | 4 | 108-0740-001 | EMERSON NETWORK POWER | 108-0740- 001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| - | - | - | - | - | - | - | - |
+| 9 | JU1-JU4 | - | 4 | PEC04SAAN | SULLINS ELECTRONICS CORP. | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| 10 | R1 | - | 1 | 1-1879417-3; CPF0603B560KE | TE CONNECTIVITY | 560K | RESISTOR; 0603; 560K OHM; 0.1%; 25PPM; 0.063W; THIN FILM |
+| 11 | R2 | - | 1 | TNPW060310K0BE; RN731JTTD1002B | VISHAY DALE/KOA SPEER ELECTRONICS | 10K | RESISTOR; 0603; 10K OHM; 0.1%; 25PPM; 0.1W; THICK FILM |
+| 12 | R3-R6 | - | 4 | RG1608P-243-B | SUSUMU CO LTD. | 24K | RESISTOR; 0603; 24K OHM; 0.1%; 25PPM; 0.1W; THIN FILM |
+| 13 | R7-R10 | - | 4 | ERJ-3GEYJ472V | PANASONIC | 4.7K | RESISTOR; 0603; 4.7K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 14 | R12 | - | 1 | RG1608P-4991-B | SUSUMU CO LTD. | 4.99K | RESISTOR; 0603; 4.99K OHM; 0.1%; 25PPM; 0.1W; THIN FILM |
+| 15 | R13 | - | 1 | CRT0603-BY-10R0ELF | BOURNS |  | 10 RESISTOR; 0603; 10 OHM; 0.1%; 25PPM; 0.063W; THIN FILM |
+| 16 | R15, R18 | - | 2 | CRCW06030000Z0 | VISHAY DALE |  | 0 RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM |
+| 17 | RS+, RS-, VDD, VNEG | - | 4 | 5010 ? | 5010 ? | 5010 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE |
+| 18 | SU4-SU7 | - | 4 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 19 | TP1-TP4, TP6 | - | 5 | 5011 ? | 5011 ? | 5011 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
 
-|   20 | U1       | -   |   1 | MAX44299                                                                  | MAXIM                                 | MAX44299                | EVKIT PART-IC; PACKAGE CODE: WLP162P2+1; DOC NO: 21-1000005                                                     |      |
-|------|----------|-----|-----|---------------------------------------------------------------------------|---------------------------------------|-------------------------|-----------------------------------------------------------------------------------------------------------------|------|
-|   21 | C9       | DNP |   1 | ECJ-1VB1H104K; GRM188R71H104KA; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA | PANASONIC/MURATA/ TDK                 | 0.1UF                   | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                     | OPEN |
-|   22 | C17, C41 | DNP |   2 | GRM32ER72A225KA35; CGA6N3X7R2A225K230                                     | MURATA/TDK                            | 2.2UF                   | CAPACITOR; SMT (1210); CERAMIC CHIP; 2.2UF; 100V; TOL=10%; MODEL=GRM SERIES; TG=- 55 DEGC to +125 DEGC; TC=X7R  | OPEN |
-|   23 | C18, C42 | DNP |   2 | C0805C104J1RAL                                                            | KEMET                                 | 0.1UF                   | CAPACITOR; SMT; 0805; CERAMIC; 0.1uF; 100V; 5%; X7R; -55degC to + 125degC                                       | OPEN |
-|   24 | FB3      | DNP |   1 | BLM18BD252SN1                                                             | MURATA                                | 2500                    | INDUCTOR; SMT (0603); FERRITE-BEAD; 2500; TOL=+/-25%; 0.05A                                                     | OPEN |
-|   25 | R11      | DNP |   1 | TNPW060310K0BE; RN731JTTD1002B                                            | VISHAY DALE/KOA SPEER ELECTRONICS 10K |                         | RESISTOR; 0603; 10K OHM; 0.1%; 25PPM; 0.1W; THICK FILM                                                          | OPEN |
-|   26 | R14      | DNP |   1 | Y14880R00100D9                                                            | VISHAY FOIL RESISTOR                  | 0.001                   | RESISTOR; 3637; 0.001 OHM; 0.5%; 25PPM; 3W; METAL FOIL                                                          | OPEN |
-|   27 | R16      | DNP |   1 | TNPW060320R0BE                                                            | VISHAY DALE                           | 20                      | RESISTOR; 0603; 20 OHM; 0.1%; 25PPM; 0.10W; THICK FILM                                                          | OPEN |
-|   28 | R17      | DNP |   1 | PATT0603E8982BG                                                           | VISHAY DALE                           | 89.8K                   | RESISTOR; 0603; 89.8K OHM; 0.1%; 25PPM; 0.15W; THIN FILM                                                        | OPEN |
-|   29 | SU1-SU3  | DNP |   3 | 801-93-010-10-001000                                                      | MILL-MAX                              | 801-93-010- 10-001000   | IC-SOCKET;SIP; STANDARD SOLDER TAIL; 801 SERIES; 0.024D/0.118L; 0.1IN GRID; STRAIGHT SOCKET; OPEN FRAME; 10PINS | OPEN |
-|   30 | TP5      | DNP |   1 | 5011 ?                                                                    | 5011 ?                                | 5011 DIA=0.125IN; TOTAL | SILVER PLATE FINISH;                                                                                            | OPEN |
+| 20 | U1 | - | 1 | MAX44299 | MAXIM | MAX44299 | EVKIT PART-IC; PACKAGE CODE: WLP162P2+1; DOC NO: 21-1000005 |  |
+| - | - | - | - | - | - | - | - | - |
+| 21 | C9 | DNP | 1 | ECJ-1VB1H104K; GRM188R71H104KA; CGJ3E2X7R1H104K080AA; C1608X7R1H104K080AA | PANASONIC/MURATA/ TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; | OPEN |
+| 22 | C17, C41 | DNP | 2 | GRM32ER72A225KA35; CGA6N3X7R2A225K230 | MURATA/TDK | 2.2UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 2.2UF; 100V; TOL=10%; MODEL=GRM SERIES; TG=- 55 DEGC to +125 DEGC; TC=X7R | OPEN |
+| 23 | C18, C42 | DNP | 2 | C0805C104J1RAL | KEMET | 0.1UF | CAPACITOR; SMT; 0805; CERAMIC; 0.1uF; 100V; 5%; X7R; -55degC to + 125degC | OPEN |
+| 24 | FB3 | DNP | 1 | BLM18BD252SN1 | MURATA | 2500 | INDUCTOR; SMT (0603); FERRITE-BEAD; 2500; TOL=+/-25%; 0.05A | OPEN |
+| 25 | R11 | DNP | 1 | TNPW060310K0BE; RN731JTTD1002B | VISHAY DALE/KOA SPEER ELECTRONICS 10K |  | RESISTOR; 0603; 10K OHM; 0.1%; 25PPM; 0.1W; THICK FILM | OPEN |
+| 26 | R14 | DNP | 1 | Y14880R00100D9 | VISHAY FOIL RESISTOR | 0.001 | RESISTOR; 3637; 0.001 OHM; 0.5%; 25PPM; 3W; METAL FOIL | OPEN |
+| 27 | R16 | DNP | 1 | TNPW060320R0BE | VISHAY DALE | 20 | RESISTOR; 0603; 20 OHM; 0.1%; 25PPM; 0.10W; THICK FILM | OPEN |
+| 28 | R17 | DNP | 1 | PATT0603E8982BG | VISHAY DALE | 89.8K | RESISTOR; 0603; 89.8K OHM; 0.1%; 25PPM; 0.15W; THIN FILM | OPEN |
+| 29 | SU1-SU3 | DNP | 3 | 801-93-010-10-001000 | MILL-MAX | 801-93-010- 10-001000 | IC-SOCKET;SIP; STANDARD SOLDER TAIL; 801 SERIES; 0.024D/0.118L; 0.1IN GRID; STRAIGHT SOCKET; OPEN FRAME; 10PINS | OPEN |
+| 30 | TP5 | DNP | 1 | 5011 ? | 5011 ? | 5011 DIA=0.125IN; TOTAL | SILVER PLATE FINISH; | OPEN |
 
-| 31    | U2   | DNP   |   1 | MAX44285TAUA+ MAXIM   | MAX44285T AUA+             | IC; AMP; DUAL-CHANNEL; HIGH-PRECISION; HIGH- VOLTAGE; CURRENT- SENSE AMPLIFIER; GAIN=20V/V; UMAX8   | OPEN   |
-|-------|------|-------|-----|-----------------------|----------------------------|-----------------------------------------------------------------------------------------------------|--------|
-| 32    | VCC  | DNP   |   1 | 5010 ?                | 5010 TESTPOINT WITH 1.80MM | MULTIPURPOSE                                                                                        | OPEN   |
-| TOTAL |      |       |  67 |                       |                            |                                                                                                     |        |
+| 31 | U2 | DNP | 1 | MAX44285TAUA+ MAXIM | MAX44285T AUA+ | IC; AMP; DUAL-CHANNEL; HIGH-PRECISION; HIGH- VOLTAGE; CURRENT- SENSE AMPLIFIER; GAIN=20V/V; UMAX8 | OPEN |
+| - | - | - | - | - | - | - | - |
+| 32 | VCC | DNP | 1 | 5010 ? | 5010 TESTPOINT WITH 1.80MM | MULTIPURPOSE | OPEN |
+| TOTAL |  |  | 67 |  |  |  |  |
 
 <!-- image -->
 

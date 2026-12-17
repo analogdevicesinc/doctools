@@ -147,20 +147,20 @@ Table  1  details  the  functions  of  the  configurable  jumper headers on the 
 
 Table 1. Jumper Functions and Default Settings
 
-| JUMPER   | SIGNAL   | SETTINGS   | DESCRIPTION               |
-|----------|----------|------------|---------------------------|
-| JP1      | P3_0     | 1-2*       | Connects P3_0 to LED0     |
-| JP1      | P3_0     | Open       | Disconnects LED0          |
-| JP2      | P3_1     | 1-2*       | Connects P3_1 to LED1     |
-| JP2      | P3_1     | Open       | Disconnects LED1          |
-| JP3      | P3_2     | 1-2*       | Connects P3_2 to LED2     |
-| JP3      | P3_2     | Open       | Disconnects LED2          |
-| JP4      | P3_3     | 1-2*       | Connects P3_3 to LED3     |
-| JP4      | P3_3     | Open       | Disconnects LED3          |
-| JP5      | AIN0     | 1-2        | Connects AIN0 to BAT      |
-| JP5      | AIN0     | 2-3        | Connects AIN0 to PMIC_MON |
-| JP6      | AIN1     | 1-2        | Connects AIN1 to VBUS     |
-| JP6      | AIN1     | 2-3        | Connects AIN1 to PMIC_MON |
+| JUMPER | SIGNAL | SETTINGS | DESCRIPTION |
+| - | - | - | - |
+| JP1 | P3_0 | 1-2* | Connects P3_0 to LED0 |
+| JP1 | P3_0 | Open | Disconnects LED0 |
+| JP2 | P3_1 | 1-2* | Connects P3_1 to LED1 |
+| JP2 | P3_1 | Open | Disconnects LED1 |
+| JP3 | P3_2 | 1-2* | Connects P3_2 to LED2 |
+| JP3 | P3_2 | Open | Disconnects LED2 |
+| JP4 | P3_3 | 1-2* | Connects P3_3 to LED3 |
+| JP4 | P3_3 | Open | Disconnects LED3 |
+| JP5 | AIN0 | 1-2 | Connects AIN0 to BAT |
+| JP5 | AIN0 | 2-3 | Connects AIN0 to PMIC_MON |
+| JP6 | AIN1 | 1-2 | Connects AIN1 to VBUS |
+| JP6 | AIN1 | 2-3 | Connects AIN1 to PMIC_MON |
 
 │
 
@@ -170,43 +170,43 @@ Evaluate: MAX32625, MAX32626
 
 ## Table 1. Jumper Functions and Default Settings (continued)
 
-| JUMPER   | SIGNAL                | SETTINGS   | DESCRIPTION                                        |
-|----------|-----------------------|------------|----------------------------------------------------|
-| JP7      | 1V8                   | 1-2*       | Connects FLASH VCC to 1V8 power                    |
-| JP7      | 1V8                   | Open       | Disconnects FLASH VCC                              |
-| JP8      | 3V3                   | 1-2*       | Connects OLED display to 3V3 power                 |
-| JP8      | 3V3                   | Open       | Disconnects OLED display                           |
-| JP9      | 3V3                   | 1-2*       | Connects BTLE to 3V3 power                         |
-| JP9      | 3V3                   | Open       | Disconnects BTLE                                   |
-| JP10     | TXD of USB- SERIAL IC | 1-2*       | Connects TXD of USB-Serial IC to P0_0 (UART0A_RX)  |
-| JP10     | TXD of USB- SERIAL IC | 2-3        | Connects TXD of USB-Serial IC to P2_0 (UART1A_RX)  |
-| JP11     | -                     | -          | Not applicable                                     |
-| JP12     | RXD of USB- SERIAL IC | 1-2*       | Connects RXD of USB-Serial IC to P0_1 (UART0A_TX)  |
-| JP12     | RXD of USB- SERIAL IC | 2-3        | Connects RXD of USB-Serial IC to P2_1 (UART1A_TX)  |
-|          | RTS of USB- SERIAL IC | 1-2*       | Connects RTS of USB-Serial IC to P0_2 (UART0A_CTS) |
-| JP13     | RTS of USB- SERIAL IC | 2-3        | Connects RTS of USB-Serial IC to P2_2 (UART1A_CTS) |
-| JP14     | CTS of USB- SERIAL IC | 1-2*       | Connects CTS of USB-Serial IC to P0_3 (UART0A_RTS) |
-| JP14     | CTS of USB- SERIAL IC | 2-3        | Connects CTS of USB-Serial IC to P2_3 (UART1A_RTS) |
-| JP15     | VDD12                 | 1-2*       | Connects VDD12 to the PMIC B1OUT (1V2)             |
-| JP15     | VDD12                 | Open       | Disconnects the PMIC B2OUT (1V2)                   |
-| JP16     | VDD18                 | 1-2*       | Connects VDD18 to the PMIC B1OUT (1V8)             |
-| JP16     | VDD18                 | Open       | Disconnects the PMIC B1OUT (1V8)                   |
-| JP17     | L1IN of PMIC          | 1-2        | Connects L1IN of the PMIC to BAT (battery)         |
-| JP17     | L1IN of PMIC          | 2-3*       | Connects L1IN of the PMIC to SYS                   |
-| JP18     | VRTC                  | 1-2*       | Connects VRTC to the PMIC L1OUT (1V8)              |
-| JP18     | VRTC                  | Open       | Disconnects the PMIC L1OUT (1V8)                   |
-| JP19     | VDDB                  | 1-2*       | Connects VDDB to the PMIC L2OUT (3V2)              |
-| JP19     | VDDB                  | Open       | Disconnects the PMIC L2OUT (3V2)                   |
-| JP20     | IN of the 3V3 LDO     | 1-2*       | Connects IN of the 3V3 on-board LDO to VBUS        |
-| JP20     | IN of the 3V3 LDO     | 2-3        | Connects IN of the 3V3 on-board LDO to SYS         |
-| JP21     | P3_4                  | 1-2        | Connects P3_4 to 1V8 10kΩ pullup                   |
-| JP21     | P3_4                  | 2-3        | Connects P3_4 to 3V3 10kΩ pullup                   |
-| JP22     | P3_5                  | 1-2        | Connects P3_5 to 1V8 10kΩ pullup                   |
-| JP22     | P3_5                  | 2-3        | Connects P3_5 to 3V3 10kΩ pullup                   |
-| JP23     | P1_6                  | 1-2        | Connects P1_6 to 1V8 10kΩ pullup                   |
-| JP23     | P1_6                  | 2-3        | Connects P1_6 to 3V3 10kΩ pullup                   |
-| JP24     | P1_7                  | 1-2        | Connects P1_7 to 1V8 10kΩ pullup                   |
-| JP24     | P1_7                  | 2-3        | Connects P1_7 to 3V3 10kΩ pullup                   |
+| JUMPER | SIGNAL | SETTINGS | DESCRIPTION |
+| - | - | - | - |
+| JP7 | 1V8 | 1-2* | Connects FLASH VCC to 1V8 power |
+| JP7 | 1V8 | Open | Disconnects FLASH VCC |
+| JP8 | 3V3 | 1-2* | Connects OLED display to 3V3 power |
+| JP8 | 3V3 | Open | Disconnects OLED display |
+| JP9 | 3V3 | 1-2* | Connects BTLE to 3V3 power |
+| JP9 | 3V3 | Open | Disconnects BTLE |
+| JP10 | TXD of USB- SERIAL IC | 1-2* | Connects TXD of USB-Serial IC to P0_0 (UART0A_RX) |
+| JP10 | TXD of USB- SERIAL IC | 2-3 | Connects TXD of USB-Serial IC to P2_0 (UART1A_RX) |
+| JP11 | - | - | Not applicable |
+| JP12 | RXD of USB- SERIAL IC | 1-2* | Connects RXD of USB-Serial IC to P0_1 (UART0A_TX) |
+| JP12 | RXD of USB- SERIAL IC | 2-3 | Connects RXD of USB-Serial IC to P2_1 (UART1A_TX) |
+|  | RTS of USB- SERIAL IC | 1-2* | Connects RTS of USB-Serial IC to P0_2 (UART0A_CTS) |
+| JP13 | RTS of USB- SERIAL IC | 2-3 | Connects RTS of USB-Serial IC to P2_2 (UART1A_CTS) |
+| JP14 | CTS of USB- SERIAL IC | 1-2* | Connects CTS of USB-Serial IC to P0_3 (UART0A_RTS) |
+| JP14 | CTS of USB- SERIAL IC | 2-3 | Connects CTS of USB-Serial IC to P2_3 (UART1A_RTS) |
+| JP15 | VDD12 | 1-2* | Connects VDD12 to the PMIC B1OUT (1V2) |
+| JP15 | VDD12 | Open | Disconnects the PMIC B2OUT (1V2) |
+| JP16 | VDD18 | 1-2* | Connects VDD18 to the PMIC B1OUT (1V8) |
+| JP16 | VDD18 | Open | Disconnects the PMIC B1OUT (1V8) |
+| JP17 | L1IN of PMIC | 1-2 | Connects L1IN of the PMIC to BAT (battery) |
+| JP17 | L1IN of PMIC | 2-3* | Connects L1IN of the PMIC to SYS |
+| JP18 | VRTC | 1-2* | Connects VRTC to the PMIC L1OUT (1V8) |
+| JP18 | VRTC | Open | Disconnects the PMIC L1OUT (1V8) |
+| JP19 | VDDB | 1-2* | Connects VDDB to the PMIC L2OUT (3V2) |
+| JP19 | VDDB | Open | Disconnects the PMIC L2OUT (3V2) |
+| JP20 | IN of the 3V3 LDO | 1-2* | Connects IN of the 3V3 on-board LDO to VBUS |
+| JP20 | IN of the 3V3 LDO | 2-3 | Connects IN of the 3V3 on-board LDO to SYS |
+| JP21 | P3_4 | 1-2 | Connects P3_4 to 1V8 10kΩ pullup |
+| JP21 | P3_4 | 2-3 | Connects P3_4 to 3V3 10kΩ pullup |
+| JP22 | P3_5 | 1-2 | Connects P3_5 to 1V8 10kΩ pullup |
+| JP22 | P3_5 | 2-3 | Connects P3_5 to 3V3 10kΩ pullup |
+| JP23 | P1_6 | 1-2 | Connects P1_6 to 1V8 10kΩ pullup |
+| JP23 | P1_6 | 2-3 | Connects P1_6 to 3V3 10kΩ pullup |
+| JP24 | P1_7 | 1-2 | Connects P1_7 to 1V8 10kΩ pullup |
+| JP24 | P1_7 | 2-3 | Connects P1_7 to 3V3 10kΩ pullup |
 
 ## MAX32625/MAX32626 Evaluation Kits
 
@@ -214,20 +214,20 @@ Evaluate: MAX32625, MAX32626
 
 ## Table 1. Jumper Functions and Default Settings (continued)
 
-| JUMPER   | SIGNAL            | SETTINGS   | DESCRIPTION                                 |
-|----------|-------------------|------------|---------------------------------------------|
-| JP25     | 1V8               | 1-2*       | Connects 1V8 to PMIC B2OUT (1V8)            |
-| JP25     | 1V8               | 2-3        | Connects 1V8 to 1V8 on-board LDO            |
-| JP26     | IN of the 1V8 LDO | 1-2*       | Connects IN of the 1V8 on-board LDO to VBUS |
-| JP26     | IN of the 1V8 LDO | 2-3        | Connects IN of the 1V8 on-board LDO to SYS  |
-| JP27     | VDDIO             | 1-2*       | Connects VDDIO to 1V8                       |
-| JP27     | VDDIO             | 2-3        | Connects VDDIO to 3V3                       |
-| JP28     | VDDIOH            | 1-2*       | Connects VDDIOH to 3V3                      |
-| JP28     | VDDIOH            | 2-3        | Connects VDDIOH to VDDIO                    |
-| JP29     | USB_VBUS          | 1-2*       | Connects USB_VBUS to USB-UARTS (CN1)        |
-| JP29     | USB_VBUS          | 2-3        | Connects USB_VBUS to USB (CN2)              |
-| JP30     | 3V3               | 1-2        | Connects 3V3 to PMIC L3OUT (3V0)            |
-| JP30     | 3V3               | 2-3*       | Connects 3V3 to 3V3 on-board LDO            |
+| JUMPER | SIGNAL | SETTINGS | DESCRIPTION |
+| - | - | - | - |
+| JP25 | 1V8 | 1-2* | Connects 1V8 to PMIC B2OUT (1V8) |
+| JP25 | 1V8 | 2-3 | Connects 1V8 to 1V8 on-board LDO |
+| JP26 | IN of the 1V8 LDO | 1-2* | Connects IN of the 1V8 on-board LDO to VBUS |
+| JP26 | IN of the 1V8 LDO | 2-3 | Connects IN of the 1V8 on-board LDO to SYS |
+| JP27 | VDDIO | 1-2* | Connects VDDIO to 1V8 |
+| JP27 | VDDIO | 2-3 | Connects VDDIO to 3V3 |
+| JP28 | VDDIOH | 1-2* | Connects VDDIOH to 3V3 |
+| JP28 | VDDIOH | 2-3 | Connects VDDIOH to VDDIO |
+| JP29 | USB_VBUS | 1-2* | Connects USB_VBUS to USB-UARTS (CN1) |
+| JP29 | USB_VBUS | 2-3 | Connects USB_VBUS to USB (CN2) |
+| JP30 | 3V3 | 1-2 | Connects 3V3 to PMIC L3OUT (3V0) |
+| JP30 | 3V3 | 2-3* | Connects 3V3 to 3V3 on-board LDO |
 
 │
 
@@ -266,8 +266,8 @@ http://support.maximintegrated.com/micro .
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX32625-EVKIT# | EV Kit |
 | MAX32626-EVKIT# | EV Kit |
 
@@ -281,80 +281,80 @@ ARM and Cortex are registered trademarks of ARM Limited (or its subsidiaries) in
 
 ## MAX32625/MAX32626 EV Kit Bill of Materials
 
-| QTY PART                                                                                       | VALUE                      | BOM_DESCRIPTION                                                   | MANUFACTURER_PN                  | MANUFACTURER                     |
-|------------------------------------------------------------------------------------------------|----------------------------|-------------------------------------------------------------------|----------------------------------|----------------------------------|
-| 1 ANT1                                                                                         | 2450AT42B100E              | ANTENNA CHIP 2.4GHZ                                               | 2450AT42B100E                    | Johanson Technology Inc          |
-| 8 BMP1,BMP2,BMP3,BMP4,BMP5,BMP6,BMP7,BMP8                                                      | RB Bump                    | BUMPER RECESSED #4 SCREW BLACK                                    | 720                              | Keystone Electronics             |
-| 4 C1,C3,C5,C6                                                                                  | DNI                        | DNI                                                               |                                  |                                  |
-| 16 C2,C4,C7,C8,C9,C10,C21,C29,C46,C47,C48,C52,C53,C54,C56,C59                                  | 1uF                        | CAP CER 1UF 6.3V 10% X5R 0402                                     | C1005X5R0J105K050BB              | TDK Corporation                  |
-| 1 C11                                                                                          | DNI                        | CAP CER 30pF 50V 5% NP0 0603                                      | C0603C300J5GACTU                 | Kemet                            |
-| 2 C12,C33                                                                                      | 4.7nF                      | CAP CER 4700PF 25V 10% X7R 0402                                   | GRM155R71E472KA01D               | Murata                           |
-| 12 C13,C14,C17,C20,C24,C27,C28,C34,C39,C58,C60,C61                                             | 100nF                      | CAP CER 0.1UF 10V 10% X5R 0402                                    | GRM155R61A104KA01D               | Murata                           |
-| 1 C15                                                                                          | DNI                        | CAP CER 4700PF 25V 10% X7R 0402                                   | GRM155R71E472KA01D               | Murata                           |
-| 2 C16,C31                                                                                      | 1uF                        | CAP CER 1uF 16V 10% X7R 0603                                      | GCM188R71C105KA64D               | Murata                           |
-| 2 C18,C57                                                                                      | 10uF                       | CAP CER 10UF 6.3V 20% X5R 0603                                    | CL10A106MQ8NNNC                  | Samsung                          |
-| 2 C19,C55                                                                                      | 22uF                       | CAP CER 22uF 6.3V 20% X5R 1206                                    | C3216X5R0J226M/0.85              | TDK Corporation                  |
-| 2 C22,C23                                                                                      | 15pF                       | CAP CER 15PF 50V 5% NP0 0402                                      | GRM1555C1H150JA01D               | Murata                           |
-| 1 C25                                                                                          | 47uF                       | CAP CER 47uF 6.3V 20% X5R 1206                                    | C3216X5R0J476M                   | TDK Corporation                  |
-| 1 C26                                                                                          | DNI                        | DNI                                                               |                                  |                                  |
-| 2 C30,C32                                                                                      | 100pF                      | CAP CER 100PF 50V 5% NP0 0402                                     | C1005C0G1H101J050BA              | TDK Corporation                  |
-| 2 C35,C44                                                                                      | 10nF                       | CAP CER 10nF 25V 10% X7R 0603                                     | GRM188R71E103KA01D               | Murata                           |
-| 2 C36,C37                                                                                      | 47pF                       | CAP CER 47PF 50V 1% NP0 0402                                      | C1005C0G1H470F050BA              | TDK Corporation                  |
-| 1 C38                                                                                          | 4.7uF                      | CAP CER 4.7uF 10V 10% X5R 0603                                    | C0603C475K8PACTU                 | Kemet                            |
-| 3 C40,C42,C45                                                                                  | 100nF                      | CAP CER 0.1UF 25V 10% X8R 0603                                    | C1608X8R1E104K080AA              | TDK Corporation                  |
-| 1 C41                                                                                          | 100nF                      | CAP CER 0.1uF 16V 10% X7R 0603                                    | C0603C104K4RACTU                 | Kemet                            |
-| 1 C43 3 C49,C50,C51                                                                            | 1uF                        | CAP CER 1UF 35V 10% X5R 0603                                      | GMK107BJ105KA-T AMK107BJ226MA-T  | Taiyo Yuden Taiyo Yuden          |
-| 2 CN1,CN2                                                                                      | 22uF                       | CAP CER 22UF 4V 20% X5R 0603                                      | 105017-0001                      | Molex                            |
-|                                                                                                | MICRO USB R/A              | CONN RCPT MICRO USB R/A SMD                                       |                                  |                                  |
-| 2 D1,D3                                                                                        | RED                        | LED 660NM RED WTR CLR 1206 SMD                                    | SML-LX1206SRC-TR SML-LX1206GC-TR | Lumex Opto                       |
-| 4 D2,D4,D7,D8                                                                                  | GRN                        | LED 565NM WTR CLR GREEN 1206 SMD LED 469NM BLUE DIFF 1206 SMD     | HSMR-C150                        | Lumex Opto Avago Technologies US |
-| 1 D5                                                                                           | BLUE                       |                                                                   |                                  | Inc.                             |
-| 1 D6                                                                                           | DNI                        | LED 660NM RED WTR CLR 1206 SMD DIODE SCHOTTKY 30V 2A POWERDI123   | SML-LX1206SRC-TR DFLS230L-7      | Lumex Opto Diodes Inc            |
-| 2 D9,D10                                                                                       | DFLS230L-7                 | DNI MTG 125DRL 300PAD                                             |                                  |                                  |
-| 8 H1,H2,H3,H4,H5,H6,H7,H8 1 HDR1                                                               | DNI                        |                                                                   | PEC20SAAN                        | Sullins                          |
-| 1 J1                                                                                           | 20P 1x20 20P 10x2          | CONN HEADER .100 SINGL STR 20POS CONN HEADER LOPRO STR 20POS GOLD | 5103308-5                        | TE Connectivity                  |
-| 1 J2                                                                                           | DNI                        | CONN HEADER PH TOP 2POS2MM                                        | B2B-PH-K-S(LF)(SN)               | JST Sales America Inc            |
-| 1 J3                                                                                           | 10P CORTEX DEBUG           | CONN HEADER 10POS DUAL .05" SMD CONN HEADER .100 DUAL STR 18POS   | FTSH-105-01-F-DV-K PEC09DAAN     | Samtec Sullins                   |
-| 2 JH1,JH2                                                                                      | 18P 2x9                    |                                                                   | PEC09SAAN                        | Sullins                          |
-| 1 JH3                                                                                          | 9P 1x9                     | CONN HEADER .100 SINGL STR 9POS                                   |                                  | Sullins                          |
-| 1 JH4                                                                                          | DNI                        | CONN HEADER .100 SINGL STR 4POS                                   | PEC04SAAN PEC04DAAN              | Sullins                          |
-| 1 JH5 1 JH6                                                                                    | 8P 2x4 DNI                 | CONN HEADER .100 DUAL STR 8POS CONN HEADER .100 SINGL STR 6POS    | PEC06SAAN                        | Sullins                          |
-|                                                                                                |                            |                                                                   | PEC02SAAN                        | Sullins                          |
-| 11 JP1,JP2,JP3,JP4,JP7,JP8,JP9,JP15,JP16,JP18,JP19 18                                          | JUMPER                     | CONN HEADER .100 SINGL STR 2POS                                   |                                  |                                  |
-| JP5,JP6,JP10,JP12,JP13,JP14,JP17,JP20,JP21,JP22,JP23,JP24,JP25,JP26,JP27,JP28,JP29,JP30 1 JP11 | 3P 3x1 DNI                 | CONN HEADER .100 SINGL STR 3POS CONN HEADER .100 SINGL STR 3POS   | PEC03SAAN PEC03SAAN              | Sullins Sullins                  |
-| 1 L1                                                                                           |                            | INDUCTOR MULTILAYER 3.3NH 0402                                    |                                  | TDK                              |
-| 1 L2                                                                                           | 3.3nH 1.5nH                | INDUCTOR MULTILAYER 1.5NH 0402                                    | MLK1005S3N3ST000                 | Corporation TDK Corporation      |
-| 2 L3,L4                                                                                        |                            | FERRITE CHIP SIGNAL 2000OHM SMD                                   | MLK1005S1N5ST000 HZ1206C202R-10  | Laird-Signal Integrity           |
-| 2 L5,L6                                                                                        | HZ1206C202R-10 2.2uH       | INDUCTOR POWER 2.2UH 1.05A SMD                                    | VLS201610ET-2R2M                 | Products TDK Corporation         |
-| 1 L7                                                                                           |                            | FERRITE CHIP 220OHM 0805                                          | BLM21PG221SN1D                   | Murata Electronics               |
-| 8 MS1,MS2,MS3,MS4,MS5,MS6,MS7,MS8                                                              | BLM21PG221SN1D Screw Steel | MACHINE SCREW PAN PHILLIPS 4-40                                   | PMSSS 440 0025 PH                | B&F Fastener Supply              |
-| 8 MST1,MST2,MST3,MST4,MST5,MST6,MST7,MST8 1 PCB1                                               | STANDOFF                   | HEX STANDOFF 4-40 ALUMINUM 5/8"                                   | 1808                             | Keystone Electronics             |
-|                                                                                                | PCB                        |                                                                   |                                  |                                  |
-| 1 PROTO1                                                                                       | DNI                        | Proto Type Area 11x13 (0.1" LS)                                   |                                  |                                  |
-|                                                                                                |                            | MOSFET P-CH 8V MICROFOOT                                          | SI8439DB-T1-E1 MMBT2222ALT1G     | Vishay Siliconix ON Semi         |
-| 1 Q1 1 Q2 3 R1,R2,R3                                                                           | DNI MMBT2222ALT1G 100      | TRANS GP SS NPN 40V SOT23 RES 100OHM 1/10W 1% 0603 SMD            | ERJ-3EKF1000V                    | Panasonic                        |
-| 3 R4,R6,R37                                                                                    | 470                        | RES 470OHM 1/10W 1% 0603 SMD                                      | ERJ-3EKF4700V                    | Panasonic                        |
-| 4                                                                                              | 332                        | RES 332OHM 1/10W 1% 0603 SMD                                      | ERJ-3EKF3320V                    | Panasonic                        |
-| R5,R7,R38,R40 10                                                                               | 0                          | RES 0.0OHM 1/10W JUMP 0603 SMD                                    | ERJ-3GEY0R00V                    | Panasonic                        |
-| R8,R10,R13,R15,R22,R51,R53,R55,R58,R60 4 R9,R11,R14,R16                                        | DNI                        | DNI                                                               |                                  |                                  |
-| 1 R12                                                                                          | DNI                        | RES 62OHM 1/10W 1% 0402 SMD                                       | ERJ-2RKF62R0X                    | Panasonic                        |
-| 4 R17,R19,R21,R50                                                                              | 215K                       | RES 215K OHM 1/10W 1% 0603 SMD                                    | ERJ-3EKF2153V                    | Panasonic                        |
-| 6                                                                                              | DNI                        | RES 0.0OHM 1/10W JUMP 0603 SMD                                    | ERJ-3GEY0R00V                    | Panasonic                        |
-| R18,R52,R54,R56,R57,R59 1 R20                                                                  | 27K                        | RES 27K OHM 1/10W 1% 0402 SMD                                     | ERJ-2RKF2702X                    | Panasonic                        |
-| 4 R23,R26,R27,R28 2 R24,R25                                                                    | 10K                        | RES 10K OHM 1/10W 1% 0603 SMD RES 27OHM 1/10W 1% 0603 SMD         | ERJ-3EKF1002V                    | Panasonic                        |
-|                                                                                                | 27                         |                                                                   | ERJ-3EKF27R0V                    | Panasonic                        |
-| 1 R29                                                                                          | 511K                       | RES 511K OHM 1/10W 1% 0603 SMD                                    | ERJ-3EKF5113V                    | Panasonic                        |
-| 1 R30                                                                                          | 100K                       | RES 100K OHM 1/10W 1% 0603 SMD                                    | ERJ-3EKF1003V                    | Panasonic                        |
-| 2 R31,R45                                                                                      | 2.7K                       | RES 2.7K OHM 1/10W 1% 0603 SMD                                    | ERJ-3EKF2701V                    | Panasonic                        |
-| 10                                                                                             | 10K                        | RES 10K OHM 1/10W 1% 0402 SMD                                     | ERJ-2RKF1002X                    | Panasonic                        |
-| R32,R34,R35,R39,R41,R46,R47,R48,R49,R73 1 R33                                                  | 100K                       | THERMISTOR 100K OHM NTC 0402                                      | NCP15WF104F03RC                  | Murata Electronics               |
-| 1 R36                                                                                          | DNI                        | SMD RES 4.7K OHM 1/10W 1% 0402 SMD                                | ERJ-2RKF4701X                    | Panasonic                        |
-|                                                                                                |                            | RES 0.0OHM 1/20W JUMP 0201 SMD                                    |                                  |                                  |
-| 2 R42,R43                                                                                      | 0                          |                                                                   | ERJ-1GN0R00C                     | Panasonic                        |
-| 7 R44,R67,R68,R69,R70,R71,R74                                                                  | 0                          | RES 0.0OHM 1/10W JUMP 0402 SMD                                    | ERJ-2GE0R00X                     | Panasonic                        |
-| 7 R61,R62,R63,R64,R65,R66,R75                                                                  | DNI                        | RES 0.0OHM 1/10W JUMP 0402 SMD                                    | ERJ-2GE0R00X                     | Panasonic                        |
-|                                                                                                | 1M                         | RES SMD 1M OHM 5% 1/8W 0805                                       | ERJ-6GEYJ105V                    | Panasonic                        |
-| 1 R76                                                                                          |                            |                                                                   |                                  |                                  |
+| QTY PART | VALUE | BOM_DESCRIPTION | MANUFACTURER_PN | MANUFACTURER |
+| - | - | - | - | - |
+| 1 ANT1 | 2450AT42B100E | ANTENNA CHIP 2.4GHZ | 2450AT42B100E | Johanson Technology Inc |
+| 8 BMP1,BMP2,BMP3,BMP4,BMP5,BMP6,BMP7,BMP8 | RB Bump | BUMPER RECESSED #4 SCREW BLACK | 720 | Keystone Electronics |
+| 4 C1,C3,C5,C6 | DNI | DNI |  |  |
+| 16 C2,C4,C7,C8,C9,C10,C21,C29,C46,C47,C48,C52,C53,C54,C56,C59 | 1uF | CAP CER 1UF 6.3V 10% X5R 0402 | C1005X5R0J105K050BB | TDK Corporation |
+| 1 C11 | DNI | CAP CER 30pF 50V 5% NP0 0603 | C0603C300J5GACTU | Kemet |
+| 2 C12,C33 | 4.7nF | CAP CER 4700PF 25V 10% X7R 0402 | GRM155R71E472KA01D | Murata |
+| 12 C13,C14,C17,C20,C24,C27,C28,C34,C39,C58,C60,C61 | 100nF | CAP CER 0.1UF 10V 10% X5R 0402 | GRM155R61A104KA01D | Murata |
+| 1 C15 | DNI | CAP CER 4700PF 25V 10% X7R 0402 | GRM155R71E472KA01D | Murata |
+| 2 C16,C31 | 1uF | CAP CER 1uF 16V 10% X7R 0603 | GCM188R71C105KA64D | Murata |
+| 2 C18,C57 | 10uF | CAP CER 10UF 6.3V 20% X5R 0603 | CL10A106MQ8NNNC | Samsung |
+| 2 C19,C55 | 22uF | CAP CER 22uF 6.3V 20% X5R 1206 | C3216X5R0J226M/0.85 | TDK Corporation |
+| 2 C22,C23 | 15pF | CAP CER 15PF 50V 5% NP0 0402 | GRM1555C1H150JA01D | Murata |
+| 1 C25 | 47uF | CAP CER 47uF 6.3V 20% X5R 1206 | C3216X5R0J476M | TDK Corporation |
+| 1 C26 | DNI | DNI |  |  |
+| 2 C30,C32 | 100pF | CAP CER 100PF 50V 5% NP0 0402 | C1005C0G1H101J050BA | TDK Corporation |
+| 2 C35,C44 | 10nF | CAP CER 10nF 25V 10% X7R 0603 | GRM188R71E103KA01D | Murata |
+| 2 C36,C37 | 47pF | CAP CER 47PF 50V 1% NP0 0402 | C1005C0G1H470F050BA | TDK Corporation |
+| 1 C38 | 4.7uF | CAP CER 4.7uF 10V 10% X5R 0603 | C0603C475K8PACTU | Kemet |
+| 3 C40,C42,C45 | 100nF | CAP CER 0.1UF 25V 10% X8R 0603 | C1608X8R1E104K080AA | TDK Corporation |
+| 1 C41 | 100nF | CAP CER 0.1uF 16V 10% X7R 0603 | C0603C104K4RACTU | Kemet |
+| 1 C43 3 C49,C50,C51 | 1uF | CAP CER 1UF 35V 10% X5R 0603 | GMK107BJ105KA-T AMK107BJ226MA-T | Taiyo Yuden Taiyo Yuden |
+| 2 CN1,CN2 | 22uF | CAP CER 22UF 4V 20% X5R 0603 | 105017-0001 | Molex |
+|  | MICRO USB R/A | CONN RCPT MICRO USB R/A SMD |  |  |
+| 2 D1,D3 | RED | LED 660NM RED WTR CLR 1206 SMD | SML-LX1206SRC-TR SML-LX1206GC-TR | Lumex Opto |
+| 4 D2,D4,D7,D8 | GRN | LED 565NM WTR CLR GREEN 1206 SMD LED 469NM BLUE DIFF 1206 SMD | HSMR-C150 | Lumex Opto Avago Technologies US |
+| 1 D5 | BLUE |  |  | Inc. |
+| 1 D6 | DNI | LED 660NM RED WTR CLR 1206 SMD DIODE SCHOTTKY 30V 2A POWERDI123 | SML-LX1206SRC-TR DFLS230L-7 | Lumex Opto Diodes Inc |
+| 2 D9,D10 | DFLS230L-7 | DNI MTG 125DRL 300PAD |  |  |
+| 8 H1,H2,H3,H4,H5,H6,H7,H8 1 HDR1 | DNI |  | PEC20SAAN | Sullins |
+| 1 J1 | 20P 1x20 20P 10x2 | CONN HEADER .100 SINGL STR 20POS CONN HEADER LOPRO STR 20POS GOLD | 5103308-5 | TE Connectivity |
+| 1 J2 | DNI | CONN HEADER PH TOP 2POS2MM | B2B-PH-K-S(LF)(SN) | JST Sales America Inc |
+| 1 J3 | 10P CORTEX DEBUG | CONN HEADER 10POS DUAL .05" SMD CONN HEADER .100 DUAL STR 18POS | FTSH-105-01-F-DV-K PEC09DAAN | Samtec Sullins |
+| 2 JH1,JH2 | 18P 2x9 |  | PEC09SAAN | Sullins |
+| 1 JH3 | 9P 1x9 | CONN HEADER .100 SINGL STR 9POS |  | Sullins |
+| 1 JH4 | DNI | CONN HEADER .100 SINGL STR 4POS | PEC04SAAN PEC04DAAN | Sullins |
+| 1 JH5 1 JH6 | 8P 2x4 DNI | CONN HEADER .100 DUAL STR 8POS CONN HEADER .100 SINGL STR 6POS | PEC06SAAN | Sullins |
+|  |  |  | PEC02SAAN | Sullins |
+| 11 JP1,JP2,JP3,JP4,JP7,JP8,JP9,JP15,JP16,JP18,JP19 18 | JUMPER | CONN HEADER .100 SINGL STR 2POS |  |  |
+| JP5,JP6,JP10,JP12,JP13,JP14,JP17,JP20,JP21,JP22,JP23,JP24,JP25,JP26,JP27,JP28,JP29,JP30 1 JP11 | 3P 3x1 DNI | CONN HEADER .100 SINGL STR 3POS CONN HEADER .100 SINGL STR 3POS | PEC03SAAN PEC03SAAN | Sullins Sullins |
+| 1 L1 |  | INDUCTOR MULTILAYER 3.3NH 0402 |  | TDK |
+| 1 L2 | 3.3nH 1.5nH | INDUCTOR MULTILAYER 1.5NH 0402 | MLK1005S3N3ST000 | Corporation TDK Corporation |
+| 2 L3,L4 |  | FERRITE CHIP SIGNAL 2000OHM SMD | MLK1005S1N5ST000 HZ1206C202R-10 | Laird-Signal Integrity |
+| 2 L5,L6 | HZ1206C202R-10 2.2uH | INDUCTOR POWER 2.2UH 1.05A SMD | VLS201610ET-2R2M | Products TDK Corporation |
+| 1 L7 |  | FERRITE CHIP 220OHM 0805 | BLM21PG221SN1D | Murata Electronics |
+| 8 MS1,MS2,MS3,MS4,MS5,MS6,MS7,MS8 | BLM21PG221SN1D Screw Steel | MACHINE SCREW PAN PHILLIPS 4-40 | PMSSS 440 0025 PH | B&F Fastener Supply |
+| 8 MST1,MST2,MST3,MST4,MST5,MST6,MST7,MST8 1 PCB1 | STANDOFF | HEX STANDOFF 4-40 ALUMINUM 5/8" | 1808 | Keystone Electronics |
+|  | PCB |  |  |  |
+| 1 PROTO1 | DNI | Proto Type Area 11x13 (0.1" LS) |  |  |
+|  |  | MOSFET P-CH 8V MICROFOOT | SI8439DB-T1-E1 MMBT2222ALT1G | Vishay Siliconix ON Semi |
+| 1 Q1 1 Q2 3 R1,R2,R3 | DNI MMBT2222ALT1G 100 | TRANS GP SS NPN 40V SOT23 RES 100OHM 1/10W 1% 0603 SMD | ERJ-3EKF1000V | Panasonic |
+| 3 R4,R6,R37 | 470 | RES 470OHM 1/10W 1% 0603 SMD | ERJ-3EKF4700V | Panasonic |
+| 4 | 332 | RES 332OHM 1/10W 1% 0603 SMD | ERJ-3EKF3320V | Panasonic |
+| R5,R7,R38,R40 10 | 0 | RES 0.0OHM 1/10W JUMP 0603 SMD | ERJ-3GEY0R00V | Panasonic |
+| R8,R10,R13,R15,R22,R51,R53,R55,R58,R60 4 R9,R11,R14,R16 | DNI | DNI |  |  |
+| 1 R12 | DNI | RES 62OHM 1/10W 1% 0402 SMD | ERJ-2RKF62R0X | Panasonic |
+| 4 R17,R19,R21,R50 | 215K | RES 215K OHM 1/10W 1% 0603 SMD | ERJ-3EKF2153V | Panasonic |
+| 6 | DNI | RES 0.0OHM 1/10W JUMP 0603 SMD | ERJ-3GEY0R00V | Panasonic |
+| R18,R52,R54,R56,R57,R59 1 R20 | 27K | RES 27K OHM 1/10W 1% 0402 SMD | ERJ-2RKF2702X | Panasonic |
+| 4 R23,R26,R27,R28 2 R24,R25 | 10K | RES 10K OHM 1/10W 1% 0603 SMD RES 27OHM 1/10W 1% 0603 SMD | ERJ-3EKF1002V | Panasonic |
+|  | 27 |  | ERJ-3EKF27R0V | Panasonic |
+| 1 R29 | 511K | RES 511K OHM 1/10W 1% 0603 SMD | ERJ-3EKF5113V | Panasonic |
+| 1 R30 | 100K | RES 100K OHM 1/10W 1% 0603 SMD | ERJ-3EKF1003V | Panasonic |
+| 2 R31,R45 | 2.7K | RES 2.7K OHM 1/10W 1% 0603 SMD | ERJ-3EKF2701V | Panasonic |
+| 10 | 10K | RES 10K OHM 1/10W 1% 0402 SMD | ERJ-2RKF1002X | Panasonic |
+| R32,R34,R35,R39,R41,R46,R47,R48,R49,R73 1 R33 | 100K | THERMISTOR 100K OHM NTC 0402 | NCP15WF104F03RC | Murata Electronics |
+| 1 R36 | DNI | SMD RES 4.7K OHM 1/10W 1% 0402 SMD | ERJ-2RKF4701X | Panasonic |
+|  |  | RES 0.0OHM 1/20W JUMP 0201 SMD |  |  |
+| 2 R42,R43 | 0 |  | ERJ-1GN0R00C | Panasonic |
+| 7 R44,R67,R68,R69,R70,R71,R74 | 0 | RES 0.0OHM 1/10W JUMP 0402 SMD | ERJ-2GE0R00X | Panasonic |
+| 7 R61,R62,R63,R64,R65,R66,R75 | DNI | RES 0.0OHM 1/10W JUMP 0402 SMD | ERJ-2GE0R00X | Panasonic |
+|  | 1M | RES SMD 1M OHM 5% 1/8W 0805 | ERJ-6GEYJ105V | Panasonic |
+| 1 R76 |  |  |  |  |
 
 Evaluate: MAX32625, MAX32626
 
@@ -362,31 +362,31 @@ Evaluate: MAX32625, MAX32626
 
 ## MAX32625/MAX32626 EV Kit Bill of Materials (continued)
 
-| QTY PART                                                   | VALUE              | BOM_DESCRIPTION                  | MANUFACTURER_PN         | MANUFACTURER               |
-|------------------------------------------------------------|--------------------|----------------------------------|-------------------------|----------------------------|
-| 3 SW1,SW2,SW3                                              | B3S-1000           | SWITCH TACTILE SPST-NO 0.05A 24V | B3S-1000                | Omron Electronics          |
-| 2 SW4,SW5                                                  | B3S-1002 BY OMZ    | SWITCH TACTILE SPST-NO 0.05A 24V | B3S-1002 BY OMZ         | Omron Electronics          |
-| 4 SW6,SW7,SW8,SW9                                          | DIP SW 6POS SMT    | SWITCH DIP 6POS HALF PITCH SMD   | TDA06H0SB1R             | C&K Components             |
-| 1 T1                                                       | 2450BL15B200       | BALUN 2.4GHZ WIFI/BLUETOOTH      | 2450BL15B200E           | Johanson Technology Inc    |
-| 4 TP1,TP2,TP3,TP9                                          | BLK                | TEST POINT PC MULTI PURPOSE BLK  | 5011                    | Keystone Electronics       |
-| 3 TP4,TP5,TP6                                              | 1P                 | CONN HEADER .100 SINGL STR 1POS  | PEC01SAAN               | Sullins                    |
-| 1 TP7                                                      | PRPL               | TEST POINT PC MULTI PURPOSE PRPL | 5129                    | Keystone Electronics       |
-| 2 TP8,TP10                                                 | RED                | TEST POINT PC MULTI PURPOSE RED  | 5010                    | Keystone Electronics       |
-| 1 U1                                                       | 74LVC2T45DC        | TXRX TRANSLATING 3ST 8VSSOP      | 74LVC2T45DC,125         | NXP Semiconductors         |
-| 1 U2                                                       | MX25U12835FZ2I-10G | IC FLASH 128MBIT 104MHZ 8WSON    | MX25U12835FZ2I-10G      | Macronix International     |
-| 1 U3                                                       | NHD-2.23-12832UCB3 | LCD OLED GRAPHIC 128 X 32 BLUE   | NHD-2.23-12832UCB3      | Newhaven Display Intl      |
-| 1 U4                                                       | EM9301V02LF24D+    | BLE Controller without DCDC      | EM9301V02LF24D+         | EM Microelectronic         |
-| 2 U5,U7                                                    | MAX3207EAUT+T      | ESD PROT DIFF SOT23-6            | MAX3207EAUT+T           | Maxim Integrated           |
-| 1 U6                                                       | FT230XS-R          | IC USB SERIAL BASIC UART 16SSOP  | FT230XS-R               | FTDI                       |
-| 1 U8                                                       | MAX14690NEWX +     | MAX14690 36P WLP                 | MAX14690NEWX +          | Maxim Integrated           |
-| 1 U9                                                       | MAX1806EUA18+      | Low Dropout Linear Regulator     | MAX1806EUA18+           | Maxim Integrated           |
-| 1 U10                                                      | MAX1806EUA33+      | IC REG LDO 3.3V/ADJ 0.5A 8UMAX   | MAX1806EUA33+           | Maxim Integrated           |
-| 1 U11                                                      | 74LVC8T245PW,118   | TXRX 8BIT TRANSLATING 24TSSOP    | 74LVC8T245PW,118        | NXP Semiconductors         |
-| 1 XU1 (Exclusive to the MAX32625 EV Kit Bill of Materials) | MAX32625           | MAX32625 Microcontroller         | MAX32625IWY+            | Maxim Integrated           |
-| 1 XU1 (Exclusive to the MAX32626 EV Kit Bill of Materials) | SOCKET             | 63P SKT C15407                   | C15407                  | Ironwood Electronics, INC. |
-| 1 XU1 (Exclusive to the MAX32626 EV Kit Bill of Materials) | MAX32626           | MAX32626 Microcontroller         | MAX32626IWY+            | Maxim Integrated           |
-| 1 Y1                                                       | 32.768kHz          | CRYSTAL 32.768KHZ 6.0PF SMD      | ABS07-32.768KHZ-6-T     | Abracon Corp               |
-| 1 Y2                                                       | 26MHz              | CRYSTAL 26MHZ 10PF SMD           | ABM8-26.000MHZ-10-1-U-T | Abracon Corporation        |
+| QTY PART | VALUE | BOM_DESCRIPTION | MANUFACTURER_PN | MANUFACTURER |
+| - | - | - | - | - |
+| 3 SW1,SW2,SW3 | B3S-1000 | SWITCH TACTILE SPST-NO 0.05A 24V | B3S-1000 | Omron Electronics |
+| 2 SW4,SW5 | B3S-1002 BY OMZ | SWITCH TACTILE SPST-NO 0.05A 24V | B3S-1002 BY OMZ | Omron Electronics |
+| 4 SW6,SW7,SW8,SW9 | DIP SW 6POS SMT | SWITCH DIP 6POS HALF PITCH SMD | TDA06H0SB1R | C&K Components |
+| 1 T1 | 2450BL15B200 | BALUN 2.4GHZ WIFI/BLUETOOTH | 2450BL15B200E | Johanson Technology Inc |
+| 4 TP1,TP2,TP3,TP9 | BLK | TEST POINT PC MULTI PURPOSE BLK | 5011 | Keystone Electronics |
+| 3 TP4,TP5,TP6 | 1P | CONN HEADER .100 SINGL STR 1POS | PEC01SAAN | Sullins |
+| 1 TP7 | PRPL | TEST POINT PC MULTI PURPOSE PRPL | 5129 | Keystone Electronics |
+| 2 TP8,TP10 | RED | TEST POINT PC MULTI PURPOSE RED | 5010 | Keystone Electronics |
+| 1 U1 | 74LVC2T45DC | TXRX TRANSLATING 3ST 8VSSOP | 74LVC2T45DC,125 | NXP Semiconductors |
+| 1 U2 | MX25U12835FZ2I-10G | IC FLASH 128MBIT 104MHZ 8WSON | MX25U12835FZ2I-10G | Macronix International |
+| 1 U3 | NHD-2.23-12832UCB3 | LCD OLED GRAPHIC 128 X 32 BLUE | NHD-2.23-12832UCB3 | Newhaven Display Intl |
+| 1 U4 | EM9301V02LF24D+ | BLE Controller without DCDC | EM9301V02LF24D+ | EM Microelectronic |
+| 2 U5,U7 | MAX3207EAUT+T | ESD PROT DIFF SOT23-6 | MAX3207EAUT+T | Maxim Integrated |
+| 1 U6 | FT230XS-R | IC USB SERIAL BASIC UART 16SSOP | FT230XS-R | FTDI |
+| 1 U8 | MAX14690NEWX + | MAX14690 36P WLP | MAX14690NEWX + | Maxim Integrated |
+| 1 U9 | MAX1806EUA18+ | Low Dropout Linear Regulator | MAX1806EUA18+ | Maxim Integrated |
+| 1 U10 | MAX1806EUA33+ | IC REG LDO 3.3V/ADJ 0.5A 8UMAX | MAX1806EUA33+ | Maxim Integrated |
+| 1 U11 | 74LVC8T245PW,118 | TXRX 8BIT TRANSLATING 24TSSOP | 74LVC8T245PW,118 | NXP Semiconductors |
+| 1 XU1 (Exclusive to the MAX32625 EV Kit Bill of Materials) | MAX32625 | MAX32625 Microcontroller | MAX32625IWY+ | Maxim Integrated |
+| 1 XU1 (Exclusive to the MAX32626 EV Kit Bill of Materials) | SOCKET | 63P SKT C15407 | C15407 | Ironwood Electronics, INC. |
+| 1 XU1 (Exclusive to the MAX32626 EV Kit Bill of Materials) | MAX32626 | MAX32626 Microcontroller | MAX32626IWY+ | Maxim Integrated |
+| 1 Y1 | 32.768kHz | CRYSTAL 32.768KHZ 6.0PF SMD | ABS07-32.768KHZ-6-T | Abracon Corp |
+| 1 Y2 | 26MHz | CRYSTAL 26MHZ 10PF SMD | ABM8-26.000MHZ-10-1-U-T | Abracon Corporation |
 
 ## MAX32625/MAX32626
 
@@ -446,10 +446,10 @@ Evaluate: MAX32625, MAX32626
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                      | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 9/16            | Initial release                                                                                                                                                                                                                                                                                                                                                                                                                                  | -               |
-|                 1 | 11/16           | Updated title, General Description , EV Kit Contents , Benefits and Features , first page photo, Getting Started Detailed Description , Pushbuttons , USB , USB-UART Bridge , LEDs , Bluetooth Low-Energy (BLE) Controller, Figure 1, Figure 2, Graphic OLED Display Module , GPIO Headers and Port Configuration , Additional Resources , Ordering Information , MAX32625/MAX32626 EV Kit Bill of Materials , and MAX32625/ MAX32626 Schematics | 1-19            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/16 | Initial release | - |
+| 1 | 11/16 | Updated title, General Description , EV Kit Contents , Benefits and Features , first page photo, Getting Started Detailed Description , Pushbuttons , USB , USB-UART Bridge , LEDs , Bluetooth Low-Energy (BLE) Controller, Figure 1, Figure 2, Graphic OLED Display Module , GPIO Headers and Port Configuration , Additional Resources , Ordering Information , MAX32625/MAX32626 EV Kit Bill of Materials , and MAX32625/ MAX32626 Schematics | 1-19 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

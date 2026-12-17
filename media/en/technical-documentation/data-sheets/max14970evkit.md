@@ -42,11 +42,11 @@ The  MAX14970  EV  kit  is  fully  assembled  and  tested. Follow the steps belo
 
 ## Table 1. Default Shunt Positions
 
-| JUMPER                  | SHUNT POSITION   |
-|-------------------------|------------------|
-| JU1, JU5                | 1-2              |
-| JU2, JU3, JU7, JU8, JU9 | 2-3              |
-| JU4                     | Installed        |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1, JU5 | 1-2 |
+| JU2, JU3, JU7, JU8, JU9 | 2-3 |
+| JU4 | Installed |
 
 <!-- image -->
 
@@ -78,19 +78,19 @@ The  application  circuit  is  enabled/disabled  by  configuring jumper JU1 (see
 
 Table 2. Jumper JU4 Function
 
-| SHUNT POSITION   | VCC PIN (U1)                                          | DESCRIPTION                                                      |
-|------------------|-------------------------------------------------------|------------------------------------------------------------------|
-| Installed*       | Connected to the on-board LDO linear regulator output | U1 powered by the LDO linear regulator output (+3.3V)            |
-| Not installed    | Connected to an external supply                       | Powered by +3.3V from an external supply or SATA power connector |
+| SHUNT POSITION | VCC PIN (U1) | DESCRIPTION |
+| - | - | - |
+| Installed* | Connected to the on-board LDO linear regulator output | U1 powered by the LDO linear regulator output (+3.3V) |
+| Not installed | Connected to an external supply | Powered by +3.3V from an external supply or SATA power connector |
 
 * Default configuration.
 
 Table 3. Jumper JU1 Function (U1 EN)
 
-| SHUNT POSITION   | EN PIN (U1)        | DESCRIPTION                                          |
-|------------------|--------------------|------------------------------------------------------|
-| 1-2*             | Connected to +3.3V | Buffers enabled for normal operation                 |
-| 2-3              | Connected to GND   | Buffers disabled and the device is in low-power mode |
+| SHUNT POSITION | EN PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to +3.3V | Buffers enabled for normal operation |
+| 2-3 | Connected to GND | Buffers disabled and the device is in low-power mode |
 
 * Default configuration.
 
@@ -108,19 +108,19 @@ The  application  circuit  provides  full  OOB  signal  support through  high-sp
 
 Table 4. Jumper JU2 Function (U1 PB)
 
-| SHUNT POSITION   | PB PIN (U1)        | DESCRIPTION                      |
-|------------------|--------------------|----------------------------------|
-| 1-2              | Connected to +3.3V | Host output preemphasis enabled  |
-| 2-3*             | Connected to GND   | Host output preemphasis disabled |
-| Not installed    | Not connected      | Host output preemphasis disabled |
+| SHUNT POSITION | PB PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Host output preemphasis enabled |
+| 2-3* | Connected to GND | Host output preemphasis disabled |
+| Not installed | Not connected | Host output preemphasis disabled |
 
 ## Table 5. Jumper JU3 Function (U1 PA)
 
-| SHUNT POSITION   | PA PIN (U1)        | DESCRIPTION                        |
-|------------------|--------------------|------------------------------------|
-| 1-2              | Connected to +3.3V | Device output preemphasis enabled  |
-| 2-3*             | Connected to GND   | Device output preemphasis disabled |
-| Not installed    | Not connected      | Device output preemphasis disabled |
+| SHUNT POSITION | PA PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Device output preemphasis enabled |
+| 2-3* | Connected to GND | Device output preemphasis disabled |
+| Not installed | Not connected | Device output preemphasis disabled |
 
 Evaluates: MAX14970
 
@@ -138,17 +138,17 @@ The  characterization  circuit  is  enabled/disabled  by  configuring  jumper  J
 
 ## Table 6. Jumper JU8 Function (U1 MODE)
 
-| SHUNT POSITION   | MODE PIN (U1)      | DESCRIPTION                    |
-|------------------|--------------------|--------------------------------|
-| 1-2              | Connected to +3.3V | SATA version 2.6 range is used |
-| 2-3*             | Connected to GND   | SATA version 3.0 range is used |
+| SHUNT POSITION | MODE PIN (U1) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | SATA version 2.6 range is used |
+| 2-3* | Connected to GND | SATA version 3.0 range is used |
 
 ## Table 7. Jumper JU5 Function (U2 EN)
 
-| SHUNT POSITION   | EN PIN (U2)        | DESCRIPTION                                                  |
-|------------------|--------------------|--------------------------------------------------------------|
-| 1-2*             | Connected to +3.3V | Buffers enabled for normal operation                         |
-| 2-3              | Connected to GND   | Buffers disabled and the device is in low-power standby mode |
+| SHUNT POSITION | EN PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to +3.3V | Buffers enabled for normal operation |
+| 2-3 | Connected to GND | Buffers disabled and the device is in low-power standby mode |
 
 │
 
@@ -164,11 +164,11 @@ The characterization circuit provides full OOB signal support through high-speed
 
 ## Table 8. Jumper JU7 Function (U2 PA)
 
-| SHUNT POSITION   | PA PIN (U2)        | DESCRIPTION                           |
-|------------------|--------------------|---------------------------------------|
-| 1-2              | Connected to +3.3V | Channel A output preemphasis enabled  |
-| 2-3*             | Connected to GND   | Channel A output preemphasis disabled |
-| Not installed    | Not connected      | Channel A output preemphasis disabled |
+| SHUNT POSITION | PA PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to +3.3V | Channel A output preemphasis enabled |
+| 2-3* | Connected to GND | Channel A output preemphasis disabled |
+| Not installed | Not connected | Channel A output preemphasis disabled |
 
 ## Calibration Traces
 
@@ -176,10 +176,10 @@ The bottom half of the EV kit provides two sets of calibration traces that can b
 
 ## Table 9. Jumper JU8 Function (U2 MODE)
 
-| SHUNT POSITION   | MODE PIN (U2)    | DESCRIPTION                    |
-|------------------|------------------|--------------------------------|
-| 1-2              | Connected to VCC | SATA version 2.6 range is used |
-| 2-3*             | Connected to GND | SATA version 3.0 range is used |
+| SHUNT POSITION | MODE PIN (U2) | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to VCC | SATA version 2.6 range is used |
+| 2-3* | Connected to GND | SATA version 3.0 range is used |
 
 Evaluates: MAX14970
 
@@ -189,41 +189,41 @@ Evaluates: MAX14970
 
 ## Component List
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                                              |
-|-----------------------------------|-------|------------------------------------------------------------------------------------------|
-| C1-C8, C14-C17, C22-C25           |    16 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103KA TDK C1005X7R1E103K |
-| C9, C18, C26, C27                 |     4 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K     |
-| C10-C13, C19, C20, C21            |     7 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K   |
-| C28                               |     1 | 4.7µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A475K                       |
-| D1                                |     1 | Green LED (0603)                                                                         |
-| H1                                |     1 | Disk-drive power connector                                                               |
-| J1, J2                            |     2 | 7-position SATA vertical connectors                                                      |
-| JU1, JU2, JU3, JU5, JU7, JU8, JU9 |     7 | 3-pin headers, 0.1in centers                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8, C14-C17, C22-C25 | 16 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103KA TDK C1005X7R1E103K |
+| C9, C18, C26, C27 | 4 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K |
+| C10-C13, C19, C20, C21 | 7 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
+| C28 | 1 | 4.7µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A475K |
+| D1 | 1 | Green LED (0603) |
+| H1 | 1 | Disk-drive power connector |
+| J1, J2 | 2 | 7-position SATA vertical connectors |
+| JU1, JU2, JU3, JU5, JU7, JU8, JU9 | 7 | 3-pin headers, 0.1in centers |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX14970 when contacting these component suppliers.
 
 Evaluates: MAX14970
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| JU4           |     1 | 2-pin header, 0.1in center                                                |
-| JU6           |     0 | Not installed, 3-pin header                                               |
-| P1-P10        |    10 | Edge-mount receptacle SMA connectors                                      |
-| R1            |     1 | 200Ω ±5% resistor (0603)                                                  |
-| R2, R3        |     2 | 49.9Ω ±1% resistors (0603)                                                |
-| R4, R5, R6    |     0 | Not installed, resistors (0603)                                           |
-| R7, R8        |     0 | Not installed, resistors (0402)                                           |
-| U1, U2        |     2 | SATA/eSATA bidirectional redrivers (20 TQFN-EP) Maxim MAX14970ETP+        |
-| U3            |     1 | 3.3V LDO linear regulator (6 SOT23) Maxim MAX6329TPUT-T+ (Top Mark: AAIP) |
-| -             |     8 | Shunts                                                                    |
-| -             |     1 | PCB: MAX14970 EVALUATION KIT                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU4 | 1 | 2-pin header, 0.1in center |
+| JU6 | 0 | Not installed, 3-pin header |
+| P1-P10 | 10 | Edge-mount receptacle SMA connectors |
+| R1 | 1 | 200Ω ±5% resistor (0603) |
+| R2, R3 | 2 | 49.9Ω ±1% resistors (0603) |
+| R4, R5, R6 | 0 | Not installed, resistors (0603) |
+| R7, R8 | 0 | Not installed, resistors (0402) |
+| U1, U2 | 2 | SATA/eSATA bidirectional redrivers (20 TQFN-EP) Maxim MAX14970ETP+ |
+| U3 | 1 | 3.3V LDO linear regulator (6 SOT23) Maxim MAX6329TPUT-T+ (Top Mark: AAIP) |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX14970 EVALUATION KIT |
 
 Figure 1a. MAX14970 EV Kit Schematic-Application Circuit (Sheet 1 of 3)
 
@@ -275,8 +275,8 @@ Figure 7. MAX14970 EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14970EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -287,9 +287,9 @@ Evaluates: MAX14970
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

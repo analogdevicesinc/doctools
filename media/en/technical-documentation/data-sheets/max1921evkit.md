@@ -7,20 +7,20 @@ The MAX1921 EV kit is a fully assembled and tested surface-mount circuit board. 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C1            |     1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ225MG or TDK C2012X5R1A225M  |
-| C2            |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG or TDK C2012X5R0J475K |
-| C3            |     1 | 5.6nF ±20%, 50V X7R ceramic capacitor (0603) Murata GRM39X7R562M050AD or equivalent           |
-| JU1           |     1 | 3-pin header                                                                                  |
-| L1            |     1 | 4.7µH ±20% 1A inductor Toko A914BYW-4R7M or Sumida CDRH3D16-4R7                               |
-| R1            |     1 | 4.75k Ω ±1% resistor (0603)                                                                   |
-| R2            |     0 | Not installed, resistor (0603)                                                                |
-| U1            |     1 | MAX1921EUT18-T (6-pin SOT23), top mark ABCM                                                   |
-| None          |     1 | Shunt                                                                                         |
-| None          |     1 | MAX1921 PC board                                                                              |
-| None          |     1 | MAX1921 EV kit data sheet                                                                     |
-| None          |     1 | MAX1920/MAX1921 data sheet                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ225MG or TDK C2012X5R1A225M |
+| C2 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG or TDK C2012X5R0J475K |
+| C3 | 1 | 5.6nF ±20%, 50V X7R ceramic capacitor (0603) Murata GRM39X7R562M050AD or equivalent |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 4.7µH ±20% 1A inductor Toko A914BYW-4R7M or Sumida CDRH3D16-4R7 |
+| R1 | 1 | 4.75k Ω ±1% resistor (0603) |
+| R2 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | MAX1921EUT18-T (6-pin SOT23), top mark ABCM |
+| None | 1 | Shunt |
+| None | 1 | MAX1921 PC board |
+| None | 1 | MAX1921 EV kit data sheet |
+| None | 1 | MAX1920/MAX1921 data sheet |
 
 - ♦ 2V to 5.5V Input Voltage Range
 - ♦ Output Voltage
@@ -37,9 +37,9 @@ Guaranteed 400mA at ≥ 2.5V Input Voltage
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1921EVKIT | 0 o C to +70 o C | 6 SOT23-6    |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1921EVKIT | 0 o C to +70 o C | 6 SOT23-6 |
 
 Note: To evaluate other versions of the MAX1921 or the MAX1920, request a free sample with the MAX1921EVKIT. See Table 2.
 
@@ -70,12 +70,12 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE         |
-|-------------|--------------|--------------|-----------------|
-| Sumida      | 847-545-6700 | 847-545-6720 | www.sumida.com  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
 | Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
-| TDK         | 847-803-6100 | 847-390-4405 | www.tdk.com     |
-| Toko        | 847-297-0070 | 847-699-1194 | www.tokoam.com  |
+| TDK | 847-803-6100 | 847-390-4405 | www.tdk.com |
+| Toko | 847-297-0070 | 847-699-1194 | www.tokoam.com |
 
 Note:
 
@@ -89,11 +89,11 @@ The MAX1921 EV kit features a shutdown mode that reduces the MAX1921 quiescent c
 
 Table 1. JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN              | MAX1921 OUTPUT                                         |
-|------------------|-----------------------|--------------------------------------------------------|
-| 1 and 2          | Connected to VIN      | MAX1921 enabled, VOUT = 1.8V                           |
-| 2 and 3          | Connected to GND      | MAX1921 disabled, VOUT = 0V                            |
-| Open             | Connected to SHDN pad | External signal enables or disables the MAX1921 output |
+| SHUNT LOCATION | SHDN PIN | MAX1921 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VIN | MAX1921 enabled, VOUT = 1.8V |
+| 2 and 3 | Connected to GND | MAX1921 disabled, VOUT = 0V |
+| Open | Connected to SHDN pad | External signal enables or disables the MAX1921 output |
 
 ## Evaluating Other Output Voltages
 
@@ -101,14 +101,14 @@ The MAX1921 EV kit can be used to evaluate the MAX1921EUT15-T/25-T/30-T/33-Tand 
 
 Table 2. MAX1921 EV Kit Corresponding Output Voltage
 
-| PART NUMBER    | MAX1921 EV KIT OUTPUT VOLTAGE (V)   |
-|----------------|-------------------------------------|
-| MAX1920EUT-T   | Adjustable                          |
-| MAX1921EUT15-T | 1.5                                 |
-| MAX1921EUT18-T | 1.8                                 |
-| MAX1921EUT25-T | 2.5                                 |
-| MAX1921EUT30-T | 3.0                                 |
-| MAX1921EUT33-T | 3.3                                 |
+| PART NUMBER | MAX1921 EV KIT OUTPUT VOLTAGE (V) |
+| - | - |
+| MAX1920EUT-T | Adjustable |
+| MAX1921EUT15-T | 1.5 |
+| MAX1921EUT18-T | 1.8 |
+| MAX1921EUT25-T | 2.5 |
+| MAX1921EUT30-T | 3.0 |
+| MAX1921EUT33-T | 3.3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

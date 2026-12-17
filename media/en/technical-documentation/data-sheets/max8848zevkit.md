@@ -27,30 +27,30 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8848ZEVKIT+ | EV Kit |
 
 ## Component List
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1-C4         |     4 | 1 F F Q 20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K         |
-| C5            |     1 | 0.22 F F Q 10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A224KE19 |
-| C6, C8        |     2 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K      |
-| C7, C9        |     2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H102K        |
-| D1-D7         |     7 | White LEDs Nichia NSCW215T OSRAM LW Y1SG                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 1 F F Q 20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C5 | 1 | 0.22 F F Q 10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A224KE19 |
+| C6, C8 | 2 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K |
+| C7, C9 | 2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H102K |
+| D1-D7 | 7 | White LEDs Nichia NSCW215T OSRAM LW Y1SG |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                             |
-|--------------------|-------|-------------------------------------------------------------------------|
-| D8, D9             |     2 | 100mA, 30V Schottky diodes (SOD523) Central Semi CMOSH-3                |
-| JU1, JU2, JU4, JU5 |     4 | 2-pin headers, 0.1in centers Sullins PEC36SAAN Digi-Key S1012E-36-ND    |
-| JU3, JU6, JU7, JU8 |     4 | 3-pin headers, 0.1in centers Sullins PEC36SAAN Digi-Key S1012E-36-ND    |
-| R1, R2             |     2 | 2.2k I Q 5% resistors (0402)                                            |
-| S1, S2             |     2 | Momentary pushbutton switches Panasonic EVQ-PHP03T Digi-Key P8002STR-ND |
-| U1                 |     1 | Negative charge pump (16 TQFN-EP*) Maxim MAX8848ZETE+                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D8, D9 | 2 | 100mA, 30V Schottky diodes (SOD523) Central Semi CMOSH-3 |
+| JU1, JU2, JU4, JU5 | 4 | 2-pin headers, 0.1in centers Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| JU3, JU6, JU7, JU8 | 4 | 3-pin headers, 0.1in centers Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| R1, R2 | 2 | 2.2k I Q 5% resistors (0402) |
+| S1, S2 | 2 | Momentary pushbutton switches Panasonic EVQ-PHP03T Digi-Key P8002STR-ND |
+| U1 | 1 | Negative charge pump (16 TQFN-EP*) Maxim MAX8848ZETE+ |
 
 ## MAX8848Z Evaluation Kit
 
@@ -58,26 +58,26 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| U2, U3        |     2 | Single-switch debouncer (4 SOT143) Maxim MAX6816EUS+T (Top Mark: KABA) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2, U3 | 2 | Single-switch debouncer (4 SOT143) Maxim MAX6816EUS+T (Top Mark: KABA) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| -             |     8 | Shunts (JU1-JU8) Sullins STC02SYAN Digi-Key S9000-ND or equivalent |
-| -             |     1 | PCB: MAX8848Z EVALUATION KIT+                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| - | 8 | Shunts (JU1-JU8) Sullins STC02SYAN Digi-Key S9000-ND or equivalent |
+| - | 1 | PCB: MAX8848Z EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Nichia Corp.                           | 248-352-6575 | www.nichia.com              |
-| OSRAM Opto Semiconductor               | 888-446-7726 | www.osram-os.com            |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| OSRAM Opto Semiconductor | 888-446-7726 | www.osram-os.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8848Z when contacting these component suppliers.
 
@@ -124,37 +124,37 @@ To  use  external  pulse  generators,  remove  the  shunts on jumper JU1, JU4, o
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   |
-|----------|------------------|
-| JU1      | Open             |
-| JU2      | Open             |
-| JU3      | Pins 1-2         |
-| JU4      | Open             |
-| JU5      | Open             |
-| JU6      | Open             |
-| JU7      | Pins 2-3         |
-| JU8      | Open             |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1 | Open |
+| JU2 | Open |
+| JU3 | Pins 1-2 |
+| JU4 | Open |
+| JU5 | Open |
+| JU6 | Open |
+| JU7 | Pins 2-3 |
+| JU8 | Open |
 
 ## Table 2. ENA/ENB Serial-Pulse-Dimming Count and Programmed LED\_ Currents
 
-| ENA/ENB PULSE COUNT   |   PROGRAMMED LED CURRENT (mA) |   ENA/ENB PULSE COUNT |   PROGRAMMED LED CURRENT (mA) |
-|-----------------------|-------------------------------|-----------------------|-------------------------------|
-| Startup or EN_ high   |                          24.0 |                    16 |                           2.8 |
-| 1                     |                          22.4 |                    17 |                           2.4 |
-| 2                     |                          20.8 |                    18 |                           2.0 |
-| 3                     |                          19.2 |                    19 |                           1.6 |
-| 4                     |                          17.6 |                    20 |                           1.4 |
-| 5                     |                          16.0 |                    21 |                           1.2 |
-| 6                     |                          14.4 |                    22 |                           1.0 |
-| 7                     |                          12.8 |                    23 |                           0.8 |
-| 8                     |                          11.2 |                    24 |                           0.7 |
-| 9                     |                           9.6 |                    25 |                           0.6 |
-| 10                    |                           8.0 |                    26 |                           0.5 |
-| 11                    |                           6.4 |                    27 |                           0.4 |
-| 12                    |                           5.6 |                    28 |                           0.3 |
-| 13                    |                           4.8 |                    29 |                           0.2 |
-| 14                    |                           4.0 |                    30 |                           0.1 |
-| 15                    |                           3.2 |                    31 |                          24.0 |
+| ENA/ENB PULSE COUNT | PROGRAMMED LED CURRENT (mA) | ENA/ENB PULSE COUNT | PROGRAMMED LED CURRENT (mA) |
+| - | - | - | - |
+| Startup or EN_ high | 24.0 | 16 | 2.8 |
+| 1 | 22.4 | 17 | 2.4 |
+| 2 | 20.8 | 18 | 2.0 |
+| 3 | 19.2 | 19 | 1.6 |
+| 4 | 17.6 | 20 | 1.4 |
+| 5 | 16.0 | 21 | 1.2 |
+| 6 | 14.4 | 22 | 1.0 |
+| 7 | 12.8 | 23 | 0.8 |
+| 8 | 11.2 | 24 | 0.7 |
+| 9 | 9.6 | 25 | 0.6 |
+| 10 | 8.0 | 26 | 0.5 |
+| 11 | 6.4 | 27 | 0.4 |
+| 12 | 5.6 | 28 | 0.3 |
+| 13 | 4.8 | 29 | 0.2 |
+| 14 | 4.0 | 30 | 0.1 |
+| 15 | 3.2 | 31 | 24.0 |
 
 ## MAX8848Z Evaluation Kit
 
@@ -184,9 +184,9 @@ Figure 4. MAX8848Z EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/10 | Initial release | - |
 
 <!-- image -->
 

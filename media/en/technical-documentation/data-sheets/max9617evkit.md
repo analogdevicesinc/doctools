@@ -18,37 +18,37 @@ The MAX9617 evaluation kit (EV kit) provides a proven design  to  evaluate  the 
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9617EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1, C3        |     2 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K |
-| C2, C4        |     2 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR61E475K |
-| C5-C10        |     0 | Not installed, ceramic capaci- tors (0805)                             |
-| R1, R2        |     2 | 1k I Q 1% resistors (0805)                                             |
-| R3, R4, R7    |     0 | Not installed, resistors (0805)                                        |
-| R5            |     1 | 10k I Q 1% resistor (0805)                                             |
-| R6, R8        |     2 | 0 I Q 5% resistors (0805)                                              |
-| JU1, JU2, JU4 |     3 | 2-pin headers                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K |
+| C2, C4 | 2 | 4.7 F F Q 10%, 25V X5R ceramic capacitors (0805) Murata GRM21BR61E475K |
+| C5-C10 | 0 | Not installed, ceramic capaci- tors (0805) |
+| R1, R2 | 2 | 1k I Q 1% resistors (0805) |
+| R3, R4, R7 | 0 | Not installed, resistors (0805) |
+| R5 | 1 | 10k I Q 1% resistor (0805) |
+| R6, R8 | 2 | 0 I Q 5% resistors (0805) |
+| JU1, JU2, JU4 | 3 | 2-pin headers |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                          |
-|-------------------------|-------|----------------------------------------------------------------------|
-| JU3, JU5                |     2 | 3-pin headers                                                        |
-| TP1, TP3, TP5, TP6, TP7 |     5 | Red multipurpose test points                                         |
-| TP2, TP4                |     2 | Black multipurpose test points                                       |
-| TP8                     |     0 | Not installed, miniature test point                                  |
-| U1                      |     1 | Single low-power, rail-to-rail I/O op amp (6 SC70) Maxim MAX9617AXT+ |
-| -                       |     5 | Shunts                                                               |
-| -                       |     1 | PCB: MAX9617 EVALUATION KIT+                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3, JU5 | 2 | 3-pin headers |
+| TP1, TP3, TP5, TP6, TP7 | 5 | Red multipurpose test points |
+| TP2, TP4 | 2 | Black multipurpose test points |
+| TP8 | 0 | Not installed, miniature test point |
+| U1 | 1 | Single low-power, rail-to-rail I/O op amp (6 SC70) Maxim MAX9617AXT+ |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX9617 EVALUATION KIT+ |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX9617 when contacting this component supplier.
@@ -79,18 +79,18 @@ The  MAX9617  EV  kit  is  fully  assembled  and  tested. Follow the steps below
 
 ## Table 1. MAX9617 EV Kit Jumper Descriptions (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                  |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects IN- to R1. Also shorts capacitor C5.                                                                                |
-| JU1      | Open             | Connects IN- to R1 through capacitor C5. When AC-coupling is desired, remove the shunt and install capacitor C5.             |
-| JU2      | 1-2*             | Connects IN+ to JU3 position 1. Also shorts capacitor C6.                                                                    |
-| JU2      | Open             | Connects IN+ to JU3 position 1 through capacitor C6. When AC-coupling is desired, remove the shunt and install capacitor C6. |
-| JU3      | 1-2*             | Connects IN+ to INP (TP6) through R2 and R8                                                                                  |
-| JU3      | 2-3              | Connects IN+ to GND through R2 and R8                                                                                        |
-| JU4      | 1-2*             | Connects OUT to OUTA (TP7)                                                                                                   |
-| JU4      | Open             | Connects OUT to OUTA (TP7) through capacitor C10. When AC-coupling is desired, remove the shunt and install capacitor C10.   |
-| JU5      | 1-2*             | Always keep jumper in this position (normal operation)                                                                       |
-| JU5      | 2-3              | Do not use this jumper position                                                                                              |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects IN- to R1. Also shorts capacitor C5. |
+| JU1 | Open | Connects IN- to R1 through capacitor C5. When AC-coupling is desired, remove the shunt and install capacitor C5. |
+| JU2 | 1-2* | Connects IN+ to JU3 position 1. Also shorts capacitor C6. |
+| JU2 | Open | Connects IN+ to JU3 position 1 through capacitor C6. When AC-coupling is desired, remove the shunt and install capacitor C6. |
+| JU3 | 1-2* | Connects IN+ to INP (TP6) through R2 and R8 |
+| JU3 | 2-3 | Connects IN+ to GND through R2 and R8 |
+| JU4 | 1-2* | Connects OUT to OUTA (TP7) |
+| JU4 | Open | Connects OUT to OUTA (TP7) through capacitor C10. When AC-coupling is desired, remove the shunt and install capacitor C10. |
+| JU5 | 1-2* | Always keep jumper in this position (normal operation) |
+| JU5 | 2-3 | Do not use this jumper position |
 
 ## Detailed Description of Hardware
 

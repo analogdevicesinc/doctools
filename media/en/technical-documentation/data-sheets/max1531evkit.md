@@ -9,13 +9,13 @@ The EV kit features undervoltage protection for the input, overcurrent protectio
 
 ## Component List
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                                       |
-|------------------------------------------|-------|-------------------------------------------------------------------|
-| C1, C4                                   |     2 | 1µF ± 10%, 25V X7R ceramic capacitors (0805) TDK C2012X7R1E105K   |
-| C2, C23                                  |     0 | Not installed capacitors (0603)                                   |
-| C3                                       |     1 | 4.7µF ± 10%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E475K  |
-| C5, C6, C8, C11, C14, C15, C17, C18, C20 |     9 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
-| C7                                       |     1 | 22µF ± 20%, 6.3V X7R ceramic capacitor (1206) TDK C3216X7R0J226M  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 1µF ± 10%, 25V X7R ceramic capacitors (0805) TDK C2012X7R1E105K |
+| C2, C23 | 0 | Not installed capacitors (0603) |
+| C3 | 1 | 4.7µF ± 10%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E475K |
+| C5, C6, C8, C11, C14, C15, C17, C18, C20 | 9 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C7 | 1 | 22µF ± 20%, 6.3V X7R ceramic capacitor (1206) TDK C3216X7R0J226M |
 
 <!-- image -->
 
@@ -48,8 +48,8 @@ Output Undervoltage Shutdown
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE          |
-|--------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1531EVKIT | 0°C to +70°C | 32 TQFN (5mm x 5mm) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -60,52 +60,52 @@ Maxim Integrated Products
 
 ## MAX1531 Evaluation Kit
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                  |
-|----------------|-------|------------------------------------------------------------------------------|
-| C9             |     1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106M             |
-| C10            |     1 | 470pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H471K             |
-| C12, C19       |     2 | 0.47µF ± 10%, 16V X7R ceramic capacitors (0805) TDK C2012X7R1C474K           |
-| C13, C25       |     2 | 4.7µF ± 10%, 16V X7R ceramic capacitors (1206) TDK C3216X7R1C475K            |
-| C16            |     1 | 0.47µF ± 20%, 50V X7R ceramic capacitor (1210) TDK C3225X7R1H474M            |
-| C21, C22       |     2 | 2.2µF ± 10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E225K            |
-| C24            |     1 | 10µF ± 20%, 25V X5R ceramic capacitor (1210) TDK C3225X5R1E106M              |
-| C26            |     1 | 1µF ± 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K               |
-| D1, D6         |     2 | 100mA, 30V Schottky diodes (SOD- 523) Central Semiconductor CMOSH-3          |
-| D2             |     1 | 1A, 30V Schottky diode (S-flat) Toshiba CRS02                                |
-| D3, D4, D5     |     3 | 250mA, 100V dual diodes (SOT23) Central Semiconductor CMPD6001S              |
-| D7             |     1 | 250mA, 75V high-speed silicon diode (SOD-523) Central Semiconductor CMOD4448 |
-| JU1, JU12-JU16 |     6 | 3-pin headers                                                                |
-| JU2, JU3       |     2 | 2-pin headers                                                                |
-| JU4-JU7        |     4 | 3-way jumpers (4 pins)                                                       |
-| JU8-JU11       |     4 | 4-way jumpers (5 pins)                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9 | 1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106M |
+| C10 | 1 | 470pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H471K |
+| C12, C19 | 2 | 0.47µF ± 10%, 16V X7R ceramic capacitors (0805) TDK C2012X7R1C474K |
+| C13, C25 | 2 | 4.7µF ± 10%, 16V X7R ceramic capacitors (1206) TDK C3216X7R1C475K |
+| C16 | 1 | 0.47µF ± 20%, 50V X7R ceramic capacitor (1210) TDK C3225X7R1H474M |
+| C21, C22 | 2 | 2.2µF ± 10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E225K |
+| C24 | 1 | 10µF ± 20%, 25V X5R ceramic capacitor (1210) TDK C3225X5R1E106M |
+| C26 | 1 | 1µF ± 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K |
+| D1, D6 | 2 | 100mA, 30V Schottky diodes (SOD- 523) Central Semiconductor CMOSH-3 |
+| D2 | 1 | 1A, 30V Schottky diode (S-flat) Toshiba CRS02 |
+| D3, D4, D5 | 3 | 250mA, 100V dual diodes (SOT23) Central Semiconductor CMPD6001S |
+| D7 | 1 | 250mA, 75V high-speed silicon diode (SOD-523) Central Semiconductor CMOD4448 |
+| JU1, JU12-JU16 | 6 | 3-pin headers |
+| JU2, JU3 | 2 | 2-pin headers |
+| JU4-JU7 | 4 | 3-way jumpers (4 pins) |
+| JU8-JU11 | 4 | 4-way jumpers (5 pins) |
 
 ## Component List (continued)
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                              |
-|-------------------|-------|------------------------------------------------------------------------------------------|
-| L1                |     1 | 10µH, 2.3A DC inductor Sumida CDR7D28MN-100                                              |
-| L2                |     1 | 22µH, 0.90A DC inductor Sumida CDRH5D28-220                                              |
-| N1                |     1 | 2.5A, 30V dual n-channel MOSFET (Super SOT-6) Fairchild Semiconductor FDC6561AN          |
-| N2                |     1 | 5.2A, 30V n-channel MOSFET (Super SOT-6) Fairchild Semiconductor FDC633N                 |
-| Q1, Q4            |     2 | 3A, 60V low-saturation pnp bipolar transistors (SOT-223) Fairchild Semiconductor NZT660A |
-| Q2, Q3            |     2 | 200mA, 40V pnp bipolar transistors (SOT23) Central Semiconductor CMPT3906                |
-| Q5, Q6            |     2 | 200mA, 40V npn bipolar transistors (SOT23) Central Semiconductor CMPT3904                |
-| R1                |     1 | 17.8k Ω ± 1% resistor (0805)                                                             |
-| R2, R23           |     2 | 10.7k Ω ± 1% resistors (0805)                                                            |
-| R3                |     1 | 124k Ω ± 1% resistor (0805)                                                              |
-| R4                |     1 | 20.0k Ω ± 1% resistor (0805)                                                             |
-| R5, R6, R7, R11   |     4 | 100k Ω ± 5% resistors (0805)                                                             |
-| R8, R17, R24, R27 |     4 | 6.8k Ω ± 5% resistors (0805)                                                             |
-| R9, R10, R19, R32 |     4 | 10.0k Ω ± 1% resistors (0805)                                                            |
-| R12               |     1 | 301k Ω ± 1% resistor (0805)                                                              |
-| R13               |     1 | 221k Ω ± 1% resistor (0805)                                                              |
-| R14               |     1 | 121k Ω ± 1% resistor (0805)                                                              |
-| R15, R18          |     2 | 68.1k Ω ± 1% resistors (0805)                                                            |
-| R16               |     1 | 43.2k Ω ± 1% resistor (0805)                                                             |
-| R21               |     1 | 1.5k Ω ± 5% resistor (0805)                                                              |
-| R22               |     1 | 75.0k Ω ± 1% resistor (0805)                                                             |
-| R25               |     1 | 200k Ω ± 1% resistor (0805)                                                              |
-| R26               |     1 | 10.5k Ω ± 1% resistor (0805)                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 10µH, 2.3A DC inductor Sumida CDR7D28MN-100 |
+| L2 | 1 | 22µH, 0.90A DC inductor Sumida CDRH5D28-220 |
+| N1 | 1 | 2.5A, 30V dual n-channel MOSFET (Super SOT-6) Fairchild Semiconductor FDC6561AN |
+| N2 | 1 | 5.2A, 30V n-channel MOSFET (Super SOT-6) Fairchild Semiconductor FDC633N |
+| Q1, Q4 | 2 | 3A, 60V low-saturation pnp bipolar transistors (SOT-223) Fairchild Semiconductor NZT660A |
+| Q2, Q3 | 2 | 200mA, 40V pnp bipolar transistors (SOT23) Central Semiconductor CMPT3906 |
+| Q5, Q6 | 2 | 200mA, 40V npn bipolar transistors (SOT23) Central Semiconductor CMPT3904 |
+| R1 | 1 | 17.8k Ω ± 1% resistor (0805) |
+| R2, R23 | 2 | 10.7k Ω ± 1% resistors (0805) |
+| R3 | 1 | 124k Ω ± 1% resistor (0805) |
+| R4 | 1 | 20.0k Ω ± 1% resistor (0805) |
+| R5, R6, R7, R11 | 4 | 100k Ω ± 5% resistors (0805) |
+| R8, R17, R24, R27 | 4 | 6.8k Ω ± 5% resistors (0805) |
+| R9, R10, R19, R32 | 4 | 10.0k Ω ± 1% resistors (0805) |
+| R12 | 1 | 301k Ω ± 1% resistor (0805) |
+| R13 | 1 | 221k Ω ± 1% resistor (0805) |
+| R14 | 1 | 121k Ω ± 1% resistor (0805) |
+| R15, R18 | 2 | 68.1k Ω ± 1% resistors (0805) |
+| R16 | 1 | 43.2k Ω ± 1% resistor (0805) |
+| R21 | 1 | 1.5k Ω ± 5% resistor (0805) |
+| R22 | 1 | 75.0k Ω ± 1% resistor (0805) |
+| R25 | 1 | 200k Ω ± 1% resistor (0805) |
+| R26 | 1 | 10.5k Ω ± 1% resistor (0805) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -113,21 +113,21 @@ Maxim Integrated Products
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| R28           |     1 | 90.9k Ω ± 1% resistor (0805)                           |
-| R29           |     1 | 48.7k Ω ± 1% resistor (0805)                           |
-| R30           |     1 | 1 Ω ± 5% resistor (0805)                               |
-| R31           |     1 | 110k Ω ± 1% resistor (0805)                            |
-| R33           |     1 | 0.050 Ω ± 1% resistor (1206) IRC LRC-LR 1206-01-R050-F |
-| R34           |     0 | Not installed resistor (0805)                          |
-| R35, R36      |     2 | 1.00 Ω ± 1% resistors (0805)                           |
-| R37, R38      |     2 | 10 Ω ± 5% resistors (0805)                             |
-| R39-R42       |     4 | 2.0k Ω ± 5% resistors (0805)                           |
-| U1            |     1 | MAX1531ETJ (32-pin TQFN)                               |
-| U2            |     1 | MAX1522EUT-T (6-pin SOT23)                             |
-| None          |    16 | Shunts (see table for jumper settings)                 |
-| None          |     1 | MAX1531 PC board                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R28 | 1 | 90.9k Ω ± 1% resistor (0805) |
+| R29 | 1 | 48.7k Ω ± 1% resistor (0805) |
+| R30 | 1 | 1 Ω ± 5% resistor (0805) |
+| R31 | 1 | 110k Ω ± 1% resistor (0805) |
+| R33 | 1 | 0.050 Ω ± 1% resistor (1206) IRC LRC-LR 1206-01-R050-F |
+| R34 | 0 | Not installed resistor (0805) |
+| R35, R36 | 2 | 1.00 Ω ± 1% resistors (0805) |
+| R37, R38 | 2 | 10 Ω ± 5% resistors (0805) |
+| R39-R42 | 4 | 2.0k Ω ± 5% resistors (0805) |
+| U1 | 1 | MAX1531ETJ (32-pin TQFN) |
+| U2 | 1 | MAX1522EUT-T (6-pin SOT23) |
+| None | 16 | Shunts (see table for jumper settings) |
+| None | 1 | MAX1531 PC board |
 
 ## Quick Start
 
@@ -165,14 +165,14 @@ The MAX1531 EV kit contains a step-down switching regulator, a linear regulator 
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Fairchild             | 888-522-5372 | -            | www.fairchildsemi.com |
-| IRC                   | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Sumida                | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Toshiba               | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec |
 
 Note:
 
@@ -210,11 +210,11 @@ The MAX1531 features an enable (EN) pin that enables or  disables the MAX1531 an
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | EN PIN                                                | MAX1531 (U1) IC STATUS   |
-|------------------|-------------------------------------------------------|--------------------------|
-| None             | Connected to GND                                      | Disabled                 |
-| 1-2 (Default)    | Connected to PIN through resistor- dividers R3 and R4 | Enabled when V PIN > 9V  |
-| 2-3              | Connected to VL                                       | Enabled                  |
+| SHUNT LOCATION | EN PIN | MAX1531 (U1) IC STATUS |
+| - | - | - |
+| None | Connected to GND | Disabled |
+| 1-2 (Default) | Connected to PIN through resistor- dividers R3 and R4 | Enabled when V PIN > 9V |
+| 2-3 | Connected to VL | Enabled |
 
 ## Switching Frequency Selection (FREQ)
 
@@ -226,10 +226,10 @@ The MAX1531 EV kit features an option to choose the step-down switching regulato
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | FREQ PIN                   | MAX1531 EV KIT FREQUENCY   |
-|------------------|----------------------------|----------------------------|
-| Installed        | Connected to GND           | Frequency = 250kHz         |
-| None (Default)   | Connected to VL through R5 | Frequency = 500kHz         |
+| SHUNT LOCATION | FREQ PIN | MAX1531 EV KIT FREQUENCY |
+| - | - | - |
+| Installed | Connected to GND | Frequency = 250kHz |
+| None (Default) | Connected to VL through R5 | Frequency = 500kHz |
 
 ## Power-Up Sequencing (SEQ)
 
@@ -239,14 +239,14 @@ Each linear regulator soft-starts individually when it is enabled. After SEQ goe
 
 Table 4. ONL2 Setting (JU4 and JU8)
 
-| JU4 SHUNT LOCATION   | JU8 SHUNT LOCATION   | ONL2 PIN                    | SEQUENCING MODE                                                                                                                                        |
-|----------------------|----------------------|-----------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2                  | Don't Care           | Connected to VL through R39 | Gamma linear regulator enabled immediately if JU3 is removed (SEQ = high) and step-down switching regulator soft-start is finished. Sequence not used. |
-| 1-4                  | Don't Care           | Connected to GND            | Gamma linear regulator disabled.                                                                                                                       |
-| 1-3 (Default)        | 1-2                  | Connected to R14            | Gamma linear regulator soft-starts about 6ms after sequence block enabled.                                                                             |
-| 1-3 (Default)        | 1-3 (Default)        | Connected to R15            | Gamma linear regulator soft-starts about 9ms after sequence block enabled.                                                                             |
-| 1-3 (Default)        | 1-4                  | Connected to R16            | Gamma linear regulator soft-starts about 12ms after sequence block enabled.                                                                            |
-| 1-3 (Default)        | 1-5                  | Connected to C11            | Gamma linear regulator soft-starts about 15ms after sequence block enabled.                                                                            |
+| JU4 SHUNT LOCATION | JU8 SHUNT LOCATION | ONL2 PIN | SEQUENCING MODE |
+| - | - | - | - |
+| 1-2 | Don't Care | Connected to VL through R39 | Gamma linear regulator enabled immediately if JU3 is removed (SEQ = high) and step-down switching regulator soft-start is finished. Sequence not used. |
+| 1-4 | Don't Care | Connected to GND | Gamma linear regulator disabled. |
+| 1-3 (Default) | 1-2 | Connected to R14 | Gamma linear regulator soft-starts about 6ms after sequence block enabled. |
+| 1-3 (Default) | 1-3 (Default) | Connected to R15 | Gamma linear regulator soft-starts about 9ms after sequence block enabled. |
+| 1-3 (Default) | 1-4 | Connected to R16 | Gamma linear regulator soft-starts about 12ms after sequence block enabled. |
+| 1-3 (Default) | 1-5 | Connected to C11 | Gamma linear regulator soft-starts about 15ms after sequence block enabled. |
 
 <!-- image -->
 
@@ -256,10 +256,10 @@ Table 4. ONL2 Setting (JU4 and JU8)
 
 Table 3. Jumper JU3 Function
 
-| SHUNT LOCATION   | SEQ PIN                    | MAX1531 STATE                                                                                                                                                                                                        |
-|------------------|----------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Installed        | Connected to GND           | Sequence block disabled. VSRC, VGAM, GON, and GOFF disabled, regardless of ONL2 to ONL5 voltage levels.                                                                                                              |
-| None (Default)   | Connected to VL through R6 | Sequence block enabled. Each ONL_ sources 2µA. VGAM soft-starts when ONL2 reaches 1.24V. GON soft-starts when ONL3 reaches 1.24V. VSRC soft-starts when ONL4 reaches 1.24V. GOFF soft-starts when ONL5 reaches 1.24V |
+| SHUNT LOCATION | SEQ PIN | MAX1531 STATE |
+| - | - | - |
+| Installed | Connected to GND | Sequence block disabled. VSRC, VGAM, GON, and GOFF disabled, regardless of ONL2 to ONL5 voltage levels. |
+| None (Default) | Connected to VL through R6 | Sequence block enabled. Each ONL_ sources 2µA. VGAM soft-starts when ONL2 reaches 1.24V. GON soft-starts when ONL3 reaches 1.24V. VSRC soft-starts when ONL4 reaches 1.24V. GOFF soft-starts when ONL5 reaches 1.24V |
 
 exceeds 1.24V. JU4 to JU7 enable immediate startup of their respective regulator after the step-down regulator  reaches regulation and SEQ is high, without additional  delay.  (See  the Power-Up Sequencing section.) See Tables 3 through 7 for configuring the jumpers.
 
@@ -267,25 +267,25 @@ exceeds 1.24V. JU4 to JU7 enable immediate startup of their respective regulator
 
 ## Table 5. ONL3 Setting (JU5 and JU9)
 
-| JU5 SHUNT LOCATION   | JU9 SHUNT LOCATION   | ONL3 PIN                    | SEQUENCING MODE                                                                                                                                      |
-|----------------------|----------------------|-----------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2                  | Don't Care           | Connected to VL through R40 | GON linear regulator enabled immediately if JU3 is removed (SEQ = high) and step-down switching regulator soft-start is finished. Sequence not used. |
-| 1-4                  | Don't Care           | Connected to GND            | GON linear regulator disabled.                                                                                                                       |
-| 1-3 (Default)        | 1-2                  | Connected to R14            | GON linear regulator soft-starts about 6ms after sequence block enabled.                                                                             |
-| 1-3 (Default)        | 1-3                  | Connected to R15            | GON linear regulator soft-starts about 9ms after sequence block enabled.                                                                             |
-| 1-3 (Default)        | 1-4                  | Connected to R16            | GON linear regulator soft-starts about 12ms after sequence block enabled.                                                                            |
-| 1-3 (Default)        | 1-5 (Default)        | Connected to C11            | GON linear regulator soft-starts about 15ms after sequence block enabled.                                                                            |
+| JU5 SHUNT LOCATION | JU9 SHUNT LOCATION | ONL3 PIN | SEQUENCING MODE |
+| - | - | - | - |
+| 1-2 | Don't Care | Connected to VL through R40 | GON linear regulator enabled immediately if JU3 is removed (SEQ = high) and step-down switching regulator soft-start is finished. Sequence not used. |
+| 1-4 | Don't Care | Connected to GND | GON linear regulator disabled. |
+| 1-3 (Default) | 1-2 | Connected to R14 | GON linear regulator soft-starts about 6ms after sequence block enabled. |
+| 1-3 (Default) | 1-3 | Connected to R15 | GON linear regulator soft-starts about 9ms after sequence block enabled. |
+| 1-3 (Default) | 1-4 | Connected to R16 | GON linear regulator soft-starts about 12ms after sequence block enabled. |
+| 1-3 (Default) | 1-5 (Default) | Connected to C11 | GON linear regulator soft-starts about 15ms after sequence block enabled. |
 
 ## Table 6. ONL4 Setting (JU6 and JU10)
 
-| JU6 SHUNT LOCATION   | JU10 SHUNT LOCATION   | ONL4 PIN                    | SEQUENCING MODE                                                                                                                                       |
-|----------------------|-----------------------|-----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2                  | Don't Care            | Connected to VL through R41 | VSRC linear regulator enabled immediately if JU3 is removed (SEQ = high) and step-down switching regulator soft-start is finished. Sequence not used. |
-| 1-4                  | Don't Care            | Connected to GND            | VSRC linear regulator disabled.                                                                                                                       |
-| 1-3 (Default)        | 1-2 (Default)         | Connected to R14            | VSRC linear regulator soft-starts about 6ms after sequence block enabled.                                                                             |
-| 1-3 (Default)        | 1-3                   | Connected to R15            | VSRC linear regulator soft-starts about 9ms after sequence block enabled.                                                                             |
-| 1-3 (Default)        | 1-4                   | Connected to R16            | VSRC linear regulator soft-starts about 12ms after sequence block enabled.                                                                            |
-| 1-3 (Default)        | 1-5                   | Connected to C11            | VSRC linear regulator soft-starts about 15ms after sequence block enabled.                                                                            |
+| JU6 SHUNT LOCATION | JU10 SHUNT LOCATION | ONL4 PIN | SEQUENCING MODE |
+| - | - | - | - |
+| 1-2 | Don't Care | Connected to VL through R41 | VSRC linear regulator enabled immediately if JU3 is removed (SEQ = high) and step-down switching regulator soft-start is finished. Sequence not used. |
+| 1-4 | Don't Care | Connected to GND | VSRC linear regulator disabled. |
+| 1-3 (Default) | 1-2 (Default) | Connected to R14 | VSRC linear regulator soft-starts about 6ms after sequence block enabled. |
+| 1-3 (Default) | 1-3 | Connected to R15 | VSRC linear regulator soft-starts about 9ms after sequence block enabled. |
+| 1-3 (Default) | 1-4 | Connected to R16 | VSRC linear regulator soft-starts about 12ms after sequence block enabled. |
+| 1-3 (Default) | 1-5 | Connected to C11 | VSRC linear regulator soft-starts about 15ms after sequence block enabled. |
 
 6
 
@@ -293,14 +293,14 @@ exceeds 1.24V. JU4 to JU7 enable immediate startup of their respective regulator
 
 Table 7. ONL5 Setting (JU7 and JU11)
 
-| JU7 SHUNT LOCATION   | JU11 SHUNT LOCATION   | ONL5 PIN                    | SEQUENCING MODE                                                                                                                                       |
-|----------------------|-----------------------|-----------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2                  | Don't Care            | Connected to VL through R42 | GOFF linear regulator enabled immediately if JU3 is removed (SEQ = high) and step-down switching regulator soft-start is finished. Sequence not used. |
-| 1-4                  | Don't Care            | Connected to GND            | GOFF linear regulator disabled.                                                                                                                       |
-| 1-3 (Default)        | 1-2                   | Connected to R14            | GOFF linear regulator soft-starts about 6ms after sequence block enabled.                                                                             |
-| 1-3 (Default)        | 1-3                   | Connected to R15            | GOFF linear regulator soft-starts about 9ms after sequence block enabled.                                                                             |
-| 1-3 (Default)        | 1-4 (Default)         | Connected to R16            | GOFF linear regulator soft-starts about 12ms after sequence block enabled.                                                                            |
-| 1-3 (Default)        | 1-5                   | Connected to C11            | GOFF linear regulator soft-starts about 15ms after sequence block enabled.                                                                            |
+| JU7 SHUNT LOCATION | JU11 SHUNT LOCATION | ONL5 PIN | SEQUENCING MODE |
+| - | - | - | - |
+| 1-2 | Don't Care | Connected to VL through R42 | GOFF linear regulator enabled immediately if JU3 is removed (SEQ = high) and step-down switching regulator soft-start is finished. Sequence not used. |
+| 1-4 | Don't Care | Connected to GND | GOFF linear regulator disabled. |
+| 1-3 (Default) | 1-2 | Connected to R14 | GOFF linear regulator soft-starts about 6ms after sequence block enabled. |
+| 1-3 (Default) | 1-3 | Connected to R15 | GOFF linear regulator soft-starts about 9ms after sequence block enabled. |
+| 1-3 (Default) | 1-4 (Default) | Connected to R16 | GOFF linear regulator soft-starts about 12ms after sequence block enabled. |
+| 1-3 (Default) | 1-5 | Connected to C11 | GOFF linear regulator soft-starts about 15ms after sequence block enabled. |
 
 ## Positive Charge Pump
 
@@ -314,19 +314,19 @@ Since the positive charge pump powers the GON linear regulator, ensure that the 
 
 Table 8. Jumper JU12 Functions
 
-| SHUNT LOCATION   | 1ST STAGE POSITIVE CHARGE PUMP   | OPERATING MODE                                            |
-|------------------|----------------------------------|-----------------------------------------------------------|
-| 1-2 (Default)    | Connected to PIN                 | First stage of a two-stage charge pump connected to PIN.  |
-| 2-3              | Connected to VOUT                | First stage of a two-stage charge pump connected to VOUT. |
-| None             | Not used                         | The first stage is not used for one-stage charge pumps.   |
+| SHUNT LOCATION | 1ST STAGE POSITIVE CHARGE PUMP | OPERATING MODE |
+| - | - | - |
+| 1-2 (Default) | Connected to PIN | First stage of a two-stage charge pump connected to PIN. |
+| 2-3 | Connected to VOUT | First stage of a two-stage charge pump connected to VOUT. |
+| None | Not used | The first stage is not used for one-stage charge pumps. |
 
 Table 9. Jumper JU13 Functions
 
-| SHUNT LOCATION   | 2ND STAGE POSITIVE CHARGE PUMP                 | OPERATING MODE                          |
-|------------------|------------------------------------------------|-----------------------------------------|
-| 1-2              | Connected to PIN                               | One-stage charge pump connected to PIN. |
-| 2-3 (Default)    | Connected to previous stage charge-pump output | Last stage of a two-stage charge pump.  |
-| None             | Not used                                       | Charge pump not used.                   |
+| SHUNT LOCATION | 2ND STAGE POSITIVE CHARGE PUMP | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to PIN | One-stage charge pump connected to PIN. |
+| 2-3 (Default) | Connected to previous stage charge-pump output | Last stage of a two-stage charge pump. |
+| None | Not used | Charge pump not used. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -340,11 +340,11 @@ The power supply for the VGAM linear regulator can be connected to PIN or STEP\_
 
 ## Table 10. Jumper JU14 Functions
 
-| SHUNT LOCATION   | VGAM POWER SUPPLY    | OPERATING MODE                                                  |
-|------------------|----------------------|-----------------------------------------------------------------|
-| 1-2              | Connected to STEP_UP | VGAM powered from the output of the MAX1522 step- up regulator. |
-| 2-3 (Default)    | Connected to PIN     | VGAM powered from PIN.                                          |
-| None             | Not used             | VGAM not used.                                                  |
+| SHUNT LOCATION | VGAM POWER SUPPLY | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to STEP_UP | VGAM powered from the output of the MAX1522 step- up regulator. |
+| 2-3 (Default) | Connected to PIN | VGAM powered from PIN. |
+| None | Not used | VGAM not used. |
 
 ## VSRC Power Supply
 
@@ -352,11 +352,11 @@ The power supply for the VSRC linear regulator can be connected to PIN or STEP\_
 
 Table 11. Jumper JU15 Functions
 
-| SHUNT LOCATION   | VSRC POWER SUPPLY    | OPERATING MODE                                                  |
-|------------------|----------------------|-----------------------------------------------------------------|
-| 1-2              | Connected to STEP_UP | VSRC powered from the output of the MAX1522 step- up regulator. |
-| 2-3 (Default)    | Connected to PIN     | VSRC powered from PIN.                                          |
-| None             | Not used             | VSRC not used.                                                  |
+| SHUNT LOCATION | VSRC POWER SUPPLY | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to STEP_UP | VSRC powered from the output of the MAX1522 step- up regulator. |
+| 2-3 (Default) | Connected to PIN | VSRC powered from PIN. |
+| None | Not used | VSRC not used. |
 
 ## The MAX1522 Step-Up Circuit
 
@@ -364,10 +364,10 @@ The MAX1531 EV kit includes a MAX1522 step-up switching regulator. This regulato
 
 ## Table 12. Jumper JU16 Functions
 
-| SHUNT LOCATION   | MAX1522 SHDN PIN   | MAX1522 OPERATING MODE   |
-|------------------|--------------------|--------------------------|
-| 1-2              | Connected to VOUT  | Enabled                  |
-| 2-3 (Default)    | Connected to GND   | Disabled                 |
+| SHUNT LOCATION | MAX1522 SHDN PIN | MAX1522 OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to VOUT | Enabled |
+| 2-3 (Default) | Connected to GND | Disabled |
 
 using JU16 and set JU14 and JU15 so that VGAM and VSRC use the step-up's output.
 

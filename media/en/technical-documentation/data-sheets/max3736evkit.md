@@ -9,18 +9,18 @@ The EV kit is composed of an optical test circuit. The output of  the  optical  
 
 ## Optical Evaluation Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                              |
-|------------------------|-------|------------------------------------------|
-| C1, C11, C15, C16, C20 |     5 | 0.1µF ±10% ceramic capacitors (0402)     |
-| C2-C4                  |     0 | Not installed, ceramic capacitors (0402) |
-| C5, C6                 |     2 | 220pF ±10% ceramic capacitors (0402)*    |
-| C7                     |     1 | 1µF ±10% ceramic capacitor (0805)        |
-| C17, C23               |     2 | 0.01µF ±5% ceramic capacitors (0402)     |
-| D1                     |     0 | Not installed, user-supplied laser       |
-| J1, J2                 |     2 | SMAconnectors, tab contact               |
-| J8, J10, TP1-TP10      |    12 | Test points                              |
-| JU1, JU2, JU13         |     3 | 2-pin headers, 0.1in centers             |
-| L1, L3                 |     2 | Ferrite beads (0402) Murata BLM15HG102   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C11, C15, C16, C20 | 5 | 0.1µF ±10% ceramic capacitors (0402) |
+| C2-C4 | 0 | Not installed, ceramic capacitors (0402) |
+| C5, C6 | 2 | 220pF ±10% ceramic capacitors (0402)* |
+| C7 | 1 | 1µF ±10% ceramic capacitor (0805) |
+| C17, C23 | 2 | 0.01µF ±5% ceramic capacitors (0402) |
+| D1 | 0 | Not installed, user-supplied laser |
+| J1, J2 | 2 | SMAconnectors, tab contact |
+| J8, J10, TP1-TP10 | 12 | Test points |
+| JU1, JU2, JU13 | 3 | 2-pin headers, 0.1in centers |
+| L1, L3 | 2 | Ferrite beads (0402) Murata BLM15HG102 |
 
 ## Features
 
@@ -34,25 +34,25 @@ Ordering Information appears at end of data sheet.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| R1, R2        |     2 | 1.5kΩ ±5% resistors (0402)                                  |
-| R3            |     1 | 75Ω ±5% resistor (0402)*                                    |
-| R4, R18       |     2 | 1.0kΩ ±1% resistors (0402)                                  |
-| R15, R17      |     2 | 20kΩ variable resistors                                     |
-| R21           |     1 | 10Ω ±5% resistor (0402)                                     |
-| R22           |     1 | 24Ω ±5% resistor (0402)*                                    |
-| R23           |     1 | 15Ω ±5% resistor (0402)                                     |
-| U2            |     1 | 3.3V multirate laser driver (16 TQFN-EP*) Maxim MAX3736ETE+ |
-| -             |     3 | Shunts                                                      |
-| -             |     1 | PCB: MAX3736 EVALUATION KIT REV C                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 1.5kΩ ±5% resistors (0402) |
+| R3 | 1 | 75Ω ±5% resistor (0402)* |
+| R4, R18 | 2 | 1.0kΩ ±1% resistors (0402) |
+| R15, R17 | 2 | 20kΩ variable resistors |
+| R21 | 1 | 10Ω ±5% resistor (0402) |
+| R22 | 1 | 24Ω ±5% resistor (0402)* |
+| R23 | 1 | 15Ω ±5% resistor (0402) |
+| U2 | 1 | 3.3V multirate laser driver (16 TQFN-EP*) Maxim MAX3736ETE+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX3736 EVALUATION KIT REV C |
 
 *These components are part of the compensation network, which can reduce overshoot and ringing. Ringing due to parasitic series inductance of the laser can be eliminated with R22/R3 and C6/C5. Starting values for most coaxial lasers is R3 = 75Ω in series with C5 = 220pF and R22 = 24Ω in series with C6 = 220pF. These values should be experimentally adjusted until the optical eye diagram is optimized.
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -82,14 +82,14 @@ Note: When	performing	the	following	resistance	checks, manually	 set	 the	 ohmme
 
 ## Table 1. Adjustment and Control Descriptions (see the Quick Start section first)
 
-| DESIGNATION   | NAME      | DESCRIPTION                                                                                                                                                           |
-|---------------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU13          | DIS       | Enables/disables the output currents. Active low (shunt across JU13 to enable output currents).                                                                       |
-| R15           | R BIASSET | Adjusts the bias current.                                                                                                                                             |
-| R17           | R MODSET  | Adjusts the laser modulation current.                                                                                                                                 |
-| TP8           | BC_MON    | TP8 offers a connection to probe the BC_MON current through a 1kΩ resistor to ground. This allows the bias current to be determined as I BIAS = V BC_MON /1000Ω x 85. |
-| TP9           | BIAS      | TP9 allows the voltage at the BIAS pin to be monitored.                                                                                                               |
-| TP10          | MD        | TP10 offers a connection to probe the monitor diode current through a 1kΩ resistor to ground. The current can be determined as I MD = V MD /1000Ω.                    |
+| DESIGNATION | NAME | DESCRIPTION |
+| - | - | - |
+| JU13 | DIS | Enables/disables the output currents. Active low (shunt across JU13 to enable output currents). |
+| R15 | R BIASSET | Adjusts the bias current. |
+| R17 | R MODSET | Adjusts the laser modulation current. |
+| TP8 | BC_MON | TP8 offers a connection to probe the BC_MON current through a 1kΩ resistor to ground. This allows the bias current to be determined as I BIAS = V BC_MON /1000Ω x 85. |
+| TP9 | BIAS | TP9 allows the voltage at the BIAS pin to be monitored. |
+| TP10 | MD | TP10 offers a connection to probe the monitor diode current through a 1kΩ resistor to ground. The current can be determined as I MD = V MD /1000Ω. |
 
 - 6)  Connect	 a	 3.3V	 supply	 between	 J8	 (V CC )	 and	 J10 (GND).	Set	the	current	limit	to	200mA	and	power	on the device.
 - 7)  Adjust	 R15	 (R BIASSET )  until  the  desired  average optical	power	is	achieved.
@@ -133,15 +133,15 @@ Figure 7. MAX3736 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3736EVKIT | EV Kit |
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/12           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/12 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

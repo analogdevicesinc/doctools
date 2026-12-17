@@ -21,13 +21,13 @@ The DS28C50 evaluation kit (EV kit) provides the hardware and  software  necessa
 
 ## EV Kit Contents
 
-|   QTY | DESCRIPTION                                 |
-|-------|---------------------------------------------|
-|     5 | DS28C50Q+ DeepCover SHA3 I 2 CAuthenticator |
-|     5 | DS2477Q+ DeepCover SHA3 Secure Coprocessor  |
-|     2 | DS9121BQ+ TDFN Socket Board                 |
-|     1 | DS9481P-300# USB to 1-Wire/I 2 CAdapter     |
-|     1 | USB Type-A to Micro-USB Type-B Cable        |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | DS28C50Q+ DeepCover SHA3 I 2 CAuthenticator |
+| 5 | DS2477Q+ DeepCover SHA3 Secure Coprocessor |
+| 2 | DS9121BQ+ TDFN Socket Board |
+| 1 | DS9481P-300# USB to 1-Wire/I 2 CAdapter |
+| 1 | USB Type-A to Micro-USB Type-B Cable |
 
 DeepCover and 1-Wire are registered trademarks of Maxim Integrated Products, Inc.
 
@@ -167,46 +167,46 @@ The GUI displays all the I 2 C sequences for each step performed to assist the f
 
 ## Table 1. GUI Setup and Usage Flows Supported in DS28C50
 
-| FLOW*                                | DESCRIPTION                                                                                                                                                                                                 |
-|--------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Detect Device                        | Reads page 7 to get ROMID and MANID.                                                                                                                                                                        |
+| FLOW* | DESCRIPTION |
+| - | - |
+| Detect Device | Reads page 7 to get ROMID and MANID. |
 | Compute and Read Page Authentication | Creates authentication response based on given challenge. Results in a SHA-3 signature. CRPAsequence can be done on pages 0-5. Use in field to do an authentication with HMAC for a read page(s) of memory. |
-| Read Status                          | Read page protections set on each page.                                                                                                                                                                     |
-| Read Memory                          | Read any page of memory without RP or EPH protection set.                                                                                                                                                   |
-| Write Memory                         | Write data to any page (0-8) without WP, APH, or EPH protection set.                                                                                                                                        |
+| Read Status | Read page protections set on each page. |
+| Read Memory | Read any page of memory without RP or EPH protection set. |
+| Write Memory | Write data to any page (0-8) without WP, APH, or EPH protection set. |
 
 ## Table 2. GUI Setup and Usage Flows Supported in DS2477
 
-| FLOW*         | DESCRIPTION                                                                                                               |
-|---------------|---------------------------------------------------------------------------------------------------------------------------|
-| Detect DS2477 | Reads page 7 to get ROMID and MANID.                                                                                      |
-| Compute HMAC  | Write the Master Secret, Bind Data, and Partial Secret and issue the Compute and Lock Secret Command to generate an HMAC. |
-| Read Status   | Read page protections set on each page.                                                                                   |
-| Read Memory   | Read any page of memory without RP or EPH protection set.                                                                 |
-| Write Memory  | Write data to any page (0-8) without WP, APH, or EPH protection set.                                                      |
+| FLOW* | DESCRIPTION |
+| - | - |
+| Detect DS2477 | Reads page 7 to get ROMID and MANID. |
+| Compute HMAC | Write the Master Secret, Bind Data, and Partial Secret and issue the Compute and Lock Secret Command to generate an HMAC. |
+| Read Status | Read page protections set on each page. |
+| Read Memory | Read any page of memory without RP or EPH protection set. |
+| Write Memory | Write data to any page (0-8) without WP, APH, or EPH protection set. |
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28C50EVKIT# | EV Kit |
 
 │
 
 ## DS9121 BQ EV Kit Bill of Materials
 
-| DESIGNATOR   |   QTY | DESCRIPTION                           | MANUFACTURER                | PART NO.           |
-|--------------|-------|---------------------------------------|-----------------------------|--------------------|
-| J1           |     1 | CONN FEMALE 6POS .100' R/AGOLD        | Sullins Connector Solutions | PPPC061LGBN-RC     |
-| J2           |     1 | CONN HEADER 6 POS RA2.54              | Wurth Electronics Inc.      | 61300611021        |
-| TP1-TP6      |     6 | TEST POINT PC MULTI PURPOSE BLK       | Keystone Electronics        | 5011               |
-| U1           |     1 | SOCKET+, IC TDFN, 3MM, 3x2, CLAMSHELL | PLASTRONICS                 | 06QN10T23030       |
-| C1           |     1 | CAP CER 0.47UF 16V X7R 0603           | KEMET                       | C0603C474K4RACTU   |
-| D1           |     1 | LED GREEN CLEAR 0603 SMD              | Dialight                    | 5988081107F        |
-| JB1-JB5      |     5 | CONN HEADER 2 POS 2.54                | Wurth Electronics Inc.      | 61300211121        |
-| Q1           |     1 | MOSFET N-CH 50V 200MA SOT-23          | ON Semiconductor            | BSS138LT1G         |
-| R1, R3       |     2 | RES SMD 10K OHM 0.1% 1/10W 0603       | Bourns Inc.                 | CRT0603-BY-10R0ELF |
-| R2           |     1 | RES SMD, 3.3K OHM, 1%, 0603           | Yageo                       | RC0402JR-071K5L    |
+| DESIGNATOR | QTY | DESCRIPTION | MANUFACTURER | PART NO. |
+| - | - | - | - | - |
+| J1 | 1 | CONN FEMALE 6POS .100' R/AGOLD | Sullins Connector Solutions | PPPC061LGBN-RC |
+| J2 | 1 | CONN HEADER 6 POS RA2.54 | Wurth Electronics Inc. | 61300611021 |
+| TP1-TP6 | 6 | TEST POINT PC MULTI PURPOSE BLK | Keystone Electronics | 5011 |
+| U1 | 1 | SOCKET+, IC TDFN, 3MM, 3x2, CLAMSHELL | PLASTRONICS | 06QN10T23030 |
+| C1 | 1 | CAP CER 0.47UF 16V X7R 0603 | KEMET | C0603C474K4RACTU |
+| D1 | 1 | LED GREEN CLEAR 0603 SMD | Dialight | 5988081107F |
+| JB1-JB5 | 5 | CONN HEADER 2 POS 2.54 | Wurth Electronics Inc. | 61300211121 |
+| Q1 | 1 | MOSFET N-CH 50V 200MA SOT-23 | ON Semiconductor | BSS138LT1G |
+| R1, R3 | 2 | RES SMD 10K OHM 0.1% 1/10W 0603 | Bourns Inc. | CRT0603-BY-10R0ELF |
+| R2 | 1 | RES SMD, 3.3K OHM, 1%, 0603 | Yageo | RC0402JR-071K5L |
 
 │
 
@@ -218,9 +218,9 @@ The GUI displays all the I 2 C sequences for each step performed to assist the f
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

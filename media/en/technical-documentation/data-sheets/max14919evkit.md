@@ -80,42 +80,42 @@ positive terminal of the +24V power supply to one end of the 10kΩ resistive loa
 
 ## Table 1. MAX14919 EV Kit Shunt Positions and Settings
 
-| HEADER   | SHUNT POSITION   | FUNCTION DESCRIPTION                                                                                                                                                                                                                                                                       |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J_VDDB   | Not Installed*   | Separate power supply inputs must be provided at V DDB input at Terminal 1, Pin 1 and V IN terminal. This is useful when V DDB and ISO_INx signals are lower than +3V, to allow a standard +1.8V interface signals from a microcontroller to be directly connected to the MAX14919 EV kit. |
-| J_VDDB   | 1-2              | Installing this jumper connects the V DDB supply to V IN . With shunt installed, the EV kit can be powered from one common supply either at V IN or Terminal 1, Pin 1. This supply must be between 3V and 5.5V.                                                                            |
-| J1       | Not Installed*   | The VDD supply input of MAX14919 is not connected.                                                                                                                                                                                                                                         |
-| J1       | 1-2              | Connects the VDD supply input of MAX14919 to the unregulated isolated power supply output.                                                                                                                                                                                                 |
-| J1       | 2-3              | Connects the VDD supply input of MAX14919 to the field power supply connection from Terminal 2, Pin 1.                                                                                                                                                                                     |
+| HEADER | SHUNT POSITION | FUNCTION DESCRIPTION |
+| - | - | - |
+| J_VDDB | Not Installed* | Separate power supply inputs must be provided at V DDB input at Terminal 1, Pin 1 and V IN terminal. This is useful when V DDB and ISO_INx signals are lower than +3V, to allow a standard +1.8V interface signals from a microcontroller to be directly connected to the MAX14919 EV kit. |
+| J_VDDB | 1-2 | Installing this jumper connects the V DDB supply to V IN . With shunt installed, the EV kit can be powered from one common supply either at V IN or Terminal 1, Pin 1. This supply must be between 3V and 5.5V. |
+| J1 | Not Installed* | The VDD supply input of MAX14919 is not connected. |
+| J1 | 1-2 | Connects the VDD supply input of MAX14919 to the unregulated isolated power supply output. |
+| J1 | 2-3 | Connects the VDD supply input of MAX14919 to the field power supply connection from Terminal 2, Pin 1. |
 
 │
 
 Table 1. MAX14919 EV Kit Shunt Positions and Settings (continued)
 
-| HEADER   | SHUNT POSITION   | FUNCTION DESCRIPTION                                                                                                                                                                                                                                                   |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J2       | 1-2*             | Connects the V 5 regulator supply output to the V L input of MAX14919 (logic supply input). The power supply rail V LOGIC powers Side A of the MAX14483 digital isolator and 74HC08AND gate.                                                                           |
-| J2       | Not Installed    | V 5 regulator output/logic supply is not connected to the logic supply input V L of MAX14919. An external source must be supplied though the V LOGIC test point and GND. This option may be used to evaluate with different logic supply voltages from +1.8V to +5.5V. |
-| J3       | 1-2*             | Connects the FAULT logic output to the pullup resistor and red fault indication LED D5.                                                                                                                                                                                |
-| J3       | Not Installed    | Disconnects the pullup resistor. The FAULT indication function is not in use.                                                                                                                                                                                          |
-| J4       | 1-2*             | Connects the REV (reverse-current detection) logic output to the pullup resistor and red fault indication LED D7.                                                                                                                                                      |
-| J4       | Not Installed    | Disconnects the pullup resistor. The REV indication function is not in use.                                                                                                                                                                                            |
-| J5       | 1-2*             | Enables INRUSH mode, allowing up to 2x the maximum current limit for up to 10ms.                                                                                                                                                                                       |
-| J5       | 2-3              | Disables INRUSH mode.                                                                                                                                                                                                                                                  |
-| J6       | 1-2*             | Sets current limit for all channels to 600mA.                                                                                                                                                                                                                          |
-| J6       | Not Installed    | Disconnects resistor R7.                                                                                                                                                                                                                                               |
-| J7       | 1-2              | Sets current limit for all channels to 300mA.                                                                                                                                                                                                                          |
-| J7       | Not Installed*   | Disconnects resistor R3.                                                                                                                                                                                                                                               |
-| J8       | 1-2              | Sets current limit for all channels to 100mA.                                                                                                                                                                                                                          |
-| J8       | Not Installed*   | Disconnects resistor R2.                                                                                                                                                                                                                                               |
-| J9       | Not Installed*   | Default condition using the isolated interface at Terminal 1. The output of the logicalAND gate is connected to the IN1 input of MAX14919. The signal controlling the IN1 switch is from ISO_IN1. See Table 3.                                                         |
-| J9       | 1-2              | If MAX14919 is evaluated without the isolated interface, resistor R8 must be removed and OUT1 is controlled by applying a signal to test point IN1. Installing a shunt across 1-2 pulls the IN1 input high. See the Evaluating Only MAX14919 Device section.           |
-| J10      | Not Installed*   | Default condition using the isolated interface at Terminal 1. The output of the logicalAND gate is connected to the IN2 input of MAX14919. The signal controlling the IN2 switch is from ISO_IN2. See Table 3.                                                         |
-| J10      | 1-2              | If MAX14919 is evaluated without the isolated interface, resistor R11 is removed and OUT2 is controlled by applying a signal to test point IN2. Installing a shunt across 1-2 pulls the IN2 input high. See the Evaluating Only MAX14919 Device section.               |
-| J11      | Not Installed*   | Default condition using the isolated interface at Terminal 1. The output of the logicalAND gate is connected to the IN3 input of MAX14919. The signal controlling the IN3 switch is from ISO_IN3. See Table 3.                                                         |
-| J11      | 1-2              | If MAX14919 is evaluated without the isolated interface, resistor R13 is removed and OUT3 is controlled by applying a signal to the test point IN3. Installing a shunt across 1-2 pulls the IN3 input high. See the Evaluating Only MAX14919 Device section.           |
-| J12      | Not Installed*   | Default condition using the isolated interface at Terminal 1. The output of the logicalAND gate is connected to the IN4 input of MAX14919. The signal controlling the IN4 switch is from ISO_IN4. See Table 3.                                                         |
-| J12      | 1-2              | If MAX14919 is evaluated without the isolated interface, resistor R12 is removed and OUT4 is controlled by applying a signal to the test point IN4. Installing a shunt across 1-2 pulls the IN4 input high. See the Evaluating Only MAX14919 Device section.           |
+| HEADER | SHUNT POSITION | FUNCTION DESCRIPTION |
+| - | - | - |
+| J2 | 1-2* | Connects the V 5 regulator supply output to the V L input of MAX14919 (logic supply input). The power supply rail V LOGIC powers Side A of the MAX14483 digital isolator and 74HC08AND gate. |
+| J2 | Not Installed | V 5 regulator output/logic supply is not connected to the logic supply input V L of MAX14919. An external source must be supplied though the V LOGIC test point and GND. This option may be used to evaluate with different logic supply voltages from +1.8V to +5.5V. |
+| J3 | 1-2* | Connects the FAULT logic output to the pullup resistor and red fault indication LED D5. |
+| J3 | Not Installed | Disconnects the pullup resistor. The FAULT indication function is not in use. |
+| J4 | 1-2* | Connects the REV (reverse-current detection) logic output to the pullup resistor and red fault indication LED D7. |
+| J4 | Not Installed | Disconnects the pullup resistor. The REV indication function is not in use. |
+| J5 | 1-2* | Enables INRUSH mode, allowing up to 2x the maximum current limit for up to 10ms. |
+| J5 | 2-3 | Disables INRUSH mode. |
+| J6 | 1-2* | Sets current limit for all channels to 600mA. |
+| J6 | Not Installed | Disconnects resistor R7. |
+| J7 | 1-2 | Sets current limit for all channels to 300mA. |
+| J7 | Not Installed* | Disconnects resistor R3. |
+| J8 | 1-2 | Sets current limit for all channels to 100mA. |
+| J8 | Not Installed* | Disconnects resistor R2. |
+| J9 | Not Installed* | Default condition using the isolated interface at Terminal 1. The output of the logicalAND gate is connected to the IN1 input of MAX14919. The signal controlling the IN1 switch is from ISO_IN1. See Table 3. |
+| J9 | 1-2 | If MAX14919 is evaluated without the isolated interface, resistor R8 must be removed and OUT1 is controlled by applying a signal to test point IN1. Installing a shunt across 1-2 pulls the IN1 input high. See the Evaluating Only MAX14919 Device section. |
+| J10 | Not Installed* | Default condition using the isolated interface at Terminal 1. The output of the logicalAND gate is connected to the IN2 input of MAX14919. The signal controlling the IN2 switch is from ISO_IN2. See Table 3. |
+| J10 | 1-2 | If MAX14919 is evaluated without the isolated interface, resistor R11 is removed and OUT2 is controlled by applying a signal to test point IN2. Installing a shunt across 1-2 pulls the IN2 input high. See the Evaluating Only MAX14919 Device section. |
+| J11 | Not Installed* | Default condition using the isolated interface at Terminal 1. The output of the logicalAND gate is connected to the IN3 input of MAX14919. The signal controlling the IN3 switch is from ISO_IN3. See Table 3. |
+| J11 | 1-2 | If MAX14919 is evaluated without the isolated interface, resistor R13 is removed and OUT3 is controlled by applying a signal to the test point IN3. Installing a shunt across 1-2 pulls the IN3 input high. See the Evaluating Only MAX14919 Device section. |
+| J12 | Not Installed* | Default condition using the isolated interface at Terminal 1. The output of the logicalAND gate is connected to the IN4 input of MAX14919. The signal controlling the IN4 switch is from ISO_IN4. See Table 3. |
+| J12 | 1-2 | If MAX14919 is evaluated without the isolated interface, resistor R12 is removed and OUT4 is controlled by applying a signal to the test point IN4. Installing a shunt across 1-2 pulls the IN4 input high. See the Evaluating Only MAX14919 Device section. |
 
 *Default position.
 
@@ -123,25 +123,25 @@ Table 1. MAX14919 EV Kit Shunt Positions and Settings (continued)
 
 Table 2. MAX14919 EV Kit Terminal Description
 
-| TERMINAL   | POSITION   | NAME                      | FUNCTION DESCRIPTION                                                                                                                                                                                                                              |
-|------------|------------|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VIN        | 1          | Isolated power input      | Positive supply input for isolated power, +3V to +5V                                                                                                                                                                                              |
-| VIN        | 2          | Isolated power GND/return | Negative/return of the supply for isolated power.                                                                                                                                                                                                 |
-| TERMINAL 1 | 1          | V DDB                     | V DDB : The V DDB supply input connected to MAX14483 for signal isolation.                                                                                                                                                                        |
-| TERMINAL 1 | 2          | FIELD_ PWR_OK             | FIELD_PWR_OK: Output from Digital Isolator. Default high, indicating power good signal from the field side. When the field side is not present, the signal goes low, indicating a fault. This signal is driven from MAX14919 from the field side. |
-| TERMINAL 1 | 3          | ISO_FAULT                 | ISO_FAULT: Isolated fault-detect logic-side output for user control/monitor. Signal driven from the field side in the presence of a fault condition. (Jumper J3 is installed) See Table 3.                                                        |
-| TERMINAL 1 | 4          | ISO_REV                   | ISO_REV: isolated reverse-current-detect logic output for user control/monitor. Signal driven from the field side in the presence of a reverse-load connection. (Jumper J4 is installed). See Table 3.                                            |
-| TERMINAL 1 | 5          | ISO_IN1                   | ISO_IN1: Input to digital isolator. Input logic side to control MAX14919 IN1 switch input (field side). See Table 3.                                                                                                                              |
-| TERMINAL 1 | 6          | ISO_IN2                   | ISO_IN2: Input to digital isolator. Input logic side to control MAX14919 IN2 switch input (field side).                                                                                                                                           |
-| TERMINAL 1 | 7          | ISO_IN3                   | ISO_IN3: Input to digital isolator. Input logic side to control MAX14919 IN3 switch input (field side) .                                                                                                                                          |
-| TERMINAL 1 | 8          | ISO_IN4                   | ISO_IN4: Input to digital isolator. Input logic side to control MAX14919 IN4 switch input (field side).                                                                                                                                           |
-| TERMINAL 1 | 9, 10      | GNDB                      | Ground/return signals for V DDB supply                                                                                                                                                                                                            |
-| TERMINAL 2 | 1          | +24V_FIELD_ SUPPLY_       | FIELD_SUPPLY_INPUT: when MAX14919 chosen to power from field supply input, J1 jumper is installed across 2-3 to connect this input to VDD of MAX14919.                                                                                            |
-| TERMINAL 2 | 2          | OUT1                      | OUT1: Output of low-side switch channel 1. This terminal is connected to the load.                                                                                                                                                                |
-| TERMINAL 2 | 3          | OUT2                      | OUT2: Output of low-side switch channel 2. This terminal is connected to the load.                                                                                                                                                                |
-| TERMINAL 2 | 4          | OUT3                      | OUT3: Output of low-side switch channel 3. This terminal is connected to the load.                                                                                                                                                                |
-| TERMINAL 2 | 5          | OUT4                      | OUT4: Output of low-side switch channel 4. This terminal is connected to the load.                                                                                                                                                                |
-| TERMINAL 2 | 6, 7, 8    | COM                       | Load return signal. This signal must be lower than load potential                                                                                                                                                                                 |
+| TERMINAL | POSITION | NAME | FUNCTION DESCRIPTION |
+| - | - | - | - |
+| VIN | 1 | Isolated power input | Positive supply input for isolated power, +3V to +5V |
+| VIN | 2 | Isolated power GND/return | Negative/return of the supply for isolated power. |
+| TERMINAL 1 | 1 | V DDB | V DDB : The V DDB supply input connected to MAX14483 for signal isolation. |
+| TERMINAL 1 | 2 | FIELD_ PWR_OK | FIELD_PWR_OK: Output from Digital Isolator. Default high, indicating power good signal from the field side. When the field side is not present, the signal goes low, indicating a fault. This signal is driven from MAX14919 from the field side. |
+| TERMINAL 1 | 3 | ISO_FAULT | ISO_FAULT: Isolated fault-detect logic-side output for user control/monitor. Signal driven from the field side in the presence of a fault condition. (Jumper J3 is installed) See Table 3. |
+| TERMINAL 1 | 4 | ISO_REV | ISO_REV: isolated reverse-current-detect logic output for user control/monitor. Signal driven from the field side in the presence of a reverse-load connection. (Jumper J4 is installed). See Table 3. |
+| TERMINAL 1 | 5 | ISO_IN1 | ISO_IN1: Input to digital isolator. Input logic side to control MAX14919 IN1 switch input (field side). See Table 3. |
+| TERMINAL 1 | 6 | ISO_IN2 | ISO_IN2: Input to digital isolator. Input logic side to control MAX14919 IN2 switch input (field side). |
+| TERMINAL 1 | 7 | ISO_IN3 | ISO_IN3: Input to digital isolator. Input logic side to control MAX14919 IN3 switch input (field side) . |
+| TERMINAL 1 | 8 | ISO_IN4 | ISO_IN4: Input to digital isolator. Input logic side to control MAX14919 IN4 switch input (field side). |
+| TERMINAL 1 | 9, 10 | GNDB | Ground/return signals for V DDB supply |
+| TERMINAL 2 | 1 | +24V_FIELD_ SUPPLY_ | FIELD_SUPPLY_INPUT: when MAX14919 chosen to power from field supply input, J1 jumper is installed across 2-3 to connect this input to VDD of MAX14919. |
+| TERMINAL 2 | 2 | OUT1 | OUT1: Output of low-side switch channel 1. This terminal is connected to the load. |
+| TERMINAL 2 | 3 | OUT2 | OUT2: Output of low-side switch channel 2. This terminal is connected to the load. |
+| TERMINAL 2 | 4 | OUT3 | OUT3: Output of low-side switch channel 3. This terminal is connected to the load. |
+| TERMINAL 2 | 5 | OUT4 | OUT4: Output of low-side switch channel 4. This terminal is connected to the load. |
+| TERMINAL 2 | 6, 7, 8 | COM | Load return signal. This signal must be lower than load potential |
 
 │
 
@@ -179,16 +179,16 @@ If the MAX14919 device is to be evaluated without the iso -lated power and signa
 
 ## Table 3. MAX14922 Switch Control Truth Table
 
-| TERMINAL 1 CONTROL INPUT   |   LOGIC LEVEL | ASSOCIATED MAX14919 INPUT   | OUTPUT STATUS   |
-|----------------------------|---------------|-----------------------------|-----------------|
-| ISO_IN1                    |             0 | IN1                         | OFF             |
-| ISO_IN1                    |             1 | IN1                         | ON              |
-| ISO_IN2                    |             0 | IN2                         | OFF             |
-| ISO_IN2                    |             1 | IN2                         | ON              |
-| ISO_IN3                    |             0 | IN3                         | OFF             |
-| ISO_IN3                    |             1 | IN3                         | ON              |
-| ISO_IN4                    |             0 | IN4                         | OFF             |
-| ISO_IN4                    |             1 | IN4                         | ON              |
+| TERMINAL 1 CONTROL INPUT | LOGIC LEVEL | ASSOCIATED MAX14919 INPUT | OUTPUT STATUS |
+| - | - | - | - |
+| ISO_IN1 | 0 | IN1 | OFF |
+| ISO_IN1 | 1 | IN1 | ON |
+| ISO_IN2 | 0 | IN2 | OFF |
+| ISO_IN2 | 1 | IN2 | ON |
+| ISO_IN3 | 0 | IN3 | OFF |
+| ISO_IN3 | 1 | IN3 | ON |
+| ISO_IN4 | 0 | IN4 | OFF |
+| ISO_IN4 | 1 | IN4 | ON |
 
 ## MAX14919 Evaluation Kit
 
@@ -214,15 +214,15 @@ Table 4 shows the features of the diagnostic outputs.
 
 ## Table 4. MAX14922 EV kit Diagnostic Output Features
 
-| DIAGNOSTIC FEATURE     | JUMPER   | TEST POINT   | FUNCTION DESCRIPTION                                                                                                                                                                                                                                                 |
-|------------------------|----------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Fault                  | J3       | FAULT        | Active-low fault. Fault is asserted low under any of the following conditions: • Any of the switch outputs is in thermal overload • Overtemperature shutdown • Short detected on RCLIM input • UVLO on V 5 (undervoltage lockout) • Reverse current detected at load |
-| Reverse Current Detect | J4       | REV          | Active-Low Output. REV status output goes low when reverse load current is detected. During this condition, the REV output forces the NMOS to turn off to disconnect the miswired loop, thereby protecting the switch.                                               |
+| DIAGNOSTIC FEATURE | JUMPER | TEST POINT | FUNCTION DESCRIPTION |
+| - | - | - | - |
+| Fault | J3 | FAULT | Active-low fault. Fault is asserted low under any of the following conditions: • Any of the switch outputs is in thermal overload • Overtemperature shutdown • Short detected on RCLIM input • UVLO on V 5 (undervoltage lockout) • Reverse current detected at load |
+| Reverse Current Detect | J4 | REV | Active-Low Output. REV status output goes low when reverse load current is detected. During this condition, the REV output forces the NMOS to turn off to disconnect the miswired loop, thereby protecting the switch. |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14919EVKIT# | EV Kit |
 
 #Denotes an RoHS-compliant part.
@@ -233,56 +233,56 @@ Table 4 shows the features of the diagnostic outputs.
 
 ## MAX14919 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                        | DNI/DNP   |   QTY | MFG PART #                                                            | MANUFACTURER                                 | VALUE               | DESCRIPTION                                                                                                            |
-|--------|--------------------------------|-----------|-------|-----------------------------------------------------------------------|----------------------------------------------|---------------------|------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1                             | -         |     1 | GRM21BR71C105KA01; GCM219R71C105KA37                                  | MURATA;MURATA                                | 1UF                 | CAP; SMT (0805); 1UF; 10%; 16V; X7R; CERAMIC                                                                           |
-|      2 | C2                             | -         |     1 | CL21B106KOQNNN; GRM21BZ71C106KE15; GMC21X7R106K16NT                   | SAMSUNG; MURATA;CAL-CHIP                     | 10UF                | CAP; SMT (0805); 10UF; 10%; 16V; X7R; CERAMIC                                                                          |
-|      3 | C3, C6, C10, C16               | -         |     4 | ECP-U1C104MA5                                                         | PANASONIC                                    | 0.1UF               | CAP; SMT (0805); 0.1UF; 20%; 16V; FILM CAPACITOR                                                                       |
-|      4 | C4, C5, C15                    | -         |     3 | GRM21BR72E103KW03; C0805C103KARAC; C2012X7R2E103K125AA                | MURATA; KEMET;TDK                            | 0.01UF              | CAP; SMT (0805); 0.01UF; 10%; 250V; X7R; CERAMIC                                                                       |
-|      5 | C7, CIN                        | -         |     2 | GRM21BR71H105KA12; CL21B105KBFNNN; C2012X7R1H105K085AC; UMK212B7105KG | MURATA; SAMSUNG ELECTRONICS; TDK;TAIYO YUDEN | 1UF                 | CAP; SMT (0805); 1UF; 10%; 50V; X7R; CERAMIC                                                                           |
-|      6 | C8                             | -         |     1 | C2012X7S2A105K125AB; GRJ21BC72A105KE11; GRM21BC72A105KE01             | TDK;MURATA; MURATA                           | 1UF                 | CAP; SMT (0805); 1UF; 10%; 100V; X7S; CERAMIC                                                                          |
-|      7 | C9                             | -         |     1 | C0805C103F1GAC                                                        | KEMET                                        | 0.01UF              | CAP; SMT (0805); 0.01UF; 1%; 100V; C0G; CERAMIC                                                                        |
-|      8 | D1, D2                         | -         |     2 | MBRS230LT3G                                                           | ON SEMICONDUCTOR                             | MBRS230LT3G         | DIODE; SCH; SMB (DO-214AA); PIV=30V; IF=2A                                                                             |
-|      9 | D3, D6                         | -         |     2 | APT1608CGCK                                                           | KINGBRIGHT                                   | APT1608CGCK         | DIODE; LED; STANDARD; GREEN; SMT (0603); PIV=2.1V; IF=0.02A; -40 DEGC TO +85 DEGC                                      |
-|     10 | D4                             | -         |     1 | SMCJ36A                                                               | LITTEL FUSE                                  | 36V                 | DIODE; TVS; SMC (DO-214AB); VRM=36V; IPP=25.9A                                                                         |
-|     11 | D5, D7                         | -         |     2 | APT1608LSECK/J3-PRV                                                   | KINGBRIGHT                                   | APT1608LSECK/J3-PRV | DIODE; LED; HYPER RED WATER CLEAR; RED; SMT (0603); VF=1.8V; IF=0.002A                                                 |
-|     12 | D8                             | -         |     1 | MBRA210LT3G                                                           | ON SEMICONDUCTOR                             | MBRA210LT3G         | DIODE; SCH; SMA (DO-214AC); PIV=10V; IF=2A                                                                             |
-|     13 | D9                             | -         |     1 | BAS16HT3G                                                             | ON SEMICONDUCTOR                             | BAS16HT3G           | DIODE; SWT; SOD-323; PIV=200V; IF=0.2A                                                                                 |
-|     14 | D10                            | -         |     1 | SMAJ33CA                                                              | VISHAY GENERAL SEMICONDUCTOR                 | 33V                 | DIODE; TVS; SMA (DO-214AC); VRM=33V; IPP=7.5A                                                                          |
-|     15 | FAULT, IN1-IN4, OUT1-OUT4, REV | -         |    10 | 5007                                                                  | KEYSTONE                                     | N/A                 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|     16 | GND3, GND4, GND6, GNDB         | -         |     4 | 5006                                                                  | KEYSTONE                                     | N/A                 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|     17 | J1, J5                         | -         |     2 | PCC03SAAN                                                             | SULLINS                                      | PCC03SAAN           | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                               |
-|     18 | J2-J4, J6-J12, J_VDDB          | -         |    11 | PCC02SAAN                                                             | SULLINS                                      | PCC02SAAN           | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                               |
-|     19 | MH1-MH4                        | -         |     4 | 9032                                                                  | KEYSTONE                                     | 9032                | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                              |
-|     20 | Q1                             | -         |     1 | NTTFS5820NLTAG                                                        | ON SEMICONDUCTOR                             | NTTFS5820NLTAG      | TRAN; POWER MOSFET; NCH; WDFN8; PD-(33W); I-(37A); V-(60V)                                                             |
-|     21 | R1                             | -         |     1 | CRCW06035K60FK                                                        | VISHAY DALE                                  | 5.6K                | RES; SMT (0603); 5.6K; 1%; +/-100PPM/DEGC; 0.1000W                                                                     |
-|     22 | R2                             | -         |     1 | CRCW0603124KFK                                                        | VISHAY DALE                                  | 124K                | RES; SMT (0603); 124K; 1%; +/-100PPM/DEGC; 0.1000W                                                                     |
-|     23 | R3                             | -         |     1 | CRCW060349K9FK; ERJ-3EKF4992                                          | VISHAY DALE;PANASONIC                        | 49.9K               | RES; SMT (0603); 49.9K; 1%; +/-100PPM/DEGC; 0.1000W                                                                    |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | GRM21BR71C105KA01; GCM219R71C105KA37 | MURATA;MURATA | 1UF | CAP; SMT (0805); 1UF; 10%; 16V; X7R; CERAMIC |
+| 2 | C2 | - | 1 | CL21B106KOQNNN; GRM21BZ71C106KE15; GMC21X7R106K16NT | SAMSUNG; MURATA;CAL-CHIP | 10UF | CAP; SMT (0805); 10UF; 10%; 16V; X7R; CERAMIC |
+| 3 | C3, C6, C10, C16 | - | 4 | ECP-U1C104MA5 | PANASONIC | 0.1UF | CAP; SMT (0805); 0.1UF; 20%; 16V; FILM CAPACITOR |
+| 4 | C4, C5, C15 | - | 3 | GRM21BR72E103KW03; C0805C103KARAC; C2012X7R2E103K125AA | MURATA; KEMET;TDK | 0.01UF | CAP; SMT (0805); 0.01UF; 10%; 250V; X7R; CERAMIC |
+| 5 | C7, CIN | - | 2 | GRM21BR71H105KA12; CL21B105KBFNNN; C2012X7R1H105K085AC; UMK212B7105KG | MURATA; SAMSUNG ELECTRONICS; TDK;TAIYO YUDEN | 1UF | CAP; SMT (0805); 1UF; 10%; 50V; X7R; CERAMIC |
+| 6 | C8 | - | 1 | C2012X7S2A105K125AB; GRJ21BC72A105KE11; GRM21BC72A105KE01 | TDK;MURATA; MURATA | 1UF | CAP; SMT (0805); 1UF; 10%; 100V; X7S; CERAMIC |
+| 7 | C9 | - | 1 | C0805C103F1GAC | KEMET | 0.01UF | CAP; SMT (0805); 0.01UF; 1%; 100V; C0G; CERAMIC |
+| 8 | D1, D2 | - | 2 | MBRS230LT3G | ON SEMICONDUCTOR | MBRS230LT3G | DIODE; SCH; SMB (DO-214AA); PIV=30V; IF=2A |
+| 9 | D3, D6 | - | 2 | APT1608CGCK | KINGBRIGHT | APT1608CGCK | DIODE; LED; STANDARD; GREEN; SMT (0603); PIV=2.1V; IF=0.02A; -40 DEGC TO +85 DEGC |
+| 10 | D4 | - | 1 | SMCJ36A | LITTEL FUSE | 36V | DIODE; TVS; SMC (DO-214AB); VRM=36V; IPP=25.9A |
+| 11 | D5, D7 | - | 2 | APT1608LSECK/J3-PRV | KINGBRIGHT | APT1608LSECK/J3-PRV | DIODE; LED; HYPER RED WATER CLEAR; RED; SMT (0603); VF=1.8V; IF=0.002A |
+| 12 | D8 | - | 1 | MBRA210LT3G | ON SEMICONDUCTOR | MBRA210LT3G | DIODE; SCH; SMA (DO-214AC); PIV=10V; IF=2A |
+| 13 | D9 | - | 1 | BAS16HT3G | ON SEMICONDUCTOR | BAS16HT3G | DIODE; SWT; SOD-323; PIV=200V; IF=0.2A |
+| 14 | D10 | - | 1 | SMAJ33CA | VISHAY GENERAL SEMICONDUCTOR | 33V | DIODE; TVS; SMA (DO-214AC); VRM=33V; IPP=7.5A |
+| 15 | FAULT, IN1-IN4, OUT1-OUT4, REV | - | 10 | 5007 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 16 | GND3, GND4, GND6, GNDB | - | 4 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 17 | J1, J5 | - | 2 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 18 | J2-J4, J6-J12, J_VDDB | - | 11 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 19 | MH1-MH4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 20 | Q1 | - | 1 | NTTFS5820NLTAG | ON SEMICONDUCTOR | NTTFS5820NLTAG | TRAN; POWER MOSFET; NCH; WDFN8; PD-(33W); I-(37A); V-(60V) |
+| 21 | R1 | - | 1 | CRCW06035K60FK | VISHAY DALE | 5.6K | RES; SMT (0603); 5.6K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 22 | R2 | - | 1 | CRCW0603124KFK | VISHAY DALE | 124K | RES; SMT (0603); 124K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 23 | R3 | - | 1 | CRCW060349K9FK; ERJ-3EKF4992 | VISHAY DALE;PANASONIC | 49.9K | RES; SMT (0603); 49.9K; 1%; +/-100PPM/DEGC; 0.1000W |
 
 Evaluates: MAX14919
 
 ## MAX14919 EV Kit Bill of Materials (continued)
 
-| ITEM   | REF_DES                      | DNI/DNP   |   QTY | MFG PART #                                                                         | MANUFACTURER                         | VALUE          | DESCRIPTION                                                                                                                       |
-|--------|------------------------------|-----------|-------|------------------------------------------------------------------------------------|--------------------------------------|----------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| 24     | R4, R8, R11-R13              | -         |     5 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                                     | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH | 0              | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                                           |
-| 25     | R5, R6, R9, R10              | -         |     4 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0                      | VISHAY DALE; PANASONIC;YAGEO         | 10K            | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                 |
-| 26     | R7                           | -         |     1 | PNM0603E2502BS                                                                     | VISHAY DALE                          | 25K            | RES; SMT (0603); 25K; 0.10%; +/-25PPM/DEGC; 0.1500W                                                                               |
-| 27     | R14, RP4                     | -         |     2 | RCW06033K30FK; RC0603FR-073K3L; RK73H1J3301F                                       | VISHAY;YAGEO;VISHAY                  | 3.3K           | RES; SMT (0603); 3.3K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                |
-| 28     | R15-R18                      | -         |     4 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO;YAGEO; PANASONIC  | 100K           | RES; SMT (0603); 100K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                |
-| 29     | RP2, RP5                     | -         |     2 | MCR03EZPFX2002; ERJ-3EKF2002; CR0603-FX-2002ELF; CRCW060320K0FK                    | ROHM;PANASONIC; BOURNS;VISHAY DALE   | 20K            | RES; SMT (0603); 20K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                 |
-| 30     | SU2, SU4, SU5, SU7-SU9, SU12 | -         |     7 | NPC02SXON-RC                                                                       | SULLINS ELECTRONICS CORP.            | NPC02SXON-RC   | CONNECTOR; FEMALE; MINI SHUNT; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS                                                      |
-| 31     | T1                           | -         |     1 | 750316769                                                                          | WURTH ELECTRONICS INC                | 750316769      | TRANSFORMER; SMT; 3.45:1 ;                                                                                                        |
-| 32     | TERMINAL1                    | -         |     1 | TSW-110-07-G-S                                                                     | SAMTEC                               | TSW-110-07-G-S | CONNECTOR; MALE; THROUGH HOLE; 0.025 IN SQ POST HEADER; STRAIGHT; 10PINS                                                          |
-| 33     | TERMINAL2                    | -         |     1 | OSTVN08A150                                                                        | ON-SHORE TECHNOLOGY INC.             | OSTVN08A150    | CONNECTOR; FEMALE; THROUGH HOLE; SCREW TYPE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 8PINS                                             |
-| 34     | U1                           | -         |     1 | MAX14919                                                                           | MAXIM                                | MAX14919       | EVKIT PART - IC; MAX14919; PACKAGE OUTLINE DRAWING: 21-100132; PACKAGE LAND PATTERN: 90-100049; PACKAGE CODE: U20E+3C; TSSOP20-EP |
-| 35     | U2                           | -         |     1 | MAX14483AAP+                                                                       | MAXIM                                | MAX14483AAP+   | IC; DISO; 6-CHANNEL; LOW-POWER; 3.75KVRMS SPI DIGITAL ISOLATOR; SSOP20                                                            |
-| 36     | U3                           | -         |     1 | MAX258ATA+                                                                         | MAXIM                                | MAX258ATA+     | IC; DRV; 0.5A; PUSH-PULL TRANSFORMER DRIVER FOR ISOLATED POWER SUPPLY; TDFN8-EP 2X3                                               |
-| 37     | U4                           | -         |     1 | 74HC08D                                                                            | NXP                                  | 74HC08D        | IC; AND; QUAD 2-INPUT AND GATE; NSOIC14                                                                                           |
-| 38     | VDD, VDDB, VIN1, VLOGIC1     | -         |     4 | 5005                                                                               | KEYSTONE                             | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;              |
-| 39     | VIN                          | -         |     1 | 1729018                                                                            | PHOENIX CONTACT                      | 1729018        | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 2PINS                                                         |
-| 40     | PCB                          | -         |     1 | MAX14919                                                                           | MAXIM                                | PCB            | PCB:MAX14919                                                                                                                      |
-| TOTAL  |                              |           |    96 |                                                                                    |                                      |                |                                                                                                                                   |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 24 | R4, R8, R11-R13 | - | 5 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH | 0 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |
+| 25 | R5, R6, R9, R10 | - | 4 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY DALE; PANASONIC;YAGEO | 10K | RES; SMT (0603); 10K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 26 | R7 | - | 1 | PNM0603E2502BS | VISHAY DALE | 25K | RES; SMT (0603); 25K; 0.10%; +/-25PPM/DEGC; 0.1500W |
+| 27 | R14, RP4 | - | 2 | RCW06033K30FK; RC0603FR-073K3L; RK73H1J3301F | VISHAY;YAGEO;VISHAY | 3.3K | RES; SMT (0603); 3.3K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 28 | R15-R18 | - | 4 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO;YAGEO; PANASONIC | 100K | RES; SMT (0603); 100K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 29 | RP2, RP5 | - | 2 | MCR03EZPFX2002; ERJ-3EKF2002; CR0603-FX-2002ELF; CRCW060320K0FK | ROHM;PANASONIC; BOURNS;VISHAY DALE | 20K | RES; SMT (0603); 20K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 30 | SU2, SU4, SU5, SU7-SU9, SU12 | - | 7 | NPC02SXON-RC | SULLINS ELECTRONICS CORP. | NPC02SXON-RC | CONNECTOR; FEMALE; MINI SHUNT; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS |
+| 31 | T1 | - | 1 | 750316769 | WURTH ELECTRONICS INC | 750316769 | TRANSFORMER; SMT; 3.45:1 ; |
+| 32 | TERMINAL1 | - | 1 | TSW-110-07-G-S | SAMTEC | TSW-110-07-G-S | CONNECTOR; MALE; THROUGH HOLE; 0.025 IN SQ POST HEADER; STRAIGHT; 10PINS |
+| 33 | TERMINAL2 | - | 1 | OSTVN08A150 | ON-SHORE TECHNOLOGY INC. | OSTVN08A150 | CONNECTOR; FEMALE; THROUGH HOLE; SCREW TYPE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 8PINS |
+| 34 | U1 | - | 1 | MAX14919 | MAXIM | MAX14919 | EVKIT PART - IC; MAX14919; PACKAGE OUTLINE DRAWING: 21-100132; PACKAGE LAND PATTERN: 90-100049; PACKAGE CODE: U20E+3C; TSSOP20-EP |
+| 35 | U2 | - | 1 | MAX14483AAP+ | MAXIM | MAX14483AAP+ | IC; DISO; 6-CHANNEL; LOW-POWER; 3.75KVRMS SPI DIGITAL ISOLATOR; SSOP20 |
+| 36 | U3 | - | 1 | MAX258ATA+ | MAXIM | MAX258ATA+ | IC; DRV; 0.5A; PUSH-PULL TRANSFORMER DRIVER FOR ISOLATED POWER SUPPLY; TDFN8-EP 2X3 |
+| 37 | U4 | - | 1 | 74HC08D | NXP | 74HC08D | IC; AND; QUAD 2-INPUT AND GATE; NSOIC14 |
+| 38 | VDD, VDDB, VIN1, VLOGIC1 | - | 4 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 39 | VIN | - | 1 | 1729018 | PHOENIX CONTACT | 1729018 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 2PINS |
+| 40 | PCB | - | 1 | MAX14919 | MAXIM | PCB | PCB:MAX14919 |
+| TOTAL |  |  | 96 |  |  |  |  |
 
 ## MAX14919 EV Kit Schematic Diagram
 
@@ -320,10 +320,10 @@ MAX14919 EV Kit PCB Layout - Silkscreen Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 9/20            | Initial release                                                                                                                                                                             | -               |
-|                 0 | 6/21            | Updated General Description , Features , Detailed Description of Hardware , MAX14919 EV Kit Bill of Materials , MAX14919 EV Kit Schematic Diagram , and MAX14919 EV Kit PCB Layout Diagrams | 1, 5, 7-11      |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/20 | Initial release | - |
+| 0 | 6/21 | Updated General Description , Features , Detailed Description of Hardware , MAX14919 EV Kit Bill of Materials , MAX14919 EV Kit Schematic Diagram , and MAX14919 EV Kit PCB Layout Diagrams | 1, 5, 7-11 |
 
 <!-- image -->
 

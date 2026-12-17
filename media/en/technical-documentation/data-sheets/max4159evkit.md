@@ -7,25 +7,25 @@ The EV kit comes with the MAX4159 installed. To evaluate  the  MAX4259,  simply 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1, C4        |     2 | 0.1µF, 10% ceramic capacitors                                               |
-| C2, C3        |     2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
-| IN0, IN1, OUT |     3 | SMA connectors                                                              |
-| R1, R2, R3    |     3 | 49.9 Ω , 1% resistors                                                       |
-| RF            |     1 | 430 Ω , 1% resistor                                                         |
-| RG            |     0 | Open                                                                        |
-| SW1           |     1 | DIP switch                                                                  |
-| U1            |     1 | MAX4159ESD                                                                  |
-| None          |     1 | MAX4159 data sheet                                                          |
-| None          |     1 | MAX4159 PC board                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 0.1µF, 10% ceramic capacitors |
+| C2, C3 | 2 | 10µF, 10V, 20% tantalum capacitors AVX TAJB106M010 or Sprague 293D106X0010B |
+| IN0, IN1, OUT | 3 | SMA connectors |
+| R1, R2, R3 | 3 | 49.9 Ω , 1% resistors |
+| RF | 1 | 430 Ω , 1% resistor |
+| RG | 0 | Open |
+| SW1 | 1 | DIP switch |
+| U1 | 1 | MAX4159ESD |
+| None | 1 | MAX4159 data sheet |
+| None | 1 | MAX4159 PC board |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE          | FAX            |
-|------------|----------------|----------------|
-| AVX        | (803) 946-0690 | (803) 626-3123 |
-| Sprague    | (603) 224-1961 | (603) 224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 
 <!-- image -->
 
@@ -43,8 +43,8 @@ The EV kit comes with the MAX4159 installed. To evaluate  the  MAX4259,  simply 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE    | BOARD TYPE    |
-|-----------------|----------------|---------------|
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
 | MAX4159EVKIT-SO | -40°C to +85°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
@@ -77,12 +77,12 @@ The MAX4159 EV kit layout is optimized for high-speed signals and low distortion
 
 Figure 1.  MAX4159 EV Kit Schematic
 
-| LOGIC   | SW1 SETTINGS              | SW1 SETTINGS                     |
-|---------|---------------------------|----------------------------------|
-| INPUTS  | LOGIC LOW                 | LOGIC HIGH                       |
-| A0      | Input channel 0 selected  | Input channel 1 selected         |
-| LE      | Input address transparent | Input address latched            |
-| EN      | Output enabled            | Output disabled (high impedance) |
+| LOGIC | SW1 SETTINGS | SW1 SETTINGS |
+| - | - | - |
+| INPUTS | LOGIC LOW | LOGIC HIGH |
+| A0 | Input channel 0 selected | Input channel 1 selected |
+| LE | Input address transparent | Input address latched |
+| EN | Output enabled | Output disabled (high impedance) |
 
 <!-- image -->
 

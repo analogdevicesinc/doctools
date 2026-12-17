@@ -26,8 +26,8 @@ The MAX31334 shield EV kit provides the hardware and software graphic user inter
 
 ## MAX31334 EV Kit Files
 
-| FILE              | DESCRIPTION                         |
-|-------------------|-------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX31334EVKIT.exe | Installs EV kit files onto computer |
 
 Ordering Information appears at end of data sheet.
@@ -78,38 +78,38 @@ Evaluates: MAX31334
 
 Table 1. Jumper Connection Guide
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                               |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------|
-| JU2      | 1 - 2*           | Connects VBAT pin to TP2.                                                                                 |
-| JU2      | 1 - 3            | Connects VBAT pin to GND.                                                                                 |
-|          | 1 - 4            | Connects VBAT pin to supercapacitor.                                                                      |
-| JU4      | 1 - 2*           | System VCC is powered by VCC_EXT at TP5.                                                                  |
-| JU4      | 2 - 3            | System VCC is powered by a +3.3V supply from Arm® Mbed ™ /Arduino®/PICO platform.                         |
-| JU6      | 1 - 2            | Connects INTA pin of U1 to ground.                                                                        |
-| JU6      | 1 - 3*           | Connects INTA pin of U1 to Mbed/Arduino/PICO platform through a level translator (U5)                     |
-| JU6      | 1 - 4            | Connects INTA pin of U1 to test point TP3 with a 10kΩ pullup resistor to system VCC.                      |
-| JU7      | 1 - 2*           | . System VCC connects to VCC pin of U1.                                                                   |
-| JU7      | OPEN             | Float VCC pin of U1. Connect an ammeter between pin 1 and pin 2 to measure the current consumption of U1. |
-| JU8      | 1 - 2            | System VCC powers U2 VCC pin.                                                                             |
-| JU8      | OPEN*            | Floats VCC pin of U2. Connect an ammeter between the pins of JU8 to measure the current.                  |
-| JU10     | 1 - 2*           | consumption of U2. Connects SDA pin of U1 and U2 to Mbed/Arduino/PICO platform for GUI control.           |
-| JU10     | OPEN             | Floats SDA pin for user's own I 2 C control.                                                              |
-| JU11     | 1 - 2*           | Connects SCL pin of U1 and U2 to Mbed/Arduino/PICO platform for GUI control.                              |
-| JU11     | OPEN             | Floats SCL pin for user's own I 2 C control.                                                              |
-| JU13     | 1 - 2*           | Connects power backup selection VBAT at JU2 to VBAT pin of U1.                                            |
-|          | OPEN             | Floats VBAT pin of U1 for user's signal input.                                                            |
-|          | 1 - 2            | Connects power backup selection VBAT at JU2 to VBAT pin of U2.                                            |
-| JU14     | OPEN*            | Floats VBAT pin of U2 for user's signal input.                                                            |
-| JU14     | 1-2*             | Connects INTB /CLKOUT pin of U1 to Mbed/Arduino/PICO platform for GUI control.                            |
-| JU16     | OPEN             | Floats INTB /CLKOUT pin for user's own control.                                                           |
-| JU16     | 1 - 2            | Connect SDA line to U2                                                                                    |
-| J5       | 2-3*             | Connect SDA line to U1                                                                                    |
-| J8       | 1 - 2            | Connect SCL line to U2                                                                                    |
-| J8       | 2-3*             | Connect SCL line to U1                                                                                    |
-|          | 1 - 2            | Connect INTA test point to U2                                                                             |
-| J9       | 2-3*             | Connect INTA test point to U1                                                                             |
-|          |                  | Connect INTB test point to U2                                                                             |
-| J10      | 1 - 2 2-3*       | Connect INTB test point to U1                                                                             |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1 - 2* | Connects VBAT pin to TP2. |
+| JU2 | 1 - 3 | Connects VBAT pin to GND. |
+|  | 1 - 4 | Connects VBAT pin to supercapacitor. |
+| JU4 | 1 - 2* | System VCC is powered by VCC_EXT at TP5. |
+| JU4 | 2 - 3 | System VCC is powered by a +3.3V supply from Arm® Mbed ™ /Arduino®/PICO platform. |
+| JU6 | 1 - 2 | Connects INTA pin of U1 to ground. |
+| JU6 | 1 - 3* | Connects INTA pin of U1 to Mbed/Arduino/PICO platform through a level translator (U5) |
+| JU6 | 1 - 4 | Connects INTA pin of U1 to test point TP3 with a 10kΩ pullup resistor to system VCC. |
+| JU7 | 1 - 2* | . System VCC connects to VCC pin of U1. |
+| JU7 | OPEN | Float VCC pin of U1. Connect an ammeter between pin 1 and pin 2 to measure the current consumption of U1. |
+| JU8 | 1 - 2 | System VCC powers U2 VCC pin. |
+| JU8 | OPEN* | Floats VCC pin of U2. Connect an ammeter between the pins of JU8 to measure the current. |
+| JU10 | 1 - 2* | consumption of U2. Connects SDA pin of U1 and U2 to Mbed/Arduino/PICO platform for GUI control. |
+| JU10 | OPEN | Floats SDA pin for user's own I 2 C control. |
+| JU11 | 1 - 2* | Connects SCL pin of U1 and U2 to Mbed/Arduino/PICO platform for GUI control. |
+| JU11 | OPEN | Floats SCL pin for user's own I 2 C control. |
+| JU13 | 1 - 2* | Connects power backup selection VBAT at JU2 to VBAT pin of U1. |
+|  | OPEN | Floats VBAT pin of U1 for user's signal input. |
+|  | 1 - 2 | Connects power backup selection VBAT at JU2 to VBAT pin of U2. |
+| JU14 | OPEN* | Floats VBAT pin of U2 for user's signal input. |
+| JU14 | 1-2* | Connects INTB /CLKOUT pin of U1 to Mbed/Arduino/PICO platform for GUI control. |
+| JU16 | OPEN | Floats INTB /CLKOUT pin for user's own control. |
+| JU16 | 1 - 2 | Connect SDA line to U2 |
+| J5 | 2-3* | Connect SDA line to U1 |
+| J8 | 1 - 2 | Connect SCL line to U2 |
+| J8 | 2-3* | Connect SCL line to U1 |
+|  | 1 - 2 | Connect INTA test point to U2 |
+| J9 | 2-3* | Connect INTA test point to U1 |
+|  |  | Connect INTB test point to U2 |
+| J10 | 1 - 2 2-3* | Connect INTB test point to U1 |
 
 System V CC  is labeled VCC on the PCB.
 
@@ -183,8 +183,8 @@ On the TimeStamp tab in the TimeStamp Configuration section, disable the TimeSta
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31334SHLD# | EV Kit |
 
 #Denotes RoHS-compliant.
@@ -195,42 +195,42 @@ Evaluates: MAX31334
 
 ## MAX31334 EV Kit Bill of Materials
 
-| REF DES                                   | MFG PART #               | VALUE          | DESCRIPTION                           |
-|-------------------------------------------|--------------------------|----------------|---------------------------------------|
-| C2, C7, C8, C15                           | CL05B105KQ5NQNC          | 1UF            | CAP; SMT (0402)                       |
-| C3, C5, C9, C16-C18                       | CL05B104KQ5NNN           | 0.1UF          | CAP; SMT (0402)                       |
-| C4, C11, C13, C19                         | C1005X7R1C104K050BC      | 0.1UF          | CAP; SMT (0402)                       |
-| C10, C12, C14, C20                        | C0402C103J3RAC           | 0.01UF         | CAP; SMT (0402)                       |
-| C23, C24                                  | C1608X7R1E104K080AA      | 0.1UF          | CAP; SMT (0603)                       |
-| J1, J2                                    |                          |                | CONNECTOR; 10PINS                     |
-| J5, J8-J10, JU4                           |                          |                | CONNECTOR; 3PINS                      |
-| J11, JU2, JU6                             |                          |                | CONNECTOR; 4PINS                      |
-| JU7, JU8, JU10, JU11, JU13, JU14, JU16    |                          |                | CONNECTOR; 2PINS                      |
-| R1, R2, R5, R10                           | ERJ-2GEJ103              | 10K            | RES; SMT (0402); 10K                  |
-| R3, R7-R9                                 | RC0402FR-0710KL          | 10K            | RES; SMT (0402); 10K                  |
-| R6                                        | RC0402JR-070RL           | 0              | RES; SMT (0402                        |
-| R11                                       | CRCW06030000Z0           | 0              | RES; SMT (0603                        |
-| SU2, SU4, SU6-SU8, SU10, SU11, SU13- SU16 |                          |                | TEST POINT                            |
-| SUPER-C                                   | KW-5R5C334-R             | 0.33F          | CAP; THROUGH HOLE- RADIAL LEAD; 0.33F |
-| SW1                                       | TL2230EEF140             |                | SWITCH                                |
-| TP1-TP3, TP5                              |                          |                | TEST POINT                            |
-| TP4, TP6, TP7                             |                          |                | TEST POINT                            |
-| TP10, TP13                                |                          |                | TEST POINT                            |
-| U1                                        | MAX31334EWC+             |                | ADI RTC IC WLP                        |
-| U2                                        | MAX31334ETB+             |                | ADI RTC IC QTFN                       |
-| U5, U6                                    | NLSX4373MUTAG            | NLSX4373MUTAG  | IC; LEVEL TRANSLATOR                  |
-| Y1, Y2                                    | NX2012SA-32.768K- EXS00A | 32.768KHZ XTAL | CRYSTAL; SMT; 32.768KHZ; 6PF          |
-| C1, C6                                    |                          |                | DO NOT INSTALL                        |
-| C21                                       |                          |                | DO NOT INSTALL                        |
-| C22                                       |                          |                | DO NOT INSTALL                        |
-| J3                                        |                          |                | DO NOT INSTALL                        |
-| J4                                        |                          |                | DO NOT INSTALL                        |
-| J6                                        |                          |                | DO NOT INSTALL                        |
-| J7                                        |                          |                | DO NOT INSTALL                        |
-| R4                                        |                          |                | DO NOT INSTALL                        |
-| U7                                        |                          |                | DO NOT INSTALL                        |
-| DS1, DS2                                  |                          |                | DO NOT INSTALL                        |
-| R12, R13                                  |                          |                | DO NOT INSTALL                        |
+| REF DES | MFG PART # | VALUE | DESCRIPTION |
+| - | - | - | - |
+| C2, C7, C8, C15 | CL05B105KQ5NQNC | 1UF | CAP; SMT (0402) |
+| C3, C5, C9, C16-C18 | CL05B104KQ5NNN | 0.1UF | CAP; SMT (0402) |
+| C4, C11, C13, C19 | C1005X7R1C104K050BC | 0.1UF | CAP; SMT (0402) |
+| C10, C12, C14, C20 | C0402C103J3RAC | 0.01UF | CAP; SMT (0402) |
+| C23, C24 | C1608X7R1E104K080AA | 0.1UF | CAP; SMT (0603) |
+| J1, J2 |  |  | CONNECTOR; 10PINS |
+| J5, J8-J10, JU4 |  |  | CONNECTOR; 3PINS |
+| J11, JU2, JU6 |  |  | CONNECTOR; 4PINS |
+| JU7, JU8, JU10, JU11, JU13, JU14, JU16 |  |  | CONNECTOR; 2PINS |
+| R1, R2, R5, R10 | ERJ-2GEJ103 | 10K | RES; SMT (0402); 10K |
+| R3, R7-R9 | RC0402FR-0710KL | 10K | RES; SMT (0402); 10K |
+| R6 | RC0402JR-070RL | 0 | RES; SMT (0402 |
+| R11 | CRCW06030000Z0 | 0 | RES; SMT (0603 |
+| SU2, SU4, SU6-SU8, SU10, SU11, SU13- SU16 |  |  | TEST POINT |
+| SUPER-C | KW-5R5C334-R | 0.33F | CAP; THROUGH HOLE- RADIAL LEAD; 0.33F |
+| SW1 | TL2230EEF140 |  | SWITCH |
+| TP1-TP3, TP5 |  |  | TEST POINT |
+| TP4, TP6, TP7 |  |  | TEST POINT |
+| TP10, TP13 |  |  | TEST POINT |
+| U1 | MAX31334EWC+ |  | ADI RTC IC WLP |
+| U2 | MAX31334ETB+ |  | ADI RTC IC QTFN |
+| U5, U6 | NLSX4373MUTAG | NLSX4373MUTAG | IC; LEVEL TRANSLATOR |
+| Y1, Y2 | NX2012SA-32.768K- EXS00A | 32.768KHZ XTAL | CRYSTAL; SMT; 32.768KHZ; 6PF |
+| C1, C6 |  |  | DO NOT INSTALL |
+| C21 |  |  | DO NOT INSTALL |
+| C22 |  |  | DO NOT INSTALL |
+| J3 |  |  | DO NOT INSTALL |
+| J4 |  |  | DO NOT INSTALL |
+| J6 |  |  | DO NOT INSTALL |
+| J7 |  |  | DO NOT INSTALL |
+| R4 |  |  | DO NOT INSTALL |
+| U7 |  |  | DO NOT INSTALL |
+| DS1, DS2 |  |  | DO NOT INSTALL |
+| R12, R13 |  |  | DO NOT INSTALL |
 
 ## MAX31334 Evaluation Kit
 
@@ -266,9 +266,9 @@ MAX31334 EV Kit PCB Layout -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/22 | Initial release | - |
 
 <!-- image -->
 

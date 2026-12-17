@@ -11,18 +11,18 @@ All three EV kits share the same PC board but have RF input matching components 
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE    | IC PACKAGE   | SOT TOP MARK   |
-|---------------|----------------|--------------|----------------|
-| MAX2680 EVKIT | -40°C to +85°C | 6 SOT23-6    | AAAR           |
-| MAX2681 EVKIT | -40°C to +85°C | 6 SOT23-6    | AAAS           |
-| MAX2682 EVKIT | -40°C to +85°C | 6 SOT23-6    | AAAT           |
+| PART | TEMP. RANGE | IC PACKAGE | SOT TOP MARK |
+| - | - | - | - |
+| MAX2680 EVKIT | -40°C to +85°C | 6 SOT23-6 | AAAR |
+| MAX2681 EVKIT | -40°C to +85°C | 6 SOT23-6 | AAAS |
+| MAX2682 EVKIT | -40°C to +85°C | 6 SOT23-6 | AAAT |
 
 ## Component Suppliers
 
-| SUPPLIER     | PHONE        | FAX          |
-|--------------|--------------|--------------|
-| AVX          | 803-946-0690 | 803-626-3123 |
-| Coilcraft    | 847-639-6400 | 847-639-1469 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
 | Toko America | 708-297-0070 | 708-699-1194 |
 
 ## Features
@@ -37,29 +37,29 @@ All three EV kits share the same PC board but have RF input matching components 
 
 ## Components Common to All Three EV Kits
 
-| DESIGNATION      |   QTY | DESCRIPTION                             |
-|------------------|-------|-----------------------------------------|
-| C1               |     1 | 270pF ceramic capacitor (0603)          |
-| C2               |     1 | 15pF ceramic capacitor (0603)           |
-| C3, C4, C6       |     3 | 1000pF ceramic capacitors (0603)        |
-| C5               |     1 | 10µF, 10V tantalum capacitor (0805)     |
-| C7, C8           |     2 | Open                                    |
-| L1               |     1 | 330nH inductor Coilcraft 1008HS-330TJBC |
-| R1               |     0 | Open                                    |
-| R2               |     0 | Not installed, short                    |
-| IF, LO, RF       |     3 | SMA connectors (edge mount)             |
-| JU1              |     1 | 3-pin header                            |
-| GND, V CC , SHDN |     3 | Eyelets                                 |
-| None             |     1 | MAX2680/MAX2681/MAX2682 PC board        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 270pF ceramic capacitor (0603) |
+| C2 | 1 | 15pF ceramic capacitor (0603) |
+| C3, C4, C6 | 3 | 1000pF ceramic capacitors (0603) |
+| C5 | 1 | 10µF, 10V tantalum capacitor (0805) |
+| C7, C8 | 2 | Open |
+| L1 | 1 | 330nH inductor Coilcraft 1008HS-330TJBC |
+| R1 | 0 | Open |
+| R2 | 0 | Not installed, short |
+| IF, LO, RF | 3 | SMA connectors (edge mount) |
+| JU1 | 1 | 3-pin header |
+| GND, V CC , SHDN | 3 | Eyelets |
+| None | 1 | MAX2680/MAX2681/MAX2682 PC board |
 
 ## MAX2680 EV Kit Additional Components
 
-| DESIGNATION   |   QTY | DESCRIPTION                      |
-|---------------|-------|----------------------------------|
-| Z1            |     1 | 270pF ceramic capacitor (0603)   |
-| Z2            |     1 | 22nH inductor Toko LL1608-FH22NJ |
-| Z3            |     0 | Open                             |
-| U1            |     1 | MAX2680EUT-T (6-pin SOT23)       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Z1 | 1 | 270pF ceramic capacitor (0603) |
+| Z2 | 1 | 22nH inductor Toko LL1608-FH22NJ |
+| Z3 | 0 | Open |
+| U1 | 1 | MAX2680EUT-T (6-pin SOT23) |
 
 1
 
@@ -67,12 +67,12 @@ All three EV kits share the same PC board but have RF input matching components 
 
 ## MAX2681 EV Kit Additional Components
 
-| DESIGNATION   |   QTY | DESCRIPTION                      |
-|---------------|-------|----------------------------------|
-| Z1            |     1 | 270pF ceramic capacitor (0603)   |
-| Z2            |     1 | 18nH inductor Toko LL1608-FHI8NJ |
-| Z3            |     0 | Open                             |
-| U1            |     1 | MAX2681EUT-T (6-pin SOT23)       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Z1 | 1 | 270pF ceramic capacitor (0603) |
+| Z2 | 1 | 18nH inductor Toko LL1608-FHI8NJ |
+| Z3 | 0 | Open |
+| U1 | 1 | MAX2681EUT-T (6-pin SOT23) |
 
 ## Quick Start
 
@@ -97,12 +97,12 @@ This section lists the recommended test equipment to verify  the  operation  of 
 
 ## MAX2682 EV Kit Additional Components
 
-| DESIGNATION   |   QTY | DESCRIPTION                      |
-|---------------|-------|----------------------------------|
-| Z1            |     1 | 1.5pF ceramic capacitor (0603)   |
-| Z2            |     1 | 270pF ceramic capacitor (0603)   |
-| Z3            |     1 | 10nH inductor Toko LL1608-FH10NJ |
-| U1            |     1 | MAX2682EUT-T (6-pin SOT23)       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Z1 | 1 | 1.5pF ceramic capacitor (0603) |
+| Z2 | 1 | 270pF ceramic capacitor (0603) |
+| Z3 | 1 | 10nH inductor Toko LL1608-FH10NJ |
+| U1 | 1 | MAX2682EUT-T (6-pin SOT23) |
 
 - quency to 970MHz and output power level to -5dBm.
 - 5) Use a third 50 Ω SMA cable to connect the IF connector of the EV kit to the spectrum analyzer. Take care to use quality connector adapters for the spectrum analyzer's input. Avoid the use of BNCtype connectors due to their high VSWR while operating in the GHz range.

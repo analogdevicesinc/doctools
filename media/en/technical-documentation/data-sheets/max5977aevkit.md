@@ -35,21 +35,21 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                                                                               |   QTY | DESCRIPTION                                                            |
-|-------------------------------------------------------------------------------------------|-------|------------------------------------------------------------------------|
-| 2.5V_CAL, CALSENSE, FAULT , FCOMP, GATE, IN, OV, PG, PWR, REG, SCOMP, SENSE, TP1, TP3, UV |    15 | Small red test points                                                  |
-| C1, C8, C9, C13, C14, C16                                                                 |     6 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) Murata GRM188R61H104K |
-| C2, C15                                                                                   |     0 | Not installed, ceramic capacitors (0603)                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| 2.5V_CAL, CALSENSE, FAULT , FCOMP, GATE, IN, OV, PG, PWR, REG, SCOMP, SENSE, TP1, TP3, UV | 15 | Small red test points |
+| C1, C8, C9, C13, C14, C16 | 6 | 0.1 F F Q 10%, 50V X5R ceramic capacitors (0603) Murata GRM188R61H104K |
+| C2, C15 | 0 | Not installed, ceramic capacitors (0603) |
 
 <!-- image -->
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C3            |     1 | 1000pF Q 5%, 50V X5R ceramic capacitor (0603) Murata GRM1885C1H102J   |
-| C4, C5, C10   |     3 | 1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105K  |
-| C6, C7        |     2 | 10 F F Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
-| C11           |     1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106K |
-| C12           |     0 | Not installed, ceramic capacitor (0805)                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C3 | 1 | 1000pF Q 5%, 50V X5R ceramic capacitor (0603) Murata GRM1885C1H102J |
+| C4, C5, C10 | 3 | 1 F F Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105K |
+| C6, C7 | 2 | 10 F F Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
+| C11 | 1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106K |
+| C12 | 0 | Not installed, ceramic capacitor (0805) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -61,49 +61,49 @@ Maxim Integrated Products
 
 ## Component List (continued)
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                                                   |
-|---------------------|-------|---------------------------------------------------------------------------------------------------------------|
-| D1                  |     1 | 5A, 40V Schottky rectifier (SMC) Diodes Inc. B540C                                                            |
-| D2                  |     1 | 3.9V zener diode (PowerDI ® 323) Diodes Inc. PD3Z284C3V9-7                                                    |
-| D3                  |     1 | 20V, 600W unidirectional TVS (SMB) Diodes Inc. SMBJ18A (Top Mark: LT)                                         |
-| D4                  |     1 | Red LED (1206)                                                                                                |
-| D5                  |     1 | Green LED (1206)                                                                                              |
-| GND (x2), VIN, VOUT |     4 | Screw terminals                                                                                               |
-| JU1, JU3            |     2 | 3-pin headers                                                                                                 |
-| JU2                 |     1 | 2-pin header                                                                                                  |
-| N1, N2              |     2 | 25V, 100A n-channel MOSFETs (LFPAK) NXP Semi PSMN1R2-25YL                                                     |
-| N3                  |     1 | Single n-channel logic-level MOSFET (SOT23) Central Semi 2N7002                                               |
-| P1                  |     1 | Single p-channel logic-level MOSFET (SOT23) Fairchild Semi NDS0605                                            |
-| Q1                  |     1 | npn transistor (SOT523) Fairchild MMBT2222ATCT (Top Mark: A02), or Diodes Inc. MMBT22AT-7-F (Top Mark: IP_ _) |
-| R1, R2              |     2 | 249 I Q 5% resistors (0805)                                                                                   |
-| R3, R4, R24         |     0 | Not installed, resistors (0603)                                                                               |
-| R5, R14             |     2 | 100k I Q 1% resistors (0603)                                                                                  |
-| R6                  |     1 | 453 I Q 1% resistor (0603)                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 5A, 40V Schottky rectifier (SMC) Diodes Inc. B540C |
+| D2 | 1 | 3.9V zener diode (PowerDI ® 323) Diodes Inc. PD3Z284C3V9-7 |
+| D3 | 1 | 20V, 600W unidirectional TVS (SMB) Diodes Inc. SMBJ18A (Top Mark: LT) |
+| D4 | 1 | Red LED (1206) |
+| D5 | 1 | Green LED (1206) |
+| GND (x2), VIN, VOUT | 4 | Screw terminals |
+| JU1, JU3 | 2 | 3-pin headers |
+| JU2 | 1 | 2-pin header |
+| N1, N2 | 2 | 25V, 100A n-channel MOSFETs (LFPAK) NXP Semi PSMN1R2-25YL |
+| N3 | 1 | Single n-channel logic-level MOSFET (SOT23) Central Semi 2N7002 |
+| P1 | 1 | Single p-channel logic-level MOSFET (SOT23) Fairchild Semi NDS0605 |
+| Q1 | 1 | npn transistor (SOT523) Fairchild MMBT2222ATCT (Top Mark: A02), or Diodes Inc. MMBT22AT-7-F (Top Mark: IP_ _) |
+| R1, R2 | 2 | 249 I Q 5% resistors (0805) |
+| R3, R4, R24 | 0 | Not installed, resistors (0603) |
+| R5, R14 | 2 | 100k I Q 1% resistors (0603) |
+| R6 | 1 | 453 I Q 1% resistor (0603) |
 
 <!-- image -->
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| R7            |     1 | 825 I Q 1% resistor (0603)                                                |
-| R8            |     1 | 0.5m I Q 1%, 3W sense resistor (3921) Vishay/Dale WSL3921L5000FEA         |
-| R9, R13       |     2 | 20.0k I Q 1% resistors (0603)                                             |
-| R10           |     1 | 49.9 I Q 1% resistor (0603)                                               |
-| R11           |     1 | 4.12k I Q 1% resistor (0603)                                              |
-| R12           |     1 | 4.99k I Q 1% resistor (0603)                                              |
-| R15, R21, R22 |     3 | 100k I Q 5% resistors (0603)                                              |
-| R16           |     1 | 7.15k I Q 1% resistor (0603)                                              |
-| R17, R18      |     2 | 1 I Q 5% resistors (0603)                                                 |
-| R19           |     1 | 10 I Q 5% resistor (0603)                                                 |
-| R20           |     1 | 1k I Q 1% resistor (0603)                                                 |
-| R23           |     1 | 0 I Q 5% resistor (0603)                                                  |
-| SW1, SW2      |     2 | 3-position, top-slide DIP switches                                        |
-| TP2, TP4-TP7  |     5 | Small black test points                                                   |
-| U1            |     1 | Hot-swap controller (20 TQFN-EP) Maxim MAX5977AETP+                       |
-| U2            |     1 | 2.5V voltage reference (6 SOT23) Maxim MAX6033AAUT25#G16 (Top Mark: ABDF) |
-| U3            |     1 | High-precision op amp (6 SOT23) Maxim MAX4236EUT+ (Top Mark: AAUV)        |
-| U4            |     1 | 3.3V 50mA linear regulator (8 SO-EP) Maxim MAX15006AASA+                  |
-| -             |     3 | Shunts (JU1, JU2, JU3)                                                    |
-| -             |     1 | PCB: MAX5977A EVALUATION KIT#                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7 | 1 | 825 I Q 1% resistor (0603) |
+| R8 | 1 | 0.5m I Q 1%, 3W sense resistor (3921) Vishay/Dale WSL3921L5000FEA |
+| R9, R13 | 2 | 20.0k I Q 1% resistors (0603) |
+| R10 | 1 | 49.9 I Q 1% resistor (0603) |
+| R11 | 1 | 4.12k I Q 1% resistor (0603) |
+| R12 | 1 | 4.99k I Q 1% resistor (0603) |
+| R15, R21, R22 | 3 | 100k I Q 5% resistors (0603) |
+| R16 | 1 | 7.15k I Q 1% resistor (0603) |
+| R17, R18 | 2 | 1 I Q 5% resistors (0603) |
+| R19 | 1 | 10 I Q 5% resistor (0603) |
+| R20 | 1 | 1k I Q 1% resistor (0603) |
+| R23 | 1 | 0 I Q 5% resistor (0603) |
+| SW1, SW2 | 2 | 3-position, top-slide DIP switches |
+| TP2, TP4-TP7 | 5 | Small black test points |
+| U1 | 1 | Hot-swap controller (20 TQFN-EP) Maxim MAX5977AETP+ |
+| U2 | 1 | 2.5V voltage reference (6 SOT23) Maxim MAX6033AAUT25#G16 (Top Mark: ABDF) |
+| U3 | 1 | High-precision op amp (6 SOT23) Maxim MAX4236EUT+ (Top Mark: AAUV) |
+| U4 | 1 | 3.3V 50mA linear regulator (8 SO-EP) Maxim MAX15006AASA+ |
+| - | 3 | Shunts (JU1, JU2, JU3) |
+| - | 1 | PCB: MAX5977A EVALUATION KIT# |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -117,13 +117,13 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -183,11 +183,11 @@ The IC integrates a charge pump that drives the GATE pin  to  5V  above  the  SO
 
 Table 1. U4 Input Power Source (JU1)
 
-| SHUNT POSITION   | U4 IN PIN         | U4 INPUT POWER SOURCE   |
-|------------------|-------------------|-------------------------|
-| 1-2              | Connected to VIN  | VIN                     |
-| 2-3              | Connected to VOUT | VOUT                    |
-| Not installed    | Not connected     | No power applied        |
+| SHUNT POSITION | U4 IN PIN | U4 INPUT POWER SOURCE |
+| - | - | - |
+| 1-2 | Connected to VIN | VIN |
+| 2-3 | Connected to VOUT | VOUT |
+| Not installed | Not connected | No power applied |
 
 <!-- image -->
 
@@ -209,17 +209,17 @@ The EV kit circuit features an option to select the power source for the IC's PW
 
 ## Table 2. VIO Digital Supply Selection (JU2)
 
-| SHUNT POSITION   | VIO DIGITAL SUPPLY                               |
-|------------------|--------------------------------------------------|
-| Installed        | 3.3V                                             |
-| Not installed*   | External voltage applied at VIO and GND PCB pads |
+| SHUNT POSITION | VIO DIGITAL SUPPLY |
+| - | - |
+| Installed | 3.3V |
+| Not installed* | External voltage applied at VIO and GND PCB pads |
 
 ## Table 3. PWR Input Configuration (JU3)
 
-| SHUNT POSITION   | IC PWR PIN                   | PWR INPUT RANGE (V)   |
-|------------------|------------------------------|-----------------------|
-| 1-2              | Connected to VIN through R19 | 2.7 to 16             |
-| 2-3              | Connected to VIO through R19 | 2.7 to 5.5            |
+| SHUNT POSITION | IC PWR PIN | PWR INPUT RANGE (V) |
+| - | - | - |
+| 1-2 | Connected to VIN through R19 | 2.7 to 16 |
+| 2-3 | Connected to VIO through R19 | 2.7 to 5.5 |
 
 Note: The IC requires a minimum 2.7V at the PWR input for operation.
 
@@ -285,10 +285,10 @@ The EV kit can also be used to evaluate the MAX5977B autoretry hot-swap controll
 
 ## Table 4. Calibration Mode Configuration (SW1)
 
-| POSITION   | CAL PIN                      | EV KIT OPERATION                                                       |
-|------------|------------------------------|------------------------------------------------------------------------|
-| On         | Connected to VIO through R22 | Calibration mode: Transconductance gain applied across IN and CALSENSE |
-| Off        | Connected to ground          | Transconductance gain applied across resistor R8                       |
+| POSITION | CAL PIN | EV KIT OPERATION |
+| - | - | - |
+| On | Connected to VIO through R22 | Calibration mode: Transconductance gain applied across IN and CALSENSE |
+| Off | Connected to ground | Transconductance gain applied across resistor R8 |
 
 <!-- image -->
 
@@ -372,8 +372,8 @@ Figure 6. MAX5977A EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5977AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -386,8 +386,8 @@ Figure 6. MAX5977A EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

@@ -5,26 +5,26 @@ The MAX1450 evaluation kit (EV kit) demonstrates silicon piezoresistive sensor c
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                   |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 0.1µF ceramic capacitors                                                                                                                                      |
-| C4            |     1 | 0.01µF ceramic capacitor                                                                                                                                      |
-| D1            |     1 | 6.2V, 500mW, surface-mount zener diode                                                                                                                        |
-| JU1, JU2      |     0 | Open                                                                                                                                                          |
-| P1, P2        |     2 | 4-pin headers                                                                                                                                                 |
-| P3, P4        |     2 | 10-pin headers                                                                                                                                                |
-| R1-R5         |     5 | 1M Ω ±5% resistors (1206)                                                                                                                                     |
-| R6, R8-R11    |     0 | Open                                                                                                                                                          |
-| SW1           |     1 | Five-position SPST dip switch                                                                                                                                 |
-| S1            |     1 | Sensor site 1 Lucas NovaSensor NPH-8-100GH (TO-8, 100kPa gauge) Other possible sensors: Sentir AP-301 (modified TO-5) or IC sensors models 10/20/30/40 (TO-8) |
-| S2            |     0 | Sensor site 2 Sensym SDX and ISO series, IC sensors LP series, or Lucas NovaSensor NPI series                                                                 |
-| U1            |     1 | Maxim MAX1450CAP (20-pin SSOP)                                                                                                                                |
-| VR1, VR2, VR3 |     3 | 50k Ω trim potentiometers                                                                                                                                     |
-| VR4           |     1 | 500k Ω trim potentiometer (supplied but not mounted)                                                                                                          |
-| VR5           |     1 | 100k Ω trim potentiometer                                                                                                                                     |
-| None          |     1 | PC board                                                                                                                                                      |
-| None          |     1 | MAX1450 EV kit data sheet                                                                                                                                     |
-| None          |     1 | MAX1450 data sheet                                                                                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 0.1µF ceramic capacitors |
+| C4 | 1 | 0.01µF ceramic capacitor |
+| D1 | 1 | 6.2V, 500mW, surface-mount zener diode |
+| JU1, JU2 | 0 | Open |
+| P1, P2 | 2 | 4-pin headers |
+| P3, P4 | 2 | 10-pin headers |
+| R1-R5 | 5 | 1M Ω ±5% resistors (1206) |
+| R6, R8-R11 | 0 | Open |
+| SW1 | 1 | Five-position SPST dip switch |
+| S1 | 1 | Sensor site 1 Lucas NovaSensor NPH-8-100GH (TO-8, 100kPa gauge) Other possible sensors: Sentir AP-301 (modified TO-5) or IC sensors models 10/20/30/40 (TO-8) |
+| S2 | 0 | Sensor site 2 Sensym SDX and ISO series, IC sensors LP series, or Lucas NovaSensor NPI series |
+| U1 | 1 | Maxim MAX1450CAP (20-pin SSOP) |
+| VR1, VR2, VR3 | 3 | 50k Ω trim potentiometers |
+| VR4 | 1 | 500k Ω trim potentiometer (supplied but not mounted) |
+| VR5 | 1 | 100k Ω trim potentiometer |
+| None | 1 | PC board |
+| None | 1 | MAX1450 EV kit data sheet |
+| None | 1 | MAX1450 data sheet |
 
 NovaSensor is a registered trademark of Lucas Varity.
 
@@ -42,9 +42,9 @@ NovaSensor is a registered trademark of Lucas Varity.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE     | IC PACKAGE   |
-|--------------|-----------------|--------------|
-| MAX1450EVKIT | -40°C to +125°C | 20 SSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1450EVKIT | -40°C to +125°C | 20 SSOP |
 
 ## Quick Start
 
@@ -104,14 +104,14 @@ Put the board in an environmental chamber and test the board over any temperatur
 
 ## Table 1. Sensor Requirements for EV Kit
 
-| PARAMETER            | VALUE                              | DESCRIPTION                                                                                                                                                          |
-|----------------------|------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bridge Resistance    | 5k Ω (typ)                         | Sensor input impedance at +25°C                                                                                                                                      |
-| Resistance Tempco    | TCR > &#124; TCS &#124;            | The sensor input impedance tempco must exceed the absolute value of the sensor pressure- sensitivity tempco.                                                         |
-| Pressure Sensitivity | ~10 to 30 mV/V/FSO                 | Differential output FSO, per volt of sensor excitation                                                                                                               |
-| Sensitivity Tempco   | TCS < 0                            | The sensitivity tempco must be negative.                                                                                                                             |
-| Sensor Offset        | &#124; V OFFSET &#124; < 100mV     | The sensor offset voltage (absolute value) at minimum gain must be less than about 100mV. At higher gains, the offset must be proportionately smaller.               |
-| Offset Tempco        | &#124;OTC&#124;< &#124; TCS &#124; | The absolute value of the sensor offset tempco must be less than the absolute value of its sensitivity tempco, when both are expressed in terms of the sensor's FSO. |
+| PARAMETER | VALUE | DESCRIPTION |
+| - | - | - |
+| Bridge Resistance | 5k Ω (typ) | Sensor input impedance at +25°C |
+| Resistance Tempco | TCR > &#124; TCS &#124; | The sensor input impedance tempco must exceed the absolute value of the sensor pressure- sensitivity tempco. |
+| Pressure Sensitivity | ~10 to 30 mV/V/FSO | Differential output FSO, per volt of sensor excitation |
+| Sensitivity Tempco | TCS < 0 | The sensitivity tempco must be negative. |
+| Sensor Offset | &#124; V OFFSET &#124; < 100mV | The sensor offset voltage (absolute value) at minimum gain must be less than about 100mV. At higher gains, the offset must be proportionately smaller. |
+| Offset Tempco | &#124;OTC&#124;< &#124; TCS &#124; | The absolute value of the sensor offset tempco must be less than the absolute value of its sensitivity tempco, when both are expressed in terms of the sensor's FSO. |
 
 Most of the error after compensation is due to sensor drift  and  nonrepeatable behavior. To understand the source of these errors, monitor the low-level sensor output using the P1 sensor connector to separate sensor errors  from  MAX1450 errors. To avoid attenuating the sensor output signal, take this measurement using a multimeter with an input impedance &gt;10M Ω .
 
@@ -167,18 +167,18 @@ This procedure describes how to calibrate at a single temperature. The following
 
 ## Table 2. Initial Settings
 
-| PARAMETER   | FUNCTION         | INITIAL SETTING                                          | DESCRIPTION                                                 |
-|-------------|------------------|----------------------------------------------------------|-------------------------------------------------------------|
-| SW1-1       | PGA LSB          | Off (open)                                               | Minimum gain                                                |
-| SW1-2       | PGA NSB          | Off (open)                                               | Minimum gain                                                |
-| SW1-3       | PGA MSB          | Off (open)                                               | Minimum gain                                                |
-| SW1-4       | Offset Sign      | On (closed)                                              | Sign bit is set to positive.                                |
-| SW1-5       | Offset TC Sign   | On (closed)                                              | Sign bit is set to positive.                                |
-| VR1         | Offset TC Adjust | Fully CCW                                                | No offset TC correction is performed. V OFFSET , pin 9 = 0. |
-| VR2         | Offset Adjust    | Fully CCW                                                | No offset correction is added. V OFFTC , pin 8 = 0.         |
-| VR3         | FSO Adjust       | Approximately midscale                                   | Sets initial V ISRC to ~2.5V.                               |
-| VR4         | FSO TC Adjust    | Do not install VR4 unless compensating over temperature. | No FSO TC adjustment                                        |
-| VR5         | R ISRC Adjust    | Approximately midscale                                   | Sets initial R ISRC to ~ 50k Ω .                            |
+| PARAMETER | FUNCTION | INITIAL SETTING | DESCRIPTION |
+| - | - | - | - |
+| SW1-1 | PGA LSB | Off (open) | Minimum gain |
+| SW1-2 | PGA NSB | Off (open) | Minimum gain |
+| SW1-3 | PGA MSB | Off (open) | Minimum gain |
+| SW1-4 | Offset Sign | On (closed) | Sign bit is set to positive. |
+| SW1-5 | Offset TC Sign | On (closed) | Sign bit is set to positive. |
+| VR1 | Offset TC Adjust | Fully CCW | No offset TC correction is performed. V OFFSET , pin 9 = 0. |
+| VR2 | Offset Adjust | Fully CCW | No offset correction is added. V OFFTC , pin 8 = 0. |
+| VR3 | FSO Adjust | Approximately midscale | Sets initial V ISRC to ~2.5V. |
+| VR4 | FSO TC Adjust | Do not install VR4 unless compensating over temperature. | No FSO TC adjustment |
+| VR5 | R ISRC Adjust | Approximately midscale | Sets initial R ISRC to ~ 50k Ω . |
 
 ## Determining and Setting the Ideal Sensor Excitation Voltage at T1
 

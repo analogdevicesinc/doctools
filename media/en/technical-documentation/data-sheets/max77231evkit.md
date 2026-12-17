@@ -52,10 +52,10 @@ The EV kit is a fully assembled and tested surface mount circuit board. Follow t
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | DEFAULT SHUNT POSITION   | MODE                 |
-|----------|--------------------------|----------------------|
-| JU1      | 1-2                      | Active Discharge Off |
-| JU2      | 1-2                      | Power On             |
+| JUMPER | DEFAULT SHUNT POSITION | MODE |
+| - | - | - |
+| JU1 | 1-2 | Active Discharge Off |
+| JU2 | 1-2 | Power On |
 
 <!-- image -->
 
@@ -79,12 +79,12 @@ The  MAX77231  can  be  disabled  with/without  active discharge. See Table 2 fo
 
 ## Table 2. MAX77231 Enable Truth Table
 
-| JU1             | JU1   | JU2             | JU2   | POWER STATE   | ACTIVE    |
-|-----------------|-------|-----------------|-------|---------------|-----------|
-| JUMPER POSITION | ENM   | JUMPER POSITION | ENS   |               | DISCHARGE |
-| 2-3             | 0     | X               | X     | Power Down    | ON        |
-| 1-2             | 1     | 2-3             | 0     | Power Down    | OFF       |
-| 1-2             | 1     | 1-2             | 1     | Active        | OFF       |
+| JU1 | JU1 | JU2 | JU2 | POWER STATE | ACTIVE |
+| - | - | - | - | - | - |
+| JUMPER POSITION | ENM | JUMPER POSITION | ENS |  | DISCHARGE |
+| 2-3 | 0 | X | X | Power Down | ON |
+| 1-2 | 1 | 2-3 | 0 | Power Down | OFF |
+| 1-2 | 1 | 1-2 | 1 | Active | OFF |
 
 │
 
@@ -96,10 +96,10 @@ Note, however, that only OUT (and not BST) is overload protected. A short at V B
 
 ## Component Suppliers
 
-| SUPPLIER    | WEBSITE         |
-|-------------|-----------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Taiyo Yuden | www.t-yuden.com |
-| Cyntec      | www.cyntec.com  |
+| Cyntec | www.cyntec.com |
 
 Note: Indicate that you are ordering the MAX77231 EV kit when contacting these suppliers.
 
@@ -116,8 +116,8 @@ Evaluates: MAX77231
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX77231EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -126,9 +126,9 @@ Evaluates: MAX77231
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -138,22 +138,22 @@ Maxim Integrated cannot assume responsibility for use of any circuitry other tha
 
 Evaluates: MAX77231
 
-| TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                                                                         | TITLE: Bill of Materials                                |
-|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
-| DATE: 12/11/2015                                        | DATE: 12/11/2015                                        | DATE: 12/11/2015                                        | DATE: 12/11/2015                                        | DATE: 12/11/2015                                        | DATE: 12/11/2015                                        | DATE: 12/11/2015                                        | DATE: 12/11/2015                                                                                                 | DATE: 12/11/2015                                        |
-| DESIGN: max77231_evkit_b                                | DESIGN: max77231_evkit_b                                | DESIGN: max77231_evkit_b                                | DESIGN: max77231_evkit_b                                | DESIGN: max77231_evkit_b                                | DESIGN: max77231_evkit_b                                | DESIGN: max77231_evkit_b                                | DESIGN: max77231_evkit_b                                                                                         | DESIGN: max77231_evkit_b                                |
-| NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE                                                          | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE |
-| ITEM                                                    | REF_DES                                                 | DNI/DNP                                                 | QTY                                                     | MFG PART #                                              | MANUFACTURER                                            | VALUE                                                   | DESCRIPTION                                                                                                      | COMMENTS                                                |
-| 1                                                       | C1                                                      | -                                                       | 1                                                       | LMK107BJ225KA                                           | TAIYO YUDEN                                             | 2.2UF                                                   | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG= - 55 DEGC TO +85 DEGC; TC=X5R                      |                                                         |
-| 2                                                       | C2, C3                                                  | -                                                       | 2                                                       | C1608X5R1E225K; TMK107ABJ225KA - T; TMK107BJ225KA       | TDK/TAIYO YUDEN                                         | 2.2UF                                                   | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; MODEL=; TG= - 55 DEGC TO +85 DEGC; TC=X5R              |                                                         |
-| 3                                                       | ENM, ENS, VBST                                          | -                                                       | 3                                                       | 5000                                                    | KEYSTONE                                                | N/A                                                     | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |                                                         |
-| 4                                                       | GND, VIN, PGND, VOUT                                    | -                                                       | 4                                                       | 9020 BUSS                                               | WEICO WIRE                                              | MAXIMPAD                                                | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE - S; 20AWG                       |                                                         |
-| 5                                                       | JU1, JU2                                                | -                                                       | 2                                                       | PEC03SAAN                                               | SULLINS                                                 | PEC03SAAN                                               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                        |                                                         |
-| 6                                                       | L1                                                      | -                                                       | 1                                                       | PSB12101T - 1R0MSD                                      | CYNTEC                                                  | 1UH                                                     | INDUCTOR; SMT; MAGNETICALLY SHIELDED; 1UH; TOL=+/ - 20%; 1.12A                                                   |                                                         |
-| 7                                                       | U1                                                      | -                                                       | 1                                                       | MAX77231EZL+                                            | MAXIM                                                   | MAX77231EZL +                                           | IC; VREG; ULTRA LOW NOISE BOOST REGULATOR; WLP9                                                                  |                                                         |
-| 8                                                       | H1                                                      | DNP                                                     | 0                                                       | PEC06SAAN                                               | SULLINS ELECTRONICS CORP.                               | PEC06SAAN                                               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS                                                        |                                                         |
-| 9                                                       | PCB                                                     | -                                                       | 1                                                       | MAX77231                                                | MAXIM                                                   | PCB                                                     | PCB Board:MAX77231 EVALUATION KIT                                                                                |                                                         |
-| TOTAL                                                   |                                                         |                                                         | 15                                                      |                                                         |                                                         |                                                         |                                                                                                                  |                                                         |
+| TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials |
+| - | - | - | - | - | - | - | - | - |
+| DATE: 12/11/2015 | DATE: 12/11/2015 | DATE: 12/11/2015 | DATE: 12/11/2015 | DATE: 12/11/2015 | DATE: 12/11/2015 | DATE: 12/11/2015 | DATE: 12/11/2015 | DATE: 12/11/2015 |
+| DESIGN: max77231_evkit_b | DESIGN: max77231_evkit_b | DESIGN: max77231_evkit_b | DESIGN: max77231_evkit_b | DESIGN: max77231_evkit_b | DESIGN: max77231_evkit_b | DESIGN: max77231_evkit_b | DESIGN: max77231_evkit_b | DESIGN: max77231_evkit_b |
+| NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| 1 | C1 | - | 1 | LMK107BJ225KA | TAIYO YUDEN | 2.2UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG= - 55 DEGC TO +85 DEGC; TC=X5R |  |
+| 2 | C2, C3 | - | 2 | C1608X5R1E225K; TMK107ABJ225KA - T; TMK107BJ225KA | TDK/TAIYO YUDEN | 2.2UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; MODEL=; TG= - 55 DEGC TO +85 DEGC; TC=X5R |  |
+| 3 | ENM, ENS, VBST | - | 3 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 4 | GND, VIN, PGND, VOUT | - | 4 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE - S; 20AWG |  |
+| 5 | JU1, JU2 | - | 2 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |  |
+| 6 | L1 | - | 1 | PSB12101T - 1R0MSD | CYNTEC | 1UH | INDUCTOR; SMT; MAGNETICALLY SHIELDED; 1UH; TOL=+/ - 20%; 1.12A |  |
+| 7 | U1 | - | 1 | MAX77231EZL+ | MAXIM | MAX77231EZL + | IC; VREG; ULTRA LOW NOISE BOOST REGULATOR; WLP9 |  |
+| 8 | H1 | DNP | 0 | PEC06SAAN | SULLINS ELECTRONICS CORP. | PEC06SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS |  |
+| 9 | PCB | - | 1 | MAX77231 | MAXIM | PCB | PCB Board:MAX77231 EVALUATION KIT |  |
+| TOTAL |  |  | 15 |  |  |  |  |  |
 
 <!-- image -->
 

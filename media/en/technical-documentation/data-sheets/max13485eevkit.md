@@ -9,24 +9,24 @@ The  MAX13485E  EV  kit  PCB  comes  with  a MAX13485EELA+ installed. Contact th
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                     |
-|----------------|-------|-----------------------------------------------------------------|
-| C1             |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
-| C2             |     1 | 1µF ±20%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105M   |
-| J1             |     1 | 2-position terminal block                                       |
-| JU1, JU2, JU3  |     3 | 2-pin headers                                                   |
-| R1             |     1 | 120 Ω ±5% resistor (1206)                                       |
-| R2, R3, R4, R5 |     4 | Not installed, resistors (0603)                                 |
-| TP1, TP2       |     2 | Not installed, test points                                      |
-| U1             |     1 | RS-485 half-duplex transceiver (8 µDFN) Maxim MAX13485EELA+     |
-| -              |     3 | Shunts                                                          |
-| -              |     1 | PCB: MAX13485E Evaluation Kit+                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
+| C2 | 1 | 1µF ±20%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105M |
+| J1 | 1 | 2-position terminal block |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| R1 | 1 | 120 Ω ±5% resistor (1206) |
+| R2, R3, R4, R5 | 4 | Not installed, resistors (0603) |
+| TP1, TP2 | 2 | Not installed, test points |
+| U1 | 1 | RS-485 half-duplex transceiver (8 µDFN) Maxim MAX13485EELA+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX13485E Evaluation Kit+ |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK Corp.  | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX13485E when contacting this component supplier.
 
@@ -38,8 +38,8 @@ Features
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13485EEVKIT+ | EV Kit |
 
 ## Quick Start
@@ -71,14 +71,14 @@ The MAX13485E EV kit is fully assembled and tested. Follow the steps below to ve
 
 ## Table 1. Jumper Table (JU1, JU2, JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                    |
-|----------|------------------|------------------------------------------------------------------------------------------------|
-| JU1      | Open             | Does not connect the 120 Ω resistor differentially between A and B                             |
-| JU1      | Closed*          | Connects the 120 Ω resistor differentially between A and B                                     |
-| JU2      | Open*            | R2 and R5 not connected                                                                        |
-| JU2      | Closed           | Connects A and B through R2 and R5 if populated for testing custom termination and common-mode |
-| JU3      | Open             | Keeps DE and RE electrically separate                                                          |
-| JU3      | Closed*          | Shorts DE and RE                                                                               |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Open | Does not connect the 120 Ω resistor differentially between A and B |
+| JU1 | Closed* | Connects the 120 Ω resistor differentially between A and B |
+| JU2 | Open* | R2 and R5 not connected |
+| JU2 | Closed | Connects A and B through R2 and R5 if populated for testing custom termination and common-mode |
+| JU3 | Open | Keeps DE and RE electrically separate |
+| JU3 | Closed* | Shorts DE and RE |
 
 ## Detailed Description of Hardware
 

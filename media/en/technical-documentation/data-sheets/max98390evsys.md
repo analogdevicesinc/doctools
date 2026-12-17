@@ -195,17 +195,17 @@ Figure 4. Communication Tool Bar
 
 ## Table 1. Communication Tool Bar Controls
 
-| CONTROL                  | FUNCTION                                                                                                                                                                                                                                                                                                                                          |
-|--------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| On                       | Press to set the Global Enable bit (EN). This enables the device.                                                                                                                                                                                                                                                                                 |
-| Off                      | Press to clear the Global Enable bit (EN). This disables the device. Note: The software can communicate with a disabled device, as long as its I 2 C interface remains active.                                                                                                                                                                    |
-| Active Device            | Provides a list of detected I 2 C addresses. The displayed address is the active device.                                                                                                                                                                                                                                                          |
-| Connect/Disconnect       | See the Hardware Connection section for additional details.                                                                                                                                                                                                                                                                                       |
-| Connect                  | Detected addresses are shown in the Active Device drop-down list.                                                                                                                                                                                                                                                                                 |
-| Disconnect               | Press to disconnect from the USB control interface.                                                                                                                                                                                                                                                                                               |
-| Read All                 | Press to initiate a read of all device registers. The Control Registers and Block Diagram tabs are updated to reflect the read data.                                                                                                                                                                                                              |
-| Write All                | Press to initiate a write to all device registers, using the settings shown on the Control Registers tab.                                                                                                                                                                                                                                         |
-| Reset                    | Press to reset device registers to their power-on-reset (POR) state.                                                                                                                                                                                                                                                                              |
+| CONTROL | FUNCTION |
+| - | - |
+| On | Press to set the Global Enable bit (EN). This enables the device. |
+| Off | Press to clear the Global Enable bit (EN). This disables the device. Note: The software can communicate with a disabled device, as long as its I 2 C interface remains active. |
+| Active Device | Provides a list of detected I 2 C addresses. The displayed address is the active device. |
+| Connect/Disconnect | See the Hardware Connection section for additional details. |
+| Connect | Detected addresses are shown in the Active Device drop-down list. |
+| Disconnect | Press to disconnect from the USB control interface. |
+| Read All | Press to initiate a read of all device registers. The Control Registers and Block Diagram tabs are updated to reflect the read data. |
+| Write All | Press to initiate a write to all device registers, using the settings shown on the Control Registers tab. |
+| Reset | Press to reset device registers to their power-on-reset (POR) state. |
 | Read Ambient Temperature | Press to read the ambient temperature of the application board from external temperature sensor U2. The temperature in degrees Celsius is displayed in the display box to the left. This sensor measures the ambient temperature of the board and is used by the DSM Sound Studio software to set the room temperature value of a tested speaker. |
 
 ## MAX98390 Evaluation System
@@ -268,29 +268,29 @@ A configuration file's main purpose is to capture the current state of the devic
 
 Table 2. Menu Bar Items
 
-| MENU ITEM                             | DESCRIPTION                                                                                                                                                                                                      |
-|---------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| FILE                                  |                                                                                                                                                                                                                  |
-| Load Register Settings                | Loads a configuration file (as saved by the Save Control Register Settings option or a factory preinstalled file).                                                                                               |
-| Save Control Register Settings        | Saves a configuration file containing the current device settings.                                                                                                                                               |
-| Exit                                  | Closes the MAX98390 evaluation software.                                                                                                                                                                         |
-| DEVICE                                |                                                                                                                                                                                                                  |
-| Connect                               | Runs a connection routine to connect to the evaluation system. First, establish a connection to the AUDINT3 board and then establish a connection to the MAX98390C/D.                                            |
-| Disconnect                            | Disconnects the PC from the EV system.                                                                                                                                                                           |
-| Reset                                 | Resets all control registers to their power-on-reset (POR) states.                                                                                                                                               |
-| Read All                              | Performs a read from all registers and updates the GUI.                                                                                                                                                          |
-| Write All                             | Performs a write to all writeable registers, using the values show on the Control Registers tab and then updates the GUI.                                                                                        |
-| Read Rev ID                           | Reads the device's revision ID register and updates the status bar.                                                                                                                                              |
-| OPTIONS                               |                                                                                                                                                                                                                  |
+| MENU ITEM | DESCRIPTION |
+| - | - |
+| FILE |  |
+| Load Register Settings | Loads a configuration file (as saved by the Save Control Register Settings option or a factory preinstalled file). |
+| Save Control Register Settings | Saves a configuration file containing the current device settings. |
+| Exit | Closes the MAX98390 evaluation software. |
+| DEVICE |  |
+| Connect | Runs a connection routine to connect to the evaluation system. First, establish a connection to the AUDINT3 board and then establish a connection to the MAX98390C/D. |
+| Disconnect | Disconnects the PC from the EV system. |
+| Reset | Resets all control registers to their power-on-reset (POR) states. |
+| Read All | Performs a read from all registers and updates the GUI. |
+| Write All | Performs a write to all writeable registers, using the values show on the Control Registers tab and then updates the GUI. |
+| Read Rev ID | Reads the device's revision ID register and updates the status bar. |
+| OPTIONS |  |
 | Audio Interface 3 (Advanced Users) F3 | Opens a dialog that allows the digital clocks from the AUDINT3 to be enabled or disabled. This allows the user to apply external clocks to the MAX98390C/D without conflicting with the clocks from the AUDINT3. |
-| Interface Selection                   | Selects the I 2 C hardware interface to either the audio interface or an I 2 C bridge (not supported).                                                                                                           |
-| Configuration Mode F4                 | Opens a dialog that allows multiple MAX98390C/D devices to be selected for configuration through the software. This feature is available only when more than one active device is detected.                      |
-| Activate Demo Mode                    | Puts the software in demo mode.                                                                                                                                                                                  |
-| VIEW                                  |                                                                                                                                                                                                                  |
-| Communication Log                     | Toggles the Log sheet display in the Device Registers Control Tabs.                                                                                                                                              |
-| HELP                                  |                                                                                                                                                                                                                  |
-| View Help                             | Links to technical documents.                                                                                                                                                                                    |
-| About                                 | Provides information about the MAX98390 evaluation software.                                                                                                                                                     |
+| Interface Selection | Selects the I 2 C hardware interface to either the audio interface or an I 2 C bridge (not supported). |
+| Configuration Mode F4 | Opens a dialog that allows multiple MAX98390C/D devices to be selected for configuration through the software. This feature is available only when more than one active device is detected. |
+| Activate Demo Mode | Puts the software in demo mode. |
+| VIEW |  |
+| Communication Log | Toggles the Log sheet display in the Device Registers Control Tabs. |
+| HELP |  |
+| View Help | Links to technical documents. |
+| About | Provides information about the MAX98390 evaluation software. |
 
 ## Evaluates: MAX98390 (C/D)
 
@@ -340,27 +340,27 @@ The DAI header (J2) provides access to the MAX98390C/D master clock (MCLK) input
 
 ## Table 3. Power Supplies
 
-| POWER SUPPLY   | RANGE (V)      |
-|----------------|----------------|
-| VBAT           | 2.65V to 5.5V  |
-| DVDD           | 1.71V to 1.89V |
+| POWER SUPPLY | RANGE (V) |
+| - | - |
+| VBAT | 2.65V to 5.5V |
+| DVDD | 1.71V to 1.89V |
 
 ## Table 4. Jumper Configuration
 
-| HEADER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| JU1      | RESETB to DVDD   | Normal operation |
-| JU1      | RESETB to GND    | Device is reset  |
+| HEADER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | RESETB to DVDD | Normal operation |
+| JU1 | RESETB to GND | Device is reset |
 
 ## Table 5. DAI Header (Portion of J2)
 
-| SIGNAL   |   PIN |   PIN | SIGNAL   |
-|----------|-------|-------|----------|
-| GND      |     3 |     4 | MCLK     |
-| GND      |     5 |     6 | BCLK     |
-| GND      |     7 |     8 | LRCLK    |
-| GND      |     9 |    10 | DIN      |
-| GND      |    11 |    12 | DOUT     |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| GND | 3 | 4 | MCLK |
+| GND | 5 | 6 | BCLK |
+| GND | 7 | 8 | LRCLK |
+| GND | 9 | 10 | DIN |
+| GND | 11 | 12 | DOUT |
 
 ## MAX98390 Evaluation System
 
@@ -368,21 +368,21 @@ The DAI header (J2) provides access to the MAX98390C/D master clock (MCLK) input
 
 Figure 8. MAX98390C/D DAI Interface Headers (PCM)
 
-| SIGNAL   |   PIN | SIGNAL       |   PIN | SIGNAL   |   PIN |
-|----------|-------|--------------|-------|----------|-------|
-| -        |     1 | AUDINT_MCLK  |     2 | GND      |     3 |
-| BCLK2    |     4 | AUDINT_BCLK  |     5 | GPIO1    |     6 |
-| LRCLK2   |     7 | AUDINT_LRCLK |     8 | GPIO2    |     9 |
-| DAC2     |    10 | AUDINT_DIN   |    11 | GPIO3    |    12 |
-| ADC2     |    13 | AUDINT_DOUT  |    14 | GPIO4    |    15 |
-| -        |    16 | ID           |    17 | 3.3V     |    18 |
-| AVDD     |    19 | DVDD         |    20 | GND      |    21 |
-| HPVD     |    22 | VDDIO        |    23 | GND      |    24 |
-| GND      |    25 | SDA          |    26 | 5V       |    27 |
-| -        |    28 | SCL          |    29 | 5V       |    30 |
-| GND      |    31 | IRQ          |    32 | RESET    |    33 |
-| -        |    34 | DOUT         |    35 | WDT      |    36 |
-| GND      |    37 | ICC          |    38 | MCLK     |    39 |
+| SIGNAL | PIN | SIGNAL | PIN | SIGNAL | PIN |
+| - | - | - | - | - | - |
+| - | 1 | AUDINT_MCLK | 2 | GND | 3 |
+| BCLK2 | 4 | AUDINT_BCLK | 5 | GPIO1 | 6 |
+| LRCLK2 | 7 | AUDINT_LRCLK | 8 | GPIO2 | 9 |
+| DAC2 | 10 | AUDINT_DIN | 11 | GPIO3 | 12 |
+| ADC2 | 13 | AUDINT_DOUT | 14 | GPIO4 | 15 |
+| - | 16 | ID | 17 | 3.3V | 18 |
+| AVDD | 19 | DVDD | 20 | GND | 21 |
+| HPVD | 22 | VDDIO | 23 | GND | 24 |
+| GND | 25 | SDA | 26 | 5V | 27 |
+| - | 28 | SCL | 29 | 5V | 30 |
+| GND | 31 | IRQ | 32 | RESET | 33 |
+| - | 34 | DOUT | 35 | WDT | 36 |
+| GND | 37 | ICC | 38 | MCLK | 39 |
 
 <!-- image -->
 
@@ -394,9 +394,9 @@ Evaluates: MAX98390 (C/D)
 
 ## Table 7. Watch Dog Timer Header
 
-| SIGNAL   |   PIN |   PIN | SIGNAL   |
-|----------|-------|-------|----------|
-| GND      |     1 |     2 | WDT      |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| GND | 1 | 2 | WDT |
 
 ## MAX98390 Evaluation System
 
@@ -436,23 +436,23 @@ Once the hardware is ready, use the MAX98390 evalua -tion software to configure 
 
 ## Table 8. I 2 C Header (Portion of J2)
 
-| SIGNAL   |   PIN |   PIN | SIGNAL   |
-|----------|-------|-------|----------|
-| GND      |    15 |    16 | SDA      |
-| GND      |    17 |    18 | SCL      |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| GND | 15 | 16 | SDA |
+| GND | 17 | 18 | SCL |
 
 ## Table 9. I 2 C Address Resistors
 
-| RESISTOR (ADDR1)   | RESISTOR (ADDR2)   | I 2 C ADDRESS   |
-|--------------------|--------------------|-----------------|
-| R16 (GND)          | R21 (GND)          | 0x70*           |
-| R13 (DVDD)         | R21 (GND)          | 0x72            |
-| R15 (SDA)          | R21 (GND)          | 0x74            |
-| R14 (SCL)          | R21 (GND)          | 0x76            |
-| R16 (GND)          | R20 (DVDD)         | 0x78            |
-| R13 (DVDD)         | R20 (DVDD)         | 0x7A            |
-| R15 (SDA)          | R20 (DVDD)         | 0x7C            |
-| R14 (SCL)          | R20 (DVDD)         | 0x7E            |
+| RESISTOR (ADDR1) | RESISTOR (ADDR2) | I 2 C ADDRESS |
+| - | - | - |
+| R16 (GND) | R21 (GND) | 0x70* |
+| R13 (DVDD) | R21 (GND) | 0x72 |
+| R15 (SDA) | R21 (GND) | 0x74 |
+| R14 (SCL) | R21 (GND) | 0x76 |
+| R16 (GND) | R20 (DVDD) | 0x78 |
+| R13 (DVDD) | R20 (DVDD) | 0x7A |
+| R15 (SDA) | R20 (DVDD) | 0x7C |
+| R14 (SCL) | R20 (DVDD) | 0x7E |
 
 *Default position.
 
@@ -490,11 +490,11 @@ The Stereo Companion Board differs from the DEV board in the following ways:
 
 ## Ordering Information
 
-| PART              | TYPE                                                                                            |
-|-------------------|-------------------------------------------------------------------------------------------------|
-| MAX98390CEVSYS#   | Complete Evaluation System for the MAX98390C                                                    |
+| PART | TYPE |
+| - | - |
+| MAX98390CEVSYS# | Complete Evaluation System for the MAX98390C |
 | MAX98390C-ST-AUX# | Add-on board and supplies for stereo applications with the MAX98390C. Requires MAX98390CEVSYS#. |
-| MAX98390DEVSYS#   | Complete Evaluation System for the MAX98390D                                                    |
+| MAX98390DEVSYS# | Complete Evaluation System for the MAX98390D |
 | MAX98390D-ST-AUX# | Add-on board and supplies for stereo applications with the MAX98390D. Requires MAX98390DEVSYS#. |
 
 # Denotes RoHS compliant.
@@ -503,77 +503,77 @@ The Stereo Companion Board differs from the DEV board in the following ways:
 
 ## MAX98390C EV Kit Bill of Materials
 
-|   ITEM |   QTY | REF DES                        | VAR STATUS   | MAXINV                        | MFG PART #                                                                                    | MANUFACTURER                             | VALUE                 | DESCRIPTION                                                                                                                                                                    |
-|--------|-------|--------------------------------|--------------|-------------------------------|-----------------------------------------------------------------------------------------------|------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     2 | C1, C24                        | Pref         | 20-000U1-D5                   | C0201C104K9PAC; GRM033R60J104KE19; C0603X5R0J104K030BC; C0201X5R6R3-104KNP                    | KEMET;MURATA; VENKEL;TDK                 | 0.1µF                 | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 6.3V; TOL = 10%; MODEL = X5R; TG = -55°C TO +85°C; TC = +/                                                                         |
-|      2 |     1 | C2                             | Pref         | 20-000U1-H9                   | GRM033R61A104KE15; LMK063BJ104KP                                                              | MURATA; TAIYO YUDEN                      | 0.1µF                 | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 10V; TOL = 10%; MODEL =; TG = -55°C TO +85°C; TC = X5R                                                                             |
-|      3 |     2 | C3, C4                         | Pref         | 20-0010U-BA12                 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC                         | MURATA;MURATA; AVX;SAMSUNG               | 10µF                  | CAPACITOR; SMT (0402); CERAMIC CHIP; 10µF; 10V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R                                                                                       |
-|      4 |     2 | C5, C6                         | Pref         | 20-0010U-P7                   | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | TDK; SAMSUNG ELECTRONICS; MURATA;;MURATA | 10µF                  | CAPACITOR; SMT (0603); CERAMIC CHIP; 10µF; 25V; TOL = 20%; TG = -55°C TO +85°C; TC=X5R                                                                                         |
-|      5 |     1 | C7                             | Pref         | 20-0001U-B8                   | C0402C105K8PAC; CC0402KRX5R6BB105                                                             | KEMET;YAGEO                              | 1µF                   | CAPACITOR; SMT (0402); CERAMIC CHIP; 1µF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R                                                                                        |
-|      6 |     1 | C9                             | Pref         | 20-000U1-BA99                 | GRM033C71C104KE14                                                                             | MURATA                                   | 0.1µF                 | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S                                                                                     |
-|      7 |     5 | C10, C17, C19-C21              | Pref         | 20-0018P-27                   | C0402C180J5GAC; GRM1555C1H180JA01; C1005C0G1H180J050BA                                        | KEMET;MURATA;TDK                         | 18PF                  | CAPACITOR; SMT (0402); CERAMIC CHIP; 18PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G                                                                                       |
-|      8 |     1 | C18                            | Pref         | 20-0047U-I7                   | GRM32ER61C476KE15                                                                             | MURATA                                   | 47µF                  | CAPACITOR; SMT (1210); CERAMIC CHIP; 47µF; 16V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R ; NOTE:NOT RECOMMENDED DUE TO FLUCTUATING AND EXTENDING LEAD TIME |
-|      9 |     1 | C25                            | Pref         | 20-0001U-73                   | GRM033R60J105MEA2; C0603X5R0J105M030; CL03A105MQ3CSN                                          | MURATA;TDK; SAMSUNG                      | 1µF                   | CAPACITOR; SMT (0201); CERAMIC CHIP; 1µF; 6.3V; TOL = 20%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R                                                                   |
-|     10 |     1 | D1                             | Pref         | 30-LTSTC190KGKT-00            | LTST-C190KGKT                                                                                 | LITE-ON ELECTRONICS INC.                 | LTST- C190KGKT        | DIODE; LED; SMT (0603); PIV = 5V; IF = 0.03A                                                                                                                                   |
-|     11 |     3 | DVDD, PGND3, PGND4             | Pref         | EH111000002165                | 5023                                                                                          | KEYSTONE                                 | N/A                   | TEST POINT; PIN DIA = 0.100IN; TOTAL LENGTH = 0.200IN; BOARD HOLE = 0.0725IN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH                                                         |
-|     12 |     1 | J1                             | Pref         | 01-TSW11308GTRA39P-19         | TSW-113-08-G-T-RA                                                                             | SAMTEC                                   | TSW-113-08- G-T-RA    | EVKIT PART; CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 39PINS; MODIFY PIN NUMBERING ARRANGEMENT                                                       |
-|     13 |     1 | J2                             | Pref         | 01-SBH11PBPCD10STBK20P-21     | SBH11-PBPC-D10-ST-BK                                                                          | SULLINS ELECTRONICS CORP                 | SBH11-PBPC- D10-ST-BK | CONNECTOR; MALE; THROUGH HOLE; HEADER; STRAIGHT; 20PINS                                                                                                                        |
-|     14 |     1 | J3                             | Pref         | EH111000001242                | 1790283                                                                                       | PHOENIX CONTACT                          | 1790283               | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; PUSH-IN SPRING CONNECTION; RIGHT ANGLE; 2PINS                                                                           |
-|     15 |     5 | J4, PGND6, SPKN2, SPKP2, VBAT1 | Pref         | 01-9020BUSS20AWG-00           | 9020 BUSS                                                                                     | WEICO WIRE                               | MAXIMPAD              | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                                                       |
-|     16 |     1 | J9                             | Pref         | 01-PEC02SAAN2P-21             | PEC02SAAN                                                                                     | SULLINS                                  | PEC02SAAN             | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                                      |
-|     17 |     1 | J10                            | Pref         | 01-EJ503A-27                  | EJ503A                                                                                        | MEMORY PROTECTION DEVICES INC            | EJ503A                | CONNECTOR; FEMALE; THROUGH HOLE; DC JACK; 5.5MM OD; 2.1MM ID; POSITIVE TIP CONNECTOR; RIGHT ANGLE; 3PINS                                                                       |
-|     18 |     1 | JU1                            | Pref         | 01-PEC03SAAN3P-21             | PEC03SAAN                                                                                     | SULLINS                                  | PEC03SAAN             | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                      |
-|     19 |     1 | L1                             | Pref         | 50-0001U-SM58                 | PIFE32251B-1R0MS                                                                              | CYNTEC                                   | 1UH                   | INDUCTOR; SMT (1210); FERRITE BOBBIN CORE; 1UH; TOL = ± -20%; 4.7A                                                                                                             |
-|     20 |     4 | MH1-MH4                        | Pref         | 02-MS440014P-02               | 4C25MXPS; PMSSS4400025PH; 9900; 91735A102                                                     | MCMASTER-CARR                            | N/A                   | MACHINE SCREW; PHILLIPS; PAN; 4-40; 1/4IN; 18-8 STAINLESS STEEL                                                                                                                |
-|     21 |     2 | MTH1, MTH2                     | Pref         | 02-MS440038P-02               | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901                                      | GENERIC PART                             | N/A                   | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL; NOTE: SET TO OBSOLETE FOR PART NUMBER CORRECTION. KINDLY REFER TO PART NUMBER 91772A108;9901                  |
-|     22 |     4 | PGND, SPKN, SPKP, VBAT         | Pref         | 02-TS14321132BP-01            | 111-2223-001                                                                                  | EMERSON NETWORK POWER                    | 111-2223-001          | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS                                                                                                      |
-|     23 |     1 | PVDD                           | Pref         | 02-TPMINI5002-00 80-0010K-49B | 5002                                                                                          | KEYSTONE                                 | N/A 10K               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST RESISTOR; 0402; 10K Ω ; 5%; 200PPM; 0.063W; THICK FILM |
-|     24 |     1 | R1                             | Pref         |                               | CRCW040210K0JN                                                                                | VISHAY DALE                              |                       |                                                                                                                                                                                |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 2 | C1, C24 | Pref | 20-000U1-D5 | C0201C104K9PAC; GRM033R60J104KE19; C0603X5R0J104K030BC; C0201X5R6R3-104KNP | KEMET;MURATA; VENKEL;TDK | 0.1µF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 6.3V; TOL = 10%; MODEL = X5R; TG = -55°C TO +85°C; TC = +/ |
+| 2 | 1 | C2 | Pref | 20-000U1-H9 | GRM033R61A104KE15; LMK063BJ104KP | MURATA; TAIYO YUDEN | 0.1µF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 10V; TOL = 10%; MODEL =; TG = -55°C TO +85°C; TC = X5R |
+| 3 | 2 | C3, C4 | Pref | 20-0010U-BA12 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC | MURATA;MURATA; AVX;SAMSUNG | 10µF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10µF; 10V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R |
+| 4 | 2 | C5, C6 | Pref | 20-0010U-P7 | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | TDK; SAMSUNG ELECTRONICS; MURATA;;MURATA | 10µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10µF; 25V; TOL = 20%; TG = -55°C TO +85°C; TC=X5R |
+| 5 | 1 | C7 | Pref | 20-0001U-B8 | C0402C105K8PAC; CC0402KRX5R6BB105 | KEMET;YAGEO | 1µF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1µF; 10V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R |
+| 6 | 1 | C9 | Pref | 20-000U1-BA99 | GRM033C71C104KE14 | MURATA | 0.1µF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S |
+| 7 | 5 | C10, C17, C19-C21 | Pref | 20-0018P-27 | C0402C180J5GAC; GRM1555C1H180JA01; C1005C0G1H180J050BA | KEMET;MURATA;TDK | 18PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 18PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G |
+| 8 | 1 | C18 | Pref | 20-0047U-I7 | GRM32ER61C476KE15 | MURATA | 47µF | CAPACITOR; SMT (1210); CERAMIC CHIP; 47µF; 16V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R ; NOTE:NOT RECOMMENDED DUE TO FLUCTUATING AND EXTENDING LEAD TIME |
+| 9 | 1 | C25 | Pref | 20-0001U-73 | GRM033R60J105MEA2; C0603X5R0J105M030; CL03A105MQ3CSN | MURATA;TDK; SAMSUNG | 1µF | CAPACITOR; SMT (0201); CERAMIC CHIP; 1µF; 6.3V; TOL = 20%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R |
+| 10 | 1 | D1 | Pref | 30-LTSTC190KGKT-00 | LTST-C190KGKT | LITE-ON ELECTRONICS INC. | LTST- C190KGKT | DIODE; LED; SMT (0603); PIV = 5V; IF = 0.03A |
+| 11 | 3 | DVDD, PGND3, PGND4 | Pref | EH111000002165 | 5023 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.100IN; TOTAL LENGTH = 0.200IN; BOARD HOLE = 0.0725IN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| 12 | 1 | J1 | Pref | 01-TSW11308GTRA39P-19 | TSW-113-08-G-T-RA | SAMTEC | TSW-113-08- G-T-RA | EVKIT PART; CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 39PINS; MODIFY PIN NUMBERING ARRANGEMENT |
+| 13 | 1 | J2 | Pref | 01-SBH11PBPCD10STBK20P-21 | SBH11-PBPC-D10-ST-BK | SULLINS ELECTRONICS CORP | SBH11-PBPC- D10-ST-BK | CONNECTOR; MALE; THROUGH HOLE; HEADER; STRAIGHT; 20PINS |
+| 14 | 1 | J3 | Pref | EH111000001242 | 1790283 | PHOENIX CONTACT | 1790283 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; PUSH-IN SPRING CONNECTION; RIGHT ANGLE; 2PINS |
+| 15 | 5 | J4, PGND6, SPKN2, SPKP2, VBAT1 | Pref | 01-9020BUSS20AWG-00 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 16 | 1 | J9 | Pref | 01-PEC02SAAN2P-21 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 17 | 1 | J10 | Pref | 01-EJ503A-27 | EJ503A | MEMORY PROTECTION DEVICES INC | EJ503A | CONNECTOR; FEMALE; THROUGH HOLE; DC JACK; 5.5MM OD; 2.1MM ID; POSITIVE TIP CONNECTOR; RIGHT ANGLE; 3PINS |
+| 18 | 1 | JU1 | Pref | 01-PEC03SAAN3P-21 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 19 | 1 | L1 | Pref | 50-0001U-SM58 | PIFE32251B-1R0MS | CYNTEC | 1UH | INDUCTOR; SMT (1210); FERRITE BOBBIN CORE; 1UH; TOL = ± -20%; 4.7A |
+| 20 | 4 | MH1-MH4 | Pref | 02-MS440014P-02 | 4C25MXPS; PMSSS4400025PH; 9900; 91735A102 | MCMASTER-CARR | N/A | MACHINE SCREW; PHILLIPS; PAN; 4-40; 1/4IN; 18-8 STAINLESS STEEL |
+| 21 | 2 | MTH1, MTH2 | Pref | 02-MS440038P-02 | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901 | GENERIC PART | N/A | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL; NOTE: SET TO OBSOLETE FOR PART NUMBER CORRECTION. KINDLY REFER TO PART NUMBER 91772A108;9901 |
+| 22 | 4 | PGND, SPKN, SPKP, VBAT | Pref | 02-TS14321132BP-01 | 111-2223-001 | EMERSON NETWORK POWER | 111-2223-001 | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS |
+| 23 | 1 | PVDD | Pref | 02-TPMINI5002-00 80-0010K-49B | 5002 | KEYSTONE | N/A 10K | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST RESISTOR; 0402; 10K Ω ; 5%; 200PPM; 0.063W; THICK FILM |
+| 24 | 1 | R1 | Pref |  | CRCW040210K0JN | VISHAY DALE |  |  |
 
 Evaluates: MAX98390 (C/D)
 
 ## MAX98390C EV Kit Bill of Materials (continued)
 
-|    |    |                          |    |            |                                      |                                  |          |                                                                                                     |
-|--------|-------|---------------------------------|--------------|------------------|------------------------------------------------|----------------------------------------------|---------------|----------------------------------------------------------------------------------------------------------------|
-|      |      |   |          |      |                                     |                                     |              |                                                               |
-|      |      |                           |          |      |                                  |                                   |             |                                                             |
-|      |      |                              |          |       |                                    |                                     |            |                                                             |
-|      |      |                              |          |       |    |    |           |                                                           |
-|      |      |                              |          |  |                      |         |       |   |
-|      |      |                               |          |      |                                   |                                         |  |                                   |
-|      |      |                               |          |      |                                        |                                         |       |                                                             |
-|      |      |                              |             |               |                                |                                         |            |                                                                                            |
+|  |  |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - |
+|  |  |   |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |    |    |  |  |
+|  |  |  |  |  |   |    |  |   |
+|  |  |  |  |  |  |  |  |   |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
 
 
 
 
 
-|    |    |                                                                                     |    |    |                                                   |        |    |                                                                                                                                                                     |
-|------------------------|------------------------|---------------------------------------------------------------------------------------------------------|------------------------|------------------------|-----------------------------------------------------------------------|----------------------------|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                    |                     |                                                                                                  |              |                  |                                                             |                |                   |                                                                                                                                                                              |
-|                       |                      |      |                     |        |                                                                   |                    |                     |                                                              |
-|                       |                       |                                                                                                       |                     |           |     |   |                    |                                                                                                   |
-|                       |                       |                                                                                                  |                     |                     |                                                                    |                         |                    |                                                                                                                                         |
-|                       |                       |                                                                                                 |                     |                     |                                                                    |                         |                    |                                                                                                                                         |
-|                       |                       |                                                                                                 |                     |           |                                            |         |                     |                                                                                                         |
-|                       |                       |                                                                                                 |                     |                     |                                                                    |                         |                    |                                                                                                                                                 |
-|                       |                       |                                                                                                       |                     |       |                                                              |    |               |                                                                                                                                |
-|                       |                       |                                                                                                      |                     |            |                                                            |      |                     |                                                                                                     |
-|                       |                       |                                                                                                      |                     |       |                                                              |                     |               |                                                                                                                                |
-|                      |                       |                                                                            |                     |                     |                                                                    |                         |                    |                                                                                                                                                    |
-|                      |                       |                                                                                                      |                     |                     |                                                                    |                         |                   |                                                                                                                                                    |
-|                      |                       |                                                                                                 |                     |                     |                                                                    |                         |                    |                                                                                                                                                    |
-|                      |                       |                                                                                                      |                     |            |                                                            |                   |                       |                                                                                                                                        |
-|                      |                       |                                                                                                    |                     |        |                                                                   |                    |                     |    |
-|                      |                       |                                                                                                    |                     |        |                                                                   |                    |                     |                                                                    |
-|                   |                      |                                                                                                         |                        |                        |                                                                       |                            |                        |                                                                                                                             |
+|  |  |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - |
+|  |  |  |  |  |  |  |  |  |
+|  |  |      |  |  |  |  |  |   |
+|  |  |  |  |  |     |   |  |   |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |   |  |  |   |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |   |  |  |
+|  |  |  |  |  |  |   |  |   |
+|  |  |  |  |  |  |  |  |  |
+|  |  |   |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |    |
+|  |  |  |  |  |  |  |  |   |
+|  |  |  |  |  |  |  |  |  |
 
-|    |    |    |    |    |    |    |    |
-|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-|                                                                                         |                                                                                          |                                                                                      |                                                                                   |                                                                                       |                                                                                   |                                                                                        |                                                                                  |
-|                                                                                            |                                                                                            |                                                                                      |                                                                                         |                                                                              |                                                                        |                                                                                          |                                        |
-|                                                                                        |                                                                                            |                                                                                             |                                                                                             |                                                                                             |                                                                                             |                                                                                             |                                                                                             |
+|  |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |
 
 Evaluates: MAX98390 (C/D)
 
@@ -625,69 +625,69 @@ MAX98390C EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## MAX98390D EV Kit Bill of Materials Diagram
 
-|   ITEM |   QTY | REF DES                        | VAR STATUS   | MAXINV                    | MFG PART #                                                                                    | MANUFACTURER                                    | VALUE                 | DESCRIPTION                                                                                                                                                                    |
-|--------|-------|--------------------------------|--------------|---------------------------|-----------------------------------------------------------------------------------------------|-------------------------------------------------|-----------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     2 | C1, C24                        | Pref         | 20-000U1-D5               | C0201C104K9PAC; GRM033R60J104KE19; C0603X5R0J104K030BC; C0201X5R6R3-104KNP                    | KEMET;MURATA; VENKEL;TDK                        | 0.1µF                 | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 6.3V; TOL = 10%; MODEL=X5R; TG = -55°C TO +85°C; TC=+/                                                                             |
-|      2 |     1 | C2                             | Pref         | 20-000U1-H9               | GRM033R61A104KE15; LMK063BJ104KP                                                              | MURATA; TAIYO YUDEN                             | 0.1µF                 | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 10V; TOL = 10%; MODEL=; TG = -55°C TO +85°C; TC=X5R                                                                                |
-|      3 |     2 | C3, C4                         | Pref         | 20-0010U-BA12             | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC                         | MURATA;MURATA; AVX;SAMSUNG                      | 10µF                  | CAPACITOR; SMT (0402); CERAMIC CHIP; 10µUF; 10V; TOL = 20%; TG = -55°C TO +85°C; TC=X5R                                                                                        |
-|      4 |     2 | C5, C6                         | Pref         | 20-0010U-P7               | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | TDK; SAMSUNG ELECTRONICS; MURATA;;MURATA        | 10µF                  | CAPACITOR; SMT (0603); CERAMIC CHIP; 10µF; 25V; TOL = 20%; TG = -55°C TO +85°C; TC=X5R                                                                                         |
-|      5 |     1 | C7                             | Pref         | 20-0001U-19               | C0402X5R6R3-105KNP; C1005X5R0J105K050BB; GRM155R60J105KE19; JMK105BJ105KV-F; JMK105BJ105KVHF  | VENKEL LTD;TDK; MURATA;TAIYO YUDEN; TAIYO YUDEN | 1µF                   | CAPACITOR; SMT (0402); CERAMIC CHIP; 1µF; 6.3V; TOL = 10%; TG = =-55°C TO +85°C; TC = X5R; NOT RECOMMENDED FOR NEW DESIGN-USE 20-0001u-B8                                      |
-|      6 |     1 | C9                             | Pref         | 20-000U1-BA99             | GRM033C71C104KE14                                                                             | MURATA                                          | 0.1µF                 | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC=X7S                                                                                       |
-|      7 |     5 | C10, C17, C19-C21              | Pref         | 20-0018P-27               | C0402C180J5GAC; GRM1555C1H180JA01; C1005C0G1H180J050BA                                        | KEMET;MURATA;TDK                                | 18PF                  | CAPACITOR; SMT (0402); CERAMIC CHIP; 18PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC=C0G                                                                                         |
-|      8 |     1 | C18                            | Pref         | 20-0047U-I7               | GRM32ER61C476KE15                                                                             | MURATA                                          | 47µF                  | CAPACITOR; SMT (1210); CERAMIC CHIP; 47UF; 16V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R ; NOTE:NOT RECOMMENDED DUE TO FLUCTUATING AND EXTENDING LEAD TIME |
-|      9 |     1 | C25                            | Pref         | 20-0001U-73               | GRM033R60J105MEA2; C0603X5R0J105M030; CL03A105MQ3CSN                                          | MURATA;TDK; SAMSUNG                             | 1µF                   | CAPACITOR; SMT (0201); CERAMIC CHIP; 1µF; 6.3V; TOL = 20%; MODEL = GRM SERIES; TG = =-55°C TO +85°C; TC = X5R                                                                  |
-|     10 |     1 | D1                             | Pref         | 30-LTSTC190KGKT-00        | LTST-C190KGKT                                                                                 | LITE-ON ELECTRONICS INC.                        | LTST-C190KGKT         | DIODE; LED; SMT (0603); PIV = 5V; IF = 0.03A                                                                                                                                   |
-|     11 |     3 | DVDD, PGND3, PGND4             | Pref         | EH111000002165            | 5023                                                                                          | KEYSTONE                                        | N/A                   | TEST POINT; PIN DIA = 0.100IN; TOTAL LENGTH = 0.200IN; BOARD HOLE = 0.0725IN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH                                                         |
-|     12 |     1 | J1                             | Pref         | 01-TSW11308GTRA39P-19     | TSW-113-08-G-T-RA                                                                             | SAMTEC                                          | TSW-113-08-G-T-RA     | EVKIT PART; CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 39PINS; MODIFY PIN NUMBERING ARRANGEMENT                                                       |
-|     13 |     1 | J2                             | Pref         | 01-SBH11PBPCD10STBK20P-21 | SBH11-PBPC-D10-ST-BK                                                                          | SULLINS ELECTRONICS CORP                        | SBH11-PBPC-D10- ST-BK | CONNECTOR; MALE; THROUGH HOLE; HEADER; STRAIGHT; 20PINS                                                                                                                        |
-|     14 |     1 | J3                             | Pref         | EH111000001242            | 1790283                                                                                       | PHOENIX CONTACT                                 | 1790283               | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; PUSH-IN SPRING CONNECTION; RIGHT ANGLE; 2PINS                                                                           |
-|     15 |     5 | J4, PGND6, SPKN2, SPKP2, VBAT1 | Pref         | 01-9020BUSS20AWG-00       | 9020 BUSS                                                                                     | WEICO WIRE                                      | MAXIMPAD              | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                                                       |
-|     16 |     1 | J10                            | Pref         | 01-EJ503A-27              | EJ503A                                                                                        | MEMORY PROTECTION DEVICES INC                   | EJ503A                | CONNECTOR; FEMALE; THROUGH HOLE; DC JACK; 5.5MM OD; 2.1MM ID; POSITIVE TIP CONNECTOR; RIGHT ANGLE; 3PINS                                                                       |
-|     17 |     1 | JU1                            | Pref         | 01-PEC03SAAN3P-21         | PEC03SAAN                                                                                     | SULLINS                                         | PEC03SAAN             | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                      |
-|     18 |     1 | L1                             | Pref         | 50-0001U-SM58             | PIFE32251B-1R0MS                                                                              | CYNTEC                                          | 1µH                   | INDUCTOR; SMT (1210); FERRITE BOBBIN CORE; 1µH; TOL = ± 20%; 4.7A                                                                                                              |
-|     19 |     4 | MH1-MH4                        | Pref         | 02-MS440014P-02           | 4C25MXPS; PMSSS4400025PH; 9900; 91735A102                                                     | MCMASTER-CARR                                   | N/A                   | MACHINE SCREW; PHILLIPS; PAN; 4-40; 1/4IN; 18-8 STAINLESS STEEL                                                                                                                |
-|     20 |     2 | MTH1, MTH2                     | Pref         | 02-MS440038P-02           | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901                                      | GENERIC PART                                    | N/A                   | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL; NOTE: SET TO OBSOLETE FOR PART NUMBER CORRECTION. KINDLY REFER TO PART NUMBER 91772A108;9901                  |
-|     21 |     4 | PGND, SPKN, SPKP, VBAT         | Pref         | 02-TS14321132BP-01        | 111-2223-001                                                                                  | EMERSON NETWORK POWER                           | 111-2223-001          | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS                                                                                                      |
-|     22 |     2 | PGND2, PVDD                    | Pref         | 02-TPMINI5002-00          | 5002                                                                                          | KEYSTONE                                        | N/A                   | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST                                                  |
-|     23 |     8 | R5, R6, R16, R21, R23-R25, R28 | Pref         | 80-0000R-26A              | ERJ-2GE0R00                                                                                   | PANASONIC                                       | 0                     | RESISTOR; 0402; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM                                                                                                                            |
-|     24 |     5 | R7-R11                         | Pref         | 80-0051R-49A              | CRCW040251R0JN                                                                                | VISHAY DALE                                     | 51                    | RESISTOR; 0402; 51Ω; 5%; 200PPM; 0.063W; THICK FILM                                                                                                                            |
-|     25 |     1 | R27                            | Pref         | 80-0014K-18               | ERJ-2RKF1402                                                                                  | PANASONIC                                       | 14K                   | RESISTOR; 0402; 14KΩ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                            |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 2 | C1, C24 | Pref | 20-000U1-D5 | C0201C104K9PAC; GRM033R60J104KE19; C0603X5R0J104K030BC; C0201X5R6R3-104KNP | KEMET;MURATA; VENKEL;TDK | 0.1µF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 6.3V; TOL = 10%; MODEL=X5R; TG = -55°C TO +85°C; TC=+/ |
+| 2 | 1 | C2 | Pref | 20-000U1-H9 | GRM033R61A104KE15; LMK063BJ104KP | MURATA; TAIYO YUDEN | 0.1µF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 10V; TOL = 10%; MODEL=; TG = -55°C TO +85°C; TC=X5R |
+| 3 | 2 | C3, C4 | Pref | 20-0010U-BA12 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC | MURATA;MURATA; AVX;SAMSUNG | 10µF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10µUF; 10V; TOL = 20%; TG = -55°C TO +85°C; TC=X5R |
+| 4 | 2 | C5, C6 | Pref | 20-0010U-P7 | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | TDK; SAMSUNG ELECTRONICS; MURATA;;MURATA | 10µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10µF; 25V; TOL = 20%; TG = -55°C TO +85°C; TC=X5R |
+| 5 | 1 | C7 | Pref | 20-0001U-19 | C0402X5R6R3-105KNP; C1005X5R0J105K050BB; GRM155R60J105KE19; JMK105BJ105KV-F; JMK105BJ105KVHF | VENKEL LTD;TDK; MURATA;TAIYO YUDEN; TAIYO YUDEN | 1µF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1µF; 6.3V; TOL = 10%; TG = =-55°C TO +85°C; TC = X5R; NOT RECOMMENDED FOR NEW DESIGN-USE 20-0001u-B8 |
+| 6 | 1 | C9 | Pref | 20-000U1-BA99 | GRM033C71C104KE14 | MURATA | 0.1µF | CAPACITOR; SMT (0201); CERAMIC CHIP; 0.1µF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC=X7S |
+| 7 | 5 | C10, C17, C19-C21 | Pref | 20-0018P-27 | C0402C180J5GAC; GRM1555C1H180JA01; C1005C0G1H180J050BA | KEMET;MURATA;TDK | 18PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 18PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC=C0G |
+| 8 | 1 | C18 | Pref | 20-0047U-I7 | GRM32ER61C476KE15 | MURATA | 47µF | CAPACITOR; SMT (1210); CERAMIC CHIP; 47UF; 16V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +85°C; TC = X5R ; NOTE:NOT RECOMMENDED DUE TO FLUCTUATING AND EXTENDING LEAD TIME |
+| 9 | 1 | C25 | Pref | 20-0001U-73 | GRM033R60J105MEA2; C0603X5R0J105M030; CL03A105MQ3CSN | MURATA;TDK; SAMSUNG | 1µF | CAPACITOR; SMT (0201); CERAMIC CHIP; 1µF; 6.3V; TOL = 20%; MODEL = GRM SERIES; TG = =-55°C TO +85°C; TC = X5R |
+| 10 | 1 | D1 | Pref | 30-LTSTC190KGKT-00 | LTST-C190KGKT | LITE-ON ELECTRONICS INC. | LTST-C190KGKT | DIODE; LED; SMT (0603); PIV = 5V; IF = 0.03A |
+| 11 | 3 | DVDD, PGND3, PGND4 | Pref | EH111000002165 | 5023 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.100IN; TOTAL LENGTH = 0.200IN; BOARD HOLE = 0.0725IN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| 12 | 1 | J1 | Pref | 01-TSW11308GTRA39P-19 | TSW-113-08-G-T-RA | SAMTEC | TSW-113-08-G-T-RA | EVKIT PART; CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 39PINS; MODIFY PIN NUMBERING ARRANGEMENT |
+| 13 | 1 | J2 | Pref | 01-SBH11PBPCD10STBK20P-21 | SBH11-PBPC-D10-ST-BK | SULLINS ELECTRONICS CORP | SBH11-PBPC-D10- ST-BK | CONNECTOR; MALE; THROUGH HOLE; HEADER; STRAIGHT; 20PINS |
+| 14 | 1 | J3 | Pref | EH111000001242 | 1790283 | PHOENIX CONTACT | 1790283 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; PUSH-IN SPRING CONNECTION; RIGHT ANGLE; 2PINS |
+| 15 | 5 | J4, PGND6, SPKN2, SPKP2, VBAT1 | Pref | 01-9020BUSS20AWG-00 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 16 | 1 | J10 | Pref | 01-EJ503A-27 | EJ503A | MEMORY PROTECTION DEVICES INC | EJ503A | CONNECTOR; FEMALE; THROUGH HOLE; DC JACK; 5.5MM OD; 2.1MM ID; POSITIVE TIP CONNECTOR; RIGHT ANGLE; 3PINS |
+| 17 | 1 | JU1 | Pref | 01-PEC03SAAN3P-21 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 18 | 1 | L1 | Pref | 50-0001U-SM58 | PIFE32251B-1R0MS | CYNTEC | 1µH | INDUCTOR; SMT (1210); FERRITE BOBBIN CORE; 1µH; TOL = ± 20%; 4.7A |
+| 19 | 4 | MH1-MH4 | Pref | 02-MS440014P-02 | 4C25MXPS; PMSSS4400025PH; 9900; 91735A102 | MCMASTER-CARR | N/A | MACHINE SCREW; PHILLIPS; PAN; 4-40; 1/4IN; 18-8 STAINLESS STEEL |
+| 20 | 2 | MTH1, MTH2 | Pref | 02-MS440038P-02 | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901 | GENERIC PART | N/A | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL; NOTE: SET TO OBSOLETE FOR PART NUMBER CORRECTION. KINDLY REFER TO PART NUMBER 91772A108;9901 |
+| 21 | 4 | PGND, SPKN, SPKP, VBAT | Pref | 02-TS14321132BP-01 | 111-2223-001 | EMERSON NETWORK POWER | 111-2223-001 | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS |
+| 22 | 2 | PGND2, PVDD | Pref | 02-TPMINI5002-00 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST |
+| 23 | 8 | R5, R6, R16, R21, R23-R25, R28 | Pref | 80-0000R-26A | ERJ-2GE0R00 | PANASONIC | 0 | RESISTOR; 0402; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM |
+| 24 | 5 | R7-R11 | Pref | 80-0051R-49A | CRCW040251R0JN | VISHAY DALE | 51 | RESISTOR; 0402; 51Ω; 5%; 200PPM; 0.063W; THICK FILM |
+| 25 | 1 | R27 | Pref | 80-0014K-18 | ERJ-2RKF1402 | PANASONIC | 14K | RESISTOR; 0402; 14KΩ; 1%; 100PPM; 0.10W; THICK FILM |
 
 ## MAX98390D EV Kit Bill of Materials (continued)
 
-|    |    |    |    |            |                                      |                                  |          |                                                                                                     |
-|--------|-------|-----------|--------------|------------------|------------------------------------------------|----------------------------------------------|---------------|----------------------------------------------------------------------------------------------------------------|
-|      |      |        |          |       |    |    |           |                                                           |
-|      |      |        |          |  |                      |         |       |   |
-|      |      |         |          |      |                                   |                                         |  |                            |
-|      |      |         |          |      |                                        |                                         |       |                                                             |
-|      |      |        |             |               |                                |                                         |            |                                                                                            |
-|   |     |           |              |                  |                                                |                                              |               |                                                                                                                |
+|  |  |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - |
+|  |  |  |  |  |    |    |  |  |
+|  |  |  |  |  |   |    |  |   |
+|  |  |  |  |  |  |  |  |   |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |  |  |
 
-|    |    |                                                                         |    |    |                                                   |             |                                                                                                                                                                     |
-|------------------------|------------------------|---------------------------------------------------------------------------------------------|------------------------|------------------------|-----------------------------------------------------------------------|---------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                    |                     |                                                                                      |              |                  |                                                             |                |                                                                                                                                                                              |
-|                       |                      |      |                     |        |                                                                   |                      |                                                            |
-|                       |                       |                                                                                           |                     |           |     |    |                                                                                                   |
-|                       |                       |                                                                                      |                     |                     |                                                                    |                          |                                                                                                                                         |
-|                       |                       |                                                                                     |                     |                     |                                                                    |                          |                                                                                                                                         |
-|                       |                       |                                                                                     |                     |           |                                            |          |                                                                                                         |
-|                       |                       |                                                                                     |                     |                     |                                                                    |                          |                                                                                                                                                 |
-|                       |                       |                                                                                           |                     |       |                                      |                        |                                                                                                                                |
-|                       |                       |                                                                                          |                     |            |                                      |                              |                                                                                                     |
-|                       |                       |                                                                                          |                     |       |                                                       |                        |                                                                                                                                |
-|                      |                       |                                                                |                     |                     |                                                                    |                          |                                                                                                                                                    |
-|                      |                       |                                                                                          |                     |                     |                                                                    |                         |                                                                                                                                                    |
-|                      |                       |                                                                                     |                     |                     |                                                                    |                          |                                                                                                                                                    |
-|                      |                       |                                                                                          |                     |            |                                                            |                       |                                                                                                                                        |
-|                      |                       |                                                                                        |                     |        |                                                                   |                      |    |
-|                      |                       |                                                                                        |                     |        |                                                                   |                      |      |
-|                   |                      |                                                                                             |                        |                        |                                                                       |                                 |                                                                                                                                                                                         |
+|  |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - |
+|  |  |  |  |  |  |   |  |
+|  |  |      |  |  |  |   |   |
+|  |  |  |  |  |     |    |   |
+|  |  |  |  |  |  |   |  |
+|  |  |  |  |  |  |   |  |
+|  |  |  |  |  |   |    |   |
+|  |  |  |  |  |  |   |  |
+|  |  |  |  |  |    |  |  |
+|  |  |  |  |  |    |  |   |
+|  |  |  |  |  |   |  |  |
+|  |  |   |  |  |  |   |  |
+|  |  |  |  |  |  |   |  |
+|  |  |  |  |  |  |   |  |
+|  |  |  |  |  |  |   |  |
+|  |  |  |  |  |  |   |    |
+|  |  |  |  |  |  |   |    |
+|  |  |  |  |  |  |  |  |
 
-|    |    |    |    |    |    |    |    |
-|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-|                                                                                         |                                                                                          |                                                                                      |                                                                                   |                                                                                       |                                                                       |                                                                                        |                                                                                  |
-|                                                                                            |                                                                                            |                                                                                      |                                                                                         |                                                                              |                                                            |                                                                                          |                                        |
+|  |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - |
+|  |  |  |  |  |   |  |  |
+|  |  |  |  |  |   |  |  |
 
 
 
@@ -735,10 +735,10 @@ MAX98390D EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                     | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------|-----------------|
-|                 0 | 4/19            | Initial release                                                                 | -               |
-|                 1 | 7/20            | Updated data sheet to reflect new packages and new silicon revision performance | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/19 | Initial release | - |
+| 1 | 7/20 | Updated data sheet to reflect new packages and new silicon revision performance | All |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

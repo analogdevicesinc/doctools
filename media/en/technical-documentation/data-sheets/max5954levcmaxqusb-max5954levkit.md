@@ -17,10 +17,10 @@ Order the MAX5954LEVCMAXQUSB for a complete PCbased  evaluation  of  the  MAX595
 
 ## Ordering Information
 
-| PART*              | IC PACKAGE   | SMBus INTERFACE TYPE   |
-|--------------------|--------------|------------------------|
-| MAX5954LEVKIT      | 36 TQFN-EP** | Not included           |
-| MAX5954LEVCMAXQUSB | 36 TQFN-EP** | CMAXQUSB               |
+| PART* | IC PACKAGE | SMBus INTERFACE TYPE |
+| - | - | - |
+| MAX5954LEVKIT | 36 TQFN-EP** | Not included |
+| MAX5954LEVCMAXQUSB | 36 TQFN-EP** | CMAXQUSB |
 
 Note: The MAX5954L EV kit software is provided with the MAX5954LEVKIT. However, the CMAXQUSB interface board is required to interface the EV kit to a computer when using the software.
 
@@ -54,10 +54,10 @@ PCI Express is a trademark of PCI-SIG Corp. SMBus is a trademark of Intel Corp. 
 
 ## Component List
 
-| PART          |   QTY | DESCRIPTION             |
-|---------------|-------|-------------------------|
-| MAX5954LEVKIT |     1 | MAX5954L evaluation kit |
-| CMAXQUSB      |     1 | SMBus interface board   |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5954LEVKIT | 1 | MAX5954L evaluation kit |
+| CMAXQUSB | 1 | SMBus interface board |
 
 Maxim Integrated Products
 
@@ -65,46 +65,46 @@ Maxim Integrated Products
 
 ## MAX5954LEVKIT Component List
 
-| DESIGNATION                                       |   QTY | DESCRIPTION                                                    |
-|---------------------------------------------------|-------|----------------------------------------------------------------|
-| R2                                                |     1 | 750 Ω ±1% resistor (1210)                                      |
-| R3                                                |     1 | 1k Ω ±5% resistor (1206)                                       |
-| R4, R10, R11, R12, R17, R20, R21, R22             |     0 | Not installed resistors (0805)                                 |
-| R5, R8, R18, R19, R23, R24, R25                   |     7 | 10k Ω ±5% resistors (0603)                                     |
-| R6, R7                                            |     2 | 51k Ω ±5% resistors (0603)                                     |
-| R9                                                |     1 | 3.3k Ω ±5% resistor (0603)                                     |
-| R13, R14, R16, R28                                |     4 | 150 Ω ±5% resistors (0603)                                     |
-| R15                                               |     1 | 0.005 Ω ±1%, 0.5W sense resistor (2010) Vishay WSL20105L000FTA |
-| SW1                                               |     1 | SPST momentary-contact switch                                  |
-| SW2, SW3                                          |     2 | SPDT slide switches                                            |
-| VIN1, VIN2, VIN3, GND, GND                        |     5 | Uninsulated banana jacks                                       |
-| TP1, TP2, TP3, TP13, TP15, TP16, TP18, TP19, TP20 |     9 | PC test points, red                                            |
-| TP4-TP12                                          |     9 | PC test points, black                                          |
-| TP14, TP17                                        |     2 | PC test points, miniature, red                                 |
-| U1                                                |     1 | MAX5954LETX (6mm x 6mm, 36-pin TQFN)                           |
-| U2                                                |     1 | 16-port I/O expander (4mm x 4mm, 24-pin TQFN) MAX7313ATG       |
-| -                                                 |     4 | Shunts (JU1-JU4)                                               |
-| -                                                 |     1 | MAX5954L EV kit PC board                                       |
-| -                                                 |     2 | Rubber bumpers                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 750 Ω ±1% resistor (1210) |
+| R3 | 1 | 1k Ω ±5% resistor (1206) |
+| R4, R10, R11, R12, R17, R20, R21, R22 | 0 | Not installed resistors (0805) |
+| R5, R8, R18, R19, R23, R24, R25 | 7 | 10k Ω ±5% resistors (0603) |
+| R6, R7 | 2 | 51k Ω ±5% resistors (0603) |
+| R9 | 1 | 3.3k Ω ±5% resistor (0603) |
+| R13, R14, R16, R28 | 4 | 150 Ω ±5% resistors (0603) |
+| R15 | 1 | 0.005 Ω ±1%, 0.5W sense resistor (2010) Vishay WSL20105L000FTA |
+| SW1 | 1 | SPST momentary-contact switch |
+| SW2, SW3 | 2 | SPDT slide switches |
+| VIN1, VIN2, VIN3, GND, GND | 5 | Uninsulated banana jacks |
+| TP1, TP2, TP3, TP13, TP15, TP16, TP18, TP19, TP20 | 9 | PC test points, red |
+| TP4-TP12 | 9 | PC test points, black |
+| TP14, TP17 | 2 | PC test points, miniature, red |
+| U1 | 1 | MAX5954LETX (6mm x 6mm, 36-pin TQFN) |
+| U2 | 1 | 16-port I/O expander (4mm x 4mm, 24-pin TQFN) MAX7313ATG |
+| - | 4 | Shunts (JU1-JU4) |
+| - | 1 | MAX5954L EV kit PC board |
+| - | 2 | Rubber bumpers |
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                                 |
-|----------------|-------|---------------------------------------------------------------------------------------------|
-| C1             |     1 | 1500µF, 16V electrolytic capacitor (12.5mm x 13.5mm case) Panasonic EEVFK1C152Q             |
-| C2             |     1 | 3300µF, 6.3V, low-impedance electrolytic capacitor (12.5mm x 13.5mm case) Sanyo 6.3CV3300KX |
-| C3, C4, C5     |     3 | 10µF ±20%, 25V X7R ceramic capacitors (1812) TDK 4532X7R1E106M                              |
-| C6-C9          |     4 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K                           |
-| C11, C12       |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K                         |
-| C13, C14       |     0 | Not installed ceramic capacitors (0805)                                                     |
-| D1             |     1 | 1A, 40V Schottky diode (SOD-123) Diodes Incorporated 1N5819HW-F                             |
-| D2, D3, D5, D6 |     4 | Green surface-mount LEDs (1206)                                                             |
-| D4             |     1 | Yellow surface-mount LED (1206)                                                             |
-| J1             |     1 | PCI Express x16 connector Molex 87715-3305                                                  |
-| J2             |     1 | 9-pin header                                                                                |
-| J4             |     1 | 2 x 10 right-angle female receptacle                                                        |
-| JU1, JU2       |     2 | 2-pin headers                                                                               |
-| JU3, JU4       |     2 | 3-pin headers                                                                               |
-| N1, N2         |     2 | 20V, 13.4A n-channel MOSFETs (SO-8) Vishay Si7448DP-T1                                      |
-| R1             |     1 | 0.008 Ω ±2%, 0.5W sense resistor (2010) IRC LRC-LRF2010-01-R008-G or Vishay WSL20108L000F   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1500µF, 16V electrolytic capacitor (12.5mm x 13.5mm case) Panasonic EEVFK1C152Q |
+| C2 | 1 | 3300µF, 6.3V, low-impedance electrolytic capacitor (12.5mm x 13.5mm case) Sanyo 6.3CV3300KX |
+| C3, C4, C5 | 3 | 10µF ±20%, 25V X7R ceramic capacitors (1812) TDK 4532X7R1E106M |
+| C6-C9 | 4 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K |
+| C11, C12 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C13, C14 | 0 | Not installed ceramic capacitors (0805) |
+| D1 | 1 | 1A, 40V Schottky diode (SOD-123) Diodes Incorporated 1N5819HW-F |
+| D2, D3, D5, D6 | 4 | Green surface-mount LEDs (1206) |
+| D4 | 1 | Yellow surface-mount LED (1206) |
+| J1 | 1 | PCI Express x16 connector Molex 87715-3305 |
+| J2 | 1 | 9-pin header |
+| J4 | 1 | 2 x 10 right-angle female receptacle |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3, JU4 | 2 | 3-pin headers |
+| N1, N2 | 2 | 20V, 13.4A n-channel MOSFETs (SO-8) Vishay Si7448DP-T1 |
+| R1 | 1 | 0.008 Ω ±2%, 0.5W sense resistor (2010) IRC LRC-LRF2010-01-R008-G or Vishay WSL20108L000F |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -112,15 +112,15 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Diodes Incorporated     | 805-446-4800 | www.diodes.com        |
-| IRC                     | 361-992-7900 | www.irctt.com         |
-| Murata                  | 770-436-1300 | www.murata.com        |
-| Panasonic               | 714-373-7366 | www.panasonic.com     |
-| Sanyo Electronic Device | 619-661-6835 | www.sanyodevice.com   |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
-| Vishay                  | -            | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| IRC | 361-992-7900 | www.irctt.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Panasonic | 714-373-7366 | www.panasonic.com |
+| Sanyo Electronic Device | 619-661-6835 | www.sanyodevice.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX5954L when contacting these component suppliers.
 
@@ -246,10 +246,10 @@ Several jumper and switch selections in the following tables display the functio
 
 ## Table 1. Channel Presence-Detect Functions
 
-| JUMPER   | SHUNT     | MAX5954L PIN CONNECTION   | EV KIT OPERATION SIMULATED           |
-|----------|-----------|---------------------------|--------------------------------------|
-| JU1      | Installed | PRES-DET pin pulled low   | PCI Express card inserted in channel |
-| JU1      | None*     | PRES-DET pin pulled high  | No PCI Express card in channel       |
+| JUMPER | SHUNT | MAX5954L PIN CONNECTION | EV KIT OPERATION SIMULATED |
+| - | - | - | - |
+| JU1 | Installed | PRES-DET pin pulled low | PCI Express card inserted in channel |
+| JU1 | None* | PRES-DET pin pulled high | No PCI Express card in channel |
 
 ## Presence Detect
 
@@ -261,12 +261,12 @@ The  MAX5954L  EV  kit  features  two  switches  to enable/disable the 12V/3.3V 
 
 ## Table 2. Channel Switch Functions
 
-| SWITCH   | SWITCH STATE   | MAX5954L PIN CONNECTION   | MAX5954L OPERATION             |
-|----------|----------------|---------------------------|--------------------------------|
-| SW3      | On             | ON pin pulled high        | Enable main outputs            |
-| SW3      | Off            | ON pin pulled low         | Disable main outputs           |
-| SW2      | On             | AUXON pin pulled high     | Enable 3.3V- auxiliary output  |
-| SW2      | Off            | AUXON pin pulled low      | Disable 3.3V- auxiliary output |
+| SWITCH | SWITCH STATE | MAX5954L PIN CONNECTION | MAX5954L OPERATION |
+| - | - | - | - |
+| SW3 | On | ON pin pulled high | Enable main outputs |
+| SW3 | Off | ON pin pulled low | Disable main outputs |
+| SW2 | On | AUXON pin pulled high | Enable 3.3V- auxiliary output |
+| SW2 | Off | AUXON pin pulled low | Disable 3.3V- auxiliary output |
 
 ## MAX5954L Evaluation Kit/Evaluation System
 
@@ -282,10 +282,10 @@ The MAX5954L fault timeout period is configured for a default value of 10ms and 
 
 When adjusting the tFAULT timeout, be sure to allow adequate startup time, tSU. The minimum required startup time for a given output is the greater of either
 
-| PWRGDthreshold voltage input voltage output load capaci ce + × tan   |
-|----------------------------------------------------------------------|
-| A or 5 µ                                                             |
-| total gate capaci ce PWRGD thresholdvoltage A × tan 5 µ              |
+| PWRGDthreshold voltage input voltage output load capaci ce + × tan |
+| - |
+| A or 5 µ |
+| total gate capaci ce PWRGD thresholdvoltage A × tan 5 µ |
 
 as described in the Detailed Description of Hardware section. Refer to the MAX5954 data sheet for more information on selecting RTIM and RPORADJ.
 
@@ -307,12 +307,12 @@ The  MAX5954L  EV  kit  features  a  MAX7313  I/O expander (U2) and PC board pad
 
 Table 3. MAX5954L Channel ON Signals Configuration
 
-| JUMPER   | SHUNT LOCATION   | MAX5954L PIN CONNECTION                    | EV KIT OPERATION          |
-|----------|------------------|--------------------------------------------|---------------------------|
-| JU4      | 1 and 2          | ON controlled by SW3                       | Local switch control      |
-| JU3      | 1 and 2          | AUXON controlled by SW4                    | Local switch control      |
-| JU4      | 2 and 3          | ON controlled by U2, MAX7313 with SMBus    | SMBus or computer control |
-| JU3      | 2 and 3          | AUXON controlled by U2, MAX7313 with SMBus | SMBus or computer control |
+| JUMPER | SHUNT LOCATION | MAX5954L PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| JU4 | 1 and 2 | ON controlled by SW3 | Local switch control |
+| JU3 | 1 and 2 | AUXON controlled by SW4 | Local switch control |
+| JU4 | 2 and 3 | ON controlled by U2, MAX7313 with SMBus | SMBus or computer control |
+| JU3 | 2 and 3 | AUXON controlled by U2, MAX7313 with SMBus | SMBus or computer control |
 
 If  the  MAX7313 I/O expander is used to control the MAX5954L ON/AUXON signals and read back the various other signals, jumpers JU3 and JU4 must be reconfigured or U2 may be destroyed when switching logic states. See Table 3 below for configuring jumpers JU3 and JU4. Pads are provided on the EV kit's PC board for interfacing with a user's system SMBus VDD, SDA, SCL, and GND signals if the CMAXQUSB interface board is not used.
 
@@ -330,10 +330,10 @@ Figure 1. MAX5954L Evaluation Software Main Window for Reading Current EV Kit St
 
 ## Table 4. MAX7313 I/O Port Configuration/Function
 
-| MAX7313 PORT I/O   | PORT P7 (BIT D7)   | PORT P6 (BIT D6)   | PORT P5 (BIT D5)   | PORT P4 (BIT D4)   | PORT P3 (BIT D3)   | PORT P2 (BIT D2)   | PORT P1 (BIT D1)   | PORT P0 (BIT D0)   |
-|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|
-| Port Config        | OUTPUT             | OUTPUT             | INPUT              | INPUT              | OUTPUT             | OUTPUT             | INPUT              | INPUT              |
-| EV Kit Function    | YELLOW LED (D4)    | GREEN LED (D3)     | PRES-DET           | FAULT              | AUXON              | ON                 | OUT                | MRL                |
+| MAX7313 PORT I/O | PORT P7 (BIT D7) | PORT P6 (BIT D6) | PORT P5 (BIT D5) | PORT P4 (BIT D4) | PORT P3 (BIT D3) | PORT P2 (BIT D2) | PORT P1 (BIT D1) | PORT P0 (BIT D0) |
+| - | - | - | - | - | - | - | - | - |
+| Port Config | OUTPUT | OUTPUT | INPUT | INPUT | OUTPUT | OUTPUT | INPUT | INPUT |
+| EV Kit Function | YELLOW LED (D4) | GREEN LED (D3) | PRES-DET | FAULT | AUXON | ON | OUT | MRL |
 
 ## Detailed Description of Software
 

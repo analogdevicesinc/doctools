@@ -7,33 +7,33 @@ Order the complete EV System (MAX115EVB16) for comprehensive evaluation of the M
 
 ## MAX115EVKIT/MAX116EVKIT Parts List
 
-| DESIGNATION                 |   QTY | DESCRIPTION                            |
-|-----------------------------|-------|----------------------------------------|
-| C1, C2, C4, C5, C6, C9, C10 |     7 | 0.1µF ceramic 1206 chip capacitors     |
-| C3, C8                      |     2 | 10µF, 25V tantalum capacitors          |
-| C7                          |     1 | 4.7µF, 6.3V tantalum capacitor         |
-| C11                         |     1 | 100pF ceramic 1206 chip                |
-| P1, P2                      |     2 | 2 x 20 right angle sockets             |
-| R1, R6                      |     2 | 100 Ω ±1% 1206 chip resistors          |
-| R2, R3, R4, R5              |     4 | 10k Ω ±5% 1206 chip resistors          |
-| R7, R8                      |     1 | 10 Ω ±5% 1206 chip resistors           |
-| U1                          |     1 | Maxim MAX115CAX or MAX116CAX           |
-| U2                          |     1 | 78L05 voltage regulator                |
-| U3                          |     1 | 74HCT244                               |
-| U4                          |     1 | 79L05 negative voltage regulator       |
-| U5                          |     1 | 16MHz clock oscillator module          |
-| NONE                        |     1 | PC board                               |
-| NONE                        |     1 | Software disk, 'MAX115 Evaluation Kit' |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C5, C6, C9, C10 | 7 | 0.1µF ceramic 1206 chip capacitors |
+| C3, C8 | 2 | 10µF, 25V tantalum capacitors |
+| C7 | 1 | 4.7µF, 6.3V tantalum capacitor |
+| C11 | 1 | 100pF ceramic 1206 chip |
+| P1, P2 | 2 | 2 x 20 right angle sockets |
+| R1, R6 | 2 | 100 Ω ±1% 1206 chip resistors |
+| R2, R3, R4, R5 | 4 | 10k Ω ±5% 1206 chip resistors |
+| R7, R8 | 1 | 10 Ω ±5% 1206 chip resistors |
+| U1 | 1 | Maxim MAX115CAX or MAX116CAX |
+| U2 | 1 | 78L05 voltage regulator |
+| U3 | 1 | 74HCT244 |
+| U4 | 1 | 79L05 negative voltage regulator |
+| U5 | 1 | 16MHz clock oscillator module |
+| NONE | 1 | PC board |
+| NONE | 1 | Software disk, 'MAX115 Evaluation Kit' |
 
 ## MAX115 EV Kit File List
 
-| INSTALL.EXE   | Installs the EV kit files on your computer   |
-|---------------|----------------------------------------------|
-| MAX115.EXE    | Application program                          |
-| MAX115.HLP    | Help file                                    |
-| KIT125.B16    | Software loaded into 68HC16                  |
-| MAX115.INI    | Program settings                             |
-| UNINST.EXE    | Removes the EV kit files from your computer  |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| - | - |
+| MAX115.EXE | Application program |
+| MAX115.HLP | Help file |
+| KIT125.B16 | Software loaded into 68HC16 |
+| MAX115.INI | Program settings |
+| UNINST.EXE | Removes the EV kit files from your computer |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -49,26 +49,26 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | INTERFACE TYPE   |
-|--------------|------------------|------------------|
-| MAX115 EVKIT | 0 ° C to +70 ° C | User-Supplied    |
-| MAX115EVB16  | 0 ° C to +70 ° C | Windows Software |
-| MAX116 EVKIT | 0 ° C to +70 ° C | User-Supplied    |
-| MAX116EVB16  | 0 ° C to +70 ° C | Windows Software |
+| PART | TEMP. RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX115 EVKIT | 0 ° C to +70 ° C | User-Supplied |
+| MAX115EVB16 | 0 ° C to +70 ° C | Windows Software |
+| MAX116 EVKIT | 0 ° C to +70 ° C | User-Supplied |
+| MAX116EVB16 | 0 ° C to +70 ° C | Windows Software |
 
 ## MAX115EVB16 System Component List
 
-| PART               |   QTY | DESCRIPTION                                     |
-|--------------------|-------|-------------------------------------------------|
-| MAX115EVKIT        |     1 | MAX115 Evaluation Kit                           |
-| 68HC16 MOD- 16WIDE |     1 | 68HC16 µC Module with 16-bit parallel interface |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX115EVKIT | 1 | MAX115 Evaluation Kit |
+| 68HC16 MOD- 16WIDE | 1 | 68HC16 µC Module with 16-bit parallel interface |
 
 ## MAX116EVB16 System Component List
 
-| PART               |   QTY | DESCRIPTION                                     |
-|--------------------|-------|-------------------------------------------------|
-| MAX116EVKIT        |     1 | MAX116 Evaluation Kit                           |
-| 68HC16 MOD- 16WIDE |     1 | 68HC16 µC Module with 16-bit parallel interface |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX116EVKIT | 1 | MAX116 Evaluation Kit |
+| 68HC16 MOD- 16WIDE | 1 | 68HC16 µC Module with 16-bit parallel interface |
 
 Maxim Integrated Products
 
@@ -121,13 +121,13 @@ If  a  mouse  or  other  pointing  device  is  not  available, operate the progr
 
 Table 1. Keyboard Navigation Shortcuts
 
-| KEY                | FUNCTION                                         |
-|--------------------|--------------------------------------------------|
-| TAB                | Select next control                              |
-| ALT+W              | Window menu                                      |
-| ALT + space        | System menu of main program window               |
-| ALT + minus        | System menu of child window                      |
-| Space Bar          | Click on the selected button                     |
+| KEY | FUNCTION |
+| - | - |
+| TAB | Select next control |
+| ALT+W | Window menu |
+| ALT + space | System menu of main program window |
+| ALT + minus | System menu of child window |
+| Space Bar | Click on the selected button |
 | ALT + Print Screen | Copy the image of main window onto the clipboard |
 
 ## Low-Speed Data Logging

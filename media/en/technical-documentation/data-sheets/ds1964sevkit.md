@@ -48,11 +48,11 @@ Evaluates: DS1964S
 
 ## DS1964S EV Kit Files
 
-| FILE                                                                               | DESCRIPTION                                                           |
-|------------------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| http://files.maximintegrated.com/sia_bu/public/PL2303_Prolific_DriverInstaller.zip | Prolific device driver software package                               |
-| PL2303_Prolific_DriverInstaller_v1.7.0.exe                                         | Executable file within above zip file to install USB-to-serial driver |
-| DS1964S_Evaluation_Program_Lite.exe                                                | Starts the EV kit software, lite version                              |
+| FILE | DESCRIPTION |
+| - | - |
+| http://files.maximintegrated.com/sia_bu/public/PL2303_Prolific_DriverInstaller.zip | Prolific device driver software package |
+| PL2303_Prolific_DriverInstaller_v1.7.0.exe | Executable file within above zip file to install USB-to-serial driver |
+| DS1964S_Evaluation_Program_Lite.exe | Starts the EV kit software, lite version |
 
 ## Hardware Setup and Driver Installation Quick Start
 
@@ -107,18 +107,18 @@ Figure 3. Evaluation Software: Main Window Memory Tab
 
 ## DS1964S EV Kit Bill of Materials
 
-|   QTY | DESCRIPTION                                            |
-|-------|--------------------------------------------------------|
-|     2 | DS1964S devices in F5 can                              |
-|     1 | DS1402-RP8 1-Wire network cable                        |
-|     1 | DS9400# USB-to-I 2 C PC adapter                        |
-|     1 | DS2465EVKIT# evaluation board                          |
-|     1 | USB Type-A to USB Mini Type-B cable Qualtek 3021003-03 |
+| QTY | DESCRIPTION |
+| - | - |
+| 2 | DS1964S devices in F5 can |
+| 1 | DS1402-RP8 1-Wire network cable |
+| 1 | DS9400# USB-to-I 2 C PC adapter |
+| 1 | DS2465EVKIT# evaluation board |
+| 1 | USB Type-A to USB Mini Type-B cable Qualtek 3021003-03 |
 
 ## Ordering Information
 
-| PART          | TYPE      |
-|---------------|-----------|
+| PART | TYPE |
+| - | - |
 | DS1964SEVKIT# | EV System |
 
 #Denotes RoHS compliant.
@@ -127,9 +127,9 @@ Figure 3. Evaluation Software: Main Window Memory Tab
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

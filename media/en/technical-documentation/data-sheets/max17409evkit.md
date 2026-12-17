@@ -29,29 +29,29 @@ This  fully  assembled  and  tested  PCB  provides  a  digitally adjustable 0.33
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17409EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                 |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------|
-| C1, C8        |     2 | 10 F F Q 20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M AVX 12103D106M Taiyo Yuden TMK325BJ106MM |
-| C2, C14       |     0 | Not installed, ceramic capacitors (1210)                                                                    |
-| C3, C9, C31   |     3 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K                   |
-| C4            |     0 | Not installed, ceramic capacitor (D case)                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8 | 2 | 10 F F Q 20%, 25V X5R ceramic capacitors (1210) TDK C3225X7R1E106M AVX 12103D106M Taiyo Yuden TMK325BJ106MM |
+| C2, C14 | 0 | Not installed, ceramic capacitors (1210) |
+| C3, C9, C31 | 3 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| C4 | 0 | Not installed, ceramic capacitor (D case) |
 
 NVIDIA is a registered trademark of NVIDIA Corp. Quick-PWM is a trademark of Maxim Integrated Products, Inc.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C5            |     1 | 470 F F, 2V, 6m I low-ESR polymer capacitor (D case) SANYO 2TPF470M6 Panasonic EEF SX0D471XR |
-| C6, C7        |     2 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) TDK C1608X7R1A105K Murata GRM188R61A105K      |
-| C10, C16, C18 |     0 | Not installed, ceramic capacitors (0603)                                                     |
-| C11, C12, C34 |     3 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K Murata GRM188R71H102K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 1 | 470 F F, 2V, 6m I low-ESR polymer capacitor (D case) SANYO 2TPF470M6 Panasonic EEF SX0D471XR |
+| C6, C7 | 2 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) TDK C1608X7R1A105K Murata GRM188R61A105K |
+| C10, C16, C18 | 0 | Not installed, ceramic capacitors (0603) |
+| C11, C12, C34 | 3 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H102K Murata GRM188R71H102K |
 
 ## MAX17409 Evaluation Kit
 
@@ -59,45 +59,45 @@ NVIDIA is a registered trademark of NVIDIA Corp. Quick-PWM is a trademark of Max
 
 * EP = Exposed pad.
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                                                                       |
-|----------------------------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C13                              |     1 | 100pF Q 10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101K Murata GRM1885C1H101J                            |
-| C19-C30                          |    12 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M or Taiyo Yuden AMK212BJ106MG AVX 08056D106MAT |
-| C33                              |     1 | 0.22 F F Q 20%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224MA TDK C1608X7R1C224M AVX 06033D224KAT    |
-| D1                               |     1 | 3A, 30V Schottky diode Nihon EC31QS03L Central Semi CMSH3-40M Lead Free                                           |
-| D2                               |     1 | LED, green clear SMD (0805)                                                                                       |
-| IMON, PWRGD, SKIP, VRHOT , VR_ON |     5 | Test points                                                                                                       |
-| L1                               |     1 | 0.6 F H, 16A, 2.30m I power inductor NEC TOKIN MPC0750LR60C TOKO FDU0650-R56M                                     |
-| N1                               |     1 | n-channelMOSFET(PowerPAK,8SO) Fairchild FDS6298 Vishay (Siliconix) SI4386DY                                       |
-| N2                               |     0 | Not installed, n-channel MOSFET (PowerPAK, 8 SO)                                                                  |
-| N3                               |     1 | n-channelMOSFET(PowerPAK,8SO) Fairchild FDS8670 Vishay (Siliconix) SI4336DY                                       |
-| N4                               |     0 | Not installed, n-channel MOSFET (DPAK)                                                                            |
-| R1                               |     0 | Not installed, 1W resistor-short (PC trace) (2512)                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 100pF Q 10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101K Murata GRM1885C1H101J |
+| C19-C30 | 12 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M or Taiyo Yuden AMK212BJ106MG AVX 08056D106MAT |
+| C33 | 1 | 0.22 F F Q 20%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224MA TDK C1608X7R1C224M AVX 06033D224KAT |
+| D1 | 1 | 3A, 30V Schottky diode Nihon EC31QS03L Central Semi CMSH3-40M Lead Free |
+| D2 | 1 | LED, green clear SMD (0805) |
+| IMON, PWRGD, SKIP, VRHOT , VR_ON | 5 | Test points |
+| L1 | 1 | 0.6 F H, 16A, 2.30m I power inductor NEC TOKIN MPC0750LR60C TOKO FDU0650-R56M |
+| N1 | 1 | n-channelMOSFET(PowerPAK,8SO) Fairchild FDS6298 Vishay (Siliconix) SI4386DY |
+| N2 | 0 | Not installed, n-channel MOSFET (PowerPAK, 8 SO) |
+| N3 | 1 | n-channelMOSFET(PowerPAK,8SO) Fairchild FDS8670 Vishay (Siliconix) SI4336DY |
+| N4 | 0 | Not installed, n-channel MOSFET (DPAK) |
+| R1 | 0 | Not installed, 1W resistor-short (PC trace) (2512) |
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                                                 |
-|-----------------------------------|-------|---------------------------------------------------------------------------------------------|
-| R2, R34                           |     2 | 10k I Q 1% resistors (0603)                                                                 |
-| R3                                |     1 | 200k I Q 1% resistor (0603)                                                                 |
-| R4, R8, R20, R33, R37             |     0 | Not installed, resistors (0603) R4, R20 are short (PC trace) and R8, R33, and R37 are open  |
-| R5                                |     1 | 63.4k I Q 1% resistor (0603)                                                                |
-| R6                                |     1 | 7.87k I Q 1% resistor (0603)                                                                |
-| R7                                |     1 | 100k I Q 5% NTC thermistor, A = 4250 (0603) Murata NCP18WF104J03RB TDK NTCG163JF104J (0402) |
-| R9                                |     1 | 1k I Q 5% resistor (0603)                                                                   |
-| R10, R16, R17                     |     3 | 10 I Q 5% resistors (0603)                                                                  |
-| R11, R12, R19                     |     3 | 0 I resistors (0603)                                                                        |
-| R13                               |     1 | 100 I Q 1% resistor (0603)                                                                  |
-| R14                               |     0 | Not installed, resistor (2512)                                                              |
-| R18                               |     1 | 51 I Q 5% resistor (0603)                                                                   |
-| R21-R29                           |     9 | 100k I Q 5% resistors (0603)                                                                |
-| R30                               |     1 | 1.3k I Q 1% resistor (0603)                                                                 |
-| R31                               |     1 | 2k I Q 1 %resistor (0603)                                                                   |
-| R32                               |     1 | 10k I Q 1% NTC thermistor, A = 3380 (0603) Murata NCP18XH103F03RB TDK NTCG163JH103F         |
-| R36                               |     1 | 6.81k I Q 1% resistor (0603)                                                                |
-| SW1                               |     1 | 6-position low-profile DIP switch                                                           |
-| SW2                               |     1 | 2-position low-profile DIP switch                                                           |
-| TP1, TP2, TP3, VID0-VID5, VID_VCC |     0 | Not installed, test points                                                                  |
-| U1                                |     1 | 1-phase Quick PWM controller (28 TQFN-EP*) Maxim MAX17409GTI+                               |
-| -                                 |     1 | PCB: MAX17409 EVALUATION KIT+                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2, R34 | 2 | 10k I Q 1% resistors (0603) |
+| R3 | 1 | 200k I Q 1% resistor (0603) |
+| R4, R8, R20, R33, R37 | 0 | Not installed, resistors (0603) R4, R20 are short (PC trace) and R8, R33, and R37 are open |
+| R5 | 1 | 63.4k I Q 1% resistor (0603) |
+| R6 | 1 | 7.87k I Q 1% resistor (0603) |
+| R7 | 1 | 100k I Q 5% NTC thermistor, A = 4250 (0603) Murata NCP18WF104J03RB TDK NTCG163JF104J (0402) |
+| R9 | 1 | 1k I Q 5% resistor (0603) |
+| R10, R16, R17 | 3 | 10 I Q 5% resistors (0603) |
+| R11, R12, R19 | 3 | 0 I resistors (0603) |
+| R13 | 1 | 100 I Q 1% resistor (0603) |
+| R14 | 0 | Not installed, resistor (2512) |
+| R18 | 1 | 51 I Q 5% resistor (0603) |
+| R21-R29 | 9 | 100k I Q 5% resistors (0603) |
+| R30 | 1 | 1.3k I Q 1% resistor (0603) |
+| R31 | 1 | 2k I Q 1 %resistor (0603) |
+| R32 | 1 | 10k I Q 1% NTC thermistor, A = 3380 (0603) Murata NCP18XH103F03RB TDK NTCG163JH103F |
+| R36 | 1 | 6.81k I Q 1% resistor (0603) |
+| SW1 | 1 | 6-position low-profile DIP switch |
+| SW2 | 1 | 2-position low-profile DIP switch |
+| TP1, TP2, TP3, VID0-VID5, VID_VCC | 0 | Not installed, test points |
+| U1 | 1 | 1-phase Quick PWM controller (28 TQFN-EP*) Maxim MAX17409GTI+ |
+| - | 1 | PCB: MAX17409 EVALUATION KIT+ |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -105,20 +105,20 @@ NVIDIA is a registered trademark of NVIDIA Corp. Quick-PWM is a trademark of Max
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| NEC TOKIN America, Inc.                | 408-324-1790 | www.nec-tokinamerica.com    |
-| Nihon Inter Electronics Corp.          | 847-843-7500 | www.niec.co.jp              |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| NEC TOKIN America, Inc. | 408-324-1790 | www.nec-tokinamerica.com |
+| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17409 when contacting these component suppliers.
 
@@ -163,40 +163,40 @@ The  DAC  code  settings  (D0-D5)  are  set  by  switch SW1.  Set  SW1  (1,  12)
 
 Table 1. Output-Voltage VID DAC Codes Adjustment Settings
 
-|   D5 |   D4 |   D3 |   D2 |   D1 |   D0 |   OUTPUT VOLTAGE (V) |
-|------|------|------|------|------|------|----------------------|
-|    1 |    0 |    0 |    0 |    0 |    0 |               1.1250 |
-|    1 |    0 |    0 |    0 |    0 |    1 |               1.1125 |
-|    1 |    0 |    0 |    0 |    1 |    0 |               1.1000 |
-|    1 |    0 |    0 |    0 |    1 |    1 |               1.0875 |
-|    1 |    0 |    0 |    1 |    0 |    0 |               1.0750 |
-|    1 |    0 |    0 |    1 |    0 |    1 |               1.0675 |
-|    1 |    0 |    0 |    1 |    1 |    0 |               1.0500 |
-|    1 |    0 |    0 |    1 |    1 |    1 |               1.0375 |
-|    1 |    0 |    1 |    0 |    0 |    0 |               1.0250 |
-|    1 |    0 |    1 |    0 |    0 |    1 |               1.0125 |
-|    1 |    0 |    1 |    0 |    1 |    0 |               1.0000 |
-|    1 |    0 |    1 |    0 |    1 |    1 |               0.9875 |
-|    1 |    0 |    1 |    1 |    0 |    0 |               0.9750 |
-|    1 |    0 |    1 |    1 |    0 |    1 |               0.9625 |
-|    1 |    0 |    1 |    1 |    1 |    0 |               0.9500 |
-|    1 |    0 |    1 |    1 |    1 |    1 |               0.9375 |
-|    1 |    1 |    0 |    0 |    0 |    0 |               0.9250 |
-|    1 |    1 |    0 |    0 |    0 |    1 |               0.9125 |
-|    1 |    1 |    0 |    0 |    1 |    0 |               0.9000 |
-|    1 |    1 |    0 |    0 |    1 |    1 |               0.8875 |
-|    1 |    1 |    0 |    1 |    0 |    0 |               0.8750 |
-|    1 |    1 |    0 |    1 |    0 |    1 |               0.8625 |
-|    1 |    1 |    0 |    1 |    1 |    0 |               0.8500 |
-|    1 |    1 |    0 |    1 |    1 |    1 |               0.8375 |
-|    1 |    1 |    1 |    0 |    0 |    0 |               0.8250 |
-|    1 |    1 |    1 |    0 |    0 |    1 |               0.8125 |
-|    1 |    1 |    1 |    0 |    1 |    0 |               0.8000 |
-|    1 |    1 |    1 |    0 |    1 |    1 |               0.7875 |
-|    1 |    1 |    1 |    1 |    0 |    0 |               0.7750 |
-|    1 |    1 |    1 |    1 |    0 |    1 |               0.7625 |
-|    1 |    1 |    1 |    1 |    1 |    0 |               0.7500 |
-|    1 |    1 |    1 |    1 |    1 |    1 |               0.7375 |
+| D5 | D4 | D3 | D2 | D1 | D0 | OUTPUT VOLTAGE (V) |
+| - | - | - | - | - | - | - |
+| 1 | 0 | 0 | 0 | 0 | 0 | 1.1250 |
+| 1 | 0 | 0 | 0 | 0 | 1 | 1.1125 |
+| 1 | 0 | 0 | 0 | 1 | 0 | 1.1000 |
+| 1 | 0 | 0 | 0 | 1 | 1 | 1.0875 |
+| 1 | 0 | 0 | 1 | 0 | 0 | 1.0750 |
+| 1 | 0 | 0 | 1 | 0 | 1 | 1.0675 |
+| 1 | 0 | 0 | 1 | 1 | 0 | 1.0500 |
+| 1 | 0 | 0 | 1 | 1 | 1 | 1.0375 |
+| 1 | 0 | 1 | 0 | 0 | 0 | 1.0250 |
+| 1 | 0 | 1 | 0 | 0 | 1 | 1.0125 |
+| 1 | 0 | 1 | 0 | 1 | 0 | 1.0000 |
+| 1 | 0 | 1 | 0 | 1 | 1 | 0.9875 |
+| 1 | 0 | 1 | 1 | 0 | 0 | 0.9750 |
+| 1 | 0 | 1 | 1 | 0 | 1 | 0.9625 |
+| 1 | 0 | 1 | 1 | 1 | 0 | 0.9500 |
+| 1 | 0 | 1 | 1 | 1 | 1 | 0.9375 |
+| 1 | 1 | 0 | 0 | 0 | 0 | 0.9250 |
+| 1 | 1 | 0 | 0 | 0 | 1 | 0.9125 |
+| 1 | 1 | 0 | 0 | 1 | 0 | 0.9000 |
+| 1 | 1 | 0 | 0 | 1 | 1 | 0.8875 |
+| 1 | 1 | 0 | 1 | 0 | 0 | 0.8750 |
+| 1 | 1 | 0 | 1 | 0 | 1 | 0.8625 |
+| 1 | 1 | 0 | 1 | 1 | 0 | 0.8500 |
+| 1 | 1 | 0 | 1 | 1 | 1 | 0.8375 |
+| 1 | 1 | 1 | 0 | 0 | 0 | 0.8250 |
+| 1 | 1 | 1 | 0 | 0 | 1 | 0.8125 |
+| 1 | 1 | 1 | 0 | 1 | 0 | 0.8000 |
+| 1 | 1 | 1 | 0 | 1 | 1 | 0.7875 |
+| 1 | 1 | 1 | 1 | 0 | 0 | 0.7750 |
+| 1 | 1 | 1 | 1 | 0 | 1 | 0.7625 |
+| 1 | 1 | 1 | 1 | 1 | 0 | 0.7500 |
+| 1 | 1 | 1 | 1 | 1 | 1 | 0.7375 |
 
 ## Switch SW2 Settings
 
@@ -208,40 +208,40 @@ This MAX17409 EV kit is set to transition the output voltage at 12.5mV/µs.
 
 During the voltage transition, watch the inductor current by looking at the current-sense inputs with a differential scope  probe.  Observe  the  low,  well-controlled  inductor  current  that  accompanies  the  voltage  transition. Slew-rate control during shutdown and startup results in well-controlled currents in to and out of the battery (input source).
 
-|   D5 |   D4 |   D3 |   D2 |   D1 |   D0 |   OUTPUT VOLTAGE (V) |
-|------|------|------|------|------|------|----------------------|
-|    0 |    0 |    0 |    0 |    0 |    0 |               0.7250 |
-|    0 |    0 |    0 |    0 |    0 |    1 |               0.7125 |
-|    0 |    0 |    0 |    0 |    1 |    0 |               0.7000 |
-|    0 |    0 |    0 |    0 |    1 |    1 |               0.6875 |
-|    0 |    0 |    0 |    1 |    0 |    0 |               0.6750 |
-|    0 |    0 |    0 |    1 |    0 |    1 |               0.6625 |
-|    0 |    0 |    0 |    1 |    1 |    0 |               0.6500 |
-|    0 |    0 |    0 |    1 |    1 |    1 |               0.6275 |
-|    0 |    0 |    1 |    0 |    0 |    0 |               0.6250 |
-|    0 |    0 |    1 |    0 |    0 |    1 |               0.6125 |
-|    0 |    0 |    1 |    0 |    1 |    0 |               0.6000 |
-|    0 |    0 |    1 |    0 |    1 |    1 |               0.5875 |
-|    0 |    0 |    1 |    1 |    0 |    0 |               0.5750 |
-|    0 |    0 |    1 |    1 |    0 |    1 |               0.5625 |
-|    0 |    0 |    1 |    1 |    1 |    0 |               0.5500 |
-|    0 |    0 |    1 |    1 |    1 |    1 |               0.5275 |
-|    0 |    1 |    0 |    0 |    0 |    0 |               0.5250 |
-|    0 |    1 |    0 |    0 |    0 |    1 |               0.5125 |
-|    0 |    1 |    0 |    0 |    1 |    0 |               0.5000 |
-|    0 |    1 |    0 |    0 |    1 |    1 |               0.4875 |
-|    0 |    1 |    0 |    1 |    0 |    0 |               0.4750 |
-|    0 |    1 |    0 |    1 |    0 |    1 |               0.4625 |
-|    0 |    1 |    0 |    1 |    1 |    0 |               0.4500 |
-|    0 |    1 |    0 |    1 |    1 |    1 |               0.4275 |
-|    0 |    1 |    1 |    0 |    0 |    0 |               0.4250 |
-|    0 |    1 |    1 |    0 |    0 |    1 |               0.4125 |
-|    0 |    1 |    1 |    0 |    1 |    0 |               0.4000 |
-|    0 |    1 |    1 |    0 |    1 |    1 |               0.3875 |
-|    0 |    1 |    1 |    1 |    0 |    0 |               0.3750 |
-|    0 |    1 |    1 |    1 |    0 |    1 |               0.3625 |
-|    0 |    1 |    1 |    1 |    1 |    0 |               0.3500 |
-|    0 |    1 |    1 |    1 |    1 |    1 |               0.3375 |
+| D5 | D4 | D3 | D2 | D1 | D0 | OUTPUT VOLTAGE (V) |
+| - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 0 | 0.7250 |
+| 0 | 0 | 0 | 0 | 0 | 1 | 0.7125 |
+| 0 | 0 | 0 | 0 | 1 | 0 | 0.7000 |
+| 0 | 0 | 0 | 0 | 1 | 1 | 0.6875 |
+| 0 | 0 | 0 | 1 | 0 | 0 | 0.6750 |
+| 0 | 0 | 0 | 1 | 0 | 1 | 0.6625 |
+| 0 | 0 | 0 | 1 | 1 | 0 | 0.6500 |
+| 0 | 0 | 0 | 1 | 1 | 1 | 0.6275 |
+| 0 | 0 | 1 | 0 | 0 | 0 | 0.6250 |
+| 0 | 0 | 1 | 0 | 0 | 1 | 0.6125 |
+| 0 | 0 | 1 | 0 | 1 | 0 | 0.6000 |
+| 0 | 0 | 1 | 0 | 1 | 1 | 0.5875 |
+| 0 | 0 | 1 | 1 | 0 | 0 | 0.5750 |
+| 0 | 0 | 1 | 1 | 0 | 1 | 0.5625 |
+| 0 | 0 | 1 | 1 | 1 | 0 | 0.5500 |
+| 0 | 0 | 1 | 1 | 1 | 1 | 0.5275 |
+| 0 | 1 | 0 | 0 | 0 | 0 | 0.5250 |
+| 0 | 1 | 0 | 0 | 0 | 1 | 0.5125 |
+| 0 | 1 | 0 | 0 | 1 | 0 | 0.5000 |
+| 0 | 1 | 0 | 0 | 1 | 1 | 0.4875 |
+| 0 | 1 | 0 | 1 | 0 | 0 | 0.4750 |
+| 0 | 1 | 0 | 1 | 0 | 1 | 0.4625 |
+| 0 | 1 | 0 | 1 | 1 | 0 | 0.4500 |
+| 0 | 1 | 0 | 1 | 1 | 1 | 0.4275 |
+| 0 | 1 | 1 | 0 | 0 | 0 | 0.4250 |
+| 0 | 1 | 1 | 0 | 0 | 1 | 0.4125 |
+| 0 | 1 | 1 | 0 | 1 | 0 | 0.4000 |
+| 0 | 1 | 1 | 0 | 1 | 1 | 0.3875 |
+| 0 | 1 | 1 | 1 | 0 | 0 | 0.3750 |
+| 0 | 1 | 1 | 1 | 0 | 1 | 0.3625 |
+| 0 | 1 | 1 | 1 | 1 | 0 | 0.3500 |
+| 0 | 1 | 1 | 1 | 1 | 1 | 0.3375 |
 
 There are two methods to create an output-voltage transition.  Select D0-D5 (SW1). Then manually change the SW1 settings to a new VID code setting (see Table 1) or disable all SW1 settings and drive the VID0-VID5 PCB test points externally to the desired code settings.
 
@@ -253,14 +253,14 @@ There are two methods to create an output-voltage transition.  Select D0-D5 (SW1
 
 Table 2. MAX17409 Operating Mode Truth Table
 
-| SHDN SW2 (1, 4)   | SKIP SW2 (2, 3)   | OPERATING MODE                       | DESCRIPTION                                                                                                                                                                                                                                                                                         |
-|-------------------|-------------------|--------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GND               | X                 | Disabled                             | Low-Power Shutdown Mode. DL forced low and the controller is disabled. The supply current drops to 10 F A (max).                                                                                                                                                                                    |
-| Rising            | X                 | Pulse-skipping 1.56mV/ F s slew rate | Startup. When SHDN is pulled high, the MAX17409 begins the startup sequence. The controller enables the PWM controller and ramps the output voltage up to the boot voltage.                                                                                                                         |
-| High              | Low               | Forced-PWM 12.5mV/ F s slew rate     | Full Power. The no-load output voltage is determined by the selected VID DAC code.                                                                                                                                                                                                                  |
-| High              | High              | Pulse-skipping 12.5mV/ F s slew rate | Skip Mode. The no-load output voltage is determined by the selected VID DAC code. When SKIP is pulled high, the MAX17409 immediately enters 1-phase pulse-skipping operation allowing automatic PWM/PFM switchover under light loads. The PWRGD upper threshold is blanked during the tran- sition. |
-| Falling           | X                 | Forced-PWM 1.56mV/ F s slew rate     | Shutdown. When SHDN is pulled low, the MAX17409 immediately pulls PWRGD low, and the output voltage is ramped down to ground. Once the output reaches 0V, the controller enters the low-power shutdown state.                                                                                       |
-| High              | X                 | Disabled                             | Fault Mode. The fault latch has been set by the MAX17409 UVP or thermal shutdown protection, or by the OVP protection. The controller remains in fault mode until VCC power is cycled or SHDN is toggled.                                                                                           |
+| SHDN SW2 (1, 4) | SKIP SW2 (2, 3) | OPERATING MODE | DESCRIPTION |
+| - | - | - | - |
+| GND | X | Disabled | Low-Power Shutdown Mode. DL forced low and the controller is disabled. The supply current drops to 10 F A (max). |
+| Rising | X | Pulse-skipping 1.56mV/ F s slew rate | Startup. When SHDN is pulled high, the MAX17409 begins the startup sequence. The controller enables the PWM controller and ramps the output voltage up to the boot voltage. |
+| High | Low | Forced-PWM 12.5mV/ F s slew rate | Full Power. The no-load output voltage is determined by the selected VID DAC code. |
+| High | High | Pulse-skipping 12.5mV/ F s slew rate | Skip Mode. The no-load output voltage is determined by the selected VID DAC code. When SKIP is pulled high, the MAX17409 immediately enters 1-phase pulse-skipping operation allowing automatic PWM/PFM switchover under light loads. The PWRGD upper threshold is blanked during the tran- sition. |
+| Falling | X | Forced-PWM 1.56mV/ F s slew rate | Shutdown. When SHDN is pulled low, the MAX17409 immediately pulls PWRGD low, and the output voltage is ramped down to ground. Once the output reaches 0V, the controller enters the low-power shutdown state. |
+| High | X | Disabled | Fault Mode. The fault latch has been set by the MAX17409 UVP or thermal shutdown protection, or by the OVP protection. The controller remains in fault mode until VCC power is cycled or SHDN is toggled. |
 
 X = Don't care.
 

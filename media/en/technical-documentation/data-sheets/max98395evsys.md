@@ -165,17 +165,17 @@ Evaluates: MAX98395
 
 ## Table 1. Tool Bar Controls
 
-| CONTROL            | FUNCTION                                                                                                                                                                       |
-|--------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| On                 | Press to set the Global Enable bit (EN). This enables the device.                                                                                                              |
-| Off                | Press to clear the Global Enable bit (EN). This disables the device. Note: The software can communicate with a disabled device, as long as its I 2 C interface remains active. |
-| Active Device      | Provides a list of detected I 2 C addresses. The displayed address is the active device.                                                                                       |
-| Connect/Disconnect | See the Connect Sequence section for additional details.                                                                                                                       |
-| Connect            | Detected addresses are shown in the Active Device drop-down list.                                                                                                              |
-| Disconnect         | Press to disconnect from the USB Control interface.                                                                                                                            |
-| Read All           | Press to initiate a read of all device registers. The Control Registers and Block Diagram tabs are updated to reflect the read data.                                           |
-| Write All          | Press to initiate a write to all device registers, using the settings shown on the Control Registers tab.                                                                      |
-| Reset              | Press to reset device registers to their power-on-reset (POR) state.                                                                                                           |
+| CONTROL | FUNCTION |
+| - | - |
+| On | Press to set the Global Enable bit (EN). This enables the device. |
+| Off | Press to clear the Global Enable bit (EN). This disables the device. Note: The software can communicate with a disabled device, as long as its I 2 C interface remains active. |
+| Active Device | Provides a list of detected I 2 C addresses. The displayed address is the active device. |
+| Connect/Disconnect | See the Connect Sequence section for additional details. |
+| Connect | Detected addresses are shown in the Active Device drop-down list. |
+| Disconnect | Press to disconnect from the USB Control interface. |
+| Read All | Press to initiate a read of all device registers. The Control Registers and Block Diagram tabs are updated to reflect the read data. |
+| Write All | Press to initiate a write to all device registers, using the settings shown on the Control Registers tab. |
+| Reset | Press to reset device registers to their power-on-reset (POR) state. |
 
 ## Block Diagram Tab
 
@@ -231,26 +231,26 @@ A configuration file's main purpose is to capture the current state of the MAX98
 
 Table 2. Menu Bar Items
 
-| MENU ITEM                      | DESCRIPTION                                                                                                                                                                              |
-|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| File                           |                                                                                                                                                                                          |
-| Load Register Settings         | Loads a configuration file (as saved by the Save Control Register Settings option or a factory pre-installed file).                                                                      |
-| Save Control Register Settings | Saves a configuration file containing the current device settings.                                                                                                                       |
-| Exit                           | Closes the MAX98395 Evaluation software.                                                                                                                                                 |
-| Device                         |                                                                                                                                                                                          |
-| Connect                        | Runs a connection routine to connect to the evaluation system. First establishing a connection to the AUDINT3 board and then to the MAX98395 device.                                     |
-| Disconnect                     | Disconnects the PC from the EV System.                                                                                                                                                   |
-| Reset                          | Resets all control registers to their power-on-reset (POR) states.                                                                                                                       |
-| Read All                       | Performs a read from all registers and updates the GUI.                                                                                                                                  |
-| Write All                      | Performs a write to all writeable-registers, using the values show on the Control Registers tab and then updates the GUI.                                                                |
-| Read Rev ID                    | Reads the device's revision ID register and updates the status bar.                                                                                                                      |
-| Options                        |                                                                                                                                                                                          |
-| Interface Selection            | Selects the I 2 C hardware interface to either the Audio Interface or an I 2 C Bridge (not supported).                                                                                   |
-| Configuration Mode F4          | Opens a dialog that allows multiple MAX98395 devices to be selected for configuration through the software. This feature is available only when more than one active device is detected. |
-| Demo Mode                      | Puts the software in demo mode.                                                                                                                                                          |
-| Help                           |                                                                                                                                                                                          |
-| View Help F1                   | Links to technical documents.                                                                                                                                                            |
-| About                          | Provides information about the MAX98395 Evaluation Software.                                                                                                                             |
+| MENU ITEM | DESCRIPTION |
+| - | - |
+| File |  |
+| Load Register Settings | Loads a configuration file (as saved by the Save Control Register Settings option or a factory pre-installed file). |
+| Save Control Register Settings | Saves a configuration file containing the current device settings. |
+| Exit | Closes the MAX98395 Evaluation software. |
+| Device |  |
+| Connect | Runs a connection routine to connect to the evaluation system. First establishing a connection to the AUDINT3 board and then to the MAX98395 device. |
+| Disconnect | Disconnects the PC from the EV System. |
+| Reset | Resets all control registers to their power-on-reset (POR) states. |
+| Read All | Performs a read from all registers and updates the GUI. |
+| Write All | Performs a write to all writeable-registers, using the values show on the Control Registers tab and then updates the GUI. |
+| Read Rev ID | Reads the device's revision ID register and updates the status bar. |
+| Options |  |
+| Interface Selection | Selects the I 2 C hardware interface to either the Audio Interface or an I 2 C Bridge (not supported). |
+| Configuration Mode F4 | Opens a dialog that allows multiple MAX98395 devices to be selected for configuration through the software. This feature is available only when more than one active device is detected. |
+| Demo Mode | Puts the software in demo mode. |
+| Help |  |
+| View Help F1 | Links to technical documents. |
+| About | Provides information about the MAX98395 Evaluation Software. |
 
 │
 
@@ -294,20 +294,20 @@ The MAX98395 Digital Audio Interface (DAI) is routed to interface header J3 as w
 
 ## Table 3. Power Supplies
 
-| POWER SUPPLY   | RANGE (V)                 |
-|----------------|---------------------------|
-| VBAT           | 3.0 to 5.5                |
-| PVDD           | 3.0 to 14.0               |
-| DVDD           | 1.14 to 1.89              |
-| DVDDIO         | 1.14 to 1.26 1.71 to 1.89 |
-| AVDD           | 1.71 to 1.89              |
+| POWER SUPPLY | RANGE (V) |
+| - | - |
+| VBAT | 3.0 to 5.5 |
+| PVDD | 3.0 to 14.0 |
+| DVDD | 1.14 to 1.89 |
+| DVDDIO | 1.14 to 1.26 1.71 to 1.89 |
+| AVDD | 1.71 to 1.89 |
 
 ## Table 4. Jumper Configuration (JU4)
 
-| HEADER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| JU4      | RESET to DVDDIO  | Normal operation |
-| JU4      | RESET to GND     | Device is reset  |
+| HEADER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | RESET to DVDDIO | Normal operation |
+| JU4 | RESET to GND | Device is reset |
 
 ## MAX98395 Evaluation System
 
@@ -317,32 +317,32 @@ The DAI header (J3) provides access to MAX98395's PCM bus (BCLK, LRCLK, DIN, and
 
 ## Table 5. DAI Header (Portion of J3)
 
-| SIGNAL   |   PIN |   PIN | SIGNAL   |
-|----------|-------|-------|----------|
-| GND      |     1 |     2 | BCLK     |
-| GND      |     3 |     4 | LRCLK    |
-| GND      |     5 |     6 | DIN      |
-| GND      |     7 |     8 | DOUT     |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| GND | 1 | 2 | BCLK |
+| GND | 3 | 4 | LRCLK |
+| GND | 5 | 6 | DIN |
+| GND | 7 | 8 | DOUT |
 
 ## Table 6. AUDINT3 Connector (J1)
 
 Figure 8. MAX98395 DAI Interface Headers (PCM)
 
-| SIGNAL   |   PIN | SIGNAL   |   PIN | SIGNAL   |   PIN |
-|----------|-------|----------|-------|----------|-------|
-| -        |     1 | MCLK     |     2 | GND      |     3 |
-| BCLK2    |     4 | BCLK1    |     5 | GPIO1    |     6 |
-| LRCLK2   |     7 | LRCLK1   |     8 | GPIO2    |     9 |
-| DAC2     |    10 | DAC1     |    11 | GPIO3    |    12 |
-| ADC2     |    13 | ADC1     |    14 | GPIO4    |    15 |
-| -        |    16 | ID       |    17 | 3.3V     |    18 |
-| AVDD     |    19 | DVDD     |    20 | GND      |    21 |
-| HPVD     |    22 | VDDIO    |    23 | GND      |    24 |
-| GND      |    25 | SDA      |    26 | 5V       |    27 |
-| -        |    28 | SCL      |    29 | 5V       |    30 |
-| GND      |    31 | IRQ      |    32 | RST      |    33 |
-| -        |    34 | -        |    35 | -        |    36 |
-| GND      |    37 | -        |    38 | -        |    39 |
+| SIGNAL | PIN | SIGNAL | PIN | SIGNAL | PIN |
+| - | - | - | - | - | - |
+| - | 1 | MCLK | 2 | GND | 3 |
+| BCLK2 | 4 | BCLK1 | 5 | GPIO1 | 6 |
+| LRCLK2 | 7 | LRCLK1 | 8 | GPIO2 | 9 |
+| DAC2 | 10 | DAC1 | 11 | GPIO3 | 12 |
+| ADC2 | 13 | ADC1 | 14 | GPIO4 | 15 |
+| - | 16 | ID | 17 | 3.3V | 18 |
+| AVDD | 19 | DVDD | 20 | GND | 21 |
+| HPVD | 22 | VDDIO | 23 | GND | 24 |
+| GND | 25 | SDA | 26 | 5V | 27 |
+| - | 28 | SCL | 29 | 5V | 30 |
+| GND | 31 | IRQ | 32 | RST | 33 |
+| - | 34 | - | 35 | - | 36 |
+| GND | 37 | - | 38 | - | 39 |
 
 <!-- image -->
 
@@ -364,23 +364,23 @@ When long speaker cables are used with the MAX98395 output, a ferrite bead plus 
 
 ## Table 7. I 2 C Header (J2)
 
-| SIGNAL   |   PIN |   PIN | SIGNAL   |
-|----------|-------|-------|----------|
-| GND      |     1 |     2 | SDA      |
-| GND      |     3 |     4 | SCL      |
+| SIGNAL | PIN | PIN | SIGNAL |
+| - | - | - | - |
+| GND | 1 | 2 | SDA |
+| GND | 3 | 4 | SCL |
 
 ## Table 8. I 2 C Address Resistors
 
-| R6 & R7   | R22 & R23   | ADDR PIN   | I 2 C Slave ADDRESS   |
-|-----------|-------------|------------|-----------------------|
-| 0Ω        | OPEN        | GND        | 0x70*                 |
-| 0Ω        | OPEN        | DVDDIO     | 0x72                  |
-| 0Ω        | OPEN        | SDA        | 0x74                  |
-| 0Ω        | OPEN        | SCL        | 0x76                  |
-| OPEN      | 0Ω          | GND        | 0x78                  |
-| OPEN      | 0Ω          | DVDD       | 0x7A                  |
-| OPEN      | 0Ω          | SDA        | 0x7C                  |
-| OPEN      | 0Ω          | SCL        | 0x7E                  |
+| R6 & R7 | R22 & R23 | ADDR PIN | I 2 C Slave ADDRESS |
+| - | - | - | - |
+| 0Ω | OPEN | GND | 0x70* |
+| 0Ω | OPEN | DVDDIO | 0x72 |
+| 0Ω | OPEN | SDA | 0x74 |
+| 0Ω | OPEN | SCL | 0x76 |
+| OPEN | 0Ω | GND | 0x78 |
+| OPEN | 0Ω | DVDD | 0x7A |
+| OPEN | 0Ω | SDA | 0x7C |
+| OPEN | 0Ω | SCL | 0x7E |
 
 *Default position
 
@@ -404,8 +404,8 @@ Maxim's Audio Interface board III (AUDINT3 board) facilitates the evaluation of 
 
 ## Ordering Information
 
-| PART           | TYPE                       |
-|----------------|----------------------------|
+| PART | TYPE |
+| - | - |
 | MAX98395EVSYS# | Complete Evaluation System |
 
 #Denotes a RoHS-compliant device.
@@ -422,33 +422,33 @@ Once the hardware is ready, use the MAX98395 evaluation software to configure an
 
 ## MAX98395 EV System Development Board Bill of Materials
 
-|   ITEM | REF_DES                       | DNI/DNP QTY   |    | MFG PART #                                                                                    | MANUFACTURER                             | VALUE             | DESCRIPTION                                                                                                              | COMMENTS   |
-|--------|-------------------------------|---------------|----|-----------------------------------------------------------------------------------------------|------------------------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | ADDR, ICC, RESET, VREFC       | -             |  4 | 5002                                                                                          | KEYSTONE                                 | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                    |            |
-|      2 | AVDD, DVDD, DVDDIO            | -             |  3 | 5010                                                                                          | KEYSTONE                                 | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                    |            |
-|      3 | BCLK, DIN, DOUT, IRQ, LRCLK   | -             |  5 | 5003                                                                                          | KEYSTONE                                 | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;      |            |
-|      4 | C4, C5, C19, C20              | -             |  4 | GRM033R60J105MEA2; C0603X5R0J105M030; CL03A105MQ3CSN                                          | MURATA;TDK;SAMSUNG                       | 1UF               | CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 6.3V; TOL=20%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R               |            |
-|      5 | C6                            | -             |  1 | EMZA350ADA221MHA0G                                                                            | UNITED CHEMI-CON                         | 220UF             | CAPACITOR; SMT (CASE_HA0); ALUMINUM-ELECTROLYTIC; 220UF; 35V; TOL=20%; MODEL=MZA SERIES                                  |            |
-|      6 | C7                            | -             |  1 | TMK105BJ104KV; GRM155R61E104KA87                                                              | TAIYO YUDEN;MURATA                       | 0.1UF             | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                |            |
-|      7 | C8                            | -             |  1 | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | TDK; SAMSUNG ELECTRONICS; MURATA;;MURATA | 10UF              | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                 |            |
-|      8 | C15                           | -             |  1 | C3216X5R1E476M160AC                                                                           | TDK                                      | 47UF              | CAPACITOR; SMT (1206); CERAMIC CHIP; 47UF; 25V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R ;               |            |
-|      9 | C22                           | -             |  1 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC                         | MURATA;MURATA; AVX;SAMSUNG               | 10UF              | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                 |            |
-|     10 | C23                           | -             |  1 | CL03A105MO3NRN                                                                                | SAMSUNG ELECTRONICS                      | 1UF               | CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 16V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                  |            |
-|     11 | FOUTN, FOUTP, GND, PVDD, VBAT | -             |  5 | 111-2223-001                                                                                  | EMERSON NETWORK POWER                    | 111-2223-001      | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS                                                |            |
-|     12 | J1                            | -             |  1 | TSW-113-08-G-T-RA                                                                             | SAMTEC                                   | TSW-113-08-G-T-RA | EVKIT PART; CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 39PINS; MODIFY PIN NUMBERING ARRANGEMENT |            |
-|     13 | J2                            | -             |  1 | PEC02DAAN                                                                                     | SULLINS ELECTRONIC CORP.                 | PEC02DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                                |            |
-|     14 | J3                            | -             |  1 | PEC04DAAN                                                                                     | SULLINS ELECTRONICS CORP.                | PEC04DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS                                                                |            |
-|     15 | J3B, J5                       | -             |  2 | PEC02SAAN                                                                                     | SULLINS                                  | PEC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                |            |
-|     16 | J4, J6, X1-X4, X6             | -             |  7 | 9020 BUSS                                                                                     | WEICO WIRE                               | MAXIMPAD          | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                 |            |
-|     17 | JU4                           | -             |  1 | PEC03SAAN                                                                                     | SULLINS ELECTRONICS CORP.                | PEC03SAAN         | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC;                             |            |
-|     18 | JU6                           | -             |  1 | PBC05SAAN                                                                                     | SULLINS ELECTRONICS CORP.                | PBC05SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC                                         |            |
-|     19 | LV_EN                         | -             |  1 | 5116                                                                                          | KEYSTONE                                 | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;       |            |
-|     20 | MTH1-MTH4                     | -             |  4 | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901                                      | GENERIC PART                             | N/A               | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL                                                          |            |
-|     21 | MTH1-MTH4                     | -             |  4 | MCH_SO_F_HEX_4-40X1/2                                                                         | GENERIC PART                             | N/A               | STANDOFF; FEMALE-THREADED; HEX; 4-40; 1/2IN; ALUMINUM                                                                    |            |
-|     22 | R1-R10, R12, R18, R23-R25     | -             | 15 | RC0402JR-070RL; CR0402-16W-000RJT                                                             | YAGEO PHYCOMP; VENKEL LTD.               | 0                 | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                                                    |            |
-|     23 | R11, R27                      | -             |  2 | CRCW04024K70FK; MCR01MZPF4701                                                                 | VISHAY DALE; ROHM SEMICONDUCTOR          | 4.7K              | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                |            |
-|     24 | R28                           | -             |  1 | ERJ-2RKF1602                                                                                  | PANASONIC                                | 16K               | RESISTOR; 0402; 16K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                    |            |
-|     25 | SCL, SDA                      | -             |  2 | 5004                                                                                          | KEYSTONE                                 | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;      |            |
+| ITEM | REF_DES | DNI/DNP QTY |  | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | ADDR, ICC, RESET, VREFC | - | 4 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |  |
+| 2 | AVDD, DVDD, DVDDIO | - | 3 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |  |
+| 3 | BCLK, DIN, DOUT, IRQ, LRCLK | - | 5 | 5003 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 4 | C4, C5, C19, C20 | - | 4 | GRM033R60J105MEA2; C0603X5R0J105M030; CL03A105MQ3CSN | MURATA;TDK;SAMSUNG | 1UF | CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 6.3V; TOL=20%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 5 | C6 | - | 1 | EMZA350ADA221MHA0G | UNITED CHEMI-CON | 220UF | CAPACITOR; SMT (CASE_HA0); ALUMINUM-ELECTROLYTIC; 220UF; 35V; TOL=20%; MODEL=MZA SERIES |  |
+| 6 | C7 | - | 1 | TMK105BJ104KV; GRM155R61E104KA87 | TAIYO YUDEN;MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 7 | C8 | - | 1 | C1608X5R1E106M080AC; CL10A106MA8NRNC; GRM188R61E106MA73; ZRB18AR61E106ME01; GRT188R61E106ME13 | TDK; SAMSUNG ELECTRONICS; MURATA;;MURATA | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 25V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 8 | C15 | - | 1 | C3216X5R1E476M160AC | TDK | 47UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 47UF; 25V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R ; |  |
+| 9 | C22 | - | 1 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC | MURATA;MURATA; AVX;SAMSUNG | 10UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 10 | C23 | - | 1 | CL03A105MO3NRN | SAMSUNG ELECTRONICS | 1UF | CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 16V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 11 | FOUTN, FOUTP, GND, PVDD, VBAT | - | 5 | 111-2223-001 | EMERSON NETWORK POWER | 111-2223-001 | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS |  |
+| 12 | J1 | - | 1 | TSW-113-08-G-T-RA | SAMTEC | TSW-113-08-G-T-RA | EVKIT PART; CONNECTOR; MALE; THROUGH HOLE; 0.025IN SQ POST HEADER; RIGHT ANGLE; 39PINS; MODIFY PIN NUMBERING ARRANGEMENT |  |
+| 13 | J2 | - | 1 | PEC02DAAN | SULLINS ELECTRONIC CORP. | PEC02DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |  |
+| 14 | J3 | - | 1 | PEC04DAAN | SULLINS ELECTRONICS CORP. | PEC04DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS |  |
+| 15 | J3B, J5 | - | 2 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 16 | J4, J6, X1-X4, X6 | - | 7 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |  |
+| 17 | JU4 | - | 1 | PEC03SAAN | SULLINS ELECTRONICS CORP. | PEC03SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC; |  |
+| 18 | JU6 | - | 1 | PBC05SAAN | SULLINS ELECTRONICS CORP. | PBC05SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 5PINS; -65 DEGC TO +125 DEGC |  |
+| 19 | LV_EN | - | 1 | 5116 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 20 | MTH1-MTH4 | - | 4 | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901 | GENERIC PART | N/A | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL |  |
+| 21 | MTH1-MTH4 | - | 4 | MCH_SO_F_HEX_4-40X1/2 | GENERIC PART | N/A | STANDOFF; FEMALE-THREADED; HEX; 4-40; 1/2IN; ALUMINUM |  |
+| 22 | R1-R10, R12, R18, R23-R25 | - | 15 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD. | 0 | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |  |
+| 23 | R11, R27 | - | 2 | CRCW04024K70FK; MCR01MZPF4701 | VISHAY DALE; ROHM SEMICONDUCTOR | 4.7K | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM |  |
+| 24 | R28 | - | 1 | ERJ-2RKF1602 | PANASONIC | 16K | RESISTOR; 0402; 16K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 25 | SCL, SDA | - | 2 | 5004 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
 
 Evaluates: MAX98395
 
@@ -456,28 +456,28 @@ Evaluates: MAX98395
 
 ## MAX98395 EV System Development Board Bill of Materials (continued)
 
-| ITEM     | REF_DES                           | DNI/DNP   | QTY      | MFG PART #                                                                    | MANUFACTURER                              | VALUE         | DESCRIPTION                                                                                                                                                          | COMMENTS   |
-|----------|-----------------------------------|-----------|----------|-------------------------------------------------------------------------------|-------------------------------------------|---------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 26       | SU1, SU2                          | -         | 2        | S1100-B;SX1100-B; STC02SYAN                                                   | KYCON;KYCON; SULLINS ELECTRONICS CORP.    | SX1100-B      | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                              |            |
-| 27       | TP1-TP4                           | -         | 4        | 5011                                                                          | KEYSTONE                                  | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                              | GND        |
-| 28       | TP5, TP6                          | -         | 2        | 5001                                                                          | KEYSTONE                                  | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                   | DNI        |
-| 29       | U1                                | -         | 1        | MAX98395ENI+                                                                  | MAXIM                                     | MAX98395ENI+  | EVKIT PART - IC; MAX98395ENI+; LOW QUIESCENT POWER DIGITAL INPUT AMPLIFIER WITH DHT AND I/V SENSE; PACKAGE OUTLINE DRAWING: 21-100333; PACKAGE CODE: N281B2+1; BGA28 |            |
-| 30       | PCB                               | -         | 1        | MAX98395_DEV_APPS_A                                                           | MAXIM                                     | PCB           | PCB:MAX98395_DEV_APPS_A                                                                                                                                              | -          |
-| 31       | C1-C3, C9-C12, C14, C17, C18, C21 | DNP       | 0        | N/A                                                                           | N/A                                       | OPEN          | CAPACITOR; 0402 PACKAGE; GENERIC                                                                                                                                     |            |
-| 32       | C13                               | DNP       | 0        | N/A                                                                           | N/A                                       | OPEN          | PACKAGE OUTLINE 0201 NON-POLAR CAPACITOR                                                                                                                             |            |
-| 33       | C16                               | DNP       | 0        | C3216X5R1E476M160AC                                                           | TDK                                       | 47UF          | CAPACITOR; SMT (1206); CERAMIC CHIP; 47UF; 25V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R ;                                                           |            |
-| 34       | C24, C25                          | DNP       | 0        | N/A                                                                           | N/A                                       | OPEN          | PACKAGE OUTLINE 1206 NON-POLAR CAPACITOR                                                                                                                             |            |
-| 35       | C26                               | DNP       | 0        | C1005X5R1E225K050                                                             | TDK                                       | 2.2UF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                            | DNI        |
-| 36       | C27                               | DNP       | 0        | NMC0402X7R103K16TRP; GRM155R71C103KA01; CC0402KRX7R7BB103; C0402C103K4RACAUTO | NIC COMPONENTS CORP.; MURATA;YAGEO; KEMET | 0.01UF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                  | DNI        |
-| 37       | FB1, FB2                          | DNP       | 0        | N/A                                                                           | N/A                                       | N/A           | INDUCTOR; 0603 PACKAGE; FERRITE-BEAD; GENERIC                                                                                                                        |            |
-| 38       | OUTN, OUTP                        | DNP       | 0        | 5116                                                                          | KEYSTONE                                  | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                   |            |
-| 39       | OUTNSNS, OUTPSNS                  | DNP       | 0        | 5002                                                                          | KEYSTONE                                  | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                                                                | DNI        |
-| 40       | R15-R17, R19, R20                 | DNP       | 0        | N/A                                                                           | N/A                                       | OPEN          | RESISTOR; 0402 PACKAGE; GENERIC                                                                                                                                      |            |
-| 41       | R26                               | DNP       | 0        | N/A                                                                           | N/A                                       | OPEN          | PACKAGE OUTLINE 0201 RESISTOR                                                                                                                                        |            |
-| 42       | R29, R30                          | DNP       | 0        | RC0402JR-070RL; CR0402-16W-000RJT                                             | YAGEO PHYCOMP; VENKEL LTD.                | 0             | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                                                                                                | DNI        |
-| 43       | U2                                | DNP       | 0        | MAX8887EZK18+                                                                 | MAXIM                                     | MAX8887EZK18+ | IC; VREG; LOW-DROPOUT; 0.3A LINEAR REGULATOR; SOT23-5                                                                                                                | DNI        |
-| 44       | R13, R14, R21, R22, R31           | DNP       | 0        | N/A                                                                           | N/A                                       | OPEN          | RESISTOR; 0402; OPEN; FORMFACTOR                                                                                                                                     |            |
-| TOTAL 80 | TOTAL 80                          | TOTAL 80  | TOTAL 80 | TOTAL 80                                                                      | TOTAL 80                                  | TOTAL 80      | TOTAL 80                                                                                                                                                             | TOTAL 80   |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 26 | SU1, SU2 | - | 2 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 27 | TP1-TP4 | - | 4 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | GND |
+| 28 | TP5, TP6 | - | 2 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | DNI |
+| 29 | U1 | - | 1 | MAX98395ENI+ | MAXIM | MAX98395ENI+ | EVKIT PART - IC; MAX98395ENI+; LOW QUIESCENT POWER DIGITAL INPUT AMPLIFIER WITH DHT AND I/V SENSE; PACKAGE OUTLINE DRAWING: 21-100333; PACKAGE CODE: N281B2+1; BGA28 |  |
+| 30 | PCB | - | 1 | MAX98395_DEV_APPS_A | MAXIM | PCB | PCB:MAX98395_DEV_APPS_A | - |
+| 31 | C1-C3, C9-C12, C14, C17, C18, C21 | DNP | 0 | N/A | N/A | OPEN | CAPACITOR; 0402 PACKAGE; GENERIC |  |
+| 32 | C13 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0201 NON-POLAR CAPACITOR |  |
+| 33 | C16 | DNP | 0 | C3216X5R1E476M160AC | TDK | 47UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 47UF; 25V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R ; |  |
+| 34 | C24, C25 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 1206 NON-POLAR CAPACITOR |  |
+| 35 | C26 | DNP | 0 | C1005X5R1E225K050 | TDK | 2.2UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 2.2UF; 25V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R | DNI |
+| 36 | C27 | DNP | 0 | NMC0402X7R103K16TRP; GRM155R71C103KA01; CC0402KRX7R7BB103; C0402C103K4RACAUTO | NIC COMPONENTS CORP.; MURATA;YAGEO; KEMET | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R | DNI |
+| 37 | FB1, FB2 | DNP | 0 | N/A | N/A | N/A | INDUCTOR; 0603 PACKAGE; FERRITE-BEAD; GENERIC |  |
+| 38 | OUTN, OUTP | DNP | 0 | 5116 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 39 | OUTNSNS, OUTPSNS | DNP | 0 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; | DNI |
+| 40 | R15-R17, R19, R20 | DNP | 0 | N/A | N/A | OPEN | RESISTOR; 0402 PACKAGE; GENERIC |  |
+| 41 | R26 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0201 RESISTOR |  |
+| 42 | R29, R30 | DNP | 0 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD. | 0 | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM | DNI |
+| 43 | U2 | DNP | 0 | MAX8887EZK18+ | MAXIM | MAX8887EZK18+ | IC; VREG; LOW-DROPOUT; 0.3A LINEAR REGULATOR; SOT23-5 | DNI |
+| 44 | R13, R14, R21, R22, R31 | DNP | 0 | N/A | N/A | OPEN | RESISTOR; 0402; OPEN; FORMFACTOR |  |
+| TOTAL 80 | TOTAL 80 | TOTAL 80 | TOTAL 80 | TOTAL 80 | TOTAL 80 | TOTAL 80 | TOTAL 80 | TOTAL 80 |
 
 NOTE: DNI--&gt; DO NOT INSTALL(PACKOUT); DNP--&gt; DO NOT PROCURE
 
@@ -531,9 +531,9 @@ MAX98395 EV System Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/19           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

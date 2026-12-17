@@ -7,13 +7,13 @@ Warning: The MAX1906 EV kit is designed to work with Li+ batteries under potenti
 
 Under severe fault or failure conditions, this EV kit may dissipate large amounts of power, which could result in the mechanical ejection of a component or of component debris at high velocity. Operate this kit with care to avoid possible personal injury.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                |
-|--------------------|-------|--------------------------------------------------------------------------------------------|
-| C1-C4              |     4 | 0.1µF ±10%, 16V ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA or TDK C1608X7R1E104KT |
-| F1                 |     1 | 5A protection fuse Sony SFD-145B                                                           |
-| JU1, JU2, JU3, JU6 |     4 | 2-pin headers                                                                              |
-| JU5                |     1 | 3-pin header                                                                               |
-| N1                 |     1 | 30V, 5.2A N-channel FET (6-pin SuperSOT™) Fairchild FDC633N                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 0.1µF ±10%, 16V ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA or TDK C1608X7R1E104KT |
+| F1 | 1 | 5A protection fuse Sony SFD-145B |
+| JU1, JU2, JU3, JU6 | 4 | 2-pin headers |
+| JU5 | 1 | 3-pin header |
+| N1 | 1 | 30V, 5.2A N-channel FET (6-pin SuperSOT™) Fairchild FDC633N |
 
 <!-- image -->
 
@@ -27,43 +27,43 @@ Under severe fault or failure conditions, this EV kit may dissipate large amount
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE        |
-|--------------|--------------|-------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1906EVKIT | 0°C to +70°C | 16 QFN, 5mm x 5mm |
 
 ## Selector Guide
 
-| PART         |   NO. OF CELLS / BATTERY PACK |
-|--------------|-------------------------------|
-| MAX1906XEGE* |                             4 |
-| MAX1906VEGE  |                             3 |
-| MAX1906SEGE  |                             2 |
+| PART | NO. OF CELLS / BATTERY PACK |
+| - | - |
+| MAX1906XEGE* | 4 |
+| MAX1906VEGE | 3 |
+| MAX1906SEGE | 2 |
 
 * Installed on the EV kit.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                    |
-|---------------|-------|--------------------------------|
-| R1            |     1 | 10 Ω ±5% resistor (0603)       |
-| R2, R3, R4    |     3 | 1k Ω ±5% resistors (0603)      |
-| R5            |     1 | 560 Ω ±5% resistor (2512)      |
-| R6            |     1 | 100k Ω ±5% resistor (0603)     |
-| R7            |     0 | Not installed, resistor (2512) |
-| U1            |     1 | MAX1906XEGE, 16-pin QFN        |
-| None          |     4 | Shunts (JU1, JU2, JU3, JU5)    |
-| None          |     1 | MAX1906 PC board               |
-| None          |     1 | MAX1906 data sheet             |
-| None          |     1 | MAX1906EVKIT data sheet        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 10 Ω ±5% resistor (0603) |
+| R2, R3, R4 | 3 | 1k Ω ±5% resistors (0603) |
+| R5 | 1 | 560 Ω ±5% resistor (2512) |
+| R6 | 1 | 100k Ω ±5% resistor (0603) |
+| R7 | 0 | Not installed, resistor (2512) |
+| U1 | 1 | MAX1906XEGE, 16-pin QFN |
+| None | 4 | Shunts (JU1, JU2, JU3, JU5) |
+| None | 1 | MAX1906 PC board |
+| None | 1 | MAX1906 data sheet |
+| None | 1 | MAX1906EVKIT data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE          | FAX                  | WEBSITE                |
-|-------------|----------------|----------------------|------------------------|
-| Fairchild   | 888-522-5372   | Local representative | www.fairchildsemi.com  |
-| Sony        | 81-3-3279-0448 | 81-3-5255-8448       | www.sccj.co.jp/html_e/ |
-| Taiyo Yuden | 800-348-2496   | 847-925-0899         | www.t-yuden.com        |
-| TDK         | 847-803-6100   | 847-390-4405         | www.component.tdk.com  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Fairchild | 888-522-5372 | Local representative | www.fairchildsemi.com |
+| Sony | 81-3-3279-0448 | 81-3-5255-8448 | www.sccj.co.jp/html_e/ |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1906 when contacting the manufacturers.
 
@@ -129,10 +129,10 @@ The MAX1906 EV kit disconnects the battery charger from the battery pack by blow
 
 ## Table 1. JU5 Settings
 
-| SHUNT POSITION   | EV KIT FUNCTION                |
-|------------------|--------------------------------|
-| 1 and 2          | Current sink through OUT pin   |
-| 2 and 3          | Current sink through MOSFET N1 |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1 and 2 | Current sink through OUT pin |
+| 2 and 3 | Current sink through MOSFET N1 |
 
 ## Current Sink
 
@@ -158,12 +158,12 @@ The MAX1906 EV kit is designed to evaluate the MAX1906X Li+ battery-pack protect
 
 ## Table 2. JU1 and JU2
 
-| PART ON     | NO. OF CELLS /   | SHUNT POSITION   | SHUNT POSITION   |
-|-------------|------------------|------------------|------------------|
-| EV KIT      | BATTERY PACK     | JU1              | JU2              |
-| MAX1906XEGE | 4                | None             | None             |
-| MAX1906VEGE | 3                | Installed        | None             |
-| MAX1906SEGE | 2                | Installed        | Installed        |
+| PART ON | NO. OF CELLS / | SHUNT POSITION | SHUNT POSITION |
+| - | - | - | - |
+| EV KIT | BATTERY PACK | JU1 | JU2 |
+| MAX1906XEGE | 4 | None | None |
+| MAX1906VEGE | 3 | Installed | None |
+| MAX1906SEGE | 2 | Installed | Installed |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

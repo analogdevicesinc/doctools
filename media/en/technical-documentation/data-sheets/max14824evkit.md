@@ -7,17 +7,17 @@ The  MAX14824  evaluation  kit  (EV  kit)  consists  of  a MAX14824 evaluation b
 
 The EV kit includes Windows XP M -, Windows Vista M -, and Windows M 7-compatible software that provides a graphical user interface (GUI) for exercising the features of the device. The EV kit is connected to a PC through a USB A-to-B cable.
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                            |
-|-------------------------------|-------|------------------------------------------------------------------------|
-| C1, C26                       |     2 | 270pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H271J       |
-| C2                            |     1 | 1nF Q 5%, 50V X7R ceramic capacitor (0603) KEMET C0603C102J5RACTU      |
-| C4                            |     1 | 2.2 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K  |
-| C5, C7, C8, C10, C15, C18-C24 |    12 | 0.1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C104K |
-| C6                            |     1 | 1 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K    |
-| C9                            |     1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K    |
-| C11                           |     1 | 33nF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K     |
-| C12, C13                      |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J     |
-| C14, C25                      |     2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C26 | 2 | 270pF Q 5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H271J |
+| C2 | 1 | 1nF Q 5%, 50V X7R ceramic capacitor (0603) KEMET C0603C102J5RACTU |
+| C4 | 1 | 2.2 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K |
+| C5, C7, C8, C10, C15, C18-C24 | 12 | 0.1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C104K |
+| C6 | 1 | 1 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K |
+| C9 | 1 | 1 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K |
+| C11 | 1 | 33nF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K |
+| C12, C13 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C14, C25 | 2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
 
 IO-Link is a registered trademark of ifm electronic GmbH.
 
@@ -40,37 +40,37 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                              |
-|---------------------------|-------|------------------------------------------------------------------------------------------|
-| C16, C17                  |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J Murata GRM1885C1H220J |
-| D1-D4, D9, D10            |     6 | Hyper-bright, low-current, green LEDs (0603)                                             |
-| D5, D6                    |     2 | 40V, 2A Schottky rectifiers Diodes, Inc. DFLS240                                         |
-| D7                        |     1 | 33V, 4A TVS diodes Semtech SDC36C.TCT                                                    |
-| FB1                       |     1 | 0.1 I DCR, 30 I at 100MHz ferrite bead Murata BLM18PG300SN1                              |
-| J1                        |     0 | Not installed, 10-pin (2 x 5) header                                                     |
-| J2                        |     1 | 10-pin (2 x 5) dual-row header                                                           |
-| J4                        |     1 | USB type-B right-angle receptacle                                                        |
-| JU1, JU9-JU12, JU14-JU20  |    12 | 2-pin headers                                                                            |
-| JU2, JU6, JU7, JU8        |     4 | 4-pin headers                                                                            |
-| JU3                       |     1 | 20-pin (2 x 10) dual-row header                                                          |
-| JU4, JU5                  |     2 | 3-pin headers                                                                            |
-| R1, R5, R14               |     3 | 10k I Q 5% resistors (0603)                                                              |
-| R3, R6, R7, R10, R11, R17 |     6 | 1.5k I Q 5% resistors (0603)                                                             |
-| R12                       |     1 | 2.2k I Q 5% resistor (0603)                                                              |
-| R13                       |     1 | 470 I Q 5% resistor (0603)                                                               |
-| R15, R16                  |     2 | 0 I Q 5% resistors (0603)                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C16, C17 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J Murata GRM1885C1H220J |
+| D1-D4, D9, D10 | 6 | Hyper-bright, low-current, green LEDs (0603) |
+| D5, D6 | 2 | 40V, 2A Schottky rectifiers Diodes, Inc. DFLS240 |
+| D7 | 1 | 33V, 4A TVS diodes Semtech SDC36C.TCT |
+| FB1 | 1 | 0.1 I DCR, 30 I at 100MHz ferrite bead Murata BLM18PG300SN1 |
+| J1 | 0 | Not installed, 10-pin (2 x 5) header |
+| J2 | 1 | 10-pin (2 x 5) dual-row header |
+| J4 | 1 | USB type-B right-angle receptacle |
+| JU1, JU9-JU12, JU14-JU20 | 12 | 2-pin headers |
+| JU2, JU6, JU7, JU8 | 4 | 4-pin headers |
+| JU3 | 1 | 20-pin (2 x 10) dual-row header |
+| JU4, JU5 | 2 | 3-pin headers |
+| R1, R5, R14 | 3 | 10k I Q 5% resistors (0603) |
+| R3, R6, R7, R10, R11, R17 | 6 | 1.5k I Q 5% resistors (0603) |
+| R12 | 1 | 2.2k I Q 5% resistor (0603) |
+| R13 | 1 | 470 I Q 5% resistor (0603) |
+| R15, R16 | 2 | 0 I Q 5% resistors (0603) |
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                 |
-|---------------------|-------|-------------------------------------------------------------|
-| R18, R19            |     2 | 27 I Q 5% resistors (0603)                                  |
-| R20-R23             |     4 | 22k I Q 5% resistors (0603)                                 |
-| R24                 |     1 | 0.5 I Q 1% resistor (2010)                                  |
-| TP1, TP5-TP8, TP20  |     6 | Red multipurpose test points                                |
-| TP2, TP9            |     2 | Black multipurpose test points                              |
-| TP3, TP4, TP10-TP19 |    12 | Yellow multipurpose test points                             |
-| U1                  |     1 | IO-Link master transceiver (24 TQFN-EP*) Maxim MAX14824GTG+ |
-| U2                  |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+            |
-| U3                  |     1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R18, R19 | 2 | 27 I Q 5% resistors (0603) |
+| R20-R23 | 4 | 22k I Q 5% resistors (0603) |
+| R24 | 1 | 0.5 I Q 1% resistor (2010) |
+| TP1, TP5-TP8, TP20 | 6 | Red multipurpose test points |
+| TP2, TP9 | 2 | Black multipurpose test points |
+| TP3, TP4, TP10-TP19 | 12 | Yellow multipurpose test points |
+| U1 | 1 | IO-Link master transceiver (24 TQFN-EP*) Maxim MAX14824GTG+ |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
 
 ## MAX1482 Evaluation Kit
 
@@ -78,24 +78,24 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| U4            |     1 | USB-to-UART converter (32 LQFP)                    |
-| U5            |     1 | 93C46 type (64k x 16) 3-wire EEPROM (8 SO)         |
-| U6            |     1 | 3.3V LDO regulator (5 SC70) Maxim MAX8511EXK33+    |
-| Y1            |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
-| Y2            |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0  |
-| -             |     1 | USB high-speed A-to-B cable                        |
-| -             |    28 | Shunts                                             |
-| -             |     1 | PCB: MAX14824 EVALUATION KIT                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4 | 1 | USB-to-UART converter (32 LQFP) |
+| U5 | 1 | 93C46 type (64k x 16) 3-wire EEPROM (8 SO) |
+| U6 | 1 | 3.3V LDO regulator (5 SC70) Maxim MAX8511EXK33+ |
+| Y1 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 1 | USB high-speed A-to-B cable |
+| - | 28 | Shunts |
+| - | 1 | PCB: MAX14824 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Semtech Corporation                    | 805-498-2111 | www.semtech.com             |
+| Semtech Corporation | 805-498-2111 | www.semtech.com |
 
 Note:
 
@@ -103,13 +103,13 @@ Indicate that you are using the MAX14824 when contacting these component supplie
 
 ## MAX14824 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| 14824.EXE               | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINST.EXE              | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| 14824.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINST.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -185,38 +185,38 @@ Figure 3. MAX14824 EV Kit Software Advanced User Interface Window
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER    | SHUNT POSITON   | DESCRIPTION                                                         |
-|-----------|-----------------|---------------------------------------------------------------------|
-| JU1       | Closed*         | Enables the C/Q LED indicator                                       |
-| JU1       | Open            | Disables the C/Q LED indicator                                      |
-| JU2       | 1-3*            | WUEN pin is controlled by microcontroller through GUI               |
-| JU2       | 1-2             | WUEN pin is connected to VL                                         |
-| JU2       | 1-4             | WUEN pin is connected to GND                                        |
-| JU3       | Closed*         | Device logic IO pins are connected to on-board microcontroller      |
-| JU3       | Open            | Device logic IO pins are disconnected from on-board microcontroller |
-| JU4       | 1-2*            | Device is powered by internal LDO                                   |
-| JU4       | 2-3             | Device is powered by external 5V connected to TP6                   |
-| JU5       | 1-2*            | Device VL is connected to LDO33                                     |
-| JU5       | 2-3             | Device VL is connected to V5                                        |
-| JU6       | 1-3*            | TXEN pin is controlled by microcontroller through GUI               |
-| JU6       | 1-2             | TXEN pin is connected to VL                                         |
-| JU6       | 1-4             | TXEN pin is connected to GND                                        |
-| JU7       | 1-3*            | TXQ pin is controlled by microcontroller through GUI                |
-| JU7       | 1-2             | TXQ pin is connected to VL                                          |
-| JU7       | 1-4             | TXQ pin is connected to GND                                         |
-| JU8       | 1-3*            | TXC pin is controlled by microcontroller through GUI                |
-| JU8       | 1-2             | TXC pin is connected to VL                                          |
-| JU8       | 1-4             | TXC pin is connected to GND                                         |
-| JU9-JU12  | Closed*         | Device uses on-board SPI interface                                  |
-| JU9-JU12  | Open            | Device uses external SPI interface                                  |
-| JU14      | Closed*         | Enables the RX LED indicator                                        |
-|           | Open            | Disables the RX LED indicator                                       |
-| JU15      | Closed*         | Enables the IRQ LED indicator                                       |
-| JU15      | Open            | Disables the IRQ LED indicator                                      |
-| JU16      | Closed*         | Enables the LI LED indicator                                        |
-| JU16      | Open            | Disables the LI LED indicator                                       |
-| JU17-JU20 | Closed*         | Device address pin set to logic-high                                |
-| JU17-JU20 | Open            | Device address pin set to logic-low                                 |
+| JUMPER | SHUNT POSITON | DESCRIPTION |
+| - | - | - |
+| JU1 | Closed* | Enables the C/Q LED indicator |
+| JU1 | Open | Disables the C/Q LED indicator |
+| JU2 | 1-3* | WUEN pin is controlled by microcontroller through GUI |
+| JU2 | 1-2 | WUEN pin is connected to VL |
+| JU2 | 1-4 | WUEN pin is connected to GND |
+| JU3 | Closed* | Device logic IO pins are connected to on-board microcontroller |
+| JU3 | Open | Device logic IO pins are disconnected from on-board microcontroller |
+| JU4 | 1-2* | Device is powered by internal LDO |
+| JU4 | 2-3 | Device is powered by external 5V connected to TP6 |
+| JU5 | 1-2* | Device VL is connected to LDO33 |
+| JU5 | 2-3 | Device VL is connected to V5 |
+| JU6 | 1-3* | TXEN pin is controlled by microcontroller through GUI |
+| JU6 | 1-2 | TXEN pin is connected to VL |
+| JU6 | 1-4 | TXEN pin is connected to GND |
+| JU7 | 1-3* | TXQ pin is controlled by microcontroller through GUI |
+| JU7 | 1-2 | TXQ pin is connected to VL |
+| JU7 | 1-4 | TXQ pin is connected to GND |
+| JU8 | 1-3* | TXC pin is controlled by microcontroller through GUI |
+| JU8 | 1-2 | TXC pin is connected to VL |
+| JU8 | 1-4 | TXC pin is connected to GND |
+| JU9-JU12 | Closed* | Device uses on-board SPI interface |
+| JU9-JU12 | Open | Device uses external SPI interface |
+| JU14 | Closed* | Enables the RX LED indicator |
+|  | Open | Disables the RX LED indicator |
+| JU15 | Closed* | Enables the IRQ LED indicator |
+| JU15 | Open | Disables the IRQ LED indicator |
+| JU16 | Closed* | Enables the LI LED indicator |
+| JU16 | Open | Disables the LI LED indicator |
+| JU17-JU20 | Closed* | Device address pin set to logic-high |
+| JU17-JU20 | Open | Device address pin set to logic-low |
 
 ## MAX1482 Evaluation Kit Evaluates: MAX1482
 
@@ -252,8 +252,8 @@ Figure 7. MAX14824 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14824EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -266,11 +266,11 @@ Figure 7. MAX14824 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                               | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------|-----------------|
-|                 0 | 6/11            | Initial release                                           | -               |
-|                 1 | 8/12            | Updated component list; updated Figure 4a                 | 1, 2, 7         |
-|                 2 | 1/13            | Removed components C3 and R2 to correspond with schematic | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/11 | Initial release | - |
+| 1 | 8/12 | Updated component list; updated Figure 4a | 1, 2, 7 |
+| 2 | 1/13 | Removed components C3 and R2 to correspond with schematic | 1 |
 
 <!-- image -->
 

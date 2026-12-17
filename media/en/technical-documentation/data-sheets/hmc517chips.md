@@ -43,18 +43,18 @@ The  HMC517  chip  is  a  high  dynamic  range  GaAs pHEMT  MMIC  Low  Noise  Am
 
 ## Electrical Specifications, T A = +25° C, Vdd 1, 2, 3 = +3V
 
-| Parameter                                | Min.   | Typ.    | Max.   | Min.   | Typ.    | Max.   | Units   |
-|------------------------------------------|--------|---------|--------|--------|---------|--------|---------|
-| Frequency Range                          |        | 17 - 22 |        |        | 22 - 26 |        | GHz     |
-| Gain                                     | 16     | 19      |        | 15     | 18      |        | dB      |
-| Gain Variation Over Temperature          |        | 0.015   | 0.025  |        | 0.015   | 0.025  | dB/ °C  |
-| Noise Figure                             |        | 2.2     | 2.7    |        | 2.4     | 2.9    | dB      |
-| Input Return Loss                        |        | 17      |        |        | 15      |        | dB      |
-| Output Return Loss                       |        | 10      |        |        | 10      |        | dB      |
-| Output Power for 1 dB Compression (P1dB) | 8      | 11      |        | 9.5    | 12.5    |        | dBm     |
-| Saturated Output Power (Psat)            |        | 15      |        |        | 15      |        | dBm     |
-| Output Third Order Intercept (IP3)       |        | 23      |        |        | 24      |        | dBm     |
-| Supply Current (Idd)(Vdd = +3V)          |        | 65      | 88     |        | 65      | 88     | mA      |
+| Parameter | Min. | Typ. | Max. | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - | - | - |
+| Frequency Range |  | 17 - 22 |  |  | 22 - 26 |  | GHz |
+| Gain | 16 | 19 |  | 15 | 18 |  | dB |
+| Gain Variation Over Temperature |  | 0.015 | 0.025 |  | 0.015 | 0.025 | dB/ °C |
+| Noise Figure |  | 2.2 | 2.7 |  | 2.4 | 2.9 | dB |
+| Input Return Loss |  | 17 |  |  | 15 |  | dB |
+| Output Return Loss |  | 10 |  |  | 10 |  | dB |
+| Output Power for 1 dB Compression (P1dB) | 8 | 11 |  | 9.5 | 12.5 |  | dBm |
+| Saturated Output Power (Psat) |  | 15 |  |  | 15 |  | dBm |
+| Output Third Order Intercept (IP3) |  | 23 |  |  | 24 |  | dBm |
+| Supply Current (Idd)(Vdd = +3V) |  | 65 | 88 |  | 65 | 88 | mA |
 
 <!-- image -->
 
@@ -116,15 +116,15 @@ Gain, Noise Figure &amp; Power vs. Supply Voltage @ 21 GHz
 
 ## Absolute Maximum Ratings
 
-| Drain Bias Voltage (Vdd1, Vdd2, Vdd3)                     | +5.5 Vdc       |
-|-----------------------------------------------------------|----------------|
-| RF Input Power (RFIN)(Vdd = +3.0 Vdc)                     | +19 dBm        |
-| Channel Temperature                                       | 175 °C         |
-| Continuous Pdiss (T= 85 °C) (derate 18 mW/°C above 85 °C) | 1.65W          |
-| Thermal Resistance (channel to die bottom)                | 54.6 °C/W      |
-| Storage Temperature                                       | -65 to +150 °C |
-| Operating Temperature                                     | -55 to +85 °C  |
-| ESD Sensitivity (HBM)                                     | Class 1A       |
+| Drain Bias Voltage (Vdd1, Vdd2, Vdd3) | +5.5 Vdc |
+| - | - |
+| RF Input Power (RFIN)(Vdd = +3.0 Vdc) | +19 dBm |
+| Channel Temperature | 175 °C |
+| Continuous Pdiss (T= 85 °C) (derate 18 mW/°C above 85 °C) | 1.65W |
+| Thermal Resistance (channel to die bottom) | 54.6 °C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -55 to +85 °C |
+| ESD Sensitivity (HBM) | Class 1A |
 
 ## Outline Drawing
 
@@ -132,9 +132,9 @@ Gain, Noise Figure &amp; Power vs. Supply Voltage @ 21 GHz
 
 ## Die Packaging Information [1]
 
-| Standard        | Alternate   |
-|-----------------|-------------|
-| GP-2 (Gel Pack) | [2]         |
+| Standard | Alternate |
+| - | - |
+| GP-2 (Gel Pack) | [2] |
 
 [1] Refer to the 'Packaging Information' section for die packaging dimensions.
 
@@ -164,11 +164,11 @@ v04.0223
 
 ## Typical Supply Current vs. Vdd
 
-|   Vdd (Vdc) |   Idd (mA) |
-|-------------|------------|
-|         2.5 |         61 |
-|         3   |         65 |
-|         3.5 |         69 |
+| Vdd (Vdc) | Idd (mA) |
+| - | - |
+| 2.5 | 61 |
+| 3 | 65 |
+| 3.5 | 69 |
 
 Note: Amplifier will operate over full voltage ranges shown above.
 
@@ -178,13 +178,13 @@ Note: Amplifier will operate over full voltage ranges shown above.
 
 ## Pad Descriptions
 
-| Pad Number   | Function         | Description                                                                                           | Interface Schematic   |
-|--------------|------------------|-------------------------------------------------------------------------------------------------------|-----------------------|
-| 1            | RFIN             | This pad is AC coupled and matched to 50 Ohms.                                                        |                       |
-| 2, 3, 4      | Vdd1, 2, 3       | Power Supply Voltage for the amplifier. External bypass capacitors of 100 pF and 0.1 µF are required. |                       |
-| 5            | RFOUT            | This pad is AC coupled and matched to 50 Ohms.                                                        |                       |
-| 6, 7, 8      | Vgg3, Vgg2, Vgg1 | These pads must be connected to RF/DC ground for proper operation.                                    |                       |
-| Die Bottom   | GND              | Die Bottom must be connected to RF/DC ground.                                                         |                       |
+| Pad Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1 | RFIN | This pad is AC coupled and matched to 50 Ohms. |  |
+| 2, 3, 4 | Vdd1, 2, 3 | Power Supply Voltage for the amplifier. External bypass capacitors of 100 pF and 0.1 µF are required. |  |
+| 5 | RFOUT | This pad is AC coupled and matched to 50 Ohms. |  |
+| 6, 7, 8 | Vgg3, Vgg2, Vgg1 | These pads must be connected to RF/DC ground for proper operation. |  |
+| Die Bottom | GND | Die Bottom must be connected to RF/DC ground. |  |
 
 ## Assembly Diagram
 

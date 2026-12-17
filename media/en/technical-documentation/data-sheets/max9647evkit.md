@@ -9,17 +9,17 @@ The  EV  kit  comes  with  a  MAX9647AUK+  installed. Contact  the  factory  for
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C104K |
-| C2            |     1 | 4.7µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C475K |
-| C3            |     0 | Not installed, ceramic capacitor (0603)                            |
-| JU1           |     1 | 2-pin header                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C104K |
+| C2 | 1 | 4.7µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C475K |
+| C3 | 0 | Not installed, ceramic capacitor (0603) |
+| JU1 | 1 | 2-pin header |
 
 ## Component Supplier
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Americas | 800-241-6574 | www.murataamericas.com |
 
 Note: Indicate that you are using the MAX9647 when contacting this component supplier.
@@ -35,15 +35,15 @@ Evaluates: MAX9647/MAX9648
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION               |   QTY | DESCRIPTION                            |
-|---------------------------|-------|----------------------------------------|
-| IN+, IN-, OUT, VDD, VPULL |     5 | Red test points                        |
-| R1-R3, R5                 |     0 | Not installed, resistors (0603)        |
-| R4                        |     1 | 100kΩ ±5% resistor (0603)              |
-| VSS                       |     3 | Black multipurpose test points         |
-| U1                        |     1 | Comparator (5 SOT23) Maxim MAX9647AUK+ |
-| -                         |     1 | Shunt                                  |
-| -                         |     1 | PCB: MAX9647 EVKIT                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| IN+, IN-, OUT, VDD, VPULL | 5 | Red test points |
+| R1-R3, R5 | 0 | Not installed, resistors (0603) |
+| R4 | 1 | 100kΩ ±5% resistor (0603) |
+| VSS | 3 | Black multipurpose test points |
+| U1 | 1 | Comparator (5 SOT23) Maxim MAX9647AUK+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX9647 EVKIT |
 
 <!-- image -->
 
@@ -77,10 +77,10 @@ The  MAX9647  EV  kit  is  a  fully  assembled  and  tested PCB that evaluates t
 
 ## Table 1. OUTA Logic Level (JU1)
 
-| SHUNT POSITION   | OUT_ PIN                               | LOGIC-HIGH VOLTAGE                               |
-|------------------|----------------------------------------|--------------------------------------------------|
-| Installed*       | Pulled up to VDD through resistor R4   | VDD                                              |
-| Not installed    | Pulled up to VPULL through resistor R4 | External voltage applied at the VPULL test point |
+| SHUNT POSITION | OUT_ PIN | LOGIC-HIGH VOLTAGE |
+| - | - | - |
+| Installed* | Pulled up to VDD through resistor R4 | VDD |
+| Not installed | Pulled up to VPULL through resistor R4 | External voltage applied at the VPULL test point |
 
 ## Evaluates: MAX9647/MAX9648
 
@@ -179,8 +179,8 @@ Figure 6. MAX9647 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9647EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -189,9 +189,9 @@ Evaluates: MAX9647/MAX9648
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

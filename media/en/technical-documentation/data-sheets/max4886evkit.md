@@ -9,17 +9,17 @@ A separate test circuit is also provided at the bottom of the MAX4886 EV kit for
 
 HDMI is a trademark of HDMI Licensing, LLC. DVI is a trademark of Digital Display Working Group (DDWG).
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                                 |
-|----------------------|-------|---------------------------------------------------------------------------------------------|
-| 3.3V, HPIR_OUT       |     0 | Not installed, test points                                                                  |
-| C1-C13, C15-C20, C23 |    20 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K TDK C1005X5R1A104KT     |
-| C14                  |     1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K TDK C2010X5R1A106K        |
-| C21, C22             |     2 | 1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K Taiyo Yuden LMK105BJ105KV |
-| D1, D5               |     2 | Dual 40V/20mA Schottky diodes (SOT23) Central CMPSH-3CELLEADFREE (DB2E)                     |
-| D2                   |     1 | Red SMT LED (0603)                                                                          |
-| D3                   |     1 | Orange SMT LED (0603)                                                                       |
-| D4                   |     1 | Green SMT LED (0603)                                                                        |
-| IN+, IN-, OUT+, OUT- |     4 | Edge-mount receptacle SMA connectors                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| 3.3V, HPIR_OUT | 0 | Not installed, test points |
+| C1-C13, C15-C20, C23 | 20 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A104K TDK C1005X5R1A104KT |
+| C14 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K TDK C2010X5R1A106K |
+| C21, C22 | 2 | 1µF ±10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K Taiyo Yuden LMK105BJ105KV |
+| D1, D5 | 2 | Dual 40V/20mA Schottky diodes (SOT23) Central CMPSH-3CELLEADFREE (DB2E) |
+| D2 | 1 | Red SMT LED (0603) |
+| D3 | 1 | Orange SMT LED (0603) |
+| D4 | 1 | Green SMT LED (0603) |
+| IN+, IN-, OUT+, OUT- | 4 | Edge-mount receptacle SMA connectors |
 
 <!-- image -->
 
@@ -35,28 +35,28 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4886EVKIT+ | EV Kit |
 
 ## Component List
 
 *EP = Exposed pad.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                  |
-|------------------|-------|--------------------------------------------------------------|
-| J1, J2, J3       |     3 | HDMI type-A receptacle connectors                            |
-| JU1, JU2, JU3    |     3 | 3-pin headers                                                |
-| R1, R2, R3       |     3 | 680 Ω ±5% resistors (0603)                                   |
-| R4               |     1 | 1k Ω ±5% resistor (0603)                                     |
-| R5, R6, R7       |     3 | 2.2k Ω ±5% resistors (0603)                                  |
-| R8-R11, R13, R14 |     0 | Not installed, resistors (0603)                              |
-| R12              |     1 | 10k Ω ±5% resistor (0603)                                    |
-| U1, U4           |     2 | 2:1 HDMI high-speed switches (42 TQFN-EP*) Maxim MAX4886ETO+ |
-| U2               |     1 | Low-speed switch (20 TQFN-EP*) Maxim MAX4929EETP+            |
-| U3               |     1 | 3.3V LDO (6 SOT23) Maxim MAX6329TPUT-T+                      |
-| -                |     3 | Shunts                                                       |
-| -                |     1 | PCB: MAX4886 Evaluation Kit+                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1, J2, J3 | 3 | HDMI type-A receptacle connectors |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| R1, R2, R3 | 3 | 680 Ω ±5% resistors (0603) |
+| R4 | 1 | 1k Ω ±5% resistor (0603) |
+| R5, R6, R7 | 3 | 2.2k Ω ±5% resistors (0603) |
+| R8-R11, R13, R14 | 0 | Not installed, resistors (0603) |
+| R12 | 1 | 10k Ω ±5% resistor (0603) |
+| U1, U4 | 2 | 2:1 HDMI high-speed switches (42 TQFN-EP*) Maxim MAX4886ETO+ |
+| U2 | 1 | Low-speed switch (20 TQFN-EP*) Maxim MAX4929EETP+ |
+| U3 | 1 | 3.3V LDO (6 SOT23) Maxim MAX6329TPUT-T+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX4886 Evaluation Kit+ |
 
 1
 
@@ -85,12 +85,12 @@ The MAX4886 SEL pin controls the signal paths between source 1 and source 2. By 
 
 ## Component Suppliers
 
-| SUPPLER                                | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor                  | 516-435-1110 | www.centralsemi.com         |
+| SUPPLER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 516-435-1110 | www.centralsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4886 when contacting these component suppliers.
 
@@ -105,10 +105,10 @@ Before beginning, the following equipment is needed:
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | MAX4886 SEL PIN   | SIGNAL PATH   |
-|------------------|-------------------|---------------|
-| 1-2*             | Connected to VDD  | J3 to J1      |
-| 2-3              | Connected to GND  | J2 to J1      |
+| SHUNT POSITION | MAX4886 SEL PIN | SIGNAL PATH |
+| - | - | - |
+| 1-2* | Connected to VDD | J3 to J1 |
+| 2-3 | Connected to GND | J2 to J1 |
 
 *Default position.
 
@@ -118,10 +118,10 @@ Jumper JU2 selects between the MAX4886 EV kit's power-up options, either through
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT POSITION   | EV KIT INPUT SUPPLY            |
-|------------------|--------------------------------|
-| 1-2*             | Supplied from HDMI source      |
-| 2-3              | Externally supplied to +5V pad |
+| SHUNT POSITION | EV KIT INPUT SUPPLY |
+| - | - |
+| 1-2* | Supplied from HDMI source |
+| 2-3 | Externally supplied to +5V pad |
 
 *Default position.
 
@@ -131,10 +131,10 @@ The MAX4929E is enabled through configuration of the HIZ1  and  HIZ2  pins.  Jum
 
 ## Table 3. Jumper JU3 Functions
 
-| SHUNT POSITION   | MAX4929E HIZ2 PIN   | FUNCTION                       |
-|------------------|---------------------|--------------------------------|
-| 1-2*             | Connected to VDD    | Normal operation (enabled)     |
-| 2-3              | Connected to GND    | High-impedance mode (disabled) |
+| SHUNT POSITION | MAX4929E HIZ2 PIN | FUNCTION |
+| - | - | - |
+| 1-2* | Connected to VDD | Normal operation (enabled) |
+| 2-3 | Connected to GND | High-impedance mode (disabled) |
 
 *Default position.
 

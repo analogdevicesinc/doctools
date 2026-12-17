@@ -56,12 +56,12 @@ The EV kit is fully assembled and tested. Follow the steps to  verify  board  op
 
 Table 1. Jumper Connection Guide
 
-| JUMPER   | DEFAULT CONNECTION   | FEATURE                                                    |
-|----------|----------------------|------------------------------------------------------------|
-| J2       | Open                 | CLKI is open. Connect an external clock signal to CLKI.    |
-| J2       | Closed*              | CLKI is connected to ground. Internal clocking is enabled. |
-| J3       | 1-2                  | EN is high. The MAX22258 is disabled.                      |
-| J3       | 2-3*                 | EN is low. The MAX22258 is enabled.                        |
+| JUMPER | DEFAULT CONNECTION | FEATURE |
+| - | - | - |
+| J2 | Open | CLKI is open. Connect an external clock signal to CLKI. |
+| J2 | Closed* | CLKI is connected to ground. Internal clocking is enabled. |
+| J3 | 1-2 | EN is high. The MAX22258 is disabled. |
+| J3 | 2-3* | EN is low. The MAX22258 is enabled. |
 
 ## Detailed Description of Hardware
 
@@ -117,8 +117,8 @@ For V DD  voltages greater than 27V, use a simple RC snubber circuit on ST1 and 
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX22258EVKIT# | EV Kit |
 
 #Denotes RoHS-compliant.
@@ -129,38 +129,38 @@ Evaluates: MAX22258
 
 ## MAX22258 EV Kit Bill of Materials
 
-| REFDES               | DNI/DNP   |   QTY | VALUE            | DESCRIPTION                                                                                                                                             |
-|----------------------|-----------|-------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1                   | -         |     1 | 0.1UF            | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                                                                                                         |
-| C2                   | -         |     1 | 4.7UF            | CAP; SMT (0603); 4.7UF; 10%; 10V; X5R; CERAMIC                                                                                                          |
-| C3, C6               | -         |     2 | 1UF              | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC                                                                                                            |
-| C4, C9               | -         |     2 | 0.033UF          | CAP; SMT (0805); 0.033UF; 10%; 100V; X7R; CERAMIC                                                                                                       |
-| C10                  | -         |     1 | 10UF             | CAP; SMT (1210); 10UF; 10%; 50V; X7R; CERAMIC                                                                                                           |
-| D1-D4                | -         |     4 | MBRS140T3G       | DIODE; SCH; SMB (DO-214AA); PIV=40V; IF=1A ;                                                                                                            |
-| DS1                  | -         |     1 | LTST-C193KRKT-5A | DIODE; LED; WATER CLEAR; RED; SMT; VF=2V; IF=0.005A                                                                                                     |
-| DS2                  | -         |     1 | LTST-C190GKT     | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC                                                                      |
-| J1, J4               | -         |     2 | 1729018          | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 2PINS                                                                               |
-| J2                   | -         |     1 | TSW-103-23-G-S   | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC                                                                             |
-| J3                   | -         |     1 | TSW-102-23-G-S   | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +125 DEGC                                                                             |
-| MH1-MH4              | -         |     4 | 9032             | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                               |
-| R1, R7, R10          | -         |     3 | 0                | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                                                                 |
-| R2, R6, R14          | -         |     3 | 820              | RES; SMT (0603); 820; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                       |
-| R3                   | -         |     1 | 432K             | RES; SMT (0603); 432K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                      |
-| R4                   | -         |     1 | 59K              | RES; SMT (0603); 59K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                       |
-| R5                   | -         |     1 | 1.2K             | RES; SMT (0805); 1.2K; 1%; +/-100PPM/DEGC; 0.1250W                                                                                                      |
-| R9                   | -         |     1 | 10K              | RES; SMT (0805); 10K; 1%; +/-100PPM/DEGC; 0.1250W                                                                                                       |
-| R13                  | -         |     1 | 28K              | RES; SMT (0805); 28K; 1%; +/-100PPM/DEGC; 0.1250W                                                                                                       |
-| T1                   | -         |     1 | 750319825        | EVKIT PART - TRANSFORMER; 750319825; 14L TH; WURTH ELECTRONICS                                                                                          |
-| TP1, TP12            | -         |     2 | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                   |
-| TP2-TP4, TP9, TP13   | -         |     5 | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                |
-| TP5, TP6, TP10, TP11 | -         |     4 | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                 |
-| U1                   | -         |     1 | MAX17651AZT+     | IC; REG; ULTRA-LOW QUIESCENT CURRENT; LINEAR REGULATOR; TSOT6                                                                                           |
-| U2                   | -         |     1 | MAX22258AUD+     | DRV; COMPACT; 36V H-BRIDGE TRANSFORMER DRIVER FOR ISOLATED SUPPLIES; TSSOP14-EP; PACKAGE CODE: U14E+3C; PACKAGE OUTLINE: 21-0108; LAND PATTERN:90- 0119 |
-| C5, C7, C8           | -         |     1 | 100PF            | CAP; SMT (0603); 100PF; 5%; 100V; C0G; CERAMIC                                                                                                          |
-| C11                  | DNP       |     0 | 10UF             | CAP; SMT (1210); 10UF; 10%; 50V; X7R; CERAMIC                                                                                                           |
-| C12                  | DNP       |     0 | 2200PF           | CAP; THROUGH HOLE-RADIAL LEAD; 2200PF; 10%; 3000V; R; CERAMIC                                                                                           |
-| R8                   | DNP       |     0 | 0                | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                                                                 |
-| R11, R12             | DNP       |     0 | 560              | RES; SMT (0603); 560; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                       |
+| REFDES | DNI/DNP | QTY | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| C1 | - | 1 | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |
+| C2 | - | 1 | 4.7UF | CAP; SMT (0603); 4.7UF; 10%; 10V; X5R; CERAMIC |
+| C3, C6 | - | 2 | 1UF | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC |
+| C4, C9 | - | 2 | 0.033UF | CAP; SMT (0805); 0.033UF; 10%; 100V; X7R; CERAMIC |
+| C10 | - | 1 | 10UF | CAP; SMT (1210); 10UF; 10%; 50V; X7R; CERAMIC |
+| D1-D4 | - | 4 | MBRS140T3G | DIODE; SCH; SMB (DO-214AA); PIV=40V; IF=1A ; |
+| DS1 | - | 1 | LTST-C193KRKT-5A | DIODE; LED; WATER CLEAR; RED; SMT; VF=2V; IF=0.005A |
+| DS2 | - | 1 | LTST-C190GKT | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC |
+| J1, J4 | - | 2 | 1729018 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 2PINS |
+| J2 | - | 1 | TSW-103-23-G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC |
+| J3 | - | 1 | TSW-102-23-G-S | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +125 DEGC |
+| MH1-MH4 | - | 4 | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| R1, R7, R10 | - | 3 | 0 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |
+| R2, R6, R14 | - | 3 | 820 | RES; SMT (0603); 820; 1%; +/-100PPM/DEGC; 0.1000W |
+| R3 | - | 1 | 432K | RES; SMT (0603); 432K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R4 | - | 1 | 59K | RES; SMT (0603); 59K; 1%; +/-100PPM/DEGC; 0.1000W |
+| R5 | - | 1 | 1.2K | RES; SMT (0805); 1.2K; 1%; +/-100PPM/DEGC; 0.1250W |
+| R9 | - | 1 | 10K | RES; SMT (0805); 10K; 1%; +/-100PPM/DEGC; 0.1250W |
+| R13 | - | 1 | 28K | RES; SMT (0805); 28K; 1%; +/-100PPM/DEGC; 0.1250W |
+| T1 | - | 1 | 750319825 | EVKIT PART - TRANSFORMER; 750319825; 14L TH; WURTH ELECTRONICS |
+| TP1, TP12 | - | 2 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| TP2-TP4, TP9, TP13 | - | 5 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| TP5, TP6, TP10, TP11 | - | 4 | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| U1 | - | 1 | MAX17651AZT+ | IC; REG; ULTRA-LOW QUIESCENT CURRENT; LINEAR REGULATOR; TSOT6 |
+| U2 | - | 1 | MAX22258AUD+ | DRV; COMPACT; 36V H-BRIDGE TRANSFORMER DRIVER FOR ISOLATED SUPPLIES; TSSOP14-EP; PACKAGE CODE: U14E+3C; PACKAGE OUTLINE: 21-0108; LAND PATTERN:90- 0119 |
+| C5, C7, C8 | - | 1 | 100PF | CAP; SMT (0603); 100PF; 5%; 100V; C0G; CERAMIC |
+| C11 | DNP | 0 | 10UF | CAP; SMT (1210); 10UF; 10%; 50V; X7R; CERAMIC |
+| C12 | DNP | 0 | 2200PF | CAP; THROUGH HOLE-RADIAL LEAD; 2200PF; 10%; 3000V; R; CERAMIC |
+| R8 | DNP | 0 | 0 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |
+| R11, R12 | DNP | 0 | 560 | RES; SMT (0603); 560; 1%; +/-100PPM/DEGC; 0.1000W |
 
 Evaluates: MAX22258
 
@@ -212,9 +212,9 @@ MAX22258 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/22 | Initial release | - |
 
 <!-- image -->
 

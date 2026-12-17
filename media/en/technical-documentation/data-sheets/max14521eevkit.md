@@ -9,21 +9,21 @@ The  MAX14521E  EV  kit  PCB  comes  with  a MAX14521EETG+ installed.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14521EEVKIT+ | EV Kit |
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                  |
-|--------------------------|-------|------------------------------------------------------------------------------|
-| C1, C5-C9, C17, C18, C37 |     9 | 0.1µF ±20%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K          |
-| C2, C11, C38, C40        |     4 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M           |
-| C3                       |     1 | 3300pF ±20%, 250V X5R ceramic capacitor (0805) Murata GRM21AR72E332K         |
-| C4                       |     1 | 0.033µF ±10%, 16V-min X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C10, C39                 |     2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K               |
-| C12                      |     1 | 0.01µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K          |
-| C13                      |     1 | 330pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H331K           |
-| C15, C16                 |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J            |
-| C30, C31                 |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5-C9, C17, C18, C37 | 9 | 0.1µF ±20%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2, C11, C38, C40 | 4 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C3 | 1 | 3300pF ±20%, 250V X5R ceramic capacitor (0805) Murata GRM21AR72E332K |
+| C4 | 1 | 0.033µF ±10%, 16V-min X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C10, C39 | 2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C12 | 1 | 0.01µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
+| C13 | 1 | 330pF ±10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H331K |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C30, C31 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -40,20 +40,20 @@ Features
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                                   |
-|-------------------------|-------|---------------------------------------------------------------------------------------------------------------|
-| D1                      |     1 | 200V, 50ns fast-recovery diode (SOD323) Diodes, Inc BAV21WS (Top Mark: T3)                                    |
-| EL1-EL4, COM (x4 wires) |     8 | Wire assembly with micro alligator clip (steel, 5A) and vinyl insulator (black) Mueller BU-34 Mueller BU-36-0 |
-| H1                      |     1 | 8-pin header                                                                                                  |
-| J1                      |     1 | USB type-B right-angle female receptacle                                                                      |
-| J2                      |     1 | Surface-mount 1/8in stereo headset jack                                                                       |
-| J3                      |     0 | Not installed                                                                                                 |
-| JU1-JU4                 |     4 | 3-pin headers                                                                                                 |
-| JU5-JU8                 |     0 | Not installed, headers-shorted with PCB trace                                                                 |
-| L1                      |     1 | Tapped inductor, 1:7 ratio, 150µH total; 2.3µH primary, 115µH secondary (3mm x 3mm) Coilcraft GA3250-AL       |
-| L2                      |     1 | Ferrite bead TDK MMZ1608R301A (0603)                                                                          |
-| LED1                    |     1 | Red LED (T1-3/4)                                                                                              |
-| R1, R2                  |     2 | 27 Ω ±5% resistors (0603)                                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 200V, 50ns fast-recovery diode (SOD323) Diodes, Inc BAV21WS (Top Mark: T3) |
+| EL1-EL4, COM (x4 wires) | 8 | Wire assembly with micro alligator clip (steel, 5A) and vinyl insulator (black) Mueller BU-34 Mueller BU-36-0 |
+| H1 | 1 | 8-pin header |
+| J1 | 1 | USB type-B right-angle female receptacle |
+| J2 | 1 | Surface-mount 1/8in stereo headset jack |
+| J3 | 0 | Not installed |
+| JU1-JU4 | 4 | 3-pin headers |
+| JU5-JU8 | 0 | Not installed, headers-shorted with PCB trace |
+| L1 | 1 | Tapped inductor, 1:7 ratio, 150µH total; 2.3µH primary, 115µH secondary (3mm x 3mm) Coilcraft GA3250-AL |
+| L2 | 1 | Ferrite bead TDK MMZ1608R301A (0603) |
+| LED1 | 1 | Red LED (T1-3/4) |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
 
 1
 
@@ -61,53 +61,53 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| R3            |     1 | 1.5k Ω ±5% resistor (0603)                                                                |
-| R4            |     1 | 470 Ω ±5% resistor (0603)                                                                 |
-| R5            |     1 | 2.2k Ω ±5% resistor (0603)                                                                |
-| R6            |     1 | 10k Ω ±5% resistor (0603)                                                                 |
-| R7, R8        |     2 | 4.7k Ω ±5% resistors 0603)                                                                |
-| R9            |     1 | 33k Ω ±5% resistor (0603)                                                                 |
-| R10           |     1 | 330 Ω ±5% resistor (0603)                                                                 |
-| R11           |     1 | 20 Ω ±5% resistor (0402)                                                                  |
-| R19-R23       |     0 | Not installed, resistors-short (PC trace) (0402)                                          |
-| U1            |     1 | Quad, high-voltage EL lamp drivers with I 2 C interface (24 TQFN-EP*) Maxim MAX14521EETG+ |
-| U2            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV)                              |
-| U3            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI)                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R4 | 1 | 470 Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R7, R8 | 2 | 4.7k Ω ±5% resistors 0603) |
+| R9 | 1 | 33k Ω ±5% resistor (0603) |
+| R10 | 1 | 330 Ω ±5% resistor (0603) |
+| R11 | 1 | 20 Ω ±5% resistor (0402) |
+| R19-R23 | 0 | Not installed, resistors-short (PC trace) (0402) |
+| U1 | 1 | Quad, high-voltage EL lamp drivers with I 2 C interface (24 TQFN-EP*) Maxim MAX14521EETG+ |
+| U2 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
+| U3 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| U4            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                            |
-| U5            |     1 | UART-to-USB converter (32 TQFP-L) FTDI FT232BL                              |
-| U6            |     1 | 93C46 type 3-wire EEPROM (8 SO) 16-bit architecture Atmel AT93C46A-10SU-2.7 |
-| Y2            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF                     |
-| Y3            |     0 | Not installed, crystal                                                      |
-| Y4            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF                      |
-| -             |     4 | Shunts                                                                      |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                                           |
-| -             |     1 | PCB: MAX14521E Evaluation Kit+                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U5 | 1 | UART-to-USB converter (32 TQFP-L) FTDI FT232BL |
+| U6 | 1 | 93C46 type 3-wire EEPROM (8 SO) 16-bit architecture Atmel AT93C46A-10SU-2.7 |
+| Y2 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
+| Y3 | 0 | Not installed, crystal |
+| Y4 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF |
+| - | 4 | Shunts |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 1 | PCB: MAX14521E Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes, Inc.                           | 805-446-4800 | www.diodes.com              |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX14521E when contacting these component suppliers.
 
 ## MAX14521E EV Kit Files
 
-| FILE                | DESCRIPTION                       |
-|---------------------|-----------------------------------|
-| MAX14521E.EXE       | Application program               |
-| FTD2XX.INF          | USB device driver file            |
-| UNINST.INI          | Uninstalls the EV kit software    |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX14521E.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
 | USB_Driver_Help.PDF | USB driver installation help file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
@@ -142,24 +142,24 @@ The MAX14521E EV kit is fully assembled and tested. Follow the steps below to ve
 
 ## Table 1. MAX14521E EV Kit Jumper Descriptions (JU1-JU8)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION     | DESCRIPTION                                             |
-|----------|----------|--------------------|---------------------------------------------------------|
-| JU1      | VBAT     | 1-2                | Power VBAT from USB 5V supply                           |
-| JU1      | VBAT     | 2-3*               | Power VBAT from external user-supplied power supply     |
-| JU2      | VDD      | 1-2                | Power VDD from USB 5V supply                            |
-| JU2      | VDD      | 2-3*               | Power VDD from external user-supplied power supply      |
-| JU3      | A0       | 1-2*               | A0 = VDD; determines I 2 C device address (see Table 2) |
-| JU3      | A0       | 2-3                | A0 = GND; determines I 2 C device address (see Table 2) |
-| JU4      | A1       | 1-2*               | A1 = VDD; determines I 2 C device address (see Table 2) |
-| JU4      | A1       | 2-3                | A1 = GND; determines I 2 C device address (see Table 2) |
-| JU5      | SDA      | Not installed*     | SDA connected to on-board I 2 C bus                     |
-| JU5      | SDA      | PCB trace cut open | SDA must be connected to an external I 2 C bus          |
-| JU6      | SCL      | Not installed*     | SCL connected to on-board I 2 C bus                     |
-| JU6      | SCL      | PCB trace cut open | SCL must be connected to an external I 2 C bus          |
-| JU7      | SDA      | Not installed*     | SDA connected to on-board pullup resistor               |
-| JU7      | SDA      | PCB trace cut open | SDA pullup resistor must be provided externally         |
-| JU8      | SCL      | Not installed*     | SCL connected to on-board pullup resistor               |
-| JU8      | SCL      | PCB trace cut open | SCL pullup resistor must be provided externally         |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | VBAT | 1-2 | Power VBAT from USB 5V supply |
+| JU1 | VBAT | 2-3* | Power VBAT from external user-supplied power supply |
+| JU2 | VDD | 1-2 | Power VDD from USB 5V supply |
+| JU2 | VDD | 2-3* | Power VDD from external user-supplied power supply |
+| JU3 | A0 | 1-2* | A0 = VDD; determines I 2 C device address (see Table 2) |
+| JU3 | A0 | 2-3 | A0 = GND; determines I 2 C device address (see Table 2) |
+| JU4 | A1 | 1-2* | A1 = VDD; determines I 2 C device address (see Table 2) |
+| JU4 | A1 | 2-3 | A1 = GND; determines I 2 C device address (see Table 2) |
+| JU5 | SDA | Not installed* | SDA connected to on-board I 2 C bus |
+| JU5 | SDA | PCB trace cut open | SDA must be connected to an external I 2 C bus |
+| JU6 | SCL | Not installed* | SCL connected to on-board I 2 C bus |
+| JU6 | SCL | PCB trace cut open | SCL must be connected to an external I 2 C bus |
+| JU7 | SDA | Not installed* | SDA connected to on-board pullup resistor |
+| JU7 | SDA | PCB trace cut open | SDA pullup resistor must be provided externally |
+| JU8 | SCL | Not installed* | SCL connected to on-board pullup resistor |
+| JU8 | SCL | PCB trace cut open | SCL pullup resistor must be provided externally |
 
 <!-- image -->
 
@@ -201,12 +201,12 @@ To use the MAX14521E EV kit with a user-supplied I 2 C interface, first cut the 
 
 Table 2. I 2 C Device Address Selection (JU3, JU4)
 
-| SHUNT POSITION (JU4)   | A1 PIN   | SHUNT POSITION (JU3)   | A0 PIN   | DEVICE ADDRESS   |
-|------------------------|----------|------------------------|----------|------------------|
-| 2-3                    | GND      | 2-3                    | GND      | 1111 000 R/W     |
-| 2-3                    | GND      | 1-2                    | VDD      | 1111 001 R/W     |
-| 1-2                    | VDD      | 2-3                    | GND      | 1111 010 R/W     |
-| 1-2*                   | VDD      | 1-2*                   | VDD      | 1111 011 R/W     |
+| SHUNT POSITION (JU4) | A1 PIN | SHUNT POSITION (JU3) | A0 PIN | DEVICE ADDRESS |
+| - | - | - | - | - |
+| 2-3 | GND | 2-3 | GND | 1111 000 R/W |
+| 2-3 | GND | 1-2 | VDD | 1111 001 R/W |
+| 1-2 | VDD | 2-3 | GND | 1111 010 R/W |
+| 1-2* | VDD | 1-2* | VDD | 1111 011 R/W |
 
 <!-- image -->
 

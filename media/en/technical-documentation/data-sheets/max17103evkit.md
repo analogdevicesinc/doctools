@@ -7,13 +7,13 @@ The MAX17103 evaluation kit (EV kit) is a fully assembled and tested surface-mou
 
 The EV kit operates from a DC supply voltage of +2.3V to +5.5V. The step-up switching regulator is configured for  a  +8.5V  output  providing at least 250mA from a +2.7V input. The positive charge pump is configured to provide a +23V output providing at least 20mA. The negative charge pump with negative linear controller is configured to provide a -6V output providing at least 20mA. The op amp is configured for +4.25V and has a ±200mA (typ) output short-circuit current. The high-voltage, level-shifting scan driver buffers three logic inputs and shifts them to a desired level to drive TFT-LCD row logic.
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                                             |
-|----------------------------|-------|-----------------------------------------------------------------------------------------|
-| C1                         |     1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106K Murata GRM21BR61A106K    |
-| C2, C3, C4                 |     3 | 10µF ±10%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106K TDK C3216X5R1C106K   |
-| C5                         |     1 | 0.22µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H224K TDK C2012X7R1H224K  |
-| C6-C11, C15, C16, C17, C21 |    10 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K  |
-| C18, C22, C33              |     3 | 0.22µF ±10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E224K TDK C1608X5R1E224K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106K Murata GRM21BR61A106K |
+| C2, C3, C4 | 3 | 10µF ±10%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106K TDK C3216X5R1C106K |
+| C5 | 1 | 0.22µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H224K TDK C2012X7R1H224K |
+| C6-C11, C15, C16, C17, C21 | 10 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C18, C22, C33 | 3 | 0.22µF ±10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E224K TDK C1608X5R1E224K |
 
 - ♦ +2.3V to +5.5V Input Range
 - ♦
@@ -29,19 +29,19 @@ The EV kit operates from a DC supply voltage of +2.3V to +5.5V. The step-up swit
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17103EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                             |
-|--------------------|-------|-----------------------------------------------------------------------------------------|
-| C12, C13, C14      |     3 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X5R1C105K    |
-| C19                |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K TDK C1608X7R1H102K  |
-| C20                |     1 | 0.33µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A334K TDK C1608X5R1A334K  |
-| C26, C27, C28, C34 |     0 | Not installed, ceramic capacitors (0603)                                                |
-| C29, C30, C31      |     3 | 3300pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H332K TDK C1608X8R1H332K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12, C13, C14 | 3 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X5R1C105K |
+| C19 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K TDK C1608X7R1H102K |
+| C20 | 1 | 0.33µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A334K TDK C1608X5R1A334K |
+| C26, C27, C28, C34 | 0 | Not installed, ceramic capacitors (0603) |
+| C29, C30, C31 | 3 | 3300pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H332K TDK C1608X8R1H332K |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maxim-ic.com.
 
@@ -53,51 +53,51 @@ Features
 
 *EP = Exposed pad.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                                                |
-|------------------------|-------|------------------------------------------------------------------------------------------------------------|
-| C32                    |     1 | 1µF ±10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR71E105K TDK C2012X5R1E105K                        |
-| D1                     |     1 | 1A, 30V Schottky diode (S-Flat) Central Semi CMMSH1-40 LEAD FREE Nihon EP10QY03 Toshiba CRS02(TE85L,Q,M)   |
-| D2, D3, D4             |     3 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000+ (Top Mark: C5C) |
-| JU1                    |     1 | 3-pin header                                                                                               |
-| LX, POS, QS, REF, VDET |     5 | PCB mini test points                                                                                       |
-| L1                     |     1 | 10µH, 1.85A, 74.4m Ω inductor (6mm x 6mm x 3mm) Sumida CDRH5D28RHPNP-100M                                  |
-| Q1                     |     1 | npn surface-mount transistor (SOT23) Diodes, Inc. MMBT3904 Fairchild MMBT3904                              |
-| R1                     |     1 | 102k Ω ±1% resistor (0603)                                                                                 |
-| R2                     |     1 | 17.4k Ω ±1% resistor (0603)                                                                                |
-| R3, R4, R5             |     3 | 56.2k Ω ±1% resistors (0603)                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C32 | 1 | 1µF ±10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR71E105K TDK C2012X5R1E105K |
+| D1 | 1 | 1A, 30V Schottky diode (S-Flat) Central Semi CMMSH1-40 LEAD FREE Nihon EP10QY03 Toshiba CRS02(TE85L,Q,M) |
+| D2, D3, D4 | 3 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top Mark: D4) Central Semi CMPD7000+ (Top Mark: C5C) |
+| JU1 | 1 | 3-pin header |
+| LX, POS, QS, REF, VDET | 5 | PCB mini test points |
+| L1 | 1 | 10µH, 1.85A, 74.4m Ω inductor (6mm x 6mm x 3mm) Sumida CDRH5D28RHPNP-100M |
+| Q1 | 1 | npn surface-mount transistor (SOT23) Diodes, Inc. MMBT3904 Fairchild MMBT3904 |
+| R1 | 1 | 102k Ω ±1% resistor (0603) |
+| R2 | 1 | 17.4k Ω ±1% resistor (0603) |
+| R3, R4, R5 | 3 | 56.2k Ω ±1% resistors (0603) |
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                      |
-|-------------------|-------|------------------------------------------------------------------|
-| R6                |     1 | 1.2k Ω ±5% resistor (0603)                                       |
-| R7, R27, R28, R29 |     0 | Not installed, resistors-shorted by PC trace (0603)              |
-| R8                |     1 | 62k Ω ±5% resistor (0603)                                        |
-| R9                |     1 | 51.1k Ω ±1% resistor (0603)                                      |
-| R10, R26          |     2 | 49.9k Ω ±1% resistors (0603)                                     |
-| R11               |     1 | 82.5k Ω ±1% resistor (0603)                                      |
-| R12               |     1 | 110k Ω ±1% resistor (0603)                                       |
-| R13               |     1 | 2.2k Ω ±5% resistor (0603)                                       |
-| R14               |     1 | 6.81k Ω ±1% resistor (0603)                                      |
-| R15               |     1 | 243k Ω ±1% resistor (0603)                                       |
-| R16-R21, R31-R36  |    12 | 200 Ω ±1% resistors (1206)                                       |
-| R22-R25           |     4 | 100k Ω ±5% resistors (0603)                                      |
-| R30               |     0 | Not installed, resistor (0805)                                   |
-| SW1               |     1 | 4-position low-profile surface-mount DIP switch                  |
-| U1                |     1 | Internal-switch boost regulator (32 TQFN-EP*) Maxim MAX17103ETJ+ |
-| -                 |     1 | Shunt                                                            |
-| -                 |     1 | PCB: MAX17103 Evaluation Kit+                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6 | 1 | 1.2k Ω ±5% resistor (0603) |
+| R7, R27, R28, R29 | 0 | Not installed, resistors-shorted by PC trace (0603) |
+| R8 | 1 | 62k Ω ±5% resistor (0603) |
+| R9 | 1 | 51.1k Ω ±1% resistor (0603) |
+| R10, R26 | 2 | 49.9k Ω ±1% resistors (0603) |
+| R11 | 1 | 82.5k Ω ±1% resistor (0603) |
+| R12 | 1 | 110k Ω ±1% resistor (0603) |
+| R13 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R14 | 1 | 6.81k Ω ±1% resistor (0603) |
+| R15 | 1 | 243k Ω ±1% resistor (0603) |
+| R16-R21, R31-R36 | 12 | 200 Ω ±1% resistors (1206) |
+| R22-R25 | 4 | 100k Ω ±5% resistors (0603) |
+| R30 | 0 | Not installed, resistor (0805) |
+| SW1 | 1 | 4-position low-profile surface-mount DIP switch |
+| U1 | 1 | Internal-switch boost regulator (32 TQFN-EP*) Maxim MAX17103ETJ+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX17103 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.                 | 631-435-1110 | www.centralsemi.com         |
-| Diodes, Inc.                                | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                     | 888-522-5372 | www.fairchildsemi.com       |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Nihon Inter Electronics Corp.               | 847-843-7500 | www.niec.co.jp              |
-| Sumida Corp.                                | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Nihon Inter Electronics Corp. | 847-843-7500 | www.niec.co.jp |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX17103 when contacting these component suppliers.
 
@@ -153,10 +153,10 @@ The MAX17103 EV kit's step-up switching-regulator output (VMAIN) is set to +8.5V
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | ENA PIN                          | EV KIT OUTPUTS                  |
-|------------------|----------------------------------|---------------------------------|
-| 1-2*             | ENA connected to LDOO through R8 | Outputs enabled (VMAIN = +8.5V) |
-| 2-3              | ENA connected to GND through R8  | Outputs disabled (VMAIN ~ VIN)  |
+| SHUNT POSITION | ENA PIN | EV KIT OUTPUTS |
+| - | - | - |
+| 1-2* | ENA connected to LDOO through R8 | Outputs enabled (VMAIN = +8.5V) |
+| 2-3 | ENA connected to GND through R8 | Outputs disabled (VMAIN ~ VIN) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

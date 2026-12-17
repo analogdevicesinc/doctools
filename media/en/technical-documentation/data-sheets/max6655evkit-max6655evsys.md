@@ -19,10 +19,10 @@ To evaluate the MAX6656, order a free sample of the MAX6656MEE.
 
 ## Component List
 
-| PART         |   QTY | DESCRIPTION           |
-|--------------|-------|-----------------------|
-| MAX6655EVKIT |     1 | MAX6655 EV kit        |
-| MAXSMBUS     |     1 | SMBus interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6655EVKIT | 1 | MAX6655 EV kit |
+| MAXSMBUS | 1 | SMBus interface board |
 
 SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microsoft Corp. I 2 C is a trademark of Philips Corp.
 
@@ -39,10 +39,10 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## Ordering Information
 
-| PART         | SMBus INTERFACE TYPE   | IC PACKAGE   |
-|--------------|------------------------|--------------|
-| MAX6655EVKIT | Not included           | 16 QSOP      |
-| MAX6655EVSYS | MAXSMBUS               | 16 QSOP      |
+| PART | SMBus INTERFACE TYPE | IC PACKAGE |
+| - | - | - |
+| MAX6655EVKIT | Not included | 16 QSOP |
+| MAX6655EVSYS | MAXSMBUS | 16 QSOP |
 
 The MAX6655 EV kit software is provided with the MAX6655 EVKIT. However, the MAXSMBUS board is required to interface the EV kit to the computer when using the software.
 
@@ -65,28 +65,28 @@ Before you begin, the following equipment is needed:
 
 ## MAX6655EVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF, 16V X7R ceramic capacitor Taiyo Yuden EMK107BJ104KA Murata GRM39X7R104K016 TDK C1608X7R1C104K                           |
-| C2, C3        |     2 | 2200pF, 50V X7R ceramic capacitors                                                                                             |
-| J1            |     1 | 2 x 10 right-angle female receptacle                                                                                           |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                                                                  |
-| Q1, Q2        |     2 | PNP bipolar transistors Fairchild MMBT3906 Diodes, Inc. MMBT3906 General Semiconductor MMBT3906 Central Semiconductor CMPT3906 |
-| R1            |     1 | 10k Ω ± 5% resistor                                                                                                            |
-| S1            |     1 | Slide switch                                                                                                                   |
-| U1            |     1 | MAX6655MEE                                                                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF, 16V X7R ceramic capacitor Taiyo Yuden EMK107BJ104KA Murata GRM39X7R104K016 TDK C1608X7R1C104K |
+| C2, C3 | 2 | 2200pF, 50V X7R ceramic capacitors |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| Q1, Q2 | 2 | PNP bipolar transistors Fairchild MMBT3906 Diodes, Inc. MMBT3906 General Semiconductor MMBT3906 Central Semiconductor CMPT3906 |
+| R1 | 1 | 10k Ω ± 5% resistor |
+| S1 | 1 | Slide switch |
+| U1 | 1 | MAX6655MEE |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Central Semiconductor | 631-435-1110 | 631-435-1824 |
-| Diodes, Inc.          | 805-446-4800 | 805-446-4850 |
-| Fairchild             | 888-522-5372 | 972-910-8036 |
+| Diodes, Inc. | 805-446-4800 | 805-446-4850 |
+| Fairchild | 888-522-5372 | 972-910-8036 |
 | General Semiconductor | 760-804-9258 | 760-804-9259 |
-| Murata                | 770-436-1300 | 770-436-3030 |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 |
-| TDK                   | 847-803-6100 | 847-390-4405 |
+| Murata | 770-436-1300 | 770-436-3030 |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 |
+| TDK | 847-803-6100 | 847-390-4405 |
 
 Note: Please indicate you are using the MAX6655 when contacting these manufacturers.
 
@@ -166,25 +166,25 @@ The MAX6656 is designed to operate with a +3.3V supply and with VIN2 at +5V nomi
 
 Table 1. JU1 and JU2 Shunt Settings for SMBus Address
 
-| SHUNT LOCATION   | SHUNT LOCATION   | MAX6655 ADDRESS   |
-|------------------|------------------|-------------------|
-| JU1 (ADD0)       | JU2 (ADD1)       |                   |
-| 2-3              | 2-3              | 0011 000          |
-| 2-3              | Open             | 0011 001          |
-| 2-3              | 1-2              | 0011 010          |
-| Open             | 2-3              | 0101 001          |
-| Open             | Open             | 0101 010          |
-| Open             | 1-2              | 1010 011          |
-| 1-2              | 2-3              | 1001 100          |
-| 1-2              | Open             | 1001 101          |
-| 1-2              | 1-2              | 1001 110          |
+| SHUNT LOCATION | SHUNT LOCATION | MAX6655 ADDRESS |
+| - | - | - |
+| JU1 (ADD0) | JU2 (ADD1) |  |
+| 2-3 | 2-3 | 0011 000 |
+| 2-3 | Open | 0011 001 |
+| 2-3 | 1-2 | 0011 010 |
+| Open | 2-3 | 0101 001 |
+| Open | Open | 0101 010 |
+| Open | 1-2 | 1010 011 |
+| 1-2 | 2-3 | 1001 100 |
+| 1-2 | Open | 1001 101 |
+| 1-2 | 1-2 | 1001 110 |
 
 ## Table 2. JU3 Shunt Settings for STBY
 
-| SHUNT LOCATION   | STBY PIN          | FUNCTION        |
-|------------------|-------------------|-----------------|
-| 1-2              | Connected to V CC | In operate mode |
-| 2-3              | Connected to GND  | In standby mode |
+| SHUNT LOCATION | STBY PIN | FUNCTION |
+| - | - | - |
+| 1-2 | Connected to V CC | In operate mode |
+| 2-3 | Connected to GND | In standby mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

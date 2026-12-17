@@ -71,36 +71,36 @@ J4 allows an external synchronization pulse to be applied to the device's SYNC p
 
 ## MAX20499C EV Kit Jumpers, Test Points, and Connectors
 
-| JUMPER   | SIGNAL        | DEFAULT POSITION   | FUNCTION                                                         |
-|----------|---------------|--------------------|------------------------------------------------------------------|
-| J1       | NA            | NA                 | Connector for optional I 2 C communication module                |
-| J2       | EN            | NA                 | Test point for device enable (EN) signal                         |
-| J3       | SYNC          | NA                 | Test point for external synchronization (SYNC) signal            |
-| J4       | SYNC          | NA                 | Connection point for applying an external synchronization signal |
-| J5       | EN            | OFF                | Jumper for device enable (EN) signal                             |
-| J6       | SDA           | NA                 | Test point for I 2 C SDAsignal                                   |
-| J7       | SCL           | NA                 | Test point for I 2 C SCL signal                                  |
-| J8       | RESETB        | NA                 | Test point for RESET (RESETB)                                    |
-| J9       | VOUT          | NA                 | Test point for output voltage                                    |
-| J10      | RS+           | NA                 | Test point for output sense point                                |
-| J12      | VOUT          | NA                 | Test point for output voltage                                    |
-| J13      | GND           | NA                 | Ground                                                           |
-| J18      | VDD           | NA                 | VDD to PV connector (Not required for MINIQUSB)                  |
-| J22      | GND           | NA                 | Ground                                                           |
-| GND      | GND           | NA                 | Ground                                                           |
-| J26      | LX            | NA                 | Test point for LX signal with R-C filter                         |
-| J27      | Bode+         | NA                 | Test point for bode plot measurement                             |
-| J28      | Bode-         | NA                 | Test point for bode plot measurement                             |
-| J29      | GND           | NA                 | Ground                                                           |
-| J30      | Plugin socket | NA                 | Socket for optional load transient board (MAXLDBD)               |
-| J31      | GND           | NA                 | Ground                                                           |
-| J32      | PV            | NA                 | Test point for input voltage during efficiency measurement       |
+| JUMPER | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| J1 | NA | NA | Connector for optional I 2 C communication module |
+| J2 | EN | NA | Test point for device enable (EN) signal |
+| J3 | SYNC | NA | Test point for external synchronization (SYNC) signal |
+| J4 | SYNC | NA | Connection point for applying an external synchronization signal |
+| J5 | EN | OFF | Jumper for device enable (EN) signal |
+| J6 | SDA | NA | Test point for I 2 C SDAsignal |
+| J7 | SCL | NA | Test point for I 2 C SCL signal |
+| J8 | RESETB | NA | Test point for RESET (RESETB) |
+| J9 | VOUT | NA | Test point for output voltage |
+| J10 | RS+ | NA | Test point for output sense point |
+| J12 | VOUT | NA | Test point for output voltage |
+| J13 | GND | NA | Ground |
+| J18 | VDD | NA | VDD to PV connector (Not required for MINIQUSB) |
+| J22 | GND | NA | Ground |
+| GND | GND | NA | Ground |
+| J26 | LX | NA | Test point for LX signal with R-C filter |
+| J27 | Bode+ | NA | Test point for bode plot measurement |
+| J28 | Bode- | NA | Test point for bode plot measurement |
+| J29 | GND | NA | Ground |
+| J30 | Plugin socket | NA | Socket for optional load transient board (MAXLDBD) |
+| J31 | GND | NA | Ground |
+| J32 | PV | NA | Test point for input voltage during efficiency measurement |
 
 ## Ordering Information
 
-| PART            | CONTENTS   |
-|-----------------|------------|
-| MAX20499CEVKIT# | EV Kit     |
+| PART | CONTENTS |
+| - | - |
+| MAX20499CEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
@@ -108,31 +108,31 @@ J4 allows an external synchronization pulse to be applied to the device's SYNC p
 
 ## MAX20499C EV Kit Bill of Materials
 
-| REFERENCE                         | VALUE     | DESCRIPTION                                                                                | MANUFACTURER            | MFG PART #           |
-|-----------------------------------|-----------|--------------------------------------------------------------------------------------------|-------------------------|----------------------|
-| C1, C3, C15, C16                  | 10UF      | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7S; | TDK                     | CGA4J3X7S1A106M125AB |
-| C2, C4                            | 1UF       | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R   | TDK                     | CGA3E1X7R1E105K      |
-| C5                                | 2.2UF     | CAPACITOR, 0603,CERAMIC, 2.2UF, 10V, X7S                                                   | TDK                     | CGA3E3X7S1A225K080AE |
-| C6                                | 0.1UF     | CAPACITOR, 0603, CERAMIC, 0.1UF, 25V, X7R                                                  | TDK                     | C1608X7R1E104K080AA  |
-| C7 - C14                          | 47UF      | CAP; SMT (1206); 47UF; 20%; 4V; CERAMIC CHIP                                               | TDK                     | CGA5L1X7T0G476M      |
-| C17                               | 470UF     | CAPACITOR, 7343, TANTALUM POLYMER, 470UF, 6.3V                                             | KEMET                   | T530X477M006ATE004   |
-| C18 - C21                         | 47UF      | 47µF ±20% 10V Ceramic Capacitor X7S 1210                                                   | TDK                     | CGA6P1X7S1A476M      |
-| GND                               | -         | TEST POINT; PIN DIA=0.094IN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH                      | KEYSTONE                | 5020                 |
-| J1                                | -         | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS                     | SULLINS ELECTRONIC CORP | PPTC102LJBN-RC       |
-| J2, J3, J6-J8, J10, J18, J22, J26 | -         | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS                     | SAMTEC                  | TSW-101-07-L-D       |
-| J4, J5                            | -         | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC                | SAMTEC                  | TSW-103-23-G-S       |
-| J9                                | -         | MICROMATE FEMALE SURFACE MOUNT MMCX CONNECTOR                                              | AMPHENOL                | 908-22101            |
-| J12, J13, J27-J29, J31, J32       | -         | TEST POINT; SMT; SILVER; PHOSPHOR BRONZE WITH SILVER PLATE CONTACT                         | KEYSTONE                | 5016                 |
-| J30                               | -         | CONNECTOR; FEMALE; SMT; MINI SLAMMER SOCKET; STRAIGHT; 20PINS                              | SAMTEC                  | HSEC8-110-01-S-DV-A  |
-| L1                                | 70nH      | EVKIT PART - INDUCTOR; SMT; FERRITE; 70NH; 20%; 34A                                        | TDK                     | HPL505028F070MRD3P   |
-| R1, R2, R8                        | 1K        | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                          | PANASONIC               | ERJ-3EKF1001         |
-| R3                                | 2.2       | RESISTOR, 0603, 2.2 OHM, 1%, 100PPM, 0.10W, THICK FILM                                     | PANASONIC               | ERJ-3RQF2R2          |
-| R4, R5                            | 10K       | RESISTOR; 0603; 10K; 1%, 100PPM, 0.10W, THICK FILM                                         | PANASONIC               | ERJ-3EKF1002         |
-| R6                                | 10        | RESISTOR; 0402; 10 OHM, 1%; 100PPM; 0.063W, THICK FILM                                     | VISHAY DALE             | CRCW040210R0FK       |
-| R7                                | 0         | RESISTOR; 0402; 0 OHM; 0%, 0.10W, THICK FILM                                               | PANASONIC               | ERJ-2GE0R00          |
-| TP1, TP2                          | -         | RECEPTACLE; JACK; BANANA; NICKEL PLATED BRASS                                              | KEYSTONE                | 575-8                |
-| TP3, TP4                          | -         | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                   | EMERSON NETWORK POWER   | 108-0740-001         |
-| U1                                | MAX20499C | IC; AUTOMOTIVE SINGLE 16A STEP-DOWN CONVERTER FAMILY                                       | MAXIM INTEGRATED        | MAX20499CAFOA/VY+    |
+| REFERENCE | VALUE | DESCRIPTION | MANUFACTURER | MFG PART # |
+| - | - | - | - | - |
+| C1, C3, C15, C16 | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X7S; | TDK | CGA4J3X7S1A106M125AB |
+| C2, C4 | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK | CGA3E1X7R1E105K |
+| C5 | 2.2UF | CAPACITOR, 0603,CERAMIC, 2.2UF, 10V, X7S | TDK | CGA3E3X7S1A225K080AE |
+| C6 | 0.1UF | CAPACITOR, 0603, CERAMIC, 0.1UF, 25V, X7R | TDK | C1608X7R1E104K080AA |
+| C7 - C14 | 47UF | CAP; SMT (1206); 47UF; 20%; 4V; CERAMIC CHIP | TDK | CGA5L1X7T0G476M |
+| C17 | 470UF | CAPACITOR, 7343, TANTALUM POLYMER, 470UF, 6.3V | KEMET | T530X477M006ATE004 |
+| C18 - C21 | 47UF | 47µF ±20% 10V Ceramic Capacitor X7S 1210 | TDK | CGA6P1X7S1A476M |
+| GND | - | TEST POINT; PIN DIA=0.094IN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH | KEYSTONE | 5020 |
+| J1 | - | CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS | SULLINS ELECTRONIC CORP | PPTC102LJBN-RC |
+| J2, J3, J6-J8, J10, J18, J22, J26 | - | CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; DOUBLE ROW; STRAIGHT; 2PINS | SAMTEC | TSW-101-07-L-D |
+| J4, J5 | - | CONNECTOR; THROUGH HOLE; SINGLE ROW; STRAIGHT; 3PINS; -55 DEGC TO +125 DEGC | SAMTEC | TSW-103-23-G-S |
+| J9 | - | MICROMATE FEMALE SURFACE MOUNT MMCX CONNECTOR | AMPHENOL | 908-22101 |
+| J12, J13, J27-J29, J31, J32 | - | TEST POINT; SMT; SILVER; PHOSPHOR BRONZE WITH SILVER PLATE CONTACT | KEYSTONE | 5016 |
+| J30 | - | CONNECTOR; FEMALE; SMT; MINI SLAMMER SOCKET; STRAIGHT; 20PINS | SAMTEC | HSEC8-110-01-S-DV-A |
+| L1 | 70nH | EVKIT PART - INDUCTOR; SMT; FERRITE; 70NH; 20%; 34A | TDK | HPL505028F070MRD3P |
+| R1, R2, R8 | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM | PANASONIC | ERJ-3EKF1001 |
+| R3 | 2.2 | RESISTOR, 0603, 2.2 OHM, 1%, 100PPM, 0.10W, THICK FILM | PANASONIC | ERJ-3RQF2R2 |
+| R4, R5 | 10K | RESISTOR; 0603; 10K; 1%, 100PPM, 0.10W, THICK FILM | PANASONIC | ERJ-3EKF1002 |
+| R6 | 10 | RESISTOR; 0402; 10 OHM, 1%; 100PPM; 0.063W, THICK FILM | VISHAY DALE | CRCW040210R0FK |
+| R7 | 0 | RESISTOR; 0402; 0 OHM; 0%, 0.10W, THICK FILM | PANASONIC | ERJ-2GE0R00 |
+| TP1, TP2 | - | RECEPTACLE; JACK; BANANA; NICKEL PLATED BRASS | KEYSTONE | 575-8 |
+| TP3, TP4 | - | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN | EMERSON NETWORK POWER | 108-0740-001 |
+| U1 | MAX20499C | IC; AUTOMOTIVE SINGLE 16A STEP-DOWN CONVERTER FAMILY | MAXIM INTEGRATED | MAX20499CAFOA/VY+ |
 
 Evaluates: MAX2049C/
 
@@ -230,11 +230,11 @@ Figure 11. MAX20499C EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                          | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------|-----------------|
-|                 0 | 8/20            | Initial release                                      | -               |
-|                 1 | 6/21            | Ordering Information-removed part MAX20499CEVKITSYS# | 2               |
-|                 2 | 9/21            | Added MAX20499D                                      | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/20 | Initial release | - |
+| 1 | 6/21 | Ordering Information-removed part MAX20499CEVKITSYS# | 2 |
+| 2 | 9/21 | Added MAX20499D | All |
 
 <!-- image -->
 

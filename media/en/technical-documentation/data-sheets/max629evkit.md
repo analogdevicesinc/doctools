@@ -7,57 +7,57 @@ The MAX629 EV kit provides low quiescent current and high efficiency for maximum
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                   |
-|------------------|-------|-------------------------------------------------------------------------------|
-| C1, C2, C10, C11 |     4 | 10µF, 35V tantalum capacitors AVX TPSD106M035R0300 or Sprague 593D106X0035D2W |
-| C3, C4, C8, C9   |     4 | 0.1µF ceramic capacitors                                                      |
-| C5, C6           |     2 | 150pF ceramic capacitors                                                      |
-| C7               |     1 | 2.2µF ceramic capacitor Marcon/United Chemi-Con THCR30E1225Z                  |
-| D1, D2, D3       |     3 | 40V, 0.5A Schottky diodes Motorola MBR0540LT3                                 |
-| JU1-JU4          |     4 | 3-pin headers                                                                 |
-| L1, L2           |     2 | 47µH inductors Sumida CD54-470                                                |
-| R1, R3           |     2 | 576k Ω , 1% resistors                                                         |
-| R2               |     1 | 31.6k Ω , 1% resistor                                                         |
-| R4               |     1 | 35.7k Ω , 1% resistor                                                         |
-| R5               |     1 | 2 Ω , 5% resistor                                                             |
-| U1, U2           |     2 | MAX629ESA (SO-8)                                                              |
-| None             |     4 | Shunts                                                                        |
-| None             |     1 | MAX629 PC board                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C10, C11 | 4 | 10µF, 35V tantalum capacitors AVX TPSD106M035R0300 or Sprague 593D106X0035D2W |
+| C3, C4, C8, C9 | 4 | 0.1µF ceramic capacitors |
+| C5, C6 | 2 | 150pF ceramic capacitors |
+| C7 | 1 | 2.2µF ceramic capacitor Marcon/United Chemi-Con THCR30E1225Z |
+| D1, D2, D3 | 3 | 40V, 0.5A Schottky diodes Motorola MBR0540LT3 |
+| JU1-JU4 | 4 | 3-pin headers |
+| L1, L2 | 2 | 47µH inductors Sumida CD54-470 |
+| R1, R3 | 2 | 576k Ω , 1% resistors |
+| R2 | 1 | 31.6k Ω , 1% resistor |
+| R4 | 1 | 35.7k Ω , 1% resistor |
+| R5 | 1 | 2 Ω , 5% resistor |
+| U1, U2 | 2 | MAX629ESA (SO-8) |
+| None | 4 | Shunts |
+| None | 1 | MAX629 PC board |
 
 <!-- image -->
 
-| ____________________________Features                                          |            |
-|-------------------------------------------------------------------------------|------------|
+| ____________________________Features |  |
+| - | - |
 | ' Output Voltage: +24V Positive -20V Negative +0.8V to +15V (Negative Output) | Evaluates: |
-| ' Battery Input Voltage:                                                      |            |
-| +0.8V to VOUT (Positive Output)                                               |            |
-| ' +2.7V to +5.5V VCC Supply Range                                             |            |
-| ' Up to 20mA Output Current                                                   |            |
-| ' Internal 28V N-Channel Switch                                               |            |
-| ' 1µA (Max) IC Shutdown Current                                               |            |
-| ' Up to 300kHz Switching Frequency                                            |            |
-| ' Surface-Mount Components                                                    |            |
-| ' Fully Assembled and Tested                                                  | MAX629     |
+| ' Battery Input Voltage: |  |
+| +0.8V to VOUT (Positive Output) |  |
+| ' +2.7V to +5.5V VCC Supply Range |  |
+| ' Up to 20mA Output Current |  |
+| ' Internal 28V N-Channel Switch |  |
+| ' 1µA (Max) IC Shutdown Current |  |
+| ' Up to 300kHz Switching Frequency |  |
+| ' Surface-Mount Components |  |
+| ' Fully Assembled and Tested | MAX629 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART        | TEMP. RANGE   | BOARD TYPE    |
-|-------------|---------------|---------------|
-| MAX629EVKIT | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX629EVKIT | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER*               | PHONE          | FAX            |
-|-------------------------|----------------|----------------|
-| AVX                     | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft               | (847) 639-6400 | (847) 639-1469 |
-| Coiltronics             | (561) 241-7876 | (561) 241-9339 |
-| Dale-Vishay             | (402) 564-3131 | (402) 563-6418 |
+| SUPPLIER* | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Coiltronics | (561) 241-7876 | (561) 241-9339 |
+| Dale-Vishay | (402) 564-3131 | (402) 563-6418 |
 | Marcon/United Chemi-Con | (847) 696-2000 | (847) 696-9278 |
-| Motorola                | (602) 303-5454 | (602) 994-6430 |
-| Sprague                 | (603) 224-1961 | (603) 224-1430 |
-| Sumida                  | (847) 956-0666 | (847) 956-0702 |
-| Vishay/Vitramon         | (203) 268-6261 | (203) 452-5670 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (847) 956-0666 | (847) 956-0702 |
+| Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 
 ## MAX629 Evaluation Kit
 
@@ -95,24 +95,24 @@ The two-pin header JU2 selects the current limit for the positive output, and JU
 
 ## Table 1.  Jumper JU1 Functions (Positive Output)
 
-| SHUNT LOCATION   | SHDN PIN         | MAX629 OUTPUT                           |
-|------------------|------------------|-----------------------------------------|
-| 1 and 2          | Connected to GND | Shutdown mode, V OUT = V BATT - V DIODE |
-| 2 and 3          | Connected to VCC | MAX629 enabled, V OUT = +24V            |
+| SHUNT LOCATION | SHDN PIN | MAX629 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to GND | Shutdown mode, V OUT = V BATT - V DIODE |
+| 2 and 3 | Connected to VCC | MAX629 enabled, V OUT = +24V |
 
 Table 2.  Jumper JU3 Functions (Negative Output)
 
-| SHUNT LOCATION   | SHDN PIN         | MAX629 OUTPUT                |
-|------------------|------------------|------------------------------|
-| 1 and 2          | Connected to GND | Shutdown mode, V OUT = 0V    |
-| 2 and 3          | Connected to VCC | MAX629 enabled, V OUT = -20V |
+| SHUNT LOCATION | SHDN PIN | MAX629 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to GND | Shutdown mode, V OUT = 0V |
+| 2 and 3 | Connected to VCC | MAX629 enabled, V OUT = -20V |
 
 Table 3.  Jumper JU2 and JU4 Functions
 
-| SHUNT LOCATION   | ISET PIN         |   CURRENT LIMIT (mA) |
-|------------------|------------------|----------------------|
-| 1 and 2          | Connected to GND |                  250 |
-| 2 and 3          | Connected to VCC |                  500 |
+| SHUNT LOCATION | ISET PIN | CURRENT LIMIT (mA) |
+| - | - | - |
+| 1 and 2 | Connected to GND | 250 |
+| 2 and 3 | Connected to VCC | 500 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

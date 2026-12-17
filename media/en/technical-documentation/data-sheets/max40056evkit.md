@@ -82,10 +82,10 @@ The device has a proprietary input stage designed to reject high gradient PWM co
 
 ## Table 1. Jumper Functions (J1 - J2)
 
-| JUMPER LABEL   | DEFAULT POSITION   | FUNCTION                                                                               |
-|----------------|--------------------|----------------------------------------------------------------------------------------|
-| J1             | Not Installed      | OVC threshold input provided by REF output. Install R5 and R6 to create OVC threshold. |
-| J2             | Installed          | OVC threshold input provided by external source                                        |
+| JUMPER LABEL | DEFAULT POSITION | FUNCTION |
+| - | - | - |
+| J1 | Not Installed | OVC threshold input provided by REF output. Install R5 and R6 to create OVC threshold. |
+| J2 | Installed | OVC threshold input provided by external source |
 
 ## Evaluates: MAX40056F MAX40056T MAX40056U
 
@@ -123,34 +123,34 @@ While choosing the value of R5 and R6, make sure the total  resistance  is  larg
 
 ## MAX40056 EV Kit Bill of Materials
 
-| ITEM   | REF_DES                                                               | DNI/DNP   |   QTY | MFG PART #                                              | MANUFACTURER                         | VALUE                                             | DESCRIPTION                                                                                                      | COMMENTS   |
-|--------|-----------------------------------------------------------------------|-----------|-------|---------------------------------------------------------|--------------------------------------|---------------------------------------------------|------------------------------------------------------------------------------------------------------------------|------------|
-| 1      | C1                                                                    | -         |     1 | C0805C103F1GAC                                          | KEMET                                | 0.01UF                                            | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.01UF; 100V; TOL=1%; TG=-55 DEGC TO +125 DEGC; TC=C0G                      |            |
-| 2      | C2, C6                                                                | -         |     2 | GRM31CR72A105KA01L; C3216X7R2A105K160                   | MURATA;TDK                           | 1UF                                               | CAPACITOR; SMT; 1206; CERAMIC; 1uF; 100V; 10%; X7R; - 55degC to + 125degC                                        |            |
-| 3      | C3                                                                    | -         |     1 | CKG57NX7R2A106M500JH                                    | TDK                                  | 10UF                                              | CAPACITOR; SMT (2220); CERAMIC CHIP; 10UF; 100V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R       |            |
-| 4      | C4                                                                    | -         |     1 | C1608C0G1H100D080AA                                     | TDK                                  | 10PF                                              | CAPACITOR; SMT (0603); CERAMIC CHIP; 10PF; 50V; TOL=0.5PF; TG=-55 DEGC TO +125 DEGC; TC=C0G                      |            |
-| 5      | CL                                                                    | -         |     1 | C0603C200J5GAC; GRM1885C1H200JA01                       | KEMET;MURATA                         | 20PF                                              | CAPACITOR; SMT (0603); CERAMIC CHIP; 20PF; 50V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G                 |            |
-| 6      | CLR                                                                   | -         |     1 | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK;TDK;MURATA                       | 0.01UF                                            | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG=-55 DEGC to +125 DEGC; TC=C0G                       |            |
-| 7      | COP, GND, GND1-GND3, INT/EXT_REF, OUT, OVC, RS+, RS-, VDD, VRS+, VRS- | -         |    13 | 9020 BUSS                                               | WEICO WIRE                           | MAXIMPAD                                          | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE- S; 20AWG                        |            |
-| 8      | D1                                                                    | -         |     1 | SMBJ60A                                                 | DIODES INCORPORATED                  | 60V                                               | DIODE; TVS; SMB (DO-214AA); VRM=60V; IF=6.2A                                                                     |            |
-| 9      | D2                                                                    | -         |     1 | CMSH5-60                                                | CENTRAL SEMICONDUCTOR                | CMSH5-60                                          | DIODE; SCH; SILICON SCHOTTKY RECTIFIER;SMC; PIV=60V; IF=5A                                                       |            |
-| 10     | J1, J2                                                                | -         |     2 | PCC02SAAN                                               | SULLINS                              | PCC02SAAN                                         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                         |            |
-| 11     | J3                                                                    | -         |     1 | 5-1814832-1                                             | TYCO                                 | 5-1814832-1                                       | CONNECTOR; FEMALE; THROUGH HOLE; CONN SOCKET SMA STR DIE CAST PCB; STRAIGHT; 5PINS                               |            |
-| 12     | R2                                                                    | -         |     1 | CRA2512-FZ-R050ELF                                      | BOURNS                               | 0.05 RES; SMT (2512); 0.05; 1%; +/-50PPM/DEGC; 3W | 0.05 RES; SMT (2512); 0.05; 1%; +/-50PPM/DEGC; 3W                                                                |            |
-| 13     | R3                                                                    | -         |     1 | PNM0603E5001BST5                                        | VISHAY DALE                          | 5K                                                | RESISTOR; 0603; 5K OHM; 0.1%; 25PPM; 0.15W; THIN FILM                                                            |            |
-| 14 R7, | RFILT1, RFILT2                                                        | -         |     3 | RC1608J000CS; CR0603-J/-000ELF;RC0603JR- 070RL          | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH |                                                   | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                           |            |
-| 15     | RS+1, RS-1                                                            | -         |     2 | 6095 KEYSTONE                                           | 6095 KEYSTONE                        | 6095                                              | CONNECTOR; FEMALE; PANELMOUNT; NON-INSULATED RECESSED HEAD BANANA JACK; STRAIGHT THROUGH; 1PIN                   |            |
-| 16     | U1                                                                    | -         |     1 | MAX40056FAUA+                                           | MAXIM                                | MAX40056FAUA+                                     | EVKIT PART - IC; MAX40056; BI-DIRECTIONAL CURRENT- SENSE AMPLIFIER; PACKAGE OUTLINE: 21-0036; PACKAGE CODE: U8+4 |            |
-| 17     | PCB                                                                   | -         |     1 | MAX40056                                                | MAXIM                                | PCB                                               | PCB:MAX40056                                                                                                     |            |
-| 18     | RL                                                                    | DNP       |     0 | 301-10K-RC                                              | XICON                                | 10K                                               | RESISTOR, 0603, 10K OHM, 5%, 200PPM, 1/16W, THICK FILM                                                           |            |
-| 19     | C5                                                                    | DNP       |     0 | N/A                                                     | N/A                                  | OPEN                                              | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                         |            |
-| 20     | R1, R4-R6                                                             | DNP       |     0 | N/A                                                     | N/A                                  | OPEN                                              | PACKAGE OUTLINE 0603 RESISTOR                                                                                    |            |
-| TOTAL  |                                                                       |           |    34 |                                                         |                                      |                                                   |                                                                                                                  |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | C0805C103F1GAC | KEMET | 0.01UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.01UF; 100V; TOL=1%; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 2 | C2, C6 | - | 2 | GRM31CR72A105KA01L; C3216X7R2A105K160 | MURATA;TDK | 1UF | CAPACITOR; SMT; 1206; CERAMIC; 1uF; 100V; 10%; X7R; - 55degC to + 125degC |  |
+| 3 | C3 | - | 1 | CKG57NX7R2A106M500JH | TDK | 10UF | CAPACITOR; SMT (2220); CERAMIC CHIP; 10UF; 100V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 4 | C4 | - | 1 | C1608C0G1H100D080AA | TDK | 10PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10PF; 50V; TOL=0.5PF; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 5 | CL | - | 1 | C0603C200J5GAC; GRM1885C1H200JA01 | KEMET;MURATA | 20PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 20PF; 50V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 6 | CLR | - | 1 | C1608C0G1H103J; CGA3E2C0G1H103J080AD; GRM1885C1H103JA01 | TDK;TDK;MURATA | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG=-55 DEGC to +125 DEGC; TC=C0G |  |
+| 7 | COP, GND, GND1-GND3, INT/EXT_REF, OUT, OVC, RS+, RS-, VDD, VRS+, VRS- | - | 13 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE- S; 20AWG |  |
+| 8 | D1 | - | 1 | SMBJ60A | DIODES INCORPORATED | 60V | DIODE; TVS; SMB (DO-214AA); VRM=60V; IF=6.2A |  |
+| 9 | D2 | - | 1 | CMSH5-60 | CENTRAL SEMICONDUCTOR | CMSH5-60 | DIODE; SCH; SILICON SCHOTTKY RECTIFIER;SMC; PIV=60V; IF=5A |  |
+| 10 | J1, J2 | - | 2 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 11 | J3 | - | 1 | 5-1814832-1 | TYCO | 5-1814832-1 | CONNECTOR; FEMALE; THROUGH HOLE; CONN SOCKET SMA STR DIE CAST PCB; STRAIGHT; 5PINS |  |
+| 12 | R2 | - | 1 | CRA2512-FZ-R050ELF | BOURNS | 0.05 RES; SMT (2512); 0.05; 1%; +/-50PPM/DEGC; 3W | 0.05 RES; SMT (2512); 0.05; 1%; +/-50PPM/DEGC; 3W |  |
+| 13 | R3 | - | 1 | PNM0603E5001BST5 | VISHAY DALE | 5K | RESISTOR; 0603; 5K OHM; 0.1%; 25PPM; 0.15W; THIN FILM |  |
+| 14 R7, | RFILT1, RFILT2 | - | 3 | RC1608J000CS; CR0603-J/-000ELF;RC0603JR- 070RL | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH |  | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |  |
+| 15 | RS+1, RS-1 | - | 2 | 6095 KEYSTONE | 6095 KEYSTONE | 6095 | CONNECTOR; FEMALE; PANELMOUNT; NON-INSULATED RECESSED HEAD BANANA JACK; STRAIGHT THROUGH; 1PIN |  |
+| 16 | U1 | - | 1 | MAX40056FAUA+ | MAXIM | MAX40056FAUA+ | EVKIT PART - IC; MAX40056; BI-DIRECTIONAL CURRENT- SENSE AMPLIFIER; PACKAGE OUTLINE: 21-0036; PACKAGE CODE: U8+4 |  |
+| 17 | PCB | - | 1 | MAX40056 | MAXIM | PCB | PCB:MAX40056 |  |
+| 18 | RL | DNP | 0 | 301-10K-RC | XICON | 10K | RESISTOR, 0603, 10K OHM, 5%, 200PPM, 1/16W, THICK FILM |  |
+| 19 | C5 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |  |
+| 20 | R1, R4-R6 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |  |
+| TOTAL |  |  | 34 |  |  |  |  |  |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40056EVKIT# | EV Kit |
 
 #Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
@@ -213,10 +213,10 @@ MAX40056U
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------|-----------------|
-|                 0 | 10/18           | Initial release                                                 | -               |
-|                 1 | 12/18           | Updated data sheet title, part number, and Ordering Information | 1-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/18 | Initial release | - |
+| 1 | 12/18 | Updated data sheet title, part number, and Ordering Information | 1-7 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://w.maximintegrated.com/en/storefront/storefront.html.
 

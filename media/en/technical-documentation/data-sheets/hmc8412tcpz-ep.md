@@ -51,20 +51,20 @@ Additional application and technical information can be found in the HMC8412 dat
 
 ## TABLE OF CONTENTS
 
-| Features................................................................ 1 Enhanced Product Features..................................1 Applications........................................................... 1   | Thermal Resistance........................................... 5 Electrostatic Discharge (ESD) Ratings...............5 Power Derating Curves......................................5 ESD Caution.......................................................5 Pin Configuration and Function Descriptions........ 6   |
-|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Functional Block Diagram......................................1                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                |
-| General Description...............................................1                                                                                                                                                 |                                                                                                                                                                                                                                                                                                                |
-| Specifications........................................................ 3                                                                                                                                            | Interface Schematics..........................................6                                                                                                                                                                                                                                                |
-| 0.4 GHz to 3 GHz Frequency Range................. 3                                                                                                                                                                 | Typical Performance Characteristics.....................7                                                                                                                                                                                                                                                      |
-| 3 GHz to 9 GHz Frequency Range.................... 3                                                                                                                                                                | Outline Dimensions............................................. 10                                                                                                                                                                                                                                             |
-| 9 GHz to 11 GHz Frequency Range...................4                                                                                                                                                                 | Ordering Guide.................................................10                                                                                                                                                                                                                                              |
-| Absolute Maximum Ratings...................................5                                                                                                                                                        |                                                                                                                                                                                                                                                                                                                |
-| REVISION HISTORY                                                                                                                                                                                                    |                                                                                                                                                                                                                                                                                                                |
-| 3/2024-Rev. 0 to Rev. A                                                                                                                                                                                             |                                                                                                                                                                                                                                                                                                                |
-| Change to Gain Variation over Temperature Parameter, Table 1.................................................................... 3                                                                                  | Change to Gain Variation over Temperature Parameter, Table 1.................................................................... 3                                                                                                                                                                             |
-| Change to Gain Variation over Temperature Parameter, Table 2.................................................................... 3                                                                                  | Change to Gain Variation over Temperature Parameter, Table 2.................................................................... 3                                                                                                                                                                             |
-| Change to Gain Variation over Temperature Parameter, Table 3.................................................................... 4                                                                                  | Change to Gain Variation over Temperature Parameter, Table 3.................................................................... 4                                                                                                                                                                             |
+| Features................................................................ 1 Enhanced Product Features..................................1 Applications........................................................... 1 | Thermal Resistance........................................... 5 Electrostatic Discharge (ESD) Ratings...............5 Power Derating Curves......................................5 ESD Caution.......................................................5 Pin Configuration and Function Descriptions........ 6 |
+| - | - |
+| Functional Block Diagram......................................1 |  |
+| General Description...............................................1 |  |
+| Specifications........................................................ 3 | Interface Schematics..........................................6 |
+| 0.4 GHz to 3 GHz Frequency Range................. 3 | Typical Performance Characteristics.....................7 |
+| 3 GHz to 9 GHz Frequency Range.................... 3 | Outline Dimensions............................................. 10 |
+| 9 GHz to 11 GHz Frequency Range...................4 | Ordering Guide.................................................10 |
+| Absolute Maximum Ratings...................................5 |  |
+| REVISION HISTORY |  |
+| 3/2024-Rev. 0 to Rev. A |  |
+| Change to Gain Variation over Temperature Parameter, Table 1.................................................................... 3 | Change to Gain Variation over Temperature Parameter, Table 1.................................................................... 3 |
+| Change to Gain Variation over Temperature Parameter, Table 2.................................................................... 3 | Change to Gain Variation over Temperature Parameter, Table 2.................................................................... 3 |
+| Change to Gain Variation over Temperature Parameter, Table 3.................................................................... 4 | Change to Gain Variation over Temperature Parameter, Table 3.................................................................... 4 |
 
 ## 10/2020-Revision 0: Initial Version
 
@@ -76,24 +76,24 @@ VDD  = 5 V, supply current (I DQ ) = 60 mA, R BIAS = 1.47 kΩ, and T A = 25°C,
 
 Table 1.
 
-| Parameter                          | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                                    |
-|------------------------------------|-------|-------|-------|--------|-------------------------------------------------------------|
-| FREQUENCY RANGE                    | 0.4   |       | 3     | GHz    |                                                             |
-| GAIN                               | 13    | 15.5  |       | dB     |                                                             |
-| Gain Variation over Temperature    |       | 0.010 |       | dB/°C  |                                                             |
-| NOISE FIGURE                       |       | 1.4   |       | dB     |                                                             |
-| RETURN LOSS                        |       |       |       |        |                                                             |
-| Input                              |       | 14    |       | dB     |                                                             |
-| Output                             |       | 13    |       | dB     |                                                             |
-| OUTPUT                             |       |       |       |        |                                                             |
-| Power for 1 dB Compression (OP1dB) | 15    | 18    |       | dBm    |                                                             |
-| P SAT                              |       | 20.5  |       | dBm    |                                                             |
-| OIP3                               |       | 32    |       | dBm    | Measurement taken at output power (P OUT ) per tone = 0 dBm |
-| Second-Order Intercept (OIP2)      |       | 40    |       | dBm    | Measurement taken at P OUT per tone = 0 dBm                 |
-| POWER ADDED EFFICIENCY (PAE)       |       | 28    |       | %      | Measured at P SAT                                           |
-| SUPPLY                             |       |       |       |        |                                                             |
-| I DQ                               |       | 60    |       | mA     |                                                             |
-| V DD                               | 2     | 5     | 6     | V      |                                                             |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 0.4 |  | 3 | GHz |  |
+| GAIN | 13 | 15.5 |  | dB |  |
+| Gain Variation over Temperature |  | 0.010 |  | dB/°C |  |
+| NOISE FIGURE |  | 1.4 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 14 |  | dB |  |
+| Output |  | 13 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| Power for 1 dB Compression (OP1dB) | 15 | 18 |  | dBm |  |
+| P SAT |  | 20.5 |  | dBm |  |
+| OIP3 |  | 32 |  | dBm | Measurement taken at output power (P OUT ) per tone = 0 dBm |
+| Second-Order Intercept (OIP2) |  | 40 |  | dBm | Measurement taken at P OUT per tone = 0 dBm |
+| POWER ADDED EFFICIENCY (PAE) |  | 28 |  | % | Measured at P SAT |
+| SUPPLY |  |  |  |  |  |
+| I DQ |  | 60 |  | mA |  |
+| V DD | 2 | 5 | 6 | V |  |
 
 ## 3 GHZ TO 9 GHZ FREQUENCY RANGE
 
@@ -101,24 +101,24 @@ VDD  = 5 V, I DQ = 60 mA, R BIAS = 1.47 kΩ, and T A = 25°C, unless otherwise 
 
 Table 2.
 
-| Parameter                       | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                    |
-|---------------------------------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                 | 3     |       | 9     | GHz    |                                             |
-| GAIN                            | 13    | 15    |       | dB     |                                             |
-| Gain Variation over Temperature |       | 0.012 |       | dB/°C  |                                             |
-| NOISE FIGURE                    |       | 1.5   |       | dB     |                                             |
-| RETURN LOSS                     |       |       |       |        |                                             |
-| Input                           |       | 15    |       | dB     |                                             |
-| Output                          |       | 16    |       | dB     |                                             |
-| OUTPUT                          |       |       |       |        |                                             |
-| OP1dB                           | 15.5  | 18    |       | dBm    |                                             |
-| P SAT                           |       | 20.5  |       | dBm    |                                             |
-| OIP3                            |       | 33    |       | dBm    | Measurement taken at P OUT per tone = 0 dBm |
-| OIP2                            |       | 41.5  |       | dBm    | Measurement taken at P OUT per tone = 0 dBm |
-| PAE                             |       | 29    |       | %      | Measured at P SAT                           |
-| SUPPLY                          |       |       |       |        |                                             |
-| I DQ                            |       | 60    |       | mA     |                                             |
-| V DD                            | 2     | 5     | 6     | V      |                                             |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 3 |  | 9 | GHz |  |
+| GAIN | 13 | 15 |  | dB |  |
+| Gain Variation over Temperature |  | 0.012 |  | dB/°C |  |
+| NOISE FIGURE |  | 1.5 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 15 |  | dB |  |
+| Output |  | 16 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 15.5 | 18 |  | dBm |  |
+| P SAT |  | 20.5 |  | dBm |  |
+| OIP3 |  | 33 |  | dBm | Measurement taken at P OUT per tone = 0 dBm |
+| OIP2 |  | 41.5 |  | dBm | Measurement taken at P OUT per tone = 0 dBm |
+| PAE |  | 29 |  | % | Measured at P SAT |
+| SUPPLY |  |  |  |  |  |
+| I DQ |  | 60 |  | mA |  |
+| V DD | 2 | 5 | 6 | V |  |
 
 ## SPECIFICATIONS
 
@@ -128,40 +128,40 @@ VDD  = 5 V, I DQ = 60 mA, R BIAS = 1.47 kΩ, and T A = 25°C, unless otherwise 
 
 Table 3.
 
-| Parameter                       | Min   | Typ   | Max   | Unit   | Test Conditions/Comments                    |
-|---------------------------------|-------|-------|-------|--------|---------------------------------------------|
-| FREQUENCY RANGE                 | 9     |       | 11    | GHz    |                                             |
-| GAIN                            | 12    | 14    |       | dB     |                                             |
-| Gain Variation over Temperature |       | 0.022 |       | dB/°C  |                                             |
-| NOISE FIGURE                    |       | 1.8   |       | dB     |                                             |
-| RETURN LOSS                     |       |       |       |        |                                             |
-| Input                           |       | 14    |       | dB     |                                             |
-| Output                          |       | 10    |       | dB     |                                             |
-| OUTPUT                          |       |       |       |        |                                             |
-| OP1dB                           | 11    | 14    |       | dBm    |                                             |
-| P SAT                           |       | 18    |       | dBm    |                                             |
-| OIP3                            |       | 31    |       | dBm    | Measurement taken at P OUT per tone = 0 dBm |
-| OIP2                            |       | 49.5  |       | dBm    | Measurement taken at P OUT per tone = 0 dBm |
-| PAE                             |       | 15.5  |       | %      | Measured at P SAT                           |
-| SUPPLY                          |       |       |       |        |                                             |
-| I DQ                            |       | 60    |       | mA     |                                             |
-| V DD                            | 2     | 5     | 6     | V      |                                             |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 9 |  | 11 | GHz |  |
+| GAIN | 12 | 14 |  | dB |  |
+| Gain Variation over Temperature |  | 0.022 |  | dB/°C |  |
+| NOISE FIGURE |  | 1.8 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 14 |  | dB |  |
+| Output |  | 10 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 11 | 14 |  | dBm |  |
+| P SAT |  | 18 |  | dBm |  |
+| OIP3 |  | 31 |  | dBm | Measurement taken at P OUT per tone = 0 dBm |
+| OIP2 |  | 49.5 |  | dBm | Measurement taken at P OUT per tone = 0 dBm |
+| PAE |  | 15.5 |  | % | Measured at P SAT |
+| SUPPLY |  |  |  |  |  |
+| I DQ |  | 60 |  | mA |  |
+| V DD | 2 | 5 | 6 | V |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 4.                                                                     |                 |
-|------------------------------------------------------------------------------|-----------------|
-| V DD                                                                         | 7 V             |
-| RF Input Power                                                               | 25 dBm          |
-| Continuous Power Dissipation (P DISS )                                       |                 |
-| T CASE = 85°C                                                                | 0.82W           |
-| T CASE = 125°C                                                               | 0.46W           |
-| Temperature                                                                  |                 |
-| Storage Range                                                                | -65°C to +150°C |
-| Operating Range                                                              | -55°C to +125°C |
-| Peak Reflow (Moisture Sensitivity Level 1 (MSL1)) 1                          | 260°C           |
-| Junction Temperature to Maintain 1,000,000 Hours Mean Time to Failure (MTTF) | 175°C           |
-| Nominal Junction Temperature (T A = 125°C, V DD = 5 V, I DQ = 60 mA)         | 157.8°C         |
+| Table 4. |  |
+| - | - |
+| V DD | 7 V |
+| RF Input Power | 25 dBm |
+| Continuous Power Dissipation (P DISS ) |  |
+| T CASE = 85°C | 0.82W |
+| T CASE = 125°C | 0.46W |
+| Temperature |  |
+| Storage Range | -65°C to +150°C |
+| Operating Range | -55°C to +125°C |
+| Peak Reflow (Moisture Sensitivity Level 1 (MSL1)) 1 | 260°C |
+| Junction Temperature to Maintain 1,000,000 Hours Mean Time to Failure (MTTF) | 175°C |
+| Nominal Junction Temperature (T A = 125°C, V DD = 5 V, I DQ = 60 mA) | 157.8°C |
 
 - 1 See the Ordering Guide for more information.
 
@@ -175,9 +175,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 Table 5. Thermal Resistance
 
-| Package Type   |   θ JC | Unit   |
-|----------------|--------|--------|
-| CP-6-12        |  109.3 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| CP-6-12 | 109.3 | °C/W |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -189,9 +189,9 @@ Human body model (HBM) per ANSI/ESDA/JEDEC JS-001.
 
 Table 6. HMC8412TCPZ-EP, 6-Lead LFCSP
 
-| ESD Model   | Withstand Threshold (V)   | Class   |
-|-------------|---------------------------|---------|
-| HBM         | ±500                      | 1B      |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | ±500 | 1B |
 
 ## POWER DERATING CURVES
 
@@ -215,14 +215,14 @@ Figure 3. Pin Configuration
 
 Table 7. Pin Function Descriptions
 
-| Pin No.   | Mnemonic   | Description                                                                                                                                                                                                                                                                  |
-|-----------|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1         | R BIAS     | Current Mirror Bias Resistor. Use the R BIAS pin to set the quiescent current by connecting the external bias resistor. Refer to the HMC8412 data sheet for the bias resistor connection and for recommended bias resistor values. See Figure 4 for the interface schematic. |
-| 2, 5      | GND        | Ground. The GND pin must be connected to RF and dc ground. See Figure 7 for the interface schematic.                                                                                                                                                                         |
-| 3         | RF IN      | RF Input. The RF IN pin is ac-coupled and matched to 50 Ω. SeeFigure 5 for the interface schematic.                                                                                                                                                                          |
-| 4         | RF OUT     | RF Output. The RF OUT pin is ac-coupled and matched to 50 Ω. See Figure 6 for the interface schematic.                                                                                                                                                                       |
-| 6         | V DD       | Drain Supply Voltage for the Amplifier. See Figure 6 for the interface schematic.                                                                                                                                                                                            |
-|           | EPAD       | Exposed Pad. The exposed pad must be connected to the RF and dc ground.                                                                                                                                                                                                      |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | R BIAS | Current Mirror Bias Resistor. Use the R BIAS pin to set the quiescent current by connecting the external bias resistor. Refer to the HMC8412 data sheet for the bias resistor connection and for recommended bias resistor values. See Figure 4 for the interface schematic. |
+| 2, 5 | GND | Ground. The GND pin must be connected to RF and dc ground. See Figure 7 for the interface schematic. |
+| 3 | RF IN | RF Input. The RF IN pin is ac-coupled and matched to 50 Ω. SeeFigure 5 for the interface schematic. |
+| 4 | RF OUT | RF Output. The RF OUT pin is ac-coupled and matched to 50 Ω. See Figure 6 for the interface schematic. |
+| 6 | V DD | Drain Supply Voltage for the Amplifier. See Figure 6 for the interface schematic. |
+|  | EPAD | Exposed Pad. The exposed pad must be connected to the RF and dc ground. |
 
 ## INTERFACE SCHEMATICS
 
@@ -304,17 +304,17 @@ Figure 22. OIP3 vs. Frequency for Various Temperatures, 300 MHz to 13 GHz, VDD  
 
 ## OUTLINE DIMENSIONS
 
-| Package Drawing (Option)   | Package Type   | Package Description                   |
-|----------------------------|----------------|---------------------------------------|
-| CP-6-12                    | LFCSP          | 6-Lead, Lead Frame Chip Scale Package |
+| Package Drawing (Option) | Package Type | Package Description |
+| - | - | - |
+| CP-6-12 | LFCSP | 6-Lead, Lead Frame Chip Scale Package |
 
 For the latest package outline information and land patterns (footprints), go to Package Index.
 
 ## ORDERING GUIDE
 
-| Model 1           | Temperature Range   | MSL Rating 2   | Package Description 3                         | Package Option   |
-|-------------------|---------------------|----------------|-----------------------------------------------|------------------|
-| HMC8412TCPZ-EP-PT | -55°C to +125°C     | MSL1           | 6-Lead, Lead Frame Chip Scale Package [LFCSP] | CP-6-12          |
-| HMC8412TCPZ-EP-R7 | -55°C to +125°C     | MSL1           | 6-Lead, Lead Frame Chip Scale Package [LFCSP] | CP-6-12          |
+| Model 1 | Temperature Range | MSL Rating 2 | Package Description 3 | Package Option |
+| - | - | - | - | - |
+| HMC8412TCPZ-EP-PT | -55°C to +125°C | MSL1 | 6-Lead, Lead Frame Chip Scale Package [LFCSP] | CP-6-12 |
+| HMC8412TCPZ-EP-R7 | -55°C to +125°C | MSL1 | 6-Lead, Lead Frame Chip Scale Package [LFCSP] | CP-6-12 |
 
 <!-- image -->

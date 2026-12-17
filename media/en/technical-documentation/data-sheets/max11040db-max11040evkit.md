@@ -13,18 +13,18 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Ordering Information
 
-| PART              | TYPE          |
-|-------------------|---------------|
-| MAX11040EVKIT +   | EV Kit        |
+| PART | TYPE |
+| - | - |
+| MAX11040EVKIT + | EV Kit |
 | MAX11040DBEVKIT + | Daughterboard |
 
-| DESIGNATION                                                                          |   QTY | DESCRIPTION                                                           |
-|--------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------|
-| AIN0-, AIN0+, AIN1-, AIN1+                                                           |     4 | 75 Ω , 4-pin BNC female jack receptacles, 0.250in spacing (top mount) |
-| AVDD, AGND, DVDD, DGND                                                               |     4 | Uninsulated banana jacks                                              |
-| C1, C2, C4, C5, C10, C11, C13, C14, C22, C23, C25, C26, C30, C31, C33, C34, C46, C47 |    18 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J        |
-| C3, C6, C7, C8, C12, C15, C16, C18, C20, C24, C27, C28, C32, C35, C36, C37, C40      |    17 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K        |
-| C9, C17, C19, C21, C29, C38, C48, C59, C64-C78, C80-C99, C101-C104                   |    47 | 0.01µF ±10%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1E103K     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AIN0-, AIN0+, AIN1-, AIN1+ | 4 | 75 Ω , 4-pin BNC female jack receptacles, 0.250in spacing (top mount) |
+| AVDD, AGND, DVDD, DGND | 4 | Uninsulated banana jacks |
+| C1, C2, C4, C5, C10, C11, C13, C14, C22, C23, C25, C26, C30, C31, C33, C34, C46, C47 | 18 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C3, C6, C7, C8, C12, C15, C16, C18, C20, C24, C27, C28, C32, C35, C36, C37, C40 | 17 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| C9, C17, C19, C21, C29, C38, C48, C59, C64-C78, C80-C99, C101-C104 | 47 | 0.01µF ±10%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1E103K |
 
 ## Features
 
@@ -44,14 +44,14 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## MAX11040 EV Kit
 
-| DESIGNATION                                         |   QTY | DESCRIPTION                                                      |
-|-----------------------------------------------------|-------|------------------------------------------------------------------|
-| C39, C50-C55, C60, C62, C63                         |    10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
-| C41                                                 |     1 | 22µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226K  |
-| C42                                                 |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475M |
-| C43, C44, C45, C57, C58, C61, C107, C108, C111-C126 |     0 | Not installed, ceramic capacitors (0603)                         |
-| C49                                                 |     1 | 10µF ±10%, 4V X5R ceramic capacitor (0603) TDK C1608X5R0G106K    |
-| C79                                                 |     1 | 22µF ±20%, 6.3V X7R ceramic capacitor (1206) TDK C3216X7R0J226M  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C39, C50-C55, C60, C62, C63 | 10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C41 | 1 | 22µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226K |
+| C42 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475M |
+| C43, C44, C45, C57, C58, C61, C107, C108, C111-C126 | 0 | Not installed, ceramic capacitors (0603) |
+| C49 | 1 | 10µF ±10%, 4V X5R ceramic capacitor (0603) TDK C1608X5R0G106K |
+| C79 | 1 | 22µF ±20%, 6.3V X7R ceramic capacitor (1206) TDK C3216X7R0J226M |
 
 ## MAX11040 Evaluation Kit/Daughterboard
 
@@ -59,57 +59,57 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## MAX11040 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| R56           |     1 | 100k Ω ±5% resistor (0603)                                             |
-| RN1-RN5       |     5 | 33 Ω , 8-pin/4-resistor SMT resistor networks Panasonic EXB-28V330JX   |
-| RN6           |     1 | 10k Ω , 16-pin/8-resistor SMT resistor network Panasonic EXB-2HV103JV  |
-| RN7-RN11      |     5 | 33 Ω , 16-pin/8-resistor SMT resistor networks Panasonic EXB-2HV330JV  |
-| RN12          |     1 | 2.2k Ω , 16-pin/8-resistor SMT resistor network Panasonic EXB-2HV222JV |
-| RN13          |     1 | 1k Ω , 8-pin/4-resistor SMT resistor network Panasonic EXB-28V102JX    |
-| S1            |     1 | 4-position, SMT half-pitch DIP switch                                  |
-| S2            |     1 | Pushbutton switch                                                      |
-| U1, U2        |     2 | 4-channel ADC (38 TSSOP) Maxim MAX11040GUU+                            |
-| U3            |     1 | D-flip flop                                                            |
-| U7            |     1 | LDO regulator (8 TDFN) Maxim MAX1976AETA160+                           |
-| U8            |     1 | Controller                                                             |
-| U9            |     1 | 256kword flash memory(48 TSOP)                                         |
-| U10           |     1 | 64Mb SDRAM (54 TSOP) Micron Technology MT48LC4M16A2P-75                |
-| U12, U13      |     2 | 2-input positive-OR gates (SOT32)                                      |
-| U14           |     0 | Not installed (8 SO)                                                   |
-| Y1            |     1 | 24.576MHz crystal, 18pF load                                           |
-| Y2            |     1 | 12MHz SMT crystal (6mm)                                                |
-| Y3            |     1 | 32.768kHz watch crystal, 12.5pF cylindrical                            |
-| Y4            |     0 | Not installed, 24.576MHz crystal                                       |
-| -             |     9 | Shunts                                                                 |
-| -             |     1 | USB high-speed A-to-B cables, 5ft (1.5m)                               |
-| -             |     1 | PCB: MAX11040 EVALUATION KIT+                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R56 | 1 | 100k Ω ±5% resistor (0603) |
+| RN1-RN5 | 5 | 33 Ω , 8-pin/4-resistor SMT resistor networks Panasonic EXB-28V330JX |
+| RN6 | 1 | 10k Ω , 16-pin/8-resistor SMT resistor network Panasonic EXB-2HV103JV |
+| RN7-RN11 | 5 | 33 Ω , 16-pin/8-resistor SMT resistor networks Panasonic EXB-2HV330JV |
+| RN12 | 1 | 2.2k Ω , 16-pin/8-resistor SMT resistor network Panasonic EXB-2HV222JV |
+| RN13 | 1 | 1k Ω , 8-pin/4-resistor SMT resistor network Panasonic EXB-28V102JX |
+| S1 | 1 | 4-position, SMT half-pitch DIP switch |
+| S2 | 1 | Pushbutton switch |
+| U1, U2 | 2 | 4-channel ADC (38 TSSOP) Maxim MAX11040GUU+ |
+| U3 | 1 | D-flip flop |
+| U7 | 1 | LDO regulator (8 TDFN) Maxim MAX1976AETA160+ |
+| U8 | 1 | Controller |
+| U9 | 1 | 256kword flash memory(48 TSOP) |
+| U10 | 1 | 64Mb SDRAM (54 TSOP) Micron Technology MT48LC4M16A2P-75 |
+| U12, U13 | 2 | 2-input positive-OR gates (SOT32) |
+| U14 | 0 | Not installed (8 SO) |
+| Y1 | 1 | 24.576MHz crystal, 18pF load |
+| Y2 | 1 | 12MHz SMT crystal (6mm) |
+| Y3 | 1 | 32.768kHz watch crystal, 12.5pF cylindrical |
+| Y4 | 0 | Not installed, 24.576MHz crystal |
+| - | 9 | Shunts |
+| - | 1 | USB high-speed A-to-B cables, 5ft (1.5m) |
+| - | 1 | PCB: MAX11040 EVALUATION KIT+ |
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                     |
-|------------------------------|-------|-----------------------------------------------------------------|
-| C100                         |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106K |
-| C105, C106                   |     2 | 18pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J  |
-| D1, D3                       |     2 | Yellow LEDs (0603)                                              |
-| D2, D4                       |     2 | Red LEDs (0603)                                                 |
-| D9                           |     1 | 6.2V, 500mW zener MELF diode Diodes, Inc. ZMM5234B-7            |
-| J1                           |     1 | USB type-B right-angle PC- mount receptacle                     |
-| J2                           |     1 | Dual-row, 14-pin header (2 x 7)                                 |
-| J3-J10                       |     8 | 4-position terminal blocks ED100/4DS                            |
-| J12                          |     1 | Dual-row, right-angle male header (2 x 7)                       |
-| J13, J14                     |     2 | Dual-row, 20-pin headers (2 x 10)                               |
-| JU1, JU2, JU6, JU15-JU19     |     8 | 2-pin headers                                                   |
-| JU3, JU20                    |     2 | 3-pin headers                                                   |
-| L1, L2                       |     2 | 30 Ω SMT ferrite beads (0603)                                   |
-| L3-L6                        |     4 | 220 Ω SMT ferrite beads (0805) Murata BLM21PG221SN1D            |
-| R1, R2, R4-R8, R28, R30, R49 |     0 | Not installed, resistors (0603)                                 |
-| R3, R10, R11, R12            |     4 | 330 Ω ±5% resistors (0603)                                      |
-| R9                           |     1 | 0 Ω ±5% resistor (0603)                                         |
-| R26, R27, R36, R37, R38      |     5 | 10k Ω ±5% resistors (0603)                                      |
-| R29, R31, R32, R33, R50, R51 |     6 | 33 Ω ±5% resistors (0603)                                       |
-| R34                          |     1 | 10 Ω ±5% resistor (0603)                                        |
-| R41, R42                     |     2 | 27 Ω ±5% resistors (0603)                                       |
-| R43, R54, R55                |     3 | 1.5k Ω ±1% resistors (0603)                                     |
-| R44                          |     1 | 300k Ω ±5% resistor (0603)                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C100 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106K |
+| C105, C106 | 2 | 18pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J |
+| D1, D3 | 2 | Yellow LEDs (0603) |
+| D2, D4 | 2 | Red LEDs (0603) |
+| D9 | 1 | 6.2V, 500mW zener MELF diode Diodes, Inc. ZMM5234B-7 |
+| J1 | 1 | USB type-B right-angle PC- mount receptacle |
+| J2 | 1 | Dual-row, 14-pin header (2 x 7) |
+| J3-J10 | 8 | 4-position terminal blocks ED100/4DS |
+| J12 | 1 | Dual-row, right-angle male header (2 x 7) |
+| J13, J14 | 2 | Dual-row, 20-pin headers (2 x 10) |
+| JU1, JU2, JU6, JU15-JU19 | 8 | 2-pin headers |
+| JU3, JU20 | 2 | 3-pin headers |
+| L1, L2 | 2 | 30 Ω SMT ferrite beads (0603) |
+| L3-L6 | 4 | 220 Ω SMT ferrite beads (0805) Murata BLM21PG221SN1D |
+| R1, R2, R4-R8, R28, R30, R49 | 0 | Not installed, resistors (0603) |
+| R3, R10, R11, R12 | 4 | 330 Ω ±5% resistors (0603) |
+| R9 | 1 | 0 Ω ±5% resistor (0603) |
+| R26, R27, R36, R37, R38 | 5 | 10k Ω ±5% resistors (0603) |
+| R29, R31, R32, R33, R50, R51 | 6 | 33 Ω ±5% resistors (0603) |
+| R34 | 1 | 10 Ω ±5% resistor (0603) |
+| R41, R42 | 2 | 27 Ω ±5% resistors (0603) |
+| R43, R54, R55 | 3 | 1.5k Ω ±1% resistors (0603) |
+| R44 | 1 | 300k Ω ±5% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -119,54 +119,54 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## MAX11040 Daughterboard
 
-| DESIGNATION             |   QTY | DESCRIPTION                                           |
-|-------------------------|-------|-------------------------------------------------------|
-| J3                      |     1 | Dual-row, 20-pin header (2 x 10)                      |
-| J4-J7                   |     4 | 4-position terminal blocks                            |
-| JU1, JU2, JU5, JU6, JU7 |     5 | 2-pin headers                                         |
-| JU3, JU4, JU11          |     3 | 3-pin headers                                         |
-| R1-R4                   |     4 | 330 Ω ±5% resistors (0603) (use lead-free parts only) |
-| R5                      |     1 | 2.2k Ω ±5% resistor (0603) (use lead-free parts only) |
-| R6, R8                  |     0 | Not installed, resistors (0603)                       |
-| R7                      |     1 | 0 Ω ±5% resistor (0603) (use lead-free parts only)    |
-| S1                      |     1 | Pushbutton switch                                     |
-| U1                      |     1 | 4-channel ADC(38 TSSOP) MaximMAX11040GUU+             |
-| U2                      |     1 | D-flip flop                                           |
-| Y1                      |     1 | 24.576MHz crystal, 18pF load                          |
-| -                       |     8 | Shunts (JU1-JU5)                                      |
-| -                       |     1 | PCB: MAX11040DB EVALUATION KIT+                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3 | 1 | Dual-row, 20-pin header (2 x 10) |
+| J4-J7 | 4 | 4-position terminal blocks |
+| JU1, JU2, JU5, JU6, JU7 | 5 | 2-pin headers |
+| JU3, JU4, JU11 | 3 | 3-pin headers |
+| R1-R4 | 4 | 330 Ω ±5% resistors (0603) (use lead-free parts only) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) (use lead-free parts only) |
+| R6, R8 | 0 | Not installed, resistors (0603) |
+| R7 | 1 | 0 Ω ±5% resistor (0603) (use lead-free parts only) |
+| S1 | 1 | Pushbutton switch |
+| U1 | 1 | 4-channel ADC(38 TSSOP) MaximMAX11040GUU+ |
+| U2 | 1 | D-flip flop |
+| Y1 | 1 | 24.576MHz crystal, 18pF load |
+| - | 8 | Shunts (JU1-JU5) |
+| - | 1 | PCB: MAX11040DB EVALUATION KIT+ |
 
 ## MAX11040 EV Kit Files
 
-| FILE         | DESCRIPTION                                |
-|--------------|--------------------------------------------|
-| INSTALL.EXE  | Installs the EV kit files on your computer |
-| MAX11040.EXE | Application program                        |
-| LIBUSB.INF   | USB device driver file                     |
-| UNINST.INI   | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX11040.EXE | Application program |
+| LIBUSB.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                           |
-|------------------------------------|-------|-----------------------------------------------------------------------|
-| AIN0-, AIN0+, AIN1-, AIN1+         |     4 | 75 Ω , 4-pin BNC female jack receptacles, 0.250in spacing (top mount) |
-| AVDD, AGND, DVDD, DGND             |     4 | Uninsulated banana jacks                                              |
-| C1, C2, C4, C5, C10, C11, C13, C14 |     8 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J        |
-| C3, C6, C7, C8, C12, C15, C16, C18 |     8 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K        |
-| C9, C17, C19                       |     3 | 0.01µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E103K  |
-| C20, C21                           |     2 | 18pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J        |
-| C22-C29                            |     0 | Not installed, capacitors (0603)                                      |
-| D1, D3                             |     2 | Yellow LEDs (0603)                                                    |
-| D2, D4                             |     2 | Red LEDs (0603)                                                       |
-| J1                                 |     1 | Dual-row, 14-pin right-angle female connector (2 x 7)                 |
-| J2                                 |     1 | Dual-row, 14-pin right-angle male connector (2 x 7)                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AIN0-, AIN0+, AIN1-, AIN1+ | 4 | 75 Ω , 4-pin BNC female jack receptacles, 0.250in spacing (top mount) |
+| AVDD, AGND, DVDD, DGND | 4 | Uninsulated banana jacks |
+| C1, C2, C4, C5, C10, C11, C13, C14 | 8 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C3, C6, C7, C8, C12, C15, C16, C18 | 8 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| C9, C17, C19 | 3 | 0.01µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E103K |
+| C20, C21 | 2 | 18pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J |
+| C22-C29 | 0 | Not installed, capacitors (0603) |
+| D1, D3 | 2 | Yellow LEDs (0603) |
+| D2, D4 | 2 | Red LEDs (0603) |
+| J1 | 1 | Dual-row, 14-pin right-angle female connector (2 x 7) |
+| J2 | 1 | Dual-row, 14-pin right-angle male connector (2 x 7) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes, Inc.                           | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX11040 when contacting these component suppliers.
 
@@ -211,24 +211,24 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 Table 1. Jumper Settings (MAX11040 EV Kit)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                        | WHEN TO USE THIS OPTION                                                                                                          |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the on-board crystal (Y1) to the crystal- oscillator input and output of IC #1 (U1)                                                                       | When the user wishes to stimulate IC #1 modulator clock by the on-board crystal (Y1)                                             |
-| JU1      | Open             | Disconnects the on-board crystal from the IC (U1)                                                                                                                  | When the user wishes to stimulate IC #1 modulator clock by an external frequency                                                 |
-| JU2      | 1-2              | Connects the XOUT pin of the IC (U1) to the EX_XOUT pad                                                                                                            | When the user-supplied external crystal connects to the IC (U1) through the EX_XIN and the EX_XOUT pads (see also JU6)           |
-| JU2      | Open*            | Disconnects the EX_XOUT pad from the XOUT pin of the IC (U1)                                                                                                       | When the user wishes to stimulate the IC (U1) modulator clock by the Y1 crystal                                                  |
-| JU3      | 1-2              | Connects the DRDYOUT pin of the IC (U2) to the CO_DRDYOUT pin on the cascading connector (J12)                                                                     | Use this option when the IC daughterboard is connected to the IC EV kit                                                          |
-| JU3      | 2-3*             | Connects the DRDYOUT pin of the IC (U2) to the interrupt pin (INT0) of the on-board controller                                                                     | When there is no daughterboard connected to the board                                                                            |
-| JU6      | 1-2              | Connects the XIN pin of the IC (U1) to the EX_XIN pad Note: User-supplied external crystal may be connected to the IC (U1) through the EX_XIN and the EX_XOUT pads | When the user wishes to stimulate the IC (U1) modulator clock by an external clock or crystal, not the Y1 crystal (see also JU2) |
-| JU6      | Open*            | Disconnects the EX_XIN pad from the XIN pin of the IC (U1)                                                                                                         | When the user wishes to stimulate the IC (U1) modulator clock by the Y1 crystal                                                  |
-| JU15     | 1-2              | Connects the AIN0- pin of the IC (U1) to AGND for single-ended input-signal measurement                                                                            | When the user wishes to make a single-ended signal measurement on AIN0+/AIN0-                                                    |
-| JU15     | Open*            | Disconnects the AIN0- pin of the IC (U1) from AGND                                                                                                                 | When the user wishes to make a differential signal measurement on AIN0+/AIN0-                                                    |
-| JU16     | 1-2              | Connects the AIN1- pin of the IC (U1) to AGND for single-ended input-signal measurement                                                                            | When the user wishes to make a single-ended signal measurement on AIN1+/AIN1-                                                    |
-| JU16     | Open*            | Disconnects the AIN1- pin of the IC (U1) from AGND                                                                                                                 | When the user wishes to make a differential signal measurement on AIN1+/AIN1-                                                    |
-| JU17     | 1-2              | Connects the DRDYOUT pin of the IC (U2) to the SYNC signal (GP5) of the controller                                                                                 | When the user wishes to have the SYNC pin driven by the DRDYOUT                                                                  |
-| JU17     | Open*            | Disconnects the DRDYOUT pin of the IC (U2) from the SYNC signal (GP5) of the controller                                                                            | When the user wishes to have the SYNC pin driven by the controller                                                               |
-| JU18     | 1-2              | Connects the user-supplied crystal (Y4) to the crystal-oscillator input and output of the IC (U2) Note: Y4 is not loaded by default, but can be loaded by the user | When the user wishes to clock the IC (U2) by the Y4 crystal (must be loaded by the user)                                         |
-| JU18     | Open*            | Disconnects the user-supplied crystal (Y4) from the IC (U2)                                                                                                        | When the user does not wish to stimulate the IC (U2) modulator clock by the Y4 crystal                                           |
+| JUMPER | SHUNT POSITION | DESCRIPTION | WHEN TO USE THIS OPTION |
+| - | - | - | - |
+| JU1 | 1-2* | Connects the on-board crystal (Y1) to the crystal- oscillator input and output of IC #1 (U1) | When the user wishes to stimulate IC #1 modulator clock by the on-board crystal (Y1) |
+| JU1 | Open | Disconnects the on-board crystal from the IC (U1) | When the user wishes to stimulate IC #1 modulator clock by an external frequency |
+| JU2 | 1-2 | Connects the XOUT pin of the IC (U1) to the EX_XOUT pad | When the user-supplied external crystal connects to the IC (U1) through the EX_XIN and the EX_XOUT pads (see also JU6) |
+| JU2 | Open* | Disconnects the EX_XOUT pad from the XOUT pin of the IC (U1) | When the user wishes to stimulate the IC (U1) modulator clock by the Y1 crystal |
+| JU3 | 1-2 | Connects the DRDYOUT pin of the IC (U2) to the CO_DRDYOUT pin on the cascading connector (J12) | Use this option when the IC daughterboard is connected to the IC EV kit |
+| JU3 | 2-3* | Connects the DRDYOUT pin of the IC (U2) to the interrupt pin (INT0) of the on-board controller | When there is no daughterboard connected to the board |
+| JU6 | 1-2 | Connects the XIN pin of the IC (U1) to the EX_XIN pad Note: User-supplied external crystal may be connected to the IC (U1) through the EX_XIN and the EX_XOUT pads | When the user wishes to stimulate the IC (U1) modulator clock by an external clock or crystal, not the Y1 crystal (see also JU2) |
+| JU6 | Open* | Disconnects the EX_XIN pad from the XIN pin of the IC (U1) | When the user wishes to stimulate the IC (U1) modulator clock by the Y1 crystal |
+| JU15 | 1-2 | Connects the AIN0- pin of the IC (U1) to AGND for single-ended input-signal measurement | When the user wishes to make a single-ended signal measurement on AIN0+/AIN0- |
+| JU15 | Open* | Disconnects the AIN0- pin of the IC (U1) from AGND | When the user wishes to make a differential signal measurement on AIN0+/AIN0- |
+| JU16 | 1-2 | Connects the AIN1- pin of the IC (U1) to AGND for single-ended input-signal measurement | When the user wishes to make a single-ended signal measurement on AIN1+/AIN1- |
+| JU16 | Open* | Disconnects the AIN1- pin of the IC (U1) from AGND | When the user wishes to make a differential signal measurement on AIN1+/AIN1- |
+| JU17 | 1-2 | Connects the DRDYOUT pin of the IC (U2) to the SYNC signal (GP5) of the controller | When the user wishes to have the SYNC pin driven by the DRDYOUT |
+| JU17 | Open* | Disconnects the DRDYOUT pin of the IC (U2) from the SYNC signal (GP5) of the controller | When the user wishes to have the SYNC pin driven by the controller |
+| JU18 | 1-2 | Connects the user-supplied crystal (Y4) to the crystal-oscillator input and output of the IC (U2) Note: Y4 is not loaded by default, but can be loaded by the user | When the user wishes to clock the IC (U2) by the Y4 crystal (must be loaded by the user) |
+| JU18 | Open* | Disconnects the user-supplied crystal (Y4) from the IC (U2) | When the user does not wish to stimulate the IC (U2) modulator clock by the Y4 crystal |
 
 <!-- image -->
 
@@ -238,10 +238,10 @@ Table 1. Jumper Settings (MAX11040 EV Kit)
 
 ## Table 1. Jumper Settings (MAX11040 EV Kit) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                   | WHEN TO USE THIS OPTION                        |
-|----------|------------------|-------------------------------------------------------------------------------|------------------------------------------------|
-| JU19     | 1-2*             | Connects the CLKOUT of the IC (U1) to the XIN pin of the MAX11040 (U2)        | When the user wishes to cascade U2 with U1     |
-| JU19     | Open             | Disconnects the CLKOUT of the IC (U1) from the XIN pin of the MAX11040 (U2)** | Whenthe user does not wish to cascade U2withU1 |
+| JUMPER | SHUNT POSITION | DESCRIPTION | WHEN TO USE THIS OPTION |
+| - | - | - | - |
+| JU19 | 1-2* | Connects the CLKOUT of the IC (U1) to the XIN pin of the MAX11040 (U2) | When the user wishes to cascade U2 with U1 |
+| JU19 | Open | Disconnects the CLKOUT of the IC (U1) from the XIN pin of the MAX11040 (U2)** | Whenthe user does not wish to cascade U2withU1 |
 
 *Default position.
 
@@ -365,16 +365,16 @@ Two separate power supplies are required to power up the daughterboard. Connect 
 
 ## Table 2. Jumper Settings (Daughterboard)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                        | WHEN TO USE THIS OPTION                                                                                           |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2              | Connects the on-board crystal (Y1) to the crystal oscillator input and output of the IC (U1)                                                                       | When the user wishes to stimulate the IC modulator clock by the on-board crystal (Y1)                             |
-| JU1      | Open*            | Disconnects the on-board crystal from the IC (U1)                                                                                                                  | When the user does not wish to stimulate the IC (U1) modulator clock by the on-board crystal (Y1)                 |
-| JU2      | 1-2              | Connects the XOUT pin of the IC (U1) to the EX_XOUT pad                                                                                                            | When the user-supplied external crystal connects to the IC (U1) through the EX_XIN and the EX_XOUT pads           |
-| JU2      | Open*            | Disconnects the EX_XOUT pad from the XOUT pin of the IC (U1)                                                                                                       | When an external crystal is not used                                                                              |
-| JU3      | 1-2              | Connects the DRDYOUT pin of the IC (U1) to the CO_DRDYOUTpin on the connector (J2)                                                                                 | Use this option when more IC daughterboards need to be cascaded                                                   |
-| JU3      | 2-3*             | Connects the DRDYOUT pin of the IC (U1) to the interrupt pin (INT0) of the on-board controller                                                                     | Use this option on the last IC daughterboard that cascades to the IC EV kit                                       |
-| JU4      | 1-2*             | Connects the XIN pin of the IC (U1) to the CI_XIN pin on the J1 connector Note: CI_XIN carries the CLKOUT signal from the previous cascaded board                  | When the user wishes to stimulate the IC (U1) modulator clock by the CLKOUT of the previous cascaded board        |
-| JU4      | 2-3              | Connects the XIN pin of the IC (U1) to the EX_XIN pad Note: User-supplied external crystal may be connected to the IC (U1) through the EX_XIN and the EX_XOUT pads | When the user does not wish to stimulate the IC (U1) modulator clock by the CLKOUT of the previous cascaded board |
+| JUMPER | SHUNT POSITION | DESCRIPTION | WHEN TO USE THIS OPTION |
+| - | - | - | - |
+| JU1 | 1-2 | Connects the on-board crystal (Y1) to the crystal oscillator input and output of the IC (U1) | When the user wishes to stimulate the IC modulator clock by the on-board crystal (Y1) |
+| JU1 | Open* | Disconnects the on-board crystal from the IC (U1) | When the user does not wish to stimulate the IC (U1) modulator clock by the on-board crystal (Y1) |
+| JU2 | 1-2 | Connects the XOUT pin of the IC (U1) to the EX_XOUT pad | When the user-supplied external crystal connects to the IC (U1) through the EX_XIN and the EX_XOUT pads |
+| JU2 | Open* | Disconnects the EX_XOUT pad from the XOUT pin of the IC (U1) | When an external crystal is not used |
+| JU3 | 1-2 | Connects the DRDYOUT pin of the IC (U1) to the CO_DRDYOUTpin on the connector (J2) | Use this option when more IC daughterboards need to be cascaded |
+| JU3 | 2-3* | Connects the DRDYOUT pin of the IC (U1) to the interrupt pin (INT0) of the on-board controller | Use this option on the last IC daughterboard that cascades to the IC EV kit |
+| JU4 | 1-2* | Connects the XIN pin of the IC (U1) to the CI_XIN pin on the J1 connector Note: CI_XIN carries the CLKOUT signal from the previous cascaded board | When the user wishes to stimulate the IC (U1) modulator clock by the CLKOUT of the previous cascaded board |
+| JU4 | 2-3 | Connects the XIN pin of the IC (U1) to the EX_XIN pad Note: User-supplied external crystal may be connected to the IC (U1) through the EX_XIN and the EX_XOUT pads | When the user does not wish to stimulate the IC (U1) modulator clock by the CLKOUT of the previous cascaded board |
 
 <!-- image -->
 
@@ -390,16 +390,16 @@ There are four LED indicators (D1-D4) on the daughterboard. D1 and D2 LEDs refle
 
 Table 2. Jumper Settings (Daughterboard) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                  | WHEN TO USE THIS OPTION                                                                                 |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------|
-| JU5      | 1-2              | Connects the AIN0- pin of the IC (U1) to the AGND pin for single-ended input signal measurement                                                              | When the user wishes to make a single-ended signal measurement on AIN0+/AIN0-                           |
-| JU5      | Open*            | Disconnects the AIN0- pin of the IC (U1) from the AGND pin                                                                                                   | When the user wishes to make a differential signal measurement on AIN0+/AIN0-                           |
-| JU6      | 1-2              | Connects the AIN1- pin of the IC (U1) to the AGND pin for single-ended input signal measurement                                                              | When the user wishes to make a single-ended signal measurement on AIN1+/AIN1-                           |
-| JU6      | Open*            | Disconnects the AIN1- pin of the IC (U1) from the AGND                                                                                                       | When the user wishes to make a differential signal measurement on AIN1+/AIN1-                           |
-| JU7      | 1-2              | Connects the DRDYOUT pin of the IC (U1) to the SYNC signal (GP5) of the controller                                                                           | When the user wishes to have the SYNC pin driven by DRDYOUT                                             |
-| JU7      | Open*            | Disconnects the DRDYOUT pin of the IC (U1) from the SYNC signal (GP5) of the controller                                                                      | When the user wishes to have the SYNC pin driven by the controller                                      |
-| JU11     | 1-2              | Connects the CLKOUT pin of the IC (U1) to the CO_CLKOUT on the J2 connector Note: CO_CLKOUT carries the CLKOUT signal to the next cascaded daughterboard     | When the user wishes to carry the CLKOUT of U1 to the next cascaded board                               |
-| JU11     | 2-3*             | Connects the CI_XIN pin on the J1 connector to the CO_CLKOUT pin on the J2 connector Note: CI_XIN carries the CLKOUT signal from the previous cascaded board | When the user wishes to carry the frequency from the previous cascaded board to the next cascaded board |
+| JUMPER | SHUNT POSITION | DESCRIPTION | WHEN TO USE THIS OPTION |
+| - | - | - | - |
+| JU5 | 1-2 | Connects the AIN0- pin of the IC (U1) to the AGND pin for single-ended input signal measurement | When the user wishes to make a single-ended signal measurement on AIN0+/AIN0- |
+| JU5 | Open* | Disconnects the AIN0- pin of the IC (U1) from the AGND pin | When the user wishes to make a differential signal measurement on AIN0+/AIN0- |
+| JU6 | 1-2 | Connects the AIN1- pin of the IC (U1) to the AGND pin for single-ended input signal measurement | When the user wishes to make a single-ended signal measurement on AIN1+/AIN1- |
+| JU6 | Open* | Disconnects the AIN1- pin of the IC (U1) from the AGND | When the user wishes to make a differential signal measurement on AIN1+/AIN1- |
+| JU7 | 1-2 | Connects the DRDYOUT pin of the IC (U1) to the SYNC signal (GP5) of the controller | When the user wishes to have the SYNC pin driven by DRDYOUT |
+| JU7 | Open* | Disconnects the DRDYOUT pin of the IC (U1) from the SYNC signal (GP5) of the controller | When the user wishes to have the SYNC pin driven by the controller |
+| JU11 | 1-2 | Connects the CLKOUT pin of the IC (U1) to the CO_CLKOUT on the J2 connector Note: CO_CLKOUT carries the CLKOUT signal to the next cascaded daughterboard | When the user wishes to carry the CLKOUT of U1 to the next cascaded board |
+| JU11 | 2-3* | Connects the CI_XIN pin on the J1 connector to the CO_CLKOUT pin on the J2 connector Note: CI_XIN carries the CLKOUT signal from the previous cascaded board | When the user wishes to carry the frequency from the previous cascaded board to the next cascaded board |
 
 *Default position.
 
@@ -611,7 +611,7 @@ Figure 17. MAX11040 Daughterboard Component Placement Guide-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------|-----------------|
-|                 0 | 6/09            | Initial release                                                 | -               |
-|                 1 | 5/10            | Changed MAX11040DB+ to MAX11040DBEVKIT+ in Ordering Information | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/09 | Initial release | - |
+| 1 | 5/10 | Changed MAX11040DB+ to MAX11040DBEVKIT+ in Ordering Information | 1 |

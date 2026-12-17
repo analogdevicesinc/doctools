@@ -67,15 +67,15 @@ where A V is the gain and I LOAD  is the current load applied to the device. Nor
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                    |
-|---------------|-------|------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 16V SMT ceramic capacitor (0603)   |
-| C2            |     1 | 4.7µF ±10%, 16V SMT ceramic capacitor (0805)   |
-| C3-C8         |     6 | 1000pF ±10%, 50V SMT ceramic capacitors (1206) |
-| C9, C10       |     2 | 180pF ±10%, 50V SMT ceramic capacitors (0603)  |
-| GND, TP1-TP4  |     5 | Test points                                    |
-| R1, R2        |     2 | 0.05Ω ±0.5%, 0.5W resistors (1206)             |
-| R3-R8         |     6 | 0Ω 0%, 0.10W resistors (0603)                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V SMT ceramic capacitor (0603) |
+| C2 | 1 | 4.7µF ±10%, 16V SMT ceramic capacitor (0805) |
+| C3-C8 | 6 | 1000pF ±10%, 50V SMT ceramic capacitors (1206) |
+| C9, C10 | 2 | 180pF ±10%, 50V SMT ceramic capacitors (0603) |
+| GND, TP1-TP4 | 5 | Test points |
+| R1, R2 | 2 | 0.05Ω ±0.5%, 0.5W resistors (1206) |
+| R3-R8 | 6 | 0Ω 0%, 0.10W resistors (0603) |
 
 Evaluates: MAX44285
 
@@ -83,12 +83,12 @@ Evaluates: MAX44285
 
 The load current is measured as a voltage drop (V SENSE ) across  an  external  sense  resistor.  This  voltage  is  then amplified by the current-sense amplifier and presented at its  VOUT\_ pin. Like all differential amplifiers, the output voltage has two components of error (an offset error and a gain error). The offset error affects accuracy at low currents and a gain error affects accuracy at large currentsboth  errors  affect  accuracy  at  intermediate  currents.  By minimizing both offset and gain errors, accuracy can be optimized over a wide dynamic range.
 
-| DESIGNATION                                              | QTY   | DESCRIPTION                                                       |
-|----------------------------------------------------------|-------|-------------------------------------------------------------------|
-| RS1+, RS1-, RS2+, RS2-                                   | 4     | Test points                                                       |
-| U1                                                       | 1     | Dual-channel, current-sense amplifier (8 WLP) Maxim MAX44285TAWA+ |
-| VDD, VOUT1, VOUT2, VSENSE1+ ,VSENSE1, VSENSE2+, VSENSE2- | 7     | Red test points (1.80mm)                                          |
-| -                                                        | -     | PCB: MAX44285 EVKIT                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| RS1+, RS1-, RS2+, RS2- | 4 | Test points |
+| U1 | 1 | Dual-channel, current-sense amplifier (8 WLP) Maxim MAX44285TAWA+ |
+| VDD, VOUT1, VOUT2, VSENSE1+ ,VSENSE1, VSENSE2+, VSENSE2- | 7 | Red test points (1.80mm) |
+| - | - | PCB: MAX44285 EVKIT |
 
 │
 
@@ -112,8 +112,8 @@ Figure 4. MAX44285 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44285EVKIT# | EV Kit |
 
 # RoHS-compliant.
@@ -124,9 +124,9 @@ Evaluates: MAX44285
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

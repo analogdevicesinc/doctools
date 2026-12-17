@@ -46,9 +46,9 @@ Features
 
 ## Ordering Information
 
-| PART       | TEMP RANGE     | PIN-PACKAGE   |
-|------------|----------------|---------------|
-| MAX881REUB | -40°C to +85°C | 10 µMAX       |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX881REUB | -40°C to +85°C | 10 µMAX |
 
 ## Pin Configuration
 
@@ -98,28 +98,28 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (Circuit of Figure 3, VIN = +3.6V, FB = GND, RL = ∞ , SHDN = IN, TA = -40°C to +85°C , unless otherwise noted. Typical values are at TA = +25°C.) (Note 2)
 
-| PARAMETER                       | SYMBOL   | CONDITIONS                                                 |                                                            | MIN           | TYP           | MAX    | UNITS     |
-|---------------------------------|----------|------------------------------------------------------------|------------------------------------------------------------|---------------|---------------|--------|-----------|
-| Supply Voltage Range            | V IN     |                                                            |                                                            | 2.5           |               | 5.5    | V         |
-| Preset Output Voltage           | V OUT    | V IN ≥ 2.7V, I OUT = 0 to 4mA                              | V IN ≥ 2.7V, I OUT = 0 to 4mA                              | -2.1          | -2.0          | -1.9   | V         |
-| Adjustable Output Voltage Range | V OUT    | V IN ≥ 2.5V, I OUT = 0 to 4mA                              | V IN ≥ 2.5V, I OUT = 0 to 4mA                              | -(V IN - 0.6) | -(V IN - 0.6) | -0.5   | V         |
-| FB Voltage                      | V FB     | V IN ≥ 2.5V, I OUT = 0 to 4mA                              | T A = +25°C                                                | -0.515        | -0.5          | -0.485 | V         |
-| FB Voltage                      | V FB     | V IN ≥ 2.5V, I OUT = 0 to 4mA                              | T A = 0°C to +85°C                                         | -0.525        |               | -0.475 | V         |
-| FB Voltage                      | V FB     | V IN ≥ 2.5V, I OUT = 0 to 4mA                              | T A = -40°C to +85°C                                       | -0.535        |               | -0.465 | V         |
-| FB Input Current                |          | V FB = -0.5V                                               | V FB = -0.5V                                               |               | -10           | -100   | nA        |
-| Supply Current (Note 3)         | I Q      |                                                            |                                                            |               | 500           | 950    | µA        |
-| Shutdown Supply Current         | I SHUT   | SHDN = GND                                                 | SHDN = GND                                                 |               | 0.05          | 1      | µA        |
-| Output Load Regulation          |          | V IN ≥ 2.7V, I OUT = 0 to 4mA                              | V IN ≥ 2.7V, I OUT = 0 to 4mA                              |               | 2             | 6      | mV/mA     |
-| Output Ripple                   |          | I OUT = 4mA, circuit of Figure 3b                          | I OUT = 4mA, circuit of Figure 3b                          |               | 1             |        | mVp-p     |
-| Oscillator Frequency            | f OSC    |                                                            |                                                            | 80            | 100           | 120    | kHz       |
-| POK Threshold                   |          | FB = OUT                                                   | FB = OUT                                                   | 90            | 92.5          | 95     | %of V OUT |
-| POK Output Level                |          | V IN ≥ 2.5V, sinking 1mA                                   | V IN ≥ 2.5V, sinking 1mA                                   |               |               | 100    | mV        |
-| POK Off Leakage Current         |          | V POK = 11V                                                | V POK = 11V                                                |               |               | 1      | µA        |
-| SHDN Input High Voltage         | V IH     | V IN = 5.5V                                                | V IN = 5.5V                                                | 2.2           |               |        | V         |
-| SHDN Input Low Voltage          | V IL     | V IN = 2.5V                                                | V IN = 2.5V                                                |               |               | 0.35   | V         |
-| SHDN Input Current              | I SHDN   | Connected to IN or GND                                     | Connected to IN or GND                                     |               |               | ±1     | µA        |
-| SHDN Input Capacitance          | C IN     |                                                            |                                                            | 10            | 10            |        | pF        |
-| Startup Time                    | t START  | V IN = 3V, R L = 500 Ω , V SHDN = 0 to V IN , POK goes low | V IN = 3V, R L = 500 Ω , V SHDN = 0 to V IN , POK goes low |               |               | 1      | ms        |
+| PARAMETER | SYMBOL | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Supply Voltage Range | V IN |  |  | 2.5 |  | 5.5 | V |
+| Preset Output Voltage | V OUT | V IN ≥ 2.7V, I OUT = 0 to 4mA | V IN ≥ 2.7V, I OUT = 0 to 4mA | -2.1 | -2.0 | -1.9 | V |
+| Adjustable Output Voltage Range | V OUT | V IN ≥ 2.5V, I OUT = 0 to 4mA | V IN ≥ 2.5V, I OUT = 0 to 4mA | -(V IN - 0.6) | -(V IN - 0.6) | -0.5 | V |
+| FB Voltage | V FB | V IN ≥ 2.5V, I OUT = 0 to 4mA | T A = +25°C | -0.515 | -0.5 | -0.485 | V |
+| FB Voltage | V FB | V IN ≥ 2.5V, I OUT = 0 to 4mA | T A = 0°C to +85°C | -0.525 |  | -0.475 | V |
+| FB Voltage | V FB | V IN ≥ 2.5V, I OUT = 0 to 4mA | T A = -40°C to +85°C | -0.535 |  | -0.465 | V |
+| FB Input Current |  | V FB = -0.5V | V FB = -0.5V |  | -10 | -100 | nA |
+| Supply Current (Note 3) | I Q |  |  |  | 500 | 950 | µA |
+| Shutdown Supply Current | I SHUT | SHDN = GND | SHDN = GND |  | 0.05 | 1 | µA |
+| Output Load Regulation |  | V IN ≥ 2.7V, I OUT = 0 to 4mA | V IN ≥ 2.7V, I OUT = 0 to 4mA |  | 2 | 6 | mV/mA |
+| Output Ripple |  | I OUT = 4mA, circuit of Figure 3b | I OUT = 4mA, circuit of Figure 3b |  | 1 |  | mVp-p |
+| Oscillator Frequency | f OSC |  |  | 80 | 100 | 120 | kHz |
+| POK Threshold |  | FB = OUT | FB = OUT | 90 | 92.5 | 95 | %of V OUT |
+| POK Output Level |  | V IN ≥ 2.5V, sinking 1mA | V IN ≥ 2.5V, sinking 1mA |  |  | 100 | mV |
+| POK Off Leakage Current |  | V POK = 11V | V POK = 11V |  |  | 1 | µA |
+| SHDN Input High Voltage | V IH | V IN = 5.5V | V IN = 5.5V | 2.2 |  |  | V |
+| SHDN Input Low Voltage | V IL | V IN = 2.5V | V IN = 2.5V |  |  | 0.35 | V |
+| SHDN Input Current | I SHDN | Connected to IN or GND | Connected to IN or GND |  |  | ±1 | µA |
+| SHDN Input Capacitance | C IN |  |  | 10 | 10 |  | pF |
+| Startup Time | t START | V IN = 3V, R L = 500 Ω , V SHDN = 0 to V IN , POK goes low | V IN = 3V, R L = 500 Ω , V SHDN = 0 to V IN , POK goes low |  |  | 1 | ms |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -151,18 +151,18 @@ Typical Operating Characteristics
 
 ## Pin Description
 
-|   PIN | NAME   | FUNCTION                                                                                                                                                                                                 |
-|-------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | C1+    | Positive Terminal for C1                                                                                                                                                                                 |
-|     2 | C1-    | Negative Terminal for C1                                                                                                                                                                                 |
-|     3 | NEGOUT | Negative Output Voltage (unregulated)                                                                                                                                                                    |
-|     4 | POK    | Active-Low, Open-Drain Power-OK Output. Goes low when OUT reaches 92.5% of its set value.                                                                                                                |
-|     5 | SHDN   | Active-Low, Logic-Level Shutdown Input. Connect to IN for normal operation. Do not leave this pin unconnected.                                                                                           |
-|     6 | FB     | Dual-Mode™ Feedback Input. When FB is connected to GND, the output is preset to -2V. To select other voltages, connect FB to an external resistor-divider (Figure 4). Do not leave this pin unconnected. |
-|     7 | OUT    | Regulated Negative Output Voltage                                                                                                                                                                        |
-|     8 | GND    | Ground                                                                                                                                                                                                   |
-|     9 | N.C.   | No Connection. Not internally connected.                                                                                                                                                                 |
-|    10 | IN     | Positive Power-Supply Input                                                                                                                                                                              |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | C1+ | Positive Terminal for C1 |
+| 2 | C1- | Negative Terminal for C1 |
+| 3 | NEGOUT | Negative Output Voltage (unregulated) |
+| 4 | POK | Active-Low, Open-Drain Power-OK Output. Goes low when OUT reaches 92.5% of its set value. |
+| 5 | SHDN | Active-Low, Logic-Level Shutdown Input. Connect to IN for normal operation. Do not leave this pin unconnected. |
+| 6 | FB | Dual-Mode™ Feedback Input. When FB is connected to GND, the output is preset to -2V. To select other voltages, connect FB to an external resistor-divider (Figure 4). Do not leave this pin unconnected. |
+| 7 | OUT | Regulated Negative Output Voltage |
+| 8 | GND | Ground |
+| 9 | N.C. | No Connection. Not internally connected. |
+| 10 | IN | Positive Power-Supply Input |
 
 Dual Mode is a trademark of Maxim Integrated Products.
 
@@ -260,24 +260,24 @@ Accurately measuring the output noise and ripple is a challenge. Slight momentar
 
 (The package drawing(s) in this data sheet may not reflect the most current specifications. For the latest package outline information, go to www.maxim-ic.com/packages .)
 
-|     | INCHES     | INCHES     | MILLIMETERS   | MILLIMETERS   |
-|-----|------------|------------|---------------|---------------|
-| DIM | MIN        | MAX        | MIN           | MAX           |
-| A   | -          | 0.043      | -             | 1.10          |
-| A1  | 0.002      | 0.006      | 0.05          | 0.15          |
-| A2  | 0.030      | 0.037      | 0.75          | 0.95          |
-| D1  | 0.116      | 0.120      | 2.95          | 3.05          |
-| D2  | 0.114      | 0.118      | 2.89          | 3.00          |
-| E1  | 0.116      | 0.120      | 2.95          | 3.05          |
-| E2  | 0.114      | 0.118      | 2.89          | 3.00          |
-| H   | 0.187      | 0.199      | 4.75          | 5.05          |
-| L   | 0.0157     | 0.0275     | 0.40          | 0.70          |
-| L1  | 0.037 REF  | 0.037 REF  | 0.940 REF     | 0.940 REF     |
-| b   | 0.007      | 0.0106     | 0.177         | 0.270         |
-| e   | 0.0197 BSC | 0.0197 BSC | 0.500 BSC     | 0.500 BSC     |
-| c   | 0.0035     | 0.0078     | 0.090         | 0.200         |
-| S   | 0.0196 REF | 0.0196 REF | 0.498 REF     | 0.498 REF     |
-| α   | 0°         | 6°         | 0°            | 6°            |
+|  | INCHES | INCHES | MILLIMETERS | MILLIMETERS |
+| - | - | - | - | - |
+| DIM | MIN | MAX | MIN | MAX |
+| A | - | 0.043 | - | 1.10 |
+| A1 | 0.002 | 0.006 | 0.05 | 0.15 |
+| A2 | 0.030 | 0.037 | 0.75 | 0.95 |
+| D1 | 0.116 | 0.120 | 2.95 | 3.05 |
+| D2 | 0.114 | 0.118 | 2.89 | 3.00 |
+| E1 | 0.116 | 0.120 | 2.95 | 3.05 |
+| E2 | 0.114 | 0.118 | 2.89 | 3.00 |
+| H | 0.187 | 0.199 | 4.75 | 5.05 |
+| L | 0.0157 | 0.0275 | 0.40 | 0.70 |
+| L1 | 0.037 REF | 0.037 REF | 0.940 REF | 0.940 REF |
+| b | 0.007 | 0.0106 | 0.177 | 0.270 |
+| e | 0.0197 BSC | 0.0197 BSC | 0.500 BSC | 0.500 BSC |
+| c | 0.0035 | 0.0078 | 0.090 | 0.200 |
+| S | 0.0196 REF | 0.0196 REF | 0.498 REF | 0.498 REF |
+| α | 0° | 6° | 0° | 6° |
 
 10LUMAX.EPS
 

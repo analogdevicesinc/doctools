@@ -40,18 +40,18 @@ The  HMC519LC4  is  a  high  dynamic  range  GaAs pHEMT MMIC Low Noise Amplifier
 
 ## Electrical specifications, T a = +25° C, Vdd 1, 2, 3 = +3V
 
-| Parameter                                |   Min. | Typ.    |   Max. |   Min. | Typ.    |   Max. | Units   |
-|------------------------------------------|--------|---------|--------|--------|---------|--------|---------|
-| Frequency Range                          |        | 18 - 28 |        |        | 28 - 31 |        | GHz     |
-| Gain                                     |   11.4 | 14.4    |        |   10.2 | 13.2    |        | dB      |
-| Gain Variation Over Temperature          |        | 0.016   |  0.026 |        | 0.016   |  0.026 | dB/ °C  |
-| Noise Figure                             |        | 3.5     |    5.5 |        | 3       |      5 | dB      |
-| Input Return Loss                        |        | 15      |        |        | 17      |        | dB      |
-| Output Return Loss                       |        | 20      |        |        | 22      |        | dB      |
-| Output Power for 1 dB Compression (P1dB) |      8 | 11      |        |    9.2 | 12.2    |        | dBm     |
-| Saturated Output Power (Psat)            |        | 14      |        |        | 15.4    |        | dBm     |
-| Output Third Order Intercept (IP3)       |        | 23      |        |        | 24      |        | dBm     |
-| Supply Current (Idd)                     |        | 75      |     95 |        | 75      |     95 | mA      |
+| Parameter | Min. | Typ. | Max. | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - | - | - |
+| Frequency Range |  | 18 - 28 |  |  | 28 - 31 |  | GHz |
+| Gain | 11.4 | 14.4 |  | 10.2 | 13.2 |  | dB |
+| Gain Variation Over Temperature |  | 0.016 | 0.026 |  | 0.016 | 0.026 | dB/ °C |
+| Noise Figure |  | 3.5 | 5.5 |  | 3 | 5 | dB |
+| Input Return Loss |  | 15 |  |  | 17 |  | dB |
+| Output Return Loss |  | 20 |  |  | 22 |  | dB |
+| Output Power for 1 dB Compression (P1dB) | 8 | 11 |  | 9.2 | 12.2 |  | dBm |
+| Saturated Output Power (Psat) |  | 14 |  |  | 15.4 |  | dBm |
+| Output Third Order Intercept (IP3) |  | 23 |  |  | 24 |  | dBm |
+| Supply Current (Idd) |  | 75 | 95 |  | 75 | 95 | mA |
 
 <!-- image -->
 
@@ -127,21 +127,21 @@ v05.1221
 
 ## Typical supply Current vs. Vdd
 
-| Drain Bias Voltage (Vdd1, Vdd2, Vdd3)                     | +3.5 Vdc      |
-|-----------------------------------------------------------|---------------|
-| RF Input Power (RFIN)(Vdd = +3.0 Vdc)                     | +20 dBm       |
-| Channel Temperature                                       | 175 °C        |
-| Continuous Pdiss (T= 85 °C) (derate 13 mW/°C above 85 °C) | 1.2W          |
-| Thermal Resistance (channel to package bottom)            | 76.9 °C/W     |
-| Storage Temperature                                       | -65 to 150 °C |
-| Operating Temperature                                     | -40 to 85 °C  |
-| ESD Sensitivity (HBM)                                     | Class 1B      |
+| Drain Bias Voltage (Vdd1, Vdd2, Vdd3) | +3.5 Vdc |
+| - | - |
+| RF Input Power (RFIN)(Vdd = +3.0 Vdc) | +20 dBm |
+| Channel Temperature | 175 °C |
+| Continuous Pdiss (T= 85 °C) (derate 13 mW/°C above 85 °C) | 1.2W |
+| Thermal Resistance (channel to package bottom) | 76.9 °C/W |
+| Storage Temperature | -65 to 150 °C |
+| Operating Temperature | -40 to 85 °C |
+| ESD Sensitivity (HBM) | Class 1B |
 
-|   Vdd (V) |   Idd (mA) |
-|-----------|------------|
-|       2.5 |         72 |
-|       3.0 |         75 |
-|       3.5 |         78 |
+| Vdd (V) | Idd (mA) |
+| - | - |
+| 2.5 | 72 |
+| 3.0 | 75 |
+| 3.5 | 78 |
 
 Note: Amplifier will operate over full voltage ranges shown above.
 
@@ -159,9 +159,9 @@ PKG-004840
 
 ## Package Information
 
-| Part Number   | Package Body Material   | Lead Finish      | MSL Rating   | Package Marking [2]   |
-|---------------|-------------------------|------------------|--------------|-----------------------|
-| HMC519LC4     | Alumina, White          | Gold over Nickel | MSL3 [1]     | H519 XXXX             |
+| Part Number | Package Body Material | Lead Finish | MSL Rating | Package Marking [2] |
+| - | - | - | - | - |
+| HMC519LC4 | Alumina, White | Gold over Nickel | MSL3 [1] | H519 XXXX |
 
 <!-- image -->
 
@@ -175,13 +175,13 @@ PKG-004840
 
 ## Pad Descriptions
 
-| Pad Number                | Function         | Description                                                                                       | Interface Schematic   |
-|---------------------------|------------------|---------------------------------------------------------------------------------------------------|-----------------------|
-| 1, 5 - 14, 18, 20, 22, 24 | N/C              | Not Connected                                                                                     |                       |
-| 2, 4, 15, 17              | GND              | Package bottom has exposed metal paddle that must be connected to RF/DC ground.                   |                       |
-| 3                         | RFIN             | This pad is AC coupled and matched to 50 Ohms                                                     |                       |
-| 16                        | RFOUT            | This pad is AC coupled and matched to 50 Ohms                                                     |                       |
-| 19, 21, 23                | Vdd3, Vdd2, Vdd1 | Power Supply Voltage for the amplifier. See application circuit for required external components. |                       |
+| Pad Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1, 5 - 14, 18, 20, 22, 24 | N/C | Not Connected |  |
+| 2, 4, 15, 17 | GND | Package bottom has exposed metal paddle that must be connected to RF/DC ground. |  |
+| 3 | RFIN | This pad is AC coupled and matched to 50 Ohms |  |
+| 16 | RFOUT | This pad is AC coupled and matched to 50 Ohms |  |
+| 19, 21, 23 | Vdd3, Vdd2, Vdd1 | Power Supply Voltage for the amplifier. See application circuit for required external components. |  |
 
 ## application Circuit
 
@@ -201,15 +201,15 @@ v05.1221
 
 ## List of Material for Evaluation PCB 119667  [1]
 
-| Item       | Description                  |
-|------------|------------------------------|
-| J1, J2     | 2.92mm PCB mount K-Connector |
-| J3 - J6    | DC Pin                       |
-| C1, C2, C3 | 100pF Capacitor, 0402 Pkg.   |
-| C4, C5, C6 | 1000pF Capacitor, 0603 Pkg.  |
-| C7, C8, C9 | 4.7 µF Capacitor, Tantalum   |
-| U1         | HMC519LC4 Amplifier          |
-| PCB [2]    | 11995 Evaluation PCB         |
+| Item | Description |
+| - | - |
+| J1, J2 | 2.92mm PCB mount K-Connector |
+| J3 - J6 | DC Pin |
+| C1, C2, C3 | 100pF Capacitor, 0402 Pkg. |
+| C4, C5, C6 | 1000pF Capacitor, 0603 Pkg. |
+| C7, C8, C9 | 4.7 µF Capacitor, Tantalum |
+| U1 | HMC519LC4 Amplifier |
+| PCB [2] | 11995 Evaluation PCB |
 
 - [1] Reference this number when ordering complete evaluation PCB
 

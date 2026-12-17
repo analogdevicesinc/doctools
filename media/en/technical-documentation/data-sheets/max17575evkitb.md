@@ -96,11 +96,11 @@ R4 is in kΩ.
 
 ## Table 1. Regulator Enable (EN/UVLO) Description (JU1)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17575_ OUTPUT                                        |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2*             | Connected to VIN                                           | Enabled                                                 |
-| Not installed    | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17575_ OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VIN | Enabled |
+| Not installed | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 │
 
@@ -138,13 +138,13 @@ Figure 2: Adjusting Output Voltage
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Coilcraft, Inc. | www.coilcraft.com |
-| Murata Americas | www.murata.com    |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
-| Vishay          | www.vishay.com    |
-| Onsemi          | www.onsemi.com    |
+| Vishay | www.vishay.com |
+| Onsemi | www.onsemi.com |
 
 Note:
 
@@ -156,31 +156,31 @@ Indicate that you are using the MAX17575 when contacting these component supplie
 
 ## MAX17575 5V EV System Bill of Materials
 
-|   No. | Description                                           |   Quantity | Designator        | Part Number                   |
-|-------|-------------------------------------------------------|------------|-------------------|-------------------------------|
-|     1 | 2.2uF 10%, 100V ,X7R,Ceramic capacitor (1210)         |          1 | C1                | MURATA GRM32ER72A225KA35      |
-|     2 | 22uF 10%, 10V ,X7R,Ceramic capacitor (1210)           |          1 | C2                | MURATA GRM32ER71A226K         |
-|     3 | 33uF,20%,80V,ELECT,10mm                               |          1 | C3                | PANASONIC EEE-FK1K330P        |
-|     4 | 4.7uF 10%, 10V ,X7R,Ceramic capacitor (0805)          |          1 | C4                | TDK C2012X7R1A475K085AC       |
-|     5 | 5600pF,10%,50V,X7R,0402,Ceramic capacitor(0402)       |          1 | C5                | KEMET C0402C562K5RAC          |
-|     6 | 0.1uF,10%,50V,X7R, Ceramic capacitor(0402)            |          2 | C6,C7             | MURATA GRM155R71H104KE14      |
-|     7 | 47pF,10%,50V,X7R,0402,Ceramic capacitor(0402)         |          1 | C8                | MURATA GRM1555C1H470JA01      |
-|     8 | 100pF,10%,50V,X7R,0402,Ceramic capacitor(0402)        |          1 | C9                | KEMET C0402C101K5GAC          |
-|     9 | 0.1uF,10%,100V,X7R,0603,Ceramic capacitor(0603)       |          1 | C10               | MURATA GRM188R72A104KA35      |
-|    10 | Diode PIV=20V; IF=0.5A                                |          1 | D1                | ONSEMICONDUCTOR NSR05F20NXT5G |
-|    11 | 3-pin header (36-pin header 0.1' centers )            |          1 | JU1               | Sullins: PTC36SAAN            |
-|    12 | INDUCTOR, 15uH, 6A                                    |          1 | L1                | COILCRAFT XAL6060-153ME       |
-|    13 | RES+,3.32MOHM,1%,0603                                 |          1 | R1                | Any                           |
-|    14 | RES+,604K OHM,1%,0603                                 |          1 | R2                | Any                           |
-|    15 | RES+,75K OHM,1%,0402                                  |          1 | R3                | Any                           |
-|    16 | RES+, 16.2KOHM,1%,0402                                |          1 | R4                | Any                           |
-|    17 | RES+, 4.7OHM,1%,0402                                  |          1 | R5                | Any                           |
-|    18 | RES+,10K OHM,1%,0402                                  |          1 | R6                | Any                           |
-|    19 | RES+,40.2K OHM,1%,0402                                |          1 | R7                | Any                           |
-|    20 | RES+,1K OHM,1%,0402                                   |          1 | R8                | Any                           |
-|    21 | Buck Converter MAX17575ATC+                           |          1 | U1                | MAX17575ATC+                  |
-|    22 | 3 pin headers                                         |          1 | See Jumper Table1 | SULLINS STC02SYAN             |
-|    23 | VIN, PGND, SGND, VOUT, PGND2, RESET, EN/UVLO, RT/SYNC |          8 | Test Loops        | WEICO WIRE 9020 BUSS          |
+| No. | Description | Quantity | Designator | Part Number |
+| - | - | - | - | - |
+| 1 | 2.2uF 10%, 100V ,X7R,Ceramic capacitor (1210) | 1 | C1 | MURATA GRM32ER72A225KA35 |
+| 2 | 22uF 10%, 10V ,X7R,Ceramic capacitor (1210) | 1 | C2 | MURATA GRM32ER71A226K |
+| 3 | 33uF,20%,80V,ELECT,10mm | 1 | C3 | PANASONIC EEE-FK1K330P |
+| 4 | 4.7uF 10%, 10V ,X7R,Ceramic capacitor (0805) | 1 | C4 | TDK C2012X7R1A475K085AC |
+| 5 | 5600pF,10%,50V,X7R,0402,Ceramic capacitor(0402) | 1 | C5 | KEMET C0402C562K5RAC |
+| 6 | 0.1uF,10%,50V,X7R, Ceramic capacitor(0402) | 2 | C6,C7 | MURATA GRM155R71H104KE14 |
+| 7 | 47pF,10%,50V,X7R,0402,Ceramic capacitor(0402) | 1 | C8 | MURATA GRM1555C1H470JA01 |
+| 8 | 100pF,10%,50V,X7R,0402,Ceramic capacitor(0402) | 1 | C9 | KEMET C0402C101K5GAC |
+| 9 | 0.1uF,10%,100V,X7R,0603,Ceramic capacitor(0603) | 1 | C10 | MURATA GRM188R72A104KA35 |
+| 10 | Diode PIV=20V; IF=0.5A | 1 | D1 | ONSEMICONDUCTOR NSR05F20NXT5G |
+| 11 | 3-pin header (36-pin header 0.1' centers ) | 1 | JU1 | Sullins: PTC36SAAN |
+| 12 | INDUCTOR, 15uH, 6A | 1 | L1 | COILCRAFT XAL6060-153ME |
+| 13 | RES+,3.32MOHM,1%,0603 | 1 | R1 | Any |
+| 14 | RES+,604K OHM,1%,0603 | 1 | R2 | Any |
+| 15 | RES+,75K OHM,1%,0402 | 1 | R3 | Any |
+| 16 | RES+, 16.2KOHM,1%,0402 | 1 | R4 | Any |
+| 17 | RES+, 4.7OHM,1%,0402 | 1 | R5 | Any |
+| 18 | RES+,10K OHM,1%,0402 | 1 | R6 | Any |
+| 19 | RES+,40.2K OHM,1%,0402 | 1 | R7 | Any |
+| 20 | RES+,1K OHM,1%,0402 | 1 | R8 | Any |
+| 21 | Buck Converter MAX17575ATC+ | 1 | U1 | MAX17575ATC+ |
+| 22 | 3 pin headers | 1 | See Jumper Table1 | SULLINS STC02SYAN |
+| 23 | VIN, PGND, SGND, VOUT, PGND2, RESET, EN/UVLO, RT/SYNC | 8 | Test Loops | WEICO WIRE 9020 BUSS |
 
 ## MAX17575 5V EV System Schematic
 
@@ -206,8 +206,8 @@ MAX17575 5V EV Kit-Top
 
 #Denotes RoHS compliant.
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17575EVKITB# | EV KIT |
 
 │
@@ -216,10 +216,10 @@ MAX17575 5V EV Kit-Top
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 1/17            | Initial release                                                                                             | -               |
-|                 1 | 6/17            | Updated the Adjusting Output Voltage section, Table 1 title, Bill of Materials , Schematics, and PCB Layout | 2, 5-7          |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/17 | Initial release | - |
+| 1 | 6/17 | Updated the Adjusting Output Voltage section, Table 1 title, Bill of Materials , Schematics, and PCB Layout | 2, 5-7 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -11,17 +11,17 @@ The MAX4889B EV kit can also be used to evaluate the MAX4889C. Contact the facto
 
 ## Component List
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                          |
-|------------------------------------|-------|----------------------------------------------------------------------|
-| C1, C2, C6, C8, C10, C12, C14, C16 |     8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K  |
-| C3, C4, C5, C7, C9, C11, C13, C15  |     8 | 1000pF ±10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61C102K |
-| C17                                |     1 | 10µF ±10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K    |
-| JU1                                |     1 | 3-pin header                                                         |
-| P1-P12                             |    12 | Edge-mount receptacle, SMA connectors                                |
-| R1, R2                             |     2 | 49.9 Ω ±1% resistors (0402)                                          |
-| U1                                 |     1 | 5.0Gbps PCIe passive switch (42 TQFN-EP*) Maxim MAX4889BETO+         |
-| -                                  |     1 | Shunt                                                                |
-| -                                  |     1 | PCB: MAX4889B Evaluation Kit+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C6, C8, C10, C12, C14, C16 | 8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| C3, C4, C5, C7, C9, C11, C13, C15 | 8 | 1000pF ±10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61C102K |
+| C17 | 1 | 10µF ±10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K |
+| JU1 | 1 | 3-pin header |
+| P1-P12 | 12 | Edge-mount receptacle, SMA connectors |
+| R1, R2 | 2 | 49.9 Ω ±1% resistors (0402) |
+| U1 | 1 | 5.0Gbps PCIe passive switch (42 TQFN-EP*) Maxim MAX4889BETO+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX4889B Evaluation Kit+ |
 
 ## Features
 
@@ -33,8 +33,8 @@ The MAX4889B EV kit can also be used to evaluate the MAX4889C. Contact the facto
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4889BEVKIT+ | EV Kit |
 
 ## Quick Start
@@ -59,8 +59,8 @@ The MAX4889B EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                      |
-|----------------------------------------|--------------|------------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata- northamerica.com |
 
 Note: Indicate that you are using the MAX4889B when contacting this component supplier.
@@ -109,10 +109,10 @@ Table 1 shows the control input for SEL. The MAX4889B EV kit  default  setting  
 
 ## Table 1. SEL Control Input (JU1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                          |
-|----------|------------------|------------------------------------------------------|
-| JU1      | 1-2              | Selects signal path between AIN_ and AOUTB_ channels |
-| JU1      | 2-3*             | Selects signal path between AIN_ and AOUTA_ channels |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Selects signal path between AIN_ and AOUTB_ channels |
+| JU1 | 2-3* | Selects signal path between AIN_ and AOUTA_ channels |
 
 *Default position.
 

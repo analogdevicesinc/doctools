@@ -9,38 +9,38 @@ Contact MaximDirect sales at 888-629-4642 to check on pricing and availability f
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | WEBSITE                   |
-|---------------|--------------|---------------------------|
-| Coilcraft     | 800-322-2645 | www.coilcraft.com         |
-| Digi-Key      | 800-344-4539 | www.digikey.com           |
-| Johnson       | 507-833-8822 | www.johnsoncomponents.com |
-| Mini-Circuits | 718-934-4500 | www.minicircuits.com      |
-| Murata        | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 800-322-2645 | www.coilcraft.com |
+| Digi-Key | 800-344-4539 | www.digikey.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Murata | 770-436-1300 | www.murata.com |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                            |
-|--------------------|-------|------------------------------------------------------------------------|
-| C1, C4             |     2 | 33pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H330J      |
-| C2, C3             |     2 | 3.9pF ±0.25pF, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H3R9C |
-| C5, C6, C9, C10    |     4 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J     |
-| C7, C8             |     2 | 15pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H150J      |
-| C11, C12           |     2 | 0.033µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E333K  |
-| C13, C16, C17, C20 |     4 | 220pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H221J     |
-| C14, C15, C18, C19 |     4 | 330pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H331J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 33pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H330J |
+| C2, C3 | 2 | 3.9pF ±0.25pF, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H3R9C |
+| C5, C6, C9, C10 | 4 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H101J |
+| C7, C8 | 2 | 15pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H150J |
+| C11, C12 | 2 | 0.033µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E333K |
+| C13, C16, C17, C20 | 4 | 220pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H221J |
+| C14, C15, C18, C19 | 4 | 330pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H331J |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| L1-L4         |     4 | 560nH ±5% wire-wound inductors (1008) Coilcraft 1008CS-561XJBC               |
-| R1, R2        |     2 | 267 Ω ±1% resistors (0603)                                                   |
-| R3-R6         |     4 | 137 Ω ±1% resistors (0603)                                                   |
-| R7            |     1 | 47k Ω ±5% resistor (0603)                                                    |
-| J1-J6         |     6 | PC board edge-mount SMA RF connectors (flat tab launch) Johnson 142-0741-856 |
-| T1, T2        |     1 | 4:1 transformers (200:50) Mini-Circuits TC4-1W-7A                            |
-| TP1           |     1 | Large test point for 0.063in PC board (red) Mouser 151-107                   |
-| TP2           |     1 | Large test point for 0.063in PC board (black) Mouser 151-103                 |
-| TP3           |     1 | Large test point for 0.063in PC board (white) Mouser 151-101                 |
-| U1            |     1 | MAX9981EGX-T*                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1-L4 | 4 | 560nH ±5% wire-wound inductors (1008) Coilcraft 1008CS-561XJBC |
+| R1, R2 | 2 | 267 Ω ±1% resistors (0603) |
+| R3-R6 | 4 | 137 Ω ±1% resistors (0603) |
+| R7 | 1 | 47k Ω ±5% resistor (0603) |
+| J1-J6 | 6 | PC board edge-mount SMA RF connectors (flat tab launch) Johnson 142-0741-856 |
+| T1, T2 | 1 | 4:1 transformers (200:50) Mini-Circuits TC4-1W-7A |
+| TP1 | 1 | Large test point for 0.063in PC board (red) Mouser 151-107 |
+| TP2 | 1 | Large test point for 0.063in PC board (black) Mouser 151-103 |
+| TP3 | 1 | Large test point for 0.063in PC board (white) Mouser 151-101 |
+| U1 | 1 | MAX9981EGX-T* |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -66,8 +66,8 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | IC PACKAGE             |
-|--------------|--------------------|------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9981EVKIT | -40 ° C to +85 ° C | 36 QFN-EP* (6mm × 6mm) |
 
 ## MAX9981 Evaluation Kit
@@ -99,16 +99,16 @@ This procedure is specific to operation with an RF input frequency range of 825M
 
 ## Table 1. Test Equipment Required
 
-| EQUIPMENT          |   QTY | DESCRIPTION                    |
-|--------------------|-------|--------------------------------|
-| HP E3631A          |     1 | DC power supply                |
-| Fluke 75 series II |     1 | Digital multimeter (ammeter)   |
-| HP/Agilent 8648B   |     3 | RF signal generators           |
-| HP 437B            |     1 | RF power meter                 |
-| HP 8561            |     1 | Spectrum analyzer              |
-| HP 8482A           |     1 | High-power sensor (power head) |
-| 3dB pad            |     4 | 3dB attenuators                |
-| 50 Ω termination   |     2 | 50 Ω (1W) terminations         |
+| EQUIPMENT | QTY | DESCRIPTION |
+| - | - | - |
+| HP E3631A | 1 | DC power supply |
+| Fluke 75 series II | 1 | Digital multimeter (ammeter) |
+| HP/Agilent 8648B | 3 | RF signal generators |
+| HP 437B | 1 | RF power meter |
+| HP 8561 | 1 | Spectrum analyzer |
+| HP 8482A | 1 | High-power sensor (power head) |
+| 3dB pad | 4 | 3dB attenuators |
+| 50 Ω termination | 2 | 50 Ω (1W) terminations |
 
 - 8) Connect this 3dB pad to the EV kit's IFMAIN connector, and connect a cable from the pad to the spectrum analyzer.
 - 9) Connect a 50 Ω terminator to the unused RF input and IF output.

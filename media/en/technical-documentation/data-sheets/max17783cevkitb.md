@@ -106,10 +106,10 @@ The MAX17783CEVKITB# PCB has designated footprints for  the  placement  of  cond
 
 ## Table 1. Converter EN/UVLO Jumper (JU1) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | OUTPUT                                                                |
-|------------------|------------------------------------------------------------|-----------------------------------------------------------------------|
-| Not installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level is set by the resistor-divider between IN and GND |
-| 1-2              | Connected to GND                                           | Disabled                                                              |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| Not installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level is set by the resistor-divider between IN and GND |
+| 1-2 | Connected to GND | Disabled |
 
 * Default position.
 
@@ -169,15 +169,15 @@ Frequency in Hz
 
 ## Component Suppliers
 
-| SUPPLIER            | WEBSITE                |
-|---------------------|------------------------|
-| Coilcraft, Inc.     | www.coilcraft.com      |
-| Murata Americas     | www.murataamericas.com |
-| Panasonic Corp.     | www.panasonic.com      |
-| SullinsCorp         | www.sullinscorp.com    |
-| Diodes Incorporated | www.diodes.com         |
-| Onsemi              | www.onsemi.com         |
-| TDK Corp.           | www.tdk.com            |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| Murata Americas | www.murataamericas.com |
+| Panasonic Corp. | www.panasonic.com |
+| SullinsCorp | www.sullinscorp.com |
+| Diodes Incorporated | www.diodes.com |
+| Onsemi | www.onsemi.com |
+| TDK Corp. | www.tdk.com |
 
 Note: Indicate that you are using the MAX17783C when contacting these component suppliers.
 
@@ -187,50 +187,50 @@ in 5V Output-Voltage Application
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17783CEVKITB# | EV Kit |
 
 # Denotes RoHS compliance.
 
 ## MAX17783C EV Kit Bill of Materials
 
-|   S.No | DESIGNATOR       | DESCRIPTION                                                 |   QUANTITY | MANUFACTURER PART NUMBER       |
-|--------|------------------|-------------------------------------------------------------|------------|--------------------------------|
-|      1 | C1, C8, C18, C19 | 150pF, 5%, 100V, COG,Ceramic capacitor (0402)               |          4 | TDK C1005C0G2A151J050BA        |
-|      2 | C3, C10          | 0.1μF, 10%, 100V, X7R,Ceramic capacitor (0603)              |          2 | MURATA GRM188R72A104KA35       |
-|      3 | C6               | 33uF, 20%, 80V, Electrolytic capacitor                      |          1 | PANASONIC EEE-FK1K330P         |
-|      4 | C7               | 4.7μF, 10%, 100V, X7R,Ceramic capacitor (1206)              |          1 | MURATA GRM31CZ72A475KE11       |
-|      5 | C11              | 5600pF, 10%, 25V, X7R,Ceramic capacitor (0402)              |          1 | MURATA GRM155R71E562KA01       |
-|      6 | C12, C20         | 0.1μF, 10%, 16V, X7R,Ceramic capacitor (0402)               |          2 | MURATA GRM155R71C104KA88       |
-|      7 | C13              | 2.2μF, 10%, 10V, X7R,Ceramic capacitor (0603)               |          1 | MURATA GRM188R71A225KE15       |
-|      8 | C14              | 100pF,10%,50V,X7R,0402,Ceramic capacitor(0402)              |          1 | MURATA GRM1555C1H101JA01D      |
-|      9 | C15              | 47pF,10%,50V,X7R,0402,Ceramic capacitor(0402)               |          1 | MURATA GRM1555C1H470JA01       |
-|     10 | C16              | 22μF, 10%, 16V, X7R,Ceramic capacitor (1210)                |          1 | MURATA GRM32ER71C226KEA8       |
-|     11 | D1               | 70V, 0.07A, Schottky Barrier Diode, SMT (SOD-923)           |          1 | ON SEMICONDUCTOR NSR0170P2T5G  |
-|     12 | D2               | 80V, 3A, Schottky Barrier Rectifier, SMT (SMB)              |          1 | DIODES INCORPORATED B380B-13-F |
-|     13 | D3               | 20V, 0.5A, Schottky Barrier Diode, SMT (DSN2)               |          1 | ON SEMICONDUCTOR NSR05F20NXT5G |
-|     14 | L1               | INDUCTOR, 8.2μH, 4.5A (5.5mm X 5.5mm)                       |          1 | COILCRAFT XAL5050-822ME        |
-|     15 | R1               | 3.32MΩ, ±1%, 1/10W, Resistor (0603)                         |          1 |                                |
-|     16 | R2               | 787kΩ, ±1%, 1/10W, Resistor (0603)                          |          1 |                                |
-|     17 | R3               | 221kΩ, ±1%, 1/16W, Resistor (0402)                          |          1 |                                |
-|     18 | R4               | 48.7kΩ, ±1%, 1/16W, Resistor (0402)                         |          1 |                                |
-|     19 | R5               | 40.2kΩ, ±1%, 1/16W, Resistor (0402)                         |          1 |                                |
-|     20 | R6               | 10kΩ, ±1%, 1/16W, Resistor (0402)                           |          1 |                                |
-|     21 | R7               | 1kΩ, ±1%, 1/16W, Resistor (0402)                            |          1 |                                |
-|     22 | U1               | Asynchronous Buck Converter, MAX17783C, 10 TDFN (3mm x 3mm) |          1 | MAXIM MAX17783CATB+            |
-|     23 | JU1              | Connector Header Through Hole 2 position 0.050" (1.27mm)    |          1 | SULLINS GRPB021VWVN-RC         |
-|     24 | SU1              | Jumper Socket (1.27mm)                                      |          1 | HARWIN M50-2030005             |
-|     25 | C4, C5           | OPTIONAL: 4.7μF, 10%, 100V, X7R,Ceramic capacitor (1206)    |          2 | MURATA GRM31CZ72A475KE11       |
-|     26 | L2               | OPTIONAL: INDUCTOR, 15μH, 2.2A (4mm x 4mm)                  |          1 | COILCRAFT XAL4040-153ME        |
-|     27 | C2               | OPEN: Capacitor (0603)                                      |          0 | N/A                            |
-|     28 | C9, C17          | OPEN: Capacitor (0402)                                      |          0 | N/A                            |
-|     29 | C21              | OPEN: Capacitor (1206)                                      |          0 | N/A                            |
+| S.No | DESIGNATOR | DESCRIPTION | QUANTITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C1, C8, C18, C19 | 150pF, 5%, 100V, COG,Ceramic capacitor (0402) | 4 | TDK C1005C0G2A151J050BA |
+| 2 | C3, C10 | 0.1μF, 10%, 100V, X7R,Ceramic capacitor (0603) | 2 | MURATA GRM188R72A104KA35 |
+| 3 | C6 | 33uF, 20%, 80V, Electrolytic capacitor | 1 | PANASONIC EEE-FK1K330P |
+| 4 | C7 | 4.7μF, 10%, 100V, X7R,Ceramic capacitor (1206) | 1 | MURATA GRM31CZ72A475KE11 |
+| 5 | C11 | 5600pF, 10%, 25V, X7R,Ceramic capacitor (0402) | 1 | MURATA GRM155R71E562KA01 |
+| 6 | C12, C20 | 0.1μF, 10%, 16V, X7R,Ceramic capacitor (0402) | 2 | MURATA GRM155R71C104KA88 |
+| 7 | C13 | 2.2μF, 10%, 10V, X7R,Ceramic capacitor (0603) | 1 | MURATA GRM188R71A225KE15 |
+| 8 | C14 | 100pF,10%,50V,X7R,0402,Ceramic capacitor(0402) | 1 | MURATA GRM1555C1H101JA01D |
+| 9 | C15 | 47pF,10%,50V,X7R,0402,Ceramic capacitor(0402) | 1 | MURATA GRM1555C1H470JA01 |
+| 10 | C16 | 22μF, 10%, 16V, X7R,Ceramic capacitor (1210) | 1 | MURATA GRM32ER71C226KEA8 |
+| 11 | D1 | 70V, 0.07A, Schottky Barrier Diode, SMT (SOD-923) | 1 | ON SEMICONDUCTOR NSR0170P2T5G |
+| 12 | D2 | 80V, 3A, Schottky Barrier Rectifier, SMT (SMB) | 1 | DIODES INCORPORATED B380B-13-F |
+| 13 | D3 | 20V, 0.5A, Schottky Barrier Diode, SMT (DSN2) | 1 | ON SEMICONDUCTOR NSR05F20NXT5G |
+| 14 | L1 | INDUCTOR, 8.2μH, 4.5A (5.5mm X 5.5mm) | 1 | COILCRAFT XAL5050-822ME |
+| 15 | R1 | 3.32MΩ, ±1%, 1/10W, Resistor (0603) | 1 |  |
+| 16 | R2 | 787kΩ, ±1%, 1/10W, Resistor (0603) | 1 |  |
+| 17 | R3 | 221kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 18 | R4 | 48.7kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 19 | R5 | 40.2kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 20 | R6 | 10kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 21 | R7 | 1kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 22 | U1 | Asynchronous Buck Converter, MAX17783C, 10 TDFN (3mm x 3mm) | 1 | MAXIM MAX17783CATB+ |
+| 23 | JU1 | Connector Header Through Hole 2 position 0.050" (1.27mm) | 1 | SULLINS GRPB021VWVN-RC |
+| 24 | SU1 | Jumper Socket (1.27mm) | 1 | HARWIN M50-2030005 |
+| 25 | C4, C5 | OPTIONAL: 4.7μF, 10%, 100V, X7R,Ceramic capacitor (1206) | 2 | MURATA GRM31CZ72A475KE11 |
+| 26 | L2 | OPTIONAL: INDUCTOR, 15μH, 2.2A (4mm x 4mm) | 1 | COILCRAFT XAL4040-153ME |
+| 27 | C2 | OPEN: Capacitor (0603) | 0 | N/A |
+| 28 | C9, C17 | OPEN: Capacitor (0402) | 0 | N/A |
+| 29 | C21 | OPEN: Capacitor (1206) | 0 | N/A |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| Jumper                 | Shunt Position         |
-| JU1                    | Not Installed          |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| Jumper | Shunt Position |
+| JU1 | Not Installed |
 
 ## Evaluates: MAX17783C in 5V Output-Voltage Application
 
@@ -274,10 +274,10 @@ MAX17783C EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                         | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 7/20            | Initial release                                                                                                                                                                                     | -               |
-|                 1 | 3/21            | Updated the General Description , Enable/Undervoltage-Lockout (EN/UVLO) Programming , Electromagnetic Interference (EMI) and Component Suppliers sections, and Table 1; replaced TOC09; added TOC14 | 1-2, 4-9        |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/20 | Initial release | - |
+| 1 | 3/21 | Updated the General Description , Enable/Undervoltage-Lockout (EN/UVLO) Programming , Electromagnetic Interference (EMI) and Component Suppliers sections, and Table 1; replaced TOC09; added TOC14 | 1-2, 4-9 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/w.maximintegrated.com/en/storefront/storefront.html.
 

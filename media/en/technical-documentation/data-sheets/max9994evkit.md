@@ -11,13 +11,13 @@ Contact  MaximDirect  sales  at  888-629-4642  for  pricing and availability on 
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                           |
-|--------------------------|-------|-----------------------------------------------------------------------|
-| C1                       |     1 | 4.0pF ±0.25pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H4R0C |
-| C2, C6, C7, C8, C10, C12 |     6 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J     |
-| C3, C5, C9, C11          |     4 | 0.01μF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K  |
-| C4                       |     1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J      |
-| C13, C14                 |     2 | 150pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H151J    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.0pF ±0.25pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H4R0C |
+| C2, C6, C7, C8, C10, C12 | 6 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C3, C5, C9, C11 | 4 | 0.01μF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C4 | 1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J |
+| C13, C14 | 2 | 150pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H151J |
 
 Evaluates: MAX9994
 
@@ -39,8 +39,8 @@ Evaluates: MAX9994
 
 ## Ordering Information
 
-| PART          | TEMP RANGE             | PIN-PACKAGE     |
-|---------------|------------------------|-----------------|
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
 | MAX9994EVKIT# | T C = -40°C to +85°C** | 20 Thin QFN-EP* |
 
 *EP = Exposed paddle.
@@ -49,28 +49,28 @@ Evaluates: MAX9994
 
 #Denotes RoHS compliance with exemption.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                 |
-|----------------|-------|-----------------------------------------------------------------------------|
-| C15            |     1 | 150pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H151J           |
-| J1, J2, J3, J4 |     4 | PC board edge-mount SMARF connectors (flat-tab launch) Johnson 142-0741-856 |
-| L1, L2         |     2 | 470nH ±5% wire-wound inductors (0805) Coilcraft 0805CS-471X_E_              |
-| L3             |     1 | 10nH ±5% wire-wound inductor (0603) Coilcraft 0603CS-10NXJBC                |
-| R1             |     1 | 806Ω±1% resistor (0603) Any                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15 | 1 | 150pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H151J |
+| J1, J2, J3, J4 | 4 | PC board edge-mount SMARF connectors (flat-tab launch) Johnson 142-0741-856 |
+| L1, L2 | 2 | 470nH ±5% wire-wound inductors (0805) Coilcraft 0805CS-471X_E_ |
+| L3 | 1 | 10nH ±5% wire-wound inductor (0603) Coilcraft 0603CS-10NXJBC |
+| R1 | 1 | 806Ω±1% resistor (0603) Any |
 
 <!-- image -->
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R2            |     1 | 549Ω ±1% resistor (0603) Any                                                                                                                                                                                                      |
-| R3            |     1 | 7.15Ω ±1% resistor (1206) Digi-Key 311-7.15FCT-ND                                                                                                                                                                                 |
-| R4            |     1 | 47kΩ ±5% resistor (0603)                                                                                                                                                                                                          |
-| T1            |     1 | 4:1 transformer (200:50) Mini Circuits TC4-1W-7A                                                                                                                                                                                  |
-| TP1           |     1 | Large test point for 0.062in PC board (red)                                                                                                                                                                                       |
-| TP2           |     1 | Large test point for 0.062in PC board (black)                                                                                                                                                                                     |
-| TP3           |     1 | Large test point for 0.062in PC board (white)                                                                                                                                                                                     |
-| U1            |     1 | Active mixer IC (5mm x 5mm, 20-pin QFN, EP) Maxim MAX9994ETP NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 549Ω ±1% resistor (0603) Any |
+| R3 | 1 | 7.15Ω ±1% resistor (1206) Digi-Key 311-7.15FCT-ND |
+| R4 | 1 | 47kΩ ±5% resistor (0603) |
+| T1 | 1 | 4:1 transformer (200:50) Mini Circuits TC4-1W-7A |
+| TP1 | 1 | Large test point for 0.062in PC board (red) |
+| TP2 | 1 | Large test point for 0.062in PC board (black) |
+| TP3 | 1 | Large test point for 0.062in PC board (white) |
+| U1 | 1 | Active mixer IC (5mm x 5mm, 20-pin QFN, EP) Maxim MAX9994ETP NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
 
 ## Quick Start
 
@@ -167,13 +167,13 @@ Retuning for a different IF is as simple as scaling the values of the IF pullup 
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | WEBSITE                   |
-|---------------|--------------|---------------------------|
-| Coilcraft     | 800-322-2645 | www.coilcraft.com         |
-| Digi-Key      | 800-344-4539 | www.digikey.com           |
-| Johnson       | 507-833-8822 | www.johnsoncomponents.com |
-| Mini-Circuits | 718-934-4500 | www.minicircuits.com      |
-| Murata        | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 800-322-2645 | www.coilcraft.com |
+| Digi-Key | 800-344-4539 | www.digikey.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX9994 when contacting these component suppliers.
 
@@ -239,11 +239,11 @@ Figure 10. MAX9994 EV Kit PC Board Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                     | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------|-----------------|
-|                 0 | 11/04           | Initial Release                                 | -               |
-|                 1 | 1/21            | Updated Ordering Information and Component List | 1, 2            |
-|                 2 | 3/21            | Updated Ordering Information                    | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/04 | Initial Release | - |
+| 1 | 1/21 | Updated Ordering Information and Component List | 1, 2 |
+| 2 | 3/21 | Updated Ordering Information | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

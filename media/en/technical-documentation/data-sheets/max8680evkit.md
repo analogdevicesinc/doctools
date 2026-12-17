@@ -5,18 +5,18 @@ The MAX8680 evaluation kit (EV kit) is a fully assembled and tested printed-circ
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8680EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                                                   |
-|---------------------------|-------|---------------------------------------------------------------------------------------------------------------|
-| C1-C4                     |     4 | 22µF ±10%, 6.3V X5R ceramic capacitors (1206) AVX 12066D226KAT KEMET C1206C226K9PAC Taiyo Yuden JMK316BJ226KL |
-| C5, C11, C18              |     3 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K                                            |
-| C6, C7, C9, C10, C12, C13 |     6 | 10µF ±10%, 6.3V X5R ceramic capacitors (1206) AVX 12066D106KAT KEMET C1206C106K9PAC Taiyo Yuden JMK316BJ106KD |
-| C8                        |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106K Murata GRM219R60J106K                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 22µF ±10%, 6.3V X5R ceramic capacitors (1206) AVX 12066D226KAT KEMET C1206C226K9PAC Taiyo Yuden JMK316BJ226KL |
+| C5, C11, C18 | 3 | 1µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K |
+| C6, C7, C9, C10, C12, C13 | 6 | 10µF ±10%, 6.3V X5R ceramic capacitors (1206) AVX 12066D106KAT KEMET C1206C106K9PAC Taiyo Yuden JMK316BJ106KD |
+| C8 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106K Murata GRM219R60J106K |
 
 True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
@@ -48,14 +48,14 @@ True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C14, C16      |     2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K                   |
-| C15           |     1 | 3.3µF ±20%, 16V tantalum capacitor (3216) NEC/TOKIN PSLAIC335M Murata GRM216R61E105K |
-| C17           |     1 | 2.2µF ±10%, 25V X5R ceramic capacitor (0805) Murata GRM219R61E225K                   |
-| C19           |     1 | 4.7µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM219R61A475K                   |
-| C20, C21      |     2 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K                     |
-| C22           |     0 | Not installed, capacitor (0402)                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14, C16 | 2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K |
+| C15 | 1 | 3.3µF ±20%, 16V tantalum capacitor (3216) NEC/TOKIN PSLAIC335M Murata GRM216R61E105K |
+| C17 | 1 | 2.2µF ±10%, 25V X5R ceramic capacitor (0805) Murata GRM219R61E225K |
+| C19 | 1 | 4.7µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM219R61A475K |
+| C20, C21 | 2 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K |
+| C22 | 0 | Not installed, capacitor (0402) |
 
 1
 
@@ -63,50 +63,50 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX8680 Evaluation Kit
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                                                                                |
-|------------------------------------------------|-------|--------------------------------------------------------------------------------------------|
-| D1, D2, D3                                     |     3 | 40V, 500mA Schottky diodes (SOD123) Central Semiconductor CMHSH5-4                         |
-| D4, D5                                         |     0 | Not installed, white LEDs                                                                  |
-| D6-D9                                          |     4 | Surface-mounted white LEDs Nichia NSCW215T                                                 |
-| JU1, ONBST, ONINV, ONLED, ONM, ONSD, ONSU, ONZ |     8 | 2-pin headers                                                                              |
-| JU2-JU7                                        |     0 | Not installed, jumpers JU2, JU4, and JU7 are PCB trace (short); JU3, JU5, and JU6 are open |
-| L1                                             |     1 | 2µH inductor, 2.33A, 28m Ω TOKO D62LCB A918CY-2R0M                                         |
-| L2-L4, L7                                      |     4 | 4.7µH inductors, 1.3A, 70m Ω TOKO DE2818C 1072AS-4R7M                                      |
-| L5                                             |     1 | 10µH inductor, 0.95A, 150m Ω TOKO DE2818C 1072AS-100M                                      |
-| L6                                             |     1 | 3.3µH inductor, 1.6A, 50m Ω TOKO DE2818C 1072AS-3R3M                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1, D2, D3 | 3 | 40V, 500mA Schottky diodes (SOD123) Central Semiconductor CMHSH5-4 |
+| D4, D5 | 0 | Not installed, white LEDs |
+| D6-D9 | 4 | Surface-mounted white LEDs Nichia NSCW215T |
+| JU1, ONBST, ONINV, ONLED, ONM, ONSD, ONSU, ONZ | 8 | 2-pin headers |
+| JU2-JU7 | 0 | Not installed, jumpers JU2, JU4, and JU7 are PCB trace (short); JU3, JU5, and JU6 are open |
+| L1 | 1 | 2µH inductor, 2.33A, 28m Ω TOKO D62LCB A918CY-2R0M |
+| L2-L4, L7 | 4 | 4.7µH inductors, 1.3A, 70m Ω TOKO DE2818C 1072AS-4R7M |
+| L5 | 1 | 10µH inductor, 0.95A, 150m Ω TOKO DE2818C 1072AS-100M |
+| L6 | 1 | 3.3µH inductor, 1.6A, 50m Ω TOKO DE2818C 1072AS-3R3M |
 
 ## Component List (continued)
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                   |
-|---------------------------|-------|-------------------------------------------------------------------------------|
-| R1                        |     1 | 402k Ω ±1% resistor (0402)                                                    |
-| R2, R6, R8, R10, R12, R14 |     6 | 100k Ω ±1% resistors (0402)                                                   |
-| R3                        |     1 | 23.2k Ω ±1% resistor (0402)                                                   |
-| R4                        |     1 | 10k Ω ±1% resistor (0402)                                                     |
-| R5                        |     1 | 80.6k Ω ±1% resistor (0402)                                                   |
-| R7                        |     1 | 150k Ω ±1% resistor (0402)                                                    |
-| R9                        |     1 | 1.6M Ω ±1% resistor (0402)                                                    |
-| R11                       |     1 | 1.40M Ω ±1% resistor (0402)                                                   |
-| R13                       |     1 | 604k Ω ±1% resistor (0402)                                                    |
-| R15                       |     1 | 10 Ω ±1% resistor (0603)                                                      |
-| R16                       |     1 | 100k Ω ±1% resistor (0402)                                                    |
-| R17                       |     1 | 100 Ω ±1% resistor (0603)                                                     |
-| U1                        |     1 | Power-management IC (40-pin thin QFN-EP, 5mm x 5mm x 0.8mm) Maxim MAX8680ETL+ |
-| -                         |     1 | PCB: MAX8680 Evaluation Kit+                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 402k Ω ±1% resistor (0402) |
+| R2, R6, R8, R10, R12, R14 | 6 | 100k Ω ±1% resistors (0402) |
+| R3 | 1 | 23.2k Ω ±1% resistor (0402) |
+| R4 | 1 | 10k Ω ±1% resistor (0402) |
+| R5 | 1 | 80.6k Ω ±1% resistor (0402) |
+| R7 | 1 | 150k Ω ±1% resistor (0402) |
+| R9 | 1 | 1.6M Ω ±1% resistor (0402) |
+| R11 | 1 | 1.40M Ω ±1% resistor (0402) |
+| R13 | 1 | 604k Ω ±1% resistor (0402) |
+| R15 | 1 | 10 Ω ±1% resistor (0603) |
+| R16 | 1 | 100k Ω ±1% resistor (0402) |
+| R17 | 1 | 100 Ω ±1% resistor (0603) |
+| U1 | 1 | Power-management IC (40-pin thin QFN-EP, 5mm x 5mm x 0.8mm) Maxim MAX8680ETL+ |
+| - | 1 | PCB: MAX8680 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE               |
-|-----------------------------|--------------|-----------------------|
-| AVX Corp.                   | 843-448-9411 | www.avx.com           |
-| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com   |
-| KEMET Corp.                 | 864-963-6300 | www.kemet.com         |
-| Murata Mfg. Co., Ltd.       | 814-237-1431 | www.murata.com        |
-| NEC/TOKIN Corp.             | 408-324-1790 | www.nec-tokin.com     |
-| Nichia Corp.                | 248-349-9800 | www.nichia.com        |
-| Taiyo Yuden                 | 847-925-0888 | www.t-yuden.com       |
-| TDK Corp.                   | 847-803-6100 | www.component.tdk.com |
-| TOKO                        | 847-297-0070 | www.toko.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-448-9411 | www.avx.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Murata Mfg. Co., Ltd. | 814-237-1431 | www.murata.com |
+| NEC/TOKIN Corp. | 408-324-1790 | www.nec-tokin.com |
+| Nichia Corp. | 248-349-9800 | www.nichia.com |
+| Taiyo Yuden | 847-925-0888 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.toko.com |
 
 Note: Indicate that you are using the MAX8680 when contacting these component suppliers.
 
@@ -148,15 +148,15 @@ The MAX8680 EV kit is a fully assembled and tested surface-mount board. Follow t
 
 ## Table 1. Default EV Kit Output Voltages and Output Current
 
-| OUTPUT   |   VOLTAGE (V) |   CURRENT (mA) |
-|----------|---------------|----------------|
-| VSU      |             5 |            300 |
-| VM       |           3.3 |            300 |
-| VSD      |           1.8 |            250 |
-| VSDZ     |           2.5 |            200 |
-| VLEDBST  |            16 |             25 |
-| VCCDBST  |            15 |             30 |
-| VCCDINV  |          -7.5 |            100 |
+| OUTPUT | VOLTAGE (V) | CURRENT (mA) |
+| - | - | - |
+| VSU | 5 | 300 |
+| VM | 3.3 | 300 |
+| VSD | 1.8 | 250 |
+| VSDZ | 2.5 | 200 |
+| VLEDBST | 16 | 25 |
+| VCCDBST | 15 | 30 |
+| VCCDINV | -7.5 | 100 |
 
 ## Detailed Description
 
@@ -164,15 +164,15 @@ The MAX8680 EV kit provides seven DC-DC converter channels to build a multiple-o
 
 ## Table 2. Jumper Functions
 
-| LABEL (JUMPER)   | OUTPUT   | SHUNT ON   | SHUNT OFF   |
-|------------------|----------|------------|-------------|
-| ONSU             | VSU      | On*        | Off         |
-| ONM              | VM       | On*        | Off         |
-| ONSD             | VSD      | On*        | Off         |
-| ONZ              | VSDZ     | On*        | Off         |
-| ONLED            | VLEDBST  | On*        | Off         |
-| ONBST            | VCCDBST  | On*        | Off         |
-| ONINV            | VCCDINV  | On*        | Off         |
+| LABEL (JUMPER) | OUTPUT | SHUNT ON | SHUNT OFF |
+| - | - | - | - |
+| ONSU | VSU | On* | Off |
+| ONM | VM | On* | Off |
+| ONSD | VSD | On* | Off |
+| ONZ | VSDZ | On* | Off |
+| ONLED | VLEDBST | On* | Off |
+| ONBST | VCCDBST | On* | Off |
+| ONINV | VCCDINV | On* | Off |
 
 ## MAX8680 Evaluation Kit
 

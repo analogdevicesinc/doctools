@@ -7,29 +7,29 @@ This EV kit is a fully assembled and tested surfacemount circuit board. Addition
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| C1, C2        |     2 | 22µF, 6.3V tantalum capacitors Sprague 595D226X06R3B2T |
-| C3            |     1 | 0.1µF ceramic capacitor                                |
-| C4            |     0 | Open                                                   |
-| JU1           |     1 | 3-pin header                                           |
-| L1            |     1 | 100µH, 520mA inductor Sumida CD54-101                  |
-| R1, R2, R4    |     0 | Open                                                   |
-| R3, R5        |     2 | 100k Ω , 5% resistors                                  |
-| U1            |     1 | MAX1642EUA (8-pin µMAX)                                |
-| None          |     1 | Shunt                                                  |
-| None          |     1 | MAX1642/MAX1643 PC board                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 22µF, 6.3V tantalum capacitors Sprague 595D226X06R3B2T |
+| C3 | 1 | 0.1µF ceramic capacitor |
+| C4 | 0 | Open |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 100µH, 520mA inductor Sumida CD54-101 |
+| R1, R2, R4 | 0 | Open |
+| R3, R5 | 2 | 100k Ω , 5% resistors |
+| U1 | 1 | MAX1642EUA (8-pin µMAX) |
+| None | 1 | Shunt |
+| None | 1 | MAX1642/MAX1643 PC board |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER*       | PHONE          | FAX            |
-|-----------------|----------------|----------------|
-| AVX             | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft       | (847) 639-6400 | (847) 639-1469 |
-| Coiltronics     | (561) 241-7876 | (561) 241-9339 |
-| Dale-Vishay     | (402) 564-3131 | (402) 563-6418 |
-| Sprague         | (603) 224-1961 | (603) 224-1430 |
-| Sumida          | (847) 956-0666 | (847) 956-0702 |
+| SUPPLIER* | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Coiltronics | (561) 241-7876 | (561) 241-9339 |
+| Dale-Vishay | (402) 564-3131 | (402) 563-6418 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (847) 956-0666 | (847) 956-0702 |
 | Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 
 *Please indicate that you are using the MAX1642 when you contact these suppliers.
@@ -54,9 +54,9 @@ This EV kit is a fully assembled and tested surfacemount circuit board. Addition
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP. RANGE   | BOARD TYPE    |
-|--------------|---------------|---------------|
-| MAX1642EVKIT | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1642EVKIT | 0°C to +70°C | Surface Mount |
 
 Note: To evaluate the MAX1643, request a MAX1643EUA free sample with the MAX1642 EV kit.
 
@@ -83,10 +83,10 @@ The 3-pin header JU1 selects shutdown mode. Table 1 lists  the  selectable  jump
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1642 OUTPUT                        |
-|------------------|------------------|---------------------------------------|
-| 1 and 2          | Connected to VIN | MAX1642 enabled, V OUT = 3.3V         |
-| 2 and 3          | Connected to GND | Shutdown mode, V OUT = V IN - V DIODE |
+| SHUNT LOCATION | SHDN PIN | MAX1642 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VIN | MAX1642 enabled, V OUT = 3.3V |
+| 2 and 3 | Connected to GND | Shutdown mode, V OUT = V IN - V DIODE |
 
 ## Evaluating Other Output Voltages
 

@@ -9,14 +9,14 @@ The  device  is  a  current-mode,  synchronous  PWM step-down regulator with int
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION                                                                                  |   QTY | DESCRIPTION                                                                                   |
-|----------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1                                                                                           |     1 | 390pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H391J                            |
-| C2, C4, C8                                                                                   |     3 | 10nF Q 10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H103K Taiyo Yuden UMK105BJ103KV |
-| C3                                                                                           |     1 | 150pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H151J TDK C1005C0G1H151J         |
-| C5, C19, C21D                                                                                |     0 | Not installed, ceramic capacitors                                                             |
-| C6, C20, C21A, C21B, C21C, C22-C25, C26A, C26B, C27A, C27B, C28, C29, C100, C201, C202, C203 |     0 | Not installed, ceramic capacitors                                                             |
-| C10                                                                                          |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K TDK C1608X7R1H102K       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 390pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H391J |
+| C2, C4, C8 | 3 | 10nF Q 10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H103K Taiyo Yuden UMK105BJ103KV |
+| C3 | 1 | 150pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H151J TDK C1005C0G1H151J |
+| C5, C19, C21D | 0 | Not installed, ceramic capacitors |
+| C6, C20, C21A, C21B, C21C, C22-C25, C26A, C26B, C27A, C27B, C28, C29, C100, C201, C202, C203 | 0 | Not installed, ceramic capacitors |
+| C10 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K TDK C1608X7R1H102K |
 
 ## MAX8686 Evaluation Kit Evaluates: MAX8686
 
@@ -36,77 +36,77 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C11A-C11D     |     3 | 10µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K Taiyo Yuden TMK316BJ106KL |
-| C12           |     1 | 10pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J TDK C1005C0G1H100J          |
-| C14           |     1 | 4.7µF Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K TDK C1608X5R0J475K       |
-| C15, C16B     |     2 | 0.1µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K       |
-| C16A, C17A    |     2 | 1µF Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105K TDK C1608X5R1E105K         |
-| C17B          |     1 | 0.1µF Q 10%, 16V X5R ceramic capacitor (0402) Murata GRM155R61C104K Taiyo Yuden EMK105BJ104KV |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11A-C11D | 3 | 10µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K Taiyo Yuden TMK316BJ106KL |
+| C12 | 1 | 10pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J TDK C1005C0G1H100J |
+| C14 | 1 | 4.7µF Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K TDK C1608X5R0J475K |
+| C15, C16B | 2 | 0.1µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C16A, C17A | 2 | 1µF Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105K TDK C1608X5R1E105K |
+| C17B | 1 | 0.1µF Q 10%, 16V X5R ceramic capacitor (0402) Murata GRM155R61C104K Taiyo Yuden EMK105BJ104KV |
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                                              |
-|------------------------------------|-------|------------------------------------------------------------------------------------------|
-| C18                                |     1 | 0.22µF Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E224K TDK C1608X5R1E224K  |
-| C101, C102, C103                   |     3 | 100µF Q 20%, 6.3V X5R ceramic capacitors (1210) Murata GRM32ER60J107M TDK C3225X5R0J107M |
-| D113                               |     1 | Triple diode (SOT26) Central Semi CMXD4448                                               |
-| JP1, JP2                           |     2 | 2-pin terminal blocks On Shore Tech EDZ500/2DS                                           |
-| JP104, JP106                       |     2 | Solder lugs Olander 8C75SPMZR                                                            |
-|                                    |     2 | 8-32 x 3/4 slot pans Olander 8CHNTZR                                                     |
-|                                    |     2 | 8-32 hex nuts Olander 1485-10                                                            |
-| JU1-JU4                            |     4 | 2-pin headers Sullins PEC36SAAN                                                          |
-| JU5                                |     1 | 3-pin header Sullins PEC36SAAN                                                           |
-| L11                                |     0 | 568nH Q 20%, 18.5A, dual-phase integrated series inductor TMP SPB-13070-R56-4 GP         |
-| L11A                               |     1 | 0.56µH, 49A inductor Vishay IHLP4040DZERR56M01                                           |
-| L11B                               |     0 | Not installed, inductor                                                                  |
-| R1                                 |     1 | 10k I Q 5% resistor (0402)                                                               |
-| R2                                 |     1 | 330k I Q 1% resistor (0402                                                               |
-| R3, R4, R19                        |     3 | 0 I Q 5% resistors (0402)                                                                |
-| R5                                 |     1 | 1.5k I Q 1% resistor (0402)                                                              |
-| R6, R7, R8, R17, R27, RS100, RS400 |     0 | Not Installed, resistors                                                                 |
-| R10                                |     1 | 3.3 I Q 5% resistor (1206)                                                               |
-| R11                                |     1 | 332 I Q 1% resistor (0402)                                                               |
-| R12                                |     1 | 10 I Q 5% resistor (0603)                                                                |
-| R13                                |     1 | 10 I Q 5% resistor (0402)                                                                |
-| R14                                |     1 | 121k I Q 1% resistor (0402)                                                              |
-| R15                                |     1 | 100k I Q 5% resistor (0402)                                                              |
-| R16                                |     1 | 162k I Q 1% resistor (0402)                                                              |
-| R18                                |     1 | 4.7 I Q 5% resistor (0402)                                                               |
-| R20-R29                            |     0 | Not installed, resistors                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18 | 1 | 0.22µF Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E224K TDK C1608X5R1E224K |
+| C101, C102, C103 | 3 | 100µF Q 20%, 6.3V X5R ceramic capacitors (1210) Murata GRM32ER60J107M TDK C3225X5R0J107M |
+| D113 | 1 | Triple diode (SOT26) Central Semi CMXD4448 |
+| JP1, JP2 | 2 | 2-pin terminal blocks On Shore Tech EDZ500/2DS |
+| JP104, JP106 | 2 | Solder lugs Olander 8C75SPMZR |
+|  | 2 | 8-32 x 3/4 slot pans Olander 8CHNTZR |
+|  | 2 | 8-32 hex nuts Olander 1485-10 |
+| JU1-JU4 | 4 | 2-pin headers Sullins PEC36SAAN |
+| JU5 | 1 | 3-pin header Sullins PEC36SAAN |
+| L11 | 0 | 568nH Q 20%, 18.5A, dual-phase integrated series inductor TMP SPB-13070-R56-4 GP |
+| L11A | 1 | 0.56µH, 49A inductor Vishay IHLP4040DZERR56M01 |
+| L11B | 0 | Not installed, inductor |
+| R1 | 1 | 10k I Q 5% resistor (0402) |
+| R2 | 1 | 330k I Q 1% resistor (0402 |
+| R3, R4, R19 | 3 | 0 I Q 5% resistors (0402) |
+| R5 | 1 | 1.5k I Q 1% resistor (0402) |
+| R6, R7, R8, R17, R27, RS100, RS400 | 0 | Not Installed, resistors |
+| R10 | 1 | 3.3 I Q 5% resistor (1206) |
+| R11 | 1 | 332 I Q 1% resistor (0402) |
+| R12 | 1 | 10 I Q 5% resistor (0603) |
+| R13 | 1 | 10 I Q 5% resistor (0402) |
+| R14 | 1 | 121k I Q 1% resistor (0402) |
+| R15 | 1 | 100k I Q 5% resistor (0402) |
+| R16 | 1 | 162k I Q 1% resistor (0402) |
+| R18 | 1 | 4.7 I Q 5% resistor (0402) |
+| R20-R29 | 0 | Not installed, resistors |
 
 ## MAX8686 Evaluation Kit Evaluates: MAX8686
 
 ## Component List (continued)
 
-| DESIGNATION         | QTY                 | DESCRIPTION                                                                                                                     |
-|---------------------|---------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| U101                | 1                   | Single-phase, high-efficiency, 25A, step-down regulator with integrated switches (40 TQFN-EP*) Maxim MAX8686ETL+                |
-| U102                | 0                   | Not installed, single-phase, high-efficiency, 25A, step-down regulator with integrated switches (40 TQFN-EP*) Maxim MAX8686ETL+ |
-| -                   | 1                   | Shunt (JU5)                                                                                                                     |
-| -                   | 1                   | PCB: MAX8686EVKIT+ Rev A                                                                                                        |
-| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS                                                                                                             |
-| C6, C27B            | 2                   | 0.1µF Q 10%, 16V X5R ceramic capacitors (0402)                                                                                  |
-| C20                 | 1                   | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K                                                            |
-| C21A, C21B, C21C    | 3                   | 10µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K                                                             |
-| C22, C29            | 2                   | 10pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J                                                              |
-| C23                 | 1                   | 22pF Q 0.5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H220J                                                                |
-| C24                 | 1                   | 4.7µF Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K                                                            |
-| C25, C26B           | 2                   | 0.1µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K                                                            |
-| C26A, C27A          | 2                   | 1µF Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105K                                                              |
-| C28                 | 1                   | 0.22µF Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM188R61E224K                                                            |
-| L11B                | 1                   | 0.56µH 49A inductor Vishay IHLP4040DZERR56M01                                                                                   |
-| R20                 | 1                   | 3.3 I Q 5% resistor (1206)                                                                                                      |
-| R21                 | 1                   | 332 I Q 1% resistor (0402)                                                                                                      |
-| R22                 | 1                   | 10 I Q 5% resistor (0603)                                                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U101 | 1 | Single-phase, high-efficiency, 25A, step-down regulator with integrated switches (40 TQFN-EP*) Maxim MAX8686ETL+ |
+| U102 | 0 | Not installed, single-phase, high-efficiency, 25A, step-down regulator with integrated switches (40 TQFN-EP*) Maxim MAX8686ETL+ |
+| - | 1 | Shunt (JU5) |
+| - | 1 | PCB: MAX8686EVKIT+ Rev A |
+| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS |
+| C6, C27B | 2 | 0.1µF Q 10%, 16V X5R ceramic capacitors (0402) |
+| C20 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| C21A, C21B, C21C | 3 | 10µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
+| C22, C29 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J |
+| C23 | 1 | 22pF Q 0.5%, 50V C0G ceramic capacitor (0402) TDK C1005C0G1H220J |
+| C24 | 1 | 4.7µF Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C25, C26B | 2 | 0.1µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C26A, C27A | 2 | 1µF Q 10%, 25V X5R ceramic capacitors (0603) Murata GRM188R61E105K |
+| C28 | 1 | 0.22µF Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM188R61E224K |
+| L11B | 1 | 0.56µH 49A inductor Vishay IHLP4040DZERR56M01 |
+| R20 | 1 | 3.3 I Q 5% resistor (1206) |
+| R21 | 1 | 332 I Q 1% resistor (0402) |
+| R22 | 1 | 10 I Q 5% resistor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                  |
-|---------------|-------|------------------------------|
-| R23           |     1 | 10 I Q 5% resistor (0402)    |
-| R24           |     1 | 51.1k I Q 1% resistor (0402) |
-| R25           |     1 | 16.5k I Q 1% resistor (0402) |
-| R26           |     1 | 162k I Q 1% resistor (0402)  |
-| R28           |     1 | 47 I Q 5% resistor (0402)    |
-| R29           |     1 | 0 I Q 5% resistor (0402)     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R23 | 1 | 10 I Q 5% resistor (0402) |
+| R24 | 1 | 51.1k I Q 1% resistor (0402) |
+| R25 | 1 | 16.5k I Q 1% resistor (0402) |
+| R26 | 1 | 162k I Q 1% resistor (0402) |
+| R28 | 1 | 47 I Q 5% resistor (0402) |
+| R29 | 1 | 0 I Q 5% resistor (0402) |
 
 ## Procedure
 
@@ -127,19 +127,19 @@ The EV kit is fully assembled and tested. Follow the steps below  to  verify  th
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                      |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------|
-| U102          |     1 | Single-phase, high-efficiency, 25A, step-down regulator with integrated switches (40 TQFN-EP*) Maxim MAX8686ETL+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U102 | 1 | Single-phase, high-efficiency, 25A, step-down regulator with integrated switches (40 TQFN-EP*) Maxim MAX8686ETL+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centrasemi.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centrasemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8686 when contacting these component suppliers.
 
@@ -184,10 +184,10 @@ To shut down the converter, install a shunt on jumpers JU1  and  JU2.  For  norm
 
 ## Table 1. Internal/External Reference Jumper Description (JU5)
 
-| SHUNT POSITION   | DESCRIPTION                                                   |
-|------------------|---------------------------------------------------------------|
-| 1-2*             | Use internal reference (3.3V) for output voltage programming. |
-| Open             | Use external reference for output voltage programming.        |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Use internal reference (3.3V) for output voltage programming. |
+| Open | Use external reference for output voltage programming. |
 
 ## MAX8686 Evaluation Kit Evaluates: MAX8686
 
@@ -209,14 +209,14 @@ Where  R2  is  in  k I ,  I LIM   is  the  desired  current  limit  in amperes, 
 
 ## Table 2. Regulator Enable (EN) Jumper Descriptions (JU1, JU2, JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                    |
-|----------|------------------|--------------------------------------------------------------------------------|
-| JU1      | 1-2              | Disables the converter or phase no. 2. It should be combined with JU2 and JU3. |
-| JU1      | Open*            | Normal operation                                                               |
-| JU2      | 1-2              | Disables the converter                                                         |
-| JU2      | Open*            | Normal operation                                                               |
-| JU3      | 1-2              | Disables phase no. 2                                                           |
-| JU3      | Open*            | Normal operation of phase no. 2                                                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Disables the converter or phase no. 2. It should be combined with JU2 and JU3. |
+| JU1 | Open* | Normal operation |
+| JU2 | 1-2 | Disables the converter |
+| JU2 | Open* | Normal operation |
+| JU3 | 1-2 | Disables phase no. 2 |
+| JU3 | Open* | Normal operation of phase no. 2 |
 
 ## MAX8686 Evaluation Kit Evaluates: MAX8686
 
@@ -268,8 +268,8 @@ Figure 8. MAX8686 EV Kit PCB Layout-Bottom Layer (PGND and LX)
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8686EVKIT# | EV Kit |
 
 ## MAX8686 Evaluation Kit Evaluates: MAX8686
@@ -278,9 +278,9 @@ Figure 8. MAX8686 EV Kit PCB Layout-Bottom Layer (PGND and LX)
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 <!-- image -->
 

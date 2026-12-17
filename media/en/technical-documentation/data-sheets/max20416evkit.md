@@ -99,51 +99,51 @@ The  EV  kits  also  include  two RESET\_ outputs  to  monitor the V OUT1  and V
 
 ## Table 1. Operation Mode (SYNC1)
 
-| SHUNT POSITION   | MODE                                           |
-|------------------|------------------------------------------------|
-| On               | FPWM                                           |
-| �                | Skip                                           |
-| SYNC1 PCB pad)   | ���������������� Synchronize to external clock |
+| SHUNT POSITION | MODE |
+| - | - |
+| On | FPWM |
+| � | Skip |
+| SYNC1 PCB pad) | ���������������� Synchronize to external clock |
 
 ## Table 2. Enable Control (EN1, EN2)
 
-| SHUNT POSITION   | MODE             |
-|------------------|------------------|
-| ON               | Normal Operation |
-| OFF              | Shutdown         |
+| SHUNT POSITION | MODE |
+| - | - |
+| ON | Normal Operation |
+| OFF | Shutdown |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20416EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## MAX20416 EV Kit Bill of Materials
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                     |
-|----------------------|-------|-----------------------------------------------------------------|
-| C2, C3               |     2 | 47µF 4V X6S Ceramic Capacitor (0805) Murata GRT21BC80G476ME13L  |
-| C4                   |     1 | 47µF 16V Aluminum Capacitor Panasonic EEEFC1C470P               |
-| C5, C6               |     2 | 4.7µF 16V X7R Ceramic Capacitor (1206) TDK CGA5L3X7R1C475K160AB |
-| C7                   |     1 | 1µF 16V X7R Ceramic Capacitor (0603) TDK C1608X7R1C105K080AC    |
-| C9                   |     1 | 8pF 50V C0G Ceramic Capacitor (0603) TDK CGA3E2C0G1H080D080AA   |
-| C10, C14             |     0 | Not Installed (0805)                                            |
-| C12                  |     1 | 0Ω 1% Resistor (0603)                                           |
-| C13                  |     1 | 18pF 50V COG Ceramic Capacitor (0603) TDK CGA3E2C0G1H180J080AA  |
-| EN1, EN2, SYNC1, WDS |     4 | 2-Pin Header 0.1' Sullins: PEC36SAAN or Equivalent              |
-| L2, L3               |     2 | 0.47µH Inductor TDK TFM252010ALMBR47MTAA                        |
-| R1                   |     1 | 10Ω 1% Resistor (0603)                                          |
-| R2                   |     1 | 11.3kΩ 1% Resistor (0603)                                       |
-| R3, R5, R9, R10      |     4 | 20kΩ 1% Resistor (0603)                                         |
-| R4, R7, R12          |     3 | 0Ω 1% Resistor (0603)                                           |
-|                      |       | 24.9kΩ 1% Resistor                                              |
-| R6                   |     1 | (0603)                                                          |
-|                      |     1 | 2.2MHz Sync Boost and Dual Step-Down Converter PMIC             |
-| U1                   |       | Maxim MAX20416ATGA/V+ (TQFN 4mm×4mm×0.75mm) Shunt, 2 POSITION   |
-| -                    |     4 | Sullins: STC02SYAN or Equivalent                                |
-| -                    |     1 | PCB: MAX20416 EVKIT                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C3 | 2 | 47µF 4V X6S Ceramic Capacitor (0805) Murata GRT21BC80G476ME13L |
+| C4 | 1 | 47µF 16V Aluminum Capacitor Panasonic EEEFC1C470P |
+| C5, C6 | 2 | 4.7µF 16V X7R Ceramic Capacitor (1206) TDK CGA5L3X7R1C475K160AB |
+| C7 | 1 | 1µF 16V X7R Ceramic Capacitor (0603) TDK C1608X7R1C105K080AC |
+| C9 | 1 | 8pF 50V C0G Ceramic Capacitor (0603) TDK CGA3E2C0G1H080D080AA |
+| C10, C14 | 0 | Not Installed (0805) |
+| C12 | 1 | 0Ω 1% Resistor (0603) |
+| C13 | 1 | 18pF 50V COG Ceramic Capacitor (0603) TDK CGA3E2C0G1H180J080AA |
+| EN1, EN2, SYNC1, WDS | 4 | 2-Pin Header 0.1' Sullins: PEC36SAAN or Equivalent |
+| L2, L3 | 2 | 0.47µH Inductor TDK TFM252010ALMBR47MTAA |
+| R1 | 1 | 10Ω 1% Resistor (0603) |
+| R2 | 1 | 11.3kΩ 1% Resistor (0603) |
+| R3, R5, R9, R10 | 4 | 20kΩ 1% Resistor (0603) |
+| R4, R7, R12 | 3 | 0Ω 1% Resistor (0603) |
+|  |  | 24.9kΩ 1% Resistor |
+| R6 | 1 | (0603) |
+|  | 1 | 2.2MHz Sync Boost and Dual Step-Down Converter PMIC |
+| U1 |  | Maxim MAX20416ATGA/V+ (TQFN 4mm×4mm×0.75mm) Shunt, 2 POSITION |
+| - | 4 | Sullins: STC02SYAN or Equivalent |
+| - | 1 | PCB: MAX20416 EVKIT |
 
 Evaluates: MAX20416
 
@@ -185,9 +185,9 @@ MAX20416 EV Kit PCB Layout -Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

@@ -29,8 +29,8 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Ordering Information
 
-| PART             | TYPE      |
-|------------------|-----------|
+| PART | TYPE |
+| - | - |
 | MAX5393EVMINIQU+ | EV System |
 
 + Denotes lead(Pb)-free and RoHS compliant.
@@ -39,21 +39,21 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## MAX5393 EV System (MAX5393EVMINIQU+)
 
-| PART          |   QTY | DESCRIPTION          |
-|---------------|-------|----------------------|
-| MAX5393EVKIT+ |     1 | EV kit               |
-| MINIQUSB+     |     1 | Maxim command module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5393EVKIT+ | 1 | EV kit |
+| MINIQUSB+ | 1 | Maxim command module |
 
 ## MAX5393 EV Kit (MAX5393EVKIT+)
 
-| DESIGNATION                                                 |   QTY | DESCRIPTION                                                                                  |
-|-------------------------------------------------------------|-------|----------------------------------------------------------------------------------------------|
-| C1, C2, C3, C7, C10, C11, C14, C15, C19, C20, C23, C24, C25 |    13 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K or TDK C1608X5R1C105K   |
-| C4, C8, C12, C16                                            |     4 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K |
-| C5, C6, C9, C13                                             |     0 | Not installed, ceramic capacitors (0603)                                                     |
-| C26                                                         |     1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106K or TDK C2012X5R0J106K  |
-| J1                                                          |     1 | 2 x 4-pin header                                                                             |
-| J2                                                          |     1 | 2 x 8-pin header                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C7, C10, C11, C14, C15, C19, C20, C23, C24, C25 | 13 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K or TDK C1608X5R1C105K |
+| C4, C8, C12, C16 | 4 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K |
+| C5, C6, C9, C13 | 0 | Not installed, ceramic capacitors (0603) |
+| C26 | 1 | 10 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106K or TDK C2012X5R0J106K |
+| J1 | 1 | 2 x 4-pin header |
+| J2 | 1 | 2 x 8-pin header |
 
 Maxim Integrated Products
 
@@ -67,49 +67,49 @@ Maxim Integrated Products
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| U5            |     1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+ (Top Mark: ADW) |
-| U6            |     1 | 2.6V LDO regulator (5 SC70) Maxim MAX8511EXK26+ (Top Mark: AAW)            |
-| U7            |     1 | Single 1.8V to 5V level translator (6 SC70)                                |
-| U8            |     1 | Dual 1.8V to 5V level translator (8 SSOP)                                  |
-| -             |    20 | Shunts (JU1-JU20)                                                          |
-| -             |     1 | PCB: MAX5386/5388/5391/5393 EVALUATION KIT+                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+ (Top Mark: ADW) |
+| U6 | 1 | 2.6V LDO regulator (5 SC70) Maxim MAX8511EXK26+ (Top Mark: AAW) |
+| U7 | 1 | Single 1.8V to 5V level translator (6 SC70) |
+| U8 | 1 | Dual 1.8V to 5V level translator (8 SSOP) |
+| - | 20 | Shunts (JU1-JU20) |
+| - | 1 | PCB: MAX5386/5388/5391/5393 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5386M, MAX5388, MAX5391, or MAX5393 when contacting these component suppliers.
 
 ## MAX5393 EV Kit Files
 
-| FILE                | DESCRIPTION                               |
-|---------------------|-------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on the computer |
-| MAX5393.EXE         | Application program                       |
-| FTD2XX.INF          | USB driver file                           |
-| UNINST.INI          | Uninstalls the EV kit software            |
-| USB_Driver_Help.PDF | USB driver installation help file         |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on the computer |
+| MAX5393.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                               |
-|------------------------|-------|---------------------------------------------------------------------------|
-| J3                     |     1 | 8-pin female receptacle                                                   |
-| JU1, JU3-JU6, JU8-JU18 |    16 | 2-pin headers                                                             |
-| JU2, JU7, JU19         |     3 | 3-pin headers                                                             |
-| JU20                   |     1 | 4-pin header                                                              |
-| R1                     |     1 | 40.2k I Q 1% resistor (0603)                                              |
-| R2                     |     1 | 100k I Q 1% resistor (0603)                                               |
-| U1, U2                 |     0 | Not installed, dual digital potentiometers (16 TQFN-EP*)                  |
-| U3                     |     1 | 256-tap, 50k I , dual digital potentiometer (14 TSSOP) Maxim MAX5393MAUD+ |
-| U4                     |     0 | Not installed, digital potentiometer (10 F MAX M )                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3 | 1 | 8-pin female receptacle |
+| JU1, JU3-JU6, JU8-JU18 | 16 | 2-pin headers |
+| JU2, JU7, JU19 | 3 | 3-pin headers |
+| JU20 | 1 | 4-pin header |
+| R1 | 1 | 40.2k I Q 1% resistor (0603) |
+| R2 | 1 | 100k I Q 1% resistor (0603) |
+| U1, U2 | 0 | Not installed, dual digital potentiometers (16 TQFN-EP*) |
+| U3 | 1 | 256-tap, 50k I , dual digital potentiometer (14 TSSOP) Maxim MAX5393MAUD+ |
+| U4 | 0 | Not installed, digital potentiometer (10 F MAX M ) |
 
 ## MAX5393 Evaluation System
 
@@ -146,23 +146,23 @@ The  MAX5393  EV  kit  is  fully  assembled  and  tested. Follow the steps below
 
 ## Table 1. Jumper Configuration
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                                            |
-|----------|------------------|------------------------------------------------------------|
-| JU1      | Not installed    | 1.7V LDO output disabled                                   |
-| JU1      | Installed*       | 1.7V LDO output enabled                                    |
-| JU12     | Not installed    | MAX5393 HA disconnected from U3 VDD voltage source         |
-| JU12     | Installed*       | MAX5393 HA connected to U3 VDD voltage source              |
-| JU13     | Not installed    | MAX5393 LA disconnected from GND                           |
-| JU13     | Installed*       | MAX5393 LA connected to GND                                |
-| JU14     | Not installed    | MAX5393 HB disconnected from U3 VDD voltage source         |
-| JU14     | Installed*       | MAX5393 HB connected to U3 VDD voltage source              |
-| JU15     | Not installed    | MAX5393 LB disconnected from GND                           |
-| JU15     | Installed*       | MAX5393 LB connected to GND                                |
-| JU19     | 1-2*             | MAX5393 VDD = 1.7V                                         |
-| JU19     | 2-3              | MAX5393 VDD voltage dependent on jumper JU20 configuration |
-| JU20     | 1-2              | VPOWER = 5V                                                |
-| JU20     | 1-3*             | VPOWER = 3.3V                                              |
-| JU20     | 1-4              | VPOWER = 2.6V                                              |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Not installed | 1.7V LDO output disabled |
+| JU1 | Installed* | 1.7V LDO output enabled |
+| JU12 | Not installed | MAX5393 HA disconnected from U3 VDD voltage source |
+| JU12 | Installed* | MAX5393 HA connected to U3 VDD voltage source |
+| JU13 | Not installed | MAX5393 LA disconnected from GND |
+| JU13 | Installed* | MAX5393 LA connected to GND |
+| JU14 | Not installed | MAX5393 HB disconnected from U3 VDD voltage source |
+| JU14 | Installed* | MAX5393 HB connected to U3 VDD voltage source |
+| JU15 | Not installed | MAX5393 LB disconnected from GND |
+| JU15 | Installed* | MAX5393 LB connected to GND |
+| JU19 | 1-2* | MAX5393 VDD = 1.7V |
+| JU19 | 2-3 | MAX5393 VDD voltage dependent on jumper JU20 configuration |
+| JU20 | 1-2 | VPOWER = 5V |
+| JU20 | 1-3* | VPOWER = 3.3V |
+| JU20 | 1-4 | VPOWER = 2.6V |
 
 * Default position.
 
@@ -210,12 +210,12 @@ Pressing the Default button resets potentiometer A and B wiper positions in the 
 
 ## Table 2. MAX5393 SPI Command
 
-| MAX5393 REGISTER   | COMMAND   | COMMAND   | DESCRIPTION                                                                                       |
-|--------------------|-----------|-----------|---------------------------------------------------------------------------------------------------|
-| MAX5393 REGISTER   | BINARY    | HEX       | DESCRIPTION                                                                                       |
-| VREGA              | 00000000  | 0x00      | SPI data is written to potentiometer A. Wiper WA position updates with SPI data.                  |
-| VREGB              | 00000001  | 0x01      | SPI data is written to potentiometer B. Wiper WB position updates with SPI data.                  |
-| VREGAB             | 00000011  | 0x03      | SPI data is written to potentiometers A and B. Wipers WA and WB posi- tion updates with SPI data. |
+| MAX5393 REGISTER | COMMAND | COMMAND | DESCRIPTION |
+| - | - | - | - |
+| MAX5393 REGISTER | BINARY | HEX | DESCRIPTION |
+| VREGA | 00000000 | 0x00 | SPI data is written to potentiometer A. Wiper WA position updates with SPI data. |
+| VREGB | 00000001 | 0x01 | SPI data is written to potentiometer B. Wiper WB position updates with SPI data. |
+| VREGAB | 00000011 | 0x03 | SPI data is written to potentiometers A and B. Wipers WA and WB posi- tion updates with SPI data. |
 
 6      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -281,21 +281,21 @@ The EV kit is typically used with a MINIQUSB+ interface board for communicating 
 
 Table 3. VPOWER Rail (JU20)
 
-| SHUNT POSITION   | VPOWER SOURCE                                   |
-|------------------|-------------------------------------------------|
-| JU20             |                                                 |
-| 1-2              | 5V (MINIQUSB+ circuitry)                        |
-| 1-2              | 5V (MINIQUSB+ circuitry)                        |
-| 1-3              | 3.3V (MINIQUSB+ circuitry)                      |
-| 1-4              | 2.6V (LDO U6)                                   |
-| Not installed    | External source applied at VDD and GND PCB pads |
+| SHUNT POSITION | VPOWER SOURCE |
+| - | - |
+| JU20 |  |
+| 1-2 | 5V (MINIQUSB+ circuitry) |
+| 1-2 | 5V (MINIQUSB+ circuitry) |
+| 1-3 | 3.3V (MINIQUSB+ circuitry) |
+| 1-4 | 2.6V (LDO U6) |
+| Not installed | External source applied at VDD and GND PCB pads |
 
 ## Table 4. U5 LDO Function (JU1)
 
-| SHUNT POSITION   | U5 1.7V OUTPUT   |
-|------------------|------------------|
-| Installed*       | Enabled          |
-| Not installed    | Disabled         |
+| SHUNT POSITION | U5 1.7V OUTPUT |
+| - | - |
+| Installed* | Enabled |
+| Not installed | Disabled |
 
 8      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -319,15 +319,15 @@ Note: LDO U6 output is disabled when the MINIQUSB+ board is not installed at hea
 
 Table 5. MAX5393 VDD Power Source (JU19, JU1, JU20)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | MAX5393 VDD PIN                                            |
-|------------------|------------------|------------------|------------------------------------------------------------|
-| JU19             | JU1              | JU20             | MAX5393 VDD PIN                                            |
-| 1-2*             | Installed*       | X                | 1.7V                                                       |
-| 1-2              | Not installed    | X                | Not powered                                                |
-| 2-3              | X                | 1-2              | 5V                                                         |
-| 2-3              | X                | 1-3              | 3.3V                                                       |
-| 2-3              | X                | 1-4              | 2.6V                                                       |
-| 2-3              | X                | Not installed    | External source applied at the EV kit VDD and GND PCB pads |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | MAX5393 VDD PIN |
+| - | - | - | - |
+| JU19 | JU1 | JU20 | MAX5393 VDD PIN |
+| 1-2* | Installed* | X | 1.7V |
+| 1-2 | Not installed | X | Not powered |
+| 2-3 | X | 1-2 | 5V |
+| 2-3 | X | 1-3 | 3.3V |
+| 2-3 | X | 1-4 | 2.6V |
+| 2-3 | X | Not installed | External source applied at the EV kit VDD and GND PCB pads |
 
 X = Don't care.
 
@@ -347,13 +347,13 @@ The  MAX5393  features  a  clock  and  data-/chip-select input pins for SPI-comp
 
 Table 6. Header J1 Pin Assignment
 
-| PIN                    | SIGNAL   |
-|------------------------|----------|
-| J1-1                   | VPOWER   |
-| J1-2, J1-4, J1-6, J1-8 | GND      |
-| J1-3                   | CS       |
-| J1-5                   | DIN      |
-| J1-7                   | SCLK     |
+| PIN | SIGNAL |
+| - | - |
+| J1-1 | VPOWER |
+| J1-2, J1-4, J1-6, J1-8 | GND |
+| J1-3 | CS |
+| J1-5 | DIN |
+| J1-7 | SCLK |
 
 The EV kit provides an option to configure the MAX5393 as  a  potentiometer  or  voltage-divider,  open-ended  or with ground reference, respectively. Use jumpers JU12 and JU13 for potentiometer  A,  and  jumpers  JU14  and JU15 for potentiometer B configurations. See Tables 7 and 8 for jumper options for configuring potentiometers A and B.
 
@@ -369,25 +369,25 @@ Refer  to  the  MAX5386M,  MAX5388,  or  MAX5391L/ MAX5391N EV system data sheet
 
 ## Table 7. JU12 and JU13 Jumper Functions (Potentiometer A)
 
-| SHUNT POSITION   | SHUNT POSITION   |                  | LA PAD           | MAX5393 FUNCTION                   |
-|------------------|------------------|------------------|------------------|------------------------------------|
-| JU12             | JU13             |                  | LA PAD           | MAX5393 FUNCTION                   |
-| Not installed    | Not installed    | Not connected    | Not connected    | Potentiometer open ended           |
-| Not installed    | Installed        | Not connected    | Connected to GND | Potentiometer with GND reference   |
-| Installed*       | Not installed    | Connected to VDD | Not connected    | Voltage-divider open ended         |
-| Installed*       | Installed*       | Connected to VDD | Connected to GND | Voltage-divider with GND reference |
+| SHUNT POSITION | SHUNT POSITION |  | LA PAD | MAX5393 FUNCTION |
+| - | - | - | - | - |
+| JU12 | JU13 |  | LA PAD | MAX5393 FUNCTION |
+| Not installed | Not installed | Not connected | Not connected | Potentiometer open ended |
+| Not installed | Installed | Not connected | Connected to GND | Potentiometer with GND reference |
+| Installed* | Not installed | Connected to VDD | Not connected | Voltage-divider open ended |
+| Installed* | Installed* | Connected to VDD | Connected to GND | Voltage-divider with GND reference |
 
 * Default position.
 
 Table 8. JU14 and JU15 Jumper Functions (Potentiometer B)
 
-| SHUNT POSITION   | SHUNT POSITION   |                  | LB PAD           | MAX5393 FUNCTION                   |
-|------------------|------------------|------------------|------------------|------------------------------------|
-| JU14             | JU15             |                  | LB PAD           | MAX5393 FUNCTION                   |
-| Not installed    | Not installed    | Not connected    | Not connected    | Potentiometer open ended           |
-| Not installed    | Installed        | Not connected    | Connected to GND | Potentiometer with GND reference   |
-| Installed*       | Not installed    | Connected to VDD | Not connected    | Voltage-divider open ended         |
-| Installed*       | Installed*       | Connected to VDD | Connected to GND | Voltage-divider with GND reference |
+| SHUNT POSITION | SHUNT POSITION |  | LB PAD | MAX5393 FUNCTION |
+| - | - | - | - | - |
+| JU14 | JU15 |  | LB PAD | MAX5393 FUNCTION |
+| Not installed | Not installed | Not connected | Not connected | Potentiometer open ended |
+| Not installed | Installed | Not connected | Connected to GND | Potentiometer with GND reference |
+| Installed* | Not installed | Connected to VDD | Not connected | Voltage-divider open ended |
+| Installed* | Installed* | Connected to VDD | Connected to GND | Voltage-divider with GND reference |
 
 * Default position.
 
@@ -399,49 +399,49 @@ Table 8. JU14 and JU15 Jumper Functions (Potentiometer B)
 
 ## Table 9. Jumper Configuration (JU1-JU20)
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                                             |
-|----------|------------------|-------------------------------------------------------------|
-| JU1      | Not installed    | 1.7V LDO output disabled                                    |
-| JU1      | Installed*       | 1.7V LDO output enabled                                     |
-| JU2      | 1-2*             | MAX5386M VDD voltage = 1.7V                                 |
-| JU2      | 2-3              | MAX5386M VDD voltage dependent on jumper JU20 configuration |
-| JU3      | Not installed    | MAX5386M HA disconnected from U1 VDD voltage source         |
-| JU3      | Installed*       | MAX5386M HA connected to U1 VDD voltage source              |
-| JU4      | Not installed    | MAX5386M LA disconnected from GND                           |
-| JU4      | Installed*       | MAX5386M LA connected to GND                                |
-| JU5      | Not installed    | MAX5386M HB disconnected from U1 VDD voltage source         |
-| JU5      | Installed*       | MAX5386M HB connected from U1 VDD voltage source            |
-| JU6      | Not installed    | MAX5386M LB disconnected from GND                           |
-| JU6      | Installed*       | MAX5386M LB connected to GND                                |
-| JU7      | 1-2*             | MAX5391 VDD voltage = 1.7V                                  |
-| JU7      | 2-3              | MAX5391 VDD voltage dependent on jumper JU20 configuration  |
-|          | Not installed    | MAX5391 HA disconnected from U2 VDD voltage source          |
-| JU8      | Installed*       | MAX5391 HA connected to U2 VDD voltage source               |
-| JU9      | Not installed    | MAX5391 LA disconnected from GND                            |
-| JU9      | Installed*       | MAX5391 LA connected to GND                                 |
-| JU10     | Not installed    | MAX5391 HB disconnected from U2 VDD voltage source          |
-| JU10     | Installed*       | MAX5391 HB connected to U2 VDD voltage source               |
-| JU11     | Not installed    | MAX5391 LB disconnected from GND                            |
-|          | Installed*       | MAX5391 LB connected to GND                                 |
-| JU12     | Not installed    | MAX5393 HA disconnected from U3 VDD voltage source          |
-| JU12     | Installed*       | MAX5393 HA connected to U3 VDD voltage source               |
-| JU14     | Not installed    | MAX5393 LA disconnected from GND                            |
-| JU14     | Installed*       | MAX5393 LA connected to GND                                 |
-|          | Not installed    | MAX5393 HB disconnected from U3 VDD voltage source          |
-|          | Installed*       | MAX5393 HB connected to U3 VDD voltage source               |
-| JU15     | Not installed    | MAX5393 LB disconnected from GND                            |
-| JU15     | Installed*       | MAX5393 LB connected to GND                                 |
-| JU16     | Not installed    | MAX5388 LA disconnected from GND                            |
-| JU16     | Installed*       | MAX5388 LA connected to GND                                 |
-| JU17     | Not installed    | MAX5388 HB disconnected from U4 VDD voltage source          |
-| JU17     | Installed*       | MAX5388 HB connected to U4 VDD                              |
-| JU18     | Not installed    | MAX5388 LB disconnected from GND                            |
-| JU18     | Installed*       | MAX5388 LB connected to GND                                 |
-| JU19     | 1-2*             | MAX5393 VDD = 1.7V                                          |
-| JU19     | 2-3              | MAX5393 VDD dependent on jumper JU20 configuration          |
-| JU20     | 1-2              | VPOWER = 5V                                                 |
-| JU20     | 1-3*             | VPOWER = 3.3V                                               |
-| JU20     | 1-4              | VPOWER = 2.6V                                               |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Not installed | 1.7V LDO output disabled |
+| JU1 | Installed* | 1.7V LDO output enabled |
+| JU2 | 1-2* | MAX5386M VDD voltage = 1.7V |
+| JU2 | 2-3 | MAX5386M VDD voltage dependent on jumper JU20 configuration |
+| JU3 | Not installed | MAX5386M HA disconnected from U1 VDD voltage source |
+| JU3 | Installed* | MAX5386M HA connected to U1 VDD voltage source |
+| JU4 | Not installed | MAX5386M LA disconnected from GND |
+| JU4 | Installed* | MAX5386M LA connected to GND |
+| JU5 | Not installed | MAX5386M HB disconnected from U1 VDD voltage source |
+| JU5 | Installed* | MAX5386M HB connected from U1 VDD voltage source |
+| JU6 | Not installed | MAX5386M LB disconnected from GND |
+| JU6 | Installed* | MAX5386M LB connected to GND |
+| JU7 | 1-2* | MAX5391 VDD voltage = 1.7V |
+| JU7 | 2-3 | MAX5391 VDD voltage dependent on jumper JU20 configuration |
+|  | Not installed | MAX5391 HA disconnected from U2 VDD voltage source |
+| JU8 | Installed* | MAX5391 HA connected to U2 VDD voltage source |
+| JU9 | Not installed | MAX5391 LA disconnected from GND |
+| JU9 | Installed* | MAX5391 LA connected to GND |
+| JU10 | Not installed | MAX5391 HB disconnected from U2 VDD voltage source |
+| JU10 | Installed* | MAX5391 HB connected to U2 VDD voltage source |
+| JU11 | Not installed | MAX5391 LB disconnected from GND |
+|  | Installed* | MAX5391 LB connected to GND |
+| JU12 | Not installed | MAX5393 HA disconnected from U3 VDD voltage source |
+| JU12 | Installed* | MAX5393 HA connected to U3 VDD voltage source |
+| JU14 | Not installed | MAX5393 LA disconnected from GND |
+| JU14 | Installed* | MAX5393 LA connected to GND |
+|  | Not installed | MAX5393 HB disconnected from U3 VDD voltage source |
+|  | Installed* | MAX5393 HB connected to U3 VDD voltage source |
+| JU15 | Not installed | MAX5393 LB disconnected from GND |
+| JU15 | Installed* | MAX5393 LB connected to GND |
+| JU16 | Not installed | MAX5388 LA disconnected from GND |
+| JU16 | Installed* | MAX5388 LA connected to GND |
+| JU17 | Not installed | MAX5388 HB disconnected from U4 VDD voltage source |
+| JU17 | Installed* | MAX5388 HB connected to U4 VDD |
+| JU18 | Not installed | MAX5388 LB disconnected from GND |
+| JU18 | Installed* | MAX5388 LB connected to GND |
+| JU19 | 1-2* | MAX5393 VDD = 1.7V |
+| JU19 | 2-3 | MAX5393 VDD dependent on jumper JU20 configuration |
+| JU20 | 1-2 | VPOWER = 5V |
+| JU20 | 1-3* | VPOWER = 3.3V |
+| JU20 | 1-4 | VPOWER = 2.6V |
 
 10      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

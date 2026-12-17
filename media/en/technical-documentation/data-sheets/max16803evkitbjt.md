@@ -11,13 +11,13 @@ The MAX16803EVKIT+BJT features pulse-width modulation  (PWM) dimming control, us
 
 Warning: Under severe fault or failure conditions, this EV kit  can  dissipate  large  amounts of power. Operate this EV kit with care to avoid possible personal injury.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                     |
-|--------------------|-------|-----------------------------------------------------------------|
-| C1                 |     1 | 1µF, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA    |
-| C2                 |     1 | 0.1µF, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C104K-0.85 |
-| J1, J2, J5, J6, J7 |     5 | 0.1in, 2-pin headers (through hole)                             |
-| J3, J4             |     2 | 0.1in, 3-pin headers (through hole)                             |
-| Q1                 |     1 | npn epitaxial silicon transistor (DPAK) Fairchild MJD31CTF      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA |
+| C2 | 1 | 0.1µF, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C104K-0.85 |
+| J1, J2, J5, J6, J7 | 5 | 0.1in, 2-pin headers (through hole) |
+| J3, J4 | 2 | 0.1in, 3-pin headers (through hole) |
+| Q1 | 1 | npn epitaxial silicon transistor (DPAK) Fairchild MJD31CTF |
 
 ## Features
 
@@ -29,27 +29,27 @@ Warning: Under severe fault or failure conditions, this EV kit  can  dissipate  
 
 ## Ordering Information
 
-| PART              | TEMP RANGE    | IC PACKAGE   |
-|-------------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX16803EVKIT+BJT | 0°C to +70°C* | 16 TQFN-EP** |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| R1            |     1 | 0.2 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R20-F  |
-| R2            |     1 | 0.27 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R27-F |
-| U1            |     1 | MAX16803ATE+ (5mm x 5mm, 16-pin thin QFN-EP)          |
-| -             |     1 | PCB: MAX16803EVKIT+BJT Evaluation Kit+                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0.2 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R20-F |
+| R2 | 1 | 0.27 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R27-F |
+| U1 | 1 | MAX16803ATE+ (5mm x 5mm, 16-pin thin QFN-EP) |
+| - | 1 | PCB: MAX16803EVKIT+BJT Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                 | PHONE          | FAX            | WEBSITE               |
-|--------------------------|----------------|----------------|-----------------------|
-| Murata Mfg. Co., Ltd.    | 770-436-1300   | 770-436-3030   | www.murata.com        |
-| Fairchild Semiconductor  | 972-910-8000   | 972-910-8036   | www.fairchildsemi.com |
-| KEMET Corp.              | 1-978-658-1663 | 1-978-658-1790 | www.kemet.com         |
-| Susumu International USA | 1-208-328-0307 | 1-208-328-0308 | www.susumu-usa.com    |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Fairchild Semiconductor | 972-910-8000 | 972-910-8036 | www.fairchildsemi.com |
+| KEMET Corp. | 1-978-658-1663 | 1-978-658-1790 | www.kemet.com |
+| Susumu International USA | 1-208-328-0307 | 1-208-328-0308 | www.susumu-usa.com |
 
 Note: Indicate that you are using the MAX16803 when contacting these component suppliers.
 
@@ -129,13 +129,13 @@ Two-pin  jumper  J2  controls  the  EN  pin  of  the MAX16803 and closing of J2 
 
 ## Table 1. Jumpers J1, J2, and J3 Functions
 
-|        | SHUNT POSITION AND FUNCTION   | SHUNT POSITION AND FUNCTION   | SHUNT POSITION AND FUNCTION   |
-|--------|-------------------------------|-------------------------------|-------------------------------|
-| JUMPER | CLOSED                        | CLOSED                        | OPEN                          |
-|        | PINS 1-2                      | PINS 2-3                      |                               |
-| J4     | 1A                            | 750mA                         | 450mA                         |
-| J3     | PWM disabled and always on    | PWM disabled and always off   | PWM enabled                   |
-| J2     | U1 enabled                    | U1 enabled                    | U1 disabled                   |
+|  | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION |
+| - | - | - | - |
+| JUMPER | CLOSED | CLOSED | OPEN |
+|  | PINS 1-2 | PINS 2-3 |  |
+| J4 | 1A | 750mA | 450mA |
+| J3 | PWM disabled and always on | PWM disabled and always off | PWM enabled |
+| J2 | U1 enabled | U1 enabled | U1 disabled |
 
 <!-- image -->
 

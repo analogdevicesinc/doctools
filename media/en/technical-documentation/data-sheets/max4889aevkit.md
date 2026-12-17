@@ -9,11 +9,11 @@ The MAX4889A  EV kit PCB comes with a MAX4889AETO+ installed. The MAX4889AETO+ i
 
 Contact the factory for free samples of the pin-compatible MAX4889ETO+ PCIe Gen I 2.5Gbps passive switch.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1-C8         |     8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K  |
-| C9            |     1 | 10µF ±10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K    |
-| C10-C16       |     7 | 1000pF ±10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61C102K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8 | 8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| C9 | 1 | 10µF ±10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K |
+| C10-C16 | 7 | 1000pF ±10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61C102K |
 
 Features
 
@@ -25,26 +25,26 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4889AEVKIT+ | EV Kit |
 
 ## Component List
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| JU1           |     1 | 3-pin header                                                          |
-| P1-P10        |    10 | Edge-mount SMA connectors                                             |
-| U1            |     1 | 5.0Gbps PCI Express passive switches (42 TQFN-EP*) Maxim MAX4889AETO+ |
-| -             |     1 | Shunts                                                                |
-| -             |     1 | PCB: MAX4889A Evaluation Kit+                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| P1-P10 | 10 | Edge-mount SMA connectors |
+| U1 | 1 | 5.0Gbps PCI Express passive switches (42 TQFN-EP*) Maxim MAX4889AETO+ |
+| - | 1 | Shunts |
+| - | 1 | PCB: MAX4889A Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -116,10 +116,10 @@ Table 1 shows the control input for SEL. The EV kit default setting is JU1 in th
 
 Table 1. SEL Control Input (JU1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                         |
-|----------|------------------|-----------------------------------------------------|
-| JU1      | 1-2*             | Selects signal path between COM1_ and NO1_ channels |
-| JU1      | 2-3              | Selects signal path between COM1_ and NC1_ channels |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Selects signal path between COM1_ and NO1_ channels |
+| JU1 | 2-3 | Selects signal path between COM1_ and NC1_ channels |
 
 *Default position.
 

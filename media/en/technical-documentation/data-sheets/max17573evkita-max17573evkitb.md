@@ -91,11 +91,11 @@ where, VINU is the voltage at which the device is required to turn on. For more 
 
 ## Table 1. Converter EN/UVLO Jumper (JU101, JU201) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                                                 | OUTPUT                                                                 |
-|------------------|---------------------------------------------------------------------------------------------|------------------------------------------------------------------------|
-| 1-2              | Connected to IN                                                                             | Enabled                                                                |
-| Not installed*   | Connected to the center node of respective resistor-dividers (R101 and R102; R201 and R202) | Enabled, UVLO level is set by the resistor-divider between IN and SGND |
-| 2-3              | Connected to SGND                                                                           | Disabled                                                               |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| 1-2 | Connected to IN | Enabled |
+| Not installed* | Connected to the center node of respective resistor-dividers (R101 and R102; R201 and R202) | Enabled, UVLO level is set by the resistor-divider between IN and SGND |
+| 2-3 | Connected to SGND | Disabled |
 
 *Default position
 
@@ -109,11 +109,11 @@ The EV kits provide jumpers (JU102, JU202) that allow the converters to operate 
 
 ## Table 2. Mode Selection Jumper (JU102, JU202) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN       | OUTPUT                |
-|------------------|-------------------|-----------------------|
-| 1-2              | Connected to VCC  | DCM mode of operation |
-| 2-3*             | Connected to SGND | PWM mode of operation |
-| Not installed    | Unconnected       | PFM mode of operation |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VCC | DCM mode of operation |
+| 2-3* | Connected to SGND | PWM mode of operation |
+| Not installed | Unconnected | PFM mode of operation |
 
 ## External Clock Synchronization (MODE/SYNC)
 
@@ -173,58 +173,58 @@ Analog Devices | 4
 
 ## MAX17573EVKITA# and MAX17573EVKITB# EV Kit Bill of Materials
 
-|   S.No | DESIGNATOR                   | DESCRIPTION                                                                                               |   QUANTITY | MANUFACTURER PART NUMBER   |
-|--------|------------------------------|-----------------------------------------------------------------------------------------------------------|------------|----------------------------|
-|      1 | C101, C108, C201, C208       | 0.1µF, ±10%, 100V, X7R, Ceramic capacitor (0603)                                                          |          4 | MURATA GRM188R72A104KA35   |
-|      2 | C102, C202                   | 0.01µF, ±10%, 100V, X7R, Ceramic capacitor (0603)                                                         |          2 | MURATA GRM188R72A103KA01   |
-|      3 | C106, C206                   | ALUMINUM-ELECTROLYTIC; 68UF; 100V; TOL= ±20%; MODEL=EEV SERIES                                            |          2 | PANASONIC EEV-FK2A680Q     |
-|      4 | C107, C109, C207, C209       | 4.7µF, ±10%, 100V, X7R, Ceramic capacitor (1206)                                                          |          4 | MURATA GRM31CZ72A475KE11   |
-|      5 | C111, C211                   | 4700pF, ±10%, 100V, X7R, Ceramic capacitor (0402)                                                         |          2 | MURATA GRM155R72A472KA01   |
-|      6 | C113, C213                   | 5600pF, ±2%, 50V, C0G, Ceramic capacitor (0402)                                                           |          2 | MURATA GRM1555C1H562GE01   |
-|      7 | C114, C214                   | 2.2µF, ±10%, 10V, X7R, Ceramic capacitor (0603)                                                           |          2 | MURATA GRM188R71A225KE15   |
-|      8 | C115, C125, C215, C225, C228 | 0.1µF, ±10%, 16V, X7R, Ceramic capacitor (0402)                                                           |          5 | MURATA GRM155R71C104KA88   |
-|      9 | C118, C119, C219             | 47µF, ±20%, 10V, X7R, Ceramic capacitor (1210)                                                            |          3 | MURATA GRM32ER71A476ME15   |
-|     10 | C218                         | 22µF, ±20%, 25V, X7R, Ceramic capacitor (1210)                                                            |          1 | MURATA GRM32ER71E226ME15   |
-|     11 | L101                         | INDUCTOR, 4.7µH, 13.5A (6.5mm x 6.7mm)                                                                    |          1 | COILCRAFT XGL6060-472ME    |
-|     12 | L201                         | INDUCTOR, 6.8µH, 11.5A (6.5mm x 6.7mm)                                                                    |          1 | COILCRAFT XGL6060-682ME    |
-|     13 | R101, R201                   | 3.32MΩ, ±1%, 0.1W, Resistor (0603)                                                                        |          2 | VISHAY DALE CRCW06033M32FK |
-|     14 | R102                         | 1.3MΩ, ±1%, 0.1W, Resistor (0603)                                                                         |          1 | PANASONIC ERJ-3EKF1304     |
-|     15 | R103, R203                   | 40.2kΩ, ±1%, 0.063W, Resistor (0402)                                                                      |          2 | VISHAY DALE CRCW040240K2FK |
-|     16 | R105, R205                   | 10kΩ, ±1%, 0.1W, Resistor (0402)                                                                          |          2 | PANASONIC ERJ-2RKF1002     |
-|     17 | R106                         | 84.5kΩ, ±1%, 0.063W, Resistor (0402)                                                                      |          1 | VISHAY DALE CRCW040284K5FK |
-|     18 | R107                         | 31.6kΩ, ±1%, 0.063W, Resistor (0402)                                                                      |          1 | VISHAY DALE CRCW040231K6FK |
-|     19 | R108                         | 0Ω, Jumper, 0.1W, Resistor (0402)                                                                         |          1 | PANASONIC ERJ-2GE0R00      |
-|     20 | R202                         | 806kΩ, ±1%, 0.1W, Resistor (0603)                                                                         |          1 | PANASONIC ERJ-3EKF8063     |
-|     21 | R204                         | 4.7Ω, ±1%, 0.063W, Resistor (0402)                                                                        |          1 | VISHAY DALE CRCW04024R70FK |
-|     22 | R206                         | 127kΩ, ±1%, 0.1W, Resistor (0402)                                                                         |          1 | PANASONIC ERJ-2RKF1273     |
-|     23 | R207                         | 28kΩ, ±1%, 0.063W, Resistor (0402)                                                                        |          1 | VISHAY DALE CRCW040228K0FK |
-|     24 | JU101, JU102, JU201, JU202   | 3-pin header (36-pin header 0.1' centers )                                                                |          4 | SULLINS PEC03SAAN          |
-|     25 | SU101, SU102, SU201, SU202   | Shunts                                                                                                    |          4 | SULLINS STC02SYAN          |
-|     26 | MH1-MH4                      | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                 |          4 | KEYSTONE 9032              |
-|     27 | U101, U201                   | HIGH-EFFICIENCY SYNCHRONOUS STEP-DOWN DC-DC CONVERTER WITH INTERNAL COMPENSATION (24-PIN TQFN, 4mm x 5mm) |          2 | MAX17573ATG+               |
-|     28 | C203, C210                   | OPTIONAL: 4.7μF ±10%, 100V, X7R, Ceramic capacitor (1206)                                                 |          2 | MURATA GRM31CZ72A475KE11   |
-|     29 | L202                         | OPTIONAL: Inductor, 15μH, 3.6A (4mm x 4mm)                                                                |          1 | COILCRAFT XGL4040-153ME    |
-|     30 | L102                         | OPEN: Inductor (4mm x 4mm)                                                                                |          0 |                            |
-|     31 | R104                         | OPEN: Resistor (0402)                                                                                     |          0 |                            |
-|     32 | C103, C110                   | OPEN: Capacitor (1206)                                                                                    |          0 |                            |
+| S.No | DESIGNATOR | DESCRIPTION | QUANTITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C101, C108, C201, C208 | 0.1µF, ±10%, 100V, X7R, Ceramic capacitor (0603) | 4 | MURATA GRM188R72A104KA35 |
+| 2 | C102, C202 | 0.01µF, ±10%, 100V, X7R, Ceramic capacitor (0603) | 2 | MURATA GRM188R72A103KA01 |
+| 3 | C106, C206 | ALUMINUM-ELECTROLYTIC; 68UF; 100V; TOL= ±20%; MODEL=EEV SERIES | 2 | PANASONIC EEV-FK2A680Q |
+| 4 | C107, C109, C207, C209 | 4.7µF, ±10%, 100V, X7R, Ceramic capacitor (1206) | 4 | MURATA GRM31CZ72A475KE11 |
+| 5 | C111, C211 | 4700pF, ±10%, 100V, X7R, Ceramic capacitor (0402) | 2 | MURATA GRM155R72A472KA01 |
+| 6 | C113, C213 | 5600pF, ±2%, 50V, C0G, Ceramic capacitor (0402) | 2 | MURATA GRM1555C1H562GE01 |
+| 7 | C114, C214 | 2.2µF, ±10%, 10V, X7R, Ceramic capacitor (0603) | 2 | MURATA GRM188R71A225KE15 |
+| 8 | C115, C125, C215, C225, C228 | 0.1µF, ±10%, 16V, X7R, Ceramic capacitor (0402) | 5 | MURATA GRM155R71C104KA88 |
+| 9 | C118, C119, C219 | 47µF, ±20%, 10V, X7R, Ceramic capacitor (1210) | 3 | MURATA GRM32ER71A476ME15 |
+| 10 | C218 | 22µF, ±20%, 25V, X7R, Ceramic capacitor (1210) | 1 | MURATA GRM32ER71E226ME15 |
+| 11 | L101 | INDUCTOR, 4.7µH, 13.5A (6.5mm x 6.7mm) | 1 | COILCRAFT XGL6060-472ME |
+| 12 | L201 | INDUCTOR, 6.8µH, 11.5A (6.5mm x 6.7mm) | 1 | COILCRAFT XGL6060-682ME |
+| 13 | R101, R201 | 3.32MΩ, ±1%, 0.1W, Resistor (0603) | 2 | VISHAY DALE CRCW06033M32FK |
+| 14 | R102 | 1.3MΩ, ±1%, 0.1W, Resistor (0603) | 1 | PANASONIC ERJ-3EKF1304 |
+| 15 | R103, R203 | 40.2kΩ, ±1%, 0.063W, Resistor (0402) | 2 | VISHAY DALE CRCW040240K2FK |
+| 16 | R105, R205 | 10kΩ, ±1%, 0.1W, Resistor (0402) | 2 | PANASONIC ERJ-2RKF1002 |
+| 17 | R106 | 84.5kΩ, ±1%, 0.063W, Resistor (0402) | 1 | VISHAY DALE CRCW040284K5FK |
+| 18 | R107 | 31.6kΩ, ±1%, 0.063W, Resistor (0402) | 1 | VISHAY DALE CRCW040231K6FK |
+| 19 | R108 | 0Ω, Jumper, 0.1W, Resistor (0402) | 1 | PANASONIC ERJ-2GE0R00 |
+| 20 | R202 | 806kΩ, ±1%, 0.1W, Resistor (0603) | 1 | PANASONIC ERJ-3EKF8063 |
+| 21 | R204 | 4.7Ω, ±1%, 0.063W, Resistor (0402) | 1 | VISHAY DALE CRCW04024R70FK |
+| 22 | R206 | 127kΩ, ±1%, 0.1W, Resistor (0402) | 1 | PANASONIC ERJ-2RKF1273 |
+| 23 | R207 | 28kΩ, ±1%, 0.063W, Resistor (0402) | 1 | VISHAY DALE CRCW040228K0FK |
+| 24 | JU101, JU102, JU201, JU202 | 3-pin header (36-pin header 0.1' centers ) | 4 | SULLINS PEC03SAAN |
+| 25 | SU101, SU102, SU201, SU202 | Shunts | 4 | SULLINS STC02SYAN |
+| 26 | MH1-MH4 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON | 4 | KEYSTONE 9032 |
+| 27 | U101, U201 | HIGH-EFFICIENCY SYNCHRONOUS STEP-DOWN DC-DC CONVERTER WITH INTERNAL COMPENSATION (24-PIN TQFN, 4mm x 5mm) | 2 | MAX17573ATG+ |
+| 28 | C203, C210 | OPTIONAL: 4.7μF ±10%, 100V, X7R, Ceramic capacitor (1206) | 2 | MURATA GRM31CZ72A475KE11 |
+| 29 | L202 | OPTIONAL: Inductor, 15μH, 3.6A (4mm x 4mm) | 1 | COILCRAFT XGL4040-153ME |
+| 30 | L102 | OPEN: Inductor (4mm x 4mm) | 0 |  |
+| 31 | R104 | OPEN: Resistor (0402) | 0 |  |
+| 32 | C103, C110 | OPEN: Capacitor (1206) | 0 |  |
 
 ## Evaluates: MAX17573 in 5V and 3.3V OutputVoltage Applications MAX17573 Evaluation Kit
 
-|   33 | C116, C117, C124, C217, C224   | OPEN: Capacitor (0402)   |   0 |   C216, |
-|------|--------------------------------|--------------------------|-----|---------|
-|      | C122, C222                     | OPEN: Capacitor (0805)   |   0 |      34 |
-|   35 | C123, C223                     | OPEN: Capacitor (0603)   |   0 |         |
+| 33 | C116, C117, C124, C217, C224 | OPEN: Capacitor (0402) | 0 | C216, |
+| - | - | - | - | - |
+|  | C122, C222 | OPEN: Capacitor (0805) | 0 | 34 |
+| 35 | C123, C223 | OPEN: Capacitor (0603) | 0 |  |
 
 ## Components Supplier
 
-| SUPPLIER                  | WEBSITE             |
-|---------------------------|---------------------|
-| Coilcraft                 | www.coilcraft.com   |
-| Murata Americas           | www.murata.com      |
-| Panasonic Corp            | www.panasonic.com   |
-| Vishay Dale               | www.vishay.com      |
-| Sullins Corp              | www.sullinscorp.com |
-| Keystone Electronics Corp | www.keyelco.com     |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp | www.panasonic.com |
+| Vishay Dale | www.vishay.com |
+| Sullins Corp | www.sullinscorp.com |
+| Keystone Electronics Corp | www.keyelco.com |
 
 Note:
 
@@ -232,8 +232,8 @@ Indicate using the MAX17573 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17573EVKITA# | EV Kit |
 | MAX17573EVKITB# | EV Kit |
 
@@ -295,9 +295,9 @@ MAX17573 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/22 | Initial release | - |
 
 <!-- image -->
 

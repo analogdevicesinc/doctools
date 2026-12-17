@@ -92,23 +92,23 @@ The EV kit also includes two RESET\_ outputs to monitor V OUT1 and  V OUT2 outpu
 
 ## Table 1. Operation Mode (SYNC1)
 
-| SHUNT POSITION                                        | MODE                          |
-|-------------------------------------------------------|-------------------------------|
-| On                                                    | Forced PWM                    |
-| Off                                                   | Skip                          |
+| SHUNT POSITION | MODE |
+| - | - |
+| On | Forced PWM |
+| Off | Skip |
 | Off (an external clock connected to the SYNC PCB pad) | Synchronize to external clock |
 
 ## Table 2. Enable Control (EN1, and EN2)
 
-| SHUNT POSITION   | MODE             |
-|------------------|------------------|
-| On               | Normal Operation |
-| Off              | Shutdown         |
+| SHUNT POSITION | MODE |
+| - | - |
+| On | Normal Operation |
+| Off | Shutdown |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20414EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -117,42 +117,42 @@ The EV kit also includes two RESET\_ outputs to monitor V OUT1 and  V OUT2 outpu
 
 ## MAX20414 EV Kit Bill of Materials
 
-| DESIGNATION          |   QTY | DESCRIPTION                                         |
-|----------------------|-------|-----------------------------------------------------|
-| C1                   |     1 | 10µF 16V X6S Ceramic Capacitor (0805)               |
-| C1                   |     1 | Murata GRT21BC81C106KE01L                           |
-| C2                   |     1 | 47µF 4V X6S Ceramic Capacitor (0805)                |
-| C2                   |     1 | Murata GRT21BC80G476ME13L                           |
-| C4                   |     1 | 47µF 16V Aluminum Capacitor                         |
-| C4                   |     1 | Panasonic EEEFC1C470P                               |
-| C5                   |     1 | 4.7µF 16V X7R Ceramic Capacitor (1206)              |
-| C5                   |     1 | TDK CGA5L3X7R1C475K160AB                            |
-| C7                   |     1 | 1µF 16V X7R Ceramic Capacitor (0603)                |
-| C7                   |     1 | TDK C1608X7R1C105K080AC                             |
-| C8                   |     1 | 0.33µF 16V X7R Ceramic Capacitor (0603)             |
-| C8                   |     1 | TDK C1608X7R1C334K080AC                             |
-| C11                  |     1 | 4.7µF 16V X6S Ceramic Capacitor (0603)              |
-| C11                  |     1 | Murata GRT188C81C475ME13D                           |
-| C12                  |     1 | 0Ω 1% Resistor (0603)                               |
-| C13                  |     1 | 18pF 50V COG Ceramic Capacitor (0603)               |
-| C13                  |     1 | TDK CGA3E2C0G1H180J080AA                            |
-| C14                  |     0 | Not Installed (0805)                                |
-| EN1, EN2, SYNC1, WDS |     4 | 2-Pin Header 0.1'                                   |
-| EN1, EN2, SYNC1, WDS |     4 | Sullins: PEC36SAAN or Equivalent                    |
-| L1                   |     1 | 2.2µH Inductor                                      |
-| L1                   |     1 | TDK TFM252012ALMB2R2MTAA                            |
-| L2                   |     1 |                                                     |
-| L2                   |     1 | 0.47µH Inductor                                     |
-| R1                   |     1 | 10Ω 1% Resistor (0603)                              |
-| R2                   |     1 | 11.3kΩ 1% Resistor (0603)                           |
-| R3, R10, R11         |     3 | 20kΩ 1% Resistor (0603)                             |
-| R4, R12              |     2 | 0Ω 1% Resistor (0603)                               |
-| R8                   |     0 | Not Installed (0603)                                |
-| U1                   |     1 | 2.2MHz Sync Boost and Dual Step-Down Converter PMIC |
-| U1                   |     1 | Maxim MAX20414ATGA/V+ (24 TQFN 4mm×4mm×0.75mm)      |
-| ---                  |     4 | Shunt, 2 POSITION                                   |
-| ---                  |     4 | Sullins: STC02SYAN or Equivalent                    |
-| ---                  |     1 | PCB: MAX20414 EVKIT                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF 16V X6S Ceramic Capacitor (0805) |
+| C1 | 1 | Murata GRT21BC81C106KE01L |
+| C2 | 1 | 47µF 4V X6S Ceramic Capacitor (0805) |
+| C2 | 1 | Murata GRT21BC80G476ME13L |
+| C4 | 1 | 47µF 16V Aluminum Capacitor |
+| C4 | 1 | Panasonic EEEFC1C470P |
+| C5 | 1 | 4.7µF 16V X7R Ceramic Capacitor (1206) |
+| C5 | 1 | TDK CGA5L3X7R1C475K160AB |
+| C7 | 1 | 1µF 16V X7R Ceramic Capacitor (0603) |
+| C7 | 1 | TDK C1608X7R1C105K080AC |
+| C8 | 1 | 0.33µF 16V X7R Ceramic Capacitor (0603) |
+| C8 | 1 | TDK C1608X7R1C334K080AC |
+| C11 | 1 | 4.7µF 16V X6S Ceramic Capacitor (0603) |
+| C11 | 1 | Murata GRT188C81C475ME13D |
+| C12 | 1 | 0Ω 1% Resistor (0603) |
+| C13 | 1 | 18pF 50V COG Ceramic Capacitor (0603) |
+| C13 | 1 | TDK CGA3E2C0G1H180J080AA |
+| C14 | 0 | Not Installed (0805) |
+| EN1, EN2, SYNC1, WDS | 4 | 2-Pin Header 0.1' |
+| EN1, EN2, SYNC1, WDS | 4 | Sullins: PEC36SAAN or Equivalent |
+| L1 | 1 | 2.2µH Inductor |
+| L1 | 1 | TDK TFM252012ALMB2R2MTAA |
+| L2 | 1 |  |
+| L2 | 1 | 0.47µH Inductor |
+| R1 | 1 | 10Ω 1% Resistor (0603) |
+| R2 | 1 | 11.3kΩ 1% Resistor (0603) |
+| R3, R10, R11 | 3 | 20kΩ 1% Resistor (0603) |
+| R4, R12 | 2 | 0Ω 1% Resistor (0603) |
+| R8 | 0 | Not Installed (0603) |
+| U1 | 1 | 2.2MHz Sync Boost and Dual Step-Down Converter PMIC |
+| U1 | 1 | Maxim MAX20414ATGA/V+ (24 TQFN 4mm×4mm×0.75mm) |
+| --- | 4 | Shunt, 2 POSITION |
+| --- | 4 | Sullins: STC02SYAN or Equivalent |
+| --- | 1 | PCB: MAX20414 EVKIT |
 
 Evaluates: MAX20414
 
@@ -198,10 +198,10 @@ MAX20414 EV Kit Schematic PCB Layout -Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                       | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 5/17            | Initial release                                                                                   | -               |
-|               0.1 | 5/18            | Corrected typo with root part number in Ordering Information (changed from MAX200414 to MAX20414) | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/17 | Initial release | - |
+| 0.1 | 5/18 | Corrected typo with root part number in Ordering Information (changed from MAX200414 to MAX20414) | 2 |
 
 <!-- image -->
 

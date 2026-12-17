@@ -12,8 +12,8 @@ The MAX11410 evaluation kit (EV kit) demonstrates the 24-bit multi-channel low-p
 
 ## MAX11410 EV Kit Files
 
-| FILE                   | DESCRIPTION         |
-|------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX11410EVKitSetup.exe | Application Program |
 
 ## MAX11410 EV Kit Photo
@@ -85,13 +85,13 @@ The Status Log group box below the tabs displays all the actions the GUI perform
 
 ## Table 1. Startup GUI Registers Settings
 
-| SETTING         | VALUE      |
-|-----------------|------------|
-| Digital Filter  | 60Hz SINC4 |
-| Sample Rate     | 59.8sps    |
-| MUX - AINP      | AIN2       |
-| MUX_AINN        | GND        |
-| Channel         | 0          |
+| SETTING | VALUE |
+| - | - |
+| Digital Filter | 60Hz SINC4 |
+| Sample Rate | 59.8sps |
+| MUX - AINP | AIN2 |
+| MUX_AINN | GND |
+| Channel | 0 |
 | Conversion Mode | Continuous |
 
 ## ADC Config Tab
@@ -200,18 +200,18 @@ To evaluate the ADC on this EV kit with a user-supplied SPI  bus,  disconnect  d
 
 Table 2. Description of Jumpers
 
-| JUMPER   | JUMPER NAME   | JUMPER POSITION   | DESCRIPTION                             |
-|----------|---------------|-------------------|-----------------------------------------|
-| JP1      | AV DD         | Short*            | Connects on-board V DUT to AV DD        |
-| JP2      | V DDREG       | Short*            | Connects on-board V DUT to V DDREG      |
-| JP3      | V DDIO        | Short*            | Connects on-board V DUT to V DDIO       |
-| JP4      | GPIO0/CLK     | V DDIO            | Sets GPIO0 high (V DDIO ) Note 1        |
-| JP4      | GPIO0/CLK     | CLK               | Provides an external clock to GPIO0/CLK |
-| JP4      | GPIO0/CLK     | GND               | Sets GPIO0 low (GND)                    |
-| JP5      | GPIO1         | V DDIO            | Sets GPIO1 high (V DDIO ) Note 1        |
-| JP5      | GPIO1         | GND               | Sets GPIO1 low (GND)                    |
-| JP6      | V REF         | 2.5V REF *        | Sets V REF to 2.5V                      |
-| JP6      | V REF         | 1.25V REF         | Sets V REF to 1.25V                     |
+| JUMPER | JUMPER NAME | JUMPER POSITION | DESCRIPTION |
+| - | - | - | - |
+| JP1 | AV DD | Short* | Connects on-board V DUT to AV DD |
+| JP2 | V DDREG | Short* | Connects on-board V DUT to V DDREG |
+| JP3 | V DDIO | Short* | Connects on-board V DUT to V DDIO |
+| JP4 | GPIO0/CLK | V DDIO | Sets GPIO0 high (V DDIO ) Note 1 |
+| JP4 | GPIO0/CLK | CLK | Provides an external clock to GPIO0/CLK |
+| JP4 | GPIO0/CLK | GND | Sets GPIO0 low (GND) |
+| JP5 | GPIO1 | V DDIO | Sets GPIO1 high (V DDIO ) Note 1 |
+| JP5 | GPIO1 | GND | Sets GPIO1 low (GND) |
+| JP6 | V REF | 2.5V REF * | Sets V REF to 2.5V |
+| JP6 | V REF | 1.25V REF | Sets V REF to 1.25V |
 
 │
 
@@ -231,25 +231,25 @@ VDUT can also be power externally with EXT\_VDUT test point. To power externally
 
 ## Table 2. Description of Jumpers (continued)
 
-| JUMPER   | JUMPER NAME   | JUMPER POSITION   | DESCRIPTION                                                       |
-|----------|---------------|-------------------|-------------------------------------------------------------------|
-| JP7      | REFP          | REF0P             | Sets REF0P(AIN0) to V REF                                         |
-| JP7      | REFP          | REF1P*            | Sets REF1P to V REF                                               |
-| JP7      | REFP          | REF2P             | Sets REF2P to V REF                                               |
-| JP8      | AINX          | Short*            | Connects AINX input to screw terminal through 1kΩ resistor        |
-| JP9      | REFXP         | Short*            | Connects REFXP input to screw terminal through 1kΩ resistor       |
-| JP10     | REF1N         | Short*            | Sets REF1N to GND                                                 |
-| JP11     | REF2N         | Short*            | Sets REF2N to GND                                                 |
-| JP12     | V DUT         | EXT_VDUT          | V DUT is powered from external EXT_VDUT test point                |
-| JP12     | V DUT         | V ADJ *           | V DUT is powered from on-board V ADJ                              |
-| JP13     | 5V ENABLE     | Short*            | Enabled 5V from transformer T1                                    |
-| JP14     | POWER         | EXT_5V            | Board is powered from external EXT_5V test point or J6 power jack |
-| JP14     | POWER         | V USB *           | Board is powered from USB 5V                                      |
+| JUMPER | JUMPER NAME | JUMPER POSITION | DESCRIPTION |
+| - | - | - | - |
+| JP7 | REFP | REF0P | Sets REF0P(AIN0) to V REF |
+| JP7 | REFP | REF1P* | Sets REF1P to V REF |
+| JP7 | REFP | REF2P | Sets REF2P to V REF |
+| JP8 | AINX | Short* | Connects AINX input to screw terminal through 1kΩ resistor |
+| JP9 | REFXP | Short* | Connects REFXP input to screw terminal through 1kΩ resistor |
+| JP10 | REF1N | Short* | Sets REF1N to GND |
+| JP11 | REF2N | Short* | Sets REF2N to GND |
+| JP12 | V DUT | EXT_VDUT | V DUT is powered from external EXT_VDUT test point |
+| JP12 | V DUT | V ADJ * | V DUT is powered from on-board V ADJ |
+| JP13 | 5V ENABLE | Short* | Enabled 5V from transformer T1 |
+| JP14 | POWER | EXT_5V | Board is powered from external EXT_5V test point or J6 power jack |
+| JP14 | POWER | V USB * | Board is powered from USB 5V |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11410EVKIT# | EV Kit |
 
 │
@@ -290,10 +290,10 @@ VDUT can also be power externally with EXT\_VDUT test point. To power externally
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------|-----------------|
-|                 0 | 3/16            | Initial release                                             | -               |
-|                 1 | 1/21            | Added part numer MAX11410A to the title and Feature section | 1-20            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
+| 1 | 1/21 | Added part numer MAX11410A to the title and Feature section | 1-20 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

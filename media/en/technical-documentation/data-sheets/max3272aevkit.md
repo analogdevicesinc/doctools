@@ -11,24 +11,24 @@ The MAX3272A evaluation kit (EV Kit) is fully assembled and tested to provide ea
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                               |
-|--------------------|-------|-------------------------------------------|
-| C1                 |     1 | 33 µ F ± 10% tantalum capacitor           |
-| C2                 |     1 | 2.2 µ F ± 10% tantalum capacitor          |
-| C3, C16            |     2 | 0.1 µ F ± 10% ceramic capacitors (0402)   |
-| C4 - C7            |     4 | 1000pF ± 10% ceramic capacitors (0402)    |
-| C8 - C15, C17      |     9 | 0.01 µ F ± 10% ceramic capacitors (0402)  |
-| R1, R2             |     2 | 4.75k Ω resistors ± 1% (0402)             |
-| R3                 |     1 | 20k Ω potentiometer                       |
-| R4                 |     1 | 2k Ω potentiometer                        |
-| L1                 |     1 | 56nH inductor Coilcraft 0805CS-560XKBC    |
-| U1                 |     1 | MAX3272AEGP 20-QFN*                       |
-| J1 - J8            |     8 | SMA connectors edge mount (round contact) |
-| J9, J10, J11       |     3 | 1X3 pin headers (0.1' centers)            |
-| J12, J13           |     2 | 1X2 pin headers (0.1' centers)            |
-| J14, J15, TP1, TP2 |     4 | Test points                               |
-| None               |     1 | MAX3272A evaluation circuit board, rev A  |
-| None               |     1 | MAX3272 / MAX3272A data sheet             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33 µ F ± 10% tantalum capacitor |
+| C2 | 1 | 2.2 µ F ± 10% tantalum capacitor |
+| C3, C16 | 2 | 0.1 µ F ± 10% ceramic capacitors (0402) |
+| C4 - C7 | 4 | 1000pF ± 10% ceramic capacitors (0402) |
+| C8 - C15, C17 | 9 | 0.01 µ F ± 10% ceramic capacitors (0402) |
+| R1, R2 | 2 | 4.75k Ω resistors ± 1% (0402) |
+| R3 | 1 | 20k Ω potentiometer |
+| R4 | 1 | 2k Ω potentiometer |
+| L1 | 1 | 56nH inductor Coilcraft 0805CS-560XKBC |
+| U1 | 1 | MAX3272AEGP 20-QFN* |
+| J1 - J8 | 8 | SMA connectors edge mount (round contact) |
+| J9, J10, J11 | 3 | 1X3 pin headers (0.1' centers) |
+| J12, J13 | 2 | 1X2 pin headers (0.1' centers) |
+| J14, J15, TP1, TP2 | 4 | Test points |
+| None | 1 | MAX3272A evaluation circuit board, rev A |
+| None | 1 | MAX3272 / MAX3272A data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -45,18 +45,18 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Ordering Information
 
-| PART          | TEMP RANGE         | IC PACKAGE   |
-|---------------|--------------------|--------------|
-| MAX3272AEVKIT | -40 ° C to +85 ° C | 20 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3272AEVKIT | -40 ° C to +85 ° C | 20 QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-448-1943 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Venkel     | 800-950-8365 | 512-794-0087 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Venkel | 800-950-8365 | 512-794-0087 |
 
 Note: Please indicate that you are using the MAX3272A when ordering from these suppliers.
 

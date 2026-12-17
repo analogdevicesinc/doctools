@@ -31,57 +31,57 @@ Teridian Semiconductor Corp., 6440 Oak Canyon, Suite 100, Irvine, CA 92618 TEL (
 
 ## Table of Contents
 
-| 1                                                                                                                                                    | Introduction ...................................................................................................................................5    | Introduction ...................................................................................................................................5    |
-|------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-|                                                                                                                                                      | 1.1                                                                                                                                                  | Evaluation Board LIte Package Contents ..............................................................................6                               |
-|                                                                                                                                                      | 1.2                                                                                                                                                  | Evaluation Board Lite Features .............................................................................................6                        |
-|                                                                                                                                                      | 1.3                                                                                                                                                  | Recommended Equipment and Test Tools............................................................................6                                    |
-| 2                                                                                                                                                    | Evaluation Board Lite Basic Setup...............................................................................................7                    | Evaluation Board Lite Basic Setup...............................................................................................7                    |
-|                                                                                                                                                      | 2.1                                                                                                                                                  | Connecting the Evaluation Board Lite with an Emulation Tool ...............................................8                                         |
-|                                                                                                                                                      | 2.2                                                                                                                                                  | Loading User Code into the Evaluation Board Lite.................................................................8                                   |
-| 3                                                                                                                                                    | Using the USB CCID Application ................................................................................................10                    | Using the USB CCID Application ................................................................................................10                    |
-|                                                                                                                                                      | 3.1                                                                                                                                                  | Driver and Software Installation...........................................................................................10                        |
-|                                                                                                                                                      |                                                                                                                                                      | 3.1.1 Installation on Windows XP .......................................................................................10                           |
-|                                                                                                                                                      |                                                                                                                                                      | 3.1.2 Installation on a Linux System ...................................................................................11                           |
-|                                                                                                                                                      | 3.2                                                                                                                                                  | Frequently Asked Questions...............................................................................................11                          |
-| 4                                                                                                                                                    | 73S1215F Evaluation Board Lite Hardware Description............................................................13                                    | 73S1215F Evaluation Board Lite Hardware Description............................................................13                                    |
-|                                                                                                                                                      | 4.1                                                                                                                                                  | Jumpers, Switches and Test Points.....................................................................................13                             |
-|                                                                                                                                                      | 4.2                                                                                                                                                  | Schematic...........................................................................................................................16               |
-|                                                                                                                                                      | 4.3                                                                                                                                                  | PCB Layouts.......................................................................................................................17                 |
-|                                                                                                                                                      | 4.4                                                                                                                                                  | Bill of Materials ...................................................................................................................20              |
-|                                                                                                                                                      | 4.5                                                                                                                                                  | Schematic Information ........................................................................................................22                     |
-|                                                                                                                                                      |                                                                                                                                                      | 4.5.1 Reset Circuit..............................................................................................................22                  |
-|                                                                                                                                                      |                                                                                                                                                      | 4.5.2 Oscillators .................................................................................................................22                |
-|                                                                                                                                                      |                                                                                                                                                      | 4.5.3 USB Interface............................................................................................................23                    |
-|                                                                                                                                                      |                                                                                                                                                      | 4.5.4 Smart Card Interface .................................................................................................23                       |
-| 5                                                                                                                                                    | Ordering Information...................................................................................................................25            | Ordering Information...................................................................................................................25            |
-| 6                                                                                                                                                    | Related Documentation...............................................................................................................25               | Related Documentation...............................................................................................................25               |
-| 7                                                                                                                                                    | Contact Information.....................................................................................................................25           | Contact Information.....................................................................................................................25           |
+| 1 | Introduction ...................................................................................................................................5 | Introduction ...................................................................................................................................5 |
+| - | - | - |
+|  | 1.1 | Evaluation Board LIte Package Contents ..............................................................................6 |
+|  | 1.2 | Evaluation Board Lite Features .............................................................................................6 |
+|  | 1.3 | Recommended Equipment and Test Tools............................................................................6 |
+| 2 | Evaluation Board Lite Basic Setup...............................................................................................7 | Evaluation Board Lite Basic Setup...............................................................................................7 |
+|  | 2.1 | Connecting the Evaluation Board Lite with an Emulation Tool ...............................................8 |
+|  | 2.2 | Loading User Code into the Evaluation Board Lite.................................................................8 |
+| 3 | Using the USB CCID Application ................................................................................................10 | Using the USB CCID Application ................................................................................................10 |
+|  | 3.1 | Driver and Software Installation...........................................................................................10 |
+|  |  | 3.1.1 Installation on Windows XP .......................................................................................10 |
+|  |  | 3.1.2 Installation on a Linux System ...................................................................................11 |
+|  | 3.2 | Frequently Asked Questions...............................................................................................11 |
+| 4 | 73S1215F Evaluation Board Lite Hardware Description............................................................13 | 73S1215F Evaluation Board Lite Hardware Description............................................................13 |
+|  | 4.1 | Jumpers, Switches and Test Points.....................................................................................13 |
+|  | 4.2 | Schematic...........................................................................................................................16 |
+|  | 4.3 | PCB Layouts.......................................................................................................................17 |
+|  | 4.4 | Bill of Materials ...................................................................................................................20 |
+|  | 4.5 | Schematic Information ........................................................................................................22 |
+|  |  | 4.5.1 Reset Circuit..............................................................................................................22 |
+|  |  | 4.5.2 Oscillators .................................................................................................................22 |
+|  |  | 4.5.3 USB Interface............................................................................................................23 |
+|  |  | 4.5.4 Smart Card Interface .................................................................................................23 |
+| 5 | Ordering Information...................................................................................................................25 | Ordering Information...................................................................................................................25 |
+| 6 | Related Documentation...............................................................................................................25 | Related Documentation...............................................................................................................25 |
+| 7 | Contact Information.....................................................................................................................25 | Contact Information.....................................................................................................................25 |
 | Revision History..................................................................................................................................26 | Revision History..................................................................................................................................26 | Revision History..................................................................................................................................26 |
 
 ## Figures
 
-| Figure 1: 73S1215F Evaluation Board Lite...............................................................................................5            |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| Figure 2: 73S1215F Evaluation Board Lite Basic Connections.................................................................7                        |
-| Figure 3: Emulator Window Showing RESET and ERASE Buttons...........................................................9                               |
-| Figure 4: Emulator Window Showing Erased Flash Memory and File Load Menu.....................................9                                      |
-| Figure 5: 73S1215F Evaluation Board Lite Jumper, Switch and Test Point Location...............................15                                    |
-| Figure 6: 73S1215F Evaluation Board Lite Electrical Schematic.............................................................16                        |
-| Figure 7: 73S1215F Evaluation Board Lite Top View (Silkscreen) ..........................................................17                         |
-| Figure 8: 73S1215F Evaluation Board Lite Bottom View (Silkscreen) .....................................................17                           |
-| Figure 9: 73S1215F Evaluation Board Lite Top Signal Layer..................................................................18                       |
-| Figure 10: 73S1215F Evaluation Board Lite Middle Layer 1 - Ground Plane..........................................18                                 |
-| Figure 11: 73S1215F Evaluation Board Lite Middle Layer 2 - Supply Plane...........................................19                                |
-| Figure 12: 73S1215F Evaluation Board Lite Bottom Signal Layer...........................................................19                          |
-| Figure 13: External Components for RESET..........................................................................................22                |
+| Figure 1: 73S1215F Evaluation Board Lite...............................................................................................5 |
+| - |
+| Figure 2: 73S1215F Evaluation Board Lite Basic Connections.................................................................7 |
+| Figure 3: Emulator Window Showing RESET and ERASE Buttons...........................................................9 |
+| Figure 4: Emulator Window Showing Erased Flash Memory and File Load Menu.....................................9 |
+| Figure 5: 73S1215F Evaluation Board Lite Jumper, Switch and Test Point Location...............................15 |
+| Figure 6: 73S1215F Evaluation Board Lite Electrical Schematic.............................................................16 |
+| Figure 7: 73S1215F Evaluation Board Lite Top View (Silkscreen) ..........................................................17 |
+| Figure 8: 73S1215F Evaluation Board Lite Bottom View (Silkscreen) .....................................................17 |
+| Figure 9: 73S1215F Evaluation Board Lite Top Signal Layer..................................................................18 |
+| Figure 10: 73S1215F Evaluation Board Lite Middle Layer 1 - Ground Plane..........................................18 |
+| Figure 11: 73S1215F Evaluation Board Lite Middle Layer 2 - Supply Plane...........................................19 |
+| Figure 12: 73S1215F Evaluation Board Lite Bottom Signal Layer...........................................................19 |
+| Figure 13: External Components for RESET..........................................................................................22 |
 | Figure 14: Oscillator Circuit....................................................................................................................22 |
-| Figure 15: USB Connections..................................................................................................................23      |
-| Figure 16: Smart Card Connections.......................................................................................................24          |
-| Tables                                                                                                                                              |
-| Table 1: Flash Programming Interface Signals.........................................................................................8              |
-| Table 2: Evaluation Board Lite Jumper, Switch and Test Point Description.............................................13                             |
-| Table 3: 73S1215F Evaluation Board Lite Bill of Materials......................................................................20                   |
+| Figure 15: USB Connections..................................................................................................................23 |
+| Figure 16: Smart Card Connections.......................................................................................................24 |
+| Tables |
+| Table 1: Flash Programming Interface Signals.........................................................................................8 |
+| Table 2: Evaluation Board Lite Jumper, Switch and Test Point Description.............................................13 |
+| Table 3: 73S1215F Evaluation Board Lite Bill of Materials......................................................................20 |
 
 ## 1 Introduction
 
@@ -155,11 +155,11 @@ The signals listed in Table 1 are necessary for communication between the Flash 
 
 Table 1: Flash Programming Interface Signals
 
-| Signal                                                                                                                                      | Direction                                                                                                                                   | Function                                                                                                                                    |
-|---------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| E_TCLK                                                                                                                                      | Output from 73S1215F                                                                                                                        | Data clock                                                                                                                                  |
-| E_RXTX                                                                                                                                      | Bi-directional                                                                                                                              | Data input/output                                                                                                                           |
-| E_RST 1                                                                                                                                     | Bi-directional                                                                                                                              | Flash Downloader Reset (active low)                                                                                                         |
+| Signal | Direction | Function |
+| - | - | - |
+| E_TCLK | Output from 73S1215F | Data clock |
+| E_RXTX | Bi-directional | Data input/output |
+| E_RST 1 | Bi-directional | Flash Downloader Reset (active low) |
 | 1 The E_RST signal should only be driven by the TFP2 when enabling these interface signals. The TFP2 must release E_RST at all other times. | 1 The E_RST signal should only be driven by the TFP2 when enabling these interface signals. The TFP2 must release E_RST at all other times. | 1 The E_RST signal should only be driven by the TFP2 when enabling these interface signals. The TFP2 must release E_RST at all other times. |
 
 The signals in Table 1, along with 3.3 V and GND, are available on the emulator header J2.  Production modules may be equipped with much simpler programming connectors, e.g. a 5x1 header.
@@ -273,31 +273,31 @@ Table 2 describes the 73S1215F Evaluation Board Lite jumpers, switches and test 
 
 Table 2: Evaluation Board Lite Jumper, Switch and Test Point Description
 
-|   Item # | Schematic and Silkscreen Reference   | Default setting   | Name                          | Use                                                                                                                                                                                                |
-|----------|--------------------------------------|-------------------|-------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|        1 | S1                                   |                   | Reset button                  | Evaluation board main reset: asserts a hardware reset to the on-board 73S1215 IC.                                                                                                                  |
-|        2 | TP8                                  |                   | 3.3V and VPC test point       | Test point for 3.3 V and VPC (5V) supplies.                                                                                                                                                        |
-|        3 | TP2                                  |                   | Smart Card contacts           | Header for measurement of the card signals, close to the card connectors. Contains the card signals VCC1, RST1, CLK1, C81 and C41. Each contact has its own ground pin on the header.              |
-|        4 | TP3                                  |                   | USR(8:0)                      | Standard 9-bit user I/O port of the 73S1215.                                                                                                                                                       |
-|        5 | TP1                                  |                   | Power input test point        | Test point to monitor the input supply or alternate power supply input connection.                                                                                                                 |
-|        6 | PJ1                                  | Connect           | DC jack                       | Plug to connect an external DC block. Power supply features are: Voltage: 7 V min; 12 V max Current: 400 mA                                                                                        |
-|        7 | TP6                                  |                   | CPUCLK                        | This pin outputs the 73S1215F oscillator clock. It can be used as a clock source for any purpose.                                                                                                  |
-|        8 | J2                                   | No Connect        | In-Circuit Emulator connector | This connector is used when connecting to an external In-Circuit Emulator (ADM51). Refer to the Electrical Schematic for pin assignments.                                                          |
-|        9 | D5                                   |                   | Serial link RX activity LED   | This LED reflects the activity on the line RX signal (Data going TO the 73S1215F)                                                                                                                  |
-|       10 | TP4                                  |                   | RX LED jumper                 | Jumper used to connect the RX led to the RX signal.                                                                                                                                                |
-|       11 | D6                                   |                   | Serial link TX activity LED   | This LED reflects the activity on the line TX signal (Data going FROM the 73S1215F)                                                                                                                |
-|       12 | TP5                                  | Connect           | TX LED jumper                 | Jumper is used to connect the TX led to the TX signal.                                                                                                                                             |
-|       13 | P1                                   | No Connect        | DB9 RS232 female socket       | This socket allows connection of a RS232 cable to a computer. Use a crossed wired (RX/TX) cable. The evaluation board has an on-board level shifter (U3) to allow direct connection to a computer. |
-|       14 | JP1                                  | Connect           | USB interrupt jumper          | Jumper allows the VBUS (after level conversion) to connect to USR7 (configured                                                                                                                     |
+| Item # | Schematic and Silkscreen Reference | Default setting | Name | Use |
+| - | - | - | - | - |
+| 1 | S1 |  | Reset button | Evaluation board main reset: asserts a hardware reset to the on-board 73S1215 IC. |
+| 2 | TP8 |  | 3.3V and VPC test point | Test point for 3.3 V and VPC (5V) supplies. |
+| 3 | TP2 |  | Smart Card contacts | Header for measurement of the card signals, close to the card connectors. Contains the card signals VCC1, RST1, CLK1, C81 and C41. Each contact has its own ground pin on the header. |
+| 4 | TP3 |  | USR(8:0) | Standard 9-bit user I/O port of the 73S1215. |
+| 5 | TP1 |  | Power input test point | Test point to monitor the input supply or alternate power supply input connection. |
+| 6 | PJ1 | Connect | DC jack | Plug to connect an external DC block. Power supply features are: Voltage: 7 V min; 12 V max Current: 400 mA |
+| 7 | TP6 |  | CPUCLK | This pin outputs the 73S1215F oscillator clock. It can be used as a clock source for any purpose. |
+| 8 | J2 | No Connect | In-Circuit Emulator connector | This connector is used when connecting to an external In-Circuit Emulator (ADM51). Refer to the Electrical Schematic for pin assignments. |
+| 9 | D5 |  | Serial link RX activity LED | This LED reflects the activity on the line RX signal (Data going TO the 73S1215F) |
+| 10 | TP4 |  | RX LED jumper | Jumper used to connect the RX led to the RX signal. |
+| 11 | D6 |  | Serial link TX activity LED | This LED reflects the activity on the line TX signal (Data going FROM the 73S1215F) |
+| 12 | TP5 | Connect | TX LED jumper | Jumper is used to connect the TX led to the TX signal. |
+| 13 | P1 | No Connect | DB9 RS232 female socket | This socket allows connection of a RS232 cable to a computer. Use a crossed wired (RX/TX) cable. The evaluation board has an on-board level shifter (U3) to allow direct connection to a computer. |
+| 14 | JP1 | Connect | USB interrupt jumper | Jumper allows the VBUS (after level conversion) to connect to USR7 (configured |
 
-|   Item # | Schematic and Silkscreen Reference   | Default setting   | Name                              | Use                                                                                                                                                                       |
-|----------|--------------------------------------|-------------------|-----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|          |                                      |                   |                                   | for interrupt). Remove this jumper if not needed and USR7 can be used for another purpose.                                                                                |
-|       15 | -                                    |                   | Board reference and serial number | Should be mentioned in any communication with Teridian when requesting for support.                                                                                       |
-|       16 | J3                                   | Connect           | USB connector                     | Standard USB socket. Requires a standard USB 1.1 or 2.0 device cable to connect to a computer.                                                                            |
-|       17 | TP7                                  |                   | USB                               | TP7 has 2 pins, respectively connected to the USB D+ and D- wires.                                                                                                        |
-|       18 | D1,D2, D3 D4                         |                   | 1215 LEDs                         | These LEDs are used for general purpose indicators without the need for current limiting resistors. D1 to D4 corresponds to the LED0 to LED3 output pins on the 73S1215F. |
-|       19 | J1                                   |                   | Smart Card connector              | Allows the evaluation board to communicate with a smart card using the standard credit card size format. This slot is connected to the 73S1215F built-in card interface.  |
+| Item # | Schematic and Silkscreen Reference | Default setting | Name | Use |
+| - | - | - | - | - |
+|  |  |  |  | for interrupt). Remove this jumper if not needed and USR7 can be used for another purpose. |
+| 15 | - |  | Board reference and serial number | Should be mentioned in any communication with Teridian when requesting for support. |
+| 16 | J3 | Connect | USB connector | Standard USB socket. Requires a standard USB 1.1 or 2.0 device cable to connect to a computer. |
+| 17 | TP7 |  | USB | TP7 has 2 pins, respectively connected to the USB D+ and D- wires. |
+| 18 | D1,D2, D3 D4 |  | 1215 LEDs | These LEDs are used for general purpose indicators without the need for current limiting resistors. D1 to D4 corresponds to the LED0 to LED3 output pins on the 73S1215F. |
+| 19 | J1 |  | Smart Card connector | Allows the evaluation board to communicate with a smart card using the standard credit card size format. This slot is connected to the 73S1215F built-in card interface. |
 
 Figure 5: 73S1215F Evaluation Board Lite Jumper, Switch and Test Point Location
 
@@ -347,47 +347,47 @@ Table 3 provides the bill of materials for the 73S1215F Evaluation Board Lite sc
 
 Table 3: 73S1215F Evaluation Board Lite Bill of Materials
 
-|   Item |   Qty. | Reference                | Part                 | PCB Footprint   | Digi-key Part Number   | Part Number          | Manufacturer         |
-|--------|--------|--------------------------|----------------------|-----------------|------------------------|----------------------|----------------------|
-|      1 |      1 | C13                      | 10 µF                | 3528-21 (EIA)   | 478-1672-1-ND          | TAJB106K010R         | KEMET                |
-|      2 |      2 | C1,C2                    | 10 µF                | 805             | PCC2225CT-ND           | ECJ-2FB0J106M        | Panasonic            |
-|      3 |      1 | C4                       | 4.7 µF               | 1206            | PCC2177CT-ND           | ECJ-3YB1A475M        | Panasonic            |
-|      4 |      1 | C3                       | 2.2 µF               | 805             | PCC1923CT-ND           | ECJ-2YB0J225K        | Panasonic            |
-|      5 |      1 | C18                      | 1 µF                 | 603             | PCC2174CT-ND           | C1608X5R1A105K       | YAGEO                |
-|      6 |     10 | C5,C6,C7,C9, C19-C23,C29 | 0.1 µF               | 603             | PCC1762CT-ND           | ECJ-1VB1C104K        | Panasonic            |
-|      7 |      1 | C8                       | 0.01 µF              | 603             | 445-1311-1-ND          | C1608X7R1H103K       | YAGEO                |
-|      8 |      4 | C12,C14,C15,C16          | 27 pF                | 603             | PCC270ACVCT-ND         | ECJ-1VC1H270J        | Panasonic            |
-|      9 |      7 | C10,C11,C24-C28          | 22 pF                | 603             | PCC220ACVCT-ND         | ECJ-1VC1H220J        | Panasonic            |
-|     10 |      1 | C17                      | 1000 pF              | 603             | PCC2151CT-ND           | ECJ-1VC1H102J        | Panasonic            |
-|     11 |      6 | D1-D6                    | LED                  | 805             | 160-1414-1-ND          | LTST-C170FKT         | LITE-ON INC          |
-|     12 |      2 | J9,J4                    | Smart Card Connector | ITT/CCM02-2504  | 401-1715-ND            | CCM02-2504LFT        | C&K                  |
-|     13 |      1 | J6                       | USB_CONN_4           | USB_AU_Y1007    | ED90064-ND             | 897-43-004-90-000000 | Mill-Max             |
-|     14 |      1 | J11                      | Emulator IF          | 10 X 2 pin      | A3210-ND               | 5-104068-1           | AMP/Tyco Electronics |
-|     15 |      1 | PJ1                      | +12VDC               | RAPC722         | SC1153-ND              | RAPC722-X            | Switchcraft          |
-|     16 |      1 | P1                       | DB9_RS232            | AMP_745781      | A2100-ND               | 5-745781-4           | AMP/Tyco Electronics |
-|     17 |      5 | R1,R6,R8,R11,R12         | 0                    | 603             | P0.0GCT-ND             | ERJ-3GEY0R00V        | Panasonic            |
-|     18 |      2 | R20,R21                  | 24 Ω                 | 603             | P24GCT-ND              | ERJ-3GEYJ240V        | Panasonic            |
-|     19 |      2 | R3,R22                   | 100 kΩ               | 603             | P100KGCT-ND            | ERJ-3GEYJ104V        | Panasonic            |
-|     20 |      1 | R23                      | 200 kΩ               | 603             | P200KGCT-ND            | ERJ-3GEYJ204V        | Panasonic            |
-|     21 |      2 | R18,R19                  | 680 Ω                | 603             | P680GCT-ND             | ERJ-3GEYJ681V        | Panasonic            |
-|     22 |      1 | R4                       | 10 Ω                 | 603             | P10GCT-ND              | ERJ-3GEYJ100V        | Panasonic            |
+| Item | Qty. | Reference | Part | PCB Footprint | Digi-key Part Number | Part Number | Manufacturer |
+| - | - | - | - | - | - | - | - |
+| 1 | 1 | C13 | 10 µF | 3528-21 (EIA) | 478-1672-1-ND | TAJB106K010R | KEMET |
+| 2 | 2 | C1,C2 | 10 µF | 805 | PCC2225CT-ND | ECJ-2FB0J106M | Panasonic |
+| 3 | 1 | C4 | 4.7 µF | 1206 | PCC2177CT-ND | ECJ-3YB1A475M | Panasonic |
+| 4 | 1 | C3 | 2.2 µF | 805 | PCC1923CT-ND | ECJ-2YB0J225K | Panasonic |
+| 5 | 1 | C18 | 1 µF | 603 | PCC2174CT-ND | C1608X5R1A105K | YAGEO |
+| 6 | 10 | C5,C6,C7,C9, C19-C23,C29 | 0.1 µF | 603 | PCC1762CT-ND | ECJ-1VB1C104K | Panasonic |
+| 7 | 1 | C8 | 0.01 µF | 603 | 445-1311-1-ND | C1608X7R1H103K | YAGEO |
+| 8 | 4 | C12,C14,C15,C16 | 27 pF | 603 | PCC270ACVCT-ND | ECJ-1VC1H270J | Panasonic |
+| 9 | 7 | C10,C11,C24-C28 | 22 pF | 603 | PCC220ACVCT-ND | ECJ-1VC1H220J | Panasonic |
+| 10 | 1 | C17 | 1000 pF | 603 | PCC2151CT-ND | ECJ-1VC1H102J | Panasonic |
+| 11 | 6 | D1-D6 | LED | 805 | 160-1414-1-ND | LTST-C170FKT | LITE-ON INC |
+| 12 | 2 | J9,J4 | Smart Card Connector | ITT/CCM02-2504 | 401-1715-ND | CCM02-2504LFT | C&K |
+| 13 | 1 | J6 | USB_CONN_4 | USB_AU_Y1007 | ED90064-ND | 897-43-004-90-000000 | Mill-Max |
+| 14 | 1 | J11 | Emulator IF | 10 X 2 pin | A3210-ND | 5-104068-1 | AMP/Tyco Electronics |
+| 15 | 1 | PJ1 | +12VDC | RAPC722 | SC1153-ND | RAPC722-X | Switchcraft |
+| 16 | 1 | P1 | DB9_RS232 | AMP_745781 | A2100-ND | 5-745781-4 | AMP/Tyco Electronics |
+| 17 | 5 | R1,R6,R8,R11,R12 | 0 | 603 | P0.0GCT-ND | ERJ-3GEY0R00V | Panasonic |
+| 18 | 2 | R20,R21 | 24 Ω | 603 | P24GCT-ND | ERJ-3GEYJ240V | Panasonic |
+| 19 | 2 | R3,R22 | 100 kΩ | 603 | P100KGCT-ND | ERJ-3GEYJ104V | Panasonic |
+| 20 | 1 | R23 | 200 kΩ | 603 | P200KGCT-ND | ERJ-3GEYJ204V | Panasonic |
+| 21 | 2 | R18,R19 | 680 Ω | 603 | P680GCT-ND | ERJ-3GEYJ681V | Panasonic |
+| 22 | 1 | R4 | 10 Ω | 603 | P10GCT-ND | ERJ-3GEYJ100V | Panasonic |
 
-|   Item |   Qty. | Reference                | Part         | PCB Footprint   | Digi-key Part Number   | Part Number          | Manufacturer           |
-|--------|--------|--------------------------|--------------|-----------------|------------------------|----------------------|------------------------|
-|     23 |      1 | R5                       | 10 kΩ        | 603             | P10KGCT-ND             | ERJ-3GEYJ103V        | Panasonic              |
-|     24 |      8 | R7,R9,R10,R13-R17        | 62 Ω         | 603             | P62GCT-ND              | ERJ-3GEYJ620V        | Panasonic              |
-|     25 |      1 | R2                       | 1 MΩ         | 603             | P1.0MGCT-ND            | ERJ-3GEYJ106V        | Panasonic              |
-|     26 |      1 | S1                       | SW           | Panasonic EVQ   | P8051SCT               | EVQ-PJX05M           | Panasonic              |
-|     27 |      1 | TP6                      | TP           | 1 Pin           | S1011E-36-ND           | PBC36SAAN            | Sullins Electronics    |
-|     28 |      6 | TP1,JP1,TP4,TP5, TP7,TP8 | TP2          | 1 x 2 pin       | S1011E-36-ND           | PBC36SAAN            | Sullins Electronics    |
-|     29 |      1 | TP2                      | HEADER 2 x 6 | 6 x 2 pin       | S2011E-36-ND           | PBC36DAAN            | Sullins Electronics    |
-|     30 |      1 | TP3                      | HEADER 9     | 1 x 9 pin       | S1011E-36-ND           | PBC36SAAN            | Sullins Electronics    |
-|     31 |      1 | U1                       | LM1117DT-5.0 | TO-252-3        | LM1117DT-5.0-ND        | LM1117DT-5.0         | National Semiconductor |
-|     32 |      1 | U2                       | LP2985       |                 | LP2985IM5-3.3CT-ND     | LP2985IM5-3.3        | National Semiconductor |
-|     33 |      1 | U3                       | MAX3237CAI   |                 | MAX3237CAI+-ND         | MAX3237CAI+          | Maxim                  |
-|     34 |      1 | U4                       | 1215         | 68 QFN          |                        | 73S1215F             | Teridian Semiconductor |
-|     35 |      1 | Y1                       | 32.768 kHz   |                 | XC1195CT-ND            | ECS-.327-12.5-17X-TR | ECS                    |
-|     36 |      1 | Y2                       | 12.000 MHz   |                 | X1116-ND               | ECS-120-20-4XDN      | ECS                    |
+| Item | Qty. | Reference | Part | PCB Footprint | Digi-key Part Number | Part Number | Manufacturer |
+| - | - | - | - | - | - | - | - |
+| 23 | 1 | R5 | 10 kΩ | 603 | P10KGCT-ND | ERJ-3GEYJ103V | Panasonic |
+| 24 | 8 | R7,R9,R10,R13-R17 | 62 Ω | 603 | P62GCT-ND | ERJ-3GEYJ620V | Panasonic |
+| 25 | 1 | R2 | 1 MΩ | 603 | P1.0MGCT-ND | ERJ-3GEYJ106V | Panasonic |
+| 26 | 1 | S1 | SW | Panasonic EVQ | P8051SCT | EVQ-PJX05M | Panasonic |
+| 27 | 1 | TP6 | TP | 1 Pin | S1011E-36-ND | PBC36SAAN | Sullins Electronics |
+| 28 | 6 | TP1,JP1,TP4,TP5, TP7,TP8 | TP2 | 1 x 2 pin | S1011E-36-ND | PBC36SAAN | Sullins Electronics |
+| 29 | 1 | TP2 | HEADER 2 x 6 | 6 x 2 pin | S2011E-36-ND | PBC36DAAN | Sullins Electronics |
+| 30 | 1 | TP3 | HEADER 9 | 1 x 9 pin | S1011E-36-ND | PBC36SAAN | Sullins Electronics |
+| 31 | 1 | U1 | LM1117DT-5.0 | TO-252-3 | LM1117DT-5.0-ND | LM1117DT-5.0 | National Semiconductor |
+| 32 | 1 | U2 | LP2985 |  | LP2985IM5-3.3CT-ND | LP2985IM5-3.3 | National Semiconductor |
+| 33 | 1 | U3 | MAX3237CAI |  | MAX3237CAI+-ND | MAX3237CAI+ | Maxim |
+| 34 | 1 | U4 | 1215 | 68 QFN |  | 73S1215F | Teridian Semiconductor |
+| 35 | 1 | Y1 | 32.768 kHz |  | XC1195CT-ND | ECS-.327-12.5-17X-TR | ECS |
+| 36 | 1 | Y2 | 12.000 MHz |  | X1116-ND | ECS-120-20-4XDN | ECS |
 
 ## 4.5 Schematic Information
 
@@ -456,8 +456,8 @@ Figure 16: Smart Card Connections
 
 ## 5 Ordering Information
 
-| Part Description                          | Order Number     |
-|-------------------------------------------|------------------|
+| Part Description | Order Number |
+| - | - |
 | 73S1215F 68-Pin QFN Evaluation Board Lite | 73S1215F-EB-Lite |
 
 ## 6 Related Documentation
@@ -486,7 +486,7 @@ For a complete list of worldwide sales offices, go to http://www.teridian.com.
 
 ## Revision History
 
-|   Revision | Date            | Description                                                                          |
-|------------|-----------------|--------------------------------------------------------------------------------------|
-|        1.0 | April 6, 2009   | First Publication.                                                                   |
-|        1.1 | August 17, 2009 | Added information from the Quick Start Guide. Miscellaneous editorial modifications. |
+| Revision | Date | Description |
+| - | - | - |
+| 1.0 | April 6, 2009 | First Publication. |
+| 1.1 | August 17, 2009 | Added information from the Quick Start Guide. Miscellaneous editorial modifications. |

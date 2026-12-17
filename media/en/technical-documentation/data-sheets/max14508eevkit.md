@@ -9,15 +9,15 @@ The MAX14508E evaluation kit (EV kit) provides a proven design to evaluate the M
 
 The MAX14508E EV kit PCB comes with a MAX14508EEVB+ installed.  Contact the factory for free samples of the pin-compatible MAX14509EEVB+, MAX14510EEVB+, MAX14511EEVB+, or MAX14509AEEVB+ devices.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C1, C4, C5    |     3 | 10µF ±10%, 16V X7R ceramic capacitors (1206) Murata GRM31CR71C106K         |
-| C2, C3        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K        |
-| C6            |     1 | 0.01µF±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K         |
-| C7, C8        |     2 | 220µF±10%, 6.3V low-ESR tantalum capacitors (D size) KEMET B45197A1227K409 |
-| C9            |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K           |
-| D1            |     1 | Red LED (0603)                                                             |
-| FB1           |     1 | 220 Ω at 100MHz, 200mA ferrite bead (0603) Murata BLM18AG221SN1D           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C5 | 3 | 10µF ±10%, 16V X7R ceramic capacitors (1206) Murata GRM31CR71C106K |
+| C2, C3 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C6 | 1 | 0.01µF±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
+| C7, C8 | 2 | 220µF±10%, 6.3V low-ESR tantalum capacitors (D size) KEMET B45197A1227K409 |
+| C9 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C105K |
+| D1 | 1 | Red LED (0603) |
+| FB1 | 1 | 220 Ω at 100MHz, 200mA ferrite bead (0603) Murata BLM18AG221SN1D |
 
 Features
 
@@ -29,33 +29,33 @@ Features
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14508EEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| J1            |     1 | Mini USB type-AB right angle receptacle                  |
-| J2            |     1 | USB type-B right-angle receptacle                        |
-| J3            |     1 | Stereo headphone jack (3.5mm)                            |
-| JU1-JU4       |     4 | 3-pin headers                                            |
-| R1            |     1 | 270 Ω ±5% resistor (0603)                                |
-| R2            |     0 | Not installed, resistor (0603)                           |
-| U1            |     1 | DPDT USB 2.0 switch (10 UTQFN) Maxim MAX14508EEVB+       |
-| U2            |     1 | 3V LDO regulator (5 SC70) Maxim MAX8510EXK30+            |
-| -             |     4 | Shunts                                                   |
-| -             |     1 | USB Hi-Speed A-to-B cable, 6ft                           |
-| -             |     1 | USB type-A female-to-mini USB type- B 5-pin male adapter |
-| -             |     1 | Stereo 3.5mm male-to-male adapter                        |
-| -             |     1 | PCB: MAX14508E Evaluation Kit+                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Mini USB type-AB right angle receptacle |
+| J2 | 1 | USB type-B right-angle receptacle |
+| J3 | 1 | Stereo headphone jack (3.5mm) |
+| JU1-JU4 | 4 | 3-pin headers |
+| R1 | 1 | 270 Ω ±5% resistor (0603) |
+| R2 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | DPDT USB 2.0 switch (10 UTQFN) Maxim MAX14508EEVB+ |
+| U2 | 1 | 3V LDO regulator (5 SC70) Maxim MAX8510EXK30+ |
+| - | 4 | Shunts |
+| - | 1 | USB Hi-Speed A-to-B cable, 6ft |
+| - | 1 | USB type-A female-to-mini USB type- B 5-pin male adapter |
+| - | 1 | Stereo 3.5mm male-to-male adapter |
+| - | 1 | PCB: MAX14508E Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX14508E, MAX14509E, MAX14510E, MAX14511E, or MAX14509AE when contacting these component suppliers.
@@ -92,12 +92,12 @@ The MAX14508E EV kit is fully assembled and tested. Follow the steps below to ve
 
 ## Table 1. Default Shunt Positions
 
-| JUMPER   | SHUNT POSITION   |
-|----------|------------------|
-| JU1      | 1-2              |
-| JU2      | 1-2              |
-| JU3      | 2-3              |
-| JU4      | 1-2              |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1 | 1-2 |
+| JU2 | 1-2 |
+| JU3 | 2-3 |
+| JU4 | 1-2 |
 
 ## Detailed Description of Hardware
 
@@ -111,17 +111,17 @@ The EV kit is powered from the type-B USB port (J2) by default.  Jumper JU1 sele
 
 ## Table 2. Jumper JU1 Description
 
-| SHUNT POSITION   | VCC SUPPLY      | DESCRIPTION                                                                                    |
-|------------------|-----------------|------------------------------------------------------------------------------------------------|
-| 1-2*             | On-board supply | Device powered by on-board linear regulator (3V)                                               |
-| 2-3              | External supply | Device powered by user- supplied 2.7V to 5V power supply connected to the EXT_VCC and GND pads |
+| SHUNT POSITION | VCC SUPPLY | DESCRIPTION |
+| - | - | - |
+| 1-2* | On-board supply | Device powered by on-board linear regulator (3V) |
+| 2-3 | External supply | Device powered by user- supplied 2.7V to 5V power supply connected to the EXT_VCC and GND pads |
 
 ## Table 3. Jumper JU2 Description
 
-| SHUNT POSITION   | MINI TYPE-AB USB PORT BUS POWER   | DESCRIPTION                                                                                         |
-|------------------|-----------------------------------|-----------------------------------------------------------------------------------------------------|
-| 1-2*             | On-board Supply                   | Mini type-AB USB port powered by type-B USB port                                                    |
-| 2-3              | External Supply                   | Mini type-AB USB port powered by user-supplied 5V power supply connected to the EXT_5V and GND pads |
+| SHUNT POSITION | MINI TYPE-AB USB PORT BUS POWER | DESCRIPTION |
+| - | - | - |
+| 1-2* | On-board Supply | Mini type-AB USB port powered by type-B USB port |
+| 2-3 | External Supply | Mini type-AB USB port powered by user-supplied 5V power supply connected to the EXT_5V and GND pads |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -135,18 +135,18 @@ The multiplexed signals from the mini type-AB USB port are routed to the type-B 
 
 ## Table 4. Jumper JU3 Description
 
-| SHUNT POSITION   | CB/AOR PIN       | DESCRIPTION                                                                                                                                     |
-|------------------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2              | Connected to VCC | For MAX14508E/MAX14509E/MAX14509AE: Drive CB high to connect COM_ to ANO_. For MAX14510E/MAX14511E: Drive AOR high to connect COM_ to ANO_.     |
-| 2-3*             | Connected to GND | For MAX14508E/MAX14509E/MAX14509AE: Drive CB low to connect COM_ to UNC_. For MAX14510E/MAX14511E: Drive AOR low to have VB control the switch. |
+| SHUNT POSITION | CB/AOR PIN | DESCRIPTION |
+| - | - | - |
+| 1-2 | Connected to VCC | For MAX14508E/MAX14509E/MAX14509AE: Drive CB high to connect COM_ to ANO_. For MAX14510E/MAX14511E: Drive AOR high to connect COM_ to ANO_. |
+| 2-3* | Connected to GND | For MAX14508E/MAX14509E/MAX14509AE: Drive CB low to connect COM_ to UNC_. For MAX14510E/MAX14511E: Drive AOR low to have VB control the switch. |
 
 ## Table 5. Jumper JU4 Description
 
-| SHUNT POSITION   | EN/VB PIN            | DESCRIPTION                                                                                                    |
-|------------------|----------------------|----------------------------------------------------------------------------------------------------------------|
-| 1-2*             | EN connected to VCC  | For MAX14508E/MAX14509E/MAX14509AE: Drive EN high for normal operation.                                        |
-| 2-3              | EN connected to GND  | For MAX14508E/MAX14509E/MAX14509AE: Drive EN low to put switches in high impedance.                            |
-| Open             | VB connected to VBUS | For MAX14510E/MAX14511E: Remove the shunt on JU4 and install a 0 Ω resistor on R2 to connect VB to VBUS of J2. |
+| SHUNT POSITION | EN/VB PIN | DESCRIPTION |
+| - | - | - |
+| 1-2* | EN connected to VCC | For MAX14508E/MAX14509E/MAX14509AE: Drive EN high for normal operation. |
+| 2-3 | EN connected to GND | For MAX14508E/MAX14509E/MAX14509AE: Drive EN low to put switches in high impedance. |
+| Open | VB connected to VBUS | For MAX14510E/MAX14511E: Remove the shunt on JU4 and install a 0 Ω resistor on R2 to connect VB to VBUS of J2. |
 
 <!-- image -->
 

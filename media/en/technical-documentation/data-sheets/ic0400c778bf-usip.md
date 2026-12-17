@@ -51,10 +51,10 @@ Encryption Engine for External Memories Hardware AES-128 Engine Unique Serial Nu
 
 ## Ordering Information
 
-| PART          | TEMP RANGE     | PIN-PACKAGE   | JTAG   |
-|---------------|----------------|---------------|--------|
-| IC0400C778BF+ | -40°C to +85°C | 256 LFBGA     | No     |
-| IC0400K778BF+ | -40°C to +85°C | 256 LFBGA     | Yes    |
+| PART | TEMP RANGE | PIN-PACKAGE | JTAG |
+| - | - | - | - |
+| IC0400C778BF+ | -40°C to +85°C | 256 LFBGA | No |
+| IC0400K778BF+ | -40°C to +85°C | 256 LFBGA | Yes |
 
 EFTPOS PIN Pads ATM Keyboards Healthcare Reader
 

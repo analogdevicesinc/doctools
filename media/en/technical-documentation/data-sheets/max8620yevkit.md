@@ -7,29 +7,29 @@ The MAX8620Y evaluation kit (EV kit) is a fully assembled and tested printed-cir
 
 The MAX8620Y EV kit is configured to operate over a 2.7V to 5.5V input range. The MAX8620Y EV kit stepdown converter's output voltage is configured for 1.8V at  500mA, and the two LDOs can be configured through jumpers to nine different output voltages in the 1.8V to 3.3V range. This makes the MAX8620Y suitable for  DSP or microprocessor (µP) power-management applications in handsets, PDAs, smartphones, and other portable applications.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M   |
-| C2, C3        |     2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K |
-| C4            |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K  |
-| C5            |     1 | 150pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H151J    |
-| C6            |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C2, C3 | 2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K |
+| C4 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K |
+| C5 | 1 | 150pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H151J |
+| C6 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                  |
-|---------------|-------|------------------------------|
-| JU1, JU2, JU3 |     3 | 3-pin headers                |
-| JU4           |     1 | 2-pin header                 |
-| L1            |     1 | 2.2µH, 790mA inductor (1210) |
-| R1            |     1 | 150k Ω ±1% resistor (0603)   |
-| R2            |     1 | 75k Ω ±1% resistor (0603)    |
-| R3            |     1 | 100k Ω ±5% resistor (0603)   |
-| R4, R5, R6    |     3 | 1M Ω ±5% resistors (0603)    |
-| SW1           |     1 | Momentary pushbutton switch  |
-| U1            |     1 | MAX8620YETD                  |
-| -             |     4 | Shunts (JU1-JU4)             |
-| -             |     1 | PCB: MAX8620Y Evaluation Kit |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4 | 1 | 2-pin header |
+| L1 | 1 | 2.2µH, 790mA inductor (1210) |
+| R1 | 1 | 150k Ω ±1% resistor (0603) |
+| R2 | 1 | 75k Ω ±1% resistor (0603) |
+| R3 | 1 | 100k Ω ±5% resistor (0603) |
+| R4, R5, R6 | 3 | 1M Ω ±5% resistors (0603) |
+| SW1 | 1 | Momentary pushbutton switch |
+| U1 | 1 | MAX8620YETD |
+| - | 4 | Shunts (JU1-JU4) |
+| - | 1 | PCB: MAX8620Y Evaluation Kit |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -50,8 +50,8 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE   |
-|---------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8620YEVKIT | 0°C to +70°C* | 14 TDFN-EP** |
 
 ## MAX8620Y Evaluation Kit
@@ -72,20 +72,20 @@ The MAX8620Y EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Table 1. Jumper JU1 Function
 
-| SHUNT POSITION   | PWR_ON PIN CONNECTION        | EV KIT FUNCTION                                                      |
-|------------------|------------------------------|----------------------------------------------------------------------|
-| 1-2              | Connected to IN              | MAX8620Y is enabled by the input IN.                                 |
-| 2-3              | Connected to OUT1            | MAX8620Y is enabled by the HF_PWR and maintained by the output OUT1. |
-| Not installed    | Pulled to GND by resistor R6 | MAX8620Y is in shutdown mode.*                                       |
+| SHUNT POSITION | PWR_ON PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to IN | MAX8620Y is enabled by the input IN. |
+| 2-3 | Connected to OUT1 | MAX8620Y is enabled by the HF_PWR and maintained by the output OUT1. |
+| Not installed | Pulled to GND by resistor R6 | MAX8620Y is in shutdown mode.* |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| TDK Corp.             | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8620Y when contacting these component suppliers.
 
@@ -109,10 +109,10 @@ The MAX8620Y can be enabled by asserting a logichigh signal on the PWR\_ON pin u
 
 Table 2. Jumper JU4 Function
 
-| SHUNT POSITION   | EN2 PIN CONNECTION           | EV KIT FUNCTION   |
-|------------------|------------------------------|-------------------|
-| Installed        | Connected to OUT1            | OUT2 is disabled  |
-| Not installed    | Pulled to GND by resistor R4 | OUT2 is enabled   |
+| SHUNT POSITION | EN2 PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to OUT1 | OUT2 is disabled |
+| Not installed | Pulled to GND by resistor R4 | OUT2 is enabled |
 
 ## HF\_PWR
 
@@ -132,18 +132,18 @@ where resistor R2 is typically 100k Ω and VOUT3 is the desired output voltage 
 
 Table 3. LDOs Output Voltage Configuration
 
-| JUMPER JU2 SHUNT POSITION   | JUMPER JU3 SHUNT POSITION   | EV KIT FUNCTION   | EV KIT FUNCTION   |
-|-----------------------------|-----------------------------|-------------------|-------------------|
-|                             |                             | OUT1 (V)          | OUT2 (V)          |
-| 1-2                         | 1-2                         | 3.00*             | 2.50*             |
-| 1-2                         | Not installed               | 2.85              | 2.85              |
-| 1-2                         | 2-3                         | 3.00              | 3.00              |
-| Not installed               | 1-2                         | 3.30              | 2.50              |
-| Not installed               | Not installed               | 2.80              | 2.60              |
-| Not installed               | 2-3                         | 3.30              | 1.80              |
-| 2-3                         | 1-2                         | 2.85              | 2.60              |
-| 2-3                         | Not installed               | 2.60              | 2.60              |
-| 2-3                         | 2-3                         | 1.80              | 2.60              |
+| JUMPER JU2 SHUNT POSITION | JUMPER JU3 SHUNT POSITION | EV KIT FUNCTION | EV KIT FUNCTION |
+| - | - | - | - |
+|  |  | OUT1 (V) | OUT2 (V) |
+| 1-2 | 1-2 | 3.00* | 2.50* |
+| 1-2 | Not installed | 2.85 | 2.85 |
+| 1-2 | 2-3 | 3.00 | 3.00 |
+| Not installed | 1-2 | 3.30 | 2.50 |
+| Not installed | Not installed | 2.80 | 2.60 |
+| Not installed | 2-3 | 3.30 | 1.80 |
+| 2-3 | 1-2 | 2.85 | 2.60 |
+| 2-3 | Not installed | 2.60 | 2.60 |
+| 2-3 | 2-3 | 1.80 | 2.60 |
 
 <!-- image -->
 
@@ -169,11 +169,11 @@ The MAX8620Y EV kit is configured for up to 300mA load current at OUT1 and OUT2.
 
 Table 4. Capacitors C2 and C3 Selection
 
-| OUT1, OUT2 CURRENT (mA)   |   SELECT C2, C3 (µF) |
-|---------------------------|----------------------|
-| 50 or less                |                  1.0 |
-| 150 or less               |                  2.2 |
-| 300 or less               |                  4.7 |
+| OUT1, OUT2 CURRENT (mA) | SELECT C2, C3 (µF) |
+| - | - |
+| 50 or less | 1.0 |
+| 150 or less | 2.2 |
+| 300 or less | 4.7 |
 
 Figure 1. MAX8620Y EV Kit Schematic
 

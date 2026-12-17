@@ -77,11 +77,11 @@ For example, to program a 1ms soft-start time, a 5600pF capacitor should be conn
 
 ## Table 1. Converter EN/UVLO Jumper (JU1) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | OUTPUT                                                  |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2              | Connected to VIN                                           | Enabled                                                 |
-| Not installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VIN | Enabled |
+| Not installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
@@ -103,11 +103,11 @@ The  EV  kit  provides  a  jumper  (JU2)  that  allows  the MAX17576 to operate 
 
 ## Table 2. MODE Selection Jumper (JU2) Settings
 
-| SHUNT POSITION   | MODE/SYNC PIN     | MODE                  |
-|------------------|-------------------|-----------------------|
-| Not installed    | Unconnected       | PFM mode of operation |
-| 2-3*             | Connected to SGND | PWM mode of operation |
-| 1-2              | Connected to V CC | DCM mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MODE |
+| - | - | - |
+| Not installed | Unconnected | PFM mode of operation |
+| 2-3* | Connected to SGND | PWM mode of operation |
+| 1-2 | Connected to V CC | DCM mode of operation |
 
 * Default position.
 
@@ -283,14 +283,14 @@ CONDITIONS: PWM MODE, 0.825Ω RESISTIVE LOAD
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE             |
-|------------------|---------------------|
-| Coilcraft, Inc.  | www.coilcraft.com   |
-| Murata Americas  | www.murata.com      |
-| Panasonic Corp.  | www.panasonic.com   |
-| SullinsCorp      | www.sullinscorp.com |
-| Taiyo yuden Corp | www.ty-top.com      |
-| Vishay           | www.vishay.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| SullinsCorp | www.sullinscorp.com |
+| Taiyo yuden Corp | www.ty-top.com |
+| Vishay | www.vishay.com |
 
 Note:
 
@@ -298,8 +298,8 @@ Indicate that you are using the MAX17576 when contacting these component supplie
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17576EVKITA# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -312,42 +312,42 @@ Evaluates: MAX17576
 
 ## MAX17576EVKITA# EV Kit Bill of Materials
 
-|   S.No | Designator       | Description                                                           |   Quantity | Manufacturer Part Number      |
-|--------|------------------|-----------------------------------------------------------------------|------------|-------------------------------|
-|      1 | C3               | 0.1µF±10%; 25V; X7R; Ceramic Capacitor (0402)                         |          1 | MURATA GMD155R71C104KA11      |
-|      2 | C4               | 2.2µF± 10%; 10V; X7R; Ceramic Capacitor (0603)                        |          1 | MURATA GRM188R71A225KE15      |
-|      3 | C5               | 5600pF± 10%; 25V; X7R; Ceramic Capacitor (0603)                       |          1 | MURATA GRM155R71E562KA01      |
-|      4 | CIN1, CIN10, CO7 | 150pF± 10%; 100V; COG; Ceramic Capacitor (0402)                       |          3 | TDK C1005C0G2A151J050BA       |
-|      5 | CIN2, CIN3, CIN5 | 4.7µF± 10%; 100V; X7R; Ceramic Capacitor (1206)                       |          3 | MURATA GRM31CZ72A475KE11      |
-|      6 | CIN6             | 68µF± 20%; 100V; Aluminum-Electrolytic Capacitor                      |          1 | PANASONIC EEV-FK2A680Q        |
-|      7 | CIN11            | 0.1µF±10%; 100V; X7R; Ceramic Capacitor (0603)                        |          1 | TAIYO YUDEN HMK107B7104KA     |
-|      8 | CO1, CO2         | 47µF± 20%; 10V; X7R; Ceramic Capacitor (1210)                         |          2 | MURATA GRM32ER71A476ME15      |
-|      9 | CO6              | 0.1µF±10%; 50V; X7R; Ceramic Capacitor (0402)                         |          1 | TDK C1005X7R1H104K050BE       |
-|     10 | JU1, JU2         | 3-pin header (36-pin header 0.1' centers)                             |          2 | SULLINS PEC03SAAN             |
-|     11 | L3               | Inductor, 5.6μH, 9.9A (6mm x 6mm)                                     |          1 | COILCRAFT XAL6060-562ME       |
-|     12 | R1               | 3.32MΩ, ±1%, 1/10W, Resistor (0603)                                   |          1 |                               |
-|     13 | R2               | 1.3MΩ, ±1%, 1/10W, Resistor (0603)                                    |          1 |                               |
-|     14 | R3               | 59kΩ, ±1%, 1/16W, Resistor (0402)                                     |          1 |                               |
-|     15 | R4               | 100kΩ, ±1%, 1/16W, Resistor (0402)                                    |          1 |                               |
-|     16 | R5               | 10kΩ, ±1%, 1/16W, Resistor (0402)                                     |          1 |                               |
-|     17 | R6               | 37.4kΩ, ±1%, 1/16W, Resistor (0402)                                   |          1 |                               |
-|     18 | R8               | 0Ω, ±5%, 1/16W, Resistor (0402)                                       |          1 |                               |
-|     19 | SU1, SU2         | Shunt                                                                 |          2 | Sullins STC02SYAN             |
-|     20 | U1               | High-Efficiency, Synchronous Step-down DC-DC Converter (TQFN 4mmx5mm) |          1 | MAXIM INTEGRATED MAX17576ATG+ |
-|     21 | CIN7, CIN9       | OPEN: Capacitor (1206)                                                |          0 | N/A                           |
-|     22 | CIN8             | OPEN: Capacitor (1210)                                                |          0 | N/A                           |
-|     23 | CO9              | OPEN: Capacitor (0603)                                                |          0 | N/A                           |
-|     24 | L1               | OPEN: Inductor (5mm x 5mm)                                            |          0 | N/A                           |
-|     25 | R7               | OPEN: Resistor (0402)                                                 |          0 | N/A                           |
-|     26 | C1, C6           | OPEN: Capacitor (0402)                                                |          0 | N/A                           |
-|     27 | CIN4, CO8        | OPEN: Capacitor (0603)                                                |          0 | N/A                           |
-|     28 | CO3-CO5          | OPEN: Capacitor (0805)                                                |          0 | N/A                           |
+| S.No | Designator | Description | Quantity | Manufacturer Part Number |
+| - | - | - | - | - |
+| 1 | C3 | 0.1µF±10%; 25V; X7R; Ceramic Capacitor (0402) | 1 | MURATA GMD155R71C104KA11 |
+| 2 | C4 | 2.2µF± 10%; 10V; X7R; Ceramic Capacitor (0603) | 1 | MURATA GRM188R71A225KE15 |
+| 3 | C5 | 5600pF± 10%; 25V; X7R; Ceramic Capacitor (0603) | 1 | MURATA GRM155R71E562KA01 |
+| 4 | CIN1, CIN10, CO7 | 150pF± 10%; 100V; COG; Ceramic Capacitor (0402) | 3 | TDK C1005C0G2A151J050BA |
+| 5 | CIN2, CIN3, CIN5 | 4.7µF± 10%; 100V; X7R; Ceramic Capacitor (1206) | 3 | MURATA GRM31CZ72A475KE11 |
+| 6 | CIN6 | 68µF± 20%; 100V; Aluminum-Electrolytic Capacitor | 1 | PANASONIC EEV-FK2A680Q |
+| 7 | CIN11 | 0.1µF±10%; 100V; X7R; Ceramic Capacitor (0603) | 1 | TAIYO YUDEN HMK107B7104KA |
+| 8 | CO1, CO2 | 47µF± 20%; 10V; X7R; Ceramic Capacitor (1210) | 2 | MURATA GRM32ER71A476ME15 |
+| 9 | CO6 | 0.1µF±10%; 50V; X7R; Ceramic Capacitor (0402) | 1 | TDK C1005X7R1H104K050BE |
+| 10 | JU1, JU2 | 3-pin header (36-pin header 0.1' centers) | 2 | SULLINS PEC03SAAN |
+| 11 | L3 | Inductor, 5.6μH, 9.9A (6mm x 6mm) | 1 | COILCRAFT XAL6060-562ME |
+| 12 | R1 | 3.32MΩ, ±1%, 1/10W, Resistor (0603) | 1 |  |
+| 13 | R2 | 1.3MΩ, ±1%, 1/10W, Resistor (0603) | 1 |  |
+| 14 | R3 | 59kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 15 | R4 | 100kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 16 | R5 | 10kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 17 | R6 | 37.4kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 18 | R8 | 0Ω, ±5%, 1/16W, Resistor (0402) | 1 |  |
+| 19 | SU1, SU2 | Shunt | 2 | Sullins STC02SYAN |
+| 20 | U1 | High-Efficiency, Synchronous Step-down DC-DC Converter (TQFN 4mmx5mm) | 1 | MAXIM INTEGRATED MAX17576ATG+ |
+| 21 | CIN7, CIN9 | OPEN: Capacitor (1206) | 0 | N/A |
+| 22 | CIN8 | OPEN: Capacitor (1210) | 0 | N/A |
+| 23 | CO9 | OPEN: Capacitor (0603) | 0 | N/A |
+| 24 | L1 | OPEN: Inductor (5mm x 5mm) | 0 | N/A |
+| 25 | R7 | OPEN: Resistor (0402) | 0 | N/A |
+| 26 | C1, C6 | OPEN: Capacitor (0402) | 0 | N/A |
+| 27 | CIN4, CO8 | OPEN: Capacitor (0603) | 0 | N/A |
+| 28 | CO3-CO5 | OPEN: Capacitor (0805) | 0 | N/A |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| Jumper                 | Shunt Position         |
-| JU1                    | Open                   |
-| JU2                    | 2-3                    |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| Jumper | Shunt Position |
+| JU1 | Open |
+| JU2 | 2-3 |
 
 Evaluates: MAX17576
 
@@ -395,9 +395,9 @@ MAX17576EVKITA# EV Kit-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/19           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

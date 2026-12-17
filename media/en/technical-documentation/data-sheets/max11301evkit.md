@@ -157,54 +157,54 @@ Figure 7. MAX11301 EV Kit Hardware Overview
 
 ## Table 1. Jumper Configuration (Power Supply)
 
-| JUMPER        | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                               |
-|---------------|----------|------------------|-----------------------------------------------------------|
-| JU_AVSSIO_GND | AVSSIO   | No Shunt*        | AVSSIO must be supplied by user negative power supply     |
-| JU_AVSSIO_GND | AVSSIO   | 1-2              | AVSSIO = GND                                              |
-| JU_DVDD       | DVDD     | 1-2*             | DVDD is supplied from MAX1659 +5V LDO powered from AVDDIO |
-| JU_DVDD       | DVDD     | 2-3              | DVDD is supplied from USB                                 |
-| JU_DVDD       | DVDD     | No Shunt         | DVDD must be supplied by user power supply                |
-| JU_AVDD       | AVDD     | 1-2*             | AVDD is supplied from DVDD directly                       |
-| JU_AVDD       | AVDD     | 2-3              | AVDD is supplied from DVDD, filtered by RAVDD and CAVDD   |
-| JU_AVDD       | AVDD     | No Shunt         | AVDD must be supplied by user power supply                |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU_AVSSIO_GND | AVSSIO | No Shunt* | AVSSIO must be supplied by user negative power supply |
+| JU_AVSSIO_GND | AVSSIO | 1-2 | AVSSIO = GND |
+| JU_DVDD | DVDD | 1-2* | DVDD is supplied from MAX1659 +5V LDO powered from AVDDIO |
+| JU_DVDD | DVDD | 2-3 | DVDD is supplied from USB |
+| JU_DVDD | DVDD | No Shunt | DVDD must be supplied by user power supply |
+| JU_AVDD | AVDD | 1-2* | AVDD is supplied from DVDD directly |
+| JU_AVDD | AVDD | 2-3 | AVDD is supplied from DVDD, filtered by RAVDD and CAVDD |
+| JU_AVDD | AVDD | No Shunt | AVDD must be supplied by user power supply |
 
 │
 
 Table 1. Jumper Configuration (Power Supply) (continued)
 
-| JUMPER       | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                                                      |
-|--------------|----------|------------------|----------------------------------------------------------------------------------|
-| JU_U1_AVDDIO | AVDDIO   | 1-2**            | Measure the supply current by putting a current meter in series with the jumper. |
-| JU_U1_AVSSIO | AVSSIO   | 1-2**            | Measure the supply current by putting a current meter in series with the jumper. |
-| JU_U1_AVDD   | AVDD     | 1-2**            | Measure the supply current by putting a current meter in series with the jumper. |
-| JU_U1_DVDD   | DVDD     | 1-2**            | Measure the supply current by putting a current meter in series with the jumper. |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU_U1_AVDDIO | AVDDIO | 1-2** | Measure the supply current by putting a current meter in series with the jumper. |
+| JU_U1_AVSSIO | AVSSIO | 1-2** | Measure the supply current by putting a current meter in series with the jumper. |
+| JU_U1_AVDD | AVDD | 1-2** | Measure the supply current by putting a current meter in series with the jumper. |
+| JU_U1_DVDD | DVDD | 1-2** | Measure the supply current by putting a current meter in series with the jumper. |
 
 Table 2. Jumper Configuration (Digital Interface)
 
-| JUMPER      | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                       |
-|-------------|----------|------------------|---------------------------------------------------|
-| JU_SDA_DIN  |          | 1-2              | SDA_DIN = MAXQ_MOSI (SPI interface mode)          |
-| JU_SDA_DIN  | SDA_DIN  | 2-3**            | SDA_DIN = MAXQ_SDA(I 2 C interface mode)          |
-| JU_SDA_DIN  |          | No Shunt         | SDA_DIN = User-supplied connection                |
-| JU_SDA      | SDA      | 1-2**            | SDApullup to DVDD by R103 (I 2 C interface mode)  |
-| JU_SDA      | SDA      | No Shunt         | R103 is not connected (SPI interface mode)        |
-| JU_SCL_SCLK |          | 1-2              | SCL_SCLK = MAXQ_SCLK (SPI interface mode)         |
-| JU_SCL_SCLK | SCL_SCLK | 2-3**            | SCL_SCLK = MAXQ_SCL (I 2 C interface mode)        |
-| JU_SCL_SCLK |          | No Shunt         | SCL_SCLK = User-supplied connection               |
-| JU_SCL      | SCL      | 1-2**            | SCL pullup to DVDD by R104 (I 2 C interface mode) |
-| JU_SCL      | SCL      | No Shunt         | R104 is not connected (SPI interface mode)        |
-| JU_AD0_CSB  |          | 1-2              | AD0/CSB = MAXQ_CS (SPI interface mode)            |
-| JU_AD0_CSB  |          | 3-4**            | AD0/CSB = DVDD (I 2 C interface mode)             |
-| JU_AD0_CSB  | AD0/CSB  | 5-6              | AD0/CSB = SCL_SCLK (I 2 C interface mode)         |
-| JU_AD0_CSB  |          | 7-8              | AD0/CSB = SDA_DIN (I 2 C interface mode)          |
-| JU_AD0_CSB  |          | 9-10             | AD0/CSB = DGND. (I 2 C interface mode)            |
-| JU_AD1_DOUT |          | 1-2              | AD1/DOUT = DGND (I 2 C interface mode)            |
-| JU_AD1_DOUT | AD1/DOUT | 1-3              | AD1/DOUT = MAXQ_MOSI.(SPI interface mode)         |
-| JU_AD1_DOUT |          | 1-4**            | AD1/DOUT = DVDD (I 2 C interface mode)            |
-| JU_INTB     | INTB     | 1-2**            | INTB = MAXQ_K5 interrupt input to microcontroller |
-| JU_INTB     | INTB     | Open             | INTB = user-supplied connection                   |
-| JU_CNVTB    | CNVTB    | 1-2**            | CNVTB = MAXQ_K4 output from microcontroller       |
-| JU_CNVTB    | CNVTB    | Open             | CNVTB = user-supplied connection                  |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU_SDA_DIN |  | 1-2 | SDA_DIN = MAXQ_MOSI (SPI interface mode) |
+| JU_SDA_DIN | SDA_DIN | 2-3** | SDA_DIN = MAXQ_SDA(I 2 C interface mode) |
+| JU_SDA_DIN |  | No Shunt | SDA_DIN = User-supplied connection |
+| JU_SDA | SDA | 1-2** | SDApullup to DVDD by R103 (I 2 C interface mode) |
+| JU_SDA | SDA | No Shunt | R103 is not connected (SPI interface mode) |
+| JU_SCL_SCLK |  | 1-2 | SCL_SCLK = MAXQ_SCLK (SPI interface mode) |
+| JU_SCL_SCLK | SCL_SCLK | 2-3** | SCL_SCLK = MAXQ_SCL (I 2 C interface mode) |
+| JU_SCL_SCLK |  | No Shunt | SCL_SCLK = User-supplied connection |
+| JU_SCL | SCL | 1-2** | SCL pullup to DVDD by R104 (I 2 C interface mode) |
+| JU_SCL | SCL | No Shunt | R104 is not connected (SPI interface mode) |
+| JU_AD0_CSB |  | 1-2 | AD0/CSB = MAXQ_CS (SPI interface mode) |
+| JU_AD0_CSB |  | 3-4** | AD0/CSB = DVDD (I 2 C interface mode) |
+| JU_AD0_CSB | AD0/CSB | 5-6 | AD0/CSB = SCL_SCLK (I 2 C interface mode) |
+| JU_AD0_CSB |  | 7-8 | AD0/CSB = SDA_DIN (I 2 C interface mode) |
+| JU_AD0_CSB |  | 9-10 | AD0/CSB = DGND. (I 2 C interface mode) |
+| JU_AD1_DOUT |  | 1-2 | AD1/DOUT = DGND (I 2 C interface mode) |
+| JU_AD1_DOUT | AD1/DOUT | 1-3 | AD1/DOUT = MAXQ_MOSI.(SPI interface mode) |
+| JU_AD1_DOUT |  | 1-4** | AD1/DOUT = DVDD (I 2 C interface mode) |
+| JU_INTB | INTB | 1-2** | INTB = MAXQ_K5 interrupt input to microcontroller |
+| JU_INTB | INTB | Open | INTB = user-supplied connection |
+| JU_CNVTB | CNVTB | 1-2** | CNVTB = MAXQ_K4 output from microcontroller |
+| JU_CNVTB | CNVTB | Open | CNVTB = user-supplied connection |
 
 Evaluates: MAX11301
 
@@ -212,33 +212,33 @@ Evaluates: MAX11301
 
 Table 3. MAX11301EVKIT Jumper Configuration (Temperature Sensor)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                                                                               |
-|----------|----------|------------------|-----------------------------------------------------------------------------------------------------------|
-| JUD0P    | D0P      | 1-2              | 10Ω resistor RD0P emulates long connection wire series resistance, using on-board MMBT3904 as temp sensor |
-| JUD0P    | D0P      | 1-3*             | Direct connection to on-board MMBT3904 used as temp sensor                                                |
-| JUD0P    | D0P      | 1-4              | Connect external temperature sense diode junction to D0P_ext/D0N_ext pair on header J1, J2, or J3         |
-| JUD0N    | D0N      | 1-2              | 10Ω resistor RD0N emulates long connection wire series resistance, using on-board MMBT3904 as temp sensor |
-| JUD0N    | D0N      | 1-3*             | Direct connection to on-board MMBT3904 used as temp sensor                                                |
-| JUD0N    | D0N      | 1-4              | Connect external temperature sense diode junction to D0P_ext/D0N_ext pair on header J1, J2, or J3         |
-| JUD1P    | D1P      | 1-2              | 10Ω resistor RD1P emulates long connection wire series resistance, using on-board MMBT3904 as temp sensor |
-| JUD1P    | D1P      | 1-3*             | Direct connection to on-board MMBT3904 used as temp sensor                                                |
-| JUD1P    | D1P      | 1-4              | Connect external temperature sense diode junction to D1P_ext/D1N_ext pair on header J1, J2, or J3         |
-| JUD1N    | D1N      | 1-2              | 10Ω resistor RD1N emulates long connection wire series resistance, using on-board MMBT3904 as temp sensor |
-| JUD1N    | D1N      | 1-3*             | Direct connection to on-board MMBT3904 used as temp sensor                                                |
-| JUD1N    | D1N      | 1-4              | Connect external temperature sense diode junction to D1P_ext/D1N_ext pair on header J1, J2, or J3         |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JUD0P | D0P | 1-2 | 10Ω resistor RD0P emulates long connection wire series resistance, using on-board MMBT3904 as temp sensor |
+| JUD0P | D0P | 1-3* | Direct connection to on-board MMBT3904 used as temp sensor |
+| JUD0P | D0P | 1-4 | Connect external temperature sense diode junction to D0P_ext/D0N_ext pair on header J1, J2, or J3 |
+| JUD0N | D0N | 1-2 | 10Ω resistor RD0N emulates long connection wire series resistance, using on-board MMBT3904 as temp sensor |
+| JUD0N | D0N | 1-3* | Direct connection to on-board MMBT3904 used as temp sensor |
+| JUD0N | D0N | 1-4 | Connect external temperature sense diode junction to D0P_ext/D0N_ext pair on header J1, J2, or J3 |
+| JUD1P | D1P | 1-2 | 10Ω resistor RD1P emulates long connection wire series resistance, using on-board MMBT3904 as temp sensor |
+| JUD1P | D1P | 1-3* | Direct connection to on-board MMBT3904 used as temp sensor |
+| JUD1P | D1P | 1-4 | Connect external temperature sense diode junction to D1P_ext/D1N_ext pair on header J1, J2, or J3 |
+| JUD1N | D1N | 1-2 | 10Ω resistor RD1N emulates long connection wire series resistance, using on-board MMBT3904 as temp sensor |
+| JUD1N | D1N | 1-3* | Direct connection to on-board MMBT3904 used as temp sensor |
+| JUD1N | D1N | 1-4 | Connect external temperature sense diode junction to D1P_ext/D1N_ext pair on header J1, J2, or J3 |
 
 * Default position.
 
 Table 4. MAX11301EVKIT Jumper Configuration (On-Board External References)
 
-| JUMPER      | SIGNAL      | SHUNT POSITION   | DESCRIPTION                                                            |
-|-------------|-------------|------------------|------------------------------------------------------------------------|
-| JU_ADC_REF  | ADC_EXT_REF | 1-2*             | On-board MAX6071 reference U2 drives ADC_EXT_REF                       |
-| JU_ADC_REF  | ADC_EXT_REF | Open             | On-board MAX6071 reference U2 is disconnected from ADC_EXT_REF         |
-| JU_DAC_REF  | DAC_REF     | 1-2*             | On-board MAX6071 reference U3 drives DAC_REF (Kelvin connection force) |
-| JU_DAC_REF  | DAC_REF     | Open             | On-board MAX6071 reference U3 is disconnected from DAC_REF             |
-| JU_DAC_REFS | DAC_REFS    | 1-2*             | On-board MAX6071 reference U3 drives DAC_REF (Kelvin connection sense) |
-| JU_DAC_REFS | DAC_REFS    | Open             | On-board MAX6071 reference U3 is disconnected from DAC_REF             |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU_ADC_REF | ADC_EXT_REF | 1-2* | On-board MAX6071 reference U2 drives ADC_EXT_REF |
+| JU_ADC_REF | ADC_EXT_REF | Open | On-board MAX6071 reference U2 is disconnected from ADC_EXT_REF |
+| JU_DAC_REF | DAC_REF | 1-2* | On-board MAX6071 reference U3 drives DAC_REF (Kelvin connection force) |
+| JU_DAC_REF | DAC_REF | Open | On-board MAX6071 reference U3 is disconnected from DAC_REF |
+| JU_DAC_REFS | DAC_REFS | 1-2* | On-board MAX6071 reference U3 drives DAC_REF (Kelvin connection sense) |
+| JU_DAC_REFS | DAC_REFS | Open | On-board MAX6071 reference U3 is disconnected from DAC_REF |
 
 │
 
@@ -246,40 +246,40 @@ Evaluates: MAX11301
 
 ## Table 5. MAX11301EVKIT Jumper Configuration (Microcontroller)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                                                      |
-|----------|----------|------------------|----------------------------------------------------------------------------------|
-| JU_LED1  | MAXQ_K1  | 1-2*             | MAXQ2000 port 0.0 (MINIQUSB firmware signal K1) drives diagnostic indicator LED1 |
-| JU_LED1  | MAXQ_K1  | Open             | MAXQ2000 port 0.0 (MINIQUSB firmware signal K1) is disconnected from LED1        |
-| JU_LED2  | MAXQ_K2  | 1-2*             | MAXQ2000 port 0.1 (MINIQUSB firmware signal K2) drives diagnostic indicator LED2 |
-| JU_LED2  | MAXQ_K2  | Open             | MAXQ2000 port 0.1 (MINIQUSB firmware signal K2) is disconnected from LED2        |
-| JU_LED3  | MAXQ_K3  | 1-2*             | MAXQ2000 port 0.2 (MINIQUSB firmware signal K3) drives diagnostic indicator LED3 |
-| JU_LED3  | MAXQ_K3  | Open             | MAXQ2000 port 0.2 (MINIQUSB firmware signal K3) is disconnected from LED3        |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU_LED1 | MAXQ_K1 | 1-2* | MAXQ2000 port 0.0 (MINIQUSB firmware signal K1) drives diagnostic indicator LED1 |
+| JU_LED1 | MAXQ_K1 | Open | MAXQ2000 port 0.0 (MINIQUSB firmware signal K1) is disconnected from LED1 |
+| JU_LED2 | MAXQ_K2 | 1-2* | MAXQ2000 port 0.1 (MINIQUSB firmware signal K2) drives diagnostic indicator LED2 |
+| JU_LED2 | MAXQ_K2 | Open | MAXQ2000 port 0.1 (MINIQUSB firmware signal K2) is disconnected from LED2 |
+| JU_LED3 | MAXQ_K3 | 1-2* | MAXQ2000 port 0.2 (MINIQUSB firmware signal K3) drives diagnostic indicator LED3 |
+| JU_LED3 | MAXQ_K3 | Open | MAXQ2000 port 0.2 (MINIQUSB firmware signal K3) is disconnected from LED3 |
 
 ## Table 6. Microcontroller Resources
 
-| GPIO SIGNAL   | DIRECTION                   | JUMPER   | DESCRIPTION                                                                                         |
-|---------------|-----------------------------|----------|-----------------------------------------------------------------------------------------------------|
-| MAXQ_K1       | Output from MAXQ2000        | JU_LED1  | Diagnostic indicator LED1                                                                           |
-| MAXQ_K2       | Output from MAXQ2000        | JU_LED2  | Diagnostic indicator LED2                                                                           |
-| MAXQ_K3       | Output from MAXQ2000        | JU_LED3  | Diagnostic indicator LED3                                                                           |
-| MAXQ_K4       | Output from MAXQ2000        | JU_CNVTB | Convert-Start signal to MAX11301 CVNBT input                                                        |
-| MAXQ_K5       | Interrupt input to MAXQ2000 | JU_INTB  | Active-low Interrupt from MAX11301 INTB output; can also be triggered by momentary pushbutton INT0. |
-| MAXQ_K6       | Interrupt input to MAXQ2000 | -        | Active-low Interrupt from momentary pushbutton INT1                                                 |
-| MAXQ_K7       | Interrupt input to MAXQ2000 | -        | Active-low Interrupt from momentary pushbutton INT2                                                 |
-| MAXQ_K8       | Interrupt input to MAXQ2000 | -        | Active-low Interrupt from momentary pushbutton INT3                                                 |
+| GPIO SIGNAL | DIRECTION | JUMPER | DESCRIPTION |
+| - | - | - | - |
+| MAXQ_K1 | Output from MAXQ2000 | JU_LED1 | Diagnostic indicator LED1 |
+| MAXQ_K2 | Output from MAXQ2000 | JU_LED2 | Diagnostic indicator LED2 |
+| MAXQ_K3 | Output from MAXQ2000 | JU_LED3 | Diagnostic indicator LED3 |
+| MAXQ_K4 | Output from MAXQ2000 | JU_CNVTB | Convert-Start signal to MAX11301 CVNBT input |
+| MAXQ_K5 | Interrupt input to MAXQ2000 | JU_INTB | Active-low Interrupt from MAX11301 INTB output; can also be triggered by momentary pushbutton INT0. |
+| MAXQ_K6 | Interrupt input to MAXQ2000 | - | Active-low Interrupt from momentary pushbutton INT1 |
+| MAXQ_K7 | Interrupt input to MAXQ2000 | - | Active-low Interrupt from momentary pushbutton INT2 |
+| MAXQ_K8 | Interrupt input to MAXQ2000 | - | Active-low Interrupt from momentary pushbutton INT3 |
 
 ## Table 7. Test Point Voltages
 
-| TEST                         | VOLTAGE (V)   | VOLTAGE (V)   | VOLTAGE (V)   |
-|------------------------------|---------------|---------------|---------------|
-| POINT                        | NOMINAL       | MINIMUM       | MAXIMUM       |
-| +3.3V TP142 from U2 MAX8511  | 3.3           | 3.267         | 3.333         |
-| +2.5V TP132 from U7 MAX8511  | 2.5           | 2.475         | 2.52          |
-| +5V from U8 MAX1659          | 5.0           | 4.85          | 5.15          |
-| DVDD from U8 MAX1659         | 5.0           | 4.85          | 5.15          |
-| ADC_INT_REF from U1 MAX11301 | 2.5           | 2.494         | 2.506         |
-| ADC_EXT_REF from U6 MAX6071  | 2.5           | 2.4           | 2.6           |
-| DAC_REF from U3 MAX6071      | 2.5           | 2.4           | 2.6           |
+| TEST | VOLTAGE (V) | VOLTAGE (V) | VOLTAGE (V) |
+| - | - | - | - |
+| POINT | NOMINAL | MINIMUM | MAXIMUM |
+| +3.3V TP142 from U2 MAX8511 | 3.3 | 3.267 | 3.333 |
+| +2.5V TP132 from U7 MAX8511 | 2.5 | 2.475 | 2.52 |
+| +5V from U8 MAX1659 | 5.0 | 4.85 | 5.15 |
+| DVDD from U8 MAX1659 | 5.0 | 4.85 | 5.15 |
+| ADC_INT_REF from U1 MAX11301 | 2.5 | 2.494 | 2.506 |
+| ADC_EXT_REF from U6 MAX6071 | 2.5 | 2.4 | 2.6 |
+| DAC_REF from U3 MAX6071 | 2.5 | 2.4 | 2.6 |
 
 │
 
@@ -363,8 +363,8 @@ Evaluates: MAX11301
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11301EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -373,9 +373,9 @@ Evaluates: MAX11301
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

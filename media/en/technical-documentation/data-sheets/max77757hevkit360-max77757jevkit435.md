@@ -109,13 +109,13 @@ The battery charger can be tested in three different ways; with  a  battery,  ba
 
 ## Table 1. Default Shunt Positions and Jumper Descriptions
 
-| JUMPER #   | DEFAULT POSITION   | FUNCTION                                                                           |
-|------------|--------------------|------------------------------------------------------------------------------------|
-| J3         | Short 5-6          | Short 1-2: Connect THM pin to a variable resistor                                  |
-| J3         | Short 5-6          | Short 3-4: Connect THM pin to a themistor Short 3-4 Connect THM pin to a themistor |
-| J3         | Short 5-6          | Short 5-6: Connect THM pin to a fixed value resistor                               |
-| J3         | Short 5-6          | Short 7-8: Connect THM pin to GND                                                  |
-| J4         | Open               | Short 1-2: Enable the Reverse Boost                                                |
+| JUMPER # | DEFAULT POSITION | FUNCTION |
+| - | - | - |
+| J3 | Short 5-6 | Short 1-2: Connect THM pin to a variable resistor |
+| J3 | Short 5-6 | Short 3-4: Connect THM pin to a themistor Short 3-4 Connect THM pin to a themistor |
+| J3 | Short 5-6 | Short 5-6: Connect THM pin to a fixed value resistor |
+| J3 | Short 5-6 | Short 7-8: Connect THM pin to GND |
+| J4 | Open | Short 1-2: Enable the Reverse Boost |
 
 Evaluates: MAX77757
 
@@ -152,24 +152,24 @@ Figure 5. Battery Charger Test with Power Supply and Electronic Load
 
 ## Table 2. STAT Output with Charging Status
 
-| CHARGING STATUS                 | STAT                                                   | LOGIC STATE                                             | CHARGE STATUS LED                 |
-|---------------------------------|--------------------------------------------------------|---------------------------------------------------------|-----------------------------------|
-| No Input                        | High Impedance                                         | High                                                    | OFF                               |
+| CHARGING STATUS | STAT | LOGIC STATE | CHARGE STATUS LED |
+| - | - | - | - |
+| No Input | High Impedance | High | OFF |
 | Trickle, Precharge, Fast Charge | Repeat Low and High Impedance with 1Hz, 50% duty cycle | After an external diode and a capacitor rectifier, High | Blinking with 1Hz, 50% duty cycle |
-| Top-Off and Done                | Low                                                    | Low                                                     | Solid ON                          |
-| Faults                          | High Impedance                                         | High                                                    | OFF                               |
+| Top-Off and Done | Low | Low | Solid ON |
+| Faults | High Impedance | High | OFF |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE                     |
-|-------------|--------------|-----------------------------|
-| MURATA      | 770-436-1300 | www.murata-northamerica.com |
-| SAMTEC      | 800-726-8329 | www.samtec.com              |
-| TAIYO-YUDEN | 603-669-7587 | www.t-yuden.com             |
-| TDK         | 847-803-6100 | www.comopnent.tdk.com       |
-| VISHAY      | 408-970-5852 | www.vishay.com              |
-| CYNTEC      | 510-668-5167 | www.cyntec.com              |
-| PANASONIC   | 800-344-2112 | www.panasonic.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| MURATA | 770-436-1300 | www.murata-northamerica.com |
+| SAMTEC | 800-726-8329 | www.samtec.com |
+| TAIYO-YUDEN | 603-669-7587 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.comopnent.tdk.com |
+| VISHAY | 408-970-5852 | www.vishay.com |
+| CYNTEC | 510-668-5167 | www.cyntec.com |
+| PANASONIC | 800-344-2112 | www.panasonic.com |
 
 Note:
 
@@ -177,11 +177,11 @@ Indicate that you are using the MAX77757 when contacting these component supplie
 
 ## Ordering Information
 
-| PART NUMBER        | IC               | TYPE   | THERMAL PROTECTION   |   TERMINATION VOLTAGE (V) |
-|--------------------|------------------|--------|----------------------|---------------------------|
-| MAX77757JEVKIT435# | MAX77757JEFG435+ | EV KIT | JEITA                |                      4.35 |
-| MAX77757JEVKIT420# | MAX77757JEFG420+ | EV KIT | JEITA                |                       4.2 |
-| MAX77757HEVKIT360# | MAX77757HEFG360+ | EV KIT | HOT/COLD STOP        |                       3.6 |
+| PART NUMBER | IC | TYPE | THERMAL PROTECTION | TERMINATION VOLTAGE (V) |
+| - | - | - | - | - |
+| MAX77757JEVKIT435# | MAX77757JEFG435+ | EV KIT | JEITA | 4.35 |
+| MAX77757JEVKIT420# | MAX77757JEFG420+ | EV KIT | JEITA | 4.2 |
+| MAX77757HEVKIT360# | MAX77757HEFG360+ | EV KIT | HOT/COLD STOP | 3.6 |
 
 Evaluates: MAX77757
 
@@ -199,31 +199,31 @@ Evaluates: MAX77757
 
 ## MAX77757 EV Kit Bill of Materials
 
-|   QTY | REF DES                                                                         | MFG PART #                           | MANUFACTURER               | VALUE                |
-|-------|---------------------------------------------------------------------------------|--------------------------------------|----------------------------|----------------------|
-|     9 | BATT, CHGIN, GND1-GND6, SYS                                                     | 9020 BUSS                            | WEICO WIRE                 | MAXIMPAD             |
-|    14 | BATTS, BYPS, CC1, CC2, CHGI - NS, DN, DP, GNDS, INOKB, LX, PVL, STAT, SYSS, THM | 5000                                 | KEYSTONE                   | N/A                  |
-|     2 | C1, C8                                                                          | C1005X5R1A225K050BC                  | TDK                        | 2.2UF                |
-|     1 | C2                                                                              | EMK105ABJ225MV;GRM155R61C 225ME11    | TAIYO YUDEN;KEMET          | 2.2UF                |
-|     1 | C3                                                                              | C1608JB1C106M080AB                   | TDK                        | 10UF                 |
-|     1 | C4                                                                              | GRM155R61C104KA88                    | MURATA                     | 0.1UF                |
-|     3 | C5, C7, C9                                                                      | C1608X5R1A106K080AC                  | TDK                        | 10UF                 |
-|     1 | C6                                                                              | N/A                                  | N/A                        | 22UF                 |
-|     1 | DS1                                                                             | SML-311YTT86                         | ROHM                       | SML-311YTT86         |
-|     1 | DS2                                                                             | SML-311UT                            | ROHM                       | SML-311UTT86         |
-|     1 | J1                                                                              | 12401832E402A                        | AMPHENOL                   | 12401832E402A        |
-|     1 | J2                                                                              | 10118193-0001LF                      | FCI CONNECT                | 10118193-0001LF      |
-|     1 | J3                                                                              | PEC04DAAN                            | SULLINS ELECTRONICS CORP.  | PEC04DAAN            |
-|     1 | J4                                                                              | TSW-102-07-T-S                       | SAMTEC                     | TSW-102-07-T-S       |
-|     1 | L1                                                                              | HTEH25201T-R47MSR-63                 | CYNTEC                     | HTGH25201T-R47MSR-68 |
-|     1 | MISC1                                                                           | AK67421-1-R                          | ASSMANN                    | AK67421-1-R          |
-|     2 | R1, R3                                                                          | CRCW040210K0FK; RC0402FR-0710KL      | VISHAY DALE; YAGEO PHICOMP | 10K                  |
-|     1 | R2                                                                              | 3296Y-1-503LF                        | BOURNS                     | 50K                  |
-|     1 | R4                                                                              | ERJ-2RKF2492                         | PANASONIC                  | 24.9K                |
-|     2 | R5, R6                                                                          | CR0402-16W-1651FT; CRC - W04021K65FK | VENKEL LTD.;VISHAY DALE    | 1.65K                |
-|     1 | RT1                                                                             | NCP15XH103F03                        | MURATA                     | 10K                  |
-|     1 | U1                                                                              | MAX77757                             | MAXIM                      | MAX77757             |
-|     1 | PCB                                                                             | MAX77757                             | MAXIM                      | PCB                  |
+| QTY | REF DES | MFG PART # | MANUFACTURER | VALUE |
+| - | - | - | - | - |
+| 9 | BATT, CHGIN, GND1-GND6, SYS | 9020 BUSS | WEICO WIRE | MAXIMPAD |
+| 14 | BATTS, BYPS, CC1, CC2, CHGI - NS, DN, DP, GNDS, INOKB, LX, PVL, STAT, SYSS, THM | 5000 | KEYSTONE | N/A |
+| 2 | C1, C8 | C1005X5R1A225K050BC | TDK | 2.2UF |
+| 1 | C2 | EMK105ABJ225MV;GRM155R61C 225ME11 | TAIYO YUDEN;KEMET | 2.2UF |
+| 1 | C3 | C1608JB1C106M080AB | TDK | 10UF |
+| 1 | C4 | GRM155R61C104KA88 | MURATA | 0.1UF |
+| 3 | C5, C7, C9 | C1608X5R1A106K080AC | TDK | 10UF |
+| 1 | C6 | N/A | N/A | 22UF |
+| 1 | DS1 | SML-311YTT86 | ROHM | SML-311YTT86 |
+| 1 | DS2 | SML-311UT | ROHM | SML-311UTT86 |
+| 1 | J1 | 12401832E402A | AMPHENOL | 12401832E402A |
+| 1 | J2 | 10118193-0001LF | FCI CONNECT | 10118193-0001LF |
+| 1 | J3 | PEC04DAAN | SULLINS ELECTRONICS CORP. | PEC04DAAN |
+| 1 | J4 | TSW-102-07-T-S | SAMTEC | TSW-102-07-T-S |
+| 1 | L1 | HTEH25201T-R47MSR-63 | CYNTEC | HTGH25201T-R47MSR-68 |
+| 1 | MISC1 | AK67421-1-R | ASSMANN | AK67421-1-R |
+| 2 | R1, R3 | CRCW040210K0FK; RC0402FR-0710KL | VISHAY DALE; YAGEO PHICOMP | 10K |
+| 1 | R2 | 3296Y-1-503LF | BOURNS | 50K |
+| 1 | R4 | ERJ-2RKF2492 | PANASONIC | 24.9K |
+| 2 | R5, R6 | CR0402-16W-1651FT; CRC - W04021K65FK | VENKEL LTD.;VISHAY DALE | 1.65K |
+| 1 | RT1 | NCP15XH103F03 | MURATA | 10K |
+| 1 | U1 | MAX77757 | MAXIM | MAX77757 |
+| 1 | PCB | MAX77757 | MAXIM | PCB |
 
 Evaluates: MAX77757
 
@@ -269,10 +269,10 @@ MAX77757 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                        | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------|-----------------|
-|                 0 | 3/21            | Initial release                    | -               |
-|                 1 | 3/21            | Updated Ordering Information table | 4               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/21 | Initial release | - |
+| 1 | 3/21 | Updated Ordering Information table | 4 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

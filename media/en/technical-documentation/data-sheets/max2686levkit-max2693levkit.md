@@ -50,12 +50,12 @@ This section is a step-by-step guide to operating the EV kits  and  describes  t
 
 ## Component Suppliers
 
-| SUPPLIER                             | WEBSITE                   |
-|--------------------------------------|---------------------------|
-| AVX/Kyocera                          | www.avx.com               |
-| Digi-Key                             | www.digikey.com           |
+| SUPPLIER | WEBSITE |
+| - | - |
+| AVX/Kyocera | www.avx.com |
+| Digi-Key | www.digikey.com |
 | Johnson/Cinch Connectivity Solutions | www.johnsoncomponents.com |
-| Keystone                             | www.keyelco.com           |
+| Keystone | www.keyelco.com |
 
 Note: Indicate that you are using the MAX2686L/MAX2693L when contacting these component suppliers.
 
@@ -71,8 +71,8 @@ See the following links for component information, PCB layout diagrams, and sche
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2686LEVKIT# | EV Kit |
 | MAX2693LEVKIT# | EV Kit |
 
@@ -92,9 +92,9 @@ A good printed circuit board (PCB) is an essential part of RF circuit design.  T
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 
@@ -102,55 +102,55 @@ Maxim Integrated cannot assume responsibility for use of any circuitry other tha
 
 Evaluates: MAX2686L/MAX2693L
 
-| EVKit Part Number: MAX2686LEVKIT#   | EVKit Part Number: MAX2686LEVKIT#   | EVKit Part Number: MAX2686LEVKIT#   | EVKit Part Number: MAX2686LEVKIT#   | EVKit Part Number: MAX2686LEVKIT#   | EVKit Part Number: MAX2686LEVKIT#     | EVKit Part Number: MAX2686LEVKIT#   |
-|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|---------------------------------------|-------------------------------------|
-| Revision: A                         | Revision: A                         | Revision: A                         | Revision: A                         | Revision: A                         | Revision: A                           | Revision: A                         |
-| Date Last Edited: 3-28-12           | Date Last Edited: 3-28-12           | Date Last Edited: 3-28-12           | Date Last Edited: 3-28-12           | Date Last Edited: 3-28-12           | Date Last Edited: 3-28-12             | Date Last Edited: 3-28-12           |
-| Associated schematic: 2686L_A       | Associated schematic: 2686L_A       | Associated schematic: 2686L_A       | Associated schematic: 2686L_A       | Associated schematic: 2686L_A       | Associated schematic: 2686L_A         | Associated schematic: 2686L_A       |
-| Associated Layout: 2686L_A          | Associated Layout: 2686L_A          | Associated Layout: 2686L_A          | Associated Layout: 2686L_A          | Associated Layout: 2686L_A          | Associated Layout: 2686L_A            | Associated Layout: 2686L_A          |
-| Reference Item                      | Reference Item                      | Qt y V alue                         | Qt y V alue                         | Tolerance                           | Description                           | Number Part                         |
-| 1                                   | C1                                  | 1                                   | 39pF                                | 5%                                  | Capacitor 0402                        | GRM1555C1H390J                      |
-| 2                                   | C2                                  | 1                                   | 0.1uF                               | 10%                                 | Capacitor 0402                        | GRM155R71C104K                      |
-| 3                                   | C3                                  | 1                                   | 10pF                                | 5%                                  | Capacitor 0402                        | GRM1555C1H100J                      |
-| 4                                   | C4                                  | 1                                   | 10uF                                | 10%                                 | Case 'C' - Capacitor Tantalum         | TAJC106K016                         |
-| 5                                   | C13                                 | 1                                   | 100pF                               | 5%                                  | Capacitor 0402                        | GRM1555C1H101J                      |
-| 6                                   | R6                                  | 1                                   | 24.9K                               | 1%                                  | Resistor 0402                         | Only Free Lead Use                  |
-| 7                                   | L1                                  | 1                                   | 7.3nH                               | 3%                                  | Inductor 0402                         | LQW15AN7N3H00                       |
-| 8                                   | U1                                  | 1                                   | MAX2686L                            |                                     | LNA GPS                               | MAX2686LEWS+                        |
-| 9                                   | RFOUT RFIN                          | 2                                   | Connector                           |                                     | Receptacle Jack Launch End SMA        | 142-0701-851                        |
-| 10                                  | SHDNB                               | 1                                   | Header Pin 1X3                      |                                     | center mil 100 Header, In-Line Single | PEC36 SAAN                          |
-| 11                                  | VCC                                 | 1                                   | Point Test                          |                                     | Mini-Red PC                           | 5000                                |
-| 12                                  | GND                                 | 1                                   | Black - Point Test                  |                                     | Mini-Black PC                         | 5001                                |
-|                                     | Pack-Out BOM                        |                                     |                                     |                                     |                                       |                                     |
-| 13                                  |                                     | 1                                   |                                     |                                     | 7/8" x 7" x 3/16" 9 Box Brown         |                                     |
-| 14                                  |                                     | 1                                   |                                     |                                     | Logo w/ESD 6" x 4" Bag ESD            |                                     |
-| 15                                  |                                     | 1                                   |                                     |                                     | 5MM x 12" x 12" Foam Pink             |                                     |
-| 16                                  |                                     | 1                                   |                                     |                                     | Instructions Web                      |                                     |
+| EVKit Part Number: MAX2686LEVKIT# | EVKit Part Number: MAX2686LEVKIT# | EVKit Part Number: MAX2686LEVKIT# | EVKit Part Number: MAX2686LEVKIT# | EVKit Part Number: MAX2686LEVKIT# | EVKit Part Number: MAX2686LEVKIT# | EVKit Part Number: MAX2686LEVKIT# |
+| - | - | - | - | - | - | - |
+| Revision: A | Revision: A | Revision: A | Revision: A | Revision: A | Revision: A | Revision: A |
+| Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 |
+| Associated schematic: 2686L_A | Associated schematic: 2686L_A | Associated schematic: 2686L_A | Associated schematic: 2686L_A | Associated schematic: 2686L_A | Associated schematic: 2686L_A | Associated schematic: 2686L_A |
+| Associated Layout: 2686L_A | Associated Layout: 2686L_A | Associated Layout: 2686L_A | Associated Layout: 2686L_A | Associated Layout: 2686L_A | Associated Layout: 2686L_A | Associated Layout: 2686L_A |
+| Reference Item | Reference Item | Qt y V alue | Qt y V alue | Tolerance | Description | Number Part |
+| 1 | C1 | 1 | 39pF | 5% | Capacitor 0402 | GRM1555C1H390J |
+| 2 | C2 | 1 | 0.1uF | 10% | Capacitor 0402 | GRM155R71C104K |
+| 3 | C3 | 1 | 10pF | 5% | Capacitor 0402 | GRM1555C1H100J |
+| 4 | C4 | 1 | 10uF | 10% | Case 'C' - Capacitor Tantalum | TAJC106K016 |
+| 5 | C13 | 1 | 100pF | 5% | Capacitor 0402 | GRM1555C1H101J |
+| 6 | R6 | 1 | 24.9K | 1% | Resistor 0402 | Only Free Lead Use |
+| 7 | L1 | 1 | 7.3nH | 3% | Inductor 0402 | LQW15AN7N3H00 |
+| 8 | U1 | 1 | MAX2686L |  | LNA GPS | MAX2686LEWS+ |
+| 9 | RFOUT RFIN | 2 | Connector |  | Receptacle Jack Launch End SMA | 142-0701-851 |
+| 10 | SHDNB | 1 | Header Pin 1X3 |  | center mil 100 Header, In-Line Single | PEC36 SAAN |
+| 11 | VCC | 1 | Point Test |  | Mini-Red PC | 5000 |
+| 12 | GND | 1 | Black - Point Test |  | Mini-Black PC | 5001 |
+|  | Pack-Out BOM |  |  |  |  |  |
+| 13 |  | 1 |  |  | 7/8" x 7" x 3/16" 9 Box Brown |  |
+| 14 |  | 1 |  |  | Logo w/ESD 6" x 4" Bag ESD |  |
+| 15 |  | 1 |  |  | 5MM x 12" x 12" Foam Pink |  |
+| 16 |  | 1 |  |  | Instructions Web |  |
 
-| EVKit Part Number: MAX2693LEVKIT#   | EVKit Part Number: MAX2693LEVKIT#   | EVKit Part Number: MAX2693LEVKIT#   | EVKit Part Number: MAX2693LEVKIT#   | EVKit Part Number: MAX2693LEVKIT#   | EVKit Part Number: MAX2693LEVKIT#     | EVKit Part Number: MAX2693LEVKIT#   | EVKit Part Number: MAX2693LEVKIT#   |
-|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|-------------------------------------|---------------------------------------|-------------------------------------|-------------------------------------|
-| Revision: A                         | Revision: A                         | Revision: A                         | Revision: A                         | Revision: A                         | Revision: A                           | Revision: A                         | Revision: A                         |
-| Date Last Edited: 3-28-12           | Date Last Edited: 3-28-12           | Date Last Edited: 3-28-12           | Date Last Edited: 3-28-12           | Date Last Edited: 3-28-12           | Date Last Edited: 3-28-12             | Date Last Edited: 3-28-12           | Date Last Edited: 3-28-12           |
-| Associated schematic: 2693L_A       | Associated schematic: 2693L_A       | Associated schematic: 2693L_A       | Associated schematic: 2693L_A       | Associated schematic: 2693L_A       | Associated schematic: 2693L_A         | Associated schematic: 2693L_A       | Associated schematic: 2693L_A       |
-| Associated Layout: 2693L_A          | Associated Layout: 2693L_A          | Associated Layout: 2693L_A          | Associated Layout: 2693L_A          | Associated Layout: 2693L_A          | Associated Layout: 2693L_A            | Associated Layout: 2693L_A          | Associated Layout: 2693L_A          |
-| Item Reference                      | Item Reference                      | Qty V alue                          | Qty V alue                          | Description Tolerance               | Description Tolerance                 | Manufacturer                        | Number Part                         |
-| 1                                   | C1                                  | 1                                   | 39pF                                | 5%                                  | Capacitor 0402                        | Murata                              | GRM1555C1H390J                      |
-| 2                                   | C2                                  | 1                                   | 0.1uF                               | 10%                                 | Capacitor 0402                        | Murata                              | GRM155R71C104K                      |
-| 3                                   | C3                                  | 1                                   | 10pF                                | 5%                                  | Capacitor 0402                        | Murata                              | GRM1555C1H100J                      |
-| 4                                   | C4                                  | 1                                   | 10uF                                | 10%                                 | Case 'C' - Capacitor Tantalum         | AVX                                 | TAJC106K016                         |
-| 5                                   | C13                                 | 1                                   | 100pF                               | 5%                                  | Capacitor 0402                        | Murata                              | GRM1555C1H101J                      |
-| 6                                   | R6                                  | 1                                   | 24.9K                               | 1%                                  | Resistor 0402                         |                                     | Only Free Lead Use                  |
-| 7                                   | L1                                  | 1                                   | 12nH                                | 3%                                  | Inductor 0402                         | Murata                              | LQW15AN12NH00                       |
-| 8                                   | U1                                  | 1                                   | MAX2693L                            |                                     | LNA GPS                               | Products Integrated Maxim           | MAX2693LEWS+                        |
-| 9                                   | RFIN RFOUT                          | 2                                   | Connector                           |                                     | SMA End Launch Jack Receptacle        | Johnson                             | 142-0701-851                        |
-| 10                                  | SHDNB                               | 1                                   | Header Pin 1X3                      |                                     | center mil 100 Header, In-Line Single | Su lins l                           | 6 PEC3 SAAN                         |
-| 11                                  | VCC                                 | 1                                   | Point Test                          |                                     | Mini-Red PC                           | Keystone                            | 5000                                |
-| 12                                  | GND                                 | 1                                   | Black - Point Test                  |                                     | Mini-Black PC                         | Keystone                            | 5001                                |
-|                                     | Pack-Out BOM                        | Pack-Out BOM                        |                                     |                                     |                                       |                                     |                                     |
-| 13                                  |                                     | 1                                   |                                     |                                     | 7/8" x 7" x 3/16" 9 Box Brown         |                                     |                                     |
-| 14                                  |                                     | 1                                   |                                     |                                     | Logo w/ESD 6" x 4" Bag ESD            |                                     |                                     |
-| 15                                  |                                     | 1                                   |                                     |                                     | 5MM x 12" x 12" Foam Pink             |                                     |                                     |
-| 16                                  |                                     | 1                                   |                                     |                                     | Instructions Web                      |                                     |                                     |
+| EVKit Part Number: MAX2693LEVKIT# | EVKit Part Number: MAX2693LEVKIT# | EVKit Part Number: MAX2693LEVKIT# | EVKit Part Number: MAX2693LEVKIT# | EVKit Part Number: MAX2693LEVKIT# | EVKit Part Number: MAX2693LEVKIT# | EVKit Part Number: MAX2693LEVKIT# | EVKit Part Number: MAX2693LEVKIT# |
+| - | - | - | - | - | - | - | - |
+| Revision: A | Revision: A | Revision: A | Revision: A | Revision: A | Revision: A | Revision: A | Revision: A |
+| Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 | Date Last Edited: 3-28-12 |
+| Associated schematic: 2693L_A | Associated schematic: 2693L_A | Associated schematic: 2693L_A | Associated schematic: 2693L_A | Associated schematic: 2693L_A | Associated schematic: 2693L_A | Associated schematic: 2693L_A | Associated schematic: 2693L_A |
+| Associated Layout: 2693L_A | Associated Layout: 2693L_A | Associated Layout: 2693L_A | Associated Layout: 2693L_A | Associated Layout: 2693L_A | Associated Layout: 2693L_A | Associated Layout: 2693L_A | Associated Layout: 2693L_A |
+| Item Reference | Item Reference | Qty V alue | Qty V alue | Description Tolerance | Description Tolerance | Manufacturer | Number Part |
+| 1 | C1 | 1 | 39pF | 5% | Capacitor 0402 | Murata | GRM1555C1H390J |
+| 2 | C2 | 1 | 0.1uF | 10% | Capacitor 0402 | Murata | GRM155R71C104K |
+| 3 | C3 | 1 | 10pF | 5% | Capacitor 0402 | Murata | GRM1555C1H100J |
+| 4 | C4 | 1 | 10uF | 10% | Case 'C' - Capacitor Tantalum | AVX | TAJC106K016 |
+| 5 | C13 | 1 | 100pF | 5% | Capacitor 0402 | Murata | GRM1555C1H101J |
+| 6 | R6 | 1 | 24.9K | 1% | Resistor 0402 |  | Only Free Lead Use |
+| 7 | L1 | 1 | 12nH | 3% | Inductor 0402 | Murata | LQW15AN12NH00 |
+| 8 | U1 | 1 | MAX2693L |  | LNA GPS | Products Integrated Maxim | MAX2693LEWS+ |
+| 9 | RFIN RFOUT | 2 | Connector |  | SMA End Launch Jack Receptacle | Johnson | 142-0701-851 |
+| 10 | SHDNB | 1 | Header Pin 1X3 |  | center mil 100 Header, In-Line Single | Su lins l | 6 PEC3 SAAN |
+| 11 | VCC | 1 | Point Test |  | Mini-Red PC | Keystone | 5000 |
+| 12 | GND | 1 | Black - Point Test |  | Mini-Black PC | Keystone | 5001 |
+|  | Pack-Out BOM | Pack-Out BOM |  |  |  |  |  |
+| 13 |  | 1 |  |  | 7/8" x 7" x 3/16" 9 Box Brown |  |  |
+| 14 |  | 1 |  |  | Logo w/ESD 6" x 4" Bag ESD |  |  |
+| 15 |  | 1 |  |  | 5MM x 12" x 12" Foam Pink |  |  |
+| 16 |  | 1 |  |  | Instructions Web |  |  |
 
 <!-- image -->
 

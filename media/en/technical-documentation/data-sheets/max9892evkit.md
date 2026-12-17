@@ -7,17 +7,17 @@ The MAX9892 EV kit can also eliminate the audible clicks and pops of an external
 
 UCSP is a trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61E104K    |
-| C2            |     1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J     |
-| C3            |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105K     |
-| C4            |     1 | 0.1µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J104K   |
-| C5, C6        |     2 | 0.47µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J474K |
-| C7, C8        |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J    |
-| C9, C10, C11  |     3 | 220µF ±20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0125    |
-| GND, INL, INR |     0 | Not installed, test points                                            |
-| HPOUT         |     1 | 3.5mm stereo headphone jack (SMT, 3 position, non switch)             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61E104K |
+| C2 | 1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J |
+| C3 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105K |
+| C4 | 1 | 0.1µF ±10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J104K |
+| C5, C6 | 2 | 0.47µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J474K |
+| C7, C8 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J |
+| C9, C10, C11 | 3 | 220µF ±20%, 6.3V tantalum capacitors (C case) AVX TPSC227M006R0125 |
+| GND, INL, INR | 0 | Not installed, test points |
+| HPOUT | 1 | 3.5mm stereo headphone jack (SMT, 3 position, non switch) |
 
 <!-- image -->
 
@@ -36,29 +36,29 @@ UCSP is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9892EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| JU1, JU4      |     2 | 3-pin headers                                                              |
-| JU2, JU3, JU5 |     3 | 2-pin headers                                                              |
-| LIN           |     1 | RCA phono jack, white (side entry, PCB mount)                              |
-| RIN           |     1 | RCA phono jack, red (side entry, PCB mount)                                |
-| R1            |     1 | 100k ±5% resistor (0603)                                                   |
-| R2            |     1 | 180k ±5% resistor (0603)                                                   |
-| R3-R7         |     5 | 100k ±5% resistors (0402)                                                  |
-| R8, R9        |     2 | 22.1k ±1% resistors (0402)                                                 |
-| R10, R11      |     2 | 47.5k ±1% resistors (0402)                                                 |
-| R12, R13      |     2 | 30 ±5% resistors (0603)                                                    |
-| R14, R15      |     0 | Not installed, resistors (0603)                                            |
-| U1            |     1 | Audio click-and-pop eliminator (6 UCSP) Maxim MAX9892ERT+T (Top Mark: AAE) |
-| U2            |     1 | Headphone amplifier (10 µMAX ® ) Maxim MAX4338EUB+                         |
-| -             |     5 | Shunts (JU1-JU5)                                                           |
-| -             |     1 | PCB: MAX9892 Evaluation Kit+                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU4 | 2 | 3-pin headers |
+| JU2, JU3, JU5 | 3 | 2-pin headers |
+| LIN | 1 | RCA phono jack, white (side entry, PCB mount) |
+| RIN | 1 | RCA phono jack, red (side entry, PCB mount) |
+| R1 | 1 | 100k ±5% resistor (0603) |
+| R2 | 1 | 180k ±5% resistor (0603) |
+| R3-R7 | 5 | 100k ±5% resistors (0402) |
+| R8, R9 | 2 | 22.1k ±1% resistors (0402) |
+| R10, R11 | 2 | 47.5k ±1% resistors (0402) |
+| R12, R13 | 2 | 30 ±5% resistors (0603) |
+| R14, R15 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | Audio click-and-pop eliminator (6 UCSP) Maxim MAX9892ERT+T (Top Mark: AAE) |
+| U2 | 1 | Headphone amplifier (10 µMAX ® ) Maxim MAX4338EUB+ |
+| - | 5 | Shunts (JU1-JU5) |
+| - | 1 | PCB: MAX9892 Evaluation Kit+ |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -70,9 +70,9 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX9892 when contacting these component suppliers.
@@ -124,11 +124,11 @@ When operating with the on-board headphone amplifier, the EV kit requires a sing
 
 Table 1. JU1 Jumper Selection (VCC/VDD)
 
-| SHUNT POSITION   | POWER SUPPLY CONNECTED TO           | HEADPHONE AMPLIFIER          |
-|------------------|-------------------------------------|------------------------------|
-| 1-2*             | VCC PCB pad (VCC = 2.7V to 5.5V DC) | On-board**                   |
-| 2-3              | VDD PCB pad (VDD = 1.7V to 5.5V DC) | External                     |
-| Not installed    | Unconnected                         | MAX9892 EV kit (not powered) |
+| SHUNT POSITION | POWER SUPPLY CONNECTED TO | HEADPHONE AMPLIFIER |
+| - | - | - |
+| 1-2* | VCC PCB pad (VCC = 2.7V to 5.5V DC) | On-board** |
+| 2-3 | VDD PCB pad (VDD = 1.7V to 5.5V DC) | External |
+| Not installed | Unconnected | MAX9892 EV kit (not powered) |
 
 ## Headphone Amplifier Outputs (HPL, HPR)
 
@@ -138,13 +138,13 @@ Jumpers JU2 and JU3 provide an option to select between the on-board or external
 
 Table 3. JU4, JU5 Jumpers Function ( MUTE )
 
-| SHUNT POSITION   | SHUNT POSITION   | MAX9892 MUTE PIN CONNECTED                        |                             |
-|------------------|------------------|---------------------------------------------------|-----------------------------|
-| JU4              | JU5              | TO                                                | HEADPHONE AMPLIFIER OUTPUTS |
-| 1-2*             | Not installed*   | MAX4338 shutdown pins and VCC through resistor R5 | Enabled (on-board)          |
-| 1-2*             | Installed        | MAX4338 shutdown pins and GND                     | Disabled (on-board)         |
-| 2-3              | Not installed    | SHDN PCB pad and external pulled up               | Enabled (external)          |
-| 2-3              | Installed        | SHDN PCB pad and GND                              | Disabled (external)         |
+| SHUNT POSITION | SHUNT POSITION | MAX9892 MUTE PIN CONNECTED |  |
+| - | - | - | - |
+| JU4 | JU5 | TO | HEADPHONE AMPLIFIER OUTPUTS |
+| 1-2* | Not installed* | MAX4338 shutdown pins and VCC through resistor R5 | Enabled (on-board) |
+| 1-2* | Installed | MAX4338 shutdown pins and GND | Disabled (on-board) |
+| 2-3 | Not installed | SHDN PCB pad and external pulled up | Enabled (external) |
+| 2-3 | Installed | SHDN PCB pad and GND | Disabled (external) |
 
 <!-- image -->
 
@@ -152,10 +152,10 @@ Table 3. JU4, JU5 Jumpers Function ( MUTE )
 
 ## Table 2. JU2, JU3 Jumpers Function (HPL, HPR)
 
-| SHUNT POSITION   | HEADPHONE AMPLIFIER OUTPUTS                                            |
-|------------------|------------------------------------------------------------------------|
-| Installed*       | On-board headphone amplifier (MAX4338)                                 |
-| Not installed    | External headphone amplifier (connected to HPL, HPR, and GND PCB pads) |
+| SHUNT POSITION | HEADPHONE AMPLIFIER OUTPUTS |
+| - | - |
+| Installed* | On-board headphone amplifier (MAX4338) |
+| Not installed | External headphone amplifier (connected to HPL, HPR, and GND PCB pads) |
 
 *Default position.
 

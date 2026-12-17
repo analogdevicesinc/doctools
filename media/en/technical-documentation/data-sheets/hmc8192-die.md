@@ -75,42 +75,42 @@ The HMC8192-Die is fabricated on a gallium arsenide (GaAs), metal semiconductor 
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1   |
-|-------------------------------------------------------------------------------------------------------------|
-| Applications....................................................................................... 1       |
-| Functional Block Diagram .............................................................. 1                   |
-| General Description......................................................................... 1              |
-| Revision History ............................................................................... 2          |
-| Specifications..................................................................................... 3       |
-| 20 GHz to 32 GHz........................................................................ 3                  |
-| 32 GHz to 42 GHz........................................................................ 4                  |
-| Absolute Maximum Ratings............................................................ 5                      |
-| Thermal Resistance ...................................................................... 5                 |
-| ESD Caution.................................................................................. 5             |
-| Pin Configuration and Function Descriptions............................. 6                                  |
-| Interface Schematics..................................................................... 6                 |
-| Typical Performance Characteristics ............................................. 7                         |
-| Downconverter Performance...................................................... 7                           |
-| Upconverter Performance............................................................. 9                      |
+| Features .............................................................................................. 1 |
+| - |
+| Applications....................................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| 20 GHz to 32 GHz........................................................................ 3 |
+| 32 GHz to 42 GHz........................................................................ 4 |
+| Absolute Maximum Ratings............................................................ 5 |
+| Thermal Resistance ...................................................................... 5 |
+| ESD Caution.................................................................................. 5 |
+| Pin Configuration and Function Descriptions............................. 6 |
+| Interface Schematics..................................................................... 6 |
+| Typical Performance Characteristics ............................................. 7 |
+| Downconverter Performance...................................................... 7 |
+| Upconverter Performance............................................................. 9 |
 
 ## REVISION HISTORY
 
 3 /201 9 -Revision 0: Initial Version
 
-| Isolation and Return Loss Without External 90° Hybrid at the IFx Ports ...................................................................................... 11   |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| IF Bandwidth Performance....................................................... 13                                                                                 |
-| Amplitude and Phase Imbalance Performance: Downconverter,                                                                                                          |
-| Upper Sideband (Low-Side LO) ................................................. 15                                                                                  |
-| Spurious and Harmonics Performance................................... 16                                                                                           |
-| Theory of Operation ...................................................................... 18                                                                      |
-| Applications Information.............................................................. 19                                                                          |
-| Mounting and Bonding Techniques for Millimeter Wave GaAs MMiCs............................................................................................. 20     |
-| Handling Precautions ................................................................ 20                                                                           |
-| Mounting..................................................................................... 20                                                                   |
-| Wire Bonding.............................................................................. 20                                                                      |
-| Outline Dimensions....................................................................... 21                                                                       |
-| Ordering Guide .......................................................................... 21                                                                       |
+| Isolation and Return Loss Without External 90° Hybrid at the IFx Ports ...................................................................................... 11 |
+| - |
+| IF Bandwidth Performance....................................................... 13 |
+| Amplitude and Phase Imbalance Performance: Downconverter, |
+| Upper Sideband (Low-Side LO) ................................................. 15 |
+| Spurious and Harmonics Performance................................... 16 |
+| Theory of Operation ...................................................................... 18 |
+| Applications Information.............................................................. 19 |
+| Mounting and Bonding Techniques for Millimeter Wave GaAs MMiCs............................................................................................. 20 |
+| Handling Precautions ................................................................ 20 |
+| Mounting..................................................................................... 20 |
+| Wire Bonding.............................................................................. 20 |
+| Outline Dimensions....................................................................... 21 |
+| Ordering Guide .......................................................................... 21 |
 
 ## SPECIFICATIONS
 
@@ -120,35 +120,35 @@ TA = 25°C, IF = 100 MHz, LO drive = 18 dBm, all measurements performed as a dow
 
 Table 1.
 
-| Parameter                       | Symbol   | Min   | Typ   |   Max | Unit    |
-|---------------------------------|----------|-------|-------|-------|---------|
-| FREQUENCY                       |          |       |       |       |         |
-| Radio                           | RF       | 20    |       |    32 | GHz     |
-| LO                              | f LO     | 20    |       |    32 | GHz     |
-| Intermediate                    | IF       | DC    |       |     5 | GHz     |
-| LO DRIVE LEVEL                  |          | 16    | 18    |    20 | dBm     |
-| RF PERFORMANCE AS DOWNCONVERTER |          |       |       |       |         |
-| Conversion Loss                 |          |       | 10    |    12 | dB      |
-| Image Rejection                 |          | 15    | 25    |       | dBc     |
-| Single-Sideband Noise Figure    | SSB NF   |       | 12    |       | dB      |
-| Input Third-Order Intercept     | IP3      | 22    | 24    |       | dBm     |
-| Input 1 dB Compression Point    | P1dB     |       | 15    |       | dBm     |
-| Input Second-Order Intercept    | IP2      |       | 56    |       | dBm     |
-| Amplitude Balance 1             |          |       | ±3    |       | dB      |
-| Phase Balance 1                 |          |       | ±11   |       | Degrees |
-| RF PERFORMANCE AS UPCONVERTER   |          |       |       |       |         |
-| Conversion Loss                 |          |       | 7     |       | dB      |
-| Sideband Rejection              |          |       | 19    |       | dBc     |
-| Input Third-Order Intercept     | IP3      |       | 21    |       | dBm     |
-| Input 1 dB Compression Point    | P1dB     |       | 13    |       | dBm     |
-| ISOLATION PERFORMANCE           |          |       |       |       |         |
-| LO to RF                        |          | 36    | 42    |       | dB      |
-| LO to IFx 1                     |          |       | 51    |       | dB      |
-| RF to IF 1                      |          |       | 30    |       | dB      |
-| RETURN LOSS PERFORMANCE 1       |          |       |       |       |         |
-| RF                              |          |       | 14    |       | dB      |
-| LO                              |          |       | 11    |       | dB      |
-| IFx                             |          |       | 20    |       | dB      |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| FREQUENCY |  |  |  |  |  |
+| Radio | RF | 20 |  | 32 | GHz |
+| LO | f LO | 20 |  | 32 | GHz |
+| Intermediate | IF | DC |  | 5 | GHz |
+| LO DRIVE LEVEL |  | 16 | 18 | 20 | dBm |
+| RF PERFORMANCE AS DOWNCONVERTER |  |  |  |  |  |
+| Conversion Loss |  |  | 10 | 12 | dB |
+| Image Rejection |  | 15 | 25 |  | dBc |
+| Single-Sideband Noise Figure | SSB NF |  | 12 |  | dB |
+| Input Third-Order Intercept | IP3 | 22 | 24 |  | dBm |
+| Input 1 dB Compression Point | P1dB |  | 15 |  | dBm |
+| Input Second-Order Intercept | IP2 |  | 56 |  | dBm |
+| Amplitude Balance 1 |  |  | ±3 |  | dB |
+| Phase Balance 1 |  |  | ±11 |  | Degrees |
+| RF PERFORMANCE AS UPCONVERTER |  |  |  |  |  |
+| Conversion Loss |  |  | 7 |  | dB |
+| Sideband Rejection |  |  | 19 |  | dBc |
+| Input Third-Order Intercept | IP3 |  | 21 |  | dBm |
+| Input 1 dB Compression Point | P1dB |  | 13 |  | dBm |
+| ISOLATION PERFORMANCE |  |  |  |  |  |
+| LO to RF |  | 36 | 42 |  | dB |
+| LO to IFx 1 |  |  | 51 |  | dB |
+| RF to IF 1 |  |  | 30 |  | dB |
+| RETURN LOSS PERFORMANCE 1 |  |  |  |  |  |
+| RF |  |  | 14 |  | dB |
+| LO |  |  | 11 |  | dB |
+| IFx |  |  | 20 |  | dB |
 
 1  Measurements taken without 90° hybrid at the IFx ports.
 
@@ -158,53 +158,53 @@ TA = 25°C, IF = 100 MHz, LO drive = 18 dBm, all measurements performed as downc
 
 Table 2.
 
-| Parameter                       | Symbol   | Min   | Typ   |   Max | Unit    |
-|---------------------------------|----------|-------|-------|-------|---------|
-| FREQUENCY                       |          |       |       |       |         |
-| Radio                           | RF       | 32    |       |    42 | GHz     |
-| LO                              | f LO     | 32    |       |    42 | GHz     |
-| Intermediate                    | IF       | DC    |       |     5 | GHz     |
-| LO DRIVE LEVEL                  |          | 16    | 18    |    20 | dBm     |
-| RF PERFORMANCE AS DOWNCONVERTER |          |       |       |       |         |
-| Conversion Loss                 |          |       | 13    |  15.5 | dB      |
-| Image Rejection                 |          | 12    | 18    |       | dBc     |
-| Single-Sideband Noise Figure    | SSB NF   |       | 16    |       | dB      |
-| Input Third-Order Intercept     | IP3      | 17    | 24    |       | dBm     |
-| Input 1 dB Compression Point    | P1dB     |       | 16    |       | dBm     |
-| Input Second-Order Intercept    | IP2      |       | 46    |       | dBm     |
-| Amplitude Balance 1             |          |       | ±3    |       | dB      |
-| Phase Balance 1                 |          |       | ±11   |       | Degrees |
-| RF PERFORMANCE AS UPCONVERTER   |          |       |       |       |         |
-| Conversion Loss                 |          |       | 8     |       | dB      |
-| Sideband Rejection              |          |       | 15    |       | dBc     |
-| Input Third-Order Intercept     | IP3      |       | 17    |       | dBm     |
-| Input 1 dB Compression Point    | P1dB     |       | 12    |       | dBm     |
-| ISOLATION PERFORMANCE           |          |       |       |       |         |
-| LO to RF                        |          | 34    | 41    |       | dB      |
-| LO to IFx 1                     |          |       | 55    |       | dB      |
-| RF to IF 1                      |          |       | 34    |       | dB      |
-| RETURN LOSS PERFORMANCE 1       |          |       |       |       |         |
-| RF                              |          |       | 14    |       | dB      |
-| LO                              |          |       | 11    |       | dB      |
-| IFx                             |          |       | 20    |       | dB      |
+| Parameter | Symbol | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| FREQUENCY |  |  |  |  |  |
+| Radio | RF | 32 |  | 42 | GHz |
+| LO | f LO | 32 |  | 42 | GHz |
+| Intermediate | IF | DC |  | 5 | GHz |
+| LO DRIVE LEVEL |  | 16 | 18 | 20 | dBm |
+| RF PERFORMANCE AS DOWNCONVERTER |  |  |  |  |  |
+| Conversion Loss |  |  | 13 | 15.5 | dB |
+| Image Rejection |  | 12 | 18 |  | dBc |
+| Single-Sideband Noise Figure | SSB NF |  | 16 |  | dB |
+| Input Third-Order Intercept | IP3 | 17 | 24 |  | dBm |
+| Input 1 dB Compression Point | P1dB |  | 16 |  | dBm |
+| Input Second-Order Intercept | IP2 |  | 46 |  | dBm |
+| Amplitude Balance 1 |  |  | ±3 |  | dB |
+| Phase Balance 1 |  |  | ±11 |  | Degrees |
+| RF PERFORMANCE AS UPCONVERTER |  |  |  |  |  |
+| Conversion Loss |  |  | 8 |  | dB |
+| Sideband Rejection |  |  | 15 |  | dBc |
+| Input Third-Order Intercept | IP3 |  | 17 |  | dBm |
+| Input 1 dB Compression Point | P1dB |  | 12 |  | dBm |
+| ISOLATION PERFORMANCE |  |  |  |  |  |
+| LO to RF |  | 34 | 41 |  | dB |
+| LO to IFx 1 |  |  | 55 |  | dB |
+| RF to IF 1 |  |  | 34 |  | dB |
+| RETURN LOSS PERFORMANCE 1 |  |  |  |  |  |
+| RF |  |  | 14 |  | dB |
+| LO |  |  | 11 |  | dB |
+| IFx |  |  | 20 |  | dB |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 3.
 
-| Parameter                                                                   | Rating          |
-|-----------------------------------------------------------------------------|-----------------|
-| RF Input Power                                                              | 23dBm           |
-| LO Input Power                                                              | 23dBm           |
-| IF Input Power                                                              | 23dBm           |
-| IF Source or Sink Current                                                   | 3mA             |
-| Continuous Power Dissipation, P DISS (T A =85°C, Derate7.2mW/°CAbove85°C) 1 | 647mW           |
-| Maximum Junction Temperature (T J )                                         | 175°C           |
-| Operating Temperature Range                                                 | -55°C to +85°C  |
-| Storage Temperature Range                                                   | -65°C to +150°C |
-| Electrostatic Discharge Sensitivity                                         |                 |
-| HumanBody Model                                                             | 4000V           |
-| Field Induced Charged Device Model                                          | 1250V           |
+| Parameter | Rating |
+| - | - |
+| RF Input Power | 23dBm |
+| LO Input Power | 23dBm |
+| IF Input Power | 23dBm |
+| IF Source or Sink Current | 3mA |
+| Continuous Power Dissipation, P DISS (T A =85°C, Derate7.2mW/°CAbove85°C) 1 | 647mW |
+| Maximum Junction Temperature (T J ) | 175°C |
+| Operating Temperature Range | -55°C to +85°C |
+| Storage Temperature Range | -65°C to +150°C |
+| Electrostatic Discharge Sensitivity |  |
+| HumanBody Model | 4000V |
+| Field Induced Charged Device Model | 1250V |
 
 1 PDISS is a theoretical number calculated by (TJ - 85°C)/θJC.
 
@@ -218,9 +218,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 4. Thermal Resistance
 
-| PackageType   |   θ JC | Unit   |
-|---------------|--------|--------|
-| C-7-6         |    139 | °C/W   |
+| PackageType | θ JC | Unit |
+| - | - | - |
+| C-7-6 | 139 | °C/W |
 
 ## ESD CAUTION
 
@@ -232,12 +232,12 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 Figure 2. Pin Configuration
 
-| Pin No.             | Mnemonic   | Description                                                                                                                                                                                                                                                                                                                                           |
-|---------------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1                   | LO         | LO Input. This pin is ac-coupled and matched to 50 Ω. See Figure 3 for the interface schematic.                                                                                                                                                                                                                                                       |
-| 2, 3, 5, Die Bottom | GND        | Ground Connections. These pins and the die bottom must be connected to RF and dc ground. See Figure 4 for the interface schematic.                                                                                                                                                                                                                    |
-| 4                   | RF         | RF Input/Output. This pin is ac-coupled and matched to 50 Ω. See Figure 5 for the interface schematic.                                                                                                                                                                                                                                                |
-| 6, 7                | IF1, IF2   | First and Second Quadrature IF Input/Output Pins. These pins are dc-coupled. For applications not requiring operation to dc, use an off-chip dc blocking capacitor. For operations to dc, these pins must not source or sink more than 3 mAof current. Otherwise, the device may not function and may fail. See Figure 6 for the interface schematic. |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | LO | LO Input. This pin is ac-coupled and matched to 50 Ω. See Figure 3 for the interface schematic. |
+| 2, 3, 5, Die Bottom | GND | Ground Connections. These pins and the die bottom must be connected to RF and dc ground. See Figure 4 for the interface schematic. |
+| 4 | RF | RF Input/Output. This pin is ac-coupled and matched to 50 Ω. See Figure 5 for the interface schematic. |
+| 6, 7 | IF1, IF2 | First and Second Quadrature IF Input/Output Pins. These pins are dc-coupled. For applications not requiring operation to dc, use an off-chip dc blocking capacitor. For operations to dc, these pins must not source or sink more than 3 mAof current. Otherwise, the device may not function and may fail. See Figure 6 for the interface schematic. |
 
 ## Table 5. Pin Function Descriptions
 
@@ -463,75 +463,75 @@ Mixer spurious products are measured in dBc from the IF output power level, unle
 
 IF = 100 MHz, RF = 20,000 MHz, LO = 19,900 MHz, RF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|      |    | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      | 1      | 2      | 3      | 4      | 5      |
-| M×RF |  0 | N/A    | 6      | 39     | N/A    | N/A    | N/A    |
-| M×RF |  1 | 6      | 0      | 37     | 5      | N/A    | N/A    |
-| M×RF |  2 | 60     | 66     | 64     | 80     | 67     | N/A    |
-| M×RF |  3 | N/A    | 70     | 78     | 66     | 79     | 70     |
-| M×RF |  4 | N/A    | N/A    | 71     | 79     | 95     | 78     |
-| M×RF |  5 | N/A    | N/A    | N/A    | 71     | 82     | 92     |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×RF | 0 | N/A | 6 | 39 | N/A | N/A | N/A |
+| M×RF | 1 | 6 | 0 | 37 | 5 | N/A | N/A |
+| M×RF | 2 | 60 | 66 | 64 | 80 | 67 | N/A |
+| M×RF | 3 | N/A | 70 | 78 | 66 | 79 | 70 |
+| M×RF | 4 | N/A | N/A | 71 | 79 | 95 | 78 |
+| M×RF | 5 | N/A | N/A | N/A | 71 | 82 | 92 |
 
 IF = 100 MHz, RF = 30,000 MHz, LO = 29,900 MHz, RF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|      |    | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      | 1      | 2      | 3      | 4      | 5      |
-| M×RF |  0 | N/A    | 12     | N/A    | N/A    | N/A    | N/A    |
-| M×RF |  1 | 9      | 0      | 42     | N/A    | N/A    | N/A    |
-| M×RF |  2 | N/A    | 75     | 71     | 74     | N/A    | N/A    |
-| M×RF |  3 | N/A    | N/A    | 77     | 84     | 75     | N/A    |
-| M×RF |  4 | N/A    | N/A    | N/A    | 77     | 95     | 77     |
-| M×RF |  5 | N/A    | N/A    | N/A    | N/A    | 76     | 95     |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×RF | 0 | N/A | 12 | N/A | N/A | N/A | N/A |
+| M×RF | 1 | 9 | 0 | 42 | N/A | N/A | N/A |
+| M×RF | 2 | N/A | 75 | 71 | 74 | N/A | N/A |
+| M×RF | 3 | N/A | N/A | 77 | 84 | 75 | N/A |
+| M×RF | 4 | N/A | N/A | N/A | 77 | 95 | 77 |
+| M×RF | 5 | N/A | N/A | N/A | N/A | 76 | 95 |
 
 IF = 100 MHz, RF = 40,000 MHz, LO = 39,900 MHz, RF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|      |    | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      | 1      | 2      | 3      | 4      | 5      |
-| M×RF |  0 | N/A    | 8      | N/A    | N/A    | N/A    | N/A    |
-| M×RF |  1 | 3      | 0      | 28     | N/A    | N/A    | N/A    |
-| M×RF |  2 | N/A    | 67     | 58     | 67     | N/A    | N/A    |
-| M×RF |  3 | N/A    | N/A    | 68     | 74     | 66     | N/A    |
-| M×RF |  4 | N/A    | N/A    | N/A    | 68     | 90     | 67     |
-| M×RF |  5 | N/A    | N/A    | N/A    | N/A    | 68     | 92     |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×RF | 0 | N/A | 8 | N/A | N/A | N/A | N/A |
+| M×RF | 1 | 3 | 0 | 28 | N/A | N/A | N/A |
+| M×RF | 2 | N/A | 67 | 58 | 67 | N/A | N/A |
+| M×RF | 3 | N/A | N/A | 68 | 74 | 66 | N/A |
+| M×RF | 4 | N/A | N/A | N/A | 68 | 90 | 67 |
+| M×RF | 5 | N/A | N/A | N/A | N/A | 68 | 92 |
 
 IF = 100 MHz, RF = 20,000 MHz, LO = 20,100 MHz, RF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|      |    | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      | 1      | 2      | 3      | 4      | 5      |
-| M×RF |  0 | N/A    | 6      | 32     | N/A    | N/A    | N/A    |
-| M×RF |  1 | 6      | 0      | 40     | 59     | N/A    | N/A    |
-| M×RF |  2 | 59     | 66     | 64     | 77     | 68     | N/A    |
-| M×RF |  3 | N/A    | 69     | 79     | 65     | 78     | 68     |
-| M×RF |  4 | N/A    | N/A    | 68     | 78     | 95     | 81     |
-| M×RF |  5 | N/A    | N/A    | N/A    | 70     | 81     | 94     |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×RF | 0 | N/A | 6 | 32 | N/A | N/A | N/A |
+| M×RF | 1 | 6 | 0 | 40 | 59 | N/A | N/A |
+| M×RF | 2 | 59 | 66 | 64 | 77 | 68 | N/A |
+| M×RF | 3 | N/A | 69 | 79 | 65 | 78 | 68 |
+| M×RF | 4 | N/A | N/A | 68 | 78 | 95 | 81 |
+| M×RF | 5 | N/A | N/A | N/A | 70 | 81 | 94 |
 
 IF = 100 MHz, RF = 30,000 MHz, LO = 31.100 MHz, RF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|      |    | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      | 1      | 2      | 3      | 4      | 5      |
-| M×RF |  0 | N/A    | 13     | N/A    | N/A    | N/A    | N/A    |
-| M×RF |  1 | 8      | 0      | 39     | N/A    | N/A    | N/A    |
-| M×RF |  2 | N/A    | 76     | 68     | 76     | N/A    | N/A    |
-| M×RF |  3 | N/A    | N/A    | 77     | 87     | 76     | N/A    |
-| M×RF |  4 | N/A    | N/A    | N/A    | 75     | 97     | 75     |
-| M×RF |  5 | N/A    | N/A    | N/A    | N/A    | 78     | 96     |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×RF | 0 | N/A | 13 | N/A | N/A | N/A | N/A |
+| M×RF | 1 | 8 | 0 | 39 | N/A | N/A | N/A |
+| M×RF | 2 | N/A | 76 | 68 | 76 | N/A | N/A |
+| M×RF | 3 | N/A | N/A | 77 | 87 | 76 | N/A |
+| M×RF | 4 | N/A | N/A | N/A | 75 | 97 | 75 |
+| M×RF | 5 | N/A | N/A | N/A | N/A | 78 | 96 |
 
 IF = 100 MHz, RF = 40,000 MHz, LO = 40,100 MHz, RF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|    | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   | N×LO   |
-|----|--------|--------|--------|--------|--------|--------|
-|    | 0      | 1      | 2      | 3      | 4      | 5      |
-|  0 | N/A    | 8      | N/A    | N/A    | N/A    | N/A    |
-|  1 | 1      | 0      | 28     | N/A    | N/A    | N/A    |
-|  2 | N/A    | 67     | 57     | 65     | N/A    | N/A    |
-|  3 | N/A    | N/A    | 68     | 67     | 66     | N/A    |
-|  4 | N/A    | N/A    | N/A    | 67     | 83     | 66     |
-|  5 | N/A    | N/A    | N/A    | N/A    | 67     | 90     |
+|  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - |
+|  | 0 | 1 | 2 | 3 | 4 | 5 |
+| 0 | N/A | 8 | N/A | N/A | N/A | N/A |
+| 1 | 1 | 0 | 28 | N/A | N/A | N/A |
+| 2 | N/A | 67 | 57 | 65 | N/A | N/A |
+| 3 | N/A | N/A | 68 | 67 | 66 | N/A |
+| 4 | N/A | N/A | N/A | 67 | 83 | 66 |
+| 5 | N/A | N/A | N/A | N/A | 67 | 90 |
 
 ## Upconverter M × N Spurious Outputs
 
@@ -539,105 +539,105 @@ Mixer spurious products are measured in dBc from the RF output power level, unle
 
 IF = 100 MHz, RF = 20,000 MHz, LO = 19,900 MHz, IF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|      |    | N×LO   |   N×LO |   N×LO | N×LO   | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      |      1 |      2 | 3      | 4      | 5      |
-| M×IF | -5 | 95     |     79 |     70 | N/A    | N/A    | N/A    |
-| M×IF | -4 | 93     |     79 |     67 | N/A    | N/A    | N/A    |
-| M×IF | -3 | 94     |     67 |     69 | N/A    | N/A    | N/A    |
-| M×IF | -2 | 75     |     44 |     67 | N/A    | N/A    | N/A    |
-| M×IF | -1 | 39     |      0 |     27 | N/A    | N/A    | N/A    |
-| M×IF |  0 | N/A    |      4 |     22 | N/A    | N/A    | N/A    |
-| M×IF | +1 | 39     |      0 |     27 | N/A    | N/A    | N/A    |
-| M×IF | +2 | 75     |     43 |     61 | N/A    | N/A    | N/A    |
-| M×IF | +3 | 96     |     68 |     70 | N/A    | N/A    | N/A    |
-| M×IF | +4 | 94     |     80 |     69 | N/A    | N/A    | N/A    |
-| M×IF | +5 | 93     |     78 |     70 | N/A    | N/A    | N/A    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×IF | -5 | 95 | 79 | 70 | N/A | N/A | N/A |
+| M×IF | -4 | 93 | 79 | 67 | N/A | N/A | N/A |
+| M×IF | -3 | 94 | 67 | 69 | N/A | N/A | N/A |
+| M×IF | -2 | 75 | 44 | 67 | N/A | N/A | N/A |
+| M×IF | -1 | 39 | 0 | 27 | N/A | N/A | N/A |
+| M×IF | 0 | N/A | 4 | 22 | N/A | N/A | N/A |
+| M×IF | +1 | 39 | 0 | 27 | N/A | N/A | N/A |
+| M×IF | +2 | 75 | 43 | 61 | N/A | N/A | N/A |
+| M×IF | +3 | 96 | 68 | 70 | N/A | N/A | N/A |
+| M×IF | +4 | 94 | 80 | 69 | N/A | N/A | N/A |
+| M×IF | +5 | 93 | 78 | 70 | N/A | N/A | N/A |
 
 IF = 100 MHz, RF = 30,000 MHz, LO = 29,900 MHz, IF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|      |    | N×LO   |   N×LO | N×LO   | N×LO   | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      |      1 | 2      | 3      | 4      | 5      |
-| M×IF | -5 | 94     |     77 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -4 | 92     |     77 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -3 | 97     |     64 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -2 | 78     |     44 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -1 | 40     |      0 | N/A    | N/A    | N/A    | N/A    |
-| M×IF |  0 | N/A    |      2 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +1 | 40     |      0 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +2 | 78     |     45 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +3 | 96     |     65 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +4 | 93     |     72 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +5 | 95     |     74 | N/A    | N/A    | N/A    | N/A    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×IF | -5 | 94 | 77 | N/A | N/A | N/A | N/A |
+| M×IF | -4 | 92 | 77 | N/A | N/A | N/A | N/A |
+| M×IF | -3 | 97 | 64 | N/A | N/A | N/A | N/A |
+| M×IF | -2 | 78 | 44 | N/A | N/A | N/A | N/A |
+| M×IF | -1 | 40 | 0 | N/A | N/A | N/A | N/A |
+| M×IF | 0 | N/A | 2 | N/A | N/A | N/A | N/A |
+| M×IF | +1 | 40 | 0 | N/A | N/A | N/A | N/A |
+| M×IF | +2 | 78 | 45 | N/A | N/A | N/A | N/A |
+| M×IF | +3 | 96 | 65 | N/A | N/A | N/A | N/A |
+| M×IF | +4 | 93 | 72 | N/A | N/A | N/A | N/A |
+| M×IF | +5 | 95 | 74 | N/A | N/A | N/A | N/A |
 
 IF = 100 MHz, RF = 40,000 MHz, LO = 39,900 MHz, IF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|      |    | N×LO   |   N×LO | N×LO   | N×LO   | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      |      1 | 2      | 3      | 4      | 5      |
-| M×IF | -5 | +93    |    +70 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -4 | +94    |    +69 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -3 | +92    |    +61 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -2 | +77    |    +45 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -1 | +38    |      0 | N/A    | N/A    | N/A    | N/A    |
-| M×IF |  0 | N/A    |     -3 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +1 | +38    |      0 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +2 | +77    |    +43 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +3 | +94    |    +59 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +4 | +92    |    +68 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +5 | +93    |    +67 | N/A    | N/A    | N/A    | N/A    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×IF | -5 | +93 | +70 | N/A | N/A | N/A | N/A |
+| M×IF | -4 | +94 | +69 | N/A | N/A | N/A | N/A |
+| M×IF | -3 | +92 | +61 | N/A | N/A | N/A | N/A |
+| M×IF | -2 | +77 | +45 | N/A | N/A | N/A | N/A |
+| M×IF | -1 | +38 | 0 | N/A | N/A | N/A | N/A |
+| M×IF | 0 | N/A | -3 | N/A | N/A | N/A | N/A |
+| M×IF | +1 | +38 | 0 | N/A | N/A | N/A | N/A |
+| M×IF | +2 | +77 | +43 | N/A | N/A | N/A | N/A |
+| M×IF | +3 | +94 | +59 | N/A | N/A | N/A | N/A |
+| M×IF | +4 | +92 | +68 | N/A | N/A | N/A | N/A |
+| M×IF | +5 | +93 | +67 | N/A | N/A | N/A | N/A |
 
 IF = 100 MHz, RF = 20,000 MHz, LO = 20,100 MHz, IF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|      |    | N×LO   |   N×LO |   N×LO | N×LO   | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      |      1 |      2 | 3      | 4      | 5      |
-| M×IF | -5 | 93     |     80 |     73 | N/A    | N/A    | N/A    |
-| M×IF | -4 | 94     |     80 |     70 | N/A    | N/A    | N/A    |
-| M×IF | -3 | 95     |     67 |     68 | N/A    | N/A    | N/A    |
-| M×IF | -2 | 71     |     44 |     64 | N/A    | N/A    | N/A    |
-| M×IF | -1 | 39     |      0 |     27 | N/A    | N/A    | N/A    |
-| M×IF |  0 | N/A    |      4 |     19 | N/A    | N/A    | N/A    |
-| M×IF | +1 | 39     |      0 |     26 | N/A    | N/A    | N/A    |
-| M×IF | +2 | 70     |     43 |     59 | N/A    | N/A    | N/A    |
-| M×IF | +3 | 95     |     69 |     71 | N/A    | N/A    | N/A    |
-| M×IF | +4 | 95     |     80 |     71 | N/A    | N/A    | N/A    |
-| M×IF | +5 | 96     |     81 |     70 | N/A    | N/A    | N/A    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×IF | -5 | 93 | 80 | 73 | N/A | N/A | N/A |
+| M×IF | -4 | 94 | 80 | 70 | N/A | N/A | N/A |
+| M×IF | -3 | 95 | 67 | 68 | N/A | N/A | N/A |
+| M×IF | -2 | 71 | 44 | 64 | N/A | N/A | N/A |
+| M×IF | -1 | 39 | 0 | 27 | N/A | N/A | N/A |
+| M×IF | 0 | N/A | 4 | 19 | N/A | N/A | N/A |
+| M×IF | +1 | 39 | 0 | 26 | N/A | N/A | N/A |
+| M×IF | +2 | 70 | 43 | 59 | N/A | N/A | N/A |
+| M×IF | +3 | 95 | 69 | 71 | N/A | N/A | N/A |
+| M×IF | +4 | 95 | 80 | 71 | N/A | N/A | N/A |
+| M×IF | +5 | 96 | 81 | 70 | N/A | N/A | N/A |
 
 IF = 100 MHz, RF = 30,000 MHz, LO = 30,100 MHz, IF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|      |    | N×LO   |   N×LO | N×LO   | N×LO   | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      |      1 | 2      | 3      | 4      | 5      |
-| M×IF | -5 | 94     |     74 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -4 | 98     |     74 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -3 | 96     |     64 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -2 | 79     |     44 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -1 | 41     |      0 | N/A    | N/A    | N/A    | N/A    |
-| M×IF |  0 | N/A    |      1 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +1 | 41     |      0 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +2 | 79     |     44 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +3 | 96     |     66 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +4 | 97     |     75 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +5 | 95     |     74 | N/A    | N/A    | N/A    | N/A    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×IF | -5 | 94 | 74 | N/A | N/A | N/A | N/A |
+| M×IF | -4 | 98 | 74 | N/A | N/A | N/A | N/A |
+| M×IF | -3 | 96 | 64 | N/A | N/A | N/A | N/A |
+| M×IF | -2 | 79 | 44 | N/A | N/A | N/A | N/A |
+| M×IF | -1 | 41 | 0 | N/A | N/A | N/A | N/A |
+| M×IF | 0 | N/A | 1 | N/A | N/A | N/A | N/A |
+| M×IF | +1 | 41 | 0 | N/A | N/A | N/A | N/A |
+| M×IF | +2 | 79 | 44 | N/A | N/A | N/A | N/A |
+| M×IF | +3 | 96 | 66 | N/A | N/A | N/A | N/A |
+| M×IF | +4 | 97 | 75 | N/A | N/A | N/A | N/A |
+| M×IF | +5 | 95 | 74 | N/A | N/A | N/A | N/A |
 
 IF = 100 MHz, RF = 40,000 MHz, LO = 40,100 MHz, IF power = -10 dBm, LO power = 18 dBm, and TA = 25°C.
 
-|      |    | N×LO   |   N×LO | N×LO   | N×LO   | N×LO   | N×LO   |
-|------|----|--------|--------|--------|--------|--------|--------|
-|      |    | 0      |      1 | 2      | 3      | 4      | 5      |
-| M×IF | -5 | +93    |    +68 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -4 | +94    |    +70 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -3 | +95    |    +62 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -2 | +77    |    +45 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | -1 | +39    |      0 | N/A    | N/A    | N/A    | N/A    |
-| M×IF |  0 | N/A    |     -3 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +1 | +39    |      0 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +2 | +77    |    +42 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +3 | +95    |    +62 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +4 | +95    |    +70 | N/A    | N/A    | N/A    | N/A    |
-| M×IF | +5 | +94    |    +69 | N/A    | N/A    | N/A    | N/A    |
+|  |  | N×LO | N×LO | N×LO | N×LO | N×LO | N×LO |
+| - | - | - | - | - | - | - | - |
+|  |  | 0 | 1 | 2 | 3 | 4 | 5 |
+| M×IF | -5 | +93 | +68 | N/A | N/A | N/A | N/A |
+| M×IF | -4 | +94 | +70 | N/A | N/A | N/A | N/A |
+| M×IF | -3 | +95 | +62 | N/A | N/A | N/A | N/A |
+| M×IF | -2 | +77 | +45 | N/A | N/A | N/A | N/A |
+| M×IF | -1 | +39 | 0 | N/A | N/A | N/A | N/A |
+| M×IF | 0 | N/A | -3 | N/A | N/A | N/A | N/A |
+| M×IF | +1 | +39 | 0 | N/A | N/A | N/A | N/A |
+| M×IF | +2 | +77 | +42 | N/A | N/A | N/A | N/A |
+| M×IF | +3 | +95 | +62 | N/A | N/A | N/A | N/A |
+| M×IF | +4 | +95 | +70 | N/A | N/A | N/A | N/A |
+| M×IF | +5 | +94 | +69 | N/A | N/A | N/A | N/A |
 
 ## THEORY OF OPERATION
 
@@ -729,10 +729,10 @@ RF bonds made with 0.003 in. × 0.0005 in. gold ribbon are recommended for the R
 
 Figure 52. 7-Pad Bare Die [CHIP] (C-7-6) Dimensions shown in millimeters
 
-| Model 1    | Temperature Range   | Package Description   | Package Option   |
-|------------|---------------------|-----------------------|------------------|
-| HMC8192    | -55°C to +85°C      | 7-Pad Bare Die [CHIP] | C-7-6            |
-| HMC8192-SX | -55°C to +85°C      | 7-Pad Bare Die [CHIP] | C-7-6            |
+| Model 1 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC8192 | -55°C to +85°C | 7-Pad Bare Die [CHIP] | C-7-6 |
+| HMC8192-SX | -55°C to +85°C | 7-Pad Bare Die [CHIP] | C-7-6 |
 
 ## ORDERING GUIDE
 

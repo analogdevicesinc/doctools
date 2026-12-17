@@ -1,8 +1,8 @@
 <!-- lastmod 2024-01-23 -->
 <!-- image -->
 
-| REVISIONS   |
-|-------------|
+| REVISIONS |
+| - |
 
 1. SCOPE
 2. 1.1  Scope.  This drawing documents two product assurance class levels consisting of high reliability (device class Q and M) and space application (device class V).  A choice of case outlines and lead finishes are available and are reflected in the Part or Identifying Number (PIN).  When available, a choice of Radiation Hardness Assurance (RHA) levels is reflected in the PIN.
@@ -13,11 +13,11 @@
 
 <!-- image -->
 
-|   Device type | Generic number   | Circuit function                                              |
-|---------------|------------------|---------------------------------------------------------------|
-|            01 | OP-27B           | Low noise precision operational amplifier                     |
-|            02 | OP-27A           | Radiation hardened, low noise precision operational amplifier |
-|            03 | OP-27A           | Radiation hardened, low noise precision operational amplifier |
+| Device type | Generic number | Circuit function |
+| - | - | - |
+| 01 | OP-27B | Low noise precision operational amplifier |
+| 02 | OP-27A | Radiation hardened, low noise precision operational amplifier |
+| 03 | OP-27A | Radiation hardened, low noise precision operational amplifier |
 
 ## Device class
 
@@ -34,20 +34,20 @@ Certification and qualification to MIL-PRF-38535
 - 1.2.4  Case outline(s).  The case outline(s) are as designated in MIL-STD-1835 and as follows:
 - 1.2.5  Lead finish.  The lead finish is as specified in MIL-PRF-38535 for device classes Q and V or MIL-PRF-38535, appendix A for device class M.
 
-| Outline letter   | Descriptive designator   |   Terminals | Package style                |
-|------------------|--------------------------|-------------|------------------------------|
-| G                | MACY1-X8                 |           8 | Can                          |
-| H                | GDFP1-F10 or CDFP2-F10   |          10 | Flat pack                    |
-| P                | GDIP1-T8 or CDIP2-T8     |           8 | Dual-in-line                 |
-| 2                | CQCC1-N20                |          20 | Square leadless chip carrier |
+| Outline letter | Descriptive designator | Terminals | Package style |
+| - | - | - | - |
+| G | MACY1-X8 | 8 | Can |
+| H | GDFP1-F10 or CDFP2-F10 | 10 | Flat pack |
+| P | GDIP1-T8 or CDIP2-T8 | 8 | Dual-in-line |
+| 2 | CQCC1-N20 | 20 | Square leadless chip carrier |
 
 ## STANDARD MICROCIRCUIT DRAWING
 
 DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990
 
-| SIZE A   |                  | 5962-94680   |
-|----------|------------------|--------------|
-|          | REVISION LEVEL F | SHEET 2      |
+| SIZE A |  | 5962-94680 |
+| - | - | - |
+|  | REVISION LEVEL F | SHEET 2 |
 
 ## 1.3  Absolute maximum ratings.  1/
 
@@ -139,9 +139,9 @@ Maximum total dose available (dose rate  10 mrads(Si)/s) ....................
 
 5/ For device type 03, radiation end point limits for the noted parameters are guaranteed for the conditions specified in MIL-STD-883, test method 1019, condition D.
 
-| STANDARD MICROCIRCUIT DRAWING                   | SIZE A   |                  | 5962-94680   |
-|-------------------------------------------------|----------|------------------|--------------|
-| DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990 |          | REVISION LEVEL F | SHEET 3      |
+| STANDARD MICROCIRCUIT DRAWING | SIZE A |  | 5962-94680 |
+| - | - | - | - |
+| DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990 |  | REVISION LEVEL F | SHEET 3 |
 
 ## 2.  APPLICABLE DOCUMENTS
 
@@ -191,40 +191,40 @@ Standard Microcircuit Drawings.
 
 DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990
 
-| SIZE A   |                  | 5962-94680   |
-|----------|------------------|--------------|
-|          | REVISION LEVEL F | SHEET 4      |
+| SIZE A |  | 5962-94680 |
+| - | - | - |
+|  | REVISION LEVEL F | SHEET 4 |
 
-| TABLE I. Electrical performance characteristics.   | TABLE I. Electrical performance characteristics.   | TABLE I. Electrical performance characteristics.                       | TABLE I. Electrical performance characteristics.                       | TABLE I. Electrical performance characteristics.   | TABLE I. Electrical performance characteristics.   | TABLE I. Electrical performance characteristics.   | TABLE I. Electrical performance characteristics.   |
-|----------------------------------------------------|----------------------------------------------------|------------------------------------------------------------------------|------------------------------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
-| Test                                               | Symbol                                             | Conditions 1/ 2/ 3/ -55  C  TA  +125  C unless otherwise specified | Conditions 1/ 2/ 3/ -55  C  TA  +125  C unless otherwise specified | Group A subgroups                                  | Device type                                        | Limits 4/                                          | Unit                                               |
-|                                                    |                                                    |                                                                        |                                                                        |                                                    |                                                    | Min Max                                            |                                                    |
-| Input offset voltage                               | VOS                                                |                                                                        |                                                                        | 1                                                  | 01                                                 |                                                    | 60  V                                             |
-|                                                    |                                                    |                                                                        |                                                                        | 2, 3                                               |                                                    |                                                    | 200                                                |
-|                                                    |                                                    |                                                                        |                                                                        | 1                                                  | 02, 03                                             | -25 25                                             |                                                    |
-|                                                    |                                                    |                                                                        |                                                                        | 2, 3                                               |                                                    | -60                                                | 60                                                 |
-|                                                    |                                                    |                                                                        | M,D,P,L,R                                                              | 1                                                  | 02                                                 | -100                                               | 100                                                |
-|                                                    |                                                    |                                                                        | M,D,P,L                                                                | 1                                                  | 03                                                 | -100                                               | 100                                                |
-| Average input offset 5/                            | TCVOS                                              | TA = +125  C, -55  C                                                 | TA = +125  C, -55  C                                                 | 2, 3                                               | 01                                                 |                                                    | 1.3  V/  C                                       |
-| voltage                                            |                                                    |                                                                        |                                                                        | 2, 3                                               | 02, 03                                             | -0.6                                               | 0.6                                                |
-| Input offset current                               | IOS                                                |                                                                        |                                                                        | 1                                                  | 01                                                 |                                                    | 50 nA                                              |
-|                                                    |                                                    |                                                                        |                                                                        | 2, 3                                               |                                                    |                                                    | 85                                                 |
-|                                                    |                                                    |                                                                        |                                                                        | 1                                                  | 02, 03                                             | -35                                                | +35                                                |
-|                                                    |                                                    |                                                                        |                                                                        | 2, 3                                               |                                                    | -50                                                | +50                                                |
-|                                                    |                                                    |                                                                        | M,D,P,L,R                                                              | 1                                                  | 02                                                 | -100                                               | 100                                                |
-|                                                    |                                                    |                                                                        | M,D,P,L                                                                | 1                                                  | 03                                                 | -100                                               | 100                                                |
-|                                                    | IB                                                 |                                                                        |                                                                        | 2, 3                                               |                                                    | -95                                                |                                                    |
-|                                                    |                                                    |                                                                        |                                                                        |                                                    |                                                    |                                                    | +95                                                |
-|                                                    |                                                    |                                                                        |                                                                        | 1                                                  | 02, 03                                             | -40                                                | +40                                                |
-|                                                    |                                                    |                                                                        |                                                                        | 2, 3                                               |                                                    | -60                                                | +60                                                |
-|                                                    |                                                    |                                                                        | M,D,P,L,R                                                              | 1                                                  | 02                                                 | -1000                                              | 1000                                               |
-|                                                    |                                                    |                                                                        | M,D,P,L                                                                | 1                                                  | 03                                                 | -1000                                              | 1000                                               |
-| Input voltage range                                | IVR                                                | 5/ 6/                                                                  | 5/ 6/                                                                  | 1                                                  | 01, 02,                                            | -11                                                | +11 V                                              |
-|                                                    |                                                    |                                                                        |                                                                        | 2, 3                                               | 03                                                 | -10.3                                              | +10.3                                              |
-| Power supply rejection 5/                          | PSRR                                               | VS =  4 V to  18 V                                                   | VS =  4 V to  18 V                                                   | 1                                                  | 01                                                 |                                                    | 10  V/V                                           |
-| ratio                                              |                                                    | VS =  4.5 V to  18 V                                                 | VS =  4.5 V to  18 V                                                 | 2, 3                                               |                                                    |                                                    | 20                                                 |
-|                                                    |                                                    | VS =  4 V to  18 V                                                   | VS =  4 V to  18 V                                                   | 1                                                  | 02, 03                                             |                                                    | 10                                                 |
-|                                                    |                                                    | VS =  4.5 V to  18 V                                                 | VS =  4.5 V to  18 V                                                 | 2, 3                                               |                                                    |                                                    | 16                                                 |
+| TABLE I. Electrical performance characteristics. | TABLE I. Electrical performance characteristics. | TABLE I. Electrical performance characteristics. | TABLE I. Electrical performance characteristics. | TABLE I. Electrical performance characteristics. | TABLE I. Electrical performance characteristics. | TABLE I. Electrical performance characteristics. | TABLE I. Electrical performance characteristics. |
+| - | - | - | - | - | - | - | - |
+| Test | Symbol | Conditions 1/ 2/ 3/ -55  C  TA  +125  C unless otherwise specified | Conditions 1/ 2/ 3/ -55  C  TA  +125  C unless otherwise specified | Group A subgroups | Device type | Limits 4/ | Unit |
+|  |  |  |  |  |  | Min Max |  |
+| Input offset voltage | VOS |  |  | 1 | 01 |  | 60  V |
+|  |  |  |  | 2, 3 |  |  | 200 |
+|  |  |  |  | 1 | 02, 03 | -25 25 |  |
+|  |  |  |  | 2, 3 |  | -60 | 60 |
+|  |  |  | M,D,P,L,R | 1 | 02 | -100 | 100 |
+|  |  |  | M,D,P,L | 1 | 03 | -100 | 100 |
+| Average input offset 5/ | TCVOS | TA = +125  C, -55  C | TA = +125  C, -55  C | 2, 3 | 01 |  | 1.3  V/  C |
+| voltage |  |  |  | 2, 3 | 02, 03 | -0.6 | 0.6 |
+| Input offset current | IOS |  |  | 1 | 01 |  | 50 nA |
+|  |  |  |  | 2, 3 |  |  | 85 |
+|  |  |  |  | 1 | 02, 03 | -35 | +35 |
+|  |  |  |  | 2, 3 |  | -50 | +50 |
+|  |  |  | M,D,P,L,R | 1 | 02 | -100 | 100 |
+|  |  |  | M,D,P,L | 1 | 03 | -100 | 100 |
+|  | IB |  |  | 2, 3 |  | -95 |  |
+|  |  |  |  |  |  |  | +95 |
+|  |  |  |  | 1 | 02, 03 | -40 | +40 |
+|  |  |  |  | 2, 3 |  | -60 | +60 |
+|  |  |  | M,D,P,L,R | 1 | 02 | -1000 | 1000 |
+|  |  |  | M,D,P,L | 1 | 03 | -1000 | 1000 |
+| Input voltage range | IVR | 5/ 6/ | 5/ 6/ | 1 | 01, 02, | -11 | +11 V |
+|  |  |  |  | 2, 3 | 03 | -10.3 | +10.3 |
+| Power supply rejection 5/ | PSRR | VS =  4 V to  18 V | VS =  4 V to  18 V | 1 | 01 |  | 10  V/V |
+| ratio |  | VS =  4.5 V to  18 V | VS =  4.5 V to  18 V | 2, 3 |  |  | 20 |
+|  |  | VS =  4 V to  18 V | VS =  4 V to  18 V | 1 | 02, 03 |  | 10 |
+|  |  | VS =  4.5 V to  18 V | VS =  4.5 V to  18 V | 2, 3 |  |  | 16 |
 
 <!-- image -->
 
@@ -234,30 +234,30 @@ SIZE
 
 A
 
-| Test                         |       | Symbol   | Conditions 1/ 2/ 3/ -55  C  ￿ TA ￿  +125  C unless otherwise specified         | Group A subgroups   | Device type   | Limits 4/   | Limits 4/   | Unit   |
-|------------------------------|-------|----------|------------------------------------------------------------------------------------|---------------------|---------------|-------------|-------------|--------|
-|                              |       |          |                                                                                    |                     |               | Min         | Max         |        |
-| Output voltage swing         | 5/    | VOUT     | RL  2 k                                                                          | 1                   | 01            | -12         | +12         | V      |
-| Output voltage swing         |       | VOUT     | RL  600                                                                          |                     |               | -10         | +10         |        |
-| Output voltage swing         |       | VOUT     | RL  2 k                                                                          | 2, 3                |               | -11         | +11         |        |
-| Output voltage swing         |       | VOUT     | RL  2 k                                                                          | 1                   | 02, 03        | -12         | +12         |        |
-| Output voltage swing         |       | VOUT     | RL  600                                                                          |                     |               | -10         | +10         |        |
-| Output voltage swing         |       | VOUT     | RL  2 k                                                                          | 2, 3                |               | -11.5       | 11.5        |        |
-| Supply current               |       | IS       | No load, TA = +25  C                                                              | 1                   | 01, 02, 03    |             | 4.67        | mA     |
-| Supply current               |       | IS       | M,D,P,L,R                                                                          | 1                   | 02            |             | 4.7         |        |
-| Supply current               |       | IS       | M,D,P,L                                                                            | 1                   | 03            |             | 4.7         |        |
-| Power dissipation            | 5/    | PD       | No load, TA = +25  C                                                              | 1                   | 01, 02, 03    |             | 140         | mW     |
-| Offset adjustment range      | 5/    | VOS ADJ  | RPK = 10 k  , TA = +25  C                                                        | 1                   | 01, 02, 03    | -0.5        | +0.5        | mV     |
-| Output short-circuit current | 5/    | +ISC     | TA = 25  C                                                                        | 1                   | 01, 02, 03    |             | +70         | mA     |
-| Output short-circuit current |       | -ISC     | TA = 25  C                                                                        | 1                   | 01, 02, 03    | -70         |             |        |
-| Input noise voltage          | 5/ 7/ | EN       | fo = 1 Hz to 100 Hz, TA = +25  C                                                  | 4                   | 01, 02, 03    |             | 50          | nVRMS  |
-| Input noise current          | 5/ 7/ | IN       | fo = 1 Hz to 100 Hz, TA = +25  C                                                  | 4                   | 01, 02, 03    |             | 40          | pARMS  |
-| Slew rate 5/                 |       | SR       | VOUT =  5 V, RL  2 k  , CL = 100 pF, TA = +25  C, measured at -2.5 V to +2.5 V | 4                   | 01, 02, 03    | 1.7         |             | V/  s |
-| Gain bandwidth               | 5/    | GBW      | TA = +25  C                                                                       | 4                   | 01, 02, 03    | 5.0         |             | MHz    |
-| Common mode rejection ratio  | 5/    | CMRR     | VCM = IVR =  11 V                                                                 | 1                   | 01            | 106         |             | dB     |
-| Common mode rejection ratio  |       | CMRR     | VCM = IVR =  10.3 V                                                               | 2,3                 |               | 100         |             |        |
-| Common mode rejection ratio  |       | CMRR     | VCM = IVR =  11 V                                                                 | 1                   | 02, 03        | 114         |             |        |
-| Common mode rejection ratio  |       | CMRR     | VCM = IVR =  10.3 V                                                               | 2,3                 |               | 108         |             |        |
+| Test |  | Symbol | Conditions 1/ 2/ 3/ -55  C  ￿ TA ￿  +125  C unless otherwise specified | Group A subgroups | Device type | Limits 4/ | Limits 4/ | Unit |
+| - | - | - | - | - | - | - | - | - |
+|  |  |  |  |  |  | Min | Max |  |
+| Output voltage swing | 5/ | VOUT | RL  2 k  | 1 | 01 | -12 | +12 | V |
+| Output voltage swing |  | VOUT | RL  600  |  |  | -10 | +10 |  |
+| Output voltage swing |  | VOUT | RL  2 k  | 2, 3 |  | -11 | +11 |  |
+| Output voltage swing |  | VOUT | RL  2 k  | 1 | 02, 03 | -12 | +12 |  |
+| Output voltage swing |  | VOUT | RL  600  |  |  | -10 | +10 |  |
+| Output voltage swing |  | VOUT | RL  2 k  | 2, 3 |  | -11.5 | 11.5 |  |
+| Supply current |  | IS | No load, TA = +25  C | 1 | 01, 02, 03 |  | 4.67 | mA |
+| Supply current |  | IS | M,D,P,L,R | 1 | 02 |  | 4.7 |  |
+| Supply current |  | IS | M,D,P,L | 1 | 03 |  | 4.7 |  |
+| Power dissipation | 5/ | PD | No load, TA = +25  C | 1 | 01, 02, 03 |  | 140 | mW |
+| Offset adjustment range | 5/ | VOS ADJ | RPK = 10 k  , TA = +25  C | 1 | 01, 02, 03 | -0.5 | +0.5 | mV |
+| Output short-circuit current | 5/ | +ISC | TA = 25  C | 1 | 01, 02, 03 |  | +70 | mA |
+| Output short-circuit current |  | -ISC | TA = 25  C | 1 | 01, 02, 03 | -70 |  |  |
+| Input noise voltage | 5/ 7/ | EN | fo = 1 Hz to 100 Hz, TA = +25  C | 4 | 01, 02, 03 |  | 50 | nVRMS |
+| Input noise current | 5/ 7/ | IN | fo = 1 Hz to 100 Hz, TA = +25  C | 4 | 01, 02, 03 |  | 40 | pARMS |
+| Slew rate 5/ |  | SR | VOUT =  5 V, RL  2 k  , CL = 100 pF, TA = +25  C, measured at -2.5 V to +2.5 V | 4 | 01, 02, 03 | 1.7 |  | V/  s |
+| Gain bandwidth | 5/ | GBW | TA = +25  C | 4 | 01, 02, 03 | 5.0 |  | MHz |
+| Common mode rejection ratio | 5/ | CMRR | VCM = IVR =  11 V | 1 | 01 | 106 |  | dB |
+| Common mode rejection ratio |  | CMRR | VCM = IVR =  10.3 V | 2,3 |  | 100 |  |  |
+| Common mode rejection ratio |  | CMRR | VCM = IVR =  11 V | 1 | 02, 03 | 114 |  |  |
+| Common mode rejection ratio |  | CMRR | VCM = IVR =  10.3 V | 2,3 |  | 108 |  |  |
 
 See footnotes at end of table.
 
@@ -277,17 +277,17 @@ SHEET
 
 ## TABLE I.  Electrical performance characteristics - Continued.
 
-| Test                      | Symbol   | Conditions 1/ 2/ 3/ -55  C ￿  TA  ￿+125  C unless otherwise specified   | Group A subgroups   | Device type   | Limits 4/   | Limits 4/   | Unit   |
-|---------------------------|----------|-----------------------------------------------------------------------------|---------------------|---------------|-------------|-------------|--------|
-|                           |          |                                                                             |                     |               | Min         | Max         |        |
-| Large signal voltage gain | AVO      | VOUT =  10 V, RL  2 k                                                    | 1                   | 01            | 1000        |             | V/mV   |
-| Large signal voltage gain | AVO      | VOUT =  10 V, RL  600                                                    | 1                   | 01            | 800         |             | V/mV   |
-| Large signal voltage gain | AVO      | VOUT =  10 V, RL  2 k                                                    | 2,3                 | 01            | 500         |             | V/mV   |
-| Large signal voltage gain | AVO      | VOUT =  10 V, RL  2 k                                                    | 1                   | 02, 03        | 1000        |             | V/mV   |
-| Large signal voltage gain | AVO      | M,D,P,L,R                                                                   | 1                   | 02            | 100         |             | V/mV   |
-| Large signal voltage gain | AVO      | M,D,P,L                                                                     | 1                   | 03            | 100         |             | V/mV   |
-| Large signal voltage gain | AVO      | VOUT =  10 V, RL  600                                                    | 1                   | 02, 03        | 800         |             | V/mV   |
-| Large signal voltage gain | AVO      | VOUT =  10 V, RL  2 k                                                    | 2,3                 | 02, 03        | 600         |             | V/mV   |
+| Test | Symbol | Conditions 1/ 2/ 3/ -55  C ￿  TA  ￿+125  C unless otherwise specified | Group A subgroups | Device type | Limits 4/ | Limits 4/ | Unit |
+| - | - | - | - | - | - | - | - |
+|  |  |  |  |  | Min | Max |  |
+| Large signal voltage gain | AVO | VOUT =  10 V, RL  2 k  | 1 | 01 | 1000 |  | V/mV |
+| Large signal voltage gain | AVO | VOUT =  10 V, RL  600  | 1 | 01 | 800 |  | V/mV |
+| Large signal voltage gain | AVO | VOUT =  10 V, RL  2 k  | 2,3 | 01 | 500 |  | V/mV |
+| Large signal voltage gain | AVO | VOUT =  10 V, RL  2 k  | 1 | 02, 03 | 1000 |  | V/mV |
+| Large signal voltage gain | AVO | M,D,P,L,R | 1 | 02 | 100 |  | V/mV |
+| Large signal voltage gain | AVO | M,D,P,L | 1 | 03 | 100 |  | V/mV |
+| Large signal voltage gain | AVO | VOUT =  10 V, RL  600  | 1 | 02, 03 | 800 |  | V/mV |
+| Large signal voltage gain | AVO | VOUT =  10 V, RL  2 k  | 2,3 | 02, 03 | 600 |  | V/mV |
 
 - Device 03 supplied to this drawing have been characterized through all levels P and L of irradiation. However, device 02 is only tested at the 'R' level and device type 03 is only tested at the 'L' level.  Pre and Post irradiation values are identical unless otherwise specified in Table I.  When performing post irradiation electrical measurements for
 
@@ -304,34 +304,34 @@ any RHA level, TA = +25  C.
 
 DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990
 
-| SIZE A   |                  | 5962-94680   |
-|----------|------------------|--------------|
-|          | REVISION LEVEL F | SHEET 7      |
+| SIZE A |  | 5962-94680 |
+| - | - | - |
+|  | REVISION LEVEL F | SHEET 7 |
 
-| Device types    | 02              | 02, 03          | 01 and 02       |
-|-----------------|-----------------|-----------------|-----------------|
-| Case outlines   | G, P            | H               | 2               |
+| Device types | 02 | 02, 03 | 01 and 02 |
+| - | - | - | - |
+| Case outlines | G, P | H | 2 |
 | Terminal number | Terminal symbol | Terminal symbol | Terminal symbol |
-| 1               | BALANCE         | NC              | NC              |
-| 2               | -INPUT          | NULL            | BALANCE         |
-| 3               | +INPUT          | -INPUT          | NC              |
-| 4               | -VS SEE NOTE 1  | +INPUT          | NC              |
-| 5               | NC              | -VS             | -INPUT          |
-| 6               | OUT             | NC              | NC              |
-| 7               | +VS             | OUT             | +INPUT          |
-| 8               | BALANCE         | +VS             | NC              |
-| 9               | ---             | NULL            | NC              |
-| 10              | ---             | NC              | -VS             |
-| 11              | ---             | ---             | NC              |
-| 12              | ---             | ---             | NC              |
-| 13              | ---             | ---             | NC              |
-| 14              | ---             | ---             | NC              |
-| 15              | ---             | ---             | OUT             |
-| 16              | ---             | ---             | NC              |
-| 17              | ---             | ---             | +VS             |
-| 18              | ---             | ---             | NC              |
-| 19              | ---             | ---             | NC              |
-| 20              | ---             | ---             | BALANCE         |
+| 1 | BALANCE | NC | NC |
+| 2 | -INPUT | NULL | BALANCE |
+| 3 | +INPUT | -INPUT | NC |
+| 4 | -VS SEE NOTE 1 | +INPUT | NC |
+| 5 | NC | -VS | -INPUT |
+| 6 | OUT | NC | NC |
+| 7 | +VS | OUT | +INPUT |
+| 8 | BALANCE | +VS | NC |
+| 9 | --- | NULL | NC |
+| 10 | --- | NC | -VS |
+| 11 | --- | --- | NC |
+| 12 | --- | --- | NC |
+| 13 | --- | --- | NC |
+| 14 | --- | --- | NC |
+| 15 | --- | --- | OUT |
+| 16 | --- | --- | NC |
+| 17 | --- | --- | +VS |
+| 18 | --- | --- | NC |
+| 19 | --- | --- | NC |
+| 20 | --- | --- | BALANCE |
 
 ## NOTES:
 
@@ -340,9 +340,9 @@ DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990
 
 FIGURE 1.  Terminal connections.
 
-| STANDARD MICROCIRCUIT DRAWING                   | SIZE A   |                  | 5962-94680   |
-|-------------------------------------------------|----------|------------------|--------------|
-| DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990 |          | REVISION LEVEL F | SHEET 8      |
+| STANDARD MICROCIRCUIT DRAWING | SIZE A |  | 5962-94680 |
+| - | - | - | - |
+| DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990 |  | REVISION LEVEL F | SHEET 8 |
 
 - 3.6  Certificate of compliance.  For device classes Q and V, a certificate of compliance shall be required from a QML-38535 listed manufacturer in order to supply to the requirements of this drawing (see 6.6.1 herein).  For device class M, a certificate of compliance shall be required from a manufacturer in order to be listed as an approved source of supply in MIL-HDBK-103 (see 6.6.2 herein).  The certificate of compliance submitted to DLA Land and Maritime-VA prior to listing as an approved source of supply for this drawing shall affirm that the manufacturer's product meets, for device classes Q and V, the requirements of MILPRF-38535 and herein or for device class M, the requirements of MIL-PRF-38535, appendix A and herein.
 - 3.7  Certificate of conformance.  A certificate of conformance as required for device classes Q and V in MIL-PRF-38535 or for device class M in MIL-PRF-38535, appendix A shall be provided with each lot of microcircuits delivered to this drawing.
@@ -373,29 +373,29 @@ FIGURE 1.  Terminal connections.
 
 DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990
 
-| SIZE A   |                  | 5962-94680   |
-|----------|------------------|--------------|
-|          | REVISION LEVEL F | SHEET 9      |
+| SIZE A |  | 5962-94680 |
+| - | - | - |
+|  | REVISION LEVEL F | SHEET 9 |
 
 TABLE IIA.  Electrical test requirements.
 
-| Test requirements                                 | Subgroups (in accordance with MIL-STD-883, method 5005, table I)   | Subgroups (in accordance with MIL-PRF-38535, table III)   | Subgroups (in accordance with MIL-PRF-38535, table III)   |
-|---------------------------------------------------|--------------------------------------------------------------------|-----------------------------------------------------------|-----------------------------------------------------------|
-|                                                   | Device class M                                                     | Device class Q                                            | Device class V                                            |
-| Interim electrical parameters (see 4.2)           | 1                                                                  | 1                                                         | 1                                                         |
-| Final electrical parameters (see 4.2)             | 1,2,3,4 1/                                                         | 1,2,3,4 1/                                                | 1,2,3,4 1/ 2/                                             |
-| Group A test requirements (see 4.4)               | 1,2,3,4                                                            | 1,2,3,4                                                   | 1,2,3,4                                                   |
-| Group C end-point electrical parameters (see 4.4) | 1                                                                  | 1                                                         | 1 2/                                                      |
-| Group D end-point electrical parameters (see 4.4) | 1                                                                  | 1                                                         | 1                                                         |
-| Group E end-point electrical parameters (see 4.4) | ---                                                                | ---                                                       | 1,4                                                       |
+| Test requirements | Subgroups (in accordance with MIL-STD-883, method 5005, table I) | Subgroups (in accordance with MIL-PRF-38535, table III) | Subgroups (in accordance with MIL-PRF-38535, table III) |
+| - | - | - | - |
+|  | Device class M | Device class Q | Device class V |
+| Interim electrical parameters (see 4.2) | 1 | 1 | 1 |
+| Final electrical parameters (see 4.2) | 1,2,3,4 1/ | 1,2,3,4 1/ | 1,2,3,4 1/ 2/ |
+| Group A test requirements (see 4.4) | 1,2,3,4 | 1,2,3,4 | 1,2,3,4 |
+| Group C end-point electrical parameters (see 4.4) | 1 | 1 | 1 2/ |
+| Group D end-point electrical parameters (see 4.4) | 1 | 1 | 1 |
+| Group E end-point electrical parameters (see 4.4) | --- | --- | 1,4 |
 
 TABLE IIB.  Burn-in and operating life test delta parameters.  TA = +25  C. 1/ 2/
 
-| Parameter   | Device type   | Limit   | Limit   | Delta    |
-|-------------|---------------|---------|---------|----------|
-|             |               | Min     | Max     |          |
-| VIO         | 02, 03        | -135    | +135    |  75  V |
-| I IB        | 02, 03        | -70     | +70     |  10 nA  |
+| Parameter | Device type | Limit | Limit | Delta |
+| - | - | - | - | - |
+|  |  | Min | Max |  |
+| VIO | 02, 03 | -135 | +135 |  75  V |
+| I IB | 02, 03 | -70 | +70 |  10 nA |
 
 - 1/  Deltas are performed at room temperature.
 - 2/  240 hour burn-in and 1,000 hour operating group C life test.
@@ -405,9 +405,9 @@ TABLE IIB.  Burn-in and operating life test delta parameters.  TA = +25  C. 1
 - b. Subgroups 5, 6, 7, 8, 9, 10, and 11 in table I, method 5005 of MIL-STD-883 shall be omitted.
 - 4.4.2  Group C inspection.  The group C inspection end-point electrical parameters shall be as specified in table IIA herein.
 
-| STANDARD MICROCIRCUIT DRAWING                   | SIZE A   |                  | 5962-94680   |
-|-------------------------------------------------|----------|------------------|--------------|
-| DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990 |          | REVISION LEVEL F | SHEET 10     |
+| STANDARD MICROCIRCUIT DRAWING | SIZE A |  | 5962-94680 |
+| - | - | - | - |
+| DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990 |  | REVISION LEVEL F | SHEET 10 |
 
 - 4.4.2.1  Additional criteria for device class M.  Steady-state life test conditions, method 1005 of MIL-STD-883:
 - a. Test condition A, B, C, or D.  The test circuit shall be maintained by the manufacturer under document revision level control and shall be made available to the preparing or acquiring activity upon request.  The test circuit shall specify the inputs, outputs, biases, and power dissipation, as applicable, in accordance with the intent specified in method 1005 of MIL-STD-883.
@@ -437,9 +437,9 @@ MIL-PRF-38535 and MIL-HDBK-1331.
 
 DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990
 
-| SIZE A   |                  | 5962-94680   |
-|----------|------------------|--------------|
-|          | REVISION LEVEL F | SHEET 11     |
+| SIZE A |  | 5962-94680 |
+| - | - | - |
+|  | REVISION LEVEL F | SHEET 11 |
 
 ## 6.6  Sources of supply.
 
@@ -451,9 +451,9 @@ DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990
 
 DLA LAND AND MARITIME COLUMBUS, OHIO 43218-3990
 
-| SIZE A   |                  | 5962-94680   |
-|----------|------------------|--------------|
-|          | REVISION LEVEL F | SHEET 12     |
+| SIZE A |  | 5962-94680 |
+| - | - | - |
+|  | REVISION LEVEL F | SHEET 12 |
 
 ## STANDARD MICROCIRCUIT DRAWING BULLETIN
 
@@ -461,14 +461,14 @@ DATE:  17-09-12
 
 Approved sources of supply for SMD 5962-94680 are listed below for immediate acquisition information only and shall be added to MIL-HDBK-103 and QML-38535 during the next revision.  MIL-HDBK-103 and QML-38535 will be revised to include the addition or deletion of sources.  The vendors listed below have agreed to this drawing and a certificate of compliance has been submitted to and accepted by DLA Land and Maritime-VA.  This information bulletin is superseded by the next dated revision of MIL-HDBK-103 and QML-38535.  DLA Land and Maritime maintains an online database of all current sources of supply at https://landandmaritimeapps.dla.mil/programs/smcr/.
 
-| Standard microcircuit drawing PIN 1/   | Vendor CAGE number   | Vendor similar PIN 2/   |
-|----------------------------------------|----------------------|-------------------------|
-| 5962-9468001M2A                        | 3/                   | OP27BRC/883C            |
-| 5962R9468002VGA                        | 24355                | OP27AJ/QMLR             |
-| 5962R9468002VHA                        | 24355                | OP27AL/QMLR             |
-| 5962R9468002VPA                        | 24355                | OP27AZ/QMLR             |
-| 5962R9468002V2A                        | 24355                | OP27ARC/QMLR            |
-| 5962L9468003VHA                        | 24355                | OP27AL/QMLL             |
+| Standard microcircuit drawing PIN 1/ | Vendor CAGE number | Vendor similar PIN 2/ |
+| - | - | - |
+| 5962-9468001M2A | 3/ | OP27BRC/883C |
+| 5962R9468002VGA | 24355 | OP27AJ/QMLR |
+| 5962R9468002VHA | 24355 | OP27AL/QMLR |
+| 5962R9468002VPA | 24355 | OP27AZ/QMLR |
+| 5962R9468002V2A | 24355 | OP27ARC/QMLR |
+| 5962L9468003VHA | 24355 | OP27AL/QMLL |
 
 - 1/  The lead finish shown for each PIN representing a hermetic package is the most readily available from the manufacturer listed for that part.  If the desired lead finish is not listed contact the vendor to determine its availability.
 - 2/  Caution.  Do not use this number for item acquisition. Items acquired to this number may not satisfy the performance requirements of this drawing.

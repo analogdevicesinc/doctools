@@ -11,19 +11,19 @@ Ordering Information appears at end of data sheet.
 
 ## Items Included in the EV Kit Package
 
-| DESCRIPTION                                        |   QTY |
-|----------------------------------------------------|-------|
-| MAX9276A coax EV kit or MAX9280A coax EV kit board |     1 |
-| USB cable                                          |     1 |
+| DESCRIPTION | QTY |
+| - | - |
+| MAX9276A coax EV kit or MAX9280A coax EV kit board | 1 |
+| USB cable | 1 |
 
 ## MAX9276A/MAX9280A EV Kit Files
 
-| FILE                            | DESCRIPTION                                |
-|---------------------------------|--------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAXSerDesEV-D_Vxxxx_Install.EXE | Installs the EV kit files in your computer |
-| MAXSerDesEV-D.EXE               | Graphical user interface (GUI) application |
-| CDM20600.EXE                    | Installs the USB device driver             |
-| USB_Driver_Help_200.PDF         | USB driver installation help file          |
+| MAXSerDesEV-D.EXE | Graphical user interface (GUI) application |
+| CDM20600.EXE | Installs the USB device driver |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 Windows, Windows XP, and Windows Vista are registered trademarks and registered service marks of Microsoft Corporation.
 
@@ -283,49 +283,49 @@ The  serializer  coax  EV  kit  provides  a  proven  layout  for the MAX9275/MAX
 
 ## Table 1. Jumper Description
 
-| JUMPER    | SIGNAL      | DEFAULT POSITION   | FUNCTION                                               |
-|-----------|-------------|--------------------|--------------------------------------------------------|
-|           |             | L                  | U12-41 to GND (factory use only)                       |
-| JU121     | T2EX        | H                  | U12-41 to USB+5V (factory use only)                    |
-|           |             | Open*              | U12-41 open (factory use only)                         |
-| JU_ADD0   | CNTL0/ADD0  | L*                 | (see Table 2)                                          |
-|           |             | H                  |                                                        |
-| JU_ADD1   | CNTL3/ADD1  | L*                 | (see Table 2)                                          |
-|           |             | H                  |                                                        |
-| JU_ADD2   | INTOUT/ADD2 | L*                 | (see Table 2)                                          |
-|           |             | H                  |                                                        |
-| JU_AVDD   | AVDD        | INT*               | AVDD supplied internally                               |
-|           |             | EXT                | AVDD supplied through the AVDD_EXT terminal            |
-|           |             | L*                 | PCLKIN > 12.5MHz, 32-bit mode                          |
-| JU_BWS    | BWS         | H                  | PCLKIN > 12.5MHz, 32-bit mode                          |
-|           |             | Open               | PCLKIN > 33.33MHz 27-bit high bandwidth                |
-|           |             | L                  | STP link                                               |
-| JU_CXTP   | CX/TP       | H*                 | Coax+ link                                             |
-|           |             | Open               | Coax- link                                             |
-| JU_DVDD   | DVDD        | INT*               | DVDD supplied internally                               |
-|           |             | EXT                | DVDD supplied through the AVDD_EXT terminal            |
-| JU_ENABLE | ENABLE      | L*                 | Outputs enabled                                        |
-|           |             | H                  | Outputs disabled                                       |
-| JU_GPI    | GPI         | L*                 | GPI pin pulled low                                     |
-|           |             | H                  | GPI pin pulled high                                    |
-|           |             | L*                 | GPIO pin                                               |
-| JU_GPIO0  | GPIO0       | H                  | GPIO pin                                               |
-|           |             | L*                 | GPIO pin                                               |
-| JU_GPIO1  | GPIO1       | H                  | GPIO pin                                               |
-|           |             | Open*              | Reverse channel in legacy mode                         |
-| JU_HIM    | SD/HIM      | Short              | Reverse channel in high-immunity mode                  |
-| JU_I2CSEL | I2CSEL      | L                  | UART-to-UART or UART-to-I 2 C mode                     |
-|           |             | H*                 | I 2 C-to-I 2 C mode                                    |
-|           |             | INT*               | IOVDD supplied internally                              |
-| JU_IOVDD  | IOVDD       | EXT                | IOVDD supplied through the AVDD_EXT terminal           |
-| JU_LINK0  | LINK0       | X                  | Reserved for factory diagnostic test                   |
-| JU_LINK1  | LINK1       | X                  | Reserved for factory diagnostic test                   |
-|           |             | L*                 | Base mode                                              |
-| JU_MS     | MS          |                    | Bypass mode                                            |
-|           |             | H                  |                                                        |
-| JU_PWDN   | PWDN        | L                  | Serializer is powered on                               |
-|           |             | H*                 | Serializer is powered off                              |
-| JU_RXSDA  | RX/SDA      | RX SDA*            | UART-to-UART or UART-to-I 2 C mode I 2 C-to-I 2 C mode |
+| JUMPER | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+|  |  | L | U12-41 to GND (factory use only) |
+| JU121 | T2EX | H | U12-41 to USB+5V (factory use only) |
+|  |  | Open* | U12-41 open (factory use only) |
+| JU_ADD0 | CNTL0/ADD0 | L* | (see Table 2) |
+|  |  | H |  |
+| JU_ADD1 | CNTL3/ADD1 | L* | (see Table 2) |
+|  |  | H |  |
+| JU_ADD2 | INTOUT/ADD2 | L* | (see Table 2) |
+|  |  | H |  |
+| JU_AVDD | AVDD | INT* | AVDD supplied internally |
+|  |  | EXT | AVDD supplied through the AVDD_EXT terminal |
+|  |  | L* | PCLKIN > 12.5MHz, 32-bit mode |
+| JU_BWS | BWS | H | PCLKIN > 12.5MHz, 32-bit mode |
+|  |  | Open | PCLKIN > 33.33MHz 27-bit high bandwidth |
+|  |  | L | STP link |
+| JU_CXTP | CX/TP | H* | Coax+ link |
+|  |  | Open | Coax- link |
+| JU_DVDD | DVDD | INT* | DVDD supplied internally |
+|  |  | EXT | DVDD supplied through the AVDD_EXT terminal |
+| JU_ENABLE | ENABLE | L* | Outputs enabled |
+|  |  | H | Outputs disabled |
+| JU_GPI | GPI | L* | GPI pin pulled low |
+|  |  | H | GPI pin pulled high |
+|  |  | L* | GPIO pin |
+| JU_GPIO0 | GPIO0 | H | GPIO pin |
+|  |  | L* | GPIO pin |
+| JU_GPIO1 | GPIO1 | H | GPIO pin |
+|  |  | Open* | Reverse channel in legacy mode |
+| JU_HIM | SD/HIM | Short | Reverse channel in high-immunity mode |
+| JU_I2CSEL | I2CSEL | L | UART-to-UART or UART-to-I 2 C mode |
+|  |  | H* | I 2 C-to-I 2 C mode |
+|  |  | INT* | IOVDD supplied internally |
+| JU_IOVDD | IOVDD | EXT | IOVDD supplied through the AVDD_EXT terminal |
+| JU_LINK0 | LINK0 | X | Reserved for factory diagnostic test |
+| JU_LINK1 | LINK1 | X | Reserved for factory diagnostic test |
+|  |  | L* | Base mode |
+| JU_MS | MS |  | Bypass mode |
+|  |  | H |  |
+| JU_PWDN | PWDN | L | Serializer is powered on |
+|  |  | H* | Serializer is powered off |
+| JU_RXSDA | RX/SDA | RX SDA* | UART-to-UART or UART-to-I 2 C mode I 2 C-to-I 2 C mode |
 
 │
 
@@ -335,48 +335,48 @@ Evaluate: MAX9276A/MAX9280A
 
 ## Table 1. Jumper Description (continued)
 
-| JUMPER     | SIGNAL   | DEFAULT POSITION   | FUNCTION                                                         |
-|------------|----------|--------------------|------------------------------------------------------------------|
-| JU_RXSDAPU | RX/SDA   | Short*             | RX/SDA pulled up to IOVDD                                        |
-| JU_RXSDAPU | RX/SDA   | Open               | RX/SDA pulled up to IOVDD externally                             |
-| JU_T1      | USB_RI   | L                  | U12-11 to GND (factory use only)                                 |
-| JU_T1      | USB_RI   | H                  | U12-11 to USB+5V (factory use only)                              |
-| JU_T1      | USB_RI   | Open*              | U12-11 open (factory use only)                                   |
-| JU_TXSCL   | TX/SCL   | TX                 | UART-to-UART or UART-to-I 2 C mode                               |
-| JU_TXSCL   | TX/SCL   | SCL*               | I 2 C-to-I 2 C mode                                              |
-| JU_TXSCLPU | TX/SCL   | Short*             | TX/SCL pulled up to IOVDD                                        |
-| JU_TXSCLPU | TX/SCL   | Open               | TX/SCL pulled up to IOVDD externally                             |
-| JU_VL2     | I/OVL2   | Open*              | U19-3 open (factory use only)                                    |
-| JU_VL3     | I/OVL3   | Open*              | U19-4 open (factory use only)                                    |
-| JU_VL4     | I/OVL4   | Open*              | U19-5 open (factory use only)                                    |
-| JU_VDDIO   | VDDIO    | Short*             | VDDIO applied to U1                                              |
-| JU_VDDIO   | VDDIO    | Open               | Connect amp meter to measure I-VDDIO                             |
-| JU_VIN     | VIN      | USB*               | 5V supplied from the USB port                                    |
-| JU_VIN     | VIN      | +5V                | 5V supplied from the external supply applied on the +5V terminal |
-| JU_VS      | I/OVL1   | 1-2*               | U19-2 VS/DOUT19 (reserved for factory diagnostic test)           |
-| JU_VS      | I/OVL1   | Open               | U19-2 VS/DOUT19 (reserved for factory diagnostic test)           |
+| JUMPER | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - |
+| JU_RXSDAPU | RX/SDA | Short* | RX/SDA pulled up to IOVDD |
+| JU_RXSDAPU | RX/SDA | Open | RX/SDA pulled up to IOVDD externally |
+| JU_T1 | USB_RI | L | U12-11 to GND (factory use only) |
+| JU_T1 | USB_RI | H | U12-11 to USB+5V (factory use only) |
+| JU_T1 | USB_RI | Open* | U12-11 open (factory use only) |
+| JU_TXSCL | TX/SCL | TX | UART-to-UART or UART-to-I 2 C mode |
+| JU_TXSCL | TX/SCL | SCL* | I 2 C-to-I 2 C mode |
+| JU_TXSCLPU | TX/SCL | Short* | TX/SCL pulled up to IOVDD |
+| JU_TXSCLPU | TX/SCL | Open | TX/SCL pulled up to IOVDD externally |
+| JU_VL2 | I/OVL2 | Open* | U19-3 open (factory use only) |
+| JU_VL3 | I/OVL3 | Open* | U19-4 open (factory use only) |
+| JU_VL4 | I/OVL4 | Open* | U19-5 open (factory use only) |
+| JU_VDDIO | VDDIO | Short* | VDDIO applied to U1 |
+| JU_VDDIO | VDDIO | Open | Connect amp meter to measure I-VDDIO |
+| JU_VIN | VIN | USB* | 5V supplied from the USB port |
+| JU_VIN | VIN | +5V | 5V supplied from the external supply applied on the +5V terminal |
+| JU_VS | I/OVL1 | 1-2* | U19-2 VS/DOUT19 (reserved for factory diagnostic test) |
+| JU_VS | I/OVL1 | Open | U19-2 VS/DOUT19 (reserved for factory diagnostic test) |
 
 Table 2. Device Address Selection (register 0x00, 0x01)
 
-| PIN      | PIN    | PIN    | PIN    | DEVICE ADDRESS (bin)   | DEVICE ADDRESS (bin)   | DEVICE ADDRESS (bin)   | DEVICE ADDRESS (bin)   | DEVICE ADDRESS (bin)   | DEVICE ADDRESS (bin)   | DEVICE ADDRESS (bin)   | DEVICE ADDRESS (bin)   | SERIALIZER DEVICE ADDRESS (hex)   | DESERIALIZER DEVICE ADDRESS (hex)   |
-|----------|--------|--------|--------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|-----------------------------------|-------------------------------------|
-| CX/TP*   | ADD2   | ADD1   | ADD0   | D7                     | D6                     | D5                     | D4**                   | D3                     | D2                     | D1                     | D0                     | SERIALIZER DEVICE ADDRESS (hex)   | DESERIALIZER DEVICE ADDRESS (hex)   |
-| High/Low | Low*** | Low*** | Low*** | 1                      | 0                      | 0                      | X                      | 0                      | 0                      | 0                      | R/ W                   | 80                                | 90                                  |
-| High/Low | Low    | Low    | High   | 1                      | 0                      | 0                      | X                      | 0                      | 1                      | 0                      | R/ W                   | 84                                | 94                                  |
-| High/Low | Low    | High   | Low    | 1                      | 0                      | 0                      | X                      | 1                      | 0                      | 0                      | R/ W                   | 88                                | 98                                  |
-| High/Low | Low    | High   | High   | 0                      | 1                      | 0                      | X                      | 0                      | 1                      | 0                      | R/ W                   | 44                                | 54                                  |
-| High/Low | High   | Low    | Low    | 1                      | 1                      | 0                      | X                      | 0                      | 0                      | 0                      | R/ W                   | C0                                | D0                                  |
-| High/Low | High   | Low    | High   | 1                      | 1                      | 0                      | X                      | 0                      | 1                      | 0                      | R/ W                   | C4                                | D4                                  |
-| High/Low | High   | High   | Low    | 1                      | 1                      | 0                      | X                      | 1                      | 0                      | 0                      | R/ W                   | C8                                | D8                                  |
-| High/Low | High   | High   | High   | 0                      | 1                      | 0                      | X                      | 1                      | 0                      | 0                      | R/ W                   | 48                                | 58                                  |
-| Open     | Low    | Low    | Low    | 1                      | 0                      | 0                      | X                      | 0                      | 0                      | X                      | R/ W                   | 80                                | 92                                  |
-| Open     | Low    | Low    | High   | 1                      | 0                      | 0                      | X                      | 0                      | 1                      | X                      | R/ W                   | 84                                | 96                                  |
-| Open     | Low    | High   | Low    | 1                      | 0                      | 0                      | X                      | 1                      | 0                      | X                      | R/ W                   | 88                                | 9A                                  |
-| Open     | Low    | High   | High   | 0                      | 1                      | 0                      | X                      | 0                      | 1                      | X                      | R/ W                   | 44                                | 56                                  |
-| Open     | High   | Low    | Low    | 1                      | 1                      | 0                      | X                      | 0                      | 0                      | X                      | R/ W                   | C0                                | D2                                  |
-| Open     | High   | Low    | High   | 1                      | 1                      | 0                      | X                      | 0                      | 1                      | X                      | R/ W                   | C4                                | D6                                  |
-| Open     | High   | High   | Low    | 1                      | 1                      | 0                      | X                      | 1                      | 0                      | X                      | R/ W                   | C8                                | DA                                  |
-| Open     | High   | High   | High   | 0                      | 1                      | 0                      | X                      | 1                      | 0                      | X                      | R/ W                   | 48                                | 5A                                  |
+| PIN | PIN | PIN | PIN | DEVICE ADDRESS (bin) | DEVICE ADDRESS (bin) | DEVICE ADDRESS (bin) | DEVICE ADDRESS (bin) | DEVICE ADDRESS (bin) | DEVICE ADDRESS (bin) | DEVICE ADDRESS (bin) | DEVICE ADDRESS (bin) | SERIALIZER DEVICE ADDRESS (hex) | DESERIALIZER DEVICE ADDRESS (hex) |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| CX/TP* | ADD2 | ADD1 | ADD0 | D7 | D6 | D5 | D4** | D3 | D2 | D1 | D0 | SERIALIZER DEVICE ADDRESS (hex) | DESERIALIZER DEVICE ADDRESS (hex) |
+| High/Low | Low*** | Low*** | Low*** | 1 | 0 | 0 | X | 0 | 0 | 0 | R/ W | 80 | 90 |
+| High/Low | Low | Low | High | 1 | 0 | 0 | X | 0 | 1 | 0 | R/ W | 84 | 94 |
+| High/Low | Low | High | Low | 1 | 0 | 0 | X | 1 | 0 | 0 | R/ W | 88 | 98 |
+| High/Low | Low | High | High | 0 | 1 | 0 | X | 0 | 1 | 0 | R/ W | 44 | 54 |
+| High/Low | High | Low | Low | 1 | 1 | 0 | X | 0 | 0 | 0 | R/ W | C0 | D0 |
+| High/Low | High | Low | High | 1 | 1 | 0 | X | 0 | 1 | 0 | R/ W | C4 | D4 |
+| High/Low | High | High | Low | 1 | 1 | 0 | X | 1 | 0 | 0 | R/ W | C8 | D8 |
+| High/Low | High | High | High | 0 | 1 | 0 | X | 1 | 0 | 0 | R/ W | 48 | 58 |
+| Open | Low | Low | Low | 1 | 0 | 0 | X | 0 | 0 | X | R/ W | 80 | 92 |
+| Open | Low | Low | High | 1 | 0 | 0 | X | 0 | 1 | X | R/ W | 84 | 96 |
+| Open | Low | High | Low | 1 | 0 | 0 | X | 1 | 0 | X | R/ W | 88 | 9A |
+| Open | Low | High | High | 0 | 1 | 0 | X | 0 | 1 | X | R/ W | 44 | 56 |
+| Open | High | Low | Low | 1 | 1 | 0 | X | 0 | 0 | X | R/ W | C0 | D2 |
+| Open | High | Low | High | 1 | 1 | 0 | X | 0 | 1 | X | R/ W | C4 | D6 |
+| Open | High | High | Low | 1 | 1 | 0 | X | 1 | 0 | X | R/ W | C8 | DA |
+| Open | High | High | High | 0 | 1 | 0 | X | 1 | 0 | X | R/ W | 48 | 5A |
 
 Evaluate: MAX9276A/MAX9280A
 
@@ -413,14 +413,14 @@ Possible causes of board test failure:
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE             | WEBSITE                     |
-|----------------------------------------|-------------------|-----------------------------|
-| Amphenol RF                            | 800-627-7100      | www.amphenolrf.com          |
-| Hong Kong X'tals Ltd.                  | 852-35112388      | www.hongkongcrystal.com     |
-| Murata Electronics North America, Inc. | 770-436-1300      | www.murata-northamerica.com |
-| ON Semiconductor                       | 602-244-6600      | www.onsemi.com              |
-| Rosenberger Hochfrequenztechnik GmbH   | 011-49-86 84-18-0 | www.rosenberger.de          |
-| TDK Corp.                              | 847-803-6100      | www.component.tdk.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Amphenol RF | 800-627-7100 | www.amphenolrf.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Rosenberger Hochfrequenztechnik GmbH | 011-49-86 84-18-0 | www.rosenberger.de |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9276A or MAX9280A when contacting these component suppliers.
 
@@ -435,11 +435,11 @@ Click  on  the  links  below  for  component  information, schematics, and PCB l
 
 ## Ordering Information
 
-| PART                | TYPE        |
-|---------------------|-------------|
-| MAX9276A COAXEVKIT# | EV Kit      |
-| MAX9280A COAXEVKIT# | EV Kit      |
-| MAXCOAX2STP-HSD#    | Adapter Kit |
+| PART | TYPE |
+| - | - |
+| MAX9276A COAXEVKIT# | EV Kit |
+| MAX9280A COAXEVKIT# | EV Kit |
+| MAXCOAX2STP-HSD# | Adapter Kit |
 
 #Denotes RoHS compliant.
 
@@ -461,9 +461,9 @@ Evaluate: MAX9276A/MAX9280A
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -475,123 +475,123 @@ Evaluate: MAX9276A/MAX9280A
 
 ## MAX9276AEVKIT# Rev A, 9/4/2015
 
-| Parent            | Parent         | Item               | Component                                                                                               | QTY Remarks                                                                                                                                                   | Manufacturer                 |
-|-------------------|----------------|--------------------|---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------|
-| Number            | Description    | Part               | Component Description                                                                                   | Per                                                                                                                                                           | Part Number                  |
-| MAX9276COAXEVKIT# | Evaluation Kit | 1 EBUSS20W         | 20G tinned copper Bus wire formed into 'U' shaped loops                                                 | (Reference Designators) 5 +5VIN, AVDD_EXT, DVDD_EXT, GND, IOVDD_EXT                                                                                           | 9020 Buss                    |
-|                   |                | 2 ECM0505          | 22pF ±5%, 50V C0G Cer Cap (0603)                                                                        | 4 C106-107, C122-123                                                                                                                                          | MURATA GRM1885C1H220J        |
-|                   |                | ECM0525            | 1uF ±20%, 10V X5R Cer Cap (0603)                                                                        | 1 C108                                                                                                                                                        | MURATA GRM188R61A105M        |
-|                   |                | 3 4 ECM0035        | 33000pF ±10%, 25V X7R Cer Cap (0603)                                                                    | 1 C110                                                                                                                                                        | MURATA GRM188R71E333K        |
-|                   |                | 5 ECM0323          | 0.22uF ±10%, 50V X7R Cer Cap (0805)                                                                     | 2 C11-12                                                                                                                                                      | MURATA GRM21BR71H224K        |
-|                   |                | 6 ECM0619          | 1000pF ±10%, 50V X7R Cer Cap (0402)                                                                     | 5 C1-5                                                                                                                                                        | MURATA GRM155R71H102K        |
-|                   |                | 7 EC1140           | 10uF ±20%, 16V X5R Cer Cap (1206)                                                                       | 7 C17, C22-26, C109                                                                                                                                           | TDK: C3216X5R1C106M          |
-|                   |                | 8 EC2528           | 4.7uF 16volts Y5V 20% Cer Cap 1206                                                                      | 1 C21                                                                                                                                                         | Vishay: VJ1206V475MXJTW1BC   |
-|                   |                | 9 ECM0445          | 0.1uF 50volts X7R 10% Cer Cap 0603                                                                      | 14 C6-10, C18, C101-105, C121, C131, C141                                                                                                                     | Murata: GRM188R71H104KA93D   |
-|                   |                | 10 EH0072          | CONN HEADER .100" SNGL TIN, 2 Pin Header                                                                | 7 JU_LINK0-1, JU_RXSDAPU, JU_HIM, JU_TXSCLPU, JU_VDDIO, JU_VS SULLINS                                                                                         | PEC36SAAN                    |
-|                   |                | 11 EL0885          | FERRITE CHIP 300 OHM500MA 0603                                                                          | 4 FB1-4                                                                                                                                                       | TDK, MMZ1608R301A            |
-|                   |                | 12 EH0072          | CONN HEADER .100" SNGL TIN, 3 Pin Header                                                                | 20 JU121, JU_ADD0-2, JU_AVDD, JU_BWS, JU_CXTP, JU_DVDD, JU_ENABLE, JU_GPI, JU_GPIO0-1, JU_I2CSEL, JU_IOVDD, JU_MS, JU_PWDN, JU_RXSDA, JU_T1, JU_TXSCL, JU_VIN | SULLINS PEC36SAAN            |
-|                   |                | 13                 | Not Installed                                                                                           | 0 JU_VL2-4                                                                                                                                                    | SULLINS PEC36SAAN            |
-|                   |                | 14 EH0205          | CONN HEADER 72POS .100" DL TIN, 2X36 Pin Header                                                         | 1 H1                                                                                                                                                          | Sullins PEC36DAAN            |
-|                   |                | 15 EH0205          | CONN HEADER 16POS .100" DBL, 2X8 Pin Header                                                             | 1 H2                                                                                                                                                          | Sullins PEC36DAAN            |
-|                   |                | 16 EH0072          | CONN HEADER .100" SNGL TIN, 3 Pin Header                                                                | 1 H_I/O                                                                                                                                                       | SULLINS PEC36SAAN            |
-|                   |                | 17 EH0077          | CONN USB RTANG FEMALE TYPE B PCB                                                                        | 1 J10                                                                                                                                                         | Assmann, AU-Y1007-R          |
-|                   |                | 18 EH1157          | FAKRA - HF Conn., Right Angle Plug For PCB                                                              | 2 IN+, IN-                                                                                                                                                    | Rosenberger, 59S2AX-400A5-Y  |
-|                   |                | 19                 | LED GREEN 0805 SMD                                                                                      | 1 LED_LOCK                                                                                                                                                    | Stanley, PG1112H-TR          |
-|                   |                | 20 ED0565          | LED RED 0805 SMD                                                                                        | LED_ERR, LED_PWR,                                                                                                                                             | Stanley, BR1112H-TR          |
-|                   |                | 21 ED0564          | LED YELLOW 0805 SMD                                                                                     | 3 LED_D2 3 LED_GPIO0-1, LED_RD, LED_WR                                                                                                                        | Stanley, AY1112H-TR          |
-|                   |                | 22 ER0106033002    | 30K ohm Resistors 1% 0603                                                                               | 4 R17, R_ADD0-2                                                                                                                                               | Any                          |
-|                   |                | 23                 | 27 ohm Resistor 5% 0603                                                                                 | 2 R101-102                                                                                                                                                    | Any                          |
-|                   |                | 24                 | 1.5Kohms Resistor 5% 0603                                                                               | 1 R103                                                                                                                                                        | Any                          |
-|                   |                | 25                 | 470ohms Resistor 5% 0603                                                                                | 1 R104                                                                                                                                                        | Any                          |
-|                   |                | 26 ER0106034992    | 49.9K ohms Resistors 1% 0603                                                                            | 2 R1-2                                                                                                                                                        | Any                          |
-|                   |                | 27                 | 1.1Kohms Resistor 5% 0603                                                                               | R121                                                                                                                                                          | Any                          |
-|                   |                | 28                 | 1K ohms Resistor 5% 0603                                                                                | 1 4 R14, R123, R126-127                                                                                                                                       | Any                          |
-|                   |                | 29                 | 2.2Kohms Resistor 5% 0603                                                                               | 2 R15-16                                                                                                                                                      | Any                          |
-|                   |                | 30                 | 10Kohms Resistor 5% 0603                                                                                | 7 R3-5, R7, R12, R112, R122                                                                                                                                   | Any                          |
-|                   |                | 31                 | 1.8K Ohm 5% Resistor 0603                                                                               | 4 R6, R10-11, R13                                                                                                                                             | Any                          |
-|                   |                | 32 EH0102          | SWITCH TACTILE SPST-NO 0.05A 24V                                                                        | 1 SW122                                                                                                                                                       | Omeron Electronics, B3F-1000 |
-|                   |                | 33 EH0066          | TEST POINT PC MINI .040"D RED                                                                           | 5 TP_CNTL0, TP_CNTL3, TP_GPIO0-1, TP_INTOUT                                                                                                                   | Keystone, 5000               |
-|                   |                | 34                 |                                                                                                         | 0 T_P22-27, T_VC2-4                                                                                                                                           |                              |
-|                   |                | 35 MAX9276AGTN+    | Not Installed 3.12Gbps GMSL Deserializer for Coax or STP Cable with                                     | 1 U1                                                                                                                                                          | MAX9276AGTN+                 |
-|                   |                | 36 MAX9276AGTN/V + | LVCMOS Output QFN8X8-56L 3.12Gbps GMSL Deserializer for Coax or STP Cable with LVCMOS Output QFN8X8-56L | 1 U1                                                                                                                                                          | MAX9276AGTN/V+               |
-|                   |                | 36 EQ0415          | FT232BL USB UART ( USB - Serial) I.C. TQFP_7X7X.8_32L                                                   | 1 U10                                                                                                                                                         | FTDI, FT232BL                |
-|                   |                | 37 90-89450+ENL    | DS89C430/DS89C450 Ultra-High-Speed Flash Microcontrollers TQFP-44L                                      | 1 U12                                                                                                                                                         | DS89C450-ENL+                |
-|                   |                | 38 EQ0263          | QUAD BUS BUFFERS (3-STATE)SOIC-14L                                                                      | 1 U13                                                                                                                                                         | On Semi: MC74AC125DR2G       |
-|                   |                | 39 MAX3378EEUD +   | ±15kV ESD-Protected, 1A, 16Mbps, Dual/Quad TSSOP-14L                                                    | 2 U14, U19                                                                                                                                                    | MAX3378EEUD +                |
-|                   |                | 40 MAX1792EUA33 +  | 500mA Low Dropout Linear Regulator MICROMAX\8L\EP                                                       | 1 U2                                                                                                                                                          | MAX1792EUA33 +               |
+| Parent | Parent | Item | Component | QTY Remarks | Manufacturer |
+| - | - | - | - | - | - |
+| Number | Description | Part | Component Description | Per | Part Number |
+| MAX9276COAXEVKIT# | Evaluation Kit | 1 EBUSS20W | 20G tinned copper Bus wire formed into 'U' shaped loops | (Reference Designators) 5 +5VIN, AVDD_EXT, DVDD_EXT, GND, IOVDD_EXT | 9020 Buss |
+|  |  | 2 ECM0505 | 22pF ±5%, 50V C0G Cer Cap (0603) | 4 C106-107, C122-123 | MURATA GRM1885C1H220J |
+|  |  | ECM0525 | 1uF ±20%, 10V X5R Cer Cap (0603) | 1 C108 | MURATA GRM188R61A105M |
+|  |  | 3 4 ECM0035 | 33000pF ±10%, 25V X7R Cer Cap (0603) | 1 C110 | MURATA GRM188R71E333K |
+|  |  | 5 ECM0323 | 0.22uF ±10%, 50V X7R Cer Cap (0805) | 2 C11-12 | MURATA GRM21BR71H224K |
+|  |  | 6 ECM0619 | 1000pF ±10%, 50V X7R Cer Cap (0402) | 5 C1-5 | MURATA GRM155R71H102K |
+|  |  | 7 EC1140 | 10uF ±20%, 16V X5R Cer Cap (1206) | 7 C17, C22-26, C109 | TDK: C3216X5R1C106M |
+|  |  | 8 EC2528 | 4.7uF 16volts Y5V 20% Cer Cap 1206 | 1 C21 | Vishay: VJ1206V475MXJTW1BC |
+|  |  | 9 ECM0445 | 0.1uF 50volts X7R 10% Cer Cap 0603 | 14 C6-10, C18, C101-105, C121, C131, C141 | Murata: GRM188R71H104KA93D |
+|  |  | 10 EH0072 | CONN HEADER .100" SNGL TIN, 2 Pin Header | 7 JU_LINK0-1, JU_RXSDAPU, JU_HIM, JU_TXSCLPU, JU_VDDIO, JU_VS SULLINS | PEC36SAAN |
+|  |  | 11 EL0885 | FERRITE CHIP 300 OHM500MA 0603 | 4 FB1-4 | TDK, MMZ1608R301A |
+|  |  | 12 EH0072 | CONN HEADER .100" SNGL TIN, 3 Pin Header | 20 JU121, JU_ADD0-2, JU_AVDD, JU_BWS, JU_CXTP, JU_DVDD, JU_ENABLE, JU_GPI, JU_GPIO0-1, JU_I2CSEL, JU_IOVDD, JU_MS, JU_PWDN, JU_RXSDA, JU_T1, JU_TXSCL, JU_VIN | SULLINS PEC36SAAN |
+|  |  | 13 | Not Installed | 0 JU_VL2-4 | SULLINS PEC36SAAN |
+|  |  | 14 EH0205 | CONN HEADER 72POS .100" DL TIN, 2X36 Pin Header | 1 H1 | Sullins PEC36DAAN |
+|  |  | 15 EH0205 | CONN HEADER 16POS .100" DBL, 2X8 Pin Header | 1 H2 | Sullins PEC36DAAN |
+|  |  | 16 EH0072 | CONN HEADER .100" SNGL TIN, 3 Pin Header | 1 H_I/O | SULLINS PEC36SAAN |
+|  |  | 17 EH0077 | CONN USB RTANG FEMALE TYPE B PCB | 1 J10 | Assmann, AU-Y1007-R |
+|  |  | 18 EH1157 | FAKRA - HF Conn., Right Angle Plug For PCB | 2 IN+, IN- | Rosenberger, 59S2AX-400A5-Y |
+|  |  | 19 | LED GREEN 0805 SMD | 1 LED_LOCK | Stanley, PG1112H-TR |
+|  |  | 20 ED0565 | LED RED 0805 SMD | LED_ERR, LED_PWR, | Stanley, BR1112H-TR |
+|  |  | 21 ED0564 | LED YELLOW 0805 SMD | 3 LED_D2 3 LED_GPIO0-1, LED_RD, LED_WR | Stanley, AY1112H-TR |
+|  |  | 22 ER0106033002 | 30K ohm Resistors 1% 0603 | 4 R17, R_ADD0-2 | Any |
+|  |  | 23 | 27 ohm Resistor 5% 0603 | 2 R101-102 | Any |
+|  |  | 24 | 1.5Kohms Resistor 5% 0603 | 1 R103 | Any |
+|  |  | 25 | 470ohms Resistor 5% 0603 | 1 R104 | Any |
+|  |  | 26 ER0106034992 | 49.9K ohms Resistors 1% 0603 | 2 R1-2 | Any |
+|  |  | 27 | 1.1Kohms Resistor 5% 0603 | R121 | Any |
+|  |  | 28 | 1K ohms Resistor 5% 0603 | 1 4 R14, R123, R126-127 | Any |
+|  |  | 29 | 2.2Kohms Resistor 5% 0603 | 2 R15-16 | Any |
+|  |  | 30 | 10Kohms Resistor 5% 0603 | 7 R3-5, R7, R12, R112, R122 | Any |
+|  |  | 31 | 1.8K Ohm 5% Resistor 0603 | 4 R6, R10-11, R13 | Any |
+|  |  | 32 EH0102 | SWITCH TACTILE SPST-NO 0.05A 24V | 1 SW122 | Omeron Electronics, B3F-1000 |
+|  |  | 33 EH0066 | TEST POINT PC MINI .040"D RED | 5 TP_CNTL0, TP_CNTL3, TP_GPIO0-1, TP_INTOUT | Keystone, 5000 |
+|  |  | 34 |  | 0 T_P22-27, T_VC2-4 |  |
+|  |  | 35 MAX9276AGTN+ | Not Installed 3.12Gbps GMSL Deserializer for Coax or STP Cable with | 1 U1 | MAX9276AGTN+ |
+|  |  | 36 MAX9276AGTN/V + | LVCMOS Output QFN8X8-56L 3.12Gbps GMSL Deserializer for Coax or STP Cable with LVCMOS Output QFN8X8-56L | 1 U1 | MAX9276AGTN/V+ |
+|  |  | 36 EQ0415 | FT232BL USB UART ( USB - Serial) I.C. TQFP_7X7X.8_32L | 1 U10 | FTDI, FT232BL |
+|  |  | 37 90-89450+ENL | DS89C430/DS89C450 Ultra-High-Speed Flash Microcontrollers TQFP-44L | 1 U12 | DS89C450-ENL+ |
+|  |  | 38 EQ0263 | QUAD BUS BUFFERS (3-STATE)SOIC-14L | 1 U13 | On Semi: MC74AC125DR2G |
+|  |  | 39 MAX3378EEUD + | ±15kV ESD-Protected, 1A, 16Mbps, Dual/Quad TSSOP-14L | 2 U14, U19 | MAX3378EEUD + |
+|  |  | 40 MAX1792EUA33 + | 500mA Low Dropout Linear Regulator MICROMAX\8L\EP | 1 U2 | MAX1792EUA33 + |
 
-| 41 EX0343        | 6MHz crystal                               |   1 | Y10              | Hong Kong X'tals SSL60000N1HK188F0-0         |
-|------------------|--------------------------------------------|-----|------------------|----------------------------------------------|
-| 42 EX0381        | 14.7456MHz crystal                         |   1 | Y12              | Hong Kong X'tals SSM14745N1HK188F0-0         |
-| 43 EPCB9280      | PCB: MAX9280 Evaluation Kit                |   1 |                  |                                              |
-| 44 EH0071        | Shunts                                     |  18 | See Jumper Table |                                              |
-| 45 EH0272        | CABLE, USB-A MALE to USB-B MALE 6' BEIGE   |   1 | Pack-out         | JAMECO 229730                                |
-| 46 EH1160        | Cable, Coax, FAKRA Cable (2m)              |   1 | Pack-out         | Rosenberger North America 02E-59K1-59K1-     |
-| 47 88-00712-MDM  | Box, Medium BROWN 9 3/8' x 7 1/4' x 2 1/2" |   1 | Pack-out         | Any                                          |
-| 48 85-84003-006  | Label                                      |   1 | Pack-out         | MAX9276COAXEVKIT#                            |
-| 49               | WEB instructions for Maxim Data Sheet      |   1 | Pack-out         |                                              |
-| 50 87-02162-000  | BAG, STATIC SHIELD ZIP 4'x6', W/ ESD LOGO  |   1 | Pack-out         |                                              |
-| 51 85-MAXKIT-PNK | FOAM, ANTI-STATIC PE 12'x12'X5MM           |   1 | Pack-out         |                                              |
-|                  |                                            |     |                  | Default Jumper setting is for Coax/UART mode |
+| 41 EX0343 | 6MHz crystal | 1 | Y10 | Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | - | - | - | - |
+| 42 EX0381 | 14.7456MHz crystal | 1 | Y12 | Hong Kong X'tals SSM14745N1HK188F0-0 |
+| 43 EPCB9280 | PCB: MAX9280 Evaluation Kit | 1 |  |  |
+| 44 EH0071 | Shunts | 18 | See Jumper Table |  |
+| 45 EH0272 | CABLE, USB-A MALE to USB-B MALE 6' BEIGE | 1 | Pack-out | JAMECO 229730 |
+| 46 EH1160 | Cable, Coax, FAKRA Cable (2m) | 1 | Pack-out | Rosenberger North America 02E-59K1-59K1- |
+| 47 88-00712-MDM | Box, Medium BROWN 9 3/8' x 7 1/4' x 2 1/2" | 1 | Pack-out | Any |
+| 48 85-84003-006 | Label | 1 | Pack-out | MAX9276COAXEVKIT# |
+| 49 | WEB instructions for Maxim Data Sheet | 1 | Pack-out |  |
+| 50 87-02162-000 | BAG, STATIC SHIELD ZIP 4'x6', W/ ESD LOGO | 1 | Pack-out |  |
+| 51 85-MAXKIT-PNK | FOAM, ANTI-STATIC PE 12'x12'X5MM | 1 | Pack-out |  |
+|  |  |  |  | Default Jumper setting is for Coax/UART mode |
 
 ## MAX9280AEVKIT# Rev A, 9/4/2015
 
-| Parent            | Parent         | Item Component            | Component                                                                                | Reference Designators                                                                                                                                         | Manufacturer                         |
-|-------------------|----------------|---------------------------|------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------|
-| MAX9280COAXEVKIT+ | Evaluation Kit | 1 EBUSS20W                | 20G tinned copper Bus wire formed into 'U' shaped loops                                  | Qty 5 +5VIN, AVDD_EXT, DVDD_EXT, GND, IOVDD_EXT                                                                                                               | 9020 Buss                            |
-|                   |                | 2 ECM0505                 | 22pF ±5%, 50V C0G Cer Cap (0603)                                                         | 4 C106-107, C122-123                                                                                                                                          | MURATA GRM1885C1H220J                |
-|                   |                | 3 ECM0525                 | 1uF ±20%, 10V X5R Cer Cap (0603)                                                         | 1 C108                                                                                                                                                        | MURATA GRM188R61A105M                |
-|                   |                | 4 ECM0035                 | 33000pF ±10%, 25V X7R Cer Cap (0603)                                                     | 1 C110                                                                                                                                                        | MURATA GRM188R71E333K                |
-|                   |                | 5 ECM0323                 | 0.22uF ±10%, 50V X7R Cer Cap (0805)                                                      | 2 C11-12                                                                                                                                                      | MURATA GRM21BR71H224K                |
-|                   |                | 6 ECM0619                 | 1000pF ±10%, 50V X7R Cer Cap (0402)                                                      | 5 C1-5                                                                                                                                                        | MURATA GRM155R71H102K                |
-|                   |                | 7 EC1140                  | 10uF ±20%, 16V X5R Cer Cap (1206)                                                        | 7 C17, C22-26, C109                                                                                                                                           | TDK: C3216X5R1C106M                  |
-|                   |                | 8 EC2528                  | 4.7uF 16volts Y5V 20% Cer Cap 1206                                                       | 1 C21                                                                                                                                                         | Vishay: VJ1206V475MXJTW1BC           |
-|                   |                | 9 ECM0445                 | 0.1uF 50volts X7R 10% Cer Cap 0603                                                       | 14 C6-10, C18, C101-105, C121, C131, C141                                                                                                                     | Murata: GRM188R71H104KA93D           |
-|                   |                | 10 EH0072                 | CONN HEADER .100" SNGL TIN, 2 Pin Header                                                 | 7 JU_LINK0-1, JU_RXSDAPU, JU_HIM, JU_TXSCLPU, JU_VDDIO, JU_VS                                                                                                 | SULLINS PEC36SAAN                    |
-|                   |                | 11 EL0885                 | FERRITE CHIP 300 OHM500MA 0603                                                           | 4 FB1-4                                                                                                                                                       | TDK, MMZ1608R301A                    |
-|                   |                | 12 EH0072                 | CONN HEADER .100" SNGL TIN, 3 Pin Header                                                 | 20 JU121, JU_ADD0-2, JU_AVDD, JU_BWS, JU_CXTP, JU_DVDD, JU_ENABLE, JU_GPI, JU_GPIO0-1, JU_I2CSEL, JU_IOVDD, JU_MS, JU_PWDN, JU_RXSDA, JU_T1, JU_TXSCL, JU_VIN | SULLINS PEC36SAAN                    |
-|                   |                | 13                        | Not Installed                                                                            | 0 JU_VL2-4                                                                                                                                                    | SULLINS PEC36SAAN                    |
-|                   |                | 14 EH0205                 | CONN HEADER 72POS .100" DL TIN, 2X36 Pin Header                                          | 1 H1                                                                                                                                                          | Sullins PEC36DAAN                    |
-|                   |                | 15 EH0205                 | CONN HEADER 16POS .100" DBL, 2X8 Pin Header                                              | 1 H2                                                                                                                                                          | Sullins PEC36DAAN                    |
-|                   |                | 16 EH0072                 | CONN HEADER .100" SNGL TIN, 3 Pin Header                                                 | 1 H_I/O                                                                                                                                                       | SULLINS PEC36SAAN                    |
-|                   |                | 17 EH0077                 | CONN USB RTANG FEMALE TYPE B PCB                                                         | 1 J10                                                                                                                                                         | Assmann, AU-Y1007-R                  |
-|                   |                | 18 EH1157                 | FAKRA - HF Conn., Right Angle Plug For PCB                                               | 2 IN+, IN-                                                                                                                                                    | Rosenberger, 59S2AX-400A5-Y          |
-|                   |                | 19 ED0838                 | LED GREEN 0805 SMD                                                                       | 1 LED_LOCK                                                                                                                                                    | Stanley, PG1112H-TR                  |
-|                   |                | 20 ED0565                 | LED RED 0805 SMD                                                                         | 3 LED_ERR, LED_PWR, LED_D2                                                                                                                                    | Stanley, BR1112H-TR                  |
-|                   |                | 21 ED0564                 | LED YELLOW 0805 SMD                                                                      | 3 LED_GPIO0-1, LED_RD, LED_WR                                                                                                                                 | Stanley, AY1112H-TR                  |
-|                   |                | 22 ER0106033002           | 30K ohm Resistors 1% 0603                                                                | 4 R17, R_ADD0-2                                                                                                                                               | Any                                  |
-|                   |                | 23                        | 27 ohm Resistor 5% 0603                                                                  | 2 R101-102                                                                                                                                                    | Any                                  |
-|                   |                | 24                        | 1.5Kohms Resistor 5% 0603                                                                | 1 R103                                                                                                                                                        | Any                                  |
-|                   |                | 25                        | 470ohms Resistor 5% 0603                                                                 | 1 R104                                                                                                                                                        | Any                                  |
-|                   |                | 26 ER0106034992           | 49.9K ohms Resistors 1% 0603                                                             | 2 R1-2                                                                                                                                                        | Any                                  |
-|                   |                | 27                        | 1.1Kohms Resistor 5% 0603                                                                | 1 R121                                                                                                                                                        | Any                                  |
-|                   |                | 28                        | 1K ohms Resistor 5% 0603                                                                 | 4 R14, R123, R126-127                                                                                                                                         | Any                                  |
-|                   |                | 29                        | 2.2Kohms Resistor 5% 0603                                                                | 2 R15-16                                                                                                                                                      | Any                                  |
-|                   |                | 30                        | 10Kohms Resistor 5% 0603                                                                 | 7 R3-5, R7, R12, R112, R122                                                                                                                                   | Any                                  |
-|                   |                | 31                        | 1.8K Ohm 5% Resistor 0603                                                                | 4 R6, R10-11, R13                                                                                                                                             | Any                                  |
-|                   |                |                           | SWITCH TACTILE SPST-NO 0.05A 24V                                                         | 1 SW122                                                                                                                                                       | Omeron Electronics, B3F-1000         |
-|                   |                | 32 EH0102 33 EH0066       | TEST POINT PC MINI .040"D RED                                                            | 5 TP_CNTL0, TP_CNTL3, TP_GPIO0-1, TP_INTOUT                                                                                                                   | Keystone, 5000                       |
-|                   |                | 34                        | Not Installed                                                                            | 0 T_P22-27, T_VC2-4                                                                                                                                           |                                      |
-|                   |                | 35 MAX9280AGTN+           | 3.12Gbps GMSL Deserializer for Coax or STP Cable with LVCMOS Output QFN8X8-56L           | 1 U1                                                                                                                                                          | MAX9280AGTN+                         |
-|                   |                | 36 MAX9280AGTN/V+         | 3.12Gbps GMSL Deserializer for Coax or STP Cable with LVCMOS Output QFN8X8-56L           | 1 U1                                                                                                                                                          | MAX9280AGTN/V+                       |
-|                   |                | 37                        | FT232BL USB UART ( USB - Serial) I.C. TQFP_7X7X.8_32L                                    | 1 U10                                                                                                                                                         | FTDI, FT232BL                        |
-|                   |                | EQ0415                    | DS89C430/DS89C450 Ultra-High-Speed Flash                                                 |                                                                                                                                                               | DS89C450-ENL+                        |
-|                   |                | 38 90-89450+ENL 39 EQ0263 | Microcontrollers TQFP-44L                                                                | 1 U12 1 U13                                                                                                                                                   | On Semi: MC74AC125DR2G               |
-|                   |                | 40 MAX3378EEUD +          | QUAD BUS BUFFERS (3-STATE)SOIC-14L ±15kV ESD-Protected, 1A, 16Mbps, Dual/Quad TSSOP- 14L | U14, U19                                                                                                                                                      | MAX3378EEUD +                        |
-|                   |                | 41 MAX1792EUA33 +         | 500mA Low Dropout Linear Regulator MICROMAX\8L\EP                                        | 2 1 U2                                                                                                                                                        | MAX1792EUA33 +                       |
-|                   |                | 42 EX0343                 | 6MHz crystal                                                                             | 1 Y10                                                                                                                                                         | Hong Kong X'tals SSL60000N1HK188F0-0 |
-|                   |                | 43 EX0381                 | 14.7456MHz crystal                                                                       | 1 Y12                                                                                                                                                         | Hong Kong X'tals SSM14745N1HK188F0-0 |
+| Parent | Parent | Item Component | Component | Reference Designators | Manufacturer |
+| - | - | - | - | - | - |
+| MAX9280COAXEVKIT+ | Evaluation Kit | 1 EBUSS20W | 20G tinned copper Bus wire formed into 'U' shaped loops | Qty 5 +5VIN, AVDD_EXT, DVDD_EXT, GND, IOVDD_EXT | 9020 Buss |
+|  |  | 2 ECM0505 | 22pF ±5%, 50V C0G Cer Cap (0603) | 4 C106-107, C122-123 | MURATA GRM1885C1H220J |
+|  |  | 3 ECM0525 | 1uF ±20%, 10V X5R Cer Cap (0603) | 1 C108 | MURATA GRM188R61A105M |
+|  |  | 4 ECM0035 | 33000pF ±10%, 25V X7R Cer Cap (0603) | 1 C110 | MURATA GRM188R71E333K |
+|  |  | 5 ECM0323 | 0.22uF ±10%, 50V X7R Cer Cap (0805) | 2 C11-12 | MURATA GRM21BR71H224K |
+|  |  | 6 ECM0619 | 1000pF ±10%, 50V X7R Cer Cap (0402) | 5 C1-5 | MURATA GRM155R71H102K |
+|  |  | 7 EC1140 | 10uF ±20%, 16V X5R Cer Cap (1206) | 7 C17, C22-26, C109 | TDK: C3216X5R1C106M |
+|  |  | 8 EC2528 | 4.7uF 16volts Y5V 20% Cer Cap 1206 | 1 C21 | Vishay: VJ1206V475MXJTW1BC |
+|  |  | 9 ECM0445 | 0.1uF 50volts X7R 10% Cer Cap 0603 | 14 C6-10, C18, C101-105, C121, C131, C141 | Murata: GRM188R71H104KA93D |
+|  |  | 10 EH0072 | CONN HEADER .100" SNGL TIN, 2 Pin Header | 7 JU_LINK0-1, JU_RXSDAPU, JU_HIM, JU_TXSCLPU, JU_VDDIO, JU_VS | SULLINS PEC36SAAN |
+|  |  | 11 EL0885 | FERRITE CHIP 300 OHM500MA 0603 | 4 FB1-4 | TDK, MMZ1608R301A |
+|  |  | 12 EH0072 | CONN HEADER .100" SNGL TIN, 3 Pin Header | 20 JU121, JU_ADD0-2, JU_AVDD, JU_BWS, JU_CXTP, JU_DVDD, JU_ENABLE, JU_GPI, JU_GPIO0-1, JU_I2CSEL, JU_IOVDD, JU_MS, JU_PWDN, JU_RXSDA, JU_T1, JU_TXSCL, JU_VIN | SULLINS PEC36SAAN |
+|  |  | 13 | Not Installed | 0 JU_VL2-4 | SULLINS PEC36SAAN |
+|  |  | 14 EH0205 | CONN HEADER 72POS .100" DL TIN, 2X36 Pin Header | 1 H1 | Sullins PEC36DAAN |
+|  |  | 15 EH0205 | CONN HEADER 16POS .100" DBL, 2X8 Pin Header | 1 H2 | Sullins PEC36DAAN |
+|  |  | 16 EH0072 | CONN HEADER .100" SNGL TIN, 3 Pin Header | 1 H_I/O | SULLINS PEC36SAAN |
+|  |  | 17 EH0077 | CONN USB RTANG FEMALE TYPE B PCB | 1 J10 | Assmann, AU-Y1007-R |
+|  |  | 18 EH1157 | FAKRA - HF Conn., Right Angle Plug For PCB | 2 IN+, IN- | Rosenberger, 59S2AX-400A5-Y |
+|  |  | 19 ED0838 | LED GREEN 0805 SMD | 1 LED_LOCK | Stanley, PG1112H-TR |
+|  |  | 20 ED0565 | LED RED 0805 SMD | 3 LED_ERR, LED_PWR, LED_D2 | Stanley, BR1112H-TR |
+|  |  | 21 ED0564 | LED YELLOW 0805 SMD | 3 LED_GPIO0-1, LED_RD, LED_WR | Stanley, AY1112H-TR |
+|  |  | 22 ER0106033002 | 30K ohm Resistors 1% 0603 | 4 R17, R_ADD0-2 | Any |
+|  |  | 23 | 27 ohm Resistor 5% 0603 | 2 R101-102 | Any |
+|  |  | 24 | 1.5Kohms Resistor 5% 0603 | 1 R103 | Any |
+|  |  | 25 | 470ohms Resistor 5% 0603 | 1 R104 | Any |
+|  |  | 26 ER0106034992 | 49.9K ohms Resistors 1% 0603 | 2 R1-2 | Any |
+|  |  | 27 | 1.1Kohms Resistor 5% 0603 | 1 R121 | Any |
+|  |  | 28 | 1K ohms Resistor 5% 0603 | 4 R14, R123, R126-127 | Any |
+|  |  | 29 | 2.2Kohms Resistor 5% 0603 | 2 R15-16 | Any |
+|  |  | 30 | 10Kohms Resistor 5% 0603 | 7 R3-5, R7, R12, R112, R122 | Any |
+|  |  | 31 | 1.8K Ohm 5% Resistor 0603 | 4 R6, R10-11, R13 | Any |
+|  |  |  | SWITCH TACTILE SPST-NO 0.05A 24V | 1 SW122 | Omeron Electronics, B3F-1000 |
+|  |  | 32 EH0102 33 EH0066 | TEST POINT PC MINI .040"D RED | 5 TP_CNTL0, TP_CNTL3, TP_GPIO0-1, TP_INTOUT | Keystone, 5000 |
+|  |  | 34 | Not Installed | 0 T_P22-27, T_VC2-4 |  |
+|  |  | 35 MAX9280AGTN+ | 3.12Gbps GMSL Deserializer for Coax or STP Cable with LVCMOS Output QFN8X8-56L | 1 U1 | MAX9280AGTN+ |
+|  |  | 36 MAX9280AGTN/V+ | 3.12Gbps GMSL Deserializer for Coax or STP Cable with LVCMOS Output QFN8X8-56L | 1 U1 | MAX9280AGTN/V+ |
+|  |  | 37 | FT232BL USB UART ( USB - Serial) I.C. TQFP_7X7X.8_32L | 1 U10 | FTDI, FT232BL |
+|  |  | EQ0415 | DS89C430/DS89C450 Ultra-High-Speed Flash |  | DS89C450-ENL+ |
+|  |  | 38 90-89450+ENL 39 EQ0263 | Microcontrollers TQFP-44L | 1 U12 1 U13 | On Semi: MC74AC125DR2G |
+|  |  | 40 MAX3378EEUD + | QUAD BUS BUFFERS (3-STATE)SOIC-14L ±15kV ESD-Protected, 1A, 16Mbps, Dual/Quad TSSOP- 14L | U14, U19 | MAX3378EEUD + |
+|  |  | 41 MAX1792EUA33 + | 500mA Low Dropout Linear Regulator MICROMAX\8L\EP | 2 1 U2 | MAX1792EUA33 + |
+|  |  | 42 EX0343 | 6MHz crystal | 1 Y10 | Hong Kong X'tals SSL60000N1HK188F0-0 |
+|  |  | 43 EX0381 | 14.7456MHz crystal | 1 Y12 | Hong Kong X'tals SSM14745N1HK188F0-0 |
 
-| 44 EPCB9280      | PCB: MAX9280 Evaluation Kit                | 1           |                  |                                                |
-|------------------|--------------------------------------------|-------------|------------------|------------------------------------------------|
-| 45 EH0071        | Shunts                                     | 18          | See Jumper Table |                                                |
-| 46 EH0272        | CABLE, USB-A MALE to USB-B MALE 6' BEIGE   | 1           | Pack-out         | JAMECO 229730                                  |
-| 47 EH1160        | Cable, Coax, FAKRA Cable (2m)              | 1           | Pack-out         | Rosenberger North America 02E-59K1-59K1- 02000 |
-| 48 88-00712-MDM  | Box, Medium BROWN 9 3/8' x 7 1/4' x 2 1/2" | 1           | Pack-out         | Any                                            |
-| 49 85-84003-006  | Label                                      | 1           | Pack-out         | MAX9280COAXEVKIT#                              |
-| 50               | WEB instructions Data Sheet                | for Maxim 1 | Pack-out         |                                                |
-| 51 87-02162-000  | BAG, STATIC SHIELD ZIP 4'x6', W/ ESD       | LOGO 1      | Pack-out         |                                                |
-| 52 85-MAXKIT-PNK | FOAM, ANTI-STATIC PE 12'x12'X5MM           | 1           | Pack-out         |                                                |
+| 44 EPCB9280 | PCB: MAX9280 Evaluation Kit | 1 |  |  |
+| - | - | - | - | - |
+| 45 EH0071 | Shunts | 18 | See Jumper Table |  |
+| 46 EH0272 | CABLE, USB-A MALE to USB-B MALE 6' BEIGE | 1 | Pack-out | JAMECO 229730 |
+| 47 EH1160 | Cable, Coax, FAKRA Cable (2m) | 1 | Pack-out | Rosenberger North America 02E-59K1-59K1- 02000 |
+| 48 88-00712-MDM | Box, Medium BROWN 9 3/8' x 7 1/4' x 2 1/2" | 1 | Pack-out | Any |
+| 49 85-84003-006 | Label | 1 | Pack-out | MAX9280COAXEVKIT# |
+| 50 | WEB instructions Data Sheet | for Maxim 1 | Pack-out |  |
+| 51 87-02162-000 | BAG, STATIC SHIELD ZIP 4'x6', W/ ESD | LOGO 1 | Pack-out |  |
+| 52 85-MAXKIT-PNK | FOAM, ANTI-STATIC PE 12'x12'X5MM | 1 | Pack-out |  |
 
 <!-- image -->
 

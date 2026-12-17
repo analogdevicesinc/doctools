@@ -5,27 +5,27 @@ The MAX3690 evaluation kit (EV kit) is an assembled surface-mount demonstration 
 
 ## Component List
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                             |
-|--------------------------------|-------|-------------------------------------------------------------------------|
-| C4-C12, C16-C21                |    15 | 0.1µF, 25V min, 10% ceramic capacitors (0603)                           |
-| C13, C22                       |     2 | 1µF, 10V min, 10% ceramic capacitors (0805) X7R                         |
-| C14                            |     1 | 1µF, 25V min, 10% ceramic capacitor (0805)                              |
-| C15*                           |     1 | 33µF ±10%, 10V min tantalum cap AVX TAJD336K010                         |
-| C2, C3, R2, R11, JU1, JU2, JU4 |     0 | Do not install                                                          |
-| L1-L5*                         |     5 | 56nH inductors Coilcraft 0805CS-560XKBC                                 |
-| R3, R4                         |     2 | 27 Ω , 5% resistors (0603)                                              |
-| R5, R6                         |     2 | 220 Ω , 5% resistors (0603)                                             |
-| R7, R8                         |     2 | 130 Ω , 5% resistors (0603)                                             |
-| R9, R10                        |     2 | 24 Ω , 5% resistors (0603)                                              |
-| R12                            |     1 | 20k Ω , 5% resistor (0603)                                              |
-| PCLKI, PD0-PD7, PCLKO          |    10 | SMB connectors (PC mount) Suhner 82 SMB-50-0-1/111                      |
-| RCLK, SD+, SD-                 |     3 | SMA connectors (PC mount) E.F. Johnson 142-0701-206 or Digi-Key J495-ND |
-| V CC , GND                     |     2 | Test points Mouser 151-203                                              |
-| JU3                            |     1 | 2x2 pin header (0.1" centers) Digi-Key S2012-36-ND                      |
-| None                           |     1 | Shunt Digi-Key S9000-ND                                                 |
-| U1*                            |     1 | MAX3690ECJ (32 TQFP)                                                    |
-| None                           |     1 | MAX3690 EV kit circuit board, Rev. B                                    |
-| None                           |     1 | MAX3690 data sheet*                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4-C12, C16-C21 | 15 | 0.1µF, 25V min, 10% ceramic capacitors (0603) |
+| C13, C22 | 2 | 1µF, 10V min, 10% ceramic capacitors (0805) X7R |
+| C14 | 1 | 1µF, 25V min, 10% ceramic capacitor (0805) |
+| C15* | 1 | 33µF ±10%, 10V min tantalum cap AVX TAJD336K010 |
+| C2, C3, R2, R11, JU1, JU2, JU4 | 0 | Do not install |
+| L1-L5* | 5 | 56nH inductors Coilcraft 0805CS-560XKBC |
+| R3, R4 | 2 | 27 Ω , 5% resistors (0603) |
+| R5, R6 | 2 | 220 Ω , 5% resistors (0603) |
+| R7, R8 | 2 | 130 Ω , 5% resistors (0603) |
+| R9, R10 | 2 | 24 Ω , 5% resistors (0603) |
+| R12 | 1 | 20k Ω , 5% resistor (0603) |
+| PCLKI, PD0-PD7, PCLKO | 10 | SMB connectors (PC mount) Suhner 82 SMB-50-0-1/111 |
+| RCLK, SD+, SD- | 3 | SMA connectors (PC mount) E.F. Johnson 142-0701-206 or Digi-Key J495-ND |
+| V CC , GND | 2 | Test points Mouser 151-203 |
+| JU3 | 1 | 2x2 pin header (0.1" centers) Digi-Key S2012-36-ND |
+| None | 1 | Shunt Digi-Key S9000-ND |
+| U1* | 1 | MAX3690ECJ (32 TQFP) |
+| None | 1 | MAX3690 EV kit circuit board, Rev. B |
+| None | 1 | MAX3690 data sheet* |
 
 <!-- image -->
 
@@ -45,16 +45,16 @@ The MAX3690 evaluation kit (EV kit) is an assembled surface-mount demonstration 
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3690EVKIT | -40°C to +85°C | 32 TQFP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3690EVKIT | -40°C to +85°C | 32 TQFP |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Sprague    | 603-224-1961 | 603-224-1430 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Sprague | 603-224-1961 | 603-224-1430 |
 
 Note: Please indicate that you are using the MAX3690 when contacting these component suppliers.
 
@@ -86,11 +86,11 @@ SD+, SDThe PECL outputs have an attenuation and impedance matching network on th
 
 ## Table 1. Jumper JU3 Functions
 
-| SHUNT LOCATION   |   REFERENCE CLOCK FREQUENCY | CKSET PIN                               |
-|------------------|-----------------------------|-----------------------------------------|
-| 1-2*             |                       51.84 | Connected to a 20k Ω termination to GND |
-| 3-4*             |                       38.88 | Connected to GND                        |
-| Open             |                       77.76 | Floating                                |
+| SHUNT LOCATION | REFERENCE CLOCK FREQUENCY | CKSET PIN |
+| - | - | - |
+| 1-2* | 51.84 | Connected to a 20k Ω termination to GND |
+| 3-4* | 38.88 | Connected to GND |
+| Open | 77.76 | Floating |
 
 Figure 1.  MAX3690 EV Kit Schematic
 

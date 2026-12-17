@@ -11,13 +11,13 @@ The EV kit can be used as a system hardware debugging tool, or as a signal gener
 
 ## Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                             |
-|-------------------|-------|-------------------------------------------------------------------------|
-| C1, C2, C5-C7, C9 |     6 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K          |
-| C3                |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK CGA3E2X7R1H103K       |
-| C4, C8, C12-C14   |     4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01J |
-| C10, C11          |     2 | 18pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0GH1180JT         |
-| FB1               |     1 | Ferrite bead (0805) TDK MMZ20112Y601BT                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C5-C7, C9 | 6 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C3 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK CGA3E2X7R1H103K |
+| C4, C8, C12-C14 | 4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01J |
+| C10, C11 | 2 | 18pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0GH1180JT |
+| FB1 | 1 | Ferrite bead (0805) TDK MMZ20112Y601BT |
 
 Windows XP, Windows Vista, and Windows are registered trademarks and registered service marks of Microsoft Corporation.
 
@@ -38,15 +38,15 @@ Windows XP, Windows Vista, and Windows are registered trademarks and registered 
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| J1            |     1 | Mini-USB type-B receptacle Mill-Max 897-43-005-00-100001 |
-| J2            |     0 | Not installed, 10-pin (5 x 2) header, 0.1in              |
-| J3            |     0 | Not installed, 1-pin header, 0.1in                       |
-| J4            |     0 | Not installed, 1-pin header                              |
-| J5, J7, J8    |     4 | Turret terminal pins Mill-Max 2108-2-00-44-00-00-07-0    |
-| J6            |     0 | Not installed, 4-pin header                              |
-| J9            |     0 | Not installed, RF-coax SMA connector Molex 733910060     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Mini-USB type-B receptacle Mill-Max 897-43-005-00-100001 |
+| J2 | 0 | Not installed, 10-pin (5 x 2) header, 0.1in |
+| J3 | 0 | Not installed, 1-pin header, 0.1in |
+| J4 | 0 | Not installed, 1-pin header |
+| J5, J7, J8 | 4 | Turret terminal pins Mill-Max 2108-2-00-44-00-00-07-0 |
+| J6 | 0 | Not installed, 4-pin header |
+| J9 | 0 | Not installed, RF-coax SMA connector Molex 733910060 |
 
 <!-- image -->
 
@@ -54,25 +54,25 @@ Evaluates: MAX5216
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| R1, R2, R10   |     3 | 27Ω ±1% resistors (0603) YAGEO RC0603FR-0727RL                               |
-| R3            |     1 | 1kΩ ±1% resistor (0603) Panasonic ERJ-3EKF1001V                              |
-| R4-R9         |     6 | 0Ω ±1% resistors (0603) YAGEO RC0603FR-070RL                                 |
-| U1            |     1 | 16-bit VOUT DAC (8 µMAX ® ) Maxim MAX5216GUA+                                |
-| U2            |     1 | 16-bit microcontroller with USB 2.0 interface (64 LQFP) Maxim MAXQ622G-0000+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R10 | 3 | 27Ω ±1% resistors (0603) YAGEO RC0603FR-0727RL |
+| R3 | 1 | 1kΩ ±1% resistor (0603) Panasonic ERJ-3EKF1001V |
+| R4-R9 | 6 | 0Ω ±1% resistors (0603) YAGEO RC0603FR-070RL |
+| U1 | 1 | 16-bit VOUT DAC (8 µMAX ® ) Maxim MAX5216GUA+ |
+| U2 | 1 | 16-bit microcontroller with USB 2.0 interface (64 LQFP) Maxim MAXQ622G-0000+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Abracon Corporation                    | 945-546-8000 | www.abracon.com             |
-| Mill-Max Mfg. Corp.                    | 516-922-6000 | www.mill-max.com            |
-| Molex                                  | 800-768-6539 | www.molex.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Abracon Corporation | 945-546-8000 | www.abracon.com |
+| Mill-Max Mfg. Corp. | 516-922-6000 | www.mill-max.com |
+| Molex | 800-768-6539 | www.molex.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| YAGEO Corporation                      | -            | www.yageo.com               |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| YAGEO Corporation | - | www.yageo.com |
 
 Note:
 
@@ -98,12 +98,12 @@ The	EV	kit	is	fully	assembled	and	tested.	Follow	the	steps below to verify board
 - 1)  Visit www.maximintegrated.com/evkitsoftware to download  the  latest  version  of  the  EV  kit  software, 5216DACLiteRxx-LV.ZIP.	 Unzip	 the	 file	 and	 run	 the setup.exe.	Follow	the	instructions	to	install	the	evaluation software on your PC. The program files are copied and icons are created in the Windows Start | Programs menu. Connect the MAX5216DACLite to the PC though a	USB	cable.	No	additional	driver	is	needed;	Windows recognizes	 the	 new	 device	 as	 a	 human	 interface device	 (HID)	 and	 automatically	 finds	 and	 installs	 the appropriate	 driver	 for	 it.	 For	 more	 information,	 check the  device  properties  in: Device  Manager\Human Interface  Control\USB  Input  Device\Properties  → USB\VID\_0B6A&amp;PID\_1234. See	Figure	1.
 - 2)  Run	the	MAX5216DACLite.exe	program.	The	application's	GUI	appears,	as	shown	in	Figure	2.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| U3            |     1 | 3.000V, 3ppm/°C, low-power voltage reference (8 µMAX) Maxim MAX6133A30+ |
-| U4            |     1 | 3.3V ultra-low noise LDO (5 SC70) Maxim MAX8510EXK33+                   |
-| Y1            |     1 | 12MHz crystal oscillator (HC49US) Abracon Crystals ABLS-12.000MH-B4-T   |
-| -             |     1 | PCB: MAX5216DACLITE# Rev. A                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | 3.000V, 3ppm/°C, low-power voltage reference (8 µMAX) Maxim MAX6133A30+ |
+| U4 | 1 | 3.3V ultra-low noise LDO (5 SC70) Maxim MAX8510EXK33+ |
+| Y1 | 1 | 12MHz crystal oscillator (HC49US) Abracon Crystals ABLS-12.000MH-B4-T |
+| - | 1 | PCB: MAX5216DACLITE# Rev. A |
 
 Figure 1. USB Input Device Properties
 
@@ -168,18 +168,18 @@ The  microcontroller  on  the  EV  kit  board  can  also  be programmed	with	cus
 
 ## Table 1. JTAG Connector Description (J2)
 
-|   PIN | LABEL   | FUNCTION                        |
-|-------|---------|---------------------------------|
-|     1 | TCK     | Test clock                      |
-|     2 | GND     | Digital ground                  |
-|     3 | TDO     | Test data output                |
-|     4 | N.C.    | No connect                      |
-|     5 | TMS     | Test mode select                |
-|     6 | RST     | Reset                           |
-|     7 | N.C.    | No connect                      |
-|     8 | +5V     | +5V from the JTAG debug adapter |
-|     9 | TDI     | Test data input                 |
-|    10 | GND     | Digital ground                  |
+| PIN | LABEL | FUNCTION |
+| - | - | - |
+| 1 | TCK | Test clock |
+| 2 | GND | Digital ground |
+| 3 | TDO | Test data output |
+| 4 | N.C. | No connect |
+| 5 | TMS | Test mode select |
+| 6 | RST | Reset |
+| 7 | N.C. | No connect |
+| 8 | +5V | +5V from the JTAG debug adapter |
+| 9 | TDI | Test data input |
+| 10 | GND | Digital ground |
 
 Figure 8. MAX5216DACLite EV Kit Schematic
 
@@ -195,8 +195,8 @@ Figure 10. MAX5216DACLite EV Kit Component Placement Guide-Bottom
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5216DACLITE# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -205,9 +205,9 @@ Figure 10. MAX5216DACLite EV Kit Component Placement Guide-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/12           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/12 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

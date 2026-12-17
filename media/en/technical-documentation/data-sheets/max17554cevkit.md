@@ -123,20 +123,20 @@ The MAX17554CEVKIT# has designated footprints for the placement of conducted EMI
 
 ## MAX17554C EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATOR   | DESCRIPTION                                     | MANUFACTURER PART NUMBER   |
-|--------|-------|--------------|-------------------------------------------------|----------------------------|
-|      1 |     1 | C1           | 0.1μF, 10%, 100V, X7R,Ceramic capacitor (0603)  | MURATA GRM188R72A104KA35   |
-|      2 |     1 | C4           | 1μF, 10%, 100V, X7R,Ceramic capacitor (1206)    | TDK C3216X7R2A105K160AA    |
-|      3 |     1 | C5           | 22μF, 20%, 100V, Electrolytic capacitor         | PANASONIC EEE-TG2A220UP    |
-|      4 |     1 | C6           | 22μF, 10%, 6.3V, X7R,Ceramic capacitor (0805)   | MURATA GRM21BZ70J226ME44   |
-|      5 |     1 | C10          | 0.1μF, 10%, 16V, X7R, Ceramic capacitor (0402)  | MURATA GRM155R71C104KA88   |
-|      6 |     1 | R6           | 107kΩ, ± 1%, 1/10W, resistor (0402)             | PANASONIC ERJ-2RKF1073     |
-|      7 |     1 | R7           | 49.9kΩ, ± 1%, 1/10W, resistor (0402)            | PANASONIC ERJ-2RKF4992     |
-|      8 |     1 | L1           | INDUCTOR, 180μH, 0.27A                          | COILCRAFT LPS4018-184MR    |
-|      9 |     1 | U1           | 10V to 60V, 50mA, Step-Down DC-DC Converter     | MAXIM MAX17554CATA+        |
-|     10 |     0 | L2           | INDUCTOR, 15μH, 0.58A                           | COILCRAFT LPS3015-153MR    |
-|     11 |     0 | C2           | 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206) | MURATA GRM31CZ72A475KE11   |
-|     12 |     0 | C8           | Ceramic capacitor (1206)                        | NA                         |
+| ITEM | QTY | DESIGNATOR | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 1 | C1 | 0.1μF, 10%, 100V, X7R,Ceramic capacitor (0603) | MURATA GRM188R72A104KA35 |
+| 2 | 1 | C4 | 1μF, 10%, 100V, X7R,Ceramic capacitor (1206) | TDK C3216X7R2A105K160AA |
+| 3 | 1 | C5 | 22μF, 20%, 100V, Electrolytic capacitor | PANASONIC EEE-TG2A220UP |
+| 4 | 1 | C6 | 22μF, 10%, 6.3V, X7R,Ceramic capacitor (0805) | MURATA GRM21BZ70J226ME44 |
+| 5 | 1 | C10 | 0.1μF, 10%, 16V, X7R, Ceramic capacitor (0402) | MURATA GRM155R71C104KA88 |
+| 6 | 1 | R6 | 107kΩ, ± 1%, 1/10W, resistor (0402) | PANASONIC ERJ-2RKF1073 |
+| 7 | 1 | R7 | 49.9kΩ, ± 1%, 1/10W, resistor (0402) | PANASONIC ERJ-2RKF4992 |
+| 8 | 1 | L1 | INDUCTOR, 180μH, 0.27A | COILCRAFT LPS4018-184MR |
+| 9 | 1 | U1 | 10V to 60V, 50mA, Step-Down DC-DC Converter | MAXIM MAX17554CATA+ |
+| 10 | 0 | L2 | INDUCTOR, 15μH, 0.58A | COILCRAFT LPS3015-153MR |
+| 11 | 0 | C2 | 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206) | MURATA GRM31CZ72A475KE11 |
+| 12 | 0 | C8 | Ceramic capacitor (1206) | NA |
 
 ## MAX17554C Evaluation Kit
 
@@ -178,8 +178,8 @@ MAX17554C EV Kit PCB Layout-Bottom
 
 ## Ordering Information
 
-| PART NUMBER     | TYPE   |
-|-----------------|--------|
+| PART NUMBER | TYPE |
+| - | - |
 | MAX17554CEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -188,12 +188,12 @@ MAX17554C EV Kit PCB Layout-Bottom
 
 MAX17554C EV Kit Component Placement Guide-Bottom Silkscreen
 
-| SUPPLIER               | WEBSITE           |
-|------------------------|-------------------|
-| Coilcraft Inc          | www.coilcraft.com |
-| Murata Americas        | www.murata.com    |
-| Vishay Intertechnology | www.vishay.com    |
-| Panasonic Corp         | www.panasonic.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft Inc | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Vishay Intertechnology | www.vishay.com |
+| Panasonic Corp | www.panasonic.com |
 
 <!-- image -->
 
@@ -201,9 +201,9 @@ MAX17554C EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 04/22           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 04/22 | Initial release | - |
 
 <!-- image -->
 

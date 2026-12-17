@@ -33,21 +33,21 @@ The EV kit user should not probe the circuit with an oscilloscope probe and grou
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX5921AEVKIT | 0°C to +70°C | 8 SO         |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5921AEVKIT | 0°C to +70°C | 8 SO |
 
 Note: To evaluate other versions of the MAX5920, MAX5921, or  MAX5939, request the desired free sample IC with the MAX5921AEVKIT.
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com           |
-| IRC                     | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Sanyo USA               | 619-661-6322 | 619-661-1055 | www.sanyovideo.com    |
-| TDK                     | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Sanyo USA | 619-661-6322 | 619-661-1055 | www.sanyovideo.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX5921A when contacting these component suppliers.
 
@@ -57,30 +57,30 @@ Note: Please indicate that you are using the MAX5921A when contacting these comp
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                          |
-|--------------------------|-------|----------------------------------------------------------------------|
-| C1                       |     0 | Not installed, capacitor (0805)                                      |
-| C2                       |     1 | 0.015µF ±10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A153KT  |
-| C3                       |     0 | Not installed, capacitor (16 x 16.5)                                 |
-| C4                       |     1 | 100µF ±20%, 100V electrolytic capacitor (16 x 16.5) Sanyo 100CV100BS |
-| C5                       |     0 | Not installed, capacitor (1206)                                      |
-| C6                       |     1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H472K     |
-| C7                       |     1 | 0.1µF ±10%, 100V X7R ceramic capacitor (1206) TDK C3216X7R2A104KT    |
-| D1                       |     1 | 90V ±5% zener diode (SMA) Central Semiconductor CMZ5948B             |
-| D2                       |     0 | Not installed, diode (SMA)                                           |
-| N1                       |     1 | 100V 17A N-channel MOSFET (D^2 PAK) International Rectifier IRF530NS |
-| R1                       |     1 | 0.02 Ω ±1%, 0.5W sense resistor (1206) IRC LRF1206-01-R020-F         |
-| R2                       |     1 | 10 Ω ±5% resistor (0805)                                             |
-| R3                       |     1 | 1k Ω ±1% resistor (0805)                                             |
-| R4                       |     1 | 604k Ω ±1% resistor (0603)                                           |
-| R5                       |     1 | 14.3k Ω ±1% resistor (0603)                                          |
-| R6                       |     1 | 10k Ω ±1% resistor (0603)                                            |
-| R7                       |     1 | 100k Ω ±5% resistor (0603)                                           |
-| R8                       |     1 | 100 Ω ±5% resistor (0805)                                            |
-| SW1                      |     1 | Momentary contact switch                                             |
-| U1                       |     1 | MAX5921AESA (8-pin SO)                                               |
-| +VIN, -VIN, +VOUT, -VOUT |     4 | Noninsulated banana jack connectors                                  |
-| None                     |     1 | MAX5921A PC board                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, capacitor (0805) |
+| C2 | 1 | 0.015µF ±10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A153KT |
+| C3 | 0 | Not installed, capacitor (16 x 16.5) |
+| C4 | 1 | 100µF ±20%, 100V electrolytic capacitor (16 x 16.5) Sanyo 100CV100BS |
+| C5 | 0 | Not installed, capacitor (1206) |
+| C6 | 1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H472K |
+| C7 | 1 | 0.1µF ±10%, 100V X7R ceramic capacitor (1206) TDK C3216X7R2A104KT |
+| D1 | 1 | 90V ±5% zener diode (SMA) Central Semiconductor CMZ5948B |
+| D2 | 0 | Not installed, diode (SMA) |
+| N1 | 1 | 100V 17A N-channel MOSFET (D^2 PAK) International Rectifier IRF530NS |
+| R1 | 1 | 0.02 Ω ±1%, 0.5W sense resistor (1206) IRC LRF1206-01-R020-F |
+| R2 | 1 | 10 Ω ±5% resistor (0805) |
+| R3 | 1 | 1k Ω ±1% resistor (0805) |
+| R4 | 1 | 604k Ω ±1% resistor (0603) |
+| R5 | 1 | 14.3k Ω ±1% resistor (0603) |
+| R6 | 1 | 10k Ω ±1% resistor (0603) |
+| R7 | 1 | 100k Ω ±5% resistor (0603) |
+| R8 | 1 | 100 Ω ±5% resistor (0805) |
+| SW1 | 1 | Momentary contact switch |
+| U1 | 1 | MAX5921AESA (8-pin SO) |
+| +VIN, -VIN, +VOUT, -VOUT | 4 | Noninsulated banana jack connectors |
+| None | 1 | MAX5921A PC board |
 
 ## Quick Start
 
@@ -169,11 +169,11 @@ The MAX5921A EV kit can also evaluate other versions of the MAX5920, MAX5921, or
 
 ## Table 1. MAX5920/MAX5921/MAX5939 Hot-Swap Controllers
 
-| PART     | OUTPUT SIGNAL   | LATCHED/AUTORETRY   | t LIM (ms)   | AUTORETRY DUTY CYCLE   |
-|----------|-----------------|---------------------|--------------|------------------------|
-| MAX5920_ | PWRGD , PWRGD   | Latched             | 0.5, 1, 2    | 1/128                  |
-| MAX5921_ | PWRGD , PWRGD   | Autoretry           | 0.5, 1, 2    | 1/128, 1/64, 1/32      |
-| MAX5939_ | PWRGD , PWRGD   | Latched             | 0.5, 1, 2    | 1/128                  |
+| PART | OUTPUT SIGNAL | LATCHED/AUTORETRY | t LIM (ms) | AUTORETRY DUTY CYCLE |
+| - | - | - | - | - |
+| MAX5920_ | PWRGD , PWRGD | Latched | 0.5, 1, 2 | 1/128 |
+| MAX5921_ | PWRGD , PWRGD | Autoretry | 0.5, 1, 2 | 1/128, 1/64, 1/32 |
+| MAX5939_ | PWRGD , PWRGD | Latched | 0.5, 1, 2 | 1/128 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

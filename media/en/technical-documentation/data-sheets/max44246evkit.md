@@ -9,18 +9,18 @@ The EV kit comes with a MAX44246AUA+ installed.
 
 ## Component List
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                                                                                    |
-|------------------------------------|-------|--------------------------------------------------------------------------------------------------------------------------------|
-| C1, C17                            |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM21BR71H104K                                                            |
-| C2, C18                            |     2 | 4.7µF ±10%, 50V X7R ceramic capacitors (1206) Murata GRM31CR71H475K                                                            |
-| C3-C16                             |     0 | Not installed, ceramic capacitors (0603) C3, C6, C7, C8, C10, C13-C15 are open; C4, C5, C9, C11, C12, C16 are short (PC trace) |
-| INMA, INMB, INPA, INPB, OUTA, OUTB |     6 | Red multipurpose test points                                                                                                   |
-| JU1-JU5                            |     5 | 2-pin headers                                                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C17 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM21BR71H104K |
+| C2, C18 | 2 | 4.7µF ±10%, 50V X7R ceramic capacitors (1206) Murata GRM31CR71H475K |
+| C3-C16 | 0 | Not installed, ceramic capacitors (0603) C3, C6, C7, C8, C10, C13-C15 are open; C4, C5, C9, C11, C12, C16 are short (PC trace) |
+| INMA, INMB, INPA, INPB, OUTA, OUTB | 6 | Red multipurpose test points |
+| JU1-JU5 | 5 | 2-pin headers |
 
 ## Component Supplier
 
-| SUPPLIER                              | PHONE        | WEBSITE                     |
-|---------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -39,16 +39,16 @@ Indicate that you are using the MAX44246 when contacting this component supplier
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                   |
-|---------------------------|-------|---------------------------------------------------------------|
-| R1, R2, R9, R10           |     4 | 1kΩ ±1% resistors (0603)                                      |
-| R3, R4, R7, R11, R12, R15 |     0 | Not installed, resistors (0603)                               |
-| R5, R13                   |     2 | 10kΩ ±1% resistors (0603)                                     |
-| R6, R8, R14, R16          |     4 | 0Ω ±5% resistors (0603)                                       |
-| TP1, TP2                  |     0 | Not installed, miniature test points                          |
-| U1                        |     1 | Low-noise, precision, dual op amp (8 µMAX) Maxim MAX44246AUA+ |
-| -                         |     5 | Shunts                                                        |
-| -                         |     1 | PCB: MAX44246 EVALUATION KIT                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R9, R10 | 4 | 1kΩ ±1% resistors (0603) |
+| R3, R4, R7, R11, R12, R15 | 0 | Not installed, resistors (0603) |
+| R5, R13 | 2 | 10kΩ ±1% resistors (0603) |
+| R6, R8, R14, R16 | 4 | 0Ω ±5% resistors (0603) |
+| TP1, TP2 | 0 | Not installed, miniature test points |
+| U1 | 1 | Low-noise, precision, dual op amp (8 µMAX) Maxim MAX44246AUA+ |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX44246 EVALUATION KIT |
 
 Evaluates: MAX426
 
@@ -166,18 +166,18 @@ Some	applications	require	driving	large	capacitive	loads. The	EV	kit	provides	C8
 
 ## Table 1. Jumper Descriptions (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                       |
-|----------|------------------|-------------------------------------------------------------------|
-| JU1      | Pin 1            | Disconnects INMA from GND.                                        |
-| JU1      | 1-2*             | Connects INA- to GND through R1 for noninverting configuration.   |
-| JU2      | Pin 1*           | Disconnects INPA from GND.                                        |
-| JU2      | 1-2              | Connects INA+ to GND through R2.                                  |
-| JU3      | Pin 1            | Disconnects INMB from GND.                                        |
-| JU3      | 1-2*             | Connects INB- to GND through R9 for noninverting configuration.   |
-| JU4      | Pin 1*           | Disconnects INPB from GND.                                        |
-| JU4      | 1-2              | Connects INB+ to GND through R10.                                 |
-| JU5      | Pin 1            | VEE and GND are independently supplied for dual-supply operation. |
-| JU5      | 1-2*             | Connects VEE to GND for single- supply operation.                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Pin 1 | Disconnects INMA from GND. |
+| JU1 | 1-2* | Connects INA- to GND through R1 for noninverting configuration. |
+| JU2 | Pin 1* | Disconnects INPA from GND. |
+| JU2 | 1-2 | Connects INA+ to GND through R2. |
+| JU3 | Pin 1 | Disconnects INMB from GND. |
+| JU3 | 1-2* | Connects INB- to GND through R9 for noninverting configuration. |
+| JU4 | Pin 1* | Disconnects INPB from GND. |
+| JU4 | 1-2 | Connects INB+ to GND through R10. |
+| JU5 | Pin 1 | VEE and GND are independently supplied for dual-supply operation. |
+| JU5 | 1-2* | Connects VEE to GND for single- supply operation. |
 
 * Default position.
 
@@ -205,8 +205,8 @@ Figure 4. MAX44246 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44246EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -215,9 +215,9 @@ Evaluates: MAX44246
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/12           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/12 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maximintegrated.com.
 

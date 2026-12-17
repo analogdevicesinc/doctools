@@ -7,12 +7,12 @@ The MAX4888B evaluation kit (EV kit) provides a proven design  to  evaluate  the
 
 The  EV  kit  PCB  comes  with  a  MAX4888BETI+  installed, which  is  available  in  a  lead(Pb)-free,  28-pin  (3.5mm  x 5.5mm) TQFN package with an exposed pad. The EV kit circuit requires a 3.3V power supply capable of supplying at least 100mA.
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                             |
-|---------------------|-------|-------------------------------------------------------------------------|
-| C1, C2, C6, C8, C10 |     5 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K   |
-| C3, C4, C5, C7, C9  |     5 | 1000pF Q 10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61C102K   |
-| C11                 |     1 | 10 F F Q 10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K    |
-| C12-C15             |     4 | 0.22 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A224K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C6, C8, C10 | 5 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K |
+| C3, C4, C5, C7, C9 | 5 | 1000pF Q 10%, 16V X5R ceramic capacitors (0402) Murata GRM155R61C102K |
+| C11 | 1 | 10 F F Q 10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C106K |
+| C12-C15 | 4 | 0.22 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A224K |
 
 ## MAX4888B Evaluation Kit
 
@@ -30,19 +30,19 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| JU1, JU2      |     2 | 3-pin headers                                                 |
-| P1-P12        |    12 | Edge-mount receptacle/SMA connectors                          |
-| R1, R2        |     2 | 49.9 I Q 1% resistors (0402)                                  |
-| U1            |     1 | 8.0Gbps dual passive switches (28 TQFN-EP) Maxim MAX4888BETI+ |
-| -             |     2 | Shunts                                                        |
-| -             |     1 | PCB: MAX4888B EVALUATION KIT                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 3-pin headers |
+| P1-P12 | 12 | Edge-mount receptacle/SMA connectors |
+| R1, R2 | 2 | 49.9 I Q 1% resistors (0402) |
+| U1 | 1 | 8.0Gbps dual passive switches (28 TQFN-EP) Maxim MAX4888BETI+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX4888B EVALUATION KIT |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -127,12 +127,12 @@ Table  1  shows  the  truth  table  for  the  device  control signals.  Use  the
 
 Table 1. SEL and SELB Jumper Description (JU1, JU2)
 
-| JU1 (SEL)   | JU2 (SELB)   | SWITCHES D_AIN_ TO AOUTA_   | SWITCHES D_AIN_ TO AOUTB_   |
-|-------------|--------------|-----------------------------|-----------------------------|
-| 2-3*        | 2-3          | Off                         | On                          |
-| 1-2         | 2-3          | Off                         | On                          |
-| 2-3*        | 1-2*         | On                          | Off                         |
-| 1-2         | 1-2*         | Off                         | On                          |
+| JU1 (SEL) | JU2 (SELB) | SWITCHES D_AIN_ TO AOUTA_ | SWITCHES D_AIN_ TO AOUTB_ |
+| - | - | - | - |
+| 2-3* | 2-3 | Off | On |
+| 1-2 | 2-3 | Off | On |
+| 2-3* | 1-2* | On | Off |
+| 1-2 | 1-2* | Off | On |
 
 <!-- image -->
 
@@ -194,8 +194,8 @@ Figure 7. MAX4888B EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4888BEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -208,9 +208,9 @@ Evaluates: MAX4888B
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

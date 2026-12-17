@@ -73,9 +73,9 @@ Voltage and Temperature Sensors Sensors for Tamper Switches and Wire Mesh Clock 
 
 ## Ordering Information
 
-| PART       | TEMP RANGE         | PIN-PACKAGE   | JTAG   |
-|------------|--------------------|---------------|--------|
-| ZA9L0xxxx+ | -40 ° C to +85 ° C | 256 LFBGA     | Yes    |
+| PART | TEMP RANGE | PIN-PACKAGE | JTAG |
+| - | - | - | - |
+| ZA9L0xxxx+ | -40 ° C to +85 ° C | 256 LFBGA | Yes |
 
 Note: The secure boot ROM in the device uses customerunique keys to verify the application image, so there is a unique part number per customer. Contact the factory for more information and to obtain samples for application development. +Denotes a lead(Pb)-free/RoHS-compliant package.
 

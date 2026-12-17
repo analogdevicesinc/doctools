@@ -7,31 +7,31 @@ The MAX5080 internal switching frequency is set to 250kHz. The MAX5080 normally 
 
 FireWire is a registered trademark of Apple Computer, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1, C2, C11   |     3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K     |
-| C3            |     1 | 47µF ±20%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J476M   |
-| C4            |     1 | 10µF ±20%, 50V X5S ceramic capacitor (1812) Taiyo Yuden UMK432C106M  |
-| C5            |     1 | 6800pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H682K  |
-| C6            |     1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K |
-| C7            |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223K    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C11 | 3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C3 | 1 | 47µF ±20%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J476M |
+| C4 | 1 | 10µF ±20%, 50V X5S ceramic capacitor (1812) Taiyo Yuden UMK432C106M |
+| C5 | 1 | 6800pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H682K |
+| C6 | 1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K |
+| C7 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223K |
 
 ## MAXIM
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C8            |     1 | 820pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H821K |
-| C9            |     1 | 0.47µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A474K   |
-| C10           |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K      |
-| D1            |     1 | 150mA, 100V Schottky diode (SOD-123) Vishay BAT46W                 |
-| D2            |     1 | 2A, 60V Schottky diode (SMB) Diodes Inc. B260                      |
-| L1            |     1 | 47µH, 2.1A inductor Sumida CDRH104R-470                            |
-| R1            |     1 | 6.81k Ω ±1% resistor (0603)                                        |
-| R2            |     1 | 4.02k Ω ±1% resistor (0603)                                        |
-| R3            |     1 | 1.4M Ω ±1% resistor (0603)                                         |
-| R4            |     1 | 604k Ω ±1% resistor (0603)                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 820pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H821K |
+| C9 | 1 | 0.47µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A474K |
+| C10 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K |
+| D1 | 1 | 150mA, 100V Schottky diode (SOD-123) Vishay BAT46W |
+| D2 | 1 | 2A, 60V Schottky diode (SMB) Diodes Inc. B260 |
+| L1 | 1 | 47µH, 2.1A inductor Sumida CDRH104R-470 |
+| R1 | 1 | 6.81k Ω ±1% resistor (0603) |
+| R2 | 1 | 4.02k Ω ±1% resistor (0603) |
+| R3 | 1 | 1.4M Ω ±1% resistor (0603) |
+| R4 | 1 | 604k Ω ±1% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -56,37 +56,37 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE       |
-|--------------|---------------|------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX5080EVKIT | 0°C to +70°C* | 16 Thin QFN-EP** |
 
 ## MAX5080 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                 |
-|---------------|-------|-----------------------------|
-| R5            |     1 | 187 Ω ±1% resistor (0603)   |
-| R6            |     1 | 1 Ω ±5% resistor (0603)     |
-| R7            |     1 | 3.01k Ω ±1% resistor (0603) |
-| R8            |     1 | 10k Ω ±5% resistor (0603)   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5 | 1 | 187 Ω ±1% resistor (0603) |
+| R6 | 1 | 1 Ω ±5% resistor (0603) |
+| R7 | 1 | 3.01k Ω ±1% resistor (0603) |
+| R8 | 1 | 10k Ω ±5% resistor (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                 |
-|---------------|-------|---------------------------------------------|
-| R9            |     0 | Not installed, resistor (0603)              |
-| U1            |     1 | MAX5080ATE (16-pin thin QFN- EP, 5mm x 5mm) |
-| None          |     1 | MAX5080 EV kit board                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R9 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | MAX5080ATE (16-pin thin QFN- EP, 5mm x 5mm) |
+| None | 1 | MAX5080 EV kit board |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Sumida      | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay      | -            | -            | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Diodes Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | - | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX5080 when contacting these component suppliers.
 

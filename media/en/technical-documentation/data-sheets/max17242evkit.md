@@ -44,32 +44,32 @@ Evaluates: MAX17242
 
 ## Table 1. EN Configuration (JU1)
 
-| SHUNT POSITION   | EN PIN            | MODE             |
-|------------------|-------------------|------------------|
-| 1-2*             | Connected to SUP  | Normal Operation |
-| 2-3              | Connected to PGND | Shutdown Mode    |
+| SHUNT POSITION | EN PIN | MODE |
+| - | - | - |
+| 1-2* | Connected to SUP | Normal Operation |
+| 2-3 | Connected to PGND | Shutdown Mode |
 
 ## Table 2. Operating-Mode and Frequency Control (JU2)
 
-| SHUNT POSITION   | FSYNC PIN                                        | MODE                                                |
-|------------------|--------------------------------------------------|-----------------------------------------------------|
-| 1-2*             | Connected to BIAS                                | Forced-PWM mode                                     |
-| 2-3              | Connected to AGND                                | Skip mode                                           |
-| Not installed    | Connected to FSYNC test point and external clock | Forced-PWM mode (device syncs to an external clock) |
+| SHUNT POSITION | FSYNC PIN | MODE |
+| - | - | - |
+| 1-2* | Connected to BIAS | Forced-PWM mode |
+| 2-3 | Connected to AGND | Skip mode |
+| Not installed | Connected to FSYNC test point and external clock | Forced-PWM mode (device syncs to an external clock) |
 
 ## Table 3. Spread Spectrum (JU3)
 
-| SHUNT POSITION   | SPS PIN           | MODE                     |
-|------------------|-------------------|--------------------------|
-| 1-2*             | Connected to BIAS | Spread-Spectrum Enabled  |
-| 2-3              | Connected to AGND | Spread-Spectrum Disabled |
+| SHUNT POSITION | SPS PIN | MODE |
+| - | - | - |
+| 1-2* | Connected to BIAS | Spread-Spectrum Enabled |
+| 2-3 | Connected to AGND | Spread-Spectrum Disabled |
 
 ## Table 4. PGOOD (JU4)
 
-| SHUNT POSITION   | MODE                        |
-|------------------|-----------------------------|
-| Installed*       | PGOOD pulled high to BIAS   |
-| Not installed    | PGOOD pulled high to V_PULL |
+| SHUNT POSITION | MODE |
+| - | - |
+| Installed* | PGOOD pulled high to BIAS |
+| Not installed | PGOOD pulled high to V_PULL |
 
 Ordering Information appears at end of data sheet.
 
@@ -128,50 +128,50 @@ Additional capacitance on C8 may be needed, depending on transient performance.
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Coilcraft Inc.  | www.coilcraft.com |
-| Murata Americas | www.murata.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft Inc. | www.coilcraft.com |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
-| TDK Corporation | www.tdk.com       |
+| TDK Corporation | www.tdk.com |
 
 Note: Indicate that you are using the MAX17242 when contacting these component suppliers.
 
 ## MAX17242 EV Bill of Materials
 
-| Ref_Des                 | Description                                                            |   Per Part Number | Per Part Number           |
-|-------------------------|------------------------------------------------------------------------|-------------------|---------------------------|
-| C1                      | 150uF, 50V aluminum electrolytic capacitor (G, 10x10.2)                |                 1 | Panasonic EEE-FK1H151P    |
-| C2                      | 4.7uF 10%, 50V X7R ceramic capacitor (1210)                            |                 1 | Murata GCM32ER71H475KA55L |
-| C3, C5                  | 0.1uF 10%, 50V X7R ceramic capacitor (0603)                            |                 2 | Murata GCM188R71H104KA57D |
-| C4                      | 2.2uF 10%, 50V X7R ceramic capacitor (0805)                            |                 1 | TDK C2012X7R1H225K125AC   |
-| C6                      | 0.1uF 10%, 50V X7R ceramic capacitor (0402)                            |                 1 | TDK CGA2B3X7R1H104K050BB  |
-| C7                      | 22uF 10%, 10V X7R ceramic capacitors (1210)                            |                 1 | Murata GCM32ER71A226KE12L |
-| C9                      | 2.2uF 10%, 10V X7R ceramic capactor (0603)                             |                 1 | Murata GRM188R71A225K     |
-| C10                     | 2200pF 10% 50V X7R ceramic capacitor (0402)                            |                 1 | Murata GRM155R71H222K     |
-| C11                     | 3pF 0.25% 50V C0G ceramic capacitor (0402)                             |                 1 | Murata GRM1555C1H3R0C     |
-| SUP, VINSUPSW, VOUT     | Multipurpose test points, red                                          |                 3 | Keystone 5010             |
-| PGND, PGND, AGND        | Multipurpose test points, black                                        |                 3 | Keystone 5011             |
-| PGOOD                   | Multipurpose test point, yellow                                        |                 1 | Keystone 5014             |
-| JU1-JU3                 | 3 pin header, 2.54MM, Comes in 36-40 Pin Strips (CUT TO FIT)           |                 3 | SULLINS PEC36SAAN         |
-| JU4                     | 2 pin header, 2.54MM, Comes in 36-40 Pin Strips (CUT TO FIT)           |                 1 | SULLINS PEC36SAAN         |
-| L1                      | 10uH, 7.6A Shielded Power inductor                                     |                 1 | Coilcraft XAL6060-103MEB  |
-| R1                      | 15.8k ohms 1% resistor (0402)                                          |                 1 | Any                       |
-| R2, R6, R11             | 0 ohms 5% resistor (0402)                                              |                 3 | Any                       |
-| R3                      | 100k ohms 5% resistor (0402)                                           |                 1 | Any                       |
-| R4                      | 73.2k ohms 1% resistor (0402)                                          |                 1 | Any                       |
-| R5                      | 10k ohms 5% resistor (0402)                                            |                 1 | Any                       |
-| R9                      | 0 ohms 5% resistor (1210)                                              |                 1 | Any                       |
-| U1                      | 220kHz to 2.2MHz, 2A Fully Integrated Step-down Converter (20 TQFN-EP) |                 1 | Maxim max17242ETPB+       |
-|                         | Shunts                                                                 |                 4 | Kycon SX1100-B            |
-| 2 oz.                   | PC board: max17242 EVALUATION KIT                                      |                 1 |                           |
-| C8                      | Not installed, ceramic capacitor (1210)                                |                 0 |                           |
-| C13                     | Not installed, ceramic capacitor (0603)                                |                 0 |                           |
-| C12, C14, C15, C16, C17 | Not installed, ceramic capacitor (0402)                                |                 0 |                           |
-| C18                     | Not installed, ceramic capacitor (0805)                                |                 0 |                           |
-| L2                      | Not Installed, Ferrite Bead (1206)                                     |                 0 |                           |
-| FSYNC                   | Not Installed Multipurpose test point, yellow                          |                 0 | Keystone 5014             |
-| R7, R8, R10             | Not installed, resistor (0402)                                         |                 0 |                           |
+| Ref_Des | Description | Per Part Number | Per Part Number |
+| - | - | - | - |
+| C1 | 150uF, 50V aluminum electrolytic capacitor (G, 10x10.2) | 1 | Panasonic EEE-FK1H151P |
+| C2 | 4.7uF 10%, 50V X7R ceramic capacitor (1210) | 1 | Murata GCM32ER71H475KA55L |
+| C3, C5 | 0.1uF 10%, 50V X7R ceramic capacitor (0603) | 2 | Murata GCM188R71H104KA57D |
+| C4 | 2.2uF 10%, 50V X7R ceramic capacitor (0805) | 1 | TDK C2012X7R1H225K125AC |
+| C6 | 0.1uF 10%, 50V X7R ceramic capacitor (0402) | 1 | TDK CGA2B3X7R1H104K050BB |
+| C7 | 22uF 10%, 10V X7R ceramic capacitors (1210) | 1 | Murata GCM32ER71A226KE12L |
+| C9 | 2.2uF 10%, 10V X7R ceramic capactor (0603) | 1 | Murata GRM188R71A225K |
+| C10 | 2200pF 10% 50V X7R ceramic capacitor (0402) | 1 | Murata GRM155R71H222K |
+| C11 | 3pF 0.25% 50V C0G ceramic capacitor (0402) | 1 | Murata GRM1555C1H3R0C |
+| SUP, VINSUPSW, VOUT | Multipurpose test points, red | 3 | Keystone 5010 |
+| PGND, PGND, AGND | Multipurpose test points, black | 3 | Keystone 5011 |
+| PGOOD | Multipurpose test point, yellow | 1 | Keystone 5014 |
+| JU1-JU3 | 3 pin header, 2.54MM, Comes in 36-40 Pin Strips (CUT TO FIT) | 3 | SULLINS PEC36SAAN |
+| JU4 | 2 pin header, 2.54MM, Comes in 36-40 Pin Strips (CUT TO FIT) | 1 | SULLINS PEC36SAAN |
+| L1 | 10uH, 7.6A Shielded Power inductor | 1 | Coilcraft XAL6060-103MEB |
+| R1 | 15.8k ohms 1% resistor (0402) | 1 | Any |
+| R2, R6, R11 | 0 ohms 5% resistor (0402) | 3 | Any |
+| R3 | 100k ohms 5% resistor (0402) | 1 | Any |
+| R4 | 73.2k ohms 1% resistor (0402) | 1 | Any |
+| R5 | 10k ohms 5% resistor (0402) | 1 | Any |
+| R9 | 0 ohms 5% resistor (1210) | 1 | Any |
+| U1 | 220kHz to 2.2MHz, 2A Fully Integrated Step-down Converter (20 TQFN-EP) | 1 | Maxim max17242ETPB+ |
+|  | Shunts | 4 | Kycon SX1100-B |
+| 2 oz. | PC board: max17242 EVALUATION KIT | 1 |  |
+| C8 | Not installed, ceramic capacitor (1210) | 0 |  |
+| C13 | Not installed, ceramic capacitor (0603) | 0 |  |
+| C12, C14, C15, C16, C17 | Not installed, ceramic capacitor (0402) | 0 |  |
+| C18 | Not installed, ceramic capacitor (0805) | 0 |  |
+| L2 | Not Installed, Ferrite Bead (1206) | 0 |  |
+| FSYNC | Not Installed Multipurpose test point, yellow | 0 | Keystone 5014 |
+| R7, R8, R10 | Not installed, resistor (0402) | 0 |  |
 
 Evaluates: MAX17242
 
@@ -231,8 +231,8 @@ MAX17242 EV Layer 3-Signal PGND
 
 #Denotes RoHS compliant.
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17242EVKIT# | EV Kit |
 
 │
@@ -241,12 +241,12 @@ MAX17242 EV Layer 3-Signal PGND
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                   | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------|-----------------|
-|                 0 | 12/15           | Initial release                                               | -               |
-|                 1 | 5/16            | Updated Table 2                                               | 1               |
-|                 2 | 8/16            | Removed FSYNC information in Table 2                          | 1               |
-|                 3 | 5/18            | Updated bill of materials, schematic, and PCB layout diagrams | 3-6             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/15 | Initial release | - |
+| 1 | 5/16 | Updated Table 2 | 1 |
+| 2 | 8/16 | Removed FSYNC information in Table 2 | 1 |
+| 3 | 5/18 | Updated bill of materials, schematic, and PCB layout diagrams | 3-6 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

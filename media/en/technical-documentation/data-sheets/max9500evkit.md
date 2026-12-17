@@ -7,22 +7,22 @@ The video input signals on the EV kit are DC-coupled. The video output signals f
 
 ## Component List
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                      |
-|-------------------------------------|-------|------------------------------------------------------------------|
-| C1                                  |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M  |
-| C2, C3, C4                          |     3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
-| C5, C6, C7                          |     0 | Not installed, capacitors (8mm x 10.2mm)                         |
-| C8, C9, C10                         |     0 | Not installed, capacitors (0603)                                 |
-| R1-R6                               |     6 | 75 Ω ±1% resistors (0805)                                        |
-| U1                                  |     1 | MAX9500EEE (16-pin QSOP)                                         |
-| YIN, YOUT, PBIN, PBOUT, PRIN, PROUT |     6 | 75 Ω BNC PC board mount connectors                               |
-| -                                   |     1 | MAX9500 EV kit PC board                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C2, C3, C4 | 3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C5, C6, C7 | 0 | Not installed, capacitors (8mm x 10.2mm) |
+| C8, C9, C10 | 0 | Not installed, capacitors (0603) |
+| R1-R6 | 6 | 75 Ω ±1% resistors (0805) |
+| U1 | 1 | MAX9500EEE (16-pin QSOP) |
+| YIN, YOUT, PBIN, PBOUT, PRIN, PROUT | 6 | 75 Ω BNC PC board mount connectors |
+| - | 1 | MAX9500 EV kit PC board |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9500 EV kit when contacting this supplier.
 
@@ -63,9 +63,9 @@ Maxim Integrated Products
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX9500EVKIT | 0°C to +70°C* | 16 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9500EVKIT | 0°C to +70°C* | 16 QSOP |
 
 ## Quick Start
 

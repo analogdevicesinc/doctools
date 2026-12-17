@@ -5,14 +5,14 @@ The MAX5099 evaluation kit (EV kit) is an assembled and tested PCB that contains
 
 The MAX5099 EV kit can deliver 5V at 2A from the first step-down DC-DC converter output and 3.3V at up to 1A from the second step-down DC-DC converter output. The MAX5099 switching frequency is set to 1.9MHz, and the two outputs switch 180° out-of-phase with respect to each other. A SYNC input facilitates external frequency synchronization of the EV kit. The 5V converter switching frequency is configurable to half that  of  the  3.3V  converter.  The  EV  kit  includes  a  shutdown feature, converter power-up sequencing, and individual converter enables.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1            |     1 | 22µF ±20%, 100V aluminum electrolytic capacitor (Size F or 8mm x 10.2mm) Panasonic EEEFK2A220P |
-| C2            |     1 | 4.7µF ±20%, 35V aluminum electrolytic capacitor (Size B or 4mm x 5.8mm) Panasonic EEEFK1V4R7R  |
-| C3            |     1 | 150µF ±20%, 25V aluminum electrolytic capacitor (Size F or 8mm x 10.2mm) Panasonic EEEFK1E151P |
-| C4, C5        |     2 | 10µF ±10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K                             |
-| C6, C14       |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K                            |
-| C7, C15, C25  |     3 | 22µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J226M                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF ±20%, 100V aluminum electrolytic capacitor (Size F or 8mm x 10.2mm) Panasonic EEEFK2A220P |
+| C2 | 1 | 4.7µF ±20%, 35V aluminum electrolytic capacitor (Size B or 4mm x 5.8mm) Panasonic EEEFK1V4R7R |
+| C3 | 1 | 150µF ±20%, 25V aluminum electrolytic capacitor (Size F or 8mm x 10.2mm) Panasonic EEEFK1E151P |
+| C4, C5 | 2 | 10µF ±10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
+| C6, C14 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C7, C15, C25 | 3 | 22µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J226M |
 
 <!-- image -->
 
@@ -34,21 +34,21 @@ The MAX5099 EV kit can deliver 5V at 2A from the first step-down DC-DC converter
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5099EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                         |
-|-------------------------|-------|---------------------------------------------------------------------|
-| C8, C16                 |     2 | 270pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H271K |
-| C9                      |     1 | 2200pF ±10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H222K |
-| C10, C18, C22, C23, C24 |     0 | Not installed, capacitors (0603)                                    |
-| C11                     |     1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A224K |
-| C12                     |     1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A225K  |
-| C13                     |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
-| C17                     |     1 | 2700pF ±10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H272K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8, C16 | 2 | 270pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H271K |
+| C9 | 1 | 2200pF ±10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H222K |
+| C10, C18, C22, C23, C24 | 0 | Not installed, capacitors (0603) |
+| C11 | 1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A224K |
+| C12 | 1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A225K |
+| C13 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C17 | 1 | 2700pF ±10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H272K |
 
 1
 
@@ -56,60 +56,60 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX5099 Evaluation Kit
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                                   |
-|------------------------|-------|-----------------------------------------------------------------------------------------------|
-| C19                    |     1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E105K                              |
-| C20                    |     1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J                              |
-| C21                    |     1 | 56pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H560J                              |
-| C26                    |     0 | Not installed, capacitor (0805)                                                               |
-| C27, C28               |     0 | Not installed, capacitors (Size F or 8mm x 10.2mm)                                            |
-| D1, D4                 |     2 | 200mA, 40V Schottky diodes (SOD523) Central Semi CMOSH-4E LEAD FREE (Top Mark: 4E)            |
-| D2, D5                 |     2 | 1A, 40V Schottky diodes (SOD123F) Central Semi CMMSH1-40 LEAD FREE (Top Mark: CS40F)          |
-| D3                     |     0 | Not installed, Schottky diode (SMB) Diodes Inc. B340LB-13-F (Recommended)                     |
-| D6                     |     0 | Not installed, Schottky diode (SMA) Diodes Inc. B240/A-13-F (Recommended)                     |
-| D7                     |     1 | 200mA, 100V high-conductance, ultra-fast diode (SOT23) Fairchild Semi MMBD4148 (Top Mark: 5H) |
-| J1, JU1, JU4, JU5, JU6 |     5 | 2-pin headers                                                                                 |
-| JU2, JU3               |     2 | 3-pin headers                                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C19 | 1 | 1µF ±10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E105K |
+| C20 | 1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J |
+| C21 | 1 | 56pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H560J |
+| C26 | 0 | Not installed, capacitor (0805) |
+| C27, C28 | 0 | Not installed, capacitors (Size F or 8mm x 10.2mm) |
+| D1, D4 | 2 | 200mA, 40V Schottky diodes (SOD523) Central Semi CMOSH-4E LEAD FREE (Top Mark: 4E) |
+| D2, D5 | 2 | 1A, 40V Schottky diodes (SOD123F) Central Semi CMMSH1-40 LEAD FREE (Top Mark: CS40F) |
+| D3 | 0 | Not installed, Schottky diode (SMB) Diodes Inc. B340LB-13-F (Recommended) |
+| D6 | 0 | Not installed, Schottky diode (SMA) Diodes Inc. B240/A-13-F (Recommended) |
+| D7 | 1 | 200mA, 100V high-conductance, ultra-fast diode (SOT23) Fairchild Semi MMBD4148 (Top Mark: 5H) |
+| J1, JU1, JU4, JU5, JU6 | 5 | 2-pin headers |
+| JU2, JU3 | 2 | 3-pin headers |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                      |
-|-------------------|-------|----------------------------------------------------------------------------------|
-| L1, L2            |     2 | 4.7µH, 3.4A DC inductors Sumida CDRH8D28NP-4R7NC                                 |
-| N1                |     1 | 100V, 44A n-channel MOSFET (TO-252/DPAK) Fairchild Semi FDD3672                  |
-| N2, N3            |     2 | 30V, 5.1A n-channel MOSFETs (SuperSOT-6) Fairchild Semi Si3456DV (Top Mark: 456) |
-| R1                |     1 | 3.9k Ω ±5% resistor (1210)                                                       |
-| R2                |     1 | 1M Ω ±5% resistor (0603)                                                         |
-| R3                |     1 | 100 Ω ±5% resistor (0603)                                                        |
-| R4, R13           |     2 | 0 Ω ±5% resistors (0603)                                                         |
-| R5                |     0 | Not installed, resistor (0603)                                                   |
-| R6                |     1 | 52.3k Ω ±1% resistor (0603)                                                      |
-| R7, R20, R22, R23 |     4 | 10k Ω ±1% resistors (0603)                                                       |
-| R8, R17           |     2 | 976 Ω ±1% resistors (0603)                                                       |
-| R9                |     1 | 12.7k Ω ±1% resistor (0603)                                                      |
-| R10, R11, R19     |     3 | 100k Ω ±5% resistors (0603)                                                      |
-| R12               |     1 | 6.49k Ω ±1% resistor (0603)                                                      |
-| R14               |     0 | Not installed, resistor (0402)                                                   |
-| R15               |     1 | 37.4k Ω ±1% resistor (0603)                                                      |
-| R16               |     1 | 12.1k Ω ±1% resistor (0603)                                                      |
-| R18               |     1 | 7.15k Ω ±1% resistor (0603)                                                      |
-| R21               |     1 | 1 Ω ±5% resistor (0603)                                                          |
-| U1                |     1 | Dual-output, step-down converter (32 TQFN-EP*) Maxim MAX5099ATJ+                 |
-| -                 |     6 | Shunts                                                                           |
-| -                 |     1 | PCB: MAX5099 Evaluation Kit+                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 4.7µH, 3.4A DC inductors Sumida CDRH8D28NP-4R7NC |
+| N1 | 1 | 100V, 44A n-channel MOSFET (TO-252/DPAK) Fairchild Semi FDD3672 |
+| N2, N3 | 2 | 30V, 5.1A n-channel MOSFETs (SuperSOT-6) Fairchild Semi Si3456DV (Top Mark: 456) |
+| R1 | 1 | 3.9k Ω ±5% resistor (1210) |
+| R2 | 1 | 1M Ω ±5% resistor (0603) |
+| R3 | 1 | 100 Ω ±5% resistor (0603) |
+| R4, R13 | 2 | 0 Ω ±5% resistors (0603) |
+| R5 | 0 | Not installed, resistor (0603) |
+| R6 | 1 | 52.3k Ω ±1% resistor (0603) |
+| R7, R20, R22, R23 | 4 | 10k Ω ±1% resistors (0603) |
+| R8, R17 | 2 | 976 Ω ±1% resistors (0603) |
+| R9 | 1 | 12.7k Ω ±1% resistor (0603) |
+| R10, R11, R19 | 3 | 100k Ω ±5% resistors (0603) |
+| R12 | 1 | 6.49k Ω ±1% resistor (0603) |
+| R14 | 0 | Not installed, resistor (0402) |
+| R15 | 1 | 37.4k Ω ±1% resistor (0603) |
+| R16 | 1 | 12.1k Ω ±1% resistor (0603) |
+| R18 | 1 | 7.15k Ω ±1% resistor (0603) |
+| R21 | 1 | 1 Ω ±5% resistor (0603) |
+| U1 | 1 | Dual-output, step-down converter (32 TQFN-EP*) Maxim MAX5099ATJ+ |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX5099 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                      |
-|----------------------------------------|--------------|------------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com          |
-| Diodes Inc.                            | 805-446-4800 | www.diodes.com               |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerican.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com            |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com               |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
 
 Note: Indicate that you are using the MAX5099 or MAX5098A when contacting these component suppliers.
 
@@ -186,10 +186,10 @@ supply current (5.2V to 19V input-voltage range). To set the MAX5099 to the shut
 
 ## Table 1. JU1 Jumper Functions (ON/OFF)
 
-| SHUNT POSITION   | ON/OFF PINS CONNECTED TO   | EV KIT FUNCTION   |
-|------------------|----------------------------|-------------------|
-| Installed*       | VIN (through resistor R1)  | Enabled           |
-| Not installed    | SGND (through resistor R2) | Shutdown          |
+| SHUNT POSITION | ON/OFF PINS CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| Installed* | VIN (through resistor R1) | Enabled |
+| Not installed | SGND (through resistor R2) | Shutdown |
 
 ## Converter Enables and Sequencing, EN1, EN2 (JU2, JU3)
 
@@ -199,18 +199,18 @@ The MAX5099 EV kit provides an option to set the MAX5099 IC to a shutdown mode, 
 
 Table 2. JU2 and JU3 Jumper Functions (EN1, EN2)
 
-| SHUNT POSITION   | SHUNT POSITION   | EN1, EN2 PINS CONNECTED TO                          | EV KIT FUNCTION                                        |
-|------------------|------------------|-----------------------------------------------------|--------------------------------------------------------|
-| JU2              | JU3              |                                                     |                                                        |
-| Not installed*   | Not installed    | • EN1 to VL (through R10) • EN2 to VL (through R19) | • Both converters enabled • No sequencing              |
-| Not installed*   | 1-2              | • EN1 to VL (through R10) • EN2 to SGND             | • Converter 1 enabled • Converter 2 disabled           |
-| Not installed*   | 2-3*             | • EN1 to VL (through R10) • EN2 to PGOOD1           | • Converter 1 enabled first • Converter 2 enabled last |
-| 1-2              | Not installed    | • EN1 to SGND • EN2 to VL (through R19)             | • Convert 1 disabled • Convert 2 enabled               |
-| 1-2              | 1-2              | • EN1 to SGND • EN2 to SGND                         | • Both converters disabled                             |
-| 1-2              | 2-3              | • EN1 to SGND • EN2 to PGOOD1                       | • Both converters disabled                             |
-| 2-3              | Not installed    | • EN1 to PGOOD2 • EN2 to VL (through R19)           | • Convert 2 enabled first • Convert 1 enabled last     |
-| 2-3              | 1-2              | • EN1 to PGOOD2 • EN2 to SGND                       | • Both converters disabled                             |
-| 2-3              | 2-3              | • EN1 to PGOOD2 • EN2 to PGOOD1                     | • Not allowed                                          |
+| SHUNT POSITION | SHUNT POSITION | EN1, EN2 PINS CONNECTED TO | EV KIT FUNCTION |
+| - | - | - | - |
+| JU2 | JU3 |  |  |
+| Not installed* | Not installed | • EN1 to VL (through R10) • EN2 to VL (through R19) | • Both converters enabled • No sequencing |
+| Not installed* | 1-2 | • EN1 to VL (through R10) • EN2 to SGND | • Converter 1 enabled • Converter 2 disabled |
+| Not installed* | 2-3* | • EN1 to VL (through R10) • EN2 to PGOOD1 | • Converter 1 enabled first • Converter 2 enabled last |
+| 1-2 | Not installed | • EN1 to SGND • EN2 to VL (through R19) | • Convert 1 disabled • Convert 2 enabled |
+| 1-2 | 1-2 | • EN1 to SGND • EN2 to SGND | • Both converters disabled |
+| 1-2 | 2-3 | • EN1 to SGND • EN2 to PGOOD1 | • Both converters disabled |
+| 2-3 | Not installed | • EN1 to PGOOD2 • EN2 to VL (through R19) | • Convert 2 enabled first • Convert 1 enabled last |
+| 2-3 | 1-2 | • EN1 to PGOOD2 • EN2 to SGND | • Both converters disabled |
+| 2-3 | 2-3 | • EN1 to PGOOD2 • EN2 to PGOOD1 | • Not allowed |
 
 *Default position.
 
@@ -224,10 +224,10 @@ The MAX5099 EV kit provides an option to reduce the converter 1 switching freque
 
 Table 3. JU4 Jumper Functions (FSEL\_1)
 
-| SHUNT POSITION   | FSEL_1 PIN CONNECTED TO   | CONVERTER 1's SWITCHING FREQUENCY   |
-|------------------|---------------------------|-------------------------------------|
-| Not installed*   | VL (through resistor R11) | Same as converter 2                 |
-| Installed        | SGND                      | Half of converter 2                 |
+| SHUNT POSITION | FSEL_1 PIN CONNECTED TO | CONVERTER 1's SWITCHING FREQUENCY |
+| - | - | - |
+| Not installed* | VL (through resistor R11) | Same as converter 2 |
+| Installed | SGND | Half of converter 2 |
 
 ## Synchronization Input, SYNC (JU5)
 
@@ -235,11 +235,11 @@ The MAX5099 EV kit provides a synchronization input (SYNC) that enables the MAX5
 
 ## Table 4. JU5 Jumper Functions (SYNC)
 
-| SHUNT POSITION                                                    | SYNC PIN CONNECTED TO          | EV KIT SYNCHRONIZATION   |
-|-------------------------------------------------------------------|--------------------------------|--------------------------|
-| Installed*                                                        | SGND                           | Internal oscillator      |
-| Not installed                                                     | SGND (through resistor R20)    | Internal oscillator      |
-| Not installed (external clock signal conn- ected to pin 1 of JU5) | User provided TTL clock signal | External clock           |
+| SHUNT POSITION | SYNC PIN CONNECTED TO | EV KIT SYNCHRONIZATION |
+| - | - | - |
+| Installed* | SGND | Internal oscillator |
+| Not installed | SGND (through resistor R20) | Internal oscillator |
+| Not installed (external clock signal conn- ected to pin 1 of JU5) | User provided TTL clock signal | External clock |
 
 <!-- image -->
 
@@ -251,10 +251,10 @@ The MAX5099 EV kit can be reconfigured for an inputvoltage range of 4.5V to 5.5V
 
 ## Table 5. JU6 Jumper Functions (VL, V+)
 
-| SHUNT POSITION   | VL, V+ PINS   | INPUT-VOLTAGE RANGE   |
-|------------------|---------------|-----------------------|
-| Not installed*   | Not connected | 5.2V to 19V           |
-| Installed        | Connected     | 4.5V to 5.5V          |
+| SHUNT POSITION | VL, V+ PINS | INPUT-VOLTAGE RANGE |
+| - | - | - |
+| Not installed* | Not connected | 5.2V to 19V |
+| Installed | Connected | 4.5V to 5.5V |
 
 ## Evaluating the MAX5098A
 

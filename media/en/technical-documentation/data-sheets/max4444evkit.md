@@ -5,26 +5,26 @@ The MAX4444 evaluation kit (EV kit) simplifies evaluation of the MAX4444 ultra-f
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| C1, C3        |     2 | 4.7µF ±20%, 10V tantalum capacitors AVX TAJA475M010R |
-| C2, C4        |     2 | 0.1µF ceramic capacitors                             |
-| R1, R2, R3    |     3 | 49.9 Ω ±1% resistors                                 |
-| R4            |     1 | 1M Ω ±5% resistor                                    |
-| R G           |     0 | Not installed                                        |
-| JU1           |     1 | 2-pin header                                         |
-| None          |     1 | Shunt (JU1)                                          |
-| IN-, IN+, OUT |     3 | SMA connectors                                       |
-| U1            |     1 | MAX4444ESE (16-Pin SO)                               |
-| None          |     1 | MAX4444 EV kit PC board                              |
-| None          |     1 | MAX4444 EV kit data sheet                            |
-| None          |     1 | MAX4444/MAX4445 data sheet                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 4.7µF ±20%, 10V tantalum capacitors AVX TAJA475M010R |
+| C2, C4 | 2 | 0.1µF ceramic capacitors |
+| R1, R2, R3 | 3 | 49.9 Ω ±1% resistors |
+| R4 | 1 | 1M Ω ±5% resistor |
+| R G | 0 | Not installed |
+| JU1 | 1 | 2-pin header |
+| None | 1 | Shunt (JU1) |
+| IN-, IN+, OUT | 3 | SMA connectors |
+| U1 | 1 | MAX4444ESE (16-Pin SO) |
+| None | 1 | MAX4444 EV kit PC board |
+| None | 1 | MAX4444 EV kit data sheet |
+| None | 1 | MAX4444/MAX4445 data sheet |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
 
 Note: Please indicate that you are using the MAX4444 or MAX4445 when contacting the above component supplier.
 
@@ -43,9 +43,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX4444EVKIT | 0°C to +70°C  | 16 SO        |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4444EVKIT | 0°C to +70°C | 16 SO |
 
 ## Quick Start
 
@@ -69,9 +69,9 @@ The MAX4444 EV kit layout has been optimized for high-speed signals, with carefu
 
 Table 1.  Jumper JU1 Functions
 
-| SHUNT         | MAX4444 ENABLE PIN                       | MAX4444 OUTPUT        |
-|---------------|------------------------------------------|-----------------------|
-| Installed     | Connected to VCC                         | MAX4444 enabled       |
+| SHUNT | MAX4444 ENABLE PIN | MAX4444 OUTPUT |
+| - | - | - |
+| Installed | Connected to VCC | MAX4444 enabled |
 | Not installed | Pulled to GND through 1M Ω resistor (R4) | MAX4444 in shut- down |
 
 ## Evaluating the MAX4445

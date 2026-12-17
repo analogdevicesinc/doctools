@@ -5,17 +5,17 @@ The MAX2130 evaluation kit (EV kit) simplifies evaluation  of  the  MAX2130 broa
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| C1            |     1 | 1000pF ceramic capacitor (0603)                 |
-| C2, C3        |     2 | 47pF ceramic capacitors (0603)                  |
-| C4-C7         |     4 | 0.1 µ F ceramic capacitors (0603)               |
-| C9            |     1 | 10 µ F, 10V tantalum capacitor, AVX TAJB106M010 |
-| C10           |     0 | Not installed                                   |
-| L1            |     1 | Ferrite bead, Murata BLM11A221SG (0603)         |
-| R1, R5, R7    |     3 | 43.2 Ω ± 1% resistors (0603)                    |
-| R2, R4, R6    |     3 | 86.6 Ω ± 1% resistors (0603)                    |
-| R3            |     1 | 15k Ω ± 1% resistor (0603)                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1000pF ceramic capacitor (0603) |
+| C2, C3 | 2 | 47pF ceramic capacitors (0603) |
+| C4-C7 | 4 | 0.1 µ F ceramic capacitors (0603) |
+| C9 | 1 | 10 µ F, 10V tantalum capacitor, AVX TAJB106M010 |
+| C10 | 0 | Not installed |
+| L1 | 1 | Ferrite bead, Murata BLM11A221SG (0603) |
+| R1, R5, R7 | 3 | 43.2 Ω ± 1% resistors (0603) |
+| R2, R4, R6 | 3 | 86.6 Ω ± 1% resistors (0603) |
+| R3 | 1 | 15k Ω ± 1% resistor (0603) |
 
 ## Test Equipment Required
 
@@ -40,9 +40,9 @@ This section lists the test equipment required for evaluating the MAX2130:
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE        | IC PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX2130EVKIT | -40 ° C to +85 ° C | 8 µ MAX-EP*  |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2130EVKIT | -40 ° C to +85 ° C | 8 µ MAX-EP* |
 
 *Exposed Paddle
 

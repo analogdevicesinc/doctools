@@ -5,18 +5,18 @@
 
 The MAX2232/MAX2233 evaluation kits (EV kits) simplify testing  of  the  MAX2232/MAX2233 900MHz ISM-band, 24dBm RF power amplifiers (PAs). They allow testing of all  device  functions  and  require  no  additional  support circuitry. Signal inputs and outputs use SMA connectors to  facilitate  the  connection  of  RF  test  equipment.  For evaluation of the PA with analog gain control, order the MAX2232EVKIT; for evaluation of the PA with 2-bit programmable gain control, order the MAX2233EVKIT.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| C1            |     1 | 10pF ±5% ceramic cap (0603) Murata GRM39COG100D050 or Taiyo Yuden UMK107CH100DZ     |
-| C2, C21       |     2 | 0.1µF ±10% ceramic caps (0603) Murata GRM39X7R104K016 or Taiyo Yuden EMK107BJ104KA  |
-| C3            |     1 | 3.9pF ±0.25pF porcelain capacitor Murata MA183R9C                                   |
-| C4            |     1 | 0.1µF ±10% ceramic cap (0805) Murata GRM40X7R104K025 or Taiyo Yuden TMK212 B104KT   |
-| C5, C11, C16  |     3 | 100pF ±5% ceramic caps (0805) Murata GRM40COG101J050 or Taiyo Yuden UMK212CH101JQ   |
-| C6, C17, C23  |     3 | 0.01µF ±10% ceramic caps (0805) Murata GRM40X7R103K050 or Taiyo Yuden UMK212 B103KQ |
-| C7, C12, C24  |     3 | 0.22µF ±10% ceramic caps (0805) Murata GRM40X7R224K016 or Taiyo Yuden EMK212BJ224KG |
-| C8, C13       |     2 | 100pF ±5% ceramic caps (0402) Murata GRM36COG101J050 or Taiyo Yuden UMK105CH101JW   |
-| C9            |     1 | 2200pF ±10% ceramic cap (0603) Murata GRM39X7R222K050 or Taiyo Yuden UMK107 B222KZ  |
-| C10, C14      |     2 | 0.01µF ±10% ceramic caps (0402) Murata GRM36X7R103K016 or Taiyo Yuden EMK105 B103KW |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10pF ±5% ceramic cap (0603) Murata GRM39COG100D050 or Taiyo Yuden UMK107CH100DZ |
+| C2, C21 | 2 | 0.1µF ±10% ceramic caps (0603) Murata GRM39X7R104K016 or Taiyo Yuden EMK107BJ104KA |
+| C3 | 1 | 3.9pF ±0.25pF porcelain capacitor Murata MA183R9C |
+| C4 | 1 | 0.1µF ±10% ceramic cap (0805) Murata GRM40X7R104K025 or Taiyo Yuden TMK212 B104KT |
+| C5, C11, C16 | 3 | 100pF ±5% ceramic caps (0805) Murata GRM40COG101J050 or Taiyo Yuden UMK212CH101JQ |
+| C6, C17, C23 | 3 | 0.01µF ±10% ceramic caps (0805) Murata GRM40X7R103K050 or Taiyo Yuden UMK212 B103KQ |
+| C7, C12, C24 | 3 | 0.22µF ±10% ceramic caps (0805) Murata GRM40X7R224K016 or Taiyo Yuden EMK212BJ224KG |
+| C8, C13 | 2 | 100pF ±5% ceramic caps (0402) Murata GRM36COG101J050 or Taiyo Yuden UMK105CH101JW |
+| C9 | 1 | 2200pF ±10% ceramic cap (0603) Murata GRM39X7R222K050 or Taiyo Yuden UMK107 B222KZ |
+| C10, C14 | 2 | 0.01µF ±10% ceramic caps (0402) Murata GRM36X7R103K016 or Taiyo Yuden EMK105 B103KW |
 
 ## Features
 
@@ -28,30 +28,30 @@ The MAX2232/MAX2233 evaluation kits (EV kits) simplify testing  of  the  MAX2232
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE    | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2232 EVKIT | -40°C to +85°C | 16 Pwr-QSOP  |
-| MAX2233 EVKIT | -40°C to +85°C | 16 Pwr-QSOP  |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2232 EVKIT | -40°C to +85°C | 16 Pwr-QSOP |
+| MAX2233 EVKIT | -40°C to +85°C | 16 Pwr-QSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| C15, C25      |     2 | 10µF, 16V tantalum capacitors AVX TAJC106K016                                     |
-| C18, C19      |     2 | 100pF ±5% ceramic caps (0603) Murata GRM39COG101J050 or Taiyo Yuden UMK107CH101JZ |
-| C20           |     1 | 0.1µF ±20% ceramic cap (0402) Taiyo Yuden LMK105BJ104MV                           |
-| C26           |     0 | Not installed                                                                     |
-| B1, B2        |     2 | 0 Ω ±5% resistors (0805)                                                          |
-| L1            |     1 | 1.65nH ±10% air core inductor Coilcraft 0906-2K                                   |
-| L2            |     1 | 39nH ±5% inductor (0603) Murata LQG11A39NJ00                                      |
-| L3            |     1 | 12nH ±5% inductor (0603) Murata LQG11A12NJ00                                      |
-| R1            |     1 | 49.9 Ω ±1% resistor (0402)                                                        |
-| RFIN, RFOUT   |     2 | SMA connectors (PC edge mount) EF Johnson 142-0701-801 or Digi-Key J502-ND        |
-| JU1, JU2      |     2 | 3-pin headers                                                                     |
-| None          |     2 | Shunts (JU1, JU2)                                                                 |
-| VCC, GND      |     2 | Test points Mouser 151-203                                                        |
-| U1            |     1 | MAX2232EEE (16-pin Pwr-QSOP) (for MAX2232 EV kit)                                 |
-| U1            |     1 | MAX2233EEE (16-pin Pwr-QSOP) (for MAX2233 EV kit)                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15, C25 | 2 | 10µF, 16V tantalum capacitors AVX TAJC106K016 |
+| C18, C19 | 2 | 100pF ±5% ceramic caps (0603) Murata GRM39COG101J050 or Taiyo Yuden UMK107CH101JZ |
+| C20 | 1 | 0.1µF ±20% ceramic cap (0402) Taiyo Yuden LMK105BJ104MV |
+| C26 | 0 | Not installed |
+| B1, B2 | 2 | 0 Ω ±5% resistors (0805) |
+| L1 | 1 | 1.65nH ±10% air core inductor Coilcraft 0906-2K |
+| L2 | 1 | 39nH ±5% inductor (0603) Murata LQG11A39NJ00 |
+| L3 | 1 | 12nH ±5% inductor (0603) Murata LQG11A12NJ00 |
+| R1 | 1 | 49.9 Ω ±1% resistor (0402) |
+| RFIN, RFOUT | 2 | SMA connectors (PC edge mount) EF Johnson 142-0701-801 or Digi-Key J502-ND |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts (JU1, JU2) |
+| VCC, GND | 2 | Test points Mouser 151-203 |
+| U1 | 1 | MAX2232EEE (16-pin Pwr-QSOP) (for MAX2232 EV kit) |
+| U1 | 1 | MAX2233EEE (16-pin Pwr-QSOP) (for MAX2233 EV kit) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,11 +63,11 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEB                |
-|-------------|--------------|--------------|--------------------|
-| Coilcraft   | 847-639-6400 | 847-639-1469 | www. coilcraft.com |
-| Murata      | 814-237-1431 | 814-238-0490 | www. murata.com    |
-| Taiyo Yuden | 408-573-4150 | 408-573-4159 | www. t-yuden.com   |
+| SUPPLIER | PHONE | FAX | WEB |
+| - | - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www. coilcraft.com |
+| Murata | 814-237-1431 | 814-238-0490 | www. murata.com |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 | www. t-yuden.com |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 

@@ -28,64 +28,64 @@ Data Memory or Register Content View and Edit
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXQ622-KIT# | EV Kit |
 
 #Denotes an RoHS-compliant device that may include lead(Pb), which is exempt under the RoHS requirements.
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                        |
-|------------------|-------|--------------------------------------------------------------------|
-| C1, C3, C10, C16 |     4 | 100nF, 10V ceramic capacitors (0603)                               |
-| C2, C6, C9, C11  |     4 | 1.0 F F, 10V ceramic capacitors (0603)                             |
-| C4, C5           |     2 | 43pF Q 5%, 50V ceramic capacitors (0603) Murata GRM1885C1H430JA01D |
-| C7, C8           |     2 | 18pF Q 5%, 50V ceramic capacitors (0603) KEMET C0603C180J5GACTU    |
-| C12              |     1 | 4.7 F F, 10V ceramic capacitor (0805)                              |
-| C13, C14         |     2 | 2.2 F F, 10V ceramic capacitors (0805)                             |
-| C15              |     1 | 10nF, 10V ceramic capacitor (0603)                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C10, C16 | 4 | 100nF, 10V ceramic capacitors (0603) |
+| C2, C6, C9, C11 | 4 | 1.0 F F, 10V ceramic capacitors (0603) |
+| C4, C5 | 2 | 43pF Q 5%, 50V ceramic capacitors (0603) Murata GRM1885C1H430JA01D |
+| C7, C8 | 2 | 18pF Q 5%, 50V ceramic capacitors (0603) KEMET C0603C180J5GACTU |
+| C12 | 1 | 4.7 F F, 10V ceramic capacitor (0805) |
+| C13, C14 | 2 | 2.2 F F, 10V ceramic capacitors (0805) |
+| C15 | 1 | 10nF, 10V ceramic capacitor (0603) |
 
 ## Evaluates:  MAXQ622 MAXQ622 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                  |
-|---------------------|-------|------------------------------------------------------------------------------|
-| CN1                 |     1 | USB Mini-B connector Tyco Electronics 1734035-2                              |
-| D1                  |     1 | High-power AlGaAS IR (870nm) LED Lite-On IT HSDL-4261                        |
-| D2                  |     1 | PIN photodiode 60 N Lite-On IT ASDL-5270-D22                                 |
-| D3                  |     1 | 6.4V, 200W Zener diode ON Semiconductor SMF5.0AT1G                           |
-| D4, D5, D6          |     3 | 1A, 200V standard recovery diodes Diodes Inc. DFLR1200-7                     |
-| DS1-DS4             |     4 | Surface-mount, 660nm, red LEDs (1206) Lumex SML-LX1206SRC-TR                 |
-| DS5                 |     1 | Surface-mount, 590nm, yellow LED (1206) Lumex SML-LX1206SYC-TR               |
-| FB1                 |     1 | Surface-mount ferrite bead (1206) Laird Technologies HZ1206C202R-10          |
-| F1                  |     1 | Fast-acting 500mA PICO-SMD fuse Littelfuse, Inc. 0459.500UR                  |
-| J2                  |     1 | 2.5mm power jack, through-hole mount CUI Inc. PJ-102B                        |
-| JH1-JH7, JH10, JH11 |     9 | 1 x 2 header pins, 0.100in spaced Sullins PEC02SAAN                          |
-| JH8, JH9            |     2 | 1 x 3 header pins, 0.100in spaced Sullins PEC03SAAN                          |
-| P0-P5               |     6 | 1 x 8 header pins, 0.100in spaced Sullins PEC08SAAN                          |
-| P6, P8, P9          |     3 | 1 x 6 header pins, 0.100in spaced Sullins PEC06SAAN                          |
-| P7                  |     1 | 2 x 5 header pin (JTAG connector), 0.100in-spaced dual row Sullins PEC05DAAN |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| CN1 | 1 | USB Mini-B connector Tyco Electronics 1734035-2 |
+| D1 | 1 | High-power AlGaAS IR (870nm) LED Lite-On IT HSDL-4261 |
+| D2 | 1 | PIN photodiode 60 N Lite-On IT ASDL-5270-D22 |
+| D3 | 1 | 6.4V, 200W Zener diode ON Semiconductor SMF5.0AT1G |
+| D4, D5, D6 | 3 | 1A, 200V standard recovery diodes Diodes Inc. DFLR1200-7 |
+| DS1-DS4 | 4 | Surface-mount, 660nm, red LEDs (1206) Lumex SML-LX1206SRC-TR |
+| DS5 | 1 | Surface-mount, 590nm, yellow LED (1206) Lumex SML-LX1206SYC-TR |
+| FB1 | 1 | Surface-mount ferrite bead (1206) Laird Technologies HZ1206C202R-10 |
+| F1 | 1 | Fast-acting 500mA PICO-SMD fuse Littelfuse, Inc. 0459.500UR |
+| J2 | 1 | 2.5mm power jack, through-hole mount CUI Inc. PJ-102B |
+| JH1-JH7, JH10, JH11 | 9 | 1 x 2 header pins, 0.100in spaced Sullins PEC02SAAN |
+| JH8, JH9 | 2 | 1 x 3 header pins, 0.100in spaced Sullins PEC03SAAN |
+| P0-P5 | 6 | 1 x 8 header pins, 0.100in spaced Sullins PEC08SAAN |
+| P6, P8, P9 | 3 | 1 x 6 header pins, 0.100in spaced Sullins PEC06SAAN |
+| P7 | 1 | 2 x 5 header pin (JTAG connector), 0.100in-spaced dual row Sullins PEC05DAAN |
 
-| DESIGNATION   | QTY   | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| P10           | 1     | 1 x 3 header pin, 0.100in spaced Sullins PEC03SAAN                                      |
-| Q1            | 1     | General-purpose small-signal npn transistor (40V, 200mA TO-92) ON Semiconductor 2N3904G |
-| R1            | 1     | 82 I Q 5%, 1/4W SMD resistor (1206)                                                     |
-| R2-R5, R9     | 5     | 180 I Q 5%, 1/10W SMD resistors (0603)                                                  |
-| R6            | 1     | 3.32k I Q 5%, 1/10W SMD resistor (0603)                                                 |
-| R7            | 1     | 10k I Q 5%, 1/10W SMD resistor (0603)                                                   |
-| R8            | 1     | 2 I Q 1%, 1/10W SMD resistor (0603)                                                     |
-| R10           | 1     | 10 I Q 1%, 1/10W SMD resistor (0603)                                                    |
-| SW1-SW9       | 9     | SPST normally open pushbutton switches OMRON Corp. B3FS-1000                            |
-| TP1-TP15      | 15    | Single-pin test points                                                                  |
-| U1            | 1     | Microcontroller with infrared module and USB (64 LQFP) Maxim MAXQ622G-0000+             |
-| U2            | 1     | +3.3V fixed-output LDO linear regulator (5 SOT23) Maxim MAX8887EZK33+                   |
-| U3            | 1     | Dual-channel high-speed ESD pro- tector (6 SOT23) Maxim MAX3207EAUT-T                   |
-| XU1           | -     | Socket (not populated)                                                                  |
-| Y1            | 1     | Fundamental-mode 18pF, 12MHz crystal ECS, Inc. ECS-120-18-4VX                           |
-| -             | 1     | PCB: MAXQ622 Eval Kit, REV B                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P10 | 1 | 1 x 3 header pin, 0.100in spaced Sullins PEC03SAAN |
+| Q1 | 1 | General-purpose small-signal npn transistor (40V, 200mA TO-92) ON Semiconductor 2N3904G |
+| R1 | 1 | 82 I Q 5%, 1/4W SMD resistor (1206) |
+| R2-R5, R9 | 5 | 180 I Q 5%, 1/10W SMD resistors (0603) |
+| R6 | 1 | 3.32k I Q 5%, 1/10W SMD resistor (0603) |
+| R7 | 1 | 10k I Q 5%, 1/10W SMD resistor (0603) |
+| R8 | 1 | 2 I Q 1%, 1/10W SMD resistor (0603) |
+| R10 | 1 | 10 I Q 1%, 1/10W SMD resistor (0603) |
+| SW1-SW9 | 9 | SPST normally open pushbutton switches OMRON Corp. B3FS-1000 |
+| TP1-TP15 | 15 | Single-pin test points |
+| U1 | 1 | Microcontroller with infrared module and USB (64 LQFP) Maxim MAXQ622G-0000+ |
+| U2 | 1 | +3.3V fixed-output LDO linear regulator (5 SOT23) Maxim MAX8887EZK33+ |
+| U3 | 1 | Dual-channel high-speed ESD pro- tector (6 SOT23) Maxim MAX3207EAUT-T |
+| XU1 | - | Socket (not populated) |
+| Y1 | 1 | Fundamental-mode 18pF, 12MHz crystal ECS, Inc. ECS-120-18-4VX |
+| - | 1 | PCB: MAXQ622 Eval Kit, REV B |
 
 Maxim Integrated
 
@@ -131,28 +131,28 @@ The MAXQ622 microcontroller provides a dedicated IR timer/counter  module  to  s
 
 ## Table 1. General-Purpose LED Connections
 
-| LED   | JUMPER   | PORT PIN   |
-|-------|----------|------------|
-| DS1   | JH1      | P3.0       |
-| DS2   | JH3      | P3.1       |
-| DS3   | JH4      | P3.2       |
-| DS4   | JH5      | P3.3       |
+| LED | JUMPER | PORT PIN |
+| - | - | - |
+| DS1 | JH1 | P3.0 |
+| DS2 | JH3 | P3.1 |
+| DS3 | JH4 | P3.2 |
+| DS4 | JH5 | P3.3 |
 
 ## Table 2. Jumper Functions
 
-| NAME   | DESCRIPTION                                                                                                                                                                                                                               |
-|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JH1    | Connects the board's DS1 LED cathode to the MAXQ622's port pin P3.0.                                                                                                                                                                      |
-| JH2    | Connects the board's D1 IR LED cathode to the MAXQ622's IRTX pin.                                                                                                                                                                         |
-| JH3    | Connects the board's DS2 LED cathode to the MAXQ622's port pin P3.1.                                                                                                                                                                      |
-| JH4    | Connects the board's DS3 LED cathode to the MAXQ622's port pin P3.2.                                                                                                                                                                      |
-| JH5    | Connects the board's DS4 LED cathode to the MAXQ622's port pin P3.3.                                                                                                                                                                      |
-| JH6    | Connects the IR receiver interface transistor's collector to the MAXQ622's IRRX pin.                                                                                                                                                      |
-| JH7    | Connects the IR receiver interface transistor's emitter (IR receiver enable) to the MAXQ622's port pin P0.7.                                                                                                                              |
-| JH8    | With pins 1 and 2 connected, powers the MAXQ622's VBUS supply from the USB VBUS supply (connected at CN1). With pins 2 and 3 connected, powers the MAXQ622's VBUS supply from the +5.0V DC supply connected at J2.                        |
-| JH9    | Connect pins 1 and 2 to power the MAXQ622's VDD supply from the output of the +3.3V fixed regulator. To power the MAXQ622 from a bench supply, disconnect the jumper from JH9 and connect the supply to JH9.2 (power) and JH9.3 (ground). |
-| JH10   | Connects the USB VBUS supply (from CN1) to the input to the +3.3V regulator.                                                                                                                                                              |
-| JH11   | When connected, the DS5 power LED lights when power is available at the input to the +3.3V regulator. When disconnected, the DS5 power LED is disabled.                                                                                   |
+| NAME | DESCRIPTION |
+| - | - |
+| JH1 | Connects the board's DS1 LED cathode to the MAXQ622's port pin P3.0. |
+| JH2 | Connects the board's D1 IR LED cathode to the MAXQ622's IRTX pin. |
+| JH3 | Connects the board's DS2 LED cathode to the MAXQ622's port pin P3.1. |
+| JH4 | Connects the board's DS3 LED cathode to the MAXQ622's port pin P3.2. |
+| JH5 | Connects the board's DS4 LED cathode to the MAXQ622's port pin P3.3. |
+| JH6 | Connects the IR receiver interface transistor's collector to the MAXQ622's IRRX pin. |
+| JH7 | Connects the IR receiver interface transistor's emitter (IR receiver enable) to the MAXQ622's port pin P0.7. |
+| JH8 | With pins 1 and 2 connected, powers the MAXQ622's VBUS supply from the USB VBUS supply (connected at CN1). With pins 2 and 3 connected, powers the MAXQ622's VBUS supply from the +5.0V DC supply connected at J2. |
+| JH9 | Connect pins 1 and 2 to power the MAXQ622's VDD supply from the output of the +3.3V fixed regulator. To power the MAXQ622 from a bench supply, disconnect the jumper from JH9 and connect the supply to JH9.2 (power) and JH9.3 (ground). |
+| JH10 | Connects the USB VBUS supply (from CN1) to the input to the +3.3V regulator. |
+| JH11 | When connected, the DS5 power LED lights when power is available at the input to the +3.3V regulator. When disconnected, the DS5 power LED is disabled. |
 
 ## Evaluates:  MAXQ622 MAXQ622 Evaluation Kit
 
@@ -174,16 +174,16 @@ The MAXQ622 EV kit provides eight momentary contact switches  intended  for  use
 
 Table 3. Switch Input Connections
 
-| PORT PIN   | SWITCH   |
-|------------|----------|
-| P1.0       | SW1      |
-| P1.1       | SW2      |
-| P1.2       | SW3      |
-| P1.3       | SW4      |
-| P1.4       | SW5      |
-| P1.5       | SW6      |
-| P1.6       | SW7      |
-| P1.7       | SW8      |
+| PORT PIN | SWITCH |
+| - | - |
+| P1.0 | SW1 |
+| P1.1 | SW2 |
+| P1.2 | SW3 |
+| P1.3 | SW4 |
+| P1.4 | SW5 |
+| P1.5 | SW6 |
+| P1.6 | SW7 |
+| P1.7 | SW8 |
 
 ## JTAG Interface
 
@@ -207,12 +207,12 @@ Figure 3b. MAXQ622 EV Kit Schematic-Pushbuttons (Sheet 2 of 2)
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                            | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------|-----------------|
-|                 0 | 4/10            | Initial release                                                                        | -               |
-|                 1 | 5/10            | Changed the part number in the Ordering Information table (RoHS compliant)             | 1               |
-|                 2 | 6/14            | Removed references to CD; no longer shipping CD with EV kit package                    | 1, 4            |
-|                 3 | 9/14            | Changed references from USB-to-JTAG board to USB-to-JTAG adapter and replaced Figure 2 | 1, 4-6          |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/10 | Initial release | - |
+| 1 | 5/10 | Changed the part number in the Ordering Information table (RoHS compliant) | 1 |
+| 2 | 6/14 | Removed references to CD; no longer shipping CD with EV kit package | 1, 4 |
+| 3 | 9/14 | Changed references from USB-to-JTAG board to USB-to-JTAG adapter and replaced Figure 2 | 1, 4-6 |
 
 <!-- image -->
 

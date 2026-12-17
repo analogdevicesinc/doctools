@@ -54,12 +54,12 @@ Caution:  Do  not  turn  on  the  power  supply  until  all connections are comp
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                                                                   |
-|----------|------------------|--------------------------------------------------------------------------------------------|
-| J1       | 1-2              | Boost controller enabled                                                                   |
-| J2       | 1-2              | FSYNC is pulled to V BIAS enabling FPWM mode                                               |
-| J3       | Installed        | PGOOD is pulled up to V BIAS when OUT is in regulation                                     |
-| J4       | 1-2              | OUT is shorted around the 20Ω resistor in the feedback network used for frequency analysis |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| J1 | 1-2 | Boost controller enabled |
+| J2 | 1-2 | FSYNC is pulled to V BIAS enabling FPWM mode |
+| J3 | Installed | PGOOD is pulled up to V BIAS when OUT is in regulation |
+| J4 | 1-2 | OUT is shorted around the 20Ω resistor in the feedback network used for frequency analysis |
 
 ## Detailed Description
 
@@ -77,8 +77,8 @@ The  EV  kit  provides  an  output  test  point  (PGOOD)  to monitor the status 
 
 ## Ordering Information
 
-| PART           | TYPE              |
-|----------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX25201EVKIT# | 24V/400kHz EV Kit |
 
 #Denotes RoHS compliant.
@@ -109,53 +109,53 @@ See  the  MAX25201  EV  Kit  Bill  of  Materials  to  select components for  eva
 
 ## MAX25201 EV Kit Bill of Materials
 
-| DESIGNATION           |   QTY | DESCRIPTION                                              | MFG PART #                             |
-|-----------------------|-------|----------------------------------------------------------|----------------------------------------|
-| C1, C2, C26, C27, C29 |     5 | 120uF ±20%, 50V Aluminum electrolytic capacitor (CASE_G) | PANASONIC EEH-ZC1H121P                 |
-| C3, C4                |     2 | 4.7uF206 ±10%, 50V X7R ceramic capacitor (1)             | TDK CGA5L3X7R1H475K160AB               |
-| C6                    |     1 | 2.2uF ±10%, 50V X7R ceramic capacitor (0805)             | TDK CGA4J3X7R1H225K125AB               |
-| C8                    |     1 | 0.022uF ±10%, 100V X7R ceramic capacitor (0603)          | TDK CGA3E2X7R2A223K080AA               |
-| C9                    |     1 | 0.1uF ±10%, 100V X7S ceramic capacitor (0603)            | TDK CGA3E3X7S2A104K080AB               |
-| C10                   |     1 | 0.047uF ±10%, 50V X7R ceramic capcitor (0603)            | MURATA GCM188R71H473KA55               |
-| C11, C12              |     2 | 10uF ±10%, 50V X7S ceramic capacitor (1210)              | TDK CGA6P3X7S1H106K250AB               |
-| C22                   |     1 | 0.1uF ±20%, 16V X7R ceramic capacitor (0402)             | TDK CGA2B1X7R1C104K050BC               |
-| D2                    |     1 | Diode, 75V, 0.3A (SOD-323)                               | DIODES INCORPORATED 1N4148WS-7         |
-| DS1                   |     1 | LED Red, VF=2V,IF=0.025A (SMT)                           | LITE-ON ELECTRONICS INC. LTST-C190KRKT |
-| L1                    |     1 | 2.2uH ±20%, 20A composite inductor                       | COILCRAFT XAL1010-222ME                |
-| Q1, Q2, Q3            |     3 | N-Channel FET, 60V, 71A, 61W, (SO-8FL)                   | ON SEMICONDUCTOR NVMFS5C670NLWFAFT1G   |
-| R1                    |     1 | 0.0015 OHM ±5%, 2W metal film resistor (2512)            | ROHM SEMICONDUCTOR PML100HZPJV1L5      |
-| R2                    |     1 | 91k OHM ± 1%; thick film resistor (0603)                 | VISHAY DALE CRCW060391K0FK             |
-| R3, R4, R11, R13      |     4 | 0 OHM ± 0%; thick film resistor (0603)                   | VISHAY DALE CRCW06030000ZS             |
-| R5                    |     1 | 71.5k OHM ±1%, thick film resistor (0603)                | YAGEO PHYCOMP RC0603FR-0771K5L         |
-| R7                    |     1 | 1k OHM ±1%, thick film resistor (0603)                   | VISHAY DALE CRCW06031K00FK             |
-| R8                    |     1 | 10k OHM ±1%, thick film resistor (0603)                  | VISHAY DALE CRCW060310K0FK             |
-| R9                    |     1 | 115kΩ ± 1%, thick film resistor (0603)                   | VISHAY CRCW0603115KFK                  |
-| R10                   |     1 | 4.99kΩ ± 1%, thick film resistor (0603)                  | VISHAY DALE CRCW06034K99FK             |
-| R14                   |     1 | 20kΩ ± 1%, thick film resistor (0603)                    | VISHAY DALE CRCW060320R0FK             |
-| U1                    |     1 | 36V Synchronous Boost Controller                         | MAX25201ATEA/VY+                       |
-| -                     |     1 | PCB: MAX25201 Evaluation Kit                             |                                        |
+| DESIGNATION | QTY | DESCRIPTION | MFG PART # |
+| - | - | - | - |
+| C1, C2, C26, C27, C29 | 5 | 120uF ±20%, 50V Aluminum electrolytic capacitor (CASE_G) | PANASONIC EEH-ZC1H121P |
+| C3, C4 | 2 | 4.7uF206 ±10%, 50V X7R ceramic capacitor (1) | TDK CGA5L3X7R1H475K160AB |
+| C6 | 1 | 2.2uF ±10%, 50V X7R ceramic capacitor (0805) | TDK CGA4J3X7R1H225K125AB |
+| C8 | 1 | 0.022uF ±10%, 100V X7R ceramic capacitor (0603) | TDK CGA3E2X7R2A223K080AA |
+| C9 | 1 | 0.1uF ±10%, 100V X7S ceramic capacitor (0603) | TDK CGA3E3X7S2A104K080AB |
+| C10 | 1 | 0.047uF ±10%, 50V X7R ceramic capcitor (0603) | MURATA GCM188R71H473KA55 |
+| C11, C12 | 2 | 10uF ±10%, 50V X7S ceramic capacitor (1210) | TDK CGA6P3X7S1H106K250AB |
+| C22 | 1 | 0.1uF ±20%, 16V X7R ceramic capacitor (0402) | TDK CGA2B1X7R1C104K050BC |
+| D2 | 1 | Diode, 75V, 0.3A (SOD-323) | DIODES INCORPORATED 1N4148WS-7 |
+| DS1 | 1 | LED Red, VF=2V,IF=0.025A (SMT) | LITE-ON ELECTRONICS INC. LTST-C190KRKT |
+| L1 | 1 | 2.2uH ±20%, 20A composite inductor | COILCRAFT XAL1010-222ME |
+| Q1, Q2, Q3 | 3 | N-Channel FET, 60V, 71A, 61W, (SO-8FL) | ON SEMICONDUCTOR NVMFS5C670NLWFAFT1G |
+| R1 | 1 | 0.0015 OHM ±5%, 2W metal film resistor (2512) | ROHM SEMICONDUCTOR PML100HZPJV1L5 |
+| R2 | 1 | 91k OHM ± 1%; thick film resistor (0603) | VISHAY DALE CRCW060391K0FK |
+| R3, R4, R11, R13 | 4 | 0 OHM ± 0%; thick film resistor (0603) | VISHAY DALE CRCW06030000ZS |
+| R5 | 1 | 71.5k OHM ±1%, thick film resistor (0603) | YAGEO PHYCOMP RC0603FR-0771K5L |
+| R7 | 1 | 1k OHM ±1%, thick film resistor (0603) | VISHAY DALE CRCW06031K00FK |
+| R8 | 1 | 10k OHM ±1%, thick film resistor (0603) | VISHAY DALE CRCW060310K0FK |
+| R9 | 1 | 115kΩ ± 1%, thick film resistor (0603) | VISHAY CRCW0603115KFK |
+| R10 | 1 | 4.99kΩ ± 1%, thick film resistor (0603) | VISHAY DALE CRCW06034K99FK |
+| R14 | 1 | 20kΩ ± 1%, thick film resistor (0603) | VISHAY DALE CRCW060320R0FK |
+| U1 | 1 | 36V Synchronous Boost Controller | MAX25201ATEA/VY+ |
+| - | 1 | PCB: MAX25201 Evaluation Kit |  |
 
-|                              |     | CHANGES FOR 8V, 2.1MHz                                   |                                  |
-|------------------------------|-----|----------------------------------------------------------|----------------------------------|
-| DESIGNATION                  | QTY | DESCRIPTION                                              | MFG PART #                       |
-| C1                           | 0   | Not Installed                                            |                                  |
-| C2                           | 1   | 100uF ±20%, 50V Aluminum electrolytic capacitor (CASE_G) | PANASONIC EEE-FP1H101AP          |
-| C5, C19                      | 2   | 0.015uF ±10%, 50V X7R ceramic capacitor (0603)           | GCM188R71H153KA37                |
-| C8, C18                      | 2   | 4700pF ±5%, 25V C0G ceramic capacitor (0603)             | TDK C1608C0G1E472J080AA          |
-| C11, C12, C13, C14, C15, C16 | 6   | 10uF ±10%, 50V X7S ceramic capacitor (1210)              | TDK CGA6P3X7S1H106K250AB         |
-| L1                           | 1   | 0.47uH ±20% Composite Inductor                           | WURTH ELECTRONICS INC. 744314047 |
-| R1                           | 1   | 0.003Ω± 1%, 3W, metal foil resistor (2512)               | SUSUMU CO LTD. KRL6432E-M-R003-F |
-| R2                           | 1   | 14.7kΩ± 1%, thick film resistor (0603)                   | VISHAY DALE CRCW060314K7FK       |
-| R3, R4, R11, R13             | 1   | 1.05Ω± 1%, thick film resistor (0603)                    | VISHAY DALE CRCW06031R05FKEA     |
-| R5                           | 1   | 12.1KΩ± 1%, thick film resistor (0603)                   | VISHAY DALE CRCW06031212FK       |
-| R9                           | 1   | 34.8kΩ ± 1%, thick film resistor (0603)                  | PANASONIC ERJ-3EKF3482           |
+|  |  | CHANGES FOR 8V, 2.1MHz |  |
+| - | - | - | - |
+| DESIGNATION | QTY | DESCRIPTION | MFG PART # |
+| C1 | 0 | Not Installed |  |
+| C2 | 1 | 100uF ±20%, 50V Aluminum electrolytic capacitor (CASE_G) | PANASONIC EEE-FP1H101AP |
+| C5, C19 | 2 | 0.015uF ±10%, 50V X7R ceramic capacitor (0603) | GCM188R71H153KA37 |
+| C8, C18 | 2 | 4700pF ±5%, 25V C0G ceramic capacitor (0603) | TDK C1608C0G1E472J080AA |
+| C11, C12, C13, C14, C15, C16 | 6 | 10uF ±10%, 50V X7S ceramic capacitor (1210) | TDK CGA6P3X7S1H106K250AB |
+| L1 | 1 | 0.47uH ±20% Composite Inductor | WURTH ELECTRONICS INC. 744314047 |
+| R1 | 1 | 0.003Ω± 1%, 3W, metal foil resistor (2512) | SUSUMU CO LTD. KRL6432E-M-R003-F |
+| R2 | 1 | 14.7kΩ± 1%, thick film resistor (0603) | VISHAY DALE CRCW060314K7FK |
+| R3, R4, R11, R13 | 1 | 1.05Ω± 1%, thick film resistor (0603) | VISHAY DALE CRCW06031R05FKEA |
+| R5 | 1 | 12.1KΩ± 1%, thick film resistor (0603) | VISHAY DALE CRCW06031212FK |
+| R9 | 1 | 34.8kΩ ± 1%, thick film resistor (0603) | PANASONIC ERJ-3EKF3482 |
 
-|             |     | CHANGES FOR MAX25200               |                         |
-|-------------|-----|------------------------------------|-------------------------|
-| DESIGNATION | QTY | DESCRIPTION                        | MFG PART #              |
-| Q2          | 0   | Not Installed                      |                         |
-| D3          | 1   | Schottky Diode, 60V, 10A (SOT1289) | Nexperia PMEG060V100EPD |
-| U1          | 1   | 36V Asynchronous Boost Controller  | MAX25200ATEA/VY+        |
+|  |  | CHANGES FOR MAX25200 |  |
+| - | - | - | - |
+| DESIGNATION | QTY | DESCRIPTION | MFG PART # |
+| Q2 | 0 | Not Installed |  |
+| D3 | 1 | Schottky Diode, 60V, 10A (SOT1289) | Nexperia PMEG060V100EPD |
+| U1 | 1 | 36V Asynchronous Boost Controller | MAX25200ATEA/VY+ |
 
 ## MAX25201 EV Kit Schematic
 
@@ -199,9 +199,9 @@ MAX25201 EV Kit Mask Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

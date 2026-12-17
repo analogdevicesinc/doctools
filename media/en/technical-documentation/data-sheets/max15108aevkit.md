@@ -73,10 +73,10 @@ The device features a regulator enable input. For normal operation,  a  shunt  s
 
 ## Table 1. Regulator Enable (EN) Jumper JU1 Description
 
-| SHUNT POSITION   | EN PIN                    | DEVICE OUTPUT   |
-|------------------|---------------------------|-----------------|
-| Installed*       | Connected to IN           | Enabled         |
-| Not installed    | Pulled to PGND through R4 | Disabled        |
+| SHUNT POSITION | EN PIN | DEVICE OUTPUT |
+| - | - | - |
+| Installed* | Connected to IN | Enabled |
+| Not installed | Pulled to PGND through R4 | Disabled |
 
 *Default position.
 
@@ -84,39 +84,39 @@ The device features a regulator enable input. For normal operation,  a  shunt  s
 
 MAX15108AEVKIT# REV A BOM
 
-|   QTY | Reference Designators   | Description                                                         | Manufacturer Part Number   |
-|-------|-------------------------|---------------------------------------------------------------------|----------------------------|
-|     3 | C1, C2, C19             | CAP, 10UF, 6.3V, 10%,X5R,CER,0603                                   | Murata GRM188R60J106K      |
-|     0 | C3, C4, C21             | 0603, not installed                                                 |                            |
-|     4 | C5,C7, C8, C9           | CAP, CAP, 47UF, 6.3V, 20%, X5R,CER,1206                             | Murata GRM31CR60J476M      |
-|     1 | C6                      | CAP, 2200PF, 50V, 10%, X7R, CER, 0603                               | TDK C1608X7R1H222K         |
-|     1 | C10                     | CAP, 0.1UF, 50V, 10%, X7R, CER, 0603                                | Murata GRM188R70J104KA01   |
-|     1 | C14                     | CAP, 100PF, 50V,5%, C0G, CER, 0603                                  | Murata GRM1885C1H101J      |
-|     1 | C15                     | CAP, 4700PF, 50V,10%, X7R, CER, 0603                                | Murata GRM1885C1H101J      |
-|     1 | C16                     | CAP, 0.033UF, 16V,10%, X7R, CER, 0603                               | Murata GRM188R71C333K      |
-|     1 | C20                     | CAP, 1UF, 6.3V, 10%, X7R, CER, 0603                                 | Murata GRM188R70J105K      |
-|     0 | C22                     | CAP, 220μF, 10V, 20%,aluminum electrolytic capacitor(6.3mm x 7.7mm) | Panasonic EEE1AA221XP      |
-|     1 | C23                     | CAP, 2.2UF, 10V, 10%, X7R, CER, 0603                                | Murata GRM188R71A225K      |
-|     1 | JU1                     | HEADER 36-40 PINS (CUT TO FIT)                                      | SULLINS PEC36SAAN          |
-|     1 | L1                      | INDUCTOR, 0.33UH,20%,18A                                            | Vishay IHLP2525BDERR33M01  |
-|     1 | R1                      | RES, 8.06KOHM 1% 0603                                               | any                        |
-|     1 | R2                      | RES, 5.36KOHMS, 1%,0603                                             | any                        |
-|     1 | R3                      | RES, 2.43K OHMS 1% 0603                                             | any                        |
-|     2 | R4, R5                  | RES, 100K OHMS,5% 0603                                              | any                        |
-|     1 | R6                      | RES, 10 OHMS, 5% 0603                                               | any                        |
-|     1 | R8                      | RES, 1OHM, 1% 0805                                                  | IRC LVC-LVC0805LF-1R00-F   |
-|     1 | R9                      | RES, 1KOHM, 5% 0603                                                 | any                        |
-|     1 | U1                      | WLP HC, W202D2Z+1                                                   | Maxim MAX15108AEWP+        |
-|     2 |                         | SHUNT SHORTING JUMPER                                               | SULLINS STC02SYAN          |
+| QTY | Reference Designators | Description | Manufacturer Part Number |
+| - | - | - | - |
+| 3 | C1, C2, C19 | CAP, 10UF, 6.3V, 10%,X5R,CER,0603 | Murata GRM188R60J106K |
+| 0 | C3, C4, C21 | 0603, not installed |  |
+| 4 | C5,C7, C8, C9 | CAP, CAP, 47UF, 6.3V, 20%, X5R,CER,1206 | Murata GRM31CR60J476M |
+| 1 | C6 | CAP, 2200PF, 50V, 10%, X7R, CER, 0603 | TDK C1608X7R1H222K |
+| 1 | C10 | CAP, 0.1UF, 50V, 10%, X7R, CER, 0603 | Murata GRM188R70J104KA01 |
+| 1 | C14 | CAP, 100PF, 50V,5%, C0G, CER, 0603 | Murata GRM1885C1H101J |
+| 1 | C15 | CAP, 4700PF, 50V,10%, X7R, CER, 0603 | Murata GRM1885C1H101J |
+| 1 | C16 | CAP, 0.033UF, 16V,10%, X7R, CER, 0603 | Murata GRM188R71C333K |
+| 1 | C20 | CAP, 1UF, 6.3V, 10%, X7R, CER, 0603 | Murata GRM188R70J105K |
+| 0 | C22 | CAP, 220μF, 10V, 20%,aluminum electrolytic capacitor(6.3mm x 7.7mm) | Panasonic EEE1AA221XP |
+| 1 | C23 | CAP, 2.2UF, 10V, 10%, X7R, CER, 0603 | Murata GRM188R71A225K |
+| 1 | JU1 | HEADER 36-40 PINS (CUT TO FIT) | SULLINS PEC36SAAN |
+| 1 | L1 | INDUCTOR, 0.33UH,20%,18A | Vishay IHLP2525BDERR33M01 |
+| 1 | R1 | RES, 8.06KOHM 1% 0603 | any |
+| 1 | R2 | RES, 5.36KOHMS, 1%,0603 | any |
+| 1 | R3 | RES, 2.43K OHMS 1% 0603 | any |
+| 2 | R4, R5 | RES, 100K OHMS,5% 0603 | any |
+| 1 | R6 | RES, 10 OHMS, 5% 0603 | any |
+| 1 | R8 | RES, 1OHM, 1% 0805 | IRC LVC-LVC0805LF-1R00-F |
+| 1 | R9 | RES, 1KOHM, 5% 0603 | any |
+| 1 | U1 | WLP HC, W202D2Z+1 | Maxim MAX15108AEWP+ |
+| 2 |  | SHUNT SHORTING JUMPER | SULLINS STC02SYAN |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE               |
-|-----------------|--------------|-----------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Americas | 770-436-1300 | www.muratamericas.com |
-| Taiyo Yuden     | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.       | 847-803-6100 | www.component.tdk.com |
-| Vishay          | 402-563-6866 | www.vishay.com        |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX15108A when contacting these component suppliers.
 
@@ -158,8 +158,8 @@ MAX15108A EV Kit-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15108EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -172,10 +172,10 @@ MAX15108A EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION               | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------|-----------------|
-|                 0 | 7/16            | Initial release           | -               |
-|                 1 | 8/18            | Updated Bill of Materials | 3               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/16 | Initial release | - |
+| 1 | 8/18 | Updated Bill of Materials | 3 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -7,28 +7,28 @@ The MAX1705 EV kit is a fully assembled and tested surface-mount circuit board. 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                     |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 22µF, 25V tantalum capacitor Sprague 593D226X0025D2W or AVX TPSD226M025R0200                                    |
-| C8            |     1 | 220µF, 10V low-ESR tantalum capacitor Sprague 594D227X0010D2T, Sprague 593D227X0010D2W, or AVX TPSE227M010R0100 |
-| C3            |     1 | 0.1µF ceramic capacitor                                                                                         |
-| C4            |     1 | 22µF, 6.3V tantalum capacitor Sprague 595D226X06R3B2T                                                           |
-| C5, C7, C9    |     3 | 0.33µF ceramic capacitors                                                                                       |
-| C6            |     1 | 22pF ceramic capacitor                                                                                          |
-| C2            |     0 | Open                                                                                                            |
-| D1            |     1 | Schottky diode Motorola MBR0520L                                                                                |
-| L1            |     1 | 10µH inductor Sumida CDR74B-100                                                                                 |
-| R1            |     1 | 267k Ω , 1% resistor                                                                                            |
-| R2, R4        |     2 | 100k Ω , 1% resistors                                                                                           |
-| R3            |     1 | 165k Ω , 1% resistor                                                                                            |
-| R5            |     0 | Open                                                                                                            |
-| R6            |     1 | 0 Ω resistor                                                                                                    |
-| R7, R8, R9    |     3 | 100k Ω , 5% resistors                                                                                           |
-| U1            |     1 | MAX1705EEE (QSOP-16)                                                                                            |
-| JU1, JU2, JU3 |     3 | 2-pin headers                                                                                                   |
-| JU4           |     1 | 3-pin header                                                                                                    |
-| None          |     1 | Shunt                                                                                                           |
-| None          |     1 | MAX1705 PC board                                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 25V tantalum capacitor Sprague 593D226X0025D2W or AVX TPSD226M025R0200 |
+| C8 | 1 | 220µF, 10V low-ESR tantalum capacitor Sprague 594D227X0010D2T, Sprague 593D227X0010D2W, or AVX TPSE227M010R0100 |
+| C3 | 1 | 0.1µF ceramic capacitor |
+| C4 | 1 | 22µF, 6.3V tantalum capacitor Sprague 595D226X06R3B2T |
+| C5, C7, C9 | 3 | 0.33µF ceramic capacitors |
+| C6 | 1 | 22pF ceramic capacitor |
+| C2 | 0 | Open |
+| D1 | 1 | Schottky diode Motorola MBR0520L |
+| L1 | 1 | 10µH inductor Sumida CDR74B-100 |
+| R1 | 1 | 267k Ω , 1% resistor |
+| R2, R4 | 2 | 100k Ω , 1% resistors |
+| R3 | 1 | 165k Ω , 1% resistor |
+| R5 | 0 | Open |
+| R6 | 1 | 0 Ω resistor |
+| R7, R8, R9 | 3 | 100k Ω , 5% resistors |
+| U1 | 1 | MAX1705EEE (QSOP-16) |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| JU4 | 1 | 3-pin header |
+| None | 1 | Shunt |
+| None | 1 | MAX1705 PC board |
 
 ## MAXIM
 
@@ -54,23 +54,23 @@ The MAX1705 EV kit is a fully assembled and tested surface-mount circuit board. 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP. RANGE   | BOARD TYPE    |
-|--------------|---------------|---------------|
-| MAX1705EVKIT | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1705EVKIT | 0°C to +70°C | Surface Mount |
 
 Note: To evaluate the MAX1706, request a MAX1706EEE free sample with the MAX1705 EV kit.
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER        | PHONE          | FAX            |
-|-----------------|----------------|----------------|
-| AVX             | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft       | (847) 639-6400 | (847) 639-1469 |
-| Coiltronics     | (561) 241-7876 | (561) 241-9339 |
-| Dale-Vishay     | (402) 564-3131 | (402) 563-6418 |
-| Motorola        | (602) 303-5454 | (602) 994-6430 |
-| Sprague         | (603) 224-1961 | (603) 224-1430 |
-| Sumida          | (847) 956-0666 | (847) 956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Coiltronics | (561) 241-7876 | (561) 241-9339 |
+| Dale-Vishay | (402) 564-3131 | (402) 563-6418 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (847) 956-0666 | (847) 956-0702 |
 | Vishay/Vitramon | (203) 268-6261 | (203) 452-5670 |
 
 Note: Please indicate that you are using the MAX1705 when contacting these component suppliers.
@@ -101,10 +101,10 @@ The two-pin header JU1 selects shutdown mode. Table 1 lists the selectable jumpe
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | ONA PIN           | MAX1705 OUTPUT                                  |
-|------------------|-------------------|-------------------------------------------------|
-| On               | Connected to GND  | Shutdown mode, VOUT = 0V, POUT = V IN - V DIODE |
-| Off              | Connected to POUT | MAX1705 enabled, VOUT = 3.3V, POUT = 4.5V       |
+| SHUNT LOCATION | ONA PIN | MAX1705 OUTPUT |
+| - | - | - |
+| On | Connected to GND | Shutdown mode, VOUT = 0V, POUT = V IN - V DIODE |
+| Off | Connected to POUT | MAX1705 enabled, VOUT = 3.3V, POUT = 4.5V |
 
 ## Switching Mode
 
@@ -112,10 +112,10 @@ The two-pin header JU2 selects either PFM or PWM switching mode. Table 2 lists t
 
 Table 2.  Jumper JU2 Functions
 
-| SHUNT LOCATION   | CLK/SEL PIN       | SWITCHING MODE                                         |
-|------------------|-------------------|--------------------------------------------------------|
-| On               | Connected to GND  | PFM mode, I TOTAL = 120mA at 2.4V input                |
-| Off              | Connected to POUT | Fixed PWM mode (300kHz), I TOTAL = 450mA at 2.4V input |
+| SHUNT LOCATION | CLK/SEL PIN | SWITCHING MODE |
+| - | - | - |
+| On | Connected to GND | PFM mode, I TOTAL = 120mA at 2.4V input |
+| Off | Connected to POUT | Fixed PWM mode (300kHz), I TOTAL = 450mA at 2.4V input |
 
 ## Tracking Mode
 
@@ -125,10 +125,10 @@ The two-pin header JU3 selects the tracking mode. Table 3 lists the selectable j
 
 Table 3.  Jumper JU3 Functions
 
-| SHUNT LOCATION   | TRACK PIN         | TRACKING MODE                           |
-|------------------|-------------------|-----------------------------------------|
-| On               | Connected to POUT | Tracking mode; POUT is 300mV above VOUT |
-| Off              | Connected to GND  | Normal operation                        |
+| SHUNT LOCATION | TRACK PIN | TRACKING MODE |
+| - | - | - |
+| On | Connected to POUT | Tracking mode; POUT is 300mV above VOUT |
+| Off | Connected to GND | Normal operation |
 
 ## Power-Good Output
 
@@ -152,10 +152,10 @@ The MAX1705 EV kit can also be used to evaluate the MAX1706. Simply replace the 
 
 ## Table 4.  Jumper JU4 Functions
 
-| SHUNT LOCATION   | PWRGD OUTPUT                      |
-|------------------|-----------------------------------|
-| 1 and 2          | Detects low-battery voltage input |
-| 2 and 3          | Detects low-voltage output        |
+| SHUNT LOCATION | PWRGD OUTPUT |
+| - | - |
+| 1 and 2 | Detects low-battery voltage input |
+| 2 and 3 | Detects low-voltage output |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

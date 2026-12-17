@@ -80,12 +80,12 @@ The  EN/UVLO  pin  on  the  device  serves  as  an  on/ off  control  while  als
 
 ## Table 1. Enable Control (EN/UVLO) (J1) Jumper Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                      | VOUT OUTPUT             |
-|------------------|--------------------------------------------------|-------------------------|
-| J1               |                                                  |                         |
-| 1-2              | Connected to VIN                                 | Always Enabled          |
-| 2-3              | Connected to GND                                 | Always Disabled         |
-| Open*            | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15.5V |
+| SHUNT POSITION | EN/UVLO PIN | VOUT OUTPUT |
+| - | - | - |
+| J1 |  |  |
+| 1-2 | Connected to VIN | Always Enabled |
+| 2-3 | Connected to GND | Always Disabled |
+| Open* | Connected to midpoint of R1, R2 resistor-divider | Enabled at V IN ≥ 15.5V |
 
 *Default position.
 
@@ -117,11 +117,11 @@ NOTE 2: The iso-buck converter typically needs 10% minimum load to regulate the 
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE           |
-|------------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Wurth Electronik | www.we-online.com |
-| Murata Americas  | www.murata.com    |
-| Panasonic Corp.  | www.panasonic.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17681 when contacting these component suppliers.
 
@@ -137,8 +137,8 @@ See the following links for component information, PCB files, and schematic.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17681EVKITB# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -149,10 +149,10 @@ See the following links for component information, PCB files, and schematic.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                         | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------|-----------------|
-|                 0 | 2/16            | Initial release                     | -               |
-|                 1 | 5/16            | Updated General Description section | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/16 | Initial release | - |
+| 1 | 5/16 | Updated General Description section | 1, 2 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 
@@ -162,22 +162,22 @@ Maxim Integrated cannot assume responsibility for use of any circuitry other tha
 
 <!-- image -->
 
-|   S NO | Designation   |   Qty | Description                                                  | Manufacturer Partnumber-1          | Manufacturer Partnumber-2   | Manufacturer Partnumber-3   | Manufacturer Partnumber-4   |
-|--------|---------------|-------|--------------------------------------------------------------|------------------------------------|-----------------------------|-----------------------------|-----------------------------|
-|      1 | C1            |     1 | 1µF±10%, 50V,X7R Ceramic capacitor (1206)                    | Murata GRM31CR71H105KA61           | KEMET C1206C105K5RAC        | Murata GRM31MR71H105KA88    |                             |
-|      2 | C2            |     1 | 1µF±10% 16V X7R Ceramic capacitor (0603)                     | Murata GRM188R71C105KA12           | KEMET C0603C105K4RAC        | TDK C1608X7R1C105K          | TAIYO YUDEN EMK107B7105KA   |
-|      3 | C3            |     1 | 33nF±10%,25V, X7R ceramic capacitor (0402)                   | Murata GRM155R71E333KA88           |                             |                             |                             |
-|      4 | C4            |     1 | 0.082uF±10%,16V, X7R ceramic capacitor (0402)                | Murata C0402C823K4RAC              | KEMET C0402C823K4RAC        |                             |                             |
-|      5 | C5            |     1 | 820pF±5%,50V,COG ceramic capacitor (0402)                    | Murata GRM1555C1H821J              | KEMET C0402C821J5GAC        |                             |                             |
-|      6 | C6            |     1 | 10uF±10%,16V, X7R ceramic capacitor (1206)                   | Murata GRM31CR71C106KAC7           |                             |                             |                             |
-|      7 | C7, C8        |     2 | 4.7uF±10%,50V, X7R ceramic capacitor (1206)                  | Murata GRM31CR71H475KA12           |                             |                             |                             |
-|      8 | C9, C10       |     2 | 2.2uF±10%,50V, X7R ceramic capacitor (1206)                  | Murata GRM31CR71H225KA88           | TAIYO YUDEN UMK316B7225K    |                             |                             |
-|      9 | C11           |     1 | 1000PF ±10%,1500V, X7R                                       | AVX 1206SC102KAT                   |                             |                             |                             |
-|     10 | C12, C13      |     2 | 0.1uF±10%, 25V, X7R ceramic capacitor(0402)                  | Murata GRM155R71E104KE14           |                             |                             |                             |
-|     11 | C14           |     1 | 0.01uF±10%, 50V, X7R ceramic capacitor (0402)                | Murata GRM155R71H103KA88           | KEMET C0402C103K5RAC        |                             |                             |
-|     12 | C15           |     1 | 22uF, 20%, 50V, ALUMINUM ELECTROLYTIC CAPACITOR 6.60*6.60mm, | Panasonic EEEFK1H220P              |                             |                             |                             |
-|     13 | D1, D2        |     2 | 100V/1A, PowerDI®123                                         | Diode Inc. DFLS1100-7              |                             |                             |                             |
-|     14 | J1            |     1 | 3-pin headers                                                | SULLINS ELECTRONICS CORP PEC03SAAN |                             |                             |                             |
+| S NO | Designation | Qty | Description | Manufacturer Partnumber-1 | Manufacturer Partnumber-2 | Manufacturer Partnumber-3 | Manufacturer Partnumber-4 |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | 1 | 1µF±10%, 50V,X7R Ceramic capacitor (1206) | Murata GRM31CR71H105KA61 | KEMET C1206C105K5RAC | Murata GRM31MR71H105KA88 |  |
+| 2 | C2 | 1 | 1µF±10% 16V X7R Ceramic capacitor (0603) | Murata GRM188R71C105KA12 | KEMET C0603C105K4RAC | TDK C1608X7R1C105K | TAIYO YUDEN EMK107B7105KA |
+| 3 | C3 | 1 | 33nF±10%,25V, X7R ceramic capacitor (0402) | Murata GRM155R71E333KA88 |  |  |  |
+| 4 | C4 | 1 | 0.082uF±10%,16V, X7R ceramic capacitor (0402) | Murata C0402C823K4RAC | KEMET C0402C823K4RAC |  |  |
+| 5 | C5 | 1 | 820pF±5%,50V,COG ceramic capacitor (0402) | Murata GRM1555C1H821J | KEMET C0402C821J5GAC |  |  |
+| 6 | C6 | 1 | 10uF±10%,16V, X7R ceramic capacitor (1206) | Murata GRM31CR71C106KAC7 |  |  |  |
+| 7 | C7, C8 | 2 | 4.7uF±10%,50V, X7R ceramic capacitor (1206) | Murata GRM31CR71H475KA12 |  |  |  |
+| 8 | C9, C10 | 2 | 2.2uF±10%,50V, X7R ceramic capacitor (1206) | Murata GRM31CR71H225KA88 | TAIYO YUDEN UMK316B7225K |  |  |
+| 9 | C11 | 1 | 1000PF ±10%,1500V, X7R | AVX 1206SC102KAT |  |  |  |
+| 10 | C12, C13 | 2 | 0.1uF±10%, 25V, X7R ceramic capacitor(0402) | Murata GRM155R71E104KE14 |  |  |  |
+| 11 | C14 | 1 | 0.01uF±10%, 50V, X7R ceramic capacitor (0402) | Murata GRM155R71H103KA88 | KEMET C0402C103K5RAC |  |  |
+| 12 | C15 | 1 | 22uF, 20%, 50V, ALUMINUM ELECTROLYTIC CAPACITOR 6.60*6.60mm, | Panasonic EEEFK1H220P |  |  |  |
+| 13 | D1, D2 | 2 | 100V/1A, PowerDI®123 | Diode Inc. DFLS1100-7 |  |  |  |
+| 14 | J1 | 1 | 3-pin headers | SULLINS ELECTRONICS CORP PEC03SAAN |  |  |  |
 
 <!-- image -->
 

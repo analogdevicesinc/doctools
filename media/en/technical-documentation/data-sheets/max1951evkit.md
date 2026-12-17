@@ -7,24 +7,24 @@ The MAX1951 EV kit can also be used to evaluate other output voltages by changin
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------------------------|
-| C1, C5        |     2 | 10µF ± 20%, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK316BJ106ML or TDK C3216X5R0J106MT                             |
-| C2            |     1 | 220pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM39X7R221K050AD or Taiyo Yuden UMK107CH221KZ                         |
-| C3, C4        |     2 | 0.1µF ± 20%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104MA or TDK C1608X7R1C104K or Murata GRM 39X7R104K016AD |
-| C6            |     0 | Not installed, capacitor (1206)                                                                                             |
-| D1            |     0 | Not installed, Schottky diode                                                                                               |
-| JU1           |     1 | 2-pin header                                                                                                                |
-| L1            |     1 | 2µH, 2A inductor Toko A915AY-2R0M or 1.8µH, 2A inductor Sumida CDRH4D28-1R8                                                 |
-| Q1            |     1 | NPNbipolar transistorSOT23 Fairchild MMBT3904 or Zetex FMMT413                                                              |
-| R1            |     1 | 51.1k Ω ± 1% resistor (0603)                                                                                                |
-| R2            |     1 | 15k Ω ± 1% resistor (0603)                                                                                                  |
-| R3            |     1 | 13k Ω ± 1% resistor (0603)                                                                                                  |
-| R4            |     1 | 10 Ω ± 5% resistor (0603)                                                                                                   |
-| R5            |     1 | 10k Ω ± 5% resistor (0603)                                                                                                  |
-| U1            |     1 | MAX1951ESA 8-lead SO                                                                                                        |
-| None          |     1 | Shunt                                                                                                                       |
-| None          |     1 | MAX1951 PC board                                                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5 | 2 | 10µF ± 20%, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK316BJ106ML or TDK C3216X5R0J106MT |
+| C2 | 1 | 220pF ± 10%, 50V X7R ceramic capacitor (0603) Murata GRM39X7R221K050AD or Taiyo Yuden UMK107CH221KZ |
+| C3, C4 | 2 | 0.1µF ± 20%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104MA or TDK C1608X7R1C104K or Murata GRM 39X7R104K016AD |
+| C6 | 0 | Not installed, capacitor (1206) |
+| D1 | 0 | Not installed, Schottky diode |
+| JU1 | 1 | 2-pin header |
+| L1 | 1 | 2µH, 2A inductor Toko A915AY-2R0M or 1.8µH, 2A inductor Sumida CDRH4D28-1R8 |
+| Q1 | 1 | NPNbipolar transistorSOT23 Fairchild MMBT3904 or Zetex FMMT413 |
+| R1 | 1 | 51.1k Ω ± 1% resistor (0603) |
+| R2 | 1 | 15k Ω ± 1% resistor (0603) |
+| R3 | 1 | 13k Ω ± 1% resistor (0603) |
+| R4 | 1 | 10 Ω ± 5% resistor (0603) |
+| R5 | 1 | 10k Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX1951ESA 8-lead SO |
+| None | 1 | Shunt |
+| None | 1 | MAX1951 PC board |
 
 - ♦ 2.6V to 5.5V Input Range
 - ♦ Output Voltage Adjustable 0.8V to VIN (MAX1951) Fixed 1.8V (MAX1952)
@@ -39,9 +39,9 @@ The MAX1951 EV kit can also be used to evaluate other output voltages by changin
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1951EVKIT | 0°C to +85°C | 8 SO         |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1951EVKIT | 0°C to +85°C | 8 SO |
 
 Note: To evaluate MAX1952ESA, request an MAX1952ESA-18 free sample with the MAX1951EVKIT.
 
@@ -72,15 +72,15 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Fairchild   | 888-522-5372 | 408-822-2102 | www.fairchildsemi.com |
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Sumida      | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Toko        | 847-297-0070 | 847-699-1194 | www.tokoam.com        |
-| Zetex       | 631-543-7100 | 631-864-7630 | www.zetex.com         |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Fairchild | 888-522-5372 | 408-822-2102 | www.fairchildsemi.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Toko | 847-297-0070 | 847-699-1194 | www.tokoam.com |
+| Zetex | 631-543-7100 | 631-864-7630 | www.zetex.com |
 
 Note: Please indicate that you are using the MAX1951/MAX1952 when contacting these suppliers.
 
@@ -108,10 +108,10 @@ The MAX1951 EV kit can be used to evaluate the MAX1952. To evaluate the MAX1952,
 
 Figure 1. MAX1951 EV Kit Schematic
 
-| SHUNT LOCATION   | COMP PIN                | MAX1951 OUTPUT                                                                                   |
-|------------------|-------------------------|--------------------------------------------------------------------------------------------------|
-| On               | Connected to GND        | MAX1951 is disabled, V OUT = 0V                                                                  |
-| Off (Open)       | Connected to RC network | MAX1951 is enabled when IN ≥ 2.25V, V OUT = 1.5V MAX1951 is disabled when IN < 2.25V, V OUT = 0V |
+| SHUNT LOCATION | COMP PIN | MAX1951 OUTPUT |
+| - | - | - |
+| On | Connected to GND | MAX1951 is disabled, V OUT = 0V |
+| Off (Open) | Connected to RC network | MAX1951 is enabled when IN ≥ 2.25V, V OUT = 1.5V MAX1951 is disabled when IN < 2.25V, V OUT = 0V |
 
 <!-- image -->
 

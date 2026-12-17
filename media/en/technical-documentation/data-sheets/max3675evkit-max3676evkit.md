@@ -13,9 +13,9 @@ The MAX3675/MAX3676 EV kits come configured for +3.3V operation and consume appr
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Features
 
@@ -30,53 +30,53 @@ Received-Signal-Strength Indicator (RSSI) Loss-of-Power (LOP) Loss-of-Lock (LOL)
 
 ## Ordering Information
 
-| PART             | TEMP. RANGE    | IC PACKAGE   |
-|------------------|----------------|--------------|
-| MAX3675 EHJEVKIT | -40°C to +85°C | 5mm 32 TQFP  |
-| MAX3676 EHJEVKIT | -40°C to +85°C | 5mm 32 TQFP  |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3675 EHJEVKIT | -40°C to +85°C | 5mm 32 TQFP |
+| MAX3676 EHJEVKIT | -40°C to +85°C | 5mm 32 TQFP |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                                            |
-|----------------------------------------|-------|----------------------------------------------------------------------------------------|
-| C1-C4, C7-C10, C13, C21, C23, C25, C27 |    13 | 0.1µF, 25V ceramic capacitors                                                          |
-| C5, C6, C14                            |     3 | 0.01µF, 25V ceramic capacitors                                                         |
-| C12                                    |     1 | 2.2µF ±20% X7R ceramic cap or 16V (min) tantalum capacitor                             |
-| C22, C24, C26, C28, C29, C30           |     6 | 100pF, 25V ceramic capacitors                                                          |
-| C20                                    |     1 | 2.2µF, 25V ceramic capacitor                                                           |
-| C11, C16                               |     0 | Open                                                                                   |
-| C15                                    |     1 | 0.047µF, 25V ceramic capacitor                                                         |
-| C17                                    |     1 | 0.033µF, 25V ceramic capacitor                                                         |
-| C19                                    |     1 | 33µF ±20% capacitor                                                                    |
-| L1, L2                                 |     0 | Not included. Use a 56nH induc- tor for additional power-supply decoupling, if needed. |
-| L3, L4                                 |     2 | 56nH inductors Coilcraft 0805HS-560TKBC                                                |
-| R2, R4, R9, R13, R17, R21              |     6 | 130 Ω ±1% resistors                                                                    |
-| R1, R3                                 |     2 | 82.5 Ω ±1% resistors                                                                   |
-| R5, R6                                 |     2 | 49.9 Ω ±1% resistors                                                                   |
-| R7, R11, R15, R19                      |     4 | 24.3 Ω ±1% resistors                                                                   |
-| R8, R12, R16, R20                      |     4 | 27.4 Ω ±1% resistors                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C7-C10, C13, C21, C23, C25, C27 | 13 | 0.1µF, 25V ceramic capacitors |
+| C5, C6, C14 | 3 | 0.01µF, 25V ceramic capacitors |
+| C12 | 1 | 2.2µF ±20% X7R ceramic cap or 16V (min) tantalum capacitor |
+| C22, C24, C26, C28, C29, C30 | 6 | 100pF, 25V ceramic capacitors |
+| C20 | 1 | 2.2µF, 25V ceramic capacitor |
+| C11, C16 | 0 | Open |
+| C15 | 1 | 0.047µF, 25V ceramic capacitor |
+| C17 | 1 | 0.033µF, 25V ceramic capacitor |
+| C19 | 1 | 33µF ±20% capacitor |
+| L1, L2 | 0 | Not included. Use a 56nH induc- tor for additional power-supply decoupling, if needed. |
+| L3, L4 | 2 | 56nH inductors Coilcraft 0805HS-560TKBC |
+| R2, R4, R9, R13, R17, R21 | 6 | 130 Ω ±1% resistors |
+| R1, R3 | 2 | 82.5 Ω ±1% resistors |
+| R5, R6 | 2 | 49.9 Ω ±1% resistors |
+| R7, R11, R15, R19 | 4 | 24.3 Ω ±1% resistors |
+| R8, R12, R16, R20 | 4 | 27.4 Ω ±1% resistors |
 
-| DESIGNATION                                        |   QTY | DESCRIPTION                      |
-|----------------------------------------------------|-------|----------------------------------|
-| R10, R14, R18, R22                                 |     4 | 221 Ω ±1% resistors              |
-| R23                                                |     1 | 52.3 Ω ±1% resistor (MAX3675EHJ) |
-| R23                                                |     1 | 0 Ω resistor (MAX3676EHJ)        |
-| R24                                                |     1 | 3k Ω ±5% resistor                |
-| R25                                                |     1 | 3.3k Ω ±5% resistor              |
-| R26                                                |     1 | 10k Ω potentiometer              |
-| R27                                                |     1 | 20k Ω ±5% resistor               |
-| R28, R32, R33                                      |     3 | 10k Ω ±5% resistors              |
-| R29                                                |     1 | 120k Ω ±5% resistor              |
-| R31                                                |     1 | 100k Ω potentiometer             |
-| R30                                                |     1 | 0 Ω resistor                     |
-| DDI+, DDI-, ADI+, ADI-, SDO+, SDO-, SCLKO+, SCLKO- |     8 | SMA connectors                   |
-| V CC , JP1, JP2, GND                               |     4 | 2-pin headers                    |
-| JP4, JP5, JP6, JP7, JP9                            |     5 | Not Installed                    |
-| JP8, JP10                                          |     2 | 3-pin headers                    |
-| TP1-TP4                                            |     6 | 1-pin headers                    |
-| None                                               |     3 | Shunts for JP2, JP8, and JP10    |
-| U1                                                 |     1 | MAX3675EHJ or MAX3676EHJ         |
-| None                                               |     1 | MAX3675 or MAX3676 data sheet    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R10, R14, R18, R22 | 4 | 221 Ω ±1% resistors |
+| R23 | 1 | 52.3 Ω ±1% resistor (MAX3675EHJ) |
+| R23 | 1 | 0 Ω resistor (MAX3676EHJ) |
+| R24 | 1 | 3k Ω ±5% resistor |
+| R25 | 1 | 3.3k Ω ±5% resistor |
+| R26 | 1 | 10k Ω potentiometer |
+| R27 | 1 | 20k Ω ±5% resistor |
+| R28, R32, R33 | 3 | 10k Ω ±5% resistors |
+| R29 | 1 | 120k Ω ±5% resistor |
+| R31 | 1 | 100k Ω potentiometer |
+| R30 | 1 | 0 Ω resistor |
+| DDI+, DDI-, ADI+, ADI-, SDO+, SDO-, SCLKO+, SCLKO- | 8 | SMA connectors |
+| V CC , JP1, JP2, GND | 4 | 2-pin headers |
+| JP4, JP5, JP6, JP7, JP9 | 5 | Not Installed |
+| JP8, JP10 | 2 | 3-pin headers |
+| TP1-TP4 | 6 | 1-pin headers |
+| None | 3 | Shunts for JP2, JP8, and JP10 |
+| U1 | 1 | MAX3675EHJ or MAX3676EHJ |
+| None | 1 | MAX3675 or MAX3676 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -143,13 +143,13 @@ The following high-impedance test points are provided for signal monitoring:
 
 ## Table 1. Jumper Functions
 
-| NAME               | TYPE   | DESCRIPTION                                                                                                      | NORMAL POSITION                |
-|--------------------|--------|------------------------------------------------------------------------------------------------------------------|--------------------------------|
-| JP1                | 2-Pin  | Disables the MAX3675/ MAX3676 loop filter                                                                        | Open (enabled)                 |
-| JP2                | 2-Pin  | Disables the phase adjustment (R26)                                                                              | Shorted (disabled)             |
-| JP4, JP5, JP6, JP7 | 2-Pin  | Not supplied. The PC board trace between jumper pads can be cut open if analysis requires                        | Shorted                        |
-| JP8                | 3-Pin  | Disables VTH adjustment (R31)                                                                                    | Pins 2 and 3 shorted (enabled) |
-| JP10               | 3-Pin  | Used to select between the digital inputs (DDI ENABLE) and the analog inputs (ADI ENABLE) of the MAX3675/MAX3676 | -                              |
+| NAME | TYPE | DESCRIPTION | NORMAL POSITION |
+| - | - | - | - |
+| JP1 | 2-Pin | Disables the MAX3675/ MAX3676 loop filter | Open (enabled) |
+| JP2 | 2-Pin | Disables the phase adjustment (R26) | Shorted (disabled) |
+| JP4, JP5, JP6, JP7 | 2-Pin | Not supplied. The PC board trace between jumper pads can be cut open if analysis requires | Shorted |
+| JP8 | 3-Pin | Disables VTH adjustment (R31) | Pins 2 and 3 shorted (enabled) |
+| JP10 | 3-Pin | Used to select between the digital inputs (DDI ENABLE) and the analog inputs (ADI ENABLE) of the MAX3675/MAX3676 | - |
 
 <!-- image -->
 

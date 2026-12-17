@@ -85,8 +85,8 @@ Refer to the following files attached to this data sheet for component informati
 
 ## Ordering Information
 
-| PART       | TYPE     |
-|------------|----------|
+| PART | TYPE |
+| - | - |
 | MAXWSNENV# | Demo kit |
 
 #Denotes RoHS compliant.
@@ -99,9 +99,9 @@ Bluetooth is a registered trademark of Bluetooth SIG, Inc.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

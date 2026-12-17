@@ -9,18 +9,18 @@ The MAX1507/MAX1508 evaluation kit (EV kit) is a complete,  fully  assembled, an
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                            |
-|---------------|-------|--------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105MT or Taiyo Yuden JMK107BJ105MG           |
-| C2            |     1 | 0.47µF ±20%, 6.3V or 10V X5R ceramic capacitor (0603) TDK C1608X5R0J474MT or Taiyo Yuden JMK107BJ474MG |
-| C3            |     1 | 1µF ±20%, 16V X5R ceramic capacitor (0805) TDK C2012X5R1C105MT or Taiyo Yuden EMK212BJ105MG            |
-| JU1           |     1 | 2-pin header                                                                                           |
-| JU2           |     1 | 3-pin header                                                                                           |
-| R1            |     1 | 2.80k Ω ±1% resistor (0603)                                                                            |
-| U1            |     1 | MAX1507ETA (8-pin Thin DFN 3mm ✕ 3mm)                                                                  |
-| CHARGING      |     1 | Red LED, T-1 3/4 (5mm)                                                                                 |
-| None          |     2 | Shunts JU1 and JU2                                                                                     |
-| None          |     1 | MAX1507EVKIT PC board                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105MT or Taiyo Yuden JMK107BJ105MG |
+| C2 | 1 | 0.47µF ±20%, 6.3V or 10V X5R ceramic capacitor (0603) TDK C1608X5R0J474MT or Taiyo Yuden JMK107BJ474MG |
+| C3 | 1 | 1µF ±20%, 16V X5R ceramic capacitor (0805) TDK C2012X5R1C105MT or Taiyo Yuden EMK212BJ105MG |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| R1 | 1 | 2.80k Ω ±1% resistor (0603) |
+| U1 | 1 | MAX1507ETA (8-pin Thin DFN 3mm ✕ 3mm) |
+| CHARGING | 1 | Red LED, T-1 3/4 (5mm) |
+| None | 2 | Shunts JU1 and JU2 |
+| None | 1 | MAX1507EVKIT PC board |
 
 ## Features
 
@@ -36,9 +36,9 @@ The MAX1507/MAX1508 evaluation kit (EV kit) is a complete,  fully  assembled, an
 
 ## Ordering Information
 
-| PART                  | TEMP RANGE       | IC PACKAGE   |
-|-----------------------|------------------|--------------|
-| MAX1507/ MAX1508EVKIT | 0 ° C to +70 ° C | 8 TDFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1507/ MAX1508EVKIT | 0 ° C to +70 ° C | 8 TDFN |
 
 Note: The MAX1508ETA device must be ordered separately.
 
@@ -52,11 +52,11 @@ The MAX1507/MAX1508 EV kit is a fully assembled and tested surface-mount board. 
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Panasonic   | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4498 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4498 | www.component.tdk.com |
 
 Note:
 
@@ -115,14 +115,14 @@ The red LED is a visual indicator of the charging status of a connected battery.
 
 ## Table 1. Charge States
 
-| EN   | V IN              | V BATT   | I BATT        | LED   | STATE            |
-|------|-------------------|----------|---------------|-------|------------------|
-| X    | V BATT            | V IN     | 0             | Off   | Shutdown         |
-| Low  | 4.25V ≤ V IN ≤ 7V | <2.5V    | 10% of I FAST | On    | Prequalification |
-| Low  | 4.25V ≤ V IN ≤ 7V | ≥ 2.5V   | I FAST *      | On    | Fast-charge      |
-| Low  | 4.25V ≤ V IN ≤ 7V | 4.2V     | 10% of I FAST | Off   | Full charge      |
-| Low  | >7V               | X        | 0             | Off   | Overvoltage      |
-| High | X                 | X        | 0             | Off   | Disabled         |
+| EN | V IN | V BATT | I BATT | LED | STATE |
+| - | - | - | - | - | - |
+| X | V BATT | V IN | 0 | Off | Shutdown |
+| Low | 4.25V ≤ V IN ≤ 7V | <2.5V | 10% of I FAST | On | Prequalification |
+| Low | 4.25V ≤ V IN ≤ 7V | ≥ 2.5V | I FAST * | On | Fast-charge |
+| Low | 4.25V ≤ V IN ≤ 7V | 4.2V | 10% of I FAST | Off | Full charge |
+| Low | >7V | X | 0 | Off | Overvoltage |
+| High | X | X | 0 | Off | Disabled |
 
 <!-- image -->
 

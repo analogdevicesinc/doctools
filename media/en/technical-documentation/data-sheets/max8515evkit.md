@@ -7,23 +7,23 @@ The EV kit circuit is designed to operate from an input voltage supply with a no
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C1, C5        |     2 | 0.22µF ± 10%, 35V X7R ceramic capacitors (0805) Taiyo Yuden GMK212BJ224KG TDK C2012X7R1H224KT |
-| C2, C3        |     0 | Not installed, ceramic capacitors (0603)                                                      |
-| C4, C6        |     0 | Not installed, capacitors (0805)                                                              |
-| R1, R8        |     2 | 1k Ω ± 5% resistors (0603)                                                                    |
-| R2, R10       |     0 | Not installed, resistor (0603)                                                                |
-| R3            |     1 | 3.3k Ω ± 0.1% resistor (0603)                                                                 |
-| R4, R12       |     2 | 10k Ω ± 0.1% resistors (0603)                                                                 |
-| R5, R9        |     2 | 2k Ω ± 5% resistors (0603)                                                                    |
-| R6, R13       |     2 | 100k Ω ± 5% resistors (0603)                                                                  |
-| R7, R14       |     2 | 1.5k Ω ± 5% resistors (0603)                                                                  |
-| R11           |     1 | 6.2k Ω ± 0.1% resistor (0603)                                                                 |
-| U1            |     1 | MAX8515AEXK (5-pin SC70), top mark: ADX                                                       |
-| U2            |     1 | MAX8515EZK (5-pin SOT23), top mark: ADRL                                                      |
-| U3, U4        |     2 | Opto-isolators (8-pin SO) Fairchild MOC207                                                    |
-| None          |     1 | MAX8515 PC board                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C5 | 2 | 0.22µF ± 10%, 35V X7R ceramic capacitors (0805) Taiyo Yuden GMK212BJ224KG TDK C2012X7R1H224KT |
+| C2, C3 | 0 | Not installed, ceramic capacitors (0603) |
+| C4, C6 | 0 | Not installed, capacitors (0805) |
+| R1, R8 | 2 | 1k Ω ± 5% resistors (0603) |
+| R2, R10 | 0 | Not installed, resistor (0603) |
+| R3 | 1 | 3.3k Ω ± 0.1% resistor (0603) |
+| R4, R12 | 2 | 10k Ω ± 0.1% resistors (0603) |
+| R5, R9 | 2 | 2k Ω ± 5% resistors (0603) |
+| R6, R13 | 2 | 100k Ω ± 5% resistors (0603) |
+| R7, R14 | 2 | 1.5k Ω ± 5% resistors (0603) |
+| R11 | 1 | 6.2k Ω ± 0.1% resistor (0603) |
+| U1 | 1 | MAX8515AEXK (5-pin SC70), top mark: ADX |
+| U2 | 1 | MAX8515EZK (5-pin SOT23), top mark: ADRL |
+| U3, U4 | 2 | Opto-isolators (8-pin SO) Fairchild MOC207 |
+| None | 1 | MAX8515 PC board |
 
 ## Procedure
 
@@ -33,11 +33,11 @@ The EV kit circuit is designed to operate from an input voltage supply with a no
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX            | WEBSITE               |
-|-------------|--------------|----------------|-----------------------|
-| Fairchild   | 888-522-5372 | Local rep only | www.fairchildsemi.com |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899   | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405   | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Fairchild | 888-522-5372 | Local rep only | www.fairchildsemi.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -62,8 +62,8 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8515EVKIT | 0°C to +70°C | 5 SC70/SOT23 |
 
 ## Quick Start

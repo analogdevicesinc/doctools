@@ -237,12 +237,12 @@ The PD-113-57/60-SE is currently available with two different stepper motor seri
 
 With NEMA 23 / 57mm flange size motor:
 
-| Order code            | Description                              | Length of unit               |
-|-----------------------|------------------------------------------|------------------------------|
+| Order code | Description | Length of unit |
+| - | - | - |
 | PD1-113-57-SE- option | PANdrive with 0.55Nm max./holding torque | 60mm max (+ 22.4mm for axis) |
 | PD2-113-57-SE- option | PANdrive with 1.01Nm max./holding torque | 70mm max (+ 22.4mm for axis) |
-| PD3-113-57-SE-option  | PANdrive with 1.26Nm max./holding torque | 75mm max (+ 22.4mm for axis) |
-| PD4-113-57-SE-option  | PANdrive with 1.89Nm max./holding torque | 95mm max (+ 22.4mm for axis) |
+| PD3-113-57-SE-option | PANdrive with 1.26Nm max./holding torque | 75mm max (+ 22.4mm for axis) |
+| PD4-113-57-SE-option | PANdrive with 1.89Nm max./holding torque | 95mm max (+ 22.4mm for axis) |
 
 ## Table 3.1: Order codes (PD-113-57-SE)
 
@@ -250,35 +250,35 @@ With NEMA 24 / 60mm flange size motor:
 
 Table 3.2: Order codes (PD-113-60-SE)
 
-| Order code            | Description                              | Length of unit                |
-|-----------------------|------------------------------------------|-------------------------------|
-| PD1-113-60-SE- option | PANdrive with 1.10Nm max./holding torque | 64mm max (+ 22.4mm for axis)  |
-| PD2-113-60-SE- option | PANdrive with 1.65Nm max./holding torque | 75mm max (+ 22.4mm for axis)  |
-| PD3-113-60-SE- option | PANdrive with 2.10Nm max./holding torque | 84mm max (+ 22.4mm for axis)  |
+| Order code | Description | Length of unit |
+| - | - | - |
+| PD1-113-60-SE- option | PANdrive with 1.10Nm max./holding torque | 64mm max (+ 22.4mm for axis) |
+| PD2-113-60-SE- option | PANdrive with 1.65Nm max./holding torque | 75mm max (+ 22.4mm for axis) |
+| PD3-113-60-SE- option | PANdrive with 2.10Nm max./holding torque | 84mm max (+ 22.4mm for axis) |
 | PD4-113-60-SE- option | PANdrive with 3.10Nm max./holding torque | 105mm max (+ 22.4mm for axis) |
 
 The electronic module TMCM-113-60-SE itself is also available with two serial interface options:
 
 Table 3.3: Order codes (TMCM-113-60-SE)
 
-| Order code             | Description                                                                                                       | Size of unit   |
-|------------------------|-------------------------------------------------------------------------------------------------------------------|----------------|
-| TMCM-113-60-SE- option | Single axis bipolar stepper motor controller / driver electronics with integrated encoder electronics board size: | 60mm x 60mm    |
+| Order code | Description | Size of unit |
+| - | - | - |
+| TMCM-113-60-SE- option | Single axis bipolar stepper motor controller / driver electronics with integrated encoder electronics board size: | 60mm x 60mm |
 
 Serial interface options:
 
-|   Interface option | Communication interface   |
-|--------------------|---------------------------|
-|               -232 | RS232 interface           |
-|               -485 | RS485 interface           |
+| Interface option | Communication interface |
+| - | - |
+| -232 | RS232 interface |
+| -485 | RS485 interface |
 
 ## Table 3.4: Options
 
 Table 3.5: Order codes for component parts
 
-| Component parts   | Description                            |
-|-------------------|----------------------------------------|
-| TMCM-113-CABLE    | Cable loom for module and PANdrive ™ . |
+| Component parts | Description |
+| - | - |
+| TMCM-113-CABLE | Cable loom for module and PANdrive ™ . |
 
 For cost critical applications and applications with reduced requirements with regard to position feedback both versions - with and without motor - are also available without sensOstep™ encoder as PD-113-57/60 and TMCM113-60 on request.
 
@@ -294,12 +294,12 @@ Currently, there is a choice between four NEMA 23 / 57mm bipolar stepper motors 
 
 Figure 4.1: Dimensions of PD-113-57-SE (all values in mm)
 
-|     | Length of motor   |
-|-----|-------------------|
-| PD1 | 41mm              |
-| PD2 | 51mm              |
-| PD3 | 56mm              |
-| PD4 | 76mm              |
+|  | Length of motor |
+| - | - |
+| PD1 | 41mm |
+| PD2 | 51mm |
+| PD3 | 56mm |
+| PD4 | 76mm |
 
 ## 4.2 Size of PD-113-60-SE
 
@@ -311,12 +311,12 @@ Currently, there is a choice between four NEMA 24 / 60mm bipolar stepper motors 
 
 Figure 4.2: Dimensions of PD-113-60-SE (all values in mm)
 
-|     | Length of motor   |
-|-----|-------------------|
-| PD1 | 45.0mm            |
-| PD2 | 56.0mm            |
-| PD3 | 65.0mm            |
-| PD4 | 86.0mm            |
+|  | Length of motor |
+| - | - |
+| PD1 | 45.0mm |
+| PD2 | 56.0mm |
+| PD3 | 65.0mm |
+| PD4 | 86.0mm |
 
 ## 4.3 Size of electronics
 
@@ -334,45 +334,45 @@ Main characteristics of the four different motors available as part of the PD-11
 
 Table 4.1: NEMA 23 / 57mm technical motor data
 
-| Specifications                         | Parameter   | Units   | QSH5718    | QSH5718    | QSH5718   | QSH5718    |
-|----------------------------------------|-------------|---------|------------|------------|-----------|------------|
-|                                        |             |         | -41-28-055 | -51-28-101 | 56-28-126 | -76-28-189 |
-| Number of Leads                        |             | N˚      | 4          | 4          | 4         | 4          |
-| Step Angle                             |             | ˚       | 1.8        | 1.8        | 1.8       | 1.8        |
-| Step Angle Accuracy                    |             | %       | 5          | 5          | 5         | 5          |
-| Rated Voltage                          | V RATED     | V       | 2          | 2.3        | 2.5       | 3.2        |
-| Rated Phase Current                    | I RMS RATED | A       | 2.8        | 2.8        | 2.8       | 2.8        |
-| Phase Resistance at 20°C               | R COIL      | Ω       | 0.7        | 0.83       | 0.9       | 1.13       |
-| Phase Inductance (typ.)                |             | mH      | 1.4        | 2.2        | 2.5       | 3.6        |
-| Holding Torque                         |             | Nm      | 0.55       | 1.01       | 1.26      | 1.89       |
-| Rotor Inertia                          |             | g cm 2  | 120        | 275        | 300       | 480        |
-| Insulation Class                       |             |         | B          | B          | B         | B          |
-| Max. applicable voltage                |             | V       | 75         | 75         | 75        | 75         |
-| Max. radial force                      |             | N       | 75         | 75         | 75        | 75         |
-| Max. axial force                       |             | N       | 15         | 15         | 15        | 15         |
-| Weight                                 |             | kg      | 0.45       | 0.65       | 0.7       | 1          |
-| Length                                 |             | mm      | 41         | 51         | 56        | 76         |
-| Temp. Rise (rated current, 2 phase on) |             | ˚C      | +80 max    | +80 max    | +80 max   | +80 max    |
-| Ambient Temperature                    |             | ˚C      | -20 … +50  | -20 … +50  | -20 … +50 | -20 … +50  |
+| Specifications | Parameter | Units | QSH5718 | QSH5718 | QSH5718 | QSH5718 |
+| - | - | - | - | - | - | - |
+|  |  |  | -41-28-055 | -51-28-101 | 56-28-126 | -76-28-189 |
+| Number of Leads |  | N˚ | 4 | 4 | 4 | 4 |
+| Step Angle |  | ˚ | 1.8 | 1.8 | 1.8 | 1.8 |
+| Step Angle Accuracy |  | % | 5 | 5 | 5 | 5 |
+| Rated Voltage | V RATED | V | 2 | 2.3 | 2.5 | 3.2 |
+| Rated Phase Current | I RMS RATED | A | 2.8 | 2.8 | 2.8 | 2.8 |
+| Phase Resistance at 20°C | R COIL | Ω | 0.7 | 0.83 | 0.9 | 1.13 |
+| Phase Inductance (typ.) |  | mH | 1.4 | 2.2 | 2.5 | 3.6 |
+| Holding Torque |  | Nm | 0.55 | 1.01 | 1.26 | 1.89 |
+| Rotor Inertia |  | g cm 2 | 120 | 275 | 300 | 480 |
+| Insulation Class |  |  | B | B | B | B |
+| Max. applicable voltage |  | V | 75 | 75 | 75 | 75 |
+| Max. radial force |  | N | 75 | 75 | 75 | 75 |
+| Max. axial force |  | N | 15 | 15 | 15 | 15 |
+| Weight |  | kg | 0.45 | 0.65 | 0.7 | 1 |
+| Length |  | mm | 41 | 51 | 56 | 76 |
+| Temp. Rise (rated current, 2 phase on) |  | ˚C | +80 max | +80 max | +80 max | +80 max |
+| Ambient Temperature |  | ˚C | -20 … +50 | -20 … +50 | -20 … +50 | -20 … +50 |
 
 Main characteristics of the four different motors available as part of the PD-113-60-SE:
 
 Table 4.2: NEMA 24 / 60mm technical motor data
 
-| Specifications           | Parameter   | Units   | QSH6018    | QSH6018    | QSH6018    | QSH6018    |
-|--------------------------|-------------|---------|------------|------------|------------|------------|
-|                          |             |         | -45-28-110 | -56-28-165 | -65-28-210 | -86-28-310 |
-| Number of Leads          |             | N˚      | 8          | 8          | 8          | 8          |
-| Step Angle               |             | ˚       | 1.8        | 1.8        | 1.8        | 1.8        |
-| Rated Voltage            | V RATED     | V       | 2.1        | 2.52       | 3.36       | 4.17       |
-| Rated Phase Current      | I RMS RATED | A       | 2.8        | 2.8        | 2.8        | 2.8        |
-| Phase Resistance at 20°C | R COIL      | Ω       | 0.75       | 0.9        | 1.2        | 1.5        |
-| Phase Inductance (typ.)  |             | mH      | 2          | 3.6        | 4.6        | 6.8        |
-| Holding Torque           |             | Nm      | 1.1        | 1.65       | 2.1        | 3.1        |
-| Rotor Inertia            |             | g cm 2  | 275        | 400        | 570        | 840        |
-| Insulation Class         |             |         | B          | B          | B          | B          |
-| Weight                   |             | kg      | 0.6        | 0.77       | 1.2        | 1.4        |
-| Ambient Temperature      |             | ˚C      | -20 … +50  | -20 … +50  | -20 … +50  | -20 … +50  |
+| Specifications | Parameter | Units | QSH6018 | QSH6018 | QSH6018 | QSH6018 |
+| - | - | - | - | - | - | - |
+|  |  |  | -45-28-110 | -56-28-165 | -65-28-210 | -86-28-310 |
+| Number of Leads |  | N˚ | 8 | 8 | 8 | 8 |
+| Step Angle |  | ˚ | 1.8 | 1.8 | 1.8 | 1.8 |
+| Rated Voltage | V RATED | V | 2.1 | 2.52 | 3.36 | 4.17 |
+| Rated Phase Current | I RMS RATED | A | 2.8 | 2.8 | 2.8 | 2.8 |
+| Phase Resistance at 20°C | R COIL | Ω | 0.75 | 0.9 | 1.2 | 1.5 |
+| Phase Inductance (typ.) |  | mH | 2 | 3.6 | 4.6 | 6.8 |
+| Holding Torque |  | Nm | 1.1 | 1.65 | 2.1 | 3.1 |
+| Rotor Inertia |  | g cm 2 | 275 | 400 | 570 | 840 |
+| Insulation Class |  |  | B | B | B | B |
+| Weight |  | kg | 0.6 | 0.77 | 1.2 | 1.4 |
+| Ambient Temperature |  | ˚C | -20 … +50 | -20 … +50 | -20 … +50 | -20 … +50 |
 
 ## 4.5 Connectors
 
@@ -386,12 +386,12 @@ The following table shows which connector types and their mating connectors are 
 
 Table 4.3: Connectors and mating connectors
 
-| Domain            | Connector type                                                 | Mating connector type                                                                     |
-|-------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| Power             | Molex 22-27-2021, type 6410, 2.54mm KK header, square pin      | Molex, 22-01-2025, type 6471, 2.54mm KK female connector; crimp contacts Molex 08-50-0032 |
-| Motor             | MOLEX 22-05-7048 type 7395, 2.54 mm KK header                  | MOLEX 22-01-2045, type 6471, 2.54mm KK, female connector; crimp contacts Molex 08-50-0032 |
-| RS232/RS485       | JST B4B-PH-K, 2.0mm header for crimp connection with top entry | JST PHR-4, 2.0mm, female crimp connector; crimp contacts JST BPH-002T-P0.5S               |
-| I/Os and switches | JST B8B-PH-K, 2.0mm header for crimp connection with top entry | JST PHR-4, 2.0mm, female crimp connector; crimp contacts JST BPH-002T-P0.5S               |
+| Domain | Connector type | Mating connector type |
+| - | - | - |
+| Power | Molex 22-27-2021, type 6410, 2.54mm KK header, square pin | Molex, 22-01-2025, type 6471, 2.54mm KK female connector; crimp contacts Molex 08-50-0032 |
+| Motor | MOLEX 22-05-7048 type 7395, 2.54 mm KK header | MOLEX 22-01-2045, type 6471, 2.54mm KK, female connector; crimp contacts Molex 08-50-0032 |
+| RS232/RS485 | JST B4B-PH-K, 2.0mm header for crimp connection with top entry | JST PHR-4, 2.0mm, female crimp connector; crimp contacts JST BPH-002T-P0.5S |
+| I/Os and switches | JST B8B-PH-K, 2.0mm header for crimp connection with top entry | JST PHR-4, 2.0mm, female crimp connector; crimp contacts JST BPH-002T-P0.5S |
 
 ## 4.5.1 Power connector
 
@@ -399,10 +399,10 @@ A 2-pin Molex 6410 series connector is used for power supply.
 
 Table 4.4: Connector for power
 
-| 2 1   |   Pin | Label   | Description                                        |
-|-------|-------|---------|----------------------------------------------------|
-| 2 1   |     1 | GND     | Module ground (power supply and signal ground)     |
-| 2 1   |     2 | VDD     | Power supply input, nom. +24V DC (+7... +28.5V DC) |
+| 2 1 | Pin | Label | Description |
+| - | - | - | - |
+| 2 1 | 1 | GND | Module ground (power supply and signal ground) |
+| 2 1 | 2 | VDD | Power supply input, nom. +24V DC (+7... +28.5V DC) |
 
 A mating connector together with a cable loom is available as part of the TMCM-113-CABLE cable loom set.
 
@@ -412,12 +412,12 @@ A  4-pin  JST  PH  series  connector  is  used  for  serial  communication.  Two
 
 Table 4.5: Connector for communication
 
-| 1 4   |   Pin | RS232     | RS485           | Description                 |
-|-------|-------|-----------|-----------------|-----------------------------|
-| 1 4   |     1 | GND       | GND             | Power and signal ground     |
-| 1 4   |     2 | RS232_RxD | RS485A / RS485+ | Serial communication signal |
-| 1 4   |     3 | RS232_TxD | RS485B / RS485- | Serial communication signal |
-| 1 4   |     4 | GND       | GND             | Power and signal ground     |
+| 1 4 | Pin | RS232 | RS485 | Description |
+| - | - | - | - | - |
+| 1 4 | 1 | GND | GND | Power and signal ground |
+| 1 4 | 2 | RS232_RxD | RS485A / RS485+ | Serial communication signal |
+| 1 4 | 3 | RS232_TxD | RS485B / RS485- | Serial communication signal |
+| 1 4 | 4 | GND | GND | Power and signal ground |
 
 Mating connector from JST: PHR-4 (housing) and SPH-002T-P0.5S (crimp contact for AWG #30 to 24 / 0.05mm 2 to 0.22mm 2 wires).
 
@@ -431,16 +431,16 @@ An 8-pin JST PH series connector is used for general purpose input/output signal
 
 Table 4.6: Connector for stop switches and general purpose I/O
 
-|   8 |   Pin | Label   | Direction   | Description                             |
-|-----|-------|---------|-------------|-----------------------------------------|
-|   8 |     1 | STOPL   | Input       | Left reference switch input             |
-|   8 |     2 | STOPR   | Input       | Right reference switch input            |
-|   8 |     3 | GND     | Power       | Power and signal ground                 |
-|   8 |     4 | VDD     | Output      | Power supply output                     |
-|   8 |     5 | OUT_0   | Output      | General purpose output (open collector) |
-|   8 |     6 | OUT_1   | Output      | General purpose output (open collector) |
-|   8 |     7 | IN_0    | Input       | General purpose input (+24V compatible) |
-|   8 |     8 | IN_1    | Input       | General purpose input (+24V compatible) |
+| 8 | Pin | Label | Direction | Description |
+| - | - | - | - | - |
+| 8 | 1 | STOPL | Input | Left reference switch input |
+| 8 | 2 | STOPR | Input | Right reference switch input |
+| 8 | 3 | GND | Power | Power and signal ground |
+| 8 | 4 | VDD | Output | Power supply output |
+| 8 | 5 | OUT_0 | Output | General purpose output (open collector) |
+| 8 | 6 | OUT_1 | Output | General purpose output (open collector) |
+| 8 | 7 | IN_0 | Input | General purpose input (+24V compatible) |
+| 8 | 8 | IN_1 | Input | General purpose input (+24V compatible) |
 
 Mating connector from JST: PHR-8 (housing) and SPH-002T-P0.5S (crimp contact for AWG #30 to 24/0.05mm 2 to 0.22mm 2 wires).
 
@@ -452,12 +452,12 @@ A 4-pin Molex 7395 series connector is used for connecting the motor.
 
 Table 4.7: Connector for motor
 
-| 1 4   |   Pin | Label   | Direction   | Description                   |
-|-------|-------|---------|-------------|-------------------------------|
-| 1 4   |     1 | A+      | Output      | 2-phase stepper motor phase A |
-| 1 4   |     2 | A-      | Output      | 2-phase stepper motor phase A |
-| 1 4   |     3 | B+      | Output      | 2-phase stepper motor phase B |
-| 1 4   |     4 | B-      | Output      | 2-phase stepper motor phase B |
+| 1 4 | Pin | Label | Direction | Description |
+| - | - | - | - | - |
+| 1 4 | 1 | A+ | Output | 2-phase stepper motor phase A |
+| 1 4 | 2 | A- | Output | 2-phase stepper motor phase A |
+| 1 4 | 3 | B+ | Output | 2-phase stepper motor phase B |
+| 1 4 | 4 | B- | Output | 2-phase stepper motor phase B |
 
 A mating connector together with a cable loom is available as part of the TMCM-113-CABLE cable loom set.
 
@@ -479,12 +479,12 @@ When connecting to a master e.g. PC using the RS232 interface please keep in min
 
 Table 4.8: RS232 Connection PC &lt;-&gt; PD-113-57/60-SE
 
-| PC (D-SUB 9pin)   | PC (D-SUB 9pin)   | PD-113-57/60-SE (Serial communication connector)   | PD-113-57/60-SE (Serial communication connector)   |
-|-------------------|-------------------|----------------------------------------------------|----------------------------------------------------|
-| Pin               | Label             | Pin                                                | Label                                              |
-| 2                 | RS232_RxD         | 3                                                  | RS232_TxD                                          |
-| 3                 | RS232_TxD         | 2                                                  | RS232_RxD                                          |
-| 5                 | GND               | 1, 4                                               | GND                                                |
+| PC (D-SUB 9pin) | PC (D-SUB 9pin) | PD-113-57/60-SE (Serial communication connector) | PD-113-57/60-SE (Serial communication connector) |
+| - | - | - | - |
+| Pin | Label | Pin | Label |
+| 2 | RS232_RxD | 3 | RS232_TxD |
+| 3 | RS232_TxD | 2 | RS232_RxD |
+| 5 | GND | 1, 4 | GND |
 
 ## 4.6.2 RS485
 
@@ -544,14 +544,14 @@ Figure 4.12: General purpose outputs OUT\_0, OUT\_1
 
 The operational ratings shown below should be used as design values. In no case should the maximum values be exceeded during operation.
 
-| Symbol      | Parameter                                                                                      | Min   | Type      | Max          | Unit   |
-|-------------|------------------------------------------------------------------------------------------------|-------|-----------|--------------|--------|
-| V DD        | Power supply voltage for operation                                                             | 7     | 24        | 28.5         | V      |
-| I COIL_peak | Motor coil current for sine wave peak (chopper regulated, adjustable via software)             | 0     |           | 4 *)         | A      |
-| I COIL_RMS  | Continuous motor current ( RMS )                                                               | 0     |           | 2.8 *)       | A      |
-| I SUPPLY    | Power supply current                                                                           |       | << I COIL | 1.4 * I COIL | A      |
-| T ENV       | Environment temperature at rated current (no forced cooling required)                          | -20   |           | +40 **)      | °C     |
-|             | Environment temperature at 80% of rated current or 50% duty cycle (no forced cooling required) | -20   |           | +60          | °C     |
+| Symbol | Parameter | Min | Type | Max | Unit |
+| - | - | - | - | - | - |
+| V DD | Power supply voltage for operation | 7 | 24 | 28.5 | V |
+| I COIL_peak | Motor coil current for sine wave peak (chopper regulated, adjustable via software) | 0 |  | 4 *) | A |
+| I COIL_RMS | Continuous motor current ( RMS ) | 0 |  | 2.8 *) | A |
+| I SUPPLY | Power supply current |  | << I COIL | 1.4 * I COIL | A |
+| T ENV | Environment temperature at rated current (no forced cooling required) | -20 |  | +40 **) | °C |
+|  | Environment temperature at 80% of rated current or 50% duty cycle (no forced cooling required) | -20 |  | +60 | °C |
 
 ## Table 5.1: General operational ratings of the module
 
@@ -560,17 +560,17 @@ The operational ratings shown below should be used as design values. In no case 
 
 Please  note:  motor  temperature  should  always  be  kept  below  upper  limit  for  the  motor  -  that  is,  motor  / PANdrive should be mounted to an appropriate metal / cooling plate or frame. Especially, the longer available stepper  motor  which are  part  of  the  PD4-113-57-SE  or  PD4-113-60-SE  may  easily  reach  100°C  or  above  when operated at full current over long time without being mounted to any heat-conducting structure or forced air convection.  In  case  the  TMCM-113-60-SE  electronic  module  is  mounted  close  to  the  motor  as  with  the PANdrives,  the  motor  might  substantially  heat  up  the  electronics  and  limit  the  maximum  environmental temperature during operation. The unit may be operated at higher environmental temperatures than specified when  the  duty  cycle  of  the  motor  and  /  or  the  motor  current  is  reduced  or  in  case  the  TMCM-113-60-SE electronic module is mounted separately from the motor.
 
-| Symbol            | Parameter                                                                               | Min   | Type   | Max           | Unit   |
-|-------------------|-----------------------------------------------------------------------------------------|-------|--------|---------------|--------|
-| V STOPL/R         | Input voltage for STOPL/R                                                               | 0     |        | 5             | V      |
-| V STOPL/R_L       | Low level voltage for STOPL/R                                                           | 0     |        | 1.2           | V      |
-| V STOPL/R_H       | High level voltage for STOPL/R (internal 1k pull-up)                                    | 1.9   |        | 5             | V      |
-| V IN_0/1_digital  | Input voltage for IN_0 and IN_1 when used as digital input                              | 0     |        | 24            | V      |
-| V IN_0/1_analogue | Input voltage for IN_0 and IN_1 when used as analogue input                             | 0     |        | 10            | V      |
-| V IN_0/1_L        | Low level voltage for IN_0 and IN_1 when used as digital input (internal 20k pull-down) | 0     |        | 2             | V      |
-| V IN_0/1_H        | High level voltage for IN_0 and IN_1 when used as digital input                         | 6     |        | 24            | V      |
-| V OUT_0/1         | Voltage at open collector output                                                        | 0     |        | V DD + 0.5 *) | V      |
-| I OUT_0/1         | Output sink current                                                                     |       |        | 100           | mA     |
+| Symbol | Parameter | Min | Type | Max | Unit |
+| - | - | - | - | - | - |
+| V STOPL/R | Input voltage for STOPL/R | 0 |  | 5 | V |
+| V STOPL/R_L | Low level voltage for STOPL/R | 0 |  | 1.2 | V |
+| V STOPL/R_H | High level voltage for STOPL/R (internal 1k pull-up) | 1.9 |  | 5 | V |
+| V IN_0/1_digital | Input voltage for IN_0 and IN_1 when used as digital input | 0 |  | 24 | V |
+| V IN_0/1_analogue | Input voltage for IN_0 and IN_1 when used as analogue input | 0 |  | 10 | V |
+| V IN_0/1_L | Low level voltage for IN_0 and IN_1 when used as digital input (internal 20k pull-down) | 0 |  | 2 | V |
+| V IN_0/1_H | High level voltage for IN_0 and IN_1 when used as digital input | 6 |  | 24 | V |
+| V OUT_0/1 | Voltage at open collector output | 0 |  | V DD + 0.5 *) | V |
+| I OUT_0/1 | Output sink current |  |  | 100 | mA |
 
 ## Table 5.2: Operational ratings of the general purpose inputs/outputs
 
@@ -578,9 +578,9 @@ Please  note:  motor  temperature  should  always  be  kept  below  upper  limit
 
 Table 5.3: Operational ratings of the RS485 interface
 
-| Symbol   | Parameter                                      | Min   | Type   |   Max | Unit   |
-|----------|------------------------------------------------|-------|--------|-------|--------|
-| N RS485  | Number of nodes connected single RS485 network |       |        |   256 |        |
+| Symbol | Parameter | Min | Type | Max | Unit |
+| - | - | - | - | - | - |
+| N RS485 | Number of nodes connected single RS485 network |  |  | 256 |  |
 
 ## 6 Functional description
 
@@ -666,32 +666,32 @@ Figure 7.8: Torque curve for PD4-113-60-SE
 
 Table 8.1: Document revision
 
-|   Version | Date        | Author   | Description                                                                  |
-|-----------|-------------|----------|------------------------------------------------------------------------------|
-|      1    | 2008-OCT-20 | GE       | Initial version                                                              |
-|      1.1  | 2008-DEC-19 | SD       | Dimensions of the PANdrives and functional description added                 |
-|      1.2  | 2009-MAY-13 | SD       | PD3-113-57-SE and PD4-113-57-SE added                                        |
-|      1.3  | 2009-OCT-28 | GE       | New hardware version and torque curves added                                 |
-|      1.4  | 2009-DEC-01 | GE       | TMCM-113-60, name of electronic board corrected                              |
-|      1.41 | 2010-JUL-30 | GE       | Incomplete torque curves removed                                             |
-|      1.42 | 2011-MAR-14 | SD       | Torque curves added, front page new, length of axis corrected (PD-113-57-SE) |
-|      1.43 | 2011-JUN-02 | SD       | Information about mating connectors added, new front page                    |
-|      1.44 | 2011-JUN-08 | SD       | Minor changes                                                                |
-|      1.5  | 2011-SEP-05 | SD       | Minor changes                                                                |
-|      1.51 | 2011-NOV-24 | SD       | Order codes new                                                              |
-|      1.52 | 2011-DEC-06 | SD       | Product name updated                                                         |
+| Version | Date | Author | Description |
+| - | - | - | - |
+| 1 | 2008-OCT-20 | GE | Initial version |
+| 1.1 | 2008-DEC-19 | SD | Dimensions of the PANdrives and functional description added |
+| 1.2 | 2009-MAY-13 | SD | PD3-113-57-SE and PD4-113-57-SE added |
+| 1.3 | 2009-OCT-28 | GE | New hardware version and torque curves added |
+| 1.4 | 2009-DEC-01 | GE | TMCM-113-60, name of electronic board corrected |
+| 1.41 | 2010-JUL-30 | GE | Incomplete torque curves removed |
+| 1.42 | 2011-MAR-14 | SD | Torque curves added, front page new, length of axis corrected (PD-113-57-SE) |
+| 1.43 | 2011-JUN-02 | SD | Information about mating connectors added, new front page |
+| 1.44 | 2011-JUN-08 | SD | Minor changes |
+| 1.5 | 2011-SEP-05 | SD | Minor changes |
+| 1.51 | 2011-NOV-24 | SD | Order codes new |
+| 1.52 | 2011-DEC-06 | SD | Product name updated |
 
 ## 8.2 Hardware revision
 
 Table 8.2: Hardware revision
 
-|   Version | Date        | Description                                                        |
-|-----------|-------------|--------------------------------------------------------------------|
-|       1   | 2008-JUL-25 | First three prototypes                                             |
-|       1.1 | 2008-SEP-24 | Minor corrections, start of series production                      |
-|       1.2 | 2009-JUN-10 | Optimisation of thermal design                                     |
-|       1.3 | 2009-AUG-05 | SensOstep™ Encoder connection corrected, series production version |
-|       1.4 | 2010-APR-29 | Exchange of power MOSFETs                                          |
+| Version | Date | Description |
+| - | - | - |
+| 1 | 2008-JUL-25 | First three prototypes |
+| 1.1 | 2008-SEP-24 | Minor corrections, start of series production |
+| 1.2 | 2009-JUN-10 | Optimisation of thermal design |
+| 1.3 | 2009-AUG-05 | SensOstep™ Encoder connection corrected, series production version |
+| 1.4 | 2010-APR-29 | Exchange of power MOSFETs |
 
 ## 9 References
 

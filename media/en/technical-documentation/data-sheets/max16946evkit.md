@@ -22,44 +22,44 @@ The  EV  kit  comes  with  a  MAX16946GTE/V+  installed, which is the 16-pin TQF
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16946EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                      |
-|----------------------|-------|----------------------------------------------------------------------------------|
-| C1                   |     1 | 22 F F Q 50V aluminum electrolytic capacitor (8mm x 6.2mm) Panasonic EEETG1H220P |
-| C2, C3, C5, C13, C14 |     5 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K              |
-| C4                   |     1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K              |
-| C6, C8               |     2 | 2.2 F F Q 10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E225K              |
-| C7                   |     1 | 15000pF Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C153K            |
-| C9                   |     1 | 4700pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K             |
-| C10                  |     1 | 33pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J                |
-| C11                  |     0 | Not installed, ceramic capacitor (1206)                                          |
-| C12                  |     1 | 1 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22 F F Q 50V aluminum electrolytic capacitor (8mm x 6.2mm) Panasonic EEETG1H220P |
+| C2, C3, C5, C13, C14 | 5 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C4 | 1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K |
+| C6, C8 | 2 | 2.2 F F Q 10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E225K |
+| C7 | 1 | 15000pF Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C153K |
+| C9 | 1 | 4700pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472K |
+| C10 | 1 | 33pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J |
+| C11 | 0 | Not installed, ceramic capacitor (1206) |
+| C12 | 1 | 1 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105K |
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                   |
-|------------------------------|-------|---------------------------------------------------------------|
-| D1                           |     1 | 50V, 1A Schottky diode (SMA) Diodes Inc. B150-13-F            |
-| D2                           |     1 | Red LED (0805)                                                |
-| D3                           |     1 | Yellow LED (0805)                                             |
-| D4                           |     1 | 30V, 1A Schottky diode (SOD123) ON Semi MBR130T1G             |
-| IN, LIM, OLT, OUT, REF, SENS |     6 | Test points, red                                              |
-| JU1                          |     1 | 5-pin header                                                  |
-| JU2                          |     1 | 4-pin header                                                  |
-| JU3, JU4, JU5, JU6           |     4 | 2-pin headers                                                 |
-| JU7                          |     1 | 3-pin header                                                  |
-| L1                           |     1 | 1mH, 480mA inductor (10.5mm x 10.3mm) Sumida CDRH105RNP-102NC |
-| L2, L3                       |     0 | Not installed, inductors (1206)                               |
-| P1                           |     1 | 50 I BNC                                                      |
-| P2                           |     0 | Not installed, BNC                                            |
-| Q1                           |     1 | npn prebiased transistor (3 SOT23) Diodes Inc. DDTC144ECA-7-F |
-| R1                           |     1 | 0.5 I Q 1% resistor (1206)                                    |
-| R2                           |     1 | 10 I Q 5% resistor (0603)                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 50V, 1A Schottky diode (SMA) Diodes Inc. B150-13-F |
+| D2 | 1 | Red LED (0805) |
+| D3 | 1 | Yellow LED (0805) |
+| D4 | 1 | 30V, 1A Schottky diode (SOD123) ON Semi MBR130T1G |
+| IN, LIM, OLT, OUT, REF, SENS | 6 | Test points, red |
+| JU1 | 1 | 5-pin header |
+| JU2 | 1 | 4-pin header |
+| JU3, JU4, JU5, JU6 | 4 | 2-pin headers |
+| JU7 | 1 | 3-pin header |
+| L1 | 1 | 1mH, 480mA inductor (10.5mm x 10.3mm) Sumida CDRH105RNP-102NC |
+| L2, L3 | 0 | Not installed, inductors (1206) |
+| P1 | 1 | 50 I BNC |
+| P2 | 0 | Not installed, BNC |
+| Q1 | 1 | npn prebiased transistor (3 SOT23) Diodes Inc. DDTC144ECA-7-F |
+| R1 | 1 | 0.5 I Q 1% resistor (1206) |
+| R2 | 1 | 10 I Q 5% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,39 +69,39 @@ Maxim Integrated Products 1
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                  |
-|---------------|-------|------------------------------|
-| R3            |     1 | 33k I Q 1% resistor (0603)   |
-| R4            |     1 | 86.6k I Q 1% resistor (0603) |
-| R5            |     1 | 30.1k I Q 1% resistor (0603) |
-| R6            |     1 | 18.7k I Q 1% resistor (0603) |
-| R7, R9        |     2 | 4.7k I Q 1% resistors (0603) |
-| R8            |     1 | 33.2k I Q 1% resistor (0603) |
-| R10           |     1 | 2.2k I Q 5% resistor (0603)  |
-| R11           |     1 | 4.7k I Q 5% resistor (0603)  |
-| R12           |     1 | 10k I Q 5% resistor (0603)   |
-| R13, R14, R15 |     3 | 100k I Q 5% resistors (0603) |
-| R16           |     1 | 62k I Q 5% resistor (0603)   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 33k I Q 1% resistor (0603) |
+| R4 | 1 | 86.6k I Q 1% resistor (0603) |
+| R5 | 1 | 30.1k I Q 1% resistor (0603) |
+| R6 | 1 | 18.7k I Q 1% resistor (0603) |
+| R7, R9 | 2 | 4.7k I Q 1% resistors (0603) |
+| R8 | 1 | 33.2k I Q 1% resistor (0603) |
+| R10 | 1 | 2.2k I Q 5% resistor (0603) |
+| R11 | 1 | 4.7k I Q 5% resistor (0603) |
+| R12 | 1 | 10k I Q 5% resistor (0603) |
+| R13, R14, R15 | 3 | 100k I Q 5% resistors (0603) |
+| R16 | 1 | 62k I Q 5% resistor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                         |
-|---------------|-------|-----------------------------------------------------|
-| SW1           |     1 | Pushbutton switch                                   |
-| U1            |     1 | Current-sense LDO (16 TQFN-EP) Maxim MAX16946GTE/V+ |
-| U2            |     1 | General-purpose timer (8 SO) Maxim ICM7555ESA+      |
-| U3            |     1 | 5V LDO (8 SO-EP) Maxim MAX15006BASA+                |
-| -             |     7 | Shunts                                              |
-| -             |     1 | PCB: MAX16946 EVALUATION KIT                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1 | 1 | Pushbutton switch |
+| U1 | 1 | Current-sense LDO (16 TQFN-EP) Maxim MAX16946GTE/V+ |
+| U2 | 1 | General-purpose timer (8 SO) Maxim ICM7555ESA+ |
+| U3 | 1 | 5V LDO (8 SO-EP) Maxim MAX15006BASA+ |
+| - | 7 | Shunts |
+| - | 1 | PCB: MAX16946 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| ON Semiconductor                       | 602-244-6600 | www.onsemi.com              |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16946 when contacting these component suppliers.
 
@@ -135,25 +135,25 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 Table 1. Jumper Descriptions (JU1-JU7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                           |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the FB pin of the device to the resistor-divider of R6 and R7, which sets the output voltage to 5V. JU3 must be installed for proper output. |
-| JU1      | 1-3              | Connects the FB pin of the device to the resistor-divider of R8 and R9, which sets the output voltage to 8V. JU4 must be installed for proper output. |
-| JU1      | 1-4              | Connects the FB pin of the device to GND, which configures the device as a switch.                                                                    |
-| JU1      | 1-5              | Connects the FB pin of the device to the REG pin of the device, which sets the output voltage to 8.5V.                                                |
-| JU2      | 1-2              | Connects the SHDN pin of the device to the input voltage of the device for normal operation.                                                          |
-| JU2      | 1-3*             | Connects the on-board pulse generator to the SHDN pin of the device, which allows the OL output to be cleared.                                        |
-| JU2      | 1-4              | Connects the SHDN pin of the device to ground for shutdown mode.                                                                                      |
-| JU3      | 1-2*             | Sets the output voltage to 5V. JU1 must be installed in the 1-2 position for proper output.                                                           |
-| JU3      | Open             | Disconnects the resistor-divider of R6 and R7 when JU1 is not in the 1-2 position.                                                                    |
-| JU4      | 1-2              | Sets the output voltage to 8V. JU1 must be installed in the 1-3 position for proper output.                                                           |
-| JU4      | Open*            | Disconnects the resistor-divider of R8 and R9 when JU1 is not in the 1-3 position.                                                                    |
-| JU5      | 1-2*             | Powers U3 by connecting the voltage supply that was applied at the VIN PCB pad on the EV kit.                                                         |
-| JU5      | Open             | User can apply an external supply to the pin of JU5 that is connected to U3.                                                                          |
-| JU6      | 1-2*             | Connects 5V pullup voltage for OL and SC (LEDs D2 and D3).                                                                                            |
-| JU6      | Open             | LEDs D2 and D3 not used. The SC and OL PCB pads of the EV kit are used to monitor fault signals.                                                      |
-| JU7      | 1-2              | Connects the output pulse of U2 to pin JU2-3. JU2 must be in the 1-3 position for proper operation.                                                   |
-| JU7      | 2-3*             | Connects the output pulse of Q1 to pin JU2-3. JU2 must be in the 1-3 position for proper operation.                                                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the FB pin of the device to the resistor-divider of R6 and R7, which sets the output voltage to 5V. JU3 must be installed for proper output. |
+| JU1 | 1-3 | Connects the FB pin of the device to the resistor-divider of R8 and R9, which sets the output voltage to 8V. JU4 must be installed for proper output. |
+| JU1 | 1-4 | Connects the FB pin of the device to GND, which configures the device as a switch. |
+| JU1 | 1-5 | Connects the FB pin of the device to the REG pin of the device, which sets the output voltage to 8.5V. |
+| JU2 | 1-2 | Connects the SHDN pin of the device to the input voltage of the device for normal operation. |
+| JU2 | 1-3* | Connects the on-board pulse generator to the SHDN pin of the device, which allows the OL output to be cleared. |
+| JU2 | 1-4 | Connects the SHDN pin of the device to ground for shutdown mode. |
+| JU3 | 1-2* | Sets the output voltage to 5V. JU1 must be installed in the 1-2 position for proper output. |
+| JU3 | Open | Disconnects the resistor-divider of R6 and R7 when JU1 is not in the 1-2 position. |
+| JU4 | 1-2 | Sets the output voltage to 8V. JU1 must be installed in the 1-3 position for proper output. |
+| JU4 | Open* | Disconnects the resistor-divider of R8 and R9 when JU1 is not in the 1-3 position. |
+| JU5 | 1-2* | Powers U3 by connecting the voltage supply that was applied at the VIN PCB pad on the EV kit. |
+| JU5 | Open | User can apply an external supply to the pin of JU5 that is connected to U3. |
+| JU6 | 1-2* | Connects 5V pullup voltage for OL and SC (LEDs D2 and D3). |
+| JU6 | Open | LEDs D2 and D3 not used. The SC and OL PCB pads of the EV kit are used to monitor fault signals. |
+| JU7 | 1-2 | Connects the output pulse of U2 to pin JU2-3. JU2 must be in the 1-3 position for proper operation. |
+| JU7 | 2-3* | Connects the output pulse of Q1 to pin JU2-3. JU2 must be in the 1-3 position for proper operation. |
 
 <!-- image -->
 
@@ -239,9 +239,9 @@ Figure 6. MAX16946 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

@@ -78,18 +78,18 @@ DS1244YP/WP
 
 ## PIN DESCRIPTION
 
-| NAME   | FUNCTION                      |
-|--------|-------------------------------|
+| NAME | FUNCTION |
+| - | - |
 | X1, X2 | 32.768kHz Crystal Connections |
-| V BAT  | +3V Battery Output            |
-| GND    | Ground                        |
+| V BAT | +3V Battery Output |
+| GND | Ground |
 
 ## ORDERING INFORMATION
 
-| PART         | TEMP RANGE     |   VOLTAGE (V) | PIN-PACKAGE   | TOP MARK*   |
-|--------------|----------------|---------------|---------------|-------------|
-| DS9034PCX+   | 0°C to +70°C   |           3.0 | PCM           | DS9034PCX   |
-| DS9034I-PCX+ | -40°C to +85°C |           3.0 | PCM           | DS9034PCXI  |
+| PART | TEMP RANGE | VOLTAGE (V) | PIN-PACKAGE | TOP MARK* |
+| - | - | - | - | - |
+| DS9034PCX+ | 0°C to +70°C | 3.0 | PCM | DS9034PCX |
+| DS9034I-PCX+ | -40°C to +85°C | 3.0 | PCM | DS9034PCXI |
 
 + Denotes a lead(Pb)-free/RoHS-compliant package.
 
@@ -107,14 +107,14 @@ DS1244YP/WP
 
 For the latest package outline information and land patterns, go to www.maxim-ic.com/packages . Note that a '+', '#', or '-' in the package code indicates RoHS status only. Package drawings may show a different suffix character, but the drawing pertains to the package regardless of RoHS status.
 
-| PKG   | INCHES   | INCHES   | INCHES   |
-|-------|----------|----------|----------|
-| DIM   | MIN      | MON      | MAX      |
-| A     | 0.845    | 0.850    | 0.855    |
-| B     | 0.955    | 0.960    | 0.965    |
-| C     | 0.213    | 0.223    | 0.233    |
-| D     | 0.065    | 0.070    | 0.075    |
-| E     | 0.065    | 0.070    | 0.075    |
+| PKG | INCHES | INCHES | INCHES |
+| - | - | - | - |
+| DIM | MIN | MON | MAX |
+| A | 0.845 | 0.850 | 0.855 |
+| B | 0.955 | 0.960 | 0.965 |
+| C | 0.213 | 0.223 | 0.233 |
+| D | 0.065 | 0.070 | 0.075 |
+| E | 0.065 | 0.070 | 0.075 |
 
 <!-- image -->
 
@@ -124,6 +124,6 @@ The  DS9034PCX  contains  a  lithium  battery.  Do  not  short,  ground,  or  ap
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                                                                                                                                           | PAGES CHANGED   |
-|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-| 10/10           | Updated the Features section to remove DS1543P/YP/WP from list of compatible PowerCap module boards, updated the Ordering Information table to remove leaded versions | 1, 2            |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 10/10 | Updated the Features section to remove DS1543P/YP/WP from list of compatible PowerCap module boards, updated the Ordering Information table to remove leaded versions | 1, 2 |

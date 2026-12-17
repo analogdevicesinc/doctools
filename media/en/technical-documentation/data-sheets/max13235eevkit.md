@@ -9,12 +9,12 @@ The MAX13235E evaluation kit (EV kit) provides a proven design to evaluate the M
 
 The MAX13235E EV kit PCB comes with a MAX13235EEUP+ installed,  which is  the  3Mbps data-rate version. The MAX13235E EV kit can also be used to evaluate the MAX13234E (250kbps data-rate version). Contact the factory  for  free  samples  of  the  pin-compatible MAX13234EEUP+ to evaluate this device.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1, C2        |     2 | 10_F ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
-| C3-C6         |     4 | 0.1_F ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K   |
-| J1            |     1 | Female RS-232 DB9 connector                                        |
-| J2            |     1 | Dual-row (2 x 4) 8-pin header                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10_F ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C3-C6 | 4 | 0.1_F ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| J1 | 1 | Female RS-232 DB9 connector |
+| J2 | 1 | Dual-row (2 x 4) 8-pin header |
 
 Features
 
@@ -29,26 +29,26 @@ Features
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13235EEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| JU1-JU4       |     4 | 3-pin headers                                           |
-| JU5, JU6      |     2 | 2-pin headers                                           |
-| U1            |     1 | 3Mbsp RS-232 transceiver (20 TSSOP) Maxim MAX13235EEUP+ |
-| -             |     6 | Shunts                                                  |
-| -             |     1 | PCB: MAX13235E EVALUATION KIT+                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU4 | 4 | 3-pin headers |
+| JU5, JU6 | 2 | 2-pin headers |
+| U1 | 1 | 3Mbsp RS-232 transceiver (20 TSSOP) Maxim MAX13235EEUP+ |
+| - | 6 | Shunts |
+| - | 1 | PCB: MAX13235E EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -112,26 +112,26 @@ The MAX13235E EV kit features a dual-row (2 x 4) 8-pin header (J2) for interfaci
 
 ## Table 1. MAX13235E EV Kit Jumper Descriptions
 
-| JUMPER   | SIGNAL           | SHUNT POSITION   | DESCRIPTION                                                                                       |
-|----------|------------------|------------------|---------------------------------------------------------------------------------------------------|
-| JU1      | FORCEON          | 1-2*             | FORCEON = VL                                                                                      |
-| JU1      | FORCEON          | 2-3              | FORCEON = GND                                                                                     |
-| JU2      | FORCEOFF         | 1-2*             | FORCEOFF = VL                                                                                     |
-| JU2      | FORCEOFF         | 2-3              | FORCEOFF = GND                                                                                    |
-| JU3      | T1IN             | Open*            | T1IN connects to pin 1 of J2 connector                                                            |
-| JU3      | T1IN             | 1-2              | T1IN = VL                                                                                         |
-| JU3      | T1IN             | 2-3              | T1IN = GND                                                                                        |
-| JU4      | T2IN             | Open*            | T2IN connects to pin 7 of J2 connector                                                            |
-| JU4      | T2IN             | 1-2              | T2IN = VL                                                                                         |
-| JU4      | T2IN             | 2-3              | T2IN = GND                                                                                        |
-| JU5      | RS-232 Loopback  | 1-2              | R1IN is driven by T1OUT from U1. Data received from digital side loops back at RS-232 connection. |
-| JU5      | RS-232 Loopback  | Open*            | R1IN is not connected to T1OUT                                                                    |
-| JU6      | RS-232 Loopback  | 1-2              | R2IN is driven by T2OUT from U1. Data received from digital side loops back at RS-232 connection. |
-| JU6      | RS-232 Loopback  | Open*            | R2IN is not connected to T2OUT                                                                    |
-| J2       | Digital Loopback | 1-3              | T1IN is driven by R1OUT from U1. Data received from RS-232 side loops back at digital connection. |
-| J2       | Digital Loopback | Open*            | T1IN is not connected to R1OUT                                                                    |
-| J2       | Digital Loopback | 5-7              | T2IN is driven by R2OUT from U1. Data received from RS-232 side loops back at digital connection. |
-| J2       | Digital Loopback | Open*            | T2IN is not connected to R2OUT                                                                    |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | FORCEON | 1-2* | FORCEON = VL |
+| JU1 | FORCEON | 2-3 | FORCEON = GND |
+| JU2 | FORCEOFF | 1-2* | FORCEOFF = VL |
+| JU2 | FORCEOFF | 2-3 | FORCEOFF = GND |
+| JU3 | T1IN | Open* | T1IN connects to pin 1 of J2 connector |
+| JU3 | T1IN | 1-2 | T1IN = VL |
+| JU3 | T1IN | 2-3 | T1IN = GND |
+| JU4 | T2IN | Open* | T2IN connects to pin 7 of J2 connector |
+| JU4 | T2IN | 1-2 | T2IN = VL |
+| JU4 | T2IN | 2-3 | T2IN = GND |
+| JU5 | RS-232 Loopback | 1-2 | R1IN is driven by T1OUT from U1. Data received from digital side loops back at RS-232 connection. |
+| JU5 | RS-232 Loopback | Open* | R1IN is not connected to T1OUT |
+| JU6 | RS-232 Loopback | 1-2 | R2IN is driven by T2OUT from U1. Data received from digital side loops back at RS-232 connection. |
+| JU6 | RS-232 Loopback | Open* | R2IN is not connected to T2OUT |
+| J2 | Digital Loopback | 1-3 | T1IN is driven by R1OUT from U1. Data received from RS-232 side loops back at digital connection. |
+| J2 | Digital Loopback | Open* | T1IN is not connected to R1OUT |
+| J2 | Digital Loopback | 5-7 | T2IN is driven by R2OUT from U1. Data received from RS-232 side loops back at digital connection. |
+| J2 | Digital Loopback | Open* | T2IN is not connected to R2OUT |
 
 *Default position.
 

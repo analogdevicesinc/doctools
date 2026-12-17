@@ -7,17 +7,17 @@ The EV kit features a USB-to-I 2 C interface circuit. Windows ® 2000/XP- and Wi
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9694EVKIT+ | EV Kit |
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                                                               |
-|--------------------------------------------|-------|-------------------------------------------------------------------------------------------|
-| C1-C18                                     |     0 | Not installed, ceramic capacitors (0603)                                                  |
-| C19, C21, C23, C25, C27-C34, C40, C41, C42 |    15 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K or TDK C1608X7R1E104K |
-| C20, C26, C45, C47                         |     4 | 10µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K                        |
-| C22, C24                                   |     2 | 10µF ±10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K                        |
-| C35, C36                                   |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C18 | 0 | Not installed, ceramic capacitors (0603) |
+| C19, C21, C23, C25, C27-C34, C40, C41, C42 | 15 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K or TDK C1608X7R1E104K |
+| C20, C26, C45, C47 | 4 | 10µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A106K |
+| C22, C24 | 2 | 10µF ±10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
+| C35, C36 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J |
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -43,62 +43,62 @@ Features
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C37           |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K |
-| C38, C39      |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J   |
-| C43, C44, C46 |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K   |
-| D1            |     1 | Green LED (0603) Panasonic LNJ314G8TRA                                                    |
-| FB1           |     0 | Not installed, ferrite-bead inductor (0603)                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C37 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K |
+| C38, C39 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
+| C43, C44, C46 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K or TDK C1608X5R1A105K |
+| D1 | 1 | Green LED (0603) Panasonic LNJ314G8TRA |
+| FB1 | 0 | Not installed, ferrite-bead inductor (0603) |
 
 ## MAX9694 Evaluation Kit
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                                                             |
-|------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| J1                                                   |     0 | Not installed, dual-row (2 x 20) 40-pin header                          |
-| J2                                                   |     0 | Not installed, dual-row (2 x 2) 4-pin header                            |
-| JU1                                                  |     1 | 3-pin header                                                            |
-| JU2                                                  |     1 | 5-pin header                                                            |
-| OUT_1-OUT_14, OUTREFUH, OUTREFUL, OUTREFLH, OUTREFLL |     0 | Not installed, small PCB test points                                    |
-| R1-R20, R29-R46, R58                                 |     0 | Not installed, resistors (0603) R1-R20, R58 are open; R29-R46 are short |
-| R21, R25                                             |     2 | 100 Ω ±1% resistors (0603)                                              |
-| R22, R24                                             |     2 | 4.32k Ω ±1% resistors (0603)                                            |
-| R23                                                  |     1 | 1.21k Ω ±1% resistor (0603)                                             |
-| R26, R27, R50, R54, R55                              |     5 | 2.2k Ω ±5% resistors (0603)                                             |
-| R28                                                  |     1 | 3.3k Ω ±1% resistor (0603)                                              |
-| R47, R48                                             |     2 | 27 Ω ±5% resistors (0603)                                               |
-| R49                                                  |     1 | 1.5k Ω ±5% resistor (0603)                                              |
-| R51                                                  |     1 | 10k Ω ±5% resistor (0603)                                               |
-| R52                                                  |     1 | 220 Ω ±5% resistor (0603)                                               |
-| R53                                                  |     0 | Not installed, resistor (0402)                                          |
-| R59                                                  |     1 | 0 Ω ±5% resistor (0603)                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 0 | Not installed, dual-row (2 x 20) 40-pin header |
+| J2 | 0 | Not installed, dual-row (2 x 2) 4-pin header |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 5-pin header |
+| OUT_1-OUT_14, OUTREFUH, OUTREFUL, OUTREFLH, OUTREFLL | 0 | Not installed, small PCB test points |
+| R1-R20, R29-R46, R58 | 0 | Not installed, resistors (0603) R1-R20, R58 are open; R29-R46 are short |
+| R21, R25 | 2 | 100 Ω ±1% resistors (0603) |
+| R22, R24 | 2 | 4.32k Ω ±1% resistors (0603) |
+| R23 | 1 | 1.21k Ω ±1% resistor (0603) |
+| R26, R27, R50, R54, R55 | 5 | 2.2k Ω ±5% resistors (0603) |
+| R28 | 1 | 3.3k Ω ±1% resistor (0603) |
+| R47, R48 | 2 | 27 Ω ±5% resistors (0603) |
+| R49 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R51 | 1 | 10k Ω ±5% resistor (0603) |
+| R52 | 1 | 220 Ω ±5% resistor (0603) |
+| R53 | 0 | Not installed, resistor (0402) |
+| R59 | 1 | 0 Ω ±5% resistor (0603) |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| U1            |     1 | Reference voltage generator (32 TQFN-EP*) Maxim MAX9694ETJ+                           |
-| U2            |     1 | Low-power 16-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                     |
-| U3            |     1 | 93C46 3-wire 16-bit EEPROM (8 SO)                                                     |
-| U4            |     1 | UART-to-USB converter (32 TQFP)                                                       |
-| U5            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI)                          |
-| U6            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV)                          |
-| U7            |     1 | Dual bidirectional level translators (8 TDFN-EP*) Maxim MAX3394EETA+T (Top Mark: APE) |
-| USB           |     1 | USB type-B right-angle female receptacle                                              |
-| Y1            |     1 | 16MHz crystal                                                                         |
-| Y2            |     1 | 6MHz crystal                                                                          |
-| -             |     2 | Shunts (JU1, JU2)                                                                     |
-| -             |     1 | PCB: MAX9694 Evaluation Kit+                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Reference voltage generator (32 TQFN-EP*) Maxim MAX9694ETJ+ |
+| U2 | 1 | Low-power 16-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 3-wire 16-bit EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
+| U5 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
+| U7 | 1 | Dual bidirectional level translators (8 TDFN-EP*) Maxim MAX3394EETA+T (Top Mark: APE) |
+| USB | 1 | USB type-B right-angle female receptacle |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 2 | Shunts (JU1, JU2) |
+| - | 1 | PCB: MAX9694 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -110,14 +110,14 @@ Indicate that you are using the MAX9694 when contacting these component supplier
 
 ## MAX9694 EV Kit Files
 
-| FILES               | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX9694.EXE         | Application program                        |
-| REF.INI             | Software Initialization File               |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILES | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9694.EXE | Application program |
+| REF.INI | Software Initialization File |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -293,31 +293,31 @@ Caution: Always ensure that DVDD is powered before AVDD.
 
 ## Table 1. Digital Supply Configuration (Jumper JU1)
 
-| SHUNT POSITION   | DVDD PIN CONNECTION   | DVDD POWER                               | I 2 C COMMUNICATION   |
-|------------------|-----------------------|------------------------------------------|-----------------------|
-| 1-2*             | 3.3V                  | On-board                                 | On-board              |
-| 2-3              | DVDD PCB pad          | User-supplied DVDD range: 3.3V to 5.5V** | On-board              |
-| 2-3              | DVDD PCB pad          | User-supplied DVDD range: 2.7V to 5.5V   | User-supplied         |
+| SHUNT POSITION | DVDD PIN CONNECTION | DVDD POWER | I 2 C COMMUNICATION |
+| - | - | - | - |
+| 1-2* | 3.3V | On-board | On-board |
+| 2-3 | DVDD PCB pad | User-supplied DVDD range: 3.3V to 5.5V** | On-board |
+| 2-3 | DVDD PCB pad | User-supplied DVDD range: 2.7V to 5.5V | User-supplied |
 
 ## Table 2. Slave Address Configuration (Jumper JU2)
 
-| SHUNT POSITION   | A0 PIN CONNECTION   | MAX9694 ADDRESS (hex)   | MAX9694 ADDRESS (hex)   |
-|------------------|---------------------|-------------------------|-------------------------|
-| SHUNT POSITION   | A0 PIN CONNECTION   | WRITE                   | READ                    |
-| 1-2*             | DGND                | 0xE8                    | 0xE9                    |
-| 1-3              | DIN                 | 0xEA                    | 0xEB                    |
-| 1-4              | SCL                 | 0xEC                    | 0xED                    |
-| 1-5              | SDA                 | 0xEE                    | 0xEF                    |
+| SHUNT POSITION | A0 PIN CONNECTION | MAX9694 ADDRESS (hex) | MAX9694 ADDRESS (hex) |
+| - | - | - | - |
+| SHUNT POSITION | A0 PIN CONNECTION | WRITE | READ |
+| 1-2* | DGND | 0xE8 | 0xE9 |
+| 1-3 | DIN | 0xEA | 0xEB |
+| 1-4 | SCL | 0xEC | 0xED |
+| 1-5 | SDA | 0xEE | 0xEF |
 
 <!-- image -->
 
 ## Table 3. User-Supplied I 2 C Interface
 
-| USER-SUPPLIED SIGNAL   | SIGNAL               | EV KIT PCB PAD   |
-|------------------------|----------------------|------------------|
-| SDA                    | I 2 C data           | SDA              |
-| SCL                    | I 2 C clock          | SCL              |
-| GND                    | Signal ground return | DGND             |
+| USER-SUPPLIED SIGNAL | SIGNAL | EV KIT PCB PAD |
+| - | - | - |
+| SDA | I 2 C data | SDA |
+| SCL | I 2 C clock | SCL |
+| GND | Signal ground return | DGND |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

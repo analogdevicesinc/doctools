@@ -22,8 +22,8 @@ Features
 
 ## Ordering Information
 
-| PART        | TEMP RANGE   | BOARD TYPE               |
-|-------------|--------------|--------------------------|
+| PART | TEMP RANGE | BOARD TYPE |
+| - | - | - |
 | MAX155EVKIT | 0°C to +70°C | Plastic DIP-Through Hole |
 
 ## EV Kit
@@ -44,38 +44,38 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List
 
-| DESIGNATION                                                  |   QTY | DESCRIPTION                                       |
-|--------------------------------------------------------------|-------|---------------------------------------------------|
-| None                                                         |     1 | 8.0in x 5.5in MAX155 EV kit printed circuit board |
-| IC1                                                          |     1 | MAX233ACPP                                        |
-| IC2                                                          |     1 | MAX696CPE                                         |
-| IC3                                                          |     1 | 80C32                                             |
-| IC4                                                          |     1 | 74HCT573                                          |
-| IC5                                                          |     1 | 74HCT08                                           |
-| IC6                                                          |     1 | 74HCT139                                          |
-| IC7                                                          |     1 | 27C64                                             |
-| IC8                                                          |     1 | 6264LP                                            |
-| IC9                                                          |     1 | 74HCT245                                          |
-| IC10                                                         |     1 | MAX155BCPI                                        |
-| IC11                                                         |     1 | MAX660                                            |
-| IC12                                                         |     1 | 74HCT161                                          |
-| IC13                                                         |     1 | 10MHz OSC                                         |
-| IC14                                                         |     1 | MAX667CPA                                         |
-| XX1                                                          |     1 | CTS CTX078 11.059MHz crystal                      |
-| J1, J2                                                       |     2 | 2-pin header and shunts                           |
-| Connector 1                                                  |     1 | 2-wire power connector                            |
-| Connector 2                                                  |     1 | D9 right-angle female connector                   |
-| R1                                                           |     1 | 32.4k Ω 1% resistor                               |
-| R2                                                           |     1 | 13.0k Ω 1% resistor                               |
-| R3                                                           |     1 | 10k Ω 5% resistor                                 |
-| R4-R11                                                       |     8 | 1.0k Ω 5% resistors                               |
-| C1, C2                                                       |     2 | 27pF capacitors                                   |
-| C3, C6, C9, C11, C12, C13, C14, C16, C17, C18, C19, C20, C21 |    13 | 0.1µF 50V monolithic capacitors                   |
-| C4, C5, C7, C8, C15                                          |     5 | 10µF 16V tantalum capacitors                      |
-| C10, C22                                                     |     2 | 33µF 16V tantalum capacitors                      |
-| RSIP1                                                        |     1 | 10-pin, 9-resistor 10k Ω SIP                      |
-| None                                                         |     2 | 28-pin IC sockets for EPROM and MAX155            |
-| None                                                         |     1 | MAX155 data sheet                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| None | 1 | 8.0in x 5.5in MAX155 EV kit printed circuit board |
+| IC1 | 1 | MAX233ACPP |
+| IC2 | 1 | MAX696CPE |
+| IC3 | 1 | 80C32 |
+| IC4 | 1 | 74HCT573 |
+| IC5 | 1 | 74HCT08 |
+| IC6 | 1 | 74HCT139 |
+| IC7 | 1 | 27C64 |
+| IC8 | 1 | 6264LP |
+| IC9 | 1 | 74HCT245 |
+| IC10 | 1 | MAX155BCPI |
+| IC11 | 1 | MAX660 |
+| IC12 | 1 | 74HCT161 |
+| IC13 | 1 | 10MHz OSC |
+| IC14 | 1 | MAX667CPA |
+| XX1 | 1 | CTS CTX078 11.059MHz crystal |
+| J1, J2 | 2 | 2-pin header and shunts |
+| Connector 1 | 1 | 2-wire power connector |
+| Connector 2 | 1 | D9 right-angle female connector |
+| R1 | 1 | 32.4k Ω 1% resistor |
+| R2 | 1 | 13.0k Ω 1% resistor |
+| R3 | 1 | 10k Ω 5% resistor |
+| R4-R11 | 8 | 1.0k Ω 5% resistors |
+| C1, C2 | 2 | 27pF capacitors |
+| C3, C6, C9, C11, C12, C13, C14, C16, C17, C18, C19, C20, C21 | 13 | 0.1µF 50V monolithic capacitors |
+| C4, C5, C7, C8, C15 | 5 | 10µF 16V tantalum capacitors |
+| C10, C22 | 2 | 33µF 16V tantalum capacitors |
+| RSIP1 | 1 | 10-pin, 9-resistor 10k Ω SIP |
+| None | 2 | 28-pin IC sockets for EPROM and MAX155 |
+| None | 1 | MAX155 data sheet |
 
 ## Quick Reference
 
@@ -135,13 +135,13 @@ The two most significant bits of the address are decoded and used to selectively
 
 ## Table 1. Address Range in Hexadecimal
 
-|   A14, A15 | ADDRESS RANGE   | DEVICE ENABLED   |
-|------------|-----------------|------------------|
-|         00 | 0000 → 3FFF     | ROM              |
-|         01 | 4000 → 7FFF     | RAM              |
-|         10 | 8000 → BFFF     | Not used         |
-|         11 | C000 → CFFF     | MAX155           |
-|         11 | D000 → FFFF     | Not used         |
+| A14, A15 | ADDRESS RANGE | DEVICE ENABLED |
+| - | - | - |
+| 00 | 0000 → 3FFF | ROM |
+| 01 | 4000 → 7FFF | RAM |
+| 10 | 8000 → BFFF | Not used |
+| 11 | C000 → CFFF | MAX155 |
+| 11 | D000 → FFFF | Not used |
 
 ## MAX155
 
@@ -181,17 +181,17 @@ For information on program installation, see the section titled Loading the Soft
 
 Table 2. MAX155 EV Software Command List
 
-| 0-7   | Select a channel               |
-|-------|--------------------------------|
-| S     | Set single-ended mode          |
-| D     | Set differential mode          |
-| U     | Set unipolar mode              |
-| B     | Set bipolar mode               |
-| H     | Set hexadecimal output format  |
-| R     | Collect sample and save in RAM |
-| E     | Examine the RAM contents       |
-| C     | Continuous conversion          |
-| CR    | Single conversion              |
+| 0-7 | Select a channel |
+| - | - |
+| S | Set single-ended mode |
+| D | Set differential mode |
+| U | Set unipolar mode |
+| B | Set bipolar mode |
+| H | Set hexadecimal output format |
+| R | Collect sample and save in RAM |
+| E | Examine the RAM contents |
+| C | Continuous conversion |
+| CR | Single conversion |
 
 ## Application Information
 
@@ -235,14 +235,14 @@ J7 and J8 are connected to the MAX155 MODE pin. Software selects the input range
 
 Table 3. Jumper-Selected Hardwired Modes
 
-| MODE JUMPER   | V SS JUMPER   | V SS   | CONVERSION TYPE                                                                                           |
-|---------------|---------------|--------|-----------------------------------------------------------------------------------------------------------|
-| OPEN          | J4            | -5V    | Software-controlled, multiplexer mode (default mode)                                                      |
-| OPEN          | J5            | GND    | Software-controlled, SE or differential mode, unipolar, or bipolar mode (all analog inputs above ground). |
-| J7            | J4            | -5V    | 4-channel differential bipolar mode                                                                       |
-| J7            | J5            | GND    | 4-channel differential unipolar mode                                                                      |
-| J8            | J4            | -5V    | 8-channel single-ended bipolar mode                                                                       |
-| J8            | J5            | GND    | 8-channel single-ended bipolar mode                                                                       |
+| MODE JUMPER | V SS JUMPER | V SS | CONVERSION TYPE |
+| - | - | - | - |
+| OPEN | J4 | -5V | Software-controlled, multiplexer mode (default mode) |
+| OPEN | J5 | GND | Software-controlled, SE or differential mode, unipolar, or bipolar mode (all analog inputs above ground). |
+| J7 | J4 | -5V | 4-channel differential bipolar mode |
+| J7 | J5 | GND | 4-channel differential unipolar mode |
+| J8 | J4 | -5V | 8-channel single-ended bipolar mode |
+| J8 | J5 | GND | 8-channel single-ended bipolar mode |
 
 <!-- image -->
 
@@ -280,21 +280,21 @@ C1, C2. . . . . . . . . . . . . . . . 27pF C3, C6, C9, C11, C12, C13, C14, C16, 
 
 10) Install each IC and solder in place if not in sockets. Examine each device after soldering to ensure there are no solder bridges shorting between pins. Proper ESD prevention techniques should be followed when handling any of the semiconductors.
 
-| IC1 IC2   |    | . . . . . .   |     |     | .   | . .   | .   | . .   |     | .     | .     | . . .MAX233           |
-|-----------|----|---------------|-----|-----|-----|-------|-----|-------|-----|-------|-------|-----------------------|
-|           | .  | .             | . . | .   | .   | .     | . . | .     | .   | . .   | . .   | . .MAX696             |
-| IC3       | .  | .             | . . | .   | .   | .     | .   | .     | . . | . .   | . .   | . .80C32              |
-| IC4       | .  | .             | . . | .   | .   | .     | . . | .     | .   | .     | .     | . .74HCT573           |
-| IC5       | .  | .             | .   | . . | .   | .     | .   | . .   | .   | . . . | . . . | . .74HCT08            |
-| IC6       | .  | .             | .   | . . | .   | .     | . . | .     | .   | .     | . .   | . .74HCT139           |
-| IC7       | .  | .             | . . | .   | .   | . .   | .   | .     | .   | . . . | .     | . . .27C64 (socketed) |
-| IC8       | .  | .             | . . | .   | .   | .     | . . | .     | .   | . .   | . .   | . .6264               |
-| IC9       | .  | .             | . . | .   | .   | .     | . . | .     | .   | . .   | . .   | . .74HCT245           |
-| IC10      |    | .             | . . | .   | .   | .     | . . |       | . . | .     | .     | . . .MAX155           |
-| IC11      |    | .             | . . | .   | .   | .     | .   | .     | . . | . . . | . .   | . .MAX660             |
-| IC12      | .  | .             | .   | .   | .   | .     | . . | .     | .   | .     | . .   | . .74HCT161           |
-| IC13      | .  | .             | .   | .   | .   | .     | .   | .     | . . | . . . | .     | . . .10MHz Oscillator |
-| IC14      |    | .             | . . | .   | .   | .     | .   | . .   | .   | . .   | . .   | . .MAX667             |
+| IC1 IC2 |  | . . . . . . |  |  | . | . . | . | . . |  | . | . | . . .MAX233 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - |
+|  | . | . | . . | . | . | . | . . | . | . | . . | . . | . .MAX696 |
+| IC3 | . | . | . . | . | . | . | . | . | . . | . . | . . | . .80C32 |
+| IC4 | . | . | . . | . | . | . | . . | . | . | . | . | . .74HCT573 |
+| IC5 | . | . | . | . . | . | . | . | . . | . | . . . | . . . | . .74HCT08 |
+| IC6 | . | . | . | . . | . | . | . . | . | . | . | . . | . .74HCT139 |
+| IC7 | . | . | . . | . | . | . . | . | . | . | . . . | . | . . .27C64 (socketed) |
+| IC8 | . | . | . . | . | . | . | . . | . | . | . . | . . | . .6264 |
+| IC9 | . | . | . . | . | . | . | . . | . | . | . . | . . | . .74HCT245 |
+| IC10 |  | . | . . | . | . | . | . . |  | . . | . | . | . . .MAX155 |
+| IC11 |  | . | . . | . | . | . | . | . | . . | . . . | . . | . .MAX660 |
+| IC12 | . | . | . | . | . | . | . . | . | . | . | . . | . .74HCT161 |
+| IC13 | . | . | . | . | . | . | . | . | . . | . . . | . | . . .10MHz Oscillator |
+| IC14 |  | . | . . | . | . | . | . | . . | . | . . | . . | . .MAX667 |
 
 When assembly is complete, carefully examine the board for possible solder shorts and misinserted parts, Verify  that  all  ICs  are  in  their  proper  position  and  not reversed. Verify that all tantalum capacitors are inserted with their positive pin aligned with the '+' sign on the board. Verify that D1 is not reversed.
 
@@ -312,31 +312,31 @@ The RS-232 protocol defines the function of each connector pin. It requires that
 
 D9 to D9 connection (use straight-through cable)
 
-| COMPUTER D9 CONNECTOR (RS-232 DTE)   |        | MAX155 EV KIT D9 CONNECTOR   |
-|--------------------------------------|--------|------------------------------|
-| DCD                                  | 1----1 |                              |
-| RxD                                  | 2----2 | TxD                          |
-| TxD                                  | 3----3 | RxD                          |
-| DTR                                  | 4----4 |                              |
-| GND                                  | 5----5 | GND                          |
-| DSR                                  | 6----6 |                              |
-| RTS                                  | 7----7 |                              |
-| CTS                                  | 8----8 |                              |
-| RI                                   | 9----9 | N.C.                         |
+| COMPUTER D9 CONNECTOR (RS-232 DTE) |  | MAX155 EV KIT D9 CONNECTOR |
+| - | - | - |
+| DCD | 1----1 |  |
+| RxD | 2----2 | TxD |
+| TxD | 3----3 | RxD |
+| DTR | 4----4 |  |
+| GND | 5----5 | GND |
+| DSR | 6----6 |  |
+| RTS | 7----7 |  |
+| CTS | 8----8 |  |
+| RI | 9----9 | N.C. |
 
 D25 to D9 connection (adapter required)
 
-| COMPUTER D25 CONNECTOR (RS-232 DTE)   |         | MAX155 EV KIT D9 CONNECTOR   |
-|---------------------------------------|---------|------------------------------|
-| DCD                                   | 8----1  |                              |
-| RxD                                   | 3----2  | TxD                          |
-| TxD                                   | 2----3  | RxD                          |
-| DTR                                   | 20----4 |                              |
-| GND                                   | 7----5  | GND                          |
-| DSR                                   | 6----6  |                              |
-| RTS                                   | 4----7  |                              |
-| CTS                                   | 5----8  |                              |
-| RI                                    | 22----9 | N.C.                         |
+| COMPUTER D25 CONNECTOR (RS-232 DTE) |  | MAX155 EV KIT D9 CONNECTOR |
+| - | - | - |
+| DCD | 8----1 |  |
+| RxD | 3----2 | TxD |
+| TxD | 2----3 | RxD |
+| DTR | 20----4 |  |
+| GND | 7----5 | GND |
+| DSR | 6----6 |  |
+| RTS | 4----7 |  |
+| CTS | 5----8 |  |
+| RI | 22----9 | N.C. |
 
 ## Loading the Software
 

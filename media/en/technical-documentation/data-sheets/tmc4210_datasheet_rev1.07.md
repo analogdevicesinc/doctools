@@ -71,10 +71,10 @@ The TMC4210 scores with its autonomous handling of all real time critical tasks.
 
 ## ORDER CODES
 
-| Order code   | Description                                                 | Size       |
-|--------------|-------------------------------------------------------------|------------|
-| TMC4210-I    | 1-Axis Motion Controller IC, SPI, Step/Dir,SSOP16,Tube      | 5 x 4 mm 2 |
-| TMC4210-I-T  | 1-Axis Motion Controller IC, SPI,Step/Dir,SSOP16,Tape& Reel | 5 x 4 mm 2 |
+| Order code | Description | Size |
+| - | - | - |
+| TMC4210-I | 1-Axis Motion Controller IC, SPI, Step/Dir,SSOP16,Tube | 5 x 4 mm 2 |
+| TMC4210-I-T | 1-Axis Motion Controller IC, SPI,Step/Dir,SSOP16,Tape& Reel | 5 x 4 mm 2 |
 
 This evaluation board is  a  development platform for applications based on the TMC4210  and  the  TMC2660  stepper  motor driver  IC.  The  board  features  USB and  CAN interfaces  for  communication  with  control software running on a PC. The  power MOSFETs of the TMC2660  support  drive currents up to 2.8A RMS at 29V.
 
@@ -82,32 +82,32 @@ The control software provides a user-friendly GUI for setting control parameters
 
 ## TABLE OF CONTENTS
 
-| 1 PRINCIPLES OF OPERATION                   | 1 PRINCIPLES OF OPERATION                                          | 4                                                      | 7.3 HOMING P ROCEDURE 37   |
-|---------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------|----------------------------|
-| 1.1                                         | K EY C ONCEPTS 4                                                   | 8 STEP/DIR DRIVERS                                     | 38                         |
-| 1.2                                         | C ONTROL I NTERFACES 5                                             |                                                        | 38                         |
-| 1.3                                         | S OFTWARE V ISIBILITY 5                                            | 8.1 T IMING                                            |                            |
-| 1.4                                         | S TEP F REQUENCIES 6                                               | 9 RUNNING A MOTOR                                      | 39                         |
-| 1.5                                         | MOVING THE MOTOR 7                                                 | 9.1 GETTING S TARTED                                   | 39                         |
-| 2 GENERAL DEFINITIONS, UNITS, AND NOTATIONS | 8                                                                  | 9.2 R UNNING A MOTOR WITH S TART -S TOP -S RAMP _ MODE | PEED IN 39                 |
-| 2.1                                         | NOTATIONS 8                                                        | 10 ON-CHIP VOLTAGE REGULATOR                           | 40                         |
-| 2.2                                         | S IGNAL P OLARITIES 8                                              |                                                        | 41                         |
-| 2.3                                         | UNITS OF MOTION P ARAMETERS 8                                      | 11 POWER-ON RESET                                      |                            |
-| 2.4                                         | R EPRESENTATION OF S IGNED V ALUES BY TWO ' S C OMPLEMENT 8        | 12 ABSOLUTE MAXIMUM 13 ELECTRICAL CHARACTERISTICS      | RATINGS 42 42              |
-| 3 PACKAGE                                   | 9                                                                  | 13.1 P OWER DISSIPATION                                | 42                         |
-| 3.1                                         | P ACKAGE OUTLINE 9                                                 | DC C                                                   |                            |
-|                                             |                                                                    | 13.2 HARACTERISTICS                                    | 43                         |
-| 3.2                                         | S IGNAL DESCRIPTIONS 9                                             | 13.3 T IMING C HARACTERISTICS                          | 44                         |
-| 4 SAMPLE CIRCUIT 5 CONTROL INTERFACE        | 12                                                                 | 15.1 DIMENSIONAL DRAWINGS                              | 45                         |
-| 5.1                                         | BUS S IGNALS 12                                                    | 16 MARKING                                             | 46                         |
-| 5.2                                         | S ERIAL P ERIPHERAL I NTERFACE FOR µ C 12                          |                                                        |                            |
-| 5.3                                         | R EGISTER MAPPING 17                                               | 17 DISCLAIMER                                          | 47                         |
-| 6 REGISTER DESCRIPTION                      | 6 REGISTER DESCRIPTION                                             | 18 18 ESD SENSITIVE                                    | DEVICE 47                  |
-| 6.1                                         | AXIS P ARAMETER R EGISTERS 18                                      | 19 TABLE OF FIGURES                                    | 48                         |
-| 6.2                                         | GLOBAL P ARAMETER R EGISTERS 34                                    | 20 REVISION HISTORY                                    | 48                         |
-| 7                                           | REFERENCE SWITCH INPUTS 36                                         | REFERENCES                                             | 48                         |
-| 7.1                                         | R S C ,                                                            | 21                                                     |                            |
-| 7.2                                         | EFERENCE WITCH ONFIGURATION MOT 1 R T RIPLE S WITCH C ONFIGURATION | 36 36                                                  |                            |
+| 1 PRINCIPLES OF OPERATION | 1 PRINCIPLES OF OPERATION | 4 | 7.3 HOMING P ROCEDURE 37 |
+| - | - | - | - |
+| 1.1 | K EY C ONCEPTS 4 | 8 STEP/DIR DRIVERS | 38 |
+| 1.2 | C ONTROL I NTERFACES 5 |  | 38 |
+| 1.3 | S OFTWARE V ISIBILITY 5 | 8.1 T IMING |  |
+| 1.4 | S TEP F REQUENCIES 6 | 9 RUNNING A MOTOR | 39 |
+| 1.5 | MOVING THE MOTOR 7 | 9.1 GETTING S TARTED | 39 |
+| 2 GENERAL DEFINITIONS, UNITS, AND NOTATIONS | 8 | 9.2 R UNNING A MOTOR WITH S TART -S TOP -S RAMP _ MODE | PEED IN 39 |
+| 2.1 | NOTATIONS 8 | 10 ON-CHIP VOLTAGE REGULATOR | 40 |
+| 2.2 | S IGNAL P OLARITIES 8 |  | 41 |
+| 2.3 | UNITS OF MOTION P ARAMETERS 8 | 11 POWER-ON RESET |  |
+| 2.4 | R EPRESENTATION OF S IGNED V ALUES BY TWO ' S C OMPLEMENT 8 | 12 ABSOLUTE MAXIMUM 13 ELECTRICAL CHARACTERISTICS | RATINGS 42 42 |
+| 3 PACKAGE | 9 | 13.1 P OWER DISSIPATION | 42 |
+| 3.1 | P ACKAGE OUTLINE 9 | DC C |  |
+|  |  | 13.2 HARACTERISTICS | 43 |
+| 3.2 | S IGNAL DESCRIPTIONS 9 | 13.3 T IMING C HARACTERISTICS | 44 |
+| 4 SAMPLE CIRCUIT 5 CONTROL INTERFACE | 12 | 15.1 DIMENSIONAL DRAWINGS | 45 |
+| 5.1 | BUS S IGNALS 12 | 16 MARKING | 46 |
+| 5.2 | S ERIAL P ERIPHERAL I NTERFACE FOR µ C 12 |  |  |
+| 5.3 | R EGISTER MAPPING 17 | 17 DISCLAIMER | 47 |
+| 6 REGISTER DESCRIPTION | 6 REGISTER DESCRIPTION | 18 18 ESD SENSITIVE | DEVICE 47 |
+| 6.1 | AXIS P ARAMETER R EGISTERS 18 | 19 TABLE OF FIGURES | 48 |
+| 6.2 | GLOBAL P ARAMETER R EGISTERS 34 | 20 REVISION HISTORY | 48 |
+| 7 | REFERENCE SWITCH INPUTS 36 | REFERENCES | 48 |
+| 7.1 | R S C , | 21 |  |
+| 7.2 | EFERENCE WITCH ONFIGURATION MOT 1 R T RIPLE S WITCH C ONFIGURATION | 36 36 |  |
 
 ## 1 Principles of Operation
 
@@ -284,9 +284,9 @@ V\_MIN / V\_MAX / A\_MAX
 
 The TMC4210 is qualified for the industrial temperature range. The package is RoHS compilant.
 
-| Order code   | Package   | Characteristics                                              | JEDEC Drawing     |
-|--------------|-----------|--------------------------------------------------------------|-------------------|
-| TMC4210-I    | SSOP16    | 150 mils, 16 pins, plastic package, industrial (- 40… +85°C) | MO-137 (150 mils) |
+| Order code | Package | Characteristics | JEDEC Drawing |
+| - | - | - | - |
+| TMC4210-I | SSOP16 | 150 mils, 16 pins, plastic package, industrial (- 40… +85°C) | MO-137 (150 mils) |
 
 ## 3.1 Package Outline
 
@@ -296,24 +296,24 @@ Figure 3.1 TMC4210 pin out
 
 ## 3.2 Signal Descriptions
 
-| Pin        | SSOP16   | In/Out   | Description                                                                                                                                           |
-|------------|----------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Reset      | -        | -        | Internal power-on reset. No external reset input pin is available.                                                                                    |
-| CLK        | 5        | I        | Clock input                                                                                                                                           |
-| nSCS_C     | 6        | I        | Low active SPI chip select input driven from µC                                                                                                       |
-| SCK_C      | 7        | I        | Serial data clock input driven from µC                                                                                                                |
-| SDI_C      | 8        | I        | Serial data input driven from µC                                                                                                                      |
-| nINT_SDO_C | 9        | O        | Serial data output to µC input / Multiplexed nINTERRUPT output if communication with µC is idle (resp. nSCS_C = 1) SDO_C will never be high impedance |
-| n.c.       | 12, 16   | -        | Leave open                                                                                                                                            |
-| SCK_S      | 11       | O        | DIR output                                                                                                                                            |
-| SDO_S      | 10       | O        | STEP output                                                                                                                                           |
-| REF_L      | 1        | I        | Left reference/limit switch input. Pull to GND if not used. (no internal pull-up resistor)                                                            |
-| GP_IN      | 2        | I        | General purpose input. Pull to GND if not used. (no internal pull-up resistor)                                                                        |
-| REF_R      | 3        | I        | Right reference/limit switch input. Pull to GND if not used. (no internal pull-up resistor)                                                           |
-| V5         | 13       |          | +5V supply / +3.3V supply                                                                                                                             |
-| V33        | 14       |          | 470nF ceramic capacitor pin / +3.3V supply                                                                                                            |
-| GND        | 15       |          | Ground                                                                                                                                                |
-| TEST       | 4        | I        | Must be connected to GND as close as possible to the chip. No user function.                                                                          |
+| Pin | SSOP16 | In/Out | Description |
+| - | - | - | - |
+| Reset | - | - | Internal power-on reset. No external reset input pin is available. |
+| CLK | 5 | I | Clock input |
+| nSCS_C | 6 | I | Low active SPI chip select input driven from µC |
+| SCK_C | 7 | I | Serial data clock input driven from µC |
+| SDI_C | 8 | I | Serial data input driven from µC |
+| nINT_SDO_C | 9 | O | Serial data output to µC input / Multiplexed nINTERRUPT output if communication with µC is idle (resp. nSCS_C = 1) SDO_C will never be high impedance |
+| n.c. | 12, 16 | - | Leave open |
+| SCK_S | 11 | O | DIR output |
+| SDO_S | 10 | O | STEP output |
+| REF_L | 1 | I | Left reference/limit switch input. Pull to GND if not used. (no internal pull-up resistor) |
+| GP_IN | 2 | I | General purpose input. Pull to GND if not used. (no internal pull-up resistor) |
+| REF_R | 3 | I | Right reference/limit switch input. Pull to GND if not used. (no internal pull-up resistor) |
+| V5 | 13 |  | +5V supply / +3.3V supply |
+| V33 | 14 |  | 470nF ceramic capacitor pin / +3.3V supply |
+| GND | 15 |  | Ground |
+| TEST | 4 | I | Must be connected to GND as close as possible to the chip. No user function. |
 
 Please refer to the application note
 
@@ -351,12 +351,12 @@ The communication takes place via a four-wire serial interface and 32 bit datagr
 
 ## 5.1 Bus Signals
 
-| Signal Description   | TMC4210 Microcontroller   |
-|----------------------|---------------------------|
-| Bus clock input      | SCK_C                     |
-| Serial data input    | SDI_C                     |
-| Serial data output   | SDO_C                     |
-| Chip select input    | nSCS_C                    |
+| Signal Description | TMC4210 Microcontroller |
+| - | - |
+| Bus clock input | SCK_C |
+| Serial data input | SDI_C |
+| Serial data output | SDO_C |
+| Chip select input | nSCS_C |
 
 ## 5.2 Serial Peripheral Interface for µC
 
@@ -401,21 +401,21 @@ The following SPI clock frequencies are recommended in order to avoid possible i
 
 In contrast to most other SPI compatible devices, the serial data output SDO\_C of the TMC4210-I is always  driven.  It  will  never  be high impedance Z. If high impedance is required for the SDO\_C connected to the microcontroller, it can be realized using a single gate 74HCT1G125.
 
-| TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE   |
-|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|
-| Symbol                                                           | Parameter                                                        | Min                                                              | Typ                                                              | Max                                                              | Unit                                                             |
-| tSUCSC                                                           | Setup Clocks for nSCS_C                                          | 3                                                                |                                                                  |                                                                 | CLK periods                                                      |
-| tHDCSC                                                           | Hold Clocks for nSCS_C                                           | 3                                                                |                                                                  |                                                                 | CLK periods                                                      |
-| tSCKCL                                                           | Serial Clock Low                                                 | 3                                                                |                                                                  |                                                                 | CLK periods                                                      |
-| tSCKCH                                                           | Serial Clock High                                                | 3                                                                |                                                                  |                                                                 | CLK periods                                                      |
-| tSD                                                              | SDO_C valid after SCK_C low                                      | 2.5                                                              |                                                                  | 3.5                                                              | CLK periods                                                      |
-| tIS                                                              | nINTERRUPT status valid after nSCS_C low                         | 2.5                                                              |                                                                  |                                                                  | CLK periods                                                      |
-| tSI                                                              | SDO_C valid after nSCS_C high                                    |                                                                  |                                                                  | 4.5                                                              | CLK periods                                                      |
-| tDAMAGRAMuC                                                      | Datagram Length                                                  | 3+3+32*6= 198                                                    |                                                                  |                                                                 | CLK periods                                                      |
-| tDAMAGRAMuC                                                      | Datagram Length                                                  | 12.375                                                           |                                                                  |                                                                 | µs                                                               |
-| fCLK                                                             | Clock Frequency                                                  | 0                                                                |                                                                  | 32                                                               | MHz                                                              |
-| tCLK                                                             | Clock Period tCLK = 1 / fCLK                                     | 31.25                                                            |                                                                  |                                                                 | ns                                                               |
-| tPD                                                              | CLK-rising-edge-to-Output Propagation Delay                      |                                                                  | 5                                                                |                                                                  | ns                                                               |
+| TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE | TIMING CHARACTERISTICS OF THE SERIAL MICROCONTROLLER INTERFACE |
+| - | - | - | - | - | - |
+| Symbol | Parameter | Min | Typ | Max | Unit |
+| tSUCSC | Setup Clocks for nSCS_C | 3 |  |  | CLK periods |
+| tHDCSC | Hold Clocks for nSCS_C | 3 |  |  | CLK periods |
+| tSCKCL | Serial Clock Low | 3 |  |  | CLK periods |
+| tSCKCH | Serial Clock High | 3 |  |  | CLK periods |
+| tSD | SDO_C valid after SCK_C low | 2.5 |  | 3.5 | CLK periods |
+| tIS | nINTERRUPT status valid after nSCS_C low | 2.5 |  |  | CLK periods |
+| tSI | SDO_C valid after nSCS_C high |  |  | 4.5 | CLK periods |
+| tDAMAGRAMuC | Datagram Length | 3+3+32*6= 198 |  |  | CLK periods |
+| tDAMAGRAMuC | Datagram Length | 12.375 |  |  | µs |
+| fCLK | Clock Frequency | 0 |  | 32 | MHz |
+| tCLK | Clock Period tCLK = 1 / fCLK | 31.25 |  |  | ns |
+| tPD | CLK-rising-edge-to-Output Propagation Delay |  | 5 |  | ns |
 
 ## 5.2.2 Datagram Structure
 
@@ -447,8 +447,8 @@ Data bits are only for write access. For read access these bits are not used ( d
 
 <!-- image -->
 
-| MSB   | 32 BIT DATAGRAM SENT FROM µ C TO THE TMC4210 VIA PIN SDI_C   |
-|-------|--------------------------------------------------------------|
+| MSB | 32 BIT DATAGRAM SENT FROM µ C TO THE TMC4210 VIA PIN SDI_C |
+| - | - |
 
 ## NOTE
 
@@ -470,17 +470,17 @@ The most significant bit MSB is received first; the least significant bit LSB is
 
 <!-- image -->
 
-| MSB   | 32 BIT DATAGRAM SENT BACK FROM THE TMC4210 TO µ C VIA PIN SDO_C   |
-|-------|-------------------------------------------------------------------|
+| MSB | 32 BIT DATAGRAM SENT BACK FROM THE TMC4210 TO µ C VIA PIN SDO_C |
+| - | - |
 
 ## STATUS INFORMATION BITS
 
-| INT   | The status bit INT is the internal high active interrupt controller status output signal . Handling of interrupt conditions without using interrupt techniques is possible by polling this status bit. The interrupt signal is available multiplexed with the SPI read back data at the nINT_SDO_C pin of the TMC4210. The pin nINT_SDO_C may additionally be connected to an interrupt input of the microcontroller. Do not set SDO_INT=1 because this setting disables the SPI output. Since the SDO_C / nINT output on TMC4210-I is multiplexed, the microcontroller has to disable its interrupt input while it sends a datagram to the TMC4210. The SDO_C signal driven by the TMC4210 alternates during datagram transmission.   |
-|-------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R_L   | The status bit R_L represents the state of the left reference switch input ( r_l ).                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| R_R   | r_r is visible here only, while mot1R has not yet been set.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| GP_IN | The GP_IN status bit represents the setting of the general purpose input. Refer to chapter 6.1.10.2, too.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| xEQt1 | The status bit xEQt1 indicates for the stepper motor, if it has reached its target position.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| INT | The status bit INT is the internal high active interrupt controller status output signal . Handling of interrupt conditions without using interrupt techniques is possible by polling this status bit. The interrupt signal is available multiplexed with the SPI read back data at the nINT_SDO_C pin of the TMC4210. The pin nINT_SDO_C may additionally be connected to an interrupt input of the microcontroller. Do not set SDO_INT=1 because this setting disables the SPI output. Since the SDO_C / nINT output on TMC4210-I is multiplexed, the microcontroller has to disable its interrupt input while it sends a datagram to the TMC4210. The SDO_C signal driven by the TMC4210 alternates during datagram transmission. |
+| - | - |
+| R_L | The status bit R_L represents the state of the left reference switch input ( r_l ). |
+| R_R | r_r is visible here only, while mot1R has not yet been set. |
+| GP_IN | The GP_IN status bit represents the setting of the general purpose input. Refer to chapter 6.1.10.2, too. |
+| xEQt1 | The status bit xEQt1 indicates for the stepper motor, if it has reached its target position. |
 
 The status bits r\_r , r\_l ,  and gp\_in and the bit xEQt1 can trigger an interrupt or enable simple polling techniques. See chapter 5.3, register 01 1110 for accessing the input bits.
 
@@ -610,13 +610,13 @@ Read and write access is selected by the RW bit (sdi\_c\_bit#24) of the datagram
 
 0
 
-| ADDRESS RW   | ADDRESS RW   | ADDRESS RW   | ADDRESS RW   | ADDRESS RW   | ADDRESS RW   |
-|--------------|--------------|--------------|--------------|--------------|--------------|
+| ADDRESS RW | ADDRESS RW | ADDRESS RW | ADDRESS RW | ADDRESS RW | ADDRESS RW |
+| - | - | - | - | - | - |
 
-| SMDA   | Stepper motor driver address   | r_l, r_r, gp_in   | Left switch / right switch / general purpose input (read out)   |
-|--------|--------------------------------|-------------------|-----------------------------------------------------------------|
-| R_ M   | RAMP_MODE mask                 | I                 | Interrupt                                                       |
-|        | Unused bits                    |                   |                                                                 |
+| SMDA | Stepper motor driver address | r_l, r_r, gp_in | Left switch / right switch / general purpose input (read out) |
+| - | - | - | - |
+| R_ M | RAMP_MODE mask | I | Interrupt |
+|  | Unused bits |  |  |
 
 9
 
@@ -648,23 +648,23 @@ The registers hold binary coded numbers. Some are unsigned (positive) numbers, s
 
 ## OVERVIEW AXIS PARAMETER REGISTER MAPPING
 
-| REGISTER                       | R/W         | T YPE                  | DESCRIPTION                                                                                                                                                                                                                           |
-|--------------------------------|-------------|------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| X_TARGET                       | R/W         | 24 bit unsigned        | This register holds the current target position in units of microsteps.                                                                                                                                                               |
-| X_ACTUAL                       | R/W* 2      | 24 bit unsigned        | The current position of each stepper motor is available by read out of this register.                                                                                                                                                 |
-| V_MIN                          | R/W         | 11 bit unsigned        | This register holds the absolute velocity value at or below which the stepper motor can be stopped abruptly.                                                                                                                          |
-| V_MAX                          | R/W         | 11 bit unsigned        | This parameter sets the maximum motor velocity.                                                                                                                                                                                       |
-| V_TARGET                       | R/W         | 12 bit signed          | The V_TARGET register holds the current target velocity. The use of V_TARGET depends on the chosen mode of operation.                                                                                                                 |
-| V_ACTUAL                       | R* 1        | 12 bit signed          | This read-only register holds the current velocity of the stepper motor.                                                                                                                                                              |
-| A_MAX                          | R/W         | 11 bit unsigned        | This register defines the absolute value of the desired acceleration for velocity_mode and ramp_mode (resp. soft_mode ) with a value range from 0 to 2047.                                                                            |
-| A_ACTUAL                       | R           | 11 bit unsigned        | The actual acceleration can be read out by the microcontroller from the A_ACTUAL read-only register.                                                                                                                                  |
-| PMUL PDIV                      | R/W R/W     | 1+7 bit 4 bit unsigned | These values form a floating point number with PMUL as mantissa and PDIV as exponent. PMUL and PDIV are used for calculating the deceleration ramp.                                                                                   |
-| RAMP_MODE REF_CONF lp          | R/W R/W R   | 2 bit 4 bit 1 bit      | The two bits RAMP_MODE ( R_M ) select one of the four possible modes of operation. The configuration bits REF_CONF select the behavior of the reference switches. The bit called lp (latched position) is a read only status bit.     |
-| INTERRUPT_MASK INTERRUPT_FLAGS | R/W R/W     | 8 bit 8 bit            | The TMC4210 provides one interrupt register of eight flags for the stepper motor.                                                                                                                                                     |
-| RAMP_DIV PULSE_DIV             | R/W R/W R/W | 4 bit 4 bit 2 bit      | The parameter RAMP_DIV scales the acceleration parameter A_MAX. The pulse generator clock - defining the maximum step pulse rate - is determined by the parameter PULSE_DIV . The parameter PULSE_DIV scales the velocity parameters. |
-| DX_REF_TOLERANCE               | R/W         | 12 bit                 | DX_REF_TOLERANCE excludes a motion range to allow motion near the reference position.                                                                                                                                                 |
-| X_LATCHED                      | R           | 24 bit unsigned        | This read-only register stores the actual position X_ACTUAL upon a change of the reference switch state.                                                                                                                              |
-| USTEP_COUNT_4210               | R/W         | 8 bit                  | The read-write register USTEP_COUNT_4210 holds the actual microstep pointer of the internal sequencer.                                                                                                                                |
+| REGISTER | R/W | T YPE | DESCRIPTION |
+| - | - | - | - |
+| X_TARGET | R/W | 24 bit unsigned | This register holds the current target position in units of microsteps. |
+| X_ACTUAL | R/W* 2 | 24 bit unsigned | The current position of each stepper motor is available by read out of this register. |
+| V_MIN | R/W | 11 bit unsigned | This register holds the absolute velocity value at or below which the stepper motor can be stopped abruptly. |
+| V_MAX | R/W | 11 bit unsigned | This parameter sets the maximum motor velocity. |
+| V_TARGET | R/W | 12 bit signed | The V_TARGET register holds the current target velocity. The use of V_TARGET depends on the chosen mode of operation. |
+| V_ACTUAL | R* 1 | 12 bit signed | This read-only register holds the current velocity of the stepper motor. |
+| A_MAX | R/W | 11 bit unsigned | This register defines the absolute value of the desired acceleration for velocity_mode and ramp_mode (resp. soft_mode ) with a value range from 0 to 2047. |
+| A_ACTUAL | R | 11 bit unsigned | The actual acceleration can be read out by the microcontroller from the A_ACTUAL read-only register. |
+| PMUL PDIV | R/W R/W | 1+7 bit 4 bit unsigned | These values form a floating point number with PMUL as mantissa and PDIV as exponent. PMUL and PDIV are used for calculating the deceleration ramp. |
+| RAMP_MODE REF_CONF lp | R/W R/W R | 2 bit 4 bit 1 bit | The two bits RAMP_MODE ( R_M ) select one of the four possible modes of operation. The configuration bits REF_CONF select the behavior of the reference switches. The bit called lp (latched position) is a read only status bit. |
+| INTERRUPT_MASK INTERRUPT_FLAGS | R/W R/W | 8 bit 8 bit | The TMC4210 provides one interrupt register of eight flags for the stepper motor. |
+| RAMP_DIV PULSE_DIV | R/W R/W R/W | 4 bit 4 bit 2 bit | The parameter RAMP_DIV scales the acceleration parameter A_MAX. The pulse generator clock - defining the maximum step pulse rate - is determined by the parameter PULSE_DIV . The parameter PULSE_DIV scales the velocity parameters. |
+| DX_REF_TOLERANCE | R/W | 12 bit | DX_REF_TOLERANCE excludes a motion range to allow motion near the reference position. |
+| X_LATCHED | R | 24 bit unsigned | This read-only register stores the actual position X_ACTUAL upon a change of the reference switch state. |
+| USTEP_COUNT_4210 | R/W | 8 bit | The read-write register USTEP_COUNT_4210 holds the actual microstep pointer of the internal sequencer. |
 
 ## 6.1.1 X\_TARGET (IDX=%0000)
 
@@ -737,12 +737,12 @@ If X\_ACTUAL is overwritten in ramp\_mode or soft\_mode the motor directly drive
 
 The use of V\_TARGET depends on the chosen mode of operation:
 
-| Mode of operation   | Functionality of V_TARGET                                                                                                                                                                                                                        |
-|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ramp_mode           | The V_TARGET register holds the current target velocity calculated internally by the ramp generator.                                                                                                                                             |
-| velocity_mode       | A target velocity can be written into the V_TARGET register. The stepper motor accelerates until it reaches the specified target velocity. The velocity is changed according to the motion parameter limits if the register V_TARGET is changed. |
-| hold_mode           | The register V_TARGET is ignored.                                                                                                                                                                                                                |
-| soft_mode           | The V_TARGET register holds the current target velocity calculated internally by the ramp generator.                                                                                                                                             |
+| Mode of operation | Functionality of V_TARGET |
+| - | - |
+| ramp_mode | The V_TARGET register holds the current target velocity calculated internally by the ramp generator. |
+| velocity_mode | A target velocity can be written into the V_TARGET register. The stepper motor accelerates until it reaches the specified target velocity. The velocity is changed according to the motion parameter limits if the register V_TARGET is changed. |
+| hold_mode | The register V_TARGET is ignored. |
+| soft_mode | The V_TARGET register holds the current target velocity calculated internally by the ramp generator. |
 
 ## UNIT OF VELOCITY
 
@@ -950,22 +950,22 @@ The C language example pmulpdiv.c can be found on www.trinamic.com. The source c
 
 The configuration words REF\_CONF and RAMP\_MODE are accessed via a common address.
 
-| LP , RAMP_MODE , AND REF_CONF   | LP , RAMP_MODE , AND REF_CONF                                                  |
-|---------------------------------|--------------------------------------------------------------------------------|
-| Bit or Register                 | Function                                                                       |
-| RAMP_MODE                       | The two bits RAMP_MODE ( R_M ) select one of the four possible stepping modes. |
-| lp                              | The bit called lp (latched position) is a read only status bit.                |
-| REF_CONF                        | The configuration bits REF_CONF select the behavior of the reference switches. |
+| LP , RAMP_MODE , AND REF_CONF | LP , RAMP_MODE , AND REF_CONF |
+| - | - |
+| Bit or Register | Function |
+| RAMP_MODE | The two bits RAMP_MODE ( R_M ) select one of the four possible stepping modes. |
+| lp | The bit called lp (latched position) is a read only status bit. |
+| REF_CONF | The configuration bits REF_CONF select the behavior of the reference switches. |
 
 ## 6.1.10.1 RAMP\_MODE Register
 
-| TMC4210 MOTION MODES   | TMC4210 MOTION MODES   | TMC4210 MOTION MODES                                                                                                                                                                                                                               |
-|------------------------|------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RAMP_MODE bits         | Mode                   | Function                                                                                                                                                                                                                                           |
-| %00                    | ramp_mode              | Default mode for positioning applications with trapezoidal ramp. This mode is provided as default mode for positioning tasks.                                                                                                                      |
-| %01                    | soft_mode              | Similar to ramp_mode , but with soft target position approaching. The target position is approached with exponentially reduced velocity. This feature can be useful for applications where vibrations at the target position have to be minimized. |
-| %10                    | velocity_mode          | Mode for velocity control applications, change of velocities with linear ramps. This mode is for applications, where stepper motors have to be driven precisely with constant velocity.                                                            |
-| %11                    | hold_mode              | The velocity is controlled by the microcontroller, motion parameter limits are ignored. This mode is provided for motion control applications, where the ramp generation is completely controlled by the microcontroller.                          |
+| TMC4210 MOTION MODES | TMC4210 MOTION MODES | TMC4210 MOTION MODES |
+| - | - | - |
+| RAMP_MODE bits | Mode | Function |
+| %00 | ramp_mode | Default mode for positioning applications with trapezoidal ramp. This mode is provided as default mode for positioning tasks. |
+| %01 | soft_mode | Similar to ramp_mode , but with soft target position approaching. The target position is approached with exponentially reduced velocity. This feature can be useful for applications where vibrations at the target position have to be minimized. |
+| %10 | velocity_mode | Mode for velocity control applications, change of velocities with linear ramps. This mode is for applications, where stepper motors have to be driven precisely with constant velocity. |
+| %11 | hold_mode | The velocity is controlled by the microcontroller, motion parameter limits are ignored. This mode is provided for motion control applications, where the ramp generation is completely controlled by the microcontroller. |
 
 ## 6.1.10.2 The REF\_CONF Register and the lp Read-Only Status Bit
 
@@ -979,20 +979,20 @@ Figure 6.4 Left switch and right switch for reference search and automatic stop 
 
 The bits contained in the REF\_CONF register control the semantic and the actions of the reference/stop switch  modes  for  interrupt  generation  as  explained  later.  The  stepper  motor  stops  if  the reference/stop switch becomes active. This mechanism reacts only to the switch which corresponds to the actual motion direction, e.g. the right switch when moving to a more positive position. The configuration  bits named disable\_stop\_l respectively disable\_stop\_r disable these automatic stop functions. If the bit soft\_stop is  set,  the  motor stops with linear ramp as determined by A\_MAX .
 
-| REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT   | REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT   | REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT                                                                                                                                                                                                                                                                                                                                                                            |
-|------------------------------------------------------------------|------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| REF_CONF mnemonic                                                |                                                                  | Function                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| disable_stop_l                                                   | 0 :                                                              | The motor will be stopped when the velocity is negative ( V_ACTUAL < 0) and the left reference switch becomes active.                                                                                                                                                                                                                                                                                                                     |
-| disable_stop_l                                                   | 1 :                                                              | Left reference switch is disabled as an automatic stop switch.                                                                                                                                                                                                                                                                                                                                                                            |
-| disable_stop_r                                                   | 0 :                                                              | Stops the motor if the velocity is positive ( V_ACTUAL > 0) and the right reference switch becomes active.                                                                                                                                                                                                                                                                                                                                |
-| disable_stop_r                                                   | 1 :                                                              | Right reference switch is disabled as an automatic stop switch.                                                                                                                                                                                                                                                                                                                                                                           |
-| soft_stop                                                        | 0 :                                                              | Stopping takes place immediately; motion parameter limits are ignored.                                                                                                                                                                                                                                                                                                                                                                    |
-| soft_stop                                                        | 1 :                                                              | Stopping takes place in consideration of motion parameter limits; stops with linear ramp.                                                                                                                                                                                                                                                                                                                                                 |
-| ref_RnL                                                          |                                                                  | The bit ref_RnL ( reference switch Right not Left ) defines which switch will be used as the reference switch. The definition of the reference switch by the configuration bit ref_RnL has no effect on the stop function of the reference switches if disable_stop_l = 0 respectively disable_stop_r = 0. The left reference switch controls reference switch functions. The right (not left) reference switch controls reference switch |
-| ref_RnL                                                          | 0 :                                                              |                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| ref_RnL                                                          | 1 :                                                              | functions.                                                                                                                                                                                                                                                                                                                                                                                                                                |
-| lp                                                               | 0 :                                                              | This is the power-on default of the lp (latched position waiting) bit.                                                                                                                                                                                                                                                                                                                                                                    |
-| lp                                                               | 1 :                                                              | X_LATCHED has been initialized by a write access to latch the position on a change of the reference switch. It is set to 0 after a position has been latched.                                                                                                                                                                                                                                                                             |
+| REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT | REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT | REFERENCE SWITCH CONFIGURATION BITS REF_CONF AND LP STATUS BIT |
+| - | - | - |
+| REF_CONF mnemonic |  | Function |
+| disable_stop_l | 0 : | The motor will be stopped when the velocity is negative ( V_ACTUAL < 0) and the left reference switch becomes active. |
+| disable_stop_l | 1 : | Left reference switch is disabled as an automatic stop switch. |
+| disable_stop_r | 0 : | Stops the motor if the velocity is positive ( V_ACTUAL > 0) and the right reference switch becomes active. |
+| disable_stop_r | 1 : | Right reference switch is disabled as an automatic stop switch. |
+| soft_stop | 0 : | Stopping takes place immediately; motion parameter limits are ignored. |
+| soft_stop | 1 : | Stopping takes place in consideration of motion parameter limits; stops with linear ramp. |
+| ref_RnL |  | The bit ref_RnL ( reference switch Right not Left ) defines which switch will be used as the reference switch. The definition of the reference switch by the configuration bit ref_RnL has no effect on the stop function of the reference switches if disable_stop_l = 0 respectively disable_stop_r = 0. The left reference switch controls reference switch functions. The right (not left) reference switch controls reference switch |
+| ref_RnL | 0 : |  |
+| ref_RnL | 1 : | functions. |
+| lp | 0 : | This is the power-on default of the lp (latched position waiting) bit. |
+| lp | 1 : | X_LATCHED has been initialized by a write access to latch the position on a change of the reference switch. It is set to 0 after a position has been latched. |
 
 ## ATTENTION
 
@@ -1015,28 +1015,28 @@ Interrupt bits are named int\_&lt;mnemonic&gt; . The interrupt out nINT\_SDO\_C 
 - -Interrupt  flags  are  reset  to  0  by  a  write  access  (RW=0)  to  their  interrupt  register  address (IDX=%1011).  Write 1 at the position of the bit to clear the flag. Writing a 0 to the corresponding position leaves the interrupt flag untouched.
 - -Interrupt flags are forced to 0 if the corresponding mask bit is disabled (0).
 
-| INTERRUPT FLAGS     | INTERRUPT FLAGS                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| int_<mnemonic>      | Function                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| int_pos_end         | If a target position is reached while the interrupt mask mask_pos_end is 1, the bit is set to 1.                                                                                                                                                                                                                                                                                                                                                             |
-| int_ref_wrong       | Reference switch signal was active outside the reference switch tolerance range (defined by the DX_REF_TOLERANCE register). The switches processed via the inputs REF_L and REF_R can be used as stop switches for automatic motion limiting, as reference switches, and for both. If a reference switch becomes active out of the reference switch tolerance range the interrupt flag int_ref_wrong is set if the interrupt mask bit mask_ref_wrong is set. |
-| int_ref_miss        | The interrupt flag int_ref_miss is set if the reference switch is inactive at the 0 position and the mask mask_ref_miss is enabled.                                                                                                                                                                                                                                                                                                                          |
-| int_stop            | The int_stop flag is set, if the reference switch has forced a stop during motion and if the interrupt mask mask_stop is set.                                                                                                                                                                                                                                                                                                                                |
-| int_stop_left_low   | High to low transition of left reference switch. The int_stop_left_low flag is set if the reference switch changes from high to low and if the interrupt mask bit mask_stop_left_low is set.                                                                                                                                                                                                                                                                 |
-| int_stop_right_low  | High to low transition of right reference switch. The int_stop_right_low flag is set if the reference switch changes from high to low and if the interrupt mask bit mask_stop_right_low is set.                                                                                                                                                                                                                                                              |
-| int_stop_left_high  | Low to high transition of left reference switch. The int_stop_left_high flag indicates that the left reference switch input changes from low to high if the mask bit mask_stop_left_high is set.                                                                                                                                                                                                                                                             |
-| int_stop_right_high | Low to high transition of right reference switch. The int_stop_right_high flag indicates that the right reference switch input changes from low to high if the mask bit mask_stop_right_high is set.                                                                                                                                                                                                                                                         |
+| INTERRUPT FLAGS | INTERRUPT FLAGS |
+| - | - |
+| int_<mnemonic> | Function |
+| int_pos_end | If a target position is reached while the interrupt mask mask_pos_end is 1, the bit is set to 1. |
+| int_ref_wrong | Reference switch signal was active outside the reference switch tolerance range (defined by the DX_REF_TOLERANCE register). The switches processed via the inputs REF_L and REF_R can be used as stop switches for automatic motion limiting, as reference switches, and for both. If a reference switch becomes active out of the reference switch tolerance range the interrupt flag int_ref_wrong is set if the interrupt mask bit mask_ref_wrong is set. |
+| int_ref_miss | The interrupt flag int_ref_miss is set if the reference switch is inactive at the 0 position and the mask mask_ref_miss is enabled. |
+| int_stop | The int_stop flag is set, if the reference switch has forced a stop during motion and if the interrupt mask mask_stop is set. |
+| int_stop_left_low | High to low transition of left reference switch. The int_stop_left_low flag is set if the reference switch changes from high to low and if the interrupt mask bit mask_stop_left_low is set. |
+| int_stop_right_low | High to low transition of right reference switch. The int_stop_right_low flag is set if the reference switch changes from high to low and if the interrupt mask bit mask_stop_right_low is set. |
+| int_stop_left_high | Low to high transition of left reference switch. The int_stop_left_high flag indicates that the left reference switch input changes from low to high if the mask bit mask_stop_left_high is set. |
+| int_stop_right_high | Low to high transition of right reference switch. The int_stop_right_high flag indicates that the right reference switch input changes from low to high if the mask bit mask_stop_right_high is set. |
 
-| INTERRUPT MASK BIT   | INTERRUPT MASK BIT                 |
-|----------------------|------------------------------------|
-| mask_<mnemonic>      | Function                           |
-| mask_pos_end         | 1: mask enabled; 0: mask disabled. |
-| mask_ref_wrong       | 1: mask enabled; 0: mask disabled. |
-| mask_ref_miss        | 1: mask enabled; 0: mask disabled. |
-| mask_stop            | 1: mask enabled; 0: mask disabled. |
-| mask_stop_left_low   | 1: mask enabled; 0: mask disabled. |
-| mask_stop_right_low  | 1: mask enabled; 0: mask disabled. |
-| mask_stop_left_high  | 1: mask enabled; 0: mask disabled. |
+| INTERRUPT MASK BIT | INTERRUPT MASK BIT |
+| - | - |
+| mask_<mnemonic> | Function |
+| mask_pos_end | 1: mask enabled; 0: mask disabled. |
+| mask_ref_wrong | 1: mask enabled; 0: mask disabled. |
+| mask_ref_miss | 1: mask enabled; 0: mask disabled. |
+| mask_stop | 1: mask enabled; 0: mask disabled. |
+| mask_stop_left_low | 1: mask enabled; 0: mask disabled. |
+| mask_stop_right_low | 1: mask enabled; 0: mask disabled. |
+| mask_stop_left_high | 1: mask enabled; 0: mask disabled. |
 | mask_stop_right_high | 1: mask enabled; 0: mask disabled. |
 
 <!-- image -->
@@ -1051,9 +1051,9 @@ The frequency of the external clock signal (pin CLK) is divided by 32 (see Figur
 
 RAMP\_DIV and PULSE\_DIV allow a division of 1/32 f CLK by the following value settings:
 
-| value       |   0 |   1 |   2 |   3 |   4 |   5 |   6 |   7 |   8 |   9 |   10 |   11 |   12 |   13 |
-|-------------|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|------|------|------|------|
-| division by |   1 |   2 |   4 |   8 |  16 |  32 |  64 | 128 | 256 | 512 | 1024 | 2048 | 4096 | 8192 |
+| value | 0 | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9 | 10 | 11 | 12 | 13 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| division by | 1 | 2 | 4 | 8 | 16 | 32 | 64 | 128 | 256 | 512 | 1024 | 2048 | 4096 | 8192 |
 
 PULSE\_DIV The pulse generator clock -defining the maximum step pulse rate -is determined by the parameter PULSE\_DIV .  The parameter PULSE\_DIV scales the velocity parameters. RAMP\_DIV The parameter RAMP\_DIV scales the acceleration parameter A\_MAX.
 
@@ -1139,10 +1139,10 @@ The  registers  addressed  by  RRS=0  with  SMDA=%11  are  global  common  param
 
 ## OVERVIEW GLOBAL PARAMETER REGISTER MAPPING
 
-| REGISTER                                | DESCRIPTION                                                                                                                                                                    |
-|-----------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| IF_CONFIGURATION_4210                   | This register is used for configuration of - the reference switch inputs - the Step/Dir interface - the association of the position compare output signal to one stepper motor |
-| STEPPER MOTOR GLOBAL PARAMETER REGISTER | This register holds configuration bits for the stepper motor driver chain and defines - timing - reference switch adjustments                                                  |
+| REGISTER | DESCRIPTION |
+| - | - |
+| IF_CONFIGURATION_4210 | This register is used for configuration of - the reference switch inputs - the Step/Dir interface - the association of the position compare output signal to one stepper motor |
+| STEPPER MOTOR GLOBAL PARAMETER REGISTER | This register holds configuration bits for the stepper motor driver chain and defines - timing - reference switch adjustments |
 
 ## 6.2.1 IF\_CONFIGURATION\_4210 (JDX=%0100)
 
@@ -1152,14 +1152,14 @@ The register IF\_CONFIGURATION\_4210 is  the  interface configuration register f
 - -the interrupt output
 - -the Step/Dir interface
 
-| INTERFACE CONFIGURATION   | REGISTER CONTROL BITS                                                                                                                                                                                                                                                                                   |
-|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| IF_CONFIGURATION_4210     | Function                                                                                                                                                                                                                                                                                                |
-| inv_ref                   | Invert common polarity for all reference switches. If this bit is set, a low level on the input signals an active reference switch.                                                                                                                                                                     |
-| step_half                 | Toggle on each step pulse (this halfs the step frequency, both pulse edges represent steps). step_half reduces the required step pulse bandwidth and is useful if for low-bandwidth optocouplers. This function can be used for the TMC262 stepper driver.                                              |
-| inv_stp                   | Invert step pulse polarity. This configuration can be used for adaption of the step polarity to external driver stage.                                                                                                                                                                                  |
-| inv_dir                   | Invert step pulse polarity. This is for adaption to external driver stages. Alternatively, this can be used as a shaft bit to adjust the direction of motion for the motor, but do not use this as a direction bit because it has no effect on the internal handling of signs ( X_ACTUAL, V_ACTUAL … ). |
-| en_sd                     | Enable the Step/Dir interface by setting this bit to 1 ( EN_SD=1 ). Note: The step pulse timing (length) must be compatible with both, the desired step frequency and the external drivers' requirements. The step pulse timing is determined by the 4 LSBs of STPDIV_4210.                             |
+| INTERFACE CONFIGURATION | REGISTER CONTROL BITS |
+| - | - |
+| IF_CONFIGURATION_4210 | Function |
+| inv_ref | Invert common polarity for all reference switches. If this bit is set, a low level on the input signals an active reference switch. |
+| step_half | Toggle on each step pulse (this halfs the step frequency, both pulse edges represent steps). step_half reduces the required step pulse bandwidth and is useful if for low-bandwidth optocouplers. This function can be used for the TMC262 stepper driver. |
+| inv_stp | Invert step pulse polarity. This configuration can be used for adaption of the step polarity to external driver stage. |
+| inv_dir | Invert step pulse polarity. This is for adaption to external driver stages. Alternatively, this can be used as a shaft bit to adjust the direction of motion for the motor, but do not use this as a direction bit because it has no effect on the internal handling of signs ( X_ACTUAL, V_ACTUAL … ). |
+| en_sd | Enable the Step/Dir interface by setting this bit to 1 ( EN_SD=1 ). Note: The step pulse timing (length) must be compatible with both, the desired step frequency and the external drivers' requirements. The step pulse timing is determined by the 4 LSBs of STPDIV_4210. |
 
 <!-- image -->
 
@@ -1199,16 +1199,16 @@ If  it  is  desired  to  invert  the  polarity  of  the  reference  switches,  t
 
 This  register  holds  different configuration bits for the stepper motor driver chain. The absolute address (RRS &amp; ADDRESS) of the stepper motor global parameter register is %01111110 = $7E.
 
-| STEPPER MOTOR GLOBAL PARAMETER CONTROL   | STEPPER MOTOR GLOBAL PARAMETER CONTROL                                                                                                 |
-|------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| Register                                 | Function                                                                                                                               |
-| STPDIV_4210                              | The timing of the Step/Dir interface is controlled by four LSBs. Please refer to chapter 8.1 for the calculation of Step/Dir timing.   |
-| mot1r                                    | Set mot1r to 1 for a left and a right swicht. In case switches are not to be used, pull the related pins to GND. Refer to chapter 7.1. |
+| STEPPER MOTOR GLOBAL PARAMETER CONTROL | STEPPER MOTOR GLOBAL PARAMETER CONTROL |
+| - | - |
+| Register | Function |
+| STPDIV_4210 | The timing of the Step/Dir interface is controlled by four LSBs. Please refer to chapter 8.1 for the calculation of Step/Dir timing. |
+| mot1r | Set mot1r to 1 for a left and a right swicht. In case switches are not to be used, pull the related pins to GND. Refer to chapter 7.1. |
 
 <!-- image -->
 
-| 32 BIT DATAGRAM SENT FROM A µC TO THE TMC4210   |
-|-------------------------------------------------|
+| 32 BIT DATAGRAM SENT FROM A µC TO THE TMC4210 |
+| - |
 
 ## 7 Reference Switch Inputs
 
@@ -1216,11 +1216,11 @@ This  register  holds  different configuration bits for the stepper motor driver
 
 mot1r is  for configuring the reference switches of the TMC4210. Per default, mot1r =0.
 
-| REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS   | REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS   | REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS   |
-|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
-| mot1r                                              | left switch                                        | right switch                                       |
-| 0                                                  | REF_L                                              | -                                                  |
-| 1                                                  | REF_L                                              | REF_R                                              |
+| REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS | REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS | REFERENCE INPUTS DEPENDING ON CONFIGURATION BITS |
+| - | - | - |
+| mot1r | left switch | right switch |
+| 0 | REF_L | - |
+| 1 | REF_L | REF_R |
 
 ## 7.2 Triple Switch Configuration
 
@@ -1306,25 +1306,25 @@ The TMC4210 has an integrated automatic start-stop-speed mechanism. This can eas
 
 The on-chip voltage regulator delivers a 3.3 V supply for the chip core. The TMC4210 provides two operational modes to operate in 5 V or in 3.3 V environments. For both operational modes one resp. two external capacitors are required. Please keep all connections as short as possible!
 
-| OPERATIONAL MODE   | OPERATIONAL MODE                                                                                                                                                                        |
-|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Operational mode   | Necessary additional hardware                                                                                                                                                           |
-| 5 V                | - An external 100nF ceramic capacitor (CBLOCK) has to be connected between pin V5 and ground. - An external 470nF ceramic capacitor has to be connected between the V33 pin and ground. |
-| 3.3 V              | An external 100nF ceramic capacitor is necessary only between pin V33 and ground.                                                                                                       |
+| OPERATIONAL MODE | OPERATIONAL MODE |
+| - | - |
+| Operational mode | Necessary additional hardware |
+| 5 V | - An external 100nF ceramic capacitor (CBLOCK) has to be connected between pin V5 and ground. - An external 470nF ceramic capacitor has to be connected between the V33 pin and ground. |
+| 3.3 V | An external 100nF ceramic capacitor is necessary only between pin V33 and ground. |
 
-| CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR                                                                                                                                         | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR   |
-|----------------------------------------------------|----------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|----------------------------------------------------|
-| Symbol                                             | Parameter                                          | Conditions                                                                                                                                                                               | Min                                                | Typ                                                | Max                                                | Unit                                               |
-| VDD5REG                                            | Supply voltage vdd5                                | 5 V Operational Mode                                                                                                                                                                     | 4.5                                                | 5                                                  | 5.5                                                | V                                                  |
-| CBLOCK                                             | Block capacitor                                    | 5 V Operational Mode, x7r ceramic capacitor                                                                                                                                              |                                                    | 100                                                |                                                    | nF                                                 |
-| VDD3REG                                            | Supply voltage vdd3                                | 3.3 V Operational Mode                                                                                                                                                                   | 2.9                                                | 3.3                                                | 3.6                                                | V                                                  |
-| ICCNLREG                                           | Current consumption                                | No load                                                                                                                                                                                  |                                                    | 50                                                 | 100                                                | µA                                                 |
-| tSREG                                              | Startup time                                       | No external capacitor connected                                                                                                                                                          |                                                    |                                                    | 20                                                 | µs                                                 |
-| tSREGC                                             | Startup time                                       | C_load = 470 nF                                                                                                                                                                          |                                                    |                                                    | 150                                                | µs                                                 |
-| TDRFT                                              | Temperature drift                                  |                                                                                                                                                                                          |                                                    |                                                    | 300                                                | ppm / °C                                           |
-| VRIPPLE                                            | Ripple on vdd3                                     | With ripple over 50 mV the input thresholds may differ from that specified in the data sheet                                                                                             |                                                    |                                                    | 100                                                | mV                                                 |
-| CREG                                               | External capacitor                                 | Use x7r ceramic capacitors on pin 33. Using an external capacitor with capacity other than typical, the ripple should be measured on pin v33 to be sure that requirements are satisfied. | 33                                                 | 470                                                |                                                    | nF                                                 |
-| COPT                                               | Optional capacitor                                 | Optional parallel capacitor for additional reduction of high frequency ripple, c0g ceramic, unnecessary in most cases                                                                    |                                                    | 470                                                |                                                    | pF                                                 |
+| CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR | CHARACTERISTICS OF THE ON-CHIP VOLTAGE REGULATOR |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| VDD5REG | Supply voltage vdd5 | 5 V Operational Mode | 4.5 | 5 | 5.5 | V |
+| CBLOCK | Block capacitor | 5 V Operational Mode, x7r ceramic capacitor |  | 100 |  | nF |
+| VDD3REG | Supply voltage vdd3 | 3.3 V Operational Mode | 2.9 | 3.3 | 3.6 | V |
+| ICCNLREG | Current consumption | No load |  | 50 | 100 | µA |
+| tSREG | Startup time | No external capacitor connected |  |  | 20 | µs |
+| tSREGC | Startup time | C_load = 470 nF |  |  | 150 | µs |
+| TDRFT | Temperature drift |  |  |  | 300 | ppm / °C |
+| VRIPPLE | Ripple on vdd3 | With ripple over 50 mV the input thresholds may differ from that specified in the data sheet |  |  | 100 | mV |
+| CREG | External capacitor | Use x7r ceramic capacitors on pin 33. Using an external capacitor with capacity other than typical, the ripple should be measured on pin v33 to be sure that requirements are satisfied. | 33 | 470 |  | nF |
+| COPT | Optional capacitor | Optional parallel capacitor for additional reduction of high frequency ripple, c0g ceramic, unnecessary in most cases |  | 470 |  | pF |
 
 ## 3.3V Operation (CMOS)
 
@@ -1342,15 +1342,15 @@ The  TMC4210  is equipped with a static and dynamic reset with an internal hyste
 
 Figure 11.1 Operating principle of the power-on-reset
 
-| CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET   |
-|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|
-| Symbol                                          | Parameter                                       | Min                                             | Typ                                             | Max                                             | Unit                                            |
-| VDD                                             | Power supply range                              | 3.0                                             | 3.3                                             | 3.6                                             | V                                               |
-| Temp                                            | Temperature                                     | -55                                             | 25                                              | 125                                             | °C                                              |
-| V OP                                            | Reset ON/OFF hysteresis                         |                                                 |                                                 | 0.80                                            | V                                               |
-| V OFF                                           | Reset OFF                                       | 1.58                                            | 2.13                                            | 2.85                                            | V                                               |
-| V ON                                            | Reset ON                                        | 1.49                                            | 1.98                                            | 2.70                                            | V                                               |
-| t RESPOR                                        | Reset time of on-chip power-on-reset            | 2.14                                            | 3.31                                            | 5.52                                            | µs                                              |
+| CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET | CHARACTERISTICS OF THE ON-CHIP POWER-ON-RESET |
+| - | - | - | - | - | - |
+| Symbol | Parameter | Min | Typ | Max | Unit |
+| VDD | Power supply range | 3.0 | 3.3 | 3.6 | V |
+| Temp | Temperature | -55 | 25 | 125 | °C |
+| V OP | Reset ON/OFF hysteresis |  |  | 0.80 | V |
+| V OFF | Reset OFF | 1.58 | 2.13 | 2.85 | V |
+| V ON | Reset ON | 1.49 | 1.98 | 2.70 | V |
+| t RESPOR | Reset time of on-chip power-on-reset | 2.14 | 3.31 | 5.52 | µs |
 
 <!-- image -->
 
@@ -1358,94 +1358,94 @@ Figure 11.1 Operating principle of the power-on-reset
 
 The maximum ratings may not be exceeded under any circumstances. Operating the circuit at or near more  than  one  maximum  rating  at  a  time for extended periods shall be avoided by application design.
 
-| Symbol   | Parameter                     | Conditions                                                                                                                                                                                    | Min   | Max                  | Unit   |
-|----------|-------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|----------------------|--------|
-| V DD3    | DC supply voltage             | Voltage at Pin V33 in 3.3V mode                                                                                                                                                               | -0.3  | 3.6                  | V      |
-| V I3     | DC input voltage, 3.3 V I/Os  |                                                                                                                                                                                               | -0.3  | V DD3 + 0.3          | V      |
-| V O3     | DC output voltage, 3.3 V I/Os |                                                                                                                                                                                               | -0.3  | V DD3 + 0.3          | V      |
-| V DD5    | DC supply voltage             | Voltage at Pin V5                                                                                                                                                                             | -0.3  | 5.5                  | V      |
-| V I5     | DC input voltage, 5V I/Os     | Continuous DC Voltage                                                                                                                                                                         | -0.3  | V DD5 + 0.3, 5.5 max | V      |
-| V O5     | DC output voltage, 5V I/Os    | Continuous DC Voltage                                                                                                                                                                         | -0.3  | V DD5 + 0.3, 5.5 max | V      |
-| V ESD    | ESD voltage                   | PAD cells are designed to resist ESD voltages according to Human Body Model according to MIL- STD-883, with R C = 1 - 10 M  , R D = 1.5 K  , and C S = 100 pF, but it cannot be guaranteed. |       |  2000               | V      |
-| TEMP D2  | Ambient air temperature range | Industrial / consumer type                                                                                                                                                                    | -40   | +85                  | °C     |
-| TEMP D3  | Ambient air temperature range | Automotive type                                                                                                                                                                               | -55   | +125                 | °C     |
-| TEMP D4  | Ambient air temperature range | Industrial type                                                                                                                                                                               | -40   | +105                 | °C     |
-| TSG      | Storage temperature           |                                                                                                                                                                                               | -60   | +150                 | °C     |
+| Symbol | Parameter | Conditions | Min | Max | Unit |
+| - | - | - | - | - | - |
+| V DD3 | DC supply voltage | Voltage at Pin V33 in 3.3V mode | -0.3 | 3.6 | V |
+| V I3 | DC input voltage, 3.3 V I/Os |  | -0.3 | V DD3 + 0.3 | V |
+| V O3 | DC output voltage, 3.3 V I/Os |  | -0.3 | V DD3 + 0.3 | V |
+| V DD5 | DC supply voltage | Voltage at Pin V5 | -0.3 | 5.5 | V |
+| V I5 | DC input voltage, 5V I/Os | Continuous DC Voltage | -0.3 | V DD5 + 0.3, 5.5 max | V |
+| V O5 | DC output voltage, 5V I/Os | Continuous DC Voltage | -0.3 | V DD5 + 0.3, 5.5 max | V |
+| V ESD | ESD voltage | PAD cells are designed to resist ESD voltages according to Human Body Model according to MIL- STD-883, with R C = 1 - 10 M  , R D = 1.5 K  , and C S = 100 pF, but it cannot be guaranteed. |  |  2000 | V |
+| TEMP D2 | Ambient air temperature range | Industrial / consumer type | -40 | +85 | °C |
+| TEMP D3 | Ambient air temperature range | Automotive type | -55 | +125 | °C |
+| TEMP D4 | Ambient air temperature range | Industrial type | -40 | +105 | °C |
+| TSG | Storage temperature |  | -60 | +150 | °C |
 
 ## 13 Electrical Characteristics
 
 ## 13.1 Power Dissipation
 
-| General DC characteristics   | General DC characteristics   | General DC characteristics              | General DC characteristics   | General DC characteristics   | General DC characteristics   | General DC characteristics   |
-|------------------------------|------------------------------|-----------------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|
-| Symbol                       | Parameter                    | Conditions                              | Min                          | Typ                          | Max                          | Unit                         |
-| I SC32MHZ                    | Supply current               | f = 32 MHz at Tc = 25°C                 |                              | 15                           |                              | mA                           |
-| I SC16MHZ                    | Supply current               | f = 16 MHz at Tc = 25°C                 |                              | 5                            | 10                           | mA                           |
-| I SC8MHZ4210                 | Supply current               | f = 8 MHz at Tc = 25°C (IOs driven)     |                              | 5                            |                              | mA                           |
-| I SC4MHZ                     | Supply current               | f = 4 MHz at Tc = 25°C                  |                              | 1.25                         | 2.5                          | mA                           |
-| I PDN25C                     | Power down current           | Power down mode at Tc = 25°C, 5V supply |                              | 70                           | 150                          | µA                           |
+| General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| I SC32MHZ | Supply current | f = 32 MHz at Tc = 25°C |  | 15 |  | mA |
+| I SC16MHZ | Supply current | f = 16 MHz at Tc = 25°C |  | 5 | 10 | mA |
+| I SC8MHZ4210 | Supply current | f = 8 MHz at Tc = 25°C (IOs driven) |  | 5 |  | mA |
+| I SC4MHZ | Supply current | f = 4 MHz at Tc = 25°C |  | 1.25 | 2.5 | mA |
+| I PDN25C | Power down current | Power down mode at Tc = 25°C, 5V supply |  | 70 | 150 | µA |
 
 ## 13.2 DC Characteristics
 
 DC characteristics contain the spread of values guaranteed within the specified supply voltage range unless otherwise specified. A device with typical values will not leave Min/Max range within the full temperature range.
 
-| General DC characteristics   | General DC characteristics   | General DC characteristics   | General DC characteristics   | General DC characteristics   | General DC characteristics   | General DC characteristics   |
-|------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|------------------------------|
-| Symbol                       | Parameter                    | Conditions                   | Min                          | Typ                          | Max                          | Unit                         |
-| ILC                          | Input leakage current        |                              | -10                          |                              | 10                           | µA                           |
-| CIN                          | Input capacitance            |                              |                              | 7                            |                              | pF                           |
-| LIL                          | Input with pull up           | V IN = 0V                    | -110                         | -30                          | -5                           | µA                           |
+| General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics | General DC characteristics |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| ILC | Input leakage current |  | -10 |  | 10 | µA |
+| CIN | Input capacitance |  |  | 7 |  | pF |
+| LIL | Input with pull up | V IN = 0V | -110 | -30 | -5 | µA |
 
-| DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   | DC characteristics for 3.3V supply mode   |
-|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|
-| Symbol                                    | Parameter                                 | Conditions                                | Min                                       | Typ                                       | Max                                       | Unit                                      |
-| V DD3                                     | DC supply voltage                         |                                           | 3.0                                       | 3.3                                       | 3.6                                       | V                                         |
-| V I3                                      | DC input voltage                          |                                           | 0                                         |                                           | V DD3                                     | V                                         |
-| V IL3                                     | Low level input voltage                   | Pin TEST only                             | 0                                         |                                           | 0.3 x V DD3                               | V                                         |
-| V IH3                                     | High level input voltage                  | Pin TEST only                             | 0.7 x V DD3                               |                                           | V DD3 + 0.3                               | V                                         |
-| V LTH3                                    | Low level input voltage threshold         | All inputs except TEST                    | 0.9                                       |                                           | 1.2                                       | V                                         |
-| V HTH3                                    | High level input voltage threshold        | All inputs except TEST                    | 1.5                                       |                                           | 1.9                                       | V                                         |
-| V HYS3                                    | Schmitt-Trigger hysteresis                |                                           | 0.4                                       |                                           | 0.7                                       | V                                         |
-| V OL3                                     | Low level output voltage                  | I OL = 0.3mA                              |                                           |                                           | 0.1                                       | V                                         |
-| V OH3                                     | High level output voltage                 | I OH = 0.3mA                              | V DD3 - 0.1                               |                                           |                                           | V                                         |
-| V OL3                                     | Low level output voltage                  | I OL = 2mA                                |                                           |                                           | 0.4                                       |                                           |
-| V OH3                                     | High level output voltage                 | I OH = 2 mA                               | V DD3 - 0.4                               |                                           |                                           | V                                         |
+| DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode | DC characteristics for 3.3V supply mode |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| V DD3 | DC supply voltage |  | 3.0 | 3.3 | 3.6 | V |
+| V I3 | DC input voltage |  | 0 |  | V DD3 | V |
+| V IL3 | Low level input voltage | Pin TEST only | 0 |  | 0.3 x V DD3 | V |
+| V IH3 | High level input voltage | Pin TEST only | 0.7 x V DD3 |  | V DD3 + 0.3 | V |
+| V LTH3 | Low level input voltage threshold | All inputs except TEST | 0.9 |  | 1.2 | V |
+| V HTH3 | High level input voltage threshold | All inputs except TEST | 1.5 |  | 1.9 | V |
+| V HYS3 | Schmitt-Trigger hysteresis |  | 0.4 |  | 0.7 | V |
+| V OL3 | Low level output voltage | I OL = 0.3mA |  |  | 0.1 | V |
+| V OH3 | High level output voltage | I OH = 0.3mA | V DD3 - 0.1 |  |  | V |
+| V OL3 | Low level output voltage | I OL = 2mA |  |  | 0.4 |  |
+| V OH3 | High level output voltage | I OH = 2 mA | V DD3 - 0.4 |  |  | V |
 
 Ripple on VDD3 has to be taken into account when measuring thresholds and hysteresis.
 
-| DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   | DC characteristics for 5V supply mode   |
-|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|-----------------------------------------|
-| Symbol                                  | Parameter                               | Conditions                              | Min                                     | Typ                                     | Max                                     | Unit                                    |
-| V DD5                                   | DC supply voltage                       |                                         | 4.5                                     | 5                                       | 5.5                                     | V                                       |
-| V I5                                    | DC input voltage                        |                                         | 0                                       |                                         | V DD5                                   | V                                       |
-| V IL5                                   | Low level input voltage                 | Pin TEST only                           | 0                                       |                                         | 0.3 x V DD5                             | V                                       |
-| V IH5                                   | High level input voltage                | Pin TEST only                           | 0.7 x VDD 5                             |                                         | V DD5 + 0.3                             | V                                       |
-| V LTH5                                  | Low level input voltage threshold       | All inputs except TEST, V DD5 =5V       | 0.9                                     |                                         | 1.2                                     | V                                       |
-| V HTH5                                  | High level input voltage threshold      | All inputs except TEST, V DD5 =5V       | 1.5                                     |                                         | 1.9                                     | V                                       |
-| V HYS5                                  | Schmitt-Trigger hysteresis              |                                         | 0.4                                     |                                         | 0.7                                     | V                                       |
-| V OL5                                   | Low level output voltage                | I OL = 0.3mA                            |                                         |                                         | 0.1                                     | V                                       |
-| V OH5                                   | High level output voltage               | I OH = 0.3mA                            | V DD5 - 0.1                             |                                         |                                         | V                                       |
-| V OL5                                   | Low level output voltage                | I OL = 4mA                              |                                         |                                         | 0.4                                     |                                         |
-| V OH5                                   | High level output voltage               | I OH = 4 mA                             | V DD5 - 0.4                             |                                         |                                         | V                                       |
+| DC characteristics for 5V supply mode | DC characteristics for 5V supply mode | DC characteristics for 5V supply mode | DC characteristics for 5V supply mode | DC characteristics for 5V supply mode | DC characteristics for 5V supply mode | DC characteristics for 5V supply mode |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| V DD5 | DC supply voltage |  | 4.5 | 5 | 5.5 | V |
+| V I5 | DC input voltage |  | 0 |  | V DD5 | V |
+| V IL5 | Low level input voltage | Pin TEST only | 0 |  | 0.3 x V DD5 | V |
+| V IH5 | High level input voltage | Pin TEST only | 0.7 x VDD 5 |  | V DD5 + 0.3 | V |
+| V LTH5 | Low level input voltage threshold | All inputs except TEST, V DD5 =5V | 0.9 |  | 1.2 | V |
+| V HTH5 | High level input voltage threshold | All inputs except TEST, V DD5 =5V | 1.5 |  | 1.9 | V |
+| V HYS5 | Schmitt-Trigger hysteresis |  | 0.4 |  | 0.7 | V |
+| V OL5 | Low level output voltage | I OL = 0.3mA |  |  | 0.1 | V |
+| V OH5 | High level output voltage | I OH = 0.3mA | V DD5 - 0.1 |  |  | V |
+| V OL5 | Low level output voltage | I OL = 4mA |  |  | 0.4 |  |
+| V OH5 | High level output voltage | I OH = 4 mA | V DD5 - 0.4 |  |  | V |
 
 ## 13.3 Timing Characteristics
 
 Figure 13.1 General timing parameters
 
-| General timing parameters (TMC4210 with EMI optimized output drivers)   | General timing parameters (TMC4210 with EMI optimized output drivers)   | General timing parameters (TMC4210 with EMI optimized output drivers)   | General timing parameters (TMC4210 with EMI optimized output drivers)   | General timing parameters (TMC4210 with EMI optimized output drivers)   | General timing parameters (TMC4210 with EMI optimized output drivers)   | General timing parameters (TMC4210 with EMI optimized output drivers)   |
-|-------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|-------------------------------------------------------------------------|
-| Symbol                                                                  | Parameter                                                               | Conditions                                                              | Min                                                                     | Typ                                                                     | Max                                                                     | Unit                                                                    |
-| f CLK                                                                   | Operation frequency                                                     | f CLK = 1 / t CLK                                                       | 0                                                                       | 16                                                                      | 32                                                                      | MHz                                                                     |
-| t CLK                                                                   | Clock period                                                            | Rising edge to rising edge of CLK                                       | 31.25                                                                   |                                                                         |                                                                        | ns                                                                      |
-| t CLK_L                                                                 | Clock time low                                                          |                                                                         | 12.5                                                                    |                                                                         |                                                                        | ns                                                                      |
-| t CLK_H                                                                 | Clock time high                                                         |                                                                         | 12.5                                                                    |                                                                         |                                                                        | ns                                                                      |
-| t RISE_I                                                                | Input signal rise time                                                  | 10% to 90% except TEST pin                                              | 0.5                                                                     |                                                                         |                                                                        | ns                                                                      |
-| t FALL_I                                                                | Input signal fall time                                                  | 90% to 10% except TEST pin                                              | 0.5                                                                     |                                                                         |                                                                        | ns                                                                      |
-| t RISE_O_4210                                                           | Output signal rise time                                                 | 10% to 90%                                                              |                                                                         | 7                                                                       |                                                                         | ns                                                                      |
-| t FALL_O_4210                                                           | Output signal fall time                                                 | 90% to 10%                                                              |                                                                         | 7                                                                       |                                                                         | ns                                                                      |
-| t SU                                                                    | Setup time                                                              | Relative to falling clock edge at CLK                                   | 1                                                                       |                                                                         |                                                                         | ns                                                                      |
-| t HD                                                                    | Hold time                                                               | Relative to falling clock edge at CLK                                   | 1                                                                       |                                                                         |                                                                         | ns                                                                      |
-| t PD_4210                                                               | Propagation delay time                                                  | 50% of rising edge of the clock CLK to the 50% of the output            | 1                                                                       | 10                                                                      |                                                                         | ns                                                                      |
+| General timing parameters (TMC4210 with EMI optimized output drivers) | General timing parameters (TMC4210 with EMI optimized output drivers) | General timing parameters (TMC4210 with EMI optimized output drivers) | General timing parameters (TMC4210 with EMI optimized output drivers) | General timing parameters (TMC4210 with EMI optimized output drivers) | General timing parameters (TMC4210 with EMI optimized output drivers) | General timing parameters (TMC4210 with EMI optimized output drivers) |
+| - | - | - | - | - | - | - |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| f CLK | Operation frequency | f CLK = 1 / t CLK | 0 | 16 | 32 | MHz |
+| t CLK | Clock period | Rising edge to rising edge of CLK | 31.25 |  |  | ns |
+| t CLK_L | Clock time low |  | 12.5 |  |  | ns |
+| t CLK_H | Clock time high |  | 12.5 |  |  | ns |
+| t RISE_I | Input signal rise time | 10% to 90% except TEST pin | 0.5 |  |  | ns |
+| t FALL_I | Input signal fall time | 90% to 10% except TEST pin | 0.5 |  |  | ns |
+| t RISE_O_4210 | Output signal rise time | 10% to 90% |  | 7 |  | ns |
+| t FALL_O_4210 | Output signal fall time | 90% to 10% |  | 7 |  | ns |
+| t SU | Setup time | Relative to falling clock edge at CLK | 1 |  |  | ns |
+| t HD | Hold time | Relative to falling clock edge at CLK | 1 |  |  | ns |
+| t PD_4210 | Propagation delay time | 50% of rising edge of the clock CLK to the 50% of the output | 1 | 10 |  | ns |
 
 <!-- image -->
 
@@ -1459,43 +1459,43 @@ Attention: Drawings not to scale.
 
 Figure 15.1 Dimensional drawings SSOP16, 150 MILS, 0.635mm (0.025 inch) pitch
 
-| DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   | DIMENSIONS OF PACKAGE SSOP16, 150 MILS   |
-|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|------------------------------------------|
-| Symbol                                   | Dimensions in MILLIMETERS                | Dimensions in MILLIMETERS                | Dimensions in MILLIMETERS                | Dimensions in INCHES                     | Dimensions in INCHES                     | Dimensions in INCHES                     |
-| Symbol                                   | Min                                      | Typ                                      | Max                                      | Min                                      | Typ                                      | Max                                      |
-| A                                        | 1.55                                     | 1.63                                     | 1.73                                     | 0.061                                    | 0.064                                    | 0.068                                    |
-| A1                                       | 0.10                                     | 0.15                                     | 0.25                                     | 0.004                                    | 0.006                                    | 0.0098                                   |
-| A2                                       | 1.40                                     | 1.47                                     | 1.55                                     | 0.055                                    | 0.058                                    | 0.061                                    |
-| b                                        | 0.20                                     |                                          | 0.30                                     | 0.008                                    |                                          | 0.012                                    |
-| b                                       | 0.20                                     | 0.25                                     | 0.28                                     | 0.008                                    | 0.010                                    | 0.011                                    |
-| c                                        | 0.18                                     |                                          | 0.25                                     | 0.007                                    |                                          | 0.010                                    |
-| c                                       | 0.18                                     | 0.20                                     | 0.23                                     | 0.007                                    | 0.008                                    | 0.009                                    |
-| B                                        | 0.20                                     | 0.25                                     | 0.31                                     | 0.008                                    | 0.010                                    | 0.012                                    |
-| C                                        | 0.19                                     | 0.20                                     | 0.25                                     | 0.0075                                   | 0.008                                    | 0.0098                                   |
-| D                                        | 4.80                                     | 4.93                                     | 4.98                                     | 0.189                                    | 0.194                                    | 0.196                                    |
-| E                                        | 3.91 best case                           | 3.91 best case                           | 3.91 best case                           | 0.154 best case                          | 0.154 best case                          | 0.154 best case                          |
-| e                                        | 0.635 best case                          | 0.635 best case                          | 0.635 best case                          | 0.025 best case                          | 0.025 best case                          | 0.025 best case                          |
-| H                                        | 6.02 best case                           | 6.02 best case                           | 6.02 best case                           | 0.237 best case                          | 0.237 best case                          | 0.237 best case                          |
-| h                                        | 0.25                                     | 0.33                                     | 0.41                                     | 0.010                                    | 0.013                                    | 0.016                                    |
-| L                                        | 0.41                                     | 0.635                                    | 0.89                                     | 0.016                                    | 0.025                                    | 0.035                                    |
-| N                                        | 16                                       | 16                                       | 16                                       | 16                                       | 16                                       | 16                                       |
-| S                                        | 0.051                                    | 0.114                                    | 0.178                                    | 0.0020                                   | 0.0045                                   | 0.0070                                   |
-|                                         | 0                                       | 5                                       | 8                                       | 0                                       | 5                                       | 8                                       |
+| DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS | DIMENSIONS OF PACKAGE SSOP16, 150 MILS |
+| - | - | - | - | - | - | - |
+| Symbol | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in INCHES | Dimensions in INCHES | Dimensions in INCHES |
+| Symbol | Min | Typ | Max | Min | Typ | Max |
+| A | 1.55 | 1.63 | 1.73 | 0.061 | 0.064 | 0.068 |
+| A1 | 0.10 | 0.15 | 0.25 | 0.004 | 0.006 | 0.0098 |
+| A2 | 1.40 | 1.47 | 1.55 | 0.055 | 0.058 | 0.061 |
+| b | 0.20 |  | 0.30 | 0.008 |  | 0.012 |
+| b  | 0.20 | 0.25 | 0.28 | 0.008 | 0.010 | 0.011 |
+| c | 0.18 |  | 0.25 | 0.007 |  | 0.010 |
+| c  | 0.18 | 0.20 | 0.23 | 0.007 | 0.008 | 0.009 |
+| B | 0.20 | 0.25 | 0.31 | 0.008 | 0.010 | 0.012 |
+| C | 0.19 | 0.20 | 0.25 | 0.0075 | 0.008 | 0.0098 |
+| D | 4.80 | 4.93 | 4.98 | 0.189 | 0.194 | 0.196 |
+| E | 3.91 best case | 3.91 best case | 3.91 best case | 0.154 best case | 0.154 best case | 0.154 best case |
+| e | 0.635 best case | 0.635 best case | 0.635 best case | 0.025 best case | 0.025 best case | 0.025 best case |
+| H | 6.02 best case | 6.02 best case | 6.02 best case | 0.237 best case | 0.237 best case | 0.237 best case |
+| h | 0.25 | 0.33 | 0.41 | 0.010 | 0.013 | 0.016 |
+| L | 0.41 | 0.635 | 0.89 | 0.016 | 0.025 | 0.035 |
+| N | 16 | 16 | 16 | 16 | 16 | 16 |
+| S | 0.051 | 0.114 | 0.178 | 0.0020 | 0.0045 | 0.0070 |
+|  | 0  | 5  | 8  | 0  | 5  | 8  |
 
 ## 15.1.1 Package Code
 
-| Device   | Package       | Temperature range   | Code/ Marking   |
-|----------|---------------|---------------------|-----------------|
-| TMC4210  | SSOP16 (RoHS) | -40° to +105°C      | TMC4210-I       |
+| Device | Package | Temperature range | Code/ Marking |
+| - | - | - | - |
+| TMC4210 | SSOP16 (RoHS) | -40° to +105°C | TMC4210-I |
 
 ## 16 Marking
 
-| PRODUCT NAME          | TMC4210-I                 |
-|-----------------------|---------------------------|
-| Package               | SSOP16 - 150 MILS         |
-| Date code             | WWYY (weekWW and year YY) |
-| Lot number identifier | LLLL                      |
-| Logo                  | No                        |
+| PRODUCT NAME | TMC4210-I |
+| - | - |
+| Package | SSOP16 - 150 MILS |
+| Date code | WWYY (weekWW and year YY) |
+| Lot number identifier | LLLL |
+| Logo | No |
 
 ## 17 Disclaimer
 
@@ -1519,35 +1519,35 @@ Note: In a modern SMD manufacturing process, ESD voltages well below 100V are st
 
 ## 19 Table of Figures
 
-| Figure 1.1 TMC4210 functional block diagram.........................................................................................................4                |    |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|----|
-| Figure 1.2 Application example using Step/Dir driver interface..........................................................................5                            |    |
-| Figure 3.1 TMC4210 pin out ........................................................................................................................................9 |    |
-| Figure 4.1 TMC4210 application environment with TMC260, TMC261 or TMC2660. ......................................                                                    | 11 |
-| Figure 5.1 Timing diagram of the serial µC interface.........................................................................................                        | 13 |
-| Figure 6.1 Velocity ramp parameters and velocity profiles...............................................................................                             | 20 |
-| Figure 6.2 Target position calculation, ramp generator, and pulse generator..............................................                                            | 23 |
-| Figure 6.3 Proportionality parameter p and outline of velocity profile(s).....................................................                                       | 24 |
-| Figure 6.4 Left switch and right switch for reference search and automatic stop function......................                                                       | 28 |
-| Figure 7.1 Triple switch configuration left stop switch - reference switch - right stop switch ...............                                                       | 36 |
-| Figure 7.2 Reference search .....................................................................................................................................    | 37 |
-| Figure 8.1 Step/Dir timing ( en_sd = 1; step_half = 0)..........................................................................................                     | 38 |
-| Figure 10.1 3 V operation (CMOS) vs. 5 V operation (TTL).................................................................................                            | 40 |
-| Figure 11.1 Operating principle of the power-on-reset......................................................................................                          | 41 |
-| Figure 13.1 General timing parameters.................................................................................................................               | 44 |
-| Figure 15.1 Dimensional drawings SSOP16, 150 MILS, 0.635mm (0.025 inch) pitch ....................................                                                   | 45 |
+| Figure 1.1 TMC4210 functional block diagram.........................................................................................................4 |  |
+| - | - |
+| Figure 1.2 Application example using Step/Dir driver interface..........................................................................5 |  |
+| Figure 3.1 TMC4210 pin out ........................................................................................................................................9 |  |
+| Figure 4.1 TMC4210 application environment with TMC260, TMC261 or TMC2660. ...................................... | 11 |
+| Figure 5.1 Timing diagram of the serial µC interface......................................................................................... | 13 |
+| Figure 6.1 Velocity ramp parameters and velocity profiles............................................................................... | 20 |
+| Figure 6.2 Target position calculation, ramp generator, and pulse generator.............................................. | 23 |
+| Figure 6.3 Proportionality parameter p and outline of velocity profile(s)..................................................... | 24 |
+| Figure 6.4 Left switch and right switch for reference search and automatic stop function...................... | 28 |
+| Figure 7.1 Triple switch configuration left stop switch - reference switch - right stop switch ............... | 36 |
+| Figure 7.2 Reference search ..................................................................................................................................... | 37 |
+| Figure 8.1 Step/Dir timing ( en_sd = 1; step_half = 0).......................................................................................... | 38 |
+| Figure 10.1 3 V operation (CMOS) vs. 5 V operation (TTL)................................................................................. | 40 |
+| Figure 11.1 Operating principle of the power-on-reset...................................................................................... | 41 |
+| Figure 13.1 General timing parameters................................................................................................................. | 44 |
+| Figure 15.1 Dimensional drawings SSOP16, 150 MILS, 0.635mm (0.025 inch) pitch .................................... | 45 |
 
 ## 20 Revision History
 
-|   Version | Date        | Author SD - Sonja Dwersteg BD - Bernhard Dwersteg   | Description   | Description                                                                                                                                                      |
-|-----------|-------------|-----------------------------------------------------|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1    | 2013-SEP-09 | SD                                                  | -             | TMC4210 Datasheet Rev. 1.00 based on TMC429 Datasheet                                                                                                            |
-|      1.01 | 2014-OCT-10 | SD                                                  | - -           | Chapter 6.2 and 6.2.1 corrected. Description of status information bits in chapter 5.2.2.2 corrected. Do not set SDO_INT=1 because this disables the SPI output. |
-|      1.03 | 2015-JUN-03 | BD                                                  | -             | Update SPI status                                                                                                                                                |
-|      1.04 | 2017-AUG-30 | BD                                                  | -             | Update start/stop speed algorithm, removed reference to USRS register, as this is defined by the driver IC only.                                                 |
-|      1.05 | 2017-NOV-16 | BD                                                  | -             | Corrected position of STPDIV register on page 35                                                                                                                 |
-|      1.06 | 2020-JUN-10 | BD                                                  | -             | Updated front page                                                                                                                                               |
-|      1.07 | 2022-FEB-24 | BD                                                  | -             | Updated logo                                                                                                                                                     |
+| Version | Date | Author SD - Sonja Dwersteg BD - Bernhard Dwersteg | Description | Description |
+| - | - | - | - | - |
+| 1 | 2013-SEP-09 | SD | - | TMC4210 Datasheet Rev. 1.00 based on TMC429 Datasheet |
+| 1.01 | 2014-OCT-10 | SD | - - | Chapter 6.2 and 6.2.1 corrected. Description of status information bits in chapter 5.2.2.2 corrected. Do not set SDO_INT=1 because this disables the SPI output. |
+| 1.03 | 2015-JUN-03 | BD | - | Update SPI status |
+| 1.04 | 2017-AUG-30 | BD | - | Update start/stop speed algorithm, removed reference to USRS register, as this is defined by the driver IC only. |
+| 1.05 | 2017-NOV-16 | BD | - | Corrected position of STPDIV register on page 35 |
+| 1.06 | 2020-JUN-10 | BD | - | Updated front page |
+| 1.07 | 2022-FEB-24 | BD | - | Updated logo |
 
 ## 21 References
 

@@ -7,26 +7,26 @@ This kit  can  also  be  used  to  evaluate  the  MAX4570. Simply order a free s
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX4550EVKIT | 0°C to +70°C  | 28 SO        |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4550EVKIT | 0°C to +70°C | 28 SO |
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                                             |
-|------------------------------------------------------|-------|---------------------------------------------------------|
-| C1-C4                                                |     4 | 2.2µF, 16V ceramic capacitors Taiyo Yuden EMK316BJ225ML |
-| C5-C8, C11, C12, C14, C15                            |     8 | 0.1µF ceramic capacitors                                |
-| C9, C10, C13                                         |     3 | 4.7µF, 10V tantalum capacitors                          |
-| R1, R3, R5, R7, R9, R11, R12, R13, R21-R26, R30, R31 |    16 | 10k Ω , 5% resistors                                    |
-| R2, R4, R6, R8, R10, R14, R15, R16                   |     8 | 75 Ω , 5% resistors                                     |
-| R17-R20                                              |     4 | 1k Ω , 5% resistors                                     |
-| R27, R28, R29                                        |     3 | 47k Ω , 5% resistors                                    |
-| R32-R35                                              |     4 | 220 Ω , 1% resistors                                    |
-| Q0-Q3                                                |     4 | Red LEDs                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 2.2µF, 16V ceramic capacitors Taiyo Yuden EMK316BJ225ML |
+| C5-C8, C11, C12, C14, C15 | 8 | 0.1µF ceramic capacitors |
+| C9, C10, C13 | 3 | 4.7µF, 10V tantalum capacitors |
+| R1, R3, R5, R7, R9, R11, R12, R13, R21-R26, R30, R31 | 16 | 10k Ω , 5% resistors |
+| R2, R4, R6, R8, R10, R14, R15, R16 | 8 | 75 Ω , 5% resistors |
+| R17-R20 | 4 | 1k Ω , 5% resistors |
+| R27, R28, R29 | 3 | 47k Ω , 5% resistors |
+| R32-R35 | 4 | 220 Ω , 1% resistors |
+| Q0-Q3 | 4 | Red LEDs |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX4550 when contacting the above component supplier.
@@ -48,17 +48,17 @@ Windows 95 is a registered trademark of Microsoft Corp.
 
 ## Component List
 
-| DESIGNATION                                              |   QTY | DESCRIPTION                             |
-|----------------------------------------------------------|-------|-----------------------------------------|
-| NO1A-NO4A, NO1B-NO4B, SA, SB, COM1A, COM2A, COM1B, COM2B |    14 | RCA jacks                               |
-| JU9, JU14, JU16, JU17                                    |     4 | 3-pin headers                           |
-| JU15, JU18, JU19                                         |     3 | 2-pin headers                           |
-| None                                                     |     6 | Shunts (JU9, JU14, JU16-JU19)           |
-| JP1                                                      |     1 | DB25 right-angle male connector         |
-| U1                                                       |     1 | MAX4550CWI                              |
-| U2                                                       |     1 | 74HCT05                                 |
-| None                                                     |     1 | MAX4550 PC board                        |
-| None                                                     |     1 | Software disk, 'MAX4550 EVALUATION KIT' |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| NO1A-NO4A, NO1B-NO4B, SA, SB, COM1A, COM2A, COM1B, COM2B | 14 | RCA jacks |
+| JU9, JU14, JU16, JU17 | 4 | 3-pin headers |
+| JU15, JU18, JU19 | 3 | 2-pin headers |
+| None | 6 | Shunts (JU9, JU14, JU16-JU19) |
+| JP1 | 1 | DB25 right-angle male connector |
+| U1 | 1 | MAX4550CWI |
+| U2 | 1 | 74HCT05 |
+| None | 1 | MAX4550 PC board |
+| None | 1 | Software disk, 'MAX4550 EVALUATION KIT' |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -83,35 +83,35 @@ Features
 
 ## Table 1.  Jumper Functions
 
-| JUMPER             | STATE                   | FUNCTION                                                                              |
-|--------------------|-------------------------|---------------------------------------------------------------------------------------|
-| JU1, JU20          | 1-2                     | 10k Ω termination of NO1A, NO2A referenced to midsupply (for single-supply operation) |
-| JU1, JU20          | 2-3* (default trace)    | 10k Ω termination of NO1A, NO2A referenced to GND                                     |
-| JU1, JU20          | Open                    | Do not leave open                                                                     |
-| JU2, JU4, JU6, JU8 | Closed* (default trace) | NO1A, NO2A, NO3A, NO4A DC-coupled to MAX4550 inputs                                   |
-| JU2, JU4, JU6, JU8 | Open                    | NO1A, NO2A, NO3A, NO4A AC-coupled to MAX4550 inputs with 2.2µF ceramic capacitor      |
-| JU3, JU21          | 1-2                     | 75 Ω termination of NO1A, NO2A referenced to midsupply (for single-supply operation)  |
-| JU3, JU21          | 2-3* (default trace)    | 75 Ω termination of NO1A, NO2A referenced to GND                                      |
-| JU3, JU21          | Open                    | Do not leave open                                                                     |
-| JU5, JU7           | Closed* (default trace) | NO3A, NO4A terminated with 75 Ω load                                                  |
-| JU5, JU7           | Open                    | NO3A, NO4A terminated with 10k Ω load                                                 |
-| JU10-JU13          | Closed* (default trace) | NO1B, NO2B, NO3B, NO4B terminated with 75 Ω load                                      |
-| JU10-JU13          | Open                    | NO1B, NO2B, NO3B, NO4B terminated with 10k Ω load                                     |
-| JU9, JU14          | 1-2                     | SA, SB connected to GND through 0.1µF capacitor                                       |
-| JU9, JU14          | 2-3*                    | SA, SB connected directly to GND                                                      |
-| JU9, JU14          | Open                    | SA, SB floating (can be used as ninth and tenth inputs)                               |
-| JU15               | Closed                  | V- tied to GND, for single-supply operation                                           |
-| JU15               | Open*                   | V- negative supply must be provided by user                                           |
-| JU16               | 1-2                     | A0 = 1; for use with MAX4550                                                          |
-| JU16               | 2-3*                    | A0 = 0; for use with MAX4550                                                          |
-| JU16               | Open                    | Pin 13 functions as CS ; for use with MAX4570                                         |
-| JU17               | 1-2                     | A1 = 1; for use with MAX4550                                                          |
-| JU17               | 2-3*                    | A1 = 0; for use with MAX4550                                                          |
-| JU17               | Open                    | Pin 16 functions as DOUT; for use with MAX4570                                        |
-| JU18               | Closed*                 | BIASL tied to GND                                                                     |
-| JU18               | Open                    | BIASL floating                                                                        |
-| JU19               | Closed*                 | BIASH tied to V+                                                                      |
-| JU19               | Open                    | BIASH floating                                                                        |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1, JU20 | 1-2 | 10k Ω termination of NO1A, NO2A referenced to midsupply (for single-supply operation) |
+| JU1, JU20 | 2-3* (default trace) | 10k Ω termination of NO1A, NO2A referenced to GND |
+| JU1, JU20 | Open | Do not leave open |
+| JU2, JU4, JU6, JU8 | Closed* (default trace) | NO1A, NO2A, NO3A, NO4A DC-coupled to MAX4550 inputs |
+| JU2, JU4, JU6, JU8 | Open | NO1A, NO2A, NO3A, NO4A AC-coupled to MAX4550 inputs with 2.2µF ceramic capacitor |
+| JU3, JU21 | 1-2 | 75 Ω termination of NO1A, NO2A referenced to midsupply (for single-supply operation) |
+| JU3, JU21 | 2-3* (default trace) | 75 Ω termination of NO1A, NO2A referenced to GND |
+| JU3, JU21 | Open | Do not leave open |
+| JU5, JU7 | Closed* (default trace) | NO3A, NO4A terminated with 75 Ω load |
+| JU5, JU7 | Open | NO3A, NO4A terminated with 10k Ω load |
+| JU10-JU13 | Closed* (default trace) | NO1B, NO2B, NO3B, NO4B terminated with 75 Ω load |
+| JU10-JU13 | Open | NO1B, NO2B, NO3B, NO4B terminated with 10k Ω load |
+| JU9, JU14 | 1-2 | SA, SB connected to GND through 0.1µF capacitor |
+| JU9, JU14 | 2-3* | SA, SB connected directly to GND |
+| JU9, JU14 | Open | SA, SB floating (can be used as ninth and tenth inputs) |
+| JU15 | Closed | V- tied to GND, for single-supply operation |
+| JU15 | Open* | V- negative supply must be provided by user |
+| JU16 | 1-2 | A0 = 1; for use with MAX4550 |
+| JU16 | 2-3* | A0 = 0; for use with MAX4550 |
+| JU16 | Open | Pin 13 functions as CS ; for use with MAX4570 |
+| JU17 | 1-2 | A1 = 1; for use with MAX4550 |
+| JU17 | 2-3* | A1 = 0; for use with MAX4550 |
+| JU17 | Open | Pin 16 functions as DOUT; for use with MAX4570 |
+| JU18 | Closed* | BIASL tied to GND |
+| JU18 | Open | BIASL floating |
+| JU19 | Closed* | BIASH tied to V+ |
+| JU19 | Open | BIASH floating |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

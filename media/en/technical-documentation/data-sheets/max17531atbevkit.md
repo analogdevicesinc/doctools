@@ -71,21 +71,21 @@ Additionally, resistors R1 and R2 are included to set the UVLO to a desired turn
 
 ## Table 1. Enable Control (EN/UVLO) (JU1, JU2)
 
-| SHUNT POSITION   | SHUNT POSITION   |                                                  |                     |
-|------------------|------------------|--------------------------------------------------|---------------------|
-| JU1              | JU2              | EN/UVLO PIN                                      | VOUT OUTPUT         |
-| 1-2              | Open             | Connected to VIN                                 | Enabled             |
-| Open             | 1-2              | Connected to GND                                 | Disabled            |
-| 1-2*             | 1-2              | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 6V |
+| SHUNT POSITION | SHUNT POSITION |  |  |
+| - | - | - | - |
+| JU1 | JU2 | EN/UVLO PIN | VOUT OUTPUT |
+| 1-2 | Open | Connected to VIN | Enabled |
+| Open | 1-2 | Connected to GND | Disabled |
+| 1-2* | 1-2 | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 6V |
 
 * Default position.
 
 ## Table 2. MODE Control (JU3)
 
-| SHUNT POSITION   | MODE PIN         | MODE OF OPERATION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to GND | Forced PWM          |
-| Open*            | Unconnected      | PFM                 |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | Forced PWM |
+| Open* | Unconnected | PFM |
 
 * Default position.
 
@@ -451,10 +451,10 @@ PHASE (º)
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Coilcraft, Inc. | www.coilcraft.com |
-| Murata Americas | www.murata.com    |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17531ATB when contacting these component suppliers.
@@ -492,8 +492,8 @@ Figure 3. MAX17531 5V EV Kit (TDFN) PCB LayoutSolder Side
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17531ATBEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -506,9 +506,9 @@ Evaluates: MAX17531 (TDFN) in
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

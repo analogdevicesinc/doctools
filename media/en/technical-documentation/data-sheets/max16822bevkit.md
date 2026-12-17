@@ -11,14 +11,14 @@ The MAX16822B EV kit can be configured for digital pulse-width modulation (PWM) 
 
 Warning: Voltages exceeding 42V may exist on the LED+ and LED- output pads.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 100V X7R ceramic capacitor (1210) Murata GRM32CR72A105K                         |
-| C2            |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K                       |
-| C3            |     0 | Not installed, ceramic capacitor (1210)                                                   |
-| D1            |     1 | 100V, 1A Schottky rectifier diode (SMB) Central Semiconductor CMSH1-100 (Top Mark: CS100) |
-| JU1, JU2      |     2 | 2-pin headers                                                                             |
-| L1            |     1 | 220µH, 0.720A inductor Coilcraft MSS1038-224KL                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 100V X7R ceramic capacitor (1210) Murata GRM32CR72A105K |
+| C2 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K |
+| C3 | 0 | Not installed, ceramic capacitor (1210) |
+| D1 | 1 | 100V, 1A Schottky rectifier diode (SMB) Central Semiconductor CMSH1-100 (Top Mark: CS100) |
+| JU1, JU2 | 2 | 2-pin headers |
+| L1 | 1 | 220µH, 0.720A inductor Coilcraft MSS1038-224KL |
 
 Features
 
@@ -32,23 +32,23 @@ Features
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16822BEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| R1            |     1 | 0.600 Ω ±1%, 0.5W sense resistor (1206) IRC LRC-LRF1206LF-01-R600-F |
-| R2            |     1 | 100k Ω ±10% potentiometer                                           |
-| R3            |     1 | 20k Ω ±5% resistor (0805)                                           |
-| R4            |     1 | 100k Ω ±5% resistor (0805)                                          |
-| TP1           |     1 | PC mini red test point                                              |
-| TP2           |     1 | PC mini black test point                                            |
-| U1            |     1 | Step-down HBLED driver (8 SO) Maxim MAX16822BASA+                   |
-| -             |     2 | Shunts (JU1, JU2)                                                   |
-| -             |     1 | PCB: MAX16822B Evaluation Kit+                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0.600 Ω ±1%, 0.5W sense resistor (1206) IRC LRC-LRF1206LF-01-R600-F |
+| R2 | 1 | 100k Ω ±10% potentiometer |
+| R3 | 1 | 20k Ω ±5% resistor (0805) |
+| R4 | 1 | 100k Ω ±5% resistor (0805) |
+| TP1 | 1 | PC mini red test point |
+| TP2 | 1 | PC mini black test point |
+| U1 | 1 | Step-down HBLED driver (8 SO) Maxim MAX16822BASA+ |
+| - | 2 | Shunts (JU1, JU2) |
+| - | 1 | PCB: MAX16822B Evaluation Kit+ |
 
 1
 
@@ -56,11 +56,11 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX16822B when contacting these component suppliers.
@@ -117,11 +117,11 @@ The MAX16822B EV kit features a jumper to enable and disable the MAX16822B IC (U
 
 ## Table 1. Enable and HBLED Dimming (Jumper JU1)
 
-| SHUNT POSITION   | DIM PIN                              | EV KIT ENABLE OR DIMMING OPERATION         |
-|------------------|--------------------------------------|--------------------------------------------|
-| Not installed    | Connected to VIN through resistor R4 | Enabled or analog dimming* (see Table 2)   |
-| Not installed    | Connected to PWM signal              | Enabled, PWM signal applied at DIM PCB pad |
-| Installed        | Connected to PGND                    | Disabled                                   |
+| SHUNT POSITION | DIM PIN | EV KIT ENABLE OR DIMMING OPERATION |
+| - | - | - |
+| Not installed | Connected to VIN through resistor R4 | Enabled or analog dimming* (see Table 2) |
+| Not installed | Connected to PWM signal | Enabled, PWM signal applied at DIM PCB pad |
+| Installed | Connected to PGND | Disabled |
 
 *Analog dimming is achieved by placing a resistor (RDIM) across the TEMP\_I and PGND PCB pads. Remove the shunt across jumpers JU1 and JU2 and use the following equation to calculate the current for the TEMP\_I PCB pad resistor, which is necessary to reduce the HBLED driving current. Refer to the Analog Dimming section in the MAX16822A/MAX16822B IC data sheet for information on the analog dimming feature.
 
@@ -141,10 +141,10 @@ To evaluate the MAX16822B IC thermal foldback feature, remove jumper JU2 and con
 
 ## Table 2. Temperature Simulation and Thermal Foldback (Jumper JU2)
 
-| SHUNT POSITION   | TEMP_I PIN                           | EV KIT OPERATION       |
-|------------------|--------------------------------------|------------------------|
-| Installed        | Connected to R2 and R3               | Temperature simulation |
-| Not installed    | Connected to external NTC thermistor | Thermal foldback       |
+| SHUNT POSITION | TEMP_I PIN | EV KIT OPERATION |
+| - | - | - |
+| Installed | Connected to R2 and R3 | Temperature simulation |
+| Not installed | Connected to external NTC thermistor | Thermal foldback |
 
 ## Setting External HBLED Current
 

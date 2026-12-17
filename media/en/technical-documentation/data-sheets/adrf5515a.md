@@ -53,36 +53,36 @@ The device comes in an RoHS-compliant, compact, 6 mm × 6 mm, 40-lead lead frame
 
 ## TABLE OF CONTENTS
 
-| Features................................................................   |   1 |
-|----------------------------------------------------------------------------|-----|
-| Applications...........................................................    |   1 |
-| Functional Block Diagram......................................1            |     |
-| General Description...............................................1        |     |
-| Specifications........................................................     |   3 |
-| Electrical Specifications......................................3           |     |
-| Absolute Maximum Ratings...................................5               |     |
-| Thermal Resistance...........................................              |   5 |
-| Electrostatic Discharge (ESD) Ratings...............5                      |     |
-| ESD Caution.......................................................5        |     |
-| Pin Configuration and Function Descriptions........                        |   6 |
-| Interface Schematics..........................................7            |     |
+| Features................................................................ | 1 |
+| - | - |
+| Applications........................................................... | 1 |
+| Functional Block Diagram......................................1 |  |
+| General Description...............................................1 |  |
+| Specifications........................................................ | 3 |
+| Electrical Specifications......................................3 |  |
+| Absolute Maximum Ratings...................................5 |  |
+| Thermal Resistance........................................... | 5 |
+| Electrostatic Discharge (ESD) Ratings...............5 |  |
+| ESD Caution.......................................................5 |  |
+| Pin Configuration and Function Descriptions........ | 6 |
+| Interface Schematics..........................................7 |  |
 
 ## REVISION HISTORY
 
 6/2021-Revision 0: Initial Version
 
-| Typical Performance Characteristics.....................8          |    |
-|--------------------------------------------------------------------|----|
-| Receive Operation, High Gain Mode..................8               |    |
-| Receive Operation, Low Gain Mode................                   | 10 |
-| Transmit Operation...........................................12    |    |
-| Theory of Operation.............................................13 |    |
-| Signal Path Select............................................13   |    |
-| Biasing Sequence............................................       | 13 |
-| Applications Information......................................     | 14 |
-| Outline Dimensions.............................................    | 15 |
-| Ordering Guide.................................................15  |    |
-| Evaluation Boards............................................15    |    |
+| Typical Performance Characteristics.....................8 |  |
+| - | - |
+| Receive Operation, High Gain Mode..................8 |  |
+| Receive Operation, Low Gain Mode................ | 10 |
+| Transmit Operation...........................................12 |  |
+| Theory of Operation.............................................13 |  |
+| Signal Path Select............................................13 |  |
+| Biasing Sequence............................................ | 13 |
+| Applications Information...................................... | 14 |
+| Outline Dimensions............................................. | 15 |
+| Ordering Guide.................................................15 |  |
+| Evaluation Boards............................................15 |  |
 
 ## SPECIFICATIONS
 
@@ -92,73 +92,73 @@ VDD1-CHA, VDD1-CHB, VDD2-CHA, VDD2-CHB, and SWVDD-CHAB = 5 V, SWCTRL-CHAB = 0 V 
 
 Table 1.
 
-| Parameter                                     | Test Conditions/Comments                                                          |   Min |   Typ | Max   | Unit   |
-|-----------------------------------------------|-----------------------------------------------------------------------------------|-------|-------|-------|--------|
-| FREQUENCY RANGE                               |                                                                                   |   3.3 |       | 4.0   | GHz    |
-| GAIN 1                                        | Receive operation at 3.6 GHz                                                      |       |       |       |        |
-| High Gain Mode                                |                                                                                   |       |    36 |       | dB     |
-| Low Gain Mode                                 |                                                                                   |       |    17 |       | dB     |
-| GAIN FLATNESS 1                               | Receive operation in any 100 MHz bandwidth                                        |       |       |       |        |
-| High Gain Mode                                |                                                                                   |       |   0.6 |       | dB     |
-| Low Gain Mode                                 |                                                                                   |       |   0.2 |       | dB     |
-| NOISE FIGURE (NF) 1                           | Receive operation at 3.6 GHz                                                      |       |       |       |        |
-| High Gain Mode                                |                                                                                   |       |  1.05 |       | dB     |
-| Low Gain Mode                                 |                                                                                   |       |  1.05 |       | dB     |
-| OUTPUT THIRD-ORDER INTERCEPT POINT (OIP3) 1   |                                                                                   |       |       |       |        |
-| High Gain Mode                                | Receive operation, two-tone output power = 11 dBm per tone at 1 MHz tone spacing  |       |    35 |       | dBm    |
-| Low Gain Mode                                 | Receive operation, two-tone output power = -10 dBm per tone at 1 MHz tone spacing |       |  23.5 |       | dBm    |
-| OUTPUT 1 dB COMPRESSION (OP1dB)               |                                                                                   |       |       |       |        |
-| High Gain Mode                                |                                                                                   |       |    19 |       | dBm    |
-| Low Gain Mode                                 |                                                                                   |       |  12.5 |       | dBm    |
-| INSERTION LOSS 1                              | Transmit operation at 3.6 GHz                                                     |       |   0.5 |       | dB     |
-| CHANNEL TO CHANNEL ISOLATION 1                | At 3.6 GHz                                                                        |       |       |       |        |
-| Between RXOUT-CHA and RXOUT-CHB               | Receive operation                                                                 |       |    47 |       | dB     |
-| Between TERM-CHA and TERM-CHB                 | Transmit operation                                                                |       |    75 |       | dB     |
-| SWITCH ISOLATION                              |                                                                                   |       |       |       |        |
-| ANT-CHA to TERM-CHA and ANT-CHB to TERM-CHB 1 | Receive operation                                                                 |       |    15 |       | dB     |
-| SWITCHING CHARACTERISTICS (t ON , t OFF )     |                                                                                   |       |       |       |        |
-|                                               | 50% control voltage to 90%, 10% of RXOUT-CHA or RXOUT- CHB in receive operation   |       |   600 |       | ns     |
-|                                               | 50% control voltage to 90%, 10% of TERM-CHA or TERM - CHB in transmit operation   |       |   600 |       | ns     |
-| DIGITAL INPUT                                 |                                                                                   |       |       |       |        |
-| Low (V IL )                                   |                                                                                   |     0 |       | 0.63  | V      |
-| High (V IH )                                  |                                                                                   |  1.17 |       | V DD  | V      |
-| SUPPLY CURRENT (I DD )                        | VDD1-CHx and VDD2-CHx = 5 V per channel                                           |       |       |       |        |
-| High Gain                                     |                                                                                   |       |    95 |       | mA     |
-| Low Gain                                      |                                                                                   |       |    48 |       | mA     |
-| Power-Down Mode                               |                                                                                   |       |    13 |       | mA     |
-| Transmit Current (Switch)                     | SWVDD-CHAB = 5 V                                                                  |       |   1.4 |       | mA     |
-| DIGITAL INPUT CURRENTS                        | SWCTRL-CHAB, PD-CHAB, BP-CHA, BP-CHB = 5 V per channel                            |       |       |       |        |
-| SWCTRL-CHAB                                   |                                                                                   |       | 0.075 |       | mA     |
-| PD-CHAB                                       |                                                                                   |       |   0.3 |       | mA     |
-| BP-CHA, BP-CHB                                |                                                                                   |       |  0.15 |       | mA     |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 3.3 |  | 4.0 | GHz |
+| GAIN 1 | Receive operation at 3.6 GHz |  |  |  |  |
+| High Gain Mode |  |  | 36 |  | dB |
+| Low Gain Mode |  |  | 17 |  | dB |
+| GAIN FLATNESS 1 | Receive operation in any 100 MHz bandwidth |  |  |  |  |
+| High Gain Mode |  |  | 0.6 |  | dB |
+| Low Gain Mode |  |  | 0.2 |  | dB |
+| NOISE FIGURE (NF) 1 | Receive operation at 3.6 GHz |  |  |  |  |
+| High Gain Mode |  |  | 1.05 |  | dB |
+| Low Gain Mode |  |  | 1.05 |  | dB |
+| OUTPUT THIRD-ORDER INTERCEPT POINT (OIP3) 1 |  |  |  |  |  |
+| High Gain Mode | Receive operation, two-tone output power = 11 dBm per tone at 1 MHz tone spacing |  | 35 |  | dBm |
+| Low Gain Mode | Receive operation, two-tone output power = -10 dBm per tone at 1 MHz tone spacing |  | 23.5 |  | dBm |
+| OUTPUT 1 dB COMPRESSION (OP1dB) |  |  |  |  |  |
+| High Gain Mode |  |  | 19 |  | dBm |
+| Low Gain Mode |  |  | 12.5 |  | dBm |
+| INSERTION LOSS 1 | Transmit operation at 3.6 GHz |  | 0.5 |  | dB |
+| CHANNEL TO CHANNEL ISOLATION 1 | At 3.6 GHz |  |  |  |  |
+| Between RXOUT-CHA and RXOUT-CHB | Receive operation |  | 47 |  | dB |
+| Between TERM-CHA and TERM-CHB | Transmit operation |  | 75 |  | dB |
+| SWITCH ISOLATION |  |  |  |  |  |
+| ANT-CHA to TERM-CHA and ANT-CHB to TERM-CHB 1 | Receive operation |  | 15 |  | dB |
+| SWITCHING CHARACTERISTICS (t ON , t OFF ) |  |  |  |  |  |
+|  | 50% control voltage to 90%, 10% of RXOUT-CHA or RXOUT- CHB in receive operation |  | 600 |  | ns |
+|  | 50% control voltage to 90%, 10% of TERM-CHA or TERM - CHB in transmit operation |  | 600 |  | ns |
+| DIGITAL INPUT |  |  |  |  |  |
+| Low (V IL ) |  | 0 |  | 0.63 | V |
+| High (V IH ) |  | 1.17 |  | V DD | V |
+| SUPPLY CURRENT (I DD ) | VDD1-CHx and VDD2-CHx = 5 V per channel |  |  |  |  |
+| High Gain |  |  | 95 |  | mA |
+| Low Gain |  |  | 48 |  | mA |
+| Power-Down Mode |  |  | 13 |  | mA |
+| Transmit Current (Switch) | SWVDD-CHAB = 5 V |  | 1.4 |  | mA |
+| DIGITAL INPUT CURRENTS | SWCTRL-CHAB, PD-CHAB, BP-CHA, BP-CHB = 5 V per channel |  |  |  |  |
+| SWCTRL-CHAB |  |  | 0.075 |  | mA |
+| PD-CHAB |  |  | 0.3 |  | mA |
+| BP-CHA, BP-CHB |  |  | 0.15 |  | mA |
 
 ## SPECIFICATIONS
 
-| Table 1. Parameter                     | Test Conditions/Comments                             |   Min |   Typ | Max   | Unit   |
-|----------------------------------------|------------------------------------------------------|-------|-------|-------|--------|
-| RECOMMENDED OPERATING CONDITIONS       |                                                      |       |       |       |        |
-| Supply Voltage (V DD ) Range           | VDD1-CHA, VDD1-CHB, VDD2-CHA, VDD2-CHB, SWVDD - CHAB |  4.75 |     5 | 5.25  | V      |
-| Control Voltage Range                  | SWCTRL-CHAB, BP-CHA, BP-CHB, PD-CHAB                 |     0 |       | V DD  | V      |
-|                                        | Continuous wave                                      |       |       | 43    | dBm    |
-|                                        | 9 dB PAR LTE full lifetime average                   |       |       | 43    | dBm    |
-|                                        | 7 dB PAR LTE single event (<10 sec) average 3        |       |       | 46    | dBm    |
-| Case Temperature Range (T CASE ) 2     |                                                      |   -40 |       | +105  | °C     |
-| Junction Temperature at Maximum T CASE | Receive operation 1                                  |       |       | 132   | °C     |
-|                                        | Transmit operation 1                                 |       |       | 134   | °C     |
+| Table 1. Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| RECOMMENDED OPERATING CONDITIONS |  |  |  |  |  |
+| Supply Voltage (V DD ) Range | VDD1-CHA, VDD1-CHB, VDD2-CHA, VDD2-CHB, SWVDD - CHAB | 4.75 | 5 | 5.25 | V |
+| Control Voltage Range | SWCTRL-CHAB, BP-CHA, BP-CHB, PD-CHAB | 0 |  | V DD | V |
+|  | Continuous wave |  |  | 43 | dBm |
+|  | 9 dB PAR LTE full lifetime average |  |  | 43 | dBm |
+|  | 7 dB PAR LTE single event (<10 sec) average 3 |  |  | 46 | dBm |
+| Case Temperature Range (T CASE ) 2 |  | -40 |  | +105 | °C |
+| Junction Temperature at Maximum T CASE | Receive operation 1 |  |  | 132 | °C |
+|  | Transmit operation 1 |  |  | 134 | °C |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 2.                                                                           | Rating                                            |
-|------------------------------------------------------------------------------------|---------------------------------------------------|
-| Positive Supply Voltage VDD1-CHA, VDD1-CHB, VDD2-CHA, VDD2-CHB                     | 7 V 5.4 V                                         |
-| SWVDD-CHAB                                                                         |                                                   |
-| Digital Control Input Voltage SWCTRL-CHAB BP-CHA, BP-CHB, PD-CHAB                  | -0.3 V to V DD 1 + 0.3 V -0.3 V to V DD 2 + 0.3 V |
-| Digital Control Input Current SWCTRL-CHAB, BP-CHA, BP-CHB, PD- CHAB                | 20 mA                                             |
-| RF Input Power                                                                     | 53 dBm                                            |
-| Transmit Input Power (LTE Peak, 9 dB PAR) Receive Input Power (LTE Peak, 9 dB PAR) | 25 dBm                                            |
-| Temperature                                                                        | -65°C to +150°C                                   |
-| Storage                                                                            |                                                   |
-| Reflow (Moisture Sensitivity Level 3 (MSL3) Rating)                                | 260°C                                             |
+| Table 2. | Rating |
+| - | - |
+| Positive Supply Voltage VDD1-CHA, VDD1-CHB, VDD2-CHA, VDD2-CHB | 7 V 5.4 V |
+| SWVDD-CHAB |  |
+| Digital Control Input Voltage SWCTRL-CHAB BP-CHA, BP-CHB, PD-CHAB | -0.3 V to V DD 1 + 0.3 V -0.3 V to V DD 2 + 0.3 V |
+| Digital Control Input Current SWCTRL-CHAB, BP-CHA, BP-CHB, PD- CHAB | 20 mA |
+| RF Input Power | 53 dBm |
+| Transmit Input Power (LTE Peak, 9 dB PAR) Receive Input Power (LTE Peak, 9 dB PAR) | 25 dBm |
+| Temperature | -65°C to +150°C |
+| Storage |  |
+| Reflow (Moisture Sensitivity Level 3 (MSL3) Rating) | 260°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -170,12 +170,12 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 3. Thermal Resistance
 
-| Package Type                        |   θ JC | Unit   |
-|-------------------------------------|--------|--------|
-| CP-40-15                            |        |        |
-| High Gain Mode, Receive Operation   |     25 | °C/W   |
-| Low Gain Mode, Receive Operation    |     36 | °C/W   |
-| Power-Down Mode, Transmit Operation |      6 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| CP-40-15 |  |  |
+| High Gain Mode, Receive Operation | 25 | °C/W |
+| Low Gain Mode, Receive Operation | 36 | °C/W |
+| Power-Down Mode, Transmit Operation | 6 | °C/W |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -187,10 +187,10 @@ Charged device model (CDM) per ANSI/ESDA/JEDEC JS-002.
 
 ## Table 4. ADRF5515A, 40-Lead LFCSP
 
-| ESD Model   |   Withstand Threshold (V) | Class   |
-|-------------|---------------------------|---------|
-| HBM         |                      1000 | 1C      |
-| CDM         |                       750 | C2      |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | 1000 | 1C |
+| CDM | 750 | C2 |
 
 ## ESD CAUTION
 
@@ -206,26 +206,26 @@ Figure 2. Pin Configuration
 
 Table 5. Pin Function Descriptions
 
-| Pin No.                                                 | Mnemonic         | Description                                                                                                                                                              |
-|---------------------------------------------------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 2, 4, 7, 9 to 11, 15, 16, 21, 23, 28, 30, 35, 36, 40 | GND              | Ground.                                                                                                                                                                  |
-| 3                                                       | ANT-CHA SWCTRL - | RF Input to Channel A. Control Voltage for Switches on Channel A and Channel                                                                                             |
-| 5                                                       | CHAB             | B.                                                                                                                                                                       |
-| 6                                                       | SWVDD - CHAB     | Supply Voltage for Switches on Channel A and Channel B.                                                                                                                  |
-| 8                                                       | ANT-CHB          | RF Input to Channel B.                                                                                                                                                   |
-| 12                                                      | TERM-CHB         | Termination Output. This pin is the transmitter path for Channel B.                                                                                                      |
-| 13, 14, 18, 19, 25, 32, 33, 37, 38                      | NIC              | Not Internally Connected. It is recommended to connect NIC to the RF ground of the PCB.                                                                                  |
-| 17                                                      | VDD1-CHB         | Supply Voltage for Stage 1 LNA on Channel B.                                                                                                                             |
-| 20                                                      | VDD2-CHB         | Supply Voltage for Stage 2 LNA on Channel B.                                                                                                                             |
-| 22                                                      | RXOUT-CHB        | RF Output. This pin is the receiver path for Channel B. The RXOUT-CHB pin is ac-matched to 50 Ω. No matching component is required. A dc blocking capacitor is required. |
-| 24                                                      | BP-CHB           | Bypass Second Stage LNA of Channel B.                                                                                                                                    |
-| 26                                                      | PD-CHAB          | Power Down All Stages of LNA for Channel A and Channel B.                                                                                                                |
-| 27                                                      | BP-CHA           | Bypass Second Stage LNA of Channel A.                                                                                                                                    |
-| 29                                                      | RXOUT-CHA        | RF Output. This pin is the receiver path for Channel A. The RXOUT-CHA pin is ac matched to 50 Ω. No matching component is required. A dc blocking capacitor is required. |
-| 31                                                      | VDD2-CHA         | Supply Voltage for Stage 2 LNA on Channel A.                                                                                                                             |
-| 34                                                      | VDD1-CHA         | Supply Voltage for Stage 1 LNA on Channel A.                                                                                                                             |
-| 39                                                      | TERM-CHA         | Termination Output. This pin is the transmitter path for Channel A.                                                                                                      |
-|                                                         | EPAD             | Exposed Pad. The exposed pad must be connected to RF or dc ground.                                                                                                       |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1, 2, 4, 7, 9 to 11, 15, 16, 21, 23, 28, 30, 35, 36, 40 | GND | Ground. |
+| 3 | ANT-CHA SWCTRL - | RF Input to Channel A. Control Voltage for Switches on Channel A and Channel |
+| 5 | CHAB | B. |
+| 6 | SWVDD - CHAB | Supply Voltage for Switches on Channel A and Channel B. |
+| 8 | ANT-CHB | RF Input to Channel B. |
+| 12 | TERM-CHB | Termination Output. This pin is the transmitter path for Channel B. |
+| 13, 14, 18, 19, 25, 32, 33, 37, 38 | NIC | Not Internally Connected. It is recommended to connect NIC to the RF ground of the PCB. |
+| 17 | VDD1-CHB | Supply Voltage for Stage 1 LNA on Channel B. |
+| 20 | VDD2-CHB | Supply Voltage for Stage 2 LNA on Channel B. |
+| 22 | RXOUT-CHB | RF Output. This pin is the receiver path for Channel B. The RXOUT-CHB pin is ac-matched to 50 Ω. No matching component is required. A dc blocking capacitor is required. |
+| 24 | BP-CHB | Bypass Second Stage LNA of Channel B. |
+| 26 | PD-CHAB | Power Down All Stages of LNA for Channel A and Channel B. |
+| 27 | BP-CHA | Bypass Second Stage LNA of Channel A. |
+| 29 | RXOUT-CHA | RF Output. This pin is the receiver path for Channel A. The RXOUT-CHA pin is ac matched to 50 Ω. No matching component is required. A dc blocking capacitor is required. |
+| 31 | VDD2-CHA | Supply Voltage for Stage 2 LNA on Channel A. |
+| 34 | VDD1-CHA | Supply Voltage for Stage 1 LNA on Channel A. |
+| 39 | TERM-CHA | Termination Output. This pin is the transmitter path for Channel A. |
+|  | EPAD | Exposed Pad. The exposed pad must be connected to RF or dc ground. |
 
 ## PIN CONFIGURATION AND FUNCTION DESCRIPTIONS
 
@@ -391,21 +391,21 @@ When 5 V is applied to PD-CHAB, the ADRF5515A enters powerdown mode. To select p
 
 Table 6. Truth Table: Signal Path
 
-|             | Signal Path Select   | Signal Path Select   |
-|-------------|----------------------|----------------------|
-| SWCTRL-CHAB | Transmit Operation 1 | Receive Operation    |
-| Low         | Off                  | On                   |
-| High        | On                   | Off                  |
+|  | Signal Path Select | Signal Path Select |
+| - | - | - |
+| SWCTRL-CHAB | Transmit Operation 1 | Receive Operation |
+| Low | Off | On |
+| High | On | Off |
 
 Table 7. Truth Table: Receive Operation, SWCTRL-CHAB = 0 V
 
-| Operation                      | PD-CHAB   | BP-CHA, BP-CHB   | Signal Path                                |
-|--------------------------------|-----------|------------------|--------------------------------------------|
-| Receive Operation              |           |                  | ANT-CHA to RXOUT-CHA, ANT-CHB to RXOUT-CHB |
-| High Gain Mode                 | Low       | Low              |                                            |
-| Low Gain Mode                  | Low       | High             |                                            |
-| Power-Down High Isolation Mode | High      | Low              |                                            |
-| Power-Down Low Isolation Mode  | High      | High             |                                            |
+| Operation | PD-CHAB | BP-CHA, BP-CHB | Signal Path |
+| - | - | - | - |
+| Receive Operation |  |  | ANT-CHA to RXOUT-CHA, ANT-CHB to RXOUT-CHB |
+| High Gain Mode | Low | Low |  |
+| Low Gain Mode | Low | High |  |
+| Power-Down High Isolation Mode | High | Low |  |
+| Power-Down Low Isolation Mode | High | High |  |
 
 ## BIASING SEQUENCE
 
@@ -434,10 +434,10 @@ The details of the external tuning network can be found in Table 8 and Figure 27
 
 Table 8. Matching Components
 
-| Matching Components   | ANT-CHx Pin                                                                         | TERM-CHx Pin                                                                 |
-|-----------------------|-------------------------------------------------------------------------------------|------------------------------------------------------------------------------|
-| Series RF Trace       | Z 0 = 50 Ω E 0 = λ/20 at 3.6 GHz Width = 18 mil Gap = 13 mil Length = 100 mil       | Z 0 = 40 Ω E 0 = λ/4 at 3.6 GHz Width = 26 mil Gap = 13 mil Length = 500 mil |
-| Shunt Capacitor       | Capacitor = 0.3 pF Low band tuning Capacitor = do not insert (DNI) High band tuning | Not applicable                                                               |
+| Matching Components | ANT-CHx Pin | TERM-CHx Pin |
+| - | - | - |
+| Series RF Trace | Z 0 = 50 Ω E 0 = λ/20 at 3.6 GHz Width = 18 mil Gap = 13 mil Length = 100 mil | Z 0 = 40 Ω E 0 = λ/4 at 3.6 GHz Width = 26 mil Gap = 13 mil Length = 500 mil |
+| Shunt Capacitor | Capacitor = 0.3 pF Low band tuning Capacitor = do not insert (DNI) High band tuning | Not applicable |
 
 Simulated return losses for receive high gain mode, receive low gain mode, and transmit mode are seen in Figure 28 and Figure 29. For high gain mode, the return loss is better than 15 dB, and for low gain mode, the return loss is better than 14 dB. For transmit mode, the return loss is better than 18 dB.
 
@@ -453,18 +453,18 @@ Figure 29. ANT-CHx and TERM-CHx Return Loss at Transmit Mode Compared with and W
 
 ## ORDERING GUIDE
 
-| Model 1           | Temperature Range   | Package Description             | Packing Quantity   | Package Option   |
-|-------------------|---------------------|---------------------------------|--------------------|------------------|
-| ADRF5515ABCPZN    | -40°C to +105°C     | 40-Lead LFCSP (6mm × 6mm w/ EP) | Reel, 0            | CP-40-15         |
-| ADRF5515ABCPZN-R7 | -40°C to +105°C     | 40-Lead LFCSP (6mm × 6mm w/ EP) | Reel, 750          | CP-40-15         |
-| ADRF5515ABCPZN-RL | -40°C to +105°C     | 40-Lead LFCSP (6mm × 6mm w/ EP) | Reel, 2500         | CP-40-15         |
+| Model 1 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| ADRF5515ABCPZN | -40°C to +105°C | 40-Lead LFCSP (6mm × 6mm w/ EP) | Reel, 0 | CP-40-15 |
+| ADRF5515ABCPZN-R7 | -40°C to +105°C | 40-Lead LFCSP (6mm × 6mm w/ EP) | Reel, 750 | CP-40-15 |
+| ADRF5515ABCPZN-RL | -40°C to +105°C | 40-Lead LFCSP (6mm × 6mm w/ EP) | Reel, 2500 | CP-40-15 |
 
 ## EVALUATION BOARDS
 
 Figure 30. 40-Lead Lead Frame Chip Scale Package [LFCSP] 6 mm × 6 mm Body and 0.95 mm Package Height (CP-40-15) Dimensions shown in millimeters
 
-| Model           | Description                |
-|-----------------|----------------------------|
+| Model | Description |
+| - | - |
 | ADRF5515A-EVALZ | ADRF5515A Evaluation Board |
 
 <!-- image -->

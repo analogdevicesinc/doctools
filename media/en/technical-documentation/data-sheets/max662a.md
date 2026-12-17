@@ -34,14 +34,14 @@ For higher-current flash memory programming solutions, refer to the data sheets 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART       | TEMP. RANGE     | PIN-PACKAGE   |
-|------------|-----------------|---------------|
-| MAX662ACPA | 0°C to +70°C    | 8 Plastic DIP |
-| MAX662ACSA | 0°C to +70°C    | 8 SO          |
-| MAX662AC/D | 0°C to +70°C    | Dice*         |
-| MAX662AEPA | -40°C to +85°C  | 8 Plastic DIP |
-| MAX662AESA | -40°C to +85°C  | 8 SO          |
-| MAX662AMJA | -55°C to +125°C | 8 CERDIP**    |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX662ACPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX662ACSA | 0°C to +70°C | 8 SO |
+| MAX662AC/D | 0°C to +70°C | Dice* |
+| MAX662AEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX662AESA | -40°C to +85°C | 8 SO |
+| MAX662AMJA | -55°C to +125°C | 8 CERDIP** |
 
 *    Dice are tested at TA = +25°C.
 - **  Contact factory for availability and processing to MIL-STD-883.
@@ -58,21 +58,21 @@ Call toll free 1-800-998-8800 for free samples or literature.
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| V CC to GND................................................................-0.3V to 6V   |
-|------------------------------------------------------------------------------------------|
-| SHDN..........................................................-0.3V to (V CC + 0.3V)     |
-| I OUT Continuous..................................................................50mA   |
-| Continuous Power Dissipation (T A = +70°C)                                               |
-| Plastic DIP (derate 9.09mW/°C above +70°C) ............727mW                             |
-| SO (derate 5.88mW/°C above +70°C).........................471mW                          |
-| CERDIP (derate 8.00mW/°C above +70°C).................640mW                              |
+| V CC to GND................................................................-0.3V to 6V |
+| - |
+| SHDN..........................................................-0.3V to (V CC + 0.3V) |
+| I OUT Continuous..................................................................50mA |
+| Continuous Power Dissipation (T A = +70°C) |
+| Plastic DIP (derate 9.09mW/°C above +70°C) ............727mW |
+| SO (derate 5.88mW/°C above +70°C).........................471mW |
+| CERDIP (derate 8.00mW/°C above +70°C).................640mW |
 
-| Operating Temperature Ranges                                                |
-|-----------------------------------------------------------------------------|
+| Operating Temperature Ranges |
+| - |
 | MAX662AE_A ..................................................-40°C to +85°C |
-| MAX662AMJA................................................-55°C to +125°C   |
-| Storage Temperature Range.............................-65°C to +160°C       |
-| Lead Temperature (soldering, 10sec) .............................+300°C     |
+| MAX662AMJA................................................-55°C to +125°C |
+| Storage Temperature Range.............................-65°C to +160°C |
+| Lead Temperature (soldering, 10sec) .............................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -80,22 +80,22 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (Circuit of Figure 3a, VCC = 4.5V to 5.5V, TA = TMIN to TMAX, unless otherwise noted.)
 
-| PARAMETER                       | SYMBOL   | CONDITIONS                       | CONDITIONS                               |   MIN |   TYP |   MAX | UNITS   |
-|---------------------------------|----------|----------------------------------|------------------------------------------|-------|-------|-------|---------|
-| Output Voltage                  | V OUT    | MAX662AC/E                       | 0mA ≤ I OUT ≤ 30mA, V CC = 4.75V to 5.5V |  11.4 |    12 |  12.6 | V       |
-| Output Voltage                  |          | MAX662AC/E                       | 0mA ≤ I OUT ≤ 20mA                       |  11.4 |    12 |  12.6 | V       |
-| Output Voltage                  |          | MAX662AM                         | 0mA ≤ I OUT ≤ 24mA, V CC = 4.75V to 5.5V |  11.4 |    12 |  12.6 | V       |
-| Output Voltage                  |          | MAX662AM                         | 0mA ≤ I OUT ≤ 16mA                       |  11.4 |    12 |  12.6 | V       |
-| Supply Current                  | I CC     | No load, V SHDN = 0V             | No load, V SHDN = 0V                     |       |   185 |   500 | µA      |
-| Shutdown Current                |          | No load, V SHDN = V CC           | No load, V SHDN = V CC                   |       |   0.5 |    10 | µA      |
-| Oscillator Frequency            | f OSC    | V CC = 5V, I OUT = 30mA          | V CC = 5V, I OUT = 30mA                  |       |   500 |       | kHz     |
-| Power Efficiency                |          | V CC = 5V, I OUT = 30mA          | V CC = 5V, I OUT = 30mA                  |       |    76 |       | %       |
-| V CC -to-V OUT Switch Impedance | R SW     | V CC = V SHDN = 5V, I OUT = 30mA | MAX662AC/E                               |       |     1 |     2 | k Ω     |
-| V CC -to-V OUT Switch Impedance |          | V CC = V SHDN = 5V, I OUT = 30mA | MAX662AM                                 |       |     1 |   2.5 | k Ω     |
-| Shutdown Input Threshold        | V IH     |                                  |                                          |   2.4 |       |       | V       |
-| Shutdown Input Threshold        | V IL     |                                  |                                          |       |       |   0.4 | V       |
-| SHDN Pin Current                |          | V CC = 5V, V SHDN = 0V           | V CC = 5V, V SHDN = 0V                   |   -50 |   -15 |    -5 | µA      |
-| SHDN Pin Current                |          | V CC = V SHDN = 5V               | V CC = V SHDN = 5V                       |       |     0 |       | µA      |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Output Voltage | V OUT | MAX662AC/E | 0mA ≤ I OUT ≤ 30mA, V CC = 4.75V to 5.5V | 11.4 | 12 | 12.6 | V |
+| Output Voltage |  | MAX662AC/E | 0mA ≤ I OUT ≤ 20mA | 11.4 | 12 | 12.6 | V |
+| Output Voltage |  | MAX662AM | 0mA ≤ I OUT ≤ 24mA, V CC = 4.75V to 5.5V | 11.4 | 12 | 12.6 | V |
+| Output Voltage |  | MAX662AM | 0mA ≤ I OUT ≤ 16mA | 11.4 | 12 | 12.6 | V |
+| Supply Current | I CC | No load, V SHDN = 0V | No load, V SHDN = 0V |  | 185 | 500 | µA |
+| Shutdown Current |  | No load, V SHDN = V CC | No load, V SHDN = V CC |  | 0.5 | 10 | µA |
+| Oscillator Frequency | f OSC | V CC = 5V, I OUT = 30mA | V CC = 5V, I OUT = 30mA |  | 500 |  | kHz |
+| Power Efficiency |  | V CC = 5V, I OUT = 30mA | V CC = 5V, I OUT = 30mA |  | 76 |  | % |
+| V CC -to-V OUT Switch Impedance | R SW | V CC = V SHDN = 5V, I OUT = 30mA | MAX662AC/E |  | 1 | 2 | k Ω |
+| V CC -to-V OUT Switch Impedance |  | V CC = V SHDN = 5V, I OUT = 30mA | MAX662AM |  | 1 | 2.5 | k Ω |
+| Shutdown Input Threshold | V IH |  |  | 2.4 |  |  | V |
+| Shutdown Input Threshold | V IL |  |  |  |  | 0.4 | V |
+| SHDN Pin Current |  | V CC = 5V, V SHDN = 0V | V CC = 5V, V SHDN = 0V | -50 | -15 | -5 | µA |
+| SHDN Pin Current |  | V CC = V SHDN = 5V | V CC = V SHDN = 5V |  | 0 |  | µA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Typical Operating Characteristics
 
@@ -123,16 +123,16 @@ B:  OUTPUT VOLTAGE RIPPLE, 100mV/div, VCC = 5.0V
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-|   PIN | NAME   | FUNCTION                                                                                                                                                                                      |
-|-------|--------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | C1-    | Negative terminal for the first charge- pump capacitor                                                                                                                                        |
-|     2 | C1+    | Positive terminal for the first charge- pump capacitor                                                                                                                                        |
-|     3 | C2-    | Negative terminal for the second charge-pump capacitor                                                                                                                                        |
-|     4 | C2+    | Positive terminal for the second charge-pump capacitor                                                                                                                                        |
-|     5 | V CC   | Supply Voltage                                                                                                                                                                                |
-|     6 | V OUT  | +12V Output Voltage. V OUT = V CC when in shutdown mode.                                                                                                                                      |
-|     7 | GND    | Ground                                                                                                                                                                                        |
-|     8 | SHDN   | Active-high CMOS-logic level Shutdown Input. SHDN is internally pulled up to V CC . Connect to GND for normal operation. In shutdown mode, the charge pumps are turned off and V OUT = V CC . |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | C1- | Negative terminal for the first charge- pump capacitor |
+| 2 | C1+ | Positive terminal for the first charge- pump capacitor |
+| 3 | C2- | Negative terminal for the second charge-pump capacitor |
+| 4 | C2+ | Positive terminal for the second charge-pump capacitor |
+| 5 | V CC | Supply Voltage |
+| 6 | V OUT | +12V Output Voltage. V OUT = V CC when in shutdown mode. |
+| 7 | GND | Ground |
+| 8 | SHDN | Active-high CMOS-logic level Shutdown Input. SHDN is internally pulled up to V CC . Connect to GND for normal operation. In shutdown mode, the charge pumps are turned off and V OUT = V CC . |
 
 <!-- image -->
 
@@ -194,10 +194,10 @@ Table 1 lists various capacitor suppliers.
 
 Table 1.  Capacitor Suppliers
 
-| Supplier         | Phone Number                  | Fax Number                    | Capacitor                         | Capacitor Type*                         |
-|------------------|-------------------------------|-------------------------------|-----------------------------------|-----------------------------------------|
-| Murata Erie      | (814) 237-1431                | (814) 238-0490                | GRM42-6Z5U224M50 RPE123Z5U105M50V | 0.22µF Ceramic (SM) 1.0µF Ceramic (TH)  |
-| Sprague Electric | (603) 224-1961 (207) 324-4140 | (603) 224-1430 (207) 324-7223 | 595D475X9016A7 595D105X9016A7     | 4.7µF Tantalum (SM) 1.0µF Tantalum (SM) |
+| Supplier | Phone Number | Fax Number | Capacitor | Capacitor Type* |
+| - | - | - | - | - |
+| Murata Erie | (814) 237-1431 | (814) 238-0490 | GRM42-6Z5U224M50 RPE123Z5U105M50V | 0.22µF Ceramic (SM) 1.0µF Ceramic (TH) |
+| Sprague Electric | (603) 224-1961 (207) 324-4140 | (603) 224-1430 (207) 324-7223 | 595D475X9016A7 595D105X9016A7 | 4.7µF Tantalum (SM) 1.0µF Tantalum (SM) |
 
 *Note:  (SM) denotes surface-mount component, (TH) denotes through-hole component.
 

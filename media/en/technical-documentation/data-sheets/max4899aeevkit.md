@@ -7,16 +7,16 @@ The MAX4899AE evaluation kit (EV kit) provides a proven design to evaluate the M
 
 The MAX4899AE EV kit printed-circuit board (PCB) comes with a MAX4899AEETE+ installed. Contact the factory  for  free  samples  of  the  pin-compatible MAX4899EETE+.
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                         |
-|----------------------|-------|---------------------------------------------------------------------|
-| C1, C2, C3, C5, C7   |     5 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K   |
-| C4, C6, C8           |     3 | 10µF ± 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K |
-| C9                   |     1 | 1µF ± 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K   |
-| D1                   |     1 | Green LED (0603)                                                    |
-| FB1                  |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                |
-| IN+, IN-, OUT+, OUT- |     4 | Edge-mount receptacle SMA connectors                                |
-| JU1-JU5              |     5 | 3-pin headers                                                       |
-| L1-L4                |     4 | 15nH inductors (0603) Murata LQW18AN15NG00                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C5, C7 | 5 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C4, C6, C8 | 3 | 10µF ± 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K |
+| C9 | 1 | 1µF ± 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105K |
+| D1 | 1 | Green LED (0603) |
+| FB1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| IN+, IN-, OUT+, OUT- | 4 | Edge-mount receptacle SMA connectors |
+| JU1-JU5 | 5 | 3-pin headers |
+| L1-L4 | 4 | 15nH inductors (0603) Murata LQW18AN15NG00 |
 
 Features
 
@@ -29,29 +29,29 @@ Features
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4899AEEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| P1            |     1 | USB series-B right-angle PC-mount receptacle                                   |
-| P2-P5         |     4 | USB series-A right-angle PC-mount receptacles                                  |
-| R1            |     1 | 270 Ω ± 5% resistor (0603)                                                     |
-| U1, U2        |     2 | U S B 2.0 m ul ti p l exer ( 16- p i n TQFN- E P *) M axi m M AX 4899AE E TE + |
-| U3            |     1 | LDO linear regulator (5-pin SC70) Maxim MAX8511EXK33+T (Top Mark: AEI)         |
-| -             |     5 | Shunts                                                                         |
-| -             |     1 | USB high-speed A-to-B cable, 6ft                                               |
-| -             |     1 | PCB: MAX4899AE Evaluation Kit+                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P1 | 1 | USB series-B right-angle PC-mount receptacle |
+| P2-P5 | 4 | USB series-A right-angle PC-mount receptacles |
+| R1 | 1 | 270 Ω ± 5% resistor (0603) |
+| U1, U2 | 2 | U S B 2.0 m ul ti p l exer ( 16- p i n TQFN- E P *) M axi m M AX 4899AE E TE + |
+| U3 | 1 | LDO linear regulator (5-pin SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| - | 5 | Shunts |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | PCB: MAX4899AE Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4899AE or the MAX4899E when contacting these component suppliers.
 
@@ -133,27 +133,27 @@ Windows Vista is a registered trademark of Microsoft Corp.
 
 Table 1. MAX4899AE EV Kit Jumper Descriptions (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                         |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | QP connected to ground (enabled charge pump for normal operation)                                                                   |
-| JU1      | 2-3              | QP connected to V+ (the charge pump is disabled with the switches still active at a reduced analog logic range and higher R ON )    |
-| JU2      | 1-2*             | EN connected to ground (enabled channels for normal operation)                                                                      |
-| JU2      | 2-3              | EN connected to V+ (all channels are off and in high-impedance state; the internal charge pump is disabled when EN is a logic-high) |
-| JU3      | 1-2*             | C1 connected to ground (see Table 2)                                                                                                |
-| JU3      | 2-3              | C1 connected to V+ (see Table 2)                                                                                                    |
-| JU4      | 1-2*             | C0 connected to ground (see Table 2)                                                                                                |
-| JU4      | 2-3              | C0 connected to V+ (see Table 2)                                                                                                    |
-| JU5      | 1-2*             | Connected to USB supply (+3.3V)                                                                                                     |
-| JU5      | 2-3              | Connected to user-supplied 2.7V to 3.6V power supply to VCC and GND pads                                                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | QP connected to ground (enabled charge pump for normal operation) |
+| JU1 | 2-3 | QP connected to V+ (the charge pump is disabled with the switches still active at a reduced analog logic range and higher R ON ) |
+| JU2 | 1-2* | EN connected to ground (enabled channels for normal operation) |
+| JU2 | 2-3 | EN connected to V+ (all channels are off and in high-impedance state; the internal charge pump is disabled when EN is a logic-high) |
+| JU3 | 1-2* | C1 connected to ground (see Table 2) |
+| JU3 | 2-3 | C1 connected to V+ (see Table 2) |
+| JU4 | 1-2* | C0 connected to ground (see Table 2) |
+| JU4 | 2-3 | C0 connected to V+ (see Table 2) |
+| JU5 | 1-2* | Connected to USB supply (+3.3V) |
+| JU5 | 2-3 | Connected to user-supplied 2.7V to 3.6V power supply to VCC and GND pads |
 
 Table 2. MAX4899AE EV Kit USB Switching Description
 
-| USB PORT   | C1 (JU3 SHUNT POSITION)   | C0 (JU4 SHUNT POSITION)   | FUNCTION                                     |
-|------------|---------------------------|---------------------------|----------------------------------------------|
-| P2         | 1-2                       | 1-2                       | COMA+ and COMA- connected to USB0+ and USB0- |
-| P3         | 1-2                       | 2-3                       | COMA+ and COMA- connected to USB1+ and USB1- |
-| P4         | 2-3                       | 1-2                       | COMA+ and COMA- connected to USB2+ and USB2- |
-| P5         | 2-3                       | 2-3                       | COMA+ and COMA- connected to USB3+ and USB3- |
+| USB PORT | C1 (JU3 SHUNT POSITION) | C0 (JU4 SHUNT POSITION) | FUNCTION |
+| - | - | - | - |
+| P2 | 1-2 | 1-2 | COMA+ and COMA- connected to USB0+ and USB0- |
+| P3 | 1-2 | 2-3 | COMA+ and COMA- connected to USB1+ and USB1- |
+| P4 | 2-3 | 1-2 | COMA+ and COMA- connected to USB2+ and USB2- |
+| P5 | 2-3 | 2-3 | COMA+ and COMA- connected to USB3+ and USB3- |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -9,14 +9,14 @@ The MAX13331 EV kit can also evaluate the MAX13330 IC. This requires the IC repl
 
 DirectDrive is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K    |
-| C3, C4, C11   |     3 | 1000pF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H102K TDK C1005X7R1H102K |
-| C5, C7, C8    |     3 | 1µF ±10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A105K TDK C1608X7R1A105K    |
-| C6, C9, C14   |     3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K  |
-| C10           |     1 | 10µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K                       |
-| C12, C13      |     2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H103K                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X7R1C105K |
+| C3, C4, C11 | 3 | 1000pF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H102K TDK C1005X7R1H102K |
+| C5, C7, C8 | 3 | 1µF ±10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A105K TDK C1608X7R1A105K |
+| C6, C9, C14 | 3 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K TDK C1005X7R1C104K |
+| C10 | 1 | 10µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K |
+| C12, C13 | 2 | 0.01µF ±10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H103K |
 
 ## Features
 
@@ -32,25 +32,25 @@ DirectDrive is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13331EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                               |
-|------------------|-------|---------------------------------------------------------------------------|
-| J1               |     1 | 3.5mm stereo headphone jack                                               |
-| JU1              |     1 | 2-pin header, 0.1in centers                                               |
-| JU2              |     0 | Not installed, 2-pin header, 0.1in centers                                |
-| OUTL, OUTR, SGND |     0 | Not installed, miniature test points                                      |
-| P1               |     1 | RCA phono jack (side-entry PCB mount), white                              |
-| P2               |     1 | RCA phono jack (side-entry PCB mount), red                                |
-| R1, R2, R5       |     3 | 15k Ω ±1% resistors (0402)                                                |
-| R3, R4           |     2 | 22.6k Ω ±1% resistors (0402)                                              |
-| U1               |     1 | Automotive DirectDrive headphone amplifier (16 QSOP) Maxim MAX13331GEE/V+ |
-| -                |     1 | Shunt                                                                     |
-| -                |     1 | PCB: MAX13331 EVALUATION KIT+                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 3.5mm stereo headphone jack |
+| JU1 | 1 | 2-pin header, 0.1in centers |
+| JU2 | 0 | Not installed, 2-pin header, 0.1in centers |
+| OUTL, OUTR, SGND | 0 | Not installed, miniature test points |
+| P1 | 1 | RCA phono jack (side-entry PCB mount), white |
+| P2 | 1 | RCA phono jack (side-entry PCB mount), red |
+| R1, R2, R5 | 3 | 15k Ω ±1% resistors (0402) |
+| R3, R4 | 2 | 22.6k Ω ±1% resistors (0402) |
+| U1 | 1 | Automotive DirectDrive headphone amplifier (16 QSOP) Maxim MAX13331GEE/V+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX13331 EVALUATION KIT+ |
 
 1
 
@@ -74,10 +74,10 @@ The MAX13331 EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -109,10 +109,10 @@ The MAX13331 EV kit is a four-layer design, but it is possible to design the MAX
 
 ## Table 1. Jumper JU1 Function
 
-| SHUNT POSITION   | DESCRIPTION      |
-|------------------|------------------|
-| Installed        | Outputs enabled  |
-| Not installed    | Outputs disabled |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed | Outputs enabled |
+| Not installed | Outputs disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -170,10 +170,10 @@ Figure 7. MAX13331 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                       | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------|-----------------|
-|                 0 | 3/09            | Initial release                                                                   | -               |
-|                 1 | 4/09            | Updated schematic and PCB layout diagrams with routing changes on jacks P1 and P2 | 3-6             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/09 | Initial release | - |
+| 1 | 4/09 | Updated schematic and PCB layout diagrams with routing changes on jacks P1 and P2 | 3-6 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

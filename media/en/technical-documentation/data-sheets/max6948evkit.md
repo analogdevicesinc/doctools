@@ -7,15 +7,15 @@ The MAX6948 EV kit boost converter drives 6 highbrightness white LEDs in series 
 
 The MAX6948 EV kit's I/O ports drive LEDs or act as open-drain GPIO port expanders. Jumpers easily switch between the two functions. The ports feature selectable constant-current sinking, fading, and 8-bit PWM.
 
-| DESIGNATION                             |   QTY | DESCRIPTION                                                      |
-|-----------------------------------------|-------|------------------------------------------------------------------|
-| C1, C3-C10, C17, C21-C25, C28, C30, C33 |    18 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
-| C2, C13, C15, C27, C29, C31             |     6 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
-| C11, C12                                |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J   |
-| C14, C16, C34                           |     3 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K  |
-| C18, C19                                |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J   |
-| C20                                     |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
-| C26                                     |     1 | 0.22µF ±10%, 50V X5R ceramic capacitor (0805) TDK C2012X5R1H224K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17, C21-C25, C28, C30, C33 | 18 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C2, C13, C15, C27, C29, C31 | 6 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C11, C12 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C14, C16, C34 | 3 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K |
+| C18, C19 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C20 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
+| C26 | 1 | 0.22µF ±10%, 50V X5R ceramic capacitor (0805) TDK C2012X5R1H224K |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -36,72 +36,72 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6948EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C32           |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
-| C35, C36      |     0 | Not installed, ceramic capacitors (0402)                        |
-| D1            |     1 | Green LED (0603)                                                |
-| D2            |     1 | 40V, 500mA Schottky diode (SOD323) Central Semi CMDSH05-4       |
-| D3-D8         |     6 | White surface-mount LEDs (3mm x 2mm)                            |
-| D9, D10       |     2 | Orange LEDs (1206)                                              |
-| D11           |     1 | RGB LED (3.2mm x 3.6mm)                                         |
-| H1            |     0 | Not installed, dual-row (2 x 5) 10-pin header                   |
-| J1            |     1 | Dual-row (2 x 4) 8-pin header                                   |
-| JU1-JU10      |    10 | 3-pin headers                                                   |
-| JUA-JUE       |     0 | Not installed, headers-shorted (PCB trace)                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C32 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
+| C35, C36 | 0 | Not installed, ceramic capacitors (0402) |
+| D1 | 1 | Green LED (0603) |
+| D2 | 1 | 40V, 500mA Schottky diode (SOD323) Central Semi CMDSH05-4 |
+| D3-D8 | 6 | White surface-mount LEDs (3mm x 2mm) |
+| D9, D10 | 2 | Orange LEDs (1206) |
+| D11 | 1 | RGB LED (3.2mm x 3.6mm) |
+| H1 | 0 | Not installed, dual-row (2 x 5) 10-pin header |
+| J1 | 1 | Dual-row (2 x 4) 8-pin header |
+| JU1-JU10 | 10 | 3-pin headers |
+| JUA-JUE | 0 | Not installed, headers-shorted (PCB trace) |
 
 ## MAX6948 Evaluation Kit
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                  |
-|--------------------|-------|--------------------------------------------------------------|
-| L1                 |     1 | 10µH ±20% inductor (3mm x 3.2mm) TOKO 1098AS-100M            |
-| P1                 |     1 | USB type-B right-angle female receptacle                     |
-| R1                 |     1 | 220 Ω ±5% resistor (0603)                                    |
-| R2, R15-R19        |     6 | 10k Ω ±5% resistors (0603)                                   |
-| R3                 |     1 | 2.2k Ω ±5% resistor (0603)                                   |
-| R4                 |     1 | 1.5k Ω ±5% resistor (0603)                                   |
-| R5, R6             |     2 | 27 Ω ±5% resistors (0603)                                    |
-| R7, R8, R10-R13    |     0 | Not installed, resistors (0603)                              |
-| R9                 |     1 | 20k Ω ±5% resistor (0603)                                    |
-| R14                |     1 | 6.65 Ω ±1% resistor (0603)                                   |
-| SW0-SW4            |     5 | Momentary 6mm pushbutton switches                            |
-| TP1, TP2, TP3      |     3 | Red multipurpose test points                                 |
-| TP4                |     1 | Black multipurpose test point                                |
-| TP10               |     1 | Red miniature test point                                     |
-| TP5-TP9, TP11-TP18 |     0 | Not installed, miniature test points                         |
-| U1                 |     1 | I 2 C backlight and port expander (25 WLP) Maxim MAX6948BWA+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 10µH ±20% inductor (3mm x 3.2mm) TOKO 1098AS-100M |
+| P1 | 1 | USB type-B right-angle female receptacle |
+| R1 | 1 | 220 Ω ±5% resistor (0603) |
+| R2, R15-R19 | 6 | 10k Ω ±5% resistors (0603) |
+| R3 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R4 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R5, R6 | 2 | 27 Ω ±5% resistors (0603) |
+| R7, R8, R10-R13 | 0 | Not installed, resistors (0603) |
+| R9 | 1 | 20k Ω ±5% resistor (0603) |
+| R14 | 1 | 6.65 Ω ±1% resistor (0603) |
+| SW0-SW4 | 5 | Momentary 6mm pushbutton switches |
+| TP1, TP2, TP3 | 3 | Red multipurpose test points |
+| TP4 | 1 | Black multipurpose test point |
+| TP10 | 1 | Red miniature test point |
+| TP5-TP9, TP11-TP18 | 0 | Not installed, miniature test points |
+| U1 | 1 | I 2 C backlight and port expander (25 WLP) Maxim MAX6948BWA+ |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| U2            |     1 | Low-cost microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+    |
-| U3            |     1 | 93C46 type (64k x 16) 3-wire EEPROM (8 SO)                   |
-| U4            |     1 | UART-to-USB converter (32 TQFP)                              |
-| U5            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
-| U6            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
-| U7, U8        |     2 | Level translators (10 µMAX ® ) Maxim MAX1840EUB+             |
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF      |
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF       |
-| -             |    11 | Shunts                                                       |
-| -             |     1 | PCB: MAX6948 EVALUATION KIT+                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | Low-cost microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 type (64k x 16) 3-wire EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
+| U5 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
+| U7, U8 | 2 | Level translators (10 µMAX ® ) Maxim MAX1840EUB+ |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM1600000E18FAF |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL6000000E18FAF |
+| - | 11 | Shunts |
+| - | 1 | PCB: MAX6948 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE                 |
-|-----------------------|--------------|-------------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
 | Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
-| TOKO America, Inc.    | 408-432-8281 | www.tokoam.com          |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com   |
+| TOKO America, Inc. | 408-432-8281 | www.tokoam.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6948 when contacting these component suppliers.
 
@@ -113,13 +113,13 @@ Note: Indicate that you are using the MAX6948 when contacting these component su
 
 ## MAX6948 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX6948.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_DRIVER_HELP.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX6948.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_DRIVER_HELP.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -167,32 +167,32 @@ The I2C Address drop-down list has a feature to AutoDetect .  The  user  has  th
 
 Table 1. MAX6948 EV Kit Jumper Description
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                 |
-|----------|------------------|-------------------------------------------------------------|
-| J1       | 1-2*             | AD0 connects to GND(0x40)                                   |
-| J1       | 3-4              | AD0 connects to VDD (0x48)                                  |
-| J1       | 5-6              | AD0 connects to SDA (0xC8)                                  |
-| J1       | 7-8              | AD0 connects to SCL (0xC0)                                  |
-| JU1      | 1-2              | External SDA                                                |
-| JU1      | 2-3*             | MAXQ2000 microcontroller-generated SDA                      |
-| JU2      | 1-2*             | MAXQ2000 microcontroller-generated SCL                      |
-| JU2      | 2-3              | External SCL                                                |
-| JU3      | 1-2              | External RST                                                |
-| JU3      | 2-3*             | MAXQ2000 microcontroller-generated reset                    |
-| JU4      | 1-2*             | VDD is powered from V+ supply                               |
-| JU4      | 2-3              | VDD is powered from an external supply                      |
-| JU5      | 1-2*             | VLED is powered from V+ supply                              |
-| JU5      | 2-3              | VLED is powered from an external supply                     |
-| JU6      | 1-2*             | Connects P0 to D9 (LED driver)                              |
-| JU6      | 2-3              | Connects P0 to pushbutton switch and pullup resistor (GPIO) |
-| JU7      | 1-2              | Connects P1 to pushbutton switch and pullup resistor (GPIO) |
-| JU7      | 2-3*             | Connects P1 to D10 (LED driver)                             |
-| JU8      | 1-2*             | Connects P2 to D11 (blue) (LED driver)                      |
-| JU8      | 2-3              | Connects P2 to pushbutton switch and pullup resistor (GPIO) |
-| JU9      | 1-2*             | Connects P3 to D11 (green) (LED driver)                     |
-| JU9      | 2-3              | Connects P3 to pushbutton switch and pullup resistor (GPIO) |
-| JU10     | 1-2*             | Connects P4 to D11 (red) (LED driver)                       |
-| JU10     | 2-3              | Connects P4 to pushbutton switch and pullup resistor (GPIO) |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2* | AD0 connects to GND(0x40) |
+| J1 | 3-4 | AD0 connects to VDD (0x48) |
+| J1 | 5-6 | AD0 connects to SDA (0xC8) |
+| J1 | 7-8 | AD0 connects to SCL (0xC0) |
+| JU1 | 1-2 | External SDA |
+| JU1 | 2-3* | MAXQ2000 microcontroller-generated SDA |
+| JU2 | 1-2* | MAXQ2000 microcontroller-generated SCL |
+| JU2 | 2-3 | External SCL |
+| JU3 | 1-2 | External RST |
+| JU3 | 2-3* | MAXQ2000 microcontroller-generated reset |
+| JU4 | 1-2* | VDD is powered from V+ supply |
+| JU4 | 2-3 | VDD is powered from an external supply |
+| JU5 | 1-2* | VLED is powered from V+ supply |
+| JU5 | 2-3 | VLED is powered from an external supply |
+| JU6 | 1-2* | Connects P0 to D9 (LED driver) |
+| JU6 | 2-3 | Connects P0 to pushbutton switch and pullup resistor (GPIO) |
+| JU7 | 1-2 | Connects P1 to pushbutton switch and pullup resistor (GPIO) |
+| JU7 | 2-3* | Connects P1 to D10 (LED driver) |
+| JU8 | 1-2* | Connects P2 to D11 (blue) (LED driver) |
+| JU8 | 2-3 | Connects P2 to pushbutton switch and pullup resistor (GPIO) |
+| JU9 | 1-2* | Connects P3 to D11 (green) (LED driver) |
+| JU9 | 2-3 | Connects P3 to pushbutton switch and pullup resistor (GPIO) |
+| JU10 | 1-2* | Connects P4 to D11 (red) (LED driver) |
+| JU10 | 2-3 | Connects P4 to pushbutton switch and pullup resistor (GPIO) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

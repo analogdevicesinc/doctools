@@ -42,11 +42,11 @@ NC - No Connect
 
 ## DETAILED PIN DESCRIPTIONS Table 1
 
-|   PIN | SYMBOL   | DESCRIPTION                                                                                                                                                |
-|-------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | GND      | Ground.                                                                                                                                                    |
-|     2 | DQ       | Data Input/Output pin. Open-drain 1-Wire interface pin. Also provides power to the device when used in parasite power mode (see 'Parasite Power' section.) |
-|     3 | NC       | No Connect. Doesn't connect to internal circuit.                                                                                                           |
+| PIN | SYMBOL | DESCRIPTION |
+| - | - | - |
+| 1 | GND | Ground. |
+| 2 | DQ | Data Input/Output pin. Open-drain 1-Wire interface pin. Also provides power to the device when used in parasite power mode (see 'Parasite Power' section.) |
+| 3 | NC | No Connect. Doesn't connect to internal circuit. |
 
 ## OVERVIEW
 
@@ -80,25 +80,25 @@ The DS1822-PAR powers-up in a low-power idle state; to initiate a temperature me
 
 ## TEMPERATURE REGISTER FORMAT Figure 3
 
-|         | bit 7   | bit 6   | bit 5   | bit 4   | bit 3   | bit 2   | bit 1   | bit 0   |
-|---------|---------|---------|---------|---------|---------|---------|---------|---------|
-| LS Byte | 2 3     | 2 2     | 2 1     | 2 0     | 2 -1    | 2 -2    | 2 -3    | 2 -4    |
-|         | bit 15  | bit 14  | bit 13  | bit 12  | bit 11  | bit 10  | bit 9   | bit 8   |
-| MS Byte | S       | S       | S       | S       | S       | 2 6     | 2 5     | 2 4     |
+|  | bit 7 | bit 6 | bit 5 | bit 4 | bit 3 | bit 2 | bit 1 | bit 0 |
+| - | - | - | - | - | - | - | - | - |
+| LS Byte | 2 3 | 2 2 | 2 1 | 2 0 | 2 -1 | 2 -2 | 2 -3 | 2 -4 |
+|  | bit 15 | bit 14 | bit 13 | bit 12 | bit 11 | bit 10 | bit 9 | bit 8 |
+| MS Byte | S | S | S | S | S | 2 6 | 2 5 | 2 4 |
 
 ## TEMPERATURE/DATA RELATIONSHIP Table 2
 
-| TEMPERATURE   | DIGITAL OUTPUT (Binary)   | DIGITAL OUTPUT (Hex)   |
-|---------------|---------------------------|------------------------|
-| +85°C*        | 0000 0101 0101 0000       | 0550h                  |
-| +25.0625°C    | 0000 0001 1001 0001       | 0191h                  |
-| +10.125°C     | 0000 0000 1010 0010       | 00A2h                  |
-| +0.5°C        | 0000 0000 0000 1000       | 0008h                  |
-| 0°C           | 0000 0000 0000 0000       | 0000h                  |
-| -0.5°C        | 1111 1111 1111 1000       | FFF8h                  |
-| -10.125°C     | 1111 1111 0101 1110       | FF5Eh                  |
-| -25.0625°C    | 1111 1110 0110 1111       | FE6Fh                  |
-| -55°C         | 1111 1100 1001 0000       | FC90h                  |
+| TEMPERATURE | DIGITAL OUTPUT (Binary) | DIGITAL OUTPUT (Hex) |
+| - | - | - |
+| +85°C* | 0000 0101 0101 0000 | 0550h |
+| +25.0625°C | 0000 0001 1001 0001 | 0191h |
+| +10.125°C | 0000 0000 1010 0010 | 00A2h |
+| +0.5°C | 0000 0000 0000 1000 | 0008h |
+| 0°C | 0000 0000 0000 0000 | 0000h |
+| -0.5°C | 1111 1111 1111 1000 | FFF8h |
+| -10.125°C | 1111 1111 0101 1110 | FF5Eh |
+| -25.0625°C | 1111 1110 0110 1111 | FE6Fh |
+| -55°C | 1111 1100 1001 0000 | FC90h |
 
 ## OPERATION-ALARM SIGNALING
 
@@ -106,9 +106,9 @@ After  the  DS1822-PAR  performs  a  temperature  conversion,  the  temperature 
 
 ## TH AND TL REGISTER FORMAT Figure 4
 
-| bit 7   | bit 6   | bit 5   | bit 4   | bit 3   | bit 2   | bit 1   | bit 0   |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| S       | 2 6     | 2 5     | 2 5     | 2 5     | 2 2     | 2 1     | 2 0     |
+| bit 7 | bit 6 | bit 5 | bit 4 | bit 3 | bit 2 | bit 1 | bit 0 |
+| - | - | - | - | - | - | - | - |
+| S | 2 6 | 2 5 | 2 5 | 2 5 | 2 2 | 2 1 | 2 0 |
 
 Only bits 11 through 4 of the temperature register are used in the TH and TL comparison since TH and TL are 8-bit registers. If the measured temperature is lower than or equal to TL or higher than or equal to TH, an alarm condition exists and an alarm flag is set inside the DS1822-PAR. This flag is updated after every temperature measurement; therefore, if the alarm condition goes away, the flag will be turned off after the next temperature conversion.
 
@@ -120,9 +120,9 @@ Each DS1822-PAR contains a unique 64-bit code (see Figure 5) stored in ROM. The 
 
 ## 64-BIT LASERED ROM CODE Figure 5
 
-| 8-BIT CRC   |     | 48-BIT SERIAL NUMBER   | 8-BIT FAMILY CODE (22h)   |
-|-------------|-----|------------------------|---------------------------|
-| MSB         | LSB | MSB LSB                | LSB MSB                   |
+| 8-BIT CRC |  | 48-BIT SERIAL NUMBER | 8-BIT FAMILY CODE (22h) |
+| - | - | - | - |
+| MSB | LSB | MSB LSB | LSB MSB |
 
 ## MEMORY
 
@@ -148,18 +148,18 @@ Byte  4  of  the  scratchpad  memory  contains  the  configuration  register,  w
 
 <!-- image -->
 
-|   bit 7 | bit 6   | bit 5   |   bit 4 |   bit 3 |   bit 2 |   bit 1 |   bit 0 |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-|       0 | R1      | R0      |       1 |       1 |       1 |       1 |       1 |
+| bit 7 | bit 6 | bit 5 | bit 4 | bit 3 | bit 2 | bit 1 | bit 0 |
+| - | - | - | - | - | - | - | - |
+| 0 | R1 | R0 | 1 | 1 | 1 | 1 | 1 |
 
 ## THERMOMETER RESOLUTION CONFIGURATION Table 3
 
-|   R1 |   R0 | Resolution   | Max Conversion Time   | Max Conversion Time   |
-|------|------|--------------|-----------------------|-----------------------|
-|    0 |    0 | 9-bit        | 93.75 ms              | (t CONV /8)           |
-|    0 |    1 | 10-bit       | 187.5 ms              | (t CONV /4)           |
-|    1 |    0 | 11-bit       | 375 ms                | (t CONV /2)           |
-|    1 |    1 | 12-bit       | 750 ms                | (t CONV )             |
+| R1 | R0 | Resolution | Max Conversion Time | Max Conversion Time |
+| - | - | - | - | - |
+| 0 | 0 | 9-bit | 93.75 ms | (t CONV /8) |
+| 0 | 1 | 10-bit | 187.5 ms | (t CONV /4) |
+| 1 | 0 | 11-bit | 375 ms | (t CONV /2) |
+| 1 | 1 | 12-bit | 750 ms | (t CONV ) |
 
 ## CRC GENERATION
 
@@ -255,15 +255,15 @@ This command recalls the alarm trigger values (TH and TL) and configuration data
 
 ## DS1822-PAR FUNCTION COMMAND SET Table 4
 
-| Command                        | Description                                                                              | Protocol                       | 1-Wire Bus Activity After Command is Issued        | Notes                          |
-|--------------------------------|------------------------------------------------------------------------------------------|--------------------------------|----------------------------------------------------|--------------------------------|
-| TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS                                                           | TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS                     | TEMPERATURE CONVERSIONCOMMANDS |
-| Convert T                      | Initiates temperature conversion.                                                        | 44h                            | None                                               | 1                              |
-| MEMORYCOMMANDS                 | MEMORYCOMMANDS                                                                           | MEMORYCOMMANDS                 | MEMORYCOMMANDS                                     | MEMORYCOMMANDS                 |
-| Read Scratchpad                | Reads the entire scratchpad including the CRC byte.                                      | BEh                            | DS1822-PAR transmits up to 9 data bytes to master. | 2                              |
-| Write Scratchpad               | Writes data into scratchpad bytes 2, 3, and 4 (T H , T L , and configuration registers). | 4Eh                            | Master transmits three data bytes to DS1822-PAR.   | 3                              |
-| Copy Scratchpad                | Copies T H , T L , and configuration register data from the scratchpad to EEPROM.        | 48h                            | None                                               | 1                              |
-| Recall E 2                     | Recalls T H , T L , and configuration register data from EEPROM to the scratchpad.       | B8h                            | DS1822-PAR transmits recall status to master.      |                                |
+| Command | Description | Protocol | 1-Wire Bus Activity After Command is Issued | Notes |
+| - | - | - | - | - |
+| TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS |
+| Convert T | Initiates temperature conversion. | 44h | None | 1 |
+| MEMORYCOMMANDS | MEMORYCOMMANDS | MEMORYCOMMANDS | MEMORYCOMMANDS | MEMORYCOMMANDS |
+| Read Scratchpad | Reads the entire scratchpad including the CRC byte. | BEh | DS1822-PAR transmits up to 9 data bytes to master. | 2 |
+| Write Scratchpad | Writes data into scratchpad bytes 2, 3, and 4 (T H , T L , and configuration registers). | 4Eh | Master transmits three data bytes to DS1822-PAR. | 3 |
+| Copy Scratchpad | Copies T H , T L , and configuration register data from the scratchpad to EEPROM. | 48h | None | 1 |
+| Recall E 2 | Recalls T H , T L , and configuration register data from EEPROM to the scratchpad. | B8h | DS1822-PAR transmits recall status to master. |  |
 
 ## NOTES:
 
@@ -351,42 +351,42 @@ Sample  1-Wire  subroutines  that  can  be  used  in  conjunction  with  AN74  c
 
 In this example there are multiple DS1822-PARs on the bus. The bus master initiates a temperature conversion in a specific DS1822-PAR and then reads its scratchpad and recalculates the CRC to verify the data.
 
-| MASTERMODE   | DATA (LSB FIRST)                   | COMMENTS                                                                                                                                                                                                                                                                      |
-|--------------|------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                    |
-| RX           | Presence                           | DS1822-PARs respond with presence pulse.                                                                                                                                                                                                                                      |
-| TX           | 55h                                | Master issues Match ROM command.                                                                                                                                                                                                                                              |
-| TX           | 64-bit ROMcode                     | Master sends DS1822-PAR ROM code.                                                                                                                                                                                                                                             |
-| TX           | 44h                                | Master issues Convert T command.                                                                                                                                                                                                                                              |
-| TX           | DQ line held high by strong pullup | Master applies strong pullup to DQ for the duration of the conversion (t conv ).                                                                                                                                                                                              |
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                    |
-| RX           | Presence                           | DS1822-PARs respond with presence pulse.                                                                                                                                                                                                                                      |
-| TX           | 55h                                | Master issues Match ROM command.                                                                                                                                                                                                                                              |
-| TX           | 64-bit ROMcode                     | Master sends DS1822-PAR ROM code.                                                                                                                                                                                                                                             |
-| TX           | BEh                                | Master issues Read Scratchpad command.                                                                                                                                                                                                                                        |
-| RX           | 9 data bytes                       | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first eight data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
+| MASTERMODE | DATA (LSB FIRST) | COMMENTS |
+| - | - | - |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS1822-PARs respond with presence pulse. |
+| TX | 55h | Master issues Match ROM command. |
+| TX | 64-bit ROMcode | Master sends DS1822-PAR ROM code. |
+| TX | 44h | Master issues Convert T command. |
+| TX | DQ line held high by strong pullup | Master applies strong pullup to DQ for the duration of the conversion (t conv ). |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS1822-PARs respond with presence pulse. |
+| TX | 55h | Master issues Match ROM command. |
+| TX | 64-bit ROMcode | Master sends DS1822-PAR ROM code. |
+| TX | BEh | Master issues Read Scratchpad command. |
+| RX | 9 data bytes | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first eight data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
 
 ## DS1822-PAR OPERATION EXAMPLE 2
 
 In this example there is only one DS1822-PAR on the bus. The master writes to the TH, TL, and configuration registers in the DS1822-PAR scratchpad and then reads the scratchpad and recalculates the CRC to verify the data. The master then copies the scratchpad contents to EEPROM.
 
-| MASTERMODE   | DATA (LSB FIRST)                   | COMMENTS                                                                                                                                                                                                                                                                      |
-|--------------|------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                    |
-| RX           | Presence                           | DS1822-PAR responds with presence pulse.                                                                                                                                                                                                                                      |
-| TX           | CCh                                | Master issues Skip ROM command.                                                                                                                                                                                                                                               |
-| TX           | 4Eh                                | Master issues Write Scratchpad command.                                                                                                                                                                                                                                       |
-| TX           | 3 data bytes                       | Master sends three data bytes to scratchpad (T H , T L , and config).                                                                                                                                                                                                         |
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                    |
-| RX           | Presence                           | DS1822-PAR responds with presence pulse.                                                                                                                                                                                                                                      |
-| TX           | CCh                                | Master issues Skip ROM command.                                                                                                                                                                                                                                               |
-| TX           | BEh                                | Master issues Read Scratchpad command.                                                                                                                                                                                                                                        |
-| RX           | 9 data bytes                       | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first eight data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                    |
-| RX           | Presence                           | DS1822-PAR responds with presence pulse.                                                                                                                                                                                                                                      |
-| TX           | CCh                                | Master issues Skip ROM command.                                                                                                                                                                                                                                               |
-| TX           | 48h                                | Master issues Copy Scratchpad command.                                                                                                                                                                                                                                        |
-| TX           | DQ line held high by strong pullup | Master applies strong pullup to DQ for at least 10 ms while copy operation is in progress.                                                                                                                                                                                    |
+| MASTERMODE | DATA (LSB FIRST) | COMMENTS |
+| - | - | - |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS1822-PAR responds with presence pulse. |
+| TX | CCh | Master issues Skip ROM command. |
+| TX | 4Eh | Master issues Write Scratchpad command. |
+| TX | 3 data bytes | Master sends three data bytes to scratchpad (T H , T L , and config). |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS1822-PAR responds with presence pulse. |
+| TX | CCh | Master issues Skip ROM command. |
+| TX | BEh | Master issues Read Scratchpad command. |
+| RX | 9 data bytes | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first eight data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS1822-PAR responds with presence pulse. |
+| TX | CCh | Master issues Skip ROM command. |
+| TX | 48h | Master issues Copy Scratchpad command. |
+| TX | DQ line held high by strong pullup | Master applies strong pullup to DQ for at least 10 ms while copy operation is in progress. |
 
 ## ABSOLUTE MAXIMUM RATINGS*
 
@@ -414,17 +414,17 @@ Reflow Oven Temperature
 
 ## DC ELECTRICAL CHARACTERISTICS (-55°C to +100°C; VPU = 3.0V to 5.5V)
 
-| PARAMETER             | SYMBOL   | CONDITION       |   MIN | TYP   | MAX   | UNITS   | NOTES   |
-|-----------------------|----------|-----------------|-------|-------|-------|---------|---------|
-| Pullup Supply Voltage | V PU     |                 |   3.0 |       | 5.5   | V       | 1, 2    |
-| Thermometer Error     | t ERR    | -10°C to +85°C  |       |       | ±2    | °C      | 3       |
-| Thermometer Error     |          | -55°C to +100°C |       |       | ±3    |         |         |
-| Input Logic Low       | V IL     |                 |  -0.3 |       | +0.8  | V       | 1, 4, 5 |
-| Input Logic High      | V IH     |                 |   3.0 |       | 5.5   | V       | 1, 6    |
-| Sink Current          | I L      | V I/O = 0.4V    |   4.0 |       |       | mA      | 1       |
-| Active Current        | I DQA    |                 |       | 1     | 1.5   | mA      | 7       |
-| DQ Input Current      | I DQ     |                 |       | 5     |       | µA      | 8       |
-| Drift                 |          |                 |       | ±0.2  |       | °C      | 9       |
+| PARAMETER | SYMBOL | CONDITION | MIN | TYP | MAX | UNITS | NOTES |
+| - | - | - | - | - | - | - | - |
+| Pullup Supply Voltage | V PU |  | 3.0 |  | 5.5 | V | 1, 2 |
+| Thermometer Error | t ERR | -10°C to +85°C |  |  | ±2 | °C | 3 |
+| Thermometer Error |  | -55°C to +100°C |  |  | ±3 |  |  |
+| Input Logic Low | V IL |  | -0.3 |  | +0.8 | V | 1, 4, 5 |
+| Input Logic High | V IH |  | 3.0 |  | 5.5 | V | 1, 6 |
+| Sink Current | I L | V I/O = 0.4V | 4.0 |  |  | mA | 1 |
+| Active Current | I DQA |  |  | 1 | 1.5 | mA | 7 |
+| DQ Input Current | I DQ |  |  | 5 |  | µA | 8 |
+| Drift |  |  |  | ±0.2 |  | °C | 9 |
 
 ## NOTES:
 
@@ -442,31 +442,31 @@ Reflow Oven Temperature
 
 (-55°C to +100°C; VPU = 3.0V to 5.5V)
 
-| PARAMETER             | SYMBOL   | CONDITION      | MIN   |   TYP |   MAX | UNITS   |
-|-----------------------|----------|----------------|-------|-------|-------|---------|
-| NV Write Cycle Time   | t wr     |                |       |     2 |    10 | ms      |
-| EEPROM Writes         | N EEWR   | -55°C to +55°C | 50k   |       |       | writes  |
-| EEPROM Data Retention | t EEDR   | -55°C to +55°C | 10    |       |       | years   |
+| PARAMETER | SYMBOL | CONDITION | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| NV Write Cycle Time | t wr |  |  | 2 | 10 | ms |
+| EEPROM Writes | N EEWR | -55°C to +55°C | 50k |  |  | writes |
+| EEPROM Data Retention | t EEDR | -55°C to +55°C | 10 |  |  | years |
 
 ## AC ELECTRICAL CHARACTERISTICS: (-55°C to +100°C; VPU = 3.0V to 5.5V)
 
-| PARAMETER                   | SYMBOL   | CONDITION                      |   MIN | TYP   |   MAX | UNITS   | NOTES   |
-|-----------------------------|----------|--------------------------------|-------|-------|-------|---------|---------|
-| Temperature Conversion Time | t CONV   | 9-bit resolution               |       |       | 93.75 | ms      | 1       |
-| Temperature Conversion Time | t CONV   | 10-bit resolution              |       |       | 187.5 | ms      | 1       |
-| Temperature Conversion Time | t CONV   | 11-bit resolution              |       |       |   375 | ms      | 1       |
-| Temperature Conversion Time | t CONV   | 12-bit resolution              |       |       |   750 | ms      | 1       |
-| Time to Strong Pullup On    | t SPON   | Start Convert T Command Issued |       |       |    10 | µs      |         |
-| Time Slot                   | t SLOT   |                                |    60 |       |   120 | µs      | 1       |
-| Recovery Time               | t REC    |                                |     1 |       |       | µs      | 1       |
-| Write 0 Low Time            | r LOW0   |                                |    60 |       |   120 | µs      | 1       |
-| Write 1 Low Time            | t LOW1   |                                |     1 |       |    15 | µs      | 1       |
-| Read Data Valid             | t RDV    |                                |       |       |    15 | µs      | 1       |
-| Reset Time High             | t RSTH   |                                |   480 |       |       | µs      | 1       |
-| Reset Time Low              | t RSTL   |                                |   480 |       |   960 | µs      | 1,2     |
-| Presence Detect High        | t PDHIGH |                                |    15 |       |    60 | µs      | 1       |
-| Presence Detect Low         | t PDLOW  |                                |    60 |       |   240 | µs      | 1       |
-| Capacitance                 | C IN/OUT |                                |       |       |    25 | pF      |         |
+| PARAMETER | SYMBOL | CONDITION | MIN | TYP | MAX | UNITS | NOTES |
+| - | - | - | - | - | - | - | - |
+| Temperature Conversion Time | t CONV | 9-bit resolution |  |  | 93.75 | ms | 1 |
+| Temperature Conversion Time | t CONV | 10-bit resolution |  |  | 187.5 | ms | 1 |
+| Temperature Conversion Time | t CONV | 11-bit resolution |  |  | 375 | ms | 1 |
+| Temperature Conversion Time | t CONV | 12-bit resolution |  |  | 750 | ms | 1 |
+| Time to Strong Pullup On | t SPON | Start Convert T Command Issued |  |  | 10 | µs |  |
+| Time Slot | t SLOT |  | 60 |  | 120 | µs | 1 |
+| Recovery Time | t REC |  | 1 |  |  | µs | 1 |
+| Write 0 Low Time | r LOW0 |  | 60 |  | 120 | µs | 1 |
+| Write 1 Low Time | t LOW1 |  | 1 |  | 15 | µs | 1 |
+| Read Data Valid | t RDV |  |  |  | 15 | µs | 1 |
+| Reset Time High | t RSTH |  | 480 |  |  | µs | 1 |
+| Reset Time Low | t RSTL |  | 480 |  | 960 | µs | 1,2 |
+| Presence Detect High | t PDHIGH |  | 15 |  | 60 | µs | 1 |
+| Presence Detect Low | t PDLOW |  | 60 |  | 240 | µs | 1 |
+| Capacitance | C IN/OUT |  |  |  | 25 | pF |  |
 
 ## NOTES:
 

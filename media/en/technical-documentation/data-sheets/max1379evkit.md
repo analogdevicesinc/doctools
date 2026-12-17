@@ -7,20 +7,20 @@ The MAX1379 EV kit PCB comes with a MAX1379ATP+ installed.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX1379EVKIT+ | EV Kit |
 
-| DESIGNATION                                         |   QTY | DESCRIPTION                                                            |
-|-----------------------------------------------------|-------|------------------------------------------------------------------------|
-| AIN1A_BNC, AIN1B_BNC, AIN2A_BNC, AIN2B_BNC          |     4 | 75 Ω BNC female jacks, 4-pin                                           |
-| AVDD, AGND, DVDD, DGND                              |     4 | Uninsulated banana jacks                                               |
-| C1, C2, C10, C11                                    |     4 | 0.001µF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H102J      |
-| C3, C6, C12                                         |     3 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103K      |
-| C4, C7, C13, C15, C18, C21, C23, C26, C31, C32, C37 |    11 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K    |
-| C5                                                  |     1 | 4.7µF ±10%, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ475KG |
-| C8, C14, C16, C19, C24, C25, C29, C33, C35, C38     |    10 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K     |
-| C9, C22, C27, C30, C39, C110, C112, C114            |     8 | 10µF ±20%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106M        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AIN1A_BNC, AIN1B_BNC, AIN2A_BNC, AIN2B_BNC | 4 | 75 Ω BNC female jacks, 4-pin |
+| AVDD, AGND, DVDD, DGND | 4 | Uninsulated banana jacks |
+| C1, C2, C10, C11 | 4 | 0.001µF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H102J |
+| C3, C6, C12 | 3 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103K |
+| C4, C7, C13, C15, C18, C21, C23, C26, C31, C32, C37 | 11 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C104K |
+| C5 | 1 | 4.7µF ±10%, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ475KG |
+| C8, C14, C16, C19, C24, C25, C29, C33, C35, C38 | 10 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K |
+| C9, C22, C27, C30, C39, C110, C112, C114 | 8 | 10µF ±20%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106M |
 
 Windows and Vista are registered trademarks of Microsoft Corp.
 
@@ -43,76 +43,76 @@ Features
 
 ## Component List
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                         |
-|---------------------------------------|-------|---------------------------------------------------------------------|
-| C17, C36, C40                         |     3 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K      |
-| C20, C28, C34, C111                   |     4 | 100pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101J     |
-| C41                                   |     1 | 22µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226K     |
-| C42                                   |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
-| C43, C44, C45, C57, C58, C61          |     0 | Not installed, capacitors (0603)                                    |
-| C46, C47                              |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J      |
-| C48, C59, C64-C78, C80-C99, C101-C104 |    41 | 0.01µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608C0G1E103J   |
-| C49                                   |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M     |
-| C50-C55, C60, C62, C63                |     9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C17, C36, C40 | 3 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K |
+| C20, C28, C34, C111 | 4 | 100pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H101J |
+| C41 | 1 | 22µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226K |
+| C42 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C43, C44, C45, C57, C58, C61 | 0 | Not installed, capacitors (0603) |
+| C46, C47 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C48, C59, C64-C78, C80-C99, C101-C104 | 41 | 0.01µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608C0G1E103J |
+| C49 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M |
+| C50-C55, C60, C62, C63 | 9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
 
 1
 
 ## MAX1379 Evaluation Kit
 
-| DESIGNATION                                                                                                 |   QTY | DESCRIPTION                                                     |
-|-------------------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------|
-| C79                                                                                                         |     1 | 22µF ±20%, 6.3V X7R ceramic capacitor (1206) TDK C3216X7R0J226M |
-| C100                                                                                                        |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106M |
-| C115-C118                                                                                                   |     0 | Not installed, capacitors (0603)                                |
-| D9                                                                                                          |     1 | Zener diode, 6.2V, 500mW Diodes, Inc. ZMM5234B-7                |
-| J1                                                                                                          |     1 | USB type-B right-angle female receptacle                        |
-| J2                                                                                                          |     0 | 14-pin dual-row header (2 x 7) (Not installed)                  |
-| J1A, JAIN1A, JSEL, JS/D, JCS, JCNVST, JOP1-, JOP2-, JSCLK, JU/B, J2A, JAIN2A, JREFSEL, JREF, JU20, J1B, J2B |    17 | 3-pin headers                                                   |
-| JAIN1B, JAIN2B                                                                                              |     2 | 4-pin headers                                                   |
-| JUAVDD, JDVDD                                                                                               |     2 | 2-pin headers                                                   |
-| L1, L2                                                                                                      |     2 | Ferrite beads, 30 Ω (0603)                                      |
-| L3-L6                                                                                                       |     4 | Ferrite beads, 220 Ω (0805) Murata BLM21PG221SN1D               |
-| L7                                                                                                          |     1 | Ferrite bead, 100 Ω (0603) TDK MPZ1608S101ATAH0                 |
-| P1                                                                                                          |     1 | 10-pin dual-row header (2 x 5)                                  |
-| R1, R2, R20, R23                                                                                            |     4 | 49.9 Ω ±1% resistors (0805)                                     |
-| R3-R9, R12, R14-R17, R21, R22, R25, R35                                                                     |    16 | 1k Ω ±1% resistors (0805)                                       |
-| R10, R11, R13, R24                                                                                          |     4 | 12 Ω ±5% resistors (0805)                                       |
-| R18, R19                                                                                                    |     2 | 100 Ω ±5% resistors (0805)                                      |
-| R26, R27, R36, R37, R38                                                                                     |     5 | 10k Ω ±5% resistors (0603)                                      |
-| R28, R30, R49                                                                                               |     0 | Not installed, resistors (0603)                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C79 | 1 | 22µF ±20%, 6.3V X7R ceramic capacitor (1206) TDK C3216X7R0J226M |
+| C100 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106M |
+| C115-C118 | 0 | Not installed, capacitors (0603) |
+| D9 | 1 | Zener diode, 6.2V, 500mW Diodes, Inc. ZMM5234B-7 |
+| J1 | 1 | USB type-B right-angle female receptacle |
+| J2 | 0 | 14-pin dual-row header (2 x 7) (Not installed) |
+| J1A, JAIN1A, JSEL, JS/D, JCS, JCNVST, JOP1-, JOP2-, JSCLK, JU/B, J2A, JAIN2A, JREFSEL, JREF, JU20, J1B, J2B | 17 | 3-pin headers |
+| JAIN1B, JAIN2B | 2 | 4-pin headers |
+| JUAVDD, JDVDD | 2 | 2-pin headers |
+| L1, L2 | 2 | Ferrite beads, 30 Ω (0603) |
+| L3-L6 | 4 | Ferrite beads, 220 Ω (0805) Murata BLM21PG221SN1D |
+| L7 | 1 | Ferrite bead, 100 Ω (0603) TDK MPZ1608S101ATAH0 |
+| P1 | 1 | 10-pin dual-row header (2 x 5) |
+| R1, R2, R20, R23 | 4 | 49.9 Ω ±1% resistors (0805) |
+| R3-R9, R12, R14-R17, R21, R22, R25, R35 | 16 | 1k Ω ±1% resistors (0805) |
+| R10, R11, R13, R24 | 4 | 12 Ω ±5% resistors (0805) |
+| R18, R19 | 2 | 100 Ω ±5% resistors (0805) |
+| R26, R27, R36, R37, R38 | 5 | 10k Ω ±5% resistors (0603) |
+| R28, R30, R49 | 0 | Not installed, resistors (0603) |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                              |
-|------------------------------|-------|----------------------------------------------------------|
-| R29, R31, R32, R33, R50, R51 |     6 | 33 Ω ±5% resistors (0603)                                |
-| R34                          |     1 | 10 Ω ±5% resistor (0603)                                 |
-| R41, R42                     |     2 | 27 Ω ±5% resistors (0603)                                |
-| R43, R54, R55                |     3 | 1.5k Ω ±1% resistors (0603)                              |
-| R44                          |     1 | 300k Ω ±5% resistor (0603)                               |
-| R45                          |     1 | 680k Ω ±5% resistor (0603)                               |
-| R46, R47, R48                |     3 | 1M Ω ±1% resistors (0603)                                |
-| R56                          |     1 | 100k Ω ±5% resistor (0603)                               |
-| RN1-RN5                      |     5 | Resistor networks, 8-pin, 33 Ω                           |
-| RN6                          |     1 | Resistor network, 16-pin, 10k Ω                          |
-| RN7-RN11                     |     5 | Resistor networks, 16-pin, 33 Ω                          |
-| RN12                         |     1 | Resistor network, 16-pin, 2.2k Ω                         |
-| RN13                         |     1 | Resistor network, 8-pin, 1k Ω                            |
-| S1                           |     1 | 4-position DIP switch                                    |
-| U1                           |     1 | Dual-channel, 12-bit ADC (20 TQFN-EP*) Maxim MAX1379ATP+ |
-| U2, U3, U5, U6               |     4 | 16-bit accurate op amps (8 SO) Maxim MAX4430ESA+         |
-| U7                           |     1 | 1.6V LDO regulator (8 TDFN) Maxim MAX1976AETA160+        |
-| U8                           |     1 | Controller                                               |
-| U9                           |     1 | 256kword flash memory (48 TSOP)                          |
-| U10                          |     1 | 64Mb SDRAM (54 TSOP)                                     |
-| U12, U13                     |     2 | 2-input positive-OR gates (5 SOT23)                      |
-| U14                          |     0 | Not installed (8 SO)                                     |
-| Y2                           |     1 | 12MHz crystal                                            |
-| Y3                           |     1 | 32.768kHz crystal                                        |
-| -                            |    20 | Shunts                                                   |
-| -                            |     1 | PCB: MAX1379 Evaluation Kit+                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R29, R31, R32, R33, R50, R51 | 6 | 33 Ω ±5% resistors (0603) |
+| R34 | 1 | 10 Ω ±5% resistor (0603) |
+| R41, R42 | 2 | 27 Ω ±5% resistors (0603) |
+| R43, R54, R55 | 3 | 1.5k Ω ±1% resistors (0603) |
+| R44 | 1 | 300k Ω ±5% resistor (0603) |
+| R45 | 1 | 680k Ω ±5% resistor (0603) |
+| R46, R47, R48 | 3 | 1M Ω ±1% resistors (0603) |
+| R56 | 1 | 100k Ω ±5% resistor (0603) |
+| RN1-RN5 | 5 | Resistor networks, 8-pin, 33 Ω |
+| RN6 | 1 | Resistor network, 16-pin, 10k Ω |
+| RN7-RN11 | 5 | Resistor networks, 16-pin, 33 Ω |
+| RN12 | 1 | Resistor network, 16-pin, 2.2k Ω |
+| RN13 | 1 | Resistor network, 8-pin, 1k Ω |
+| S1 | 1 | 4-position DIP switch |
+| U1 | 1 | Dual-channel, 12-bit ADC (20 TQFN-EP*) Maxim MAX1379ATP+ |
+| U2, U3, U5, U6 | 4 | 16-bit accurate op amps (8 SO) Maxim MAX4430ESA+ |
+| U7 | 1 | 1.6V LDO regulator (8 TDFN) Maxim MAX1976AETA160+ |
+| U8 | 1 | Controller |
+| U9 | 1 | 256kword flash memory (48 TSOP) |
+| U10 | 1 | 64Mb SDRAM (54 TSOP) |
+| U12, U13 | 2 | 2-input positive-OR gates (5 SOT23) |
+| U14 | 0 | Not installed (8 SO) |
+| Y2 | 1 | 12MHz crystal |
+| Y3 | 1 | 32.768kHz crystal |
+| - | 20 | Shunts |
+| - | 1 | PCB: MAX1379 Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -120,23 +120,23 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes, Inc.                           | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX1379 when contacting these component suppliers.
 
 ## MAX1379 EV Kit Files
 
-| FILE        | DESCRIPTION                                |
-|-------------|--------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | INSTALL.EXE | Installs the EV kit files on your computer |
-| MAX1379.EXE | Application program                        |
-| LIBUSB.INF  | USB device driver file                     |
-| UNINST.INI  | Uninstalls the EV kit software             |
+| MAX1379.EXE | Application program |
+| LIBUSB.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -283,30 +283,30 @@ Set the jumpers according to Table 4 to bypass the onboard input buffers.
 
 ## Table 1. MAX1379 EV Kit Jumper Descriptions
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                  |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------|
-| JREFSEL  | 1-2              | Connects the external REFSEL signal to the on-board REFSEL pad                                                               |
-| JREFSEL  | 2-3*             | MAX1379 REFSEL signal connected to the on-board controller                                                                   |
-| JU/B     | 1-2*             | MAX1379 U /B signal connected to the on-board controller                                                                     |
-| JU/B     | 2-3              | Connects the external U /B signal to the on-board U/B pad                                                                    |
-| JDVDD    | 1-2*             | Connects the power from the DVDD connector to the on-board controller                                                        |
-| JDVDD    | Open             | Disconnects the power to the on-board controller                                                                             |
-| JSCLK    | 1-2*             | MAX1379 SCLK signal connected to the on-board controller                                                                     |
-| JSCLK    | 2-3              | Connects the external SCLK signal to the on-board SCLK pad                                                                   |
-| JCNVST   | 1-2*             | MAX1379 CNVST signal connected to the on-board controller                                                                    |
-| JCNVST   | 2-3              | Connects the external CNVST signal to the on-board CNVST pad                                                                 |
-| JCS      | 1-2*             | MAX1379 CS signal connected to ground                                                                                        |
-| JCS      | 2-3              | Connects the external CS signal to the on-board CS pad                                                                       |
-| JS/D     | 1-2              | Connects the external S/ D signal to the on-board S/ D pad                                                                   |
-| JS/D     | 2-3*             | MAX1379 S/ D signal connected to the on-board controller                                                                     |
-| JSEL     | 1-2              | Connects the external SEL signal to the on-board SEL pad                                                                     |
-| JSEL     | 2-3*             | MAX1379 SEL signal connected to the on-board controller                                                                      |
-| J1A      | 1-2*             | Connects the signal from the AIN1A_ BNC connector to the noninverting input of the input buffer (U2) through a 1k Ω resistor |
-| J1A      | 2-3              | Connects the noninverting input of the input buffer (U2) to ground through a 1k Ω resistor                                   |
-| JAIN1A   | 1-2*             | Connects the output of the input buffer (U2) to the AIN1A input of the MAX1379                                               |
-| JAIN1A   | 2-3              | Connects the signal from the AIN1A_BNC connector to the AIN1A input of the MAX1379                                           |
-| J1B      | 1-2              | Connects the signal from the AIN1B_BNC connector to the noninverting input of the input buffer (U3) through a 1k Ω resistor  |
-| J1B      | 2-3*             | Connects the noninverting input of the input buffer (U3) to ground through a 1k Ω resistor                                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JREFSEL | 1-2 | Connects the external REFSEL signal to the on-board REFSEL pad |
+| JREFSEL | 2-3* | MAX1379 REFSEL signal connected to the on-board controller |
+| JU/B | 1-2* | MAX1379 U /B signal connected to the on-board controller |
+| JU/B | 2-3 | Connects the external U /B signal to the on-board U/B pad |
+| JDVDD | 1-2* | Connects the power from the DVDD connector to the on-board controller |
+| JDVDD | Open | Disconnects the power to the on-board controller |
+| JSCLK | 1-2* | MAX1379 SCLK signal connected to the on-board controller |
+| JSCLK | 2-3 | Connects the external SCLK signal to the on-board SCLK pad |
+| JCNVST | 1-2* | MAX1379 CNVST signal connected to the on-board controller |
+| JCNVST | 2-3 | Connects the external CNVST signal to the on-board CNVST pad |
+| JCS | 1-2* | MAX1379 CS signal connected to ground |
+| JCS | 2-3 | Connects the external CS signal to the on-board CS pad |
+| JS/D | 1-2 | Connects the external S/ D signal to the on-board S/ D pad |
+| JS/D | 2-3* | MAX1379 S/ D signal connected to the on-board controller |
+| JSEL | 1-2 | Connects the external SEL signal to the on-board SEL pad |
+| JSEL | 2-3* | MAX1379 SEL signal connected to the on-board controller |
+| J1A | 1-2* | Connects the signal from the AIN1A_ BNC connector to the noninverting input of the input buffer (U2) through a 1k Ω resistor |
+| J1A | 2-3 | Connects the noninverting input of the input buffer (U2) to ground through a 1k Ω resistor |
+| JAIN1A | 1-2* | Connects the output of the input buffer (U2) to the AIN1A input of the MAX1379 |
+| JAIN1A | 2-3 | Connects the signal from the AIN1A_BNC connector to the AIN1A input of the MAX1379 |
+| J1B | 1-2 | Connects the signal from the AIN1B_BNC connector to the noninverting input of the input buffer (U3) through a 1k Ω resistor |
+| J1B | 2-3* | Connects the noninverting input of the input buffer (U3) to ground through a 1k Ω resistor |
 
 *Default position.
 
@@ -318,42 +318,42 @@ Set the jumpers according to Table 4 to bypass the onboard input buffers.
 
 Table 1. MAX1379 EV Kit Jumper Descriptions (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                 |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| JAIN1B   | 1-2              | Connects the output of the input buffer (U3) to the AIN1B input of the MAX1379                                              |
-| JAIN1B   | 1-3*             | Connects the AIN1B input of the MAX1379 to ground                                                                           |
-| JAIN1B   | 1-4              | Connects the signal from the AIN1B_BNC connector to the AIN1B input of the MAX1379                                          |
-| JOP1-    | 1-2              | Connects the inverting input of the input buffer (U3) to ground through a 1k Ω resistor                                     |
-| JOP1-    | 2-3*             | Connects the signal from the AIN1A_BNC connector to the inverting input of the input buffer (U3) through a 1k Ω resistor    |
-| J2A      | 1-2*             | Connects the signal from the AIN2A_BNC connector to the noninverting input of the input buffer (U5) through a 1k Ω resistor |
-| J2A      | 2-3              | Connects the noninverting input of the input buffer (U5) to ground through a 1k Ω resistor                                  |
-| JAIN2A   | 1-2*             | Connects the output of the input buffer (U5) to the AIN2A input of the MAX1379                                              |
-| JAIN2A   | 2-3              | Connects the signal from the AIN2A_BNC connector to the AIN2A input of the MAX1379                                          |
-| J2B      | 1-2*             | Connects the signal from the AIN2B_BNC connector to the noninverting input of the input buffer (U6) through a 1k Ω resistor |
-| J2B      | 2-3              | Connects the noninverting input of the input buffer (U6) to ground through a 1k Ω resistor                                  |
-| JAIN2B   | 1-2*             | Connects the output of the input buffer (U6) to the AIN2B input of the MAX1379                                              |
-| JAIN2B   | 1-3              | Connects the AIN2B input of the MAX1379 to ground                                                                           |
-| JAIN2B   | 1-4              | Connects the signal from the AIN2B_BNC connector to the AIN2B input of the MAX1379                                          |
-| JOP2-    | 1-2*             | Connects the inverting input of the input buffer (U6) to ground through a 1k Ω resistor                                     |
-| JOP2-    | 2-3              | Connects the signal from the AIN2A_BNC connector to the inverting input of the input buffer (U6) through a 1k Ω resistor    |
-| JREF     | 1-2              | Connects the REF input of the MAX1379 to AVDD                                                                               |
-| JREF     | 2-3*             | Connects the external reference voltage to the on-board REF pad                                                             |
-| JUAVDD   | 1-2*             | Connects the power from the AVDD connector to the MAX1379                                                                   |
-| JUAVDD   | Open             | Disconnects the power to the MAX1379                                                                                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JAIN1B | 1-2 | Connects the output of the input buffer (U3) to the AIN1B input of the MAX1379 |
+| JAIN1B | 1-3* | Connects the AIN1B input of the MAX1379 to ground |
+| JAIN1B | 1-4 | Connects the signal from the AIN1B_BNC connector to the AIN1B input of the MAX1379 |
+| JOP1- | 1-2 | Connects the inverting input of the input buffer (U3) to ground through a 1k Ω resistor |
+| JOP1- | 2-3* | Connects the signal from the AIN1A_BNC connector to the inverting input of the input buffer (U3) through a 1k Ω resistor |
+| J2A | 1-2* | Connects the signal from the AIN2A_BNC connector to the noninverting input of the input buffer (U5) through a 1k Ω resistor |
+| J2A | 2-3 | Connects the noninverting input of the input buffer (U5) to ground through a 1k Ω resistor |
+| JAIN2A | 1-2* | Connects the output of the input buffer (U5) to the AIN2A input of the MAX1379 |
+| JAIN2A | 2-3 | Connects the signal from the AIN2A_BNC connector to the AIN2A input of the MAX1379 |
+| J2B | 1-2* | Connects the signal from the AIN2B_BNC connector to the noninverting input of the input buffer (U6) through a 1k Ω resistor |
+| J2B | 2-3 | Connects the noninverting input of the input buffer (U6) to ground through a 1k Ω resistor |
+| JAIN2B | 1-2* | Connects the output of the input buffer (U6) to the AIN2B input of the MAX1379 |
+| JAIN2B | 1-3 | Connects the AIN2B input of the MAX1379 to ground |
+| JAIN2B | 1-4 | Connects the signal from the AIN2B_BNC connector to the AIN2B input of the MAX1379 |
+| JOP2- | 1-2* | Connects the inverting input of the input buffer (U6) to ground through a 1k Ω resistor |
+| JOP2- | 2-3 | Connects the signal from the AIN2A_BNC connector to the inverting input of the input buffer (U6) through a 1k Ω resistor |
+| JREF | 1-2 | Connects the REF input of the MAX1379 to AVDD |
+| JREF | 2-3* | Connects the external reference voltage to the on-board REF pad |
+| JUAVDD | 1-2* | Connects the power from the AVDD connector to the MAX1379 |
+| JUAVDD | Open | Disconnects the power to the MAX1379 |
 
 *Default position.
 
 ## Table 2. Jumper Settings for True-Differential or Single-Ended Signal Measurement
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                 |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| J1A      | 1-2              | Connects the signal from the AIN1A_BNC connector to the noninverting input of the input buffer (U2) through a 1k Ω resistor |
-| JAIN1A   | 1-2              | Connects the output of the input buffer (U2) to the AIN1A input of the MAX1379                                              |
-| J1B      | 1-2              | Connects the signal from the AIN1B_BNC connector to the noninverting input of the input buffer (U3) through a 1k Ω resistor |
-| JAIN1B   | 1-2              | Connects the output of the input buffer (U3) to the AIN1B input of the MAX1379                                              |
-| JOP1-    | 1-2              | Connects the inverting input of the input buffer (U3) to ground through a 1k Ω resistor                                     |
-| J2A      | 1-2              | Connects the signal from the AIN2A_BNC connector to the noninverting input of the input buffer (U5) through a 1k Ω resistor |
-| JAIN2A   | 1-2              | Connects the output of the input buffer (U5) to the AIN2A input of the MAX1379                                              |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1A | 1-2 | Connects the signal from the AIN1A_BNC connector to the noninverting input of the input buffer (U2) through a 1k Ω resistor |
+| JAIN1A | 1-2 | Connects the output of the input buffer (U2) to the AIN1A input of the MAX1379 |
+| J1B | 1-2 | Connects the signal from the AIN1B_BNC connector to the noninverting input of the input buffer (U3) through a 1k Ω resistor |
+| JAIN1B | 1-2 | Connects the output of the input buffer (U3) to the AIN1B input of the MAX1379 |
+| JOP1- | 1-2 | Connects the inverting input of the input buffer (U3) to ground through a 1k Ω resistor |
+| J2A | 1-2 | Connects the signal from the AIN2A_BNC connector to the noninverting input of the input buffer (U5) through a 1k Ω resistor |
+| JAIN2A | 1-2 | Connects the output of the input buffer (U5) to the AIN2A input of the MAX1379 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -361,41 +361,41 @@ Table 1. MAX1379 EV Kit Jumper Descriptions (continued)
 
 ## Table 2. Jumper Settings for True-Differential or Single-Ended Signal Measurement (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                 |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| J2B      | 1-2              | Connects the signal from the AIN2B_BNC connector to the noninverting input of the input buffer (U6) through a 1k Ω resistor |
-| JAIN2B   | 1-2              | Connects the output of the input buffer (U6) to the AIN2B input of the MAX1379                                              |
-| JOP2-    | 1-2              | Connects the inverting input of the input buffer (U6) to ground through a 1k Ω resistor                                     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J2B | 1-2 | Connects the signal from the AIN2B_BNC connector to the noninverting input of the input buffer (U6) through a 1k Ω resistor |
+| JAIN2B | 1-2 | Connects the output of the input buffer (U6) to the AIN2B input of the MAX1379 |
+| JOP2- | 1-2 | Connects the inverting input of the input buffer (U6) to ground through a 1k Ω resistor |
 
 ## Table 3. Jumper Settings for Single-Ended Signal Generated Differential Signal Measurement
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                 |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| J1A      | 1-2              | Connects the signal from the AIN1A_BNC connector to the noninverting input of the input buffer (U2) through a 1k Ω resistor |
-| JAIN1A   | 1-2              | Connects the output of the input buffer (U2) to the AIN1A input of the MAX1379                                              |
-| J1B      | 2-3              | Connects the noninverting input of the input buffer (U3) to ground through a 1k Ω resistor                                  |
-| JAIN1B   | 1-2              | Connects the output of the input buffer (U3) to the AIN1B input of the MAX1379                                              |
-| JOP1-    | 2-3              | Connects the signal from the AIN1A_BNC connector to the inverting input of the input buffer (U3) through a 1k Ω resistor    |
-| J2A      | 1-2              | Connects the signal from the AIN2A_BNC connector to the noninverting input of the input buffer (U5) through a 1k Ω resistor |
-| JAIN2A   | 1-2              | Connects the output of the input buffer (U5) to the AIN2A input of the MAX1379                                              |
-| J2B      | 2-3              | Connects the noninverting input of the input buffer (U6) to ground through a 1k Ω resistor                                  |
-| JAIN2B   | 1-2              | Connects the output of the input buffer (U6) to the AIN2B input of the MAX1379                                              |
-| JOP2-    | 2-3              | Connects the signal from the AIN2A_BNC connector to the inverting input of the input buffer (U6) through a 1k Ω resistor    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1A | 1-2 | Connects the signal from the AIN1A_BNC connector to the noninverting input of the input buffer (U2) through a 1k Ω resistor |
+| JAIN1A | 1-2 | Connects the output of the input buffer (U2) to the AIN1A input of the MAX1379 |
+| J1B | 2-3 | Connects the noninverting input of the input buffer (U3) to ground through a 1k Ω resistor |
+| JAIN1B | 1-2 | Connects the output of the input buffer (U3) to the AIN1B input of the MAX1379 |
+| JOP1- | 2-3 | Connects the signal from the AIN1A_BNC connector to the inverting input of the input buffer (U3) through a 1k Ω resistor |
+| J2A | 1-2 | Connects the signal from the AIN2A_BNC connector to the noninverting input of the input buffer (U5) through a 1k Ω resistor |
+| JAIN2A | 1-2 | Connects the output of the input buffer (U5) to the AIN2A input of the MAX1379 |
+| J2B | 2-3 | Connects the noninverting input of the input buffer (U6) to ground through a 1k Ω resistor |
+| JAIN2B | 1-2 | Connects the output of the input buffer (U6) to the AIN2B input of the MAX1379 |
+| JOP2- | 2-3 | Connects the signal from the AIN2A_BNC connector to the inverting input of the input buffer (U6) through a 1k Ω resistor |
 
 ## Table 4. Jumper Settings for Bypassing the Input On-Board Buffers
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                |
-|----------|------------------|--------------------------------------------------------------------------------------------|
-| J1A      | 2-3              | Connects the noninverting input of the input buffer (U2) to ground through a 1k Ω resisto  |
-| JAIN1A   | 2-3              | Connects the signal from the AIN1A_BNC connector to the AIN1A input of the MAX1379         |
-| J1B      | 2-3              | Connects the noninverting input of the input buffer (U3) to ground through a 1k Ω resistor |
-| JAIN1B   | 1-4              | Connects the signal from the AIN1B_BNC connector to the AIN1B input of the MAX1379         |
-| JOP1-    | 1-2              | Connects the inverting input of the input buffer (U3) to ground through a 1k Ω resistor    |
-| J2A      | 2-3              | Connects the noninverting input of the input buffer (U5) to ground through a 1k Ω resistor |
-| JAIN2A   | 2-3              | Connects the signal from the AIN2A_BNC connector to the AIN2A input of the MAX1379         |
-| J2B      | 2-3              | Connects the noninverting input of the input buffer (U6) to ground through a 1k Ω resistor |
-| JAIN2B   | 1-4              | Connects the signal from the AIN2B_BNC connector to the AIN2B input of the MAX1379         |
-| JOP2-    | 1-2              | Connects the inverting input of the input buffer (U6) to ground through a 1k Ω resistor    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1A | 2-3 | Connects the noninverting input of the input buffer (U2) to ground through a 1k Ω resisto |
+| JAIN1A | 2-3 | Connects the signal from the AIN1A_BNC connector to the AIN1A input of the MAX1379 |
+| J1B | 2-3 | Connects the noninverting input of the input buffer (U3) to ground through a 1k Ω resistor |
+| JAIN1B | 1-4 | Connects the signal from the AIN1B_BNC connector to the AIN1B input of the MAX1379 |
+| JOP1- | 1-2 | Connects the inverting input of the input buffer (U3) to ground through a 1k Ω resistor |
+| J2A | 2-3 | Connects the noninverting input of the input buffer (U5) to ground through a 1k Ω resistor |
+| JAIN2A | 2-3 | Connects the signal from the AIN2A_BNC connector to the AIN2A input of the MAX1379 |
+| J2B | 2-3 | Connects the noninverting input of the input buffer (U6) to ground through a 1k Ω resistor |
+| JAIN2B | 1-4 | Connects the signal from the AIN2B_BNC connector to the AIN2B input of the MAX1379 |
+| JOP2- | 1-2 | Connects the inverting input of the input buffer (U6) to ground through a 1k Ω resistor |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

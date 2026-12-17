@@ -88,17 +88,17 @@ Absolute Maximum Ratings...................................9
 
 3/2025-Revision 0: Initial Version
 
-| Thermal Resistance...........................................      | 9   |
-|--------------------------------------------------------------------|-----|
-| Explanation of Test Levels..................................9      |     |
-| Outgas Testing...................................................  | 9   |
-| Radiation Features...........................................10    |     |
-| Electrostatic Discharge (ESD) Ratings.............10               |     |
-| ESD Caution.....................................................10 |     |
-| Pin Configuration and Function Descriptions.......11               |     |
-| Typical Performance Characteristics...................13           |     |
-| Outline Dimensions.............................................    | 14  |
-| Ordering Guide.................................................14  |     |
+| Thermal Resistance........................................... | 9 |
+| - | - |
+| Explanation of Test Levels..................................9 |  |
+| Outgas Testing................................................... | 9 |
+| Radiation Features...........................................10 |  |
+| Electrostatic Discharge (ESD) Ratings.............10 |  |
+| ESD Caution.....................................................10 |  |
+| Pin Configuration and Function Descriptions.......11 |  |
+| Typical Performance Characteristics...................13 |  |
+| Outline Dimensions............................................. | 14 |
+| Ordering Guide.................................................14 |  |
 
 ## SPECIFICATIONS
 
@@ -114,117 +114,117 @@ Minimum and maximum specifications represent performance at -40°C ≤ T A ≤ +
 
 Table 1. Specifications
 
-| Parameter                                   | Test Conditions/Comments        | Test Level 1   | T A   | Min   | Typ   | Max   | Unit   |
-|---------------------------------------------|---------------------------------|----------------|-------|-------|-------|-------|--------|
-| FREQUENCY RANGES                            |                                 |                |       |       |       |       |        |
-| RF Output                                   |                                 |                |       | 24    |       | 44    | GHz    |
-| LO Input                                    |                                 |                |       | 5.4   |       | 10.25 | GHz    |
-| LO Quadrupler                               |                                 |                |       | 21.6  |       | 41    | GHz    |
-| IF Input                                    |                                 |                |       | 0.8   |       | 6.0   | GHz    |
-| Baseband I/Q Input                          |                                 |                |       | DC    |       | 6.0   | GHz    |
-| LO AMPLITUDE RANGE                          |                                 |                |       | -6    | 0     | +6    | dBm    |
-| I/Q MODULATOR PERFORMANCE                   |                                 |                |       |       |       |       |        |
-| Conversion Gain                             | At maximum gain                 |                |       |       |       |       |        |
-| 24GHz to 40GHz                              | f BB ≤ 3.5GHz                   | I              | 25°C  | 18    | 23    |       | dB     |
-|                                             |                                 | I              | Full  | 17    |       |       | dB     |
-|                                             | 6GHz > f BB > 3.5GHz            | III            | 25°C  |       | 21    |       |        |
-| 40GHz to 44GHz                              |                                 | III            | 25°C  |       | 19    |       | dB     |
-| Voltage Variable Attenuator Control Range   |                                 | II             | 25°C  |       | 35    |       | dB     |
-| Single-Sideband Noise Figure                | At maximum gain                 | III            | 25°C  |       |       |       |        |
-| 24GHz to 40GHz                              |                                 |                |       |       | 18    |       | dB     |
-| 40GHz to 44GHz                              |                                 |                |       |       | 19    |       | dB     |
-| Output Third-Order Intercept (IP3)          | At maximum gain                 |                |       |       |       |       |        |
-| 24GHz to 40GHz                              |                                 | I              | 25°C  |       | 23    |       | dBm    |
-| 40GHz to 44GHz                              |                                 | III            | 25°C  |       | 22    |       | dBm    |
-| Output 1 dB Compression Point (P1dB)        | At maximum gain                 |                |       |       |       |       |        |
-| 24GHz to 40GHz                              |                                 | I              | 25°C  | 10    | 13    |       | dBm    |
-|                                             |                                 | I              | Full  | 9     |       |       | dBm    |
-| 40GHz to 44GHz                              |                                 | III            | 25°C  |       | 12    |       | dBm    |
-| Sideband Rejection Uncalibrated             | 24GHz to 44GHz, at maximum gain | III            | 25°C  |       | 32    |       | dBc    |
-| IF SINGLE-SIDEBAND UPCONVERSION PERFORMANCE |                                 |                |       |       |       |       |        |
-| Conversion Gain                             | At maximum gain                 |                |       |       |       |       |        |
-| 24GHz to 40GHz                              | f IF ≤ 3.5GHz                   | I              | 25°C  | 13    | 18    |       | dB     |
-|                                             |                                 | I              | Full  | 11    |       |       | dB     |
-|                                             | 6GHz > f IF > 3.5GHz            | I              | 25°C  |       | 12    |       | dB     |
-|                                             |                                 | I              | Full  | 7.5   |       |       | dB     |
-| 40GHz to 44GHz                              |                                 | III            | 25°C  |       | 14    |       | dB     |
-| Voltage Variable Attenuator Control Range   |                                 | II             | 25°C  |       | 35    |       | dB     |
-| Single-Sideband Noise Figure                | At maximum gain                 | III            | 25°C  |       |       |       |        |
-| 24GHz to 40GHz                              |                                 |                |       |       | 25    |       | dB     |
-| 40GHz to 44GHz                              |                                 |                |       |       | 28    |       | dB     |
+| Parameter | Test Conditions/Comments | Test Level 1 | T A | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - | - |
+| FREQUENCY RANGES |  |  |  |  |  |  |  |
+| RF Output |  |  |  | 24 |  | 44 | GHz |
+| LO Input |  |  |  | 5.4 |  | 10.25 | GHz |
+| LO Quadrupler |  |  |  | 21.6 |  | 41 | GHz |
+| IF Input |  |  |  | 0.8 |  | 6.0 | GHz |
+| Baseband I/Q Input |  |  |  | DC |  | 6.0 | GHz |
+| LO AMPLITUDE RANGE |  |  |  | -6 | 0 | +6 | dBm |
+| I/Q MODULATOR PERFORMANCE |  |  |  |  |  |  |  |
+| Conversion Gain | At maximum gain |  |  |  |  |  |  |
+| 24GHz to 40GHz | f BB ≤ 3.5GHz | I | 25°C | 18 | 23 |  | dB |
+|  |  | I | Full | 17 |  |  | dB |
+|  | 6GHz > f BB > 3.5GHz | III | 25°C |  | 21 |  |  |
+| 40GHz to 44GHz |  | III | 25°C |  | 19 |  | dB |
+| Voltage Variable Attenuator Control Range |  | II | 25°C |  | 35 |  | dB |
+| Single-Sideband Noise Figure | At maximum gain | III | 25°C |  |  |  |  |
+| 24GHz to 40GHz |  |  |  |  | 18 |  | dB |
+| 40GHz to 44GHz |  |  |  |  | 19 |  | dB |
+| Output Third-Order Intercept (IP3) | At maximum gain |  |  |  |  |  |  |
+| 24GHz to 40GHz |  | I | 25°C |  | 23 |  | dBm |
+| 40GHz to 44GHz |  | III | 25°C |  | 22 |  | dBm |
+| Output 1 dB Compression Point (P1dB) | At maximum gain |  |  |  |  |  |  |
+| 24GHz to 40GHz |  | I | 25°C | 10 | 13 |  | dBm |
+|  |  | I | Full | 9 |  |  | dBm |
+| 40GHz to 44GHz |  | III | 25°C |  | 12 |  | dBm |
+| Sideband Rejection Uncalibrated | 24GHz to 44GHz, at maximum gain | III | 25°C |  | 32 |  | dBc |
+| IF SINGLE-SIDEBAND UPCONVERSION PERFORMANCE |  |  |  |  |  |  |  |
+| Conversion Gain | At maximum gain |  |  |  |  |  |  |
+| 24GHz to 40GHz | f IF ≤ 3.5GHz | I | 25°C | 13 | 18 |  | dB |
+|  |  | I | Full | 11 |  |  | dB |
+|  | 6GHz > f IF > 3.5GHz | I | 25°C |  | 12 |  | dB |
+|  |  | I | Full | 7.5 |  |  | dB |
+| 40GHz to 44GHz |  | III | 25°C |  | 14 |  | dB |
+| Voltage Variable Attenuator Control Range |  | II | 25°C |  | 35 |  | dB |
+| Single-Sideband Noise Figure | At maximum gain | III | 25°C |  |  |  |  |
+| 24GHz to 40GHz |  |  |  |  | 25 |  | dB |
+| 40GHz to 44GHz |  |  |  |  | 28 |  | dB |
 
 ## SPECIFICATIONS
 
 Table 1. Specifications (Continued)
 
-| Parameter                     | Test Conditions/Comments                                                                                                                                                 | Test Level 1   | T A   | Min   | Typ     | Max   | Unit   |
-|-------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------|-------|-------|---------|-------|--------|
-| Output IP3                    | At maximum gain                                                                                                                                                          |                |       |       |         |       |        |
-| 24GHz to 40GHz                |                                                                                                                                                                          | I              | 25°C  |       | 23      |       | dBm    |
-| 40GHz to 44GHz                |                                                                                                                                                                          | III            | 25°C  |       | 22      |       | dBm    |
-| Output P1dB                   | At maximum gain                                                                                                                                                          |                |       |       |         |       |        |
-| 24GHz to 40GHz                |                                                                                                                                                                          | I              | 25°C  | 10    | 13      |       | dBm    |
-|                               |                                                                                                                                                                          | I              | Full  | 8     |         |       |        |
-| 40GHz to 44GHz                |                                                                                                                                                                          | III            | 25°C  |       | 12      |       | dBm    |
-| Sideband Rejection            | 24GHz to 44GHz, at maximum gain                                                                                                                                          |                |       |       |         |       |        |
-| Uncalibrated                  |                                                                                                                                                                          | III            | 25°C  |       | 26      |       | dBc    |
-| Calibrated                    | Calibrated using the LOAMP_PH_ADJ_ Q_FINE and LOAMP_PH_ADJ_I_FINE bits (see the ADMV1013 data sheet for additional register and bit information)                         | II             | 25°C  |       | 36      |       | dBc    |
-| ENVELOPE DETECTOR PERFORMANCE |                                                                                                                                                                          |                |       |       |         |       |        |
-| Output Level                  | For optimum performance                                                                                                                                                  | II             | 25°C  |       |         |       |        |
-| Minimum                       |                                                                                                                                                                          |                |       |       | -45     |       | dBm    |
-| Maximum                       |                                                                                                                                                                          |                |       |       | -20     |       | dBm    |
-| Envelope Bandwidth 3dB        | Measured with two tones with a total power output (P OUT ) at RF = 10dBm RF frequency (f RF ) = 28GHz                                                                    | II             | 25°C  |       | 350 1   |       | MHz    |
-| 10dB RETURN LOSS              | f RF = 28GHz                                                                                                                                                             |                |       |       |         |       | GHz    |
-|                               |                                                                                                                                                                          | II             | 25°C  |       |         |       |        |
-| RF Output                     | 50Ω single-ended                                                                                                                                                         |                |       |       | -8      |       | dB     |
-| LO Input IF Input             | 100Ω differential 50Ω single-ended                                                                                                                                       |                |       |       | -12 -12 |       | dB     |
-| Baseband Input                | 100Ω differential                                                                                                                                                        |                |       |       | -10     |       | dB     |
-|                               |                                                                                                                                                                          |                |       |       |         |       | dB     |
-| Baseband I/Q Input Impedance  |                                                                                                                                                                          |                |       |       | 100     |       | Ω      |
-| LEAKAGE Fundamental LO to RF  | At maximum gain                                                                                                                                                          |                |       |       | -80     |       | dBm    |
-| 5.4GHz to 6.8GHz LO           | Uncalibrated                                                                                                                                                             | III            | 25°C  |       | -12     |       | dBm    |
-| 6.8GHz to 10.25GHz LO         | Uncalibrated                                                                                                                                                             | III            | 25°C  |       | -20     |       | dBm    |
-| 5.4GHz to 10.25GHz LO         | Calibrated using the MXER_OFF_ADJ_I_P, MXER_OFF_ADJ_I_N, MXER_OFF_ADJ_Q_P, MXER_OFF_ADJ_Q_N bits at V CTRL = 1800mV, IF mode (see the ADMV1013 data sheet for additional | II             | 25°C  |       | -45     |       | dBm    |
-| 5 × LO to RF                  |                                                                                                                                                                          | II             | 25°C  |       | -55     |       | dBm    |
-| Fundamental LO to IF          |                                                                                                                                                                          | II             | 25°C  |       | -70     |       | dBm    |
-| Fundamental LO to I/Q         |                                                                                                                                                                          | II             | 25°C  |       | -75     |       | dBm    |
+| Parameter | Test Conditions/Comments | Test Level 1 | T A | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - | - |
+| Output IP3 | At maximum gain |  |  |  |  |  |  |
+| 24GHz to 40GHz |  | I | 25°C |  | 23 |  | dBm |
+| 40GHz to 44GHz |  | III | 25°C |  | 22 |  | dBm |
+| Output P1dB | At maximum gain |  |  |  |  |  |  |
+| 24GHz to 40GHz |  | I | 25°C | 10 | 13 |  | dBm |
+|  |  | I | Full | 8 |  |  |  |
+| 40GHz to 44GHz |  | III | 25°C |  | 12 |  | dBm |
+| Sideband Rejection | 24GHz to 44GHz, at maximum gain |  |  |  |  |  |  |
+| Uncalibrated |  | III | 25°C |  | 26 |  | dBc |
+| Calibrated | Calibrated using the LOAMP_PH_ADJ_ Q_FINE and LOAMP_PH_ADJ_I_FINE bits (see the ADMV1013 data sheet for additional register and bit information) | II | 25°C |  | 36 |  | dBc |
+| ENVELOPE DETECTOR PERFORMANCE |  |  |  |  |  |  |  |
+| Output Level | For optimum performance | II | 25°C |  |  |  |  |
+| Minimum |  |  |  |  | -45 |  | dBm |
+| Maximum |  |  |  |  | -20 |  | dBm |
+| Envelope Bandwidth 3dB | Measured with two tones with a total power output (P OUT ) at RF = 10dBm RF frequency (f RF ) = 28GHz | II | 25°C |  | 350 1 |  | MHz |
+| 10dB RETURN LOSS | f RF = 28GHz |  |  |  |  |  | GHz |
+|  |  | II | 25°C |  |  |  |  |
+| RF Output | 50Ω single-ended |  |  |  | -8 |  | dB |
+| LO Input IF Input | 100Ω differential 50Ω single-ended |  |  |  | -12 -12 |  | dB |
+| Baseband Input | 100Ω differential |  |  |  | -10 |  | dB |
+|  |  |  |  |  |  |  | dB |
+| Baseband I/Q Input Impedance |  |  |  |  | 100 |  | Ω |
+| LEAKAGE Fundamental LO to RF | At maximum gain |  |  |  | -80 |  | dBm |
+| 5.4GHz to 6.8GHz LO | Uncalibrated | III | 25°C |  | -12 |  | dBm |
+| 6.8GHz to 10.25GHz LO | Uncalibrated | III | 25°C |  | -20 |  | dBm |
+| 5.4GHz to 10.25GHz LO | Calibrated using the MXER_OFF_ADJ_I_P, MXER_OFF_ADJ_I_N, MXER_OFF_ADJ_Q_P, MXER_OFF_ADJ_Q_N bits at V CTRL = 1800mV, IF mode (see the ADMV1013 data sheet for additional | II | 25°C |  | -45 |  | dBm |
+| 5 × LO to RF |  | II | 25°C |  | -55 |  | dBm |
+| Fundamental LO to IF |  | II | 25°C |  | -70 |  | dBm |
+| Fundamental LO to I/Q |  | II | 25°C |  | -75 |  | dBm |
 
 ## SPECIFICATIONS
 
 Table 1. Specifications (Continued)
 
-| Parameter                                                                       | Test Conditions/Comments                         | Test Level 1   | T A   | Min        | Typ   | Max   | Unit   |
-|---------------------------------------------------------------------------------|--------------------------------------------------|----------------|-------|------------|-------|-------|--------|
-| LOGIC INPUTS                                                                    |                                                  | II             | 25°C  |            |       |       |        |
-| Input Voltage Range                                                             |                                                  |                |       |            |       |       |        |
-| High, V INH                                                                     |                                                  |                |       | DVDD - 0.4 |       | 1.8   | V      |
-| Low, V INL                                                                      |                                                  |                |       | 0          |       | 0.4   | V      |
-| Input Current, I INH /I INL                                                     |                                                  |                |       |            | 100   |       | µA     |
-| Input Capacitance, C IN                                                         |                                                  |                |       |            | 3     |       | pF     |
-| LOGIC OUTPUTS                                                                   |                                                  | II             | 25°C  |            |       |       |        |
-| Output Voltage Range                                                            |                                                  |                |       |            |       |       |        |
-| High, V OH                                                                      |                                                  |                |       | DVDD - 0.4 |       | 1.8   | V      |
-| Low, V OL                                                                       |                                                  |                |       | 0          |       | 0.4   | V      |
-| Output High Current, I OH                                                       |                                                  |                |       |            |       | 500   | µA     |
-| POWER INTERFACE                                                                 |                                                  |                |       |            |       |       |        |
-| VCC_DRV, VCC2_DRV, VCC_AMP2, VCC_ENV, VCC_AMP1, VCC_BG2, VCC_MIXER, VCC_BG, and |                                                  |                |       | 3.15       | 3.3   | 3.45  | V      |
-| 3.3V Supply Current                                                             | V CTRL = 1.8V, no IF, and I/Q or LO input signal | I              | 25°C  |            | 550   |       | mA     |
-| VCC_DRV                                                                         |                                                  | I              | Full  |            |       | 165   | mA     |
-| VCC2_DRV                                                                        |                                                  | I              | Full  |            |       | 105   | mA     |
-| VCC_AMP2                                                                        |                                                  | I              | Full  |            |       | 125   | mA     |
-| VCC_ENV                                                                         |                                                  | I              | Full  |            |       | 80    | mA     |
-| VCC_AMP1                                                                        |                                                  | I              | Full  |            |       | 105   | mA     |
-| VCC_BG2                                                                         |                                                  | I              | Full  |            |       | 45    | mA     |
-| VCC_MIXER                                                                       |                                                  | I              | Full  |            |       | 145   | mA     |
-| VCC_BG                                                                          |                                                  | I              | Full  |            |       | 45    | mA     |
-| VCC_QUAD                                                                        |                                                  | I              | Full  |            |       | 80    | mA     |
-| DVDD and VCC_VVA                                                                |                                                  | I              | Full  | 1.7        | 1.8   | 1.9   | V      |
-| 1.8V Supply Current                                                             | V CTRL = 1.8V, no IF, and I/Q or LO input signal | I              | 25°C  |            | 3     |       | mA     |
-| DVDD                                                                            |                                                  | I              | Full  |            |       | 210   | μA     |
-| VCC_VVA                                                                         |                                                  | I              | Full  |            |       | 8     | mA     |
-| Total Current IF Mode Detector On Power-Up 2                                    |                                                  | I              | Full  |            | 553   | 760   | mA     |
-| Total Power Consumption                                                         |                                                  | I              | 25°C  |            | 1.9   |       | W      |
-| Power-Down                                                                      |                                                  | I              | 25°C  |            | 77    | 136   | mW     |
+| Parameter | Test Conditions/Comments | Test Level 1 | T A | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - | - |
+| LOGIC INPUTS |  | II | 25°C |  |  |  |  |
+| Input Voltage Range |  |  |  |  |  |  |  |
+| High, V INH |  |  |  | DVDD - 0.4 |  | 1.8 | V |
+| Low, V INL |  |  |  | 0 |  | 0.4 | V |
+| Input Current, I INH /I INL |  |  |  |  | 100 |  | µA |
+| Input Capacitance, C IN |  |  |  |  | 3 |  | pF |
+| LOGIC OUTPUTS |  | II | 25°C |  |  |  |  |
+| Output Voltage Range |  |  |  |  |  |  |  |
+| High, V OH |  |  |  | DVDD - 0.4 |  | 1.8 | V |
+| Low, V OL |  |  |  | 0 |  | 0.4 | V |
+| Output High Current, I OH |  |  |  |  |  | 500 | µA |
+| POWER INTERFACE |  |  |  |  |  |  |  |
+| VCC_DRV, VCC2_DRV, VCC_AMP2, VCC_ENV, VCC_AMP1, VCC_BG2, VCC_MIXER, VCC_BG, and |  |  |  | 3.15 | 3.3 | 3.45 | V |
+| 3.3V Supply Current | V CTRL = 1.8V, no IF, and I/Q or LO input signal | I | 25°C |  | 550 |  | mA |
+| VCC_DRV |  | I | Full |  |  | 165 | mA |
+| VCC2_DRV |  | I | Full |  |  | 105 | mA |
+| VCC_AMP2 |  | I | Full |  |  | 125 | mA |
+| VCC_ENV |  | I | Full |  |  | 80 | mA |
+| VCC_AMP1 |  | I | Full |  |  | 105 | mA |
+| VCC_BG2 |  | I | Full |  |  | 45 | mA |
+| VCC_MIXER |  | I | Full |  |  | 145 | mA |
+| VCC_BG |  | I | Full |  |  | 45 | mA |
+| VCC_QUAD |  | I | Full |  |  | 80 | mA |
+| DVDD and VCC_VVA |  | I | Full | 1.7 | 1.8 | 1.9 | V |
+| 1.8V Supply Current | V CTRL = 1.8V, no IF, and I/Q or LO input signal | I | 25°C |  | 3 |  | mA |
+| DVDD |  | I | Full |  |  | 210 | μA |
+| VCC_VVA |  | I | Full |  |  | 8 | mA |
+| Total Current IF Mode Detector On Power-Up 2 |  | I | Full |  | 553 | 760 | mA |
+| Total Power Consumption |  | I | 25°C |  | 1.9 |  | W |
+| Power-Down |  | I | 25°C |  | 77 | 136 | mW |
 
 1 Refer to Table 7 for an explanation of the test levels.
 
@@ -236,17 +236,17 @@ Table 1. Specifications (Continued)
 
 ## Table 2. Serial Port Register Timing
 
-| Parameter                 | Description                                | Min      | Typ   | Max   | Unit   |
-|---------------------------|--------------------------------------------|----------|-------|-------|--------|
-| t SDI, SETUP              | Data to clock setup time                   | 10       |       |       | ns     |
-| t SDI, HOLD               | Data to clock hold time                    | 10       |       |       | ns     |
-| t SCLK, HIGH              | Clock high duration                        | 40 to 60 |       |       | %      |
-| t SCLK, LOW               | Clock low duration                         | 40 to 60 |       |       | %      |
-| t SCLK, SEN/SENS2_SETUP   | Clock to SEN/SEN2 setup time               | 30       |       |       | ns     |
-| t SCLK, DOT               | Clock to data out transition time          |          |       | 10    | ns     |
-| t SCLK, DOV               | Clock to data out valid time               |          |       | 10    | ns     |
-| t SCLK, SEN/SEN2_INACTIVE | Clock to SEN/SEN2 inactive                 | 20       |       |       | ns     |
-| t SEN/SEN2_INACTIVE       | Inactive SEN/SEN2 (between two operations) | 80       |       |       | ns     |
+| Parameter | Description | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| t SDI, SETUP | Data to clock setup time | 10 |  |  | ns |
+| t SDI, HOLD | Data to clock hold time | 10 |  |  | ns |
+| t SCLK, HIGH | Clock high duration | 40 to 60 |  |  | % |
+| t SCLK, LOW | Clock low duration | 40 to 60 |  |  | % |
+| t SCLK, SEN/SENS2_SETUP | Clock to SEN/SEN2 setup time | 30 |  |  | ns |
+| t SCLK, DOT | Clock to data out transition time |  |  | 10 | ns |
+| t SCLK, DOV | Clock to data out valid time |  |  | 10 | ns |
+| t SCLK, SEN/SEN2_INACTIVE | Clock to SEN/SEN2 inactive | 20 |  |  | ns |
+| t SEN/SEN2_INACTIVE | Inactive SEN/SEN2 (between two operations) | 80 |  |  | ns |
 
 ## Timing Diagram
 
@@ -268,20 +268,20 @@ VCTRL1 = VCTRL2. V CTRL is the attenuation voltage at the VCTRL1 and VCTRL2 pins
 
 ## Table 3. Burn-In Delta Limit Specifications
 
-| Parameter 1                                  | Test Conditions/ Comments                        | Delta   | Unit   |
-|----------------------------------------------|--------------------------------------------------|---------|--------|
-| I/Q MODULATOR PERFORMANCE                    |                                                  |         |        |
-| Conversion Gain                              | At maximum gain                                  |         |        |
-| At 24GHz                                     |                                                  | ±2      | dB     |
-| At 28GHz                                     |                                                  | ±2      | dB     |
-| At 39GHz                                     |                                                  | ±2      | dB     |
-| IF SINGLE-SIDEBAND UPCONVERSION PERFORMANCE  |                                                  |         |        |
-| Conversion Gain                              | At maximum gain                                  |         |        |
-| At 24GHz                                     |                                                  | ±2      | dB     |
-| At 28GHz                                     |                                                  | ±2      | dB     |
-| At 39GHz                                     |                                                  | ±2      | dB     |
-| POWER INTERFACE                              | V CTRL = 1.8V, no IF, and I/Q or LO input signal |         |        |
-| Total Current IF Mode Detector On Power-Up 2 |                                                  | ±55     | mA     |
+| Parameter 1 | Test Conditions/ Comments | Delta | Unit |
+| - | - | - | - |
+| I/Q MODULATOR PERFORMANCE |  |  |  |
+| Conversion Gain | At maximum gain |  |  |
+| At 24GHz |  | ±2 | dB |
+| At 28GHz |  | ±2 | dB |
+| At 39GHz |  | ±2 | dB |
+| IF SINGLE-SIDEBAND UPCONVERSION PERFORMANCE |  |  |  |
+| Conversion Gain | At maximum gain |  |  |
+| At 24GHz |  | ±2 | dB |
+| At 28GHz |  | ±2 | dB |
+| At 39GHz |  | ±2 | dB |
+| POWER INTERFACE | V CTRL = 1.8V, no IF, and I/Q or LO input signal |  |  |
+| Total Current IF Mode Detector On Power-Up 2 |  | ±55 | mA |
 
 ## SPECIFICATIONS
 
@@ -297,36 +297,36 @@ VCTRL1 = VCTRL2. V CTRL is the attenuation voltage at the VCTRL1 and VCTRL2 pins
 
 Table 4. Radiation Test and Limit Specification
 
-| Parameter                                    | Test Conditions/Comments                         | Min   | Typ   | Max   | Unit   |
-|----------------------------------------------|--------------------------------------------------|-------|-------|-------|--------|
-| I/Q MODULATOR PERFORMANCE                    |                                                  |       |       |       |        |
-| Conversion Gain                              | At maximum gain                                  |       |       |       |        |
-| At 24GHz                                     |                                                  | 18    | 23    |       | dB     |
-| At 28GHz                                     |                                                  | 18    | 23    |       | dB     |
-| At 39GHz                                     |                                                  | 18    | 23    |       | dB     |
-| Output P1dB                                  | At maximum gain                                  |       |       |       |        |
-| At 24GHz                                     |                                                  | 10    | 13    |       | dBm    |
-| At 28GHz                                     |                                                  | 10    | 13    |       | dBm    |
-| At 39GHz                                     |                                                  | 10    | 13    |       | dBm    |
-| Output IP3                                   | At maximum gain, upper sideband                  |       |       |       |        |
-| At 24GHz                                     |                                                  | 20    | 23    |       | dBm    |
-| At 28GHz                                     |                                                  | 20    | 23    |       | dBm    |
-| At 39GHz                                     |                                                  | 20    | 23    |       | dBm    |
-| IF SINGLE-SIDEBAND UPCONVERSION PERFORMANCE  |                                                  |       |       |       |        |
-| Conversion Gain                              | At maximum gain                                  |       |       |       |        |
-| At 24GHz                                     |                                                  | 13    | 18    |       | dB     |
-| At 28GHz                                     |                                                  | 13    | 18    |       | dB     |
-| At 39GHz                                     |                                                  | 13    | 18    |       | dB     |
-| Output P1dB                                  | At maximum gain                                  |       |       |       |        |
-| At 24GHz                                     |                                                  | 10    | 13    |       | dBm    |
-| At 28GHz                                     |                                                  | 10    | 13    |       | dBm    |
-| At 39GHz                                     |                                                  | 10    | 13    |       | dBm    |
-| Output IP3                                   | At maximum gain, upper sideband                  |       |       |       |        |
-| At 24GHz                                     |                                                  | 20    | 23    |       | dBm    |
-| At 28GHz                                     |                                                  | 20    | 23    |       | dBm    |
-| At 39GHz                                     |                                                  | 20    | 23    |       | dBm    |
-| POWER INTERFACE                              |                                                  |       |       |       |        |
-| Total Current IF Mode Detector On Power-Up 1 | V CTRL = 1.8V, no IF, and I/Q or LO input signal | 490   |       | 760   | mA     |
+| Parameter | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| I/Q MODULATOR PERFORMANCE |  |  |  |  |  |
+| Conversion Gain | At maximum gain |  |  |  |  |
+| At 24GHz |  | 18 | 23 |  | dB |
+| At 28GHz |  | 18 | 23 |  | dB |
+| At 39GHz |  | 18 | 23 |  | dB |
+| Output P1dB | At maximum gain |  |  |  |  |
+| At 24GHz |  | 10 | 13 |  | dBm |
+| At 28GHz |  | 10 | 13 |  | dBm |
+| At 39GHz |  | 10 | 13 |  | dBm |
+| Output IP3 | At maximum gain, upper sideband |  |  |  |  |
+| At 24GHz |  | 20 | 23 |  | dBm |
+| At 28GHz |  | 20 | 23 |  | dBm |
+| At 39GHz |  | 20 | 23 |  | dBm |
+| IF SINGLE-SIDEBAND UPCONVERSION PERFORMANCE |  |  |  |  |  |
+| Conversion Gain | At maximum gain |  |  |  |  |
+| At 24GHz |  | 13 | 18 |  | dB |
+| At 28GHz |  | 13 | 18 |  | dB |
+| At 39GHz |  | 13 | 18 |  | dB |
+| Output P1dB | At maximum gain |  |  |  |  |
+| At 24GHz |  | 10 | 13 |  | dBm |
+| At 28GHz |  | 10 | 13 |  | dBm |
+| At 39GHz |  | 10 | 13 |  | dBm |
+| Output IP3 | At maximum gain, upper sideband |  |  |  |  |
+| At 24GHz |  | 20 | 23 |  | dBm |
+| At 28GHz |  | 20 | 23 |  | dBm |
+| At 39GHz |  | 20 | 23 |  | dBm |
+| POWER INTERFACE |  |  |  |  |  |
+| Total Current IF Mode Detector On Power-Up 1 | V CTRL = 1.8V, no IF, and I/Q or LO input signal | 490 |  | 760 | mA |
 
 1 The total current IF mode detector on power-up is equivalent to the total current drawn at the 1.8V and 3.3V supplies.
 
@@ -334,22 +334,22 @@ Table 4. Radiation Test and Limit Specification
 
 Table 5. Absolute Maximum Ratings
 
-| Parameter                                                                      | Rating          |
-|--------------------------------------------------------------------------------|-----------------|
-| Supply Voltage                                                                 |                 |
-| VCC_DRV, VCC2_DRV, VCC_AMP2, VCC_ENV, VCC_AMP1, VCC_BG2, VCC_BG, and VCC_MIXER | 3.6V            |
-| DVDD, VCC_VVA                                                                  | 2.0V            |
-| IF Input Power                                                                 | 5dBm            |
-| I/Q Input Power                                                                | 5dBm            |
-| LO Input Power                                                                 | 9dBm            |
-| Maximum Power Dissipation 1                                                    | 2.9W            |
-| Temperature                                                                    |                 |
-| Maximum Junction (T J )                                                        | 125°C           |
-| Lifetime at Maximum T J 2                                                      | 1 ×10 6 hours   |
-| Operating T CASE Range                                                         | -40°C to +85°C  |
-| Storage Range                                                                  | -55°C to +125°C |
-| Lead (Soldering 60 sec)                                                        | 260°C           |
-| Moisture Sensitivity Level (MSL) Rating 2                                      | MSL3            |
+| Parameter | Rating |
+| - | - |
+| Supply Voltage |  |
+| VCC_DRV, VCC2_DRV, VCC_AMP2, VCC_ENV, VCC_AMP1, VCC_BG2, VCC_BG, and VCC_MIXER | 3.6V |
+| DVDD, VCC_VVA | 2.0V |
+| IF Input Power | 5dBm |
+| I/Q Input Power | 5dBm |
+| LO Input Power | 9dBm |
+| Maximum Power Dissipation 1 | 2.9W |
+| Temperature |  |
+| Maximum Junction (T J ) | 125°C |
+| Lifetime at Maximum T J 2 | 1 ×10 6 hours |
+| Operating T CASE Range | -40°C to +85°C |
+| Storage Range | -55°C to +125°C |
+| Lead (Soldering 60 sec) | 260°C |
+| Moisture Sensitivity Level (MSL) Rating 2 | MSL3 |
 
 1 The maximum power dissipation is a theoretical number calculated by (T J -85°C)/θ JC\_TOP
 
@@ -377,9 +377,9 @@ As stated in JEDEC51-12, the previous equations must be used when no heat sink o
 
 ## Table 6. Thermal Resistance
 
-| Package Type 1   |   θ JA 2 |   θ JC_TOP 3 |   θ JB 4 |   Ψ JT 5 |   Ψ JB 6 | Unit   |
-|------------------|----------|--------------|----------|----------|----------|--------|
-| CC-40-5          |       28 |         13.8 |     11.1 |      6.4 |     13.8 | °C/W   |
+| Package Type 1 | θ JA 2 | θ JC_TOP 3 | θ JB 4 | Ψ JT 5 | Ψ JB 6 | Unit |
+| - | - | - | - | - | - | - |
+| CC-40-5 | 28 | 13.8 | 11.1 | 6.4 | 13.8 | °C/W |
 
 - 1 The thermal resistance values specified in Table 6 are simulated based on JEDEC specifications, unless specified otherwise, and must be used in compliance with JESD51-12.
 - 2 θ JA is the junction to ambient thermal resistance in a natural convection, JEDEC environment.
@@ -395,11 +395,11 @@ As stated in JEDEC51-12, the previous equations must be used when no heat sink o
 
 Table 7. Explanation of Test Levels
 
-| Test Level   | Description                                                                    |
-|--------------|--------------------------------------------------------------------------------|
-| I            | 100% production tested at minimum, room, and maximum oper- ating temperatures. |
-| II           | Parameter is guaranteed by design and not production tested.                   |
-| III          | Parameter is guaranteed by bench characterization and not production tested.   |
+| Test Level | Description |
+| - | - |
+| I | 100% production tested at minimum, room, and maximum oper- ating temperatures. |
+| II | Parameter is guaranteed by design and not production tested. |
+| III | Parameter is guaranteed by bench characterization and not production tested. |
 
 ## OUTGAS TESTING
 
@@ -407,11 +407,11 @@ The criteria used for the acceptance and rejection of materials shall be determi
 
 ## Table 8. Outgas Testing
 
-| Specification (Tested per ASTM E595-15)   | Value   | Unit   |
-|-------------------------------------------|---------|--------|
-| Total Mass Loss                           | 0.09    | %      |
-| Collected Volatile Condensable Material   | <0.01   | %      |
-| Water Vapor Recovered                     | 0.05    | %      |
+| Specification (Tested per ASTM E595-15) | Value | Unit |
+| - | - | - |
+| Total Mass Loss | 0.09 | % |
+| Collected Volatile Condensable Material | <0.01 | % |
+| Water Vapor Recovered | 0.05 | % |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
@@ -419,9 +419,9 @@ The criteria used for the acceptance and rejection of materials shall be determi
 
 Table 9. Radiation Features
 
-| Specifications                                                                 |   Value | Unit       |
-|--------------------------------------------------------------------------------|---------|------------|
-| Maximum Total Dose Available (Dose Rate = 50rad (Si)/sec to 300rad (Si)/sec) 1 |     100 | krads (Si) |
+| Specifications | Value | Unit |
+| - | - | - |
+| Maximum Total Dose Available (Dose Rate = 50rad (Si)/sec to 300rad (Si)/sec) 1 | 100 | krads (Si) |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -435,11 +435,11 @@ Field induced charged device model (FICDM) per ANSI/ESDA/JEDEC JS-002.
 
 Table 10. ADMV1013S-CSH, 40-Terminal LGA
 
-| ESD Model   | Withstand Threshold (V)   | Class   |
-|-------------|---------------------------|---------|
-| HBM         | ±1500 1                   | 1C      |
-| FICDM       | ±1250 1                   | C3      |
-|             | ±500 2                    | C2a     |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | ±1500 1 | 1C |
+| FICDM | ±1250 1 | C3 |
+|  | ±500 2 | C2a |
 
 ## ESD CAUTION
 
@@ -455,46 +455,46 @@ Figure 3. Pin Configuration
 
 ## Table 11. Pin Function Descriptions
 
-| Pin No.           | Mnemonic   | Description                                                                                                                                                                          |
-|-------------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1                 | RST        | SPI Reset. Connect the RST pin to logic high for normal operation. The SPI logic is 1.8V.                                                                                            |
-| 2                 | DVDD       | 1.8V SPI Digital Supply.                                                                                                                                                             |
-| 3                 | SCLK       | SPI Clock Digital Input.                                                                                                                                                             |
-| 4                 | SDI        | SPI Serial Data Input.                                                                                                                                                               |
-| 5                 | SDO        | SPI Serial Data Output.                                                                                                                                                              |
-| 6                 | BG_RBIAS2  | Voltage Gain Amplifier (VGA) Chip Bandgap Circuit, External High Precision Resistor. Place a 1.1kΩ, high precision resistor shunt to ground close to the BG_RBAIS2 pin.              |
-| 7                 | VCC_DRV    | 3.3V Power Supply for the RF Driver. Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_DRV pin.                                                                             |
-| 8, 10, 27, 36, 39 | GND        | Grounds.                                                                                                                                                                             |
-| 9                 | RF         | RF Output. The RF pin is DC-coupled internally to GND and matched to 50Ω single ended.                                                                                               |
-| 11                | VCC2_DRV   | 3.3V Power Supply for the RF Predriver. Place a 100pF, a 0.01µF, and 10µF capacitor close to this pin.                                                                               |
-| 12, 13, 31        | DNC        | Do Not Connect. Do not connect to these pins.                                                                                                                                        |
-| 14                | VCC_VVA    | 1.8V Power Supply for VVA Control Circuit. Place a 100 pF, 0.01 µF, and a 10 µF capacitor close to the VCC_VVA pin.                                                                  |
-| 15                | VCTRL1     | RF Voltage Variable Attenuator 1 (VVA1) Control Voltage. Place a 1kΩ series resistor with the VCTRL1 pin.                                                                            |
-| 16                | VCTRL2     | RF Voltage Variable Attenuator 2 (VVA2) Control Voltage. Place a 1kΩ series resistor with the VCTRL2 pin.                                                                            |
-| 17                | VCC_AMP2   | 3.3V Power Supply for RF Amplifier 2 (AMP2). Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_AMP2 pin.                                                                    |
-| 18                | SEN2       | SPI Serial Enable for the VGA Chip. Connect the SEN2 pin to the SEN pin (Pin 40).                                                                                                    |
-| 19                | VCC_ENV    | 3.3V Power Supply for the Envelope Detector. Place a 100 pF, a 0.01µF, and a 10µF capacitor close to the VCC_ENV pin.                                                                |
-| 20                | VCC_AMP1   | 3.3V Power Supply for the RF Amplifier 1 (AMP1). Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_AMP1 pin.                                                                |
-| 21                | VENV_N     | Negative Differential Envelope Detector Output.                                                                                                                                      |
-| 22                | VENV_P     | Positive Differential Envelope Detector Output.                                                                                                                                      |
-| 23                | VCC_BG2    | 3.3V Power Supply for the VGA Chip Bandgap Circuit. Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_BG2 pin.                                                              |
-| 24, 30            | IF_Q, IF_I | IF Single-Ended Complex Inputs. The IF_Q and IF_I pins are internally AC-coupled. When in IF mode, Pin 25 (Q_P), Pin 26 (Q_N), Pin 28 (I_P), and Pin 29 (I_N) must be kept floating. |
-| 25, 26            | Q_N, Q_P   | Differential Baseband Q Inputs. The Q_N and Q_P pins are DC-coupled. Do not connect the Q_N and Q_P pins in IF mode.                                                                 |
-| 28, 29            | I_P, I_N   | Differential Baseband I Inputs. The I_P and I_N pins are DC-coupled. Do not connect the I_P and I_N pins in IF mode.                                                                 |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RST | SPI Reset. Connect the RST pin to logic high for normal operation. The SPI logic is 1.8V. |
+| 2 | DVDD | 1.8V SPI Digital Supply. |
+| 3 | SCLK | SPI Clock Digital Input. |
+| 4 | SDI | SPI Serial Data Input. |
+| 5 | SDO | SPI Serial Data Output. |
+| 6 | BG_RBIAS2 | Voltage Gain Amplifier (VGA) Chip Bandgap Circuit, External High Precision Resistor. Place a 1.1kΩ, high precision resistor shunt to ground close to the BG_RBAIS2 pin. |
+| 7 | VCC_DRV | 3.3V Power Supply for the RF Driver. Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_DRV pin. |
+| 8, 10, 27, 36, 39 | GND | Grounds. |
+| 9 | RF | RF Output. The RF pin is DC-coupled internally to GND and matched to 50Ω single ended. |
+| 11 | VCC2_DRV | 3.3V Power Supply for the RF Predriver. Place a 100pF, a 0.01µF, and 10µF capacitor close to this pin. |
+| 12, 13, 31 | DNC | Do Not Connect. Do not connect to these pins. |
+| 14 | VCC_VVA | 1.8V Power Supply for VVA Control Circuit. Place a 100 pF, 0.01 µF, and a 10 µF capacitor close to the VCC_VVA pin. |
+| 15 | VCTRL1 | RF Voltage Variable Attenuator 1 (VVA1) Control Voltage. Place a 1kΩ series resistor with the VCTRL1 pin. |
+| 16 | VCTRL2 | RF Voltage Variable Attenuator 2 (VVA2) Control Voltage. Place a 1kΩ series resistor with the VCTRL2 pin. |
+| 17 | VCC_AMP2 | 3.3V Power Supply for RF Amplifier 2 (AMP2). Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_AMP2 pin. |
+| 18 | SEN2 | SPI Serial Enable for the VGA Chip. Connect the SEN2 pin to the SEN pin (Pin 40). |
+| 19 | VCC_ENV | 3.3V Power Supply for the Envelope Detector. Place a 100 pF, a 0.01µF, and a 10µF capacitor close to the VCC_ENV pin. |
+| 20 | VCC_AMP1 | 3.3V Power Supply for the RF Amplifier 1 (AMP1). Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_AMP1 pin. |
+| 21 | VENV_N | Negative Differential Envelope Detector Output. |
+| 22 | VENV_P | Positive Differential Envelope Detector Output. |
+| 23 | VCC_BG2 | 3.3V Power Supply for the VGA Chip Bandgap Circuit. Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_BG2 pin. |
+| 24, 30 | IF_Q, IF_I | IF Single-Ended Complex Inputs. The IF_Q and IF_I pins are internally AC-coupled. When in IF mode, Pin 25 (Q_P), Pin 26 (Q_N), Pin 28 (I_P), and Pin 29 (I_N) must be kept floating. |
+| 25, 26 | Q_N, Q_P | Differential Baseband Q Inputs. The Q_N and Q_P pins are DC-coupled. Do not connect the Q_N and Q_P pins in IF mode. |
+| 28, 29 | I_P, I_N | Differential Baseband I Inputs. The I_P and I_N pins are DC-coupled. Do not connect the I_P and I_N pins in IF mode. |
 
 ## PIN CONFIGURATION AND FUNCTION DESCRIPTIONS
 
 Table 11. Pin Function Descriptions (Continued)
 
-| Pin No.   | Mnemonic   | Description                                                                                                                                                                                                                                                  |
-|-----------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 32        | VCC_MIXER  | 3.3V Power Supply for the Mixer. Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_MIXER pin.                                                                                                                                                       |
-| 33        | VCC_BG     | 3.3V Power Supply for the Mixer Chip Bandgap Circuit. Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_BG pin.                                                                                                                                     |
-| 34        | BG_RBIAS1  | Mixer Chip BandGap Circuit, External High Precision Resistor. Place a 1.1kΩ, high precision resistor shunt to ground close to the BG_RBIAS1 pin.                                                                                                             |
-| 35        | VCC_QUAD   | 3.3V Power Supply for the Quadruppler. Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_QUAD pin.                                                                                                                                                  |
-| 37, 38    | LON, LOP   | Negative and Positive Differential Local Oscillator Inputs. These pins are DC-coupled internally to ground and matched to 100Ω differential or 50Ω single ended. If using the LO as single ended, terminate the unused LO port with 50Ω impedance to ground. |
-| 40        | SEN        | SPI Serial Enable for the Mixer Chip. Connect the SEN pin to the SEN2 pin (Pin 18).                                                                                                                                                                          |
-| 40        | EPAD       | Exposed Pad. Solder the exposed pad to a low impedance ground plane.                                                                                                                                                                                         |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 32 | VCC_MIXER | 3.3V Power Supply for the Mixer. Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_MIXER pin. |
+| 33 | VCC_BG | 3.3V Power Supply for the Mixer Chip Bandgap Circuit. Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_BG pin. |
+| 34 | BG_RBIAS1 | Mixer Chip BandGap Circuit, External High Precision Resistor. Place a 1.1kΩ, high precision resistor shunt to ground close to the BG_RBIAS1 pin. |
+| 35 | VCC_QUAD | 3.3V Power Supply for the Quadruppler. Place a 100pF, 0.01µF, and 10µF capacitor close to the VCC_QUAD pin. |
+| 37, 38 | LON, LOP | Negative and Positive Differential Local Oscillator Inputs. These pins are DC-coupled internally to ground and matched to 100Ω differential or 50Ω single ended. If using the LO as single ended, terminate the unused LO port with 50Ω impedance to ground. |
+| 40 | SEN | SPI Serial Enable for the Mixer Chip. Connect the SEN pin to the SEN2 pin (Pin 18). |
+| 40 | EPAD | Exposed Pad. Solder the exposed pad to a low impedance ground plane. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -502,16 +502,16 @@ See the ADMV1013 data sheet for a full set of typical performance characteristic
 
 ## OUTLINE DIMENSIONS
 
-| Package Drawing Option   | Package Type   | Package Description                 |
-|--------------------------|----------------|-------------------------------------|
-| CC-40-5                  | LGA            | 40-Terminal Land Grid Array Package |
+| Package Drawing Option | Package Type | Package Description |
+| - | - | - |
+| CC-40-5 | LGA | 40-Terminal Land Grid Array Package |
 
 For the latest package outline information and land patterns (footprints), go to Package Index.
 
 ## ORDERING GUIDE
 
-| Model 1          | Temperature Range   | Package Description                  | Packing Quantity   | Package Option   |
-|------------------|---------------------|--------------------------------------|--------------------|------------------|
-| ADMV1013ACCZ-CSH | -40°C to +85°C      | 40-Terminal LGA (6mm × 6mm × 0.67mm) | Tray, 490          | CC-40-5          |
+| Model 1 | Temperature Range | Package Description | Packing Quantity | Package Option |
+| - | - | - | - | - |
+| ADMV1013ACCZ-CSH | -40°C to +85°C | 40-Terminal LGA (6mm × 6mm × 0.67mm) | Tray, 490 | CC-40-5 |
 
 <!-- image -->

@@ -5,10 +5,10 @@ The MAX3970 evaluation kit (EV kit) is a fully assembled chip-on-board electrica
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 803-626-3123 |
-| Murata     | 814-237-1431 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 803-626-3123 |
+| Murata | 814-237-1431 | 814-238-0490 |
 
 Note: Please indicate that you are using the MAX3970 when ordering from these suppliers.
 
@@ -22,26 +22,26 @@ Note: Please indicate that you are using the MAX3970 when ordering from these su
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX3970EVKIT | 0 ° C to +85 ° C | Dice         |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3970EVKIT | 0 ° C to +85 ° C | Dice |
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                    |
-|----------------------|-------|------------------------------------------------|
-| C2, C4, C13          |     3 | 1000pF ±10% ceramic capacitors (0402)          |
-| C11, C12, C15, C16   |     4 | 0.01µF ±10% ceramic capacitors (0402)          |
-| C14                  |     1 | 33µF ±10% tantalum capacitor                   |
-| J1-J5                |     5 | SMA connectors edge mount                      |
-| JU1                  |     1 | 2-pin header, 0.1in centers                    |
-| L1                   |     1 | Ferrite bead (0603) Murata BLM11HA601SG (0603) |
-| R1, R2, R4, R5       |     4 | 243 Ω 1% resistors (0402)                      |
-| R3, R6               |     2 | 49.9 Ω 1% resistors (0402)                     |
-| R7                   |     1 | 10k Ω 1% resistor (0402)                       |
-| TP1, TP2, V CC , GND |     4 | Test points                                    |
-| U1                   |     1 | MAX3970U/D                                     |
-| None                 |     1 | Shunt                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C4, C13 | 3 | 1000pF ±10% ceramic capacitors (0402) |
+| C11, C12, C15, C16 | 4 | 0.01µF ±10% ceramic capacitors (0402) |
+| C14 | 1 | 33µF ±10% tantalum capacitor |
+| J1-J5 | 5 | SMA connectors edge mount |
+| JU1 | 1 | 2-pin header, 0.1in centers |
+| L1 | 1 | Ferrite bead (0603) Murata BLM11HA601SG (0603) |
+| R1, R2, R4, R5 | 4 | 243 Ω 1% resistors (0402) |
+| R3, R6 | 2 | 49.9 Ω 1% resistors (0402) |
+| R7 | 1 | 10k Ω 1% resistor (0402) |
+| TP1, TP2, V CC , GND | 4 | Test points |
+| U1 | 1 | MAX3970U/D |
+| None | 1 | Shunt |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

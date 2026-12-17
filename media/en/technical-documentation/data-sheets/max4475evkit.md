@@ -102,18 +102,18 @@ Some applications require driving large capacitive loads. To improve stability o
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                     |
-|----------|------------------|---------------------------------|
-| JU1      | 1-2              | IN+ to GND                      |
-| JU1      | 2-3              | IN+ terminated by 50Ω to GND    |
-| JU1      | Not Installed*   | IN+ terminal floating           |
-| JU2      | 1-2*             | IN- to GND                      |
-| JU2      | 2-3              | IN- terminated by 50Ω to GND    |
-| JU2      | Not Installed    | IN- terminal floating           |
-| JU3      | 1-2*             | Device in active or normal mode |
-| JU3      | 2-3              | Device in Shutdown mode         |
-| JU4      | Installed*       | Single-supply operation         |
-| JU4      | Not Installed    | Split-supply operation          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | IN+ to GND |
+| JU1 | 2-3 | IN+ terminated by 50Ω to GND |
+| JU1 | Not Installed* | IN+ terminal floating |
+| JU2 | 1-2* | IN- to GND |
+| JU2 | 2-3 | IN- terminated by 50Ω to GND |
+| JU2 | Not Installed | IN- terminal floating |
+| JU3 | 1-2* | Device in active or normal mode |
+| JU3 | 2-3 | Device in Shutdown mode |
+| JU4 | Installed* | Single-supply operation |
+| JU4 | Not Installed | Split-supply operation |
 
 * Default position.
 
@@ -121,8 +121,8 @@ Some applications require driving large capacitive loads. To improve stability o
 
 ## Component Suppliers
 
-| SUPPLIER                              | WEBSITE                     |
-|---------------------------------------|-----------------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Murata Electronics North America Inc. | www.murata-northamerica.com |
 
 Note:
@@ -131,8 +131,8 @@ Indicate that you are using the MAX4475 EV kit when contacting these component s
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4475EVKIT# | EV Kit |
 
 # RoHS compliant.
@@ -141,44 +141,44 @@ Evaluates: MAX4475, MAX4488
 
 ## MAX4475 EV Kit Bill of Materials
 
-|   ITEM |   QTY | REF DES             | VAR STATUS   | MAXINV              | MFGPART#                               | MANUFACTURER              | VALUE         | DESCRIPTION                                                                                                                                                                                |
-|--------|-------|---------------------|--------------|---------------------|----------------------------------------|---------------------------|---------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     2 | C4, C6              | Pref         | 20-000U1-P6B        | C1608X7R1E104K080AA                    | TDK                       | 0.1UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 25V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC = X7R                                                                               |
-|      2 |     2 | C5, C7              | Pref         | 20-004U7-L3         | C1608X5R1E475K080AC; GRM188R61E475KE11 | TDK; MURATA               | 4.7UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7µF; 25V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R                                                                                                  |
-|      3 |     2 | GND, GND1           | Pref         | 02-TPMINI5011-00    | 5011                                   | KEYSTONE                  | N/A           | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST   |
-|      4 |     3 | INM, INP, OUTA      | Pref         | 01-31532952RFX5P-01 | 31-5329-52RFX                          | AMPHENOL                  | 31-5329-52RFX | CONNECTOR; FEMALE; THROUGH HOLE; BNC 50 Ω PCB RECEPTACLE; STRAIGHT; 5PINS                                                                                                                  |
-|      5 |     3 | JU1-JU3             | Pref         | 01-PEC03SAAN3P-21   | PEC03SAAN                              | SULLINS                   | PEC03SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                                                  |
-|      6 |     1 | JU4                 | Pref         | 01-PEC02SAAN2P-21   | PEC02SAAN                              | SULLINS                   | PEC02SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                                                  |
-|      7 |     4 | R1, R5, R7, R11     | Pref         | 80-0000R-AA6        | CRCW06030000Z0                         | VISHAY DALE               | 0             | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.1W; THICK FILM                                                                                                                                         |
-|      8 |     1 | R3                  | Pref         | 80-0180R-24         | CRCW0603180RFK                         | VISHAY DALE               | 180           | RESISTOR, 0603, 180 Ω , 1%, 100PPM, 0.10W, THICK FILM                                                                                                                                      |
-|      9 |     2 | R6, R10             | Pref         | 80-0050R-H9         | RG1608N-500-W                          | SUSUMU CO LTD.            | 50            | RESISTOR; 0603; 50 Ω ; 0.05%; 10PPM; 0.10W; THIN FILM                                                                                                                                      |
-|     10 |     1 | R8                  | Pref         | 80-001K8-24         | CRCW06031K80FK                         | VISHAY DALE               | 1.8K          | RESISTOR, 0603, 1.8K Ω , 1%, 100PPM, 0.10W, THICK FILM                                                                                                                                     |
-|     11 |     1 | R9                  | Pref         | 80-0200R-24         | CRCW06032000FK                         | VISHAY DALE               | 200           | RESISTOR; 0603; 200 Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                      |
-|     12 |     4 | SU1-SU4             | Pref         | 02-JMPFSTC02SYAN-00 | STC02SYAN                              | SULLINS ELECTRONICS CORP. | STC02SYAN     | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                                                              |
-|     13 |     4 | TP1, TP2, TP4, TP5  | Pref         | 02-TPMINI5001-00    | 5001                                   | KEYSTONE                  | N/A           | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST      |
-|     14 |     4 | TP3, TP6, TP7, TP11 | Pref         | 02-TPMINI5012-00    | 5012                                   | KEYSTONE                  | N/A           | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
-|     15 |     1 | U1                  | Pref         | 00-SAMPLE-01        | MAX4475AUT/V+                          | MAXIM                     | MAX4475AUT/V+ | EVKIT PART-IC; PKG. OUTLINE DWG.: 21-0058; SOT23-6                                                                                                                                         |
-|     16 |     1 | VDD                 | Pref         | 02-TPMINI5010-00    | 5010                                   | KEYSTONE                  | N/A           | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; NOT FOR COLD TEST                                                                                                                       |
-|     17 |     1 | VSS                 | Pref         | 02-TPMINI5013-00    | 5013                                   | KEYSTONE                  | N/A           | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST  |
-|     18 |     1 | PCB                 | -            | EPCB4475            | MAX4475                                | MAXIM                     | PCB           | PCB:MAX4475                                                                                                                                                                                |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFGPART# | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 2 | C4, C6 | Pref | 20-000U1-P6B | C1608X7R1E104K080AA | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1µF; 25V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC = X7R |
+| 2 | 2 | C5, C7 | Pref | 20-004U7-L3 | C1608X5R1E475K080AC; GRM188R61E475KE11 | TDK; MURATA | 4.7UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7µF; 25V; TOL = 10%; TG = -55°C TO +85°C; TC = X5R |
+| 3 | 2 | GND, GND1 | Pref | 02-TPMINI5011-00 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 4 | 3 | INM, INP, OUTA | Pref | 01-31532952RFX5P-01 | 31-5329-52RFX | AMPHENOL | 31-5329-52RFX | CONNECTOR; FEMALE; THROUGH HOLE; BNC 50 Ω PCB RECEPTACLE; STRAIGHT; 5PINS |
+| 5 | 3 | JU1-JU3 | Pref | 01-PEC03SAAN3P-21 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 6 | 1 | JU4 | Pref | 01-PEC02SAAN2P-21 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 7 | 4 | R1, R5, R7, R11 | Pref | 80-0000R-AA6 | CRCW06030000Z0 | VISHAY DALE | 0 | RESISTOR; 0603; 0 Ω ; 0%; JUMPER; 0.1W; THICK FILM |
+| 8 | 1 | R3 | Pref | 80-0180R-24 | CRCW0603180RFK | VISHAY DALE | 180 | RESISTOR, 0603, 180 Ω , 1%, 100PPM, 0.10W, THICK FILM |
+| 9 | 2 | R6, R10 | Pref | 80-0050R-H9 | RG1608N-500-W | SUSUMU CO LTD. | 50 | RESISTOR; 0603; 50 Ω ; 0.05%; 10PPM; 0.10W; THIN FILM |
+| 10 | 1 | R8 | Pref | 80-001K8-24 | CRCW06031K80FK | VISHAY DALE | 1.8K | RESISTOR, 0603, 1.8K Ω , 1%, 100PPM, 0.10W, THICK FILM |
+| 11 | 1 | R9 | Pref | 80-0200R-24 | CRCW06032000FK | VISHAY DALE | 200 | RESISTOR; 0603; 200 Ω ; 1%; 100PPM; 0.10W; THICK FILM |
+| 12 | 4 | SU1-SU4 | Pref | 02-JMPFSTC02SYAN-00 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.256IN; BLACK; INSULATION = PBT CONTACT = PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 13 | 4 | TP1, TP2, TP4, TP5 | Pref | 02-TPMINI5001-00 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
+| 14 | 4 | TP3, TP6, TP7, TP11 | Pref | 02-TPMINI5012-00 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
+| 15 | 1 | U1 | Pref | 00-SAMPLE-01 | MAX4475AUT/V+ | MAXIM | MAX4475AUT/V+ | EVKIT PART-IC; PKG. OUTLINE DWG.: 21-0058; SOT23-6 |
+| 16 | 1 | VDD | Pref | 02-TPMINI5010-00 | 5010 | KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; NOT FOR COLD TEST |
+| 17 | 1 | VSS | Pref | 02-TPMINI5013-00 | 5013 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
+| 18 | 1 | PCB | - | EPCB4475 | MAX4475 | MAXIM | PCB | PCB:MAX4475 |
 
 DO NOT PURCHASE(DNP)
 
-| ITEM   |   QTY | REF DES     | VAR STATUS   | MAXINV   | MFGPART#   | MANUFACTURER   | VALUE   | DESCRIPTION                                      |
-|--------|-------|-------------|--------------|----------|------------|----------------|---------|--------------------------------------------------|
-| 1      |     3 | C1-C3       | DNP          | N/A      | N/A        | N/A            | OPEN    | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR - EVKIT |
-| 2      |     3 | R2, R4, R12 | DNP          | N/A      | N/A        | N/A            | OPEN    | PACKAGE OUTLINE 0603 RESISTOR - EVKIT            |
-| TOTAL  |     6 |             |              |          |            |                |         |                                                  |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFGPART# | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 3 | C1-C3 | DNP | N/A | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR - EVKIT |
+| 2 | 3 | R2, R4, R12 | DNP | N/A | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR - EVKIT |
+| TOTAL | 6 |  |  |  |  |  |  |  |
 
 PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)
 
-|   ITEM |   QTY | REF DES     | VAR STATUS   | MAXINV        | MFGPART#      | MANUFACTURER   | VALUE   | DESCRIPTION                                           |
-|--------|-------|-------------|--------------|---------------|---------------|----------------|---------|-------------------------------------------------------|
-|      1 |     1 | PACKOUT_BOX | DNI          | 88-00712-MDM  | 88-00712-MDM  | N/A            | ?       | BOX;+;MEDIUM BROWN 9 3/8' X 7 1/4' X 2 1/2            |
-|      2 |     1 | PACKOUT_BOX | DNI          | 87-02159-000  | 87-02159-000  | N/A            | ?       | ESD BAG;+;BAG; STATIC SHIELD 5X8;W/ESD LOGO           |
-|      3 |     1 | PACKOUT_BOX | DNI          | 85-MAXKIT-PNK | 85-MAXKIT-PNK | N/A            | ?       | PINK FOAM;FOAM;ANTI-STATIC PE 12inX12inX5MM - PACKOUT |
-|      4 |     1 | PACKOUT_BOX | DNI          | EVINSERT      | EVINSERT      | N/A            | ?       | WEB INSTRUCTIONS FOR MAXIM DATA SHEET                 |
-|      5 |     1 | PACKOUT_BOX | DNI          | 85-84003-006  | 85-84003-006  | N/A            | ?       | LABEL(EV KIT BOX) - PACKOUT                           |
+| ITEM | QTY | REF DES | VAR STATUS | MAXINV | MFGPART# | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 1 | PACKOUT_BOX | DNI | 88-00712-MDM | 88-00712-MDM | N/A | ? | BOX;+;MEDIUM BROWN 9 3/8' X 7 1/4' X 2 1/2 |
+| 2 | 1 | PACKOUT_BOX | DNI | 87-02159-000 | 87-02159-000 | N/A | ? | ESD BAG;+;BAG; STATIC SHIELD 5X8;W/ESD LOGO |
+| 3 | 1 | PACKOUT_BOX | DNI | 85-MAXKIT-PNK | 85-MAXKIT-PNK | N/A | ? | PINK FOAM;FOAM;ANTI-STATIC PE 12inX12inX5MM - PACKOUT |
+| 4 | 1 | PACKOUT_BOX | DNI | EVINSERT | EVINSERT | N/A | ? | WEB INSTRUCTIONS FOR MAXIM DATA SHEET |
+| 5 | 1 | PACKOUT_BOX | DNI | 85-84003-006 | 85-84003-006 | N/A | ? | LABEL(EV KIT BOX) - PACKOUT |
 
 TOTAL
 
@@ -208,9 +208,9 @@ MAX4475 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

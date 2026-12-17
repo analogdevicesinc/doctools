@@ -15,17 +15,17 @@ The  EV  kit  comes  with  the  MAX4936ACTO+  installed, but can also be used to
 
 Warning: The  EV  kit  is  designed  to  operate  with  high voltages. Dangerous voltages are present on this EV kit and on equipment connected to it. Users who power up this EV kit or the power sources connected to it must be careful to follow safety procedures appropriately to work with high-voltage electrical equipment.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1-C16        |     0 | Not installed, ceramic capacitors (0603)                               |
-| C17, C19, C21 |     3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
-| C18, C20, C22 |     3 | 1 F F Q 10%, 16V, X7R ceramic capacitors (0603) Murata GRM188R71C105K  |
-| D1-D8         |     0 | Not installed, diodes (3 SOT23)                                        |
-| D9-D16        |     8 | Small-signal diodes (3 SOT23) Fairchild MMBD700                        |
-| GND           |     8 | Black test points                                                      |
-| JU1-JU8       |     8 | 2-pin headers                                                          |
-| JU9-JU13      |     5 | 3-pin headers                                                          |
-| L1-L8         |     0 | Not installed, inductors (0805)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C16 | 0 | Not installed, ceramic capacitors (0603) |
+| C17, C19, C21 | 3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C18, C20, C22 | 3 | 1 F F Q 10%, 16V, X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| D1-D8 | 0 | Not installed, diodes (3 SOT23) |
+| D9-D16 | 8 | Small-signal diodes (3 SOT23) Fairchild MMBD700 |
+| GND | 8 | Black test points |
+| JU1-JU8 | 8 | 2-pin headers |
+| JU9-JU13 | 5 | 3-pin headers |
+| L1-L8 | 0 | Not installed, inductors (0805) |
 
 ## Features
 
@@ -42,23 +42,23 @@ Ordering Information appears at end of data sheet.
 
 * EP = Exposed pad.
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                              |
-|---------------------------------|-------|----------------------------------------------------------|
-| R1-R8                           |     0 | Not installed, resistors (2512)                          |
-| R9-R16                          |     0 | Not installed, resistors (0603)                          |
-| SWA1-SWA8, SWB1-SWB8, SWC1-SWC8 |    24 | SMA PC-mount connectors                                  |
-| TP1-TP16                        |    16 | Yellow test points                                       |
-| TP17-TP24, VCC, VDD             |    10 | Red test points                                          |
-| U1                              |     1 | High-voltage T/R switch (42 TQFN-EP*) Maxim MAX4936ACTO+ |
-| VEE                             |     1 | White test point                                         |
-| -                               |    13 | Shunts                                                   |
-| -                               |     1 | PCB: MAX4936A EVALUATION KIT                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1-R8 | 0 | Not installed, resistors (2512) |
+| R9-R16 | 0 | Not installed, resistors (0603) |
+| SWA1-SWA8, SWB1-SWB8, SWC1-SWC8 | 24 | SMA PC-mount connectors |
+| TP1-TP16 | 16 | Yellow test points |
+| TP17-TP24, VCC, VDD | 10 | Red test points |
+| U1 | 1 | High-voltage T/R switch (42 TQFN-EP*) Maxim MAX4936ACTO+ |
+| VEE | 1 | White test point |
+| - | 13 | Shunts |
+| - | 1 | PCB: MAX4936A EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX4936A when contacting these component suppliers.
@@ -81,24 +81,24 @@ The  EV  kit  is  fully  assembled  and  tested.  Follow  the steps below to ver
 
 ## Table 1. Jumper Descriptions (JU1-JU13)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                      |
-|----------|------------------|------------------------------------------------------------------|
-| JU1      | Installed        | SWC1 is connected to GND. Internal diodes are used for clamping. |
-| JU1      | Not installed*   | SWC1 is open. Diodes can be used as grass-clipping diodes.       |
-| JU2      | Installed        | SWC2 is connected to GND. Internal diodes are used for clamping. |
-| JU2      | Not installed*   | SWC2 is open. Diodes can be used as grass-clipping diodes.       |
-| JU3      | Installed        | SWC3 is connected to GND. Internal diodes are used for clamping. |
-| JU3      | Not installed*   | SWC3 is open. Diodes can be used as grass-clipping diodes.       |
-| JU4      | Installed        | SWC4 is connected to GND. Internal diodes are used for clamping. |
-| JU4      | Not installed*   | SWC4 is open. Diodes can be used as grass-clipping diodes.       |
-| JU5      | Installed        | SWC5 is connected to GND. Internal diodes are used for clamping. |
-| JU5      | Not installed*   | SWC5 is open. Diodes can be used as grass-clipping diodes.       |
-| JU6      | Installed        | SWC6 is connected to GND. Internal diodes are used for clamping. |
-| JU6      | Not installed*   | SWC6 is open. Diodes can be used as grass-clipping diodes.       |
-| JU7      | Installed        | SWC7 is connected to GND. Internal diodes are used for clamping. |
-| JU7      | Not installed*   | SWC7 is open. Diodes can be used as grass-clipping diodes.       |
-| JU8      | Installed        | SWC8 is connected to GND. Internal diodes are used for clamping. |
-| JU8      | Not installed*   | SWC8 is open. Diodes can be used as grass-clipping diodes.       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed | SWC1 is connected to GND. Internal diodes are used for clamping. |
+| JU1 | Not installed* | SWC1 is open. Diodes can be used as grass-clipping diodes. |
+| JU2 | Installed | SWC2 is connected to GND. Internal diodes are used for clamping. |
+| JU2 | Not installed* | SWC2 is open. Diodes can be used as grass-clipping diodes. |
+| JU3 | Installed | SWC3 is connected to GND. Internal diodes are used for clamping. |
+| JU3 | Not installed* | SWC3 is open. Diodes can be used as grass-clipping diodes. |
+| JU4 | Installed | SWC4 is connected to GND. Internal diodes are used for clamping. |
+| JU4 | Not installed* | SWC4 is open. Diodes can be used as grass-clipping diodes. |
+| JU5 | Installed | SWC5 is connected to GND. Internal diodes are used for clamping. |
+| JU5 | Not installed* | SWC5 is open. Diodes can be used as grass-clipping diodes. |
+| JU6 | Installed | SWC6 is connected to GND. Internal diodes are used for clamping. |
+| JU6 | Not installed* | SWC6 is open. Diodes can be used as grass-clipping diodes. |
+| JU7 | Installed | SWC7 is connected to GND. Internal diodes are used for clamping. |
+| JU7 | Not installed* | SWC7 is open. Diodes can be used as grass-clipping diodes. |
+| JU8 | Installed | SWC8 is connected to GND. Internal diodes are used for clamping. |
+| JU8 | Not installed* | SWC8 is open. Diodes can be used as grass-clipping diodes. |
 
 <!-- image -->
 
@@ -139,18 +139,18 @@ The  EV  kit  is  fully  assembled  and  tested.  Follow  the steps below to ver
 
 ## Table 1. Jumper Descriptions (JU1-JU13) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                |
-|----------|------------------|------------------------------------------------------------|
-| JU9      | 1-2              | Channels I-4 (SW_1-SW_4) enabled.                          |
-| JU9      | 2-3*             | Channels 1-4 (SW_1-SW_4) disabled.                         |
-| JU10     | 1-2              | Channels 5-8 (SW_5-SW_8) enabled.                          |
-| JU10     | 2-3*             | Channels 5-8 (SW_5-SW_8) disabled.                         |
-| JU11     | 1-2              | See Table 4 for proper JU11, JU12, and JU13 configuration. |
-| JU11     | 2-3*             | See Table 4 for proper JU11, JU12, and JU13 configuration. |
-| JU12     | 1-2              | See Table 4 for proper JU11, JU12, and JU13 configuration. |
-| JU12     | 2-3*             | See Table 4 for proper JU11, JU12, and JU13 configuration. |
-| JU13     | 1-2              | See Table 4 for proper JU11, JU12, and JU13 configuration. |
-| JU13     | 2-3*             | See Table 4 for proper JU11, JU12, and JU13 configuration. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU9 | 1-2 | Channels I-4 (SW_1-SW_4) enabled. |
+| JU9 | 2-3* | Channels 1-4 (SW_1-SW_4) disabled. |
+| JU10 | 1-2 | Channels 5-8 (SW_5-SW_8) enabled. |
+| JU10 | 2-3* | Channels 5-8 (SW_5-SW_8) disabled. |
+| JU11 | 1-2 | See Table 4 for proper JU11, JU12, and JU13 configuration. |
+| JU11 | 2-3* | See Table 4 for proper JU11, JU12, and JU13 configuration. |
+| JU12 | 1-2 | See Table 4 for proper JU11, JU12, and JU13 configuration. |
+| JU12 | 2-3* | See Table 4 for proper JU11, JU12, and JU13 configuration. |
+| JU13 | 1-2 | See Table 4 for proper JU11, JU12, and JU13 configuration. |
+| JU13 | 2-3* | See Table 4 for proper JU11, JU12, and JU13 configuration. |
 
 ## Detailed Description of Hardware
 
@@ -208,33 +208,33 @@ The EV Kit PCB can also be used to evaluate the pincompatible MAX4937A IC. The M
 
 ## Table 2. EN1 Enable Control (JU9)
 
-| SHUNT POSITION   | EN1 PIN                                    | CHANNEL 1-4 STATUS                            |
-|------------------|--------------------------------------------|-----------------------------------------------|
-| 1-2              | Connected to VDD                           | Enabled                                       |
-| 2-3*             | Connected to GND                           | Disabled                                      |
-| Not installed    | Connected to an external signal controller | Dependent on the voltage level applied at EN1 |
+| SHUNT POSITION | EN1 PIN | CHANNEL 1-4 STATUS |
+| - | - | - |
+| 1-2 | Connected to VDD | Enabled |
+| 2-3* | Connected to GND | Disabled |
+| Not installed | Connected to an external signal controller | Dependent on the voltage level applied at EN1 |
 
 ## Table 3. EN2 Enable Control (JU10)
 
-| SHUNT POSITION   | EN2 PIN                                    | CHANNEL 5-8 STATUS                            |
-|------------------|--------------------------------------------|-----------------------------------------------|
-| 1-2              | Connected to VDD                           | Enabled                                       |
-| 2-3*             | Connected to GND                           | Disabled                                      |
-| Not installed    | Connected to an external signal controller | Dependent on the voltage level applied at EN2 |
+| SHUNT POSITION | EN2 PIN | CHANNEL 5-8 STATUS |
+| - | - | - |
+| 1-2 | Connected to VDD | Enabled |
+| 2-3* | Connected to GND | Disabled |
+| Not installed | Connected to an external signal controller | Dependent on the voltage level applied at EN2 |
 
 ## Table 4. Diode Bridge Current Setting (JU11, JU12, JU13)
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | TYPICAL DIODE BRIDGE CURRENT (mA)   | TYPICAL DIODE BRIDGE CURRENT (mA)   |
-|------------------|------------------|------------------|-------------------------------------|-------------------------------------|
-| JU11             | JU12             | JU13             | VCC = +3.3V                         | VCC = +5V                           |
-| 2-3*             | 2-3*             | 2-3*             | 0                                   | 0                                   |
-| 2-3              | 2-3              | 1-2              | 0.28                                | 0.47                                |
-| 2-3              | 1-2              | 2-3              | 0.56                                | 0.94                                |
-| 2-3              | 1-2              | 1-2              | 0.84                                | 1.41                                |
-| 1-2              | 2-3              | 2-3              | 1.11                                | 1.89                                |
-| 1-2              | 2-3              | 1-2              | 1.39                                | 2.36                                |
-| 1-2              | 1-2              | 2-3              | 1.67                                | 2.83                                |
-| 1-2              | 1-2              | 1-2              | 1.95                                | 3.30                                |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | TYPICAL DIODE BRIDGE CURRENT (mA) | TYPICAL DIODE BRIDGE CURRENT (mA) |
+| - | - | - | - | - |
+| JU11 | JU12 | JU13 | VCC = +3.3V | VCC = +5V |
+| 2-3* | 2-3* | 2-3* | 0 | 0 |
+| 2-3 | 2-3 | 1-2 | 0.28 | 0.47 |
+| 2-3 | 1-2 | 2-3 | 0.56 | 0.94 |
+| 2-3 | 1-2 | 1-2 | 0.84 | 1.41 |
+| 1-2 | 2-3 | 2-3 | 1.11 | 1.89 |
+| 1-2 | 2-3 | 1-2 | 1.39 | 2.36 |
+| 1-2 | 1-2 | 2-3 | 1.67 | 2.83 |
+| 1-2 | 1-2 | 1-2 | 1.95 | 3.30 |
 
 ## MAX4936A Evaluation Kit
 
@@ -310,8 +310,8 @@ Figure 6. MAX4936A EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4936AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -324,8 +324,8 @@ Figure 6. MAX4936A EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

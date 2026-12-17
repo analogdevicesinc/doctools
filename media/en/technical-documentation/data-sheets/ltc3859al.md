@@ -51,51 +51,51 @@ All registered trademarks and trademarks are the property of their respective ow
 
 ## ABSOLUTE MAXIMUM RATINGS (Note 1)
 
-| Bias Input Supply Voltage (V BIAS )..............                                                    | -0.3V to 40V                                     |
-|------------------------------------------------------------------------------------------------------|--------------------------------------------------|
-| Buck Top Side Driver Voltages (BOOST1, BOOST2) .............................                         | -0.3V to 46V                                     |
-| Boost Top Side Driver Voltages (BOOST3) ............................................                 | -0.3V to 76V                                     |
-| Buck Switch Voltage (SW1, SW2)                                                                       | ................-5V to 40V                       |
-| Boost Switch Voltage (SW3)                                                                           | ........................-5V to 70V               |
-| INTV CC , (BOOST1-SW1), (BOOST2-SW2), (BOOST3-SW3)...........                                        | -0.3V to 6V                                      |
-| RUN1, RUN2, RUN3                                                                                     | .................................... -0.3V to 8V |
-| Maximum Current Sourced Into Pin from Source >8V ..............................................100µA |                                                  |
+| Bias Input Supply Voltage (V BIAS ).............. | -0.3V to 40V |
+| - | - |
+| Buck Top Side Driver Voltages (BOOST1, BOOST2) ............................. | -0.3V to 46V |
+| Boost Top Side Driver Voltages (BOOST3) ............................................ | -0.3V to 76V |
+| Buck Switch Voltage (SW1, SW2) | ................-5V to 40V |
+| Boost Switch Voltage (SW3) | ........................-5V to 70V |
+| INTV CC , (BOOST1-SW1), (BOOST2-SW2), (BOOST3-SW3)........... | -0.3V to 6V |
+| RUN1, RUN2, RUN3 | .................................... -0.3V to 8V |
+| Maximum Current Sourced Into Pin from Source >8V ..............................................100µA |  |
 
 ## PIN CONFIGURATION
 
 <!-- image -->
 
-| SENSE1 + , SENSE2 + , SENSE1 - SENSE2 -                                                                                      |
-|------------------------------------------------------------------------------------------------------------------------------|
-| Voltages ..................................... -0.3V to 28V                                                                  |
-| SENSE3 + , SENSE3 - Voltages..................... -0.3V to 40V                                                               |
-| FREQ Voltages ......................................-0.3V to INTV CC                                                         |
-| EXTV CC ...................................................... -0.3V to 14V                                                  |
+| SENSE1 + , SENSE2 + , SENSE1 - SENSE2 - |
+| - |
+| Voltages ..................................... -0.3V to 28V |
+| SENSE3 + , SENSE3 - Voltages..................... -0.3V to 40V |
+| FREQ Voltages ......................................-0.3V to INTV CC |
+| EXTV CC ...................................................... -0.3V to 14V |
 | I TH1 , I TH2 , I TH3 , V FB1 , V FB2 , V FB3 Voltages.... -0.3V to 6V PLLIN/MODE, PGOOD1, OV3 Voltages ........ -0.3V to 6V |
-| TRACK/SS2, SS3 Voltages ..... -0.3V to                                                                                       |
-| TRACK/SS1, 6V                                                                                                                |
-| Operating Junction Temperature Range (Notes 2, 3) LTC3859ALE, LTC3859ALI ................-40°C to 125°C                      |
-| LTC3859ALH .....................................-40°C to 150°C                                                               |
-| LTC3859ALMP................................... -55°C to 150°C                                                                |
-| Storage Temperature Range ..............-65°C to 150°C                                                                       |
+| TRACK/SS2, SS3 Voltages ..... -0.3V to |
+| TRACK/SS1, 6V |
+| Operating Junction Temperature Range (Notes 2, 3) LTC3859ALE, LTC3859ALI ................-40°C to 125°C |
+| LTC3859ALH .....................................-40°C to 150°C |
+| LTC3859ALMP................................... -55°C to 150°C |
+| Storage Temperature Range ..............-65°C to 150°C |
 
 <!-- image -->
 
 ## ORDER INFORMATION
 
-| LEAD FREE FINISH      | TAPE AND REEL         | PART MARKING*         | PACKAGE DESCRIPTION             | TEMPERATURE RANGE     |
-|-----------------------|-----------------------|-----------------------|---------------------------------|-----------------------|
-| LTC3859ALEFE#PBF      | LTC3859ALEFE#TRPBF    | LTC3859ALFE           | 38-Lead Plastic TSSOP           | -40°C to 125°C        |
-| LTC3859ALIFE#PBF      | LTC3859ALIFE#TRPBF    | LTC3859ALFE           | 38-Lead Plastic TSSOP           | -40°C to 125°C        |
-| LTC3859ALHFE#PBF      | LTC3859ALHFE#TRPBF    | LTC3859ALFE           | 38-Lead Plastic TSSOP           | -40°C to 150°C        |
-| LTC3859ALMPFE#PBF     | LTC3859ALMPFE#TRPBF   | LTC3859ALFE           | 38-Lead Plastic TSSOP           | -55°C to 150°C        |
-| LTC3859ALEUHF#PBF     | LTC3859ALEUHF#TRPBF   | 3859AL                | 38-Lead (5mm × 7mm) Plastic QFN | -40°C to 125°C        |
-| LTC3859ALIUHF#PBF     | LTC3859ALIUHF#TRPBF   | 3859AL                | 38-Lead (5mm × 7mm) Plastic QFN | -40°C to 125°C        |
-| LTC3859ALHUHF#PBF     | LTC3859ALHUHF#TRPBF   | 3859AL                | 38-Lead (5mm × 7mm) Plastic QFN | -40°C to 150°C        |
-| LTC3859ALMPUHF#PBF    | LTC3859ALMPUHF#TRPBF  | 3859AL                | 38-Lead (5mm × 7mm) Plastic QFN | -55°C to 150°C        |
-| AUTOMOTIVE PRODUCTS** | AUTOMOTIVE PRODUCTS** | AUTOMOTIVE PRODUCTS** | AUTOMOTIVE PRODUCTS**           | AUTOMOTIVE PRODUCTS** |
-| LTC3859ALIUHF#WPBF    | LTC3859ALIUHF#WTRPBF  | 3859AL                | 38-Lead (5mm × 7mm) Plastic QFN | -40°C to 125°C        |
-| LTC3859ALHUHF#WPBF    | LTC3859ALHUHF#WTRPBF  | 3859AL                | 38-Lead (5mm × 7mm) Plastic QFN | -40°C to 150°C        |
+| LEAD FREE FINISH | TAPE AND REEL | PART MARKING* | PACKAGE DESCRIPTION | TEMPERATURE RANGE |
+| - | - | - | - | - |
+| LTC3859ALEFE#PBF | LTC3859ALEFE#TRPBF | LTC3859ALFE | 38-Lead Plastic TSSOP | -40°C to 125°C |
+| LTC3859ALIFE#PBF | LTC3859ALIFE#TRPBF | LTC3859ALFE | 38-Lead Plastic TSSOP | -40°C to 125°C |
+| LTC3859ALHFE#PBF | LTC3859ALHFE#TRPBF | LTC3859ALFE | 38-Lead Plastic TSSOP | -40°C to 150°C |
+| LTC3859ALMPFE#PBF | LTC3859ALMPFE#TRPBF | LTC3859ALFE | 38-Lead Plastic TSSOP | -55°C to 150°C |
+| LTC3859ALEUHF#PBF | LTC3859ALEUHF#TRPBF | 3859AL | 38-Lead (5mm × 7mm) Plastic QFN | -40°C to 125°C |
+| LTC3859ALIUHF#PBF | LTC3859ALIUHF#TRPBF | 3859AL | 38-Lead (5mm × 7mm) Plastic QFN | -40°C to 125°C |
+| LTC3859ALHUHF#PBF | LTC3859ALHUHF#TRPBF | 3859AL | 38-Lead (5mm × 7mm) Plastic QFN | -40°C to 150°C |
+| LTC3859ALMPUHF#PBF | LTC3859ALMPUHF#TRPBF | 3859AL | 38-Lead (5mm × 7mm) Plastic QFN | -55°C to 150°C |
+| AUTOMOTIVE PRODUCTS** | AUTOMOTIVE PRODUCTS** | AUTOMOTIVE PRODUCTS** | AUTOMOTIVE PRODUCTS** | AUTOMOTIVE PRODUCTS** |
+| LTC3859ALIUHF#WPBF | LTC3859ALIUHF#WTRPBF | 3859AL | 38-Lead (5mm × 7mm) Plastic QFN | -40°C to 125°C |
+| LTC3859ALHUHF#WPBF | LTC3859ALHUHF#WTRPBF | 3859AL | 38-Lead (5mm × 7mm) Plastic QFN | -40°C to 150°C |
 
 Contact the factory for parts specified with wider operating temperature ranges. *The temperature grade is identified by a label on the shipping container.
 
@@ -111,17 +111,17 @@ The l junction temperature range, otherwise specifications are at T A  = 25°C. 
 
 <!-- image -->
 
-| SYMBOL     | PARAMETER                                 | CONDITIONS                                                                                              |     | MIN               | TYP               | MAX               | UNITS   |
-|------------|-------------------------------------------|---------------------------------------------------------------------------------------------------------|-----|-------------------|-------------------|-------------------|---------|
-| V BIAS     | Bias Input Supply Operating Voltage Range |                                                                                                         |     | 4.5               |                   | 38                | V       |
-| V FB1,2    | Buck Regulated Feedback Voltage           | (Note 4); I TH1,2 Voltage = 1.2V 0°C to 85°C, All Grades LTC3859ALE, LTC3859ALI LTC3859ALH, LTC3859ALMP | l l | 0.792 0.788 0.786 | 0.800 0.800 0.800 | 0.808 0.812 0.812 | V V V   |
-| V FB3      | Boost Regulated Feedback Voltage          | (Note 4); I TH3 Voltage = 1.2V 0°C to 85°C, All Grades LTC3859ALE, LTC3859ALI LTC3859ALH, LTC3859ALMP   | l l | 1.183 1.181 1.176 | 1.200 1.200 1.200 | 1.214 1.218 1.218 | V V V   |
-| I FB1,2,3  | Feedback Current                          | (Note 4)                                                                                                |     |                   | -2                | ±50               | nA      |
-| V REFLNREG | Reference Voltage Line Regulation         | (Note 4); V BIAS = 4.5V to 38V                                                                          |     |                   | 0.002             | 0.02              | %/V     |
-| V LOADREG  | Output Voltage Load Regulation            | (Note 4)                                                                                                |     |                   |                   |                   |         |
-| V LOADREG  |                                           | Measured in Servo Loop; D I TH Voltage = 1.2V to 0.7V                                                   | l   |                   | 0.01              | 0.1               | %       |
-| V LOADREG  |                                           | Measured in Servo Loop; D I TH Voltage = 1.2V to 2V                                                     | l   |                   | -0.01             | -0.1              | %       |
-| g m1,2,3   | Transconductance Amplifier g m            | (Note 4); I TH1,2,3 = 1.2V; Sink/Source 5µA                                                             |     |                   | 2                 |                   | mmho    |
+| SYMBOL | PARAMETER | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| V BIAS | Bias Input Supply Operating Voltage Range |  |  | 4.5 |  | 38 | V |
+| V FB1,2 | Buck Regulated Feedback Voltage | (Note 4); I TH1,2 Voltage = 1.2V 0°C to 85°C, All Grades LTC3859ALE, LTC3859ALI LTC3859ALH, LTC3859ALMP | l l | 0.792 0.788 0.786 | 0.800 0.800 0.800 | 0.808 0.812 0.812 | V V V |
+| V FB3 | Boost Regulated Feedback Voltage | (Note 4); I TH3 Voltage = 1.2V 0°C to 85°C, All Grades LTC3859ALE, LTC3859ALI LTC3859ALH, LTC3859ALMP | l l | 1.183 1.181 1.176 | 1.200 1.200 1.200 | 1.214 1.218 1.218 | V V V |
+| I FB1,2,3 | Feedback Current | (Note 4) |  |  | -2 | ±50 | nA |
+| V REFLNREG | Reference Voltage Line Regulation | (Note 4); V BIAS = 4.5V to 38V |  |  | 0.002 | 0.02 | %/V |
+| V LOADREG | Output Voltage Load Regulation | (Note 4) |  |  |  |  |  |
+| V LOADREG |  | Measured in Servo Loop; D I TH Voltage = 1.2V to 0.7V | l |  | 0.01 | 0.1 | % |
+| V LOADREG |  | Measured in Servo Loop; D I TH Voltage = 1.2V to 2V | l |  | -0.01 | -0.1 | % |
+| g m1,2,3 | Transconductance Amplifier g m | (Note 4); I TH1,2,3 = 1.2V; Sink/Source 5µA |  |  | 2 |  | mmho |
 
 <!-- image -->
 
@@ -129,65 +129,65 @@ The l junction temperature range, otherwise specifications are at T A  = 25°C. 
 
 The l denotes the specifications which apply over the specified operating junction temperature range, otherwise specifications are at T A  = 25°C. V BIAS  = 12V, V RUN1,2,3  = 5V, EXTV CC  = 0V unless otherwise noted. (Note 2)
 
-| SYMBOL                | PARAMETER                                                            | CONDITIONS                                                                                                                      |     | MIN       | TYP       | MAX       | UNITS   |
-|-----------------------|----------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------|-----|-----------|-----------|-----------|---------|
-| I Q                   | Input DC Supply Current                                              | (Note 5)                                                                                                                        |     |           |           |           |         |
-| I Q                   | Pulse-Skipping or Forced Continuous Mode (One Channel On)            | RUN1 = 5V and RUN2,3 = 0V or RUN2 = 5V and RUN1,3 = 0V or RUN3 = 5V and RUN1,2 = 0V V FB1, 2 ON = 0.83V (No Load) V FB3 = 1.25V |     |           | 1.5       |           | mA      |
-| I Q                   | Pulse-Skipping or Forced Continuous Mode (All Channels On)           | RUN1,2,3 = 5V, V FB1,2 = 0.83V (No Load) V FB3 = 1.25V                                                                          |     |           | 3         |           | mA      |
-| I Q                   | Sleep Mode (One Channel On, Buck)                                    | RUN1 = 5V and RUN2,3 = 0V or RUN2 = 5V and RUN1,3 = 0V V FB,ON = 0.83V (No Load)                                                | l l |           | 28 35     | 48 59     | µA      |
-| I Q                   | Sleep Mode (One Channel On, Boost)                                   | RUN3 = 5V and RUN1,2 = 0V V FB3 = 1.25V                                                                                         |     |           | 33        | 53        | µA      |
-| I Q                   | Sleep Mode (Buck and Boost Channel On)                               | RUN1 = 5V and RUN2 = 0V or RUN2 = 5V and RUN1 = 0V RUN3 = 5V V FB1,2 = 0.83V (No Load) V FB3 = 1.25V                            |     |           | 33 40     | 46 59     | µA      |
-| I Q                   | Sleep Mode (All Three Channels On)                                   | RUN1,2,3 = 5V, V FB1,2 = 0.83V (No Load) V FB3 = 1.25V                                                                          |     |           | 38        | 56        | µA      |
-| I Q                   | Shutdown                                                             | RUN1,2,3 = 0V                                                                                                                   |     |           | 10        | 20        | µA      |
-| UVLO                  | Undervoltage Lockout                                                 | INTV CC Ramping Up                                                                                                              | l   |           | 4.15      | 4.5       | V       |
-| V OVL1,2              | Buck Feedback Overvoltage Protection                                 | Measured at V FB1,2 Relative to Regulated V FB1,2                                                                               |     | 7         | 10        | 13        | %       |
-| I SENSE1,2 +          | SENSE + Pin Current                                                  | Bucks (Channels 1 and 2)                                                                                                        |     |           |           | ±1        | µA      |
-| I SENSE3 +            | SENSE + Pin Current                                                  | Boost (Channel 3)                                                                                                               |     |           | 170       |           | µA      |
-| I SENSE1,2 -          | SENSE - Pin Current                                                  | Bucks (Channels 1 and 2) V OUT1,2 < V INTVCC - 0.5V V OUT1,2 > V INTVCC + 0.5V                                                  |     |           | 700       | ±2        | µA µA   |
-| I SENSE3 -            | SENSE - Pin Current                                                  | Boost (Channel 3) V SENSE3 +, V SENSE3 - = 12V                                                                                  |     |           |           | ±1        | µA      |
-| DF MAX,TG             | Maximum Duty Factor for TG                                           | Bucks (Channels 1,2) in Dropout, FREQ = 0V Boost (Channel 3) in Overvoltage                                                     |     | 98        | 99 100    |           | % %     |
-| DF MAX,BG             | Maximum Duty Factor for BG                                           | Bucks (Channels 1,2) in Overvoltage Boost (Channel 3)                                                                           |     |           | 100 96    |           | % %     |
-| I TRACK/SS1,2         | Soft-Start Charge Current                                            | V TRACK/SS1,2 = 0V                                                                                                              |     | 3         | 5         | 8         | µA      |
-| I SS3                 | Soft-Start Charge Current                                            | V SS3 = 0V                                                                                                                      |     | 3         | 5         | 8         | µA      |
-| V RUN1 ON V RUN2,3 ON | RUN1 Pin Threshold RUN2,3 Pin Threshold                              | V RUN1 Rising V RUN2,3 Rising                                                                                                   | l l | 1.18 1.21 | 1.24 1.27 | 1.32 1.33 | V V     |
-| V RUN1,2,3 Hyst       | RUN Pin Hysteresis                                                   |                                                                                                                                 |     |           | 70        |           | mV      |
-| V SENSE1,2,3(MAX)     | Maximum Current Sense Threshold                                      | V FB1,2 = 0.7V, V SENSE1,2 - = 3.3V V FB1,2,3 = 1.1V, V SENSE3 + = 12V                                                          | l   | 43        | 50        | 57        | mV      |
-| V SENSE3(CM)          | SENSE3 Pins Common Mode Range (BOOST Converter Input Supply Voltage) |                                                                                                                                 |     | 2.5       |           | 38        | V       |
+| SYMBOL | PARAMETER | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| I Q | Input DC Supply Current | (Note 5) |  |  |  |  |  |
+| I Q | Pulse-Skipping or Forced Continuous Mode (One Channel On) | RUN1 = 5V and RUN2,3 = 0V or RUN2 = 5V and RUN1,3 = 0V or RUN3 = 5V and RUN1,2 = 0V V FB1, 2 ON = 0.83V (No Load) V FB3 = 1.25V |  |  | 1.5 |  | mA |
+| I Q | Pulse-Skipping or Forced Continuous Mode (All Channels On) | RUN1,2,3 = 5V, V FB1,2 = 0.83V (No Load) V FB3 = 1.25V |  |  | 3 |  | mA |
+| I Q | Sleep Mode (One Channel On, Buck) | RUN1 = 5V and RUN2,3 = 0V or RUN2 = 5V and RUN1,3 = 0V V FB,ON = 0.83V (No Load) | l l |  | 28 35 | 48 59 | µA |
+| I Q | Sleep Mode (One Channel On, Boost) | RUN3 = 5V and RUN1,2 = 0V V FB3 = 1.25V |  |  | 33 | 53 | µA |
+| I Q | Sleep Mode (Buck and Boost Channel On) | RUN1 = 5V and RUN2 = 0V or RUN2 = 5V and RUN1 = 0V RUN3 = 5V V FB1,2 = 0.83V (No Load) V FB3 = 1.25V |  |  | 33 40 | 46 59 | µA |
+| I Q | Sleep Mode (All Three Channels On) | RUN1,2,3 = 5V, V FB1,2 = 0.83V (No Load) V FB3 = 1.25V |  |  | 38 | 56 | µA |
+| I Q | Shutdown | RUN1,2,3 = 0V |  |  | 10 | 20 | µA |
+| UVLO | Undervoltage Lockout | INTV CC Ramping Up | l |  | 4.15 | 4.5 | V |
+| V OVL1,2 | Buck Feedback Overvoltage Protection | Measured at V FB1,2 Relative to Regulated V FB1,2 |  | 7 | 10 | 13 | % |
+| I SENSE1,2 + | SENSE + Pin Current | Bucks (Channels 1 and 2) |  |  |  | ±1 | µA |
+| I SENSE3 + | SENSE + Pin Current | Boost (Channel 3) |  |  | 170 |  | µA |
+| I SENSE1,2 - | SENSE - Pin Current | Bucks (Channels 1 and 2) V OUT1,2 < V INTVCC - 0.5V V OUT1,2 > V INTVCC + 0.5V |  |  | 700 | ±2 | µA µA |
+| I SENSE3 - | SENSE - Pin Current | Boost (Channel 3) V SENSE3 +, V SENSE3 - = 12V |  |  |  | ±1 | µA |
+| DF MAX,TG | Maximum Duty Factor for TG | Bucks (Channels 1,2) in Dropout, FREQ = 0V Boost (Channel 3) in Overvoltage |  | 98 | 99 100 |  | % % |
+| DF MAX,BG | Maximum Duty Factor for BG | Bucks (Channels 1,2) in Overvoltage Boost (Channel 3) |  |  | 100 96 |  | % % |
+| I TRACK/SS1,2 | Soft-Start Charge Current | V TRACK/SS1,2 = 0V |  | 3 | 5 | 8 | µA |
+| I SS3 | Soft-Start Charge Current | V SS3 = 0V |  | 3 | 5 | 8 | µA |
+| V RUN1 ON V RUN2,3 ON | RUN1 Pin Threshold RUN2,3 Pin Threshold | V RUN1 Rising V RUN2,3 Rising | l l | 1.18 1.21 | 1.24 1.27 | 1.32 1.33 | V V |
+| V RUN1,2,3 Hyst | RUN Pin Hysteresis |  |  |  | 70 |  | mV |
+| V SENSE1,2,3(MAX) | Maximum Current Sense Threshold | V FB1,2 = 0.7V, V SENSE1,2 - = 3.3V V FB1,2,3 = 1.1V, V SENSE3 + = 12V | l | 43 | 50 | 57 | mV |
+| V SENSE3(CM) | SENSE3 Pins Common Mode Range (BOOST Converter Input Supply Voltage) |  |  | 2.5 |  | 38 | V |
 
 ELECTRICAL CHARACTERISTICS The l denotes the specifications which apply over the specified operating junction temperature range, otherwise specifications are at T A  = 25°C. V BIAS  = 12V, V RUN1,2,3  = 5V, EXTV CC  = 0V unless otherwise noted. (Note 2)
 
-| SYMBOL                  | PARAMETER                                                             | CONDITIONS                                                         |                                         |    | MIN   | TYP     | MAX   | UNITS   |
-|-------------------------|-----------------------------------------------------------------------|--------------------------------------------------------------------|-----------------------------------------|----|-------|---------|-------|---------|
-| Gate Driver             |                                                                       |                                                                    |                                         |    |       |         |       |         |
-| TG1,2                   | Pull-Up On-Resistance Pull-Down On-Resistance                         |                                                                    |                                         |    |       | 2.5 1.5 |       | Ω Ω     |
-| BG1,2                   | Pull-Up On-Resistance Pull-Down On-Resistance                         |                                                                    |                                         |    |       | 2.4 1.1 |       | Ω Ω     |
-| TG3                     | Pull-Up On-Resistance Pull-Down On-Resistance                         |                                                                    |                                         |    |       | 1.2 1.0 |       | Ω Ω     |
-| BG3                     | Pull-Up On-Resistance Pull-Down On-Resistance                         |                                                                    |                                         |    |       | 1.2 1.0 |       | Ω Ω     |
-| TG1,2,3 t r TG1,2,3 t f | TG Transition Time: Rise Time Fall Time                               | (Note 6) C LOAD = 3300pF C LOAD = 3300pF                           |                                         |    |       | 25 16   |       | ns ns   |
-| BG1,2,3 t r BG1,2,3 t f | BG Transition Time: Rise Time Fall Time                               | (Note 6) C LOAD = 3300pF C LOAD = 3300pF                           |                                         |    |       | 28 13   |       | ns ns   |
-| TG/BG t 1D              | Top Gate Off to Bottom Gate On Delay Synchronous Switch-On Delay Time | C LOAD = 3300pF Each Driver                                        | Bucks (Channels 1, 2) Boost (Channel 3) |    |       | 30 70   |       | ns ns   |
-| BG/TG t 1D              | Bottom Gate Off to Top Gate On Delay Top Switch-On Delay Time         | C LOAD = 3300pF Each Driver                                        | Bucks (Channels 1, 2) Boost (Channel 3) |    |       | 30 70   |       | ns ns   |
-| INTV CC Linear          | Regulator                                                             |                                                                    |                                         |    |       |         |       |         |
-| V INTVCCVBIAS           | Internal V CC Voltage                                                 | 6V < V BIAS < 38V, V EXTVCC = 0V, I INTVCC =                       | 0mA                                     |    | 5.0   | 5.4     | 5.6   | V       |
-| V LDOVBIAS              | INTV CC Load Regulation                                               | I CC = 0mA to 50mA, V EXTVCC                                       | = 0V                                    |    |       | 0.7     | 2     | %       |
-| V INTVCCEXT             | Internal V CC Voltage                                                 | 6V < V EXTVCC < 13V, I INTVCC =                                    | 0mA                                     |    | 5.0   | 5.4     | 5.6   | V       |
-| V LDOEXT                | INTV CC Load Regulation                                               | I CC = 0mA to 50mA, V EXTVCC =                                     | 8.5V                                    |    |       | 0.7     | 2     | %       |
-| V EXTVCC                | EXTV CC Switchover Voltage                                            | EXTV CC Ramping Positive                                           |                                         |    | 4.5   | 4.7     |       | V       |
-| V LDOHYS                | EXTV CC Hysteresis                                                    |                                                                    |                                         |    |       | 200     |       | mV      |
-| Oscillator and          | Phase-Locked Loop                                                     |                                                                    |                                         |    |       |         |       |         |
-| f 25k                   | Programmable Frequency                                                | R FREQ = 25k; PLLIN/MODE = DC Voltage                              |                                         |    |       | 115     |       | kHz     |
-| f 65k                   | Programmable Frequency                                                | R FREQ = 65k; PLLIN/MODE = DC                                      | Voltage                                 |    |       | 440     |       | kHz     |
-| f 105k                  | Programmable Frequency                                                | R FREQ = 105k; PLLIN/MODE = DC Voltage                             |                                         |    |       | 835     |       | kHz     |
-| f LOW                   | Low Fixed Frequency                                                   | V FREQ = 0V PLLIN/MODE = DC                                        | Voltage                                 |    | 320   | 350     | 380   | kHz     |
-| f HIGH                  | High Fixed Frequency                                                  | V FREQ = INTV CC ; PLLIN/MODE = DC                                 | Voltage                                 |    | 485   | 535     | 585   | kHz     |
-| f SYNC                  | Synchronizable Frequency                                              | PLLIN/MODE = External Clock                                        |                                         | l  | 75    |         | 850   | kHz     |
-| PGOOD1 Output           |                                                                       |                                                                    |                                         |    |       |         |       |         |
-| V PGL1                  | PGOOD1 Voltage Low                                                    | I PGOOD1 = 2mA                                                     |                                         |    |       | 0.2     | 0.4   | V       |
-| I PGOOD1                | PGOOD1 Leakage Current                                                | V PGOOD1 = 5V                                                      |                                         |    |       |         | ±1    | µA      |
-| V PG1                   | PGOOD1 Trip Level                                                     | V FB1 with Respect to Set Regulated Voltage V FB1 Ramping Negative |                                         |    | -13   | -10     | -7    | %       |
-|                         |                                                                       | Hysteresis                                                         |                                         |    |       | 2.5     |       | %       |
-|                         |                                                                       | V FB1 Ramping Positive                                             |                                         |    | 7     | 10      | 13    | %       |
-|                         |                                                                       | Hysteresis                                                         |                                         |    |       | 2.5     |       | %       |
+| SYMBOL | PARAMETER | CONDITIONS |  |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - | - |
+| Gate Driver |  |  |  |  |  |  |  |  |
+| TG1,2 | Pull-Up On-Resistance Pull-Down On-Resistance |  |  |  |  | 2.5 1.5 |  | Ω Ω |
+| BG1,2 | Pull-Up On-Resistance Pull-Down On-Resistance |  |  |  |  | 2.4 1.1 |  | Ω Ω |
+| TG3 | Pull-Up On-Resistance Pull-Down On-Resistance |  |  |  |  | 1.2 1.0 |  | Ω Ω |
+| BG3 | Pull-Up On-Resistance Pull-Down On-Resistance |  |  |  |  | 1.2 1.0 |  | Ω Ω |
+| TG1,2,3 t r TG1,2,3 t f | TG Transition Time: Rise Time Fall Time | (Note 6) C LOAD = 3300pF C LOAD = 3300pF |  |  |  | 25 16 |  | ns ns |
+| BG1,2,3 t r BG1,2,3 t f | BG Transition Time: Rise Time Fall Time | (Note 6) C LOAD = 3300pF C LOAD = 3300pF |  |  |  | 28 13 |  | ns ns |
+| TG/BG t 1D | Top Gate Off to Bottom Gate On Delay Synchronous Switch-On Delay Time | C LOAD = 3300pF Each Driver | Bucks (Channels 1, 2) Boost (Channel 3) |  |  | 30 70 |  | ns ns |
+| BG/TG t 1D | Bottom Gate Off to Top Gate On Delay Top Switch-On Delay Time | C LOAD = 3300pF Each Driver | Bucks (Channels 1, 2) Boost (Channel 3) |  |  | 30 70 |  | ns ns |
+| INTV CC Linear | Regulator |  |  |  |  |  |  |  |
+| V INTVCCVBIAS | Internal V CC Voltage | 6V < V BIAS < 38V, V EXTVCC = 0V, I INTVCC = | 0mA |  | 5.0 | 5.4 | 5.6 | V |
+| V LDOVBIAS | INTV CC Load Regulation | I CC = 0mA to 50mA, V EXTVCC | = 0V |  |  | 0.7 | 2 | % |
+| V INTVCCEXT | Internal V CC Voltage | 6V < V EXTVCC < 13V, I INTVCC = | 0mA |  | 5.0 | 5.4 | 5.6 | V |
+| V LDOEXT | INTV CC Load Regulation | I CC = 0mA to 50mA, V EXTVCC = | 8.5V |  |  | 0.7 | 2 | % |
+| V EXTVCC | EXTV CC Switchover Voltage | EXTV CC Ramping Positive |  |  | 4.5 | 4.7 |  | V |
+| V LDOHYS | EXTV CC Hysteresis |  |  |  |  | 200 |  | mV |
+| Oscillator and | Phase-Locked Loop |  |  |  |  |  |  |  |
+| f 25k | Programmable Frequency | R FREQ = 25k; PLLIN/MODE = DC Voltage |  |  |  | 115 |  | kHz |
+| f 65k | Programmable Frequency | R FREQ = 65k; PLLIN/MODE = DC | Voltage |  |  | 440 |  | kHz |
+| f 105k | Programmable Frequency | R FREQ = 105k; PLLIN/MODE = DC Voltage |  |  |  | 835 |  | kHz |
+| f LOW | Low Fixed Frequency | V FREQ = 0V PLLIN/MODE = DC | Voltage |  | 320 | 350 | 380 | kHz |
+| f HIGH | High Fixed Frequency | V FREQ = INTV CC ; PLLIN/MODE = DC | Voltage |  | 485 | 535 | 585 | kHz |
+| f SYNC | Synchronizable Frequency | PLLIN/MODE = External Clock |  | l | 75 |  | 850 | kHz |
+| PGOOD1 Output |  |  |  |  |  |  |  |  |
+| V PGL1 | PGOOD1 Voltage Low | I PGOOD1 = 2mA |  |  |  | 0.2 | 0.4 | V |
+| I PGOOD1 | PGOOD1 Leakage Current | V PGOOD1 = 5V |  |  |  |  | ±1 | µA |
+| V PG1 | PGOOD1 Trip Level | V FB1 with Respect to Set Regulated Voltage V FB1 Ramping Negative |  |  | -13 | -10 | -7 | % |
+|  |  | Hysteresis |  |  |  | 2.5 |  | % |
+|  |  | V FB1 Ramping Positive |  |  | 7 | 10 | 13 | % |
+|  |  | Hysteresis |  |  |  | 2.5 |  | % |
 
 Rev. D
 
@@ -195,16 +195,16 @@ Rev. D
 
 The l denotes the specifications which apply over the specified operating junction temperature range, otherwise specifications are at T A  = 25°C. V BIAS  = 12V, V RUN1,2,3  = 5V, EXTV CC  = 0V unless otherwise noted. (Note 2)
 
-| SYMBOL                                 | PARAMETER                                   | CONDITIONS                                                   | TYP                                    | MAX                                    | UNITS                                  |                                        |
-|----------------------------------------|---------------------------------------------|--------------------------------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| T PG1                                  | Delay For Reporting a Fault                 |                                                              | 40                                     |                                        | µs                                     |                                        |
-| OV3 Boost Overvoltage Indicator Output | OV3 Boost Overvoltage Indicator Output      | OV3 Boost Overvoltage Indicator Output                       | OV3 Boost Overvoltage Indicator Output | OV3 Boost Overvoltage Indicator Output | OV3 Boost Overvoltage Indicator Output | OV3 Boost Overvoltage Indicator Output |
-| V OV3L                                 | OV3 Voltage Low                             | I OV3 = 2mA                                                  | 0.2                                    | 0.4                                    | V                                      |                                        |
-| I OV3                                  | OV3 Leakage Current                         | V OV3 = 5V                                                   |                                        | ±1                                     | µA                                     |                                        |
-| V OV                                   | OV3 Trip Level                              | V FB3 Ramping Positive with Respect to Set Regulated Voltage | 10                                     | 13                                     | %                                      |                                        |
-|                                        |                                             | Hysteresis                                                   | 1.5                                    |                                        | %                                      |                                        |
-| BOOST3 Charge Pump                     | BOOST3 Charge Pump                          | BOOST3 Charge Pump                                           | BOOST3 Charge Pump                     | BOOST3 Charge Pump                     | BOOST3 Charge Pump                     | BOOST3 Charge Pump                     |
-| I BST3                                 | BOOST3 Charge Pump Available Output Current | V BOOST3 = 16V; V SW3 = 12V; Forced Continuous Mode          | 65                                     |                                        | µA                                     |                                        |
+| SYMBOL | PARAMETER | CONDITIONS | TYP | MAX | UNITS |  |
+| - | - | - | - | - | - | - |
+| T PG1 | Delay For Reporting a Fault |  | 40 |  | µs |  |
+| OV3 Boost Overvoltage Indicator Output | OV3 Boost Overvoltage Indicator Output | OV3 Boost Overvoltage Indicator Output | OV3 Boost Overvoltage Indicator Output | OV3 Boost Overvoltage Indicator Output | OV3 Boost Overvoltage Indicator Output | OV3 Boost Overvoltage Indicator Output |
+| V OV3L | OV3 Voltage Low | I OV3 = 2mA | 0.2 | 0.4 | V |  |
+| I OV3 | OV3 Leakage Current | V OV3 = 5V |  | ±1 | µA |  |
+| V OV | OV3 Trip Level | V FB3 Ramping Positive with Respect to Set Regulated Voltage | 10 | 13 | % |  |
+|  |  | Hysteresis | 1.5 |  | % |  |
+| BOOST3 Charge Pump | BOOST3 Charge Pump | BOOST3 Charge Pump | BOOST3 Charge Pump | BOOST3 Charge Pump | BOOST3 Charge Pump | BOOST3 Charge Pump |
+| I BST3 | BOOST3 Charge Pump Available Output Current | V BOOST3 = 16V; V SW3 = 12V; Forced Continuous Mode | 65 |  | µA |  |
 
 Note 1: Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage to the device. Exposure to any Absolute Maximum Rating condition for extended periods may affect device reliability and lifetime.
 
@@ -837,12 +837,12 @@ Table 1 summarizes the different states in which the FREQ pin can be used.
 
 Table 1.
 
-| FREQ PIN         | PLLIN/MODE PIN   | FREQUENCY                      |
-|------------------|------------------|--------------------------------|
-| 0V               | DC Voltage       | 350kHz                         |
-| INTV CC          | DC Voltage       | 535kHz                         |
-| Resistor to SGND | DC Voltage       | 50kHz to 900kHz                |
-| Any of the Above | External Clock   | Phase-Locked to External Clock |
+| FREQ PIN | PLLIN/MODE PIN | FREQUENCY |
+| - | - | - |
+| 0V | DC Voltage | 350kHz |
+| INTV CC | DC Voltage | 535kHz |
+| Resistor to SGND | DC Voltage | 50kHz to 900kHz |
+| Any of the Above | External Clock | Phase-Locked to External Clock |
 
 ## Minimum On-Time Considerations
 
@@ -1048,11 +1048,11 @@ APPLY SOLDER MASK TO AREAS THAT ARE NOT SOLDERED
 
 ## REVISION HISTORY
 
-| REV   | DATE   | DESCRIPTION                                                                           | PAGE NUMBER   |
-|-------|--------|---------------------------------------------------------------------------------------|---------------|
-| A     | 06/16  | Modified Buck Block Diagram Corrected P MAIN_BOOST equation Modified points #3 and #4 | 13 23 28      |
-| B     | 01/20  | Changed Line Regulation Conditions Minor Block Diagram Changes                        | 3 13, 14      |
-| C     | 11/22  | Updated Order Information                                                             | 3             |
+| REV | DATE | DESCRIPTION | PAGE NUMBER |
+| - | - | - | - |
+| A | 06/16 | Modified Buck Block Diagram Corrected P MAIN_BOOST equation Modified points #3 and #4 | 13 23 28 |
+| B | 01/20 | Changed Line Regulation Conditions Minor Block Diagram Changes | 3 13, 14 |
+| C | 11/22 | Updated Order Information | 3 |
 
 ## TYPICAL APPLICATION
 
@@ -1062,15 +1062,15 @@ High Efficiency Wide Input Range Dual 3.3V/8.5V Converter
 
 ## RELATED PARTS
 
-| PART NUMBER                   | DESCRIPTION                                                                               | COMMENTS                                                                                                                                     |
-|-------------------------------|-------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| LTC3786                       | Low I Q Synchronous Step-Up DC/DC Controller                                              | 4.5V (Down to 2.5V after Start-Up) ≤ V IN ≤ 38V, V OUT Up to 60V, I Q = 55µA PLL Fixed Frequency 50kHz to 900kHz, 3mm × 3mm QFN-16, MSOP-16E |
-| LTC3787                       | Low I Q , Multiphase, Dual Channel Single Output Synchronous Step-Up DC/DC Controller     | 4.5V (Down to 2.5V after Start-Up) ≤ V IN ≤ 38V, V OUT up to 60V, PLL Fixed Frequency 50kHz to 900kHz, I Q = 135µA                           |
-| LTC3826/ LTC3826-1            | Low I Q , Dual Output 2-Phase Synchronous Step-Down DC/DC Controllers with 99% Duty Cycle | PLL Fixed Frequency 50kHz to 900kHz, 4V≤ V IN ≤ 36V, 0.8V ≤ V OUT ≤ 10V, I Q = 30µA                                                          |
-| LTC3890/ LTC3890-1/ LTC3890-2 | 60V, Low I Q , Dual 2-Phase Synchronous Step-Down DC/DC Controller with 99% Duty Cycle    | PLL Fixed Frequency 50kHz to 900kHz, 4V ≤ V IN ≤ 60V, 0.8V ≤ V OUT ≤ 24V, I Q = 50µA                                                         |
-| LTC3891                       | 60V, Low I Q , Synchronous Step-Down DC/DC Controller with 99% Duty Cycle                 | PLL Fixed Frequency 50kHz to 900kHz, 4V ≤ V IN ≤ 60V, 0.8V ≤ V OUT ≤ 24V, I Q = 50µA                                                         |
-| LTC3864                       | 60V, Low I Q , High Voltage DC/DC Controller with 100% Duty Cycle                         | Fixed Frequency 50kHz to 850kHz, 3.5V≤ V IN ≤ 60V, 0.8V ≤ V OUT ≤ V IN , I Q = 40µA, MSOP-12E, 3mm × 4mm DFN-12                              |
-| LTC3789                       | 4-Switch High Efficiency Buck-Boost DC/DC Controller                                      | 4V≤ V IN ≤ 38V, 0.8V ≤ V OUT ≤ 38V                                                                                                           |
+| PART NUMBER | DESCRIPTION | COMMENTS |
+| - | - | - |
+| LTC3786 | Low I Q Synchronous Step-Up DC/DC Controller | 4.5V (Down to 2.5V after Start-Up) ≤ V IN ≤ 38V, V OUT Up to 60V, I Q = 55µA PLL Fixed Frequency 50kHz to 900kHz, 3mm × 3mm QFN-16, MSOP-16E |
+| LTC3787 | Low I Q , Multiphase, Dual Channel Single Output Synchronous Step-Up DC/DC Controller | 4.5V (Down to 2.5V after Start-Up) ≤ V IN ≤ 38V, V OUT up to 60V, PLL Fixed Frequency 50kHz to 900kHz, I Q = 135µA |
+| LTC3826/ LTC3826-1 | Low I Q , Dual Output 2-Phase Synchronous Step-Down DC/DC Controllers with 99% Duty Cycle | PLL Fixed Frequency 50kHz to 900kHz, 4V≤ V IN ≤ 36V, 0.8V ≤ V OUT ≤ 10V, I Q = 30µA |
+| LTC3890/ LTC3890-1/ LTC3890-2 | 60V, Low I Q , Dual 2-Phase Synchronous Step-Down DC/DC Controller with 99% Duty Cycle | PLL Fixed Frequency 50kHz to 900kHz, 4V ≤ V IN ≤ 60V, 0.8V ≤ V OUT ≤ 24V, I Q = 50µA |
+| LTC3891 | 60V, Low I Q , Synchronous Step-Down DC/DC Controller with 99% Duty Cycle | PLL Fixed Frequency 50kHz to 900kHz, 4V ≤ V IN ≤ 60V, 0.8V ≤ V OUT ≤ 24V, I Q = 50µA |
+| LTC3864 | 60V, Low I Q , High Voltage DC/DC Controller with 100% Duty Cycle | Fixed Frequency 50kHz to 850kHz, 3.5V≤ V IN ≤ 60V, 0.8V ≤ V OUT ≤ V IN , I Q = 40µA, MSOP-12E, 3mm × 4mm DFN-12 |
+| LTC3789 | 4-Switch High Efficiency Buck-Boost DC/DC Controller | 4V≤ V IN ≤ 38V, 0.8V ≤ V OUT ≤ 38V |
 
 <!-- image -->
 

@@ -11,14 +11,14 @@ The I/O pins are available to support the I 2 C serial inter -face, Enable funct
 
 ## MAX77831 EV Kit Specifications
 
-| SPECIFICATION           | TEST CONDITION                    |   MIN |   TYP |   MAX | UNIT   |
-|-------------------------|-----------------------------------|-------|-------|-------|--------|
-| Input Voltage           |                                   |   2.5 |       |    16 | V      |
-| Output Voltage          | Internal Feedback                 |   4.5 |       |    15 | V      |
-| Output Voltage          | External Feedback                 |     3 |       |    15 | V      |
-| Default Output Voltage  | Internal Feedback                 |     5 |     5 |     5 | V      |
-| Switching Current Limit |                                   |     7 |     7 |     7 | A      |
-| Peak Efficiency         | V IN = 4V, V OUT = 5V, 700mA Load |  97.0 |  97.0 |  97.0 | %      |
+| SPECIFICATION | TEST CONDITION | MIN | TYP | MAX | UNIT |
+| - | - | - | - | - | - |
+| Input Voltage |  | 2.5 |  | 16 | V |
+| Output Voltage | Internal Feedback | 4.5 |  | 15 | V |
+| Output Voltage | External Feedback | 3 |  | 15 | V |
+| Default Output Voltage | Internal Feedback | 5 | 5 | 5 | V |
+| Switching Current Limit |  | 7 | 7 | 7 | A |
+| Peak Efficiency | V IN = 4V, V OUT = 5V, 700mA Load | 97.0 | 97.0 | 97.0 | % |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -99,15 +99,15 @@ The next steps of the procedure use the EV kit GUI and MAXUSB\_INTERFACE# to eva
 
 ## Table 1. Default Shunt Positions and Jumper Description
 
-| JUMPER   | NODE       | SHUNT POSITION   | FUNCTION                                            |
-|----------|------------|------------------|-----------------------------------------------------|
-| J1       | EN         | 1-2*             | Connects EN to V IO (logic-high, enables MAX77831). |
-| J1       | EN         | 2-3              | Connects EN toAGND (logic-low, disables MAX77831).  |
-| J2       | SDA        | 1-2*             | Pulls SDAup to V IO through R7 (2.2kΩ).             |
-| J2       | SDA        | 2-3              | Connects SDAto AGND.                                |
-| J3       | MAXUSB_VIO | 1-2*             | Connects MAXUSB_INTERFACE# V IO to EV kit V IO .    |
-| J4       | MAXUSB_SDA | 1-2*             | Connects MAXUSB_INTERFACE# SDAto EV kit SDA.        |
-| R3       | MAXUSB_SCL | 0Ω installed*    | Connects MAXUSB_INTERFACE# SCL to EV kit SCL.       |
+| JUMPER | NODE | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| J1 | EN | 1-2* | Connects EN to V IO (logic-high, enables MAX77831). |
+| J1 | EN | 2-3 | Connects EN toAGND (logic-low, disables MAX77831). |
+| J2 | SDA | 1-2* | Pulls SDAup to V IO through R7 (2.2kΩ). |
+| J2 | SDA | 2-3 | Connects SDAto AGND. |
+| J3 | MAXUSB_VIO | 1-2* | Connects MAXUSB_INTERFACE# V IO to EV kit V IO . |
+| J4 | MAXUSB_SDA | 1-2* | Connects MAXUSB_INTERFACE# SDAto EV kit SDA. |
+| R3 | MAXUSB_SCL | 0Ω installed* | Connects MAXUSB_INTERFACE# SCL to EV kit SCL. |
 
 * Default position
 
@@ -155,37 +155,37 @@ Programmable  output  voltage  ranges  and  output  volt -age step sizes for eac
 
 Table 2. MAX77831 R SEL Selection Table
 
-| R SEL (Ω)   | FEEDBACK RESISTOR SELECTION   |   TYPICAL I LIM (A) | I 2 C SLAVE ADDRESS (7-BIT)   | R SEL (Ω)   | FEEDBACK RESISTOR SELECTION   |   TYPICAL I LIM (A) | I 2 C SLAVE ADDRESS (7-BIT)   |
-|-------------|-------------------------------|---------------------|-------------------------------|-------------|-------------------------------|---------------------|-------------------------------|
-| 0*          | Internal Feedback Resistors   |                 7.0 | 110 0110 (0x66)               | 3740        | External Feedback Resistors   |                 7.0 | 110 0110 (0x66)               |
-| 200         | Internal Feedback Resistors   |                 7.0 | 110 0111 (0x67)               | 8060        | External Feedback Resistors   |                 7.0 | 110 0111 (0x67)               |
-| 309         | Internal Feedback Resistors   |                 7.0 | 110 1110 (0x6E)               | 12400       | External Feedback Resistors   |                 7.0 | 110 1110 (0x6E)               |
-| 422         | Internal Feedback Resistors   |                 7.0 | 110 1111 (0x6F)               | 16900       | External Feedback Resistors   |                 7.0 | 110 1111 (0x6F)               |
-| 536         | Internal Feedback Resistors   |                 5.6 | 110 0110 (0x66)               | 21500       | External Feedback Resistors   |                 5.6 | 110 0110 (0x66)               |
-| 649         | Internal Feedback Resistors   |                 5.6 | 110 0111 (0x67)               | 26100       | External Feedback Resistors   |                 5.6 | 110 0111 (0x67)               |
-| 768         | Internal Feedback Resistors   |                 5.6 | 110 1110 (0x6E)               | 30900       | External Feedback Resistors   |                 5.6 | 110 1110 (0x6E)               |
-| 909         | Internal Feedback Resistors   |                 5.6 | 110 1111 (0x6F)               | 36500       | External Feedback Resistors   |                 5.6 | 110 1111 (0x6F)               |
-| 1050        | Internal Feedback Resistors   |                 3.8 | 110 0110 (0x66)               | 42200       | External Feedback Resistors   |                 3.8 | 110 0110 (0x66)               |
-| 1210        | Internal Feedback Resistors   |                 3.8 | 110 0111 (0x67)               | 48700       | External Feedback Resistors   |                 3.8 | 110 0111 (0x67)               |
-| 1400        | Internal Feedback Resistors   |                 3.8 | 110 1110 (0x6E)               | 56200       | External Feedback Resistors   |                 3.8 | 110 1110 (0x6E)               |
-| 1620        | Internal Feedback Resistors   |                 3.8 | 110 1111 (0x6F)               | 64900       | External Feedback Resistors   |                 3.8 | 110 1111 (0x6F)               |
-| 1870        | Internal Feedback Resistors   |                1.72 | 110 0110 (0x66)               | 75000       | External Feedback Resistors   |                1.72 | 110 0110 (0x66)               |
-| 2150        | Internal Feedback Resistors   |                1.72 | 110 0111 (0x67)               | 86600       | External Feedback Resistors   |                1.72 | 110 0111 (0x67)               |
-| 2490        | Internal Feedback Resistors   |                1.72 | 110 1110 (0x6E)               | 100000      | External Feedback Resistors   |                1.72 | 110 1110 (0x6E)               |
-| 2870        | Internal Feedback Resistors   |                1.72 | 110 1111 (0x6F)               | OPEN        | External Feedback Resistors   |                1.72 | 110 1111 (0x6F)               |
+| R SEL (Ω) | FEEDBACK RESISTOR SELECTION | TYPICAL I LIM (A) | I 2 C SLAVE ADDRESS (7-BIT) | R SEL (Ω) | FEEDBACK RESISTOR SELECTION | TYPICAL I LIM (A) | I 2 C SLAVE ADDRESS (7-BIT) |
+| - | - | - | - | - | - | - | - |
+| 0* | Internal Feedback Resistors | 7.0 | 110 0110 (0x66) | 3740 | External Feedback Resistors | 7.0 | 110 0110 (0x66) |
+| 200 | Internal Feedback Resistors | 7.0 | 110 0111 (0x67) | 8060 | External Feedback Resistors | 7.0 | 110 0111 (0x67) |
+| 309 | Internal Feedback Resistors | 7.0 | 110 1110 (0x6E) | 12400 | External Feedback Resistors | 7.0 | 110 1110 (0x6E) |
+| 422 | Internal Feedback Resistors | 7.0 | 110 1111 (0x6F) | 16900 | External Feedback Resistors | 7.0 | 110 1111 (0x6F) |
+| 536 | Internal Feedback Resistors | 5.6 | 110 0110 (0x66) | 21500 | External Feedback Resistors | 5.6 | 110 0110 (0x66) |
+| 649 | Internal Feedback Resistors | 5.6 | 110 0111 (0x67) | 26100 | External Feedback Resistors | 5.6 | 110 0111 (0x67) |
+| 768 | Internal Feedback Resistors | 5.6 | 110 1110 (0x6E) | 30900 | External Feedback Resistors | 5.6 | 110 1110 (0x6E) |
+| 909 | Internal Feedback Resistors | 5.6 | 110 1111 (0x6F) | 36500 | External Feedback Resistors | 5.6 | 110 1111 (0x6F) |
+| 1050 | Internal Feedback Resistors | 3.8 | 110 0110 (0x66) | 42200 | External Feedback Resistors | 3.8 | 110 0110 (0x66) |
+| 1210 | Internal Feedback Resistors | 3.8 | 110 0111 (0x67) | 48700 | External Feedback Resistors | 3.8 | 110 0111 (0x67) |
+| 1400 | Internal Feedback Resistors | 3.8 | 110 1110 (0x6E) | 56200 | External Feedback Resistors | 3.8 | 110 1110 (0x6E) |
+| 1620 | Internal Feedback Resistors | 3.8 | 110 1111 (0x6F) | 64900 | External Feedback Resistors | 3.8 | 110 1111 (0x6F) |
+| 1870 | Internal Feedback Resistors | 1.72 | 110 0110 (0x66) | 75000 | External Feedback Resistors | 1.72 | 110 0110 (0x66) |
+| 2150 | Internal Feedback Resistors | 1.72 | 110 0111 (0x67) | 86600 | External Feedback Resistors | 1.72 | 110 0111 (0x67) |
+| 2490 | Internal Feedback Resistors | 1.72 | 110 1110 (0x6E) | 100000 | External Feedback Resistors | 1.72 | 110 1110 (0x6E) |
+| 2870 | Internal Feedback Resistors | 1.72 | 110 1111 (0x6F) | OPEN | External Feedback Resistors | 1.72 | 110 1111 (0x6F) |
 
 * Default value installed on the EV kit
 
 Table 3. Feedback Resistor Value Recommendations
 
-|   DEFAULT V REF (V) | R TOP R10 (kΩ)              | R BOT R11 (kΩ)              |   STARTUP V OUT (V) | PROGRAMMABLE V OUT RANGE (V)   |   V OUT STEP SIZE ( mV) |
-|---------------------|-----------------------------|-----------------------------|---------------------|--------------------------------|-------------------------|
-|               0.333 | 160                         | 20                          |                   3 | 3.0 to 9.0                     |                    44.1 |
-|               0.333 | 178                         | 20                          |                 3.3 | 3.0 to 9.9                     |                    48.5 |
-|               0.333 | Internal Feedback Resistors | Internal Feedback Resistors |                   5 | 4.5 to 15                      |                    73.5 |
-|               0.333 | 312                         | 12                          |                   9 | 8.1 to 15                      |                   132.3 |
-|               0.333 | 232                         | 6.65                        |                  12 | 10.7 to 15                     |                   175.8 |
-|               0.333 | 234                         | 5.3                         |                  15 | 13.5 to 15                     |                   221.2 |
+| DEFAULT V REF (V) | R TOP R10 (kΩ) | R BOT R11 (kΩ) | STARTUP V OUT (V) | PROGRAMMABLE V OUT RANGE (V) | V OUT STEP SIZE ( mV) |
+| - | - | - | - | - | - |
+| 0.333 | 160 | 20 | 3 | 3.0 to 9.0 | 44.1 |
+| 0.333 | 178 | 20 | 3.3 | 3.0 to 9.9 | 48.5 |
+| 0.333 | Internal Feedback Resistors | Internal Feedback Resistors | 5 | 4.5 to 15 | 73.5 |
+| 0.333 | 312 | 12 | 9 | 8.1 to 15 | 132.3 |
+| 0.333 | 232 | 6.65 | 12 | 10.7 to 15 | 175.8 |
+| 0.333 | 234 | 5.3 | 15 | 13.5 to 15 | 221.2 |
 
 ## MAXUSB\_INTERFACE#
 
@@ -217,10 +217,10 @@ The EV kit comes with probe points for measuring critical nodes OUT1, LX1, and L
 
 ## Table 4. Usage of Critical Test Points
 
-| LOAD TRANSIENT, OUTPUT RIPPLE   | LOAD REGULATION, LINE REGULATION, V OUT ACCURACY   | EFFICIENCY           | EFFICIENCY         | SWITCHING NODE   | SWITCHING NODE   |
-|---------------------------------|----------------------------------------------------|----------------------|--------------------|------------------|------------------|
-| LOAD TRANSIENT, OUTPUT RIPPLE   | LOAD REGULATION, LINE REGULATION, V OUT ACCURACY   | OUTPUT VOLTAGE       | INPUT VOLTAGE      | LX1              | LX2              |
-| V OUT (OUT1)                    | V OUT (OUTS, PGND2S)                               | V OUT (OUTS, PGND2S) | V IN (INS, PGND1S) | LX1 (LX1)        | LX2 (LX2)        |
+| LOAD TRANSIENT, OUTPUT RIPPLE | LOAD REGULATION, LINE REGULATION, V OUT ACCURACY | EFFICIENCY | EFFICIENCY | SWITCHING NODE | SWITCHING NODE |
+| - | - | - | - | - | - |
+| LOAD TRANSIENT, OUTPUT RIPPLE | LOAD REGULATION, LINE REGULATION, V OUT ACCURACY | OUTPUT VOLTAGE | INPUT VOLTAGE | LX1 | LX2 |
+| V OUT (OUT1) | V OUT (OUTS, PGND2S) | V OUT (OUTS, PGND2S) | V IN (INS, PGND1S) | LX1 (LX1) | LX2 (LX2) |
 
 Evaluates: MAX77831
 
@@ -368,45 +368,45 @@ Figure 14. HDI PCB Layout Recommendation (with 2520 Inductor and POKB/INTB)
 
 ## Ordering Information
 
-| PART            | U1 IC          | DEFAULT OUTPUT VOLTAGE   | TYPE   |
-|-----------------|----------------|--------------------------|--------|
-| MAX77831WEVKIT# | MAX77831BEWB+T | 5V                       | EV Kit |
+| PART | U1 IC | DEFAULT OUTPUT VOLTAGE | TYPE |
+| - | - | - | - |
+| MAX77831WEVKIT# | MAX77831BEWB+T | 5V | EV Kit |
 
 ## MAX7831 Evaluation Kit
 
 ## MAX77831 EV Kit Bill of Materials
 
-| REF_DES                             | QTY   | MFG PART #                                                                   | MANUFACTURER                   | VALUE              | DESCRIPTION                                                                                                                   |
-|-------------------------------------|-------|------------------------------------------------------------------------------|--------------------------------|--------------------|-------------------------------------------------------------------------------------------------------------------------------|
-| C1                                  | 1     | T491X107K025A                                                                | KEMET                          | 100µF              | CAPACITOR; SMT (7343-43); TANTALUM CHIP; 100µF; 25V; TOL = 10%                                                                |
-| C2                                  | 1     | JMK105B7474KVHF                                                              | TAIYO YUDEN                    | 0.47µF             | CAP; SMT (0402); 0.47µF; 10%; 6.3V; X7R; CERAMIC CHIP                                                                         |
-| C4, C5                              | 2     | GRM21BC71E106KE11                                                            | MURATA                         | 10µF               | CAPACITOR; SMT (0805); CERAMIC CHIP; 10µF; 25V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S                                     |
-| C6                                  | 1     | C1005X7S0J225K050BC; GRM155C70J225KE11                                       | TDK;MURATA                     | 2.2µF              | CAPACITOR; SMT (0402); CERAMIC CHIP; 2.2µF; 6.3V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC = X7S                 |
-| C7, C8                              | 2     | GCJ188R71H224KA01                                                            | MURATA                         | 0.22µF             | CAP; SMT (0603); 0.22µF; 10%; 50V; X7R; CERAMIC CHIP                                                                          |
-| C10, C11                            | 2     | C2012X5R1E226M125AC; CL21A226MAQNNN                                          | TDK; SAMSUNG ELECTRO-MECHANICS | 22µF               | CAPACITOR; SMT (0805); CERAMIC CHIP; 22µF; 25V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R                                      |
-| C13                                 | 1     | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB | MURATA;TDK; TAIYO YUDEN;TDK    | 0.1µF              | CAP; SMT (0402); 0.1µF; 0.1; 25V; X7R; CERAMIC CHIP                                                                           |
-| EN, POKB/INTB, POT1, POT2, SCL, SDA | 6     | 5002                                                                         | KEYSTONE                       | N/A                | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                   |
-| GND, IN, OUT, PGND1, PGND2          | 5     | 9020 BUSS                                                                    | WEICO WIRE                     | MAXIMPAD           | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                      |
-| GND3, GND4                          | 2     | 5011                                                                         | KEYSTONE                       | N/A                | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| INS, OUTS, VIO, VL                  | 4     | 5000                                                                         | KEYSTONE                       | N/A                | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |
-| J1, J2                              | 2     | PEC03SAAN                                                                    | SULLINS ELECTRONICS CORP.      | PEC03SAAN          | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65°C TO +125°C;                                        |
-| J3, J4                              | 2     | PBC02SAAN                                                                    | SULLINS ELECTRONICS CORP.      | PBC02SAAN          | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65°C TO +125°C;                                        |
-| J5                                  | 1     | PPPC092LJBN-RC                                                               | SULLINS ELECTRONICS CORP.      | PPPC092LJBN-RC     | CONNECTOR; FEMALE; THROUGH HOLE; PPP SERIES; RIGHT ANGLE; 18PINS                                                              |
-| L1                                  | 1     | XEL4020-152ME                                                                | COILCRAFT                      | 1.5UH              | INDUCTOR; SMT; COMPOSITE; 1.5µH; 20%; 7.5A                                                                                    |
-| MH1-MH4                             | 4     | 9032                                                                         | KEYSTONE                       | 9032               | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                     |
-| PGND1S, PGND2S                      | 2     | 5001                                                                         | KEYSTONE                       | N/A                | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;      |
-| R3, R9, R10, R12                    | 4     | ERJ-2GE0R00                                                                  | PANASONIC                      | 0                  | RESISTOR; 0402; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM                                                                           |
-| R4, R7                              | 2     | CRCW04022K20FK; RC0402FR-072K2L                                              | VISHAY DALE; YAGEO PHICOMP     | 2.2K               | RESISTOR, 0402, 2.2KΩ, 1%, 100PPM, 0.0625W, THICK FILM                                                                        |
-| R13                                 | 1     | ERJ-2RKF1502                                                                 | PANASONIC                      | 15K                | RESISTOR; 0402; 15KΩ; 1%; 100PPM; 0.1W; THICK FILM                                                                            |
-| U1                                  | 1     | MAX77831BEWB+                                                                | MAXIM                          | MAX77831BEWB+      | EVKIT PART - IC; MAX77831BEWB+; PACKAGE OUTLINE DRAWING: 21-100367; PACKAGE CODE: W352A2+1; WLP35                             |
-| PACK-OUT                            | 1     | MAXUSB_ INTERFACE#                                                           | MAXIM                          | MAXUSB_ INTERFACE# | ASSEMBLED BOARD                                                                                                               |
-| PCB                                 | 1     | MAX77831WLP                                                                  | MAXIM                          | PCB                | PCB:MAX77831WLP                                                                                                               |
-| LX1, LX2, OUT1                      | DNP   | SS-102-TT-2                                                                  | SAMTEC                         | SS-102-TT-2        | IC-SOCKET; SIP; STRAIGHT; PRECISION MACHINED SOCKET STRIP; OPEN FRAME; 2PINS; 100MIL                                          |
-| R2, R8                              | DNP   | 3296Y-1-204LF                                                                | BOURNS                         | 200K               | RESISTOR; THROUGH HOLE-RADIAL LEAD; 3296 SERIES; 200KΩ; 10%; 100PPM; 0.5W                                                     |
-| C3, C12                             | DNP   | N/A                                                                          | N/A                            | OPEN               | CAPACITOR; SMT (0805); OPEN; FORMFACTOR                                                                                       |
-| C9                                  | DNP   | N/A                                                                          | N/A                            | OPEN               | CAPACITOR; SMT (0402); OPEN; FORMFACTOR                                                                                       |
-| R1, R5, R6, R11                     | DNP   | N/A                                                                          | N/A                            | OPEN               | RESISTOR; 0402; OPEN; FORMFACTOR                                                                                              |
-|                                     | 48    |                                                                              |                                |                    |                                                                                                                               |
+| REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| C1 | 1 | T491X107K025A | KEMET | 100µF | CAPACITOR; SMT (7343-43); TANTALUM CHIP; 100µF; 25V; TOL = 10% |
+| C2 | 1 | JMK105B7474KVHF | TAIYO YUDEN | 0.47µF | CAP; SMT (0402); 0.47µF; 10%; 6.3V; X7R; CERAMIC CHIP |
+| C4, C5 | 2 | GRM21BC71E106KE11 | MURATA | 10µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10µF; 25V; TOL = 10%; TG = -55°C TO +125°C; TC = X7S |
+| C6 | 1 | C1005X7S0J225K050BC; GRM155C70J225KE11 | TDK;MURATA | 2.2µF | CAPACITOR; SMT (0402); CERAMIC CHIP; 2.2µF; 6.3V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC = X7S |
+| C7, C8 | 2 | GCJ188R71H224KA01 | MURATA | 0.22µF | CAP; SMT (0603); 0.22µF; 10%; 50V; X7R; CERAMIC CHIP |
+| C10, C11 | 2 | C2012X5R1E226M125AC; CL21A226MAQNNN | TDK; SAMSUNG ELECTRO-MECHANICS | 22µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 22µF; 25V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R |
+| C13 | 1 | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB | MURATA;TDK; TAIYO YUDEN;TDK | 0.1µF | CAP; SMT (0402); 0.1µF; 0.1; 25V; X7R; CERAMIC CHIP |
+| EN, POKB/INTB, POT1, POT2, SCL, SDA | 6 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| GND, IN, OUT, PGND1, PGND2 | 5 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| GND3, GND4 | 2 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| INS, OUTS, VIO, VL | 4 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| J1, J2 | 2 | PEC03SAAN | SULLINS ELECTRONICS CORP. | PEC03SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65°C TO +125°C; |
+| J3, J4 | 2 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65°C TO +125°C; |
+| J5 | 1 | PPPC092LJBN-RC | SULLINS ELECTRONICS CORP. | PPPC092LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; PPP SERIES; RIGHT ANGLE; 18PINS |
+| L1 | 1 | XEL4020-152ME | COILCRAFT | 1.5UH | INDUCTOR; SMT; COMPOSITE; 1.5µH; 20%; 7.5A |
+| MH1-MH4 | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| PGND1S, PGND2S | 2 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| R3, R9, R10, R12 | 4 | ERJ-2GE0R00 | PANASONIC | 0 | RESISTOR; 0402; 0 Ω ; 0%; JUMPER; 0.10W; THICK FILM |
+| R4, R7 | 2 | CRCW04022K20FK; RC0402FR-072K2L | VISHAY DALE; YAGEO PHICOMP | 2.2K | RESISTOR, 0402, 2.2KΩ, 1%, 100PPM, 0.0625W, THICK FILM |
+| R13 | 1 | ERJ-2RKF1502 | PANASONIC | 15K | RESISTOR; 0402; 15KΩ; 1%; 100PPM; 0.1W; THICK FILM |
+| U1 | 1 | MAX77831BEWB+ | MAXIM | MAX77831BEWB+ | EVKIT PART - IC; MAX77831BEWB+; PACKAGE OUTLINE DRAWING: 21-100367; PACKAGE CODE: W352A2+1; WLP35 |
+| PACK-OUT | 1 | MAXUSB_ INTERFACE# | MAXIM | MAXUSB_ INTERFACE# | ASSEMBLED BOARD |
+| PCB | 1 | MAX77831WLP | MAXIM | PCB | PCB:MAX77831WLP |
+| LX1, LX2, OUT1 | DNP | SS-102-TT-2 | SAMTEC | SS-102-TT-2 | IC-SOCKET; SIP; STRAIGHT; PRECISION MACHINED SOCKET STRIP; OPEN FRAME; 2PINS; 100MIL |
+| R2, R8 | DNP | 3296Y-1-204LF | BOURNS | 200K | RESISTOR; THROUGH HOLE-RADIAL LEAD; 3296 SERIES; 200KΩ; 10%; 100PPM; 0.5W |
+| C3, C12 | DNP | N/A | N/A | OPEN | CAPACITOR; SMT (0805); OPEN; FORMFACTOR |
+| C9 | DNP | N/A | N/A | OPEN | CAPACITOR; SMT (0402); OPEN; FORMFACTOR |
+| R1, R5, R6, R11 | DNP | N/A | N/A | OPEN | RESISTOR; 0402; OPEN; FORMFACTOR |
+|  | 48 |  |  |  |  |
 
 Evaluates: MAX7831
 
@@ -460,10 +460,10 @@ MAX77831 EV Kit PCB Layout - Bottom View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                       | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 9/20            | Initial release                                                                                                                                                                                                                                                                                                                                                                                                                   | -               |
-|                 1 | 9/21            | Updated General Description and Benefits and Features sections, MAX77831 EV Kit Specifications table, Figure 2, updated EV Kit Default Configuration, Quick Start , Table 1, Table 3, updated MAXUSB_INTERFACE#, External I 2 C Bus, High Temperature Testing, Critical Node Measurement (OUT and LX) , and EV Kit Software , added Figure 3 and Table 4, updated Windows Driver and Connecting GUI to MAXUSB_INTERFACE# sections | 1-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/20 | Initial release | - |
+| 1 | 9/21 | Updated General Description and Benefits and Features sections, MAX77831 EV Kit Specifications table, Figure 2, updated EV Kit Default Configuration, Quick Start , Table 1, Table 3, updated MAXUSB_INTERFACE#, External I 2 C Bus, High Temperature Testing, Critical Node Measurement (OUT and LX) , and EV Kit Software , added Figure 3 and Table 4, updated Windows Driver and Connecting GUI to MAXUSB_INTERFACE# sections | 1-7 |
 
 <!-- image -->
 

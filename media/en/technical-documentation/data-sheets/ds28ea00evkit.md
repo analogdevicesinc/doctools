@@ -38,32 +38,32 @@ EV Board's Subsections are Breakable Into Three Separate Boards, Each of Which E
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28EA00EVKIT | EV Kit |
 
 ## EV Kit Contents
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| H1            |     6 | 2-pin shunts (for jumpering) Tyco/Amp 881545-2                                                |
-| H2            |     1 | Instruction sheet                                                                             |
-| H3            |     3 | 7' RJ11 male to RJ11 male serial cable, 6-pin, 6-connection Interconnect/Digikey H2663R-07-ND |
-| H4            |     1 | 1-Wire USB adapter without ID Dallas Semiconductor DS9490R-S                                  |
-| H5            |     1 | Antistatic bag to hold items H1-H4                                                            |
-| H6            |     1 | DS28EA00 EV board (see EV Board Component List )                                              |
-| H7            |     1 | Cardboard box to hold EV kit contents (H1-H6)                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H1 | 6 | 2-pin shunts (for jumpering) Tyco/Amp 881545-2 |
+| H2 | 1 | Instruction sheet |
+| H3 | 3 | 7' RJ11 male to RJ11 male serial cable, 6-pin, 6-connection Interconnect/Digikey H2663R-07-ND |
+| H4 | 1 | 1-Wire USB adapter without ID Dallas Semiconductor DS9490R-S |
+| H5 | 1 | Antistatic bag to hold items H1-H4 |
+| H6 | 1 | DS28EA00 EV board (see EV Board Component List ) |
+| H7 | 1 | Cardboard box to hold EV kit contents (H1-H6) |
 
 ## DS28EA00 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| RJ1-RJ6       |     6 | RJ11 6-pin, 6-connection, right angle AMP 520250-3             |
-| R1-R6         |     6 | SMT 1206 1k resistor Panasonic-ECG ERJ-8ENF1001V               |
-| R7-R12        |     6 | SMT 1206 10k resistor Panasonic-ECG ERJ-8ENF1002V              |
-| D1-D3         |     3 | SMT 1206 green, surface-mount LED LiteOn LTST-C150GKT          |
-| D4-D6         |     3 | SMT 1206 yellow, surface-mount LED LiteOn LTST-C150YKT         |
-| Q1-Q7         |     7 | SMTSOT23 BSS84 transistor P-type FET OnSemiconductor BSS84LT1G |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| RJ1-RJ6 | 6 | RJ11 6-pin, 6-connection, right angle AMP 520250-3 |
+| R1-R6 | 6 | SMT 1206 1k resistor Panasonic-ECG ERJ-8ENF1001V |
+| R7-R12 | 6 | SMT 1206 10k resistor Panasonic-ECG ERJ-8ENF1002V |
+| D1-D3 | 3 | SMT 1206 green, surface-mount LED LiteOn LTST-C150GKT |
+| D4-D6 | 3 | SMT 1206 yellow, surface-mount LED LiteOn LTST-C150YKT |
+| Q1-Q7 | 7 | SMTSOT23 BSS84 transistor P-type FET OnSemiconductor BSS84LT1G |
 
 ## EV Board Component List
 
@@ -252,15 +252,15 @@ Figure 9 shows one of the dipswitch blocks and its silkscreen labels. The dipswi
 
 ## Table 1. Dipswitch Settings
 
-|   SWITCH | SILKSCREEN LABEL          | DESCRIPTION                                                                                    |
-|----------|---------------------------|------------------------------------------------------------------------------------------------|
-|        1 | LED A                     | Powers PIO A LED when closed.                                                                  |
-|        2 | LED B                     | Powers PIO B LED when closed.                                                                  |
-|        3 | Ax (x could be 1, 2 or 3) | Chain-mode connection routing switch.                                                          |
-|        4 | Ax (x could be 1, 2 or 3) | Chain-mode connection routing switch.                                                          |
-|        5 | B EXT                     | When closed, the switch enables RJ11 OUT for cabling together snapped-apart board subsections. |
-|        6 | B GND                     | Grounds PIO B when closed.                                                                     |
-|        7 | V CC                      | Powers DS28EA00 when closed.                                                                   |
+| SWITCH | SILKSCREEN LABEL | DESCRIPTION |
+| - | - | - |
+| 1 | LED A | Powers PIO A LED when closed. |
+| 2 | LED B | Powers PIO B LED when closed. |
+| 3 | Ax (x could be 1, 2 or 3) | Chain-mode connection routing switch. |
+| 4 | Ax (x could be 1, 2 or 3) | Chain-mode connection routing switch. |
+| 5 | B EXT | When closed, the switch enables RJ11 OUT for cabling together snapped-apart board subsections. |
+| 6 | B GND | Grounds PIO B when closed. |
+| 7 | V CC | Powers DS28EA00 when closed. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -280,26 +280,26 @@ The second way to route chain-mode connections is to simply break the EV board i
 
 Table 2. Chain-Mode Connection Dipswitch Routing
 
-| SEQUENCE   | SWITCH   | SUBSECTION A1   | SUBSECTION A2   | SUBSECTION A3   |
-|------------|----------|-----------------|-----------------|-----------------|
-| A1 A2 A3   | SWITCH 3 |                 | CLOSED          |                 |
-| A1 A2 A3   | SWITCH 4 |                 |                 | CLOSED          |
-| A1 A2 A3   | SWITCH 6 | CLOSED          |                 |                 |
-| A1 A3 A2   | SWITCH 3 |                 |                 | CLOSED          |
-| A1 A3 A2   | SWITCH 4 |                 | CLOSED          |                 |
-| A1 A3 A2   | SWITCH 6 | CLOSED          |                 |                 |
-| A2 A1 A3   | SWITCH 3 | CLOSED          |                 | CLOSED          |
-| A2 A1 A3   | SWITCH 4 |                 |                 |                 |
-| A2 A1 A3   | SWITCH 6 |                 | CLOSED          |                 |
-| A2 A3 A1   | SWITCH 3 |                 |                 |                 |
-| A2 A3 A1   | SWITCH 4 | CLOSED          |                 | CLOSED          |
-| A2 A3 A1   | SWITCH 6 |                 | CLOSED          |                 |
-| A3 A1 A2   | SWITCH 3 |                 | CLOSED          |                 |
-| A3 A1 A2   | SWITCH 4 | CLOSED          |                 |                 |
-| A3 A1 A2   | SWITCH 6 |                 |                 | CLOSED          |
-| A3 A2 A1   | SWITCH 3 | CLOSED          |                 |                 |
-| A3 A2 A1   | SWITCH 4 |                 | CLOSED          |                 |
-| A3 A2 A1   | SWITCH 6 |                 |                 | CLOSED          |
+| SEQUENCE | SWITCH | SUBSECTION A1 | SUBSECTION A2 | SUBSECTION A3 |
+| - | - | - | - | - |
+| A1 A2 A3 | SWITCH 3 |  | CLOSED |  |
+| A1 A2 A3 | SWITCH 4 |  |  | CLOSED |
+| A1 A2 A3 | SWITCH 6 | CLOSED |  |  |
+| A1 A3 A2 | SWITCH 3 |  |  | CLOSED |
+| A1 A3 A2 | SWITCH 4 |  | CLOSED |  |
+| A1 A3 A2 | SWITCH 6 | CLOSED |  |  |
+| A2 A1 A3 | SWITCH 3 | CLOSED |  | CLOSED |
+| A2 A1 A3 | SWITCH 4 |  |  |  |
+| A2 A1 A3 | SWITCH 6 |  | CLOSED |  |
+| A2 A3 A1 | SWITCH 3 |  |  |  |
+| A2 A3 A1 | SWITCH 4 | CLOSED |  | CLOSED |
+| A2 A3 A1 | SWITCH 6 |  | CLOSED |  |
+| A3 A1 A2 | SWITCH 3 |  | CLOSED |  |
+| A3 A1 A2 | SWITCH 4 | CLOSED |  |  |
+| A3 A1 A2 | SWITCH 6 |  |  | CLOSED |
+| A3 A2 A1 | SWITCH 3 | CLOSED |  |  |
+| A3 A2 A1 | SWITCH 4 |  | CLOSED |  |
+| A3 A2 A1 | SWITCH 6 |  |  | CLOSED |
 
 Note: The open or 'nonconducting' side of the dipswitches is to the left. Closed or 'conducting' is to the right. 'Open' is indicated by blank fields.
 

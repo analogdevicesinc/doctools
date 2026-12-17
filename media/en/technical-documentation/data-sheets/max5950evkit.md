@@ -35,20 +35,20 @@ PCIe is a registered trademark and ExpressModule is a trademark of PCI-SIG Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX5950EVKIT | 0°C to +70°C | 32 TQFN-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5950EVKIT | 0°C to +70°C | 32 TQFN-EP* |
 
 ## MAX5950 EV Kit Component List
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                           |
-|----------------------------|-------|-----------------------------------------------------------------------|
-| C1                         |     1 | 100µF ±20%, 6.3V X5R capacitor (1210) Murata GRM32ER60J107M           |
-| C2                         |     1 | 0.001µF ±10%, 50V X7R capacitor (0805) Murata GRM216R71H102K          |
-| C3, C4                     |     2 | 22µF ±10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C226KE20 |
-| C5, C8, C45, C48, C85, C88 |     6 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K     |
-| C6, C7, C46, C47, C86, C87 |     6 | 2.2µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A225K   |
-| C9                         |     1 | 1000pF ±5%, 100V C0G ceramic capacitor (0805) Murata GRM2195C2A102J   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100µF ±20%, 6.3V X5R capacitor (1210) Murata GRM32ER60J107M |
+| C2 | 1 | 0.001µF ±10%, 50V X7R capacitor (0805) Murata GRM216R71H102K |
+| C3, C4 | 2 | 22µF ±10%, 16V X5R ceramic capacitors (1210) Murata GRM32ER61C226KE20 |
+| C5, C8, C45, C48, C85, C88 | 6 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K |
+| C6, C7, C46, C47, C86, C87 | 6 | 2.2µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A225K |
+| C9 | 1 | 1000pF ±5%, 100V C0G ceramic capacitor (0805) Murata GRM2195C2A102J |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -58,85 +58,85 @@ Maxim Integrated Products
 
 ## MAX5950 EV Kit Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                           |
-|--------------------|-------|-------------------------------------------------------------------------------------------------------|
-| C10, C11, C50, C90 |     4 | 22µF ±20%, 6.3V X5R capacitors (1206) Murata GRM31CR60J226ME19 ONLY use this specific capacitor       |
-| C12                |     1 | 820pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H821J                                     |
-| C13, C53, C93      |     3 | 220pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H221K                                   |
-| C14, C54, C94      |     3 | 0.033µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H333K                                 |
-| C15, C49, C89      |     0 | Not installed, ceramic capacitors (0805)                                                              |
-| C44, C84           |     2 | 10µF ±10%, 16V X5R capacitors (1206) Murata GRM31CR61C106KC31B                                        |
-| C52, C92           |     2 | ONLY use this specific capacitor 1500pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H152K |
-| D1                 |     1 | Green, right-angle LED (T-1 3/4)                                                                      |
-| D2                 |     1 | Yellow, right-angle LED (T-1 3/4)                                                                     |
-| D3, D43, D83       |     3 | Green surface-mount LEDs (1206)                                                                       |
-| D4, D44, D84       |     3 | 300mA, 75V switching diodes (SOD- 323) Diodes Inc 1N4148WS-F                                          |
-| L1                 |     1 | 1µH, 3.5A inductor Pulse PG0063.102NL                                                                 |
-| L41                |     1 | 6.8µH, 1.5A inductor Pulse PG0063.682NL                                                               |
-| L81                |     1 | 10µH, 1.2A inductor Pulse PG0063.103NL                                                                |
-| N1                 |     1 | 30V, 2.5A n-channel MOSFET (TSOP-6) Vishay Si3948DV-T1-E3                                             |
-| N2                 |     1 | 20V, 5.3A n-channel MOSFET (PowerPack 1212-8) Vishay Si7212DN-T1-E3                                   |
-| N3, N43            |     2 | 20V, 1.9A n-channel MOSFETs (SC70-6) Fairchild FDG311N_NL                                             |
-| N42, N82           |     2 | 20V, 3.1A n-channel MOSFETs (1206-8 chipFET) Vishay Si5904DC-T1-E3                                    |
-| R1                 |     1 | 7.5 Ω ±5% resistor (1210)                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10, C11, C50, C90 | 4 | 22µF ±20%, 6.3V X5R capacitors (1206) Murata GRM31CR60J226ME19 ONLY use this specific capacitor |
+| C12 | 1 | 820pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H821J |
+| C13, C53, C93 | 3 | 220pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H221K |
+| C14, C54, C94 | 3 | 0.033µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H333K |
+| C15, C49, C89 | 0 | Not installed, ceramic capacitors (0805) |
+| C44, C84 | 2 | 10µF ±10%, 16V X5R capacitors (1206) Murata GRM31CR61C106KC31B |
+| C52, C92 | 2 | ONLY use this specific capacitor 1500pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H152K |
+| D1 | 1 | Green, right-angle LED (T-1 3/4) |
+| D2 | 1 | Yellow, right-angle LED (T-1 3/4) |
+| D3, D43, D83 | 3 | Green surface-mount LEDs (1206) |
+| D4, D44, D84 | 3 | 300mA, 75V switching diodes (SOD- 323) Diodes Inc 1N4148WS-F |
+| L1 | 1 | 1µH, 3.5A inductor Pulse PG0063.102NL |
+| L41 | 1 | 6.8µH, 1.5A inductor Pulse PG0063.682NL |
+| L81 | 1 | 10µH, 1.2A inductor Pulse PG0063.103NL |
+| N1 | 1 | 30V, 2.5A n-channel MOSFET (TSOP-6) Vishay Si3948DV-T1-E3 |
+| N2 | 1 | 20V, 5.3A n-channel MOSFET (PowerPack 1212-8) Vishay Si7212DN-T1-E3 |
+| N3, N43 | 2 | 20V, 1.9A n-channel MOSFETs (SC70-6) Fairchild FDG311N_NL |
+| N42, N82 | 2 | 20V, 3.1A n-channel MOSFETs (1206-8 chipFET) Vishay Si5904DC-T1-E3 |
+| R1 | 1 | 7.5 Ω ±5% resistor (1210) |
 
-| DESIGNATION                                                                                       |   QTY | DESCRIPTION                                                                                                                 |
-|---------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------|
-| R2-R5, R21, R27, R30, R31, R33, R35, R36, R39, R44, R45, R50, R64, R67, R84, R85, R90, R104, R107 |     0 | Not installed, resistors (0805)                                                                                             |
-| R6, R12                                                                                           |     0 | Not installed, resistors (0603)                                                                                             |
-| R7, R11                                                                                           |     2 | 0 Ω ±5% resistors (0603)                                                                                                    |
-| R8, R48, R88                                                                                      |     3 | 5.6 Ω ±5% resistors (0805)                                                                                                  |
-| R9, R49                                                                                           |     2 | 910 Ω ±5% resistors (0805)                                                                                                  |
-| R10                                                                                               |     1 | 10 Ω ±5% resistor (0805)                                                                                                    |
-| R13                                                                                               |     0 | Not installed, resistor (0805) 0.033 Ω ±1%, 0.25W resistor Panasonic ERJL06KF33MV or IRC LRC-LR0805LF-01-R033-F recommended |
-| R14                                                                                               |     1 | 576 Ω ±1% resistor (0603)                                                                                                   |
-| R15, R55, R95                                                                                     |     3 | 10k Ω ±0.5% resistors (0805) Panasonic ERJ6RBD103V                                                                          |
-| R16                                                                                               |     1 | 20k Ω ±0.5% resistor (0805) Panasonic ERJ6RBD203V or Vishay TNPW-0805 20k Ω ±5% T-2RT1                                      |
-| R18                                                                                               |     1 | 5.23k Ω ±1% resistor (0805)                                                                                                 |
-| R19, R59, R99                                                                                     |     3 | 15k Ω ±1% resistors (0805)                                                                                                  |
-| R20                                                                                               |     1 | 2.15k Ω ±1% resistor (0805)                                                                                                 |
-| R22                                                                                               |     1 | 48.7k Ω ±1% resistor (0805)                                                                                                 |
-| R23                                                                                               |     1 | 49.9k Ω ±1% resistor (0805)                                                                                                 |
-| R24, R28, R32, R34, R37, R38, R68, R108                                                           |     8 | 0 Ω ±5% resistors (0805)                                                                                                    |
-| R25, R26, R89                                                                                     |     3 | 110 Ω ±5% resistors (0805)                                                                                                  |
-| R54, R94                                                                                          |     2 | 133 Ω ±1% resistors (0805)                                                                                                  |
-| R56                                                                                               |     1 | 4.70k Ω ±0.5% resistor (0805) Vishay TNPW-0805 4.7k Ω ±0.5% T-9RT1 or Panasonic ERJ6RBD472V                                 |
-| R57                                                                                               |     1 | 10 Ω ±1% resistor (0805)                                                                                                    |
-| R58                                                                                               |     1 | 27.4k Ω ±1% resistor (0805)                                                                                                 |
-| R60, R100                                                                                         |     2 | 3.83k Ω ±1% resistors (0805)                                                                                                |
-| R62, R102                                                                                         |     2 | 34k Ω ±1% resistors (0805)                                                                                                  |
-| R63, R103                                                                                         |     2 | 59.0k Ω ±1% resistors (0805)                                                                                                |
-| R96                                                                                               |     1 | 3.16k Ω ±0.5% resistor (0805)                                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2-R5, R21, R27, R30, R31, R33, R35, R36, R39, R44, R45, R50, R64, R67, R84, R85, R90, R104, R107 | 0 | Not installed, resistors (0805) |
+| R6, R12 | 0 | Not installed, resistors (0603) |
+| R7, R11 | 2 | 0 Ω ±5% resistors (0603) |
+| R8, R48, R88 | 3 | 5.6 Ω ±5% resistors (0805) |
+| R9, R49 | 2 | 910 Ω ±5% resistors (0805) |
+| R10 | 1 | 10 Ω ±5% resistor (0805) |
+| R13 | 0 | Not installed, resistor (0805) 0.033 Ω ±1%, 0.25W resistor Panasonic ERJL06KF33MV or IRC LRC-LR0805LF-01-R033-F recommended |
+| R14 | 1 | 576 Ω ±1% resistor (0603) |
+| R15, R55, R95 | 3 | 10k Ω ±0.5% resistors (0805) Panasonic ERJ6RBD103V |
+| R16 | 1 | 20k Ω ±0.5% resistor (0805) Panasonic ERJ6RBD203V or Vishay TNPW-0805 20k Ω ±5% T-2RT1 |
+| R18 | 1 | 5.23k Ω ±1% resistor (0805) |
+| R19, R59, R99 | 3 | 15k Ω ±1% resistors (0805) |
+| R20 | 1 | 2.15k Ω ±1% resistor (0805) |
+| R22 | 1 | 48.7k Ω ±1% resistor (0805) |
+| R23 | 1 | 49.9k Ω ±1% resistor (0805) |
+| R24, R28, R32, R34, R37, R38, R68, R108 | 8 | 0 Ω ±5% resistors (0805) |
+| R25, R26, R89 | 3 | 110 Ω ±5% resistors (0805) |
+| R54, R94 | 2 | 133 Ω ±1% resistors (0805) |
+| R56 | 1 | 4.70k Ω ±0.5% resistor (0805) Vishay TNPW-0805 4.7k Ω ±0.5% T-9RT1 or Panasonic ERJ6RBD472V |
+| R57 | 1 | 10 Ω ±1% resistor (0805) |
+| R58 | 1 | 27.4k Ω ±1% resistor (0805) |
+| R60, R100 | 2 | 3.83k Ω ±1% resistors (0805) |
+| R62, R102 | 2 | 34k Ω ±1% resistors (0805) |
+| R63, R103 | 2 | 59.0k Ω ±1% resistors (0805) |
+| R96 | 1 | 3.16k Ω ±0.5% resistor (0805) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## MAX5950EV Kit Component List (continued)
 
-| DESIGNATION                                         |   QTY | DESCRIPTION                                                |
-|-----------------------------------------------------|-------|------------------------------------------------------------|
-| R97                                                 |     1 | 39.2 Ω ±1% resistor (0805)                                 |
-| R98                                                 |     1 | 40.2k Ω ±1% resistor (0805)                                |
-| VOUT1, VOUT2, VOUT3                                 |     3 | PC test points, red                                        |
-| PGND, PGND, PGND, PGND, PGND, GND1,                 |     8 | PC test points, black                                      |
-| GND2, GND3 PWREN , PWRFLT , MPWRGD , +12VIN, +12VHS |     5 | PC test points, miniature, red                             |
-| U1                                                  |     1 | MAX5950ETJ+ (32-pin TQFN, 5mm x 5mm) Package code: T3255-4 |
-| U41, U81                                            |     2 | MAX5951ETJ+ (32-pin TQFN, 5mm x 5mm) Package code: T3255-4 |
-| -                                                   |     1 | MAX5950EVKIT circuit board assembly                        |
-| -                                                   |     1 | X8E PCIe Express power board assembly Maxim MAX5950PB      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R97 | 1 | 39.2 Ω ±1% resistor (0805) |
+| R98 | 1 | 40.2k Ω ±1% resistor (0805) |
+| VOUT1, VOUT2, VOUT3 | 3 | PC test points, red |
+| PGND, PGND, PGND, PGND, PGND, GND1, | 8 | PC test points, black |
+| GND2, GND3 PWREN , PWRFLT , MPWRGD , +12VIN, +12VHS | 5 | PC test points, miniature, red |
+| U1 | 1 | MAX5950ETJ+ (32-pin TQFN, 5mm x 5mm) Package code: T3255-4 |
+| U41, U81 | 2 | MAX5951ETJ+ (32-pin TQFN, 5mm x 5mm) Package code: T3255-4 |
+| - | 1 | MAX5950EVKIT circuit board assembly |
+| - | 1 | X8E PCIe Express power board assembly Maxim MAX5950PB |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Diodes Inc              | 805-446-4800 | www.diodes.com        |
-| Fairchild               | 888-522-5372 | www.fairchildsemi.com |
-| IRC                     | 361-992-7900 | www.irctt.com         |
-| Molex Connector Corp    | 800-786-6539 | www.molex.com         |
-| Murata                  | 770-436-1300 | www.murata.com        |
-| Panasonic               | 714-373-7366 | www.panasonic.com     |
-| Pulse Engineering       | 858-674-8100 | www.pulseeng.com      |
-| Sanyo Electronic Device | 619-661-6835 | www.sanyodevice.com   |
-| Vishay                  | -            | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc | 805-446-4800 | www.diodes.com |
+| Fairchild | 888-522-5372 | www.fairchildsemi.com |
+| IRC | 361-992-7900 | www.irctt.com |
+| Molex Connector Corp | 800-786-6539 | www.molex.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Panasonic | 714-373-7366 | www.panasonic.com |
+| Pulse Engineering | 858-674-8100 | www.pulseeng.com |
+| Sanyo Electronic Device | 619-661-6835 | www.sanyodevice.com |
+| Vishay | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX5950 when contacting these component suppliers.
 
@@ -155,28 +155,28 @@ The MAX5950 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## MAX5950PB Power Board Assembly Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                  |
-|-------------------------|-------|------------------------------------------------------------------------------|
-| C1                      |     1 | 150µF, 6.3V low-Z electrolytic capacitor (6.3mm x 6mm case) Sanyo 6.3CE150KX |
-| C2, C8, C9              |     3 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K            |
-| C3-C7                   |     5 | 680µF, 16V electrolytic capacitors (10mm x 10.2mm case) Sanyo 16CE680KX      |
-| D1, D2                  |     2 | Yellow surface-mount LEDs (1206)                                             |
-| D3                      |     1 | Red surface-mount LED (1206)                                                 |
-| D4, D5                  |     2 | Green surface-mount LEDs (1206)                                              |
-| J1                      |     1 | X8E PCIe Express connector (140 pins) Molex 48230-1015                       |
-| R1                      |     1 | 62 Ω ±5% resistor (0805)                                                     |
-| R2                      |     1 | 510 Ω ±5% resistor (0805)                                                    |
-| R3, R4                  |     2 | 620 Ω ±5% resistors (0805)                                                   |
-| R5                      |     1 | 10k Ω ±5% resistor (0805)                                                    |
-| R6                      |     1 | 150 Ω ±5% resistor (0805)                                                    |
-| R7, R8                  |     2 | 100k Ω ±5% resistors (0805)                                                  |
-| SW1, SW2, SW3           |     3 | SPST slide switches                                                          |
-| +12V, PGND, PGND, +VAUX |     4 | Uninsulated banana jacks                                                     |
-| TP1-TP5, TP7            |     6 | PC test points, miniature red                                                |
-| TP6                     |     1 | PC test point, miniature black                                               |
-| U1                      |     1 | HC quad 2-input AND gate (14-SOP) Texas Instruments SN74HC08NSR              |
-| -                       |     1 | X8E PCIe Express power board assembly (MAX5950PB)                            |
-| -                       |     5 | Rubber bumpers                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 150µF, 6.3V low-Z electrolytic capacitor (6.3mm x 6mm case) Sanyo 6.3CE150KX |
+| C2, C8, C9 | 3 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K |
+| C3-C7 | 5 | 680µF, 16V electrolytic capacitors (10mm x 10.2mm case) Sanyo 16CE680KX |
+| D1, D2 | 2 | Yellow surface-mount LEDs (1206) |
+| D3 | 1 | Red surface-mount LED (1206) |
+| D4, D5 | 2 | Green surface-mount LEDs (1206) |
+| J1 | 1 | X8E PCIe Express connector (140 pins) Molex 48230-1015 |
+| R1 | 1 | 62 Ω ±5% resistor (0805) |
+| R2 | 1 | 510 Ω ±5% resistor (0805) |
+| R3, R4 | 2 | 620 Ω ±5% resistors (0805) |
+| R5 | 1 | 10k Ω ±5% resistor (0805) |
+| R6 | 1 | 150 Ω ±5% resistor (0805) |
+| R7, R8 | 2 | 100k Ω ±5% resistors (0805) |
+| SW1, SW2, SW3 | 3 | SPST slide switches |
+| +12V, PGND, PGND, +VAUX | 4 | Uninsulated banana jacks |
+| TP1-TP5, TP7 | 6 | PC test points, miniature red |
+| TP6 | 1 | PC test point, miniature black |
+| U1 | 1 | HC quad 2-input AND gate (14-SOP) Texas Instruments SN74HC08NSR |
+| - | 1 | X8E PCIe Express power board assembly (MAX5950PB) |
+| - | 5 | Rubber bumpers |
 
 ## Quick Start
 
@@ -242,11 +242,11 @@ The EV kit demonstrates the MAX5950 IC's hot-swap inrush current control, as wel
 
 Table 1. Startup Tracking/Sequencing Modes Configurations
 
-| MODE                       | OPEN RESISTORS                                    | 0 Ω RESISTORS                          | CAPACITOR AND 1% RESISTORS TO BE CALCULATED   |
-|----------------------------|---------------------------------------------------|----------------------------------------|-----------------------------------------------|
-| PGOOD Sequencing (default) | R21, R27, R30, R31, R33, R35, R36, R39, R67, R107 | R28, R32, R34, R37, R68, R108          | -                                             |
-| Ratiometric Tracking       | R27, R32, R34, R39, R67, R107                     | R28, R30, R31, R33, R35-R38, R68, R108 | -                                             |
-| STARTUP Sequencing         | R32, R34                                          | R30, R31, R33, R35-R39                 | C15, R22, R27, R28, R67, R68, R107, R108      |
+| MODE | OPEN RESISTORS | 0 Ω RESISTORS | CAPACITOR AND 1% RESISTORS TO BE CALCULATED |
+| - | - | - | - |
+| PGOOD Sequencing (default) | R21, R27, R30, R31, R33, R35, R36, R39, R67, R107 | R28, R32, R34, R37, R68, R108 | - |
+| Ratiometric Tracking | R27, R32, R34, R39, R67, R107 | R28, R30, R31, R33, R35-R38, R68, R108 | - |
+| STARTUP Sequencing | R32, R34 | R30, R31, R33, R35-R39 | C15, R22, R27, R28, R67, R68, R107, R108 |
 
 The MAX5950 controller regulates the main output voltage at VOUT1 by driving MOSFETs N2A and N2B. Voltage-mode control is used along with feedback resistors  R15 and R16 to set the voltage to 1.2V. RC network R14 to R16, R20, and C12 to C14 form the compensation network for this output. The MAX5950 switches at a 1MHz frequency and that is set by resistor  R23.  The  SYNCOUT pin of U1 drives the SYNCIN pins of both MAX5951 controllers. The PWM UVLO threshold is set to 7V, however, other UVLO settings can be evaluated by installing resistors R4 and R5.
 
@@ -308,10 +308,10 @@ The MAX5950 and MAX5951 PWM UVLOs are configured for 7V (typ) on the rising 12VH
 
 Table 2. Current-Limiting Reconfiguration
 
-| IC   | SENSE RESISTOR                                | RESISTORS            | ILIM RESISTORS                | EV KIT FUNCTION                           |
-|------|-----------------------------------------------|----------------------|-------------------------------|-------------------------------------------|
-| U1   | R13 = PC trace short                          | R11 = 0 Ω R12 = Open | R21 = Open R22 = 5k Ω         | Lossless current sensing                  |
-| U1   | R13 = Cut open trace shorting pads, calculate | R11 = Open R12 = 0 Ω | R21 = Calculate R22 = 48.7k Ω | Alternate inductor valley current sensing |
+| IC | SENSE RESISTOR | RESISTORS | ILIM RESISTORS | EV KIT FUNCTION |
+| - | - | - | - | - |
+| U1 | R13 = PC trace short | R11 = 0 Ω R12 = Open | R21 = Open R22 = 5k Ω | Lossless current sensing |
+| U1 | R13 = Cut open trace shorting pads, calculate | R11 = Open R12 = 0 Ω | R21 = Calculate R22 = 48.7k Ω | Alternate inductor valley current sensing |
 
 where VINSTARTUP is the desired converter startup voltage ( ≥ 7V) and resistors R5, R45, and R85 are 10k Ω . Refer to the MAX5950 data sheet for additional information on the MAX5950 and MAX5951 PUVLO pin.
 

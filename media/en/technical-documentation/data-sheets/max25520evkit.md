@@ -73,26 +73,26 @@ A green LED (DS1) is used to indicate that the EV kit is powered on.
 
 ## Table 1. Jumper Functions (J1)
 
-| SHUNT POSITION   | ENN_SEL           |
-|------------------|-------------------|
-| 1-2*             | Connected to DVDD |
-| 2-3              | Connected to GND  |
-| Open             | Disconnected      |
+| SHUNT POSITION | ENN_SEL |
+| - | - |
+| 1-2* | Connected to DVDD |
+| 2-3 | Connected to GND |
+| Open | Disconnected |
 
 ## Table 2. Jumper Functions (J2)
 
-| SHUNT POSITION   | ENP_SEL           |
-|------------------|-------------------|
-| 1-2*             | Connected to DVDD |
-| 2-3              | Connected to GND  |
-| Open             | Disconnected      |
+| SHUNT POSITION | ENP_SEL |
+| - | - |
+| 1-2* | Connected to DVDD |
+| 2-3 | Connected to GND |
+| Open | Disconnected |
 
 ## Table 3. Jumper Functions (J3)
 
-| SHUNT POSITION   | PWR_LED_EN   |
-|------------------|--------------|
-| 1-2*             | Connected    |
-| Open             | Disconnected |
+| SHUNT POSITION | PWR_LED_EN |
+| - | - |
+| 1-2* | Connected |
+| Open | Disconnected |
 
 Evaluates: MAX25520
 
@@ -112,25 +112,25 @@ A red LED (DS2) is used to indicate a fault condition. The LED can be disconnect
 
 ## Table 4. Jumper Functions (J4)
 
-| SHUNT POSITION   | DVDD_SEL                   |
-|------------------|----------------------------|
-| 1-2*             | DVDD connected to VIN      |
-| 2-3              | DVDD connected to EXT_DVDD |
-| Open             | Disconnected               |
+| SHUNT POSITION | DVDD_SEL |
+| - | - |
+| 1-2* | DVDD connected to VIN |
+| 2-3 | DVDD connected to EXT_DVDD |
+| Open | Disconnected |
 
 ## Table 5. Jumper Functions (J5)
 
-| SHUNT POSITION   | GLOBAL_EN    |
-|------------------|--------------|
-| 1-2*             | Connected    |
-| Open             | Disconnected |
+| SHUNT POSITION | GLOBAL_EN |
+| - | - |
+| 1-2* | Connected |
+| Open | Disconnected |
 
 ## Table 6. Jumper Functions (J6)
 
-| SHUNT POSITION   | LED_EN       |
-|------------------|--------------|
-| 1-2*             | Connected    |
-| Open             | Disconnected |
+| SHUNT POSITION | LED_EN |
+| - | - |
+| 1-2* | Connected |
+| Open | Disconnected |
 
 ## MAX25520 Evaluation Kit
 
@@ -148,29 +148,29 @@ When the MAX25520 EV kit is set to work in the default tracking  mode, AVDD  def
 
 ## Table 7. Tracking Mode (Default)
 
-| COMPONENT   | INSTALL/ DO NOT INSTALL (DNI)   | NOTE                                      |
-|-------------|---------------------------------|-------------------------------------------|
-| R4          | Install                         | 0Ω resistor installed between FBP and V18 |
-| R10         | Install                         | 0Ω resistor installed between FBN and VIN |
-| R6          | DNI                             | AVDD feedback                             |
-| R5          | DNI                             | AVDD feedback                             |
-| R16         | DNI                             | AVDD feedback                             |
-| R8          | DNI                             | NAVDD feedback                            |
-| R11         | DNI                             | NAVDD feedback                            |
-| R17         | DNI                             | NAVDD feedback                            |
+| COMPONENT | INSTALL/ DO NOT INSTALL (DNI) | NOTE |
+| - | - | - |
+| R4 | Install | 0Ω resistor installed between FBP and V18 |
+| R10 | Install | 0Ω resistor installed between FBN and VIN |
+| R6 | DNI | AVDD feedback |
+| R5 | DNI | AVDD feedback |
+| R16 | DNI | AVDD feedback |
+| R8 | DNI | NAVDD feedback |
+| R11 | DNI | NAVDD feedback |
+| R17 | DNI | NAVDD feedback |
 
 ## Table 8. Tracking Mode with External Feedback
 
-| COMPONENT   | INSTALL/ DO NOT INSTALL (DNI)   | NOTE                                      |
-|-------------|---------------------------------|-------------------------------------------|
-| R4          | DNI                             | 0Ω resistor installed between FBP and V18 |
-| R10         | Install                         | 0Ω resistor installed between FBN and VIN |
-| R6          | Install                         | AVDD feedback                             |
-| R5          | Install                         | AVDD feedback                             |
-| R16         | Install                         | AVDD feedback                             |
-| R8          | DNI                             | NAVDD feedback                            |
-| R11         | DNI                             | NAVDD feedback                            |
-| R17         | DNI                             | NAVDD feedback                            |
+| COMPONENT | INSTALL/ DO NOT INSTALL (DNI) | NOTE |
+| - | - | - |
+| R4 | DNI | 0Ω resistor installed between FBP and V18 |
+| R10 | Install | 0Ω resistor installed between FBN and VIN |
+| R6 | Install | AVDD feedback |
+| R5 | Install | AVDD feedback |
+| R16 | Install | AVDD feedback |
+| R8 | DNI | NAVDD feedback |
+| R11 | DNI | NAVDD feedback |
+| R17 | DNI | NAVDD feedback |
 
 Evaluates: MAX25520
 
@@ -202,25 +202,25 @@ where V AVDD  and V NAVDD  are the desired output voltages. To set this configur
 
 Table 9. Independent Output Voltage Mode with External Feedback
 
-| COMPONENT   | INSTALL/ DO NOT INSTALL (DNI)   | NOTE                                      |
-|-------------|---------------------------------|-------------------------------------------|
-| R4          | DNI                             | 0Ω resistor installed between FBP and V18 |
-| R10         | DNI                             | 0Ω resistor installed between FBN and VIN |
-| R6          | Install                         | AVDD feedback                             |
-| R5          | Install                         | AVDD feedback                             |
-| R16         | Install                         | AVDD feedback                             |
-| R8          | Install                         | NAVDD feedback                            |
-| R11         | Install                         | NAVDD feedback                            |
-| R17         | Install                         | NAVDD feedback                            |
+| COMPONENT | INSTALL/ DO NOT INSTALL (DNI) | NOTE |
+| - | - | - |
+| R4 | DNI | 0Ω resistor installed between FBP and V18 |
+| R10 | DNI | 0Ω resistor installed between FBN and VIN |
+| R6 | Install | AVDD feedback |
+| R5 | Install | AVDD feedback |
+| R16 | Install | AVDD feedback |
+| R8 | Install | NAVDD feedback |
+| R11 | Install | NAVDD feedback |
+| R17 | Install | NAVDD feedback |
 
 ## Table 10. EV Kit Hardware Changes for Operation at Frequency Switch (FSW) 420kHz
 
-| COMPONENT   | FSW 2.1MHz   | FSW 420 k Hz   |
-|-------------|--------------|----------------|
-| L2          | 2.2µH        | 10µH           |
-| C19         | DNI          | 10µF           |
-| L3          | 2.2µH        | 10µH           |
-| C26         | DNI          | 10µF           |
+| COMPONENT | FSW 2.1MHz | FSW 420 k Hz |
+| - | - | - |
+| L2 | 2.2µH | 10µH |
+| C19 | DNI | 10µF |
+| L3 | 2.2µH | 10µH |
+| C26 | DNI | 10µF |
 
 Evaluates: MAX25520
 
@@ -234,58 +234,58 @@ Alternatively, it is possible to evaluate the extended voltage range device by r
 
 Table 11. Tracking Mode with 12V External Feedback
 
-| COMPONENT   | INSTALL/ DO NOT INSTALL (DNI)   | NOTE                                      |
-|-------------|---------------------------------|-------------------------------------------|
-| R4          | DNI                             | 0Ω resistor installed between FBP and V18 |
-| R10         | Install                         | 0Ω resistor installed between FBN and VIN |
-| R6          | 10K                             | AVDD feedback                             |
-| R5          | 68K                             | AVDD feedback                             |
-| R16         | 56K                             | AVDD feedback                             |
-| R8          | DNI                             | NAVDD feedback                            |
-| R11         | DNI                             | NAVDD feedback                            |
-| R17         | DNI                             | NAVDD feedback                            |
+| COMPONENT | INSTALL/ DO NOT INSTALL (DNI) | NOTE |
+| - | - | - |
+| R4 | DNI | 0Ω resistor installed between FBP and V18 |
+| R10 | Install | 0Ω resistor installed between FBN and VIN |
+| R6 | 10K | AVDD feedback |
+| R5 | 68K | AVDD feedback |
+| R16 | 56K | AVDD feedback |
+| R8 | DNI | NAVDD feedback |
+| R11 | DNI | NAVDD feedback |
+| R17 | DNI | NAVDD feedback |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25520EVKIT# | EV Kit |
 
 # Denotes RoHS compliance.
 
 ## MAX25520 EV Kit Bill of Materials
 
-| DESIGNATION        | DNI/DNP   |   QTY | MFGPART #                         | MANUFACTURER            | DESCRIPTION                                                                                                      |
-|--------------------|-----------|-------|-----------------------------------|-------------------------|------------------------------------------------------------------------------------------------------------------|
-| C1-C3, C6, C22     | -         |     5 | CL10B106MQ8NRN                    | SAMSUNG ELECTRONICS     | 10UF; 20%; 6.3V; X7R; CERAMIC CAPACITOR (0603)                                                                   |
-| C4, C5             | -         |     2 | EMK316BB7226ML                    | TAIYO YUDEN             | 22UF; 20%; 16V; X7R; CERAMIC CAPACITOR (1206)                                                                    |
-| C7, C10, C20, C24  | -         |     4 | GRM188R72A104KA35; GRM188R72A104K | MURATA                  | 0.1UF; 10%; 100V; X7R; CERAMIC CAPACITOR (0603)                                                                  |
-| C11, C13, C23      | -         |     3 | C0603C104K8RAC                    | KEMET                   | 0.1UF; 10%; 10V; X7R; CERAMIC CAPACITOR (0603)                                                                   |
-| C12                | -         |     1 | GRM188C71E225KE11                 | MURATA                  | 2.2UF; 10%; 25V; X7S; CERAMIC CAPACITOR (0603)                                                                   |
-| C14, C18           | -         |     2 | GRM188R71E105KA12                 | MURATA                  | 1UF; 10%; 25V; X7R; CERAMIC CAPACITOR (0603)                                                                     |
-| C16, C25           | -         |     2 | GCJ32ER71E106KA18                 | MURATA                  | 10UF; 10%; 25V; X7R; CERAMIC CAPACITOR (1210)                                                                    |
-| D1                 | -         |     1 | NRVTS245ESFT1G                    | ON SEMICONDUCTOR        | DIODE; SCH; SMT (SOD-123FL); PIV=45V; IF=2.0A                                                                    |
-| DS1                | -         |     1 | LTST-C170GKT                      | LITE-ON ELECTRONICS INC | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=2.1V; IF=0.01A                                                      |
-| DS2                | -         |     1 | LTST-C170EKT                      | LITE-ON ELECTRONICS INC | DIODE; LED; STANDARD; RED; SMT (0805); PIV=2.0V; IF=0.02A                                                        |
-| J1, J2, J4         | -         |     3 | PEC03SAAN                         | SULLINS                 | CONNECTOR; MALE; THROUGH HOLE; 3PINS                                                                             |
-| J3, J5, J6         | -         |     3 | PEC02SAAN                         | SULLINS                 | CONNECTOR; MALE; THROUGH HOLE; 2PINS                                                                             |
-| L1                 | -         |     1 | ETQ-P3M1R0YFN                     | PANASONIC               | 1UH; 20%; 10.7A; COMPOSITE INDUCTOR                                                                              |
-| L2, L3             | -         |     2 | 74437324022                       | WURTH ELECTRONICS INC   | 2.2UH; 20%; 3.25A; SHIELDED INDUCTOR                                                                             |
-| MH1-MH4            | -         |     4 | 9032                              | KEYSTONE                | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                        |
-| Q1                 | -         |     1 | BSS84                             | FAIRCHILD SEMICONDUCTOR | ENHANCEMENT MODE FIELD EFFECT TRANSISTOR, P-CHANNEL, SOT-23, PD=0.36W, ID=-0.13A, VDSS=-50V, -55degC TO +150degC |
-| R1, R14, R18, R19  | -         |     4 | CR0603-FX-1001ELF                 | BOURNS                  | 1K; 1%; +/-100PPM/DEGC; 0.1000W; RESISTOR (0603)                                                                 |
-| R2, R3             | -         |     2 | CRCW0603100KJN                    | VISHAY                  | 100K; 5%; +/-200PPM/DEGC; 0.1000W; RESISTOR (0603)                                                               |
-| R4, R10            | -         |     2 | RC1608J000CS                      | SAMSUNG ELECTRONICS     | 0; 5%; JUMPER; 0.1000W; RESISTOR (0603)                                                                          |
-| R15                | -         |     1 | CRCW060310K0FK                    | VISHAY DALE             | 10K; 1%; +/-100PPM/DEGC; 0.1000W; RESISTOR (0603)                                                                |
-| U1                 | -         |     1 | MAX25520ATEB/V+                   | MAXIM                   | IC AUTOMOTIVE 2-CHANNEL TFT-LCD POWER SUPPLY                                                                     |
-| C8, C9, C15, C17   | DNP       |     0 | 0603YC101KAT2A                    | AVX                     | 100PF; 10%; 16V; X7R; CERAMIC CAPACITOR(0603)                                                                    |
-| C19, C21, C26, C27 | DNP       |     0 | GCJ32ER71E106KA18                 | MURATA                  | 10UF; 10%; 25V; X7R; CERAMIC CAPACITOR (1210)                                                                    |
-| R5                 | DNP       |     0 | ERJ-3EKF6492                      | PANASONIC               | 64.9K; 1%; +/-100PPM/DEGC; 0.1000W; RESISTOR (0603)                                                              |
-| R6, R8             | DNP       |     0 | CRCW060310K0FK                    | VISHAY DALE             | 10K; 1%; +/-100PPM/DEGC; 0.1000W; RESISTOR (0603)                                                                |
-| R7, R9, R12, R13   | DNP       |     0 | ERJ-P03F10R0V                     | PANASONIC               | 10; 1%; +/-200PPM/DEGC; 0.2000W; RESISTOR (0603)                                                                 |
-| R11                | DNP       |     0 | CRCW060337K4FK                    | VISHAY DALE             | 37.4K; 1%; +/-100PPM/DEGK; 0.1000W; RESISTOR (0603)                                                              |
-| R16, R17           | DNP       |     0 | RC1608J000CS                      | SAMSUNG ELECTRONICS     | 0; 5%; JUMPER; 0.1000W; RESISTOR (0603)                                                                          |
-| TOTAL              |           |    46 |                                   |                         |                                                                                                                  |
+| DESIGNATION | DNI/DNP | QTY | MFGPART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - | - | - |
+| C1-C3, C6, C22 | - | 5 | CL10B106MQ8NRN | SAMSUNG ELECTRONICS | 10UF; 20%; 6.3V; X7R; CERAMIC CAPACITOR (0603) |
+| C4, C5 | - | 2 | EMK316BB7226ML | TAIYO YUDEN | 22UF; 20%; 16V; X7R; CERAMIC CAPACITOR (1206) |
+| C7, C10, C20, C24 | - | 4 | GRM188R72A104KA35; GRM188R72A104K | MURATA | 0.1UF; 10%; 100V; X7R; CERAMIC CAPACITOR (0603) |
+| C11, C13, C23 | - | 3 | C0603C104K8RAC | KEMET | 0.1UF; 10%; 10V; X7R; CERAMIC CAPACITOR (0603) |
+| C12 | - | 1 | GRM188C71E225KE11 | MURATA | 2.2UF; 10%; 25V; X7S; CERAMIC CAPACITOR (0603) |
+| C14, C18 | - | 2 | GRM188R71E105KA12 | MURATA | 1UF; 10%; 25V; X7R; CERAMIC CAPACITOR (0603) |
+| C16, C25 | - | 2 | GCJ32ER71E106KA18 | MURATA | 10UF; 10%; 25V; X7R; CERAMIC CAPACITOR (1210) |
+| D1 | - | 1 | NRVTS245ESFT1G | ON SEMICONDUCTOR | DIODE; SCH; SMT (SOD-123FL); PIV=45V; IF=2.0A |
+| DS1 | - | 1 | LTST-C170GKT | LITE-ON ELECTRONICS INC | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=2.1V; IF=0.01A |
+| DS2 | - | 1 | LTST-C170EKT | LITE-ON ELECTRONICS INC | DIODE; LED; STANDARD; RED; SMT (0805); PIV=2.0V; IF=0.02A |
+| J1, J2, J4 | - | 3 | PEC03SAAN | SULLINS | CONNECTOR; MALE; THROUGH HOLE; 3PINS |
+| J3, J5, J6 | - | 3 | PEC02SAAN | SULLINS | CONNECTOR; MALE; THROUGH HOLE; 2PINS |
+| L1 | - | 1 | ETQ-P3M1R0YFN | PANASONIC | 1UH; 20%; 10.7A; COMPOSITE INDUCTOR |
+| L2, L3 | - | 2 | 74437324022 | WURTH ELECTRONICS INC | 2.2UH; 20%; 3.25A; SHIELDED INDUCTOR |
+| MH1-MH4 | - | 4 | 9032 | KEYSTONE | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| Q1 | - | 1 | BSS84 | FAIRCHILD SEMICONDUCTOR | ENHANCEMENT MODE FIELD EFFECT TRANSISTOR, P-CHANNEL, SOT-23, PD=0.36W, ID=-0.13A, VDSS=-50V, -55degC TO +150degC |
+| R1, R14, R18, R19 | - | 4 | CR0603-FX-1001ELF | BOURNS | 1K; 1%; +/-100PPM/DEGC; 0.1000W; RESISTOR (0603) |
+| R2, R3 | - | 2 | CRCW0603100KJN | VISHAY | 100K; 5%; +/-200PPM/DEGC; 0.1000W; RESISTOR (0603) |
+| R4, R10 | - | 2 | RC1608J000CS | SAMSUNG ELECTRONICS | 0; 5%; JUMPER; 0.1000W; RESISTOR (0603) |
+| R15 | - | 1 | CRCW060310K0FK | VISHAY DALE | 10K; 1%; +/-100PPM/DEGC; 0.1000W; RESISTOR (0603) |
+| U1 | - | 1 | MAX25520ATEB/V+ | MAXIM | IC AUTOMOTIVE 2-CHANNEL TFT-LCD POWER SUPPLY |
+| C8, C9, C15, C17 | DNP | 0 | 0603YC101KAT2A | AVX | 100PF; 10%; 16V; X7R; CERAMIC CAPACITOR(0603) |
+| C19, C21, C26, C27 | DNP | 0 | GCJ32ER71E106KA18 | MURATA | 10UF; 10%; 25V; X7R; CERAMIC CAPACITOR (1210) |
+| R5 | DNP | 0 | ERJ-3EKF6492 | PANASONIC | 64.9K; 1%; +/-100PPM/DEGC; 0.1000W; RESISTOR (0603) |
+| R6, R8 | DNP | 0 | CRCW060310K0FK | VISHAY DALE | 10K; 1%; +/-100PPM/DEGC; 0.1000W; RESISTOR (0603) |
+| R7, R9, R12, R13 | DNP | 0 | ERJ-P03F10R0V | PANASONIC | 10; 1%; +/-200PPM/DEGC; 0.2000W; RESISTOR (0603) |
+| R11 | DNP | 0 | CRCW060337K4FK | VISHAY DALE | 37.4K; 1%; +/-100PPM/DEGK; 0.1000W; RESISTOR (0603) |
+| R16, R17 | DNP | 0 | RC1608J000CS | SAMSUNG ELECTRONICS | 0; 5%; JUMPER; 0.1000W; RESISTOR (0603) |
+| TOTAL |  | 46 |  |  |  |
 
 Evaluates: MAX25520
 
@@ -325,10 +325,10 @@ MAX25520 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 1/21            | Initial release                                                                                                                                                                                            | -               |
-|                 1 | 2/21            | Updated Features secton, Tracking Mode with External Feedback section, and Independent Output Voltage Mode with External Feedback section, Added Evaluation Kit Changes for Extended Voltage Range section | 1, 3, 4         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/21 | Initial release | - |
+| 1 | 2/21 | Updated Features secton, Tracking Mode with External Feedback section, and Independent Output Voltage Mode with External Feedback section, Added Evaluation Kit Changes for Extended Voltage Range section | 1, 3, 4 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

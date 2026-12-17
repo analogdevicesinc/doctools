@@ -21,33 +21,33 @@ The  MAX15046B  EV  kit  requires  a  5V  to  40V  inputvoltage range power supp
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15046BEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| C1            |     1 | 100 F F Q 20%, 50V electrolytic capaci- tor ( 8mm x 10.2mm) Panasonic EEVFK1H101P |
-| C2, C19       |     2 | 0.1 F F Q 10%, 50V X7R ceramic capaci- tors (0603) Murata GRM188R71H104K          |
-| C3            |     1 | 1 F F Q 10%, 50V X5R ceramic capacitor (0805) Murata GRM21BR71H105K               |
-| C4            |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K            |
-| C5            |     1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K            |
-| C6, C7        |     2 | 10 F F Q 20%, 50V X5R ceramic capaci- tors (1210) Taiyo Yuden UMK325BJ106MM       |
-| C8            |     1 | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K            |
-| C9            |     1 | 1000pF Q 5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C1H102J               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100 F F Q 20%, 50V electrolytic capaci- tor ( 8mm x 10.2mm) Panasonic EEVFK1H101P |
+| C2, C19 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capaci- tors (0603) Murata GRM188R71H104K |
+| C3 | 1 | 1 F F Q 10%, 50V X5R ceramic capacitor (0805) Murata GRM21BR71H105K |
+| C4 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C5 | 1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J225K |
+| C6, C7 | 2 | 10 F F Q 20%, 50V X5R ceramic capaci- tors (1210) Taiyo Yuden UMK325BJ106MM |
+| C8 | 1 | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K |
+| C9 | 1 | 1000pF Q 5%, 50V C0G ceramic capacitor (0805) Murata GRM2165C1H102J |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C10, C11      |     2 | 100 F F Q 20%, 6.3V X5R ceramic capacitors (1210) Murata GRM32ER60J107M |
-| C12           |     1 | 47 F F Q 10%, 6.3V X5R ceramic capaci- tor (1206) Murata GRM31CR60J476K |
-| C13           |     1 | 68pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H680J       |
-| C14           |     1 | 15pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H150J       |
-| C15           |     1 | 1500pF Q 10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H152K    |
-| C16           |     1 | 220pF Q 5%, 50V C0G ceramic capaci- tor (0603) Murata GRM1885C1H221J    |
-| C17, C20      |     0 | Not installed, ceramic capacitors (0603)                                |
-| C18           |     0 | Not installed, ceramic capacitor (0805)                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10, C11 | 2 | 100 F F Q 20%, 6.3V X5R ceramic capacitors (1210) Murata GRM32ER60J107M |
+| C12 | 1 | 47 F F Q 10%, 6.3V X5R ceramic capaci- tor (1206) Murata GRM31CR60J476K |
+| C13 | 1 | 68pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H680J |
+| C14 | 1 | 15pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H150J |
+| C15 | 1 | 1500pF Q 10%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H152K |
+| C16 | 1 | 220pF Q 5%, 50V C0G ceramic capaci- tor (0603) Murata GRM1885C1H221J |
+| C17, C20 | 0 | Not installed, ceramic capacitors (0603) |
+| C18 | 0 | Not installed, ceramic capacitor (0805) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,48 +57,48 @@ Maxim Integrated Products 1
 
 ## Component List (continued)
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                   |
-|----------------------|-------|-------------------------------------------------------------------------------|
-| D1                   |     1 | 0.5A, 60V Schottky diode (SOT23) Diodes, Inc. ZHCS506 (Top Mark: S56)         |
-| JU1                  |     1 | 2-pin header                                                                  |
-| JU2                  |     1 | 3-pin header                                                                  |
-| L1                   |     1 | 1.5 F H, 27.5A inductor Vishay IHLP-4040DZ ER1R5M                             |
-| N1                   |     1 | 60V, 6.2A n-channel MOSFET (Powerpack 8 SO) Vishay (Siliconix) Si7850DP-T1-E3 |
-| N2                   |     1 | 60V, 11A n-channel MOSFET (Powerpack 8 SO) Vishay (Siliconix) Si7460DP-T1-E3  |
-| PGND (x2), VIN, VOUT |     4 | Uninsulated banana jacks                                                      |
-| TP1, TP2             |     2 | PC mini red test points                                                       |
-| R1                   |     1 | 0 I Q 5% resistor (1210)                                                      |
-| R3                   |     1 | 10 I Q 5% resistor (0603)                                                     |
-| R4                   |     1 | 51k I Q 5% resistor (0603)                                                    |
-| R5                   |     1 | 2.2 I Q 5% resistor (0603)                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 0.5A, 60V Schottky diode (SOT23) Diodes, Inc. ZHCS506 (Top Mark: S56) |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| L1 | 1 | 1.5 F H, 27.5A inductor Vishay IHLP-4040DZ ER1R5M |
+| N1 | 1 | 60V, 6.2A n-channel MOSFET (Powerpack 8 SO) Vishay (Siliconix) Si7850DP-T1-E3 |
+| N2 | 1 | 60V, 11A n-channel MOSFET (Powerpack 8 SO) Vishay (Siliconix) Si7460DP-T1-E3 |
+| PGND (x2), VIN, VOUT | 4 | Uninsulated banana jacks |
+| TP1, TP2 | 2 | PC mini red test points |
+| R1 | 1 | 0 I Q 5% resistor (1210) |
+| R3 | 1 | 10 I Q 5% resistor (0603) |
+| R4 | 1 | 51k I Q 5% resistor (0603) |
+| R5 | 1 | 2.2 I Q 5% resistor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| R7            |     1 | 10 I Q 1% resistor (1210) Vishay (Dale) CRCW121010R00FNEA              |
-| R8            |     0 | Not installed, resistor (0603)                                         |
-| R9            |     1 | 32.4k I Q 1% resistor (0603)                                           |
-| R10           |     1 | 22.6k I Q 1% resistor (0603)                                           |
-| R11           |     1 | 3.65k I Q 1% resistor (0603)                                           |
-| R12           |     1 | 105k I Q 1% resistor (0603)                                            |
-| R13           |     1 | 23.2k I Q 1% resistor (0603)                                           |
-| R14           |     1 | 43.2k I Q 1% resistor (0603)                                           |
-| R15           |     1 | 49.9 I Q 1% resistor (0805)                                            |
-| R16, R17      |     2 | 0 I Q 5% resistors (0603)                                              |
-| U1            |     1 | 10A synchronous step-down controller (16 QSOP-EP*) Maxim MAX15046BAEE+ |
-| -             |     2 | Shunts (JU1, JU2)                                                      |
-| -             |     1 | PCB: MAX15046B EVALUATION KIT+                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7 | 1 | 10 I Q 1% resistor (1210) Vishay (Dale) CRCW121010R00FNEA |
+| R8 | 0 | Not installed, resistor (0603) |
+| R9 | 1 | 32.4k I Q 1% resistor (0603) |
+| R10 | 1 | 22.6k I Q 1% resistor (0603) |
+| R11 | 1 | 3.65k I Q 1% resistor (0603) |
+| R12 | 1 | 105k I Q 1% resistor (0603) |
+| R13 | 1 | 23.2k I Q 1% resistor (0603) |
+| R14 | 1 | 43.2k I Q 1% resistor (0603) |
+| R15 | 1 | 49.9 I Q 1% resistor (0805) |
+| R16, R17 | 2 | 0 I Q 5% resistors (0603) |
+| U1 | 1 | 10A synchronous step-down controller (16 QSOP-EP*) Maxim MAX15046BAEE+ |
+| - | 2 | Shunts (JU1, JU2) |
+| - | 1 | PCB: MAX15046B EVALUATION KIT+ |
 
 * EP = Exposed pad.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes, Inc.                           | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -132,10 +132,10 @@ To  operate  with  a  source  less  than  6V,  install  a  shunt across jumper J
 
 ## Table 1. MAX15046B Bias Input Configuration (JU1)
 
-| SHUNT POSITION   | MAX15046B IN PIN   | MAX15046B EV KIT INPUT RANGE (V)   |
-|------------------|--------------------|------------------------------------|
-| Installed        | Connected to VCC   | 4.5 to 5.5                         |
-| Not installed    | Connected to VIN   | 5.5 to 40                          |
+| SHUNT POSITION | MAX15046B IN PIN | MAX15046B EV KIT INPUT RANGE (V) |
+| - | - | - |
+| Installed | Connected to VCC | 4.5 to 5.5 |
+| Not installed | Connected to VIN | 5.5 to 40 |
 
 ## Procedure
 
@@ -205,11 +205,11 @@ Jumper JU2 configures the MAX15046B EV kit's output enable for turn on/off contr
 
 ## Table 2. Enable Control (JU2)
 
-| SHUNT POSITION   | EN PIN                      | VOUT OUTPUT                          |
-|------------------|-----------------------------|--------------------------------------|
-| 1-2              | Connected to VCC through R3 | Enabled                              |
-| 2-3              | Pulled down to GND          | Disabled                             |
-| Not installed    | External controller         | External controller enables/disables |
+| SHUNT POSITION | EN PIN | VOUT OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VCC through R3 | Enabled |
+| 2-3 | Pulled down to GND | Disabled |
+| Not installed | External controller | External controller enables/disables |
 
 <!-- image -->
 

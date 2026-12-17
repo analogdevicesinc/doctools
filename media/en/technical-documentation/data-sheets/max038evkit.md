@@ -13,9 +13,9 @@ The MAX038 evaluation kit (EV kit) is a high-frequency function generator capabl
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE   |
-|-----------------|---------------|--------------|
-| MAX038EVKIT-DIP | 0°C to +70°C  | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX038EVKIT-DIP | 0°C to +70°C | Through-Hole |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_EV Kit
 
@@ -35,24 +35,24 @@ The MAX038 evaluation kit (EV kit) is a high-frequency function generator capabl
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION                       |   QTY | DESCRIPTION          |
-|-----------------------------------|-------|----------------------|
-| U1                                |     1 | MAX038CPP            |
-| U2                                |     1 | MAX442CPA            |
-| C1                                |     1 | 82pF capacitor       |
-| C2, C3, C5, C7, C9, C10, C11, C12 |     8 | 0.1µF capacitors     |
-| C4, C6, C8                        |     3 | 4.7µF capacitors     |
-| R1, R2                            |     2 | 20k Ω potentiometers |
-| R3                                |     1 | 50k Ω potentiometer  |
-| R4, R5                            |     2 | 10k Ω , 5% resistors |
-| R6                                |     1 | 51 Ω , 5% resistor   |
-| R7, R8                            |     2 | 270 Ω , 5% resistors |
-| R9, R10, R11                      |     3 | 0 Ω resistors        |
-| R12                               |     1 | 3.3k Ω , 5% resistor |
-| JU1, JU2, JU5                     |     3 | 2-pin headers        |
-| JU3, JU4                          |     2 | 3-pin headers        |
-| None                              |     5 | Shunts               |
-| J1                                |     1 | BNC jack             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | MAX038CPP |
+| U2 | 1 | MAX442CPA |
+| C1 | 1 | 82pF capacitor |
+| C2, C3, C5, C7, C9, C10, C11, C12 | 8 | 0.1µF capacitors |
+| C4, C6, C8 | 3 | 4.7µF capacitors |
+| R1, R2 | 2 | 20k Ω potentiometers |
+| R3 | 1 | 50k Ω potentiometer |
+| R4, R5 | 2 | 10k Ω , 5% resistors |
+| R6 | 1 | 51 Ω , 5% resistor |
+| R7, R8 | 2 | 270 Ω , 5% resistors |
+| R9, R10, R11 | 3 | 0 Ω resistors |
+| R12 | 1 | 3.3k Ω , 5% resistor |
+| JU1, JU2, JU5 | 3 | 2-pin headers |
+| JU3, JU4 | 2 | 3-pin headers |
+| None | 5 | Shunts |
+| J1 | 1 | BNC jack |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -79,20 +79,20 @@ To select the desired output waveform, place shunts across JU1 and JU2 in the co
 
 Table 1.  Waveform Jumper Select
 
-| JU1        | JU2   | OUTPUT WAVEFORM   |
-|------------|-------|-------------------|
-| Don't Care | Open  | Sine Wave         |
-| Open       | Short | Triangle Wave     |
-| Short      | Short | Square Wave       |
+| JU1 | JU2 | OUTPUT WAVEFORM |
+| - | - | - |
+| Don't Care | Open | Sine Wave |
+| Open | Short | Triangle Wave |
+| Short | Short | Square Wave |
 
 Table 2.  Frequency and Duty-Cycle Jumper Select
 
-| JUMPER   | SHUNT LOCATION   | MAX038 OUTPUT         |
-|----------|------------------|-----------------------|
-| JU3      | 1 & 2            | Adjustable Frequency  |
-| JU3      | 2 & 3            | Pre-Set Frequency*    |
-| JU4      | 1 & 2            | Adjustable Duty Cycle |
-| JU4      | 2 & 3            | Fixed 50% Duty Cycle  |
+| JUMPER | SHUNT LOCATION | MAX038 OUTPUT |
+| - | - | - |
+| JU3 | 1 & 2 | Adjustable Frequency |
+| JU3 | 2 & 3 | Pre-Set Frequency* |
+| JU4 | 1 & 2 | Adjustable Duty Cycle |
+| JU4 | 2 & 3 | Fixed 50% Duty Cycle |
 
 * Note:  Frequency pre-set by oscillator capacitor (C1) and input current (position of R3) as specified by formula [1].
 

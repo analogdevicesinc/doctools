@@ -86,32 +86,32 @@ Select R BOT less	than	or	equal	to	100kΩ.
 
 ## Ordering Information
 
-| PART           | TYPE            |
-|----------------|-----------------|
+| PART | TYPE |
+| - | - |
 | MAX20026EVKIT# | MAX20026 EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAX20026 EV Kit Bill of Materials
 
-| ITEM REF_DES                       | DNI/DNP QTY   | MFGPART #                                                             | MANUFACTURER                         | VALUE           | DESCRIPTION                                                                                                                               | COMMENTS   |
-|------------------------------------|---------------|-----------------------------------------------------------------------|--------------------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 1 +5V, GND, GND1-GND4, VOUT1-VOUT5 | -             | 11 9020 BUSS                                                          | WEICO WIRE                           | MAXIMPAD        | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWNBUS TYPE-S; 20AWG                                                   |            |
-| 2 C1-C4                            | -             | 4 C1206C106K8RAC; GRM31CR71A106K; LMK316B7106KL                       | KEMET; TAIYO YUDEN; MURATA           | 10UF            | CAPACITOR; SMT; 1206; CERAMIC; 10uF; 10V; 10%; X7R; -55degC to + 125degC; +/- 15% from -55degC to +125degC, USE 20-0010u-A4 FOR NEWDESIGN |            |
-| 3 C5, C21                          | -             | 2 GRM188R71A105K; C0603X7R100-105; C1608X7R1A105K080AC; LMK107B7105KA | MURATA; VENKEL LTD; TDK; TAIYO YUDEN | 1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                                                 |            |
-| 4 C6-C9                            | -             | 4 GRM188R71A225KE15; CL10B225KP8NNN                                   | MURATA; SAMSUNG                      | 2.2UF           | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                |            |
-| 5 C10                              | -             | 1 EEHZC1V470P                                                         | PANASONIC                            | 47UF            | CAPACITOR; SMT(CASE_D); POLYMER; 47UF; 35V; TOL=20%                                                                                       |            |
-| 6 C15                              | -             | 1 GRM21BR71A475KA73; LMK212B7475KG-T                                  | MURATA/TAIYO YUDEN                   | 4.7UF           | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                              |            |
-| 7 J1, EN1-EN5                      | -             | 6 PEC02SAAN                                                           | SULLINS                              | PEC02SAAN       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                 |            |
-| 8 L1-L4                            | -             | 4 MDT2520-CR1R5MDD                                                    | TOKO                                 | 1.5UH           | INDUCTOR; SMT (1008); MAGNETICALLY SHIELDED; 1.5UH; TOL=+/-20%; 2.20A                                                                     |            |
-| 9 PG1, PV5, SYNC                   | -             | 3                                                                     | 5000 KEYSTONE                        | N/A             | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                          |            |
-| 10 R1                              | -             | 1 CRCW060310K0JN; ERJ-3GEYJ103V                                       | VISHAY DALE; PANASONIC               | 10K             | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                                    |            |
-| 11 U1                              | -             | 1 MAX20026ATIA/V+                                                     | MAXIM                                | MAX20026ATIA/V+ | IC; PMIC; AUTOMOTIVE QUAD; LOW-VOLTAGE STEP-DOWN DC-DC CONVERTERS WITH LOWNOISE LDO; TQFN28-EP 4X4                                        |            |
-| 12 C11-C14                         | DNP           | 4 N/A                                                                 | N/A                                  | OPEN            | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                                                  |            |
-| 13 R2, R11, R13, R15, R17          | DNP           | 5 N/A                                                                 | N/A                                  | SHORT           | PACKAGE OUTLINE 0402 RESISTOR                                                                                                             |            |
-| 14 R3                              | DNP           | 1 N/A                                                                 | N/A                                  | OPEN            | PACKAGE OUTLINE 0603 RESISTOR                                                                                                             |            |
-| 15 R4                              | DNP           | 1 N/A                                                                 | N/A                                  | SHORT           | PACKAGE OUTLINE 0805 RESISTOR                                                                                                             |            |
-| 16 R12, R14, R16, R18              | DNP           | 4 N/A                                                                 | N/A                                  | OPEN            | PACKAGE OUTLINE 0402 RESISTOR                                                                                                             |            |
+| ITEM REF_DES | DNI/DNP QTY | MFGPART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - |
+| 1 +5V, GND, GND1-GND4, VOUT1-VOUT5 | - | 11 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWNBUS TYPE-S; 20AWG |  |
+| 2 C1-C4 | - | 4 C1206C106K8RAC; GRM31CR71A106K; LMK316B7106KL | KEMET; TAIYO YUDEN; MURATA | 10UF | CAPACITOR; SMT; 1206; CERAMIC; 10uF; 10V; 10%; X7R; -55degC to + 125degC; +/- 15% from -55degC to +125degC, USE 20-0010u-A4 FOR NEWDESIGN |  |
+| 3 C5, C21 | - | 2 GRM188R71A105K; C0603X7R100-105; C1608X7R1A105K080AC; LMK107B7105KA | MURATA; VENKEL LTD; TDK; TAIYO YUDEN | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |  |
+| 4 C6-C9 | - | 4 GRM188R71A225KE15; CL10B225KP8NNN | MURATA; SAMSUNG | 2.2UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 5 C10 | - | 1 EEHZC1V470P | PANASONIC | 47UF | CAPACITOR; SMT(CASE_D); POLYMER; 47UF; 35V; TOL=20% |  |
+| 6 C15 | - | 1 GRM21BR71A475KA73; LMK212B7475KG-T | MURATA/TAIYO YUDEN | 4.7UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 7 J1, EN1-EN5 | - | 6 PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 8 L1-L4 | - | 4 MDT2520-CR1R5MDD | TOKO | 1.5UH | INDUCTOR; SMT (1008); MAGNETICALLY SHIELDED; 1.5UH; TOL=+/-20%; 2.20A |  |
+| 9 PG1, PV5, SYNC | - | 3 | 5000 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 10 R1 | - | 1 CRCW060310K0JN; ERJ-3GEYJ103V | VISHAY DALE; PANASONIC | 10K | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM |  |
+| 11 U1 | - | 1 MAX20026ATIA/V+ | MAXIM | MAX20026ATIA/V+ | IC; PMIC; AUTOMOTIVE QUAD; LOW-VOLTAGE STEP-DOWN DC-DC CONVERTERS WITH LOWNOISE LDO; TQFN28-EP 4X4 |  |
+| 12 C11-C14 | DNP | 4 N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |  |
+| 13 R2, R11, R13, R15, R17 | DNP | 5 N/A | N/A | SHORT | PACKAGE OUTLINE 0402 RESISTOR |  |
+| 14 R3 | DNP | 1 N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |  |
+| 15 R4 | DNP | 1 N/A | N/A | SHORT | PACKAGE OUTLINE 0805 RESISTOR |  |
+| 16 R12, R14, R16, R18 | DNP | 4 N/A | N/A | OPEN | PACKAGE OUTLINE 0402 RESISTOR |  |
 
 TOTAL
 
@@ -155,10 +155,10 @@ MAX20026 EV Kit PCB Layout-Solder View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                      | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 4/16            | Initial release                                                                                  | -               |
-|                 1 | 4/19            | Updated title to add MAX20026S; updated General Description and Detailed Description of Hardware | 1-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/16 | Initial release | - |
+| 1 | 4/19 | Updated title to add MAX20026S; updated General Description and Detailed Description of Hardware | 1-7 |
 
 <!-- image -->
 

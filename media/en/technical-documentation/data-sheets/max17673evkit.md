@@ -120,19 +120,19 @@ The  MAX17673  EV  kit  PCB  provides  an  optional  elec -trolytic  capacitor  
 
 ## Table 1. Input Selection for LV Buck Converters (JU2 and JU3)
 
-| POSITION   | INA/INB PIN                    |
-|------------|--------------------------------|
-| 2-3*       | Connected to HV Buck Output    |
-| 1-2        | Connected to INA/INB Terminals |
+| POSITION | INA/INB PIN |
+| - | - |
+| 2-3* | Connected to HV Buck Output |
+| 1-2 | Connected to INA/INB Terminals |
 
 * Default position.
 
 ## Table 2. Mode of Operation (JU1)
 
-| POSITION   | MODE PIN              |
-|------------|-----------------------|
-| 1-2        | PFM mode of operation |
-| 1-3*       | PWM mode of operation |
+| POSITION | MODE PIN |
+| - | - |
+| 1-2 | PFM mode of operation |
+| 1-3* | PWM mode of operation |
 
 * Default position.
 
@@ -178,12 +178,12 @@ The  MAX17673  EV  kit  PCB  provides  an  optional  elec -trolytic  capacitor  
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE               |
-|-----------------|-----------------------|
-| Murata Americas | www.murata.com        |
-| Coilcraft       | www.coilcraft.com     |
-| Vishay          | www.vishay.com        |
-| TDK Corp.       | www.component.tdk.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Coilcraft | www.coilcraft.com |
+| Vishay | www.vishay.com |
+| TDK Corp. | www.component.tdk.com |
 
 Note:
 
@@ -191,9 +191,9 @@ Indicate that you are using the MAX17673 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
-| MAX17673EVKIT# | EVKit  |
+| PART | TYPE |
+| - | - |
+| MAX17673EVKIT# | EVKit |
 
 # Denotes RoHS compliant.
 
@@ -201,32 +201,32 @@ Evaluates: MAX17673 5V, 3.3V, 1.8V
 
 ## MAX17673 EV Kit Bill of Materials
 
-|   ITEM |   QTY | REF DES       | DESCRIPTION                                   | MANUFACTURE PART NUMBER -1     | MANUFACTURE PART NUMBER -2          |
-|--------|-------|---------------|-----------------------------------------------|--------------------------------|-------------------------------------|
-|      1 |     1 | C1            | 10µF±20%,100V, Aluminum Capacitor             | EEE-TG2A100P                   |                                     |
-|      2 |     3 | C6, C7, C16   | 2.2uF±10%, 10V, X7R Ceramic Capacitor (0603)  | MURATA GRM188R71A225KE15;      | TDK C1608X7R1A225K080AC             |
-|      3 |     2 | C9, C11       | 22uF±20%, 6.3V, X7R Ceramic Capacitor (0805)  | MURATA GRM21BZ70J226ME44       |                                     |
-|      4 |     1 | C13           | 5600pF±10%, 25V, X7R Ceramic Capacitor (0402) | MURATA GRM155R71E562KA01       | VENKEL LTD C0402X7R250-562KNE       |
-|      5 |     2 | C14, C22      | 0.1uF±10%, 100V, X7R Ceramic Capacitor (0603) | MURATA GCJ188R72A104KA01       | YAGEO CC0603KRX7R0BB104             |
-|      6 |     1 | C17           | 0.1uF±10%, 16V, X7R Ceramic Capacitor (0402)  | TDK C1005X7R1C104K050BC        | AVX 0402YC104KAT2A                  |
-|      7 |     1 | C18           | 1uF±10%, 6.3V, X7R Ceramic Capacitor (0402)   | MURATA GRM155R70J105KA12       | SAMSUNG ELECTRONICS CL05B105KQ5NQNC |
-|      8 |     1 | C23           | 22uF±10%, 10V, X7R Ceramic Capacitor (1210)   | MURATA GRM32ER71A226K          |                                     |
-|      9 |     1 | C24           | 4.7uF±10%, 100V, X7R Ceramic Capacitor (1206) | MURATA GRM31CZ72A475KE11       |                                     |
-|     11 |     1 | L1            | 1.5uH±20%, SMD Inductor, 2.43A                | VISHAY DALE IHHP1008ABER1R5M01 |                                     |
-|     12 |     1 | L2            | 2.2uH±20%, SMD Inductor, 2.0A                 | VISHAY DALE IHHP1008ABER2R2M01 |                                     |
-|     13 |     1 | L4            | 22uH±20%, SMD Inductor, 5.0A                  | COILCRAFT XAL6060-223ME        |                                     |
-|     14 |     1 | R1            | 12.1kΩ ±1%, Resistor (0402)                   | Generic                        |                                     |
-|     15 |     3 | R2-R4         | 100kΩ ±1%, Resistor (0402)                    | Generic                        |                                     |
-|     16 |     1 | R6            | 8.66kΩ ±1%, Resistor (0402)                   | Generic                        |                                     |
-|     17 |     1 | R7            | 9.76kΩ ±1%, Resistor (0402)                   | Generic                        |                                     |
-|     18 |     1 | R8            | 2.87kΩ ±1%, Resistor (0402)                   | Generic                        |                                     |
-|     19 |     3 | R10, R12, R13 | 0Ω, Resistor (0402)                           | Generic                        |                                     |
-|     20 |     1 | R14           | 54.9kΩ ±1%, Resistor (0402)                   | Generic                        |                                     |
-|     21 |     1 | R16           | 249kΩ ±1%, Resistor (0402)                    | Generic                        |                                     |
-|     22 |     1 | R17           | 1Ω ±1%, Resistor (0402)                       | Generic                        |                                     |
-|     23 |     1 | R18           | 3.3MΩ ±1%, Resistor (0603)                    | Generic                        |                                     |
-|     24 |     1 | R19           | 715kΩ ±1%, Resistor (0402)                    | Generic                        |                                     |
-|     26 |     1 | U1            | MAX17673ATI+, 28 pin TQFN, 5mm x5mm           | MAX17673ATI+                   |                                     |
+| ITEM | QTY | REF DES | DESCRIPTION | MANUFACTURE PART NUMBER -1 | MANUFACTURE PART NUMBER -2 |
+| - | - | - | - | - | - |
+| 1 | 1 | C1 | 10µF±20%,100V, Aluminum Capacitor | EEE-TG2A100P |  |
+| 2 | 3 | C6, C7, C16 | 2.2uF±10%, 10V, X7R Ceramic Capacitor (0603) | MURATA GRM188R71A225KE15; | TDK C1608X7R1A225K080AC |
+| 3 | 2 | C9, C11 | 22uF±20%, 6.3V, X7R Ceramic Capacitor (0805) | MURATA GRM21BZ70J226ME44 |  |
+| 4 | 1 | C13 | 5600pF±10%, 25V, X7R Ceramic Capacitor (0402) | MURATA GRM155R71E562KA01 | VENKEL LTD C0402X7R250-562KNE |
+| 5 | 2 | C14, C22 | 0.1uF±10%, 100V, X7R Ceramic Capacitor (0603) | MURATA GCJ188R72A104KA01 | YAGEO CC0603KRX7R0BB104 |
+| 6 | 1 | C17 | 0.1uF±10%, 16V, X7R Ceramic Capacitor (0402) | TDK C1005X7R1C104K050BC | AVX 0402YC104KAT2A |
+| 7 | 1 | C18 | 1uF±10%, 6.3V, X7R Ceramic Capacitor (0402) | MURATA GRM155R70J105KA12 | SAMSUNG ELECTRONICS CL05B105KQ5NQNC |
+| 8 | 1 | C23 | 22uF±10%, 10V, X7R Ceramic Capacitor (1210) | MURATA GRM32ER71A226K |  |
+| 9 | 1 | C24 | 4.7uF±10%, 100V, X7R Ceramic Capacitor (1206) | MURATA GRM31CZ72A475KE11 |  |
+| 11 | 1 | L1 | 1.5uH±20%, SMD Inductor, 2.43A | VISHAY DALE IHHP1008ABER1R5M01 |  |
+| 12 | 1 | L2 | 2.2uH±20%, SMD Inductor, 2.0A | VISHAY DALE IHHP1008ABER2R2M01 |  |
+| 13 | 1 | L4 | 22uH±20%, SMD Inductor, 5.0A | COILCRAFT XAL6060-223ME |  |
+| 14 | 1 | R1 | 12.1kΩ ±1%, Resistor (0402) | Generic |  |
+| 15 | 3 | R2-R4 | 100kΩ ±1%, Resistor (0402) | Generic |  |
+| 16 | 1 | R6 | 8.66kΩ ±1%, Resistor (0402) | Generic |  |
+| 17 | 1 | R7 | 9.76kΩ ±1%, Resistor (0402) | Generic |  |
+| 18 | 1 | R8 | 2.87kΩ ±1%, Resistor (0402) | Generic |  |
+| 19 | 3 | R10, R12, R13 | 0Ω, Resistor (0402) | Generic |  |
+| 20 | 1 | R14 | 54.9kΩ ±1%, Resistor (0402) | Generic |  |
+| 21 | 1 | R16 | 249kΩ ±1%, Resistor (0402) | Generic |  |
+| 22 | 1 | R17 | 1Ω ±1%, Resistor (0402) | Generic |  |
+| 23 | 1 | R18 | 3.3MΩ ±1%, Resistor (0603) | Generic |  |
+| 24 | 1 | R19 | 715kΩ ±1%, Resistor (0402) | Generic |  |
+| 26 | 1 | U1 | MAX17673ATI+, 28 pin TQFN, 5mm x5mm | MAX17673ATI+ |  |
 
 ## MAX17673 EV Kit Schematic
 
@@ -272,9 +272,9 @@ MAX17673 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/w.maximintegrated.com/en/storefront/storefront.html.
 

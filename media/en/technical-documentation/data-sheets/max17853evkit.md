@@ -25,11 +25,11 @@ Evaluates: MAX17853
 
 ## MAX17853 EV Kit Files
 
-| FILE                          | DESCRIPTION                              |
-|-------------------------------|------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX17853_EV kit_Installer.exe | Software: Graphical User Interface (GUI) |
-| MAX17853_UART_EV kit_SCH.pdf  | Schematic File pdf                       |
-| MAX17853_UART_EV kit_PCB.pdf  | PCB Layout File pdf                      |
+| MAX17853_UART_EV kit_SCH.pdf | Schematic File pdf |
+| MAX17853_UART_EV kit_PCB.pdf | PCB Layout File pdf |
 
 <!-- image -->
 
@@ -105,22 +105,22 @@ V02.05.xx and UART Not Initialized (see Figure 8). With the MINIQUSB detected, t
 
 ## Table 1. MAX17853 EV Kit Default Jumper Settings
 
-| JUMPER        | SHUNT POSITION   |
-|---------------|------------------|
-| P+B14, B0P-   | Installed        |
-| THERM0-THERM5 | On one pin only  |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| P+B14, B0P- | Installed |
+| THERM0-THERM5 | On one pin only |
 
 ## Table 2. MAX17841B EV Kit Default Jumper Settings
 
-| JUMPER            | SHUNT POSITION   |
-|-------------------|------------------|
-| JU1-JU4, JU6, JU7 | On one pin only  |
-| JU5               | 1-2              |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1-JU4, JU6, JU7 | On one pin only |
+| JU5 | 1-2 |
 
 ## Table 3. MAX17841B EV Kit Default Switch Settings
 
-| SWITCH   | SETTING     |
-|----------|-------------|
+| SWITCH | SETTING |
+| - | - |
 | SW1, SW2 | ON position |
 
 ## Notes:
@@ -666,20 +666,20 @@ Evaluates: MAX17853
 
 ## Table 4. UART-to-SPI Hardware Change
 
-| ITEM                       | REF_DES            | COMPONENT      | COMMENTS                                                                | POPULATE   |
-|----------------------------|--------------------|----------------|-------------------------------------------------------------------------|------------|
-| Schottky diodes (POWER123) | D26, D28, D30, D31 | DFLS1100-7     | Remove UART components from SPI signals.                                |            |
-| 10kΩ ±1% resistor (0603)   | R10                | CRCW060310K0FK | Populate pulldown on UARTSEL.                                           |            |
-| 0Ω resistor (0603)         | R13                | RC1608J000CS   | Apply VAA to level shifter.                                             |            |
-| 22Ω ±5% resistors          | R5-R8              | CPCW060322R0FK | Terminate level-shifted MINIQUSB+ SPI signals to the MAX17853 SPI port. |            |
-| 10kΩ ±1% resistors (0603)  | R9                 | CRCW060310K0FK | Remove pullup from UARTSEL.                                             |            |
-| 0Ω resistor (0603)         | R141               | RC1608J000CS   | Terminate ALERTOUT to level shifter.                                    |            |
-| 49.9Ω ±1% resistors (0603) | R157-R160          | CRCW080549R9FK | Remove unnecessary components from SPI signals.                         |            |
+| ITEM | REF_DES | COMPONENT | COMMENTS | POPULATE |
+| - | - | - | - | - |
+| Schottky diodes (POWER123) | D26, D28, D30, D31 | DFLS1100-7 | Remove UART components from SPI signals. |  |
+| 10kΩ ±1% resistor (0603) | R10 | CRCW060310K0FK | Populate pulldown on UARTSEL. |  |
+| 0Ω resistor (0603) | R13 | RC1608J000CS | Apply VAA to level shifter. |  |
+| 22Ω ±5% resistors | R5-R8 | CPCW060322R0FK | Terminate level-shifted MINIQUSB+ SPI signals to the MAX17853 SPI port. |  |
+| 10kΩ ±1% resistors (0603) | R9 | CRCW060310K0FK | Remove pullup from UARTSEL. |  |
+| 0Ω resistor (0603) | R141 | RC1608J000CS | Terminate ALERTOUT to level shifter. |  |
+| 49.9Ω ±1% resistors (0603) | R157-R160 | CRCW080549R9FK | Remove unnecessary components from SPI signals. |  |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17853EVKIT# | EV kit |
 
 #Denotes RoHS compliant.
@@ -698,117 +698,117 @@ To  communicate  directly  to  the  IC  through  the  SPI interface,  populate  
 
 ## MAX17853 EV Kit Bill of Materials
 
-| REF_DES                                                                                                                                      | QTY   | VALUE          | DESCRIPTION                                                                                                               | MFG PART #                                                | MFG                               |
-|----------------------------------------------------------------------------------------------------------------------------------------------|-------|----------------|---------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------|-----------------------------------|
-| ALARM_IN_UP, ALARM_OUT_LP, GPIO_AUX0-GPIO_AUX5, RXLP_CONN, RXUP_CONN, TXLP_CONN, TXUP_CONN                                                   | 12    | 502584-0270    | CONNECTOR; FEMALE; SMT; 502584 SERIES; STRAIGHT; 2PINS                                                                    | 502584-0270                                               | MOLEX                             |
-| ALERTIN, ALERTIN_P, ALERTOUT, CPN, CPP, DCIN, HV, RXLN, RXLP, RXP1, RXP2, RXUN, RXUP, TXLN, TXLP, TXP1, TXP2, TXUN, TXUP, UARTSEL, VAA, VBLK | 22    | N/A            | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;    | 5000                                                      | KEYSTONE                          |
-| ALERTIN_N, GP/AUX0-GP/AUX5, RXN1, RXN2, TXN1, TXN2                                                                                           | 11    | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;      | 5001                                                      | KEYSTONE                          |
-| AUXGND, OPTO_OUT, SHDNL, THERM, VDDL1, VDDL2/3                                                                                               | 6     | N/A            | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5004                                                      | KEYSTONE                          |
-| B0P-, B1B0, B2B1, B3B2, B4B3, B5B4, B6B5, B7B6, B8B7, B9B8, B10B9, B11B10, B12B11, B13B12, B14B13, P+B14                                     | 16    | PEC02SAAN      | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS;                                                     | PEC02SAAN                                                 | SULLINS ELECTRONICS CORP.         |
-| BAT0-BAT14, GND_A, GND_A1- GND_A3, PACK+, PACK-                                                                                              | 21    | MAXIMPAD       | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                  | 9020 BUSS                                                 | WEICO WIRE                        |
-| BUMP1-BUMP6                                                                                                                                  | 6     | SJ-5003(BLACK) | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE                             | SJ-5003(BLACK)                                            | 3M ELECTRONIC SOLUTIONS DIVISION  |
-| C1                                                                                                                                           | 1     | 0.1UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                               | CC0603KRX7R0BB104                                         | YAGEO                             |
-| C2                                                                                                                                           | 1     | 1000PF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO                        | GCM155R72A102KA37                                         | MURATA                            |
-| C3, C85                                                                                                                                      | 2     | 1.0UF          | CAPACITOR; SMT (0603); CERAMIC; 1UF; 6.3V; TOL = 10%; MODEL = GRMSERIES; TG = -55°C TO +125°C; TC = X7R;                  | GRM188R70J105KA01 CL10B105KQ8NNNC                         | MURATA SAMSUNG ELECTRONICS        |
-| C4, C5, C7                                                                                                                                   | 3     | 0.47UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.47UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO                         | GCM188R71C474KA55                                         | TDK                               |
-| C6                                                                                                                                           | 1     | 4.7UF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 25V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO                          | CGA4J1X7R1E475K125AC                                      | TDK                               |
-| C8-C11 (Do Not Install)                                                                                                                      | DNI   | 0.01UF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R                      | NMC0402X7R103K16TRP; GRM155R71C103KA01; CC0402KRX7R7BB103 | NIC COMPONENTS CORP. MURATA YAGEO |
-| C12, C13 ( Do Not Install )                                                                                                                  | 0     | 0.01UF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R                      | NMC0402X7R103K16TRP GRM155R71C103KA01 CC0402KRX7R7BB103   | NIC COMPONENTS CORP. MURATA YAGEO |
-| C14                                                                                                                                          | 1     | 100PF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 25V; TOL = 2%; MODEL = GRMSERIES; TG = -55°C TO +125°C; TC = C0G              | GRM1555C1E101GA01                                         | MURATA                            |
-| C15                                                                                                                                          | 1     | 3900PF         | CAP;SMT (0603);3900PF;10%;50V;C0G;CERAMIC CHIP                                                                            | C1608C0G1H392K080AA                                       | TDK                               |
-| C16 ( Do Not Install )                                                                                                                       | DNI   | 0.47UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.47UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO                         | GCM188R71C474KA55                                         | TDK                               |
-| C17 ( Do Not Install )                                                                                                                       | DNI   | 0.01UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                               | GRM188R71C103KA01 ECJ-1VB1C10 CL10B103KO8NNN              | MURATA PANASONIC SAMSUNG          |
-| C18                                                                                                                                          | 1     | 2.2UF          | CAPACITOR; SMT (1210); CERAMIC CHIP; 2.2UF; 100V; TOL = 10%; MODEL = GRMSERIES; TG = -55°C to +125°C; TC = X7R            | GRM32ER72A225KA35 CGA6N3X7R2A225K230                      | MURATA TDK                        |
+| REF_DES | QTY | VALUE | DESCRIPTION | MFG PART # | MFG |
+| - | - | - | - | - | - |
+| ALARM_IN_UP, ALARM_OUT_LP, GPIO_AUX0-GPIO_AUX5, RXLP_CONN, RXUP_CONN, TXLP_CONN, TXUP_CONN | 12 | 502584-0270 | CONNECTOR; FEMALE; SMT; 502584 SERIES; STRAIGHT; 2PINS | 502584-0270 | MOLEX |
+| ALERTIN, ALERTIN_P, ALERTOUT, CPN, CPP, DCIN, HV, RXLN, RXLP, RXP1, RXP2, RXUN, RXUP, TXLN, TXLP, TXP1, TXP2, TXUN, TXUP, UARTSEL, VAA, VBLK | 22 | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5000 | KEYSTONE |
+| ALERTIN_N, GP/AUX0-GP/AUX5, RXN1, RXN2, TXN1, TXN2 | 11 | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5001 | KEYSTONE |
+| AUXGND, OPTO_OUT, SHDNL, THERM, VDDL1, VDDL2/3 | 6 | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | 5004 | KEYSTONE |
+| B0P-, B1B0, B2B1, B3B2, B4B3, B5B4, B6B5, B7B6, B8B7, B9B8, B10B9, B11B10, B12B11, B13B12, B14B13, P+B14 | 16 | PEC02SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; | PEC02SAAN | SULLINS ELECTRONICS CORP. |
+| BAT0-BAT14, GND_A, GND_A1- GND_A3, PACK+, PACK- | 21 | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG | 9020 BUSS | WEICO WIRE |
+| BUMP1-BUMP6 | 6 | SJ-5003(BLACK) | BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER POLYURETHANE | SJ-5003(BLACK) | 3M ELECTRONIC SOLUTIONS DIVISION |
+| C1 | 1 | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R | CC0603KRX7R0BB104 | YAGEO |
+| C2 | 1 | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO | GCM155R72A102KA37 | MURATA |
+| C3, C85 | 2 | 1.0UF | CAPACITOR; SMT (0603); CERAMIC; 1UF; 6.3V; TOL = 10%; MODEL = GRMSERIES; TG = -55°C TO +125°C; TC = X7R; | GRM188R70J105KA01 CL10B105KQ8NNNC | MURATA SAMSUNG ELECTRONICS |
+| C4, C5, C7 | 3 | 0.47UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.47UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO | GCM188R71C474KA55 | TDK |
+| C6 | 1 | 4.7UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 25V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO | CGA4J1X7R1E475K125AC | TDK |
+| C8-C11 (Do Not Install) | DNI | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R | NMC0402X7R103K16TRP; GRM155R71C103KA01; CC0402KRX7R7BB103 | NIC COMPONENTS CORP. MURATA YAGEO |
+| C12, C13 ( Do Not Install ) | 0 | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R | NMC0402X7R103K16TRP GRM155R71C103KA01 CC0402KRX7R7BB103 | NIC COMPONENTS CORP. MURATA YAGEO |
+| C14 | 1 | 100PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 25V; TOL = 2%; MODEL = GRMSERIES; TG = -55°C TO +125°C; TC = C0G | GRM1555C1E101GA01 | MURATA |
+| C15 | 1 | 3900PF | CAP;SMT (0603);3900PF;10%;50V;C0G;CERAMIC CHIP | C1608C0G1H392K080AA | TDK |
+| C16 ( Do Not Install ) | DNI | 0.47UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.47UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R; AUTO | GCM188R71C474KA55 | TDK |
+| C17 ( Do Not Install ) | DNI | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R | GRM188R71C103KA01 ECJ-1VB1C10 CL10B103KO8NNN | MURATA PANASONIC SAMSUNG |
+| C18 | 1 | 2.2UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 2.2UF; 100V; TOL = 10%; MODEL = GRMSERIES; TG = -55°C to +125°C; TC = X7R | GRM32ER72A225KA35 CGA6N3X7R2A225K230 | MURATA TDK |
 
 │
 
 ## MAX17853 EV Kit Bill of Materials (continued)
 
-| REF_DES                                | QTY   | VALUE               | DESCRIPTION                                                                                                          | MFG PART #                                         | MFG                      |
-|----------------------------------------|-------|---------------------|----------------------------------------------------------------------------------------------------------------------|----------------------------------------------------|--------------------------|
-| C19 ( Do Not Install )                 | DNI   | 2.2UF               | CAPACITOR; SMT (1210); CERAMIC CHIP; 2.2UF; 100V; TOL = 10%; MODEL = GRMSERIES; TG = -55°C to +125°C; TC = X7R       | GRM32ER72A225KA35 CGA6N3X7R2A225K230               | MURATA TDK               |
-| C20, C22-C33, C84                      | 14    | 0.1UF               | CAPACITOR; SMT (1206); CERAMIC CHIP; 0.1UF; 100V; TOL = 10%; MODEL = CGA SERIES; TG = -55°C TO +150°C; TC = X8R AUTO | CGA5H2X8R2A104K115 C3216X8R2A104K115AA             | TDK TDK                  |
-| C21                                    | 1     | 0.47UF              | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.47UF; 100V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R                | GRM21BR72A474KA73                                  | MURATA                   |
-| C34-C47                                | 14    | 3900PF              | CAPACITOR; SMT (1206); CERAMIC CHIP; 3900PF; 100V; TOL = 5%; TG = -55°C TO +125°C; TC = X7R                          | GRM319R72A392JA01                                  | MURATA                   |
-| C48-C61 ( Do Not Install )             | DNI   | 0.1UF               | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC=X7R           | C1608X7R1E104K080AA                                | TDK                      |
-| C62-C75                                | 14    | 0.1UF               | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC = X7R         | C1608X7R1E104K080AA                                | TDK                      |
-| C76, C78, C79, C82 ( Do Not Install )  | DNI   | 15PF                | CAPACITOR; SMT (0402); CERAMIC CHIP; 15PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G                             | C0402C0G500-150JNP GRM1555C1H150JA01               | VENKEL LTD. MURATA       |
-| C77, C80, C81, C83                     | 4     | 18PF                | CAPACITOR; SMT (0402); CERAMIC CHIP; 18PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G                             | C0402C180J5GAC GRM1555C1H180JA01 C1005C0G1H180J050 | KEMET MURATA TDK         |
-| C86 ( Do Not Install )                 | DNI   | 0.01UF              | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                          | GRM188R71C103KA01 ECJ-1VB1C10 CL10B103KO8NNN       | MURATA PANASONIC SAMSUNG |
-| C87                                    | 1     | 39PF                | CAPACITOR; SMT (0603); CERAMIC CHIP; 39PF; 100V; TOL = 10%; MODEL = C0G; TG = -55°C TO +125°C; TC = +/               | C0603C390K1GAC                                     | KEMET                    |
-| C88                                    | 1     | 100PF               | CAPACITOR; SMT; 1206; CERAMIC; 100pF; 100V; 5%; C0G; -55°C to +125°C; 0 ± 30PPM/°C                                   | C1206C101J1GAC                                     | KEMET                    |
-| C89-C92                                | 4     | 2200PF              | CAPACITOR; SMT (1206); CERAMIC CHIP; 2200PF; 630V; TOL = 5%; MODEL =; TG = -55°C TO +125°C; TC = C0G                 | CGA5H4C0G2J222J                                    | TDK                      |
-| C93                                    | 1     | 15PF                | CAPACITOR; SMT (0603); CERAMIC CHIP; 15PF; 100V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G; AUTO                      | GCM1885C2A150JA16                                  | MURATA                   |
-| C104-C109                              | 6     | 0.01UF              | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                          | GRM188R71C103KA01 ECJ-1VB1C10 CL10B103KO8NNN       | MURATA PANASONIC SAMSUNG |
-| CM1, CM2 ( Do Not Install )            | DNI   | ACT45B-510-2P-TL003 | INDUCTOR; SMT (1812); WIREWOUND CHIP; 51UH; TOL = [+50%/-30%]; 0.2A                                                  | ACT45B-510-2P-TL003                                | TDK                      |
-| CURRENTSENSE ( Do Not Install )        | DNI   | 502584-0270         | CONNECTOR; FEMALE; SMT; 502584 SERIES; STRAIGHT; 2PINS                                                               | 502584-0270                                        | MOLEX                    |
-| D3-D8, D11-D14, D16, D18-D21, D24, D25 | 17    | 5V                  | DIODE; TVS; SMT (SOD-323); VRM = 5V; IPP = 25A                                                                       | SP4021-01FTG                                       | LITTELFUSE               |
-| D9, D10                                | 2     | 3.3V                | DIODE; TVS; SMT (SOD-523); PIV = 3.3V; IF = 0.1A                                                                     | PESD3V3U1UB                                        | NXP                      |
-| D15, D22, D23 ( Do Not Install )       | DNI   | 5V                  | DIODE; TVS; SMT (SOD-323); VRM = 5V; IPP = 25A                                                                       | SP4021-01FTG                                       | LITTELFUSE               |
-| D26, D28, D30, D31                     | 4     | DFLS1100-7          | DIODE; SCHOTTKY; SMT; PIV = 100V; IF = 1A                                                                            | DFLS1100-7                                         | DIODES INCORPORATED      |
-| D29, D32-D34                           | 4     | SESDONCAN1LT1G      | DIODE; TVS; SMT (SOT-23); VRM = 24V; IPP = 3A                                                                        | SESDONCAN1LT1G                                     | ON SEMICONDUCTOR         |
-| J1-J4 ( Do Not Install )               | DNI   | TSW-116-07-G-S      | CONNECTOR; MALE; SMT; 0.25INCH SQ POST HEADER; STRAIGHT; 16PINS                                                      | TSW-116-07-G-S                                     | SAMTEC                   |
-| J5                                     | 1     | PEC12DAAN           | CONNECTOR; MALE; THROUGH HOLE; .1IN CC; BREAKAWAY HEADER; STRAIGHT; 24PINS                                           | PEC12DAAN                                          | SULLINS ELECTRONICS CORP |
+| REF_DES | QTY | VALUE | DESCRIPTION | MFG PART # | MFG |
+| - | - | - | - | - | - |
+| C19 ( Do Not Install ) | DNI | 2.2UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 2.2UF; 100V; TOL = 10%; MODEL = GRMSERIES; TG = -55°C to +125°C; TC = X7R | GRM32ER72A225KA35 CGA6N3X7R2A225K230 | MURATA TDK |
+| C20, C22-C33, C84 | 14 | 0.1UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 0.1UF; 100V; TOL = 10%; MODEL = CGA SERIES; TG = -55°C TO +150°C; TC = X8R AUTO | CGA5H2X8R2A104K115 C3216X8R2A104K115AA | TDK TDK |
+| C21 | 1 | 0.47UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.47UF; 100V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R | GRM21BR72A474KA73 | MURATA |
+| C34-C47 | 14 | 3900PF | CAPACITOR; SMT (1206); CERAMIC CHIP; 3900PF; 100V; TOL = 5%; TG = -55°C TO +125°C; TC = X7R | GRM319R72A392JA01 | MURATA |
+| C48-C61 ( Do Not Install ) | DNI | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC=X7R | C1608X7R1E104K080AA | TDK |
+| C62-C75 | 14 | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL = 10%; MODEL = C SERIES; TG = -55°C TO +125°C; TC = X7R | C1608X7R1E104K080AA | TDK |
+| C76, C78, C79, C82 ( Do Not Install ) | DNI | 15PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 15PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G | C0402C0G500-150JNP GRM1555C1H150JA01 | VENKEL LTD. MURATA |
+| C77, C80, C81, C83 | 4 | 18PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 18PF; 50V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G | C0402C180J5GAC GRM1555C1H180JA01 C1005C0G1H180J050 | KEMET MURATA TDK |
+| C86 ( Do Not Install ) | DNI | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R | GRM188R71C103KA01 ECJ-1VB1C10 CL10B103KO8NNN | MURATA PANASONIC SAMSUNG |
+| C87 | 1 | 39PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 39PF; 100V; TOL = 10%; MODEL = C0G; TG = -55°C TO +125°C; TC = +/ | C0603C390K1GAC | KEMET |
+| C88 | 1 | 100PF | CAPACITOR; SMT; 1206; CERAMIC; 100pF; 100V; 5%; C0G; -55°C to +125°C; 0 ± 30PPM/°C | C1206C101J1GAC | KEMET |
+| C89-C92 | 4 | 2200PF | CAPACITOR; SMT (1206); CERAMIC CHIP; 2200PF; 630V; TOL = 5%; MODEL =; TG = -55°C TO +125°C; TC = C0G | CGA5H4C0G2J222J | TDK |
+| C93 | 1 | 15PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 15PF; 100V; TOL = 5%; TG = -55°C TO +125°C; TC = C0G; AUTO | GCM1885C2A150JA16 | MURATA |
+| C104-C109 | 6 | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R | GRM188R71C103KA01 ECJ-1VB1C10 CL10B103KO8NNN | MURATA PANASONIC SAMSUNG |
+| CM1, CM2 ( Do Not Install ) | DNI | ACT45B-510-2P-TL003 | INDUCTOR; SMT (1812); WIREWOUND CHIP; 51UH; TOL = [+50%/-30%]; 0.2A | ACT45B-510-2P-TL003 | TDK |
+| CURRENTSENSE ( Do Not Install ) | DNI | 502584-0270 | CONNECTOR; FEMALE; SMT; 502584 SERIES; STRAIGHT; 2PINS | 502584-0270 | MOLEX |
+| D3-D8, D11-D14, D16, D18-D21, D24, D25 | 17 | 5V | DIODE; TVS; SMT (SOD-323); VRM = 5V; IPP = 25A | SP4021-01FTG | LITTELFUSE |
+| D9, D10 | 2 | 3.3V | DIODE; TVS; SMT (SOD-523); PIV = 3.3V; IF = 0.1A | PESD3V3U1UB | NXP |
+| D15, D22, D23 ( Do Not Install ) | DNI | 5V | DIODE; TVS; SMT (SOD-323); VRM = 5V; IPP = 25A | SP4021-01FTG | LITTELFUSE |
+| D26, D28, D30, D31 | 4 | DFLS1100-7 | DIODE; SCHOTTKY; SMT; PIV = 100V; IF = 1A | DFLS1100-7 | DIODES INCORPORATED |
+| D29, D32-D34 | 4 | SESDONCAN1LT1G | DIODE; TVS; SMT (SOT-23); VRM = 24V; IPP = 3A | SESDONCAN1LT1G | ON SEMICONDUCTOR |
+| J1-J4 ( Do Not Install ) | DNI | TSW-116-07-G-S | CONNECTOR; MALE; SMT; 0.25INCH SQ POST HEADER; STRAIGHT; 16PINS | TSW-116-07-G-S | SAMTEC |
+| J5 | 1 | PEC12DAAN | CONNECTOR; MALE; THROUGH HOLE; .1IN CC; BREAKAWAY HEADER; STRAIGHT; 24PINS | PEC12DAAN | SULLINS ELECTRONICS CORP |
 
 │
 
 ## MAX17853 EV Kit Bill of Materials (continued)
 
-| REF_DES                                                           | QTY   | VALUE                      | DESCRIPTION                                                                                             | MFG PART #                                   | MFG                                 |
-|-------------------------------------------------------------------|-------|----------------------------|---------------------------------------------------------------------------------------------------------|----------------------------------------------|-------------------------------------|
-| J6                                                                | 1     | PBC15DAAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 30PINS                                              | PBC15DAAN                                    | SULLINS ELECTRONICS CORP.           |
-| J7                                                                | 1     | 5031541890                 | CONNECTOR; FEMALE; SMT; 1.5MM PITCH CLIK-MATE; WIRE-TO-BOARD PCB RECEPTACLE; DUAL ROW; STRAIGHT; 18PINS | 5031541890                                   | MOLEX                               |
-| J8 ( Do Not Install )                                             | DNI   | SSW-104-01-T-S             | CONNECTOR; MALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 4PINS                                 | SSW-104-01-T-S                               | SAMTEC                              |
-| L1-L4                                                             | 4     | 600                        | INDUCTOR; SMT (0805); FERRITE-BEAD; 600; TOL = ± 25%; 0.5A                                              | MMZ2012S601A                                 | TDK                                 |
-| MINIQ1                                                            | 1     | PEC08DAAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65°C TO +125°C                             | PEC08DAAN                                    | SULLINS ELECTRONICS CORP.           |
-| MINIQ2                                                            | 1     | SSW-108-01-T-S             | CONNECTOR; FEMALE; THROUGH-HOLE 0.025in POST SOCKET; STRAIGHT; 8PINS                                    | SSW-108-01-T-S                               | SAMTEC                              |
-| MISC1                                                             | 1     | N/A                        | WIRE; RED; 19/36; ALPHA WIRE COMPANY; HOOK-UP; MIL-W-16878E (TYPE E); AWG24                             | 2844/19 RD001                                | ALPHA WIRE COMPANY                  |
-| MISC1                                                             | 1     | CLIK-MATE_ 2-PIN LOOP-BACK | CABLE ASSEMBLY; TWOWIRE CLIK-MATE 2-WIRE LOOP CABLE; WITH WIRE STRIPPER AND CRIMP TOOL;                 | CLIK-MATE_ 2-PIN_LOOP-BACK                   | MAXIM                               |
-| MISC1-MISC3                                                       | 3     | N/A                        | WIRE; BLACK; 19/36; ALPHA WIRE COMPANY; HOOK-UP; MIL-W-16878E (TYPE E); AWG24                           | 2844/19 BK001                                | ALPHA WIRE COMPANY                  |
-| MISC2, MISC3                                                      | 2     | N/A                        | WIRE; BLUE; 19/36; ALPHA WIRE COMPANY; HOOK-UP; MIL- W-16878E (TYPE E); AWG24                           | 2844/19 BL001                                | ALPHA WIRE COMPANY                  |
-| MISC2, MISC3                                                      | 2     | CLIK-MATE CABLE_2-WIRE     | CABLE ASSEMBLY; TWOWIRE CLIK-MATE CROSSOVER CABLE; WITH WIRE STRIPPER AND CRIMP TOOL;                   | CLIK-MATE- CABLE_2-WIRE                      | MAXIM                               |
-| MISC1-MISC3                                                       | 6     | N/A                        | CONNECTOR; FEMALE; WIREMOUNT; CLIK-MATE WIRE-TO-BOARD HOUSING; SINGLE ROW; POSITIVE LOCK 2PINS          | 5025780200                                   | MOLEX                               |
-| MISC1-MISC3                                                       | 12    | N/A                        | CONNECTOR; FEMALE; WIRE-TO-BOARD CRIMP TERMINAL; WIREMOUNT; 1PIN                                        | 5025790000                                   | MOLEX                               |
-| Q1, Q2                                                            | 2     | BC857BS-7-F                | TRAN; PNP; SOT-363; PD-(0.2W); I-(-0.1A); V-(-45V)                                                      | BC857BS-7-F                                  | DIODES INCORPORATED                 |
-| R1-R4, R26, R143, R148 ( Do Not Install )                         | DNI   | 0                          | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM                                                     | RC1608J000CS                                 | SAMSUNG ELECTRONICS                 |
-| R9, R114, R115, R122-R128, R131-R134, R146, R147, R150-R152, R154 | 20    | 10K                        | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                      | CRCW060310K0FK ERJ-3EKF1002                  | VISHAY DALE PANASONIC               |
-| R5-R8 ( Do Not Install )                                          | DNI   | 22                         | RESISTOR; 0603; 22 Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                    | CRCW060322R0FK                               | VISHAY DALE                         |
-| R5-R8, R11, R13-R16, R28, R136, R185, R186                        | 13    | 0                          | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM                                                     | RC1608J000CS CR0603-J/-000ELF RC0603JR-070RL | SAMSUNG ELECTRONICS BOURNS YAGEO PH |
-| R10, R142 ( Do Not Install )                                      | DNI   | 10K                        | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                      | CRCW060310K0FK ERJ-3EKF1002                  | VISHAY DALE PANASONIC               |
-| R12                                                               | 1     | 100K                       | RESISTOR; 0603; 100K Ω ; 1%; 100PPM; 0.1W; THICK FILM                                                   | ERJ-3EKF1003                                 | PANASONIC                           |
-| R17                                                               | 1     | 100                        | RESISTOR; 1206; 100 Ω ; 1%; 100PPM; 0.5W; THIN FILM                                                     | RNCP1206FTD100R                              | STACKPOLE ELECTRONICS INC           |
-| R18                                                               | 1     | 1.02K                      | RESISTOR; 0603; 1.02K Ω ; 0.1%; 25PPM; 1W; METAL FILM                                                   | ERA-3AEB1021                                 | PANASONIC                           |
-| R19                                                               | 1     | 10                         | RESISTOR; 0603; 10 Ω ; 1%; 200PPM; 0.20W; THICK FILM                                                    | ERJ-P03F10R0V                                | PANASONIC                           |
+| REF_DES | QTY | VALUE | DESCRIPTION | MFG PART # | MFG |
+| - | - | - | - | - | - |
+| J6 | 1 | PBC15DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 30PINS | PBC15DAAN | SULLINS ELECTRONICS CORP. |
+| J7 | 1 | 5031541890 | CONNECTOR; FEMALE; SMT; 1.5MM PITCH CLIK-MATE; WIRE-TO-BOARD PCB RECEPTACLE; DUAL ROW; STRAIGHT; 18PINS | 5031541890 | MOLEX |
+| J8 ( Do Not Install ) | DNI | SSW-104-01-T-S | CONNECTOR; MALE; THROUGH HOLE; .025INCH SQ POST SOCKET; STRAIGHT; 4PINS | SSW-104-01-T-S | SAMTEC |
+| L1-L4 | 4 | 600 | INDUCTOR; SMT (0805); FERRITE-BEAD; 600; TOL = ± 25%; 0.5A | MMZ2012S601A | TDK |
+| MINIQ1 | 1 | PEC08DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65°C TO +125°C | PEC08DAAN | SULLINS ELECTRONICS CORP. |
+| MINIQ2 | 1 | SSW-108-01-T-S | CONNECTOR; FEMALE; THROUGH-HOLE 0.025in POST SOCKET; STRAIGHT; 8PINS | SSW-108-01-T-S | SAMTEC |
+| MISC1 | 1 | N/A | WIRE; RED; 19/36; ALPHA WIRE COMPANY; HOOK-UP; MIL-W-16878E (TYPE E); AWG24 | 2844/19 RD001 | ALPHA WIRE COMPANY |
+| MISC1 | 1 | CLIK-MATE_ 2-PIN LOOP-BACK | CABLE ASSEMBLY; TWOWIRE CLIK-MATE 2-WIRE LOOP CABLE; WITH WIRE STRIPPER AND CRIMP TOOL; | CLIK-MATE_ 2-PIN_LOOP-BACK | MAXIM |
+| MISC1-MISC3 | 3 | N/A | WIRE; BLACK; 19/36; ALPHA WIRE COMPANY; HOOK-UP; MIL-W-16878E (TYPE E); AWG24 | 2844/19 BK001 | ALPHA WIRE COMPANY |
+| MISC2, MISC3 | 2 | N/A | WIRE; BLUE; 19/36; ALPHA WIRE COMPANY; HOOK-UP; MIL- W-16878E (TYPE E); AWG24 | 2844/19 BL001 | ALPHA WIRE COMPANY |
+| MISC2, MISC3 | 2 | CLIK-MATE CABLE_2-WIRE | CABLE ASSEMBLY; TWOWIRE CLIK-MATE CROSSOVER CABLE; WITH WIRE STRIPPER AND CRIMP TOOL; | CLIK-MATE- CABLE_2-WIRE | MAXIM |
+| MISC1-MISC3 | 6 | N/A | CONNECTOR; FEMALE; WIREMOUNT; CLIK-MATE WIRE-TO-BOARD HOUSING; SINGLE ROW; POSITIVE LOCK 2PINS | 5025780200 | MOLEX |
+| MISC1-MISC3 | 12 | N/A | CONNECTOR; FEMALE; WIRE-TO-BOARD CRIMP TERMINAL; WIREMOUNT; 1PIN | 5025790000 | MOLEX |
+| Q1, Q2 | 2 | BC857BS-7-F | TRAN; PNP; SOT-363; PD-(0.2W); I-(-0.1A); V-(-45V) | BC857BS-7-F | DIODES INCORPORATED |
+| R1-R4, R26, R143, R148 ( Do Not Install ) | DNI | 0 | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM | RC1608J000CS | SAMSUNG ELECTRONICS |
+| R9, R114, R115, R122-R128, R131-R134, R146, R147, R150-R152, R154 | 20 | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM | CRCW060310K0FK ERJ-3EKF1002 | VISHAY DALE PANASONIC |
+| R5-R8 ( Do Not Install ) | DNI | 22 | RESISTOR; 0603; 22 Ω ; 1%; 100PPM; 0.10W; THICK FILM | CRCW060322R0FK | VISHAY DALE |
+| R5-R8, R11, R13-R16, R28, R136, R185, R186 | 13 | 0 | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM | RC1608J000CS CR0603-J/-000ELF RC0603JR-070RL | SAMSUNG ELECTRONICS BOURNS YAGEO PH |
+| R10, R142 ( Do Not Install ) | DNI | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM | CRCW060310K0FK ERJ-3EKF1002 | VISHAY DALE PANASONIC |
+| R12 | 1 | 100K | RESISTOR; 0603; 100K Ω ; 1%; 100PPM; 0.1W; THICK FILM | ERJ-3EKF1003 | PANASONIC |
+| R17 | 1 | 100 | RESISTOR; 1206; 100 Ω ; 1%; 100PPM; 0.5W; THIN FILM | RNCP1206FTD100R | STACKPOLE ELECTRONICS INC |
+| R18 | 1 | 1.02K | RESISTOR; 0603; 1.02K Ω ; 0.1%; 25PPM; 1W; METAL FILM | ERA-3AEB1021 | PANASONIC |
+| R19 | 1 | 10 | RESISTOR; 0603; 10 Ω ; 1%; 200PPM; 0.20W; THICK FILM | ERJ-P03F10R0V | PANASONIC |
 
 │
 
 ## MAX17853 EV Kit Bill of Materials (continued)
 
-| REF_DES                                                 | QTY   | VALUE          | DESCRIPTION                                                                                          | MFG PART #                   | MFG                   |
-|---------------------------------------------------------|-------|----------------|------------------------------------------------------------------------------------------------------|------------------------------|-----------------------|
-| R20, R27, R183, R184                                    | 4     | 0              | RESISTOR; 0805; 0 Ω ; 5%; JUMPER; 0.125W; THICK FILM                                                 | RC0805JR-070RL               | YAGEO PHYCOMP         |
-| R21, R25, R29, R33, R35-R74, R77                        | 45    | 22             | RES; SMT (1210); 22; 1%; ± 100PPM/DEGC; 0.5W                                                         | ERJ-14NF22R0                 | PANASONIC             |
-| R22, R110, R155, R161, R168, R169                       | 6     | 100K           | RESISTOR; 0603; 100K Ω ; 5%; 200PPM; 0.10W; THICK FILM                                               | ERJ-3GEYJ104V                | PANASONIC             |
-| R23, R24, R30, R31, R141, R144, R145 ( Do Not Install ) | DNI   | 0              | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM                                                  | RC1608J000CS                 | SAMSUNG ELECTRONICS   |
-| R32, R34 ( Do Not Install )                             | DNI   | 0              | RESISTOR; 0805; 0 Ω ; JUMPER; 0.125W; THICK FILM                                                     | CRCW08050000ZS               | DIGI-KEY              |
-| R81-R95                                                 | 15    | 1K             | RESISTOR; 0603; 1K Ω ; 1%; 100PPM; 0.10W; THICK FILM                                                 | CR0603-FX-1001ELF            | BOURNS                |
-| R96-R109                                                | 14    | 2K             | RESISTOR, 0603, 2K Ω , 1%, 100PPM, 0.10W, THICK FILM                                                 | CRCW06032K0FK ERJ-3EKF2001V  | VISHAY DALE PANASONIC |
-| R111, R112                                              | 2     | 360            | RESISTOR; 0805; 360 Ω ; 1%; 100PPM; 0.125W; THICK FILM                                               | CRCW0805360RFK               | VISHAY DALE           |
-| R113                                                    | 1     | 1K             | RESISTOR; 0603; 1K Ω ; 5%; 200PPM; 0.10W; THICK FILM                                                 | ERJ-3GEYJ102V                | PANASONIC             |
-| R116-R121                                               | 6     | 1K             | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                    | CRCW06031K00FK ERJ-3EKF1001V | VISHAY DALE PANASONIC |
-| R129, R130, R138, R140, R179-R182                       | 8     | 0              | RESISTOR; 1206; 0 Ω ; 0%; JUMPER; 0.25W; THICK FILM                                                  | CRCW12060000ZS ERJ-8GEY0R00V | VISHAY DALE PANASONIC |
-| R137, R139 ( Do Not Install )                           | DNI   | 15K            | RESISTOR; 0603; 15K Ω ; 5%; 200PPM; 0.10W; THICK FILM                                                | ERJ-3GEYJ153V                | PANASONIC             |
-| R157-R160                                               | 4     | 49.9           | RESISTOR; 0805; 49.9 Ω ; 1%; 100PPM; 0.125W; THICK FILM                                              | CRCW080549R9FK ERJ-6ENF49R9  | VISHAY DALE PANASONIC |
-| R162, R164, R172, R173                                  | 4     | 1.5K           | RESISTOR; 1206; 1.5K Ω ; 1%; ± 100PPM; 1/4W; THICK FILM                                              | CRCW12061K50FK               | VISHAY DALE           |
-| SHDNL_SEL                                               | 1     | FTS-103-01-L-S | CONNECTOR; MALE; THROUGH HOLE; MICRO LOW PROFILE TERMINAL STRIP; STRAIGHT; 3PINS                     | FTS-103-01-L-S               | SAMTEC                |
-| SW1, SW2                                                | 2     | ADE0804        | SWITCH; SPST; DIP16; 24V; 0.1A; SLIDE ACTUATED PIANO-DIP; RCOIL= OHM; RINSULATION = Ω ; TYCO ELECTRO | ADE0804                      | TE CONNECTIVITY       |
-| THERM1-THERM6                                           | 6     | " 3-644456-2"  | CONNECTOR, HEADER STRIP, TH, STR, 2PINS, 1 ROW                                                       | " 3-644456-2"                | TYCO                  |
-| U1                                                      | 1     | MAX17853       | EVKIT PART-IC; MAX17853; LQFP64; PACKAGE OUTLINE: 21-0083                                            | MAX17853                     | MAXIM                 |
-| U2                                                      | 1     | MAX3378EEUD+   | IC; TRANS; ± 15KV ESD-PROTECTED, 1UA, 16MBPS, QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14             | MAX3378EEUD+                 | MAXIM                 |
-| U3                                                      | 1     | AT24CS08-SSHM  | IC; EPROM; I2C-COMPATIBLE TWO-WIRE SERIAL EEPROM; NSOIC8 150MIL                                      | AT24CS08-SSHM                | ATMEL                 |
-| U4                                                      | 1     | MAX3390EEUD+   | IC; TRANS; 15KV ESD-PROTECTED; 1UA; 16MBPS; QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14               | MAX3390EEUD+                 | MAXIM                 |
-| U5                                                      | 1     | TLP2770        | IC; PHOTO; 20MBPS LOW POWER PHOTOCOUPLER; WSOIC6                                                     | TLP2770                      | TOSHIBA               |
-| -                                                       | 1     | -              | PCB: MAX1785X EVKIT                                                                                  | MAX17853EVKIT#               | MAXIM                 |
+| REF_DES | QTY | VALUE | DESCRIPTION | MFG PART # | MFG |
+| - | - | - | - | - | - |
+| R20, R27, R183, R184 | 4 | 0 | RESISTOR; 0805; 0 Ω ; 5%; JUMPER; 0.125W; THICK FILM | RC0805JR-070RL | YAGEO PHYCOMP |
+| R21, R25, R29, R33, R35-R74, R77 | 45 | 22 | RES; SMT (1210); 22; 1%; ± 100PPM/DEGC; 0.5W | ERJ-14NF22R0 | PANASONIC |
+| R22, R110, R155, R161, R168, R169 | 6 | 100K | RESISTOR; 0603; 100K Ω ; 5%; 200PPM; 0.10W; THICK FILM | ERJ-3GEYJ104V | PANASONIC |
+| R23, R24, R30, R31, R141, R144, R145 ( Do Not Install ) | DNI | 0 | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM | RC1608J000CS | SAMSUNG ELECTRONICS |
+| R32, R34 ( Do Not Install ) | DNI | 0 | RESISTOR; 0805; 0 Ω ; JUMPER; 0.125W; THICK FILM | CRCW08050000ZS | DIGI-KEY |
+| R81-R95 | 15 | 1K | RESISTOR; 0603; 1K Ω ; 1%; 100PPM; 0.10W; THICK FILM | CR0603-FX-1001ELF | BOURNS |
+| R96-R109 | 14 | 2K | RESISTOR, 0603, 2K Ω , 1%, 100PPM, 0.10W, THICK FILM | CRCW06032K0FK ERJ-3EKF2001V | VISHAY DALE PANASONIC |
+| R111, R112 | 2 | 360 | RESISTOR; 0805; 360 Ω ; 1%; 100PPM; 0.125W; THICK FILM | CRCW0805360RFK | VISHAY DALE |
+| R113 | 1 | 1K | RESISTOR; 0603; 1K Ω ; 5%; 200PPM; 0.10W; THICK FILM | ERJ-3GEYJ102V | PANASONIC |
+| R116-R121 | 6 | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM | CRCW06031K00FK ERJ-3EKF1001V | VISHAY DALE PANASONIC |
+| R129, R130, R138, R140, R179-R182 | 8 | 0 | RESISTOR; 1206; 0 Ω ; 0%; JUMPER; 0.25W; THICK FILM | CRCW12060000ZS ERJ-8GEY0R00V | VISHAY DALE PANASONIC |
+| R137, R139 ( Do Not Install ) | DNI | 15K | RESISTOR; 0603; 15K Ω ; 5%; 200PPM; 0.10W; THICK FILM | ERJ-3GEYJ153V | PANASONIC |
+| R157-R160 | 4 | 49.9 | RESISTOR; 0805; 49.9 Ω ; 1%; 100PPM; 0.125W; THICK FILM | CRCW080549R9FK ERJ-6ENF49R9 | VISHAY DALE PANASONIC |
+| R162, R164, R172, R173 | 4 | 1.5K | RESISTOR; 1206; 1.5K Ω ; 1%; ± 100PPM; 1/4W; THICK FILM | CRCW12061K50FK | VISHAY DALE |
+| SHDNL_SEL | 1 | FTS-103-01-L-S | CONNECTOR; MALE; THROUGH HOLE; MICRO LOW PROFILE TERMINAL STRIP; STRAIGHT; 3PINS | FTS-103-01-L-S | SAMTEC |
+| SW1, SW2 | 2 | ADE0804 | SWITCH; SPST; DIP16; 24V; 0.1A; SLIDE ACTUATED PIANO-DIP; RCOIL= OHM; RINSULATION = Ω ; TYCO ELECTRO | ADE0804 | TE CONNECTIVITY |
+| THERM1-THERM6 | 6 | " 3-644456-2" | CONNECTOR, HEADER STRIP, TH, STR, 2PINS, 1 ROW | " 3-644456-2" | TYCO |
+| U1 | 1 | MAX17853 | EVKIT PART-IC; MAX17853; LQFP64; PACKAGE OUTLINE: 21-0083 | MAX17853 | MAXIM |
+| U2 | 1 | MAX3378EEUD+ | IC; TRANS; ± 15KV ESD-PROTECTED, 1UA, 16MBPS, QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14 | MAX3378EEUD+ | MAXIM |
+| U3 | 1 | AT24CS08-SSHM | IC; EPROM; I2C-COMPATIBLE TWO-WIRE SERIAL EEPROM; NSOIC8 150MIL | AT24CS08-SSHM | ATMEL |
+| U4 | 1 | MAX3390EEUD+ | IC; TRANS; 15KV ESD-PROTECTED; 1UA; 16MBPS; QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14 | MAX3390EEUD+ | MAXIM |
+| U5 | 1 | TLP2770 | IC; PHOTO; 20MBPS LOW POWER PHOTOCOUPLER; WSOIC6 | TLP2770 | TOSHIBA |
+| - | 1 | - | PCB: MAX1785X EVKIT | MAX17853EVKIT# | MAXIM |
 
 │
 
@@ -894,9 +894,9 @@ Evaluates: MAX17853
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

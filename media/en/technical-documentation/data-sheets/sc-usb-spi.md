@@ -15,22 +15,22 @@ Typical Operating Temperature: +25 o C
 
 Connection Diagram
 
-|   Pin | Description             | Connection to SC18XX EVB 3.0   |
-|-------|-------------------------|--------------------------------|
-|     1 | WDT (Watch Dog Timer) 1 | J2-1 (TESTSEL2) 2              |
-|     2 | Spare 1 1               | J2-2 (TESTSEL1) 2              |
-|     3 | TESTSEL0                | J2-3 (TESTSEL0)                |
-|     4 | STATO                   | J2-4 (STATO_B)                 |
-|     5 | TXENB                   | J2-5 (TXENB)                   |
-|     6 | RESETN                  | J2-6 (RESETN)                  |
-|     7 | GND                     | J2-7(GND)                      |
-|     8 | SSN                     | J2-8 (SSN)                     |
-|     9 | GND                     | J2-9 (GND)                     |
-|    10 | SDO                     | J2-10 (SDI)                    |
-|    11 | GND                     | J2-11 (GND)                    |
-|    12 | SDI                     | J2-12 (SDO_B)                  |
-|    13 | GND                     | J2-13 (GND)                    |
-|    14 | SCK                     | J2-14 (SCLK)                   |
+| Pin | Description | Connection to SC18XX EVB 3.0 |
+| - | - | - |
+| 1 | WDT (Watch Dog Timer) 1 | J2-1 (TESTSEL2) 2 |
+| 2 | Spare 1 1 | J2-2 (TESTSEL1) 2 |
+| 3 | TESTSEL0 | J2-3 (TESTSEL0) |
+| 4 | STATO | J2-4 (STATO_B) |
+| 5 | TXENB | J2-5 (TXENB) |
+| 6 | RESETN | J2-6 (RESETN) |
+| 7 | GND | J2-7(GND) |
+| 8 | SSN | J2-8 (SSN) |
+| 9 | GND | J2-9 (GND) |
+| 10 | SDO | J2-10 (SDI) |
+| 11 | GND | J2-11 (GND) |
+| 12 | SDI | J2-12 (SDO_B) |
+| 13 | GND | J2-13 (GND) |
+| 14 | SCK | J2-14 (SCLK) |
 
 <!-- image -->
 
@@ -48,17 +48,17 @@ J3USB-B Interface (Mating Connector- USB-B male)
 
 ## Evaluation Kit Ordering Information
 
-| Part Number   | Description                            |
-|---------------|----------------------------------------|
-| SC-USB-SPI    | Adapter, SPI-U SB Interface/Controller |
+| Part Number | Description |
+| - | - |
+| SC-USB-SPI | Adapter, SPI-U SB Interface/Controller |
 
 ## SC-USB-SPI USB-to-SPI Interface Adapter
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION   | PAGES CHANGED   |
-|-------------------|-----------------|---------------|-----------------|
-|                 0 | 6/14            |               | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/14 |  | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

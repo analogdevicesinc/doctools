@@ -13,13 +13,13 @@ The  EV  kits  include  Windows  XP M -,  Windows  Vista M -, and  Windows M 7-c
 
 ## Selector Guide
 
-| PART         |   RESOLUTION | PROGRAMMABLE GAIN   |
-|--------------|--------------|---------------------|
-| MAX11200EEE+ |           24 | N/A                 |
-| MAX11206EEE+ |           20 | 1-128               |
-| MAX11209EEE+ |           18 | 1-128               |
-| MAX11210EEE+ |           24 | 1-16                |
-| MAX11213EEE+ |           16 | 1-128               |
+| PART | RESOLUTION | PROGRAMMABLE GAIN |
+| - | - | - |
+| MAX11200EEE+ | 24 | N/A |
+| MAX11206EEE+ | 20 | 1-128 |
+| MAX11209EEE+ | 18 | 1-128 |
+| MAX11210EEE+ | 24 | 1-16 |
+| MAX11213EEE+ | 16 | 1-128 |
 
 ## Features
 
@@ -33,8 +33,8 @@ The  EV  kits  include  Windows  XP M -,  Windows  Vista M -, and  Windows M 7-c
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX11200EVKIT + | EV Kit |
 | MAX11206EVKIT + | EV Kit |
 | MAX11209EVKIT + | EV Kit |
@@ -43,28 +43,28 @@ The  EV  kits  include  Windows  XP M -,  Windows  Vista M -, and  Windows M 7-c
 
 ## Component List
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                             |
-|--------------------------------------|-------|-------------------------------------------------------------------------|
-| C1                                   |     1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M   |
-| C2                                   |     1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C 103K |
-| C3-C10, C13, C14, C15, C17, C18, C33 |    14 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K  |
-| C11, C12                             |     2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K   |
-| C16, C19, C20, C29-C32               |     7 | 4.7 F F Q 10%, 10V X5R ceramic capacitors (0805) Murata GRM219R61A475K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
+| C2 | 1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C 103K |
+| C3-C10, C13, C14, C15, C17, C18, C33 | 14 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
+| C11, C12 | 2 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K |
+| C16, C19, C20, C29-C32 | 7 | 4.7 F F Q 10%, 10V X5R ceramic capacitors (0805) Murata GRM219R61A475K |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
 \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                          |
-|--------------------|-------|----------------------------------------------------------------------|
-| C21, C24, C25, C28 |     4 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
-| C22, C23, C26, C27 |     4 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J   |
-| C34-C37            |     0 | Not installed, ceramic capacitors (0805)                             |
-| D1-D4              |     4 | 30V, 1A Schottky diodes (SOD123)                                     |
-| D5                 |     1 | 15V zener diode (DO35)                                               |
-| D6                 |     1 | Green LED (0603)                                                     |
-| D7                 |     1 | Red LED (0603)                                                       |
-| FB1                |     1 | 120 at 100MHz, 200mA ferrite bead (0603) Murata BLM18RK121SN1        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C21, C24, C25, C28 | 4 | 1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C22, C23, C26, C27 | 4 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J |
+| C34-C37 | 0 | Not installed, ceramic capacitors (0805) |
+| D1-D4 | 4 | 30V, 1A Schottky diodes (SOD123) |
+| D5 | 1 | 15V zener diode (DO35) |
+| D6 | 1 | Green LED (0603) |
+| D7 | 1 | Red LED (0603) |
+| FB1 | 1 | 120 at 100MHz, 200mA ferrite bead (0603) Murata BLM18RK121SN1 |
 
 ## MAX11200/MAX11206/MAX11209/MAX11210/ MAX11213 Evaluation Kits
 
@@ -72,53 +72,53 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 * EP = Exposed pad.
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                  |
-|----------------|-------|------------------------------------------------------------------------------|
-| J1             |     1 | 12-position terminal block                                                   |
-| J2             |     1 | BNC PC-mount connector                                                       |
-| J3             |     1 | USB type-B right-angle receptacle                                            |
-| J4             |     0 | Not installed, 10-pin (2 x 5) header                                         |
-| JU1            |     1 | 4-pin header                                                                 |
-| JU2-JU5        |     4 | 3-pin headers                                                                |
-| JU6, JU7, JU10 |     3 | 2-pin headers                                                                |
-| JU8, JU9       |     2 | 12-pin (2 x 6) headers                                                       |
-| R1             |     1 | 100 I Q 5% resistor (0603)                                                   |
-| R2, R3, R4     |     3 | 180 I Q 5% resistors (0603)                                                  |
-| R5-R8          |     4 | 330 I Q 5% resistors (0603)                                                  |
-| R9             |     1 | 47k I Q 5% resistor (0603)                                                   |
-| R10, R14       |     2 | 360 I Q 5% resistors (0603)                                                  |
-| R11, R12       |     2 | 33.2 I Q 1% resistors (0603)                                                 |
-| R13            |     1 | 10k I Q 5% resistor (0603)                                                   |
-| R15            |     1 | 10.5k I Q 1% resistor (0603)                                                 |
-| R16            |     1 | 6.49k I Q 1% resistor (0603)                                                 |
-| R17            |     1 | 100k I Q 5% resistor (0603)                                                  |
-| R18, R19       |     2 | 10k I Q 1% resistors (0603)                                                  |
-| R20-R23        |     4 | 0 I Q 5% resistors (0603)                                                    |
-| T1             |     1 | 198 F H, 3W, 1:1:2.6:2.6-turn 400kHz transformer HALO Electronics TGM-H281NF |
-| TP1, TP3       |     2 | Red multipurpose test points                                                 |
-| TP2, TP4       |     2 | Black multipurpose test points                                               |
-| TP5-TP13       |     9 | Orange miniature test points                                                 |
-| U1             |     1 | See the EV Kit-Specific Component List                                       |
-| U2             |     1 | 4:1 analog multiplexer (16 TSSOP) Maxim MAX4782EUE+                          |
-| U3             |     1 | High-precision, low-noise voltage reference (8 F MAX M ) Maxim MAX6126A30+   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 12-position terminal block |
+| J2 | 1 | BNC PC-mount connector |
+| J3 | 1 | USB type-B right-angle receptacle |
+| J4 | 0 | Not installed, 10-pin (2 x 5) header |
+| JU1 | 1 | 4-pin header |
+| JU2-JU5 | 4 | 3-pin headers |
+| JU6, JU7, JU10 | 3 | 2-pin headers |
+| JU8, JU9 | 2 | 12-pin (2 x 6) headers |
+| R1 | 1 | 100 I Q 5% resistor (0603) |
+| R2, R3, R4 | 3 | 180 I Q 5% resistors (0603) |
+| R5-R8 | 4 | 330 I Q 5% resistors (0603) |
+| R9 | 1 | 47k I Q 5% resistor (0603) |
+| R10, R14 | 2 | 360 I Q 5% resistors (0603) |
+| R11, R12 | 2 | 33.2 I Q 1% resistors (0603) |
+| R13 | 1 | 10k I Q 5% resistor (0603) |
+| R15 | 1 | 10.5k I Q 1% resistor (0603) |
+| R16 | 1 | 6.49k I Q 1% resistor (0603) |
+| R17 | 1 | 100k I Q 5% resistor (0603) |
+| R18, R19 | 2 | 10k I Q 1% resistors (0603) |
+| R20-R23 | 4 | 0 I Q 5% resistors (0603) |
+| T1 | 1 | 198 F H, 3W, 1:1:2.6:2.6-turn 400kHz transformer HALO Electronics TGM-H281NF |
+| TP1, TP3 | 2 | Red multipurpose test points |
+| TP2, TP4 | 2 | Black multipurpose test points |
+| TP5-TP13 | 9 | Orange miniature test points |
+| U1 | 1 | See the EV Kit-Specific Component List |
+| U2 | 1 | 4:1 analog multiplexer (16 TSSOP) Maxim MAX4782EUE+ |
+| U3 | 1 | High-precision, low-noise voltage reference (8 F MAX M ) Maxim MAX6126A30+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| U4, U5, U6    |     3 | High-speed optocouplers (8 DIP)                                 |
-| U7            |     1 | H-bridge driver (8 SO-EP*) Maxim MAX256ASA+                     |
-| U8            |     1 | Linear regulator (8 SO) Maxim MAX1659ESA+                       |
-| U9            |     1 | Linear regulator (8 SO) Maxim MAX1658ESA+                       |
-| U10           |     1 | USB peripheral controller (24 TQFN-EP*) Maxim MAX3420EETG+      |
-| U11           |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                |
-| U12           |     1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+                 |
-| U13           |     1 | Adjustable LDO regulator (6 SOT23) Maxim MAX8880EUT+            |
-| Y1            |     1 | 2.4576MHz clock oscillator Hong Kong X'tals C4L24576NSMI02601-0 |
-| Y2            |     1 | 2.048MHz clock oscillator Hong Kong X'tals C4L20480NSMI02601-0  |
-| Y3            |     1 | 12MHz crystal Hong Kong X'tals SSM12000N1HK188F0-0              |
-| Y4            |     1 | 20MHz crystal Hong Kong X'tals SSM20000NSMI02801-0              |
-| -             |     1 | USB high-speed A-to-B cable                                     |
-| -             |    10 | Shunts                                                          |
-| -             |     1 | PCB: MAX11200/11206/11209/1 1210/11213 EVALUATION KIT+          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4, U5, U6 | 3 | High-speed optocouplers (8 DIP) |
+| U7 | 1 | H-bridge driver (8 SO-EP*) Maxim MAX256ASA+ |
+| U8 | 1 | Linear regulator (8 SO) Maxim MAX1659ESA+ |
+| U9 | 1 | Linear regulator (8 SO) Maxim MAX1658ESA+ |
+| U10 | 1 | USB peripheral controller (24 TQFN-EP*) Maxim MAX3420EETG+ |
+| U11 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U12 | 1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U13 | 1 | Adjustable LDO regulator (6 SOT23) Maxim MAX8880EUT+ |
+| Y1 | 1 | 2.4576MHz clock oscillator Hong Kong X'tals C4L24576NSMI02601-0 |
+| Y2 | 1 | 2.048MHz clock oscillator Hong Kong X'tals C4L20480NSMI02601-0 |
+| Y3 | 1 | 12MHz crystal Hong Kong X'tals SSM12000N1HK188F0-0 |
+| Y4 | 1 | 20MHz crystal Hong Kong X'tals SSM20000NSMI02801-0 |
+| - | 1 | USB high-speed A-to-B cable |
+| - | 10 | Shunts |
+| - | 1 | PCB: MAX11200/11206/11209/1 1210/11213 EVALUATION KIT+ |
 
 2    \_ \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -126,31 +126,31 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## EV Kit-Specific Component List
 
-| PART           | DESIGNATION   | DESCRIPTION                                            |
-|----------------|---------------|--------------------------------------------------------|
-| MAX11200EVKIT+ | U1            | 24-bit single-channel ADC (16 QSOP) Maxim MAX11200EEE+ |
-| MAX11206EVKIT+ | U1            | 20-bit single-channel ADC (16 QSOP) Maxim MAX11206EEE+ |
-| MAX11209EVKIT+ | U1            | 18-bit single-channel ADC (16 QSOP) Maxim MAX11209EEE+ |
-| MAX11210EVKIT+ | U1            | 24-bit single-channel ADC (16 QSOP) Maxim MAX11210EEE+ |
-| MAX11213EVKIT+ | U1            | 16-bit single-channel ADC (16 QSOP) Maxim MAX11213EEE+ |
+| PART | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX11200EVKIT+ | U1 | 24-bit single-channel ADC (16 QSOP) Maxim MAX11200EEE+ |
+| MAX11206EVKIT+ | U1 | 20-bit single-channel ADC (16 QSOP) Maxim MAX11206EEE+ |
+| MAX11209EVKIT+ | U1 | 18-bit single-channel ADC (16 QSOP) Maxim MAX11209EEE+ |
+| MAX11210EVKIT+ | U1 | 24-bit single-channel ADC (16 QSOP) Maxim MAX11210EEE+ |
+| MAX11213EVKIT+ | U1 | 16-bit single-channel ADC (16 QSOP) Maxim MAX11213EEE+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| HALO Electronics, Inc.                 | 650-903-3800 | www.haloelectronics.com     |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| HALO Electronics, Inc. | 650-903-3800 | www.haloelectronics.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX11200, MAX11206, MAX11209, MAX11210, or MAX11213 when contacting these component suppliers.
 
 ## MAX11200/MAX11206/MAX11209/MAX11210/MAX11213 EV Kit Files
 
-| FILE                  | DESCRIPTION                                |
-|-----------------------|--------------------------------------------|
-| INSTALL.EXE           | Installs the EV kit files on your computer |
-| 11200_06_09_10_13.EXE | Application program                        |
-| UNINST.INI            | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| 11200_06_09_10_13.EXE | Application program |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -197,8 +197,8 @@ Figure 1. MAX11200/MAX11206/MAX11209/MAX11210/MAX11213 EV Kit Software (Device S
 
 Figure 2. MAX11200/MAX11206/MAX11209/MAX11210/MAX11213 EV Kit Software (Main Window)
 
-| Data Analysis SPI Commands Help File   | × MAX11200/06/09/10/13 Evaluation Kit V1.3 - MAX11200   | 000000 000000 000000 000000 0 Write Write Write Write REFP, REFN, AVDD 000000 000000 000000 FFFF5B BFE17B 0 Q Reead Reead Read Read Read [0:2]a [0:2]8 [0:2]8 [0:2]8 [0:2]8 D15:81 B[15:8] B1:5:8 B1:5:8 B1:5:8 D[23:16] B[23:16] B[23:16] B[23:16] B[23:16] 0 R/W RAW R/W RAW R DATA SOC JGS S0OS SCGC -CLK Selection   |
-|----------------------------------------|---------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Data Analysis SPI Commands Help File | × MAX11200/06/09/10/13 Evaluation Kit V1.3 - MAX11200 | 000000 000000 000000 000000 0 Write Write Write Write REFP, REFN, AVDD 000000 000000 000000 FFFF5B BFE17B 0 Q Reead Reead Read Read Read [0:2]a [0:2]8 [0:2]8 [0:2]8 [0:2]8 D15:81 B[15:8] B1:5:8 B1:5:8 B1:5:8 D[23:16] B[23:16] B[23:16] B[23:16] B[23:16] 0 R/W RAW R/W RAW R DATA SOC JGS S0OS SCGC -CLK Selection |
+| - | - | - |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    5
 
@@ -253,16 +253,16 @@ can change the gain by typing a new value in the CTRL3
 
 ## Table 1. MAX11206/MAX11209/MAX11213 DGAIN[2:0] Decoding
 
-|   GAIN |   DGAIN2 |   DGAIN1 |   DGAIN0 |
-|--------|----------|----------|----------|
-|      1 |        0 |        0 |        0 |
-|      2 |        0 |        0 |        1 |
-|      4 |        0 |        1 |        0 |
-|      8 |        0 |        1 |        1 |
-|     16 |        1 |        0 |        0 |
-|     32 |        1 |        0 |        1 |
-|     64 |        1 |        1 |        0 |
-|    128 |        1 |        1 |        1 |
+| GAIN | DGAIN2 | DGAIN1 | DGAIN0 |
+| - | - | - | - |
+| 1 | 0 | 0 | 0 |
+| 2 | 0 | 0 | 1 |
+| 4 | 0 | 1 | 0 |
+| 8 | 0 | 1 | 1 |
+| 16 | 1 | 0 | 0 |
+| 32 | 1 | 0 | 1 |
+| 64 | 1 | 1 | 0 |
+| 128 | 1 | 1 | 1 |
 
 register  row's Write  Value edit  box  and  pressing  the Write button.  Decoding  of  programmable  gain  bits  is listed in Tables 1 and 2.
 
@@ -282,16 +282,16 @@ In  the REFP, REFN, AVDD group  box,  the  factory-set AVDD and reference voltag
 
 ## Table 2. MAX11210 DGAIN[2:0] Decoding
 
-|   GAIN |   DGAIN2 |   DGAIN1 |   DGAIN0 |
-|--------|----------|----------|----------|
-|      1 |        0 |        0 |        0 |
-|      2 |        0 |        0 |        1 |
-|      4 |        0 |        1 |        0 |
-|      8 |        0 |        1 |        1 |
-|     16 |        1 |        0 |        0 |
-|     16 |        1 |        0 |        1 |
-|     16 |        1 |        1 |        0 |
-|     16 |        1 |        1 |        1 |
+| GAIN | DGAIN2 | DGAIN1 | DGAIN0 |
+| - | - | - | - |
+| 1 | 0 | 0 | 0 |
+| 2 | 0 | 0 | 1 |
+| 4 | 0 | 1 | 0 |
+| 8 | 0 | 1 | 1 |
+| 16 | 1 | 0 | 0 |
+| 16 | 1 | 0 | 1 |
+| 16 | 1 | 1 | 0 |
+| 16 | 1 | 1 | 1 |
 
 type in the new values, and press Enter to update these values for conversion-result calculation.
 
@@ -365,36 +365,36 @@ See  Table  3  for  a  description  of  all  EV  kit  jumper configurations.
 
 Table 3. Jumper Descriptions (JU1-JU10)
 
-| JUMPER   | SHUNT POSITON   | DESCRIPTION                                                                                                                                        |
-|----------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*            | ADC CLK connected to on-board 2.4576MHz clock                                                                                                      |
-| JU1      | 1-3             | ADC CLK connected to on-board 2.048MHz clock                                                                                                       |
-| JU1      | 1-4             | ADC CLK connected to a user-supplied clock                                                                                                         |
-| JU2      | 1-2*            | ADC REFP connected to on-board 3.0V reference                                                                                                      |
-| JU2      | 2-3             | ADC REFP connected to user-supplied reference EXT_REFP                                                                                             |
-| JU3      | 1-2*            | ADC REFN connected to isolated GND                                                                                                                 |
-| JU3      | 2-3             | ADC REFN connected to user-supplied reference EXT_REFN                                                                                             |
-| JU4      | 1-2*            | ADC DVDD connected to on-board 3.3V isolated power supply                                                                                          |
-| JU4      | 2-3             | ADC DVDD connected to user-supplied power supply                                                                                                   |
-| JU5      | 1-2*            | ADC AVDD connected to on-board 3.3V isolated power supply                                                                                          |
-| JU5      | 2-3             | ADC AVDD connected to user-supplied power supply                                                                                                   |
-| JU6      | Open*           | Disable 2.4576MHz clock oscillator (reduce noise)                                                                                                  |
-|          | 1-2             | Enable 2.4576MHz clock oscillator                                                                                                                  |
-| JU7      | Open*           | Disable 2.048MHz clock oscillator (reduce noise)                                                                                                   |
-| JU7      | 1-2             | Enable 2.048MHz clock oscillator                                                                                                                   |
-| JU8      | 1-2*            | ADC AINN connected to REFP                                                                                                                         |
-| JU8      | 3-4             | ADC AINN connected to REFN                                                                                                                         |
-| JU8      | 5-6             | ADC AINN connected to (REFP+REFN)/2                                                                                                                |
-| JU8      | 7-8             | ADC AINN connected to isolated GND                                                                                                                 |
-| JU8      | 9-10            | ADC AINN connected to EXT_AINN                                                                                                                     |
-| JU8      | 11-12           | ADC AINN connected to MAX4782, pin Y                                                                                                               |
-| JU9      | 1-2*            | ADC AINP connected to REFP                                                                                                                         |
-| JU9      | 3-4             | ADC AINP connected to REFN                                                                                                                         |
-| JU9      | 5-6             | ADC AINP connected to (REFP+REFN)/2                                                                                                                |
-| JU9      | 7-8             | ADC AINP connected to isolated GND                                                                                                                 |
-| JU9      | 9-10            | ADC AINP connected to EXT_AINP                                                                                                                     |
-| JU10     | 11-12           | ADC AINP connected to MAX4782, pin X                                                                                                               |
-| JU10     | 1-2* Open       | ADC DVDD connected to on-board 3.3V isolated power supply ADC DVDD disconnected from on-board 3.3V isolated power supply (for current measurement) |
+| JUMPER | SHUNT POSITON | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | ADC CLK connected to on-board 2.4576MHz clock |
+| JU1 | 1-3 | ADC CLK connected to on-board 2.048MHz clock |
+| JU1 | 1-4 | ADC CLK connected to a user-supplied clock |
+| JU2 | 1-2* | ADC REFP connected to on-board 3.0V reference |
+| JU2 | 2-3 | ADC REFP connected to user-supplied reference EXT_REFP |
+| JU3 | 1-2* | ADC REFN connected to isolated GND |
+| JU3 | 2-3 | ADC REFN connected to user-supplied reference EXT_REFN |
+| JU4 | 1-2* | ADC DVDD connected to on-board 3.3V isolated power supply |
+| JU4 | 2-3 | ADC DVDD connected to user-supplied power supply |
+| JU5 | 1-2* | ADC AVDD connected to on-board 3.3V isolated power supply |
+| JU5 | 2-3 | ADC AVDD connected to user-supplied power supply |
+| JU6 | Open* | Disable 2.4576MHz clock oscillator (reduce noise) |
+|  | 1-2 | Enable 2.4576MHz clock oscillator |
+| JU7 | Open* | Disable 2.048MHz clock oscillator (reduce noise) |
+| JU7 | 1-2 | Enable 2.048MHz clock oscillator |
+| JU8 | 1-2* | ADC AINN connected to REFP |
+| JU8 | 3-4 | ADC AINN connected to REFN |
+| JU8 | 5-6 | ADC AINN connected to (REFP+REFN)/2 |
+| JU8 | 7-8 | ADC AINN connected to isolated GND |
+| JU8 | 9-10 | ADC AINN connected to EXT_AINN |
+| JU8 | 11-12 | ADC AINN connected to MAX4782, pin Y |
+| JU9 | 1-2* | ADC AINP connected to REFP |
+| JU9 | 3-4 | ADC AINP connected to REFN |
+| JU9 | 5-6 | ADC AINP connected to (REFP+REFN)/2 |
+| JU9 | 7-8 | ADC AINP connected to isolated GND |
+| JU9 | 9-10 | ADC AINP connected to EXT_AINP |
+| JU10 | 11-12 | ADC AINP connected to MAX4782, pin X |
+| JU10 | 1-2* Open | ADC DVDD connected to on-board 3.3V isolated power supply ADC DVDD disconnected from on-board 3.3V isolated power supply (for current measurement) |
 
 * Default position.
 
@@ -416,14 +416,14 @@ MAXIM
 
 Table 4. MAX4782 Switch Programming (GPIO1, GPIO2, GPIO3)
 
-| ENABLE INPUT   | SELECT INPUT   | SELECT INPUT   | ON SWITCHES       | CTRL2 REGISTER WRITE   |
-|----------------|----------------|----------------|-------------------|------------------------|
-| (GPIO1)        | B(GPIO2)       | A(GPIO3)       |                   | EXAMPLE                |
-| H              | Don't care     | Don't care     | All switches open | 0xF1                   |
-| L              | L              | L              | X-X0 Y-Y0         | 0xF0                   |
-| L              | L              | H              | X-X1 Y-Y1         | 0xF4                   |
-| L              | H              | L              | X-X2 Y-Y2         | 0xF2                   |
-| L              | H              | H              | X-X3 Y-Y3         | 0xF6                   |
+| ENABLE INPUT | SELECT INPUT | SELECT INPUT | ON SWITCHES | CTRL2 REGISTER WRITE |
+| - | - | - | - | - |
+| (GPIO1) | B(GPIO2) | A(GPIO3) |  | EXAMPLE |
+| H | Don't care | Don't care | All switches open | 0xF1 |
+| L | L | L | X-X0 Y-Y0 | 0xF0 |
+| L | L | H | X-X1 Y-Y1 | 0xF4 |
+| L | H | L | X-X2 Y-Y2 | 0xF2 |
+| L | H | H | X-X3 Y-Y3 | 0xF6 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    13
 
@@ -489,8 +489,8 @@ Figure 13. MAX11200/MAX11206/MAX11209/MAX11210/MAX11213 EV Kit PCB Layout-Solder
 
 Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

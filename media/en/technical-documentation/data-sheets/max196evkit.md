@@ -19,9 +19,9 @@ Maxim also offers a complete µP-based EV system for the  8-bit  interface  vers
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE   |
-|-----------------|---------------|--------------|
-| MAX196EVKIT-DIP | +25°C         | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX196EVKIT-DIP | +25°C | Through-Hole |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_EV Kit
 
@@ -35,28 +35,28 @@ Maxim also offers a complete µP-based EV system for the  8-bit  interface  vers
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                  |
-|---------------------|-------|------------------------------|
-| C1                  |     1 | 100pF ceramic capacitor      |
-| C2, C4, C9-C16      |    10 | 0.1µF ceramic capacitors     |
-| C3, C5              |     2 | 10µF ceramic capacitors      |
-| C6                  |     1 | 0.01µF ceramic capacitor     |
-| C7                  |     1 | 0.22µF ceramic capacitor     |
-| C8                  |     1 | 1µF ceramic capacitor        |
-| H1                  |     1 | 18-pin header                |
-| JU1, JU2, JU3, JU12 |     0 | Open                         |
-| JU4, JU6-JU11       |     7 | 2-pin jumpers                |
-| D0-D11              |    12 | LEDs                         |
-| R1, R2              |     2 | 10k Ω , 5% resistors         |
-| R3                  |     1 | 470k Ω , 5% resistor         |
-| R4-R15              |    12 | 620 Ω , 5% resistors         |
-| R16                 |     1 | 10k Ω , 9-pin SIP resistor   |
-| R17                 |     1 | 100k Ω , 9-pin SIP resistor  |
-| U1                  |     1 | Maxim MAX196BCNI             |
-| U2                  |     1 | 74HC74 dual flip-flop        |
-| U3, U8, U9          |     3 | 74HC04 hex inverter          |
-| U4, U5              |     2 | Maxim MXL1014CN quad op amps |
-| U6, U7              |     2 | 74HC574 octal latch          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100pF ceramic capacitor |
+| C2, C4, C9-C16 | 10 | 0.1µF ceramic capacitors |
+| C3, C5 | 2 | 10µF ceramic capacitors |
+| C6 | 1 | 0.01µF ceramic capacitor |
+| C7 | 1 | 0.22µF ceramic capacitor |
+| C8 | 1 | 1µF ceramic capacitor |
+| H1 | 1 | 18-pin header |
+| JU1, JU2, JU3, JU12 | 0 | Open |
+| JU4, JU6-JU11 | 7 | 2-pin jumpers |
+| D0-D11 | 12 | LEDs |
+| R1, R2 | 2 | 10k Ω , 5% resistors |
+| R3 | 1 | 470k Ω , 5% resistor |
+| R4-R15 | 12 | 620 Ω , 5% resistors |
+| R16 | 1 | 10k Ω , 9-pin SIP resistor |
+| R17 | 1 | 100k Ω , 9-pin SIP resistor |
+| U1 | 1 | Maxim MAX196BCNI |
+| U2 | 1 | 74HC74 dual flip-flop |
+| U3, U8, U9 | 3 | 74HC04 hex inverter |
+| U4, U5 | 2 | Maxim MXL1014CN quad op amps |
+| U6, U7 | 2 | 74HC574 octal latch |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -71,19 +71,19 @@ The MAX196 EV kit is fully assembled and tested. Follow these steps to verify bo
 
 ## Table 1.  Default Jumper Settings
 
-| JUMPER    | SETTING               |
-|-----------|-----------------------|
-| JU1       | Short (default trace) |
-| JU2       | Short (default trace) |
-| JU3       | Short (default trace) |
-| JU4 (PD1) | Short                 |
-| JU5 (PD0) | Open                  |
-| JU7 (RNG) | Open                  |
-| JU8 (BIP) | Open                  |
-| JU9 (A2)  | Short                 |
-| JU10 (A1) | Short                 |
-| JU11 (A0) | Short                 |
-| JU12      | Short (default trace) |
+| JUMPER | SETTING |
+| - | - |
+| JU1 | Short (default trace) |
+| JU2 | Short (default trace) |
+| JU3 | Short (default trace) |
+| JU4 (PD1) | Short |
+| JU5 (PD0) | Open |
+| JU7 (RNG) | Open |
+| JU8 (BIP) | Open |
+| JU9 (A2) | Short |
+| JU10 (A1) | Short |
+| JU11 (A0) | Short |
+| JU12 | Short (default trace) |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Detailed Description
 
@@ -113,34 +113,34 @@ Tables 2, 3, and 4 show the jumper connections for the different operating modes
 
 Table 2.  Clock and Power-Down Selection
 
-| JU4 (PD1)   | JU5 (PD0)   | JU1   | FUNCTION                            |
-|-------------|-------------|-------|-------------------------------------|
-| Short       | Short       | Open  | No power-down, external clock mode  |
-| Short       | Open        | Short | No power-down, internal clock mode  |
-| Open        | Short       | X     | Standby power-down between readings |
-| Open        | Open        | X     | Full power-down between readings    |
+| JU4 (PD1) | JU5 (PD0) | JU1 | FUNCTION |
+| - | - | - | - |
+| Short | Short | Open | No power-down, external clock mode |
+| Short | Open | Short | No power-down, internal clock mode |
+| Open | Short | X | Standby power-down between readings |
+| Open | Open | X | Full power-down between readings |
 
 Table 3.  Range and Polarity Selection
 
-| JU8 (BIP)   | JU7 (RNG)   | MAX196 INPUT RANGE (V)   | MAX198 INPUT RANGE (V)   |
-|-------------|-------------|--------------------------|--------------------------|
-| Short       | Short       | 0 to 5                   | 0 to V REF /2            |
-| Short       | Open        | 0 to 10                  | 0 to V REF               |
-| Open        | Short       | ±5                       | ±V REF /2                |
-| Open        | Open        | ±10                      | ±V REF                   |
+| JU8 (BIP) | JU7 (RNG) | MAX196 INPUT RANGE (V) | MAX198 INPUT RANGE (V) |
+| - | - | - | - |
+| Short | Short | 0 to 5 | 0 to V REF /2 |
+| Short | Open | 0 to 10 | 0 to V REF |
+| Open | Short | ±5 | ±V REF /2 |
+| Open | Open | ±10 | ±V REF |
 
 <!-- image -->
 
 Table 4.  Channel Selection
 
-| JU9 (A2)   | JU10 (A1)   | JU11 (A0)   | CHANNEL   |
-|------------|-------------|-------------|-----------|
-| Short      | Short       | Short       | CH0       |
-| Short      | Short       | Open        | CH1       |
-| Short      | Open        | Short       | CH2       |
-| Short      | Open        | Open        | CH3       |
-| Open       | Short       | Short       | CH4       |
-| Open       | Short       | Open        | CH5       |
+| JU9 (A2) | JU10 (A1) | JU11 (A0) | CHANNEL |
+| - | - | - | - |
+| Short | Short | Short | CH0 |
+| Short | Short | Open | CH1 |
+| Short | Open | Short | CH2 |
+| Short | Open | Open | CH3 |
+| Open | Short | Short | CH4 |
+| Open | Short | Open | CH5 |
 
 ## Using an External Clock
 
@@ -156,10 +156,10 @@ The MAX196/MAX198 are designed to connect directly to  a  16-bit  µP  bus  usin
 
 Table 5.  Demo Circuit Jumpers
 
-| JU2   | JU3   | JU12   | MODE                               |
-|-------|-------|--------|------------------------------------|
-| Short | Short | Short  | Stand-alone demo                   |
-| Open  | Open  | Open   | Connect to a user- provided system |
+| JU2 | JU3 | JU12 | MODE |
+| - | - | - | - |
+| Short | Short | Short | Stand-alone demo |
+| Open | Open | Open | Connect to a user- provided system |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

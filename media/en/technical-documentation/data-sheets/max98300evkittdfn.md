@@ -23,38 +23,38 @@ The MAX98300  evaluation kit (EV kit) is a fully assembled  and  tested  circuit
 
 ## Ordering Information
 
-| PART               | TYPE   |
-|--------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX98300EVKIT+TDFN | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION                                 | QTY                                         | DESCRIPTION                                                             |
-|---------------------------------------------|---------------------------------------------|-------------------------------------------------------------------------|
-| MINIMAL COMPONENTS FOR CUSTOMER DESIGN      | MINIMAL COMPONENTS FOR CUSTOMER DESIGN      | MINIMAL COMPONENTS FOR CUSTOMER DESIGN                                  |
-| C1                                          | 1                                           | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K   |
-| C2                                          | 1                                           | 10 F F Q 10%, 10V X5R ceramic capacitor (0805) Murata GRM219R61A106K    |
-| C5, C6                                      | 2                                           | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K    |
-| U1                                          | 1                                           | Mono Class D amplifier (8 TDFN-EP*) Maxim MAX98300ETA+ (Top Mark: ADB)  |
-| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION                             |
-| C3, C4                                      | 0                                           | Not installed, ceramic capacitors (0603)                                |
-| C7-C11                                      | 5                                           | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| MINIMAL COMPONENTS FOR CUSTOMER DESIGN | MINIMAL COMPONENTS FOR CUSTOMER DESIGN | MINIMAL COMPONENTS FOR CUSTOMER DESIGN |
+| C1 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| C2 | 1 | 10 F F Q 10%, 10V X5R ceramic capacitor (0805) Murata GRM219R61A106K |
+| C5, C6 | 2 | 1 F F Q 10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| U1 | 1 | Mono Class D amplifier (8 TDFN-EP*) Maxim MAX98300ETA+ (Top Mark: ADB) |
+| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION |
+| C3, C4 | 0 | Not installed, ceramic capacitors (0603) |
+| C7-C11 | 5 | 0.22 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| FB1, FB2      |     2 | 0 I Q 5% resistors (0805)                               |
-| JU1           |     1 | 3-pin header                                            |
-| JU2           |     1 | 2-pin header                                            |
-| JU3           |     1 | 4-way 5-pin header                                      |
-| L1, L2        |     0 | Not installed, inductors Recommended: TOKO #A916CY-220M |
-| OUT+          |     1 | Standard PCB test point, red                            |
-| OUT-          |     1 | Standard PCB test point, white                          |
-| R1, R2        |     2 | 22 I Q 1% resistors (0603)                              |
-| R3, R4        |     2 | 100k I Q 5% resistors (0603)                            |
-| -             |     3 | Shunts (JU1, JU2, JU3)                                  |
-| -             |     1 | PCB: MAX98300 EVALUATION KIT+ (TDFN)                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| FB1, FB2 | 2 | 0 I Q 5% resistors (0805) |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| JU3 | 1 | 4-way 5-pin header |
+| L1, L2 | 0 | Not installed, inductors Recommended: TOKO #A916CY-220M |
+| OUT+ | 1 | Standard PCB test point, red |
+| OUT- | 1 | Standard PCB test point, white |
+| R1, R2 | 2 | 22 I Q 1% resistors (0603) |
+| R3, R4 | 2 | 100k I Q 5% resistors (0603) |
+| - | 3 | Shunts (JU1, JU2, JU3) |
+| - | 1 | PCB: MAX98300 EVALUATION KIT+ (TDFN) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -64,10 +64,10 @@ Maxim Integrated Products 1
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX98300ETA + when contacting these component suppliers.
 
@@ -92,10 +92,10 @@ Jumper  JU1  enables  or  disables  the  audio  speaker amplifier. See Table 1 f
 
 ## Table 1. Shutdown (JU1)
 
-| SHUNT POSITION   | SHDN PIN          | AMPLIFIER   |
-|------------------|-------------------|-------------|
-| 1-2*             | Connected to PVDD | Enabled     |
-| 2-3              | Connected to PGND | Disabled    |
+| SHUNT POSITION | SHDN PIN | AMPLIFIER |
+| - | - | - |
+| 1-2* | Connected to PVDD | Enabled |
+| 2-3 | Connected to PGND | Disabled |
 
 ## Procedure
 
@@ -137,10 +137,10 @@ Audio  analyzers  typically  cannot  accept  pulse-widthmodulated (PWM) signals 
 
 ## Table 2. Input Mode (JU2)
 
-| SHUNT POSITION   | INPUT- PCB PAD                                           | INPUT MODE         |
-|------------------|----------------------------------------------------------|--------------------|
-| Installed*       | Connected to PGND                                        | Single-ended input |
-| Not installed    | Connected to a user-supplied negative differential input | Differential input |
+| SHUNT POSITION | INPUT- PCB PAD | INPUT MODE |
+| - | - | - |
+| Installed* | Connected to PGND | Single-ended input |
+| Not installed | Connected to a user-supplied negative differential input | Differential input |
 
 <!-- image -->
 
@@ -156,13 +156,13 @@ The  device  passes  CE  EN55022B  regulations  with  up to  60cm  of  speaker  
 
 ## Table 3. Gain Setting (JU3)
 
-| SHUNT POSITION   | GAIN PIN                     |   MAXIMUM GAIN (dB) |
-|------------------|------------------------------|---------------------|
-| 1-2              | Connected to PVDD through R3 |                  +9 |
-| 1-3              | Connected to PVDD            |                 +12 |
-| 1-4              | Connected to PGND through R4 |                  +3 |
-| 1-5*             | Connected to PGND            |                   0 |
-| Open             | Not connected                |                  +6 |
+| SHUNT POSITION | GAIN PIN | MAXIMUM GAIN (dB) |
+| - | - | - |
+| 1-2 | Connected to PVDD through R3 | +9 |
+| 1-3 | Connected to PVDD | +12 |
+| 1-4 | Connected to PGND through R4 | +3 |
+| 1-5* | Connected to PGND | 0 |
+| Open | Not connected | +6 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -206,8 +206,8 @@ Figure 5. MAX98300 EV Kit (TDFN) PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

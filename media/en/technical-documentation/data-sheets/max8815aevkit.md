@@ -9,23 +9,23 @@ True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE        | WEBSITE                    |
-|---------------------------|--------------|----------------------------|
-| NEC TOKIN America, Inc.   | 408-324-1790 | www.nec-tokinamerica.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| NEC TOKIN America, Inc. | 408-324-1790 | www.nec-tokinamerica.com |
 | Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
-| Taiyo Yuden               | 408-573-4150 | www.t-yuden.com            |
-| TOKO                      | 847-297-0070 | www.toko.com               |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TOKO | 847-297-0070 | www.toko.com |
 
 Note: Indicate that you are using the MAX8815A when contacting these component suppliers.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------------------------|
-| C1A           |     0 | Not installed, capacitor                                                                                                         |
-| C1B           |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ106KG, or equivalent                                            |
-| C2A           |     0 | Not installed, capacitor                                                                                                         |
-| C2B           |     1 | 22µF/10V, 70m Ω ESR tantalum capacitor NEC Tokin PSLB31A226M                                                                     |
-| C3            |     1 | 0.1µF ±20%, 10V X5R ceramic capacitor (0402) Taiyo Yuden LMK105BJ104MV                                                           |
-| JU1, JU2      |     2 | 3-pin headers 1 x 36-pin headers, 0.1in centers (comes in 1 x 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1A | 0 | Not installed, capacitor |
+| C1B | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ106KG, or equivalent |
+| C2A | 0 | Not installed, capacitor |
+| C2B | 1 | 22µF/10V, 70m Ω ESR tantalum capacitor NEC Tokin PSLB31A226M |
+| C3 | 1 | 0.1µF ±20%, 10V X5R ceramic capacitor (0402) Taiyo Yuden LMK105BJ104MV |
+| JU1, JU2 | 2 | 3-pin headers 1 x 36-pin headers, 0.1in centers (comes in 1 x 36-pin strips, cut to fit) Sullins PEC36SAAN Digi-Key S1012E-36-ND |
 
 ## Features
 
@@ -46,20 +46,20 @@ Note: Indicate that you are using the MAX8815A when contacting these component s
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8815AEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                       |
-|---------------|-------|---------------------------------------------------|
-| L1            |     1 | 1.2µH inductor TOKO A1124BS-1R2 (DE4512CK Series) |
-| R1            |     0 | PCB short, resistor (0402)                        |
-| R2            |     0 | Not installed, resistor (0402)                    |
-| R3            |     1 | 100 Ω ±1% resistor (0402)                         |
-| U1            |     1 | MAX8815AETB+ (10 TDFN-EP, 3mm x 3mm)              |
-| -             |     1 | PCB: MAX8815A Evaluation Kit+                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 1.2µH inductor TOKO A1124BS-1R2 (DE4512CK Series) |
+| R1 | 0 | PCB short, resistor (0402) |
+| R2 | 0 | Not installed, resistor (0402) |
+| R3 | 1 | 100 Ω ±1% resistor (0402) |
+| U1 | 1 | MAX8815AETB+ (10 TDFN-EP, 3mm x 3mm) |
+| - | 1 | PCB: MAX8815A Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 

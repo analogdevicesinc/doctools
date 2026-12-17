@@ -93,21 +93,21 @@ Some applications require driving large capacitive loads. To  improve  the  stab
 
 ## Table 1. Jumper Descriptions (JU1, JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                               |
-|----------|------------------|-------------------------------------------|
-| JU1      | Installed*       | Connects the IN- PCB pad to GND.          |
-| JU1      | Not installed    | Isolates the IN- PCB pad from GND.        |
-| JU2      | 1-2*             | Connects SHDN to V DD (normal operation). |
-| JU2      | 2-3              | Connects SHDN to GND (shutdown).          |
-| JU3      | Installed        | Connects the IN+ PCB pad to GND.          |
-| JU3      | Not installed*   | Isolates the IN+ PCB pad from GND.        |
-| JU4      | Installed*       | Connects V SS to GND.                     |
-| JU4      | Not installed    | Isolates V SS from GND.                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed* | Connects the IN- PCB pad to GND. |
+| JU1 | Not installed | Isolates the IN- PCB pad from GND. |
+| JU2 | 1-2* | Connects SHDN to V DD (normal operation). |
+| JU2 | 2-3 | Connects SHDN to GND (shutdown). |
+| JU3 | Installed | Connects the IN+ PCB pad to GND. |
+| JU3 | Not installed* | Isolates the IN+ PCB pad from GND. |
+| JU4 | Installed* | Connects V SS to GND. |
+| JU4 | Not installed | Isolates V SS from GND. |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40006EVKIT# | EV Kit |
 
 Evaluates: MAX40006
@@ -116,23 +116,23 @@ Evaluates: MAX40006
 
 ## MAX40006 EV Kit Bill of Materials
 
-| PART           |   QTY | DESCRIPTION                                                                                                                |
-|----------------|-------|----------------------------------------------------------------------------------------------------------------------------|
-| C1, C17        |     2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                 |
-| C2, C18        |     2 | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                                 |
-| IN+, IN-       |     2 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOS - PHOR BRONZE WIRE SILVER PLATE FINISH;  |
-| JU1, JU3, JU4  |     3 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                   |
-| JU2            |     1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                  |
-| OUT, VDD, OUT  |     3 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                         |
-| R1, R2         |     2 | RESISTOR; 0402; 1K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                     |
-| R5             |     1 | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                    |
-| R6, R8         |     2 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                       |
-| TP1-TP3        |     3 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOS - PHOR BRONZE WIRE SILVER PLATE FINISH; |
-| U1             |     1 | EVKIT PART-IC; MAX40006ANT; OZ25; 4UAOPAMP WITH SHUT-DOWN; PACKAGE OUTLINE: 21-100086; PACKAGE CODE: N60D1-1; WLP6         |
-| VSS            |     1 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;    |
-| C3, C4, C8, C9 |     0 | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                                   |
-| R3, R7         |     0 | PACKAGE OUTLINE 0402 RESISTOR                                                                                              |
-| PCB            |     1 | PCB Board:MAX40006 EVALUATION KIT                                                                                          |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C17 | 2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C2, C18 | 2 | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |
+| IN+, IN- | 2 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOS - PHOR BRONZE WIRE SILVER PLATE FINISH; |
+| JU1, JU3, JU4 | 3 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| JU2 | 1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| OUT, VDD, OUT | 3 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| R1, R2 | 2 | RESISTOR; 0402; 1K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R5 | 1 | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R6, R8 | 2 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| TP1-TP3 | 3 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOS - PHOR BRONZE WIRE SILVER PLATE FINISH; |
+| U1 | 1 | EVKIT PART-IC; MAX40006ANT; OZ25; 4UAOPAMP WITH SHUT-DOWN; PACKAGE OUTLINE: 21-100086; PACKAGE CODE: N60D1-1; WLP6 |
+| VSS | 1 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| C3, C4, C8, C9 | 0 | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |
+| R3, R7 | 0 | PACKAGE OUTLINE 0402 RESISTOR |
+| PCB | 1 | PCB Board:MAX40006 EVALUATION KIT |
 
 Evaluates: MAX40006
 
@@ -164,9 +164,9 @@ MAX4006 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/16           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

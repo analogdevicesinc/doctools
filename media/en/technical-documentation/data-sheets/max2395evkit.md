@@ -5,24 +5,24 @@ The MAX2395 evaluation kit (EV kit) simplifies evaluation of  the  MAX2395 quasi
 
 The MAX2395 EV kit incorporates optimized input and output matching components.
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                    |
-|-------------------------------------|-------|----------------------------------------------------------------|
-| C1, C8, C17, C18, C29               |     0 | Not installed, capacitors                                      |
-| C2                                  |     2 | 33pF ± 5% capacitors (0402) Murata GRP1555C1H330J              |
-| C3, C4, C5                          |     3 | 100pF ± 5% capacitors (0402) Murata GRP1555C1H101J             |
-| C6, C7, C10-C13, C19, C20, C21, C35 |    10 | 1000pF ± 10% capacitors (0402) Murata GRP155R71H102K           |
-| C9, C23, C30                        |     3 | 0.01µF ± 10% capacitors (0402) Murata GRP155R71C103K           |
-| C14                                 |     1 | 2200pF ± 10% capacitor (0402) Murata GRP155R71H222K            |
-| C15                                 |     1 | 0.022µF ± 10% capacitor (0402) Murata GRP155R71C223K           |
-| C16                                 |     1 | 0.1µF ± 10% capacitor (0402) Murata GRP155R61A104K             |
-| C22, C70, C71                       |     3 | 10µF ± 10% tantalum capacitors C case AVX TAJC106K016          |
-| C24-C28                             |     5 | 0.1µF ± 10% capacitors (0603) Murata GRM188R71C104K            |
-| C32                                 |     1 | 1.0µF ± 10% capacitor (0805) Murata GRM21BR71C105K             |
-| J1                                  |     3 | SMA edge-mount connectors, round, contact Johnson 142-0701-801 |
-| J2                                  |     1 | 2 x 10 inline header, 100-mil center Digi-Key S2012-36-ND      |
-| J3, J8, J9, J10                     |     4 | Test points Digi-Key 5000K-ND                                  |
-| J4, J5                              |     0 | Not installed                                                  |
-| J6, J7                              |     2 | BNC connectors A/D Electronics 580-002-00                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8, C17, C18, C29 | 0 | Not installed, capacitors |
+| C2 | 2 | 33pF ± 5% capacitors (0402) Murata GRP1555C1H330J |
+| C3, C4, C5 | 3 | 100pF ± 5% capacitors (0402) Murata GRP1555C1H101J |
+| C6, C7, C10-C13, C19, C20, C21, C35 | 10 | 1000pF ± 10% capacitors (0402) Murata GRP155R71H102K |
+| C9, C23, C30 | 3 | 0.01µF ± 10% capacitors (0402) Murata GRP155R71C103K |
+| C14 | 1 | 2200pF ± 10% capacitor (0402) Murata GRP155R71H222K |
+| C15 | 1 | 0.022µF ± 10% capacitor (0402) Murata GRP155R71C223K |
+| C16 | 1 | 0.1µF ± 10% capacitor (0402) Murata GRP155R61A104K |
+| C22, C70, C71 | 3 | 10µF ± 10% tantalum capacitors C case AVX TAJC106K016 |
+| C24-C28 | 5 | 0.1µF ± 10% capacitors (0603) Murata GRM188R71C104K |
+| C32 | 1 | 1.0µF ± 10% capacitor (0805) Murata GRM21BR71C105K |
+| J1 | 3 | SMA edge-mount connectors, round, contact Johnson 142-0701-801 |
+| J2 | 1 | 2 x 10 inline header, 100-mil center Digi-Key S2012-36-ND |
+| J3, J8, J9, J10 | 4 | Test points Digi-Key 5000K-ND |
+| J4, J5 | 0 | Not installed |
+| J6, J7 | 2 | BNC connectors A/D Electronics 580-002-00 |
 
 <!-- image -->
 
@@ -35,36 +35,36 @@ Features
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2395EVKIT | EV Kit |
 
 ## Component List
 
 *EP = Exposed pad.
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                            |
-|------------------------------|-------|------------------------------------------------------------------------|
-| JP1, JP2                     |     2 | 1 x 3, 3-pin, inline headers, 100-mil centers Digi-Key S1012-36-ND     |
-| JP3, JP4, JP6-JP9            |     0 | Not installed                                                          |
-| L1                           |     1 | 15nH ± 5% inductor (0603) Coilcraft 0603CS-15NXJB                      |
-| L2                           |     0 | Not installed                                                          |
-| R1                           |     1 | 12k Ω ± 1% resistor (0402)                                             |
-| R2-R6                        |     5 | 100k Ω ± 1% resistors (0402)                                           |
-| R7, R12                      |     0 | Not installed, resistors                                               |
-| R8, R23, R45                 |     3 | 1k Ω ± 1% resistors (0402)                                             |
-| R9                           |     1 | 3.32k Ω ± 1% resistor (0402)                                           |
-| R10, R18                     |     2 | 39 Ω ± 5% resistors (0402)                                             |
-| R11, R16, R28, R48, R50, R51 |     6 | 511 Ω ± 1% resistors (0402)                                            |
-| R13, R22                     |     2 | 680 Ω ± 5% resistors (0402)                                            |
-| T3                           |     0 | Not installed                                                          |
-| TP1, TP2, TP3                |     0 | Not installed                                                          |
-| Y1                           |     1 | 19.2MHz volt-control TCXO Kinseki VC-TCXO-208C3-19P2                   |
-| U1                           |     1 | Quasi-direct modulator (28 TQFN-EP*) Maxim MAX2395ETI+                 |
-| U3, U4                       |     2 | MAX4453 op amps (8 SO) Maxim MAX4453ESA                                |
-| -                            |     1 | 36in socket connector ribbon cable, 20 contacts Digi-Key A3AAG-203G-ND |
-| -                            |     1 | INTF2300 interface board Maxim INTF2300                                |
-| -                            |     1 | PCB: MAX2395 Evaluation Kit                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JP1, JP2 | 2 | 1 x 3, 3-pin, inline headers, 100-mil centers Digi-Key S1012-36-ND |
+| JP3, JP4, JP6-JP9 | 0 | Not installed |
+| L1 | 1 | 15nH ± 5% inductor (0603) Coilcraft 0603CS-15NXJB |
+| L2 | 0 | Not installed |
+| R1 | 1 | 12k Ω ± 1% resistor (0402) |
+| R2-R6 | 5 | 100k Ω ± 1% resistors (0402) |
+| R7, R12 | 0 | Not installed, resistors |
+| R8, R23, R45 | 3 | 1k Ω ± 1% resistors (0402) |
+| R9 | 1 | 3.32k Ω ± 1% resistor (0402) |
+| R10, R18 | 2 | 39 Ω ± 5% resistors (0402) |
+| R11, R16, R28, R48, R50, R51 | 6 | 511 Ω ± 1% resistors (0402) |
+| R13, R22 | 2 | 680 Ω ± 5% resistors (0402) |
+| T3 | 0 | Not installed |
+| TP1, TP2, TP3 | 0 | Not installed |
+| Y1 | 1 | 19.2MHz volt-control TCXO Kinseki VC-TCXO-208C3-19P2 |
+| U1 | 1 | Quasi-direct modulator (28 TQFN-EP*) Maxim MAX2395ETI+ |
+| U3, U4 | 2 | MAX4453 op amps (8 SO) Maxim MAX4453ESA |
+| - | 1 | 36in socket connector ribbon cable, 20 contacts Digi-Key A3AAG-203G-ND |
+| - | 1 | INTF2300 interface board Maxim INTF2300 |
+| - | 1 | PCB: MAX2395 Evaluation Kit |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -76,12 +76,12 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
-| Johnson (Emerson Network Power)        | 507-833-9922 | www.emersonnetworkpower.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Johnson (Emerson Network Power) | 507-833-9922 | www.emersonnetworkpower.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX2395 when contacting these component suppliers.
@@ -121,14 +121,14 @@ Note: Pin 1 of the interface cable corresponds to the red wire. Pin 1 is designa
 
 ## Table 1. Test Equipment
 
-| EQUIPMENT                |   QTY | DESCRIPTION                                                                                                                           |
-|--------------------------|-------|---------------------------------------------------------------------------------------------------------------------------------------|
-| WCDMA Signal Generator   |     1 | Capable of generating WCDMA I/Q signals (HP E4433B or equivalent).                                                                    |
-| Power Supply             |     2 | Capable of up to 100mA at +2.7V to +3.3V; another supply to be used for VGC.                                                          |
-| Spectrum Analyzer        |     1 | Capable of covering the operating frequencies of the device with optional WCDMA personality (Rhode and Schwarz FSEA20 or equivalent). |
-| Multimeter               |     1 | (Optional) To measure supply current.                                                                                                 |
-| PC                       |     1 | Windows ® 95/98/2000 operating systems with parallel port.                                                                            |
-| INTF2300 Interface Board |     1 | Supplied with the EV kit.                                                                                                             |
+| EQUIPMENT | QTY | DESCRIPTION |
+| - | - | - |
+| WCDMA Signal Generator | 1 | Capable of generating WCDMA I/Q signals (HP E4433B or equivalent). |
+| Power Supply | 2 | Capable of up to 100mA at +2.7V to +3.3V; another supply to be used for VGC. |
+| Spectrum Analyzer | 1 | Capable of covering the operating frequencies of the device with optional WCDMA personality (Rhode and Schwarz FSEA20 or equivalent). |
+| Multimeter | 1 | (Optional) To measure supply current. |
+| PC | 1 | Windows ® 95/98/2000 operating systems with parallel port. |
+| INTF2300 Interface Board | 1 | Supplied with the EV kit. |
 
 ## Layout
 
@@ -194,10 +194,10 @@ Figure 7. MAX2395 EV Kit PCB Layout-Secondary Component Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                       | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------|-----------------|
-|                 1 | 5/05            | -                                                 | -               |
-|                 2 | 1/09            | Obsolete and remove MAX2394, MAX2403, and MAX2407 | 1-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 1 | 5/05 | - | - |
+| 2 | 1/09 | Obsolete and remove MAX2394, MAX2403, and MAX2407 | 1-7 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

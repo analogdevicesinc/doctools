@@ -17,20 +17,20 @@ The MAX831 EV kit is a fully assembled and tested surface-mount printed circuit 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIG- NATION   |   QTY | DESCRIPTION                                                                            |
-|-----------------|-------|----------------------------------------------------------------------------------------|
-| C1, C2          |     2 | 33µF, 35V, low-ESR tantalum capacitor Sprague 595D336X0035R2B                          |
-| C3, C4          |     2 | 220µF, 10V, low-ESR tantalum capacitor Sprague 595D227X0010R2B or AVX TPSE227M010R0100 |
-| C5              |     1 | 0.047µF ceramic capacitor                                                              |
-| R1, R2, R3      |     0 | Open                                                                                   |
-| R4              |     1 | 10k Ω , 5% resistor                                                                    |
-| D1              |     1 | 3A, 40V 1N5822 (SMT) Schottky diode Nihon NSQ03A04 Motorola MBRS340T3                  |
-| L1              |     1 | 100µH, 1.3A inductor Coilcraft D03316-104                                              |
-| U1              |     1 | Maxim MAX831CWE                                                                        |
-| J1              |     1 | 2-pin header                                                                           |
-| None            |     1 | Shunt                                                                                  |
-| None            |     1 | MAX831 PC board                                                                        |
-| None            |     1 | MAX831 data sheet                                                                      |
+| DESIG- NATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 33µF, 35V, low-ESR tantalum capacitor Sprague 595D336X0035R2B |
+| C3, C4 | 2 | 220µF, 10V, low-ESR tantalum capacitor Sprague 595D227X0010R2B or AVX TPSE227M010R0100 |
+| C5 | 1 | 0.047µF ceramic capacitor |
+| R1, R2, R3 | 0 | Open |
+| R4 | 1 | 10k Ω , 5% resistor |
+| D1 | 1 | 3A, 40V 1N5822 (SMT) Schottky diode Nihon NSQ03A04 Motorola MBRS340T3 |
+| L1 | 1 | 100µH, 1.3A inductor Coilcraft D03316-104 |
+| U1 | 1 | Maxim MAX831CWE |
+| J1 | 1 | 2-pin header |
+| None | 1 | Shunt |
+| None | 1 | MAX831 PC board |
+| None | 1 | MAX831 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Features
 
@@ -46,21 +46,21 @@ The MAX831 EV kit is a fully assembled and tested surface-mount printed circuit 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | PIN-PACKAGE   |
-|----------------|---------------|---------------|
-| MAX831EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX831EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER    | PHONE          | FAX            |
-|-------------|----------------|----------------|
-| AVX         | (207) 282-5111 | (207) 283-1941 |
-| Coilcraft   | (708) 639-6400 | (708) 639-1469 |
-| IRC         | (704) 264-8861 | (704) 264-1972 |
-| Motorola    | (602) 244-3576 | (602) 244-4015 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (207) 282-5111 | (207) 283-1941 |
+| Coilcraft | (708) 639-6400 | (708) 639-1469 |
+| IRC | (704) 264-8861 | (704) 264-1972 |
+| Motorola | (602) 244-3576 | (602) 244-4015 |
 | Murata-Erie | (814) 237-1431 | (814) 238-0480 |
-| Nihon       | (805) 867-2555 | (805) 867-2556 |
-| Sprague     | (603) 224-1961 | (603) 224-1430 |
+| Nihon | (805) 867-2555 | (805) 867-2556 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -85,10 +85,10 @@ The two-pin header J1 selects the shutdown mode. Table 1 lists the jumper select
 
 Table 1.  Jumper J1 Functions
 
-| SHUNT LOCATION   | - S - H - D - N PIN   | MAX831 OUTPUT                |
-|------------------|-----------------------|------------------------------|
-| OFF              | Floating              | MAX831 Enabled, V OUT = 5.0V |
-| ON               | Connected to GND      | Shutdown Mode, V OUT = 0V    |
+| SHUNT LOCATION | - S - H - D - N PIN | MAX831 OUTPUT |
+| - | - | - |
+| OFF | Floating | MAX831 Enabled, V OUT = 5.0V |
+| ON | Connected to GND | Shutdown Mode, V OUT = 0V |
 
 ## Notes about Inductor Selection
 

@@ -11,18 +11,18 @@ The EV kit comes with a MAX14759 single channel switch installed on U1. This EV 
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                         |
-|----------------|-------|---------------------------------------------------------------------|
-| C1, C4         |     2 | 1µF, 16V ±10% X7R ceramic capacitors (0603) Murata GRM188R71C105K   |
-| C2, C3, C5, C6 |     4 | 0.1µF, 50V ±10% X7R ceramic capacitors (0603) Murata GRM188R71H104K |
-| JU1-JU3        |     3 | 3-pin headers                                                       |
-| P1, P3         |     2 | Red test points                                                     |
-| P2, P4         |     2 | Black test points                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 1µF, 16V ±10% X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C2, C3, C5, C6 | 4 | 0.1µF, 50V ±10% X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| JU1-JU3 | 3 | 3-pin headers |
+| P1, P3 | 2 | Red test points |
+| P2, P4 | 2 | Black test points |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -39,11 +39,11 @@ Indicate that you are using the MAX147xx when contacting this component supplier
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                       |
-|---------------|-------|-----------------------------------------------------------------------------------|
-| U1            |     1 | Single-channel above- and below-the- rails switch (8 TDFN-EP*) Maxim MAX14759ETA+ |
-| U2            |     1 | Dual-channel above- and below-the- rails switch (10 TDFN-EP*) Maxim MAX14761ETA+  |
-| -             |     1 | PCB: MAX147xx EVALUATION KIT                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Single-channel above- and below-the- rails switch (8 TDFN-EP*) Maxim MAX14759ETA+ |
+| U2 | 1 | Dual-channel above- and below-the- rails switch (10 TDFN-EP*) Maxim MAX14761ETA+ |
+| - | 1 | PCB: MAX147xx EVALUATION KIT |
 
 * EP = Exposed pad.
 
@@ -51,22 +51,22 @@ Ordering Information appears at end of data sheet.
 
 ## Table 1. Single-Channel Switch Jumper Description Enable (JU1)
 
-| JUMPER   | SHUNT    | DESCRIPTION        | DESCRIPTION       |
-|----------|----------|--------------------|-------------------|
-| JUMPER   | POSITION | MAX14759/MAX14760  | MAX14763/MAX14764 |
-| JU1      | 1-2*     | Switch is enabled  | A2 connects to B  |
-| JU1      | 2-3      | Switch is disabled | A1 connects to B  |
+| JUMPER | SHUNT | DESCRIPTION | DESCRIPTION |
+| - | - | - | - |
+| JUMPER | POSITION | MAX14759/MAX14760 | MAX14763/MAX14764 |
+| JU1 | 1-2* | Switch is enabled | A2 connects to B |
+| JU1 | 2-3 | Switch is disabled | A1 connects to B |
 
 *Default position.
 
 ## Table 2. Dual-Channel Switch Jumper Description Enable (JU2, JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION           |
-|----------|------------------|-----------------------|
-| JU2      | 1-2              | Switch A1 is disabled |
-| JU2      | 2-3*             | Switch A1 is enabled  |
-| JU3      | 1-2              | Switch A2 is enabled  |
-| JU3      | 2-3*             | Switch A2 is disabled |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2 | Switch A1 is disabled |
+| JU2 | 2-3* | Switch A1 is enabled |
+| JU3 | 1-2 | Switch A2 is enabled |
+| JU3 | 2-3* | Switch A2 is disabled |
 
 *Default position.
 
@@ -135,8 +135,8 @@ Figure 5. MAX147xx EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX147XXEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -145,9 +145,9 @@ Figure 5. MAX147xx EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/12           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/12 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

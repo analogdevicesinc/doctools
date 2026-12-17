@@ -17,32 +17,32 @@ A silicon revision number with the form "-x.x" is branded on all parts. The REVI
 
 ## SILICON REVISIONS
 
-|   Silicon REVISION | TAPC0_IDCODE.REVID   |
-|--------------------|----------------------|
-|                0.1 | b#0001               |
+| Silicon REVISION | TAPC0_IDCODE.REVID |
+| - | - |
+| 0.1 | b#0001 |
 
 ## ANOMALY LIST REVISION HISTORY
 
 The following revision history lists the anomaly list revisions and major changes for each anomaly list revision.
 
-| Date       | Anomaly List Revision   | Data Sheet Revision   | Additions and Changes   |
-|------------|-------------------------|-----------------------|-------------------------|
-| 06/23/2026 | A                       | PrD                   | Initial Version         |
+| Date | Anomaly List Revision | Data Sheet Revision | Additions and Changes |
+| - | - | - | - |
+| 06/23/2026 | A | PrD | Initial Version |
 
 ## SUMMARY OF SILICON ANOMALIES
 
 The following table provides a summary of ADSP-21844/21846/ADSP-SC844/SC846 anomalies and the applicable silicon revision(s) for each anomaly.
 
-|   No. | ID       | Description                                                                           | Rev 0.1   |
-|-------|----------|---------------------------------------------------------------------------------------|-----------|
-|     1 | DSPSI-23 | Transactions on SPU and SMPU MMR Regions May Cause Errors                             | x         |
-|     2 | DSPSI-25 | GP Timer Generates First Interrupt/Trigger One Edge Late in EXTCLK Mode               | x         |
-|     3 | DSPSI-26 | Writes to the SPI_SLVSEL Register Do Not Take Effect                                  | x         |
-|     4 | DSPSI-27 | Unreliable SPDIF Receiver Clock Output Pulse Width at Sample Rates Above 96KHz        | x         |
-|     5 | DSPSI-33 | Correctable SHARC-FX L1 IRAM Errors May Generate Memory Error Exception               | x         |
-|     6 | DSPSI-36 | Boot ROM May Encounter Error When CRC Protection Is Enabled with Page Mode Enabled    | x         |
-|     7 | DSPSI-41 | Universal Serial Bus (USB) Controller and Associated USB/GPIO Pins Are Not Functional | x         |
-|     8 | DSPSI-42 | EMSI Boot from eMMC User Area May Fail Due to Missing CMD7 Response During Cleanup    | x         |
+| No. | ID | Description | Rev 0.1 |
+| - | - | - | - |
+| 1 | DSPSI-23 | Transactions on SPU and SMPU MMR Regions May Cause Errors | x |
+| 2 | DSPSI-25 | GP Timer Generates First Interrupt/Trigger One Edge Late in EXTCLK Mode | x |
+| 3 | DSPSI-26 | Writes to the SPI_SLVSEL Register Do Not Take Effect | x |
+| 4 | DSPSI-27 | Unreliable SPDIF Receiver Clock Output Pulse Width at Sample Rates Above 96KHz | x |
+| 5 | DSPSI-33 | Correctable SHARC-FX L1 IRAM Errors May Generate Memory Error Exception | x |
+| 6 | DSPSI-36 | Boot ROM May Encounter Error When CRC Protection Is Enabled with Page Mode Enabled | x |
+| 7 | DSPSI-41 | Universal Serial Bus (USB) Controller and Associated USB/GPIO Pins Are Not Functional | x |
+| 8 | DSPSI-42 | EMSI Boot from eMMC User Area May Fail Due to Missing CMD7 Response During Cleanup | x |
 
 Key: x = anomaly exists in revision
 

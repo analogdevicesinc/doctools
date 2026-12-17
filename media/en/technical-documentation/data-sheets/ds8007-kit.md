@@ -27,28 +27,28 @@ The DS8007 EV kit has been tested by an EMV™ certification laboratory for Type
 
 ## Ordering Information
 
-| PART       | DESCRIPTION         |
-|------------|---------------------|
+| PART | DESCRIPTION |
+| - | - |
 | DS8007-KIT | DS8007 EV Kit Board |
 
 ## Component List
 
-| DESIGNATION                    |   QTY | DESCRIPTION          | SUPPLIER                      |
-|--------------------------------|-------|----------------------|-------------------------------|
-| B1                             |     1 | 3.6V lithium battery | Tadiran TL-2150/P             |
-| C1, C5                         |     2 | 10µF capacitors      | Kemet T491B106K010AT          |
-| C2, C3, C6,                    |    16 | 0.1µF capacitors     | Panasonic ECJ-1VF1C104Z       |
-| C4, C7, C8                     |     3 | 0.22µF capacitors    | Rohm MCH183FN224ZK            |
-| C9, C10, C20, C21              |     4 | 22pF capacitors      | Kemet C0603C220J5GACTU        |
-| C18                            |     1 | 4.7µF capacitor      | Murata GRM219R61A475KE19D     |
-| D1                             |     1 | 1.5SMC6.8AT3G        | ONSemiconductor 1.5SMC6.8AT3G |
-| F1                             |     1 | 1A                   | 0459001.UR                    |
-| JU1, JU2, JU3, JU8, JU11, JU12 |     6 | 2-pin jumpers NO     | 3M929647-09-02-I              |
-| JU4, JU5, JU9, JU10, JU13      |     5 | 3-pin jumpers NO (T) | 3M929647-09-03-I              |
-| JU6, JU7                       |     2 | Jumpers              | 3M929647-09-02-I              |
-| J1                             |     1 | CCM01-2065LFT        | ITT CCM01-2065LFT             |
-| J2                             |     1 | CCM03-3001LFT        | ITT CCM03-3001LFT             |
-| J3                             |     1 | SC1                  | 3M929647-09-08-I              |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER |
+| - | - | - | - |
+| B1 | 1 | 3.6V lithium battery | Tadiran TL-2150/P |
+| C1, C5 | 2 | 10µF capacitors | Kemet T491B106K010AT |
+| C2, C3, C6, | 16 | 0.1µF capacitors | Panasonic ECJ-1VF1C104Z |
+| C4, C7, C8 | 3 | 0.22µF capacitors | Rohm MCH183FN224ZK |
+| C9, C10, C20, C21 | 4 | 22pF capacitors | Kemet C0603C220J5GACTU |
+| C18 | 1 | 4.7µF capacitor | Murata GRM219R61A475KE19D |
+| D1 | 1 | 1.5SMC6.8AT3G | ONSemiconductor 1.5SMC6.8AT3G |
+| F1 | 1 | 1A | 0459001.UR |
+| JU1, JU2, JU3, JU8, JU11, JU12 | 6 | 2-pin jumpers NO | 3M929647-09-02-I |
+| JU4, JU5, JU9, JU10, JU13 | 5 | 3-pin jumpers NO (T) | 3M929647-09-03-I |
+| JU6, JU7 | 2 | Jumpers | 3M929647-09-02-I |
+| J1 | 1 | CCM01-2065LFT | ITT CCM01-2065LFT |
+| J2 | 1 | CCM03-3001LFT | ITT CCM03-3001LFT |
+| J3 | 1 | SC1 | 3M929647-09-08-I |
 
 EMV is a trademark owned by EMVCo LLC. EMVCo approval of the interface module (IFM) contained in this Terminal shall mean only that the IFM has been tested in accordance and for sufficient conformance with the EMV Specifications, Version 3.1.1, as of the date of testing. EMVCo approval is not in any way an endorsement or warranty regarding the completeness of the approval process or the functionality, quality or performance of any particular product or service. EMVCo does not warrant any products or services provided by third parties, including, but not limited to, the producer or provider of the IFM and EMVCo approval does not under any circumstances include or imply any product warranties from EMVCo, including, without limitation, any implied warranties of merchantability, fitness for purpose, or noninfringement, all of which are expressly disclaimed by EMVCo. All rights and remedies regarding products and services which have received EMVCo approval shall be provided by the party providing such products or services, and not by EMVCo and EMVCo accepts no liability whatsoever in connection therewith.
 
@@ -60,31 +60,31 @@ EMV is a trademark owned by EMVCo LLC. EMVCo approval of the interface module (I
 
 ## Component List (continued)
 
-| DESIGNATION              |   QTY | DESCRIPTION           | SUPPLIER                         |
-|--------------------------|-------|-----------------------|----------------------------------|
-| J4                       |     1 | SC2                   | 3M929647-09-08-I                 |
-| J5                       |     1 | EXT MICRO             | 3M929647-09-25-I                 |
-| J6                       |     1 | DB-9 female connector | Norcomp 182-009-213R531          |
-| J7                       |     1 | PJ-002B               | CUI Inc. PJ-002B                 |
-| J8, J9                   |     2 | P1                    | 3M929647-09-08-I                 |
-| R1                       |     1 | 100k resistor         | Yageo RC0603JR-07100KL           |
-| R2, R4, R5, R6, R13, R14 |     6 | 10k resistors         | Yageo RC0603JR-0710KL            |
-| R3                       |     1 | 10k resistor          | Yageo RC0603JR-0710RL            |
-| R7                       |     1 | 0-10k resistor        | Panasonic EVN-5CSX50B14          |
-| R8, R9, R12              |     3 | 1k resistor           | Yageo RC0603JR-071KL             |
-| SW1                      |     1 | Delay switch          | Omron B3FS-1000P                 |
-| SW2, SW3, SW4            |     3 | B3FS-1000P            | Omron B3FS-1000P                 |
-| TP1                      |     1 | AVDD                  | 3M929647-09-02-I                 |
-| TP2                      |     1 | DVDD                  | 3M929647-09-02-I                 |
-| TP3, TP4                 |     2 | GND                   | 3M929647-09-02-I                 |
-| TP5-TP8                  |     4 | Test points           | 3M929647-09-01-I                 |
-| U1                       |     1 | DS8007                | Dallas Semiconductor DS8007      |
-| U2                       |     1 | LCM-S02002DSF         | Lumex LCM-S02002DSF              |
-| U3                       |     1 | DS3231-R              | Dallas Semiconductor DS3231S#    |
-| U4                       |     1 | M68AF511AL55NC6       | M68AF511AL55NC6                  |
-| U5                       |     1 | DS5002FP              | Dallas Semiconductor DS5002FP+16 |
-| U6                       |     1 | MAX3232EEUE           | Maxim MAX3232EEUE+               |
-| Y1, Y2                   |     2 | 14.7456MHz            | Citizen HC49US14.7456MABJ-UB     |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER |
+| - | - | - | - |
+| J4 | 1 | SC2 | 3M929647-09-08-I |
+| J5 | 1 | EXT MICRO | 3M929647-09-25-I |
+| J6 | 1 | DB-9 female connector | Norcomp 182-009-213R531 |
+| J7 | 1 | PJ-002B | CUI Inc. PJ-002B |
+| J8, J9 | 2 | P1 | 3M929647-09-08-I |
+| R1 | 1 | 100k resistor | Yageo RC0603JR-07100KL |
+| R2, R4, R5, R6, R13, R14 | 6 | 10k resistors | Yageo RC0603JR-0710KL |
+| R3 | 1 | 10k resistor | Yageo RC0603JR-0710RL |
+| R7 | 1 | 0-10k resistor | Panasonic EVN-5CSX50B14 |
+| R8, R9, R12 | 3 | 1k resistor | Yageo RC0603JR-071KL |
+| SW1 | 1 | Delay switch | Omron B3FS-1000P |
+| SW2, SW3, SW4 | 3 | B3FS-1000P | Omron B3FS-1000P |
+| TP1 | 1 | AVDD | 3M929647-09-02-I |
+| TP2 | 1 | DVDD | 3M929647-09-02-I |
+| TP3, TP4 | 2 | GND | 3M929647-09-02-I |
+| TP5-TP8 | 4 | Test points | 3M929647-09-01-I |
+| U1 | 1 | DS8007 | Dallas Semiconductor DS8007 |
+| U2 | 1 | LCM-S02002DSF | Lumex LCM-S02002DSF |
+| U3 | 1 | DS3231-R | Dallas Semiconductor DS3231S# |
+| U4 | 1 | M68AF511AL55NC6 | M68AF511AL55NC6 |
+| U5 | 1 | DS5002FP | Dallas Semiconductor DS5002FP+16 |
+| U6 | 1 | MAX3232EEUE | Maxim MAX3232EEUE+ |
+| Y1, Y2 | 2 | 14.7456MHz | Citizen HC49US14.7456MABJ-UB |
 
 ## Detailed Description
 

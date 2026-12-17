@@ -73,13 +73,13 @@ The device offers an SS\_ pin used to adjust the soft-start time to limit inrush
 
 ## Table 1. Default Setting of MAX17548 EV kit
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                                    |
-|----------|------------------|-------------------------------------------------------------|
-| JU1      | Unconnected      | Configure output 1 and output 2 180° out-of-phase operation |
-| JU2      | 1-2              | Select 75mV current-limit threshold                         |
-| JU3      | 1-2              | Select the PWM mode of operation                            |
-| JU4      | Unconnected      | Enable control 1                                            |
-| JU5      | Unconnected      | Enable control 2                                            |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Unconnected | Configure output 1 and output 2 180° out-of-phase operation |
+| JU2 | 1-2 | Select 75mV current-limit threshold |
+| JU3 | 1-2 | Select the PWM mode of operation |
+| JU4 | Unconnected | Enable control 1 |
+| JU5 | Unconnected | Enable control 2 |
 
 │
 
@@ -115,35 +115,35 @@ JU1  can  be  configured  to  switch  between  0°  and  180° phase-shift  of  
 
 ## Table 2. Enable Control (JU4, JU5)
 
-| JUMPER   | SHUNT POSITION   | EN                                              | MAX17548 OUTPUT                                                     |
-|----------|------------------|-------------------------------------------------|---------------------------------------------------------------------|
-| JU4      | Not installed    | Unconnected                                     | Enabled                                                             |
-| JU4      | 2-3              | Connected to GND                                | Disabled                                                            |
-| JU5      | Not installed    | Unconnected                                     | Enabled                                                             |
-| JU5      | 1-2              | Connected to the midpoint of input UVLO divider | Enabled, UVLO level is set by the resistor divider from VIN to GND. |
-| JU5      | 2-3              | Connected to GND                                | Disabled                                                            |
+| JUMPER | SHUNT POSITION | EN | MAX17548 OUTPUT |
+| - | - | - | - |
+| JU4 | Not installed | Unconnected | Enabled |
+| JU4 | 2-3 | Connected to GND | Disabled |
+| JU5 | Not installed | Unconnected | Enabled |
+| JU5 | 1-2 | Connected to the midpoint of input UVLO divider | Enabled, UVLO level is set by the resistor divider from VIN to GND. |
+| JU5 | 2-3 | Connected to GND | Disabled |
 
 ## Table 3. Mode Selection (JU3)
 
-| SHUNT POSITION   | SKIP PIN                                    | LIGHT-LOAD OPERATING MODE   |
-|------------------|---------------------------------------------|-----------------------------|
-| 1-2              | Connected to VCCINT                         | PWM mode                    |
-| 2-3              | Connected to VCCINT through a 100K resistor | DCM mode                    |
+| SHUNT POSITION | SKIP PIN | LIGHT-LOAD OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to VCCINT | PWM mode |
+| 2-3 | Connected to VCCINT through a 100K resistor | DCM mode |
 
 ## Table 4. Phase-Shift Selection (JU1)
 
-| SHUNT POSITION   | SEL_PH PIN          | PHASE-SHIFT   |
-|------------------|---------------------|---------------|
-| 1-2              | Connected to VCCINT | 0°            |
-| Not installed    | Unconnected         | 180°          |
+| SHUNT POSITION | SEL_PH PIN | PHASE-SHIFT |
+| - | - | - |
+| 1-2 | Connected to VCCINT | 0° |
+| Not installed | Unconnected | 180° |
 
 ## Table 5. Peak Current-Limit Threshold Selection (JU2)
 
-| SHUT POSITION   | ILIM Pin            | PEAK CURRENT LIMIT THRESHOLD   |
-|-----------------|---------------------|--------------------------------|
-| 1-2             | Connected to VCCINT | 75mV                           |
-| Not installed   | Unconnected         | 50mV                           |
-| 2-3             | Connected to GND    | 30mV                           |
+| SHUT POSITION | ILIM Pin | PEAK CURRENT LIMIT THRESHOLD |
+| - | - | - |
+| 1-2 | Connected to VCCINT | 75mV |
+| Not installed | Unconnected | 50mV |
+| 2-3 | Connected to GND | 30mV |
 
 │
 
@@ -215,23 +215,23 @@ STARTUP FROM ENABLE VIN = 24V, V OUT1 = 5V, I OUT1 = 5A, VOUT2 = 3.3V, I OUT2 = 
 
 ## Component Suppliers
 
-| SUPPLIER                        | WEBSITE                      |
-|---------------------------------|------------------------------|
-| Wurth Elektronik                | www.we-online.com            |
-| Renesas Electronics             | am.renesas.com               |
-| Murata Americas                 | www.murata.com               |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Wurth Elektronik | www.we-online.com |
+| Renesas Electronics | am.renesas.com |
+| Murata Americas | www.murata.com |
 | Panasonic Electronic Components | www.panasonic.com/industrial |
-| Vishay Dale                     | www.vishay.com               |
-| TDK Corp.                       | www.tdk.com                  |
-| Rubycon Corp.                   | www.rubycon.com              |
-| TT Electronics/Welwyn           | www.welwyn-tt.com            |
+| Vishay Dale | www.vishay.com |
+| TDK Corp. | www.tdk.com |
+| Rubycon Corp. | www.rubycon.com |
+| TT Electronics/Welwyn | www.welwyn-tt.com |
 
 Note: Indicate that you are using the MAX17548 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17548EVKIT# | EV kit |
 
 #Denotes RoHS compliant.
@@ -248,57 +248,57 @@ Evaluates: MAX17548
 
 ## MAX17548 EV Kit Bill of Materials
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                               |
-|-----------------|-------|---------------------------------------------------------------------------|
-| C1              |     1 | 150uF, 80V , Aluminum-Electrolytic Capacitor PANASONIC EEVFK1K151Q        |
-| C2-C9           |     8 | 4.7uF ±20%, 80V X7R Ceramic Capacitor Murata GRM32ER71K475ME14#           |
-| C10, C11        |     2 | 120uF, 6.3V , Electrolytic Capacitor PANASONIC EEFSX0J121E7               |
-| C12,C13,C16,C17 |     4 | 10uF ±10%, 10V X7R Ceramic Capacitor(1210) Murata GRM32DR71A106KA01L      |
-| C14, C15        |     2 | 180uF, 6.3V , Electrolytic Capacitor RUBYCON 6SW180M                      |
-| C18             |     1 | 1uF ±10%, 100V X7S Ceramic Capacitor(0805) TDK Corporation C2012X7S2A105K |
-| C19,C32         |     1 | 1uF ±10%, 16V X7R Ceramic Capacitor(0603) Murata GRM188R71A105KA61J       |
-| C20             |     1 | 10uF ±10%, 10V X7R Ceramic Capacitor(0805) Murata GRM21BR71A106KE51L      |
-| C21,C30         |     2 | 15nF ±10%, 16V X7R Ceramic Capacitor(0603) Murata GRM188R71C153KA01D      |
-| C22,C28         |     2 | 12nF ±10%, 16V X7R Ceramic Capacitor(0603) Murata GRM188R71C123KA01D      |
-| C23             |     1 | 68pF ±5%, 50V C0G Ceramic Capacitor(0603) Murata GRM1885C1H680J           |
-| C24,C25,C26,C27 |     4 | 1nF ±10%, 16V X7R Ceramic Capacitor(0603) Murata GRM188R71C102KA01D       |
-| C29             |     1 | 120pF ±5%, 50V C0G Ceramic Capacitor(0603) Murata GRM1885C1H121JA01D      |
-| C31             |     1 | 0.47uF ±10%, 16V X7R Ceramic Capacitor(0603) Murata GRM188R71A474KA61D    |
-| C33,C34         |     0 | Not Installed.                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 150uF, 80V , Aluminum-Electrolytic Capacitor PANASONIC EEVFK1K151Q |
+| C2-C9 | 8 | 4.7uF ±20%, 80V X7R Ceramic Capacitor Murata GRM32ER71K475ME14# |
+| C10, C11 | 2 | 120uF, 6.3V , Electrolytic Capacitor PANASONIC EEFSX0J121E7 |
+| C12,C13,C16,C17 | 4 | 10uF ±10%, 10V X7R Ceramic Capacitor(1210) Murata GRM32DR71A106KA01L |
+| C14, C15 | 2 | 180uF, 6.3V , Electrolytic Capacitor RUBYCON 6SW180M |
+| C18 | 1 | 1uF ±10%, 100V X7S Ceramic Capacitor(0805) TDK Corporation C2012X7S2A105K |
+| C19,C32 | 1 | 1uF ±10%, 16V X7R Ceramic Capacitor(0603) Murata GRM188R71A105KA61J |
+| C20 | 1 | 10uF ±10%, 10V X7R Ceramic Capacitor(0805) Murata GRM21BR71A106KE51L |
+| C21,C30 | 2 | 15nF ±10%, 16V X7R Ceramic Capacitor(0603) Murata GRM188R71C153KA01D |
+| C22,C28 | 2 | 12nF ±10%, 16V X7R Ceramic Capacitor(0603) Murata GRM188R71C123KA01D |
+| C23 | 1 | 68pF ±5%, 50V C0G Ceramic Capacitor(0603) Murata GRM1885C1H680J |
+| C24,C25,C26,C27 | 4 | 1nF ±10%, 16V X7R Ceramic Capacitor(0603) Murata GRM188R71C102KA01D |
+| C29 | 1 | 120pF ±5%, 50V C0G Ceramic Capacitor(0603) Murata GRM1885C1H121JA01D |
+| C31 | 1 | 0.47uF ±10%, 16V X7R Ceramic Capacitor(0603) Murata GRM188R71A474KA61D |
+| C33,C34 | 0 | Not Installed. |
 
 ## MAX17548 EV Kit Bill of Materials (continued)
 
-|                                            |    | Ceramic Capacitor (0603)                                                              |
-|--------------------------------------------|----|---------------------------------------------------------------------------------------|
-| JU1                                        |  1 | 2-pin header ( 0.1' pitch)                                                            |
-| JU2,JU3, JU4,JU5                           |  4 | 3-pin header ( 0.1' pitch)                                                            |
-| L1                                         |  1 | 4.7 μH, 9.4A I nductor Coilcraft SER1360-472KL                                        |
-| L2                                         |  1 | 2.2μH, 11 .5A Inductor Wurth Electronics 7447709002                                   |
-| Q1,Q5,Q7                                   |  3 | 60V, 25A N-Channel MOSFET (LFPAK) Renesas RJK0651DPB                                  |
-| Q2,Q8                                      |  2 | 60V, 45A MOSFET (LFPAK) Renesas RJK0653DPB                                            |
-| Q3                                         |  0 | Not installed, N-Channel MOSFET (LFPAK) Renasas RJK0651DPB                            |
-| Q4,Q6                                      |  0 | Not installed (LFPAK) Renasas RJK0653DPB                                              |
-| D1,D2                                      |  2 | 100V Schottky Diode (POWERDI 123) Diodes Incorporated DFLS 1100-7                     |
-| R1                                         |  1 | 9 mΩ ±1% 1Watt current sense resistor (2010) ROHM Semiconductor PMR50HZPFU9L00        |
-| R2                                         |  1 | 5mΩ ±1% 1.5Watt current sense resistor (2010) TT Electronics/Welwyn LRMAT2010-R005FT4 |
-| R3,R5,R9,R10,R11,R12,R13, R22,R24, R25,R29 | 11 | 0Ω ±1% resistor (0603                                                                 |
-| R4                                         |  1 | 2.2Ω ±1% resistor (0603 )                                                             |
-| R6                                         |  1 | 95.3KΩ ±1% resistor (0603 )                                                           |
-| R7                                         |  1 | 18.7KΩ ±1% resistor (0603                                                             |
-| R8                                         |  1 | 13.3 KΩ ±1% resistor (0603)                                                           |
-| R14                                        |  1 | 53.6 KΩ ±1% resistor (0603)                                                           |
-| R15,R26                                    |  2 | 100KΩ ±1% resistor (0603)                                                             |
-| R20, R21                                   |  2 | 1 0KΩ ±1% resistor (0603)                                                             |
+|  |  | Ceramic Capacitor (0603) |
+| - | - | - |
+| JU1 | 1 | 2-pin header ( 0.1' pitch) |
+| JU2,JU3, JU4,JU5 | 4 | 3-pin header ( 0.1' pitch) |
+| L1 | 1 | 4.7 μH, 9.4A I nductor Coilcraft SER1360-472KL |
+| L2 | 1 | 2.2μH, 11 .5A Inductor Wurth Electronics 7447709002 |
+| Q1,Q5,Q7 | 3 | 60V, 25A N-Channel MOSFET (LFPAK) Renesas RJK0651DPB |
+| Q2,Q8 | 2 | 60V, 45A MOSFET (LFPAK) Renesas RJK0653DPB |
+| Q3 | 0 | Not installed, N-Channel MOSFET (LFPAK) Renasas RJK0651DPB |
+| Q4,Q6 | 0 | Not installed (LFPAK) Renasas RJK0653DPB |
+| D1,D2 | 2 | 100V Schottky Diode (POWERDI 123) Diodes Incorporated DFLS 1100-7 |
+| R1 | 1 | 9 mΩ ±1% 1Watt current sense resistor (2010) ROHM Semiconductor PMR50HZPFU9L00 |
+| R2 | 1 | 5mΩ ±1% 1.5Watt current sense resistor (2010) TT Electronics/Welwyn LRMAT2010-R005FT4 |
+| R3,R5,R9,R10,R11,R12,R13, R22,R24, R25,R29 | 11 | 0Ω ±1% resistor (0603 |
+| R4 | 1 | 2.2Ω ±1% resistor (0603 ) |
+| R6 | 1 | 95.3KΩ ±1% resistor (0603 ) |
+| R7 | 1 | 18.7KΩ ±1% resistor (0603 |
+| R8 | 1 | 13.3 KΩ ±1% resistor (0603) |
+| R14 | 1 | 53.6 KΩ ±1% resistor (0603) |
+| R15,R26 | 2 | 100KΩ ±1% resistor (0603) |
+| R20, R21 | 2 | 1 0KΩ ±1% resistor (0603) |
 
 ## MAX17548 EV Kit Bill of Materials (continued)
 
-| R16, R17, R18, R19, R23, R30                                                    |   0 | Not installed, resistor (0603)                                                                      |
-|---------------------------------------------------------------------------------|-----|-----------------------------------------------------------------------------------------------------|
-| R27                                                                             |   1 | 32.4KΩ ±1% resistor (0603                                                                           |
-| R28                                                                             |   1 | 12.1KΩ ±1% resistor (0603)                                                                          |
-| U1                                                                              |   1 | Wide 4.5V to 42 V Input, Dual Output, Step-Down DC- DC Controller (32 TQFN-EP) Maxim MAX175 4 8ATJ+ |
-| VIN,PGND,VOUT1,PGND,VOUT2,PGN D,EN1,EN2,GND,PGOOD1,PGOOD2, VCCINT,TRACK1,TRACK2 |  14 | 20G tinned copper Bus wire formed into 'U' shaped loops (0.25' off the PC board)                    |
-| VIN,PGND,VOUT1,PGND,VOUT2,PGN D                                                 |   6 | Non -Insulate Jack Keystone Electronics 575-4                                                       |
+| R16, R17, R18, R19, R23, R30 | 0 | Not installed, resistor (0603) |
+| - | - | - |
+| R27 | 1 | 32.4KΩ ±1% resistor (0603 |
+| R28 | 1 | 12.1KΩ ±1% resistor (0603) |
+| U1 | 1 | Wide 4.5V to 42 V Input, Dual Output, Step-Down DC- DC Controller (32 TQFN-EP) Maxim MAX175 4 8ATJ+ |
+| VIN,PGND,VOUT1,PGND,VOUT2,PGN D,EN1,EN2,GND,PGOOD1,PGOOD2, VCCINT,TRACK1,TRACK2 | 14 | 20G tinned copper Bus wire formed into 'U' shaped loops (0.25' off the PC board) |
+| VIN,PGND,VOUT1,PGND,VOUT2,PGN D | 6 | Non -Insulate Jack Keystone Electronics 575-4 |
 
 ## MAX17548 EV Kit Schematic
 
@@ -340,9 +340,9 @@ Figure 6. MAX17548 EV Kit PCB LayoutComponent Bottom Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

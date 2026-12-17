@@ -7,18 +7,18 @@ The MAX7302 EV kit has a built-in USB interface, allowi ng  a  PC  to  control  
 
 The EV kit is configured to drive three RGB LEDs. Pads and jumpers are provided to modify the board to the numerous configurations available for the MAX7302.
 
-| DESIGNATION                                           |   QTY | DESCRIPTION                                                          |
-|-------------------------------------------------------|-------|----------------------------------------------------------------------|
-| C1, C2, C101, C103, C105-C108, C112, C115, C116, C117 |    12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K  |
-| C3, C102, C104, C118                                  |     4 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K   |
-| C4, C5                                                |     2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K    |
-| C109                                                  |     1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
-| C110, C111                                            |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J    |
-| C113, C114                                            |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J    |
-| D1, D2, D3                                            |     3 | RGB LEDs                                                             |
-| D101                                                  |     1 | Red LED (0603)                                                       |
-| D102                                                  |     1 | Green LED (0603)                                                     |
-| FB101, FB102                                          |     2 | 220 Ω , 200mA ferrite beads (0603) Murata BLM18AG221SN1D             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C101, C103, C105-C108, C112, C115, C116, C117 | 12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C3, C102, C104, C118 | 4 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K |
+| C4, C5 | 2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K |
+| C109 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C110, C111 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C113, C114 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| D1, D2, D3 | 3 | RGB LEDs |
+| D101 | 1 | Red LED (0603) |
+| D102 | 1 | Green LED (0603) |
+| FB101, FB102 | 2 | 220 Ω , 200mA ferrite beads (0603) Murata BLM18AG221SN1D |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -35,50 +35,50 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX7302EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                             |   QTY | DESCRIPTION                                       |
-|-----------------------------------------|-------|---------------------------------------------------|
-| J1, J2                                  |     2 | 8-pin, single-row headers                         |
-| J101                                    |     1 | USB type-B right-angle female receptacle          |
-| J102                                    |     0 | Not installed, dual-row header (2 x 5)            |
-| JU1-JU9, JU11, JU12, JU13, JU101, JU102 |    14 | 2-pin headers                                     |
-| JU10                                    |     1 | 4-way header                                      |
-| R1, R4, R7                              |     3 | 270 Ω ±5% resistors (0603)                        |
-| R2, R5, R8                              |     3 | 240 Ω ±5% resistors (0603)                        |
-| R3, R6, R9                              |     3 | 160 Ω ±5% resistors (0603)                        |
-| R10, R106                               |     2 | 10k Ω ±5% resistors (0603)                        |
-| R11, R12                                |     2 | 4.7k Ω ±5% resistors (0603)                       |
-| R101                                    |     1 | 470 Ω ±5% resistor (0603)                         |
-| R102, R103                              |     2 | 27 Ω ±5% resistors (0603)                         |
-| R104                                    |     1 | 1.5k Ω ±5% resistor (0603)                        |
-| R105                                    |     1 | 2.2k Ω ±5% resistor (0603)                        |
-| R107                                    |     1 | 130 Ω ±5% resistor (0603)                         |
-| R108                                    |     1 | 100 Ω ±5% resistor (0603)                         |
-| R109-R113                               |     0 | Not installed, resistor (0603), short PCB trace   |
-| SW1                                     |     1 | Momentary pushbutton switch                       |
-| U1                                      |     1 | 9-port I 2 C GPIO (16-pin TQFN) Maxim MAX7302ATE+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1, J2 | 2 | 8-pin, single-row headers |
+| J101 | 1 | USB type-B right-angle female receptacle |
+| J102 | 0 | Not installed, dual-row header (2 x 5) |
+| JU1-JU9, JU11, JU12, JU13, JU101, JU102 | 14 | 2-pin headers |
+| JU10 | 1 | 4-way header |
+| R1, R4, R7 | 3 | 270 Ω ±5% resistors (0603) |
+| R2, R5, R8 | 3 | 240 Ω ±5% resistors (0603) |
+| R3, R6, R9 | 3 | 160 Ω ±5% resistors (0603) |
+| R10, R106 | 2 | 10k Ω ±5% resistors (0603) |
+| R11, R12 | 2 | 4.7k Ω ±5% resistors (0603) |
+| R101 | 1 | 470 Ω ±5% resistor (0603) |
+| R102, R103 | 2 | 27 Ω ±5% resistors (0603) |
+| R104 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R105 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R107 | 1 | 130 Ω ±5% resistor (0603) |
+| R108 | 1 | 100 Ω ±5% resistor (0603) |
+| R109-R113 | 0 | Not installed, resistor (0603), short PCB trace |
+| SW1 | 1 | Momentary pushbutton switch |
+| U1 | 1 | 9-port I 2 C GPIO (16-pin TQFN) Maxim MAX7302ATE+ |
 
 ## MAX7302 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| U101          |     1 | 2.5V LDO regulator (5-pin SC70-5) Maxim MAX8511EXK25+         |
-| U102          |     1 | 3.3V LDO regulator (5-pin SC70-5) Maxim MAX8511EXK33+         |
-| U103          |     1 | Microcontroller (68-pinQFN-EP) MaximMAXQ2000-RAX+             |
-| U104          |     1 | USB-to-UART converter (32-pin TQFP) FTDI FT232BL              |
-| U105          |     1 | 93C46 type 3-wire EEPROM (8-pin SO-8) Atmel AT93C46A-10SU-2.7 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U101 | 1 | 2.5V LDO regulator (5-pin SC70-5) Maxim MAX8511EXK25+ |
+| U102 | 1 | 3.3V LDO regulator (5-pin SC70-5) Maxim MAX8511EXK33+ |
+| U103 | 1 | Microcontroller (68-pinQFN-EP) MaximMAXQ2000-RAX+ |
+| U104 | 1 | USB-to-UART converter (32-pin TQFP) FTDI FT232BL |
+| U105 | 1 | 93C46 type 3-wire EEPROM (8-pin SO-8) Atmel AT93C46A-10SU-2.7 |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE                 |
-|-----------------------|--------------|-------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com          |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX7302 when contacting these component suppliers.
 
@@ -101,23 +101,23 @@ Note: In  the  following  sections, software-related items are identified by bol
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| Y101          |     1 | 6MHz crystal (HCM49) Hong Kong X'tals Ltd. SSL6000000E18FAF  |
-| Y102          |     1 | 16MHz crystal (HCM49) Hong Kong X'tals Ltd. SSM1600000E18FAF |
-| -             |    15 | Shunts                                                       |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                            |
-| -             |     1 | PCB: MAX7302 Evaluation Kit+                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y101 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals Ltd. SSL6000000E18FAF |
+| Y102 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals Ltd. SSM1600000E18FAF |
+| - | 15 | Shunts |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 1 | PCB: MAX7302 Evaluation Kit+ |
 
 ## MAX7302 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX7302.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX7302.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 - 4) Connect the USB cable from the PC to the EV kit board. A Building Driver Database window will pop up in addition to a New Hardware Found message when installing the USB driver for the first time. If you do not see a window that is similar to the one described above after 30 seconds, remove the USB cable from the board and reconnect it. Administrator privileges are required to install the USB device driver on Windows.
 - 5) Follow the directions of the Add New Hardware Wizard to  install  the  USB  device driver. Choose the Search for the best driver for your device option. Specify the location of the device driver to be C:\Program Files\MAX7302 (default installation directory) using the Browse button. During device driver installation, Windows may show a warning message indicating that the device driver Maxim uses does not contain a digital signature. This is not an error condition and it is safe to proceed with installation. Refer to the USB\_Driver\_Help.PDF document for additional information.
@@ -260,22 +260,22 @@ To use the MAX7302 EV kit with a user-supplied I 2 C interface,  connect SDA, SC
 
 ## Table 1. MAX7302 EV Kit Jumper Descriptions
 
-| JUMPER       | SHUNT POSITION   | DESCRIPTION                                                   |
-|--------------|------------------|---------------------------------------------------------------|
-| JU1-JU9      | 1-2*             | Ports P1-P9 use preconfigured settings on the EV kit.         |
-| JU1-JU9      | Open             | Ports P1-P9 input or output connected through the P1-P9 pads. |
-| JU10         | 1-2*             | AD0 connected to VDD. Slave address is 0x9A.                  |
-| JU10         | 1-3              | AD0 connected to GND. Slave address is 0x98.                  |
-| JU10         | 1-4              | AD0 connected to SCL. Slave address is 0x9C.                  |
-| JU10         | 1-5              | AD0 connected to SDA. Slave address is 0x9E.                  |
-| JU11         | 1-2*             | VLED connected to VUSB (5V).                                  |
-| JU11         | Open             | VLED applied externally through the VLED pad.                 |
-| JU12         | 1-2*             | VDD connected to the on-board 3.3V power supply.              |
-| JU12         | Open             | VDD applied externally through the VDD pad.                   |
-| JU13         | 1-2*             | VLA connected to VUSB (5V).                                   |
-| JU13         | Open             | VLA applied externally through the VLA pad.                   |
-| JU101, JU102 | 1-2*             | On-board I 2 C master is connected to the MAX7302.            |
-| JU101, JU102 | Open             | User-supplied I 2 C master is connected to the MAX7302.       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1-JU9 | 1-2* | Ports P1-P9 use preconfigured settings on the EV kit. |
+| JU1-JU9 | Open | Ports P1-P9 input or output connected through the P1-P9 pads. |
+| JU10 | 1-2* | AD0 connected to VDD. Slave address is 0x9A. |
+| JU10 | 1-3 | AD0 connected to GND. Slave address is 0x98. |
+| JU10 | 1-4 | AD0 connected to SCL. Slave address is 0x9C. |
+| JU10 | 1-5 | AD0 connected to SDA. Slave address is 0x9E. |
+| JU11 | 1-2* | VLED connected to VUSB (5V). |
+| JU11 | Open | VLED applied externally through the VLED pad. |
+| JU12 | 1-2* | VDD connected to the on-board 3.3V power supply. |
+| JU12 | Open | VDD applied externally through the VDD pad. |
+| JU13 | 1-2* | VLA connected to VUSB (5V). |
+| JU13 | Open | VLA applied externally through the VLA pad. |
+| JU101, JU102 | 1-2* | On-board I 2 C master is connected to the MAX7302. |
+| JU101, JU102 | Open | User-supplied I 2 C master is connected to the MAX7302. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

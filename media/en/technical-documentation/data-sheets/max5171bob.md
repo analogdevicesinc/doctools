@@ -221,23 +221,23 @@ MAX5171 > 4 code=0x3fff CODE_LOAD dacCodeLsbs=16383 SPI MOSI-> 0x7F 0xFF MISO<- 
 
 ## MAX5171 Breakout Board
 
-| +PASS                                                                                                                                                                                                                                                    | MAX5171.VoltageOfCode(0x3ffd) expect 2.499542                                                                                                                                                                                                            |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| +PASS                                                                                                                                                                                                                                                    | MAX5171.VoltageOfCode(0x3ffc) expect 2.499390                                                                                                                                                                                                            |
-| +PASS                                                                                                                                                                                                                                                    | MAX5171.VoltageOfCode(0x2001) expect 1.250153                                                                                                                                                                                                            |
-| +PASS                                                                                                                                                                                                                                                    | MAX5171.VoltageOfCode(0x2000) expect 1.250000                                                                                                                                                                                                            |
-| +PASS                                                                                                                                                                                                                                                    | MAX5171.VoltageOfCode(0x1fff) expect 1.249847                                                                                                                                                                                                            |
-| +PASS                                                                                                                                                                                                                                                    | MAX5171.VoltageOfCode(0x1ffe) expect 1.249695                                                                                                                                                                                                            |
-| +PASS                                                                                                                                                                                                                                                    | MAX5171.VoltageOfCode(0x3) expect 0.000458                                                                                                                                                                                                               |
-| +PASS                                                                                                                                                                                                                                                    | MAX5171.VoltageOfCode(0x2) expect 0.000305                                                                                                                                                                                                               |
-| +PASS                                                                                                                                                                                                                                                    | MAX5171.VoltageOfCode(0x1) expect 0.000153                                                                                                                                                                                                               |
-| +PASS                                                                                                                                                                                                                                                    | MAX5171.VoltageOfCode(0x0) expect 0.000000                                                                                                                                                                                                               |
-| +PASS                                                                                                                                                                                                                                                    | MAX5171.VRef expect 2.500000 100.0% of full scale REF(2.50V) = 2.50V Jumper FB=1-2 SPI MOSI-> 0x7F 0xFF MISO<- 0xE0 0x00                                                                                                                                 |
-| +PASS                                                                                                                                                                                                                                                    | AIN0 = 41.740% = 2.504V expect 2.500000 +/- 0.050000 0.0% of full scale REF(2.50V) = 0.000V SPI MOSI-> 0x40 0x00 MISO<- 0x7F 0xFF                                                                                                                        |
-| +PASS                                                                                                                                                                                                                                                    | AIN0 = 0.391% = 0.023V expect 0.000000 +/- 0.050000 50.0% of full scale REF(2.50V) = 1.25V SPI MOSI-> 0x5F 0xFF MISO<- 0x40 0x00                                                                                                                         |
-| +PASS AIN0 = 21.017% = 1.261V expect 1.250000 +/- 0.050000 SPI MOSI-> 0xE8 0x00 MISO<- 0x5F 0xFF +PASS UPO signal=1 UPO_pin is high after MAX5171 UPO_HIGH command SPI MOSI-> 0xE0 0x00 MISO<- 0xE8 0x00                                                 | +PASS AIN0 = 21.017% = 1.261V expect 1.250000 +/- 0.050000 SPI MOSI-> 0xE8 0x00 MISO<- 0x5F 0xFF +PASS UPO signal=1 UPO_pin is high after MAX5171 UPO_HIGH command SPI MOSI-> 0xE0 0x00 MISO<- 0xE8 0x00                                                 |
+| +PASS | MAX5171.VoltageOfCode(0x3ffd) expect 2.499542 |
+| - | - |
+| +PASS | MAX5171.VoltageOfCode(0x3ffc) expect 2.499390 |
+| +PASS | MAX5171.VoltageOfCode(0x2001) expect 1.250153 |
+| +PASS | MAX5171.VoltageOfCode(0x2000) expect 1.250000 |
+| +PASS | MAX5171.VoltageOfCode(0x1fff) expect 1.249847 |
+| +PASS | MAX5171.VoltageOfCode(0x1ffe) expect 1.249695 |
+| +PASS | MAX5171.VoltageOfCode(0x3) expect 0.000458 |
+| +PASS | MAX5171.VoltageOfCode(0x2) expect 0.000305 |
+| +PASS | MAX5171.VoltageOfCode(0x1) expect 0.000153 |
+| +PASS | MAX5171.VoltageOfCode(0x0) expect 0.000000 |
+| +PASS | MAX5171.VRef expect 2.500000 100.0% of full scale REF(2.50V) = 2.50V Jumper FB=1-2 SPI MOSI-> 0x7F 0xFF MISO<- 0xE0 0x00 |
+| +PASS | AIN0 = 41.740% = 2.504V expect 2.500000 +/- 0.050000 0.0% of full scale REF(2.50V) = 0.000V SPI MOSI-> 0x40 0x00 MISO<- 0x7F 0xFF |
+| +PASS | AIN0 = 0.391% = 0.023V expect 0.000000 +/- 0.050000 50.0% of full scale REF(2.50V) = 1.25V SPI MOSI-> 0x5F 0xFF MISO<- 0x40 0x00 |
+| +PASS AIN0 = 21.017% = 1.261V expect 1.250000 +/- 0.050000 SPI MOSI-> 0xE8 0x00 MISO<- 0x5F 0xFF +PASS UPO signal=1 UPO_pin is high after MAX5171 UPO_HIGH command SPI MOSI-> 0xE0 0x00 MISO<- 0xE8 0x00 | +PASS AIN0 = 21.017% = 1.261V expect 1.250000 +/- 0.050000 SPI MOSI-> 0xE8 0x00 MISO<- 0x5F 0xFF +PASS UPO signal=1 UPO_pin is high after MAX5171 UPO_HIGH command SPI MOSI-> 0xE0 0x00 MISO<- 0xE8 0x00 |
 | !WARN expected UPO signal=0 UPO_pin is low after MAX5171 UPO_LOW command, but got actual UPO=1, missing UPO connections? SPI MOSI-> 0xE8 0x00 MISO<- 0xE0 0x00 +PASS UPO signal=1 UPO_pin is high after MAX5171 UPO_HIGH command Summary: 30 PASS 0 FAIL | !WARN expected UPO signal=0 UPO_pin is low after MAX5171 UPO_LOW command, but got actual UPO=1, missing UPO connections? SPI MOSI-> 0xE8 0x00 MISO<- 0xE0 0x00 +PASS UPO signal=1 UPO_pin is high after MAX5171 UPO_HIGH command Summary: 30 PASS 0 FAIL |
-| MAX5171 >                                                                                                                                                                                                                                                | MAX5171 >                                                                                                                                                                                                                                                |
+| MAX5171 > | MAX5171 > |
 
 ## Detailed Description of Hardware
 
@@ -267,22 +267,22 @@ To  drive  an  output  in  the  range  0  to  2.5V  with  minimal component  cou
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | STATE      | FUNCTION                                                                                                          |
-|----------|------------|-------------------------------------------------------------------------------------------------------------------|
-| PDL      | 1-2*       | PDL = logic-high: shutdown function is allowed.                                                                   |
-| PDL      | 2-3        | PDL = logic-low: shutdown function is disabled.                                                                   |
-| RS       | 1-2        | RS = logic-high: output will be midscale at reset.                                                                |
-| RS       | 2-3*       | RS = logic-low: output will be zero at reset.                                                                     |
-| SHDN     | 1-2        | SHDN = logic-high: MAX5171 is shut down.                                                                          |
-| SHDN     | 2-3*       | SHDN = logic-low: normal operation.                                                                               |
-| FB       | 1-2* (BIP) | Bipolar output configuration (+5V/-5V): connect positive terminal of load to FORCE_BIP and SENSE_BIP test points. |
-| FB       | 2-3 (UNI)  | Unipolar output configuration (+5V): connect positive terminal of load to FORCE_UNI and SENSE_UNI test points.    |
-| J7       | 1-2*       | Analog reference REF connects to Arduino pin A1                                                                   |
-| J6       | 1-2*       | Analog output OUT connects to Arduino pin A0                                                                      |
-| J4       | 1-2*       | VDD supply is driven by Arduino IOREF supply                                                                      |
-| J8       | 1-2*       | User-programmable output UPO connects to Arduino pin D2                                                           |
-| J1       | 1-2*       | 2.5V reference force/sense connection point                                                                       |
-| J5       | 1-2*       | 2.5V reference drives MAX5171 REF input                                                                           |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| PDL | 1-2* | PDL = logic-high: shutdown function is allowed. |
+| PDL | 2-3 | PDL = logic-low: shutdown function is disabled. |
+| RS | 1-2 | RS = logic-high: output will be midscale at reset. |
+| RS | 2-3* | RS = logic-low: output will be zero at reset. |
+| SHDN | 1-2 | SHDN = logic-high: MAX5171 is shut down. |
+| SHDN | 2-3* | SHDN = logic-low: normal operation. |
+| FB | 1-2* (BIP) | Bipolar output configuration (+5V/-5V): connect positive terminal of load to FORCE_BIP and SENSE_BIP test points. |
+| FB | 2-3 (UNI) | Unipolar output configuration (+5V): connect positive terminal of load to FORCE_UNI and SENSE_UNI test points. |
+| J7 | 1-2* | Analog reference REF connects to Arduino pin A1 |
+| J6 | 1-2* | Analog output OUT connects to Arduino pin A0 |
+| J4 | 1-2* | VDD supply is driven by Arduino IOREF supply |
+| J8 | 1-2* | User-programmable output UPO connects to Arduino pin D2 |
+| J1 | 1-2* | 2.5V reference force/sense connection point |
+| J5 | 1-2* | 2.5V reference drives MAX5171 REF input |
 
 ## 14-Bit Force/Sense DAC
 
@@ -294,8 +294,8 @@ The  MAX5173  is  the  pin-compatible  low-voltage  version  of  MAX5171,  speci
 
 ## Ordering Information
 
-| PART        | TYPE           |
-|-------------|----------------|
+| PART | TYPE |
+| - | - |
 | MAX5171BOB# | Breakout Board |
 
 #Denotes RoHS compliance.
@@ -304,31 +304,31 @@ The  MAX5173  is  the  pin-compatible  low-voltage  version  of  MAX5171,  speci
 
 ## MAX5171 Breakout Board Bill of Materials
 
-|   ITEM | REF_DES              | DNI/DNP   |   QTY | MFGPART #                                                                           | MANUFACTURER                                    | VALUE             | DESCRIPTION                                                                                                             |
-|--------|----------------------|-----------|-------|-------------------------------------------------------------------------------------|-------------------------------------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------|
-|      1 | -5V                  | -         |     1 | 5119                                                                                | KEYSTONE                                        | N/A               | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; PURPLE;PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      2 | 5V0                  | -         |     1 | 5000                                                                                | KEYSTONE                                        | N/A               | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; RED;PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;    |
-|      3 | C1-C3, C5, C6, C10   | -         |     6 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA; TAIYO YUDEN; AVX;MURATA           | 0.1µF             | CAPACITOR;SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R                              |
-|      4 | C4, C8               | -         |     2 | C1608X5R1A106K080AC                                                                 | TDK                                             | 10µF              | CAPACITOR;SMT (0603); CERAMIC CHIP; 10µF; 10V; TOL = 10%; MODEL = ; TG = -55° C TO +85° C; TC = X5R                     |
-|      5 | C7                   | -         |     1 | C1608X5R1E225K; TMK107ABJ225KA; TMK107BJ225KA; GRM188R61E225KA12                    | TDK; TAIYO YUDEN; TAIYO YUDEN; MURATA           | 2.2µF             | CAPACITOR;SMT (0603); CERAMIC CHIP; 2.2µF; 25V; TOL = 10%;MODEL = ; TG = -55° C TO +85° C; TC = X5R                     |
-|      6 | C11                  | -         |     1 | C0603C475K8PAC; LMK107BJ475KA; CGB3B1X5R1A475K; C1608X5R1A475K080AC; CL10A475KP8NNN | KEMET; TAIYO YUDEN; TDK;TDK; SAMSUNGELECTRONICS | 4.7µF             | CAPACITOR;SMT (0603); CERAMIC CHIP; 4.7µF; 10V; TOL = 10%; TG = -55° C TO +85° C; TC = X5R                              |
-|      7 | FB, PDL, RS,SHDN     | -         |     4 | PEC03SAAN                                                                           | SULLINS                                         | PEC03SAAN         | CONNECTOR; MALE;THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                |
-|      8 | FORCE_BIP, FORCE_UNI | -         |     2 | 5003                                                                                | KEYSTONE                                        | N/A               | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; ORANGE;PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|      9 | GND                  | -         |     1 | 5001                                                                                | KEYSTONE                                        | N/A               | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; BLACK;PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;  |
-|     10 | J2, J3               | -         |     2 | PEC08SAAN                                                                           | SULLINS ELECTRONICS CORP.                       | PEC08SAAN         | CONNECTOR; MALE;THROUGH HOLE; .100IN CONTACT CENTER; MALE BREAKAWAY HEADER ; STRAIGHT; 8PINS                            |
-|     11 | J9                   | -         |     1 | SSQ-106-03-G-S                                                                      | SAMTEC                                          | SSQ-106-03-G-S    | CONNECTOR; MALE;THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET ; STRAIGHT; 6PINS                                        |
-|     12 | J10, J12             | -         |     2 | SSQ-108-03-G-S                                                                      | SAMTEC                                          | SSQ-108-03-G-S    | CONNECTOR; FEMALE;THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS                                                  |
-|     13 | J11                  | -         |     1 | SSQ-110-03-G-S                                                                      | SAMTEC                                          | SSQ-110-03-G-S    | CONNECTOR; FEMALE;THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS                                                 |
-|     14 | J21                  | -         |     1 | TSW-106-08-S-D-RA                                                                   | SAMTEC                                          | TSW-106-08-S-D-RA | CONNECTOR;THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS                                                                 |
-|     15 | R1-R4                | -         |     4 | CRCW060310K0FK; ERJ-3EKF1002                                                        | VISHAY DALE; PANASONIC                          | 10K               | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                      |
-|     16 | SENSE_BIP, SENSE_UNI | -         |     2 | 5002                                                                                | KEYSTONE                                        | N/A               | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; WHITE;PHOSPHOR BRONZE WIRE SILVER;               |
-|     17 | SU1-SU4              | -         |     4 | S1100-B;SX1100-B; STC02SYAN                                                         | KYCON;KYCON; SULLINS ELECTRONICS CORP.          | SX1100-B          | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT;PHOSPHOR BRONZE CONTACT = GOLD PLATED           |
-|     18 | U1                   | -         |     1 | MAX44260AXT+                                                                        | MAXIM                                           | MAX44260AXT+      | IC; OPAMP; 1.8V 15MHZ LOW-OFFSET, LOW-POWER, RAIL-TO-RAIL I/O OP AMP; SC70-6                                            |
-|     19 | U2                   | -         |     1 | MAX889SESA+                                                                         | MAXIM                                           | MAX889SESA+       | IC; VREG; 1MHZ SWITCHING FREQUENCY; HIGH-FREQUENCY; REGULATED; 0.2A; INVERTING CHARGE PUMP; NSOIC8 150MIL               |
-|     20 | U3                   | -         |     1 | MAX6126A25+                                                                         | MAXIM                                           | MAX6126A25+       | IC; VREF; ULTRA-HIGH PRECISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; UMAX8                                        |
-|     21 | U4                   | -         |     1 | MAX5171AEEE+                                                                        | MAXIM                                           | MAX5171AEEE+      | IC; DAC; LOW-POWER; SERIAL; 14-BIT DACS WITH FORCE/SENSE VOLTAGE OUTPUT; QSOP16 ;                                       |
-|     22 | UPO                  | -         |     1 | 5117                                                                                | KEYSTONE                                        | N/A               | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; BLUE;PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-|     23 | PCB                  | -         |     1 | 5171_ARDUINO_DEMO_A                                                                 | MAXIM                                           | PCB               | PCB:5171_ARDUINO_DEMO_A                                                                                                 |
+| ITEM | REF_DES | DNI/DNP | QTY | MFGPART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | -5V | - | 1 | 5119 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; PURPLE;PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 2 | 5V0 | - | 1 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; RED;PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 3 | C1-C3, C5, C6, C10 | - | 6 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO;MURATA; TAIYO YUDEN; AVX;MURATA | 0.1µF | CAPACITOR;SMT (0603); CERAMIC CHIP; 0.1µF; 100V; TOL = 10%; TG = -55°C TO +125°C; TC = X7R |
+| 4 | C4, C8 | - | 2 | C1608X5R1A106K080AC | TDK | 10µF | CAPACITOR;SMT (0603); CERAMIC CHIP; 10µF; 10V; TOL = 10%; MODEL = ; TG = -55° C TO +85° C; TC = X5R |
+| 5 | C7 | - | 1 | C1608X5R1E225K; TMK107ABJ225KA; TMK107BJ225KA; GRM188R61E225KA12 | TDK; TAIYO YUDEN; TAIYO YUDEN; MURATA | 2.2µF | CAPACITOR;SMT (0603); CERAMIC CHIP; 2.2µF; 25V; TOL = 10%;MODEL = ; TG = -55° C TO +85° C; TC = X5R |
+| 6 | C11 | - | 1 | C0603C475K8PAC; LMK107BJ475KA; CGB3B1X5R1A475K; C1608X5R1A475K080AC; CL10A475KP8NNN | KEMET; TAIYO YUDEN; TDK;TDK; SAMSUNGELECTRONICS | 4.7µF | CAPACITOR;SMT (0603); CERAMIC CHIP; 4.7µF; 10V; TOL = 10%; TG = -55° C TO +85° C; TC = X5R |
+| 7 | FB, PDL, RS,SHDN | - | 4 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE;THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 8 | FORCE_BIP, FORCE_UNI | - | 2 | 5003 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; ORANGE;PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 9 | GND | - | 1 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; BLACK;PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 10 | J2, J3 | - | 2 | PEC08SAAN | SULLINS ELECTRONICS CORP. | PEC08SAAN | CONNECTOR; MALE;THROUGH HOLE; .100IN CONTACT CENTER; MALE BREAKAWAY HEADER ; STRAIGHT; 8PINS |
+| 11 | J9 | - | 1 | SSQ-106-03-G-S | SAMTEC | SSQ-106-03-G-S | CONNECTOR; MALE;THROUGH HOLE; THROUGH-HOLE .025 SQ POST SOCKET ; STRAIGHT; 6PINS |
+| 12 | J10, J12 | - | 2 | SSQ-108-03-G-S | SAMTEC | SSQ-108-03-G-S | CONNECTOR; FEMALE;THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS |
+| 13 | J11 | - | 1 | SSQ-110-03-G-S | SAMTEC | SSQ-110-03-G-S | CONNECTOR; FEMALE;THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS |
+| 14 | J21 | - | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR;THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS |
+| 15 | R1-R4 | - | 4 | CRCW060310K0FK; ERJ-3EKF1002 | VISHAY DALE; PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
+| 16 | SENSE_BIP, SENSE_UNI | - | 2 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; WHITE;PHOSPHOR BRONZE WIRE SILVER; |
+| 17 | SU1-SU4 | - | 4 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT;PHOSPHOR BRONZE CONTACT = GOLD PLATED |
+| 18 | U1 | - | 1 | MAX44260AXT+ | MAXIM | MAX44260AXT+ | IC; OPAMP; 1.8V 15MHZ LOW-OFFSET, LOW-POWER, RAIL-TO-RAIL I/O OP AMP; SC70-6 |
+| 19 | U2 | - | 1 | MAX889SESA+ | MAXIM | MAX889SESA+ | IC; VREG; 1MHZ SWITCHING FREQUENCY; HIGH-FREQUENCY; REGULATED; 0.2A; INVERTING CHARGE PUMP; NSOIC8 150MIL |
+| 20 | U3 | - | 1 | MAX6126A25+ | MAXIM | MAX6126A25+ | IC; VREF; ULTRA-HIGH PRECISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; UMAX8 |
+| 21 | U4 | - | 1 | MAX5171AEEE+ | MAXIM | MAX5171AEEE+ | IC; DAC; LOW-POWER; SERIAL; 14-BIT DACS WITH FORCE/SENSE VOLTAGE OUTPUT; QSOP16 ; |
+| 22 | UPO | - | 1 | 5117 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN;BOARD HOLE = 0.04IN; BLUE;PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 23 | PCB | - | 1 | 5171_ARDUINO_DEMO_A | MAXIM | PCB | PCB:5171_ARDUINO_DEMO_A |
 
 ## MAX5171 Breakout Board Schematic Diagram
 
@@ -372,9 +372,9 @@ MAX5171 Breakout Board PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 11/20           | Release for market intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/20 | Release for market intro | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

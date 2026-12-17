@@ -9,20 +9,20 @@ The EV kit can be used to evaluate the MAX9717A/B/C/D. To  evaluate  the  MAX971
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
-| C2            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
-| C3            |     1 | 0.47µF ±20%, 10V tantalum capacitor (0402) AVX TACK474M010      |
-| C4            |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K   |
-| C5            |     1 | 10µF ±20%, 6.3V tantalum capacitor (A case) AVX TAJA106M006     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C2 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
+| C3 | 1 | 0.47µF ±20%, 10V tantalum capacitor (0402) AVX TACK474M010 |
+| C4 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K |
+| C5 | 1 | 10µF ±20%, 6.3V tantalum capacitor (A case) AVX TAJA106M006 |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE               |
-|-----------------|--------------|-----------------------|
-| AVX Corporation | 843-946-0238 | www.avxcorp.com       |
-| TDK Corp.       | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -44,23 +44,23 @@ Indicate that you are using the MAX9716/MAX9717 when contacting these component 
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9716EVKIT# | EV Kit |
 
 Note: To evaluate the MAX9717A/B/C/D, request a MAX9717AETA/MAX9717BETA/MAX9717CETA/MAX9717DETA free sample with the MAX9716 EV kit.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| JU1           |     1 | 4-pin header                                    |
-| JU2           |     1 | 3-pin header                                    |
-| OUT           |     1 | 3.5mm SMT stereo headphone jack                 |
-| R1, R2        |     2 | 10kΩ ±1% resistors (0603)                       |
-| U1            |     1 | Audio power amplifier Maxim MAX9716ETA (8 TDFN) |
-| U2            |     0 | Not installed, MAX9716EUA (8 µMAX ®)            |
-| U3            |     0 | Not installed, MAX9716EBL (9 UCSP™)             |
-| -             |     2 | Shunts                                          |
-| -             |     1 | PCB: MAX9716/7 EVALUATION KIT                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 4-pin header |
+| JU2 | 1 | 3-pin header |
+| OUT | 1 | 3.5mm SMT stereo headphone jack |
+| R1, R2 | 2 | 10kΩ ±1% resistors (0603) |
+| U1 | 1 | Audio power amplifier Maxim MAX9716ETA (8 TDFN) |
+| U2 | 0 | Not installed, MAX9716EUA (8 µMAX ®) |
+| U3 | 0 | Not installed, MAX9716EBL (9 UCSP™) |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX9716/7 EVALUATION KIT |
 
 μMAX is a registered trademark and UCSP is a trademark of Maxim Integrated Products, Inc.
 
@@ -86,18 +86,18 @@ The MAX9716 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Table 1. JU1 Functions
 
-| JU1 SHUNT POSITION     | IN+ PIN (MAX9716)   | BTL /SE PIN (MAX9717)                     |
-|------------------------|---------------------|-------------------------------------------|
-| Pins 1 and 2           | Not allowed         | BTL /SE = V CC , single-ended output mode |
-| Pins 1 and 3 (default) | IN+ = BIAS          | Not allowed                               |
-| Pins 1 and 4           | Not allowed         | BTL /SE = GND, BTL output mode            |
+| JU1 SHUNT POSITION | IN+ PIN (MAX9716) | BTL /SE PIN (MAX9717) |
+| - | - | - |
+| Pins 1 and 2 | Not allowed | BTL /SE = V CC , single-ended output mode |
+| Pins 1 and 3 (default) | IN+ = BIAS | Not allowed |
+| Pins 1 and 4 | Not allowed | BTL /SE = GND, BTL output mode |
 
 ## Table 2. JU2 Functions
 
-| JU2 SHUNT POSITION     | SHDN PIN          | EV KIT OUTPUT   |
-|------------------------|-------------------|-----------------|
-| Pins 1 and 2 (default) | Connected to V CC | Enabled         |
-| Pins 2 and 3           | Connected to GND  | Disabled        |
+| JU2 SHUNT POSITION | SHDN PIN | EV KIT OUTPUT |
+| - | - | - |
+| Pins 1 and 2 (default) | Connected to V CC | Enabled |
+| Pins 2 and 3 | Connected to GND | Disabled |
 
 ## Evaluates: MAX9716/MAX9717A/B/C/D
 
@@ -149,11 +149,11 @@ Figure 4. MAX9716 EV Kit PC Board Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                        | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------|-----------------|
-|                 0 | 3/04            | Initial release                    | -               |
-|                 1 | 8/09            | Updated figures                    | 3, 4            |
-|                 2 | 10/20           | Updated Ordering Information table | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/04 | Initial release | - |
+| 1 | 8/09 | Updated figures | 3, 4 |
+| 2 | 10/20 | Updated Ordering Information table | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

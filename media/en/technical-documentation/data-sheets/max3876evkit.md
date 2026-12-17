@@ -7,23 +7,23 @@ The MAX3876 EV kit comes configured for +3.3V operation and consumes approximate
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
 
 Note: Please indicate that you are using the MAX3876 when contacting this component supplier.
 
-| DESIGNATION                       |   QTY | DESCRIPTION                             |
-|-----------------------------------|-------|-----------------------------------------|
-| C1-C6, C14-C18, C21-C26, C29, C30 |    19 | 0.1µF, 10V min ceramic capaci- tors     |
-| C7-C11                            |     5 | Open                                    |
-| C12                               |     1 | 1µF, 10V min X7R ceramic capacitor      |
-| C19                               |     1 | 33µF ±20%, 10V min tantalum capacitor   |
-| C20                               |     1 | 2.2µF, 10V min ceramic capaci- tor      |
-| D1                                |     1 | Red LED                                 |
-| L1, L2, L3                        |     3 | 56nH inductors Coilcraft 0805HS-560TKBC |
-| R1                                |     1 | 392 Ω ±1% resistor                      |
-| R10, R13, R17, R21                |     4 | Open                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6, C14-C18, C21-C26, C29, C30 | 19 | 0.1µF, 10V min ceramic capaci- tors |
+| C7-C11 | 5 | Open |
+| C12 | 1 | 1µF, 10V min X7R ceramic capacitor |
+| C19 | 1 | 33µF ±20%, 10V min tantalum capacitor |
+| C20 | 1 | 2.2µF, 10V min ceramic capaci- tor |
+| D1 | 1 | Red LED |
+| L1, L2, L3 | 3 | 56nH inductors Coilcraft 0805HS-560TKBC |
+| R1 | 1 | 392 Ω ±1% resistor |
+| R10, R13, R17, R21 | 4 | Open |
 
 <!-- image -->
 
@@ -36,22 +36,22 @@ Note: Please indicate that you are using the MAX3876 when contacting this compon
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3876EVKIT | -40°C to +85°C | 5mm 32 TQFP  |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3876EVKIT | -40°C to +85°C | 5mm 32 TQFP |
 
 ## Component List
 
-| DESIGNATION                                          |   QTY | DESCRIPTION                  |
-|------------------------------------------------------|-------|------------------------------|
-| R25, R28                                             |     2 | 0 Ω ±5% resistors            |
-| LOL , GND, +3.3V                                     |     3 | Test points                  |
-| JP10                                                 |     1 | 3-pin header (0.1in centers) |
-| None                                                 |     2 | Shunts                       |
-| SDI+, SDI-, SLBI+, SLBI-, SCLKO+, SCLKO-, SDO+, SDO- |     8 | Edge-mount SMA connectors    |
-| U1                                                   |     1 | MAX3876EHJ (5mm 32-pin TQFP) |
-| None                                                 |     1 | MAX3876 evaluation kit       |
-| None                                                 |     1 | MAX3876 data sheet           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R25, R28 | 2 | 0 Ω ±5% resistors |
+| LOL , GND, +3.3V | 3 | Test points |
+| JP10 | 1 | 3-pin header (0.1in centers) |
+| None | 2 | Shunts |
+| SDI+, SDI-, SLBI+, SLBI-, SCLKO+, SCLKO-, SDO+, SDO- | 8 | Edge-mount SMA connectors |
+| U1 | 1 | MAX3876EHJ (5mm 32-pin TQFP) |
+| None | 1 | MAX3876 evaluation kit |
+| None | 1 | MAX3876 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -95,10 +95,10 @@ The MAX3876's performance can be greatly affected by circuit board layout and de
 
 ## Table 1. Jumpers and Test Points
 
-| NAME   | TYPE       | DESCRIPTION                                                                                                                     | NORMAL POSITION   |
-|--------|------------|---------------------------------------------------------------------------------------------------------------------------------|-------------------|
-| JP10   | 3-Pin      | Used to select between the serial data input (labeled SDI EN) and the system loopback function (labeled SLBI EN) of the MAX3876 | -                 |
-| LOL    | Test Point | Used to monitor LOL voltage level                                                                                               | -                 |
+| NAME | TYPE | DESCRIPTION | NORMAL POSITION |
+| - | - | - | - |
+| JP10 | 3-Pin | Used to select between the serial data input (labeled SDI EN) and the system loopback function (labeled SLBI EN) of the MAX3876 | - |
+| LOL | Test Point | Used to monitor LOL voltage level | - |
 
 <!-- image -->
 

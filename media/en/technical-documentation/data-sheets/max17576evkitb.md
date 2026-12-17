@@ -78,11 +78,11 @@ The  MAX17576  offers  an  Enable  and  adjustable  input undervoltage lockout f
 
 ## Table 1. Converter EN/UVLO Jumper (JU1) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17576_ OUTPUT                                        |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| 1-2              | Connected to VIN                                           | Enabled                                                 |
-| Not installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 2-3              | Connected to SGND                                          | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17576_ OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VIN | Enabled |
+| Not installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
@@ -110,11 +110,11 @@ The EV kit provides a RESET PCB pad to monitor the status of the converter. RESE
 
 ## Table 2. MODE Selection Jumper (JU2) Settings
 
-| SHUNT POSITION   | MODE/SYNC PIN     | MAX17576_ MODE        |
-|------------------|-------------------|-----------------------|
-| Not installed    | Unconnected       | PFM mode of operation |
-| 2-3*             | Connected to SGND | PWM mode of operation |
-| 1-2              | Connected to V CC | DCM mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MAX17576_ MODE |
+| - | - | - |
+| Not installed | Unconnected | PFM mode of operation |
+| 2-3* | Connected to SGND | PWM mode of operation |
+| 1-2 | Connected to V CC | DCM mode of operation |
 
 * Default position.
 
@@ -224,20 +224,20 @@ CIN7 = CIN9 = 4.7μF/100V/X7R/1206, L1 = 22uH
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE           |
-|------------------|-------------------|
-| Coilcraft, Inc.  | www.coilcraft.com |
-| Murata Americas  | www.murata.com    |
-| Panasonic Corp.  | www.panasonic.com |
-| TDK Corp.        | www.tdk.com       |
-| Taiyo yuden Corp | www.ty-top.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| TDK Corp. | www.tdk.com |
+| Taiyo yuden Corp | www.ty-top.com |
 
 Note: Indicate that you are using the MAX17576 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17576EVKITB# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -252,43 +252,43 @@ TUV Rheinland Final\_ScanV
 
 ## MAX17576EVKITB# Bill of Materials
 
-|   S.No | Designator       | Description                                                           |   Quantity | Manufacturer Part Number      |
-|--------|------------------|-----------------------------------------------------------------------|------------|-------------------------------|
-|      1 | C2, C3           | 0.1µF±10%; 16V; X7R; Ceramic Capacitor (0402)                         |          2 | MURATA GRM155R71C104KA88      |
-|      2 | C4               | 2.2µF± 10%; 10V; X7R; Ceramic Capacitor (0603)                        |          1 | MURATA GRM188R71A225KE15      |
-|      3 | C5               | 5600pF± 10%; 25V; X7R; Ceramic Capacitor (0603)                       |          1 | MURATA GRM1555C1H562GE01      |
-|      4 | CIN1, CIN10, CO7 | 150pF± 10%; 100V; COG; Ceramic Capacitor (0402)                       |          3 | TDK C1005C0G2A151J050BA       |
-|      5 | CIN2, CIN3, CIN5 | 4.7µF± 10%; 100V; X7R; Ceramic Capacitor (1206)                       |          3 | MURATA GRM31CZ72A475KE11      |
-|      6 | CIN6             | 68µF± 20%; 100V; Aluminum-Electrolytic Capacitor                      |          1 | PANASONIC EEV-FK2A680Q        |
-|      7 | CIN11            | 0.1µF±10%; 100V; X7R; Ceramic Capacitor (0603)                        |          1 | TAIYO YUDEN HMK107B7104KA     |
-|      8 | CO1              | 22µF± 20%; 25V; X7R; Ceramic Capacitor (1210)                         |          1 | MURATA GRM32ER71E226ME15      |
-|      9 | CO2              | 47µF± 20%; 10V; X7R; Ceramic Capacitor (1210)                         |          1 | MURATA GRM32ER71A476ME15      |
-|     10 | CO6              | 0.1µF±10%; 50V; X7R; Ceramic Capacitor (0402)                         |          1 | TDK C1005X7R1H104K050BE       |
-|     11 | JU1, JU2         | 3-pin header (36-pin header 0.1' centers)                             |          2 | SULLINS PEC03SAAN             |
-|     12 | L3               | Inductor, 8.2μH, 9.9A (6.4mm x 6.6mm)                                 |          1 | COILCRAFT XAL6060-822ME       |
-|     13 | R1               | 3.32MΩ, ±1%, 1/10W, Resistor (0603)                                   |          1 |                               |
-|     14 | R2               | 787kΩ, ±1%, 1/10W, Resistor (0603)                                    |          1 |                               |
-|     15 | R3               | 59kΩ, ±1%, 1/16W, Resistor (0402)                                     |          1 |                               |
-|     16 | R4               | 143kΩ, ±1%, 1/16W, Resistor (0402)                                    |          1 |                               |
-|     17 | R5               | 10kΩ, ±1%, 1/16W, Resistor (0402)                                     |          1 |                               |
-|     18 | R6               | 31.6kΩ, ±1%, 1/16W, Resistor (0402)                                   |          1 |                               |
-|     19 | R7               | 4.7Ω, ±1%, 1/16W, Resistor (0402)                                     |          1 |                               |
-|     20 | SU1, SU2         | Shunt                                                                 |          2 | Sullins STC02SYAN             |
-|     21 | U1               | High-Efficiency, Synchronous Step-down DC-DC Converter (TQFN 4mmx5mm) |          1 | MAXIM INTEGRATED MAX17576ATG+ |
-|     22 | CIN7, CIN9       | OPTIONAL: 4.7μF ±10%, 100V, X7R, ceramic capacitor (1206)             |          2 | MURATA GRM31CZ72A475KE11      |
-|     23 | L1               | OPTIONAL: Inductor, 22μH, 2.2A (5mm x 5mm)                            |          1 | COILCRAFT XAL5050-223ME       |
-|     24 | CIN8             | OPEN: Capacitor (1210)                                                |          0 | N/A                           |
-|     25 | CO9              | OPEN: Capacitor (0603)                                                |          0 | N/A                           |
-|     26 | R7               | OPEN: Resistor (0402)                                                 |          0 | N/A                           |
-|     27 | C1, C6           | OPEN: Capacitor (0402)                                                |          0 | N/A                           |
-|     28 | CIN4, CO8        | OPEN: Capacitor (0603)                                                |          0 | N/A                           |
-|     29 | CO3-CO5          | OPEN: Capacitor (0805)                                                |          0 | N/A                           |
+| S.No | Designator | Description | Quantity | Manufacturer Part Number |
+| - | - | - | - | - |
+| 1 | C2, C3 | 0.1µF±10%; 16V; X7R; Ceramic Capacitor (0402) | 2 | MURATA GRM155R71C104KA88 |
+| 2 | C4 | 2.2µF± 10%; 10V; X7R; Ceramic Capacitor (0603) | 1 | MURATA GRM188R71A225KE15 |
+| 3 | C5 | 5600pF± 10%; 25V; X7R; Ceramic Capacitor (0603) | 1 | MURATA GRM1555C1H562GE01 |
+| 4 | CIN1, CIN10, CO7 | 150pF± 10%; 100V; COG; Ceramic Capacitor (0402) | 3 | TDK C1005C0G2A151J050BA |
+| 5 | CIN2, CIN3, CIN5 | 4.7µF± 10%; 100V; X7R; Ceramic Capacitor (1206) | 3 | MURATA GRM31CZ72A475KE11 |
+| 6 | CIN6 | 68µF± 20%; 100V; Aluminum-Electrolytic Capacitor | 1 | PANASONIC EEV-FK2A680Q |
+| 7 | CIN11 | 0.1µF±10%; 100V; X7R; Ceramic Capacitor (0603) | 1 | TAIYO YUDEN HMK107B7104KA |
+| 8 | CO1 | 22µF± 20%; 25V; X7R; Ceramic Capacitor (1210) | 1 | MURATA GRM32ER71E226ME15 |
+| 9 | CO2 | 47µF± 20%; 10V; X7R; Ceramic Capacitor (1210) | 1 | MURATA GRM32ER71A476ME15 |
+| 10 | CO6 | 0.1µF±10%; 50V; X7R; Ceramic Capacitor (0402) | 1 | TDK C1005X7R1H104K050BE |
+| 11 | JU1, JU2 | 3-pin header (36-pin header 0.1' centers) | 2 | SULLINS PEC03SAAN |
+| 12 | L3 | Inductor, 8.2μH, 9.9A (6.4mm x 6.6mm) | 1 | COILCRAFT XAL6060-822ME |
+| 13 | R1 | 3.32MΩ, ±1%, 1/10W, Resistor (0603) | 1 |  |
+| 14 | R2 | 787kΩ, ±1%, 1/10W, Resistor (0603) | 1 |  |
+| 15 | R3 | 59kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 16 | R4 | 143kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 17 | R5 | 10kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 18 | R6 | 31.6kΩ, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 19 | R7 | 4.7Ω, ±1%, 1/16W, Resistor (0402) | 1 |  |
+| 20 | SU1, SU2 | Shunt | 2 | Sullins STC02SYAN |
+| 21 | U1 | High-Efficiency, Synchronous Step-down DC-DC Converter (TQFN 4mmx5mm) | 1 | MAXIM INTEGRATED MAX17576ATG+ |
+| 22 | CIN7, CIN9 | OPTIONAL: 4.7μF ±10%, 100V, X7R, ceramic capacitor (1206) | 2 | MURATA GRM31CZ72A475KE11 |
+| 23 | L1 | OPTIONAL: Inductor, 22μH, 2.2A (5mm x 5mm) | 1 | COILCRAFT XAL5050-223ME |
+| 24 | CIN8 | OPEN: Capacitor (1210) | 0 | N/A |
+| 25 | CO9 | OPEN: Capacitor (0603) | 0 | N/A |
+| 26 | R7 | OPEN: Resistor (0402) | 0 | N/A |
+| 27 | C1, C6 | OPEN: Capacitor (0402) | 0 | N/A |
+| 28 | CIN4, CO8 | OPEN: Capacitor (0603) | 0 | N/A |
+| 29 | CO3-CO5 | OPEN: Capacitor (0805) | 0 | N/A |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| Jumper                 | Shunt Position         |
-| JU1                    | Open                   |
-| JU2                    | 2-3                    |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| Jumper | Shunt Position |
+| JU1 | Open |
+| JU2 | 2-3 |
 
 Evaluates: MAX17576
 
@@ -334,10 +334,10 @@ MAX17576 5V EV Kit-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 12/18           | Initial release                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  | -               |
-|                 1 | 9/20            | Updated the title and the General Description, Detailed Description, Soft- Start Input (SS), Hot Plug-In and Long Input Cables, and Component Suppli- ers sections, and Table 1-2, TOC07-TOC09 and TOC15-TOC16; replaced the Procedure, Regulator Enable/Undervoltage-Lockout Level (EN/UVLO), MODE Selection (MODE/SYNC), External Clock Synchronization (MODE/ SYNC), MAX17576EVKITB# Bill of Materials, MAX17576EVKITB# Sche- matic, and MAX17576EVKITB# PCB Layout sections; added the Active-Low, Open-Drain Reset Output ( RESET ) section | 1-10            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/18 | Initial release | - |
+| 1 | 9/20 | Updated the title and the General Description, Detailed Description, Soft- Start Input (SS), Hot Plug-In and Long Input Cables, and Component Suppli- ers sections, and Table 1-2, TOC07-TOC09 and TOC15-TOC16; replaced the Procedure, Regulator Enable/Undervoltage-Lockout Level (EN/UVLO), MODE Selection (MODE/SYNC), External Clock Synchronization (MODE/ SYNC), MAX17576EVKITB# Bill of Materials, MAX17576EVKITB# Sche- matic, and MAX17576EVKITB# PCB Layout sections; added the Active-Low, Open-Drain Reset Output ( RESET ) section | 1-10 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

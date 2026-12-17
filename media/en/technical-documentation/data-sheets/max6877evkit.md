@@ -3,16 +3,16 @@
 
 The MAX6877 evaluation kit (EV kit) is a complete, fully  assembled and  tested  multivoltage power tracker/sequencer/supervisor controller circuit that demonstrates the capability of the MAX6877 controller. The MAX6877 ensures controlled voltage tracking or sequencing of up to three power-supply outputs during power-up, and controlled voltage during power-down. Voltage tracking ensures that all output voltages of the supplies rise or fall at the same rate while voltage sequencing turns on the outputs in order once the input voltages reach stability. The EV kit circuit features FAULT and PG/ RST output signals to indicate fault and power-good conditions, respectively. The circuit's timing parameters and voltage thresholds are reconfigurable. The EV kit board is designed to handle up to 10A per channel.
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                                                                 |
-|--------------------------------------------|-------|---------------------------------------------------------------------------------------------|
-| C1-C4                                      |     4 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K  |
-| C5                                         |     1 | 1µF ± 10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K or Taiyo Yuden LMK107BJ105KA |
-| C6                                         |     1 | 1200pF ± 5%, 250V C0G ceramic capacitor (0805) TDK C2012C0G2E122J                           |
-| C7                                         |     1 | 1000pF ± 5%, 250V C0G ceramic capacitor (0805) TDK C2012C0G2E102J                           |
-| C8                                         |     1 | 2200pF ± 5%, 100V C0G ceramic capacitor (0805) TDK C2012C0G2A222J                           |
-| C9, C10, C11                               |     0 | Not installed, ceramic capacitors (0603)                                                    |
-| C12-C23                                    |     0 | Not installed, ceramic capacitors (1210)                                                    |
-| IN1, IN2, IN3, OUT1, OUT2, OUT3, GND (x 6) |    12 | Noninsulated banana jack connectors                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K |
+| C5 | 1 | 1µF ± 10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K or Taiyo Yuden LMK107BJ105KA |
+| C6 | 1 | 1200pF ± 5%, 250V C0G ceramic capacitor (0805) TDK C2012C0G2E122J |
+| C7 | 1 | 1000pF ± 5%, 250V C0G ceramic capacitor (0805) TDK C2012C0G2E102J |
+| C8 | 1 | 2200pF ± 5%, 100V C0G ceramic capacitor (0805) TDK C2012C0G2A222J |
+| C9, C10, C11 | 0 | Not installed, ceramic capacitors (0603) |
+| C12-C23 | 0 | Not installed, ceramic capacitors (1210) |
+| IN1, IN2, IN3, OUT1, OUT2, OUT3, GND (x 6) | 12 | Noninsulated banana jack connectors |
 
 <!-- image -->
 
@@ -27,35 +27,35 @@ The MAX6877 evaluation kit (EV kit) is a complete, fully  assembled and  tested 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE*      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX6877EVKIT | 0 ° C to +70 ° C | 24 TQFN      |
+| PART | TEMP RANGE* | IC PACKAGE |
+| - | - | - |
+| MAX6877EVKIT | 0 ° C to +70 ° C | 24 TQFN |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| JU1           |     1 | 3-pin header                                           |
-| JU2-JU6       |     5 | 2-pin headers                                          |
-| N1, N2, N3    |     3 | 30A, ± 20V n-channel MOSFETs (DPAK) Vishay SUD50N02-06 |
-| R1            |     1 | 80.6k Ω ± 1% resistor (0603)                           |
-| R2, R4, R6    |     3 | 16.5k Ω ± 1% resistors (0603)                          |
-| R3            |     1 | 35.7k Ω ± 1% resistor (0603)                           |
-| R5            |     1 | 18.2k Ω ± 1% resistor (0603)                           |
-| R7, R8        |     2 | 10k Ω ± 5% resistors (0603)                            |
-| R9            |     1 | 100k Ω ± 5% resistor (0805)                            |
-| U1            |     1 | MAX6877ETG+ (24-pin TQFN-EP) (4mm x 4mm)               |
-| -             |     6 | Shunts (JU1-JU6)                                       |
-| -             |     1 | MAX6877 EV kit PC board                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| JU2-JU6 | 5 | 2-pin headers |
+| N1, N2, N3 | 3 | 30A, ± 20V n-channel MOSFETs (DPAK) Vishay SUD50N02-06 |
+| R1 | 1 | 80.6k Ω ± 1% resistor (0603) |
+| R2, R4, R6 | 3 | 16.5k Ω ± 1% resistors (0603) |
+| R3 | 1 | 35.7k Ω ± 1% resistor (0603) |
+| R5 | 1 | 18.2k Ω ± 1% resistor (0603) |
+| R7, R8 | 2 | 10k Ω ± 5% resistors (0603) |
+| R9 | 1 | 100k Ω ± 5% resistor (0805) |
+| U1 | 1 | MAX6877ETG+ (24-pin TQFN-EP) (4mm x 4mm) |
+| - | 6 | Shunts (JU1-JU6) |
+| - | 1 | MAX6877 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Murata      | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden | 800-348-2496 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | www.component.tdk.com |
-| Vishay      | -            | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX6877 when contacting these component suppliers.
 
@@ -159,11 +159,11 @@ Tracking or sequencing control of any one of the channels can be disabled by con
 
 ## Table 1. Input Threshold Setting
 
-| SOURCE   |   THRESHOLD (V) | FEEDBACK   |
-|----------|-----------------|------------|
-| IN1      |            1.05 | R5, R6     |
-| IN2      |            1.58 | R3, R4     |
-| IN3      |            2.93 | R1, R2     |
+| SOURCE | THRESHOLD (V) | FEEDBACK |
+| - | - | - |
+| IN1 | 1.05 | R5, R6 |
+| IN2 | 1.58 | R3, R4 |
+| IN3 | 2.93 | R1, R2 |
 
 ## Logic-Enabled Input
 
@@ -171,11 +171,11 @@ The MAX6788 controller features input pin EN/ UV , which enables or disables the
 
 ## Table 2. Jumper JU1 Configuration (EN/ UV )
 
-| SHUNT POSITION   | EN/ UV PIN              | EV KIT FUNCTION                                                |
-|------------------|-------------------------|----------------------------------------------------------------|
-| 1-2              | Connected to ABP        | U1 controller enabled                                          |
-| 2-3              | Connected to GND        | U1 controller disabled/initiate power- down tracking operation |
-| Not Installed    | Connected to EN/ UV Pad | External controller enables or disables U1                     |
+| SHUNT POSITION | EN/ UV PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to ABP | U1 controller enabled |
+| 2-3 | Connected to GND | U1 controller disabled/initiate power- down tracking operation |
+| Not Installed | Connected to EN/ UV Pad | External controller enables or disables U1 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -191,10 +191,10 @@ The autoretry or latch modes can be set by configuring jumper JU2 on the EV kit 
 
 ## Table 3. Jumper JU2 Configuration ( LTCH /RTR)
 
-| SHUNT POSITION   | LTCH /RTR PIN               | EV KIT FUNCTION   |
-|------------------|-----------------------------|-------------------|
-| Installed        | Connected to GND            | Latch-off mode    |
-| Not Installed    | Internally connected to ABP | Autoretry mode    |
+| SHUNT POSITION | LTCH /RTR PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to GND | Latch-off mode |
+| Not Installed | Internally connected to ABP | Autoretry mode |
 
 ## Tracking/Sequence Modes
 
@@ -202,10 +202,10 @@ The MAX6877 controller features a TRK /SEQ input pin to set the controller in tr
 
 ## Table 4. Jumper JU3 Configuration ( TRK /SEQ)
 
-| SHUNT POSITION   | TRK /SEQ PIN                | EV KIT FUNCTION   |
-|------------------|-----------------------------|-------------------|
-| Installed        | Connected to GND            | Tracking mode     |
-| Not Installed    | Internally connected to ABP | Sequence mode     |
+| SHUNT POSITION | TRK /SEQ PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to GND | Tracking mode |
+| Not Installed | Internally connected to ABP | Sequence mode |
 
 ## Tracking Mode
 
@@ -223,10 +223,10 @@ The MARGIN pin can be configured using jumper JU4 on the EV kit board. See Table
 
 ## Table 5. Jumper JU4 Configuration (MARGIN)
 
-| SHUNT POSITION   | MARGIN PIN                  | EV KIT FUNCTION                                    |
-|------------------|-----------------------------|----------------------------------------------------|
-| Installed        | Connected to GND            | Margin mode enabled, monitoring functions disabled |
-| Not Installed    | Internally connected to ABP | Margin mode disabled, normal operation             |
+| SHUNT POSITION | MARGIN PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to GND | Margin mode enabled, monitoring functions disabled |
+| Not Installed | Internally connected to ABP | Margin mode disabled, normal operation |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -240,17 +240,17 @@ When the PG/ RST and FAULT outputs are asserted high, they are pulled to VCC thr
 
 ## Table 6. Jumper JU5 Configuration
 
-| SHUNT POSITION   | EV KIT FUNCTION                                                                          |
-|------------------|------------------------------------------------------------------------------------------|
-| Installed        | PG/ RST pullup resistor R7 connected to VCC                                              |
-| Not Installed    | Pullup resistor R7 not connected, connect a pullup voltage source to pin 2 of jumper JU5 |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Installed | PG/ RST pullup resistor R7 connected to VCC |
+| Not Installed | Pullup resistor R7 not connected, connect a pullup voltage source to pin 2 of jumper JU5 |
 
 ## Table 7. Jumper JU6 Configuration
 
-| SHUNT POSITION   | EV KIT FUNCTION                                                                          |
-|------------------|------------------------------------------------------------------------------------------|
-| Installed        | FAULT pullup resistor R8 connected to VCC                                                |
-| Not Installed    | Pullup resistor R8 not connected, connect a pullup voltage source to pin 2 of jumper JU6 |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Installed | FAULT pullup resistor R8 connected to VCC |
+| Not Installed | Pullup resistor R8 not connected, connect a pullup voltage source to pin 2 of jumper JU6 |
 
 <!-- image -->
 

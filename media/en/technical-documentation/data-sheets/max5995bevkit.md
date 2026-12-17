@@ -80,17 +80,17 @@ By selecting the two external resistors connected to CLSA and CLSB pins, the pow
 
 ## Table 1. PSE Type and PD Class with Classification Resistor RCLSA and RCLSB
 
-|   PD CLASS | POWER REQUESTED BY PD   |   R CLSA | R CLSB   |
-|------------|-------------------------|----------|----------|
-|          0 | 12.95W                  |      619 | OPEN     |
-|          1 | 3.84W                   |      118 | OPEN     |
-|          2 | 6.49W                   |     66.5 | OPEN     |
-|          3 | 12.95W                  |     43.2 | OPEN     |
-|          4 | 25.5W                   |     30.9 | 30.9     |
-|          5 | 38.25W                  |     30.9 | 619      |
-|          6 | 51W                     |     30.9 | 118      |
-|          7 | 61W                     |     30.9 | 66.5     |
-|          8 | 71W                     |     30.9 | 43.2     |
+| PD CLASS | POWER REQUESTED BY PD | R CLSA | R CLSB |
+| - | - | - | - |
+| 0 | 12.95W | 619 | OPEN |
+| 1 | 3.84W | 118 | OPEN |
+| 2 | 6.49W | 66.5 | OPEN |
+| 3 | 12.95W | 43.2 | OPEN |
+| 4 | 25.5W | 30.9 | 30.9 |
+| 5 | 38.25W | 30.9 | 619 |
+| 6 | 51W | 30.9 | 118 |
+| 7 | 61W | 30.9 | 66.5 |
+| 8 | 71W | 30.9 | 43.2 |
 
 IEEE is a registered service mark of the Institute of Electrical and Electronics Engineers, Inc.
 
@@ -118,39 +118,39 @@ By  default,  the  EV  kit  is  installed  with  MAX5995B  IC. However,  the  EV
 
 ## Component Suppliers
 
-| SUPPLIER                 | WEBSITE                  |
-|--------------------------|--------------------------|
-| CoilCraft                | www.coilcraft.com        |
-| Comchip                  | www.comchiptech.com      |
-| Diodes Incorporated      | www. diodes.com          |
-| Emerson Network Power    | www.vertivco.com         |
-| Fairchild Semiconductor  | www.onsemi.com           |
-| Kemet                    | www.ir.kemet.com         |
-| Keystone                 | www.keyelco.com          |
-| Lite-On Electronics      | www. us.liteon.com       |
-| Maxim Integrated         | www.maximintegrated.com  |
-| Murata                   | www.murata .com          |
-| On Semiconductor         | www.onsemi.com           |
-| Panasonic                | www.panasonic.com        |
-| Pulse Electronics        | www.pulseelectronics.com |
-| Renesas Technology Group | www.renesas.com          |
-| Samsung Electronics      | www.samsung.com          |
-| Stackpole Electronics    | www.seielect.com         |
-| Sumida                   | www.sumida.com           |
-| Taiyo Yuden              | www.yuden.co.jp          |
-| TDK                      | www.us.tdk.com           |
-| TE Connectivity          | www.te.com               |
-| Texas Instruments        | www.ti.com               |
-| Vishay Dale              | www.vishay.com           |
-| Wurth Elektronik         | www.we-online.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| CoilCraft | www.coilcraft.com |
+| Comchip | www.comchiptech.com |
+| Diodes Incorporated | www. diodes.com |
+| Emerson Network Power | www.vertivco.com |
+| Fairchild Semiconductor | www.onsemi.com |
+| Kemet | www.ir.kemet.com |
+| Keystone | www.keyelco.com |
+| Lite-On Electronics | www. us.liteon.com |
+| Maxim Integrated | www.maximintegrated.com |
+| Murata | www.murata .com |
+| On Semiconductor | www.onsemi.com |
+| Panasonic | www.panasonic.com |
+| Pulse Electronics | www.pulseelectronics.com |
+| Renesas Technology Group | www.renesas.com |
+| Samsung Electronics | www.samsung.com |
+| Stackpole Electronics | www.seielect.com |
+| Sumida | www.sumida.com |
+| Taiyo Yuden | www.yuden.co.jp |
+| TDK | www.us.tdk.com |
+| TE Connectivity | www.te.com |
+| Texas Instruments | www.ti.com |
+| Vishay Dale | www.vishay.com |
+| Wurth Elektronik | www.we-online.com |
 
 Note: Indicate that you are using the MAX5995 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
-| MAX5995BEVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX5995BEVKIT# | EVKIT |
 
 # Denotes RoHS compliant.
 
@@ -158,136 +158,136 @@ Note: Indicate that you are using the MAX5995 when contacting these component su
 
 ## MAX5995B EV Kit Bill of Materials
 
-| PART                    |   QTY | DESCRIPTION                                                                       |
-|-------------------------|-------|-----------------------------------------------------------------------------------|
-| C1                      |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C105KA01               |
-| C2, C11, C31, C36       |     4 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101JA01              |
-| C3, C5, C10             |     3 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Tdk CGA3E2X7R1H473K080AA           |
-| C4, C32                 |     2 | 0.01µF ±5%, 50V X7R ceramic capacitor (0603) Kemet C0603C103J5RAC                 |
-| C6                      |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107B7105KA              |
-| C7, C8, C13             |     3 | 2.2µF ±10%, 100V X7R ceramic capacitor (1210) Murata GRM32ER72A225KA35            |
-| C14                     |     1 | 0.047µF ±10%, 500V X7R ceramic capacitor (1206) Vishay Vitramon VJ1206Y473KXEAT5Z |
-| C15, C23, C25           |     3 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GCJ188R71H104KA12             |
-| C19                     |     1 | 220pF ±10%, 250V X7R ceramic capacitor (0603) Murata GRM188R72E221K               |
-| C21, C22, C24, C33, C60 |     5 | 1000pF ±10%, 250V X7R ceramic capacitor (2211) Murata GA352QR7GF102KW01)          |
-| C26                     |     1 | 100µF ±20%, 16V X7R tantalum capacitor (7343) Panasonic 16TQC100MYF               |
-| C27-C30, C34            |     5 | 22µF ±10%, 16V X5R ceramic capacitor (1206) Samsung Electronics CL31A226KOCLFN    |
-| C38                     |     1 | 33µF ±20%, 100V aluminium electrolytic capacitor (Case G) Panasonic EEE-FK2A330P  |
-| C39                     |     1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472KA01            |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C105KA01 |
+| C2, C11, C31, C36 | 4 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101JA01 |
+| C3, C5, C10 | 3 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Tdk CGA3E2X7R1H473K080AA |
+| C4, C32 | 2 | 0.01µF ±5%, 50V X7R ceramic capacitor (0603) Kemet C0603C103J5RAC |
+| C6 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107B7105KA |
+| C7, C8, C13 | 3 | 2.2µF ±10%, 100V X7R ceramic capacitor (1210) Murata GRM32ER72A225KA35 |
+| C14 | 1 | 0.047µF ±10%, 500V X7R ceramic capacitor (1206) Vishay Vitramon VJ1206Y473KXEAT5Z |
+| C15, C23, C25 | 3 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GCJ188R71H104KA12 |
+| C19 | 1 | 220pF ±10%, 250V X7R ceramic capacitor (0603) Murata GRM188R72E221K |
+| C21, C22, C24, C33, C60 | 5 | 1000pF ±10%, 250V X7R ceramic capacitor (2211) Murata GA352QR7GF102KW01) |
+| C26 | 1 | 100µF ±20%, 16V X7R tantalum capacitor (7343) Panasonic 16TQC100MYF |
+| C27-C30, C34 | 5 | 22µF ±10%, 16V X5R ceramic capacitor (1206) Samsung Electronics CL31A226KOCLFN |
+| C38 | 1 | 33µF ±20%, 100V aluminium electrolytic capacitor (Case G) Panasonic EEE-FK2A330P |
+| C39 | 1 | 4700pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H472KA01 |
 
 Evaluates: MAX5995A/B/C/MAX5974D
 
-| PART             |   QTY | DESCRIPTION                                                                                                       |
-|------------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C41              |     1 | 2200pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM39X7R222K50V                                              |
-| C45              |     1 | 2200pF ±10%, 2000V X7R ceramic capacitor (1206) Kemet C1206X222KGRAC                                              |
-| C56-C59          |     4 | 0.1µF ±10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A104KAC4                                            |
-| C93, C105        |     2 | 0.1µF ±10%, 100V X7R ceramic capacitor (0603) Murata GCJ188R72A104KA01                                            |
-| C101             |     1 | 0.068µF ±5%, 100V C0G ceramic capacitor (1206) Tdk CGA5L1C0G2A683J160                                             |
-| D2, D3, D6, D7   |     4 | Schottky Diode, 100V, 2A, SMB Comchip CDBB2100-G                                                                  |
-| D9, D10, D12-D15 |     6 | Diode, 250V, 0.25A, SOD-323 Diodes Incorporated BAV21WS-7-F                                                       |
-| D11              |     1 | Zener Diode, 10V, 0.005A, SOD-323 Diodes Incorporated BZT52C10S-7-F                                               |
-| D16              |     1 | Zener Diode, 16V, 0.005A, SOD-323 Diodes Incorporated BZT52C16S-7-F                                               |
-| D17, D18         |     2 | Rectifier bridge diode, 100V, 1.5A, SMT Diodes Incorporated DF1501S                                               |
-| D19              |     1 | TVS Diode, 120V, 2A, SMADiodes Incorporated SMAJ120A-13-F                                                         |
-| D20              |     1 | Zener Diode, 18V, 0.05A, SOD-323 Diodes Incorporated BZT52C18S-7-F                                                |
-| D101             |     1 | TVS Diode, 58V, 100A, SMB Diodes Incorporated SMBJ58A-13-F                                                        |
-| D103             |     1 | Schottky Diode, 100V, 2A, SMT Fairchild Semiconductor S210                                                        |
-| D105-D108        |     4 | Zener Diode, 12V, 0.005A, SOD-323 On Semiconductor MM3Z12VT1G                                                     |
-| H1-H4            |     4 | Standoff, 1/2 Inch, Female-Threaded, Hex, Aluminium Generic Part 2203                                             |
-| H5-H8            |     4 | Phillips machine screw, 1/4 Inch, Stainless Steel Mcmaster-Carr; Keystone; Mcmaster-Carr 4C25MXPS; 9900;91772A106 |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C41 | 1 | 2200pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM39X7R222K50V |
+| C45 | 1 | 2200pF ±10%, 2000V X7R ceramic capacitor (1206) Kemet C1206X222KGRAC |
+| C56-C59 | 4 | 0.1µF ±10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A104KAC4 |
+| C93, C105 | 2 | 0.1µF ±10%, 100V X7R ceramic capacitor (0603) Murata GCJ188R72A104KA01 |
+| C101 | 1 | 0.068µF ±5%, 100V C0G ceramic capacitor (1206) Tdk CGA5L1C0G2A683J160 |
+| D2, D3, D6, D7 | 4 | Schottky Diode, 100V, 2A, SMB Comchip CDBB2100-G |
+| D9, D10, D12-D15 | 6 | Diode, 250V, 0.25A, SOD-323 Diodes Incorporated BAV21WS-7-F |
+| D11 | 1 | Zener Diode, 10V, 0.005A, SOD-323 Diodes Incorporated BZT52C10S-7-F |
+| D16 | 1 | Zener Diode, 16V, 0.005A, SOD-323 Diodes Incorporated BZT52C16S-7-F |
+| D17, D18 | 2 | Rectifier bridge diode, 100V, 1.5A, SMT Diodes Incorporated DF1501S |
+| D19 | 1 | TVS Diode, 120V, 2A, SMADiodes Incorporated SMAJ120A-13-F |
+| D20 | 1 | Zener Diode, 18V, 0.05A, SOD-323 Diodes Incorporated BZT52C18S-7-F |
+| D101 | 1 | TVS Diode, 58V, 100A, SMB Diodes Incorporated SMBJ58A-13-F |
+| D103 | 1 | Schottky Diode, 100V, 2A, SMT Fairchild Semiconductor S210 |
+| D105-D108 | 4 | Zener Diode, 12V, 0.005A, SOD-323 On Semiconductor MM3Z12VT1G |
+| H1-H4 | 4 | Standoff, 1/2 Inch, Female-Threaded, Hex, Aluminium Generic Part 2203 |
+| H5-H8 | 4 | Phillips machine screw, 1/4 Inch, Stainless Steel Mcmaster-Carr; Keystone; Mcmaster-Carr 4C25MXPS; 9900;91772A106 |
 
 │
 
 ## MAX5995B EV Kit Bill of Materials (continued)
 
-| PART              |   QTY | DESCRIPTION                                                                        |
-|-------------------|-------|------------------------------------------------------------------------------------|
-| J1_DATA, J1_POWER |     2 | RJ45 Modular Jack Connector, Female, Through Hole, 8Pins Te Connectivity 5520252-4 |
-| L1                |     1 | Inductor; Ferrite, 1000µH ±20%, 0.125A, SMT Coilcraft LPS4018-105MR                |
-| L2                |     1 | Inductor, Sheilded, 2.2µH ±20%, 6.0A, SMT Sumida CDMC6D28NP-2R2MC                  |
-| L3                |     1 | Inductor, Sheilded, 4.7µH ±20%, 12.5A, SMT Sumida CDEP147NP-4R7MC-95               |
-| L4-L7             |     4 | Inductor, Ferrite-Bead, 220, Tol = ±25%, 2A, SMT Murata BLM18EG221SN1              |
-| L8-L15            |     8 | Inductor, Ferrite, 4.7µH ±20%, 1.10A, SMT (1008) Murata LQM2HPN4R7MG0              |
-| LED               |     1 | LED Diode, 2.1V, 0.03A, Green, SMT (1206) Lite-On Electronics Inc. LTST-C150GKT    |
-| N7                |     1 | MOSFET N-channel, 150V, 26A, SO-8 Vishay Siliconix SI7430DP-T1-GE3                 |
-| N9, N11           |     2 | MOSFET N-channel, 100V, 60A, SO-8 Vishay Siliconix SIR882DP-T1-GE3                 |
-| N12               |     1 | MOSFET P-channel, -150V, -8.9A, Powerpak1212-8 Vishay Siliconix SI7115DN-T1-GE3    |
-| N101, N102        |     2 | MOSFET N-channel, 100V, 4.5A, SO-8 On Semiconductor FDS3992                        |
-| Q1                |     1 | Transistor NPN, 80V, 1A, SOT-89 Diodes Incorporated BCX5610TA                      |
-| Q2                |     1 | Transistor PNP, 40V, 0.6A, SOT-23 Fairchild Semiconductor MMBT4403                 |
-| R1                |     1 | 316kΩ ±1% Resistor (0603) Vishay Dale CRCW0603316KFK                               |
-| R2                |     1 | 100kΩ ±1% Resistor (0805) Panasonic ERJ-6ENF1003V                                  |
-| R3                |     1 | 1.5kΩ ±0.1% Resistor (0603) Panasonic ERA-3YEB152V                                 |
-| R4, R31, R33, R54 |     4 | 10kΩ ±0.1% Resistor (0603) Vishay Dale TNPW060310K0BE                              |
-| R5, R36           |     2 | 75kΩ ±0.1% Resistor (0603) Panasonic ERJ-PB3B7502                                  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| J1_DATA, J1_POWER | 2 | RJ45 Modular Jack Connector, Female, Through Hole, 8Pins Te Connectivity 5520252-4 |
+| L1 | 1 | Inductor; Ferrite, 1000µH ±20%, 0.125A, SMT Coilcraft LPS4018-105MR |
+| L2 | 1 | Inductor, Sheilded, 2.2µH ±20%, 6.0A, SMT Sumida CDMC6D28NP-2R2MC |
+| L3 | 1 | Inductor, Sheilded, 4.7µH ±20%, 12.5A, SMT Sumida CDEP147NP-4R7MC-95 |
+| L4-L7 | 4 | Inductor, Ferrite-Bead, 220, Tol = ±25%, 2A, SMT Murata BLM18EG221SN1 |
+| L8-L15 | 8 | Inductor, Ferrite, 4.7µH ±20%, 1.10A, SMT (1008) Murata LQM2HPN4R7MG0 |
+| LED | 1 | LED Diode, 2.1V, 0.03A, Green, SMT (1206) Lite-On Electronics Inc. LTST-C150GKT |
+| N7 | 1 | MOSFET N-channel, 150V, 26A, SO-8 Vishay Siliconix SI7430DP-T1-GE3 |
+| N9, N11 | 2 | MOSFET N-channel, 100V, 60A, SO-8 Vishay Siliconix SIR882DP-T1-GE3 |
+| N12 | 1 | MOSFET P-channel, -150V, -8.9A, Powerpak1212-8 Vishay Siliconix SI7115DN-T1-GE3 |
+| N101, N102 | 2 | MOSFET N-channel, 100V, 4.5A, SO-8 On Semiconductor FDS3992 |
+| Q1 | 1 | Transistor NPN, 80V, 1A, SOT-89 Diodes Incorporated BCX5610TA |
+| Q2 | 1 | Transistor PNP, 40V, 0.6A, SOT-23 Fairchild Semiconductor MMBT4403 |
+| R1 | 1 | 316kΩ ±1% Resistor (0603) Vishay Dale CRCW0603316KFK |
+| R2 | 1 | 100kΩ ±1% Resistor (0805) Panasonic ERJ-6ENF1003V |
+| R3 | 1 | 1.5kΩ ±0.1% Resistor (0603) Panasonic ERA-3YEB152V |
+| R4, R31, R33, R54 | 4 | 10kΩ ±0.1% Resistor (0603) Vishay Dale TNPW060310K0BE |
+| R5, R36 | 2 | 75kΩ ±0.1% Resistor (0603) Panasonic ERJ-PB3B7502 |
 
-| PART               |   QTY | DESCRIPTION                                                        |
-|--------------------|-------|--------------------------------------------------------------------|
-| R6                 |     1 | 115Ω ±1% Resistor (0603) Vishay Dale CRCW0603115RFK                |
-| R7                 |     1 | 30kΩ ±1% Resistor (0603) Vishay Dale CRCW060330K0FK                |
-| R8, R79            |     2 | 0Ω ±5% Resistor (0603) Samsung Electronics RC1608J000CS            |
-| R9, R102, R104     |     3 | 0Ω ±0% Resistor (0603) Vishay Dale CRCW06030000Z0                  |
-| R10                |     1 | 51kΩ ±1% Resistor (0805) Vishay Dale CRCW080551K0FK                |
-| R11, R21, R23, R28 |     4 | 499kΩ ±1% Resistor (0402) Panasonic ERJ-2RKF4993                   |
-| R13, R41-R43       |     4 | 3Ω ±1% Resistor (0603) Vishay Draloric CRCW06033R00FKEAHP          |
-| R15, R22, R27, R38 |     4 | 49.9kΩ ±1% Resistor (0402) Vishay Draloric CRCW040249K9FKEDHP      |
-| R16                |     1 | 3.6kΩ ±1% Resistor (0603) Vishay Dale RK73H1J3601F                 |
-| R17, R30           |     2 | 1kΩ ±0.1% Resistor (0603) Vishay Dale TNPW06031K00BE               |
-| R18                |     1 | 42.2kΩ ±0.1% Resistor (0805) TE Connectivity RN73C2A42K2B          |
-| R19                |     1 | 200kΩ ±1% Resistor (0603) Vishay Dale CRCW06032003FK               |
-| R20                |     1 | 510Ω ±1% Resistor (0603) Vishay Dale CRCW0603510RFK                |
-| R24                |     1 | 200Ω ±1% Resistor (1206) Vishay Dale CRCW1206200RFK                |
-| R25, R29           |     2 | 200Ω ±1% Resistor (0603) Vishay Dale CRCW06032000FK                |
-| R26                |     1 | 120kΩ ±1% Resistor (0603) Vishay Dale CRCW0603120KFK               |
-| R32                |     1 | 2kΩ ±1% Resistor (0603) Stackpole Electronics Inc. RNCP0603FTD2K00 |
-| R34                |     1 | 3.3kΩ ±1% Resistor (0603) Vishay Dale CRCW06033K30FK               |
-| R35                |     1 | 13kΩ ±1% Resistor (0603) Vishay Dale CRCW060313K0FK                |
-| R37                |     1 | 10Ω ±1% Resistor (0603) Vishay Dale CRCW060310R0FK                 |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R6 | 1 | 115Ω ±1% Resistor (0603) Vishay Dale CRCW0603115RFK |
+| R7 | 1 | 30kΩ ±1% Resistor (0603) Vishay Dale CRCW060330K0FK |
+| R8, R79 | 2 | 0Ω ±5% Resistor (0603) Samsung Electronics RC1608J000CS |
+| R9, R102, R104 | 3 | 0Ω ±0% Resistor (0603) Vishay Dale CRCW06030000Z0 |
+| R10 | 1 | 51kΩ ±1% Resistor (0805) Vishay Dale CRCW080551K0FK |
+| R11, R21, R23, R28 | 4 | 499kΩ ±1% Resistor (0402) Panasonic ERJ-2RKF4993 |
+| R13, R41-R43 | 4 | 3Ω ±1% Resistor (0603) Vishay Draloric CRCW06033R00FKEAHP |
+| R15, R22, R27, R38 | 4 | 49.9kΩ ±1% Resistor (0402) Vishay Draloric CRCW040249K9FKEDHP |
+| R16 | 1 | 3.6kΩ ±1% Resistor (0603) Vishay Dale RK73H1J3601F |
+| R17, R30 | 2 | 1kΩ ±0.1% Resistor (0603) Vishay Dale TNPW06031K00BE |
+| R18 | 1 | 42.2kΩ ±0.1% Resistor (0805) TE Connectivity RN73C2A42K2B |
+| R19 | 1 | 200kΩ ±1% Resistor (0603) Vishay Dale CRCW06032003FK |
+| R20 | 1 | 510Ω ±1% Resistor (0603) Vishay Dale CRCW0603510RFK |
+| R24 | 1 | 200Ω ±1% Resistor (1206) Vishay Dale CRCW1206200RFK |
+| R25, R29 | 2 | 200Ω ±1% Resistor (0603) Vishay Dale CRCW06032000FK |
+| R26 | 1 | 120kΩ ±1% Resistor (0603) Vishay Dale CRCW0603120KFK |
+| R32 | 1 | 2kΩ ±1% Resistor (0603) Stackpole Electronics Inc. RNCP0603FTD2K00 |
+| R34 | 1 | 3.3kΩ ±1% Resistor (0603) Vishay Dale CRCW06033K30FK |
+| R35 | 1 | 13kΩ ±1% Resistor (0603) Vishay Dale CRCW060313K0FK |
+| R37 | 1 | 10Ω ±1% Resistor (0603) Vishay Dale CRCW060310R0FK |
 
 │
 
 ## MAX5995B EV Kit Bill of Materials (continued)
 
-| PART                              |   QTY | DESCRIPTION                                                                        |
-|-----------------------------------|-------|------------------------------------------------------------------------------------|
-| R44                               |     1 | 30.9Ω ±1% Resistor (0603) Vishay Dale CRCW060330R9FK                               |
-| R45, R46                          |     2 | 0.04Ω ±1% Resistor (1206) Vishay Dale WSL1206R0400F                                |
-| R74-R77                           |     4 | 75Ω ±5% Resistor (0805) Stackpole Electronics Inc. RMCF0805JT75R0                  |
-| R101                              |     1 | 24.9kΩ ±1% Resistor (1206) Vishay Dale CRCW120624K9FK                              |
-| R105                              |     1 | 60.4kΩ ±1% Resistor (0603) Vishay Dale CRCW060360K4FK                              |
-| R107                              |     1 | 24.9kΩ ±1% Resistor (0603) Vishay Dale CRCW060324K9FK                              |
-| R108                              |     1 | 100kΩ ±1% Resistor (0603) Vishay CRCW0603100KFK                                    |
-| R109                              |     1 | 49.9kΩ ±1% Resistor (0603) Vishay Dale CRCW060349K9FK                              |
-| RTN, VOUT                         |     2 | Banana Jack Connector, Straight, 1Pin Emerson Network Power 108-0740-001           |
-| SW1-SW3                           |     3 | Surface Mount Switch SPST, 24V, 0.05A Omron B3FS-1000P                             |
-| T1                                |     1 | Power Transformer, SMT-12 Pulse PA5318NL                                           |
-| T2                                |     1 | LAN Transformer, Turns Ratio: 1:1, 350µH, 100Khz, SMD, Wurth Elektronik 7490220126 |
-| TP1, TP3, TP22                    |     3 | Black Test Point; Dia 0.1Inch Keystone 5000                                        |
-| TP2, TP4                          |     2 | Red Test Point; Dia 0.1Inch Keystone 5001                                          |
-| TP7, TP10-TP12, TP17, TP25, TP111 |     7 | Orange Test Point; Dia 0.1Inch Keystone 5003                                       |
-| TP8, TP9, TP13-TP16, TP19, TP20   |     8 | Blue Test Point; Dia 0.1Inch Keystone 5117                                         |
-| U1                                |     1 | Powered Device, 802.3af/at/bt compliant, YQFN-16 Maxim MAX5995BETE+                |
-| U2, U6-U8                         |     4 | Phototransistor Optocoupler, SMT Fairchild Semiconductor FOD817ASD                 |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| R44 | 1 | 30.9Ω ±1% Resistor (0603) Vishay Dale CRCW060330R9FK |
+| R45, R46 | 2 | 0.04Ω ±1% Resistor (1206) Vishay Dale WSL1206R0400F |
+| R74-R77 | 4 | 75Ω ±5% Resistor (0805) Stackpole Electronics Inc. RMCF0805JT75R0 |
+| R101 | 1 | 24.9kΩ ±1% Resistor (1206) Vishay Dale CRCW120624K9FK |
+| R105 | 1 | 60.4kΩ ±1% Resistor (0603) Vishay Dale CRCW060360K4FK |
+| R107 | 1 | 24.9kΩ ±1% Resistor (0603) Vishay Dale CRCW060324K9FK |
+| R108 | 1 | 100kΩ ±1% Resistor (0603) Vishay CRCW0603100KFK |
+| R109 | 1 | 49.9kΩ ±1% Resistor (0603) Vishay Dale CRCW060349K9FK |
+| RTN, VOUT | 2 | Banana Jack Connector, Straight, 1Pin Emerson Network Power 108-0740-001 |
+| SW1-SW3 | 3 | Surface Mount Switch SPST, 24V, 0.05A Omron B3FS-1000P |
+| T1 | 1 | Power Transformer, SMT-12 Pulse PA5318NL |
+| T2 | 1 | LAN Transformer, Turns Ratio: 1:1, 350µH, 100Khz, SMD, Wurth Elektronik 7490220126 |
+| TP1, TP3, TP22 | 3 | Black Test Point; Dia 0.1Inch Keystone 5000 |
+| TP2, TP4 | 2 | Red Test Point; Dia 0.1Inch Keystone 5001 |
+| TP7, TP10-TP12, TP17, TP25, TP111 | 7 | Orange Test Point; Dia 0.1Inch Keystone 5003 |
+| TP8, TP9, TP13-TP16, TP19, TP20 | 8 | Blue Test Point; Dia 0.1Inch Keystone 5117 |
+| U1 | 1 | Powered Device, 802.3af/at/bt compliant, YQFN-16 Maxim MAX5995BETE+ |
+| U2, U6-U8 | 4 | Phototransistor Optocoupler, SMT Fairchild Semiconductor FOD817ASD |
 
-| PART                                                                                      |   QTY | DESCRIPTION                                                                      |
-|-------------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------------|
-| U3                                                                                        |     1 | Current-Mode Pwm Controller, TQFN-16 Maxim MAX5974DETE+                          |
-| U4                                                                                        |     1 | High Isolation Voltage Sop Photocoupler, SOP-4 Renesas Technology Corp. PS2801-1 |
-| U5                                                                                        |     1 | Adjustable Shunt Regulator, SOT-23 Texas Instruments TL432BIDBZ                  |
-| -54V, CHASSIS- GND, GND, J1, POWER(+), POWER(-), RTN_PAD1, RTN_PAD2, VOUT_PAD1, VOUT_PAD2 |    10 | WEICO wire, 20Awg, 9020 BUSS                                                     |
-| PCB                                                                                       |     1 | Pcb: MAX5995 Maxim MAX5995                                                       |
-| C9, C12                                                                                   |     0 | 2.2µF ±10%, 100V X7R ceramic capacitor (1206) Murata KRM31KR72A225KH01           |
-| C16, C17                                                                                  |     0 | Capacitor; Smt (1210); Open; Ipc Maximum Land Pattern N/A N/A                    |
-| C18                                                                                       |     0 | 0.1µF ±10%, 25V X5R ceramic capacitor (0402) Murata GRM155R61E104KA87            |
-| C35, C40, C42, C43                                                                        |     0 | Capacitor; Smt (0603); Open; Formfactor N/A N/A                                  |
-| C91                                                                                       |     0 | Capacitor; Smt (1206); Open; Ipc Maximum Land Pattern N/A N/A                    |
-| C92                                                                                       |     0 | Capacitor; Smt (Caseg); Open; Ipc Maximum Land Pattern N/A N/A                   |
-| D1, D4, D5, D8                                                                            |     0 | Schottky Diode, 100V, 2A, SMB Comchip CDBB2100-G                                 |
-| R12, R39, R47, R48, R53                                                                   |     0 | Resistor (0603) N/A N/A                                                          |
-| R40                                                                                       |     0 | 0Ω Resistor (0603) Vishay Dale CRCW06030000Z0                                    |
-| N101, N102                                                                                |     0 | Transistor NPN, 100V, 3.5A, SO-8 On Semiconductor FDS89141                       |
-| R5, R36                                                                                   |     0 | 75kΩ ±0.1% Resistor (0603) Vishay Dale TNPW060375K0BE                            |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | Current-Mode Pwm Controller, TQFN-16 Maxim MAX5974DETE+ |
+| U4 | 1 | High Isolation Voltage Sop Photocoupler, SOP-4 Renesas Technology Corp. PS2801-1 |
+| U5 | 1 | Adjustable Shunt Regulator, SOT-23 Texas Instruments TL432BIDBZ |
+| -54V, CHASSIS- GND, GND, J1, POWER(+), POWER(-), RTN_PAD1, RTN_PAD2, VOUT_PAD1, VOUT_PAD2 | 10 | WEICO wire, 20Awg, 9020 BUSS |
+| PCB | 1 | Pcb: MAX5995 Maxim MAX5995 |
+| C9, C12 | 0 | 2.2µF ±10%, 100V X7R ceramic capacitor (1206) Murata KRM31KR72A225KH01 |
+| C16, C17 | 0 | Capacitor; Smt (1210); Open; Ipc Maximum Land Pattern N/A N/A |
+| C18 | 0 | 0.1µF ±10%, 25V X5R ceramic capacitor (0402) Murata GRM155R61E104KA87 |
+| C35, C40, C42, C43 | 0 | Capacitor; Smt (0603); Open; Formfactor N/A N/A |
+| C91 | 0 | Capacitor; Smt (1206); Open; Ipc Maximum Land Pattern N/A N/A |
+| C92 | 0 | Capacitor; Smt (Caseg); Open; Ipc Maximum Land Pattern N/A N/A |
+| D1, D4, D5, D8 | 0 | Schottky Diode, 100V, 2A, SMB Comchip CDBB2100-G |
+| R12, R39, R47, R48, R53 | 0 | Resistor (0603) N/A N/A |
+| R40 | 0 | 0Ω Resistor (0603) Vishay Dale CRCW06030000Z0 |
+| N101, N102 | 0 | Transistor NPN, 100V, 3.5A, SO-8 On Semiconductor FDS89141 |
+| R5, R36 | 0 | 75kΩ ±0.1% Resistor (0603) Vishay Dale TNPW060375K0BE |
 
 │
 
@@ -355,9 +355,9 @@ MAX5995 EV-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

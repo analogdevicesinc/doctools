@@ -30,9 +30,9 @@ Figure 1.  MAX619 EV Kit Schematic
 
 Figure 2.  Component Placement Guide-Component Side
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX619EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX619EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 <!-- image -->
 

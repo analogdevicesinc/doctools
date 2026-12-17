@@ -97,8 +97,8 @@ J6 provides convenient access to the appropriate V IN  and VOUT sense points.
 
 ## Ordering Information
 
-| DEVICE TYPE    | TYPE   |
-|----------------|--------|
+| DEVICE TYPE | TYPE |
+| - | - |
 | MAX20733EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -107,39 +107,39 @@ J6 provides convenient access to the appropriate V IN  and VOUT sense points.
 
 ## MAX20733 BOM
 
-| Reference Part                    |   Quantity | Description                                   |
-|-----------------------------------|------------|-----------------------------------------------|
-| C75 C74, 1, C                     |          3 | TANTALUM , 20% , 25V , 100uF                  |
-| C24                               |          1 | X7R , 10% , 25V , 0.01uF                      |
-| C29 C28,                          |          2 | SP-CAP , 20% 6.3, , 470uF                     |
-| C3                                |          1 | X7R , 10% , 25V , 0.1uF                       |
-| C32                               |          1 | X7R , 10% , 50V , 1000pF                      |
-| C11 C10, 6, C 5, C                |          4 | X5R , 20% , 25V , 47uF                        |
-| C61 C60,                          |          2 | X5R , 20% , 25V , 1.0uF                       |
-| C77 C76, C71, C67, C65, C64,      |          6 | X5R , 20% , 6.3V 100uf,                       |
-| C7                                |          1 | X7R , 10% , 25V , 1uF                         |
-| C8                                |          1 | X7R , 10% , 16V , 0.22uF                      |
-| C51 C36, 9, C                     |          3 | X5R , 20% , 6.3V , 10uF                       |
-| GND1, GND2, GND3, LOOP, VDD1, VX1 |          6 | 1_PIN-1X1 Straight                            |
-| J8 1, J                           |          2 | Blue , crews w/S Block Terminal in, P 2_PIN-2 |
-| J11                               |          1 | Vertical Jack, Probe Scope hielded S          |
-| J3                                |          1 | Fingers 2_Pin-Edge                            |
-| J4                                |          1 | traight S VOUT-DIF-1X2                        |
-| J6                                |          1 | traight S 8_PIN-2X4                           |
-| J7                                |          1 | traight S 6_PIN-2X3                           |
-| L1                                |          1 | 66A Isat= , 10% , 170nH                       |
-| 1 R                               |          1 | 1.78K Ω, 1%, 1/16W                            |
-| 23 R 22, R 21, R 20, R 10, R      |          5 | 1K Ω, 5%, 1/16W                               |
-| 14 R 11, R                        |          2 | 0 Ω, 5%, 1/16W                                |
-| 2 R                               |          1 | 162K Ω, 1%, 1/16W                             |
-| 3 R                               |          1 | 2.67K Ω, 1%, 1/16W                            |
-| 4 R                               |          1 | 10 Ω, 1%, 1/16W                               |
-| 8 R 5, R                          |          2 | 20K Ω, 5%, 1/16W                              |
-| 6 R                               |          1 | 1.87K Ω, 1%, 1/16W                            |
-| 9 R                               |          1 | 3.48K Ω, 1%, 1/16W                            |
-| SW1                               |          1 | 1switch , 6pins , DPDT-DPDT                   |
-| U1                                |          1 | MAX20733                                      |
-|                                   |          1 | PCB# 35-900356-01-00                          |
+| Reference Part | Quantity | Description |
+| - | - | - |
+| C75 C74, 1, C | 3 | TANTALUM , 20% , 25V , 100uF |
+| C24 | 1 | X7R , 10% , 25V , 0.01uF |
+| C29 C28, | 2 | SP-CAP , 20% 6.3, , 470uF |
+| C3 | 1 | X7R , 10% , 25V , 0.1uF |
+| C32 | 1 | X7R , 10% , 50V , 1000pF |
+| C11 C10, 6, C 5, C | 4 | X5R , 20% , 25V , 47uF |
+| C61 C60, | 2 | X5R , 20% , 25V , 1.0uF |
+| C77 C76, C71, C67, C65, C64, | 6 | X5R , 20% , 6.3V 100uf, |
+| C7 | 1 | X7R , 10% , 25V , 1uF |
+| C8 | 1 | X7R , 10% , 16V , 0.22uF |
+| C51 C36, 9, C | 3 | X5R , 20% , 6.3V , 10uF |
+| GND1, GND2, GND3, LOOP, VDD1, VX1 | 6 | 1_PIN-1X1 Straight |
+| J8 1, J | 2 | Blue , crews w/S Block Terminal in, P 2_PIN-2 |
+| J11 | 1 | Vertical Jack, Probe Scope hielded S |
+| J3 | 1 | Fingers 2_Pin-Edge |
+| J4 | 1 | traight S VOUT-DIF-1X2 |
+| J6 | 1 | traight S 8_PIN-2X4 |
+| J7 | 1 | traight S 6_PIN-2X3 |
+| L1 | 1 | 66A Isat= , 10% , 170nH |
+| 1 R | 1 | 1.78K Ω, 1%, 1/16W |
+| 23 R 22, R 21, R 20, R 10, R | 5 | 1K Ω, 5%, 1/16W |
+| 14 R 11, R | 2 | 0 Ω, 5%, 1/16W |
+| 2 R | 1 | 162K Ω, 1%, 1/16W |
+| 3 R | 1 | 2.67K Ω, 1%, 1/16W |
+| 4 R | 1 | 10 Ω, 1%, 1/16W |
+| 8 R 5, R | 2 | 20K Ω, 5%, 1/16W |
+| 6 R | 1 | 1.87K Ω, 1%, 1/16W |
+| 9 R | 1 | 3.48K Ω, 1%, 1/16W |
+| SW1 | 1 | 1switch , 6pins , DPDT-DPDT |
+| U1 | 1 | MAX20733 |
+|  | 1 | PCB# 35-900356-01-00 |
 
 Evaluates: MAX20733
 
@@ -201,9 +201,9 @@ Layer 4
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

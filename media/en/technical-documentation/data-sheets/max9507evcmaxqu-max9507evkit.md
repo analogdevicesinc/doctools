@@ -13,15 +13,15 @@ The Maxim CMAXQUSB+ command module provides the I 2 C/SMBus interface and is con
 
 Windows is a registered trademark of Microsoft Corp. SMBus is a trademark of Intel Corp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG |
-| C2, C5        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K    |
-| C3, C4        |     2 | 1µF ±10%, 10V X7R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X7R1A105K      |
-| J1            |     1 | 2 x 10 right-angle receptacle                                                             |
-| JU1           |     1 | 5-pin header                                                                              |
-| JU2           |     1 | 3-pin header                                                                              |
-| R1            |     1 | 100 Ω ±1% resistor (0603)                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG |
+| C2, C5 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
+| C3, C4 | 2 | 1µF ±10%, 10V X7R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X7R1A105K |
+| J1 | 1 | 2 x 10 right-angle receptacle |
+| JU1 | 1 | 5-pin header |
+| JU2 | 1 | 3-pin header |
+| R1 | 1 | 100 Ω ±1% resistor (0603) |
 
 ## Features
 
@@ -38,28 +38,28 @@ Windows is a registered trademark of Microsoft Corp. SMBus is a trademark of Int
 
 ## Ordering Information
 
-| PART              | TEMP RANGE    | IC PACKAGE        | COMMAND MODULE   |
-|-------------------|---------------|-------------------|------------------|
-| MAX9507EVKIT +    | 0°C to +70°C* | 16 TQFN (3mmx3mm) | Not included     |
-| MAX9507EVCMAXQU + | 0°C to +70°C* | 16 TQFN (3mmx3mm) | CMAXQUSB+        |
+| PART | TEMP RANGE | IC PACKAGE | COMMAND MODULE |
+| - | - | - | - |
+| MAX9507EVKIT + | 0°C to +70°C* | 16 TQFN (3mmx3mm) | Not included |
+| MAX9507EVCMAXQU + | 0°C to +70°C* | 16 TQFN (3mmx3mm) | CMAXQUSB+ |
 
 Note: The Maxim CMAXQUSB+ command module is required when using the MAX9507 EV kit software.
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                          |
-|----------------------|-------|------------------------------------------------------|
-| R2                   |     1 | 226 Ω ±1% resistor (0603)                            |
-| R3, R5               |     2 | 75 Ω ±1% resistors (0603)                            |
-| R4                   |     1 | 0 Ω resistor (0603)                                  |
-| R6                   |     1 | 15k Ω ±5% resistor (0603)                            |
-| R7-R12               |     0 | Not installed, resistors (0603)                      |
-| U1                   |     1 | MAX9507ATE+ (16-pin TQFN, 3mm x 3mm) (Top Mark: AFH) |
-| C1P, VSS             |     0 | Not installed, test points                           |
-| COM1, COM2, NO1, NO2 |     4 | BNC 50 Ω PCB vertical-mount connectors               |
-| VIDIN, VIDOUT        |     2 | BNC 75 Ω PCB vertical-mount connectors               |
-| -                    |     2 | Shunts                                               |
-| -                    |     1 | PCB: MAX9507 Evaluation Kit+                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 226 Ω ±1% resistor (0603) |
+| R3, R5 | 2 | 75 Ω ±1% resistors (0603) |
+| R4 | 1 | 0 Ω resistor (0603) |
+| R6 | 1 | 15k Ω ±5% resistor (0603) |
+| R7-R12 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | MAX9507ATE+ (16-pin TQFN, 3mm x 3mm) (Top Mark: AFH) |
+| C1P, VSS | 0 | Not installed, test points |
+| COM1, COM2, NO1, NO2 | 4 | BNC 50 Ω PCB vertical-mount connectors |
+| VIDIN, VIDOUT | 2 | BNC 75 Ω PCB vertical-mount connectors |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX9507 Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,11 +67,11 @@ Note: The Maxim CMAXQUSB+ command module is required when using the MAX9507 EV k
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden           | 408-573-4150 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9507 when contacting these component suppliers.
 
@@ -190,12 +190,12 @@ The MAX9507 is programmable to one of four I 2 C slave addresses through jumper 
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | DEV_ADD PIN      | WRITE ADDRESS   | READ ADDRESS   |
-|------------------|------------------|-----------------|----------------|
-| 1-3*             | Connected to GND | 0x98            | 0x99           |
-| 1-4              | Connected to VDD | 0x9A            | 0x9B           |
-| 1-5              | Connected to SCL | 0x9C            | 0x9D           |
-| 1-2              | Connected to SDA | 0x9E            | 0x9F           |
+| SHUNT POSITION | DEV_ADD PIN | WRITE ADDRESS | READ ADDRESS |
+| - | - | - | - |
+| 1-3* | Connected to GND | 0x98 | 0x99 |
+| 1-4 | Connected to VDD | 0x9A | 0x9B |
+| 1-5 | Connected to SCL | 0x9C | 0x9D |
+| 1-2 | Connected to SDA | 0x9E | 0x9F |
 
 <!-- image -->
 
@@ -209,10 +209,10 @@ The MAX9507 EV kit can be configured to accept either a 250mVP-P or 1VP-P input 
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT POSITION   | INPUT SIGNAL     |
-|------------------|------------------|
-| 1-2*             | 250mV P-P signal |
-| 2-3              | 1V P-P signal    |
+| SHUNT POSITION | INPUT SIGNAL |
+| - | - |
+| 1-2* | 250mV P-P signal |
+| 2-3 | 1V P-P signal |
 
 ## Dual SPST Analog Switches
 

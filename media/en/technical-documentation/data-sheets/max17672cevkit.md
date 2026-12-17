@@ -97,10 +97,10 @@ The  EV  kit  provides  a  MODE/SYNC  PCB  pad  to  syn -chronize  the  MAX17672
 
 ## Table 1. Step-Down Converter Enable (EN/UVLO) Jumper (JU1) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | OUTPUT                                                  |
-|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| Not installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| 1-2              | Connected to GND                                           | Disabled                                                |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| Not installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| 1-2 | Connected to GND | Disabled |
 
 * Default position.
 
@@ -122,10 +122,10 @@ The MAX17672CEVKIT# PCB has designated footprints for  the  placement  of  condu
 
 ## Table 2. MODE Selection (MODE/SYNC) Jumper (JU2) Settings
 
-| SHUNT POSITION   | MODE/SYNC PIN    | MODE                  |
-|------------------|------------------|-----------------------|
-| 1-2              | Connected to GND | PWM Mode of operation |
-| Not installed*   | Unconnected      | PFM Mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MODE |
+| - | - | - |
+| 1-2 | Connected to GND | PWM Mode of operation |
+| Not installed* | Unconnected | PFM Mode of operation |
 
 * Default position.
 
@@ -219,14 +219,14 @@ MAX17672CCONDUCTEDEMISSIONSPLOT 5VOUTPUT,150mALOADCURRENT
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE                |
-|-----------------|------------------------|
-| Coilcraft, Inc. | www.coilcraft.com      |
-| MurataAmericas  | www.murataamericas.com |
-| Panasonic Corp. | www.panasonic.com      |
-| Vishay          | www.vishay.com         |
-| TDK             | www.tdk.com            |
-| Taiyo Yuden     | www.yuden.co.jp/eu/    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| MurataAmericas | www.murataamericas.com |
+| Panasonic Corp. | www.panasonic.com |
+| Vishay | www.vishay.com |
+| TDK | www.tdk.com |
+| Taiyo Yuden | www.yuden.co.jp/eu/ |
 
 Note: Indicate that you are using the MAX17672 when contacting these component suppliers.
 
@@ -238,36 +238,36 @@ Note: Indicate that you are using the MAX17672 when contacting these component s
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
-| MAX17672CEVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX17672CEVKIT# | EVKIT |
 
 ## MAX17672C EV System Bill of Materials
 
-|   No. | Designator   | Description                                                       |   Quantity | Manufacturer Part Number    |
-|-------|--------------|-------------------------------------------------------------------|------------|-----------------------------|
-|     1 | C1           | 1μF, 10%, 100V, X7R,Ceramic capacitor (1206)                      |          1 | TAIYO YUDEN HMK316B7105KL-T |
-|     2 | C2           | 2.2μF, 10%, 10V, X7R,Ceramic capacitor (0603)                     |          1 | MURATA GRM188R71A225KE15    |
-|     3 | C4           | 4.7μF, 10%, 16V, X7R,Ceramic capacitor (0603)                     |          1 | MURATA GRM188Z71C475KE21    |
-|     4 | C5           | 22μF, 20%, 100V, Electrolytic capacitor                           |          1 | PANASONIC EEE-TG2A220UP     |
-|     5 | C7           | 0.1μF, 10%, 16V, X7R,Ceramic capacitor (0402)                     |          1 | TAIYO YUDEN EMK105B7104KV-F |
-|     6 | C9           | 0.1μF, 10%, 100V, X7R,Ceramic capacitor (0603)                    |          1 | TAIYO YUDEN HMK107B7104KA-T |
-|     7 | JU1, JU2     | 2-pin header (36-pin header 0.1' centers)                         |          2 | SULLINS PEC02SAAN           |
-|     8 | L1           | INDUCTOR, 68μH, 0.29A                                             |          1 | COILCRAFT LPS3015-683MR     |
-|     9 | R1           | 3.32MΩ, ±1%, 1/16W, resistor (0402)                               |          1 |                             |
-|    10 | R2           | 787kΩ, ±1%, 1/16W, resistor (0402)                                |          1 |                             |
-|    11 | R3           | 261kΩ, ±1%, 1/16W, resistor (0402)                                |          1 |                             |
-|    12 | R4           | 49.9kΩ, ±1%, 1/16W, resistor (0402)                               |          1 |                             |
-|    13 | R6           | 10kΩ, ±1%, 1/16W, resistor (0402)                                 |          1 |                             |
-|    14 | R7           | 0Ω, ±5%, 1/16W, resistor (0402)                                   |          1 |                             |
-|    15 | U1           | Integrated Step-down Converter with a Linear Regulator, MAX17672C |          1 | MAXIM MAX17672CATB+         |
-|    16 | C10          | OPTIONAL: 1µF, 10%, 100V, X7R, Ceramic capacitor (1206)           |          1 | TAIYO YUDEN HMK316B7105KL-T |
-|    17 | L2           | OPTIONAL: INDUCTOR, 8.2μH, 2.2A (3mm x 3mm)                       |          1 | COILCRAFT LPS3010-822ME     |
+| No. | Designator | Description | Quantity | Manufacturer Part Number |
+| - | - | - | - | - |
+| 1 | C1 | 1μF, 10%, 100V, X7R,Ceramic capacitor (1206) | 1 | TAIYO YUDEN HMK316B7105KL-T |
+| 2 | C2 | 2.2μF, 10%, 10V, X7R,Ceramic capacitor (0603) | 1 | MURATA GRM188R71A225KE15 |
+| 3 | C4 | 4.7μF, 10%, 16V, X7R,Ceramic capacitor (0603) | 1 | MURATA GRM188Z71C475KE21 |
+| 4 | C5 | 22μF, 20%, 100V, Electrolytic capacitor | 1 | PANASONIC EEE-TG2A220UP |
+| 5 | C7 | 0.1μF, 10%, 16V, X7R,Ceramic capacitor (0402) | 1 | TAIYO YUDEN EMK105B7104KV-F |
+| 6 | C9 | 0.1μF, 10%, 100V, X7R,Ceramic capacitor (0603) | 1 | TAIYO YUDEN HMK107B7104KA-T |
+| 7 | JU1, JU2 | 2-pin header (36-pin header 0.1' centers) | 2 | SULLINS PEC02SAAN |
+| 8 | L1 | INDUCTOR, 68μH, 0.29A | 1 | COILCRAFT LPS3015-683MR |
+| 9 | R1 | 3.32MΩ, ±1%, 1/16W, resistor (0402) | 1 |  |
+| 10 | R2 | 787kΩ, ±1%, 1/16W, resistor (0402) | 1 |  |
+| 11 | R3 | 261kΩ, ±1%, 1/16W, resistor (0402) | 1 |  |
+| 12 | R4 | 49.9kΩ, ±1%, 1/16W, resistor (0402) | 1 |  |
+| 13 | R6 | 10kΩ, ±1%, 1/16W, resistor (0402) | 1 |  |
+| 14 | R7 | 0Ω, ±5%, 1/16W, resistor (0402) | 1 |  |
+| 15 | U1 | Integrated Step-down Converter with a Linear Regulator, MAX17672C | 1 | MAXIM MAX17672CATB+ |
+| 16 | C10 | OPTIONAL: 1µF, 10%, 100V, X7R, Ceramic capacitor (1206) | 1 | TAIYO YUDEN HMK316B7105KL-T |
+| 17 | L2 | OPTIONAL: INDUCTOR, 8.2μH, 2.2A (3mm x 3mm) | 1 | COILCRAFT LPS3010-822ME |
 
-| Jumper Table   | Jumper Table   |
-|----------------|----------------|
-| Jumper         | Shunt Position |
-| JU1, JU2       | Open           |
+| Jumper Table | Jumper Table |
+| - | - |
+| Jumper | Shunt Position |
+| JU1, JU2 | Open |
 
 ## Evaluates: MAX17672 5V Buck Output Voltage and 1.8V Linear Regulator Output Voltage
 
@@ -341,10 +341,10 @@ MAX17672C EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION          | PAGES CHANGED   |
-|-------------------|-----------------|----------------------|-----------------|
-|                 0 | 12/18           | Initial release      | -               |
-|                 1 | 7/19            | Updated all sections | 1-12            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/18 | Initial release | - |
+| 1 | 7/19 | Updated all sections | 1-12 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

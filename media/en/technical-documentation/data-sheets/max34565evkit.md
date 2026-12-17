@@ -13,19 +13,19 @@ Note: The  PCB  used  for  the  MAX34565  EV  kit  also supports the MAX34564. T
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1            |     1 | 0.1 F F, 25V X7R ceramic capacitor (0805) Venkel C0805X7R250-104KNE |
-| C2            |     1 | 2.2 F F, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E225K     |
-| C3            |     1 | 270pF X7R ceramic capacitor (0805) Venkel C0805X7R500-271KNE        |
-| J1            |     1 | Red banana jack                                                     |
-| J2            |     1 | Black banana jack                                                   |
-| J3            |     1 | Blue banana jack                                                    |
-| R1            |     1 | 0 I ± 1% resistor (0805) Venkel CR0805-10W-000T                     |
-| R2            |     1 | 15 I ± 1% resistor (0805) Venkel CR0805-10W-15R0FT                  |
-| R3            |     1 | Resistor, do not populate                                           |
-| TP1-TP7       |     7 | Test points                                                         |
-| U1            |     1 | 12V hot-plug switch (10 TDFN-EP*) Maxim MAX34565ETB+                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F, 25V X7R ceramic capacitor (0805) Venkel C0805X7R250-104KNE |
+| C2 | 1 | 2.2 F F, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E225K |
+| C3 | 1 | 270pF X7R ceramic capacitor (0805) Venkel C0805X7R500-271KNE |
+| J1 | 1 | Red banana jack |
+| J2 | 1 | Black banana jack |
+| J3 | 1 | Blue banana jack |
+| R1 | 1 | 0 I ± 1% resistor (0805) Venkel CR0805-10W-000T |
+| R2 | 1 | 15 I ± 1% resistor (0805) Venkel CR0805-10W-15R0FT |
+| R3 | 1 | Resistor, do not populate |
+| TP1-TP7 | 7 | Test points |
+| U1 | 1 | 12V hot-plug switch (10 TDFN-EP*) Maxim MAX34565ETB+ |
 
 ## S MAX34565 EV Kit Board
 
@@ -89,8 +89,8 @@ Figure 3. MAX34564/MAX34565 EV Kit PCB Bottom
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX34565EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -101,8 +101,8 @@ Figure 3. MAX34564/MAX34565 EV Kit PCB Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

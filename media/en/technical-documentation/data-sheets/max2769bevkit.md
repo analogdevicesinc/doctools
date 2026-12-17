@@ -18,8 +18,8 @@ This document provides a component list, a list of equipment required  to  evalu
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2769BEVKIT# | EV Kit |
 
 #Denotes RoHS-compliant
@@ -83,12 +83,12 @@ To  minimize  coupling  between  different  sections  of  the IC,  each  V CC   
 
 ## Component Suppliers
 
-| SUPPLIER              | WEBSITE        |
-|-----------------------|----------------|
-| AVX Corp.             | www.avx.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| AVX Corp. | www.avx.com |
 | Murata Mfg. Co., Ltd. | www.murata.com |
-| Rakon Ltd.            | www.rakon.com  |
-| Texas Instruments     | www.ti.com     |
+| Rakon Ltd. | www.rakon.com |
+| Texas Instruments | www.ti.com |
 
 Note:
 
@@ -96,30 +96,30 @@ Indicate that you are using the MAX2769B when contacting these component supplie
 
 ## MAX2769B Evaluation Kit Bill of Materials
 
-| DESIGNATION                                                                      |   QTY | DESCRIPTION                                                  |
-|----------------------------------------------------------------------------------|-------|--------------------------------------------------------------|
-| C1-C4, C7, C16-C19, C21, C22, C23, C41-C45, C48, C49, C50, C53, C54, C55         |    23 | 0.1µF ±10% capacitors (0402) Murata GRM155R61A104K           |
-| C5, C8-C12, C14, C31, C40, C56, C67                                              |    11 | 100pF ±5% capacitors (0402) Murata GRM1555C1H101J            |
-| C6, C61, C62                                                                     |     3 | 10µF ±10% tantalum capacitors (B case) AVX TAJB106K016       |
-| C15, C25, C27, C29, C30, C57, C58, C65                                           |     8 | 0.01µF ±10% capacitors (0402) Murata GRM155R71C103K          |
-| C24                                                                              |     1 | 27pF ±5% capacitor (0402) Murata GRM1555C1H270J              |
-| C26, C36                                                                         |     2 | 6800pF ±10% capacitors (0402) Murata GRM155R71H682K          |
-| C28                                                                              |     1 | 470pF ±10% capacitor (0402) Murata GRM155R71H471K            |
-| C32-C35, C37, C38, C39, C58, C66, C68, C69                                       |     0 | Not installed, capacitors                                    |
-| C46, C47, C51, C52                                                               |     4 | 10pF ±5% capacitors (0402) Murata GRM1555C1H10R0J            |
-| C59, C60, C63, C64, C70                                                          |     5 | 1.0µF ±10% capacitors (0402) Murata GRM155R60J105K           |
-| J1, J2, J3, J6, J7, J8, J10, J11, J12                                            |     9 | SMAend-launch jack receptacles, 0.062in Johnson 142-0701-801 |
-| J9                                                                               |     1 | 2 x 5 dual inline header, 100-mil center Sullins PEC36DAAN   |
-| JDR1                                                                             |     1 | DB25 right-angle male connector AMP 5747238-4                |
-| L2, L3                                                                           |     0 | Not installed, inductors                                     |
-| R1, R26-R29, R35-R43, R56                                                        |     0 | Not installed, resistors                                     |
-| R2, R10, R17, R21, R22, R23, R31-R34, R44-R55, R57, R59, R60, R66, R67, R68, R71 |    29 | 0Ω ±5% resistors (0402)                                      |
-| R4, R24, R25                                                                     |     3 | 20kΩ ±5% resistors (0402)                                    |
-| R5-R9, R30, R61-R65, R69, R70                                                    |    13 | 10kΩ ±1% resistors (0402)                                    |
-| R11, R14, R15                                                                    |     3 | 47.5Ω ±1% resistors (0402)                                   |
-| R12, R13, R18, R19                                                               |     4 | 75Ω ±1% resistors (0402)                                     |
-| R16                                                                              |     1 | 22.1Ω ±1% resistor (0402)                                    |
-| R20                                                                              |     1 | 100kΩ ±1% resistor (0402)                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C7, C16-C19, C21, C22, C23, C41-C45, C48, C49, C50, C53, C54, C55 | 23 | 0.1µF ±10% capacitors (0402) Murata GRM155R61A104K |
+| C5, C8-C12, C14, C31, C40, C56, C67 | 11 | 100pF ±5% capacitors (0402) Murata GRM1555C1H101J |
+| C6, C61, C62 | 3 | 10µF ±10% tantalum capacitors (B case) AVX TAJB106K016 |
+| C15, C25, C27, C29, C30, C57, C58, C65 | 8 | 0.01µF ±10% capacitors (0402) Murata GRM155R71C103K |
+| C24 | 1 | 27pF ±5% capacitor (0402) Murata GRM1555C1H270J |
+| C26, C36 | 2 | 6800pF ±10% capacitors (0402) Murata GRM155R71H682K |
+| C28 | 1 | 470pF ±10% capacitor (0402) Murata GRM155R71H471K |
+| C32-C35, C37, C38, C39, C58, C66, C68, C69 | 0 | Not installed, capacitors |
+| C46, C47, C51, C52 | 4 | 10pF ±5% capacitors (0402) Murata GRM1555C1H10R0J |
+| C59, C60, C63, C64, C70 | 5 | 1.0µF ±10% capacitors (0402) Murata GRM155R60J105K |
+| J1, J2, J3, J6, J7, J8, J10, J11, J12 | 9 | SMAend-launch jack receptacles, 0.062in Johnson 142-0701-801 |
+| J9 | 1 | 2 x 5 dual inline header, 100-mil center Sullins PEC36DAAN |
+| JDR1 | 1 | DB25 right-angle male connector AMP 5747238-4 |
+| L2, L3 | 0 | Not installed, inductors |
+| R1, R26-R29, R35-R43, R56 | 0 | Not installed, resistors |
+| R2, R10, R17, R21, R22, R23, R31-R34, R44-R55, R57, R59, R60, R66, R67, R68, R71 | 29 | 0Ω ±5% resistors (0402) |
+| R4, R24, R25 | 3 | 20kΩ ±5% resistors (0402) |
+| R5-R9, R30, R61-R65, R69, R70 | 13 | 10kΩ ±1% resistors (0402) |
+| R11, R14, R15 | 3 | 47.5Ω ±1% resistors (0402) |
+| R12, R13, R18, R19 | 4 | 75Ω ±1% resistors (0402) |
+| R16 | 1 | 22.1Ω ±1% resistor (0402) |
+| R20 | 1 | 100kΩ ±1% resistor (0402) |
 
 │
 
@@ -127,21 +127,21 @@ Evaluates: MAX2769B
 
 ## MAX2769B Evaluation Kit Bill of Materials (continued)
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                                                  |
-|----------------------------|-------|----------------------------------------------------------------------------------------------|
-| T1, T2, T3                 |     0 | Not installed                                                                                |
-| TP1-TP5, TP10, TP11, TP15  |     8 | PC mini-red test points Keystone 5000                                                        |
-| U1, U2                     |     2 | MAX8510EXK29+ ultra-low-noise, high PSRR, low-dropout, 120mA linear regulators               |
-| U8                         |     1 | 16.368MHz TCXO Rakon IT3205BE                                                                |
-| U10, U11, U28              |     0 | Not installed                                                                                |
-| U12, U18                   |     2 | MAX4444ESE+ ultra-high-speed, low-distortion, differential- to-single-ended line receivers   |
-| U14                        |     1 | MAX4447ESE+ 6500V/µs wideband, high-output-current, single-ended-to-differential line driver |
-| U21                        |     1 | MAX2769BETI+ low-power, single-conversion, low-IF GPS receiver                               |
-| U23                        |     1 | SN74LV07ADR hex buffer/driver with open-drain output Texas Instruments SN74LV 07ADR          |
-| W1-W12, W18, W19, W20, W28 |    16 | 1 x 2 inline headers, 100-mil center Sullins PEC36SAAN                                       |
-| W13-W17, W23               |     6 | 1 x 3-inline headers, 100-mil center Sullins PEC36SAAN                                       |
-| Y2                         |     0 | Not installed                                                                                |
-| -                          |    17 | Shorting jumpers, gold finish contact (W1-W9, W13-W18, W23, W28) Sullins SSC02SYAN           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| T1, T2, T3 | 0 | Not installed |
+| TP1-TP5, TP10, TP11, TP15 | 8 | PC mini-red test points Keystone 5000 |
+| U1, U2 | 2 | MAX8510EXK29+ ultra-low-noise, high PSRR, low-dropout, 120mA linear regulators |
+| U8 | 1 | 16.368MHz TCXO Rakon IT3205BE |
+| U10, U11, U28 | 0 | Not installed |
+| U12, U18 | 2 | MAX4444ESE+ ultra-high-speed, low-distortion, differential- to-single-ended line receivers |
+| U14 | 1 | MAX4447ESE+ 6500V/µs wideband, high-output-current, single-ended-to-differential line driver |
+| U21 | 1 | MAX2769BETI+ low-power, single-conversion, low-IF GPS receiver |
+| U23 | 1 | SN74LV07ADR hex buffer/driver with open-drain output Texas Instruments SN74LV 07ADR |
+| W1-W12, W18, W19, W20, W28 | 16 | 1 x 2 inline headers, 100-mil center Sullins PEC36SAAN |
+| W13-W17, W23 | 6 | 1 x 3-inline headers, 100-mil center Sullins PEC36SAAN |
+| Y2 | 0 | Not installed |
+| - | 17 | Shorting jumpers, gold finish contact (W1-W9, W13-W18, W23, W28) Sullins SSC02SYAN |
 
 │
 
@@ -183,9 +183,9 @@ Figure 5. MAX2769B EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

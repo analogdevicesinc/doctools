@@ -83,9 +83,9 @@ The MAX15258 and MAX15013 require a secondary 8.5V to 12V power supply (DRV) for
 
 ## Table 1. J3 and J4 Jumper Selection
 
-| JUMPER CONNECTIONS                    | DRV VOLTAGE           |
-|---------------------------------------|-----------------------|
-| J3 installed and J4 installed*        | Onboard power supply  |
+| JUMPER CONNECTIONS | DRV VOLTAGE |
+| - | - |
+| J3 installed and J4 installed* | Onboard power supply |
 | J3 not installed and J4 not installed | External power supply |
 
 ## Bode Plot
@@ -118,12 +118,12 @@ The EV kit provides four selectable I 2 C addresses by installing a shunt on jum
 
 Table 2. I 2 C Address Selection
 
-| JUMPER CONNECTIONS                      |   I 2 C CONTROLLER ADDRESS |
-|-----------------------------------------|----------------------------|
-| Installed between pin 1 and pin 2 on J6 |                    1010101 |
-| Installed between pin 3 and pin 4 on J6 |                    1010010 |
-| Installed between pin 5 and pin 6 on J6 |                    1010000 |
-| J6 not installed*                       |                    1010111 |
+| JUMPER CONNECTIONS | I 2 C CONTROLLER ADDRESS |
+| - | - |
+| Installed between pin 1 and pin 2 on J6 | 1010101 |
+| Installed between pin 3 and pin 4 on J6 | 1010010 |
+| Installed between pin 5 and pin 6 on J6 | 1010000 |
+| J6 not installed* | 1010111 |
 
 ## Connecting Multiple EV Kits Together
 
@@ -189,40 +189,40 @@ The MAX15258 GUI also provides plots for voltage/current telemetry on the right 
 
 ## MAX15258 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                                                                                                               | DNI/DNP   |   QTY | MFR PART#                                                                             | MANUFACTURER                                        | VALUE              | DESCRIPTION                                                                                                                                                                        |
-|--------|---------------------------------------------------------------------------------------------------------------------------------------|-----------|-------|---------------------------------------------------------------------------------------|-----------------------------------------------------|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | AGND, CLOCK, PGND, VDRV                                                                                                               | --        |     4 | 9020 BUSS                                                                             | WEICO WIRE                                          | MAXIMPAD           | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                                                           |
-|      2 | AGND1-AGND6, BIAS, BODE+, BODE-, COMP, EN, FB, PGOOD, REFIN, SS, SYNC, VIN_N, VIN_P, VOUT_N, VOUT_P                                   | --        |    20 | 5125                                                                                  | KEYSTONE                                            | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-|      3 | C1, C44                                                                                                                               | --        |     2 | EEV-FK2A680Q                                                                          | PANASONIC                                           | 68UF               | CAP; SMT (CASE_H13); 68UF; 20%; 100V; ALUMINUM-ELECTROLYTIC                                                                                                                        |
-|      4 | C2, C39, C45                                                                                                                          | --        |     3 | TMK107B7105KA; 06033C105KAT2A; C1608X7R1E105K080AE                                    | MURATA; TAIYO YUDEN; AVX; TAIYO YUDEN               | 1UF                | CAP; SMT (0603); 1UF; 10%; 25V; X7R; CERAMIC                                                                                                                                       |
-|      5 | C3, C6, C8-C12, C14, C18-C21, C23, C25, C28, C30, C31, C34, C37, C38, C41, C42, C46, C49, C51- C55, C59, C69, C72, C74, C76-C78, C83- | --        |    42 | CGA6M3X7S2A475K200AE; CGA6M3X7S2A475K200AB; GCM32DC72A475KE02                         | TDK; TDK; MURATA                                    | 4.7UF              | CAP; SMT (1210); 4.7UF; 10%; 100V; X7S; CERAMIC                                                                                                                                    |
-|      6 | C4, C13, C47, C58, C73, C90, C100, C103                                                                                               | --        |     8 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K   | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA             | 0.1UF              | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC                                                                                                                                    |
-|      7 | C5, C7                                                                                                                                | --        |     2 | C0603C101J2GAC                                                                        | KEMET                                               | 100PF              | CAP; SMT (0603); 100PF; 5%; 200V; C0G; CERAMIC                                                                                                                                     |
-|      8 | C16, C26, C27, C48                                                                                                                    | --        |     4 | GRM1555C1E102JA01; C1005C0G1E102J050BA                                                | MURATA; TDK                                         | 1000PF             | CAP; SMT (0402); 1000PF; 5%; 25V; C0G; CERAMIC                                                                                                                                     |
-|      9 | C17, C36, C50                                                                                                                         | --        |     3 | CC0402KRX7R8BB682; C0402X7R250-682KN                                                  | YAGEO; VENKEL LTD                                   | 6800PF             | CAP; SMT (0402); 6800PF; 10%; 25V; X7R; CERAMIC                                                                                                                                    |
-|     10 | C29                                                                                                                                   | --        |     1 | GRM155R71H102JA01; GCM155R71H102JA37                                                  | MURATA; MURATA                                      | 1000PF             | CAP; SMT (0402); 1000PF; 5%; 50V; X7R; CERAMIC                                                                                                                                     |
-|     11 | C32                                                                                                                                   | --        |     1 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN; UMK105B7103KV | KEMET; MURATA; TDK; SAMSUNG ELECTRONIC; TAIYO YUDEN | 0.01UF             | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC                                                                                                                                    |
-|     12 | C33                                                                                                                                   | --        |     1 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55                                | TDK; MURATA; MURATA                                 | 0.047UF            | CAP; SMT (0402); 0.047UF; 10%; 25V; X7R; CERAMIC                                                                                                                                   |
-|     13 | C35                                                                                                                                   | --        |     1 | GRM155R71H683KE14; GCM155R71H683KE02                                                  | MURATA; MURATA                                      | 0.068UF            | CAP; SMT (0402); 0.068UF; 10%; 50V; X7R; CERAMIC                                                                                                                                   |
-|     14 | C40                                                                                                                                   | --        |     1 | GRM188C71E225KE11                                                                     | MURATA                                              | 2.2UF              | CAP; SMT (0603); 2.2UF; 10%; 25V; X7S; CERAMIC                                                                                                                                     |
-|     15 | C43, C89, C104, C106                                                                                                                  | --        |     4 | EEH-ZS1J151P                                                                          | PANASONIC                                           | 150UF              | CAP; SMT (CASE_G16); 150UF; 20%; 63V; N/A; ALUMINUM-ELECTROLYTIC                                                                                                                   |
-|     16 | C56                                                                                                                                   | --        |     1 | EEE-FK2A220P                                                                          | PANASONIC                                           | 22UF               | CAP; SMT (CASE_F); 22UF; 20%; 100V; ALUMINUM-ELECTROLYTIC                                                                                                                          |
-|     17 | C57                                                                                                                                   | --        |     1 | C3216X7R2A105K160AA; GCH31CR72A105KE01; HMK316B7105KLH                                | MURATA; TDK; MURATA; TAIYO YUDEN                    | 1UF                | CAP; SMT (1206); 1UF; 10%; 100V; X7R; CERAMIC                                                                                                                                      |
-|     18 | C60                                                                                                                                   | --        |     1 | GRT155R61C105KE01                                                                     | MURATA                                              | 1UF                | CAP; SMT (0402); 1UF; 10%; 16V; X5R; CERAMIC                                                                                                                                       |
-|     19 | C61, C64, C105                                                                                                                        | --        |     3 | GRM219R6YA475KA73                                                                     | MURATA                                              | 4.7UF              | CAP; SMT (0805); 4.7UF; 10%; 35V; X5R; CERAMIC                                                                                                                                     |
-|     20 | C63, C68                                                                                                                              | --        |     2 | 04025C470KAT2A                                                                        | AVX                                                 | 47PF               | CAP; SMT (0402); 47PF; 10%; 50V; X7R; CERAMIC                                                                                                                                      |
-|     21 | C107                                                                                                                                  | --        |     1 | C0402C103J3RAC                                                                        | KEMET                                               | 0.01UF             | CAP; SMT (0402); 0.01UF; 5%; 25V; X7R; CERAMIC                                                                                                                                     |
-|     22 | C108                                                                                                                                  | --        |     1 | C0402C104J4RAC; GCM155R71C104JA55                                                     | KEMET; MURATA                                       | 0.1UF              | CAP; SMT (0402); 0.1UF; 5%; 16V; X7R; CERAMIC                                                                                                                                      |
-|     23 | C109                                                                                                                                  | --        |     1 | C0402X7R250-562KNE; GRM155R71E562KA01; GMD155R71E562KA01                              | VENKEL LTD; MURATA; MURATA                          | 5600PF             | CAP; SMT (0402); 5600PF; 10%; 25V; X7R; CERAMIC                                                                                                                                    |
-|     24 | D1-D4                                                                                                                                 | --        |     4 | BAV16WS-7-F                                                                           | DIODES INCORPORATED                                 | BAV16WS            | DIODE; SWT; SMT (SOD-323); PIV=75V; IF=0.3A                                                                                                                                        |
-|     25 | D5                                                                                                                                    | --        |     1 | SMAJ64A                                                                               | LITTELFUSE                                          | 64V                | DIODE; TVS; SMA (DO-214AC); PIV=64V; IF=3.9A                                                                                                                                       |
-|     26 | J1, J8, J10                                                                                                                           | --        |     3 | LS2-110-01-S-D-RA1                                                                    | SAMTEC                                              | LS2-110-01-S-D-RA1 | CONNECTOR; THROUGH HOLE; SELF MATING HERMAPHRODITIC STRIP SHROUD DOWN; RIGHT ANGLE; 20PINS                                                                                         |
-|     27 | J2, J9, J11                                                                                                                           | --        |     3 | LS2-110-01-S-D-RA2                                                                    | SAMTEC                                              | LS2-110-01-S-D-RA2 | CONNECTOR; THROUGH HOLE; SELF MATING HERMAPHRODITIC STRIP SHROUD UP; RIGHT ANGLE; 20PINS                                                                                           |
-|     28 | J3, J4, J12                                                                                                                           | --        |     3 | PEC02SAAN                                                                             | SULLINS                                             | PEC02SAAN          | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                                          |
-|     29 | J6                                                                                                                                    | --        |     1 | TSW-102-26-T-T                                                                        | SAMTEC                                              | TSW-102-26-T-T     | CONNECTOR; THROUGH HOLE; TSW SERIES; TRIPLE ROW; STRAIGHT; 6PINS                                                                                                                   |
-|     30 | J7, J13                                                                                                                               | --        |     2 | TSW-110-09-G-S                                                                        | SAMTEC                                              | TSW-110-09-G-S     | CONNECTOR; MALE; THROUGH HOLE; 0.025 IN SQ POST HEADER; STRAIGHT; 10PINS                                                                                                           |
-|     31 | L1, L2                                                                                                                                | --        |     2 | SER2918H-103KL                                                                        | COILCRAFT                                           | 10UH               | INDUCTOR; SMT; FERRITE; 10UH; 10%; 28A                                                                                                                                             |
-|     32 | L3                                                                                                                                    | --        |     1 | 74408943101                                                                           | WURTH ELECTRONICS INC.                              | 100UH              | INDUCTOR; SMT; MAGNETICALLY SHIELDED FERRITE BOBBIN CORE;                                                                                                                          |
+| ITEM | REF_DES | DNI/DNP | QTY | MFR PART# | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | AGND, CLOCK, PGND, VDRV | -- | 4 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 2 | AGND1-AGND6, BIAS, BODE+, BODE-, COMP, EN, FB, PGOOD, REFIN, SS, SYNC, VIN_N, VIN_P, VOUT_N, VOUT_P | -- | 20 | 5125 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 3 | C1, C44 | -- | 2 | EEV-FK2A680Q | PANASONIC | 68UF | CAP; SMT (CASE_H13); 68UF; 20%; 100V; ALUMINUM-ELECTROLYTIC |
+| 4 | C2, C39, C45 | -- | 3 | TMK107B7105KA; 06033C105KAT2A; C1608X7R1E105K080AE | MURATA; TAIYO YUDEN; AVX; TAIYO YUDEN | 1UF | CAP; SMT (0603); 1UF; 10%; 25V; X7R; CERAMIC |
+| 5 | C3, C6, C8-C12, C14, C18-C21, C23, C25, C28, C30, C31, C34, C37, C38, C41, C42, C46, C49, C51- C55, C59, C69, C72, C74, C76-C78, C83- | -- | 42 | CGA6M3X7S2A475K200AE; CGA6M3X7S2A475K200AB; GCM32DC72A475KE02 | TDK; TDK; MURATA | 4.7UF | CAP; SMT (1210); 4.7UF; 10%; 100V; X7S; CERAMIC |
+| 6 | C4, C13, C47, C58, C73, C90, C100, C103 | -- | 8 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 100V; X7R; CERAMIC |
+| 7 | C5, C7 | -- | 2 | C0603C101J2GAC | KEMET | 100PF | CAP; SMT (0603); 100PF; 5%; 200V; C0G; CERAMIC |
+| 8 | C16, C26, C27, C48 | -- | 4 | GRM1555C1E102JA01; C1005C0G1E102J050BA | MURATA; TDK | 1000PF | CAP; SMT (0402); 1000PF; 5%; 25V; C0G; CERAMIC |
+| 9 | C17, C36, C50 | -- | 3 | CC0402KRX7R8BB682; C0402X7R250-682KN | YAGEO; VENKEL LTD | 6800PF | CAP; SMT (0402); 6800PF; 10%; 25V; X7R; CERAMIC |
+| 10 | C29 | -- | 1 | GRM155R71H102JA01; GCM155R71H102JA37 | MURATA; MURATA | 1000PF | CAP; SMT (0402); 1000PF; 5%; 50V; X7R; CERAMIC |
+| 11 | C32 | -- | 1 | C0402C103K5RAC; GRM155R71H103KA88; C1005X7R1H103K050BE; CL05B103KB5NNN; UMK105B7103KV | KEMET; MURATA; TDK; SAMSUNG ELECTRONIC; TAIYO YUDEN | 0.01UF | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC |
+| 12 | C33 | -- | 1 | C1005X7R1E473K050BC; GRM155R71E473K; GCM155R71E473KA55 | TDK; MURATA; MURATA | 0.047UF | CAP; SMT (0402); 0.047UF; 10%; 25V; X7R; CERAMIC |
+| 13 | C35 | -- | 1 | GRM155R71H683KE14; GCM155R71H683KE02 | MURATA; MURATA | 0.068UF | CAP; SMT (0402); 0.068UF; 10%; 50V; X7R; CERAMIC |
+| 14 | C40 | -- | 1 | GRM188C71E225KE11 | MURATA | 2.2UF | CAP; SMT (0603); 2.2UF; 10%; 25V; X7S; CERAMIC |
+| 15 | C43, C89, C104, C106 | -- | 4 | EEH-ZS1J151P | PANASONIC | 150UF | CAP; SMT (CASE_G16); 150UF; 20%; 63V; N/A; ALUMINUM-ELECTROLYTIC |
+| 16 | C56 | -- | 1 | EEE-FK2A220P | PANASONIC | 22UF | CAP; SMT (CASE_F); 22UF; 20%; 100V; ALUMINUM-ELECTROLYTIC |
+| 17 | C57 | -- | 1 | C3216X7R2A105K160AA; GCH31CR72A105KE01; HMK316B7105KLH | MURATA; TDK; MURATA; TAIYO YUDEN | 1UF | CAP; SMT (1206); 1UF; 10%; 100V; X7R; CERAMIC |
+| 18 | C60 | -- | 1 | GRT155R61C105KE01 | MURATA | 1UF | CAP; SMT (0402); 1UF; 10%; 16V; X5R; CERAMIC |
+| 19 | C61, C64, C105 | -- | 3 | GRM219R6YA475KA73 | MURATA | 4.7UF | CAP; SMT (0805); 4.7UF; 10%; 35V; X5R; CERAMIC |
+| 20 | C63, C68 | -- | 2 | 04025C470KAT2A | AVX | 47PF | CAP; SMT (0402); 47PF; 10%; 50V; X7R; CERAMIC |
+| 21 | C107 | -- | 1 | C0402C103J3RAC | KEMET | 0.01UF | CAP; SMT (0402); 0.01UF; 5%; 25V; X7R; CERAMIC |
+| 22 | C108 | -- | 1 | C0402C104J4RAC; GCM155R71C104JA55 | KEMET; MURATA | 0.1UF | CAP; SMT (0402); 0.1UF; 5%; 16V; X7R; CERAMIC |
+| 23 | C109 | -- | 1 | C0402X7R250-562KNE; GRM155R71E562KA01; GMD155R71E562KA01 | VENKEL LTD; MURATA; MURATA | 5600PF | CAP; SMT (0402); 5600PF; 10%; 25V; X7R; CERAMIC |
+| 24 | D1-D4 | -- | 4 | BAV16WS-7-F | DIODES INCORPORATED | BAV16WS | DIODE; SWT; SMT (SOD-323); PIV=75V; IF=0.3A |
+| 25 | D5 | -- | 1 | SMAJ64A | LITTELFUSE | 64V | DIODE; TVS; SMA (DO-214AC); PIV=64V; IF=3.9A |
+| 26 | J1, J8, J10 | -- | 3 | LS2-110-01-S-D-RA1 | SAMTEC | LS2-110-01-S-D-RA1 | CONNECTOR; THROUGH HOLE; SELF MATING HERMAPHRODITIC STRIP SHROUD DOWN; RIGHT ANGLE; 20PINS |
+| 27 | J2, J9, J11 | -- | 3 | LS2-110-01-S-D-RA2 | SAMTEC | LS2-110-01-S-D-RA2 | CONNECTOR; THROUGH HOLE; SELF MATING HERMAPHRODITIC STRIP SHROUD UP; RIGHT ANGLE; 20PINS |
+| 28 | J3, J4, J12 | -- | 3 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 29 | J6 | -- | 1 | TSW-102-26-T-T | SAMTEC | TSW-102-26-T-T | CONNECTOR; THROUGH HOLE; TSW SERIES; TRIPLE ROW; STRAIGHT; 6PINS |
+| 30 | J7, J13 | -- | 2 | TSW-110-09-G-S | SAMTEC | TSW-110-09-G-S | CONNECTOR; MALE; THROUGH HOLE; 0.025 IN SQ POST HEADER; STRAIGHT; 10PINS |
+| 31 | L1, L2 | -- | 2 | SER2918H-103KL | COILCRAFT | 10UH | INDUCTOR; SMT; FERRITE; 10UH; 10%; 28A |
+| 32 | L3 | -- | 1 | 74408943101 | WURTH ELECTRONICS INC. | 100UH | INDUCTOR; SMT; MAGNETICALLY SHIELDED FERRITE BOBBIN CORE; |
 
 Evaluates: MAX15258
 
@@ -230,61 +230,61 @@ Evaluates: MAX15258
 
 ## Evaluates: MAX15258
 
-|    |                                                    |     |    |                                                  |                                       |                   | 100UH; TOL=+/-20%; 0.52A; -40 DEGC TO +125 DEGC                                                                                              |
-|----|----------------------------------------------------|-----|----|--------------------------------------------------|---------------------------------------|-------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| 33 | MH1-MH4                                            | --  |  4 | P440.375                                         | GENERIC PART                          | N/A               | MACHINE SCREW; SLOTTED; PAN; 4- 40IN; 3/8IN; NYLON                                                                                           |
-| 34 | MH1-MH4                                            | --  |  4 | 1902B                                            | GENERIC PART                          | N/A               | STANDOFF; FEMALE-THREADED; HEX; 4- 40IN; 3/8IN; NYLON                                                                                        |
-| 35 | Q1-Q8                                              | --  |  8 | BSC160N15NS5ATMA1                                | INFINEON                              | BSC160N15NS5ATMA1 | TRAN; NCH; PG-TDSON8; PD-(96W); I- (56A); V-(150V) ;NOTE:PURCHASE DIRECT FROM THE MANUFACTURER                                               |
-| 36 | R1, R2, R28, R29                                   | --  |  4 | CRCW0402221RFK                                   | VISHAY DALE                           | 221               | RES; SMT (0402); 221; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                           |
-| 37 | R3, R4, R33, R34, R47-R50                          | --  |  8 | CRCW04022R0FK; CRCW04022R00FK                    | VISHAY DALE; VISHAY DALE              | 2                 | RES; SMT (0402); 2; 1%; +/-100PPM/DEGC; 0.0630W                                                                                              |
-| 38 | R6, R7, R36, R37                                   | --  |  4 | 9C04021A10R0FL                                   | YAGEO                                 | 10                | RES; SMT (0402); 10; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                            |
-| 39 | R8, R17                                            | --  |  2 | CRCW0402100KFK; RC0402FR-07100KL                 | VISHAY; YAGEO                         | 100K              | RES; SMT (0402); 100K; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                          |
-| 40 | R9, R23, R42, R57- R59, R61-R63, R65, R68-R74, R77 | --  | 18 | ERJ-2GE0R00                                      | PANASONIC                             | 0                 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                                                                  |
-| 41 | R12                                                | --  |  1 | RC0402FR-0722RL                                  | YAGEO PHYCOMP                         | 22                | RES; SMT (0402); 22; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                            |
-| 42 | R14, R39                                           | --  |  2 | WSL20103L000F                                    | VISHAY DALE                           | 0.003             | RES; SMT (2010); 0.003; 1%; +/- 150PPM/DEGC; 0.5000W                                                                                         |
-| 43 | R15                                                | --  |  1 | CR0402-FX-1783GLF                                | BOURNS                                | 178K              | RES; SMT (0402); 178K; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                          |
-| 44 | R16                                                | --  |  1 | CRCW040241K2FK                                   | VISHAY DALE                           | 41.2K             | RES; SMT (0402); 41.2K; 1%; +/- 100PPM/DEGK; 0.0630W                                                                                         |
-| 45 | R18                                                | --  |  1 | CRCW04023322FK; CRCW040233K2FK; RC0402FR-0733K2L | VISHAY; VISHAY; YAGEO                 | 33.2K             | RES; SMT (0402); 33.2K; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                         |
-| 46 | R19                                                | --  |  1 | CRCW0402332KFK                                   | VISHAY DALE                           | 332K              | RES; SMT (0402); 332K; 1%; +/- 100PPM/DEGK; 0.0630W                                                                                          |
-| 47 | R20                                                | --  |  1 | ERJ-2RKF1002                                     | PANASONIC                             | 10K               | RES; SMT (0402); 10K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                                           |
-| 48 | R21                                                | --  |  1 | ERJ-2RKF3922                                     | PANASONIC                             | 39.2K             | RES; SMT (0402); 39.2K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                                         |
-| 49 | R22                                                | --  |  1 | CRCW04026K20FK                                   | VISHAY DALE                           | 6.2K              | RES; SMT (0402); 6.2K; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                          |
-| 50 | R24, R76                                           | --  |  2 | ERJ-2RKF1001                                     | PANASONIC                             | 1K                | RES; SMT (0402); 1K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                                            |
-| 51 | R25, R40                                           | --  |  2 | ERJ-2RKF1202                                     | PANASONIC                             | 12K               | RES; SMT (0402); 12K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                                           |
-| 52 | R27, R51, R52                                      | --  |  3 | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0     | VISHAY DALE; ROHM                     | 10                | RES; SMT (0603); 10; 1%; +/- 100PPM/DEGC; 0.1000W                                                                                            |
-| 53 | R30                                                | --  |  1 | CR0402-16W-3013FT;CRCW0402301KFK                 | VENKEL LTD.; VISHAY DALE              | 301K              | RES; SMT (0402); 301K; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                          |
-| 54 | R31                                                | --  |  1 | ERJ-2RKF6982                                     | PANASONIC                             | 69.8K             | RES; SMT (0402); 69.8K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                                         |
-| 55 | R32                                                | --  |  1 | CRCW0402249KFK                                   | VISHAY DALE                           | 249K              | RES; SMT (0402); 249K; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                          |
-| 56 | R35                                                | --  |  1 | CRCW04023M01FK                                   | VISHAY DALE                           | 3.01M             | RES; SMT (0402); 3.01M; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                         |
-| 57 | R38                                                | --  |  1 | CRCW040222K1FK                                   | VISHAY DALE                           | 22.1K             | RES; SMT (0402); 22.1K; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                         |
-| 58 | R41                                                | --  |  1 | CRCW040282K0FK;MCR01MZPF8202                     | VISHAY DALE; ROHM                     | 82K               | RES; SMT (0402); 82K; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                           |
-| 59 | R43-R46                                            | --  |  4 | ERJ-2RKF4701                                     | PANASONIC                             | 4.7K              | RES; SMT (0402); 4.7K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                                          |
-| 60 | R53, R55                                           | --  |  2 | CRCW04023K00FK                                   | VISHAY DALE                           | 3K                | RES; SMT (0402); 3K; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                            |
-| 61 | R54, R56                                           | --  |  2 | RC0402FR-071KL; MCR01MZPF1001                    | YAGEO; ROHM SEMICONDUCTOR             | 1K                | RES; SMT (0402); 1K; 1%; +/- 100PPM/DEGC; 0.0630W                                                                                            |
-| 62 | R79, R80                                           | --  |  1 | RC1608J000CS;CR0603-J/- 000ELF;RC0603JR-070RL    | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH | 0                 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                                                      |
-| 63 | SW1                                                | --  |  1 | GT21MCBE                                         | C&K COMPONENTS                        | GT21MCBE          | SWITCH; DPDT; THROUGH HOLE; 20V; 0.4VA; GT SERIES; SEALED ULTRAMINIATURE TOGGLE SWITCH; RCOIL= 0.05 OHM; RINSULATION=10G OHM; C&K COMPONENTS |
-| 64 | U1, U3                                             | --  |  2 | MAX15013CASA+                                    | ANALOG DEVICES                        | MAX15013CASA+     | IC; DRV; 175V/2A; HIGH-SPEED; HALF- BRIDGE MOSFET DRIVER; NSOIC8-EP                                                                          |
-| 65 | U2                                                 | --  |  1 | MAX15258ATX+                                     | ANALOG DEVICES                        | MAX15258ATX+      | EVKIT PART - IC; MAX15258; TEMPORARY FOOTPRINT                                                                                               |
-| 66 | U4                                                 | --  |  1 | MAX17760ATC+                                     | ANALOG DEVICES                        | MAX17760ATC+      | IC; VCON; 4.5V TO 76V; 300MILLI-AMP; HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER; TDFN12-EP                                       |
-| 67 | U5                                                 | --  |  1 | MAX14933ASE+                                     | ANALOG DEVICES                        | MAX14933ASE+      | IC; ISO; TWO-CHANNEL; 2.75KV I2C ISOLATOR; NSOIC16                                                                                           |
-| 68 | VIN+, VIN-, VOUT+, VOUT-                           | --  |  4 | 111-2223-001                                     | EMERSON NETWORK POWER                 | 111-2223-001      | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS                                                                    |
-| 69 | PCB                                                | --  |  1 | MAX15258DL                                       | ANALOG DEVICES                        | PCB               | PCB:MAX15258DL                                                                                                                               |
-| 70 | C15                                                | DNP |  1 | C0402C102K5GAC                                   | KEMET                                 | 1000PF            | CAP; SMT (0402); 1000PF; 10%; 50V; C0G; CERAMIC                                                                                              |
+|  |  |  |  |  |  |  | 100UH; TOL=+/-20%; 0.52A; -40 DEGC TO +125 DEGC |
+| - | - | - | - | - | - | - | - |
+| 33 | MH1-MH4 | -- | 4 | P440.375 | GENERIC PART | N/A | MACHINE SCREW; SLOTTED; PAN; 4- 40IN; 3/8IN; NYLON |
+| 34 | MH1-MH4 | -- | 4 | 1902B | GENERIC PART | N/A | STANDOFF; FEMALE-THREADED; HEX; 4- 40IN; 3/8IN; NYLON |
+| 35 | Q1-Q8 | -- | 8 | BSC160N15NS5ATMA1 | INFINEON | BSC160N15NS5ATMA1 | TRAN; NCH; PG-TDSON8; PD-(96W); I- (56A); V-(150V) ;NOTE:PURCHASE DIRECT FROM THE MANUFACTURER |
+| 36 | R1, R2, R28, R29 | -- | 4 | CRCW0402221RFK | VISHAY DALE | 221 | RES; SMT (0402); 221; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 37 | R3, R4, R33, R34, R47-R50 | -- | 8 | CRCW04022R0FK; CRCW04022R00FK | VISHAY DALE; VISHAY DALE | 2 | RES; SMT (0402); 2; 1%; +/-100PPM/DEGC; 0.0630W |
+| 38 | R6, R7, R36, R37 | -- | 4 | 9C04021A10R0FL | YAGEO | 10 | RES; SMT (0402); 10; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 39 | R8, R17 | -- | 2 | CRCW0402100KFK; RC0402FR-07100KL | VISHAY; YAGEO | 100K | RES; SMT (0402); 100K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 40 | R9, R23, R42, R57- R59, R61-R63, R65, R68-R74, R77 | -- | 18 | ERJ-2GE0R00 | PANASONIC | 0 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| 41 | R12 | -- | 1 | RC0402FR-0722RL | YAGEO PHYCOMP | 22 | RES; SMT (0402); 22; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 42 | R14, R39 | -- | 2 | WSL20103L000F | VISHAY DALE | 0.003 | RES; SMT (2010); 0.003; 1%; +/- 150PPM/DEGC; 0.5000W |
+| 43 | R15 | -- | 1 | CR0402-FX-1783GLF | BOURNS | 178K | RES; SMT (0402); 178K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 44 | R16 | -- | 1 | CRCW040241K2FK | VISHAY DALE | 41.2K | RES; SMT (0402); 41.2K; 1%; +/- 100PPM/DEGK; 0.0630W |
+| 45 | R18 | -- | 1 | CRCW04023322FK; CRCW040233K2FK; RC0402FR-0733K2L | VISHAY; VISHAY; YAGEO | 33.2K | RES; SMT (0402); 33.2K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 46 | R19 | -- | 1 | CRCW0402332KFK | VISHAY DALE | 332K | RES; SMT (0402); 332K; 1%; +/- 100PPM/DEGK; 0.0630W |
+| 47 | R20 | -- | 1 | ERJ-2RKF1002 | PANASONIC | 10K | RES; SMT (0402); 10K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 48 | R21 | -- | 1 | ERJ-2RKF3922 | PANASONIC | 39.2K | RES; SMT (0402); 39.2K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 49 | R22 | -- | 1 | CRCW04026K20FK | VISHAY DALE | 6.2K | RES; SMT (0402); 6.2K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 50 | R24, R76 | -- | 2 | ERJ-2RKF1001 | PANASONIC | 1K | RES; SMT (0402); 1K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 51 | R25, R40 | -- | 2 | ERJ-2RKF1202 | PANASONIC | 12K | RES; SMT (0402); 12K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 52 | R27, R51, R52 | -- | 3 | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0 | VISHAY DALE; ROHM | 10 | RES; SMT (0603); 10; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 53 | R30 | -- | 1 | CR0402-16W-3013FT;CRCW0402301KFK | VENKEL LTD.; VISHAY DALE | 301K | RES; SMT (0402); 301K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 54 | R31 | -- | 1 | ERJ-2RKF6982 | PANASONIC | 69.8K | RES; SMT (0402); 69.8K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 55 | R32 | -- | 1 | CRCW0402249KFK | VISHAY DALE | 249K | RES; SMT (0402); 249K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 56 | R35 | -- | 1 | CRCW04023M01FK | VISHAY DALE | 3.01M | RES; SMT (0402); 3.01M; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 57 | R38 | -- | 1 | CRCW040222K1FK | VISHAY DALE | 22.1K | RES; SMT (0402); 22.1K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 58 | R41 | -- | 1 | CRCW040282K0FK;MCR01MZPF8202 | VISHAY DALE; ROHM | 82K | RES; SMT (0402); 82K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 59 | R43-R46 | -- | 4 | ERJ-2RKF4701 | PANASONIC | 4.7K | RES; SMT (0402); 4.7K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 60 | R53, R55 | -- | 2 | CRCW04023K00FK | VISHAY DALE | 3K | RES; SMT (0402); 3K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 61 | R54, R56 | -- | 2 | RC0402FR-071KL; MCR01MZPF1001 | YAGEO; ROHM SEMICONDUCTOR | 1K | RES; SMT (0402); 1K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 62 | R79, R80 | -- | 1 | RC1608J000CS;CR0603-J/- 000ELF;RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH | 0 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |
+| 63 | SW1 | -- | 1 | GT21MCBE | C&K COMPONENTS | GT21MCBE | SWITCH; DPDT; THROUGH HOLE; 20V; 0.4VA; GT SERIES; SEALED ULTRAMINIATURE TOGGLE SWITCH; RCOIL= 0.05 OHM; RINSULATION=10G OHM; C&K COMPONENTS |
+| 64 | U1, U3 | -- | 2 | MAX15013CASA+ | ANALOG DEVICES | MAX15013CASA+ | IC; DRV; 175V/2A; HIGH-SPEED; HALF- BRIDGE MOSFET DRIVER; NSOIC8-EP |
+| 65 | U2 | -- | 1 | MAX15258ATX+ | ANALOG DEVICES | MAX15258ATX+ | EVKIT PART - IC; MAX15258; TEMPORARY FOOTPRINT |
+| 66 | U4 | -- | 1 | MAX17760ATC+ | ANALOG DEVICES | MAX17760ATC+ | IC; VCON; 4.5V TO 76V; 300MILLI-AMP; HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER; TDFN12-EP |
+| 67 | U5 | -- | 1 | MAX14933ASE+ | ANALOG DEVICES | MAX14933ASE+ | IC; ISO; TWO-CHANNEL; 2.75KV I2C ISOLATOR; NSOIC16 |
+| 68 | VIN+, VIN-, VOUT+, VOUT- | -- | 4 | 111-2223-001 | EMERSON NETWORK POWER | 111-2223-001 | MACHINE SCREW; THUMBSCREW; BANANA; 1/4-32IN; 11/32IN; NICKEL PLATED BRASS |
+| 69 | PCB | -- | 1 | MAX15258DL | ANALOG DEVICES | PCB | PCB:MAX15258DL |
+| 70 | C15 | DNP | 1 | C0402C102K5GAC | KEMET | 1000PF | CAP; SMT (0402); 1000PF; 10%; 50V; C0G; CERAMIC |
 
 ## MAX15258 Evaluation Kit
 
 ## Evaluates: MAX15258
 
-|   71 | C22, C24, C101, C102                       | DNP   |   4 | GJM1555C1HR10WB01                                                                  | MURATA                                                  | 0.1PF   | CAP; SMT (0402); 0.1PF; 50V; C0G; CERAMIC            |
-|------|--------------------------------------------|-------|-----|------------------------------------------------------------------------------------|---------------------------------------------------------|---------|------------------------------------------------------|
-|   72 | C62, C67                                   | DNP   |   2 | GRM155R72A221KA01                                                                  | MURATA                                                  | 220PF   | CAP; SMT (0402); 220PF; 10%; 100V; X7R; CERAMIC      |
-|   73 | C65, C66                                   | DNP   |   2 | C0402C0G500-470JNE; CC0402JRNPO9BN470; GRM1555C1H470JA01; CL05C470JB5NNN           | VENKEL LTD.; YAGEO PHYCOMP; MURATA; SAMSUNG ELECTRONICS | 47PF    | CAP; SMT (0402); 47PF; 5%; 50V; C0G; CERAMIC         |
-|   74 | C70, C71                                   | DNP   |   2 | C1005X7R1H104K050BB; GRM155R71H104KE14; C1005X7R1H104K050BE; UMK105B7104KV-FR      | TDK; MURATA; TDK; TAIYO YUDEN                           | 0.1UF   | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC       |
-|   75 | C75, C79-C82, C86- C88, C91, C92, C96- C99 | DNP   |  14 | CGA6M3X7S2A475K200AE; CGA6M3X7S2A475K200AB; GCM32DC72A475KE02                      | TDK; TDK; MURATA                                        | 4.7UF   | CAP; SMT (1210); 4.7UF; 10%; 100V; X7S; CERAMIC      |
-|   76 | R5                                         | DNP   |   1 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO; YAGEO; PANASONIC                    | 100K    | RES; SMT (0603); 100K; 1%; +/- 100PPM/DEGC; 0.1000W  |
-|   77 | R10, R11, R13, R64, R75, R78               | DNP   |   6 | ERJ-2GE0R00                                                                        | PANASONIC                                               | 0       | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W          |
-|   78 | R26, R60                                   | DNP   |   2 | CRCW06030000ZS;MCR03EZPJ000;ERJ- 3GEY0R00;CR0603AJ/-000ELF                         | VISHAY; ROHM SEMICONDUCTOR; PANASONIC; BOURNS           | 0       | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W          |
-|   79 | R66, R67                                   | DNP   |   2 | WSL20103L000F                                                                      | VISHAY DALE                                             | 0.003   | RES; SMT (2010); 0.003; 1%; +/- 150PPM/DEGC; 0.5000W |
+| 71 | C22, C24, C101, C102 | DNP | 4 | GJM1555C1HR10WB01 | MURATA | 0.1PF | CAP; SMT (0402); 0.1PF; 50V; C0G; CERAMIC |
+| - | - | - | - | - | - | - | - |
+| 72 | C62, C67 | DNP | 2 | GRM155R72A221KA01 | MURATA | 220PF | CAP; SMT (0402); 220PF; 10%; 100V; X7R; CERAMIC |
+| 73 | C65, C66 | DNP | 2 | C0402C0G500-470JNE; CC0402JRNPO9BN470; GRM1555C1H470JA01; CL05C470JB5NNN | VENKEL LTD.; YAGEO PHYCOMP; MURATA; SAMSUNG ELECTRONICS | 47PF | CAP; SMT (0402); 47PF; 5%; 50V; C0G; CERAMIC |
+| 74 | C70, C71 | DNP | 2 | C1005X7R1H104K050BB; GRM155R71H104KE14; C1005X7R1H104K050BE; UMK105B7104KV-FR | TDK; MURATA; TDK; TAIYO YUDEN | 0.1UF | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| 75 | C75, C79-C82, C86- C88, C91, C92, C96- C99 | DNP | 14 | CGA6M3X7S2A475K200AE; CGA6M3X7S2A475K200AB; GCM32DC72A475KE02 | TDK; TDK; MURATA | 4.7UF | CAP; SMT (1210); 4.7UF; 10%; 100V; X7S; CERAMIC |
+| 76 | R5 | DNP | 1 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE; YAGEO; YAGEO; PANASONIC | 100K | RES; SMT (0603); 100K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 77 | R10, R11, R13, R64, R75, R78 | DNP | 6 | ERJ-2GE0R00 | PANASONIC | 0 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| 78 | R26, R60 | DNP | 2 | CRCW06030000ZS;MCR03EZPJ000;ERJ- 3GEY0R00;CR0603AJ/-000ELF | VISHAY; ROHM SEMICONDUCTOR; PANASONIC; BOURNS | 0 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
+| 79 | R66, R67 | DNP | 2 | WSL20103L000F | VISHAY DALE | 0.003 | RES; SMT (2010); 0.003; 1%; +/- 150PPM/DEGC; 0.5000W |
 
 ## MAX15258 Evaluation Kit
 
@@ -364,8 +364,8 @@ Evaluates: MAX15258
 
 ## Ordering Information
 
-| PART NUMBER       | TYPE   |
-|-------------------|--------|
+| PART NUMBER | TYPE |
+| - | - |
 | MAX15258DL2EVKIT# | EV Kit |
 
 # Denotes RoHS-compliant.
@@ -376,9 +376,9 @@ Evaluates: MAX15258
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/22 | Initial release | - |
 
 <!-- image -->
 

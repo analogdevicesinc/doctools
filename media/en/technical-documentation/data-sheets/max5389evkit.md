@@ -17,39 +17,39 @@ The EV kit operates from an external 2.8V to 5.5V power supply  applied  at  the
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5389EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C3, C5    |     3 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106K TDK C2012X5R0J106K |
-| C2, C4, C6    |     3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K                         |
-| C7            |     1 | 0.1 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K  |
-| C8            |     0 | Not installed, ceramic capacitor (0603)                                                   |
-| J1            |     1 | 2 x 8-pin header                                                                          |
-| JU1           |     1 | 4-pin header                                                                              |
-| JU2-JU11      |    10 | 2-pin headers                                                                             |
-| R1-R6         |     6 | 100k I Q 5% resistors (0603)                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5 | 3 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106K TDK C2012X5R0J106K |
+| C2, C4, C6 | 3 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C7 | 1 | 0.1 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C8 | 0 | Not installed, ceramic capacitor (0603) |
+| J1 | 1 | 2 x 8-pin header |
+| JU1 | 1 | 4-pin header |
+| JU2-JU11 | 10 | 2-pin headers |
+| R1-R6 | 6 | 100k I Q 5% resistors (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| SW1-SW6       |     6 | Momentary pushbutton switches                                   |
-| U1            |     1 | Dual 50k I potentiometer (14 TSSOP) Maxim MAX5389MAUD+          |
-| U2            |     1 | 3.3V LDO regulator (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI) |
-| U3            |     1 | 2.6V LDO regulator (5 SC70) Maxim MAX8511EXK26+ (Top Mark: AEG) |
-| U4            |     1 | Octal switch debouncer (20 SSOP) Maxim MAX6818EAP+              |
-| -             |    11 | Shunts (JU1-JU11)                                               |
-| -             |     1 | PCB: MAX5389 EVALUATION KIT+                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1-SW6 | 6 | Momentary pushbutton switches |
+| U1 | 1 | Dual 50k I potentiometer (14 TSSOP) Maxim MAX5389MAUD+ |
+| U2 | 1 | 3.3V LDO regulator (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI) |
+| U3 | 1 | 2.6V LDO regulator (5 SC70) Maxim MAX8511EXK26+ (Top Mark: AEG) |
+| U4 | 1 | Octal switch debouncer (20 SSOP) Maxim MAX6818EAP+ |
+| - | 11 | Shunts (JU1-JU11) |
+| - | 1 | PCB: MAX5389 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5389 when contacting these component suppliers.
 
@@ -67,32 +67,32 @@ Note: Indicate that you are using the MAX5389 when contacting these component su
 
 ## Table 1. Jumper Configuration (JU1-JU11)
 
-| JUMPER   | SHUNT POSITION   | EV KIT FUNCTION                                                        |
-|----------|------------------|------------------------------------------------------------------------|
-| JU1      | 1-2              | VDD = 3.3V                                                             |
-| JU1      | 1-3*             | VDD = 2.6V                                                             |
-| JU1      | 1-4              | VDD = Voltage applied at the VIN PCB pad                               |
-| JU1      | Not installed    | VDD not powered or VDD signal applied at header J1-1                   |
-| JU2      | Installed        | CSA input pushbutton controlled                                        |
-| JU2      | Not installed*   | CSA input logic-low or signal applied at header J1-3                   |
-| JU3      | Installed*       | UDA input pushbutton controlled                                        |
-| JU3      | Not installed    | UDA input connects to the VIN supply or power applied at header J1-5   |
-| JU4      | Installed*       | INCA input pushbutton controlled                                       |
-| JU4      | Not installed    | INCA input connects to the VIN supply or power applied at header J1-7  |
-| JU5      | Installed        | CSB input pushbutton controlled                                        |
-| JU5      | Not installed*   | CSB input logic-low or signal applied at header J1-9                   |
-| JU6      | Installed*       | UDB input pushbutton controlled                                        |
-| JU6      | Not installed    | UDB input connects to the VIN supply or power applied at header J1-11  |
-| JU7      | Installed*       | INCB input pushbutton controlled                                       |
-| JU7      | Not installed    | INCB input connects to the VIN supply or power applied at header J1-13 |
-| JU8      | Installed*       | HA connected to the VDD voltage source                                 |
-| JU8      | Not installed    | HA disconnected from the VDD voltage source                            |
-|          | Installed*       | LA connected to GND                                                    |
-| JU9      | Not installed    | LA disconnected from GND                                               |
-| JU9      | Installed*       | HB connected to the VDD voltage source                                 |
-| JU10     | Not installed    | HB disconnected from the VDD voltage source                            |
-| JU11     | Installed*       | LB connected to GND                                                    |
-| JU11     | Not installed    | LB disconnected from GND                                               |
+| JUMPER | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | 1-2 | VDD = 3.3V |
+| JU1 | 1-3* | VDD = 2.6V |
+| JU1 | 1-4 | VDD = Voltage applied at the VIN PCB pad |
+| JU1 | Not installed | VDD not powered or VDD signal applied at header J1-1 |
+| JU2 | Installed | CSA input pushbutton controlled |
+| JU2 | Not installed* | CSA input logic-low or signal applied at header J1-3 |
+| JU3 | Installed* | UDA input pushbutton controlled |
+| JU3 | Not installed | UDA input connects to the VIN supply or power applied at header J1-5 |
+| JU4 | Installed* | INCA input pushbutton controlled |
+| JU4 | Not installed | INCA input connects to the VIN supply or power applied at header J1-7 |
+| JU5 | Installed | CSB input pushbutton controlled |
+| JU5 | Not installed* | CSB input logic-low or signal applied at header J1-9 |
+| JU6 | Installed* | UDB input pushbutton controlled |
+| JU6 | Not installed | UDB input connects to the VIN supply or power applied at header J1-11 |
+| JU7 | Installed* | INCB input pushbutton controlled |
+| JU7 | Not installed | INCB input connects to the VIN supply or power applied at header J1-13 |
+| JU8 | Installed* | HA connected to the VDD voltage source |
+| JU8 | Not installed | HA disconnected from the VDD voltage source |
+|  | Installed* | LA connected to GND |
+| JU9 | Not installed | LA disconnected from GND |
+| JU9 | Installed* | HB connected to the VDD voltage source |
+| JU10 | Not installed | HB disconnected from the VDD voltage source |
+| JU11 | Installed* | LB connected to GND |
+| JU11 | Not installed | LB disconnected from GND |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -124,12 +124,12 @@ Note  that  the  EV  kit  VIN  input  operates  down  to  2.6V. However,  a  min
 
 Table 2. MAX5389 VDD Input (JU1)
 
-| SHUNT POSITION   | MAX5389 VDD Voltage                             |
-|------------------|-------------------------------------------------|
-| 1-2              | 3.3V (LDO U2)                                   |
-| 1-3              | 2.6V (LDO U3)                                   |
-| 1-4              | Voltage applied at the VIN and GND PCB pads     |
-| Not installed    | VDD not powered or power applied at header J1-1 |
+| SHUNT POSITION | MAX5389 VDD Voltage |
+| - | - |
+| 1-2 | 3.3V (LDO U2) |
+| 1-3 | 2.6V (LDO U3) |
+| 1-4 | Voltage applied at the VIN and GND PCB pads |
+| Not installed | VDD not powered or power applied at header J1-1 |
 
 <!-- image -->
 
@@ -149,16 +149,16 @@ Remove  the  shunts  at  JU2,  JU3,  and  JU4  to  position wiper WA using digit
 
 ## Table 3. Header J1 Pin Assignments
 
-| PIN                                                | SIGNAL   |
-|----------------------------------------------------|----------|
-| J1-1                                               | VDD      |
-| J1-2, J1-4, J1-6, J1-8, J1-10, J1-12, J1-14, J1-16 | GND      |
-| J1-3                                               | CSA      |
-| J1-5                                               | UDA      |
-| J1-7                                               | INCA     |
-| J1-9                                               | CSB      |
-| J1-11                                              | UDB      |
-| J1-13                                              | INCB     |
+| PIN | SIGNAL |
+| - | - |
+| J1-1 | VDD |
+| J1-2, J1-4, J1-6, J1-8, J1-10, J1-12, J1-14, J1-16 | GND |
+| J1-3 | CSA |
+| J1-5 | UDA |
+| J1-7 | INCA |
+| J1-9 | CSB |
+| J1-11 | UDB |
+| J1-13 | INCB |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -203,25 +203,25 @@ Note  that  to  test  the  device  in  resistor  mode,  the ohmmeter  must  be  
 
 ## Table 4. JU8 and JU9 Jumper Functions (Potentiometer A)
 
-| SHUNT POSITION   | SHUNT POSITION   | HA PAD           | LA PAD           | MAX5389 FUNCTION                   |
-|------------------|------------------|------------------|------------------|------------------------------------|
-| JU8              | JU9              | HA PAD           | LA PAD           | MAX5389 FUNCTION                   |
-| Not installed*   | Not installed    | Not connected    | Not connected    | Potentiometer open-ended           |
-| Not installed*   | Installed*       | Not connected    | Connected to GND | Potentiometer with GND reference   |
-| Installed        | Not installed    | Connected to VDD | Not connected    | Voltage-divider open-ended         |
-| Installed        | Installed        | Connected to VDD | Connected to GND | Voltage-divider with GND reference |
+| SHUNT POSITION | SHUNT POSITION | HA PAD | LA PAD | MAX5389 FUNCTION |
+| - | - | - | - | - |
+| JU8 | JU9 | HA PAD | LA PAD | MAX5389 FUNCTION |
+| Not installed* | Not installed | Not connected | Not connected | Potentiometer open-ended |
+| Not installed* | Installed* | Not connected | Connected to GND | Potentiometer with GND reference |
+| Installed | Not installed | Connected to VDD | Not connected | Voltage-divider open-ended |
+| Installed | Installed | Connected to VDD | Connected to GND | Voltage-divider with GND reference |
 
 * Default position.
 
 ## Table 5. JU10 and JU11 Jumper Functions (Potentiometer B)
 
-| SHUNT POSITION   | SHUNT POSITION   |                  | LB PAD           | MAX5389 FUNCTION                   |
-|------------------|------------------|------------------|------------------|------------------------------------|
-| JU10             | JU11             |                  | LB PAD           | MAX5389 FUNCTION                   |
-| Not installed*   | Not installed    | Not connected    | Not connected    | Potentiometer open-ended           |
-| Not installed*   | Installed*       | Not connected    | Connected to GND | Potentiometer with GND reference   |
-| Installed        | Not installed    | Connected to VDD | Not connected    | Voltage-divider open-ended         |
-| Installed        | Installed        | Connected to VDD | Connected to GND | Voltage-divider with GND reference |
+| SHUNT POSITION | SHUNT POSITION |  | LB PAD | MAX5389 FUNCTION |
+| - | - | - | - | - |
+| JU10 | JU11 |  | LB PAD | MAX5389 FUNCTION |
+| Not installed* | Not installed | Not connected | Not connected | Potentiometer open-ended |
+| Not installed* | Installed* | Not connected | Connected to GND | Potentiometer with GND reference |
+| Installed | Not installed | Connected to VDD | Not connected | Voltage-divider open-ended |
+| Installed | Installed | Connected to VDD | Connected to GND | Voltage-divider with GND reference |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -259,8 +259,8 @@ Figure 4. MAX5389 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

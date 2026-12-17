@@ -3,14 +3,14 @@
 
 The MAX8606 evaluation kit (EV kit) is a fully assembled and tested surface-mount circuit board demonstrating the MAX8606 linear charger for single-cell Li+ batteries. The EV kit operates from either a 100mA/500mA USB port or a 4.25V to 14V input power supply; however, charging is disabled when the input voltage exceeds 5.8V. Charging is optimized for Li+ cells using a control algorithm that includes low-battery precharging, voltage and current-limited fast-charging, and top-off charging, while continuously monitoring the battery for overvoltage, over/under temperature, and charging time. A 3.5V to 4.2V SYS output, in conjunction with the low-RDSON battery switch, powers the system even when the battery is deeply discharged or not installed. The charger status is indicated by two open-drain outputs. Two logic inputs ( EN1 and EN2 )  select  suspend mode, 100mA, 500mA, or 750mA fast-charge mode. The maximum charge current is programmable up to 1A. The MAX8606 is assembled in the space-saving 14-pin, 3mm x 3mm TDFN package.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     1 | 4.7µF ±10%, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ475KG |
-| C2, C6        |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K      |
-| C3, C4        |     1 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K       |
-| C5            |     1 | 1µF ±10%, 35V X5R ceramic capacitor (0603) Taiyo Yuden GDK107BJ105KA   |
-| D1            |     1 | Small, green LED (T1 3/4) Mouser 512-HLMP1540 Fairchild HLMP1540       |
-| J1            |     1 | USB type-B jack, right angle Kobiconn 154-2442                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±10%, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ475KG |
+| C2, C6 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K |
+| C3, C4 | 1 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K |
+| C5 | 1 | 1µF ±10%, 35V X5R ceramic capacitor (0603) Taiyo Yuden GDK107BJ105KA |
+| D1 | 1 | Small, green LED (T1 3/4) Mouser 512-HLMP1540 Fairchild HLMP1540 |
+| J1 | 1 | USB type-B jack, right angle Kobiconn 154-2442 |
 
 <!-- image -->
 
@@ -28,23 +28,23 @@ The MAX8606 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE          |
-|--------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8606EVKIT | 0°C to +70°C | 14 TDFN (3mm x 3mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                            |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------------|
-| JU1, JU2, JU3 |     3 | 3-pin headers 36-pin header, 0.1in centers (comes in 36-pin strips, cut to fit) Sullins PTC36SAAN Digi-Key S1012-36-ND |
-| R1            |     1 | 23.7k Ω ±1% resistor (0402)                                                                                            |
-| R2            |     1 | 100k Ω ±5% resistor (0402)                                                                                             |
-| R3            |     1 | 330 Ω ±5% resistor (0402)                                                                                              |
-| T1            |     1 | 10k Ω NTC thermistor (0603) Panasonic ERTJ1VR103                                                                       |
-| U1            |     1 | MAX8606ETD (14-pin TDFN, 3mm x 3mm) (Top mark: AAF)                                                                    |
-| U2            |     1 | MAX8881EUT33 (6-pin SOT23-6) (Top mark: AAHU)                                                                          |
-| -             |     3 | Shunts Sullins STC02SYAN Digi-Key S9000-ND                                                                             |
-| -             |     1 | MAX8606 EV kit PC board                                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3 | 3 | 3-pin headers 36-pin header, 0.1in centers (comes in 36-pin strips, cut to fit) Sullins PTC36SAAN Digi-Key S1012-36-ND |
+| R1 | 1 | 23.7k Ω ±1% resistor (0402) |
+| R2 | 1 | 100k Ω ±5% resistor (0402) |
+| R3 | 1 | 330 Ω ±5% resistor (0402) |
+| T1 | 1 | 10k Ω NTC thermistor (0603) Panasonic ERTJ1VR103 |
+| U1 | 1 | MAX8606ETD (14-pin TDFN, 3mm x 3mm) (Top mark: AAF) |
+| U2 | 1 | MAX8881EUT33 (6-pin SOT23-6) (Top mark: AAHU) |
+| - | 3 | Shunts Sullins STC02SYAN Digi-Key S9000-ND |
+| - | 1 | MAX8606 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -123,13 +123,13 @@ CHG is an open-drain output that indicates charger status. CHG goes low during p
 
 ## Table 1. Charge States
 
-| V IN                | V BAT             | I BAT    | POK            | LED   | STATE            |
-|---------------------|-------------------|----------|----------------|-------|------------------|
-| ≤ (V BAT + 250mV)   | Don't Care        | 0        | High Impedance | Off   | Disabled         |
-| 4.25V ≤ V IN ≤ 5.8V | < 3V              | 100mA    | Low            | On    | Prequalification |
-| 4.25V ≤ V IN ≤ 5.8V | 3V ≤ V BAT < 4.2V | I FAST * | Low            | On    | Fast-Charge      |
-| 4.25V ≤ V IN ≤ 5.8V | 4.2V              | < 50mA   | Low            | Off   | Top-Off          |
-| > 5.8V              | Don't Care        | 0        | High Impedance | Off   | Overvoltage      |
+| V IN | V BAT | I BAT | POK | LED | STATE |
+| - | - | - | - | - | - |
+| ≤ (V BAT + 250mV) | Don't Care | 0 | High Impedance | Off | Disabled |
+| 4.25V ≤ V IN ≤ 5.8V | < 3V | 100mA | Low | On | Prequalification |
+| 4.25V ≤ V IN ≤ 5.8V | 3V ≤ V BAT < 4.2V | I FAST * | Low | On | Fast-Charge |
+| 4.25V ≤ V IN ≤ 5.8V | 4.2V | < 50mA | Low | Off | Top-Off |
+| > 5.8V | Don't Care | 0 | High Impedance | Off | Overvoltage |
 
 <!-- image -->
 
@@ -157,31 +157,31 @@ The MAX8606 EV kit contains a circuit that supplies the kit with a 3.3V logic su
 
 ## Component Suppliers
 
-| SUPPLIER    | COMPONENT   | PHONE        | WEBSITE                 |
-|-------------|-------------|--------------|-------------------------|
-| Kobiconn    | USB jack    | 800-346-6873 | www.mouser.com/Kobiconn |
-| Panasonic   | Resistors   | 714-373-7366 | www.panasonic.com       |
-| Taiyo Yuden | Capacitors  | 408-573-4150 | www.t-yuden.com         |
-| TDK         | Capacitors  | 888-835-6646 | www.component.tdk.com   |
-| Vishay      | Resistors   | 402-563-6866 | www.vishay.com          |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Kobiconn | USB jack | 800-346-6873 | www.mouser.com/Kobiconn |
+| Panasonic | Resistors | 714-373-7366 | www.panasonic.com |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
+| TDK | Capacitors | 888-835-6646 | www.component.tdk.com |
+| Vishay | Resistors | 402-563-6866 | www.vishay.com |
 
 Note: Indicate you are using the MAX8606 when contacting these manufacturers.
 
 ## Table 2. Jumpers JU1 and JU2 ( EN1 and EN2 Control)
 
-| JU1 SHUNT LOCATION   | JU2 SHUNT LOCATION   | EN1                 | EN2                 | MODE                            |
-|----------------------|----------------------|---------------------|---------------------|---------------------------------|
-| 2 and 3              | 2 and 3              | Connect to GND      | Connect to GND      | 100mA Charge Current            |
-| 2 and 3              | 1 and 2              | Connect to GND      | Connected to VLOGIC | 500mA Charge Current            |
-| 1 and 2              | 2 and 3              | Connected to VLOGIC | Connect to GND      | 8000 x 2.1V / R1 Charge Current |
-| 1 and 2              | 1 and 2              | Connected to VLOGIC | Connected to VLOGIC | Suspend                         |
+| JU1 SHUNT LOCATION | JU2 SHUNT LOCATION | EN1 | EN2 | MODE |
+| - | - | - | - | - |
+| 2 and 3 | 2 and 3 | Connect to GND | Connect to GND | 100mA Charge Current |
+| 2 and 3 | 1 and 2 | Connect to GND | Connected to VLOGIC | 500mA Charge Current |
+| 1 and 2 | 2 and 3 | Connected to VLOGIC | Connect to GND | 8000 x 2.1V / R1 Charge Current |
+| 1 and 2 | 1 and 2 | Connected to VLOGIC | Connected to VLOGIC | Suspend |
 
 Table 3. Jumper JU3 Function ( TMR Control)
 
-| JU3 SHUNT LOCATION   | TMR              | INTERNAL TIMER STATE   |
-|----------------------|------------------|------------------------|
-| 1 and 2              | Connected to VIN | Disabled               |
-| 2 and 3              | Connect to GND   | Enabled                |
+| JU3 SHUNT LOCATION | TMR | INTERNAL TIMER STATE |
+| - | - | - |
+| 1 and 2 | Connected to VIN | Disabled |
+| 2 and 3 | Connect to GND | Enabled |
 
 ## Jumper Settings
 

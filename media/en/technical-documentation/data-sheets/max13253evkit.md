@@ -11,22 +11,22 @@ The EV kit circuit is configured as a push-pull rectifier, with an output voltag
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K  |
-| C3, C5        |     2 | 10µF ±10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E106K |
-| C4            |     0 | Not installed, ceramic capacitor (1206)                            |
-| D1            |     1 | Red LED (1206)                                                     |
-| D2, D3        |     2 | 30V, 2A Schottky diodes (SMA) Diodes Inc. B230A-13-F               |
-| D4, D5        |     0 | Not installed, Schottky diodes (SMA)                               |
-| J1, J3, J4    |     3 | 3-pin headers                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K |
+| C3, C5 | 2 | 10µF ±10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E106K |
+| C4 | 0 | Not installed, ceramic capacitor (1206) |
+| D1 | 1 | Red LED (1206) |
+| D2, D3 | 2 | 30V, 2A Schottky diodes (SMA) Diodes Inc. B230A-13-F |
+| D4, D5 | 0 | Not installed, Schottky diodes (SMA) |
+| J1, J3, J4 | 3 | 3-pin headers |
 
 ## Component Suppliers
 
-| SUPPLIER                                | PHONE        | WEBSITE                     |
-|-----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                     | 972-987-3900 | www.diodes.com              |
-| Halo Electronics, Inc.                  | 650-903-3800 | www.haloelectronics.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 972-987-3900 | www.diodes.com |
+| Halo Electronics, Inc. | 650-903-3800 | www.haloelectronics.com |
 | Murata Electronics, North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -48,16 +48,16 @@ Evaluates: MAX13253
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| J2, J5        |     2 | 2-pin headers                                                                    |
-| R1            |     1 | 560Ω ±5% resistor (0603)                                                         |
-| R2            |     1 | 0Ω ±5% resistor (0603)                                                           |
-| R3            |     1 | 1kΩ ±5% resistor (0603)                                                          |
-| TX1           |     1 | 1CT:1.3CT turns-ratio transformer (8 Gull Wing) Halo TGM-H240V8LF                |
-| U1            |     1 | 1A spread-spectrum push-pull transformer driver (10 TDFN-EP*) Maxim MAX13253ATB+ |
-| -             |     5 | Shunts                                                                           |
-| -             |     1 | PCB: MAX13253 EVALUATION KIT                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2, J5 | 2 | 2-pin headers |
+| R1 | 1 | 560Ω ±5% resistor (0603) |
+| R2 | 1 | 0Ω ±5% resistor (0603) |
+| R3 | 1 | 1kΩ ±5% resistor (0603) |
+| TX1 | 1 | 1CT:1.3CT turns-ratio transformer (8 Gull Wing) Halo TGM-H240V8LF |
+| U1 | 1 | 1A spread-spectrum push-pull transformer driver (10 TDFN-EP*) Maxim MAX13253ATB+ |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX13253 EVALUATION KIT |
 
 * EP = Exposed pad.
 
@@ -89,18 +89,18 @@ The	EV	kit	is	fully	assembled	and	tested.	Follow	the	steps below to verify board
 
 ## Table 1. Jumper Description Table
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                   |
-|----------|------------------|-----------------------------------------------------------------------------------------------|
-| J1       | 1-2              | EN connected to V DD .                                                                        |
-| J1       | 2-3*             | EN connected to GND. Device enabled.                                                          |
-| J2       | Installed*       | CLK connected to GND. Internal oscillator enabled.                                            |
-| J2       | Not installed    | CLK open. External oscillator enabled. Apply a clock signal to the CLK PCB pad on the EV kit. |
-| J3       | 1-2              | HICLK connected to V DD . T1/T2 switch at 600kHz.                                             |
-| J3       | 2-3*             | HICLK connected to GND. T1/T2 switch at 250kHz.                                               |
-| J4       | 1-2              | SPRD connected to V DD . Spread-spectrum functionality enabled.                               |
-| J4       | 2-3*             | SPRD connected to GND. Spread-spectrum functionality disabled.                                |
-| J5       | Not installed*   | +VOUT is not shorted to SGND.                                                                 |
-| J5       | Installed        | +VOUT is shorted to SGND.                                                                     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2 | EN connected to V DD . |
+| J1 | 2-3* | EN connected to GND. Device enabled. |
+| J2 | Installed* | CLK connected to GND. Internal oscillator enabled. |
+| J2 | Not installed | CLK open. External oscillator enabled. Apply a clock signal to the CLK PCB pad on the EV kit. |
+| J3 | 1-2 | HICLK connected to V DD . T1/T2 switch at 600kHz. |
+| J3 | 2-3* | HICLK connected to GND. T1/T2 switch at 250kHz. |
+| J4 | 1-2 | SPRD connected to V DD . Spread-spectrum functionality enabled. |
+| J4 | 2-3* | SPRD connected to GND. Spread-spectrum functionality disabled. |
+| J5 | Not installed* | +VOUT is not shorted to SGND. |
+| J5 | Installed | +VOUT is shorted to SGND. |
 
 Evaluates: MAX13253
 
@@ -134,24 +134,24 @@ The  device  features  overcurrent  limiting  to  protect  the IC	from	excessive
 
 ## Table 2. Output Configurations
 
-| CONFIGURATION        | D2        | D3        | D4            | D5            | C3        | C4            | R2            |
-|----------------------|-----------|-----------|---------------|---------------|-----------|---------------|---------------|
-| Full-wave rectifier  | Installed | Installed | Installed     | Installed     | Installed | 0Ω resistor   | Not installed |
-| Bipolar outputs      | Installed | Installed | Installed     | Installed     | Installed | Installed     | Installed     |
-| Push-pull rectifier* | Installed | Installed | Not installed | Not installed | Installed | Not installed | 0Ω            |
+| CONFIGURATION | D2 | D3 | D4 | D5 | C3 | C4 | R2 |
+| - | - | - | - | - | - | - | - |
+| Full-wave rectifier | Installed | Installed | Installed | Installed | Installed | 0Ω resistor | Not installed |
+| Bipolar outputs | Installed | Installed | Installed | Installed | Installed | Installed | Installed |
+| Push-pull rectifier* | Installed | Installed | Not installed | Not installed | Installed | Not installed | 0Ω |
 
 * Default position.
 
 ## Table 3. Available Transformers for the MAX13253
 
-| PART          | TURNS RATIO   | ISOLATION VOLTAGE   |
-|---------------|---------------|---------------------|
-| TGM-H240V8LF  | 1CT:1.3CT     | 1500V RMS           |
-| TGM-H260V8LF  | 1CT:2CT       | 1500V RMS           |
-| TGM-H280V8LF  | 1CT:2.67CT    | 1500V RMS           |
-| TGMR-H540V8LF | 1CT:1.375CT   | 4500V RMS           |
-| TGMR-H560V8LF | 1CT:2CT       | 4500V RMS           |
-| TGMR-H580V8LF | 1CT:2.67CT    | 4500V RMS           |
+| PART | TURNS RATIO | ISOLATION VOLTAGE |
+| - | - | - |
+| TGM-H240V8LF | 1CT:1.3CT | 1500V RMS |
+| TGM-H260V8LF | 1CT:2CT | 1500V RMS |
+| TGM-H280V8LF | 1CT:2.67CT | 1500V RMS |
+| TGMR-H540V8LF | 1CT:1.375CT | 4500V RMS |
+| TGMR-H560V8LF | 1CT:2CT | 4500V RMS |
+| TGMR-H580V8LF | 1CT:2.67CT | 4500V RMS |
 
 The  device  can  dissipate  large  amounts  of  power during overcurrent limiting, causing the IC to enter thermal shutdown.	Ensure	that	the	expected	maximum	operating current is less than 1A for continuous operation.
 
@@ -197,8 +197,8 @@ Figure 7. MAX13253 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13253EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -207,9 +207,9 @@ Evaluates: MAX13253
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

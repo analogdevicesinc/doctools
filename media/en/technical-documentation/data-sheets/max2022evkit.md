@@ -11,27 +11,27 @@ cdma2000 is a registered trademark of Telecommunications Industry Association.
 
 WiMAX is a service mark of Broadband.com Inc.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                             |
-|--------------------------|-------|-------------------------------------------------------------------------|
-| C1, C3, C6, C7, C10, C13 |     6 | 22pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H220J       |
-| C2, C5, C8, C11, C12     |     5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K     |
-| C4                       |     0 | Not installed                                                           |
-| C9                       |     1 | 1.2pF ±0.1pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H1R2B    |
-| J1-J6                    |     6 | PCB edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
-| R1                       |     1 | 432 Ω ±1% resistor (0402)                                               |
-| R2                       |     1 | 562 Ω ±1% resistor (0402)                                               |
-| R3                       |     1 | 301 Ω ±1% resistor (0402)                                               |
-| R4, R7, R8, R11          |     4 | 0 Ω resistors (0402)                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C6, C7, C10, C13 | 6 | 22pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H220J |
+| C2, C5, C8, C11, C12 | 5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C4 | 0 | Not installed |
+| C9 | 1 | 1.2pF ±0.1pF, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H1R2B |
+| J1-J6 | 6 | PCB edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| R1 | 1 | 432 Ω ±1% resistor (0402) |
+| R2 | 1 | 562 Ω ±1% resistor (0402) |
+| R3 | 1 | 301 Ω ±1% resistor (0402) |
+| R4, R7, R8, R11 | 4 | 0 Ω resistors (0402) |
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                                                                                                                                                       |
-|--------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R5, R6, R9, R10, R12-R15 |     0 | Not installed                                                                                                                                                                                                                     |
-| TP1                      |     1 | Large test point for 0.062in PCB (red) Mouser 151-107-RC or equivalent                                                                                                                                                            |
-| TP2                      |     1 | Large test point for 0.062in PCB (black) Mouser 151-103-RC or equivalent                                                                                                                                                          |
-| TP3                      |     0 | Not installed                                                                                                                                                                                                                     |
-| U1                       |     1 | Active-mixer IC (6mm x 6mm, 36-pin QFN-EP) Maxim MAX2022ETX+ NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5, R6, R9, R10, R12-R15 | 0 | Not installed |
+| TP1 | 1 | Large test point for 0.062in PCB (red) Mouser 151-107-RC or equivalent |
+| TP2 | 1 | Large test point for 0.062in PCB (black) Mouser 151-103-RC or equivalent |
+| TP3 | 0 | Not installed |
+| U1 | 1 | Active-mixer IC (6mm x 6mm, 36-pin QFN-EP) Maxim MAX2022ETX+ NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -50,19 +50,19 @@ WiMAX is a service mark of Broadband.com Inc.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2022EVKIT | -40°C to +85°C | 36 QFN-EP*   |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2022EVKIT | -40°C to +85°C | 36 QFN-EP* |
 
 ## MAX2022 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE          | WEBSITE                   |
-|------------|----------------|---------------------------|
-| Johnson    | 507-833-8822   | www.johnsoncomponents.com |
-| M/A-Com    | 1-800-366-2266 | www.macom.com             |
-| Murata     | 770-436-1300   | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| M/A-Com | 1-800-366-2266 | www.macom.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX2022 when contacting these component suppliers.
 

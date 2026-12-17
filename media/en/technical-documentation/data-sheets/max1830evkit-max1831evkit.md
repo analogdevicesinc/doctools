@@ -9,25 +9,25 @@ This EV kit can also be used to evaluate the MAX1831 with preset output voltages
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| C1            |     1 | 22µF, 6.3V ceramic capacitor (1210) TDK C3225X5R0J226M                              |
-| C2            |     1 | 2.2µF, 10V ceramic capacitor (0805) TDK C2012X5R1A225M or Taiyo Yuden LMK212BJ225MG |
-| C3            |     1 | 470pF ceramic capacitor (0603)                                                      |
-| C4            |     1 | 1µF, 10V ceramic capacitor (0805) TDK C2012X5R1A105M or Taiyo Yuden LMK212BJ105MG   |
-| C5            |     1 | 120µF, 4V, SP capacitor Panasonic EEFUD0G121R                                       |
-| D1            |     1 | Schottky diode (not installed)                                                      |
-| L1            |     1 | 1.5µH inductor Sumida CDRH6D28-4762T064                                             |
-| R1            |     1 | 10 Ω ± 5% resistor (0603)                                                           |
-| R2            |     1 | 1M Ω ± 5% resistor (0603)                                                           |
-| R3            |     1 | 84.5k Ω ± 1% resistor (0805)                                                        |
-| R4            |     1 | Not installed (0805)                                                                |
-| R5            |     1 | Not installed (0805)                                                                |
-| U1            |     1 | MAX1830EEE (16-pin QSOP)                                                            |
-| JU1           |     1 | 2-pin header                                                                        |
-| JU2           |     1 | 4-pin header                                                                        |
-| JU3           |     0 | Not installed (shorted with PC board trace)                                         |
-| None          |     2 | Shunts                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 6.3V ceramic capacitor (1210) TDK C3225X5R0J226M |
+| C2 | 1 | 2.2µF, 10V ceramic capacitor (0805) TDK C2012X5R1A225M or Taiyo Yuden LMK212BJ225MG |
+| C3 | 1 | 470pF ceramic capacitor (0603) |
+| C4 | 1 | 1µF, 10V ceramic capacitor (0805) TDK C2012X5R1A105M or Taiyo Yuden LMK212BJ105MG |
+| C5 | 1 | 120µF, 4V, SP capacitor Panasonic EEFUD0G121R |
+| D1 | 1 | Schottky diode (not installed) |
+| L1 | 1 | 1.5µH inductor Sumida CDRH6D28-4762T064 |
+| R1 | 1 | 10 Ω ± 5% resistor (0603) |
+| R2 | 1 | 1M Ω ± 5% resistor (0603) |
+| R3 | 1 | 84.5k Ω ± 1% resistor (0805) |
+| R4 | 1 | Not installed (0805) |
+| R5 | 1 | Not installed (0805) |
+| U1 | 1 | MAX1830EEE (16-pin QSOP) |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 4-pin header |
+| JU3 | 0 | Not installed (shorted with PC board trace) |
+| None | 2 | Shunts |
 
 <!-- image -->
 
@@ -45,18 +45,18 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1830EVKIT | 0°C to +70°C | 16 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1830EVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Panasonic   | 201-392-7522 | 201-392-4441 |
-| Sumida      | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Panasonic | 201-392-7522 | 201-392-4441 |
+| Sumida | 847-956-0666 | 847-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
-| TDK         | 847-803-6100 | 847-803-6296 |
+| TDK | 847-803-6100 | 847-803-6296 |
 
 Note: Please indicate that you are using the MAX1830 when contacting these component suppliers.
 
@@ -105,19 +105,19 @@ The inductor provided in the MAX1830 EV kit is optimized for a 3V to 5.5V input 
 
 ## Table 1. Jumper JU1 Function
 
-| SHUNT LOCATION   | SHDN PIN                          | MAX1830 OUTPUT          |
-|------------------|-----------------------------------|-------------------------|
-| Open             | Logic low: 1M Ω pulldown resistor | Output voltage disabled |
-| Closed (Default) | Connected to VIN                  | Output voltage enabled  |
+| SHUNT LOCATION | SHDN PIN | MAX1830 OUTPUT |
+| - | - | - |
+| Open | Logic low: 1M Ω pulldown resistor | Output voltage disabled |
+| Closed (Default) | Connected to VIN | Output voltage enabled |
 
 ## Table 2. Output Voltage Configuration
 
-| OUTPUT VOLTAGE (V)            | JU2                             | JU3                                                                              |
-|-------------------------------|---------------------------------|----------------------------------------------------------------------------------|
-| 1.5                           | Not installed (FBSEL = OPEN)    | Installed (preset output voltage)                                                |
-| 1.8* (MAX1830) 3.3* (MAX1831) | Connect 1 and 4 (FBSEL = REF)   | Installed (preset output voltage)                                                |
-| 2.5                           | Connect 1 and 2 (FBSEL = V CC ) | Installed (preset output voltage)                                                |
-| Adjustable                    | Connect 1 and 3 (FBSEL = GND)   | Not installed (JU3 PC board trace must be cut) (output voltage set by R4 and R5) |
+| OUTPUT VOLTAGE (V) | JU2 | JU3 |
+| - | - | - |
+| 1.5 | Not installed (FBSEL = OPEN) | Installed (preset output voltage) |
+| 1.8* (MAX1830) 3.3* (MAX1831) | Connect 1 and 4 (FBSEL = REF) | Installed (preset output voltage) |
+| 2.5 | Connect 1 and 2 (FBSEL = V CC ) | Installed (preset output voltage) |
+| Adjustable | Connect 1 and 3 (FBSEL = GND) | Not installed (JU3 PC board trace must be cut) (output voltage set by R4 and R5) |
 
 * Default setting.
 

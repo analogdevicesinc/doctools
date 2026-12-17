@@ -7,32 +7,32 @@ The MAX1692 EV kit provides low quiescent current and high efficiency (up to 95%
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                        |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF, 6.3V, X5R ceramic capacitor Taiyo Yuden JMK325BJ106MN                                                        |
-| C2            |     1 | 47µF, 6.3V, low ESR, electrolytic capacitor, Sanyo 6TPA47M or 47µF, 16V tantalum capacitor Sprague 594D476X0016C2T |
-| C3            |     1 | 0.1µF ceramic capacitor                                                                                            |
-| C4            |     1 | 0.22µF ceramic capacitor                                                                                           |
-| C5            |     1 | 47pF ceramic capacitor                                                                                             |
-| L1            |     1 | 10µH inductor Sumida CDR63B-100 (shielded) or CD43-100 (unshielded)                                                |
-| R1            |     1 | 309k Ω , 1% resistor                                                                                               |
-| R2            |     1 | 301k Ω , 1% resistor                                                                                               |
-| R3            |     1 | 100k Ω , 5% resistor                                                                                               |
-| U1            |     1 | MAX1692EUB                                                                                                         |
-| JU1           |     1 | 3-pin header                                                                                                       |
-| None          |     1 | Shunt (JU1)                                                                                                        |
-| JU2           |     1 | 2-pin header                                                                                                       |
-| None          |     1 | MAX1692 PC Board                                                                                                   |
-| None          |     1 | MAX1692 data sheet                                                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF, 6.3V, X5R ceramic capacitor Taiyo Yuden JMK325BJ106MN |
+| C2 | 1 | 47µF, 6.3V, low ESR, electrolytic capacitor, Sanyo 6TPA47M or 47µF, 16V tantalum capacitor Sprague 594D476X0016C2T |
+| C3 | 1 | 0.1µF ceramic capacitor |
+| C4 | 1 | 0.22µF ceramic capacitor |
+| C5 | 1 | 47pF ceramic capacitor |
+| L1 | 1 | 10µH inductor Sumida CDR63B-100 (shielded) or CD43-100 (unshielded) |
+| R1 | 1 | 309k Ω , 1% resistor |
+| R2 | 1 | 301k Ω , 1% resistor |
+| R3 | 1 | 100k Ω , 5% resistor |
+| U1 | 1 | MAX1692EUB |
+| JU1 | 1 | 3-pin header |
+| None | 1 | Shunt (JU1) |
+| JU2 | 1 | 2-pin header |
+| None | 1 | MAX1692 PC Board |
+| None | 1 | MAX1692 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Dale-Vishay | 402-564-3131 | 402-563-6418 |
-| Sanyo       | 619-661-6835 | 619-661-1055 |
-| Sprague     | 603-224-1961 | 603-224-1430 |
-| Sumida      | 708-956-0666 | 708-956-0702 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| Sprague | 603-224-1961 | 603-224-1430 |
+| Sumida | 708-956-0666 | 708-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1692 when contacting these component suppliers.
@@ -49,9 +49,9 @@ Note: Please indicate that you are using the MAX1692 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC-PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1692EVKIT | 0°C to +70°C  | 10 m MAX     |
+| PART | TEMP. RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX1692EVKIT | 0°C to +70°C | 10 m MAX |
 
 ## Quick Start
 
@@ -72,10 +72,10 @@ The MAX1692 EV kit features a shutdown mode that reduces the MAX1692 IC's quiesc
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1692 OUTPUT               |
-|------------------|------------------|------------------------------|
-| 1 & 2            | Connected to VIN | MAX1692 enabled, V OUT = 2.5 |
-| 2 & 3            | Connected to GND | Shutdown mode, V OUT = 0     |
+| SHUNT LOCATION | SHDN PIN | MAX1692 OUTPUT |
+| - | - | - |
+| 1 & 2 | Connected to VIN | MAX1692 enabled, V OUT = 2.5 |
+| 2 & 3 | Connected to GND | Shutdown mode, V OUT = 0 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -91,10 +91,10 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 Table 2.  Jumper JU2 Functions
 
-| SHUNT LOCATION      | SYNC/PWM PIN               | OPERATING MODE                                                            |
-|---------------------|----------------------------|---------------------------------------------------------------------------|
-| On                  | Connected to VIN           | MAX1692 operates in PWM low-noise mode.                                   |
-| Off (not installed) | Pulled to GND via 100k     | MAX1692 operates in PWM/PFM mode.                                         |
+| SHUNT LOCATION | SYNC/PWM PIN | OPERATING MODE |
+| - | - | - |
+| On | Connected to VIN | MAX1692 operates in PWM low-noise mode. |
+| Off (not installed) | Pulled to GND via 100k | MAX1692 operates in PWM/PFM mode. |
 | Off (not installed) | Driven from external clock | SYNC/PWM pin is dri- ven by an external clock between 500kHz and 1000kHz. |
 
 ## Operating Mode
@@ -105,13 +105,13 @@ The EV kit operates at a 750kHz switching frequency and allows the use of a smal
 
 Table 3.  R1/R2 for Other Output Voltages
 
-|   V OUT (V) | R1 (1%)   | R2 (1%)   |
-|-------------|-----------|-----------|
-|        1.50 | 66.5k     | 301k      |
-|        1.80 | 140k      | 301k      |
-|        2.50 | 309k      | 301k      |
-|        2.70 | 357k      | 301k      |
-|        3.32 | 511k      | 301k      |
+| V OUT (V) | R1 (1%) | R2 (1%) |
+| - | - | - |
+| 1.50 | 66.5k | 301k |
+| 1.80 | 140k | 301k |
+| 2.50 | 309k | 301k |
+| 2.70 | 357k | 301k |
+| 3.32 | 511k | 301k |
 
 ## Changing Current Limit
 

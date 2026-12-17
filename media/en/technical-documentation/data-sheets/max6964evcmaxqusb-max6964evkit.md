@@ -17,18 +17,18 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX6964 EV System
 
-| PART          |   QTY | DESCRIPTION                   |
-|---------------|-------|-------------------------------|
-| MAX6964EVKIT+ |     1 | MAX6964 evaluation kit        |
-| CMAXQUSB+     |     1 | 2-wire serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6964EVKIT+ | 1 | MAX6964 evaluation kit |
+| CMAXQUSB+ | 1 | 2-wire serial-interface board |
 
 ## MAX6964 EV KIT
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1            |     1 | 47µF, 10V low-ESR POSCAP (C) SANYO 10TPB47MC                                               |
-| C2            |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) AVX 06036D105KA or Taiyo Yuden JMK107BJ105KA   |
-| C3            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0805) AVX 08056D475KA or Taiyo Yuden JMK212BJ175KG |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47µF, 10V low-ESR POSCAP (C) SANYO 10TPB47MC |
+| C2 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) AVX 06036D105KA or Taiyo Yuden JMK107BJ105KA |
+| C3 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0805) AVX 08056D475KA or Taiyo Yuden JMK212BJ175KG |
 
 - ♦ Proven PCB Layout
 - ♦ Evaluates Four RGB and Five White LEDs
@@ -42,26 +42,26 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART                | TEMP RANGE   | IC PACKAGE   | 2-WIRE SERIAL INTERFACE TYPE   |
-|---------------------|--------------|--------------|--------------------------------|
-| MAX6964EVKIT +      | 0°C to +70°C | 24 QSOP      | User supplied                  |
-| MAX6964EVCMAXQUSB + | 0°C to +70°C | 24 QSOP      | CMAXQUSB                       |
+| PART | TEMP RANGE | IC PACKAGE | 2-WIRE SERIAL INTERFACE TYPE |
+| - | - | - | - |
+| MAX6964EVKIT + | 0°C to +70°C | 24 QSOP | User supplied |
+| MAX6964EVCMAXQUSB + | 0°C to +70°C | 24 QSOP | CMAXQUSB |
 
 Note: The MAX6964 EV kit software can be downloaded from www.maxim-ic.com/evkitsoftware. However, the CMAXQUSB interface board is required to interface the EV kit to a computer when using the software.
 
 ## Component Lists
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C4, C6        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C5            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M     |
-| D1-D4         |     4 | RGB LEDs (2.8mm x 3.2mm) SML-LX2832SISUGSBC                         |
-| D5-D9         |     5 | White LEDs (PLCC-2) OPTEK OVS9WBCR4                                 |
-| J1            |     1 | 2 x 10 right-angle female receptacle                                |
-| JU1, JU3      |     2 | 3-pin headers                                                       |
-| JU2           |     1 | 5-pin header                                                        |
-| JU4, JU5      |     2 | 2-pin headers                                                       |
-| JU6, JU7      |     0 | Not installed, 2-pin headers                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4, C6 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C5 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106M |
+| D1-D4 | 4 | RGB LEDs (2.8mm x 3.2mm) SML-LX2832SISUGSBC |
+| D5-D9 | 5 | White LEDs (PLCC-2) OPTEK OVS9WBCR4 |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1, JU3 | 2 | 3-pin headers |
+| JU2 | 1 | 5-pin header |
+| JU4, JU5 | 2 | 2-pin headers |
+| JU6, JU7 | 0 | Not installed, 2-pin headers |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -75,42 +75,42 @@ Features
 
 ## Component Lists (continued)
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                   |
-|-------------------|-------|-------------------------------------------------------------------------------|
-| R1-R5             |     5 | 110 Ω ±5% resistors (0603)                                                    |
-| R6, R9, R12, R15  |     4 | 68 Ω ±5% resistors (0603)                                                     |
-| R7, R10, R13, R16 |     4 | 120 Ω ±5% resistors (0603)                                                    |
-| R8, R11, R14, R17 |     4 | 130 Ω ±5% resistors (0603)                                                    |
-| R18, R19          |     2 | 165k Ω ±1% resistors (0603)                                                   |
-| R20               |     1 | 82.5k Ω ±1% resistor (0603)                                                   |
-| R21               |     1 | 10k Ω ±5% resistor (0603)                                                     |
-| SW1               |     1 | SPST momentary contact switch                                                 |
-| U1                |     1 | Maxim 17-output LED driver/GPO MAX6964AEG (24-pin QSOP)                       |
-| U2, U3            |     2 | TinyLogic HS inverter with Schmitt trigger input (SC70-5) Fairchild NC7S14P5X |
-| -                 |     5 | Shunts (JU1-JU5)                                                              |
-| -                 |     1 | PCB: MAX6964 Evaluation Kit+                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1-R5 | 5 | 110 Ω ±5% resistors (0603) |
+| R6, R9, R12, R15 | 4 | 68 Ω ±5% resistors (0603) |
+| R7, R10, R13, R16 | 4 | 120 Ω ±5% resistors (0603) |
+| R8, R11, R14, R17 | 4 | 130 Ω ±5% resistors (0603) |
+| R18, R19 | 2 | 165k Ω ±1% resistors (0603) |
+| R20 | 1 | 82.5k Ω ±1% resistor (0603) |
+| R21 | 1 | 10k Ω ±5% resistor (0603) |
+| SW1 | 1 | SPST momentary contact switch |
+| U1 | 1 | Maxim 17-output LED driver/GPO MAX6964AEG (24-pin QSOP) |
+| U2, U3 | 2 | TinyLogic HS inverter with Schmitt trigger input (SC70-5) Fairchild NC7S14P5X |
+| - | 5 | Shunts (JU1-JU5) |
+| - | 1 | PCB: MAX6964 Evaluation Kit+ |
 
 ## MAX6964 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX6964.EXE             | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX6964.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| AVX Corp.               | 843-946-0238 | www.avxcorp.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| Murata Mfg. Co., Ltd.   | 770-436-1300 | www.murata.com        |
-| OPTEKTechnologies       | 972-323-2200 | www.optekinc.com      |
-| SANYO Electronic Device | 619-661-6835 | www.sanyodevice.com   |
-| Taiyo Yuden             | 800-348-2496 | www.t-yuden.com       |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| OPTEKTechnologies | 972-323-2200 | www.optekinc.com |
+| SANYO Electronic Device | 619-661-6835 | www.sanyodevice.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6964 when contacting these component suppliers.
 
@@ -178,10 +178,10 @@ The MAX6964 EV kit features a jumper, JU1, to select the source for the V+ rails
 
 ## Table 1. V+ Source (3.3V), JU1 Configuration
 
-| SHUNT POSITION   | V+ PIN                   | EV KIT 3.3V SUPPLY SOURCE                    |
-|------------------|--------------------------|----------------------------------------------|
-| 1-2              | Connected to VIN PCB pad | VIN PCB pad                                  |
-| 2-3              | Connected to VDD PCB pad | CMAXQUSB interface board or external supply* |
+| SHUNT POSITION | V+ PIN | EV KIT 3.3V SUPPLY SOURCE |
+| - | - | - |
+| 1-2 | Connected to VIN PCB pad | VIN PCB pad |
+| 2-3 | Connected to VDD PCB pad | CMAXQUSB interface board or external supply* |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -205,20 +205,20 @@ The MAX6964 EV kit features a switch to reset the MAX6964 IC. Additionally, the 
 
 ## Table 2. 2-Wire Serial Address, JU2 Configuration
 
-| U1 ADDRESS             | SHUNT POSITION   | AD0 PIN                  | EV KIT OPERATION                                        |
-|------------------------|------------------|--------------------------|---------------------------------------------------------|
-| 0x40                   | 1-3              | Connected to GND         | MAX6964 2-wire address = 0x40                           |
-| 0x48                   | 1-2              | Connected to V+          | MAX6964 2-wire address = 0x48                           |
-| 0xC0                   | 1-4              | Connected to SCL         | MAX6964 2-wire address = 0xC0                           |
-| 0xC8                   | 1-5              | Connected to SDA         | MAX6964 2-wire address = 0xC8                           |
-| 0x40, 0x48, 0xC0, 0xC8 | Open*            | Connected to AD0 PCB pad | MAX6964 2-wire address set externally by user interface |
+| U1 ADDRESS | SHUNT POSITION | AD0 PIN | EV KIT OPERATION |
+| - | - | - | - |
+| 0x40 | 1-3 | Connected to GND | MAX6964 2-wire address = 0x40 |
+| 0x48 | 1-2 | Connected to V+ | MAX6964 2-wire address = 0x48 |
+| 0xC0 | 1-4 | Connected to SCL | MAX6964 2-wire address = 0xC0 |
+| 0xC8 | 1-5 | Connected to SDA | MAX6964 2-wire address = 0xC8 |
+| 0x40, 0x48, 0xC0, 0xC8 | Open* | Connected to AD0 PCB pad | MAX6964 2-wire address set externally by user interface |
 
 ## Table 3. BLINK Source, JU3 Configuration
 
-| SHUNT POSITION   | BLINK PIN                     | MAX6964 BLINK SOURCE                 |
-|------------------|-------------------------------|--------------------------------------|
-| 1-2              | Connected to BLINK_IN PCB pad | External CMOS square-wave oscillator |
-| 2-3*             | Connected to OSC              | EV kit oscillator                    |
+| SHUNT POSITION | BLINK PIN | MAX6964 BLINK SOURCE |
+| - | - | - |
+| 1-2 | Connected to BLINK_IN PCB pad | External CMOS square-wave oscillator |
+| 2-3* | Connected to OSC | EV kit oscillator |
 
 * See Table 4 for configuring the oscillator frequency.
 
@@ -226,30 +226,30 @@ The MAX6964 EV kit features a switch to reset the MAX6964 IC. Additionally, the 
 
 ## Table 5. Oscillator Enable, JU6 Configuration
 
-| SHUNT POSITION   | SHUNT POSITION   | OSCILLATOR FREQUENCY   |
-|------------------|------------------|------------------------|
-| JU4              | JU5              | (Hz)                   |
-| Open             | Open             | 0.7                    |
-| Installed        | Open             | 1.5                    |
-| Open             | Installed        | 2.2                    |
-| Installed        | Installed        | 3.0                    |
+| SHUNT POSITION | SHUNT POSITION | OSCILLATOR FREQUENCY |
+| - | - | - |
+| JU4 | JU5 | (Hz) |
+| Open | Open | 0.7 |
+| Installed | Open | 1.5 |
+| Open | Installed | 2.2 |
+| Installed | Installed | 3.0 |
 
-| PC TRACE SHORT   | U2/U3 PIN 5     | OSCILLATOR OPERATION   |
-|------------------|-----------------|------------------------|
-| Installed*       | Connected to V+ | Enabled                |
-| Cut open         | Open            | Disabled, not powered  |
+| PC TRACE SHORT | U2/U3 PIN 5 | OSCILLATOR OPERATION |
+| - | - | - |
+| Installed* | Connected to V+ | Enabled |
+| Cut open | Open | Disabled, not powered |
 
 * Default configuration.
 
 ## Table 6. Reset Switch and Control Option, SW1 Functions
 
-| SWITCH STATE   | RST PIN CONNECTION                        | MAX6964 OPERATION                  |
-|----------------|-------------------------------------------|------------------------------------|
-| -              | RST pin pulled high by R21                | MAX6964 operating                  |
-| Pressed        | RST pin pulled low by SW1                 | Resetting MAX6964                  |
-| -              | -                                         | -                                  |
-| -              | RST pin pulled high by R21                | MAX6964 operating                  |
-| -              | RST pin pulled low by external controller | External controller resets MAX6964 |
+| SWITCH STATE | RST PIN CONNECTION | MAX6964 OPERATION |
+| - | - | - |
+| - | RST pin pulled high by R21 | MAX6964 operating |
+| Pressed | RST pin pulled low by SW1 | Resetting MAX6964 |
+| - | - | - |
+| - | RST pin pulled high by R21 | MAX6964 operating |
+| - | RST pin pulled low by external controller | External controller resets MAX6964 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

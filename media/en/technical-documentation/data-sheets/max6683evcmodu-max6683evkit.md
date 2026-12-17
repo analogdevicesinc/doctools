@@ -17,10 +17,10 @@ To evaluate the MAX6652, order a free sample of the MAX6652AUB.
 
 ## MAX6683 EV System
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX6683EVKIT |     1 | MAX6683 evaluation kit |
-| CMODUSB+     |     1 | Serial interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6683EVKIT | 1 | MAX6683 evaluation kit |
+| CMODUSB+ | 1 | Serial interface board |
 
 SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microsoft Corp.
 
@@ -37,29 +37,29 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | INTERFACE TYPE   |
-|----------------|--------------|------------------|
-| MAX6683EVKIT   | 0°C to +70°C | Not included     |
-| MAX6683EVCMODU | 0°C to +70°C | CMODUSB          |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX6683EVKIT | 0°C to +70°C | Not included |
+| MAX6683EVCMODU | 0°C to +70°C | CMODUSB |
 
 Note: The MAX6683 EV kit software is provided with the MAX6683EVKIT. However, the CMODUSB board is required to interface the EV kit to the computer when using the software.
 
 ## Component Lists MAX6683 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                             |
-|---------------|-------|---------------------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 0.1µF, 16V X7R ceramic capacitors Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104KA01 TDK C1608X7R1C104K |
-| C3            |     1 | 2.2µF, 16V X7R ceramic capacitor Taiyo Yuden EMK316BJ225ML Murata GRM42-6X7R225K016 TDK C3216X7R1C225M  |
-| J1            |     1 | 2 ✕ 10 right-angle female                                                                               |
-| JU1           |     1 | 2 ✕ 4 straight header                                                                                   |
-| JU2           |     0 | Not installed                                                                                           |
-| R1, R2, R3    |     3 | 10k Ω ±5% resistors                                                                                     |
-| R4            |     1 | 470k Ω ±5% resistor                                                                                     |
-| SW1           |     1 | Slide switch                                                                                            |
-| U1            |     1 | MAX6683AUB                                                                                              |
-| U2            |     1 | MAX1615EUK                                                                                              |
-| -             |     1 | Shunt for JU1                                                                                           |
-| -             |     1 | PCB: MAX6683 Evaluation Kit                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF, 16V X7R ceramic capacitors Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104KA01 TDK C1608X7R1C104K |
+| C3 | 1 | 2.2µF, 16V X7R ceramic capacitor Taiyo Yuden EMK316BJ225ML Murata GRM42-6X7R225K016 TDK C3216X7R1C225M |
+| J1 | 1 | 2 ✕ 10 right-angle female |
+| JU1 | 1 | 2 ✕ 4 straight header |
+| JU2 | 0 | Not installed |
+| R1, R2, R3 | 3 | 10k Ω ±5% resistors |
+| R4 | 1 | 470k Ω ±5% resistor |
+| SW1 | 1 | Slide switch |
+| U1 | 1 | MAX6683AUB |
+| U2 | 1 | MAX1615EUK |
+| - | 1 | Shunt for JU1 |
+| - | 1 | PCB: MAX6683 Evaluation Kit |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -71,11 +71,11 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6683 when contacting these component suppliers.
 
@@ -169,12 +169,12 @@ Jumper 1 (JU1) sets the MAX6683 slave address. The default address is 0010 101 (
 
 Table 1. JU1 Shunt Settings for SMBus Address
 
-| SHUNT LOCATION   | ADD CONNECTION   | MAX6683 ADDRESS   |
-|------------------|------------------|-------------------|
-| 0x28             | To GND           | 0010 100Y         |
-| 0x2A             | To VCC           | 0010 101Y         |
-| 0x2C             | To SDA           | 0010 110Y         |
-| 0x2E             | To SCL           | 0010 111Y         |
+| SHUNT LOCATION | ADD CONNECTION | MAX6683 ADDRESS |
+| - | - | - |
+| 0x28 | To GND | 0010 100Y |
+| 0x2A | To VCC | 0010 101Y |
+| 0x2C | To SDA | 0010 110Y |
+| 0x2E | To SCL | 0010 111Y |
 
 Note: The first 7 bits shown are the address. Y (bit 0) is the SMBus read/write bit. This bit is a 1 for a read operation and zero for a write.
 
@@ -192,11 +192,11 @@ When evaluating the MAX6652 with the MAX6683 software, the voltages displayed fo
 
 Table 2. Voltage Monitor Differences Between MAX6652 and MAX6683
 
-| PIN        |   MAX6652 (V) |   MAX6683 (V) |
-|------------|---------------|---------------|
-| 10 (V CC ) |             5 |           3.3 |
-| 1          |            12 |           1.8 |
-| 3          |           3.3 |             5 |
+| PIN | MAX6652 (V) | MAX6683 (V) |
+| - | - | - |
+| 10 (V CC ) | 5 | 3.3 |
+| 1 | 12 | 1.8 |
+| 3 | 3.3 | 5 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

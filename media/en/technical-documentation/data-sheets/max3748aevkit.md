@@ -11,27 +11,27 @@ The MAX3748A evaluation kit (EV Kit) simplifies evaluation of the MAX3748A limit
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION                          | Q T   | DESCRIPTION                                    |
-|--------------------------------------|-------|------------------------------------------------|
-| C1, C2, C7, C10                      | 4     | 0.001 µ F 10% 10V min ceramic capacitor (0201) |
-| C3, C4, C6, C8, C9, C11, C12 C14-C18 | 1 2   | 0. 1 µ F, 10% 10V min ceramic capacitor (0402) |
-| C20                                  | 1     | 2.2 µ F, 10%, 10V min ceramic capacitor (0805) |
-| C21                                  | 1     | 33 µ F 10V min 5% tantalum                     |
-| R3                                   |       | 82 Ω , 5% resistor (0201)                      |
-| R4                                   | 1     | 270 Ω , 5% resistor (0201)                     |
-| R5                                   | 1     | 20k Ω , 1% resistor (0201)                     |
-| R6                                   | 1     | 4.75k Ω , 1% resistor (0402)                   |
-| R7                                   | 1     | 10k Ω , 1% resistor (0402)                     |
-| R8                                   | 1     | 3.01k Ω , 1% resistor (0402)                   |
-| L1                                   | 1     | 1.2 µ H, 5% Chip inductor                      |
-| JU2-JU5, JU9, JU11                   | 6     | Jumper blocks, 2 Pins 0.1' spacing             |
-| JU6, JU7, JU8                        | 3     | Jumper blocks, 3 Pins 0.1'                     |
-| TP2, TP3, TP9, TP10                  | 4     | Test point Digikey 5000K- ND                   |
-| JU2-JU9, JU11                        | 9     | Shunts                                         |
-| J1-J8                                | 8     | SMA edge mount tab Johnson 142-0701-851        |
-| U1                                   |       | MAX3748AEGE                                    |
-|                                      | 1     | MAX3748A Rev A Evaluation Circuit Board        |
-|                                      | 1     | MAX3748A Data Sheet                            |
+| DESIGNATION | Q T | DESCRIPTION |
+| - | - | - |
+| C1, C2, C7, C10 | 4 | 0.001 µ F 10% 10V min ceramic capacitor (0201) |
+| C3, C4, C6, C8, C9, C11, C12 C14-C18 | 1 2 | 0. 1 µ F, 10% 10V min ceramic capacitor (0402) |
+| C20 | 1 | 2.2 µ F, 10%, 10V min ceramic capacitor (0805) |
+| C21 | 1 | 33 µ F 10V min 5% tantalum |
+| R3 |  | 82 Ω , 5% resistor (0201) |
+| R4 | 1 | 270 Ω , 5% resistor (0201) |
+| R5 | 1 | 20k Ω , 1% resistor (0201) |
+| R6 | 1 | 4.75k Ω , 1% resistor (0402) |
+| R7 | 1 | 10k Ω , 1% resistor (0402) |
+| R8 | 1 | 3.01k Ω , 1% resistor (0402) |
+| L1 | 1 | 1.2 µ H, 5% Chip inductor |
+| JU2-JU5, JU9, JU11 | 6 | Jumper blocks, 2 Pins 0.1' spacing |
+| JU6, JU7, JU8 | 3 | Jumper blocks, 3 Pins 0.1' |
+| TP2, TP3, TP9, TP10 | 4 | Test point Digikey 5000K- ND |
+| JU2-JU9, JU11 | 9 | Shunts |
+| J1-J8 | 8 | SMA edge mount tab Johnson 142-0701-851 |
+| U1 |  | MAX3748AEGE |
+|  | 1 | MAX3748A Rev A Evaluation Circuit Board |
+|  | 1 | MAX3748A Data Sheet |
 
 Features
 
@@ -43,17 +43,17 @@ Features
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Ordering Information
 
-| PART          | TEMP. RANGE        | IC PACKAGE   |
-|---------------|--------------------|--------------|
-| MAX3748AEVKIT | -40 ° C to +85 ° C | 16 QFN       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3748AEVKIT | -40 ° C to +85 ° C | 16 QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3748A when ordering from these suppliers.
 
@@ -83,15 +83,15 @@ Maxim Integrated Products
 
 ## Adjustment and Control Descriptions (see Quick Start first)
 
-| NAME          | FUNCTION                                                                                                      |
-|---------------|---------------------------------------------------------------------------------------------------------------|
-| JU2, JU3, JU4 | Selects loss of signal assert/deassert level.                                                                 |
-| JU5           | Shunt to connect the LOS pin to the DISABLE pin (Squelch)                                                     |
-| JU6           | Shunt to connect series resistor from LOS to test point TP2. Make sure TP2 is connected to a positive supply. |
-| JU7           | Disable. Shunting to V CC holds the outputs static.                                                           |
-| JU8           | Shunt to GNDto reverse the output signal's polarity (OUTPOL). For normal operation, shunt to V CC .           |
-| JU9           | Shunt to connect RSSI output to RSSI resistor R8.                                                             |
-| JU11          | Shunt to connect C12 to CAZ1 and CAZ2                                                                         |
+| NAME | FUNCTION |
+| - | - |
+| JU2, JU3, JU4 | Selects loss of signal assert/deassert level. |
+| JU5 | Shunt to connect the LOS pin to the DISABLE pin (Squelch) |
+| JU6 | Shunt to connect series resistor from LOS to test point TP2. Make sure TP2 is connected to a positive supply. |
+| JU7 | Disable. Shunting to V CC holds the outputs static. |
+| JU8 | Shunt to GNDto reverse the output signal's polarity (OUTPOL). For normal operation, shunt to V CC . |
+| JU9 | Shunt to connect RSSI output to RSSI resistor R8. |
+| JU11 | Shunt to connect C12 to CAZ1 and CAZ2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

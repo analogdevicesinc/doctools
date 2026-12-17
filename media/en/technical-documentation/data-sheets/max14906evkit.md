@@ -42,8 +42,8 @@ Evaluates: MAX14906
 
 ## MAX14906 EV KIT Files
 
-| FILE                         | DESCRIPTION               |
-|------------------------------|---------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX14906EVKitSetupV1.0.2.ZIP | Application Program (GUI) |
 
 ## Quick Start
@@ -80,35 +80,35 @@ Evaluates: MAX14906
 
 ## Table 1. MAX14906 EV Kit Shunt Positions and Settings
 
-| HEADER   | SHUNT POSITION   | DESCIPTION                                                                                                                                                                                                                            |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1-2              | Connect CRCEN to the V L supply to enable CRC on the SPI interface.                                                                                                                                                                   |
-| J1       | 2-3*             | Connect CRCEN to GND to disable CRC on the SPI interface.                                                                                                                                                                             |
-| J2       | 1-2*             | Connect the external V DD supply to V LED supply.                                                                                                                                                                                     |
-| J2       | Open             | Use an external power supply for the V LED supply between the VLED test point and GND test point.                                                                                                                                     |
-| J3       | 1-2              | Set chip LSB address bit A0 to 1 for the addressable SPI (needs to match the Address in the GUI).                                                                                                                                     |
-| J3       | 2-3*             | Set chip LSB address bit A0 to 0 for the addressable SPI (needs to match the Address in the GUI).                                                                                                                                     |
-| J4       | 1-2              | Set chip MSB address bit A1 to 1 for the addressable SPI (needs to match the Address in the GUI).                                                                                                                                     |
-| J4       | 2-3*             | Set chip MSB address bit A1 to 0 for the addressable SPI (needs to match the Address in the GUI)                                                                                                                                      |
-| J5       | 1-2*             | Connect V L to V 5 5V LDO output when REGEN is unconnected. If REGEN = GND, connect a 5V external supply between the V L test point and the GND test point to provide 5V to both V L and V 5 .                                        |
-| J5       | Open             | Connect an external supply only on the V L test point, when REGEN is unconnected and V 5 is enabled as the LDO output. If REGEN = GND, connect the external supplies to both the V L test point and the V 5 test point, respectively. |
-| J6       | 1-2*             | Connect EN to the V L supply to enable all DOI_ outputs.                                                                                                                                                                              |
-| J6       | 2-3              | Connect EN to GND to disable/three-state all DOI_ outputs.                                                                                                                                                                            |
+| HEADER | SHUNT POSITION | DESCIPTION |
+| - | - | - |
+| J1 | 1-2 | Connect CRCEN to the V L supply to enable CRC on the SPI interface. |
+| J1 | 2-3* | Connect CRCEN to GND to disable CRC on the SPI interface. |
+| J2 | 1-2* | Connect the external V DD supply to V LED supply. |
+| J2 | Open | Use an external power supply for the V LED supply between the VLED test point and GND test point. |
+| J3 | 1-2 | Set chip LSB address bit A0 to 1 for the addressable SPI (needs to match the Address in the GUI). |
+| J3 | 2-3* | Set chip LSB address bit A0 to 0 for the addressable SPI (needs to match the Address in the GUI). |
+| J4 | 1-2 | Set chip MSB address bit A1 to 1 for the addressable SPI (needs to match the Address in the GUI). |
+| J4 | 2-3* | Set chip MSB address bit A1 to 0 for the addressable SPI (needs to match the Address in the GUI) |
+| J5 | 1-2* | Connect V L to V 5 5V LDO output when REGEN is unconnected. If REGEN = GND, connect a 5V external supply between the V L test point and the GND test point to provide 5V to both V L and V 5 . |
+| J5 | Open | Connect an external supply only on the V L test point, when REGEN is unconnected and V 5 is enabled as the LDO output. If REGEN = GND, connect the external supplies to both the V L test point and the V 5 test point, respectively. |
+| J6 | 1-2* | Connect EN to the V L supply to enable all DOI_ outputs. |
+| J6 | 2-3 | Connect EN to GND to disable/three-state all DOI_ outputs. |
 
 ## Table 1. MAX14906 Board Shunt Positions and Settings (continued)
 
-| HEADER   | SHUNT POSITION   | DESCIPTION                                                                                                                           |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| J7       | 1-2              | Connect REGEN to GND to disable the internal regulator. Connect an external 5V supply between the V 5 test point and GND test point. |
-| J7       | Open*            | Enable the internal 5V regulator (V 5 is a 5V supply output).                                                                        |
-| J8       | 1-2              | Connect V DD to V DD1 . The external pMOS transistor Q1 is not used and G1 is turned off.                                            |
-| J8       | Open*            | V DD is connected to V DD1 through the external pMOS transistor Q1 for reverse current protection and G1 is turned on.               |
-| J9       | 1-2              | Connect V DD to V DD2 . The external pMOS transistor Q2 is not used and G2 is turned off.                                            |
-| J9       | Open*            | V DD is connected to V DD2 through the external pMOS transistor Q2 for reverse current protection and G2 is turned on.               |
-| J10      | 1-2              | Connect V DD to V DD3 . The external pMOS transistor Q3 is not used and G3 is turned off.                                            |
-| J10      | Open*            | V DD is connected to V DD3 through the external pMOS transistor Q3 for reverse current protection and G3 is turned on.               |
-| J11      | 1-2              | Connect V DD to V DD4 . The external pMOS transistor Q4 is not used and G4 is turned off.                                            |
-| J11      | Open*            | V DD is connected to V DD4 through the external pMOS transistor Q4 for reverse current protection and G4 is turned on.               |
+| HEADER | SHUNT POSITION | DESCIPTION |
+| - | - | - |
+| J7 | 1-2 | Connect REGEN to GND to disable the internal regulator. Connect an external 5V supply between the V 5 test point and GND test point. |
+| J7 | Open* | Enable the internal 5V regulator (V 5 is a 5V supply output). |
+| J8 | 1-2 | Connect V DD to V DD1 . The external pMOS transistor Q1 is not used and G1 is turned off. |
+| J8 | Open* | V DD is connected to V DD1 through the external pMOS transistor Q1 for reverse current protection and G1 is turned on. |
+| J9 | 1-2 | Connect V DD to V DD2 . The external pMOS transistor Q2 is not used and G2 is turned off. |
+| J9 | Open* | V DD is connected to V DD2 through the external pMOS transistor Q2 for reverse current protection and G2 is turned on. |
+| J10 | 1-2 | Connect V DD to V DD3 . The external pMOS transistor Q3 is not used and G3 is turned off. |
+| J10 | Open* | V DD is connected to V DD3 through the external pMOS transistor Q3 for reverse current protection and G3 is turned on. |
+| J11 | 1-2 | Connect V DD to V DD4 . The external pMOS transistor Q4 is not used and G4 is turned off. |
+| J11 | Open* | V DD is connected to V DD4 through the external pMOS transistor Q4 for reverse current protection and G4 is turned on. |
 
 - 12) Select Config1 register (0x0A) and set the SLEDSet bit  to  0  in  the Setting cell  to  autonomously  control all four STATUS LEDs by the internal logic. The font color of the modified register is changed from black to red. Click the Write Selected button to write the new configuration into the register.
 - 13)  By default, the GUI is set for DO High-Side Mode.  In the System tab of the GUI, select the desired output mode  (High-side,  High-side  2x  Inrush  Current,  Ac -tive Clamp Push-pull or Simple Push-pull) and select On to set D\_ logic input high, thus the corresponding DOI\_ output is enabled/turned on. Notice that the cor -responding status LED (SLED\_) lights up.
@@ -240,8 +240,8 @@ Figure 3. Register Settings Tab
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14906EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -250,76 +250,76 @@ Evaluates: MAX14906
 
 ## MAX14906 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                         | DNI/DNP   |   QTY | MFG PART #                                                                                           | MANUFACTURER                                   | VALUE             | DESCRIPTION                                                                                                             | COMMENTS   |
-|--------|---------------------------------|-----------|-------|------------------------------------------------------------------------------------------------------|------------------------------------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | C3, C17                         | -         |     2 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01;HMK107B7104KA; 06031C104KAT2A;GRM188R72A104K | YAGEO;MURATA;MURATA; TAIYO YUDEN;AVX;MURATA    | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                             |            |
-|      2 | C5                              | -         |     1 | C3225X7S1H106K250AB; CGA6P3X7S1H106K250AB; GCM32EC71H106K                                            | TDK;TDK;MURATA                                 | 10UF              | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                               |            |
-|      3 | C6                              | -         |     1 | C2012X7S2A105K125AB; GRJ21BC72A105KE11; CGA4J3X7S2A105K125AB; GRM21BC72A105KE01                      | TDK;MURATA;TDK                                 | 1UF               | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                               |            |
-|      4 | C7                              | -         |     1 | GMK212B7105KG; GRM219R7YA105KA12                                                                     | TAIYO YUDEN;MURATA                             | 1.0UF             | CAPACITOR; SMT (0805); CERAMIC; 1UF; 35V; TOL=10%; MODEL=GMK SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                   |            |
-|      5 | C13                             | -         |     1 | GA352QR7GF102KW01                                                                                    | MURATA                                         | 1000PF            | CAP; SMT (2211); 1000PF; 10%; 250V; X7R; CERAMIC CHIP                                                                   |            |
-|      6 | C14, C15, C205-C215, C230, C231 | -         |    15 | C0402C104J4RAC; GCM155R71C104JA55                                                                    | KEMET;MURATA                                   | 0.1UF             | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                       |            |
-|      7 | C201                            | -         |     1 | C1005X7R1V103K050BB                                                                                  | TDK                                            | 0.01UF            | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 35V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                             |            |
-|      8 | C202, C203                      | -         |     2 | C0402C180J5GAC; GRM1555C1H180JA01; C1005C0G1H180J050BA                                               | KEMET;MURATA;TDK                               | 18PF              | CAPACITOR; SMT (0402); CERAMIC CHIP; 18PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                |            |
-|      9 | C204                            | -         |     1 | C0603C475K8PAC; LMK107BJ475KA;CGB3B1X5R1A475K; C1608X5R1A475K080AC; CL10A475KP8NNN                   | KEMET;TAIYO YUDEN;TDK; TDK;SAMSUNG ELECTRONICS | 4.7UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                               |            |
-|     10 | CP1                             | -         |     1 | CL21A106KOQNNN; GRM21BR61C106KE15; EMK212ABJ106KD                                                    | SAMSUNG ELECTRONICS; MURATA;TAIYO YUDEN        | 10UF              | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                |            |
-|     11 | CP2                             | -         |     1 | UMK107BJ105KA; C1608X5R1H105K080AB; CL10A105KB8NNN; GRM188R61H105KAAL                                | TAIYO YUDEN;TDK; SAMSUNG;MURATA                | 1UF               | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85 DEGC                       |            |
-|     12 | CP3                             | -         |     1 | C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500-102KNE                                                | KEMET;MURATA;VENKEL                            | 1000PF            | CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 10%; X7R; - 55degC to + 125degC; +/-15% from - 55degC to +125degC           |            |
-|     13 | CP4                             | -         |     1 | C0805C226M9PAC; GRM21BR60J226ME39; JMK212BJ226MG; CL21A226MQCLQN                                     | KEMET;MURATA;TAIYO YUDEN;SAMSUNG EL            | 22UF              | CAPACITOR; SMT (0805); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X5R                              |            |
-|     14 | CP5, CP6                        | -         |     2 | GRM21BR71C475KA73; 0805YC475KAT2A; GCM21BR71C475KA73; CGA4J3X7R1C475K125AE                           | MURATA;AVX;MURATA:TDK                          | 4.7UF             | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R            |            |
-|     15 | D5                              | -         |     1 | SMBJ36A-E3                                                                                           | VISHAY GENERAL SEMICONDUCTOR                   | 36V               | DIODE; TVS; SMB (DO-214AA); VRM=36V; IPP=10.3A                                                                          |            |
-|     16 | DOI1-DOI4                       | -         |     4 | 5125                                                                                                 | KEYSTONE                                       | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|     17 | EARTH                           | -         |     1 | 5126                                                                                                 | KEYSTONE                                       | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|     18 | FAULT, FLED1-FLED4              | -         |     5 | LS L29K-G1J2-1-Z                                                                                     | OSRAM                                          | LS L29K-G1J2-1-Z  | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; -40 DEGC TO +100 DEGC                                           |            |
-|     19 | FB1                             | -         |     1 | BLM21AG601SN1                                                                                        | MURATA                                         |                   | 600 INDUCTOR; SMT (0805); FERRITE-BEAD; 600; TOL=+/-25%; 0.2A                                                           |            |
-|     20 | FB2, FB3                        | -         |     2 | BLM21PG331SN1                                                                                        | MURATA                                         |                   | 330 INDUCTOR; SMT (0805); FERRITE-BEAD; 330; TOL=+/-25%; 1.5A                                                           |            |
-|     21 | GND, VDD                        | -         |     2 |                                                                                                      | 3267 POMONA ELECTRONICS                        |                   | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN                                      |            |
-|     22 | J1, J3, J4, J6                  | -         |     4 | PCC03SAAN                                                                                            | SULLINS                                        | PCC03SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                |            |
-|     23 | J2, J5, J7-J11                  | -         |     7 | PCC02SAAN                                                                                            | SULLINS                                        | PCC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                |            |
-|     24 | J12                             | -         |     1 | 250-408                                                                                              | WAGO                                           | 250-408           | CONNECTOR; FEMALE; THROUGH HOLE; COMPACT TERMINAL STRIP WITH PUSH BUTTON; STRAIGHT; 8PINS                               |            |
-|     25 | J13                             | -         |     1 | 68021-220HLF                                                                                         | AMPHENOL ICC                                   | 68021-220HLF      | CONNECTOR; MALE; THROUGH HOLE; BERGSTIK II BREAKAWAY HEADER; RIGHT ANGLE; 20PINS                                        |            |
-|     26 | J202                            | -         |     1 | ZX62RD-AB-5P8(30)                                                                                    | HIROSE ELECTRIC CO LTD.                        | ZX62RD-AB-5P8(30) | CONNECTOR; MALE; THROUGH HOLE; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS         |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C3, C17 | - | 2 | CC0603KRX7R0BB104; GRM188R72A104KA35; GCJ188R72A104KA01;HMK107B7104KA; 06031C104KAT2A;GRM188R72A104K | YAGEO;MURATA;MURATA; TAIYO YUDEN;AVX;MURATA | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 2 | C5 | - | 1 | C3225X7S1H106K250AB; CGA6P3X7S1H106K250AB; GCM32EC71H106K | TDK;TDK;MURATA | 10UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 3 | C6 | - | 1 | C2012X7S2A105K125AB; GRJ21BC72A105KE11; CGA4J3X7S2A105K125AB; GRM21BC72A105KE01 | TDK;MURATA;TDK | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 4 | C7 | - | 1 | GMK212B7105KG; GRM219R7YA105KA12 | TAIYO YUDEN;MURATA | 1.0UF | CAPACITOR; SMT (0805); CERAMIC; 1UF; 35V; TOL=10%; MODEL=GMK SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 5 | C13 | - | 1 | GA352QR7GF102KW01 | MURATA | 1000PF | CAP; SMT (2211); 1000PF; 10%; 250V; X7R; CERAMIC CHIP |  |
+| 6 | C14, C15, C205-C215, C230, C231 | - | 15 | C0402C104J4RAC; GCM155R71C104JA55 | KEMET;MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 7 | C201 | - | 1 | C1005X7R1V103K050BB | TDK | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 35V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 8 | C202, C203 | - | 2 | C0402C180J5GAC; GRM1555C1H180JA01; C1005C0G1H180J050BA | KEMET;MURATA;TDK | 18PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 18PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 9 | C204 | - | 1 | C0603C475K8PAC; LMK107BJ475KA;CGB3B1X5R1A475K; C1608X5R1A475K080AC; CL10A475KP8NNN | KEMET;TAIYO YUDEN;TDK; TDK;SAMSUNG ELECTRONICS | 4.7UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4.7UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 10 | CP1 | - | 1 | CL21A106KOQNNN; GRM21BR61C106KE15; EMK212ABJ106KD | SAMSUNG ELECTRONICS; MURATA;TAIYO YUDEN | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| 11 | CP2 | - | 1 | UMK107BJ105KA; C1608X5R1H105K080AB; CL10A105KB8NNN; GRM188R61H105KAAL | TAIYO YUDEN;TDK; SAMSUNG;MURATA | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; MODEL=_MK SERIES; TG=-55 DEGC TO +85 DEGC |  |
+| 12 | CP3 | - | 1 | C0603C102K5RAC; GRM188R71H102KA01; C0603X7R500-102KNE | KEMET;MURATA;VENKEL | 1000PF | CAPACITOR; SMT; 0603; CERAMIC; 1000pF; 50V; 10%; X7R; - 55degC to + 125degC; +/-15% from - 55degC to +125degC |  |
+| 13 | CP4 | - | 1 | C0805C226M9PAC; GRM21BR60J226ME39; JMK212BJ226MG; CL21A226MQCLQN | KEMET;MURATA;TAIYO YUDEN;SAMSUNG EL | 22UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TG=-55 DEGC TO +125 DEGC; TC=X5R |  |
+| 14 | CP5, CP6 | - | 2 | GRM21BR71C475KA73; 0805YC475KAT2A; GCM21BR71C475KA73; CGA4J3X7R1C475K125AE | MURATA;AVX;MURATA:TDK | 4.7UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 15 | D5 | - | 1 | SMBJ36A-E3 | VISHAY GENERAL SEMICONDUCTOR | 36V | DIODE; TVS; SMB (DO-214AA); VRM=36V; IPP=10.3A |  |
+| 16 | DOI1-DOI4 | - | 4 | 5125 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BROWN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 17 | EARTH | - | 1 | 5126 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 18 | FAULT, FLED1-FLED4 | - | 5 | LS L29K-G1J2-1-Z | OSRAM | LS L29K-G1J2-1-Z | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; -40 DEGC TO +100 DEGC |  |
+| 19 | FB1 | - | 1 | BLM21AG601SN1 | MURATA |  | 600 INDUCTOR; SMT (0805); FERRITE-BEAD; 600; TOL=+/-25%; 0.2A |  |
+| 20 | FB2, FB3 | - | 2 | BLM21PG331SN1 | MURATA |  | 330 INDUCTOR; SMT (0805); FERRITE-BEAD; 330; TOL=+/-25%; 1.5A |  |
+| 21 | GND, VDD | - | 2 |  | 3267 POMONA ELECTRONICS |  | 3267 CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN |  |
+| 22 | J1, J3, J4, J6 | - | 4 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |  |
+| 23 | J2, J5, J7-J11 | - | 7 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 24 | J12 | - | 1 | 250-408 | WAGO | 250-408 | CONNECTOR; FEMALE; THROUGH HOLE; COMPACT TERMINAL STRIP WITH PUSH BUTTON; STRAIGHT; 8PINS |  |
+| 25 | J13 | - | 1 | 68021-220HLF | AMPHENOL ICC | 68021-220HLF | CONNECTOR; MALE; THROUGH HOLE; BERGSTIK II BREAKAWAY HEADER; RIGHT ANGLE; 20PINS |  |
+| 26 | J202 | - | 1 | ZX62RD-AB-5P8(30) | HIROSE ELECTRIC CO LTD. | ZX62RD-AB-5P8(30) | CONNECTOR; MALE; THROUGH HOLE; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS |  |
 
 ## MAX14906 EV Kit Bill of Materials (continued)
 
-| ITEM   | REF_DES                                                         | DNI/DNP   |   QTY | MFG PART #                                                                      | MANUFACTURER                 | VALUE            | DESCRIPTION                                                                                                                                 | COMMENTS                 |
-|--------|-----------------------------------------------------------------|-----------|-------|---------------------------------------------------------------------------------|------------------------------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|
-| 27     | LED201                                                          | -         |     1 | SML-P12PT                                                                       | ROHM                         | SML-P12PT        | DIODE; LED; SML-P1 SERIES; ULTRA COMPACT HIGH BRIGHTNESS LED; GREEN; SMT (0402); VF=2.2V; IF=0.02A                                          |                          |
-| 28     | LP1                                                             | -         |     1 | B82432T1332K000                                                                 | TDK                          | 3.3UH            | INDUCTOR; SMT (1812); FERRITE CORE; 3.3UH; TOL=+/-10%; 0.9A                                                                                 |                          |
-| 29     | Q1-Q4                                                           | -         |     4 | NTTFS5116PLTAG                                                                  | ON SEMICONDUCTOR             | NTTFS5116PL      | TRAN; POWER MOSFET; PCH; WDFN8; PD-(40W); I-(-20A); V-(-60V)                                                                                |                          |
-| 30     | R1                                                              | -         |     1 | CRCW060324K9FK;ERJ-3EKF2492                                                     | VISHAY DALE;PANASONIC        | 24.9K            | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                    |                          |
-| 31     | R2                                                              | -         |     1 | CRCW060310K0JN;ERJ-3GEYJ103                                                     | VISHAY DALE;PANASONIC        | 10K              | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                                      |                          |
-| 32     | R3, R17                                                         | -         |     2 | CRCW06031K00FK;ERJ-3EKF1001                                                     | VISHAY DALE;PANASONIC        | 1K               | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                                           |                          |
-| 33     | R4, R7-R11, R25                                                 | -         |     7 | CRCW060320R0FK;ERJ-3EKF20R0                                                     | VISHAY DALE;PANASONIC        |                  | 20 RESISTOR, 0603, 20 OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                                    |                          |
-| 34     | R6, R13, R15, R19-R24                                           | -         |     9 | CRCW020110K0FK                                                                  | VISHAY DALE                  | 10K              | RESISTOR; 0201; 10K OHM; 1%; 100PPM; 0.05W; THICK FILM                                                                                      |                          |
-| 35     | R12, R14, R18, R26                                              | -         |     4 | CRCW06035K60FK                                                                  | VISHAY DALE                  | 5.6K             | RESISTOR, 0603, 5.6K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                                     |                          |
-| 36     | R27                                                             | -         |     1 | CRCW0402100KFK;RC0402FR-07100KL                                                 | VISHAY;YAGEO                 | 100K             | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                       |                          |
-| 37     | R201                                                            | -         |     1 | ERJ-2RKF1301                                                                    | PANASONIC                    | 1.3K             | RESISTOR; 0402; 1.3K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                     |                          |
-| 38     | R202, R203                                                      | -         |     2 | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0                                    | VISHAY DALE;ROHM             |                  | 10 RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                    |                          |
-| 39     | R204                                                            | -         |     1 | CRCW060310K0FK;ERJ-3EKF1002                                                     | VISHAY DALE;PANASONIC        | 10K              | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                                          |                          |
-| 40     | R205                                                            | -         |     1 | CRCW060315K0FK                                                                  | VISHAY DALE                  | 15K              | RESISTOR, 0603, 15K OHM,1%, 100PPM, 0.10W, THICK FILM                                                                                       |                          |
-| 41     | R206                                                            | -         |     1 | CRCW060312K0FK                                                                  | VISHAY DALE                  | 12K              | RESISTOR, 0603, 12K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                                      |                          |
-| 42     | R207                                                            | -         |     1 | CRCW040210K0FK;RC0402FR-0710KL                                                  | VISHAY DALE;YAGEO PHICOMP    | 10K              | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                        |                          |
-| 43     | R208                                                            | -         |     1 | CRCW04022K20FK;RC0402FR-072K2L                                                  | VISHAY DALE;YAGEO PHICOMP    | 2.2K             | RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                   |                          |
-| 44     | RP1                                                             | -         |     1 | CRCW0603100RFK;ERJ-3EKF1000; RC0603FR-07100RL                                   | VISHAY DALE;PANASONIC        |                  | 100 RESISTOR; 0603; 100 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                  |                          |
-| 45     | SLED1-SLED4                                                     | -         |     4 | LGL29K-G2J1-24-Z                                                                | OSRAM                        | LGL29K-G2J1-24-Z | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A                                                                                        |                          |
-| 46     | SPACER1-SPACER4                                                 | -         |     4 | 9032                                                                            | KEYSTONE                     |                  | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                              |                          |
-| 47     | SU1-SU11                                                        | -         |    11 | S1100-B;SX1100-B;STC02SYAN                                                      | KYCON;KYCON;SULLINS ELECTRON | SX1100-B         | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                     |                          |
-| 48     | SW1                                                             | -         |     1 | 219-12MST                                                                       | CTS                          | 219-12MST        | SWITCH; SPST; SMT; STRAIGHT; 20V; 0.1A; SURFACE MOUNT DIP SWITCH-AUTO PLACEABLE; RINSULATION=1000MOHM                                       |                          |
-| 49     | TP1, TP2, TP4, TP11                                             | -         |     4 |                                                                                 | 5011 KEYSTONE                | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                     | GND                      |
-| 50     | A0, A1, CLK, CRCEN, CS, D1-D4, EN, MISO, MOSI, SYNCH, TP3, TP15 | -         |    15 |                                                                                 | 5009 KEYSTONE                | N/A              | TESTPOINT;PINDIA=0.125IN; TOTALLENGTH=0.35IN;BOARDHOLE =0.063IN;YELLOW;PHOSPHORBRON ZEWIRESILVERPLATEFINISH; EVKIT PART - IC; MAX14906ATM+; | (TP3:FAULT) (TP15:READY) |
-| 51     | U1                                                              | -         |     1 | MAX14906ATM+                                                                    | MAXIM                        | MAX14906ATM+     | TQFN48-EP; PAKCAGE CODE: T4866+6C; PACKAGE OUTLINE: 21- 0144; PACKAGE LAND PATTERN: 90- 0130                                                |                          |
-| 52     | U2, U3                                                          | -         |     2 | MAX14937AWE+                                                                    | MAXIM                        | MAX14937AWE+     | IC; ISO; TWO CHANNEL; 5KVRMS I2C ISOLATOR; WSOIC16                                                                                          |                          |
-| 53     | U4                                                              | -         |     1 | MAX14483AAP+                                                                    | MAXIM                        | MAX14483AAP+     | IC; DISO; 6-CHANNEL; LOW-POWER; 3.75KVRMS SPI DIGITAL ISOLATOR; SSOP20                                                                      |                          |
-| 54     | U201                                                            | -         |     1 | FT2232HQ                                                                        | FUTURE TECHNOLOGY DEVICES    | INTFT2232HQ      | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; QFN64-EP                                                                           |                          |
-| 55     | U202                                                            | -         |     1 | 93LC66BT-I/OT                                                                   | MICROCHIP MAXIM              | 93LC66BT-I/OT    | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23-6                                                                                              |                          |
-| 56     | U203                                                            | - -       |     1 | MAX1556ETB+                                                                     |                              | MAX1556ETB+      | IC; CONV; PWMSTEP-DOWN DC-DC CONVERTER; TDFN10-EP 3X3                                                                                       |                          |
-| 57     | V5, VDD_TP, VL, VLED                                            |           |     4 |                                                                                 | 5010 KEYSTONE                | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                       |                          |
-| 58     | VDDOK                                                           | -         |     1 | LTST-C171GKT                                                                    | LITE-ON ELECTRONICS INC.     | LTST-C171GKT     | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=5.0V; IF=0.12A; -55 DEGC TO +85 DEGC                                                           |                          |
-| 59     | Y1                                                              | -         |     1 |                                                                                 |                              |                  |                                                                                                                                             |                          |
-|        |                                                                 |           |       | ABM7-12.000MHZ-D2Y-T                                                            | ABRACON                      | 12MHZ            | CRYSTAL; SMT ; 18PF; 12MHZ; +/-20PPM; +/-30PPM                                                                                              |                          |
-| 60 61  | PCB                                                             | -         |     1 | MAX14906                                                                        | MAXIM                        | PCB              | PCB:MAX14906                                                                                                                                | -                        |
-|        | C1, C2, C11, C12, C18, C19                                      | DNP       |     0 | C2012X7S2A105K125AB; GRJ21BC72A105KE11; CGA4J3X7S2A105K125AB; GRM21BC72A105KE01 | TDK;MURATA;TDK               | 1UF              | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                                                   |                          |
-| 62     | C4, C8-C10                                                      | DNP       |     0 | C0603C471K1GAC                                                                  | KEMET                        | 470PF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 470PF; 100V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+                                        |                          |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 27 | LED201 | - | 1 | SML-P12PT | ROHM | SML-P12PT | DIODE; LED; SML-P1 SERIES; ULTRA COMPACT HIGH BRIGHTNESS LED; GREEN; SMT (0402); VF=2.2V; IF=0.02A |  |
+| 28 | LP1 | - | 1 | B82432T1332K000 | TDK | 3.3UH | INDUCTOR; SMT (1812); FERRITE CORE; 3.3UH; TOL=+/-10%; 0.9A |  |
+| 29 | Q1-Q4 | - | 4 | NTTFS5116PLTAG | ON SEMICONDUCTOR | NTTFS5116PL | TRAN; POWER MOSFET; PCH; WDFN8; PD-(40W); I-(-20A); V-(-60V) |  |
+| 30 | R1 | - | 1 | CRCW060324K9FK;ERJ-3EKF2492 | VISHAY DALE;PANASONIC | 24.9K | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 31 | R2 | - | 1 | CRCW060310K0JN;ERJ-3GEYJ103 | VISHAY DALE;PANASONIC | 10K | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM |  |
+| 32 | R3, R17 | - | 2 | CRCW06031K00FK;ERJ-3EKF1001 | VISHAY DALE;PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 33 | R4, R7-R11, R25 | - | 7 | CRCW060320R0FK;ERJ-3EKF20R0 | VISHAY DALE;PANASONIC |  | 20 RESISTOR, 0603, 20 OHM, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 34 | R6, R13, R15, R19-R24 | - | 9 | CRCW020110K0FK | VISHAY DALE | 10K | RESISTOR; 0201; 10K OHM; 1%; 100PPM; 0.05W; THICK FILM |  |
+| 35 | R12, R14, R18, R26 | - | 4 | CRCW06035K60FK | VISHAY DALE | 5.6K | RESISTOR, 0603, 5.6K OHM, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 36 | R27 | - | 1 | CRCW0402100KFK;RC0402FR-07100KL | VISHAY;YAGEO | 100K | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| 37 | R201 | - | 1 | ERJ-2RKF1301 | PANASONIC | 1.3K | RESISTOR; 0402; 1.3K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 38 | R202, R203 | - | 2 | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0 | VISHAY DALE;ROHM |  | 10 RESISTOR; 0603; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 39 | R204 | - | 1 | CRCW060310K0FK;ERJ-3EKF1002 | VISHAY DALE;PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 40 | R205 | - | 1 | CRCW060315K0FK | VISHAY DALE | 15K | RESISTOR, 0603, 15K OHM,1%, 100PPM, 0.10W, THICK FILM |  |
+| 41 | R206 | - | 1 | CRCW060312K0FK | VISHAY DALE | 12K | RESISTOR, 0603, 12K OHM, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 42 | R207 | - | 1 | CRCW040210K0FK;RC0402FR-0710KL | VISHAY DALE;YAGEO PHICOMP | 10K | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| 43 | R208 | - | 1 | CRCW04022K20FK;RC0402FR-072K2L | VISHAY DALE;YAGEO PHICOMP | 2.2K | RESISTOR, 0402, 2.2K OHM, 1%, 100PPM, 0.0625W, THICK FILM |  |
+| 44 | RP1 | - | 1 | CRCW0603100RFK;ERJ-3EKF1000; RC0603FR-07100RL | VISHAY DALE;PANASONIC |  | 100 RESISTOR; 0603; 100 OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 45 | SLED1-SLED4 | - | 4 | LGL29K-G2J1-24-Z | OSRAM | LGL29K-G2J1-24-Z | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A |  |
+| 46 | SPACER1-SPACER4 | - | 4 | 9032 | KEYSTONE |  | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |  |
+| 47 | SU1-SU11 | - | 11 | S1100-B;SX1100-B;STC02SYAN | KYCON;KYCON;SULLINS ELECTRON | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 48 | SW1 | - | 1 | 219-12MST | CTS | 219-12MST | SWITCH; SPST; SMT; STRAIGHT; 20V; 0.1A; SURFACE MOUNT DIP SWITCH-AUTO PLACEABLE; RINSULATION=1000MOHM |  |
+| 49 | TP1, TP2, TP4, TP11 | - | 4 |  | 5011 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | GND |
+| 50 | A0, A1, CLK, CRCEN, CS, D1-D4, EN, MISO, MOSI, SYNCH, TP3, TP15 | - | 15 |  | 5009 KEYSTONE | N/A | TESTPOINT;PINDIA=0.125IN; TOTALLENGTH=0.35IN;BOARDHOLE =0.063IN;YELLOW;PHOSPHORBRON ZEWIRESILVERPLATEFINISH; EVKIT PART - IC; MAX14906ATM+; | (TP3:FAULT) (TP15:READY) |
+| 51 | U1 | - | 1 | MAX14906ATM+ | MAXIM | MAX14906ATM+ | TQFN48-EP; PAKCAGE CODE: T4866+6C; PACKAGE OUTLINE: 21- 0144; PACKAGE LAND PATTERN: 90- 0130 |  |
+| 52 | U2, U3 | - | 2 | MAX14937AWE+ | MAXIM | MAX14937AWE+ | IC; ISO; TWO CHANNEL; 5KVRMS I2C ISOLATOR; WSOIC16 |  |
+| 53 | U4 | - | 1 | MAX14483AAP+ | MAXIM | MAX14483AAP+ | IC; DISO; 6-CHANNEL; LOW-POWER; 3.75KVRMS SPI DIGITAL ISOLATOR; SSOP20 |  |
+| 54 | U201 | - | 1 | FT2232HQ | FUTURE TECHNOLOGY DEVICES | INTFT2232HQ | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; QFN64-EP |  |
+| 55 | U202 | - | 1 | 93LC66BT-I/OT | MICROCHIP MAXIM | 93LC66BT-I/OT | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23-6 |  |
+| 56 | U203 | - - | 1 | MAX1556ETB+ |  | MAX1556ETB+ | IC; CONV; PWMSTEP-DOWN DC-DC CONVERTER; TDFN10-EP 3X3 |  |
+| 57 | V5, VDD_TP, VL, VLED |  | 4 |  | 5010 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |  |
+| 58 | VDDOK | - | 1 | LTST-C171GKT | LITE-ON ELECTRONICS INC. | LTST-C171GKT | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=5.0V; IF=0.12A; -55 DEGC TO +85 DEGC |  |
+| 59 | Y1 | - | 1 |  |  |  |  |  |
+|  |  |  |  | ABM7-12.000MHZ-D2Y-T | ABRACON | 12MHZ | CRYSTAL; SMT ; 18PF; 12MHZ; +/-20PPM; +/-30PPM |  |
+| 60 61 | PCB | - | 1 | MAX14906 | MAXIM | PCB | PCB:MAX14906 | - |
+|  | C1, C2, C11, C12, C18, C19 | DNP | 0 | C2012X7S2A105K125AB; GRJ21BC72A105KE11; CGA4J3X7S2A105K125AB; GRM21BC72A105KE01 | TDK;MURATA;TDK | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 62 | C4, C8-C10 | DNP | 0 | C0603C471K1GAC | KEMET | 470PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 470PF; 100V; TOL=10%; MODEL=C0G; TG=-55 DEGC TO +125 DEGC; TC=+ |  |
 
 ## MAX14906 EV Kit Schematic
 
@@ -365,10 +365,10 @@ MAX14906 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                  | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 5/20            | Initial release                                                                                                              | -               |
-|                 1 | 3/21            | Updated the External Power Supplies, LED Indicators, Surge and ESD Protection and Registers Setting Tab sections, andTable 1 | 4-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/20 | Initial release | - |
+| 1 | 3/21 | Updated the External Power Supplies, LED Indicators, Surge and ESD Protection and Registers Setting Tab sections, andTable 1 | 4-7 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

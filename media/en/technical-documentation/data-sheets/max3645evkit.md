@@ -5,33 +5,33 @@ The MAX3645 evaluation kit (EV kit) simplifies evaluation of the MAX3645 limitin
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                |
-|-------------------|-------|------------------------------------------------------------|
-| C1, C2            |     2 | 33 µ F ± 10% tantalum capacitors AVX TAJB336K010R          |
-| C3, C4            |     2 | 3.3 µ F ± 10% ceramic capacitors (0805)                    |
-| C5-C9, C12, C13   |     7 | 0.1 µ F ± 10% ceramic capacitors Murata GRP155R61A104K     |
-| C11               |     1 | 1000pF ± 10% ceramic capacitor Murata GRP155R71H102K       |
-| J1, J2, J5, J6    |     4 | SMA connectors (edge mount) EF Johnson 142-0701-801        |
-| J3, J4, J9        |     3 | Test points Digi-Key 5000K-ND                              |
-| JU1               |     1 | 2 × 5-pin header block, 0.1in centers Digi-Key S1012-36-ND |
-| JU2-JU4           |     3 | 2-pin headers, 0.1in centers                               |
-| JU1-JU4           |     4 | Shunts Digi-Key S9000-ND                                   |
-| L1, L2            |     2 | 1.2 µ H inductors Coilcraft 1008CS-122XJBC                 |
-| R1, R2            |     2 | 84.5 Ω ± 1% resistors (0402)                               |
-| R3                |     1 | 5k Ω variable resistor Digi-Key 3296W-1-502-ND             |
-| R4                |     1 | 100 Ω ± 1% resistor (0402)                                 |
-| R5                |     1 | 1k Ω ± 1% resistor (0402)                                  |
-| R6                |     1 | 2k Ω ± 1% resistor (0402)                                  |
-| R8, R9            |     2 | 49.9 Ω ± 1% resistors (0402)                               |
-| R13, R15          |     2 | 49.9 Ω ± 1% resistors (0805)                               |
-| R19, R21          |     2 | Not installed                                              |
-| SB1               |     1 | Solder bridge, open                                        |
-| TP1-TP3, TP9-TP11 |     6 | Test points Digi-Key 5000K-ND                              |
-| U1                |     1 | MAX3645ESE 16-pin SOIC (MAX3645ESEEVKIT)                   |
-| U1                |     1 | MAX3645EEE 16-pin QSOP (MAX3645EEEEVKIT)                   |
-| None              |     1 | MAX3645ESE EV kit circuit board, Rev A (MAX3645ESEEVKIT)   |
-| None              |     1 | MAX3645EEE EV kit circuit board, Rev A (MAX3645EEEEVKIT)   |
-| Z1, Z2            |     2 | 0 Ω resistors (0402)                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 33 µ F ± 10% tantalum capacitors AVX TAJB336K010R |
+| C3, C4 | 2 | 3.3 µ F ± 10% ceramic capacitors (0805) |
+| C5-C9, C12, C13 | 7 | 0.1 µ F ± 10% ceramic capacitors Murata GRP155R61A104K |
+| C11 | 1 | 1000pF ± 10% ceramic capacitor Murata GRP155R71H102K |
+| J1, J2, J5, J6 | 4 | SMA connectors (edge mount) EF Johnson 142-0701-801 |
+| J3, J4, J9 | 3 | Test points Digi-Key 5000K-ND |
+| JU1 | 1 | 2 × 5-pin header block, 0.1in centers Digi-Key S1012-36-ND |
+| JU2-JU4 | 3 | 2-pin headers, 0.1in centers |
+| JU1-JU4 | 4 | Shunts Digi-Key S9000-ND |
+| L1, L2 | 2 | 1.2 µ H inductors Coilcraft 1008CS-122XJBC |
+| R1, R2 | 2 | 84.5 Ω ± 1% resistors (0402) |
+| R3 | 1 | 5k Ω variable resistor Digi-Key 3296W-1-502-ND |
+| R4 | 1 | 100 Ω ± 1% resistor (0402) |
+| R5 | 1 | 1k Ω ± 1% resistor (0402) |
+| R6 | 1 | 2k Ω ± 1% resistor (0402) |
+| R8, R9 | 2 | 49.9 Ω ± 1% resistors (0402) |
+| R13, R15 | 2 | 49.9 Ω ± 1% resistors (0805) |
+| R19, R21 | 2 | Not installed |
+| SB1 | 1 | Solder bridge, open |
+| TP1-TP3, TP9-TP11 | 6 | Test points Digi-Key 5000K-ND |
+| U1 | 1 | MAX3645ESE 16-pin SOIC (MAX3645ESEEVKIT) |
+| U1 | 1 | MAX3645EEE 16-pin QSOP (MAX3645EEEEVKIT) |
+| None | 1 | MAX3645ESE EV kit circuit board, Rev A (MAX3645ESEEVKIT) |
+| None | 1 | MAX3645EEE EV kit circuit board, Rev A (MAX3645EEEEVKIT) |
+| Z1, Z2 | 2 | 0 Ω resistors (0402) |
 
 <!-- image -->
 
@@ -45,19 +45,19 @@ The MAX3645 evaluation kit (EV kit) simplifies evaluation of the MAX3645 limitin
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP RANGE         | IC PACKAGE   |
-|-----------------|--------------------|--------------|
-| MAX3645ESEEVKIT | -40 ° C to +85 ° C | 16 SOIC      |
-| MAX3645EEEEVKIT | -40 ° C to +85 ° C | 16 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3645ESEEVKIT | -40 ° C to +85 ° C | 16 SOIC |
+| MAX3645EEEEVKIT | -40 ° C to +85 ° C | 16 QSOP |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 800-344-4539 | 218-681-3380 |
-| Murata     | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 800-344-4539 | 218-681-3380 |
+| Murata | 770-436-1300 | 770-436-3030 |
 
 Note: Please indicate that you are using the MAX3645 when ordering from these suppliers.
 

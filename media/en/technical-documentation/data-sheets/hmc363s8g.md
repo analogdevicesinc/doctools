@@ -38,18 +38,18 @@ The  HMC363S8G  &amp;  HMC363S8GE  are  low  noise Divide-by-8  Static  Dividers
 
 ## Electrical Specifications, T A = +25° C, 50 Ohm System, Vcc= 5V
 
-| Parameter                        | Conditions                  |   Min. | Typ.   |   Max. | Units   |
-|----------------------------------|-----------------------------|--------|--------|--------|---------|
-| Maximum Input Frequency          |                             |     12 | 13     |        | GHz     |
-| Minimum Input Frequency          | Sine Wave Input. [1]        |        | 0.2    |    0.5 | GHz     |
-| Input Power Range                | Fin = 1 to 7 GHz            |    -15 | >-20   |    +10 | dBm     |
-|                                  | Fin = 7 to 11 GHz           |    -10 | >-15   |     +2 | dBm     |
-|                                  | Fin = 11 to 12 GHz          |     -5 | >-8    |      0 | dBm     |
-| Output Power                     | Fin = 12 GHz                |     -9 | -6     |        | dBm     |
-| Reverse Leakage                  | Both RF Outputs Terminated  |        | 65     |        | dB      |
-| SSB Phase Noise (100 kHz offset) | Pin = 0 dBm, Fin = 6 GHz    |        | -153   |        | dBc/Hz  |
-| Output Transition Time           | Pin = 0 dBm, Fout = 882 MHz |        | 100    |        | ps      |
-| Supply Current (Icc)             |                             |        | 70     |        | mA      |
+| Parameter | Conditions | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - |
+| Maximum Input Frequency |  | 12 | 13 |  | GHz |
+| Minimum Input Frequency | Sine Wave Input. [1] |  | 0.2 | 0.5 | GHz |
+| Input Power Range | Fin = 1 to 7 GHz | -15 | >-20 | +10 | dBm |
+|  | Fin = 7 to 11 GHz | -10 | >-15 | +2 | dBm |
+|  | Fin = 11 to 12 GHz | -5 | >-8 | 0 | dBm |
+| Output Power | Fin = 12 GHz | -9 | -6 |  | dBm |
+| Reverse Leakage | Both RF Outputs Terminated |  | 65 |  | dB |
+| SSB Phase Noise (100 kHz offset) | Pin = 0 dBm, Fin = 6 GHz |  | -153 |  | dBc/Hz |
+| Output Transition Time | Pin = 0 dBm, Fout = 882 MHz |  | 100 |  | ps |
+| Supply Current (Icc) |  |  | 70 |  | mA |
 
 v08.1026
 
@@ -101,22 +101,22 @@ Output Voltage Waveform, Pin= 0 dBm, Fout= 882 MHz, T= 25 °C
 
 ## Absolute Maximum Ratings
 
-| RF Input (Vcc = +5V)                                     | +13 dBm        |
-|----------------------------------------------------------|----------------|
-| Vcc                                                      | +5.5V          |
-| Channel Temperature                                      | 135 °C         |
-| Continuous Pdiss (T=85°C) (derate 13.7 mW/°C above 85°C) | 680 mW         |
-| Thermal Resistance (channel to ground paddle)            | 73.2 C/W       |
-| Storage Temperature                                      | -65 to +150 °C |
-| Operating Temperature                                    | -40 to +85 °C  |
+| RF Input (Vcc = +5V) | +13 dBm |
+| - | - |
+| Vcc | +5.5V |
+| Channel Temperature | 135 °C |
+| Continuous Pdiss (T=85°C) (derate 13.7 mW/°C above 85°C) | 680 mW |
+| Thermal Resistance (channel to ground paddle) | 73.2 C/W |
+| Storage Temperature | -65 to +150 °C |
+| Operating Temperature | -40 to +85 °C |
 
 ## Typical Supply Current vs. Vcc
 
-|   Vcc (V) |   Icc (mA) |
-|-----------|------------|
-|      4.75 |         64 |
-|       5.0 |         70 |
-|      5.25 |         75 |
+| Vcc (V) | Icc (mA) |
+| - | - |
+| 4.75 | 64 |
+| 5.0 | 70 |
+| 5.25 | 75 |
 
 Note: Divider will operate over full voltage range shown above
 
@@ -146,13 +146,13 @@ Dimensions shown in millimeters.
 
 ## Package Information
 
-| Part Number               | Package Body Material                              | Lead Finish   | MSL Rating   | Package Marking [3]   |
-|---------------------------|----------------------------------------------------|---------------|--------------|-----------------------|
-| HMC363S8G OBSOLETE PART   | Low Stress Injection Molded Plastic                | Sn/Pb Solder  | MSL3 [1]     | HMC363 XXXX           |
-| HMC363S8GTR OBSOLETE PART | Low Stress Injection Molded Plastic                | Sn/Pb Solder  | MSL3 [1]     | HMC363 XXXX           |
-| HMC363S8GE                | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL3 [2]     | HMC363 XXXX           |
-| HMC363S8GETR              | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL3 [2]     | HMC363 XXXX           |
-| 104631- HMC363S8G         | Eval Board                                         |               |              |                       |
+| Part Number | Package Body Material | Lead Finish | MSL Rating | Package Marking [3] |
+| - | - | - | - | - |
+| HMC363S8G OBSOLETE PART | Low Stress Injection Molded Plastic | Sn/Pb Solder | MSL3 [1] | HMC363 XXXX |
+| HMC363S8GTR OBSOLETE PART | Low Stress Injection Molded Plastic | Sn/Pb Solder | MSL3 [1] | HMC363 XXXX |
+| HMC363S8GE | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL3 [2] | HMC363 XXXX |
+| HMC363S8GETR | RoHS-compliant Low Stress Injection Molded Plastic | 100% matte Sn | MSL3 [2] | HMC363 XXXX |
+| 104631- HMC363S8G | Eval Board |  |  |  |
 
 Dimensions shown in millimeters.
 
@@ -166,15 +166,15 @@ v08.1026
 
 ## Pin Description
 
-| Pin Number   | Function   | Description                                                                                             | Interface Schematic   |
-|--------------|------------|---------------------------------------------------------------------------------------------------------|-----------------------|
-| 1            | NOUT       | Divided output 180° out of phase with pin 3.                                                            |                       |
-| 2, 6         | N/C        | No connection. These pins must not be grounded.                                                         |                       |
-| 3            | OUT        | Divided Output.                                                                                         |                       |
-| 4            | VCC        | Supply voltage 5V ± 0.25V.                                                                              |                       |
-| 5            | IN         | RF Input must be DC blocked.                                                                            |                       |
-| 7            | NIN        | RF Input 180° out of phase with pin 5 for differential operation. A/C ground for single ended operation |                       |
-| 8, paddle    | GND        | Backside of package has exposed metal ground slug which must be connected to ground.                    |                       |
+| Pin Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1 | NOUT | Divided output 180° out of phase with pin 3. |  |
+| 2, 6 | N/C | No connection. These pins must not be grounded. |  |
+| 3 | OUT | Divided Output. |  |
+| 4 | VCC | Supply voltage 5V ± 0.25V. |  |
+| 5 | IN | RF Input must be DC blocked. |  |
+| 7 | NIN | RF Input 180° out of phase with pin 5 for differential operation. A/C ground for single ended operation |  |
+| 8, paddle | GND | Backside of package has exposed metal ground slug which must be connected to ground. |  |
 
 ## Application Circuit
 
@@ -204,14 +204,14 @@ J4 J5
 
 ## List of Materials for Evaluation PCB 104631  [1]
 
-| Item    | Description                        |
-|---------|------------------------------------|
-| J1 - J3 | PCB Mount SMA RF Connector         |
-| C1 - C4 | 100 pF Capacitor, 0402 Pkg.        |
-| C5      | 1000 pF Capacitor, 0603 Pkg.       |
-| C6      | 10 µF Tantalum Capacitor           |
-| U1      | HMC363S8G / HMC363S8GE Divide-by-8 |
-| PCB [2] | 104627 Eval Board                  |
+| Item | Description |
+| - | - |
+| J1 - J3 | PCB Mount SMA RF Connector |
+| C1 - C4 | 100 pF Capacitor, 0402 Pkg. |
+| C5 | 1000 pF Capacitor, 0603 Pkg. |
+| C6 | 10 µF Tantalum Capacitor |
+| U1 | HMC363S8G / HMC363S8GE Divide-by-8 |
+| PCB [2] | 104627 Eval Board |
 
 [2] Circuit Board Material: Rogers 4350
 

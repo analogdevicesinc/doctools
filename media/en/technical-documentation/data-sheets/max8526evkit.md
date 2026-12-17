@@ -7,11 +7,11 @@ The EV kit can also be used to evaluate the MAX8527, which features a POK output
 
 Although the EV kit is optimized for 2A output current, the part is capable of supporting up to 3A output current (limited by power dissipation and dropout).
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1            |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K Murata GRM185R60J225K |
-| C2            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106M Murata GRM31CR70J106K  |
-| JU1           |     1 | 3-pin header                                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K Murata GRM185R60J225K |
+| C2 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106M Murata GRM31CR70J106K |
+| JU1 | 1 | 3-pin header |
 
 <!-- image -->
 
@@ -29,27 +29,27 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8526EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                |
-|---------------|-------|--------------------------------------------|
-| R1            |     1 | 698 Ω ±1% resistor (0603)                  |
-| R2            |     1 | 499 Ω ±1% resistor (0603)                  |
-| R3, R4        |     0 | Not installed, resistors (0603)            |
-| U1            |     1 | LDO regulator (14 TSSOP) Maxim MAX8526EUD+ |
-| -             |     1 | Shunt                                      |
-| -             |     1 | PCB: MAX8526 Evaluation Kit+               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 698 Ω ±1% resistor (0603) |
+| R2 | 1 | 499 Ω ±1% resistor (0603) |
+| R3, R4 | 0 | Not installed, resistors (0603) |
+| U1 | 1 | LDO regulator (14 TSSOP) Maxim MAX8526EUD+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX8526 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8526, MAX8527, or MAX8528 when contacting these component suppliers.
 
@@ -84,10 +84,10 @@ The MAX8526 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT POSITION   | EN PIN           | MODE             |
-|------------------|------------------|------------------|
-| 1-2*             | Connected to IN  | Normal operation |
-| 2-3              | Connected to GND | Shutdown mode    |
+| SHUNT POSITION | EN PIN | MODE |
+| - | - | - |
+| 1-2* | Connected to IN | Normal operation |
+| 2-3 | Connected to GND | Shutdown mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

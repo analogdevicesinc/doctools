@@ -35,36 +35,36 @@ The ADCMP608 is available in a tiny 6-lead SC70 package with a single-ended outp
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1   |
-|-------------------------------------------------------------------------------------------------------------|
-| Applications....................................................................................... 1       |
-| Functional Block Diagram .............................................................. 1                   |
-| General Description......................................................................... 1              |
-| Revision History ............................................................................... 2          |
-| Specifications..................................................................................... 3       |
-| Electrical Characteristics............................................................. 3                   |
-| Absolute Maximum Ratings............................................................ 4                      |
-| Thermal Resistance ...................................................................... 4                 |
-| ESD Caution.................................................................................. 4             |
-| Pin Configuration and Function Descriptions............................. 5                                  |
-| Typical Performance Characteristics ............................................. 6                         |
-| REVISION HISTORY                                                                                            |
+| Features .............................................................................................. 1 |
+| - |
+| Applications....................................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| Electrical Characteristics............................................................. 3 |
+| Absolute Maximum Ratings............................................................ 4 |
+| Thermal Resistance ...................................................................... 4 |
+| ESD Caution.................................................................................. 4 |
+| Pin Configuration and Function Descriptions............................. 5 |
+| Typical Performance Characteristics ............................................. 6 |
+| REVISION HISTORY |
 | 11/14-Rev. Ato Rev. B Changes to Figure 7 and Figure 8................................................... 6 |
-| 6/14-Rev. 0 to Rev.A                                                                                        |
-| Changes to Temperature Parameter, Table 2................................. 4                                |
-| Changes to Ordering Guide.......................................................... 10                      |
+| 6/14-Rev. 0 to Rev.A |
+| Changes to Temperature Parameter, Table 2................................. 4 |
+| Changes to Ordering Guide.......................................................... 10 |
 
 4/07-Revision 0: Initial Version
 
-| Applications Information.................................................................7   |
-|----------------------------------------------------------------------------------------------|
-| Power/Ground Layout and Bypassing........................................7                   |
-| TTL-/CMOS-Compatible Output Stage ....................................7                      |
-| Optimizing Performance..............................................................7        |
-| Comparator Propagation Delay Dispersion..................................7                   |
-| Crossover Bias Point .....................................................................8  |
-| Minimum Input Slew Rate Requirement...................................8                      |
-| Typical Application Circuits ............................................................9   |
+| Applications Information.................................................................7 |
+| - |
+| Power/Ground Layout and Bypassing........................................7 |
+| TTL-/CMOS-Compatible Output Stage ....................................7 |
+| Optimizing Performance..............................................................7 |
+| Comparator Propagation Delay Dispersion..................................7 |
+| Crossover Bias Point .....................................................................8 |
+| Minimum Input Slew Rate Requirement...................................8 |
+| Typical Application Circuits ............................................................9 |
 | Outline Dimensions....................................................................... 10 |
 | Ordering Guide .......................................................................... 10 |
 
@@ -74,46 +74,46 @@ VCC = 2.5 V, TA = -40°C to +125°C. Typical values are TA = 25°C, unless other
 
 ## Table 1.
 
-| Parameter                                           | Symbol    | Conditions                              | Min        | Typ          | Max   | Unit   |
-|-----------------------------------------------------|-----------|-----------------------------------------|------------|--------------|-------|--------|
-| DC INPUT CHARACTERISTICS                            |           |                                         |            |              |       |        |
-| Voltage Range                                       | V P , V N | V CC = 2.5 V to 5.5 V                   | -0.2       |              | V CC  | V      |
-| Common-Mode Range                                   |           | V CC = 2.5 V to 5.5 V                   | -0.2       |              | V CC  | V      |
-| Differential Voltage                                |           | V CC = 2.5 V to 5.5 V                   |            |              | V CC  | V      |
-| Offset Voltage                                      | V OS      |                                         | -5.0       | ±3           | +5.0  | mV     |
-| Bias Current                                        | I P , I N |                                         | -0.4       |              | +0.4  | µA     |
-| Offset Current                                      |           |                                         | -1.0       |              | +1.0  | µA     |
-| Capacitance                                         | C P , C N |                                         |            | 1            |       | pF     |
-| Resistance, Differential Mode                       |           | -0.5 V to V CC + 0.5 V                  | 200        |              | 7000  | kΩ     |
-| Resistance,CommonMode                               |           | -0.5 V to V CC + 0.5 V                  | 100        |              | 4000  | kΩ     |
-| Active Gain                                         | A V       |                                         |            | 80           |       | dB     |
-| Common-Mode Rejection                               | CMRR      | V CC =2.5 V,V CM =-0.2Vto2.7V           | 45         |              |       | dB     |
-|                                                     |           | V CC = 5.5 V                            | 45         |              |       | dB     |
-| SHUTDOWNPINCHARACTERISTICS 1                        |           |                                         |            |              |       |        |
-| V IH                                                |           | Comparator is operating                 | 2.0        |              | V CC  | V      |
-| V IL                                                |           | Shutdown guaranteed                     | -0.2       | +0.4         | +0.4  | V      |
-| I IH                                                |           | V IH = V CC                             | -6         |              | +6    | µA     |
-| Sleep Time                                          | t SD      | l CC < 100 µA                           |            | 300          |       | ns     |
-| Wake-Up Time                                        | t H       | V PP = 10 mV, output valid              |            | 150          |       | ns     |
-| DC OUTPUT CHARACTERISTICS                           |           | V CC = 2.5 V to 5.5 V                   |            |              |       |        |
-| Output Voltage High Level                           | V OH      | I OH = 0.8 mA, V CC = 2.5 V             | V CC - 0.4 |              |       | V      |
-| Output Voltage Low Level                            | V OL      | I OL = 0.8 mA, V CC = 2.5 V             |            |              | 0.4   | V      |
-| AC PERFORMANCE 2                                    |           | V CC = 2.5 V to 5.5 V                   |            |              |       |        |
-| Rise Time/Fall Time                                 | t R , t F | 10% to 90%, V CC = 2.5 V                |            | 25 to 50     |       | ns     |
-|                                                     |           | 10% to 90%, V CC = 5.5 V                |            | 45 to 75     |       | ns     |
-| Propagation Delay                                   | t PD      | V OD = 10 mV, V CC = 2.5 V              |            | 30 to 50     |       | ns     |
-| Propagation Delay Skew-Rising to Falling Transition |           | V OD = 50 mV, V CC = 5.5 V V CC = 2.5 V |            | 35 to 60 4.5 |       | ns ns  |
-|                                                     |           | V CC = 5.5 V                            |            | 8            |       | ns     |
-| Overdrive Dispersion                                |           | 10mV<V OD < 125mV                       |            | 12           |       | ns     |
-| Common-Mode Dispersion                              |           | -0.2 V < V CM < V CC + 0.2 V            |            | 1.5          |       | ns     |
-| POWER SUPPLY                                        |           |                                         |            |              |       |        |
-| Supply Voltage Range                                | V CC      |                                         | 2.5        |              | 5.5   | V      |
-| Positive Supply Current                             | I VCC     | V CC = 2.5 V                            |            | 550          | 800   | µA     |
-|                                                     |           | V CC = 5.5 V                            |            | 800          | 1300  | µA     |
-| Power Dissipation                                   | P D       | V CC = 2.5 V                            |            | 1.375        | 2.0   | mW     |
-|                                                     |           | V CC = 5.5 V                            |            | 4.95         | 7.15  | mW     |
-| Power Supply Rejection Ratio                        | PSRR      | V CC = 2.5 V to 5.5 V                   | -50        |              |       | dB µA  |
-| Shutdown Current                                    | I SD      | V CC = 2.5 V to 5.5 V                   |            | 250          | 350   |        |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| DC INPUT CHARACTERISTICS |  |  |  |  |  |  |
+| Voltage Range | V P , V N | V CC = 2.5 V to 5.5 V | -0.2 |  | V CC | V |
+| Common-Mode Range |  | V CC = 2.5 V to 5.5 V | -0.2 |  | V CC | V |
+| Differential Voltage |  | V CC = 2.5 V to 5.5 V |  |  | V CC | V |
+| Offset Voltage | V OS |  | -5.0 | ±3 | +5.0 | mV |
+| Bias Current | I P , I N |  | -0.4 |  | +0.4 | µA |
+| Offset Current |  |  | -1.0 |  | +1.0 | µA |
+| Capacitance | C P , C N |  |  | 1 |  | pF |
+| Resistance, Differential Mode |  | -0.5 V to V CC + 0.5 V | 200 |  | 7000 | kΩ |
+| Resistance,CommonMode |  | -0.5 V to V CC + 0.5 V | 100 |  | 4000 | kΩ |
+| Active Gain | A V |  |  | 80 |  | dB |
+| Common-Mode Rejection | CMRR | V CC =2.5 V,V CM =-0.2Vto2.7V | 45 |  |  | dB |
+|  |  | V CC = 5.5 V | 45 |  |  | dB |
+| SHUTDOWNPINCHARACTERISTICS 1 |  |  |  |  |  |  |
+| V IH |  | Comparator is operating | 2.0 |  | V CC | V |
+| V IL |  | Shutdown guaranteed | -0.2 | +0.4 | +0.4 | V |
+| I IH |  | V IH = V CC | -6 |  | +6 | µA |
+| Sleep Time | t SD | l CC < 100 µA |  | 300 |  | ns |
+| Wake-Up Time | t H | V PP = 10 mV, output valid |  | 150 |  | ns |
+| DC OUTPUT CHARACTERISTICS |  | V CC = 2.5 V to 5.5 V |  |  |  |  |
+| Output Voltage High Level | V OH | I OH = 0.8 mA, V CC = 2.5 V | V CC - 0.4 |  |  | V |
+| Output Voltage Low Level | V OL | I OL = 0.8 mA, V CC = 2.5 V |  |  | 0.4 | V |
+| AC PERFORMANCE 2 |  | V CC = 2.5 V to 5.5 V |  |  |  |  |
+| Rise Time/Fall Time | t R , t F | 10% to 90%, V CC = 2.5 V |  | 25 to 50 |  | ns |
+|  |  | 10% to 90%, V CC = 5.5 V |  | 45 to 75 |  | ns |
+| Propagation Delay | t PD | V OD = 10 mV, V CC = 2.5 V |  | 30 to 50 |  | ns |
+| Propagation Delay Skew-Rising to Falling Transition |  | V OD = 50 mV, V CC = 5.5 V V CC = 2.5 V |  | 35 to 60 4.5 |  | ns ns |
+|  |  | V CC = 5.5 V |  | 8 |  | ns |
+| Overdrive Dispersion |  | 10mV<V OD < 125mV |  | 12 |  | ns |
+| Common-Mode Dispersion |  | -0.2 V < V CM < V CC + 0.2 V |  | 1.5 |  | ns |
+| POWER SUPPLY |  |  |  |  |  |  |
+| Supply Voltage Range | V CC |  | 2.5 |  | 5.5 | V |
+| Positive Supply Current | I VCC | V CC = 2.5 V |  | 550 | 800 | µA |
+|  |  | V CC = 5.5 V |  | 800 | 1300 | µA |
+| Power Dissipation | P D | V CC = 2.5 V |  | 1.375 | 2.0 | mW |
+|  |  | V CC = 5.5 V |  | 4.95 | 7.15 | mW |
+| Power Supply Rejection Ratio | PSRR | V CC = 2.5 V to 5.5 V | -50 |  |  | dB µA |
+| Shutdown Current | I SD | V CC = 2.5 V to 5.5 V |  | 250 | 350 |  |
 
 1  The output will be in a high impedance mode when the device is in shutdown mode. Note that this feature should be used with care since the enable/disable time is much longer than with a true tristate output.
 
@@ -123,23 +123,23 @@ VCC = 2.5 V, TA = -40°C to +125°C. Typical values are TA = 25°C, unless other
 
 Table 2.
 
-| Parameter                       | Rating              |
-|---------------------------------|---------------------|
-| Supply Voltages                 |                     |
-| Supply Voltage (V CC to GND)    | -0.5V to +6.0V      |
-| Supply Differential             | -6.0V to +6.0V      |
-| Input Voltages                  |                     |
-| Input Voltage                   | -0.5V toV CC + 0.5V |
-| Differential Input Voltage      | ±(V CC + 0.5 V)     |
-| Maximum Input/Output Current    | ±50mA               |
-| Shutdown Control Pin            |                     |
-| Applied Voltage (S DN to GND)   | -0.5V toV CC + 0.5V |
-| Maximum Input/Output Current    | ±50mA               |
-| Output Current                  | ±50mA               |
-| Temperature                     |                     |
-| Operating Temperature, Ambient  | -40°C to +125°C     |
-| Operating Temperature, Junction | 150°C               |
-| Storage Temperature Range       | -65°C to +150°C     |
+| Parameter | Rating |
+| - | - |
+| Supply Voltages |  |
+| Supply Voltage (V CC to GND) | -0.5V to +6.0V |
+| Supply Differential | -6.0V to +6.0V |
+| Input Voltages |  |
+| Input Voltage | -0.5V toV CC + 0.5V |
+| Differential Input Voltage | ±(V CC + 0.5 V) |
+| Maximum Input/Output Current | ±50mA |
+| Shutdown Control Pin |  |
+| Applied Voltage (S DN to GND) | -0.5V toV CC + 0.5V |
+| Maximum Input/Output Current | ±50mA |
+| Output Current | ±50mA |
+| Temperature |  |
+| Operating Temperature, Ambient | -40°C to +125°C |
+| Operating Temperature, Junction | 150°C |
+| Storage Temperature Range | -65°C to +150°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -149,9 +149,9 @@ Stresses at or above those listed under Absolute Maximum Ratings may cause perma
 
 ## Table 3. Thermal Resistance
 
-| PackageType          |   θ JA 1 | Unit   |
-|----------------------|----------|--------|
-| ADCMP608 6-Lead SC70 |      426 | °C/W   |
+| PackageType | θ JA 1 | Unit |
+| - | - | - |
+| ADCMP608 6-Lead SC70 | 426 | °C/W |
 
 1 Measurement in still air.
 
@@ -167,14 +167,14 @@ Figure 2. Pin Configuration
 
 ## Table 4. ADCMP608 Pin Function Descriptions
 
-|   Pin No. | Mnemonic   | Description                                                                                                                                                  |
-|-----------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|         1 | Q          | Noninverting Output. Qis at logic high if the analog voltage at the noninverting input,V P , is greater than the analog voltage at the inverting input,V N . |
-|         2 | V EE       | Negative Supply Voltage.                                                                                                                                     |
-|         3 | V P        | Noninverting Analog Input.                                                                                                                                   |
-|         4 | V N        | Inverting Analog Input.                                                                                                                                      |
-|         5 | S DN       | Shutdown. Drive this pin low to shut down the device.                                                                                                        |
-|         6 | V CC       | V CC Supply.                                                                                                                                                 |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | Q | Noninverting Output. Qis at logic high if the analog voltage at the noninverting input,V P , is greater than the analog voltage at the inverting input,V N . |
+| 2 | V EE | Negative Supply Voltage. |
+| 3 | V P | Noninverting Analog Input. |
+| 4 | V N | Inverting Analog Input. |
+| 5 | S DN | Shutdown. Drive this pin low to shut down the device. |
+| 6 | V CC | V CC Supply. |
 
 ## TYPICAL PERFORMANCE CHARACTERISTICS
 
@@ -272,12 +272,12 @@ Figure 12. Self-Biased, 50% Slicer
 
 Figure 14. 6-Lead Thin Shrink Small Outline Transistor Package [SC70] (KS-6) Dimensions shown in millimeters
 
-| Model 1            | Temperature Range   | Package Description                                        | Package Option   | Branding   |
-|--------------------|---------------------|------------------------------------------------------------|------------------|------------|
-| ADCMP608BKSZ-R2    | -40°C to +125°C     | 6-Lead Thin Shrink Small Outline Transistor Package [SC70] | KS-6             | G0U        |
-| ADCMP608BKSZ-RL    | -40°C to +125°C     | 6-Lead Thin Shrink Small Outline Transistor Package [SC70] | KS-6             | G0U        |
-| ADCMP608BKSZ-REEL7 | -40°C to +125°C     | 6-Lead Thin Shrink Small Outline Transistor Package [SC70] | KS-6             | G0U        |
-| EVAL-ADCMP608BKSZ  |                     | Evaluation Board                                           |                  |            |
+| Model 1 | Temperature Range | Package Description | Package Option | Branding |
+| - | - | - | - | - |
+| ADCMP608BKSZ-R2 | -40°C to +125°C | 6-Lead Thin Shrink Small Outline Transistor Package [SC70] | KS-6 | G0U |
+| ADCMP608BKSZ-RL | -40°C to +125°C | 6-Lead Thin Shrink Small Outline Transistor Package [SC70] | KS-6 | G0U |
+| ADCMP608BKSZ-REEL7 | -40°C to +125°C | 6-Lead Thin Shrink Small Outline Transistor Package [SC70] | KS-6 | G0U |
+| EVAL-ADCMP608BKSZ |  | Evaluation Board |  |  |
 
 ## ORDERING GUIDE
 

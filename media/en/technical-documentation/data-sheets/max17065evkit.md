@@ -11,14 +11,14 @@ SMBus is a trademark of Intel Corp.
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                                             |
-|--------------------------------------|-------|-----------------------------------------------------------------------------------------|
-| C1, C12, C14                         |     3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) KEMET C0805C106K4PACTU                     |
-| C2, C3                               |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
-| C4                                   |     1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA                |
-| C5-C10, C17, C18, C28, C29, C30, C34 |    12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Murata GRM188R71C104K  |
-| C11, C13, C19, C20, C21, C35-C39     |    10 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X5R1C105K    |
-| C15, C16                             |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14 | 3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) KEMET C0805C106K4PACTU |
+| C2, C3 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
+| C4 | 1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C5-C10, C17, C18, C28, C29, C30, C34 | 12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Murata GRM188R71C104K |
+| C11, C13, C19, C20, C21, C35-C39 | 10 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K TDK C1608X5R1C105K |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J |
 
 - ♦ +2.3V to +4.5V Input Range
 - ♦ 85% Efficiency (VIN = +3.3V, IVP = IVN = 120mA)
@@ -32,19 +32,19 @@ Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
 ## Ordering Information
 
-| PART           | TYPE   | PC INTERFACE   |
-|----------------|--------|----------------|
-| MAX17065EVKIT+ | EV Kit | USB            |
+| PART | TYPE | PC INTERFACE |
+| - | - | - |
+| MAX17065EVKIT+ | EV Kit | USB |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C22           |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K TDK C1608X7R1H103K |
-| C23           |     1 | 2200pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H222K TDK C1608X7R1H222K |
-| C24, C25      |     2 | 470pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H471K TDK C1608X7R1H471K |
-| C26           |     1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A225K TDK C1608X5R0J225K  |
-| C27, C31, C32 |     3 | 4.7µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM219R61A475K TDK C2012X5R1A475K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C22 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K TDK C1608X7R1H103K |
+| C23 | 1 | 2200pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H222K TDK C1608X7R1H222K |
+| C24, C25 | 2 | 470pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H471K TDK C1608X7R1H471K |
+| C26 | 1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A225K TDK C1608X5R0J225K |
+| C27, C31, C32 | 3 | 4.7µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM219R61A475K TDK C2012X5R1A475K |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maxim-ic.com.
 
@@ -54,63 +54,63 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| U4            |     1 | Adjustable output LDO regulator (5 SO70) Maxim MAX8512EXK+ |
-| U5            |     1 | UART-to-USB converter FTDI FT232BL (32 TQFP)               |
-| U6            |     1 | 93C46 type 3-wire EEPROM Atmel AT93C46A-10SU-2.7 (8 SO)    |
-| U7, U8        |     2 | Logic level translators (10 µMAX ® ) Maxim MAX1840EUB+     |
-| Y1            |     1 | 16MHz crystal                                              |
-| Y2            |     1 | 6MHz crystal                                               |
-| -             |     4 | Shunts                                                     |
-| -             |     1 | PCB: MAX17065 Evaluation Kit+                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4 | 1 | Adjustable output LDO regulator (5 SO70) Maxim MAX8512EXK+ |
+| U5 | 1 | UART-to-USB converter FTDI FT232BL (32 TQFP) |
+| U6 | 1 | 93C46 type 3-wire EEPROM Atmel AT93C46A-10SU-2.7 (8 SO) |
+| U7, U8 | 2 | Logic level translators (10 µMAX ® ) Maxim MAX1840EUB+ |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX17065 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Assmann Electronic                     | 480-897-7001 | www.assmann.com             |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Assmann Electronic | 480-897-7001 | www.assmann.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 ## MAX17065 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX17065.EXE            | Application program                        |
-| FTD2XX.INF              | USB Driver file                            |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX17065.EXE | Application program |
+| FTD2XX.INF | USB Driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C33           |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106K Murata GRM188R60J106M  |
-| H1            |     0 | Not installed, 2 x 5-pin JTAG header                                                   |
-| JU1           |     1 | 2-pin header                                                                           |
-| JU2, JU5, JU6 |     3 | 3-pin headers                                                                          |
-| JU3, JU4      |     0 | Not installed, 2-pin headers                                                           |
-| L1            |     1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1                             |
-| L2, L3        |     2 | 4.7µH, 0.75A, 0.18 Ω inductors TDK VLF3010ST-4R7MR75 Taiyo Yuden NR3010T4R7M (0.24 Ω ) |
-| P1            |     1 | USB series-B right-angle PC-mount receptacle Assmann Electronic AU-Y1007-R             |
-| R1, R2        |     2 | 27 Ω ±5% resistors (0603)                                                              |
-| R3            |     1 | 1.5k Ω ±5% resistor (0603)                                                             |
-| R4            |     1 | 470 Ω ±5% resistor (0603)                                                              |
-| R5            |     1 | 2.2k Ω ±5% resistor (0603)                                                             |
-| R6            |     1 | 10k Ω ±5% resistor (0603)                                                              |
-| R7            |     1 | 169k Ω ±1% resistor (0603)                                                             |
-| R8            |     1 | 100k Ω ±1% resistors (0603)                                                            |
-| R9-R13        |     0 | Not installed, resistors-short by PCB trace (0402)                                     |
-| R14, R15      |     2 | 33.2k Ω ±1% resistors (0603)                                                           |
-| R16           |     0 | Not installed, resistor-short by PCB trace (0603)                                      |
-| R17           |     1 | 1M Ω ±5% resistor (0603)                                                               |
-| R18-R21       |     0 | Not installed, resistors (0603)                                                        |
-| R22, R23      |     2 | 100 Ω ±1% resistors (0603)                                                             |
-| U1            |     1 | OLED driver (28 TQFN) Maxim MAX17065ETI+                                               |
-| U2            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                                       |
-| U3            |     1 | 2.5V LDO regulator (5 SO70) Maxim MAX8511EXK25+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C33 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J106K Murata GRM188R60J106M |
+| H1 | 0 | Not installed, 2 x 5-pin JTAG header |
+| JU1 | 1 | 2-pin header |
+| JU2, JU5, JU6 | 3 | 3-pin headers |
+| JU3, JU4 | 0 | Not installed, 2-pin headers |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1 |
+| L2, L3 | 2 | 4.7µH, 0.75A, 0.18 Ω inductors TDK VLF3010ST-4R7MR75 Taiyo Yuden NR3010T4R7M (0.24 Ω ) |
+| P1 | 1 | USB series-B right-angle PC-mount receptacle Assmann Electronic AU-Y1007-R |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R4 | 1 | 470 Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R7 | 1 | 169k Ω ±1% resistor (0603) |
+| R8 | 1 | 100k Ω ±1% resistors (0603) |
+| R9-R13 | 0 | Not installed, resistors-short by PCB trace (0402) |
+| R14, R15 | 2 | 33.2k Ω ±1% resistors (0603) |
+| R16 | 0 | Not installed, resistor-short by PCB trace (0603) |
+| R17 | 1 | 1M Ω ±5% resistor (0603) |
+| R18-R21 | 0 | Not installed, resistors (0603) |
+| R22, R23 | 2 | 100 Ω ±1% resistors (0603) |
+| U1 | 1 | OLED driver (28 TQFN) Maxim MAX17065ETI+ |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 2.5V LDO regulator (5 SO70) Maxim MAX8511EXK25+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -147,10 +147,10 @@ The MAX17065 EV kit is fully assembled and tested. Follow the steps below to ver
 - 9) Normal device operation is verified when CMAXQUSB HW: Connected. MAX17065 device connected. is displayed at the bottom left of the MAX17065 EV kit window.
 - 10) Set the switching frequency = 1.2MHz, negative SMPS = -4.5V, positive and negative current limits = 0.7A, positive charge-pump output = +6.5V, and negative charge-pump output = -4V (Figure 1).
 
-| JUMPER        | SHUNT POSITION   |
-|---------------|------------------|
-| JU1           | Installed        |
-| JU2, JU5, JU6 | 1-2              |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1 | Installed |
+| JU2, JU5, JU6 | 1-2 |
 
 <!-- image -->
 
@@ -194,12 +194,12 @@ The ON2 and ON1 bits enable/disable the various outputs of the MAX17065, accordi
 
 ## Table 1. ON2 and ON1 Control
 
-|   ON2 |   ON1 | VA OUTPUT   | VH, VL OUTPUTS   | VP, VN OUTPUTS   |
-|-------|-------|-------------|------------------|------------------|
-|     0 |     0 | Off         | Off              | Off              |
-|     0 |     1 | On          | On               | Off              |
-|     1 |     0 | On          | On               | On               |
-|     1 |     1 | On          | On               | On               |
+| ON2 | ON1 | VA OUTPUT | VH, VL OUTPUTS | VP, VN OUTPUTS |
+| - | - | - | - | - |
+| 0 | 0 | Off | Off | Off |
+| 0 | 1 | On | On | Off |
+| 1 | 0 | On | On | On |
+| 1 | 1 | On | On | On |
 
 Setting TEST1 and TEST0 checkboxes prevents the VL, VH, VP, and VN outputs. In this mode, the output can be driven by external voltage sources. Setting either TEST\_ bit to 1 in the Test group box disables the discharge function. Refer to the MAX17065 IC data sheet for more information regarding the test bits.
 
@@ -243,10 +243,10 @@ The MAX7065 can be placed in shutdown mode through jumper JU1 (see Table 2). Whe
 
 ## Table 2. Jumper JU1 Function
 
-| SHUNT POSITION   | SHDN PIN                    | LDO OUTPUT (VD)                    |
-|------------------|-----------------------------|------------------------------------|
-| Installed*       | Connected to VDDIO          | Always on                          |
-| One pin          | Internally connected to GND | Enabled with four rising CLK edges |
+| SHUNT POSITION | SHDN PIN | LDO OUTPUT (VD) |
+| - | - | - |
+| Installed* | Connected to VDDIO | Always on |
+| One pin | Internally connected to GND | Enabled with four rising CLK edges |
 
 ## User-Supplied VDDIO Input
 
@@ -254,10 +254,10 @@ The MAX17065's VDDIO supply is powered from the USB port by default. Move the sh
 
 Table 3. Jumper JU2 Function
 
-| SHUNT POSITION   | VDDIO PIN                                   |
-|------------------|---------------------------------------------|
-| 1-2*             | Powered from +3.3V USB supply               |
-| 2-3              | Powered from external +1.6V to +3.6V supply |
+| SHUNT POSITION | VDDIO PIN |
+| - | - |
+| 1-2* | Powered from +3.3V USB supply |
+| 2-3 | Powered from external +1.6V to +3.6V supply |
 
 ## User-Supplied I 2 C/SMBus Interface
 

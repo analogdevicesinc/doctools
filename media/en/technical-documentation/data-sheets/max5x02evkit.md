@@ -15,11 +15,11 @@ The  EV  kit  comes  with  the  MAX5702AAUB+  (SPI)  and the  MAX5802AAUB+ (I 2 
 
 ## Component List
 
-| DESIGNATION                                                                                                        |   QTY | DESCRIPTION                                                       |
-|--------------------------------------------------------------------------------------------------------------------|-------|-------------------------------------------------------------------|
-| ADDR, CSB, DIN, SDA, SCL, SCLK, U1_REF, U1_ CLR , U1_OUTA, U1_OUTB, U2_OUTA, U2_OUTB, U2_REF, U2_ CLR , VDD, VDDIO |    16 | Red test points                                                   |
-| AGND (x6), DGND (x2)                                                                                               |     8 | Black test points                                                 |
-| C1, C6-C9, C19-C22, C24, C28, C32                                                                                  |    12 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| ADDR, CSB, DIN, SDA, SCL, SCLK, U1_REF, U1_ CLR , U1_OUTA, U1_OUTB, U2_OUTA, U2_OUTB, U2_REF, U2_ CLR , VDD, VDDIO | 16 | Red test points |
+| AGND (x6), DGND (x2) | 8 | Black test points |
+| C1, C6-C9, C19-C22, C24, C28, C32 | 12 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
 
 MAXQ is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -40,17 +40,17 @@ Windows, Windows XP, and Windows Vista are registered trademarks and registered 
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                                         |
-|------------------------------------------|-------|---------------------------------------------------------------------|
-| C2, C5, C12-C14, C18, C23, C25, C27, C29 |    10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C3, C11, C17, C30, C31                   |     0 | Not installed, ceramic capacitors (0603)                            |
-| C4, C10                                  |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GQM1885C1H101J  |
-| C15, C16                                 |     2 | 18pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J   |
-| H1                                       |     0 | Not installed, 4-pin header                                         |
-| H2                                       |     0 | Not installed, 10-pin (2 x 5) header                                |
-| JU1, JU2, JU7-JU11                       |     7 | 2-pin headers                                                       |
-| JU3-JU6                                  |     4 | 3-pin headers                                                       |
-| JU_ID0- JU_ID3                           |     0 | Not installed, 2-pin headers                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C5, C12-C14, C18, C23, C25, C27, C29 | 10 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C3, C11, C17, C30, C31 | 0 | Not installed, ceramic capacitors (0603) |
+| C4, C10 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0603) Murata GQM1885C1H101J |
+| C15, C16 | 2 | 18pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J |
+| H1 | 0 | Not installed, 4-pin header |
+| H2 | 0 | Not installed, 10-pin (2 x 5) header |
+| JU1, JU2, JU7-JU11 | 7 | 2-pin headers |
+| JU3-JU6 | 4 | 3-pin headers |
+| JU_ID0- JU_ID3 | 0 | Not installed, 2-pin headers |
 
 <!-- image -->
 
@@ -60,24 +60,24 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| L1            |     1 | Ferrite bead (0603) TDK MMZ1608R301A                 |
-| R1, R2        |     2 | 4.7kΩ ±5% resistors (0603)                           |
-| R3, R15, R16  |     3 | 1MΩ ±5% resistors (0603)                             |
-| R4-R6         |     3 | 1.5kΩ ±5% resistors (0603)                           |
-| R8            |     1 | 100Ω ±5% resistor (0603)                             |
-| R9            |     1 | 10kΩ ±5% resistor (0603)                             |
-| U1            |     1 | 12-bit 2-channel DAC (10 µMAX ® ) Maxim MAX5802AAUB+ |
-| U2            |     1 | 12-bit 2-channel DAC (10 µMAX) Maxim MAX5702AAUB+    |
-| U3            |     1 | 2.5 voltage reference (8 SO) Maxim MAX6071BAUT25+    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| R1, R2 | 2 | 4.7kΩ ±5% resistors (0603) |
+| R3, R15, R16 | 3 | 1MΩ ±5% resistors (0603) |
+| R4-R6 | 3 | 1.5kΩ ±5% resistors (0603) |
+| R8 | 1 | 100Ω ±5% resistor (0603) |
+| R9 | 1 | 10kΩ ±5% resistor (0603) |
+| U1 | 1 | 12-bit 2-channel DAC (10 µMAX ® ) Maxim MAX5802AAUB+ |
+| U2 | 1 | 12-bit 2-channel DAC (10 µMAX) Maxim MAX5702AAUB+ |
+| U3 | 1 | 2.5 voltage reference (8 SO) Maxim MAX6071BAUT25+ |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Americas | 800-241-6574 | www.murataamericas.com |
-| TDK Corp.       | 847-803-6100 | www.component.tdk.com  |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -85,26 +85,26 @@ Indicate that you are using the MAX5X02 when contacting these suppliers.
 
 ## MAX5X02 EV Kit Files
 
-| FILES               | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX5X02Vxx.EXE      | Application program                        |
-| USBConverterDLL.DLL | Application library                        |
-| UNINSTALL.EXE       | Uninstalls the EV kit software             |
+| FILES | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5X02Vxx.EXE | Application program |
+| USBConverterDLL.DLL | Application library |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| U4, U6        |     2 | Level translators (10 µMAX) Maxim MAX1840EUB+   |
-| U5            |     0 | ESD protector Not Installed (6 SOT23)           |
-| U7            |     1 | 3.3V LDO (5 SC70) Maxim MAX8511EXK33+           |
-| U8            |     1 | Microcontroller (64 LQFP) Maxim MAXQ622G-0000+  |
-| USB1          |     1 | Mini-USA type-B right-angle PC-mount receptacle |
-| Y1            |     1 | 12MHz crystal (HCM49)                           |
-| -             |     1 | USB high-speed A-to-B cables, 6ft               |
-| -             |    11 | Shunts                                          |
-| -             |     1 | PCB: MAX5X02 EVKIT                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4, U6 | 2 | Level translators (10 µMAX) Maxim MAX1840EUB+ |
+| U5 | 0 | ESD protector Not Installed (6 SOT23) |
+| U7 | 1 | 3.3V LDO (5 SC70) Maxim MAX8511EXK33+ |
+| U8 | 1 | Microcontroller (64 LQFP) Maxim MAXQ622G-0000+ |
+| USB1 | 1 | Mini-USA type-B right-angle PC-mount receptacle |
+| Y1 | 1 | 12MHz crystal (HCM49) |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 11 | Shunts |
+| - | 1 | PCB: MAX5X02 EVKIT |
 
 ## MAX5X02 Evaluation Kit
 
@@ -208,26 +208,26 @@ Press the SW Reset button	to	reset	all	CODE,	DAC,	and configuration registers to
 
 Table 1. EV Kit Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                           |
-|----------|------------------|-------------------------------------------------------------------------------------------------------|
-| JU1      | Installed*       | Connects the SDAsignal of the on-board microcontroller to the SDApin of IC U1.                        |
-| JU1      | Not installed    | Disconnects the SDAsignal of the on-board microcontroller to the SDApin of IC U1.                     |
-| JU2      | Installed*       | Connects SCL signal of in-board microcontroller to the SCL pin of IC U1.                              |
-| JU2      | Not installed    | Disconnects the SCL signal of the on-board microcontroller to the SCL pin of IC U1.                   |
-| JU3      | 1-2*             | Connects theADDR pin of IC U1 to VDDIO to determine the I 2 C address (see Table 2).                  |
-| JU3      | 2-3              | Connects theADDR pin of IC U1 to DGND to determine the I 2 C address (see Table 2).                   |
-| JU3      | Not installed    | ADDR pin of IC U1 is not connected to determine the I 2 C address (see Table 2).                      |
-| JU4      | 1-2              | Connects on-board voltage reference IC (U3) to the REF pin of IC U1.                                  |
-| JU4      | 2-3*             | Connects on-board voltage reference IC (U3) to the REF pin of IC U2.                                  |
-| JU4      | Not installed    | User-supplied REF. The user must apply a voltage reference at the U1_REF and/or U2_REF test point(s). |
-| JU5      | 1-2*             | Connects the VDDIO pins of IC U1 and U2 to the on-board 3.3V supply.                                  |
-| JU5      | 2-3              | Connects the VDDIO pins of IC U1 and U2 to the on-board 5V USB supply.                                |
-| JU5      | Not installed    | User-supplied VDDIO. The user must apply a voltage between 1.8V to 5.5V at the VDDIO test point.      |
-| JU6      | 1-2*             | Connects the VDD pins of IC U1 and U2 to the on-board 3.3V supply                                     |
-| JU6      | 2-3              | Connects the VDD pins of IC U1 and U2 to the on-board 5V USB supply.                                  |
-| JU6      | Not installed    | User-supplied VDD. The user must apply a voltage between 2.7V to 5.5V at the VDD test point.          |
-| JU7      | Installed*       | Connects the DIN signal of the on-board microcontroller to the DIN pin of IC U2.                      |
-| JU7      | Not installed    | Disconnects the DIN signal of the on-board microcontroller to the DIN pin of IC U2.                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed* | Connects the SDAsignal of the on-board microcontroller to the SDApin of IC U1. |
+| JU1 | Not installed | Disconnects the SDAsignal of the on-board microcontroller to the SDApin of IC U1. |
+| JU2 | Installed* | Connects SCL signal of in-board microcontroller to the SCL pin of IC U1. |
+| JU2 | Not installed | Disconnects the SCL signal of the on-board microcontroller to the SCL pin of IC U1. |
+| JU3 | 1-2* | Connects theADDR pin of IC U1 to VDDIO to determine the I 2 C address (see Table 2). |
+| JU3 | 2-3 | Connects theADDR pin of IC U1 to DGND to determine the I 2 C address (see Table 2). |
+| JU3 | Not installed | ADDR pin of IC U1 is not connected to determine the I 2 C address (see Table 2). |
+| JU4 | 1-2 | Connects on-board voltage reference IC (U3) to the REF pin of IC U1. |
+| JU4 | 2-3* | Connects on-board voltage reference IC (U3) to the REF pin of IC U2. |
+| JU4 | Not installed | User-supplied REF. The user must apply a voltage reference at the U1_REF and/or U2_REF test point(s). |
+| JU5 | 1-2* | Connects the VDDIO pins of IC U1 and U2 to the on-board 3.3V supply. |
+| JU5 | 2-3 | Connects the VDDIO pins of IC U1 and U2 to the on-board 5V USB supply. |
+| JU5 | Not installed | User-supplied VDDIO. The user must apply a voltage between 1.8V to 5.5V at the VDDIO test point. |
+| JU6 | 1-2* | Connects the VDD pins of IC U1 and U2 to the on-board 3.3V supply |
+| JU6 | 2-3 | Connects the VDD pins of IC U1 and U2 to the on-board 5V USB supply. |
+| JU6 | Not installed | User-supplied VDD. The user must apply a voltage between 2.7V to 5.5V at the VDD test point. |
+| JU7 | Installed* | Connects the DIN signal of the on-board microcontroller to the DIN pin of IC U2. |
+| JU7 | Not installed | Disconnects the DIN signal of the on-board microcontroller to the DIN pin of IC U2. |
 
 ## Evaluates: MAX5700/MAX5701/MAX5702A/B/ MAX5800/MAX5801/MAX5802A/B
 
@@ -247,16 +247,16 @@ The  MAX5X02  EV  kit  provides  a  proven  layout  for  the MAX5702	 and	 the	 
 
 ## Table 1. EV Kit Jumper Settings (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                           |
-|----------|------------------|---------------------------------------------------------------------------------------|
-| JU8      | Installed*       | Connects the SCLK signal of the on-board microcontroller to the SCLK pin of IC U2.    |
-| JU8      | Not installed    | Disconnects the SCLK signal of the on-board microcontroller to the SCLK pin of IC U2. |
-| JU9      | Installed*       | Connects the CSB signal of the on-board microcontroller to the CSB pin of IC U2.      |
-| JU9      | Not installed    | Disconnects the CSB signal of the on-board microcontroller to the CSB pin of IC U2.   |
-| JU10     | Installed        | Connects the CLR signal of the on-board microcontroller to the CLR pin of IC U1.      |
-| JU10     | Not installed*   | Disconnects the CLR signal of the on-board microcontroller to the CLR pin of IC U1.   |
-| JU11     | Installed*       | Connects the CLR signal of the on-board microcontroller to the CLR pin of IC U2.      |
-| JU11     | Not installed    | Disconnects the CLR signal of the on-board microcontroller to the CLR pin of IC U2.   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | Installed* | Connects the SCLK signal of the on-board microcontroller to the SCLK pin of IC U2. |
+| JU8 | Not installed | Disconnects the SCLK signal of the on-board microcontroller to the SCLK pin of IC U2. |
+| JU9 | Installed* | Connects the CSB signal of the on-board microcontroller to the CSB pin of IC U2. |
+| JU9 | Not installed | Disconnects the CSB signal of the on-board microcontroller to the CSB pin of IC U2. |
+| JU10 | Installed | Connects the CLR signal of the on-board microcontroller to the CLR pin of IC U1. |
+| JU10 | Not installed* | Disconnects the CLR signal of the on-board microcontroller to the CLR pin of IC U1. |
+| JU11 | Installed* | Connects the CLR signal of the on-board microcontroller to the CLR pin of IC U2. |
+| JU11 | Not installed | Disconnects the CLR signal of the on-board microcontroller to the CLR pin of IC U2. |
 
 ## I 2 C Address
 
@@ -278,12 +278,12 @@ To  evaluate  the  EV  kit  with  a  user-supplied  SPI  bus, remove	shunts	from
 
 ## Table 2. I 2 C Address Setting (JU3)
 
-| SHUNT POSITION (ADDR)   | MAX5802 ADDRESS (hex)   | MAX5802 ADDRESS (hex)   |
-|-------------------------|-------------------------|-------------------------|
-| SHUNT POSITION (ADDR)   | WRITE                   | READ                    |
-| 1-2*                    | 0x18                    | 0x19                    |
-| 2-3                     | 0x1C                    | 0x1D                    |
-| Not installed           | 0x1E                    | 0x1F                    |
+| SHUNT POSITION (ADDR) | MAX5802 ADDRESS (hex) | MAX5802 ADDRESS (hex) |
+| - | - | - |
+| SHUNT POSITION (ADDR) | WRITE | READ |
+| 1-2* | 0x18 | 0x19 |
+| 2-3 | 0x1C | 0x1D |
+| Not installed | 0x1E | 0x1F |
 
 ## User-Supplied I 2 C
 
@@ -317,8 +317,8 @@ Figure 8. MAX5X02 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5X02EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -327,9 +327,9 @@ Figure 8. MAX5X02 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-462, or visit Maxim Integrated's website at www.maximintegrated.com.
 

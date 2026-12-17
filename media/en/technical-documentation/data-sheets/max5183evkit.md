@@ -7,15 +7,15 @@ Connector pads for power supplies (AVDD, DVDD, VCC, and VEE), DAC outputs (VOUT1
 
 The MAX5183 dual, 10-bit, 40MHz, simultaneousupdate DAC is installed on the EV kit board. The kit can be used to evaluate the MAX5180, MAX5182, MAX5185, MAX5186, MAX5188, MAX5189, or MAX5191 with minor component changes.
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                                                     |
-|-------------------------------|-------|-------------------------------------------------------------------------------------------------|
-| C1, C2, C11, C12              |     4 | 10µF ± 10%, 10V tantalum capacitors (A) AVX TAJA106K010R or Kemet T494A106K010AS                |
-| C3-C6, C9, C10, C13, C14, C19 |     9 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104KT                              |
-| C7, C8, C15-C18               |     6 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103KT or Taiyo Yuden UMK107B103KZ |
-| R1-R12                        |    12 | 49.9 Ω ± 1% resistors (0805)                                                                    |
-| R13-R24                       |     0 | Not installed (0805)                                                                            |
-| R25-R28, R37                  |     0 | Not installed (0603)                                                                            |
-| R29-R36                       |     8 | 402 Ω ± 1% resistors (0603)                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C11, C12 | 4 | 10µF ± 10%, 10V tantalum capacitors (A) AVX TAJA106K010R or Kemet T494A106K010AS |
+| C3-C6, C9, C10, C13, C14, C19 | 9 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104KT |
+| C7, C8, C15-C18 | 6 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H103KT or Taiyo Yuden UMK107B103KZ |
+| R1-R12 | 12 | 49.9 Ω ± 1% resistors (0805) |
+| R13-R24 | 0 | Not installed (0805) |
+| R25-R28, R37 | 0 | Not installed (0603) |
+| R29-R36 | 8 | 402 Ω ± 1% resistors (0603) |
 
 <!-- image -->
 
@@ -29,23 +29,23 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX5183EVKIT | 0°C to +70°C | 28 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5183EVKIT | 0°C to +70°C | 28 QSOP |
 
 ## Component List
 
-| DESIGNATION                                   |   QTY | DESCRIPTION                                |
-|-----------------------------------------------|-------|--------------------------------------------|
-| L1                                            |     1 | Ferrite bead (1206) Panasonic EXC-CL3216U1 |
-| T1, T2                                        |     2 | Transformers (1:8) Mini-Circuits ADT8-1T   |
-| U1                                            |     1 | MAX5183BEEI (28-pin QSOP)                  |
-| U2, U3                                        |     2 | MAX4108ESA (8-pin SO)                      |
-| D0-D9, CLK, CS , VOUT1, VOUT1A, VOUT2, VOUT2A |    16 | SMA PC mount vertical connectors           |
-| JU1-JU12                                      |    12 | 2-pin headers                              |
-| JU13-JU19                                     |     7 | 3-pin headers                              |
-| None                                          |     8 | Shunts (JU11, JU13-JU19)                   |
-| None                                          |     1 | MAX5183 EV kit PC board                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | Ferrite bead (1206) Panasonic EXC-CL3216U1 |
+| T1, T2 | 2 | Transformers (1:8) Mini-Circuits ADT8-1T |
+| U1 | 1 | MAX5183BEEI (28-pin QSOP) |
+| U2, U3 | 2 | MAX4108ESA (8-pin SO) |
+| D0-D9, CLK, CS , VOUT1, VOUT1A, VOUT2, VOUT2A | 16 | SMA PC mount vertical connectors |
+| JU1-JU12 | 12 | 2-pin headers |
+| JU13-JU19 | 7 | 3-pin headers |
+| None | 8 | Shunts (JU11, JU13-JU19) |
+| None | 1 | MAX5183 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -121,36 +121,36 @@ When evaluating the MAX5186/MAX5189 (dual, 8-bit DACs with simultaneous update) 
 
 ## Table 1. Selecting Reference Mode
 
-| REN JUMPER (JU15) POSITION   | REFERENCE MODE                                |
-|------------------------------|-----------------------------------------------|
-| 1-2                          | Connect external precision reference at REFO. |
-| 2-3*                         | Internal 1.2V bandgap reference active        |
+| REN JUMPER (JU15) POSITION | REFERENCE MODE |
+| - | - |
+| 1-2 | Connect external precision reference at REFO. |
+| 2-3* | Internal 1.2V bandgap reference active |
 
 * Indicates default jumper state
 
 ## Table 2. Selecting Operating Mode
 
-| PD JUMPER (JU14) POSITION   | DACEN JUMPER (JU13) POSITION   | OPERATING MODE   |
-|-----------------------------|--------------------------------|------------------|
-| 1-2                         | X                              | Shutdown         |
-| 2-3                         | 2-3                            | Standby          |
-| 2-3*                        | 1-2*                           | Normal operation |
+| PD JUMPER (JU14) POSITION | DACEN JUMPER (JU13) POSITION | OPERATING MODE |
+| - | - | - |
+| 1-2 | X | Shutdown |
+| 2-3 | 2-3 | Standby |
+| 2-3* | 1-2* | Normal operation |
 
 * Indicates default jumper state
 
 ## Table 3. Single-Ended Signal for DAC1 Selection
 
-| JU16 POSITION   | JU17 POSITION   | EV KIT FUNCTION                                                                                                                       |
-|-----------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2             | 1-2             | DAC1 differential output converted to single-ended signal using transformer configuration available at VOUT1 SMA connector            |
-| 2-3             | 2-3             | DAC1 differential output converted to single-ended signal using operational amplifier configuration available at VOUT1A SMA connector |
+| JU16 POSITION | JU17 POSITION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | 1-2 | DAC1 differential output converted to single-ended signal using transformer configuration available at VOUT1 SMA connector |
+| 2-3 | 2-3 | DAC1 differential output converted to single-ended signal using operational amplifier configuration available at VOUT1A SMA connector |
 
 ## Table 4. Single-Ended Signal for DAC2 Selection
 
-| JU18 POSITION   | JU19 POSITION   | EV KIT FUNCTION                                                                                                                       |
-|-----------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2             | 1-2             | DAC2 differential output converted to single-ended signal using transformer configuration available at VOUT2 SMA connector            |
-| 2-3             | 2-3             | DAC2 differential output converted to single-ended signal using operational amplifier configuration available at VOUT2A SMA connector |
+| JU18 POSITION | JU19 POSITION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | 1-2 | DAC2 differential output converted to single-ended signal using transformer configuration available at VOUT2 SMA connector |
+| 2-3 | 2-3 | DAC2 differential output converted to single-ended signal using operational amplifier configuration available at VOUT2A SMA connector |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -166,37 +166,37 @@ Wherever large ground planes are used, care is taken to  ensure that the analog 
 
 Table 5. Evaluating All Dual, 8-Bit/10-Bit DACs in the MAX518x Family
 
-| DEVICE INSTALLED ON THE EV KIT   | R25-R28, R37   |
-|----------------------------------|----------------|
-| MAX5180                          | Installed      |
-| MAX5182                          | Installed      |
-| MAX5183*                         | Not installed  |
-| MAX5185                          | Not installed  |
-| MAX5186                          | Installed      |
-| MAX5188                          | Installed      |
-| MAX5189                          | Not installed  |
-| MAX5191                          | Not installed  |
+| DEVICE INSTALLED ON THE EV KIT | R25-R28, R37 |
+| - | - |
+| MAX5180 | Installed |
+| MAX5182 | Installed |
+| MAX5183* | Not installed |
+| MAX5185 | Not installed |
+| MAX5186 | Installed |
+| MAX5188 | Installed |
+| MAX5189 | Not installed |
+| MAX5191 | Not installed |
 
 * As shipped
 
 Table 6. EV Kit PC Board Layers
 
-| LAYER                                     | DESCRIPTION                                                                                                 |
-|-------------------------------------------|-------------------------------------------------------------------------------------------------------------|
-| Layer I, top                              | Components, jumpers, SMA connec- tors, digital 50 Ω microstrip lines, 50 Ω termination resistors, DVDD, VCC |
-| Layer II, analog and digital ground plane | Analog (AGND) and digital (DGND) ground                                                                     |
-| Layer III, analog and digital power plane | Analog (AVDD) and digital (DVDD) power                                                                      |
-| Layer IV, bottom                          | Components, 50 Ω termination resis- tors, AVDD, VEE                                                         |
+| LAYER | DESCRIPTION |
+| - | - |
+| Layer I, top | Components, jumpers, SMA connec- tors, digital 50 Ω microstrip lines, 50 Ω termination resistors, DVDD, VCC |
+| Layer II, analog and digital ground plane | Analog (AGND) and digital (DGND) ground |
+| Layer III, analog and digital power plane | Analog (AVDD) and digital (DVDD) power |
+| Layer IV, bottom | Components, 50 Ω termination resis- tors, AVDD, VEE |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| AVX         | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Kemet       | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Panasonic   | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 

@@ -36,9 +36,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX5058EVKIT | 0°C to +50°C* | 28 TSSOP-EP  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5058EVKIT | 0°C to +50°C* | 28 TSSOP-EP |
 
 * With 100LFM airflow.
 
@@ -48,137 +48,137 @@ Features
 
 ## MAX5058 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1            |     1 | 100pF ±2%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101G       |
-| C2            |     1 | 390pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H391J       |
-| C3            |     1 | 4.7µF ±10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A475K         |
-| C4            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475K        |
-| C5, C40       |     2 | 4700pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H472K    |
-| C6            |     1 | 0.1µF ±10%, 250V X7R ceramic capacitor (1206) TDK C3216X7R2E104K        |
-| C7            |     1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1C224K        |
-| C8            |     1 | 4.7µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475K         |
-| C9, C29       |     2 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Taiyo Yuden EMK212BJ105KG   |
-| C10, C11      |     2 | 0.47µF ±10%, 100V X7R ceramic capacitors (1206) TDK C3216X7R2A474K      |
-| C12           |     1 | 1µF ±20%, 100V X7R ceramic capacitor (1210) TDK C3225X7R2A105M          |
-| C13, C14, C15 |     3 | 270µF, 4V aluminum organic capacitors (X) Kemet A700X277M004ATE015      |
-| C16           |     1 | 3.3µF ±10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ335KG |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100pF ±2%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101G |
+| C2 | 1 | 390pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H391J |
+| C3 | 1 | 4.7µF ±10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A475K |
+| C4 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475K |
+| C5, C40 | 2 | 4700pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H472K |
+| C6 | 1 | 0.1µF ±10%, 250V X7R ceramic capacitor (1206) TDK C3216X7R2E104K |
+| C7 | 1 | 0.22µF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1C224K |
+| C8 | 1 | 4.7µF ±10%, 16V X7R ceramic capacitor (1206) TDK C3216X7R1C475K |
+| C9, C29 | 2 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Taiyo Yuden EMK212BJ105KG |
+| C10, C11 | 2 | 0.47µF ±10%, 100V X7R ceramic capacitors (1206) TDK C3216X7R2A474K |
+| C12 | 1 | 1µF ±20%, 100V X7R ceramic capacitor (1210) TDK C3225X7R2A105M |
+| C13, C14, C15 | 3 | 270µF, 4V aluminum organic capacitors (X) Kemet A700X277M004ATE015 |
+| C16 | 1 | 3.3µF ±10%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ335KG |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| C17           |     1 | 0.33µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A334K                 |
-| C18, C24      |     2 | 1000pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H102J                 |
-| C19, C30, C33 |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K                   |
-| C20, C37      |     2 | 220pF ±10%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H221K                 |
-| C21           |     1 | 4.7µF, 80V electrolytic capacitor (6.3mm x 5.8mm) Cornell-Dubilier AFK475M80D16B |
-| C22           |     1 | 2200pF ±10%, 2kV X7R ceramic capacitor (1812) TDK C4532X7R3D222K                 |
-| C23           |     1 | 1000pF, 250V X7Rceramic capacitor (0603) Murata GRM188R72E102K                   |
-| C25           |     1 | 0.047µF ±10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A473K               |
-| C26, C31      |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K                 |
-| C27           |     1 | 0.15µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ154KA          |
-| C28           |     1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E473K                |
-| C32           |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C17 | 1 | 0.33µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A334K |
+| C18, C24 | 2 | 1000pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H102J |
+| C19, C30, C33 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C20, C37 | 2 | 220pF ±10%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H221K |
+| C21 | 1 | 4.7µF, 80V electrolytic capacitor (6.3mm x 5.8mm) Cornell-Dubilier AFK475M80D16B |
+| C22 | 1 | 2200pF ±10%, 2kV X7R ceramic capacitor (1812) TDK C4532X7R3D222K |
+| C23 | 1 | 1000pF, 250V X7Rceramic capacitor (0603) Murata GRM188R72E102K |
+| C25 | 1 | 0.047µF ±10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A473K |
+| C26, C31 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C27 | 1 | 0.15µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ154KA |
+| C28 | 1 | 0.047µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E473K |
+| C32 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                             |
-|----------------------|-------|-----------------------------------------------------------------------------------------|
-| C34                  |     1 | 330pF ±5%, 250V C0G ceramic capacitor (0603) TDK C1608C0G2E331J                         |
-| C35, C36             |     2 | 1µF ±10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H105K                          |
-| C38                  |     1 | 0.068µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H683K                       |
-| C39                  |     0 | Not installed, ceramic capacitor (0603)                                                 |
-| D1                   |     1 | 150mA, 100V Schottky diode (SOD-123) Vishay BAT46W                                      |
-| D2, D3               |     2 | 1A, 100V Schottky diodes (SMA) Diodes Incorporated B1100                                |
-| D4                   |     1 | 3A, 20V Schottky diode (SMA) Diodes Incorporated B320A                                  |
-| D5, D6, D8, D10, D11 |     5 | 250mA, 100V fast-switching diodes (SOD-323) Diodes Incorporated 1N4448HWS               |
-| D7, D9               |     2 | 100mA, 30V Schottky diodes (SOD-523) Central Semiconductor CMOSH-3                      |
-| L1                   |     1 | 2.4µH, 20A inductor Payton 50661 or Coilcraft A9860-B* or Pulse Engineering PA1494-242* |
-| N1, N2               |     2 | 100V, 7.3A n-channel MOSFETs (SO-8) International Rectifier IRF7495                     |
-| N3, N4               |     2 | 30V, 20A n-channel MOSFETs (SO-8) International Rectifier IRF7832                       |
-| N5                   |     1 | 170mA, 100V n-channel MOSFET (SOT23) Fairchild BSS123                                   |
-| R1, R2               |     2 | 19.1k Ω ±0.1%, 25ppm resistors (0603) Panasonic ERA3EEB1912V                            |
-| R3                   |     1 | 2.2k Ω ±5% resistor (0603)                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C34 | 1 | 330pF ±5%, 250V C0G ceramic capacitor (0603) TDK C1608C0G2E331J |
+| C35, C36 | 2 | 1µF ±10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H105K |
+| C38 | 1 | 0.068µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H683K |
+| C39 | 0 | Not installed, ceramic capacitor (0603) |
+| D1 | 1 | 150mA, 100V Schottky diode (SOD-123) Vishay BAT46W |
+| D2, D3 | 2 | 1A, 100V Schottky diodes (SMA) Diodes Incorporated B1100 |
+| D4 | 1 | 3A, 20V Schottky diode (SMA) Diodes Incorporated B320A |
+| D5, D6, D8, D10, D11 | 5 | 250mA, 100V fast-switching diodes (SOD-323) Diodes Incorporated 1N4448HWS |
+| D7, D9 | 2 | 100mA, 30V Schottky diodes (SOD-523) Central Semiconductor CMOSH-3 |
+| L1 | 1 | 2.4µH, 20A inductor Payton 50661 or Coilcraft A9860-B* or Pulse Engineering PA1494-242* |
+| N1, N2 | 2 | 100V, 7.3A n-channel MOSFETs (SO-8) International Rectifier IRF7495 |
+| N3, N4 | 2 | 30V, 20A n-channel MOSFETs (SO-8) International Rectifier IRF7832 |
+| N5 | 1 | 170mA, 100V n-channel MOSFET (SOT23) Fairchild BSS123 |
+| R1, R2 | 2 | 19.1k Ω ±0.1%, 25ppm resistors (0603) Panasonic ERA3EEB1912V |
+| R3 | 1 | 2.2k Ω ±5% resistor (0603) |
 
 ## MAX5058 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| R4            |     1 | 1M Ω ±1% resistor (0603)                                     |
-| R5            |     1 | 38.3k Ω ±1% resistor (0603)                                  |
-| R6            |     1 | 1M Ω ±1% resistor (0805)                                     |
-| R7, R35       |     2 | 0 Ω ±5% resistors (0603)                                     |
-| R8, R9        |     2 | 8.2 Ω ±5% resistors (0603)                                   |
-| R10           |     1 | 20 Ω ±5% resistor (1206)                                     |
-| R11           |     1 | 360 Ω ±5% resistor (0603)                                    |
-| R12           |     1 | 34.8k Ω ±0.5%, 100ppm resistor (0603) Panasonic ERA3EKD3482V |
-| R13           |     1 | 47 Ω ±5% resistor (1206)                                     |
-| R14           |     1 | 270 Ω ±5% resistor (0603)                                    |
-| R15           |     1 | 31.6k Ω ±1% resistor (0603)                                  |
-| R16           |     1 | 10.5k Ω ±1% resistor (0603)                                  |
-| R17           |     1 | 0.027 Ω ±1% 0.5W resistor (1206) IRC LRF-1206-01-R027-F      |
-| R18           |     1 | 4.7 Ω ±5% resistor (1206)                                    |
-| R19           |     1 | 475 Ω ±1% resistor (0805)                                    |
-| R20, R36      |     2 | 0.004 Ω ±1% resistors (1206) IRC LRF-1206-01-R004-F          |
-| R21           |     1 | 24.9k Ω ±1% resistor (0805)                                  |
-| R22           |     1 | 15k Ω ±5% resistor (1206)                                    |
-| R23, R24      |     2 | 10 Ω ±5% resistors (0805)                                    |
-| R25           |     1 | 47.5k Ω ±1% resistor (0603)                                  |
-| R26           |     1 | 0.002 Ω ±5% resistor (2512) IRC LRF-2512-01-R002-J           |
-| R27           |     1 | 10 Ω ±5% resistor (0603)                                     |
-| R28           |     1 | 301 Ω ±1% resistor (0805)                                    |
-| R29           |     1 | 1 Ω ±5% resistor (0603)                                      |
-| R30           |     1 | 2k Ω ±1% resistor (0603)                                     |
-| R31           |     1 | 220 Ω ±5% resistor (0603)                                    |
-| R32           |     1 | 698k Ω ±1% resistor (0805) Panasonic ERJA6ENF6983V           |
-| R33           |     1 | 604k Ω ±1% resistor (0805) Panasonic ERJ6ENF6043V            |
-| R34           |     1 | 220k Ω ±5% resistor (0603)                                   |
-| R37, R38      |     2 | 10 Ω ±5% resistors (0603)                                    |
-| R39           |     1 | 2k Ω ±5% resistor (1206)                                     |
-| R40           |     1 | 32.4k Ω ±1% resistor (0603)                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4 | 1 | 1M Ω ±1% resistor (0603) |
+| R5 | 1 | 38.3k Ω ±1% resistor (0603) |
+| R6 | 1 | 1M Ω ±1% resistor (0805) |
+| R7, R35 | 2 | 0 Ω ±5% resistors (0603) |
+| R8, R9 | 2 | 8.2 Ω ±5% resistors (0603) |
+| R10 | 1 | 20 Ω ±5% resistor (1206) |
+| R11 | 1 | 360 Ω ±5% resistor (0603) |
+| R12 | 1 | 34.8k Ω ±0.5%, 100ppm resistor (0603) Panasonic ERA3EKD3482V |
+| R13 | 1 | 47 Ω ±5% resistor (1206) |
+| R14 | 1 | 270 Ω ±5% resistor (0603) |
+| R15 | 1 | 31.6k Ω ±1% resistor (0603) |
+| R16 | 1 | 10.5k Ω ±1% resistor (0603) |
+| R17 | 1 | 0.027 Ω ±1% 0.5W resistor (1206) IRC LRF-1206-01-R027-F |
+| R18 | 1 | 4.7 Ω ±5% resistor (1206) |
+| R19 | 1 | 475 Ω ±1% resistor (0805) |
+| R20, R36 | 2 | 0.004 Ω ±1% resistors (1206) IRC LRF-1206-01-R004-F |
+| R21 | 1 | 24.9k Ω ±1% resistor (0805) |
+| R22 | 1 | 15k Ω ±5% resistor (1206) |
+| R23, R24 | 2 | 10 Ω ±5% resistors (0805) |
+| R25 | 1 | 47.5k Ω ±1% resistor (0603) |
+| R26 | 1 | 0.002 Ω ±5% resistor (2512) IRC LRF-2512-01-R002-J |
+| R27 | 1 | 10 Ω ±5% resistor (0603) |
+| R28 | 1 | 301 Ω ±1% resistor (0805) |
+| R29 | 1 | 1 Ω ±5% resistor (0603) |
+| R30 | 1 | 2k Ω ±1% resistor (0603) |
+| R31 | 1 | 220 Ω ±5% resistor (0603) |
+| R32 | 1 | 698k Ω ±1% resistor (0805) Panasonic ERJA6ENF6983V |
+| R33 | 1 | 604k Ω ±1% resistor (0805) Panasonic ERJ6ENF6043V |
+| R34 | 1 | 220k Ω ±5% resistor (0603) |
+| R37, R38 | 2 | 10 Ω ±5% resistors (0603) |
+| R39 | 1 | 2k Ω ±5% resistor (1206) |
+| R40 | 1 | 32.4k Ω ±1% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## MAX5058 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| T1            |     1 | Planar transformer Pulse Engineering PA0370                                              |
-| T2            |     1 | Drive transformer Pulse Engineering PE-68386                                             |
-| U1            |     1 | Parallelable, clamped, two-switch power-supply controller MAXIM MAX5051AUI (28 TSSOP-EP) |
-| U2            |     1 | High-voltage optocoupler (Ultra-small flat-lead) CEL/NEC PS2913-1-M                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| T1 | 1 | Planar transformer Pulse Engineering PA0370 |
+| T2 | 1 | Drive transformer Pulse Engineering PE-68386 |
+| U1 | 1 | Parallelable, clamped, two-switch power-supply controller MAXIM MAX5051AUI (28 TSSOP-EP) |
+| U2 | 1 | High-voltage optocoupler (Ultra-small flat-lead) CEL/NEC PS2913-1-M |
 
 ## Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                   |
-|--------------------|-------|---------------------------------------------------------------------------------------------------------------|
-| U3                 |     1 | Secondary-side synchronous rectifier driver and feedback generator controller MAXIMMAX5058EUI(28-pinTSSOP-EP) |
-| +VIN, -VIN, ON/OFF |     3 | 0.040in PC pins                                                                                               |
-| VOUT, SGND         |     2 | 0.062in PC pins                                                                                               |
-| None               |     1 | MAX5058 PC board                                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | Secondary-side synchronous rectifier driver and feedback generator controller MAXIMMAX5058EUI(28-pinTSSOP-EP) |
+| +VIN, -VIN, ON/OFF | 3 | 0.040in PC pins |
+| VOUT, SGND | 2 | 0.062in PC pins |
+| None | 1 | MAX5058 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                                 | PHONE        | FAX          | WEBSITE                  |
-|------------------------------------------|--------------|--------------|--------------------------|
-| CEL/NEC; California Eastern Laboratories | 800-997-5227 | 408-588-2213 | www.cel.com              |
-| Coilcraft                                | 847-639-6400 | 847-639-1469 | www.coilcraft.com        |
-| Cornell Dubilier                         | 508-996-8564 | 508-336-3830 | www.cornell-dubilier.com |
-| Diodes Inc                               | 805-446-4800 | 805-446-4850 | www.diodes.com           |
-| Fairchild                                | 888-522-5372 | -            | www.fairchildsemi.com    |
-| International Rectifier                  | 310-322-3331 | 310-726-8721 | www.irf.com              |
-| IRC                                      | 361-992-7900 | 361-992-3377 | www.irctt.com            |
-| Kemet                                    | 864-963-6300 | 864-963-6322 | www.kemet.com            |
-| Murata                                   | 770-436-1300 | 770-436-3030 | www.murata.com           |
-| Panasonic                                | 714-373-7366 | 714-737-7323 | www.panasonic.com        |
-| Payton Planar Magnetics Ltd.             | 561-969-9585 | 561-989-9587 | www.paytongroup.com      |
-| Pulse Engineering                        | 858-674-8100 | 858-674-8262 | www.pulseeng.com         |
-| Taiyo Yuden                              | 800-348-2496 | 847-925-0899 | www.t-yuden.com          |
-| TDK                                      | 847-803-6100 | 847-390-4405 | www.component.tdk.com    |
-| Vishay                                   | -            | -            | www.vishay.com           |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| CEL/NEC; California Eastern Laboratories | 800-997-5227 | 408-588-2213 | www.cel.com |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| Cornell Dubilier | 508-996-8564 | 508-336-3830 | www.cornell-dubilier.com |
+| Diodes Inc | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Payton Planar Magnetics Ltd. | 561-969-9585 | 561-989-9587 | www.paytongroup.com |
+| Pulse Engineering | 858-674-8100 | 858-674-8262 | www.pulseeng.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | - | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX5058 when contacting these component suppliers.
 

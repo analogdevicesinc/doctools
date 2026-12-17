@@ -5,24 +5,24 @@ The MAX863 evaluation kit (EV kit) is an assembled and tested PC board that demo
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                               |
-|-----------------|-------|-----------------------------------------------------------------------------------------------------------|
-| C1              |     1 | 330µF, 10V tantalum capacitor 0.060 Ω max ESR Sprague 594D337X0010R2                                      |
-| C2, C9          |     2 | 100µF, 16V tantalum capacitor 0.1 Ω max ESR AVX TPSE107M016R0100                                          |
-| C3, C6, C10,C11 |     0 | Open                                                                                                      |
-| C4              |     1 | 10µF, 16V tantalum capacitor                                                                              |
-| C5              |     1 | 220µF, 16V tantalum capacitor 0.060 Ω max ESR Sprague 594D227X0016R2                                      |
-| C7, C8          |     1 | 0.1µF ceramic capacitor                                                                                   |
-| D1, D2          |     2 | 3A, 40V Schottky diode Motorola MBRS340T3                                                                 |
-| JU1-JU5         |     5 | 3-pin headers                                                                                             |
-| L1, L2          |     2 | 10µH, 2.5A inductor Sumida CD75-10uH (2.3A, 0.07 Ω )                                                      |
-| R1, R3, R7, R9  |     0 | Open                                                                                                      |
-| R2, R4          |     2 | 0.050 Ω , 1% sense resistor Dale WSL-2010-0.050 Ω ±1% or IRC LR2010-R050-F                                |
-| R5              |     1 | 165k Ω , 1% resistor                                                                                      |
-| R6, R8          |     2 | 100k Ω , 1% resistors                                                                                     |
-| U1              |     1 | Maxim MAX863EEE                                                                                           |
-| U2              |     1 | Dual, logic-level N-channel FET International Rectifier IRF7301 (V T < 0.70V, R DS(ON) = 0.070 Ω at 2.7V) |
-| None            |     1 | PC board                                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 330µF, 10V tantalum capacitor 0.060 Ω max ESR Sprague 594D337X0010R2 |
+| C2, C9 | 2 | 100µF, 16V tantalum capacitor 0.1 Ω max ESR AVX TPSE107M016R0100 |
+| C3, C6, C10,C11 | 0 | Open |
+| C4 | 1 | 10µF, 16V tantalum capacitor |
+| C5 | 1 | 220µF, 16V tantalum capacitor 0.060 Ω max ESR Sprague 594D227X0016R2 |
+| C7, C8 | 1 | 0.1µF ceramic capacitor |
+| D1, D2 | 2 | 3A, 40V Schottky diode Motorola MBRS340T3 |
+| JU1-JU5 | 5 | 3-pin headers |
+| L1, L2 | 2 | 10µH, 2.5A inductor Sumida CD75-10uH (2.3A, 0.07 Ω ) |
+| R1, R3, R7, R9 | 0 | Open |
+| R2, R4 | 2 | 0.050 Ω , 1% sense resistor Dale WSL-2010-0.050 Ω ±1% or IRC LR2010-R050-F |
+| R5 | 1 | 165k Ω , 1% resistor |
+| R6, R8 | 2 | 100k Ω , 1% resistors |
+| U1 | 1 | Maxim MAX863EEE |
+| U2 | 1 | Dual, logic-level N-channel FET International Rectifier IRF7301 (V T < 0.70V, R DS(ON) = 0.070 Ω at 2.7V) |
+| None | 1 | PC board |
 
 <!-- image -->
 
@@ -38,22 +38,22 @@ The MAX863 evaluation kit (EV kit) is an assembled and tested PC board that demo
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART        | TEMP. RANGE   | BOARD TYPE    |
-|-------------|---------------|---------------|
-| MAX863EVKIT | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX863EVKIT | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER*               | SUPPLIER*               | PHONE                         | FAX            |
-|-------------------------|-------------------------|-------------------------------|----------------|
-| AVX                     | AVX                     | (803) 946-0690 (800) 282-4975 | (803) 626-3123 |
-| Dale                    | Dale                    | (605) 668-4131                | (605) 665-1627 |
-| International Rectifier | International Rectifier | (310) 322-3331                | (310) 322-3332 |
-| IRC                     | IRC                     | (512) 992-7900                | (512) 992-3377 |
-| Motorola                | Motorola                | (602) 303-5454                | (602) 994-6430 |
-| Sprague                 | Sprague                 | (603) 224-1961                | (603) 224-1430 |
-| Sumida                  | USA                     | (847) 956-0666                | (847) 956-0702 |
-| Sumida                  | Japan                   | 81-3-3607-5111                | 81-3-3607-5144 |
+| SUPPLIER* | SUPPLIER* | PHONE | FAX |
+| - | - | - | - |
+| AVX | AVX | (803) 946-0690 (800) 282-4975 | (803) 626-3123 |
+| Dale | Dale | (605) 668-4131 | (605) 665-1627 |
+| International Rectifier | International Rectifier | (310) 322-3331 | (310) 322-3332 |
+| IRC | IRC | (512) 992-7900 | (512) 992-3377 |
+| Motorola | Motorola | (602) 303-5454 | (602) 994-6430 |
+| Sprague | Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | USA | (847) 956-0666 | (847) 956-0702 |
+| Sumida | Japan | 81-3-3607-5111 | 81-3-3607-5144 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -89,19 +89,19 @@ Note: Output capacitors C1 and C5 are rated for 10V and 16V, respectively. For h
 
 ## Table 1. Jumper Settings
 
-| FUNCTION      | JUMPER   | STATE   | DESCRIPTION                                                                                                                |
-|---------------|----------|---------|----------------------------------------------------------------------------------------------------------------------------|
-| BOOT Pin      | JU1      | 1-2*    | BOOT = V DD ; bootstrapped mode (V IN < 2.7V). If BOOT is high, V DD must be connected to OUT1.                            |
-| BOOT Pin      | JU1      | 2-3     | BOOT = GND; non-bootstrapped mode (V IN > 2.7V). When using a non-bootstrapped circuit configuration, connect BOOT to GND. |
-| V DD Select   | JU2      | 1-2*    | V DD = OUT1; bootstrapped mode (V IN < 2.7V)                                                                               |
-| V DD Select   | JU2      | 2-3     | V DD = VIN; non-bootstrapped mode (V IN > 2.7V)                                                                            |
-| OUT1 Set      | JU3      | 1-2*    | FB1 = GND; OUT1 set to 5V; R1 and R3 should be open.                                                                       |
-| OUT1 Set      | JU3      | 2-3     | FB1 = V DD ; OUT1 set to 3.3V; R1 and R3 should be open.                                                                   |
-| OUT1 Set      | JU3      | Open    | OUT1 determined by R1 and R3                                                                                               |
-| OUT1 Shutdown | JU4      | 1-2*    | SHDN1 = V DD ; OUT1 enabled                                                                                                |
-| OUT1 Shutdown | JU4      | 2-3     | SHDN1 = GND; OUT1 disabled; OUT1 and OUT2 can be independently disabled.                                                   |
-| OUT2 Shutdown | JU5      | 1-2*    | SHDN2 = V DD ; OUT2 enabled                                                                                                |
-| OUT2 Shutdown | JU5      | 2-3     | SHDN2 = GND; OUT2 disabled                                                                                                 |
+| FUNCTION | JUMPER | STATE | DESCRIPTION |
+| - | - | - | - |
+| BOOT Pin | JU1 | 1-2* | BOOT = V DD ; bootstrapped mode (V IN < 2.7V). If BOOT is high, V DD must be connected to OUT1. |
+| BOOT Pin | JU1 | 2-3 | BOOT = GND; non-bootstrapped mode (V IN > 2.7V). When using a non-bootstrapped circuit configuration, connect BOOT to GND. |
+| V DD Select | JU2 | 1-2* | V DD = OUT1; bootstrapped mode (V IN < 2.7V) |
+| V DD Select | JU2 | 2-3 | V DD = VIN; non-bootstrapped mode (V IN > 2.7V) |
+| OUT1 Set | JU3 | 1-2* | FB1 = GND; OUT1 set to 5V; R1 and R3 should be open. |
+| OUT1 Set | JU3 | 2-3 | FB1 = V DD ; OUT1 set to 3.3V; R1 and R3 should be open. |
+| OUT1 Set | JU3 | Open | OUT1 determined by R1 and R3 |
+| OUT1 Shutdown | JU4 | 1-2* | SHDN1 = V DD ; OUT1 enabled |
+| OUT1 Shutdown | JU4 | 2-3 | SHDN1 = GND; OUT1 disabled; OUT1 and OUT2 can be independently disabled. |
+| OUT2 Shutdown | JU5 | 1-2* | SHDN2 = V DD ; OUT2 enabled |
+| OUT2 Shutdown | JU5 | 2-3 | SHDN2 = GND; OUT2 disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

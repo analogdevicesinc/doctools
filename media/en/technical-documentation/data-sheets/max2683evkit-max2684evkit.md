@@ -7,18 +7,18 @@ The MAX2683/MAX2684 evaluation kits (EV kits) simplify evaluation of the MAX2683
 
 The MAX2683/MAX2684 are downconversion mixers intended for operation in the 3.4GHz to 3.8GHz frequency range. The MAX2683 is optimized for downconversion to  IF  frequencies between 100MHz and 400MHz, and allows high-side or low-side LO injection. The MAX2684 is  optimized for IF frequencies between 800MHz to 1000MHz and only allows low-side LO injection. A logiclevel enabled LO frequency doubler allows the external LO source to run at half frequency, or at full frequency if disabled. As assembled, the MAX2683/MAX2684 EV kits are configured for operation of the LO at half frequency. A few simple component changes configure the EV kit for operation of the LO at full frequency. In addition, an external resistor allows adjustment of device linearity and supply current.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C1            |     1 | 3300pF ±10% ceramic capacitor (0402) Murata GRM36X7R332K050 or Taiyo Yuden UMK105B332KW |
-| C2            |     1 | 1pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG010B050                              |
-| C3, C6, C12   |     3 | 100pF ±5% ceramic capacitors (0603) Murata GRM39COG101J050 or Taiyo Yuden UMK107CH101JZ |
-| C4            |     1 | 10µF, 10V tantalum capacitor AVX TAJB106M010                                            |
-| C5            |     0 | Not installed                                                                           |
-| C7            |     1 | 1000pF ±10% ceramic capacitor (0603) Murata GRM39X7R102K050                             |
-| C8, C9        |     2 | 8.2pF ±0.25pF ceramic caps (0603) Murata GRM39COG8R2C050 or Taiyo Yuden UMK107CH8R2CZ   |
-| C10           |     1 | 3.3pF ±0.1pF ceramic cap (0603) Murata GRM39COG3R3B050                                  |
-| JU1           |     1 | 3-pin header                                                                            |
-| L1            |     1 | 1.2nH ±0.2nH inductor (0402) Murata LQP10A1N2C00                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 3300pF ±10% ceramic capacitor (0402) Murata GRM36X7R332K050 or Taiyo Yuden UMK105B332KW |
+| C2 | 1 | 1pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG010B050 |
+| C3, C6, C12 | 3 | 100pF ±5% ceramic capacitors (0603) Murata GRM39COG101J050 or Taiyo Yuden UMK107CH101JZ |
+| C4 | 1 | 10µF, 10V tantalum capacitor AVX TAJB106M010 |
+| C5 | 0 | Not installed |
+| C7 | 1 | 1000pF ±10% ceramic capacitor (0603) Murata GRM39X7R102K050 |
+| C8, C9 | 2 | 8.2pF ±0.25pF ceramic caps (0603) Murata GRM39COG8R2C050 or Taiyo Yuden UMK107CH8R2CZ |
+| C10 | 1 | 3.3pF ±0.1pF ceramic cap (0603) Murata GRM39COG3R3B050 |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 1.2nH ±0.2nH inductor (0402) Murata LQP10A1N2C00 |
 
 ## Features
 
@@ -32,8 +32,8 @@ The MAX2683/MAX2684 are downconversion mixers intended for operation in the 3.4G
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE    | IC PACKAGE   |
-|---------------|----------------|--------------|
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
 | MAX2683 EVKIT | -40°C to +85°C | 16 TSSOP-EP* |
 | MAX2684 EVKIT | -40°C to +85°C | 16 TSSOP-EP* |
 
@@ -41,21 +41,21 @@ The MAX2683/MAX2684 are downconversion mixers intended for operation in the 3.4G
 
 ## MAX2683 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| L3, L4        |     2 | 39nH ±5% inductors (0603) Murata LQG11A39NJ00         |
-| L5            |     1 | 3.9nH ±3nH inductor (0603) Murata LQG11A3N9S00        |
-| R1, R2        |     2 | 1.21k Ω ±1% resistors (0603)                          |
-| R3            |     1 | 1.50k Ω ±1% resistor (0603)                           |
-| R4            |     0 | Not installed                                         |
-| RFIN, LOX, IF |     3 | SMA connectors (PC edge mount) EFJohnson 142-0701-801 |
-| T1            |     1 | Balun transformer, B4F type Toko 617DB-1018           |
-| U1            |     1 | MAX2683EUE (16-pin TSSOP)                             |
-| VCC, GND      |     2 | Test points                                           |
-| None          |     1 | Shunt (JU1)                                           |
-| None          |     1 | MAX2683/MAX2684 PC board                              |
-| None          |     1 | MAX2683/MAX2684 data sheet                            |
-| None          |     1 | MAX2683/MAX2684 EV kit data sheet                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L3, L4 | 2 | 39nH ±5% inductors (0603) Murata LQG11A39NJ00 |
+| L5 | 1 | 3.9nH ±3nH inductor (0603) Murata LQG11A3N9S00 |
+| R1, R2 | 2 | 1.21k Ω ±1% resistors (0603) |
+| R3 | 1 | 1.50k Ω ±1% resistor (0603) |
+| R4 | 0 | Not installed |
+| RFIN, LOX, IF | 3 | SMA connectors (PC edge mount) EFJohnson 142-0701-801 |
+| T1 | 1 | Balun transformer, B4F type Toko 617DB-1018 |
+| U1 | 1 | MAX2683EUE (16-pin TSSOP) |
+| VCC, GND | 2 | Test points |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX2683/MAX2684 PC board |
+| None | 1 | MAX2683/MAX2684 data sheet |
+| None | 1 | MAX2683/MAX2684 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,21 +67,21 @@ For free samples and the latest literature, visit www.maxim-ic.com or phone 1-80
 
 ## MAX2684 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| L3, L4        |     2 | 6.8nH ±5% inductors (0603) Murata LQG11A6N8J00        |
-| L5            |     1 | 3.9nH ±0.3nH inductor (0603) Murata LQG11A3N9S00      |
-| R1, R2        |     2 | 1.21k Ω ±1% resistors (0603)                          |
-| R3            |     1 | 301 Ω ±1% resistor (0603)                             |
-| R4            |     0 | Not installed                                         |
-| RFIN, LOX, IF |     3 | SMA connectors (PC edge mount) EFJohnson 142-0701-801 |
-| T1            |     1 | Balun transformer, B4F type Toko 617DB-1018           |
-| U1            |     1 | MAX2684EUE (16-pin TSSOP)                             |
-| VCC, GND      |     2 | Test points                                           |
-| None          |     1 | Shunt (JU1)                                           |
-| None          |     1 | MAX2683/MAX2684 PC board                              |
-| None          |     1 | MAX2683/MAX2684 data sheet                            |
-| None          |     1 | MAX2683/MAX2684 EV kit data sheet                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L3, L4 | 2 | 6.8nH ±5% inductors (0603) Murata LQG11A6N8J00 |
+| L5 | 1 | 3.9nH ±0.3nH inductor (0603) Murata LQG11A3N9S00 |
+| R1, R2 | 2 | 1.21k Ω ±1% resistors (0603) |
+| R3 | 1 | 301 Ω ±1% resistor (0603) |
+| R4 | 0 | Not installed |
+| RFIN, LOX, IF | 3 | SMA connectors (PC edge mount) EFJohnson 142-0701-801 |
+| T1 | 1 | Balun transformer, B4F type Toko 617DB-1018 |
+| U1 | 1 | MAX2684EUE (16-pin TSSOP) |
+| VCC, GND | 2 | Test points |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX2683/MAX2684 PC board |
+| None | 1 | MAX2683/MAX2684 data sheet |
+| None | 1 | MAX2683/MAX2684 EV kit data sheet |
 
 - Two low-noise RF-signal generators or equivalent (50 Ω )  sine-wave sources capable of delivering at least 0dBm of output power up to 4GHz. One generator is required for the RF signal source, while the second generator is required for the LO signal source.
 - One HP 8561E RF-spectrum analyzer or equivalent that  covers the downconverter mixer's output frequency range, as well as a few harmonics (6GHz).
@@ -94,28 +94,28 @@ This section provides step-by-step instructions for getting the EV kit up and ru
 
 - 1) DC Power Supply: Set the power-supply voltage to +5V. Turn the power supply off and connect it to the VCC and GND connections on the EV kit. If desired, place an ammeter in series with the power supply to measure supply current and a voltmeter in parallel with the VCC and GND connections to measure the supply voltage delivered to the device.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1            |     1 | 3300pF ±10% ceramic cap (0402) Murata GRM36X7R332K050 or Taiyo Yuden UMK105B332KW        |
-| C2            |     1 | 1pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG010B050                               |
-| C3, C6, C12   |     3 | 100 pF ±5% ceramic capacitors (0603) Murata GRM39COG101J050 or Taiyo Yuden UMK107CH101JZ |
-| C4            |     1 | 10µF, 10V tantalum capacitor AVX TAJB106M010                                             |
-| C5            |     0 | Not installed                                                                            |
-| C7            |     1 | 1000pF ±10% ceramic cap (0603) Murata GRM39X7R102K050                                    |
-| C8, C9        |     2 | 8.2pF ±0.25pF ceramic caps (0603) Murata GRM39COG8R2C050 or Taiyo Yuden UMK107CH8R2CZ    |
-| C10           |     0 | Not installed                                                                            |
-| JU1           |     1 | 3-pin header                                                                             |
-| L1            |     1 | 1.2nH ±0.2nH inductor (0402) Murata LQP10A1N2C00                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 3300pF ±10% ceramic cap (0402) Murata GRM36X7R332K050 or Taiyo Yuden UMK105B332KW |
+| C2 | 1 | 1pF ±0.1pF ceramic capacitor (0603) Murata GRM39COG010B050 |
+| C3, C6, C12 | 3 | 100 pF ±5% ceramic capacitors (0603) Murata GRM39COG101J050 or Taiyo Yuden UMK107CH101JZ |
+| C4 | 1 | 10µF, 10V tantalum capacitor AVX TAJB106M010 |
+| C5 | 0 | Not installed |
+| C7 | 1 | 1000pF ±10% ceramic cap (0603) Murata GRM39X7R102K050 |
+| C8, C9 | 2 | 8.2pF ±0.25pF ceramic caps (0603) Murata GRM39COG8R2C050 or Taiyo Yuden UMK107CH8R2CZ |
+| C10 | 0 | Not installed |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 1.2nH ±0.2nH inductor (0402) Murata LQP10A1N2C00 |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEB                |
-|-------------|--------------|--------------|--------------------|
-| AVX         | 843-448-9411 | 843-448-1943 | www. avxcorp.com   |
-| EFJohnson   | 402-474-4800 | 402-474-4858 | www. efjohnson.com |
-| Murata      | 800-831-9172 | 814-238-0490 | www. murata.com    |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www. T-Yuden.com   |
-| Toko        | 800-PIK-TOKO | 708-699-1194 | www. tokoam.com    |
+| SUPPLIER | PHONE | FAX | WEB |
+| - | - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 | www. avxcorp.com |
+| EFJohnson | 402-474-4800 | 402-474-4858 | www. efjohnson.com |
+| Murata | 800-831-9172 | 814-238-0490 | www. murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www. T-Yuden.com |
+| Toko | 800-PIK-TOKO | 708-699-1194 | www. tokoam.com |
 
 ## Test Equipment Required
 

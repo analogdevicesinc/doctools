@@ -5,16 +5,16 @@ The MAX1533 evaluation kit (EV kit) demonstrates the MAX1533's standard applicat
 
 The MAX1533 also has an internal fixed 3.3V and 5V linear regulator capable of supplying 100mA. The MAX1533 EV kit operates at 300kHz switching frequency.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1            |     0 | Not installed, capacitor (1812)                                                        |
-| C2, C3        |     2 | 10µF ±10%, 25V X7R ceramic capacitors (1812) TDK C4532X7R1E106K                        |
-| C4, C6        |     0 | Not installed, D-size capacitors                                                       |
-| C5            |     1 | 150µF ±20%, 6.3V, 25m Ω POSCAP/KO-CAP Kemet T520D157M006ASE025 Sanyo 6TPE150M          |
-| C7            |     1 | 220µF ±20%, 6.3V, 25m Ω POSCAP/KO-CAP Kemet T520V227M006ASE025 Sanyo 6TPE220M          |
-| C9, C11, C18  |     3 | 1µF ±10%, 10V, X5R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X5R1A105K  |
-| C10, C14, C17 |     3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
-| C12           |     1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1C224K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, capacitor (1812) |
+| C2, C3 | 2 | 10µF ±10%, 25V X7R ceramic capacitors (1812) TDK C4532X7R1E106K |
+| C4, C6 | 0 | Not installed, D-size capacitors |
+| C5 | 1 | 150µF ±20%, 6.3V, 25m Ω POSCAP/KO-CAP Kemet T520D157M006ASE025 Sanyo 6TPE150M |
+| C7 | 1 | 220µF ±20%, 6.3V, 25m Ω POSCAP/KO-CAP Kemet T520V227M006ASE025 Sanyo 6TPE220M |
+| C9, C11, C18 | 3 | 1µF ±10%, 10V, X5R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X5R1A105K |
+| C10, C14, C17 | 3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| C12 | 1 | 0.22µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71E224K TDK C1608X7R1C224K |
 
 ## MAXIM
 
@@ -30,24 +30,24 @@ The MAX1533 also has an internal fixed 3.3V and 5V linear regulator capable of s
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1533EVKIT | 0°C to +70°C | 32 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1533EVKIT | 0°C to +70°C | 32 Thin QFN |
 
 ## Component List
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                             |
-|-----------------------|-------|-----------------------------------------------------------------------------------------|
-| C13                   |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K TDK C1608X7R1H223K |
-| C15, C19              |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M TDK C2012X5R0J106M  |
-| C16                   |     0 | Not installed, capacitor (0805)                                                         |
-| C23                   |     1 | 4.7µF ±10%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E475K                         |
-| C24, C25              |     0 | Not installed, capacitors (0603)                                                        |
-| D1, D2                |     2 | 2A, 30V, SMA Schottky diodes Central Semiconductor CMSH2-40M Diodes Inc. B230A          |
-| D3                    |     1 | 100mA, 30V, dual Schottky diode, common anode, SOT23 Central Semiconductor CMPSH-3A     |
-| JU1-JU6               |     6 | 3-pin headers, 0.1in center                                                             |
-| JU8                   |     1 | 6-pin header, 2x3, 0.1in center                                                         |
-| JU9, JU10, JU12, JU14 |     0 | Not installed, 2-pin jumpers (0603)                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H223K TDK C1608X7R1H223K |
+| C15, C19 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M TDK C2012X5R0J106M |
+| C16 | 0 | Not installed, capacitor (0805) |
+| C23 | 1 | 4.7µF ±10%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E475K |
+| C24, C25 | 0 | Not installed, capacitors (0603) |
+| D1, D2 | 2 | 2A, 30V, SMA Schottky diodes Central Semiconductor CMSH2-40M Diodes Inc. B230A |
+| D3 | 1 | 100mA, 30V, dual Schottky diode, common anode, SOT23 Central Semiconductor CMPSH-3A |
+| JU1-JU6 | 6 | 3-pin headers, 0.1in center |
+| JU8 | 1 | 6-pin header, 2x3, 0.1in center |
+| JU9, JU10, JU12, JU14 | 0 | Not installed, 2-pin jumpers (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -67,19 +67,19 @@ WIXVW
 
 ## Component List (continued)
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                                     |
-|----------------------|-------|-------------------------------------------------------------------------------------------------|
-| L1, L2               |     2 | 5.8µH, 8.6A, 16.2m Ω inductors Sumida CDRH127/LD-5R8NC                                          |
-| N1, N3               |     2 | 8.4A, 30V n-channel MOSFETs, SO-8 Fairchild FDS6612A                                            |
-| N2, N4               |     2 | 13A, 30V n-channel MOSFETs, SO-8 Fairchild FDS6670A                                             |
-| R1, R2               |     2 | 0.01 Ω ±1%, 0.5W sense resistor (2010) IRC LRC-LRF2010-01-R010-F Vishay Dale WSL2010 0.010 1.0% |
-| R3                   |     1 | 20 Ω ±5% resistor (0603)                                                                        |
-| R4-R12, R16, R19-R24 |     0 | Not installed, resistors (0603)                                                                 |
-| R14                  |     1 | 100k Ω ±5% resistor (0603)                                                                      |
-| R15                  |     0 | Not installed, resistor (1206)                                                                  |
-| U1                   |     1 | MAX1533ETJ, 32-pin thin QFN (5mm x 5mm)                                                         |
-| None                 |     1 | MAX1533 EV Kit PC board                                                                         |
-| None                 |     7 | Shunts                                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 5.8µH, 8.6A, 16.2m Ω inductors Sumida CDRH127/LD-5R8NC |
+| N1, N3 | 2 | 8.4A, 30V n-channel MOSFETs, SO-8 Fairchild FDS6612A |
+| N2, N4 | 2 | 13A, 30V n-channel MOSFETs, SO-8 Fairchild FDS6670A |
+| R1, R2 | 2 | 0.01 Ω ±1%, 0.5W sense resistor (2010) IRC LRC-LRF2010-01-R010-F Vishay Dale WSL2010 0.010 1.0% |
+| R3 | 1 | 20 Ω ±5% resistor (0603) |
+| R4-R12, R16, R19-R24 | 0 | Not installed, resistors (0603) |
+| R14 | 1 | 100k Ω ±5% resistor (0603) |
+| R15 | 0 | Not installed, resistor (1206) |
+| U1 | 1 | MAX1533ETJ, 32-pin thin QFN (5mm x 5mm) |
+| None | 1 | MAX1533 EV Kit PC board |
+| None | 7 | Shunts |
 
 ## Quick Start
 
@@ -116,18 +116,18 @@ JU6 = 1-2 (3.3V main output enabled)
 
 ## Component Suppliers
 
-| SUPPLIER                              | PHONE        | FAX          | WEBSITE               |
-|---------------------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor                 | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Incorporated                   | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fairchild Semiconductor               | 888-522-5372 | -            | www.fairchildsemi.com |
-| IRC (International Resistive Company) | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Kemet                                 | 864-963-6300 | 864-963-6322 | www.kermit.com        |
-| Murata                                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Sanyo                                 | 619-661-6835 | 619-661-1055 | www.sanyodevice.com   |
-| Sumida                                | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| TDK                                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay                                | 402-564-3131 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | - | www.fairchildsemi.com |
+| IRC (International Resistive Company) | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kermit.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sanyo | 619-661-6835 | 619-661-1055 | www.sanyodevice.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | 402-564-3131 | 402-563-6296 | www.vishay.com |
 
 Note: Indicate that you are using the MAX1533 when contacting these suppliers.
 
@@ -137,20 +137,20 @@ Note: Indicate that you are using the MAX1533 when contacting these suppliers.
 
 Table 1. Jumper Selection
 
-| FUNCTION   | JUMPER   | JUMPER POSITON   | DESCRIPTION                                                              |
-|------------|----------|------------------|--------------------------------------------------------------------------|
-| OVP        | JU1      | 1-2*             | Disables overvoltage protection                                          |
-| OVP        | JU1      | 2-3              | Enables overvoltage protection                                           |
-| SHDN       | JU2      | 1-2*             | Enables the MAX1533                                                      |
-| SHDN       | JU2      | 2-3              | Places the MAX1533 in shutdown                                           |
-| UVP        | JU3      | 1-2*             | Disables undervoltage protection                                         |
-| UVP        | JU3      | 2-3              | Enables undervoltage protection                                          |
-| SKIP       | JU4      | 1-2*             | Places the MAX1533 in low-noise forced-PWM mode                          |
-| SKIP       | JU4      | 2-3              | Places the MAX1533 in high-efficiency pulse-skipping mode at light loads |
-| ON5        | JU5      | 1-2*             | Enables the 5V main output                                               |
-| ON5        | JU5      | 2-3              | Disables the 5V main output                                              |
-| ON3        | JU6      | 1-2*             | Enables the 3.3V main output                                             |
-| ON3        | JU6      | 2-3              | Disables the 3.3V main output                                            |
+| FUNCTION | JUMPER | JUMPER POSITON | DESCRIPTION |
+| - | - | - | - |
+| OVP | JU1 | 1-2* | Disables overvoltage protection |
+| OVP | JU1 | 2-3 | Enables overvoltage protection |
+| SHDN | JU2 | 1-2* | Enables the MAX1533 |
+| SHDN | JU2 | 2-3 | Places the MAX1533 in shutdown |
+| UVP | JU3 | 1-2* | Disables undervoltage protection |
+| UVP | JU3 | 2-3 | Enables undervoltage protection |
+| SKIP | JU4 | 1-2* | Places the MAX1533 in low-noise forced-PWM mode |
+| SKIP | JU4 | 2-3 | Places the MAX1533 in high-efficiency pulse-skipping mode at light loads |
+| ON5 | JU5 | 1-2* | Enables the 5V main output |
+| ON5 | JU5 | 2-3 | Disables the 5V main output |
+| ON3 | JU6 | 1-2* | Enables the 3.3V main output |
+| ON3 | JU6 | 2-3 | Disables the 3.3V main output |
 
 ## Detailed Description
 
@@ -186,11 +186,11 @@ The MAX1533 operates at 200kHz/300kHz/500kHz switching frequency. The EV kit is 
 
 Table 2. Frequency Selection
 
-| FREQUENCY (kHz)   | FSEL (JU8)   |
-|-------------------|--------------|
-| 200               | GND (1-2)    |
-| 300*              | REF (3-4)    |
-| 500               | V CC (5-6)   |
+| FREQUENCY (kHz) | FSEL (JU8) |
+| - | - |
+| 200 | GND (1-2) |
+| 300* | REF (3-4) |
+| 500 | V CC (5-6) |
 
 * Default position.
 

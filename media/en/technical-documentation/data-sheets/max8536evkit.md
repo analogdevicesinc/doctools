@@ -7,14 +7,14 @@ During startup, the EV kit monitors the voltage difference between a power suppl
 
 The OVP and UVP thresholds are adjustable and can be disabled. The UVP threshold is set to 2.9V, and the OVP threshold is set to 5.75V. A FAULT signal output is provided for circuit monitoring.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K or Taiyo Yuden UMK107B103KZ |
-| C2            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107BJ104KA or TDK C1608X7R1H104K |
-| C3            |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K                                |
-| C4, C5        |     0 | Not installed, ceramic capacitors (0805)                                                     |
-| JU1           |     1 | 3-pin header                                                                                 |
-| N1, N2        |     2 | 30V, 80A, n-channel MOSFETs (D 2 -PAK) Fairchild FDB8030L                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K or Taiyo Yuden UMK107B103KZ |
+| C2 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Taiyo Yuden UMK107BJ104KA or TDK C1608X7R1H104K |
+| C3 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K |
+| C4, C5 | 0 | Not installed, ceramic capacitors (0805) |
+| JU1 | 1 | 3-pin header |
+| N1, N2 | 2 | 30V, 80A, n-channel MOSFETs (D 2 -PAK) Fairchild FDB8030L |
 
 <!-- image -->
 
@@ -34,25 +34,25 @@ The OVP and UVP thresholds are adjustable and can be disabled. The UVP threshold
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8536EVKIT | EV Kit |
 
 ## Component List
 
-| DESIGNATION                    |   QTY | DESCRIPTION                         |
-|--------------------------------|-------|-------------------------------------|
-| PS_OUT+, PS_OUT-, VBUS+, VBUS- |     4 | Noninsulated banana jack connectors |
-| R1                             |     1 | 10 Ω ±5% resistor (0805)            |
-| R2                             |     1 | 51k Ω ±5% resistor (0805)           |
-| R3                             |     1 | 13.3k Ω ±1% resistor (0805)         |
-| R4, R6                         |     2 | 10k Ω ±1% resistors (0805)          |
-| R5                             |     1 | 35.7k Ω ±1% resistor (0805)         |
-| R7                             |     1 | 24.9k Ω ±1% resistor (0805)         |
-| TP1                            |     1 | PC test point, red                  |
-| U1                             |     1 | MAX8536EUA (8-pin µMAX)             |
-| -                              |     1 | Shunt (JU1)                         |
-| -                              |     1 | PCB: MAX8536 EVALUATION KIT         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| PS_OUT+, PS_OUT-, VBUS+, VBUS- | 4 | Noninsulated banana jack connectors |
+| R1 | 1 | 10 Ω ±5% resistor (0805) |
+| R2 | 1 | 51k Ω ±5% resistor (0805) |
+| R3 | 1 | 13.3k Ω ±1% resistor (0805) |
+| R4, R6 | 2 | 10k Ω ±1% resistors (0805) |
+| R5 | 1 | 35.7k Ω ±1% resistor (0805) |
+| R7 | 1 | 24.9k Ω ±1% resistor (0805) |
+| TP1 | 1 | PC test point, red |
+| U1 | 1 | MAX8536EUA (8-pin µMAX) |
+| - | 1 | Shunt (JU1) |
+| - | 1 | PCB: MAX8536 EVALUATION KIT |
 
 1
 
@@ -60,11 +60,11 @@ The OVP and UVP thresholds are adjustable and can be disabled. The UVP threshold
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Fairchild Semiconductor | 888-522-5372 | www.fairchild.com     |
-| Taiyo Yuden             | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchild.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8536 when contacting these component suppliers.
 
@@ -124,11 +124,11 @@ The EV kit UVP threshold is programmed to 2.9V with external resistors R3 and R4
 
 ## Table 1. Jumper JU1
 
-| SHUNT POSITION   | TIMER PIN                                  | EV KIT FUNCTION                                               |
-|------------------|--------------------------------------------|---------------------------------------------------------------|
-| 1-2              | Connected to ground through R7             | Normal operation. Charge-pump frequency programmed to 250kHz. |
-| 2-3              | Connected to ground                        | Shutdown mode                                                 |
-| Not Installed    | Floating (connected to the TIMER PCB pad*) | Normal operation. Charge-pump frequency defaults to 500kHz.   |
+| SHUNT POSITION | TIMER PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to ground through R7 | Normal operation. Charge-pump frequency programmed to 250kHz. |
+| 2-3 | Connected to ground | Shutdown mode |
+| Not Installed | Floating (connected to the TIMER PCB pad*) | Normal operation. Charge-pump frequency defaults to 500kHz. |
 
 <!-- image -->
 
@@ -160,12 +160,12 @@ The IC controller detects reverse current during normal operation by monitoring 
 
 Table 2. MAX8356 Fault States
 
-| FAULT STATE                | CONDITIONS                                            | MOSFETs   | FAULT OUTPUT   | LATCHING   |
-|----------------------------|-------------------------------------------------------|-----------|----------------|------------|
-| Undervoltage Lockout       | PS_OUT+ < 2.7V (typ)                                  | Off       | VBUS+          | No         |
-| Undervoltage Protection    | PS_OUT+ < 2.9V                                        | Off       | Low            | No         |
-| Overvoltage Protection     | VBUS+ > 5.75V and PS_OUT+ > (VBUS+) + 0.01V           | Off       | Low            | Yes        |
-| Reverse-Current Protection | PS_OUT+ < (VBUS+) - 0.03V and MOSFETs ON for t > 0.5s | Off       | Low            | Yes        |
+| FAULT STATE | CONDITIONS | MOSFETs | FAULT OUTPUT | LATCHING |
+| - | - | - | - | - |
+| Undervoltage Lockout | PS_OUT+ < 2.7V (typ) | Off | VBUS+ | No |
+| Undervoltage Protection | PS_OUT+ < 2.9V | Off | Low | No |
+| Overvoltage Protection | VBUS+ > 5.75V and PS_OUT+ > (VBUS+) + 0.01V | Off | Low | Yes |
+| Reverse-Current Protection | PS_OUT+ < (VBUS+) - 0.03V and MOSFETs ON for t > 0.5s | Off | Low | Yes |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -215,10 +215,10 @@ Figure 5. MAX8536 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                         | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------|-----------------|
-|                 0 | 3/03            | Initial release                                     | -               |
-|                 1 | 2/12            | Changed N1/N2 part number from FDB7045L to FDB8030L | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/03 | Initial release | - |
+| 1 | 2/12 | Changed N1/N2 part number from FDB7045L to FDB8030L | 1 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

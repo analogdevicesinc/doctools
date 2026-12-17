@@ -3,12 +3,12 @@
 
 The MAX4366 evaluation kit (EV kit) is a fully assembled and tested circuit board that uses the MAX4366 bridged amplifier to drive speakers or headsets in portable audio applications. The MAX4366 EV kit operates from a 2.3V to 5.5V DC power supply and is capable of delivering 330mW into a 32 Ω load or 200mW into a 16 Ω load. The closed-loop gain of the MAX4366 is set to 2V/V with external resistors. The MAX4367/MAX4368 bridged amplifiers with internal fixed gains can be evaluated on the MAX4366 EV kit. Contact Maxim to obtain samples. The Selector Guide provides the complete part  numbers for the amplifiers that can be evaluated on the MAX4366 EV kit.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106KT or Taiyo Yuden JMK316BJ106KL |
-| C2            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104KT or Taiyo Yuden EMK107BJ104KA |
-| C3            |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105KA                         |
-| C4            |     1 | 0.33µF ±10%, 35V tantalum capacitor (A) Kemet T494A334K035AS                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (1206) TDK C3216X5R0J106KT or Taiyo Yuden JMK316BJ106KL |
+| C2 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104KT or Taiyo Yuden EMK107BJ104KA |
+| C3 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105KA |
+| C4 | 1 | 0.33µF ±10%, 35V tantalum capacitor (A) Kemet T494A334K035AS |
 
 <!-- image -->
 
@@ -24,33 +24,33 @@ The MAX4366 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4366EVKIT | 0°C to +70°C | 8 SOT23      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4366EVKIT | 0°C to +70°C | 8 SOT23 |
 
 ## Selector Guide
 
-| PART    | GAIN     |
-|---------|----------|
+| PART | GAIN |
+| - | - |
 | MAX4366 | External |
-| MAX4367 | 2V/V     |
-| MAX4368 | 3V/V     |
+| MAX4367 | 2V/V |
+| MAX4368 | 3V/V |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                             |
-|---------------|-------|-----------------------------------------|
-| C5            |     0 | Not installed (0603)                    |
-| R1, R2        |     2 | 20k Ω ±1% resistors (0603)              |
-| R3            |     1 | 100k Ω ±5% resistor (0603)              |
-| J1            |     1 | Right-angle PC-mount phono jack (white) |
-| J2            |     1 | 2-position terminal block               |
-| JU1           |     1 | 3-pin header                            |
-| U1            |     1 | MAX4366, 8-pin SOT23                    |
-| None          |     1 | Shunt (JU1)                             |
-| None          |     1 | MAX4366 PC board                        |
-| None          |     1 | MAX4366 data sheet                      |
-| None          |     1 | MAX4366 EV kit data sheet               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 0 | Not installed (0603) |
+| R1, R2 | 2 | 20k Ω ±1% resistors (0603) |
+| R3 | 1 | 100k Ω ±5% resistor (0603) |
+| J1 | 1 | Right-angle PC-mount phono jack (white) |
+| J2 | 1 | 2-position terminal block |
+| JU1 | 1 | 3-pin header |
+| U1 | 1 | MAX4366, 8-pin SOT23 |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX4366 PC board |
+| None | 1 | MAX4366 data sheet |
+| None | 1 | MAX4366 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -62,11 +62,11 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Kemet       | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4498 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4498 | www.component.tdk.com |
 
 Note: Please indicate you are using the MAX4366 when contacting these component suppliers.
 
@@ -110,11 +110,11 @@ Jumper JU1 controls the shutdown pin (SHDN) on the MAX4366. The shutdown functio
 
 ## Table 1. Jumper JU1 Configuration
 
-| SHUNT POSITION   | SHDN PIN                               | FUNCTION                                                  |
-|------------------|----------------------------------------|-----------------------------------------------------------|
-| 1 and 2          | Connected to VCC                       | Shutdown mode                                             |
-| 2 and 3          | Connected to GND                       | EV kit enabled                                            |
-| None*            | Connect an external source to SHDN pad | SHDN driven by external source. (SHDN pin is active high) |
+| SHUNT POSITION | SHDN PIN | FUNCTION |
+| - | - | - |
+| 1 and 2 | Connected to VCC | Shutdown mode |
+| 2 and 3 | Connected to GND | EV kit enabled |
+| None* | Connect an external source to SHDN pad | SHDN driven by external source. (SHDN pin is active high) |
 
 ## Level Shifting
 

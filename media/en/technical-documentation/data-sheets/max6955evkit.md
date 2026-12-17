@@ -5,14 +5,14 @@ The MAX6955 evaluation kit (EV kit) is designed to evaluate the MAX6955 light-em
 
 Order the MAX6955EVKIT for comprehensive evaluation of the MAX6955 using a PC with an available parallel port.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| C1            |     1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J226M                  |
-| C2            |     1 | 12pF ±5%, 50V COG ceramic capacitor (0603) TDK C1608COG1H120JT                   |
-| C3, C5        |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104KT                |
-| C4, C6        |     2 | 1µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A105M                   |
-| D1-D8         |     8 | 0.54in dual 14-segment alphanumeric LEDs Lumex LDD-F5406RI Fairchild MDA6140C    |
-| D9-D12        |     4 | Zener diodes, Vz = 5.1V (3-pin SOT23), top mark: KZ2 or Z2 Diodes Inc. BZX84C5V1 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J226M |
+| C2 | 1 | 12pF ±5%, 50V COG ceramic capacitor (0603) TDK C1608COG1H120JT |
+| C3, C5 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104KT |
+| C4, C6 | 2 | 1µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A105M |
+| D1-D8 | 8 | 0.54in dual 14-segment alphanumeric LEDs Lumex LDD-F5406RI Fairchild MDA6140C |
+| D9-D12 | 4 | Zener diodes, Vz = 5.1V (3-pin SOT23), top mark: KZ2 or Z2 Diodes Inc. BZX84C5V1 |
 
 <!-- image -->
 
@@ -26,35 +26,35 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX6955EVKIT | 0°C to +70°C | 36 SSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX6955EVKIT | 0°C to +70°C | 36 SSOP |
 
 ## MAX6955 EV Kit Files
 
-| PROGRAM      | DESCRIPTION                            |
-|--------------|----------------------------------------|
-| INSTALL.EXE  | Installs the EV kit software           |
-| MAX6955.EXE  | Application program                    |
-| HELPFILE.HTM | MAX6955 EV kit Helpfile                |
+| PROGRAM | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit software |
+| MAX6955.EXE | Application program |
+| HELPFILE.HTM | MAX6955 EV kit Helpfile |
 | PORT95NT.EXE | SST's freeware DLPortIO driver package |
-| UNINST.INI   | Uninstalls the EV kit software         |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                              |
-|-------------------------|-------|------------------------------------------------------------------------------------------|
-| J1                      |     1 | Male DB-25 right-angle plug                                                              |
-| J2, J3                  |     2 | 20-pin dual-row 2 x 10 headers                                                           |
-| JU1-JU4                 |     4 | 5-pin headers                                                                            |
-| N1, N2                  |     2 | N-channel MOSFETs (3-pin SOT23), top mark: 702 Central Semiconductor 2N7002              |
-| Q1, Q2                  |     2 | Bipolar junction transistors (3-pin SOT23), top mark: C1A Central Semiconductor CMPT3904 |
-| R1, R5                  |     2 | 100k Ω ±5% resistors (1206)                                                              |
-| R2, R6                  |     2 | 13k Ω ±5% resistors (1206)                                                               |
-| R3, R4, R7-R10, R13-R22 |    16 | 47k Ω ±5% resistors (1206)                                                               |
-| R11, R12                |     2 | 100k Ω ± 1% resistors (1206)                                                             |
-| U1, U2                  |     2 | MAX6955AAX (36-pin SSOP)                                                                 |
-| None                    |     4 | Shunts                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Male DB-25 right-angle plug |
+| J2, J3 | 2 | 20-pin dual-row 2 x 10 headers |
+| JU1-JU4 | 4 | 5-pin headers |
+| N1, N2 | 2 | N-channel MOSFETs (3-pin SOT23), top mark: 702 Central Semiconductor 2N7002 |
+| Q1, Q2 | 2 | Bipolar junction transistors (3-pin SOT23), top mark: C1A Central Semiconductor CMPT3904 |
+| R1, R5 | 2 | 100k Ω ±5% resistors (1206) |
+| R2, R6 | 2 | 13k Ω ±5% resistors (1206) |
+| R3, R4, R7-R10, R13-R22 | 16 | 47k Ω ±5% resistors (1206) |
+| R11, R12 | 2 | 100k Ω ± 1% resistors (1206) |
+| U1, U2 | 2 | MAX6955AAX (36-pin SSOP) |
+| None | 4 | Shunts |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -70,14 +70,14 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER                        | PHONE        | WEBSITE               |
-|---------------------------------|--------------|-----------------------|
-| Central Semiconductor           | 631-435-1110 | www.centralsemi.com   |
-| Diodes Inc.                     | 805-446-4800 | www.diodes.com        |
-| Fairchild Semiconductor         | 888-522-5372 | www.fairchildsemi.com |
-| Lumex, Inc.                     | 800-278-5666 | www.lumex.com         |
-| Scientific Software Tools, Inc. | 610-891-1640 | www.sstnet.com        |
-| TDK                             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Lumex, Inc. | 800-278-5666 | www.lumex.com |
+| Scientific Software Tools, Inc. | 610-891-1640 | www.sstnet.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 ## Quick Start
 
@@ -190,25 +190,25 @@ An OSC pad for U1 is provided for external clock operation and an OSC\_OUT pad f
 
 Table 1. U1 Address Selection for Jumpers JU1 and JU2
 
-| JUMPER POSITION   | JUMPER POSITION   | DEVICE ADDRESS   | DEVICE ADDRESS   |
-|-------------------|-------------------|------------------|------------------|
-| JU1               | JU2               | (Write)          | (Read)           |
-| 1-2               | 1-2               | 0xDE             | 0xDF             |
-| 1-3               | 1-2               | 0xDA             | 0xDB             |
-| 1-4               | 1-2               | 0xDC             | 0xDD             |
-| 1-5               | 1-2               | 0xD8             | 0xD9             |
-| 1-2               | 1-3               | 0xCE             | 0xCF             |
-| 1-3*              | 1-3*              | 0xCA*            | 0xCB*            |
-| 1-4               | 1-3               | 0xCC             | 0xCD             |
-| 1-5               | 1-3               | 0xC8             | 0xC9             |
-| 1-2               | 1-4               | 0xD6             | 0xD7             |
-| 1-3               | 1-4               | 0xD2             | 0xD3             |
-| 1-4               | 1-4               | 0xD4             | 0xD5             |
-| 1-5               | 1-4               | 0xD0             | 0xD1             |
-| 1-2               | 1-5               | 0xC6             | 0xC7             |
-| 1-3               | 1-5               | 0xC2             | 0xC3             |
-| 1-4               | 1-5               | 0xC4             | 0xC5             |
-| 1-5               | 1-5               | 0xC0             | 0xC1             |
+| JUMPER POSITION | JUMPER POSITION | DEVICE ADDRESS | DEVICE ADDRESS |
+| - | - | - | - |
+| JU1 | JU2 | (Write) | (Read) |
+| 1-2 | 1-2 | 0xDE | 0xDF |
+| 1-3 | 1-2 | 0xDA | 0xDB |
+| 1-4 | 1-2 | 0xDC | 0xDD |
+| 1-5 | 1-2 | 0xD8 | 0xD9 |
+| 1-2 | 1-3 | 0xCE | 0xCF |
+| 1-3* | 1-3* | 0xCA* | 0xCB* |
+| 1-4 | 1-3 | 0xCC | 0xCD |
+| 1-5 | 1-3 | 0xC8 | 0xC9 |
+| 1-2 | 1-4 | 0xD6 | 0xD7 |
+| 1-3 | 1-4 | 0xD2 | 0xD3 |
+| 1-4 | 1-4 | 0xD4 | 0xD5 |
+| 1-5 | 1-4 | 0xD0 | 0xD1 |
+| 1-2 | 1-5 | 0xC6 | 0xC7 |
+| 1-3 | 1-5 | 0xC2 | 0xC3 |
+| 1-4 | 1-5 | 0xC4 | 0xC5 |
+| 1-5 | 1-5 | 0xC0 | 0xC1 |
 
 *Default for U1.
 
@@ -224,25 +224,25 @@ The MAX6955 EV kit utilizes the PC's parallel port to generate a 2-wire interfac
 
 Table 2. U2 Address Selection for Jumpers JU3 and JU4
 
-| JUMPER POSITION   | JUMPER POSITION   | DEVICE ADDRESS   | DEVICE ADDRESS   |
-|-------------------|-------------------|------------------|------------------|
-| JU3               | JU4               | (Write)          | (Read)           |
-| 1-2               | 1-2               | 0xDE             | 0xDF             |
-| 1-3               | 1-2               | 0xDA             | 0xDB             |
-| 1-4               | 1-2               | 0xDC             | 0xDD             |
-| 1-5               | 1-2               | 0xD8             | 0xD9             |
-| 1-2               | 1-3               | 0xCE             | 0xCF             |
-| 1-3               | 1-3               | 0xCA             | 0xCB             |
-| 1-4               | 1-3               | 0xCC             | 0xCD             |
-| 1-5               | 1-3               | 0xC8             | 0xC9             |
-| 1-2               | 1-4               | 0xD6             | 0xD7             |
-| 1-3               | 1-4               | 0xD2             | 0xD3             |
-| 1-4               | 1-4               | 0xD4             | 0xD5             |
-| 1-5               | 1-4               | 0xD0             | 0xD1             |
-| 1-2               | 1-5               | 0xC6             | 0xC7             |
-| 1-3               | 1-5               | 0xC2             | 0xC3             |
-| 1-4               | 1-5               | 0xC4             | 0xC5             |
-| 1-5*              | 1-5*              | 0xC0*            | 0xC1*            |
+| JUMPER POSITION | JUMPER POSITION | DEVICE ADDRESS | DEVICE ADDRESS |
+| - | - | - | - |
+| JU3 | JU4 | (Write) | (Read) |
+| 1-2 | 1-2 | 0xDE | 0xDF |
+| 1-3 | 1-2 | 0xDA | 0xDB |
+| 1-4 | 1-2 | 0xDC | 0xDD |
+| 1-5 | 1-2 | 0xD8 | 0xD9 |
+| 1-2 | 1-3 | 0xCE | 0xCF |
+| 1-3 | 1-3 | 0xCA | 0xCB |
+| 1-4 | 1-3 | 0xCC | 0xCD |
+| 1-5 | 1-3 | 0xC8 | 0xC9 |
+| 1-2 | 1-4 | 0xD6 | 0xD7 |
+| 1-3 | 1-4 | 0xD2 | 0xD3 |
+| 1-4 | 1-4 | 0xD4 | 0xD5 |
+| 1-5 | 1-4 | 0xD0 | 0xD1 |
+| 1-2 | 1-5 | 0xC6 | 0xC7 |
+| 1-3 | 1-5 | 0xC2 | 0xC3 |
+| 1-4 | 1-5 | 0xC4 | 0xC5 |
+| 1-5* | 1-5* | 0xC0* | 0xC1* |
 
 *Default for U2.
 

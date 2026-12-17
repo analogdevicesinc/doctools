@@ -21,39 +21,39 @@ The  MAX9601  evaluation  kit  (EV  kit)  is  a  fully  assembled and tested sur
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9601EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                             |   QTY | DESCRIPTION                                                                                |
-|-----------------------------------------|-------|--------------------------------------------------------------------------------------------|
-| C1, C13, C17, C22                       |     4 | 0 I Q 5% resistors (0603)                                                                  |
-| C5, C8, C11, C20                        |     4 | 10 F F Q 10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A106K TDK C3216X7R1A106K   |
-| C6, C9, C12, C19                        |     4 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K  |
-| C7, C10, C18, C21                       |     4 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K TDK C1608X7R1H103K |
-| INA+, INA-, INB+, INB-, QA, QA , QB, QB |     8 | Edge-mount receptacle SMA connectors                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C13, C17, C22 | 4 | 0 I Q 5% resistors (0603) |
+| C5, C8, C11, C20 | 4 | 10 F F Q 10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A106K TDK C3216X7R1A106K |
+| C6, C9, C12, C19 | 4 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K TDK C1608X7R1H104K |
+| C7, C10, C18, C21 | 4 | 0.01 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K TDK C1608X7R1H103K |
+| INA+, INA-, INB+, INB-, QA, QA , QB, QB | 8 | Edge-mount receptacle SMA connectors |
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                  |
-|---------------------------|-------|--------------------------------------------------------------|
-| LEA, LEA , LEB, LEB       |     4 | Test points                                                  |
-| R1, R4, R10, R13          |     4 | 4.53 I Q 1% resistors (0603)                                 |
-| R2, R3, R11, R12          |     4 | 82.5 I Q 1% resistors (0603)                                 |
-| R6, R8, R9, R15, R17, R18 |     6 | 49.9 I Q 1% resistors (0603)                                 |
-| R7, R16                   |     2 | 16.5k I Q 1% resistors (0603)                                |
-| R19-R22, R27-R30          |     8 | 90.9 I Q 1% resistors (0603)                                 |
-| U1                        |     1 | Dual PECL high-speed comparator (20 TSSOP) Maxim MAX9601EUP+ |
-| -                         |     1 | PCB: MAX9601 EVALUATION KIT+                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| LEA, LEA , LEB, LEB | 4 | Test points |
+| R1, R4, R10, R13 | 4 | 4.53 I Q 1% resistors (0603) |
+| R2, R3, R11, R12 | 4 | 82.5 I Q 1% resistors (0603) |
+| R6, R8, R9, R15, R17, R18 | 6 | 49.9 I Q 1% resistors (0603) |
+| R7, R16 | 2 | 16.5k I Q 1% resistors (0603) |
+| R19-R22, R27-R30 | 8 | 90.9 I Q 1% resistors (0603) |
+| U1 | 1 | Dual PECL high-speed comparator (20 TSSOP) Maxim MAX9601EUP+ |
+| - | 1 | PCB: MAX9601 EVALUATION KIT+ |
 
 ## Evaluates:  MAX9601 MAX9601 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9601 when contacting these component suppliers.
 
@@ -124,13 +124,13 @@ The output can also be AC-coupled to the next stage. While  AC-coupling  the  ou
 
 ## Table 1. Latch-Enable Truth Table
 
-| LATCH-ENABLE INPUT   | LATCH-ENABLE INPUT   | OPERATION                                              |
-|----------------------|----------------------|--------------------------------------------------------|
-| LE_                  | LE_                  | OPERATION                                              |
-| 0                    | 1                    | Compare mode (output follows input state)              |
-| 1                    | 0                    | Latch mode (output latches to last known output state) |
-| 0                    | 1                    | Invalid condition (output is in unknown state)         |
-| 1                    | 0                    | Invalid condition (output is in unknown state)         |
+| LATCH-ENABLE INPUT | LATCH-ENABLE INPUT | OPERATION |
+| - | - | - |
+| LE_ | LE_ | OPERATION |
+| 0 | 1 | Compare mode (output follows input state) |
+| 1 | 0 | Latch mode (output latches to last known output state) |
+| 0 | 1 | Invalid condition (output is in unknown state) |
+| 1 | 0 | Invalid condition (output is in unknown state) |
 
 ## Evaluates:  MAX9601 MAX9601 Evaluation Kit
 

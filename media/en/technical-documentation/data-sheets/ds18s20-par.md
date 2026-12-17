@@ -43,11 +43,11 @@ NC - No Connect
 
 ## DETAILED PIN DESCRIPTIONS Table 1
 
-|   PIN | SYMBOL   | DESCRIPTION                                                                                                                                                |
-|-------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | GND      | Ground.                                                                                                                                                    |
-|     2 | DQ       | Data Input/Output pin. Open-drain 1-Wire interface pin. Also provides power to the device when used in parasite power mode (see 'Parasite Power' section.) |
-|     3 | NC       | No Connect. Doesn't connect to internal circuit.                                                                                                           |
+| PIN | SYMBOL | DESCRIPTION |
+| - | - | - |
+| 1 | GND | Ground. |
+| 2 | DQ | Data Input/Output pin. Open-drain 1-Wire interface pin. Also provides power to the device when used in parasite power mode (see 'Parasite Power' section.) |
+| 3 | NC | No Connect. Doesn't connect to internal circuit. |
 
 ## OVERVIEW
 
@@ -83,23 +83,23 @@ Resolutions greater than 9 bits can be calculated using the data from the temper
 
 ## TEMPERATURE REGISTER FORMAT Figure 3
 
-|         | bit 7   | bit 6   | bit 5   | bit 4   | bit 3   | bit 2   | bit 1   | bit 0   |
-|---------|---------|---------|---------|---------|---------|---------|---------|---------|
-| LS Byte | 2 6     | 2 5     | 2 4     | 2 3     | 2 2     | 2 1     | 2 0     | 2 -1    |
-|         | bit 15  | bit 14  | bit 13  | bit 12  | bit 11  | bit 10  | bit 9   | bit 8   |
-| MS Byte | S       | S       | S       | S       | S       | S       | S       | S       |
+|  | bit 7 | bit 6 | bit 5 | bit 4 | bit 3 | bit 2 | bit 1 | bit 0 |
+| - | - | - | - | - | - | - | - | - |
+| LS Byte | 2 6 | 2 5 | 2 4 | 2 3 | 2 2 | 2 1 | 2 0 | 2 -1 |
+|  | bit 15 | bit 14 | bit 13 | bit 12 | bit 11 | bit 10 | bit 9 | bit 8 |
+| MS Byte | S | S | S | S | S | S | S | S |
 
 ## TEMPERATURE/DATA RELATIONSHIP Table 2
 
-| TEMPERATURE   | DIGITAL OUTPUT (Binary)   | DIGITAL OUTPUT (Hex)   |
-|---------------|---------------------------|------------------------|
-| +85.0°C*      | 0000 0000 1010 1010       | 00AAh                  |
-| +25.0°C       | 0000 0000 0011 0010       | 0032h                  |
-| +0.5°C        | 0000 0000 0000 0001       | 0001h                  |
-| 0°C           | 0000 0000 0000 0000       | 0000h                  |
-| -0.5°C        | 1111 1111 1111 1111       | FFFFh                  |
-| -25.0°C       | 1111 1111 1100 1110       | FFCEh                  |
-| -55.0°C       | 1111 1111 1001 0010       | FF92h                  |
+| TEMPERATURE | DIGITAL OUTPUT (Binary) | DIGITAL OUTPUT (Hex) |
+| - | - | - |
+| +85.0°C* | 0000 0000 1010 1010 | 00AAh |
+| +25.0°C | 0000 0000 0011 0010 | 0032h |
+| +0.5°C | 0000 0000 0000 0001 | 0001h |
+| 0°C | 0000 0000 0000 0000 | 0000h |
+| -0.5°C | 1111 1111 1111 1111 | FFFFh |
+| -25.0°C | 1111 1111 1100 1110 | FFCEh |
+| -55.0°C | 1111 1111 1001 0010 | FF92h |
 
 ## OPERATION - ALARM SIGNALING
 
@@ -107,9 +107,9 @@ After the DS18S20-PAR performs a temperature conversion, the temperature value i
 
 ## TH AND TL REGISTER FORMAT Figure 4
 
-| bit 7   | bit 6   | bit 5   | bit 4   | bit 3   | bit 2   | bit 1   | bit 0   |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-| S       | 2 6     | 2 5     | 2 5     | 2 5     | 2 2     | 2 1     | 2 0     |
+| bit 7 | bit 6 | bit 5 | bit 4 | bit 3 | bit 2 | bit 1 | bit 0 |
+| - | - | - | - | - | - | - | - |
+| S | 2 6 | 2 5 | 2 5 | 2 5 | 2 2 | 2 1 | 2 0 |
 
 Only bits 8 through 1 of the temperature register are used in the TH and TL comparison since TH and TL are 8-bit registers.   If  the  result  of  a  temperature  measurement  is  higher  than  TH  or  lower  than  TL,  an alarm condition exists and an alarm flag is set inside the DS18S20-PAR.  This flag is updated after every temperature measurement; therefore, if the alarm condition goes away, the flag will be turned off after the next temperature conversion.
 
@@ -121,9 +121,9 @@ Each DS18S20-PAR contains a unique 64-bit code (see Figure 5) stored in ROM.  Th
 
 ## 64-BIT LASERED ROM CODE Figure 5
 
-| 8-BIT CRC   | 48-BIT SERIAL NUMBER   | 8-BIT FAMILY CODE   | (10h)   |
-|-------------|------------------------|---------------------|---------|
-| MSB         | MSB LSB                | MSB                 | LSB     |
+| 8-BIT CRC | 48-BIT SERIAL NUMBER | 8-BIT FAMILY CODE | (10h) |
+| - | - | - | - |
+| MSB | MSB LSB | MSB | LSB |
 
 ## MEMORY
 
@@ -232,15 +232,15 @@ This command recalls the alarm trigger values (TH and TL) from EEPROM and places
 
 ## DS18S20-PAR FUNCTION COMMAND SET Table 4
 
-| Command                        | Description                                               | Protocol                       | 1-Wire Bus Activity After Command is Issued         | Notes                          |
-|--------------------------------|-----------------------------------------------------------|--------------------------------|-----------------------------------------------------|--------------------------------|
-| TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS                            | TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS                      | TEMPERATURE CONVERSIONCOMMANDS |
-| Convert T                      | Initiates temperature conversion.                         | 44h                            | None                                                | 1                              |
-| MEMORYCOMMANDS                 | MEMORYCOMMANDS                                            | MEMORYCOMMANDS                 | MEMORYCOMMANDS                                      | MEMORYCOMMANDS                 |
-| Read Scratchpad                | Reads the entire scratchpad including the CRC byte.       | BEh                            | DS18S20-PAR transmits up to 9 data bytes to master. | 2                              |
-| Write Scratchpad               | Writes data into scratchpad bytes 2 and 3 (T H and T L ). | 4Eh                            | Master transmits 2 data bytes to DS18S20-PAR.       | 3                              |
-| Copy Scratchpad                | Copies T H and T L data from the scratchpad to EEPROM.    | 48h                            | None                                                | 1                              |
-| Recall E 2                     | Recalls T H and T L data from EEPROM to the scratchpad.   | B8h                            | DS18S20-PAR transmits recall status to master.      |                                |
+| Command | Description | Protocol | 1-Wire Bus Activity After Command is Issued | Notes |
+| - | - | - | - | - |
+| TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS | TEMPERATURE CONVERSIONCOMMANDS |
+| Convert T | Initiates temperature conversion. | 44h | None | 1 |
+| MEMORYCOMMANDS | MEMORYCOMMANDS | MEMORYCOMMANDS | MEMORYCOMMANDS | MEMORYCOMMANDS |
+| Read Scratchpad | Reads the entire scratchpad including the CRC byte. | BEh | DS18S20-PAR transmits up to 9 data bytes to master. | 2 |
+| Write Scratchpad | Writes data into scratchpad bytes 2 and 3 (T H and T L ). | 4Eh | Master transmits 2 data bytes to DS18S20-PAR. | 3 |
+| Copy Scratchpad | Copies T H and T L data from the scratchpad to EEPROM. | 48h | None | 1 |
+| Recall E 2 | Recalls T H and T L data from EEPROM to the scratchpad. | B8h | DS18S20-PAR transmits recall status to master. |  |
 
 ## NOTES:
 
@@ -308,62 +308,62 @@ Figure 13 illustrates that the sum of TINIT, TRC, and TSAMPLE  must be less than
 
 In this example there is only one DS18S20-PAR on the bus.  The master writes to the TH and TL registers in the DS18S20-PAR scratchpad and then reads the scratchpad and recalculates the CRC to verify the data.  The master then copies the scratchpad contents to EEPROM.
 
-| MASTERMODE   | DATA (LSB FIRST)                   | COMMENTS                                                                                                                                                                                                                                                                      |
-|--------------|------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                    |
-| RX           | Presence                           | DS18S20-PAR responds with presence pulse.                                                                                                                                                                                                                                     |
-| TX           | CCh                                | Master issues Skip ROM command.                                                                                                                                                                                                                                               |
-| TX           | 4Eh                                | Master issues Write Scratchpad command.                                                                                                                                                                                                                                       |
-| TX           | 2 data bytes                       | Master sends two data bytes to scratchpad (T H and T L ).                                                                                                                                                                                                                     |
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                    |
-| RX           | Presence                           | DS18S20-PAR responds with presence pulse.                                                                                                                                                                                                                                     |
-| TX           | CCh                                | Master issues Skip ROM command.                                                                                                                                                                                                                                               |
-| TX           | BEh                                | Master issues Read Scratchpad command.                                                                                                                                                                                                                                        |
-| RX           | 9 data bytes                       | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first eight data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                    |
-| RX           | Presence                           | DS18S20-PAR responds with presence pulse.                                                                                                                                                                                                                                     |
-| TX           | CCh                                | Master issues Skip ROM command.                                                                                                                                                                                                                                               |
-| TX           | 48h                                | Master issues Copy Scratchpad command.                                                                                                                                                                                                                                        |
-| TX           | DQ line held high by strong pullup | Master applies strong pullup to DQ for at least 10 ms while copy operation is in progress.                                                                                                                                                                                    |
+| MASTERMODE | DATA (LSB FIRST) | COMMENTS |
+| - | - | - |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS18S20-PAR responds with presence pulse. |
+| TX | CCh | Master issues Skip ROM command. |
+| TX | 4Eh | Master issues Write Scratchpad command. |
+| TX | 2 data bytes | Master sends two data bytes to scratchpad (T H and T L ). |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS18S20-PAR responds with presence pulse. |
+| TX | CCh | Master issues Skip ROM command. |
+| TX | BEh | Master issues Read Scratchpad command. |
+| RX | 9 data bytes | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first eight data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS18S20-PAR responds with presence pulse. |
+| TX | CCh | Master issues Skip ROM command. |
+| TX | 48h | Master issues Copy Scratchpad command. |
+| TX | DQ line held high by strong pullup | Master applies strong pullup to DQ for at least 10 ms while copy operation is in progress. |
 
 ## DS18S20-PAR OPERATION EXAMPLE 2
 
 In this example there are multiple DS18S20-PARs on the bus.  The bus master initiates a temperature conversion in a specific DS18S20-PAR and then reads its scratchpad and recalculates the CRC to verify the data.
 
-| MASTERMODE   | DATA (LSB FIRST)                   | COMMENTS                                                                                                                                                                                                                                                                      |
-|--------------|------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                    |
-| RX           | Presence                           | DS18S20-PARs respond with presence pulse.                                                                                                                                                                                                                                     |
-| TX           | 55h                                | Master issues Match ROM command.                                                                                                                                                                                                                                              |
-| TX           | 64-bit ROMcode                     | Master sends DS18S20-PAR ROMcode.                                                                                                                                                                                                                                             |
-| TX           | 44h                                | Master issues Convert T command.                                                                                                                                                                                                                                              |
-| TX           | DQ line held high by strong pullup | Master applies strong pullup to DQ for the duration of the conversion (t conv ).                                                                                                                                                                                              |
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                    |
-| RX           | Presence                           | DS18S20-PARs respond with presence pulse.                                                                                                                                                                                                                                     |
-| TX           | 55h                                | Master issues Match ROM command.                                                                                                                                                                                                                                              |
-| TX           | 64-bit ROMcode                     | Master sends DS18S20-PAR ROMcode.                                                                                                                                                                                                                                             |
-| TX           | BEh                                | Master issues Read Scratchpad command.                                                                                                                                                                                                                                        |
-| RX           | 9 data bytes                       | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first eight data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
+| MASTERMODE | DATA (LSB FIRST) | COMMENTS |
+| - | - | - |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS18S20-PARs respond with presence pulse. |
+| TX | 55h | Master issues Match ROM command. |
+| TX | 64-bit ROMcode | Master sends DS18S20-PAR ROMcode. |
+| TX | 44h | Master issues Convert T command. |
+| TX | DQ line held high by strong pullup | Master applies strong pullup to DQ for the duration of the conversion (t conv ). |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS18S20-PARs respond with presence pulse. |
+| TX | 55h | Master issues Match ROM command. |
+| TX | 64-bit ROMcode | Master sends DS18S20-PAR ROMcode. |
+| TX | BEh | Master issues Read Scratchpad command. |
+| RX | 9 data bytes | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first eight data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. |
 
 ## DS18S20-PAR OPERATION EXAMPLE 3
 
 In this example there is only one DS18S20-PAR on the bus.  The bus master initiates a temperature conversion then reads the DS18S20-PAR scratchpad and calculates a higher resolution result using the data from the temperature, COUNT REMAIN and COUNT PER °C registers.
 
-| MASTERMODE   | DATA (LSB FIRST)                   | COMMENTS                                                                                                                                                                                                                                                                                                                                                                                             |
-|--------------|------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                                                                                                                                           |
-| TR           | Presence                           | DS18S20-PAR responds with presence pulse.                                                                                                                                                                                                                                                                                                                                                            |
-| TX           | CCh                                | Master issues Skip ROM command.                                                                                                                                                                                                                                                                                                                                                                      |
-| TX           | 44h                                | Master issues Convert T command.                                                                                                                                                                                                                                                                                                                                                                     |
-| TX           | DQ line held high by strong pullup | Master applies strong pullup to DQ for the duration of the conversion (t conv ).                                                                                                                                                                                                                                                                                                                     |
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                                                                                                                                           |
-| RX           | Presence                           | DS18S20-PAR responds with presence pulse.                                                                                                                                                                                                                                                                                                                                                            |
-| TX           | CCh                                | Master issues Skip ROM command.                                                                                                                                                                                                                                                                                                                                                                      |
-| TX           | BEh                                | Master issues Read Scratchpad command.                                                                                                                                                                                                                                                                                                                                                               |
-| RX           | 9 data bytes                       | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first eight data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. The master also calculates the TEMP_READ value and stores the contents of the COUNT REMAIN and COUNT PER °C registers. |
-| TX           | Reset                              | Master issues reset pulse.                                                                                                                                                                                                                                                                                                                                                                           |
-| RX           | Presence                           | DS18S20-PAR responds with presence pulse.                                                                                                                                                                                                                                                                                                                                                            |
-| -            | -                                  | CPU calculates extended resolution temperature using the equation in the OPERATION - MEASURING TEMPERATURE section of this datasheet.                                                                                                                                                                                                                                                                |
+| MASTERMODE | DATA (LSB FIRST) | COMMENTS |
+| - | - | - |
+| TX | Reset | Master issues reset pulse. |
+| TR | Presence | DS18S20-PAR responds with presence pulse. |
+| TX | CCh | Master issues Skip ROM command. |
+| TX | 44h | Master issues Convert T command. |
+| TX | DQ line held high by strong pullup | Master applies strong pullup to DQ for the duration of the conversion (t conv ). |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS18S20-PAR responds with presence pulse. |
+| TX | CCh | Master issues Skip ROM command. |
+| TX | BEh | Master issues Read Scratchpad command. |
+| RX | 9 data bytes | Master reads entire scratchpad including CRC. The master then recalculates the CRC of the first eight data bytes from the scratchpad and compares the calculated CRC with the read CRC (byte 9). If they match, the master continues; if not, the read operation is repeated. The master also calculates the TEMP_READ value and stores the contents of the COUNT REMAIN and COUNT PER °C registers. |
+| TX | Reset | Master issues reset pulse. |
+| RX | Presence | DS18S20-PAR responds with presence pulse. |
+| - | - | CPU calculates extended resolution temperature using the equation in the OPERATION - MEASURING TEMPERATURE section of this datasheet. |
 
 ## ABSOLUTE MAXIMUM RATINGS*
 
@@ -387,17 +387,17 @@ See J-STD-020A Specification
 
 ## DC ELECTRICAL CHARACTERISTICS (-55°C to +100°C; VPU=3.0V to 5.5V)
 
-| PARAMETER             | SYMBOL   | CONDITION       |   MIN | TYP   | MAX   | UNITS   | NOTES   |
-|-----------------------|----------|-----------------|-------|-------|-------|---------|---------|
-| Pullup Supply Voltage | V PU     |                 |   3.0 |       | 5.5   | V       | 1,2     |
-| Thermometer Error     | t ERR    | -10°C to +85°C  |       |       | ±½    | °C      | 3       |
-| Thermometer Error     |          | -55°C to +100°C |       |       | ±2    |         |         |
-| Input Logic Low       | V IL     |                 |  -0.3 |       | +0.8  | V       | 1,4,5   |
-| Input Logic High      | V IH     |                 |   3.0 |       | 5.5   | V       | 1,6     |
-| Sink Current          | I L      | V I/O =0.4V     |   4.0 |       |       | mA      | 1       |
-| Active Current        | I DQA    |                 |       | 1     | 1.5   | mA      | 7       |
-| DQ Input Current      | I DQ     |                 |       | 5     |       | µA      | 8       |
-| Drift                 |          |                 |       | ±0.2  |       | °C      | 9       |
+| PARAMETER | SYMBOL | CONDITION | MIN | TYP | MAX | UNITS | NOTES |
+| - | - | - | - | - | - | - | - |
+| Pullup Supply Voltage | V PU |  | 3.0 |  | 5.5 | V | 1,2 |
+| Thermometer Error | t ERR | -10°C to +85°C |  |  | ±½ | °C | 3 |
+| Thermometer Error |  | -55°C to +100°C |  |  | ±2 |  |  |
+| Input Logic Low | V IL |  | -0.3 |  | +0.8 | V | 1,4,5 |
+| Input Logic High | V IH |  | 3.0 |  | 5.5 | V | 1,6 |
+| Sink Current | I L | V I/O =0.4V | 4.0 |  |  | mA | 1 |
+| Active Current | I DQA |  |  | 1 | 1.5 | mA | 7 |
+| DQ Input Current | I DQ |  |  | 5 |  | µA | 8 |
+| Drift |  |  |  | ±0.2 |  | °C | 9 |
 
 ## NOTES:
 
@@ -415,28 +415,28 @@ See J-STD-020A Specification
 
 (-55°C to +100°C; VPU=3.0V to 5.5V)
 
-| PARAMETER             | SYMB OL   | CONDITION      | MIN   |   TYP |   MAX | UNITS   |
-|-----------------------|-----------|----------------|-------|-------|-------|---------|
-| NV Write Cycle Time   | t wr      |                |       |     2 |    10 | ms      |
-| EEPROM Writes         | N EEWR    | -55°C to +55°C | 50k   |       |       | writes  |
-| EEPROM Data Retention | t EEDR    | -55°C to +55°C | 10    |       |       | years   |
+| PARAMETER | SYMB OL | CONDITION | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| NV Write Cycle Time | t wr |  |  | 2 | 10 | ms |
+| EEPROM Writes | N EEWR | -55°C to +55°C | 50k |  |  | writes |
+| EEPROM Data Retention | t EEDR | -55°C to +55°C | 10 |  |  | years |
 
 ## AC ELECTRICAL CHARACTERISTICS
 
-| PARAMETER                   | SYMBOL   | CONDITION                                         |   MIN | TYP   |   MAX | UNITS   | NOTES   |
-|-----------------------------|----------|---------------------------------------------------|-------|-------|-------|---------|---------|
-| Temperature Conversion Time | t CONV   |                                                   |       |       |   750 | ms      | 1       |
-| Time to Strong Pullup On    | t SPON   | Start Convert T or Copy Scratchpad Command Issued |       |       |    10 | µs      |         |
-| Time Slot                   | t SLOT   |                                                   |    60 |       |   120 | µs      | 1       |
-| Recovery Time               | t REC    |                                                   |     1 |       |       | µs      | 1       |
-| Write 0 Low Time            | r LOW0   |                                                   |    60 |       |   120 | µs      | 1       |
-| Write 1 Low Time            | t LOW1   |                                                   |     1 |       |    15 | µs      | 1       |
-| Read Data Valid             | t RDV    |                                                   |       |       |    15 | µs      | 1       |
-| Reset Time High             | t RSTH   |                                                   |   480 |       |       | µs      | 1       |
-| Reset Time Low              | t RSTL   |                                                   |   480 |       |   960 | µs      | 1,2     |
-| Presence Detect High        | t PDHIGH |                                                   |    15 |       |    60 | µs      | 1       |
-| Presence Detect Low         | t PDLOW  |                                                   |    60 |       |   240 | µs      | 1       |
-| Capacitance                 | C IN/OUT |                                                   |       |       |    25 | pF      |         |
+| PARAMETER | SYMBOL | CONDITION | MIN | TYP | MAX | UNITS | NOTES |
+| - | - | - | - | - | - | - | - |
+| Temperature Conversion Time | t CONV |  |  |  | 750 | ms | 1 |
+| Time to Strong Pullup On | t SPON | Start Convert T or Copy Scratchpad Command Issued |  |  | 10 | µs |  |
+| Time Slot | t SLOT |  | 60 |  | 120 | µs | 1 |
+| Recovery Time | t REC |  | 1 |  |  | µs | 1 |
+| Write 0 Low Time | r LOW0 |  | 60 |  | 120 | µs | 1 |
+| Write 1 Low Time | t LOW1 |  | 1 |  | 15 | µs | 1 |
+| Read Data Valid | t RDV |  |  |  | 15 | µs | 1 |
+| Reset Time High | t RSTH |  | 480 |  |  | µs | 1 |
+| Reset Time Low | t RSTL |  | 480 |  | 960 | µs | 1,2 |
+| Presence Detect High | t PDHIGH |  | 15 |  | 60 | µs | 1 |
+| Presence Detect Low | t PDLOW |  | 60 |  | 240 | µs | 1 |
+| Capacitance | C IN/OUT |  |  |  | 25 | pF |  |
 
 ## NOTES:
 

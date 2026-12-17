@@ -7,27 +7,27 @@ The MAX152 EV kit can be used to evaluate the 5V MAX153 at sample rates to 1Msps
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                  |
-|------------------------|-------|----------------------------------------------|
-| U1                     |     1 | MAX152CPP                                    |
-| U2                     |     1 | 74HCT574                                     |
-| U3                     |     1 | ICM7555CPA                                   |
-| C1, C3, C6, C7, C8     |     5 | 0.1µF ceramic capacitors                     |
-| C2, C4                 |     2 | 10µF 16V radial electrolytic capacitors      |
-| C5                     |     1 | 100pF ceramic capacitor                      |
-| D1-D8                  |     8 | Red LEDs                                     |
-| Q1                     |     1 | ME12N06EL Nihon N-channel logic-level MOSFET |
-| R1                     |     1 | 300 Ω 5% resistor                            |
-| R2, R12                |     2 | 510k Ω 5% resistors                          |
-| R3-R10                 |     8 | 620 Ω 5% resistors                           |
-| R11                    |     1 | 10k Ω 5% resistor                            |
-| J1, J3                 |     2 | 3-pin jumper headers                         |
-| J2, J4, J5, J6, J7, J8 |     6 | 2-pin jumper headers                         |
-| None                   |     8 | Shunts                                       |
-| None                   |     1 | 16-pin ribbon cable connector                |
-| None                   |     1 | 3.50" x 4.00" PC board                       |
-| None                   |     4 | Rubber feet                                  |
-| None                   |     1 | MAX152 data sheet and EV kit manual          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | MAX152CPP |
+| U2 | 1 | 74HCT574 |
+| U3 | 1 | ICM7555CPA |
+| C1, C3, C6, C7, C8 | 5 | 0.1µF ceramic capacitors |
+| C2, C4 | 2 | 10µF 16V radial electrolytic capacitors |
+| C5 | 1 | 100pF ceramic capacitor |
+| D1-D8 | 8 | Red LEDs |
+| Q1 | 1 | ME12N06EL Nihon N-channel logic-level MOSFET |
+| R1 | 1 | 300 Ω 5% resistor |
+| R2, R12 | 2 | 510k Ω 5% resistors |
+| R3-R10 | 8 | 620 Ω 5% resistors |
+| R11 | 1 | 10k Ω 5% resistor |
+| J1, J3 | 2 | 3-pin jumper headers |
+| J2, J4, J5, J6, J7, J8 | 6 | 2-pin jumper headers |
+| None | 8 | Shunts |
+| None | 1 | 16-pin ribbon cable connector |
+| None | 1 | 3.50" x 4.00" PC board |
+| None | 4 | Rubber feet |
+| None | 1 | MAX152 data sheet and EV kit manual |
 
 <!-- image -->
 
@@ -46,9 +46,9 @@ The MAX152 EV kit can be used to evaluate the 5V MAX153 at sample rates to 1Msps
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE   |
-|-----------------|---------------|--------------|
-| MAX152EVKIT-DIP | 0°C to +70°C  | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX152EVKIT-DIP | 0°C to +70°C | Through-Hole |
 
 The MAX152EVKIT may also be used to evaluate the MAX153.    To  receive  a  free  sample  of  the MAX153CPP, call 1-800-998-8800.
 
@@ -91,39 +91,39 @@ The MAX152/MAX153's output is latched and buffered by a 74HCT574 so it can drive
 
 Table 1.  Jumper Functions
 
-| JUMPER   | CONNECTION   | FUNCTION                                                        |
-|----------|--------------|-----------------------------------------------------------------|
-| J1       | 1 & 2        | VREF- connected to the drain of Q1                              |
-| J1       | 2 & 3        | VREF- connected to ground                                       |
-| J1       | Open         | Used when connecting a voltage source to the VREF- pad          |
-| J2       | Open         | Used when connecting a voltage source to the VREF+ pad          |
-| J2       | Short        | VREF+ shorted to V DD                                           |
-| J3       | 1 & 2        | CS grounded                                                     |
-| J3       | 2 & 3        | CS driven by the ICM7555                                        |
-| J3       | Open         | Used when an external digital signal is applied to the CS input |
-| J4       | Open         | Used when driving V SS with a negative source (-5V or -3V)      |
-| J4       | Short        | V SS connected to ground                                        |
-| J5       | Open         | MODE pin open (internally pulled low)                           |
-| J5       | Short        | MODE pin connected to V DD                                      |
-| J6       | Open         | ICM7555 circuit disabled                                        |
-| J6       | Short        | ICM7555 circuit enabled                                         |
-| J7       | Open         | LED display disabled                                            |
-| J7       | Short        | LED display enabled                                             |
-| J8       | Open         | Used when an external digital input is applied to the RD input  |
-| J8       | Short        | RD driven by the ICM7555                                        |
+| JUMPER | CONNECTION | FUNCTION |
+| - | - | - |
+| J1 | 1 & 2 | VREF- connected to the drain of Q1 |
+| J1 | 2 & 3 | VREF- connected to ground |
+| J1 | Open | Used when connecting a voltage source to the VREF- pad |
+| J2 | Open | Used when connecting a voltage source to the VREF+ pad |
+| J2 | Short | VREF+ shorted to V DD |
+| J3 | 1 & 2 | CS grounded |
+| J3 | 2 & 3 | CS driven by the ICM7555 |
+| J3 | Open | Used when an external digital signal is applied to the CS input |
+| J4 | Open | Used when driving V SS with a negative source (-5V or -3V) |
+| J4 | Short | V SS connected to ground |
+| J5 | Open | MODE pin open (internally pulled low) |
+| J5 | Short | MODE pin connected to V DD |
+| J6 | Open | ICM7555 circuit disabled |
+| J6 | Short | ICM7555 circuit enabled |
+| J7 | Open | LED display disabled |
+| J7 | Short | LED display enabled |
+| J8 | Open | Used when an external digital input is applied to the RD input |
+| J8 | Short | RD driven by the ICM7555 |
 
 Table 2. Jumper Selection for Free-Running Mode
 
-| JUMPER   | CONNECTION   | FUNCTION                                                       |
-|----------|--------------|----------------------------------------------------------------|
-| J1       | 2 & 3        | VREF- connected to GND                                         |
-| J2       | Short        | VREF+ connected to V DD                                        |
-| J3       | 2 & 3        | CS driven by ICM7555                                           |
-| J4       | Short        | V SS connected to GND. Leave J4 open if a V SS source is used. |
-| J5       | Open         | MODE pin internally pulled low                                 |
-| J6       | Short        | Enable the ICM7555                                             |
-| J7       | Short        | Enable the LED display                                         |
-| J8       | Short        | RD driven by ICM7555                                           |
+| JUMPER | CONNECTION | FUNCTION |
+| - | - | - |
+| J1 | 2 & 3 | VREF- connected to GND |
+| J2 | Short | VREF+ connected to V DD |
+| J3 | 2 & 3 | CS driven by ICM7555 |
+| J4 | Short | V SS connected to GND. Leave J4 open if a V SS source is used. |
+| J5 | Open | MODE pin internally pulled low |
+| J6 | Short | Enable the ICM7555 |
+| J7 | Short | Enable the LED display |
+| J8 | Short | RD driven by ICM7555 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

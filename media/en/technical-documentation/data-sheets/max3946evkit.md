@@ -11,44 +11,44 @@ The MAX3946 evaluation kit (EV kit) is an assembled demonstration board that pro
 
 * EP = Exposed pad.
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                    |
-|-----------------------------|-------|------------------------------------------------|
-| C1-C6, C8, C9, C16, C41     |    10 | 0.01 F F Q 10% ceramic capacitors (0402)       |
-| C7, C10, C12, C14           |     4 | 0.1 F F Q 20% ceramic capacitors (0204)        |
-| C11, C13, C15               |     3 | 10 F F Q 10% ceramic capacitors (0805)         |
-| C17-C20                     |     0 | Not installed                                  |
-| C21, C22                    |     2 | 33pF Q 10% ceramic capacitors (0402)           |
-| C25, C26, C27, C49, C52     |     5 | 0.1 F F Q 10% ceramic capacitors (0402)        |
-| C34, C55                    |     2 | 1 F F Q 10% ceramic capacitors (0603)          |
-| C35, C37, C38               |     3 | 4.7 F F Q 10% ceramic capacitors (0805)        |
-| D6                          |     1 | Green LED                                      |
-| J1, J2                      |     2 | SMA edge-mount connectors                      |
-| J3, J4, TP3, TP7, TP10-TP13 |     8 | Test points                                    |
-| J8                          |     1 | USB connector                                  |
-| JU2                         |     1 | 2 x 6 header, 0.1in centers                    |
-| L1                          |     1 | 22 F H Q 20% inductor Taiyo Yuden CBC3225T220M |
-| L2, L3                      |     2 | 18nH Q 2% inductors (0402)                     |
-| L4, L11, L12                |     3 | Ferrite beads (0402) Murata BLM15GG471         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6, C8, C9, C16, C41 | 10 | 0.01 F F Q 10% ceramic capacitors (0402) |
+| C7, C10, C12, C14 | 4 | 0.1 F F Q 20% ceramic capacitors (0204) |
+| C11, C13, C15 | 3 | 10 F F Q 10% ceramic capacitors (0805) |
+| C17-C20 | 0 | Not installed |
+| C21, C22 | 2 | 33pF Q 10% ceramic capacitors (0402) |
+| C25, C26, C27, C49, C52 | 5 | 0.1 F F Q 10% ceramic capacitors (0402) |
+| C34, C55 | 2 | 1 F F Q 10% ceramic capacitors (0603) |
+| C35, C37, C38 | 3 | 4.7 F F Q 10% ceramic capacitors (0805) |
+| D6 | 1 | Green LED |
+| J1, J2 | 2 | SMA edge-mount connectors |
+| J3, J4, TP3, TP7, TP10-TP13 | 8 | Test points |
+| J8 | 1 | USB connector |
+| JU2 | 1 | 2 x 6 header, 0.1in centers |
+| L1 | 1 | 22 F H Q 20% inductor Taiyo Yuden CBC3225T220M |
+| L2, L3 | 2 | 18nH Q 2% inductors (0402) |
+| L4, L11, L12 | 3 | Ferrite beads (0402) Murata BLM15GG471 |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                               |
-|-------------------------|-------|---------------------------------------------------------------------------|
-| L10, L14, L15, L16      |     4 | 10 F H Q 10% inductors (0603)                                             |
-| R1, R2                  |     2 | 1.00k I Q 1% resistors (0402)                                             |
-| R3                      |     1 | 680 I Q 5% resistor (0402)                                                |
-| R5, R6                  |     2 | 20 I Q 5% resistors (0603)                                                |
-| R7, R8                  |     2 | 100 I Q 5% resistors (0603)                                               |
-| R15, R50                |     2 | 4.7k I Q 5% resistors (0402)                                              |
-| R16, R17                |     2 | 1k I Q 5% resistors (0402)                                                |
-| R18, R52, R55, R66, R73 |     5 | 51 I Q 5% resistors (0402)                                                |
-| R24                     |     1 | 1.5k I Q 5% resistor (0402)                                               |
-| R31, R51, R53           |     3 | 10k I Q 5% resistors (0402)                                               |
-| SW1                     |     1 | SPDT switch                                                               |
-| U1                      |     1 | 1.0625Gbps to 11.3Gbps, SFP+ laser driver (24 TQFN-EP*) Maxim MAX3946ETG+ |
-| U2                      |     1 | Low-noise LDO regulator (8 TDFN-EP*) Maxim MAX8902AATA+                   |
-| U6                      |     0 | User-supplied TOSA                                                        |
-| U10                     |     1 | Microcontroller (28 SO) Microchip PIC16C745-I/SO                          |
-| Y2                      |     1 | 6MHz crystal ECS Inc. ECS-60-32-5PXDN                                     |
-| -                       |     1 | PCB: MAX3946 EVALUATION BOARD, REV A                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L10, L14, L15, L16 | 4 | 10 F H Q 10% inductors (0603) |
+| R1, R2 | 2 | 1.00k I Q 1% resistors (0402) |
+| R3 | 1 | 680 I Q 5% resistor (0402) |
+| R5, R6 | 2 | 20 I Q 5% resistors (0603) |
+| R7, R8 | 2 | 100 I Q 5% resistors (0603) |
+| R15, R50 | 2 | 4.7k I Q 5% resistors (0402) |
+| R16, R17 | 2 | 1k I Q 5% resistors (0402) |
+| R18, R52, R55, R66, R73 | 5 | 51 I Q 5% resistors (0402) |
+| R24 | 1 | 1.5k I Q 5% resistor (0402) |
+| R31, R51, R53 | 3 | 10k I Q 5% resistors (0402) |
+| SW1 | 1 | SPDT switch |
+| U1 | 1 | 1.0625Gbps to 11.3Gbps, SFP+ laser driver (24 TQFN-EP*) Maxim MAX3946ETG+ |
+| U2 | 1 | Low-noise LDO regulator (8 TDFN-EP*) Maxim MAX8902AATA+ |
+| U6 | 0 | User-supplied TOSA |
+| U10 | 1 | Microcontroller (28 SO) Microchip PIC16C745-I/SO |
+| Y2 | 1 | 6MHz crystal ECS Inc. ECS-60-32-5PXDN |
+| - | 1 | PCB: MAX3946 EVALUATION BOARD, REV A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -64,8 +64,8 @@ The MAX3946 evaluation kit (EV kit) is an assembled demonstration board that pro
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3946EVKIT | EV Kit |
 
 ## MAX3946 Evaluation Kit
@@ -193,8 +193,8 @@ Figure 9. MAX3946 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

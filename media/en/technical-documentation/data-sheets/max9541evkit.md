@@ -5,11 +5,11 @@ The MAX9541 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The MAX9541 EV kit can also be used to evaluate the MAX9542, which is similar to the MAX9541 except that it  does not have integrated lowpass filters. To evaluate the MAX9542, request a free sample with the MAX9541 EV  kit  and  replace  U1  with  the  pin-compatible MAX9542 IC.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1-C8, C10    |     9 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K Murata GRM188R71C104K    |
-| C9            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG |
-| C11-C14       |     0 | Not installed, aluminum electrolytic capacitors (10mm x 7.7mm)                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8, C10 | 9 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K Murata GRM188R71C104K |
+| C9 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG |
+| C11-C14 | 0 | Not installed, aluminum electrolytic capacitors (10mm x 7.7mm) |
 
 <!-- image -->
 
@@ -26,28 +26,28 @@ The MAX9541 EV kit can also be used to evaluate the MAX9542, which is similar to
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9541EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                       |   QTY | DESCRIPTION                                              |
-|---------------------------------------------------|-------|----------------------------------------------------------|
-| INPUT0A-INPUT3A, INPUT0B-INPUT3B, OUTPUT0-OUTPUT3 |    12 | 75 Ω BNC PCB-mount connectors                            |
-| JU1, JU2                                          |     2 | 3-pin headers                                            |
-| R1-R12                                            |    12 | 75 Ω ±1% resistors (0603)                                |
-| U1                                                |     1 | Quadruple 2:1 mux amplifiers (16 QSOP) Maxim MAX9541AEE+ |
-| -                                                 |     2 | Shunts (JU1, JU2)                                        |
-| -                                                 |     1 | PCB: MAX9541 Evaluation Kit+                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| INPUT0A-INPUT3A, INPUT0B-INPUT3B, OUTPUT0-OUTPUT3 | 12 | 75 Ω BNC PCB-mount connectors |
+| JU1, JU2 | 2 | 3-pin headers |
+| R1-R12 | 12 | 75 Ω ±1% resistors (0603) |
+| U1 | 1 | Quadruple 2:1 mux amplifiers (16 QSOP) Maxim MAX9541AEE+ |
+| - | 2 | Shunts (JU1, JU2) |
+| - | 1 | PCB: MAX9541 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.co        |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.co |
 
 Note:
 
@@ -100,17 +100,17 @@ The MAX9541 EV kit features 3-pin jumper JU2 to control  the  channel-select inp
 
 ## Table 1. Jumper JU1 Functions ( SHDN )
 
-| SHUNT POSITION   | SHDN PIN         | DEVICE MODE      |
-|------------------|------------------|------------------|
-| 1-2*             | Connected to VDD | Normal operation |
-| 2-3              | Connected to GND | Shutdown mode    |
+| SHUNT POSITION | SHDN PIN | DEVICE MODE |
+| - | - | - |
+| 1-2* | Connected to VDD | Normal operation |
+| 2-3 | Connected to GND | Shutdown mode |
 
 ## Table 2. Jumper JU2 Functions ( A /B)
 
-| SHUNT POSITION   | A /B PIN         | VIDEO SOURCE   |
-|------------------|------------------|----------------|
-| 1-2              | Connected to VDD | Video Input B  |
-| 2-3*             | Connected to GND | Video Input A  |
+| SHUNT POSITION | A /B PIN | VIDEO SOURCE |
+| - | - | - |
+| 1-2 | Connected to VDD | Video Input B |
+| 2-3* | Connected to GND | Video Input A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

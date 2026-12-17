@@ -7,29 +7,29 @@ The MAX3964ETP evaluation kit (EV kit) is a fully assembled electrical demonstra
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                              |
-|-------------------------|-------|------------------------------------------|
-| C1-C4, C8, C10, C20     |     7 | 0.1µF ± 5% ceramic capacitors (0402)     |
-| C5                      |     1 | 0.027µF ± 5% ceramic capacitor (0603)    |
-| C6, C26                 |     2 | 33µF ± 10% tantalum capacitors           |
-| C7, C27                 |     2 | 3.3µF ± 5% ceramic capacitors (1206)     |
-| J1-J6                   |     6 | SMA connectors, edge mount               |
-| JU1                     |     1 | 3-pin + 1-pin header, 0.1in centers      |
-| JU2, JU3                |     2 | 2-pin headers, 0.1in centers             |
-| L1, L2                  |     2 | 1.2µH inductors Coilcraft 1206CS-122XJBC |
-| R1                      |     1 | 1k Ω ± 5% resistor (0402)                |
-| R2-R5, R9, R10          |     6 | Do not install                           |
-| R6                      |     1 | 50k Ω potentiometer                      |
-| R7                      |     1 | 500k Ω potentiometer                     |
-| R8                      |     1 | 100k Ω ± 5% resistor (0402)              |
-| R11, R12                |     2 | 84.5 Ω ± 1% resistors (0402)             |
-| R24, R25                |     2 | 49.9 Ω ± 1% resistors (0402)             |
-| R38                     |     1 | 0 Ω ± 5% resistor (0402)                 |
-| TP1-TP11, VCC, GND, VEE |    14 | Test points Digi-Key 5000K-ND            |
-| U1*                     |     1 | MAX3964ETP                               |
-| Z27-Z30                 |     4 | 0 Ω ± 5% resistors (0402)                |
-| None                    |     1 | MAX3964ETP EV kit circuit board, rev A   |
-| None                    |     1 | MAX3964 data sheet                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C8, C10, C20 | 7 | 0.1µF ± 5% ceramic capacitors (0402) |
+| C5 | 1 | 0.027µF ± 5% ceramic capacitor (0603) |
+| C6, C26 | 2 | 33µF ± 10% tantalum capacitors |
+| C7, C27 | 2 | 3.3µF ± 5% ceramic capacitors (1206) |
+| J1-J6 | 6 | SMA connectors, edge mount |
+| JU1 | 1 | 3-pin + 1-pin header, 0.1in centers |
+| JU2, JU3 | 2 | 2-pin headers, 0.1in centers |
+| L1, L2 | 2 | 1.2µH inductors Coilcraft 1206CS-122XJBC |
+| R1 | 1 | 1k Ω ± 5% resistor (0402) |
+| R2-R5, R9, R10 | 6 | Do not install |
+| R6 | 1 | 50k Ω potentiometer |
+| R7 | 1 | 500k Ω potentiometer |
+| R8 | 1 | 100k Ω ± 5% resistor (0402) |
+| R11, R12 | 2 | 84.5 Ω ± 1% resistors (0402) |
+| R24, R25 | 2 | 49.9 Ω ± 1% resistors (0402) |
+| R38 | 1 | 0 Ω ± 5% resistor (0402) |
+| TP1-TP11, VCC, GND, VEE | 14 | Test points Digi-Key 5000K-ND |
+| U1* | 1 | MAX3964ETP |
+| Z27-Z30 | 4 | 0 Ω ± 5% resistors (0402) |
+| None | 1 | MAX3964ETP EV kit circuit board, rev A |
+| None | 1 | MAX3964 data sheet |
 
 * Note: U1 has an exposed pad, which requires it to be solder attached to the circuit board to ensure proper functionality of the part.
 
@@ -42,18 +42,18 @@ The MAX3964ETP evaluation kit (EV kit) is a fully assembled electrical demonstra
 
 ## Ordering Information
 
-| PART            | TEMP RANGE         | IC PACKAGE   |
-|-----------------|--------------------|--------------|
-| MAX3964ETPEVKIT | -40 ° C to +85 ° C | 20 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3964ETPEVKIT | -40 ° C to +85 ° C | 20 QFN |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-448-1943 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| Murata     | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Murata | 770-436-1300 | 770-436-3030 |
 
 Note: Please indicate that you are using the MAX3964ETP when ordering from these suppliers.
 

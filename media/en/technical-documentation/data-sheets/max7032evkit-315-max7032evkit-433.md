@@ -93,19 +93,19 @@ The MAX7032 EV kit board is fully assembled and tested. Follow the steps below t
 
 ## Table 1. MAX7032 EV Kit Installed Files and Folders
 
-| FILE NAME                | DESCRIPTION                                           |
-|--------------------------|-------------------------------------------------------|
-| ISMRadiosGUISetup.msi    | Application GUI                                       |
-| MaximStyle.dll           | Supporting DLL file for software operation            |
-| MAX4147X_Registers.xml*  | Register definition file for MAX4147X                 |
-| MAX4146X_Registers.xml * | Register definition file for MAX4146X                 |
-| MAX1471_Registers.xml *  | Register definition file for MAX1471                  |
-| MAX7032_Registers.xml    | Register definition file for MAX7032                  |
-| MAX4147X_QuickStart.xml* | Quick start configuration file for MAX4147X           |
-| MAX1471_QuickStart.xml * | Quick start configuration file for MAX1471            |
-| MAX7032_RXQuickStart.xml | Quick start configuration file for MAX7032 receive    |
-| MAX7032_TXQuickStart.xml | Quick start configuration file for MAX7032 transmit   |
-| Firmware                 | Folder for current FW at the time of the GUI download |
+| FILE NAME | DESCRIPTION |
+| - | - |
+| ISMRadiosGUISetup.msi | Application GUI |
+| MaximStyle.dll | Supporting DLL file for software operation |
+| MAX4147X_Registers.xml* | Register definition file for MAX4147X |
+| MAX4146X_Registers.xml * | Register definition file for MAX4146X |
+| MAX1471_Registers.xml * | Register definition file for MAX1471 |
+| MAX7032_Registers.xml | Register definition file for MAX7032 |
+| MAX4147X_QuickStart.xml* | Quick start configuration file for MAX4147X |
+| MAX1471_QuickStart.xml * | Quick start configuration file for MAX1471 |
+| MAX7032_RXQuickStart.xml | Quick start configuration file for MAX7032 receive |
+| MAX7032_TXQuickStart.xml | Quick start configuration file for MAX7032 transmit |
+| Firmware | Folder for current FW at the time of the GUI download |
 
 *Not used in this evaluation, but provided with the common platform.
 
@@ -317,16 +317,16 @@ To  reduce  the  parasitic  inductance,  use  a  solid  ground or  power  plane 
 
 ## Table 2. Jumper Function Table
 
-| JUMPER   | STATE   | FUNCTION                  |
-|----------|---------|---------------------------|
-| JU1      | 1-2*    | 3.3V Operation            |
-| JU1      | 2-3     | 5V Operation              |
-| JU2      | 1-2     | Device enabled            |
-| JU2      | 2-3     | Device asleep             |
-| J2       | NC*     | Enable controlled by FTHR |
-| JU5      | 1-2 *   | FTHR powered              |
-| JU5      | 2-3     | PMOD powered              |
-| JU5      | NC      | External power supply     |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | 1-2* | 3.3V Operation |
+| JU1 | 2-3 | 5V Operation |
+| JU2 | 1-2 | Device enabled |
+| JU2 | 2-3 | Device asleep |
+| J2 | NC* | Enable controlled by FTHR |
+| JU5 | 1-2 * | FTHR powered |
+| JU5 | 2-3 | PMOD powered |
+| JU5 | NC | External power supply |
 
 ## Power Supply
 
@@ -338,22 +338,22 @@ Additional test points and I/O connectors are provided to monitor  the  various 
 
 ## Table 3. Test Points
 
-| TEST POINT   | DESCRIPTION            |
-|--------------|------------------------|
-| DATA         | DATA pin               |
-| RSSI         | RSSI pin               |
-| CLK          | CLKOUT pin             |
-| VDD3         | DVDD, AVDD, PAVDD pins |
-| VHI          | HVIN pin               |
-| GND          | GND                    |
+| TEST POINT | DESCRIPTION |
+| - | - |
+| DATA | DATA pin |
+| RSSI | RSSI pin |
+| CLK | CLKOUT pin |
+| VDD3 | DVDD, AVDD, PAVDD pins |
+| VHI | HVIN pin |
+| GND | GND |
 
 ## Table 4. I/O Connectors
 
-| SIGNAL   | DESCRIPTION             |
-|----------|-------------------------|
-| RFIN     | RF input/output         |
-| H1/H2    | FTHR connections        |
-| JU4      | Optional PMOD connector |
+| SIGNAL | DESCRIPTION |
+| - | - |
+| RFIN | RF input/output |
+| H1/H2 | FTHR connections |
+| JU4 | Optional PMOD connector |
 
 ## Evaluates: MAX7032
 
@@ -505,50 +505,50 @@ Figure 32. Manchester and NRZ Messages
 
 ## Ordering Information
 
-| PART             | TEMP. RANGE    | IC PACKAGE   |
-|------------------|----------------|--------------|
-| MAX7032EVKIT-315 | -40ºC to +85ºC | 32-TQFN      |
-| MAX7032EVKIT-433 | -40ºC to +85ºC | 32-TQFN      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX7032EVKIT-315 | -40ºC to +85ºC | 32-TQFN |
+| MAX7032EVKIT-433 | -40ºC to +85ºC | 32-TQFN |
 
 ## MAX7032 Evaluation Kit
 
 ## MAX7032 EV Kit Bill of Materials
 
-| PART                 |   QTY | DESCRIPTION                                                        |
-|----------------------|-------|--------------------------------------------------------------------|
-| C1, C21, C22, C27    |     4 | 0.01UF 10% 200V X7R CER CAP (0603) KEMET: C0603C103K2RAC           |
-| C2                   |     1 | 0.1UF 10% 100V X7R CER CAP (0603) YAGEO: CC0603KRX7R0BB104         |
-| C3                   |     1 | 680PF 1% 50V C0G CER CAP (0603) KEMET: C0603C681F5GAC              |
-| C4, C25, C28, C29    |     4 | 220PF 5% 50V C0G CER CAP (0603) MURATA: GRM1885C1H221JA01          |
-| C5, C7, C8, C17, C18 |     5 | 100PF 5% 50V C0G CER CAP (0603) KEMET: C0603C101J5GAC              |
-| C6                   |     1 | 1.8PF ±0.25pF 50V C0G CER CAP (0603) AVX: 06035A1R8CAT2A           |
-| C9                   |     1 | 1500PF 10% 50V C0G CER CAP (0603) VENKEL LTD.: C0603C0G500- 152KNP |
-| C10-C12              |     3 | 0.047UF 10% 50V X7R CER CAP (0603) KEMET: C0603C473K5RAC           |
-| C14, C16             |     2 | 6.8PF ±0.25pF 50V C0G CER CAP (0603) MURATA: GRM39C0G6R8C050       |
-| C15                  |     1 | 10PF 5% 50V C0G CER CAP (0603) KEMET: C0603C100J5GAC               |
-| C26                  |     1 | 470PF 10% 50V C0G CER CAP (0603) KEMET: C0603C471K5RAC             |
-| DATA, VDD3, VHI      |     3 | TEST POINT RED KEYSTONE: 5010                                      |
-| TP1, TP2             |     2 | TEST POINT BLACK KEYSTONE: 5011                                    |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C21, C22, C27 | 4 | 0.01UF 10% 200V X7R CER CAP (0603) KEMET: C0603C103K2RAC |
+| C2 | 1 | 0.1UF 10% 100V X7R CER CAP (0603) YAGEO: CC0603KRX7R0BB104 |
+| C3 | 1 | 680PF 1% 50V C0G CER CAP (0603) KEMET: C0603C681F5GAC |
+| C4, C25, C28, C29 | 4 | 220PF 5% 50V C0G CER CAP (0603) MURATA: GRM1885C1H221JA01 |
+| C5, C7, C8, C17, C18 | 5 | 100PF 5% 50V C0G CER CAP (0603) KEMET: C0603C101J5GAC |
+| C6 | 1 | 1.8PF ±0.25pF 50V C0G CER CAP (0603) AVX: 06035A1R8CAT2A |
+| C9 | 1 | 1500PF 10% 50V C0G CER CAP (0603) VENKEL LTD.: C0603C0G500- 152KNP |
+| C10-C12 | 3 | 0.047UF 10% 50V X7R CER CAP (0603) KEMET: C0603C473K5RAC |
+| C14, C16 | 2 | 6.8PF ±0.25pF 50V C0G CER CAP (0603) MURATA: GRM39C0G6R8C050 |
+| C15 | 1 | 10PF 5% 50V C0G CER CAP (0603) KEMET: C0603C100J5GAC |
+| C26 | 1 | 470PF 10% 50V C0G CER CAP (0603) KEMET: C0603C471K5RAC |
+| DATA, VDD3, VHI | 3 | TEST POINT RED KEYSTONE: 5010 |
+| TP1, TP2 | 2 | TEST POINT BLACK KEYSTONE: 5011 |
 
 Evaluates: MAX7032
 
-| PART        |   QTY | DESCRIPTION                                                   |
-|-------------|-------|---------------------------------------------------------------|
-| H1          |     1 | 16-PIN CONNECTOR SULLINS ELECTRONICS CORP: PRPC016SFAN-RC     |
-| H2          |     1 | 12-PIN CONNECTOR SULLINS ELECTRONICS CORP: PRPC012SFAN-RC     |
-| J1, J2, JU5 |     3 | 3-PIN CONNECTOR SULLINS ELECTRONICS CORP: PEC03SAAN           |
-| JU4         |     1 | 6-PIN CONNECTOR SAMTEC: TSW-106-25-T-S-RA                     |
-| RFIN        |     1 | 2-PIN CONNECTOR, END LAUNCH JOHNSON COMPONENTS: 142- 0701-851 |
-| L1, L2, L5  |     3 | 22NH 5% (0603) COILCRAFT: 0603CS-22NXJL                       |
-| L4          |     1 | 16NH 5% (0603) COILCRAFT: 0603CS-16NXJL                       |
-| L6          |     1 | 68NH 5% (0603) COILCRAFT: 0603CS-68NXJL                       |
-| R8          |     1 | 0 ohm RESISTOR 5% (0603) SAMSUNG ELECTRONICS: RC1608J000CS    |
-| R11         |     1 | 100K ohm RESISTOR 5% (0603) PANASONIC: ERJ-3GEYJ104           |
-| R14         |     1 | 0 ohm RESISTOR 1% (0603) YAGEO: RC0603FR-070RL                |
-| U1          |     1 | IC MAXIM: MAX7032ATJ+                                         |
-| U2          |     1 | BANDPASS 10.7MHz FILTER; 3dB BW=330kHz MURATA: SFECF10M7EA00  |
-| Y1          |     1 | CRYSTAL 17.63416MHz ±80PPM NDK: EXS00A-CG07843                |
-|             |     1 | PCB MAXIM: MAX7032                                            |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| H1 | 1 | 16-PIN CONNECTOR SULLINS ELECTRONICS CORP: PRPC016SFAN-RC |
+| H2 | 1 | 12-PIN CONNECTOR SULLINS ELECTRONICS CORP: PRPC012SFAN-RC |
+| J1, J2, JU5 | 3 | 3-PIN CONNECTOR SULLINS ELECTRONICS CORP: PEC03SAAN |
+| JU4 | 1 | 6-PIN CONNECTOR SAMTEC: TSW-106-25-T-S-RA |
+| RFIN | 1 | 2-PIN CONNECTOR, END LAUNCH JOHNSON COMPONENTS: 142- 0701-851 |
+| L1, L2, L5 | 3 | 22NH 5% (0603) COILCRAFT: 0603CS-22NXJL |
+| L4 | 1 | 16NH 5% (0603) COILCRAFT: 0603CS-16NXJL |
+| L6 | 1 | 68NH 5% (0603) COILCRAFT: 0603CS-68NXJL |
+| R8 | 1 | 0 ohm RESISTOR 5% (0603) SAMSUNG ELECTRONICS: RC1608J000CS |
+| R11 | 1 | 100K ohm RESISTOR 5% (0603) PANASONIC: ERJ-3GEYJ104 |
+| R14 | 1 | 0 ohm RESISTOR 1% (0603) YAGEO: RC0603FR-070RL |
+| U1 | 1 | IC MAXIM: MAX7032ATJ+ |
+| U2 | 1 | BANDPASS 10.7MHz FILTER; 3dB BW=330kHz MURATA: SFECF10M7EA00 |
+| Y1 | 1 | CRYSTAL 17.63416MHz ±80PPM NDK: EXS00A-CG07843 |
+|  | 1 | PCB MAXIM: MAX7032 |
 
 ## MAX7032 EV Kit Schematic
 
@@ -734,11 +734,11 @@ Arm Cortex-M4 processor with FPU microcontroller rapid development platform.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                               | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 1/18            | Initial release                                                                                           | -               |
-|                 1 | 4/18            | Updated Ordering Information table                                                                        | 11              |
-|                 2 | 1/21            | Updated the EV kit throughout to match the new HW and SW, added Appendix I, Appendix II, and Appendix III | 1-37            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/18 | Initial release | - |
+| 1 | 4/18 | Updated Ordering Information table | 11 |
+| 2 | 1/21 | Updated the EV kit throughout to match the new HW and SW, added Appendix I, Appendix II, and Appendix III | 1-37 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

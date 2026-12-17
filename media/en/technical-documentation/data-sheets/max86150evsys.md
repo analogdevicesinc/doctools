@@ -11,10 +11,10 @@ The MAX86150 Evaluation System (EV system) provides  a  proven  platform  to  ev
 
 ## MA86150 EV System Files
 
-| FILE                        | DECRIPTION            |
-|-----------------------------|-----------------------|
-| SetupECPPG_EvKit.msi        | EV Software Installer |
-| MAX86150EVSYS_Firmware.msbl | EV System Firmware    |
+| FILE | DECRIPTION |
+| - | - |
+| SetupECPPG_EvKit.msi | EV Software Installer |
+| MAX86150EVSYS_Firmware.msbl | EV System Firmware |
 
 Windows is a registered trademark and registered service marks of Microsoft Corporation.
 
@@ -113,19 +113,19 @@ Figure 3. ECG and Filter Settings
 
 ## Table 1. ECG Settings Details
 
-| ECG SETTING   | REGISTER [BITS]           | ADDR   | DESCRIPTION                                                                |
-|---------------|---------------------------|--------|----------------------------------------------------------------------------|
-| IA Gain       | ECG Configuration 3 [1:0] | 0x3E   | Differential input chopping instrumentation amplifier gain setting (mV/mV) |
-| ECG Gain      | ECG Configuration 3 [3:2] | 0x3E   | PGAgain (mV/mV)                                                            |
-| Sample Rate   | ECG Configuration 1 [2:0] | 0x3C   | Delta sigmaADC output data rate (sps)                                      |
+| ECG SETTING | REGISTER [BITS] | ADDR | DESCRIPTION |
+| - | - | - | - |
+| IA Gain | ECG Configuration 3 [1:0] | 0x3E | Differential input chopping instrumentation amplifier gain setting (mV/mV) |
+| ECG Gain | ECG Configuration 3 [3:2] | 0x3E | PGAgain (mV/mV) |
+| Sample Rate | ECG Configuration 1 [2:0] | 0x3C | Delta sigmaADC output data rate (sps) |
 
 ## Table 2. Filter Settings Details
 
-| FILTER SETTING   | DESCRIPTION                                                                                                       |
-|------------------|-------------------------------------------------------------------------------------------------------------------|
-| Adaptive Filter  | Enables the adaptive hybrid-time-domain software filter.                                                          |
-| Notch Freq       | Sets the frequency of the software notch filter. Set to theAC main frequency in your region for best performance. |
-| Cutoff Freq      | Sets the cutoff frequency for the software low-pass filter.                                                       |
+| FILTER SETTING | DESCRIPTION |
+| - | - |
+| Adaptive Filter | Enables the adaptive hybrid-time-domain software filter. |
+| Notch Freq | Sets the frequency of the software notch filter. Set to theAC main frequency in your region for best performance. |
+| Cutoff Freq | Sets the cutoff frequency for the software low-pass filter. |
 
 │
 
@@ -141,20 +141,20 @@ Figure 4. PPG and FIFO Settings
 
 ## Table 3. PPG and FIFO Settings Details
 
-| PPG SETTING        | REGISTER [BITS]           | ADDR   | DESCRIPTION                                                                                                      |
-|--------------------|---------------------------|--------|------------------------------------------------------------------------------------------------------------------|
-| AGC                | N/A                       | N/A    | Enables automatic gain control, which allows the EV software to dynamically adjust the LED current andADC range. |
-| IR PA              | LED2 PA [7:0]             | 0x12   | Adjusts the IR LED current amplitude in conjunction with IR Range                                                |
-| Red PA             | LED1 PA [7:0]             | 0x11   | Adjusts the Red LED current amplitude in conjunction with Red Range                                              |
-| IR Range           | LED Range [3:2]           | 0x14   | IR LED current range                                                                                             |
-| Red Range          | LED Range [1:0]           | 0x14   | Red LED current range                                                                                            |
-| ALC + FDM          | PPG Configuration 1 [7]   | 0x0F   | Enables ambient light cancellation                                                                               |
-| Sample Rate        | PPG Configuration 1 [5:2] | 0x0E   | PPG sample rate                                                                                                  |
-| Pulse Width        | PPG Configuration 1 [1:0] | 0x0E   | LED current pulse width                                                                                          |
-| ADC Range          | PPG Configuration 1 [7:6] | 0x0E   | PhotodiodeADC full-scale range                                                                                   |
-| FIFO Rolls on Full | FIFO Configuration [4]    | 0x1F   | When the FIFO is full, new samples overwrite existing unread samples.                                            |
-| FIFO Almost Full   | FIFO Configuration [3:0]  | 0x1F   | Controls the number of unread samples in the FIFO that causes an alert.                                          |
-| Sample Averaging   | PPG Configuration 2 [1:0] | 0x19   | Controls the PPG averaging filter width. Only available whenAGC is disabled.                                     |
+| PPG SETTING | REGISTER [BITS] | ADDR | DESCRIPTION |
+| - | - | - | - |
+| AGC | N/A | N/A | Enables automatic gain control, which allows the EV software to dynamically adjust the LED current andADC range. |
+| IR PA | LED2 PA [7:0] | 0x12 | Adjusts the IR LED current amplitude in conjunction with IR Range |
+| Red PA | LED1 PA [7:0] | 0x11 | Adjusts the Red LED current amplitude in conjunction with Red Range |
+| IR Range | LED Range [3:2] | 0x14 | IR LED current range |
+| Red Range | LED Range [1:0] | 0x14 | Red LED current range |
+| ALC + FDM | PPG Configuration 1 [7] | 0x0F | Enables ambient light cancellation |
+| Sample Rate | PPG Configuration 1 [5:2] | 0x0E | PPG sample rate |
+| Pulse Width | PPG Configuration 1 [1:0] | 0x0E | LED current pulse width |
+| ADC Range | PPG Configuration 1 [7:6] | 0x0E | PhotodiodeADC full-scale range |
+| FIFO Rolls on Full | FIFO Configuration [4] | 0x1F | When the FIFO is full, new samples overwrite existing unread samples. |
+| FIFO Almost Full | FIFO Configuration [3:0] | 0x1F | Controls the number of unread samples in the FIFO that causes an alert. |
+| Sample Averaging | PPG Configuration 2 [1:0] | 0x19 | Controls the PPG averaging filter width. Only available whenAGC is disabled. |
 
 ## MAX86150 Evaluation System
 
@@ -265,30 +265,30 @@ Figure 10. Finger Placement for ECG and PPG Measurement
 
 ## Ordering Information
 
-| PART           | TYPE      |
-|----------------|-----------|
+| PART | TYPE |
+| - | - |
 | MAX86150EVSYS# | EV SYSTEM |
 
 #Denotes RoHS compliant.
 
 ## MAX86150 EV System Bill of Materials (BOM)
 
-|   ITEM |   QTY | REF DES                                                | MFG PART #                                        | MANUFACTURER              | VALUE         | DESCRIPTION                                                                                                                                                                               |
-|--------|-------|--------------------------------------------------------|---------------------------------------------------|---------------------------|---------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     1 | C1                                                     | JMK063ABJ105MP                                    | TAIYO YUDEN               | 1UF           | CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 6.3V; TOL = 20%; MODEL = ; TG = -25°C TO +85°C; TC = X5R                                                                                        |
-|      2 |     2 | C2, C4                                                 | C0402C100K4GACTU                                  | KEMET                     | 10PF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 10PF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = C0G                                                                                                 |
-|      3 |     2 | C5, C7                                                 | C0402X5R6R3-105JNP                                | VENKEL LTD.               | 1UF           | CAPACITOR; SMT; 0402; CERAMIC; 1uF; 6.3V; 5%; X5R; -55°C to + 85°C; 0 ± 15%°C MAX., USE 20-0001u-B8 FOR NEW DESIGN                                                                        |
-|      4 |     2 | C6, C8                                                 | CL05A106MP5NUNC                                   | SAMSUNG ELECTRONICS       | 10UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TG = -55°C TO +85°C; TC = X5R                                                                                                             |
-|      5 |     2 | C10, C12                                               | GRM155R71A104KA01; C1005X7R1A104K; C0402C104K8RAC | MURATA;TDK;KEMET          | 0.1UF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R; NOT RECOMMENDED FOR NEW DESIGN-USE 20-000u1-04A                           |
-|      6 |     1 | C13                                                    | CL05A225KP5NSN                                    | SAMSUNG ELECTRONICS       | 2.2UF         | CAPACITOR; SMT (0402); CERAMIC; 2.2UF; 10V; TOL=10%; TG = -55°C TO +85°C; TC = X5R                                                                                                        |
-|      7 |     9 | ECG_N, ECG_P, GND_ANA, INTB, PGND, SCL, SDA, VDD, VLED | 5006                                              | KEYSTONE                  | N/A           | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
-|      8 |     1 | J1                                                     | PBC12SAAN                                         | SULLINS ELECTRONICS CORP. | PBC12SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 12PINS; -65°C TO +125°C                                                                                                               |
-|      9 |     1 | J2                                                     | PBC16SAAN                                         | SULLINS ELECTRONICS CORP. | PBC16SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65°C TO +125°C                                                                                                               |
-|     10 |     1 | R1                                                     | CRCW04024K70FK                                    | VISHAY DALE               | 4.7K          | RESISTOR, 0402, 4.7K Ω , 1%, 100PPM, 0.0625W, THICK FILM                                                                                                                                  |
-|     11 |     2 | R2, R3                                                 | 288-0603-49.9K-RC                                 | XICON                     | 49.9K         | RESISTOR, 0603, 49.9K Ω , 0.1%, 10PPM, 1/16W, THIN FILM                                                                                                                                   |
-|     12 |     1 | U1                                                     | MAX86150EFF+                                      | MAXIM                     | MAX86150EFF+  | EVKIT PART-IC; MAX86150EFF+; OLGA22 3.3X5.6X1.3; 0.5MM PITCH                                                                                                                              |
-|     13 |     1 | U2                                                     | MAX8511EXK18+                                     | MAXIM                     | MAX8511EXK18+ | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW = DROPOUT; LINEAR REGULATOR; SC70-5                                                                                                             |
-|     14 |     1 | PCB                                                    | MAX86150FTHR                                      | MAXIM                     | PCB           | PCB:MAX86150FTHR                                                                                                                                                                          |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 1 | C1 | JMK063ABJ105MP | TAIYO YUDEN | 1UF | CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 6.3V; TOL = 20%; MODEL = ; TG = -25°C TO +85°C; TC = X5R |
+| 2 | 2 | C2, C4 | C0402C100K4GACTU | KEMET | 10PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10PF; 16V; TOL = 10%; TG = -55°C TO +125°C; TC = C0G |
+| 3 | 2 | C5, C7 | C0402X5R6R3-105JNP | VENKEL LTD. | 1UF | CAPACITOR; SMT; 0402; CERAMIC; 1uF; 6.3V; 5%; X5R; -55°C to + 85°C; 0 ± 15%°C MAX., USE 20-0001u-B8 FOR NEW DESIGN |
+| 4 | 2 | C6, C8 | CL05A106MP5NUNC | SAMSUNG ELECTRONICS | 10UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TG = -55°C TO +85°C; TC = X5R |
+| 5 | 2 | C10, C12 | GRM155R71A104KA01; C1005X7R1A104K; C0402C104K8RAC | MURATA;TDK;KEMET | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL = 10%; MODEL = GRM SERIES; TG = -55°C TO +125°C; TC = X7R; NOT RECOMMENDED FOR NEW DESIGN-USE 20-000u1-04A |
+| 6 | 1 | C13 | CL05A225KP5NSN | SAMSUNG ELECTRONICS | 2.2UF | CAPACITOR; SMT (0402); CERAMIC; 2.2UF; 10V; TOL=10%; TG = -55°C TO +85°C; TC = X5R |
+| 7 | 9 | ECG_N, ECG_P, GND_ANA, INTB, PGND, SCL, SDA, VDD, VLED | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
+| 8 | 1 | J1 | PBC12SAAN | SULLINS ELECTRONICS CORP. | PBC12SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 12PINS; -65°C TO +125°C |
+| 9 | 1 | J2 | PBC16SAAN | SULLINS ELECTRONICS CORP. | PBC16SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65°C TO +125°C |
+| 10 | 1 | R1 | CRCW04024K70FK | VISHAY DALE | 4.7K | RESISTOR, 0402, 4.7K Ω , 1%, 100PPM, 0.0625W, THICK FILM |
+| 11 | 2 | R2, R3 | 288-0603-49.9K-RC | XICON | 49.9K | RESISTOR, 0603, 49.9K Ω , 0.1%, 10PPM, 1/16W, THIN FILM |
+| 12 | 1 | U1 | MAX86150EFF+ | MAXIM | MAX86150EFF+ | EVKIT PART-IC; MAX86150EFF+; OLGA22 3.3X5.6X1.3; 0.5MM PITCH |
+| 13 | 1 | U2 | MAX8511EXK18+ | MAXIM | MAX8511EXK18+ | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW = DROPOUT; LINEAR REGULATOR; SC70-5 |
+| 14 | 1 | PCB | MAX86150FTHR | MAXIM | PCB | PCB:MAX86150FTHR |
 
 │
 
@@ -338,12 +338,12 @@ MAX86150 EV System-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 4/17            | Initial release                                                                                             | -               |
-|                 1 | 11/17           | Updated Ordering Information and General Description                                                        | 1, 12           |
-|                 2 | 11/18           | Replaced all figures and sections to reflect updated hardware and software updates                          | 1-17            |
-|                 3 | 6/19            | Updated the Updating the EV System Firmware section and added the Prerequisite for HDK Adapter ONLY section | 9               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/17 | Initial release | - |
+| 1 | 11/17 | Updated Ordering Information and General Description | 1, 12 |
+| 2 | 11/18 | Replaced all figures and sections to reflect updated hardware and software updates | 1-17 |
+| 3 | 6/19 | Updated the Updating the EV System Firmware section and added the Prerequisite for HDK Adapter ONLY section | 9 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -7,16 +7,16 @@ The MAX8805W evaluation kit (EV kit) is a fully assembled and tested printed-cir
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 2.2µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C225KE |
-| C4            |     1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A224KE |
-| C5, C6        |     2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM185R61A105KE   |
-| JU1-JU4       |     4 | 3-pin headers Sullins PTC36SAAN Digi-Key S1012-36-ND                 |
-| L1            |     1 | 2.2µH inductor FDK MIPF2520D2R2 (1.3A, 80m Ω , 2.5mm x 2mm x 1mm)    |
-| L2            |     1 | 1µH inductor FDK MIPF2520D1R0 (1.5A, 50m Ω , 2.5mm x 2mm x 1mm)      |
-| U1            |     1 | MAX8805WEWEEE+ (16-bump WLP, 2mm x 2mm)                              |
-| -             |     1 | PCB: MAX8805W Evaluation Kit+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 2.2µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C225KE |
+| C4 | 1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A224KE |
+| C5, C6 | 2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM185R61A105KE |
+| JU1-JU4 | 4 | 3-pin headers Sullins PTC36SAAN Digi-Key S1012-36-ND |
+| L1 | 1 | 2.2µH inductor FDK MIPF2520D2R2 (1.3A, 80m Ω , 2.5mm x 2mm x 1mm) |
+| L2 | 1 | 1µH inductor FDK MIPF2520D1R0 (1.5A, 50m Ω , 2.5mm x 2mm x 1mm) |
+| U1 | 1 | MAX8805WEWEEE+ (16-bump WLP, 2mm x 2mm) |
+| - | 1 | PCB: MAX8805W Evaluation Kit+ |
 
 - ♦ PA Step-Down Converter
 
@@ -50,19 +50,19 @@ Low Output-Voltage Ripple
 
 ## Ordering Information
 
-| PART           |
-|----------------|
+| PART |
+| - |
 | MAX8805WEVKIT+ |
 
 +Denotes lead-free and RoHS-compliant.
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE         |
-|-----------------------|--------------|-----------------|
-| Digi-Key Corp.        | 800-344-4539 | www.digikey.com |
-| FDK Corp.             | 408-432-8331 | www.fdk.co.jp   |
-| Murata Mfg. Co., Ltd. | 814-237-1431 | www.murata.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| FDK Corp. | 408-432-8331 | www.fdk.co.jp |
+| Murata Mfg. Co., Ltd. | 814-237-1431 | www.murata.com |
 
 Note: Indicate that you are using the MAX8805W when contacting these component suppliers.
 
@@ -139,13 +139,13 @@ When the PA step-down and LDOs are all in shutdown, the MAX8805\_ enters a very 
 
 ## Table 1. Jumper Function
 
-| LABEL (JUMPER)   | POSITION                       | POSITION                       |
-|------------------|--------------------------------|--------------------------------|
-| LABEL (JUMPER)   | 1-2                            | 2-3                            |
-| EN2 (JU1)        | Enable LDO2                    | Disable LDO2                   |
-| PA_EN (JU2)      | Enable PA step- down converter | Disable PA step-down converter |
-| EN1 (JU3)        | Enable LDO1                    | Disable LDO1                   |
-| HP (JU4)         | Enable bypass mode             | Disable bypass mode            |
+| LABEL (JUMPER) | POSITION | POSITION |
+| - | - | - |
+| LABEL (JUMPER) | 1-2 | 2-3 |
+| EN2 (JU1) | Enable LDO2 | Disable LDO2 |
+| PA_EN (JU2) | Enable PA step- down converter | Disable PA step-down converter |
+| EN1 (JU3) | Enable LDO1 | Disable LDO1 |
+| HP (JU4) | Enable bypass mode | Disable bypass mode |
 
 <!-- image -->
 

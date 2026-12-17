@@ -9,14 +9,14 @@ The MAX9508 includes a SmartSleep™ feature that reduces the supply current whe
 
 The video input signals on the EV kit are DC-coupled. The video output signals from the EV kit can be DC- or AC-coupled. The MAX9508 video input terminals have a 75 Ω termination resistor to ground, and the output terminals have a 75 Ω back termination resistor. The EV kit operates from a single 2.7V to 3.6V DC power supply. The MAX9508 EV kit can also evaluate the MAX9512.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                            |
-|---------------|-------|--------------------------------------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K                                       |
-| C4, C5        |     0 | Not installed, 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K (recommended)            |
-| C6-C9         |     0 | Not installed,220µF ±20%,6.3V aluminum electrolytic capacitors (6.3mmx6mm) Sanyo 6CE220BS(recommended) |
-| C10           |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M                                        |
-| JU1-JU4       |     4 | 3-pin headers                                                                                          |
-| R1-R12        |    12 | 75 Ω ±1% resistors (0603)                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C4, C5 | 0 | Not installed, 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K (recommended) |
+| C6-C9 | 0 | Not installed,220µF ±20%,6.3V aluminum electrolytic capacitors (6.3mmx6mm) Sanyo 6CE220BS(recommended) |
+| C10 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| JU1-JU4 | 4 | 3-pin headers |
+| R1-R12 | 12 | 75 Ω ±1% resistors (0603) |
 
 SmartSleep is a trademark of Maxim Integrated Products, Inc.
 
@@ -41,18 +41,18 @@ SmartSleep is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE          |
-|--------------|---------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9508EVKIT | 0°C to +70°C* | 16 TQFN (3mm x 3mm) |
 
 ## Component List
 
-| DESIGNATION                                                                                                                                      |   QTY | DESCRIPTION                             |
-|--------------------------------------------------------------------------------------------------------------------------------------------------|-------|-----------------------------------------|
-| U1                                                                                                                                               |     1 | MAX9508ATE+ (16-pin TQFN, 3mm x 3mm)    |
-| CHROMA_IN, CHROMA_OUTA, CHROMA_OUTB, CVBS_OUT1A, CVBS_OUT1B, CVBS_OUT2A, CVBS_OUT2B, EXTERNAL_CVBS, INTERNAL_CVBS, LUMA_IN, LUMA_OUTA, LUMA_OUTB |    12 | 75 Ω BNC PC board-mount jack connectors |
-| -                                                                                                                                                |     4 | Shunts                                  |
-| -                                                                                                                                                |     1 | MAX9508/MAX9512 EV kit PC board         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | MAX9508ATE+ (16-pin TQFN, 3mm x 3mm) |
+| CHROMA_IN, CHROMA_OUTA, CHROMA_OUTB, CVBS_OUT1A, CVBS_OUT1B, CVBS_OUT2A, CVBS_OUT2B, EXTERNAL_CVBS, INTERNAL_CVBS, LUMA_IN, LUMA_OUTA, LUMA_OUTB | 12 | 75 Ω BNC PC board-mount jack connectors |
+| - | 4 | Shunts |
+| - | 1 | MAX9508/MAX9512 EV kit PC board |
 
 1
 
@@ -60,10 +60,10 @@ SmartSleep is a trademark of Maxim Integrated Products, Inc.
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Sanyo Electronic Device | 619-661-6835 | www.sanyodevice.com   |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Sanyo Electronic Device | 619-661-6835 | www.sanyodevice.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9508 when contacting these suppliers.
 
@@ -122,10 +122,10 @@ Jumper JU1 controls the shutdown pin ( SHDN )  of  the MAX9508 IC. See Table 1 f
 
 ## Table 1. JU1 Jumper Selection ( SHDN )
 
-| SHUNT POSITION   | SHDN PIN CONNECTED TO   | EV KIT FUNCTION   |
-|------------------|-------------------------|-------------------|
-| 1-2 (default)    | VDD                     | Enabled           |
-| 2-3              | GND                     | Shutdown mode     |
+| SHUNT POSITION | SHDN PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 (default) | VDD | Enabled |
+| 2-3 | GND | Shutdown mode |
 
 ## SmartSleep Mode (SMARTSLEEP)
 
@@ -133,10 +133,10 @@ Jumper JU2 provides an option to set the MAX9508 IC into the SmartSleep mode. Se
 
 ## Table 2. JU2 Jumper Selection (SMARTSLEEP)
 
-| SHUNT POSITION   | SMARTSLEEP PIN CONNECTED TO   | EV KIT FUNCTION   |
-|------------------|-------------------------------|-------------------|
-| 1-2              | VDD                           | SmartSleep mode   |
-| 2-3 (default)    | GND                           | Normal mode       |
+| SHUNT POSITION | SMARTSLEEP PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | VDD | SmartSleep mode |
+| 2-3 (default) | GND | Normal mode |
 
 <!-- image -->
 
@@ -148,10 +148,10 @@ Jumper JU3 provides an option that allows the MAX9508 to select between internal
 
 ## Table 3. JU3 Jumper Selection ( INT /EXT)
 
-| SHUNT POSITION   | INT /EXT PIN CONNECTED TO   | VIDEO INPUT SIGNAL SOURCE   |
-|------------------|-----------------------------|-----------------------------|
-| 1-2              | VDD                         | External                    |
-| 2-3 (default)    | GND                         | Internal                    |
+| SHUNT POSITION | INT /EXT PIN CONNECTED TO | VIDEO INPUT SIGNAL SOURCE |
+| - | - | - |
+| 1-2 | VDD | External |
+| 2-3 (default) | GND | Internal |
 
 ## External Video Signals (EXTCVBSIN)
 
@@ -159,10 +159,10 @@ Jumper JU4 provides an option to select the external video signal to be processe
 
 ## Table 4. JU4 Jumper Selection (EXTCVBSIN)
 
-| SHUNT POSITION   | EXTCVBSIN PIN CONNECTED TO     | EXTERNAL VIDEO SIGNAL SOURCE   |
-|------------------|--------------------------------|--------------------------------|
-| 1-2 (default)    | EXTERNAL_CVBS (through C3)     | External                       |
-| 2-3              | CVBS_OUT1B (through C8 and C3) | Bidirectional                  |
+| SHUNT POSITION | EXTCVBSIN PIN CONNECTED TO | EXTERNAL VIDEO SIGNAL SOURCE |
+| - | - | - |
+| 1-2 (default) | EXTERNAL_CVBS (through C3) | External |
+| 2-3 | CVBS_OUT1B (through C8 and C3) | Bidirectional |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

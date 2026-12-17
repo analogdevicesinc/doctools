@@ -5,16 +5,16 @@
 
 The MAX44269 evaluation kit (EV kit) is a fully assembled and  tested  PCB  that  evaluates  the  MAX44269  dual comparator  in  a  1.3mm  x  1.3mm  wafer-level  package (WLP).  The  EV  kit  circuit  can  be  easily  configured  by installing  shunts  and  changing  a  few  components  to support  multiple  comparator  application  circuits,  such as  window  detector,  jack  detection,  relaxation  oscillator, pulse-width modulated (PWM) generator, logic-level translator, or power-on-reset circuit. The EV kit provides 0603 component PCB pads for ease of evaluation. The EV kit circuit operates from a +1.8V to +5.5V VCC supply.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                            |
-|--------------------------|-------|------------------------------------------------------------------------|
-| C1                       |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J475K |
-| C2                       |     1 | 0.1 F F Q 10%, 50V X5R ceramic capacitor (0603) Murata GRM188R71H104k  |
-| D1, D2                   |     0 | Not installed, diodes (0603)                                           |
-| GND                      |     4 | Small black test points                                                |
-| J1, J2                   |     2 | 3.5mm audio jacks                                                      |
-| JU1, JU2                 |     2 | 3-pin headers                                                          |
-| JU3, JU4, JU5            |     3 | 2-pin headers                                                          |
-| OUTA, OUTB, TP1-TP4, VCC |     7 | Small red test points                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J475K |
+| C2 | 1 | 0.1 F F Q 10%, 50V X5R ceramic capacitor (0603) Murata GRM188R71H104k |
+| D1, D2 | 0 | Not installed, diodes (0603) |
+| GND | 4 | Small black test points |
+| J1, J2 | 2 | 3.5mm audio jacks |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3, JU4, JU5 | 3 | 2-pin headers |
+| OUTA, OUTB, TP1-TP4, VCC | 7 | Small red test points |
 
 ## MAX44269 Evaluation Kit Evaluates: MAX44269
 
@@ -33,19 +33,19 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                            |
-|------------------------------|-------|------------------------------------------------------------------------|
-| R1, R2, R6-R9, R12, R13, R15 |     0 | Not installed, resistors (0603)                                        |
-| R3, R5, R10, R14             |     4 | 0 I Q 5% resistors (0603)                                              |
-| R4, R11                      |     2 | 100k I Q 5% resistors (0603)                                           |
-| U1                           |     1 | Low-power dual comparator ( 9 WLP) Maxim MAX44269EWL+ (Top Mark: +AJL) |
-| -                            |     5 | Shunts                                                                 |
-| -                            |     1 | PCB: MAX44269 EVALUATION KIT                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R6-R9, R12, R13, R15 | 0 | Not installed, resistors (0603) |
+| R3, R5, R10, R14 | 4 | 0 I Q 5% resistors (0603) |
+| R4, R11 | 2 | 100k I Q 5% resistors (0603) |
+| U1 | 1 | Low-power dual comparator ( 9 WLP) Maxim MAX44269EWL+ (Top Mark: +AJL) |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX44269 EVALUATION KIT |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX44269 when contacting this component supplier.
@@ -86,14 +86,14 @@ JU5: Installed
 
 Table 1. Input Source (JU1, JU2)
 
-| JUMPER   | SHUNT POSITION   | EV KIT CONFIGURATION                                     |
-|----------|------------------|----------------------------------------------------------|
-| JU1      | 1-2*             | Single source driving noninverting inputs.               |
-| JU1      | 2-3              | Single source driving IN1+ and IN2- PCB pads.            |
-| JU1      | Not installed    | Independent voltage sources driving noninverting inputs. |
-| JU2      | 1-2              | Single source driving IN1- and IN2+ PCB pads.            |
-| JU2      | 2-3*             | Single source driving inverting inputs.                  |
-| JU2      | Not installed    | Independent voltage source driving inverting inputs.     |
+| JUMPER | SHUNT POSITION | EV KIT CONFIGURATION |
+| - | - | - |
+| JU1 | 1-2* | Single source driving noninverting inputs. |
+| JU1 | 2-3 | Single source driving IN1+ and IN2- PCB pads. |
+| JU1 | Not installed | Independent voltage sources driving noninverting inputs. |
+| JU2 | 1-2 | Single source driving IN1- and IN2+ PCB pads. |
+| JU2 | 2-3* | Single source driving inverting inputs. |
+| JU2 | Not installed | Independent voltage source driving inverting inputs. |
 
 * Default position.
 
@@ -139,17 +139,17 @@ Each of the EV kit comparators can be configured as a simple jack-detection circ
 
 ## Table 2. OUTA and OUTB Logic Level (JU3, JU5)
 
-| SHUNT POSITION   | OUT_ PIN                                            | LOGIC-HIGH VOLTAGE                                     |
-|------------------|-----------------------------------------------------|--------------------------------------------------------|
-| Installed*       | Pulled up to VCC through resistors R4/R11           | VCC                                                    |
-| Not installed    | Pulled up to PULLA/ VPULLB through resistors R4/R11 | External voltage applied at the VPULLA/VPULLB PCB pads |
+| SHUNT POSITION | OUT_ PIN | LOGIC-HIGH VOLTAGE |
+| - | - | - |
+| Installed* | Pulled up to VCC through resistors R4/R11 | VCC |
+| Not installed | Pulled up to PULLA/ VPULLB through resistors R4/R11 | External voltage applied at the VPULLA/VPULLB PCB pads |
 
 ## Table 3. Jumper JU4 Configuration
 
-| SHUNT POSITION   | EV KIT CONFIGURATION   |
-|------------------|------------------------|
-| Installed        | Window detector        |
-| Not installed*   | Normal operation       |
+| SHUNT POSITION | EV KIT CONFIGURATION |
+| - | - |
+| Installed | Window detector |
+| Not installed* | Normal operation |
 
 <!-- image -->
 
@@ -235,11 +235,11 @@ where  RT  =  R3  +  R15  in  k I and  V OTH   is  the  desired overvoltage thre
 
 Figure 3. Window Detector Circuit
 
-| JUMPER   | SHUNT POSITION   |
-|----------|------------------|
-| JU1, JU5 | Not installed    |
-| JU2      | 1-2              |
-| JU3, JU4 | Installed        |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1, JU5 | Not installed |
+| JU2 | 1-2 |
+| JU3, JU4 | Installed |
 
 <!-- image -->
 
@@ -289,12 +289,12 @@ To configure Comparator B for a POR circuit instead, do the following:
 
 Figure 4. PWM Generator
 
-| JUMPER   | SHUNT POSITION   |
-|----------|------------------|
-| JU1      | Not installed    |
-| JU2      | 2-3              |
-| JU3, JU5 | Installed        |
-| JU4      | Not installed    |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1 | Not installed |
+| JU2 | 2-3 |
+| JU3, JU5 | Installed |
+| JU4 | Not installed |
 
 <!-- image -->
 
@@ -336,8 +336,8 @@ Figure 9. MAX44269 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44269EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -348,9 +348,9 @@ Figure 9. MAX44269 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/11           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

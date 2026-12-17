@@ -3,45 +3,45 @@
 
 The MAX2335 evaluation kit (EV kit) simplifies evaluation of the MAX2335 450MHz, CDMA/OFDM LNA/mixer. This kit allows evaluation of the device's low-noise amplifier (LNA), downconverter, and buffer. Figure 1 shows the MAX2335 EV kit schematic. The EV kit provides 50 Ω SMA connectors for all RF and IF input and output signals.
 
-| DESIGNATION                                       |   QTY | DESCRIPTION                                 |
-|---------------------------------------------------|-------|---------------------------------------------|
-| C1, C9                                            |     2 | 0.01µF ±10% capacitors GRM155R71C103K       |
-| C2, C22, C24, C27                                 |     4 | 100pF ±5% capacitors TDK C1005C0G1H101J     |
-| C3-C6, C8, C10, C12, C14, C17, C21, C30, C31, C33 |     0 | Open                                        |
-| C7                                                |     1 | 3.9pF ±5% capacitor EMK105SJ3R9JW-B         |
-| C11, C18, C19, C20, C26, C28                      |     6 | 1000pF ±10% capacitors TDK C1005X7R1H102K   |
-| C16                                               |     1 | 6800pF capacitor TDK C1005X7R1E682K         |
-| C23, C25                                          |     2 | 6.8pF ±5% capacitors EMK105RH6R8JW-B        |
-| C29                                               |     1 | 22µF ±5% capacitor TAJC226K010              |
-| J1-J5                                             |     5 | Open                                        |
-| JU1, JU3, JU4, JU5, JU7                           |     5 | 1 x 3 headers Sullins PTC36SAAN             |
-| JU1-JU8, JU10                                     |     9 | Shunts Sullins STC02SYAN                    |
-| JU2, JU6, JU8, JU10                               |     4 | 1 x 2 headers Sullins PTC36SAAN             |
-| L1                                                |     1 | 18nH ±5% inductor (0402) TOKO LL1608-FH18NJ |
-| L3, L10, L11, L12                                 |     4 | Open                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C9 | 2 | 0.01µF ±10% capacitors GRM155R71C103K |
+| C2, C22, C24, C27 | 4 | 100pF ±5% capacitors TDK C1005C0G1H101J |
+| C3-C6, C8, C10, C12, C14, C17, C21, C30, C31, C33 | 0 | Open |
+| C7 | 1 | 3.9pF ±5% capacitor EMK105SJ3R9JW-B |
+| C11, C18, C19, C20, C26, C28 | 6 | 1000pF ±10% capacitors TDK C1005X7R1H102K |
+| C16 | 1 | 6800pF capacitor TDK C1005X7R1E682K |
+| C23, C25 | 2 | 6.8pF ±5% capacitors EMK105RH6R8JW-B |
+| C29 | 1 | 22µF ±5% capacitor TAJC226K010 |
+| J1-J5 | 5 | Open |
+| JU1, JU3, JU4, JU5, JU7 | 5 | 1 x 3 headers Sullins PTC36SAAN |
+| JU1-JU8, JU10 | 9 | Shunts Sullins STC02SYAN |
+| JU2, JU6, JU8, JU10 | 4 | 1 x 2 headers Sullins PTC36SAAN |
+| L1 | 1 | 18nH ±5% inductor (0402) TOKO LL1608-FH18NJ |
+| L3, L10, L11, L12 | 4 | Open |
 
 ## Component List
 
-| DESIGNATION                |   QTY | DESCRIPTION                                    |
-|----------------------------|-------|------------------------------------------------|
-| L5                         |     1 | 22nH ±5% inductor (0402) TOKO LL1608-FH22NJ    |
-| L6                         |     1 | 47nH ±5% inductor (0603) Coilcraft CS-47NXJBC  |
-| L7, L8                     |     2 | 270nH ±5% inductors (0805) TOKO LL2012-FHLR27J |
-| L9                         |     1 | 1nH ±5% inductor (0402) Coilcraft CS-1N0XJBW   |
-| L13                        |     1 | 47nH ±2% inductor (0402) Coilcraft CS-47NXGBW  |
-| LNAOUT, IFOUT, LNAIN, LOIN |     4 | SMA connectors Johnson 142-0701-801            |
-| MIXIN, LOOUT               |     2 | SMA connectors Johnson 142-0701-201            |
-| R1, R4, R5, R6, R8         |     5 | 1k Ω ±5% resistors (0402)                      |
-| R2, R9, R12, R13           |     4 | Open                                           |
-| R3                         |     1 | 18.2k Ω ±1% resistor (0402)                    |
-| R7                         |     1 | 1k Ω ±1% resistor (0402)                       |
-| R10                        |     1 | 24.3k Ω ±1% resistor (0603)                    |
-| R11, R16, L2               |     3 | 0 Ω ±5% resistors (0402)                       |
-| R14                        |     1 | 20 Ω ±1% resistor (0402)                       |
-| R15                        |     1 | 475 Ω ±1% resistor (0603)                      |
-| T1                         |     1 | Balun transformer TOKO B5F 458DB-1011          |
-| U1                         |     1 | MAX2335ETI 28-pin TQFN-EP                      |
-| VCC, GND                   |     2 | Test points Digi-Key 5000K-ND                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L5 | 1 | 22nH ±5% inductor (0402) TOKO LL1608-FH22NJ |
+| L6 | 1 | 47nH ±5% inductor (0603) Coilcraft CS-47NXJBC |
+| L7, L8 | 2 | 270nH ±5% inductors (0805) TOKO LL2012-FHLR27J |
+| L9 | 1 | 1nH ±5% inductor (0402) Coilcraft CS-1N0XJBW |
+| L13 | 1 | 47nH ±2% inductor (0402) Coilcraft CS-47NXGBW |
+| LNAOUT, IFOUT, LNAIN, LOIN | 4 | SMA connectors Johnson 142-0701-801 |
+| MIXIN, LOOUT | 2 | SMA connectors Johnson 142-0701-201 |
+| R1, R4, R5, R6, R8 | 5 | 1k Ω ±5% resistors (0402) |
+| R2, R9, R12, R13 | 4 | Open |
+| R3 | 1 | 18.2k Ω ±1% resistor (0402) |
+| R7 | 1 | 1k Ω ±1% resistor (0402) |
+| R10 | 1 | 24.3k Ω ±1% resistor (0603) |
+| R11, R16, L2 | 3 | 0 Ω ±5% resistors (0402) |
+| R14 | 1 | 20 Ω ±1% resistor (0402) |
+| R15 | 1 | 475 Ω ±1% resistor (0603) |
+| T1 | 1 | Balun transformer TOKO B5F 458DB-1011 |
+| U1 | 1 | MAX2335ETI 28-pin TQFN-EP |
+| VCC, GND | 2 | Test points Digi-Key 5000K-ND |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -62,21 +62,21 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE      |
-|--------------|----------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX2335EVKIT | -40°C to +85°C | 28 Thin QFN-EP* |
 
 ## MAX2335 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE           |
-|------------|--------------|--------------|-------------------|
-| AVX        | 803-946-0690 | 803-626-2123 | www.avx-corp.com  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 803-946-0690 | 803-626-2123 | www.avx-corp.com |
 | EF Johnson | 402-474-4800 | 402-474-4858 | www.efjohnson.com |
-| Kamaya     | 219-489-1533 | 219-489-2261 | www.kamaya.com    |
-| Murata     | 949-852-2001 | 949-852-2002 | www.murata.com    |
-| TOKO       | 708-297-0070 | 708-699-1194 | www.toko.com      |
+| Kamaya | 219-489-1533 | 219-489-2261 | www.kamaya.com |
+| Murata | 949-852-2001 | 949-852-2002 | www.murata.com |
+| TOKO | 708-297-0070 | 708-699-1194 | www.toko.com |
 
 Note: Indicate that you are using the MAX2335 when contacting these suppliers.
 

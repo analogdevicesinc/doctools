@@ -7,17 +7,17 @@ The MAX8989 evaluation kit (EV kit) is a fully assembled and tested circuit for 
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                          |
-|--------------------|-------|------------------------------------------------------------------------------------------------------|
-| C1, C2, C4, C5, C6 |     5 | 4.7 F F 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M                                   |
-| C3                 |     1 | 1000pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H102J                                  |
-| C7                 |     0 | Not installed, ceramic capacitor (0603)                                                              |
-| JU1                |     1 | 2-pin header, 0.1in                                                                                  |
-| JU2                |     1 | 3-pin header, 0.1in                                                                                  |
-| L1                 |     1 | 4.7 F H Q 20%, 252m I , 850mA inductor, 1.2mm (max) height (2520) TOKO 1239AS-H-4R7N=P2 (DFE252012C) |
-| U1                 |     1 | PWM step-down converter (9 WLP, 0.5mm pitch) Maxim MAX8989EWL+                                       |
-| -                  |     2 | Shunts, 2-position                                                                                   |
-| -                  |     1 | PCB: MAX8989 EVALUATION KIT+                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C5, C6 | 5 | 4.7 F F 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M |
+| C3 | 1 | 1000pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H102J |
+| C7 | 0 | Not installed, ceramic capacitor (0603) |
+| JU1 | 1 | 2-pin header, 0.1in |
+| JU2 | 1 | 3-pin header, 0.1in |
+| L1 | 1 | 4.7 F H Q 20%, 252m I , 850mA inductor, 1.2mm (max) height (2520) TOKO 1239AS-H-4R7N=P2 (DFE252012C) |
+| U1 | 1 | PWM step-down converter (9 WLP, 0.5mm pitch) Maxim MAX8989EWL+ |
+| - | 2 | Shunts, 2-position |
+| - | 1 | PCB: MAX8989 EVALUATION KIT+ |
 
 ## Evaluates:  MAX8989 MAX8989 Evaluation Kit
 
@@ -49,17 +49,17 @@ Tiny External Components
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8989EVKIT+ | EV Kit |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8989 when contacting these component suppliers.
 
@@ -91,11 +91,11 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Settings (JU1, JU2)
 
-|        | SHUNT POSITION   | SHUNT POSITION       | SHUNT POSITION                                   |
-|--------|------------------|----------------------|--------------------------------------------------|
-| JUMPER | OPEN             | 1-2                  | 2-3                                              |
-| JU1    | Shutdown mode    | Output enabled       | -                                                |
-| JU2    | -                | Forced-PWM operation | Skip mode enabled for light loads with VOUT < 1V |
+|  | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION |
+| - | - | - | - |
+| JUMPER | OPEN | 1-2 | 2-3 |
+| JU1 | Shutdown mode | Output enabled | - |
+| JU2 | - | Forced-PWM operation | Skip mode enabled for light loads with VOUT < 1V |
 
 - 10)  Turn on the power supply and voltage reference.
 - 11)  Install the shunt on jumper JU1.
@@ -151,9 +151,9 @@ Figure 6. MAX8989 EV Kit PCB Layout-Solder Side (Layer 4)
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/11 | Initial release | - |
 
 <!-- image -->
 

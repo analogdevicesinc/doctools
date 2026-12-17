@@ -29,25 +29,25 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8904EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| C1            |     1 | 0.22 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C224KA01D |
-| C2, C10       |     2 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105KA01D  |
-| C3            |     1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105K       |
-| C4            |     1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0805) Taiyo Yuden EMK212BJ105KG    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.22 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C224KA01D |
+| C2, C10 | 2 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105KA01D |
+| C3 | 1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105K |
+| C4 | 1 | 1 F F Q 10%, 16V X7R ceramic capacitor (0805) Taiyo Yuden EMK212BJ105KG |
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                |
-|------------------------|-------|----------------------------------------------------------------------------|
-| C5                     |     1 | 2.2 F F Q 10%, 16V X7R ceramic capacitor (0805) Taiyo Yuden EMK212BJ225KG  |
-| C6                     |     1 | 1 F F Q 10%, 50V X7R ceramic capacitor (1206) Taiyo Yuden UMK316B7105KL    |
-| C7, C15, C18, C21, C24 |     5 | 4.7 F F Q 10%, 25V X7R ceramic capacitors (0805) Taiyo Yuden TMK212BJ475KG |
-| C8_1, C8_2             |     2 | 22 F F Q 20%, 4V X5R ceramic capacitors (0603) Taiyo Yuden AMK107BJ226MA   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 1 | 2.2 F F Q 10%, 16V X7R ceramic capacitor (0805) Taiyo Yuden EMK212BJ225KG |
+| C6 | 1 | 1 F F Q 10%, 50V X7R ceramic capacitor (1206) Taiyo Yuden UMK316B7105KL |
+| C7, C15, C18, C21, C24 | 5 | 4.7 F F Q 10%, 25V X7R ceramic capacitors (0805) Taiyo Yuden TMK212BJ475KG |
+| C8_1, C8_2 | 2 | 22 F F Q 20%, 4V X5R ceramic capacitors (0603) Taiyo Yuden AMK107BJ226MA |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maximintegrated.com.
 
@@ -57,60 +57,60 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 * EP = Exposed pad.
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                                 |
-|--------------------------------------|-------|-----------------------------------------------------------------------------|
-| C9, C12, C13, C16, C19, C22          |     6 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Taiyo Yuden EMK105BJ104KV  |
-| C11                                  |     1 | 680 F F Q 20%, 16V aluminum electrolytic capacitor SANYO 16CE680AX          |
-| C14_1, C14_2, C17, C20_1, C20_2, C23 |     6 | 22 F F Q 10%, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK316BJ226ML  |
-| C25                                  |     0 | Not installed, ceramic capacitor (0603)                                     |
-| C26                                  |     1 | 0.022 F F Q 10%, 25V X7R ceramic capacitor (0402) Taiyo Yuden TMK105BJ223KV |
-| C27                                  |     1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K      |
-| C28                                  |     1 | 220pF Q 10%, 50V X5R ceramic capacitor (0402) Taiyo Yuden UMK105BJ221KV     |
-| D1, D2                               |     2 | 40V, 0.5A Schottky diodes (SOD123) ON Semi MBR0540T1G                       |
-| D3-D10, D11                          |     9 | Surface-mount LEDs, blue (0603) Kingbright APT1608PBCA                      |
-| D12                                  |     1 | Surface-mount LED, green (0603) Kingbright APT1608CGCK                      |
-| D13                                  |     1 | Surface-mount LED, yellow (0603) Kingbright APT1608SYCK                     |
-| D14                                  |     1 | Surface-mount LED, red (0603) Kingbright APT1608SRCP                        |
-| J1                                   |     1 | 2 x 8 vertical male header                                                  |
-| J2                                   |     1 | 1 x 8 single-row female receptacle Samtec SSW-108-01-T-S                    |
-| JU1, JU2.0- JU2.7, JU3               |    10 | 2-pin headers, 0.1in Sullins PEC36SAAN or equivalent                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9, C12, C13, C16, C19, C22 | 6 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) Taiyo Yuden EMK105BJ104KV |
+| C11 | 1 | 680 F F Q 20%, 16V aluminum electrolytic capacitor SANYO 16CE680AX |
+| C14_1, C14_2, C17, C20_1, C20_2, C23 | 6 | 22 F F Q 10%, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK316BJ226ML |
+| C25 | 0 | Not installed, ceramic capacitor (0603) |
+| C26 | 1 | 0.022 F F Q 10%, 25V X7R ceramic capacitor (0402) Taiyo Yuden TMK105BJ223KV |
+| C27 | 1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C28 | 1 | 220pF Q 10%, 50V X5R ceramic capacitor (0402) Taiyo Yuden UMK105BJ221KV |
+| D1, D2 | 2 | 40V, 0.5A Schottky diodes (SOD123) ON Semi MBR0540T1G |
+| D3-D10, D11 | 9 | Surface-mount LEDs, blue (0603) Kingbright APT1608PBCA |
+| D12 | 1 | Surface-mount LED, green (0603) Kingbright APT1608CGCK |
+| D13 | 1 | Surface-mount LED, yellow (0603) Kingbright APT1608SYCK |
+| D14 | 1 | Surface-mount LED, red (0603) Kingbright APT1608SRCP |
+| J1 | 1 | 2 x 8 vertical male header |
+| J2 | 1 | 1 x 8 single-row female receptacle Samtec SSW-108-01-T-S |
+| JU1, JU2.0- JU2.7, JU3 | 10 | 2-pin headers, 0.1in Sullins PEC36SAAN or equivalent |
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                        |
-|----------------------|-------|--------------------------------------------------------------------|
-| L1                   |     1 | 10 F H, 1.2A, 145m I DCR inductor TOKO DE3518 Series 1127AS-100M   |
-| L2, L4               |     2 | 4.7 F H, 1.75A, 60m I DCR inductors TOKO DE3518 Series 1127AS-4R7M |
-| L3, L5               |     2 | 4.3 F H, 2.65A, 70m I DCR inductors TOKO DE4518 Series 1124BS-4R3M |
-| L6                   |     1 | 10 F H, 1.75A, 120m I DCR inductor TOKO DE4518 Series 1124BS-100M  |
-| Q1                   |     1 | 30V dual n-/p-MOSFET (8 SO) Fairchild FDS8958B                     |
-| R1, R3               |     2 | 10 I , 1/16W Q 1% resistors (0402)                                 |
-| R2                   |     1 | 0.015 I , 1/4W Q 1% resistor (1206) Vishay WSL1206R0150FEA         |
-| R4                   |     1 | 0 I Q 1% resistor (0805)                                           |
-| R5, R6, R29, R30-R33 |     7 | 0 I Q 1% resistors (0402)                                          |
-| R7, R25, R26, R27    |     0 | Not installed, resistors (0402)                                    |
-| R8-R11               |     4 | 100 I Q 1% resistors (0402)                                        |
-| R12-R19              |     8 | 100k I Q 1% resistors (0402)                                       |
-| R20-R24              |     5 | 10k I Q 1% resistors (0402)                                        |
-| R28                  |     1 | 24.9k I Q 1% resistor (0402)                                       |
-| U1                   |     1 | Power-management IC (56 TQFN-EP*) Maxim MAX8904ETN+                |
-| -                    |     9 | Shunts, 2 positions Sullins STC02SYAN or equivalent                |
-| -                    |     1 | PCB: MAX8904 EVALUATION KIT+                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 10 F H, 1.2A, 145m I DCR inductor TOKO DE3518 Series 1127AS-100M |
+| L2, L4 | 2 | 4.7 F H, 1.75A, 60m I DCR inductors TOKO DE3518 Series 1127AS-4R7M |
+| L3, L5 | 2 | 4.3 F H, 2.65A, 70m I DCR inductors TOKO DE4518 Series 1124BS-4R3M |
+| L6 | 1 | 10 F H, 1.75A, 120m I DCR inductor TOKO DE4518 Series 1124BS-100M |
+| Q1 | 1 | 30V dual n-/p-MOSFET (8 SO) Fairchild FDS8958B |
+| R1, R3 | 2 | 10 I , 1/16W Q 1% resistors (0402) |
+| R2 | 1 | 0.015 I , 1/4W Q 1% resistor (1206) Vishay WSL1206R0150FEA |
+| R4 | 1 | 0 I Q 1% resistor (0805) |
+| R5, R6, R29, R30-R33 | 7 | 0 I Q 1% resistors (0402) |
+| R7, R25, R26, R27 | 0 | Not installed, resistors (0402) |
+| R8-R11 | 4 | 100 I Q 1% resistors (0402) |
+| R12-R19 | 8 | 100k I Q 1% resistors (0402) |
+| R20-R24 | 5 | 10k I Q 1% resistors (0402) |
+| R28 | 1 | 24.9k I Q 1% resistor (0402) |
+| U1 | 1 | Power-management IC (56 TQFN-EP*) Maxim MAX8904ETN+ |
+| - | 9 | Shunts, 2 positions Sullins STC02SYAN or equivalent |
+| - | 1 | PCB: MAX8904 EVALUATION KIT+ |
 
 ## Evaluates:  MAX8904 MAX8904 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Kingbright Corporation                 | 909-468-0500 | www.kingbrightusa.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Kingbright Corporation | 909-468-0500 | www.kingbrightusa.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Samtec, Inc.                           | 800-726-8329 | www.samtec.com              |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselecstronics.com |
-| Taiyo Yuden                            | 847-925-0888 | www.yuden.co.jp             |
-| TOKO                                   | 847-297-0070 | www.toko.com                |
-| ON Semiconductor                       | 888-743-7826 | www.onsemi.com              |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Samtec, Inc. | 800-726-8329 | www.samtec.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselecstronics.com |
+| Taiyo Yuden | 847-925-0888 | www.yuden.co.jp |
+| TOKO | 847-297-0070 | www.toko.com |
+| ON Semiconductor | 888-743-7826 | www.onsemi.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -118,12 +118,12 @@ Indicate that you are using the MAX8904 when contacting these component supplier
 
 ## MAX8904 EV Kit Files
 
-| FILES                   | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX8904.EXE             | Application program                        |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILES | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX8904.EXE | Application program |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -244,13 +244,13 @@ The  current-limited  switch  (CLS)  allows  the  MAX8904 to control the amount 
 
 ## Table 1. Step-Down Converter Output Voltage and Output Current
 
-| OUTPUT   | VOLTAGE (V)   |   CURRENT (mA) |
-|----------|---------------|----------------|
-| 1V2      | 1.2           |            600 |
-| 1V8      | 1.8           |            975 |
-| 3V3      | 3.3           |           1250 |
-| 5V0      | 5             |            800 |
-| ADJ      | 3 to 5.067    |           1500 |
+| OUTPUT | VOLTAGE (V) | CURRENT (mA) |
+| - | - | - |
+| 1V2 | 1.2 | 600 |
+| 1V8 | 1.8 | 975 |
+| 3V3 | 3.3 | 1250 |
+| 5V0 | 5 | 800 |
+| ADJ | 3 to 5.067 | 1500 |
 
 off.  The  CLS  can  be  enabled/disabled  by  checking/ unchecking the CLSEN bit in the Enable register.
 

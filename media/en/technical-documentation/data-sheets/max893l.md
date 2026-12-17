@@ -30,9 +30,9 @@ The MAX893L is available in an 8-pin SO package.
 
 ## Ordering Information
 
-| PART       | TEMP. RANGE    | PIN-PACKAGE   |
-|------------|----------------|---------------|
-| MAX893LESA | -40°C to +85°C | 8 SO          |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX893LESA | -40°C to +85°C | 8 SO |
 
 ## Pin Configuration
 
@@ -46,12 +46,12 @@ The MAX893L is available in an 8-pin SO package.
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| IN to GND                                                             | ................................................................-0.3V to +6V   |
-|-----------------------------------------------------------------------|--------------------------------------------------------------------------------|
-| ON , FAULT to GND                                                     | .................................................-0.3V to +6V                  |
-| SET, OUT to GND ......................................                | -0.3V to (V IN + 0.3V)                                                         |
-| Maximum Continuous Short-Circuit Switch Current                       | .............2.0A                                                              |
-| Continuous Power Dissipation (T A = +70°C) SO (derate 5.88mW/°C above | +70°C) .........................471mW                                          |
+| IN to GND | ................................................................-0.3V to +6V |
+| - | - |
+| ON , FAULT to GND | .................................................-0.3V to +6V |
+| SET, OUT to GND ...................................... | -0.3V to (V IN + 0.3V) |
+| Maximum Continuous Short-Circuit Switch Current | .............2.0A |
+| Continuous Power Dissipation (T A = +70°C) SO (derate 5.88mW/°C above | +70°C) .........................471mW |
 
 Operating Temperature Range
 
@@ -67,31 +67,31 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VIN = 3V, TA = 0°C to +85°C , unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                                            | CONDITIONS                                     |   MIN |   TYP |   MAX | UNITS   |
-|------------------------------------------------------|------------------------------------------------|-------|-------|-------|---------|
-| Operating Voltage                                    |                                                |   2.7 |       |   5.5 | V       |
-| Quiescent Current                                    | V IN = 5V, ON = GND, I OUT = 0                 |       |    13 |    20 | µA      |
-| Off-Supply Current                                   | ON = IN, V IN = V OUT = 5.5V                   |       |  0.03 |     1 | µA      |
-| Off-Switch Current                                   | ON = IN, V IN = 5.5V, V OUT = 0                |       |  0.04 |    15 | µA      |
-| Undervoltage Lockout                                 | Rising edge, 1% hysteresis                     |   2.0 |   2.4 |   2.6 | V       |
-| On-Resistance                                        | V IN = 4.5V                                    |       |    70 |   125 | m Ω     |
-| On-Resistance                                        | V IN = 3.0V                                    |       |    88 |   160 |         |
-| Current-Limit-Amplifier Threshold                    | V SET required to turn the switch off (Note 1) | 1.178 | 1.240 | 1.302 | V       |
-| Maximum Programmable Continuous Output Current Limit |                                                |       |   1.2 |       | A       |
-| Short-Circuit Current                                |                                                |       |   1.8 |       | A       |
-| I OUT to I SET Current Ratio                         | I OUT = 500mA, V OUT > 1.6V                    |   920 |  1080 |  1250 | A/A     |
-| ON Input Voltage Low                                 | V IN = 2.7V to 5.5V                            |       |       |   0.8 | V       |
-| ON Input Voltage High                                | V IN = 2.7V to 3.6V                            |   2.0 |       |       | V       |
-| ON Input Voltage High                                | V IN = 4.5V to 5.5V                            |   2.4 |       |       | V       |
-| ON Input Leakage Current                             | V ON = 5.5V                                    |       |  0.01 |     1 | µA      |
-| I SET Bias Current                                   | V SET = 1.24V, I OUT = 0; V IN = V OUT         |       |   0.5 |     3 | µA      |
-| FAULT Logic Output Voltage Low                       | I SINK = 1mA, V SET = 1.4V                     |       |       |   0.4 | V       |
-| FAULT Logic Output High Leakage Current              | V FAULT = 5.5V, V SET = 1V                     |       |  0.05 |     1 | µA      |
-| Slow Current-Loop Response Time                      | 20% current overdrive, V IN = 5V               |       |     5 |       | µs      |
-| Fast Current-Loop Response Time                      |                                                |       |     2 |       | µs      |
-| Turn-On Time                                         | V IN = 5V, I OUT = 500mA                       |       |    80 |   200 | µs      |
-| Turn-On Time                                         | V IN = 3V, I OUT = 500mA                       |       |   115 |       | µs      |
-| Turn-Off Time                                        | V IN = 5V, I OUT = 500mA                       |     2 |     4 |       | µs      |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Operating Voltage |  | 2.7 |  | 5.5 | V |
+| Quiescent Current | V IN = 5V, ON = GND, I OUT = 0 |  | 13 | 20 | µA |
+| Off-Supply Current | ON = IN, V IN = V OUT = 5.5V |  | 0.03 | 1 | µA |
+| Off-Switch Current | ON = IN, V IN = 5.5V, V OUT = 0 |  | 0.04 | 15 | µA |
+| Undervoltage Lockout | Rising edge, 1% hysteresis | 2.0 | 2.4 | 2.6 | V |
+| On-Resistance | V IN = 4.5V |  | 70 | 125 | m Ω |
+| On-Resistance | V IN = 3.0V |  | 88 | 160 |  |
+| Current-Limit-Amplifier Threshold | V SET required to turn the switch off (Note 1) | 1.178 | 1.240 | 1.302 | V |
+| Maximum Programmable Continuous Output Current Limit |  |  | 1.2 |  | A |
+| Short-Circuit Current |  |  | 1.8 |  | A |
+| I OUT to I SET Current Ratio | I OUT = 500mA, V OUT > 1.6V | 920 | 1080 | 1250 | A/A |
+| ON Input Voltage Low | V IN = 2.7V to 5.5V |  |  | 0.8 | V |
+| ON Input Voltage High | V IN = 2.7V to 3.6V | 2.0 |  |  | V |
+| ON Input Voltage High | V IN = 4.5V to 5.5V | 2.4 |  |  | V |
+| ON Input Leakage Current | V ON = 5.5V |  | 0.01 | 1 | µA |
+| I SET Bias Current | V SET = 1.24V, I OUT = 0; V IN = V OUT |  | 0.5 | 3 | µA |
+| FAULT Logic Output Voltage Low | I SINK = 1mA, V SET = 1.4V |  |  | 0.4 | V |
+| FAULT Logic Output High Leakage Current | V FAULT = 5.5V, V SET = 1V |  | 0.05 | 1 | µA |
+| Slow Current-Loop Response Time | 20% current overdrive, V IN = 5V |  | 5 |  | µs |
+| Fast Current-Loop Response Time |  |  | 2 |  | µs |
+| Turn-On Time | V IN = 5V, I OUT = 500mA |  | 80 | 200 | µs |
+| Turn-On Time | V IN = 3V, I OUT = 500mA |  | 115 |  | µs |
+| Turn-Off Time | V IN = 5V, I OUT = 500mA | 2 | 4 |  | µs |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -103,20 +103,20 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VIN = 3V, TA = -40°C to +85°C , unless otherwise noted.) (Note 2)
 
-| PARAMETER                         | CONDITIONS                                     |   MIN | TYP   |   MAX | UNITS   |
-|-----------------------------------|------------------------------------------------|-------|-------|-------|---------|
-| Operating Voltage                 |                                                |   3.0 |       |   5.5 | V       |
-| Quiescent Current                 | V IN = 5V, ON = GND, I OUT = 0                 |       |       |    30 | µA      |
-| Off-Supply Current                | ON = IN, V IN = V OUT = 5.5V                   |       |       |   2.2 | µA      |
-| Off-Switch Current                | ON = IN, V IN = 5.5V, V OUT = 0                |       |       |    15 | µA      |
-| Undervoltage Lockout              | Rising edge, 1% hysteresis                     |   2.0 |       |   2.9 | V       |
-| On-Resistance                     | V IN = 4.5V                                    |       |       |   125 | m Ω     |
-| On-Resistance                     | V IN = 3.0V                                    |       |       |   160 | m Ω     |
-| Current-Limit-Amplifier Threshold | V SET required to turn the switch off (Note 1) |  1.14 |       |  1.34 | V       |
-| I OUT to I SET Current Ratio      | I OUT = 500mA, V OUT > 1.6V                    |   865 |       |  1300 | A/A     |
-| FAULT Logic Output Voltage Low    | I SINK = 1mA, V SET = 1.4V                     |       |       |   0.4 | V       |
-| Turn-On Time                      | V IN = 5V, I OUT = 500mA                       |       |       |   200 | µs      |
-| Turn-Off Time                     | V IN = 5V, I OUT = 500mA                       |     1 |       |    20 | µs      |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Operating Voltage |  | 3.0 |  | 5.5 | V |
+| Quiescent Current | V IN = 5V, ON = GND, I OUT = 0 |  |  | 30 | µA |
+| Off-Supply Current | ON = IN, V IN = V OUT = 5.5V |  |  | 2.2 | µA |
+| Off-Switch Current | ON = IN, V IN = 5.5V, V OUT = 0 |  |  | 15 | µA |
+| Undervoltage Lockout | Rising edge, 1% hysteresis | 2.0 |  | 2.9 | V |
+| On-Resistance | V IN = 4.5V |  |  | 125 | m Ω |
+| On-Resistance | V IN = 3.0V |  |  | 160 | m Ω |
+| Current-Limit-Amplifier Threshold | V SET required to turn the switch off (Note 1) | 1.14 |  | 1.34 | V |
+| I OUT to I SET Current Ratio | I OUT = 500mA, V OUT > 1.6V | 865 |  | 1300 | A/A |
+| FAULT Logic Output Voltage Low | I SINK = 1mA, V SET = 1.4V |  |  | 0.4 | V |
+| Turn-On Time | V IN = 5V, I OUT = 500mA |  |  | 200 | µs |
+| Turn-Off Time | V IN = 5V, I OUT = 500mA | 1 |  | 20 | µs |
 
 Note 1: Tested with IOUT = 100mA and VSET raised until VIN - VOUT ‡ 0.8V.
 
@@ -162,14 +162,14 @@ C: V OUT , 5V/div
 
 ## Pin Description
 
-| PIN   | NAME   | FUNCTION                                                                                                                                                                            |
-|-------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 2  | IN     | Input. P-channel MOSFET source. Bypass IN with a 1µF capacitor to ground.                                                                                                           |
-| 3     | ON     | Active-Low Switch On Input. A logic low turns the switch on.                                                                                                                        |
-| 4     | GND    | Ground                                                                                                                                                                              |
-| 5     | SET    | Set Current-Limit Input. A resistor from SET to ground sets the current limit for the switch. R SET = 1.34 · 10 3 / I LIMIT, where I LIMIT is the desired current limit in amperes. |
-| 6, 7  | OUT    | Switch Output. P-channel MOSFET drain. Bypass OUT with a 0.1µF capacitor to ground.                                                                                                 |
-| 8     | FAULT  | Fault-Indicator Output. This open-drain output goes low when in current limit or when the die temperature exceeds +165°C.                                                           |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1, 2 | IN | Input. P-channel MOSFET source. Bypass IN with a 1µF capacitor to ground. |
+| 3 | ON | Active-Low Switch On Input. A logic low turns the switch on. |
+| 4 | GND | Ground |
+| 5 | SET | Set Current-Limit Input. A resistor from SET to ground sets the current limit for the switch. R SET = 1.34 · 10 3 / I LIMIT, where I LIMIT is the desired current limit in amperes. |
+| 6, 7 | OUT | Switch Output. P-channel MOSFET drain. Bypass OUT with a 0.1µF capacitor to ground. |
+| 8 | FAULT | Fault-Indicator Output. This open-drain output goes low when in current limit or when the die temperature exceeds +165°C. |
 
 ## Detailed Description
 

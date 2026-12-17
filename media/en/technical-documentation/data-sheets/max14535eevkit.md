@@ -7,12 +7,12 @@
 
 The MAX14535E evaluation kit (EV kit) demonstrates the MAX14535E double-pole/double-throw (DPDT) analog switch featuring negative signal capability, low onresistance (0.135 Ω RON), and input shunt resistors on the NO\_ terminals for click-and-pop reduction in portable audio applications. The IC features a spacesaving ultra-thin QFN package. The EV kit can operate from a +2.4V to +5.5V DC power supply and comes configured to operate from USB power.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1, C3-C7     |     6 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C2            |     1 | 10µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K   |
-| FB1           |     0 | Not installed, ferrite-bead inductor (0603)                         |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C7 | 6 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2 | 1 | 10µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K |
+| FB1 | 0 | Not installed, ferrite-bead inductor (0603) |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
 
 ## Features
 
@@ -26,25 +26,25 @@ The MAX14535E evaluation kit (EV kit) demonstrates the MAX14535E double-pole/dou
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14535EEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| OUT           |     1 | Stereo headphone jack (3.5mm)                                     |
-| R1-R4         |     4 | 0 ±5% resistors (1206)                                            |
-| USB           |     1 | USB type-B right-angle receptacle                                 |
-| U1            |     1 | DPDT analog switch (10 UTQFN) Maxim MAX14535EEVB+ (Top Mark: AAS) |
-| -             |     3 | Shunts (JU1, JU2, JU3)                                            |
-| -             |     1 | PCB: MAX14535E Evaluation Kit+                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OUT | 1 | Stereo headphone jack (3.5mm) |
+| R1-R4 | 4 | 0 ±5% resistors (1206) |
+| USB | 1 | USB type-B right-angle receptacle |
+| U1 | 1 | DPDT analog switch (10 UTQFN) Maxim MAX14535EEVB+ (Top Mark: AAS) |
+| - | 3 | Shunts (JU1, JU2, JU3) |
+| - | 1 | PCB: MAX14535E Evaluation Kit+ |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX14535E when contacting this component supplier.
@@ -83,10 +83,10 @@ JU3: Pins 2-3 (NC\_ terminals selected)
 
 ## Table 1. Power Supply Configuration (JU1)
 
-| SHUNT POSITION   | VCC PIN CONNECTION   | MAX14535E VCC POWER                                                            |
-|------------------|----------------------|--------------------------------------------------------------------------------|
-| 1-2*             | +5V                  | Connect a powered USB cable to the USB receptacle. VCC set to +5V USB power.** |
-| 2-3              | VIN PCB pad          | User-provided DC power supply. VCC range: +2.4V to +5.5V**                     |
+| SHUNT POSITION | VCC PIN CONNECTION | MAX14535E VCC POWER |
+| - | - | - |
+| 1-2* | +5V | Connect a powered USB cable to the USB receptacle. VCC set to +5V USB power.** |
+| 2-3 | VIN PCB pad | User-provided DC power supply. VCC range: +2.4V to +5.5V** |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -114,19 +114,19 @@ Jumper JU2 configures the MAX14535E enable input (EN). The EN signal can also be
 
 ## Table 2. Switch Enable Configuration (JU2)
 
-| SHUNT POSITION   | EN PIN CONNECTION   | SWITCH ENABLE                                      |
-|------------------|---------------------|----------------------------------------------------|
-| 1-2*             | VCC                 | Switch enabled                                     |
-| 2-3              | GND                 | Switch set to high impedance                       |
-| -                | EN PCB pad          | Driven by external controller; remove capacitor C6 |
+| SHUNT POSITION | EN PIN CONNECTION | SWITCH ENABLE |
+| - | - | - |
+| 1-2* | VCC | Switch enabled |
+| 2-3 | GND | Switch set to high impedance |
+| - | EN PCB pad | Driven by external controller; remove capacitor C6 |
 
 ## Table 3. Digital Control Configuration (JU3)
 
-| SHUNT POSITION   | CB PIN CONNECTION   | SWITCH POSITION                                    |
-|------------------|---------------------|----------------------------------------------------|
-| 1-2              | VCC                 | NO_                                                |
-| 2-3*             | GND                 | NC_                                                |
-| -                | CB PCB pad          | Driven by external controller; remove capacitor C7 |
+| SHUNT POSITION | CB PIN CONNECTION | SWITCH POSITION |
+| - | - | - |
+| 1-2 | VCC | NO_ |
+| 2-3* | GND | NC_ |
+| - | CB PCB pad | Driven by external controller; remove capacitor C7 |
 
 <!-- image -->
 

@@ -9,13 +9,13 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                             |
-|--------------------------------|-------|-------------------------------------------------------------------------|
-| C2, C16                        |     2 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105KA12    |
-| C3                             |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104KA01   |
-| C4                             |     1 | 10µF ±10%, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ106KG-T |
-| C5, C6, C10, C12-C14, C18, C21 |     8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K     |
-| C7, C8, C17                    |     3 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102KA01 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C16 | 2 | 1µF ±10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105KA12 |
+| C3 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H104KA01 |
+| C4 | 1 | 10µF ±10%, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ106KG-T |
+| C5, C6, C10, C12-C14, C18, C21 | 8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C7, C8, C17 | 3 | 1000pF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102KA01 |
 
 Windows, Windows XP, and Windows Vista are registered trademarks and registered service marks of Microsoft Corporation.
 
@@ -38,15 +38,15 @@ Windows, Windows XP, and Windows Vista are registered trademarks and registered 
 - Proven	PCB	Layout
 - Fully	Assembled	and	Tested
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                          |
-|----------------------------------|-------|----------------------------------------------------------------------|
-| C9, C11, C15, C19, C20, C22, C25 |     7 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K    |
-| C23, C24                         |     2 | 18pF ±5%, 50V COG ceramic capacitors (0603) Murata GRM1885C1H180J    |
-| D1                               |     1 | Schottky diode (SC79) NXP RB751S40,115                               |
-| D2                               |     1 | TVS diode (SMA) Burns SMAJ36CA                                       |
-| FB1                              |     1 | 600Ω ferrite bead (0805) API Delevan EMI0805R-600                    |
-| J1                               |     1 | Mini-USB type-B, right-angle PC-mount receptacle Hirose UX60A-MB-5ST |
-| J2                               |     0 | Not installed, 10-pin (2 x 5) header, 0.1in centers                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9, C11, C15, C19, C20, C22, C25 | 7 | 1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C23, C24 | 2 | 18pF ±5%, 50V COG ceramic capacitors (0603) Murata GRM1885C1H180J |
+| D1 | 1 | Schottky diode (SC79) NXP RB751S40,115 |
+| D2 | 1 | TVS diode (SMA) Burns SMAJ36CA |
+| FB1 | 1 | 600Ω ferrite bead (0805) API Delevan EMI0805R-600 |
+| J1 | 1 | Mini-USB type-B, right-angle PC-mount receptacle Hirose UX60A-MB-5ST |
+| J2 | 0 | Not installed, 10-pin (2 x 5) header, 0.1in centers |
 
 <!-- image -->
 
@@ -54,42 +54,42 @@ Windows, Windows XP, and Windows Vista are registered trademarks and registered 
 
 ## Component List (continued)
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                           |
-|----------------|-------|-----------------------------------------------------------------------|
-| J3-J7, J9, J11 |     6 | 2-pin headers, 0.1in centers Sullins PEC36SAAN                        |
-| J8             |     1 | 3-pin header. 0.1in center Sullins PEC36SAAN                          |
-| J10            |     1 | 2.54mm, 2-position, side-entry terminal block Phoenix Contact 1725656 |
-| Q1             |     1 | N-channel MOSFET (SOT223) Fairchild NDT014L                           |
-| Q2             |     1 | Bipolar npn transistor (SOT23) NXP MMBT3904,215                       |
-| R1             |     1 | 287kΩ ±0.1%, 1/10W resistor (0603) Panasonic ERA-3AEB2873V            |
-| R2             |     1 | 24.9kΩ ±0.1%, 1/10W resistor (0603) Susumu RG1608P-2492-B             |
-| R3             |     1 | 2MΩ ±1%, 1/10W resistor (0603) ROYALOHM TC0650F2004T4E                |
-| R4, R8         |     2 | 301Ω ±1%, 1/10W resistors (0603) Panasonic ERJ-3EKF3010V              |
-| R5, R12, R18   |     3 | 1kΩ ±1%, 1/10W resistors (0603) Panasonic ERJ-3EKF1001V               |
-| R6, R15-R17    |     4 | 24.3Ω ±1%, 1/10W resistors (0603) Panasonic ERJ-3EKF24R3V             |
-| R7             |     1 | 100Ω ±0.1%, 1/10W resistor (0603) Panasonic ERA-3AEB101V              |
-| R9, R10        |     2 | 10kΩ ±1%, 1/10W resistors (0603) Panasonic ERJ-3EKF1002V              |
-| R11, R13       |     2 | 49.9kΩ ±1%, 1/10W resistor (0603) Panasonic ERJ-3EKF4992V             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3-J7, J9, J11 | 6 | 2-pin headers, 0.1in centers Sullins PEC36SAAN |
+| J8 | 1 | 3-pin header. 0.1in center Sullins PEC36SAAN |
+| J10 | 1 | 2.54mm, 2-position, side-entry terminal block Phoenix Contact 1725656 |
+| Q1 | 1 | N-channel MOSFET (SOT223) Fairchild NDT014L |
+| Q2 | 1 | Bipolar npn transistor (SOT23) NXP MMBT3904,215 |
+| R1 | 1 | 287kΩ ±0.1%, 1/10W resistor (0603) Panasonic ERA-3AEB2873V |
+| R2 | 1 | 24.9kΩ ±0.1%, 1/10W resistor (0603) Susumu RG1608P-2492-B |
+| R3 | 1 | 2MΩ ±1%, 1/10W resistor (0603) ROYALOHM TC0650F2004T4E |
+| R4, R8 | 2 | 301Ω ±1%, 1/10W resistors (0603) Panasonic ERJ-3EKF3010V |
+| R5, R12, R18 | 3 | 1kΩ ±1%, 1/10W resistors (0603) Panasonic ERJ-3EKF1001V |
+| R6, R15-R17 | 4 | 24.3Ω ±1%, 1/10W resistors (0603) Panasonic ERJ-3EKF24R3V |
+| R7 | 1 | 100Ω ±0.1%, 1/10W resistor (0603) Panasonic ERA-3AEB101V |
+| R9, R10 | 2 | 10kΩ ±1%, 1/10W resistors (0603) Panasonic ERJ-3EKF1002V |
+| R11, R13 | 2 | 49.9kΩ ±1%, 1/10W resistor (0603) Panasonic ERJ-3EKF4992V |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Evaluates: Reference Design of 4-20mA Loop-Powered Transmitter
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                  |
-|-------------------|-------|------------------------------------------------------------------------------|
-| R14, R19, R22-R24 |     5 | 100Ω ±1%, 1/10W resistors (0603) Panasonic ERJ-3EKF101V                      |
-| R20               |     1 | 3.3kΩ ±1%, 1/10W resistor (0603) Panasonic ERJ-3EKF3301V                     |
-| RS                |     1 | 10Ω ±0.1%, 1/10W resistor (0603) Bourns CRT0603BY10R0ELF                     |
-| TP1               |     1 | Red PC test point, compact 0.06in Kobiconn 151-107-RC                        |
-| TP2               |     1 | Black PC test point, compact 0.06in Kobiconn 151-103-RC                      |
-| TP3-TP13          |    11 | Turret terminal pins Mill-Max 2108-2-00-44-00-00-07-0                        |
-| U1                |     1 | 16-bit VOUT DAC (8 µMAX ® ) Maxim MAX5216GUA+                                |
-| U2                |     1 | Single zero-drift RRIO op amp (5 SC70) Maxim MAX9620AXK+                     |
-| U3                |     1 | 2.5V, 3ppm/ºC, low-power voltage reference (8 µMAX) Maxim MAX6133A25+        |
-| U4                |     1 | 3.3V, ultra-low quiescent current, LDO (6 TDFN) Maxim MAX15007AATT+          |
-| U5                |     1 | 16-bit microcontroller with USB 2.0 interface (64 LQFP) Maxim MAXQ622G-0000+ |
-| Y1                |     1 | 12MHz crystal oscillator (HC49US) Citizen HCM49-12.000MABJ-UT                |
-| -                 |     1 | PCB: MAX5216LPT Rev. A                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R14, R19, R22-R24 | 5 | 100Ω ±1%, 1/10W resistors (0603) Panasonic ERJ-3EKF101V |
+| R20 | 1 | 3.3kΩ ±1%, 1/10W resistor (0603) Panasonic ERJ-3EKF3301V |
+| RS | 1 | 10Ω ±0.1%, 1/10W resistor (0603) Bourns CRT0603BY10R0ELF |
+| TP1 | 1 | Red PC test point, compact 0.06in Kobiconn 151-107-RC |
+| TP2 | 1 | Black PC test point, compact 0.06in Kobiconn 151-103-RC |
+| TP3-TP13 | 11 | Turret terminal pins Mill-Max 2108-2-00-44-00-00-07-0 |
+| U1 | 1 | 16-bit VOUT DAC (8 µMAX ® ) Maxim MAX5216GUA+ |
+| U2 | 1 | Single zero-drift RRIO op amp (5 SC70) Maxim MAX9620AXK+ |
+| U3 | 1 | 2.5V, 3ppm/ºC, low-power voltage reference (8 µMAX) Maxim MAX6133A25+ |
+| U4 | 1 | 3.3V, ultra-low quiescent current, LDO (6 TDFN) Maxim MAX15007AATT+ |
+| U5 | 1 | 16-bit microcontroller with USB 2.0 interface (64 LQFP) Maxim MAXQ622G-0000+ |
+| Y1 | 1 | 12MHz crystal oscillator (HC49US) Citizen HCM49-12.000MABJ-UT |
+| - | 1 | PCB: MAX5216LPT Rev. A |
 
 │
 
@@ -97,19 +97,19 @@ Windows, Windows XP, and Windows Vista are registered trademarks and registered 
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE          | WEBSITE                     |
-|----------------------------------------|----------------|-----------------------------|
-| API Delevan                            | 408-865-0344   | www.delevan.com             |
-| Bourns, Inc.                           | 408-496-0706   | www.bourns.com              |
-| Citizen America Corp.                  | 310-781-1460   | www.citizencrystal.com      |
-| Fairchild Semiconductor                | 888-522-5372   | www.fairchild.com           |
-| Hirose Electric Co., Ltd.              | 81-3-3491-9741 | www.hirose.com              |
-| Kobiconn                               | 800-346-6873   | www.mouser.com/kobiconn     |
-| Murata Electronics North America, Inc. | 770-436-1300   | www.murata-northamerica.com |
-| NXP Semiconductors                     | 408-474-8142   | www.nxp.com                 |
-| Panasonic Corp.                        | 800-344-2112   | www.panasonic.com           |
-| Sullins Electronics Corp.              | 760-744-0125   | www.sullinselectronics.com  |
-| Susumu International USA               | 208-328-0307   | www.susumu-usa.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| API Delevan | 408-865-0344 | www.delevan.com |
+| Bourns, Inc. | 408-496-0706 | www.bourns.com |
+| Citizen America Corp. | 310-781-1460 | www.citizencrystal.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchild.com |
+| Hirose Electric Co., Ltd. | 81-3-3491-9741 | www.hirose.com |
+| Kobiconn | 800-346-6873 | www.mouser.com/kobiconn |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| NXP Semiconductors | 408-474-8142 | www.nxp.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Susumu International USA | 208-328-0307 | www.susumu-usa.com |
 
 Note: Indicate that you are using the MAX5216LPT when contacting these component suppliers.
 
@@ -256,26 +256,26 @@ Note: The  4-20mA  Transmitter  Design  Calculator/Error Analyzer  spreadsheet  
 
 Table 1. 4-20mA Current-Loop Transmitter Error Analysis
 
-| COMPONENT           | TOL (±%)            | MINIMUM   | NOMINAL   | MAXIMUM   | UNITS   |
-|---------------------|---------------------|-----------|-----------|-----------|---------|
-| V REF               | 0.04                | 2.4990    | 2.5000    | 2.5010    | V       |
-| R1                  | 0.1                 | 286.71    | 287       | 287.29    | kΩ      |
-| R2                  | 0.1                 | 24.88     | 24.9      | 24.92     | kΩ      |
-| R3                  | 1                   | 1980.00   | 2000      | 2020.00   | kΩ      |
-| R SENSE             | 0.1                 | 0.00999   | 0.0100    | 0.01001   | kΩ      |
-| -                   | -                   | MINIMUM   | NOMINAL   | MAXIMUM   | UNITS   |
-| Zero-scale DAC code | Zero-scale DAC code | 0         | 0         | 0         | Decimal |
-| Zero-scale I OUT    | Zero-scale I OUT    | 3.07430   | 3.11250   | 3.15149   | mA      |
-| 4mADAC code         | 4mADAC code         | 2806      | 2682      | 2555      | Decimal |
-| 4mAI OUT            | 4mAI OUT            | 3.99984   | 4.00015   | 3.99999   | mA      |
-| Full-scale DAC code | Full-scale DAC code | 65535     | 65535     | 65535     | Decimal |
-| Full-scale I OUT    | Full-scale I OUT    | 24.69058  | 24.8024   | 24.91527  | mA      |
-| 20mADAC code        | 20mADAC code        | 51314     | 51025     | 50734     | Decimal |
-| 20mA I OUT          | 20mA I OUT          | 19.99988  | 20.00007  | 19.99995  | mA      |
-| 4mAerror            | 4mAerror            | -0.00410  | 0.00381   | -0.00016  | %FS     |
-| 20mA error          | 20mA error          | -0.00061  | 0.00035   | -0.00026  | %FS     |
-| 24mA I OUT DAC code | 24mA I OUT DAC code | 63441     | 63111     | 62779     | Decimal |
-| 24mA I OUT          | 24mA I OUT          | 23.99989  | 24.00013  | 24.00002  | mA      |
+| COMPONENT | TOL (±%) | MINIMUM | NOMINAL | MAXIMUM | UNITS |
+| - | - | - | - | - | - |
+| V REF | 0.04 | 2.4990 | 2.5000 | 2.5010 | V |
+| R1 | 0.1 | 286.71 | 287 | 287.29 | kΩ |
+| R2 | 0.1 | 24.88 | 24.9 | 24.92 | kΩ |
+| R3 | 1 | 1980.00 | 2000 | 2020.00 | kΩ |
+| R SENSE | 0.1 | 0.00999 | 0.0100 | 0.01001 | kΩ |
+| - | - | MINIMUM | NOMINAL | MAXIMUM | UNITS |
+| Zero-scale DAC code | Zero-scale DAC code | 0 | 0 | 0 | Decimal |
+| Zero-scale I OUT | Zero-scale I OUT | 3.07430 | 3.11250 | 3.15149 | mA |
+| 4mADAC code | 4mADAC code | 2806 | 2682 | 2555 | Decimal |
+| 4mAI OUT | 4mAI OUT | 3.99984 | 4.00015 | 3.99999 | mA |
+| Full-scale DAC code | Full-scale DAC code | 65535 | 65535 | 65535 | Decimal |
+| Full-scale I OUT | Full-scale I OUT | 24.69058 | 24.8024 | 24.91527 | mA |
+| 20mADAC code | 20mADAC code | 51314 | 51025 | 50734 | Decimal |
+| 20mA I OUT | 20mA I OUT | 19.99988 | 20.00007 | 19.99995 | mA |
+| 4mAerror | 4mAerror | -0.00410 | 0.00381 | -0.00016 | %FS |
+| 20mA error | 20mA error | -0.00061 | 0.00035 | -0.00026 | %FS |
+| 24mA I OUT DAC code | 24mA I OUT DAC code | 63441 | 63111 | 62779 | Decimal |
+| 24mA I OUT | 24mA I OUT | 23.99989 | 24.00013 | 24.00002 | mA |
 
 Note:
 
@@ -343,18 +343,18 @@ The microcontroller on the EV kit board can also be programmed	 with	 custom	 fi
 
 ## Table 2. JTAG Connector Description (J2)
 
-|   PIN | LABEL   | FUNCTION                        |
-|-------|---------|---------------------------------|
-|     1 | TCK     | Test clock                      |
-|     2 | GND     | Digital ground                  |
-|     3 | TDO     | Test data output                |
-|     4 | N.C.    | No connect                      |
-|     5 | TMS     | Test mode select                |
-|     6 | RST     | Reset                           |
-|     7 | N.C.    | No connection                   |
-|     8 | +5V     | +5V from the JTAG debug adapter |
-|     9 | TDI     | Test data input                 |
-|    10 | GND     | Digital ground                  |
+| PIN | LABEL | FUNCTION |
+| - | - | - |
+| 1 | TCK | Test clock |
+| 2 | GND | Digital ground |
+| 3 | TDO | Test data output |
+| 4 | N.C. | No connect |
+| 5 | TMS | Test mode select |
+| 6 | RST | Reset |
+| 7 | N.C. | No connection |
+| 8 | +5V | +5V from the JTAG debug adapter |
+| 9 | TDI | Test data input |
+| 10 | GND | Digital ground |
 
 │
 
@@ -396,8 +396,8 @@ Contact the Support Center at https://support.maximintegrated.com/designdesk/ind
 
 ## Ordering Information
 
-| PART        | TYPE   |
-|-------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5216LPT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -408,9 +408,9 @@ Contact the Support Center at https://support.maximintegrated.com/designdesk/ind
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

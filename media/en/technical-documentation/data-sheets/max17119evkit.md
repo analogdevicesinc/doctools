@@ -19,34 +19,34 @@ The EV kit requires a +12V to +38V power supply (GON1, GON2) and a -12V to -2V n
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17119EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                                     |   QTY | DESCRIPTION                                                           |
-|-----------------------------------------------------------------|-------|-----------------------------------------------------------------------|
-| A1-A9, FLK1, FLK2, FLK3, LDO_OUT, TP1- TP10, VST, Y1- Y9, YDCHG |    34 | Miniature red test points                                             |
-| C1                                                              |     1 | 0.1 F F Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E104K |
-| C2                                                              |     1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
-| C5, C6, C7                                                      |     3 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K  |
-| C8-C13, C82                                                     |     7 | 1000pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H102J  |
-| C14-C25, C83, C84                                               |    14 | 1800pF Q 10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H182K |
-| C26-C31, C85                                                    |     7 | 680pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H681J   |
-| C32-C37, C86                                                    |     7 | 220pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H221J   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| A1-A9, FLK1, FLK2, FLK3, LDO_OUT, TP1- TP10, VST, Y1- Y9, YDCHG | 34 | Miniature red test points |
+| C1 | 1 | 0.1 F F Q 10%, 25V X5R ceramic capacitor (0603) Murata GRM188R61E104K |
+| C2 | 1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M |
+| C5, C6, C7 | 3 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H105K |
+| C8-C13, C82 | 7 | 1000pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H102J |
+| C14-C25, C83, C84 | 14 | 1800pF Q 10%, 50V X7R ceramic capacitors (0402) Murata GRM155R71H182K |
+| C26-C31, C85 | 7 | 680pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H681J |
+| C32-C37, C86 | 7 | 220pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H221J |
 
-| DESIGNATION                                                    |   QTY | DESCRIPTION                                                             |
-|----------------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| C38-C43, C62, C64, C65, C66, C68, C70, C72, C73, C74, C76, C87 |    17 | 100pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J     |
-| C44-C49, C67, C75, C88                                         |     9 | 10pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J      |
-| C50-C55, C89                                                   |     7 | 51pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H510J      |
-| C56-C61, C90                                                   |     7 | 4pF Q 0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H4R0C   |
-| C63, C69, C71, C77                                             |     4 | 12pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H120J      |
-| C78, C81                                                       |     2 | 1.5pF Q 0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H1R5C |
-| C79, C80                                                       |     2 | 3pF Q 0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H3R0C   |
-| C91, C92, C93                                                  |     0 | Not installed, ceramic capacitors (1206)                                |
-| GND                                                            |     1 | Miniature black test point                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C38-C43, C62, C64, C65, C66, C68, C70, C72, C73, C74, C76, C87 | 17 | 100pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H101J |
+| C44-C49, C67, C75, C88 | 9 | 10pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J |
+| C50-C55, C89 | 7 | 51pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H510J |
+| C56-C61, C90 | 7 | 4pF Q 0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H4R0C |
+| C63, C69, C71, C77 | 4 | 12pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H120J |
+| C78, C81 | 2 | 1.5pF Q 0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H1R5C |
+| C79, C80 | 2 | 3pF Q 0.25pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H3R0C |
+| C91, C92, C93 | 0 | Not installed, ceramic capacitors (1206) |
+| GND | 1 | Miniature black test point |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -56,40 +56,40 @@ The EV kit requires a +12V to +38V power supply (GON1, GON2) and a -12V to -2V n
 
 * EP = Exposed pad.
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                     |
-|----------------------------------|-------|-------------------------------------------------|
-| J1                               |     1 | 2 x 10 right-angle receptacle                   |
-| JU1-JU10                         |    10 | 2-pin headers, 0.1in centers                    |
-| JU11-JU24                        |    14 | 3-pin headers, 0.1in centers                    |
-| P1                               |     0 | Not installed, 100-position, right-angle header |
-| R1                               |     1 | 68.1k I Q 1% resistor (0402)                    |
-| R2                               |     1 | 100k I Q 1% resistor (0402)                     |
-| R3, R8, R13, R18, R23, R28, R42  |     7 | 64.9 I Q 1%, 1/2W resistors (2010)              |
-| R4, R9, R14, R19, R24, R29, R43  |     7 | 64.9 I Q %1, 1/4W resistors (1206)              |
-| R5, R10, R15, R20, R25, R30, R44 |     7 | 64.9 I Q 1 resistors (0603)                     |
-| R6, R11, R16, R21, R26, R31, R45 |     7 | 124 I Q 1% resistors (0603)                     |
-| R7, R12, R17, R22, R27, R32, R46 |     7 | 249 I Q 1% resistors (0603)                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 2 x 10 right-angle receptacle |
+| JU1-JU10 | 10 | 2-pin headers, 0.1in centers |
+| JU11-JU24 | 14 | 3-pin headers, 0.1in centers |
+| P1 | 0 | Not installed, 100-position, right-angle header |
+| R1 | 1 | 68.1k I Q 1% resistor (0402) |
+| R2 | 1 | 100k I Q 1% resistor (0402) |
+| R3, R8, R13, R18, R23, R28, R42 | 7 | 64.9 I Q 1%, 1/2W resistors (2010) |
+| R4, R9, R14, R19, R24, R29, R43 | 7 | 64.9 I Q %1, 1/4W resistors (1206) |
+| R5, R10, R15, R20, R25, R30, R44 | 7 | 64.9 I Q 1 resistors (0603) |
+| R6, R11, R16, R21, R26, R31, R45 | 7 | 124 I Q 1% resistors (0603) |
+| R7, R12, R17, R22, R27, R32, R46 | 7 | 249 I Q 1% resistors (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| R33-R38       |     6 | 178 I Q 1% resistors (0603)                                               |
-| R39, R40, R41 |     3 | 10 IQ 5% resistors (0603)                                                 |
-| R47-R58       |    12 | 100k I Q 5% resistors (0603)                                              |
-| R59           |     1 | 100k I Q 1% resistor (0603)                                               |
-| R60           |     1 | 100k I potentiometer (single turn)                                        |
-| R61           |     1 | 30.1k I Q 1% resistor (0603)                                              |
-| R62           |     1 | 3.4k I Q 1% resistor (0603)                                               |
-| SW1           |     1 | 9-position DIP switch                                                     |
-| SW2           |     1 | 3-position DIP switch                                                     |
-| U1            |     1 | 10-channel scan driver with GPM (28 TQFN-EP*) Maxim MAX17119ETI+          |
-| U2            |     1 | Adjustable LDO regulator (8 TDFN-EP*) Maxim MAX6771TALD2+ (Top Mark: BEG) |
-| -             |    21 | Shunts                                                                    |
-| -             |     1 | PCB: MAX17119 EVALUATION KIT+                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R33-R38 | 6 | 178 I Q 1% resistors (0603) |
+| R39, R40, R41 | 3 | 10 IQ 5% resistors (0603) |
+| R47-R58 | 12 | 100k I Q 5% resistors (0603) |
+| R59 | 1 | 100k I Q 1% resistor (0603) |
+| R60 | 1 | 100k I potentiometer (single turn) |
+| R61 | 1 | 30.1k I Q 1% resistor (0603) |
+| R62 | 1 | 3.4k I Q 1% resistor (0603) |
+| SW1 | 1 | 9-position DIP switch |
+| SW2 | 1 | 3-position DIP switch |
+| U1 | 1 | 10-channel scan driver with GPM (28 TQFN-EP*) Maxim MAX17119ETI+ |
+| U2 | 1 | Adjustable LDO regulator (8 TDFN-EP*) Maxim MAX6771TALD2+ (Top Mark: BEG) |
+| - | 21 | Shunts |
+| - | 1 | PCB: MAX17119 EVALUATION KIT+ |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -112,12 +112,12 @@ Indicate that you are using the MAX17119 when contacting this component supplier
 - -12V to -2V, 1A DC power supply
 - Two voltmeters
 
-| JUMPER                      | SHUNT POSITION   |
-|-----------------------------|------------------|
-| JU1-JU10                    | Installed        |
-| JU11                        | 1-2              |
-| JU12-JU20, JU22, JU23, JU24 | 2-3              |
-| JU21                        | 1-2              |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1-JU10 | Installed |
+| JU11 | 1-2 |
+| JU12-JU20, JU22, JU23, JU24 | 2-3 |
+| JU21 | 1-2 |
 
 ## Detailed  Description of Hardware
 
@@ -166,10 +166,10 @@ The  EV  kit  provides  resistor/capacitor  loads  for  each output channel to m
 
 Table 2. GON2 Power Source Selection (JU11)
 
-| SHUNT POSITION   | GON2 IC PIN                                                  | GON2 INPUT RANGE (V)   |
-|------------------|--------------------------------------------------------------|------------------------|
-| 1-2              | Connected to GON1                                            | -                      |
-| 2-3              | Connected to external power source at GON2 and PGND PCB pads | +12 to +38             |
+| SHUNT POSITION | GON2 IC PIN | GON2 INPUT RANGE (V) |
+| - | - | - |
+| 1-2 | Connected to GON1 | - |
+| 2-3 | Connected to external power source at GON2 and PGND PCB pads | +12 to +38 |
 
 ## Inputs (A\_) Logic-Level Selection (JU12-JU20)
 
@@ -179,10 +179,10 @@ Install a shunt across pins 2-3 of the individual channels to  configure  the  i
 
 ## Table 3. Output Load Connection (JU1-JU10)
 
-| SHUNT POSITION   | MAX17119 Y1 - Y9 AND YDCHG OUTPUTS   | EV KIT FUNCTION                    |
-|------------------|--------------------------------------|------------------------------------|
-| Installed        | Connected to RC loads                | Outputs monitored at shunts        |
-| Not installed    | Disconnected from RC load            | No-load condition for scan drivers |
+| SHUNT POSITION | MAX17119 Y1 - Y9 AND YDCHG OUTPUTS | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Connected to RC loads | Outputs monitored at shunts |
+| Not installed | Disconnected from RC load | No-load condition for scan drivers |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -196,12 +196,12 @@ Install a shunt across pins 2-3 of the individual channels to  configure  the  i
 
 ## Table 4. Logic-Input Configuration (JU12-JU20)
 
-| SHUNT POSITION   | SW1 POSITION   | A_ INPUT LOGIC LEVEL                                         |
-|------------------|----------------|--------------------------------------------------------------|
-| 1-2              | -              | Square-wave signal applied through header P1 or J1 (A1-A6)   |
-| 1-2              | -              | Square-wave signal applied at SIGNAL_IN PCB pad (A7, A8, A9) |
-| 2-3              | Off            | Low                                                          |
-| 2-3              | On             | High                                                         |
+| SHUNT POSITION | SW1 POSITION | A_ INPUT LOGIC LEVEL |
+| - | - | - |
+| 1-2 | - | Square-wave signal applied through header P1 or J1 (A1-A6) |
+| 1-2 | - | Square-wave signal applied at SIGNAL_IN PCB pad (A7, A8, A9) |
+| 2-3 | Off | Low |
+| 2-3 | On | High |
 
 <!-- image -->
 
@@ -213,11 +213,11 @@ The LDO regulator output voltage can be adjusted from +2.2V to +5.3V using R60 a
 
 ## Table 5. Logic-Input Configuration (JU22, JU23, JU24)
 
-| SHUNT POSITION   | SW2 POSITION   | FLK_ INPUT LOGIC LEVEL                             |
-|------------------|----------------|----------------------------------------------------|
-| 1-2              | -              | Square-wave signal applied through header P1 or J1 |
-| 2-3              | Off            | Low                                                |
-| 2-3              | On             | High                                               |
+| SHUNT POSITION | SW2 POSITION | FLK_ INPUT LOGIC LEVEL |
+| - | - | - |
+| 1-2 | - | Square-wave signal applied through header P1 or J1 |
+| 2-3 | Off | Low |
+| 2-3 | On | High |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    5
 
@@ -263,10 +263,10 @@ Figure 4. MAX17119 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                               | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------|-----------------|
-|                 0 | 12/09           | Initial release                                                           | -               |
-|                 1 | 4/10            | Corrected step 13 and added step 14 in the Quick Start Procedures section | 3               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/09 | Initial release | - |
+| 1 | 4/10 | Corrected step 13 and added step 14 in the Quick Start Procedures section | 3 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

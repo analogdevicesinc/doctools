@@ -11,15 +11,15 @@ The EV kit features several configurations for the startup timer setting, curren
 
 VariableSpeed/BiLevel is a trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                        |
-|--------------------|-------|--------------------------------------------------------------------|
-| C1, C2, C6, C9     |     4 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H104KT |
-| C3, C4             |     2 | 1000µF, 16V OS-CON capacitors (H case) Sanyo 16SA1000M             |
-| C5                 |     0 | Not installed capacitor (H case)                                   |
-| C7, C8             |     0 | Not installed capacitors (0805)                                    |
-| D1, D2             |     2 | 3A, 30V Schottky diodes (M flat) Toshiba CMS02                     |
-| JU1, JU2, JU6      |     3 | 3-pin headers                                                      |
-| JU3, JU4, JU5, JU7 |     4 | 2-pin headers                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C6, C9 | 4 | 0.1µF ± 10%, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H104KT |
+| C3, C4 | 2 | 1000µF, 16V OS-CON capacitors (H case) Sanyo 16SA1000M |
+| C5 | 0 | Not installed capacitor (H case) |
+| C7, C8 | 0 | Not installed capacitors (0805) |
+| D1, D2 | 2 | 3A, 30V Schottky diodes (M flat) Toshiba CMS02 |
+| JU1, JU2, JU6 | 3 | 3-pin headers |
+| JU3, JU4, JU5, JU7 | 4 | 2-pin headers |
 
 - ♦
 
@@ -39,21 +39,21 @@ Input Voltage: 5V, VIN1 (As Configured) 1.8V, VIN2 (As Configured)
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX5919AEVKIT | 0°C to +70°C | 16 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5919AEVKIT | 0°C to +70°C | 16 QSOP |
 
 Note: To evaluate other versions of the MAX5918 and MAX5919, request the desired free sample IC with the MAX5919A EV kit.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| N1, N2        |     2 | 30V 100A N-channel MOSFETs (D 2 PAK) Fairchild FDB7045L                     |
-| R1, R2        |     2 | 0.0025 Ω ± 5%, 1W sense resistors (2512) Dale/Vishay WSL2512 0.0025 Ω ± 5%, |
-| R3, R4        |     2 | 20k Ω ± 1% resistors (0805)                                                 |
-| R5            |     1 | 723k Ω ± 0.5% resistor (0805) PWC-PWC0805-723K-D                            |
-| R6, R8        |     2 | 100k Ω ± 0.5% resistors (0805) IRC PFC-W0805R-02-100K-D                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1, N2 | 2 | 30V 100A N-channel MOSFETs (D 2 PAK) Fairchild FDB7045L |
+| R1, R2 | 2 | 0.0025 Ω ± 5%, 1W sense resistors (2512) Dale/Vishay WSL2512 0.0025 Ω ± 5%, |
+| R3, R4 | 2 | 20k Ω ± 1% resistors (0805) |
+| R5 | 1 | 723k Ω ± 0.5% resistor (0805) PWC-PWC0805-723K-D |
+| R6, R8 | 2 | 100k Ω ± 0.5% resistors (0805) IRC PFC-W0805R-02-100K-D |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,36 +69,36 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| R7            |     1 | 196k Ω ± 0.5% resistor (0805) IRC PFC-W0805R-02-196K-D |
-| R9, R15       |     2 | 1k Ω ± 5% resistors (0805)                             |
-| R10, R14      |     2 | 100k Ω ± 1% resistors (0805)                           |
-| R11           |     1 | 4.02k Ω ± 1% resistor (0805)                           |
-| R12           |     1 | 7.87k Ω ± 1% resistor (0805)                           |
-| R13           |     1 | 402k Ω ± 1% resistor (0805)                            |
-| R16           |     1 | 80.6k Ω ± 1% resistor (0805)                           |
-| R17, R18      |     2 | 10.0k Ω ± 5% resistors (0805)                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7 | 1 | 196k Ω ± 0.5% resistor (0805) IRC PFC-W0805R-02-196K-D |
+| R9, R15 | 2 | 1k Ω ± 5% resistors (0805) |
+| R10, R14 | 2 | 100k Ω ± 1% resistors (0805) |
+| R11 | 1 | 4.02k Ω ± 1% resistor (0805) |
+| R12 | 1 | 7.87k Ω ± 1% resistor (0805) |
+| R13 | 1 | 402k Ω ± 1% resistor (0805) |
+| R16 | 1 | 80.6k Ω ± 1% resistor (0805) |
+| R17, R18 | 2 | 10.0k Ω ± 5% resistors (0805) |
 
-| DESIGNATION                                      |   QTY | DESCRIPTION                |
-|--------------------------------------------------|-------|----------------------------|
-| SW1, SW2                                         |     2 | SPST switches              |
-| U1                                               |     1 | MAX5919AEEE (16-pin QSOP)  |
-| VIN1, PGND, VIN2, PGND, VOUT1, PGND, VOUT2, PGND |     8 | Uninsulated banana jacks   |
-| None                                             |     7 | Shunts (JU1-JU7)           |
-| None                                             |     1 | MAX5918/MAX5919 data sheet |
-| None                                             |     1 | MAX5919A EV kit data sheet |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| SW1, SW2 | 2 | SPST switches |
+| U1 | 1 | MAX5919AEEE (16-pin QSOP) |
+| VIN1, PGND, VIN2, PGND, VOUT1, PGND, VOUT2, PGND | 8 | Uninsulated banana jacks |
+| None | 7 | Shunts (JU1-JU7) |
+| None | 1 | MAX5918/MAX5919 data sheet |
+| None | 1 | MAX5919A EV kit data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Dale/Vishay | 402-564-3131 | 402-563-6296 | www.vishay.com        |
-| Fairchild   | 888-522-5372 | -            | www.fairchildsemi.com |
-| IRC         | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Sanyo USA   | 619-661-6322 | 619-661-1055 | www.sanyovideo.com    |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Toshiba     | 949-455-2000 | 949-859-3963 | www.toshiba.com       |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Dale/Vishay | 402-564-3131 | 402-563-6296 | www.vishay.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Sanyo USA | 619-661-6322 | 619-661-1055 | www.sanyovideo.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com |
 
 Note: Please indicate that you are using the MAX5919A when contacting these component suppliers.
 
@@ -183,53 +183,53 @@ The MAX5919A EV kit features two push-button switches (SW1, SW2) to allow moment
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | MON1 PIN                      | EV KIT MODE                             |
-|------------------|-------------------------------|-----------------------------------------|
-| 1 and 2          | Connected to VIN1             | Disable monitoring output voltage VOUT1 |
-| 2 and 3          | Connected to VOUT1 through R5 | Monitor output voltage VOUT1            |
+| SHUNT LOCATION | MON1 PIN | EV KIT MODE |
+| - | - | - |
+| 1 and 2 | Connected to VIN1 | Disable monitoring output voltage VOUT1 |
+| 2 and 3 | Connected to VOUT1 through R5 | Monitor output voltage VOUT1 |
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | MON2 PIN                      | EV KIT MODE                             |
-|------------------|-------------------------------|-----------------------------------------|
-| 1 and 2          | Connected to VIN2             | Disable monitoring output voltage VOUT2 |
-| 2 and 3          | Connected to VOUT2 through R7 | Monitor output voltage VOUT2            |
+| SHUNT LOCATION | MON2 PIN | EV KIT MODE |
+| - | - | - |
+| 1 and 2 | Connected to VIN2 | Disable monitoring output voltage VOUT2 |
+| 2 and 3 | Connected to VOUT2 through R7 | Monitor output voltage VOUT2 |
 
 ## Table 3. Jumper JU3 Functions
 
-| SHUNT LOCATION   | LIM1 PIN         | EV KIT MODE                                                |
-|------------------|------------------|------------------------------------------------------------|
-| Installed        | Connected to GND | Slow-comparator current limit set to 25mV (10A trip) VOUT1 |
-| None             | Connected to R3  | Slow-comparator current limit set to 30mV (12A trip) VOUT1 |
+| SHUNT LOCATION | LIM1 PIN | EV KIT MODE |
+| - | - | - |
+| Installed | Connected to GND | Slow-comparator current limit set to 25mV (10A trip) VOUT1 |
+| None | Connected to R3 | Slow-comparator current limit set to 30mV (12A trip) VOUT1 |
 
 ## Table 4. Jumper JU4 Functions
 
-| SHUNT LOCATION   | LIM2 PIN         | EV KIT MODE                                                |
-|------------------|------------------|------------------------------------------------------------|
-| Installed        | Connected to GND | Slow-comparator current limit set to 25mV (10A trip) VOUT2 |
-| None             | Connected to R4  | Slow-comparator current limit set to 30mV (12A trip) VOUT2 |
+| SHUNT LOCATION | LIM2 PIN | EV KIT MODE |
+| - | - | - |
+| Installed | Connected to GND | Slow-comparator current limit set to 25mV (10A trip) VOUT2 |
+| None | Connected to R4 | Slow-comparator current limit set to 30mV (12A trip) VOUT2 |
 
 ## Table 5. Jumper JU6 Functions
 
-| SHUNT LOCATION   | TIM PIN              | EV KIT MODE                 |
-|------------------|----------------------|-----------------------------|
-| 1 and 2          | TIM connected to R11 | 400µs startup timer setting |
-| 2 and 3          | TIM connected to R12 | 800µs startup timer setting |
-| None             | TIM floating         | 9ms startup timer setting   |
+| SHUNT LOCATION | TIM PIN | EV KIT MODE |
+| - | - | - |
+| 1 and 2 | TIM connected to R11 | 400µs startup timer setting |
+| 2 and 3 | TIM connected to R12 | 800µs startup timer setting |
+| None | TIM floating | 9ms startup timer setting |
 
 ## Table 6. Jumper JU7 Functions
 
-| SHUNT LOCATION   | ON1 PIN, R13, R14                     | EV KIT MODE                               |
-|------------------|---------------------------------------|-------------------------------------------|
-| None             | C6 floating                           | VOUT1 turns on with no delay              |
-| Installed        | Connected to C6, enable turn-on delay | VOUT1 turns on 16.8ms after releasing SW1 |
+| SHUNT LOCATION | ON1 PIN, R13, R14 | EV KIT MODE |
+| - | - | - |
+| None | C6 floating | VOUT1 turns on with no delay |
+| Installed | Connected to C6, enable turn-on delay | VOUT1 turns on 16.8ms after releasing SW1 |
 
 ## Table 7. Jumper JU5 Functions
 
-| SHUNT LOCATION   | ON2 PIN, R10, R16                     | EV KIT MODE                              |
-|------------------|---------------------------------------|------------------------------------------|
-| None             | C9 floating                           | VOUT2 turns on with no delay             |
-| Installed        | Connected to C9, enable turn-on delay | VOUT2 turns on 9.3ms after releasing SW2 |
+| SHUNT LOCATION | ON2 PIN, R10, R16 | EV KIT MODE |
+| - | - | - |
+| None | C9 floating | VOUT2 turns on with no delay |
+| Installed | Connected to C9, enable turn-on delay | VOUT2 turns on 9.3ms after releasing SW2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

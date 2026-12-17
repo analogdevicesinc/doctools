@@ -97,51 +97,51 @@ The MAX42403 EV kit comes installed with the 3.3V/1.5MHz, 3.5A variant (MAX42403
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                             |
-|----------|------------------|------------------------------------------------------|
-| J1_EN    | Pin 1-2          | Buck controller enabled                              |
-| J2_SYNC  | Pin 1-2          | Forced-PWM mode                                      |
-| J3_PGOOD | Installed        | PGOOD is pulled up to BIAS when OUT is in regulation |
-| J4_SPS   | Pin 1-2          | Spread spectrum disabled                             |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| J1_EN | Pin 1-2 | Buck controller enabled |
+| J2_SYNC | Pin 1-2 | Forced-PWM mode |
+| J3_PGOOD | Installed | PGOOD is pulled up to BIAS when OUT is in regulation |
+| J4_SPS | Pin 1-2 | Spread spectrum disabled |
 
 ## Ordering Information
 
-| PART           | TYPE                       |
-|----------------|----------------------------|
+| PART | TYPE |
+| - | - |
 | MAX42403EVKIT# | 3.3V Output, 1.5MHz EV Kit |
 
 # Denotes RoHS-compliant.
 
 ## MAX42403 EV Kit Bill of Materials
 
-| PART                                     | MFG PART #                             | MANUFACTURER       | VALUE   | DESCRIPTION                                                                   |
-|------------------------------------------|----------------------------------------|--------------------|---------|-------------------------------------------------------------------------------|
-| BIAS, EN, PGOOD, SYNC                    | 5012                                   | KEYSTONE           | N/A     | Test Point Pin Diameter 0.125 inches                                          |
-| C0                                       | UMK107AB7105KA;CC0603 KRX7R9BB105      | TAIYO YUDEN;YAGEO  | 1µF     | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC                                  |
-| C1-C3, C6, C9, C11, C18, C20             | CGA3E2X7R1H104K080AE; UMK107B7104KAH   | TDK                | 0.1µF   | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC                                |
-| C4                                       | EEE-TG1H220P                           | PANASONIC          | 22µF    | CAP; SMT (CASE_E); 22UF; 20%; 50V; ALUMINUM-ELECTROLYTIC                      |
-| C5, C10                                  | C2012X7R1H225K125AC                    | TDK                | 2.2µF   | CAP; SMT (0805); 2.2UF; 10%; 50V; X7R; CERAMIC                                |
-| C7                                       | CGA2B3X7R1H104M050BB                   | TDK                | 0.1µF   | CAP; SMT (0402); 0.1UF; 20%; 50V; X7R; CERAMIC                                |
-| C8                                       | GRM188Z71C225KE43;EMK 107BB7225KA      | MURATA;TAIYO YUDEN | 2.2µF   | CAP; SMT (0603); 2.2UF; 10%; 16V; X7R; CERAMIC                                |
-| C12, C13, C15- C17                       | CGA4J1X7S1C106K125                     | TDK                | 10µF    | CAP; SMT (0805); 10UF; 10%; 16V; X7S; CERAMIC                                 |
-| C19                                      | GRM1885C1H470JA01                      | MURATA             | 47pF    | CAP; SMT (0603); 47PF; 5%; 50V; C0G; CERAMIC                                  |
-| C21, C22                                 | GRM21BZ71H475KE15;C20 12X7R1H475K125AC | MURATA;TDK         | 4.7µF   | CAP; SMT (0805); 4.7UF; 10%; 50V; X7R; CERAMIC                                |
-| GND, GND2- GND5, VOUT, VSUP, VSUP_FILTER | 5020                                   | KEYSTONE           | N/A     | Test Point Diameter 0.094 inches                                              |
-| J1_EN, J2_SYNC, J4_SPS                   | PEC03SAAN                              | SULLINS            | N/A     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                     |
-| J3_PGOOD                                 | PEC02SAAN                              | SULLINS            | N/A     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                     |
-| L1                                       | FBMH3225HM102N                         | TAIYO YUDEN        | 1000    | INDUCTOR; SMT (1210); FERRITE- BEAD; 1000 IMPEDANCE AT 100MHZ; TOL=+/-30%; 2A |
+| PART | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| BIAS, EN, PGOOD, SYNC | 5012 | KEYSTONE | N/A | Test Point Pin Diameter 0.125 inches |
+| C0 | UMK107AB7105KA;CC0603 KRX7R9BB105 | TAIYO YUDEN;YAGEO | 1µF | CAP; SMT (0603); 1UF; 10%; 50V; X7R; CERAMIC |
+| C1-C3, C6, C9, C11, C18, C20 | CGA3E2X7R1H104K080AE; UMK107B7104KAH | TDK | 0.1µF | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| C4 | EEE-TG1H220P | PANASONIC | 22µF | CAP; SMT (CASE_E); 22UF; 20%; 50V; ALUMINUM-ELECTROLYTIC |
+| C5, C10 | C2012X7R1H225K125AC | TDK | 2.2µF | CAP; SMT (0805); 2.2UF; 10%; 50V; X7R; CERAMIC |
+| C7 | CGA2B3X7R1H104M050BB | TDK | 0.1µF | CAP; SMT (0402); 0.1UF; 20%; 50V; X7R; CERAMIC |
+| C8 | GRM188Z71C225KE43;EMK 107BB7225KA | MURATA;TAIYO YUDEN | 2.2µF | CAP; SMT (0603); 2.2UF; 10%; 16V; X7R; CERAMIC |
+| C12, C13, C15- C17 | CGA4J1X7S1C106K125 | TDK | 10µF | CAP; SMT (0805); 10UF; 10%; 16V; X7S; CERAMIC |
+| C19 | GRM1885C1H470JA01 | MURATA | 47pF | CAP; SMT (0603); 47PF; 5%; 50V; C0G; CERAMIC |
+| C21, C22 | GRM21BZ71H475KE15;C20 12X7R1H475K125AC | MURATA;TDK | 4.7µF | CAP; SMT (0805); 4.7UF; 10%; 50V; X7R; CERAMIC |
+| GND, GND2- GND5, VOUT, VSUP, VSUP_FILTER | 5020 | KEYSTONE | N/A | Test Point Diameter 0.094 inches |
+| J1_EN, J2_SYNC, J4_SPS | PEC03SAAN | SULLINS | N/A | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| J3_PGOOD | PEC02SAAN | SULLINS | N/A | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| L1 | FBMH3225HM102N | TAIYO YUDEN | 1000 | INDUCTOR; SMT (1210); FERRITE- BEAD; 1000 IMPEDANCE AT 100MHZ; TOL=+/-30%; 2A |
 
-| L2             | XGL4020-222ME                                  | COILCRAFT               | 2.2µH   | INDUCTOR; SMT; COMPOSITE; 2.2UH; 20%; 8.9A                                |
-|----------------|------------------------------------------------|-------------------------|---------|---------------------------------------------------------------------------|
-| L3             | XGL4030-222ME                                  | COILCRAFT               | 2.2µH   | INDUCTOR; SMT; COMPOSITE; 2.2UH; 20%; 8.7A                                |
-| MH1-MH4        | 9032                                           | KEYSTONE                | 9032    | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
-| R1             | CRCW040220K0FK                                 | VISHAY DALE             | 20K     | RES; SMT (0402); 20K; 1%; +/- 100PPM/DEGC; 0.0630W                        |
-| R3             | CRCW06030000Z0EAHP                             | VISHAY DRALORIC         | 0       | RES; SMT (0603); 0; JUMPER; JUMPER; 0.2500W                               |
-| R4             | CRCW060349K9FK;ERJ- 3EKF4992                   | VISHAY DALE;PANASONIC   | 49.9K   | RES; SMT (0603); 49.9K; 1%; +/- 100PPM/DEGC; 0.1000W                      |
-| R5             | AC0603FR- 0715K8L;CRCW060315K8FK ;ERJ-3EKF1582 | YAGEO;VISHAY;PAN ASONIC | 15.8K   | RES; SMT (0603); 15.8K; 1%; +/- 100PPM/DEGC; 0.1000W                      |
-| U1             | MAX42403AFLB+                                  | ANALOG DEVICES          | N/A     | IC MAX42403 1.5MHz                                                        |
-| MAX42403AFL A+ | MAX42403AFLA+                                  | ANALOG DEVICES          | N/A     | IC MAX42403 400kHz                                                        |
-| 6.8UH          | XAL5050-682ME                                  | COILCRAFT               | 6.8µH   | EVKIT PART - INDUCTOR; SMT; COMPOSITE CORE; 6.8UH; TOL=+/- 20%; 6.4A      |
+| L2 | XGL4020-222ME | COILCRAFT | 2.2µH | INDUCTOR; SMT; COMPOSITE; 2.2UH; 20%; 8.9A |
+| - | - | - | - | - |
+| L3 | XGL4030-222ME | COILCRAFT | 2.2µH | INDUCTOR; SMT; COMPOSITE; 2.2UH; 20%; 8.7A |
+| MH1-MH4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| R1 | CRCW040220K0FK | VISHAY DALE | 20K | RES; SMT (0402); 20K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| R3 | CRCW06030000Z0EAHP | VISHAY DRALORIC | 0 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.2500W |
+| R4 | CRCW060349K9FK;ERJ- 3EKF4992 | VISHAY DALE;PANASONIC | 49.9K | RES; SMT (0603); 49.9K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| R5 | AC0603FR- 0715K8L;CRCW060315K8FK ;ERJ-3EKF1582 | YAGEO;VISHAY;PAN ASONIC | 15.8K | RES; SMT (0603); 15.8K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| U1 | MAX42403AFLB+ | ANALOG DEVICES | N/A | IC MAX42403 1.5MHz |
+| MAX42403AFL A+ | MAX42403AFLA+ | ANALOG DEVICES | N/A | IC MAX42403 400kHz |
+| 6.8UH | XAL5050-682ME | COILCRAFT | 6.8µH | EVKIT PART - INDUCTOR; SMT; COMPOSITE CORE; 6.8UH; TOL=+/- 20%; 6.4A |
 
 ## MAX42403 EV Kit Schematic
 
@@ -175,9 +175,9 @@ MAX42403 EV Kit Layout -Internal Layers are Ground Planes
 
 MAX42403 EV Kit Layout -Internal Layer
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/23            | Initial Release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/23 | Initial Release | - |
 
 <!-- image -->
 

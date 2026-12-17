@@ -33,8 +33,8 @@ Features
 
 ## Ordering Information
 
-| PART      | TYPE                              |
-|-----------|-----------------------------------|
+| PART | TYPE |
+| - | - |
 | DSAUTHSK# | Secure Authentication Starter Kit |
 
 #Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
@@ -43,39 +43,39 @@ Features
 
 ## Component List
 
-| ITEM TYPE    | DESIGNATOR   | LABEL        | LOCATION (SEE FIGURE 1)   | DESCRIPTION                                                          |
-|--------------|--------------|--------------|---------------------------|----------------------------------------------------------------------|
-| PCB          | -            | -            | -                         | PCB: Secure Authentication Starter Kit#, REV A                       |
-| POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY              | POWER SUPPLY                                                         |
-| LED          | D9           | -            | B7                        | Red LED LNJ208R8ARA                                                  |
-| Connector    | J14          | -            | A6                        | 2.1mm barrel socket PJ-002A-SMT                                      |
-| Jumper       | JP9          | USB, JACK    | A6/A7, B6/B7              | 3 pins                                                               |
-| Pushbutton   | SW8          | RESET POWER  | B5                        | Normally open 7914J-1-000E                                           |
-| Test Point   | TP5          | TIP          | A7                        | Inner contact of J14 (positive)                                      |
-| Test Point   | TP6          | RING         | A6                        | Outer contact of J14 (negative)                                      |
-| Test Point   | TP7          | 5V           | B7                        | Raw 5V power rail                                                    |
-| Test Point   | TP8          | -            | B6/C6                     | Filtered 3.3V power rail before R47                                  |
-| Test Point   | TP9          | -            | B6                        | Filtered 3.3V power rail                                             |
-| Test Point   | TP10         | -            | C6                        | Filtered 1.2V power rail before R49                                  |
-| Test Point   | TP11         | -            | C6                        | Filtered 1.2V power rail                                             |
-| Test Point   | TP14         | GND          | I1                        |                                                                      |
-| Test Point   | TP15         | GND          | B7                        |                                                                      |
-| Test Point   | TP16         | GND          | H7                        | Access to local ground                                               |
-| Test Point   | TP17         | GND          | I4                        |                                                                      |
-| Test Point   | TP18         | GND          | C2                        |                                                                      |
-| Test Point   | TP19         | GND          | C7                        |                                                                      |
-| IC           | U24, U25     | -            | B6, C6                    | Step-down DC-DC converter (10 TDFN-EP*) Maxim MAX1556AETB+           |
-| IC           | U26          | -            | B5                        | Triple voltage monitor and sequencer (20 TQFN-EP*) Maxim MAX16028TP+ |
-| SYSTEM CLOCK | SYSTEM CLOCK | SYSTEM CLOCK | SYSTEM CLOCK              | SYSTEM CLOCK                                                         |
-| IC           | U21, U23     |              | E2                        | Single Schmitt-trigger inverter 74VHC1G14DF                          |
-| IC           | U22          |              | E2/F2                     | 16MHz oscillator Fox Electronics FXO-HC536R-16                       |
-| PIC MICRO    | PIC MICRO    | PIC MICRO    | PIC MICRO                 | PIC MICRO                                                            |
-| LED          | D1, D2       | -            | B1                        | Green LED LNJ308G8TRA                                                |
-| Connector    | J1           | -            | A4/A5                     | Mini USB, female DX3R005HN2E700                                      |
-| Connector    | J2           | -            | A1, A2, A3                | DB9 connector 5788797-1                                              |
-| Connector    | J3           | -            | B3/B4                     | 5-pin header, ICD port 4-102972-0                                    |
-| Connector    | J4           | -            | D2-D5                     | 2 x 20-pin header PEC20DAAN                                          |
-| Jumper       | JP4          | uP-OW        | E6                        | 2 pins                                                               |
+| ITEM TYPE | DESIGNATOR | LABEL | LOCATION (SEE FIGURE 1) | DESCRIPTION |
+| - | - | - | - | - |
+| PCB | - | - | - | PCB: Secure Authentication Starter Kit#, REV A |
+| POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY | POWER SUPPLY |
+| LED | D9 | - | B7 | Red LED LNJ208R8ARA |
+| Connector | J14 | - | A6 | 2.1mm barrel socket PJ-002A-SMT |
+| Jumper | JP9 | USB, JACK | A6/A7, B6/B7 | 3 pins |
+| Pushbutton | SW8 | RESET POWER | B5 | Normally open 7914J-1-000E |
+| Test Point | TP5 | TIP | A7 | Inner contact of J14 (positive) |
+| Test Point | TP6 | RING | A6 | Outer contact of J14 (negative) |
+| Test Point | TP7 | 5V | B7 | Raw 5V power rail |
+| Test Point | TP8 | - | B6/C6 | Filtered 3.3V power rail before R47 |
+| Test Point | TP9 | - | B6 | Filtered 3.3V power rail |
+| Test Point | TP10 | - | C6 | Filtered 1.2V power rail before R49 |
+| Test Point | TP11 | - | C6 | Filtered 1.2V power rail |
+| Test Point | TP14 | GND | I1 |  |
+| Test Point | TP15 | GND | B7 |  |
+| Test Point | TP16 | GND | H7 | Access to local ground |
+| Test Point | TP17 | GND | I4 |  |
+| Test Point | TP18 | GND | C2 |  |
+| Test Point | TP19 | GND | C7 |  |
+| IC | U24, U25 | - | B6, C6 | Step-down DC-DC converter (10 TDFN-EP*) Maxim MAX1556AETB+ |
+| IC | U26 | - | B5 | Triple voltage monitor and sequencer (20 TQFN-EP*) Maxim MAX16028TP+ |
+| SYSTEM CLOCK | SYSTEM CLOCK | SYSTEM CLOCK | SYSTEM CLOCK | SYSTEM CLOCK |
+| IC | U21, U23 |  | E2 | Single Schmitt-trigger inverter 74VHC1G14DF |
+| IC | U22 |  | E2/F2 | 16MHz oscillator Fox Electronics FXO-HC536R-16 |
+| PIC MICRO | PIC MICRO | PIC MICRO | PIC MICRO | PIC MICRO |
+| LED | D1, D2 | - | B1 | Green LED LNJ308G8TRA |
+| Connector | J1 | - | A4/A5 | Mini USB, female DX3R005HN2E700 |
+| Connector | J2 | - | A1, A2, A3 | DB9 connector 5788797-1 |
+| Connector | J3 | - | B3/B4 | 5-pin header, ICD port 4-102972-0 |
+| Connector | J4 | - | D2-D5 | 2 x 20-pin header PEC20DAAN |
+| Jumper | JP4 | uP-OW | E6 | 2 pins |
 
 ## Secure Authentication Starter Kit
 
@@ -83,73 +83,73 @@ Features
 
 ## Component List (continued)
 
-| ITEM TYPE       | DESIGNATOR      | LABEL           | LOCATION (SEE FIGURE 1)   | DESCRIPTION                                            |
-|-----------------|-----------------|-----------------|---------------------------|--------------------------------------------------------|
-| Pushbutton      | SW1             | RB4 MICRO       | B1                        | Normally open                                          |
-| Pushbutton      | SW2             | RB5 MICRO       | B1/C1                     | 7914J-1-000E                                           |
-| IC              | U2              | -               | B2/B3                     | RS-232 drivers/receivers (16 TSSOP) Maxim MAX232ACUE+  |
-| IC              | U5              | -               | C3                        | Microcontroller PIC18F4550T-I/PT                       |
-| FPGA            |                 |                 |                           |                                                        |
-| LED             | D3, D4          | -               | E1                        | Green LED LNJ308G8TRA                                  |
-| LED             | D5              | -               | D1                        | Green LED LNJ308G8TRA                                  |
-| LED             | D6              | -               | C1                        | Green LED LNJ308G8TRA                                  |
-| LED             | D7              | -               | F1                        | Blue LED LTST-C191TBKT                                 |
-| Connector       | J5              | -               | E5/F5                     | 2mm spaced pin header, 2 x 7 pins 87759-1450           |
-| Connector       | J6              | BANK 3          | I4-I7                     | 0.1-mil spaced pin header, 2 x 20 pins PEC20DAAN       |
-| Connector       | J7              | BANK 0          | I1-I4                     | 0.1-mil spaced pin header, 2 x 20 pins PEC20DAAN       |
-| Connector       | J8              | BANK 1          | F1-I1                     | 0.1-mil spaced pin header, 2 x 20 pins PEC20DAAN       |
-| Jumper Block    | JB1             | -               | G3                        | 2 x 3 pins 9-146252-0-01                               |
-| Jumper          | JP1             | -               | F3/G3                     | 3 pins                                                 |
-| Jumper          | JP6             | FPGA            | E6                        | 2 pins                                                 |
-| Pushbutton      | SW3             | BANK 0 FPGA     | E1/F1                     | Normally open 7914J-1-000E                             |
-| Pushbutton      | SW4             | BANK 1 FPGA     | E1                        | Normally open 7914J-1-000E                             |
-| Pushbutton      | SW5             | BANK 2 FPGA     | D1                        | Normally open 7914J-1-000E                             |
-| Pushbutton      | SW6             | BANK 3 FPGA     | C1                        | Normally open 7914J-1-000E                             |
-| Pushbutton      | SW7             | RESET           | F4                        | Normally open 7914J-1-000E                             |
-| IC              | U10             | -               | G2/G3, H2/H3              | Spartan-3A FPGA XC3S400A-4FTG256C                      |
-| IC              | U11             | -               | F4                        | Gate NC7SV08P5X                                        |
-| IC              | U12             | -               | E4/F4                     | PROM for FPGA XCF04SVOG20C                             |
-| IC              | U17, U19        | -               | G5, D5/E5, D6/ E6         | Dual-level translator (8 TDFN-EP*) Maxim MAX3394EETA+T |
-| PIC/FPGA BRIDGE | PIC/FPGA BRIDGE | PIC/FPGA BRIDGE | PIC/FPGA BRIDGE           | PIC/FPGA BRIDGE                                        |
-| Test Point      | TP1             | RA6             | C2                        | Signal input pin of U3                                 |
-| IC              | U1              | -               | D2                        | Three-state bus buffer/line driver 74VHC1G125DF        |
-| IC              | U3              | -               | C2                        | Three-state bus buffer/line driver 74VHC1G125DF        |
-| IC              | U4, U9          | -               | E3                        | Three-state bus buffer/line driver 74VHC1G125DF        |
-| IC              | U6              | -               | E3/F3                     | Octal transparent latch 74LCX573DTG                    |
-| IC              | U7              | -               | E3/F3, E4/F4              | Low-voltage CMOS octal transceiver MC74LCX245DTR2G     |
+| ITEM TYPE | DESIGNATOR | LABEL | LOCATION (SEE FIGURE 1) | DESCRIPTION |
+| - | - | - | - | - |
+| Pushbutton | SW1 | RB4 MICRO | B1 | Normally open |
+| Pushbutton | SW2 | RB5 MICRO | B1/C1 | 7914J-1-000E |
+| IC | U2 | - | B2/B3 | RS-232 drivers/receivers (16 TSSOP) Maxim MAX232ACUE+ |
+| IC | U5 | - | C3 | Microcontroller PIC18F4550T-I/PT |
+| FPGA |  |  |  |  |
+| LED | D3, D4 | - | E1 | Green LED LNJ308G8TRA |
+| LED | D5 | - | D1 | Green LED LNJ308G8TRA |
+| LED | D6 | - | C1 | Green LED LNJ308G8TRA |
+| LED | D7 | - | F1 | Blue LED LTST-C191TBKT |
+| Connector | J5 | - | E5/F5 | 2mm spaced pin header, 2 x 7 pins 87759-1450 |
+| Connector | J6 | BANK 3 | I4-I7 | 0.1-mil spaced pin header, 2 x 20 pins PEC20DAAN |
+| Connector | J7 | BANK 0 | I1-I4 | 0.1-mil spaced pin header, 2 x 20 pins PEC20DAAN |
+| Connector | J8 | BANK 1 | F1-I1 | 0.1-mil spaced pin header, 2 x 20 pins PEC20DAAN |
+| Jumper Block | JB1 | - | G3 | 2 x 3 pins 9-146252-0-01 |
+| Jumper | JP1 | - | F3/G3 | 3 pins |
+| Jumper | JP6 | FPGA | E6 | 2 pins |
+| Pushbutton | SW3 | BANK 0 FPGA | E1/F1 | Normally open 7914J-1-000E |
+| Pushbutton | SW4 | BANK 1 FPGA | E1 | Normally open 7914J-1-000E |
+| Pushbutton | SW5 | BANK 2 FPGA | D1 | Normally open 7914J-1-000E |
+| Pushbutton | SW6 | BANK 3 FPGA | C1 | Normally open 7914J-1-000E |
+| Pushbutton | SW7 | RESET | F4 | Normally open 7914J-1-000E |
+| IC | U10 | - | G2/G3, H2/H3 | Spartan-3A FPGA XC3S400A-4FTG256C |
+| IC | U11 | - | F4 | Gate NC7SV08P5X |
+| IC | U12 | - | E4/F4 | PROM for FPGA XCF04SVOG20C |
+| IC | U17, U19 | - | G5, D5/E5, D6/ E6 | Dual-level translator (8 TDFN-EP*) Maxim MAX3394EETA+T |
+| PIC/FPGA BRIDGE | PIC/FPGA BRIDGE | PIC/FPGA BRIDGE | PIC/FPGA BRIDGE | PIC/FPGA BRIDGE |
+| Test Point | TP1 | RA6 | C2 | Signal input pin of U3 |
+| IC | U1 | - | D2 | Three-state bus buffer/line driver 74VHC1G125DF |
+| IC | U3 | - | C2 | Three-state bus buffer/line driver 74VHC1G125DF |
+| IC | U4, U9 | - | E3 | Three-state bus buffer/line driver 74VHC1G125DF |
+| IC | U6 | - | E3/F3 | Octal transparent latch 74LCX573DTG |
+| IC | U7 | - | E3/F3, E4/F4 | Low-voltage CMOS octal transceiver MC74LCX245DTR2G |
 
 ## Evaluates:  DS28E01/DS28CN01/DS2460 Secure Authentication Starter Kit
 
 ## Component List (continued)
 
-| ITEM TYPE   | DESIGNATOR   | LABEL   | LOCATION (SEE FIGURE 1)   | DESCRIPTION                                                                |
-|-------------|--------------|---------|---------------------------|----------------------------------------------------------------------------|
-| IC          | U8           | -       | C2                        | Single Schmitt-trigger inverter 74VHC1G14DF                                |
-| I 2 C       |              |         |                           |                                                                            |
-| Connector   | J9           | -       | G7/H7                     | I 2 C expansion port                                                       |
-| Jumper      | JP2          | -       | G5                        | Select SCL source for I 2 C slaves                                         |
-| Jumper      | JP3          | -       | F5                        | Select SDA source for I 2 C slaves                                         |
-| Jumper      | JP8          | 2482    | F6                        | Enable 1-Wire extra strong pullup from DS2482-100                          |
-| Test Point  | TP2          | SCL     | H7                        | SCL line of I 2 C bus                                                      |
-|             | TP3          | SDA     | I7                        | SDA line of I 2 C bus                                                      |
-| IC          | U13          | -       | F7                        | Single-channel 1-Wire master (8 SO) Maxim DS2482S-100+                     |
-|             | U14          | -       | F6                        | 1Kbit I 2 C/SMBus EEPROM with SHA-1 engine (8 F SOP) Maxim DS28CN01U-A00+  |
-|             | U15          | -       | F6                        | SHA-1 coprocessor with EEPROM (8 SO) Maxim DS2460S+                        |
-|             | U16          | -       | F5/F6                     | 12-bit I 2 C voltage-output DAC (6 SOT23) Maxim MAX5812MEUT                |
-| 1-Wire      |              |         |                           |                                                                            |
-| Connector   | J10          | VPUP    | E5                        | 1-Wire pullup resistor                                                     |
-|             | J11          | -       | D7/E7                     | RJ11 1-Wire port 5520250-3                                                 |
-|             | J12          | -       | F7/G7                     | 1-Wire expansion port                                                      |
-|             | J13          | -       | F7                        | TO-92 1-Wire socket 801-93-036-10-012000                                   |
-|             | JP5          | -       | E5/F5, E6/F6              | 2 x 3 pins 9-146252-0-03                                                   |
-| Jumper      | JP7          | -       | E7                        | 2 pins                                                                     |
-|             | JP10         | -       | C5                        | 3 pins                                                                     |
-|             | JP11         | -       | C5                        | 3 pins                                                                     |
-|             | TP4          | OW      | D7                        | Data line of 1-Wire bus                                                    |
-| Test Point  | TP12         | VPUP    | D6                        | 1-Wire VPUP before R52                                                     |
-|             | TP13         | VPUP    | D7                        | 1-Wire V PUP                                                               |
-|             | U18          | -       | D6                        | ESD protection diode with resistors (6 TSOC) Maxim DS9503P+                |
-| IC          | U20          | -       | E7                        | 1Kb protected 1-Wire EEPROM with SHA-1 engine (6 TSOC) Maxim DS28E01P-100+ |
+| ITEM TYPE | DESIGNATOR | LABEL | LOCATION (SEE FIGURE 1) | DESCRIPTION |
+| - | - | - | - | - |
+| IC | U8 | - | C2 | Single Schmitt-trigger inverter 74VHC1G14DF |
+| I 2 C |  |  |  |  |
+| Connector | J9 | - | G7/H7 | I 2 C expansion port |
+| Jumper | JP2 | - | G5 | Select SCL source for I 2 C slaves |
+| Jumper | JP3 | - | F5 | Select SDA source for I 2 C slaves |
+| Jumper | JP8 | 2482 | F6 | Enable 1-Wire extra strong pullup from DS2482-100 |
+| Test Point | TP2 | SCL | H7 | SCL line of I 2 C bus |
+|  | TP3 | SDA | I7 | SDA line of I 2 C bus |
+| IC | U13 | - | F7 | Single-channel 1-Wire master (8 SO) Maxim DS2482S-100+ |
+|  | U14 | - | F6 | 1Kbit I 2 C/SMBus EEPROM with SHA-1 engine (8 F SOP) Maxim DS28CN01U-A00+ |
+|  | U15 | - | F6 | SHA-1 coprocessor with EEPROM (8 SO) Maxim DS2460S+ |
+|  | U16 | - | F5/F6 | 12-bit I 2 C voltage-output DAC (6 SOT23) Maxim MAX5812MEUT |
+| 1-Wire |  |  |  |  |
+| Connector | J10 | VPUP | E5 | 1-Wire pullup resistor |
+|  | J11 | - | D7/E7 | RJ11 1-Wire port 5520250-3 |
+|  | J12 | - | F7/G7 | 1-Wire expansion port |
+|  | J13 | - | F7 | TO-92 1-Wire socket 801-93-036-10-012000 |
+|  | JP5 | - | E5/F5, E6/F6 | 2 x 3 pins 9-146252-0-03 |
+| Jumper | JP7 | - | E7 | 2 pins |
+|  | JP10 | - | C5 | 3 pins |
+|  | JP11 | - | C5 | 3 pins |
+|  | TP4 | OW | D7 | Data line of 1-Wire bus |
+| Test Point | TP12 | VPUP | D6 | 1-Wire VPUP before R52 |
+|  | TP13 | VPUP | D7 | 1-Wire V PUP |
+|  | U18 | - | D6 | ESD protection diode with resistors (6 TSOC) Maxim DS9503P+ |
+| IC | U20 | - | E7 | 1Kb protected 1-Wire EEPROM with SHA-1 engine (6 TSOC) Maxim DS28E01P-100+ |
 
 ## Evaluates:  DS28E01/DS28CN01/DS2460 Secure Authentication Starter Kit
 
@@ -175,49 +175,49 @@ The power-supply section contains three integrated circuits: U24, U25, and U26. 
 
 Note: J14 has no printed pin 1 marker. Pin 1 is to the left of TP5. The pin numbering is counterclockwise. Warning: Incorrect voltage applied to J14 can result in damage to the board.
 
-|   PIN | SIGNAL NAME   | ALIAS   |
-|-------|---------------|---------|
-|     1 | POWER         | TIP     |
-|     2 | GND           | RING    |
-|     3 | GND           | RING    |
-|     4 | POWER         | TIP     |
+| PIN | SIGNAL NAME | ALIAS |
+| - | - | - |
+| 1 | POWER | TIP |
+| 2 | GND | RING |
+| 3 | GND | RING |
+| 4 | POWER | TIP |
 
 ## Evaluates:  DS28E01/DS28CN01/DS2460 Secure Authentication Starter Kit
 
 Table 2. J1 USB Port Pin Assignments
 
-| PIN   | SIGNAL NAME   |
-|-------|---------------|
-| 1     | VBUS          |
-| 2     | USB DM        |
-| 3     | USB DP        |
-| 4     | NC            |
-| 5-9   | GND           |
+| PIN | SIGNAL NAME |
+| - | - |
+| 1 | VBUS |
+| 2 | USB DM |
+| 3 | USB DP |
+| 4 | NC |
+| 5-9 | GND |
 
 Note: J1 has no printed pin 1 marker. Pin 5 is above the right side of FB1. The pin numbering is descending left to right. Pins 6-9 are the outer part of the USB socket and connect to GND.
 
 Table 3. J2 RS-232 Port Pin Assignments
 
-| PIN        | SIGNAL NAME   | PIC PIN   |
-|------------|---------------|-----------|
-| 1, 4, 6, 9 | NC            | -         |
-| 2          | T1OUT\        | TX        |
-| 3          | R1IN          | RX        |
-| 5          | GND           | -         |
-| 7          | R2IN          | RA3       |
-| 8          | T2OUT\        | RA2       |
+| PIN | SIGNAL NAME | PIC PIN |
+| - | - | - |
+| 1, 4, 6, 9 | NC | - |
+| 2 | T1OUT\ | TX |
+| 3 | R1IN | RX |
+| 5 | GND | - |
+| 7 | R2IN | RA3 |
+| 8 | T2OUT\ | RA2 |
 
 Note: J2 has no printed pin 1 marker. Pin 1 is on the left side. The pin numbering is ascending left to right with pins 1 to 5 in the front row (accessible) and pins 6-9 in the rear row (not accessible).
 
 Table 4. J3 ICD Port Pin Assignments
 
-|   PIN | SIGNAL NAME   |
-|-------|---------------|
-|     1 | RSTZ          |
-|     2 | 5V            |
-|     3 | GND           |
-|     4 | PGD           |
-|     5 | PGC           |
+| PIN | SIGNAL NAME |
+| - | - |
+| 1 | RSTZ |
+| 2 | 5V |
+| 3 | GND |
+| 4 | PGD |
+| 5 | PGC |
 
 Note: J3 has no printed pin 1 marker. Pin 1 is labeled RSTZ. The pin numbering is ascending left to right.
 
@@ -227,28 +227,28 @@ The  system  clock  section  contains  three  integrated circuits:  U21,  U22,  
 
 Table 5. J4 Expansion Port Pin Assignments
 
-|   PIN | SIGNAL NAME   |   PIN | SIGNAL NAME   |
-|-------|---------------|-------|---------------|
-|     1 | GND           |     2 | OWSP          |
-|     3 | 3V            |     4 | RA2           |
-|     5 | OW            |     6 | RST           |
-|     7 | 5V            |     8 | RB7           |
-|     9 | GND           |    10 | RB6           |
-|    11 | RB5           |    12 | RB4           |
-|    13 | RB3           |    14 | RB2           |
-|    15 | SCL           |    16 | SDA           |
-|    17 | RD7           |    18 | RD6           |
-|    19 | RD5           |    20 | RD4           |
-|    21 | RC7           |    22 | RC6           |
-|    23 | USBP          |    24 | USBM          |
-|    25 | RD3           |    26 | RD2           |
-|    27 | RD1           |    28 | RD0           |
-|    29 | RC2           |    30 | RC1           |
-|    31 | RC0           |    32 | RA6           |
-|    33 | RE2           |    34 | RE1           |
-|    35 | RE0           |    36 | RA5           |
-|    37 | RA4           |    38 | RA3           |
-|    39 | CLKA          |    40 | GND           |
+| PIN | SIGNAL NAME | PIN | SIGNAL NAME |
+| - | - | - | - |
+| 1 | GND | 2 | OWSP |
+| 3 | 3V | 4 | RA2 |
+| 5 | OW | 6 | RST |
+| 7 | 5V | 8 | RB7 |
+| 9 | GND | 10 | RB6 |
+| 11 | RB5 | 12 | RB4 |
+| 13 | RB3 | 14 | RB2 |
+| 15 | SCL | 16 | SDA |
+| 17 | RD7 | 18 | RD6 |
+| 19 | RD5 | 20 | RD4 |
+| 21 | RC7 | 22 | RC6 |
+| 23 | USBP | 24 | USBM |
+| 25 | RD3 | 26 | RD2 |
+| 27 | RD1 | 28 | RD0 |
+| 29 | RC2 | 30 | RC1 |
+| 31 | RC0 | 32 | RA6 |
+| 33 | RE2 | 34 | RE1 |
+| 35 | RE0 | 36 | RA5 |
+| 37 | RA4 | 38 | RA3 |
+| 39 | CLKA | 40 | GND |
 
 ## PIC Micro Section
 
@@ -262,15 +262,15 @@ The FPGA section contains five integrated circuits: U10, U11, U12, U17, and U19.
 
 Table 6. J5 JTAG Port Pin Assignments
 
-|   PIN | SIGNAL NAME   |   PIN | SIGNAL NAME   |
-|-------|---------------|-------|---------------|
-|     1 | GND           |     2 | 3V            |
-|     3 | GND           |     4 | TMS           |
-|     5 | GND           |     6 | TCK           |
-|     7 | GND           |     8 | TDO           |
-|     9 | GND           |    10 | TDI           |
-|    11 | GND           |    12 | NC            |
-|    13 | GND           |    14 | NC            |
+| PIN | SIGNAL NAME | PIN | SIGNAL NAME |
+| - | - | - | - |
+| 1 | GND | 2 | 3V |
+| 3 | GND | 4 | TMS |
+| 5 | GND | 6 | TCK |
+| 7 | GND | 8 | TDO |
+| 9 | GND | 10 | TDI |
+| 11 | GND | 12 | NC |
+| 13 | GND | 14 | NC |
 
 Note: J5 has no printed pin 1 marker. Pin 1 is on bottom right side of J5, and pin 2 is at the bottom left side. The odd numbers are on the right side ascending from bottom up. The even numbers are on the left side, ascending from bottom up.
 
@@ -278,80 +278,80 @@ through  SW7,  independent  of  the  power-on  reset.  The FPGA requires  both  
 
 Table 7. J6 Bank 3 Expansion Port Pin Assignments
 
-|   CONNECTOR PIN | FPGA PIN   | SIGNAL NAME   |   CONNECTOR PIN | FPGA PIN   | SIGNAL NAME   |
-|-----------------|------------|---------------|-----------------|------------|---------------|
-|               1 | -          | GND           |               2 | -          | 5V            |
-|               3 | -          | 3V            |               4 | C2         | BANK3 IO2     |
-|               5 | C1         | BANK3 IO1     |               6 | D1         | BANK3 IO4     |
-|               7 | E3         | BANK3 IO3     |               8 | E2         | BANK3 IO6     |
-|               9 | F3         | BANK3 IO5     |              10 | E1         | BANK3 IO8     |
-|              11 | H5         | BANK3 IO7     |              12 | F1         | BANK3 IO10    |
-|              13 | G4         | BANK3 IO9     |              14 | G3         | BANK3 IO12    |
-|              15 | J6         | BANK3 IO11    |              16 | G1         | BANK3 IO14    |
-|              17 | H3         | BANK3 IO13    |              18 | G2         | BANK3 IO16    |
-|              19 | H1         | BANK3 IO15    |              20 | H4         | BANK3 IO18    |
-|              21 | J2         | BANK3 IO17    |              22 | J4         | BANK3 IO20    |
-|              23 | J1         | BANK3 IO19    |              24 | K1         | BANK3 IO22    |
-|              25 | K3         | BANK3 IO21    |              26 | L3         | BANK3 IO24    |
-|              27 | J3         | BANK3 IO23    |              28 | L1         | BANK3 IO26    |
-|              29 | L2         | BANK3 IO25    |              30 | K4         | BANK3 IO28    |
-|              31 | M1         | BANK3 IO27    |              32 | L4         | BANK3 IO30    |
-|              33 | M3         | BANK3 IO29    |              34 | M4         | BANK3 IO32    |
-|              35 | N1         | BANK3 IO31    |              36 | N3         | BANK3 IO34    |
-|              37 | N2         | BANK3 IO33    |              38 | P1         | BANK3 IO35    |
-|              39 | -          | GND           |              40 | -          | GND           |
+| CONNECTOR PIN | FPGA PIN | SIGNAL NAME | CONNECTOR PIN | FPGA PIN | SIGNAL NAME |
+| - | - | - | - | - | - |
+| 1 | - | GND | 2 | - | 5V |
+| 3 | - | 3V | 4 | C2 | BANK3 IO2 |
+| 5 | C1 | BANK3 IO1 | 6 | D1 | BANK3 IO4 |
+| 7 | E3 | BANK3 IO3 | 8 | E2 | BANK3 IO6 |
+| 9 | F3 | BANK3 IO5 | 10 | E1 | BANK3 IO8 |
+| 11 | H5 | BANK3 IO7 | 12 | F1 | BANK3 IO10 |
+| 13 | G4 | BANK3 IO9 | 14 | G3 | BANK3 IO12 |
+| 15 | J6 | BANK3 IO11 | 16 | G1 | BANK3 IO14 |
+| 17 | H3 | BANK3 IO13 | 18 | G2 | BANK3 IO16 |
+| 19 | H1 | BANK3 IO15 | 20 | H4 | BANK3 IO18 |
+| 21 | J2 | BANK3 IO17 | 22 | J4 | BANK3 IO20 |
+| 23 | J1 | BANK3 IO19 | 24 | K1 | BANK3 IO22 |
+| 25 | K3 | BANK3 IO21 | 26 | L3 | BANK3 IO24 |
+| 27 | J3 | BANK3 IO23 | 28 | L1 | BANK3 IO26 |
+| 29 | L2 | BANK3 IO25 | 30 | K4 | BANK3 IO28 |
+| 31 | M1 | BANK3 IO27 | 32 | L4 | BANK3 IO30 |
+| 33 | M3 | BANK3 IO29 | 34 | M4 | BANK3 IO32 |
+| 35 | N1 | BANK3 IO31 | 36 | N3 | BANK3 IO34 |
+| 37 | N2 | BANK3 IO33 | 38 | P1 | BANK3 IO35 |
+| 39 | - | GND | 40 | - | GND |
 
 ## Evaluates:  DS28E01/DS28CN01/DS2460 Secure Authentication Starter Kit
 
 ## Table 8. J7 Bank 0 Expansion Port Pin Assignments
 
-|   CONNECTOR PIN | FPGA PIN   | SIGNAL NAME   |   CONNECTOR PIN | FPGA PIN   | SIGNAL NAME   |
-|-----------------|------------|---------------|-----------------|------------|---------------|
-|               1 | -          | GND           |               2 | -          | 5V            |
-|               3 | -          | 3V            |               4 | C4         | BANK0 IO2     |
-|               5 | A14        | BANK0 IO1     |               6 | B14        | BANK0 IO4     |
-|               7 | A13        | BANK0 IO3     |               8 | D13        | BANK0 IO6     |
-|               9 | C13        | BANK0 IO5     |              10 | C12        | BANK0 IO8     |
-|              11 | A12        | BANK0 IO7     |              12 | D11        | BANK0 IO10    |
-|              13 | B12        | BANK0 IO9     |              14 | C11        | BANK0 IO12    |
-|              15 | A11        | BANK0 IO11    |              16 | D10        | BANK0 IO14    |
-|              17 | A10        | BANK0 IO13    |              18 | E10        | BANK0 IO16    |
-|              19 | A9         | BANK0 IO15    |              20 | D9         | BANK0 IO18    |
-|              21 | C9         | BANK0 IO17    |              22 | C8         | BANK0 IO20    |
-|              23 | A8         | BANK0 IO19    |              24 | E7         | BANK0 IO22    |
-|              25 | B8         | BANK0 IO21    |              26 | D8         | BANK0 IO24    |
-|              27 | A7         | BANK0 IO23    |              28 | D7         | BANK0 IO26    |
-|              29 | C7         | BANK0 IO25    |              30 | C6         | BANK0 IO28    |
-|              31 | A6         | BANK0 IO27    |              32 | C5         | BANK0 IO30    |
-|              33 | B6         | BANK0 IO29    |              34 | D4         | BANK3 IO37    |
-|              35 | A5         | BANK0 IO31    |              36 | B4         | BANK0 IO32    |
-|              37 | C16        | BANK1 IO36    |              38 | D3         | BANK3 IO36    |
-|              39 | -          | GND           |              40 | -          | GND           |
+| CONNECTOR PIN | FPGA PIN | SIGNAL NAME | CONNECTOR PIN | FPGA PIN | SIGNAL NAME |
+| - | - | - | - | - | - |
+| 1 | - | GND | 2 | - | 5V |
+| 3 | - | 3V | 4 | C4 | BANK0 IO2 |
+| 5 | A14 | BANK0 IO1 | 6 | B14 | BANK0 IO4 |
+| 7 | A13 | BANK0 IO3 | 8 | D13 | BANK0 IO6 |
+| 9 | C13 | BANK0 IO5 | 10 | C12 | BANK0 IO8 |
+| 11 | A12 | BANK0 IO7 | 12 | D11 | BANK0 IO10 |
+| 13 | B12 | BANK0 IO9 | 14 | C11 | BANK0 IO12 |
+| 15 | A11 | BANK0 IO11 | 16 | D10 | BANK0 IO14 |
+| 17 | A10 | BANK0 IO13 | 18 | E10 | BANK0 IO16 |
+| 19 | A9 | BANK0 IO15 | 20 | D9 | BANK0 IO18 |
+| 21 | C9 | BANK0 IO17 | 22 | C8 | BANK0 IO20 |
+| 23 | A8 | BANK0 IO19 | 24 | E7 | BANK0 IO22 |
+| 25 | B8 | BANK0 IO21 | 26 | D8 | BANK0 IO24 |
+| 27 | A7 | BANK0 IO23 | 28 | D7 | BANK0 IO26 |
+| 29 | C7 | BANK0 IO25 | 30 | C6 | BANK0 IO28 |
+| 31 | A6 | BANK0 IO27 | 32 | C5 | BANK0 IO30 |
+| 33 | B6 | BANK0 IO29 | 34 | D4 | BANK3 IO37 |
+| 35 | A5 | BANK0 IO31 | 36 | B4 | BANK0 IO32 |
+| 37 | C16 | BANK1 IO36 | 38 | D3 | BANK3 IO36 |
+| 39 | - | GND | 40 | - | GND |
 
 Table 9. J8 Bank 1 Expansion Port Pin Assignments
 
-|   CONNECTOR PIN | FPGA PIN   | SIGNAL NAME   |   CONNECTOR PIN | FPGA PIN   | SIGNAL NAME   |
-|-----------------|------------|---------------|-----------------|------------|---------------|
-|               1 | -          | GND           |               2 | -          | 5V            |
-|               3 | -          | 3V            |               4 | N13        | BANK1 IO2     |
-|               5 | N14        | BANK1 IO1     |               6 | N16        | BANK1 IO4     |
-|               7 | R15        | BANK1 IO3     |               8 | M13        | BANK1 IO6     |
-|               9 | M14        | BANK1 IO5     |              10 | L13        | BANK1 IO8     |
-|              11 | K13        | BANK1 IO7     |              12 | M15        | BANK1 IO10    |
-|              13 | M16        | BANK1 IO9     |              14 | L14        | BANK1 IO12    |
-|              15 | L16        | BANK1 IO11    |              16 | K15        | BANK1 IO14    |
-|              17 | J13        | BANK1 IO13    |              18 | K16        | BANK1 IO16    |
-|              19 | J14        | BANK1 IO15    |              20 | J16        | BANK1 IO18    |
-|              21 | H15        | BANK1 IO17    |              22 | H16        | BANK1 IO20    |
-|              23 | H13        | BANK1 IO19    |              24 | G16        | BANK1 IO22    |
-|              25 | H14        | BANK1 IO21    |              26 | G14        | BANK1 IO24    |
-|              27 | G13        | BANK1 IO23    |              28 | F16        | BANK1 IO26    |
-|              29 | F15        | BANK1 IO25    |              30 | E16        | BANK1 IO28    |
-|              31 | F14        | BANK1 IO27    |              32 | E14        | BANK1 IO30    |
-|              33 | F13        | BANK1 IO29    |              34 | D16        | BANK1 IO32    |
-|              35 | D15        | BANK1 IO31    |              36 | E13        | BANK1 IO34    |
-|              37 | D14        | BANK1 IO33    |              38 | C15        | BANK1 IO35    |
-|              39 | -          | GND           |              40 | -          | GND           |
+| CONNECTOR PIN | FPGA PIN | SIGNAL NAME | CONNECTOR PIN | FPGA PIN | SIGNAL NAME |
+| - | - | - | - | - | - |
+| 1 | - | GND | 2 | - | 5V |
+| 3 | - | 3V | 4 | N13 | BANK1 IO2 |
+| 5 | N14 | BANK1 IO1 | 6 | N16 | BANK1 IO4 |
+| 7 | R15 | BANK1 IO3 | 8 | M13 | BANK1 IO6 |
+| 9 | M14 | BANK1 IO5 | 10 | L13 | BANK1 IO8 |
+| 11 | K13 | BANK1 IO7 | 12 | M15 | BANK1 IO10 |
+| 13 | M16 | BANK1 IO9 | 14 | L14 | BANK1 IO12 |
+| 15 | L16 | BANK1 IO11 | 16 | K15 | BANK1 IO14 |
+| 17 | J13 | BANK1 IO13 | 18 | K16 | BANK1 IO16 |
+| 19 | J14 | BANK1 IO15 | 20 | J16 | BANK1 IO18 |
+| 21 | H15 | BANK1 IO17 | 22 | H16 | BANK1 IO20 |
+| 23 | H13 | BANK1 IO19 | 24 | G16 | BANK1 IO22 |
+| 25 | H14 | BANK1 IO21 | 26 | G14 | BANK1 IO24 |
+| 27 | G13 | BANK1 IO23 | 28 | F16 | BANK1 IO26 |
+| 29 | F15 | BANK1 IO25 | 30 | E16 | BANK1 IO28 |
+| 31 | F14 | BANK1 IO27 | 32 | E14 | BANK1 IO30 |
+| 33 | F13 | BANK1 IO29 | 34 | D16 | BANK1 IO32 |
+| 35 | D15 | BANK1 IO31 | 36 | E13 | BANK1 IO34 |
+| 37 | D14 | BANK1 IO33 | 38 | C15 | BANK1 IO35 |
+| 39 | - | GND | 40 | - | GND |
 
 9 Maxim Integrated
 
@@ -363,40 +363,40 @@ The PIC/FPGA bridge section contains seven integrated circuits:  U1,  U3,  U4,  
 
 Table 10. J9 I 2 C Expansion Port Pin Assignments
 
-|   PIN | SIGNAL NAME   |
-|-------|---------------|
-|     1 | 5V            |
-|     2 | SCL           |
-|     3 | SDA           |
-|     4 | GND           |
+| PIN | SIGNAL NAME |
+| - | - |
+| 1 | 5V |
+| 2 | SCL |
+| 3 | SDA |
+| 4 | GND |
 
 Table 11. J10 RPUP Socket Pin Assignments
 
-|   PIN | SIGNAL NAME   |
-|-------|---------------|
-|     1 | VPUP          |
-|     2 | OW            |
+| PIN | SIGNAL NAME |
+| - | - |
+| 1 | VPUP |
+| 2 | OW |
 
 ## Table 12. J11 RJ11 Port Pin Assignments
 
-|   PIN | SIGNAL NAME   |
-|-------|---------------|
-|     1 | 5V            |
-|     2 | GND           |
-|     3 | OW (DATA)     |
-|     4 | OW RTN        |
-|     5 | NC            |
-|     6 | NC            |
+| PIN | SIGNAL NAME |
+| - | - |
+| 1 | 5V |
+| 2 | GND |
+| 3 | OW (DATA) |
+| 4 | OW RTN |
+| 5 | NC |
+| 6 | NC |
 
 Note: J11 has no printed pin 1 marker. Pin 1 is at the bottom. The pin numbering is ascending from bottom to top.
 
 Table 13. J12 1-Wire Expansion Port Pin Assignments
 
-|   PIN | SIGNAL NAME   |
-|-------|---------------|
-|     1 | GND           |
-|     2 | 3V            |
-|     3 | OW            |
+| PIN | SIGNAL NAME |
+| - | - |
+| 1 | GND |
+| 2 | 3V |
+| 3 | OW |
 
 ## I 2 C Section
 
@@ -408,11 +408,11 @@ The  1-Wire  section  contains  two  integrated  circuits: U18 and U20. U18 is a
 
 Table 14. J13 TO-92 Socket Pin Assignments
 
-|   PIN | SIGNAL NAME   |
-|-------|---------------|
-|     1 | GND           |
-|     2 | OW            |
-|     3 | GND           |
+| PIN | SIGNAL NAME |
+| - | - |
+| 1 | GND |
+| 2 | OW |
+| 3 | GND |
 
 ## Evaluates:  DS28E01/DS28CN01/DS2460 Secure Authentication Starter Kit
 
@@ -502,17 +502,17 @@ The  challenge  and  response  authentication  can  be implemented relying solel
 
 Table 15. Configurations Overview
 
-| HOST          | SHA-1 COMPUTATION                                                           | BUS INTERFACE                                                  | PATH          | TARGET SLAVE DEVICE   |
-|---------------|-----------------------------------------------------------------------------|----------------------------------------------------------------|---------------|-----------------------|
-| PIC alone     | Software code (PIC) or DS2460 (PIC I 2 C port)                              | 1-Wire Software code (PIC)                                     | Direct        | DS28E01 (1-Wire)      |
-| PIC alone     | Software code (PIC) or DS2460 (PIC I 2 C port)                              | I 2 C 2                                                        | By DS2482-100 | DS28E01 (1-Wire)      |
-| PIC alone     | Software code (PIC) or DS2460 (PIC I 2 C port)                              | (PIC I C port)                                                 | Direct        | DS28CN01 (I 2 C)      |
-| PIC with FPGA | Software code (PIC) or DSSHA1 (Verilog, FPGA) or DS2460 (PIC I 2 C port)    | 1-Wire Software code (PIC) or DS1WM (VHDL/Verilog, FPGA)       | Direct        | DS28E01 (1-Wire)      |
-| PIC with FPGA | Software code (PIC) or DSSHA1 (Verilog, FPGA) or DS2460 (PIC I 2 C port)    | I 2 C                                                          | By DS2482-100 | DS28E01 (1-Wire)      |
-| PIC with FPGA | Software code (PIC) or DSSHA1 (Verilog, FPGA) or DS2460 (PIC I 2 C port)    | (PIC I 2 C port)                                               | Direct        | DS28CN01 (I 2 C)      |
-| FPGA alone    | PicoBlaze™ ASM code (FPGA) or DSSHA1 (Verilog, FPGA) or DS2460 (FPGA I2CM*) | 1-Wire PicoBlaze ASM code (FPGA) or DS1WM (VHDL/Verilog, FPGA) | Direct        | DS28E01 (1-Wire)      |
-| FPGA alone    | PicoBlaze™ ASM code (FPGA) or DSSHA1 (Verilog, FPGA) or DS2460 (FPGA I2CM*) | I 2 C                                                          | By DS2482-100 | DS28E01 (1-Wire)      |
-| FPGA alone    | PicoBlaze™ ASM code (FPGA) or DSSHA1 (Verilog, FPGA) or DS2460 (FPGA I2CM*) | I2CM* (VHDL, FPGA)                                             | Direct        | DS28CN01 (I 2 C)      |
+| HOST | SHA-1 COMPUTATION | BUS INTERFACE | PATH | TARGET SLAVE DEVICE |
+| - | - | - | - | - |
+| PIC alone | Software code (PIC) or DS2460 (PIC I 2 C port) | 1-Wire Software code (PIC) | Direct | DS28E01 (1-Wire) |
+| PIC alone | Software code (PIC) or DS2460 (PIC I 2 C port) | I 2 C 2 | By DS2482-100 | DS28E01 (1-Wire) |
+| PIC alone | Software code (PIC) or DS2460 (PIC I 2 C port) | (PIC I C port) | Direct | DS28CN01 (I 2 C) |
+| PIC with FPGA | Software code (PIC) or DSSHA1 (Verilog, FPGA) or DS2460 (PIC I 2 C port) | 1-Wire Software code (PIC) or DS1WM (VHDL/Verilog, FPGA) | Direct | DS28E01 (1-Wire) |
+| PIC with FPGA | Software code (PIC) or DSSHA1 (Verilog, FPGA) or DS2460 (PIC I 2 C port) | I 2 C | By DS2482-100 | DS28E01 (1-Wire) |
+| PIC with FPGA | Software code (PIC) or DSSHA1 (Verilog, FPGA) or DS2460 (PIC I 2 C port) | (PIC I 2 C port) | Direct | DS28CN01 (I 2 C) |
+| FPGA alone | PicoBlaze™ ASM code (FPGA) or DSSHA1 (Verilog, FPGA) or DS2460 (FPGA I2CM*) | 1-Wire PicoBlaze ASM code (FPGA) or DS1WM (VHDL/Verilog, FPGA) | Direct | DS28E01 (1-Wire) |
+| FPGA alone | PicoBlaze™ ASM code (FPGA) or DSSHA1 (Verilog, FPGA) or DS2460 (FPGA I2CM*) | I 2 C | By DS2482-100 | DS28E01 (1-Wire) |
+| FPGA alone | PicoBlaze™ ASM code (FPGA) or DSSHA1 (Verilog, FPGA) or DS2460 (FPGA I2CM*) | I2CM* (VHDL, FPGA) | Direct | DS28CN01 (I 2 C) |
 
 * I2CM is in development.
 
@@ -552,9 +552,9 @@ Figure 12. JTAG Chain Topology
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/11 | Initial release | - |
 
 <!-- image -->
 

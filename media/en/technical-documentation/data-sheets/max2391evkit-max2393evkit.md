@@ -11,14 +11,14 @@ For each of the six EV kits, this document provides a list of  equipment require
 
 ## Ordering Information
 
-| PART*                 | TEMP RANGE       | IC PACKAGE     |
-|-----------------------|------------------|----------------|
-| -40°C to +85°C        | 28 THIN QFN-EP** | MAX2390EVKIT   |
-| -40°C to +85°C        | 28 QFN-EP**      | MAX2391EVKIT   |
-| -40°C to +85°C        | 28 QFN-EP**      | MAX2392EVKIT   |
-| -40°C to +85°C        | 28 QFN-EP**      | MAX2393EVKIT   |
-| -40°C to +85°C        | 28 QFN-EP**      | MAX2396EVKIT   |
-| MAX2400EVKIT -40°C to | 28 THIN          | +85°C QFN-EP** |
+| PART* | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| -40°C to +85°C | 28 THIN QFN-EP** | MAX2390EVKIT |
+| -40°C to +85°C | 28 QFN-EP** | MAX2391EVKIT |
+| -40°C to +85°C | 28 QFN-EP** | MAX2392EVKIT |
+| -40°C to +85°C | 28 QFN-EP** | MAX2393EVKIT |
+| -40°C to +85°C | 28 QFN-EP** | MAX2396EVKIT |
+| MAX2400EVKIT -40°C to | 28 THIN | +85°C QFN-EP** |
 
 ## Features
 
@@ -35,14 +35,14 @@ For each of the six EV kits, this document provides a list of  equipment require
 
 ## Selector Guide
 
-| PART    | APPLICATION          | CHIP RATE (Mcps)   | RF BAND (MHz)   | SYNTHESIZER   |
-|---------|----------------------|--------------------|-----------------|---------------|
-| MAX2390 | W-CDMA Band II (PCS) | 3.84               | 1930 to 1990    | On-Chip       |
-| MAX2391 | IMT2000/UMTS         | 3.84               | 2110 to 2170    | On-Chip       |
-| MAX2392 | TD-SCDMA             | 1.28               | 2010 to 2025    | On-Chip       |
-| MAX2393 | W-TDD/TD-SCDMA       | 3.84 or 1.28       | 1900 to 1920    | On-Chip       |
-| MAX2396 | IMT2000/UMTS         | 3.84               | 2110 to 2170    | External      |
-| MAX2400 | W-CDMA Band II (PCS) | 3.84               | 1930 to 1990    | External      |
+| PART | APPLICATION | CHIP RATE (Mcps) | RF BAND (MHz) | SYNTHESIZER |
+| - | - | - | - | - |
+| MAX2390 | W-CDMA Band II (PCS) | 3.84 | 1930 to 1990 | On-Chip |
+| MAX2391 | IMT2000/UMTS | 3.84 | 2110 to 2170 | On-Chip |
+| MAX2392 | TD-SCDMA | 1.28 | 2010 to 2025 | On-Chip |
+| MAX2393 | W-TDD/TD-SCDMA | 3.84 or 1.28 | 1900 to 1920 | On-Chip |
+| MAX2396 | IMT2000/UMTS | 3.84 | 2110 to 2170 | External |
+| MAX2400 | W-CDMA Band II (PCS) | 3.84 | 1930 to 1990 | External |
 
 SPI and QSPI are trademarks of Motorola, Inc   MICROWIRE is a trademark of National Semiconductor Corp.
 
@@ -54,53 +54,53 @@ SPI and QSPI are trademarks of Motorola, Inc   MICROWIRE is a trademark of Natio
 
 ## Component List-MAX2391/MAX2392/MAX2393
 
-| DESIGNATION                                   |   QTY | DESCRIPTION                                                                   |
-|-----------------------------------------------|-------|-------------------------------------------------------------------------------|
-| C1, C7, C14, C16, C17                         |     5 | 100pF capacitors (0402) Murata GRP1555C1H101J                                 |
-| C2, C32                                       |     2 | 10nF capacitors (0402) Murata GRP155R71C103K                                  |
-| C3, C18, C21, C22                             |     4 | 1000pF capacitors (0402) Murata GRP155R71H102K                                |
-| C4, C5                                        |     2 | 0 Ω resistors (0402)                                                          |
-| C6, C8, C27, C28, C33-C38, C40, C44, C45, C48 |    14 | 100nF capacitors (0402) Murata GRP155R61A104K                                 |
-| C9, C10-C13, C15, C20, C23, C31               |     9 | Open capacitors (0402) (not installed)                                        |
-| C19                                           |     1 | 220pF capacitor (0402) Murata GRP1555C1H221J                                  |
-| C25                                           |     1 | 1.0pF capacitor (0402) Murata GRP1555C1H1R0B                                  |
-| C39, C43, C46, C47                            |     4 | 10µF tantalum capacitors (2012) (R-code/case 0805-compatible) AVX TAJR106K006 |
-| C89                                           |     1 | 0.1µF capacitor (0805) Murata GRM21BR71E104K                                  |
-| C90                                           |     1 | 1.0µF capacitor (1206) Murata GRM31MR71C105K                                  |
-| C91                                           |     1 | 1.3pF capacitor (0402) Murata GRP1555C1H1R3B                                  |
-| C101                                          |     1 | 10µF capacitor (0805) Murata GRM216R71H103K                                   |
-| L1                                            |     1 | 3.3nH inductor (0402)                                                         |
-| L2                                            |     1 | Open inductor (0402)                                                          |
-| L4                                            |     1 | 1.8nH inductor (0402)                                                         |
-| R1                                            |     1 | 100k Ω resistor (0402)                                                        |
-| R2, R3, R4, R10, R11, R16, R17                |     7 | 0 Ω resistors (0402)                                                          |
-| R5                                            |     1 | 27.4k Ω resistor (0402)                                                       |
-| R6                                            |     1 | 6.8k Ω resistor (0402)                                                        |
-| R7                                            |     1 | Open resistor (0402)                                                          |
-| R8                                            |     1 | 100 Ω resistor (0402)                                                         |
-| R9, R18                                       |     2 | 10k Ω resistors (0402)                                                        |
-| R12, R15                                      |     2 | 49.9 Ω resistors (0402)                                                       |
-| R13, R14                                      |     2 | 2.0pF capacitors (0402) Murata GRP1555C1H2R0B                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7, C14, C16, C17 | 5 | 100pF capacitors (0402) Murata GRP1555C1H101J |
+| C2, C32 | 2 | 10nF capacitors (0402) Murata GRP155R71C103K |
+| C3, C18, C21, C22 | 4 | 1000pF capacitors (0402) Murata GRP155R71H102K |
+| C4, C5 | 2 | 0 Ω resistors (0402) |
+| C6, C8, C27, C28, C33-C38, C40, C44, C45, C48 | 14 | 100nF capacitors (0402) Murata GRP155R61A104K |
+| C9, C10-C13, C15, C20, C23, C31 | 9 | Open capacitors (0402) (not installed) |
+| C19 | 1 | 220pF capacitor (0402) Murata GRP1555C1H221J |
+| C25 | 1 | 1.0pF capacitor (0402) Murata GRP1555C1H1R0B |
+| C39, C43, C46, C47 | 4 | 10µF tantalum capacitors (2012) (R-code/case 0805-compatible) AVX TAJR106K006 |
+| C89 | 1 | 0.1µF capacitor (0805) Murata GRM21BR71E104K |
+| C90 | 1 | 1.0µF capacitor (1206) Murata GRM31MR71C105K |
+| C91 | 1 | 1.3pF capacitor (0402) Murata GRP1555C1H1R3B |
+| C101 | 1 | 10µF capacitor (0805) Murata GRM216R71H103K |
+| L1 | 1 | 3.3nH inductor (0402) |
+| L2 | 1 | Open inductor (0402) |
+| L4 | 1 | 1.8nH inductor (0402) |
+| R1 | 1 | 100k Ω resistor (0402) |
+| R2, R3, R4, R10, R11, R16, R17 | 7 | 0 Ω resistors (0402) |
+| R5 | 1 | 27.4k Ω resistor (0402) |
+| R6 | 1 | 6.8k Ω resistor (0402) |
+| R7 | 1 | Open resistor (0402) |
+| R8 | 1 | 100 Ω resistor (0402) |
+| R9, R18 | 2 | 10k Ω resistors (0402) |
+| R12, R15 | 2 | 49.9 Ω resistors (0402) |
+| R13, R14 | 2 | 2.0pF capacitors (0402) Murata GRP1555C1H2R0B |
 
-| DESIGNATION                                                                                  |   QTY | DESCRIPTION                                                             |
-|----------------------------------------------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| R19                                                                                          |     1 | 1k Ω resistor (0402)                                                    |
-| RBIAS                                                                                        |     1 | 12k Ω ± 1% resistor (0402)                                              |
-| AGC, TCXO                                                                                    |     2 | 10k Ω variable resistors (potentiometers)                               |
-| BG, CSB, I+, I-, LOCK, Q+, Q-, TAGC, TUNE                                                    |     9 | Digi-Key 5000K-ND                                                       |
-| FL1                                                                                          |     1 | 2140MHz saw filter (2140MHz) Murata SAFSD2G14FA0T00R00                  |
-| GND, GND2, GND3, JU37, JU38, VCC_EXT, VCC_IC                                                 |     7 | -                                                                       |
-| G_LNA, G_MXR, SHDNB                                                                          |     3 | Open                                                                    |
-| I, Q                                                                                         |     2 | BNC (50 Ω ) PC board receptacles (jacks) Amphenol 31-5239-52RFX         |
-| J9                                                                                           |     1 | -                                                                       |
-| JU20, JVCO, VCC_BB, VCC_CP, VCC_DIG, VCC_LNA, VCC_LOGIC, VCC_MXR, VCC_REF, VCC_TCXO, VCC_VCO |    11 | Open                                                                    |
-| LD                                                                                           |     1 | -                                                                       |
-| LNA_IN, LNA_OUT, LO_TEST, MXR_IN, REF_IN                                                     |     5 | SMA end launch jack receptacles 0.031in Johnson Components 142-0701-881 |
-| U1                                                                                           |     1 | MAX2391EGI WCDMA receiver                                               |
-| U2                                                                                           |     1 | Open RF balun (not installed)                                           |
-| U3, U4                                                                                       |     2 | MAX4444 low-distortion, differential-to-single-ended line drivers       |
-| U9                                                                                           |     1 | MAX8867EUK28 linear regulator                                           |
-| Y1                                                                                           |     1 | 19.2MHz voltage-controlled TCXO (19.2MHz) Kinseki VC-TCXO-208C3-19.2    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R19 | 1 | 1k Ω resistor (0402) |
+| RBIAS | 1 | 12k Ω ± 1% resistor (0402) |
+| AGC, TCXO | 2 | 10k Ω variable resistors (potentiometers) |
+| BG, CSB, I+, I-, LOCK, Q+, Q-, TAGC, TUNE | 9 | Digi-Key 5000K-ND |
+| FL1 | 1 | 2140MHz saw filter (2140MHz) Murata SAFSD2G14FA0T00R00 |
+| GND, GND2, GND3, JU37, JU38, VCC_EXT, VCC_IC | 7 | - |
+| G_LNA, G_MXR, SHDNB | 3 | Open |
+| I, Q | 2 | BNC (50 Ω ) PC board receptacles (jacks) Amphenol 31-5239-52RFX |
+| J9 | 1 | - |
+| JU20, JVCO, VCC_BB, VCC_CP, VCC_DIG, VCC_LNA, VCC_LOGIC, VCC_MXR, VCC_REF, VCC_TCXO, VCC_VCO | 11 | Open |
+| LD | 1 | - |
+| LNA_IN, LNA_OUT, LO_TEST, MXR_IN, REF_IN | 5 | SMA end launch jack receptacles 0.031in Johnson Components 142-0701-881 |
+| U1 | 1 | MAX2391EGI WCDMA receiver |
+| U2 | 1 | Open RF balun (not installed) |
+| U3, U4 | 2 | MAX4444 low-distortion, differential-to-single-ended line drivers |
+| U9 | 1 | MAX8867EUK28 linear regulator |
+| Y1 | 1 | 19.2MHz voltage-controlled TCXO (19.2MHz) Kinseki VC-TCXO-208C3-19.2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -108,54 +108,54 @@ SPI and QSPI are trademarks of Motorola, Inc   MICROWIRE is a trademark of Natio
 
 ## Component List-MAX2396
 
-| DESIGNATION                                                                               |   QTY | DESCRIPTION                                                             |
-|-------------------------------------------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| R12, R15                                                                                  |     2 | 50 Ω resistors (0402)                                                   |
-| R13, R14                                                                                  |     2 | 2.0pF capacitors (0402)                                                 |
-| R19, R25                                                                                  |     2 | 1k Ω resistors (0402)                                                   |
-| R23                                                                                       |     1 | 330 Ω resistor (0402)                                                   |
-| RBIAS                                                                                     |     1 | 12k Ω ± 1% resistor (0402)                                              |
-| AGC, TCXO                                                                                 |     2 | 10k Ω variable resistors                                                |
-| BG, CSB, I+, I-, LOCK, Q+, Q-, TAGC, TUNE                                                 |     9 | Digi-Key 5000K-ND                                                       |
-| FL1                                                                                       |     1 | 2140MHz saw filter (2140MHz) Murata SAFSD2G14FA0T00R00                  |
-| GND, GND2,GND3, JU37, JU38, VCC_EXT, VCC_IC                                               |     7 | -                                                                       |
-| G_LNA, G_MXR, SHDNB                                                                       |     3 | Open                                                                    |
-| I, Q                                                                                      |     2 | BNC (50 Ω ) PC board receptacles (jacks) Amphenol 31-5239-52RFX         |
-| J9                                                                                        |     1 | -                                                                       |
-| JU20, JVCO, VCC_BB,VCC_CP, VCC_DIG,VCC_LNA, VCC_LOGIC, VCC_MXR, VCC_REF, VCC_TCXO,VCC_VCO |    11 | Open                                                                    |
-| LD                                                                                        |     1 | -                                                                       |
-| LNA_IN, LNA_OUT, LO_TEST, MXR_IN, REF_IN                                                  |     5 | SMA end launch jack receptacles 0.031in Johnson Components 142-0701-881 |
-| U1                                                                                        |     1 | MAX2396EGI WCDMA receiver                                               |
-| U2                                                                                        |     1 | Open broadband RF balun (not installed) TDK HHM1537                     |
-| U3, U4                                                                                    |     2 | MAX4444 low-distortion, differential-to-single-ended line drivers       |
-| U5                                                                                        |     1 | Frac-N sigma delta synthesizer MAX2150EGI                               |
-| U9                                                                                        |     1 | MAX8867EUK28 linear regulator                                           |
-| Y1                                                                                        |     1 | 15.36MHz voltage-controlled TCXO (19.2MHz) Kinseki VC-TCXO-208C3-15.36  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R12, R15 | 2 | 50 Ω resistors (0402) |
+| R13, R14 | 2 | 2.0pF capacitors (0402) |
+| R19, R25 | 2 | 1k Ω resistors (0402) |
+| R23 | 1 | 330 Ω resistor (0402) |
+| RBIAS | 1 | 12k Ω ± 1% resistor (0402) |
+| AGC, TCXO | 2 | 10k Ω variable resistors |
+| BG, CSB, I+, I-, LOCK, Q+, Q-, TAGC, TUNE | 9 | Digi-Key 5000K-ND |
+| FL1 | 1 | 2140MHz saw filter (2140MHz) Murata SAFSD2G14FA0T00R00 |
+| GND, GND2,GND3, JU37, JU38, VCC_EXT, VCC_IC | 7 | - |
+| G_LNA, G_MXR, SHDNB | 3 | Open |
+| I, Q | 2 | BNC (50 Ω ) PC board receptacles (jacks) Amphenol 31-5239-52RFX |
+| J9 | 1 | - |
+| JU20, JVCO, VCC_BB,VCC_CP, VCC_DIG,VCC_LNA, VCC_LOGIC, VCC_MXR, VCC_REF, VCC_TCXO,VCC_VCO | 11 | Open |
+| LD | 1 | - |
+| LNA_IN, LNA_OUT, LO_TEST, MXR_IN, REF_IN | 5 | SMA end launch jack receptacles 0.031in Johnson Components 142-0701-881 |
+| U1 | 1 | MAX2396EGI WCDMA receiver |
+| U2 | 1 | Open broadband RF balun (not installed) TDK HHM1537 |
+| U3, U4 | 2 | MAX4444 low-distortion, differential-to-single-ended line drivers |
+| U5 | 1 | Frac-N sigma delta synthesizer MAX2150EGI |
+| U9 | 1 | MAX8867EUK28 linear regulator |
+| Y1 | 1 | 15.36MHz voltage-controlled TCXO (19.2MHz) Kinseki VC-TCXO-208C3-15.36 |
 
-| DESIGNATION                                                       |   QTY | DESCRIPTION                                                                   |
-|-------------------------------------------------------------------|-------|-------------------------------------------------------------------------------|
-| C1, C7, C14, C16, C17, C24, C41, C50, C51, C55, C56, C57, C59,C60 |    14 | 100pF capacitors (0402) Murata GRP1555C1H101J                                 |
-| C2, C32                                                           |     2 | 10nF capacitors (0402) Murata GRP155R71C103K                                  |
-| C3, C22                                                           |     2 | 1000pF capacitors (0402) Murata GRP155R71H102K                                |
-| C4, C5                                                            |     2 | 0 Ω resistors (0402)                                                          |
-| C6, C27, C28, C33-C38, C40, C42, C44, C45, C48, C54, C58          |    16 | 100nF capacitors (0402) Murata GRP155R61A104K                                 |
-| C10-C13, C15, C23, C29, C30,C31                                   |     9 | Not installed                                                                 |
-| C26                                                               |     1 | 1µF capacitor (0603) Taiyo Yuden JMK107BJ105MA-B                              |
-| C39, C43, C46, C47                                                |     4 | 10µF tantalum capacitors (2012) (R-code/case 0805-compatible) AVX TAJR106K006 |
-| C49                                                               |     1 | 47nF capacitor (0402) Murata GRP155R71A473K                                   |
-| C52                                                               |     1 | 4.7nF capacitor (0402) Murata GRP155R71H472K                                  |
-| C53                                                               |     1 | 39pF capacitor (0402) Murata GRP1555C1H390J                                   |
-| C89                                                               |     1 | 0.1µF capacitor (0805) Murata GRM21BR71E104K                                  |
-| C90                                                               |     1 | 1.0µF capacitor (1206) Murata GRM31MR71C105MA01L                              |
-| C101                                                              |     1 | 0.01µF capacitor (0805) Murata GRM216R71H103K                                 |
-| L1                                                                |     1 | 3.3nH inductor (0402) Coilcraft 0402CS_3N3X                                   |
-| L2                                                                |     1 | Open inductor (0402) (not                                                     |
-| L4                                                                |     1 | 1.8nH inductor (0402) TOKO LL1005-FH1N8S                                      |
-| L5                                                                |     1 | 1.3pF capacitor (0402) Murata GRP1555C1H1R3B                                  |
-| R2, R10, R11, R16, R17                                            |     5 | 0 Ω resistors (0402)                                                          |
-| R7, R22                                                           |     2 | Open resistors (0402) (not installed)                                         |
-| R8                                                                |     1 | 100 Ω resistor (0402)                                                         |
-| R9, R18                                                           |     2 | 10k Ω resistors (0402)                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7, C14, C16, C17, C24, C41, C50, C51, C55, C56, C57, C59,C60 | 14 | 100pF capacitors (0402) Murata GRP1555C1H101J |
+| C2, C32 | 2 | 10nF capacitors (0402) Murata GRP155R71C103K |
+| C3, C22 | 2 | 1000pF capacitors (0402) Murata GRP155R71H102K |
+| C4, C5 | 2 | 0 Ω resistors (0402) |
+| C6, C27, C28, C33-C38, C40, C42, C44, C45, C48, C54, C58 | 16 | 100nF capacitors (0402) Murata GRP155R61A104K |
+| C10-C13, C15, C23, C29, C30,C31 | 9 | Not installed |
+| C26 | 1 | 1µF capacitor (0603) Taiyo Yuden JMK107BJ105MA-B |
+| C39, C43, C46, C47 | 4 | 10µF tantalum capacitors (2012) (R-code/case 0805-compatible) AVX TAJR106K006 |
+| C49 | 1 | 47nF capacitor (0402) Murata GRP155R71A473K |
+| C52 | 1 | 4.7nF capacitor (0402) Murata GRP155R71H472K |
+| C53 | 1 | 39pF capacitor (0402) Murata GRP1555C1H390J |
+| C89 | 1 | 0.1µF capacitor (0805) Murata GRM21BR71E104K |
+| C90 | 1 | 1.0µF capacitor (1206) Murata GRM31MR71C105MA01L |
+| C101 | 1 | 0.01µF capacitor (0805) Murata GRM216R71H103K |
+| L1 | 1 | 3.3nH inductor (0402) Coilcraft 0402CS_3N3X |
+| L2 | 1 | Open inductor (0402) (not |
+| L4 | 1 | 1.8nH inductor (0402) TOKO LL1005-FH1N8S |
+| L5 | 1 | 1.3pF capacitor (0402) Murata GRP1555C1H1R3B |
+| R2, R10, R11, R16, R17 | 5 | 0 Ω resistors (0402) |
+| R7, R22 | 2 | Open resistors (0402) (not installed) |
+| R8 | 1 | 100 Ω resistor (0402) |
+| R9, R18 | 2 | 10k Ω resistors (0402) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -165,47 +165,47 @@ SPI and QSPI are trademarks of Motorola, Inc   MICROWIRE is a trademark of Natio
 
 ## Component List-MAX2390
 
-| DESIGNATION                                                                                       |   QTY | DESCRIPTION                                                                            |
-|---------------------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------------------|
-| R1, R2, R3, R10, R11, R16, R17, R25                                                               |     8 | 0 Ω ± 5% 0402 resistors                                                                |
-| R4, R7                                                                                            |     2 | Open 0402 resistors                                                                    |
-| R8                                                                                                |     1 | 100 Ω ± 5% 0402 resistor                                                               |
-| R9, R18                                                                                           |     2 | 10k Ω ± 5% 0402 resistors                                                              |
-| R12, R15                                                                                          |     2 | 49.9 Ω ± 1% 0402 resistors                                                             |
-| R19                                                                                               |     1 | 1k Ω ± 5% 0402 resistor                                                                |
-| R22                                                                                               |     1 | 100k Ω ± 5% 0402 resistor                                                              |
-| R23                                                                                               |     1 | 6.8k Ω ± 5% 0402 resistor                                                              |
-| RBIAS                                                                                             |     1 | 12.1k Ω ± 1% 0402 resistor                                                             |
-| AGC, TCXO                                                                                         |     2 | 10k Ω variable resistors Bourns 3296W-103-ND                                           |
-| EN , BG, CSB, LD/IDLEB, LOCK, Q-, TAGC, TUNE, I+, I-,Q+                                           |    11 | Test points Keystone 5000                                                              |
-| FL1                                                                                               |     1 | Filter Infineon NWR190                                                                 |
-| G_LNA, G_MXR, SHDNB                                                                               |     3 | Do not install 4-pin headers Sullins PTC36SAAN                                         |
-| I, Q                                                                                              |     2 | BNC connectors Amphenol 31-5329-52RFX                                                  |
-| J9                                                                                                |     1 | 2 x 10 header, dual in-line header, 100-mil center Sullins PTC36DAAN                   |
-| JIDLEB                                                                                            |     1 | 1 x 3 header, 3-pin in-line header, 100-mil center Sullins PTC36SAAN                   |
-| JIDLEB                                                                                            |     1 | Shunt, shorting jumper Sullins STC02SYAN                                               |
-| JU20, JVCO, LD, VCC_BB, VCC_DIG, VCC_LNA, VCC_LOGIC, VCC_MXR, VCC_PLL, VCC_REF, VCC_TCXO, VCC_VCO |    12 | Do not install 1 x 2 headers, 2-pin in-line headers, 100-mil centers Sullins PTC36SAAN |
-| JU37, JU38, GND, GND2, GND3, VCC_EXT, VCC_IC                                                      |     7 | 1 x 2 headers, 2-pin in-line headers, 100-mil centers Sullins PTC36SDAAN               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R3, R10, R11, R16, R17, R25 | 8 | 0 Ω ± 5% 0402 resistors |
+| R4, R7 | 2 | Open 0402 resistors |
+| R8 | 1 | 100 Ω ± 5% 0402 resistor |
+| R9, R18 | 2 | 10k Ω ± 5% 0402 resistors |
+| R12, R15 | 2 | 49.9 Ω ± 1% 0402 resistors |
+| R19 | 1 | 1k Ω ± 5% 0402 resistor |
+| R22 | 1 | 100k Ω ± 5% 0402 resistor |
+| R23 | 1 | 6.8k Ω ± 5% 0402 resistor |
+| RBIAS | 1 | 12.1k Ω ± 1% 0402 resistor |
+| AGC, TCXO | 2 | 10k Ω variable resistors Bourns 3296W-103-ND |
+| EN , BG, CSB, LD/IDLEB, LOCK, Q-, TAGC, TUNE, I+, I-,Q+ | 11 | Test points Keystone 5000 |
+| FL1 | 1 | Filter Infineon NWR190 |
+| G_LNA, G_MXR, SHDNB | 3 | Do not install 4-pin headers Sullins PTC36SAAN |
+| I, Q | 2 | BNC connectors Amphenol 31-5329-52RFX |
+| J9 | 1 | 2 x 10 header, dual in-line header, 100-mil center Sullins PTC36DAAN |
+| JIDLEB | 1 | 1 x 3 header, 3-pin in-line header, 100-mil center Sullins PTC36SAAN |
+| JIDLEB | 1 | Shunt, shorting jumper Sullins STC02SYAN |
+| JU20, JVCO, LD, VCC_BB, VCC_DIG, VCC_LNA, VCC_LOGIC, VCC_MXR, VCC_PLL, VCC_REF, VCC_TCXO, VCC_VCO | 12 | Do not install 1 x 2 headers, 2-pin in-line headers, 100-mil centers Sullins PTC36SAAN |
+| JU37, JU38, GND, GND2, GND3, VCC_EXT, VCC_IC | 7 | 1 x 2 headers, 2-pin in-line headers, 100-mil centers Sullins PTC36SDAAN |
 
-| DESIGNATION                                                                 |   QTY | DESCRIPTION                                           |
-|-----------------------------------------------------------------------------|-------|-------------------------------------------------------|
-| C1, C4, C5, C13, C23, C24, C26, C29, C30, C31, C41, C42, C50, C51, C53- C60 |    22 | Open, leave site open 0402 capacitors                 |
-| C2, C32                                                                     |     2 | 0.01µF ± 10% 0402 capacitors Murata GRM155R71C103K    |
-| C3, C9, C22                                                                 |     3 | 1000pF ± 10% 0402 capacitors Murata GRM155R71H102K    |
-| C6, C8, C27, C28, C33-C38, C40, C44, C45, C48                               |    14 | 0.1µF ± 10% 0402 capacitors Murata GRM155R61A104K     |
-| C7, C12, C14-C17                                                            |     6 | 100pF ± 5% 0402 capacitors Murata GRM1555C1H101J      |
-| C18                                                                         |     1 | 10pF ± 0.1pF 0402 capacitor Murata GRM1555C1H100B     |
-| C39, C43, C46, C47                                                          |     4 | 10µF ± 10% tantalum capacitors R-case AVX TAJR106K006 |
-| C49                                                                         |     1 | 2200pF ± 10% 0402 capacitor Murata GRM155R71H222K     |
-| C52                                                                         |     1 | 220pF ± 5% 0402 capacitor Murata GRM1555C1H221J       |
-| C89                                                                         |     1 | 0.1µF ± 10% 0805 capacitor Murata GRM21BR71E104K      |
-| C90                                                                         |     1 | 1.0µF ± 10% 1206 capacitor Murata GRM31MR7C105K       |
-| C97, C99                                                                    |     2 | 2.0pF ± 0.1pF 0402 capacitors Murata GRM1555C1H2R0B   |
-| C98                                                                         |     1 | 1.6pF ± 0.1pF 0402 capacitor Murata GRM1555C1H1R6B    |
-| C101                                                                        |     1 | 0.01µF ± 10% 0805 capacitor Murata GRM216R71H103K     |
-| L1                                                                          |     1 | 10nH ± 5% 0402 inductor Murata LQG15HN10NJ00          |
-| L2                                                                          |     1 | Open 0402 inductor leave site open Coilcraft          |
-| L4                                                                          |     1 | 2.7nH ± 0.3nH 0402 inductor TOKO LL1005-FH2N7S        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C5, C13, C23, C24, C26, C29, C30, C31, C41, C42, C50, C51, C53- C60 | 22 | Open, leave site open 0402 capacitors |
+| C2, C32 | 2 | 0.01µF ± 10% 0402 capacitors Murata GRM155R71C103K |
+| C3, C9, C22 | 3 | 1000pF ± 10% 0402 capacitors Murata GRM155R71H102K |
+| C6, C8, C27, C28, C33-C38, C40, C44, C45, C48 | 14 | 0.1µF ± 10% 0402 capacitors Murata GRM155R61A104K |
+| C7, C12, C14-C17 | 6 | 100pF ± 5% 0402 capacitors Murata GRM1555C1H101J |
+| C18 | 1 | 10pF ± 0.1pF 0402 capacitor Murata GRM1555C1H100B |
+| C39, C43, C46, C47 | 4 | 10µF ± 10% tantalum capacitors R-case AVX TAJR106K006 |
+| C49 | 1 | 2200pF ± 10% 0402 capacitor Murata GRM155R71H222K |
+| C52 | 1 | 220pF ± 5% 0402 capacitor Murata GRM1555C1H221J |
+| C89 | 1 | 0.1µF ± 10% 0805 capacitor Murata GRM21BR71E104K |
+| C90 | 1 | 1.0µF ± 10% 1206 capacitor Murata GRM31MR7C105K |
+| C97, C99 | 2 | 2.0pF ± 0.1pF 0402 capacitors Murata GRM1555C1H2R0B |
+| C98 | 1 | 1.6pF ± 0.1pF 0402 capacitor Murata GRM1555C1H1R6B |
+| C101 | 1 | 0.01µF ± 10% 0805 capacitor Murata GRM216R71H103K |
+| L1 | 1 | 10nH ± 5% 0402 inductor Murata LQG15HN10NJ00 |
+| L2 | 1 | Open 0402 inductor leave site open Coilcraft |
+| L4 | 1 | 2.7nH ± 0.3nH 0402 inductor TOKO LL1005-FH2N7S |
 
 4
 
@@ -215,57 +215,57 @@ SPI and QSPI are trademarks of Motorola, Inc   MICROWIRE is a trademark of Natio
 
 ## Component List-MAX2390 (continued)
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                    |
-|-------------------------------------------------|-------|----------------------------------------------------------------|
-| LNA_IN, LNA_OUT, MXR_IN, REF_IN, LO_OUT/LO_TEST |     5 | SMA edge-mount connectors, round contacts Johnson 142-0701-801 |
-| U1                                              |     1 | Maxim MAX2390EGI                                               |
-| U2                                              |     1 | Balun TDK HHM1516                                              |
-| U3, U4                                          |     2 | Maxim MAX4444ESE                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| LNA_IN, LNA_OUT, MXR_IN, REF_IN, LO_OUT/LO_TEST | 5 | SMA edge-mount connectors, round contacts Johnson 142-0701-801 |
+| U1 | 1 | Maxim MAX2390EGI |
+| U2 | 1 | Balun TDK HHM1516 |
+| U3, U4 | 2 | Maxim MAX4444ESE |
 
-| DESIGNATION                                                            |   QTY | DESCRIPTION                                           |
-|------------------------------------------------------------------------|-------|-------------------------------------------------------|
-| C1, C4, C8, C9, C13, C18, C23, C29, C31                                |     9 | Open Leave site open 0402 capacitors                  |
-| C2, C32                                                                |     2 | 0.01µF ± 10% 0402 capacitors Murata GRM155R71C103K    |
-| C3, C22                                                                |     2 | 1000pF ± 10% 0402 capacitors Murata GRM155R71H102K    |
-| C5, C7, C12, C14-C17, C24, C30, C41, C50, C51, C55, C56, C57, C59, C60 |    17 | 100pF ± 5% 0402 capacitors Murata GRM1555C1H101J      |
-| C6, C27, C28, C33-C38, C40, C42, C44, C45, C48, C54, C58               |    16 | 0.1µF ± 10% 0402 capacitors Murata GRM155R61A104K     |
-| C26                                                                    |     1 | 1.0µF ± 10% 0603 capacitor Murata GRM188R60J105K      |
-| C39, C43, C46, C47                                                     |     4 | 10µF ± 10% tantalum capacitors R-case AVX TAJR106K006 |
-| C49                                                                    |     1 | 0.047µF ± 10% 0402 capacitor Murata GRM155R71A473K    |
-| C52                                                                    |     1 | 4700pF ± 10% 0402 capacitor Murata GRM155R71H472K     |
-| C53                                                                    |     1 | 39pF ± 5% 0402 capacitor Murata GRM1555C1H390J        |
-| C89                                                                    |     1 | 0.1µF ± 10% 0805 capacitor Murata GRM21BR71E104K      |
-| C90                                                                    |     1 | 1.0µF ± 10% 1206 capacitor Murata GRM31MR7C105K       |
-| C97, C99                                                               |     2 | 2.0pF ± 0.1pF 0402 capacitors Murata GRM1555C1H2R0B   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C8, C9, C13, C18, C23, C29, C31 | 9 | Open Leave site open 0402 capacitors |
+| C2, C32 | 2 | 0.01µF ± 10% 0402 capacitors Murata GRM155R71C103K |
+| C3, C22 | 2 | 1000pF ± 10% 0402 capacitors Murata GRM155R71H102K |
+| C5, C7, C12, C14-C17, C24, C30, C41, C50, C51, C55, C56, C57, C59, C60 | 17 | 100pF ± 5% 0402 capacitors Murata GRM1555C1H101J |
+| C6, C27, C28, C33-C38, C40, C42, C44, C45, C48, C54, C58 | 16 | 0.1µF ± 10% 0402 capacitors Murata GRM155R61A104K |
+| C26 | 1 | 1.0µF ± 10% 0603 capacitor Murata GRM188R60J105K |
+| C39, C43, C46, C47 | 4 | 10µF ± 10% tantalum capacitors R-case AVX TAJR106K006 |
+| C49 | 1 | 0.047µF ± 10% 0402 capacitor Murata GRM155R71A473K |
+| C52 | 1 | 4700pF ± 10% 0402 capacitor Murata GRM155R71H472K |
+| C53 | 1 | 39pF ± 5% 0402 capacitor Murata GRM1555C1H390J |
+| C89 | 1 | 0.1µF ± 10% 0805 capacitor Murata GRM21BR71E104K |
+| C90 | 1 | 1.0µF ± 10% 1206 capacitor Murata GRM31MR7C105K |
+| C97, C99 | 2 | 2.0pF ± 0.1pF 0402 capacitors Murata GRM1555C1H2R0B |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                |
-|---------------|-------|--------------------------------------------|
-| U5            |     1 | Do not install Maxim MAX2150ETI            |
-| U9            |     1 | Maxim MAX8867EUK28                         |
-| Y1            |     1 | 19.2MHz crystal Kenseki VC-TCXO-208C5-19P2 |
-| None          |     1 | MAX2390/MAX2400 EV kit PC board, rev 2     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | Do not install Maxim MAX2150ETI |
+| U9 | 1 | Maxim MAX8867EUK28 |
+| Y1 | 1 | 19.2MHz crystal Kenseki VC-TCXO-208C5-19P2 |
+| None | 1 | MAX2390/MAX2400 EV kit PC board, rev 2 |
 
 ## Component List-MAX2400
 
-| DESIGNATION                                           |   QTY | DESCRIPTION                                        |
-|-------------------------------------------------------|-------|----------------------------------------------------|
-| C98                                                   |     1 | 1.6pF ± 0.1pF 0402 capacitor Murata GRM1555C1H1R6B |
-| C101                                                  |     1 | 0.01µF ± 10% 0805 capacitor Murata GRM216R71H103K  |
-| L1                                                    |     1 | 10nH ± 5% 0402 inductor Murata LQG15HN10NJ00       |
-| L2                                                    |     1 | Open 0402 inductor leave site open Coilcraft       |
-| L4                                                    |     1 | 2.7nH ± 0.3nH 0402 inductor TOKO LL1005-FH2N7S     |
-| R1, R3, R7, R22                                       |     4 | Open 0402 resistors                                |
-| R2, R4, R10, R11, R16, R17                            |     6 | 0 Ω ± 5% 0402 resistors                            |
-| R8                                                    |     1 | 100 Ω ± 5% 0402 resistor                           |
-| R9, R18                                               |     2 | 10k Ω ± 5% 0402 resistors                          |
-| R12, R15                                              |     2 | 49.9 Ω ± 1% 0402 resistors                         |
-| R19, R25                                              |     2 | 1k Ω ± 5% 0402 resistors                           |
-| R23                                                   |     1 | 330 Ω ± 5% 0402 resistor                           |
-| RBIAS                                                 |     1 | 12.1k Ω ± 1% 0402 resistor                         |
-| AGC, TCXO                                             |     2 | 10k Ω variable resistors Bourns 3296W-103-ND       |
-| EN , BG, CSB, LD/IDLEB, LOCK,Q-, TAGC, TUNE,I+, I-,Q+ |    11 | Test points Keystone 5000                          |
-| FL1                                                   |     1 | Filter Infineon NWR190                             |
-| G_LNA, G_MXR, SHDNB                                   |     3 | Do not install 4-pin headers Sullins PTC36SAAN     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C98 | 1 | 1.6pF ± 0.1pF 0402 capacitor Murata GRM1555C1H1R6B |
+| C101 | 1 | 0.01µF ± 10% 0805 capacitor Murata GRM216R71H103K |
+| L1 | 1 | 10nH ± 5% 0402 inductor Murata LQG15HN10NJ00 |
+| L2 | 1 | Open 0402 inductor leave site open Coilcraft |
+| L4 | 1 | 2.7nH ± 0.3nH 0402 inductor TOKO LL1005-FH2N7S |
+| R1, R3, R7, R22 | 4 | Open 0402 resistors |
+| R2, R4, R10, R11, R16, R17 | 6 | 0 Ω ± 5% 0402 resistors |
+| R8 | 1 | 100 Ω ± 5% 0402 resistor |
+| R9, R18 | 2 | 10k Ω ± 5% 0402 resistors |
+| R12, R15 | 2 | 49.9 Ω ± 1% 0402 resistors |
+| R19, R25 | 2 | 1k Ω ± 5% 0402 resistors |
+| R23 | 1 | 330 Ω ± 5% 0402 resistor |
+| RBIAS | 1 | 12.1k Ω ± 1% 0402 resistor |
+| AGC, TCXO | 2 | 10k Ω variable resistors Bourns 3296W-103-ND |
+| EN , BG, CSB, LD/IDLEB, LOCK,Q-, TAGC, TUNE,I+, I-,Q+ | 11 | Test points Keystone 5000 |
+| FL1 | 1 | Filter Infineon NWR190 |
+| G_LNA, G_MXR, SHDNB | 3 | Do not install 4-pin headers Sullins PTC36SAAN |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -275,40 +275,40 @@ SPI and QSPI are trademarks of Motorola, Inc   MICROWIRE is a trademark of Natio
 
 ## Component List-MAX2400 (continued)
 
-| DESIGNATION                                                                                   |   QTY | DESCRIPTION                                                                            |
-|-----------------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------------------|
-| I, Q                                                                                          |     2 | BNC connectors Amphenol 31-5329-52RFX                                                  |
-| J9                                                                                            |     1 | 2 x 10 header, dual in-line header, 100-mil center Sullins PTC36DAAN                   |
-| JIDLEB                                                                                        |     1 | 1 x 3 header, 3-pin in-line header, 100-mil center Sullins PTC36SAAN                   |
-| JIDLEB                                                                                        |     1 | Shunt, shorting jumper Sullins STC02SYAN                                               |
-| JU20,JVCO, LD, VCC_BB,VCC_DIG, VCC_LNA, VCC_LOGIC, VCC_MXR,VCC_PLL, VCC_REF,VCC_TCXO, VCC_VCO |    12 | Do not install 1 x 2 headers, 2-pin in-line headers, 100-mil centers Sullins PTC36SAAN |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| I, Q | 2 | BNC connectors Amphenol 31-5329-52RFX |
+| J9 | 1 | 2 x 10 header, dual in-line header, 100-mil center Sullins PTC36DAAN |
+| JIDLEB | 1 | 1 x 3 header, 3-pin in-line header, 100-mil center Sullins PTC36SAAN |
+| JIDLEB | 1 | Shunt, shorting jumper Sullins STC02SYAN |
+| JU20,JVCO, LD, VCC_BB,VCC_DIG, VCC_LNA, VCC_LOGIC, VCC_MXR,VCC_PLL, VCC_REF,VCC_TCXO, VCC_VCO | 12 | Do not install 1 x 2 headers, 2-pin in-line headers, 100-mil centers Sullins PTC36SAAN |
 
-| DESIGNATION                                     |   QTY | DESCRIPTION                                                              |
-|-------------------------------------------------|-------|--------------------------------------------------------------------------|
-| JU37, JU38, GND, GND2, GND3, VCC_EXT, VCC_IC    |     7 | 1 x 2 headers, 2-pin in-line headers, 100-mil centers Sullins PTC36SDAAN |
-| LNA_IN, LNA_OUT, MXR_IN, REF_IN, LO_OUT/LO_TEST |     5 | SMA edge-mount connectors, round contacts Johnson 142-0701-801           |
-| U1                                              |     1 | Maxim MAX2400EGI                                                         |
-| U2                                              |     1 | Balun TDK HHM1516                                                        |
-| U3, U4                                          |     2 | Maxim MAX4444ESE                                                         |
-| U5                                              |     1 | Maxim MAX2150ETI                                                         |
-| U9                                              |     1 | Maxim MAX8867EUK28                                                       |
-| Y1                                              |     1 | 15.36MHz crystal Kinseki VC-TCXO-208C5-15.36                             |
-| None                                            |     1 | MAX2390/MAX2400 EV kit PC board, rev 2                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU37, JU38, GND, GND2, GND3, VCC_EXT, VCC_IC | 7 | 1 x 2 headers, 2-pin in-line headers, 100-mil centers Sullins PTC36SDAAN |
+| LNA_IN, LNA_OUT, MXR_IN, REF_IN, LO_OUT/LO_TEST | 5 | SMA edge-mount connectors, round contacts Johnson 142-0701-801 |
+| U1 | 1 | Maxim MAX2400EGI |
+| U2 | 1 | Balun TDK HHM1516 |
+| U3, U4 | 2 | Maxim MAX4444ESE |
+| U5 | 1 | Maxim MAX2150ETI |
+| U9 | 1 | Maxim MAX8867EUK28 |
+| Y1 | 1 | 15.36MHz crystal Kinseki VC-TCXO-208C5-15.36 |
+| None | 1 | MAX2390/MAX2400 EV kit PC board, rev 2 |
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE         | WEBSITE                   |
-|---------------|---------------|---------------------------|
-| Amhenol       | 203-265-8900  | www.amphenolrf.com        |
-| Coilcraft     | 800-322-2645  | www.coilcraft.com         |
-| Digi-Key      | 800-344-4539  | www.digikey.com           |
-| Johnson       | 507-833-8822  | www.johnsoncomponents.com |
-| KSS Kinseki   | (see website) | www.kinseki.co.jp/eng     |
-| Mini-Circuits | 718-934-4500  | www.minicircuits.com      |
-| Murata        | 770-436-1300  | www.murata.com            |
-| Taiyo Yuden   | 800-322-2496  | www.t-yuden.com           |
-| TDK           | 847-803-6100  | www.component.tdk.com     |
-| TOKO          | (see website) | www.toko.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Amhenol | 203-265-8900 | www.amphenolrf.com |
+| Coilcraft | 800-322-2645 | www.coilcraft.com |
+| Digi-Key | 800-344-4539 | www.digikey.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| KSS Kinseki | (see website) | www.kinseki.co.jp/eng |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-322-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| TOKO | (see website) | www.toko.com |
 
 6
 

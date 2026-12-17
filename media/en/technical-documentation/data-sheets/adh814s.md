@@ -29,9 +29,9 @@ ADH814-000C
 
 ## 3.1. Die Dimensions
 
-| Die Size              | Die Thickness   | Bond Pad and Backside Metallization   |
-|-----------------------|-----------------|---------------------------------------|
-| 45.6 mils x 44.5 mils | 4 mils          | Au                                    |
+| Die Size | Die Thickness | Bond Pad and Backside Metallization |
+| - | - | - |
+| 45.6 mils x 44.5 mils | 4 mils | Au |
 
 ## 3.2. Die Picture
 
@@ -58,24 +58,24 @@ Fax: 800.262.5643 © 2023 Analog Devices, Inc. All rights reserved.
 
 ## 3.3. Pad Descriptions
 
-| Pad Number   | Function   | Description                                                                                                          | Interface Schematic   |
-|--------------|------------|----------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1            | RFIN       | Pad is AC coupled and matched to 50 Ohms.                                                                            |                       |
-| 2, 3         | Vdd1, Vdd2 | Supply Voltage (+5 V ± 0.5 V) External bypass capacitors of 100 pF, 1,000 pF and 2.2 µF are recommended on each pad. |                       |
-| 4            | RFOUT      | Pad is AC coupled and matched to 50 Ohms.                                                                            |                       |
-| Die Bottom   | GND        | Die bottom must be connected to RF/DC ground.                                                                        |                       |
+| Pad Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1 | RFIN | Pad is AC coupled and matched to 50 Ohms. |  |
+| 2, 3 | Vdd1, Vdd2 | Supply Voltage (+5 V ± 0.5 V) External bypass capacitors of 100 pF, 1,000 pF and 2.2 µF are recommended on each pad. |  |
+| 4 | RFOUT | Pad is AC coupled and matched to 50 Ohms. |  |
+| Die Bottom | GND | Die bottom must be connected to RF/DC ground. |  |
 
 ## 4.0 Specifications
 
-| 4.1.   | Absolute Maximum Ratings 1/ RF Input Power (Vdd1 = Vdd2 = +5 V) Supply Voltage (Vdd1, Vdd2) Channel Temperature Continuous Pdiss ( T = +85 ° C) (Derate 8.7 mW/ ° C Thermal Resistance (Channel to die bottom) Storage Temperature Range Operating Temperature Range (T A ) (Performance) Operating Temperature Range (T A ) ESD Sensitivity (HBM)   | ............................................................. +10 dBm ............................................................................ +5.5 Vdc ....................................................................................... 175 ° C above +85 ° C) ................. 782mW ................................................... 115 ° C/W ............................................................................ -65 ° C to +150 ° C .......................................... -40 ° C to +85 ° C .................................................................. -55 ° C to +85 ° C ...................................................................................... Class 0   |
-|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 4.2    | Recommended Operating Conditions Supply Voltage (Vdd1 = Vdd2) .........................................................................                                                                                                                                                                                                              | +4.5 Vdc to +5.5 Vdc +0 dBm to +6 dBm                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-|        | Nominal Operating Performance Characteristics 2/ Fo Isolation (with respect to output level) 3Fo Isolation (with respect to output level) 4Fo                                                                                                                                                                                                        | 24 dBc                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| 4.3    | ......................................................... .......................................................                                                                                                                                                                                                                                    | 22 dBc                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-|        | Isolation (with respect to output level) ....................................................... Input Return Loss...............................................................................................                                                                                                                                    | 23 dBc                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-|        | 7 dB                                                                                                                                                                                                                                                                                                                                                 |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-|        | Output Return Loss............................................................................................ 7 SSB Phase Noise (100 kHz Offset at Output Frequency = 19 GHz) ................ -136                                                                                                                                                 | dB dBc/Hz                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-|        | Drive Level Range ............................................................................................                                                                                                                                                                                                                                       |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| 4.1. | Absolute Maximum Ratings 1/ RF Input Power (Vdd1 = Vdd2 = +5 V) Supply Voltage (Vdd1, Vdd2) Channel Temperature Continuous Pdiss ( T = +85 ° C) (Derate 8.7 mW/ ° C Thermal Resistance (Channel to die bottom) Storage Temperature Range Operating Temperature Range (T A ) (Performance) Operating Temperature Range (T A ) ESD Sensitivity (HBM) | ............................................................. +10 dBm ............................................................................ +5.5 Vdc ....................................................................................... 175 ° C above +85 ° C) ................. 782mW ................................................... 115 ° C/W ............................................................................ -65 ° C to +150 ° C .......................................... -40 ° C to +85 ° C .................................................................. -55 ° C to +85 ° C ...................................................................................... Class 0 |
+| - | - | - |
+| 4.2 | Recommended Operating Conditions Supply Voltage (Vdd1 = Vdd2) ......................................................................... | +4.5 Vdc to +5.5 Vdc +0 dBm to +6 dBm |
+|  | Nominal Operating Performance Characteristics 2/ Fo Isolation (with respect to output level) 3Fo Isolation (with respect to output level) 4Fo | 24 dBc |
+| 4.3 | ......................................................... ....................................................... | 22 dBc |
+|  | Isolation (with respect to output level) ....................................................... Input Return Loss............................................................................................... | 23 dBc |
+|  | 7 dB |  |
+|  | Output Return Loss............................................................................................ 7 SSB Phase Noise (100 kHz Offset at Output Frequency = 19 GHz) ................ -136 | dB dBc/Hz |
+|  | Drive Level Range ............................................................................................ |  |
 
 ## 4.4 Nominal Isolation Performance Characteristics 3/
 
@@ -101,12 +101,12 @@ In accordance with class-K version of MIL-PRF-38534, Appendix C, Table C-II, exc
 
 ## 6.0 Dice Electrical Characteristics
 
-| TABLE I - DIE ELECTRICAL CHARACTERISTICS   | TABLE I - DIE ELECTRICAL CHARACTERISTICS   | TABLE I - DIE ELECTRICAL CHARACTERISTICS   | TABLE I - DIE ELECTRICAL CHARACTERISTICS   | TABLE I - DIE ELECTRICAL CHARACTERISTICS   | TABLE I - DIE ELECTRICAL CHARACTERISTICS   |
-|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| Parameter                                  | Symbol                                     | Conditions 1/2/                            | Limits                                     | Limits                                     | Unit                                       |
-|                                            |                                            | Unless otherwise specified                 | Min                                        | Max                                        |                                            |
-| Output Power                               | POUT                                       |                                            | 14                                         |                                            | dBm                                        |
-| Supply Current (Idd1 + Idd2)               | Idd                                        | No Drive level applied at RFIN             |                                            | 100                                        | mA                                         |
+| TABLE I - DIE ELECTRICAL CHARACTERISTICS | TABLE I - DIE ELECTRICAL CHARACTERISTICS | TABLE I - DIE ELECTRICAL CHARACTERISTICS | TABLE I - DIE ELECTRICAL CHARACTERISTICS | TABLE I - DIE ELECTRICAL CHARACTERISTICS | TABLE I - DIE ELECTRICAL CHARACTERISTICS |
+| - | - | - | - | - | - |
+| Parameter | Symbol | Conditions 1/2/ | Limits | Limits | Unit |
+|  |  | Unless otherwise specified | Min | Max |  |
+| Output Power | POUT |  | 14 |  | dBm |
+| Supply Current (Idd1 + Idd2) | Idd | No Drive level applied at RFIN |  | 100 | mA |
 
 ## TABLE I Notes:
 
@@ -114,13 +114,13 @@ In accordance with class-K version of MIL-PRF-38534, Appendix C, Table C-II, exc
 
 2/ Parameters measured at FOUT = 14 GHz and 24.6 GHz only.
 
-| TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES   | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES   | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES   | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES   | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES   | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES   | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES   |
-|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|-------------------------------------------------------------------|
-| Parameter                                                         | Symbol                                                            | Conditions 1/2/3/ Unless otherwise specified                      | Sub- Group                                                        | Limits                                                            | Limits                                                            | Unit                                                              |
-|                                                                   |                                                                   |                                                                   | 4/                                                                | Min                                                               | Max                                                               |                                                                   |
-| Output Power                                                      | POUT                                                              |                                                                   | 4                                                                 | 14                                                                |                                                                   | dBm                                                               |
-|                                                                   |                                                                   |                                                                   | 5, 6                                                              | 10                                                                |                                                                   | dBm                                                               |
-| Supply Current (Idd1 + Idd2)                                      | Idd                                                               | No Drive level applied at RFIN                                    | 1, 2, 3                                                           |                                                                   | 100                                                               | mA                                                                |
+| TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES | TABLE II - ELECTRICAL CHARACTERISTICS FOR QUALIFICATION SAMPLES |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions 1/2/3/ Unless otherwise specified | Sub- Group | Limits | Limits | Unit |
+|  |  |  | 4/ | Min | Max |  |
+| Output Power | POUT |  | 4 | 14 |  | dBm |
+|  |  |  | 5, 6 | 10 |  | dBm |
+| Supply Current (Idd1 + Idd2) | Idd | No Drive level applied at RFIN | 1, 2, 3 |  | 100 | mA |
 
 ## TABLE II Notes:
 
@@ -134,11 +134,11 @@ In accordance with class-K version of MIL-PRF-38534, Appendix C, Table C-II, exc
 
 ## ADH814S
 
-| TABLE III - BURN-IN/LIFE TEST DELTA LIMITS 1/2/3/4/   | TABLE III - BURN-IN/LIFE TEST DELTA LIMITS 1/2/3/4/   | TABLE III - BURN-IN/LIFE TEST DELTA LIMITS 1/2/3/4/   | TABLE III - BURN-IN/LIFE TEST DELTA LIMITS 1/2/3/4/   |
-|-------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|
-| Parameter                                             | Symbol                                                | Delta                                                 | Unit                                                  |
-| Output Power                                          | POUT                                                  | ± 1                                                   | dB                                                    |
-| Supply Current (Idd1 + Idd2)                          | Idd                                                   | ± 10                                                  | %                                                     |
+| TABLE III - BURN-IN/LIFE TEST DELTA LIMITS 1/2/3/4/ | TABLE III - BURN-IN/LIFE TEST DELTA LIMITS 1/2/3/4/ | TABLE III - BURN-IN/LIFE TEST DELTA LIMITS 1/2/3/4/ | TABLE III - BURN-IN/LIFE TEST DELTA LIMITS 1/2/3/4/ |
+| - | - | - | - |
+| Parameter | Symbol | Delta | Unit |
+| Output Power | POUT | ± 1 | dB |
+| Supply Current (Idd1 + Idd2) | Idd | ± 10 | % |
 
 ## TABLE III Notes:
 
@@ -154,12 +154,12 @@ In accordance with class-K version of MIL-PRF-38534, Appendix C, Table C-II, exc
 
 <!-- image -->
 
-|   PAD | DESCRIPTION   | PAD SIZE                  |
-|-------|---------------|---------------------------|
-|     1 | RFIN          | .0054[.136] × .0039[.100] |
-|     2 | Vdd1          | .0039[.100] × .0039[.100] |
-|     3 | Vdd2          | .0039[.100] × .0039[.100] |
-|     4 | RFOUT         | .0074[.188] × .0039[.100] |
+| PAD | DESCRIPTION | PAD SIZE |
+| - | - | - |
+| 1 | RFIN | .0054[.136] × .0039[.100] |
+| 2 | Vdd1 | .0039[.100] × .0039[.100] |
+| 3 | Vdd2 | .0039[.100] × .0039[.100] |
+| 4 | RFOUT | .0074[.188] × .0039[.100] |
 
 ## NOTES:
 
@@ -218,17 +218,17 @@ Figure 6. Output Power vs. Drive Level                         Figure 9. Isolati
 
 ## Die Packaging Information
 
-| Standard        | Alternate   |
-|-----------------|-------------|
-| GP-2 (Gel Pack) | 1/          |
+| Standard | Alternate |
+| - | - |
+| GP-2 (Gel Pack) | 1/ |
 
 Note:
 
 1/ For alternate packaging information, contact Analog Devices Inc.
 
-| Revision History   | Revision History           | Revision History   |
-|--------------------|----------------------------|--------------------|
-| Rev                | Description of Change      | Date               |
-| A                  | Initial Production Release | 4-Jan-2023         |
+| Revision History | Revision History | Revision History |
+| - | - | - |
+| Rev | Description of Change | Date |
+| A | Initial Production Release | 4-Jan-2023 |
 
 <!-- image -->

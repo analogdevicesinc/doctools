@@ -9,14 +9,14 @@ The  EV  kit  comes  with  a  MAX5110GTJ+  installed. Contact the factory for fr
 
 ## Component List
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                         |
-|--------------------------------------|-------|---------------------------------------------------------------------|
-| C10-C18, C100-C104, C111, C121, C122 |    17 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K    |
-| C21, C22, C31, C32, C108, C131, C141 |     7 | 1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C105K      |
-| C23, C109, C132, C142                |     4 | 10µF ±10%, 6.3V X7R ceramic capacitors (0805) Murata GRM21BR70J106K |
-| C33                                  |     0 | Not installed, ceramic capacitor (0805)                             |
-| C105                                 |     1 | 0.01µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C103K |
-| C106, C107                           |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10-C18, C100-C104, C111, C121, C122 | 17 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C21, C22, C31, C32, C108, C131, C141 | 7 | 1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C105K |
+| C23, C109, C132, C142 | 4 | 10µF ±10%, 6.3V X7R ceramic capacitors (0805) Murata GRM21BR70J106K |
+| C33 | 0 | Not installed, ceramic capacitor (0805) |
+| C105 | 1 | 0.01µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C103K |
+| C106, C107 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -36,17 +36,17 @@ SPI is a trademark of Motorola, Inc.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5110EVKIT+ | EV Kit |
 
-| DESIGNATION                                                                                                                                                                            |   QTY | DESCRIPTION                                                          |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------|
-| C110                                                                                                                                                                                   |     1 | 33000pF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
-| C123, C124                                                                                                                                                                             |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J    |
-| D11A-D14A, D11B- D14B, D11C-D14C, D11D-D14D, D21A- D24A, D21B-D24B, D21C-D24C, D21D- D24D, D31, D32, D34, D35, D36, D41, D42, D43, D51, D52, D61, D62, D71, D72, D73, D81-D85, D91-D95 |    57 | 200mA, 25V Schottky diodes (SOT23) Fairchild BAT54                   |
-| D33                                                                                                                                                                                    |     1 | 1N4001 diode Diodes Inc. 1N4001                                      |
-| D44, D53, D74                                                                                                                                                                          |     3 | 1N4148 diodes (SOT23) Fairchild MMBD4148 (Top Mark: 5H)              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C110 | 1 | 33000pF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C123, C124 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| D11A-D14A, D11B- D14B, D11C-D14C, D11D-D14D, D21A- D24A, D21B-D24B, D21C-D24C, D21D- D24D, D31, D32, D34, D35, D36, D41, D42, D43, D51, D52, D61, D62, D71, D72, D73, D81-D85, D91-D95 | 57 | 200mA, 25V Schottky diodes (SOT23) Fairchild BAT54 |
+| D33 | 1 | 1N4001 diode Diodes Inc. 1N4001 |
+| D44, D53, D74 | 3 | 1N4148 diodes (SOT23) Fairchild MMBD4148 (Top Mark: 5H) |
 
 <!-- image -->
 
@@ -54,76 +54,76 @@ SPI is a trademark of Motorola, Inc.
 
 ## Component List (continued)
 
-| DESIGNATION                                                                            |   QTY | DESCRIPTION                                                |
-|----------------------------------------------------------------------------------------|-------|------------------------------------------------------------|
-| H1                                                                                     |     1 | 36-pin (2 x 18) header                                     |
-| H2                                                                                     |     1 | 8-pin header                                               |
-| H120, H123                                                                             |     0 | Not installed, 9-pin headers                               |
-| HOUT1A-HOUT1D, HOUT2A-HOUT2D, HOUT3-HOUT9                                              |    15 | 2-pin headers                                              |
-| JTAGU120                                                                               |     0 | Not installed, 10-pin (2 x 5) header                       |
-| JU10, JU11, JU16, JU17                                                                 |     4 | 2-pin headers                                              |
-| JU12, JU13, JUOUT1A- JUOUT1D, JUOUT2A- JUOUT2D, JUOUT4, JUOUT5, JUOUT7, JUOUT8, JUOUT9 |    15 | 3-pin headers                                              |
-| JU14, JU15, JUOUT6                                                                     |     3 | 4-pin headers                                              |
-| JU101-JU108                                                                            |     0 | Not installed, headers- shorted with PCB trace             |
-| JUOUT3                                                                                 |     1 | 5-pin header                                               |
-| L101                                                                                   |     1 | Ferrite bead (0603) TDK MMZ1608R301A                       |
-| LEDPWR                                                                                 |     1 | Red LED (0805)                                             |
-| Q100                                                                                   |     1 | p-channel FET (SOT223) Fairchild Semi NDT456P              |
-| R11                                                                                    |     1 | 1MΩ ±5% resistor (0603)                                    |
-| R16, R17                                                                               |     2 | 4.7kΩ ±5% resistors (0603)                                 |
-| R21                                                                                    |     1 | 220kΩ ±1% resistor (0603)                                  |
-| R22                                                                                    |     1 | 80.6kΩ ±1% resistor (0603)                                 |
-| R31                                                                                    |     1 | 316kΩ ±1% resistor (0603)                                  |
-| R32                                                                                    |     1 | 100kΩ ±1% resistor (0603)                                  |
-| R41, R42, R43, R51, R52, R71, R72, R73                                                 |     8 | 10Ω ±5% resistors (0603)                                   |
-| R61, RL61                                                                              |     2 | 6.8Ω ±5%, 1W resistors (2512) Vishay/Dale CRCW25126R80JNEG |
-| R62, RL62                                                                              |     2 | 33Ω ±5% resistors (0805)                                   |
-| R100, RL32                                                                             |     2 | 1kΩ ±5% resistors (0603)                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H1 | 1 | 36-pin (2 x 18) header |
+| H2 | 1 | 8-pin header |
+| H120, H123 | 0 | Not installed, 9-pin headers |
+| HOUT1A-HOUT1D, HOUT2A-HOUT2D, HOUT3-HOUT9 | 15 | 2-pin headers |
+| JTAGU120 | 0 | Not installed, 10-pin (2 x 5) header |
+| JU10, JU11, JU16, JU17 | 4 | 2-pin headers |
+| JU12, JU13, JUOUT1A- JUOUT1D, JUOUT2A- JUOUT2D, JUOUT4, JUOUT5, JUOUT7, JUOUT8, JUOUT9 | 15 | 3-pin headers |
+| JU14, JU15, JUOUT6 | 3 | 4-pin headers |
+| JU101-JU108 | 0 | Not installed, headers- shorted with PCB trace |
+| JUOUT3 | 1 | 5-pin header |
+| L101 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| LEDPWR | 1 | Red LED (0805) |
+| Q100 | 1 | p-channel FET (SOT223) Fairchild Semi NDT456P |
+| R11 | 1 | 1MΩ ±5% resistor (0603) |
+| R16, R17 | 2 | 4.7kΩ ±5% resistors (0603) |
+| R21 | 1 | 220kΩ ±1% resistor (0603) |
+| R22 | 1 | 80.6kΩ ±1% resistor (0603) |
+| R31 | 1 | 316kΩ ±1% resistor (0603) |
+| R32 | 1 | 100kΩ ±1% resistor (0603) |
+| R41, R42, R43, R51, R52, R71, R72, R73 | 8 | 10Ω ±5% resistors (0603) |
+| R61, RL61 | 2 | 6.8Ω ±5%, 1W resistors (2512) Vishay/Dale CRCW25126R80JNEG |
+| R62, RL62 | 2 | 33Ω ±5% resistors (0805) |
+| R100, RL32 | 2 | 1kΩ ±5% resistors (0603) |
 
 ## Evaluates: MAX5110/MAX5111
 
-| DESIGNATION                                   |   QTY | DESCRIPTION                                                              |
-|-----------------------------------------------|-------|--------------------------------------------------------------------------|
-| R101, R102                                    |     2 | 27Ω ±5% resistors (0603)                                                 |
-| R103                                          |     1 | 1.5kΩ ±5% resistor (0603)                                                |
-| R104                                          |     1 | 470Ω ±5% resistor (0603)                                                 |
-| R111                                          |     1 | 2.2kΩ ±5% resistor (0603)                                                |
-| R112                                          |     1 | 10kΩ ±5% resistor (0603)                                                 |
-| RL1A-RL1D, RL2A-RL2D                          |     8 | 200Ω ±5% resistors (0603)                                                |
-| RL4, RL7                                      |     2 | 22Ω ±5% resistors (1206)                                                 |
-| RL5                                           |     1 | 11Ω ±1%, 0.5W resistor (1210) KOASpeer RK73H2ETTD11R0F                   |
-| RL31                                          |     1 | 100Ω ±5% resistor (0603)                                                 |
-| RL81, RL82, RL91, RL92                        |     4 | 270Ω ±5% resistors (0603)                                                |
-| RLEDPWR                                       |     1 | 330Ω ±5% resistor (0603)                                                 |
-| TP0                                           |     1 | Black multipurpose test point                                            |
-| TP1, TP22                                     |     2 | Red multipurpose test points                                             |
-| TP2, TP32                                     |     2 | Yellow multipurpose test points                                          |
-| TP00, TP10, TP100, TP101, TP108, TP132, TP142 |     0 | Not installed, multipurpose test points                                  |
-| U1                                            |     1 | 9-channel, 14-bit current DAC (32 TQFN-EP*) Maxim MAX5110GTJ+            |
-| U2                                            |     1 | 3.3V at 1000mALDO regulator (16 TSSOP-EP*) Maxim MAX8869EUE33+           |
-| U3                                            |     1 | -5V at 200mALDO regulator (5 SOT23) Maxim MAX1735EUK30+ (Top Mark: ADOY) |
-| U100                                          |     1 | UART-to-USB converter (32 TQFP)                                          |
-| U110                                          |     0 | Not installed, 93C46-type 3-wire EEPROM 16-bit architecture (8 SO)       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R101, R102 | 2 | 27Ω ±5% resistors (0603) |
+| R103 | 1 | 1.5kΩ ±5% resistor (0603) |
+| R104 | 1 | 470Ω ±5% resistor (0603) |
+| R111 | 1 | 2.2kΩ ±5% resistor (0603) |
+| R112 | 1 | 10kΩ ±5% resistor (0603) |
+| RL1A-RL1D, RL2A-RL2D | 8 | 200Ω ±5% resistors (0603) |
+| RL4, RL7 | 2 | 22Ω ±5% resistors (1206) |
+| RL5 | 1 | 11Ω ±1%, 0.5W resistor (1210) KOASpeer RK73H2ETTD11R0F |
+| RL31 | 1 | 100Ω ±5% resistor (0603) |
+| RL81, RL82, RL91, RL92 | 4 | 270Ω ±5% resistors (0603) |
+| RLEDPWR | 1 | 330Ω ±5% resistor (0603) |
+| TP0 | 1 | Black multipurpose test point |
+| TP1, TP22 | 2 | Red multipurpose test points |
+| TP2, TP32 | 2 | Yellow multipurpose test points |
+| TP00, TP10, TP100, TP101, TP108, TP132, TP142 | 0 | Not installed, multipurpose test points |
+| U1 | 1 | 9-channel, 14-bit current DAC (32 TQFN-EP*) Maxim MAX5110GTJ+ |
+| U2 | 1 | 3.3V at 1000mALDO regulator (16 TSSOP-EP*) Maxim MAX8869EUE33+ |
+| U3 | 1 | -5V at 200mALDO regulator (5 SOT23) Maxim MAX1735EUK30+ (Top Mark: ADOY) |
+| U100 | 1 | UART-to-USB converter (32 TQFP) |
+| U110 | 0 | Not installed, 93C46-type 3-wire EEPROM 16-bit architecture (8 SO) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| U120          |     1 | Low-power microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+   |
-| U130          |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
-| U140          |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
-| USB1          |     1 | USB type-B right-angle female receptacle                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U120 | 1 | Low-power microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U130 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
+| U140 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| USB1 | 1 | USB type-B right-angle female receptacle |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -131,13 +131,13 @@ Indicate that you are using the MAX5110 when contacting these component supplier
 
 ## MAX5110 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX5110.EXE             | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINSTALL.EXE           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5110.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | Uninstalls the EV kit software |
 
 │
 
@@ -145,13 +145,13 @@ Evaluates: MAX5110/MAX5111
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                        |
-|---------------|-------|----------------------------------------------------|
-| Y100          |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0  |
-| Y120          |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                  |
-| -             |    23 | Shunts                                             |
-| -             |     1 | PCB: MAX5110 EVALUATION KIT+                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y100 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| Y120 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 23 | Shunts |
+| - | 1 | PCB: MAX5110 EVALUATION KIT+ |
 
 ## MAX5110 Evaluation Kit
 
@@ -357,22 +357,22 @@ Each of the outputs has its own dedicated 2-pin output header  with  GND  and  a
 
 ## Table 1. Jumper Descriptions (JU10-JU17)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                                       |
-|----------|----------|------------------|-------------------------------------------------------------------|
-| JU10     | VDDI     | 1-2*             | MINIQUSB powers digital interface VDDI with 3.3V from U14.        |
-| JU10     | VDDI     | Open             | User-supplied interface powers VDDI logic supply.                 |
-| JU11     | CLR      | 1-2*             | MINIQUSB drives CLR pin under software control.                   |
-| JU11     | CLR      | Open             | User-supplied interface drives CLR, pulled low (inactive) by R11. |
-| JU12     | DIN/SDA  | 1-2*             | MINIQUSB SPI interface (master-out/slave-in data).                |
-| JU12     | DIN/SDA  | 2-3              | MINIQUSB I 2 C interface (SDA).                                   |
-| JU12     | DIN/SDA  | Open             | User-supplied interface connected to header H2.                   |
-| JU13     | SCLK/SCL | 1-2*             | MINIQUSB SPI interface (clock).                                   |
-| JU13     | SCLK/SCL | 2-3              | MINIQUSB I 2 C interface (SCL).                                   |
-| JU13     | SCLK/SCL | Open             | User-supplied interface connected to header H2.                   |
-| JU14     | CS /A0   | 1-2              | MINIQUSB I 2 C interface address select A0 = 0.                   |
-| JU14     | CS /A0   | 1-3*             | MINIQUSB SPI interface (chip select).                             |
-| JU14     | CS /A0   | 1-4              | MINIQUSB I 2 C interface address select A0 = 1.                   |
-| JU14     | CS /A0   | Open             | User-supplied interface connected to header H2.                   |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU10 | VDDI | 1-2* | MINIQUSB powers digital interface VDDI with 3.3V from U14. |
+| JU10 | VDDI | Open | User-supplied interface powers VDDI logic supply. |
+| JU11 | CLR | 1-2* | MINIQUSB drives CLR pin under software control. |
+| JU11 | CLR | Open | User-supplied interface drives CLR, pulled low (inactive) by R11. |
+| JU12 | DIN/SDA | 1-2* | MINIQUSB SPI interface (master-out/slave-in data). |
+| JU12 | DIN/SDA | 2-3 | MINIQUSB I 2 C interface (SDA). |
+| JU12 | DIN/SDA | Open | User-supplied interface connected to header H2. |
+| JU13 | SCLK/SCL | 1-2* | MINIQUSB SPI interface (clock). |
+| JU13 | SCLK/SCL | 2-3 | MINIQUSB I 2 C interface (SCL). |
+| JU13 | SCLK/SCL | Open | User-supplied interface connected to header H2. |
+| JU14 | CS /A0 | 1-2 | MINIQUSB I 2 C interface address select A0 = 0. |
+| JU14 | CS /A0 | 1-3* | MINIQUSB SPI interface (chip select). |
+| JU14 | CS /A0 | 1-4 | MINIQUSB I 2 C interface address select A0 = 1. |
+| JU14 | CS /A0 | Open | User-supplied interface connected to header H2. |
 
 │
 
@@ -398,45 +398,45 @@ Evaluates: MAX5110/MAX5111
 
 Table 1. Jumper Descriptions (JU10-JU17) (continued)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                        |
-|----------|----------|------------------|----------------------------------------------------|
-| JU15     | DOUT/A1  | 1-2              | MINIQUSB I 2 C interface address select A1 = 0.    |
-| JU15     | DOUT/A1  | 1-3*             | MINIQUSB SPI interface (master-in/slave-out data). |
-| JU15     | DOUT/A1  | 1-4              | MINIQUSB I 2 C interface address select A1 = 1.    |
-| JU15     | DOUT/A1  | Open             | User-supplied interface connected to header H2.    |
-| JU16     | SCL      | 1-2              | MINIQUSB I 2 C SCL pullup resistor R16 is enabled. |
-| JU16     | SCL      | Open*            | MINIQUSB SPI does not require pullup R16.          |
-| JU17     | SDA      | 1-2              | MINIQUSB I 2 C SCL pullup resistor R17 is enabled. |
-| JU17     | SDA      | Open*            | MINIQUSB SPI does not require pullup R17.          |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU15 | DOUT/A1 | 1-2 | MINIQUSB I 2 C interface address select A1 = 0. |
+| JU15 | DOUT/A1 | 1-3* | MINIQUSB SPI interface (master-in/slave-out data). |
+| JU15 | DOUT/A1 | 1-4 | MINIQUSB I 2 C interface address select A1 = 1. |
+| JU15 | DOUT/A1 | Open | User-supplied interface connected to header H2. |
+| JU16 | SCL | 1-2 | MINIQUSB I 2 C SCL pullup resistor R16 is enabled. |
+| JU16 | SCL | Open* | MINIQUSB SPI does not require pullup R16. |
+| JU17 | SDA | 1-2 | MINIQUSB I 2 C SCL pullup resistor R17 is enabled. |
+| JU17 | SDA | Open* | MINIQUSB SPI does not require pullup R17. |
 
 Table 2. Load Jumper Descriptions (JUOUT1A-JUOUT9)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                 |
-|----------|----------|------------------|---------------------------------------------|
-| JUOUT1A  | OUT1A    | 1-2              | Output connects to 10mA diode load.         |
-| JUOUT1A  | OUT1A    | 2-3*             | Output connects to 10mA resistive load.     |
-| JUOUT1A  | OUT1A    | Open             | Output requires user-supplied current load. |
-| JUOUT1B  | OUT1B    | 1-2              | Output connects to 10mA diode load.         |
-| JUOUT1B  | OUT1B    | 2-3*             | Output connects to 10mA resistive load.     |
-| JUOUT1B  | OUT1B    | Open             | Output requires user-supplied current load. |
-| JUOUT1C  | OUT1C    | 1-2              | Output connects to 10mA diode load.         |
-| JUOUT1C  | OUT1C    | 2-3*             | Output connects to 10mA resistive load.     |
-| JUOUT1C  | OUT1C    | Open             | Output requires user-supplied current load. |
-| JUOUT1D  | OUT1D    | 1-2              | Output connects to 10mA diode load.         |
-| JUOUT1D  | OUT1D    | 2-3*             | Output connects to10mA resistive load.      |
-| JUOUT1D  | OUT1D    | Open             | Output requires user-supplied current load. |
-| JUOUT2A  | OUT2A    | 1-2              | Output connects to10mA diode load.          |
-| JUOUT2A  | OUT2A    | 2-3*             | Output connects to 10mA resistive load.     |
-| JUOUT2A  | OUT2A    | Open             | Output requires user-supplied current load. |
-| JUOUT2B  | OUT2B    | 1-2              | Output connects to 10mA diode load.         |
-| JUOUT2B  | OUT2B    | 2-3*             | Output connects to 10mA resistive load.     |
-| JUOUT2B  | OUT2B    | Open             | Output requires user-supplied current load. |
-| JUOUT2C  | OUT2C    | 1-2              | Output connects to 10mA diode load.         |
-| JUOUT2C  | OUT2C    | 2-3*             | Output connects to 10mA resistive load.     |
-| JUOUT2C  | OUT2C    | Open             | Output requires user-supplied current load. |
-| JUOUT2D  | OUT2D    | 1-2              | Output connects to 10mA diode load.         |
-| JUOUT2D  | OUT2D    | 2-3*             | Output connects to 10mA resistive load.     |
-| JUOUT2D  | OUT2D    | Open             | Output requires user-supplied current load. |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JUOUT1A | OUT1A | 1-2 | Output connects to 10mA diode load. |
+| JUOUT1A | OUT1A | 2-3* | Output connects to 10mA resistive load. |
+| JUOUT1A | OUT1A | Open | Output requires user-supplied current load. |
+| JUOUT1B | OUT1B | 1-2 | Output connects to 10mA diode load. |
+| JUOUT1B | OUT1B | 2-3* | Output connects to 10mA resistive load. |
+| JUOUT1B | OUT1B | Open | Output requires user-supplied current load. |
+| JUOUT1C | OUT1C | 1-2 | Output connects to 10mA diode load. |
+| JUOUT1C | OUT1C | 2-3* | Output connects to 10mA resistive load. |
+| JUOUT1C | OUT1C | Open | Output requires user-supplied current load. |
+| JUOUT1D | OUT1D | 1-2 | Output connects to 10mA diode load. |
+| JUOUT1D | OUT1D | 2-3* | Output connects to10mA resistive load. |
+| JUOUT1D | OUT1D | Open | Output requires user-supplied current load. |
+| JUOUT2A | OUT2A | 1-2 | Output connects to10mA diode load. |
+| JUOUT2A | OUT2A | 2-3* | Output connects to 10mA resistive load. |
+| JUOUT2A | OUT2A | Open | Output requires user-supplied current load. |
+| JUOUT2B | OUT2B | 1-2 | Output connects to 10mA diode load. |
+| JUOUT2B | OUT2B | 2-3* | Output connects to 10mA resistive load. |
+| JUOUT2B | OUT2B | Open | Output requires user-supplied current load. |
+| JUOUT2C | OUT2C | 1-2 | Output connects to 10mA diode load. |
+| JUOUT2C | OUT2C | 2-3* | Output connects to 10mA resistive load. |
+| JUOUT2C | OUT2C | Open | Output requires user-supplied current load. |
+| JUOUT2D | OUT2D | 1-2 | Output connects to 10mA diode load. |
+| JUOUT2D | OUT2D | 2-3* | Output connects to 10mA resistive load. |
+| JUOUT2D | OUT2D | Open | Output requires user-supplied current load. |
 
 │
 
@@ -444,32 +444,32 @@ Evaluates: MAX5110/MAX5111
 
 Table 2. Load Jumper Descriptions (JUOUT1A-JUOUT9) (continued)
 
-| JUMPER   | SIGNAL   | SHUNT POSITION   | DESCRIPTION                                 |
-|----------|----------|------------------|---------------------------------------------|
-| JUOUT3   | OUT3     | 1-2              | Output connects to 2mAdiode load.           |
-| JUOUT3   | OUT3     | 1-3              | Output connects to 20mA diode load.         |
-| JUOUT3   | OUT3     | 1-4              | Output connects to 2mAresistive load.       |
-| JUOUT3   | OUT3     | 1-5*             | Output connects to 20mA resistive load.     |
-| JUOUT3   | OUT3     | Open             | Output requires user-supplied current load. |
-| JUOUT4   | OUT4     | 1-2              | Output connects to 90mA diode load.         |
-| JUOUT4   | OUT4     | 2-3*             | Output connects to 90mA resistive load.     |
-| JUOUT4   | OUT4     | Open             | Output requires user-supplied current load. |
-| JUOUT5   | OUT5     | 1-2              | Output connects to 180mA diode load.        |
-| JUOUT5   | OUT5     | 2-3*             | Output connects to 180mA resistive load.    |
-| JUOUT5   | OUT5     | Open             | Output requires user-supplied current load. |
-| JUOUT6   | OUT6     | 1-2              | Output connects to 300mA/-60mA diode load.  |
-| JUOUT6   | OUT6     | 1-3              | Output connects to -60mA resistive load.    |
-| JUOUT6   | OUT6     | 1-4*             | Output connects to 300mA resistive load.    |
-| JUOUT6   | OUT6     | Open             | Output requires user-supplied current load. |
-| JUOUT7   |          | 1-2              | Output connects to 90mA diode load.         |
-| JUOUT7   | OUT7     | 2-3*             | Output connects to 90mA resistive load.     |
-| JUOUT7   |          | Open             | Output requires user-supplied current load. |
-| JUOUT8   | OUT8     | 1-2              | Output connects to 15mA diode load.         |
-| JUOUT8   | OUT8     | 2-3*             | Output connects to 15mA resistive load.     |
-| JUOUT8   | OUT8     | Open             | Output requires user-supplied current load. |
-| JUOUT9   | OUT9     | 1-2              | Output connects to 15mA diode load.         |
-| JUOUT9   | OUT9     | 2-3*             | Output connects to 15mA resistive load.     |
-| JUOUT9   | OUT9     | Open             | Output requires user-supplied current load. |
+| JUMPER | SIGNAL | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JUOUT3 | OUT3 | 1-2 | Output connects to 2mAdiode load. |
+| JUOUT3 | OUT3 | 1-3 | Output connects to 20mA diode load. |
+| JUOUT3 | OUT3 | 1-4 | Output connects to 2mAresistive load. |
+| JUOUT3 | OUT3 | 1-5* | Output connects to 20mA resistive load. |
+| JUOUT3 | OUT3 | Open | Output requires user-supplied current load. |
+| JUOUT4 | OUT4 | 1-2 | Output connects to 90mA diode load. |
+| JUOUT4 | OUT4 | 2-3* | Output connects to 90mA resistive load. |
+| JUOUT4 | OUT4 | Open | Output requires user-supplied current load. |
+| JUOUT5 | OUT5 | 1-2 | Output connects to 180mA diode load. |
+| JUOUT5 | OUT5 | 2-3* | Output connects to 180mA resistive load. |
+| JUOUT5 | OUT5 | Open | Output requires user-supplied current load. |
+| JUOUT6 | OUT6 | 1-2 | Output connects to 300mA/-60mA diode load. |
+| JUOUT6 | OUT6 | 1-3 | Output connects to -60mA resistive load. |
+| JUOUT6 | OUT6 | 1-4* | Output connects to 300mA resistive load. |
+| JUOUT6 | OUT6 | Open | Output requires user-supplied current load. |
+| JUOUT7 |  | 1-2 | Output connects to 90mA diode load. |
+| JUOUT7 | OUT7 | 2-3* | Output connects to 90mA resistive load. |
+| JUOUT7 |  | Open | Output requires user-supplied current load. |
+| JUOUT8 | OUT8 | 1-2 | Output connects to 15mA diode load. |
+| JUOUT8 | OUT8 | 2-3* | Output connects to 15mA resistive load. |
+| JUOUT8 | OUT8 | Open | Output requires user-supplied current load. |
+| JUOUT9 | OUT9 | 1-2 | Output connects to 15mA diode load. |
+| JUOUT9 | OUT9 | 2-3* | Output connects to 15mA resistive load. |
+| JUOUT9 | OUT9 | Open | Output requires user-supplied current load. |
 
 │
 
@@ -537,9 +537,9 @@ Figure 12. MAX5110 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/10 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

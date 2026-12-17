@@ -7,16 +7,16 @@ The EV kit allows evaluation of the MAX2360/MAX2362/ MAX2364s' variable-gain amp
 
 The MAX2360 EV kit also allows evaluation of the singleband MAX2362/MAX2364, as they are subsets of the MAX2360.
 
-| DESIGNATION                                                         |   QTY | DESCRIPTION                                                                                           |
-|---------------------------------------------------------------------|-------|-------------------------------------------------------------------------------------------------------|
-| C1                                                                  |     1 | 3pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG030B050 or Taiyo Yuden EVK105CH030JW               |
-| C2, C16, C20, C31, C39, C40, C57, C60, C64, C67, C68, C76, C78, C80 |    14 | 100pF ±5% ceramic capacitors (0402) Murata GRM36COG101J050 or Taiyo Yuden UMK105CH101JW               |
-| C3, C41                                                             |     2 | 33pF ±5% ceramic capacitors (0402) Murata GRM36COG330J050 or Taiyo Yuden UMK105CH330JW                |
-| __________Typical C4, C8, C11, C15, C17, C18, C32-C35, C55, C75     |    12 | Operating Circuit 0.01µF ±10% ceramic caps (0402) Murata GRM36X7R103K016 or Taiyo Yuden EMK105BJ103KV |
-| C5, C13, C14, C26, C27, C65, C66                                    |     0 | Not installed                                                                                         |
-| C6                                                                  |     1 | 2.4pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG2R4B050 or Taiyo Yuden EVK105CH2R4JW             |
-| C7, C10, C19, C43, C52, C63                                         |     6 | 1000pF ±10% ceramic caps (0402) Murata GRM36X7R102K50 or Taiyo Yuden UMK105B102KW                     |
-| C9, C21, C94                                                        |     3 | 1µF ±10% ceramic capacitors (0805) Murata GRM40X7R105K010 or Taiyo Yuden LMK212BJ105KG                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 3pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG030B050 or Taiyo Yuden EVK105CH030JW |
+| C2, C16, C20, C31, C39, C40, C57, C60, C64, C67, C68, C76, C78, C80 | 14 | 100pF ±5% ceramic capacitors (0402) Murata GRM36COG101J050 or Taiyo Yuden UMK105CH101JW |
+| C3, C41 | 2 | 33pF ±5% ceramic capacitors (0402) Murata GRM36COG330J050 or Taiyo Yuden UMK105CH330JW |
+| __________Typical C4, C8, C11, C15, C17, C18, C32-C35, C55, C75 | 12 | Operating Circuit 0.01µF ±10% ceramic caps (0402) Murata GRM36X7R103K016 or Taiyo Yuden EMK105BJ103KV |
+| C5, C13, C14, C26, C27, C65, C66 | 0 | Not installed |
+| C6 | 1 | 2.4pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG2R4B050 or Taiyo Yuden EVK105CH2R4JW |
+| C7, C10, C19, C43, C52, C63 | 6 | 1000pF ±10% ceramic caps (0402) Murata GRM36X7R102K50 or Taiyo Yuden UMK105B102KW |
+| C9, C21, C94 | 3 | 1µF ±10% ceramic capacitors (0805) Murata GRM40X7R105K010 or Taiyo Yuden LMK212BJ105KG |
 
 SPI and QSPI are trademarks of Motorola, Inc. MICROWIRE is a trademark of National Semiconductor Corp.
 
@@ -38,93 +38,93 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2360EVKIT | -40°C to +85°C | 48 TQFP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2360EVKIT | -40°C to +85°C | 48 TQFP |
 
 ## Component List
 
-| DESIGNATION                                                |   QTY | DESCRIPTION                                                                                                            |
-|------------------------------------------------------------|-------|------------------------------------------------------------------------------------------------------------------------|
-| C12                                                        |     1 | 4.3pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG4R3B050 or Taiyo Yuden EVK105CH4R3JW                              |
-| C22, C23                                                   |     2 | 18pF ±5% ceramic capacitors (0402) Murata GRM36COG180J050 or Taiyo Yuden UMK105CH180JW                                 |
-| C24, C25                                                   |     2 | 12pF ±5% ceramic capacitors (0402) Murata GRM36COG120J050 or Taiyo Yuden UMK105CH120JW                                 |
-| C28, C29, C37                                              |     3 | 0.033µF ±10% ceramic caps (0402) Murata GRM36X7R333K010 or Taiyo Yuden LMK105BJ333KV                                   |
-| C30, C36                                                   |     2 | __________________Pin Configuration 3300pF ±10% ceramic caps (0402) Murata GRM36X7R332K050 or Taiyo Yuden UMK105B332KW |
-| C38, C42, C58, C79, C88, C89, C91, C92, C93, C95, C96, C97 |    12 | 0.1µF ±10% ceramic capacitors (0402) Murata GRM36X5R104K010 or Taiyo Yuden LMK105BJ104KV                               |
-| C44, C45, C46                                              |     3 | 15pF ±5% ceramic capacitors (0402) Murata GRM36COG150J050 or Taiyo Yuden UMK105CH150JW                                 |
-| C47, C50                                                   |     2 | 9.1pF ±0.25pF ceramic caps (0402) Murata GRM36COG9R1C050                                                               |
-| C48                                                        |     1 | 7pF ±0.5pF ceramic capacitor (0402) Murata GRM36COG070D50 or Taiyo Yuden UMK105CH070DW                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12 | 1 | 4.3pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG4R3B050 or Taiyo Yuden EVK105CH4R3JW |
+| C22, C23 | 2 | 18pF ±5% ceramic capacitors (0402) Murata GRM36COG180J050 or Taiyo Yuden UMK105CH180JW |
+| C24, C25 | 2 | 12pF ±5% ceramic capacitors (0402) Murata GRM36COG120J050 or Taiyo Yuden UMK105CH120JW |
+| C28, C29, C37 | 3 | 0.033µF ±10% ceramic caps (0402) Murata GRM36X7R333K010 or Taiyo Yuden LMK105BJ333KV |
+| C30, C36 | 2 | __________________Pin Configuration 3300pF ±10% ceramic caps (0402) Murata GRM36X7R332K050 or Taiyo Yuden UMK105B332KW |
+| C38, C42, C58, C79, C88, C89, C91, C92, C93, C95, C96, C97 | 12 | 0.1µF ±10% ceramic capacitors (0402) Murata GRM36X5R104K010 or Taiyo Yuden LMK105BJ104KV |
+| C44, C45, C46 | 3 | 15pF ±5% ceramic capacitors (0402) Murata GRM36COG150J050 or Taiyo Yuden UMK105CH150JW |
+| C47, C50 | 2 | 9.1pF ±0.25pF ceramic caps (0402) Murata GRM36COG9R1C050 |
+| C48 | 1 | 7pF ±0.5pF ceramic capacitor (0402) Murata GRM36COG070D50 or Taiyo Yuden UMK105CH070DW |
 
 1
 
 ## MAX2360 Evaluation Kit
 
-| DESIGNATION                                         |   QTY | DESCRIPTION                                                                               |
-|-----------------------------------------------------|-------|-------------------------------------------------------------------------------------------|
-| C49                                                 |     1 | 2.7pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG2R7B050 or Taiyo Yuden EVK105CH2R7JW |
-| C51                                                 |     1 | 1.5pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG1R5B050 or Taiyo Yuden EVK105CH1R5BW |
-| C53, C54                                            |     2 | 10pF ±5% ceramic capacitors (0402) Murata GRM36COG100J050 or Taiyo Yuden UMK105CH100JW    |
-| C77                                                 |     1 | 10µF, 10V tantalum capacitor AVX TAJB106M010                                              |
-| D1, D2                                              |     2 | Varactor diodes Alpha Industries SMV1255-003                                              |
-| D3                                                  |     0 | Not installed                                                                             |
-| FL1                                                 |     1 | 130.38MHz LC filter Murata LFSH30N32M0130A                                                |
-| GND, GND, RBIAS, VBAT, VGC, VREG                    |     6 | Test points Mouser 151-203                                                                |
-| I-, Q-                                              |     2 | BNC jacks (PC mount, female) A/D Electronics 580-002-00                                   |
-| IFINH, IFLO, IFOUTH, LOH, LOL, REF, RFH0, RFH1, RFL |     9 | SMA connectors (PC edge mount) EFJohnson 142-0701-801                                     |
-| JP1                                                 |     1 | 20-pin header (2x10), 0.1in centers                                                       |
-| JP2                                                 |     1 | 5-pin header, 0.1in centers                                                               |
-| JU1-JU4 , JU6-JU10, JU12                            |    10 | 2-pin headers                                                                             |
-| L1                                                  |     1 | 8.7nH ±5% inductor (0603) Coilcraft 0603CS-8N7XJBC                                        |
-| L2, L3                                              |     2 | 100nH ±5% inductors (0603) Coilcraft 0603CS-R10XJBC                                       |
-| L4                                                  |     1 | 10nH ±5% inductor (0603) Coilcraft 0603CS-10NXJBC                                         |
-| L5, L16, L19                                        |     3 | 220nH ±5% inductors (0603) Coilcraft 0603CS-R22XJBC                                       |
-| L6                                                  |     1 | 2.2nH ±0.3nH inductor (0402) Murata LQG10A2N2S00                                          |
-| L9                                                  |     1 | 39nH ±5% inductor (0603) Coilcraft 0603CS-39NXJBC                                         |
-| L10, L11                                            |     2 | 22nH ±5% inductors (0603) Coilcraft 0603CS-22NXJBC                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C49 | 1 | 2.7pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG2R7B050 or Taiyo Yuden EVK105CH2R7JW |
+| C51 | 1 | 1.5pF ±0.1pF ceramic capacitor (0402) Murata GRM36COG1R5B050 or Taiyo Yuden EVK105CH1R5BW |
+| C53, C54 | 2 | 10pF ±5% ceramic capacitors (0402) Murata GRM36COG100J050 or Taiyo Yuden UMK105CH100JW |
+| C77 | 1 | 10µF, 10V tantalum capacitor AVX TAJB106M010 |
+| D1, D2 | 2 | Varactor diodes Alpha Industries SMV1255-003 |
+| D3 | 0 | Not installed |
+| FL1 | 1 | 130.38MHz LC filter Murata LFSH30N32M0130A |
+| GND, GND, RBIAS, VBAT, VGC, VREG | 6 | Test points Mouser 151-203 |
+| I-, Q- | 2 | BNC jacks (PC mount, female) A/D Electronics 580-002-00 |
+| IFINH, IFLO, IFOUTH, LOH, LOL, REF, RFH0, RFH1, RFL | 9 | SMA connectors (PC edge mount) EFJohnson 142-0701-801 |
+| JP1 | 1 | 20-pin header (2x10), 0.1in centers |
+| JP2 | 1 | 5-pin header, 0.1in centers |
+| JU1-JU4 , JU6-JU10, JU12 | 10 | 2-pin headers |
+| L1 | 1 | 8.7nH ±5% inductor (0603) Coilcraft 0603CS-8N7XJBC |
+| L2, L3 | 2 | 100nH ±5% inductors (0603) Coilcraft 0603CS-R10XJBC |
+| L4 | 1 | 10nH ±5% inductor (0603) Coilcraft 0603CS-10NXJBC |
+| L5, L16, L19 | 3 | 220nH ±5% inductors (0603) Coilcraft 0603CS-R22XJBC |
+| L6 | 1 | 2.2nH ±0.3nH inductor (0402) Murata LQG10A2N2S00 |
+| L9 | 1 | 39nH ±5% inductor (0603) Coilcraft 0603CS-39NXJBC |
+| L10, L11 | 2 | 22nH ±5% inductors (0603) Coilcraft 0603CS-22NXJBC |
 
 ## Component List (continued)
 
-| DESIGNATION                                                       |   QTY | DESCRIPTION                                   |
-|-------------------------------------------------------------------|-------|-----------------------------------------------|
-| Q1                                                                |     0 | Not installed                                 |
-| R1, R2, R7, R47                                                   |     4 | 47k Ω ±5% resistors (0402)                    |
-| R3                                                                |     1 | 51k Ω ±5% resistor (0402)                     |
-| R4, R5, R20, R29, R30, R46                                        |     6 | 1k Ω ±5% resistors (0402)                     |
-| R6, R8, R14, R16, R76                                             |     5 | 0 Ω resistors (0402)                          |
-| R9-R12, R15, R17, R18, R19, R33, R37, R39, R65, R70-R73, R75, R77 |     0 | Not installed (open)                          |
-| R31, R32, R35, R36, R40, R64                                      |     6 | 10k Ω ±5% resistors (0402)                    |
-| R38, R60, R61, R62, R67                                           |     0 | Not installed (shorted with PC trace)         |
-| R41, R66                                                          |     2 | 10k Ω ±10% multiturn potentiometers           |
-| R43, R54, R56                                                     |     3 | 100 Ω ±5% resistors (0402)                    |
-| R53, R57                                                          |     2 | 150 Ω ±5% resistors (0402)                    |
-| R74                                                               |     1 | 16.2k Ω ±1% resistor (0603)                   |
-| T2, T3                                                            |     2 | Balun transformers (B5F type) TOKO 458DB-1011 |
-| T5, T6                                                            |     2 | Balun transformers Coilcraft TTWB2010         |
-| U1                                                                |     1 | MAX2360ECM (48-pin TQFP)                      |
-| U2                                                                |     0 | Not installed                                 |
-| V1                                                                |     1 | 1750MHz VCO Murata MQE-925-1750               |
-| V2                                                                |     1 | 967MHz VCO Murata MQE-917-967                 |
-| None                                                              |     8 | Shunts for JU3, JU4, JU6-JU10, JU12           |
-| None                                                              |     1 | MAX2360 PC board                              |
-| None                                                              |     1 | MAX2360/MAX2362/MAX2364 data sheet            |
-| None                                                              |     1 | MAX2360 EV kit data sheet                     |
-| None                                                              |     1 | INTF2300 board                                |
-| None                                                              |     1 | MAX2360 EV kit software                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1 | 0 | Not installed |
+| R1, R2, R7, R47 | 4 | 47k Ω ±5% resistors (0402) |
+| R3 | 1 | 51k Ω ±5% resistor (0402) |
+| R4, R5, R20, R29, R30, R46 | 6 | 1k Ω ±5% resistors (0402) |
+| R6, R8, R14, R16, R76 | 5 | 0 Ω resistors (0402) |
+| R9-R12, R15, R17, R18, R19, R33, R37, R39, R65, R70-R73, R75, R77 | 0 | Not installed (open) |
+| R31, R32, R35, R36, R40, R64 | 6 | 10k Ω ±5% resistors (0402) |
+| R38, R60, R61, R62, R67 | 0 | Not installed (shorted with PC trace) |
+| R41, R66 | 2 | 10k Ω ±10% multiturn potentiometers |
+| R43, R54, R56 | 3 | 100 Ω ±5% resistors (0402) |
+| R53, R57 | 2 | 150 Ω ±5% resistors (0402) |
+| R74 | 1 | 16.2k Ω ±1% resistor (0603) |
+| T2, T3 | 2 | Balun transformers (B5F type) TOKO 458DB-1011 |
+| T5, T6 | 2 | Balun transformers Coilcraft TTWB2010 |
+| U1 | 1 | MAX2360ECM (48-pin TQFP) |
+| U2 | 0 | Not installed |
+| V1 | 1 | 1750MHz VCO Murata MQE-925-1750 |
+| V2 | 1 | 967MHz VCO Murata MQE-917-967 |
+| None | 8 | Shunts for JU3, JU4, JU6-JU10, JU12 |
+| None | 1 | MAX2360 PC board |
+| None | 1 | MAX2360/MAX2362/MAX2364 data sheet |
+| None | 1 | MAX2360 EV kit data sheet |
+| None | 1 | INTF2300 board |
+| None | 1 | MAX2360 EV kit software |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | FAX          |
-|------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Alpha Industries | 617-935-5150 | 617-933-2359 |
-| AVX              | 803-946-0690 | 803-626-3123 |
-| Coilcraft        | 847-639-6400 | 847-639-1469 |
-| EFJohnson        | 402-474-4800 | 402-474-4858 |
-| Murata           | 949-852-2001 | 949-852-2002 |
-| Taiyo Yuden      | 408-573-4150 | 408-573-4159 |
-| Toko             | 708-297-0070 | 708-699-1194 |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| EFJohnson | 402-474-4800 | 402-474-4858 |
+| Murata | 949-852-2001 | 949-852-2002 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| Toko | 708-297-0070 | 708-699-1194 |
 
 Note: Please indicate that you are using the MAX2360 when contacting these component suppliers.
 
@@ -273,20 +273,20 @@ IFINH is the high-band IF input port. For convenience, a matching network and ba
 
 ## Table 1. Jumpers
 
-| JUMPER   | ASSOCIATED FUNCTIONAL BLOCK                                                                       |
-|----------|---------------------------------------------------------------------------------------------------|
-| JU1      | IF VCO pot (for open-loop operation)                                                              |
-| JU2      | External cellular VCO                                                                             |
-| JU3      | External PCS VCO                                                                                  |
-| JU4      | VGC jumper. Shorted VGC provided by on-board potentiometer. Open VGC provided by external source. |
-| JU5      | RF charge-pump output (optional)                                                                  |
-| JU6      | PA predrivers V CC                                                                                |
-| JU7      | RF mixer V CC                                                                                     |
-| JU8      | IF modulator V CC                                                                                 |
-| JU9      | Digital V CC                                                                                      |
-| JU10     | IF charge pump V CC                                                                               |
-| JU11     | Shutdown pin (optional)                                                                           |
-| JU12     | RF VCO supply                                                                                     |
+| JUMPER | ASSOCIATED FUNCTIONAL BLOCK |
+| - | - |
+| JU1 | IF VCO pot (for open-loop operation) |
+| JU2 | External cellular VCO |
+| JU3 | External PCS VCO |
+| JU4 | VGC jumper. Shorted VGC provided by on-board potentiometer. Open VGC provided by external source. |
+| JU5 | RF charge-pump output (optional) |
+| JU6 | PA predrivers V CC |
+| JU7 | RF mixer V CC |
+| JU8 | IF modulator V CC |
+| JU9 | Digital V CC |
+| JU10 | IF charge pump V CC |
+| JU11 | Shutdown pin (optional) |
+| JU12 | RF VCO supply |
 
 ## IFOUTH
 

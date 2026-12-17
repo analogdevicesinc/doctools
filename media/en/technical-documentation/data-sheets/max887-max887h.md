@@ -44,10 +44,10 @@ Computer Peripherals
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART       | TEMP. RANGE    | PIN-PACKAGE   |
-|------------|----------------|---------------|
-| MAX887HC/D | 0°C to +70°C   | Dice*         |
-| MAX887HESA | -40°C to +85°C | 8 SO          |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX887HC/D | 0°C to +70°C | Dice* |
+| MAX887HESA | -40°C to +85°C | 8 SO |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Configuration
 
@@ -75,12 +75,12 @@ Continuous Power Dissipation (TA = +70°C)
 
 SO (derate 9.09mW/°C above +70°C) .........................471mW
 
-| Operating Temperature Ranges                                                  |
-|-------------------------------------------------------------------------------|
+| Operating Temperature Ranges |
+| - |
 | MAX887HC/D.......................................................0°C to +70°C |
-| MAX887HESA...................................................-40°C to +85°C   |
-| Storage Temperature Range ........................... -65°C to +165°C         |
-| Lead Temperature (soldering, 10sec) ............................ +300°C       |
+| MAX887HESA...................................................-40°C to +85°C |
+| Storage Temperature Range ........................... -65°C to +165°C |
+| Lead Temperature (soldering, 10sec) ............................ +300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -88,36 +88,36 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = +7V, PGND = GND = 0V, SHDN = V+, (TA = 0°C to TMAX) , unless otherwise noted.)
 
-| PARAMETER                                 | SYMBOL       | CONDITIONS                         |   MIN |   TYP | MAX   | UNITS   |
-|-------------------------------------------|--------------|------------------------------------|-------|-------|-------|---------|
-| Supply Range                              | V+           |                                    |   3.5 |       | 11.0  | V       |
-| Quiescent Supply Current (PWM Mode)       | I V+, PWM    | I OUT = 0mA, SYNC = 3.0V           |       |   2.7 | 4.0   | mA      |
-| Quiescent Supply Current (PFM Mode)       | I V+, PFM    | I OUT = 0mA, SYNC = GND            |       |   0.2 | 0.5   | mA      |
-| Shutdown Supply Current                   | I V+, SHDN   | SHDN = GND                         |       |   2.5 | 5     | µA      |
-| Output Voltage Range                      | V OUT, RANGE | Circuit of Figure 2                |  1.25 |       | 10.50 | V       |
-| Load Regulation                           |              | I OUT = 0mA to 500mA               |       | 0.005 |       | %/mA    |
-| Line Regulation                           |              | V IN = 4V to 11V, PWM mode         |       |   0.2 |       | %/V     |
-| PWM FB Feedback Threshold                 | V FB         | SYNC = 3.0V, PWM duty cycle = 50%  | 1.225 | 1.250 | 1.275 | V       |
-| FB Input Current                          | I FB         | FB = 1.30V                         |       |       | ±0.10 | µA      |
-| SYNC Frequency                            | f SYNC       |                                    |    25 |       | 440   | kHz     |
-| SYNC Pulse Width High or Low              | SYNC, PW     |                                    |   500 |       |       | ns      |
-| PWM Maximum Duty Cycle                    | PWM, DUTY    | SYNC = 3.0V, FB = 1.18V            |   100 |       |       | %       |
-| PWM Switching Frequency                   | f OSC        | SYNC = 3.0V                        |   260 |   300 | 340   | kHz     |
-| High-Side Current Limit                   | I LIM+       |                                    |  0.75 |   1.0 | 1.40  | A       |
-| LX On-Resistance                          | R ON, LX     | I LX = ±100mA                      |       |   0.6 |       | Ω       |
-| LX Leakage Current                        | I LXLKG      | V+ = 12V, LX = GND to 12V          |   -10 |   1.0 | 10    | µA      |
-| LX Reverse Leakage Current, Regulator Off | I LXLKGR     | V+ = floating, LX = 5V, SHDN = GND |       |   1.0 | 20    | µA      |
-| Undervoltage Lockout                      | V +, UVLO    | V+ falling                         |       |   3.0 | 3.3   | V       |
-| Startup Voltage                           | V +, START   | V+ rising                          |       |   3.1 | 3.5   | V       |
-| SYNC Input High Voltage                   | V IH, SYNC   |                                    |   2.5 |       |       | V       |
-| SYNC Input Low Voltage                    | V IL, SYNC   |                                    |       |       | 0.5   | V       |
-| SYNC Input Current                        | I IN, SYNC   | SYNC = GND or 3V                   |       |       | ±1    | µA      |
-| SHDN Input High Voltage                   | V IH, SHDN   |                                    |   2.4 |       |       | V       |
-| SHDN Input Low Voltage                    | V IL, SHDN   |                                    |       |       | 0.8   | V       |
-| SHDN Input Current, Sinking               | I IN-, SHDN  | SHDN = GND or V+                   |       |       | ±1    | µA      |
-| SHDN Input Capacitance                    | C IN, SHDN   | (Note 1)                           |       |       | 10    | pF      |
-| VL Output Voltage                         | V L          | I VL = 0mA to 1mA                  |       |   3.3 |       | V       |
-| REF Output Voltage                        | V REF        | 0µA to 30µA                        |       |  1.25 |       | V       |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Supply Range | V+ |  | 3.5 |  | 11.0 | V |
+| Quiescent Supply Current (PWM Mode) | I V+, PWM | I OUT = 0mA, SYNC = 3.0V |  | 2.7 | 4.0 | mA |
+| Quiescent Supply Current (PFM Mode) | I V+, PFM | I OUT = 0mA, SYNC = GND |  | 0.2 | 0.5 | mA |
+| Shutdown Supply Current | I V+, SHDN | SHDN = GND |  | 2.5 | 5 | µA |
+| Output Voltage Range | V OUT, RANGE | Circuit of Figure 2 | 1.25 |  | 10.50 | V |
+| Load Regulation |  | I OUT = 0mA to 500mA |  | 0.005 |  | %/mA |
+| Line Regulation |  | V IN = 4V to 11V, PWM mode |  | 0.2 |  | %/V |
+| PWM FB Feedback Threshold | V FB | SYNC = 3.0V, PWM duty cycle = 50% | 1.225 | 1.250 | 1.275 | V |
+| FB Input Current | I FB | FB = 1.30V |  |  | ±0.10 | µA |
+| SYNC Frequency | f SYNC |  | 25 |  | 440 | kHz |
+| SYNC Pulse Width High or Low | SYNC, PW |  | 500 |  |  | ns |
+| PWM Maximum Duty Cycle | PWM, DUTY | SYNC = 3.0V, FB = 1.18V | 100 |  |  | % |
+| PWM Switching Frequency | f OSC | SYNC = 3.0V | 260 | 300 | 340 | kHz |
+| High-Side Current Limit | I LIM+ |  | 0.75 | 1.0 | 1.40 | A |
+| LX On-Resistance | R ON, LX | I LX = ±100mA |  | 0.6 |  | Ω |
+| LX Leakage Current | I LXLKG | V+ = 12V, LX = GND to 12V | -10 | 1.0 | 10 | µA |
+| LX Reverse Leakage Current, Regulator Off | I LXLKGR | V+ = floating, LX = 5V, SHDN = GND |  | 1.0 | 20 | µA |
+| Undervoltage Lockout | V +, UVLO | V+ falling |  | 3.0 | 3.3 | V |
+| Startup Voltage | V +, START | V+ rising |  | 3.1 | 3.5 | V |
+| SYNC Input High Voltage | V IH, SYNC |  | 2.5 |  |  | V |
+| SYNC Input Low Voltage | V IL, SYNC |  |  |  | 0.5 | V |
+| SYNC Input Current | I IN, SYNC | SYNC = GND or 3V |  |  | ±1 | µA |
+| SHDN Input High Voltage | V IH, SHDN |  | 2.4 |  |  | V |
+| SHDN Input Low Voltage | V IL, SHDN |  |  |  | 0.8 | V |
+| SHDN Input Current, Sinking | I IN-, SHDN | SHDN = GND or V+ |  |  | ±1 | µA |
+| SHDN Input Capacitance | C IN, SHDN | (Note 1) |  |  | 10 | pF |
+| VL Output Voltage | V L | I VL = 0mA to 1mA |  | 3.3 |  | V |
+| REF Output Voltage | V REF | 0µA to 30µA |  | 1.25 |  | V |
 
 Note 1: Guaranteed by design and not production tested.
 
@@ -131,19 +131,19 @@ Note 1: Guaranteed by design and not production tested.
 
 (V+ = +7V, PGND = GND = 0V, SHDN = V+, (TA = -40°C to +85°C) , unless otherwise noted.) (Note 2)
 
-| PARAMETER                           | SYMBOL       | CONDITIONS                        |   MIN |   TYP | MAX   | UNITS   |
-|-------------------------------------|--------------|-----------------------------------|-------|-------|-------|---------|
-| Supply Range                        | V+           |                                   |   3.5 |       | 11.0  | V       |
-| Quiescent Supply Current (PWM Mode) | I V+, PWM    | I OUT = 0mA, SYNC = 3.0V          |       |   2.7 | 4.0   | mA      |
-| Quiescent Supply Current (PFM Mode) | I V+, PFM    | I OUT = 0mA, SYNC = GND           |       |   0.2 | 0.6   | mA      |
-| Shutdown Supply Current             | I V+, SHDN   | SHDN = GND                        |       |   2.5 | 5     | µA      |
-| Output Voltage Range                | V OUT, RANGE | Circuit of Figure 2               |  1.25 |       | 10.50 | V       |
-| PWM FB Feedback Threshold           | V FB         | SYNC = 3.0V, PWM duty cycle = 50% | 1.222 | 1.250 | 1.278 | V       |
-| FB Input Current                    | I FB         | FB = 1.30V                        |       |       | ±0.10 | µA      |
-| PWM Switching Frequency             | f OSC        | SYNC = 3.0V                       |   250 |   300 | 350   | kHz     |
-| High-Side Current Limit             | I LIM+       |                                   |  0.75 |  1.00 | 1.50  | A       |
-| Undervoltage Lockout                | V +, UVLO    | V+ falling                        |       |   3.0 | 3.3   | V       |
-| Startup Voltage                     | V +, START   | V+ rising                         |       |   3.1 | 3.5   | V       |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Supply Range | V+ |  | 3.5 |  | 11.0 | V |
+| Quiescent Supply Current (PWM Mode) | I V+, PWM | I OUT = 0mA, SYNC = 3.0V |  | 2.7 | 4.0 | mA |
+| Quiescent Supply Current (PFM Mode) | I V+, PFM | I OUT = 0mA, SYNC = GND |  | 0.2 | 0.6 | mA |
+| Shutdown Supply Current | I V+, SHDN | SHDN = GND |  | 2.5 | 5 | µA |
+| Output Voltage Range | V OUT, RANGE | Circuit of Figure 2 | 1.25 |  | 10.50 | V |
+| PWM FB Feedback Threshold | V FB | SYNC = 3.0V, PWM duty cycle = 50% | 1.222 | 1.250 | 1.278 | V |
+| FB Input Current | I FB | FB = 1.30V |  |  | ±0.10 | µA |
+| PWM Switching Frequency | f OSC | SYNC = 3.0V | 250 | 300 | 350 | kHz |
+| High-Side Current Limit | I LIM+ |  | 0.75 | 1.00 | 1.50 | A |
+| Undervoltage Lockout | V +, UVLO | V+ falling |  | 3.0 | 3.3 | V |
+| Startup Voltage | V +, START | V+ rising |  | 3.1 | 3.5 | V |
 
 Note 2: Specifications from 0°C to -40°C are guaranteed by design and not production tested.
 
@@ -255,16 +255,16 @@ D:  INDUCTOR CURRENT, 500mA/div
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-|   PIN | NAME   | FUNCTION                                                                                                                                                                                                                                                                                                                                                                   |
-|-------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | SHDN   | Shutdown, Active-Low, Logic-Level Input. Connect SHDN to V+ for normal operation.                                                                                                                                                                                                                                                                                          |
-|     2 | FB     | Feedback Input. Connect FB to a resistor voltage divider between the output and GND.                                                                                                                                                                                                                                                                                       |
-|     3 | REF    | Reference Bypass Output. Connect a 0.047µF capacitor to GND very close to the MAX887, within 0.2 in. (5mm).                                                                                                                                                                                                                                                                |
-|     4 | VL     | 3.3V Internal Logic Regulator Output. Bypass VL to GND with a 2.2µF capacitor very close to the MAX887, within 0.2 in. (5mm).                                                                                                                                                                                                                                              |
-|     5 | GND    | Ground                                                                                                                                                                                                                                                                                                                                                                     |
-|     6 | SYNC   | Oscillator Synchronization and PWM Control Input. SYNC is a logic-level input. Tie SYNC to VL for internal 300kHz PWM operation at all loads. The oscillator synchronizes to the negative edge of an external clock between 10kHz and 400kHz. The MAX887 operates in PWM mode when SYNC is clocked. Tying SYNC to GND allows a reduced supply-current mode at light loads. |
-|     7 | LX     | Inductor Connection to the drain of an internal P-channel MOSFET                                                                                                                                                                                                                                                                                                           |
-|     8 | V+     | Supply-Voltage Input. 3.5V min to 11V max. Bypass V+ to GND with a 0.33µF and large-value electrolytic capacitor in parallel. These capacitors must be as close to the V+ and GND pins as possible. Place the 0.33µF capacitor within 0.2 in. (5mm) of the MAX887.                                                                                                         |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | SHDN | Shutdown, Active-Low, Logic-Level Input. Connect SHDN to V+ for normal operation. |
+| 2 | FB | Feedback Input. Connect FB to a resistor voltage divider between the output and GND. |
+| 3 | REF | Reference Bypass Output. Connect a 0.047µF capacitor to GND very close to the MAX887, within 0.2 in. (5mm). |
+| 4 | VL | 3.3V Internal Logic Regulator Output. Bypass VL to GND with a 2.2µF capacitor very close to the MAX887, within 0.2 in. (5mm). |
+| 5 | GND | Ground |
+| 6 | SYNC | Oscillator Synchronization and PWM Control Input. SYNC is a logic-level input. Tie SYNC to VL for internal 300kHz PWM operation at all loads. The oscillator synchronizes to the negative edge of an external clock between 10kHz and 400kHz. The MAX887 operates in PWM mode when SYNC is clocked. Tying SYNC to GND allows a reduced supply-current mode at light loads. |
+| 7 | LX | Inductor Connection to the drain of an internal P-channel MOSFET |
+| 8 | V+ | Supply-Voltage Input. 3.5V min to 11V max. Bypass V+ to GND with a 0.33µF and large-value electrolytic capacitor in parallel. These capacitors must be as close to the V+ and GND pins as possible. Place the 0.33µF capacitor within 0.2 in. (5mm) of the MAX887. |
 
 <!-- image -->
 
@@ -366,13 +366,13 @@ Input and output filter capacitors should be chosen to service inductor currents
 
 Table 1.  Inductor and Output Filter vs. Sync Frequency
 
-| SYNC RANGE (kHz)   |   L1 (µH) |   C OUT (µF) |
-|--------------------|-----------|--------------|
-| 300-400            |        33 |           33 |
-| 200-300            |        47 |           47 |
-| 150-200            |        68 |           68 |
-| 100-150            |       100 |          100 |
-| 75-100             |       150 |          150 |
+| SYNC RANGE (kHz) | L1 (µH) | C OUT (µF) |
+| - | - | - |
+| 300-400 | 33 | 33 |
+| 200-300 | 47 | 47 |
+| 150-200 | 68 | 68 |
+| 100-150 | 100 | 100 |
+| 75-100 | 150 | 150 |
 
 Low-ESR capacitors are recommended. Capacitor ESR is  a  major  contributor  to  output  ripple  (usually  more than 60%). Ordinary aluminum-electrolytic capacitors have high ESR and should be avoided. Low-ESR aluminum-electrolytic capacitors are acceptable and relatively  inexpensive.  Low-ESR tantalum capacitors are better and provide a compact solution for spaceconstrained surface-mount designs. Do not  exceed the ripple current ratings of tantalum capacitors.
 
@@ -380,21 +380,21 @@ Ceramic capacitors have the lowest ESR overall, and OS-CON capacitors have the l
 
 Table 2.  Component Suppliers
 
-| COMPANY                 | PHONE     | PHONE                         | FAX                           |
-|-------------------------|-----------|-------------------------------|-------------------------------|
-| AVX                     | USA       | (803) 946-0690 (800) 282-4975 | (803) 626-3123                |
-| Coilcraft               | USA       | (847) 639-6400                | (847) 639-1469                |
-| Coiltronics             | USA       | (561) 241-7876                | (561) 241-9339                |
-| Dale                    | USA       | (605) 668-4131                | (605) 665-1627                |
-| International Rectifier | USA       | (310) 322-3331                | (310) 322-3332                |
-| Motorola                | USA       | (602) 303-5454                | (602) 994-6430                |
-| Nichicon                | USA Japan | (847) 843-7500 81-7-5231-8461 | (847) 843-2798 81-7-5256-4158 |
-| Nihon                   | USA Japan | (805) 867-2555 81-3-3494-7411 | (805) 867-2698 81-3-3494-7414 |
-| Sanyo                   | USA Japan | (619) 661-6835 81-7-2070-6306 | (619) 661-1055 81-7-2070-1174 |
-| Siliconix               | USA       | (408) 988-8000 (800) 554-5565 | (408) 970-3950                |
-| Sprague                 | USA       | (603) 224-1961                | (603) 224-1430                |
-| Sumida                  | USA Japan | (847) 956-0666 81-3-3607-5111 | (847) 956-0702 81-3-3607-5144 |
-| United Chemi-Con        | USA       | (714) 255-9500                | (714) 255-9400                |
+| COMPANY | PHONE | PHONE | FAX |
+| - | - | - | - |
+| AVX | USA | (803) 946-0690 (800) 282-4975 | (803) 626-3123 |
+| Coilcraft | USA | (847) 639-6400 | (847) 639-1469 |
+| Coiltronics | USA | (561) 241-7876 | (561) 241-9339 |
+| Dale | USA | (605) 668-4131 | (605) 665-1627 |
+| International Rectifier | USA | (310) 322-3331 | (310) 322-3332 |
+| Motorola | USA | (602) 303-5454 | (602) 994-6430 |
+| Nichicon | USA Japan | (847) 843-7500 81-7-5231-8461 | (847) 843-2798 81-7-5256-4158 |
+| Nihon | USA Japan | (805) 867-2555 81-3-3494-7411 | (805) 867-2698 81-3-3494-7414 |
+| Sanyo | USA Japan | (619) 661-6835 81-7-2070-6306 | (619) 661-1055 81-7-2070-1174 |
+| Siliconix | USA | (408) 988-8000 (800) 554-5565 | (408) 970-3950 |
+| Sprague | USA | (603) 224-1961 | (603) 224-1430 |
+| Sumida | USA Japan | (847) 956-0666 81-3-3607-5111 | (847) 956-0702 81-3-3607-5144 |
+| United Chemi-Con | USA | (714) 255-9500 | (714) 255-9400 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

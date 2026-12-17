@@ -5,25 +5,25 @@ The MAX3873 evaluation kit (EV kit) simplifies evaluation of  the  MAX3873, a lo
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                          |
-|--------------------|-------|--------------------------------------|
-| C1-C6, C10-C22     |    19 | 0.1µF ±10% ceramic capacitors (0402) |
-| C7                 |     1 | 0.01µF ±10% ceramic capacitor (0402) |
-| C8                 |     1 | 33µF ±20% tantalum capacitor         |
-| C9                 |     1 | 2.2µF ±10% ceramic capacitor (1206)  |
-| C23-C26            |     0 | Not installed                        |
-| D1                 |     1 | Red LED                              |
-| J1-J6              |     6 | SMA connectors (edge-mount)          |
-| J9-J12             |     0 | Not installed                        |
-| R1                 |     1 | 392 Ω ±1% resistor (0402)            |
-| L1-L4              |     4 | 56nH inductors                       |
-| JU1-JU5, JU9, JU11 |     0 | Not installed                        |
-| JU6-JU8, JU10      |     4 | 3-pin headers (0.1in centers)        |
-| JU6-JU8, JU10      |     4 | Shunts                               |
-| VCC, GND           |     2 | Test points                          |
-| U1                 |     1 | MAX3873EGP (20-pin QFN) 4mm x 4mm    |
-| None               |     1 | MAX3873 evaluation kit               |
-| None               |     1 | MAX3873 data sheet                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6, C10-C22 | 19 | 0.1µF ±10% ceramic capacitors (0402) |
+| C7 | 1 | 0.01µF ±10% ceramic capacitor (0402) |
+| C8 | 1 | 33µF ±20% tantalum capacitor |
+| C9 | 1 | 2.2µF ±10% ceramic capacitor (1206) |
+| C23-C26 | 0 | Not installed |
+| D1 | 1 | Red LED |
+| J1-J6 | 6 | SMA connectors (edge-mount) |
+| J9-J12 | 0 | Not installed |
+| R1 | 1 | 392 Ω ±1% resistor (0402) |
+| L1-L4 | 4 | 56nH inductors |
+| JU1-JU5, JU9, JU11 | 0 | Not installed |
+| JU6-JU8, JU10 | 4 | 3-pin headers (0.1in centers) |
+| JU6-JU8, JU10 | 4 | Shunts |
+| VCC, GND | 2 | Test points |
+| U1 | 1 | MAX3873EGP (20-pin QFN) 4mm x 4mm |
+| None | 1 | MAX3873 evaluation kit |
+| None | 1 | MAX3873 data sheet |
 
 <!-- image -->
 
@@ -36,8 +36,8 @@ The MAX3873 evaluation kit (EV kit) simplifies evaluation of  the  MAX3873, a lo
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE           |
-|--------------|----------------|----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX3873EVKIT | -40°C to +85°C | 20 QFN-EP (4mm x4mm) |
 
 ## Detailed Description
@@ -82,12 +82,12 @@ The MAX3873's performance can be greatly affected by circuit board layout and de
 
 Figure 1. MAX3873 EV Kit Schematic
 
-| NAME   | TYPE   | DESCRIPTION                   | VCC      | GND       | OPEN   |
-|--------|--------|-------------------------------|----------|-----------|--------|
-| JU10   | 3-pin  | Sets VCO frequency            | 2.67Gbps | 2.488Gbps | N/A    |
-| JU6    | 3-pin  | Enables quick phase lock      | Enabled  | Disabled  | N/A    |
-| JU7    | 3-pin  | Sets amplitude of CML outputs | Medium   | Low       | High   |
-| JU8    | 3-pin  | Enables clock output          | Enabled  | Disabled  | N/A    |
+| NAME | TYPE | DESCRIPTION | VCC | GND | OPEN |
+| - | - | - | - | - | - |
+| JU10 | 3-pin | Sets VCO frequency | 2.67Gbps | 2.488Gbps | N/A |
+| JU6 | 3-pin | Enables quick phase lock | Enabled | Disabled | N/A |
+| JU7 | 3-pin | Sets amplitude of CML outputs | Medium | Low | High |
+| JU8 | 3-pin | Enables clock output | Enabled | Disabled | N/A |
 
 <!-- image -->
 

@@ -7,34 +7,34 @@ The MAX3805 DC-coupled evaluation kit (EV kit) simplifies evaluation of the MAX3
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART          | TEMP. RANGE        | IC PACKAGE   |
-|---------------|--------------------|--------------|
-| MAX3805 EVKIT | -40 ° C to +85 ° C | 16 QFN       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3805 EVKIT | -40 ° C to +85 ° C | 16 QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION                                            |   QTY | DESCRIPTION                              |
-|--------------------------------------------------------|-------|------------------------------------------|
-| C1-C5                                                  |     5 | 0.1 µ F +10% ceramic capacitor (0402)    |
-| C6                                                     |     1 | 0.1 µ F +10% ceramic capacitor (0603)    |
-| C7-C10                                                 |     4 | 33 µ F +10% tantalum capacitors (case-B) |
-| J1-J4                                                  |     4 | SMA connectors, tab contact              |
-| JP1-JP5                                                |     5 | 2-pin headers, 0.1in centers             |
-| GND, V CC , V CC1 , V CC2 , V EE , TP4, TP5, TP9, TP10 |     9 | Test points Digi-Key 5000K-ND            |
-| R7                                                     |     1 | 500k Ω Variable resistor                 |
-| U1                                                     |     1 | MAX3805 ETE                              |
-| None                                                   |     3 | Shunts                                   |
-| None                                                   |     1 | MAX3805 EV board                         |
-| None                                                   |     1 | MAX3805 data sheet                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5 | 5 | 0.1 µ F +10% ceramic capacitor (0402) |
+| C6 | 1 | 0.1 µ F +10% ceramic capacitor (0603) |
+| C7-C10 | 4 | 33 µ F +10% tantalum capacitors (case-B) |
+| J1-J4 | 4 | SMA connectors, tab contact |
+| JP1-JP5 | 5 | 2-pin headers, 0.1in centers |
+| GND, V CC , V CC1 , V CC2 , V EE , TP4, TP5, TP9, TP10 | 9 | Test points Digi-Key 5000K-ND |
+| R7 | 1 | 500k Ω Variable resistor |
+| U1 | 1 | MAX3805 ETE |
+| None | 3 | Shunts |
+| None | 1 | MAX3805 EV board |
+| None | 1 | MAX3805 data sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| AVX        | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| AVX | 803-946-0690 | 803-626-3123 |
 
 Note: Please indicate that you are using the MAX3805 when ordering from these suppliers.
 

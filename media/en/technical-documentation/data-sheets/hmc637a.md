@@ -71,23 +71,23 @@ Changes to Table 2  ............................................................
 
 Added Thermal Resistance Section ............................................... 4
 
-| ESD Caution...................................................................................4                                                                                        |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Pin Configuration and Function Descriptions..............................5                                                                                                             |
-| Interface Schematics .....................................................................6                                                                                            |
-| Typical Performance Characteristics ..............................................7                                                                                                    |
-| Applications Information.................................................................9                                                                                             |
-| Evaluation PCB............................................................................... 10                                                                                       |
-| List of Materials for PCB EV1HMC637ALP5E ..................... 10                                                                                                                      |
-| Outline Dimensions....................................................................... 11                                                                                           |
-| Ordering Guide .......................................................................... 11                                                                                           |
-| Added Table 3; Renumbered Sequentially .....................................4                                                                                                          |
-| Added Figure 2; Renumbered Sequentially ...................................5                                                                                                           |
-| Changes to Table 4.............................................................................5                                                                                       |
-| Changes to Figure 10 Caption through Figure 14 Caption .........7                                                                                                                      |
-| Changes to Figure 15 Caption, Figure 16 Caption, Figure 18                                                                                                                             |
-| Caption, and Figure 20 Caption ......................................................8                                                                                                 |
-| Changes to Application Information Section and Figure 21.......9                                                                                                                       |
+| ESD Caution...................................................................................4 |
+| - |
+| Pin Configuration and Function Descriptions..............................5 |
+| Interface Schematics .....................................................................6 |
+| Typical Performance Characteristics ..............................................7 |
+| Applications Information.................................................................9 |
+| Evaluation PCB............................................................................... 10 |
+| List of Materials for PCB EV1HMC637ALP5E ..................... 10 |
+| Outline Dimensions....................................................................... 11 |
+| Ordering Guide .......................................................................... 11 |
+| Added Table 3; Renumbered Sequentially .....................................4 |
+| Added Figure 2; Renumbered Sequentially ...................................5 |
+| Changes to Table 4.............................................................................5 |
+| Changes to Figure 10 Caption through Figure 14 Caption .........7 |
+| Changes to Figure 15 Caption, Figure 16 Caption, Figure 18 |
+| Caption, and Figure 20 Caption ......................................................8 |
+| Changes to Application Information Section and Figure 21.......9 |
 | Section and Table 5......................................................................... 10 Changes to Ordering Guide.......................................................... 11 |
 
 ## SPECIFICATIONS ELECTRICAL SPECIFICATIONS
@@ -96,43 +96,43 @@ TA = 25°C, drain bias voltage (VDD) = 12 V , gate bias voltage (VGG2) = 5 V , s
 
 Table 1.
 
-| Parameter                         | Symbol   | Test Conditions/Comments              |   Min | Typ   |   Max | Units   |
-|-----------------------------------|----------|---------------------------------------|-------|-------|-------|---------|
-| FREQUENCY RANGE                   |          |                                       |   0.1 |       |     6 | GHz     |
-| GAIN                              |          |                                       |    12 | 13    |       | dB      |
-| Gain Flatness                     |          |                                       |       | ±0.75 |       | dB      |
-| Gain Variation Over Temperature   |          |                                       |       | 0.015 |       | dB/°C   |
-| RETURN LOSS                       |          |                                       |       |       |       |         |
-| Input                             |          |                                       |       | 12    |       | dB      |
-| Output                            |          |                                       |       | 15    |       | dB      |
-| OUTPUT                            |          |                                       |       |       |       |         |
-| Output Power for 1 dB Compression | P1dB     |                                       |    27 | 29    |       | dBm     |
-| Saturated Output Power            | P SAT    |                                       |       | 31    |       | dBm     |
-| Output Third-Order Intercept      | OIP3     | P OUT per tone = 10 dBm, 1 MHzspacing |       | 44    |       | dBm     |
-| NOISE FIGURE                      |          |                                       |       | 12    |       | dB      |
-|                                   |          | 2.0 GHz to 6.0 GHz                    |       | 5     |       | dB      |
-| SUPPLY CURRENT                    | I DD     |                                       |   320 | 400   |   480 | mA      |
-| Drain Bias Voltage 1              | V DD     | I DD = 400mA                          |       | 11.5  |       | V       |
-|                                   |          |                                       |       | 12.0  |       | V       |
-|                                   |          |                                       |       | 12.5  |       | V       |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Units |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  |  | 0.1 |  | 6 | GHz |
+| GAIN |  |  | 12 | 13 |  | dB |
+| Gain Flatness |  |  |  | ±0.75 |  | dB |
+| Gain Variation Over Temperature |  |  |  | 0.015 |  | dB/°C |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  |  | 12 |  | dB |
+| Output |  |  |  | 15 |  | dB |
+| OUTPUT |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB |  | 27 | 29 |  | dBm |
+| Saturated Output Power | P SAT |  |  | 31 |  | dBm |
+| Output Third-Order Intercept | OIP3 | P OUT per tone = 10 dBm, 1 MHzspacing |  | 44 |  | dBm |
+| NOISE FIGURE |  |  |  | 12 |  | dB |
+|  |  | 2.0 GHz to 6.0 GHz |  | 5 |  | dB |
+| SUPPLY CURRENT | I DD |  | 320 | 400 | 480 | mA |
+| Drain Bias Voltage 1 | V DD | I DD = 400mA |  | 11.5 |  | V |
+|  |  |  |  | 12.0 |  | V |
+|  |  |  |  | 12.5 |  | V |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 2.
 
-| Parameter                                                        | Rating                |
-|------------------------------------------------------------------|-----------------------|
-| Drain Bias Voltage (V DD )                                       | 14V DC                |
-| Gate Bias Voltage                                                |                       |
-| V GG1                                                            | -3V DC to 0V DC       |
-| V GG2                                                            | 4V DC to 7V DC        |
-| RF Input Power (RFIN),V DD = 12V DC                              | 25dBm                 |
-| Channel Temperature                                              | 175°C                 |
-| Continuous P DISS (T = 85°C, Derate 95 mW/°C Above 85°C)         | 8.6W                  |
-| Maximum Peak Reflow Temperature                                  | 260°C (MSL3 1 Rating) |
-| Storage Temperature Range                                        | -65°C to +150°C       |
-| Operating Temperature Range                                      | -40°C to +85°C        |
-| Electrostatic Discharge (ESD) Sensitivity Human Body Model (HBM) | Class 1B              |
+| Parameter | Rating |
+| - | - |
+| Drain Bias Voltage (V DD ) | 14V DC |
+| Gate Bias Voltage |  |
+| V GG1 | -3V DC to 0V DC |
+| V GG2 | 4V DC to 7V DC |
+| RF Input Power (RFIN),V DD = 12V DC | 25dBm |
+| Channel Temperature | 175°C |
+| Continuous P DISS (T = 85°C, Derate 95 mW/°C Above 85°C) | 8.6W |
+| Maximum Peak Reflow Temperature | 260°C (MSL3 1 Rating) |
+| Storage Temperature Range | -65°C to +150°C |
+| Operating Temperature Range | -40°C to +85°C |
+| Electrostatic Discharge (ESD) Sensitivity Human Body Model (HBM) | Class 1B |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -144,9 +144,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 3. Thermal Resistance
 
-| PackageType   |   θ JC 1 | Unit   |
-|---------------|----------|--------|
-| HCP-32-1      |     10.5 | °C/W   |
+| PackageType | θ JC 1 | Unit |
+| - | - | - |
+| HCP-32-1 | 10.5 | °C/W |
 
 ## ESD CAUTION
 
@@ -165,19 +165,19 @@ Figure 2. Pin Configuration
 
 ## Table 4. Pin Function Descriptions
 
-| Pin No.                                       | Mnemonic   | Description 1                                                                                                                                                                                                                     |
-|-----------------------------------------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 3, 6 to 11, 14, 17 to 20, 23 to 28, 31, 32 | NIC        | No Internal Connection. These pins may be connected to RF ground. Performance is not affected.                                                                                                                                    |
-| 2                                             | V GG2      | Gate Control 2 for Amplifier.Apply5VtoV GG2 for nominal operation. Attach a bypass capacitor per the application circuit shownin the Applications Information section.                                                            |
-| 4, 12, 22                                     | GND        | Ground. Connect Pin 4, Pin 12, and Pin 22 to RF/dc ground.                                                                                                                                                                        |
-| 5                                             | RFIN       | This pad is dc-coupled and matched to 50 Ω.                                                                                                                                                                                       |
-| 13                                            | V GG1      | Gate Control 1 for Amplifier. Attach a bypass capacitor per the application circuit shown in the Applications Information section. Follow the power up and power down sequences outlines in the Applications Information section. |
-| 15                                            | ACG4       | Low Frequency Termination. Attach a bypass capacitor per the application circuit shown in the Applications Information section.                                                                                                   |
-| 16                                            | ACG3       | Low Frequency Termination. Attach a bypass capacitor per the application circuit shown in the Applications Information section.                                                                                                   |
-| 21                                            | RFOUT/V DD | RF Output/Power Supply Voltage for Amplifier. Connect the dc bias (V DD ) network to provide drain current (I DD ). See the application circuit shown in the Applications Information section.                                    |
-| 29                                            | ACG2       | Low Frequency Termination. Attach a bypass capacitor per the application circuit shown in the Applications Information section.                                                                                                   |
-| 30                                            | ACG1       | Low Frequency Termination. Attach a bypass capacitor per the application circuit shown in the Applications Information section.                                                                                                   |
-|                                               | EPAD       | Exposed Pad. The exposed pad must be connected to RF/dc ground.                                                                                                                                                                   |
+| Pin No. | Mnemonic | Description 1 |
+| - | - | - |
+| 1, 3, 6 to 11, 14, 17 to 20, 23 to 28, 31, 32 | NIC | No Internal Connection. These pins may be connected to RF ground. Performance is not affected. |
+| 2 | V GG2 | Gate Control 2 for Amplifier.Apply5VtoV GG2 for nominal operation. Attach a bypass capacitor per the application circuit shownin the Applications Information section. |
+| 4, 12, 22 | GND | Ground. Connect Pin 4, Pin 12, and Pin 22 to RF/dc ground. |
+| 5 | RFIN | This pad is dc-coupled and matched to 50 Ω. |
+| 13 | V GG1 | Gate Control 1 for Amplifier. Attach a bypass capacitor per the application circuit shown in the Applications Information section. Follow the power up and power down sequences outlines in the Applications Information section. |
+| 15 | ACG4 | Low Frequency Termination. Attach a bypass capacitor per the application circuit shown in the Applications Information section. |
+| 16 | ACG3 | Low Frequency Termination. Attach a bypass capacitor per the application circuit shown in the Applications Information section. |
+| 21 | RFOUT/V DD | RF Output/Power Supply Voltage for Amplifier. Connect the dc bias (V DD ) network to provide drain current (I DD ). See the application circuit shown in the Applications Information section. |
+| 29 | ACG2 | Low Frequency Termination. Attach a bypass capacitor per the application circuit shown in the Applications Information section. |
+| 30 | ACG1 | Low Frequency Termination. Attach a bypass capacitor per the application circuit shown in the Applications Information section. |
+|  | EPAD | Exposed Pad. The exposed pad must be connected to RF/dc ground. |
 
 17308-002
 
@@ -296,15 +296,15 @@ It is recommended that the circuit board used in the application follows proper 
 
 ## [EV1HMC637ALP5E](https://www.analog.com/EVAL-HMC637ALP5E?doc=HMC637A.pdf)
 
-| Item     | Description                     |
-|----------|---------------------------------|
-| J1, J2   | SRI SMA connector               |
-| J3, J4   | 2 mmMolex header                |
-| C1, C2   | 100 pF capacitor, 0402 package  |
+| Item | Description |
+| - | - |
+| J1, J2 | SRI SMA connector |
+| J3, J4 | 2 mmMolex header |
+| C1, C2 | 100 pF capacitor, 0402 package |
 | C3 to C6 | 1000 pF capacitor, 0603 package |
-| C7 to C9 | 4.7 μF capacitor, tantalum      |
-| U1       | HMC637ALP5E                     |
-| PCB 1    | 109765 evaluation PCB           |
+| C7 to C9 | 4.7 μF capacitor, tantalum |
+| U1 | HMC637ALP5E |
+| PCB 1 | 109765 evaluation PCB |
 
 ## OUTLINE DIMENSIONS
 
@@ -318,11 +318,11 @@ Figure 23. 32-Lead Lead Frame Chip Scale Package [LFCSP]
 
 ## ORDERING GUIDE
 
-| Model 1       | Temperature Range   | MSLRating 2   | Package Description                           | Package Option   |
-|---------------|---------------------|---------------|-----------------------------------------------|------------------|
-| HMC637ALP5E   | -40°C to +85°C      | MSL3          | 32-Lead Lead Frame Chip Scale Package [LFCSP] | HCP-32-1         |
-| HMC637ALP5ETR | -40°C to +85°C      | MSL3          | 32-Lead Lead Frame Chip Scale Package [LFCSP] | HCP-32-1         |
-| EV1HMC637ALP5 |                     |               | Evaluation Board                              |                  |
+| Model 1 | Temperature Range | MSLRating 2 | Package Description | Package Option |
+| - | - | - | - | - |
+| HMC637ALP5E | -40°C to +85°C | MSL3 | 32-Lead Lead Frame Chip Scale Package [LFCSP] | HCP-32-1 |
+| HMC637ALP5ETR | -40°C to +85°C | MSL3 | 32-Lead Lead Frame Chip Scale Package [LFCSP] | HCP-32-1 |
+| EV1HMC637ALP5 |  |  | Evaluation Board |  |
 
 PKG-004898
 

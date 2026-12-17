@@ -19,33 +19,33 @@ The MAX9911 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9911EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                            |
-|----------------|-------|------------------------------------------------------------------------|
-| C1             |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K  |
-| C2             |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
-| C3, C4, C8, C9 |     0 | Not installed, ceramic capacitors (0805)                               |
-| JU1            |     1 | 2-pin header                                                           |
-| JU2            |     1 | 3-pin header                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| C2 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C3, C4, C8, C9 | 0 | Not installed, ceramic capacitors (0805) |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| R1, R2        |     2 | 1k I Q 1% resistors (0805)                                          |
-| R5            |     1 | 10k I Q 1% resistor (0805)                                          |
-| R6, R8        |     2 | 0 I Q 5% resistors (0805)                                           |
-| U1            |     1 | Single low-power, rail-to-rail I/O op amp (6 WLP) Maxim MAX9911EWT+ |
-| -             |     2 | Shunts                                                              |
-| -             |     1 | PCB: MAX9911 EVALUATION KIT+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 1k I Q 1% resistors (0805) |
+| R5 | 1 | 10k I Q 1% resistor (0805) |
+| R6, R8 | 2 | 0 I Q 5% resistors (0805) |
+| U1 | 1 | Single low-power, rail-to-rail I/O op amp (6 WLP) Maxim MAX9911EWT+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX9911 EVALUATION KIT+ |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX9911 when contacting this component supplier.
@@ -79,12 +79,12 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Jumper Descriptions (JU1, JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                              |
-|----------|------------------|------------------------------------------|
-| JU1      | Installed*       | Connects the IN- PCB pad to GND.         |
-| JU1      | Open             | Isolates the IN- PCB pad from GND.       |
-| JU2      | 1-2*             | Connects SHDN to VDD (normal operation). |
-| JU2      | 2-3              | Connects SHDN to GND (shutdown).         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed* | Connects the IN- PCB pad to GND. |
+| JU1 | Open | Isolates the IN- PCB pad from GND. |
+| JU2 | 1-2* | Connects SHDN to VDD (normal operation). |
+| JU2 | 2-3 | Connects SHDN to GND (shutdown). |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -174,9 +174,9 @@ Figure 4. MAX9911 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

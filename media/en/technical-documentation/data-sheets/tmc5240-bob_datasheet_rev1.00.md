@@ -17,20 +17,20 @@ Right Header
 
 ## Pin List
 
-| 1   | +VCC_IO   | +VM                |
-|-----|-----------|--------------------|
-| 2   | GND       | GND                |
-| 3   | SPI_CSn   | A2 (Motor Phase A) |
-| 4   | SPI_SCK   | A1 (Motor Phase A) |
-| 5   | SPI_MOSI  | B2 (Motor Phase B) |
-| 6   | SPI_MISO  | B1 (Motor Phase B) |
-| 7   | GND       | GND                |
-| 8   | CLK       | AIN (1.25V max.) C |
-| 9   | DRV_ENn   | OV                 |
-| 10  | SLEEPn    | ENCA               |
-| 11  | REFL      | ENCB               |
-| 12  | REFR      | ENCN               |
-| TP  | DIAG0     | DIAG1              |
+| 1 | +VCC_IO | +VM |
+| - | - | - |
+| 2 | GND | GND |
+| 3 | SPI_CSn | A2 (Motor Phase A) |
+| 4 | SPI_SCK | A1 (Motor Phase A) |
+| 5 | SPI_MOSI | B2 (Motor Phase B) |
+| 6 | SPI_MISO | B1 (Motor Phase B) |
+| 7 | GND | GND |
+| 8 | CLK | AIN (1.25V max.) C |
+| 9 | DRV_ENn | OV |
+| 10 | SLEEPn | ENCA |
+| 11 | REFL | ENCB |
+| 12 | REFR | ENCN |
+| TP | DIAG0 | DIAG1 |
 
 ## Schematics
 
@@ -56,18 +56,18 @@ Pcs.
 
 Value
 
-|   1 | 1k/1%        | 0603    | Resistor                      |
-|-----|--------------|---------|-------------------------------|
-|   2 | 4k7/1%       | 0603    | Resistor                      |
-|   1 | 12k/1%       | 0603    | Resistor                      |
-|   1 | 1uF, 16V     | 0603    | Capacitor                     |
-|   2 | 1uF, 50V     | 0603    | Capacitor                     |
-|   1 | 2u2, 6.3V    | 0603    | Capacitor                     |
-|   1 | 22nF, 50V    | 0603    | Capacitor                     |
-|   1 | 100nF, 16V E | 0603    | Capacitor F                   |
-|   2 | 100nF, 50V   | 0603    | Capacitor                     |
-|   1 | blue/0603    | 0603    | LED                           |
-|   1 | TMC5240      | TSSOP38 | Trinamic Stepper Motor Driver |
+| 1 | 1k/1% | 0603 | Resistor |
+| - | - | - | - |
+| 2 | 4k7/1% | 0603 | Resistor |
+| 1 | 12k/1% | 0603 | Resistor |
+| 1 | 1uF, 16V | 0603 | Capacitor |
+| 2 | 1uF, 50V | 0603 | Capacitor |
+| 1 | 2u2, 6.3V | 0603 | Capacitor |
+| 1 | 22nF, 50V | 0603 | Capacitor |
+| 1 | 100nF, 16V E | 0603 | Capacitor F |
+| 2 | 100nF, 50V | 0603 | Capacitor |
+| 1 | blue/0603 | 0603 | LED |
+| 1 | TMC5240 | TSSOP38 | Trinamic Stepper Motor Driver |
 
 D
 

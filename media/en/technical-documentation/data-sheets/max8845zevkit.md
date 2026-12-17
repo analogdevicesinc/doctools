@@ -13,11 +13,11 @@ Other features include an active-low control input ( EN ) and an active-low inpu
 
 To  evaluate  the  MAX8845Y  version,  order  the MAX8845YETC+ along with the MAX8845ZEVKIT+ and see the Evaluating the MAX8845Y section.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 35V X5R ceramic capacitor (0603) Taiyo Yuden GMK107BJ105KA                            |
-| C2            |     1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ225KA Murata GRM188R61A225KE34 |
-| C3            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C683K                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 35V X5R ceramic capacitor (0603) Taiyo Yuden GMK107BJ105KA |
+| C2 | 1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ225KA Murata GRM188R61A225KE34 |
+| C3 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C683K |
 
 Features
 
@@ -35,19 +35,19 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8845ZEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C4            |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A105K    |
-| C5            |     0 | Not installed, capacitor                                            |
-| D1, D2        |     2 | Red LEDs Panasonic LNJ208R8ARA                                      |
-| JU1-JU4       |     4 | 2-pin headers, 0.1in center Sullins PEC36SAAN Digi-Key S1012E-36-ND |
-| R1            |     1 | 2.80k Ω ±1% resistor (0402)                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C4 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R61A105K |
+| C5 | 0 | Not installed, capacitor |
+| D1, D2 | 2 | Red LEDs Panasonic LNJ208R8ARA |
+| JU1-JU4 | 4 | 2-pin headers, 0.1in center Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| R1 | 1 | 2.80k Ω ±1% resistor (0402) |
 
 ## MAX8845Z Evaluation Kit
 
@@ -55,29 +55,29 @@ Features
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                               |
-|---------------|-------|-------------------------------------------|
-| R2            |     1 | 1.74k Ω ±1% resistor (0402)               |
-| R3, R4        |     2 | 200 Ω ±5% resistors (0402)                |
-| R5            |     1 | 4.7k Ω ±5% resistor (0402)                |
-| R6, R7        |     0 | Not installed, resistors-PCB short (0402) |
-| R8            |     1 | 200k Ω ±5% resistor (0402)                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 1.74k Ω ±1% resistor (0402) |
+| R3, R4 | 2 | 200 Ω ±5% resistors (0402) |
+| R5 | 1 | 4.7k Ω ±5% resistor (0402) |
+| R6, R7 | 0 | Not installed, resistors-PCB short (0402) |
+| R8 | 1 | 200k Ω ±5% resistor (0402) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| U1            |     1 | 28V linear Li+ battery charger (12 Thin QFN-EP*) Maxim MAX8845ZETC+ (Top Mark: ABL) |
-| -             |     1 | PCB: MAX8845Z Evaluation Kit+                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | 28V linear Li+ battery charger (12 Thin QFN-EP*) Maxim MAX8845ZETC+ (Top Mark: ABL) |
+| - | 1 | PCB: MAX8845Z Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8845Z when contacting these component suppliers.
 
@@ -171,12 +171,12 @@ Figure 1. Test Procedure Setup for MAX8845Z EV Kit
 
 ## Table 1. Jumper Settings (JU1-JU4)
 
-| JUMPER   | DEFAULT SETTINGS   | FUNCTION                                                                                                                                                                                                                                                                         |
-|----------|--------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Installed          | JU1 connects EN (active-low enable input) to VI/O (system supply). Install a shunt on JU1 to disable the IC. EN has an internal pulldown resistor to GND. Remove the shunt from JU1 to enable the IC.                                                                            |
-| JU2      | Installed          | JU2 connects DETBAT (battery pack ID resistor detection input) to GND through R5. Install a shunt on JU2 to simulate battery present. Remove the shunt on JU2 to simulate battery absent.                                                                                        |
-| JU3      | Not installed      | Remove the shunt on JU3 to evaluate the MAX8845Z with an active-high autobooting logic output (ABO). Install a shunt on JU3 to connect ABO to the VI/O supply through R8 in order to achieve a logic-high output on the drain of the internal open-drain MOSFET (MAX8845Y only). |
-| JU4      | Not installed      | JU4 connects ABI (autobooting input) to VI/O (system supply). Install a shunt on JU4 to connect ABI to VI/O. Remove the shunt on JU4 to leave ABI unconnected and when ABI is driven by an external source.                                                                      |
+| JUMPER | DEFAULT SETTINGS | FUNCTION |
+| - | - | - |
+| JU1 | Installed | JU1 connects EN (active-low enable input) to VI/O (system supply). Install a shunt on JU1 to disable the IC. EN has an internal pulldown resistor to GND. Remove the shunt from JU1 to enable the IC. |
+| JU2 | Installed | JU2 connects DETBAT (battery pack ID resistor detection input) to GND through R5. Install a shunt on JU2 to simulate battery present. Remove the shunt on JU2 to simulate battery absent. |
+| JU3 | Not installed | Remove the shunt on JU3 to evaluate the MAX8845Z with an active-high autobooting logic output (ABO). Install a shunt on JU3 to connect ABO to the VI/O supply through R8 in order to achieve a logic-high output on the drain of the internal open-drain MOSFET (MAX8845Y only). |
+| JU4 | Not installed | JU4 connects ABI (autobooting input) to VI/O (system supply). Install a shunt on JU4 to connect ABI to VI/O. Remove the shunt on JU4 to leave ABI unconnected and when ABI is driven by an external source. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -206,13 +206,13 @@ where IFAST\_CHARGE is in amperes and RSETI is in ohms. RSETI must always be 1.4
 
 Table 2. Autobooting Output States
 
-| ABI   | BATT        | POK            | CHARGER STATE       | ABO (MAX8845Z)   | ABO (MAX8845Y)   |
-|-------|-------------|----------------|---------------------|------------------|------------------|
-| Low   | Present     | High impedance | Shutdown            | Low              | High impedance   |
-| High  | Present     | High impedance | Shutdown            | High             | Low              |
-| Low   | Not present | Low            | Fast charge/top off | High             | High impedance   |
-| Low   | Present     | Low            | Fast charge/top off | High             | High impedance   |
-| High  | Present     | Low            | Fast charge/top off | High             | Low              |
+| ABI | BATT | POK | CHARGER STATE | ABO (MAX8845Z) | ABO (MAX8845Y) |
+| - | - | - | - | - | - |
+| Low | Present | High impedance | Shutdown | Low | High impedance |
+| High | Present | High impedance | Shutdown | High | Low |
+| Low | Not present | Low | Fast charge/top off | High | High impedance |
+| Low | Present | Low | Fast charge/top off | High | High impedance |
+| High | Present | Low | Fast charge/top off | High | Low |
 
 Note: Present indicates that VBATT ≥ 2V and not present indicates that battery is not connected.
 

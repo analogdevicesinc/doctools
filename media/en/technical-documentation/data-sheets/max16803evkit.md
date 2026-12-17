@@ -9,17 +9,17 @@ The MAX16803 EV kit features a PWM dimming control, user-selectable three-level 
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                                 |
-|---------------------------|-------|---------------------------------------------------------------------------------------------|
-| C1                        |     1 | 0.1µF, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104KA93D or TDK C1608X7R1H104K     |
-| C2                        |     1 | 0.1µF, 10V X7R ceramic capacitor (0402) Murata GRM155R71C104KA88D or KEMET C0402C104K8RACTU |
-| J1, J2                    |     2 | 0.1in, 3-pin headers (through hole)                                                         |
-| J3, PWM_IN, RSNS, VIN, V5 |     5 | 0.1in, 2-pin headers (through hole)                                                         |
-| LED+, LED-                |     2 | 0.1in, 1-pin headers (through hole)                                                         |
-| R1                        |     1 | 0.56 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R56-F                                       |
-| R2                        |     1 | 0.82 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R82-F                                       |
-| U1                        |     1 | High-output-current LED driver (16 TQFN-EP*) Maxim MAX16803ATE+                             |
-| -                         |     1 | PCB: MAX16803 Evaluation Kit+                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104KA93D or TDK C1608X7R1H104K |
+| C2 | 1 | 0.1µF, 10V X7R ceramic capacitor (0402) Murata GRM155R71C104KA88D or KEMET C0402C104K8RACTU |
+| J1, J2 | 2 | 0.1in, 3-pin headers (through hole) |
+| J3, PWM_IN, RSNS, VIN, V5 | 5 | 0.1in, 2-pin headers (through hole) |
+| LED+, LED- | 2 | 0.1in, 1-pin headers (through hole) |
+| R1 | 1 | 0.56 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R56-F |
+| R2 | 1 | 0.82 Ω ±1%, 1/4W resistor (0805) Susumu RP2012T-R82-F |
+| U1 | 1 | High-output-current LED driver (16 TQFN-EP*) Maxim MAX16803ATE+ |
+| - | 1 | PCB: MAX16803 Evaluation Kit+ |
 
 ## Features
 
@@ -37,18 +37,18 @@ Figure 1. MAX16803 EV Kit Board
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16803EVKIT+ | EV Kit |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Susumu International USA               | 208-328-0307 | www.susumu-usa.com          |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Susumu International USA | 208-328-0307 | www.susumu-usa.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16803 when contacting these component suppliers.
 
@@ -128,12 +128,12 @@ Three-pin jumper J1 controls the EN pin of the MAX16803 and can enable or disabl
 
 Table 1. Jumper J1, J2, and J3 Functions
 
-| JUMPER   | SHUNT POSITION AND FUNCTION            | SHUNT POSITION AND FUNCTION            | SHUNT POSITION AND FUNCTION            |
-|----------|----------------------------------------|----------------------------------------|----------------------------------------|
-| JUMPER   | 1-2                                    | 2-3                                    | Open                                   |
-| J2       | U1 enabled                             | U1 disabled                            | -                                      |
-| J2       | 350mA                                  | 250mA                                  | 150mA                                  |
-| J3       | Closed: PWM disabled Open: PWM enabled | Closed: PWM disabled Open: PWM enabled | Closed: PWM disabled Open: PWM enabled |
+| JUMPER | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION |
+| - | - | - | - |
+| JUMPER | 1-2 | 2-3 | Open |
+| J2 | U1 enabled | U1 disabled | - |
+| J2 | 350mA | 250mA | 150mA |
+| J3 | Closed: PWM disabled Open: PWM enabled | Closed: PWM disabled Open: PWM enabled | Closed: PWM disabled Open: PWM enabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -159,10 +159,10 @@ Figure 5. MAX16803 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 8/06            | Initial release          | -               |
-|                 1 | 11/08           | Removed LED from EV kit. | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/06 | Initial release | - |
+| 1 | 11/08 | Removed LED from EV kit. | 1 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

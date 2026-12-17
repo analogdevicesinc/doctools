@@ -11,18 +11,18 @@ SPI is a trademark of Motorola, Inc.
 
 Windows is a registered trademark of Microsoft Corp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1, C6        |     2 | 1µF ± 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K    |
-| C2            |     1 | 0.047µF ± 10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A473K |
-| C3            |     1 | 0.1µF ± 10%, 100V X7R ceramic capacitor (1206) TDK C3216X7R2A104K   |
-| C4            |     1 | 0.22µF ± 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A224K   |
-| C7            |     1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K    |
-| D1            |     1 | 150mA, 100V Schottky barrier diode SOD123 Diodes Inc. BAT46W        |
-| D2, D3        |     2 | 200mA, 25V Schottky diodes SOT23 Fairchild BAT54C                   |
-| J1            |     1 | DB-25 male right-angle connector                                    |
-| J2            |     1 | 5-pin header                                                        |
-| JU2, JU3, JU4 |     3 | 2-pin headers                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 1µF ± 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K |
+| C2 | 1 | 0.047µF ± 10%, 100V X7R ceramic capacitor (0805) TDK C2012X7R2A473K |
+| C3 | 1 | 0.1µF ± 10%, 100V X7R ceramic capacitor (1206) TDK C3216X7R2A104K |
+| C4 | 1 | 0.22µF ± 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A224K |
+| C7 | 1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C104K |
+| D1 | 1 | 150mA, 100V Schottky barrier diode SOD123 Diodes Inc. BAT46W |
+| D2, D3 | 2 | 200mA, 25V Schottky diodes SOT23 Fairchild BAT54C |
+| J1 | 1 | DB-25 male right-angle connector |
+| J2 | 1 | 5-pin header |
+| JU2, JU3, JU4 | 3 | 2-pin headers |
 
 ## MXIM
 
@@ -43,29 +43,29 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE                   |
-|---------------|---------------|------------------------------|
-| MAX1932EVKIT  | 0°C to +70°C* | 12 Thi n QFN ( 4m m x 4m m ) |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1932EVKIT | 0°C to +70°C* | 12 Thi n QFN ( 4m m x 4m m ) |
 | MAX1932EVKIT+ | 0°C to +70°C* | 12 Thi n QFN ( 4m m x 4m m ) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| L1            |     1 | 100µH, 170mA inductor Sumida CMD4D13NP-101MC           |
-| N1            |     1 | 170mA, 100V N-channel MOSFET SOT23 Fairchild BSS123_NL |
-| R1            |     1 | 806 Ω ± 1% resistor (0805)                             |
-| R2            |     1 | 91k Ω ± 5% resistor (0805)                             |
-| R3, R9, R10   |     3 | 1M Ω ± 5% resistors (0603)                             |
-| R5            |     1 | 1M Ω ± 1% resistor (0805)                              |
-| R6            |     1 | 24.9k Ω ± 1% resistor (0805)                           |
-| R7            |     1 | 20k Ω ± 5% resistor (0603)                             |
-| R8            |     1 | 32.4k Ω ± 1% resistor (0805)                           |
-| R11           |     0 | Not installed, resistor (0603)                         |
-| U1            |     1 | MAX1932ETC+ 12-pin Thin QFN (4mm ✕ 4mm)                |
-| U2            |     1 | MAX1841EUB+ 10-pin µMAX ®                              |
-| -             |     3 | Shunts (JU2, JU3, JU4)                                 |
-| -             |     1 | PCB: MAX1932 Evaluation Kit                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 100µH, 170mA inductor Sumida CMD4D13NP-101MC |
+| N1 | 1 | 170mA, 100V N-channel MOSFET SOT23 Fairchild BSS123_NL |
+| R1 | 1 | 806 Ω ± 1% resistor (0805) |
+| R2 | 1 | 91k Ω ± 5% resistor (0805) |
+| R3, R9, R10 | 3 | 1M Ω ± 5% resistors (0603) |
+| R5 | 1 | 1M Ω ± 1% resistor (0805) |
+| R6 | 1 | 24.9k Ω ± 1% resistor (0805) |
+| R7 | 1 | 20k Ω ± 5% resistor (0603) |
+| R8 | 1 | 32.4k Ω ± 1% resistor (0805) |
+| R11 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | MAX1932ETC+ 12-pin Thin QFN (4mm ✕ 4mm) |
+| U2 | 1 | MAX1841EUB+ 10-pin µMAX ® |
+| - | 3 | Shunts (JU2, JU3, JU4) |
+| - | 1 | PCB: MAX1932 Evaluation Kit |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -79,12 +79,12 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Diodes Inc.             | 805-446-4800 | www.diodes.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| Sumida USA              | 847-545-6700 | www.sumida.com        |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
+| Sumida USA | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1932 when contacting these component suppliers.
 
@@ -182,21 +182,21 @@ The SPI/3-wire diagnostic screen allows you to send SPI or 3-wire commands, or m
 
 Table 1. Stand-Alone Mode
 
-| JUMPER   | SHUNT         | JUMPER FUNCTION                                      | EV KIT MODE                                            |
-|----------|---------------|------------------------------------------------------|--------------------------------------------------------|
-| JU1      | Cut open      | U2 level translator VCC pin isolated                 | U2 power disconnected                                  |
-| JU2      | Not installed | U2 level translator SCLK signal isolated from EV kit | Stand-alone, external controller connected to SCLK pad |
-| JU3      | Not installed | U2 level translator CS signal isolated from EV kit   | Stand-alone, external controller connected to CS pad   |
-| JU4      | Not installed | U2 level translator DIN signal isolated from EV kit  | Stand-alone, external controller connected to DIN pad  |
+| JUMPER | SHUNT | JUMPER FUNCTION | EV KIT MODE |
+| - | - | - | - |
+| JU1 | Cut open | U2 level translator VCC pin isolated | U2 power disconnected |
+| JU2 | Not installed | U2 level translator SCLK signal isolated from EV kit | Stand-alone, external controller connected to SCLK pad |
+| JU3 | Not installed | U2 level translator CS signal isolated from EV kit | Stand-alone, external controller connected to CS pad |
+| JU4 | Not installed | U2 level translator DIN signal isolated from EV kit | Stand-alone, external controller connected to DIN pad |
 
 Table 2. PC/Software Control Mode
 
-| JUMPER   | SHUNT     | JUMPER FUNCTION                           | EV KIT MODE                               |
-|----------|-----------|-------------------------------------------|-------------------------------------------|
-| JU1      | Shorted   | U2 level translator powered from VCC rail | U2 power connected                        |
-| JU2      | Installed | U2 level translator provides SCLK signal  | PC/software control through parallel port |
-| JU3      | Installed | U2 level translator provides CS signal    | PC/software control through parallel port |
-| JU4      | Installed | U2 level translator provides DIN signal   | PC/software control through parallel port |
+| JUMPER | SHUNT | JUMPER FUNCTION | EV KIT MODE |
+| - | - | - | - |
+| JU1 | Shorted | U2 level translator powered from VCC rail | U2 power connected |
+| JU2 | Installed | U2 level translator provides SCLK signal | PC/software control through parallel port |
+| JU3 | Installed | U2 level translator provides CS signal | PC/software control through parallel port |
+| JU4 | Installed | U2 level translator provides DIN signal | PC/software control through parallel port |
 
 The bit-banging SPI diagnostic utility transmits data using synchronous serial format (similar to Motorola's 68HC11 SPI interface). The SPI interface sends and receives data simultaneously on separate pins. Parallel port pin 2 drives the CLK\_P, pin 3 drives CS\_P, and pin 4 drives DIN\_P.
 

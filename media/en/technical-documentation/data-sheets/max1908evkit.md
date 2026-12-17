@@ -5,19 +5,19 @@ The MAX1908 evaluation kit (EV kit) is an accurate and efficient  multichemistry
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1908EVKIT | 0°C to +70°C | 28 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1908EVKIT | 0°C to +70°C | 28 QFN |
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                                                                      |
-|----------------------------|-------|------------------------------------------------------------------------------------------------------------------|
-| C1, C4                     |     2 | 22µF ± 20%, 25V X5R ceramic capacitors (2220) TDK C5750X5R1E226M                                                 |
-| C2, C3                     |     0 | Not installed (2220)                                                                                             |
-| C5, C6                     |     0 | Not installed, E size                                                                                            |
-| C7, C9, C12, C18, C19, C20 |     6 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K                          |
-| C8, C13, C14, C15, C17     |     0 | Not installed (0603)                                                                                             |
-| C10                        |     1 | 4.7µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K                                                |
-| C11, C23                   |     2 | 1µF ± 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K Taiyo Yuden JMK107BJ105KA TDK C1608X5R1A105K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 22µF ± 20%, 25V X5R ceramic capacitors (2220) TDK C5750X5R1E226M |
+| C2, C3 | 0 | Not installed (2220) |
+| C5, C6 | 0 | Not installed, E size |
+| C7, C9, C12, C18, C19, C20 | 6 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K TDK C1608X7R1E104K |
+| C8, C13, C14, C15, C17 | 0 | Not installed (0603) |
+| C10 | 1 | 4.7µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K |
+| C11, C23 | 2 | 1µF ± 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J105K Taiyo Yuden JMK107BJ105KA TDK C1608X5R1A105K |
 
 - ♦ Input Current Limiting
 - ♦ ±0.5% Battery-Voltage Set-Point Accuracy Using Internal Reference
@@ -32,13 +32,13 @@ The MAX1908 evaluation kit (EV kit) is an accurate and efficient  multichemistry
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                       |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C16           |     1 | 1µF ± 10%, 25V X7R ceramic capacitor (1206) Murata GRM31MR71E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K    |
-| C21, C22      |     2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K Taiyo Yuden UMK107B103KZ TDK C1608X7R1H103K |
-| D1            |     1 | Schottky diode, 10A, D-Pak Diodes Inc. MBRD1035CTL ON Semiconductor MBRD1035CTL                                   |
-| D2, D3        |     2 | Schottky diodes, 0.5A, 30V SOD-123 Diodes Inc. B0530W General Semiconductor MBR0530 ON Semiconductor MBR0530      |
-| D4            |     1 | Schottky diode, 1A, 40V, SMA Central Semiconductor CMSH1-40ML Diodes Inc. B130L                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C16 | 1 | 1µF ± 10%, 25V X7R ceramic capacitor (1206) Murata GRM31MR71E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K |
+| C21, C22 | 2 | 0.01µF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K Taiyo Yuden UMK107B103KZ TDK C1608X7R1H103K |
+| D1 | 1 | Schottky diode, 10A, D-Pak Diodes Inc. MBRD1035CTL ON Semiconductor MBRD1035CTL |
+| D2, D3 | 2 | Schottky diodes, 0.5A, 30V SOD-123 Diodes Inc. B0530W General Semiconductor MBR0530 ON Semiconductor MBR0530 |
+| D4 | 1 | Schottky diode, 1A, 40V, SMA Central Semiconductor CMSH1-40ML Diodes Inc. B130L |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -54,27 +54,27 @@ Maxim Integrated Products
 
 ## Component List (continued)
 
-| DESIGNATION                             |   QTY | DESCRIPTION                                                                                      |
-|-----------------------------------------|-------|--------------------------------------------------------------------------------------------------|
-| J1                                      |     1 | Smart battery header assembly, right angle, keyless, 5-position Tyco Electronics 787441-1        |
-| JU1                                     |     1 | 2-pin header                                                                                     |
-| JU2, JU3, JU5, JU6                      |     4 | 3-pin headers                                                                                    |
-| JU4                                     |     0 | Not installed                                                                                    |
-| L1                                      |     1 | 10µH, 4.4A inductor Sumida CDRH104R-100NC TOKO 919AS-100M                                        |
-| N1                                      |     1 | Dual, N-channel, 8-pin SO, MOSFET Fairchild FDS6912A                                             |
-| P1                                      |     0 | Not installed                                                                                    |
-| R1                                      |     1 | 0.01 Ω ± 1%, 0.5W sense resistor (2010) Vishay Dale WSL2010 0.010 1.0% IRC LRC-LR2010-01-R010-F  |
-| R2                                      |     1 | 0.015 Ω ± 1%, 0.5W sense resistor (2010) Vishay Dale WSL2010 0.015 1.0% IRC LRC-LR2010-01-R015-F |
-| R3-R6, R14, R15, R17-R20, R22, R23, R24 |     0 | Not installed (0603)                                                                             |
-| R7                                      |     1 | 590k Ω ± 1% resistor (0603)                                                                      |
-| R8                                      |     1 | 196k Ω ± 1% resistor (0603)                                                                      |
-| R9                                      |     1 | 4.7k Ω ± 5% resistor (0603)                                                                      |
-| R10, R11                                |     2 | 10k Ω ± 5% resistors (0603)                                                                      |
-| R12, R13                                |     2 | 50k Ω potentiometers (multiturn)                                                                 |
-| R16                                     |     1 | 33 Ω ± 5% resistor (0603)                                                                        |
-| R21                                     |     1 | 1M Ω ± 5% resistor (0603)                                                                        |
-| R25                                     |     1 | 10 Ω ±5% resistor (0603)                                                                         |
-| U1                                      |     1 | MAX1908ETI (28-pin QFN-EP)                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | Smart battery header assembly, right angle, keyless, 5-position Tyco Electronics 787441-1 |
+| JU1 | 1 | 2-pin header |
+| JU2, JU3, JU5, JU6 | 4 | 3-pin headers |
+| JU4 | 0 | Not installed |
+| L1 | 1 | 10µH, 4.4A inductor Sumida CDRH104R-100NC TOKO 919AS-100M |
+| N1 | 1 | Dual, N-channel, 8-pin SO, MOSFET Fairchild FDS6912A |
+| P1 | 0 | Not installed |
+| R1 | 1 | 0.01 Ω ± 1%, 0.5W sense resistor (2010) Vishay Dale WSL2010 0.010 1.0% IRC LRC-LR2010-01-R010-F |
+| R2 | 1 | 0.015 Ω ± 1%, 0.5W sense resistor (2010) Vishay Dale WSL2010 0.015 1.0% IRC LRC-LR2010-01-R015-F |
+| R3-R6, R14, R15, R17-R20, R22, R23, R24 | 0 | Not installed (0603) |
+| R7 | 1 | 590k Ω ± 1% resistor (0603) |
+| R8 | 1 | 196k Ω ± 1% resistor (0603) |
+| R9 | 1 | 4.7k Ω ± 5% resistor (0603) |
+| R10, R11 | 2 | 10k Ω ± 5% resistors (0603) |
+| R12, R13 | 2 | 50k Ω potentiometers (multiturn) |
+| R16 | 1 | 33 Ω ± 5% resistor (0603) |
+| R21 | 1 | 1M Ω ± 5% resistor (0603) |
+| R25 | 1 | 10 Ω ±5% resistor (0603) |
+| U1 | 1 | MAX1908ETI (28-pin QFN-EP) |
 
 ## Quick Start
 
@@ -186,39 +186,39 @@ Jumper JU4 is factory reserved.
 
 ## Table 1. Jumper Selection
 
-| JUMPER   | JUMPER POSITION                     | FUNCTION                                                                                                                                                                                        |
-|----------|-------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Open                                | Battery-voltage set point can be set between 4.0V and 4.4V times the number of cells. Resistors R5 and R6 must be installed.                                                                    |
-| JU1      | Closed*                             | VCTL = LDO. Battery-voltage set point set to 4.2V times the number of cells.                                                                                                                    |
-| JU2      | 1-2*                                | ICTL = LDO. Charging-current limit set to 3A.                                                                                                                                                   |
-| JU2      | 2-3                                 | ICTL connected to potentiometer R12. Charging-current limit can be adjusted between 0.156A (V ICTL = REFIN/32) and 5A (V ICTL = REFIN). Note: V ICTL < REFIN/32 places the MAX1908 in shutdown. |
-| JU3      | 1-2*                                | SHDN = high. MAX1908 enabled.                                                                                                                                                                   |
-| JU3      | 2-3                                 | SHDN = low. MAX1908 disabled.                                                                                                                                                                   |
-| JU3      | Open                                | Drive pad SHDN with an external signal.                                                                                                                                                         |
-| JU4      | Open                                | Factory reserved.                                                                                                                                                                               |
-| JU4      | Closed* (shorted by PC board trace) | Normal operation.                                                                                                                                                                               |
-| JU5      | 1-2                                 | CELL = REFIN, cell count = 4.                                                                                                                                                                   |
-| JU5      | 2-3*                                | CELL = GND, cell count = 2.                                                                                                                                                                     |
-| JU5      | Open                                | CELL = float, cell count = 3.                                                                                                                                                                   |
-| JU6      | 1-2                                 | ACOK connected to optional MOSFET circuit (P1, R22, and R23).                                                                                                                                   |
-| JU6      | 2-3*                                | ACOK connected to 1M Ω pullup resistor.                                                                                                                                                         |
+| JUMPER | JUMPER POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Open | Battery-voltage set point can be set between 4.0V and 4.4V times the number of cells. Resistors R5 and R6 must be installed. |
+| JU1 | Closed* | VCTL = LDO. Battery-voltage set point set to 4.2V times the number of cells. |
+| JU2 | 1-2* | ICTL = LDO. Charging-current limit set to 3A. |
+| JU2 | 2-3 | ICTL connected to potentiometer R12. Charging-current limit can be adjusted between 0.156A (V ICTL = REFIN/32) and 5A (V ICTL = REFIN). Note: V ICTL < REFIN/32 places the MAX1908 in shutdown. |
+| JU3 | 1-2* | SHDN = high. MAX1908 enabled. |
+| JU3 | 2-3 | SHDN = low. MAX1908 disabled. |
+| JU3 | Open | Drive pad SHDN with an external signal. |
+| JU4 | Open | Factory reserved. |
+| JU4 | Closed* (shorted by PC board trace) | Normal operation. |
+| JU5 | 1-2 | CELL = REFIN, cell count = 4. |
+| JU5 | 2-3* | CELL = GND, cell count = 2. |
+| JU5 | Open | CELL = float, cell count = 3. |
+| JU6 | 1-2 | ACOK connected to optional MOSFET circuit (P1, R22, and R23). |
+| JU6 | 2-3* | ACOK connected to 1M Ω pullup resistor. |
 
 ## Component Suppliers
 
-| SUPPLIER                          | PHONE        | FAX          | WEBSITE               |
-|-----------------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor             | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Inc.                       | 805-446-4800 | 805-381-3899 | www.diodes.com        |
-| Fairchild Semiconductor           | 888-522-5372 | -            | www.fairchildsemi.com |
-| General Semiconductor             | 760-804-9258 | 760-804-9259 | www.gensemi.com       |
-| International Resistive Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Murata                            | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| ON Semiconductor                  | 602-244-6600 | 602-244-4545 | www.onsemi.com        |
-| Sumida                            | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| Taiyo Yuden                       | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                               | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| TOKO                              | 847-297-0070 | 847-699-1194 | www.tokoam.com        |
-| Vishay Dale                       | 402-564-3131 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Inc. | 805-446-4800 | 805-381-3899 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | - | www.fairchildsemi.com |
+| General Semiconductor | 760-804-9258 | 760-804-9259 | www.gensemi.com |
+| International Resistive Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| ON Semiconductor | 602-244-6600 | 602-244-4545 | www.onsemi.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| TOKO | 847-297-0070 | 847-699-1194 | www.tokoam.com |
+| Vishay Dale | 402-564-3131 | 402-563-6296 | www.vishay.com |
 
 Note: Please indicate you are using the MAX1908 when contacting these manufacturers.
 

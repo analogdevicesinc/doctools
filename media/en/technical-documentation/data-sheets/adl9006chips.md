@@ -33,39 +33,39 @@ Figure 1.
 
 ## TABLE OF CONTENTS
 
-| Features.............................................................................................. 1   |
-|------------------------------------------------------------------------------------------------------------|
-| Applications ...................................................................................... 1      |
-| General Description......................................................................... 1             |
-| Functional Block Diagram.............................................................. 1                   |
-| Revision History ............................................................................... 2         |
-| Specifications .................................................................................... 3      |
-| 2 GHz to 14 GHz.......................................................................... 3                |
-| 14 GHz to 22 GHz........................................................................ 3                 |
-| 22 GHz to 28 GHz........................................................................ 4                 |
-| DCSpecifications ......................................................................... 4               |
-| Absolute Maximum Ratings ........................................................... 5                     |
-| Thermal Resistance...................................................................... 5                 |
-| Electronic Discharge (ESD) Ratings.......................................... 5                             |
-| ESD Caution.................................................................................. 5            |
+| Features.............................................................................................. 1 |
+| - |
+| Applications ...................................................................................... 1 |
+| General Description......................................................................... 1 |
+| Functional Block Diagram.............................................................. 1 |
+| Revision History ............................................................................... 2 |
+| Specifications .................................................................................... 3 |
+| 2 GHz to 14 GHz.......................................................................... 3 |
+| 14 GHz to 22 GHz........................................................................ 3 |
+| 22 GHz to 28 GHz........................................................................ 4 |
+| DCSpecifications ......................................................................... 4 |
+| Absolute Maximum Ratings ........................................................... 5 |
+| Thermal Resistance...................................................................... 5 |
+| Electronic Discharge (ESD) Ratings.......................................... 5 |
+| ESD Caution.................................................................................. 5 |
 
 ## REVISION HISTORY
 
 1/2021-Revision 0: Initial Version
 
-| Pin Configuration and Function Descriptions .............................6                                                                     |
-|------------------------------------------------------------------------------------------------------------------------------------------------|
-| Interface Schematics.....................................................................6                                                     |
-| Typical Performance Characteristics .............................................7                                                             |
-| Small Signal Response ..................................................................7                                                      |
-| Large Signal Response ............................................................... 10                                                       |
-| Theory of Operation...................................................................... 13                                                   |
-| Applications Information ............................................................. 14                                                      |
-| Typical Application Circuit...................................................... 14                                                           |
+| Pin Configuration and Function Descriptions .............................6 |
+| - |
+| Interface Schematics.....................................................................6 |
+| Typical Performance Characteristics .............................................7 |
+| Small Signal Response ..................................................................7 |
+| Large Signal Response ............................................................... 10 |
+| Theory of Operation...................................................................... 13 |
+| Applications Information ............................................................. 14 |
+| Typical Application Circuit...................................................... 14 |
 | Mounting and Bonding Techniques for Millimeterwave GaAs MMICs.............................................................................. 14 |
-| Assembly Diagram..................................................................... 15                                                       |
-| Outline Dimensions....................................................................... 16                                                   |
-| Ordering Guide .......................................................................... 16                                                   |
+| Assembly Diagram..................................................................... 15 |
+| Outline Dimensions....................................................................... 16 |
+| Ordering Guide .......................................................................... 16 |
 
 ## SPECIFICATIONS
 
@@ -75,20 +75,20 @@ VDD = 5 V, IDD = 55 mA, VGG2 = open, and TA = 25°C, unless otherwise noted.
 
 ## Table 1.
 
-| Parameter                       | Symbol   | Test Conditions/Comments                              |   Min |   Typ | Unit   |
-|---------------------------------|----------|-------------------------------------------------------|-------|-------|--------|
-| FREQUENCY RANGE                 |          |                                                       |     2 |       | GHz    |
-| GAIN                            | S21      |                                                       |    13 |    15 | dB     |
-| Gain Variation over Temperature |          |                                                       |       | 0.008 | dB/°C  |
-| RETURN LOSS                     |          |                                                       |       |       |        |
-| Input                           | S11      |                                                       |       |    15 | dB     |
-| Output                          | S22      |                                                       |       |    18 | dB     |
-| OUTPUT                          |          |                                                       |       |       |        |
-| Power for 1 dB Compression      | P1dB     |                                                       |       |    19 | dBm    |
-| Saturated Power                 | P SAT    |                                                       |    18 |    20 | dBm    |
-| Third-Order Intercept           | IP3      | Measurement taken at output power(P OUT )pertone=0dBm |       |    24 | dBm    |
-| Second-Order Intercept          | IP2      | Measurement taken at P OUT per tone=0dBm              |       |    24 | dBm    |
-| NOISE FIGURE                    |          |                                                       |       |   2.2 | dB     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Unit |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE |  |  | 2 |  | GHz |
+| GAIN | S21 |  | 13 | 15 | dB |
+| Gain Variation over Temperature |  |  |  | 0.008 | dB/°C |
+| RETURN LOSS |  |  |  |  |  |
+| Input | S11 |  |  | 15 | dB |
+| Output | S22 |  |  | 18 | dB |
+| OUTPUT |  |  |  |  |  |
+| Power for 1 dB Compression | P1dB |  |  | 19 | dBm |
+| Saturated Power | P SAT |  | 18 | 20 | dBm |
+| Third-Order Intercept | IP3 | Measurement taken at output power(P OUT )pertone=0dBm |  | 24 | dBm |
+| Second-Order Intercept | IP2 | Measurement taken at P OUT per tone=0dBm |  | 24 | dBm |
+| NOISE FIGURE |  |  |  | 2.2 | dB |
 
 ## 14 GHz TO 22 GHz
 
@@ -96,20 +96,20 @@ VDD = 5 V, IDD = 55 mA, VGG2 = open, and TA = 25°C, unless otherwise noted.
 
 ## Table 2.
 
-| Parameter                       | Symbol   | Test Conditions/Comments                 |   Min |   Typ |   Max | Unit   |
-|---------------------------------|----------|------------------------------------------|-------|-------|-------|--------|
-| FREQUENCY RANGE                 |          |                                          |    14 |       |    22 | GHz    |
-| GAIN                            | S21      |                                          |  13.5 |  15.5 |       | dB     |
-| Gain Variation over Temperature |          |                                          |       | 0.013 |       | dB/°C  |
-| RETURN LOSS                     |          |                                          |       |       |       |        |
-| Input                           | S11      |                                          |       |    20 |       | dB     |
-| Output                          | S22      |                                          |       |    25 |       | dB     |
-| OUTPUT                          |          |                                          |       |       |       |        |
-| Power for 1 dB Compression      | P1dB     |                                          |       |    17 |       | dBm    |
-| Saturated Power                 | P SAT    |                                          |  15.5 |    18 |       | dBm    |
-| Third-Order Intercept           | IP3      | Measurement taken at P OUT per tone=0dBm |       |    21 |       | dBm    |
-| Second-Order Intercept          | IP2      | Measurement taken at P OUT per tone=0dBm |       |    30 |       | dBm    |
-| NOISE FIGURE                    |          |                                          |       |   2.5 |       | dB     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  |  | 14 |  | 22 | GHz |
+| GAIN | S21 |  | 13.5 | 15.5 |  | dB |
+| Gain Variation over Temperature |  |  |  | 0.013 |  | dB/°C |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input | S11 |  |  | 20 |  | dB |
+| Output | S22 |  |  | 25 |  | dB |
+| OUTPUT |  |  |  |  |  |  |
+| Power for 1 dB Compression | P1dB |  |  | 17 |  | dBm |
+| Saturated Power | P SAT |  | 15.5 | 18 |  | dBm |
+| Third-Order Intercept | IP3 | Measurement taken at P OUT per tone=0dBm |  | 21 |  | dBm |
+| Second-Order Intercept | IP2 | Measurement taken at P OUT per tone=0dBm |  | 30 |  | dBm |
+| NOISE FIGURE |  |  |  | 2.5 |  | dB |
 
 ## [ADL9006CHIPS](https://www.analog.com/ADL9006?doc=ADL9006CHIPS.pdf)
 
@@ -119,43 +119,43 @@ VDD = 5 V, IDD = 55 mA, VGG2 = open, and TA = 25°C, unless otherwise noted.
 
 ## Table 3.
 
-| Parameter                       | Symbol   | Test Conditions/Comments                 |   Min |   Typ |   Max | Unit   |
-|---------------------------------|----------|------------------------------------------|-------|-------|-------|--------|
-| FREQUENCY RANGE                 |          |                                          |    22 |       |    28 | GHz    |
-| GAIN                            | S21      |                                          |  12.5 |    15 |       | dB     |
-| Gain Variation over Temperature |          |                                          |       | 0.018 |       | dB/°C  |
-| RETURN LOSS                     |          |                                          |       |       |       |        |
-| Input                           | S11      |                                          |       |    18 |       | dB     |
-| Output                          | S22      |                                          |       |    20 |       | dB     |
-| OUTPUT                          |          |                                          |       |       |       |        |
-| Saturated Power                 | P SAT    |                                          |    15 |    17 |       | dBm    |
-| Third-Order Intercept           | IP3      | Measurement taken at P OUT per tone=0dBm |       |  16.5 |       | dBm    |
-| Second-Order Intercept          | IP2      | Measurement taken at P OUT per tone=0dBm |       |    36 |       | dBm    |
-| NOISE FIGURE                    |          |                                          |       |     4 |       | dB     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  |  | 22 |  | 28 | GHz |
+| GAIN | S21 |  | 12.5 | 15 |  | dB |
+| Gain Variation over Temperature |  |  |  | 0.018 |  | dB/°C |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input | S11 |  |  | 18 |  | dB |
+| Output | S22 |  |  | 20 |  | dB |
+| OUTPUT |  |  |  |  |  |  |
+| Saturated Power | P SAT |  | 15 | 17 |  | dBm |
+| Third-Order Intercept | IP3 | Measurement taken at P OUT per tone=0dBm |  | 16.5 |  | dBm |
+| Second-Order Intercept | IP2 | Measurement taken at P OUT per tone=0dBm |  | 36 |  | dBm |
+| NOISE FIGURE |  |  |  | 4 |  | dB |
 
 ## DC SPECIFICATIONS
 
 ## Table 4.
 
-| Parameter            | Symbol   | Test Conditions/Comments          |   Min |   Typ |   Max | Unit   |
-|----------------------|----------|-----------------------------------|-------|-------|-------|--------|
-| TOTAL SUPPLY CURRENT | I DD     | V DD = 5 V                        |       |    55 |       | mA     |
-| POWER SUPPLY VOLTAGE | V DD     |                                   |     4 |     5 |     7 | V      |
-| V GG 2               | V GG 2   | V GG 2 = open (nominal condition) |  -2.0 |       |  +2.6 | V      |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| TOTAL SUPPLY CURRENT | I DD | V DD = 5 V |  | 55 |  | mA |
+| POWER SUPPLY VOLTAGE | V DD |  | 4 | 5 | 7 | V |
+| V GG 2 | V GG 2 | V GG 2 = open (nominal condition) | -2.0 |  | +2.6 | V |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 5.                                                                                     |                  |
-|----------------------------------------------------------------------------------------------|------------------|
-| Drain Bias Voltage                                                                           | 8 V              |
-| Gate Control (V GG 2)                                                                        | -2.6 V to +3.6 V |
-| RFIN                                                                                         | 20dBm            |
-| Continuous Power Dissipation (P DISS ) at T DIE BOTTOM = 85°C (Derate 22.1 mW/°C above 85°C) | 1.72W            |
-| Temperature                                                                                  |                  |
-| Storage Range                                                                                | -65°C to +150°C  |
-| Operating Range (Die Bottom)                                                                 | -55°C to +85°C   |
-| Channel to Maintain 1,000,000 Hour Meant Time to Failure (MTTF)                              | 175              |
-| Nominal Channel (T A = 85°C, V DD = 5 V)                                                     | 97.43            |
+| Table 5. |  |
+| - | - |
+| Drain Bias Voltage | 8 V |
+| Gate Control (V GG 2) | -2.6 V to +3.6 V |
+| RFIN | 20dBm |
+| Continuous Power Dissipation (P DISS ) at T DIE BOTTOM = 85°C (Derate 22.1 mW/°C above 85°C) | 1.72W |
+| Temperature |  |
+| Storage Range | -65°C to +150°C |
+| Operating Range (Die Bottom) | -55°C to +85°C |
+| Channel to Maintain 1,000,000 Hour Meant Time to Failure (MTTF) | 175 |
+| Nominal Channel (T A = 85°C, V DD = 5 V) | 97.43 |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -167,9 +167,9 @@ Thermal performance is directly linked to system design and operating environmen
 
 ## Table 6. Thermal Resistance
 
-| Package   |   θ JC 1 | Unit   |
-|-----------|----------|--------|
-| C-10-8    |     45.2 | °C/W   |
+| Package | θ JC 1 | Unit |
+| - | - | - |
+| C-10-8 | 45.2 | °C/W |
 
 1  θJC was determined by simulation under the following conditions: the heat transfer is due solely to the thermal conduction from the channel, to the die bottom, and the die bottom is held constant at the operating temperature of 85°C.
 
@@ -181,10 +181,10 @@ Human body model (HBM) per ANSI/ESD A/JEDEC JS-001.
 
 ## ESD Ratings for ADL9006CHIPS
 
-| Table 7. ADL9006CHIPS, 10-Pad Bare Die (CHIP)   | Table 7. ADL9006CHIPS, 10-Pad Bare Die (CHIP)   | Table 7. ADL9006CHIPS, 10-Pad Bare Die (CHIP)   |
-|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|
-| ESD Model                                       | Withstand Threshold (V)                         | Class                                           |
-| HBM                                             | 500                                             | 1B                                              |
+| Table 7. ADL9006CHIPS, 10-Pad Bare Die (CHIP) | Table 7. ADL9006CHIPS, 10-Pad Bare Die (CHIP) | Table 7. ADL9006CHIPS, 10-Pad Bare Die (CHIP) |
+| - | - | - |
+| ESD Model | Withstand Threshold (V) | Class |
+| HBM | 500 | 1B |
 
 ## ESD CAUTION
 
@@ -202,15 +202,15 @@ Figure 2. Pad Configuration
 
 Table 8. Pad Function Descriptions
 
-| Pad No.       | Mnemonic   | Description                                                                                                                                                                                                                                                                                                             |
-|---------------|------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 3, 6, 8, 9 | GND        | Ground. The GNDpads are connected to the die bottom using thru die vias. See the assembly diagram for proper bonding (see Figure 42). See Figure 5 for the interface schematic.                                                                                                                                         |
-| 2             | RFIN       | RF Input. RFIN is ac-coupled and matched to 50Ω. See Figure 3 for the interface schematic.                                                                                                                                                                                                                              |
-| 4             | V GG 2     | Gain Control. V GG 2 is dc-coupled and accomplishes gain control by reducing the internal voltage and by becoming more negative. Attach bypass capacitors to V GG 2 as shown in the assembly diagram (see Figure 42). Under normal operating conditions, V GG 2 is left open. See Figure 4 for the interface schematic. |
-| 5             | V DD       | Power Supply Voltage for the Amplifier. Connect a dc bias to provide quiescient drain current (I DQ ). See Figure 6 for the interface schematic.                                                                                                                                                                        |
-| 7             | RFOUT      | RF Output.RFOUTis ac-coupledandmatchedto50Ω.SeeFigure 7 for the interface schematic.                                                                                                                                                                                                                                    |
-| 10            | NC         | NoConnect. See the assembly diagram, Figure 42, for proper bonding.                                                                                                                                                                                                                                                     |
-| Die Bottom    | GND        | Die bottom must be connected to RF and dc ground. See Figure 5 for the interface schematic.                                                                                                                                                                                                                             |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1, 3, 6, 8, 9 | GND | Ground. The GNDpads are connected to the die bottom using thru die vias. See the assembly diagram for proper bonding (see Figure 42). See Figure 5 for the interface schematic. |
+| 2 | RFIN | RF Input. RFIN is ac-coupled and matched to 50Ω. See Figure 3 for the interface schematic. |
+| 4 | V GG 2 | Gain Control. V GG 2 is dc-coupled and accomplishes gain control by reducing the internal voltage and by becoming more negative. Attach bypass capacitors to V GG 2 as shown in the assembly diagram (see Figure 42). Under normal operating conditions, V GG 2 is left open. See Figure 4 for the interface schematic. |
+| 5 | V DD | Power Supply Voltage for the Amplifier. Connect a dc bias to provide quiescient drain current (I DQ ). See Figure 6 for the interface schematic. |
+| 7 | RFOUT | RF Output.RFOUTis ac-coupledandmatchedto50Ω.SeeFigure 7 for the interface schematic. |
+| 10 | NC | NoConnect. See the assembly diagram, Figure 42, for proper bonding. |
+| Die Bottom | GND | Die bottom must be connected to RF and dc ground. See Figure 5 for the interface schematic. |
 
 ## INTERFACE SCHEMATICS
 
@@ -430,10 +430,10 @@ Figure 43. 10-Pad Bare Die [CHIP] (C-10-8)
 
 Dimensions shown in millimeter
 
-| Model 1, 2   | Temperature Range   | Package Description    | Package Option   |
-|--------------|---------------------|------------------------|------------------|
-| ADL9006CHIPS | -55°C to +85°C      | 10-Pad Bare Die [CHIP] | C-10-8           |
-| ADL9006C-KIT | -55°C to +85°C      | 10-Pad Bare Die [CHIP] | C-10-8           |
+| Model 1, 2 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADL9006CHIPS | -55°C to +85°C | 10-Pad Bare Die [CHIP] | C-10-8 |
+| ADL9006C-KIT | -55°C to +85°C | 10-Pad Bare Die [CHIP] | C-10-8 |
 
 ## ORDERING GUIDE
 

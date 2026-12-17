@@ -7,20 +7,20 @@ The MAX2140 evaluation kit (EV kit) simplifies evaluation of the MAX2140 complet
 
 ## Component List
 
-| DESIGNATION                                              |   QTY | DESCRIPTION                                                             |
-|----------------------------------------------------------|-------|-------------------------------------------------------------------------|
-| +5V, -5V, GND                                            |     3 | 2-pin headers Digi-Key 1 x 2 header S1012-36-ND                         |
-| ADR1, ADR2, JU1, VCC                                     |     4 | Jumper blocks using 3-pin SIP headers Digi-Key 1 x 3 header S1012-36-ND |
-| C1, C2, C7, C27                                          |     4 | Open                                                                    |
-| C3, C4                                                   |     2 | 6.8pF ±0.25pF 0402 capacitors Murata GRP1555C1H6R8C                     |
-| C5, C6                                                   |     2 | 47pF ±5% 0603 capacitors Murata GRM1885C1H470J                          |
-| C8, C10                                                  |     2 | 10µF tantalum capacitors AVX TAJR106K006                                |
-| C9, C11, C12, C14-C18, C32, C40, C41, C53, C76, C83, C84 |    15 | 0.1µF ±10% 0603 capacitors Murata GRM188R71C104K                        |
-| C13, C19                                                 |     2 | Open, capacitors                                                        |
-| C20, C23, C26, C31, C52                                  |     5 | 100pF ±5% 0603 capacitors Murata GRM1885C1H101J                         |
-| C21, C22, C42                                            |     3 | Open, capacitors                                                        |
-| C24                                                      |     1 | 1000pF ±10% 0603 capacitor Taiyo Yuden UMK107B102KZ-B                   |
-| C25, C33-C35, C37, C38, C43, C45, C46, C48, C49, C51     |    12 | 0.01µF ±10% 0603 capacitors Taiyo Yuden UMK107B103KZ-B                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| +5V, -5V, GND | 3 | 2-pin headers Digi-Key 1 x 2 header S1012-36-ND |
+| ADR1, ADR2, JU1, VCC | 4 | Jumper blocks using 3-pin SIP headers Digi-Key 1 x 3 header S1012-36-ND |
+| C1, C2, C7, C27 | 4 | Open |
+| C3, C4 | 2 | 6.8pF ±0.25pF 0402 capacitors Murata GRP1555C1H6R8C |
+| C5, C6 | 2 | 47pF ±5% 0603 capacitors Murata GRM1885C1H470J |
+| C8, C10 | 2 | 10µF tantalum capacitors AVX TAJR106K006 |
+| C9, C11, C12, C14-C18, C32, C40, C41, C53, C76, C83, C84 | 15 | 0.1µF ±10% 0603 capacitors Murata GRM188R71C104K |
+| C13, C19 | 2 | Open, capacitors |
+| C20, C23, C26, C31, C52 | 5 | 100pF ±5% 0603 capacitors Murata GRM1885C1H101J |
+| C21, C22, C42 | 3 | Open, capacitors |
+| C24 | 1 | 1000pF ±10% 0603 capacitor Taiyo Yuden UMK107B102KZ-B |
+| C25, C33-C35, C37, C38, C43, C45, C46, C48, C49, C51 | 12 | 0.01µF ±10% 0603 capacitors Taiyo Yuden UMK107B103KZ-B |
 
 ## Features
 
@@ -32,24 +32,24 @@ The MAX2140 evaluation kit (EV kit) simplifies evaluation of the MAX2140 complet
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2140EVKIT | EV Kit |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                 |
-|-------------------------|-------|-------------------------------------------------------------|
-| C28, C29                |     2 | 3.9pF ±0.25pF 0603 capacitors Murata GRM1885C1H3R9C         |
-| C30                     |     1 | 0.22µF ±10% 0603 capacitor Murata                           |
-| C47, C50                |     2 | 2.2µF ±10% 0603 capacitors Murata                           |
-| C56, C57                |     2 | 3.9pF ±0.25pF 0603 capacitors Murata GRM1885C1H6R8D         |
-| C59                     |     1 | 100pF ±5% 0603 capacitor Murata GRM1885C1H101J              |
-| C60, C61                |     2 | 47pF ±5% 0402 capacitors Murata GRP1555C1H470J              |
-| C62                     |     1 | 22pF ±1pF 0603 capacitor Murata                             |
-| C63, C69, C79, C81, C82 |     5 | 330pF ±5% 0603 capacitors Murata GRM1885C1H331J             |
-| C73                     |     1 | 0.01µF ±10% 0805 capacitor Taiyo Yuden UMK212B103KQ-B       |
-| C75                     |     1 | 1.0µF ±20% 1206 capacitor Murata GRM31MR71C105MA01L         |
-| I, Q                    |     2 | 50Ω BNC PC board receptacles (jacks) Amphenol 31-5239-52RFX |
-| J1                      |     1 | DB25 M PC board CONN HD-20 SERIES 747238-4                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C28, C29 | 2 | 3.9pF ±0.25pF 0603 capacitors Murata GRM1885C1H3R9C |
+| C30 | 1 | 0.22µF ±10% 0603 capacitor Murata |
+| C47, C50 | 2 | 2.2µF ±10% 0603 capacitors Murata |
+| C56, C57 | 2 | 3.9pF ±0.25pF 0603 capacitors Murata GRM1885C1H6R8D |
+| C59 | 1 | 100pF ±5% 0603 capacitor Murata GRM1885C1H101J |
+| C60, C61 | 2 | 47pF ±5% 0402 capacitors Murata GRP1555C1H470J |
+| C62 | 1 | 22pF ±1pF 0603 capacitor Murata |
+| C63, C69, C79, C81, C82 | 5 | 330pF ±5% 0603 capacitors Murata GRM1885C1H331J |
+| C73 | 1 | 0.01µF ±10% 0805 capacitor Taiyo Yuden UMK212B103KQ-B |
+| C75 | 1 | 1.0µF ±20% 1206 capacitor Murata GRM31MR71C105MA01L |
+| I, Q | 2 | 50Ω BNC PC board receptacles (jacks) Amphenol 31-5239-52RFX |
+| J1 | 1 | DB25 M PC board CONN HD-20 SERIES 747238-4 |
 
 <!-- image -->
 
@@ -57,49 +57,49 @@ Evaluates: MAX2140
 
 ## Component List (continued)
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                                               |
-|--------------------------------------------|-------|---------------------------------------------------------------------------|
-| JRFIN, PWM, REFIN, REF_TEST, SAWIN, SAWOUT |     6 | SMAend launch jack receptacles 0.062in Johnson 142-0701-801               |
-| L1                                         |     1 | Open                                                                      |
-| L4, L7, L9, L10                            |     4 | 56nH ±5% 0603 inductors Murata LQW18AN56NJ00D                             |
-| L5, L6                                     |     2 | 68nH ±5% 0603 inductors Murata LQG18HN68NJ00                              |
-| L8                                         |     1 | 33nH ±5% 0603 inductor Murata LQW18AN33NJ00D                              |
-| L11                                        |     1 | 22nH ±5% inductor 0603CS-22NXJBC                                          |
-| L12                                        |     1 | 33nH, 25 0402 inductor Murata LQP15MN33NG00                               |
-| L13                                        |     1 | Open                                                                      |
-| LOCK, RFAGC, VINANT, VOUTANT               |     4 | Jumper blocks, 2-pin two 0.1in spacing 1 x 2 headers Digi-Key S1012-36-nd |
-| R1                                         |     1 | 0Ω 0603 resistor                                                          |
-| R4, R12, R15, R20                          |     4 | 51.1Ω 0603 resistors                                                      |
-| R8, R9                                     |     2 | Open, resistors                                                           |
-| R25, R26, R32, R33, R39                    |     5 | 100Ω 0603 resistors                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JRFIN, PWM, REFIN, REF_TEST, SAWIN, SAWOUT | 6 | SMAend launch jack receptacles 0.062in Johnson 142-0701-801 |
+| L1 | 1 | Open |
+| L4, L7, L9, L10 | 4 | 56nH ±5% 0603 inductors Murata LQW18AN56NJ00D |
+| L5, L6 | 2 | 68nH ±5% 0603 inductors Murata LQG18HN68NJ00 |
+| L8 | 1 | 33nH ±5% 0603 inductor Murata LQW18AN33NJ00D |
+| L11 | 1 | 22nH ±5% inductor 0603CS-22NXJBC |
+| L12 | 1 | 33nH, 25 0402 inductor Murata LQP15MN33NG00 |
+| L13 | 1 | Open |
+| LOCK, RFAGC, VINANT, VOUTANT | 4 | Jumper blocks, 2-pin two 0.1in spacing 1 x 2 headers Digi-Key S1012-36-nd |
+| R1 | 1 | 0Ω 0603 resistor |
+| R4, R12, R15, R20 | 4 | 51.1Ω 0603 resistors |
+| R8, R9 | 2 | Open, resistors |
+| R25, R26, R32, R33, R39 | 5 | 100Ω 0603 resistors |
 
 ## Component Suppliers
 
-| SUPPLIER          | WEBSITE                |
-|-------------------|------------------------|
-| Amphenol RF       | www.amphenolrf.com     |
-| AVX North America | www.avx.com            |
-| Digi-Key Corp.    | www.digikey.com        |
-| Murata Americas   | www.murataamericas.com |
-| Taiyo Yuden       | www.t-yuden.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Amphenol RF | www.amphenolrf.com |
+| AVX North America | www.avx.com |
+| Digi-Key Corp. | www.digikey.com |
+| Murata Americas | www.murataamericas.com |
+| Taiyo Yuden | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX2140 when contacting these component suppliers.
 
 Evaluates: MAX2140
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                      |
-|--------------------|-------|------------------------------------------------------------------|
-| R30, R31, R40, R41 |     4 | 5.1kΩ 0603 resistors                                             |
-| TCL, TDA, TGND     |     3 | Jumper blocks, 2-pin 0.1in spacing Digi-Key 5000K-ND             |
-| U1                 |     1 | Maxim MAX2140ETH                                                 |
-| U2, U3             |     2 | Differential to single-ended line receivers Maxim MAX4444ESE     |
-| U4                 |     1 | 259.861MHz saw filter RF Monolithics, Inc. SF2025B               |
-| U5                 |     1 | Low-dropout linear regulator Maxim MAX8877EUK28                  |
-| U6                 |     1 | Buffer/line driver Texas Instruments SN74LVTH244ADBR             |
-| U7                 |     1 | 2338.755MHz multilayer chip bandpass filter TOKO LTF3216BU-F2R3B |
-| U8                 |     1 | Closed-loop buffer Maxim MAX4178EUK-T                            |
-| Y2                 |     1 | 23.92MHz crystal Epson Q24FA23H0000701                           |
-| -                  |     1 | PCB: MAX2140 EVALUATION KIT                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R30, R31, R40, R41 | 4 | 5.1kΩ 0603 resistors |
+| TCL, TDA, TGND | 3 | Jumper blocks, 2-pin 0.1in spacing Digi-Key 5000K-ND |
+| U1 | 1 | Maxim MAX2140ETH |
+| U2, U3 | 2 | Differential to single-ended line receivers Maxim MAX4444ESE |
+| U4 | 1 | 259.861MHz saw filter RF Monolithics, Inc. SF2025B |
+| U5 | 1 | Low-dropout linear regulator Maxim MAX8877EUK28 |
+| U6 | 1 | Buffer/line driver Texas Instruments SN74LVTH244ADBR |
+| U7 | 1 | 2338.755MHz multilayer chip bandpass filter TOKO LTF3216BU-F2R3B |
+| U8 | 1 | Closed-loop buffer Maxim MAX4178EUK-T |
+| Y2 | 1 | 23.92MHz crystal Epson Q24FA23H0000701 |
+| - | 1 | PCB: MAX2140 EVALUATION KIT |
 
 │
 
@@ -190,10 +190,10 @@ Figure 7. MAX2140 EV Kit PCB Layout-Secondary Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                 | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------|-----------------|
-|                 0 | 1/04            | Initial release             | -               |
-|                 1 | 11/14           | Updated Quick Start section | 2, 3            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/04 | Initial release | - |
+| 1 | 11/14 | Updated Quick Start section | 2, 3 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

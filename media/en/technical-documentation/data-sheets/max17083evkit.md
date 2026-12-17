@@ -7,15 +7,15 @@ The MAX17083 evaluation kit (EV kit) is a fully assembled and tested PCB that de
 
 The MAX17083 EV kit provides a 1.1V output voltage from a 2.4V to 5.5V input range. It delivers up to 5A output current while achieving greater than 90% efficiency. Programmed through jumper JU4, the EV kit operates at 1MHz switching frequency and has superior line- and load-transient response. The EV kit also allows the evaluation of other adjustable output voltages from 0.75V to 2.7V, by varying the SET pin and changing resistors R3 and R4.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K TDK C2012X5R0J106M    |
-| C3, C5        |     2 | 1µF ±10%, 6.3V X7R ceramic capacitors (0402) Murata GRM155R61A105K TDK C1005X5R0J105M    |
-| C4, C6        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) TDK C1005X5R1C104K Murata GRM155R71C104K   |
-| C7            |     1 | Not installed, POSCAP (D Case)                                                           |
-| C8            |     0 | 0.1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM319R71H104K TDK C3216X7R1H104K    |
-| C9            |     0 | Not installed, ceramic capacitor (0402)                                                  |
-| C20           |     1 | 220µF, 6m Ω , 2V ESR POSCAP (D Case) SANYO 2TPF220M6 Panasonic EEFSD0E221R (7m Ω , 2.5V) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ±10%, 10V X5R ceramic capacitors (0805) Murata GRM21BR61A106K TDK C2012X5R0J106M |
+| C3, C5 | 2 | 1µF ±10%, 6.3V X7R ceramic capacitors (0402) Murata GRM155R61A105K TDK C1005X5R0J105M |
+| C4, C6 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) TDK C1005X5R1C104K Murata GRM155R71C104K |
+| C7 | 1 | Not installed, POSCAP (D Case) |
+| C8 | 0 | 0.1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM319R71H104K TDK C3216X7R1H104K |
+| C9 | 0 | Not installed, ceramic capacitor (0402) |
+| C20 | 1 | 220µF, 6m Ω , 2V ESR POSCAP (D Case) SANYO 2TPF220M6 Panasonic EEFSD0E221R (7m Ω , 2.5V) |
 
 Features
 
@@ -34,26 +34,26 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17083EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| D1            |     1 | Green surface-mount LED (0805)                                                                 |
-| EN, POK       |     2 | Test points                                                                                    |
-| JU1, JU2      |     2 | 2-pin headers                                                                                  |
-| JU3, JU4      |     2 | 4-pin headers                                                                                  |
-| L1            |     1 | 1.0µH, 6.8A, 14.2m Ω inductor (5.8mm x 6.2mm x 3.0mm) TOKO FDV0530-1R0M NEC TOKIN MPLC0525L1R0 |
-| R1            |     1 | 100k Ω ±5% resistor (0603)                                                                     |
-| R2            |     1 | 1k Ω ±5% resistor (0603)                                                                       |
-| R3            |     1 | 0 Ω resistor (0402)                                                                            |
-| R4, R9        |     0 | Not installed, resistors (0402); R4 is open; R9 is short (PCB trace)                           |
-| U1            |     1 | 5A step-down regulator (24 TQFN) Maxim MAX17083ETG+                                            |
-| -             |     4 | Shunts                                                                                         |
-| -             |     1 | PCB: MAX17083 EVALUATION KIT+                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | Green surface-mount LED (0805) |
+| EN, POK | 2 | Test points |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3, JU4 | 2 | 4-pin headers |
+| L1 | 1 | 1.0µH, 6.8A, 14.2m Ω inductor (5.8mm x 6.2mm x 3.0mm) TOKO FDV0530-1R0M NEC TOKIN MPLC0525L1R0 |
+| R1 | 1 | 100k Ω ±5% resistor (0603) |
+| R2 | 1 | 1k Ω ±5% resistor (0603) |
+| R3 | 1 | 0 Ω resistor (0402) |
+| R4, R9 | 0 | Not installed, resistors (0402); R4 is open; R9 is short (PCB trace) |
+| U1 | 1 | 5A step-down regulator (24 TQFN) Maxim MAX17083ETG+ |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX17083 EVALUATION KIT+ |
 
 1
 
@@ -74,14 +74,14 @@ The MAX17083 EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| NEC TOKIN America, Inc.                | 408-324-1790 | www.nec-tokinamerica.com    |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| NEC TOKIN America, Inc. | 408-324-1790 | www.nec-tokinamerica.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX17083 when contacting these component suppliers.
 
@@ -111,17 +111,17 @@ The MAX17083 EV kit features a 2-pin jumper (JU2) that selects the shutdown cont
 
 Table 1. Jumper JU1 Functions
 
-| JUMPER POSITION   | VCC PIN                                  | VIN/VCC RANGE                        |
-|-------------------|------------------------------------------|--------------------------------------|
-| Installed         | Connected to VIN through R9              | VIN = 4.5 to 5.5V; VCC = VIN         |
-| Not installed*    | User-provided power at VCC and PGND pads | VIN = 2.4 to 5.5V; VCC = 4.5 to 5.5V |
+| JUMPER POSITION | VCC PIN | VIN/VCC RANGE |
+| - | - | - |
+| Installed | Connected to VIN through R9 | VIN = 4.5 to 5.5V; VCC = VIN |
+| Not installed* | User-provided power at VCC and PGND pads | VIN = 2.4 to 5.5V; VCC = 4.5 to 5.5V |
 
 Table 2. Jumper JU2 Functions
 
-| JUMPER POSITION   | EN PIN                | REGULATOR OUTPUT   |
-|-------------------|-----------------------|--------------------|
-| Installed*        | Connected to VCC      | Enabled            |
-| Not installed     | Pulled low through R1 | Disabled           |
+| JUMPER POSITION | EN PIN | REGULATOR OUTPUT |
+| - | - | - |
+| Installed* | Connected to VCC | Enabled |
+| Not installed | Pulled low through R1 | Disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -151,21 +151,21 @@ where VFB = 0.75V. Note that jumper JU3 must be set to pins 1-4 (SET = GND) for 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| JUMPER POSITION   | SET PIN   |   FB REGULATION VOLTAGE (V) |
-|-------------------|-----------|-----------------------------|
-| 1-2*              | REF       |                         1.1 |
-| 1-3               | VCC       |                         1.8 |
-| 1-4               | GND       |                        0.75 |
-| Not installed     | OPEN      |                         1.5 |
+| JUMPER POSITION | SET PIN | FB REGULATION VOLTAGE (V) |
+| - | - | - |
+| 1-2* | REF | 1.1 |
+| 1-3 | VCC | 1.8 |
+| 1-4 | GND | 0.75 |
+| Not installed | OPEN | 1.5 |
 
 ## Table 4. Jumper JU4 Functions
 
-| JUMPER POSITION   | FREQ PIN   | FREQUENCY   |
-|-------------------|------------|-------------|
-| 1-2               | REF        | 750kHz      |
-| 1-3               | VCC        | 1.5MHz      |
-| 1-4               | GND        | 500kHz      |
-| Not installed*    | Open       | 1MHz        |
+| JUMPER POSITION | FREQ PIN | FREQUENCY |
+| - | - | - |
+| 1-2 | REF | 750kHz |
+| 1-3 | VCC | 1.5MHz |
+| 1-4 | GND | 500kHz |
+| Not installed* | Open | 1MHz |
 
 ## MAX17083 Evaluation Kit
 

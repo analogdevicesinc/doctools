@@ -7,14 +7,14 @@ The MAX9756 features an automatic level control (ALC) on the speaker amplifiers,
 
 The MAX9756 evaluation kit can be used to evaluate the features of the MAX9757 and MAX9758 only. A replacement of the MAX9757/MAX9758 IC is not possible. See the Evaluating the MAX9757/MAX9758 Features section.
 
-| DESIGNATION         | QTY                 | DESCRIPTION                                                                                               |
-|---------------------|---------------------|-----------------------------------------------------------------------------------------------------------|
-| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS                                                                                       |
-| C1 †                | 1                   | 100µF ±20%, 6.3V X5R ceramic capacitor (1210) AVX 12106D107MAT Murata GRM32ER60J107M TDK C3225JB0J107M    |
-| C2, C3              | 2                   | 0.47µF ±20%, 20V tantalum capacitors (R-case) AVX TAJR474M020                                             |
-| C4                  | 1                   | 1µF ±10%, 10V X5R ceramic capacitor (0603) Kemet C0603C105K8PAC Murata GRM188R61A105K TDK C1608X5R1A105K  |
-| C5, C9, C10, C11    | 4                   | 1µF ±10%, 10V X5R ceramic capacitors (0603) Kemet C0603C105K8PAC Murata GRM188R61A105K TDK C1608X5R1A105K |
-| C6, C7, C8, C12-C16 | 8                   | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Kemet C0402C105K9PAC Murata GRM155R60J105K TDK C1005JB0J105K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS |
+| C1 † | 1 | 100µF ±20%, 6.3V X5R ceramic capacitor (1210) AVX 12106D107MAT Murata GRM32ER60J107M TDK C3225JB0J107M |
+| C2, C3 | 2 | 0.47µF ±20%, 20V tantalum capacitors (R-case) AVX TAJR474M020 |
+| C4 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Kemet C0603C105K8PAC Murata GRM188R61A105K TDK C1608X5R1A105K |
+| C5, C9, C10, C11 | 4 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Kemet C0603C105K8PAC Murata GRM188R61A105K TDK C1608X5R1A105K |
+| C6, C7, C8, C12-C16 | 8 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Kemet C0402C105K9PAC Murata GRM155R60J105K TDK C1005JB0J105K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -33,37 +33,37 @@ The MAX9756 evaluation kit can be used to evaluate the features of the MAX9757 a
 
 ## Ordering Information
 
-| PART         | TEMP RANGE    | IC PACKAGE       |
-|--------------|---------------|------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9756EVKIT | 0°C to +70°C* | 36 Thin QFN-EP** |
 
 ## Component List
 
-| DESIGNATION         | QTY                 | DESCRIPTION                                                                                                 |
-|---------------------|---------------------|-------------------------------------------------------------------------------------------------------------|
-| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS                                                                                         |
-| C17 ††              | 1                   | 0.033µF ±10%, 16V X7R ceramic capacitor (0402) Kemet C0402C333K4RAC Murata GRM155R71C333K TDK C1005JB1C333K |
-| J1                  | 1                   | 3.5mm switched stereo jack                                                                                  |
-| R1                  | 1                   | 47k Ω ±5% resistor (0603)                                                                                   |
-| R3                  | 0                   | Not installed, resistor (0603)                                                                              |
-| U1                  | 1                   | MAX9756ETX (36-pin TQFN, 6mm x 6mm)                                                                         |
-| -                   | 1                   | MAX9756 EV kit PC board                                                                                     |
-| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS                                                                                         |
-| C18                 | 1                   | 0.33µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R60J334K TDK C1005JB0J334K                       |
-| C19                 | 1                   | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Kemet C0402C105K9PAC Murata GRM155R60J105K TDK C1005JB0J105K    |
-| C20                 | 0                   | Not installed, capacitor (0603)                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REQUIRED COMPONENTS | REQUIRED COMPONENTS | REQUIRED COMPONENTS |
+| C17 †† | 1 | 0.033µF ±10%, 16V X7R ceramic capacitor (0402) Kemet C0402C333K4RAC Murata GRM155R71C333K TDK C1005JB1C333K |
+| J1 | 1 | 3.5mm switched stereo jack |
+| R1 | 1 | 47k Ω ±5% resistor (0603) |
+| R3 | 0 | Not installed, resistor (0603) |
+| U1 | 1 | MAX9756ETX (36-pin TQFN, 6mm x 6mm) |
+| - | 1 | MAX9756 EV kit PC board |
+| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS |
+| C18 | 1 | 0.33µF ±10%, 10V X5R ceramic capacitor (0402) Murata GRM155R60J334K TDK C1005JB0J334K |
+| C19 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Kemet C0402C105K9PAC Murata GRM155R60J105K TDK C1005JB0J105K |
+| C20 | 0 | Not installed, capacitor (0603) |
 
 Maxim Integrated Products
 
 ## MAX9756 Evaluation Kit
 
-| DESIGNATION                  | QTY                 | DESCRIPTION                     |
-|------------------------------|---------------------|---------------------------------|
-| OPTIONAL COMPONENTS          | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS             |
-| JU1, JU5, JU10, JU11, JU12   | 5                   | 2-pin headers                   |
-| JU2, JU3, JU4, JU6, JU8, JU9 | 6                   | 3-pin headers                   |
-| JU7                          | 1                   | 4-pin header                    |
-| R2                           | 1                   | 10k Ω thumb-wheel potentiometer |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS |
+| JU1, JU5, JU10, JU11, JU12 | 5 | 2-pin headers |
+| JU2, JU3, JU4, JU6, JU8, JU9 | 6 | 3-pin headers |
+| JU7 | 1 | 4-pin header |
+| R2 | 1 | 10k Ω thumb-wheel potentiometer |
 
 ## Procedures
 
@@ -79,23 +79,23 @@ Maxim Integrated Products
 
 ## Component List (continued)
 
-| DESIGNATION         | QTY                 | DESCRIPTION                      |
-|---------------------|---------------------|----------------------------------|
-| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS              |
-| R4                  | 1                   | 100k Ω ±5% resistor (0603)       |
-| R5                  | 1                   | 100k Ω potentiometer (multiturn) |
-| R6                  | 1                   | 47.0k Ω ±1% resistor (0603)      |
-| R7                  | 1                   | 82.0k Ω ±1% resistor (0603)      |
-| -                   | 12                  | Shunts                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OPTIONAL COMPONENTS | OPTIONAL COMPONENTS | OPTIONAL COMPONENTS |
+| R4 | 1 | 100k Ω ±5% resistor (0603) |
+| R5 | 1 | 100k Ω potentiometer (multiturn) |
+| R6 | 1 | 47.0k Ω ±1% resistor (0603) |
+| R7 | 1 | 82.0k Ω ±1% resistor (0603) |
+| - | 12 | Shunts |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| AVX        | 843-946-0238 | www.avxcorp.com       |
-| Kemet      | 864-963-6300 | www.kemet.com         |
-| Murata     | 770-436-1300 | www.murata.com        |
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX | 843-946-0238 | www.avxcorp.com |
+| Kemet | 864-963-6300 | www.kemet.com |
+| Murata | 770-436-1300 | www.murata.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9756 when contacting these manufacturers.
 
@@ -134,32 +134,32 @@ The MAX9756 has an internal low-dropout linear regulator  capable of delivering 
 
 ## Table 1. JU1 Jumper Selection
 
-| SHUNT POSITION   | FUNCTION                                                                              |
-|------------------|---------------------------------------------------------------------------------------|
-| Installed*       | The headphone power-supply input (HPVDD) is powered from the main power supply (VDD). |
-| Not installed    | Connect a voltage source to the HPVDD and HPGND pads.                                 |
+| SHUNT POSITION | FUNCTION |
+| - | - |
+| Installed* | The headphone power-supply input (HPVDD) is powered from the main power supply (VDD). |
+| Not installed | Connect a voltage source to the HPVDD and HPGND pads. |
 
 Table 2. JU2/JU3/JU4 Jumper Selection
 
-| SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SPEAKER MODE GAIN, JU5 NOT INSTALLED (dB)   | HEADPHONE MODE GAIN, JU5 INSTALLED (dB)   |
-|------------------|------------------|------------------|---------------------------------------------|-------------------------------------------|
-| JU4 (GAIN3)      | JU3 (GAIN2)      | JU2 (GAIN1)      | SPEAKER MODE GAIN, JU5 NOT INSTALLED (dB)   | HEADPHONE MODE GAIN, JU5 INSTALLED (dB)   |
-| 2-3              | 2-3              | 2-3              | +15                                         | 0                                         |
-| 2-3              | 2-3              | 1-2              | +16.5                                       | 0                                         |
-| 2-3              | 1-2              | 2-3              | +18                                         | +3                                        |
-| 2-3              | 1-2              | 1-2              | +19.5                                       | +3                                        |
-| 1-2              | 2-3              | 2-3              | +21                                         | 0                                         |
-| 1-2              | 2-3              | 1-2              | +22.5                                       | 0                                         |
-| 1-2              | 1-2              | 2-3              | +24                                         | +3                                        |
-| 1-2*             | 1-2*             | 1-2*             | +25.5                                       | +3                                        |
+| SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SPEAKER MODE GAIN, JU5 NOT INSTALLED (dB) | HEADPHONE MODE GAIN, JU5 INSTALLED (dB) |
+| - | - | - | - | - |
+| JU4 (GAIN3) | JU3 (GAIN2) | JU2 (GAIN1) | SPEAKER MODE GAIN, JU5 NOT INSTALLED (dB) | HEADPHONE MODE GAIN, JU5 INSTALLED (dB) |
+| 2-3 | 2-3 | 2-3 | +15 | 0 |
+| 2-3 | 2-3 | 1-2 | +16.5 | 0 |
+| 2-3 | 1-2 | 2-3 | +18 | +3 |
+| 2-3 | 1-2 | 1-2 | +19.5 | +3 |
+| 1-2 | 2-3 | 2-3 | +21 | 0 |
+| 1-2 | 2-3 | 1-2 | +22.5 | 0 |
+| 1-2 | 1-2 | 2-3 | +24 | +3 |
+| 1-2* | 1-2* | 1-2* | +25.5 | +3 |
 
 Table 3. JU5 Jumper Selection
 
-| SHUNT POSITION                            | FUNCTION              |
-|-------------------------------------------|-----------------------|
-| None                                      | Forced headphone mode |
-| Installed* (No headphone plugged into J1) | Speaker mode          |
-| Installed (Headphone plugged into J1)     | Headphone mode        |
+| SHUNT POSITION | FUNCTION |
+| - | - |
+| None | Forced headphone mode |
+| Installed* (No headphone plugged into J1) | Speaker mode |
+| Installed (Headphone plugged into J1) | Headphone mode |
 
 <!-- image -->
 
@@ -185,17 +185,17 @@ Jumper JU5 selects between the speaker mode and the headphone mode. See Table 3 
 
 ## Table 4. JU6 Jumper Selection
 
-| SHUNT POSITION   | REGEN PIN   | FUNCTION           |
-|------------------|-------------|--------------------|
-| 1-2*             | High        | Regulator enabled  |
-| 2-3              | Low         | Regulator disabled |
+| SHUNT POSITION | REGEN PIN | FUNCTION |
+| - | - | - |
+| 1-2* | High | Regulator enabled |
+| 2-3 | Low | Regulator disabled |
 
 ## Table 5. JU9 Jumper Selection
 
-| SHUNT POSITION   | SET PIN   | FUNCTION                                                                                                                                                 |
-|------------------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2              | High      | The regulator's feedback input (SET) is connected to resistor-divider R6/R7. Note: The resistors installed on the EV kit set the output voltage to 3.3V. |
-| 2-3*             | Low       | The regulator's feedback input (SET) is connected to GND. The output voltage is 4.65V.                                                                   |
+| SHUNT POSITION | SET PIN | FUNCTION |
+| - | - | - |
+| 1-2 | High | The regulator's feedback input (SET) is connected to resistor-divider R6/R7. Note: The resistors installed on the EV kit set the output voltage to 3.3V. |
+| 2-3* | Low | The regulator's feedback input (SET) is connected to GND. The output voltage is 4.65V. |
 
 * Default position.
 
@@ -217,19 +217,19 @@ Figure 1. Full Cycle of the Automatic Level Control. (The hold time of a MAX9756
 
 Table 6. JU7/JU10/JU11 Jumper Selection
 
-|                |                |          |             | RELEASE TIME   | RELEASE TIME   | RELEASE TIME   |
-|----------------|----------------|----------|-------------|----------------|----------------|----------------|
-| JU10           | JU11           | CCT (µF) | ATTACK TIME | 1-4            | JU7 1-3        | 1-2*           |
-| Not installed* | Not installed* | 0.033    | 495µs       | 99ms           | 313ms          | 990ms          |
-| Installed      | Not installed  | 0.363    | 5.45ms      | 1.09s          | 3.45s          | 10.9s          |
-| Installed      | Installed      | 1.363    | 20.45ms     | 4.09s          | 12.9s          | 40.9s          |
+|  |  |  |  | RELEASE TIME | RELEASE TIME | RELEASE TIME |
+| - | - | - | - | - | - | - |
+| JU10 | JU11 | CCT (µF) | ATTACK TIME | 1-4 | JU7 1-3 | 1-2* |
+| Not installed* | Not installed* | 0.033 | 495µs | 99ms | 313ms | 990ms |
+| Installed | Not installed | 0.363 | 5.45ms | 1.09s | 3.45s | 10.9s |
+| Installed | Installed | 1.363 | 20.45ms | 4.09s | 12.9s | 40.9s |
 
 Table 7. JU12 Jumper Selection
 
-| SHUNT POSITION   | FUNCTION     |
-|------------------|--------------|
-| Not installed    | ALC enabled  |
-| Installed*       | ALC disabled |
+| SHUNT POSITION | FUNCTION |
+| - | - |
+| Not installed | ALC enabled |
+| Installed* | ALC disabled |
 
 * Default position.
 
@@ -243,10 +243,10 @@ Jumper JU8 controls the shutdown pin ( SHDN )  of  the MAX9756 IC. See Table 8 f
 
 ## Table 8. JU8 Jumper Selection
 
-| SHUNT POSITION   | SHDN PIN   | FUNCTION         |
-|------------------|------------|------------------|
-| 1-2*             | High       | MAX9756 enabled  |
-| 2-3              | Low        | MAX9756 disabled |
+| SHUNT POSITION | SHDN PIN | FUNCTION |
+| - | - | - |
+| 1-2* | High | MAX9756 enabled |
+| 2-3 | Low | MAX9756 disabled |
 
 ## Analog Volume Control
 
@@ -356,11 +356,11 @@ Release and attack times are set by selecting the capacitance value between CT a
 
 Table 9. Release to Attack Ratio
 
-| DR     |   RELEASE/ATTACK RATIO |
-|--------|------------------------|
-| V DD   |                    200 |
-| V BIAS |                    633 |
-| GND    |                   2000 |
+| DR | RELEASE/ATTACK RATIO |
+| - | - |
+| V DD | 200 |
+| V BIAS | 633 |
+| GND | 2000 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -386,15 +386,15 @@ Figure 4. The first image illustrates the effect of designing short attack and r
 
 ## MAX9756 Evaluation Kit
 
-| STEP   | PIN     | NAME                | COMPONENT DESIGNATOR                                                                                      | DESCRIPTION                                                                                                                                                                                                                                    | EQUATIONS                                                         | EQUATIONS                                     |
-|--------|---------|---------------------|-----------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------|-----------------------------------------------|
-| STEP 1 | 29      | PREF                | R PREF = R4 + R5                                                                                          | Power-Limiting Input Resistor. Connect a resistor from PREF to GND to set the speaker output clamping level. Leave PREF unconnected to disable ALC.                                                                                            | Sine-Wave Output P k P R PREF L =    ×       180 1 8 Ω . | OUT    166                                 |
-| STEP 2 | 2, 3, 4 | GAIN1, GAIN2, GAIN3 | JU2, JU3, JU4                                                                                             | Gain Selection. GAIN1, GAIN2, and GAIN3 inputs set the maximum gain for the speaker and headphone amplifiers. Select the gain of the amplifier so that the full-scale output signal is fully compressed at the defined output power threshold. | A P R V V V V OUT L INFS = × [ ( ) ]/ [ / ] 2                     | A P R V V V V OUT L INFS = × [ ( ) ]/ [ / ] 2 |
-| STEP 3 | 35      | CT                  | If JU10 and JU11 are installed: CCT = C17 + C18 + C19 If JU10 is installed: CCT = C17 + C18 or: CCT = C17 | Automatic Level Control Attack and Release-Timing Capacitor. Connect CT to GND to disable ALC.                                                                                                                                                 | CCT = t ATTACK / 15,000 [F]                                       | CCT = t ATTACK / 15,000 [F]                   |
-| STEP 4 | 25      | DR                  | JU7                                                                                                       | Automatic Level Control Attack to Release Time Ratio Select. Hardwire to V DD , GND, or BIAS to set the attack to release ratio.                                                                                                               | DR                                                                | RELEASE/ ATTACK RATIO                         |
-| STEP 4 | 25      | DR                  | JU7                                                                                                       | Automatic Level Control Attack to Release Time Ratio Select. Hardwire to V DD , GND, or BIAS to set the attack to release ratio.                                                                                                               | V DD                                                              | 200                                           |
-| STEP 4 | 25      | DR                  | JU7                                                                                                       | Automatic Level Control Attack to Release Time Ratio Select. Hardwire to V DD , GND, or BIAS to set the attack to release ratio.                                                                                                               | GND                                                               | 633                                           |
-| STEP 4 | 25      | DR                  | JU7                                                                                                       | Automatic Level Control Attack to Release Time Ratio Select. Hardwire to V DD , GND, or BIAS to set the attack to release ratio.                                                                                                               | BIAS                                                              | 2000                                          |
+| STEP | PIN | NAME | COMPONENT DESIGNATOR | DESCRIPTION | EQUATIONS | EQUATIONS |
+| - | - | - | - | - | - | - |
+| STEP 1 | 29 | PREF | R PREF = R4 + R5 | Power-Limiting Input Resistor. Connect a resistor from PREF to GND to set the speaker output clamping level. Leave PREF unconnected to disable ALC. | Sine-Wave Output P k P R PREF L =    ×       180 1 8 Ω . | OUT    166 |
+| STEP 2 | 2, 3, 4 | GAIN1, GAIN2, GAIN3 | JU2, JU3, JU4 | Gain Selection. GAIN1, GAIN2, and GAIN3 inputs set the maximum gain for the speaker and headphone amplifiers. Select the gain of the amplifier so that the full-scale output signal is fully compressed at the defined output power threshold. | A P R V V V V OUT L INFS = × [ ( ) ]/ [ / ] 2 | A P R V V V V OUT L INFS = × [ ( ) ]/ [ / ] 2 |
+| STEP 3 | 35 | CT | If JU10 and JU11 are installed: CCT = C17 + C18 + C19 If JU10 is installed: CCT = C17 + C18 or: CCT = C17 | Automatic Level Control Attack and Release-Timing Capacitor. Connect CT to GND to disable ALC. | CCT = t ATTACK / 15,000 [F] | CCT = t ATTACK / 15,000 [F] |
+| STEP 4 | 25 | DR | JU7 | Automatic Level Control Attack to Release Time Ratio Select. Hardwire to V DD , GND, or BIAS to set the attack to release ratio. | DR | RELEASE/ ATTACK RATIO |
+| STEP 4 | 25 | DR | JU7 | Automatic Level Control Attack to Release Time Ratio Select. Hardwire to V DD , GND, or BIAS to set the attack to release ratio. | V DD | 200 |
+| STEP 4 | 25 | DR | JU7 | Automatic Level Control Attack to Release Time Ratio Select. Hardwire to V DD , GND, or BIAS to set the attack to release ratio. | GND | 633 |
+| STEP 4 | 25 | DR | JU7 | Automatic Level Control Attack to Release Time Ratio Select. Hardwire to V DD , GND, or BIAS to set the attack to release ratio. | BIAS | 2000 |
 
 Table 10. Electrical Components Description for Automatic Level Control Design
 

@@ -7,15 +7,15 @@ The MAX8533 EV kit incorporates a power-good (POK) open-drain output that can ea
 
 The MAX8533 EV kit comes with an edge-card connector backplane board that is used to verify the hot-swap function.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     1 | 470µF, 25V aluminum electrolytic capacitor Sanyo 25MV470HC             |
-| C2            |     1 | 0.1µF ±10%, 25V X5R ceramic capacitor (0603) Taiyo Yuden TMK107BJ104KA |
-| C3            |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K       |
-| C4            |     1 | Not installed                                                          |
-| C5            |     1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A224K       |
-| C6            |     1 | 10µF ±20%, 16V X7R ceramic capacitor (1812) TDK C4532X7R1C106M         |
-| C7            |     1 | 100µF ±20%, 16V tantalum capacitor Kemet T495D107M016AS                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 470µF, 25V aluminum electrolytic capacitor Sanyo 25MV470HC |
+| C2 | 1 | 0.1µF ±10%, 25V X5R ceramic capacitor (0603) Taiyo Yuden TMK107BJ104KA |
+| C3 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K |
+| C4 | 1 | Not installed |
+| C5 | 1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A224K |
+| C6 | 1 | 10µF ±20%, 16V X7R ceramic capacitor (1812) TDK C4532X7R1C106M |
+| C7 | 1 | 100µF ±20%, 16V tantalum capacitor Kemet T495D107M016AS |
 
 InfiniBand is a trademark of InfiniBand Trade Association.
 
@@ -38,27 +38,27 @@ InfiniBand is a trademark of InfiniBand Trade Association.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX8533EVKIT | 0°C to +70°C | 10 µMAX      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8533EVKIT | 0°C to +70°C | 10 µMAX |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| J1            |     1 | 6-dual-position card-edge connector Sullins EZM06DRXH                 |
-| JU1           |     1 | 3-pin header Sullins PTC36SAAN                                        |
-| N1            |     1 | N-channel MOSFET 30V, V GS = 20V Vishay/Siliconix SI4842DY            |
-| R1, R2        |     2 | 20m Ω ±1%, 0.5W current-sense resistors Vishay/Dale LRF1206-01-R020-F |
-| R3            |     1 | 20 Ω ±5% resistor (0603)                                              |
-| R4            |     1 | 3.09k Ω ±1% resistor (0603)                                           |
-| R5            |     1 | 4.99k Ω ±1% resistor (0603)                                           |
-| R6            |     1 | 31.6k Ω ± 1% resistor (0603)                                          |
-| R7            |     1 | 100k Ω ±5% resistor (0603)                                            |
-| TP1, TP2, TP3 |     3 | 1-pin headers Sullins PTC36SAAN                                       |
-| U1            |     1 | MAX8533EUB                                                            |
-| None          |     1 | MAX8533 EV kit PC board                                               |
-| None          |     1 | MAX8533 backplane PC board                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 6-dual-position card-edge connector Sullins EZM06DRXH |
+| JU1 | 1 | 3-pin header Sullins PTC36SAAN |
+| N1 | 1 | N-channel MOSFET 30V, V GS = 20V Vishay/Siliconix SI4842DY |
+| R1, R2 | 2 | 20m Ω ±1%, 0.5W current-sense resistors Vishay/Dale LRF1206-01-R020-F |
+| R3 | 1 | 20 Ω ±5% resistor (0603) |
+| R4 | 1 | 3.09k Ω ±1% resistor (0603) |
+| R5 | 1 | 4.99k Ω ±1% resistor (0603) |
+| R6 | 1 | 31.6k Ω ± 1% resistor (0603) |
+| R7 | 1 | 100k Ω ±5% resistor (0603) |
+| TP1, TP2, TP3 | 3 | 1-pin headers Sullins PTC36SAAN |
+| U1 | 1 | MAX8533EUB |
+| None | 1 | MAX8533 EV kit PC board |
+| None | 1 | MAX8533 backplane PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,15 +68,15 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER         | COMPONENT               | PHONE        | WEBSITE                  |
-|------------------|-------------------------|--------------|--------------------------|
-| Kemet            | Capacitors              | 864-963-6300 | www.kemet.com            |
-| Panasonic        | Resistors               | 714-373-7366 | www.maco.panasonic.co.jp |
-| Sanyo            | Capacitors              | 619-661-6835 | www.sanyo.com            |
-| Taiyo Yuden      | Capacitors              | 408-573-4150 | www.t-yuden.com          |
-| TDK              | Capacitors              | 888-835-6646 | www.component.tdk.com    |
-| Vishay/Dale      | Current-Sense Resistors | 402-563-6866 | www.vishay.com           |
-| Vishay/Siliconix | MOSFET                  | 402-563-6866 | www.vishay.com           |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Kemet | Capacitors | 864-963-6300 | www.kemet.com |
+| Panasonic | Resistors | 714-373-7366 | www.maco.panasonic.co.jp |
+| Sanyo | Capacitors | 619-661-6835 | www.sanyo.com |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
+| TDK | Capacitors | 888-835-6646 | www.component.tdk.com |
+| Vishay/Dale | Current-Sense Resistors | 402-563-6866 | www.vishay.com |
+| Vishay/Siliconix | MOSFET | 402-563-6866 | www.vishay.com |
 
 Note: Please indicate that you are using the MAX8533 when contacting these suppliers.
 
@@ -165,10 +165,10 @@ The MAX8533 is intended to be used in a circuit where no load is applied until t
 
 ## Table 1. JU1 (POK Pullup Voltage)
 
-| JU1 POSITION   | POK                | FUNCTION                                                                 |
-|----------------|--------------------|--------------------------------------------------------------------------|
-| 1 and 2        | Connected to V IN  | Connects R7 to the input voltage                                         |
-| 2 and 3        | Connected to V DLL | Connects R7 to the user's digital logic level connected to the DLL input |
+| JU1 POSITION | POK | FUNCTION |
+| - | - | - |
+| 1 and 2 | Connected to V IN | Connects R7 to the input voltage |
+| 2 and 3 | Connected to V DLL | Connects R7 to the user's digital logic level connected to the DLL input |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

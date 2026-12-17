@@ -63,33 +63,33 @@ The shield is fully assembled and tested. Use the following steps to verify boar
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                       |
-|----------|------------------|-------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects clock output to pin 6 of P2 Arduino/Mbed connector       |
-| JU1      | Open             | Disconnects clock output from Arduino/Mbed connector              |
-| JU2      | 1-2              | Connects backup supply to external DC supply                      |
-| JU2      | 1-3              | Connects backup supply to supercapacitor                          |
-| JU2      | 1-4*             | Connects backup supply to ground                                  |
-| JU2      | Open             | Disconnects backup supply                                         |
-| JU3      | 1-2*             | Connects interrupt signal to pin 3 of P2 Arduino/Mbed connector   |
-| JU3      | Open             | Disconnects interrupt signal from Arduino/Mbed connector          |
-| JU4      | 1-2              | Connects VCC supply to +1.8V on-board supply                      |
-| JU4      | 1-3*             | Connects VCC supply to +3.3V on-board supply                      |
-| JU4      | 1-4              | Connects VCC supply to +5.0V on-board supply                      |
-| JU4      | 1-5              | Connects VCC supply to external DC supply                         |
-| JU4      | Open             | Disconnects VCC                                                   |
-| JU5      | 1-2*             | Connects VCC to MAX31343 IC WLP package (U1)                      |
-| JU5      | Open             | Disconnects VCC from MAX31343 IC WLP package (U1)                 |
-| JU8      | 1-2*             | Connects square-wave output to pin 4 of P2 Arduino/Mbed connector |
-| JU8      | Open             | Disconnects square-wave output from Arduino/Mbed connector        |
-| JU10     | 1-2*             | Sets MAX31343 WLP package (U1) IC under test                      |
-| JU10     | 2-3              | Sets MAX31343 TDFN package (U2) IC under test                     |
-| JU11     | 1-2*             | Connects VCC to MAX31343 IC TDFN package (U2)                     |
-| JU11     | Open             | Disconnects VCC from MX31343 IC TDFN package (U2)                 |
-| JU12     | 1-2*             | Connects VBAT to MAX31343 IC WLP package (U1)                     |
-| JU12     | Open             | Disconnects VBAT from MAX31343 IC WLP package (U1)                |
-| JU13     | 1-2*             | Connects VBAT to MAX31343 IC TDFN package (U2)                    |
-| JU13     | Open             | Disconnects VBAT from MAX31343 IC TDFN package (U2)               |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects clock output to pin 6 of P2 Arduino/Mbed connector |
+| JU1 | Open | Disconnects clock output from Arduino/Mbed connector |
+| JU2 | 1-2 | Connects backup supply to external DC supply |
+| JU2 | 1-3 | Connects backup supply to supercapacitor |
+| JU2 | 1-4* | Connects backup supply to ground |
+| JU2 | Open | Disconnects backup supply |
+| JU3 | 1-2* | Connects interrupt signal to pin 3 of P2 Arduino/Mbed connector |
+| JU3 | Open | Disconnects interrupt signal from Arduino/Mbed connector |
+| JU4 | 1-2 | Connects VCC supply to +1.8V on-board supply |
+| JU4 | 1-3* | Connects VCC supply to +3.3V on-board supply |
+| JU4 | 1-4 | Connects VCC supply to +5.0V on-board supply |
+| JU4 | 1-5 | Connects VCC supply to external DC supply |
+| JU4 | Open | Disconnects VCC |
+| JU5 | 1-2* | Connects VCC to MAX31343 IC WLP package (U1) |
+| JU5 | Open | Disconnects VCC from MAX31343 IC WLP package (U1) |
+| JU8 | 1-2* | Connects square-wave output to pin 4 of P2 Arduino/Mbed connector |
+| JU8 | Open | Disconnects square-wave output from Arduino/Mbed connector |
+| JU10 | 1-2* | Sets MAX31343 WLP package (U1) IC under test |
+| JU10 | 2-3 | Sets MAX31343 TDFN package (U2) IC under test |
+| JU11 | 1-2* | Connects VCC to MAX31343 IC TDFN package (U2) |
+| JU11 | Open | Disconnects VCC from MX31343 IC TDFN package (U2) |
+| JU12 | 1-2* | Connects VBAT to MAX31343 IC WLP package (U1) |
+| JU12 | Open | Disconnects VBAT from MAX31343 IC WLP package (U1) |
+| JU13 | 1-2* | Connects VBAT to MAX31343 IC TDFN package (U2) |
+| JU13 | Open | Disconnects VBAT from MAX31343 IC TDFN package (U2) |
 
 Evaluates: MAX31343
 
@@ -154,40 +154,40 @@ Figure 4. MAX31343 RTC SHIELD Software-Registers Tab
 
 #Denotes RoHS compliance.
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31343SHLD# | Shield |
 
 ## MAX31343 Shield Bill of Materials
 
-|   ITEM | REF_DES                                               | DNI/DNP   |   QTY | MFG PART #                                                                                                                                                                                                    | MANUFACTURER                                                                                                                                | VALUE          | DESCRIPTION                                                                                                                                                                      |
-|--------|-------------------------------------------------------|-----------|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C3, C5, C7, C12, C14, C16, C23                    | -         |     8 | C0402C103J3RAC                                                                                                                                                                                                | KEMET                                                                                                                                       | 0.01UF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                       |
-|      2 | C2, C4, C6, C8, C10, C13, C15, C17, C20-C22, C24, C25 | -         |    13 | C1005X7R1C104K050BC;ATC530L104KT16; 0402YC104KAT2A;CGA2B1X7R1C104K050BC; GCM155R71C104KA55;C0402X7R160-104KNE; CL05B104KO5NNNC;GRM155R71C104KA88; C1005X7R1C104K;CC0402KRX7R7BB104; EMK105B7104KV;CL05B104KO5 | TDK;AMERICAN TECHNICAL CERAMICS; AVK;TDK;MURATA;VENKEL LTD.; SAMSUNG ELECTRONICS;MURATA; TDK;YAGEO PHICOMP;TAIYO YUDEN; SAMSUNG ELECTRONICS | 0.1UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                       |
-|      3 | C9, C19                                               | -         |     2 | CL05B105KQ5NQNC; GRM155R70J105KA12                                                                                                                                                                            | SAMSUNG ELECTRONICS;MURATA                                                                                                                  | 1UF            | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                        |
-|      4 | C11, C18                                              | -         |     2 | GRM155R61A106ME44;GRM155R61A106ME11; 0402ZD106MAT2A;CL05A106MP5NUNC                                                                                                                                           | MURATA;MURATA;AVX;SAMSUNG                                                                                                                   | 10UF           | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                                         |
-|      5 | JU1, JU3, JU5-JU8, JU11-JU13                          | -         |     9 | PCC02SAAN                                                                                                                                                                                                     | SULLINS                                                                                                                                     | PCC02SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                                                                         |
-|      6 | JU2                                                   | -         |     1 | PEC04SAAN                                                                                                                                                                                                     | SULLINS ELECTRONICS CORP.                                                                                                                   | PEC04SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                                                                                        |
-|      7 | JU4                                                   | -         |     1 | TSW-105-07-L-S                                                                                                                                                                                                | SAMTEC                                                                                                                                      | TSW-105-07-L-S | EVKIT PART-CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 5PINS                                                                                                      |
-|      8 | JU10                                                  | -         |     1 | PBC03SAAN                                                                                                                                                                                                     | SULLINS                                                                                                                                     | PBC03SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC                                                                                                 |
-|      9 | P1                                                    | -         |     1 | SSQ-110-04-G-S                                                                                                                                                                                                | SAMTEC                                                                                                                                      | SSQ-110-04-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS ;                                                                                                       |
-|     10 | P2, P4                                                | -         |     2 | SSQ-108-04-G-S                                                                                                                                                                                                | SAMTEC                                                                                                                                      | SSQ-108-04-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS ;                                                                                                        |
-|     11 | P3                                                    | -         |     1 | SSQ-106-04-G-S                                                                                                                                                                                                | SAMTEC                                                                                                                                      | SSQ-106-04-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 6PINS ;                                                                                                        |
-|     12 | P5, P6                                                | -         |     2 | PPPC101LFBN-RC                                                                                                                                                                                                | SULLINS ELECTRONICS CORP.                                                                                                                   | PPPC101LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER CONNECTOR; STRAIGHT; 10PINS                                                                                                              |
-|     13 | R1-R4, R7-R11                                         | -         |     9 | ERJ-2GEJ103                                                                                                                                                                                                   | PANASONIC                                                                                                                                   | 10K            | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                                                                           |
-|     14 | R5                                                    | -         |     1 | ERJ-2GE0R00                                                                                                                                                                                                   | PANASONIC                                                                                                                                   | 0              | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                                             |
-|     15 | SUPER_CAP                                             | -         |     1 | KW-5R5C334-R                                                                                                                                                                                                  | EATON POWERING BUSINESS WORLDWIDE                                                                                                           | 0.33F          | CAP; THROUGH HOLE-RADIAL LEAD; 0.33F; +80%/-20%; 5.5V; ALUMINUM-ELECTROLYTIC ;                                                                                                   |
-|     16 | TP1, TP4                                              | -         |     2 | 5011                                                                                                                                                                                                          | KEYSTONE                                                                                                                                    | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                          |
-|     17 | TP2, TP3                                              | -         |     2 | 5010                                                                                                                                                                                                          | KEYSTONE                                                                                                                                    | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                                                            |
-|     18 | TP5-TP9                                               | -         |     5 | 5012                                                                                                                                                                                                          | KEYSTONE                                                                                                                                    | N/A            | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                          |
-|     19 | U1                                                    | -         |     1 | MAX31343EKA+                                                                                                                                                                                                  | MAXIM                                                                                                                                       | MAX31343EKA+   | EVKIT PART-IC; MAX31343EKA+; +/-4PPM; I2C REAL-TIME CLOCK WITH INTEGRATED MEMS OSCILLATOR; PACKAGE OUTLINE: 21-100336; PACKAGE CODE: K82A2+1                                     |
-|     20 | U2                                                    | DNI       |     1 | MAX31343ETAY+                                                                                                                                                                                                 | MAXIM                                                                                                                                       | MAX31343ETAY+  | EVKIT PART-IC; MAX31343ETAY+; +/-4PPM; I2C REAL-TIME CLOCK WITH INTEGRATED MEMS OSCILLATOR; PACKAGE OUTLINE: 21-100322; PACKAGE LAND PATTERN: 90-100121; PACKAGE CODE: T834MKY+1 |
-|     21 | U3, U5                                                | -         |     2 | NLSX4373MUTAG                                                                                                                                                                                                 | ON SEMICONDUCTOR                                                                                                                            | NLSX4373MUTAG  | IC; TRANS; 2-BIT 20 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; UDFN8                                                                                                                     |
-|     22 | U4                                                    | -         |     1 | NLSX4401MU1TCG                                                                                                                                                                                                | ON SEMICONDUCTOR                                                                                                                            | NLSX4401MU1TCG | IC; TRANS; 1-BIT 20 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; UDFN6                                                                                                                     |
-|     23 | U6-U8                                                 | -         |     3 | MAX14689AETB+                                                                                                                                                                                                 | MAXIM                                                                                                                                       | MAX14689AETB+  | IC; ASW; ULTRA-SMALL LOW-RON BEYOND-THE-RAILS SWITCHES; TDFN10-EP                                                                                                                |
-|     24 | PCB                                                   | -         |     1 | MAX31343SHIELD                                                                                                                                                                                                | MAXIM                                                                                                                                       | PCB            | DPDT ANALOG PCB:MAX31343SHIELD                                                                                                                                                   |
-|     25 | P7                                                    | DNP       |     0 | SSQ-103-03-G-D                                                                                                                                                                                                | SAMTEC                                                                                                                                      | SSQ-103-03-G-D | CONNECTOR; FEMALE; THROUGH HOLE; SSQ SERIES ; STRAIGHT; 6PINS                                                                                                                    |
-|     26 | R6                                                    | DNP       |     0 | N/A                                                                                                                                                                                                           | N/A                                                                                                                                         | OPEN           | PACKAGE OUTLINE 0402 RESISTOR                                                                                                                                                    |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C3, C5, C7, C12, C14, C16, C23 | - | 8 | C0402C103J3RAC | KEMET | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 2 | C2, C4, C6, C8, C10, C13, C15, C17, C20-C22, C24, C25 | - | 13 | C1005X7R1C104K050BC;ATC530L104KT16; 0402YC104KAT2A;CGA2B1X7R1C104K050BC; GCM155R71C104KA55;C0402X7R160-104KNE; CL05B104KO5NNNC;GRM155R71C104KA88; C1005X7R1C104K;CC0402KRX7R7BB104; EMK105B7104KV;CL05B104KO5 | TDK;AMERICAN TECHNICAL CERAMICS; AVK;TDK;MURATA;VENKEL LTD.; SAMSUNG ELECTRONICS;MURATA; TDK;YAGEO PHICOMP;TAIYO YUDEN; SAMSUNG ELECTRONICS | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | C9, C19 | - | 2 | CL05B105KQ5NQNC; GRM155R70J105KA12 | SAMSUNG ELECTRONICS;MURATA | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 4 | C11, C18 | - | 2 | GRM155R61A106ME44;GRM155R61A106ME11; 0402ZD106MAT2A;CL05A106MP5NUNC | MURATA;MURATA;AVX;SAMSUNG | 10UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 5 | JU1, JU3, JU5-JU8, JU11-JU13 | - | 9 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 6 | JU2 | - | 1 | PEC04SAAN | SULLINS ELECTRONICS CORP. | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| 7 | JU4 | - | 1 | TSW-105-07-L-S | SAMTEC | TSW-105-07-L-S | EVKIT PART-CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 5PINS |
+| 8 | JU10 | - | 1 | PBC03SAAN | SULLINS | PBC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC |
+| 9 | P1 | - | 1 | SSQ-110-04-G-S | SAMTEC | SSQ-110-04-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 10PINS ; |
+| 10 | P2, P4 | - | 2 | SSQ-108-04-G-S | SAMTEC | SSQ-108-04-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 8PINS ; |
+| 11 | P3 | - | 1 | SSQ-106-04-G-S | SAMTEC | SSQ-106-04-G-S | CONNECTOR; FEMALE; THROUGH HOLE; .025IN SQ POST SOCKET; STRAIGHT; 6PINS ; |
+| 12 | P5, P6 | - | 2 | PPPC101LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC101LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER CONNECTOR; STRAIGHT; 10PINS |
+| 13 | R1-R4, R7-R11 | - | 9 | ERJ-2GEJ103 | PANASONIC | 10K | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 14 | R5 | - | 1 | ERJ-2GE0R00 | PANASONIC | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| 15 | SUPER_CAP | - | 1 | KW-5R5C334-R | EATON POWERING BUSINESS WORLDWIDE | 0.33F | CAP; THROUGH HOLE-RADIAL LEAD; 0.33F; +80%/-20%; 5.5V; ALUMINUM-ELECTROLYTIC ; |
+| 16 | TP1, TP4 | - | 2 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 17 | TP2, TP3 | - | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 18 | TP5-TP9 | - | 5 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 19 | U1 | - | 1 | MAX31343EKA+ | MAXIM | MAX31343EKA+ | EVKIT PART-IC; MAX31343EKA+; +/-4PPM; I2C REAL-TIME CLOCK WITH INTEGRATED MEMS OSCILLATOR; PACKAGE OUTLINE: 21-100336; PACKAGE CODE: K82A2+1 |
+| 20 | U2 | DNI | 1 | MAX31343ETAY+ | MAXIM | MAX31343ETAY+ | EVKIT PART-IC; MAX31343ETAY+; +/-4PPM; I2C REAL-TIME CLOCK WITH INTEGRATED MEMS OSCILLATOR; PACKAGE OUTLINE: 21-100322; PACKAGE LAND PATTERN: 90-100121; PACKAGE CODE: T834MKY+1 |
+| 21 | U3, U5 | - | 2 | NLSX4373MUTAG | ON SEMICONDUCTOR | NLSX4373MUTAG | IC; TRANS; 2-BIT 20 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; UDFN8 |
+| 22 | U4 | - | 1 | NLSX4401MU1TCG | ON SEMICONDUCTOR | NLSX4401MU1TCG | IC; TRANS; 1-BIT 20 MB/S DUAL-SUPPLY LEVEL TRANSLATOR; UDFN6 |
+| 23 | U6-U8 | - | 3 | MAX14689AETB+ | MAXIM | MAX14689AETB+ | IC; ASW; ULTRA-SMALL LOW-RON BEYOND-THE-RAILS SWITCHES; TDFN10-EP |
+| 24 | PCB | - | 1 | MAX31343SHIELD | MAXIM | PCB | DPDT ANALOG PCB:MAX31343SHIELD |
+| 25 | P7 | DNP | 0 | SSQ-103-03-G-D | SAMTEC | SSQ-103-03-G-D | CONNECTOR; FEMALE; THROUGH HOLE; SSQ SERIES ; STRAIGHT; 6PINS |
+| 26 | R6 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 RESISTOR |
 
 Evaluates: MAX31343
 
@@ -225,10 +225,10 @@ MAX31343 Shield Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 5/20            | Initial release                                                                             | -               |
-|                 1 | 5/20            | Updated title, Features, and Detailed Description of Software and Functional Test Procedure | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/20 | Initial release | - |
+| 1 | 5/20 | Updated title, Features, and Detailed Description of Software and Functional Test Procedure | All |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

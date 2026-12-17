@@ -37,24 +37,24 @@ Pmod is a trademark of Digilent Inc.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| R1, R2, R3    |     3 | 150 I Q 5% resistors (0603)                                                    |
-| U1            |     1 | Dual, nonvolatile, 10k I digital potentiometer (16 TQFN-EP*) Maxim MAX5487ETE+ |
-| -             |     1 | PCB: EPCB5487PM1                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R3 | 3 | 150 I Q 5% resistors (0603) |
+| U1 | 1 | Dual, nonvolatile, 10k I digital potentiometer (16 TQFN-EP*) Maxim MAX5487ETE+ |
+| - | 1 | PCB: EPCB5487PM1 |
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1            |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01D |
-| J1            |     1 | 6-pin right-angle male header                                             |
-| J2            |     1 | 6-pin straight male header                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01D |
+| J1 | 1 | 6-pin right-angle male header |
+| J2 | 1 | 6-pin straight male header |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX5487PMB1 when contacting this component supplier.
@@ -79,25 +79,25 @@ The  software  project  (for  the  SDK)  contains  several source  files  intend
 
 ## Table 1. Connector J1 (SPI Communication)
 
-|   PIN | SIGNAL   | DESCRIPTION                                                    |
-|-------|----------|----------------------------------------------------------------|
-|     1 | SS       | Chip enable. Must be asserted low to enable the SPI interface. |
-|     2 | MOSI     | MAX5487 serial-data input                                      |
-|     3 | N.C.     | Not connected                                                  |
-|     4 | SCK      | MAX5487 serial-clock input                                     |
-|     5 | GND      | Ground                                                         |
-|     6 | VCC      | Power supply                                                   |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | SS | Chip enable. Must be asserted low to enable the SPI interface. |
+| 2 | MOSI | MAX5487 serial-data input |
+| 3 | N.C. | Not connected |
+| 4 | SCK | MAX5487 serial-clock input |
+| 5 | GND | Ground |
+| 6 | VCC | Power supply |
 
 ## Table 2. Connector J2 (SPI Communication)
 
-|   PIN | SIGNAL   | DESCRIPTION                  |
-|-------|----------|------------------------------|
-|     1 | HA       | High terminal of resistor A  |
-|     2 | WA       | Wiper terminal of resistor A |
-|     3 | LA       | Low terminal of resistor A   |
-|     4 | HB       | High terminal of resistor B  |
-|     5 | WB       | Wiper terminal of resistor B |
-|     6 | LB       | Low terminal of resistor B   |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | HA | High terminal of resistor A |
+| 2 | WA | Wiper terminal of resistor A |
+| 3 | LA | Low terminal of resistor A |
+| 4 | HB | High terminal of resistor B |
+| 5 | WB | Wiper terminal of resistor B |
+| 6 | LB | Low terminal of resistor B |
 
 The source code is written in standard ANSI C format, and all API documentation including theory/operation, register description,  and  function  prototypes  are  documented  in the API interface file (maximDeviceSpecificUtilities.h &amp; .c).
 
@@ -153,8 +153,8 @@ Figure 7. MAX5487PMB1 Peripheral Module Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX5487PMB1# | Peripheral Module |
 
 # Denotes RoHS compliant.
@@ -163,8 +163,8 @@ Figure 7. MAX5487PMB1 Peripheral Module Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

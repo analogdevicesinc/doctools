@@ -40,13 +40,13 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| C1            |     1 | 47 F F Q 20%, 100V electrolytic capacitor (12.5mm x 13.5mm) Panasonic EEEFK2A470AQ |
-| C2, C3, C5    |     3 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104KA35B        |
-| C4            |     1 | 0.47 F F Q 10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A474KA73B        |
-| C6            |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K              |
-| C12           |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 47 F F Q 20%, 100V electrolytic capacitor (12.5mm x 13.5mm) Panasonic EEEFK2A470AQ |
+| C2, C3, C5 | 3 | 0.1 F F Q 10%, 100V X7R ceramic capacitors (0603) Murata GRM188R72A104KA35B |
+| C4 | 1 | 0.47 F F Q 10%, 100V X7R ceramic capacitor (0805) Murata GRM21BR72A474KA73B |
+| C6 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| C12 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,46 +60,46 @@ Maxim Integrated Products
 
 * EP = Exposed pad.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                    |
-|--------------------|-------|----------------------------------------------------------------------------------------------------------------|
-| D1, D3             |     2 | 100V, 150mA small-signal diodes (SOD323) Fairchild 1N4148WS                                                    |
-| D2                 |     1 | 58V, 600W transient-voltage suppressor (SMB) Vishay SMBJ58A                                                    |
-| D4                 |     1 | 100V, 1A general-purpose diode (SMA) Diodes Inc. S1B                                                           |
-| GND (x2), RTN, VEE |     4 | Uninsulated panel-mount banana jacks                                                                           |
-| J1                 |     1 | RJ45 connector module jack (8-8)                                                                               |
-| J2                 |     1 | RJ45 1 x 1Gb MagJack, 1000 Base-T, 1 x 1 port, voice-over-IP magnetics (700mA DC) Bel Fuse Inc. 0826-1X1T-GH-F |
-| JU1-JU6            |     6 | 2-pin headers                                                                                                  |
-| L1                 |     1 | 10mH, 17mA inductor Coilcraft DS1608C-106                                                                      |
-| R1                 |     1 | 9.09k I Q 1%, 1/2W resistor (2010) Panasonic ERJ-12SF9091U                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1, D3 | 2 | 100V, 150mA small-signal diodes (SOD323) Fairchild 1N4148WS |
+| D2 | 1 | 58V, 600W transient-voltage suppressor (SMB) Vishay SMBJ58A |
+| D4 | 1 | 100V, 1A general-purpose diode (SMA) Diodes Inc. S1B |
+| GND (x2), RTN, VEE | 4 | Uninsulated panel-mount banana jacks |
+| J1 | 1 | RJ45 connector module jack (8-8) |
+| J2 | 1 | RJ45 1 x 1Gb MagJack, 1000 Base-T, 1 x 1 port, voice-over-IP magnetics (700mA DC) Bel Fuse Inc. 0826-1X1T-GH-F |
+| JU1-JU6 | 6 | 2-pin headers |
+| L1 | 1 | 10mH, 17mA inductor Coilcraft DS1608C-106 |
+| R1 | 1 | 9.09k I Q 1%, 1/2W resistor (2010) Panasonic ERJ-12SF9091U |
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                 |
-|-------------------------|-------|-------------------------------------------------------------|
-| R3, R10-R13, R15, R16   |     7 | 1k I Q 5% resistors (0402)                                  |
-| R4                      |     1 | 2.2M I Q 5% resistor (0805)                                 |
-| R5, R6                  |     0 | Not installed, resistors (1206)                             |
-| R7, R8                  |     2 | 0 I Q 5% resistors (1206)                                   |
-| R9                      |     0 | Not installed, resistor (0402)                              |
-| R29                     |     1 | 5.1k I Q 5% resistor (0603)                                 |
-| SW1                     |     1 | Microminiature pushbutton switch                            |
-| TP1, TP3-TP6, TP9, TP10 |     7 | Miniature PC test points, yellow                            |
-| TP2                     |     1 | Miniature PC test point, red                                |
-| TP11, TP13              |     2 | Miniature PC test points, black                             |
-| U1                      |     1 | Single-port PSE controller (28 TQFN-EP*) Maxim MAX5971AETI+ |
-| -                       |     4 | Rubber bumpers                                              |
-| -                       |     6 | Shunts (JU1-JU6)                                            |
-| -                       |     1 | PCB: MAX5971A EVALUATION KIT+                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R10-R13, R15, R16 | 7 | 1k I Q 5% resistors (0402) |
+| R4 | 1 | 2.2M I Q 5% resistor (0805) |
+| R5, R6 | 0 | Not installed, resistors (1206) |
+| R7, R8 | 2 | 0 I Q 5% resistors (1206) |
+| R9 | 0 | Not installed, resistor (0402) |
+| R29 | 1 | 5.1k I Q 5% resistor (0603) |
+| SW1 | 1 | Microminiature pushbutton switch |
+| TP1, TP3-TP6, TP9, TP10 | 7 | Miniature PC test points, yellow |
+| TP2 | 1 | Miniature PC test point, red |
+| TP11, TP13 | 2 | Miniature PC test points, black |
+| U1 | 1 | Single-port PSE controller (28 TQFN-EP*) Maxim MAX5971AETI+ |
+| - | 4 | Rubber bumpers |
+| - | 6 | Shunts (JU1-JU6) |
+| - | 1 | PCB: MAX5971A EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Bel Fuse Inc.                          | 201-432-0463 | www.belfuse.com             |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bel Fuse Inc. | 201-432-0463 | www.belfuse.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -180,12 +180,12 @@ The EV kit features a 2-pin jumper (JU4) to set the IC for midspan  or  end-poin
 
 Table 1. Jumpers JU1, JU2 Functions (ILIM1, ILIM2)
 
-| IC CLASSIFICATION   | ILIM1 PIN (JU1)   | ILIM2 PIN (JU2)   | OVERCURRENT THRESHOLD (mA)   | CURRENT LIMIT (mA)   |
-|---------------------|-------------------|-------------------|------------------------------|----------------------|
-| Class 0-Class 4*    | Not installed     | Not installed     | Class 5 disabled             | Class 5 disabled     |
-| Class 5             | Installed         | Not installed     | 748                          | 850                  |
-| Class 5             | Not installed     | Installed         | 792                          | 900                  |
-| Class 5             | Installed         | Installed         | 836                          | 950                  |
+| IC CLASSIFICATION | ILIM1 PIN (JU1) | ILIM2 PIN (JU2) | OVERCURRENT THRESHOLD (mA) | CURRENT LIMIT (mA) |
+| - | - | - | - | - |
+| Class 0-Class 4* | Not installed | Not installed | Class 5 disabled | Class 5 disabled |
+| Class 5 | Installed | Not installed | 748 | 850 |
+| Class 5 | Not installed | Installed | 792 | 900 |
+| Class 5 | Installed | Installed | 836 | 950 |
 
 * Default position.
 
@@ -195,10 +195,10 @@ Note:
 
 Table 2. Jumper JU3 Functions (PWMEN)
 
-| SHUNT POSITION   | PWMEN PIN                             | LED PWM OPERATION   |
-|------------------|---------------------------------------|---------------------|
-| Not installed*   | Internally pulled high                | Enabled             |
-| Installed        | Connected to VEE through resistor R12 | Shutdown            |
+| SHUNT POSITION | PWMEN PIN | LED PWM OPERATION |
+| - | - | - |
+| Not installed* | Internally pulled high | Enabled |
+| Installed | Connected to VEE through resistor R12 | Shutdown |
 
 * Default position.
 
@@ -206,36 +206,36 @@ Table 2. Jumper JU3 Functions (PWMEN)
 
 ## Table 3. Green LED Status
 
-| GREEN LED          | J2 PORT STATUS                                           |
-|--------------------|----------------------------------------------------------|
-| Off                | Not powered or disconnected                              |
-| On                 | Powered, valid PD                                        |
-| Blinking 2 flashes | Overcurrent fault during power-on                        |
+| GREEN LED | J2 PORT STATUS |
+| - | - |
+| Off | Not powered or disconnected |
+| On | Powered, valid PD |
+| Blinking 2 flashes | Overcurrent fault during power-on |
 | Blinking 5 flashes | Detected invalid low/high discovery signature resistance |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Table 4. Jumper JU4 Functions (MIDSPAN)
 
-| SHUNT POSITION   | MIDSPAN PIN                           | PoE CONFIGURATION   |
-|------------------|---------------------------------------|---------------------|
-| Not installed*   | Internally pulled high                | Midspan             |
-| Installed        | Connected to VEE through resistor R13 | Endpoint            |
+| SHUNT POSITION | MIDSPAN PIN | PoE CONFIGURATION |
+| - | - | - |
+| Not installed* | Internally pulled high | Midspan |
+| Installed | Connected to VEE through resistor R13 | Endpoint |
 
 ## Table 5. PSE Circuit Resistor Changes for Midspan/End-Point Configuration
 
-|               | RESISTOR      | RESISTOR      | RESISTOR      | RESISTOR      |
-|---------------|---------------|---------------|---------------|---------------|
-| CONFIGURATION | R5            | R6            | R7            | R8            |
-| Midspan*      | Not installed | Not installed | Installed     | Installed     |
-| End point     | Installed     | Installed     | Not installed | Not installed |
+|  | RESISTOR | RESISTOR | RESISTOR | RESISTOR |
+| - | - | - | - | - |
+| CONFIGURATION | R5 | R6 | R7 | R8 |
+| Midspan* | Not installed | Not installed | Installed | Installed |
+| End point | Installed | Installed | Not installed | Not installed |
 
 ## Table 6. Jumper JU5 Legacy Modes
 
-| SHUNT POSITION   | LEGACY PIN                            | LEGACY MODE                      |
-|------------------|---------------------------------------|----------------------------------|
-| Not installed    | Internally pulled high                | Enabled, detect high capacitance |
-| Installed*       | Connected to VEE through resistor R15 | Disabled                         |
+| SHUNT POSITION | LEGACY PIN | LEGACY MODE |
+| - | - | - |
+| Not installed | Internally pulled high | Enabled, detect high capacitance |
+| Installed* | Connected to VEE through resistor R15 | Disabled |
 
 ## Legacy High-Capacitance-Detection Operation
 
@@ -275,18 +275,18 @@ The output port current can be measured by replacing any output port single resi
 
 ## Table 7. Jumper JU6 OSC and AC-/DC-Disconnect Detection Functions
 
-|                |                                       | RESISTOR      | RESISTOR      | DISCONNECT-DETECTION MODE                                   |
-|----------------|---------------------------------------|---------------|---------------|-------------------------------------------------------------|
-| SHUNT POSITION | OSC PIN                               | R3            | R9            |                                                             |
-| Installed      | Connected to VEE                      | Not installed | Installed     | DC-disconnect detection                                     |
-| Not installed* | Connected to VEE through capacitor C6 | Installed     | Not installed | AC-disconnect detection (uses the IC's internal oscillator) |
+|  |  | RESISTOR | RESISTOR | DISCONNECT-DETECTION MODE |
+| - | - | - | - | - |
+| SHUNT POSITION | OSC PIN | R3 | R9 |  |
+| Installed | Connected to VEE | Not installed | Installed | DC-disconnect detection |
+| Not installed* | Connected to VEE through capacitor C6 | Installed | Not installed | AC-disconnect detection (uses the IC's internal oscillator) |
 
 ## Table 8. Switch SW1 Operational Modes (EN)
 
-| SWITCH POSITION   | EN PIN                                | EV Kit OPERATION MODE   |
-|-------------------|---------------------------------------|-------------------------|
-| Not pressed       | Internally pulled high                | Automatic               |
-| Pressed           | Connected to VEE through resistor R16 | Shutdown or reset       |
+| SWITCH POSITION | EN PIN | EV Kit OPERATION MODE |
+| - | - | - |
+| Not pressed | Internally pulled high | Automatic |
+| Pressed | Connected to VEE through resistor R16 | Shutdown or reset |
 
 * Default position.
 
@@ -324,8 +324,8 @@ Figure 4. MAX5971A EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5971AEVKIT+ | EV Kit |
 
 + Denotes lead(Pb)-free and RoHS compliant.
@@ -340,8 +340,8 @@ Figure 4. MAX5971A EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

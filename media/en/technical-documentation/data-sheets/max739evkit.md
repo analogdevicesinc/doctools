@@ -13,23 +13,23 @@ In Bootstrapped Mode
 
 (DRV- = VoUT for MAX739/MAX759)
 
-| IC     | Input Voltage (M)   | Input Voltage (M)   | ndino Voltage (v)   | Typical Output Current Capability (mA)   |
-|--------|---------------------|---------------------|---------------------|------------------------------------------|
-|        | Min                 | Max                 |                     | VIN = 5.0V                               |
-| MAX736 | 4                   | 8.6                 | -12                 | 140                                      |
-| MAX737 | 4                   | 5.5                 | -15                 | 110                                      |
-| MAX739 | 4                   | 11.0                | -5                  | 300                                      |
-| MAX759 | 4                   | 11.0                | Adj*                | 300                                      |
+| IC | Input Voltage (M) | Input Voltage (M) | ndino Voltage (v) | Typical Output Current Capability (mA) |
+| - | - | - | - | - |
+|  | Min | Max |  | VIN = 5.0V |
+| MAX736 | 4 | 8.6 | -12 | 140 |
+| MAX737 | 4 | 5.5 | -15 | 110 |
+| MAX739 | 4 | 11.0 | -5 | 300 |
+| MAX759 | 4 | 11.0 | Adj* | 300 |
 
 In Non-Bootstrapped Mode (DRV- = OV for all parts)
 
-| IC     | Input Voltage (V)   | Input Voltage (V)   | Output Voltage (V)   | Typical Output Current Capability (mA) VIN = 5.0V   |
-|--------|---------------------|---------------------|----------------------|-----------------------------------------------------|
-|        | Min                 | Max                 | Output Voltage (V)   | Typical Output Current Capability (mA) VIN = 5.0V   |
-| MAX736 | 4                   | 8.6                 | -12                  | 70                                                  |
-| MAX737 | 4                   | 5.5                 | -15                  | 50                                                  |
-| MAX739 | 4                   | 15.0                | -5                   | 250                                                 |
-| MAX759 |                     |                     | Adj*                 |                                                     |
+| IC | Input Voltage (V) | Input Voltage (V) | Output Voltage (V) | Typical Output Current Capability (mA) VIN = 5.0V |
+| - | - | - | - | - |
+|  | Min | Max | Output Voltage (V) | Typical Output Current Capability (mA) VIN = 5.0V |
+| MAX736 | 4 | 8.6 | -12 | 70 |
+| MAX737 | 4 | 5.5 | -15 | 50 |
+| MAX739 | 4 | 15.0 | -5 | 250 |
+| MAX759 |  |  | Adj* |  |
 
 *Adjustable output.
 
@@ -60,17 +60,17 @@ Adjustable, 0V to -15V (MAX759)
 
 ## Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE   |
-|-----------------|---------------|--------------|
-| MAX739EVKIT-DIP | 0°℃to+70'℃    | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX739EVKIT-DIP | 0°℃to+70'℃ | Through-Hole |
 
 The MAx739 EV kit can be used to evaluate the MAX736/MAx737/MAx759.To order a free sample of the appropriate part from Maxim, call toll free 1-800-998-8800,FAX408-737-7194,orreturnoneof the sample request cards found inside every Power-Supply Design Guide brochure.
 
-| Part No.   | Description                                   |
-|------------|-----------------------------------------------|
-| MAX736CPD  | -12VInvertingCurrent-ModePWMRegulator         |
-| MAX737CPD  | -15VInvertingCurrent-ModePWMRegulator         |
-| MAX759CPD  | AdjustableInverting Current-ModePWM Regulator |
+| Part No. | Description |
+| - | - |
+| MAX736CPD | -12VInvertingCurrent-ModePWMRegulator |
+| MAX737CPD | -15VInvertingCurrent-ModePWMRegulator |
+| MAX759CPD | AdjustableInverting Current-ModePWM Regulator |
 
 ## Typical Operating Circuit
 
@@ -80,44 +80,44 @@ The MAx739 EV kit can be used to evaluate the MAX736/MAx737/MAx759.To order a fr
 
 ## Component List
 
-| DESIGNATION   |   QTY. | DESCRIPTION                         |
-|---------------|--------|-------------------------------------|
-| IC1           |      1 | MAX739CPD                           |
-| None          |      1 | Printedcircuitboard                 |
-| L1A           |      1 | 33uH inductor                       |
-| L1B           |      1 | 10uHinductor                        |
-| C1            |      1 | 1.0uFceramiccapacitor               |
-| C2, C5        |      2 | 150uFlow-ESRelectrolytic capacitors |
-| C3A           |      1 | 0.047uFceramiccapacitor             |
-| C3B           |      1 | 22uFtantalumcapacitor               |
-| C4            |      1 | 0.1μFceramiccapacitor               |
-| D1            |      1 | 1N5818Schottkydiode                 |
-| D2            |      1 | 1N46905.6Vzenerdiode                |
-| R1,R2         |      2 | 10kQ5%resistors                     |
+| DESIGNATION | QTY. | DESCRIPTION |
+| - | - | - |
+| IC1 | 1 | MAX739CPD |
+| None | 1 | Printedcircuitboard |
+| L1A | 1 | 33uH inductor |
+| L1B | 1 | 10uHinductor |
+| C1 | 1 | 1.0uFceramiccapacitor |
+| C2, C5 | 2 | 150uFlow-ESRelectrolytic capacitors |
+| C3A | 1 | 0.047uFceramiccapacitor |
+| C3B | 1 | 22uFtantalumcapacitor |
+| C4 | 1 | 0.1μFceramiccapacitor |
+| D1 | 1 | 1N5818Schottkydiode |
+| D2 | 1 | 1N46905.6Vzenerdiode |
+| R1,R2 | 2 | 10kQ5%resistors |
 
 Table 1. Operating Modes
 
-| MODE                                                          | VOLTAGE REQUIREMENTS                 | REQUIRED CONNECTIONS                                                  |
-|---------------------------------------------------------------|--------------------------------------|-----------------------------------------------------------------------|
-| Non-Bootstrapped Mode(DRV- connected to GND,                  | VIN<15V, ViN -VouT< 21V              | Connectwire jumper across J3                                          |
-| BootstrappedMode (DRV-connected to VOUT,MAX739/ MAX759only)   | VIn < 11V, Vin - Vout < 17V          | Connect wire jumper across J1                                         |
+| MODE | VOLTAGE REQUIREMENTS | REQUIRED CONNECTIONS |
+| - | - | - |
+| Non-Bootstrapped Mode(DRV- connected to GND, | VIN<15V, ViN -VouT< 21V | Connectwire jumper across J3 |
+| BootstrappedMode (DRV-connected to VOUT,MAX739/ MAX759only) | VIn < 11V, Vin - Vout < 17V | Connect wire jumper across J1 |
 | (DRV-clamped to BootstrappedMode -5.6V,MAX736/ MAX737/MAX759) | VIN< 11V, VIN-VoUT<21V, VIN-DRV-<17V | Connect wire J2.Solder R2 jumperacross and D2 in the places provided. |
 
 ## Table 2. EV Kit Component Selection
 
-| MAX739/MAX759   | MAX739/MAX759   |
-|-----------------|-----------------|
-| COMPONENT       | VALUE           |
-| C3A(VIN>11V)    | 0.047μF         |
-| C3B (VIN <11V)  | 22μF            |
-| L1A             | 33μH            |
-| L1B             | 10μH            |
+| MAX739/MAX759 | MAX739/MAX759 |
+| - | - |
+| COMPONENT | VALUE |
+| C3A(VIN>11V) | 0.047μF |
+| C3B (VIN <11V) | 22μF |
+| L1A | 33μH |
+| L1B | 10μH |
 
-| MAX736/MAX737   | MAX736/MAX737   |
-|-----------------|-----------------|
-| COMPONENT       | VALUE           |
-| C3B             | 22μF            |
-| L1B             | 10uH            |
+| MAX736/MAX737 | MAX736/MAX737 |
+| - | - |
+| COMPONENT | VALUE |
+| C3B | 22μF |
+| L1B | 10uH |
 
 Note:WhenevaluatingtheMAX739orMAX759,eitherinductor canbeused.Usethe33uHinductortomaximize availableoutputpower.WhenevaluatingtheMAX736or MAX737,useonlythe10uHinductor.SeetheComponent SelectionGuidesectioninthedatasheetforadditional componentinformation.
 
@@ -252,18 +252,18 @@ The bench supply should have a 1A to 3A capability and itscurrentlimitingshouldb
 
 The following chart is a trouble-shooting guide for a malfunctioning board.
 
-| Outputvoltagenegative and not regulated   | 1.Load current is toohigh 2. Outputfiltercapactitor insertedbackwards                                                                  |
-|-------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------|
-| Output voltage positive andnotregulated   | 1.1N5818Schottkydiode insertedbackwards                                                                                                |
-| No output voltage                         | 1. DRV- pin floating. Tie DRV- to GND, VoUT or an intermedi- ate voltage. 2.V+ less than 4V. 3.V+supplyfilter capacitor not connected. |
+| Outputvoltagenegative and not regulated | 1.Load current is toohigh 2. Outputfiltercapactitor insertedbackwards |
+| - | - |
+| Output voltage positive andnotregulated | 1.1N5818Schottkydiode insertedbackwards |
+| No output voltage | 1. DRV- pin floating. Tie DRV- to GND, VoUT or an intermedi- ate voltage. 2.V+ less than 4V. 3.V+supplyfilter capacitor not connected. |
 
 ## MAX739 Evaluation Kit
 
-| Terminal Name   | Function                                                                                                                           |
-|-----------------|------------------------------------------------------------------------------------------------------------------------------------|
-| +^              | PositiveSupplyVoltageInput.Donotexceed the maximumalliowableinput/outputdifferentialvolt- agespecifiedintheAbsoluteMaximumRatings. |
-| VOUT            | NegativeOutputVoltage                                                                                                              |
-| GND             | Ground                                                                                                                             |
-| SHDN            | ShutdownControlpulleduptoV+fornormal operation.Tie toGNDforshutdown.SeeShut- downControlsection.                                   |
+| Terminal Name | Function |
+| - | - |
+| +^ | PositiveSupplyVoltageInput.Donotexceed the maximumalliowableinput/outputdifferentialvolt- agespecifiedintheAbsoluteMaximumRatings. |
+| VOUT | NegativeOutputVoltage |
+| GND | Ground |
+| SHDN | ShutdownControlpulleduptoV+fornormal operation.Tie toGNDforshutdown.SeeShut- downControlsection. |
 
 <!-- image -->

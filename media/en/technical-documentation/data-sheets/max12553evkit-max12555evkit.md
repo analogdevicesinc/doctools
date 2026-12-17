@@ -7,19 +7,19 @@ The MAX12553/MAX12554/MAX12555 evaluation kits (EV kits) are fully assembled and
 
 ## Part Selection Table
 
-| PART NUMBER   |   SPEED (Msps) | APPLICATION          |
-|---------------|----------------|----------------------|
-| MAX12555ETL+  |             95 | IF/Baseband Sampling |
-| MAX12554ETL+  |             80 | IF/Baseband Sampling |
-| MAX12553ETL+  |             65 | IF/Baseband Sampling |
+| PART NUMBER | SPEED (Msps) | APPLICATION |
+| - | - | - |
+| MAX12555ETL+ | 95 | IF/Baseband Sampling |
+| MAX12554ETL+ | 80 | IF/Baseband Sampling |
+| MAX12553ETL+ | 65 | IF/Baseband Sampling |
 
-| DESIGNATION                                      |   QTY | DESCRIPTION                                                                            |
-|--------------------------------------------------|-------|----------------------------------------------------------------------------------------|
-| C1, C2, C7, C33                                  |     4 | 22µF ±20%, 10V tantalum capacitors (B-case) AVX TAJB226M010                            |
-| C3, C4, C6, C8-C12, C17, C21, C27, C34, C43, C45 |    14 | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K KEMET C0402C105K9PAC |
-| C5, C14, C16, C18, C19, C20, C38, C44, C49, C50  |     0 | Not installed , capacitors (0402)                                                      |
-| C13, C15, C22-C26, C42                           |     8 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M KEMET C0402C104K8PAC  |
-| C28                                              |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M KEMET C0805C106K9PAC   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C7, C33 | 4 | 22µF ±20%, 10V tantalum capacitors (B-case) AVX TAJB226M010 |
+| C3, C4, C6, C8-C12, C17, C21, C27, C34, C43, C45 | 14 | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K KEMET C0402C105K9PAC |
+| C5, C14, C16, C18, C19, C20, C38, C44, C49, C50 | 0 | Not installed , capacitors (0402) |
+| C13, C15, C22-C26, C42 | 8 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M KEMET C0402C104K8PAC |
+| C28 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M KEMET C0805C106K9PAC |
 
 ## MAXIM
 
@@ -36,82 +36,82 @@ The MAX12553/MAX12554/MAX12555 evaluation kits (EV kits) are fully assembled and
 
 ## Ordering Information
 
-| PART            | TEMP RANGE   | IC PACKAGE      |
-|-----------------|--------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX12555EVKIT + | 0°C to +70°C | 40 Thin QFN-EP* |
 | MAX12554EVKIT + | 0°C to +70°C | 40 Thin QFN-EP* |
 | MAX12553EVKIT + | 0°C to +70°C | 40 Thin QFN-EP* |
 
 ## Component List
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                                              |
-|------------------------------|-------|------------------------------------------------------------------------------------------|
-| C29, C40, C41, C48, C51, C52 |     0 | Not installed, capacitors (0603)                                                         |
-| C30, C31, C32, C35, C36, C37 |     6 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225M Panasonic ECJ1VB0J225K |
-| C39                          |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K Panasonic ECJ1VB0J475K  |
-| C46, C47                     |     2 | 15pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H150J                        |
-| CLOCK4                       |     0 | Not installed, SMA vertical connector (SMA)                                              |
-| CLOCK, AINP, AINN            |     3 | SMA vertical PC mount connectors (SMA)                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C29, C40, C41, C48, C51, C52 | 0 | Not installed, capacitors (0603) |
+| C30, C31, C32, C35, C36, C37 | 6 | 2.2µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225M Panasonic ECJ1VB0J225K |
+| C39 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K Panasonic ECJ1VB0J475K |
+| C46, C47 | 2 | 15pF ±5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H150J |
+| CLOCK4 | 0 | Not installed, SMA vertical connector (SMA) |
+| CLOCK, AINP, AINN | 3 | SMA vertical PC mount connectors (SMA) |
 
 ## MAX12553/MAX12554/MAX12555 Evaluation Kits
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| T1, T2        |     2 | 1:1 RF transformers Mini-Circuits ADT1-1WT                                     |
-| T3            |     1 | 4:1 RF transformer Mini-Circuits ADT4-6WT                                      |
-| T4            |     0 | Not installed, transformer                                                     |
-| TP1-TP4       |     4 | Miniature PC test points (red) Keystone Electronics 5000                       |
-| TP5, TP6      |     2 | Miniature PC test points (black) Keystone Electronics 5001                     |
-| U1            |     1 | See the EV Kit-Specific Component List                                         |
-| U2            |     1 | Low-voltage, 16-bit register (48-pin TSSOP) Texas Instruments SN74AVC16374DGGR |
-| U3            |     0 | Not installed (SC70-5)                                                         |
-| U4            |     1 | TinyLogic UHS buffer (SC70-5) Fairchild NC7SZ125P5                             |
-| U5            |     0 | Not installed (8-pin SO)                                                       |
-| U6            |     1 | TinyLogic dual UHS inverter (SC70-6) Fairchild NC7WZ04P6                       |
-| -             |     7 | Shunts (JU2-JU8)                                                               |
-| -             |     1 | MAX12553/MAX12554/ MAX12555EVKIT+ PCB                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| T1, T2 | 2 | 1:1 RF transformers Mini-Circuits ADT1-1WT |
+| T3 | 1 | 4:1 RF transformer Mini-Circuits ADT4-6WT |
+| T4 | 0 | Not installed, transformer |
+| TP1-TP4 | 4 | Miniature PC test points (red) Keystone Electronics 5000 |
+| TP5, TP6 | 2 | Miniature PC test points (black) Keystone Electronics 5001 |
+| U1 | 1 | See the EV Kit-Specific Component List |
+| U2 | 1 | Low-voltage, 16-bit register (48-pin TSSOP) Texas Instruments SN74AVC16374DGGR |
+| U3 | 0 | Not installed (SC70-5) |
+| U4 | 1 | TinyLogic UHS buffer (SC70-5) Fairchild NC7SZ125P5 |
+| U5 | 0 | Not installed (8-pin SO) |
+| U6 | 1 | TinyLogic dual UHS inverter (SC70-6) Fairchild NC7WZ04P6 |
+| - | 7 | Shunts (JU2-JU8) |
+| - | 1 | MAX12553/MAX12554/ MAX12555EVKIT+ PCB |
 
 ## EV Kit-Specific Component List
 
-| EV KIT PART NUMBER   | REFERENCE DESIGNATOR   | DESCRIPTION                                               |
-|----------------------|------------------------|-----------------------------------------------------------|
-| MAX12555EVKIT+       | U1                     | MAX12555ETL+ (40-pin, 6mm x 6mm x 0.8mm Thin QFN with EP) |
-| MAX12554EVKIT+       | U1                     | MAX12554ETL+ (40-pin, 6mm x 6mm x 0.8mm Thin QFN with EP) |
-| MAX12553EVKIT+       | U1                     | MAX12553ETL+ (40-pin, 6mm x 6mm x 0.8mm Thin QFN with EP) |
+| EV KIT PART NUMBER | REFERENCE DESIGNATOR | DESCRIPTION |
+| - | - | - |
+| MAX12555EVKIT+ | U1 | MAX12555ETL+ (40-pin, 6mm x 6mm x 0.8mm Thin QFN with EP) |
+| MAX12554EVKIT+ | U1 | MAX12554ETL+ (40-pin, 6mm x 6mm x 0.8mm Thin QFN with EP) |
+| MAX12553EVKIT+ | U1 | MAX12553ETL+ (40-pin, 6mm x 6mm x 0.8mm Thin QFN with EP) |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| AVX Corp.               | 843-946-0238 | www.avxcorp.com       |
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| Murata Mfg. Co., Ltd.   | 770-436-1300 | www.murata.com        |
-| Panasonic Corp.         | 714-373-7366 | www.panasonic.com     |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX12553, MAX12554, or MAX12555 when contacting these component suppliers.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                                                                                                           |
-|---------------------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| D1                        |     1 | Dual Schottky diode (SOT23) Central Semiconductor CMPD6263S, lead free (Top Mark: D96) Vishay BAS70-04 (Top Mark: 74) Diodes Inc. BAS70-04-7-F (Top Mark: K74 or K7D) |
-| D2                        |     0 | Not installed , diode (SOT23)                                                                                                                                         |
-| J1                        |     1 | Dual-row, 2 x 20, 40-pin header                                                                                                                                       |
-| JU1, JU9, JU10            |     0 | Not installed , 2-pin headers                                                                                                                                         |
-| JU2-JU8                   |     7 | 3-pin headers                                                                                                                                                         |
-| L1-L4                     |     4 | EMI filters Murata NFM41PC204F1H3B                                                                                                                                    |
-| R1, R8, R11, R15-R28, R31 |     0 | Not installed, resistors (0603)                                                                                                                                       |
-| R2, R12, R13, R14         |     0 | Not installed, resistors (0402)                                                                                                                                       |
-| R3, R4                    |     2 | 75 Ω ±0.5% resistors (0603)                                                                                                                                           |
-| R5, R6                    |     2 | 1.0k Ω ±5% resistors (0402)                                                                                                                                           |
-| R7, R9                    |     2 | 100 Ω ±1% resistors (0603)                                                                                                                                            |
-| R10                       |     1 | 10k Ω potentiometer, 12-turn, 1/4in                                                                                                                                   |
-| R29, R30                  |     2 | 110 Ω ±0.5% resistors (0603)                                                                                                                                          |
-| RA1-RA4                   |     4 | 220 Ω ±5% resistor arrays Panasonic EXB-2HV-221J                                                                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | Dual Schottky diode (SOT23) Central Semiconductor CMPD6263S, lead free (Top Mark: D96) Vishay BAS70-04 (Top Mark: 74) Diodes Inc. BAS70-04-7-F (Top Mark: K74 or K7D) |
+| D2 | 0 | Not installed , diode (SOT23) |
+| J1 | 1 | Dual-row, 2 x 20, 40-pin header |
+| JU1, JU9, JU10 | 0 | Not installed , 2-pin headers |
+| JU2-JU8 | 7 | 3-pin headers |
+| L1-L4 | 4 | EMI filters Murata NFM41PC204F1H3B |
+| R1, R8, R11, R15-R28, R31 | 0 | Not installed, resistors (0603) |
+| R2, R12, R13, R14 | 0 | Not installed, resistors (0402) |
+| R3, R4 | 2 | 75 Ω ±0.5% resistors (0603) |
+| R5, R6 | 2 | 1.0k Ω ±5% resistors (0402) |
+| R7, R9 | 2 | 100 Ω ±1% resistors (0603) |
+| R10 | 1 | 10k Ω potentiometer, 12-turn, 1/4in |
+| R29, R30 | 2 | 110 Ω ±0.5% resistors (0603) |
+| RA1-RA4 | 4 | 220 Ω ±5% resistor arrays Panasonic EXB-2HV-221J |
 
 - ·
 
@@ -184,10 +184,10 @@ The MAX12553, MAX12554, and MAX12555 accept differential or single-ended clock i
 
 Table 1. Clock Input Settings (JU5)
 
-| SHUNT POSITION   | CLKTYP PIN         | CLOCK INPUT CONFIGURATION   |
-|------------------|--------------------|-----------------------------|
-| 1-2*             | Connected to VLDUT | Differential                |
-| 2-3              | Connected to GND   | Single-Ended                |
+| SHUNT POSITION | CLKTYP PIN | CLOCK INPUT CONFIGURATION |
+| - | - | - |
+| 1-2* | Connected to VLDUT | Differential |
+| 2-3 | Connected to GND | Single-Ended |
 
 ## Transformer-Coupled Differential Clock
 
@@ -195,16 +195,16 @@ A single-ended signal connected to the CLOCK SMA connector is converted to a dif
 
 ## Table 2. Clock Drive Settings
 
-| JUMPER   | SHUNT POSITION   | CLOCK MODE                                                                                                                                           |
-|----------|------------------|------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU4      | 2-3              | Single-Ended Clock Mode-See the Clock-Shaping Circuit with Variable Duty Cycle section.                                                              |
-| JU6      | 1-2              | Single-Ended Clock Mode-See the Clock-Shaping Circuit with Variable Duty Cycle section.                                                              |
-| JU7      | 2-3              | Single-Ended Clock Mode-See the Clock-Shaping Circuit with Variable Duty Cycle section.                                                              |
-| JU8      | 2-3              | Single-Ended Clock Mode-See the Clock-Shaping Circuit with Variable Duty Cycle section.                                                              |
-| JU4      | 1-2*             | D i ffer enti al C l ock M od e- A si ng l e- end ed si g nal i s conver ted to a d i ffer enti al si g nal that d r i ves the AD C cl ock i np uts. |
-| JU6      | 2-3*             | D i ffer enti al C l ock M od e- A si ng l e- end ed si g nal i s conver ted to a d i ffer enti al si g nal that d r i ves the AD C cl ock i np uts. |
-| JU7      | 1-2*             | D i ffer enti al C l ock M od e- A si ng l e- end ed si g nal i s conver ted to a d i ffer enti al si g nal that d r i ves the AD C cl ock i np uts. |
-| JU8      | 1-2*             | D i ffer enti al C l ock M od e- A si ng l e- end ed si g nal i s conver ted to a d i ffer enti al si g nal that d r i ves the AD C cl ock i np uts. |
+| JUMPER | SHUNT POSITION | CLOCK MODE |
+| - | - | - |
+| JU4 | 2-3 | Single-Ended Clock Mode-See the Clock-Shaping Circuit with Variable Duty Cycle section. |
+| JU6 | 1-2 | Single-Ended Clock Mode-See the Clock-Shaping Circuit with Variable Duty Cycle section. |
+| JU7 | 2-3 | Single-Ended Clock Mode-See the Clock-Shaping Circuit with Variable Duty Cycle section. |
+| JU8 | 2-3 | Single-Ended Clock Mode-See the Clock-Shaping Circuit with Variable Duty Cycle section. |
+| JU4 | 1-2* | D i ffer enti al C l ock M od e- A si ng l e- end ed si g nal i s conver ted to a d i ffer enti al si g nal that d r i ves the AD C cl ock i np uts. |
+| JU6 | 2-3* | D i ffer enti al C l ock M od e- A si ng l e- end ed si g nal i s conver ted to a d i ffer enti al si g nal that d r i ves the AD C cl ock i np uts. |
+| JU7 | 1-2* | D i ffer enti al C l ock M od e- A si ng l e- end ed si g nal i s conver ted to a d i ffer enti al si g nal that d r i ves the AD C cl ock i np uts. |
+| JU8 | 1-2* | D i ffer enti al C l ock M od e- A si ng l e- end ed si g nal i s conver ted to a d i ffer enti al si g nal that d r i ves the AD C cl ock i np uts. |
 
 Install a shunt across pins 1-2 of jumper JU5 for differential  clock  operation. Note: While in transformercoupled differential clock mode, power to VCLK should not be applied unless R10 is turned to one extreme to avoid unnecessary triggering of U6. Unnecessary triggering could potentially disturb the ground plane with unwanted spur energy.
 
@@ -249,10 +249,10 @@ The MAX12553, MAX12554, and MAX12555 each feature an active-high global device p
 
 ## Table 3. Power-Down Settings (JU2)
 
-| SHUNT POSITION   | PD PIN             | EV KIT OPERATION   |
-|------------------|--------------------|--------------------|
-| 1-2              | Connected to VLDUT | Powered Down       |
-| 2-3*             | Connected to GND   | Normal Operation   |
+| SHUNT POSITION | PD PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2 | Connected to VLDUT | Powered Down |
+| 2-3* | Connected to GND | Normal Operation |
 
 <!-- image -->
 
@@ -282,10 +282,10 @@ Set the digital output coding to either two's-complement or Gray-code format by 
 
 ## Table 4. Output Code Settings (JU3)
 
-| SHUNT POSITION   | G/ T PIN           | DIGITAL OUTPUT FORMAT   |
-|------------------|--------------------|-------------------------|
-| 1-2              | Connected to VLDUT | Gray Code               |
-| 2-3*             | Connected to GND   | Two's Complement        |
+| SHUNT POSITION | G/ T PIN | DIGITAL OUTPUT FORMAT |
+| - | - | - |
+| 1-2 | Connected to VLDUT | Gray Code |
+| 2-3* | Connected to GND | Two's Complement |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -297,9 +297,9 @@ The MAX12553, MAX12554, and MAX12555 feature a 14-bit, parallel, CMOS-compatible
 
 ## Table 5. Output Bit Locations (J1)
 
-| CLOCK             | DOR   | BIT D13   | BIT D12   | BIT D11   | BIT D10   | BIT D9   | BIT D8   | BIT D7   | BIT D6   | BIT D5   | BIT D4   | BIT D3   | BIT D2   | BIT D1   | BIT D0   |
-|-------------------|-------|-----------|-----------|-----------|-----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|
-| J1-3 CLKO barb2up | J1-7  | J1-11     | J1-13     | J1-15     | J1-17     | J1-19    | J1-21    | J1-23    | J1-25    | J1-27    | J1-29    | J1-31    | J1-33    | J1-35    | J1-37    |
+| CLOCK | DOR | BIT D13 | BIT D12 | BIT D11 | BIT D10 | BIT D9 | BIT D8 | BIT D7 | BIT D6 | BIT D5 | BIT D4 | BIT D3 | BIT D2 | BIT D1 | BIT D0 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| J1-3 CLKO barb2up | J1-7 | J1-11 | J1-13 | J1-15 | J1-17 | J1-19 | J1-21 | J1-23 | J1-25 | J1-27 | J1-29 | J1-31 | J1-33 | J1-35 | J1-37 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

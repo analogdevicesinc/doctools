@@ -3,18 +3,18 @@
 
 The MAX8678 evaluation kit (EV kit) is a fully assembled and tested printed-circuit board (PCB) for evaluating the MAX8678 white LED charge pump with mono class AB audio amplifier. The MAX8678 EV kit drives up to four LEDs for backlighting. In addition, the EV kit is able to drive a combined loudspeaker/earpiece speaker for the mono audio amplifier. An on-board pulse generator provides an easy way to evaluate the MAX8678's amplifier gain adjustment and LED dimming.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                            |
-|--------------------------|-------|----------------------------------------------------------------------------------------|
-| C1, C2, C4, C5, C12, C13 |     6 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K TDK C1005X5R0J105K  |
-| C3, C7, C8               |     3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K                       |
-| C6                       |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K TDK C1608X5R0J475K |
-| C9, C11                  |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H100D                         |
-| D1-D4                    |     4 | White LEDs Nichia NSCW215T                                                             |
-| D5, D6                   |     2 | Green LEDs (0603) Panasonic LNJ308G8TRA                                                |
-| J1                       |     0 | Not installed, 10-pin (2 x 5) header, 0.1in spacing                                    |
-| JU1, JU7                 |     2 | 3-pin headers                                                                          |
-| JU2-JU5                  |     4 | 2-pin headers                                                                          |
-| JU6                      |     0 | Not installed, PCB short                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C5, C12, C13 | 6 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K TDK C1005X5R0J105K |
+| C3, C7, C8 | 3 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K |
+| C6 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K TDK C1608X5R0J475K |
+| C9, C11 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H100D |
+| D1-D4 | 4 | White LEDs Nichia NSCW215T |
+| D5, D6 | 2 | Green LEDs (0603) Panasonic LNJ308G8TRA |
+| J1 | 0 | Not installed, 10-pin (2 x 5) header, 0.1in spacing |
+| JU1, JU7 | 2 | 3-pin headers |
+| JU2-JU5 | 4 | 2-pin headers |
+| JU6 | 0 | Not installed, PCB short |
 
 <!-- image -->
 
@@ -29,27 +29,27 @@ The MAX8678 evaluation kit (EV kit) is a fully assembled and tested printed-circ
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8678EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                              |
-|---------------|-------|----------------------------------------------------------------------------------------------------------|
-| R1, R2        |     2 | 470k Ω ±5% resistors (0402)                                                                              |
-| R3, R4        |     2 | 220 Ω ±5% resistors (0402)                                                                               |
-| R5            |     1 | 10k Ω ±5% resistor (0402)                                                                                |
-| S1-S5         |     5 | Momentary pushbutton switches Panasonic EVQ-PHP03T                                                       |
-| U1            |     1 | White LED charge pump with mono Class AB audio amplifier (16 thin QFN) Maxim MAX8678ETE+ (Top Mark: AFF) |
-| U2            |     1 | Maxim low-power LCD microcontroller (68 QFN) MAXQ2000-RAX+                                               |
-| U3            |     1 | Maxim ultra-low-noise LDO linear regulator (5 SC70) MAX8511EXK25+ (Top Mark: ADV)                        |
-| Y1            |     1 | 16MHz crystal Citizen HC49US16.000MABJ-U ECS ECS-160-20-4X Vishay XT9S20ANA16M                           |
-| Y2            |     0 | Not installed, 32.768kHz crystal (1206)                                                                  |
-| -             |     6 | Shunts, 2 position                                                                                       |
-| -             |     1 | PCB: MAX8678 Evaluation Kit+                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 470k Ω ±5% resistors (0402) |
+| R3, R4 | 2 | 220 Ω ±5% resistors (0402) |
+| R5 | 1 | 10k Ω ±5% resistor (0402) |
+| S1-S5 | 5 | Momentary pushbutton switches Panasonic EVQ-PHP03T |
+| U1 | 1 | White LED charge pump with mono Class AB audio amplifier (16 thin QFN) Maxim MAX8678ETE+ (Top Mark: AFF) |
+| U2 | 1 | Maxim low-power LCD microcontroller (68 QFN) MAXQ2000-RAX+ |
+| U3 | 1 | Maxim ultra-low-noise LDO linear regulator (5 SC70) MAX8511EXK25+ (Top Mark: ADV) |
+| Y1 | 1 | 16MHz crystal Citizen HC49US16.000MABJ-U ECS ECS-160-20-4X Vishay XT9S20ANA16M |
+| Y2 | 0 | Not installed, 32.768kHz crystal (1206) |
+| - | 6 | Shunts, 2 position |
+| - | 1 | PCB: MAX8678 Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -61,14 +61,14 @@ For pricing, delivery, and ordering information, please contact Maxim Direct 1-8
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Kamaya, Inc.                           | 260-489-1533 | www.kamaya.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Kamaya, Inc. | 260-489-1533 | www.kamaya.com |
 | Murata Electronics North America, Inc. | 814-237-1431 | www.murata-northamerica.com |
-| Nichia Corp.                           | 248-352-6575 | www.nichia.com              |
-| Panasonic Corp.                        | 800-405-0652 | www.panasonic.com           |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| Panasonic Corp. | 800-405-0652 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8678 when contacting these component suppliers.
 
@@ -91,16 +91,16 @@ The MAX8678 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1. Jumper Positions
 
-| JUMPER   | POSITIONS                                               | POSITIONS                                         | POSITIONS                                 |
-|----------|---------------------------------------------------------|---------------------------------------------------|-------------------------------------------|
-| JUMPER   | OPEN                                                    | 1-2                                               | 2-3                                       |
-| JU1      | -                                                       | Differential audio input                          | Single-ended audio input                  |
-| JU2      | IN- input filter capacitor is used                      | IN- input filter capacitor is not used            | -                                         |
-| JU3      | IN+ input filter capacitor is used                      | IN+ input filter capacitor is not used            | -                                         |
-| JU4      | An external pulse generator controls the dimming        | The on-board pulse generator controls the dimming | -                                         |
-| JU5      | An external pulse generator controls the amplifier gain | The on-board pulse generator controls the gain    | -                                         |
-| JU6      | JU6 connects the input supply to the LEDs               | JU6 connects the input supply to the LEDs         | JU6 connects the input supply to the LEDs |
-| JU7      | The pulse generator is not powered                      | The pulse generator is powered from IN1           | The pulse generator is powered from IN2   |
+| JUMPER | POSITIONS | POSITIONS | POSITIONS |
+| - | - | - | - |
+| JUMPER | OPEN | 1-2 | 2-3 |
+| JU1 | - | Differential audio input | Single-ended audio input |
+| JU2 | IN- input filter capacitor is used | IN- input filter capacitor is not used | - |
+| JU3 | IN+ input filter capacitor is used | IN+ input filter capacitor is not used | - |
+| JU4 | An external pulse generator controls the dimming | The on-board pulse generator controls the dimming | - |
+| JU5 | An external pulse generator controls the amplifier gain | The on-board pulse generator controls the gain | - |
+| JU6 | JU6 connects the input supply to the LEDs | JU6 connects the input supply to the LEDs | JU6 connects the input supply to the LEDs |
+| JU7 | The pulse generator is not powered | The pulse generator is powered from IN1 | The pulse generator is powered from IN2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -140,13 +140,13 @@ Using the on-board pulse generator, press S2 to increase LED brightness or press
 
 ## Table 2. Pulse-Generator Controls
 
-| PUSHBUTTON   | FUNCTION                                                                                                                                                                                                                 |
-|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| S1           | Used to activate the LED demo. The MAX8678 EV kit changes the brightness of LED1-LED4 in a predefined sequence. Press S2 or S3 to stop the demo.                                                                         |
-| S2           | Used to increase the brightness of LED1-LED4. When maximum brightness is reached, an additional press of S2 forces the MAX8678 to enter power-down mode for the LEDs.                                                    |
-| S3           | Used to decrease the brightness of LED1-LED4. When minimum brightness is reached, an additional press of S3 turns off the MAX8678 LEDs. Pressing S3 when the LEDs are off turns the LEDs on at full brightness.          |
-| S4           | Used to increase gain of the audio amplifier. When maximum gain is reached, an additional press of S4 turns off the audio amplifier. Pressing S4 when the audio amplifier is off turns the amplifier on at minimum gain. |
-| S5           | Used to decrease gain of the audio amplifier. When minimum gain is reached, an additional press of S3 turns off the audio amplifier. Pressing S5 when the audio amplifier is off turns the amplifier on at maximum gain. |
+| PUSHBUTTON | FUNCTION |
+| - | - |
+| S1 | Used to activate the LED demo. The MAX8678 EV kit changes the brightness of LED1-LED4 in a predefined sequence. Press S2 or S3 to stop the demo. |
+| S2 | Used to increase the brightness of LED1-LED4. When maximum brightness is reached, an additional press of S2 forces the MAX8678 to enter power-down mode for the LEDs. |
+| S3 | Used to decrease the brightness of LED1-LED4. When minimum brightness is reached, an additional press of S3 turns off the MAX8678 LEDs. Pressing S3 when the LEDs are off turns the LEDs on at full brightness. |
+| S4 | Used to increase gain of the audio amplifier. When maximum gain is reached, an additional press of S4 turns off the audio amplifier. Pressing S4 when the audio amplifier is off turns the amplifier on at minimum gain. |
+| S5 | Used to decrease gain of the audio amplifier. When minimum gain is reached, an additional press of S3 turns off the audio amplifier. Pressing S5 when the audio amplifier is off turns the amplifier on at maximum gain. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

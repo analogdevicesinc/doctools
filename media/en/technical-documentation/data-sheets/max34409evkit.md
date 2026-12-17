@@ -35,51 +35,51 @@ Evaluates: MAX34409
 
 ## Component List
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                      |
-|----------------------------|-------|------------------------------------------------------------------|
-| C1A-C1D, C2A-C2D, C211     |     9 | 1µF, X7R ceramic capacitors (0805)                               |
-| C10, C11, C212             |     3 | 0.1µF, X7R ceramic capacitors (0805)                             |
-| C201, C202, C204           |     3 | 10µF, X7R ceramic capacitors (0805)                              |
-| C203, C214                 |     2 | 0.01µF, X7R ceramic capacitors (0805)                            |
-| C213                       |     1 | 220nF, X7R ceramic capacitor (0805)                              |
-| C215                       |     0 | Do not populate, ceramic capacitor (0805)                        |
-| D1, D2                     |     2 | Red LEDs (1206)                                                  |
-| D20, D21                   |     2 | Dual red/green LEDs                                              |
-| D22                        |     1 | Schottky diode Panasonic DB2W31900L                              |
-| J1, J22                    |     2 | 4-pin headers, 2.54mm pitch                                      |
-| J1A-J1D                    |     4 | 2-position screw terminals, 6.35mm pitch Phoenix Contact 1714955 |
-| J20                        |     1 | Mini-USB 5-pin female header                                     |
-| J21                        |     0 | Do not populate, 2-pin header                                    |
-| J23                        |     1 | 8-pin (2 x 4) header, 2.54mm pitch                               |
-| R1A-R1D, R2A-R2D           |     8 | 100Ω ±1% resistors (0805)                                        |
-| R3-R3D                     |     4 | 2mΩ ±1% resistors (2512)                                         |
-| R4A-R4D, R5A- R5D, R6A-R6D |     0 | Do not populate, resistors (2512)                                |
-| R10, R11, R213             |     3 | 2.2kΩ ±1% resistors (0805)                                       |
-| R12, R15, R211, R212       |     4 | 330Ω ±1% resistors (0805)                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1A-C1D, C2A-C2D, C211 | 9 | 1µF, X7R ceramic capacitors (0805) |
+| C10, C11, C212 | 3 | 0.1µF, X7R ceramic capacitors (0805) |
+| C201, C202, C204 | 3 | 10µF, X7R ceramic capacitors (0805) |
+| C203, C214 | 2 | 0.01µF, X7R ceramic capacitors (0805) |
+| C213 | 1 | 220nF, X7R ceramic capacitor (0805) |
+| C215 | 0 | Do not populate, ceramic capacitor (0805) |
+| D1, D2 | 2 | Red LEDs (1206) |
+| D20, D21 | 2 | Dual red/green LEDs |
+| D22 | 1 | Schottky diode Panasonic DB2W31900L |
+| J1, J22 | 2 | 4-pin headers, 2.54mm pitch |
+| J1A-J1D | 4 | 2-position screw terminals, 6.35mm pitch Phoenix Contact 1714955 |
+| J20 | 1 | Mini-USB 5-pin female header |
+| J21 | 0 | Do not populate, 2-pin header |
+| J23 | 1 | 8-pin (2 x 4) header, 2.54mm pitch |
+| R1A-R1D, R2A-R2D | 8 | 100Ω ±1% resistors (0805) |
+| R3-R3D | 4 | 2mΩ ±1% resistors (2512) |
+| R4A-R4D, R5A- R5D, R6A-R6D | 0 | Do not populate, resistors (2512) |
+| R10, R11, R213 | 3 | 2.2kΩ ±1% resistors (0805) |
+| R12, R15, R211, R212 | 4 | 330Ω ±1% resistors (0805) |
 
 Evaluates: MAX34409
 
-| DESIGNATION                                           |   QTY | DESCRIPTION                                                     |
-|-------------------------------------------------------|-------|-----------------------------------------------------------------|
-| R13, R14, R201, R202, R214                            |     5 | 0Ω ±1% resistors (0805)                                         |
-| R203, R205                                            |     2 | 560Ω ±1% resistors (0805)                                       |
-| R204                                                  |     1 | 100kΩ ±1% resistor (0805)                                       |
-| R206                                                  |     1 | 45.3kΩ ±1% resistor (0805)                                      |
-| R207                                                  |     1 | 10kΩ ±1% resistor (0805)                                        |
-| R210                                                  |     1 | 4.7kΩ ±1% resistor (0805)                                       |
-| R215, R216                                            |     0 | Do not populate, resistors (0805)                               |
-| S1                                                    |     1 | SPDT slide switch                                               |
-| TP1A-TP1D, TP2A-TP2D, TP3A-TP3D, TP4A-TP4D, TP10-TP15 |    22 | White test points                                               |
-| TP7, TP8, TP16                                        |     3 | Red test points                                                 |
-| TP17-TP19                                             |     3 | Black test points                                               |
-| U1                                                    |     1 | SMBus quad current monitor (16 TQFN-EP*) Maxim MAX34409ETE+     |
-| U20                                                   |     1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO              |
-| U21                                                   |     1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+ |
-| U22                                                   |     1 | 500mALDO regulator (8 TDFN-EP*) Maxim MAX8902BATA+              |
-| X1                                                    |     1 | 48MHz, 3.3V oscillator (SMD) AVX KC3225A48.0000C30E00           |
-| -                                                     |     4 | Jumpers/shunts                                                  |
-| -                                                     |     1 | Mini-USB cable                                                  |
-| -                                                     |     1 | PCB: MAX34409 EV Kit                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R13, R14, R201, R202, R214 | 5 | 0Ω ±1% resistors (0805) |
+| R203, R205 | 2 | 560Ω ±1% resistors (0805) |
+| R204 | 1 | 100kΩ ±1% resistor (0805) |
+| R206 | 1 | 45.3kΩ ±1% resistor (0805) |
+| R207 | 1 | 10kΩ ±1% resistor (0805) |
+| R210 | 1 | 4.7kΩ ±1% resistor (0805) |
+| R215, R216 | 0 | Do not populate, resistors (0805) |
+| S1 | 1 | SPDT slide switch |
+| TP1A-TP1D, TP2A-TP2D, TP3A-TP3D, TP4A-TP4D, TP10-TP15 | 22 | White test points |
+| TP7, TP8, TP16 | 3 | Red test points |
+| TP17-TP19 | 3 | Black test points |
+| U1 | 1 | SMBus quad current monitor (16 TQFN-EP*) Maxim MAX34409ETE+ |
+| U20 | 1 | Microcontroller (28 SO) Microchip PIC18LF2550-I/SO |
+| U21 | 1 | 50mA to 600mA current-limit switch (6 SOT23) Maxim MAX4995AAUT+ |
+| U22 | 1 | 500mALDO regulator (8 TDFN-EP*) Maxim MAX8902BATA+ |
+| X1 | 1 | 48MHz, 3.3V oscillator (SMD) AVX KC3225A48.0000C30E00 |
+| - | 4 | Jumpers/shunts |
+| - | 1 | Mini-USB cable |
+| - | 1 | PCB: MAX34409 EV Kit |
 
 * EP = Exposed pad.
 
@@ -89,8 +89,8 @@ Evaluates: MAX34409
 
 ## MAX34409 EV Kit Files
 
-| FILE                           | DESCRIPTION         |
-|--------------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX34409EVKSoftwareInstall.EXE | Application program |
 
 Note:
@@ -197,30 +197,30 @@ Figure 3. MAX34409 Monitor Load Current
 
 All efforts were made to ensure that each EV kit works on the	first	try,	right	out-of-the-box.	In	the	rare	occasion	that a	problem	is	suspected,	See	Table	3	to	help	troubleshoot the issue.
 
-| SWITCH   | POSITION   | DESCRIPTION             |
-|----------|------------|-------------------------|
-| S1       | High       | ENA: Enables shutdown.  |
-| S1       | Low        | ENA: Disables shutdown. |
+| SWITCH | POSITION | DESCRIPTION |
+| - | - | - |
+| S1 | High | ENA: Enables shutdown. |
+| S1 | Low | ENA: Disables shutdown. |
 
 ## Table 2. Description of LEDs (D1, D2, D20, D21)
 
-| LED         | COLOR   | DESCRIPTION                                                                                                                 |
-|-------------|---------|-----------------------------------------------------------------------------------------------------------------------------|
-| D1          | Red     | ALERT: An overcurrent threshold was exceeded for longer than the overcurrent delay.                                         |
-| D2          | Red     | SHTDN: An overcurrent threshold was exceeded for longer than the shutdown delay.                                            |
-| D20 (POWER) | Red     | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit.                                |
-| D20 (POWER) | Green   | USB Power: USB power supply is on.                                                                                          |
-| D21 (COM)   | Red     | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received. |
-| D21 (COM)   | Green   | Initialized: Hardware has been initialized by software.                                                                     |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D1 | Red | ALERT: An overcurrent threshold was exceeded for longer than the overcurrent delay. |
+| D2 | Red | SHTDN: An overcurrent threshold was exceeded for longer than the shutdown delay. |
+| D20 (POWER) | Red | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit. |
+| D20 (POWER) | Green | USB Power: USB power supply is on. |
+| D21 (COM) | Red | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received. |
+| D21 (COM) | Green | Initialized: Hardware has been initialized by software. |
 
 ## Table 3. Troubleshooting
 
-| SYMPTOM                                                            | CHECK                                                        | SOLUTION                                                                                                                                                                                                                                                                   |
-|--------------------------------------------------------------------|--------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI indicates: Hardware not found                                  | Is the LED labeled D20 red?                                  | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface.                                                                                                          |
-| GUI indicates: Hardware not found                                  | Does the LED labeled D21 turn green when the GUI is running? | If not, then exit the GUI and try running it again. If D21 still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message indicating that the hardware is ready to use. Run the GUI again. |
-| GUI indicates: Hardware not found                                  | Are any of the LEDs illuminated?                             | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port.                                                                                                                                                             |
-| GUI indicates Read Failed! and all slave addresses are being found | J23                                                          | Make sure all four jumpers on J23 are populated.                                                                                                                                                                                                                           |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI indicates: Hardware not found | Is the LED labeled D20 red? | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
+| GUI indicates: Hardware not found | Does the LED labeled D21 turn green when the GUI is running? | If not, then exit the GUI and try running it again. If D21 still does not turn green, then exit the GUI and try connecting the USB cable to a different USB port on the PC and wait for a Windows message indicating that the hardware is ready to use. Run the GUI again. |
+| GUI indicates: Hardware not found | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from the USB. Try a different USB cable or a different USB port. |
+| GUI indicates Read Failed! and all slave addresses are being found | J23 | Make sure all four jumpers on J23 are populated. |
 
 Evaluates: MAX34409
 
@@ -244,8 +244,8 @@ Figure 6. MAX34409 EV Kit PCB Layout-Bottom
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX34409EVKIT# | EV Kit |
 
 # Denotes an RoHS-compliant device that may include lead(Pb), which is exempt under the RoHS requirements.
@@ -256,9 +256,9 @@ Evaluates: MAX34409
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

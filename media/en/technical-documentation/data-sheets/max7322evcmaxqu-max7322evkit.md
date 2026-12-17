@@ -17,19 +17,19 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX7322 EV System
 
-| PART          |   QTY | DESCRIPTION            |
-|---------------|-------|------------------------|
-| MAX7322EVKIT+ |     1 | MAX7322 EV kit         |
-| CMAXQUSB+     |     1 | Serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX7322EVKIT+ | 1 | MAX7322 EV kit |
+| CMAXQUSB+ | 1 | Serial-interface board |
 
 ## MAX7322 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C1            |     1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106K  |
-| C2            |     1 | 0.1µF ±15%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
-| D1, D3        |     2 | Red LEDs (PLCC4) OPTEK OVSASBC2R8                               |
-| D2, D4        |     2 | Green LEDs (PLCC4) OPTEK OVSAGBC2R8                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A106K |
+| C2 | 1 | 0.1µF ±15%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
+| D1, D3 | 2 | Red LEDs (PLCC4) OPTEK OVSASBC2R8 |
+| D2, D4 | 2 | Green LEDs (PLCC4) OPTEK OVSAGBC2R8 |
 
 - ♦ 400kHz I 2 C/2-Wire Serial Interface
 - ♦ 1.71V to 5.5V Operation Voltage
@@ -44,31 +44,31 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART              | TYPE      | INTERFACE                    |
-|-------------------|-----------|------------------------------|
-| MAX7322EVKIT +    | EV kit    | User-supplied I 2C interface |
-| MAX7322EVCMAXQU + | EV system | CMAXQUSB board               |
+| PART | TYPE | INTERFACE |
+| - | - | - |
+| MAX7322EVKIT + | EV kit | User-supplied I 2C interface |
+| MAX7322EVCMAXQU + | EV system | CMAXQUSB board |
 
 Note: The MAX7322 EV kit software is designed for use with the complete EV system. The EV system includes both the Maxim CMAXQUSB board and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim CMAXQUSB board.
 
 ## Component Lists
 
-| DESIGNATION      |   QTY | DESCRIPTION                          |
-|------------------|-------|--------------------------------------|
-| D5, D6           |     0 | Not installed, LEDs (PLCC2)          |
-| J1               |     1 | 2 x 10 right-angle female receptacle |
-| JU1, JU2         |     2 | 5-pin headers                        |
-| JU3              |     1 | 2-pin header                         |
-| JU4              |     1 | 3-pin header                         |
-| R1, R3           |     2 | 150 Ω ±5% resistors (0603)           |
-| R2, R4           |     2 | 82 Ω ±5% resistors (0603)            |
-| R5, R6, R9       |     3 | 10k Ω ±5% resistors (0603)           |
-| R7, R8, R10, R11 |     0 | Not installed, resistors (0603)      |
-| R12              |     1 | 2k Ω ±5% resistor (0603)             |
-| S1, S2           |     2 | Pushbutton switches                  |
-| S3, S4           |     0 | Not installed, pushbutton switches   |
-| U1               |     1 | MAX7322ATE+ (16-pinTQFN,3mmx 3mm)    |
-| -                |     1 | PCB: MAX7322 Evaluation Kit+         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D5, D6 | 0 | Not installed, LEDs (PLCC2) |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1, JU2 | 2 | 5-pin headers |
+| JU3 | 1 | 2-pin header |
+| JU4 | 1 | 3-pin header |
+| R1, R3 | 2 | 150 Ω ±5% resistors (0603) |
+| R2, R4 | 2 | 82 Ω ±5% resistors (0603) |
+| R5, R6, R9 | 3 | 10k Ω ±5% resistors (0603) |
+| R7, R8, R10, R11 | 0 | Not installed, resistors (0603) |
+| R12 | 1 | 2k Ω ±5% resistor (0603) |
+| S1, S2 | 2 | Pushbutton switches |
+| S3, S4 | 0 | Not installed, pushbutton switches |
+| U1 | 1 | MAX7322ATE+ (16-pinTQFN,3mmx 3mm) |
+| - | 1 | PCB: MAX7322 Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -80,10 +80,10 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | WEBSITE               |
-|--------------------|--------------|-----------------------|
-| OPTEK Technologies | 800-341-4747 | www.optekinc.com      |
-| TDK Corp.          | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| OPTEK Technologies | 800-341-4747 | www.optekinc.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX7322 when contacting these component suppliers.
 
@@ -116,12 +116,12 @@ The MAX7322 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## MAX7322 EV Kit Files
 
-| INSTALL.EXE             | Installs the EV kit files on your computer   |
-|-------------------------|----------------------------------------------|
-| MAX7322.EXE             | Application program                          |
-| FTD2XX.INF              | USB device driver file                       |
-| UNINST.INI              | Uninstalls the EV kit software               |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file            |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| - | - |
+| MAX7322.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -193,41 +193,41 @@ To use the MAX7322 EV kit with a user-supplied I 2 C interface, install the shun
 
 ## Table 1. The I 2 C Address Configuration
 
-| SHUNT POSITION   | SHUNT POSITION   | I 2 C ADDRESS   |
-|------------------|------------------|-----------------|
-| JU2              | JU1              |                 |
-| 1-4 (SCL)*       | 1-3 (GND)*       | 1100000x (0xC0) |
-| 1-4 (SCL)        | 1-2 (VCC)        | 1100001x (0xC2) |
-| 1-4 (SCL)        | 1-4 (SCL)        | 1100010x (0xC4) |
-| 1-4 (SCL)        | 1-5 (SDA)        | 1100011x (0xC6) |
-| 1-5 (SDA)        | 1-3 (GND)        | 1100100x (0xC8) |
-| 1-5 (SDA)        | 1-2 (VCC)        | 1100101x (0xCA) |
-| 1-5 (SDA)        | 1-4 (SCL)        | 1100110x (0xCC) |
-| 1-5 (SDA)        | 1-5 (SDA)        | 1100111x (0xCE) |
-| 1-3 (GND)        | 1-3 (GND)        | 1101000x (0xD0) |
-| 1-3 (GND)        | 1-2 (VCC)        | 1101001x (0xD2) |
-| 1-3 (GND)        | 1-4 (SCL)        | 1101010x (0xD4) |
-| 1-3 (GND)        | 1-5 (SDA)        | 1101011x (0xD6) |
-| 1-2 (VCC)        | 1-3 (GND)        | 1101100x (0xD8) |
-| 1-2 (VCC)        | 1-2 (VCC)        | 1101101x (0xDA) |
-| 1-2 (VCC)        | 1-4 (SCL)        | 1101110x (0xDC) |
-| 1-2 (VCC)        | 1-5 (SDA)        | 1101111x (0xDE) |
+| SHUNT POSITION | SHUNT POSITION | I 2 C ADDRESS |
+| - | - | - |
+| JU2 | JU1 |  |
+| 1-4 (SCL)* | 1-3 (GND)* | 1100000x (0xC0) |
+| 1-4 (SCL) | 1-2 (VCC) | 1100001x (0xC2) |
+| 1-4 (SCL) | 1-4 (SCL) | 1100010x (0xC4) |
+| 1-4 (SCL) | 1-5 (SDA) | 1100011x (0xC6) |
+| 1-5 (SDA) | 1-3 (GND) | 1100100x (0xC8) |
+| 1-5 (SDA) | 1-2 (VCC) | 1100101x (0xCA) |
+| 1-5 (SDA) | 1-4 (SCL) | 1100110x (0xCC) |
+| 1-5 (SDA) | 1-5 (SDA) | 1100111x (0xCE) |
+| 1-3 (GND) | 1-3 (GND) | 1101000x (0xD0) |
+| 1-3 (GND) | 1-2 (VCC) | 1101001x (0xD2) |
+| 1-3 (GND) | 1-4 (SCL) | 1101010x (0xD4) |
+| 1-3 (GND) | 1-5 (SDA) | 1101011x (0xD6) |
+| 1-2 (VCC) | 1-3 (GND) | 1101100x (0xD8) |
+| 1-2 (VCC) | 1-2 (VCC) | 1101101x (0xDA) |
+| 1-2 (VCC) | 1-4 (SCL) | 1101110x (0xDC) |
+| 1-2 (VCC) | 1-5 (SDA) | 1101111x (0xDE) |
 
 ## Table 2. Reset Jumper Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| JU3      | 1-2              | Reset            |
-| JU3      | Open*            | Normal operation |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2 | Reset |
+| JU3 | Open* | Normal operation |
 
 *Default position.
 
 Table 3. V+ Selection Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                    |
-|----------|------------------|------------------------------------------------|
-| JU4      | 1-2              | User-provided 1.71V to 5.5V power supply (VDD) |
-| JU4      | 2-3*             | Powered by CMAXQUSB                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | 1-2 | User-provided 1.71V to 5.5V power supply (VDD) |
+| JU4 | 2-3* | Powered by CMAXQUSB |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

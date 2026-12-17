@@ -127,26 +127,26 @@ Some applications require driving large capacitive loads. To improve stability o
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                     |
-|----------|------------------|---------------------------------------------------------------------------------|
-| JU1      | 1-2*             | INA- to GND                                                                     |
-| JU1      | 2-3              | Apply external VREF to INA- for dc bias on output                               |
-| JU1      | Not Installed    | INA- terminal floating                                                          |
-| JU2      | Install          | INA+ TRIAX shield to GND                                                        |
-| JU2      | Not Installed*   | INA+ TRIAX shield floating                                                      |
-| JU3      | Install          | INB+ TRIAX shield to GND                                                        |
-| JU3      | Not Installed*   | INB+ TRIAX shield floating                                                      |
-| JU4      | 1-2              | Connects INB- to OUTAfor 2 op amp instrumentation amplifier application circuit |
-| JU4      | 1-3              | Apply external VREF to INB- for dc bias on output                               |
-| JU4      | 1-4*             | INB- to GND                                                                     |
-| JU4      | Not Installed    | INB- terminal floating                                                          |
-| JU5      | Install*         | Single-supply operation                                                         |
-| JU5      | Not Installed    | To enable split-supply operation                                                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | INA- to GND |
+| JU1 | 2-3 | Apply external VREF to INA- for dc bias on output |
+| JU1 | Not Installed | INA- terminal floating |
+| JU2 | Install | INA+ TRIAX shield to GND |
+| JU2 | Not Installed* | INA+ TRIAX shield floating |
+| JU3 | Install | INB+ TRIAX shield to GND |
+| JU3 | Not Installed* | INB+ TRIAX shield floating |
+| JU4 | 1-2 | Connects INB- to OUTAfor 2 op amp instrumentation amplifier application circuit |
+| JU4 | 1-3 | Apply external VREF to INB- for dc bias on output |
+| JU4 | 1-4* | INB- to GND |
+| JU4 | Not Installed | INB- terminal floating |
+| JU5 | Install* | Single-supply operation |
+| JU5 | Not Installed | To enable split-supply operation |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40089EVKIT# | EV Kit |
 
 #RoHS-compliant
@@ -155,8 +155,8 @@ Evaluates: MAX40077, MAX40089
 
 ## Component Suppliers
 
-| SUPPLIER                              | WEBSITE                     |
-|---------------------------------------|-----------------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Murata Electronics North America Inc. | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX40089 EV kit when contacting these component suppliers.
@@ -165,23 +165,23 @@ Note: Indicate that you are using the MAX40089 EV kit when contacting these comp
 
 ## MAX40089 EV Kit Bill of Materials
 
-|   ITEM |   QTY | DES REF                                          | MAXINV                   | # PART MFG                     | MANUFACTURER              | VALUE                     | DESCRIPTION                                                                                                                                                                           |
-|--------|-------|--------------------------------------------------|--------------------------|--------------------------------|---------------------------|---------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     2 | C7, C9                                           | 20-004U7-O9              | C2012X5R1H475K125AB            | TDK                       | 4.7µF                     | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7µF; 50V; TOL = 10%; MODEL = ; TG = -55°C TO +85°C; TC = X5R                                                                                   |
-|      2 |     2 | C8, C10                                          | 20-000U1-04A             | N/A                            | N/A                       | 0.1µF                     | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 50V; TOL = 10%; MODEL = CGA SERIES; TG = -55°C TO +125°C; TC = X7R; FORMFACTOR                                                            |
-|      3 |     7 | GND1-GND7                                        | 02-TPMINI5001-00         | 5001                           | KEYSTONE                  | N/A                       | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
-|      4 |     8 | INA+, INA-, INB+, INB-, OUTA, OUTB, OUTFA, OUTFB | 02-TPMINI5002-00         | 5002                           | KEYSTONE                  | N/A                       | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST                                                         |
-|      5 |     2 | INA+/TRIAX1, INB+/TRIAX2                         | 01-CBBJR796P-01          | CBBJR79                        | TROMPETER ELECTRONICS INC | CBBJR79                   | CONNECTOR; BNC; THROUGH HOLE; FEMALE; RIGHT ANGLE; 6PINS                                                                                                                              |
-|      6 |     4 | INA-/BNC2, INB-/BNC3, OUTFA/BNC1, OUTFB/BNC4     | 01-31532952RFX5P-01      | 31-5329-52RFX                  | AMPHENOL                  | 31-5329-52RFX             | CONNECTOR; FEMALE; THROUGH HOLE; BNC 50OHM PCB RECEPTACLE; STRAIGHT; 5PINS                                                                                                            |
-|      7 |     1 | JU1                                              | 01-80010003100010003P-21 | 800-10-003-10-001000           | MILLMAX                   | HEADER_3P                 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS;                                                                                                                    |
-|      8 |     3 | JU2, JU3, JU5                                    | 01-80010002100010002P-21 | 800-10-002-10-001000           | MILLMAX                   | HEADER_2P                 | CONNECTOR, FEMALE, TH, BREAKAWAY, STR, 2PINS                                                                                                                                          |
-|      9 |     1 | JU4                                              | 01-TSW10407LS4P-17       | TSW-104-07-L-S                 | SAMTEC                    | TSW-104-07-L-S            | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS                                                                                                     |
-|     10 |     4 | R1, R3, R11, R15                                 | 80-001K8-70              | TNPW08051K80BE                 | VISHAY DALE               | 1.8K                      | RESISTOR; 0805; 1.8K Ω ; 0.1%; 25PPM; 0.125W; THICK FILM                                                                                                                              |
-|     11 |     4 | R17 R14, R6, R2,                                 | 80-0000R-28              | N/A                            | N/A                       | 0                         | RESISTOR; 0805; 0 Ω ; JUMPER; 0.125W; THICK FILM; FORMFACTOR                                                                                                                          |
-|     12 |     4 | R4, R5, R12, R16                                 | 80-0200R-25              | CRCW0805200RFK; 9C08052A2000FK | VISHAY DALE; YAGEO        | 200                       | RESISTOR; 0805; 200 Ω ; 1%; 100PPM; 0.125W; THICK FILM                                                                                                                                |
-|     13 |     1 | U1                                               | 00-SAMPLE-01             | MAX40077AUT+ MAX40089AUA+      | MAXIM                     | MAX40077AUT+ MAX40089AUA+ | EVKIT PART - IC; AMP; DUAL ULTRA-LOW INPUT BIAS CURRENT; LOW NOISE AMPLIFIER; UMAX8                                                                                                   |
-|     14 |     4 | VDD, VREFA, VREFB, VSS                           | 02-TPMINI5000-00         | 5000                           | KEYSTONE                  | N/A                       | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST   |
-|     15 |     1 | PCB                                              | EPCB                     | MAX                            | MAXIM                     | PCB                       | PCB:MAX                                                                                                                                                                               |
+| ITEM | QTY | DES REF | MAXINV | # PART MFG | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | 2 | C7, C9 | 20-004U7-O9 | C2012X5R1H475K125AB | TDK | 4.7µF | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7µF; 50V; TOL = 10%; MODEL = ; TG = -55°C TO +85°C; TC = X5R |
+| 2 | 2 | C8, C10 | 20-000U1-04A | N/A | N/A | 0.1µF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1µF; 50V; TOL = 10%; MODEL = CGA SERIES; TG = -55°C TO +125°C; TC = X7R; FORMFACTOR |
+| 3 | 7 | GND1-GND7 | 02-TPMINI5001-00 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
+| 4 | 8 | INA+, INA-, INB+, INB-, OUTA, OUTB, OUTFA, OUTFB | 02-TPMINI5002-00 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; NOT FOR COLD TEST |
+| 5 | 2 | INA+/TRIAX1, INB+/TRIAX2 | 01-CBBJR796P-01 | CBBJR79 | TROMPETER ELECTRONICS INC | CBBJR79 | CONNECTOR; BNC; THROUGH HOLE; FEMALE; RIGHT ANGLE; 6PINS |
+| 6 | 4 | INA-/BNC2, INB-/BNC3, OUTFA/BNC1, OUTFB/BNC4 | 01-31532952RFX5P-01 | 31-5329-52RFX | AMPHENOL | 31-5329-52RFX | CONNECTOR; FEMALE; THROUGH HOLE; BNC 50OHM PCB RECEPTACLE; STRAIGHT; 5PINS |
+| 7 | 1 | JU1 | 01-80010003100010003P-21 | 800-10-003-10-001000 | MILLMAX | HEADER_3P | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; |
+| 8 | 3 | JU2, JU3, JU5 | 01-80010002100010002P-21 | 800-10-002-10-001000 | MILLMAX | HEADER_2P | CONNECTOR, FEMALE, TH, BREAKAWAY, STR, 2PINS |
+| 9 | 1 | JU4 | 01-TSW10407LS4P-17 | TSW-104-07-L-S | SAMTEC | TSW-104-07-L-S | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS |
+| 10 | 4 | R1, R3, R11, R15 | 80-001K8-70 | TNPW08051K80BE | VISHAY DALE | 1.8K | RESISTOR; 0805; 1.8K Ω ; 0.1%; 25PPM; 0.125W; THICK FILM |
+| 11 | 4 | R17 R14, R6, R2, | 80-0000R-28 | N/A | N/A | 0 | RESISTOR; 0805; 0 Ω ; JUMPER; 0.125W; THICK FILM; FORMFACTOR |
+| 12 | 4 | R4, R5, R12, R16 | 80-0200R-25 | CRCW0805200RFK; 9C08052A2000FK | VISHAY DALE; YAGEO | 200 | RESISTOR; 0805; 200 Ω ; 1%; 100PPM; 0.125W; THICK FILM |
+| 13 | 1 | U1 | 00-SAMPLE-01 | MAX40077AUT+ MAX40089AUA+ | MAXIM | MAX40077AUT+ MAX40089AUA+ | EVKIT PART - IC; AMP; DUAL ULTRA-LOW INPUT BIAS CURRENT; LOW NOISE AMPLIFIER; UMAX8 |
+| 14 | 4 | VDD, VREFA, VREFB, VSS | 02-TPMINI5000-00 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS = 0.062IN; NOT FOR COLD TEST |
+| 15 | 1 | PCB | EPCB | MAX | MAXIM | PCB | PCB:MAX |
 
 ## MAX40089 EV Kit Schematic
 
@@ -227,10 +227,10 @@ MAX40089 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/18            | Initial release | -               |
-|                 1 | 5/18            | Add board photo | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/18 | Initial release | - |
+| 1 | 5/18 | Add board photo | 2 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

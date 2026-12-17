@@ -24,34 +24,34 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15501EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                                  |   QTY | DESCRIPTION                                                                 |
-|--------------------------------------------------------------|-------|-----------------------------------------------------------------------------|
-| C1, C12, C14                                                 |     3 | 10 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M       |
-| C2, C3                                                       |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J          |
-| C4                                                           |     1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C5-C10, C17, C18, C24-C29, C31, C32, C33, C35, C38, C49, C50 |    21 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K      |
-| C11, C13, C19- C23, C36, C39- C46                            |    16 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K        |
-| C15, C16                                                     |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14 | 3 | 10 F F Q 20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
+| C2, C3 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C4 | 1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C5-C10, C17, C18, C24-C29, C31, C32, C33, C35, C38, C49, C50 | 21 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C11, C13, C19- C23, C36, C39- C46 | 16 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C15, C16 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
-| DESIGNATION                                                       |   QTY | DESCRIPTION                                                            |
-|-------------------------------------------------------------------|-------|------------------------------------------------------------------------|
-| C30                                                               |     1 | 4.7 F F Q 10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C475K  |
-| C34, C37                                                          |     2 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
-| C47, C48                                                          |     2 | 10 F F Q 20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K  |
-| CC                                                                |     0 | Not installed, capacitor (0603)                                        |
-| D1-D6                                                             |     6 | Diodes (SOT23) Central Semi CMPD7000                                   |
-| J1                                                                |     1 | USB type-B right-angle female receptacle                               |
-| J2                                                                |     1 | 20-pin header (2 x 10)                                                 |
-| J3                                                                |     1 | 4-position terminal block                                              |
-| JU1, JU2, JU3, JU6-JU10, JU12- JU16, JU19, JU20, JU25, JU26, JU35 |    18 | 3-pin headers                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C30 | 1 | 4.7 F F Q 10%, 16V X5R ceramic capacitor (0805) Murata GRM21BR61C475K |
+| C34, C37 | 2 | 0.1 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
+| C47, C48 | 2 | 10 F F Q 20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
+| CC | 0 | Not installed, capacitor (0603) |
+| D1-D6 | 6 | Diodes (SOT23) Central Semi CMPD7000 |
+| J1 | 1 | USB type-B right-angle female receptacle |
+| J2 | 1 | 20-pin header (2 x 10) |
+| J3 | 1 | 4-position terminal block |
+| JU1, JU2, JU3, JU6-JU10, JU12- JU16, JU19, JU20, JU25, JU26, JU35 | 18 | 3-pin headers |
 
 ## MAX15501 Evaluation Kit
 
@@ -61,54 +61,54 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 * EP = Exposed pad.
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                 |
-|-----------------------------|-------|-------------------------------------------------------------|
-| JU4, JU5                    |     2 | 4-pin headers                                               |
-| JU18                        |     1 | 5-pin header                                                |
-| JU22, JU23, JU24, JU27-JU34 |    11 | 2-pin headers                                               |
-| L1                          |     1 | Ferrite bead TDK MMZ1608R301A (0603)                        |
-| R1, R2                      |     2 | 27 I Q 5% resistors (0603)                                  |
-| R3                          |     1 | 1.5k I Q 5% resistor (0603)                                 |
-| R4                          |     1 | 470 I Q 5% resistor (0603)                                  |
-| R5                          |     1 | 2.2k I Q 5% resistor (0603)                                 |
-| R6, R7                      |     2 | 10k I Q 5% resistors (0603)                                 |
-| R8                          |     1 | 5.1 I Q 5% resistor (0805)                                  |
-| R10                         |     1 | 169k I Q 1% resistor (0603)                                 |
-| R11                         |     1 | 100k I Q 1% resistor (0603)                                 |
-| R12-R16                     |     0 | Not installed, resistor-short (PC trace) (0603)             |
-| RS1                         |     1 | 48.7 I Q 0.1% sense resistor                                |
-| RS2                         |     1 | 47.5 I Q 0.1% sense resistor                                |
-| RS3                         |     1 | 42.2 I Q 0.1% sense resistor                                |
-| RS4                         |     1 | 41.2 I Q 0.1% sense resistor                                |
-| U1                          |     1 | Analog output conditioner (32 TQFN-EP*) Maxim MAX15501GTJ+  |
-| U2                          |     1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+T |
-| U3                          |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T                 |
-| U4                          |     1 | USB-to-UART converter (32 TQFP)                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU4, JU5 | 2 | 4-pin headers |
+| JU18 | 1 | 5-pin header |
+| JU22, JU23, JU24, JU27-JU34 | 11 | 2-pin headers |
+| L1 | 1 | Ferrite bead TDK MMZ1608R301A (0603) |
+| R1, R2 | 2 | 27 I Q 5% resistors (0603) |
+| R3 | 1 | 1.5k I Q 5% resistor (0603) |
+| R4 | 1 | 470 I Q 5% resistor (0603) |
+| R5 | 1 | 2.2k I Q 5% resistor (0603) |
+| R6, R7 | 2 | 10k I Q 5% resistors (0603) |
+| R8 | 1 | 5.1 I Q 5% resistor (0805) |
+| R10 | 1 | 169k I Q 1% resistor (0603) |
+| R11 | 1 | 100k I Q 1% resistor (0603) |
+| R12-R16 | 0 | Not installed, resistor-short (PC trace) (0603) |
+| RS1 | 1 | 48.7 I Q 0.1% sense resistor |
+| RS2 | 1 | 47.5 I Q 0.1% sense resistor |
+| RS3 | 1 | 42.2 I Q 0.1% sense resistor |
+| RS4 | 1 | 41.2 I Q 0.1% sense resistor |
+| U1 | 1 | Analog output conditioner (32 TQFN-EP*) Maxim MAX15501GTJ+ |
+| U2 | 1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+T |
+| U3 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T |
+| U4 | 1 | USB-to-UART converter (32 TQFP) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| U5            |     1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO)  |
-| U6            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+     |
-| U7            |     1 | 4.096V voltage reference (8 SO) Maxim MAX6126AASA41+ |
-| U8            |     1 | 16-bit DAC (16 TQFN) Maxim MAX5138BGTE+              |
-| U9-U14        |     6 | Level translator (10 F MAX M ) Maxim MAX1840EUB+     |
-| U15           |     1 | 5V LDO (6 TDFN) Maxim MAX5084ATT+                    |
-| U16           |     1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+   |
-| Y1            |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0   |
-| Y2            |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0    |
-| Y3            |     0 | Not installed, crystal                               |
-| -             |    32 | Shunts                                               |
-| -             |     1 | PCB: MAX15501 EVALUATION KIT+                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO) |
+| U6 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U7 | 1 | 4.096V voltage reference (8 SO) Maxim MAX6126AASA41+ |
+| U8 | 1 | 16-bit DAC (16 TQFN) Maxim MAX5138BGTE+ |
+| U9-U14 | 6 | Level translator (10 F MAX M ) Maxim MAX1840EUB+ |
+| U15 | 1 | 5V LDO (6 TDFN) Maxim MAX5084ATT+ |
+| U16 | 1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+ |
+| Y1 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| Y3 | 0 | Not installed, crystal |
+| - | 32 | Shunts |
+| - | 1 | PCB: MAX15501 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX15501 when contacting these component suppliers.
 
@@ -258,18 +258,18 @@ To use the MAX15501 EV kit with a user-supplied digital interface,  first  move 
 
 Two  power  supplies  are  required  to  power  up  the MAX15501  EV  kit.  Connect  the  positive  power  supply (+15V to +32.5V) and the ground to the AVDD and the AGND pads, respectively. Connect the negative power supply (-15V to -32.5V) and the ground to the AVSS and the AGND pads on the MAX15501 EV kit, respectively.
 
-| PIN                                | SIGNAL         | DEVICE           |
-|------------------------------------|----------------|------------------|
-| 1                                  | CS1            | MAX15501         |
-| 2, 4, 6, 8, 10, 12, 14, 16, 18, 20 | Digital ground | -                |
-| 3                                  | SCLK           | MAX15501 and DAC |
-| 5                                  | MOSI           | MAX15501 and DAC |
-| 7                                  | MISO           | MAX15501         |
-| 9                                  | READY          | MAX15501         |
-| 11                                 | ERROR          | MAX15501         |
-| 13                                 | CS2            | MAX15501         |
-| 15                                 | LDAC           | DAC              |
-| 17                                 | CS             | DAC              |
+| PIN | SIGNAL | DEVICE |
+| - | - | - |
+| 1 | CS1 | MAX15501 |
+| 2, 4, 6, 8, 10, 12, 14, 16, 18, 20 | Digital ground | - |
+| 3 | SCLK | MAX15501 and DAC |
+| 5 | MOSI | MAX15501 and DAC |
+| 7 | MISO | MAX15501 |
+| 9 | READY | MAX15501 |
+| 11 | ERROR | MAX15501 |
+| 13 | CS2 | MAX15501 |
+| 15 | LDAC | DAC |
+| 17 | CS | DAC |
 
 By  default, the digital  power-supply  inputs  of  the MAX15501 and the on-board DAC are powered from the USB port. To apply a user-supplied digital power supply to both of the MAX15501 and the on-board DAC, place a shunt on jumper JU12 in the 2-3 position and connect a +2.7V to +5.25V digital supply to the DVDD and the DGND pads.
 
@@ -279,12 +279,12 @@ The  MAX15501  EV  kit  includes  four  on-board  sense resistors  RS1  (48.7 I 
 
 Table 2. Sensing-Resistor Selection Jumper Settings
 
-| SENSING RESISTOR   | JU27      | JU28      | JU29      | JU30      | JU31      | JU32      | JU33      | JU34      |
-|--------------------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|
-| RS1 (48.7 I )      | Installed | Installed | Open      | Open      | Open      | Open      | Open      | Open      |
-| RS2 (47.5 I )      | Open      | Open      | Installed | Installed | Open      | Open      | Open      | Open      |
-| RS3 (42.2 I )      | Open      | Open      | Open      | Open      | Installed | Installed | Open      | Open      |
-| RS4 (41.2 I )      | Open      | Open      | Open      | Open      | Open      | Open      | Installed | Installed |
+| SENSING RESISTOR | JU27 | JU28 | JU29 | JU30 | JU31 | JU32 | JU33 | JU34 |
+| - | - | - | - | - | - | - | - | - |
+| RS1 (48.7 I ) | Installed | Installed | Open | Open | Open | Open | Open | Open |
+| RS2 (47.5 I ) | Open | Open | Installed | Installed | Open | Open | Open | Open |
+| RS3 (42.2 I ) | Open | Open | Open | Open | Installed | Installed | Open | Open |
+| RS4 (41.2 I ) | Open | Open | Open | Open | Open | Open | Installed | Installed |
 
 ## MAX15501 Evaluation Kit
 
@@ -298,40 +298,40 @@ The  load  should  be  connected  between  the  OUTPUT (pin 1) and AGND (pin 2) 
 
 ## Table 3. Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                       |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | MAX15501's ERROR signal connected to on-board microcontroller                                                                                     |
-| JU1      | 2-3              | MAX15501's ERROR signal connected to the J2 connector (pin J2-11)                                                                                 |
-| JU2      | 1-2*             | MAX15501's READY signal connected to on-board microcontroller                                                                                     |
-| JU2      | 2-3              | MAX15501's READY signal connected to the J2 connector (pin J2-9)                                                                                  |
-| JU3      | 1-2*             | MAX15501's OUTDIS signal connected to on-board microcontroller                                                                                    |
-| JU3      | 2-3              | Connect external OUTDIS signal to the on-board OUTDIS pad                                                                                         |
-| JU4      | 1-2              | MAX15501's FSSEL connected to ground                                                                                                              |
-| JU4      | 1-3*             | MAX15501's FSSEL signal connected to on-board microcontroller                                                                                     |
-| JU4      | 1-4              | MAX15501's FSSEL connected to DVDD                                                                                                                |
-| JU5      | 1-2              | MAX15501's FSMODE connected to ground                                                                                                             |
-| JU5      | 1-3*             | MAX15501's FSMODE signal connected to on-board microcontroller                                                                                    |
-| JU5      | 1-4              | MAX15501's FSMODE connected to DVDD                                                                                                               |
-| JU6      | 1-2*             | MAX15501's CS1 signal connected to on-board microcontroller                                                                                       |
-| JU6      | 2-3              | Connect external CS1 signal to pin J2-1 of the J2 connector                                                                                       |
-| JU7      | 1-2*             | SCLK signal connected to on-board microcontroller                                                                                                 |
-| JU7      | 2-3              | Connect external SCLK signal to pin J2-3 of the J2 connector                                                                                      |
-| JU8      | 1-2*             | MAX15501's DIN signal connected to on-board microcontroller                                                                                       |
-| JU8      | 2-3              | Connect external MOSI signal to pin J2-5 of the J2 connector                                                                                      |
-| JU9      | 1-2*             | MAX15501's DOUT signal connected to on-board microcontroller                                                                                      |
-| JU9      | 2-3              | Connect external MISO signal to pin J2-7 of the J2 connector                                                                                      |
-| JU10     | 1-2*             | MAX15501's CS2 signal connected to on-board DAC's READY signal                                                                                    |
-| JU10     | 2-3              | Connect external CS2 signal to pin J2-13 of the J2 connector                                                                                      |
-| JU12     | 1-2*             | MAX15501's DVDD connected to on-board digital supply                                                                                              |
-| JU12     | 2-3              | Connects the external DVDD to the DVDD pad                                                                                                        |
-|          | 1-2*             | MAX15501's AIN signal connected to on-board DAC output                                                                                            |
-| JU13     | 2-3              | Connect external AIN signal to the on-board AIN pad                                                                                               |
-| JU14     | 1-2*             | The OUT signal of the MAX15501 connects to the OUTPUT pin of the J3 connector through a 5.1 I resistor when the shunt is installed on jumper JU22 |
-| JU14     | 2-3              | MAX15501's output connected to the on-board OUT pad                                                                                               |
-| JU15     | 1-2*             | MAX5138's LDAC signal connected to on-board microcontroller                                                                                       |
-| JU15     | 2-3              | Connect external LDAC signal to pin J2-15 of the J2 connector                                                                                     |
-| JU16     | 1-2*             | MAX5138's CS signal connected to on-board microcontroller                                                                                         |
-| JU16     | 2-3              | Connect external CS signal to pin J2-17 of the J2 connector                                                                                       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | MAX15501's ERROR signal connected to on-board microcontroller |
+| JU1 | 2-3 | MAX15501's ERROR signal connected to the J2 connector (pin J2-11) |
+| JU2 | 1-2* | MAX15501's READY signal connected to on-board microcontroller |
+| JU2 | 2-3 | MAX15501's READY signal connected to the J2 connector (pin J2-9) |
+| JU3 | 1-2* | MAX15501's OUTDIS signal connected to on-board microcontroller |
+| JU3 | 2-3 | Connect external OUTDIS signal to the on-board OUTDIS pad |
+| JU4 | 1-2 | MAX15501's FSSEL connected to ground |
+| JU4 | 1-3* | MAX15501's FSSEL signal connected to on-board microcontroller |
+| JU4 | 1-4 | MAX15501's FSSEL connected to DVDD |
+| JU5 | 1-2 | MAX15501's FSMODE connected to ground |
+| JU5 | 1-3* | MAX15501's FSMODE signal connected to on-board microcontroller |
+| JU5 | 1-4 | MAX15501's FSMODE connected to DVDD |
+| JU6 | 1-2* | MAX15501's CS1 signal connected to on-board microcontroller |
+| JU6 | 2-3 | Connect external CS1 signal to pin J2-1 of the J2 connector |
+| JU7 | 1-2* | SCLK signal connected to on-board microcontroller |
+| JU7 | 2-3 | Connect external SCLK signal to pin J2-3 of the J2 connector |
+| JU8 | 1-2* | MAX15501's DIN signal connected to on-board microcontroller |
+| JU8 | 2-3 | Connect external MOSI signal to pin J2-5 of the J2 connector |
+| JU9 | 1-2* | MAX15501's DOUT signal connected to on-board microcontroller |
+| JU9 | 2-3 | Connect external MISO signal to pin J2-7 of the J2 connector |
+| JU10 | 1-2* | MAX15501's CS2 signal connected to on-board DAC's READY signal |
+| JU10 | 2-3 | Connect external CS2 signal to pin J2-13 of the J2 connector |
+| JU12 | 1-2* | MAX15501's DVDD connected to on-board digital supply |
+| JU12 | 2-3 | Connects the external DVDD to the DVDD pad |
+|  | 1-2* | MAX15501's AIN signal connected to on-board DAC output |
+| JU13 | 2-3 | Connect external AIN signal to the on-board AIN pad |
+| JU14 | 1-2* | The OUT signal of the MAX15501 connects to the OUTPUT pin of the J3 connector through a 5.1 I resistor when the shunt is installed on jumper JU22 |
+| JU14 | 2-3 | MAX15501's output connected to the on-board OUT pad |
+| JU15 | 1-2* | MAX5138's LDAC signal connected to on-board microcontroller |
+| JU15 | 2-3 | Connect external LDAC signal to pin J2-15 of the J2 connector |
+| JU16 | 1-2* | MAX5138's CS signal connected to on-board microcontroller |
+| JU16 | 2-3 | Connect external CS signal to pin J2-17 of the J2 connector |
 
 3 and 4 of the terminal block are the Kelvin sense voltage inputs (SENSEVP and SENSEVN) of the MAX15501. The load should also be connected between pins 3 and 4 of the terminal block.
 
@@ -345,44 +345,44 @@ To  construct  the Typical  Operating  Circuit from  the MAX15501 IC data sheet,
 
 Table 3. Jumper Settings (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                                  |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU18     | 1-2              | The +4.096V on-board voltage reference connected to the MAX5138 and the MAX15501                                                                                                             |
-| JU18     | 1-3              | Connect external voltage reference to the on-board DAC_REF pad                                                                                                                               |
-| JU18     | 1-4              | Internal voltage reference of the MAX5138 connected to the MAX15501                                                                                                                          |
-| JU18     | 1-5*             | The +2.5V on-board voltage reference connected to the MAX5138 and the MAX15501                                                                                                               |
-| JU19     | 1-2*             | The OUT signal of the MAX15501 can be connected to the OUTPUT pin of the J3 connector through a sensing resistor. See the Sensing Resistor section for selecting the sense resistor.         |
-| JU19     | 2-3              | The SENSERP signal of the MAX15501 can be connected to ground                                                                                                                                |
-| JU20     | 1-2*             | Connects the SENSERN signal and the sensing resistor to the OUTPUT pin of the J3 connector                                                                                                   |
-| JU20     | 2-3              | Connects the SENSERN signal and the sensing resistor to ground                                                                                                                               |
-| JU22     | 1-2              | Bypasses the sensing resistor and connects the OUT signal of the MAX15501 to the OUTPUT pin of the J3 connector through a 5.1 I resistor when the shunt is installed on pins 1-2 of the JU14 |
-| JU22     | Open*            | The OUT signal of the MAX15501 can be connected to the OUTPUT pin of the J3 connector through a sensing resistor. See the Sensing Resistor section for selecting the sense resistor.         |
-| JU23     | 1-2              | MAX15501's AVSSO connected to the AVSS                                                                                                                                                       |
-| JU23     | Open*            | Three diodes in series connected between AVSSO and AVSS                                                                                                                                      |
-| JU24     | 1-2              | MAX15501's AVDDO connected to the AVDD                                                                                                                                                       |
-| JU24     | Open*            | Three diodes in series connected between AVDDO and AVDD                                                                                                                                      |
-| JU25     | 1-2*             | On-board +4.096V voltage reference powered by on-board +5V supply                                                                                                                            |
-|          | 2-3              | Connects the external supply for the on-board +4.096V voltage reference to the REF_VIN pad                                                                                                   |
-|          | 1-2*             | On-board DAC powered by on-board +5V supply                                                                                                                                                  |
-| JU26     | 2-3              | Connects the external supply for the on-board DAC to the DACVDD pad                                                                                                                          |
-|          | 1-2              | Connects the RS1 resistor to pin 2 of JU19                                                                                                                                                   |
-| JU27     | Open*            | Disconnects the RS1 resistor from JU19                                                                                                                                                       |
-|          | 1-2              | Connects the RS1 resistor to the SENSERP pin of the MAX15501                                                                                                                                 |
-| JU28     | Open*            | Disconnects the RS1 resistor from the SENSERP pin of the MAX15501                                                                                                                            |
-|          | 1-2              | Connects the RS2 resistor to pin 2 of JU19                                                                                                                                                   |
-| JU29     | Open*            | Disconnects the RS2 resistor from JU19                                                                                                                                                       |
-|          | 1-2              | Connects the RS2 resistor to the SENSERP pin of the MAX15501                                                                                                                                 |
-| JU30     | Open*            | Disconnects the RS2 resistor from the SENSERP pin of the MAX15501                                                                                                                            |
-|          | 1-2              | Connects the RS3 resistor to pin 2 of JU19                                                                                                                                                   |
-| JU31     | Open*            | Disconnects the RS3 resistor from JU19                                                                                                                                                       |
-|          | 1-2              | Connects the RS3 resistor to the SENSERP pin of the MAX15501                                                                                                                                 |
-| JU32     | Open*            | Disconnects the RS3 resistor from the SENSERP pin of the MAX15501                                                                                                                            |
-|          | 1-2*             | Connects the RS4 resistor to pin 2 of JU19                                                                                                                                                   |
-| JU33     | Open             | Disconnects the RS4 resistor from JU19                                                                                                                                                       |
-| JU34     | 1-2*             | Connects the RS4 resistor to the SENSERP pin of the MAX15501                                                                                                                                 |
-|          | Open             | Disconnects the RS4 resistor from the SENSERP pin of the MAX15501                                                                                                                            |
-| JU35     |                  | On-board +2.5V voltage reference powered by on-board +5V supply                                                                                                                              |
-|          | 1-2* 2-3         | An external supply connected to the REF_VIN pad powers the on-board +2.5V voltage reference                                                                                                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU18 | 1-2 | The +4.096V on-board voltage reference connected to the MAX5138 and the MAX15501 |
+| JU18 | 1-3 | Connect external voltage reference to the on-board DAC_REF pad |
+| JU18 | 1-4 | Internal voltage reference of the MAX5138 connected to the MAX15501 |
+| JU18 | 1-5* | The +2.5V on-board voltage reference connected to the MAX5138 and the MAX15501 |
+| JU19 | 1-2* | The OUT signal of the MAX15501 can be connected to the OUTPUT pin of the J3 connector through a sensing resistor. See the Sensing Resistor section for selecting the sense resistor. |
+| JU19 | 2-3 | The SENSERP signal of the MAX15501 can be connected to ground |
+| JU20 | 1-2* | Connects the SENSERN signal and the sensing resistor to the OUTPUT pin of the J3 connector |
+| JU20 | 2-3 | Connects the SENSERN signal and the sensing resistor to ground |
+| JU22 | 1-2 | Bypasses the sensing resistor and connects the OUT signal of the MAX15501 to the OUTPUT pin of the J3 connector through a 5.1 I resistor when the shunt is installed on pins 1-2 of the JU14 |
+| JU22 | Open* | The OUT signal of the MAX15501 can be connected to the OUTPUT pin of the J3 connector through a sensing resistor. See the Sensing Resistor section for selecting the sense resistor. |
+| JU23 | 1-2 | MAX15501's AVSSO connected to the AVSS |
+| JU23 | Open* | Three diodes in series connected between AVSSO and AVSS |
+| JU24 | 1-2 | MAX15501's AVDDO connected to the AVDD |
+| JU24 | Open* | Three diodes in series connected between AVDDO and AVDD |
+| JU25 | 1-2* | On-board +4.096V voltage reference powered by on-board +5V supply |
+|  | 2-3 | Connects the external supply for the on-board +4.096V voltage reference to the REF_VIN pad |
+|  | 1-2* | On-board DAC powered by on-board +5V supply |
+| JU26 | 2-3 | Connects the external supply for the on-board DAC to the DACVDD pad |
+|  | 1-2 | Connects the RS1 resistor to pin 2 of JU19 |
+| JU27 | Open* | Disconnects the RS1 resistor from JU19 |
+|  | 1-2 | Connects the RS1 resistor to the SENSERP pin of the MAX15501 |
+| JU28 | Open* | Disconnects the RS1 resistor from the SENSERP pin of the MAX15501 |
+|  | 1-2 | Connects the RS2 resistor to pin 2 of JU19 |
+| JU29 | Open* | Disconnects the RS2 resistor from JU19 |
+|  | 1-2 | Connects the RS2 resistor to the SENSERP pin of the MAX15501 |
+| JU30 | Open* | Disconnects the RS2 resistor from the SENSERP pin of the MAX15501 |
+|  | 1-2 | Connects the RS3 resistor to pin 2 of JU19 |
+| JU31 | Open* | Disconnects the RS3 resistor from JU19 |
+|  | 1-2 | Connects the RS3 resistor to the SENSERP pin of the MAX15501 |
+| JU32 | Open* | Disconnects the RS3 resistor from the SENSERP pin of the MAX15501 |
+|  | 1-2* | Connects the RS4 resistor to pin 2 of JU19 |
+| JU33 | Open | Disconnects the RS4 resistor from JU19 |
+| JU34 | 1-2* | Connects the RS4 resistor to the SENSERP pin of the MAX15501 |
+|  | Open | Disconnects the RS4 resistor from the SENSERP pin of the MAX15501 |
+| JU35 |  | On-board +2.5V voltage reference powered by on-board +5V supply |
+|  | 1-2* 2-3 | An external supply connected to the REF_VIN pad powers the on-board +2.5V voltage reference |
 
 ## MAX15501 Evaluation Kit
 

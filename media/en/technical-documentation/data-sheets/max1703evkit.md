@@ -7,25 +7,25 @@ The kit, which uses surface-mount components, is fully assembled and tested for 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                             |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 0.22µF, 25V ceramic capacitors                                                                                          |
-| C4            |     1 | 100µF, 10V low-ESR tantalum capacitor: AVX TPSD107M010R0100 or Sprague 593D107X0010D                                    |
-| C5, C6        |     2 | 220µF, 10V low-ESR tantalum capacitors AVX TPSE227M010R0100 or Sprague 593D227X0010E                                    |
-| C7            |     1 | Not installed, optional user capacitor                                                                                  |
-| D1            |     1 | 0.5A, 20V Schottky diode Motorola MBR0520L                                                                              |
-| L1            |     1 | 4.7µH, 3.2A power inductor Sumida CDH74-4R7 Coilcraft DO3316-4R7, Coiltronics UP2B-4R7 or Sumida CDRH 104, 4746-JPS-007 |
-| J1, J2        |     2 | 3-pin jumpers                                                                                                           |
-| J3, J4        |     2 | 2-pin jumpers                                                                                                           |
-| R1, R7, R5    |     3 | 100k Ω 1% resistors                                                                                                     |
-| R2, R4, R6    |     0 | Not installed, user-selected resistor                                                                                   |
-| R3            |     1 | 10 Ω , 5% resistor                                                                                                      |
-| R8, R9        |     2 | 100k Ω , 5% resistors                                                                                                   |
-| R10, R11      |     2 | 1M Ω , 5% resistors                                                                                                     |
-| U1            |     1 | MAX1703ESE                                                                                                              |
-| None          |     4 | Shunts                                                                                                                  |
-| None          |     1 | 3.40' X 2.40' printed circuit board                                                                                     |
-| None          |     1 | MAX1703 data sheet                                                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 0.22µF, 25V ceramic capacitors |
+| C4 | 1 | 100µF, 10V low-ESR tantalum capacitor: AVX TPSD107M010R0100 or Sprague 593D107X0010D |
+| C5, C6 | 2 | 220µF, 10V low-ESR tantalum capacitors AVX TPSE227M010R0100 or Sprague 593D227X0010E |
+| C7 | 1 | Not installed, optional user capacitor |
+| D1 | 1 | 0.5A, 20V Schottky diode Motorola MBR0520L |
+| L1 | 1 | 4.7µH, 3.2A power inductor Sumida CDH74-4R7 Coilcraft DO3316-4R7, Coiltronics UP2B-4R7 or Sumida CDRH 104, 4746-JPS-007 |
+| J1, J2 | 2 | 3-pin jumpers |
+| J3, J4 | 2 | 2-pin jumpers |
+| R1, R7, R5 | 3 | 100k Ω 1% resistors |
+| R2, R4, R6 | 0 | Not installed, user-selected resistor |
+| R3 | 1 | 10 Ω , 5% resistor |
+| R8, R9 | 2 | 100k Ω , 5% resistors |
+| R10, R11 | 2 | 1M Ω , 5% resistors |
+| U1 | 1 | MAX1703ESE |
+| None | 4 | Shunts |
+| None | 1 | 3.40' X 2.40' printed circuit board |
+| None | 1 | MAX1703 data sheet |
 
 ## MAXIM
 
@@ -44,20 +44,20 @@ The kit, which uses surface-mount components, is fully assembled and tested for 
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | PIN-PACKAGE   |
-|--------------|---------------|---------------|
-| MAX1703EVKIT | 0°C to +70°C  | 16 Narrow SO  |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX1703EVKIT | 0°C to +70°C | 16 Narrow SO |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE          | FAX            |
-|-------------|----------------|----------------|
-| AVX         | (803) 946-0690 | (803) 626-3123 |
-| Coilcraft   | (847) 639-6400 | (847) 639-1469 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
 | Coiltronics | (561) 241-7876 | (561) 241-9339 |
-| Motorola    | (602) 244-5303 | (602) 244-4015 |
-| Sprague     | (603) 224-1961 | (603) 224-1430 |
-| Sumida      | (847) 956-0666 | (847) 956-0702 |
+| Motorola | (602) 244-5303 | (602) 244-4015 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (847) 956-0666 | (847) 956-0702 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -89,18 +89,18 @@ The final circuit performance is determined by the quality  of  the  components 
 
 ## Table 1.  Jumper Functions
 
-| JUMPER   | SHUNT POSITION   | PIN CONNECTION                           | MAX1703 OPERATION                                                                                                                                      |
-|----------|------------------|------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1 & 2            | ON connected to GND                      | The MAX1703 is enabled.                                                                                                                                |
-| J1       | 2 & 3            | ON connected to VOUT                     | The MAX1703 is disabled.                                                                                                                               |
-| J1       | Open             | ON is not controlled by the board.       | ON must be driven by a signal connected to the ON pad.                                                                                                 |
-| J2       | 1 & 2            | CLK/SEL pin connected to GND             | Low-power mode, the MAX1703 operates in the PFM mode.                                                                                                  |
-| J2       | 2 & 3            | CLK/SEL pin connected to VOUT            | High-power mode, the MAX1703 operates in the PWM mode.                                                                                                 |
-| J2       | Open             | CLK/SEL connected to CLK/SEL pad         | CLK/SEL pin can be driven by an external source to select the power mode or a 200kHz to 400kHz signal to control the switching frequency.              |
-| J3       | Shorted          | FB pin connected to GND                  | VOUT preset to 5V.                                                                                                                                     |
-| J3       | Open             | FB pin connected to the resistor divider | Output voltage determined by the R4-R5 resistor divider. Note: A resistor must be installed in R4 to set the output voltage before removing the shunt. |
-| J4       | Shorted          | VOUT connected to pull-up resistors      | This jumper is necessary for normal circuit operation.                                                                                                 |
-| J4       | Open             | The pull-up resistors are disconnected   | The J4 shunt should only be removed when testing the MAX1703 shutdown current.                                                                         |
+| JUMPER | SHUNT POSITION | PIN CONNECTION | MAX1703 OPERATION |
+| - | - | - | - |
+| J1 | 1 & 2 | ON connected to GND | The MAX1703 is enabled. |
+| J1 | 2 & 3 | ON connected to VOUT | The MAX1703 is disabled. |
+| J1 | Open | ON is not controlled by the board. | ON must be driven by a signal connected to the ON pad. |
+| J2 | 1 & 2 | CLK/SEL pin connected to GND | Low-power mode, the MAX1703 operates in the PFM mode. |
+| J2 | 2 & 3 | CLK/SEL pin connected to VOUT | High-power mode, the MAX1703 operates in the PWM mode. |
+| J2 | Open | CLK/SEL connected to CLK/SEL pad | CLK/SEL pin can be driven by an external source to select the power mode or a 200kHz to 400kHz signal to control the switching frequency. |
+| J3 | Shorted | FB pin connected to GND | VOUT preset to 5V. |
+| J3 | Open | FB pin connected to the resistor divider | Output voltage determined by the R4-R5 resistor divider. Note: A resistor must be installed in R4 to set the output voltage before removing the shunt. |
+| J4 | Shorted | VOUT connected to pull-up resistors | This jumper is necessary for normal circuit operation. |
+| J4 | Open | The pull-up resistors are disconnected | The J4 shunt should only be removed when testing the MAX1703 shutdown current. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -118,12 +118,12 @@ A separate low-noise ground plane connects pin 5 to the reference and signal gro
 
 Table 2.  Jumper Position for Normal 5.0V Operation
 
-| JUMPER   | SHUNT POSITION   | PIN CONNECTION                           | MAX1703 OPERATION                                      |
-|----------|------------------|------------------------------------------|--------------------------------------------------------|
-| J1       | 1 & 2            | ON pin connected to GND.                 | The MAX1703 is enabled.                                |
-| J2       | 2 & 3            | CLK/SEL pin connected to VOUT.           | High-power mode; the MAX1703 operates in the PWM mode. |
-| J3       | Shorted          | FB pin connected to GND.                 | VOUT is preset to 5V.                                  |
-| J4       | Shorted          | VOUT connected to the pull-up resistors. | This shunt is necessary for normal circuit operation.  |
+| JUMPER | SHUNT POSITION | PIN CONNECTION | MAX1703 OPERATION |
+| - | - | - | - |
+| J1 | 1 & 2 | ON pin connected to GND. | The MAX1703 is enabled. |
+| J2 | 2 & 3 | CLK/SEL pin connected to VOUT. | High-power mode; the MAX1703 operates in the PWM mode. |
+| J3 | Shorted | FB pin connected to GND. | VOUT is preset to 5V. |
+| J4 | Shorted | VOUT connected to the pull-up resistors. | This shunt is necessary for normal circuit operation. |
 
 Figure 1.  MAX1703 EV Kit Schematic
 

@@ -7,28 +7,28 @@ This document provides a list of equipment required to evaluate the device, a st
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | WEBSITE                   |
-|---------------|--------------|---------------------------|
-| Coilcraft     | 800-322-2645 | www.coilcraft.com         |
-| Digi-Key      | 800-344-4539 | www.digikey.com           |
-| Johnson       | 507-833-8822 | www.johnsoncomponents.com |
-| Mini-Circuits | 718-934-4500 | www.minicircuits.com      |
-| Murata        | 770-436-1300 | www.murata.com            |
-| Taiyo Yuden   | 800-322-2496 | www.t-yuden.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 800-322-2645 | www.coilcraft.com |
+| Digi-Key | 800-344-4539 | www.digikey.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-322-2496 | www.t-yuden.com |
 
 Note: When contacting these suppliers, please specify you are using the MAX2396.
 
 SPI and QSPI are trademarks of Motorola, Inc. MICROWIRE is a trademark of National Semiconductor Corp.
 
-| DESIGNATION                                                        |   QTY | DESCRIPTION                                    |
-|--------------------------------------------------------------------|-------|------------------------------------------------|
-| AGC, TCXO                                                          |     2 | 10k Ω variable resistors (potentiometer)       |
-| BG, CSB, I+, I-, LOCK, Q+, Q-, TAGC, TUNE                          |     9 | Digi-Key 5000K-ND                              |
-| C1, C7, C14, C16, C17, C24, C41, C50, C51, C55, C56, C57, C59, C60 |    14 | 100pF capacitors (0402) Murata GRP1555C1H101J  |
-| C2, C32                                                            |     2 | 10nF capacitors (0402) Murata GRP155R71C103K   |
-| C3, C22                                                            |     2 | 1000pF capacitors (0402) Murata GRP155R71H102K |
-| C4, C5                                                             |     2 | 0 Ω resistors (0402)                           |
-| C6, C27, C28, C33-C38, C40, C42, C44, C45, C48, C54, C58           |    16 | 100nF capacitors (0402) Murata GRP155R61A104K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AGC, TCXO | 2 | 10k Ω variable resistors (potentiometer) |
+| BG, CSB, I+, I-, LOCK, Q+, Q-, TAGC, TUNE | 9 | Digi-Key 5000K-ND |
+| C1, C7, C14, C16, C17, C24, C41, C50, C51, C55, C56, C57, C59, C60 | 14 | 100pF capacitors (0402) Murata GRP1555C1H101J |
+| C2, C32 | 2 | 10nF capacitors (0402) Murata GRP155R71C103K |
+| C3, C22 | 2 | 1000pF capacitors (0402) Murata GRP155R71H102K |
+| C4, C5 | 2 | 0 Ω resistors (0402) |
+| C6, C27, C28, C33-C38, C40, C42, C44, C45, C48, C54, C58 | 16 | 100nF capacitors (0402) Murata GRP155R61A104K |
 
 <!-- image -->
 
@@ -47,21 +47,21 @@ SPI and QSPI are trademarks of Motorola, Inc. MICROWIRE is a trademark of Nation
 
 ## Ordering Information
 
-| PART*        | TEMP RANGE         | IC PACKAGE   | APPLICATION   |
-|--------------|--------------------|--------------|---------------|
-| MAX2396EVKIT | -40 ° C to +85 ° C | 28 QFN       | IMT2000/UMTS  |
+| PART* | TEMP RANGE | IC PACKAGE | APPLICATION |
+| - | - | - | - |
+| MAX2396EVKIT | -40 ° C to +85 ° C | 28 QFN | IMT2000/UMTS |
 
 ## Component List
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                                   |
-|----------------------------------|-------|-------------------------------------------------------------------------------|
-| C10-C13, C15, C23, C29, C30, C31 |     9 | Not installed                                                                 |
-| C26                              |     1 | 1µF capacitor (0603) Taiyo Yuden JMK107BJ105MA-B                              |
-| C39, C43, C46, C47               |     4 | 10µF tantalum capacitors (2012) (R code/case 0805-compatible) AVX TAJR106K006 |
-| C49                              |     1 | 47nF capacitor (0402) Murata GRP155R71A473K                                   |
-| C52                              |     1 | 4.7nF capacitor (0402) Murata GRP155R71H472K                                  |
-| C53                              |     1 | 39pF capacitor (0402) Murata GRP1555C1H390J                                   |
-| C89                              |     1 | 0.1µF capacitor (0805) Murata GRM21BR71E104K                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10-C13, C15, C23, C29, C30, C31 | 9 | Not installed |
+| C26 | 1 | 1µF capacitor (0603) Taiyo Yuden JMK107BJ105MA-B |
+| C39, C43, C46, C47 | 4 | 10µF tantalum capacitors (2012) (R code/case 0805-compatible) AVX TAJR106K006 |
+| C49 | 1 | 47nF capacitor (0402) Murata GRP155R71A473K |
+| C52 | 1 | 4.7nF capacitor (0402) Murata GRP155R71H472K |
+| C53 | 1 | 39pF capacitor (0402) Murata GRP1555C1H390J |
+| C89 | 1 | 0.1µF capacitor (0805) Murata GRM21BR71E104K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -71,42 +71,42 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX2396 Evaluation Kit
 
-| DESIGNATION                                                                                  |   QTY | DESCRIPTION                                                     |
-|----------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------|
-| C90                                                                                          |     1 | 1.0µF capacitor (1206) Murata GRM31MR71C105MA01L                |
-| C101                                                                                         |     1 | 0.01µF capacitor (0805) Murata GRM216R71H103K                   |
-| FL1                                                                                          |     1 | 2140MHz saw filter (2140MHz) Murata SAFSD2G14FA0T00R00          |
-| GND, GND2, GND3, JU37, JU38, VCC_EXT, VCC_IC                                                 |     7 | -                                                               |
-| G_LNA, G_MXR, SHDNB                                                                          |     3 | Open                                                            |
-| I, Q                                                                                         |     2 | BNC (50 Ω ) PC board receptacles (jacks) Amphenol 31-5239-52RFX |
-| J9                                                                                           |     1 | -                                                               |
-| JU20, JVCO, VCC_BB, VCC_CP, VCC_DIG, VCC_LNA, VCC_LOGIC, VCC_MXR, VCC_REF, VCC_TCXO, VCC_VCO |    11 | Open                                                            |
-| L1                                                                                           |     1 | 3.3nH inductor (0402) Coilcraft 0402CS_3N3X                     |
-| L2                                                                                           |     1 | Open inductor (0402) (not installed)                            |
-| L4                                                                                           |     1 | 1.8nH inductor (0402) TOKO LL1005-FH1N8S                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C90 | 1 | 1.0µF capacitor (1206) Murata GRM31MR71C105MA01L |
+| C101 | 1 | 0.01µF capacitor (0805) Murata GRM216R71H103K |
+| FL1 | 1 | 2140MHz saw filter (2140MHz) Murata SAFSD2G14FA0T00R00 |
+| GND, GND2, GND3, JU37, JU38, VCC_EXT, VCC_IC | 7 | - |
+| G_LNA, G_MXR, SHDNB | 3 | Open |
+| I, Q | 2 | BNC (50 Ω ) PC board receptacles (jacks) Amphenol 31-5239-52RFX |
+| J9 | 1 | - |
+| JU20, JVCO, VCC_BB, VCC_CP, VCC_DIG, VCC_LNA, VCC_LOGIC, VCC_MXR, VCC_REF, VCC_TCXO, VCC_VCO | 11 | Open |
+| L1 | 1 | 3.3nH inductor (0402) Coilcraft 0402CS_3N3X |
+| L2 | 1 | Open inductor (0402) (not installed) |
+| L4 | 1 | 1.8nH inductor (0402) TOKO LL1005-FH1N8S |
 
 ## Component List (continued)
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                                             |
-|------------------------------------------|-------|-------------------------------------------------------------------------|
-| L5                                       |     1 | 1.3pF capacitor (0402) Murata GRP1555C1H1R3B                            |
-| LD                                       |     1 | -                                                                       |
-| LNA_IN, LNA_OUT, LO_TEST, MXR_IN, REF_IN |     5 | SMA end launch jack receptacles 0.031in Johnson Components 142-0701-881 |
-| R13, R14                                 |     2 | 2.0pF capacitors (0402) Murata GPR1555C1H2R0B                           |
-| R2, R10, R11, R16, R17                   |     5 | 0 Ω resistors (0402)                                                    |
-| R7, R22                                  |     2 | Open resistors (0402) (not installed)                                   |
-| R8                                       |     1 | 100 Ω resistor (0402)                                                   |
-| R9, R18                                  |     2 | 10k Ω resistors (0402)                                                  |
-| R12, R15                                 |     2 | 50 Ω resistors (0402)                                                   |
-| R19, R25                                 |     2 | 1k Ω resistors (0402)                                                   |
-| R23                                      |     1 | 330 Ω resistor (0402)                                                   |
-| RBIAS                                    |     1 | 12k Ω ± 1% resistor (0402)                                              |
-| U1                                       |     1 | MAX2396EGI WCDMA receiver                                               |
-| U2                                       |     1 | Open broadband RF balun (not installed) TDK HHM1537                     |
-| U3, U4                                   |     2 | MAX4444 low-distortion, differential- to-single-ended line drivers      |
-| U5                                       |     1 | Frac-N sigma delta synthesizer MAX2150EGI                               |
-| U9                                       |     1 | MAX8867EUK28 linear regulator                                           |
-| Y1                                       |     1 | 15.36MHz volt control TCXO (19.2MHz) Kinseki VC-TCXO-208C3-15.36        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L5 | 1 | 1.3pF capacitor (0402) Murata GRP1555C1H1R3B |
+| LD | 1 | - |
+| LNA_IN, LNA_OUT, LO_TEST, MXR_IN, REF_IN | 5 | SMA end launch jack receptacles 0.031in Johnson Components 142-0701-881 |
+| R13, R14 | 2 | 2.0pF capacitors (0402) Murata GPR1555C1H2R0B |
+| R2, R10, R11, R16, R17 | 5 | 0 Ω resistors (0402) |
+| R7, R22 | 2 | Open resistors (0402) (not installed) |
+| R8 | 1 | 100 Ω resistor (0402) |
+| R9, R18 | 2 | 10k Ω resistors (0402) |
+| R12, R15 | 2 | 50 Ω resistors (0402) |
+| R19, R25 | 2 | 1k Ω resistors (0402) |
+| R23 | 1 | 330 Ω resistor (0402) |
+| RBIAS | 1 | 12k Ω ± 1% resistor (0402) |
+| U1 | 1 | MAX2396EGI WCDMA receiver |
+| U2 | 1 | Open broadband RF balun (not installed) TDK HHM1537 |
+| U3, U4 | 2 | MAX4444 low-distortion, differential- to-single-ended line drivers |
+| U5 | 1 | Frac-N sigma delta synthesizer MAX2150EGI |
+| U9 | 1 | MAX8867EUK28 linear regulator |
+| Y1 | 1 | 15.36MHz volt control TCXO (19.2MHz) Kinseki VC-TCXO-208C3-15.36 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

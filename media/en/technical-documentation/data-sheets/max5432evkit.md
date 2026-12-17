@@ -11,12 +11,12 @@ The EV kit can also evaluate the MAX5433 (100k Ω ) after IC replacement (U1). T
 
 Windows Vista is a registered trademark of Microsoft Corp.
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                            |
-|----------------------|-------|----------------------------------------------------------------------------------------|
-| C1, C3-C10, C17, C26 |    11 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
-| C2, C13, C15         |     3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M TDK C2012X5R0J106M |
-| C11, C12             |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J   |
-| C14, C16, C21-C25    |     7 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X5R1A105K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17, C26 | 11 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
+| C2, C13, C15 | 3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M TDK C2012X5R0J106M |
+| C11, C12 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J |
+| C14, C16, C21-C25 | 7 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X5R1A105K |
 
 <!-- image -->
 
@@ -36,21 +36,21 @@ Windows Vista is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5432EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C18, C19      |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J   |
-| C20           |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K TDK C1608X7R1H332K |
-| D1            |     1 | Green LED (0603) Panasonic LNJ314G8TRA                                                 |
-| FB1           |     0 | Not installed, ferrite-bead inductor (0603)                                            |
-| JU1           |     1 | 3-pin header                                                                           |
-| JU2-JU6       |     5 | 2-pin headers                                                                          |
-| P1            |     1 | USB series type-B right-angle male receptacle                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18, C19 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J |
+| C20 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K TDK C1608X7R1H332K |
+| D1 | 1 | Green LED (0603) Panasonic LNJ314G8TRA |
+| FB1 | 0 | Not installed, ferrite-bead inductor (0603) |
+| JU1 | 1 | 3-pin header |
+| JU2-JU6 | 5 | 2-pin headers |
+| P1 | 1 | USB series type-B right-angle male receptacle |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -60,23 +60,23 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| R1            |     1 | 0 Ω ±5% resistor (0603)                                                            |
-| R2            |     1 | 220 Ω ±5% resistor (0603)                                                          |
-| R3            |     1 | 10k Ω ±5% resistor (0603)                                                          |
-| R4            |     1 | 2.2k Ω ±5% resistor (0603)                                                         |
-| R5            |     1 | 1.5k Ω ±5% resistor (0603)                                                         |
-| R6, R7        |     2 | 27 Ω ±5% resistors (0603)                                                          |
-| R8-R11        |     4 | 2k Ω ±5% resistors (0603)                                                          |
-| R12           |     1 | 100k Ω ±5% resistor (0603)                                                         |
-| U1            |     1 | Nonvolatile linear taper digital potentiometer (8-pin TDFN-EP*) Maxim MAX5432LETA+ |
-| U2            |     1 | 32-bit microcontroller (68-pin QFN-EP*, 10mm x 10mm) Maxim MAXQ2000-RAX+           |
-| U3            |     1 | 93C46 type 3-wire EEPROM 16-bit architecture (8-pin SO)                            |
-| U4            |     1 | UART-to-USB converter (32-pin TQFP, 7mm x 7mm)                                     |
-| U5            |     1 | 3.3V regulator (5-pin SC70) Maxim MAX8511EXK33+                                    |
-| U6            |     1 | 2.5V regulator (5-pin SC70) Maxim MAX8511EXK25+                                    |
-| U7, U8        |     2 | Low-voltage level translators (10-pin µMAX ® ) Maxim MAX1840EUB+                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0 Ω ±5% resistor (0603) |
+| R2 | 1 | 220 Ω ±5% resistor (0603) |
+| R3 | 1 | 10k Ω ±5% resistor (0603) |
+| R4 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 27 Ω ±5% resistors (0603) |
+| R8-R11 | 4 | 2k Ω ±5% resistors (0603) |
+| R12 | 1 | 100k Ω ±5% resistor (0603) |
+| U1 | 1 | Nonvolatile linear taper digital potentiometer (8-pin TDFN-EP*) Maxim MAX5432LETA+ |
+| U2 | 1 | 32-bit microcontroller (68-pin QFN-EP*, 10mm x 10mm) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 type 3-wire EEPROM 16-bit architecture (8-pin SO) |
+| U4 | 1 | UART-to-USB converter (32-pin TQFP, 7mm x 7mm) |
+| U5 | 1 | 3.3V regulator (5-pin SC70) Maxim MAX8511EXK33+ |
+| U6 | 1 | 2.5V regulator (5-pin SC70) Maxim MAX8511EXK25+ |
+| U7, U8 | 2 | Low-voltage level translators (10-pin µMAX ® ) Maxim MAX1840EUB+ |
 
 ## Quick Start
 
@@ -98,23 +98,23 @@ The MAX5432 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Panasonic Corp.       | 800-344-2112 | www.panasonic.com     |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5432 or MAX5433 when contacting these component suppliers.
 
 ## MAX5432 EV Kit Files
 
-| FILE                | DESCRIPTION                               |
-|---------------------|-------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on the computer |
-| MAX5432.EXE         | Application program                       |
-| FTD2XX.INF          | USB driver file                           |
-| UNINST.INI          | Uninstalls the EV kit software            |
-| USB_Driver_Help.PDF | USB driver installation help file         |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on the computer |
+| MAX5432.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 Note: The MAX5432 EV kit software can be downloaded from www.maxim-ic.com/evkitsoftware.
 
@@ -134,13 +134,13 @@ Save the EV kit software to a temporary folder and uncompress the ZIP file.
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                      |
-|---------------|-------|----------------------------------|
-| Y1            |     1 | 16MHz crystal                    |
-| Y2            |     1 | 6MHz crystal                     |
-| -             |     6 | Shunts                           |
-| -             |     1 | USB high-speed A-to-B cable, 6ft |
-| -             |     1 | PCB: MAX5432 Evaluation Kit+     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 6 | Shunts |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | PCB: MAX5432 Evaluation Kit+ |
 
 - 7) Connect the ohmmeter across the W and L PCB pads.
 - 8) Connect the included USB cable from the PC to the MAX5432 EV kit. A Building Driver Database window pops up in addition to a New Hardware Found message when installing the USB driver for the first time. If a window similar to the one described above does not appear after 30s, remove the USB cable from the board and reconnect it. Administrator privileges are required to install the USB device driver on Windows 2000/XP/Vista.
@@ -214,13 +214,13 @@ The Interface group box contains a Device Address combo box that stores up to fo
 
 ## Table 1. MAX5432 I 2 C Command
 
-| MAX5432 REGISTER   | COMMAND   | COMMAND   | DESCRIPTION                                                                             | EV KIT SOFTWARE CONTROL         |
-|--------------------|-----------|-----------|-----------------------------------------------------------------------------------------|---------------------------------|
-| MAX5432 REGISTER   | BINARY    | HEX       | DESCRIPTION                                                                             | EV KIT SOFTWARE CONTROL         |
-| VREG               | 00010001  | 0x11      | I 2 C data is written to VREG Wiper position updates with I 2 C data No change to NVREG | H-W Volatile L-W Volatile       |
-| NVREG              | 00100001  | 0x21      | I 2 C data is written to NVREG No change to wiper position No change to VREG            | H-W Nonvolatile L-W Nonvolatile |
-| VREGxNVREG         | 01010001  | 0x51      | Copy VREG to NVREG No change to wiper position No change to VREG                        | Store                           |
-| NVREGxVREG         | 01100001  | 0x61      | Copy NVREG to VREG Wiper position updates with NVREG No change to NVREG                 | Recall                          |
+| MAX5432 REGISTER | COMMAND | COMMAND | DESCRIPTION | EV KIT SOFTWARE CONTROL |
+| - | - | - | - | - |
+| MAX5432 REGISTER | BINARY | HEX | DESCRIPTION | EV KIT SOFTWARE CONTROL |
+| VREG | 00010001 | 0x11 | I 2 C data is written to VREG Wiper position updates with I 2 C data No change to NVREG | H-W Volatile L-W Volatile |
+| NVREG | 00100001 | 0x21 | I 2 C data is written to NVREG No change to wiper position No change to VREG | H-W Nonvolatile L-W Nonvolatile |
+| VREGxNVREG | 01010001 | 0x51 | Copy VREG to NVREG No change to wiper position No change to VREG | Store |
+| NVREGxVREG | 01100001 | 0x61 | Copy NVREG to VREG Wiper position updates with NVREG No change to NVREG | Recall |
 
 <!-- image -->
 
@@ -291,23 +291,23 @@ The MAX5432 EV kit can be powered by an external 2.7V to 5.25V DC power supply. 
 
 Table 2. JU1 Jumper Functions (VDD)
 
-| SHUNT POSITION   | VDD PIN CONNECTED TO   | EV KIT POWERED FROM                     |
-|------------------|------------------------|-----------------------------------------|
-| 1-2*             | 3.3V                   | USB interface circuit                   |
-| 2-3              | VIN                    | External power supply (2.7V to 5.25V)   |
-| Open             | Not connected          | Do not use (EV kit will not be powered) |
+| SHUNT POSITION | VDD PIN CONNECTED TO | EV KIT POWERED FROM |
+| - | - | - |
+| 1-2* | 3.3V | USB interface circuit |
+| 2-3 | VIN | External power supply (2.7V to 5.25V) |
+| Open | Not connected | Do not use (EV kit will not be powered) |
 
 *Default position.
 
 Table 4. JU4 Jumper Functions (A0)
 
-| SHUNT POSITION   |                            | ADDRESS     | ADDRESS   | PART             |
-|------------------|----------------------------|-------------|-----------|------------------|
-|                  | A0 PIN CONNECTED TO        | BINARY      | HEX       |                  |
-| Installed*       | GND                        | 010100A 0 Y | 0x50      | MAX5432 L ETA or |
-| Not installed    | VDD (through resistor R12) | 010100A 0 Y | 0x52      | MAX5433 L ETA    |
-| Installed        | GND                        | 010110A 0 Y | 0x58      | MAX5432 M ETA or |
-| Not installed    | VDD (through resistor R12) | 010110A 0 Y | 0x5A      | MAX5433 M ETA    |
+| SHUNT POSITION |  | ADDRESS | ADDRESS | PART |
+| - | - | - | - | - |
+|  | A0 PIN CONNECTED TO | BINARY | HEX |  |
+| Installed* | GND | 010100A 0 Y | 0x50 | MAX5432 L ETA or |
+| Not installed | VDD (through resistor R12) | 010100A 0 Y | 0x52 | MAX5433 L ETA |
+| Installed | GND | 010110A 0 Y | 0x58 | MAX5432 M ETA or |
+| Not installed | VDD (through resistor R12) | 010110A 0 Y | 0x5A | MAX5433 M ETA |
 
 *Default position.
 
@@ -327,10 +327,10 @@ The MAX5432 EV kit circuit features a jumper that pulls the MAX5432 A0 address p
 
 Table 3. JU2 and JU3 Jumper Functions (SCL, SDA)
 
-| SHUNT POSITION   | I 2 C INTERFACE CONTROL SIGNALS CONNECTED TO   | I 2 C INTERFACE SIGNALS CONTROLLED BY          |
-|------------------|------------------------------------------------|------------------------------------------------|
-| Installed*       | USB interface circuit                          | USB interface circuit and EV kit software      |
-| Not installed    | PCB pads                                       | User-supplied external I 2 C interface signals |
+| SHUNT POSITION | I 2 C INTERFACE CONTROL SIGNALS CONNECTED TO | I 2 C INTERFACE SIGNALS CONTROLLED BY |
+| - | - | - |
+| Installed* | USB interface circuit | USB interface circuit and EV kit software |
+| Not installed | PCB pads | User-supplied external I 2 C interface signals |
 
 *Default position.
 
@@ -350,13 +350,13 @@ The  MAX5432  EV  kit  can  also  evaluate  the MAX5432META, MAX5433LETA, or the
 
 Table 5. JU5 and JU6 Jumper Functions (L Signal and GND)
 
-| SHUNT POSITION   | SHUNT POSITION   | L AND GND PADS   | H AND WPADS   | EV KIT FUNCTION                         |
-|------------------|------------------|------------------|---------------|-----------------------------------------|
-| JU5              | JU6              | L AND GND PADS   | H AND WPADS   | EV KIT FUNCTION                         |
-| Not installed*   | Not installed*   | Not connected    | Not connected | Potentiometer                           |
-| Not installed    | Installed        | Not connected    | Connected     | Variable resistor                       |
-| Installed        | Not installed    | Connected        | Not connected | Potentiometer with ground reference     |
-| Installed        | Installed        | Connected        | Connected     | Variable resistor with ground reference |
+| SHUNT POSITION | SHUNT POSITION | L AND GND PADS | H AND WPADS | EV KIT FUNCTION |
+| - | - | - | - | - |
+| JU5 | JU6 | L AND GND PADS | H AND WPADS | EV KIT FUNCTION |
+| Not installed* | Not installed* | Not connected | Not connected | Potentiometer |
+| Not installed | Installed | Not connected | Connected | Variable resistor |
+| Installed | Not installed | Connected | Not connected | Potentiometer with ground reference |
+| Installed | Installed | Connected | Connected | Variable resistor with ground reference |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

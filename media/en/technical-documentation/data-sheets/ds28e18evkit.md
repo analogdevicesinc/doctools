@@ -61,8 +61,8 @@ Figure 5. Typical Setup
 
 ## DS28E18 EV Kit Files
 
-| FILE           | DESCRIPTION     |
-|----------------|-----------------|
+| FILE | DESCRIPTION |
+| - | - |
 | DS28E18 EV Kit | EV kit software |
 
 ## Quick Start
@@ -156,20 +156,20 @@ The DS28E18 EV kit board provides a peripheral module connector  designed  for  
 
 ## Table 1. 1-Wire to I 2 C/SPI Controls
 
-| ELEMENT NAME (TYPE)                       | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-|-------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Find Devices (Action button)              | Triggers the Search ROM command and powers up all discovered devices after adding them to the Device List box. See the log for a detailed flow of the power-up sequence.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| Get Temp (Action button)                  | Example flow for getting temperature from either the DS7505 or MAX31722 peripheral module boards included with the kit using the DS28E18. Only available after clicking Find Devices . To select between modules, configure the device Protocol under the Settings tab. See the DS7505 or MAX31722 data sheet for product specific details and sequences.                                                                                                                                                                                                                                                                                                 |
-| Sequencer Commands (Action buttons)       | Controls used in conjunction with the Sequencer Memory List to build I 2 C/SPI sequences. Only available after clicking Find Devices . To avoid mixing sequences, only one tab can can be used between I 2 C and SPI controls. To select between I² C and SPI controls, configure the device Protocol under the Settings tab.                                                                                                                                                                                                                                                                                                                             |
-| Sequencer Memory List (Data Grid)         | Table used in conjunction with the Sequencer Commands controls to build I 2 C/SPI sequences. Each sequencer command populates and updates this table with its respective command structure recognized by the DS28E18. Data displayed in this list does not reflect the actual data found in the DS28E18 memory and is just a tool used to help manipulate data with the device function commands.                                                                                                                                                                                                                                                         |
+| ELEMENT NAME (TYPE) | DESCRIPTION |
+| - | - |
+| Find Devices (Action button) | Triggers the Search ROM command and powers up all discovered devices after adding them to the Device List box. See the log for a detailed flow of the power-up sequence. |
+| Get Temp (Action button) | Example flow for getting temperature from either the DS7505 or MAX31722 peripheral module boards included with the kit using the DS28E18. Only available after clicking Find Devices . To select between modules, configure the device Protocol under the Settings tab. See the DS7505 or MAX31722 data sheet for product specific details and sequences. |
+| Sequencer Commands (Action buttons) | Controls used in conjunction with the Sequencer Memory List to build I 2 C/SPI sequences. Only available after clicking Find Devices . To avoid mixing sequences, only one tab can can be used between I 2 C and SPI controls. To select between I² C and SPI controls, configure the device Protocol under the Settings tab. |
+| Sequencer Memory List (Data Grid) | Table used in conjunction with the Sequencer Commands controls to build I 2 C/SPI sequences. Each sequencer command populates and updates this table with its respective command structure recognized by the DS28E18. Data displayed in this list does not reflect the actual data found in the DS28E18 memory and is just a tool used to help manipulate data with the device function commands. |
 | Device Function Commands (Action buttons) | Controls used in conjunction with the Sequencer Memory List to manipulate the DS28E18 memory. Click the Select All button, or manually enter the desired address in Address Range box, to specify the location in memory to Write to or Read/Run from. Select between three different device function commands: Write Sequencer (11h) - Writes the data from the highlighted address into the actual memory address. Read Sequencer (22h) - Reads the actual data that resides in memory address highlighted. Run Sequencer: (33h) - Runs the actual data that resides in memory address highlighted. Must click the Execute button to perform an action. |
 
 ## Table 2. Settings Controls
 
-| ELEMENT NAME   | DESCRIPTION                                                                                                                               |
-|----------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| Device         | options to specify action. Customize the desired configuration with                                                                       |
-|                | GPIO Function Commands and register options to specify an action. available drop-down boxes (only available when Write GPIO Configuration |
+| ELEMENT NAME | DESCRIPTION |
+| - | - |
+| Device | options to specify action. Customize the desired configuration with |
+|  | GPIO Function Commands and register options to specify an action. available drop-down boxes (only available when Write GPIO Configuration |
 
 │
 
@@ -187,22 +187,22 @@ For more information on jumper configurations, see Table 3.
 
 ## Table 3. Jumper Settings
 
-| JUMPER   | SETTING      | DETAILS                                                       |
-|----------|--------------|---------------------------------------------------------------|
-| JB1      | Open         | Enable LED, D1 toggle control through GPIOA                   |
-| JB1      | Closed       | Disable LED, D1 toggle control                                |
-| JB2      | Open         | Enable LED, D2 toggle control through GPIOB                   |
-| JB2      | Closed       | Disable LED, D2 toggle control                                |
-| JB3      | Open         | DS28E18 powered through DS9481P-300 3.3V supply               |
-| JB3      | Closed       | DS28E18 powered parasitically through DS9481P-300 1-Wire      |
-| JP4      | Open         | No power being supplied through 12-pin female connector       |
-| JP4      | 3.3V and VDD | 3.3V power being supplied through 12-pin female connector     |
-| JP4      | SENS and VDD | SENS_VDD power being supplied through 12-pin female connector |
+| JUMPER | SETTING | DETAILS |
+| - | - | - |
+| JB1 | Open | Enable LED, D1 toggle control through GPIOA |
+| JB1 | Closed | Disable LED, D1 toggle control |
+| JB2 | Open | Enable LED, D2 toggle control through GPIOB |
+| JB2 | Closed | Disable LED, D2 toggle control |
+| JB3 | Open | DS28E18 powered through DS9481P-300 3.3V supply |
+| JB3 | Closed | DS28E18 powered parasitically through DS9481P-300 1-Wire |
+| JP4 | Open | No power being supplied through 12-pin female connector |
+| JP4 | 3.3V and VDD | 3.3V power being supplied through 12-pin female connector |
+| JP4 | SENS and VDD | SENS_VDD power being supplied through 12-pin female connector |
 
 ## Ordering Information
 
-| PART          | TYPE      |
-|---------------|-----------|
+| PART | TYPE |
+| - | - |
 | DS28E18EVKIT# | EV system |
 
 # Denotes RoHS compliant.
@@ -211,36 +211,36 @@ For more information on jumper configurations, see Table 3.
 
 ## DS28E18 EV Kit Bill of Materials
 
-| DS28E18EVKITBoard   |               |                                                          |               |                   |                                 |                       |          |                    |                                                                                                                                 |
-|---------------------|---------------|----------------------------------------------------------|---------------|-------------------|---------------------------------|-----------------------|----------|--------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| Quantity            | Comment       | Description                                              | Designator    | Part Number       | Manufacture Name                | Notes                 | Vendor   | Vendor Part Number | Datasheet URL                                                                                                                   |
-| 1 1                 | PCB PMOD MALE | DS28E18EVKIT PCB CONN HEADER .100 SINGL R/A 6POS         | J1            | ??? PBC36SBAN     | Sullins Connector Solutions     | 0.100" Tail           | Digi-Key | S1111E-36-ND       | http://www.sullinscorp.com/catalogs/77_PAGE108-109_.100_MALE_HDR.pdf                                                            |
-| 3                   | JUMPBLOCK 1   | CONN HEADER VERT 2POS 2.54MM                             | JB1, JB2, JB3 | PEC02SAAN         | Sullins Connector Solutions     |                       | Digikey  | S1012E-02-ND       | https://www.digikey.com/product-detail/en/sullins-connector-solutions/PEC02SAAN/S1012E-02-ND/859155                             |
-| 2                   | 10K           | RES SMD 1K OHM 1% 1/10W 0603                             | R5, R7        | ERJ-3EKF1002V     | Panasonic Electronic Components | Spool 1017            | Digikey  | P10.0KHTR-ND       | http://industrial.panasonic.com/www-cgi/jvcr13pz.cgi?E+PZ+3+AOA0002+ERJ3EKF1002V+7+WW                                           |
-| 4                   | 4.7K          | RES SMD 4.7K OHM 1% 1/10W 0603                           | R2, R3, R4,   | R6 ERJ-3EKF4701V  | Panasonic Electronic Components |                       | Digikey  | P4.70KHCT-ND       | http://industrial.panasonic.com/www-cgi/jvcr13pz.cgi?E+PZ+3+AOA0002+ERJ3EKF1002V+7+WW                                           |
-| 2                   | 1M            | RES SMD 1M OHM 1% 1/10W 0603                             | R8, R9        | ERJ-3EKF1004V     | Panasonic Electronic Components |                       | Digikey  | P1.00MHCT-ND       | http://industrial.panasonic.com/www-cgi/jvcr13pz.cgi?E+PZ+3+AOA0002+ERJ3EKF1002V+7+WW                                           |
-| 2                   | BSS138LT1G    | MOSFET N-CH 50V 200MA SOT-23                             | Q1, Q2        | BSS138LT1G        | ON SEMICONDUCTOR                | Vgs(th)(Max) 1.5V@1mA | Digikey  | BSS138LT1GOSCT-ND  | http://www.onsemi.com/pub_link/Collateral/BSS138LT1-D.PDF                                                                       |
-| 1                   | 0.47uF        | 0.47µF ±10% 16V Ceramic Capacitor X7R 0603 (1608 Metric) | C1            | C0603C474K4RACTU  | Kemet                           |                       | Digikey  | 399-4922-2-ND      | http://www.kemet.com/datasheets&C0603C104K8RACTU                                                                                |
-| 2                   | GREEN LED     | LED INGAN GREEN CLEAR 0603 SMD                           | D1, D2        | 598-8081-107F     | Dialight                        | LED A, LED B          | Digikey  | 350-2036-1-ND      | http://media.digikey.com/pdf/Data%20Sheets/Dialight%20PDFs/598_Series_0603_Pkg.pdf                                              |
-| 1                   | DS28E18       | 1-Wire® Slave-to-I2C/SPI Master Bridge                   | U1            |                   | Maxim Integrated                |                       |          |                    |                                                                                                                                 |
-| 1                   | JUMPER        | HDR,BRKWAY,.100 3POS VERT,0.318"                         | JP4           | 9-146276-0        | Tyco Electronics                | Cut to 1x3 sections   |          |                    | http://documents.tycoelectronics.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=102972&DocType=CD&DocLang=EN |
-| 1                   | PMOD FEMALE   | CONN RCPT 12POS 0.1 TIN PCB R/A                          | J2            | SSW-106-02-T-D-RA | Samtec Inc.                     |                       |          |                    | http://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf                                                          |
+| DS28E18EVKITBoard |  |  |  |  |  |  |  |  |  |
+| - | - | - | - | - | - | - | - | - | - |
+| Quantity | Comment | Description | Designator | Part Number | Manufacture Name | Notes | Vendor | Vendor Part Number | Datasheet URL |
+| 1 1 | PCB PMOD MALE | DS28E18EVKIT PCB CONN HEADER .100 SINGL R/A 6POS | J1 | ??? PBC36SBAN | Sullins Connector Solutions | 0.100" Tail | Digi-Key | S1111E-36-ND | http://www.sullinscorp.com/catalogs/77_PAGE108-109_.100_MALE_HDR.pdf |
+| 3 | JUMPBLOCK 1 | CONN HEADER VERT 2POS 2.54MM | JB1, JB2, JB3 | PEC02SAAN | Sullins Connector Solutions |  | Digikey | S1012E-02-ND | https://www.digikey.com/product-detail/en/sullins-connector-solutions/PEC02SAAN/S1012E-02-ND/859155 |
+| 2 | 10K | RES SMD 1K OHM 1% 1/10W 0603 | R5, R7 | ERJ-3EKF1002V | Panasonic Electronic Components | Spool 1017 | Digikey | P10.0KHTR-ND | http://industrial.panasonic.com/www-cgi/jvcr13pz.cgi?E+PZ+3+AOA0002+ERJ3EKF1002V+7+WW |
+| 4 | 4.7K | RES SMD 4.7K OHM 1% 1/10W 0603 | R2, R3, R4, | R6 ERJ-3EKF4701V | Panasonic Electronic Components |  | Digikey | P4.70KHCT-ND | http://industrial.panasonic.com/www-cgi/jvcr13pz.cgi?E+PZ+3+AOA0002+ERJ3EKF1002V+7+WW |
+| 2 | 1M | RES SMD 1M OHM 1% 1/10W 0603 | R8, R9 | ERJ-3EKF1004V | Panasonic Electronic Components |  | Digikey | P1.00MHCT-ND | http://industrial.panasonic.com/www-cgi/jvcr13pz.cgi?E+PZ+3+AOA0002+ERJ3EKF1002V+7+WW |
+| 2 | BSS138LT1G | MOSFET N-CH 50V 200MA SOT-23 | Q1, Q2 | BSS138LT1G | ON SEMICONDUCTOR | Vgs(th)(Max) 1.5V@1mA | Digikey | BSS138LT1GOSCT-ND | http://www.onsemi.com/pub_link/Collateral/BSS138LT1-D.PDF |
+| 1 | 0.47uF | 0.47µF ±10% 16V Ceramic Capacitor X7R 0603 (1608 Metric) | C1 | C0603C474K4RACTU | Kemet |  | Digikey | 399-4922-2-ND | http://www.kemet.com/datasheets&C0603C104K8RACTU |
+| 2 | GREEN LED | LED INGAN GREEN CLEAR 0603 SMD | D1, D2 | 598-8081-107F | Dialight | LED A, LED B | Digikey | 350-2036-1-ND | http://media.digikey.com/pdf/Data%20Sheets/Dialight%20PDFs/598_Series_0603_Pkg.pdf |
+| 1 | DS28E18 | 1-Wire® Slave-to-I2C/SPI Master Bridge | U1 |  | Maxim Integrated |  |  |  |  |
+| 1 | JUMPER | HDR,BRKWAY,.100 3POS VERT,0.318" | JP4 | 9-146276-0 | Tyco Electronics | Cut to 1x3 sections |  |  | http://documents.tycoelectronics.com/commerce/DocumentDelivery/DDEController?Action=srchrtrv&DocNm=102972&DocType=CD&DocLang=EN |
+| 1 | PMOD FEMALE | CONN RCPT 12POS 0.1 TIN PCB R/A | J2 | SSW-106-02-T-D-RA | Samtec Inc. |  |  |  | http://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf |
 
-|   DS7505 Module Board Quantity | Comment     | Description                        | Designator   | Part Number         | Manufacture Name            | Vendor   | Vendor Part Number   |                                                                        |
-|--------------------------------|-------------|------------------------------------|--------------|---------------------|-----------------------------|----------|----------------------|------------------------------------------------------------------------|
-|                              1 | PCB         | DS7505 Module Board PCB            |              | ???                 |                             |          |                      |                                                                        |
-|                              1 | 0.1uF       | CAP CER 0.1UF 25V X7R 0603         | C1           | C1608X7R1E104K080AA | TDK Corporation             | Digi-Key | 445-1316-1-ND        | http://www.tdk.com/pdf/general_B11.pdf                                 |
-|                              1 | PMOD FEMALE | CONN RCPT 12POS 0.1 TIN PCB R/A    | J1           | SSW-106-02-T-D-RA   | Samtec Inc.                 | Digi-Key | SAM10026-ND          | http://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf |
-|                              1 | PMOD MALE   | CONN RCPT 12POS 0.1 TIN PCB R/A    | J2           | PRPC006DBAN-M71RC   | Sullins Connector Solutions | Digi-Key | S2111EC-06-ND        | https://drawings-pdf.s3.amazonaws.com/11639.pdf                        |
-|                              1 | DS7505      | Digital Thermometer and Thermostat | U1           | DS7505U+            | Maxim Integrated            |          |                      | https://datasheets.maximintegrated.com/en/ds/DS7505.pdf                |
+| DS7505 Module Board Quantity | Comment | Description | Designator | Part Number | Manufacture Name | Vendor | Vendor Part Number |  |
+| - | - | - | - | - | - | - | - | - |
+| 1 | PCB | DS7505 Module Board PCB |  | ??? |  |  |  |  |
+| 1 | 0.1uF | CAP CER 0.1UF 25V X7R 0603 | C1 | C1608X7R1E104K080AA | TDK Corporation | Digi-Key | 445-1316-1-ND | http://www.tdk.com/pdf/general_B11.pdf |
+| 1 | PMOD FEMALE | CONN RCPT 12POS 0.1 TIN PCB R/A | J1 | SSW-106-02-T-D-RA | Samtec Inc. | Digi-Key | SAM10026-ND | http://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf |
+| 1 | PMOD MALE | CONN RCPT 12POS 0.1 TIN PCB R/A | J2 | PRPC006DBAN-M71RC | Sullins Connector Solutions | Digi-Key | S2111EC-06-ND | https://drawings-pdf.s3.amazonaws.com/11639.pdf |
+| 1 | DS7505 | Digital Thermometer and Thermostat | U1 | DS7505U+ | Maxim Integrated |  |  | https://datasheets.maximintegrated.com/en/ds/DS7505.pdf |
 
-|   MAX31722 Module Board Quantity | Comment     | Description                                                    | Designator   | Part Number         | Manufacture Name                              |          | Vendor Vendor Part Number   | Datasheet URL                                                                                 |
-|----------------------------------|-------------|----------------------------------------------------------------|--------------|---------------------|-----------------------------------------------|----------|-----------------------------|-----------------------------------------------------------------------------------------------|
-|                                1 | PCB         | MAX31723 Module Board PCB                                      |              | ???                 |                                               |          |                             |                                                                                               |
-|                                1 | 0.1uF       | CAP CER 0.1UF 25V X7R 0603                                     | C1           | C1608X7R1E104K080AA | TDK Corporation                               | Digi-Key | 445-1316-1-ND               | http://www.tdk.com/pdf/general_B11.pdf                                                        |
-|                                1 | PMOD FEMALE | CONN RCPT 12POS 0.1 TIN PCB R/A                                | J1           |                     | SSW-106-02-T-D-RA Samtec Inc.                 | Digi-Key | SAM10026-ND                 | http://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf                        |
-|                                1 | PMOD MALE   | CONN RCPT 12POS 0.1 TIN PCB R/A                                | J2           |                     | PRPC006DBAN-M71RC Sullins Connector Solutions | Digi-Key | S2111EC-06-ND               | https://drawings-pdf.s3.amazonaws.com/11639.pdf                                               |
-|                                1 | MAX31722    | Digital Thermometers and Thermostats with SPI/3-Wire Interface | U1           | MAX31722MUA+        | Maxim Integrated                              |          |                             | https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/MAX31723.html |
+| MAX31722 Module Board Quantity | Comment | Description | Designator | Part Number | Manufacture Name |  | Vendor Vendor Part Number | Datasheet URL |
+| - | - | - | - | - | - | - | - | - |
+| 1 | PCB | MAX31723 Module Board PCB |  | ??? |  |  |  |  |
+| 1 | 0.1uF | CAP CER 0.1UF 25V X7R 0603 | C1 | C1608X7R1E104K080AA | TDK Corporation | Digi-Key | 445-1316-1-ND | http://www.tdk.com/pdf/general_B11.pdf |
+| 1 | PMOD FEMALE | CONN RCPT 12POS 0.1 TIN PCB R/A | J1 |  | SSW-106-02-T-D-RA Samtec Inc. | Digi-Key | SAM10026-ND | http://suddendocs.samtec.com/prints/ssw-1xx-xx-xxx-x-xx-xxx-xx-mkt.pdf |
+| 1 | PMOD MALE | CONN RCPT 12POS 0.1 TIN PCB R/A | J2 |  | PRPC006DBAN-M71RC Sullins Connector Solutions | Digi-Key | S2111EC-06-ND | https://drawings-pdf.s3.amazonaws.com/11639.pdf |
+| 1 | MAX31722 | Digital Thermometers and Thermostats with SPI/3-Wire Interface | U1 | MAX31722MUA+ | Maxim Integrated |  |  | https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/MAX31723.html |
 
 ## DS28E18 EV Kit Schematic
 
@@ -264,10 +264,10 @@ Evaluates: DS28E18
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION         | PAGES CHANGED   |
-|-------------------|-----------------|---------------------|-----------------|
-|                 0 | 6/20            | Initial release     | -               |
-|                 1 | 11/21           | Updated Quick Start | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/20 | Initial release | - |
+| 1 | 11/21 | Updated Quick Start | 2 |
 
 <!-- image -->
 

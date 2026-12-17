@@ -38,9 +38,9 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| TYPE      | PART               |
-|-----------|--------------------|
-| EV Kit    | MAX5960LEVKIT +    |
+| TYPE | PART |
+| - | - |
+| EV Kit | MAX5960LEVKIT + |
 | EV System | MAX5960LEVCMAXQU + |
 
 Note: The MAX5960L EV kit software can be downloaded from the Maxim website at www.maxim-ic.com/evkitsoftware. However, the CMAXQUSB interface board is required to interface the EV kit to a computer when using the software.
@@ -51,58 +51,58 @@ Note: The MAX5960L EV kit software can be downloaded from the Maxim website at w
 
 ## MAX5960L EV System
 
-| PART           |   QTY | DESCRIPTION             |
-|----------------|-------|-------------------------|
-| MAX5960LEVKIT+ |     1 | MAX5960L evaluation kit |
-| CMAXQUSB+      |     1 | SMBus interface board   |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5960LEVKIT+ | 1 | MAX5960L evaluation kit |
+| CMAXQUSB+ | 1 | SMBus interface board |
 
 ## MAX5960L EV Kit
 
-| DESIGNATION                                         |   QTY | DESCRIPTION                                                                       |
-|-----------------------------------------------------|-------|-----------------------------------------------------------------------------------|
-| C1, C3, C40, C41, C42                               |     5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K               |
-| C2, C4, C11, C14, C17, C20, C24, C25, C28, C30      |     0 | Not installed, ceramic capacitors (0805)                                          |
-| C5, C10, C15, C16, C21, C22, C23, C26, C27, C31-C34 |    13 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K                 |
-| C12, C18, C29                                       |     3 | 10µF ±20%, 25V X7R ceramic capacitors (1812) TDK 4532X7R1E106M                    |
-| C13                                                 |     1 | 1500µF, 16V electrolytic capacitor (12.5mm x 13.5mm case) Panasonic EEVFK1C152Q   |
-| C19                                                 |     1 | 3300µF, 6.3V, low-Z electrolytic capacitor (12.5mm x 13.5mm case) SANYO 6CE3300KX |
-| C35                                                 |     1 | 100µF, 6.3V, low-Z electrolytic capacitor (6.3mm x 6.0mm case) SANYO 6CE100KX     |
-| D1                                                  |     1 | 1A, 40V Schottky diode (SOD-123) Diodes Inc. 1N5819HW-F                           |
-| D2-D14, D17, D18, D21                               |    16 | Green surface-mount LEDs (1206)                                                   |
-| D15, D16, D19, D20                                  |     4 | Yellow surface-mount LEDs (1206)                                                  |
-| J1-J4                                               |     4 | PCI Express x16 connectors Molex 87715-9305                                       |
-| J5-J8                                               |     4 | 8-pin headers                                                                     |
-| J9                                                  |     1 | 2 x 10 right-angle female receptacle                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C40, C41, C42 | 5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2, C4, C11, C14, C17, C20, C24, C25, C28, C30 | 0 | Not installed, ceramic capacitors (0805) |
+| C5, C10, C15, C16, C21, C22, C23, C26, C27, C31-C34 | 13 | 1µF ±10%, 16V X7R ceramic capacitors (0805) Murata GRM21BR71C105K |
+| C12, C18, C29 | 3 | 10µF ±20%, 25V X7R ceramic capacitors (1812) TDK 4532X7R1E106M |
+| C13 | 1 | 1500µF, 16V electrolytic capacitor (12.5mm x 13.5mm case) Panasonic EEVFK1C152Q |
+| C19 | 1 | 3300µF, 6.3V, low-Z electrolytic capacitor (12.5mm x 13.5mm case) SANYO 6CE3300KX |
+| C35 | 1 | 100µF, 6.3V, low-Z electrolytic capacitor (6.3mm x 6.0mm case) SANYO 6CE100KX |
+| D1 | 1 | 1A, 40V Schottky diode (SOD-123) Diodes Inc. 1N5819HW-F |
+| D2-D14, D17, D18, D21 | 16 | Green surface-mount LEDs (1206) |
+| D15, D16, D19, D20 | 4 | Yellow surface-mount LEDs (1206) |
+| J1-J4 | 4 | PCI Express x16 connectors Molex 87715-9305 |
+| J5-J8 | 4 | 8-pin headers |
+| J9 | 1 | 2 x 10 right-angle female receptacle |
 
 ## Component Lists
 
 ## MAX5960L EV Kit (continued)
 
-| DESIGNATION                                                                    |   QTY | DESCRIPTION                                                                                    |
-|--------------------------------------------------------------------------------|-------|------------------------------------------------------------------------------------------------|
-| JU1-JU4, JU9, JU10, JU15, JU16                                                 |     8 | 2-pin headers                                                                                  |
-| JU5-JU8, JU11-JU14                                                             |     8 | 3-pin headers                                                                                  |
-| N1-N8                                                                          |     8 | 20V, 13.4A n-channel MOSFETs (8-pin SO) Vishay Si7448DP-T1-E3                                  |
-| R1-R6, R11-R16, R73, R76, R82, R83, R84, R90, R93, R99-R104                    |    25 | 10k Ω ±5% resistors (0603)                                                                     |
-| R7-R10, R17, R18                                                               |     0 | Not installed, resistors (0603)                                                                |
-| R30, R36, R45, R50                                                             |     4 | 1k Ω ±5% resistors (1206)                                                                      |
-| R31, R35, R38, R42, R46, R49, R52, R55                                         |     0 | Not installed, resistors (0805)                                                                |
-| R32, R34, R47, R48                                                             |     4 | 0.008 Ω ±1%, 0.5W sense resistors (2010) Vishay WSL20108L000FEA or IRC LRC-LRF2010LF-01-R008-G |
-| R33                                                                            |     1 | 750 Ω ±1% resistor (1210)                                                                      |
-| R37, R41, R43, R44, R51, R56, R57, R58, R74, R75, R80, R81, R91, R92, R97, R98 |    16 | 150 Ω ±5% resistors (0603)                                                                     |
-| R39, R40, R53, R54                                                             |     4 | 0.005 Ω ±1%, 0.5W sense resistors (2010) Vishay WSL20105L000FEA                                |
-| R70, R71, R78, R79, R88, R89, R95, R96                                         |     8 | 51k Ω ±5% resistors (0603)                                                                     |
-| R72, R77, R94, R111                                                            |     4 | 3.3k Ω ±5% resistors (0603)                                                                    |
-| SW1-SW4                                                                        |     4 | SPST momentary-contact switches                                                                |
-| SW5-SW12                                                                       |     8 | SPDT slide switches                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU4, JU9, JU10, JU15, JU16 | 8 | 2-pin headers |
+| JU5-JU8, JU11-JU14 | 8 | 3-pin headers |
+| N1-N8 | 8 | 20V, 13.4A n-channel MOSFETs (8-pin SO) Vishay Si7448DP-T1-E3 |
+| R1-R6, R11-R16, R73, R76, R82, R83, R84, R90, R93, R99-R104 | 25 | 10k Ω ±5% resistors (0603) |
+| R7-R10, R17, R18 | 0 | Not installed, resistors (0603) |
+| R30, R36, R45, R50 | 4 | 1k Ω ±5% resistors (1206) |
+| R31, R35, R38, R42, R46, R49, R52, R55 | 0 | Not installed, resistors (0805) |
+| R32, R34, R47, R48 | 4 | 0.008 Ω ±1%, 0.5W sense resistors (2010) Vishay WSL20108L000FEA or IRC LRC-LRF2010LF-01-R008-G |
+| R33 | 1 | 750 Ω ±1% resistor (1210) |
+| R37, R41, R43, R44, R51, R56, R57, R58, R74, R75, R80, R81, R91, R92, R97, R98 | 16 | 150 Ω ±5% resistors (0603) |
+| R39, R40, R53, R54 | 4 | 0.005 Ω ±1%, 0.5W sense resistors (2010) Vishay WSL20105L000FEA |
+| R70, R71, R78, R79, R88, R89, R95, R96 | 8 | 51k Ω ±5% resistors (0603) |
+| R72, R77, R94, R111 | 4 | 3.3k Ω ±5% resistors (0603) |
+| SW1-SW4 | 4 | SPST momentary-contact switches |
+| SW5-SW12 | 8 | SPDT slide switches |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                                                                                                |   QTY | DESCRIPTION                    |
-|------------------------------------------------------------------------------------------------------------|-------|--------------------------------|
-| TP3,TP5,TP7,TP8, TP20,TP22,TP25, TP26,TP28,TP30, TP32,TP33,TP34, TP37,TP38,TP40, TP43,TP44,TP45, OUT1-OUT4 |    23 | PC test points, red            |
-| TP11-TP18, TP23, TP29, TP41, TP46, TP47, TP48, TP53, TP54                                                  |    16 | PC test points, black          |
-| TP21, TP24, TP27, TP31, TP35, TP36, TP39, TP42, TP50, TP51                                                 |    10 | PC test points, miniature, red |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TP3,TP5,TP7,TP8, TP20,TP22,TP25, TP26,TP28,TP30, TP32,TP33,TP34, TP37,TP38,TP40, TP43,TP44,TP45, OUT1-OUT4 | 23 | PC test points, red |
+| TP11-TP18, TP23, TP29, TP41, TP46, TP47, TP48, TP53, TP54 | 16 | PC test points, black |
+| TP21, TP24, TP27, TP31, TP35, TP36, TP39, TP42, TP50, TP51 | 10 | PC test points, miniature, red |
 
 Required equipment:
 
@@ -113,39 +113,39 @@ Required equipment:
 
 ## MAX5960L EV Kit (continued)
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                                             |
-|----------------------------|-------|-----------------------------------------------------------------------------------------|
-| U1                         |     1 | Quad PCI Express hot-swap controller (80-pin TQFP 12mm x 12mm x 1mm) Maxim MAX5960LECS+ |
-| U2, U3, U4                 |     3 | Maxim 16-port I/O expanders (24-pin thin QFN, 4mm x 4mm) MAX7313ATG+                    |
-| VIN1, VIN2, VIN3, GND, GND |     5 | Uninsulated banana jacks                                                                |
-| -                          |    16 | Shunts (JU1-JU16)                                                                       |
-| -                          |    10 | Rubber bumpers                                                                          |
-| -                          |     1 | PCB: MAX5960L Evaluation Kit+                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Quad PCI Express hot-swap controller (80-pin TQFP 12mm x 12mm x 1mm) Maxim MAX5960LECS+ |
+| U2, U3, U4 | 3 | Maxim 16-port I/O expanders (24-pin thin QFN, 4mm x 4mm) MAX7313ATG+ |
+| VIN1, VIN2, VIN3, GND, GND | 5 | Uninsulated banana jacks |
+| - | 16 | Shunts (JU1-JU16) |
+| - | 10 | Rubber bumpers |
+| - | 1 | PCB: MAX5960L Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Diodes Inc.             | 805-446-4800 | www.diodes.com        |
-| IRC                     | 361-992-7900 | www.irctt.com         |
-| Murata                  | 770-436-1300 | www.murata.com        |
-| Panasonic               | 714-373-7366 | www.panasonic.com     |
-| SANYO Electronic Device | 619-661-6835 | www.sanyodevice.com   |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
-| Vishay                  | -            | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| IRC | 361-992-7900 | www.irctt.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Panasonic | 714-373-7366 | www.panasonic.com |
+| SANYO Electronic Device | 619-661-6835 | www.sanyodevice.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX5959A/MAX5959L/MAX5960A/MAX5960L when contacting these component suppliers.
 
 ## MAX5960L EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX5960L.EXE            | Application program                        |
-| HELPFILE.HTM            | MAX5960L EV kit help file                  |
-| FTD2XX.INF              | USB device driver file                     |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
-| UNINST.INI              | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5960L.EXE | Application program |
+| HELPFILE.HTM | MAX5960L EV kit help file |
+| FTD2XX.INF | USB device driver file |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Quick Start (Hardware Only)
 
@@ -269,25 +269,25 @@ The  MAX5960L EV kit  features  two  switches  to enable/disable the 12V/3.3V ma
 
 Table 1. Channel A, B, C, and D Presence-Detection Functions
 
-| JUMPER   | SHUNT     | MAX5960L PIN CONNECTION   | EV KIT OPERATION SIMULATED             |
-|----------|-----------|---------------------------|----------------------------------------|
-| JU3      | Installed | PRES-DETA pin pulled low  | PCI Express card inserted in channel A |
-| JU3      | None*     | PRES-DETA pin pulled high | No PCI Express card in channel A       |
-| JU4      | Installed | PRES-DETB pin pulled Low  | PCI Express card inserted in channel B |
-| JU4      | None*     | PRES-DETB pin pulled high | No PCI Express card in channel B       |
-| JU2      | Installed | PRES-DETC pin pulled low  | PCI Express card inserted in channel C |
-| JU2      | None*     | PRES-DETC pin pulled high | No PCI Express card in channel C       |
-| JU1      | Installed | PRES-DETD pin pulled low  | PCI Express card inserted in channel D |
-| JU1      | None*     | PRES-DETD pin pulled high | No PCI Express card in channel D       |
+| JUMPER | SHUNT | MAX5960L PIN CONNECTION | EV KIT OPERATION SIMULATED |
+| - | - | - | - |
+| JU3 | Installed | PRES-DETA pin pulled low | PCI Express card inserted in channel A |
+| JU3 | None* | PRES-DETA pin pulled high | No PCI Express card in channel A |
+| JU4 | Installed | PRES-DETB pin pulled Low | PCI Express card inserted in channel B |
+| JU4 | None* | PRES-DETB pin pulled high | No PCI Express card in channel B |
+| JU2 | Installed | PRES-DETC pin pulled low | PCI Express card inserted in channel C |
+| JU2 | None* | PRES-DETC pin pulled high | No PCI Express card in channel C |
+| JU1 | Installed | PRES-DETD pin pulled low | PCI Express card inserted in channel D |
+| JU1 | None* | PRES-DETD pin pulled high | No PCI Express card in channel D |
 
 Table 2. Channel A Switch Functions
 
-| SWITCH   | SWITCH STATE   | MAX5960L PIN CONNECTION   | MAX5960L OPERATION                      |
-|----------|----------------|---------------------------|-----------------------------------------|
-| SW5      | ON             | ONA pin pulled high       | Enable channel A main outputs           |
-| SW5      | OFF            | ONA pin pulled low        | Disable channel A main outputs          |
-| SW6      | ON             | AUXONA pin pulled high    | Enable channel A 3.3V auxiliary output  |
-| SW6      | OFF            | AUXONA pin pulled low     | Disable channel A 3.3V auxiliary output |
+| SWITCH | SWITCH STATE | MAX5960L PIN CONNECTION | MAX5960L OPERATION |
+| - | - | - | - |
+| SW5 | ON | ONA pin pulled high | Enable channel A main outputs |
+| SW5 | OFF | ONA pin pulled low | Disable channel A main outputs |
+| SW6 | ON | AUXONA pin pulled high | Enable channel A 3.3V auxiliary output |
+| SW6 | OFF | AUXONA pin pulled low | Disable channel A 3.3V auxiliary output |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -305,30 +305,30 @@ The  MAX5960L EV kit  features  two  switches  to enable/disable the 12V/3.3V ma
 
 ## Table 3. Channel B Switch Functions
 
-| SWITCH   | SWITCH STATE   | MAX5960L PIN CONNECTION   | MAX5960L OPERATION                      |
-|----------|----------------|---------------------------|-----------------------------------------|
-| SW7      | ON             | ONB pin pulled high       | Enable channel B main outputs           |
-| SW7      | OFF            | ONB pin pulled low        | Disable channel B main outputs          |
-| SW8      | ON             | AUXONB pin pulled high    | Enable channel B 3.3V auxiliary output  |
-| SW8      | OFF            | AUXONB pin pulled low     | Disable channel B 3.3V auxiliary output |
+| SWITCH | SWITCH STATE | MAX5960L PIN CONNECTION | MAX5960L OPERATION |
+| - | - | - | - |
+| SW7 | ON | ONB pin pulled high | Enable channel B main outputs |
+| SW7 | OFF | ONB pin pulled low | Disable channel B main outputs |
+| SW8 | ON | AUXONB pin pulled high | Enable channel B 3.3V auxiliary output |
+| SW8 | OFF | AUXONB pin pulled low | Disable channel B 3.3V auxiliary output |
 
 ## Table 4. Channel C Switch Functions
 
-| SWITCH   | SWITCH STATE   | MAX5960L PIN CONNECTION   | MAX5960L OPERATION                      |
-|----------|----------------|---------------------------|-----------------------------------------|
-| SW9      | ON             | ONC pin pulled high       | Enable channel C main outputs           |
-| SW9      | OFF            | ONC pin pulled low        | Disable channel C main outputs          |
-| SW10     | ON             | AUXONC pin pulled high    | Enable channel C 3.3V auxiliary output  |
-| SW10     | OFF            | AUXONC pin pulled low     | Disable channel C 3.3V auxiliary output |
+| SWITCH | SWITCH STATE | MAX5960L PIN CONNECTION | MAX5960L OPERATION |
+| - | - | - | - |
+| SW9 | ON | ONC pin pulled high | Enable channel C main outputs |
+| SW9 | OFF | ONC pin pulled low | Disable channel C main outputs |
+| SW10 | ON | AUXONC pin pulled high | Enable channel C 3.3V auxiliary output |
+| SW10 | OFF | AUXONC pin pulled low | Disable channel C 3.3V auxiliary output |
 
 ## Table 5. Channel D Switch Functions
 
-| SWITCH   | SWITCH STATE   | MAX5960L PIN CONNECTION   | MAX5960L OPERATION                      |
-|----------|----------------|---------------------------|-----------------------------------------|
-| SW11     | ON             | OND pin pulled high       | Enable channel D main outputs           |
-| SW11     | OFF            | OND pin pulled low        | Disable channel D main outputs          |
-| SW12     | ON             | AUXOND pin pulled high    | Enable channel D 3.3V auxiliary output  |
-| SW12     | OFF            | AUXOND pin pulled low     | Disable channel D 3.3V auxiliary output |
+| SWITCH | SWITCH STATE | MAX5960L PIN CONNECTION | MAX5960L OPERATION |
+| - | - | - | - |
+| SW11 | ON | OND pin pulled high | Enable channel D main outputs |
+| SW11 | OFF | OND pin pulled low | Disable channel D main outputs |
+| SW12 | ON | AUXOND pin pulled high | Enable channel D 3.3V auxiliary output |
+| SW12 | OFF | AUXOND pin pulled low | Disable channel D 3.3V auxiliary output |
 
 <!-- image -->
 
@@ -374,24 +374,24 @@ If  a  user's  SMBus system is not available, a Windowsbased computer can be int
 
 ## Table 6. MAX5960L Channels A, B, C, and D ON\_ Signals Configuration
 
-| JUMPER   | SHUNT LOCATION   | MAX5960L PIN CONNECTION                     | EV KIT OPERATION          |
-|----------|------------------|---------------------------------------------|---------------------------|
-| JU5      | 1 and 2          | AUXONA controlled by SW6                    | Local switch control      |
-| JU6      | 1 and 2          | ONA controlled by SW5                       | Local switch control      |
-| JU7      | 1 and 2          | ONB controlled by SW7                       | Local switch control      |
-| JU8      | 1 and 2          | AUXONB controlled by SW8                    | Local switch control      |
-| JU11     | 1 and 2          | AUXONC controlled by SW9                    | Local switch control      |
-| JU12     | 1 and 2          | ONC controlled by SW10                      | Local switch control      |
-| JU13     | 1 and 2          | OND controlled by SW11                      | Local switch control      |
-| JU14     | 1 and 2          | AUXOND controlled by SW12                   | Local switch control      |
-| JU5      | 2 and 3          | AUXONA controlled by U2, MAX7313 with SMBus | SMBus or computer control |
-| JU6      | 2 and 3          | ONA controlled by U2, MAX7313 with SMBus    | SMBus or computer control |
-| JU7      | 2 and 3          | ONB controlled by U2, MAX7313 with SMBus    | SMBus or computer control |
-| JU8      | 2 and 3          | AUXONB controlled by U2, MAX7313 with SMBus | SMBus or computer control |
-| JU11     | 2 and 3          | AUXONC controlled by U3, MAX7313 with SMBus | SMBus or computer control |
-| JU12     | 2 and 3          | ONC controlled by U3, MAX7313 with SMBus    | SMBus or computer control |
-| JU13     | 2 and 3          | OND controlled by U3, MAX7313 with SMBus    | SMBus or computer control |
-| JU14     | 2 and 3          | AUXOND controlled by U3, MAX7313 with SMBus | SMBus or computer control |
+| JUMPER | SHUNT LOCATION | MAX5960L PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| JU5 | 1 and 2 | AUXONA controlled by SW6 | Local switch control |
+| JU6 | 1 and 2 | ONA controlled by SW5 | Local switch control |
+| JU7 | 1 and 2 | ONB controlled by SW7 | Local switch control |
+| JU8 | 1 and 2 | AUXONB controlled by SW8 | Local switch control |
+| JU11 | 1 and 2 | AUXONC controlled by SW9 | Local switch control |
+| JU12 | 1 and 2 | ONC controlled by SW10 | Local switch control |
+| JU13 | 1 and 2 | OND controlled by SW11 | Local switch control |
+| JU14 | 1 and 2 | AUXOND controlled by SW12 | Local switch control |
+| JU5 | 2 and 3 | AUXONA controlled by U2, MAX7313 with SMBus | SMBus or computer control |
+| JU6 | 2 and 3 | ONA controlled by U2, MAX7313 with SMBus | SMBus or computer control |
+| JU7 | 2 and 3 | ONB controlled by U2, MAX7313 with SMBus | SMBus or computer control |
+| JU8 | 2 and 3 | AUXONB controlled by U2, MAX7313 with SMBus | SMBus or computer control |
+| JU11 | 2 and 3 | AUXONC controlled by U3, MAX7313 with SMBus | SMBus or computer control |
+| JU12 | 2 and 3 | ONC controlled by U3, MAX7313 with SMBus | SMBus or computer control |
+| JU13 | 2 and 3 | OND controlled by U3, MAX7313 with SMBus | SMBus or computer control |
+| JU14 | 2 and 3 | AUXOND controlled by U3, MAX7313 with SMBus | SMBus or computer control |
 
 <!-- image -->
 
@@ -425,17 +425,17 @@ The Hunt for active listeners button scans the entire 2-wire address space, repo
 
 Table 7. MAX7313 I/O Port Configuration/Function for U2 and U3
 
-| MAX7313 PORT I/O   | PORT P7 (BIT D7)   | PORT P6 (BIT D6)   | PORT P5 (BIT D5)   | PORT P4 (BIT D4)   | PORT P3 (BIT D3)   | PORT P2 (BIT D2)   | PORT P1 (BIT D1)   | PORT P0 (BIT D0)   |
-|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|
-| PORT CONFIG        | OUTPUT             | OUTPUT             | INPUT              | INPUT              | OUTPUT             | OUTPUT             | INPUT              | INPUT              |
-| EV KIT FUNCTION    | YELLOW LED         | GREEN LED          | PRES-DET           | FAULT              | AUXON              | ON                 | OUT                | MRL                |
+| MAX7313 PORT I/O | PORT P7 (BIT D7) | PORT P6 (BIT D6) | PORT P5 (BIT D5) | PORT P4 (BIT D4) | PORT P3 (BIT D3) | PORT P2 (BIT D2) | PORT P1 (BIT D1) | PORT P0 (BIT D0) |
+| - | - | - | - | - | - | - | - | - |
+| PORT CONFIG | OUTPUT | OUTPUT | INPUT | INPUT | OUTPUT | OUTPUT | INPUT | INPUT |
+| EV KIT FUNCTION | YELLOW LED | GREEN LED | PRES-DET | FAULT | AUXON | ON | OUT | MRL |
 
 Table 8. MAX7313 I/O Port Configuration/Function for U4
 
-| MAX7313 PORT I/O   | PORT P7 (BIT D7)   | PORT P6 (BIT D6)   | PORT P5 (BIT D5)   | PORT P4 (BIT D4)   | PORT P3 (BIT D3)   | PORT P2 (BIT D2)   | PORT P1 (BIT D1)   | PORT P0 (BIT D0)   |
-|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|--------------------|
-| PORT CONFIG        | OUTPUT             | OUTPUT             | OUTPUT             | OUTPUT             | INPUT              | INPUT              | INPUT              | INPUT              |
-| EV KIT FUNCTION    | FOND               | FONC               | FONB               | FONA               | PWRGDD             | PWRGDC             | PWRGDB             | PWRGDA             |
+| MAX7313 PORT I/O | PORT P7 (BIT D7) | PORT P6 (BIT D6) | PORT P5 (BIT D5) | PORT P4 (BIT D4) | PORT P3 (BIT D3) | PORT P2 (BIT D2) | PORT P1 (BIT D1) | PORT P0 (BIT D0) |
+| - | - | - | - | - | - | - | - | - |
+| PORT CONFIG | OUTPUT | OUTPUT | OUTPUT | OUTPUT | INPUT | INPUT | INPUT | INPUT |
+| EV KIT FUNCTION | FOND | FONC | FONB | FONA | PWRGDD | PWRGDC | PWRGDB | PWRGDA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

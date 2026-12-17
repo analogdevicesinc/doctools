@@ -5,18 +5,18 @@ The MAX3507 evaluation kit (EV kit) simplifies evaluation of the MAX3507 CATV up
 
 Access to the device input and output is provided through 50 Ω SMA connectors. The input is matched to 50 Ω .  The  output  circuit  includes  a  minimum-loss  pad that  presents a 75 Ω load to the output transformer when using 50 Ω test equipment.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                            |
-|--------------------|-------|------------------------------------------------------------------------|
-| B3-B6              |     4 | Murata BLM21A601RPT                                                    |
-| C1, C2, C5, C8-C11 |     7 | 0.1µF ± 10% ceramic capacitors (0603) Murata GRM39X7R104K016A          |
-| C3, C4             |     2 | 1000pF ± 10% ceramic capacitors (0603) Murata GRM39X7R102K050A         |
-| C6, C12-C17        |     7 | Leave site open                                                        |
-| C7                 |     1 | 10µF ± 10% 16V min tantalum capacitor AVX TAJC106K016                  |
-| IN1, IN2           |     2 | Test points Digi-Key 5000K-ND                                          |
-| J1                 |     1 | SMA connector (PC-mount) EF Johnson 142-0701-201 or Digi-Key J500-ND   |
-| J2                 |     1 | DB25 connector, right angle, female Digi-Key A2102-ND or AMP 745783-4  |
-| J3                 |     1 | SMA connector (edge-mount) EF Johnson 142-0701-801 or Digi-Key J502-ND |
-| JU1-JU7            |     7 | 1 × 3 pin headers (0.1in centers) Digi-Key S1012-36-ND                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B3-B6 | 4 | Murata BLM21A601RPT |
+| C1, C2, C5, C8-C11 | 7 | 0.1µF ± 10% ceramic capacitors (0603) Murata GRM39X7R104K016A |
+| C3, C4 | 2 | 1000pF ± 10% ceramic capacitors (0603) Murata GRM39X7R102K050A |
+| C6, C12-C17 | 7 | Leave site open |
+| C7 | 1 | 10µF ± 10% 16V min tantalum capacitor AVX TAJC106K016 |
+| IN1, IN2 | 2 | Test points Digi-Key 5000K-ND |
+| J1 | 1 | SMA connector (PC-mount) EF Johnson 142-0701-201 or Digi-Key J500-ND |
+| J2 | 1 | DB25 connector, right angle, female Digi-Key A2102-ND or AMP 745783-4 |
+| J3 | 1 | SMA connector (edge-mount) EF Johnson 142-0701-801 or Digi-Key J502-ND |
+| JU1-JU7 | 7 | 1 × 3 pin headers (0.1in centers) Digi-Key S1012-36-ND |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -36,29 +36,29 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE        | IC PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX3507EVKIT | -40 ° C to +85 ° C | 28 QFN       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3507EVKIT | -40 ° C to +85 ° C | 28 QFN |
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                   |
-|------------------------|-------|-----------------------------------------------|
-| JU1-JU7                |     7 | Shunts Digi-Key S9000-ND                      |
-| L1                     |     1 | 0 Ω resistor (0805)                           |
-| L2-L5                  |     4 | 0 Ω resistors (0603)                          |
-| R1-R4, R6-R13, R18-R20 |    15 | Leave site open                               |
-| R5                     |     1 | 43.2 Ω ± 1% resistor (0805)                   |
-| R14, R15               |     2 | 100k Ω ± 5% resistors (0603)                  |
-| R16                    |     1 | 49.9 Ω ± 1% resistor (0603)                   |
-| R21                    |     1 | 86.6 Ω ± 1% resistor (0805)                   |
-| R24                    |     1 | 0 Ω ± 1% resistor (0603)                      |
-| T1                     |     1 | Transformer 1:1 M/A-COM ETC1-1T               |
-| T2                     |     1 | Transformer 2:1 voltage ratio Toko 458PT-1087 |
-| U1                     |     1 | MAX3507EGI 28-pin QFN                         |
-| None                   |     1 | MAX3507 EV kit circuit board, Rev 2           |
-| None                   |     1 | MAX3507 data sheet                            |
-| None                   |     1 | MAX3507 EV kit data sheet                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU7 | 7 | Shunts Digi-Key S9000-ND |
+| L1 | 1 | 0 Ω resistor (0805) |
+| L2-L5 | 4 | 0 Ω resistors (0603) |
+| R1-R4, R6-R13, R18-R20 | 15 | Leave site open |
+| R5 | 1 | 43.2 Ω ± 1% resistor (0805) |
+| R14, R15 | 2 | 100k Ω ± 5% resistors (0603) |
+| R16 | 1 | 49.9 Ω ± 1% resistor (0603) |
+| R21 | 1 | 86.6 Ω ± 1% resistor (0805) |
+| R24 | 1 | 0 Ω ± 1% resistor (0603) |
+| T1 | 1 | Transformer 1:1 M/A-COM ETC1-1T |
+| T2 | 1 | Transformer 2:1 voltage ratio Toko 458PT-1087 |
+| U1 | 1 | MAX3507EGI 28-pin QFN |
+| None | 1 | MAX3507 EV kit circuit board, Rev 2 |
+| None | 1 | MAX3507 data sheet |
+| None | 1 | MAX3507 EV kit data sheet |
 
 1
 
@@ -66,14 +66,14 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE           |
-|------------|--------------|--------------|-------------------|
-| AVX        | 843-448-9411 | 843-448-1943 | www.avxcorp.com   |
-| Digi-Key   | 800-344-4539 | 218-681-3380 | www.digikey.com   |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 | www.avxcorp.com |
+| Digi-Key | 800-344-4539 | 218-681-3380 | www.digikey.com |
 | EF Johnson | 800-328-3911 | 507-835-6969 | www.efjohnson.com |
-| M/A-COM    | 978-442-5000 | 978-442-4178 | www.macom.com     |
-| Murata     | 800-831-9172 | 814-238-0490 | www.murata.com    |
-| Toko       | 800-745-8656 | 708-699-1194 | www.tokoam.com    |
+| M/A-COM | 978-442-5000 | 978-442-4178 | www.macom.com |
+| Murata | 800-831-9172 | 814-238-0490 | www.murata.com |
+| Toko | 800-745-8656 | 708-699-1194 | www.tokoam.com |
 
 ## Quick Start
 
@@ -91,15 +91,15 @@ The MAX3507 EV kit is fully assembled and factory tested. Follow the instruction
 
 ## Table 1. Jumper Setting Functions
 
-| JUMPER   | FUNCTION                             | SHORT PIN1 TO PIN2    | SHORT PIN2 TO PIN3         |
-|----------|--------------------------------------|-----------------------|----------------------------|
-| JU1      | Set the method of control of SHDN    | PC port control       | Manual control through JU2 |
-| JU2      | Set the manual control state of SHDN | Logic 1 state (V CC ) | Logic 0 state (GND)        |
-| JU3      | Set the method of control of TXEN    | PC port control       | Manual control through JU4 |
-| JU4      | Set the manual control state of TXEN | Logic 1 state (V CC ) | Logic 0 state (GND)        |
-| JU5      | CS input                             | PC port control       | N/A                        |
-| JU6      | SDA input                            | PC port control       | N/A                        |
-| JU7      | SCLK input                           | PC port control       | N/A                        |
+| JUMPER | FUNCTION | SHORT PIN1 TO PIN2 | SHORT PIN2 TO PIN3 |
+| - | - | - | - |
+| JU1 | Set the method of control of SHDN | PC port control | Manual control through JU2 |
+| JU2 | Set the manual control state of SHDN | Logic 1 state (V CC ) | Logic 0 state (GND) |
+| JU3 | Set the method of control of TXEN | PC port control | Manual control through JU4 |
+| JU4 | Set the manual control state of TXEN | Logic 1 state (V CC ) | Logic 0 state (GND) |
+| JU5 | CS input | PC port control | N/A |
+| JU6 | SDA input | PC port control | N/A |
+| JU7 | SCLK input | PC port control | N/A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

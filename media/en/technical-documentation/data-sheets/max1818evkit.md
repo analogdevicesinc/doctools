@@ -7,26 +7,26 @@ The EV kit is a fully assembled and tested surfacemount PC board. It can also ev
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ± 10%, 10V X7R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG                          |
-| C2            |     1 | 4.7µF ± 20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG or TDK C2012X5R0J475M |
-| R1            |     0 | Not installed (0603)                                                                           |
-| R2            |     0 | Not installed, pads shorted with PC trace (0603)                                               |
-| R3            |     1 | 100k Ω ± 5% resistor (0603)                                                                    |
-| U1            |     1 | MAX1818EUT18 (6-pin SOT23)                                                                     |
-| JU1           |     1 | 3-pin header                                                                                   |
-| None          |     1 | Shunt                                                                                          |
-| None          |     1 | MAX1818 PC board                                                                               |
-| None          |     1 | MAX1818 EV kit data sheet                                                                      |
-| None          |     1 | MAX1818 data sheet                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ± 10%, 10V X7R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG |
+| C2 | 1 | 4.7µF ± 20%, 6.3V X5R ceramic capacitor (0805) Taiyo Yuden JMK212BJ475MG or TDK C2012X5R0J475M |
+| R1 | 0 | Not installed (0603) |
+| R2 | 0 | Not installed, pads shorted with PC trace (0603) |
+| R3 | 1 | 100k Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX1818EUT18 (6-pin SOT23) |
+| JU1 | 1 | 3-pin header |
+| None | 1 | Shunt |
+| None | 1 | MAX1818 PC board |
+| None | 1 | MAX1818 EV kit data sheet |
+| None | 1 | MAX1818 data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
-| TDK         | 847-390-4373 | 847-390-4428 |
+| TDK | 847-390-4373 | 847-390-4428 |
 
 Note: Please indicate that you are using the MAX1818 when contacting these component suppliers.
 
@@ -44,9 +44,9 @@ Note: Please indicate that you are using the MAX1818 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC-PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1818EVKIT | 0 ° C to +70 ° C | 6 SOT23      |
+| PART | TEMP. RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX1818EVKIT | 0 ° C to +70 ° C | 6 SOT23 |
 
 Note: To evaluate the MAX1818EUT15, /20, /25, /33, or /50, request a MAX1818EUT15, /20, /25, /33, or /50 free sample with the MAX1818 EV kit. Refer to soldering information in Absolute Maximum Rating section of MAX1818 data sheet for mass production solder reflow advice.
 
@@ -95,22 +95,22 @@ The MAX1818 EV kit can also be used to evaluate the MAX1818EUT15, /20,  /25,  /3
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN                              | MAX1818 OUTPUT                                 |
-|------------------|---------------------------------------|------------------------------------------------|
-| 1 and 2          | Connected to VIN                      | MAX1818 enabled, V OUT = +1.8V                 |
-| 2 and 3          | Connected to GND                      | Shutdown mode, V OUT = 0V                      |
-| None             | Connected external source to SHDN pad | MAX1818 output depends on external SHDN signal |
+| SHUNT LOCATION | SHDN PIN | MAX1818 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VIN | MAX1818 enabled, V OUT = +1.8V |
+| 2 and 3 | Connected to GND | Shutdown mode, V OUT = 0V |
+| None | Connected external source to SHDN pad | MAX1818 output depends on external SHDN signal |
 
 ## Table 2. MAX1818 EV Kit Corresponding Output Voltage
 
-| MAX1818 PART AND SUFFIX   | MAX1818 EV KIT FIXED OUTPUT VOLTAGE   |
-|---------------------------|---------------------------------------|
-| MAX1818EUT15              | +1.5V                                 |
-| MAX1818EUT18              | +1.8V                                 |
-| MAX1818EUT20              | +2.0V                                 |
-| MAX1818EUT25              | +2.5V                                 |
-| MAX1818EUT33              | +3.3V                                 |
-| MAX1818EUT50              | +5.0V                                 |
+| MAX1818 PART AND SUFFIX | MAX1818 EV KIT FIXED OUTPUT VOLTAGE |
+| - | - |
+| MAX1818EUT15 | +1.5V |
+| MAX1818EUT18 | +1.8V |
+| MAX1818EUT20 | +2.0V |
+| MAX1818EUT25 | +2.5V |
+| MAX1818EUT33 | +3.3V |
+| MAX1818EUT50 | +5.0V |
 
 Figure 1. MAX1818 EV Kit Schematic
 

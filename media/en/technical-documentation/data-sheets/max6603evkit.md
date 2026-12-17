@@ -5,14 +5,14 @@ The MAX6603 evaluation kit (EV kit) is an assembled and tested PC board that all
 
 The EV kit comes with the MAX6603ATB+ installed.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K  |
-| C2-C5         |     4 | 0.01µF ±5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J |
-| C6, C7        |     0 | Open (0603)                                                      |
-| C8            |     1 | 10µF ±10%, 10V X5R ceramic capacitor (1210) TDK C3225X5R1A106K   |
-| D1            |     1 | Schottky diode (3-pin SOT23) Central Semi CMPSH-3                |
-| D2            |     1 | Zener diode, 6.2V, 500mW (2-pin SOD-123) Diodes Inc. MMSZ5234B   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
+| C2-C5 | 4 | 0.01µF ±5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J |
+| C6, C7 | 0 | Open (0603) |
+| C8 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (1210) TDK C3225X5R1A106K |
+| D1 | 1 | Schottky diode (3-pin SOT23) Central Semi CMPSH-3 |
+| D2 | 1 | Zener diode, 6.2V, 500mW (2-pin SOD-123) Diodes Inc. MMSZ5234B |
 
 <!-- image -->
 
@@ -28,30 +28,30 @@ The EV kit comes with the MAX6603ATB+ installed.
 
 ## Ordering Information
 
-| PART         | TYPE   | IC PACKAGE   |
-|--------------|--------|--------------|
-| MAX6603EVKIT | EV kit | 10 TDFN-EP   |
+| PART | TYPE | IC PACKAGE |
+| - | - | - |
+| MAX6603EVKIT | EV kit | 10 TDFN-EP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| JU1           |     1 | 3-pin header (gold contact finish)                              |
-| JU2, JU3, JU4 |     3 | 2-pin headers (gold contact finish)                             |
-| LED1, LED2    |     2 | Red LEDs (0603) Panasonic LNJ208R8ARA                           |
-| R1, R2        |     2 | 510 Ω ±5% resistors (0603)                                      |
-| RTD1, RTD2    |     2 | 100 Ω ±0.2% platinum RTDs Honeywell HEL-777-A-T-0 (plastic SIP) |
-| U1            |     1 | MAX6603ATB+ (10-pin TDFN-EP)                                    |
-| U2            |     1 | MAX667ESA (8-pin SO)                                            |
-| -             |     4 | Shunts (gold contact finish)                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header (gold contact finish) |
+| JU2, JU3, JU4 | 3 | 2-pin headers (gold contact finish) |
+| LED1, LED2 | 2 | Red LEDs (0603) Panasonic LNJ208R8ARA |
+| R1, R2 | 2 | 510 Ω ±5% resistors (0603) |
+| RTD1, RTD2 | 2 | 100 Ω ±0.2% platinum RTDs Honeywell HEL-777-A-T-0 (plastic SIP) |
+| U1 | 1 | MAX6603ATB+ (10-pin TDFN-EP) |
+| U2 | 1 | MAX667ESA (8-pin SO) |
+| - | 4 | Shunts (gold contact finish) |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com   |
-| Diodes Incorporated   | 805-446-4800 | www.diodes.com        |
-| TDK                   | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX6603 when contacting these component suppliers.
 
@@ -97,17 +97,17 @@ The DG1 and DG2 pins are the diagnostic signal outputs for the RS1 and RS2 input
 
 ## Table 2. LED1 Connection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                         |
-|----------|------------------|-------------------------------------|
-| JU2      | 1-2*             | LED1 connected to the DG1 pin.      |
-| JU2      | No shunt         | LED1 disconnected from the DG1 pin. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | LED1 connected to the DG1 pin. |
+| JU2 | No shunt | LED1 disconnected from the DG1 pin. |
 
 ## Table 3. LED2 Connection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                         |
-|----------|------------------|-------------------------------------|
-| JU3      | 1-2*             | LED2 connected to the DG2 pin.      |
-| JU3      | No shunt         | LED2 disconnected from the DG2 pin. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2* | LED2 connected to the DG2 pin. |
+| JU3 | No shunt | LED2 disconnected from the DG2 pin. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -115,10 +115,10 @@ Place a shunt on pin 2 and pin 3 of JU1 to apply a usersupplied 3.0V to 5.5V pow
 
 ## Table 1. External/On-Board Power-Supply Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                       |
-|----------|------------------|---------------------------------------------------|
-| JU1      | 1-2*             | Apply a user-supplied 6V to 12V supply to HVIN.   |
-| JU1      | 2-3              | Apply a user-supplied 3.0V to 5.5V supply to VIN. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Apply a user-supplied 6V to 12V supply to HVIN. |
+| JU1 | 2-3 | Apply a user-supplied 3.0V to 5.5V supply to VIN. |
 
 <!-- image -->
 
@@ -130,10 +130,10 @@ The MAX6603EVKIT has two on-board 100 Ω Pt-RTDs. Place the shunt on JU4 (as sho
 
 ## Table 4. Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                             |
-|----------|------------------|-------------------------------------------------------------------------|
-| JU4      | 1-2*             | On-board Pt-RTDs connected to channel RS1.                              |
-| JU4      | No shunt         | On-board Pt-RTDs disconnected from channel RS1. Apply external Pt-RTDs. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | 1-2* | On-board Pt-RTDs connected to channel RS1. |
+| JU4 | No shunt | On-board Pt-RTDs disconnected from channel RS1. Apply external Pt-RTDs. |
 
 * Default position.
 

@@ -43,14 +43,14 @@ All  parts  are  available  in  8-pin  DIP  and  SO  packages. The  MAX690A/MAX8
 
 ## Ordering Information
 
-| PART        | TEMP RANGE      | PIN-PACKAGE   |
-|-------------|-----------------|---------------|
-| MAX690A CPA | 0°C to +70°C    | 8 Plastic DIP |
-| MAX690ACSA  | 0°C to +70°C    | 8 SO          |
-| MAX690AC/D  | 0°C to +70°C    | Dice*         |
-| MAX690AEPA  | -40°C to +85°C  | 8 Plastic DIP |
-| MAX690AESA  | -40°C to +85°C  | 8 SO          |
-| MAX690AMJA  | -55°C to +125°C | 8 CERDIP**    |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX690A CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX690ACSA | 0°C to +70°C | 8 SO |
+| MAX690AC/D | 0°C to +70°C | Dice* |
+| MAX690AEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX690AESA | -40°C to +85°C | 8 SO |
+| MAX690AMJA | -55°C to +125°C | 8 CERDIP** |
 
 Ordering Information continued at end of data sheet.
 
@@ -70,16 +70,16 @@ Ordering Information continued at end of data sheet.
 
 Note 1: The input voltage limits on PFI and WDI may be exceeded if the current into these pins is limited to less than 10mA.
 
-| Terminal Voltage (with respect to GND) V CC ...................................................................-0.3V to V BATT ...............................................................-0.3V to All Other Inputs (Note 1) .......................... -0.3V to (V CC + Input Current V CC ............................................................................... V BATT ............................................................................. GND................................................................................ Output Current V OUT .............................. Short-Circuit Protected for up to   | Rate of Rise, V CC , V BATT ..............................................100V/μs Continuous Power Dissipation Plastic DIP (derate 9.09mW/°C above +70°C)............ 727mW SO (derate 5.88mW/°C above +70°C)....................... 471mW CERDIP (derate 8.00mW/°C above +70°C)................ 640mW Operating Temperature Ranges: MAX69_AC_ _, MAX80_ _ C_ _........................ 0°C to +70°C MAX69_AE_ _, MAX80_ _ E_ _ ................... -40°C to +85°C MAX69_AMJA, MAX805LMJA..................... -55°C to +125°C Storage Temperature Range............................ -65°C to +160°C   |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| +6.0V                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| +6.0V                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 0.3V)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 200mA                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 50mA                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 20mA                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 10s                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-| All Other Outputs............................................................ 20mA                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | Lead Temperature (soldering, 10s) ................................ +300°C                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
+| Terminal Voltage (with respect to GND) V CC ...................................................................-0.3V to V BATT ...............................................................-0.3V to All Other Inputs (Note 1) .......................... -0.3V to (V CC + Input Current V CC ............................................................................... V BATT ............................................................................. GND................................................................................ Output Current V OUT .............................. Short-Circuit Protected for up to | Rate of Rise, V CC , V BATT ..............................................100V/μs Continuous Power Dissipation Plastic DIP (derate 9.09mW/°C above +70°C)............ 727mW SO (derate 5.88mW/°C above +70°C)....................... 471mW CERDIP (derate 8.00mW/°C above +70°C)................ 640mW Operating Temperature Ranges: MAX69_AC_ _, MAX80_ _ C_ _........................ 0°C to +70°C MAX69_AE_ _, MAX80_ _ E_ _ ................... -40°C to +85°C MAX69_AMJA, MAX805LMJA..................... -55°C to +125°C Storage Temperature Range............................ -65°C to +160°C |
+| - | - |
+| +6.0V |  |
+| +6.0V |  |
+| 0.3V) |  |
+| 200mA |  |
+| 50mA |  |
+| 20mA |  |
+| 10s |  |
+| All Other Outputs............................................................ 20mA | Lead Temperature (soldering, 10s) ................................ +300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -87,29 +87,29 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V CC = 4.75V to 5.5V for MAX690A/MAX802L/MAX805L, V CC = 4.5V to 5.5V for MAX692A/MAX802M, V BATT  = 2.8V, T A  = T MIN to T MAX , unless otherwise noted.)
 
-| PARAMETER                                          | SYMBOL   | CONDITIONS                          | CONDITIONS                          | MIN          | TYP           |   MAX | UNITS   |
-|----------------------------------------------------|----------|-------------------------------------|-------------------------------------|--------------|---------------|-------|---------|
-| Operating Voltage Range, V CC , V BATT (Note 2)    |          | MAX69_AC, MAX802_C                  | MAX69_AC, MAX802_C                  | 1.0          |               |   5.5 | V       |
-| Operating Voltage Range, V CC , V BATT (Note 2)    |          | MAX805LC                            | MAX805LC                            | 1.1          |               |   5.5 | V       |
-| Operating Voltage Range, V CC , V BATT (Note 2)    |          | MAX69_AE/M, MAX80_ _E               | MAX69_AE/M, MAX80_ _E               | 1.2          |               |   5.5 | V       |
-| Supply Current (Excluding I OUT )                  | I SUPPLY | MAX69_AC, MAX802_C                  | MAX69_AC, MAX802_C                  |              | 200           |   350 | µA      |
-| Supply Current (Excluding I OUT )                  |          | MAX69_AE/M, MAX802_E, MAX805LE/M    | MAX69_AE/M, MAX802_E, MAX805LE/M    |              | 200           |   500 | µA      |
-| I SUPPLY in Battery-Backup Mode (Excluding I OUT ) |          | V CC = 0V, V BATT = 2.8V            | T A = +25°C                         |              | 0.05          |   1.0 | µA      |
-| I SUPPLY in Battery-Backup Mode (Excluding I OUT ) |          | V CC = 0V, V BATT = 2.8V            | T A = T MIN to T MAX                |              |               |   5.0 | µA      |
-| VBATT Standby Current (Note 3)                     |          | 5.5V > V CC > V BATT +0.2V          | T A = +25°C                         | -0.1         |               |  0.02 | µA      |
-| VBATT Standby Current (Note 3)                     |          | 5.5V > V CC > V BATT +0.2V          | T A = T MIN to T MAX                | -1.0         |               |  0.02 | µA      |
-| V OUT Output                                       |          | I OUT = 5mA                         | I OUT = 5mA                         | V CC - 0.05  | V CC - 0.025  |       | V       |
-| V OUT Output                                       |          | I OUT = 50mA                        | I OUT = 50mA                        | V CC - 0. 5  | V CC - 0. 25  |       | V       |
-| V OUT in Battery-Backup Mode                       |          | I OUT = 250μA, V CC < V BATT - 0.2V | I OUT = 250μA, V CC < V BATT - 0.2V | V BATT - 0.1 | V BATT - 0.02 |       | V       |
-| Battery Switch Threshold, V CC to V BATT           |          | V CC < V RT                         | Power-up                            |              | 20            |       | mV      |
-| Battery Switch Threshold, V CC to V BATT           |          | V CC < V RT                         | Power-down                          |              | -20           |       | mV      |
-| Battery Switchover Hysteresis                      |          |                                     |                                     |              | 40            |       | mV      |
-| Reset Threshold                                    | V RT     | MAX690A, MAX802L, MAX805L           | MAX690A, MAX802L, MAX805L           | 4.50         | 4.65          |  4.75 | V       |
-| Reset Threshold                                    | V RT     | MAX692A, MAX802M                    | MAX692A, MAX802M                    | 4.25         | 4.40          |  4.50 | V       |
-| Reset Threshold                                    | V RT     | MAX802L, T A = +25°C, V CC falling  | MAX802L, T A = +25°C, V CC falling  | 4.55         |               |  4.70 | V       |
-| Reset Threshold                                    |          | MAX802M, T A = +25°C, V CC falling  | MAX802M, T A = +25°C, V CC falling  | 4.30         |               |  4.45 | V       |
-| Reset Threshold Hysteresis                         |          |                                     |                                     | 40           | 40            |       | mV      |
-| Reset Pulse Width                                  | t RS     |                                     |                                     | 140          | 200           |   280 | ms      |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Operating Voltage Range, V CC , V BATT (Note 2) |  | MAX69_AC, MAX802_C | MAX69_AC, MAX802_C | 1.0 |  | 5.5 | V |
+| Operating Voltage Range, V CC , V BATT (Note 2) |  | MAX805LC | MAX805LC | 1.1 |  | 5.5 | V |
+| Operating Voltage Range, V CC , V BATT (Note 2) |  | MAX69_AE/M, MAX80_ _E | MAX69_AE/M, MAX80_ _E | 1.2 |  | 5.5 | V |
+| Supply Current (Excluding I OUT ) | I SUPPLY | MAX69_AC, MAX802_C | MAX69_AC, MAX802_C |  | 200 | 350 | µA |
+| Supply Current (Excluding I OUT ) |  | MAX69_AE/M, MAX802_E, MAX805LE/M | MAX69_AE/M, MAX802_E, MAX805LE/M |  | 200 | 500 | µA |
+| I SUPPLY in Battery-Backup Mode (Excluding I OUT ) |  | V CC = 0V, V BATT = 2.8V | T A = +25°C |  | 0.05 | 1.0 | µA |
+| I SUPPLY in Battery-Backup Mode (Excluding I OUT ) |  | V CC = 0V, V BATT = 2.8V | T A = T MIN to T MAX |  |  | 5.0 | µA |
+| VBATT Standby Current (Note 3) |  | 5.5V > V CC > V BATT +0.2V | T A = +25°C | -0.1 |  | 0.02 | µA |
+| VBATT Standby Current (Note 3) |  | 5.5V > V CC > V BATT +0.2V | T A = T MIN to T MAX | -1.0 |  | 0.02 | µA |
+| V OUT Output |  | I OUT = 5mA | I OUT = 5mA | V CC - 0.05 | V CC - 0.025 |  | V |
+| V OUT Output |  | I OUT = 50mA | I OUT = 50mA | V CC - 0. 5 | V CC - 0. 25 |  | V |
+| V OUT in Battery-Backup Mode |  | I OUT = 250μA, V CC < V BATT - 0.2V | I OUT = 250μA, V CC < V BATT - 0.2V | V BATT - 0.1 | V BATT - 0.02 |  | V |
+| Battery Switch Threshold, V CC to V BATT |  | V CC < V RT | Power-up |  | 20 |  | mV |
+| Battery Switch Threshold, V CC to V BATT |  | V CC < V RT | Power-down |  | -20 |  | mV |
+| Battery Switchover Hysteresis |  |  |  |  | 40 |  | mV |
+| Reset Threshold | V RT | MAX690A, MAX802L, MAX805L | MAX690A, MAX802L, MAX805L | 4.50 | 4.65 | 4.75 | V |
+| Reset Threshold | V RT | MAX692A, MAX802M | MAX692A, MAX802M | 4.25 | 4.40 | 4.50 | V |
+| Reset Threshold | V RT | MAX802L, T A = +25°C, V CC falling | MAX802L, T A = +25°C, V CC falling | 4.55 |  | 4.70 | V |
+| Reset Threshold |  | MAX802M, T A = +25°C, V CC falling | MAX802M, T A = +25°C, V CC falling | 4.30 |  | 4.45 | V |
+| Reset Threshold Hysteresis |  |  |  | 40 | 40 |  | mV |
+| Reset Pulse Width | t RS |  |  | 140 | 200 | 280 | ms |
 
 │
 
@@ -121,27 +121,27 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V CC = 4.75V to 5.5V for MAX690A/MAX802L/MAX805L, V CC = 4.5V to 5.5V for MAX692A/MAX802M, V BATT  = 2.8V, T A  = T MIN to T MAX , unless otherwise noted.)
 
-| PARAMETER                    | SYMBOL   | CONDITIONS                                        |                                                   | MIN        | TYP        |   MAX | UNITS   |
-|------------------------------|----------|---------------------------------------------------|---------------------------------------------------|------------|------------|-------|---------|
-|                              |          | I SOURCE = 800μA                                  | I SOURCE = 800μA                                  |            |            |       | V       |
-|                              |          | I SINK = 3.2mA                                    | I SINK = 3.2mA                                    |            |            |   0.4 | V       |
-| RESET Output Voltage         |          | MAX69_AC, MAX802_C, V CC = 1.0V I SINK = 50μA     | MAX69_AC, MAX802_C, V CC = 1.0V I SINK = 50μA     |            |            |   0.3 | V       |
-|                              |          | MAX69_AE/M, MAX802_E, V CC = 1.2V, I SINK = 100μA | MAX69_AE/M, MAX802_E, V CC = 1.2V, I SINK = 100μA |            |            |   0.3 | V       |
-| RESET Output Voltage         |          | MAX805LC, I SOURCE = 4μA, V CC = 1.1V             | MAX805LC, I SOURCE = 4μA, V CC = 1.1V             | 0.8        |            |       | V       |
-| RESET Output Voltage         |          | MAX805LE/M, I SOURCE = 4μA, V CC = 1.2V           | MAX805LE/M, I SOURCE = 4μA, V CC = 1.2V           | 0.9        |            |       | V       |
-| RESET Output Voltage         |          | MAX805L, I SOURCE = 800μA                         | MAX805L, I SOURCE = 800μA                         | V CC - 1.5 | V CC - 1.5 |       | V       |
-| RESET Output Voltage         |          | MAX805L, I SINK = 3.2mA                           | MAX805L, I SINK = 3.2mA                           |            |            |   0.4 | V       |
-| Watchdog Timeout             | t WD     | 1.00                                              | 1.00                                              |            | 1.60       |  2.25 | s       |
-| WDI Pulse Width              | t WP     | V IL = 0.4V, V IH = (0.8) (V CC )                 | V IL = 0.4V, V IH = (0.8) (V CC )                 | 50         |            |       | ns      |
-| WDI Input Threshold (Note 4) |          | V CC = 5V                                         | Logic low                                         |            |            |   0.8 | V       |
-| WDI Input Threshold (Note 4) |          | V CC = 5V                                         | Logic high                                        | 3.5        |            |       | V       |
-| WDI Input Current            |          | WDI = V CC                                        | WDI = V CC                                        |            | 50         |   150 | µA      |
-| WDI Input Current            |          | WDI = 0V                                          | WDI = 0V                                          | -150       | -50        |       | µA      |
-| PFI Input Threshold          |          | MAX69_A, MAX805L, V CC = 5V                       | MAX69_A, MAX805L, V CC = 5V                       | 1.20       | 1.25       |  1.30 | V       |
-| PFI Input Threshold          |          | MAX802_C/E, V CC = 5V                             | MAX802_C/E, V CC = 5V                             | 1.225      | 1.250      | 1.275 | V       |
-| PFI Input Current            |          | -25                                               | -25                                               |            | 0.01       |    25 | nA      |
-| PFO Output Voltage           |          | I SOURCE = 800μA                                  | I SOURCE = 800μA                                  | V CC - 1.5 | V CC - 1.5 |       | V       |
-| PFO Output Voltage           |          | I SINK = 3.2mA                                    | I SINK = 3.2mA                                    | 0.4        | 0.4        |   0.4 | V       |
+| PARAMETER | SYMBOL | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+|  |  | I SOURCE = 800μA | I SOURCE = 800μA |  |  |  | V |
+|  |  | I SINK = 3.2mA | I SINK = 3.2mA |  |  | 0.4 | V |
+| RESET Output Voltage |  | MAX69_AC, MAX802_C, V CC = 1.0V I SINK = 50μA | MAX69_AC, MAX802_C, V CC = 1.0V I SINK = 50μA |  |  | 0.3 | V |
+|  |  | MAX69_AE/M, MAX802_E, V CC = 1.2V, I SINK = 100μA | MAX69_AE/M, MAX802_E, V CC = 1.2V, I SINK = 100μA |  |  | 0.3 | V |
+| RESET Output Voltage |  | MAX805LC, I SOURCE = 4μA, V CC = 1.1V | MAX805LC, I SOURCE = 4μA, V CC = 1.1V | 0.8 |  |  | V |
+| RESET Output Voltage |  | MAX805LE/M, I SOURCE = 4μA, V CC = 1.2V | MAX805LE/M, I SOURCE = 4μA, V CC = 1.2V | 0.9 |  |  | V |
+| RESET Output Voltage |  | MAX805L, I SOURCE = 800μA | MAX805L, I SOURCE = 800μA | V CC - 1.5 | V CC - 1.5 |  | V |
+| RESET Output Voltage |  | MAX805L, I SINK = 3.2mA | MAX805L, I SINK = 3.2mA |  |  | 0.4 | V |
+| Watchdog Timeout | t WD | 1.00 | 1.00 |  | 1.60 | 2.25 | s |
+| WDI Pulse Width | t WP | V IL = 0.4V, V IH = (0.8) (V CC ) | V IL = 0.4V, V IH = (0.8) (V CC ) | 50 |  |  | ns |
+| WDI Input Threshold (Note 4) |  | V CC = 5V | Logic low |  |  | 0.8 | V |
+| WDI Input Threshold (Note 4) |  | V CC = 5V | Logic high | 3.5 |  |  | V |
+| WDI Input Current |  | WDI = V CC | WDI = V CC |  | 50 | 150 | µA |
+| WDI Input Current |  | WDI = 0V | WDI = 0V | -150 | -50 |  | µA |
+| PFI Input Threshold |  | MAX69_A, MAX805L, V CC = 5V | MAX69_A, MAX805L, V CC = 5V | 1.20 | 1.25 | 1.30 | V |
+| PFI Input Threshold |  | MAX802_C/E, V CC = 5V | MAX802_C/E, V CC = 5V | 1.225 | 1.250 | 1.275 | V |
+| PFI Input Current |  | -25 | -25 |  | 0.01 | 25 | nA |
+| PFO Output Voltage |  | I SOURCE = 800μA | I SOURCE = 800μA | V CC - 1.5 | V CC - 1.5 |  | V |
+| PFO Output Voltage |  | I SINK = 3.2mA | I SINK = 3.2mA | 0.4 | 0.4 | 0.4 | V |
 
 ## Microprocessor Supervisory Circuits
 
@@ -161,18 +161,18 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 ## Pin Description
 
-| PIN                             | PIN     | NAME   |                                                                                                                                                                                                                                                                                                                                                              |
-|---------------------------------|---------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX690A/MAX692A MAX802L/MAX802M | MAX805L | NAME   | FUNCTION                                                                                                                                                                                                                                                                                                                                                     |
-| 1                               | 1       | V OUT  | Supply Output for CMOS RAM. When V CC is above the reset threshold, V OUT connects to V CC through a P-channel MOSFET switch. When V CC is below the reset threshold, the higher of V CC or V BATT will be connected to V OUT .                                                                                                                              |
-| 2                               | 2       | V CC   | +5V Supply Input                                                                                                                                                                                                                                                                                                                                             |
-| 3                               | 3       | GND    | Ground                                                                                                                                                                                                                                                                                                                                                       |
-| 4                               | 4       | PFI    | Power-Fail Comparator Input. When PFI is less than 1.25V, PFO goes low. Connect PFI to GND or V CC when not used.                                                                                                                                                                                                                                            |
-| 5                               | 5       | PFO    | Power-Fail Output. When PFI is less than 1.25V, PFO goes low; otherwise PFO stays high.                                                                                                                                                                                                                                                                      |
-| 6                               | 6       | WDI    | Watchdog Input. If WDI remains high or low for 1.6sec, the internal watchdog timer runs out and reset is triggered. If WDI is left floating or connected to a high-impedance three-state buffer, the watchdog feature is disabled. The internal watchdog timer clears whenever reset is asserted, WDI is three-stated, or WDI sees a rising or falling edge. |
-| 7                               | 7       | RESET  | Reset Output. Whenever RESET is triggered, it pulses low for 200ms. It stays low when V CC is below the reset threshold (4.65V in the MAX690A/MAX802L and 4.4V in the MAX692A/MAX802M) and remains low for 200ms after V CC rises above the reset threshold. A watchdog timeout also triggers RESET .                                                        |
-| -                               | -       | RESET  | Active-High Reset Output is the inverse of RESET . When RESET is asserted, the RESET output voltage = V CC or V BATT , whichever is higher.                                                                                                                                                                                                                  |
-| 8                               | 8       | V BATT | Backup-Battery Input. When V CC falls below the reset threshold, V BATT will be switched to V OUT if V BATT is 20mV greater than V CC . When V CC rises to 20mV above V BATT , V OUT will be reconnected to V CC . The 40mV hysteresis prevents repeated switching if V CC falls slowly.                                                                     |
+| PIN | PIN | NAME |  |
+| - | - | - | - |
+| MAX690A/MAX692A MAX802L/MAX802M | MAX805L | NAME | FUNCTION |
+| 1 | 1 | V OUT | Supply Output for CMOS RAM. When V CC is above the reset threshold, V OUT connects to V CC through a P-channel MOSFET switch. When V CC is below the reset threshold, the higher of V CC or V BATT will be connected to V OUT . |
+| 2 | 2 | V CC | +5V Supply Input |
+| 3 | 3 | GND | Ground |
+| 4 | 4 | PFI | Power-Fail Comparator Input. When PFI is less than 1.25V, PFO goes low. Connect PFI to GND or V CC when not used. |
+| 5 | 5 | PFO | Power-Fail Output. When PFI is less than 1.25V, PFO goes low; otherwise PFO stays high. |
+| 6 | 6 | WDI | Watchdog Input. If WDI remains high or low for 1.6sec, the internal watchdog timer runs out and reset is triggered. If WDI is left floating or connected to a high-impedance three-state buffer, the watchdog feature is disabled. The internal watchdog timer clears whenever reset is asserted, WDI is three-stated, or WDI sees a rising or falling edge. |
+| 7 | 7 | RESET | Reset Output. Whenever RESET is triggered, it pulses low for 200ms. It stays low when V CC is below the reset threshold (4.65V in the MAX690A/MAX802L and 4.4V in the MAX692A/MAX802M) and remains low for 200ms after V CC rises above the reset threshold. A watchdog timeout also triggers RESET . |
+| - | - | RESET | Active-High Reset Output is the inverse of RESET . When RESET is asserted, the RESET output voltage = V CC or V BATT , whichever is higher. |
+| 8 | 8 | V BATT | Backup-Battery Input. When V CC falls below the reset threshold, V BATT will be switched to V OUT if V BATT is 20mV greater than V CC . When V CC rises to 20mV above V BATT , V OUT will be reconnected to V CC . The 40mV hysteresis prevents repeated switching if V CC falls slowly. |
 
 ## Microprocessor Supervisory Circuits
 
@@ -236,16 +236,16 @@ Figure 4. Using a SuperCap as a Backup Power Source with a MAX690A/MAX802L/MAX80
 
 ## Table 1. Wiper Position and Attenuation
 
-| SIGNAL   | STATUS                                                                                               |
-|----------|------------------------------------------------------------------------------------------------------|
-| V CC     | Disconnected from V OUT                                                                              |
-| V OUT    | Connected to V BATT through an internal 80Ω PMOS switch                                              |
-| V BATT   | Connected to V OUT . Current drawn from the battery is less than 1μA, as long as V CC < V BATT - 1V. |
-| PFI      | Power-fail comparator is disabled.                                                                   |
-| PFO      | Logic low                                                                                            |
-| RESET    | Logic low                                                                                            |
-| RESET    | Logic high (MAX805L only)                                                                            |
-| WDI      | Watchdog timer is disabled                                                                           |
+| SIGNAL | STATUS |
+| - | - |
+| V CC | Disconnected from V OUT |
+| V OUT | Connected to V BATT through an internal 80Ω PMOS switch |
+| V BATT | Connected to V OUT . Current drawn from the battery is less than 1μA, as long as V CC < V BATT - 1V. |
+| PFI | Power-fail comparator is disabled. |
+| PFO | Logic low |
+| RESET | Logic low |
+| RESET | Logic high (MAX805L only) |
+| WDI | Watchdog timer is disabled |
 
 MAX802M/MAX805L  don't  always  connect  V BATT to VOUT when VBATT is greater than V CC . V BATT connects to V OUT  (through an 80Ω switch) only when V CC is below the reset threshold and V BATT  is greater than V CC .
 
@@ -279,10 +279,10 @@ Figure 6. Adding Hysteresis to the Power-Fail Comparator
 
 (see Using  a  SuperCap  as  a  Backup  Power  Source section for use with a SuperCap)
 
-| PART NO.                 |   MAXIMUM BACKUP-BATTERY VOLTAGE (V) |
-|--------------------------|--------------------------------------|
-| MAX690A/ MAX802L/MAX805L |                                 4.80 |
-| MAX692A/ MAX802M         |                                 4.55 |
+| PART NO. | MAXIMUM BACKUP-BATTERY VOLTAGE (V) |
+| - | - |
+| MAX690A/ MAX802L/MAX805L | 4.80 |
+| MAX692A/ MAX802M | 4.55 |
 
 ## Allowable Backup Power-Source Batteries
 
@@ -336,28 +336,28 @@ Figure 8. Interfacing to μPs with Bidirectional Reset I/O
 
 ## μP Supervisory Circuits
 
-| Part Number MAX690A/692A   | Nominal Reset Threshold (V) 4.65/4.40   | Minimum Reset Pulse Width (ms) 140   | Nominal Watchdog Timeout Period (s) 1.6   | Backup- Battery Switch ü   | CE - Write Protect   | Power- Fail Comparator ü   | Manual- Reset Input   | Watch- dog Output   | Low- Line Output   | Active- High Reset   | Battery- On Output   |
-|----------------------------|-----------------------------------------|--------------------------------------|-------------------------------------------|----------------------------|----------------------|----------------------------|-----------------------|---------------------|--------------------|----------------------|----------------------|
-| MAX691A/693A               | 4.65/4.40                               | 140/adj.                             | 1.6/adj.                                  | ü                          | ü /10ns              | ü                          |                       | ü                   | ü                  | ü                    | ü                    |
-| MAX696                     | Adj.                                    | 35/adj.                              | 1.6/adj.                                  | ü                          |                      | ü                          |                       | ü                   | ü                  | ü                    | ü                    |
-| MAX697                     | Adj.                                    | 35/adj.                              | 1.6/adj.                                  |                            | ü                    | ü                          |                       | ü                   | ü                  | ü                    |                      |
-| MAX700                     | 4.65/adj.                               | 200                                  | -                                         |                            |                      |                            | ü                     |                     |                    | ü                    |                      |
-| MAX703/704                 | 4.65/4.40                               | 140                                  | -                                         | ü                          |                      | ü                          | ü                     |                     |                    |                      |                      |
-| MAX705/706                 | 4.65/4.40                               | 140                                  | 1.6                                       |                            |                      | ü                          | ü                     | ü                   |                    |                      |                      |
-| MAX706P                    | 2.63                                    | 140                                  | 1.6                                       |                            |                      | ü                          | ü                     | ü                   |                    | ü                    |                      |
-| MAX706R/S/T                | 2.63/2.93/ 3.08                         | 140                                  | 1.6                                       |                            |                      | ü                          | ü                     | ü                   |                    |                      |                      |
-| MAX707/708                 | 4.65/4.40                               | 140                                  | -                                         |                            |                      | ü                          | ü                     |                     |                    | ü                    |                      |
-| MAX708R/S/T                | 2.63/2.93/ 3.08                         | 140                                  | -                                         |                            |                      | ü                          | ü                     |                     |                    | ü                    |                      |
-| MAX709L/M/ R/S/T           | 4.65/4.40/ 2.63/2.93/3.08               | 140                                  | -                                         |                            |                      |                            |                       |                     |                    |                      |                      |
-| MAX791                     | 4.65                                    | 140                                  | 1                                         | ü                          | ü /10ns              | ü                          | ü                     | ü                   | ü                  | ü                    | ü                    |
-| MAX792L/M/ R/S/T           | 4.65/4.40/ 2.63/2.93/3.08               | 140                                  | 1                                         |                            | ü /10ns              | ü                          | ü                     | ü                   | ü                  | ü                    |                      |
-| MAX800L/M                  | 4.60/4.40                               | 140                                  | 1.6/adj.                                  | ü                          | ü /10ns              | ü /±2%                     |                       | ü                   | ü                  | ü                    | ü                    |
-| MAX802L/M                  | 4.60/4.40                               | 140                                  | 1.6                                       | ü                          |                      | ü /±2%                     |                       |                     |                    |                      |                      |
-| MAX805L                    | 4.65                                    | 140                                  | 1.6                                       | ü                          |                      | ü                          |                       |                     |                    | ü                    |                      |
-| MAX813L                    | 4.65                                    | 140                                  | 1.6                                       |                            |                      | ü                          | ü                     | ü                   |                    | ü                    |                      |
-| MAX820L/M/ R/S/T           | 4.65/4.40/ 2.63/2.93/3.08               | 140                                  | 1                                         |                            | ü /10ns              | ü /±2%                     | ü                     | ü                   | ü                  | ü                    |                      |
-| MAX1232                    | 4.37/4.62                               | 250                                  | 0.15/0.60/1.2                             |                            |                      |                            | ü                     |                     |                    | ü                    |                      |
-| MAX1259                    | -                                       | -                                    | -                                         | ü                          |                      | ü                          |                       |                     |                    |                      |                      |
+| Part Number MAX690A/692A | Nominal Reset Threshold (V) 4.65/4.40 | Minimum Reset Pulse Width (ms) 140 | Nominal Watchdog Timeout Period (s) 1.6 | Backup- Battery Switch ü | CE - Write Protect | Power- Fail Comparator ü | Manual- Reset Input | Watch- dog Output | Low- Line Output | Active- High Reset | Battery- On Output |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| MAX691A/693A | 4.65/4.40 | 140/adj. | 1.6/adj. | ü | ü /10ns | ü |  | ü | ü | ü | ü |
+| MAX696 | Adj. | 35/adj. | 1.6/adj. | ü |  | ü |  | ü | ü | ü | ü |
+| MAX697 | Adj. | 35/adj. | 1.6/adj. |  | ü | ü |  | ü | ü | ü |  |
+| MAX700 | 4.65/adj. | 200 | - |  |  |  | ü |  |  | ü |  |
+| MAX703/704 | 4.65/4.40 | 140 | - | ü |  | ü | ü |  |  |  |  |
+| MAX705/706 | 4.65/4.40 | 140 | 1.6 |  |  | ü | ü | ü |  |  |  |
+| MAX706P | 2.63 | 140 | 1.6 |  |  | ü | ü | ü |  | ü |  |
+| MAX706R/S/T | 2.63/2.93/ 3.08 | 140 | 1.6 |  |  | ü | ü | ü |  |  |  |
+| MAX707/708 | 4.65/4.40 | 140 | - |  |  | ü | ü |  |  | ü |  |
+| MAX708R/S/T | 2.63/2.93/ 3.08 | 140 | - |  |  | ü | ü |  |  | ü |  |
+| MAX709L/M/ R/S/T | 4.65/4.40/ 2.63/2.93/3.08 | 140 | - |  |  |  |  |  |  |  |  |
+| MAX791 | 4.65 | 140 | 1 | ü | ü /10ns | ü | ü | ü | ü | ü | ü |
+| MAX792L/M/ R/S/T | 4.65/4.40/ 2.63/2.93/3.08 | 140 | 1 |  | ü /10ns | ü | ü | ü | ü | ü |  |
+| MAX800L/M | 4.60/4.40 | 140 | 1.6/adj. | ü | ü /10ns | ü /±2% |  | ü | ü | ü | ü |
+| MAX802L/M | 4.60/4.40 | 140 | 1.6 | ü |  | ü /±2% |  |  |  |  |  |
+| MAX805L | 4.65 | 140 | 1.6 | ü |  | ü |  |  |  | ü |  |
+| MAX813L | 4.65 | 140 | 1.6 |  |  | ü | ü | ü |  | ü |  |
+| MAX820L/M/ R/S/T | 4.65/4.40/ 2.63/2.93/3.08 | 140 | 1 |  | ü /10ns | ü /±2% | ü | ü | ü | ü |  |
+| MAX1232 | 4.37/4.62 | 250 | 0.15/0.60/1.2 |  |  |  | ü |  |  | ü |  |
+| MAX1259 | - | - | - | ü |  | ü |  |  |  |  |  |
 
 ## Microprocessor Supervisory Circuits
 
@@ -365,28 +365,28 @@ Figure 8. Interfacing to μPs with Bidirectional Reset I/O
 
 ## Ordering Information (continued)
 
-| PART        | TEMP RANGE      | PIN-PACKAGE   |
-|-------------|-----------------|---------------|
-| MAX692A CPA | 0°C to +70°C    | 8 Plastic DIP |
-| MAX692ACSA  | 0°C to +70°C    | 8 SO          |
-| MAX692AC/D  | 0°C to +70°C    | Dice*         |
-| MAX692AEPA  | -40°C to +85°C  | 8 Plastic DIP |
-| MAX692AESA  | -40°C to +85°C  | 8 SO          |
-| MAX692AMJA  | -55°C to +125°C | 8 CERDIP**    |
-| MAX802L CPA | 0°C to +70°C    | 8 Plastic DIP |
-| MAX802LCSA  | 0°C to +70°C    | 8 SO          |
-| MAX802LEPA  | -40°C to +85°C  | 8 Plastic DIP |
-| MAX802LESA  | -40°C to +85°C  | 8 SO          |
-| MAX802M CPA | 0°C to +70°C    | 8 Plastic DIP |
-| MAX802MCSA  | 0°C to +70°C    | 8 SO          |
-| MAX802MEPA  | -40°C to +85°C  | 8 Plastic DIP |
-| MAX802MESA  | -40°C to +85°C  | 8 SO          |
-| MAX805L CPA | 0°C to +70°C    | 8 Plastic DIP |
-| MAX805LCSA  | 0°C to +70°C    | 8 SO          |
-| MAX805LC/D  | 0°C to +70°C    | Dice*         |
-| MAX805LEPA  | -40°C to +85°C  | 8 Plastic DIP |
-| MAX805LESA  | -40°C to +85°C  | 8 SO          |
-| MAX805LMJA  | -55°C to +125°C | 8 CERDIP**    |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX692A CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX692ACSA | 0°C to +70°C | 8 SO |
+| MAX692AC/D | 0°C to +70°C | Dice* |
+| MAX692AEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX692AESA | -40°C to +85°C | 8 SO |
+| MAX692AMJA | -55°C to +125°C | 8 CERDIP** |
+| MAX802L CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX802LCSA | 0°C to +70°C | 8 SO |
+| MAX802LEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX802LESA | -40°C to +85°C | 8 SO |
+| MAX802M CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX802MCSA | 0°C to +70°C | 8 SO |
+| MAX802MEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX802MESA | -40°C to +85°C | 8 SO |
+| MAX805L CPA | 0°C to +70°C | 8 Plastic DIP |
+| MAX805LCSA | 0°C to +70°C | 8 SO |
+| MAX805LC/D | 0°C to +70°C | Dice* |
+| MAX805LEPA | -40°C to +85°C | 8 Plastic DIP |
+| MAX805LESA | -40°C to +85°C | 8 SO |
+| MAX805LMJA | -55°C to +125°C | 8 CERDIP** |
 
 ## Microprocessor Supervisory Circuits
 
@@ -404,11 +404,11 @@ SUBSTRATE MUST BE LEFT UNCONNECTED.
 
 For the latest package outline information and land patterns, go to www.maximintegrated.com/packages . Note that a '+', '#', or '-' in the package code indicates RoHS status only. Package drawings may show a different suffix character, but the drawing pertains to the package regardless of RoHS status.
 
-| PACKAGE TYPE   | PACKAGE e CODE   | OUTLINE NO.   | LAND PATTERN NO.   |
-|----------------|------------------|---------------|--------------------|
-| 8 PDIP         | P8+1             | 21-0043       | -                  |
-| 8 CDIP         | J8+2             | 21-0045       | -                  |
-| 8 SOIC         | S8+2             | 21-0041       | 90-0096            |
+| PACKAGE TYPE | PACKAGE e CODE | OUTLINE NO. | LAND PATTERN NO. |
+| - | - | - | - |
+| 8 PDIP | P8+1 | 21-0043 | - |
+| 8 CDIP | J8+2 | 21-0045 | - |
+| 8 SOIC | S8+2 | 21-0041 | 90-0096 |
 
 │
 
@@ -416,9 +416,9 @@ For the latest package outline information and land patterns, go to www.maximint
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 5 | 4/15            | No /V OPNs in Ordering Information ; deleted Automotive Systems in Applications Information section; added Package Information and Revision History tables | 1, 12, 13       |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 5 | 4/15 | No /V OPNs in Ordering Information ; deleted Automotive Systems in Applications Information section; added Package Information and Revision History tables | 1, 12, 13 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

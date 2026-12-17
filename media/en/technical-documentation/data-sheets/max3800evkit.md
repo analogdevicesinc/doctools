@@ -7,22 +7,22 @@ The MAX3800 evaluation kits (EV kits) simplify evaluation of the MAX3800 adaptiv
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                                               |
-|-------------------------|-------|---------------------------------------------------------------------------------------------------------------------------|
-| C1-C10, C13-C18, C21-25 |    21 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM39X7R104K016A                                                              |
-| C11, C12                |     2 | 10µF ±10% tantalum capacitors C case AVX TAJC106K010                                                                      |
-| J1-J8                   |     8 | SMA edge-mount connectors EFJohnson 142-0701-801 or Digi-Key J502-ND Note: Cut center pin to approximately 1/16in length. |
-| J9, J10, J11            |     3 | Test points Digi-Key 5000K-ND                                                                                             |
-| JU1                     |     1 | 2-pin header, 0.1in centers Digi-Key S1012-36-ND                                                                          |
-| JU1                     |     1 | Shunt Digi-Key S9000-ND                                                                                                   |
-| R1, R2, R3              |     3 | 100k Ω ±5% resistors (0603)                                                                                               |
-| R4                      |     1 | 20k Ω variable resistor Bourns, Digi-Key 3296W-203-ND                                                                     |
-| TP1-TP7                 |     7 | Test points Digi-Key 5000K-ND                                                                                             |
-| U1*                     |     1 | MAX3800UHJ (32-pin TQFP-EP)                                                                                               |
-| U1*                     |     1 | MAX3800UGJ (32-pin QFN)                                                                                                   |
-| None                    |     1 | MAX3800 evaluation kit, rev B circuit board                                                                               |
-| None                    |     1 | MAX3800 data sheet                                                                                                        |
-| None                    |     1 | MAX3800EVkitdatasheet                                                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C10, C13-C18, C21-25 | 21 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM39X7R104K016A |
+| C11, C12 | 2 | 10µF ±10% tantalum capacitors C case AVX TAJC106K010 |
+| J1-J8 | 8 | SMA edge-mount connectors EFJohnson 142-0701-801 or Digi-Key J502-ND Note: Cut center pin to approximately 1/16in length. |
+| J9, J10, J11 | 3 | Test points Digi-Key 5000K-ND |
+| JU1 | 1 | 2-pin header, 0.1in centers Digi-Key S1012-36-ND |
+| JU1 | 1 | Shunt Digi-Key S9000-ND |
+| R1, R2, R3 | 3 | 100k Ω ±5% resistors (0603) |
+| R4 | 1 | 20k Ω variable resistor Bourns, Digi-Key 3296W-203-ND |
+| TP1-TP7 | 7 | Test points Digi-Key 5000K-ND |
+| U1* | 1 | MAX3800UHJ (32-pin TQFP-EP) |
+| U1* | 1 | MAX3800UGJ (32-pin QFN) |
+| None | 1 | MAX3800 evaluation kit, rev B circuit board |
+| None | 1 | MAX3800 data sheet |
+| None | 1 | MAX3800EVkitdatasheet |
 
 ## Features
 
@@ -32,19 +32,19 @@ The MAX3800 evaluation kits (EV kits) simplify evaluation of the MAX3800 adaptiv
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | IC PACKAGE   |
-|----------------|--------------|--------------|
-| MAX3800EVKIT   | 0°C to +85°C | 32 TQFP-EP   |
-| MAX3800UGJ-KIT | 0°C to +85°C | 32 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3800EVKIT | 0°C to +85°C | 32 TQFP-EP |
+| MAX3800UGJ-KIT | 0°C to +85°C | 32 QFN |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| EFJohnson  | 402-474-4800 | 402-474-4858 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| EFJohnson | 402-474-4800 | 402-474-4858 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3800 when contacting these component suppliers.
 

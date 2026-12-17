@@ -5,20 +5,20 @@ The MAX2204 evaluation kit (EV kit) simplifies evaluation  of  the  MAX2204 RF p
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| C1            |     1 | 220pF ±10% capacitor (0402) Murata GRM155R71H221K            |
-| C2            |     1 | 27pF ±5% capacitor (0402) Murata GRM155R71H270J              |
-| C3            |     1 | 22µF ±10% capacitor (1206) Murata GRM31CR60J226K             |
-| C4            |     1 | 2200pF ±10% capacitor (0402) Murata GRM155R71H222K           |
-| J1, J2        |     2 | Inline headers Sullins PEC36SAAN                             |
-| J4            |     1 | SMA end-launch jack receptacle, 0.062in Johnson 142-0701-801 |
-| JP1           |     1 | 2-pin jumper block, single Digi-Key S1012-36-ND              |
-| JP3           |     1 | Test point, PC mini, red Keystone 5000                       |
-| R1            |     1 | 50 Ω ±5% resistor (0402)                                     |
-| R2            |     1 | 0 Ω ±5% resistor (0402)                                      |
-| U1            |     1 | MAX2204EXK+ RF Power Detector                                |
-| -             |     1 | PCB: MAX2204 Evaluation Kit+                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 220pF ±10% capacitor (0402) Murata GRM155R71H221K |
+| C2 | 1 | 27pF ±5% capacitor (0402) Murata GRM155R71H270J |
+| C3 | 1 | 22µF ±10% capacitor (1206) Murata GRM31CR60J226K |
+| C4 | 1 | 2200pF ±10% capacitor (0402) Murata GRM155R71H222K |
+| J1, J2 | 2 | Inline headers Sullins PEC36SAAN |
+| J4 | 1 | SMA end-launch jack receptacle, 0.062in Johnson 142-0701-801 |
+| JP1 | 1 | 2-pin jumper block, single Digi-Key S1012-36-ND |
+| JP3 | 1 | Test point, PC mini, red Keystone 5000 |
+| R1 | 1 | 50 Ω ±5% resistor (0402) |
+| R2 | 1 | 0 Ω ±5% resistor (0402) |
+| U1 | 1 | MAX2204EXK+ RF Power Detector |
+| - | 1 | PCB: MAX2204 Evaluation Kit+ |
 
 <!-- image -->
 
@@ -30,9 +30,9 @@ The MAX2204 evaluation kit (EV kit) simplifies evaluation  of  the  MAX2204 RF p
 
 ## Ordering Information
 
-| PART          | TEMP RANGE     | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2204EVKIT+ | -40°C to +85°C | 5 SC70       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2204EVKIT+ | -40°C to +85°C | 5 SC70 |
 
 ## Quick Start
 
@@ -51,10 +51,10 @@ This section lists the r ecommended test equipment to verify  operation  of  the
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE                   |
-|-----------------------|--------------|---------------------------|
-| Johnson Components    | 507-833-8822 | www.johnsoncomponents.com |
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Johnson Components | 507-833-8822 | www.johnsoncomponents.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note:
 

@@ -9,15 +9,15 @@ The MAX5097A EV kit includes a current-mode DC-DC step-down regulator (Buck Mode
 
 The MAX5097A EV kit can be reconfigured for other output voltages by selecting appropriate external components. The EV kit circuit features soft-start, output current-limit, and an open-drain active-low reset output PCB pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     1 | 150µF, 50V electrolytic capacitor (8mm x 10.2mm) Panasonic EEVFK1H151P |
-| C2            |     1 | 0.22µF ±10%, 50V X5R ceramic capacitor (0805) Murata GRM21BR71H224K    |
-| C3            |     1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J226M     |
-| C4            |     1 | 1200µF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H122J     |
-| C5            |     1 | 22pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H220J       |
-| C6            |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K    |
-| C7            |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 150µF, 50V electrolytic capacitor (8mm x 10.2mm) Panasonic EEVFK1H151P |
+| C2 | 1 | 0.22µF ±10%, 50V X5R ceramic capacitor (0805) Murata GRM21BR71H224K |
+| C3 | 1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1206) Murata GRM31CR60J226M |
+| C4 | 1 | 1200µF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H122J |
+| C5 | 1 | 22pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H220J |
+| C6 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K |
+| C7 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K |
 
 - ♦ 5V to 40V Input Voltage (Buck Mode)
 - ♦ 4V to 40V Input Voltage (LDO Mode)
@@ -32,27 +32,27 @@ The MAX5097A EV kit can be reconfigured for other output voltages by selecting a
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE   |
-|----------------|---------------|--------------|
-| MAX5097AEVKIT+ | 0°C to +70°C* | 16 TQFN-EP   |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5097AEVKIT+ | 0°C to +70°C* | 16 TQFN-EP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| C8            |     1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K                        |
-| D1            |     1 | 2.0A, 60V high-speed switching diode (SMA) Diodes Inc MURS120-13-F                          |
-| JU1, JU2      |     2 | 2-pin headers                                                                               |
-| JU3           |     1 | 3-pin header                                                                                |
-| L1            |     1 | 22µH, 1.6A inductor Sumida CDRH8D28-220NP                                                   |
-| R1            |     0 | Not installed, resistor (0603)                                                              |
-| R2            |     1 | 0 Ω ±5% resistor (0603)                                                                     |
-| R3            |     1 | 100k Ω ±1% resistor (0603)                                                                  |
-| R4, R5, R7    |     3 | 100k Ω ±5% resistors (0603)                                                                 |
-| R6            |     1 | 10k Ω ±5% resistor (0603)                                                                   |
-| U1            |     1 | 40V input, 330kHz step-down converter with LDO MAX5097AATE+ (16-pin, 5mm x 5mm thin QFN-EP) |
-| -             |     3 | Shunts                                                                                      |
-| -             |     1 | PCB: MAX5097AEVKIT+                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 0.047µF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H473K |
+| D1 | 1 | 2.0A, 60V high-speed switching diode (SMA) Diodes Inc MURS120-13-F |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3 | 1 | 3-pin header |
+| L1 | 1 | 22µH, 1.6A inductor Sumida CDRH8D28-220NP |
+| R1 | 0 | Not installed, resistor (0603) |
+| R2 | 1 | 0 Ω ±5% resistor (0603) |
+| R3 | 1 | 100k Ω ±1% resistor (0603) |
+| R4, R5, R7 | 3 | 100k Ω ±5% resistors (0603) |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| U1 | 1 | 40V input, 330kHz step-down converter with LDO MAX5097AATE+ (16-pin, 5mm x 5mm thin QFN-EP) |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX5097AEVKIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,12 +68,12 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE           |
-|-------------|--------------|-------------------|
-| Diodes Inc. | 805-446-4800 | www.diodes.com    |
-| Murata      | 770-436-1300 | www.murata.com    |
-| Panasonic   | 714-373-7366 | www.panasonic.com |
-| Sumida      | 847-545-6700 | www.sumida.com    |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Inc. | 805-446-4800 | www.diodes.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Panasonic | 714-373-7366 | www.panasonic.com |
+| Sumida | 847-545-6700 | www.sumida.com |
 
 Note: Indicate that you are using the MAX5097A when contacting these component suppliers.
 
@@ -119,10 +119,10 @@ The MAX5097A EV kit features two modes for regulating the output; a Buck Mode re
 
 ## Table 1. Operation Mode JU1 Functions
 
-| SHUNT LOCATION   | LDO/ BUCK PIN           | MAX5097A OPERATION MODE         |
-|------------------|-------------------------|---------------------------------|
-| Open             | Connected to BP with R7 | LDO regulator (100mA max)       |
-| Installed        | Connected to SGND       | Buck Mode regulator (600mA max) |
+| SHUNT LOCATION | LDO/ BUCK PIN | MAX5097A OPERATION MODE |
+| - | - | - |
+| Open | Connected to BP with R7 | LDO regulator (100mA max) |
+| Installed | Connected to SGND | Buck Mode regulator (600mA max) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -136,10 +136,10 @@ The MAX5097A EV kit has a PCB pad that enables the circuit to synchronize with a
 
 Table 2. Clock JU2 Functions
 
-| SHUNT LOCATION   | SYNC PIN                           | EV KIT OPERATING MODE                                              |
-|------------------|------------------------------------|--------------------------------------------------------------------|
-| None             | Connected to external clock source | Synchronization mode: Synchronized to an external clock frequency* |
-| Installed        | Connected to SGND                  | Internal oscillator, 330kHz                                        |
+| SHUNT LOCATION | SYNC PIN | EV KIT OPERATING MODE |
+| - | - | - |
+| None | Connected to external clock source | Synchronization mode: Synchronized to an external clock frequency* |
+| Installed | Connected to SGND | Internal oscillator, 330kHz |
 
 - Logic-low = 0 to 0.8V
 - Logic-high = 2.0V to 5.5V
@@ -158,11 +158,11 @@ The MAX5097A EV kit has a jumper to control the shutdown mode and thus reduce th
 
 Table 3. Shutdown JU3 Functions
 
-| SHUNT LOCATION   | EN PIN                              | EV KIT OPERATING MODE                               |
-|------------------|-------------------------------------|-----------------------------------------------------|
-| 2-3              | Connected to R5                     | Shutdown, VOUT = disabled                           |
-| 1-2              | Connected to VIN                    | Enabled, VOUT = enabled                             |
-| -                | Connected to an external controller | External controller determines mode, enabled = high |
+| SHUNT LOCATION | EN PIN | EV KIT OPERATING MODE |
+| - | - | - |
+| 2-3 | Connected to R5 | Shutdown, VOUT = disabled |
+| 1-2 | Connected to VIN | Enabled, VOUT = enabled |
+| - | Connected to an external controller | External controller determines mode, enabled = high |
 
 ## Evaluating Other Output Voltages
 

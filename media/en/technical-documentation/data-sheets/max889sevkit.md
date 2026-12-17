@@ -7,24 +7,24 @@ The MAX889S evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| C1, C3        |     2 | 10µF, 6.3V X5R ceramic capacitors TaiyoYuden JMK316BJ106ML Murata GRM42-6X5R106K6.3 |
-| C2            |     1 | 2.2µF, 10V X5R ceramic capacitor TaiyoYuden LMK212BJ225MG                           |
-| JU1           |     1 | 3-pin jumper                                                                        |
-| JU2, JU3      |     2 | 2-pin jumpers                                                                       |
-| R1            |     1 | 49.9k Ω ±1% resistor                                                                |
-| R2            |     1 | 33.2k Ω ±1% resistor                                                                |
-| U1            |     1 | MAX889SESA                                                                          |
-| None          |     1 | MAX889S EV kit data sheet                                                           |
-| None          |     1 | MAX889 IC data sheet                                                                |
-| None          |     3 | Shunts                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10µF, 6.3V X5R ceramic capacitors TaiyoYuden JMK316BJ106ML Murata GRM42-6X5R106K6.3 |
+| C2 | 1 | 2.2µF, 10V X5R ceramic capacitor TaiyoYuden LMK212BJ225MG |
+| JU1 | 1 | 3-pin jumper |
+| JU2, JU3 | 2 | 2-pin jumpers |
+| R1 | 1 | 49.9k Ω ±1% resistor |
+| R2 | 1 | 33.2k Ω ±1% resistor |
+| U1 | 1 | MAX889SESA |
+| None | 1 | MAX889S EV kit data sheet |
+| None | 1 | MAX889 IC data sheet |
+| None | 3 | Shunts |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Murata      | 814-237-1431 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Murata | 814-237-1431 | 814-238-0490 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX889S when contacting these suppliers.
@@ -44,9 +44,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX889SEVKIT | 0 ° C to +70 ° C | 8 SO         |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX889SEVKIT | 0 ° C to +70 ° C | 8 SO |
 
 ## Quick Start
 
@@ -97,15 +97,15 @@ Use capacitors with a low effective series resistance (ESR), such as ceramic or 
 
 *Default position
 
-| JUMPER   | JUMPER POSITION   | FUNCTION                                                          |
-|----------|-------------------|-------------------------------------------------------------------|
-| JU1      | 1-2*              | SHDN = High, MAX889 enabled                                       |
-| JU1      | 2-3               | SHDN = Low, MAX889 disabled                                       |
-| JU1      | Open              | Drive SHDN pad with an external signal                            |
-| JU2      | Open              | Drive VREF pad with an external voltage to set the output voltage |
-| JU2      | Closed*           | VIN is used to set the output voltage                             |
-| JU3      | Open              | Used to place the MAX889 into free-run mode (JU2 must be closed)  |
-| JU3      | Closed*           | Output voltage is set by resistor-divider and VIN or VREF         |
+| JUMPER | JUMPER POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2* | SHDN = High, MAX889 enabled |
+| JU1 | 2-3 | SHDN = Low, MAX889 disabled |
+| JU1 | Open | Drive SHDN pad with an external signal |
+| JU2 | Open | Drive VREF pad with an external voltage to set the output voltage |
+| JU2 | Closed* | VIN is used to set the output voltage |
+| JU3 | Open | Used to place the MAX889 into free-run mode (JU2 must be closed) |
+| JU3 | Closed* | Output voltage is set by resistor-divider and VIN or VREF |
 
 Figure 1. MAX889S EV Kit Schematic Diagram
 

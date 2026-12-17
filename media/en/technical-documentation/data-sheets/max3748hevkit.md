@@ -9,16 +9,16 @@ The MAX3748H evaluation kit (EV kit) simplifies evaluation of the MAX3748H limit
 
 - S MAX3748H EV Kit Board
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                        |
-|---------------------------------------|-------|----------------------------------------------------|
-| C1, C2, C7, C10                       |     4 | 0.001 F F ±10%, 10V min ceramic capacitors (0201)  |
-| C3, C4, C6, C8, C9, C11, C12, C14-C18 |    12 | 0.1 F F ±10%, 10V min ceramic capacitors (0402)    |
-| C20                                   |     1 | 2.2 F F ±10%, 10V min ceramic capacitor (0805)     |
-| C21                                   |     1 | 33 F F ±5%, 10V min tantalum capacitor (B case)    |
-| J1-J8                                 |     8 | SMA edge-mount tab connectors Johnson 142-0701-851 |
-| JU2-JU5, JU9, JU11                    |     6 | 2-pin jumper blocks, 0.1in spacing                 |
-| JU6, JU7, JU8                         |     3 | 3-pin jumper blocks, 0.1in spacing                 |
-| L1                                    |     1 | 1.2 F H ±5% chip inductor Coilcraft 1008LS         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C7, C10 | 4 | 0.001 F F ±10%, 10V min ceramic capacitors (0201) |
+| C3, C4, C6, C8, C9, C11, C12, C14-C18 | 12 | 0.1 F F ±10%, 10V min ceramic capacitors (0402) |
+| C20 | 1 | 2.2 F F ±10%, 10V min ceramic capacitor (0805) |
+| C21 | 1 | 33 F F ±5%, 10V min tantalum capacitor (B case) |
+| J1-J8 | 8 | SMA edge-mount tab connectors Johnson 142-0701-851 |
+| JU2-JU5, JU9, JU11 | 6 | 2-pin jumper blocks, 0.1in spacing |
+| JU6, JU7, JU8 | 3 | 3-pin jumper blocks, 0.1in spacing |
+| L1 | 1 | 1.2 F H ±5% chip inductor Coilcraft 1008LS |
 
 ## MAX3748H Evaluation Kit
 
@@ -36,25 +36,25 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                         |
-|-------------------------------|-------|-----------------------------------------------------|
-| R3                            |       | 82 I ±5% resistor (0201)                            |
-| R4                            |     1 | 270 I ±5% resistor (0201)                           |
-| R5                            |     1 | 20k I ±1% resistor (0201)                           |
-| R6                            |     1 | 4.75k I ±1% resistor (0402)                         |
-| R7                            |     1 | 10k I ±1% resistor (0402)                           |
-| R8                            |     1 | 3.01k I ±1% resistor (0402)                         |
-| TP2, TP3, TP9, TP10, J10, J11 |     4 | Test points Digi-Key 5000K-ND                       |
-| JU2-JU9, JU11                 |     9 | Shunts                                              |
-| U1                            |     1 | Limiting amplifier Maxim MAX3748HEGE+ (16 TQFN-EP*) |
-| -                             |     1 | PCB: MAX3748H EVALUATION BOARD REV A                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 |  | 82 I ±5% resistor (0201) |
+| R4 | 1 | 270 I ±5% resistor (0201) |
+| R5 | 1 | 20k I ±1% resistor (0201) |
+| R6 | 1 | 4.75k I ±1% resistor (0402) |
+| R7 | 1 | 10k I ±1% resistor (0402) |
+| R8 | 1 | 3.01k I ±1% resistor (0402) |
+| TP2, TP3, TP9, TP10, J10, J11 | 4 | Test points Digi-Key 5000K-ND |
+| JU2-JU9, JU11 | 9 | Shunts |
+| U1 | 1 | Limiting amplifier Maxim MAX3748HEGE+ (16 TQFN-EP*) |
+| - | 1 | PCB: MAX3748H EVALUATION BOARD REV A |
 
 ## Component Suppliers
 
-| SUPPLIER                         | PHONE        | WEBSITE                     |
-|----------------------------------|--------------|-----------------------------|
-| AVX                              | 843-946-0238 | www.avx.com                 |
-| Coilcraft                        | 847-639-6400 | www.coilcraft.com           |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX | 843-946-0238 | www.avx.com |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
 | Murata Electronics North America | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX3748H when ordering from these suppliers.
@@ -76,15 +76,15 @@ Note: Indicate that you are using the MAX3748H when ordering from these supplier
 
 ## Table 1. Adjustment and Control Descriptions (see Quick Start first)
 
-| NAME          | FUNCTION                                                                                                      |
-|---------------|---------------------------------------------------------------------------------------------------------------|
-| JU2, JU3, JU4 | Selects LOS assert/deassert level.                                                                            |
-| JU5           | Shunt to connect the LOS pin to the DISABLE pin (squelch).                                                    |
-| JU6           | Shunt to connect series resistor from LOS to test point TP2. Make sure TP2 is connected to a positive supply. |
-| JU7           | Disable. Shunting to VCC holds the outputs static.                                                            |
-| JU8           | Shunt to GND to reverse the output signal's polarity (OUTPOL). Shunt to VCC for normal operation.             |
-| JU9           | Shunt to connect RSSI output to RSSI resistor R8.                                                             |
-| JU11          | Shunt to connect C12 to CAZ1 and CAZ2.                                                                        |
+| NAME | FUNCTION |
+| - | - |
+| JU2, JU3, JU4 | Selects LOS assert/deassert level. |
+| JU5 | Shunt to connect the LOS pin to the DISABLE pin (squelch). |
+| JU6 | Shunt to connect series resistor from LOS to test point TP2. Make sure TP2 is connected to a positive supply. |
+| JU7 | Disable. Shunting to VCC holds the outputs static. |
+| JU8 | Shunt to GND to reverse the output signal's polarity (OUTPOL). Shunt to VCC for normal operation. |
+| JU9 | Shunt to connect RSSI output to RSSI resistor R8. |
+| JU11 | Shunt to connect C12 to CAZ1 and CAZ2. |
 
 <!-- image -->
 
@@ -161,8 +161,8 @@ Figure 7. MAX3748H EV Kit PCB Layout-Solder Side (2X)
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3748HEVKIT | EV Kit |
 
 ## MAX3748H Evaluation Kit
@@ -171,9 +171,9 @@ Figure 7. MAX3748H EV Kit PCB Layout-Solder Side (2X)
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

@@ -64,37 +64,37 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (1.7V ≤ V DD ≤ 3.7V, T A  = -55°C to +125°C, unless otherwise noted.)
 
-| PARAMETER                            | SYMBOL   | CONDITIONS                   | MIN        | TYP   | MAX        | UNITS   |
-|--------------------------------------|----------|------------------------------|------------|-------|------------|---------|
-| Supply Voltage                       | V DD     |                              | 1.7        |       | 3.7        | V       |
-| Thermometer Error (Note              | T ERR    | 0 to +50                     |            | ±0.5  |            | °C      |
-| 1)                                   | T ERR    | -25 to +100                  |            |       | ±2.0       | °C      |
-| Thermometer Error (Note              | T ERR    | -55 to +125                  |            |       | ±3.0       | °C      |
-| Input Logic-High                     | V IH     | (Note 2)                     | 0.7 x V DD |       | 5.5        | V       |
-| Input Logic-Low                      | V IL     | (Note 2)                     | -0.5       |       | 0.3 x V DD | V       |
-| SDAOutput Logic Low Voltage (Note 2) | V OL1    | 3mAsink current              | 0          |       | 0.4        | V       |
-| SDAOutput Logic Low Voltage (Note 2) | V OL2    | 6mAsink current              | 0          |       | 0.6        | V       |
-| OS Saturation Voltage                | V OL     | 4mAsink current (Notes 1, 2) |            |       | 0.8        | V       |
-| Input Current Each I/O Pin           |          | 0.4 < V I/O < 0.9 x V DD     | -10        |       | +10        | µA      |
-| I/O Capacitance                      | C I/O    |                              |            |       | 10         | pF      |
-| Standby Current                      | I DD1    | (Notes 3, 4)                 |            |       | 2          | µA      |
-| Active Current (Notes 3, 4)          | I DD     | Active temp conversions      |            |       | 1000       | µA      |
-| Active Current (Notes 3, 4)          | I DD     | Communication only           |            |       | 100        | µA      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Supply Voltage | V DD |  | 1.7 |  | 3.7 | V |
+| Thermometer Error (Note | T ERR | 0 to +50 |  | ±0.5 |  | °C |
+| 1) | T ERR | -25 to +100 |  |  | ±2.0 | °C |
+| Thermometer Error (Note | T ERR | -55 to +125 |  |  | ±3.0 | °C |
+| Input Logic-High | V IH | (Note 2) | 0.7 x V DD |  | 5.5 | V |
+| Input Logic-Low | V IL | (Note 2) | -0.5 |  | 0.3 x V DD | V |
+| SDAOutput Logic Low Voltage (Note 2) | V OL1 | 3mAsink current | 0 |  | 0.4 | V |
+| SDAOutput Logic Low Voltage (Note 2) | V OL2 | 6mAsink current | 0 |  | 0.6 | V |
+| OS Saturation Voltage | V OL | 4mAsink current (Notes 1, 2) |  |  | 0.8 | V |
+| Input Current Each I/O Pin |  | 0.4 < V I/O < 0.9 x V DD | -10 |  | +10 | µA |
+| I/O Capacitance | C I/O |  |  |  | 10 | pF |
+| Standby Current | I DD1 | (Notes 3, 4) |  |  | 2 | µA |
+| Active Current (Notes 3, 4) | I DD | Active temp conversions |  |  | 1000 | µA |
+| Active Current (Notes 3, 4) | I DD | Communication only |  |  | 100 | µA |
 
 ## AC Electrical Characteristics
 
 (1.7V ≤ V DD ≤ 3.7V, T A  = -55°C to +125°C, unless otherwise noted.)
 
-| PARAMETER                                           | SYMBOL   | CONDITIONS         |   MIN | TYP   |   MAX | UNITS   |
-|-----------------------------------------------------|----------|--------------------|-------|-------|-------|---------|
-| Resolution                                          |          |                    |     9 |       |    12 | Bits    |
-| Temperature Conversion Time                         | t CONVT  | 9-bit conversions  |       |       |    25 | ms      |
-| Temperature Conversion Time                         | t CONVT  | 10-bit conversions |       |       |    50 | ms      |
-| Temperature Conversion Time                         | t CONVT  | 11-bit conversions |       |       |   100 | ms      |
-| Temperature Conversion Time                         | t CONVT  | 12-bit conversions |       |       |   200 | ms      |
-| SCL Frequency                                       | f SCL    |                    |       |       |   400 | kHz     |
-| Bus Free Time Between a STOP and START Condition    | t BUF    | (Note 5)           |   1.3 |       |       | µs      |
-| START and Repeated START Hold Time from Falling SCL | t HD:STA | (Notes 5, 6)       |   600 |       |       | ns      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Resolution |  |  | 9 |  | 12 | Bits |
+| Temperature Conversion Time | t CONVT | 9-bit conversions |  |  | 25 | ms |
+| Temperature Conversion Time | t CONVT | 10-bit conversions |  |  | 50 | ms |
+| Temperature Conversion Time | t CONVT | 11-bit conversions |  |  | 100 | ms |
+| Temperature Conversion Time | t CONVT | 12-bit conversions |  |  | 200 | ms |
+| SCL Frequency | f SCL |  |  |  | 400 | kHz |
+| Bus Free Time Between a STOP and START Condition | t BUF | (Note 5) | 1.3 |  |  | µs |
+| START and Repeated START Hold Time from Falling SCL | t HD:STA | (Notes 5, 6) | 600 |  |  | ns |
 
 ## Digital Thermometer and Thermostat
 
@@ -102,20 +102,20 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (1.7V ≤ V DD ≤ 3.7V, T A  = -55°C to +125°C, unless otherwise noted.)
 
-| PARAMETER                                         | SYMBOL    | CONDITIONS           |   MIN |   TYP |   MAX | UNITS   |
-|---------------------------------------------------|-----------|----------------------|-------|-------|-------|---------|
-| Low Period of SCL                                 | t LOW     | (Note 5)             |   1.3 |       |       | µs      |
-| High Period of SCL                                | t HIGH    | (Note 5)             |   0.6 |       |       | µs      |
-| Repeated START Condition Setup Time to Rising SCL | t SU:STA  | (Note 5)             |   600 |       |       | ns      |
-| Data-Out Hold Time from Falling SCL               | t HD:DAT  | (Notes 5, 7)         |     0 |       |   0.9 | µs      |
-| Data-In Setup Time to Rising SCL                  | t SU:DAT  | (Note 5)             |   100 |       |       | ns      |
-| Rise Time of SDAand SCL (Receive)                 | t R       | (Note 5)             |       |       |  1000 | ns      |
-| Fall Time of SDAand SCL (Receive)                 | t F       | (Note 5)             |       |       |   300 | ns      |
-| Spike Suppression Filter Time (Deglitch Filter)   | t SS      |                      |     0 |       |    50 | ns      |
-| STOP Setup Time to Rising SCL                     | t SU:STO  | (Note 5)             |   600 |       |       | ns      |
-| Capacitive Load for Each Bus Line                 | C B       |                      |       |       |   400 | pF      |
-| Input Capacitance                                 | C I       |                      |       |     5 |       | pF      |
-| Serial Interface Reset Time                       | t TIMEOUT | SDAtime low (Note 8) |    75 |       |   325 | ms      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Low Period of SCL | t LOW | (Note 5) | 1.3 |  |  | µs |
+| High Period of SCL | t HIGH | (Note 5) | 0.6 |  |  | µs |
+| Repeated START Condition Setup Time to Rising SCL | t SU:STA | (Note 5) | 600 |  |  | ns |
+| Data-Out Hold Time from Falling SCL | t HD:DAT | (Notes 5, 7) | 0 |  | 0.9 | µs |
+| Data-In Setup Time to Rising SCL | t SU:DAT | (Note 5) | 100 |  |  | ns |
+| Rise Time of SDAand SCL (Receive) | t R | (Note 5) |  |  | 1000 | ns |
+| Fall Time of SDAand SCL (Receive) | t F | (Note 5) |  |  | 300 | ns |
+| Spike Suppression Filter Time (Deglitch Filter) | t SS |  | 0 |  | 50 | ns |
+| STOP Setup Time to Rising SCL | t SU:STO | (Note 5) | 600 |  |  | ns |
+| Capacitive Load for Each Bus Line | C B |  |  |  | 400 | pF |
+| Input Capacitance | C I |  |  | 5 |  | pF |
+| Serial Interface Reset Time | t TIMEOUT | SDAtime low (Note 8) | 75 |  | 325 | ms |
 
 Note 1: Internal heating caused by OS loading causes the DS75LV to read approximately 0.5°C higher if OS is sinking the max rated current.
 
@@ -139,16 +139,16 @@ Note 8: This timeout applies only when the DS75LV is holding SDA low. Other devi
 
 Figure 1. Block Diagram
 
-|   PIN | NAME   | FUNCTION                                                             |
-|-------|--------|----------------------------------------------------------------------|
-|     1 | SDA    | Data Input/Output. For 2-wire serial communication port. Open drain. |
-|     2 | SCL    | Clock Input. 2-wire serial communication port.                       |
-|     3 | OS     | Thermostat Output. Open drain.                                       |
-|     4 | GND    | Ground                                                               |
-|     5 | A2     | Address Input                                                        |
-|     6 | A1     | Address Input                                                        |
-|     7 | A0     | Address Input                                                        |
-|     8 | V DD   | Supply Voltage. +1.7V to +3.7V supply pin.                           |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | SDA | Data Input/Output. For 2-wire serial communication port. Open drain. |
+| 2 | SCL | Clock Input. 2-wire serial communication port. |
+| 3 | OS | Thermostat Output. Open drain. |
+| 4 | GND | Ground |
+| 5 | A2 | Address Input |
+| 6 | A1 | Address Input |
+| 7 | A0 | Address Input |
+| 8 | V DD | Supply Voltage. +1.7V to +3.7V supply pin. |
 
 <!-- image -->
 
@@ -174,23 +174,23 @@ Bits 3 through 0 of the temperature register are hardwired to 0. When the DS75LV
 
 Figure 3. Temperature, T OS , and T HYST  Register Format
 
-|   TEMPERATURE (°C) | DIGITAL OUTPUT (BINARY)   | DIGITAL OUTPUT (HEX)   |
-|--------------------|---------------------------|------------------------|
-|               +125 | 0111 1101 0000 0000       | 7D00h                  |
-|           +25.0625 | 0001 1001 0001 0000       | 1910h                  |
-|            +10.125 | 0000 1010 0010 0000       | 0A20h                  |
-|               +0.5 | 0000 0000 1000 0000       | 0080h                  |
-|                  0 | 0000 0000 0000 0000       | 0000h                  |
-|               -0.5 | 1111 1111 1000 0000       | FF80h                  |
-|            -10.125 | 1111 0101 1110 0000       | F5E0h                  |
-|           -25.0625 | 1110 0110 1111 0000       | E6F0h                  |
-|                -55 | 1100 1001 0000 0000       | C900h                  |
+| TEMPERATURE (°C) | DIGITAL OUTPUT (BINARY) | DIGITAL OUTPUT (HEX) |
+| - | - | - |
+| +125 | 0111 1101 0000 0000 | 7D00h |
+| +25.0625 | 0001 1001 0001 0000 | 1910h |
+| +10.125 | 0000 1010 0010 0000 | 0A20h |
+| +0.5 | 0000 0000 1000 0000 | 0080h |
+| 0 | 0000 0000 0000 0000 | 0000h |
+| -0.5 | 1111 1111 1000 0000 | FF80h |
+| -10.125 | 1111 0101 1110 0000 | F5E0h |
+| -25.0625 | 1110 0110 1111 0000 | E6F0h |
+| -55 | 1100 1001 0000 0000 | C900h |
 
-|         | bit 15   | bit 14   | bit 13   | bit 12   | bit 11   | bit 10   | bit 9   | bit 8   |
-|---------|----------|----------|----------|----------|----------|----------|---------|---------|
-| MS Byte | S        | 2 6      | 2 5      | 2 4      | 2 3      | 2 2      | 2 1     | 2 0     |
-|         | bit 7    | bit 6    | bit 5    | bit 4    | bit 3    | bit 2    | bit 1   | bit 0   |
-| LS Byte | 2 -1     | 2 -2     | 2 -3     | 2 -4     | 0        | 0        | 0       | 0       |
+|  | bit 15 | bit 14 | bit 13 | bit 12 | bit 11 | bit 10 | bit 9 | bit 8 |
+| - | - | - | - | - | - | - | - | - |
+| MS Byte | S | 2 6 | 2 5 | 2 4 | 2 3 | 2 2 | 2 1 | 2 0 |
+|  | bit 7 | bit 6 | bit 5 | bit 4 | bit 3 | bit 2 | bit 1 | bit 0 |
+| LS Byte | 2 -1 | 2 -2 | 2 -3 | 2 -4 | 0 | 0 | 0 | 0 |
 
 ## DS75LV
 
@@ -236,43 +236,43 @@ Figure 5. Configuration Register
 
 ## Table 2. Configuration Register Bit Descriptions
 
-| BIT NAME                            | FUNCTION                                                                                                                                                             |
-|-------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 0 Reserved                          | Power-up state = 0 The master can write to this bit, but it will always read out as a 0.                                                                             |
-| R1 Conversion Resolution Bit 1      | Power-up state = 0 Sets conversion resolution (see Table 3)                                                                                                          |
-| R0 Conversion Resolution Bit 0      | Power-up state = 0 Sets conversion resolution (see Table 3)                                                                                                          |
-| F1 Thermostat Fault Tolerance Bit 1 | Power-up state = 0 Sets the thermostat fault tolerance (see Table 4).                                                                                                |
-| F0 Thermostat Fault Tolerance Bit 0 | Power-up state = 0 Sets the thermostat fault tolerance (see Table 4).                                                                                                |
-| POL Thermostat Output (OS) Polarity | Power-up state = 0 POL = 0 -OSis active low. POL = 1 -OSis active high.                                                                                              |
-| TM Thermostat Operating Mode        | Power-up state = 0 TM = 0 -Comparator mode TM = 1 -Interrupt mode See the Thermostat section for a detailed description of these modes.                              |
-| SD Shutdown                         | Power-up state = 0 SD = 0 -Active conversion and thermostat operation. SD = 1 -Shutdown mode. See the Shutdown Mode section for a detailed description of this mode. |
+| BIT NAME | FUNCTION |
+| - | - |
+| 0 Reserved | Power-up state = 0 The master can write to this bit, but it will always read out as a 0. |
+| R1 Conversion Resolution Bit 1 | Power-up state = 0 Sets conversion resolution (see Table 3) |
+| R0 Conversion Resolution Bit 0 | Power-up state = 0 Sets conversion resolution (see Table 3) |
+| F1 Thermostat Fault Tolerance Bit 1 | Power-up state = 0 Sets the thermostat fault tolerance (see Table 4). |
+| F0 Thermostat Fault Tolerance Bit 0 | Power-up state = 0 Sets the thermostat fault tolerance (see Table 4). |
+| POL Thermostat Output (OS) Polarity | Power-up state = 0 POL = 0 -OSis active low. POL = 1 -OSis active high. |
+| TM Thermostat Operating Mode | Power-up state = 0 TM = 0 -Comparator mode TM = 1 -Interrupt mode See the Thermostat section for a detailed description of these modes. |
+| SD Shutdown | Power-up state = 0 SD = 0 -Active conversion and thermostat operation. SD = 1 -Shutdown mode. See the Shutdown Mode section for a detailed description of this mode. |
 
 ## Table 3. Resolution Configuration
 
-|   R1 |   R0 | THERMOMETER RESOLUTION   |   MAX CONVERSION TIME ( ms) |
-|------|------|--------------------------|-----------------------------|
-|    0 |    0 | 9-bit                    |                          25 |
-|    0 |    1 | 10-bit                   |                          50 |
-|    1 |    0 | 11-bit                   |                         100 |
-|    1 |    1 | 12-bit                   |                         200 |
+| R1 | R0 | THERMOMETER RESOLUTION | MAX CONVERSION TIME ( ms) |
+| - | - | - | - |
+| 0 | 0 | 9-bit | 25 |
+| 0 | 1 | 10-bit | 50 |
+| 1 | 0 | 11-bit | 100 |
+| 1 | 1 | 12-bit | 200 |
 
 ## Table 4. Fault Tolerance Configuration
 
-|   F1 |   F0 |   CONSECUTIVE OUT-OF-LIMITS CONVERSIONS TO TRIGGER OS |
-|------|------|-------------------------------------------------------|
-|    0 |    0 |                                                     1 |
-|    0 |    1 |                                                     2 |
-|    1 |    0 |                                                     4 |
-|    1 |    1 |                                                     6 |
+| F1 | F0 | CONSECUTIVE OUT-OF-LIMITS CONVERSIONS TO TRIGGER OS |
+| - | - | - |
+| 0 | 0 | 1 |
+| 0 | 1 | 2 |
+| 1 | 0 | 4 |
+| 1 | 1 | 6 |
 
 ## Table 5. Register Pointer Definition
 
-| REGISTER      |   P1 |   P0 |
-|---------------|------|------|
-| Temperature   |    0 |    0 |
-| Configuration |    0 |    1 |
-| T HYST        |    1 |    0 |
-| T OS          |    1 |    1 |
+| REGISTER | P1 | P0 |
+| - | - | - |
+| Temperature | 0 | 0 |
+| Configuration | 0 | 1 |
+| T HYST | 1 | 0 |
+| T OS | 1 | 1 |
 
 ## DS75LV
 
@@ -356,12 +356,12 @@ Figure 9. 2-Wire Interface Timing
 
 ## Ordering Information
 
-| PART        | TEMP RANGE      | TOP MARK   | PIN-PACKAGE     |
-|-------------|-----------------|------------|-----------------|
-| DS75LVS+    | -55°C to +125°C | DS75L*     | 8 SO            |
-| DS75LVS+T&R | -55°C to +125°C | DS75L*     | 8 SO            |
-| DS75LVU+    | -55°C to +125°C | DS75L      | 8 µSOP (µMAX ®) |
-| DS75LVU+T&R | -55°C to +125°C | DS75L      | 8 µSOP (µMAX)   |
+| PART | TEMP RANGE | TOP MARK | PIN-PACKAGE |
+| - | - | - | - |
+| DS75LVS+ | -55°C to +125°C | DS75L* | 8 SO |
+| DS75LVS+T&R | -55°C to +125°C | DS75L* | 8 SO |
+| DS75LVU+ | -55°C to +125°C | DS75L | 8 µSOP (µMAX ®) |
+| DS75LVU+T&R | -55°C to +125°C | DS75L | 8 µSOP (µMAX) |
 
 +Denotes a lead(Pb)-free/RoHS-compliant package.
 
@@ -373,10 +373,10 @@ T&amp;R = Tape and reel.
 
 For the latest package outline information and land patterns (footprints), go to www.maximintegrated.com/packages . Note that a '+', '#', or '-' in the package code indicates RoHS status only. Package drawings may show a different suffix character, but the drawing pertains to the package regardless of RoHS status.
 
-| PACKAGE TYPE   | PACKAGE CODE   | OUTLINE NO.   | LAND PATTERN NO.   |
-|----------------|----------------|---------------|--------------------|
-| 8 SO           | S8+2           | 21-0141       | 90-0096            |
-| 8 µMAX         | U8+1           | 21-0036       | 90-0092            |
+| PACKAGE TYPE | PACKAGE CODE | OUTLINE NO. | LAND PATTERN NO. |
+| - | - | - | - |
+| 8 SO | S8+2 | 21-0141 | 90-0096 |
+| 8 µMAX | U8+1 | 21-0036 | 90-0092 |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -384,14 +384,14 @@ For the latest package outline information and land patterns (footprints), go to
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                  | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------|-----------------|
-|                 0 | 5/06            | Initial release                                                              | -               |
-|                 1 | 11/06           | Changed the max conversion time for R1 and R0 in Table 4                     | 8               |
-|                 2 | 12/14           | Updated Benefits and Features section                                        | 1               |
-|                 3 | 4/15            | Revised Electrical Characteristics , Table 3, and Ordering Information       | 2, 3, 8, 13     |
-|                 4 | 3/16            | Updated rise and fall time of SCL and SDAin Electrical Characteristics table | 3               |
-|                 5 | 11/16           | Added Thermistor Error typical specification                                 | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/06 | Initial release | - |
+| 1 | 11/06 | Changed the max conversion time for R1 and R0 in Table 4 | 8 |
+| 2 | 12/14 | Updated Benefits and Features section | 1 |
+| 3 | 4/15 | Revised Electrical Characteristics , Table 3, and Ordering Information | 2, 3, 8, 13 |
+| 4 | 3/16 | Updated rise and fall time of SCL and SDAin Electrical Characteristics table | 3 |
+| 5 | 11/16 | Added Thermistor Error typical specification | 2 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

@@ -5,28 +5,28 @@ The  MAX3940  evaluation  kit  (EV  kit)  is  an  assembled demonstration board 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                        |
-|-------------------|-------|------------------------------------------------------------------------------------|
-| C0, C1, C10, C11  |     4 | 0.01 µ F ± 10% ceramic capacitors (0402)                                           |
-| C2, C6            |     2 | 30pF chip MIS capacitors Metelics Corporation, 30 mils × 30mils, MC2-S-030-020-020 |
-| C3                |     1 | 22 µ F ± 10% tantalum capacitor AVX TAJB226K010                                    |
-| C4                |     1 | 10 µ F ± 10% tantalum capacitor AVX TAJA106K010                                    |
-| C5                |     1 | 0.1 µ F ± 10% ceramic capacitor (0402) Murata GRP155R61A104K                       |
-| J1-J7             |     7 | SMA connectors, edge mount, EF Johnson 142-0701-851                                |
-| J10, J11, TP1     |     3 | Test points, Digi-Key 5000K-ND                                                     |
-| J12, J13          |     2 | SMB connectors, PC mount                                                           |
-| JU1-JU3, JU5, JU8 |     5 | 2-pin headers, 0.1in centers Digi-Key S1012-36-ND                                  |
-| JU4, JU6, JU7     |     3 | 3-pin headers, 0.1in centers Digi-Key S1012-36-ND                                  |
-| JU1- JU8          |     8 | Shunts, Digi-Key S9000-ND                                                          |
-| L0                |     1 | 47nH inductor (0402)                                                               |
-| R0-R2             |     3 | 2k Ω variable resistors Bourns 3296W-202                                           |
-| R3                |     1 | 4.2k Ω ± 1% resistor (0402)                                                        |
-| R4                |     1 | 2k Ω ± 1% resistor (0402)                                                          |
-| R5                |     1 | Not installed                                                                      |
-| U1                |     1 | MAX3940E/D die                                                                     |
-| None              |     1 | MAX3940 EV kit circuit board, rev A                                                |
-| None              |     1 | MAX3940 EV kit data sheet                                                          |
-| None              |     1 | MAX3940 data sheet                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C0, C1, C10, C11 | 4 | 0.01 µ F ± 10% ceramic capacitors (0402) |
+| C2, C6 | 2 | 30pF chip MIS capacitors Metelics Corporation, 30 mils × 30mils, MC2-S-030-020-020 |
+| C3 | 1 | 22 µ F ± 10% tantalum capacitor AVX TAJB226K010 |
+| C4 | 1 | 10 µ F ± 10% tantalum capacitor AVX TAJA106K010 |
+| C5 | 1 | 0.1 µ F ± 10% ceramic capacitor (0402) Murata GRP155R61A104K |
+| J1-J7 | 7 | SMA connectors, edge mount, EF Johnson 142-0701-851 |
+| J10, J11, TP1 | 3 | Test points, Digi-Key 5000K-ND |
+| J12, J13 | 2 | SMB connectors, PC mount |
+| JU1-JU3, JU5, JU8 | 5 | 2-pin headers, 0.1in centers Digi-Key S1012-36-ND |
+| JU4, JU6, JU7 | 3 | 3-pin headers, 0.1in centers Digi-Key S1012-36-ND |
+| JU1- JU8 | 8 | Shunts, Digi-Key S9000-ND |
+| L0 | 1 | 47nH inductor (0402) |
+| R0-R2 | 3 | 2k Ω variable resistors Bourns 3296W-202 |
+| R3 | 1 | 4.2k Ω ± 1% resistor (0402) |
+| R4 | 1 | 2k Ω ± 1% resistor (0402) |
+| R5 | 1 | Not installed |
+| U1 | 1 | MAX3940E/D die |
+| None | 1 | MAX3940 EV kit circuit board, rev A |
+| None | 1 | MAX3940 EV kit data sheet |
+| None | 1 | MAX3940 data sheet |
 
 <!-- image -->
 
@@ -39,19 +39,19 @@ The  MAX3940  evaluation  kit  (EV  kit)  is  an  assembled demonstration board 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE    |
-|--------------|----------------|---------------|
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
 | MAX3940EVKIT | -40°C to +85°C | Chip on board |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
 | EF Johnson | 402-474-4800 | 402-474-4858 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3940 when ordering from these suppliers.
 
@@ -95,14 +95,14 @@ The data and clock inputs (DATA±, CLK±) are DC-coupled to the SMA connectors, 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Adjustments and Control Descriptions
 
-| COMPONENT   | NAME      | FUNCTION                                                                                                                                                                              |
-|-------------|-----------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1         | PLRT      | Enables/disables the polarity inversion function. Shunt JU1 to invert the polarity of the output data. Shunting JU1 shorts the PLRT pin to V EE . Leave open for normal operation.    |
-| JU2         | RTEN      | Enables/disables data retiming. Shunt to enable data retiming. Remove shunt for direct data transmission.                                                                             |
-| JU3         | MODEN     | Enables/disables modulation output. Shunt to disable switching of the data output. When shunted the output goes to the absorbtive (logic 0) state. Remove shunt to enable modulation. |
-| R1          | R MODSET  | Adjusts the EAM modulation current. Turn the potentiometer screw clockwise to increase the modulation amplitude (decrease the resistance of MODSET to GND).                           |
-| R2          | R BIASSET | Adjusts the EAM bias current. Turn the potentiometer screw counter-clockwise to increase bias current (decrease the resistance from BIASSET to GND).                                  |
-| R0          | R PWC     | Adjusts the EAM pulse width. Turn the potentiometer screw clockwise to increase the logic 1 width.                                                                                    |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU1 | PLRT | Enables/disables the polarity inversion function. Shunt JU1 to invert the polarity of the output data. Shunting JU1 shorts the PLRT pin to V EE . Leave open for normal operation. |
+| JU2 | RTEN | Enables/disables data retiming. Shunt to enable data retiming. Remove shunt for direct data transmission. |
+| JU3 | MODEN | Enables/disables modulation output. Shunt to disable switching of the data output. When shunted the output goes to the absorbtive (logic 0) state. Remove shunt to enable modulation. |
+| R1 | R MODSET | Adjusts the EAM modulation current. Turn the potentiometer screw clockwise to increase the modulation amplitude (decrease the resistance of MODSET to GND). |
+| R2 | R BIASSET | Adjusts the EAM bias current. Turn the potentiometer screw counter-clockwise to increase bias current (decrease the resistance from BIASSET to GND). |
+| R0 | R PWC | Adjusts the EAM pulse width. Turn the potentiometer screw clockwise to increase the logic 1 width. |
 
 2
 

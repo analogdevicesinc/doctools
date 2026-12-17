@@ -7,24 +7,24 @@ Two pushbutton switches, located on the EV kit's printed circuit board, control 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1            |     1 | 0.001µF surface-mount capacitor                                           |
-| C2            |     1 | 15µF, 35V surface-mount tantalum capac- itor. Sprague 595D 156 X0 035 D7. |
-| C3            |     1 | 15µF, 10V surface-mount tantalum capac- itor. Sprague 595D 156 X0 010 C7. |
-| C4            |     1 | 0.1µF, 50V surface-mount capacitor                                        |
-| C5, C6        |     2 | 0.01µF, 50V surface-mount capacitors                                      |
-| D1            |     1 | 1N5819 surface-mount diode. Nihon EC10QS04.                               |
-| L1            |     1 | 47µH inductor. Sumida CD54-470N.                                          |
-| Q1            |     1 | ZTX750 PNP switching transistor. Zetex ZTX750M1 (surface-mount).          |
-| R1, R2        |     2 | 100k Ω , 5% surface-mount resistors                                       |
-| R3            |     1 | 0.20 Ω , 5% surface-mount resistor. IRC LR2010-01-R200-J.                 |
-| R4            |     1 | 470 Ω , 5% surface-mount resistor                                         |
-| R5            |     1 | 1.2M Ω , 5% surface-mount resistor                                        |
-| SW1, SW2      |     2 | Pushbutton switches                                                       |
-| U1            |     1 | MAX749CSA                                                                 |
-| None          |     1 | Printed circuit board                                                     |
-| None          |     1 | MAX749 data sheet                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.001µF surface-mount capacitor |
+| C2 | 1 | 15µF, 35V surface-mount tantalum capac- itor. Sprague 595D 156 X0 035 D7. |
+| C3 | 1 | 15µF, 10V surface-mount tantalum capac- itor. Sprague 595D 156 X0 010 C7. |
+| C4 | 1 | 0.1µF, 50V surface-mount capacitor |
+| C5, C6 | 2 | 0.01µF, 50V surface-mount capacitors |
+| D1 | 1 | 1N5819 surface-mount diode. Nihon EC10QS04. |
+| L1 | 1 | 47µH inductor. Sumida CD54-470N. |
+| Q1 | 1 | ZTX750 PNP switching transistor. Zetex ZTX750M1 (surface-mount). |
+| R1, R2 | 2 | 100k Ω , 5% surface-mount resistors |
+| R3 | 1 | 0.20 Ω , 5% surface-mount resistor. IRC LR2010-01-R200-J. |
+| R4 | 1 | 470 Ω , 5% surface-mount resistor |
+| R5 | 1 | 1.2M Ω , 5% surface-mount resistor |
+| SW1, SW2 | 2 | Pushbutton switches |
+| U1 | 1 | MAX749CSA |
+| None | 1 | Printed circuit board |
+| None | 1 | MAX749 data sheet |
 
 See Table 2 of the MAX749 data sheet for phone and fax numbers of component suppliers.
 
@@ -40,9 +40,9 @@ See Table 2 of the MAX749 data sheet for phone and fax numbers of component supp
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX749EVKIT-SO | 0°C to +70°C  | Surface-Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX749EVKIT-SO | 0°C to +70°C | Surface-Mount |
 
 <!-- image -->
 
@@ -72,13 +72,13 @@ The MAX749 EV kit is easy to connect and use. Follow these steps for making conn
 
 The MAX749 EV kit works with supply voltages of 3V to 5V. It delivers at least 40mA at -23.6V with a 5V input. With a 3V input, the maximum output current drops to 15mA. Under full load (40mA at -23.6V), the kit will draw approximately 240mA from a 5V input supply. The following equations show how this figure was determined:
 
-| 1)   | Input Power =   | Output Power Efficiency   |
-|------|-----------------|---------------------------|
-|      | Input Power =   | 23.6V x 40mA 80%          |
-|      | Input Power =   | 1.18W                     |
-| 2)   | Input Current = | Input Power Input Voltage |
-|      | Input Current = | 1.18W 5V                  |
-|      | Input Current = | 236mA                     |
+| 1) | Input Power = | Output Power Efficiency |
+| - | - | - |
+|  | Input Power = | 23.6V x 40mA 80% |
+|  | Input Power = | 1.18W |
+| 2) | Input Current = | Input Power Input Voltage |
+|  | Input Current = | 1.18W 5V |
+|  | Input Current = | 236mA |
 
 The input supply should be capable of greater than 300mA to cover the range of normal operating conditions.
 

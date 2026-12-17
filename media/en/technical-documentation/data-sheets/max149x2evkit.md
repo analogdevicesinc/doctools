@@ -19,16 +19,16 @@ Ordering Information appears at end of data sheet.
 
 ## Table 1. Jumper Settings (J1-J6)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| J1       | 1-2              | Receiver is disabled. RXD is high impedance.                  |
-| J1       | 2-3*             | Receiver is enabled. RXD is active.                           |
-| J2       | 1-2*             | Driver is enabled. DEM is high.                               |
-| J2       | 2-3              | Driver is disabled. DEM is low.                               |
-| J3       | Open*            | DE and RE are not connected together.                         |
-| J3       | Closed           | DE and RE are connected together.                             |
-| J4       | Open*            | A and B are not connected through the on-board 120Ω resistor. |
-| J4       | Closed           | Connects the on-board 120Ω resistor between A and B.          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2 | Receiver is disabled. RXD is high impedance. |
+| J1 | 2-3* | Receiver is enabled. RXD is active. |
+| J2 | 1-2* | Driver is enabled. DEM is high. |
+| J2 | 2-3 | Driver is disabled. DEM is low. |
+| J3 | Open* | DE and RE are not connected together. |
+| J3 | Closed | DE and RE are connected together. |
+| J4 | Open* | A and B are not connected through the on-board 120Ω resistor. |
+| J4 | Closed | Connects the on-board 120Ω resistor between A and B. |
 
 *Default position.
 
@@ -76,16 +76,16 @@ The  EV  kit  features  three  jumpers  (J1,  J2,  and  J3)  to enable/disable  
 
 ## Table 2. Transformer Selection
 
-| MANUFACTURER/PART NUMBER   | TURNS RATIO   |   ISOLATION VOLTAGE (V RMS ) | A-SIDE SUPPLY (V)   | CAN BE USED WITH MAXIM PART NUMBERS   |
-|----------------------------|---------------|------------------------------|---------------------|---------------------------------------|
-| HALO TGMS-1440V6LF         | 1CT: 1.33CT   |                         2750 | 5V                  | MAX14940, MAX14946                    |
-| HALO TGMS-1464V6LF         | 1CT:2.4CT     |                         2750 | 3.3V                | MAX14940, MAX14946                    |
-| HALO TGMR-1440V6LF         | 1CT:1.33CT    |                         5000 | 5V                  | MAX14943, MAX14949                    |
-| HALO TGMR-1464V6LF         | 1CT:2.4CT     |                         5000 | 3.3V                | MAX14943, MAX14949                    |
-| WURTH 750315226            | 1CT:1.3CT     |                         2750 | 5V                  | MAX14940, MAX14946                    |
-| WURTH 750315228            | 1CT: 2CT      |                         2750 | 3.3V                | MAX14940, MAX14946                    |
-| WURTH 750315230            | 1CT:1.3CT     |                         5000 | 5V                  | MAX14943, MAX14949                    |
-| WURTH 750315232            | 1CT: 2CT      |                         5000 | 3.3V                | MAX14943, MAX14949                    |
+| MANUFACTURER/PART NUMBER | TURNS RATIO | ISOLATION VOLTAGE (V RMS ) | A-SIDE SUPPLY (V) | CAN BE USED WITH MAXIM PART NUMBERS |
+| - | - | - | - | - |
+| HALO TGMS-1440V6LF | 1CT: 1.33CT | 2750 | 5V | MAX14940, MAX14946 |
+| HALO TGMS-1464V6LF | 1CT:2.4CT | 2750 | 3.3V | MAX14940, MAX14946 |
+| HALO TGMR-1440V6LF | 1CT:1.33CT | 5000 | 5V | MAX14943, MAX14949 |
+| HALO TGMR-1464V6LF | 1CT:2.4CT | 5000 | 3.3V | MAX14943, MAX14949 |
+| WURTH 750315226 | 1CT:1.3CT | 2750 | 5V | MAX14940, MAX14946 |
+| WURTH 750315228 | 1CT: 2CT | 2750 | 3.3V | MAX14940, MAX14946 |
+| WURTH 750315230 | 1CT:1.3CT | 5000 | 5V | MAX14943, MAX14949 |
+| WURTH 750315232 | 1CT: 2CT | 5000 | 3.3V | MAX14943, MAX14949 |
 
 │
 
@@ -111,8 +111,8 @@ See the following links for component information, PCB layout diagrams, and sche
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX149X2EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -121,9 +121,9 @@ See the following links for component information, PCB layout diagrams, and sche
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -619,35 +619,35 @@ A
 
 <!-- image -->
 
-| TITLE: Bill of Materials   |
-|----------------------------|
-| DATE: 04/08/2015           |
-| DESIGN: max149x2_evkit_a   |
+| TITLE: Bill of Materials |
+| - |
+| DATE: 04/08/2015 |
+| DESIGN: max149x2_evkit_a |
 
-|   ITEM | QTY REF DES        | MFG PART #                                                                            | MANUFACTURER                  | VALUE                                                      | DESCRIPTION                                                                                                                                                     |
-|--------|--------------------|---------------------------------------------------------------------------------------|-------------------------------|------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | 2 C1, C7           | C0603C104K4RAC; GCM188R71C104KA37; C1608X7R1C104K; GRM188R71C104K; C0603X7R160-104KNE | KEMET/MURATA/T DK/VENKEL LTD. | 0.1UF                                                      | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; NOT RECOMMENDED FOR NEW DESIGN USE 20-000u1-01                      |
-|      2 | 3 C2, C6, C8       | GRM188R71E105KA12D; CGA3E1X7R1E105K                                                   | MURATA                        | 1UF                                                        | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                      |
-|      3 | 2 C3, C5           | GRM21BR61E106K; C2012X5R1E106K125AB; C2012X5R1E106K                                   | MURATA/TDK                    | 10UF                                                       | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X5R                                                               |
-|      4 | 1 C4               | C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K                                     | KEMET/MURATA/T DK             | 0.1UF                                                      | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; -55degC to + 125degC; +/-15% from - 55degC to +125degC; NOT RECOMMENDED FOR NEW DESIGN USE - 20-000u1-01   |
-|      5 | 2 D1, D2           | MBR0520                                                                               | GENERIC PART                  | MBR0520                                                    | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD- 123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC                                                                         |
-|      6 | 2 J1, J2           | PEC03SAAN                                                                             | SULLINS                       | PEC03SAAN                                                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                                       |
-|      7 | 2 J3, J4           | PEC02SAAN                                                                             | SULLINS                       | PEC02SAAN                                                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                       |
-|      8 | 1 P1               | 1935161                                                                               | PHOENIX CONTACT               | 1935161                                                    | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 2PINS                                                                                          |
-|      9 | 2 P2, P3           | 1935200                                                                               | PHOENIX CONTACT               | 1935200                                                    | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 6PINS                                                                                          |
-|     10 | 1 R3               | CRCW0603120RJN                                                                        | VISHAY DALE                   | 120                                                        | RESISTOR; 0603; 120 OHM; 5%; 200PPM; 0.10W; THICK FILM                                                                                                          |
-|     11 | 2 SU1, SU2         | STC02SYAN                                                                             | SULLINS ELECTRONICS CORP.     | STC02SYAN                                                  | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                                         |
-|     12 | 3 T1, T8, T9       | 5010                                                                                  | ?                             | 5010 TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE     | 5010 TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE                                                                                                          |
-|     13 | 4 T2, T3, T13, T14 | 5011                                                                                  | ?                             | 5011                                                       | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |
-|     14 | 7 T4-T7, T10-T12   |                                                                                       |                               | LENGTH=0.445IN; BOARD HOLE=0.063IN;                        | LENGTH=0.445IN; BOARD HOLE=0.063IN;                                                                                                                             |
-|        |                    | 5014 ?                                                                                | 5014 ?                        | 5014 PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN | 5014 PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN                                                                                                      |
-|     15 | 1 TX1              | TGMR-1464V6LF                                                                         | HALO ELECTRONICS, INC         | TGMR- 1464V6LF                                             | TRANSFORMER; SMT; 1:2.4; POWER TRANSFORMER; DRAFT DATASHEET ONLY                                                                                                |
+| ITEM | QTY REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| 1 | 2 C1, C7 | C0603C104K4RAC; GCM188R71C104KA37; C1608X7R1C104K; GRM188R71C104K; C0603X7R160-104KNE | KEMET/MURATA/T DK/VENKEL LTD. | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; NOT RECOMMENDED FOR NEW DESIGN USE 20-000u1-01 |
+| 2 | 3 C2, C6, C8 | GRM188R71E105KA12D; CGA3E1X7R1E105K | MURATA | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | 2 C3, C5 | GRM21BR61E106K; C2012X5R1E106K125AB; C2012X5R1E106K | MURATA/TDK | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X5R |
+| 4 | 1 C4 | C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K | KEMET/MURATA/T DK | 0.1UF | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; -55degC to + 125degC; +/-15% from - 55degC to +125degC; NOT RECOMMENDED FOR NEW DESIGN USE - 20-000u1-01 |
+| 5 | 2 D1, D2 | MBR0520 | GENERIC PART | MBR0520 | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD- 123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC |
+| 6 | 2 J1, J2 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 7 | 2 J3, J4 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 8 | 1 P1 | 1935161 | PHOENIX CONTACT | 1935161 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 2PINS |
+| 9 | 2 P2, P3 | 1935200 | PHOENIX CONTACT | 1935200 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 6PINS |
+| 10 | 1 R3 | CRCW0603120RJN | VISHAY DALE | 120 | RESISTOR; 0603; 120 OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| 11 | 2 SU1, SU2 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 12 | 3 T1, T8, T9 | 5010 | ? | 5010 TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE | 5010 TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE |
+| 13 | 4 T2, T3, T13, T14 | 5011 | ? | 5011 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |
+| 14 | 7 T4-T7, T10-T12 |  |  | LENGTH=0.445IN; BOARD HOLE=0.063IN; | LENGTH=0.445IN; BOARD HOLE=0.063IN; |
+|  |  | 5014 ? | 5014 ? | 5014 PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN | 5014 PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |
+| 15 | 1 TX1 | TGMR-1464V6LF | HALO ELECTRONICS, INC | TGMR- 1464V6LF | TRANSFORMER; SMT; 1:2.4; POWER TRANSFORMER; DRAFT DATASHEET ONLY |
 
-| 16                   | 1                    | U1                   | MAX14943GWE+         | MAXIM                | MAX14943G WE+        | EVKIT PART-IC; PACKAGE CODE: W16M-9; OUTLINE DRAWING NO.: 21-0042; LAND PATTERN DRAWING NO.: 90-0107; WSOIC16 300MIL   |
-|----------------------|----------------------|----------------------|----------------------|----------------------|----------------------|------------------------------------------------------------------------------------------------------------------------|
-| 17                   | 1                    |                      | MAX149x2             | MAXIM                | PCB                  | PCB: MAX149x2                                                                                                          |
-| TOTAL                | 37                   |                      |                      |                      |                      |                                                                                                                        |
-| DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP)                                                                                                   |
-| ITEM                 | QTY                  | REF DES              | MFG PART #           | MANUFACTURER         | VALUE                | DESCRIPTION                                                                                                            |
-| 1                    | 3                    | R1, R2, R4           | N/A                  | N/A                  | OPEN                 | PACKAGE OUTLINE 0603 RESISTOR - EVKIT                                                                                  |
-| TOTAL                | 3                    |                      |                      |                      |                      |                                                                                                                        |
+| 16 | 1 | U1 | MAX14943GWE+ | MAXIM | MAX14943G WE+ | EVKIT PART-IC; PACKAGE CODE: W16M-9; OUTLINE DRAWING NO.: 21-0042; LAND PATTERN DRAWING NO.: 90-0107; WSOIC16 300MIL |
+| - | - | - | - | - | - | - |
+| 17 | 1 |  | MAX149x2 | MAXIM | PCB | PCB: MAX149x2 |
+| TOTAL | 37 |  |  |  |  |  |
+| DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) | DO NOT PURCHASE(DNP) |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| 1 | 3 | R1, R2, R4 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR - EVKIT |
+| TOTAL | 3 |  |  |  |  |  |

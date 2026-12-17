@@ -9,26 +9,26 @@ The MAX3825 EV kit is fully assembled and tested.
 
 ## Component List
 
-| DESIGNATION                        | QTY   | DESCRIPTION                                                      |
-|------------------------------------|-------|------------------------------------------------------------------|
-| C2, C5, C8, C11, C17-C24, C26, C27 | 14    | 0.1 µ F ± 10% ceramic capacitors (0402) Murata GRM36X7R104K010A  |
-| C3, C6, C9, C12-C16, C28           | 9     | 0.01 µ F ± 10% ceramic capacitors (0402) Murata GRM36X7R103K016A |
-| C25                                | 1     | 10 µ F ± 10% tantalum capacitor AVX TAJC106K016                  |
-| R1, R5, R9, R13, R18               | 5     | 681 Ω ± 1% resistors (0402)                                      |
-| R2, R6, R10, R14, R19              | 5     | 221 Ω ± 1% resistors (0402)                                      |
-| R3, R7, R11, R15, R20              | 5     | 4.99k Ω ± 1% resistors (0402)                                    |
-| R4, R8, R12, R16, R21              | 5     | 53.6 Ω ± 1% resistors (0402)                                     |
-| R17                                | 0     | Not installed                                                    |
-| L1                                 | 1     | 56nH inductor Coilcraft 0805HT-56NTKBC                           |
-| J1-J4, J15                         | 5     | SMA connectors (PC-mount)                                        |
-| J5-J12, J16                        | 9     | SMA connectors (edge-mount)                                      |
-| TP1-TP4, J13, J14                  | 6     | Test points                                                      |
-| U1                                 | 1     | MAX3825U/D die                                                   |
-| None                               | 1     | MAX3825 Rev C EV kit circuit                                     |
-| None                               | 1     | MAX3825 EV kit data sheet                                        |
-| None                               | 1     | MAX3825 data sheet                                               |
-| None                               | -     | 1mil Au wire for bond pad wiring                                 |
-| None                               | -     | Conductive epoxy                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C5, C8, C11, C17-C24, C26, C27 | 14 | 0.1 µ F ± 10% ceramic capacitors (0402) Murata GRM36X7R104K010A |
+| C3, C6, C9, C12-C16, C28 | 9 | 0.01 µ F ± 10% ceramic capacitors (0402) Murata GRM36X7R103K016A |
+| C25 | 1 | 10 µ F ± 10% tantalum capacitor AVX TAJC106K016 |
+| R1, R5, R9, R13, R18 | 5 | 681 Ω ± 1% resistors (0402) |
+| R2, R6, R10, R14, R19 | 5 | 221 Ω ± 1% resistors (0402) |
+| R3, R7, R11, R15, R20 | 5 | 4.99k Ω ± 1% resistors (0402) |
+| R4, R8, R12, R16, R21 | 5 | 53.6 Ω ± 1% resistors (0402) |
+| R17 | 0 | Not installed |
+| L1 | 1 | 56nH inductor Coilcraft 0805HT-56NTKBC |
+| J1-J4, J15 | 5 | SMA connectors (PC-mount) |
+| J5-J12, J16 | 9 | SMA connectors (edge-mount) |
+| TP1-TP4, J13, J14 | 6 | Test points |
+| U1 | 1 | MAX3825U/D die |
+| None | 1 | MAX3825 Rev C EV kit circuit |
+| None | 1 | MAX3825 EV kit data sheet |
+| None | 1 | MAX3825 data sheet |
+| None | - | 1mil Au wire for bond pad wiring |
+| None | - | Conductive epoxy |
 
 <!-- image -->
 
@@ -39,17 +39,17 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX3825EVKIT | 0 ° C to +85 ° C | Dice         |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3825EVKIT | 0 ° C to +85 ° C | Dice |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-946-0238 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 770-436-1300 | 770-436-3020 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 770-436-1300 | 770-436-3020 |
 
 Note: Please indicate that you are using the MAX3825 when contacting these component suppliers.
 
@@ -80,15 +80,15 @@ The values of the series resistive elements R1, R2, R5, R6, R9, R10, R13, and R1
 
 ## Table 1. Connections and Adjustments
 
-| CONNECTION   | DESCRIPTION                                                                                |
-|--------------|--------------------------------------------------------------------------------------------|
-| J1-J4        | Inputs (IN1, IN2, IN3, IN4)                                                                |
-| J5-J12       | 50 Ω CML outputs from the MAX3825 (OUT4+, OUT4-, OUT3+, OUT3-, OUT2+, OUT2-, OUT1+, OUT1-) |
-| VCC (J13)    | Power-supply connection pin. Connect a +3.3V power supply.                                 |
-| GND (J14)    | Ground                                                                                     |
-| J15          | Calibration strip input                                                                    |
-| J16          | Calibration strip output                                                                   |
-| TP1-TP4      | Input bias current voltage supply (IN1, IN2, IN3, IN4)                                     |
+| CONNECTION | DESCRIPTION |
+| - | - |
+| J1-J4 | Inputs (IN1, IN2, IN3, IN4) |
+| J5-J12 | 50 Ω CML outputs from the MAX3825 (OUT4+, OUT4-, OUT3+, OUT3-, OUT2+, OUT2-, OUT1+, OUT1-) |
+| VCC (J13) | Power-supply connection pin. Connect a +3.3V power supply. |
+| GND (J14) | Ground |
+| J15 | Calibration strip input |
+| J16 | Calibration strip output |
+| TP1-TP4 | Input bias current voltage supply (IN1, IN2, IN3, IN4) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

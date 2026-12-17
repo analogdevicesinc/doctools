@@ -15,13 +15,13 @@ Windows is a registered trademark of Microsoft Corp. SMBus is a trademark of Int
 
 I 2 C is a trademark of Philips Corp.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1 µ F, 16V X7R ceramic capacitor Taiyo Yuden EMK107BJ104KA or Murata GRM39X7R104K016 |
-| C2            |     1 | 2200pF, 50V X7R ceramic capacitor                                                      |
-| J1            |     1 | 2 x 10 right-angle female receptacle                                                   |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                          |
-| JU4, JU5, JU6 |     0 | Not installed                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 µ F, 16V X7R ceramic capacitor Taiyo Yuden EMK107BJ104KA or Murata GRM39X7R104K016 |
+| C2 | 1 | 2200pF, 50V X7R ceramic capacitor |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4, JU5, JU6 | 0 | Not installed |
 
 ## Features
 
@@ -35,29 +35,29 @@ I 2 C is a trademark of Philips Corp.
 
 ## Ordering Information
 
-| PART         | SMBus INTERFACE TYPE   | IC PACKAGE   |
-|--------------|------------------------|--------------|
-| MAX6654EVKIT | Not included           | 16 QSOP      |
-| MAX6654EVSYS | MAXSMBUS               | 16 QSOP      |
+| PART | SMBus INTERFACE TYPE | IC PACKAGE |
+| - | - | - |
+| MAX6654EVKIT | Not included | 16 QSOP |
+| MAX6654EVSYS | MAXSMBUS | 16 QSOP |
 
 Note: The MAX6654 EV kit software is provided with the MAX6654EVKIT. However, the MAXSMBUS board is required to interface the EV kit to the computer when using the software.
 
 ## MAX6654EVSYS Component List
 
-| PART         |   QTY | DESCRIPTION           |
-|--------------|-------|-----------------------|
-| MAX6654EVKIT |     1 | MAX6654 EV kit        |
-| MAXSMBUS     |     1 | SMBus interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6654EVKIT | 1 | MAX6654 EV kit |
+| MAXSMBUS | 1 | SMBus interface board |
 
 ## MAX6654EVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                   |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Q1            |     1 | PNP transistor Central Semiconductor CMPT3906 or Fairchild MMBT3906 or General Semiconductor MMBT3906 or On Semiconductor MMBT3906 or Vishay/Lite-On MMBT3906 |
-| R1            |     0 | Not installed                                                                                                                                                 |
-| SW1           |     1 | Slide switch, 0.150in pitch                                                                                                                                   |
-| U1            |     1 | MAX6654MEE                                                                                                                                                    |
-| None          |     3 | Shunts                                                                                                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1 | 1 | PNP transistor Central Semiconductor CMPT3906 or Fairchild MMBT3906 or General Semiconductor MMBT3906 or On Semiconductor MMBT3906 or Vishay/Lite-On MMBT3906 |
+| R1 | 0 | Not installed |
+| SW1 | 1 | Slide switch, 0.150in pitch |
+| U1 | 1 | MAX6654MEE |
+| None | 3 | Shunts |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -112,14 +112,14 @@ To make single-shot conversions, check the STOP checkbox under Configuration Byt
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | FAX          |
-|-----------------------------|--------------|--------------|
-| Central Semiconductor       | 515-435-1110 | 515-435-1824 |
-| Fairchild                   | 408-822-2000 | 408-822-2102 |
-| General Semiconductor       | 631-847-3000 | 631-847-3236 |
-| Murata                      | 814-237-1431 | 814-238-0490 |
-| On Semiconductor            | 602-303-5454 | 602-994-6430 |
-| Taiyo Yuden                 | 408-573-4150 | 408-573-4159 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Central Semiconductor | 515-435-1110 | 515-435-1824 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| General Semiconductor | 631-847-3000 | 631-847-3236 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| On Semiconductor | 602-303-5454 | 602-994-6430 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 | Vishay/Lite-On Diodes, Inc. | 805-446-4800 | 805-446-4850 |
 
 Note: Please indicate you are using the MAX6654 when contacting  these component suppliers.
@@ -144,18 +144,18 @@ Check the Data Logging checkbox to activate data logging. Data logging saves tem
 
 ## Table 1. JU1 and JU2 Shunt Settings for SMBus Address
 
-| SHUNT LOCATION   | SHUNT LOCATION   |                 |
-|------------------|------------------|-----------------|
-| JU1 (ADD0)       | JU2 (ADD1)       | MAX6654 ADDRESS |
-| 2-3              | 2-3              | 0011 000        |
-| 2-3              | Open             | 0011 001        |
-| 2-3              | 1-2              | 0011 010        |
-| Open             | 2-3              | 0101 001        |
-| Open             | Open             | 0101 010        |
-| Open             | 1-2              | 0101 011        |
-| 1-2              | 2-3              | 1001 100        |
-| 1-2              | Open             | 1001 101        |
-| 1-2              | 1-2              | 1001 110        |
+| SHUNT LOCATION | SHUNT LOCATION |  |
+| - | - | - |
+| JU1 (ADD0) | JU2 (ADD1) | MAX6654 ADDRESS |
+| 2-3 | 2-3 | 0011 000 |
+| 2-3 | Open | 0011 001 |
+| 2-3 | 1-2 | 0011 010 |
+| Open | 2-3 | 0101 001 |
+| Open | Open | 0101 010 |
+| Open | 1-2 | 0101 011 |
+| 1-2 | 2-3 | 1001 100 |
+| 1-2 | Open | 1001 101 |
+| 1-2 | 1-2 | 1001 110 |
 
 <!-- image -->
 
@@ -175,11 +175,11 @@ The MAX6654 EV kit can be connected through a twisted pair to a remote diode clo
 
 Table 2. JU3 Shunt Settings for STBY
 
-| SHUNT LOCATION   | STBY PIN                           | FUNCTION        |
-|------------------|------------------------------------|-----------------|
-| 1-2              | Connected to VCC                   | In operate mode |
-| Open             | Connect an external signal to STBY |                 |
-| 2-3              | Connected to GND                   | In standby mode |
+| SHUNT LOCATION | STBY PIN | FUNCTION |
+| - | - | - |
+| 1-2 | Connected to VCC | In operate mode |
+| Open | Connect an external signal to STBY |  |
+| 2-3 | Connected to GND | In standby mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

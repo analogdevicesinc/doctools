@@ -47,12 +47,12 @@ The EV kit is fully assembled and tested, follow the steps below to activate the
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                           |
-|----------|------------------|----------------------------------------------------|
-| EN       | Middle-ON        | Buck controller enabled                            |
-| SPS      | Middle-OFF       | Spread spectrum disabled                           |
-| PU, LED  | Installed        | PGOOD pulls up to V BIAS when OUT is in regulation |
-| SYNC     | Middle-FPWM      | Forced-PWM mode                                    |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| EN | Middle-ON | Buck controller enabled |
+| SPS | Middle-OFF | Spread spectrum disabled |
+| PU, LED | Installed | PGOOD pulls up to V BIAS when OUT is in regulation |
+| SYNC | Middle-FPWM | Forced-PWM mode |
 
 <!-- image -->
 
@@ -92,8 +92,8 @@ where V FB  = 1V (typ).
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25231EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -102,24 +102,24 @@ where V FB  = 1V (typ).
 
 ## MAX25231 EV Kit Bill of Materials
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| C1            |     1 | 4.7uF ±10%, 50V X7R ceramic capacitors (1210) TDK CGA6P3X7R1H475K250AB           |
-| C2            |     1 | 22uF ±10%, 25V X7R ceramic capacitor (1210) Murata GRM32ER71E226KE15L            |
-| C3            |     1 | 47uF, 50V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE-FK1H470P |
-| C7            |     1 | 1uF ±10%, 35V X7R ceramic capacitor (0603) TDK CGA3E1X7R1V105K080AC              |
-| C8            |     1 | 0.1uF ±10% 50V X7R ceramic capacitor (0402) TDK CGA2B3X7R1H104K                  |
-| C10, C11      |     2 | 2.2uF ±10% 50V X7R ceramic capacitor (1210) TDK CGA6M3X7R1H225K200AB             |
-| DS1           |     1 | Green LED (0603) Lite-On Electronics LTST-C191KGKT                               |
-| EN, SPS, SYNC |     3 | 3-pin headers                                                                    |
-| L1            |     1 | 4.7uH Power Inductor (R=52.2mOhms, I=2A, 4mm x 4mm) Coilcraft XFL4020-472ME      |
-| L2            |     1 | 1A Ferrite Bead (1206) Wurth 742792141                                           |
-| PU, LED       |     2 | 2-pin headers                                                                    |
-| R1            |     1 | 0Ω resistor (0603)                                                               |
-| R3            |     4 | 3kΩ ± 5% resistor (0603)                                                         |
-| -             |     5 | Shunts                                                                           |
-| U1            |     1 | Automotive Mini-Buck (12-pin TDFN) Maxim MAX25231ATCA/V+                         |
-| -             |     1 | PCB: MAX25231 Evaluation Kit                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7uF ±10%, 50V X7R ceramic capacitors (1210) TDK CGA6P3X7R1H475K250AB |
+| C2 | 1 | 22uF ±10%, 25V X7R ceramic capacitor (1210) Murata GRM32ER71E226KE15L |
+| C3 | 1 | 47uF, 50V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE-FK1H470P |
+| C7 | 1 | 1uF ±10%, 35V X7R ceramic capacitor (0603) TDK CGA3E1X7R1V105K080AC |
+| C8 | 1 | 0.1uF ±10% 50V X7R ceramic capacitor (0402) TDK CGA2B3X7R1H104K |
+| C10, C11 | 2 | 2.2uF ±10% 50V X7R ceramic capacitor (1210) TDK CGA6M3X7R1H225K200AB |
+| DS1 | 1 | Green LED (0603) Lite-On Electronics LTST-C191KGKT |
+| EN, SPS, SYNC | 3 | 3-pin headers |
+| L1 | 1 | 4.7uH Power Inductor (R=52.2mOhms, I=2A, 4mm x 4mm) Coilcraft XFL4020-472ME |
+| L2 | 1 | 1A Ferrite Bead (1206) Wurth 742792141 |
+| PU, LED | 2 | 2-pin headers |
+| R1 | 1 | 0Ω resistor (0603) |
+| R3 | 4 | 3kΩ ± 5% resistor (0603) |
+| - | 5 | Shunts |
+| U1 | 1 | Automotive Mini-Buck (12-pin TDFN) Maxim MAX25231ATCA/V+ |
+| - | 1 | PCB: MAX25231 Evaluation Kit |
 
 Evaluates: MAX25231
 
@@ -153,9 +153,9 @@ MAX25231 EV Kit Component Placement Guide-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

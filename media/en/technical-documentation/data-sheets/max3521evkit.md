@@ -9,16 +9,16 @@ This  document  provides  a  list  of  equipment  required  to evaluate the devi
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                  |
-|---------------|-------|--------------------------------------------------------------|
-| B1, B2        |     2 | Ferrite beads (0805) Murata BLM21AG601SN1                    |
-| B3            |     1 | Ferrite bead 1206, Murata BLM31PG121SN1                      |
-| C1-C4, C8     |     5 | 0.01µF ±10% ceramic capacitors (0603) Murata GRM188R71H103K  |
-| C5, C9        |     2 | 5.6pF ±0.1pF ceramic capacitors (0603) Murata GRM1885C1H5R6B |
-| C6            |     1 | 10µF ±10% ceramic capacitor (0805) Murata GRM21BR61A106K     |
-| C7            |     1 | 0.1µF ±10% ceramic capacitor (0402) Murata GRM155R71A104K    |
-| C10, C11      |     2 | 10pF ±5% ceramic capacitors (0603) Murata GRM1885C1H100J     |
-| JP2           |     1 | 20-pin (2 x 10) dual inline header Sullins PEC36DAAN         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B1, B2 | 2 | Ferrite beads (0805) Murata BLM21AG601SN1 |
+| B3 | 1 | Ferrite bead 1206, Murata BLM31PG121SN1 |
+| C1-C4, C8 | 5 | 0.01µF ±10% ceramic capacitors (0603) Murata GRM188R71H103K |
+| C5, C9 | 2 | 5.6pF ±0.1pF ceramic capacitors (0603) Murata GRM1885C1H5R6B |
+| C6 | 1 | 10µF ±10% ceramic capacitor (0805) Murata GRM21BR61A106K |
+| C7 | 1 | 0.1µF ±10% ceramic capacitor (0402) Murata GRM155R71A104K |
+| C10, C11 | 2 | 10pF ±5% ceramic capacitors (0603) Murata GRM1885C1H100J |
+| JP2 | 1 | 20-pin (2 x 10) dual inline header Sullins PEC36DAAN |
 
 ## Features
 
@@ -33,20 +33,20 @@ Ordering Information appears at end of data sheet.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| JP3 (+5V)     |     1 | PC mini red test point Keystone 5000                          |
-| JP4 (GND)     |     1 | PC mini black test point Keystone 5001                        |
-| R1            |     1 | 100kΩ ±5% resistor (0603)                                     |
-| R2, R6        |     2 | 100Ω ±1% resistors (0603)                                     |
-| R3            |     1 | 43.2Ω ±1% resistor (1206)                                     |
-| R4            |     1 | 86.6Ω ±1% resistor (1206)                                     |
-| R5, R7        |     2 | 37.4Ω ±1% resistors (0603)                                    |
-| RFIN, RFOUT   |     2 | SMAend-launch jack receptacles Emerson (Johnson) 142-0701-801 |
-| T1            |     1 | 1:4 transformer TOKO 617PT-1664                               |
-| T2            |     1 | 1:2 transformer TOKO 617PT-2270                               |
-| U1            |     1 | DOCSIS 3.0 upstream amplifier (20 TQFN-EP*) Maxim MAX3521ETP+ |
-| -             |     1 | PCB: MAX3521 EVALUATION KIT#                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JP3 (+5V) | 1 | PC mini red test point Keystone 5000 |
+| JP4 (GND) | 1 | PC mini black test point Keystone 5001 |
+| R1 | 1 | 100kΩ ±5% resistor (0603) |
+| R2, R6 | 2 | 100Ω ±1% resistors (0603) |
+| R3 | 1 | 43.2Ω ±1% resistor (1206) |
+| R4 | 1 | 86.6Ω ±1% resistor (1206) |
+| R5, R7 | 2 | 37.4Ω ±1% resistors (0603) |
+| RFIN, RFOUT | 2 | SMAend-launch jack receptacles Emerson (Johnson) 142-0701-801 |
+| T1 | 1 | 1:4 transformer TOKO 617PT-1664 |
+| T2 | 1 | 1:2 transformer TOKO 617PT-2270 |
+| U1 | 1 | DOCSIS 3.0 upstream amplifier (20 TQFN-EP*) Maxim MAX3521ETP+ |
+| - | 1 | PCB: MAX3521 EVALUATION KIT# |
 
 Evaluates: MAX3521
 
@@ -54,13 +54,13 @@ Evaluates: MAX3521
 
 ## Component Suppliers
 
-| SUPPLIER                   | PHONE        | WEBSITE                     |
-|----------------------------|--------------|-----------------------------|
-| Emerson Network Power      | 507-833-8822 | www.emersonnetworkpower.com |
-| Keystone Electronics Corp. | 800-221-5510 | www.keyelco.com             |
-| Murata Americas            | 800-241-6574 | www.murataamericas.com      |
-| Sullins Electronics Corp.  | 760-545-6700 | www.sullinselectronics.com  |
-| TOKOAmerica, Inc.          | 847-297-0070 | www.tokoam.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Emerson Network Power | 507-833-8822 | www.emersonnetworkpower.com |
+| Keystone Electronics Corp. | 800-221-5510 | www.keyelco.com |
+| Murata Americas | 800-241-6574 | www.murataamericas.com |
+| Sullins Electronics Corp. | 760-545-6700 | www.sullinselectronics.com |
+| TOKOAmerica, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX3521 when contacting these component suppliers.
 
@@ -166,8 +166,8 @@ Figure 6. MAX3521 EV Kit PCB Layout-Secondary Component Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3521EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -178,10 +178,10 @@ Evaluates: MAX3521
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION             | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------|-----------------|
-|                 0 | 8/13            | Initial release         | -               |
-|                 1 | 6/16            | Data sheet improvements | 2, 3            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/13 | Initial release | - |
+| 1 | 6/16 | Data sheet improvements | 2, 3 |
 
 For information on other Maxim Integrated products, visit Maxim Integrated's website at www.maximintegrated.com.
 

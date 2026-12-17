@@ -150,24 +150,24 @@ The MAX17555CEVKIT# has designated footprints for the placement of conducted EMI
 
 ## MAX17555C EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATOR   | DESCRIPTION                                      | MANUFACTURER PART NUMBER    |
-|--------|-------|--------------|--------------------------------------------------|-----------------------------|
-|      1 |     1 | C1           | 0.1 μ F, 10%, 100V, X7R,Ceramic capacitor (0603) | MURATA GRM188R72A104KA35    |
-|      2 |     1 | C3           | 10 μ F, 10%, 25V, X7R,Ceramic capacitor (0805)   | MURATA GRM21BZ71E106KE15    |
-|      3 |     1 | C4           | 1 μ F, 10%, 100V, X7R,Ceramic capacitor (1206)   | TDK C3216X7R2A105K160AA     |
-|      4 |     1 | C5           | 22μF, 20%, 100V, Electrolytic capacitor          | PANASONIC EEE-TG2A220UP     |
-|      5 |     1 | C10          | 0.1 μ F, 10%, 16V, X7R, Ceramic capacitor (0402) | MURATA GRM155R71C104KA88    |
-|      6 |     1 | R1           | 3.32MΩ, ±1%, 1/16W, resistor (0402)              | VISHAY CRCW04023M32FK       |
-|      7 |     1 | R2           | 287kΩ, ±1%, 1/16W, resistor (0402)               | VISHAY CRCW0402287KFK       |
-|      8 |     1 | R3           | 953kΩ, ±1%, 1/16W, resistor (0402)               | VISHAY CRCW0402953KFKEDC    |
-|      9 |     1 | R5           | 100kΩ, ±1%, 1/16W, resistor (0402)               | VISHAY CRCW0402100KFK       |
-|     10 |     1 | R6           | 698kΩ, ±1%, 1/16W, resistor (0402)               | PANASONIC ERJ-2RKF6983      |
-|     11 |     1 | R7           | 49.9kΩ, ±1%, 1/16W, resistor (0402)              | PANASONIC ERJ-2RKF4992      |
-|     12 |     1 | L1           | INDUCTOR, 270μH, 0.42A                           | COILCRAFT MSS5131H-274ME    |
-|     13 |     1 | U1           | 4V to 60V, 50mA, Step-Down DC-DC Converter       | ANALOG DEVICE MAX17555CATA+ |
-|     14 |     0 | L2           | INDUCTOR, 15μH, 0.58A                            | COILCRAFT LPS3015-153MR     |
-|     15 |     0 | C2           | 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206)  | MURATA GRM31CZ72A475KE11    |
-|     16 |     0 | C8           | Ceramic capacitor (1206)                         | NA                          |
+| ITEM | QTY | DESIGNATOR | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 1 | C1 | 0.1 μ F, 10%, 100V, X7R,Ceramic capacitor (0603) | MURATA GRM188R72A104KA35 |
+| 2 | 1 | C3 | 10 μ F, 10%, 25V, X7R,Ceramic capacitor (0805) | MURATA GRM21BZ71E106KE15 |
+| 3 | 1 | C4 | 1 μ F, 10%, 100V, X7R,Ceramic capacitor (1206) | TDK C3216X7R2A105K160AA |
+| 4 | 1 | C5 | 22μF, 20%, 100V, Electrolytic capacitor | PANASONIC EEE-TG2A220UP |
+| 5 | 1 | C10 | 0.1 μ F, 10%, 16V, X7R, Ceramic capacitor (0402) | MURATA GRM155R71C104KA88 |
+| 6 | 1 | R1 | 3.32MΩ, ±1%, 1/16W, resistor (0402) | VISHAY CRCW04023M32FK |
+| 7 | 1 | R2 | 287kΩ, ±1%, 1/16W, resistor (0402) | VISHAY CRCW0402287KFK |
+| 8 | 1 | R3 | 953kΩ, ±1%, 1/16W, resistor (0402) | VISHAY CRCW0402953KFKEDC |
+| 9 | 1 | R5 | 100kΩ, ±1%, 1/16W, resistor (0402) | VISHAY CRCW0402100KFK |
+| 10 | 1 | R6 | 698kΩ, ±1%, 1/16W, resistor (0402) | PANASONIC ERJ-2RKF6983 |
+| 11 | 1 | R7 | 49.9kΩ, ±1%, 1/16W, resistor (0402) | PANASONIC ERJ-2RKF4992 |
+| 12 | 1 | L1 | INDUCTOR, 270μH, 0.42A | COILCRAFT MSS5131H-274ME |
+| 13 | 1 | U1 | 4V to 60V, 50mA, Step-Down DC-DC Converter | ANALOG DEVICE MAX17555CATA+ |
+| 14 | 0 | L2 | INDUCTOR, 15μH, 0.58A | COILCRAFT LPS3015-153MR |
+| 15 | 0 | C2 | 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206) | MURATA GRM31CZ72A475KE11 |
+| 16 | 0 | C8 | Ceramic capacitor (1206) | NA |
 
 ## MAX17555C Evaluation Kit
 
@@ -211,20 +211,20 @@ MAX17555C EV Kit PCB Layout -Bottom Layer
 
 ## Ordering Information
 
-| PART NUMBER     | TYPE   |
-|-----------------|--------|
+| PART NUMBER | TYPE |
+| - | - |
 | MAX17555CEVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
 
 ## Component Suppliers
 
-| SUPPLIER               | WEBSITE           |
-|------------------------|-------------------|
-| Coilcraft Inc          | www.coilcraft.com |
-| Murata Americas        | www.murata.com    |
-| Vishay Intertechnology | www.vishay.com    |
-| Panasonic Corp         | www.panasonic.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft Inc | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Vishay Intertechnology | www.vishay.com |
+| Panasonic Corp | www.panasonic.com |
 
 ## MAX17555C Evaluation Kit
 
@@ -236,9 +236,9 @@ MAX17555C EV Kit PCB Layout -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/22 | Initial release | - |
 
 <!-- image -->
 

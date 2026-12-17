@@ -9,22 +9,22 @@ The MAX2244 EV kit is assembled with a MAX2244 and incorporates output matching 
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | WEBSITE         |
-|--------------------|--------------|-----------------|
-| Digi-Key           | 218-681-6674 | www.digikey.com |
-| Kamaya             | 219-489-1533 | www.kamaya.com  |
-| Murata Electronics | 770-436-1300 | www.murata.com  |
-| Toko               | 408-432-8281 | www.toko.com    |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Digi-Key | 218-681-6674 | www.digikey.com |
+| Kamaya | 219-489-1533 | www.kamaya.com |
+| Murata Electronics | 770-436-1300 | www.murata.com |
+| Toko | 408-432-8281 | www.toko.com |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| C1            |     1 | 10µF tantalum capacitor, C case AVXTAJC106K016                       |
-| C2            |     1 | 10nF ±10%, 10V min ceramic capacitor (0402) Murata GRP155R71E103K    |
-| C3, C9, C11   |     3 | 1000pF ±10%, 25V min ceramic capacitors (0402) Murata GRP155R71H102K |
-| C4            |     1 | 27pF ±5% ceramic capacitor (0402) Murata GRP1555C1H270J              |
-| C5, C6        |     2 | 10pF ±5% ceramic capacitors (0402) Murata GRP1555C1H100B             |
-| C7            |     1 | 1.2pF ±0.25pF ceramic capacitor (0402) Murata GRP1555C1H1R3B         |
-| C8            |     1 | 5pF ±0.25pF ceramic capacitor (0402) Murata GRP1555C1H5R0B           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF tantalum capacitor, C case AVXTAJC106K016 |
+| C2 | 1 | 10nF ±10%, 10V min ceramic capacitor (0402) Murata GRP155R71E103K |
+| C3, C9, C11 | 3 | 1000pF ±10%, 25V min ceramic capacitors (0402) Murata GRP155R71H102K |
+| C4 | 1 | 27pF ±5% ceramic capacitor (0402) Murata GRP1555C1H270J |
+| C5, C6 | 2 | 10pF ±5% ceramic capacitors (0402) Murata GRP1555C1H100B |
+| C7 | 1 | 1.2pF ±0.25pF ceramic capacitor (0402) Murata GRP1555C1H1R3B |
+| C8 | 1 | 5pF ±0.25pF ceramic capacitor (0402) Murata GRP1555C1H5R0B |
 
 ## Features
 
@@ -36,25 +36,25 @@ The MAX2244 EV kit is assembled with a MAX2244 and incorporates output matching 
 
 ## Ordering Information
 
-| PART          | TEMP RANGE     | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2244 EVKIT | -40°C to +85°C | 9 UCSP       |
-| MAX2246 EVKIT | -40°C to +85°C | 9 UCSP       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2244 EVKIT | -40°C to +85°C | 9 UCSP |
+| MAX2246 EVKIT | -40°C to +85°C | 9 UCSP |
 
 ## MAX2244 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| C10           |     1 | 100pF ±5% ceramic capacitor (0402) Murata GRP155C1H101K |
-| J1, J2, J5    |     3 | Connectors Digi-Key 500K-ND                             |
-| J3, J4        |     2 | SMA connectors (edge mount) EFJohnson 142-0701-801      |
-| JU1           |     1 | 3-pin header, 0.1in center Digi-Key S1012-36-ND         |
-| JU1           |     1 | Shunt Digi-Key S9000-ND                                 |
-| R1, R3        |     2 | 8.2 Ω ±5% resistors (0402)                              |
-| R2            |     1 | 1k Ω ±5% resistor (0402)                                |
-| U1            |     1 | MAX2244EBL 9-bump ultra chip- scale package (UCSP TM )  |
-| None          |     1 | MAX2244 EV kit PC board                                 |
-| None          |     1 | MAX2244 data sheet                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 100pF ±5% ceramic capacitor (0402) Murata GRP155C1H101K |
+| J1, J2, J5 | 3 | Connectors Digi-Key 500K-ND |
+| J3, J4 | 2 | SMA connectors (edge mount) EFJohnson 142-0701-801 |
+| JU1 | 1 | 3-pin header, 0.1in center Digi-Key S1012-36-ND |
+| JU1 | 1 | Shunt Digi-Key S9000-ND |
+| R1, R3 | 2 | 8.2 Ω ±5% resistors (0402) |
+| R2 | 1 | 1k Ω ±5% resistor (0402) |
+| U1 | 1 | MAX2244EBL 9-bump ultra chip- scale package (UCSP TM ) |
+| None | 1 | MAX2244 EV kit PC board |
+| None | 1 | MAX2244 data sheet |
 
 UCSP is a trademark of Maxim Integrated Products, Inc.
 
@@ -64,23 +64,23 @@ UCSP is a trademark of Maxim Integrated Products, Inc.
 
 ## MAX2246 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1            |     1 | 10µF tantalum capacitor, C case AVXTAJC106K016                      |
-| C2            |     1 | 10nF ±10% 10V min ceramic capacitor (0402) Murata GRP155R71E103K    |
-| C3, C9, C11   |     3 | 1000pF ±10% 25V min ceramic capacitors (0402) Murata GRP155R71H102K |
-| C4, C8, C10   |     3 | 27pF ±5% ceramic capacitors (0402) Murata GRP1555C1H270J            |
-| C5, C6        |     2 | 10pF ±0.1pF ceramic capacitors (0402) Murata GRP1555C1H100B         |
-| C7            |     1 | 1.3pF ±0.1pF ceramic capacitor (0402) Murata GRP1555C1H1R3B         |
-| J1, J2, J5    |     3 | Connectors Digi-Key 500K-ND                                         |
-| J3, J4        |     2 | SMA connectors (edge mount) EFJohnson 142-0701-801                  |
-| JU1           |     1 | 3-pin header, 0.1in center Digi-Key S1012-36-ND                     |
-| JU1           |     1 | Shunt Digi-Key S9000-ND                                             |
-| R1, R3        |     2 | 8.2 Ω ±5% resistors (0402)                                          |
-| R2            |     1 | 1k Ω ±5% resistor (0402)                                            |
-| U1            |     1 | MAX2246EBL 9-pin UCSP                                               |
-| None          |     1 | MAX2246 EV kit PC board                                             |
-| None          |     1 | MAX2246 data sheet                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF tantalum capacitor, C case AVXTAJC106K016 |
+| C2 | 1 | 10nF ±10% 10V min ceramic capacitor (0402) Murata GRP155R71E103K |
+| C3, C9, C11 | 3 | 1000pF ±10% 25V min ceramic capacitors (0402) Murata GRP155R71H102K |
+| C4, C8, C10 | 3 | 27pF ±5% ceramic capacitors (0402) Murata GRP1555C1H270J |
+| C5, C6 | 2 | 10pF ±0.1pF ceramic capacitors (0402) Murata GRP1555C1H100B |
+| C7 | 1 | 1.3pF ±0.1pF ceramic capacitor (0402) Murata GRP1555C1H1R3B |
+| J1, J2, J5 | 3 | Connectors Digi-Key 500K-ND |
+| J3, J4 | 2 | SMA connectors (edge mount) EFJohnson 142-0701-801 |
+| JU1 | 1 | 3-pin header, 0.1in center Digi-Key S1012-36-ND |
+| JU1 | 1 | Shunt Digi-Key S9000-ND |
+| R1, R3 | 2 | 8.2 Ω ±5% resistors (0402) |
+| R2 | 1 | 1k Ω ±5% resistor (0402) |
+| U1 | 1 | MAX2246EBL 9-pin UCSP |
+| None | 1 | MAX2246 EV kit PC board |
+| None | 1 | MAX2246 data sheet |
 
 ## Quick Start
 

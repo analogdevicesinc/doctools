@@ -40,29 +40,29 @@ Network Timing and Synchronization in Servers, Routers, Hubs, and Switches Autom
 
 ## ORDERING INFORMATION
 
-| PART           | TEMP RANGE     | PIN- PACKAGE   | TOP MARK*   |
-|----------------|----------------|----------------|-------------|
-| DS32KHZ/DIP    | 0ºC to +70ºC   | 14 DIP         | DS32KHZ     |
-| DS32KHZN/DIP   | -40ºC to +85ºC | 14 DIP         | DS32KHZ-N   |
-| DS32KHZS       | 0ºC to +70ºC   | 16 SO (0.300') | DS32KHZS    |
-| DS32KHZS#      | 0ºC to +70ºC   | 16 SO (0.300') | DS32KHZS    |
-| DS32KHZSN      | -40ºC to +85ºC | 16 SO (0.300') | DS32KHZSN   |
-| DS32KHZSN#     | -40ºC to +85ºC | 16 SO (0.300') | DS32KHZSN   |
-| DS32KHZ/WBGA+  | 0ºC to +70ºC   | 36 BGA         | DS32KHZ     |
-| DS32KHZN/WBGA+ | -40ºC to +85ºC | 36 BGA         | DS32KHZ-N   |
+| PART | TEMP RANGE | PIN- PACKAGE | TOP MARK* |
+| - | - | - | - |
+| DS32KHZ/DIP | 0ºC to +70ºC | 14 DIP | DS32KHZ |
+| DS32KHZN/DIP | -40ºC to +85ºC | 14 DIP | DS32KHZ-N |
+| DS32KHZS | 0ºC to +70ºC | 16 SO (0.300') | DS32KHZS |
+| DS32KHZS# | 0ºC to +70ºC | 16 SO (0.300') | DS32KHZS |
+| DS32KHZSN | -40ºC to +85ºC | 16 SO (0.300') | DS32KHZSN |
+| DS32KHZSN# | -40ºC to +85ºC | 16 SO (0.300') | DS32KHZSN |
+| DS32KHZ/WBGA+ | 0ºC to +70ºC | 36 BGA | DS32KHZ |
+| DS32KHZN/WBGA+ | -40ºC to +85ºC | 36 BGA | DS32KHZ-N |
 
 # Denotes a RoHS-compliant device that may include lead that is exempt under the RoHS requirements. The lead finish is JESD97 category e3, and is compatible with both lead-based and lead-free soldering processes. * A '#' anywhere on the top mark denotes a RoHS-compliant device. An 'N' denotes an industrial device.
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Voltage Range on Any Pin RelativetoGround………………………………………………………………-3.0V to +7.0V                   |
-|---------------------------------------------------------------------------------------------------|
-| Operating Temperature Range (Noncondensing)                                                       |
-| Commercial:…………………………………………………………………………………………………..0°Cto+70°C                                      |
-| Industrial:……………………………………………………………………………………………………-40°C to +85°C                                   |
-| Storage TemperatureRange………………………………………………………………………………….-40°Cto +85°C                             |
+| Voltage Range on Any Pin RelativetoGround………………………………………………………………-3.0V to +7.0V |
+| - |
+| Operating Temperature Range (Noncondensing) |
+| Commercial:…………………………………………………………………………………………………..0°Cto+70°C |
+| Industrial:……………………………………………………………………………………………………-40°C to +85°C |
+| Storage TemperatureRange………………………………………………………………………………….-40°Cto +85°C |
 | Soldering Temperature (BGA, SO)……………………….See the Handling, PC Board Layout, and Assembly section. |
-| Soldering Temperature, Leads (DIP)……………………………………………………..+260°C for 10 seconds ( Note 1 )          |
+| Soldering Temperature, Leads (DIP)……………………………………………………..+260°C for 10 seconds ( Note 1 ) |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to the absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -70,30 +70,30 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (TA = -40°C to +85°C) (Note 1)
 
-| PARAMETER            | SYMBOL   | CONDITIONS   |   MIN |   TYP | MAX      | UNITS   |
-|----------------------|----------|--------------|-------|-------|----------|---------|
-| Power-Supply Voltage | V CC     | (Note 2)     |   4.5 |   5.0 | 5.5      | V       |
-| Battery Voltage      | V BAT    | (Notes 2, 3) |   2.7 |   3.0 | 3.5, 5.5 | V       |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Power-Supply Voltage | V CC | (Note 2) | 4.5 | 5.0 | 5.5 | V |
+| Battery Voltage | V BAT | (Notes 2, 3) | 2.7 | 3.0 | 3.5, 5.5 | V |
 
 ## DC ELECTRICAL CHARACTERISTICS
 
 (Over the operating range, unless otherwise specified.) (Note 1)
 
-| PARAMETER                     | SYMBOL   | CONDITIONS                                     | MIN   | TYP   | MAX   | UNITS   |
-|-------------------------------|----------|------------------------------------------------|-------|-------|-------|---------|
-| Active Supply Current         | I CC     | V BAT = 0V or 2.7V ≤ V BAT ≤ 3.5V (Notes 3, 4) |       | 150   | 220   | µ A     |
-| Battery Input-Leakage Current | I BATLKG | V CC MIN ≤ V CC ≤ V CC MAX                     | -50   |       | +50   | nA      |
-| High Output Voltage (V CC )   | V OH     | I OH = -1.0mA (Note 2)                         | 2.4   |       |       | V       |
-| Low Output Voltage            | V OL     | I OL = 2.1mA (Note 2)                          | 0.4   | 0.4   | 0.4   | V       |
-| High Output Voltage (V BAT )  | V OH     | I OH = -0.1mA (Note 2)                         | 2.4   |       |       | V       |
-| Battery Switch Voltage        | V SW     | (Note 2)                                       | V BAT | V BAT | V BAT | V       |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Active Supply Current | I CC | V BAT = 0V or 2.7V ≤ V BAT ≤ 3.5V (Notes 3, 4) |  | 150 | 220 | µ A |
+| Battery Input-Leakage Current | I BATLKG | V CC MIN ≤ V CC ≤ V CC MAX | -50 |  | +50 | nA |
+| High Output Voltage (V CC ) | V OH | I OH = -1.0mA (Note 2) | 2.4 |  |  | V |
+| Low Output Voltage | V OL | I OL = 2.1mA (Note 2) | 0.4 | 0.4 | 0.4 | V |
+| High Output Voltage (V BAT ) | V OH | I OH = -0.1mA (Note 2) | 2.4 |  |  | V |
+| Battery Switch Voltage | V SW | (Note 2) | V BAT | V BAT | V BAT | V |
 
 ## (VCC = 0V, TA = -40°C to +85°C.) (Note 1)
 
-| PARAMETER                                      | SYMBOL   | CONDITIONS                   |   MIN TYP |   MAX | UNITS   |
-|------------------------------------------------|----------|------------------------------|-----------|-------|---------|
-| Active Battery Current                         | I BAT    | V BAT = 3.3V (Notes 4, 5, 6) |         1 |     4 | µ A     |
-| Battery Current During Temperature Measurement | I BATCNV | V BAT = 3.3V (Notes 4, 5, 7) |       450 |       | µ A     |
+| PARAMETER | SYMBOL | CONDITIONS | MIN TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Active Battery Current | I BAT | V BAT = 3.3V (Notes 4, 5, 6) | 1 | 4 | µ A |
+| Battery Current During Temperature Measurement | I BATCNV | V BAT = 3.3V (Notes 4, 5, 7) | 450 |  | µ A |
 
 Note 1:
 
@@ -115,19 +115,19 @@ Note 7: A temperature conversion lasts 122ms (typ) and occurs on power-up and th
 
 (Over the operating range, unless otherwise specified.)
 
-| PARAMETER                                 | SYMBOL   | CONDITIONS                                                            | MIN    | TYP    | MAX    | UNITS   |
-|-------------------------------------------|----------|-----------------------------------------------------------------------|--------|--------|--------|---------|
-| Output Frequency                          | f OUT    |                                                                       | 32.768 | 32.768 | 32.768 | kHz     |
-| Frequency Stability vs. Temperature       | ∆f/f O   | 0°C to +40°C                                                          | -2.0   |        | +2.0   |         |
-| Frequency Stability vs. Temperature       | ∆f/f O   | Industrial Device (N): -40°C to +85°C Commercial Device: 0°C to +70°C | -7.5   |        | +7.5   | ppm     |
-| Duty Cycle                                | t W /t   |                                                                       | 45     | 50     | 55     | %       |
-| Cycle Time                                | t CYC    | (Note 8)                                                              | 30.518 | 30.518 | 30.518 | µ s     |
-| High/Low Time                             | t H /t L | (Note 8)                                                              | 15.06  | 15.06  | 15.06  | µ s     |
-| Rise Time                                 | t R      | (Note 8)                                                              | 200    | 200    | 200    | ns      |
-| Fall Time                                 | t F      | (Note 8)                                                              | 60     | 60     | 60     | ns      |
-| Oscillator Startup Time                   | t OSC    | (Note 8)                                                              | 1      | 1      | 1      | seconds |
-| Frequency Stability vs. Operating Voltage | ∆f/ V    | V CC = 5.0V or V BAT = 3.0V, V CC = 0V (Notes 4, 9)                   | +2.5   | +2.5   | +2.5   | ppm/ V  |
-| Crystal Aging (First Year)                | ∆f/f O   | (Notes 4, 10)                                                         | ±1.0   | ±1.0   | ±1.0   | ppm     |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Output Frequency | f OUT |  | 32.768 | 32.768 | 32.768 | kHz |
+| Frequency Stability vs. Temperature | ∆f/f O | 0°C to +40°C | -2.0 |  | +2.0 |  |
+| Frequency Stability vs. Temperature | ∆f/f O | Industrial Device (N): -40°C to +85°C Commercial Device: 0°C to +70°C | -7.5 |  | +7.5 | ppm |
+| Duty Cycle | t W /t |  | 45 | 50 | 55 | % |
+| Cycle Time | t CYC | (Note 8) | 30.518 | 30.518 | 30.518 | µ s |
+| High/Low Time | t H /t L | (Note 8) | 15.06 | 15.06 | 15.06 | µ s |
+| Rise Time | t R | (Note 8) | 200 | 200 | 200 | ns |
+| Fall Time | t F | (Note 8) | 60 | 60 | 60 | ns |
+| Oscillator Startup Time | t OSC | (Note 8) | 1 | 1 | 1 | seconds |
+| Frequency Stability vs. Operating Voltage | ∆f/ V | V CC = 5.0V or V BAT = 3.0V, V CC = 0V (Notes 4, 9) | +2.5 | +2.5 | +2.5 | ppm/ V |
+| Crystal Aging (First Year) | ∆f/f O | (Notes 4, 10) | ±1.0 | ±1.0 | ±1.0 | ppm |
 
 Note 8:
 
@@ -159,14 +159,14 @@ Figure 1. DS32kHz Output Waveform
 
 ## PIN DESCRIPTION
 
-| PIN          | PIN                            | PIN         | NAME   | FUNCTION                                                                  |
-|--------------|--------------------------------|-------------|--------|---------------------------------------------------------------------------|
-| SO           | BGA                            | DIP         | NAME   | FUNCTION                                                                  |
-| 1            | C4, C5, D4, D5                 | 12          | 32kHz  | 32.768kHz Push-Pull Output                                                |
-| 2            | C2, C3, D2, D3                 | 13          | V CC   | Primary Power Supply                                                      |
-| 3-12, 15, 16 | A7, A8, B7, B8, C7, C8, D7, D8 | 1, 6-11, 14 | N.C.   | No Connection (Must be grounded)                                          |
-| 13           | All remaining balls            | 4           | GND    | Ground                                                                    |
-| 14           | A4, A5, B4, B5                 | 5           | V BAT  | +3V Nominal Supply Input. Used to operate the device when V CC is absent. |
+| PIN | PIN | PIN | NAME | FUNCTION |
+| - | - | - | - | - |
+| SO | BGA | DIP | NAME | FUNCTION |
+| 1 | C4, C5, D4, D5 | 12 | 32kHz | 32.768kHz Push-Pull Output |
+| 2 | C2, C3, D2, D3 | 13 | V CC | Primary Power Supply |
+| 3-12, 15, 16 | A7, A8, B7, B8, C7, C8, D7, D8 | 1, 6-11, 14 | N.C. | No Connection (Must be grounded) |
+| 13 | All remaining balls | 4 | GND | Ground |
+| 14 | A4, A5, B4, B5 | 5 | V BAT | +3V Nominal Supply Input. Used to operate the device when V CC is absent. |
 
 Figure 2. Delta Time and Frequency vs. Temperature
 
@@ -228,20 +228,20 @@ Moisture sensitive packages are shipped from the factory dry-packed. Handling in
 
 ## THERMAL INFORMATION
 
-| PACKAGE TYPE         |   THETA-J A (°C/W) |   THETA-J C (°C/W) |
-|----------------------|--------------------|--------------------|
-| 16-pin SO (300 mils) |                 73 |                 23 |
-| 36-pin BGA           |               43.9 |               18.4 |
+| PACKAGE TYPE | THETA-J A (°C/W) | THETA-J C (°C/W) |
+| - | - | - |
+| 16-pin SO (300 mils) | 73 | 23 |
+| 36-pin BGA | 43.9 | 18.4 |
 
 ## PACKAGE INFORMATION
 
 (For the latest package information, go to www.maxim-ic.com/DallasPackInfo .)
 
-| PACKAGE TYPE            | DOCUMENT NO.   |
-|-------------------------|----------------|
-| 14-pin Encapsulated DIP | 56-G0001-002   |
-| 16-pin SO (300 mils)    | 56-G4009-001   |
-| 36-pin BGA              | 56-G6023-001   |
+| PACKAGE TYPE | DOCUMENT NO. |
+| - | - |
+| 14-pin Encapsulated DIP | 56-G0001-002 |
+| 16-pin SO (300 mils) | 56-G4009-001 |
+| 36-pin BGA | 56-G6023-001 |
 
 Maxim/Dallas Semiconductor cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim/Dallas Semiconductor product. No circuit patent licenses are implied. Maxim/Dallas Semiconductor reserves the right to change the circuitry and specifications without notice at any time.
 

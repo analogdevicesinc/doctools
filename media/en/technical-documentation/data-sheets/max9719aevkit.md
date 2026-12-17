@@ -9,20 +9,20 @@ The MAX9719A inputs can accept a common-mode input voltage of 0.5V through (VCC 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| A1            |     0 | MAX9719AEBE (16-pin UCSP)                                           |
-| C1-C4         |     4 | 0.47µF ±20%, 16V film chip capacitors (1206) Panasonic ECPU1C474MA5 |
-| C5            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M     |
-| C6, C7        |     2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K      |
-| C8            |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K     |
-| C9-C12        |     0 | Not installed, capacitors (0603)                                    |
-| R1-R8         |     8 | 10k Ω ±1% resistors (0603)                                          |
-| U1            |     1 | MAX9719AETE (16-pin TQFN)                                           |
-| JU1-JU4       |     4 | 2-pin headers                                                       |
-| JU5           |     1 | 3-pin header                                                        |
-| None          |     5 | Shunts                                                              |
-| None          |     1 | MAX9719A PC board                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| A1 | 0 | MAX9719AEBE (16-pin UCSP) |
+| C1-C4 | 4 | 0.47µF ±20%, 16V film chip capacitors (1206) Panasonic ECPU1C474MA5 |
+| C5 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C6, C7 | 2 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C8 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
+| C9-C12 | 0 | Not installed, capacitors (0603) |
+| R1-R8 | 8 | 10k Ω ±1% resistors (0603) |
+| U1 | 1 | MAX9719AETE (16-pin TQFN) |
+| JU1-JU4 | 4 | 2-pin headers |
+| JU5 | 1 | 3-pin header |
+| None | 5 | Shunts |
+| None | 1 | MAX9719A PC board |
 
 ## Features
 
@@ -37,8 +37,8 @@ The MAX9719A inputs can accept a common-mode input voltage of 0.5V through (VCC 
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE              |
-|---------------|--------------|-------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9719AEVKIT | 0°C to +70°C | 16-TQFN-EP* (4mm x 4mm) |
 
 * EP = Exposed paddle.
@@ -59,10 +59,10 @@ The MAX9719A EV kit is fully assembled and tested. Follow the steps listed below
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| Panasonic  | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9719AEVKIT when contacting these component suppliers.
 
@@ -90,10 +90,10 @@ The MAX9719A features a shutdown mode that reduces the MAX9719A quiescent curren
 
 ## Table 1. JU5 Jumper Selection
 
-| SHUNT POSITION                              | EV KIT FUNCTION                                        |
-|---------------------------------------------|--------------------------------------------------------|
-| 1-2 ( SHDN = high)                          | EV kit enabled                                         |
-| 2-3 ( SHDN = low)                           | Shutdown mode                                          |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2 ( SHDN = high) | EV kit enabled |
+| 2-3 ( SHDN = low) | Shutdown mode |
 | None. External logic connected to SHDN pad. | SHDN driven by external logic. Shutdown is active low. |
 
 ## Bypassing the Input-Signal Coupling Capacitors (C1-C4)
@@ -102,10 +102,10 @@ Jumpers JU1-JU4 provide an option to bypass the input-signal coupling capacitors
 
 ## Table 2. JU1-JU4 Jumper Selection
 
-| SHUNT POSITION          | INPUT-SIGNAL COUPLING CAPACITORS   |
-|-------------------------|------------------------------------|
-| Not Installed (default) | In circuit                         |
-| Installed               | DC-coupled inputs                  |
+| SHUNT POSITION | INPUT-SIGNAL COUPLING CAPACITORS |
+| - | - |
+| Not Installed (default) | In circuit |
+| Installed | DC-coupled inputs |
 
 ## Evaluating MAX9719B/MAX9719C/MAX9719D
 
@@ -113,11 +113,11 @@ The MAX9719A EV kit can evaluate the MAX9719B, MAX9719C, and MAX9719D. To evalua
 
 ## Table 3. Component Values for Evaluating Different Versions of the MAX9719
 
-| COMPONENT      | EVALUATING THE MAX9719A   | EVALUATING THE MAX9719B   | EVALUATING THE MAX9719C   | EVALUATING THE MAX9719D   |
-|----------------|---------------------------|---------------------------|---------------------------|---------------------------|
-| U1             | MAX9719A                  | MAX9719B                  | MAX9719C                  | MAX9719D                  |
-| R1, R3, R5, R7 | 10k Ω                     | 0 Ω                       | 0 Ω                       | 0 Ω                       |
-| R2, R4, R6, R8 | 10k Ω                     | OPEN                      | OPEN                      | OPEN                      |
+| COMPONENT | EVALUATING THE MAX9719A | EVALUATING THE MAX9719B | EVALUATING THE MAX9719C | EVALUATING THE MAX9719D |
+| - | - | - | - | - |
+| U1 | MAX9719A | MAX9719B | MAX9719C | MAX9719D |
+| R1, R3, R5, R7 | 10k Ω | 0 Ω | 0 Ω | 0 Ω |
+| R2, R4, R6, R8 | 10k Ω | OPEN | OPEN | OPEN |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -5,13 +5,13 @@ The MAX1813 evaluation kit (EV kit) demonstrates the high-power, dynamically adj
 
 This fully assembled and tested circuit board provides a digitally  adjustable 0.6V to 2.0V output from a 7V to 24V battery input range. It delivers up to 22A output current. The EV kit operates at 300kHz switching frequency and has superior line- and load-transient response.
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                          |
-|---------------------------|-------|--------------------------------------------------------------------------------------|
-| C1-C4, C20                |     5 | 10µF, 25V ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM TDK C4532X5R1E106M     |
-| C5, C6, C7, C10, C13, C16 |     6 | 220µF, 2.5V, 15m Ω low-ESR specialty polymer capacitors Panasonic EEFUE0E221R        |
-| C8                        |     1 | 10µF, 6.3V X5R ceramic capacitor (1210) Taiyo Yuden JMK325BJ106MN TDK C3216X5R0J106M |
-| C9                        |     1 | 0.1µF ceramic capacitor (0805)                                                       |
-| C11, C12                  |     2 | 0.22µF, 16V X5R ceramic capacitors (0805) Taiyo Yuden EMK212BJ224KG                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C20 | 5 | 10µF, 25V ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM TDK C4532X5R1E106M |
+| C5, C6, C7, C10, C13, C16 | 6 | 220µF, 2.5V, 15m Ω low-ESR specialty polymer capacitors Panasonic EEFUE0E221R |
+| C8 | 1 | 10µF, 6.3V X5R ceramic capacitor (1210) Taiyo Yuden JMK325BJ106MN TDK C3216X5R0J106M |
+| C9 | 1 | 0.1µF ceramic capacitor (0805) |
+| C11, C12 | 2 | 0.22µF, 16V X5R ceramic capacitors (0805) Taiyo Yuden EMK212BJ224KG |
 
 Quick-PWM is a trademark of Maxim Integrated Products, Inc.
 
@@ -38,50 +38,50 @@ Quick-PWM is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE      | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1813EVKIT | 0 ° C to +70 ° C | 28 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1813EVKIT | 0 ° C to +70 ° C | 28 QSOP |
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                      |
-|-------------------------|-------|----------------------------------------------------------------------------------|
-| C14                     |     1 | 47pF ceramic capacitor (0805)                                                    |
-| C15                     |     1 | 1µF, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG TDK C2012X5R105M |
-| C18, C27                |     2 | 1000pF ceramic capacitors (0805)                                                 |
-| C17, C19, C23, C24, C25 |     5 | 4700pF ceramic capacitors (0805)                                                 |
-| C21, C22, C26           |     0 | Not installed                                                                    |
-| D1                      |     1 | 5A Schottky diode Central Semiconductor CMSH5-40                                 |
-| D2                      |     1 | 100mASchottky diode Central Semiconductor CMPSH-3                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 47pF ceramic capacitor (0805) |
+| C15 | 1 | 1µF, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG TDK C2012X5R105M |
+| C18, C27 | 2 | 1000pF ceramic capacitors (0805) |
+| C17, C19, C23, C24, C25 | 5 | 4700pF ceramic capacitors (0805) |
+| C21, C22, C26 | 0 | Not installed |
+| D1 | 1 | 5A Schottky diode Central Semiconductor CMSH5-40 |
+| D2 | 1 | 100mASchottky diode Central Semiconductor CMPSH-3 |
 
 ## MAX1813 Evaluation Kit
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                                                                         |
-|----------------------|-------|---------------------------------------------------------------------------------------------------------------------|
-| D3                   |     1 | 200mA Switching diode Central Semiconductor CMPD2838                                                                |
-| J1                   |     1 | Scope probe connector Berg Electronics 33JR135-1                                                                    |
-| JU1, JU2             |     2 | 4-pin headers                                                                                                       |
-| JU8                  |     1 | 3-pin header                                                                                                        |
-| JUA0-JUA4, JUB0-JUB4 |    10 | 2-pin headers                                                                                                       |
-| JU3, JU4, JU5, JU6   |     0 | Not installed                                                                                                       |
-| L1                   |     1 | 0.68µH power inductor Toko EH125C-R60N or Sumida CEP125 #4712-T011 or Sumida CDEP134H-0R6 or Panasonic ETQP6F0R6BFA |
-| N1, N2               |     2 | N-channel MOSFETs (SO-8) International Rectifier IRF7811W International Rectifier IRF7811                           |
-| N3, N4, N5           |     3 | N-channel MOSFETs (SO-8) International Rectifier IRF7822 Fairchild FDS7764A                                         |
-| R1                   |     1 | 20 Ω ± 5% resistor (0805)                                                                                           |
-| R2-R6, R9, R22-R27   |    13 | 100k Ω ± 5% resistors (0805)                                                                                        |
-| R7                   |     0 | Not installed (short PC trace) (0805)                                                                               |
-| R8, R11              |     2 | 100 Ω ± 5% resistors (0805)                                                                                         |
-| R12                  |     1 | 0.0015 Ω ± 5% 1W resistor (2512) Panasonic ERJM1WTJ1M5U                                                             |
-| R13, R28             |     2 | 10k Ω ± 5% resistors (0805)                                                                                         |
-| R14                  |     1 | 51.1k Ω ± 1% resistor (0805)                                                                                        |
-| R15                  |     1 | 20k Ω ± 5% resistor (0805)                                                                                          |
-| R16                  |     1 | 300k Ω ± 5% resistor (0805)                                                                                         |
-| R17                  |     1 | 200k Ω ± 5% resistor (0805)                                                                                         |
-| R18, R19             |     0 | Not installed (0805)                                                                                                |
-| R20                  |     1 | 150k Ω ± 5% resistor (0805)                                                                                         |
-| R29                  |     1 | Not installed (2512)                                                                                                |
-| SW1                  |     1 | DIP-8 dip switch                                                                                                    |
-| U1                   |     1 | MAX1813EEI (28-QSOP)                                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D3 | 1 | 200mA Switching diode Central Semiconductor CMPD2838 |
+| J1 | 1 | Scope probe connector Berg Electronics 33JR135-1 |
+| JU1, JU2 | 2 | 4-pin headers |
+| JU8 | 1 | 3-pin header |
+| JUA0-JUA4, JUB0-JUB4 | 10 | 2-pin headers |
+| JU3, JU4, JU5, JU6 | 0 | Not installed |
+| L1 | 1 | 0.68µH power inductor Toko EH125C-R60N or Sumida CEP125 #4712-T011 or Sumida CDEP134H-0R6 or Panasonic ETQP6F0R6BFA |
+| N1, N2 | 2 | N-channel MOSFETs (SO-8) International Rectifier IRF7811W International Rectifier IRF7811 |
+| N3, N4, N5 | 3 | N-channel MOSFETs (SO-8) International Rectifier IRF7822 Fairchild FDS7764A |
+| R1 | 1 | 20 Ω ± 5% resistor (0805) |
+| R2-R6, R9, R22-R27 | 13 | 100k Ω ± 5% resistors (0805) |
+| R7 | 0 | Not installed (short PC trace) (0805) |
+| R8, R11 | 2 | 100 Ω ± 5% resistors (0805) |
+| R12 | 1 | 0.0015 Ω ± 5% 1W resistor (2512) Panasonic ERJM1WTJ1M5U |
+| R13, R28 | 2 | 10k Ω ± 5% resistors (0805) |
+| R14 | 1 | 51.1k Ω ± 1% resistor (0805) |
+| R15 | 1 | 20k Ω ± 5% resistor (0805) |
+| R16 | 1 | 300k Ω ± 5% resistor (0805) |
+| R17 | 1 | 200k Ω ± 5% resistor (0805) |
+| R18, R19 | 0 | Not installed (0805) |
+| R20 | 1 | 150k Ω ± 5% resistor (0805) |
+| R29 | 1 | Not installed (2512) |
+| SW1 | 1 | DIP-8 dip switch |
+| U1 | 1 | MAX1813EEI (28-QSOP) |
 
 ## Quick Start
 
@@ -95,26 +95,26 @@ Quick-PWM is a trademark of Maxim Integrated Products, Inc.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| None          |    12 | Shunts                                                         |
-| None          |     4 | Rubber bumpers 3M SJ-5007, Mouser 517-SJ- 5007BK or equivalent |
-| None          |     1 | MAX1813 PC board                                               |
-| None          |     1 | MAX1813 data sheet                                             |
-| None          |     1 | MAX1813 EV kit data sheet                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| None | 12 | Shunts |
+| None | 4 | Rubber bumpers 3M SJ-5007, Mouser 517-SJ- 5007BK or equivalent |
+| None | 1 | MAX1813 PC board |
+| None | 1 | MAX1813 data sheet |
+| None | 1 | MAX1813 EV kit data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| Central Semiconductor   | 516-435-1110 | 516-435-1824 |
-| Fairchild               | 408-721-2181 | 408-721-1635 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Central Semiconductor | 516-435-1110 | 516-435-1824 |
+| Fairchild | 408-721-2181 | 408-721-1635 |
 | International Rectifier | 310-322-3331 | 310-322-3332 |
-| Panasonic               | 714-373-7939 | 714-373-7183 |
-| Sumida                  | 708-956-0666 | 708-956-0702 |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 |
-| TDK                     | 847-390-4373 | 847-390-4428 |
-| Toko                    | 408-432-8281 | 408-943-9790 |
+| Panasonic | 714-373-7939 | 714-373-7183 |
+| Sumida | 708-956-0666 | 708-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| TDK | 847-390-4373 | 847-390-4428 |
+| Toko | 408-432-8281 | 408-943-9790 |
 
 ## Recommended Equipment
 
@@ -169,40 +169,40 @@ During the voltage transition, watch the inductor current by looking across R12 
 
 ## Table 1. MAX1813 Output Voltage Adjustment Settings
 
-|   D4 JUA4 JUB4 |   D3 JUA3 JUB3 |   D2 JUA2 JUB2 |   D1 JUA1 JUB1 |   D0 JUA0 JUB0 | OUTPUT VOLTAGE CODE = 0 (JU8 PINS 2 AND 3)   | OUTPUT VOLTAGE CODE = 1 (JU8 PINS 1 AND 2)   |
-|----------------|----------------|----------------|----------------|----------------|----------------------------------------------|----------------------------------------------|
-|              0 |              0 |              0 |              0 |              0 | 2.000V                                       | 1.750V                                       |
-|              0 |              0 |              0 |              0 |              1 | 1.950V                                       | 1.700V                                       |
-|              0 |              0 |              0 |              1 |              0 | 1.900V                                       | 1.650V                                       |
-|              0 |              0 |              0 |              1 |              1 | 1.850V                                       | 1.600V                                       |
-|              0 |              0 |              1 |              0 |              0 | 1.800V                                       | 1.550V                                       |
-|              0 |              0 |              1 |              0 |              1 | 1.750V                                       | 1.500V                                       |
-|              0 |              0 |              1 |              1 |              0 | 1.700V                                       | 1.450V                                       |
-|              0 |              0 |              1 |              1 |              1 | 1.650V                                       | 1.400V                                       |
-|              0 |              1 |              0 |              0 |              0 | 1.600V                                       | 1.350V                                       |
-|              0 |              1 |              0 |              0 |              1 | 1.550V                                       | 1.300V                                       |
-|              0 |              1 |              0 |              1 |              0 | 1.500V                                       | 1.250V                                       |
-|              0 |              1 |              0 |              1 |              1 | 1.450V                                       | 1.200V                                       |
-|              0 |              1 |              1 |              0 |              0 | 1.400V                                       | 1.150V                                       |
-|              0 |              1 |              1 |              0 |              1 | 1.350V                                       | 1.100V                                       |
-|              0 |              1 |              1 |              1 |              0 | 1.300V                                       | 1.050V                                       |
-|              0 |              1 |              1 |              1 |              1 | NO CPU*                                      | 1.000V                                       |
-|              1 |              0 |              0 |              0 |              0 | 1.275V                                       | 0.975V                                       |
-|              1 |              0 |              0 |              0 |              1 | 1.250V                                       | 0.950V                                       |
-|              1 |              0 |              0 |              1 |              0 | 1.225V                                       | 0.925V                                       |
-|              1 |              0 |              0 |              1 |              1 | 1.200V                                       | 0.900V                                       |
-|              1 |              0 |              1 |              0 |              0 | 1.175V                                       | 0.875V                                       |
-|              1 |              0 |              1 |              0 |              1 | 1.150V                                       | 0.850V                                       |
-|              1 |              0 |              1 |              1 |              0 | 1.125V                                       | 0.825V                                       |
-|              1 |              0 |              1 |              1 |              1 | 1.100V                                       | 0.800V                                       |
-|              1 |              1 |              0 |              0 |              0 | 1.075V                                       | 0.775V                                       |
-|              1 |              1 |              0 |              0 |              1 | 1.050V                                       | 0.750V                                       |
-|              1 |              1 |              0 |              1 |              0 | 1.025V                                       | 0.725V                                       |
-|              1 |              1 |              0 |              1 |              1 | 1.000V                                       | 0.700V                                       |
-|              1 |              1 |              1 |              0 |              0 | 0.975V                                       | 0.675V                                       |
-|              1 |              1 |              1 |              0 |              1 | 0.950V                                       | 0.650V                                       |
-|              1 |              1 |              1 |              1 |              0 | 0.925V                                       | 0.625V                                       |
-|              1 |              1 |              1 |              1 |              1 | NO CPU*                                      | 0.600V                                       |
+| D4 JUA4 JUB4 | D3 JUA3 JUB3 | D2 JUA2 JUB2 | D1 JUA1 JUB1 | D0 JUA0 JUB0 | OUTPUT VOLTAGE CODE = 0 (JU8 PINS 2 AND 3) | OUTPUT VOLTAGE CODE = 1 (JU8 PINS 1 AND 2) |
+| - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 2.000V | 1.750V |
+| 0 | 0 | 0 | 0 | 1 | 1.950V | 1.700V |
+| 0 | 0 | 0 | 1 | 0 | 1.900V | 1.650V |
+| 0 | 0 | 0 | 1 | 1 | 1.850V | 1.600V |
+| 0 | 0 | 1 | 0 | 0 | 1.800V | 1.550V |
+| 0 | 0 | 1 | 0 | 1 | 1.750V | 1.500V |
+| 0 | 0 | 1 | 1 | 0 | 1.700V | 1.450V |
+| 0 | 0 | 1 | 1 | 1 | 1.650V | 1.400V |
+| 0 | 1 | 0 | 0 | 0 | 1.600V | 1.350V |
+| 0 | 1 | 0 | 0 | 1 | 1.550V | 1.300V |
+| 0 | 1 | 0 | 1 | 0 | 1.500V | 1.250V |
+| 0 | 1 | 0 | 1 | 1 | 1.450V | 1.200V |
+| 0 | 1 | 1 | 0 | 0 | 1.400V | 1.150V |
+| 0 | 1 | 1 | 0 | 1 | 1.350V | 1.100V |
+| 0 | 1 | 1 | 1 | 0 | 1.300V | 1.050V |
+| 0 | 1 | 1 | 1 | 1 | NO CPU* | 1.000V |
+| 1 | 0 | 0 | 0 | 0 | 1.275V | 0.975V |
+| 1 | 0 | 0 | 0 | 1 | 1.250V | 0.950V |
+| 1 | 0 | 0 | 1 | 0 | 1.225V | 0.925V |
+| 1 | 0 | 0 | 1 | 1 | 1.200V | 0.900V |
+| 1 | 0 | 1 | 0 | 0 | 1.175V | 0.875V |
+| 1 | 0 | 1 | 0 | 1 | 1.150V | 0.850V |
+| 1 | 0 | 1 | 1 | 0 | 1.125V | 0.825V |
+| 1 | 0 | 1 | 1 | 1 | 1.100V | 0.800V |
+| 1 | 1 | 0 | 0 | 0 | 1.075V | 0.775V |
+| 1 | 1 | 0 | 0 | 1 | 1.050V | 0.750V |
+| 1 | 1 | 0 | 1 | 0 | 1.025V | 0.725V |
+| 1 | 1 | 0 | 1 | 1 | 1.000V | 0.700V |
+| 1 | 1 | 1 | 0 | 0 | 0.975V | 0.675V |
+| 1 | 1 | 1 | 0 | 1 | 0.950V | 0.650V |
+| 1 | 1 | 1 | 1 | 0 | 0.925V | 0.625V |
+| 1 | 1 | 1 | 1 | 1 | NO CPU* | 0.600V |
 
 4
 
@@ -220,34 +220,34 @@ Most benchtop electronic loads intended for powersupply testing lack the ability
 
 Table 2. Output Voltage Adjustment Settings, Suspend Mode
 
-| SHUNT LOCATION JU2   | SHUNT LOCATION JU1   | S1 PIN   | S0 PIN   | OUTPUT VOLTAGE   |
-|----------------------|----------------------|----------|----------|------------------|
-| 1, 2                 | 1, 2                 | GND      | GND      | 0.975V           |
-| 1, 2                 | 1, 3                 | GND      | REF      | 0.950V           |
-| 1, 2                 | Not installed        | GND      | OPEN     | 0.925V           |
-| 1, 2                 | 1, 4                 | GND      | VCC      | 0.900V           |
-| 1, 3                 | 1, 2                 | REF      | GND      | 0.875V           |
-| 1, 3                 | 1, 3                 | REF      | REF      | 0.850V           |
-| 1, 3                 | Not installed        | REF      | OPEN     | 0.825V           |
-| 1, 3                 | 1, 4                 | REF      | VCC      | 0.800V           |
-| Not installed        | 1, 2                 | OPEN     | GND      | 0.775V           |
-| Not installed        | 1, 3                 | OPEN     | REF      | 0.750V           |
-| Not installed        | Not installed        | OPEN     | OPEN     | 0.725V           |
-| Not installed        | 1, 4                 | OPEN     | VCC      | 0.700V           |
-| 1, 4                 | 1, 2                 | VCC      | GND      | 0.675V           |
-| 1, 4                 | 1, 3                 | VCC      | REF      | 0.650V           |
-| 1, 4                 | Not installed        | VCC      | OPEN     | 0.625V           |
-| 1, 4                 | 1, 4                 | VCC      | VCC      | 0.600V           |
+| SHUNT LOCATION JU2 | SHUNT LOCATION JU1 | S1 PIN | S0 PIN | OUTPUT VOLTAGE |
+| - | - | - | - | - |
+| 1, 2 | 1, 2 | GND | GND | 0.975V |
+| 1, 2 | 1, 3 | GND | REF | 0.950V |
+| 1, 2 | Not installed | GND | OPEN | 0.925V |
+| 1, 2 | 1, 4 | GND | VCC | 0.900V |
+| 1, 3 | 1, 2 | REF | GND | 0.875V |
+| 1, 3 | 1, 3 | REF | REF | 0.850V |
+| 1, 3 | Not installed | REF | OPEN | 0.825V |
+| 1, 3 | 1, 4 | REF | VCC | 0.800V |
+| Not installed | 1, 2 | OPEN | GND | 0.775V |
+| Not installed | 1, 3 | OPEN | REF | 0.750V |
+| Not installed | Not installed | OPEN | OPEN | 0.725V |
+| Not installed | 1, 4 | OPEN | VCC | 0.700V |
+| 1, 4 | 1, 2 | VCC | GND | 0.675V |
+| 1, 4 | 1, 3 | VCC | REF | 0.650V |
+| 1, 4 | Not installed | VCC | OPEN | 0.625V |
+| 1, 4 | 1, 4 | VCC | VCC | 0.600V |
 
 To determine the load current, one might expect to insert a meter in the load path, but this method is prohibited here by the need for low resistance and inductance in the path of the dummy load MOSFET. There are two easy alternative methods of determining how much load current a particular pulse-generator amplitude is causing. The first and best is to observe the inductor current with a calibrated AC current probe, such as a Tektronix AM503 or by looking across R12 with a differential probe. In the buck topology, the load current is equal to the average value of the inductor current. The second method is to put on a static dummy load and measure the battery current. Then connect the MOSFET dummy load at 100% duty momentarily and adjust the gate-drive signal until the battery current rises to the appropriate level (the MOSFET load must be well heat-sinked for this to work without causing smoke and flames).
 
 ## Table 3. Switch SW1-A/SW1-B Functions ( SHDN , SKIP)
 
-| SW1-A   | SW1-B   | CONNECTION                                                  | EFFECT                                                                                                                                                                                                                 |
-|---------|---------|-------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OFF     | X       | SKIP, SHDN connected to GND through R15 and R17             | Shutdown mode, V OUT = 0V                                                                                                                                                                                              |
-| ON      | ON      | SKIP, SHDN connected to VCC through R15                     | Output enabled. SKIP mode operation. Allows automatic PWM/PFM switchover for pulse skipping at light-load for highest efficiency. Refer to the Forced PWM Mode section in the MAX1813 data sheet for more information. |
-| ON      | OFF     | SKIP, SHDN connected to +2V through R15 and divider R16/R17 | Output enabled. Low-noise mode. Forced fixed-frequency PWM operation. Recommended for output voltage transitions.                                                                                                      |
+| SW1-A | SW1-B | CONNECTION | EFFECT |
+| - | - | - | - |
+| OFF | X | SKIP, SHDN connected to GND through R15 and R17 | Shutdown mode, V OUT = 0V |
+| ON | ON | SKIP, SHDN connected to VCC through R15 | Output enabled. SKIP mode operation. Allows automatic PWM/PFM switchover for pulse skipping at light-load for highest efficiency. Refer to the Forced PWM Mode section in the MAX1813 data sheet for more information. |
+| ON | OFF | SKIP, SHDN connected to +2V through R15 and divider R16/R17 | Output enabled. Low-noise mode. Forced fixed-frequency PWM operation. Recommended for output voltage transitions. |
 
 <!-- image -->
 
@@ -257,45 +257,45 @@ To determine the load current, one might expect to insert a meter in the load pa
 
 ## Table 4. Switch SW1-C/SW1-D Functions (ZMODE, SUS for IMVP II, Code = 1)
 
-| SW1-C   | SW1-D   | CONNECTION                                   | INTERNAL MULTIPLEXER   |
-|---------|---------|----------------------------------------------|------------------------|
-| ON      | OFF     | ZMODE connected to VCC, SUS connected to GND | Impedance Mode         |
-| OFF     | OFF     | ZMODE connected to GND, SUS connected to GND | Logic Mode             |
-| X       | ON      | SUS connected to VCC                         | Suspend Mode           |
+| SW1-C | SW1-D | CONNECTION | INTERNAL MULTIPLEXER |
+| - | - | - | - |
+| ON | OFF | ZMODE connected to VCC, SUS connected to GND | Impedance Mode |
+| OFF | OFF | ZMODE connected to GND, SUS connected to GND | Logic Mode |
+| X | ON | SUS connected to VCC | Suspend Mode |
 
 Table 5. Jumpers JU3/JU4/JU5 Functions (Switching-Frequency Selection)
 
-| SHUNT LOCATION   | SHUNT LOCATION   | SHUNT LOCATION   | TON PIN          | FREQUENCY (kHz)   |
-|------------------|------------------|------------------|------------------|-------------------|
-| JU3              | JU4              | JU5              | TON PIN          | FREQUENCY (kHz)   |
-| Installed        | Not Installed    | Not Installed    | Connected to VCC | 200               |
-| Not Installed    | Installed        | Not Installed    | Connected to REF | 550               |
-| Not Installed    | Not Installed    | Installed        | Connected to GND | 1000              |
-| Not Installed    | Not Installed    | Not Installed    | Floating         | 300 (as shipped)  |
+| SHUNT LOCATION | SHUNT LOCATION | SHUNT LOCATION | TON PIN | FREQUENCY (kHz) |
+| - | - | - | - | - |
+| JU3 | JU4 | JU5 | TON PIN | FREQUENCY (kHz) |
+| Installed | Not Installed | Not Installed | Connected to VCC | 200 |
+| Not Installed | Installed | Not Installed | Connected to REF | 550 |
+| Not Installed | Not Installed | Installed | Connected to GND | 1000 |
+| Not Installed | Not Installed | Not Installed | Floating | 300 (as shipped) |
 
 IMPORTANT: Don't change the operating frequency without first recalculating component values. The frequency has a significant effect on the inductor peak current, MOSFET heating, preferred inductor value, PFM/PWM switchover point, output noise, efficiency, and other critical parameters.
 
 Table 6. Jumper JU6 Functions (Fixed/Adjustable Current-Limit Selection)
 
-| SHUNT POSITION   | ILIM PIN                                                                                                                                      | CURRENT-LIMIT THRESHOLD           |
-|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------|
-| ON               | Connected to VCC                                                                                                                              | 50mV (default)                    |
-| OFF              | Connected to an external resistor divider, R18/R19. Refer to the Pin Description ILIM section in the MAX1813 data sheet for more information. | Adjustable between 50mV to 200mV. |
+| SHUNT POSITION | ILIM PIN | CURRENT-LIMIT THRESHOLD |
+| - | - | - |
+| ON | Connected to VCC | 50mV (default) |
+| OFF | Connected to an external resistor divider, R18/R19. Refer to the Pin Description ILIM section in the MAX1813 data sheet for more information. | Adjustable between 50mV to 200mV. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Table 7. Troubleshooting Guide
 
-| SYMPTOM                                                          | POSSIBLE PROBLEM                                                              | SOLUTION                                                                                                                                                                                                                                                           |
-|------------------------------------------------------------------|-------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Circuit won't start when power is applied.                       | Power-supply sequencing: 5V bias supply was applied before battery voltage.   | Cycle SW1-A SHDN.                                                                                                                                                                                                                                                  |
-| Circuit won't start when +5V bias supply cycled.                 | Output overvoltage due to shorted high-side MOSFET                            | Replace the MOSFET.                                                                                                                                                                                                                                                |
-| Circuit won't start when +5V bias supply cycled.                 | Output overvoltage due to load recovery overshoot                             | Reduce the inductor value, raise the switching frequency, or add more output capacitance.                                                                                                                                                                          |
-| Circuit won't start when +5V bias supply cycled.                 | Output overload condition                                                     | Remove excessive load.                                                                                                                                                                                                                                             |
-| Circuit won't start when +5V bias supply cycled.                 | Broken connection, bad MOSFET, or other catastrophic problem                  | Troubleshoot the power stage. Are the DH and DL gate-drive signals present? Is the 2V V REF present?                                                                                                                                                               |
-| On-time pulses are erratic or have unexpected changes in period. | VBATT power source has poor impedance characteristic.                         | Add a bulk electrolytic bypass capacitor across the benchtop power supply, or substitute a real battery.                                                                                                                                                           |
-| Excessive EMI, poor efficiency at high input voltages.           | Gate-drain capacitance of N3/N4/N5 is causing shoot-through cross-conduction. | Observe the gate-source voltage of N3/N4/N5 during the low-to-high LX node transition (this requires careful instrumentation). Is the gate voltage being pulled above 1.5V, causing N3/N4/N5 to turn on? Use a smaller low-side MOSFET or add a BST resistor (R7). |
-| Poor efficiency at high input voltages, N1/N2 get hot.           | N1/N2 has excessive gate capacitance.                                         | Use a smaller/faster high-side MOSFET or add more heatsinking.                                                                                                                                                                                                     |
+| SYMPTOM | POSSIBLE PROBLEM | SOLUTION |
+| - | - | - |
+| Circuit won't start when power is applied. | Power-supply sequencing: 5V bias supply was applied before battery voltage. | Cycle SW1-A SHDN. |
+| Circuit won't start when +5V bias supply cycled. | Output overvoltage due to shorted high-side MOSFET | Replace the MOSFET. |
+| Circuit won't start when +5V bias supply cycled. | Output overvoltage due to load recovery overshoot | Reduce the inductor value, raise the switching frequency, or add more output capacitance. |
+| Circuit won't start when +5V bias supply cycled. | Output overload condition | Remove excessive load. |
+| Circuit won't start when +5V bias supply cycled. | Broken connection, bad MOSFET, or other catastrophic problem | Troubleshoot the power stage. Are the DH and DL gate-drive signals present? Is the 2V V REF present? |
+| On-time pulses are erratic or have unexpected changes in period. | VBATT power source has poor impedance characteristic. | Add a bulk electrolytic bypass capacitor across the benchtop power supply, or substitute a real battery. |
+| Excessive EMI, poor efficiency at high input voltages. | Gate-drain capacitance of N3/N4/N5 is causing shoot-through cross-conduction. | Observe the gate-source voltage of N3/N4/N5 during the low-to-high LX node transition (this requires careful instrumentation). Is the gate voltage being pulled above 1.5V, causing N3/N4/N5 to turn on? Use a smaller low-side MOSFET or add a BST resistor (R7). |
+| Poor efficiency at high input voltages, N1/N2 get hot. | N1/N2 has excessive gate capacitance. | Use a smaller/faster high-side MOSFET or add more heatsinking. |
 
 <!-- image -->
 

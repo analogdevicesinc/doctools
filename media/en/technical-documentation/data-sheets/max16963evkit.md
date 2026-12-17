@@ -99,17 +99,17 @@ To  use  external  synchronization,  connect  an  external square-wave source to
 
 ## Table 1. Mode of Operation (PWM)
 
-| SHUNT POSITION   | PWM PIN                         | MODE            |
-|------------------|---------------------------------|-----------------|
-| Installed        | Connected to VSUP               | Forced-PWM mode |
-| Not installed    | Connected to ground through R10 | Skip mode       |
+| SHUNT POSITION | PWM PIN | MODE |
+| - | - | - |
+| Installed | Connected to VSUP | Forced-PWM mode |
+| Not installed | Connected to ground through R10 | Skip mode |
 
 ## Table 2. Enable Control (EN1, EN2)
 
-| SHUNT POSITION   | EN_ PIN                             | VOUT_    |
-|------------------|-------------------------------------|----------|
-| Installed        | Connected to VSUP                   | Enabled  |
-| Not installed    | Connected to ground through R13, R2 | Disabled |
+| SHUNT POSITION | EN_ PIN | VOUT_ |
+| - | - | - |
+| Installed | Connected to VSUP | Enabled |
+| Not installed | Connected to ground through R13, R2 | Disabled |
 
 │
 
@@ -117,24 +117,24 @@ To  use  external  synchronization,  connect  an  external square-wave source to
 
 ## Component List
 
-| DESIGNATORS   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 10μF ±10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A106K                     |
-| C3, C9        |     2 | 47μF ±20%, 6.3V X7R ceramic capacitors (1210) Murata GRM32ER70J476K                    |
-| C5            |     1 | 1μF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K                       |
-| C8            |     1 | 47μF ±20%, 10V aluminum electrolytic capacitor (5.3mm x 5.3mm) Panasonic EEE-HA1A470WR |
-| C4, C10       |     0 | Not installed, ceramic capacitors (1210)                                               |
-| C13           |     1 | 22pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H220J                       |
-| C14           |     1 | 47pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J                       |
-| EN1, EN2, PWM |     3 | 2-pin headers Sullins PEC36SAAN                                                        |
+| DESIGNATORS | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10μF ±10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A106K |
+| C3, C9 | 2 | 47μF ±20%, 6.3V X7R ceramic capacitors (1210) Murata GRM32ER70J476K |
+| C5 | 1 | 1μF ±10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K |
+| C8 | 1 | 47μF ±20%, 10V aluminum electrolytic capacitor (5.3mm x 5.3mm) Panasonic EEE-HA1A470WR |
+| C4, C10 | 0 | Not installed, ceramic capacitors (1210) |
+| C13 | 1 | 22pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H220J |
+| C14 | 1 | 47pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J |
+| EN1, EN2, PWM | 3 | 2-pin headers Sullins PEC36SAAN |
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | WEBSITE                |
-|-----------------|--------------|------------------------|
-| Coilcraft       | 847-639-6400 | www.coilcraft.com      |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
 | Murata Americas | 770-436-1300 | www.murataamericas.com |
-| Panasonic Corp  | 714-373-7366 | www.panasonic.com      |
+| Panasonic Corp | 714-373-7366 | www.panasonic.com |
 
 Note:
 
@@ -144,21 +144,21 @@ Evaluates: MAX16963
 
 *EP = Exposed pad.
 
-| DESIGNATORS             |   QTY | DESCRIPTION                                                                         |
-|-------------------------|-------|-------------------------------------------------------------------------------------|
-| L1, L2                  |     2 | 1μH, 3.5A inductors Coilcraft XAL4020-102                                           |
-| PG1, PG2, SYNC          |     3 | Small red test points Keystone 5000                                                 |
-| PGND (x2), PGND1, PGND2 |     4 | Black multipurpose test points, 63mil drill size Keystone 5011                      |
-| R1, R9, R10, R14        |     4 | 20kΩ ±5% resistors (0603)                                                           |
-| R2, R13                 |     2 | 100kΩ ±5% resistors (0603)                                                          |
-| R6                      |     1 | 26.1kΩ ±1% resistor (0603)                                                          |
-| R8, R11                 |     2 | 49.9kΩ 1% resistors (0603)                                                          |
-| R12                     |     1 | 64.9kΩ ±1% resistor (0603)                                                          |
-| R15                     |     1 | 10Ω ±5% resistor (0603)                                                             |
-| U1                      |     1 | Dual 2.2MHz, low-voltage step- down converter (16 TSSOP-EP*) Maxim MAX16963RAUEA/V+ |
-| VOUT1, VOUT2, VSUP      |     3 | Red multipurpose test points, 63mil drill size Keystone 5010                        |
-| -                       |     3 | Shunts Kycon SX1100-B                                                               |
-| -                       |     1 | PCB: MAX19693 EVKIT                                                                 |
+| DESIGNATORS | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 1μH, 3.5A inductors Coilcraft XAL4020-102 |
+| PG1, PG2, SYNC | 3 | Small red test points Keystone 5000 |
+| PGND (x2), PGND1, PGND2 | 4 | Black multipurpose test points, 63mil drill size Keystone 5011 |
+| R1, R9, R10, R14 | 4 | 20kΩ ±5% resistors (0603) |
+| R2, R13 | 2 | 100kΩ ±5% resistors (0603) |
+| R6 | 1 | 26.1kΩ ±1% resistor (0603) |
+| R8, R11 | 2 | 49.9kΩ 1% resistors (0603) |
+| R12 | 1 | 64.9kΩ ±1% resistor (0603) |
+| R15 | 1 | 10Ω ±5% resistor (0603) |
+| U1 | 1 | Dual 2.2MHz, low-voltage step- down converter (16 TSSOP-EP*) Maxim MAX16963RAUEA/V+ |
+| VOUT1, VOUT2, VSUP | 3 | Red multipurpose test points, 63mil drill size Keystone 5010 |
+| - | 3 | Shunts Kycon SX1100-B |
+| - | 1 | PCB: MAX19693 EVKIT |
 
 │
 
@@ -200,17 +200,17 @@ Figure 6. MAX16963 EV Kit PCB Layout-Solder Side
 
 # Denotes RoHS compliant.
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16963EVKIT# | EV Kit |
 
 ## MAX16963 Evaluation Kit
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

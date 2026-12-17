@@ -53,10 +53,10 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | DEFAULT SHUNT POSITION   | FUNCTIONS       |
-|----------|--------------------------|-----------------|
-| ENABLE   | 1-2                      | Buck enabled    |
-| SYNC     | 1-2                      | Forced-PWM mode |
+| JUMPER | DEFAULT SHUNT POSITION | FUNCTIONS |
+| - | - | - |
+| ENABLE | 1-2 | Buck enabled |
+| SYNC | 1-2 | Forced-PWM mode |
 
 ## Detailed Description of Hardware
 
@@ -84,9 +84,9 @@ Order the MAX20098EVKIT# to evaluate 2.2MHz operation. Order the MAX20098LFEVKIT
 
 ## Ordering Information
 
-| PART             | TYPE   | f SW   |
-|------------------|--------|--------|
-| MAX20098EVKIT#   | EV Kit | 2.2MHz |
+| PART | TYPE | f SW |
+| - | - | - |
+| MAX20098EVKIT# | EV Kit | 2.2MHz |
 | MAX20098LFEVKIT# | EV Kit | 400kHz |
 
 #Denotes RoHS compliant.
@@ -95,35 +95,35 @@ Order the MAX20098EVKIT# to evaluate 2.2MHz operation. Order the MAX20098LFEVKIT
 
 ## MAX20098 EV Kit Bill of Materials
 
-| REFERENCE DESIGNATOR                                               | QTY                                                                | DESCRIPTION                                                        | MFG PART #                                                         |
-|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|
+| REFERENCE DESIGNATOR | QTY | DESCRIPTION | MFG PART # |
+| - | - | - | - |
 | COMPONENT LIST: 5V OUT , 2.2MHz SWITCHING FREQUENCY, UP TO 7A LOAD | COMPONENT LIST: 5V OUT , 2.2MHz SWITCHING FREQUENCY, UP TO 7A LOAD | COMPONENT LIST: 5V OUT , 2.2MHz SWITCHING FREQUENCY, UP TO 7A LOAD | COMPONENT LIST: 5V OUT , 2.2MHz SWITCHING FREQUENCY, UP TO 7A LOAD |
-| C6                                                                 | 1                                                                  | 2.2µF±20% 50V Ceramic Capacitor (0805)                             | CGA4J3X7R1H225M125AE                                               |
-| C8                                                                 | 1                                                                  | 4700PF±5% 50V Ceramic Capacitor (0402)                             | CL05B472JB5NNNC                                                    |
-| C9                                                                 | 1                                                                  | 4.7µF ±10% 50V X7R Ceramic Capacitor (1210)                        | GRM32ER71H475KA88K                                                 |
-| C12                                                                | 1                                                                  | 0.1µF ±10% 50V Ceramic Capacitor (0402)                            | GRM155R71H104KE14                                                  |
-| C16                                                                | 1                                                                  | 2.2µF±10% 10V Ceramic Capacitor (0603)                             | CL10B225KP8NNN                                                     |
-| C19                                                                | 1                                                                  | 47µF ±10% 16V X6S Ceramic Capacitor (1210)                         | GRM32ER71A476KE15L                                                 |
-| C20                                                                | 1                                                                  | 47µF ±10% 16V X6S Ceramic Capacitor (1210)                         | GRM32ER71A476KE15L                                                 |
-| D1                                                                 | 1                                                                  | Diode; SCH; Schottky Diode; SMT (SOT23-3); PIV = 30; IF = 0.2A     | BAT54A                                                             |
-| L1                                                                 | 1                                                                  | 1.2µH Inductor                                                     | XAL1060-122MEB                                                     |
-| Q1, Q2                                                             | 2                                                                  | N-Channel 40V Surface Mount 5-DFN, 8-SO Flat Lead (5x6)            | NVMFS5C468NLT1G                                                    |
-| R1, R2, R5, R7, R8                                                 | 6                                                                  | 0 Ω resistor (0402)                                                | CRCW04020000Z0EDHP                                                 |
-| R3                                                                 | 1                                                                  | 2.5 Ω resisitor (0402)                                             | -                                                                  |
-| R4                                                                 | 1                                                                  | 10k Ω resistor (0402)                                              | RC0402FR-0710K                                                     |
-| R10                                                                | 1                                                                  | 0.01 Ω resistor (1206)                                             | PMR18EZPFU10L0                                                     |
-| R11                                                                | 1                                                                  | 100k Ω resistor (0402)                                             | TNPW0402100KBE                                                     |
-| R12                                                                | 1                                                                  | 12k Ω resistor (0402)                                              | ERJ-2RKF1202                                                       |
-| R15                                                                | 1                                                                  | 51.1k Ω resistor (0603)                                            | ERJ-3EKF5112V                                                      |
-| U1                                                                 | 1                                                                  | MAX20098ATEA/VY+                                                   | -                                                                  |
-| -                                                                  | 1                                                                  | PCB: MAX20098 EVKIT                                                | -                                                                  |
-| COMPONENT CHANGES FOR 400kHz SWITCHING FREQUENCY                   | COMPONENT CHANGES FOR 400kHz SWITCHING FREQUENCY                   | COMPONENT CHANGES FOR 400kHz SWITCHING FREQUENCY                   | COMPONENT CHANGES FOR 400kHz SWITCHING FREQUENCY                   |
-| D1                                                                 | DNI                                                                | Diode; SCH; Schottky Diode; SMT (SOT23-3)                          | BAT54A                                                             |
-| L1                                                                 | 1                                                                  | 4.7µH Inductor                                                     | XAL1060-472MEB                                                     |
-| R3                                                                 | 1                                                                  | 0 Ω resistor (0402)                                                | -                                                                  |
-| R12                                                                | 1                                                                  | 66.5k Ω resistor (0402)                                            | ERJ-2RKF6652X                                                      |
-| R15                                                                | 1                                                                  | 30.1k Ω resistor (0603)                                            | PTN0603E3012BST1                                                   |
-| Note: R10 can be adjusted to change the output current limit.      | Note: R10 can be adjusted to change the output current limit.      | Note: R10 can be adjusted to change the output current limit.      | Note: R10 can be adjusted to change the output current limit.      |
+| C6 | 1 | 2.2µF±20% 50V Ceramic Capacitor (0805) | CGA4J3X7R1H225M125AE |
+| C8 | 1 | 4700PF±5% 50V Ceramic Capacitor (0402) | CL05B472JB5NNNC |
+| C9 | 1 | 4.7µF ±10% 50V X7R Ceramic Capacitor (1210) | GRM32ER71H475KA88K |
+| C12 | 1 | 0.1µF ±10% 50V Ceramic Capacitor (0402) | GRM155R71H104KE14 |
+| C16 | 1 | 2.2µF±10% 10V Ceramic Capacitor (0603) | CL10B225KP8NNN |
+| C19 | 1 | 47µF ±10% 16V X6S Ceramic Capacitor (1210) | GRM32ER71A476KE15L |
+| C20 | 1 | 47µF ±10% 16V X6S Ceramic Capacitor (1210) | GRM32ER71A476KE15L |
+| D1 | 1 | Diode; SCH; Schottky Diode; SMT (SOT23-3); PIV = 30; IF = 0.2A | BAT54A |
+| L1 | 1 | 1.2µH Inductor | XAL1060-122MEB |
+| Q1, Q2 | 2 | N-Channel 40V Surface Mount 5-DFN, 8-SO Flat Lead (5x6) | NVMFS5C468NLT1G |
+| R1, R2, R5, R7, R8 | 6 | 0 Ω resistor (0402) | CRCW04020000Z0EDHP |
+| R3 | 1 | 2.5 Ω resisitor (0402) | - |
+| R4 | 1 | 10k Ω resistor (0402) | RC0402FR-0710K |
+| R10 | 1 | 0.01 Ω resistor (1206) | PMR18EZPFU10L0 |
+| R11 | 1 | 100k Ω resistor (0402) | TNPW0402100KBE |
+| R12 | 1 | 12k Ω resistor (0402) | ERJ-2RKF1202 |
+| R15 | 1 | 51.1k Ω resistor (0603) | ERJ-3EKF5112V |
+| U1 | 1 | MAX20098ATEA/VY+ | - |
+| - | 1 | PCB: MAX20098 EVKIT | - |
+| COMPONENT CHANGES FOR 400kHz SWITCHING FREQUENCY | COMPONENT CHANGES FOR 400kHz SWITCHING FREQUENCY | COMPONENT CHANGES FOR 400kHz SWITCHING FREQUENCY | COMPONENT CHANGES FOR 400kHz SWITCHING FREQUENCY |
+| D1 | DNI | Diode; SCH; Schottky Diode; SMT (SOT23-3) | BAT54A |
+| L1 | 1 | 4.7µH Inductor | XAL1060-472MEB |
+| R3 | 1 | 0 Ω resistor (0402) | - |
+| R12 | 1 | 66.5k Ω resistor (0402) | ERJ-2RKF6652X |
+| R15 | 1 | 30.1k Ω resistor (0603) | PTN0603E3012BST1 |
+| Note: R10 can be adjusted to change the output current limit. | Note: R10 can be adjusted to change the output current limit. | Note: R10 can be adjusted to change the output current limit. | Note: R10 can be adjusted to change the output current limit. |
 
 Evaluates: MAX20098
 
@@ -181,13 +181,13 @@ MAX20098 EV Kit PCB Layout-Art Film (Fab Drawing)
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 9/17            | Initial release                                                                                                                                                          | -               |
-|                 1 | 2/18            | Updated Bill of Materials                                                                                                                                                | 3               |
-|                 2 | 10/18           | Updated General Description , added BST Diode section, added Evaluate 400kHz or 2.2.MHz Operation , updated Ordering Information , and MAX20098 EV Kit Bill of Materials | 1-3             |
-|                 3 | 11/18           | Updated Bill of Materials                                                                                                                                                | 3               |
-|                 4 | 4/19            | Updated Bill of Materials                                                                                                                                                | 3               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/17 | Initial release | - |
+| 1 | 2/18 | Updated Bill of Materials | 3 |
+| 2 | 10/18 | Updated General Description , added BST Diode section, added Evaluate 400kHz or 2.2.MHz Operation , updated Ordering Information , and MAX20098 EV Kit Bill of Materials | 1-3 |
+| 3 | 11/18 | Updated Bill of Materials | 3 |
+| 4 | 4/19 | Updated Bill of Materials | 3 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

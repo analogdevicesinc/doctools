@@ -15,23 +15,23 @@ Ordering Information appears at end of data sheet.
 
 ## MAX77387 EV System
 
-| PART     | TYPE           |
-|----------|----------------|
-| MAX77387 | EV Kit         |
+| PART | TYPE |
+| - | - |
+| MAX77387 | EV Kit |
 | MINIQUSB | Command Module |
 
 ## MAX77387	EV	Kit
 
-| DESIGNATION   | QTY          | DESCRIPTION                                                          |
-|---------------|--------------|----------------------------------------------------------------------|
-| MAIN CIRCUIT  | MAIN CIRCUIT | MAIN CIRCUIT                                                         |
-| C1            | 1            | 100nF ±10%, 25V X7R ceramic capacitor (0402) Samsung CL05A104KA5NNNC |
-| C2-C4         | 3            | 10µF ±10%, 10V X5R ceramic capacitors (0402) Samsung CL05A106MP5NUNC |
-| C15, C16      | 0            | Not installed, capacitors                                            |
-| D1, D2        | 2            | White flash LEDs OSRAM LUW CAEP-LFLZ-G3                              |
-| L1, L2        | 2            | 1µH, 0.060Ω, 1.6A chip inductors Samsung CIG22L1R0MNE                |
-| RT            | 0            | Not installed, NTC resistor (0402) Optional (10kΩ NTC with B = 3435  |
-| U1            | 1            | Dual-phase adaptive DC-DC step- up converter Maxim MAX77387EWP+      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| MAIN CIRCUIT | MAIN CIRCUIT | MAIN CIRCUIT |
+| C1 | 1 | 100nF ±10%, 25V X7R ceramic capacitor (0402) Samsung CL05A104KA5NNNC |
+| C2-C4 | 3 | 10µF ±10%, 10V X5R ceramic capacitors (0402) Samsung CL05A106MP5NUNC |
+| C15, C16 | 0 | Not installed, capacitors |
+| D1, D2 | 2 | White flash LEDs OSRAM LUW CAEP-LFLZ-G3 |
+| L1, L2 | 2 | 1µH, 0.060Ω, 1.6A chip inductors Samsung CIG22L1R0MNE |
+| RT | 0 | Not installed, NTC resistor (0402) Optional (10kΩ NTC with B = 3435 |
+| U1 | 1 | Dual-phase adaptive DC-DC step- up converter Maxim MAX77387EWP+ |
 
 ## Features
 
@@ -74,28 +74,28 @@ Evaluates: MAX77387
 
 ## MAX77387	EV	Kit
 
-| DESIGNATION         | QTY        | DESCRIPTION                                                                               |
-|---------------------|------------|-------------------------------------------------------------------------------------------|
-| MAIN BOARD          | MAIN BOARD | MAIN BOARD                                                                                |
-| C5, C6, C9-C14      | 8          | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M Taiyo Yuden JMK105BJ105MV |
-| C33                 | 1          | 100µF ±20%, 10V X5R ceramic capacitor (1812) TDK C4532X5R1A107M                           |
-| D3                  | 1          | Dual Schottky, common cathode (SOT323) Central Semi CMSSH-3CE                             |
-| JU1-JU5, JU10       | 6          | 3-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND                                     |
-| JU6, JU7, JU12-JU15 | 6          | 2-pin headers, 0.1in centers Sullins PEC36SAAN Digi-Key S1012E-36-ND                      |
-| JU8                 | 1          | 16-pin (2 x 8) header, 0.1in centers Sullins PEC36DAAN Digi-Key S2012E-36-ND              |
-| JU8_A               | 1          | 1 x 8 through-hole, 0.025in SQ post socket Samtec SSW-108-01-T-S                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| MAIN BOARD | MAIN BOARD | MAIN BOARD |
+| C5, C6, C9-C14 | 8 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M Taiyo Yuden JMK105BJ105MV |
+| C33 | 1 | 100µF ±20%, 10V X5R ceramic capacitor (1812) TDK C4532X5R1A107M |
+| D3 | 1 | Dual Schottky, common cathode (SOT323) Central Semi CMSSH-3CE |
+| JU1-JU5, JU10 | 6 | 3-pin headers Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| JU6, JU7, JU12-JU15 | 6 | 2-pin headers, 0.1in centers Sullins PEC36SAAN Digi-Key S1012E-36-ND |
+| JU8 | 1 | 16-pin (2 x 8) header, 0.1in centers Sullins PEC36DAAN Digi-Key S2012E-36-ND |
+| JU8_A | 1 | 1 x 8 through-hole, 0.025in SQ post socket Samtec SSW-108-01-T-S |
 
 ## Component Suppliers
 
-| SUPPLIER                 | WEBSITE               |
-|--------------------------|-----------------------|
-| Central Semiconductor    | www.centralsemi.com   |
-| Digi-Key Corp.           | www.digikey.com       |
-| OSRAM Opto Semiconductor | www.osram-os-com      |
-| Panasonic Corp.          | www.panasonic.com     |
-| SEMCO                    | www.semlcr.com        |
-| Taiyo Yuden              | www.yuden.co.jp       |
-| TDK Corp.                | www.component.tdk.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Central Semiconductor | www.centralsemi.com |
+| Digi-Key Corp. | www.digikey.com |
+| OSRAM Opto Semiconductor | www.osram-os-com |
+| Panasonic Corp. | www.panasonic.com |
+| SEMCO | www.semlcr.com |
+| Taiyo Yuden | www.yuden.co.jp |
+| TDK Corp. | www.component.tdk.com |
 
 Note:
 
@@ -103,19 +103,19 @@ Indicate that you are using the MAX77387 when contacting these component supplie
 
 Evaluates: MAX77387
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| JU11          |     1 | 2 x 4-pin header, 0.1in centers Sullins PEC36DAAN Digi-Key S2012E-36-ND |
-| R1, R2        |     2 | 1.8kΩ ±1% resistors (0402), lead-free                                   |
-| R3            |     1 | 10kΩ ±1% resistor (0402), lead-free                                     |
-| R5            |     1 | 63.4kΩ ±1% resistor (0402), lead-free                                   |
-| R6            |     1 | 100kΩ ±1% resistor (0402), lead-free                                    |
-| S1-S4         |     4 | Momentary pushbutton switches Panasonic EVQ-Q2K03W or equivalent        |
-| U2            |     1 | Low-voltage level translator Maxim MAX3393EEUD+                         |
-| U4, U5        |     2 | Low-voltage level translator Maxim MAX3373EEKA+ (AAKS)                  |
-| U6            |     1 | LDO linear regulator Maxim MAX8512EXK+                                  |
-| -             |    13 | Shunts (see the Table 1) Digi-Key S9000-ND or equivalent                |
-| -             |     1 | PCB: MAX77387 EVALUATION KIT                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU11 | 1 | 2 x 4-pin header, 0.1in centers Sullins PEC36DAAN Digi-Key S2012E-36-ND |
+| R1, R2 | 2 | 1.8kΩ ±1% resistors (0402), lead-free |
+| R3 | 1 | 10kΩ ±1% resistor (0402), lead-free |
+| R5 | 1 | 63.4kΩ ±1% resistor (0402), lead-free |
+| R6 | 1 | 100kΩ ±1% resistor (0402), lead-free |
+| S1-S4 | 4 | Momentary pushbutton switches Panasonic EVQ-Q2K03W or equivalent |
+| U2 | 1 | Low-voltage level translator Maxim MAX3393EEUD+ |
+| U4, U5 | 2 | Low-voltage level translator Maxim MAX3373EEKA+ (AAKS) |
+| U6 | 1 | LDO linear regulator Maxim MAX8512EXK+ |
+| - | 13 | Shunts (see the Table 1) Digi-Key S9000-ND or equivalent |
+| - | 1 | PCB: MAX77387 EVALUATION KIT |
 
 │
 
@@ -123,14 +123,14 @@ Evaluates: MAX77387
 
 ## EV	Kit	Software	Files
 
-| FILE                                                                                    | DESCRIPTION                                |
-|-----------------------------------------------------------------------------------------|--------------------------------------------|
-| INSTALL.EXE                                                                             | Installs the EV kit files on your computer |
-| MAX77387_R#.EXE                                                                         | Application program                        |
-| UNINST.INI                                                                              | Uninstalls the EV kit software             |
-| www.maximintegrated.com/design/tools/applications/evkit- software/USBDriverHelpR200.PDF | USB driver installation help file          |
-| www.maxim-ic.com/tools/evkit/index.cfm?EVKit=869                                        | Windows 7 32-bit driver                    |
-| www.maxim-ic.com/tools/evkit/index.cfm?EVKit=8671                                       | Windows 7 64-bit driver                    |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX77387_R#.EXE | Application program |
+| UNINST.INI | Uninstalls the EV kit software |
+| www.maximintegrated.com/design/tools/applications/evkit- software/USBDriverHelpR200.PDF | USB driver installation help file |
+| www.maxim-ic.com/tools/evkit/index.cfm?EVKit=869 | Windows 7 32-bit driver |
+| www.maxim-ic.com/tools/evkit/index.cfm?EVKit=8671 | Windows 7 64-bit driver |
 
 ## Quick	Start
 
@@ -178,14 +178,14 @@ Evaluates: MAX77387
 
 ## Table	1.	Jumper	Settings
 
-| POSITION   | 1-2                                                | 2-3                                           | DESCRIPTION                                                                                                                                             | DEFAULT   |
-|------------|----------------------------------------------------|-----------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
-| JU1        | VDD powered by VDD_SW, see Figure 1.               | VDD powered from 1.8V regulator on the EV kit | Sets the control of VDD.                                                                                                                                | 2-3       |
-| JU2        | FLASH_STB generated by FLASH_STB_SW, see Figure 1. | FLASH_STB generated using S1                  | FLASH_STB selection. Use pin 2 for direct control.                                                                                                      | 2-3       |
-| JU3        | TORCH_EN generated by TORCH_EN_SW, see Figure 1.   | TORCH_EN generated using S2                   | TORCH_EN selection. Use pin 2 for direct control.                                                                                                       | 2-3       |
-| JU4        | TX1_MASK generated by TX1_MASK_SW, see Figure 1.   | TX1_MASK generated using S3                   | TX1_MASK selection. Use pin 2 for direct control.                                                                                                       | 2-3       |
-| JU5        | TX2_MASK generated by TX2_MASK_SW, see Figure 1.   | TX2_MASK generated using S4                   | TX2_MASK selection. Use pin 2 for direct control.                                                                                                       | 2-3       |
-| JU6        | SDApass through                                    | -                                             | Install jumper to allow MINIQUSB to interface with the device. Alternatively connect an external SDAsource to the pin next to the SDA silkscreen label. | Installed |
+| POSITION | 1-2 | 2-3 | DESCRIPTION | DEFAULT |
+| - | - | - | - | - |
+| JU1 | VDD powered by VDD_SW, see Figure 1. | VDD powered from 1.8V regulator on the EV kit | Sets the control of VDD. | 2-3 |
+| JU2 | FLASH_STB generated by FLASH_STB_SW, see Figure 1. | FLASH_STB generated using S1 | FLASH_STB selection. Use pin 2 for direct control. | 2-3 |
+| JU3 | TORCH_EN generated by TORCH_EN_SW, see Figure 1. | TORCH_EN generated using S2 | TORCH_EN selection. Use pin 2 for direct control. | 2-3 |
+| JU4 | TX1_MASK generated by TX1_MASK_SW, see Figure 1. | TX1_MASK generated using S3 | TX1_MASK selection. Use pin 2 for direct control. | 2-3 |
+| JU5 | TX2_MASK generated by TX2_MASK_SW, see Figure 1. | TX2_MASK generated using S4 | TX2_MASK selection. Use pin 2 for direct control. | 2-3 |
+| JU6 | SDApass through | - | Install jumper to allow MINIQUSB to interface with the device. Alternatively connect an external SDAsource to the pin next to the SDA silkscreen label. | Installed |
 
 │
 
@@ -204,12 +204,12 @@ Evaluates: MAX77387
 
 ## Table	1.	Jumper	Settings	(continued)
 
-| POSITION   | 1-2                                                                   | 2-3                   | DESCRIPTION                                                                                                                                                         | DEFAULT   |
-|------------|-----------------------------------------------------------------------|-----------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
-| JU7        | SCL pass through                                                      | -                     | Install jumper to allow MINIQUSB to interface with the device. Alternatively connect an external SCL source to the pin next to the SCL silkscreen label.            | Installed |
-| JU10       | Can be used to allow powering of single LED by selecting position 1-2 | FLED2 connected to D2 | FLED2 connected to D1                                                                                                                                               | 2-3       |
-| JU11       | -                                                                     | -                     | Shunt pins 1-2, 3-4, 5-6, and 7-8. This connects the high-side current regulators to the LEDs (D1, D2). Remove only when the optional LED daughter board is in use. | -         |
-| JU12       | NTC pass through                                                      | -                     | Only install jumper if LED daughter board (optional) is not in use. Installing jumper connects RT NTC resistor to NTC pin.                                          | Installed |
+| POSITION | 1-2 | 2-3 | DESCRIPTION | DEFAULT |
+| - | - | - | - | - |
+| JU7 | SCL pass through | - | Install jumper to allow MINIQUSB to interface with the device. Alternatively connect an external SCL source to the pin next to the SCL silkscreen label. | Installed |
+| JU10 | Can be used to allow powering of single LED by selecting position 1-2 | FLED2 connected to D2 | FLED2 connected to D1 | 2-3 |
+| JU11 | - | - | Shunt pins 1-2, 3-4, 5-6, and 7-8. This connects the high-side current regulators to the LEDs (D1, D2). Remove only when the optional LED daughter board is in use. | - |
+| JU12 | NTC pass through | - | Only install jumper if LED daughter board (optional) is not in use. Installing jumper connects RT NTC resistor to NTC pin. | Installed |
 
 ## Detailed	Description
 
@@ -474,8 +474,8 @@ Figure 16. MAX77387 EV Kit PCB Layout-Bottom Layer
 
 ## Ordering	Information
 
-| PART           | TYPE      |
-|----------------|-----------|
+| PART | TYPE |
+| - | - |
 | MAX77387EVSYS# | EV System |
 
 #Denotes RoHS compliant.
@@ -486,9 +486,9 @@ Evaluates: MAX77387
 
 ## Revision	History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

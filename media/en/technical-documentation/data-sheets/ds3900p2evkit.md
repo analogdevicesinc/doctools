@@ -73,15 +73,15 @@ Note: The  DS3900P2  ribbon  cable  mates  with  standard 2.54mm (0.100in) 2 x 4
 
 (Typical values are at V CC  = 3.3V, T A =	+25ºC,	unless	otherwise	noted.)	(Notes	1,	2)
 
-| PARAMETER            | SYMBOL   | CONDITIONS               | MIN             |   TYP | MAX      | UNITS   |
-|----------------------|----------|--------------------------|-----------------|-------|----------|---------|
-| Operating Voltage    | V CC     |                          |                 |   3.3 |          | V       |
-| Supply Current       | I CC     | Current provided by 3.3V |                 |       | 250      | mA      |
-| Input Low Voltage    | V IL     |                          |                 |       | 0.15V CC | V       |
-| Input High Voltage   | V IH     |                          | 0.25V CC + 0.8V |       |          | V       |
-| Output Low Voltage   | V OL     | I OL = 8.5mA             |                 |       | +0.6     | V       |
-| Ambient Temperature  | T A      |                          | -40             |       | +85      | ºC      |
-| I2 C Clock Frequency |          |                          | 100             |       | 400      | kHz     |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Operating Voltage | V CC |  |  | 3.3 |  | V |
+| Supply Current | I CC | Current provided by 3.3V |  |  | 250 | mA |
+| Input Low Voltage | V IL |  |  |  | 0.15V CC | V |
+| Input High Voltage | V IH |  | 0.25V CC + 0.8V |  |  | V |
+| Output Low Voltage | V OL | I OL = 8.5mA |  |  | +0.6 | V |
+| Ambient Temperature | T A |  | -40 |  | +85 | ºC |
+| I2 C Clock Frequency |  |  | 100 |  | 400 | kHz |
 
 Note 1: All voltages listed are with respect to ground.
 
@@ -93,12 +93,12 @@ Note 2: Devices are only functionally tested; parameters listed are not guarante
 
 Figure 1. Recommended PCB Connection for DS3900P2
 
-| PIN   | FUNCTION                                                             |
-|-------|----------------------------------------------------------------------|
-| 3.3V  | Power supply that can be used to power EV kit or customer PCB.       |
-| SDA   | Data Input/Output for I2C-compatible communication.                  |
-| GND   | Ground Connection. This must be connected to EV lit or customer PCB. |
-| SCL   | Clock Output for I 2C-compatible communication.                      |
+| PIN | FUNCTION |
+| - | - |
+| 3.3V | Power supply that can be used to power EV kit or customer PCB. |
+| SDA | Data Input/Output for I2C-compatible communication. |
+| GND | Ground Connection. This must be connected to EV lit or customer PCB. |
+| SCL | Clock Output for I 2C-compatible communication. |
 
 <!-- image -->
 
@@ -110,20 +110,20 @@ Figure 1. Recommended PCB Connection for DS3900P2
 
 Table 3. Description of LEDs
 
-| LED        | COLOR                   | DESCRIPTION                                                                                                                 |
-|------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| D1 (POWER) | Green                   | USB Power Fault. The USB power is connected.                                                                                |
-| D1 (POWER) | Red                     | USB Power Fault. A fault occurred due to overvoltage limit, current limit, or thermal limit.                                |
-| D2 (COM)   | Green                   | Waiting. Software has initialized the hardware. Waiting for user data to be sent from the GUI.                              |
-| D2 (COM)   | Red                     | Communication. After the software has initialized the hardware, the LED flashes red when a command from the PC is received. |
-| D2 (COM)   | Flashing Red and Orange | Waiting. Hardware is powered on and waiting for the software to be opened                                                   |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D1 (POWER) | Green | USB Power Fault. The USB power is connected. |
+| D1 (POWER) | Red | USB Power Fault. A fault occurred due to overvoltage limit, current limit, or thermal limit. |
+| D2 (COM) | Green | Waiting. Software has initialized the hardware. Waiting for user data to be sent from the GUI. |
+| D2 (COM) | Red | Communication. After the software has initialized the hardware, the LED flashes red when a command from the PC is received. |
+| D2 (COM) | Flashing Red and Orange | Waiting. Hardware is powered on and waiting for the software to be opened |
 
 Table 4. Troubleshooting the DS3900P2
 
-| SYMPTOM                           | CHECK                                                          | SOLUTION                                                                                                                                                                                                                                                                                                                        |
-|-----------------------------------|----------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
 | Windows does not detect hardware. | Is the LED labeled D1 on the DS3900P2 red? USB cable and port? | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and ensure that the PCB is not sitting on a conductive surface. Try connecting the USB cable to a different USB port on the PC and wait for a Windows message that indicates that the hardware is ready to use. If the device is |
-| Windows does not detect hardware. | Are any of the LEDs illuminated?                               | If not, then the PCB may not be getting power. Ensure bias is applied to VCC and all three GND terminals are connected to system ground. Verify the USB cable is connected to a PC.                                                                                                                                             |
+| Windows does not detect hardware. | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power. Ensure bias is applied to VCC and all three GND terminals are connected to system ground. Verify the USB cable is connected to a PC. |
 
 ## Troubleshooting
 
@@ -157,30 +157,30 @@ Figure 4. DS3900P2 PCB Layout-Bottom
 
 ## Component List
 
-| COMMENT    | DESIGNATOR   |   QTY | DESCRIPTION                                                        |
-|------------|--------------|-------|--------------------------------------------------------------------|
-| 10µF       | C1, C2, C3   |     3 | 10µF ceramic capacitors (0805) Taiyo Yuden EMK212ABJ106KD-T        |
-| 0.01µF     | C4, C9       |     2 | 0.01µF ceramic capacitors (0805) Murata GRM21BR72A103K             |
-| 0.22µF     | C12          |     1 | 0.22µF ceramic capacitors (0805) TDK Corp. C2012X7R1H224K          |
-| 1.0µF      | C13          |     1 | 1.0µF ceramic capacitors (0805) TDK Corp. C2012X7R1H105K/SOFT      |
-| 0.1µF      | C14          |     1 | 0.1µF ceramic capacitors (0805) TDK Corp. CGA4J2X7R2A104K          |
-| LED_DUAL   | D1, D2       |     2 | Red/green dual LEDs Kingbright APHBM2012SURKCGKC                   |
-| SCHOTTKEY  | D4           |     1 | Schottky diode Panasonic - SSGDB2W31900L                           |
-| MICRO USB  | J1           |     1 | 5-pin Micro-USB Molex 105017-0001                                  |
-| HDR_8PIN   | J3           |     1 | 8-pin header 3M 961208-6404-AR                                     |
-| 560        | R3, R5       |     2 | 560Ω ±1% resistors (0805) Vishay/Dale CRCW0805560RFKEA             |
-| 100k       | R4           |     1 | 100kΩ ±1% resistors (0805) Vishay/Dale CRCW0805100KFKEA            |
-| 45.3k      | R6           |     1 | 45.3kΩ ±1% resistors (0805) Vishay/Dale CRCW080545K3FKEA           |
-| 10k        | R7, R11, R12 |     3 | 10kΩ ±1% resistors (0805) Vishay/Dale CRCW080510K0FKEA             |
-| 330        | R8, R9       |     2 | 330Ω ±1% resistors (0805) Vishay/Dale CRCW0805330RFKEA             |
-| 2.2k       | R10          |     1 | 2.2kΩ ±1% resistor (0805) Vishay/Dale CRCW08052K20FKEA             |
-| 4.7k       | R13          |     1 | 4.7kΩ ±1% resistor (0805) Vishay/Dale CRCW08054K70FKEA             |
-| DS3900_PIC | U1           |     1 | Microprocessor Microchip PIC18LF2550-I/SO                          |
-| MAX4995A   | U2           |     1 | Current-limit switch (6 SOT) Maxim Integrated MAX4995AAUT+         |
-| MAX8902B   | U3           |     1 | Low-noise, LDO regulator (8 TDFN-EP) Maxim Integrated MAX8902BATA+ |
-| SR05       | U4           |     1 | TVS diode array Littelfuse SR05-02CTG                              |
-| 48MHz      | X1           |     1 | 4-pin CMOS oscillator AVX KC3225A48.0000C30E00                     |
-| -          | -            |     1 | PCB: DS3900P2 USB I2C PROGRAMMER                                   |
+| COMMENT | DESIGNATOR | QTY | DESCRIPTION |
+| - | - | - | - |
+| 10µF | C1, C2, C3 | 3 | 10µF ceramic capacitors (0805) Taiyo Yuden EMK212ABJ106KD-T |
+| 0.01µF | C4, C9 | 2 | 0.01µF ceramic capacitors (0805) Murata GRM21BR72A103K |
+| 0.22µF | C12 | 1 | 0.22µF ceramic capacitors (0805) TDK Corp. C2012X7R1H224K |
+| 1.0µF | C13 | 1 | 1.0µF ceramic capacitors (0805) TDK Corp. C2012X7R1H105K/SOFT |
+| 0.1µF | C14 | 1 | 0.1µF ceramic capacitors (0805) TDK Corp. CGA4J2X7R2A104K |
+| LED_DUAL | D1, D2 | 2 | Red/green dual LEDs Kingbright APHBM2012SURKCGKC |
+| SCHOTTKEY | D4 | 1 | Schottky diode Panasonic - SSGDB2W31900L |
+| MICRO USB | J1 | 1 | 5-pin Micro-USB Molex 105017-0001 |
+| HDR_8PIN | J3 | 1 | 8-pin header 3M 961208-6404-AR |
+| 560 | R3, R5 | 2 | 560Ω ±1% resistors (0805) Vishay/Dale CRCW0805560RFKEA |
+| 100k | R4 | 1 | 100kΩ ±1% resistors (0805) Vishay/Dale CRCW0805100KFKEA |
+| 45.3k | R6 | 1 | 45.3kΩ ±1% resistors (0805) Vishay/Dale CRCW080545K3FKEA |
+| 10k | R7, R11, R12 | 3 | 10kΩ ±1% resistors (0805) Vishay/Dale CRCW080510K0FKEA |
+| 330 | R8, R9 | 2 | 330Ω ±1% resistors (0805) Vishay/Dale CRCW0805330RFKEA |
+| 2.2k | R10 | 1 | 2.2kΩ ±1% resistor (0805) Vishay/Dale CRCW08052K20FKEA |
+| 4.7k | R13 | 1 | 4.7kΩ ±1% resistor (0805) Vishay/Dale CRCW08054K70FKEA |
+| DS3900_PIC | U1 | 1 | Microprocessor Microchip PIC18LF2550-I/SO |
+| MAX4995A | U2 | 1 | Current-limit switch (6 SOT) Maxim Integrated MAX4995AAUT+ |
+| MAX8902B | U3 | 1 | Low-noise, LDO regulator (8 TDFN-EP) Maxim Integrated MAX8902BATA+ |
+| SR05 | U4 | 1 | TVS diode array Littelfuse SR05-02CTG |
+| 48MHz | X1 | 1 | 4-pin CMOS oscillator AVX KC3225A48.0000C30E00 |
+| - | - | 1 | PCB: DS3900P2 USB I2C PROGRAMMER |
 
 ## USB HID Communications Module for I 2 C Programming
 
@@ -188,8 +188,8 @@ Figure 4. DS3900P2 PCB Layout-Bottom
 
 ## Ordering Information
 
-| PART           | TYPE                         |
-|----------------|------------------------------|
+| PART | TYPE |
+| - | - |
 | DS3900P2EVKIT# | EV Kit Communications Module |
 
 # Denotes a RoHS-compliant device that may include lead that is exempt under the RoHS requirements.
@@ -198,9 +198,9 @@ Figure 4. DS3900P2 PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

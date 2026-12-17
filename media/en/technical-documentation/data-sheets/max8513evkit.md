@@ -7,13 +7,13 @@ The MAX8513 EV kit includes a voltage-mode synchronous step-down controller and 
 
 The MAX8513 EV kit can be reconfigured for other input  voltage  ranges  or  output  voltages  by  selecting appropriate external components. The EV kit circuit features adjustable soft-start, current-limit, input power-fail detect (PFI), power-on reset (POR), powerfail output (PFO) and configurable power sequencing. Operation up to 1.4MHz allows the use of tiny surface-mount components and improves data rate in DSL applications by reducing noise interference.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1, C8, C15   |     3 | 1µF ± 20%, 16V X5R ceramic capacitors (0805) TDK C2012X5R1C105MT        |
-| C2            |     1 | 10µF ± 20%, 35V X5R ceramic capacitor (1210) Taiyo Yuden GMK325F106ZH   |
-| C3, C9, C13   |     3 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K    |
-| C4            |     1 | 47µF ± 20%, 6.3V X7R ceramic capacitor (1210) Taiyo Yuden JMK325BJ476MM |
-| C5            |     1 | 4700pF ± 5%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H472KT       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8, C15 | 3 | 1µF ± 20%, 16V X5R ceramic capacitors (0805) TDK C2012X5R1C105MT |
+| C2 | 1 | 10µF ± 20%, 35V X5R ceramic capacitor (1210) Taiyo Yuden GMK325F106ZH |
+| C3, C9, C13 | 3 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
+| C4 | 1 | 47µF ± 20%, 6.3V X7R ceramic capacitor (1210) Taiyo Yuden JMK325BJ476MM |
+| C5 | 1 | 4700pF ± 5%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H472KT |
 
 - ♦ Input Voltages 9V to 16V
 - ♦ Output Voltages
@@ -34,19 +34,19 @@ The MAX8513 EV kit can be reconfigured for other input  voltage  ranges  or  out
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX8513EVKIT | 0°C to +70°C | 28 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8513EVKIT | 0°C to +70°C | 28 QSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C6            |     1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden JMK316BJ106ML |
-| C7, C18       |     2 | 1µF ±10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K          |
-| C10           |     1 | 2.2µF ± 10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A225K        |
-| C11           |     1 | 680pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H681J       |
-| C12           |     1 | 47pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H470JT         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6 | 1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (1206) Taiyo Yuden JMK316BJ106ML |
+| C7, C18 | 2 | 1µF ±10%, 25V X7R ceramic capacitors (1206) TDK C3216X7R1E105K |
+| C10 | 1 | 2.2µF ± 10%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A225K |
+| C11 | 1 | 680pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H681J |
+| C12 | 1 | 47pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H470JT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,55 +60,55 @@ Features
 
 ## MAX8513 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C14           |     1 | 0.47µF ± 10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C474K        |
-| C16, C17, C21 |     0 | Not installed, capacitors (0805)                                         |
-| C19           |     0 | Not installed, capacitor (1206)                                          |
-| C20           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K      |
-| C22           |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7RZH102K         |
-| D1            |     1 | 100mA, 30V Schottky diodes (SOD-523) Central Semiconductor CMOSH-3       |
-| D2            |     1 | 250mA, 75V ultra-high-speed diode (SOT23) Central Semiconductor CMPD4448 |
-| JU3           |     1 | 2-pin header                                                             |
-| JU4           |     1 | 3-pin header                                                             |
-| N1            |     1 | 30V, 5.5A/8.5A dual n-channel MOSFET (8-pin SO) Fairchild FDS6984S       |
-| N2            |     1 | 30V, 23A n-channel MOSFET (D-PAK) International Rectifier IRLR2703       |
-| Q1            |     1 | 40V, 600mA pnp transistor (SOT23) Central Semiconductor CMPT4403         |
-| R1            |     1 | 13.3k Ω ± 1% resistor (0603)                                             |
-| R2            |     1 | 8.06k Ω ± 1% resistor (0603)                                             |
-| R3            |     1 | 6.8k Ω ± 5% resistor (0603)                                              |
-| R4            |     1 | 560 Ω ± 5% resistor (0603)                                               |
-| R5            |     1 | 1.74k Ω ± 1% resistor (0603)                                             |
-| R6, R14       |     2 | 806 Ω ± 1% resistors (0603)                                              |
-| R7            |     1 | 10.7k Ω ± 1% resistor (0603)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 0.47µF ± 10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C474K |
+| C16, C17, C21 | 0 | Not installed, capacitors (0805) |
+| C19 | 0 | Not installed, capacitor (1206) |
+| C20 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| C22 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7RZH102K |
+| D1 | 1 | 100mA, 30V Schottky diodes (SOD-523) Central Semiconductor CMOSH-3 |
+| D2 | 1 | 250mA, 75V ultra-high-speed diode (SOT23) Central Semiconductor CMPD4448 |
+| JU3 | 1 | 2-pin header |
+| JU4 | 1 | 3-pin header |
+| N1 | 1 | 30V, 5.5A/8.5A dual n-channel MOSFET (8-pin SO) Fairchild FDS6984S |
+| N2 | 1 | 30V, 23A n-channel MOSFET (D-PAK) International Rectifier IRLR2703 |
+| Q1 | 1 | 40V, 600mA pnp transistor (SOT23) Central Semiconductor CMPT4403 |
+| R1 | 1 | 13.3k Ω ± 1% resistor (0603) |
+| R2 | 1 | 8.06k Ω ± 1% resistor (0603) |
+| R3 | 1 | 6.8k Ω ± 5% resistor (0603) |
+| R4 | 1 | 560 Ω ± 5% resistor (0603) |
+| R5 | 1 | 1.74k Ω ± 1% resistor (0603) |
+| R6, R14 | 2 | 806 Ω ± 1% resistors (0603) |
+| R7 | 1 | 10.7k Ω ± 1% resistor (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                             |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------|
-| R8, R9, R22   |     3 | 100k Ω ± 5% resistors (0603)                                                                                            |
-| R10           |     1 | 68.1k Ω ± 1% resistor (0603)                                                                                            |
-| R11           |     1 | 12.4k Ω ± 1% resistor (0603)                                                                                            |
-| R12           |     1 | 1k Ω ± 5% resistor (0603)                                                                                               |
-| R13           |     1 | 11.3k Ω ± 1% resistor (0603)                                                                                            |
-| R15           |     1 | 10 Ω ± 5% resistor (0805)                                                                                               |
-| R16           |     0 | Not installed, 0.01 Ω ± 5% current-sense resistor (1206) IRC LRF 1206-01-R010-J recommended                             |
-| R17           |     1 | 665k Ω ± 1% resistor (0603)                                                                                             |
-| R18           |     1 | 66.5k Ω ± 1% resistor (0603)                                                                                            |
-| R19, R20      |     2 | 200 Ω ± 5% resistors (0603)                                                                                             |
-| R21           |     1 | 20 Ω ± 5% resistor (0603)                                                                                               |
-| R23           |     0 | Not installed, resistor (0805)                                                                                          |
-| R24           |     0 | Not installed, resistor (2010)                                                                                          |
-| R25           |     1 | 5.1 Ω ±5%, 0.5W resistor (2010) Panasonic ERJ-12ZYJ5R1U Vishay CRCW2010 5.1 5% 100 R02 SEI Electronics RMC 1/2 5.1 5% A |
-| R26, R27      |     0 | Not installed, resistors (0603)                                                                                         |
-| R28           |     1 | 0 Ω ±5% resistor (0603)                                                                                                 |
-| R29           |     1 | 4.7 Ω ±5% resistor (0603)                                                                                               |
-| R30           |     1 | 1.5k Ω ±5% resistor (1206)                                                                                              |
-| R SENSE       |     1 | 0.02 Ω ± 5% resistor (1206) IRC LRF 1206-01-R020-J                                                                      |
-| T1            |     1 | Coupled inductor: Primary 1.8µH/4.5A/0.01 Ω Secondary/primary = 20:6 Coiltronics CTX 03-16101 or ICE ICA-1119           |
-| U1            |     1 | MAX8513EEI (28-pin QSOP)                                                                                                |
-| None          |     2 | Shunts (JU3, JU4)                                                                                                       |
-| None          |     1 | MAX8513 PC board                                                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8, R9, R22 | 3 | 100k Ω ± 5% resistors (0603) |
+| R10 | 1 | 68.1k Ω ± 1% resistor (0603) |
+| R11 | 1 | 12.4k Ω ± 1% resistor (0603) |
+| R12 | 1 | 1k Ω ± 5% resistor (0603) |
+| R13 | 1 | 11.3k Ω ± 1% resistor (0603) |
+| R15 | 1 | 10 Ω ± 5% resistor (0805) |
+| R16 | 0 | Not installed, 0.01 Ω ± 5% current-sense resistor (1206) IRC LRF 1206-01-R010-J recommended |
+| R17 | 1 | 665k Ω ± 1% resistor (0603) |
+| R18 | 1 | 66.5k Ω ± 1% resistor (0603) |
+| R19, R20 | 2 | 200 Ω ± 5% resistors (0603) |
+| R21 | 1 | 20 Ω ± 5% resistor (0603) |
+| R23 | 0 | Not installed, resistor (0805) |
+| R24 | 0 | Not installed, resistor (2010) |
+| R25 | 1 | 5.1 Ω ±5%, 0.5W resistor (2010) Panasonic ERJ-12ZYJ5R1U Vishay CRCW2010 5.1 5% 100 R02 SEI Electronics RMC 1/2 5.1 5% A |
+| R26, R27 | 0 | Not installed, resistors (0603) |
+| R28 | 1 | 0 Ω ±5% resistor (0603) |
+| R29 | 1 | 4.7 Ω ±5% resistor (0603) |
+| R30 | 1 | 1.5k Ω ±5% resistor (1206) |
+| R SENSE | 1 | 0.02 Ω ± 5% resistor (1206) IRC LRF 1206-01-R020-J |
+| T1 | 1 | Coupled inductor: Primary 1.8µH/4.5A/0.01 Ω Secondary/primary = 20:6 Coiltronics CTX 03-16101 or ICE ICA-1119 |
+| U1 | 1 | MAX8513EEI (28-pin QSOP) |
+| None | 2 | Shunts (JU3, JU4) |
+| None | 1 | MAX8513 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -116,19 +116,19 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Cooper Coiltronics      | 561-752-5000 | 561-742-1178 | www.cooperet.com      |
-| Fairchild               | 888-522-5372 | N/A          | www.fairchildsemi.com |
-| ICE                     | 703-257-7740 | 703-257-7547 | www.icecomp.com       |
-| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com           |
-| IRC                     | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Kemet                   | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Murata                  | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| SEI Electronics         | 888-734-7347 | 919-850-9504 | www.seielect.com      |
-| Taiyo Yuden             | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                     | 847-803-6100 | 847-390-4405 | www.componet.tdk.com  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Cooper Coiltronics | 561-752-5000 | 561-742-1178 | www.cooperet.com |
+| Fairchild | 888-522-5372 | N/A | www.fairchildsemi.com |
+| ICE | 703-257-7740 | 703-257-7547 | www.icecomp.com |
+| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| SEI Electronics | 888-734-7347 | 919-850-9504 | www.seielect.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.componet.tdk.com |
 
 Note : Indicate that you are using the MAX8513 when contacting these component suppliers.
 
@@ -170,11 +170,11 @@ The MAX8513 EV kit features a jumper (JU4) to select the  outputs'  power-up mod
 
 ## Table 1. Jumper JU3 Functions
 
-| SHUNT LOCATION          | EN/SYNC PIN                                    | EV KIT OPERATING MODE                                                         |
-|-------------------------|------------------------------------------------|-------------------------------------------------------------------------------|
-| None                    | Connected to R22                               | Enabled mode: 1.4MHz set by resistor R7                                       |
-| Installed (high or low) | Connected to GND                               | Shutdown mode: VOUT1, VOUT2, VOUT3 = Disabled                                 |
-| None                    | Connected to an external TTL/CMOS clock source | Enabled and synchronization mode: synchronized to an external clock frequency |
+| SHUNT LOCATION | EN/SYNC PIN | EV KIT OPERATING MODE |
+| - | - | - |
+| None | Connected to R22 | Enabled mode: 1.4MHz set by resistor R7 |
+| Installed (high or low) | Connected to GND | Shutdown mode: VOUT1, VOUT2, VOUT3 = Disabled |
+| None | Connected to an external TTL/CMOS clock source | Enabled and synchronization mode: synchronized to an external clock frequency |
 
 The EV kit circuit also includes soft-start and a configurable input power-fail circuit. Resistors R10 and R11 can be replaced to evaluate other input power-fail voltages. Lastly, open-drain outputs with pullup resistors to the 3.3V main output are available for the MAX8513 POR and PFO pins of the MAX8513. These output signals are available on the EV kit's POR and PFO pads.
 
@@ -202,10 +202,10 @@ The MAX8513 EV kit features two modes for powering up the outputs: an output tra
 
 ## Table 2. Jumper JU4 Function
 
-| SHUNT LOCATION   | SEQ PIN                     | MAX8513 OUTPUTS              |
-|------------------|-----------------------------|------------------------------|
-| 1 and 2          | Connected to MAX8513 VL pin | Output tracking mode         |
-| 2 and 3          | Connected to GND            | Output stagger sequence mode |
+| SHUNT LOCATION | SEQ PIN | MAX8513 OUTPUTS |
+| - | - | - |
+| 1 and 2 | Connected to MAX8513 VL pin | Output tracking mode |
+| 2 and 3 | Connected to GND | Output stagger sequence mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -217,10 +217,10 @@ The MAX8513 EV kit features two methods of providing the VOUT2 linear pass MOSFE
 
 Table 3. Jumper JU5 Function
 
-| PC TRACE SHORT    | SUP2 PIN                    | SUP2 SOURCE                                            |
-|-------------------|-----------------------------|--------------------------------------------------------|
-| Shorted (default) | Connected to MAX8513 IN pin | VIN supply's voltage to the SUP2 pin through R23       |
-| Cut Open          | Connected to SUP2 pad       | External voltage source connected to SUP2 pad and PGND |
+| PC TRACE SHORT | SUP2 PIN | SUP2 SOURCE |
+| - | - | - |
+| Shorted (default) | Connected to MAX8513 IN pin | VIN supply's voltage to the SUP2 pin through R23 |
+| Cut Open | Connected to SUP2 pad | External voltage source connected to SUP2 pad and PGND |
 
 ## Evaluating Other Output Voltages
 

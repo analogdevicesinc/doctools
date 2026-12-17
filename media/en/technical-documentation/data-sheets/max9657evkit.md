@@ -5,11 +5,11 @@ The MAX9657 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The MAX9657 EV kit can also be used to evaluate the MAX9658, which is similar to the MAX9657 except that it has  integrated  lowpass  filters.  To  evaluate  the MAX9658, request a free sample with the MAX9657 EV kit and replace U1 with the pin-compatible MAX9658 IC.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1-C5         |     5 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K Murata GRM188R71C104K    |
-| C6            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG |
-| C7-C10        |     0 | Not installed, aluminum electrolytic capacitors (10mm x 7.7mm)                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5 | 5 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K Murata GRM188R71C104K |
+| C6 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M Taiyo Yuden JMK212BJ106MG |
+| C7-C10 | 0 | Not installed, aluminum electrolytic capacitors (10mm x 7.7mm) |
 
 <!-- image -->
 
@@ -25,30 +25,30 @@ The MAX9657 EV kit can also be used to evaluate the MAX9658, which is similar to
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9657EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                        |
-|--------------------------------|-------|--------------------------------------------------------------------|
-| INPUT0-INPUT3, OUTPUT0-OUTPUT3 |     8 | 75 Ω BNC PCB-mount connectors                                      |
-| JU1                            |     1 | 3-pin header Sullins PEC36SAAN or equivalent Digi-Key S1012E-36-ND |
-| R1-R8                          |     8 | 75 Ω ±1% resistors (0603)                                          |
-| U1                             |     1 | Quad video amplifier (16 QSOP) Maxim MAX9657AEE+                   |
-| -                              |     1 | Shunt (JU1)                                                        |
-| -                              |     1 | PCB: MAX9657 Evaluation Kit+                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| INPUT0-INPUT3, OUTPUT0-OUTPUT3 | 8 | 75 Ω BNC PCB-mount connectors |
+| JU1 | 1 | 3-pin header Sullins PEC36SAAN or equivalent Digi-Key S1012E-36-ND |
+| R1-R8 | 8 | 75 Ω ±1% resistors (0603) |
+| U1 | 1 | Quad video amplifier (16 QSOP) Maxim MAX9657AEE+ |
+| - | 1 | Shunt (JU1) |
+| - | 1 | PCB: MAX9657 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -95,10 +95,10 @@ The MAX9657 EV kit features an option to shut down all the  video  outputs  on  
 
 ## Table 1. Jumper JU1 Functions ( SHDN )
 
-| SHUNT POSITION   | SHDN PIN         | DEVICE MODE      |
-|------------------|------------------|------------------|
-| 1-2*             | Connected to VDD | Normal operation |
-| 2-3              | Connected to GND | Shutdown mode    |
+| SHUNT POSITION | SHDN PIN | DEVICE MODE |
+| - | - | - |
+| 1-2* | Connected to VDD | Normal operation |
+| 2-3 | Connected to GND | Shutdown mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

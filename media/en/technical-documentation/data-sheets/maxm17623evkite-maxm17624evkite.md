@@ -112,34 +112,34 @@ The  MAXM17623/MAXM17624  EV  kit  PCB  provides optional tantalum capacitors (C
 
 ## Table 1. EN Jumper Description (JU101, JU201)
 
-| SHUNT POSITION   | EN/UVLO PIN      | OUTPUT   |
-|------------------|------------------|----------|
-| 1-2*             | Connected to VIN | Enabled  |
-| 2-3              | Connected to GND | Disabled |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| 1-2* | Connected to VIN | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 ## Table 2. MODE Jumper Description (JU102, JU202)
 
-| SHUNT POSITION   | MODE/SYNC PIN    | MODE                                          |
-|------------------|------------------|-----------------------------------------------|
-| 1-2              | Connected to GND | Operates in PWM Mode in all load conditions   |
-| Not installed*   | Unconnected      | Operates in PFM Mode in light load conditions |
+| SHUNT POSITION | MODE/SYNC PIN | MODE |
+| - | - | - |
+| 1-2 | Connected to GND | Operates in PWM Mode in all load conditions |
+| Not installed* | Unconnected | Operates in PFM Mode in light load conditions |
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Murata Americas | www.murata.com    |
-| TDK Corp.       | www.tdk.com       |
-| Kemet           | www.kemet.com     |
-| Vishay          | www.vishay.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| TDK Corp. | www.tdk.com |
+| Kemet | www.kemet.com |
+| Vishay | www.vishay.com |
 | Panasonic Corp. | www.panasonic.com |
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
-| MAXM17623EVKITE# | EVKit  |
-| MAXM17624EVKITE# | EVkit  |
+| PART | TYPE |
+| - | - |
+| MAXM17623EVKITE# | EVKit |
+| MAXM17624EVKITE# | EVkit |
 
 # Denotes RoHS compliance.
 
@@ -251,37 +251,37 @@ Peak (Horizontal)
 
 ## MAXM17623 EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATOR       | DESCRIPTION                                              | MANUFACTURER PART NUMBER   |
-|--------|-------|------------------|----------------------------------------------------------|----------------------------|
-|      1 |     3 | C101, C106, C109 | 0.1μF±10%, 10V, X7R, Ceramic Capacitor (0402)            | TDK C1005X7R1C104K050BC    |
-|      2 |     1 | C104             | 47μF±20%, 8V, Tantalum Capacitor (3528)                  | Kemet T520B476M008ATE035   |
-|      3 |     1 | C105             | 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603)            | Murata GRM188R71A225KE15   |
-|      4 |     1 | C107             | 220pF±10%, 50V, X7R, Ceramic Capacitor (0402)            | Murata GRM155R71H221KA01   |
-|      5 |     1 | C108             | 22μF±10%, 6.3V, X7R, Ceramic Capacitor (0805)            | Murata GRM21BZ70J226ME44   |
-|      6 |     1 | R101             | 100kΩ±1%, Resistor (0402)                                | Panasonic ERJ-2RKF1003     |
-|      7 |     1 | R102             | 33.2kΩ±1%, Resistor (0402)                               | Vishay CRCW04023322FK      |
-|      8 |     1 | R103             | 37.4kΩ±1%, Resistor (0402)                               | Vishay CRCW040237K4FK      |
-|      9 |     1 | U101             | MAXM17623 10pin u-SLIC Power Module                      | Maxim MAXM17623AMB+        |
-|     10 |     1 | C102             | OPTIONAL: 0.47μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A474KA61   |
-|     11 |     1 | C103             | OPTIONAL: 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603)  | Murata GRM188R71A225KE15   |
-|     12 |     1 | L101             | OPTIONAL: 2.2µH±20%, 1.7A Shielded Wirewound Inductor    | Murata DFE201610E-2R2M     |
+| ITEM | QTY | DESIGNATOR | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 3 | C101, C106, C109 | 0.1μF±10%, 10V, X7R, Ceramic Capacitor (0402) | TDK C1005X7R1C104K050BC |
+| 2 | 1 | C104 | 47μF±20%, 8V, Tantalum Capacitor (3528) | Kemet T520B476M008ATE035 |
+| 3 | 1 | C105 | 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A225KE15 |
+| 4 | 1 | C107 | 220pF±10%, 50V, X7R, Ceramic Capacitor (0402) | Murata GRM155R71H221KA01 |
+| 5 | 1 | C108 | 22μF±10%, 6.3V, X7R, Ceramic Capacitor (0805) | Murata GRM21BZ70J226ME44 |
+| 6 | 1 | R101 | 100kΩ±1%, Resistor (0402) | Panasonic ERJ-2RKF1003 |
+| 7 | 1 | R102 | 33.2kΩ±1%, Resistor (0402) | Vishay CRCW04023322FK |
+| 8 | 1 | R103 | 37.4kΩ±1%, Resistor (0402) | Vishay CRCW040237K4FK |
+| 9 | 1 | U101 | MAXM17623 10pin u-SLIC Power Module | Maxim MAXM17623AMB+ |
+| 10 | 1 | C102 | OPTIONAL: 0.47μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A474KA61 |
+| 11 | 1 | C103 | OPTIONAL: 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A225KE15 |
+| 12 | 1 | L101 | OPTIONAL: 2.2µH±20%, 1.7A Shielded Wirewound Inductor | Murata DFE201610E-2R2M |
 
 ## MAXM17624 EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATOR       | DESCRIPTION                                              | MANUFACTURER PART NUMBER   |
-|--------|-------|------------------|----------------------------------------------------------|----------------------------|
-|      1 |     3 | C201, C206, C209 | 0.1μF±10%, 10V, X7R, Ceramic Capacitor (0402)            | TDK C1005X7R1C104K050BC    |
-|      2 |     1 | C204             | 47μF±20%, 8V, Tantalum Capacitor (3528)                  | Kemet T520B476M008ATE035   |
-|      3 |     1 | C205             | 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603)            | Murata GRM188R71A225KE15   |
-|      4 |     1 | C207             | 220pF±10%, 50V, X7R, Ceramic Capacitor (0402)            | Murata GRM155R71H221KA01   |
-|      5 |     1 | C208             | 10μF±10%, 16V, X7R, Ceramic Capacitor (0805)             | Murata GRM21BZ71C106KE15   |
-|      6 |     1 | R201             | 100kΩ±1%, Resistor (0402)                                | Panasonic ERJ-2RKF1003     |
-|      7 |     1 | R202             | 118kΩ±1%, Resistor (0402)                                | Panasonic ERJ-2RKF1183     |
-|      8 |     1 | R203             | 37.4kΩ±1%, Resistor (0402)                               | Vishay CRCW040237K4FK      |
-|      9 |     1 | U201             | MAXM17624 10pin u-SLIC Power Module                      | Maxim MAXM17624AMB+        |
-|     10 |     1 | C202             | OPTIONAL: 0.47μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A474KA61   |
-|     11 |     1 | C203             | OPTIONAL: 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603)  | Murata GRM188R71A225KE15   |
-|     12 |     1 | L201             | OPTIONAL: 0.68µH±20%, 2.7A Shielded Wirewound Inductor   | Murata DFE201610E-R68M     |
+| ITEM | QTY | DESIGNATOR | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 3 | C201, C206, C209 | 0.1μF±10%, 10V, X7R, Ceramic Capacitor (0402) | TDK C1005X7R1C104K050BC |
+| 2 | 1 | C204 | 47μF±20%, 8V, Tantalum Capacitor (3528) | Kemet T520B476M008ATE035 |
+| 3 | 1 | C205 | 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A225KE15 |
+| 4 | 1 | C207 | 220pF±10%, 50V, X7R, Ceramic Capacitor (0402) | Murata GRM155R71H221KA01 |
+| 5 | 1 | C208 | 10μF±10%, 16V, X7R, Ceramic Capacitor (0805) | Murata GRM21BZ71C106KE15 |
+| 6 | 1 | R201 | 100kΩ±1%, Resistor (0402) | Panasonic ERJ-2RKF1003 |
+| 7 | 1 | R202 | 118kΩ±1%, Resistor (0402) | Panasonic ERJ-2RKF1183 |
+| 8 | 1 | R203 | 37.4kΩ±1%, Resistor (0402) | Vishay CRCW040237K4FK |
+| 9 | 1 | U201 | MAXM17624 10pin u-SLIC Power Module | Maxim MAXM17624AMB+ |
+| 10 | 1 | C202 | OPTIONAL: 0.47μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A474KA61 |
+| 11 | 1 | C203 | OPTIONAL: 2.2μF±10%, 10V, X7R, Ceramic Capacitor (0603) | Murata GRM188R71A225KE15 |
+| 12 | 1 | L201 | OPTIONAL: 0.68µH±20%, 2.7A Shielded Wirewound Inductor | Murata DFE201610E-R68M |
 
 ## MAXM17623/MAXM17624 Evaluation Kit
 
@@ -325,9 +325,9 @@ MAXM17623/MAXM17624 EV Kits PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/22 | Initial release | - |
 
 <!-- image -->
 

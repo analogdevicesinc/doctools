@@ -7,22 +7,22 @@ The MAX8633 EV kit can also evaluate the MAX8634, MAX8635, and MAX8636 dual-outp
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225K Taiyo Yuden JMK107BJ225KA |
-| C4            |     0 | Not installed, ceramic capacitor (0402)                                                        |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                                  |
-| JU4           |     0 | Not installed, 3-pin header                                                                    |
-| R1            |     1 | 100k Ω ±5% resistor (0402)                                                                     |
-| U1            |     1 | MAX8633ELA+ (8-pin µDFN 2mm x 2mm) (top mark: AAH)                                             |
-| -             |     3 | Shunts                                                                                         |
-| -             |     1 | MAX8633 EV kit PC board                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225K Taiyo Yuden JMK107BJ225KA |
+| C4 | 0 | Not installed, ceramic capacitor (0402) |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4 | 0 | Not installed, 3-pin header |
+| R1 | 1 | 100k Ω ±5% resistor (0402) |
+| U1 | 1 | MAX8633ELA+ (8-pin µDFN 2mm x 2mm) (top mark: AAH) |
+| - | 3 | Shunts |
+| - | 1 | MAX8633 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE         |
-|-------------|--------------|-----------------|
-| Murata      | 770-436-1300 | www.murata.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
 | Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
 
 Note: Indicate that you are using the MAX8633-MAX8636 when contacting these suppliers.
@@ -44,8 +44,8 @@ Note: Indicate that you are using the MAX8633-MAX8636 when contacting these supp
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE         |
-|--------------|--------------|--------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8633EVKIT | 0°C to +70°C | 8 µDFN (2mm x 2mm) |
 
 Note: To evaluate the MAX8634/MAX8635/MAX8636, request a MAX8634ELA+/MAX8635ELA+/MAX8636ELA+ free sample with the MAX8633EVKIT.
@@ -87,10 +87,10 @@ The EV kit features a shutdown mode that disables all outputs, OUT1 and OUT2. Th
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX8633 OUTPUTS   |
-|------------------|------------------|-------------------|
-| 1-2 (default)    | Connected to IN  | Enabled           |
-| 2-3              | Connected to GND | Disabled          |
+| SHUNT LOCATION | SHDN PIN | MAX8633 OUTPUTS |
+| - | - | - |
+| 1-2 (default) | Connected to IN | Enabled |
+| 2-3 | Connected to GND | Disabled |
 
 ## Output Voltage Settings
 
@@ -98,18 +98,18 @@ The MAX8633 output voltages (VOUT1 and VOUT2) are set through jumpers JU2 and JU
 
 ## Table 2. Jumper JU2 and JU3 Functions
 
-| SHUNT LOCATIONS   | SHUNT LOCATIONS   | SHUNT LOCATIONS   | SHUNT LOCATIONS   | MAX8633 OUTPUTS (V)   | MAX8633 OUTPUTS (V)   |
-|-------------------|-------------------|-------------------|-------------------|-----------------------|-----------------------|
-| JU3               | P1 PIN            | JU2               | P2 PIN            | V OUT1                | V OUT2                |
-| Not installed     | Open              | Not installed     | Open              | 2.80                  | 1.50                  |
-| Not installed     | Open              | 2-3               | GND               | 2.90                  | 1.50                  |
-| Not installed     | Open              | 1-2               | IN                | 3.00                  | 1.50                  |
-| 2-3               | GND               | Not installed     | Open              | 3.00                  | 1.60                  |
-| 2-3*              | GND               | 2-3*              | GND               | 2.80                  | 1.80                  |
-| 2-3               | GND               | 1-2               | IN                | 2.60                  | 1.85                  |
-| 1-2               | IN                | Not installed     | Open              | 2.90                  | 1.85                  |
-| 1-2               | IN                | 2-3               | GND               | 2.80                  | 2.60                  |
-| 1-2               | IN                | 1-2               | IN                | 3.00                  | 2.80                  |
+| SHUNT LOCATIONS | SHUNT LOCATIONS | SHUNT LOCATIONS | SHUNT LOCATIONS | MAX8633 OUTPUTS (V) | MAX8633 OUTPUTS (V) |
+| - | - | - | - | - | - |
+| JU3 | P1 PIN | JU2 | P2 PIN | V OUT1 | V OUT2 |
+| Not installed | Open | Not installed | Open | 2.80 | 1.50 |
+| Not installed | Open | 2-3 | GND | 2.90 | 1.50 |
+| Not installed | Open | 1-2 | IN | 3.00 | 1.50 |
+| 2-3 | GND | Not installed | Open | 3.00 | 1.60 |
+| 2-3* | GND | 2-3* | GND | 2.80 | 1.80 |
+| 2-3 | GND | 1-2 | IN | 2.60 | 1.85 |
+| 1-2 | IN | Not installed | Open | 2.90 | 1.85 |
+| 1-2 | IN | 2-3 | GND | 2.80 | 2.60 |
+| 1-2 | IN | 1-2 | IN | 3.00 | 2.80 |
 
 * Default setting.
 
@@ -125,10 +125,10 @@ To evaluate the MAX8634/MAX8635/MAX8636 LDO linear regulator, the EV kit must be
 
 ## Table 3. EV Kit Configuration
 
-| U1          | JU4           | R1            | C4                              |
-|-------------|---------------|---------------|---------------------------------|
+| U1 | JU4 | R1 | C4 |
+| - | - | - | - |
 | MAX8634ELA+ | Not installed | Not installed | 0.01µF ceramic capacitor (0402) |
-| MAX8635ELA+ | Installed     | Not installed | Not installed                   |
+| MAX8635ELA+ | Installed | Not installed | Not installed |
 | MAX8636ELA+ | Not installed | Not installed | 0.01µF ceramic capacitor (0402) |
 
 ## Shutdown Control (MAX8634/MAX8635/MAX8636)
@@ -137,11 +137,11 @@ The MAX8634, MAX8635, and MAX8636 ICs provide shutdown capabilities for disablin
 
 ## Table 4. MAX8634 Shutdown Control
 
-| JUMPER   | SHUTDOWN   | SHUNT LOCATION   | SHUNT LOCATION   |
-|----------|------------|------------------|------------------|
-|          | PIN        | 1-2              | 2-3              |
-| JU1      | SHDN1      | OUT1 enabled     | OUT1 disabled    |
-| JU2      | SHDN2      | OUT2 enabled     | OUT2 disabled    |
+| JUMPER | SHUTDOWN | SHUNT LOCATION | SHUNT LOCATION |
+| - | - | - | - |
+|  | PIN | 1-2 | 2-3 |
+| JU1 | SHDN1 | OUT1 enabled | OUT1 disabled |
+| JU2 | SHDN2 | OUT2 enabled | OUT2 disabled |
 
 <!-- image -->
 
@@ -159,18 +159,18 @@ Figure 1. MAX8634, MAX8635, and MAX8636 Schematics. The above schematics illustr
 
 ## Table 5. MAX8635 Shutdown Control
 
-| JUMPER   | SHUTDOWN   | SHUNT LOCATION   | SHUNT LOCATION   |
-|----------|------------|------------------|------------------|
-|          | PIN        | 1-2              | 2-3              |
-| JU1      | SHDN1      | OUT1 enabled     | OUT1 disabled    |
-| JU4      | SHDN2      | OUT2 enabled     | OUT2 disabled    |
+| JUMPER | SHUTDOWN | SHUNT LOCATION | SHUNT LOCATION |
+| - | - | - | - |
+|  | PIN | 1-2 | 2-3 |
+| JU1 | SHDN1 | OUT1 enabled | OUT1 disabled |
+| JU4 | SHDN2 | OUT2 enabled | OUT2 disabled |
 
 ## Table 6. MAX8636 Shutdown Control
 
-| JUMPER   | SHUTDOWN PIN   | SHUNT LOCATION     | SHUNT LOCATION      |
-|----------|----------------|--------------------|---------------------|
-| JUMPER   | SHUTDOWN PIN   | 1-2                | 2-3                 |
-| JU1      | SHDN           | OUT1, OUT2 enabled | OUT1, OUT2 disabled |
+| JUMPER | SHUTDOWN PIN | SHUNT LOCATION | SHUNT LOCATION |
+| - | - | - | - |
+| JUMPER | SHUTDOWN PIN | 1-2 | 2-3 |
+| JU1 | SHDN | OUT1, OUT2 enabled | OUT1, OUT2 disabled |
 
 ## Output Voltage Settings (MAX8634/MAX8635/MAX8636)
 
@@ -178,29 +178,29 @@ The MAX8634/MAX8635/MAX8636 output voltages (OUT1 and OUT2) are established at p
 
 ## Table 7. MAX8634 Output Voltage Settings
 
-| SHUNT LOCATION   | SHUNT LOCATION   | MAX8634 OUTPUTS (V)   | MAX8634 OUTPUTS (V)   |
-|------------------|------------------|-----------------------|-----------------------|
-| JU3              | P PIN            | OUT1                  | OUT2                  |
-| Not installed    | Open             | 2.85                  | 2.85                  |
-| 1-2              | IN               | 2.60                  | 2.60                  |
-| 2-3              | GND              | 3.00                  | 2.85                  |
+| SHUNT LOCATION | SHUNT LOCATION | MAX8634 OUTPUTS (V) | MAX8634 OUTPUTS (V) |
+| - | - | - | - |
+| JU3 | P PIN | OUT1 | OUT2 |
+| Not installed | Open | 2.85 | 2.85 |
+| 1-2 | IN | 2.60 | 2.60 |
+| 2-3 | GND | 3.00 | 2.85 |
 
 ## Table 8. MAX8635/MAX8636 Output Voltage Settings
 
 Figure 2. MAX8633 EV Kit Schematic
 
-| SHUNT LOCATIONS   | SHUNT LOCATIONS   | SHUNT LOCATIONS   | SHUNT LOCATIONS   | OUTPUTS (V)   | OUTPUTS (V)   |
-|-------------------|-------------------|-------------------|-------------------|---------------|---------------|
-| JU3               | P1 PIN            | JU2               | P2 PIN            | OUT1          | OUT2          |
-| Not installed     | Open              | Not installed     | Open              | 2.80          | 1.50          |
-| Not installed     | Open              | 2-3               | GND               | 2.90          | 1.50          |
-| Not installed     | Open              | 1-2               | IN                | 3.00          | 1.50          |
-| 2-3               | GND               | Not installed     | Open              | 2.60          | 1.80          |
-| 2-3               | GND               | 2-3               | GND               | 2.80          | 1.80          |
-| 2-3               | GND               | 1-2               | IN                | 3.00          | 2.50          |
-| 1-2               | IN                | Not installed     | Open              | 3.00          | 2.80          |
-| 1-2               | IN                | 2-3               | GND               | 2.85          | 2.85          |
-| 1-2               | IN                | 1-2               | IN                | 3.00          | 3.00          |
+| SHUNT LOCATIONS | SHUNT LOCATIONS | SHUNT LOCATIONS | SHUNT LOCATIONS | OUTPUTS (V) | OUTPUTS (V) |
+| - | - | - | - | - | - |
+| JU3 | P1 PIN | JU2 | P2 PIN | OUT1 | OUT2 |
+| Not installed | Open | Not installed | Open | 2.80 | 1.50 |
+| Not installed | Open | 2-3 | GND | 2.90 | 1.50 |
+| Not installed | Open | 1-2 | IN | 3.00 | 1.50 |
+| 2-3 | GND | Not installed | Open | 2.60 | 1.80 |
+| 2-3 | GND | 2-3 | GND | 2.80 | 1.80 |
+| 2-3 | GND | 1-2 | IN | 3.00 | 2.50 |
+| 1-2 | IN | Not installed | Open | 3.00 | 2.80 |
+| 1-2 | IN | 2-3 | GND | 2.85 | 2.85 |
+| 1-2 | IN | 1-2 | IN | 3.00 | 3.00 |
 
 <!-- image -->
 

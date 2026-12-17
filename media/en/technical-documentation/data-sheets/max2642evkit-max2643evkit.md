@@ -9,24 +9,24 @@ The MAX2642/MAX2643 EV kits are fully assembled with the MAX2642 or MAX2643 on b
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| C1            |     1 | 470pF ± 5% ceramic cap (0603) Murata GRM39X7R471K050 or Taiyo Yuden UMK107 B471KZ  |
-| C2            |     1 | 3.3pF ± 5% ceramic cap (0603) Murata GRM39COG3R3B050                               |
-| C3            |     0 | Not installed                                                                      |
-| C4, C5        |     2 | 100pF ± 5% ceramic caps (0603) Murata GRM39COG101J050 or Taiyo Yuden UMK107CH101JZ |
-| C6            |     1 | 47pF ± 5% ceramic cap (0603) Murata GRM39COG470J050 or Taiyo Yuden UMK107CH470JZ   |
-| C7            |     1 | 4.7 µ F ceramic capacitor (0805)                                                   |
-| L1            |     1 | 8.7nH inductor (0603) Coilcraft 0603CS-8N7XJBC                                     |
-| R1            |     1 | 511 Ω ± 1% resistor (0603)                                                         |
-| R2            |     1 | 33k Ω± 5%resistor (0603) (MAX2642) 10k Ω± 5%resistor (0603) (MAX2643)              |
-| R3            |     0 | Not installed                                                                      |
-| R4            |     1 | 0 Ω resistor                                                                       |
-| VCC, GND      |     2 | 2-pin headers                                                                      |
-| JU1           |     0 | Not installed                                                                      |
-| JU2           |     1 | 3-pin header                                                                       |
-| RFIN, RFOUT   |     2 | Edge-mount SMA connectors                                                          |
-| U1            |     1 | Maxim MAX2642EXT-T or MAX2643EXT-T IC (6-pin SC70)                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 470pF ± 5% ceramic cap (0603) Murata GRM39X7R471K050 or Taiyo Yuden UMK107 B471KZ |
+| C2 | 1 | 3.3pF ± 5% ceramic cap (0603) Murata GRM39COG3R3B050 |
+| C3 | 0 | Not installed |
+| C4, C5 | 2 | 100pF ± 5% ceramic caps (0603) Murata GRM39COG101J050 or Taiyo Yuden UMK107CH101JZ |
+| C6 | 1 | 47pF ± 5% ceramic cap (0603) Murata GRM39COG470J050 or Taiyo Yuden UMK107CH470JZ |
+| C7 | 1 | 4.7 µ F ceramic capacitor (0805) |
+| L1 | 1 | 8.7nH inductor (0603) Coilcraft 0603CS-8N7XJBC |
+| R1 | 1 | 511 Ω ± 1% resistor (0603) |
+| R2 | 1 | 33k Ω± 5%resistor (0603) (MAX2642) 10k Ω± 5%resistor (0603) (MAX2643) |
+| R3 | 0 | Not installed |
+| R4 | 1 | 0 Ω resistor |
+| VCC, GND | 2 | 2-pin headers |
+| JU1 | 0 | Not installed |
+| JU2 | 1 | 3-pin header |
+| RFIN, RFOUT | 2 | Edge-mount SMA connectors |
+| U1 | 1 | Maxim MAX2642EXT-T or MAX2643EXT-T IC (6-pin SC70) |
 
 ## Features
 
@@ -38,18 +38,18 @@ The MAX2642/MAX2643 EV kits are fully assembled with the MAX2642 or MAX2643 on b
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE        | IC PACKAGE   | TOP MARK   |
-|---------------|--------------------|--------------|------------|
-| MAX2642 EVKIT | -40 ° C to +85 ° C | SC70-6       | AAC        |
-| MAX2643 EVKIT | -40 ° C to +85 ° C | SC70-6       | AAD        |
+| PART | TEMP. RANGE | IC PACKAGE | TOP MARK |
+| - | - | - | - |
+| MAX2642 EVKIT | -40 ° C to +85 ° C | SC70-6 | AAC |
+| MAX2643 EVKIT | -40 ° C to +85 ° C | SC70-6 | AAD |
 
 ## Component Suppliers
 
-| SUPPLIERS          | PHONE        | FAX          | WEB                |
-|--------------------|--------------|--------------|--------------------|
-| Coilcraft          | 847-639-6400 | 847-639-1469 | www.coilcraft. com |
-| Murata Electronics | 800-831-9172 | 814-238-0490 | www.murata. com    |
-| Taiyo Yuden        | 800-348-2496 | 408-434-0375 | www. t-yuden.com   |
+| SUPPLIERS | PHONE | FAX | WEB |
+| - | - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 | www.coilcraft. com |
+| Murata Electronics | 800-831-9172 | 814-238-0490 | www.murata. com |
+| Taiyo Yuden | 800-348-2496 | 408-434-0375 | www. t-yuden.com |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

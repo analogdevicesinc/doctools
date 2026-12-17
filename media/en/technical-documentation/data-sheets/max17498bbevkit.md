@@ -9,15 +9,15 @@ The EV kit features a 500kHz fixed frequency for optimum efficiency and componen
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 25V aluminum electrolytic capacitor (4.3mm x 4.3mm) Panasonic EEE-FK1E100R |
-| C2            |     1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A225K                    |
-| C3            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K                    |
-| C4            |     1 | 270pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H271J                     |
-| C5            |     1 | 47000pF ±10%,16V X7R ceramic capacitor (0402) Murata GRM155R71C473K                   |
-| C6            |     1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K                    |
-| C7            |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 25V aluminum electrolytic capacitor (4.3mm x 4.3mm) Panasonic EEE-FK1E100R |
+| C2 | 1 | 2.2µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A225K |
+| C3 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C104K |
+| C4 | 1 | 270pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H271J |
+| C5 | 1 | 47000pF ±10%,16V X7R ceramic capacitor (0402) Murata GRM155R71C473K |
+| C6 | 1 | 2.2µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H225K |
+| C7 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM21BR71E105K |
 
 Evaluates: MAX17498B in a
 
@@ -38,20 +38,20 @@ Step-Up (Boost) Configuration
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| D1            |     1 | 40V, 1A Schottky diode (SOD123) Central Semi CMMSH1-40               |
-| L1            |     1 | 56µH, 0.75A inductor (6mm x 6mm) Coilcraft LPS6235-563ML             |
-| R1            |     1 | 43.2kΩ ±1% resistor (0402)                                           |
-| R2            |     1 | 71.5kΩ ±0.1% resistors (0402)                                        |
-| R3            |     1 | 374kΩ ±1% resistor (0402)                                            |
-| R4            |     1 | 20kΩ ±1% resistor (0402)                                             |
-| R5            |     1 | 2.37kΩ ±1% resistor (0402)                                           |
-| R6, R8        |     2 | 0Ω ±5% resistors (0402)                                              |
-| R7            |     0 | Not installed, resistor (0402)                                       |
-| R9            |     1 | 10kΩ ±5% resistor (0402)                                             |
-| U1            |     1 | Peak-current-mode, boost regulator (16 TQFN-EP*) Maxim MAX17498BATE+ |
-| -             |     1 | PCB: MAX17498BB EVALUATION KIT                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 40V, 1A Schottky diode (SOD123) Central Semi CMMSH1-40 |
+| L1 | 1 | 56µH, 0.75A inductor (6mm x 6mm) Coilcraft LPS6235-563ML |
+| R1 | 1 | 43.2kΩ ±1% resistor (0402) |
+| R2 | 1 | 71.5kΩ ±0.1% resistors (0402) |
+| R3 | 1 | 374kΩ ±1% resistor (0402) |
+| R4 | 1 | 20kΩ ±1% resistor (0402) |
+| R5 | 1 | 2.37kΩ ±1% resistor (0402) |
+| R6, R8 | 2 | 0Ω ±5% resistors (0402) |
+| R7 | 0 | Not installed, resistor (0402) |
+| R9 | 1 | 10kΩ ±5% resistor (0402) |
+| U1 | 1 | Peak-current-mode, boost regulator (16 TQFN-EP*) Maxim MAX17498BATE+ |
+| - | 1 | PCB: MAX17498BB EVALUATION KIT |
 
 * EP = Exposed pad.
 
@@ -59,12 +59,12 @@ Ordering Information appears at end of data sheet.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Central Semiconductor Corp             | 631-435-1110 | www.centralsemi.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Central Semiconductor Corp | 631-435-1110 | www.centralsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp                         | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp | 800-344-2112 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17498BATE+ when contacting these component suppliers.
 
@@ -152,8 +152,8 @@ Figure 4. MAX17498B EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17498BBEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -166,9 +166,9 @@ Step-Up	(Boost)	Con¿guration
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

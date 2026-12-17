@@ -107,11 +107,11 @@ Note: PGM0 resistor, PGM1, and PGM2 logic level are detected only one time at th
 
 Table 1. Jumpers and Rprog options
 
-| JUMPERS/Rprog   | POSSIBLE CONNECTION/VALUE      | FEATURE                    |
-|-----------------|--------------------------------|----------------------------|
-| J1              | Open, (Short 1-2), (Short 2,3) | OCP levels and DCM options |
-| J2              | Open, (Short 1-2), (Short 2,3) | OCP levels and DCM options |
-| R2              | 95.3 Ω to 115.000 Ω            | f SW and scenario settings |
+| JUMPERS/Rprog | POSSIBLE CONNECTION/VALUE | FEATURE |
+| - | - | - |
+| J1 | Open, (Short 1-2), (Short 2,3) | OCP levels and DCM options |
+| J2 | Open, (Short 1-2), (Short 2,3) | OCP levels and DCM options |
+| R2 | 95.3 Ω to 115.000 Ω | f SW and scenario settings |
 
 Note: See Table 2 , Table 3 , and Table 4 for more details.
 
@@ -131,40 +131,40 @@ The value of R2 selects the switching frequency and on of the six scenarios (A, 
 
 ## Table 2. PGM0 codes selection
 
-|   PGM0 CODES |   R(Ω) |   f SW (kHz) | Scenario   |
-|--------------|--------|--------------|------------|
-|            0 |   95.3 |          500 | A          |
-|            1 |    200 |          500 | B          |
-|            2 |    309 |          500 | C          |
-|            3 |    422 |          500 | D          |
-|            4 |    536 |          500 | E          |
-|            5 |    649 |              | F          |
-|            6 |    768 |          600 | A          |
-|            7 |    909 |          600 | B          |
-|            8 |   1050 |          600 | C          |
-|            9 |   1210 |          600 | D          |
-|           10 |   1400 |          600 | E          |
-|           11 |   1620 |          600 | F          |
-|           12 |   1870 |          750 | A          |
-|           13 |   2150 |          750 | B          |
-|           14 |   2490 |          750 | C          |
-|           15 |   2870 |          750 | D          |
-|           16 |   3740 |          750 | E          |
-|           17 |   8060 |          750 | F          |
-|           18 |  12400 |         1000 | A          |
-|           19 |  16900 |         1000 | B          |
-|           20 |  21500 |         1000 | C          |
-|           21 |  26100 |         1000 | D          |
-|           22 |  30900 |         1000 | E          |
-|           23 |  36500 |         1000 | F          |
-|           24 |  42200 |         1200 | A          |
-|           25 |  48700 |              | B          |
-|           26 |  56200 |              | C          |
-|           27 |  64900 |              | D          |
-|           28 |  75000 |              | E          |
-|           29 |  86600 |              | F          |
-|           30 | 100000 |         1500 | A          |
-|           31 | 115000 |         1500 | B          |
+| PGM0 CODES | R(Ω) | f SW (kHz) | Scenario |
+| - | - | - | - |
+| 0 | 95.3 | 500 | A |
+| 1 | 200 | 500 | B |
+| 2 | 309 | 500 | C |
+| 3 | 422 | 500 | D |
+| 4 | 536 | 500 | E |
+| 5 | 649 |  | F |
+| 6 | 768 | 600 | A |
+| 7 | 909 | 600 | B |
+| 8 | 1050 | 600 | C |
+| 9 | 1210 | 600 | D |
+| 10 | 1400 | 600 | E |
+| 11 | 1620 | 600 | F |
+| 12 | 1870 | 750 | A |
+| 13 | 2150 | 750 | B |
+| 14 | 2490 | 750 | C |
+| 15 | 2870 | 750 | D |
+| 16 | 3740 | 750 | E |
+| 17 | 8060 | 750 | F |
+| 18 | 12400 | 1000 | A |
+| 19 | 16900 | 1000 | B |
+| 20 | 21500 | 1000 | C |
+| 21 | 26100 | 1000 | D |
+| 22 | 30900 | 1000 | E |
+| 23 | 36500 | 1000 | F |
+| 24 | 42200 | 1200 | A |
+| 25 | 48700 |  | B |
+| 26 | 56200 |  | C |
+| 27 | 64900 |  | D |
+| 28 | 75000 |  | E |
+| 29 | 86600 |  | F |
+| 30 | 100000 | 1500 | A |
+| 31 | 115000 | 1500 | B |
 
 Evaluates: MAX16731
 
@@ -176,17 +176,17 @@ PGM1 and PGM2 are two selection pins tri state sensitive. These pins can be conn
 
 Table 3. PGM1 and PGM2 selection
 
-| PGM1 CONNECTION   | PGM2 CONNECTION   | DCM     |   OCP (A) |   PGM 1 AND 2 CODE |
-|-------------------|-------------------|---------|-----------|--------------------|
-| OPEN              | OPEN              | Disable |        38 |                  0 |
-| OPEN              | AGND              | Enable  |        38 |                  1 |
-| OPEN              | AVDD              | Disable |        28 |                  2 |
-| AGND              | OPEN              | Enable  |        38 |                  3 |
-| AGND              | AGND              | Disable |        38 |                  4 |
-| AGND              | AVDD              | Enable  |        38 |                  5 |
-| AVDD              | OPEN              | Disable |        28 |                  6 |
-| AVDD              | AGND              | Enable  |        28 |                  7 |
-| AVDD              | AVDD              | Disable |        33 |                  8 |
+| PGM1 CONNECTION | PGM2 CONNECTION | DCM | OCP (A) | PGM 1 AND 2 CODE |
+| - | - | - | - | - |
+| OPEN | OPEN | Disable | 38 | 0 |
+| OPEN | AGND | Enable | 38 | 1 |
+| OPEN | AVDD | Disable | 28 | 2 |
+| AGND | OPEN | Enable | 38 | 3 |
+| AGND | AGND | Disable | 38 | 4 |
+| AGND | AVDD | Enable | 38 | 5 |
+| AVDD | OPEN | Disable | 28 | 6 |
+| AVDD | AGND | Enable | 28 | 7 |
+| AVDD | AVDD | Disable | 33 | 8 |
 
 See Table 4 for the R VGA  value, that fix the gain in the con voltage control loop, according to the selected scenario.
 
@@ -198,14 +198,14 @@ So, it can assume values from 1.57 to 6.23.
 
 ## Table 4. Voltage loop gain and DEM status according to the scenario selection
 
-| SCENARIO   |   RVGA (K Ω ) | DEM STATUS   |
-|------------|---------------|--------------|
-| A          |          15.7 | Enabled      |
-| B          |          22.7 | Enabled      |
-| C          |          31.3 | Enabled      |
-| D          |          44.8 | Disabled     |
-| E          |          52.9 | Disabled     |
-| F          |          62.3 | Disabled     |
+| SCENARIO | RVGA (K Ω ) | DEM STATUS |
+| - | - | - |
+| A | 15.7 | Enabled |
+| B | 22.7 | Enabled |
+| C | 31.3 | Enabled |
+| D | 44.8 | Disabled |
+| E | 52.9 | Disabled |
+| F | 62.3 | Disabled |
 
 The voltage loop gain resistance affects the bandwidth of the voltage loop. For good stability and transient response, the equivalent voltage loop bandwidth is recommended to be set lower than 1/5th of the switching frequency.
 
@@ -235,8 +235,8 @@ Soft start
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16731EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -253,33 +253,33 @@ Bode Plot
 
 ## MAX16731 EV Kit Bill of Materials
 
-| REF DES                             |   QTY | MFG PART#                                              | MANUFACTURER                    | VALUE      | DESCRIPTION               |
-|-------------------------------------|-------|--------------------------------------------------------|---------------------------------|------------|---------------------------|
-| C1                                  |     1 | GMC10X7R475K6R3NT, CL10B475KQ8NQN, JMK107BB7475KA,     | SAMSUNG, TAIYO YUDEN, CAL- CHIP | 4,7uF/6,3v | CERAMIC CAP, SMT(0603)    |
-| C2, C20, C21, C30                   |     4 | CL31X226KAHN3N, GRM31CC81E226KE11                      | SAMSUNG, MURATA                 | 22uF/25v   | CERAMIC CAP, SMT(1206)    |
-| C3, C9, C11, C13, C16, C33-C35, C46 |     9 | GRM31CD80J107ME39                                      | MURATA                          | 100uF/6,3v | CERAMIC CAP, SMT(1206)    |
-| C4                                  |     1 | GRM155R70J104KA01                                      | MURATA                          | 0,1uF/6,3v | CERAMIC CAP, SMT(1206)    |
-| C6                                  |     1 | CL05B105KQ5NQNC, GRM155R70J105KA12                     | SAMSUNG, MURATA                 | 1uF/6,3v   | CERAMIC CAP, SMT(0402)    |
-| C10                                 |     1 | LMK105B7474KV, GRM155R71A474KE01                       | TAIYO YUDEN, MURATA             | 0,47uF/10v | CERAMIC CAP, SMT(0402)    |
-| C14                                 |     1 | TMK107B7105KA, C1608X7R1E105K080AE                     | TAIYO YUDEN, TDK                | 1uF/25v    | CERAMIC CAP, SMT(0603)    |
-| C26                                 |     1 | C0402C102K5GAC                                         | KEMET                           | 1000pF     | CERAMIC CAP, SMT(0603)    |
-| C29, C47                            |     2 | GRM155R71E104KE14, C1005X7R1E104K050BB, TMK105B7104KVH | MURATA, TDK, TAIYO YUDEN        | 0,1uF/25v  | CERAMIC CAP, SMT(0402)    |
-| C32, C36, C37, C39                  |     4 | T521X107M025ATE060                                     | KEMET                           | 100uF/25v  | TANTALUM, SMT(7343)       |
-| D1, D3                              |     2 | MBRS540T3G                                             | ON-SEMICONDUCTOR                | -          | SCHOTTKY DIODE            |
-| DS1                                 |     1 | LGL29K-G2J1-24-Z                                       | OSRAM                           | -          | GREEN LED                 |
-| J1, J4                              |     2 | PEC03SAAN                                              | SULLINS CONNECTOR               | 3 PIN      | MALE THROUGHT HOLE CONN.  |
-| J2, J3, J6, J10, J13, J19           |     6 | TSW-101-22-L-D                                         | SAMTEC                          | 2 PIN      | MALE THROUGHT HOLE HEADER |
-| J5, J8                              |     2 | 6095                                                   | KEISTONE                        | 1 PIN      | PANELMOUNT FEMALE         |
-| L1                                  |     1 | FP1008R5-R220-R                                        | EATON                           | 220nH      | FERRITE INDUCTOR          |
-| Q1                                  |     1 | BSS138                                                 | ONSEMI                          | -          | LOGIC LEVEL NMOS          |
-| R1                                  |     1 | CRCW04024R70FK                                         | VISHAY DALE                     | 4,7ohm     | RESISTOR SMT(0402)        |
-| R2                                  |     1 | CRCW040295R3FK                                         | VISHAY DALE                     | 95,3ohm    | RESISTOR SMT(0402)        |
-| R9, R13, R16                        |     3 | CRCW04023K00FK                                         | VISHAY DALE                     | 3Kohm      | RESISTOR SMT(0402)        |
-| R11                                 |     1 | RC0402JR-070RL                                         | YAGEO                           | 0ohm       | RESISTOR SMT(0402)        |
-| R14                                 |     1 | 9C04021A10R0FL                                         | YAGEO                           | 10ohm      | RESISTOR SMT(0402)        |
-| R41                                 |     1 | CRCW040220K0FK                                         | VISHAY DALE                     | 20Kohm     | RESISTOR SMT(0402)        |
-| R42                                 |     1 | RC0603FR-07100RL                                       | YAGEO                           | 100ohm     | RESISTOR SMT(0603)        |
-| R51                                 |     1 | ERJ-3EKF2100                                           | PANASONIC                       | 210ohm     | RESISTOR SMT(0603)        |
+| REF DES | QTY | MFG PART# | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| C1 | 1 | GMC10X7R475K6R3NT, CL10B475KQ8NQN, JMK107BB7475KA, | SAMSUNG, TAIYO YUDEN, CAL- CHIP | 4,7uF/6,3v | CERAMIC CAP, SMT(0603) |
+| C2, C20, C21, C30 | 4 | CL31X226KAHN3N, GRM31CC81E226KE11 | SAMSUNG, MURATA | 22uF/25v | CERAMIC CAP, SMT(1206) |
+| C3, C9, C11, C13, C16, C33-C35, C46 | 9 | GRM31CD80J107ME39 | MURATA | 100uF/6,3v | CERAMIC CAP, SMT(1206) |
+| C4 | 1 | GRM155R70J104KA01 | MURATA | 0,1uF/6,3v | CERAMIC CAP, SMT(1206) |
+| C6 | 1 | CL05B105KQ5NQNC, GRM155R70J105KA12 | SAMSUNG, MURATA | 1uF/6,3v | CERAMIC CAP, SMT(0402) |
+| C10 | 1 | LMK105B7474KV, GRM155R71A474KE01 | TAIYO YUDEN, MURATA | 0,47uF/10v | CERAMIC CAP, SMT(0402) |
+| C14 | 1 | TMK107B7105KA, C1608X7R1E105K080AE | TAIYO YUDEN, TDK | 1uF/25v | CERAMIC CAP, SMT(0603) |
+| C26 | 1 | C0402C102K5GAC | KEMET | 1000pF | CERAMIC CAP, SMT(0603) |
+| C29, C47 | 2 | GRM155R71E104KE14, C1005X7R1E104K050BB, TMK105B7104KVH | MURATA, TDK, TAIYO YUDEN | 0,1uF/25v | CERAMIC CAP, SMT(0402) |
+| C32, C36, C37, C39 | 4 | T521X107M025ATE060 | KEMET | 100uF/25v | TANTALUM, SMT(7343) |
+| D1, D3 | 2 | MBRS540T3G | ON-SEMICONDUCTOR | - | SCHOTTKY DIODE |
+| DS1 | 1 | LGL29K-G2J1-24-Z | OSRAM | - | GREEN LED |
+| J1, J4 | 2 | PEC03SAAN | SULLINS CONNECTOR | 3 PIN | MALE THROUGHT HOLE CONN. |
+| J2, J3, J6, J10, J13, J19 | 6 | TSW-101-22-L-D | SAMTEC | 2 PIN | MALE THROUGHT HOLE HEADER |
+| J5, J8 | 2 | 6095 | KEISTONE | 1 PIN | PANELMOUNT FEMALE |
+| L1 | 1 | FP1008R5-R220-R | EATON | 220nH | FERRITE INDUCTOR |
+| Q1 | 1 | BSS138 | ONSEMI | - | LOGIC LEVEL NMOS |
+| R1 | 1 | CRCW04024R70FK | VISHAY DALE | 4,7ohm | RESISTOR SMT(0402) |
+| R2 | 1 | CRCW040295R3FK | VISHAY DALE | 95,3ohm | RESISTOR SMT(0402) |
+| R9, R13, R16 | 3 | CRCW04023K00FK | VISHAY DALE | 3Kohm | RESISTOR SMT(0402) |
+| R11 | 1 | RC0402JR-070RL | YAGEO | 0ohm | RESISTOR SMT(0402) |
+| R14 | 1 | 9C04021A10R0FL | YAGEO | 10ohm | RESISTOR SMT(0402) |
+| R41 | 1 | CRCW040220K0FK | VISHAY DALE | 20Kohm | RESISTOR SMT(0402) |
+| R42 | 1 | RC0603FR-07100RL | YAGEO | 100ohm | RESISTOR SMT(0603) |
+| R51 | 1 | ERJ-3EKF2100 | PANASONIC | 210ohm | RESISTOR SMT(0603) |
 
 Analog Devices | 8
 
@@ -289,26 +289,26 @@ Evaluates: MAX16731
 
 ## Evaluates: MAX16731
 
-| ST1, ST2                       | 2   | 7808                               | KEYSTONE         | -          | SCREW TERMINAL            |
-|--------------------------------|-----|------------------------------------|------------------|------------|---------------------------|
-| SW1                            | 1   | GT21MCBE                           | C&K COMPONENS    | -          | THROUGH HOLE SWITCH       |
-| TP1, TP2, TP7, TP9, TP11       | 5   | 5011                               | KEYSTONE         | -          | TEST POINT                |
-| TP6, TP29, TP30                | 3   | 5010                               | KEYSTONE         | -          | TEST POINT                |
-| TP13, TP14                     | 2   | 5012                               | KEYSTONE         | -          | TEST POINT                |
-| U1                             | 1   | MAX16731AVX+                       | ANALOG DEVICE    | -          | POL REGULATOR (WLP45)     |
-| C5, C7, C8, C48, C50, C54, C55 | DNP | GRM31CD80J107ME39                  | MURATA           | 100uF/6,3v | CERAMIC CAP, SMT(1206)    |
-| C17                            | DNP | VJ0402A101FXJCW1BC                 | VISHAY           | 100pF      | CERAMIC CAP, SMT(0402)    |
-| C23                            | DNP | C0402C103J3RAC                     | KEMET            | 0,01uF/25v | CERAMIC CAP, SMT(0402)    |
-| C24                            | DNP | TMK107B7105KA, C1608X7R1E105K080AE | TAIYO YUDEN, TDK | 1uF/25v    | CERAMIC CAP, SMT(0603)    |
-| C27, C28                       | DNP | GRM155R71E472KA01                  | MURATA           | 4700pF/25v | CERAMIC CAP, SMT(0402)    |
-| C31, C40                       | DNP | T491X477K010AT                     | KEMET            | 470uF/10v  | TANTALUM, SMT(7343)       |
-| C41, C43, C44, C49             | DNP | T491X477K010AT                     |                  |            |                           |
-| C51, C53, C72                  | DNP | CL31X476KQHNNN                     | SAMSUNG          | 47uF/6,3v  | CERAMIC CAP, SMT(1206)    |
-| J7                             | DNP | TSW-101-22-L-D                     | SAMTEC           | 2 PIN      | MALE THROUGHT HOLE HEADER |
-| J9                             | DNP | PEC03SAAN                          | SULLINS          | 3 PIN      | MALE THROUGHT HOLE HEADER |
-| R4                             | DNP | ERJ-P08J101                        | PANASONIC        | 10ohm      | RESISTOR SMT(1206)        |
-| R17                            | DNP | CRCW04023K00FK                     | VISHAY           | 3Kohm      | RESISTOR SMT(0402)        |
-| R19                            | DNP | RC0402JR-070RL                     | YAGEO            | 0ohm       | RESISTOR SMT(0402)        |
+| ST1, ST2 | 2 | 7808 | KEYSTONE | - | SCREW TERMINAL |
+| - | - | - | - | - | - |
+| SW1 | 1 | GT21MCBE | C&K COMPONENS | - | THROUGH HOLE SWITCH |
+| TP1, TP2, TP7, TP9, TP11 | 5 | 5011 | KEYSTONE | - | TEST POINT |
+| TP6, TP29, TP30 | 3 | 5010 | KEYSTONE | - | TEST POINT |
+| TP13, TP14 | 2 | 5012 | KEYSTONE | - | TEST POINT |
+| U1 | 1 | MAX16731AVX+ | ANALOG DEVICE | - | POL REGULATOR (WLP45) |
+| C5, C7, C8, C48, C50, C54, C55 | DNP | GRM31CD80J107ME39 | MURATA | 100uF/6,3v | CERAMIC CAP, SMT(1206) |
+| C17 | DNP | VJ0402A101FXJCW1BC | VISHAY | 100pF | CERAMIC CAP, SMT(0402) |
+| C23 | DNP | C0402C103J3RAC | KEMET | 0,01uF/25v | CERAMIC CAP, SMT(0402) |
+| C24 | DNP | TMK107B7105KA, C1608X7R1E105K080AE | TAIYO YUDEN, TDK | 1uF/25v | CERAMIC CAP, SMT(0603) |
+| C27, C28 | DNP | GRM155R71E472KA01 | MURATA | 4700pF/25v | CERAMIC CAP, SMT(0402) |
+| C31, C40 | DNP | T491X477K010AT | KEMET | 470uF/10v | TANTALUM, SMT(7343) |
+| C41, C43, C44, C49 | DNP | T491X477K010AT |  |  |  |
+| C51, C53, C72 | DNP | CL31X476KQHNNN | SAMSUNG | 47uF/6,3v | CERAMIC CAP, SMT(1206) |
+| J7 | DNP | TSW-101-22-L-D | SAMTEC | 2 PIN | MALE THROUGHT HOLE HEADER |
+| J9 | DNP | PEC03SAAN | SULLINS | 3 PIN | MALE THROUGHT HOLE HEADER |
+| R4 | DNP | ERJ-P08J101 | PANASONIC | 10ohm | RESISTOR SMT(1206) |
+| R17 | DNP | CRCW04023K00FK | VISHAY | 3Kohm | RESISTOR SMT(0402) |
+| R19 | DNP | RC0402JR-070RL | YAGEO | 0ohm | RESISTOR SMT(0402) |
 
 ## MAX16731 EV Kit Schematic Diagram
 
@@ -382,9 +382,9 @@ O
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 04/22           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 04/22 | Initial release | - |
 
 <!-- image -->
 

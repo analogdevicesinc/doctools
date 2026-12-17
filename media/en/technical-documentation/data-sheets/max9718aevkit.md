@@ -9,21 +9,21 @@ The MAX9718A inputs can tolerate a DC offset level of 0.5V through (VCC - 1.2V) 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| A1            |     0 | MAX9718AEUB (10-pin µMAX)                                            |
-| A2            |     0 | MAX9718AEBL-T (9-bump UCSP)                                          |
-| C1, C2        |     2 | 0.47µF ±20%, 16V, film chip capacitors (1206) Panasonic ECPU1C474MA5 |
-| C3            |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K        |
-| C4            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M      |
-| C5            |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K      |
-| C6, C7        |     0 | Not installed, capacitors (0603)                                     |
-| R1-R4         |     4 | 10k Ω ±1% resistors (0603)                                           |
-| U1            |     1 | MAX9718AETB (10-pin TDFN)                                            |
-| JU1, JU2      |     2 | 3-pin headers                                                        |
-| JU3, JU4      |     2 | 2-pin headers                                                        |
-| None          |     4 | Shunts                                                               |
-| None          |     1 | MAX9718A PC board                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| A1 | 0 | MAX9718AEUB (10-pin µMAX) |
+| A2 | 0 | MAX9718AEBL-T (9-bump UCSP) |
+| C1, C2 | 2 | 0.47µF ±20%, 16V, film chip capacitors (1206) Panasonic ECPU1C474MA5 |
+| C3 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K |
+| C4 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C5 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
+| C6, C7 | 0 | Not installed, capacitors (0603) |
+| R1-R4 | 4 | 10k Ω ±1% resistors (0603) |
+| U1 | 1 | MAX9718AETB (10-pin TDFN) |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3, JU4 | 2 | 2-pin headers |
+| None | 4 | Shunts |
+| None | 1 | MAX9718A PC board |
 
 µMAX is a registered and UCSP is a trademark of Maxim Integrated Products, Inc.
 
@@ -55,9 +55,9 @@ Maxim Integrated Products
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX9718AEVKIT | 0°C to +70°C | 10 TDFN-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9718AEVKIT | 0°C to +70°C | 10 TDFN-EP* |
 
 ## Quick Start
 
@@ -75,10 +75,10 @@ The MAX9718A EV kit is fully assembled and tested. Follow the steps listed below
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| Panasonic  | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9718A when contacting these component suppliers.
 
@@ -96,12 +96,12 @@ The MAX9718A features a shutdown mode that reduces the MAX9718A quiescent curren
 
 Table 1. Shutdown Mode Configuration (JU1 and JU2)
 
-| JU2 SHUNT POSITION SHDM (SHUTDOWN MODE)   | JU1 SHUNT POSITION SHDN (SHUTDOWN PIN)   | EV KIT FUNCTION   |
-|-------------------------------------------|------------------------------------------|-------------------|
-| 1-2 (SHDM = high)                         | 1-2 (SHDN = high)                        | Disabled          |
-| 1-2 (SHDM = high)                         | 2-3 (SHDN = low)                         | Enabled           |
-| 2-3 (SHDM = low)                          | 1-2 (SHDN = high)                        | Enabled           |
-| 2-3 (SHDM = low)                          | 2-3 (SHDN = low)                         | Disabled          |
+| JU2 SHUNT POSITION SHDM (SHUTDOWN MODE) | JU1 SHUNT POSITION SHDN (SHUTDOWN PIN) | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 (SHDM = high) | 1-2 (SHDN = high) | Disabled |
+| 1-2 (SHDM = high) | 2-3 (SHDN = low) | Enabled |
+| 2-3 (SHDM = low) | 1-2 (SHDN = high) | Enabled |
+| 2-3 (SHDM = low) | 2-3 (SHDN = low) | Disabled |
 
 Note: The SHDM and SHDN pins can also be controlled by external sources connected to the SHDM and SHDN pads.
 
@@ -123,10 +123,10 @@ Jumpers JU3 and JU4 provide an option to bypass the input-signal coupling capaci
 
 Table 2. JU3 and JU4 Jumper Selection
 
-| SHUNT POSITION          | INPUT-SIGNAL COUPLING CAPACITORS   |
-|-------------------------|------------------------------------|
-| Not Installed (default) | In circuit                         |
-| Installed               | DC-coupled inputs                  |
+| SHUNT POSITION | INPUT-SIGNAL COUPLING CAPACITORS |
+| - | - |
+| Not Installed (default) | In circuit |
+| Installed | DC-coupled inputs |
 
 ## Evaluating the MAX9718B/MAX9718C/MAX9718D
 
@@ -138,11 +138,11 @@ The MAX9718A EV kit can also evaluate the MAX9718B, MAX9718C, and MAX9718D. To e
 
 Table 3. Component Values for Evaluating Different Versions of the MAX9718
 
-| COMPONENT   | EVALUATING MAX9718A   | EVALUATING MAX9718B   | EVALUATING MAX9718C   | EVALUATING MAX9718D   |
-|-------------|-----------------------|-----------------------|-----------------------|-----------------------|
-| U1          | MAX9718A              | MAX9718B              | MAX9718C              | MAX9718D              |
-| R1, R3      | 10k Ω                 | 0 Ω                   | 0 Ω                   | 0 Ω                   |
-| R2, R4      | 10k Ω                 | Open                  | Open                  | Open                  |
+| COMPONENT | EVALUATING MAX9718A | EVALUATING MAX9718B | EVALUATING MAX9718C | EVALUATING MAX9718D |
+| - | - | - | - | - |
+| U1 | MAX9718A | MAX9718B | MAX9718C | MAX9718D |
+| R1, R3 | 10k Ω | 0 Ω | 0 Ω | 0 Ω |
+| R2, R4 | 10k Ω | Open | Open | Open |
 
 <!-- image -->
 

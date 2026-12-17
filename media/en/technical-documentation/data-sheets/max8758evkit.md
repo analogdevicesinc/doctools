@@ -7,15 +7,15 @@ The EV kit operates from a +2.2V to +5.5V DC supply voltage. The step-up switchi
 
 The MAX8758 EV kit demonstrates low quiescent current and high efficiency for maximum battery life. Operation at 1.2MHz allows the use of tiny surfacemount components. The MAX8758 TQFN package (0.8mm maximum height) with low-profile external components allows this circuit to be less than 1.25mm high.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                       |
-|------------------|-------|-------------------------------------------------------------------|
-| C1, C2           |     2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K |
-| C3, C4, C5       |     3 | 4.7µF ±20%, 10V X5R ceramic capacitors (1206) TDK C3216X5R1A475M  |
-| C6, C10, C14-C20 |     9 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K  |
-| C7               |     0 | Not installed capacitor (0603)                                    |
-| C8               |     0 | Not installed capacitor (1206)                                    |
-| C9               |     1 | 220pF ±5%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221J    |
-| C11              |     1 | 0.22µF ±20%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C224M  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K |
+| C3, C4, C5 | 3 | 4.7µF ±20%, 10V X5R ceramic capacitors (1206) TDK C3216X5R1A475M |
+| C6, C10, C14-C20 | 9 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C7 | 0 | Not installed capacitor (0603) |
+| C8 | 0 | Not installed capacitor (1206) |
+| C9 | 1 | 220pF ±5%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221J |
+| C11 | 1 | 0.22µF ±20%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C224M |
 
 - ♦ +2.2V to +5.5V Input Range
 - ♦ Output Voltages
@@ -32,19 +32,19 @@ The MAX8758 EV kit demonstrates low quiescent current and high efficiency for ma
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE                  |
-|--------------|--------------|-----------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8758EVKIT | 0°C to +70°C | 24 TQFN (4mm x 4mm x 0.8mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| C12           |     1 | 0.033µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H333K              |
-| C13           |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223K              |
-| C21           |     1 | 150pF ±5%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H151J                 |
-| C22           |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K               |
-| C23           |     1 | 100µF ±20%, 16V aluminum electrolytic capacitor (6.3mm x 5mm) Sanyo 16MV100UAX |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12 | 1 | 0.033µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H333K |
+| C13 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223K |
+| C21 | 1 | 150pF ±5%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H151J |
+| C22 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K |
+| C23 | 1 | 100µF ±20%, 16V aluminum electrolytic capacitor (6.3mm x 5mm) Sanyo 16MV100UAX |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -54,27 +54,27 @@ Features
 
 ## MAX8758 Evaluation Kit
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                        |
-|--------------------|-------|----------------------------------------------------------------------------------------------------|
-| C24                |     1 | 47pF ±5%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H470J                                      |
-| D1                 |     1 | 1A, 30V Schottky diode (S-flat) Nihon EP10QY03 Toshiba CRS02                                       |
-| D2, D3, D4         |     3 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top mark D4) Central CMPD7000 (Top mark C5C) |
-| JU1, JU2, JU3, JU6 |     4 | 2-pin headers                                                                                      |
-| JU4, JU5           |     2 | 3-pin headers                                                                                      |
-| L1                 |     1 | 4.7µH, 1.2A power inductor Sumida CR5D11-4R7                                                       |
-| R1                 |     1 | 200k Ω ±1% resistor (0805)                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C24 | 1 | 47pF ±5%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H470J |
+| D1 | 1 | 1A, 30V Schottky diode (S-flat) Nihon EP10QY03 Toshiba CRS02 |
+| D2, D3, D4 | 3 | 200mA, 100V dual diodes (SOT23) Fairchild MMBD4148SE (Top mark D4) Central CMPD7000 (Top mark C5C) |
+| JU1, JU2, JU3, JU6 | 4 | 2-pin headers |
+| JU4, JU5 | 2 | 3-pin headers |
+| L1 | 1 | 4.7µH, 1.2A power inductor Sumida CR5D11-4R7 |
+| R1 | 1 | 200k Ω ±1% resistor (0805) |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE         | WEBSITE               |
-|-----------------------|---------------|-----------------------|
-| Central Semiconductor | 631-435-1110  | www.centralsemi.com   |
-| Fairchild             | 888-522-5372  | www.fairchildsemi.com |
-| Nihon                 | 81-33343-3411 | www.niec.co.jp        |
-| Sanyo                 | 619-661-6322  | www.sanyovideo.com    |
-| Sumida                | 847-545-6700  | www.sumida.com        |
-| TDK                   | 847-803-6100  | www.component.tdk.com |
-| Toshiba               | 949-455-2000  | www.toshiba.com/taec  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Fairchild | 888-522-5372 | www.fairchildsemi.com |
+| Nihon | 81-33343-3411 | www.niec.co.jp |
+| Sanyo | 619-661-6322 | www.sanyovideo.com |
+| Sumida | 847-545-6700 | www.sumida.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Toshiba | 949-455-2000 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX8758 when contacting these component suppliers.
 
@@ -93,19 +93,19 @@ The MAX8758 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Component List (continued)
 
-| DESIGNATION     |   QTY | DESCRIPTION                               |
-|-----------------|-------|-------------------------------------------|
-| R2              |     1 | 34k Ω ±1% resistor (0805)                 |
-| R3, R4          |     2 | 100k Ω ±1% resistors (0603)               |
-| R5              |     1 | 51.1k Ω ±1% resistor (0805)               |
-| R6              |     1 | 20k Ω ±1% resistor (0805)                 |
-| R7, R8, R9, R11 |     4 | 100k Ω ±5% resistors (0603)               |
-| R10             |     1 | 1k Ω ±5% resistor (0603)                  |
-| R12             |     0 | Not installed, shorted by PC trace (0603) |
-| R13             |     1 | 20 Ω ±5% resistor (0805)                  |
-| U1              |     1 | MAX8758ETG (24-pin TQFN 4mm x 4mm)        |
-| -               |     6 | Shunts                                    |
-| -               |     1 | MAX8758 PC board                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 34k Ω ±1% resistor (0805) |
+| R3, R4 | 2 | 100k Ω ±1% resistors (0603) |
+| R5 | 1 | 51.1k Ω ±1% resistor (0805) |
+| R6 | 1 | 20k Ω ±1% resistor (0805) |
+| R7, R8, R9, R11 | 4 | 100k Ω ±5% resistors (0603) |
+| R10 | 1 | 1k Ω ±5% resistor (0603) |
+| R12 | 0 | Not installed, shorted by PC trace (0603) |
+| R13 | 1 | 20 Ω ±5% resistor (0805) |
+| U1 | 1 | MAX8758ETG (24-pin TQFN 4mm x 4mm) |
+| - | 6 | Shunts |
+| - | 1 | MAX8758 PC board |
 
 - 2) Verify  that  there  is  a  shunt  installed  across  jumper JU2 (CTL connected to LDO).
 - 3) Verify that there are shunts installed across JU4 and JU5 pins 2 and 3.
@@ -150,10 +150,10 @@ The MAX8758 EV kit features an option to choose the step-up regulator switching 
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | FREQ PIN                    | SWITCHING FREQUENCY   |
-|------------------|-----------------------------|-----------------------|
-| None (default)   | Connected to VIN through R7 | 1.2MHz                |
-| Installed        | Connected to GND            | 640kHz                |
+| SHUNT LOCATION | FREQ PIN | SWITCHING FREQUENCY |
+| - | - | - |
+| None (default) | Connected to VIN through R7 | 1.2MHz |
+| Installed | Connected to GND | 640kHz |
 
 ## High-Voltage Switch Control (CTL and MODE)
 
@@ -161,14 +161,14 @@ The MAX8758 EV kit features an option to control the high-voltage switches betwe
 
 Table 2. On-Board, High-Voltage Switch Control Using JU2 and JU4
 
-| JU2 SHUNT LOCATION                             | JU4 SHUNT LOCATION                                   | GON OUTPUT                                                                                                                          |
-|------------------------------------------------|------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| Installed, CTL connected to LDO                | Pins 2 and 3, MODE connected to LDO                  | GON connected to SRC pin, SRC = VP                                                                                                  |
-| Not installed, CTL connected to GND through R9 | Pins 2 and 3, MODE connected to LDO                  | GON connected to DRN pin, GON is discharged through R10                                                                             |
-| Not installed, CTL driven externally           | Pins 2 and 3, MODE connected to LDO                  | GON connected to SRC when CTL is logic-high and connected to DRN when CTL is logic-low                                              |
-| Installed, CTL connected to LDO                | Pins 1 and 2, MODE connected to timing capacitor C21 | GON connected to SRC pin, SRC = VP                                                                                                  |
-| Not installed, CTL pulled to GND through R9    | Pins 1 and 2, MODE connected to timing capacitor C21 | GON connected to DRN pin and discharged through R10 after delay set by C21                                                          |
-| Not installed, CTL driven externally           | Pins 1 and 2, MODE connected to timing capacitor C21 | GON connected to SRC on rising edge of CTL; C21 begins charging on falling edge of CTL; when MODE reaches 2.5V, GON connects to DRN |
+| JU2 SHUNT LOCATION | JU4 SHUNT LOCATION | GON OUTPUT |
+| - | - | - |
+| Installed, CTL connected to LDO | Pins 2 and 3, MODE connected to LDO | GON connected to SRC pin, SRC = VP |
+| Not installed, CTL connected to GND through R9 | Pins 2 and 3, MODE connected to LDO | GON connected to DRN pin, GON is discharged through R10 |
+| Not installed, CTL driven externally | Pins 2 and 3, MODE connected to LDO | GON connected to SRC when CTL is logic-high and connected to DRN when CTL is logic-low |
+| Installed, CTL connected to LDO | Pins 1 and 2, MODE connected to timing capacitor C21 | GON connected to SRC pin, SRC = VP |
+| Not installed, CTL pulled to GND through R9 | Pins 1 and 2, MODE connected to timing capacitor C21 | GON connected to DRN pin and discharged through R10 after delay set by C21 |
+| Not installed, CTL driven externally | Pins 1 and 2, MODE connected to timing capacitor C21 | GON connected to SRC on rising edge of CTL; C21 begins charging on falling edge of CTL; when MODE reaches 2.5V, GON connects to DRN |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -182,10 +182,10 @@ The MAX8758 EV kit incorporates JU3 to control the SHDN pin. Table 3 lists the J
 
 ## Table 3. Jumper JU3 Functions
 
-| SHUNT LOCATION          | SHDN PIN                    | EV KIT OUTPUT   |
-|-------------------------|-----------------------------|-----------------|
-| Not installed (default) | Connected to VIN through R8 | Enabled         |
-| Installed               | Connected to GND            | Disabled        |
+| SHUNT LOCATION | SHDN PIN | EV KIT OUTPUT |
+| - | - | - |
+| Not installed (default) | Connected to VIN through R8 | Enabled |
+| Installed | Connected to GND | Disabled |
 
 ## Connecting DRN
 
@@ -193,10 +193,10 @@ The MAX8758 EV kit provides options to discharge DRN through R10 either to VMAIN
 
 ## Table 4. Jumper JU5 Functions
 
-| SHUNT LOCATION         | DRN PIN                        | GON OUTPUT                                                      |
-|------------------------|--------------------------------|-----------------------------------------------------------------|
+| SHUNT LOCATION | DRN PIN | GON OUTPUT |
+| - | - | - |
 | Pins 1 and 2 (default) | Connected to VMAIN through R10 | GON is discharged through R10 to VMAIN when GON connects to DRN |
-| Pins 2 and 3           | Connected to GND through R10   | GON is discharged through R10 to GND when GON connects to DRN   |
+| Pins 2 and 3 | Connected to GND through R10 | GON is discharged through R10 to GND when GON connects to DRN |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

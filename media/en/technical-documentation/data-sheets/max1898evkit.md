@@ -5,19 +5,19 @@ The MAX1898 evaluation kit (EV kit) is a complete, fully assembled and tested si
 
 ## Selector Guide
 
-| PART NUMBER   | CHARGING VOLTAGE   | PACKAGE     |
-|---------------|--------------------|-------------|
-| MAX1898EUB42  | 4.2V               | 10-pin µMAX |
-| MAX1898EUB41  | 4.1V               | 10-pin µMAX |
+| PART NUMBER | CHARGING VOLTAGE | PACKAGE |
+| - | - | - |
+| MAX1898EUB42 | 4.2V | 10-pin µMAX |
+| MAX1898EUB41 | 4.1V | 10-pin µMAX |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF, 10%, 16V tantalum capacitor (B) AVX TPSB106K016R0800                                     |
-| C2, C3        |     2 | 0.1µF, 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT or Taiyo Yuden EMK107BJ104KA |
-| C4            |     0 | Not installed, capacitor (1206)                                                                |
-| C5            |     1 | 1.0µF, 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K                                |
-| D1            |     1 | 1A 30V Schottky diode (SOT123) Nihon EP10QY03 or Toshiba CRS02                                 |
-| D2            |     1 | Red light-emitting diode (LED)                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF, 10%, 16V tantalum capacitor (B) AVX TPSB106K016R0800 |
+| C2, C3 | 2 | 0.1µF, 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104KT or Taiyo Yuden EMK107BJ104KA |
+| C4 | 0 | Not installed, capacitor (1206) |
+| C5 | 1 | 1.0µF, 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K |
+| D1 | 1 | 1A 30V Schottky diode (SOT123) Nihon EP10QY03 or Toshiba CRS02 |
+| D2 | 1 | Red light-emitting diode (LED) |
 
 <!-- image -->
 
@@ -30,23 +30,23 @@ The MAX1898 evaluation kit (EV kit) is a complete, fully assembled and tested si
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1898EVKIT | 0 ° C to +70 ° C | 10 µMAX      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1898EVKIT | 0 ° C to +70 ° C | 10 µMAX |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| JU1, JU2, JU3 |     3 | 2-pin headers                                                  |
-| P1            |     1 | 30V 5.7A 3W P-channel power MOSFET (SOT-223) Fairchild NDT454P |
-| R1            |     1 | 1.74k Ω ±1% resistor (0603)                                    |
-| R2            |     0 | Not Installed, resistor (0805)                                 |
-| U1            |     1 | MAX1898EUB42 (10-pin µMAX)                                     |
-| None          |     3 | Shunts (JU1, JU2, JU3)                                         |
-| None          |     1 | MAX1898 PC board                                               |
-| None          |     1 | MAX1898 data sheet                                             |
-| None          |     1 | MAX1898 EV kit data sheet                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| P1 | 1 | 30V 5.7A 3W P-channel power MOSFET (SOT-223) Fairchild NDT454P |
+| R1 | 1 | 1.74k Ω ±1% resistor (0603) |
+| R2 | 0 | Not Installed, resistor (0805) |
+| U1 | 1 | MAX1898EUB42 (10-pin µMAX) |
+| None | 3 | Shunts (JU1, JU2, JU3) |
+| None | 1 | MAX1898 PC board |
+| None | 1 | MAX1898 data sheet |
+| None | 1 | MAX1898 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -56,15 +56,15 @@ The MAX1898 evaluation kit (EV kit) is a complete, fully assembled and tested si
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE         | FAX           | WEBSITE               |
-|-------------|---------------|---------------|-----------------------|
-| AVX         | 843-946-0238  | 843-626-3123  | www.avxcorp.com       |
-| Fairchild   | 888-522-5372  | 972-910-8036  | www.fairchildsemi.com |
-| Nihon       | 81-33343-3411 | 81-33342-5407 | www.niec.co.jp        |
-| Taiyo Yuden | 800-348-2496  | 847-925-0899  | www.t-yuden.com       |
-| TDK         | 847-803-6100  | 847-390-4498  | www.component.tdk.com |
-| Toshiba     | 949-455-2000  | 949-859-3963  | www.toshiba.com/taec/ |
-| Zetex       | 852-543-7100  | 852-864-7630  | www.zetex.com         |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Fairchild | 888-522-5372 | 972-910-8036 | www.fairchildsemi.com |
+| Nihon | 81-33343-3411 | 81-33342-5407 | www.niec.co.jp |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4498 | www.component.tdk.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec/ |
+| Zetex | 852-543-7100 | 852-864-7630 | www.zetex.com |
 
 Note: Please indicate you are using the MAX1898 when contacting these component suppliers.
 
@@ -115,14 +115,14 @@ A shunt on jumper 3 (JU3) enables the preset restart battery threshold of 4V by 
 
 ## Table 1.  Jumper Selection
 
-| JUMPER   | SHUNT STATE   | FUNCTION                                                                    |
-|----------|---------------|-----------------------------------------------------------------------------|
-| JU1      | None          | Charger is enabled                                                          |
-| JU1      | Installed     | Charger is disabled                                                         |
-| JU2      | None          | Charger times out after 3hrs                                                |
-| JU2      | Installed     | Timer function is disabled                                                  |
-| JU3      | None          | Automatic Restart Control is disabled                                       |
-| JU3      | Installed     | New charging cycle reinitiates automatically if the Li+ cell drops below 4V |
+| JUMPER | SHUNT STATE | FUNCTION |
+| - | - | - |
+| JU1 | None | Charger is enabled |
+| JU1 | Installed | Charger is disabled |
+| JU2 | None | Charger times out after 3hrs |
+| JU2 | Installed | Timer function is disabled |
+| JU3 | None | Automatic Restart Control is disabled |
+| JU3 | Installed | New charging cycle reinitiates automatically if the Li+ cell drops below 4V |
 
 <!-- image -->
 
@@ -136,11 +136,11 @@ To drive logic circuits, remove the red LED and install a 100k Ω resistor acro
 
 Table 2.  Table 2. LED States
 
-| LED              | CONDITION                                                                      | CHG STATE                           |
-|------------------|--------------------------------------------------------------------------------|-------------------------------------|
-| OFF              | No Li+ Battery, No Input Power, Charge Cycle Complete, or Safety Timer Expires | High Impedance                      |
-| ON               | Battery Charging                                                               | Low Impedance                       |
-| BLINKING (1.5Hz) | Fault Mode                                                                     | High-Low Impedance (50% duty cycle) |
+| LED | CONDITION | CHG STATE |
+| - | - | - |
+| OFF | No Li+ Battery, No Input Power, Charge Cycle Complete, or Safety Timer Expires | High Impedance |
+| ON | Battery Charging | Low Impedance |
+| BLINKING (1.5Hz) | Fault Mode | High-Low Impedance (50% duty cycle) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

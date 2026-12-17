@@ -71,26 +71,26 @@ Changes to Figure 1  ...........................................................
 
 Changes to RF Input Parameter, Table 3 ....................................... 4
 
-| Pin Configuration and Function Descriptions..............................5                                                                                                                                                                                         |                                                 |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------|
-| Interface Schematics .....................................................................5                                                                                                                                                                        |                                                 |
-| Typical Performance Characteristics                                                                                                                                                                                                                                | ..............................................6 |
-| Theory of Operation .........................................................................9                                                                                                                                                                     |                                                 |
-| Applications Information..............................................................                                                                                                                                                                             | 10                                              |
-| Recommended Bias Sequence During Power Up..................                                                                                                                                                                                                        | 10                                              |
-| Recommended Bias Sequence During Power Down............                                                                                                                                                                                                            | 10                                              |
-| Evaluation PCB...........................................................................                                                                                                                                                                          | 11                                              |
-| Typical Application Circuits .....................................................                                                                                                                                                                                 | 12                                              |
-| Outline Dimensions.......................................................................                                                                                                                                                                          | 13                                              |
-| Ordering Guide ..........................................................................                                                                                                                                                                          | 13                                              |
-| This Hittite Microwave product data sheet has been reformatted to the styles and standards of Analog Devices, Inc.                                                                                                                                                 |                                                 |
-| Updated Format..................................................................Universal Changes to Features Section, Figure 1, and General Description Section.................................................................................................1 |                                                 |
-| Add Thermal Resistance Section and Table 5; Renumbered Sequentially ........................................................................................4                                                                                                      |                                                 |
-| Changes to Figure 2 and Table 5......................................................5                                                                                                                                                                             |                                                 |
-| Added Theory of Operation Section ..............................................9                                                                                                                                                                                  |                                                 |
-| Added Applications Information Section ...................................                                                                                                                                                                                         | 10                                              |
-| Updated Outline Dimensions.......................................................                                                                                                                                                                                  | 13                                              |
-| Added Ordering Guide..................................................................                                                                                                                                                                             | 13                                              |
+| Pin Configuration and Function Descriptions..............................5 |  |
+| - | - |
+| Interface Schematics .....................................................................5 |  |
+| Typical Performance Characteristics | ..............................................6 |
+| Theory of Operation .........................................................................9 |  |
+| Applications Information.............................................................. | 10 |
+| Recommended Bias Sequence During Power Up.................. | 10 |
+| Recommended Bias Sequence During Power Down............ | 10 |
+| Evaluation PCB........................................................................... | 11 |
+| Typical Application Circuits ..................................................... | 12 |
+| Outline Dimensions....................................................................... | 13 |
+| Ordering Guide .......................................................................... | 13 |
+| This Hittite Microwave product data sheet has been reformatted to the styles and standards of Analog Devices, Inc. |  |
+| Updated Format..................................................................Universal Changes to Features Section, Figure 1, and General Description Section.................................................................................................1 |  |
+| Add Thermal Resistance Section and Table 5; Renumbered Sequentially ........................................................................................4 |  |
+| Changes to Figure 2 and Table 5......................................................5 |  |
+| Added Theory of Operation Section ..............................................9 |  |
+| Added Applications Information Section ................................... | 10 |
+| Updated Outline Dimensions....................................................... | 13 |
+| Added Ordering Guide.................................................................. | 13 |
 
 ## SPECIFICATIONS
 
@@ -100,19 +100,19 @@ TA = 25°C, V DD1 = V DD2 = 3.5 V , I DQ = 80 mA (V GG1 = V GG2 = open for norma
 
 Table 1.
 
-| Parameter                         |   Min |   Typ |   Max | Unit   |
-|-----------------------------------|-------|-------|-------|--------|
-| GAIN                              |  16.5 |  18.5 |       | dB     |
-| Gain Variation over Temperature   |       | 0.012 |       | dB/°C  |
-| NOISE FIGURE 1                    |       |   1.7 |   2.2 | dB     |
-| RETURN LOSS                       |       |       |       |        |
-| Input                             |       |    12 |       | dB     |
-| Output                            |       |    12 |       | dB     |
-| OUTPUT POWER                      |       |       |       |        |
-| For 1 dB Compression (P1dB) 1     |    13 |  14.5 |       | dBm    |
-| Saturated (P SAT ) 1              |       |  16.5 |       | dBm    |
-| OUTPUTTHIRD-ORDER INTERCEPT (IP3) |    22 |    25 |       | dBm    |
-| SUPPLY CURRENT (I DQ )            |       |    80 |   110 | mA     |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| GAIN | 16.5 | 18.5 |  | dB |
+| Gain Variation over Temperature |  | 0.012 |  | dB/°C |
+| NOISE FIGURE 1 |  | 1.7 | 2.2 | dB |
+| RETURN LOSS |  |  |  |  |
+| Input |  | 12 |  | dB |
+| Output |  | 12 |  | dB |
+| OUTPUT POWER |  |  |  |  |
+| For 1 dB Compression (P1dB) 1 | 13 | 14.5 |  | dBm |
+| Saturated (P SAT ) 1 |  | 16.5 |  | dBm |
+| OUTPUTTHIRD-ORDER INTERCEPT (IP3) | 22 | 25 |  | dBm |
+| SUPPLY CURRENT (I DQ ) |  | 80 | 110 | mA |
 
 1 Board loss removed from gain, power, and noise figure measurements.
 
@@ -120,19 +120,19 @@ Table 1.
 
 Table 2.
 
-| Parameter                         |   Min |   Typ |   Max | Unit   |
-|-----------------------------------|-------|-------|-------|--------|
-| GAIN                              |    15 |    18 |       | dB     |
-| Gain Variation over Temperature   |       | 0.012 |       | dB/°C  |
-| NOISE FIGURE 1                    |       |   2.2 |   2.5 | dB     |
-| RETURN LOSS                       |       |       |       |        |
-| Input                             |       |    11 |       | dB     |
-| Output                            |       |    14 |       | dB     |
-| OUTPUT POWER                      |       |       |       |        |
-| For 1 dB Compression (P1dB) 1     |    12 |    13 |       | dBm    |
-| Saturated (P SAT ) 1              |       |  16.5 |       | dBm    |
-| OUTPUTTHIRD-ORDER INTERCEPT (IP3) |    22 |    25 |       | dBm    |
-| SUPPLY CURRENT (I DQ )            |       |    80 |   110 | mA     |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| GAIN | 15 | 18 |  | dB |
+| Gain Variation over Temperature |  | 0.012 |  | dB/°C |
+| NOISE FIGURE 1 |  | 2.2 | 2.5 | dB |
+| RETURN LOSS |  |  |  |  |
+| Input |  | 11 |  | dB |
+| Output |  | 14 |  | dB |
+| OUTPUT POWER |  |  |  |  |
+| For 1 dB Compression (P1dB) 1 | 12 | 13 |  | dBm |
+| Saturated (P SAT ) 1 |  | 16.5 |  | dBm |
+| OUTPUTTHIRD-ORDER INTERCEPT (IP3) | 22 | 25 |  | dBm |
+| SUPPLY CURRENT (I DQ ) |  | 80 | 110 | mA |
 
 1 Board loss removed from gain, power, and noise figure measurements.
 
@@ -140,19 +140,19 @@ Table 2.
 
 ## Table 3.
 
-| Parameter                                                                      | Rating               |
-|--------------------------------------------------------------------------------|----------------------|
-| Drain Bias Voltage                                                             | 4.5V                 |
-| RF Input Power                                                                 | 20dBm                |
-| Gate Bias Voltage                                                              |                      |
-| V GG1                                                                          | -2V to +0.2V         |
-| V GG2                                                                          | -2V to +0.2V         |
-| Continuous Power Dissipation, P DISS (T A = 85°C, Derate 6.9 mW/°C Above 85°C) | 0.45W                |
-| Channel Temperature                                                            | 175°C                |
-| Maximum Peak Reflow Temperature                                                | 260°C                |
-| Storage Temperature                                                            | -65°C to +85°C       |
-| Operating Temperature                                                          | -40°C to +85°C       |
-| ESD Sensitivity (Human Body Model)                                             | Class 0, Passed 150V |
+| Parameter | Rating |
+| - | - |
+| Drain Bias Voltage | 4.5V |
+| RF Input Power | 20dBm |
+| Gate Bias Voltage |  |
+| V GG1 | -2V to +0.2V |
+| V GG2 | -2V to +0.2V |
+| Continuous Power Dissipation, P DISS (T A = 85°C, Derate 6.9 mW/°C Above 85°C) | 0.45W |
+| Channel Temperature | 175°C |
+| Maximum Peak Reflow Temperature | 260°C |
+| Storage Temperature | -65°C to +85°C |
+| Operating Temperature | -40°C to +85°C |
+| ESD Sensitivity (Human Body Model) | Class 0, Passed 150V |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -162,9 +162,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 4. Thermal Resistance
 
-| PackageType 1   |   θ JC | Unit   |
-|-----------------|--------|--------|
-| HCP-16-1        |  144.8 | °C/W   |
+| PackageType 1 | θ JC | Unit |
+| - | - | - |
+| HCP-16-1 | 144.8 | °C/W |
 
 1 Thermal impedance simulated values are based on JEDEC 2s2p thermal test board. See JEDEC JESD51.
 
@@ -190,15 +190,15 @@ Figure 2. Pin Configuration
 
 Table 5. Pin Function Descriptions
 
-| Pin No.                   | Mnemonic     | Description                                                                                                                                                                                                                                                        |
-|---------------------------|--------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 4, 5, 8, 9, 12, 13, 16 | NIC          | Not Internally Connected. However, all data shown was measured with these pins connected to RF/dc ground externally.                                                                                                                                               |
-| 2, 11                     | GND          | Ground. Connect these pins to RF/dc ground. See Figure 3 for the interface schematic.                                                                                                                                                                              |
-| 3                         | RFIN         | RF Input. This pin is ac-coupled and matched to 50 Ω. See Figure 4 for the interface schematic.                                                                                                                                                                    |
-| 6, 7                      | V GG1 ,V GG2 | Optional Gate Controls for the Amplifier. If left open, the amplifier runs self biased at the standard current. Applying a negative voltage reduces the drain current. External capacitors are required (see Figure 24). See Figure 5 for the interface schematic. |
-| 10                        | RFOUT        | RF Output. This pin is ac-coupled and matched to 50 Ω. See Figure 6 for the interface schematic.                                                                                                                                                                   |
-| 14, 15                    | V DD1 ,V DD2 | Power Supply Voltages for the Amplifier. See assembly for the required external components (see Figure 23 and Figure 24). See Figure 7 for the interface schematic.                                                                                                |
-|                           | EPAD         | Exposed Pad. The package bottom has an exposed metal ground paddle that must connect to RF/dc ground.                                                                                                                                                              |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1, 4, 5, 8, 9, 12, 13, 16 | NIC | Not Internally Connected. However, all data shown was measured with these pins connected to RF/dc ground externally. |
+| 2, 11 | GND | Ground. Connect these pins to RF/dc ground. See Figure 3 for the interface schematic. |
+| 3 | RFIN | RF Input. This pin is ac-coupled and matched to 50 Ω. See Figure 4 for the interface schematic. |
+| 6, 7 | V GG1 ,V GG2 | Optional Gate Controls for the Amplifier. If left open, the amplifier runs self biased at the standard current. Applying a negative voltage reduces the drain current. External capacitors are required (see Figure 24). See Figure 5 for the interface schematic. |
+| 10 | RFOUT | RF Output. This pin is ac-coupled and matched to 50 Ω. See Figure 6 for the interface schematic. |
+| 14, 15 | V DD1 ,V DD2 | Power Supply Voltages for the Amplifier. See assembly for the required external components (see Figure 23 and Figure 24). See Figure 7 for the interface schematic. |
+|  | EPAD | Exposed Pad. The package bottom has an exposed metal ground paddle that must connect to RF/dc ground. |
 
 ## INTERFACE SCHEMATICS
 
@@ -335,15 +335,15 @@ Figure 22. Evaluation PCB (128395-1)
 
 ## Table 6. List of Materials for the Evaluation PCB
 
-| Component        | Description                                                                |
-|------------------|----------------------------------------------------------------------------|
-| J1, J2           | SMA connectors                                                             |
-| J3, J4, J6 to J8 | DC pins                                                                    |
-| C1, C4, C7, C10  | 100 pF capacitors, 0402 package                                            |
-| C2, C5, C8, C11  | 0.01 µF capacitors, 0402 package                                           |
-| C3, C6, C9, C12  | 4.7 µF tantalum capacitors                                                 |
-| U1               | HMC903LP3E amplifier                                                       |
-| PCB              | 128395-1 evaluation PCB; circuit board material: Rogers 4350 or Arlon 25FR |
+| Component | Description |
+| - | - |
+| J1, J2 | SMA connectors |
+| J3, J4, J6 to J8 | DC pins |
+| C1, C4, C7, C10 | 100 pF capacitors, 0402 package |
+| C2, C5, C8, C11 | 0.01 µF capacitors, 0402 package |
+| C3, C6, C9, C12 | 4.7 µF tantalum capacitors |
+| U1 | HMC903LP3E amplifier |
+| PCB | 128395-1 evaluation PCB; circuit board material: Rogers 4350 or Arlon 25FR |
 
 ## TYPICAL APPLICATION CIRCUITS
 
@@ -369,10 +369,10 @@ Dimensions shown in millimeters
 
 ## ORDERING GUIDE
 
-| Model 1                 | Temperature Range             | Lead Finish                 | Package Description         | Package Option    |
-|-------------------------|-------------------------------|-----------------------------|-----------------------------|-------------------|
+| Model 1 | Temperature Range | Lead Finish | Package Description | Package Option |
+| - | - | - | - | - |
 | HMC903LP3E HMC903LP3ETR | -40°C to +85°C -40°C to +85°C | 100% Matte Sn 100% Matte Sn | 16-Lead LFCSP 16-Lead LFCSP | HCP-16-1 HCP-16-1 |
-| 129798-HMC903LP3E       |                               |                             | Evaluation Board            |                   |
+| 129798-HMC903LP3E |  |  | Evaluation Board |  |
 
 <!-- image -->
 

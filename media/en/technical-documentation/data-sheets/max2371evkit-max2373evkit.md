@@ -5,16 +5,16 @@
 
 The MAX2371/MAX2373 evaluation kits (EV kits) simplify evaluation of the MAX2371/MAX2373 low-noise amplifiers  (LNAs).  They enable testing of the devices' radio frequency (RF) performance and require no additional support circuitry. The EV kits' signal inputs and outputs use SMA connectors to facilitate the connection of RF test equipment.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| C1, C3, C7    |     3 | Open                                                    |
-| C2            |     1 | 15pF ±5% capacitor Taiyo Yuden 0402_UMK105CH150JW-B     |
-| C4, C5        |     2 | 1500pF ± 10% capacitors Murata 0402_GRP155R71H152K      |
-| C6            |     1 | 6.8pF ± 0.5pF capacitor Murata 0402_GRP1555C1H6R8DZ01E  |
-| C8            |     1 | 1.0µF ± 20% capacitor Taiyo Yuden 0805_LMK212BJ105MG-B  |
-| C9            |     1 | 10nF ± 10% capacitor Murata 0402_GRP155R71C103K         |
-| C10           |     1 | 0.015µF ± 10% capacitor Taiyo Yuden 0402_EMK105B153KW-B |
-| C19           |     1 | 100nF ± 10% capacitor Murata 0402_GRP155R61A104K        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C7 | 3 | Open |
+| C2 | 1 | 15pF ±5% capacitor Taiyo Yuden 0402_UMK105CH150JW-B |
+| C4, C5 | 2 | 1500pF ± 10% capacitors Murata 0402_GRP155R71H152K |
+| C6 | 1 | 6.8pF ± 0.5pF capacitor Murata 0402_GRP1555C1H6R8DZ01E |
+| C8 | 1 | 1.0µF ± 20% capacitor Taiyo Yuden 0805_LMK212BJ105MG-B |
+| C9 | 1 | 10nF ± 10% capacitor Murata 0402_GRP155R71C103K |
+| C10 | 1 | 0.015µF ± 10% capacitor Taiyo Yuden 0402_EMK105B153KW-B |
+| C19 | 1 | 100nF ± 10% capacitor Murata 0402_GRP155R61A104K |
 
 ## Features
 
@@ -26,27 +26,27 @@ The MAX2371/MAX2373 evaluation kits (EV kits) simplify evaluation of the MAX2371
 
 ## Ordering Information
 
-| PART          | TEMP RANGE     | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2371 EVKIT | -40°C to +85°C | 12 QFN       |
-| MAX2373 EVKIT | -40°C to +85°C | 12 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2371 EVKIT | -40°C to +85°C | 12 QFN |
+| MAX2373 EVKIT | -40°C to +85°C | 12 QFN |
 
 ## MAX2371 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                      |
-|---------------|-------|--------------------------------------------------|
-| R1            |     1 | 1.10k Ω ± 1% resistor CC0402                     |
-| R2            |     1 | 750 Ω ± 1% resistor CC0402                       |
-| R3            |     1 | 0 Ω resistor CC0402                              |
-| L1            |     1 | Open                                             |
-| L2            |     1 | 56nH inductor Coilcraft 1008CS-560XJBC           |
-| L4            |     1 | 33nH ± 5% inductor Murata 0603_LQG18HN33NJ00     |
-| L5            |     1 | 120nH ± 5% inductor Coilcraft 1008CS-121XJBB     |
-| U1            |     1 | MAX2371EGC Maxim MAX2371EGC                      |
-| J1, J2, J3    |     3 | 1 ✕ 3-pin headers Digi-Key S1012-36-ND           |
-| J4            |     1 | 1 ✕ 6-pin header Digi-Key S1012-36-ND            |
-| J5, J6        |     2 | 1 ✕ 2-pin headers Digi-Key S1012-36-ND           |
-| P1, P2        |     2 | SMA connectors (edge mount) Johnson 142-0701-801 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 1.10k Ω ± 1% resistor CC0402 |
+| R2 | 1 | 750 Ω ± 1% resistor CC0402 |
+| R3 | 1 | 0 Ω resistor CC0402 |
+| L1 | 1 | Open |
+| L2 | 1 | 56nH inductor Coilcraft 1008CS-560XJBC |
+| L4 | 1 | 33nH ± 5% inductor Murata 0603_LQG18HN33NJ00 |
+| L5 | 1 | 120nH ± 5% inductor Coilcraft 1008CS-121XJBB |
+| U1 | 1 | MAX2371EGC Maxim MAX2371EGC |
+| J1, J2, J3 | 3 | 1 ✕ 3-pin headers Digi-Key S1012-36-ND |
+| J4 | 1 | 1 ✕ 6-pin header Digi-Key S1012-36-ND |
+| J5, J6 | 2 | 1 ✕ 2-pin headers Digi-Key S1012-36-ND |
+| P1, P2 | 2 | SMA connectors (edge mount) Johnson 142-0701-801 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -56,35 +56,35 @@ The MAX2371/MAX2373 evaluation kits (EV kits) simplify evaluation of the MAX2371
 
 ## MAX2373 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| C11           |     1 | 100nF ± 10% capacitor Murata 0402_GRP155R61A104K        |
-| C12           |     1 | 0.015µF ± 10% capacitor Taiyo Yuden 0402_EMK105B153KW-B |
-| C13, C14      |     2 | 100pF ± 5% capacitors Murata 0402_GRP1555C1H101J        |
-| C15           |     1 | 1.3pF ± 0.1pF capacitor Murata 0402_GRP1555C1H1R3B      |
-| C16           |     1 | 1.0µF ± 20% capacitor Taiyo Yuden 0805_LMK212BJ105MG-B  |
-| C17           |     1 | Open                                                    |
-| C18           |     1 | 10nF ± 10% capacitor Murata 0402_GRP155R71C103K         |
-| R4            |     1 | 1.10k Ω ± 1% resistor CC0402                            |
-| R5            |     1 | 1.5k Ω ± 1% resistor CC0402                             |
-| R6            |     1 | 0 Ω resistor CC0402                                     |
-| L6            |     1 | 15nH ± 5% inductor Coilcraft 0402CS-15NXJBW             |
-| L8            |     1 | 4.7nH ± 0.2nH inductor Murata 0402_LQP15MN4N7C00        |
-| L9            |     1 | 1.8nH ± 0.3nH inductor Murata 0402_LQG15HN1N8S00        |
-| L10           |     1 | 12nH ± 5% inductor Murata 0402_LQG15HN12NJ00            |
-| U2            |     1 | MAX2373EGC Maxim MAX2373EGC                             |
-| J7, J8, J9    |     3 | 1 ✕ 3-pin headers Digi-Key S1012-36-ND                  |
-| J10           |     1 | 1 ✕ 6-pin header Digi-Key S1012-36-ND                   |
-| J11, J12      |     2 | 1 ✕ 2-pin headers Digi-Key S1012-36-ND                  |
-| P3, P4        |     2 | SMA connectors (edge mount) Johnson 142-0701-801        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 100nF ± 10% capacitor Murata 0402_GRP155R61A104K |
+| C12 | 1 | 0.015µF ± 10% capacitor Taiyo Yuden 0402_EMK105B153KW-B |
+| C13, C14 | 2 | 100pF ± 5% capacitors Murata 0402_GRP1555C1H101J |
+| C15 | 1 | 1.3pF ± 0.1pF capacitor Murata 0402_GRP1555C1H1R3B |
+| C16 | 1 | 1.0µF ± 20% capacitor Taiyo Yuden 0805_LMK212BJ105MG-B |
+| C17 | 1 | Open |
+| C18 | 1 | 10nF ± 10% capacitor Murata 0402_GRP155R71C103K |
+| R4 | 1 | 1.10k Ω ± 1% resistor CC0402 |
+| R5 | 1 | 1.5k Ω ± 1% resistor CC0402 |
+| R6 | 1 | 0 Ω resistor CC0402 |
+| L6 | 1 | 15nH ± 5% inductor Coilcraft 0402CS-15NXJBW |
+| L8 | 1 | 4.7nH ± 0.2nH inductor Murata 0402_LQP15MN4N7C00 |
+| L9 | 1 | 1.8nH ± 0.3nH inductor Murata 0402_LQG15HN1N8S00 |
+| L10 | 1 | 12nH ± 5% inductor Murata 0402_LQG15HN12NJ00 |
+| U2 | 1 | MAX2373EGC Maxim MAX2373EGC |
+| J7, J8, J9 | 3 | 1 ✕ 3-pin headers Digi-Key S1012-36-ND |
+| J10 | 1 | 1 ✕ 6-pin header Digi-Key S1012-36-ND |
+| J11, J12 | 2 | 1 ✕ 2-pin headers Digi-Key S1012-36-ND |
+| P3, P4 | 2 | SMA connectors (edge mount) Johnson 142-0701-801 |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| CoilCraft   | 847-639-6400 | 847-639-1469 |
-| Digi-Key    | 800-344-4539 | 218-681-3380 |
-| Murata      | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| CoilCraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 800-344-4539 | 218-681-3380 |
+| Murata | 770-436-1300 | 770-436-3030 |
 | Taiyo Yuden | 800-348-2496 | 847-925-0899 |
 
 Note: Please indicate that you are using the MAX2371/MAX2373 when contacting these component suppliers.

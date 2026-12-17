@@ -32,10 +32,10 @@ Applications
 
 ## Ordering Information
 
-| PART           | PIN-PACKAGE   | PKG CODE   |
-|----------------|---------------|------------|
-| MAX3349EAEBE+T | 16 UCSP       | B16-1      |
-| MAX3349EAETE** | 16 TQFN-EP*   | T1644-4    |
+| PART | PIN-PACKAGE | PKG CODE |
+| - | - | - |
+| MAX3349EAEBE+T | 16 UCSP | B16-1 |
+| MAX3349EAETE** | 16 TQFN-EP* | T1644-4 |
 
 Note: All devices specified for the -40°C to +85°C extended temperature range.
 
@@ -71,23 +71,23 @@ MP3 Players
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| (All voltages referenced to GND, unless otherwise noted.)                                                               |
-|-------------------------------------------------------------------------------------------------------------------------|
-| V UART , V L , V BUS , D+, D- ..........................................-0.3V to +6V                                    |
-| V TRM .........................................................-0.3V to (V BUS + 0.3V)                                  |
-| VP, VM, SUS, RX, TX, ENUM, RCV, OE , BD, -0.3V to (V L + 0.3V)                                                          |
-| Short Circuit Current (D+ and D-)...................................±150mA                                              |
-| Maximum Continuous Current (all other pins) .................±15mA                                                      |
-| Continuous Power Dissipation (T A = +70°C)                                                                              |
-| 16-Bump UCSP (derate 8.2mW/°C above +70°C) ....659.5mW                                                                  |
+| (All voltages referenced to GND, unless otherwise noted.) |
+| - |
+| V UART , V L , V BUS , D+, D- ..........................................-0.3V to +6V |
+| V TRM .........................................................-0.3V to (V BUS + 0.3V) |
+| VP, VM, SUS, RX, TX, ENUM, RCV, OE , BD, -0.3V to (V L + 0.3V) |
+| Short Circuit Current (D+ and D-)...................................±150mA |
+| Maximum Continuous Current (all other pins) .................±15mA |
+| Continuous Power Dissipation (T A = +70°C) |
+| 16-Bump UCSP (derate 8.2mW/°C above +70°C) ....659.5mW |
 | 16-Pin 4mm x 4mm TQFN (derate 25.0mW/°C above +70°C).............................................................2000mW |
 
-| Operating Temperature Range ...........................-40°C to +85°C            |
-|----------------------------------------------------------------------------------|
+| Operating Temperature Range ...........................-40°C to +85°C |
+| - |
 | Junction Temperature .....................................................+150°C |
-| Storage Temperature Range.............................-65°C to +150°C            |
-| Lead Temperature (soldering, 10s) .................................+300°C        |
-| Bump Temperature (soldering, reflow)............................+235°C           |
+| Storage Temperature Range.............................-65°C to +150°C |
+| Lead Temperature (soldering, 10s) .................................+300°C |
+| Bump Temperature (soldering, reflow)............................+235°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -95,28 +95,28 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VBUS = +4.0V to +5.5V, VUART = +2.7V to +3.3V, VL = +1.40V to +2.75V, TA = -40°C to +85°C, unless otherwise noted. Typical values are at VBUS = +5V, VL = +1.8V, VUART = +2.75V (UART Mode), and TA = +25°C.) (Note 1)
 
-| PARAMETER                                             | SYMBOL                                                | CONDITIONS                                                          | MIN                                                   | TYP                                                   | MAX                                                   | UNITS                                                 |
-|-------------------------------------------------------|-------------------------------------------------------|---------------------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|
-| SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L )               | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) |
-| V BUS Input Range                                     | V BUS                                                 | USB mode                                                            | 4.0                                                   |                                                       | 5.5                                                   | V                                                     |
-| V L Input Range                                       | V L                                                   |                                                                     | 1.40                                                  |                                                       | 2.75                                                  | V                                                     |
-| V UART Input Range                                    | V UART                                                | UART mode                                                           | 2.7                                                   |                                                       | 3.3                                                   | V                                                     |
-| Regulated Supply-Voltage Output                       | V TRM                                                 | Internal regulator, USB mode                                        | 3.0                                                   |                                                       | 3.6                                                   | V                                                     |
-| Operating V BUS Supply Current                        | I BUS                                                 | Full-speed transmitting/receiving at 12Mbps, CL = 50pF on D+ and D- |                                                       |                                                       | 10                                                    | mA                                                    |
-| Operating V UART Supply Current                       | I VUART                                               | UART transmitting/receiving at 921kbaud, CL = 200pF                 |                                                       |                                                       | 2.5                                                   | mA                                                    |
-| Static V UART Supply Current                          | I VUART(STATIC)                                       | UART mode                                                           |                                                       | 3.5                                                   | 5                                                     | µA                                                    |
-| Operating V L Supply Current                          | I VL                                                  | Full-speed transmitting/receiving at 12Mbps, CL = 50pF on D+ and D- |                                                       |                                                       | 6                                                     | mA                                                    |
-| Full-Speed Idle and SE0 Supply Current                | I VBUS(IDLE)                                          | Full-speed idle, V D+ > +2.7V, V D- < +0.3V                         |                                                       | 290                                                   | 400                                                   | µA                                                    |
-|                                                       | I VBUS(IDLE)                                          | SE0: V D+ < +0.3V, V D- < +0.3V                                     |                                                       | 340                                                   | 450                                                   | µA                                                    |
-| Static V L Supply Current                             | I VL(STATIC)                                          | Full-speed idle, SE0, suspend mode, or static UART mode             |                                                       | 2                                                     | 10                                                    | µA                                                    |
-| Sharing Mode V L Supply Current                       | I VL(OFF)                                             | V BUS and V UART not present                                        |                                                       | 2                                                     | 5                                                     | µA                                                    |
-| USB Suspend V BUS Supply Current                      | I VBUS(SUS)                                           | VM, VP unconnected; OE = 1, SUS = 1                                 |                                                       | 38                                                    | 65                                                    | µA                                                    |
-| V BUS DETECTION (BD)                                  | V BUS DETECTION (BD)                                  | V BUS DETECTION (BD)                                                | V BUS DETECTION (BD)                                  | V BUS DETECTION (BD)                                  | V BUS DETECTION (BD)                                  | V BUS DETECTION (BD)                                  |
-| USB Power-Supply Detection                            | V TH_VBUS                                             | V L = +1.8V                                                         | 1.8                                                   | 2.7                                                   | 3.4                                                   | V                                                     |
-| Threshold                                             | V TH_VBUS                                             | V L = +2.5V                                                         | 2.3                                                   | 3.2                                                   | 4.0                                                   | V                                                     |
-| USB Power-Supply Detection Hysteresis                 | V HYS_VBUS                                            | V L = +1.8V                                                         |                                                       | 80                                                    |                                                       | mV                                                    |
-| USB Power-Supply Detection Hysteresis                 | V HYS_VBUS                                            | V L = +2.5V                                                         |                                                       | 100                                                   |                                                       | mV                                                    |
-| V L Power-Supply Detection Threshold                  | V TH_VL                                               |                                                                     |                                                       | 0.7                                                   |                                                       | V                                                     |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) | SUPPLY INPUTS/OUTPUTS (V BUS , V UART , V TRM , V L ) |
+| V BUS Input Range | V BUS | USB mode | 4.0 |  | 5.5 | V |
+| V L Input Range | V L |  | 1.40 |  | 2.75 | V |
+| V UART Input Range | V UART | UART mode | 2.7 |  | 3.3 | V |
+| Regulated Supply-Voltage Output | V TRM | Internal regulator, USB mode | 3.0 |  | 3.6 | V |
+| Operating V BUS Supply Current | I BUS | Full-speed transmitting/receiving at 12Mbps, CL = 50pF on D+ and D- |  |  | 10 | mA |
+| Operating V UART Supply Current | I VUART | UART transmitting/receiving at 921kbaud, CL = 200pF |  |  | 2.5 | mA |
+| Static V UART Supply Current | I VUART(STATIC) | UART mode |  | 3.5 | 5 | µA |
+| Operating V L Supply Current | I VL | Full-speed transmitting/receiving at 12Mbps, CL = 50pF on D+ and D- |  |  | 6 | mA |
+| Full-Speed Idle and SE0 Supply Current | I VBUS(IDLE) | Full-speed idle, V D+ > +2.7V, V D- < +0.3V |  | 290 | 400 | µA |
+|  | I VBUS(IDLE) | SE0: V D+ < +0.3V, V D- < +0.3V |  | 340 | 450 | µA |
+| Static V L Supply Current | I VL(STATIC) | Full-speed idle, SE0, suspend mode, or static UART mode |  | 2 | 10 | µA |
+| Sharing Mode V L Supply Current | I VL(OFF) | V BUS and V UART not present |  | 2 | 5 | µA |
+| USB Suspend V BUS Supply Current | I VBUS(SUS) | VM, VP unconnected; OE = 1, SUS = 1 |  | 38 | 65 | µA |
+| V BUS DETECTION (BD) | V BUS DETECTION (BD) | V BUS DETECTION (BD) | V BUS DETECTION (BD) | V BUS DETECTION (BD) | V BUS DETECTION (BD) | V BUS DETECTION (BD) |
+| USB Power-Supply Detection | V TH_VBUS | V L = +1.8V | 1.8 | 2.7 | 3.4 | V |
+| Threshold | V TH_VBUS | V L = +2.5V | 2.3 | 3.2 | 4.0 | V |
+| USB Power-Supply Detection Hysteresis | V HYS_VBUS | V L = +1.8V |  | 80 |  | mV |
+| USB Power-Supply Detection Hysteresis | V HYS_VBUS | V L = +2.5V |  | 100 |  | mV |
+| V L Power-Supply Detection Threshold | V TH_VL |  |  | 0.7 |  | V |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -128,32 +128,32 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VBUS = +4.0V to +5.5V, VUART = +2.7V to +3.3V, VL = +1.40V to +2.75V, TA = -40°C to +85°C, unless otherwise noted. Typical values are at VBUS = +5V, VL = +1.8V, VUART = +2.75V (UART Mode), and TA = +25°C.) (Note 1)
 
-| PARAMETER                                                        | SYMBOL                                                           | CONDITIONS                                                       | MIN                                                              | TYP                                                              | MAX                                                              | UNITS                                                            |
-|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|
-| V UART Power-Supply Detection Threshold                          | V TH_UART                                                        |                                                                  | 0.4 x V L                                                        | 0.65 x V L                                                       | 0.9 x V L                                                        | V                                                                |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| V UART Power-Supply Detection Threshold | V TH_UART |  | 0.4 x V L | 0.65 x V L | 0.9 x V L | V |
 | DIGITAL INPUTS/OUTPUTS (VP, VM, RCV, SUS, OE , RX, TX, ENUM, BD) | DIGITAL INPUTS/OUTPUTS (VP, VM, RCV, SUS, OE , RX, TX, ENUM, BD) | DIGITAL INPUTS/OUTPUTS (VP, VM, RCV, SUS, OE , RX, TX, ENUM, BD) | DIGITAL INPUTS/OUTPUTS (VP, VM, RCV, SUS, OE , RX, TX, ENUM, BD) | DIGITAL INPUTS/OUTPUTS (VP, VM, RCV, SUS, OE , RX, TX, ENUM, BD) | DIGITAL INPUTS/OUTPUTS (VP, VM, RCV, SUS, OE , RX, TX, ENUM, BD) | DIGITAL INPUTS/OUTPUTS (VP, VM, RCV, SUS, OE , RX, TX, ENUM, BD) |
-| Input Voltage Low                                                | V IL                                                             |                                                                  |                                                                  |                                                                  | 0.3 x V L                                                        | V                                                                |
-| Input Voltage High                                               | V IH                                                             |                                                                  | 0.7 x V L                                                        |                                                                  |                                                                  | V                                                                |
-| Output Voltage Low                                               | V OL                                                             | I OL = +2mA, V L > 1.65V I OL = +1mA, V L < 1.65V                |                                                                  |                                                                  | 0.4                                                              | V                                                                |
-| Output Voltage High                                              | V OH                                                             | I OH = +2mA, V L > 1.65V I OH = +1mA, V L < 1.65V                | V L - 0.4                                                        |                                                                  |                                                                  | V                                                                |
-| Input Leakage Current                                            | I LKG                                                            |                                                                  | -1                                                               |                                                                  | +1                                                               | µA                                                               |
-| ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode)                       | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode)                       | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode)                       | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode)                       | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode)                       | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode)                       | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode)                       |
-| Differential Input Sensitivity                                   | V ID                                                             | &#124; V D+ - V D- &#124;                                        | 0.2                                                              |                                                                  |                                                                  | V                                                                |
-| Differential Common-Mode Voltage                                 | V CM                                                             | Includes V ID range                                              | 0.8                                                              |                                                                  | 2.5                                                              | V                                                                |
-| Single-Ended Input Low Voltage                                   | V ILSE                                                           |                                                                  |                                                                  |                                                                  | 0.8                                                              | V                                                                |
-| Single-Ended Input High Voltage                                  | V IHSE                                                           |                                                                  | 2.0                                                              |                                                                  |                                                                  | V                                                                |
-| USB Output Voltage Low                                           | V USB_OLD                                                        | R L = 1.5k Ω connected to +3.6V                                  |                                                                  |                                                                  | 0.3                                                              | V                                                                |
-| USB Output Voltage High                                          | V USB_OHD                                                        | R L = 15k Ω connected to GND                                     | 2.8                                                              |                                                                  | 3.6                                                              | V                                                                |
-| Off-State Leakage Current                                        | I LZ                                                             |                                                                  | -10                                                              |                                                                  | +10                                                              | µA                                                               |
-| Driver Output Impedance                                          | Z DRV                                                            | Steady-state drive                                               | 29.0                                                             | 38                                                               | 43.5                                                             | Ω                                                                |
-| Transceiver Capacitance                                          | CIND                                                             | Measured from D+/D- to GND                                       |                                                                  | 20                                                               |                                                                  | pF                                                               |
-| Input Impedance                                                  | Z IN                                                             | Driver off                                                       | 0.9                                                              | 1.3                                                              | 2.0                                                              | M Ω                                                              |
-| D+ Internal Pullup Resistor                                      | R PU                                                             | ENUM = 1                                                         | 1425                                                             | 1500                                                             | 1575                                                             | Ω                                                                |
-| ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode)                      | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode)                      | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode)                      | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode)                      | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode)                      | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode)                      | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode)                      |
-| Input Voltage High                                               | V UART_IH                                                        | UART mode, +2.70 < V UART < +2.85V                               | 2.0                                                              |                                                                  |                                                                  | V                                                                |
-| Input Voltage Low                                                | V UART_IL                                                        | UART mode, +2.70V < V UART < +2.85V                              |                                                                  |                                                                  | 0.8                                                              | V                                                                |
-| Output Voltage High                                              | V UART_OH                                                        | UART mode, +2.70V < V UART < +2.85V I UART_OH = -2mA             | 2.2                                                              |                                                                  |                                                                  | V                                                                |
-| Output Voltage Low                                               | V UART_OL                                                        | UART mode, +2.70V < V UART < +2.85V I UART_OL = +2mA             |                                                                  |                                                                  | 0.4                                                              | V                                                                |
+| Input Voltage Low | V IL |  |  |  | 0.3 x V L | V |
+| Input Voltage High | V IH |  | 0.7 x V L |  |  | V |
+| Output Voltage Low | V OL | I OL = +2mA, V L > 1.65V I OL = +1mA, V L < 1.65V |  |  | 0.4 | V |
+| Output Voltage High | V OH | I OH = +2mA, V L > 1.65V I OH = +1mA, V L < 1.65V | V L - 0.4 |  |  | V |
+| Input Leakage Current | I LKG |  | -1 |  | +1 | µA |
+| ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in USB Mode) |
+| Differential Input Sensitivity | V ID | &#124; V D+ - V D- &#124; | 0.2 |  |  | V |
+| Differential Common-Mode Voltage | V CM | Includes V ID range | 0.8 |  | 2.5 | V |
+| Single-Ended Input Low Voltage | V ILSE |  |  |  | 0.8 | V |
+| Single-Ended Input High Voltage | V IHSE |  | 2.0 |  |  | V |
+| USB Output Voltage Low | V USB_OLD | R L = 1.5k Ω connected to +3.6V |  |  | 0.3 | V |
+| USB Output Voltage High | V USB_OHD | R L = 15k Ω connected to GND | 2.8 |  | 3.6 | V |
+| Off-State Leakage Current | I LZ |  | -10 |  | +10 | µA |
+| Driver Output Impedance | Z DRV | Steady-state drive | 29.0 | 38 | 43.5 | Ω |
+| Transceiver Capacitance | CIND | Measured from D+/D- to GND |  | 20 |  | pF |
+| Input Impedance | Z IN | Driver off | 0.9 | 1.3 | 2.0 | M Ω |
+| D+ Internal Pullup Resistor | R PU | ENUM = 1 | 1425 | 1500 | 1575 | Ω |
+| ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode) | ANALOG INPUTS/OUTPUTS (D+, D- in UART Mode) |
+| Input Voltage High | V UART_IH | UART mode, +2.70 < V UART < +2.85V | 2.0 |  |  | V |
+| Input Voltage Low | V UART_IL | UART mode, +2.70V < V UART < +2.85V |  |  | 0.8 | V |
+| Output Voltage High | V UART_OH | UART mode, +2.70V < V UART < +2.85V I UART_OH = -2mA | 2.2 |  |  | V |
+| Output Voltage Low | V UART_OL | UART mode, +2.70V < V UART < +2.85V I UART_OL = +2mA |  |  | 0.4 | V |
 
 <!-- image -->
 
@@ -165,41 +165,41 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VBUS = +4.0V to +5.5V, VUART = +2.7V to +3.3V, VL = +1.40V to +2.75V, TA = -40°C to +85°C, unless otherwise noted. Typical values are at VBUS = +5V, VL = +1.8V, VUART = +2.75V (UART Mode), and TA = +25°C.) (Note 1)
 
-| PARAMETER                       | SYMBOL                  | CONDITIONS              | TYP                     | MAX                     | UNITS                   |                         |
-|---------------------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|-------------------------|
-| ESD PROTECTION (D+, D-)         | ESD PROTECTION (D+, D-) | ESD PROTECTION (D+, D-) | ESD PROTECTION (D+, D-) | ESD PROTECTION (D+, D-) | ESD PROTECTION (D+, D-) | ESD PROTECTION (D+, D-) |
-| Human Body Model                |                         | (Figures 9 and 10)      | ±15                     |                         | kV                      |                         |
-| IEC 61000-4-2 Air-Gap Discharge |                         |                         | ±8                      |                         | kV                      |                         |
-| IEC 61000-4-2 Contact Discharge |                         |                         | ±8                      |                         | kV                      |                         |
+| PARAMETER | SYMBOL | CONDITIONS | TYP | MAX | UNITS |  |
+| - | - | - | - | - | - | - |
+| ESD PROTECTION (D+, D-) | ESD PROTECTION (D+, D-) | ESD PROTECTION (D+, D-) | ESD PROTECTION (D+, D-) | ESD PROTECTION (D+, D-) | ESD PROTECTION (D+, D-) | ESD PROTECTION (D+, D-) |
+| Human Body Model |  | (Figures 9 and 10) | ±15 |  | kV |  |
+| IEC 61000-4-2 Air-Gap Discharge |  |  | ±8 |  | kV |  |
+| IEC 61000-4-2 Contact Discharge |  |  | ±8 |  | kV |  |
 
 ## TIMING CHARACTERISTICS
 
 (VBUS = +4.0V to +5.5V, VUART = +2.7V to +3.3V, VL = +1.4V to +2.75V, TA = -40°C to +85°C, unless otherwise noted. Typical values are at VBUS = +5V, VL = +1.8V, VUART = +2.75V (UART Mode), and TA = +25°C.) (Note 1)
 
-| PARAMETER                                 | SYMBOL                                    | CONDITIONS                                                                | MIN                                       | TYP                                       | MAX                                       | UNITS                                     |
-|-------------------------------------------|-------------------------------------------|---------------------------------------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|
-| USB DRIVER CHARACTERISTICS (C L = 50pF)   | USB DRIVER CHARACTERISTICS (C L = 50pF)   | USB DRIVER CHARACTERISTICS (C L = 50pF)                                   | USB DRIVER CHARACTERISTICS (C L = 50pF)   | USB DRIVER CHARACTERISTICS (C L = 50pF)   | USB DRIVER CHARACTERISTICS (C L = 50pF)   | USB DRIVER CHARACTERISTICS (C L = 50pF)   |
-| Rise Time                                 | t FR                                      | 10% to 90% of &#124; V USB_OHD - V USB_OLD &#124; (Figures 1 and 7)       | 4                                         |                                           | 20                                        | ns                                        |
-| Fall Time                                 | t FF                                      | 90% to 10% of &#124; V USB_OHD - V USB_OLD &#124; (Figures 1 and 7)       | 4                                         |                                           | 20                                        | ns                                        |
-| Rise/Fall Time Matching                   | t FR /t FF                                | Excluding the first transition from idle state (Note 2) (Figures 1 and 7) | 90                                        |                                           | 110                                       | %                                         |
-| Output Signal Crossover Voltage           | V CRS_F                                   | Excluding the first transition from idle state (Note 2) (Figure 2)        | 1.3                                       |                                           | 2.0                                       | V                                         |
-| Driver Propagation Delay                  | t PLH_DRV                                 | V L > +1.65V (Figures 2 and 7)                                            |                                           |                                           | 22.5                                      | ns                                        |
-| Driver Propagation Delay                  | t PLH_DRV                                 | +1.4V < V L < +1.65V (Figures 2 and 7)                                    |                                           |                                           | 25                                        | ns                                        |
-| Driver Propagation Delay                  | t PHL_DRV                                 | V L > +1.65V (Figures 2 and 7)                                            |                                           |                                           | 22.5                                      | ns                                        |
-| Driver Propagation Delay                  | t PHL_DRV                                 | +1.4V < V L < +1.65V (Figures 2 and 7)                                    |                                           |                                           | 25                                        | ns                                        |
-| Driver Disable Delay                      | t PHZ_DRV                                 | High-to-off transition (Figures 3 and 6)                                  |                                           |                                           | 25                                        | ns                                        |
-| Driver Disable Delay                      | t PLZ_DRV                                 | Low-to-off transition (Figures 3 and 6)                                   |                                           |                                           | 25                                        | ns                                        |
-| Driver Enable Delay                       | t PZH_DRV                                 | Off-to-high transition (Figures 3 and 7)                                  |                                           |                                           | 25                                        | ns                                        |
-| Driver Enable Delay                       | t PZL_DRV                                 | Off-to-low transition (Figures 3 and 7)                                   |                                           |                                           | 25                                        | ns                                        |
-| USB RECEIVER CHARACTERISTICS (C L = 15pF) | USB RECEIVER CHARACTERISTICS (C L = 15pF) | USB RECEIVER CHARACTERISTICS (C L = 15pF)                                 | USB RECEIVER CHARACTERISTICS (C L = 15pF) | USB RECEIVER CHARACTERISTICS (C L = 15pF) | USB RECEIVER CHARACTERISTICS (C L = 15pF) | USB RECEIVER CHARACTERISTICS (C L = 15pF) |
-| Differential Receiver Propagation Delay   | t PLH_RCV                                 | V L > +1.65V (Figures 4 and 8)                                            |                                           |                                           | 25                                        | ns                                        |
-| Differential Receiver Propagation Delay   | t PLH_RCV                                 | +1.4V < V L < +1.65V (Figures 4 and 8)                                    |                                           |                                           | 30                                        | ns                                        |
-| Differential Receiver Propagation Delay   | t PHL_RCV                                 | V L > +1.65V (Figures 4 and 8)                                            |                                           |                                           | 25                                        | ns                                        |
-| Differential Receiver Propagation Delay   | t PHL_RCV                                 | 1.4V < V L < +1.65V (Figures 4 and 8)                                     |                                           |                                           | 30                                        | ns                                        |
-| Single-Ended Receiver Propagation Delay   | t PLH_SE                                  | V L > +1.65V (Figures 4 and 8)                                            |                                           |                                           | 28                                        | ns                                        |
-| Single-Ended Receiver Propagation Delay   | t PLH_SE                                  | +1.4V < V L < +1.65V (Figures 4 and 8)                                    |                                           |                                           | 35                                        | ns                                        |
-| Single-Ended Receiver Propagation Delay   | t PHL_SE                                  | V L > +1.65V (Figures 4 and 8)                                            |                                           |                                           | 28                                        | ns                                        |
-| Single-Ended Receiver Propagation Delay   | t PHL_SE                                  | +1.4V < V L < +1.65V (Figures 4 and 8)                                    |                                           |                                           | 35                                        | ns                                        |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| USB DRIVER CHARACTERISTICS (C L = 50pF) | USB DRIVER CHARACTERISTICS (C L = 50pF) | USB DRIVER CHARACTERISTICS (C L = 50pF) | USB DRIVER CHARACTERISTICS (C L = 50pF) | USB DRIVER CHARACTERISTICS (C L = 50pF) | USB DRIVER CHARACTERISTICS (C L = 50pF) | USB DRIVER CHARACTERISTICS (C L = 50pF) |
+| Rise Time | t FR | 10% to 90% of &#124; V USB_OHD - V USB_OLD &#124; (Figures 1 and 7) | 4 |  | 20 | ns |
+| Fall Time | t FF | 90% to 10% of &#124; V USB_OHD - V USB_OLD &#124; (Figures 1 and 7) | 4 |  | 20 | ns |
+| Rise/Fall Time Matching | t FR /t FF | Excluding the first transition from idle state (Note 2) (Figures 1 and 7) | 90 |  | 110 | % |
+| Output Signal Crossover Voltage | V CRS_F | Excluding the first transition from idle state (Note 2) (Figure 2) | 1.3 |  | 2.0 | V |
+| Driver Propagation Delay | t PLH_DRV | V L > +1.65V (Figures 2 and 7) |  |  | 22.5 | ns |
+| Driver Propagation Delay | t PLH_DRV | +1.4V < V L < +1.65V (Figures 2 and 7) |  |  | 25 | ns |
+| Driver Propagation Delay | t PHL_DRV | V L > +1.65V (Figures 2 and 7) |  |  | 22.5 | ns |
+| Driver Propagation Delay | t PHL_DRV | +1.4V < V L < +1.65V (Figures 2 and 7) |  |  | 25 | ns |
+| Driver Disable Delay | t PHZ_DRV | High-to-off transition (Figures 3 and 6) |  |  | 25 | ns |
+| Driver Disable Delay | t PLZ_DRV | Low-to-off transition (Figures 3 and 6) |  |  | 25 | ns |
+| Driver Enable Delay | t PZH_DRV | Off-to-high transition (Figures 3 and 7) |  |  | 25 | ns |
+| Driver Enable Delay | t PZL_DRV | Off-to-low transition (Figures 3 and 7) |  |  | 25 | ns |
+| USB RECEIVER CHARACTERISTICS (C L = 15pF) | USB RECEIVER CHARACTERISTICS (C L = 15pF) | USB RECEIVER CHARACTERISTICS (C L = 15pF) | USB RECEIVER CHARACTERISTICS (C L = 15pF) | USB RECEIVER CHARACTERISTICS (C L = 15pF) | USB RECEIVER CHARACTERISTICS (C L = 15pF) | USB RECEIVER CHARACTERISTICS (C L = 15pF) |
+| Differential Receiver Propagation Delay | t PLH_RCV | V L > +1.65V (Figures 4 and 8) |  |  | 25 | ns |
+| Differential Receiver Propagation Delay | t PLH_RCV | +1.4V < V L < +1.65V (Figures 4 and 8) |  |  | 30 | ns |
+| Differential Receiver Propagation Delay | t PHL_RCV | V L > +1.65V (Figures 4 and 8) |  |  | 25 | ns |
+| Differential Receiver Propagation Delay | t PHL_RCV | 1.4V < V L < +1.65V (Figures 4 and 8) |  |  | 30 | ns |
+| Single-Ended Receiver Propagation Delay | t PLH_SE | V L > +1.65V (Figures 4 and 8) |  |  | 28 | ns |
+| Single-Ended Receiver Propagation Delay | t PLH_SE | +1.4V < V L < +1.65V (Figures 4 and 8) |  |  | 35 | ns |
+| Single-Ended Receiver Propagation Delay | t PHL_SE | V L > +1.65V (Figures 4 and 8) |  |  | 28 | ns |
+| Single-Ended Receiver Propagation Delay | t PHL_SE | +1.4V < V L < +1.65V (Figures 4 and 8) |  |  | 35 | ns |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -211,26 +211,26 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VBUS = +4.0V to +5.5V, VUART = +2.7V to +3.3V, VL = +1.4V to +2.75V, TA = -40°C to +85°C, unless otherwise noted. Typical values are at VBUS = +5V, VL = +1.8V, VUART = +2.75V (UART Mode), and TA = +25°C.) (Note 1)
 
-| PARAMETER                                  | SYMBOL                                     | CONDITIONS                                              | TYP                                        | MAX                                        | UNITS                                      |                                            |
-|--------------------------------------------|--------------------------------------------|---------------------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| Single-Ended Receiver Disable Delay        | t PHZ_SE                                   | High-to-off transition, V L > +1.65V (Figure 5)         |                                            | 10                                         | ns                                         |                                            |
-| Single-Ended Receiver Disable Delay        |                                            | High-to-off transition, +1.4V < V L < +1.65V (Figure 5) |                                            | 12                                         | ns                                         |                                            |
-| Single-Ended Receiver Disable Delay        | t PLZ_SE                                   | Low-to-off transition, V L > +1.65V (Figure 5)          |                                            | 10                                         | ns                                         |                                            |
-| Single-Ended Receiver Disable Delay        |                                            | Low-to-off transition, +1.4V < V L < +1.65V (Figure 5)  |                                            | 12                                         | ns                                         |                                            |
-| Single-Ended Receiver Enable Delay         | t PZH_SE                                   | Off-to-high transition, V L > +1.65V (Figure 5)         |                                            | 20                                         | ns                                         |                                            |
-| Single-Ended Receiver Enable Delay         |                                            | Off-to-high transition, +1.4V < V L < +1.65 (Figure 5)  |                                            | 20                                         | ns                                         |                                            |
-| Single-Ended Receiver Enable Delay         | t PZL_SE                                   | Off-to-low transition, V L > +1.65V (Figure 5)          |                                            | 20                                         | ns                                         |                                            |
-| Single-Ended Receiver Enable Delay         |                                            | Off-to-low transition, +1.4V < V L < +1.65V (Figure 5)  |                                            | 20                                         | ns                                         |                                            |
-| UART DRIVER CHARACTERISTICS (C L = 200pF)  | UART DRIVER CHARACTERISTICS (C L = 200pF)  | UART DRIVER CHARACTERISTICS (C L = 200pF)               | UART DRIVER CHARACTERISTICS (C L = 200pF)  | UART DRIVER CHARACTERISTICS (C L = 200pF)  | UART DRIVER CHARACTERISTICS (C L = 200pF)  | UART DRIVER CHARACTERISTICS (C L = 200pF)  |
-| Rise Time (D-)                             | t FR_TUART                                 | 10% to 90% of &#124; V OHD - V OLD &#124; (Figure 13)   | 60                                         | 200                                        | ns                                         |                                            |
-| Fall Time (D-)                             | t FF_TUART                                 | 90% to 10% of &#124; V OHD - V OLD &#124; (Figure 13)   | 60                                         | 200                                        | ns                                         |                                            |
-| Driver Propagation Delay                   | t PLH_TUART                                | (Figure 13)                                             | 70                                         | 200                                        | ns                                         |                                            |
-| Driver Propagation Delay                   | t PHL_TUART                                | (Figure 13)                                             | 70                                         | 200                                        | ns                                         |                                            |
-| UART RECEIVER CHARACTERISTICS (C L = 15pF) | UART RECEIVER CHARACTERISTICS (C L = 15pF) | UART RECEIVER CHARACTERISTICS (C L = 15pF)              | UART RECEIVER CHARACTERISTICS (C L = 15pF) | UART RECEIVER CHARACTERISTICS (C L = 15pF) | UART RECEIVER CHARACTERISTICS (C L = 15pF) | UART RECEIVER CHARACTERISTICS (C L = 15pF) |
-| Receiver (Rx) Propagation Delay            | t PLH_RUART                                | (Figure 14)                                             |                                            | 60                                         | ns                                         |                                            |
-| Receiver (Rx) Propagation Delay            | t PHL_RUART                                | (Figure 14)                                             |                                            | 60                                         | ns                                         |                                            |
-| Receiver (Rx) Rise/Fall Time               | t FR_RUART                                 | (Figure 14)                                             |                                            | 45                                         | ns                                         |                                            |
-| Receiver (Rx) Rise/Fall Time               | t FF_RUART                                 | (Figure 14)                                             |                                            | 45                                         | ns                                         |                                            |
+| PARAMETER | SYMBOL | CONDITIONS | TYP | MAX | UNITS |  |
+| - | - | - | - | - | - | - |
+| Single-Ended Receiver Disable Delay | t PHZ_SE | High-to-off transition, V L > +1.65V (Figure 5) |  | 10 | ns |  |
+| Single-Ended Receiver Disable Delay |  | High-to-off transition, +1.4V < V L < +1.65V (Figure 5) |  | 12 | ns |  |
+| Single-Ended Receiver Disable Delay | t PLZ_SE | Low-to-off transition, V L > +1.65V (Figure 5) |  | 10 | ns |  |
+| Single-Ended Receiver Disable Delay |  | Low-to-off transition, +1.4V < V L < +1.65V (Figure 5) |  | 12 | ns |  |
+| Single-Ended Receiver Enable Delay | t PZH_SE | Off-to-high transition, V L > +1.65V (Figure 5) |  | 20 | ns |  |
+| Single-Ended Receiver Enable Delay |  | Off-to-high transition, +1.4V < V L < +1.65 (Figure 5) |  | 20 | ns |  |
+| Single-Ended Receiver Enable Delay | t PZL_SE | Off-to-low transition, V L > +1.65V (Figure 5) |  | 20 | ns |  |
+| Single-Ended Receiver Enable Delay |  | Off-to-low transition, +1.4V < V L < +1.65V (Figure 5) |  | 20 | ns |  |
+| UART DRIVER CHARACTERISTICS (C L = 200pF) | UART DRIVER CHARACTERISTICS (C L = 200pF) | UART DRIVER CHARACTERISTICS (C L = 200pF) | UART DRIVER CHARACTERISTICS (C L = 200pF) | UART DRIVER CHARACTERISTICS (C L = 200pF) | UART DRIVER CHARACTERISTICS (C L = 200pF) | UART DRIVER CHARACTERISTICS (C L = 200pF) |
+| Rise Time (D-) | t FR_TUART | 10% to 90% of &#124; V OHD - V OLD &#124; (Figure 13) | 60 | 200 | ns |  |
+| Fall Time (D-) | t FF_TUART | 90% to 10% of &#124; V OHD - V OLD &#124; (Figure 13) | 60 | 200 | ns |  |
+| Driver Propagation Delay | t PLH_TUART | (Figure 13) | 70 | 200 | ns |  |
+| Driver Propagation Delay | t PHL_TUART | (Figure 13) | 70 | 200 | ns |  |
+| UART RECEIVER CHARACTERISTICS (C L = 15pF) | UART RECEIVER CHARACTERISTICS (C L = 15pF) | UART RECEIVER CHARACTERISTICS (C L = 15pF) | UART RECEIVER CHARACTERISTICS (C L = 15pF) | UART RECEIVER CHARACTERISTICS (C L = 15pF) | UART RECEIVER CHARACTERISTICS (C L = 15pF) | UART RECEIVER CHARACTERISTICS (C L = 15pF) |
+| Receiver (Rx) Propagation Delay | t PLH_RUART | (Figure 14) |  | 60 | ns |  |
+| Receiver (Rx) Propagation Delay | t PHL_RUART | (Figure 14) |  | 60 | ns |  |
+| Receiver (Rx) Rise/Fall Time | t FR_RUART | (Figure 14) |  | 45 | ns |  |
+| Receiver (Rx) Rise/Fall Time | t FF_RUART | (Figure 14) |  | 45 | ns |  |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -256,26 +256,26 @@ Note 2: Guaranteed by design, not production tested.
 
 ## Pin Description
 
-| PIN   | PIN   | TYPE   | NAME   | FUNCTION                                                                                                                                                                                                                                           |
-|-------|-------|--------|--------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| UCSP  | TQFN  |        |        | FUNCTION                                                                                                                                                                                                                                           |
-| A1    | 1     | POWER  | V UART | UART Supply Voltage. V UART powers the internal UART transmitter and receiver. Connect a regulated voltage between +2.7V and +3.3V to V UART . Bypass V UART to GND with a 0.1µF ceramic capacitor.                                                |
-| A2    | 2     | OUTPUT | RX     | UART Receive Output. In UART mode, RX is a level-shifted output that expresses the logic state of D+.                                                                                                                                              |
-| A3    | 3     | INPUT  | TX     | UART Transmit Input. In UART mode, D- follows the logic state on TX.                                                                                                                                                                               |
-| A4    | 4     | OUTPUT | BD     | USB Detect Output. When V BUS exceeds the V TH-BUS threshold, BD is logic-high to indicate that the MAX3349E is connected to a USB host. The MAX3349E operates in USB mode when BD is logic-high, and operates in UART mode when BD is logic- low. |
-| B1    | 15    | POWER  | V L    | Digital Logic Supply. Connect a +1.4V to +2.75V supply to V L . Bypass V L to GND with a 0.1µF or larger ceramic capacitor.                                                                                                                        |
-| B2    | 16    | I/O    | VM     | Receiver Output/Driver Input. VM functions as a receiver output when OE = V L . VM follows the logic state of D- when receiving. VM functions as a driver input when OE = GND (Tables 2 and 3).                                                    |
-| B3    | 5     | I/O    | VP     | Receiver Output/Driver Input. VP functions as a receiver output when OE = V L . VP follows the logic state of D+ when receiving. VP functions as a driver input when OE = GND (Tables 2 and 3).                                                    |
-| B4    | 6     | OUTPUT | RCV    | Differential Receiver Output. In USB mode, RCV is the output of the USB differential receiver (Table 3).                                                                                                                                           |
-| C1    | 14    | POWER  | V TRM  | Internal Regulator Output. V TRM provides a regulated +3.3V output. Bypass V TRM to GND with a 1µF ceramic capacitor. V TRM draws power from V BUS . Do not power external circuitry from V TRM .                                                  |
-| C2    | 13    | INPUT  | ENUM   | Enumerate Input. Drive ENUM to V L to connect the internal 1.5k Ω resistor from D+ to V TRM (when V BUS is present). Drive ENUM to GND to disconnect the internal 1.5k Ω pullup resistor. ENUM has no effect when the device is in UART mode.      |
-| C3    | 8     | INPUT  | SUS    | Suspend Input. Drive SUS low for normal operation. Drive SUS high to force the MAX3349E into suspend mode.                                                                                                                                         |
-| C4    | 7     | INPUT  | OE     | Output Enable. Drive OE low to set VP/VM to transmitter inputs in USB mode. Drive OE high to set VP/VM to receiver outputs in USB mode. OE has no effect when the device is in UART mode.                                                          |
-| D1    | 12    | POWER  | V BUS  | USB Supply Voltage. V BUS provides power to the internal linear regulator when in USB mode. Bypass V BUS to GND with a 0.1µF ceramic capacitor.                                                                                                    |
-| D2    | 11    | I/O    | D+     | USB Differential Data Input/Output. Connect D+ directly to the USB connector.                                                                                                                                                                      |
-| D3    | 10    | I/O    | D-     | USB Differential Data Input/Output. Connect D- directly to the USB connector.                                                                                                                                                                      |
-| D4    | 9     | POWER  | GND    | Ground                                                                                                                                                                                                                                             |
-| -     | EP    | -      | EP     | Exposed Paddle. Connect exposed paddle to GND.                                                                                                                                                                                                     |
+| PIN | PIN | TYPE | NAME | FUNCTION |
+| - | - | - | - | - |
+| UCSP | TQFN |  |  | FUNCTION |
+| A1 | 1 | POWER | V UART | UART Supply Voltage. V UART powers the internal UART transmitter and receiver. Connect a regulated voltage between +2.7V and +3.3V to V UART . Bypass V UART to GND with a 0.1µF ceramic capacitor. |
+| A2 | 2 | OUTPUT | RX | UART Receive Output. In UART mode, RX is a level-shifted output that expresses the logic state of D+. |
+| A3 | 3 | INPUT | TX | UART Transmit Input. In UART mode, D- follows the logic state on TX. |
+| A4 | 4 | OUTPUT | BD | USB Detect Output. When V BUS exceeds the V TH-BUS threshold, BD is logic-high to indicate that the MAX3349E is connected to a USB host. The MAX3349E operates in USB mode when BD is logic-high, and operates in UART mode when BD is logic- low. |
+| B1 | 15 | POWER | V L | Digital Logic Supply. Connect a +1.4V to +2.75V supply to V L . Bypass V L to GND with a 0.1µF or larger ceramic capacitor. |
+| B2 | 16 | I/O | VM | Receiver Output/Driver Input. VM functions as a receiver output when OE = V L . VM follows the logic state of D- when receiving. VM functions as a driver input when OE = GND (Tables 2 and 3). |
+| B3 | 5 | I/O | VP | Receiver Output/Driver Input. VP functions as a receiver output when OE = V L . VP follows the logic state of D+ when receiving. VP functions as a driver input when OE = GND (Tables 2 and 3). |
+| B4 | 6 | OUTPUT | RCV | Differential Receiver Output. In USB mode, RCV is the output of the USB differential receiver (Table 3). |
+| C1 | 14 | POWER | V TRM | Internal Regulator Output. V TRM provides a regulated +3.3V output. Bypass V TRM to GND with a 1µF ceramic capacitor. V TRM draws power from V BUS . Do not power external circuitry from V TRM . |
+| C2 | 13 | INPUT | ENUM | Enumerate Input. Drive ENUM to V L to connect the internal 1.5k Ω resistor from D+ to V TRM (when V BUS is present). Drive ENUM to GND to disconnect the internal 1.5k Ω pullup resistor. ENUM has no effect when the device is in UART mode. |
+| C3 | 8 | INPUT | SUS | Suspend Input. Drive SUS low for normal operation. Drive SUS high to force the MAX3349E into suspend mode. |
+| C4 | 7 | INPUT | OE | Output Enable. Drive OE low to set VP/VM to transmitter inputs in USB mode. Drive OE high to set VP/VM to receiver outputs in USB mode. OE has no effect when the device is in UART mode. |
+| D1 | 12 | POWER | V BUS | USB Supply Voltage. V BUS provides power to the internal linear regulator when in USB mode. Bypass V BUS to GND with a 0.1µF ceramic capacitor. |
+| D2 | 11 | I/O | D+ | USB Differential Data Input/Output. Connect D+ directly to the USB connector. |
+| D3 | 10 | I/O | D- | USB Differential Data Input/Output. Connect D- directly to the USB connector. |
+| D4 | 9 | POWER | GND | Ground |
+| - | EP | - | EP | Exposed Paddle. Connect exposed paddle to GND. |
 
 <!-- image -->
 
@@ -389,43 +389,43 @@ The MAX3349EA operates in either USB mode or UART mode, depending on the presenc
 
 Table 1. Power-Supply Configuration
 
-| V BUS (V)          | V TRM (V)           | V L (V)            | V UART (V)                          | CONFIGURATION   |
-|--------------------|---------------------|--------------------|-------------------------------------|-----------------|
-| +4.0 to +5.5       | +3.0 to +3.6 Output | +1.4 to +2.75      | GND, Unconnected, or +2.7V to +3.3V | USB Mode        |
-| +4.0 to +5.5       | +3.0 to +3.6 Output | GND or Unconnected | GND, Unconnected, or +2.7V to +3.3V | Disable Mode    |
-| GND or Unconnected | High Impedance      | +1.4 to +2.75      | +2.7V to +3.3V                      | UART Mode       |
+| V BUS (V) | V TRM (V) | V L (V) | V UART (V) | CONFIGURATION |
+| - | - | - | - | - |
+| +4.0 to +5.5 | +3.0 to +3.6 Output | +1.4 to +2.75 | GND, Unconnected, or +2.7V to +3.3V | USB Mode |
+| +4.0 to +5.5 | +3.0 to +3.6 Output | GND or Unconnected | GND, Unconnected, or +2.7V to +3.3V | Disable Mode |
+| GND or Unconnected | High Impedance | +1.4 to +2.75 | +2.7V to +3.3V | UART Mode |
 
 Table 2. USB Transmit Truth Table ( OE = 0)
 
-| INPUTS   | INPUTS   | OUTPUTS   | OUTPUTS   |
-|----------|----------|-----------|-----------|
-| VP       | VM       | D+        | D-        |
-| 0        | 0        | 0         | 0         |
-| 0        | 1        | 0         | 1         |
-| 1        | 0        | 1         | 0         |
-| 1        | 1        | 1         | 1         |
+| INPUTS | INPUTS | OUTPUTS | OUTPUTS |
+| - | - | - | - |
+| VP | VM | D+ | D- |
+| 0 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 1 |
+| 1 | 0 | 1 | 0 |
+| 1 | 1 | 1 | 1 |
 
 ## Table 3a. USB Receive Truth Table ( OE = 1, SUS = 0)
 
-| INPUTS   | INPUTS   | OUTPUTS   | OUTPUTS   | OUTPUTS   |
-|----------|----------|-----------|-----------|-----------|
-| D+       | D-       | VP        | VM        | RCV       |
-| 0        | 0        | 0         | 0         | RCV*      |
-| 0        | 1        | 0         | 1         | 0         |
-| 1        | 0        | 1         | 0         | 1         |
-| 1        | 1        | 1         | 1         | X         |
+| INPUTS | INPUTS | OUTPUTS | OUTPUTS | OUTPUTS |
+| - | - | - | - | - |
+| D+ | D- | VP | VM | RCV |
+| 0 | 0 | 0 | 0 | RCV* |
+| 0 | 1 | 0 | 1 | 0 |
+| 1 | 0 | 1 | 0 | 1 |
+| 1 | 1 | 1 | 1 | X |
 
 X = Undefined.
 
 ## Table 3b. USB Receive Truth Table ( OE = 1, SUS = 1)
 
-| INPUTS   | INPUTS   | OUTPUTS   | OUTPUTS   | OUTPUTS   |
-|----------|----------|-----------|-----------|-----------|
-| D+       | D-       | VP        | VM        | RCV       |
-| 0        | 0        | 0         | 0         | 0         |
-| 0        | 1        | 0         | 1         | 0         |
-| 1        | 0        | 1         | 0         | 0         |
-| 1        | 1        | 1         | 1         | 0         |
+| INPUTS | INPUTS | OUTPUTS | OUTPUTS | OUTPUTS |
+| - | - | - | - | - |
+| D+ | D- | VP | VM | RCV |
+| 0 | 0 | 0 | 0 | 0 |
+| 0 | 1 | 0 | 1 | 0 |
+| 1 | 0 | 1 | 0 | 0 |
+| 1 | 1 | 1 | 1 | 0 |
 
 ## UART Mode
 

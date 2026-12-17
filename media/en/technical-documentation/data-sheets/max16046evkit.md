@@ -9,15 +9,15 @@ The EV kit includes an on-board USB-to-JTAG and I 2 C interface  facilitating  c
 
 This EV kit data sheet assumes basic familiarity with the MAX16046. Refer to the MAX16046/MAX16048 data sheet for more detailed information.
 
-| DESIGNATION                 |   QTY | DESCRIPTION                                                                                 |
-|-----------------------------|-------|---------------------------------------------------------------------------------------------|
-| C1, C2                      |     2 | 10µF ±10%, 16V tantalum capacitors AVX TAJA106K016R KEMET T494A106K010AS                    |
-| C3                          |     1 | 4.7µF ±20%, 16V X5R ceramic capacitor (1206) TDK C3216X5R1C475M Taiyo Yuden EMK316BJ475ML   |
-| C4, C6, C8, C10, C100, C108 |     6 | 1.0µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A105K KEMET C0805C105K4PAC       |
-| C5, C9, C110                |     3 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J475M Taiyo Yuden JMK212BJ475MG |
-| C7                          |     1 | 10µF ±20%, 16V X5R ceramic capacitor (1206) TDK C3216X5R1C106M Taiyo Yuden EMK316BJ106KL    |
-| C101, C102, C103            |     3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K Taiyo Yuden TMK107BJ104KA  |
-| C104-C107                   |     4 | 18pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J Taiyo Yuden UMK107CG180JZ    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ±10%, 16V tantalum capacitors AVX TAJA106K016R KEMET T494A106K010AS |
+| C3 | 1 | 4.7µF ±20%, 16V X5R ceramic capacitor (1206) TDK C3216X5R1C475M Taiyo Yuden EMK316BJ475ML |
+| C4, C6, C8, C10, C100, C108 | 6 | 1.0µF ±10%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A105K KEMET C0805C105K4PAC |
+| C5, C9, C110 | 3 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J475M Taiyo Yuden JMK212BJ475MG |
+| C7 | 1 | 10µF ±20%, 16V X5R ceramic capacitor (1206) TDK C3216X5R1C106M Taiyo Yuden EMK316BJ106KL |
+| C101, C102, C103 | 3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K Taiyo Yuden TMK107BJ104KA |
+| C104-C107 | 4 | 18pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H180J Taiyo Yuden UMK107CG180JZ |
 
 Features
 
@@ -28,36 +28,36 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16046EVKIT+ | EV Kit |
 
 ## Contents List
 
-|   QTY | DESCRIPTION                             |
-|-------|-----------------------------------------|
-|     1 | Circuit board assembly: MAX16046EVKIT+  |
-|     1 | USB high-speed A-to-B cable, 5ft (1.5m) |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | Circuit board assembly: MAX16046EVKIT+ |
+| 1 | USB high-speed A-to-B cable, 5ft (1.5m) |
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                |
-|--------------------------|-------|--------------------------------------------------------------------------------------------|
-| C111                     |     1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K Taiyo Yuden UMK107B103KZ  |
-| C112, C113               |     2 | 2.2µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A225M Taiyo Yuden LMK212BJ225MG |
-| C114                     |     1 | 33pF ±50V, C0G ceramic capacitor (0603) TDK C1608C0G1H330J Taiyo Yuden UMK107CG330JZ       |
-| EXT PWR                  |     1 | Test point, red                                                                            |
-| F100                     |     1 | 500mA fast-acting fuse (2405)                                                              |
-| GND                      |     3 | Test points, black                                                                         |
-| J1                       |     1 | 8-pin header                                                                               |
-| J2, J3, J4, J7, J8       |     5 | 3-pin headers                                                                              |
-| J5, J6                   |     2 | 2-pin headers                                                                              |
-| J100                     |     1 | 2 x 3-pin header                                                                           |
-| LED1-LED7, LED100-LED103 |    11 | Green LEDs (1206)                                                                          |
-| P1                       |     1 | 5-pin header                                                                               |
-| P2                       |     1 | 2 x 5-pin header                                                                           |
-| P3, P4, P9, P10          |     4 | 3-pin headers                                                                              |
-| P5, P7                   |     2 | 9-pin headers                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C111 | 1 | 0.01µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K Taiyo Yuden UMK107B103KZ |
+| C112, C113 | 2 | 2.2µF ±20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A225M Taiyo Yuden LMK212BJ225MG |
+| C114 | 1 | 33pF ±50V, C0G ceramic capacitor (0603) TDK C1608C0G1H330J Taiyo Yuden UMK107CG330JZ |
+| EXT PWR | 1 | Test point, red |
+| F100 | 1 | 500mA fast-acting fuse (2405) |
+| GND | 3 | Test points, black |
+| J1 | 1 | 8-pin header |
+| J2, J3, J4, J7, J8 | 5 | 3-pin headers |
+| J5, J6 | 2 | 2-pin headers |
+| J100 | 1 | 2 x 3-pin header |
+| LED1-LED7, LED100-LED103 | 11 | Green LEDs (1206) |
+| P1 | 1 | 5-pin header |
+| P2 | 1 | 2 x 5-pin header |
+| P3, P4, P9, P10 | 4 | 3-pin headers |
+| P5, P7 | 2 | 9-pin headers |
 
 1
 
@@ -67,53 +67,53 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION                                  |   QTY | DESCRIPTION                         |
-|----------------------------------------------|-------|-------------------------------------|
-| P6                                           |     1 | 10-pin header                       |
-| P8                                           |     1 | 11-pin header                       |
-| P100                                         |     1 | USB_B right-angle connector         |
-| P101, P102                                   |     0 | Not installed                       |
-| Q1, Q2                                       |     2 | n-channel MOSFETs Fairchild FDC5612 |
-| R1, R3                                       |     2 | 84.5k Ω ±1% resistors (0805)        |
-| R2                                           |     1 | 133k Ω ±1% resistor (0805)          |
-| R4, R5, R19, R28                             |     4 | 475 Ω ±1% resistors (0805)          |
-| R6, R8, R9                                   |     3 | 78.7k Ω ±1% resistors (0805)        |
-| R7                                           |     1 | 66.5k Ω ±1% resistor (0805)         |
-| R10, R12, R13, R14                           |     0 | Not installed, resistors (0805)     |
-| R11                                          |     1 | 16.9k Ω ±1% resistor (0805)         |
-| R15, R17, R21, R24, R27, R29, R30, R100-R103 |    11 | 221 Ω ±1% resistors (0805)          |
-| R16, R18, R20, R22, R23, R25, R26, R104      |     8 | 10k Ω ±1% resistors (0805)          |
-| R105, R106                                   |     2 | 33.2 Ω ±1% resistors (0805)         |
-| R108, R109, R110                             |     3 | 4.75k Ω ±1% resistors (0805)        |
-| R112                                         |     0 | Not installed, resistor (0805)      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P6 | 1 | 10-pin header |
+| P8 | 1 | 11-pin header |
+| P100 | 1 | USB_B right-angle connector |
+| P101, P102 | 0 | Not installed |
+| Q1, Q2 | 2 | n-channel MOSFETs Fairchild FDC5612 |
+| R1, R3 | 2 | 84.5k Ω ±1% resistors (0805) |
+| R2 | 1 | 133k Ω ±1% resistor (0805) |
+| R4, R5, R19, R28 | 4 | 475 Ω ±1% resistors (0805) |
+| R6, R8, R9 | 3 | 78.7k Ω ±1% resistors (0805) |
+| R7 | 1 | 66.5k Ω ±1% resistor (0805) |
+| R10, R12, R13, R14 | 0 | Not installed, resistors (0805) |
+| R11 | 1 | 16.9k Ω ±1% resistor (0805) |
+| R15, R17, R21, R24, R27, R29, R30, R100-R103 | 11 | 221 Ω ±1% resistors (0805) |
+| R16, R18, R20, R22, R23, R25, R26, R104 | 8 | 10k Ω ±1% resistors (0805) |
+| R105, R106 | 2 | 33.2 Ω ±1% resistors (0805) |
+| R108, R109, R110 | 3 | 4.75k Ω ±1% resistors (0805) |
+| R112 | 0 | Not installed, resistor (0805) |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Diodes, Inc.            | 805-446-4800 | www.diodes.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes, Inc. | 805-446-4800 | www.diodes.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| KEMET Corp.             | 864-963-6300 | www.kemet.com         |
-| Taiyo Yuden             | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp                | 847-390-4373 | www.component.tdk.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp | 847-390-4373 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX16046 when contacting these component suppliers.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| S1-S4         |     4 | 8-row DIP switches                                                          |
-| S5            |     1 | SPDT slide switch                                                           |
-| S6, S7        |     2 | SPST pushbutton switches                                                    |
-| U1, U2        |     2 | Low-dropout linear regulators (8 SO) Maxim MAX1658ESA+                      |
-| U3            |     1 | EEPROM-programmable system manager (56 TQFN-EP*) Maxim MAX16046ETN+         |
-| U100          |     1 | Dual, low-noise, low-dropout linear regulator (6 SOT23) Maxim MAX8882EUTAQ+ |
-| U101          |     1 | USB peripheral controller (32 LQFP) Maxim MAX3420EECJ+                      |
-| U102          |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                            |
-| Y100          |     1 | 12MHz crystal (HCM49) Citizen HCM49-12.000MABJ-UT                           |
-| Y101          |     0 | Not installed, 32kHz crystal                                                |
-| Y102          |     1 | 20MHz crystal (HCM49) Citizen HCM49-20.000MABJ-UT                           |
-| -             |     9 | Shunts                                                                      |
-| -             |     1 | PCB: MAX16046 Evaluation Kit+                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| S1-S4 | 4 | 8-row DIP switches |
+| S5 | 1 | SPDT slide switch |
+| S6, S7 | 2 | SPST pushbutton switches |
+| U1, U2 | 2 | Low-dropout linear regulators (8 SO) Maxim MAX1658ESA+ |
+| U3 | 1 | EEPROM-programmable system manager (56 TQFN-EP*) Maxim MAX16046ETN+ |
+| U100 | 1 | Dual, low-noise, low-dropout linear regulator (6 SOT23) Maxim MAX8882EUTAQ+ |
+| U101 | 1 | USB peripheral controller (32 LQFP) Maxim MAX3420EECJ+ |
+| U102 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| Y100 | 1 | 12MHz crystal (HCM49) Citizen HCM49-12.000MABJ-UT |
+| Y101 | 0 | Not installed, 32kHz crystal |
+| Y102 | 1 | 20MHz crystal (HCM49) Citizen HCM49-20.000MABJ-UT |
+| - | 9 | Shunts |
+| - | 1 | PCB: MAX16046 Evaluation Kit+ |
 
 ## Quick Start
 
@@ -182,23 +182,23 @@ Figure 2. Setup Tab
 
 <!-- image -->
 
-| COLUMN NAME        | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|--------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Name               | The name of the power supply. This field is provided as a convenience and is not saved in the registers of the MAX16046, but it is stored in the configuration file.                                                                                                                                                                                                                                                                                                |
-| EN_OUT             | The selected EN_OUT enable output pin for the power supply. Choose the EN_OUT that is wired to the EN input of the power supply on the schematic.                                                                                                                                                                                                                                                                                                                   |
-| Output Type        | The output configuration for the selected EN_OUT. Choices range from push-pull/open-drain and active-high/active-low for logic-level outputs, and also charge pump and closed-loop tracking. Closed-loop tracking is for external n-channel MOSFETs and requires an additional GPIO to be configured as an INS_ sense line. See the On-Board Tracking MOSFETs section for more information.                                                                         |
-| MON                | The monitoring input for this power supply. Choose the MON input that is wired to the power- supply output on the schematic. If more than one monitoring input is necessary for the power supply (such as for a multiple output supply), add a subitem by clicking Add Subitem .                                                                                                                                                                                    |
-| MON Range          | The input voltage range for the selected monitoring input. Choose a voltage range that encompasses the voltage to be monitored.                                                                                                                                                                                                                                                                                                                                     |
-| POV                |                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| PUV                | Primary overvoltage and primary undervoltage monitoring thresholds. Choose the monitoring thresholds appropriate for this power supply. If a voltage is specified in the Nom. Volt field, clicking on the POV or PUV column header will display the thresholds as a percent over or percent under the nominal power-supply output voltage.                                                                                                                          |
-| EW                 | Early warning monitoring threshold. This threshold can be an overvoltage or an undervoltage depending on the Early Warning checkbox at the top of the Setup tab.                                                                                                                                                                                                                                                                                                    |
-| POV Fault          | Fault-enable checkboxes. Placing a checkmark in one of these fields allows the associated condition to trigger an EEPROM fault log and turn off all the EN_OUTs.                                                                                                                                                                                                                                                                                                    |
-| PUV Fault EW Fault | fault                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| DACOUT             | The margining DAC output for this power supply. If the power supply is wired for margining, select the DACOUT output that is connected through a resistor to the trim or feedback connection of the power supply on the schematic. If more than one DAC output is necessary for the power supply (such as for a multiple-output supply), add a subitem by clicking Add Subitem .                                                                                    |
-|                    | Click the icon in the appropriate row to display the Margining Calculator dialog; additional margining DAC parameters are entered through this dialog, including the values of the feedback resistor, reference voltage, and several others.                                                                                                                                                                                                                        |
-| Marg Up            | Output voltages of the power supply during a margin up or margin down condition. Enter a value in each field to specify the voltage desired for each margin limit. Click the column headers to display the margin up and margin down values as a percentage of the nominal power-supply voltage (specified in the Nom. Volt column). Populate these fields initially using the margining calculator;                                                                |
-| Marg Dn            | afterwards, they can be edited directly.                                                                                                                                                                                                                                                                                                                                                                                                                            |
-| Nom. Volt          | Nominal power-supply output voltage. If the DACOUT is specified as N/A for this power supply, this value must be manually entered. If a DACOUT is specified, use the Margining Calculator dialog to modify this value. This value is provided to help with certain margining calculations as well as the percentage calculation for the voltage monitoring thresholds; it is not saved in the registers of the MAX16046 but it is stored in the configuration file. |
+| COLUMN NAME | DESCRIPTION |
+| - | - |
+| Name | The name of the power supply. This field is provided as a convenience and is not saved in the registers of the MAX16046, but it is stored in the configuration file. |
+| EN_OUT | The selected EN_OUT enable output pin for the power supply. Choose the EN_OUT that is wired to the EN input of the power supply on the schematic. |
+| Output Type | The output configuration for the selected EN_OUT. Choices range from push-pull/open-drain and active-high/active-low for logic-level outputs, and also charge pump and closed-loop tracking. Closed-loop tracking is for external n-channel MOSFETs and requires an additional GPIO to be configured as an INS_ sense line. See the On-Board Tracking MOSFETs section for more information. |
+| MON | The monitoring input for this power supply. Choose the MON input that is wired to the power- supply output on the schematic. If more than one monitoring input is necessary for the power supply (such as for a multiple output supply), add a subitem by clicking Add Subitem . |
+| MON Range | The input voltage range for the selected monitoring input. Choose a voltage range that encompasses the voltage to be monitored. |
+| POV |  |
+| PUV | Primary overvoltage and primary undervoltage monitoring thresholds. Choose the monitoring thresholds appropriate for this power supply. If a voltage is specified in the Nom. Volt field, clicking on the POV or PUV column header will display the thresholds as a percent over or percent under the nominal power-supply output voltage. |
+| EW | Early warning monitoring threshold. This threshold can be an overvoltage or an undervoltage depending on the Early Warning checkbox at the top of the Setup tab. |
+| POV Fault | Fault-enable checkboxes. Placing a checkmark in one of these fields allows the associated condition to trigger an EEPROM fault log and turn off all the EN_OUTs. |
+| PUV Fault EW Fault | fault |
+| DACOUT | The margining DAC output for this power supply. If the power supply is wired for margining, select the DACOUT output that is connected through a resistor to the trim or feedback connection of the power supply on the schematic. If more than one DAC output is necessary for the power supply (such as for a multiple-output supply), add a subitem by clicking Add Subitem . |
+|  | Click the icon in the appropriate row to display the Margining Calculator dialog; additional margining DAC parameters are entered through this dialog, including the values of the feedback resistor, reference voltage, and several others. |
+| Marg Up | Output voltages of the power supply during a margin up or margin down condition. Enter a value in each field to specify the voltage desired for each margin limit. Click the column headers to display the margin up and margin down values as a percentage of the nominal power-supply voltage (specified in the Nom. Volt column). Populate these fields initially using the margining calculator; |
+| Marg Dn | afterwards, they can be edited directly. |
+| Nom. Volt | Nominal power-supply output voltage. If the DACOUT is specified as N/A for this power supply, this value must be manually entered. If a DACOUT is specified, use the Margining Calculator dialog to modify this value. This value is provided to help with certain margining calculations as well as the percentage calculation for the voltage monitoring thresholds; it is not saved in the registers of the MAX16046 but it is stored in the configuration file. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -236,10 +236,10 @@ Fields in the last two rows can each be modified manually, and the remaining fie
 
 Table 2. Margining Settings
 
-| SETTING        | CONNECTION STYLE   |   REFERENCE VOLTAGE | DAC RANGE (V)   |   R1 VALUE(k) |   R2 VALUE(k) |   R3 VALUE(k) |
-|----------------|--------------------|---------------------|-----------------|---------------|---------------|---------------|
-| LDO1 (DACOUT2) | Feedback Pin       |                1.21 | 0.8 to 1.6      |           133 |          78.7 |          78.7 |
-| LDO2 (DACOUT3) | Feedback Pin       |                1.21 | 0.8 to 1.6      |          84.5 |          78.7 |          66.5 |
+| SETTING | CONNECTION STYLE | REFERENCE VOLTAGE | DAC RANGE (V) | R1 VALUE(k) | R2 VALUE(k) | R3 VALUE(k) |
+| - | - | - | - | - | - | - |
+| LDO1 (DACOUT2) | Feedback Pin | 1.21 | 0.8 to 1.6 | 133 | 78.7 | 78.7 |
+| LDO2 (DACOUT3) | Feedback Pin | 1.21 | 0.8 to 1.6 | 84.5 | 78.7 | 66.5 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -319,25 +319,25 @@ Figure 7. Advanced Tab
 
 ## Table 3. GPIO Configuration Settings
 
-| NAME              | AVAILABLE ON GPIO   | DESCRIPTION                                                                                                                                                                          |
-|-------------------|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| INS1-INS4         | GPIO1-4             | Voltage tracking sense connections. These are used to sense the output side (MOSFET source) of channels configured for closed-loop tracking.                                         |
-| Out. Port reg. PP | GPIO1-6             | General-purpose output (open-drain or push-pull). The output state is controlled by the OUTPUT column.                                                                               |
-| Out. Port reg. OD | GPIO1-6             | General-purpose output (open-drain or push-pull). The output state is controlled by the OUTPUT column.                                                                               |
-| Logic Input       | GPIO1-6             | General-purpose logic input. The logic state is shown in the INPUT column.                                                                                                           |
-| Any Fault PP      | GPIO1-4             | Fault output (open-drain or push-pull). Asserts low during any fault condition.                                                                                                      |
-| Any Fault OD      | GPIO1-4             | Fault output (open-drain or push-pull). Asserts low during any fault condition.                                                                                                      |
-| Fault 1 PP        | GPIO5               | Configurable fault outputs (open-drain or push-pull). These are configured with the FAULT Pin Dependencies control.                                                                  |
-| Fault 1 OD        | GPIO5               | Configurable fault outputs (open-drain or push-pull). These are configured with the FAULT Pin Dependencies control.                                                                  |
-| Fault 2 PP        | GPIO6               | Configurable fault outputs (open-drain or push-pull). These are configured with the FAULT Pin Dependencies control.                                                                  |
-| Fault 2 OD        | GPIO6               | Configurable fault outputs (open-drain or push-pull). These are configured with the FAULT Pin Dependencies control.                                                                  |
-| Fault on Power-Up | GPIO6               | Power-up fault. Asserts if a tracking fault occurs during power up.                                                                                                                  |
-| MarginB           | GPIO6               | Margining control input. When pulled low externally, this disables threshold monitoring so margining can be performed.                                                               |
-| Margin Up         | GPIO2               | Margin-up and margin-down control inputs. When asserted low externally, these enable the DAC outputs and load values from the Margin UP or Margin DN columns into the DAC registers. |
-| Margin Down       | GPIO3               | Margin-up and margin-down control inputs. When asserted low externally, these enable the DAC outputs and load values from the Margin UP or Margin DN columns into the DAC registers. |
-| Manual Reset      | GPIO4               | Manual reset input. When asserted low externally, this triggers a reset pulse on RESET.                                                                                              |
-| WDI               | GPIO5               | Watchdog input. Input to the internal watchdog timer.                                                                                                                                |
-| WDO               | GPIO6               | Watchdog output. Dedicated watchdog timer output.                                                                                                                                    |
+| NAME | AVAILABLE ON GPIO | DESCRIPTION |
+| - | - | - |
+| INS1-INS4 | GPIO1-4 | Voltage tracking sense connections. These are used to sense the output side (MOSFET source) of channels configured for closed-loop tracking. |
+| Out. Port reg. PP | GPIO1-6 | General-purpose output (open-drain or push-pull). The output state is controlled by the OUTPUT column. |
+| Out. Port reg. OD | GPIO1-6 | General-purpose output (open-drain or push-pull). The output state is controlled by the OUTPUT column. |
+| Logic Input | GPIO1-6 | General-purpose logic input. The logic state is shown in the INPUT column. |
+| Any Fault PP | GPIO1-4 | Fault output (open-drain or push-pull). Asserts low during any fault condition. |
+| Any Fault OD | GPIO1-4 | Fault output (open-drain or push-pull). Asserts low during any fault condition. |
+| Fault 1 PP | GPIO5 | Configurable fault outputs (open-drain or push-pull). These are configured with the FAULT Pin Dependencies control. |
+| Fault 1 OD | GPIO5 | Configurable fault outputs (open-drain or push-pull). These are configured with the FAULT Pin Dependencies control. |
+| Fault 2 PP | GPIO6 | Configurable fault outputs (open-drain or push-pull). These are configured with the FAULT Pin Dependencies control. |
+| Fault 2 OD | GPIO6 | Configurable fault outputs (open-drain or push-pull). These are configured with the FAULT Pin Dependencies control. |
+| Fault on Power-Up | GPIO6 | Power-up fault. Asserts if a tracking fault occurs during power up. |
+| MarginB | GPIO6 | Margining control input. When pulled low externally, this disables threshold monitoring so margining can be performed. |
+| Margin Up | GPIO2 | Margin-up and margin-down control inputs. When asserted low externally, these enable the DAC outputs and load values from the Margin UP or Margin DN columns into the DAC registers. |
+| Margin Down | GPIO3 | Margin-up and margin-down control inputs. When asserted low externally, these enable the DAC outputs and load values from the Margin UP or Margin DN columns into the DAC registers. |
+| Manual Reset | GPIO4 | Manual reset input. When asserted low externally, this triggers a reset pulse on RESET. |
+| WDI | GPIO5 | Watchdog input. Input to the internal watchdog timer. |
+| WDO | GPIO6 | Watchdog output. Dedicated watchdog timer output. |
 
 ## GPIO Configuration
 
@@ -586,39 +586,39 @@ Two of the MAX16046's DACOUTs (DACOUT2 and DACOUT3) connect to the two LDO regul
 
 ## Table 4. Jumper Function Table (J100, J2-J8, S1-S4)
 
-| JUMPER   | POSITION   | FUNCTION                                             |
-|----------|------------|------------------------------------------------------|
-| J100     | 5V*        | MAX16046 (V CC ) powered from 5V USB power.          |
-| J100     | 3.3V       | MAX16046 (V CC ) powered from 3.3V regulator.        |
-| J100     | EXT        | MAX16046 (V CC ) powered from EXT PWR test point.    |
-| J2       | 1-2*       | Output pullup resistors connected to 3.3V.           |
-| J2       | 2-3        | Output pullup resistors connected to VPU test point. |
-| J3       | 1-2*       | GPIO4 connected to tracking FET Q2 source.           |
-| J3       | 2-3        | GPIO4 connected to LED/pullup resistor.              |
-| J4       | 1-2*       | GPIO1 connected to tracking FET Q1 source.           |
-| J4       | 2-3        | GPIO1 connected to LED/pullup resistor.              |
-| J5       | Open       | MON1 not connected to FET Q1 drain.                  |
-| J5       | Closed*    | MON1 connected to FET Q1 drain.                      |
-| J6       | Open       | MON4 not connected to FET Q2 drain.                  |
-| J6       | Closed*    | MON4 connected to FET Q2 drain.                      |
-| J7       | 1-2        | FET Q2 tracking input voltage is V CC .              |
-| J7       | 2-3*       | FET Q2 tracking input voltage is 3.3V.               |
-| J8       | 1-2        | FET Q1 tracking input voltage is V CC .              |
-| J8       | 2-3*       | FET Q1 tracking input voltage is 3.3V.               |
-| S1       | 1          | Connects EN_OUT5 to MON5 when closed.                |
-| S1       | 2          | Connects EN_OUT6 to MON6 when closed.                |
-| S1       | 3          | Connects EN_OUT7 to MON7 when closed.                |
-|          | 4          | Connects EN_OUT8 to MON8 when closed.                |
-|          | 5          | Connects EN_OUT9 to MON9 when closed.                |
-|          | 6          | Connects EN_OUT10 to MON10 when closed.              |
-|          | 8          | Connects EN_OUT12 to MON12 when closed.              |
-| S2       | 1          |                                                      |
-| S2       | 2          | Connect P1 (I 2 C) to on-board MAX16046 when closed. |
-| S2       | 3          |                                                      |
-| S2       | 4          |                                                      |
-| S2       | 5          |                                                      |
-| S2       | 6          | Connect P2 (JTAG) to on-board MAX16046 when closed.  |
-| S2       | 7          |                                                      |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| J100 | 5V* | MAX16046 (V CC ) powered from 5V USB power. |
+| J100 | 3.3V | MAX16046 (V CC ) powered from 3.3V regulator. |
+| J100 | EXT | MAX16046 (V CC ) powered from EXT PWR test point. |
+| J2 | 1-2* | Output pullup resistors connected to 3.3V. |
+| J2 | 2-3 | Output pullup resistors connected to VPU test point. |
+| J3 | 1-2* | GPIO4 connected to tracking FET Q2 source. |
+| J3 | 2-3 | GPIO4 connected to LED/pullup resistor. |
+| J4 | 1-2* | GPIO1 connected to tracking FET Q1 source. |
+| J4 | 2-3 | GPIO1 connected to LED/pullup resistor. |
+| J5 | Open | MON1 not connected to FET Q1 drain. |
+| J5 | Closed* | MON1 connected to FET Q1 drain. |
+| J6 | Open | MON4 not connected to FET Q2 drain. |
+| J6 | Closed* | MON4 connected to FET Q2 drain. |
+| J7 | 1-2 | FET Q2 tracking input voltage is V CC . |
+| J7 | 2-3* | FET Q2 tracking input voltage is 3.3V. |
+| J8 | 1-2 | FET Q1 tracking input voltage is V CC . |
+| J8 | 2-3* | FET Q1 tracking input voltage is 3.3V. |
+| S1 | 1 | Connects EN_OUT5 to MON5 when closed. |
+| S1 | 2 | Connects EN_OUT6 to MON6 when closed. |
+| S1 | 3 | Connects EN_OUT7 to MON7 when closed. |
+|  | 4 | Connects EN_OUT8 to MON8 when closed. |
+|  | 5 | Connects EN_OUT9 to MON9 when closed. |
+|  | 6 | Connects EN_OUT10 to MON10 when closed. |
+|  | 8 | Connects EN_OUT12 to MON12 when closed. |
+| S2 | 1 |  |
+| S2 | 2 | Connect P1 (I 2 C) to on-board MAX16046 when closed. |
+| S2 | 3 |  |
+| S2 | 4 |  |
+| S2 | 5 |  |
+| S2 | 6 | Connect P2 (JTAG) to on-board MAX16046 when closed. |
+| S2 | 7 |  |
 
 <!-- image -->
 
@@ -630,58 +630,58 @@ Two of the MAX16046's DACOUTs (DACOUT2 and DACOUT3) connect to the two LDO regul
 
 ## Table 4. Jumper Function Table (J100, J2-J8, S1-S4) (continued)
 
-| JUMPER   |   POSITION | FUNCTION                                              |
-|----------|------------|-------------------------------------------------------|
-| S3       |          1 | Connect I 2C bus of host interface to P1 when closed. |
-| S3       |          2 | Connect I 2C bus of host interface to P1 when closed. |
-| S3       |          3 | Connect I 2C bus of host interface to P1 when closed. |
-| S3       |          4 | Connect JTAG bus of host interface to P2 when closed. |
-| S3       |          5 | Connect JTAG bus of host interface to P2 when closed. |
-| S3       |          6 | Connect JTAG bus of host interface to P2 when closed. |
-| S3       |          7 | Connect JTAG bus of host interface to P2 when closed. |
-| S3       |          8 | Not used.                                             |
-| S4       |          1 | Enables GPIO LEDs when closed.                        |
-| S4       |          2 | Enables RESET pullup when closed.                     |
-| S4       |          3 | Enables GPIO6 pullup when closed.                     |
-| S4       |          4 | Enables GPIO5 pullup when closed.                     |
-| S4       |          5 | Enables GPIO4 pullup when closed.                     |
-| S4       |          6 | Enables GPIO3 pullup when closed.                     |
-| S4       |          7 | Enables GPIO2 pullup when closed.                     |
-| S4       |          8 | Enables GPIO1 pullup when closed.                     |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| S3 | 1 | Connect I 2C bus of host interface to P1 when closed. |
+| S3 | 2 | Connect I 2C bus of host interface to P1 when closed. |
+| S3 | 3 | Connect I 2C bus of host interface to P1 when closed. |
+| S3 | 4 | Connect JTAG bus of host interface to P2 when closed. |
+| S3 | 5 | Connect JTAG bus of host interface to P2 when closed. |
+| S3 | 6 | Connect JTAG bus of host interface to P2 when closed. |
+| S3 | 7 | Connect JTAG bus of host interface to P2 when closed. |
+| S3 | 8 | Not used. |
+| S4 | 1 | Enables GPIO LEDs when closed. |
+| S4 | 2 | Enables RESET pullup when closed. |
+| S4 | 3 | Enables GPIO6 pullup when closed. |
+| S4 | 4 | Enables GPIO5 pullup when closed. |
+| S4 | 5 | Enables GPIO4 pullup when closed. |
+| S4 | 6 | Enables GPIO3 pullup when closed. |
+| S4 | 7 | Enables GPIO2 pullup when closed. |
+| S4 | 8 | Enables GPIO1 pullup when closed. |
 
 ## Table 5. Jumper Function Table (J1)
 
-| J1 SHUNT POSITION (A0)   | I 2C SLAVE ADDRESS   |
-|--------------------------|----------------------|
-| LOW*                     | 1010 00XR (A0h)      |
-| HIGH                     | 1010 01XR (A4h)      |
-| SCL                      | 1010 10XR (A8h)      |
-| SDA                      | 1010 11XR (ACh)      |
+| J1 SHUNT POSITION (A0) | I 2C SLAVE ADDRESS |
+| - | - |
+| LOW* | 1010 00XR (A0h) |
+| HIGH | 1010 01XR (A4h) |
+| SCL | 1010 10XR (A8h) |
+| SDA | 1010 11XR (ACh) |
 
 ## Table 6. I 2 C Connector Pinout
 
-|   PIN | FUNCTION                         |
-|-------|----------------------------------|
-|     1 | 3.3V (output only)               |
-|     2 | SDA                              |
-|     3 | Ground                           |
-|     4 | SCL                              |
-|     5 | SMBALERT# (not used by MAX16046) |
+| PIN | FUNCTION |
+| - | - |
+| 1 | 3.3V (output only) |
+| 2 | SDA |
+| 3 | Ground |
+| 4 | SCL |
+| 5 | SMBALERT# (not used by MAX16046) |
 
 ## Table 7. JTAG Connector Pinout
 
-|   PIN | FUNCTION           |
-|-------|--------------------|
-|     1 | TCK                |
-|     2 | Ground             |
-|     3 | TDO                |
-|     4 | 3.3V (output only) |
-|     5 | TMS                |
-|     6 | -                  |
-|     7 | -(Key)             |
-|     8 | -                  |
-|     9 | TDI                |
-|    10 | Ground             |
+| PIN | FUNCTION |
+| - | - |
+| 1 | TCK |
+| 2 | Ground |
+| 3 | TDO |
+| 4 | 3.3V (output only) |
+| 5 | TMS |
+| 6 | - |
+| 7 | -(Key) |
+| 8 | - |
+| 9 | TDI |
+| 10 | Ground |
 
 ## MAX16046 Evaluation Kit
 
@@ -747,10 +747,10 @@ Figure 16. MAX16046 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                           | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------|-----------------|
-|                 0 | 2/08            | Initial release                       | -               |
-|                 1 | 3/09            | Clarified I 2 C addresses in Table 5. | 18              |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/08 | Initial release | - |
+| 1 | 3/09 | Clarified I 2 C addresses in Table 5. | 18 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

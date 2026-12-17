@@ -83,32 +83,32 @@ Connect  a  USB-A  male  connector  from  the  computer to  the  USB-B  female  
 
 ## Table 1. Current-Limit Threshold (JU1) Settings
 
-| SHUNT POSITION   | CURRENT-LIMIT THRESHOLD           |
-|------------------|-----------------------------------|
-| 1-2              | Adjustable using the resistor pot |
-| 3-4*             | 0.3A                              |
-| 5-6              | 1.5A                              |
-| 7-8              | 3A                                |
+| SHUNT POSITION | CURRENT-LIMIT THRESHOLD |
+| - | - |
+| 1-2 | Adjustable using the resistor pot |
+| 3-4* | 0.3A |
+| 5-6 | 1.5A |
+| 7-8 | 3A |
 
 *Default Position
 
 ## Table 2. Current-Limit Type Selection (JU4)
 
-| SHUNT POSITION   | CURRENT-LIMIT TYPE   |
-|------------------|----------------------|
-| 1-2              | Latchoff             |
-| 2-3              | Continuous           |
-| Not Installed*   | Autoretry            |
+| SHUNT POSITION | CURRENT-LIMIT TYPE |
+| - | - |
+| 1-2 | Latchoff |
+| 2-3 | Continuous |
+| Not Installed* | Autoretry |
 
 *Default Position
 
 ## Table 3. Enable (JU5) Settings
 
-| SHUNT POSITION   | DESCRIPTION           | MAX17613C OUTPUT   |
-|------------------|-----------------------|--------------------|
-| 1-2*             | EN Connected to V BUS | ON                 |
-| Not Installed    | EN pin Unconnected    | ON                 |
-| 2-3              | EN Connected to GND   | OFF                |
+| SHUNT POSITION | DESCRIPTION | MAX17613C OUTPUT |
+| - | - | - |
+| 1-2* | EN Connected to V BUS | ON |
+| Not Installed | EN pin Unconnected | ON |
+| 2-3 | EN Connected to GND | OFF |
 
 *Default Position
 
@@ -122,19 +122,19 @@ Connecting  a  capacitor  from  the  TSTART  pin  to  GND programs the startup b
 
 ## Table 4. Output Jumper (JU6) Settings
 
-| SHUNT POSITION   | DESCRIPTION                     |
-|------------------|---------------------------------|
-| Installed*       | OUT is connected to TP8 and J3  |
-| Not Installed    | OUT is not connected TP8 and J3 |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed* | OUT is connected to TP8 and J3 |
+| Not Installed | OUT is not connected TP8 and J3 |
 
 *Default Position
 
 ## Table 5. Output Load Capacitor (JU7) Settings
 
-| SHUNT POSITION   | DESCRIPTION                       |
-|------------------|-----------------------------------|
-| Installed        | OUT is connected to C4 and C7     |
-| Not Installed*   | OUT is not connected to C4 and C7 |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed | OUT is connected to C4 and C7 |
+| Not Installed* | OUT is not connected to C4 and C7 |
 
 *Default Position
 
@@ -222,18 +222,18 @@ CONDITIONS: VIN  = 24V, I LIMIT = 0.3A, LATCHOFF MODE
 
 ## Component Suppliers
 
-| SUPPLIER            | WEBSITE             |
-|---------------------|---------------------|
-| Bourns, Inc         | www.bourns.com      |
-| Murata Americas     | www.murata.com      |
-| Panasonic Corp.     | www.panasonic.com   |
-| Little fuse         | www.littelfuse.com  |
-| TE connectivity     | www.te.com          |
-| SULLINS             | www.sullinscorp.com |
-| LUMEX               | www.lumex.com       |
-| KEYSTONE            | www.keyelco.com     |
-| Amphenol            | www.amphenol.com    |
-| DIODES INCORPORATED | www.diodes.com      |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Bourns, Inc | www.bourns.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| Little fuse | www.littelfuse.com |
+| TE connectivity | www.te.com |
+| SULLINS | www.sullinscorp.com |
+| LUMEX | www.lumex.com |
+| KEYSTONE | www.keyelco.com |
+| Amphenol | www.amphenol.com |
+| DIODES INCORPORATED | www.diodes.com |
 
 Note:
 
@@ -241,8 +241,8 @@ Indicate that you are using the MAX17613C when contacting these component suppli
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17613CEVKIT# | EV Kit |
 
 Evaluates: MAX17613C - 4.5V to 60V, 3A, Reverse-Voltage Protector with Forward Current Limit
@@ -251,48 +251,48 @@ Evaluates: MAX17613C - 4.5V to 60V, 3A, Reverse-Voltage Protector with Forward C
 
 ## MAX17613CEVKIT# EV Kit Bill of Materials
 
-|   S.No | Designator                   | Description                                                            |   Quantity | Manufacturer Part Number        |
-|--------|------------------------------|------------------------------------------------------------------------|------------|---------------------------------|
-|      1 | C1                           | 1µF, SMT Capacitor-X7R/25V (0603)                                      |          1 | Murata GRM188R71E105KA12        |
-|      2 | C2                           | 1µF, SMT Capacitor-X7R/100V (1206)                                     |          1 | Murata GRM31CR72A105KA01        |
-|      3 | C3                           | 4.7µF, SMT Capacitor-X7R/50V (1206)                                    |          1 | Murata GRJ31CR71H475KE11L       |
-|      4 | C7                           | 470µF, PTH Aluminum Capacitor-63V                                      |          1 | Panasonic EEUFR1J471B           |
-|      5 | D1                           | 40V,600W, TVS Diode (DO-214AA)                                         |          1 | Littlefuse SMBJ40CA             |
-|      6 | D2                           | 60V, 5A, Diode (DO-214AB)                                              |          1 | DIODES INCORPORATED B560CQ-13-F |
-|      7 | D3                           | Power Schottky Diode, 60V, 1A (SMA)                                    |          1 | DIODES INCORPORATED B160-13-f   |
-|      8 | LED1                         | 2.2V, 20mA, LED (1206)                                                 |          1 | Lumex SML-LX1206GC-TR           |
-|      9 | R1                           | 1kΩ, SMT Resistor 1% 100PPM (0805)                                     |          1 |                                 |
-|     10 | R2, R3                       | 10kΩ, SMT Resistor 1% 100PPM (0402)                                    |          2 |                                 |
-|     11 | R4                           | 150kΩ, SMT Resistor 1% 100PPM (0402)                                   |          1 |                                 |
-|     12 | R5, R13                      | 4.99kΩ, SMT Resistor 1% 100PPM (0402)                                  |          2 |                                 |
-|     13 | R6                           | 15kΩ, SMT Resistor 1% 100PPM (0402)                                    |          1 |                                 |
-|     14 | R7                           | 3kΩ, SMT Resistor 1% 100PPM (0402)                                     |          1 |                                 |
-|     15 | R8                           | 1.5kΩ, SMT Resistor 1% 100PPM (0402)                                   |          1 |                                 |
-|     16 | R14                          | 20kΩ, SMT Resistor 1% 100PPM (0402)                                    |          1 |                                 |
-|     17 | R15                          | 1.5kΩ, SMT Resistor 1% 100PPM (0402)                                   |          1 |                                 |
-|     18 | R16                          | 50kΩ, 0.5W, Trimmer Potentiometers 10% , 100PPM                        |          1 | BOURNS 3296W-503LF-ND           |
-|     19 | U1                           | 4.5V to 60V, 3A, Reverse-Voltage protector with Forward Current- Limit |          1 | MAXIM MAX17613CATP+T            |
-|     20 | TP1, TP2, TP4, TP5, TP7, TP9 | Black Test Point                                                       |          6 | KEYSTONE 5001                   |
-|     21 | TP3, TP6, TP8                | Red Test Point                                                         |          3 | KEYSTONE 5000                   |
-|     22 | SU1, SU3-SU7                 | Shunt Connector, Black Closed Top                                      |          6 | SULLINS STC02SYAN               |
-|     23 | J1                           | USB B connector                                                        |          1 | Amphenol 61729-0010BLF          |
-|     24 | J2, J3                       | 2-Pin Green PC Terminal Block                                          |          2 | TE Connectivity 282837-2        |
-|     25 | JU1                          | 2x4 Dual-Row Header                                                    |          1 | SULLINS PBC04DAAN               |
-|     26 | JU3, JU6, JU7                | 2-Pin Single-Row Header                                                |          3 | SULLINS PEC02SAAN               |
-|     27 | JU4, JU5                     | 3-Pin Single-Row Header                                                |          2 | SULLINS PEC03SAAN               |
-|     28 | C6                           | OPEN, SMT Capacitor (0603)                                             |          0 |                                 |
-|     29 | C4                           | OPEN, Capacitor, 470µF, 12.5mm Dia (PTH)                               |          0 |                                 |
-|     30 | D4                           | OPEN, 40V,600W, TVS Diode (DO-214AA)                                   |          0 |                                 |
+| S.No | Designator | Description | Quantity | Manufacturer Part Number |
+| - | - | - | - | - |
+| 1 | C1 | 1µF, SMT Capacitor-X7R/25V (0603) | 1 | Murata GRM188R71E105KA12 |
+| 2 | C2 | 1µF, SMT Capacitor-X7R/100V (1206) | 1 | Murata GRM31CR72A105KA01 |
+| 3 | C3 | 4.7µF, SMT Capacitor-X7R/50V (1206) | 1 | Murata GRJ31CR71H475KE11L |
+| 4 | C7 | 470µF, PTH Aluminum Capacitor-63V | 1 | Panasonic EEUFR1J471B |
+| 5 | D1 | 40V,600W, TVS Diode (DO-214AA) | 1 | Littlefuse SMBJ40CA |
+| 6 | D2 | 60V, 5A, Diode (DO-214AB) | 1 | DIODES INCORPORATED B560CQ-13-F |
+| 7 | D3 | Power Schottky Diode, 60V, 1A (SMA) | 1 | DIODES INCORPORATED B160-13-f |
+| 8 | LED1 | 2.2V, 20mA, LED (1206) | 1 | Lumex SML-LX1206GC-TR |
+| 9 | R1 | 1kΩ, SMT Resistor 1% 100PPM (0805) | 1 |  |
+| 10 | R2, R3 | 10kΩ, SMT Resistor 1% 100PPM (0402) | 2 |  |
+| 11 | R4 | 150kΩ, SMT Resistor 1% 100PPM (0402) | 1 |  |
+| 12 | R5, R13 | 4.99kΩ, SMT Resistor 1% 100PPM (0402) | 2 |  |
+| 13 | R6 | 15kΩ, SMT Resistor 1% 100PPM (0402) | 1 |  |
+| 14 | R7 | 3kΩ, SMT Resistor 1% 100PPM (0402) | 1 |  |
+| 15 | R8 | 1.5kΩ, SMT Resistor 1% 100PPM (0402) | 1 |  |
+| 16 | R14 | 20kΩ, SMT Resistor 1% 100PPM (0402) | 1 |  |
+| 17 | R15 | 1.5kΩ, SMT Resistor 1% 100PPM (0402) | 1 |  |
+| 18 | R16 | 50kΩ, 0.5W, Trimmer Potentiometers 10% , 100PPM | 1 | BOURNS 3296W-503LF-ND |
+| 19 | U1 | 4.5V to 60V, 3A, Reverse-Voltage protector with Forward Current- Limit | 1 | MAXIM MAX17613CATP+T |
+| 20 | TP1, TP2, TP4, TP5, TP7, TP9 | Black Test Point | 6 | KEYSTONE 5001 |
+| 21 | TP3, TP6, TP8 | Red Test Point | 3 | KEYSTONE 5000 |
+| 22 | SU1, SU3-SU7 | Shunt Connector, Black Closed Top | 6 | SULLINS STC02SYAN |
+| 23 | J1 | USB B connector | 1 | Amphenol 61729-0010BLF |
+| 24 | J2, J3 | 2-Pin Green PC Terminal Block | 2 | TE Connectivity 282837-2 |
+| 25 | JU1 | 2x4 Dual-Row Header | 1 | SULLINS PBC04DAAN |
+| 26 | JU3, JU6, JU7 | 2-Pin Single-Row Header | 3 | SULLINS PEC02SAAN |
+| 27 | JU4, JU5 | 3-Pin Single-Row Header | 2 | SULLINS PEC03SAAN |
+| 28 | C6 | OPEN, SMT Capacitor (0603) | 0 |  |
+| 29 | C4 | OPEN, Capacitor, 470µF, 12.5mm Dia (PTH) | 0 |  |
+| 30 | D4 | OPEN, 40V,600W, TVS Diode (DO-214AA) | 0 |  |
 
-| Default Jumper Table   | Default Jumper Table   |
-|------------------------|------------------------|
-| Jumper                 | Shunt Position         |
-| JU1                    | 3-4 short              |
-| JU3                    | Open                   |
-| JU4                    | Open                   |
-| JU5                    | 1-2 short              |
-| JU6                    | Short                  |
-| JU7                    | Open                   |
+| Default Jumper Table | Default Jumper Table |
+| - | - |
+| Jumper | Shunt Position |
+| JU1 | 3-4 short |
+| JU3 | Open |
+| JU4 | Open |
+| JU5 | 1-2 short |
+| JU6 | Short |
+| JU7 | Open |
 
 Evaluates: MAX17613C - 4.5V to 60V,
 
@@ -354,9 +354,9 @@ MAX17613CEVKIT# EV Kit -Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

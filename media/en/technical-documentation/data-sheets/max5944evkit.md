@@ -9,22 +9,22 @@ Firewire is a trademark of Apple Computer, Inc.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX5944EVKIT | 0 ° C to +70 ° C | 16 SO        |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5944EVKIT | 0 ° C to +70 ° C | 16 SO |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| C1, C3        |     0 | Not installed, electrolytic capacitors (16mm x 16.5mm)                                          |
-| C2, C5        |     2 | 1µF ± 10%, 50V X7R ceramic capacitors (1206) TDK C3225X7R1H105K                                 |
-| C4, C6        |     2 | 1µF ± 10%, 50V X7R ceramic capacitors (1210) TDK C3216X7R1H105K                                 |
-| C7, C8        |     2 | 1000pF ± 10%, 100V X7R ceramic capacitors (0603) TDK C1608X7R1H102K or Taiyo Yuden UMK107B102KZ |
-| C9-C12        |     0 | Not installed, ceramic capacitors (0603)                                                        |
-| C13, C14      |     0 | Not installed, electrolytic capacitors (8mm x10.2mm)                                            |
-| D1, D2        |     2 | Red LEDs (0603)                                                                                 |
-| J1, J2        |     2 | IEEE 1394 FireWire vertical connectors                                                          |
-| JU1, JU2, JU3 |     3 | 2-pin headers                                                                                   |
-| N1, N2        |     2 | 40V, 7.2A, dual n-channel MOSFETs (8 SO PowerPAK) Vishay Si7958DP                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 0 | Not installed, electrolytic capacitors (16mm x 16.5mm) |
+| C2, C5 | 2 | 1µF ± 10%, 50V X7R ceramic capacitors (1206) TDK C3225X7R1H105K |
+| C4, C6 | 2 | 1µF ± 10%, 50V X7R ceramic capacitors (1210) TDK C3216X7R1H105K |
+| C7, C8 | 2 | 1000pF ± 10%, 100V X7R ceramic capacitors (0603) TDK C1608X7R1H102K or Taiyo Yuden UMK107B102KZ |
+| C9-C12 | 0 | Not installed, ceramic capacitors (0603) |
+| C13, C14 | 0 | Not installed, electrolytic capacitors (8mm x10.2mm) |
+| D1, D2 | 2 | Red LEDs (0603) |
+| J1, J2 | 2 | IEEE 1394 FireWire vertical connectors |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| N1, N2 | 2 | 40V, 7.2A, dual n-channel MOSFETs (8 SO PowerPAK) Vishay Si7958DP |
 
 <!-- image -->
 
@@ -45,21 +45,21 @@ Firewire is a trademark of Apple Computer, Inc.
 
 ## Component List
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                                                      |
-|------------------------------------------------|-------|------------------------------------------------------------------|
-| R1, R2                                         |     2 | 0.03 Ω± 1%, 0.5W sense resistors (1206) IRC LRC-LR1206-01-R030-F |
-| R3, R5                                         |     2 | 100k Ω ± 1% resistors (0603)                                     |
-| R4, R6, R7, R8, R13, R14                       |     0 | Not installed, resistors (0805)                                  |
-| R9-R12                                         |     4 | 4.7k Ω ± 5% resistors (1206)                                     |
-| R15                                            |     1 | 10k Ω ± 5% resistor (0603)                                       |
-| R16, R17                                       |     2 | 150k Ω ± 5% resistors (0603)                                     |
-| TP1, TP2, TP4, TP5, FAULTA , FAULTB            |     6 | Miniature PC test points (red)                                   |
-| TP3, TP6-TP10                                  |     6 | Multipurpose PC test points (red)                                |
-| TP11-TP14                                      |     4 | Multipurpose PC test points (black)                              |
-| VINA, OUTA, VINB, OUTB, PGND, PGND, PGND, PGND |     8 | Noninsulated banana-jack connectors                              |
-| U1                                             |     1 | MAX5944ESE (16-pin SO)                                           |
-| -                                              |     3 | Shunts (JU1, JU2, JU3)                                           |
-| -                                              |     1 | MAX5944 EV kit PC board                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2 | 2 | 0.03 Ω± 1%, 0.5W sense resistors (1206) IRC LRC-LR1206-01-R030-F |
+| R3, R5 | 2 | 100k Ω ± 1% resistors (0603) |
+| R4, R6, R7, R8, R13, R14 | 0 | Not installed, resistors (0805) |
+| R9-R12 | 4 | 4.7k Ω ± 5% resistors (1206) |
+| R15 | 1 | 10k Ω ± 5% resistor (0603) |
+| R16, R17 | 2 | 150k Ω ± 5% resistors (0603) |
+| TP1, TP2, TP4, TP5, FAULTA , FAULTB | 6 | Miniature PC test points (red) |
+| TP3, TP6-TP10 | 6 | Multipurpose PC test points (red) |
+| TP11-TP14 | 4 | Multipurpose PC test points (black) |
+| VINA, OUTA, VINB, OUTB, PGND, PGND, PGND, PGND | 8 | Noninsulated banana-jack connectors |
+| U1 | 1 | MAX5944ESE (16-pin SO) |
+| - | 3 | Shunts (JU1, JU2, JU3) |
+| - | 1 | MAX5944 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -73,12 +73,12 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| IRC         | 361-992-7900 | www.irctt.com         |
-| Taiyo Yuden | 800-348-2496 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | www.component.tdk.com |
-| Vishay      | 203-268-6261 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| IRC | 361-992-7900 | www.irctt.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | 203-268-6261 | www.vishay.com |
 
 Note: Indicate that you are using the MAX5944 when contacting these component suppliers.
 
@@ -132,17 +132,17 @@ The MAX5944 EV kit channel A or channel B can be disabled by installing a shunt 
 
 ## Table 1. Jumper JU1 Configuration
 
-| SHUNT POSITION   | ONA PIN CONNECTION                    | EV KIT FUNCTION    |
-|------------------|---------------------------------------|--------------------|
-| Not installed    | Connected to VINA through resistor R3 | Channel A enabled  |
-| Installed        | Connected to GND                      | Channel A disabled |
+| SHUNT POSITION | ONA PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| Not installed | Connected to VINA through resistor R3 | Channel A enabled |
+| Installed | Connected to GND | Channel A disabled |
 
 Table 2. Jumper JU2 Configuration
 
-| SHUNT POSITION   | ONB PIN CONNECTION                    | EV KIT FUNCTION    |
-|------------------|---------------------------------------|--------------------|
-| Not installed    | Connected to VINB through resistor R5 | Channel B enabled  |
-| Installed        | Connected to GND                      | Channel B disabled |
+| SHUNT POSITION | ONB PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| Not installed | Connected to VINB through resistor R5 | Channel B enabled |
+| Installed | Connected to GND | Channel B disabled |
 
 <!-- image -->
 
@@ -154,10 +154,10 @@ The MAX5944 EV kit ORing function can be enabled or disabled by configuring jump
 
 Table 3. Jumper JU3 Configuration
 
-| SHUNT POSITION   | ONQ1 PIN CONNECTION                  | EV KIT FUNCTION   |
-|------------------|--------------------------------------|-------------------|
-| Not installed    | Connected to GND through resistor R5 | ORing enabled     |
-| Installed        | Connected to VINA                    | ORing disabled    |
+| SHUNT POSITION | ONQ1 PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| Not installed | Connected to GND through resistor R5 | ORing enabled |
+| Installed | Connected to VINA | ORing disabled |
 
 When the ORing function is disabled, the MAX5944 controller fully  enhances the ORing MOSFETs N1-A and N2-B during normal operation, regardless of the load-current condition. In this mode, current can flow from the output OUT\_ to the input VIN\_ if the voltage present at the OUT\_ terminal is higher than the voltage at the VIN\_ terminal. There is no active reverse current limiting in this mode.
 

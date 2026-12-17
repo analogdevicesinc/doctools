@@ -5,24 +5,24 @@ The MAX3971 evaluation kit (EV kit) simplifies evaluation  of  the  MAX3971 10.3
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C1-C4         |     4 | 0.001µF ± 10% ceramic capacitors (0402) Murata GRM36X7R102K050AD |
-| C6, CZ        |     2 | 0.1µF ± 10% ceramic capacitors (0603) Murata GRM39X7R104K016AD   |
-| C7            |     1 | 2.2µF ± 10% ceramic capacitor (1206) Murata GRM42-6X7R225K016AD  |
-| C8            |     1 | 33µF ± 10% tantalum capacitor AVX TAJC336K010                    |
-| C9, C16-C21   |     0 | Open                                                             |
-| C11-C14       |     4 | 0.1µF ± 10% ceramic capacitors (0402) Murata GRM36X5R104K010AD   |
-| J1-J4         |     4 | SMA connectors (edge-mount, tab contact)                         |
-| J6, J7        |     2 | Test points Digi-Key 5000K-ND                                    |
-| J8-J14        |     0 | Open                                                             |
-| JU1           |     1 | 1 × 3-pin header (0.1in center)                                  |
-| L1            |     1 | Murata BLM11HA102SG                                              |
-| R3, R4        |     0 | Open                                                             |
-| U1            |     1 | MAX3971UGP (20 QFN)                                              |
-| None          |     1 | Shunt                                                            |
-| None          |     1 | MAX3971 evaluation circuit board, Rev B                          |
-| None          |     1 | MAX3971 data sheet                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 0.001µF ± 10% ceramic capacitors (0402) Murata GRM36X7R102K050AD |
+| C6, CZ | 2 | 0.1µF ± 10% ceramic capacitors (0603) Murata GRM39X7R104K016AD |
+| C7 | 1 | 2.2µF ± 10% ceramic capacitor (1206) Murata GRM42-6X7R225K016AD |
+| C8 | 1 | 33µF ± 10% tantalum capacitor AVX TAJC336K010 |
+| C9, C16-C21 | 0 | Open |
+| C11-C14 | 4 | 0.1µF ± 10% ceramic capacitors (0402) Murata GRM36X5R104K010AD |
+| J1-J4 | 4 | SMA connectors (edge-mount, tab contact) |
+| J6, J7 | 2 | Test points Digi-Key 5000K-ND |
+| J8-J14 | 0 | Open |
+| JU1 | 1 | 1 × 3-pin header (0.1in center) |
+| L1 | 1 | Murata BLM11HA102SG |
+| R3, R4 | 0 | Open |
+| U1 | 1 | MAX3971UGP (20 QFN) |
+| None | 1 | Shunt |
+| None | 1 | MAX3971 evaluation circuit board, Rev B |
+| None | 1 | MAX3971 data sheet |
 
 <!-- image -->
 
@@ -34,16 +34,16 @@ The MAX3971 evaluation kit (EV kit) simplifies evaluation  of  the  MAX3971 10.3
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX3971EVKIT | 0°C to +85°C | 20 QFN*      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3971EVKIT | 0°C to +85°C | 20 QFN* |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3971 when contacting these component suppliers.
 

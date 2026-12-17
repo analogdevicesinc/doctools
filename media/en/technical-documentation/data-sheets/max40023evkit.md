@@ -129,21 +129,21 @@ Some applications require driving large capacitive loads. The  EV  kit  provides
 
 ## . Table 1. Jumper Descriptions (JU1-JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU1      | Pin 1            | Disconnects INM from GND                                      |
-| JU1      | 1-2*             | Connects IN- to GND through R1 for noninverting configuration |
-| JU2      | Pin 1*           | Disconnects INAP from GND                                     |
-| JU2      | 1-2              | Connects IN+ to GND through R2                                |
-| JU3      | 1-2*             | Connects SHDN to V DD to place device into normal operation   |
-| JU3      | 2-3              | Connects SHDN to GND to place device into shutdown operation  |
-| JU4      | 1-2*             | Connect VSS to GND                                            |
-| JU4      | 1                | Disconnect VSS to GND                                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Pin 1 | Disconnects INM from GND |
+| JU1 | 1-2* | Connects IN- to GND through R1 for noninverting configuration |
+| JU2 | Pin 1* | Disconnects INAP from GND |
+| JU2 | 1-2 | Connects IN+ to GND through R2 |
+| JU3 | 1-2* | Connects SHDN to V DD to place device into normal operation |
+| JU3 | 2-3 | Connects SHDN to GND to place device into shutdown operation |
+| JU4 | 1-2* | Connect VSS to GND |
+| JU4 | 1 | Disconnect VSS to GND |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40023EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -152,21 +152,21 @@ Some applications require driving large capacitive loads. The  EV  kit  provides
 
 ## MAX40023 EV Bill of Materials
 
-|   ITEM |   QTY | REF DES                       | MFG PART #                                                              | MANUFACTURER                          | VALUE        | DESCRIPTION                                                                                                                                                                        |
-|--------|-------|-------------------------------|-------------------------------------------------------------------------|---------------------------------------|--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     2 | C1, C7                        | C0603X7R500103JNP; C0603C103J5RAC                                       | VENKEL LTD;KEMET                      | 0.01UF       | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=+/                                                                               |
-|      2 |     2 | C2, C10                       | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL | MURATA;MURATA;MURATA; TAIYO YUDEN     | 4.7UF        | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                 |
-|      3 |     5 | GND, TP0_GND, TP4_GND-TP6_GND | 5011 KEYSTONE                                                           | 5011 KEYSTONE                         | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-|      4 |     3 | JU1, JU2, JU4                 | PCC02SAAN                                                               | SULLINS                               | PCC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                                                                           |
-|      5 |     1 | JU3                           | PCC03SAAN                                                               | SULLINS                               | PCC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                                                                           |
-|      6 |     1 | R1                            | CRCW06031K00FK; ERJ-3EKF1001                                            | VISHAY DALE;PANASONIC                 | 1K           | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                  |
-|      7 |     4 | R2, R6, R8, R12               | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL                          | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH  |              | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                                                                                                             |
-|      8 |     1 | R5                            | CRCW060310K0FK; ERJ-3EKF1002                                            | VISHAY DALE;PANASONIC                 | 10K          | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                 |
-|      9 |     4 | S1-S4                         | S1100-B;SX1100-B; STC02SYAN                                             | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B     | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                            |
-|     10 |     2 | TP1, TP2                      | 5000 KEYSTONE                                                           | 5000 KEYSTONE                         | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST        |
-|     11 |     3 | TP_INM, TP_INP, TP_OUT        | 5012 KEYSTONE                                                           | 5012 KEYSTONE                         | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-|     12 |     1 | U1                            | MAX40023ANT+                                                            | MAXIM                                 | MAX40023ANT+ | EVKIT PART - IC; MAX40023ANT+; PACKAGE OUTLINE: 21-100491; PACKAGE CODE: N60S1+1; WLP6                                                                                             |
-|     13 |     2 | VDD, VSS                      | 5010                                                                    | KEYSTONE                              | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; NOT FOR COLD TEST                                                            |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 2 | C1, C7 | C0603X7R500103JNP; C0603C103J5RAC | VENKEL LTD;KEMET | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=+/ |
+| 2 | 2 | C2, C10 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10; UMK316AB7475KL | MURATA;MURATA;MURATA; TAIYO YUDEN | 4.7UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | 5 | GND, TP0_GND, TP4_GND-TP6_GND | 5011 KEYSTONE | 5011 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 4 | 3 | JU1, JU2, JU4 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 5 | 1 | JU3 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 6 | 1 | R1 | CRCW06031K00FK; ERJ-3EKF1001 | VISHAY DALE;PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |
+| 7 | 4 | R2, R6, R8, R12 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH |  | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |
+| 8 | 1 | R5 | CRCW060310K0FK; ERJ-3EKF1002 | VISHAY DALE;PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
+| 9 | 4 | S1-S4 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON;SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 10 | 2 | TP1, TP2 | 5000 KEYSTONE | 5000 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 11 | 3 | TP_INM, TP_INP, TP_OUT | 5012 KEYSTONE | 5012 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 12 | 1 | U1 | MAX40023ANT+ | MAXIM | MAX40023ANT+ | EVKIT PART - IC; MAX40023ANT+; PACKAGE OUTLINE: 21-100491; PACKAGE CODE: N60S1+1; WLP6 |
+| 13 | 2 | VDD, VSS | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; NOT FOR COLD TEST |
 
 Evaluates: MAX40023
 
@@ -194,9 +194,9 @@ MAX40023 EV Kit PCB Layout-Top
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

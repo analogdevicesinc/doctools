@@ -9,14 +9,14 @@ The MAX8857A evaluation kit (EV kit) is a fully assembled and tested PCB for eva
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8857AEVKIT+ | EV Kit |
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                                                                     |
-|---------------------------|-------|---------------------------------------------------------------------------------------------------------------------------------|
-| C1-C4, C6, C7             |     6 | 22µF ±10%, 6.3V X5R ceramic capacitors (1206) AVX 12066D226K KEMET C1206C226K9P Taiyo Yuden JMK316BJ226KL or equivalent         |
-| C5, C8, C9, C10, C12, C13 |     6 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM219R60J106KE Taiyo Yuden JMK212BJ106KG TDK C2012X5R0J106K or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C6, C7 | 6 | 22µF ±10%, 6.3V X5R ceramic capacitors (1206) AVX 12066D226K KEMET C1206C226K9P Taiyo Yuden JMK316BJ226KL or equivalent |
+| C5, C8, C9, C10, C12, C13 | 6 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) Murata GRM219R60J106KE Taiyo Yuden JMK212BJ106KG TDK C2012X5R0J106K or equivalent |
 
 True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
@@ -46,48 +46,48 @@ True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C11           |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K Murata GRM188R60J105K |
-| C14, C16, C18 |     3 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K                   |
-| C15           |     1 | 3.3µF ±20%, 16V NeoCapacitor capacitor (1206) NEC/TOKIN PSLA1C335M                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K Murata GRM188R60J105K |
+| C14, C16, C18 | 3 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K |
+| C15 | 1 | 3.3µF ±20%, 16V NeoCapacitor capacitor (1206) NEC/TOKIN PSLA1C335M |
 
 ## MAX8857A Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION                    |   QTY | DESCRIPTION                                                                          |
-|--------------------------------|-------|--------------------------------------------------------------------------------------|
-| L3, L4, L5                     |     3 | 4.7µH, 0.95A power inductors (3mm x 3.2mm x 1.8mm) TOKO 1072AS-4R7M (DE2818C series) |
-| L6                             |     1 | 2.2µH, 1.35A power inductor (3mm x 3.2mm x 1.8mm) TOKO 1072AS-2R2M (DE2818C series)  |
-| L7                             |     1 | 10µH, 0.65A power inductor (3mm x 3.2mm x 1.8mm TOKO 1072AS-100M (DE2818C series)    |
-| R1                             |     1 | 402k Ω ±1% resistor (0402)                                                           |
-| R2, R6, R8, R10, R12, R14, R16 |     7 | 100k Ω ±1% resistors (0402)                                                          |
-| R3                             |     1 | 23.2k Ω ±1% resistor (0402)                                                          |
-| R4                             |     1 | 10k Ω ±1% resistor (0402)                                                            |
-| R5                             |     1 | 80.6k Ω ±1% resistor (0402)                                                          |
-| R7                             |     1 | 150k Ω ±1% resistor (0402)                                                           |
-| R9                             |     1 | 1.6M Ω ±1% resistor (0402)                                                           |
-| R11                            |     1 | 1.4M Ω ±1% resistor (0402)                                                           |
-| R13                            |     1 | 604k Ω ±1% resistor (0402)                                                           |
-| R15                            |     1 | 10 Ω ±1% resistor (0402)                                                             |
-| R17                            |     1 | 100 Ω ±1% resistor (0402)                                                            |
-| U1                             |     1 | Power-management IC (PMIC) (40 TQFN-EP*) Maxim MAX8857AETL+                          |
-| -                              |     1 | PCB: MAX8857A Evaluation Kit+                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L3, L4, L5 | 3 | 4.7µH, 0.95A power inductors (3mm x 3.2mm x 1.8mm) TOKO 1072AS-4R7M (DE2818C series) |
+| L6 | 1 | 2.2µH, 1.35A power inductor (3mm x 3.2mm x 1.8mm) TOKO 1072AS-2R2M (DE2818C series) |
+| L7 | 1 | 10µH, 0.65A power inductor (3mm x 3.2mm x 1.8mm TOKO 1072AS-100M (DE2818C series) |
+| R1 | 1 | 402k Ω ±1% resistor (0402) |
+| R2, R6, R8, R10, R12, R14, R16 | 7 | 100k Ω ±1% resistors (0402) |
+| R3 | 1 | 23.2k Ω ±1% resistor (0402) |
+| R4 | 1 | 10k Ω ±1% resistor (0402) |
+| R5 | 1 | 80.6k Ω ±1% resistor (0402) |
+| R7 | 1 | 150k Ω ±1% resistor (0402) |
+| R9 | 1 | 1.6M Ω ±1% resistor (0402) |
+| R11 | 1 | 1.4M Ω ±1% resistor (0402) |
+| R13 | 1 | 604k Ω ±1% resistor (0402) |
+| R15 | 1 | 10 Ω ±1% resistor (0402) |
+| R17 | 1 | 100 Ω ±1% resistor (0402) |
+| U1 | 1 | Power-management IC (PMIC) (40 TQFN-EP*) Maxim MAX8857AETL+ |
+| - | 1 | PCB: MAX8857A Evaluation Kit+ |
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                                                                                |
-|------------------------------------------------|-------|--------------------------------------------------------------------------------------------|
-| C17                                            |     1 | 2.2µF ±10%, 25V X5R ceramic capacitor (0805) Taiyo Yuden TMK212BJ225K                      |
-| C19                                            |     1 | 10µF ±10%, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ106M Murata GRM21BR61C106K |
-| C20, C21                                       |     2 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Taiyo Yuden LMK105BJ104KV TDK C1005X5R1C104K |
-| C22, C23                                       |     0 | Not installed, capacitors (0402)                                                           |
-| C24                                            |     1 | 100pF ±10%, 50V C0G ceramic capacitor (0402) Taiyo Yuden UMK105CG101KV                     |
-| D1, D2, D3                                     |     3 | 40V, 500mA Schottky diodes (SOD123) Central Semi CMHSH5-4                                  |
-| D4, D5                                         |     2 | White surface-mount LEDs Nichia NCSW215T                                                   |
-| D6, D7                                         |     0 | Not installed-PCB short                                                                    |
-| JU1, ONBST, ONINV, ONLED, ONM, ONSD, ONSU, ONZ |     8 | 2-pin headers, 0.1in Sullins PEC36SAAN or equivalent                                       |
-| L1                                             |     1 | 2µH, 2.47A power inductor (6.3mm x 6.2mm x 2mm) TOKO A918CY-2R0M (D62LCB series)           |
-| L2                                             |     1 | 1µH, 2.3A power inductor (4.1mm x 4.1mm x 1.2mm) TOKO A1101AS-1R0M (DEA4012CK series)      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C17 | 1 | 2.2µF ±10%, 25V X5R ceramic capacitor (0805) Taiyo Yuden TMK212BJ225K |
+| C19 | 1 | 10µF ±10%, 16V X5R ceramic capacitor (0805) Taiyo Yuden EMK212BJ106M Murata GRM21BR61C106K |
+| C20, C21 | 2 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) Taiyo Yuden LMK105BJ104KV TDK C1005X5R1C104K |
+| C22, C23 | 0 | Not installed, capacitors (0402) |
+| C24 | 1 | 100pF ±10%, 50V C0G ceramic capacitor (0402) Taiyo Yuden UMK105CG101KV |
+| D1, D2, D3 | 3 | 40V, 500mA Schottky diodes (SOD123) Central Semi CMHSH5-4 |
+| D4, D5 | 2 | White surface-mount LEDs Nichia NCSW215T |
+| D6, D7 | 0 | Not installed-PCB short |
+| JU1, ONBST, ONINV, ONLED, ONM, ONSD, ONSU, ONZ | 8 | 2-pin headers, 0.1in Sullins PEC36SAAN or equivalent |
+| L1 | 1 | 2µH, 2.47A power inductor (6.3mm x 6.2mm x 2mm) TOKO A918CY-2R0M (D62LCB series) |
+| L2 | 1 | 1µH, 2.3A power inductor (4.1mm x 4.1mm x 1.2mm) TOKO A1101AS-1R0M (DEA4012CK series) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -95,18 +95,18 @@ True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| NEC/TOKIN America, Inc.                | 408-324-1790 | www.nec-tokinamerica.com    |
-| Nichia Corp.                           | 248-352-6575 | www.nichia.com              |
-| Sullins Electronics Corp               | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
+| NEC/TOKIN America, Inc. | 408-324-1790 | www.nec-tokinamerica.com |
+| Nichia Corp. | 248-352-6575 | www.nichia.com |
+| Sullins Electronics Corp | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX8857A when contacting these component suppliers.
 
@@ -165,15 +165,15 @@ The SDZ step-down converter (VSDZ) is set to 2.5V. To enable VSDZ, install a shu
 
 Table 1. Default EV Kit Output Voltages and Output Current
 
-| OUTPUT   | VOLTAGE (V)   |   CURRENT (mA) |
-|----------|---------------|----------------|
-| SU       | 5             |            500 |
-| MAIN     | 3.3           |            300 |
-| SD       | 1.8           |            250 |
-| SDZ      | 2.5           |            200 |
-| CCDBST   | 15            |             30 |
-| CCDINV   | -7.5          |             80 |
-| LEDBST   | -             |             25 |
+| OUTPUT | VOLTAGE (V) | CURRENT (mA) |
+| - | - | - |
+| SU | 5 | 500 |
+| MAIN | 3.3 | 300 |
+| SD | 1.8 | 250 |
+| SDZ | 2.5 | 200 |
+| CCDBST | 15 | 30 |
+| CCDINV | -7.5 | 80 |
+| LEDBST | - | 25 |
 
 ## CCDBST Step-Up Converter (VCCDBST)
 
@@ -199,15 +199,15 @@ The SU step-up converter (VSU) is adjustable from 3.3V to 5V using the following
 
 ## Table 2. Jumper Functions
 
-| LABEL (JUMPER)   | OUTPUT   | SHUNT ON   | SHUNT OFF   |
-|------------------|----------|------------|-------------|
-| ONSU             | SU       | On*        | Off         |
-| ONM              | MAIN     | On*        | Off         |
-| ONSD             | SDZ      | On*        | Off         |
-| ONZ              | SD       | On*        | Off         |
-| ONBST            | CCDBST   | On*        | Off         |
-| ONINV            | CCDINV   | On*        | Off         |
-| ONLED            | LEDBST   | On*        | Off         |
+| LABEL (JUMPER) | OUTPUT | SHUNT ON | SHUNT OFF |
+| - | - | - | - |
+| ONSU | SU | On* | Off |
+| ONM | MAIN | On* | Off |
+| ONSD | SDZ | On* | Off |
+| ONZ | SD | On* | Off |
+| ONBST | CCDBST | On* | Off |
+| ONINV | CCDINV | On* | Off |
+| ONLED | LEDBST | On* | Off |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

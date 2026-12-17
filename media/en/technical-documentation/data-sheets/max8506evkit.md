@@ -3,13 +3,13 @@
 
 The MAX8506 evaluation kit (EV kit) is a fully assembled and tested surface-mount circuit board that demonstrates the MAX8506 1MHz pulse-width-modulated (PWM) step-down DC-DC converter optimized for powering the power amplifier (PA) in wireless applications. The EV kit can dynamically control the output voltage in the 0.4V to VIN range from a 2.6V to 5.5V input. It can deliver 600mA of load current. The MAX8506 EV kit can also be used to evaluate the MAX8507, which has a different  gain,  and  the  MAX8508, whose output can be externally programmed for fixed 0.75V to 3.4V.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1            |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ225K TDK C1608X5R0J225K  |
-| C2            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K                           |
-| C3            |     1 | 0.22µF ±20%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ224MA TDK C1608X7R1C224M |
-| C4            |     1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152K TDK C1608X7R1H152K     |
-| C5            |     1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) Taiyo Yuden LMK105BJ104KV TDK C1005X5R1A104K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ225K TDK C1608X5R0J225K |
+| C2 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K |
+| C3 | 1 | 0.22µF ±20%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ224MA TDK C1608X7R1C224M |
+| C4 | 1 | 1500pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152K TDK C1608X7R1H152K |
+| C5 | 1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) Taiyo Yuden LMK105BJ104KV TDK C1005X5R1A104K |
 
 <!-- image -->
 
@@ -25,24 +25,24 @@ The MAX8506 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE              |
-|--------------|------------------|-------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8506EVKIT | 0 ° C to +70 ° C | 16 Thin QFN (4mm x 4mm) |
 
 Note: To evaluate the other devices, MAX8507/MAX8508, order a MAX8507ETE/MAX8508ETE free sample with the MAX8506EVKIT.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C6            |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H101J TDK C1005C0G1H101J |
-| L1            |     1 | 4.7µH inductor Sumida CDRH2D18/HP-4R7NC TOKO1001AS-4R7M                              |
-| R1            |     1 | 10k Ω ±5% resistor (0603)                                                            |
-| R2            |     0 | Not installed, resistor (0402)                                                       |
-| U1            |     1 | MAX8506ETE (16-pin thin QFN 4mm x 4mm)                                               |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                        |
-| None          |     3 | Shunts                                                                               |
-| None          |     1 | MAX8506 PC board                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H101J TDK C1005C0G1H101J |
+| L1 | 1 | 4.7µH inductor Sumida CDRH2D18/HP-4R7NC TOKO1001AS-4R7M |
+| R1 | 1 | 10k Ω ±5% resistor (0603) |
+| R2 | 0 | Not installed, resistor (0402) |
+| U1 | 1 | MAX8506ETE (16-pin thin QFN 4mm x 4mm) |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| None | 3 | Shunts |
+| None | 1 | MAX8506 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -54,13 +54,13 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Sumida      | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| TOKO        | 847-297-0070 | 847-699-1194 | www.tokoam.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| TOKO | 847-297-0070 | 847-699-1194 | www.tokoam.com |
 
 Note: Please indicate that you are using the MAX8506/MAX8507/MAX8508 when contacting these component suppliers.
 
@@ -82,11 +82,11 @@ The MAX8506 EV kit circuit board demonstrates the MAX8506 1MHz, PWM, step-down D
 
 ## Table 1. Jumper JU1 ( SHDN )
 
-| SHUNT LOCATION   | SHDN PIN              | MAX8506 OUTPUT                                                                             |
-|------------------|-----------------------|--------------------------------------------------------------------------------------------|
-| Pins 1 and 2     | Connected to VIN      | Output enabled, VOUT = 1.76 x REFIN                                                        |
-| Pins 2 and 3     | Connected to GND      | Shutdown, VOUT = 0V                                                                        |
-| None             | Connected to SHDN pad | Output controlled by the user (user-supplied control signal must be connected to SHDN pad) |
+| SHUNT LOCATION | SHDN PIN | MAX8506 OUTPUT |
+| - | - | - |
+| Pins 1 and 2 | Connected to VIN | Output enabled, VOUT = 1.76 x REFIN |
+| Pins 2 and 3 | Connected to GND | Shutdown, VOUT = 0V |
+| None | Connected to SHDN pad | Output controlled by the user (user-supplied control signal must be connected to SHDN pad) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -108,19 +108,19 @@ Installing  a  shunt  across  pins  2  and  3  of  jumper  JU3 enables skip-mode
 
 ## Table 2. Jumper JU2 (HP)
 
-| SHUNT LOCATION   | HP PIN              | EV KIT OPERATION                                                                         |
-|------------------|---------------------|------------------------------------------------------------------------------------------|
-| Pins 1 and 2     | Connected to VIN    | High-power bypass mode enabled, VOUT = VIN                                               |
-| Pins 2 and 3     | Connected to GND    | High-power bypass mode disabled                                                          |
-| None             | Connected to HP pad | Output controlled by the user (user-supplied control signal must be connected to HP pad) |
+| SHUNT LOCATION | HP PIN | EV KIT OPERATION |
+| - | - | - |
+| Pins 1 and 2 | Connected to VIN | High-power bypass mode enabled, VOUT = VIN |
+| Pins 2 and 3 | Connected to GND | High-power bypass mode disabled |
+| None | Connected to HP pad | Output controlled by the user (user-supplied control signal must be connected to HP pad) |
 
 ## Table 3. Jumper JU3 ( SKIP )
 
-| SHUNT LOCATION   | SKIP PIN              | OPERATION MODE                                                                                     |
-|------------------|-----------------------|----------------------------------------------------------------------------------------------------|
-| Pins 1 and 2     | Connected to VIN      | PWM mode at all loads                                                                              |
-| Pins 2 and 3     | Connected to GND      | SKIP mode at light loads and PWM mode at medium and heavy loads                                    |
-| None             | Connected to SKIP pad | Operation mode controlled by the user (user-supplied control signal must be connected to SKIP pad) |
+| SHUNT LOCATION | SKIP PIN | OPERATION MODE |
+| - | - | - |
+| Pins 1 and 2 | Connected to VIN | PWM mode at all loads |
+| Pins 2 and 3 | Connected to GND | SKIP mode at light loads and PWM mode at medium and heavy loads |
+| None | Connected to SKIP pad | Operation mode controlled by the user (user-supplied control signal must be connected to SKIP pad) |
 
 sampling frequencies. Forced-PWM operation uses higher supply current with no load compared to skip mode. See Table 3 for JU3 configuration.
 

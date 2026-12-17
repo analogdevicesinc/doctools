@@ -9,20 +9,20 @@
 
 (Note 1)
 
-| Power Supply Voltage..............................................5.5V        |
-|-------------------------------------------------------------------------------|
+| Power Supply Voltage..............................................5.5V |
+| - |
 | Enable Voltage .....................................................0V , V CC |
 
 ## DICE/DWF ELECTRICAL TEST LIMITS T A  = 25°C. V IN  = 3.6V , unless otherwise noted.
 
-| PARAMETER               | CONDITIONS         | MIN   | MAX   | UNITS   |
-|-------------------------|--------------------|-------|-------|---------|
-| Power Supply            |                    |       |       |         |
-| Supply Voltage          |                    | 2.7   | 5.25  | V       |
-| Supply Current (Note 2) | EN = High          | 5     | 9     | mA      |
-| Shutdown Current        | EN = Low           |       | 10    | µA      |
-| Output Interface        |                    |       |       |         |
-| Output DC Voltage       | No RF Input Signal |       | 450   | mV      |
+| PARAMETER | CONDITIONS | MIN | MAX | UNITS |
+| - | - | - | - | - |
+| Power Supply |  |  |  |  |
+| Supply Voltage |  | 2.7 | 5.25 | V |
+| Supply Current (Note 2) | EN = High | 5 | 9 | mA |
+| Shutdown Current | EN = Low |  | 10 | µA |
+| Output Interface |  |  |  |  |
+| Output DC Voltage | No RF Input Signal |  | 450 | mV |
 
 Note 1: Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage to the device. Exposure to any Absolute Maximum Rating condition for extended periods may affect device reliability and lifetime.
 
@@ -43,9 +43,9 @@ Note 2: Supply Current is production tested at T A  = -10°C and T A  = +25°C.
 
 ## DIE CROSS REFERENCE
 
-| LTC ® Finished Part Number   | Order Part Number   |
-|------------------------------|---------------------|
-| LT ® 5534                    | LT5534DICE          |
+| LTC ® Finished Part Number | Order Part Number |
+| - | - |
+| LT ® 5534 | LT5534DICE |
 
 Please refer to ADI standard product data sheet for other applicable product information.
 
@@ -55,10 +55,10 @@ LT534
 
 ## REVISION HISTORY
 
-| REV   | DATE   | DESCRIPTION               | PAGE NUMBER   |
-|-------|--------|---------------------------|---------------|
-| 0     | 1/14   | Initial release           | -             |
-| A     | 12/24  | Updated Order Information | 1             |
+| REV | DATE | DESCRIPTION | PAGE NUMBER |
+| - | - | - | - |
+| 0 | 1/14 | Initial release | - |
+| A | 12/24 | Updated Order Information | 1 |
 
 ## DICE SPECIFICATION
 

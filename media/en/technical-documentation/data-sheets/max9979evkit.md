@@ -7,8 +7,8 @@ The MAX9979 evaluation kit (EV kit) is a fully assembled and  tested  PCB  that 
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9979EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -17,13 +17,13 @@ Windows is a registered trademark and registered service mark of Microsoft Corpo
 
 ## Component List
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                         |
-|-----------------------------------|-------|---------------------------------------------------------------------|
-| C1-C7, C9-C14, C16, C17, C18      |    16 | 10nF ±10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K  |
-| C19                               |     1 | 10µF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K   |
-| C20, C23, C24, C27, C28, C30, C31 |     7 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
-| C21, C22, C25, C26, C29           |     5 | 1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K   |
-| C43, C54, C56                     |     3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C7, C9-C14, C16, C17, C18 | 16 | 10nF ±10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K |
+| C19 | 1 | 10µF ±10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K |
+| C20, C23, C24, C27, C28, C30, C31 | 7 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K |
+| C21, C22, C25, C26, C29 | 5 | 1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K |
+| C43, C54, C56 | 3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M |
 
 ## Features
 
@@ -45,13 +45,13 @@ Windows is a registered trademark and registered service mark of Microsoft Corpo
 - Proven PCB Layout
 - Fully Assembled and Tested
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                              |
-|-------------------|-------|--------------------------------------------------------------------------|
-| C44, C45          |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J        |
-| C46               |     1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
-| C47-C52, C59, C60 |     8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K      |
-| C53, C55, C61-C72 |    14 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K        |
-| C57, C58          |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C44, C45 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C46 | 1 | 0.033µF ±10%, 16V X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA |
+| C47-C52, C59, C60 | 8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C53, C55, C61-C72 | 14 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K |
+| C57, C58 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
 
 <!-- image -->
 
@@ -61,59 +61,59 @@ Evaluates: MAX9979
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| D1            |     1 | Red LED (0603) Panasonic LNJ208RARA                     |
-| J1-J18        |    18 | SMAconnectors                                           |
-| J19, J20      |     2 | 75Ω BNC female jacks                                    |
-| J21           |     1 | Dual-row (2 x 12) 24-pin header                         |
-| J22, J23, J24 |     3 | Banana jacks, uninsulated panel jacks                   |
-| J31           |     1 | USB type-B, right-angle PC-mount receptacle             |
-| JU1-JU12      |    12 | 3-pin headers                                           |
-| JU14-JU22     |     9 | 2-pin headers                                           |
-| L1            |     1 | Ferrite bead TDK MMZ1608R301A (0603)                    |
-| L7, L8        |     2 | 10µH ±10%, 340mΩ inductors (1210) Panasonic ELJ-EA100KF |
-| R1            |     1 | 100Ω SMT cermet trimmer                                 |
-| R2            |     1 | 220Ω ±5% resistor (0603)                                |
-| R3-R7         |     5 | 1kΩ ±5% resistors (0603)                                |
-| R9            |     1 | 0Ω ±5% resistor (0603)                                  |
-| R10, R11      |     2 | 27Ω ±5% resistors (0603)                                |
-| R12           |     1 | 1.5kΩ ±5% resistor (0603)                               |
-| R13           |     1 | 470Ω ±5% resistor (0603)                                |
-| R14           |     1 | 2.2kΩ ±5% resistor (0603)                               |
-| R15           |     1 | 10kΩ ±5% resistor (0603)                                |
-| R16           |     1 | 169kΩ ±1% resistor (0603)                               |
-| R17           |     1 | 100kΩ ±1% resistor (0603)                               |
-| R18-R22       |     0 | Not installed, resistors-short (PC trace) (0603)        |
-| R23           |     1 | 500Ω SMT cermet trimmer                                 |
-| R24, R28, R30 |     3 | 243Ω ±1% resistors (0603)                               |
-| R25           |     1 | 147Ω ±1% resistor (0603)                                |
-| R26           |     1 | 301Ω ±1% resistor (0603)                                |
-| R27           |     1 | 475Ω ±1% resistor (0603)                                |
-| R29           |     1 | 301Ω ±1% resistor (0603)                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | Red LED (0603) Panasonic LNJ208RARA |
+| J1-J18 | 18 | SMAconnectors |
+| J19, J20 | 2 | 75Ω BNC female jacks |
+| J21 | 1 | Dual-row (2 x 12) 24-pin header |
+| J22, J23, J24 | 3 | Banana jacks, uninsulated panel jacks |
+| J31 | 1 | USB type-B, right-angle PC-mount receptacle |
+| JU1-JU12 | 12 | 3-pin headers |
+| JU14-JU22 | 9 | 2-pin headers |
+| L1 | 1 | Ferrite bead TDK MMZ1608R301A (0603) |
+| L7, L8 | 2 | 10µH ±10%, 340mΩ inductors (1210) Panasonic ELJ-EA100KF |
+| R1 | 1 | 100Ω SMT cermet trimmer |
+| R2 | 1 | 220Ω ±5% resistor (0603) |
+| R3-R7 | 5 | 1kΩ ±5% resistors (0603) |
+| R9 | 1 | 0Ω ±5% resistor (0603) |
+| R10, R11 | 2 | 27Ω ±5% resistors (0603) |
+| R12 | 1 | 1.5kΩ ±5% resistor (0603) |
+| R13 | 1 | 470Ω ±5% resistor (0603) |
+| R14 | 1 | 2.2kΩ ±5% resistor (0603) |
+| R15 | 1 | 10kΩ ±5% resistor (0603) |
+| R16 | 1 | 169kΩ ±1% resistor (0603) |
+| R17 | 1 | 100kΩ ±1% resistor (0603) |
+| R18-R22 | 0 | Not installed, resistors-short (PC trace) (0603) |
+| R23 | 1 | 500Ω SMT cermet trimmer |
+| R24, R28, R30 | 3 | 243Ω ±1% resistors (0603) |
+| R25 | 1 | 147Ω ±1% resistor (0603) |
+| R26 | 1 | 301Ω ±1% resistor (0603) |
+| R27 | 1 | 475Ω ±1% resistor (0603) |
+| R29 | 1 | 301Ω ±1% resistor (0603) |
 
 Evaluates: MAX9979
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| R31           |     1 | 1.5kΩ ±1% resistor (0603)                                         |
-| TP1-TP23      |    23 | Test points                                                       |
-| U1            |     1 | Dual PEIC withPMU (68 TQFN-EP-IDP*) Maxim MAX9979KCTK+            |
-| U2            |     1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+                |
-| U3            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T                       |
-| U4            |     1 | UART-to-USB converter (32 TQFP)                                   |
-| U5            |     1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO)               |
-| U6            |     1 | Microcontroller (68 QFN-EP**) Maxim MAXQ2000-RAX+                 |
-| U7            |     1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+T       |
-| U8-U13        |     6 | Level translator (10 µMAX® ) Maxim MAX1840EUB+                    |
-| U14, U15, U16 |     3 | LDOs (TO-263)                                                     |
-| Y1            |     1 | 16MHz crystal (HCM49) Citizen Finedevice Co Ltd HCM4916000000ABJT |
-| Y2            |     1 | 6MHz crystal (HCM49) Citizen Finedevice Co Ltd HCM496000000ABJT   |
-| Y3            |     0 | Not installed, crystal                                            |
-| -             |     1 | Heat pad                                                          |
-| -             |     1 | Heatsink                                                          |
-| -             |    21 | Shunts                                                            |
-| -             |     1 | PCB: MAX9979 Evaluation Kit+                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R31 | 1 | 1.5kΩ ±1% resistor (0603) |
+| TP1-TP23 | 23 | Test points |
+| U1 | 1 | Dual PEIC withPMU (68 TQFN-EP-IDP*) Maxim MAX9979KCTK+ |
+| U2 | 1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+ |
+| U3 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+T |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
+| U5 | 1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO) |
+| U6 | 1 | Microcontroller (68 QFN-EP**) Maxim MAXQ2000-RAX+ |
+| U7 | 1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+T |
+| U8-U13 | 6 | Level translator (10 µMAX® ) Maxim MAX1840EUB+ |
+| U14, U15, U16 | 3 | LDOs (TO-263) |
+| Y1 | 1 | 16MHz crystal (HCM49) Citizen Finedevice Co Ltd HCM4916000000ABJT |
+| Y2 | 1 | 6MHz crystal (HCM49) Citizen Finedevice Co Ltd HCM496000000ABJT |
+| Y3 | 0 | Not installed, crystal |
+| - | 1 | Heat pad |
+| - | 1 | Heatsink |
+| - | 21 | Shunts |
+| - | 1 | PCB: MAX9979 Evaluation Kit+ |
 
 μMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -266,31 +266,31 @@ The  high-speed  digital  inputs  (DATA0/NDATA0,  RCV0/ NRCV0, DATA1/NDATA1, and
 
 ## Table 1. Test Points and Their Functions
 
-| TEST POINT   | SIGNAL    | FUNCTION                                 |
-|--------------|-----------|------------------------------------------|
-| TP1          | MEAS0     | PMU analog output for channel 0          |
-| TP2          | DUTHI0    | PMU comparator high output for channel 0 |
-| TP3          | DUTLO0    | PMU comparator low output for channel 0  |
-| TP4          | REF       | Reference for the MAX9979, +2.5V nominal |
-| TP5          | DGS       | Device ground sense                      |
-| TP6          | DUTLO1    | PMU comparator low output for channel 1  |
-| TP7          | DUTHI1    | PMU comparator high output for channel 1 |
-| TP8          | MEAS1     | PMU analog output for channel 1          |
-| TP9          | SENSE0    | PMU remote sense for channel 0           |
-| TP10         | TEMPSNS   | MAX9979 die temperature indicator        |
-| TP11         | SENSE1    | PMU remote sense for channel 1           |
-| TP12         | DOUT      | Serial data output                       |
-| TP13         | DIN       | Serial data input                        |
-| TP14         | SCLK      | Serial clock                             |
-| TP15         | CS        | Chip select                              |
-| TP16         | LOAD      | Load                                     |
-| TP17         | VHHEN0    | High-voltage enable, channel 0           |
-| TP18         | VHHEN1    | High-voltage enable, channel 1           |
-| TP19         | LLEAKP0   | Low-leakage enable, channel 0            |
-| TP20         | LLEAKP1   | Low-leakage enable, channel 1            |
-| TP21         | HIZMEASP0 | High-impedance enable, channel 0         |
-| TP22         | HIZMEASP1 | High-impedance enable, channel 1         |
-| TP23         | RST       | Serial reset                             |
+| TEST POINT | SIGNAL | FUNCTION |
+| - | - | - |
+| TP1 | MEAS0 | PMU analog output for channel 0 |
+| TP2 | DUTHI0 | PMU comparator high output for channel 0 |
+| TP3 | DUTLO0 | PMU comparator low output for channel 0 |
+| TP4 | REF | Reference for the MAX9979, +2.5V nominal |
+| TP5 | DGS | Device ground sense |
+| TP6 | DUTLO1 | PMU comparator low output for channel 1 |
+| TP7 | DUTHI1 | PMU comparator high output for channel 1 |
+| TP8 | MEAS1 | PMU analog output for channel 1 |
+| TP9 | SENSE0 | PMU remote sense for channel 0 |
+| TP10 | TEMPSNS | MAX9979 die temperature indicator |
+| TP11 | SENSE1 | PMU remote sense for channel 1 |
+| TP12 | DOUT | Serial data output |
+| TP13 | DIN | Serial data input |
+| TP14 | SCLK | Serial clock |
+| TP15 | CS | Chip select |
+| TP16 | LOAD | Load |
+| TP17 | VHHEN0 | High-voltage enable, channel 0 |
+| TP18 | VHHEN1 | High-voltage enable, channel 1 |
+| TP19 | LLEAKP0 | Low-leakage enable, channel 0 |
+| TP20 | LLEAKP1 | Low-leakage enable, channel 1 |
+| TP21 | HIZMEASP0 | High-impedance enable, channel 0 |
+| TP22 | HIZMEASP1 | High-impedance enable, channel 1 |
+| TP23 | RST | Serial reset |
 
 │
 
@@ -326,24 +326,24 @@ Table 2 and Table 3 provide a list for jumper settings.
 
 Table 2. Digital Interface Jumper Settings (JU1-JU12)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                 |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the DOUT pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator    |
-| JU1      | 2-3              | Connects the external DOUT signal to the J21-1 pin of the J21 connector                                     |
-| JU2      | 1-2*             | Connects the DIN pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator     |
-| JU2      | 2-3              | Connects the external DIN signal to the J21-3 pin of the J21 connector                                      |
-| JU3      | 1-2*             | Connects the SCLK pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator    |
-| JU3      | 2-3              | Connects the external SCLK signal to the J21-5 pin of the J21 connector                                     |
-| JU4      | 1-2*             | Connects the CS pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator      |
-| JU4      | 2-3              | Connects the external CS signal to the J21-7 pin of the J21 connector                                       |
-| JU5      | 1-2*             | Connects the LOAD pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator    |
-| JU5      | 2-3              | Connects the external LOAD signal to the J21-9 pin of the J21 connector                                     |
-| JU6      | 1-2*             | Connects the VHHEN0 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator  |
-| JU6      | 2-3              | Connects the external VHHEN0 signal to the J21-11 pin of the J21 connector                                  |
-| JU7      | 1-2*             | Connects the VHHEN1 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator  |
-| JU7      | 2-3              | Connects the external VHHEN1 signal to the J21-13 pin of the J21 connector                                  |
-| JU8      | 1-2*             | Connects the LLEAKP0 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
-| JU8      | 2-3              | Connects the external LLEAKP0 signal to the J21-15 pin of the J21 connector                                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the DOUT pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU1 | 2-3 | Connects the external DOUT signal to the J21-1 pin of the J21 connector |
+| JU2 | 1-2* | Connects the DIN pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU2 | 2-3 | Connects the external DIN signal to the J21-3 pin of the J21 connector |
+| JU3 | 1-2* | Connects the SCLK pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU3 | 2-3 | Connects the external SCLK signal to the J21-5 pin of the J21 connector |
+| JU4 | 1-2* | Connects the CS pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU4 | 2-3 | Connects the external CS signal to the J21-7 pin of the J21 connector |
+| JU5 | 1-2* | Connects the LOAD pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU5 | 2-3 | Connects the external LOAD signal to the J21-9 pin of the J21 connector |
+| JU6 | 1-2* | Connects the VHHEN0 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU6 | 2-3 | Connects the external VHHEN0 signal to the J21-11 pin of the J21 connector |
+| JU7 | 1-2* | Connects the VHHEN1 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU7 | 2-3 | Connects the external VHHEN1 signal to the J21-13 pin of the J21 connector |
+| JU8 | 1-2* | Connects the LLEAKP0 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU8 | 2-3 | Connects the external LLEAKP0 signal to the J21-15 pin of the J21 connector |
 
 │
 
@@ -351,39 +351,39 @@ Evaluates: MAX9979
 
 Table 2. Digital Interface Jumper Settings (JU1-JU12) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                   |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------|
-| JU9      | 1-2*             | Connects the LLEAKP1 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator   |
-| JU9      | 2-3              | Connects the external LLEAKP1 signal to the J21-17 pin of the J21 connector                                   |
-| JU10     | 1-2*             | Connects the HIZMEASP0 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
-| JU10     | 2-3              | Connects the external HIZMEASP0 signal to the J21-19 pin of the J21 connector                                 |
-| JU11     | 1-2*             | Connects the HIZMEASP1 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
-| JU11     | 2-3              | Connects the external HIZMEASP1 signal to the J21-21 pin of the J21 connector                                 |
-| JU12     | 1-2*             | Connects the RST pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator       |
-| JU12     | 2-3              | Connects the external RST signal to the J21-23 pin of the J21 connector                                       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU9 | 1-2* | Connects the LLEAKP1 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU9 | 2-3 | Connects the external LLEAKP1 signal to the J21-17 pin of the J21 connector |
+| JU10 | 1-2* | Connects the HIZMEASP0 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU10 | 2-3 | Connects the external HIZMEASP0 signal to the J21-19 pin of the J21 connector |
+| JU11 | 1-2* | Connects the HIZMEASP1 pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU11 | 2-3 | Connects the external HIZMEASP1 signal to the J21-21 pin of the J21 connector |
+| JU12 | 1-2* | Connects the RST pin of the MAX9979 to the on-board MAXQ2000 microcontroller through a level translator |
+| JU12 | 2-3 | Connects the external RST signal to the J21-23 pin of the J21 connector |
 
 ## Table 3. Power Supplies Jumper Settings (JU14-JU22)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                               |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------|
-| JU14     | 1-2*             | Connects the ADJ pin of the regulator (U16) to ground                                                     |
-| JU14     | Open             | Disconnects the ADJ pin of the regulator from ground                                                      |
-| JU15     | 1-2              | Connects the ADJ pin of the regulator (U16) to ground through a 147Ω resistor (R25)                       |
-| JU15     | Open*            | Disconnects the ADJ pin of the regulator from R25                                                         |
-| JU16     | 1-2              | Connects the ADJ pin of the regulator (U16) to ground through a 301Ω resistor (R26)                       |
-| JU16     | Open*            | Disconnects the ADJ pin of the regulator from R26                                                         |
-| JU17     | 1-2*             | Jumper shorted by trace and connects the ADJ pin of the regulator (U16) to ground through a 475Ω resistor |
-| JU17     | Open             | Jumper shorted by trace and connects the ADJ pin of the regulator (U16) to ground through a 475Ω resistor |
-| JU18     | 1-2*             | Connects VHH to the positive power-supply input jack                                                      |
-| JU18     | Open             | Disconnect VHH from the positive input power supply                                                       |
-| JU19     | 1-2*             | Connects VCC to the on-board regulator (U14)                                                              |
-| JU19     | Open             | Disconnects VCC from the on-board regulator (U14)                                                         |
-| JU20     | 1-2*             | Connects VDD to the on-board regulator (U15)                                                              |
-| JU20     | Open             | Disconnects VDD from the on-board regulator (U15)                                                         |
-| JU21     | 1-2*             | Connects VTRM to the on-board regulator (U16)                                                             |
-| JU21     | Open             | Disconnects VTRM from the on-board regulator (U16)                                                        |
-| JU22     | 1-2*             | Connects VEE to the negative power-supply input jack                                                      |
-| JU22     | Open             | Disconnect VEE from the negative input power supply                                                       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU14 | 1-2* | Connects the ADJ pin of the regulator (U16) to ground |
+| JU14 | Open | Disconnects the ADJ pin of the regulator from ground |
+| JU15 | 1-2 | Connects the ADJ pin of the regulator (U16) to ground through a 147Ω resistor (R25) |
+| JU15 | Open* | Disconnects the ADJ pin of the regulator from R25 |
+| JU16 | 1-2 | Connects the ADJ pin of the regulator (U16) to ground through a 301Ω resistor (R26) |
+| JU16 | Open* | Disconnects the ADJ pin of the regulator from R26 |
+| JU17 | 1-2* | Jumper shorted by trace and connects the ADJ pin of the regulator (U16) to ground through a 475Ω resistor |
+| JU17 | Open | Jumper shorted by trace and connects the ADJ pin of the regulator (U16) to ground through a 475Ω resistor |
+| JU18 | 1-2* | Connects VHH to the positive power-supply input jack |
+| JU18 | Open | Disconnect VHH from the positive input power supply |
+| JU19 | 1-2* | Connects VCC to the on-board regulator (U14) |
+| JU19 | Open | Disconnects VCC from the on-board regulator (U14) |
+| JU20 | 1-2* | Connects VDD to the on-board regulator (U15) |
+| JU20 | Open | Disconnects VDD from the on-board regulator (U15) |
+| JU21 | 1-2* | Connects VTRM to the on-board regulator (U16) |
+| JU21 | Open | Disconnects VTRM from the on-board regulator (U16) |
+| JU22 | 1-2* | Connects VEE to the negative power-supply input jack |
+| JU22 | Open | Disconnect VEE from the negative input power supply |
 
 │
 
@@ -439,11 +439,11 @@ Figure 12. MAX9979 EV Kit PCB Layout-Bottom Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 12/08           | Initial release                                                                                                                                                                                                                                                                                                 | -               |
-|                 1 | 1/20            | Updated General Description and Features section, removed Component Suppliers table and MAX9979 EV Kit files table, updated Required Equipment under Quick Start section, added a new number list and updated Procedure section, replaced figures 1 through 6, updated Detailed Description of Software section | 1-9             |
-|                 2 | 10/20           | Updated Component List                                                                                                                                                                                                                                                                                          | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/08 | Initial release | - |
+| 1 | 1/20 | Updated General Description and Features section, removed Component Suppliers table and MAX9979 EV Kit files table, updated Required Equipment under Quick Start section, added a new number list and updated Procedure section, replaced figures 1 through 6, updated Detailed Description of Software section | 1-9 |
+| 2 | 10/20 | Updated Component List | 2 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

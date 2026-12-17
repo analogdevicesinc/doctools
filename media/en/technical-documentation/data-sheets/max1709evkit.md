@@ -9,42 +9,42 @@ A movable jumper on the EV kit selects either a 3.3V or 5V output voltage. Addit
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 150µF, 6.3V low-ESR capacitors Sanyo 6TPB150M or Panasonic EEFUE0J151R                                                               |
-| C4, C5        |     2 | 150µF, 6.3V , 15m Ω l ow - E S R cap aci tor s Panasonic EEFUE0J151R                                                                 |
-| C6            |     0 | Not installed                                                                                                                        |
-| C7            |     1 | 0.22µF ceramic capacitor (1206)                                                                                                      |
-| C8            |     1 | 1µF, 16V ceramic capacitor (1206) Taiyo Yuden EMK316BJ105KL TDK C3216X7R1C105M                                                       |
-| C9, C10, C12  |     3 | 0.1µF ceramic capacitors (1206)                                                                                                      |
-| D1            |     1 | 10A Schottky diode (DPAK) Central Semiconductor CSHD10-45L ON Semiconductor (Motorola) MBRD1035CTL or STM-Microelectronics STPS8L30B |
-| JU1, JU2, JU3 |     3 | 2-pin headers                                                                                                                        |
-| L1            |     1 | 1µH, 10A power inductor Coilcraft DO3316P-102HC or Coiltronics UP2B-1R0                                                              |
-| R1, R2, R3    |     0 | Not installed                                                                                                                        |
-| R4            |     1 | 2 Ω ±5% resistor (1206)                                                                                                              |
-| R5-R8         |     4 | 1M Ω ±5% resistors (1206)                                                                                                            |
-| U1            |     1 | MAX1709EUI 28-pin TSSOP-EP                                                                                                           |
-| None          |     3 | Shunts                                                                                                                               |
-| None          |     1 | MAX1709 PC board                                                                                                                     |
-| None          |     1 | MAX1709EV kit data sheet                                                                                                             |
-| None          |     1 | MAX1709 data sheet                                                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 150µF, 6.3V low-ESR capacitors Sanyo 6TPB150M or Panasonic EEFUE0J151R |
+| C4, C5 | 2 | 150µF, 6.3V , 15m Ω l ow - E S R cap aci tor s Panasonic EEFUE0J151R |
+| C6 | 0 | Not installed |
+| C7 | 1 | 0.22µF ceramic capacitor (1206) |
+| C8 | 1 | 1µF, 16V ceramic capacitor (1206) Taiyo Yuden EMK316BJ105KL TDK C3216X7R1C105M |
+| C9, C10, C12 | 3 | 0.1µF ceramic capacitors (1206) |
+| D1 | 1 | 10A Schottky diode (DPAK) Central Semiconductor CSHD10-45L ON Semiconductor (Motorola) MBRD1035CTL or STM-Microelectronics STPS8L30B |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| L1 | 1 | 1µH, 10A power inductor Coilcraft DO3316P-102HC or Coiltronics UP2B-1R0 |
+| R1, R2, R3 | 0 | Not installed |
+| R4 | 1 | 2 Ω ±5% resistor (1206) |
+| R5-R8 | 4 | 1M Ω ±5% resistors (1206) |
+| U1 | 1 | MAX1709EUI 28-pin TSSOP-EP |
+| None | 3 | Shunts |
+| None | 1 | MAX1709 PC board |
+| None | 1 | MAX1709EV kit data sheet |
+| None | 1 | MAX1709 data sheet |
 
 ## MAXIM
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | FAX          |
-|-----------------------------|--------------|--------------|
-| Central Semiconductor       | 516-435-1110 | 516-435-1824 |
-| Coilcraft                   | 708-639-6400 | 708-639-1469 |
-| Coiltronics                 | 561-241-7876 | 561-241-9339 |
-| Dale- Vishay                | 402-564-3131 | 402-563-6418 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Central Semiconductor | 516-435-1110 | 516-435-1824 |
+| Coilcraft | 708-639-6400 | 708-639-1469 |
+| Coiltronics | 561-241-7876 | 561-241-9339 |
+| Dale- Vishay | 402-564-3131 | 402-563-6418 |
 | ON Semiconductor (Motorola) | 602-303-5454 | 602-994-6430 |
-| Panasonic                   | 714-373-7939 | 714-373-7183 |
-| Sanyo                       | 619-661-6835 | 619-661-1055 |
-| STM- Microelectronics       | 617-259-0300 | 617-259-9442 |
-| Sumida                      | 847-956-0666 | 847-956-0702 |
-| Taiyo Yuden                 | 408-573-4150 | 408-573-4159 |
+| Panasonic | 714-373-7939 | 714-373-7183 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| STM- Microelectronics | 617-259-0300 | 617-259-9442 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1709 when contacting these component suppliers.
 
@@ -70,8 +70,8 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE       |
-|--------------|--------------|------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1709EVKIT | 0°C to +70°C | 28-Pin TSSOP-EP* |
 
 1
@@ -89,15 +89,15 @@ The MAX1709 EV kit is fully assembled and tested. Follow  these  steps  to  veri
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | SHUNT LOCATION   | PIN CONNECTION                                             | MAX1709 OPERATION                                                                                                                                                                                            |
-|----------|------------------|------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Not installed    | ONB connected to GND                                       | MAX1709 is enabled if ONA = VOUT.                                                                                                                                                                            |
-| JU1      | Installed        | ONB connected to VOUT                                      | MAX1709 is disabled if ONA = GND.                                                                                                                                                                            |
-| JU2      | Not installed    | ONA connected to GND                                       | MAX1709 is disabled if ONB = VOUT.                                                                                                                                                                           |
-| JU2      | Installed        | ONA connected to VOUT                                      | MAX1709 is enabled if ONB = GND.                                                                                                                                                                             |
-| JU3      | Not installed    | 3.3 /5 connected to VOUT                                   | VOUT is set to 5V. FB pin must be connected to ground (R2 = short).                                                                                                                                          |
-| JU3      | Installed        | 3.3 /5 connected to GND                                    | VOUT is set to 3.3V. FB pin must be connected to ground (R2 = short).                                                                                                                                        |
-| JU3      | Installed        | 3.3 /5 connected to GND and resistors R1, R2 are installed | VOUT = adjustable between 2.5V to 5.5V. Refer to the Setting the Output Voltage section in the MAX1709 data sheet for instructions on selecting feedback resistors R1 and R2. Also cut PC trace shorting R2. |
+| JUMPER | SHUNT LOCATION | PIN CONNECTION | MAX1709 OPERATION |
+| - | - | - | - |
+| JU1 | Not installed | ONB connected to GND | MAX1709 is enabled if ONA = VOUT. |
+| JU1 | Installed | ONB connected to VOUT | MAX1709 is disabled if ONA = GND. |
+| JU2 | Not installed | ONA connected to GND | MAX1709 is disabled if ONB = VOUT. |
+| JU2 | Installed | ONA connected to VOUT | MAX1709 is enabled if ONB = GND. |
+| JU3 | Not installed | 3.3 /5 connected to VOUT | VOUT is set to 5V. FB pin must be connected to ground (R2 = short). |
+| JU3 | Installed | 3.3 /5 connected to GND | VOUT is set to 3.3V. FB pin must be connected to ground (R2 = short). |
+| JU3 | Installed | 3.3 /5 connected to GND and resistors R1, R2 are installed | VOUT = adjustable between 2.5V to 5.5V. Refer to the Setting the Output Voltage section in the MAX1709 data sheet for instructions on selecting feedback resistors R1 and R2. Also cut PC trace shorting R2. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

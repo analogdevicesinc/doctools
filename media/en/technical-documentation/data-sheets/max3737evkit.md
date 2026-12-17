@@ -22,52 +22,52 @@ Features
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP RANGE     | IC-PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3737EVKIT | -40°C to +85°C | 32 Thin QFN  |
+| PART | TEMP RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX3737EVKIT | -40°C to +85°C | 32 Thin QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Electrical Evaluation Component List
 
-| DESIGNATION                           | QTY   | DESCRIPTION                                 |
-|---------------------------------------|-------|---------------------------------------------|
-| C6, C7, C14, C16, C39                 | 5     | 0.01 µ F ± 10% ceramic capacitors (0402)    |
-| C9, C11                               | 2     | 0.01 µ F ± 10% ceramic capacitors (0201)    |
-| C10                                   | 1     | 0.5pF ± 10% ceramic capacitor (0201)        |
-| C1, C2, C15, C17, C19                 | 5     | 0.1 µ F ± 10% ceramic capacitors (0402)     |
-| C3, C4, C5, C12                       | 4     | 470pF ± 10% ceramic capacitors (0402)       |
-| C8                                    | 1     | 20pF ± 10% ceramic capacitor (0402)         |
-| C18                                   | 1     | 10 µ F ± 10% tantalum capacitor, case B     |
-| D2                                    | 1     | Diode, DIO-S1A                              |
-| D1                                    | 1     | LED, red T1 package                         |
-| J7                                    | 1     | SMP connector, Tensolite P698-2CC           |
-| J1, J2                                | 2     | SMA connectors, round, Johnson 142-0701-801 |
-| JU1, JU7, JU8, JU10, JU11, JU14, JU15 | 7     | 2-pin headers, 0.1in centers                |
-| JU12, JU13                            | 2     | 4-pin headers, 0.1in centers                |
-| JU2-JU5, JU9                          | 5     | 3-pin headers, 0.1in centers                |
-| JU6                                   | -     | Short, 0201 solder bridge                   |
-| VCC, GND, TP1-TP10, TP12, TP14        | 14    | Test Points                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6, C7, C14, C16, C39 | 5 | 0.01 µ F ± 10% ceramic capacitors (0402) |
+| C9, C11 | 2 | 0.01 µ F ± 10% ceramic capacitors (0201) |
+| C10 | 1 | 0.5pF ± 10% ceramic capacitor (0201) |
+| C1, C2, C15, C17, C19 | 5 | 0.1 µ F ± 10% ceramic capacitors (0402) |
+| C3, C4, C5, C12 | 4 | 470pF ± 10% ceramic capacitors (0402) |
+| C8 | 1 | 20pF ± 10% ceramic capacitor (0402) |
+| C18 | 1 | 10 µ F ± 10% tantalum capacitor, case B |
+| D2 | 1 | Diode, DIO-S1A |
+| D1 | 1 | LED, red T1 package |
+| J7 | 1 | SMP connector, Tensolite P698-2CC |
+| J1, J2 | 2 | SMA connectors, round, Johnson 142-0701-801 |
+| JU1, JU7, JU8, JU10, JU11, JU14, JU15 | 7 | 2-pin headers, 0.1in centers |
+| JU12, JU13 | 2 | 4-pin headers, 0.1in centers |
+| JU2-JU5, JU9 | 5 | 3-pin headers, 0.1in centers |
+| JU6 | - | Short, 0201 solder bridge |
+| VCC, GND, TP1-TP10, TP12, TP14 | 14 | Test Points |
 
-| DESIGNATION                                | QTY   | DESCRIPTION                                        |
-|--------------------------------------------|-------|----------------------------------------------------|
-| L1                                         | -     | Not installed                                      |
-| L2                                         | 1     | 1.2 µ H inductor (1008LS) Coilcraft 1008CS-122XKBC |
-| Q3                                         | 1     | MOSFET (SOT23) Fairchild FDN306P                   |
-| Q1                                         | 1     | NPN transistor (SOT23) Zetex FMMT491A              |
-| Q2                                         | 1     | PNP transistor (SOT23) Zetex FMMT591A              |
-| R16, R17, R19, R23, R24, R29- R34, R41-R44 | -     | Not installed                                      |
-| R11                                        | 1     | 4.9 Ω ± 1% resistor (0402)                         |
-| R12, R13, R14                              | 3     | 30.1 Ω ± 1% resistors (0402)                       |
-| R50                                        | 1     | 75 Ω ± 1% resistor (0402)                          |
-| R15                                        | 1     | 10 Ω ± 1% resistor (0201)                          |
-| R20-R22                                    | 3     | 10 Ω ± 1% resistor (0402)                          |
-| R18                                        | 1     | 392 Ω ± 1% resistor (0402)                         |
-| R10                                        | 1     | 511 Ω ± 1% resistor (0402)                         |
-| R58                                        | 1     | 332 Ω ± 1% resistor (0402)                         |
-| R61                                        | 1     | 3.32k Ω ± 1% resistor (0402)                       |
-| R8, R9                                     | 2     | 4.7k Ω ± 1% resistor (0402)                        |
-| R1, R2, R5, R6, R25, R28                   | 6     | 100 Ω ± 1% resistor (0402)                         |
-| R26                                        | 1     | 20k Ω variable resistors Bourns 3296W              |
-| R3, R4, R7, R27                            | 4     | 50k Ω variable resistors Bourns 3296W              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | - | Not installed |
+| L2 | 1 | 1.2 µ H inductor (1008LS) Coilcraft 1008CS-122XKBC |
+| Q3 | 1 | MOSFET (SOT23) Fairchild FDN306P |
+| Q1 | 1 | NPN transistor (SOT23) Zetex FMMT491A |
+| Q2 | 1 | PNP transistor (SOT23) Zetex FMMT591A |
+| R16, R17, R19, R23, R24, R29- R34, R41-R44 | - | Not installed |
+| R11 | 1 | 4.9 Ω ± 1% resistor (0402) |
+| R12, R13, R14 | 3 | 30.1 Ω ± 1% resistors (0402) |
+| R50 | 1 | 75 Ω ± 1% resistor (0402) |
+| R15 | 1 | 10 Ω ± 1% resistor (0201) |
+| R20-R22 | 3 | 10 Ω ± 1% resistor (0402) |
+| R18 | 1 | 392 Ω ± 1% resistor (0402) |
+| R10 | 1 | 511 Ω ± 1% resistor (0402) |
+| R58 | 1 | 332 Ω ± 1% resistor (0402) |
+| R61 | 1 | 3.32k Ω ± 1% resistor (0402) |
+| R8, R9 | 2 | 4.7k Ω ± 1% resistor (0402) |
+| R1, R2, R5, R6, R25, R28 | 6 | 100 Ω ± 1% resistor (0402) |
+| R26 | 1 | 20k Ω variable resistors Bourns 3296W |
+| R3, R4, R7, R27 | 4 | 50k Ω variable resistors Bourns 3296W |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -79,61 +79,61 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Electrical Evaluation Component List (cont.)
 
-| DESIGNATION   |   QTY | DESCRIPTION              |
-|---------------|-------|--------------------------|
-| U1            |     1 | MAX3737ETJ (32 Thin QFN) |
-| U2            |     1 | MAX495ESA (8 SO)         |
-| None          |    11 | Shunts                   |
-| None          |     1 | MAX3737 EV board         |
-| None          |     1 | MAX3737 data Sheet       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | MAX3737ETJ (32 Thin QFN) |
+| U2 | 1 | MAX495ESA (8 SO) |
+| None | 11 | Shunts |
+| None | 1 | MAX3737 EV board |
+| None | 1 | MAX3737 data Sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Optical Evaluation Component List
 
-| DESIGNATION             | QTY   | DESCRIPTION                                        |
-|-------------------------|-------|----------------------------------------------------|
-| C23, C25, C28, C30-C33  | 7     | 0.01 µ F ± 10% ceramic capacitors (0402)           |
-| C26, C29                | 2     | 0.01 µ F ± 10% ceramic capacitors (0603)           |
-| C24*                    | 1     | 8.2pF ± 10% ceramic capacitor (0402)               |
-| C27, C34-36             | 4     | 470pF ± 10% ceramic capacitors (0402)              |
-| C20, C22, C37, C38, C40 | 5     | 0.1 µ F ± 10% ceramic capacitors (0402)            |
-| C21                     | 1     | 10 µ F ± 10% tantalum capacitor, case B            |
-| D3                      | -     | Open, user-supplied laser                          |
-| D4                      | 1     | LED, red T1 package                                |
-| J4, J5                  | 2     | SMA connectors, round, Johnson 142-0701-801        |
-| JU16, JU20, JU30        | 3     | 2-pin headers, 0.1in centers                       |
-| L4                      | 1     | 600 Ω ferrite bead (0603) Murata BLM18HG601SN1     |
-| L3                      | 1     | 1.2 µ H inductor (1008CS) Coilcraft 1008CS-122XKBC |
-| Q4                      | 1     | MOSFET (SOT23) Fairchild FDN306P                   |
-| Q6                      | 1     | NPN transistor (SOT23) Zetex FMMT491A              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C23, C25, C28, C30-C33 | 7 | 0.01 µ F ± 10% ceramic capacitors (0402) |
+| C26, C29 | 2 | 0.01 µ F ± 10% ceramic capacitors (0603) |
+| C24* | 1 | 8.2pF ± 10% ceramic capacitor (0402) |
+| C27, C34-36 | 4 | 470pF ± 10% ceramic capacitors (0402) |
+| C20, C22, C37, C38, C40 | 5 | 0.1 µ F ± 10% ceramic capacitors (0402) |
+| C21 | 1 | 10 µ F ± 10% tantalum capacitor, case B |
+| D3 | - | Open, user-supplied laser |
+| D4 | 1 | LED, red T1 package |
+| J4, J5 | 2 | SMA connectors, round, Johnson 142-0701-801 |
+| JU16, JU20, JU30 | 3 | 2-pin headers, 0.1in centers |
+| L4 | 1 | 600 Ω ferrite bead (0603) Murata BLM18HG601SN1 |
+| L3 | 1 | 1.2 µ H inductor (1008CS) Coilcraft 1008CS-122XKBC |
+| Q4 | 1 | MOSFET (SOT23) Fairchild FDN306P |
+| Q6 | 1 | NPN transistor (SOT23) Zetex FMMT491A |
 
-| DESIGNATION                                 | QTY   | DESCRIPTION                           |
-|---------------------------------------------|-------|---------------------------------------|
-| R35-R38, R40, R45-R49                       | -     | Not installed                         |
-| R39*                                        | 1     | 49.9 Ω ± 1% resistor (0402)           |
-| R54                                         | 1     | 10 Ω ± 1% resistor (0402)             |
-| R56                                         | 1     | 15 Ω ± 1% resistor (0402)             |
-| R59                                         | 1     | 511 Ω ± 1% resistor (0402)            |
-| R60                                         | 1     | 4.7k Ω ± 1% resistor (0402)           |
-| R62                                         | 1     | 3.32k Ω ± 5% resistor (0402)          |
-| R65                                         | 1     | 332 Ω ± 5% resistor (0402)            |
-| R63, R64, R67, R68                          | 4     | 100 Ω ± 5% resistor (0402)            |
-| R51-R53                                     | -     | Not installed                         |
-| R55                                         | 1     | 20k Ω variable resistors Bourns 3296W |
-| R57                                         | 1     | 50k Ω variable resistors Bourns 3296W |
-| U4                                          | 1     | MAX3737EGJ (32 QFN)                   |
-| VCC, GND, TP11, TP13, TP19- TP21, TP24-TP28 | 12    | Test points                           |
-| None                                        | 1     | Shunt                                 |
-| None                                        | 1     | MAX3737 EV board                      |
-| None                                        | 1     | MAX3737 data sheet                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R35-R38, R40, R45-R49 | - | Not installed |
+| R39* | 1 | 49.9 Ω ± 1% resistor (0402) |
+| R54 | 1 | 10 Ω ± 1% resistor (0402) |
+| R56 | 1 | 15 Ω ± 1% resistor (0402) |
+| R59 | 1 | 511 Ω ± 1% resistor (0402) |
+| R60 | 1 | 4.7k Ω ± 1% resistor (0402) |
+| R62 | 1 | 3.32k Ω ± 5% resistor (0402) |
+| R65 | 1 | 332 Ω ± 5% resistor (0402) |
+| R63, R64, R67, R68 | 4 | 100 Ω ± 5% resistor (0402) |
+| R51-R53 | - | Not installed |
+| R55 | 1 | 20k Ω variable resistors Bourns 3296W |
+| R57 | 1 | 50k Ω variable resistors Bourns 3296W |
+| U4 | 1 | MAX3737EGJ (32 QFN) |
+| VCC, GND, TP11, TP13, TP19- TP21, TP24-TP28 | 12 | Test points |
+| None | 1 | Shunt |
+| None | 1 | MAX3737 EV board |
+| None | 1 | MAX3737 data sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Zetex      | 516-543-7100 | 516-864-7630 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Zetex | 516-543-7100 | 516-864-7630 |
 
 Note: Please  indicate  that  you  are  using  the  MAX3737  when contacting these component suppliers.
 
@@ -249,22 +249,22 @@ Note: If the voltage at TP26, TP27 or TP28 exceeds 1.38V,  the  TX\_FAULT  signa
 
 Table 1. Adjustment and Control Descriptions (see Quick Start first)
 
-| COMPONENT   | COMPONENT   | NAME            |                                                                                                                                                            |
-|-------------|-------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OPTICAL     | ELECTRICAL  |                 | FUNCTION                                                                                                                                                   |
-| D4          | D1          | Fault Indicator | LED is illuminated when a fault condition has occurred (Refer to the Detailed Description section of the MAX3735 data sheet).                              |
-| JU16        | JU15        | -               | Placing a shunt on JU1 or JU20 removes the inductor from the filter networks by shorting the inductor lead together. Remove shunts for normal operation.   |
-|             | JU5         | -               | Connects the open collector FAULT output to the LED indicator. The LED is illuminated when FAULT is asserted.                                              |
-| -           | JU13        | -               | Placing a shunt on JU6 connects the MODSET pin of the MAX3737 to the R MODSET potentiometer. Select a fixed resistor value when testing over temperature.  |
-| -           | JU8         | -               | Placing a shunt on JU8 connects the emulated monitor diode current to the MD pin of the MAX3737.                                                           |
-| JU30        | JU1         | TX_DISABLE      | Enables/disables the output currents. Active low (shunt across JU1 or JU30 to enable output currents).                                                     |
-| -           | JU12        | -               | Placing a shunt on JU10 connects the APCSET pin of the MAX3737 to the R APCSET potentiometer. Select a fixed resistor value when testing over temperature. |
-| JU20        | JU11        | -               | Installing a jumper on JU11 or JU20 disables the optional shutdown transistors.                                                                            |
-| R57         | R27         | R MODSET        | Adjusts the laser modulation current                                                                                                                       |
-| R55         | R26         | R APCSET        | Adjusts the monitor diode current level to be maintained by the APC loop                                                                                   |
-| R51         | R31, JU14   | R MODBCOMP      | Sets the k factor compensation of the modulation current. Leave open to make modulation current independent of bias current.                               |
-| R52         | R32         | R TH_TEMP       | Sets the threshold temperature above which modulation current increases with temperature.                                                                  |
-| R53         | R33         | R MODTCOMP      | Sets the temperature coefficient of the modulation current. Leave open to make modulation current independent of temperature.                              |
+| COMPONENT | COMPONENT | NAME |  |
+| - | - | - | - |
+| OPTICAL | ELECTRICAL |  | FUNCTION |
+| D4 | D1 | Fault Indicator | LED is illuminated when a fault condition has occurred (Refer to the Detailed Description section of the MAX3735 data sheet). |
+| JU16 | JU15 | - | Placing a shunt on JU1 or JU20 removes the inductor from the filter networks by shorting the inductor lead together. Remove shunts for normal operation. |
+|  | JU5 | - | Connects the open collector FAULT output to the LED indicator. The LED is illuminated when FAULT is asserted. |
+| - | JU13 | - | Placing a shunt on JU6 connects the MODSET pin of the MAX3737 to the R MODSET potentiometer. Select a fixed resistor value when testing over temperature. |
+| - | JU8 | - | Placing a shunt on JU8 connects the emulated monitor diode current to the MD pin of the MAX3737. |
+| JU30 | JU1 | TX_DISABLE | Enables/disables the output currents. Active low (shunt across JU1 or JU30 to enable output currents). |
+| - | JU12 | - | Placing a shunt on JU10 connects the APCSET pin of the MAX3737 to the R APCSET potentiometer. Select a fixed resistor value when testing over temperature. |
+| JU20 | JU11 | - | Installing a jumper on JU11 or JU20 disables the optional shutdown transistors. |
+| R57 | R27 | R MODSET | Adjusts the laser modulation current |
+| R55 | R26 | R APCSET | Adjusts the monitor diode current level to be maintained by the APC loop |
+| R51 | R31, JU14 | R MODBCOMP | Sets the k factor compensation of the modulation current. Leave open to make modulation current independent of bias current. |
+| R52 | R32 | R TH_TEMP | Sets the threshold temperature above which modulation current increases with temperature. |
+| R53 | R33 | R MODTCOMP | Sets the temperature coefficient of the modulation current. Leave open to make modulation current independent of temperature. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

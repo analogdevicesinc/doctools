@@ -7,22 +7,22 @@ The MAX5550 EV kit printed-circuit board (PCB) comes with a MAX5550ETE+ installe
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5550EVKIT+ | EV Kit |
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                      |
-|-------------------------------|-------|------------------------------------------------------------------|
-| C1, C3-C10, C17, C21, C23-C26 |    15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
-| C2, C13, C15, C22, C27        |     5 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
-| C11, C12                      |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J   |
-| C14, C16                      |     2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K  |
-| C18, C19                      |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J   |
-| C20                           |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
-| D1                            |     1 | Green LED (0603)                                                 |
-| FB1                           |     1 | 0 Ω ±5% resistor (0603)                                          |
-| H1                            |     0 | Not installed                                                    |
-| H2                            |     1 | Dual-row (2 x 2) 4-pin header                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17, C21, C23-C26 | 15 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C2, C13, C15, C22, C27 | 5 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C11, C12 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H100J |
+| C14, C16 | 2 | 1µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K |
+| C18, C19 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H220J |
+| C20 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H332K |
+| D1 | 1 | Green LED (0603) |
+| FB1 | 1 | 0 Ω ±5% resistor (0603) |
+| H1 | 0 | Not installed |
+| H2 | 1 | Dual-row (2 x 2) 4-pin header |
 
 Windows Vista is a registered trademark of Microsoft Corp. SPI is a trademark of Motorola, Inc.
 
@@ -45,63 +45,63 @@ Features
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| H3            |     1 | Dual-row (2 x 5) 10-pin header                                              |
-| JUA-JUE       |     0 | Not installed                                                               |
-| JU1-JU4       |     4 | 3-pin headers                                                               |
-| JU5, JU6, JU7 |     3 | 5-pin headers                                                               |
-| P1            |     1 | USB type-B right-angle female receptacle                                    |
-| R1            |     1 | 0 Ω ±5% resistor (0603)                                                     |
-| R2            |     1 | 220 Ω ±5% resistor (0603)                                                   |
-| R3            |     1 | 10k Ω ±5% resistor (0603)                                                   |
-| R4, R10, R11  |     3 | 2.2k Ω ±5% resistors (0603)                                                 |
-| R5            |     1 | 1.5k Ω ±5% resistor (0603)                                                  |
-| R6, R7        |     2 | 27 Ω ±5% resistors (0603)                                                   |
-| R8, R9        |     2 | 20k Ω ±1% resistors (through hole)                                          |
-| R12, R13      |     0 | Not installed, resistors (0603)                                             |
-| R16           |     0 | Not installed, resistor (0402)                                              |
-| U1            |     1 | Dual high-output-current DAC (16 TQFN-EP*,3mmx 3mmx0.8mm) Maxim MAX5550ETE+ |
-| U2            |     1 | Microcontroller (68 QFN-EP*, 10mm x 10mm) Maxim MAXQ2000-RAX+               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H3 | 1 | Dual-row (2 x 5) 10-pin header |
+| JUA-JUE | 0 | Not installed |
+| JU1-JU4 | 4 | 3-pin headers |
+| JU5, JU6, JU7 | 3 | 5-pin headers |
+| P1 | 1 | USB type-B right-angle female receptacle |
+| R1 | 1 | 0 Ω ±5% resistor (0603) |
+| R2 | 1 | 220 Ω ±5% resistor (0603) |
+| R3 | 1 | 10k Ω ±5% resistor (0603) |
+| R4, R10, R11 | 3 | 2.2k Ω ±5% resistors (0603) |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 27 Ω ±5% resistors (0603) |
+| R8, R9 | 2 | 20k Ω ±1% resistors (through hole) |
+| R12, R13 | 0 | Not installed, resistors (0603) |
+| R16 | 0 | Not installed, resistor (0402) |
+| U1 | 1 | Dual high-output-current DAC (16 TQFN-EP*,3mmx 3mmx0.8mm) Maxim MAX5550ETE+ |
+| U2 | 1 | Microcontroller (68 QFN-EP*, 10mm x 10mm) Maxim MAXQ2000-RAX+ |
 
 ## MAX5550 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| U3            |     1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO) Atmel AT93C46A-10SU-2.7 |
-| U4            |     1 | UART-to-USB converter (32 TQFP-32L, 7mm x 7mm) FTDI FT232BL                 |
-| U5            |     1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI)                |
-| U6            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV)                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | 93C46 type 3-wire EEPROM 16-bit architecture (8 SO) Atmel AT93C46A-10SU-2.7 |
+| U4 | 1 | UART-to-USB converter (32 TQFP-32L, 7mm x 7mm) FTDI FT232BL |
+| U5 | 1 | 3.3V regulator (5 SC70) Maxim MAX8511EXK33+T (Top Mark: AEI) |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+T (Top Mark: ADV) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                               |
-|---------------|-------|-------------------------------------------|
-| U7            |     1 | Dual SPDT (10 µMAX ® ) Maxim MAX4636EUB+  |
-| U8            |     1 | 1.25V reference (8 SO) Maxim MAX6161AESA+ |
-| Y1            |     1 | 16MHz crystal (HCM49)                     |
-| Y2            |     1 | 6MHz crystal (HCM49)                      |
-| -             |     7 | Shunts                                    |
-| -             |     1 | USB high-speed A-to-B cable, 6ft          |
-| -             |     1 | PCB: MAX5550 Evaluation Kit+              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U7 | 1 | Dual SPDT (10 µMAX ® ) Maxim MAX4636EUB+ |
+| U8 | 1 | 1.25V reference (8 SO) Maxim MAX6161AESA+ |
+| Y1 | 1 | 16MHz crystal (HCM49) |
+| Y2 | 1 | 6MHz crystal (HCM49) |
+| - | 7 | Shunts |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | PCB: MAX5550 Evaluation Kit+ |
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK Corp.  | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5550 or MAX5548 when contacting this component supplier.
 
 ## MAX5550 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX5550.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5550.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -145,29 +145,29 @@ when installing the USB driver for the first time. If you do not see a window th
 
 ## Table 1. MAX5550 EV Kit Jumper Descriptions (JU1-JU7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                          |
-|----------|------------------|------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | MAX5550 SCLK/SCL signal connected to on-board microcontroller                                        |
-| JU1      | 2-3              | MAX5550 SCLK/SCL signal connected to on-board header H3                                              |
-| JU2      | 1-2*             | MAX5550 DIN/SDA signal connected to on-board microcontroller                                         |
-| JU2      | 2-3              | MAX5550 DIN/SDA signal connected to on-board header H3                                               |
-| JU3      | 1-2*             | MAX5550 VDD is set to the on-board 3.3V supply powered from the USB port                             |
-| JU3      | 2-3              | Connect an external 2.7V to 5.25V supply to the VCC pad. See the User-Supplied Power Supply section. |
-| JU4      | 1-2*             | REFIN = 1.25V from the on-board external reference (MAX6161)                                         |
-| JU4      | 2-3              | REFIN = external voltage applied to the on-board REFIN pad                                           |
-| JU4      | Open             | Use when in internal reference mode                                                                  |
-| JU5      | 1-2*             | MAX5550 CS /A0 signal connected to on-board microcontroller                                          |
-| JU5      | 1-3              | MAX5550 CS /A0 signal connected to GND                                                               |
-| JU5      | 1-4              | MAX5550 CS /A0 signal connected to H3-5 of header H3                                                 |
-| JU5      | 1-5              | MAX5550 CS /A0 signal connected to VDD                                                               |
-| JU6      | 1-2*             | MAX5550 DOUT/A1 signal connected to on-board microcontroller                                         |
-| JU6      | 1-3              | MAX5550 DOUT/A1 signal connected to GND                                                              |
-| JU6      | 1-4              | MAX5550 DOUT/A1 signal connected to H3-9 of header H3                                                |
-| JU6      | 1-5              | MAX5550 DOUT/A1 signal connected to VDD                                                              |
-| JU7      | 1-2*             | MAX5550 SPI/ I2C signal connected to on-board microcontroller                                        |
-| JU7      | 1-3              | MAX5550 SPI/ I2C signal connected to GND                                                             |
-| JU7      | 1-4              | MAX5550 SPI/ I2C signal connected to H3-7 of header H3                                               |
-| JU7      | 1-5              | MAX5550 SPI/ I2C signal connected to VDD                                                             |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | MAX5550 SCLK/SCL signal connected to on-board microcontroller |
+| JU1 | 2-3 | MAX5550 SCLK/SCL signal connected to on-board header H3 |
+| JU2 | 1-2* | MAX5550 DIN/SDA signal connected to on-board microcontroller |
+| JU2 | 2-3 | MAX5550 DIN/SDA signal connected to on-board header H3 |
+| JU3 | 1-2* | MAX5550 VDD is set to the on-board 3.3V supply powered from the USB port |
+| JU3 | 2-3 | Connect an external 2.7V to 5.25V supply to the VCC pad. See the User-Supplied Power Supply section. |
+| JU4 | 1-2* | REFIN = 1.25V from the on-board external reference (MAX6161) |
+| JU4 | 2-3 | REFIN = external voltage applied to the on-board REFIN pad |
+| JU4 | Open | Use when in internal reference mode |
+| JU5 | 1-2* | MAX5550 CS /A0 signal connected to on-board microcontroller |
+| JU5 | 1-3 | MAX5550 CS /A0 signal connected to GND |
+| JU5 | 1-4 | MAX5550 CS /A0 signal connected to H3-5 of header H3 |
+| JU5 | 1-5 | MAX5550 CS /A0 signal connected to VDD |
+| JU6 | 1-2* | MAX5550 DOUT/A1 signal connected to on-board microcontroller |
+| JU6 | 1-3 | MAX5550 DOUT/A1 signal connected to GND |
+| JU6 | 1-4 | MAX5550 DOUT/A1 signal connected to H3-9 of header H3 |
+| JU6 | 1-5 | MAX5550 DOUT/A1 signal connected to VDD |
+| JU7 | 1-2* | MAX5550 SPI/ I2C signal connected to on-board microcontroller |
+| JU7 | 1-3 | MAX5550 SPI/ I2C signal connected to GND |
+| JU7 | 1-4 | MAX5550 SPI/ I2C signal connected to H3-7 of header H3 |
+| JU7 | 1-5 | MAX5550 SPI/ I2C signal connected to VDD |
 
 *Default position.
 

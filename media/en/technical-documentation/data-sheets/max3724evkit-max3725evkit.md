@@ -23,41 +23,41 @@ Features
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP RANGE     | IC-PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3724EVKIT | -40°C to +85°C | Die          |
-| MAX3725EVKIT | -40°C to +85°C | Die          |
+| PART | TEMP RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX3724EVKIT | -40°C to +85°C | Die |
+| MAX3725EVKIT | -40°C to +85°C | Die |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Electrical Evaluation Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                  |
-|----------------------|-------|----------------------------------------------|
-| C3, C5, C6           |     3 | 0.01 µ F ± 10% ceramic capacitors (0201)     |
-| C4, C7, C8, C10, C11 |     5 | 0.1 µ F ± 10% ceramic capacitors (0402)      |
-| C2                   |     1 | 10 µ F ± 10% 10V min ceramic capacitor       |
-| C1                   |     1 | 33 µ F ± 5% 10V min tantalum capacitor       |
-| R3, R4, R11, R12     |     4 | 499 Ω ± 1% resistor (0402)                   |
-| R5, R8               |     2 | 4.99k Ω ± 1% resistor (0402)                 |
-| R6, R7               |     2 | 53.6 Ω ± 1% resistor (0402)                  |
-| R9, R10              |     2 | 49.9 Ω ± 1% resistor (0402) MAX3724 EV board |
-| R9, R10              |     2 | Not installed MAX3725 EV board               |
-| R13, R14             |     2 | 24.9 Ω ± 1% resistor (0402) MAX3724 EV board |
-| R13, R14             |     2 | 0 Ω shunt resistor (0402) MAX3725 EV board   |
-| R15, R16             |     2 | 10k Ω ± 1% resistor (0402)                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C3, C5, C6 | 3 | 0.01 µ F ± 10% ceramic capacitors (0201) |
+| C4, C7, C8, C10, C11 | 5 | 0.1 µ F ± 10% ceramic capacitors (0402) |
+| C2 | 1 | 10 µ F ± 10% 10V min ceramic capacitor |
+| C1 | 1 | 33 µ F ± 5% 10V min tantalum capacitor |
+| R3, R4, R11, R12 | 4 | 499 Ω ± 1% resistor (0402) |
+| R5, R8 | 2 | 4.99k Ω ± 1% resistor (0402) |
+| R6, R7 | 2 | 53.6 Ω ± 1% resistor (0402) |
+| R9, R10 | 2 | 49.9 Ω ± 1% resistor (0402) MAX3724 EV board |
+| R9, R10 | 2 | Not installed MAX3725 EV board |
+| R13, R14 | 2 | 24.9 Ω ± 1% resistor (0402) MAX3724 EV board |
+| R13, R14 | 2 | 0 Ω shunt resistor (0402) MAX3725 EV board |
+| R15, R16 | 2 | 10k Ω ± 1% resistor (0402) |
 
-| DESIGNATION           |   QTY | DESCRIPTION                                 |
-|-----------------------|-------|---------------------------------------------|
-| L1                    |     1 | 56nH inductor Coilcraft 1008CS-560XKBC      |
-| JU1                   |     1 | 2-pin header, 0.1in centers                 |
-| J3-J7                 |     5 | SMA connectors, round, Johnson 142-0701-801 |
-| TP1-TP4               |     4 | Test Points                                 |
-| U1                    |     1 | MAX3724E/D MAX3724 EV board MAX3725E/D      |
-| Outside Vendor Supply |     0 | 1mil Au wire (8 bonds)                      |
-| Outside Vendor Supply |     0 | Epoxy, Ablefilm 84-1 LMI                    |
-| None                  |     1 | Shunt                                       |
-| None                  |     1 | MAX3724 EV board                            |
-| None                  |     1 | MAX3725 EV board                            |
-| None                  |     1 | MAX3724/MAX3725 Data Sheet                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 56nH inductor Coilcraft 1008CS-560XKBC |
+| JU1 | 1 | 2-pin header, 0.1in centers |
+| J3-J7 | 5 | SMA connectors, round, Johnson 142-0701-801 |
+| TP1-TP4 | 4 | Test Points |
+| U1 | 1 | MAX3724E/D MAX3724 EV board MAX3725E/D |
+| Outside Vendor Supply | 0 | 1mil Au wire (8 bonds) |
+| Outside Vendor Supply | 0 | Epoxy, Ablefilm 84-1 LMI |
+| None | 1 | Shunt |
+| None | 1 | MAX3724 EV board |
+| None | 1 | MAX3725 EV board |
+| None | 1 | MAX3724/MAX3725 Data Sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,11 +69,11 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
 
 Note: Please indicate that you are using the MAX3724/MAX3725 when contacting these component suppliers.
 
@@ -122,11 +122,11 @@ The Average Power at the MAX3724 input is indicated by the common mode output me
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Adjustments and Control Descriptions
 
-| COMPONENT   | NAME               | FUNCTION                                    |
-|-------------|--------------------|---------------------------------------------|
-| JU1         | OFFSET CORRECTION  | Instal JU1 to disable offset correction.    |
-| TP1         | DC CURRENT INPUT   | Apply DC current for photodiode simulation. |
-| TP2, TP3    | OUTPUT COMMON MODE | MAX3724 RSSI Signal                         |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU1 | OFFSET CORRECTION | Instal JU1 to disable offset correction. |
+| TP1 | DC CURRENT INPUT | Apply DC current for photodiode simulation. |
+| TP2, TP3 | OUTPUT COMMON MODE | MAX3724 RSSI Signal |
 
 <!-- image -->
 

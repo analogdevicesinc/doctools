@@ -35,35 +35,35 @@ supply current (ICQ) from a 5 V supply voltage (VCC). The ADL8150ACHIP also feat
 
 ## TABLE OF CONTENTS
 
-| Features.............................................................................................1   |
-|----------------------------------------------------------------------------------------------------------|
-| Applications.....................................................................................1       |
-| Functional Block Diagram.............................................................1                   |
-| General Description........................................................................1             |
-| Revision History..............................................................................2          |
-| Specifications ...................................................................................3      |
-| Frequency Range: 6 GHzto 7 GHz...........................................3                               |
-| Frequency Range: 7 GHzto 11 GHz.........................................3                                |
-| Frequency Range: 11 GHz to 14 GHz.......................................4                                |
-| Absolute Maximum Ratings ..........................................................5                     |
-| Thermal Resistance.....................................................................5                 |
-| Electrostatic Discharge (ESD) Ratings......................................5                             |
+| Features.............................................................................................1 |
+| - |
+| Applications.....................................................................................1 |
+| Functional Block Diagram.............................................................1 |
+| General Description........................................................................1 |
+| Revision History..............................................................................2 |
+| Specifications ...................................................................................3 |
+| Frequency Range: 6 GHzto 7 GHz...........................................3 |
+| Frequency Range: 7 GHzto 11 GHz.........................................3 |
+| Frequency Range: 11 GHz to 14 GHz.......................................4 |
+| Absolute Maximum Ratings ..........................................................5 |
+| Thermal Resistance.....................................................................5 |
+| Electrostatic Discharge (ESD) Ratings......................................5 |
 
 ## REVISION HISTORY
 
 7/2020-Revision 0: Initial Version
 
-| ESD Caution.................................................................................5   |
-|-------------------------------------------------------------------------------------------------|
-| Pin Configuration and Function Descriptions ............................6                       |
-| Interface Schematics....................................................................6       |
-| Typical Performance Characteristics ............................................7               |
-| Theory of Operation .....................................................................12     |
-| Applications Information.............................................................13         |
-| Biasing Procedures....................................................................13        |
-| Assembly and Typical Application Circuit Diagrams...........13                                  |
-| Outline Dimensions......................................................................14      |
-| Ordering Guide..........................................................................14      |
+| ESD Caution.................................................................................5 |
+| - |
+| Pin Configuration and Function Descriptions ............................6 |
+| Interface Schematics....................................................................6 |
+| Typical Performance Characteristics ............................................7 |
+| Theory of Operation .....................................................................12 |
+| Applications Information.............................................................13 |
+| Biasing Procedures....................................................................13 |
+| Assembly and Typical Application Circuit Diagrams...........13 |
+| Outline Dimensions......................................................................14 |
+| Ordering Guide..........................................................................14 |
 
 ## SPECIFICATIONS
 
@@ -73,24 +73,24 @@ TA = 25°C, VCC = 5 V, and ICQ = 76 mA for nominal operation, unless otherwise n
 
 ## Table 1.
 
-| Parameter                       |   Min | Typ   |   Max | Unit   | Test Conditions/Comments                                 |
-|---------------------------------|-------|-------|-------|--------|----------------------------------------------------------|
-| FREQUENCY RANGE                 |     6 |       |     7 | GHz    |                                                          |
-| GAIN                            |   9.5 | 12    |       | dB     |                                                          |
-| Gain Flatness                   |       | ±1.0  |       | dB     |                                                          |
-| Gain Variation over Temperature |       | 0.011 |       | dB/°C  |                                                          |
-| NOISE FIGURE                    |       | 4     |       | dB     |                                                          |
-| PHASE NOISE                     |       | -172  |       | dBc/Hz | Measurement taken at 10 kHz offset from carrier          |
-| RETURN LOSS                     |       |       |       |        |                                                          |
-| Input                           |       | 2     |       | dB     |                                                          |
-| Output                          |       | 10    |       | dB     |                                                          |
-| OUTPUT                          |       |       |       |        |                                                          |
-| P1dB                            |  16.5 | 18.5  |       | dBm    |                                                          |
-| Saturated Output Power (P SAT ) |       | 21    |       | dBm    |                                                          |
-| IP3                             |       | 30.5  |       | dBm    | Measurement taken at output power (P OUT ) per tone=6dBm |
-| SUPPLY                          |       |       |       |        |                                                          |
-| I CQ                            |       | 76    |       | mA     | Self biased                                              |
-| V CC                            |     3 | 5     |     6 | V      |                                                          |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 6 |  | 7 | GHz |  |
+| GAIN | 9.5 | 12 |  | dB |  |
+| Gain Flatness |  | ±1.0 |  | dB |  |
+| Gain Variation over Temperature |  | 0.011 |  | dB/°C |  |
+| NOISE FIGURE |  | 4 |  | dB |  |
+| PHASE NOISE |  | -172 |  | dBc/Hz | Measurement taken at 10 kHz offset from carrier |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 2 |  | dB |  |
+| Output |  | 10 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| P1dB | 16.5 | 18.5 |  | dBm |  |
+| Saturated Output Power (P SAT ) |  | 21 |  | dBm |  |
+| IP3 |  | 30.5 |  | dBm | Measurement taken at output power (P OUT ) per tone=6dBm |
+| SUPPLY |  |  |  |  |  |
+| I CQ |  | 76 |  | mA | Self biased |
+| V CC | 3 | 5 | 6 | V |  |
 
 ## FREQUENCY RANGE: 7 GHz TO 11 GHz
 
@@ -98,24 +98,24 @@ TA = 25°C, VCC = 5 V, and ICQ = 76 mA for nominal operation, unless otherwise n
 
 ## Table 2.
 
-| Parameter                       |   Min | Typ   |   Max | Unit   | Test Conditions/Comments                        |
-|---------------------------------|-------|-------|-------|--------|-------------------------------------------------|
-| FREQUENCY RANGE                 |     7 |       |    11 | GHz    |                                                 |
-| GAIN                            |    11 | 13    |       | dB     |                                                 |
-| Gain Flatness                   |       | ±0.8  |       | dB     |                                                 |
-| Gain Variation over Temperature |       | 0.012 |       | dB/°C  |                                                 |
-| NOISE FIGURE                    |       | 3.5   |       | dB     |                                                 |
-| PHASE NOISE                     |       | -172  |       | dBc/Hz | Measurement taken at 10 kHz offset from carrier |
-| RETURN LOSS                     |       |       |       |        |                                                 |
-| Input                           |       | 6     |       | dB     |                                                 |
-| Output                          |       | 7     |       | dB     |                                                 |
-| OUTPUT                          |       |       |       |        |                                                 |
-| P1dB                            |    17 | 19    |       | dBm    |                                                 |
-| P SAT                           |       | 23    |       | dBm    |                                                 |
-| IP3                             |       | 31.5  |       | dBm    | Measurement taken at P OUT per tone=6dBm        |
-| SUPPLY                          |       |       |       |        |                                                 |
-| I CQ                            |       | 76    |       | mA     | Self biased                                     |
-| V CC                            |     3 | 5     |     6 | V      |                                                 |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 7 |  | 11 | GHz |  |
+| GAIN | 11 | 13 |  | dB |  |
+| Gain Flatness |  | ±0.8 |  | dB |  |
+| Gain Variation over Temperature |  | 0.012 |  | dB/°C |  |
+| NOISE FIGURE |  | 3.5 |  | dB |  |
+| PHASE NOISE |  | -172 |  | dBc/Hz | Measurement taken at 10 kHz offset from carrier |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 6 |  | dB |  |
+| Output |  | 7 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| P1dB | 17 | 19 |  | dBm |  |
+| P SAT |  | 23 |  | dBm |  |
+| IP3 |  | 31.5 |  | dBm | Measurement taken at P OUT per tone=6dBm |
+| SUPPLY |  |  |  |  |  |
+| I CQ |  | 76 |  | mA | Self biased |
+| V CC | 3 | 5 | 6 | V |  |
 
 ## FREQUENCY RANGE: 11 GHz TO 14 GHz
 
@@ -123,39 +123,39 @@ TA = 25°C, VCC = 5 V, and ICQ = 76 mA for nominal operation, unless otherwise n
 
 ## Table 3.
 
-| Parameter                       |   Min | Typ   |   Max | Unit   | Test Conditions/Comments                        |
-|---------------------------------|-------|-------|-------|--------|-------------------------------------------------|
-| FREQUENCY RANGE                 |    11 |       |    14 | GHz    |                                                 |
-| GAIN                            |   9.5 | 11.5  |       | dB     |                                                 |
-| Gain Flatness                   |       | ±0.7  |       | dB     |                                                 |
-| Gain Variation over Temperature |       | 0.014 |       | dB/°C  |                                                 |
-| NOISE FIGURE                    |       | 4     |       | dB     |                                                 |
-| PHASE NOISE                     |       | -172  |       | dBc/Hz | Measurement taken at 10 kHz offset from carrier |
-| RETURN LOSS                     |       |       |       |        |                                                 |
-| Input                           |       | 5.5   |       | dB     |                                                 |
-| Output                          |       | 8     |       | dB     |                                                 |
-| OUTPUT                          |       |       |       |        |                                                 |
-| P1dB                            |  17.5 | 19.5  |       | dBm    |                                                 |
-| P SAT                           |       | 23    |       | dBm    |                                                 |
-| IP3                             |       | 31    |       | dBm    | Measurement taken at P OUT per tone=6dBm        |
-| SUPPLY                          |       |       |       |        |                                                 |
-| I CQ                            |       | 76    |       | mA     | Self biased                                     |
-| V CC                            |     3 | 5     |     6 | V      |                                                 |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 11 |  | 14 | GHz |  |
+| GAIN | 9.5 | 11.5 |  | dB |  |
+| Gain Flatness |  | ±0.7 |  | dB |  |
+| Gain Variation over Temperature |  | 0.014 |  | dB/°C |  |
+| NOISE FIGURE |  | 4 |  | dB |  |
+| PHASE NOISE |  | -172 |  | dBc/Hz | Measurement taken at 10 kHz offset from carrier |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 5.5 |  | dB |  |
+| Output |  | 8 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| P1dB | 17.5 | 19.5 |  | dBm |  |
+| P SAT |  | 23 |  | dBm |  |
+| IP3 |  | 31 |  | dBm | Measurement taken at P OUT per tone=6dBm |
+| SUPPLY |  |  |  |  |  |
+| I CQ |  | 76 |  | mA | Self biased |
+| V CC | 3 | 5 | 6 | V |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 4.
 
-| Parameter                                                                 | Rating          |
-|---------------------------------------------------------------------------|-----------------|
-| V CC RFIN                                                                 | 6.5 V 20 dBm    |
-| Continuous Power Dissipation (P DISS ), T=85°C(Derate16.6mW/°CAbove       | 0.879W          |
-| 85°C)                                                                     |                 |
-| Temperature                                                               |                 |
-| Storage Range                                                             | -65°C to +150°C |
-| Operating Range                                                           | -55°C to +85°C  |
-| Junction Temperature to Maintain 1,000,000 Hour MeanTimeto Failure (MTTF) | 138°C           |
-| Nominal Junction Temperature (T J = 85°C, V CC = 5 V, I CQ = 76 mA)       | 107.9°C         |
+| Parameter | Rating |
+| - | - |
+| V CC RFIN | 6.5 V 20 dBm |
+| Continuous Power Dissipation (P DISS ), T=85°C(Derate16.6mW/°CAbove | 0.879W |
+| 85°C) |  |
+| Temperature |  |
+| Storage Range | -65°C to +150°C |
+| Operating Range | -55°C to +85°C |
+| Junction Temperature to Maintain 1,000,000 Hour MeanTimeto Failure (MTTF) | 138°C |
+| Nominal Junction Temperature (T J = 85°C, V CC = 5 V, I CQ = 76 mA) | 107.9°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -167,9 +167,9 @@ Thermal performance is directly linked to system design and operating environmen
 
 ## Table 5. Thermal Resistance
 
-| Package Type   |   θ JC | Unit   |
-|----------------|--------|--------|
-| C-2-4          |   60.3 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| C-2-4 | 60.3 | °C/W |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -181,9 +181,9 @@ Human body model (HBM) per ANSI/ESDA/JEDDEC JS-001.
 
 ## Table 6. ADL8150ACHIP, 2-Pad CHIP
 
-| ESDModel   |   Withstand Threshold (V) | Class   |
-|------------|---------------------------|---------|
-| HBM        |                       250 | 1A      |
+| ESDModel | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | 250 | 1A |
 
 ## ESD CAUTION
 
@@ -197,11 +197,11 @@ Figure 2. Pad Configuration
 
 ## Table 7. Pad Function Descriptions
 
-| Pad No.    | Mnemonic   | Description                                                                    |
-|------------|------------|--------------------------------------------------------------------------------|
-| 1          | RFIN       | RF Signal Input. The RFIN pad is ac-coupled and matched to 50 Ω.               |
-| 2          | RFOUT/V CC | RF Signal Output/SupplyVoltage.TheRFOUT/V CC padis dc-coupledandmatchedto 50Ω. |
-| Die Bottom | GND        | Die bottom must be connected to RF and dc ground.                              |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RFIN | RF Signal Input. The RFIN pad is ac-coupled and matched to 50 Ω. |
+| 2 | RFOUT/V CC | RF Signal Output/SupplyVoltage.TheRFOUT/V CC padis dc-coupledandmatchedto 50Ω. |
+| Die Bottom | GND | Die bottom must be connected to RF and dc ground. |
 
 ## INTERFACE SCHEMATICS
 
@@ -398,10 +398,10 @@ Figure 35. Assembly Diagram
 
 Figure 36. 2-Pad Bare Die [CHIP] (C-2-4) Dimensions shown in millimeters
 
-| Model 1, 2     | Temperature Range   | Package Description   | Package Option   |
-|----------------|---------------------|-----------------------|------------------|
-| ADL8150ACHIP   | -55°C to +85°C      | 2-Pad Bare Die [CHIP] | C-2-4            |
-| ADL8150CHIP-SX | -55°C to +85°C      | 2-Pad Bare Die [CHIP] | C-2-4            |
+| Model 1, 2 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADL8150ACHIP | -55°C to +85°C | 2-Pad Bare Die [CHIP] | C-2-4 |
+| ADL8150CHIP-SX | -55°C to +85°C | 2-Pad Bare Die [CHIP] | C-2-4 |
 
 ## ORDERING GUIDE
 

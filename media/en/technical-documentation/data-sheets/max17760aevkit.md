@@ -76,11 +76,11 @@ Choose R1 as follows:
 
 ## Table 1. Converter EN/UVLO Jumper (JU1) Settings
 
-| JUMPER   | SHUNT POSITION   | EN/UVLO PIN                                                | MAX17760 OUTPUT                                         |
-|----------|------------------|------------------------------------------------------------|---------------------------------------------------------|
-| JU1      | 1-2*             | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
-| JU1      | Not installed    | Floating                                                   | Always ON                                               |
-| JU1      | 2-3              | Connected to SGND                                          | Disabled                                                |
+| JUMPER | SHUNT POSITION | EN/UVLO PIN | MAX17760 OUTPUT |
+| - | - | - | - |
+| JU1 | 1-2* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistors |
+| JU1 | Not installed | Floating | Always ON |
+| JU1 | 2-3 | Connected to SGND | Disabled |
 
 * Default Position
 
@@ -110,10 +110,10 @@ The mode of operation cannot be changed on-the-fly after power-up.
 
 ## Table 2. Modes Selection Jumper (JU2) Settings
 
-| SHUNT POSITION   | MODE PIN          | MODE OF OPERATION   |
-|------------------|-------------------|---------------------|
-| 1-2*             | Connected to SGND | PWM                 |
-| Not Installed    | Unconnected       | PFM                 |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2* | Connected to SGND | PWM |
+| Not Installed | Unconnected | PFM |
 
 * Default Setting
 
@@ -133,10 +133,10 @@ The  MAX17760AEVKIT#  EV  kit  PCB  layout  provides an  optional  electrolytic 
 
 ## Table 3. External Clock Synchronization Jumper (JU3) Settings
 
-| SHUNT POSITION   | RT/SYNC PIN                                            |
-|------------------|--------------------------------------------------------|
-| 1-2              | Connected to RT/SYNC PCB pad through a 22pF capacitor. |
-| Not Installed*   | Not connected to RT/SYNC PCB pad                       |
+| SHUNT POSITION | RT/SYNC PIN |
+| - | - |
+| 1-2 | Connected to RT/SYNC PCB pad through a 22pF capacitor. |
+| Not Installed* | Not connected to RT/SYNC PCB pad |
 
 * Default Position
 
@@ -186,16 +186,16 @@ RADIATEDEMISSIONSPLOT
 
 ## Component Suppliers
 
-| SUPPLIER          | WEBSITE             |
-|-------------------|---------------------|
-| Murata Americas   | www.murata.com      |
-| Panasonic Corp.   | www.panasonic.com   |
-| TDK Corp.         | www.tdk.com         |
-| SULLINS           | www.sullinscorp.com |
-| Wurth Electronics | www.we-online.com   |
-| Coilcraft         | www.coilcraft.com   |
-| Taiyo Yuden       | www.ty-top.com      |
-| Yageo             | www.yageo.com       |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| TDK Corp. | www.tdk.com |
+| SULLINS | www.sullinscorp.com |
+| Wurth Electronics | www.we-online.com |
+| Coilcraft | www.coilcraft.com |
+| Taiyo Yuden | www.ty-top.com |
+| Yageo | www.yageo.com |
 
 Note: Indicate that you are using the MAX17760 when contacting these component suppliers.
 
@@ -203,8 +203,8 @@ Note: Indicate that you are using the MAX17760 when contacting these component s
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17760AEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -213,43 +213,43 @@ Note: Indicate that you are using the MAX17760 when contacting these component s
 
 ## MAX17760AEVKIT# EV Kit Bill of Materials
 
-|   S. No. | DESIGNATOR   | DESCRIPTION                                                               |   QUANTITY | PART NUMBER                  |
-|----------|--------------|---------------------------------------------------------------------------|------------|------------------------------|
-|        1 | C1           | 22uF, 20%, 100V, Electrolytic capacitor                                   |          1 | PANASONIC EEE-TG2A220UP      |
-|        2 | C2           | 1µF, 10%, 100V, X7R, Ceramic capacitor (1206)                             |          1 | TDK C3216X7R2A105K160AA      |
-|        3 | C3,C14       | 0.1μF, 10%, 100V, X7R, Ceramic capacitor (0603)                           |          2 | YAGEO CC0603KRX7R0BB104      |
-|        4 | C4, C13      | 220pF, 10%, 100V, C0G, Ceramic capacitor (0603)                           |          2 | KEMET C0603C221K1GAC         |
-|        5 | C5           | 22pF, 5%, 50V, C0G, Ceramic capacitor (0402)                              |          1 | MURATA GCM1555C1H220JA16     |
-|        6 | C6           | 5600pF, 10%, 25V, X7R, Ceramic capacitor (0402)                           |          1 | MURATA GRM155R71E562KA01     |
-|        7 | C7           | 0.1uF, 10%, 50V, X7R, Ceramic capacitor (0402)                            |          1 | TDK C1005X7R1H104K050BE      |
-|        8 | C8           | 1uF, 10%, 6.3V, X7R, Ceramic capacitor (0603)                             |          1 | MURATA GRM188R70J105KA01     |
-|        9 | C9           | 10uF, 10%, 16V, X7R, Ceramic capacitor (0805)                             |          1 | MURATA GRM21BZ71C106KE15     |
-|       10 | C11          | 0.1uF, 10%, 16V, X7R, Ceramic capacitor (0402)                            |          1 | TAIYO YUDEN EMK105B7104KV-F  |
-|       11 | JU1          | 3-pin header                                                              |          1 | SULLINS PEC03SAAN            |
-|       12 | JU2, JU3     | 2-pin header                                                              |          2 | SULLINS PEC02SAAN            |
-|       13 | L1           | INDUCTOR, 56uH, 0.7A                                                      |          1 | WURTH 74408943560            |
-|       14 | R1           | 649kΩ ±1%, 1/10W, resistor (0603)                                         |          1 | Any                          |
-|       15 | R2           | 127kΩ ±1%, 1/10W, resistor (0603)                                         |          1 | Any                          |
-|       16 | R3           | 95.3kΩ ±1%, 1/16W, resistor (0402)                                        |          1 | Any                          |
-|       17 | R4           | 18.2kΩ ±1%, 1/16W, resistor (0402)                                        |          1 | Any                          |
-|       18 | R5           | 69.8kΩ, ±1%, 1/16W, resistor (0402)                                       |          1 | Any                          |
-|       19 | R6           | 10kΩ ±5%, 1/10W, resistor (0402)                                          |          1 | Any                          |
-|       20 | R7           | 22Ω, ±5%, 1/16W, resistor (0402)                                          |          1 | Any                          |
-|       21 |              | Shunts                                                                    |          3 | SULLINS STC02SYAN            |
-|       22 | U1           | Buck Converter, MAX17760 (TDFN12-EP 3X3)                                  |          1 | MAXIM MAX17760ATC+           |
-|       23 | MH1-MH4      | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |          4 | KEYSTONE 9032                |
-|       24 | C15          | OPTIONAL: 1μF, 10%, 100V, X7R, Ceramic capacitor (1206)                   |          1 | TAIYO YUDEN HMK316B7105KLH-T |
-|       25 | C16          | OPTIONAL: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206)                 |          1 | MURATA GRM31CZ72A475KE11     |
-|       26 | L2           | OPTIONAL: INDUCTOR, 22µH, 0.28A (2mm x 2mm)                               |          1 | COILCRAFT XPL2010-223ML      |
-|       27 | C10          | OPEN: Capacitor (0805)                                                    |          0 |                              |
-|       28 | C12          | OPEN: Capacitor (0402)                                                    |          0 |                              |
+| S. No. | DESIGNATOR | DESCRIPTION | QUANTITY | PART NUMBER |
+| - | - | - | - | - |
+| 1 | C1 | 22uF, 20%, 100V, Electrolytic capacitor | 1 | PANASONIC EEE-TG2A220UP |
+| 2 | C2 | 1µF, 10%, 100V, X7R, Ceramic capacitor (1206) | 1 | TDK C3216X7R2A105K160AA |
+| 3 | C3,C14 | 0.1μF, 10%, 100V, X7R, Ceramic capacitor (0603) | 2 | YAGEO CC0603KRX7R0BB104 |
+| 4 | C4, C13 | 220pF, 10%, 100V, C0G, Ceramic capacitor (0603) | 2 | KEMET C0603C221K1GAC |
+| 5 | C5 | 22pF, 5%, 50V, C0G, Ceramic capacitor (0402) | 1 | MURATA GCM1555C1H220JA16 |
+| 6 | C6 | 5600pF, 10%, 25V, X7R, Ceramic capacitor (0402) | 1 | MURATA GRM155R71E562KA01 |
+| 7 | C7 | 0.1uF, 10%, 50V, X7R, Ceramic capacitor (0402) | 1 | TDK C1005X7R1H104K050BE |
+| 8 | C8 | 1uF, 10%, 6.3V, X7R, Ceramic capacitor (0603) | 1 | MURATA GRM188R70J105KA01 |
+| 9 | C9 | 10uF, 10%, 16V, X7R, Ceramic capacitor (0805) | 1 | MURATA GRM21BZ71C106KE15 |
+| 10 | C11 | 0.1uF, 10%, 16V, X7R, Ceramic capacitor (0402) | 1 | TAIYO YUDEN EMK105B7104KV-F |
+| 11 | JU1 | 3-pin header | 1 | SULLINS PEC03SAAN |
+| 12 | JU2, JU3 | 2-pin header | 2 | SULLINS PEC02SAAN |
+| 13 | L1 | INDUCTOR, 56uH, 0.7A | 1 | WURTH 74408943560 |
+| 14 | R1 | 649kΩ ±1%, 1/10W, resistor (0603) | 1 | Any |
+| 15 | R2 | 127kΩ ±1%, 1/10W, resistor (0603) | 1 | Any |
+| 16 | R3 | 95.3kΩ ±1%, 1/16W, resistor (0402) | 1 | Any |
+| 17 | R4 | 18.2kΩ ±1%, 1/16W, resistor (0402) | 1 | Any |
+| 18 | R5 | 69.8kΩ, ±1%, 1/16W, resistor (0402) | 1 | Any |
+| 19 | R6 | 10kΩ ±5%, 1/10W, resistor (0402) | 1 | Any |
+| 20 | R7 | 22Ω, ±5%, 1/16W, resistor (0402) | 1 | Any |
+| 21 |  | Shunts | 3 | SULLINS STC02SYAN |
+| 22 | U1 | Buck Converter, MAX17760 (TDFN12-EP 3X3) | 1 | MAXIM MAX17760ATC+ |
+| 23 | MH1-MH4 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON | 4 | KEYSTONE 9032 |
+| 24 | C15 | OPTIONAL: 1μF, 10%, 100V, X7R, Ceramic capacitor (1206) | 1 | TAIYO YUDEN HMK316B7105KLH-T |
+| 25 | C16 | OPTIONAL: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206) | 1 | MURATA GRM31CZ72A475KE11 |
+| 26 | L2 | OPTIONAL: INDUCTOR, 22µH, 0.28A (2mm x 2mm) | 1 | COILCRAFT XPL2010-223ML |
+| 27 | C10 | OPEN: Capacitor (0805) | 0 |  |
+| 28 | C12 | OPEN: Capacitor (0402) | 0 |  |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| JU1                    | 1-2                    |
-| JU2                    | 1-2                    |
-| JU3                    | 1                      |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1 | 1-2 |
+| JU2 | 1-2 |
+| JU3 | 1 |
 
 Evaluates: MAX17760 in
 
@@ -295,9 +295,9 @@ MAX17760AEVKIT# EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/w.maximintegrated.com/en/storefront/storefront.html.
 

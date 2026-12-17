@@ -21,11 +21,11 @@ The  MAX38913A WLP evaluation kit  (EV  kit)  evaluates the  MAX38913A  in  a  w
 
 ## MAX38913A WLP EV Kit Files
 
-| FILE         | DESCRIPTION              |
-|--------------|--------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX38913AWLP | EV Kit Bill of Materials |
-| MAX38913AWLP | EV Kit Layout            |
-| MAX38913AWLP | EV Kit Schematic         |
+| MAX38913AWLP | EV Kit Layout |
+| MAX38913AWLP | EV Kit Schematic |
 
 Ordering Information appears at end of data sheet.
 
@@ -81,21 +81,21 @@ The EV kit provides four jumpers. The EN1 and EN2 jumpers select between four di
 
 ## Table 1. EN1, EN2, RSEL1, and RSEL2
 
-| EN2   | EN1   | RSEL2      | RSEL1      | MODE      | OUT [V]   |
-|-------|-------|------------|------------|-----------|-----------|
-| 2-3   | 2-3   | Don't care | Don't care | OFF       | 0.0V      |
-| 2-3   | 1-2   | Don't care | OPEN       | VSEL1     | 3.6V      |
-| 2-3   | 1-2   | Don't care | 1-2*       | VSEL1     | 3.5V      |
-| 1-2   | 2-3   | Don't care | Don't care | Pass thru | IN        |
-| 1-2*  | 1-2*  | OPEN       | Don't care | VSEL2     | 1.8V      |
-| 1-2*  | 1-2*  | 1-2*       | Don't care | VSEL2     | 3.5V      |
+| EN2 | EN1 | RSEL2 | RSEL1 | MODE | OUT [V] |
+| - | - | - | - | - | - |
+| 2-3 | 2-3 | Don't care | Don't care | OFF | 0.0V |
+| 2-3 | 1-2 | Don't care | OPEN | VSEL1 | 3.6V |
+| 2-3 | 1-2 | Don't care | 1-2* | VSEL1 | 3.5V |
+| 1-2 | 2-3 | Don't care | Don't care | Pass thru | IN |
+| 1-2* | 1-2* | OPEN | Don't care | VSEL2 | 1.8V |
+| 1-2* | 1-2* | 1-2* | Don't care | VSEL2 | 3.5V |
 
 ## Component Suppliers
 
-| SUPPLIER    | WEBSITE        |
-|-------------|----------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Murata/TOKO | www.murata.com |
-| TDK         | www.tdk.com    |
+| TDK | www.tdk.com |
 
 Note: Indicate that you are using the MAX38913A when contacting these component suppliers.
 
@@ -105,30 +105,30 @@ To evaluate MAX38914 using MAX38913AEVK#WLP, replace U1 with MAX38914AANC+ and r
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX38913AEVK#WLP | EV Kit |
 
 #Denotes RoHS compliance.
 
 ## MAX38913A WLP EV Kit Bill of Materials
 
-| ITEM   | REF_DES                            |   QTY | MFG PART #                                              | MANUFACTURER                            | DESCRIPTION                                                                                                                               |
-|--------|------------------------------------|-------|---------------------------------------------------------|-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1                                 |     1 | C1005X7R1H473K; CGA2B3X7R1H473K050BB; GCM155R71H473KE02 | TDK; TDK; MURATA                        | CAP; SMT (0402); 0.047UF; 10%; 50V; X7R; CERAMIC                                                                                          |
-| 2      | C2                                 |     1 | GCM31CR71A226KE02                                       | MURATA                                  | CAP; SMT (1206); 22UF; 10%; 10V; X7R; CERAMIC                                                                                             |
-| 3      | C3                                 |     1 | GRM31CR60J107KE39                                       | MURATA                                  | CAP; SMT (1206); 100UF; 10%; 6.3V; X5R; CERAMIC*                                                                                          |
-| 4      | EN1, EN2                           |     2 | PEC03SAAN                                               | SULLINS                                 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                                 |
-| 5      | GND, IN, OUT                       |     3 | 108-0740-001                                            | EMERSON NETWORK POWER                   | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                                  |
-| 6      | GND_1, GND_2                       |     2 | 5006                                                    | KEYSTONE                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                    |
-| 7      | R1                                 |     1 | CRCW060347K5FK; ERJ-3EKF4752                            | VISHAY DALE; PANASONIC                  | RES; SMT (0603); 47.5K; 1%; +/- 100PPM/DEGC; 0.1000W                                                                                      |
-| 8      | RSEL1, RSEL2                       |     2 | PEC02SAAN                                               | SULLINS ELECTRONICS CORP.               | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS;                                                                     |
-| 9      | SU1-SU4                            |     4 | S1100-B; SX1100-B; STC02SYAN                            | KYCON; KYCON; SULLINS ELECTRONICS CORP. | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED                                  |
-| 10     | TP_EN1, TP_EN2, TP_RSEL1, TP_RSEL2 |     4 | 5007                                                    | KEYSTONE                                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                    |
-| 11     | U1                                 |     1 | MAX38913AANC+                                           | MAXIM                                   | EVKIT PART - IC; MAX38913AANC+; 1A LOW NOISE LDO WITH DUAL VOLTAGE AND BYPASS; PACKAGE OUTLINE DRAWING: 21-100500; PACKAGE CODE: N121E1+1 |
-| 12     | PCB                                |     1 | MAX38913AWLP                                            | MAXIM                                   | PCB:MAX38913AWLP                                                                                                                          |
-| 13     | R2                                 |     0 | N/A                                                     | N/A                                     | RESISTOR; 0603; OPEN; FORMFACTOR                                                                                                          |
-| Total  |                                    |    23 |                                                         |                                         |                                                                                                                                           |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - | - | - |
+| 1 | C1 | 1 | C1005X7R1H473K; CGA2B3X7R1H473K050BB; GCM155R71H473KE02 | TDK; TDK; MURATA | CAP; SMT (0402); 0.047UF; 10%; 50V; X7R; CERAMIC |
+| 2 | C2 | 1 | GCM31CR71A226KE02 | MURATA | CAP; SMT (1206); 22UF; 10%; 10V; X7R; CERAMIC |
+| 3 | C3 | 1 | GRM31CR60J107KE39 | MURATA | CAP; SMT (1206); 100UF; 10%; 6.3V; X5R; CERAMIC* |
+| 4 | EN1, EN2 | 2 | PEC03SAAN | SULLINS | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 5 | GND, IN, OUT | 3 | 108-0740-001 | EMERSON NETWORK POWER | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 6 | GND_1, GND_2 | 2 | 5006 | KEYSTONE | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 7 | R1 | 1 | CRCW060347K5FK; ERJ-3EKF4752 | VISHAY DALE; PANASONIC | RES; SMT (0603); 47.5K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| 8 | RSEL1, RSEL2 | 2 | PEC02SAAN | SULLINS ELECTRONICS CORP. | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; |
+| 9 | SU1-SU4 | 4 | S1100-B; SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS ELECTRONICS CORP. | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 10 | TP_EN1, TP_EN2, TP_RSEL1, TP_RSEL2 | 4 | 5007 | KEYSTONE | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 11 | U1 | 1 | MAX38913AANC+ | MAXIM | EVKIT PART - IC; MAX38913AANC+; 1A LOW NOISE LDO WITH DUAL VOLTAGE AND BYPASS; PACKAGE OUTLINE DRAWING: 21-100500; PACKAGE CODE: N121E1+1 |
+| 12 | PCB | 1 | MAX38913AWLP | MAXIM | PCB:MAX38913AWLP |
+| 13 | R2 | 0 | N/A | N/A | RESISTOR; 0603; OPEN; FORMFACTOR |
+| Total |  | 23 |  |  |  |
 
 ## MAX38913A WLP EV Kit Schematic
 
@@ -168,10 +168,10 @@ MAX38913A WLP EV Kit PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------|-----------------|
-|                 0 | 3/21            | Initial release                                            | -               |
-|                 1 | 7/23            | Updated EV kit title and added MAX38914 Evaluation section | 1-8             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/21 | Initial release | - |
+| 1 | 7/23 | Updated EV kit title and added MAX38914 Evaluation section | 1-8 |
 
 <!-- image -->
 

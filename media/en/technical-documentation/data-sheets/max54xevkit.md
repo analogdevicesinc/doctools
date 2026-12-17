@@ -41,22 +41,22 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                                                                            |   QTY | DESCRIPTION                                                          |
-|----------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------|
-| AGND (x5), DGND (x2)                                                                   |     7 | Black test points                                                    |
-| BUF_OUT1, BUF_OUT2, CS0, CS1, DIN0, DIN1, INV, LDAC, OUT1, OUT2, SCLK0, SCLK1, U3_OUTB |    13 | White test points                                                    |
-| C1, C5, C9, C10, C14, C18, C19-C22, C38                                                |    11 | 0.1µF Q 10%, 16V X7R ceramic capacitors (0603) Murata RM188R71C104K  |
-| C2, C6, C11, C15                                                                       |     4 | 0.01µF Q 10%, 50V X7R ceramic capacitors (0603) Murata RM188R71H103K |
-| C3, C7, C12, C16                                                                       |     4 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata RM188R71H102K |
-| C4, C8, C13, C17                                                                       |     4 | 180pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H181J  |
-| C23-C33, C36, C37, C40, C41, C42                                                       |    16 | 1µF Q 10%, 16V X5R ceramic capacitors (0603) Murata RM188R61C105K    |
-| C34, C35                                                                               |     2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J   |
-| C39                                                                                    |     0 | Not installed, ceramic capacitor (0603)                              |
-| J1                                                                                     |     1 | USB type-B, right-angle PC-mount receptacle                          |
-| J2                                                                                     |     1 | 10-pin (2 x 5) dual-row header                                       |
-| J3                                                                                     |     0 | Not installed, 4-pin header                                          |
-| JU1-JU13                                                                               |    13 | 3-pin headers                                                        |
-| JU14, JU15, JU16, JU_ID0-JU_ID3                                                        |     7 | 2-pin headers                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AGND (x5), DGND (x2) | 7 | Black test points |
+| BUF_OUT1, BUF_OUT2, CS0, CS1, DIN0, DIN1, INV, LDAC, OUT1, OUT2, SCLK0, SCLK1, U3_OUTB | 13 | White test points |
+| C1, C5, C9, C10, C14, C18, C19-C22, C38 | 11 | 0.1µF Q 10%, 16V X7R ceramic capacitors (0603) Murata RM188R71C104K |
+| C2, C6, C11, C15 | 4 | 0.01µF Q 10%, 50V X7R ceramic capacitors (0603) Murata RM188R71H103K |
+| C3, C7, C12, C16 | 4 | 1000pF Q 10%, 50V X7R ceramic capacitors (0603) Murata RM188R71H102K |
+| C4, C8, C13, C17 | 4 | 180pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H181J |
+| C23-C33, C36, C37, C40, C41, C42 | 16 | 1µF Q 10%, 16V X5R ceramic capacitors (0603) Murata RM188R61C105K |
+| C34, C35 | 2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J |
+| C39 | 0 | Not installed, ceramic capacitor (0603) |
+| J1 | 1 | USB type-B, right-angle PC-mount receptacle |
+| J2 | 1 | 10-pin (2 x 5) dual-row header |
+| J3 | 0 | Not installed, 4-pin header |
+| JU1-JU13 | 13 | 3-pin headers |
+| JU14, JU15, JU16, JU_ID0-JU_ID3 | 7 | 2-pin headers |
 
 ## MAX54X Evaluation Kit
 
@@ -64,34 +64,34 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                        |
-|----------------------------|-------|--------------------------------------------------------------------|
-| L1                         |     1 | Ferrite bead (0603) TDK MMZ1608R301A                               |
-| OP1+, OP2+, OP2-, REF, VDD |     5 | Red test points                                                    |
-| R1, R7                     |     2 | 10k I Q 5% resistors (0603)                                        |
-| R2                         |     1 | 100 I Q 5% resistor (0603)                                         |
-| R3-R6                      |     4 | 2k I Q 5% resistors (0603)                                         |
-| U1                         |     1 | +5V, unipolar, voltage-output, 16-bit DAC (8 SO) Maxim MAX541AESA+ |
-| U2                         |     1 | +5V, bipolar, voltage-output, 16-bit DAC (14 SO) Maxim MAX542AESD+ |
-| U3                         |     1 | Output buffer (8 SOT23) Maxim MAX44251AKA+T                        |
-| U4                         |     1 | Output buffer (8 SO) Maxim MAX9632ASA+                             |
-| U5                         |     1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+                 |
-| U6, U7, U8                 |     3 | Level translators (10 µMAX M ) Maxim MAX1840EUB+                   |
-| U11                        |     1 | Microcontroller (64 LQFP) Maxim MAXQ622G-0000+                     |
-| U9                         |     1 | 3.3V LDO (5 SC70) Maxim MAX8511EXK33+                              |
-| U10                        |     0 | Not installed, ESD protector (6 SOT23)                             |
-| Y1                         |     1 | 12MHz crystal (HCM49)                                              |
-| -                          |     1 | USB high-speed A-to-B cable, 5ft (1.5m)                            |
-| -                          |     1 | MAX54X EV kit CD                                                   |
-| -                          |    20 | Shunts                                                             |
-| -                          |     1 | PCB: MAX541/2 EVALUATION KIT                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| OP1+, OP2+, OP2-, REF, VDD | 5 | Red test points |
+| R1, R7 | 2 | 10k I Q 5% resistors (0603) |
+| R2 | 1 | 100 I Q 5% resistor (0603) |
+| R3-R6 | 4 | 2k I Q 5% resistors (0603) |
+| U1 | 1 | +5V, unipolar, voltage-output, 16-bit DAC (8 SO) Maxim MAX541AESA+ |
+| U2 | 1 | +5V, bipolar, voltage-output, 16-bit DAC (14 SO) Maxim MAX542AESD+ |
+| U3 | 1 | Output buffer (8 SOT23) Maxim MAX44251AKA+T |
+| U4 | 1 | Output buffer (8 SO) Maxim MAX9632ASA+ |
+| U5 | 1 | 2.5V voltage reference (8 SO) Maxim MAX6126AASA25+ |
+| U6, U7, U8 | 3 | Level translators (10 µMAX M ) Maxim MAX1840EUB+ |
+| U11 | 1 | Microcontroller (64 LQFP) Maxim MAXQ622G-0000+ |
+| U9 | 1 | 3.3V LDO (5 SC70) Maxim MAX8511EXK33+ |
+| U10 | 0 | Not installed, ESD protector (6 SOT23) |
+| Y1 | 1 | 12MHz crystal (HCM49) |
+| - | 1 | USB high-speed A-to-B cable, 5ft (1.5m) |
+| - | 1 | MAX54X EV kit CD |
+| - | 20 | Shunts |
+| - | 1 | PCB: MAX541/2 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                              | PHONE        | WEBSITE                     |
-|---------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                             | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc. Note: Indicate the specific Maxim part number you are using when contacting these component suppliers.
 
@@ -128,12 +128,12 @@ Procedure The EV kit is fully assembled and tested. Follow the steps below to ve
 
 - 10) Connect  the  positive  input  of  the  voltmeter  to  the BUF\_OUT2 connector.
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX54X.EXE          | Application program                        |
-| USBConverterDLL.DLL | Application library                        |
-| UNINSTALL.EXE       | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX54X.EXE | Application program |
+| USBConverterDLL.DLL | Application library |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -192,58 +192,58 @@ Figure 1. MAX54X Evaluation Kit Software (Main Window)
 
 ## Table 1. Pin-Compatible Devices Selector Guide
 
-| PART         | TEMP RANGE         | PIN-PACKAGE   | INL (LSB)   |
-|--------------|--------------------|---------------|-------------|
-| MAX541 ACSA+ | 0 N C to +70 N C   | 8 SO          | Q 1         |
-| MAX541BCSA+  | 0 N C to +70 N C   | 8 SO          | Q 2         |
-| MAX541CCSA+  | 0 N C to +70 N C   | 8 SO          | Q 4         |
-| MAX541AESA+  | -40 N C to +85 N C | 8 SO          | Q 1         |
-| MAX541BESA+  | -40 N C to +85 N C | 8 SO          | Q 2         |
-| MAX541CESA+  | -40 N C to +85 N C | 8 SO          | Q 4         |
-| MAX542 ACSD+ | 0 N C to +70 N C   | 14 SO         | Q 1         |
-| MAX542BCSD+  | 0 N C to +70 N C   | 14 SO         | Q 2         |
-| MAX542CCSD+  | 0 N C to +70 N C   | 14 SO         | Q 4         |
-| MAX542AESD+  | -40 N C to +85 N C | 14 SO         | Q 1         |
-| MAX542BESD+  | -40 N C to +85 N C | 14 SO         | Q 2         |
-| MAX542CESD+  | -40 N C to +85 N C | 14 SO         | Q 4         |
+| PART | TEMP RANGE | PIN-PACKAGE | INL (LSB) |
+| - | - | - | - |
+| MAX541 ACSA+ | 0 N C to +70 N C | 8 SO | Q 1 |
+| MAX541BCSA+ | 0 N C to +70 N C | 8 SO | Q 2 |
+| MAX541CCSA+ | 0 N C to +70 N C | 8 SO | Q 4 |
+| MAX541AESA+ | -40 N C to +85 N C | 8 SO | Q 1 |
+| MAX541BESA+ | -40 N C to +85 N C | 8 SO | Q 2 |
+| MAX541CESA+ | -40 N C to +85 N C | 8 SO | Q 4 |
+| MAX542 ACSD+ | 0 N C to +70 N C | 14 SO | Q 1 |
+| MAX542BCSD+ | 0 N C to +70 N C | 14 SO | Q 2 |
+| MAX542CCSD+ | 0 N C to +70 N C | 14 SO | Q 4 |
+| MAX542AESD+ | -40 N C to +85 N C | 14 SO | Q 1 |
+| MAX542BESD+ | -40 N C to +85 N C | 14 SO | Q 2 |
+| MAX542CESD+ | -40 N C to +85 N C | 14 SO | Q 4 |
 
 ## Table 2. Jumper Settings
 
-| JUMPER        | SHUNT POSITION   | DESCRIPTION                                                                        |
-|---------------|------------------|------------------------------------------------------------------------------------|
-| JU1           | 1-2*             | MAX541/MAX542 VDD connected to the USB power supply.                               |
-| JU1           | 2-3              | MAX541/MAX542 VDD connected to the external power supply on the EXT_VDD connector. |
-| JU2           | 1-2*             | REF input connected to the on-board +2.5V voltage reference.                       |
-| JU2           | 2-3              | REF input connected to the external reference on the REF connector.                |
-| JU3           | 1-2*             | MAX541 SCLK pin connected to the MAXQ622.                                          |
-| JU3           | 2-3              | MAX541 SCLK pin connected to the SCLK0 connector.                                  |
-| JU4           | 1-2*             | MAX541 DIN pin connected to the MAXQ622.                                           |
-| JU4           | 2-3              | MAX541 DIN pin connected to the DIN0 connector.                                    |
-| JU5           | 1-2*             | MAX541 CS pin connected to the MAXQ622.                                            |
-| JU5           | 2-3              | MAX541 CS pin connected to the CS0 connector.                                      |
-|               | 1-2*             | MAX44251 VDD connected to the USB power supply.                                    |
-| JU6           | 2-3              | MAX44251 VDD connected to the external power supply on the OP1+ connector.         |
-| JU7           | 1-2*             | MAX542 SCLK pin connected to the MAXQ622.                                          |
-| JU7           | 2-3              | MAX542 SCLK pin connected to the SCLK1 connector.                                  |
-| JU8           | 1-2*             | MAX542 DIN pin connected to the MAXQ622.                                           |
-| JU8           | 2-3              | MAX542 DIN pin connected to the DIN1 connector.                                    |
-| JU9           | 1-2*             | MAX542 CS pin connected to the MAXQ622.                                            |
-| JU9           | 2-3              | MAX542 CS pin connected to the CS1 connector.                                      |
-| JU10          | 1-2*             | MAX542 LDAC pin connected to the MAXQ622.                                          |
-| JU10          | 2-3              | MAX542 LDAC pin connected to the LDAC connector.                                   |
-| JU11          | 1-2*             | MAX9632 VEE connected to the analog ground.                                        |
-| JU11          | 2-3              | MAX9632 VEE connected to the external power supply on the OP2- connector.          |
-| JU12          | 1-2*             | MAX9632 IN- input connected to the OUT output of the MAX9632.                      |
-| JU12          | 2-3              | MAX9632 IN- input connected to the INV signal of the MAX542.                       |
-| JU13          | 1-2*             | MAX9632 VCC connected to the USB power supply.                                     |
-| JU13          | 2-3              | MAX9632 VCC connected to the external power supply on the OP2+ connector.          |
-| JU14          | 1-2              | MAX542 RFB input connected to the MAX9632 OUT output.                              |
-| JU14          | Pin 1*           | MAX542 RFB input disconnected from the MAX9632 OUT output.                         |
-| JU15          | 1-2*             | MAX44251 INB- input connected to the analog ground through a 2k I resistor.        |
-| JU15          | Pin 1            | MAX44251 INB- input disconnected from the analog ground.                           |
-| JU16          |                  |                                                                                    |
-| JU16          | 1-2*             | MAX44251 INB+ input connected to the analog ground through a 2k I resistor.        |
-| JU_ID0-JU_ID3 | 1-2*             | Factory test jumpers.                                                              |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | MAX541/MAX542 VDD connected to the USB power supply. |
+| JU1 | 2-3 | MAX541/MAX542 VDD connected to the external power supply on the EXT_VDD connector. |
+| JU2 | 1-2* | REF input connected to the on-board +2.5V voltage reference. |
+| JU2 | 2-3 | REF input connected to the external reference on the REF connector. |
+| JU3 | 1-2* | MAX541 SCLK pin connected to the MAXQ622. |
+| JU3 | 2-3 | MAX541 SCLK pin connected to the SCLK0 connector. |
+| JU4 | 1-2* | MAX541 DIN pin connected to the MAXQ622. |
+| JU4 | 2-3 | MAX541 DIN pin connected to the DIN0 connector. |
+| JU5 | 1-2* | MAX541 CS pin connected to the MAXQ622. |
+| JU5 | 2-3 | MAX541 CS pin connected to the CS0 connector. |
+|  | 1-2* | MAX44251 VDD connected to the USB power supply. |
+| JU6 | 2-3 | MAX44251 VDD connected to the external power supply on the OP1+ connector. |
+| JU7 | 1-2* | MAX542 SCLK pin connected to the MAXQ622. |
+| JU7 | 2-3 | MAX542 SCLK pin connected to the SCLK1 connector. |
+| JU8 | 1-2* | MAX542 DIN pin connected to the MAXQ622. |
+| JU8 | 2-3 | MAX542 DIN pin connected to the DIN1 connector. |
+| JU9 | 1-2* | MAX542 CS pin connected to the MAXQ622. |
+| JU9 | 2-3 | MAX542 CS pin connected to the CS1 connector. |
+| JU10 | 1-2* | MAX542 LDAC pin connected to the MAXQ622. |
+| JU10 | 2-3 | MAX542 LDAC pin connected to the LDAC connector. |
+| JU11 | 1-2* | MAX9632 VEE connected to the analog ground. |
+| JU11 | 2-3 | MAX9632 VEE connected to the external power supply on the OP2- connector. |
+| JU12 | 1-2* | MAX9632 IN- input connected to the OUT output of the MAX9632. |
+| JU12 | 2-3 | MAX9632 IN- input connected to the INV signal of the MAX542. |
+| JU13 | 1-2* | MAX9632 VCC connected to the USB power supply. |
+| JU13 | 2-3 | MAX9632 VCC connected to the external power supply on the OP2+ connector. |
+| JU14 | 1-2 | MAX542 RFB input connected to the MAX9632 OUT output. |
+| JU14 | Pin 1* | MAX542 RFB input disconnected from the MAX9632 OUT output. |
+| JU15 | 1-2* | MAX44251 INB- input connected to the analog ground through a 2k I resistor. |
+| JU15 | Pin 1 | MAX44251 INB- input disconnected from the analog ground. |
+| JU16 |  |  |
+| JU16 | 1-2* | MAX44251 INB+ input connected to the analog ground through a 2k I resistor. |
+| JU_ID0-JU_ID3 | 1-2* | Factory test jumpers. |
 
 <!-- image -->
 
@@ -319,8 +319,8 @@ Figure 7. MAX54X EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX54XEVKIT# | EV Kit |
 
 # Denotes RoHS-compliant.
@@ -333,8 +333,8 @@ Figure 7. MAX54X EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

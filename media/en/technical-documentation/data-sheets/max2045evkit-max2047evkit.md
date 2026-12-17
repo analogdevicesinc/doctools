@@ -11,20 +11,20 @@ Each EV kit is assembled with either the MAX2045, MAX2046, or MAX2047 and incorp
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Murata     | 800-831-9172 | 814-238-0490 |
-| Toko       | 800-745-8656 | -            |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Murata | 800-831-9172 | 814-238-0490 |
+| Toko | 800-745-8656 | - |
 
 Note: When contacting these suppliers, please indicate that you are using the MAX2045/MAX2046/MAX2047.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| C1, C4-C16    |    14 | 22pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H220J             |
-| C2, C3        |     2 | 220pF ± 10%, 50V X7R ceramic capacitors (0402) Murata GRP155R71H221K           |
-| C17           |     1 | 0.01µF ± 10%, 25V X7R ceramic capacitor (0402) Murata GRP155R71E103K           |
-| J1, J2        |     2 | PC board edge-mount SMA RF connectors (flat-tab launch) EFJohnson 142-0741-856 |
-| J3            |     1 | Header, 10 x 2, 0.100in spacing Molex 10-89-1201                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4-C16 | 14 | 22pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H220J |
+| C2, C3 | 2 | 220pF ± 10%, 50V X7R ceramic capacitors (0402) Murata GRP155R71H221K |
+| C17 | 1 | 0.01µF ± 10%, 25V X7R ceramic capacitor (0402) Murata GRP155R71E103K |
+| J1, J2 | 2 | PC board edge-mount SMA RF connectors (flat-tab launch) EFJohnson 142-0741-856 |
+| J3 | 1 | Header, 10 x 2, 0.100in spacing Molex 10-89-1201 |
 
 ## Features
 
@@ -36,24 +36,24 @@ Note: When contacting these suppliers, please indicate that you are using the MA
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | IC PACKAGE   |
-|----------------|--------------|--------------|
-| -40°C to +85°C | 32 QFN-EP*   | MAX2045EVKIT |
-| -40°C to +85°C | 32 QFN-EP*   | MAX2046EVKIT |
-| -40°C to +85°C | 32 QFN-EP*   | MAX2047EVKIT |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| -40°C to +85°C | 32 QFN-EP* | MAX2045EVKIT |
+| -40°C to +85°C | 32 QFN-EP* | MAX2046EVKIT |
+| -40°C to +85°C | 32 QFN-EP* | MAX2047EVKIT |
 
 ## MAX2045 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| L1            |     1 | 1.5pF ± 0.1pF, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H1R5B |
-| L2            |     1 | 8.2nH ± 5% chip inductor (0402) Toko LL1005-FH8N2J                    |
-| R1            |     1 | 280 Ω ± 1% resistor (0402) Any                                        |
-| R2, R4, R6    |     0 | Not installed                                                         |
-| R3, R5        |     2 | 0 Ω resistors (0402) Any                                              |
-| T1            |     1 | 1:1 balun (50:50) Murata LDB15C500A1900                               |
-| T2            |     1 | 4:1 balun (200:50) Murata LDB15C201A1900                              |
-| U1            |     1 | MAX2045ETJ-T (32-pin QFN)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 1.5pF ± 0.1pF, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H1R5B |
+| L2 | 1 | 8.2nH ± 5% chip inductor (0402) Toko LL1005-FH8N2J |
+| R1 | 1 | 280 Ω ± 1% resistor (0402) Any |
+| R2, R4, R6 | 0 | Not installed |
+| R3, R5 | 2 | 0 Ω resistors (0402) Any |
+| T1 | 1 | 1:1 balun (50:50) Murata LDB15C500A1900 |
+| T2 | 1 | 4:1 balun (200:50) Murata LDB15C201A1900 |
+| U1 | 1 | MAX2045ETJ-T (32-pin QFN) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -65,40 +65,40 @@ Maxim Integrated Products
 
 ## MAX2046 Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                    |
-|------------------|-------|--------------------------------------------------------------------------------|
-| C1               |     1 | 3.9pF ± 0.1pF, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H3R9B          |
-| C2, C3           |     2 | 220pF ± 10%, 50V X7R ceramic capacitors (0402) Murata GRP155R71H221K           |
-| C4-C13, C15, C16 |    12 | 22pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H220J             |
-| C14              |     1 | 6.2pF ± 0.25pF, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H6R2C         |
-| C17              |     1 | 0.01µF ± 10%, 25V X7R ceramic capacitor (0402) Murata GRP155R71E103K           |
-| J1, J2           |     2 | PC board edge-mount SMA RF connectors (flat-tab launch) EFJohnson 142-0741-856 |
-| J3               |     1 | Header 10 x 2, 0.100in spacing Molex 10-89-1201                                |
-| L1               |     1 | 1.5pF ± 0.1pF, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H1R5B          |
-| L2               |     1 | 12nH ± 5% chip inductor (0402) Toko LL1005-FH12NJ                              |
-| R1               |     1 | 280 Ω ± 1% resistor (0402) Any                                                 |
-| R2, R4, R6       |     0 | Not installed                                                                  |
-| R3, R5           |     2 | 0 Ω resistors (0402) Any                                                       |
-| T1               |     1 | 1:1 balun (50:50) Murata LDB15C500A1900                                        |
-| T2               |     1 | 4:1 balun (200:50) Murata LDB15C201A1900                                       |
-| U1               |     1 | MAX2046ETJ-T (32-pin QFN)                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 3.9pF ± 0.1pF, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H3R9B |
+| C2, C3 | 2 | 220pF ± 10%, 50V X7R ceramic capacitors (0402) Murata GRP155R71H221K |
+| C4-C13, C15, C16 | 12 | 22pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H220J |
+| C14 | 1 | 6.2pF ± 0.25pF, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H6R2C |
+| C17 | 1 | 0.01µF ± 10%, 25V X7R ceramic capacitor (0402) Murata GRP155R71E103K |
+| J1, J2 | 2 | PC board edge-mount SMA RF connectors (flat-tab launch) EFJohnson 142-0741-856 |
+| J3 | 1 | Header 10 x 2, 0.100in spacing Molex 10-89-1201 |
+| L1 | 1 | 1.5pF ± 0.1pF, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H1R5B |
+| L2 | 1 | 12nH ± 5% chip inductor (0402) Toko LL1005-FH12NJ |
+| R1 | 1 | 280 Ω ± 1% resistor (0402) Any |
+| R2, R4, R6 | 0 | Not installed |
+| R3, R5 | 2 | 0 Ω resistors (0402) Any |
+| T1 | 1 | 1:1 balun (50:50) Murata LDB15C500A1900 |
+| T2 | 1 | 4:1 balun (200:50) Murata LDB15C201A1900 |
+| U1 | 1 | MAX2046ETJ-T (32-pin QFN) |
 
 ## MAX2047 Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                    |
-|---------------|-------|--------------------------------------------------------------------------------|
-| C1-C16        |    16 | 47pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H470J             |
-| C17           |     1 | 0.01µF ± 10%, 25V X7R ceramic capacitor (0402) Murata GRP155R71E103K           |
-| J1, J2        |     2 | PC board edge-mount SMA RF connectors (flat-tab launch) EFJohnson 142-0741-856 |
-| J3            |     1 | Header 10 x 2, 0.100in spacing Molex 10-89-1201                                |
-| L1            |     1 | 15nH ± 5% chip inductor (0402) Toko LL1005-FH15NJ                              |
-| L2            |     1 | 39nH ± 5% chip inductor (0402) Toko LL1005-FH39NJ                              |
-| R1            |     1 | 280 Ω ± 1% resistor (0402) Any                                                 |
-| R2, R4, R6    |     0 | Not installed                                                                  |
-| R3, R5        |     2 | 0 Ω resistors (0402) Any                                                       |
-| T1            |     1 | 1:1 balun (50:50) Murata LDB20C500A900                                         |
-| T2            |     1 | 4:1 balun (200:50) Murata LDB20C201A900                                        |
-| U1            |     1 | MAX2047ETJ-T (32-pin QFN)                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C16 | 16 | 47pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H470J |
+| C17 | 1 | 0.01µF ± 10%, 25V X7R ceramic capacitor (0402) Murata GRP155R71E103K |
+| J1, J2 | 2 | PC board edge-mount SMA RF connectors (flat-tab launch) EFJohnson 142-0741-856 |
+| J3 | 1 | Header 10 x 2, 0.100in spacing Molex 10-89-1201 |
+| L1 | 1 | 15nH ± 5% chip inductor (0402) Toko LL1005-FH15NJ |
+| L2 | 1 | 39nH ± 5% chip inductor (0402) Toko LL1005-FH39NJ |
+| R1 | 1 | 280 Ω ± 1% resistor (0402) Any |
+| R2, R4, R6 | 0 | Not installed |
+| R3, R5 | 2 | 0 Ω resistors (0402) Any |
+| T1 | 1 | 1:1 balun (50:50) Murata LDB20C500A900 |
+| T2 | 1 | 4:1 balun (200:50) Murata LDB20C201A900 |
+| U1 | 1 | MAX2047ETJ-T (32-pin QFN) |
 
 ## Quick Start
 
@@ -118,15 +118,15 @@ This section provides a step-by-step guide to operating  the  EV  kits  and  tes
 
 ## Table 1. Required Test Equipment
 
-| EQUIPMENT                      |   QTY | DESCRIPTION                                         |
-|--------------------------------|-------|-----------------------------------------------------|
-| Power supply                   |     1 | Capable of delivering up to 250mA at 4.75V to 5.25V |
-| Power supplies                 |     2 | Capable of swinging from 0 to +5.5V                 |
-| Current sources (optional)     |     2 | Capable of delivering 5mA of current                |
-| Low-noise RF signal generators |     2 | HP 8648B or equivalent                              |
-| Network analyzer               |     1 | HP 8753ES or equivalent                             |
-| Ammeter/voltmeters             |     2 | -                                                   |
-| 50 Ω SMA cables                |     2 | -                                                   |
+| EQUIPMENT | QTY | DESCRIPTION |
+| - | - | - |
+| Power supply | 1 | Capable of delivering up to 250mA at 4.75V to 5.25V |
+| Power supplies | 2 | Capable of swinging from 0 to +5.5V |
+| Current sources (optional) | 2 | Capable of delivering 5mA of current |
+| Low-noise RF signal generators | 2 | HP 8648B or equivalent |
+| Network analyzer | 1 | HP 8753ES or equivalent |
+| Ammeter/voltmeters | 2 | - |
+| 50 Ω SMA cables | 2 | - |
 
 ## Testing the Supply Current
 

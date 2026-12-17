@@ -43,17 +43,17 @@ The HmC906A is a four stage GaAs pHemT mmiC 2  watt  power  Amplifier  which  op
 
 ## Electrical Specifications, T A = +25° C, Vdd1 = Vdd2 = +6 V, Idd = 1200 mA  [1]
 
-| parameter                                                | min.        | Typ.        | max.        | min.        | Typ.        | max.        | Units   |
-|----------------------------------------------------------|-------------|-------------|-------------|-------------|-------------|-------------|---------|
-| frequency range                                          | 27.3 - 31.5 | 27.3 - 31.5 | 27.3 - 31.5 | 31.5 - 33.5 | 31.5 - 33.5 | 31.5 - 33.5 | GHz     |
-| Gain                                                     | 25          | 26.5        |             | 25          | 26.5        |             | dB      |
-| input return loss                                        |             | 14          |             |             | 12          |             |         |
-| output return loss                                       |             | 17          |             |             | 16          |             | dB      |
-| output power for 1 dB Compression (p1dB)                 | 32          | 33          |             | 31.5        | 33.5        |             | dBm     |
-| saturated output power (psat)                            |             | 33.5        |             |             | 34          |             | dBm     |
-| output Third order intercept (ip3) pout / tone = +24 dBm |             | 44          |             |             | 43          |             | dBm     |
-| Total supply Current (idd)                               |             | 1200        |             |             | 1200        |             | mA      |
-| supply Voltage                                           | 5           | 6           | 6.5         | 5           | 6           | 6.5         | V       |
+| parameter | min. | Typ. | max. | min. | Typ. | max. | Units |
+| - | - | - | - | - | - | - | - |
+| frequency range | 27.3 - 31.5 | 27.3 - 31.5 | 27.3 - 31.5 | 31.5 - 33.5 | 31.5 - 33.5 | 31.5 - 33.5 | GHz |
+| Gain | 25 | 26.5 |  | 25 | 26.5 |  | dB |
+| input return loss |  | 14 |  |  | 12 |  |  |
+| output return loss |  | 17 |  |  | 16 |  | dB |
+| output power for 1 dB Compression (p1dB) | 32 | 33 |  | 31.5 | 33.5 |  | dBm |
+| saturated output power (psat) |  | 33.5 |  |  | 34 |  | dBm |
+| output Third order intercept (ip3) pout / tone = +24 dBm |  | 44 |  |  | 43 |  | dBm |
+| Total supply Current (idd) |  | 1200 |  |  | 1200 |  | mA |
+| supply Voltage | 5 | 6 | 6.5 | 5 | 6 | 6.5 | V |
 
 <!-- image -->
 
@@ -225,13 +225,13 @@ Idd vs. Vgg Representative of a Typical Device
 
 ## Absolute Maximum Ratings
 
-| Drain Bias Voltage (Vd)                                      | +7V                    |
-|--------------------------------------------------------------|------------------------|
-| rf input power (rfin)                                        | +20 dBm                |
-| Continuous pdiss (T= 85 °C) (derate 146.4 mw/°C above 85 °C) | 13.18w                 |
-| storage Temperature                                          | -65 to +150 °C         |
-| operating Temperature                                        | -55 to +85 °C          |
-| esD sensitivity (HBm)                                        | Class 0B - passed 150V |
+| Drain Bias Voltage (Vd) | +7V |
+| - | - |
+| rf input power (rfin) | +20 dBm |
+| Continuous pdiss (T= 85 °C) (derate 146.4 mw/°C above 85 °C) | 13.18w |
+| storage Temperature | -65 to +150 °C |
+| operating Temperature | -55 to +85 °C |
+| esD sensitivity (HBm) | Class 0B - passed 150V |
 
 v02.0617
 
@@ -239,10 +239,10 @@ v02.0617
 
 ## Reliabilty Information
 
-| Channel Temperature                               | 175 °C    |
-|---------------------------------------------------|-----------|
-| nominal Junction Temperature (T=85 °C, Vdd = 10V) | 134.2 °C  |
-| Thermal resistance (channel to die bottom)        | 6.83 °C/w |
+| Channel Temperature | 175 °C |
+| - | - |
+| nominal Junction Temperature (T=85 °C, Vdd = 10V) | 134.2 °C |
+| Thermal resistance (channel to die bottom) | 6.83 °C/w |
 
 Stresses at or above those listed in the Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only, functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating condition for extended periods may affect product reliability.
 
@@ -256,9 +256,9 @@ Stresses at or above those listed in the Absolute Maximum Ratings may cause perm
 
 ## Die Packaging Information [1]
 
-| standard        | Alternate   |
-|-----------------|-------------|
-| Gp-1 (Gel pack) | [2]         |
+| standard | Alternate |
+| - | - |
+| Gp-1 (Gel pack) | [2] |
 
 [1] Refer to the 'Packaging Information' section on our website for die packaging dimensions.
 
@@ -292,14 +292,14 @@ v02.0617
 
 ## Pad Descriptions
 
-| pad number   | function   | Description                                                                                                                                                                | interface schematic   |
-|--------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1            | rfin       | This pad is AC coupled and matched to 50 ohms over the operating frequency range.                                                                                          |                       |
-| 2, 12        | Vgg        | Gate control for amplifier. external bypass caps 100 pf, 0.1 µf and 4.7 µf are required. only one pad connection is required as these two pads are connected on-chip.      |                       |
-| 3 - 6        | Vdd1       | Drain bias voltage for the top half of the amplifier. external bypass capacitors of 100 pf required for each pad, followed by common 0.1 µf and 4.7 µf are capacitors.     |                       |
-| 7            | rfoUT      | . This pad is AC coupled and matched to 50 ohms over the operating frequency range.                                                                                        |                       |
-| 8 - 11       | Vdd2       | Drain bias voltage for the lower half of the amplifier. exter- nal bypass capacitors of 100 pf required for each pad, followed by common 0.1 µf and 4.7 µf are capacitors. |                       |
-| Die Bottom   | GnD        | Die bottom must be connected to rf/DC ground.                                                                                                                              |                       |
+| pad number | function | Description | interface schematic |
+| - | - | - | - |
+| 1 | rfin | This pad is AC coupled and matched to 50 ohms over the operating frequency range. |  |
+| 2, 12 | Vgg | Gate control for amplifier. external bypass caps 100 pf, 0.1 µf and 4.7 µf are required. only one pad connection is required as these two pads are connected on-chip. |  |
+| 3 - 6 | Vdd1 | Drain bias voltage for the top half of the amplifier. external bypass capacitors of 100 pf required for each pad, followed by common 0.1 µf and 4.7 µf are capacitors. |  |
+| 7 | rfoUT | . This pad is AC coupled and matched to 50 ohms over the operating frequency range. |  |
+| 8 - 11 | Vdd2 | Drain bias voltage for the lower half of the amplifier. exter- nal bypass capacitors of 100 pf required for each pad, followed by common 0.1 µf and 4.7 µf are capacitors. |  |
+| Die Bottom | GnD | Die bottom must be connected to rf/DC ground. |  |
 
 ## HMC906A
 

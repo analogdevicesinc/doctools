@@ -16,27 +16,27 @@ The MAX759 LCD power supply evaluation kit (EV kit) is aspecialapplicationcircui
 
 ## Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE    |
-|-----------------|---------------|---------------|
-| MAX759LCDKIT-SO | 0℃to+70℃      | Surface-Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX759LCDKIT-SO | 0℃to+70℃ | Surface-Mount |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                      | MANUFACTURER          |
-|---------------|-------|----------------------------------|-----------------------|
-| U1            |     1 | MAX759CPD                        |                       |
-| None          |     1 | 2.0"x3.0"printed circuit board   |                       |
-| None          |     1 | MAX759datasheet                  |                       |
-| C1            |     1 | 150uF low-ESR tantalum capacitor | Sprague595D157X0016R7 |
-| C2, C4        |     2 | 0.1μF chip capacitor             |                       |
-| C3, C5        |     2 | 0.01μF chip capacitor            |                       |
-| C6, C7        |     2 | 33μF low-ESR tantalum capacitor  | Sprague595D336X0035R7 |
-| D1            |     1 | 1N5819 diode,40V                 | NIEC EC10QS04         |
-| L1            |     1 | 50uH SMT transformer             | Coiltronics CTX50-1   |
-| R1            |     1 | 10kΩ 5% resistor                 |                       |
-| R2            |     1 | 6.81kΩ 1% resistor               |                       |
-| R3            |     1 | 100kQsingle-turnpotentiometer    | Bourns 3352T-104-ND   |
-| R4            |     1 | 33.2kQ 1% resistor               |                       |
+| DESIGNATION | QTY | DESCRIPTION | MANUFACTURER |
+| - | - | - | - |
+| U1 | 1 | MAX759CPD |  |
+| None | 1 | 2.0"x3.0"printed circuit board |  |
+| None | 1 | MAX759datasheet |  |
+| C1 | 1 | 150uF low-ESR tantalum capacitor | Sprague595D157X0016R7 |
+| C2, C4 | 2 | 0.1μF chip capacitor |  |
+| C3, C5 | 2 | 0.01μF chip capacitor |  |
+| C6, C7 | 2 | 33μF low-ESR tantalum capacitor | Sprague595D336X0035R7 |
+| D1 | 1 | 1N5819 diode,40V | NIEC EC10QS04 |
+| L1 | 1 | 50uH SMT transformer | Coiltronics CTX50-1 |
+| R1 | 1 | 10kΩ 5% resistor |  |
+| R2 | 1 | 6.81kΩ 1% resistor |  |
+| R3 | 1 | 100kQsingle-turnpotentiometer | Bourns 3352T-104-ND |
+| R4 | 1 | 33.2kQ 1% resistor |  |
 
 Bourns: Coiltronics: Sprague:
 

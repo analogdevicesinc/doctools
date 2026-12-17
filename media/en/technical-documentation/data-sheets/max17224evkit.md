@@ -21,11 +21,11 @@ The EV  kit comes  with the  MAX17224ELT+  and MAX17224ENT+ installed.
 
 ## MAX17224 EV Kit Files
 
-| FILE                                    | DESCRIPTION               |
-|-----------------------------------------|---------------------------|
-| MAX17224 EV BOM                         | EV Kit Bill of Material   |
-| MAX17224 EV PCB Layout Diagrams         | EV Kit Layout             |
-| MAX17224 EV Schematic                   | EV Kit Schematic          |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX17224 EV BOM | EV Kit Bill of Material |
+| MAX17224 EV PCB Layout Diagrams | EV Kit Layout |
+| MAX17224 EV Schematic | EV Kit Schematic |
 | MAX17224 EV Minimal Component Schematic | Minimal Component Circuit |
 
 Ordering Information appears at end of data sheet.
@@ -91,11 +91,11 @@ The MAX17224 EV kit provides battery holders for each of the two circuits. The b
 
 Table 1. EN on MAX17224ENT+ (JU1)
 
-| JU1 SHUNT POSITION   | DESCRIPTION                                           |
-|----------------------|-------------------------------------------------------|
-| 1-2*                 | Enabled. EN = IN1 (through pullup resistor R2)        |
-| 2-3                  | Disabled. EN = GND1                                   |
-| Installed*           | Enabled. EN = high (through internal pullup resistor) |
+| JU1 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN1 (through pullup resistor R2) |
+| 2-3 | Disabled. EN = GND1 |
+| Installed* | Enabled. EN = high (through internal pullup resistor) |
 
 ## Evaluates: MAX17220-MAX17225
 
@@ -105,11 +105,11 @@ The EV kit provides spare resistors and inductors on the PCB's bottom side. The 
 
 ## Table 2. EN on MAX17224ELT+ (JU101)
 
-| JU101 SHUNT POSITION   | DESCRIPTION                                           |
-|------------------------|-------------------------------------------------------|
-| 1-2*                   | Enabled. EN=IN(through pullup resistor R102)          |
-| 2-3                    | Disabled. EN = GND                                    |
-| Not Installed          | Enabled. EN = high (through internal pullup resistor) |
+| JU101 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN=IN(through pullup resistor R102) |
+| 2-3 | Disabled. EN = GND |
+| Not Installed | Enabled. EN = high (through internal pullup resistor) |
 
 ## Evaluating other ICs
 
@@ -117,63 +117,63 @@ The MAX17224 EV kit can also evaluate other ICs in the MAX17220-MAX17225 IC fami
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE           |
-|------------------|-------------------|
-| Coilcraft        | www.coilcraft.com |
-| Murata/TOKO      | www.murata.com    |
-| TDK              | www.tdk.com       |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft | www.coilcraft.com |
+| Murata/TOKO | www.murata.com |
+| TDK | www.tdk.com |
 | Wurth Elektronik | www.we-online.com |
 
 Note: Indicate that you are using the MAX17220-MAX17225 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17224EVKIT# | EV Kit |
 
 # Denotes RoHS
 
 ## MAX17224 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                   | DNI/DNP   |   QTY | MFG PART #                   | MANUFACTURER                           | VALUE        | DESCRIPTION                                                                                                                             |
-|--------|---------------------------|-----------|-------|------------------------------|----------------------------------------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | 3V, 5V, LX, LX1           | -         |     4 | 131-4353-00                  | TEKTRONICS                             | 131-4353-00  | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS;                                                        |
-|      2 | C1, C101                  | -         |     2 | GRM155R60J106ME44            | MURATA                                 | 10µF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 10µF; 6.3V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R;                                              |
-|      3 | C4, C104                  | -         |     2 | GRM155R61A106ME44            | MURATA                                 | 10µF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 10µF; 10V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R;                                               |
-|      4 | GND, GND1, IN, IN1, J1-J4 | -         |     8 | 1514-2                       | KEYSTONE                               | 1514-2       | TERMINAL; TURRET; PIN DIA = 0.090IN; TOTAL LENGTH = 0.105IN; BOARD HOLE=0.098IN; BRASS; TIN PLATING;                                    |
-|      5 | JU1, JU101                | -         |     2 | PEC03SAAN                    | SULLINS                                | PEC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                               |
-|      6 | L1                        | -         |     1 | DFE201612E-2R2M              | MURATA                                 | 2.2µH        | INDUCTOR; SMT (0806); WIREWOUND CHIP; 2.2µH; TOL = ± 20%; 1.8A                                                                          |
-|      7 | L101                      | -         |     1 | XFL4020-222ME                | COILCRAFT                              | 2.2µH        | INDUCTOR; SMT; METAL COMPOSITE CORE; 2.2µH; TOL = ±20%; 8A; -40°C TO +125°C                                                             |
-|      8 | R1                        | -         |     1 | CRCW12060000ZS; ERJ-8GEY0R00 | VISHAY DALE; PANASONIC                 | 0            | RESISTOR; 1206; 0 Ω ; 0%; JUMPER; 0.25W; THICK FILM                                                                                     |
-|      9 | R2, R102                  | -         |     2 | HMC0402JT33M0                | STACKPOLE ELECTRONICS INC              | 33M          | RESISTOR; 0402; 33MΩ; 5%; 400PPM; 0.063W; THICK FILM                                                                                    |
-|     10 | R3, R4, R103, R104        | -         |     4 | ERJ-2GE0R00                  | PANASONIC                              | 0            | RESISTOR; 0402; 0Ω; 0%; JUMPER; 0.10W; THICK FILM                                                                                       |
-|     11 | R101                      | -         |     1 | RMCF1206FT133K               | STACKPOLE ELECTRONICS INC              | 133K         | RESISTOR; 1206; 133KΩ; 1%; 100PPM; 0.25W; THICK FILM                                                                                    |
-|     12 | SU1, SU101                | -         |     2 | S1100-B;SX1100-B; STC02SYAN  | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B     | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                             |
-|     13 | U1                        | -         |     1 | MAX17224ENT+                 | MAXIM                                  | MAX17224ENT+ | IC; CONV; 0.4V TO 5.5V INPUT; NANOPOWER SYNCHRONOUS BOOST CONVERTER WITH TRUE SHUTDOWN; WLP6                                            |
-|     14 | U101                      | -         |     1 | MAX17224ELT+                 | MAXIM                                  | MAX17224ELT+ | IC; CONV; 0.4V TO 5.5V INPUT; NANOPOWER SYNCHRONOUS BOOST CONVERTER WITH TRUE SHUTDOWN; UDFN6                                           |
-|     15 | V1                        | -         |     1 | BHX1-1632-SM                 | MEMORY PROTECTION DEVICES INC.         | BHX1-1632-SM | BATTERY HOLDER; SMT; CR1632 SURFACE MOUNT BATTERY RETAINER WITH INSULATOR; CONTACTS: PHOSPHOR BRONZE C5191; NICKEL PLATED 80-150U THICK |
-|     16 | V101                      | -         |     1 | BK-879                       | MEMORY PROTECTION DEVICES INC.         | BK-879       | BATTERY HOLDER; SMT; COIN CELL RETAINER FOR 6.8MM DIA. BATTERIES; 0.25MM PHOSPHOR BRONZE; NICKEL PLATED                                 |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | 3V, 5V, LX, LX1 | - | 4 | 131-4353-00 | TEKTRONICS | 131-4353-00 | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS; |
+| 2 | C1, C101 | - | 2 | GRM155R60J106ME44 | MURATA | 10µF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10µF; 6.3V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R; |
+| 3 | C4, C104 | - | 2 | GRM155R61A106ME44 | MURATA | 10µF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10µF; 10V; TOL = 20%; TG = -55°C TO +85°C; TC = X5R; |
+| 4 | GND, GND1, IN, IN1, J1-J4 | - | 8 | 1514-2 | KEYSTONE | 1514-2 | TERMINAL; TURRET; PIN DIA = 0.090IN; TOTAL LENGTH = 0.105IN; BOARD HOLE=0.098IN; BRASS; TIN PLATING; |
+| 5 | JU1, JU101 | - | 2 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 6 | L1 | - | 1 | DFE201612E-2R2M | MURATA | 2.2µH | INDUCTOR; SMT (0806); WIREWOUND CHIP; 2.2µH; TOL = ± 20%; 1.8A |
+| 7 | L101 | - | 1 | XFL4020-222ME | COILCRAFT | 2.2µH | INDUCTOR; SMT; METAL COMPOSITE CORE; 2.2µH; TOL = ±20%; 8A; -40°C TO +125°C |
+| 8 | R1 | - | 1 | CRCW12060000ZS; ERJ-8GEY0R00 | VISHAY DALE; PANASONIC | 0 | RESISTOR; 1206; 0 Ω ; 0%; JUMPER; 0.25W; THICK FILM |
+| 9 | R2, R102 | - | 2 | HMC0402JT33M0 | STACKPOLE ELECTRONICS INC | 33M | RESISTOR; 0402; 33MΩ; 5%; 400PPM; 0.063W; THICK FILM |
+| 10 | R3, R4, R103, R104 | - | 4 | ERJ-2GE0R00 | PANASONIC | 0 | RESISTOR; 0402; 0Ω; 0%; JUMPER; 0.10W; THICK FILM |
+| 11 | R101 | - | 1 | RMCF1206FT133K | STACKPOLE ELECTRONICS INC | 133K | RESISTOR; 1206; 133KΩ; 1%; 100PPM; 0.25W; THICK FILM |
+| 12 | SU1, SU101 | - | 2 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 13 | U1 | - | 1 | MAX17224ENT+ | MAXIM | MAX17224ENT+ | IC; CONV; 0.4V TO 5.5V INPUT; NANOPOWER SYNCHRONOUS BOOST CONVERTER WITH TRUE SHUTDOWN; WLP6 |
+| 14 | U101 | - | 1 | MAX17224ELT+ | MAXIM | MAX17224ELT+ | IC; CONV; 0.4V TO 5.5V INPUT; NANOPOWER SYNCHRONOUS BOOST CONVERTER WITH TRUE SHUTDOWN; UDFN6 |
+| 15 | V1 | - | 1 | BHX1-1632-SM | MEMORY PROTECTION DEVICES INC. | BHX1-1632-SM | BATTERY HOLDER; SMT; CR1632 SURFACE MOUNT BATTERY RETAINER WITH INSULATOR; CONTACTS: PHOSPHOR BRONZE C5191; NICKEL PLATED 80-150U THICK |
+| 16 | V101 | - | 1 | BK-879 | MEMORY PROTECTION DEVICES INC. | BK-879 | BATTERY HOLDER; SMT; COIN CELL RETAINER FOR 6.8MM DIA. BATTERIES; 0.25MM PHOSPHOR BRONZE; NICKEL PLATED |
 
 ## MAX17224 EV Kit Bill of Materials (continued)
 
-|   ITEM | REF_DES            | DNI/DNP   |   QTY | MFG PART #                   | MANUFACTURER                         | VALUE   | DESCRIPTION                                                                                                 |
-|--------|--------------------|-----------|-------|------------------------------|--------------------------------------|---------|-------------------------------------------------------------------------------------------------------------|
-|     17 | PCB                | -         |     1 | MAX17224                     | MAXIM                                | PCB     | PCB:MAX17224                                                                                                |
-|     18 | MTH1-MTH4          | DNI       |     4 | 9032                         | KEYSTONE                             | 9032    | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                   |
-|     19 | C2, C3, C102, C103 | DNP       |     0 | N/A                          | N/A                                  | OPEN    | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                    |
-|     20 | C5, C105           | DNP       |     0 | N/A                          | N/A                                  | OPEN    | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                    |
-|     21 | TP1-TP8            | DNP       |     0 | 5002                         | KEYSTONE                             | N/A     | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
-|     22 | L1C                | Spare     |     1 | MLP1005M1R0DT0S1             | TDK                                  | 1µH     | INDUCTOR; SMT (0402); FERRITE CHIP; 1µH; TOL = ± 20%; 0.5A                                                  |
-|     23 | L1F                | Spare     |     1 | DFE160808S-1R0M=P2           | MURATA                               | 1µH     | INDUCTOR; SMT (0603); MAGNETICALLY SHIELDED; 1µH; TOL = ±20%; 1.9A                                          |
-|     24 | L1V                | Spare     |     1 | DFE18SBN2R2MELL              | MURATA                               | 2.2µH   | EVKIT PART - INDUCTOR; SMT (0603); SHIELDED; 2.2µH; 20%; 1.2A                                               |
-|     25 | L1W                | Spare     |     1 | DFE201612E-1R0M              | MURATA                               | 1µH     | INDUCTOR; SMT (0806); WIREWOUND CHIP; 1µH; TOL = ±20%; 2.9A                                                 |
-|     26 | L1X                | Spare     |     1 | 74479299222                  | WURTH ELECTRONICS INC                | 2.2µH   | INDUCTOR; SMT (1210); MOLDED CHIP; 2.2µH; TOL = ±20%; 2.1A                                                  |
-|     27 | L1Y                | Spare     |     1 | 74438357022                  | WURTH ELECTRONICS INC                | 2.2µH   | EVKIT PART-INDUCTOR; SMT; SHIELDED; 2.2µH; TOL = ±20%; 5.2A;                                                |
-|     28 | R101A              | Spare     |     1 | RMCF1206FT768K; ERJ-8ENF7683 | STACKPOLE ELECTRONICS INC; PANASONIC | 768K    | RESISTOR; 1206; 768K Ω ; 1%; 100PPM; 0.25W; THICK FILM                                                      |
-|     29 | R101B              | Spare     |     1 | RMCF1206FT324K               | STACKPOLE ELECTRONICS INC            | 324K    | RESISTOR; 1206; 324KΩ; 1%; 100PPM; 0.25W; THICK FILM                                                        |
-|     30 | R101C              | Spare     |     1 | RMCF1206FT133K               | STACKPOLE ELECTRONICS INC            | 133K    | RESISTOR; 1206; 133KΩ; 1%; 100PPM; 0.25W; THICK FILM                                                        |
-|     31 | R101D              | Spare     |     1 | RMCF1206FT80K6; ERJ-8ENF8062 | STACKPOLE ELECTRONICS INC; PANASONIC | 80.6K   | RESISTOR; 1206; 80.6KΩ; 1%; 100PPM; 0.25W; THICK FILM                                                       |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 17 | PCB | - | 1 | MAX17224 | MAXIM | PCB | PCB:MAX17224 |
+| 18 | MTH1-MTH4 | DNI | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 19 | C2, C3, C102, C103 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |
+| 20 | C5, C105 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 21 | TP1-TP8 | DNP | 0 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| 22 | L1C | Spare | 1 | MLP1005M1R0DT0S1 | TDK | 1µH | INDUCTOR; SMT (0402); FERRITE CHIP; 1µH; TOL = ± 20%; 0.5A |
+| 23 | L1F | Spare | 1 | DFE160808S-1R0M=P2 | MURATA | 1µH | INDUCTOR; SMT (0603); MAGNETICALLY SHIELDED; 1µH; TOL = ±20%; 1.9A |
+| 24 | L1V | Spare | 1 | DFE18SBN2R2MELL | MURATA | 2.2µH | EVKIT PART - INDUCTOR; SMT (0603); SHIELDED; 2.2µH; 20%; 1.2A |
+| 25 | L1W | Spare | 1 | DFE201612E-1R0M | MURATA | 1µH | INDUCTOR; SMT (0806); WIREWOUND CHIP; 1µH; TOL = ±20%; 2.9A |
+| 26 | L1X | Spare | 1 | 74479299222 | WURTH ELECTRONICS INC | 2.2µH | INDUCTOR; SMT (1210); MOLDED CHIP; 2.2µH; TOL = ±20%; 2.1A |
+| 27 | L1Y | Spare | 1 | 74438357022 | WURTH ELECTRONICS INC | 2.2µH | EVKIT PART-INDUCTOR; SMT; SHIELDED; 2.2µH; TOL = ±20%; 5.2A; |
+| 28 | R101A | Spare | 1 | RMCF1206FT768K; ERJ-8ENF7683 | STACKPOLE ELECTRONICS INC; PANASONIC | 768K | RESISTOR; 1206; 768K Ω ; 1%; 100PPM; 0.25W; THICK FILM |
+| 29 | R101B | Spare | 1 | RMCF1206FT324K | STACKPOLE ELECTRONICS INC | 324K | RESISTOR; 1206; 324KΩ; 1%; 100PPM; 0.25W; THICK FILM |
+| 30 | R101C | Spare | 1 | RMCF1206FT133K | STACKPOLE ELECTRONICS INC | 133K | RESISTOR; 1206; 133KΩ; 1%; 100PPM; 0.25W; THICK FILM |
+| 31 | R101D | Spare | 1 | RMCF1206FT80K6; ERJ-8ENF8062 | STACKPOLE ELECTRONICS INC; PANASONIC | 80.6K | RESISTOR; 1206; 80.6KΩ; 1%; 100PPM; 0.25W; THICK FILM |
 
 TOTAL
 
@@ -207,11 +207,11 @@ MAX17224 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                 | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------|-----------------|
-|                 0 | 8/20            | Initial release                             | -               |
-|                 1 | 9/20            | Updated Minimal component circuit schematic | 6               |
-|                 2 | 9/20            | Replaced TDFN with µDFN                     | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/20 | Initial release | - |
+| 1 | 9/20 | Updated Minimal component circuit schematic | 6 |
+| 2 | 9/20 | Replaced TDFN with µDFN | 2 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

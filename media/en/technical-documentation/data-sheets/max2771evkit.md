@@ -107,11 +107,11 @@ Figure 2. ADC Outputs on Oscilloscope
 
 ## Component Suppliers
 
-| SUPPLIER                  | WEBSITE        |
-|---------------------------|----------------|
-| Murata Mfg. Co., Ltd.     | www.murata.com |
-| Rakon Ltd.                | www.rakon.com  |
-| Yageo Corporation         | www.yageo.com  |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Mfg. Co., Ltd. | www.murata.com |
+| Rakon Ltd. | www.rakon.com |
+| Yageo Corporation | www.yageo.com |
 | Kemet Electronics Pvt Ltd | www.kemet.com/ |
 
 Note: Indicate that you are using the MAX2771 when contact -
@@ -134,66 +134,66 @@ A good PCB is an essential part of an RF circuit design. The  EV  kit  PCB  can 
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2771EVKIT# | EV Kit |
 
 # Denotes RoHS-compliant
 
 ## MAX2771 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                            | DNI/DNP   |   QTY | MFG PART #                                                                              | MANUFACTURER                                        | VALUE        | DESCRIPTION                                                                                         | COMMENTS   |
-|--------|----------------------------------------------------|-----------|-------|-----------------------------------------------------------------------------------------|-----------------------------------------------------|--------------|-----------------------------------------------------------------------------------------------------|------------|
-|      1 | C1-C3                                              | -         |     3 | TAJB106K016R; T494B106K016A                                                             | AVX;AVX                                             | 10UF         | CAPACITOR; SMT (3528); TANTALUM CHIP; 10UF; 16V; TOL=10%                                            |            |
-|      2 | C4, C6, C7                                         | -         |     3 | C0402C682K5RAC; GRM155R71H682KA88                                                       | KEMET;MURATA                                        | 6800PF       | CAPACITOR; SMT (0402); CERAMIC CHIP; 6800PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R         |            |
-|      3 | C8-C17, C64                                        | -         |    11 | C0402C101J5GAC; NMC0402NPO101J; CC0402JRNPO9BN101; GRM1555C1H101JA01; C1005C0G1H101J050 | KEMET;NIC COMPONENTS CORP.;YAGEO PHICOMP;MURATA;TDK | 100PF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=- 55 DEGC TO +125 DEGC; TC=C0G          |            |
-|      4 | C18-C25, C48-C51, C54- C57, C60-C63                | -         |    20 | C0402C104J4RAC                                                                          | KEMET                                               | 0.1UF        | CAPACITOR; SMT; 0402; CERAMIC; 0.1uF; 16V; 5%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX.        |            |
-|      5 | C26-C31                                            | -         |     6 | NMC0402X7R103K16TRP; GRM155R71C103KA01; CC0402KRX7R7BB103                               | NIC COMPONENTS CORP.; MURATA;YAGEO                  | 0.01UF       | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |            |
-|      6 | C33                                                | -         |     1 | C0402C0G500-150JNP; GRM1555C1H150JA01                                                   | VENKEL LTD.;MURATA                                  | 15PF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 15PF; 50V; TOL=5%; TG=- 55 DEGC TO +125 DEGC; TC=C0G           |            |
-|      7 | C34                                                | -         |     1 | CC0402KRX7R9BB751                                                                       | YAGEO                                               | 750PF        | CAP; SMT (0402); 750PF; 10%; 50V; X7R; CERAMIC CHIP                                                 |            |
-|      8 | C39, C40                                           | -         |     2 | C0402C100J5GAC; GRM1555C1H100JA01                                                       | KEMET;MURATA                                        | 10PF         | CAPACITOR; SMT (0402); CERAMIC CHIP; 10PF; 50V; TOL=5%; TG=- 55 DEGC TO +125 DEGC; TC=C0G           |            |
-|      9 | C41-C45                                            | -         |     5 | C0402C105K8PAC                                                                          | KEMET                                               | 1UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=- 55 DEGC TO +85 DEGC; TC=X5R            |            |
-|     10 | C65                                                | -         |     1 | GRM1554C1E1R1CA01                                                                       | MURATA                                              | 1.1PF        | CAP; SMT (0402); 1.1PF; +/-0.25PF; 25V; JIS; CERAMIC CHIP ;                                         |            |
-|     11 | C66                                                | -         |     1 | GJM1555C1H1R7WB01                                                                       | MURATA                                              | 1.7PF        | CAPACITOR; SMT (0402); CERAMIC CHIP; 1.7PF; 50V; TOL=0.05PF; TG=-55 DEGC TO +125 DEGC; TC=C0G       |            |
-|     12 | J1-J4, J10-J12                                     | -         |     7 | 142-0701-801                                                                            | JOHNSON COMPONENTS                                  | 142-0701-801 | CONNECTOR; FEMALE; BOARDMOUNT; END LAUNCH JACK RECEPTACLE- ROUND CONTACT; STRAIGHT; 2PINS           |            |
-|     13 | J5-J9                                              | -         |     5 | 142-0701-201                                                                            | JOHNSON COMPONENTS                                  | 142-0701-201 | CONNECTOR; FEMALE THREADED; THROUGH HOLE; SMA; STRAIGHT THROUGH; 5PINS                              |            |
-|     14 | J13, J14, J17-J25, J28, J29                        | -         |    13 | PEC02SAAN                                                                               | SULLINS                                             | PEC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                           |            |
-|     15 | J15, J16, J27                                      | -         |     3 | PEC03SAAN                                                                               | SULLINS                                             | PEC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                           |            |
-|     16 | J26                                                | -         |     1 | PEC05DAAN                                                                               | SULLINS ELECTRONICS CORP.                           | PEC05DAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; - 65 DEGC TO +125 DEGC                  |            |
-|     17 | L1                                                 | -         |     1 | LQW18AN8N4C80                                                                           | MURATA                                              | 8.4NH        | INDUCTOR; SMT (0603); WIREWOUND; 8.4NH; 0.2NH; 1.6A ;                                               |            |
-|     18 | L2                                                 | -         |     1 | LQW18AN5N6C80                                                                           | MURATA                                              | 5.6NH        | INDUCTOR; SMT (0603); WIREWOUND; 5.6NH; 0.2NH; 1.9A ;                                               |            |
-|     19 | R1, R2, R14, R29, R30, R33- R40, R42, R43, R46-R57 | -         |    27 | RC0402JR-070RL; CR0402-16W-000RJT                                                       | YAGEO PHYCOMP; VENKEL LTD.                          |              | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                             |            |
-|     20 | R9, R12, R20, R24                                  | -         |     4 | RC1608J000CS; CR0603-J/-000ELF;RC0603JR- 070RL                                          | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH                |              | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM                                              |            |
-|     21 | R60                                                | -         |     1 | CR0402-16W-22R1FT                                                                       | VENKEL LTD.                                         |              | 22.1 RESISTOR; 0402; 22.1 OHM; 1%; 100PPM; 0.063W; THICK FILM                                       |            |
-|     22 | R61                                                | -         |     1 | ERJ-2GEJ153                                                                             | PANASONIC                                           | 15K          | RESISTOR; 0402; 15K OHM; 5%; 200PPM; 0.1W; THICK FILM                                               |            |
-|     23 | R62, R67, R68                                      | -         |     3 | ERJ-2GEJ203X                                                                            | PANASONIC                                           |              | RESISTOR; 0402; 20K OHM; 5%; 200PPM; 0.10W; THICK FILM                                              |            |
-|     24 | R66, R75, R76                                      | -         |     3 | CR0402-16W-47R5FT; CRCW040247R5FK                                                       | VENKEL LTD.;VISHAY                                  | 20K          | 47.5 RESISTOR; 0402; 47.5 OHM; 1%; 100PPM; 0.063W; THICK FILM                                       |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1-C3 | - | 3 | TAJB106K016R; T494B106K016A | AVX;AVX | 10UF | CAPACITOR; SMT (3528); TANTALUM CHIP; 10UF; 16V; TOL=10% |  |
+| 2 | C4, C6, C7 | - | 3 | C0402C682K5RAC; GRM155R71H682KA88 | KEMET;MURATA | 6800PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 6800PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | C8-C17, C64 | - | 11 | C0402C101J5GAC; NMC0402NPO101J; CC0402JRNPO9BN101; GRM1555C1H101JA01; C1005C0G1H101J050 | KEMET;NIC COMPONENTS CORP.;YAGEO PHICOMP;MURATA;TDK | 100PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=5%; TG=- 55 DEGC TO +125 DEGC; TC=C0G |  |
+| 4 | C18-C25, C48-C51, C54- C57, C60-C63 | - | 20 | C0402C104J4RAC | KEMET | 0.1UF | CAPACITOR; SMT; 0402; CERAMIC; 0.1uF; 16V; 5%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX. |  |
+| 5 | C26-C31 | - | 6 | NMC0402X7R103K16TRP; GRM155R71C103KA01; CC0402KRX7R7BB103 | NIC COMPONENTS CORP.; MURATA;YAGEO | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 6 | C33 | - | 1 | C0402C0G500-150JNP; GRM1555C1H150JA01 | VENKEL LTD.;MURATA | 15PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 15PF; 50V; TOL=5%; TG=- 55 DEGC TO +125 DEGC; TC=C0G |  |
+| 7 | C34 | - | 1 | CC0402KRX7R9BB751 | YAGEO | 750PF | CAP; SMT (0402); 750PF; 10%; 50V; X7R; CERAMIC CHIP |  |
+| 8 | C39, C40 | - | 2 | C0402C100J5GAC; GRM1555C1H100JA01 | KEMET;MURATA | 10PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10PF; 50V; TOL=5%; TG=- 55 DEGC TO +125 DEGC; TC=C0G |  |
+| 9 | C41-C45 | - | 5 | C0402C105K8PAC | KEMET | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=- 55 DEGC TO +85 DEGC; TC=X5R |  |
+| 10 | C65 | - | 1 | GRM1554C1E1R1CA01 | MURATA | 1.1PF | CAP; SMT (0402); 1.1PF; +/-0.25PF; 25V; JIS; CERAMIC CHIP ; |  |
+| 11 | C66 | - | 1 | GJM1555C1H1R7WB01 | MURATA | 1.7PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1.7PF; 50V; TOL=0.05PF; TG=-55 DEGC TO +125 DEGC; TC=C0G |  |
+| 12 | J1-J4, J10-J12 | - | 7 | 142-0701-801 | JOHNSON COMPONENTS | 142-0701-801 | CONNECTOR; FEMALE; BOARDMOUNT; END LAUNCH JACK RECEPTACLE- ROUND CONTACT; STRAIGHT; 2PINS |  |
+| 13 | J5-J9 | - | 5 | 142-0701-201 | JOHNSON COMPONENTS | 142-0701-201 | CONNECTOR; FEMALE THREADED; THROUGH HOLE; SMA; STRAIGHT THROUGH; 5PINS |  |
+| 14 | J13, J14, J17-J25, J28, J29 | - | 13 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 15 | J15, J16, J27 | - | 3 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |  |
+| 16 | J26 | - | 1 | PEC05DAAN | SULLINS ELECTRONICS CORP. | PEC05DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 10PINS; - 65 DEGC TO +125 DEGC |  |
+| 17 | L1 | - | 1 | LQW18AN8N4C80 | MURATA | 8.4NH | INDUCTOR; SMT (0603); WIREWOUND; 8.4NH; 0.2NH; 1.6A ; |  |
+| 18 | L2 | - | 1 | LQW18AN5N6C80 | MURATA | 5.6NH | INDUCTOR; SMT (0603); WIREWOUND; 5.6NH; 0.2NH; 1.9A ; |  |
+| 19 | R1, R2, R14, R29, R30, R33- R40, R42, R43, R46-R57 | - | 27 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD. |  | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |  |
+| 20 | R9, R12, R20, R24 | - | 4 | RC1608J000CS; CR0603-J/-000ELF;RC0603JR- 070RL | SAMSUNG ELECTRONICS; BOURNS;YAGEO PH |  | 0 RESISTOR; 0603; 0 OHM; 5%; JUMPER; 0.10W; THICK FILM |  |
+| 21 | R60 | - | 1 | CR0402-16W-22R1FT | VENKEL LTD. |  | 22.1 RESISTOR; 0402; 22.1 OHM; 1%; 100PPM; 0.063W; THICK FILM |  |
+| 22 | R61 | - | 1 | ERJ-2GEJ153 | PANASONIC | 15K | RESISTOR; 0402; 15K OHM; 5%; 200PPM; 0.1W; THICK FILM |  |
+| 23 | R62, R67, R68 | - | 3 | ERJ-2GEJ203X | PANASONIC |  | RESISTOR; 0402; 20K OHM; 5%; 200PPM; 0.10W; THICK FILM |  |
+| 24 | R66, R75, R76 | - | 3 | CR0402-16W-47R5FT; CRCW040247R5FK | VENKEL LTD.;VISHAY | 20K | 47.5 RESISTOR; 0402; 47.5 OHM; 1%; 100PPM; 0.063W; THICK FILM |  |
 
 ## MAX2771 EV Kit Bill of Materials (continued)
 
-|   ITEM | REF_DES                                                  | DNI/DNP   |   QTY | MFG PART #                                                | MANUFACTURER                       | VALUE           | DESCRIPTION                                                                                                                               | COMMENTS   |
-|--------|----------------------------------------------------------|-----------|-------|-----------------------------------------------------------|------------------------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------|------------|
-|     25 | SU15-SU24                                                | -         |    10 | STC02SYAN                                                 | SULLINS ELECTRONICS CORP.          | STC02SYAN       | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL                   |            |
-|     26 | TP1-TP3                                                  | -         |     3 | 5000                                                      | KEYSTONE                           | N/A             | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                          |            |
-|     27 | U1                                                       | -         |     1 | MAX2771ETI+                                               | MAXIM                              | MAX2771ETI+     | EVKIT PART-IC; UNIVERSAL GNSS RECEIVER; TQFN28-EP; PACKAGE OUTLINE DRAWING: 21-0140; PACKAGE CODE: T2855+3; PACKAGE LAND PATTERN; 90-0023 |            |
-|     28 | U6, U7                                                   | -         |     2 | MAX8510EXK29+                                             | MAXIM                              | MAX8510EXK29+   | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR; SC70-5                                                         |            |
-|     29 | U8-U10                                                   | -         |     3 | MAX4444ESE+                                               | MAXIM                              | MAX4444ESE      | IC; DLRX; ULTRA-HIGH-SPEED; LOW-DISTORTION; DIFFERENTIAL-TO- SINGLE-ENDED LINE RECEIVERS WITH ENABLE                                      |            |
-|     30 | U11                                                      | -         |     1 | MAX32625PICO                                              | MAXIM                              | MAX32625PICO    | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD;                          |            |
-|     31 | Y1                                                       | -         |     1 | IT3200C_16.368MHZ                                         | RAKON                              | 16.368MHZ       | EVKIT PART -CRYSTAL; SMT 3.2MMX 2.5 MM; 10PF; 16.368MHZ; +/- 1PPM; +/-0.5PPM TO +/-5PPM                                                   |            |
-|     32 | PCB                                                      | -         |     1 | MAX2771                                                   | MAXIM                              | PCB             | PCB:MAX2771                                                                                                                               | -          |
-|     33 | C5                                                       | DNP       |     0 | C0402C682K5RAC; GRM155R71H682KA88                         | KEMET;MURATA                       | 6800PF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 6800PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                               |            |
-|     34 | C32                                                      | DNP       |     0 | NMC0402X7R103K16TRP; GRM155R71C103KA01; CC0402KRX7R7BB103 | NIC COMPONENTS CORP.; MURATA;YAGEO | 0.01UF          | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                       |            |
-|     35 | C35-C38                                                  | DNP       |     0 | C0402C100J5GAC; GRM1555C1H100JA01                         | KEMET;MURATA                       | 10PF            | CAPACITOR; SMT (0402); CERAMIC CHIP; 10PF; 50V; TOL=5%; TG=- 55 DEGC TO +125 DEGC; TC=C0G                                                 |            |
-|     36 | C46, C47, C52, C53, C58, C59                             | DNP       |     0 | C0402C104J4RAC                                            | KEMET                              | 0.1UF           | CAPACITOR; SMT; 0402; CERAMIC; 0.1uF; 16V; 5%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX.                                              |            |
-|     37 | R6, R7, R15, R22, R28, R31, R32, R41, R44, R45, R58, R59 | DNP       |     0 | RC0402JR-070RL; CR0402-16W-000RJT                         | YAGEO PHYCOMP; VENKEL LTD.         |                 | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                                                                   |            |
-|     38 | R26, R27                                                 | DNP       |     0 | CRCW040249R9FK; RK73H1ETTP49R9F                           | VISHAY DALE;KOA SPEER              |                 | 49.9 RESISTOR; 0402; 49.9 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                                                            |            |
-|     39 | R63, R64, R69, R70, R72, R73                             | DNP       |     0 | CRCW04021K00FK; RC0402FR-071KL                            | VISHAY DALE;YAGEO PHICOMP          | 1K              | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                       |            |
-|     40 | R65, R71, R74                                            | DNP       |     0 | CRCW0402200RFK                                            | VISHAY DALE                        |                 | 200 RESISTOR; 0402; 200 OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                               |            |
-|     41 | T1-T3                                                    | DNP       |     0 | ADTT4-1+                                                  | MINI-CIRCUITS                      | ADTT4-1+        | EVKIT PART -TRANSFORMER; SMT; 0.2-120MHZ; SURFACE MOUNT RF TRANSFORMER                                                                    |            |
-|     42 | U2, U3                                                   | DNP       |     0 | SF2208E                                                   | MURATA                             | SF2208E         | EVKIT PART-FILTER; SAW; SAW FILTER; SMD; 1227MHZ                                                                                          |            |
-|     43 | U4, U5                                                   | DNP       |     0 | SAFFB1G57KE0F0A                                           | MURATA                             | SAFFB1G57KE0F0A | FILTER; SAW; HI-FREQUENCY CERAMIC SOLUTION; SMT; 1575.4MHZ                                                                                |            |
-|     44 | Y2                                                       | DNP       |     0 | RSX-5_16.368MHZ                                           | RAKON                              | 16.368MHZ       | EVKIT PART -CRYSTAL; SMT 5X3.2; 5PF TO 50PF; 16.368MHZ; +/- 5PPM TO +/-25PPM; +/-5PPM TO +/-50PPM                                         |            |
-|     45 | R8, R10, R11, R13, R19, R21, R23, R25                    | DNP       |     0 | N/A                                                       | N/A                                | OPEN            | PACKAGE OUTLINE 0603 RESISTOR                                                                                                             |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 25 | SU15-SU24 | - | 10 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |  |
+| 26 | TP1-TP3 | - | 3 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 27 | U1 | - | 1 | MAX2771ETI+ | MAXIM | MAX2771ETI+ | EVKIT PART-IC; UNIVERSAL GNSS RECEIVER; TQFN28-EP; PACKAGE OUTLINE DRAWING: 21-0140; PACKAGE CODE: T2855+3; PACKAGE LAND PATTERN; 90-0023 |  |
+| 28 | U6, U7 | - | 2 | MAX8510EXK29+ | MAXIM | MAX8510EXK29+ | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW-DROPOUT; 0.12A LINEAR REGULATOR; SC70-5 |  |
+| 29 | U8-U10 | - | 3 | MAX4444ESE+ | MAXIM | MAX4444ESE | IC; DLRX; ULTRA-HIGH-SPEED; LOW-DISTORTION; DIFFERENTIAL-TO- SINGLE-ENDED LINE RECEIVERS WITH ENABLE |  |
+| 30 | U11 | - | 1 | MAX32625PICO | MAXIM | MAX32625PICO | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD; |  |
+| 31 | Y1 | - | 1 | IT3200C_16.368MHZ | RAKON | 16.368MHZ | EVKIT PART -CRYSTAL; SMT 3.2MMX 2.5 MM; 10PF; 16.368MHZ; +/- 1PPM; +/-0.5PPM TO +/-5PPM |  |
+| 32 | PCB | - | 1 | MAX2771 | MAXIM | PCB | PCB:MAX2771 | - |
+| 33 | C5 | DNP | 0 | C0402C682K5RAC; GRM155R71H682KA88 | KEMET;MURATA | 6800PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 6800PF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 34 | C32 | DNP | 0 | NMC0402X7R103K16TRP; GRM155R71C103KA01; CC0402KRX7R7BB103 | NIC COMPONENTS CORP.; MURATA;YAGEO | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 16V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 35 | C35-C38 | DNP | 0 | C0402C100J5GAC; GRM1555C1H100JA01 | KEMET;MURATA | 10PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 10PF; 50V; TOL=5%; TG=- 55 DEGC TO +125 DEGC; TC=C0G |  |
+| 36 | C46, C47, C52, C53, C58, C59 | DNP | 0 | C0402C104J4RAC | KEMET | 0.1UF | CAPACITOR; SMT; 0402; CERAMIC; 0.1uF; 16V; 5%; X7R; -55degC to + 125degC; 0 +/-15% degC MAX. |  |
+| 37 | R6, R7, R15, R22, R28, R31, R32, R41, R44, R45, R58, R59 | DNP | 0 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP; VENKEL LTD. |  | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |  |
+| 38 | R26, R27 | DNP | 0 | CRCW040249R9FK; RK73H1ETTP49R9F | VISHAY DALE;KOA SPEER |  | 49.9 RESISTOR; 0402; 49.9 OHM; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| 39 | R63, R64, R69, R70, R72, R73 | DNP | 0 | CRCW04021K00FK; RC0402FR-071KL | VISHAY DALE;YAGEO PHICOMP | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| 40 | R65, R71, R74 | DNP | 0 | CRCW0402200RFK | VISHAY DALE |  | 200 RESISTOR; 0402; 200 OHM; 1%; 100PPM; 0.063W; THICK FILM |  |
+| 41 | T1-T3 | DNP | 0 | ADTT4-1+ | MINI-CIRCUITS | ADTT4-1+ | EVKIT PART -TRANSFORMER; SMT; 0.2-120MHZ; SURFACE MOUNT RF TRANSFORMER |  |
+| 42 | U2, U3 | DNP | 0 | SF2208E | MURATA | SF2208E | EVKIT PART-FILTER; SAW; SAW FILTER; SMD; 1227MHZ |  |
+| 43 | U4, U5 | DNP | 0 | SAFFB1G57KE0F0A | MURATA | SAFFB1G57KE0F0A | FILTER; SAW; HI-FREQUENCY CERAMIC SOLUTION; SMT; 1575.4MHZ |  |
+| 44 | Y2 | DNP | 0 | RSX-5_16.368MHZ | RAKON | 16.368MHZ | EVKIT PART -CRYSTAL; SMT 5X3.2; 5PF TO 50PF; 16.368MHZ; +/- 5PPM TO +/-25PPM; +/-5PPM TO +/-50PPM |  |
+| 45 | R8, R10, R11, R13, R19, R21, R23, R25 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |  |
 
 Evaluates: MAX2771
 
@@ -245,9 +245,9 @@ Evaluates: MAX2771
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

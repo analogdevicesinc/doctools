@@ -34,10 +34,10 @@ Features
 
 ## Ordering Information
 
-| PART        | TEMP RANGE     | PIN-PACKAGE   |
-|-------------|----------------|---------------|
-| DS3690T+    | -55°C to +85°C | 56 TQFN       |
-| DS3690T+TRL | -55°C to +85°C | 56 TQFN       |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| DS3690T+ | -55°C to +85°C | 56 TQFN |
+| DS3690T+TRL | -55°C to +85°C | 56 TQFN |
 
 TRL = Tape and reel.
 
@@ -67,33 +67,33 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (TA = -55°C to +85°C)
 
-| PARAMETER      | SYMBOL   | CONDITIONS   | MIN        |   TYP | MAX        | UNITS   |
-|----------------|----------|--------------|------------|-------|------------|---------|
-| Supply Voltage | V CC     | (Note 1)     | 2.7        |   3.3 | 3.6        | V       |
-| Input Logic 1  | V IH     | (Note 1)     | 0.7 x V CC |       | V CC + 0.3 | V       |
-| Input Logic 0  | V IL     | (Note 1)     | -0.3       |       | 0.3 x V CC | V       |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Supply Voltage | V CC | (Note 1) | 2.7 | 3.3 | 3.6 | V |
+| Input Logic 1 | V IH | (Note 1) | 0.7 x V CC |  | V CC + 0.3 | V |
+| Input Logic 0 | V IL | (Note 1) | -0.3 |  | 0.3 x V CC | V |
 
 ## DC ELECTRICAL CHARACTERISTICS
 
 (VCC = +2.7V to +3.6V, TA = -55°C to +85°C, unless otherwise noted.)
 
-| PARAMETER                    | SYMBOL   | CONDITIONS                         |   MIN | TYP   |   MAX | UNITS   |
-|------------------------------|----------|------------------------------------|-------|-------|-------|---------|
-| Standby Current              | I CC     | CE = CH1 CH26 = V CC , I OUT = 0mA |       |       |     1 | µA      |
-| Input Leakage Current ( CE ) | I I      | V IN = 0V to V CC , T A = +25°C    |  -0.1 |       |  +0.1 | µA      |
-| I/O Leakage Current          | I IO     | CE = V IH                          |  -1.0 |       |  +1.0 | µA      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Standby Current | I CC | CE = CH1 CH26 = V CC , I OUT = 0mA |  |  | 1 | µA |
+| Input Leakage Current ( CE ) | I I | V IN = 0V to V CC , T A = +25°C | -0.1 |  | +0.1 | µA |
+| I/O Leakage Current | I IO | CE = V IH | -1.0 |  | +1.0 | µA |
 
 ## AC ELECTRICAL CHARACTERISTICS
 
 (VCC = +2.7V to +3.6V, TA = -55°C to +85°C, unless otherwise noted.)
 
-| PARAMETER                            | SYMBOL   | CONDITIONS         |   MIN | TYP   |   MAX | UNITS   |
-|--------------------------------------|----------|--------------------|-------|-------|-------|---------|
-| Propagation Delay (A to B or B to A) | t PD     | CE = V IL (Note 2) |       |       |    10 | ns      |
-| Chip Enable to Output Valid          | t CEV    | (Notes 2, 3)       |       |       |    20 | ns      |
-| Chip Enable to Output Deselect       | t CEZ    | (Notes 2, 3)       |       |       |    20 | ns      |
-| Input to CE Setup Time               | t IS     | (Note 4)           |     0 |       |       | ns      |
-| Skew Between Channels                | t S      | (Notes 5, 6)       |       |       |     1 | ns      |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Propagation Delay (A to B or B to A) | t PD | CE = V IL (Note 2) |  |  | 10 | ns |
+| Chip Enable to Output Valid | t CEV | (Notes 2, 3) |  |  | 20 | ns |
+| Chip Enable to Output Deselect | t CEZ | (Notes 2, 3) |  |  | 20 | ns |
+| Input to CE Setup Time | t IS | (Note 4) | 0 |  |  | ns |
+| Skew Between Channels | t S | (Notes 5, 6) |  |  | 1 | ns |
 
 ## AC TEST CONDITIONS
 
@@ -119,10 +119,10 @@ CL (100pF)
 
 (TA = +25°C)
 
-| PARAMETER                | SYMBOL   | CONDITIONS            |   TYP | MAX   | UNITS   |
-|--------------------------|----------|-----------------------|-------|-------|---------|
-| Input Capacitance ( CE ) | CIN      | Not production tested |     5 |       | pF      |
-| I/O Capacitance          | CIO      | Not production tested |     8 |       | pF      |
+| PARAMETER | SYMBOL | CONDITIONS | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Input Capacitance ( CE ) | CIN | Not production tested | 5 |  | pF |
+| I/O Capacitance | CIO | Not production tested | 8 |  | pF |
 
 Note 1: All voltages referenced to ground.
 
@@ -178,67 +178,67 @@ Figure 3. Digital Channels Disabled by CE
 
 ## Pin Description
 
-| PIN   | NAME   | FUNCTION                                     |
-|-------|--------|----------------------------------------------|
-| 30    | CH19B  | Channel 19 Terminal B                        |
-| 31    | CH18B  | Channel 18 Terminal B                        |
-| 32    | CH17B  | Channel 17 Terminal B                        |
-| 33    | CH16B  | Channel 16 Terminal B                        |
-| 34    | CH15B  | Channel 15 Terminal B                        |
-| 35    | CH14B  | Channel 14 Terminal B                        |
-| 36    | CH13B  | Channel 13 Terminal B                        |
-| 37    | CH12B  | Channel 12 Terminal B                        |
-| 38    | CH11B  | Channel 11 Terminal B                        |
-| 39    | CH10B  | Channel 10 Terminal B                        |
-| 40    | CH09B  | Channel 9 Terminal B                         |
-| 41    | CH08B  | Channel 8 Terminal B                         |
-| 42    | CH07B  | Channel 7 Terminal B                         |
-| 43    | CH06B  | Channel 6 Terminal B                         |
-| 44    | CH05B  | Channel 5 Terminal B                         |
-| 45    | CH04B  | Channel 4 Terminal B                         |
-| 46    | CH03B  | Channel 3 Terminal B                         |
-| 47    | CH02B  | Channel 2 Terminal B                         |
-| 48    | CH01B  | Channel 1 Terminal B                         |
-| 49    | CH24B  | Channel 24 Terminal B                        |
-| 50    | CH25B  | Channel 25 Terminal B                        |
-| 51    | CH26B  | Channel 26 Terminal B                        |
-| 52    | CE     | Chip-Enable Input (Active Low)               |
-| 54    | CH26A  | Channel 26 Terminal A                        |
-| 55    | CH25A  | Channel 25 Terminal A                        |
-| 56    | CH24A  | Channel 24 Terminal A                        |
-| -     | EP     | Exposed Paddle. Must be connected to ground. |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 30 | CH19B | Channel 19 Terminal B |
+| 31 | CH18B | Channel 18 Terminal B |
+| 32 | CH17B | Channel 17 Terminal B |
+| 33 | CH16B | Channel 16 Terminal B |
+| 34 | CH15B | Channel 15 Terminal B |
+| 35 | CH14B | Channel 14 Terminal B |
+| 36 | CH13B | Channel 13 Terminal B |
+| 37 | CH12B | Channel 12 Terminal B |
+| 38 | CH11B | Channel 11 Terminal B |
+| 39 | CH10B | Channel 10 Terminal B |
+| 40 | CH09B | Channel 9 Terminal B |
+| 41 | CH08B | Channel 8 Terminal B |
+| 42 | CH07B | Channel 7 Terminal B |
+| 43 | CH06B | Channel 6 Terminal B |
+| 44 | CH05B | Channel 5 Terminal B |
+| 45 | CH04B | Channel 4 Terminal B |
+| 46 | CH03B | Channel 3 Terminal B |
+| 47 | CH02B | Channel 2 Terminal B |
+| 48 | CH01B | Channel 1 Terminal B |
+| 49 | CH24B | Channel 24 Terminal B |
+| 50 | CH25B | Channel 25 Terminal B |
+| 51 | CH26B | Channel 26 Terminal B |
+| 52 | CE | Chip-Enable Input (Active Low) |
+| 54 | CH26A | Channel 26 Terminal A |
+| 55 | CH25A | Channel 25 Terminal A |
+| 56 | CH24A | Channel 24 Terminal A |
+| - | EP | Exposed Paddle. Must be connected to ground. |
 
-| PIN    | NAME   | FUNCTION              |
-|--------|--------|-----------------------|
-| 1      | CH01A  | Channel 1 Terminal A  |
-| 2      | CH02A  | Channel 2 Terminal A  |
-| 3      | CH03A  | Channel 3 Terminal A  |
-| 4      | CH04A  | Channel 4 Terminal A  |
-| 5      | CH05A  | Channel 5 Terminal A  |
-| 6      | CH06A  | Channel 6 Terminal A  |
-| 7      | CH07A  | Channel 7 Terminal A  |
-| 8      | CH08A  | Channel 8 Terminal A  |
-| 9      | CH09A  | Channel 9 Terminal A  |
-| 10     | CH10A  | Channel 10 Terminal A |
-| 11     | CH11A  | Channel 11 Terminal A |
-| 12     | CH12A  | Channel 12 Terminal A |
-| 13     | CH13A  | Channel 13 Terminal A |
-| 14     | CH14A  | Channel 14 Terminal A |
-| 15     | CH15A  | Channel 15 Terminal A |
-| 16     | CH16A  | Channel 16 Terminal A |
-| 17     | CH17A  | Channel 17 Terminal A |
-| 18     | CH18A  | Channel 18 Terminal A |
-| 19     | CH19A  | Channel 19 Terminal A |
-| 20     | CH20A  | Channel 20 Terminal A |
-| 21     | CH21A  | Channel 21 Terminal A |
-| 22     | CH22A  | Channel 22 Terminal A |
-| 23     | CH23A  | Channel 23 Terminal A |
-| 24     | V CC   | Supply Voltage        |
-| 25, 53 | GND    | Ground                |
-| 26     | CH23B  | Channel 23 Terminal B |
-| 27     | CH22B  | Channel 22 Terminal B |
-| 28     | CH21B  | Channel 21 Terminal B |
-| 29     | CH20B  | Channel 20 Terminal B |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | CH01A | Channel 1 Terminal A |
+| 2 | CH02A | Channel 2 Terminal A |
+| 3 | CH03A | Channel 3 Terminal A |
+| 4 | CH04A | Channel 4 Terminal A |
+| 5 | CH05A | Channel 5 Terminal A |
+| 6 | CH06A | Channel 6 Terminal A |
+| 7 | CH07A | Channel 7 Terminal A |
+| 8 | CH08A | Channel 8 Terminal A |
+| 9 | CH09A | Channel 9 Terminal A |
+| 10 | CH10A | Channel 10 Terminal A |
+| 11 | CH11A | Channel 11 Terminal A |
+| 12 | CH12A | Channel 12 Terminal A |
+| 13 | CH13A | Channel 13 Terminal A |
+| 14 | CH14A | Channel 14 Terminal A |
+| 15 | CH15A | Channel 15 Terminal A |
+| 16 | CH16A | Channel 16 Terminal A |
+| 17 | CH17A | Channel 17 Terminal A |
+| 18 | CH18A | Channel 18 Terminal A |
+| 19 | CH19A | Channel 19 Terminal A |
+| 20 | CH20A | Channel 20 Terminal A |
+| 21 | CH21A | Channel 21 Terminal A |
+| 22 | CH22A | Channel 22 Terminal A |
+| 23 | CH23A | Channel 23 Terminal A |
+| 24 | V CC | Supply Voltage |
+| 25, 53 | GND | Ground |
+| 26 | CH23B | Channel 23 Terminal B |
+| 27 | CH22B | Channel 22 Terminal B |
+| 28 | CH21B | Channel 21 Terminal B |
+| 29 | CH20B | Channel 20 Terminal B |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -282,9 +282,9 @@ To prevent an unused transmission channel from generating any undesired activity
 
 (For the latest package outline information, go to www.maxim-ic.com/DallasPackInfo .)
 
-| PACKAGE TYPE   | DOCUMENT NO.   |
-|----------------|----------------|
-| 56 TQFN        | 21-0187        |
+| PACKAGE TYPE | DOCUMENT NO. |
+| - | - |
+| 56 TQFN | 21-0187 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

@@ -5,16 +5,16 @@
 
 The MAX8804Z evaluation kit (EV kit) is a fully assembled and tested PCB that demonstrates the highly integrated MAX8804Z linear battery charger for single-cell lithium-ion  (Li+)  batteries.  The  EV  kit  safely  charges  a single Li+ battery to 4.2V. The EV kit accepts a 4.15V to 30V DC source voltage or a 4.15V to 16V USB input voltage, but disables charging when either input voltage exceeds 7.5V to protect against unqualified or faulty  input  sources. A simple single-wire SET input to the EV kit allows the user to enable/disable the charger or  program the charge current and top-off threshold. Three LEDs on the EV kit indicate the power-OK, USB power status, and charger status. The MAX8804Z EV kit can  also  evaluate  the  MAX8804V/MAX8804W/ MAX8804Y. To evaluate the MAX8804V/MAX8804W/ MAX8804Y, order a free sample along with this EV kit.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                 |
-|---------------|-------|-----------------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 35V X5R ceramic capacitors (0603) Taiyo Yuden GMK107BJ105KA       |
-| C3            |     1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ225KA      |
-| C4            |     1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) Taiyo Yuden LMK105BJ104KV      |
-| C5            |     1 | 33pF ±10%, 50V C0G ceramic capacitor (0402) Taiyo Yuden UMK105CG330KV       |
-| D1, D2, D3    |     3 | Green LEDs Agilent HSMG-C150                                                |
-| D4            |     1 | Bias resistor transistor ON Semiconductor DTC144E                           |
-| J1            |     1 | Male,USB type-B right-angle connector Digi-Key AE9925-ND Assmann AU-Y1007-R |
-| JU1           |     1 | 3-pin header Sullins PTC36SAAN Digi-Key S1012-36-ND                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 35V X5R ceramic capacitors (0603) Taiyo Yuden GMK107BJ105KA |
+| C3 | 1 | 2.2µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ225KA |
+| C4 | 1 | 0.1µF ±10%, 10V X5R ceramic capacitor (0402) Taiyo Yuden LMK105BJ104KV |
+| C5 | 1 | 33pF ±10%, 50V C0G ceramic capacitor (0402) Taiyo Yuden UMK105CG330KV |
+| D1, D2, D3 | 3 | Green LEDs Agilent HSMG-C150 |
+| D4 | 1 | Bias resistor transistor ON Semiconductor DTC144E |
+| J1 | 1 | Male,USB type-B right-angle connector Digi-Key AE9925-ND Assmann AU-Y1007-R |
+| JU1 | 1 | 3-pin header Sullins PTC36SAAN Digi-Key S1012-36-ND |
 
 ## Features
 
@@ -33,8 +33,8 @@ The MAX8804Z evaluation kit (EV kit) is a fully assembled and tested PCB that de
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8804ZEVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
@@ -43,17 +43,17 @@ The MAX8804Z evaluation kit (EV kit) is a fully assembled and tested PCB that de
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                      |
-|---------------|-------|--------------------------------------------------------------------------------------------------|
-| JU2           |     1 | 2-pin header Sullins PTC36SAAN Digi-Key S1012-36-ND                                              |
-| R1, R2, R3    |     3 | 330 Ω ±5% resistors (0603)                                                                       |
-| R4, R5, R7    |     3 | 100k Ω ±5% resistors (0402)                                                                      |
-| R6            |     1 | 1k Ω ±5% resistor (0402)                                                                         |
-| R8            |     1 | 4.7k Ω ±5% resistor (0603)                                                                       |
-| S1            |     1 | Momentary pushbutton switch Panasonic EVQ-PHP03T Digi-Key P8048STR-ND                            |
-| U1            |     1 | High-voltage, dual-input, USB/AC adapter charger (8 TDFN-EP*) Maxim MAX8804ZETA+ (Top Mark: AAC) |
-| U2            |     1 | ICM7555ISA+ or Digi-Key LM555CM-ND                                                               |
-| -             |     1 | PCB: MAX8804Z Evaluation Kit+                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2 | 1 | 2-pin header Sullins PTC36SAAN Digi-Key S1012-36-ND |
+| R1, R2, R3 | 3 | 330 Ω ±5% resistors (0603) |
+| R4, R5, R7 | 3 | 100k Ω ±5% resistors (0402) |
+| R6 | 1 | 1k Ω ±5% resistor (0402) |
+| R8 | 1 | 4.7k Ω ±5% resistor (0603) |
+| S1 | 1 | Momentary pushbutton switch Panasonic EVQ-PHP03T Digi-Key P8048STR-ND |
+| U1 | 1 | High-voltage, dual-input, USB/AC adapter charger (8 TDFN-EP*) Maxim MAX8804ZETA+ (Top Mark: AAC) |
+| U2 | 1 | ICM7555ISA+ or Digi-Key LM555CM-ND |
+| - | 1 | PCB: MAX8804Z Evaluation Kit+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -63,12 +63,12 @@ The MAX8804Z evaluation kit (EV kit) is a fully assembled and tested PCB that de
 
 ## Component Suppliers
 
-| SUPPLIER             | PHONE        | WEBSITE         |
-|----------------------|--------------|-----------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Agilent Technologies | 877-424-4536 | www.agilent.com |
-| Digi-Key Corp.       | 800-344-4539 | www.digikey.com |
-| ON Semiconductor     | 602-244-6600 | www.onsemi.com  |
-| Taiyo Yuden          | 847-925-0888 | www.yuden.co.jp |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Taiyo Yuden | 847-925-0888 | www.yuden.co.jp |
 
 Note: Indicate that you are using the MAX8804Z when contacting these component suppliers.
 
@@ -115,16 +115,16 @@ The MAX8804Z EV kit is a fully assembled and tested surface-mount PCB. Follow th
 
 Table 1. SET Truth Table
 
-|   SET | V DC    | V USB   | CHARGER STATUS                                      |
-|-------|---------|---------|-----------------------------------------------------|
-|     0 | Invalid | Invalid | Off                                                 |
-|     0 | Invalid | Valid   | Off                                                 |
-|     0 | Valid   | Invalid | DC charging mode enabled/USB charging mode disabled |
-|     0 | Valid   | Valid   | DC charging mode enabled/USB charging mode disabled |
-|     1 | Invalid | Invalid | Off                                                 |
-|     1 | Invalid | Valid   | DC charging mode disabled/USB charging mode enabled |
-|     1 | Valid   | Invalid | Off                                                 |
-|     1 | Valid   | Valid   | Off                                                 |
+| SET | V DC | V USB | CHARGER STATUS |
+| - | - | - | - |
+| 0 | Invalid | Invalid | Off |
+| 0 | Invalid | Valid | Off |
+| 0 | Valid | Invalid | DC charging mode enabled/USB charging mode disabled |
+| 0 | Valid | Valid | DC charging mode enabled/USB charging mode disabled |
+| 1 | Invalid | Invalid | Off |
+| 1 | Invalid | Valid | DC charging mode disabled/USB charging mode enabled |
+| 1 | Valid | Invalid | Off |
+| 1 | Valid | Valid | Off |
 
 Note: This table is true when DETBAT = low for the MAX8804V/MAX8804W. When DETBAT = high, the MAX8804V/MAX8804W enter shutdown.
 
@@ -136,13 +136,13 @@ SET can also be driven by series pulses to program the charging current in both 
 
 Table 2. MAX8804Y/MAX8804Z DC Charging Current Programming by Series Pulses
 
-| PULSE NUMBER                   | DEFAULT   | 1st   | 2nd   | 3rd   | 4th   | 5th   | 6th   | 7th   | 8th   | 9th   | 10th   | 11th   | 12th   | 13th   | 14th   |
-|--------------------------------|-----------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|--------|--------|--------|
-| I CHG (mA)                     | 500       | 500   | 500   | 500   | 550   | 550   | 550   | 550   | 600   | 600   | 600    | 600    | 450    | 450    | 450    |
-| Top-Off Current Threshold (mA) | 80        | 90    | 100   | 70    | 80    | 90    | 100   | 70    | 80    | 90    | 100    | 70     | 80     | 90     | 100    |
-| PULSE NUMBER                   | DEFAULT   | 15th  | 16th  | 17th  | 18th  | 19th  | 20th  | 21st  | 22nd  | 23rd  | 24th   | 25th   | 26th   | 27th   | 28th   |
-| I CHG (mA)                     | -         | 450   | 400   | 400   | 400   | 400   | 650   | 650   | 650   | 650   | 700    | 700    | 700    | 700    | 500    |
-| Top-Off Current Threshold (mA) | -         | 70    | 80    | 90    | 100   | 70    | 80    | 90    | 100   | 70    | 80     | 90     | 100    | 70     | 80     |
+| PULSE NUMBER | DEFAULT | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th | 11th | 12th | 13th | 14th |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| I CHG (mA) | 500 | 500 | 500 | 500 | 550 | 550 | 550 | 550 | 600 | 600 | 600 | 600 | 450 | 450 | 450 |
+| Top-Off Current Threshold (mA) | 80 | 90 | 100 | 70 | 80 | 90 | 100 | 70 | 80 | 90 | 100 | 70 | 80 | 90 | 100 |
+| PULSE NUMBER | DEFAULT | 15th | 16th | 17th | 18th | 19th | 20th | 21st | 22nd | 23rd | 24th | 25th | 26th | 27th | 28th |
+| I CHG (mA) | - | 450 | 400 | 400 | 400 | 400 | 650 | 650 | 650 | 650 | 700 | 700 | 700 | 700 | 500 |
+| Top-Off Current Threshold (mA) | - | 70 | 80 | 90 | 100 | 70 | 80 | 90 | 100 | 70 | 80 | 90 | 100 | 70 | 80 |
 
 <!-- image -->
 
@@ -154,23 +154,23 @@ Table 2. MAX8804Y/MAX8804Z DC Charging Current Programming by Series Pulses
 
 ## Table 3. MAX8804W DC Charging Current Programming by Series Pulses
 
-| PULSE NUMBER                   | DEFAULT   | 1st   | 2nd   | 3rd   | 4th   | 5th   | 6th   | 7th   | 8th   | 9th   | 10th   | 11th   | 12th   | 13th   | 14th   |
-|--------------------------------|-----------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|--------|--------|--------|
-| I CHG (mA)                     | 450       | 450   | 450   | 450   | 550   | 550   | 550   | 550   | 500   | 500   | 500    | 500    | 400    | 400    | 400    |
-| Top-Off Current Threshold (mA) | 80        | 90    | 100   | 70    | 80    | 90    | 100   | 70    | 80    | 90    | 100    | 70     | 80     | 90     | 100    |
-| PULSE NUMBER                   | -         | 15th  | 16th  | 17th  | 18th  | 19th  | 20th  | 21st  | 22nd  | 23rd  | 24th   | 25th   | 26th   | 27th   | 28th   |
-| I CHG (mA)                     | -         | 400   | 600   | 600   | 600   | 600   | 650   | 650   | 650   | 650   | 700    | 700    | 700    | 700    | 450    |
-| Top-Off Current Threshold (mA) | -         | 70    | 80    | 90    | 100   | 70    | 80    | 90    | 100   | 70    | 80     | 90     | 100    | 70     | 80     |
+| PULSE NUMBER | DEFAULT | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th | 11th | 12th | 13th | 14th |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| I CHG (mA) | 450 | 450 | 450 | 450 | 550 | 550 | 550 | 550 | 500 | 500 | 500 | 500 | 400 | 400 | 400 |
+| Top-Off Current Threshold (mA) | 80 | 90 | 100 | 70 | 80 | 90 | 100 | 70 | 80 | 90 | 100 | 70 | 80 | 90 | 100 |
+| PULSE NUMBER | - | 15th | 16th | 17th | 18th | 19th | 20th | 21st | 22nd | 23rd | 24th | 25th | 26th | 27th | 28th |
+| I CHG (mA) | - | 400 | 600 | 600 | 600 | 600 | 650 | 650 | 650 | 650 | 700 | 700 | 700 | 700 | 450 |
+| Top-Off Current Threshold (mA) | - | 70 | 80 | 90 | 100 | 70 | 80 | 90 | 100 | 70 | 80 | 90 | 100 | 70 | 80 |
 
 ## Table 4. MAX8804V DC Charging Current Programming by Series Pulses
 
-| PULSE NUMBER                   | DEFAULT   | 1st   | 2nd   | 3rd   | 4th   | 5th   | 6th   | 7th   | 8th   | 9th   | 10th   | 11th   | 12th   | 13th   | 14th   |
-|--------------------------------|-----------|-------|-------|-------|-------|-------|-------|-------|-------|-------|--------|--------|--------|--------|--------|
-| I CHG (mA)                     | 450       | 450   | 450   | 450   | 550   | 550   | 550   | 550   | 500   | 500   | 500    | 500    | 400    | 400    | 400    |
-| Top-Off Current Threshold (mA) | 120       | 140   | 180   | 200   | 120   | 140   | 180   | 200   | 120   | 140   | 180    | 200    | 120    | 140    | 180    |
-| PULSE NUMBER                   | -         | 15th  | 16th  | 17th  | 18th  | 19th  | 20th  | 21st  | 22nd  | 23rd  | 24th   | 25th   | 26th   | 27th   | 28th   |
-| I CHG (mA)                     | -         | 400   | 600   | 600   | 600   | 600   | 650   | 650   | 650   | 650   | 700    | 700    | 700    | 700    | 450    |
-| Top-Off Current Threshold (mA) | -         | 200   | 120   | 140   | 180   | 200   | 120   | 140   | 180   | 200   | 120    | 140    | 180    | 200    | 120    |
+| PULSE NUMBER | DEFAULT | 1st | 2nd | 3rd | 4th | 5th | 6th | 7th | 8th | 9th | 10th | 11th | 12th | 13th | 14th |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| I CHG (mA) | 450 | 450 | 450 | 450 | 550 | 550 | 550 | 550 | 500 | 500 | 500 | 500 | 400 | 400 | 400 |
+| Top-Off Current Threshold (mA) | 120 | 140 | 180 | 200 | 120 | 140 | 180 | 200 | 120 | 140 | 180 | 200 | 120 | 140 | 180 |
+| PULSE NUMBER | - | 15th | 16th | 17th | 18th | 19th | 20th | 21st | 22nd | 23rd | 24th | 25th | 26th | 27th | 28th |
+| I CHG (mA) | - | 400 | 600 | 600 | 600 | 600 | 650 | 650 | 650 | 650 | 700 | 700 | 700 | 700 | 450 |
+| Top-Off Current Threshold (mA) | - | 200 | 120 | 140 | 180 | 200 | 120 | 140 | 180 | 200 | 120 | 140 | 180 | 200 | 120 |
 
 ## DC Charging Mode
 
@@ -188,10 +188,10 @@ Drive SET high to enable USB charging mode when the USB input is valid. Subseque
 
 ## Table 6. MAX8804V/MAX8804W USB Charging Current Programming by Series Pulses
 
-| PULSE NUMBER                   |   DEFAULT |   1st |   2nd |   3rd |
-|--------------------------------|-----------|-------|-------|-------|
-| I CHG (mA)                     |        95 |   380 |   475 |    95 |
-| Top-Off Current Threshold (mA) |        80 |    80 |    80 |    80 |
+| PULSE NUMBER | DEFAULT | 1st | 2nd | 3rd |
+| - | - | - | - | - |
+| I CHG (mA) | 95 | 380 | 475 | 95 |
+| Top-Off Current Threshold (mA) | 80 | 80 | 80 | 80 |
 
 ## Charging-Status Output ( CHG )
 
@@ -205,10 +205,10 @@ The POK LED (D2) is a visual indicator of power-OK status. When a valid input at
 
 The USBPWR LED (D3) indicates USB power status output.  The  LED  is  on  ( USBPWR l ow)  when VUSB &gt; VUVLO and VUSB - VBAT &gt; 250mV. Otherwise, it is  high  impedance. USBPWR indicates the USB input presence regardless of SET status and charger status.
 
-| PULSE NUMBER                   |   DEFAULT |   1st |   2nd |   3rd |
-|--------------------------------|-----------|-------|-------|-------|
-| I CHG (mA)                     |       380 |   475 |    95 |   380 |
-| Top-Off Current Threshold (mA) |        80 |    80 |    80 |    80 |
+| PULSE NUMBER | DEFAULT | 1st | 2nd | 3rd |
+| - | - | - | - | - |
+| I CHG (mA) | 380 | 475 | 95 | 380 |
+| Top-Off Current Threshold (mA) | 80 | 80 | 80 | 80 |
 
 ## Battery Pack Detection Input (DETBAT) (MAX8804V/MAX8804W Only)
 

@@ -7,17 +7,17 @@ The MAX9360 EV kit is a four-layer PC board with 50 Ω controlled-impedance tra
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                      |
-|-------------------------|-------|--------------------------------------------------------------------------------------------------|
-| C1-C6                   |     6 | 10µF ± 10%, 10V tantalum capacitors (case B) AVX TAJB106K010R Kemet T494B106K010A                |
-| C7-C12                  |     6 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA Murata GRM39X7R104K016A |
-| C13-C18                 |     6 | 0.01µF ± 20%, 16V X7R ceramic capacitors (0402) Taiyo Yuden EMK105BJ103KMV                       |
-| D1, Q1, Q1 , D2, Q2, Q2 |     6 | SMA edge-mount connectors                                                                        |
-| U1                      |     1 | MAX9360ESA (8-pin SO)                                                                            |
-| U2                      |     1 | MAX9360UKA (8-pin SOT23) (top mark AAJI)                                                         |
-| None                    |     1 | MAX9360 PC board                                                                                 |
-| None                    |     1 | MAX9360 EV kit data sheet                                                                        |
-| None                    |     1 | MAX9360/MAX9361 data sheet                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C6 | 6 | 10µF ± 10%, 10V tantalum capacitors (case B) AVX TAJB106K010R Kemet T494B106K010A |
+| C7-C12 | 6 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA Murata GRM39X7R104K016A |
+| C13-C18 | 6 | 0.01µF ± 20%, 16V X7R ceramic capacitors (0402) Taiyo Yuden EMK105BJ103KMV |
+| D1, Q1, Q1 , D2, Q2, Q2 | 6 | SMA edge-mount connectors |
+| U1 | 1 | MAX9360ESA (8-pin SO) |
+| U2 | 1 | MAX9360UKA (8-pin SOT23) (top mark AAJI) |
+| None | 1 | MAX9360 PC board |
+| None | 1 | MAX9360 EV kit data sheet |
+| None | 1 | MAX9360/MAX9361 data sheet |
 
 <!-- image -->
 
@@ -32,8 +32,8 @@ The MAX9360 EV kit is a four-layer PC board with 50 Ω controlled-impedance tra
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE    |
-|--------------|--------------|---------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9360EVKIT | 0°C to +70°C | 8 SO, 8 SOT23 |
 
 Note: To evaluate the MAX9361ESA/MAX9361EKA (top mark AAJJ), request a MAX9361ESA/MAX9361EKA free sample with the MAX9360EVKIT.
@@ -53,11 +53,11 @@ The MAX9360 EV kit is a fully assembled and tested surface-mount board. The EV k
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE         |
-|-------------|--------------|--------------|-----------------|
-| AVX         | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
-| Kemet       | 864-963-6300 | 864-963-6322 | www.kemet.com   |
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
 | Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
 
 Note: Please indicate that you are using the MAX9360/MAX9361 when contacting these component suppliers.
@@ -95,10 +95,10 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Table 1. MAX9360 EV Kit VCC and VEE Supply Ranges
 
-| PART    | LOGIC TYPE   | V CC RANGE (V)   | V EE RANGE (V)   |
-|---------|--------------|------------------|------------------|
-| MAX9360 | LVTTL/CMOS   | 5.0 to 5.6       | -3.5V to -0.375  |
-| MAX9361 | TTL/CMOS     | 6.5 to 7.5       | -3.5V to -0.375  |
+| PART | LOGIC TYPE | V CC RANGE (V) | V EE RANGE (V) |
+| - | - | - | - |
+| MAX9360 | LVTTL/CMOS | 5.0 to 5.6 | -3.5V to -0.375 |
+| MAX9361 | TTL/CMOS | 6.5 to 7.5 | -3.5V to -0.375 |
 
 Note:
 

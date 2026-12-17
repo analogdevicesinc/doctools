@@ -7,22 +7,22 @@ The EV kit is shipped with a MAX2602, which contains an internal biasing diode. 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                  |
-|-----------------|-------|--------------------------------------------------------------|
-| C1, C2          |     2 | 2pF surface-mount capacitors                                 |
-| C3              |     1 | 10pF surface-mount capacitor                                 |
-| C4              |     1 | 12pF surface-mount capacitor                                 |
-| C5-C8, C11, C12 |     6 | 1000pF surface-mount capacitors                              |
-| C9, C11         |     2 | 0.1µF surface-mount capacitors                               |
-| L1              |     1 | 100nH surface-mount inductor                                 |
-| L2              |     1 | 18.5nH surface-mount spring inductor Coilcraft A05T (Note 1) |
-| R1              |     1 | 430 Ω surface-mount resistor                                 |
-| R2              |     1 | 24 Ω surface-mount resistor                                  |
-| R3              |     1 | 0 Ω resistor                                                 |
-| IN, OUT         |     2 | Edge-mount SMA connectors                                    |
-| U1              |     1 | MAX2602ESA (8-pin, thermally enhanced SO)                    |
-| None            |     1 | MAX2601/MAX2602 data sheet                                   |
-| None            |     1 | Printed circuit board                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 2pF surface-mount capacitors |
+| C3 | 1 | 10pF surface-mount capacitor |
+| C4 | 1 | 12pF surface-mount capacitor |
+| C5-C8, C11, C12 | 6 | 1000pF surface-mount capacitors |
+| C9, C11 | 2 | 0.1µF surface-mount capacitors |
+| L1 | 1 | 100nH surface-mount inductor |
+| L2 | 1 | 18.5nH surface-mount spring inductor Coilcraft A05T (Note 1) |
+| R1 | 1 | 430 Ω surface-mount resistor |
+| R2 | 1 | 24 Ω surface-mount resistor |
+| R3 | 1 | 0 Ω resistor |
+| IN, OUT | 2 | Edge-mount SMA connectors |
+| U1 | 1 | MAX2602ESA (8-pin, thermally enhanced SO) |
+| None | 1 | MAX2601/MAX2602 data sheet |
+| None | 1 | Printed circuit board |
 
 Note 1: Contact Coilcraft by phone at (800) 322-2645, by fax at (847) 639-1469, or on the World Wide Web at http://www.coilcraft.com.
 
@@ -37,8 +37,8 @@ Note 1: Contact Coilcraft by phone at (800) 322-2645, by fax at (847) 639-1469, 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE    | BOARD TYPE    |
-|-----------------|----------------|---------------|
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
 | MAX2602EVKIT-SO | -40°C to +85°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start

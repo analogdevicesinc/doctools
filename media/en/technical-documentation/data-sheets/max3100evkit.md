@@ -11,14 +11,14 @@ After the EV kit and the PC serial port are configured properly, the PC can send
 
 Other switches, jumpers, and pads are provided to modify the board to the numerous configurations available for the MAX3100.
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                         |
-|------------------------|-------|---------------------------------------------------------------------|
-| C1-C5, C8, C9, C12-C16 |    12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C6, C7                 |     2 | 39pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H390J   |
-| C10, C11               |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J   |
-| C17                    |     1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K   |
-| D1                     |     1 | Super red, 7-segment, common- cathode LED                           |
-| D2, D3, D4             |     3 | Green LEDs (0603)                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5, C8, C9, C12-C16 | 12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C6, C7 | 2 | 39pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H390J |
+| C10, C11 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C17 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K |
+| D1 | 1 | Super red, 7-segment, common- cathode LED |
+| D2, D3, D4 | 3 | Green LEDs (0603) |
 
 SPI is a trademark of Motorola, Inc.
 
@@ -39,25 +39,25 @@ Windows Vista is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3100EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| J1            |     1 | DB-9 female R/A 0.318in D-SUB serial port connector   |
-| J2            |     1 | 1 x 5 header                                          |
-| J3            |     0 | Not installed, vertical 2 x 5-pin header              |
-| JU1-JU4       |     4 | 2-pin headers                                         |
-| JU5           |     1 | 2 x 8 header                                          |
-| R1            |     1 | 150 Ω ±5%, 8-element chip resistor network (0603 x 8) |
-| R2, R3, R4    |     3 | 10k Ω ±5% resistors (0603)                            |
-| R5, R6, R7    |     3 | 150 Ω ±5% resistors (0603)                            |
-| SW1-SW4       |     4 | Momentary pushbutton switches                         |
-| SW5           |     1 | 8-position DIP switch, top-slide surface mount        |
-| SW6           |     1 | 12-position DIP switch, top-slide surface mount       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | DB-9 female R/A 0.318in D-SUB serial port connector |
+| J2 | 1 | 1 x 5 header |
+| J3 | 0 | Not installed, vertical 2 x 5-pin header |
+| JU1-JU4 | 4 | 2-pin headers |
+| JU5 | 1 | 2 x 8 header |
+| R1 | 1 | 150 Ω ±5%, 8-element chip resistor network (0603 x 8) |
+| R2, R3, R4 | 3 | 10k Ω ±5% resistors (0603) |
+| R5, R6, R7 | 3 | 150 Ω ±5% resistors (0603) |
+| SW1-SW4 | 4 | Momentary pushbutton switches |
+| SW5 | 1 | 8-position DIP switch, top-slide surface mount |
+| SW6 | 1 | 12-position DIP switch, top-slide surface mount |
 
 ## MAX3100 Evaluation Kit
 
@@ -65,37 +65,37 @@ Windows Vista is a registered trademark of Microsoft Corp.
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| U1            |     1 | SPI/MICROWIRE-compatible UART (16 QSOP) Maxim MAX3100CEE+  |
-| U2            |     1 | RS-232 transceiver (16 TSSOP) Maxim MAX3232ECUE+           |
-| U3            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+           |
-| U4            |     1 | Digital temperature sensor (6 TDFN-EP*) Maxim MAX6626PMTT+ |
-| U5            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+                 |
-| U6            |     1 | Octal buffer (20 TSSOP)                                    |
-| Y1            |     1 | 3.6864MHz crystal ECS ECS-36-20-5PX-TR                     |
-| Y2            |     1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF            |
-| -             |    12 | Shunts                                                     |
-| -             |     1 | DB9 male to DB9 female serial straight-through cable       |
-| -             |     1 | PCB: MAX3100 Evaluation Kit+                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | SPI/MICROWIRE-compatible UART (16 QSOP) Maxim MAX3100CEE+ |
+| U2 | 1 | RS-232 transceiver (16 TSSOP) Maxim MAX3232ECUE+ |
+| U3 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U4 | 1 | Digital temperature sensor (6 TDFN-EP*) Maxim MAX6626PMTT+ |
+| U5 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U6 | 1 | Octal buffer (20 TSSOP) |
+| Y1 | 1 | 3.6864MHz crystal ECS ECS-36-20-5PX-TR |
+| Y2 | 1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF |
+| - | 12 | Shunts |
+| - | 1 | DB9 male to DB9 female serial straight-through cable |
+| - | 1 | PCB: MAX3100 Evaluation Kit+ |
 
 ## Component Suppliers
 
 Note: Indicate that you are using the MAX3100 when contacting these component suppliers.
 
-| SUPPLIER                               | PHONE          | WEBSITE                     |
-|----------------------------------------|----------------|-----------------------------|
-| ECS, Inc. International                | 800-237-1401   | www.ecsxtal.com             |
-| Hong Kong X'tals Ltd.                  | +852-3511-2388 | www.hongkongcrystal.com     |
-| Murata Electronics North America, Inc. | 770-436-1300   | www.murata-northamerica.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| ECS, Inc. International | 800-237-1401 | www.ecsxtal.com |
+| Hong Kong X'tals Ltd. | +852-3511-2388 | www.hongkongcrystal.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 ## MAX3100 EV Kit Files
 
-| FILE        | DESCRIPTION                                |
-|-------------|--------------------------------------------|
-| MAX3100.EXE | Application program                        |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX3100.EXE | Application program |
 | INSTALL.EXE | Installs the EV kit files on your computer |
-| UNINST.INI  | Uninstalls the EV kit software             |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -265,41 +265,41 @@ During the RS-232 loopback test, the RTS line is looped back to the CTS line.
 
 Table 1. MAX3100 EV Kit Jumper Descriptions (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                      |
-|----------|------------------|------------------------------------------------------------------|
-| JU1      | Open*            | Normal operation                                                 |
-| JU1      | 1-2              | Short RS-232 TX and RX lines for EV kit RS-232 loopback test     |
-| JU2      | Open*            | Normal operation                                                 |
-| JU2      | 1-2              | Short RS-232 RTS and CTS lines for EV kit RS-232 loopback test   |
-| JU3      | 1-2*             | Normal operation                                                 |
-| JU3      | Open             | Open to isolate MAX3100 logic RX line from RS-232 receiver line  |
-| JU4      | 1-2*             | Normal operation                                                 |
-| JU4      | Open             | Open to isolate MAX3100 CTS logic line from RS-232 receiver line |
-| JU5      | 1-2*             | MAX3100 connected to the on-board µC                             |
-| JU5      | Open             | MAX3100 connected to an external µC                              |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Open* | Normal operation |
+| JU1 | 1-2 | Short RS-232 TX and RX lines for EV kit RS-232 loopback test |
+| JU2 | Open* | Normal operation |
+| JU2 | 1-2 | Short RS-232 RTS and CTS lines for EV kit RS-232 loopback test |
+| JU3 | 1-2* | Normal operation |
+| JU3 | Open | Open to isolate MAX3100 logic RX line from RS-232 receiver line |
+| JU4 | 1-2* | Normal operation |
+| JU4 | Open | Open to isolate MAX3100 CTS logic line from RS-232 receiver line |
+| JU5 | 1-2* | MAX3100 connected to the on-board µC |
+| JU5 | Open | MAX3100 connected to an external µC |
 
 *Default position.
 
 ## Table 2. MAX3100 EV Kit DIP Switch SW5 Descriptions
 
-| SWITCH   | POSITION   | DIP SWITCH STATES   | MAX3100 CONFIGURATION BITS   |
-|----------|------------|---------------------|------------------------------|
-| SW5-1    | On*        | SW5.1 = 0           | N/A                          |
-| SW5-1    | Off        | SW5.1 = 1           | N/A                          |
-| SW5-2    | On*        | SW5.2 = 0           | SHDNi = 0                    |
-| SW5-2    | Off        | SW5.2 = 1           | SHDNi = 1                    |
-| SW5-3    | On*        | SW5.3 = 0           | N/A                          |
-| SW5-3    | Off        | SW5.3 = 1           | N/A                          |
-| SW5-4    | On*        | SW5.4 = 0           | N/A                          |
-| SW5-4    | Off        | SW5.4 = 1           | N/A                          |
-| SW5-5    | On*        | SW5.5 = 0           | N/A                          |
-| SW5-5    | Off        | SW5.5 = 1           | N/A                          |
-| SW5-6    | On*        | SW5.6 = 0           | N/A                          |
-| SW5-6    | Off        | SW5.6 = 1           | N/A                          |
-| SW5-7    | On*        | SW5.7 = 0           | IR = 0                       |
-| SW5-7    | Off        | SW5.7 = 1           | IR = 1                       |
-| SW5-8    | On*        | SW5.8 = 0           | ST = 0                       |
-| SW5-8    | Off        | SW5.8 = 1           | ST = 1                       |
+| SWITCH | POSITION | DIP SWITCH STATES | MAX3100 CONFIGURATION BITS |
+| - | - | - | - |
+| SW5-1 | On* | SW5.1 = 0 | N/A |
+| SW5-1 | Off | SW5.1 = 1 | N/A |
+| SW5-2 | On* | SW5.2 = 0 | SHDNi = 0 |
+| SW5-2 | Off | SW5.2 = 1 | SHDNi = 1 |
+| SW5-3 | On* | SW5.3 = 0 | N/A |
+| SW5-3 | Off | SW5.3 = 1 | N/A |
+| SW5-4 | On* | SW5.4 = 0 | N/A |
+| SW5-4 | Off | SW5.4 = 1 | N/A |
+| SW5-5 | On* | SW5.5 = 0 | N/A |
+| SW5-5 | Off | SW5.5 = 1 | N/A |
+| SW5-6 | On* | SW5.6 = 0 | N/A |
+| SW5-6 | Off | SW5.6 = 1 | N/A |
+| SW5-7 | On* | SW5.7 = 0 | IR = 0 |
+| SW5-7 | Off | SW5.7 = 1 | IR = 1 |
+| SW5-8 | On* | SW5.8 = 0 | ST = 0 |
+| SW5-8 | Off | SW5.8 = 1 | ST = 1 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -309,32 +309,32 @@ Table 1. MAX3100 EV Kit Jumper Descriptions (JU1-JU5)
 
 Table 3. MAX3100 EV Kit DIP Switch SW6 Descriptions
 
-| SWITCH   | POSITION   | DIP SWITCH STATES   | MAX3100 CONFIGURATION BITS   |
-|----------|------------|---------------------|------------------------------|
-| SW6-1    | On*        | SW6.1 = 0           | PE = 0                       |
-| SW6-1    | Off        | SW6.1 = 1           | PE = 1                       |
-| SW6-2    | On*        | SW6.2 = 0           | L = 0                        |
-| SW6-2    | Off        | SW6.2 = 1           | L = 1                        |
-| SW6-3    | On*        | SW6.3 = 0           | N/A                          |
-| SW6-3    | Off        | SW6.3 = 1           | N/A                          |
-| SW6-4    | On*        | SW6.4 = 0           | B3 = 0                       |
-| SW6-4    | Off        | SW6.4 = 1           | B3 = 1                       |
-| SW6-5    | On*        | SW6.5 = 0           | B2 = 0                       |
-| SW6-5    | Off        | SW6.5 = 1           | B2 = 1                       |
-| SW6-6    | On*        | SW6.6 = 0           | B1 = 0                       |
-| SW6-6    | Off        | SW6.6 = 1           | B1 = 1                       |
-| SW6-7    | On*        | SW6.7 = 0           | B0 = 0                       |
-| SW6-7    | Off        | SW6.7 = 1           | B0 = 1                       |
-| SW6-8    | On*        | SW6.8 = 0           | N/A                          |
-| SW6-8    | Off        | SW6.8 = 1           | N/A                          |
-| SW6-9    | On*        | SW6.9 = 0           | TE = 0                       |
-| SW6-9    | Off        | SW6.9 = 1           | TE = 1                       |
-| SW6-10   | On*        | SW6.10 = 0          | RTS = 0                      |
-| SW6-10   | Off        | SW6.10 = 1          | RTS = 1                      |
-| SW6-11   | On*        | SW6.11 = 0          | Pt = 0                       |
-| SW6-11   | Off        | SW6.11 = 1          | Pt = 1                       |
-| SW6-12   | On*        | SW6.12 = 0          | N/A                          |
-| SW6-12   | Off        | SW6.12 = 1          | N/A                          |
+| SWITCH | POSITION | DIP SWITCH STATES | MAX3100 CONFIGURATION BITS |
+| - | - | - | - |
+| SW6-1 | On* | SW6.1 = 0 | PE = 0 |
+| SW6-1 | Off | SW6.1 = 1 | PE = 1 |
+| SW6-2 | On* | SW6.2 = 0 | L = 0 |
+| SW6-2 | Off | SW6.2 = 1 | L = 1 |
+| SW6-3 | On* | SW6.3 = 0 | N/A |
+| SW6-3 | Off | SW6.3 = 1 | N/A |
+| SW6-4 | On* | SW6.4 = 0 | B3 = 0 |
+| SW6-4 | Off | SW6.4 = 1 | B3 = 1 |
+| SW6-5 | On* | SW6.5 = 0 | B2 = 0 |
+| SW6-5 | Off | SW6.5 = 1 | B2 = 1 |
+| SW6-6 | On* | SW6.6 = 0 | B1 = 0 |
+| SW6-6 | Off | SW6.6 = 1 | B1 = 1 |
+| SW6-7 | On* | SW6.7 = 0 | B0 = 0 |
+| SW6-7 | Off | SW6.7 = 1 | B0 = 1 |
+| SW6-8 | On* | SW6.8 = 0 | N/A |
+| SW6-8 | Off | SW6.8 = 1 | N/A |
+| SW6-9 | On* | SW6.9 = 0 | TE = 0 |
+| SW6-9 | Off | SW6.9 = 1 | TE = 1 |
+| SW6-10 | On* | SW6.10 = 0 | RTS = 0 |
+| SW6-10 | Off | SW6.10 = 1 | RTS = 1 |
+| SW6-11 | On* | SW6.11 = 0 | Pt = 0 |
+| SW6-11 | Off | SW6.11 = 1 | Pt = 1 |
+| SW6-12 | On* | SW6.12 = 0 | N/A |
+| SW6-12 | Off | SW6.12 = 1 | N/A |
 
 *Default position.
 

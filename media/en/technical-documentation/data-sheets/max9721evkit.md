@@ -5,18 +5,18 @@ The MAX9721 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K   |
-| C4            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K |
-| C5, C6        |     2 | 0.47µF ±20%, 10V tantalum capacitors (0402) AVX TACK474M010      |
-| JU1           |     1 | 3-pin header                                                     |
-| OUT           |     1 | 3.5mm SMT stereo headphone jack                                  |
-| OUTL, OUTR    |     2 | Not installed, test points                                       |
-| U1            |     1 | MAX9721AETC (4mm x 4mm 12-pin TQFN)                              |
-| U2            |     0 | Not installed, MAX9721AEBC-T (4 x 3 UCSP  )                     |
-| None          |     1 | Shunt                                                            |
-| None          |     1 | MAX9721 PC board                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C4 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J475K |
+| C5, C6 | 2 | 0.47µF ±20%, 10V tantalum capacitors (0402) AVX TACK474M010 |
+| JU1 | 1 | 3-pin header |
+| OUT | 1 | 3.5mm SMT stereo headphone jack |
+| OUTL, OUTR | 2 | Not installed, test points |
+| U1 | 1 | MAX9721AETC (4mm x 4mm 12-pin TQFN) |
+| U2 | 0 | Not installed, MAX9721AEBC-T (4 x 3 UCSP  ) |
+| None | 1 | Shunt |
+| None | 1 | MAX9721 PC board |
 
 UCSP is a trademark of Maxim Integrated Products, Inc.
 
@@ -35,8 +35,8 @@ UCSP is a trademark of Maxim Integrated Products, Inc.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE          |
-|--------------|------------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9721EVKIT | 0 ° C to +70 ° C | 12 TQFN (4mm x 4mm) |
 
 Note: To evaluate the MAX9721B/C, request a MAX9721BETC/ MAX9721CETC free sample with a MAX9721 EV kit.
@@ -58,10 +58,10 @@ The MAX9721 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| AVX        | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note:
 
@@ -81,10 +81,10 @@ The MAX9721 EV kit evaluates a class AB DirectDrive stereo headphone amplifier w
 
 Figure 1. MAX9721 EV Kit Schematic
 
-| SHUNT LOCATION   | SHDN PIN         | EV KIT OUTPUT   |
-|------------------|------------------|-----------------|
-| Pins 1 and 2     | Connected to VDD | Enabled         |
-| Pins 2 and 3     | Connected to GND | Disabled        |
+| SHUNT LOCATION | SHDN PIN | EV KIT OUTPUT |
+| - | - | - |
+| Pins 1 and 2 | Connected to VDD | Enabled |
+| Pins 2 and 3 | Connected to GND | Disabled |
 
 <!-- image -->
 

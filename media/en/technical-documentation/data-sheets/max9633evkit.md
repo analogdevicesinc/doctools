@@ -17,35 +17,35 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9633EVKIT+ | EV Kit |
 
 ## Component List
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1, C3        |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H104K TDK C2012X7R1H104K |
-| C2, C4        |     2 | 4.7 F F Q 20%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475M TDK C3225X7R1H475M |
-| C5-C10        |     0 | Not installed, ceramic capacitors (0805)                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H104K TDK C2012X7R1H104K |
+| C2, C4 | 2 | 4.7 F F Q 20%, 50V X7R ceramic capacitors (1210) Murata GRM32ER71H475M TDK C3225X7R1H475M |
+| C5-C10 | 0 | Not installed, ceramic capacitors (0805) |
 
-| DESIGNATION    |   QTY | DESCRIPTION                                              |
-|----------------|-------|----------------------------------------------------------|
-| JU1-JU4        |     4 | 2-pin headers                                            |
-| R1, R2, R6, R7 |     0 | Not installed, resistors (0805)                          |
-| R3, R4, R8, R9 |     4 | 100 I Q 1% resistors (0805)                              |
-| R5, R10        |     2 | 0 I resistors (0805)                                     |
-| U1             |     1 | Dual, high-voltage op amp (8 TDFN-EP*) Maxim MAX9633ATA+ |
-| -              |     1 | PCB: MAX9633 EVALUATION KIT+                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU4 | 4 | 2-pin headers |
+| R1, R2, R6, R7 | 0 | Not installed, resistors (0805) |
+| R3, R4, R8, R9 | 4 | 100 I Q 1% resistors (0805) |
+| R5, R10 | 2 | 0 I resistors (0805) |
+| U1 | 1 | Dual, high-voltage op amp (8 TDFN-EP*) Maxim MAX9633ATA+ |
+| - | 1 | PCB: MAX9633 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note:
 
@@ -86,10 +86,10 @@ Jumpers JU1-JU4 are provided to allow flexibility  in  grounding  inputs  for  m
 
 ## Table 1. Jumper Selection (JU1-JU4)
 
-| SHUNT POSITION   | IN-/IN+ INPUT                 |
-|------------------|-------------------------------|
-| Installed        | Connected to GND              |
-| Not installed*   | Signal applied at IN-/IN+ pad |
+| SHUNT POSITION | IN-/IN+ INPUT |
+| - | - |
+| Installed | Connected to GND |
+| Not installed* | Signal applied at IN-/IN+ pad |
 
 * Default position.
 
@@ -183,9 +183,9 @@ Figure 4. MAX9633 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/10 | Initial release | - |
 
 <!-- image -->
 

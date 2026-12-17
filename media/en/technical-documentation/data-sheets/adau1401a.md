@@ -143,43 +143,43 @@ Programming.....................................................................
 
 RAMs and Registers....................................................................... 30
 
-| Address Maps..............................................................................                                                                 | 30   |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------|------|
-| Parameter RAM..........................................................................                                                                    | 30   |
-| Data RAM...................................................................................                                                                | 30   |
-| Read/Write Data Formats .........................................................                                                                          | 30   |
-| Control Register Map.....................................................................                                                                  | 32   |
-| Control Register Details ................................................................                                                                  | 34   |
-| Address 2048 to Address 2055 (0x0800 to 0x0807)-Interface Registers....................................................................................... | 34   |
-| Address 2056 (0x0808)-GPIO Pin Setting Register ............                                                                                               | 35   |
-| Address 2057 to Address 2060 (0x0809 to 0x080C)- AuxiliaryADC Data Registers..................................................                             | 36   |
-| Address 2064 to Address 2068 (0x0810 to 0x0814)-Safeload Data Registers .............................................................................      | 37   |
-| Address 2069 to Address 2073 (0x0815 to 0x0819)-Safeload Address Registers ....................................................................... 37      |      |
-| Address 2074 and Address 2075 (0x081A and 0x081B)-Data                                                                                                     |      |
-| Capture Registers........................................................................                                                                  | 38   |
-| Address 2076 (0x081C)-DSP Core Control Register..........                                                                                                  | 39   |
-| Address 2078 (0x081E)-Serial Output Control Register.... 40                                                                                                | 41   |
-| Address 2079 (0x081F)-Serial Input Control Register .......                                                                                                |      |
-| Address 2082 (0x0822)-Auxiliary ADCand Power Control Register                                                                                              | 43   |
-| ........................................................................................ Address 2084 (0x0824)-Auxiliary ADCEnable Register ...            | 43   |
-| Address 2086 (0x0826)-Oscillator Power-Down Register .                                                                                                     | 43   |
-| Address 2087 (0x0827)-DAC Setup Register.......................                                                                                            | 43   |
-| Multipurpose Pins..........................................................................                                                                | 44   |
-| Auxiliary ADC............................................................................                                                                  | 44   |
-| General-Purpose Input/Output Pins.......................................                                                                                   | 44   |
-| Serial Data Input/Output Ports ................................................                                                                            | 44   |
-| Layout Recommendations.............................................................                                                                        | 47   |
-| Parts Placement ..........................................................................                                                                 | 47   |
-| Grounding...................................................................................                                                               | 47   |
-| Typical Application Schematics....................................................                                                                         | 48   |
-| Self-Boot Mode...........................................................................                                                                  | 48   |
-| I 2 C Control..................................................................................                                                            | 49   |
-| SPI Control..................................................................................                                                              | 50   |
-| Outline Dimensions.......................................................................                                                                  | 51   |
-| Ordering Guide ..........................................................................                                                                  | 51   |
+| Address Maps.............................................................................. | 30 |
+| - | - |
+| Parameter RAM.......................................................................... | 30 |
+| Data RAM................................................................................... | 30 |
+| Read/Write Data Formats ......................................................... | 30 |
+| Control Register Map..................................................................... | 32 |
+| Control Register Details ................................................................ | 34 |
+| Address 2048 to Address 2055 (0x0800 to 0x0807)-Interface Registers....................................................................................... | 34 |
+| Address 2056 (0x0808)-GPIO Pin Setting Register ............ | 35 |
+| Address 2057 to Address 2060 (0x0809 to 0x080C)- AuxiliaryADC Data Registers.................................................. | 36 |
+| Address 2064 to Address 2068 (0x0810 to 0x0814)-Safeload Data Registers ............................................................................. | 37 |
+| Address 2069 to Address 2073 (0x0815 to 0x0819)-Safeload Address Registers ....................................................................... 37 |  |
+| Address 2074 and Address 2075 (0x081A and 0x081B)-Data |  |
+| Capture Registers........................................................................ | 38 |
+| Address 2076 (0x081C)-DSP Core Control Register.......... | 39 |
+| Address 2078 (0x081E)-Serial Output Control Register.... 40 | 41 |
+| Address 2079 (0x081F)-Serial Input Control Register ....... |  |
+| Address 2082 (0x0822)-Auxiliary ADCand Power Control Register | 43 |
+| ........................................................................................ Address 2084 (0x0824)-Auxiliary ADCEnable Register ... | 43 |
+| Address 2086 (0x0826)-Oscillator Power-Down Register . | 43 |
+| Address 2087 (0x0827)-DAC Setup Register....................... | 43 |
+| Multipurpose Pins.......................................................................... | 44 |
+| Auxiliary ADC............................................................................ | 44 |
+| General-Purpose Input/Output Pins....................................... | 44 |
+| Serial Data Input/Output Ports ................................................ | 44 |
+| Layout Recommendations............................................................. | 47 |
+| Parts Placement .......................................................................... | 47 |
+| Grounding................................................................................... | 47 |
+| Typical Application Schematics.................................................... | 48 |
+| Self-Boot Mode........................................................................... | 48 |
+| I 2 C Control.................................................................................. | 49 |
+| SPI Control.................................................................................. | 50 |
+| Outline Dimensions....................................................................... | 51 |
+| Ordering Guide .......................................................................... | 51 |
 
-| ADAU1401A   |
-|-------------|
+| ADAU1401A |
+| - |
 
 ## REVISION HISTORY
 
@@ -205,105 +205,105 @@ Specifications are guaranteed at 25°C (ambient).
 
 ## Table 1.
 
-| Parameter                        | Min   | Typ       | Max   | Unit          | Test Conditions/Comments                                        |
-|----------------------------------|-------|-----------|-------|---------------|-----------------------------------------------------------------|
-| ADC INPUTS                       |       |           |       |               |                                                                 |
-| Number of Channels               |       | 2         |       |               | Stereo input                                                    |
-| Resolution                       |       | 24        |       | Bits          |                                                                 |
-| Full-Scale Input                 |       | 100 (283) |       | µArms(µAp-p)  | 2Vrmsinput with20kΩ(18 kΩexternal +2kΩinternal) series resistor |
-| Signal-to-Noise Ratio            |       |           |       |               |                                                                 |
-| A-Weighted                       |       | 100       |       | dB            |                                                                 |
-| Dynamic Range                    |       |           |       |               | -60 dB with respect to full-scale analog input                  |
-| A-Weighted                       | 95    | 100       |       | dB            |                                                                 |
-| Total Harmonic Distortion +Noise |       | -83       |       | dB            | -3 dB with respect to full-scale analog input                   |
-| Interchannel Gain Mismatch       |       |           | 300   | mdB           |                                                                 |
-|                                  |       | 25        |       |               | Analog channel-to-channel crosstalk                             |
-| Crosstalk                        |       | -82       |       | dB            |                                                                 |
-| DC Bias                          | 1.4   | 1.5       | 1.6   | V             |                                                                 |
-| Gain Error                       | -11   |           | +11   | %             |                                                                 |
-| DAC OUTPUTS                      |       |           |       |               |                                                                 |
-| Number of Channels               |       | 4         |       |               | Two stereo output channels                                      |
-| Resolution                       |       | 24        |       | Bits          |                                                                 |
-| Full-Scale Analog Output         |       | 0.9 (2.5) |       | V rms (V p-p) | Sine wave                                                       |
-| Signal-to-Noise Ratio            |       |           |       |               |                                                                 |
-| A-Weighted Dynamic Range         |       | 104       |       | dB            | -60 dB with respect to full-scale analog output                 |
-| A-Weighted                       | 99    | 104 -90   |       | dB dB         | -1 dB with respect to full-scale analog output                  |
-| Total Harmonic Distortion +Noise |       |           |       | dB            |                                                                 |
-| Crosstalk                        |       | -100      |       |               | Analog channel-to-channel crosstalk                             |
-| Interchannel Gain Mismatch       |       | 25        | 250   | mdB           |                                                                 |
-| Error                            | -10   |           | +10   | %             |                                                                 |
-| Gain                             |       |           |       |               |                                                                 |
-| DC Bias                          | 1.4   | 1.5       | 1.6   | V             |                                                                 |
-| VOLTAGE REFERENCE                | 1.4   | 1.5       | 1.6   | V             |                                                                 |
-| Full-Scale Analog Input          |       | 2.95      |       | V             |                                                                 |
-| AUXILIARY ADC                    | 2.8   |           | 3.1   |               |                                                                 |
-| INL                              |       | 0.5       |       | LSB           |                                                                 |
-|                                  |       | 15        |       | LSB           |                                                                 |
-| Offset                           |       |           |       | mV            |                                                                 |
-| Input Impedance                  | 17.8  | 30        | 42    | kΩ            |                                                                 |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| ADC INPUTS |  |  |  |  |  |
+| Number of Channels |  | 2 |  |  | Stereo input |
+| Resolution |  | 24 |  | Bits |  |
+| Full-Scale Input |  | 100 (283) |  | µArms(µAp-p) | 2Vrmsinput with20kΩ(18 kΩexternal +2kΩinternal) series resistor |
+| Signal-to-Noise Ratio |  |  |  |  |  |
+| A-Weighted |  | 100 |  | dB |  |
+| Dynamic Range |  |  |  |  | -60 dB with respect to full-scale analog input |
+| A-Weighted | 95 | 100 |  | dB |  |
+| Total Harmonic Distortion +Noise |  | -83 |  | dB | -3 dB with respect to full-scale analog input |
+| Interchannel Gain Mismatch |  |  | 300 | mdB |  |
+|  |  | 25 |  |  | Analog channel-to-channel crosstalk |
+| Crosstalk |  | -82 |  | dB |  |
+| DC Bias | 1.4 | 1.5 | 1.6 | V |  |
+| Gain Error | -11 |  | +11 | % |  |
+| DAC OUTPUTS |  |  |  |  |  |
+| Number of Channels |  | 4 |  |  | Two stereo output channels |
+| Resolution |  | 24 |  | Bits |  |
+| Full-Scale Analog Output |  | 0.9 (2.5) |  | V rms (V p-p) | Sine wave |
+| Signal-to-Noise Ratio |  |  |  |  |  |
+| A-Weighted Dynamic Range |  | 104 |  | dB | -60 dB with respect to full-scale analog output |
+| A-Weighted | 99 | 104 -90 |  | dB dB | -1 dB with respect to full-scale analog output |
+| Total Harmonic Distortion +Noise |  |  |  | dB |  |
+| Crosstalk |  | -100 |  |  | Analog channel-to-channel crosstalk |
+| Interchannel Gain Mismatch |  | 25 | 250 | mdB |  |
+| Error | -10 |  | +10 | % |  |
+| Gain |  |  |  |  |  |
+| DC Bias | 1.4 | 1.5 | 1.6 | V |  |
+| VOLTAGE REFERENCE | 1.4 | 1.5 | 1.6 | V |  |
+| Full-Scale Analog Input |  | 2.95 |  | V |  |
+| AUXILIARY ADC | 2.8 |  | 3.1 |  |  |
+| INL |  | 0.5 |  | LSB |  |
+|  |  | 15 |  | LSB |  |
+| Offset |  |  |  | mV |  |
+| Input Impedance | 17.8 | 30 | 42 | kΩ |  |
 
 Specifications are guaranteed at 130°C (ambient).
 
 ## Table 2.
 
-| Parameter          | Min Typ   | Max   | Unit         | Test Conditions/Comments                                               |
-|--------------------|-----------|-------|--------------|------------------------------------------------------------------------|
-| ADC INPUTS         |           |       |              |                                                                        |
-| Number of Channels | 2         |       |              | Stereo input                                                           |
-| Resolution         | 24        |       | Bits         |                                                                        |
-| Full-Scale Input   | 100 (283) |       | µArms(µAp-p) | 2Vrmsinput with 20 kΩ (18 kΩ external + 2 kΩ internal) series resistor |
+| Parameter | Min Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - |
+| ADC INPUTS |  |  |  |  |
+| Number of Channels | 2 |  |  | Stereo input |
+| Resolution | 24 |  | Bits |  |
+| Full-Scale Input | 100 (283) |  | µArms(µAp-p) | 2Vrmsinput with 20 kΩ (18 kΩ external + 2 kΩ internal) series resistor |
 
 ## ADAU1401A
 
-| Parameter                                   | Min   | Typ        | Max   | Unit     | Test Conditions/Comments                        |
-|---------------------------------------------|-------|------------|-------|----------|-------------------------------------------------|
-| Signal-to-Noise Ratio A-Weighted            |       |            |       | dB       |                                                 |
-| Dynamic Range                               |       | 100        |       |          | -60 dB with respect to full-scale analog input  |
-|                                             | 92    | 100        |       | dB       |                                                 |
-| A-Weighted Total Harmonic Distortion +Noise |       | -83        |       | dB       | -3 dB with respect to full-scale analog input   |
-| Interchannel Gain Mismatch                  |       | 25         | 250   | mdB      |                                                 |
-|                                             |       |            |       |          | Analog channel-to-channel crosstalk             |
-| Crosstalk                                   |       | -82        |       | dB       |                                                 |
-| DC Bias                                     |       |            |       |          |                                                 |
-|                                             | 1.4   | 1.5        | 1.6   | V        |                                                 |
-| Gain Error                                  |       |            |       |          |                                                 |
-|                                             | -11   |            | +11   | %        |                                                 |
-| DAC OUTPUTS                                 |       |            |       |          |                                                 |
-| Full-Scale Analog Output                    |       | 0.85 (2.4) |       | V rms (V | Sine wave                                       |
-| Signal-to-Noise Ratio A-Weighted            |       | 104        |       | dB       |                                                 |
-| Dynamic Range                               |       |            |       |          | -60 dB with respect to full-scale analog output |
-| A-Weighted                                  | 98    | 104        |       | dB       |                                                 |
-| Total Harmonic Distortion +Noise            |       | -90        |       | dB       | -1 dB with respect to full-scale analog output  |
-| Crosstalk                                   |       | -100       |       | dB       | Analog channel-to-channel crosstalk             |
-| Interchannel Gain Mismatch                  |       | 25         |       | mdB      |                                                 |
-|                                             |       |            | 250   |          |                                                 |
-| Gain Error                                  | -10   |            | +10   | %        |                                                 |
-|                                             |       | 1.5        | 1.6   | V        |                                                 |
-| DC Bias                                     | 1.4   |            |       |          |                                                 |
-| VOLTAGE REFERENCE Absolute Voltage, CMPin   | 1.4   | 1.5        | 1.6   | V        |                                                 |
-| AUXILIARY ADC Full-Scale Analog Input       | 2.8   | 2.95       | 3.1   | V LSB    |                                                 |
-| INL                                         |       | 0.5 0.5    |       | LSB      |                                                 |
-| DNL                                         |       | 15         |       |          |                                                 |
-| Offset                                      |       |            |       | mV       |                                                 |
-| Input Impedance                             | 17.8  | 30         | 42    | kΩ       |                                                 |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| Signal-to-Noise Ratio A-Weighted |  |  |  | dB |  |
+| Dynamic Range |  | 100 |  |  | -60 dB with respect to full-scale analog input |
+|  | 92 | 100 |  | dB |  |
+| A-Weighted Total Harmonic Distortion +Noise |  | -83 |  | dB | -3 dB with respect to full-scale analog input |
+| Interchannel Gain Mismatch |  | 25 | 250 | mdB |  |
+|  |  |  |  |  | Analog channel-to-channel crosstalk |
+| Crosstalk |  | -82 |  | dB |  |
+| DC Bias |  |  |  |  |  |
+|  | 1.4 | 1.5 | 1.6 | V |  |
+| Gain Error |  |  |  |  |  |
+|  | -11 |  | +11 | % |  |
+| DAC OUTPUTS |  |  |  |  |  |
+| Full-Scale Analog Output |  | 0.85 (2.4) |  | V rms (V | Sine wave |
+| Signal-to-Noise Ratio A-Weighted |  | 104 |  | dB |  |
+| Dynamic Range |  |  |  |  | -60 dB with respect to full-scale analog output |
+| A-Weighted | 98 | 104 |  | dB |  |
+| Total Harmonic Distortion +Noise |  | -90 |  | dB | -1 dB with respect to full-scale analog output |
+| Crosstalk |  | -100 |  | dB | Analog channel-to-channel crosstalk |
+| Interchannel Gain Mismatch |  | 25 |  | mdB |  |
+|  |  |  | 250 |  |  |
+| Gain Error | -10 |  | +10 | % |  |
+|  |  | 1.5 | 1.6 | V |  |
+| DC Bias | 1.4 |  |  |  |  |
+| VOLTAGE REFERENCE Absolute Voltage, CMPin | 1.4 | 1.5 | 1.6 | V |  |
+| AUXILIARY ADC Full-Scale Analog Input | 2.8 | 2.95 | 3.1 | V LSB |  |
+| INL |  | 0.5 0.5 |  | LSB |  |
+| DNL |  | 15 |  |  |  |
+| Offset |  |  |  | mV |  |
+| Input Impedance | 17.8 | 30 | 42 | kΩ |  |
 
 ## DIGITAL INPUT/OUTPUT
 
 ## Table 3.
 
-| Parameter                              | Min   | Typ   | Max 1   | Unit   | Test Conditions/Comments               |
-|----------------------------------------|-------|-------|---------|--------|----------------------------------------|
-| Input Voltage, High (V IH )            | 2.0   |       | IOVDD   | V      |                                        |
-| Input Voltage, Low (V IL )             |       |       | 0.8     | V      |                                        |
-| Input Leakage, High (I IH )            |       |       | 1       | µA     | Excluding MCLKI                        |
-| Input Leakage, Low (I IL )             |       |       | 1       | µA     | Excluding MCLKI and bidirectional pins |
-| Bidirectional Pin Pull-Up Current, Low |       |       | 150     | µA     |                                        |
-| MCLKI Input Leakage, High (I IH )      |       |       | 3       | µA     |                                        |
-| MCLKI Input Leakage, Low (I IL )       |       |       | 3       | µA     |                                        |
-| Output Voltage, High (V OH )           | 2.0   |       |         | V      | I OH =2mA                              |
-| Output Voltage, Low (V OL )            |       |       | 0.8     | V      | I OL =2mA                              |
-| Input Capacitance                      |       |       | 5       | pF     |                                        |
-| GPIO Output Drive                      |       | 2     |         | mA     |                                        |
+| Parameter | Min | Typ | Max 1 | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| Input Voltage, High (V IH ) | 2.0 |  | IOVDD | V |  |
+| Input Voltage, Low (V IL ) |  |  | 0.8 | V |  |
+| Input Leakage, High (I IH ) |  |  | 1 | µA | Excluding MCLKI |
+| Input Leakage, Low (I IL ) |  |  | 1 | µA | Excluding MCLKI and bidirectional pins |
+| Bidirectional Pin Pull-Up Current, Low |  |  | 150 | µA |  |
+| MCLKI Input Leakage, High (I IH ) |  |  | 3 | µA |  |
+| MCLKI Input Leakage, Low (I IL ) |  |  | 3 | µA |  |
+| Output Voltage, High (V OH ) | 2.0 |  |  | V | I OH =2mA |
+| Output Voltage, Low (V OL ) |  |  | 0.8 | V | I OL =2mA |
+| Input Capacitance |  |  | 5 | pF |  |
+| GPIO Output Drive |  | 2 |  | mA |  |
 
 1 Maximum specifications are measured across a temperature range of -40°C to +130°C (case), a DVDD range of 1.62 V to 1.98 V, and an AVDD range of 2.97 V to 3.63 V.
 
@@ -313,22 +313,22 @@ Specifications are guaranteed at 130°C (ambient).
 
 Table 4.
 
-| Parameter                                                           | Min   | Typ   | Max 1   | Unit   |
-|---------------------------------------------------------------------|-------|-------|---------|--------|
-| SUPPLY VOLTAGE                                                      |       |       |         |        |
-| Analog Voltage                                                      |       | 3.3   |         | V      |
-| Digital Voltage                                                     |       | 1.8   |         | V      |
-| PLL Voltage                                                         |       | 3.3   |         | V      |
-| IOVDDVoltage                                                        |       | 3.3   |         | V      |
-| SUPPLY CURRENT                                                      |       |       |         |        |
-| Analog Current (AVDD and PVDD)                                      |       | 50    | 85      | mA     |
-| Digital Current (DVDD)                                              |       | 25    | 40      | mA     |
-| Analog Current, Reset                                               |       | 35    | 55      | mA     |
-| Digital Current, Reset                                              |       | 1.5   | 4.5     | mA     |
-| DISSIPATION                                                         |       |       |         |        |
-| Operation (AVDD, DVDD, PVDD) 2                                      |       | 259.5 |         | mW     |
-| Reset, All Supplies                                                 |       | 118   |         | mW     |
-| POWER SUPPLY REJECTION RATIO (PSRR) 1 kHz, 200 mVp-p Signal at AVDD |       | 50    |         | dB     |
+| Parameter | Min | Typ | Max 1 | Unit |
+| - | - | - | - | - |
+| SUPPLY VOLTAGE |  |  |  |  |
+| Analog Voltage |  | 3.3 |  | V |
+| Digital Voltage |  | 1.8 |  | V |
+| PLL Voltage |  | 3.3 |  | V |
+| IOVDDVoltage |  | 3.3 |  | V |
+| SUPPLY CURRENT |  |  |  |  |
+| Analog Current (AVDD and PVDD) |  | 50 | 85 | mA |
+| Digital Current (DVDD) |  | 25 | 40 | mA |
+| Analog Current, Reset |  | 35 | 55 | mA |
+| Digital Current, Reset |  | 1.5 | 4.5 | mA |
+| DISSIPATION |  |  |  |  |
+| Operation (AVDD, DVDD, PVDD) 2 |  | 259.5 |  | mW |
+| Reset, All Supplies |  | 118 |  | mW |
+| POWER SUPPLY REJECTION RATIO (PSRR) 1 kHz, 200 mVp-p Signal at AVDD |  | 50 |  | dB |
 
 1 Maximum specifications are measured across a temperature range of -40°C to +130°C (case), a DVDD range of 1.62 V to 1.98 V, and an AVDD range of 2.97 V to 3.63 V.
 
@@ -338,17 +338,17 @@ Table 4.
 
 Table 5.
 
-| Parameter                |   Min | Typ   |   Max | Unit       |
-|--------------------------|-------|-------|-------|------------|
-| Functionality Guaranteed |   -40 |       |  +105 | °C ambient |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| Functionality Guaranteed | -40 |  | +105 | °C ambient |
 
 ## PLL AND OSCILLATOR
 
-| Table 6.                                   |              | Max            | Unit   |
-|--------------------------------------------|--------------|----------------|--------|
-| PLL Operating Range                        | MCLK_Nom-20% | MCLK_Nom + 20% | MHz    |
-| PLL Lock Time                              |              | 20             | ms     |
-| Crystal Oscillator Transconductance (g m ) | 78           |                | mmho   |
+| Table 6. |  | Max | Unit |
+| - | - | - | - |
+| PLL Operating Range | MCLK_Nom-20% | MCLK_Nom + 20% | MHz |
+| PLL Lock Time |  | 20 | ms |
+| Crystal Oscillator Transconductance (g m ) | 78 |  | mmho |
 
 1 Maximum specifications are measured across a temperature range of -40°C to +130°C (case), a DVDD range of 1.62 V to 1.98 V, and an AVDD range of 2.97 V to 3.63 V.
 
@@ -356,9 +356,9 @@ Table 5.
 
 Table 7.
 
-| Parameter 1   |   Min |   Typ |   Max | Unit   |
-|---------------|-------|-------|-------|--------|
-| DVDDVoltage   |   1.7 |   1.8 |  1.84 | V      |
+| Parameter 1 | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| DVDDVoltage | 1.7 | 1.8 | 1.84 | V |
 
 1 Regulator specifications are calculated using a Zetex Semiconductors FZT953 transistor in the circuit.
 
@@ -366,52 +366,52 @@ Table 7.
 
 Table 8.
 
-| 1                           | Limit   | Limit     |      |                                                                 |
-|-----------------------------|---------|-----------|------|-----------------------------------------------------------------|
-| Parameter                   | t MIN   | t MAX     | Unit | Description                                                     |
-| MASTER CLOCK                |         |           |      |                                                                 |
-| t MP                        | 36      | 244       | ns   | MCLKI period, 512 × f S mode.                                   |
-| t MP                        | 48      | 366       | ns   | MCLKI period, 384 × f S mode.                                   |
-| t MP                        | 73      | 488       | ns   | MCLKI period, 256 × f S mode.                                   |
-| t MP                        | 291     | 1953      | ns   | MCLKI period, 64 × f S mode.                                    |
-| SERIAL PORT                 |         |           |      |                                                                 |
-| t BIL                       | 40      |           | ns   | INPUT_BCLK low pulse width.                                     |
-| t BIH                       | 40      |           | ns   | INPUT_BCLK high pulse width.                                    |
-| t LIS                       | 10      |           | ns   | INPUT_LRCLK setup; time to INPUT_BCLK rising.                   |
-| t LIH                       | 10      |           | ns   | INPUT_LRCLK hold; time from INPUT_BCLK rising.                  |
-| t SIS                       | 10      |           | ns   | SDATA_INx setup; time to INPUT_BCLK rising.                     |
-| t SIH                       | 10      |           | ns   | SDATA_INx hold; time from INPUT_BCLK rising.                    |
-| t LOS                       | 10      |           | ns   | OUTPUT_LRCLK setup in slave mode.                               |
-| t LOH                       | 10      |           | ns   | OUTPUT_LRCLK hold in slave mode.                                |
-| t TS                        |         | 5         | ns   | OUTPUT_BCLK falling to OUTPUT_LRCLK timing skew.                |
-| t SODS                      |         | 40        | ns   | SDATA_OUTxdelayin slave mode;timefromOUTPUT_BCLKfalling.        |
-| t SODM                      |         | 40        | ns   | SDATA_OUTxdelayinmaster mode;timefromOUTPUT_BCLKfalling.        |
-| SPI PORT                    |         |           |      |                                                                 |
-| f CCLK                      |         | 6.25      | MHz  | CCLK frequency.                                                 |
-| t CCPL                      | 80      |           | ns   | CCLK pulse width low.                                           |
-| t CCPH                      | 80      |           | ns   | CCLK pulse width high.                                          |
-| t CLS                       | 0       |           | ns   | CLATCH setup; time to CCLK rising.                              |
-| t CLH                       | 100     |           | ns   | CLATCH hold; time from CCLK rising.                             |
-| t CLPH                      | 80      |           | ns   | CLATCH pulse width high.                                        |
-| t CDS                       | 0       |           | ns   | CDATA setup; time to CCLK rising.                               |
-| t CDH                       | 80      |           | ns   | CDATA hold; time from CCLK rising.                              |
-| t COD                       |         | 101       | ns   | COUT delay; time from CCLK falling.                             |
-| I 2 C PORT                  |         |           |      |                                                                 |
-| f SCL                       |         | 400       | kHz  | SCL frequency.                                                  |
-| t SCLH                      | 0.6     |           | µs   | SCL high.                                                       |
-| t SCLL                      | 1.3     |           | µs   | SCL low.                                                        |
-| t SCS                       | 0.6     |           | µs   | SCL setup time, relevant for repeated start condition.          |
-| t SCH                       | 0.6     |           | µs   | SCL hold time. After this period, the first clock is generated. |
-| t DS                        | 100     |           | ns   | Data setup time.                                                |
-| t SCR                       |         | 300       | ns   | SCL rise time.                                                  |
-| t SCF                       |         | 300       | ns   | SCL fall time.                                                  |
-| t SDR                       |         | 300       | ns   | SDA rise time.                                                  |
-| t SDF t BFT                 | 0.6     | 300       | ns   | SDA fall time. Bus-free time; time between stop and start.      |
-| MULTIPURPOSE PINS AND RESET |         |           |      |                                                                 |
-| t GRT                       |         | 50        | ns   | GPIO rise time.                                                 |
-| t GFT                       |         | 50        | ns   | GPIO fall time.                                                 |
-| t GIL                       |         | 1.5 × 1/f | µs   | GPIO input latency; time until high/low value is read by core.  |
-| t RLPW                      | 20      |           | ns   | RESET low pulse width.                                          |
+| 1 | Limit | Limit |  |  |
+| - | - | - | - | - |
+| Parameter | t MIN | t MAX | Unit | Description |
+| MASTER CLOCK |  |  |  |  |
+| t MP | 36 | 244 | ns | MCLKI period, 512 × f S mode. |
+| t MP | 48 | 366 | ns | MCLKI period, 384 × f S mode. |
+| t MP | 73 | 488 | ns | MCLKI period, 256 × f S mode. |
+| t MP | 291 | 1953 | ns | MCLKI period, 64 × f S mode. |
+| SERIAL PORT |  |  |  |  |
+| t BIL | 40 |  | ns | INPUT_BCLK low pulse width. |
+| t BIH | 40 |  | ns | INPUT_BCLK high pulse width. |
+| t LIS | 10 |  | ns | INPUT_LRCLK setup; time to INPUT_BCLK rising. |
+| t LIH | 10 |  | ns | INPUT_LRCLK hold; time from INPUT_BCLK rising. |
+| t SIS | 10 |  | ns | SDATA_INx setup; time to INPUT_BCLK rising. |
+| t SIH | 10 |  | ns | SDATA_INx hold; time from INPUT_BCLK rising. |
+| t LOS | 10 |  | ns | OUTPUT_LRCLK setup in slave mode. |
+| t LOH | 10 |  | ns | OUTPUT_LRCLK hold in slave mode. |
+| t TS |  | 5 | ns | OUTPUT_BCLK falling to OUTPUT_LRCLK timing skew. |
+| t SODS |  | 40 | ns | SDATA_OUTxdelayin slave mode;timefromOUTPUT_BCLKfalling. |
+| t SODM |  | 40 | ns | SDATA_OUTxdelayinmaster mode;timefromOUTPUT_BCLKfalling. |
+| SPI PORT |  |  |  |  |
+| f CCLK |  | 6.25 | MHz | CCLK frequency. |
+| t CCPL | 80 |  | ns | CCLK pulse width low. |
+| t CCPH | 80 |  | ns | CCLK pulse width high. |
+| t CLS | 0 |  | ns | CLATCH setup; time to CCLK rising. |
+| t CLH | 100 |  | ns | CLATCH hold; time from CCLK rising. |
+| t CLPH | 80 |  | ns | CLATCH pulse width high. |
+| t CDS | 0 |  | ns | CDATA setup; time to CCLK rising. |
+| t CDH | 80 |  | ns | CDATA hold; time from CCLK rising. |
+| t COD |  | 101 | ns | COUT delay; time from CCLK falling. |
+| I 2 C PORT |  |  |  |  |
+| f SCL |  | 400 | kHz | SCL frequency. |
+| t SCLH | 0.6 |  | µs | SCL high. |
+| t SCLL | 1.3 |  | µs | SCL low. |
+| t SCS | 0.6 |  | µs | SCL setup time, relevant for repeated start condition. |
+| t SCH | 0.6 |  | µs | SCL hold time. After this period, the first clock is generated. |
+| t DS | 100 |  | ns | Data setup time. |
+| t SCR |  | 300 | ns | SCL rise time. |
+| t SCF |  | 300 | ns | SCL fall time. |
+| t SDR |  | 300 | ns | SDA rise time. |
+| t SDF t BFT | 0.6 | 300 | ns | SDA fall time. Bus-free time; time between stop and start. |
+| MULTIPURPOSE PINS AND RESET |  |  |  |  |
+| t GRT |  | 50 | ns | GPIO rise time. |
+| t GFT |  | 50 | ns | GPIO fall time. |
+| t GIL |  | 1.5 × 1/f | µs | GPIO input latency; time until high/low value is read by core. |
+| t RLPW | 20 |  | ns | RESET low pulse width. |
 
 1 All timing specifications are given for the default (I 2 S) states of the serial input port and the serial output port (see Table 66).
 
@@ -435,15 +435,15 @@ Figure 5. Serial Output Port Timing
 
 Table 9.
 
-| Parameter                    | Rating                  |
-|------------------------------|-------------------------|
-| DVDD to Ground               | 0V to 2.2V              |
-| AVDD to Ground               | 0V to 4.0V              |
-| IOVDD to Ground              | 0V to 4.0V              |
-| Digital Inputs               | DGND-0.3V, IOVDD + 0.3V |
-| Maximum Junction Temperature | 135°C                   |
-| Storage Temperature Range    | -65°C to +150°C         |
-| Soldering (10 sec)           | 300°C                   |
+| Parameter | Rating |
+| - | - |
+| DVDD to Ground | 0V to 2.2V |
+| AVDD to Ground | 0V to 4.0V |
+| IOVDD to Ground | 0V to 4.0V |
+| Digital Inputs | DGND-0.3V, IOVDD + 0.3V |
+| Maximum Junction Temperature | 135°C |
+| Storage Temperature Range | -65°C to +150°C |
+| Soldering (10 sec) | 300°C |
 
 Stresses above those listed under Absolute Maximum Ratings may cause permanent damage to the device. This is a stress rating only; functional operation of the device at these or any other conditions above those indicated in the operational section of this specification is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -453,9 +453,9 @@ Stresses above those listed under Absolute Maximum Ratings may cause permanent d
 
 ## Table 10. Thermal Resistance
 
-| PackageType   |   θ JA |   θ JC | Unit   |
-|---------------|--------|--------|--------|
-| 48-Lead LQFP  |     72 |   19.5 | °C/W   |
+| PackageType | θ JA | θ JC | Unit |
+| - | - | - | - |
+| 48-Lead LQFP | 72 | 19.5 | °C/W |
 
 ## ESD CAUTION
 
@@ -471,60 +471,60 @@ Figure 7. 48-Lead LQFP Pin Configuration
 
 Table 11. Pin Function Descriptions
 
-| Pin No.   | Mnemonic        | Type 1   | Description                                                                                                                                                                                                                                                                                           |
-|-----------|-----------------|----------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 37, 42 | AGND            | PWR      | Analog Ground Pin. The AGND, DGND, and PGND pins can be tied directly together in a commongroundplane.AGNDshouldbedecoupledtoanAVDDpinwitha100nFcapacitor.                                                                                                                                            |
-| 2         | ADC0            | A_IN     | Analog Audio Input 0. Full-scale 100 μArmsinput.The current input allows the input voltage level to bescaled with anexternal resistor. An18kΩresistor results in a 2Vrmsfull-scale input. See the Audio ADCS section for details.                                                                     |
-| 3         | ADC_RES         | A_IN     | ADCReference Current.The full-scale current of the ADCscan be set with an external 18 kΩ resistor connected between this pin and ground. See the Audio ADCS section for details.                                                                                                                      |
-| 4         | ADC1            | A_IN     | Analog Audio Input 1. Full-scale 100 μArmsinput.The current input allows the input voltage level to bescaled with anexternal resistor. An18kΩresistor results in a 2Vrmsfull-scale input.                                                                                                             |
-| 5         | RESET           | D_IN     | Active LowReset Input. Reset is triggered on a high-to-low edge, and the ADAU1401A exits reset on a low-to-high edge. For more information about initialization, see the Power-Up Sequence section for details.                                                                                       |
-| 6         | SELFBOOT        | D_IN     | Enable/Disable Self-Boot. SELFBOOT selects control port (low) or self-boot (high). Setting this pin high initiates a self-boot operationwhentheADAU1401Ais brought out of a reset. This pin can be tied directly to the control voltage or pulled up/down with a resistor. See the Self-Boot section. |
-| 7         | ADDR0           | D_IN     | I 2 C and SPI Address 0. In combination with ADDR1, this pin allows up to four ADAU1401A devices to be used on the same I 2 C bus or up to two ICs to be used with a common SPI CLATCH signal. See the I 2 C Port section for details.                                                                |
-| 8         | MP4/INPUT_LRCLK | D_IO     | Multipurpose GPIO/Serial Input Port LRCLK. See the Multipurpose Pins section formore details.                                                                                                                                                                                                         |
-| 9         | MP5/INPUT_BCLK  | D_IO     | Multipurpose GPIO/Serial Input Port BCLK. See the Multipurpose Pins section for moredetails.                                                                                                                                                                                                          |
-| 10        | MP1/SDATA_IN1   | D_IO     | Multipurpose GPIO/Serial Input Port Data 1. Seethe Multipurpose Pins section formore details.                                                                                                                                                                                                         |
-| 11        | MP0/SDATA_IN0   | D_IO     | Multipurpose GPIO/Serial Input Port Data 0. Seethe Multipurpose Pins section formore details.                                                                                                                                                                                                         |
-| 12, 25    | DGND            | PWR      | Digital Ground Pin. The AGND, DGND, and PGND pins can be tied directly together in a commongroundplane.DGNDshouldbedecoupledtoaDVDDpinwitha100nFcapacitor.                                                                                                                                            |
-| 13, 24    | DVDD            | PWR      | 1.8V Digital Supply. The input for this pin can be supplied either externally or generated                                                                                                                                                                                                            |
+| Pin No. | Mnemonic | Type 1 | Description |
+| - | - | - | - |
+| 1, 37, 42 | AGND | PWR | Analog Ground Pin. The AGND, DGND, and PGND pins can be tied directly together in a commongroundplane.AGNDshouldbedecoupledtoanAVDDpinwitha100nFcapacitor. |
+| 2 | ADC0 | A_IN | Analog Audio Input 0. Full-scale 100 μArmsinput.The current input allows the input voltage level to bescaled with anexternal resistor. An18kΩresistor results in a 2Vrmsfull-scale input. See the Audio ADCS section for details. |
+| 3 | ADC_RES | A_IN | ADCReference Current.The full-scale current of the ADCscan be set with an external 18 kΩ resistor connected between this pin and ground. See the Audio ADCS section for details. |
+| 4 | ADC1 | A_IN | Analog Audio Input 1. Full-scale 100 μArmsinput.The current input allows the input voltage level to bescaled with anexternal resistor. An18kΩresistor results in a 2Vrmsfull-scale input. |
+| 5 | RESET | D_IN | Active LowReset Input. Reset is triggered on a high-to-low edge, and the ADAU1401A exits reset on a low-to-high edge. For more information about initialization, see the Power-Up Sequence section for details. |
+| 6 | SELFBOOT | D_IN | Enable/Disable Self-Boot. SELFBOOT selects control port (low) or self-boot (high). Setting this pin high initiates a self-boot operationwhentheADAU1401Ais brought out of a reset. This pin can be tied directly to the control voltage or pulled up/down with a resistor. See the Self-Boot section. |
+| 7 | ADDR0 | D_IN | I 2 C and SPI Address 0. In combination with ADDR1, this pin allows up to four ADAU1401A devices to be used on the same I 2 C bus or up to two ICs to be used with a common SPI CLATCH signal. See the I 2 C Port section for details. |
+| 8 | MP4/INPUT_LRCLK | D_IO | Multipurpose GPIO/Serial Input Port LRCLK. See the Multipurpose Pins section formore details. |
+| 9 | MP5/INPUT_BCLK | D_IO | Multipurpose GPIO/Serial Input Port BCLK. See the Multipurpose Pins section for moredetails. |
+| 10 | MP1/SDATA_IN1 | D_IO | Multipurpose GPIO/Serial Input Port Data 1. Seethe Multipurpose Pins section formore details. |
+| 11 | MP0/SDATA_IN0 | D_IO | Multipurpose GPIO/Serial Input Port Data 0. Seethe Multipurpose Pins section formore details. |
+| 12, 25 | DGND | PWR | Digital Ground Pin. The AGND, DGND, and PGND pins can be tied directly together in a commongroundplane.DGNDshouldbedecoupledtoaDVDDpinwitha100nFcapacitor. |
+| 13, 24 | DVDD | PWR | 1.8V Digital Supply. The input for this pin can be supplied either externally or generated |
 
 ## ADAU1401A
 
-| Pin No.   | Mnemonic                 | Type 1    | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
-|-----------|--------------------------|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 14        | MP7/SDATA_OUT1           | D_IO      | with a 100 nF capacitor. Multipurpose GPIO/Serial Output Port Data 1. See the Multipurpose Pins section for more details.                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| 15        | MP6/SDATA_OUT0/ TDM_IN   | D_IO      | Multipurpose GPIO/Serial Output Port Data 0/TDM Data Input. See the Multipurpose Pins section for more details.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| 16        | MP10/OUTPUT_LRCLK        | D_IO      | Multipurpose GPIO/Serial Output Port LRCLK. See the Multipurpose Pins section for more details.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| 17        | VDRIVE                   | A_OUT     | Drive for 1.8V Regulator. The base of the voltage regulator external PNP transistor is driven from VDRIVE. Seethe Voltage Regulator section for details.                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| 18        | IOVDD                    | PWR       | Supply for Input and Output Pins.The voltage on this pin sets the highest input voltage that should beseenonthedigital input pins.This pin is also the supply for the digital output signals onthe control port andMPxpins. IOVDDshould always beset to 3.3V.The current draw of this pin is variable because it is dependent on the loads of the digital outputs.                                                                                                                                                                                                                                 |
-| 19        | MP11                     | D_IO      | Multipurpose GPIO or Serial Output Port BCLK (OUTPUT_BCLK). See the Multipurpose Pins section for more details.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| 20        | ADDR1/CDATA/WB           | D_IN      | I 2 CAddress 1/SPI Data Input/EEPROMWritebackTrigger. ADDR1incombination withADDR0 sets the I 2 C address of the IC so that four ADAU1401A devices can be used on the same I 2 C bus (see the I 2 CPort section for details). For moreinformation about the CDATAfunction of this pin, see the SPI Port section. A rising (default) or falling (if set by EEPROM messages) edge on theWBpin triggers a writeback of the interface registers to the external EEPROM.This function can be used to save parameter data on power-down (see the Self-Boot section for details).                         |
-| 21        | CLATCH/WP                | D_IO      | SPI Latch Signal/Self-Boot EEPROMWriteProtect.CLATCHmustgolowatthebeginning ofan SPI transaction and high at the end of a transaction. Each SPI transaction can take a different number of cycles on the CCLK pin to complete, depending on the address and read/write bit that are sent at the beginning of the SPI transaction (see the SPI Port section for details).The WPpin is an open-collector output when the device is in self-boot mode.The ADAU1401A pullsWPlow to enable writes to an external EEPROM.This pin should be pulled high to 3.3V (see the Self-Boot section for details). |
-| 22        | SDA/COUT                 | D_IO      | I 2 C Data/SPI Data Output. SDA is a bidirectional open collector. The line connected to SDA should have a 2.2 kΩ pull-up resistor (see the I 2 C Port section for details). COUT is used for reading back registers and memory locations. It is three-stated when an SPI read is not active (see the SPI Port section for details).                                                                                                                                                                                                                                                               |
-| 23        | SCL/CCLK                 | D_IO      | I 2 C Clock/SPI Clock. SCL is always an open-collector input when in I 2 C control mode. In self-boot mode, SCL is an open-collector output (I 2 C master). The line connected to SCL should have a 2.2 kΩ pull-up resistor (see the I 2 C Port section for details). CCLK can either run continuously or begated off betweenSPItransactions (see theSPI Port section for details).                                                                                                                                                                                                                |
-| 26        | MP9/SDATA_OUT3/ AUX_ADC0 | D_IO/A_IO | Multipurpose GPIO/Serial Output Port Data 3/Auxiliary ADC Input 0. See the Multipurpose Pins section for more details.                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| 27        | MP8/SDATA_OUT2/ AUX_ADC3 | D_IO/A_IO | Multipurpose GPIO/Serial Output Port Data 2/Auxiliary ADC Input 3. See the Multipurpose Pins section for more details.                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| 28        | MP3/SDATA_IN3/ AUX_ADC2  | D_IO/A_IO | Multipurpose GPIO/Serial Input Port Data 3/Auxiliary ADC Input 2. See the Multipurpose Pins section for more details.                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| 29        | MP2/SDATA_IN2/ AUX_ADC1  | D_IO/A_IO | Multipurpose GPIO/Serial Input Port Data 2/Auxiliary ADC Input 1. See the Multipurpose Pins section for more details.                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| 30        | RSVD                     |           | Reserved. Tie this pin to ground, either directly or through a pull-down resistor.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| 31        | OSCO                     | D_OUT     | Crystal Oscillator Circuit Output. A 100 Ωdamping resistor should be connected between this pin and the crystal. This output should not be used to directly drive a clock to another IC. If the crystal oscillator is not used, this pin can be left unconnected. See the Using the                                                                                                                                                                                                                                                                                                                |
-| 32        | MCLKI                    | D_IN      | Master Clock Input. This pin can either be connected to a 3.3V clock signal or be the input from the crystal oscillator circuit. See the Setting Master Clock/PLL Modesection for details.                                                                                                                                                                                                                                                                                                                                                                                                         |
-| 33        | PGND                     | PWR       | PLL Ground Pin.The AGND, DGND, and PGND pins can be tied directly together in a                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-| 34        | PVDD                     | PWR       | 3.3V Power Supply for the PLL and the Auxiliary ADC Analog Section. This pin should be decoupled to PGND with a 100 nF capacitor.                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| 35        | PLL_LF                   | A_OUT     | PLLLoopFilter Connection.Two capacitorsand aresistor must beconnected to this pin, as shown in Figure 15. See the Setting Master Clock/PLL Mode section for more details.                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| 36, 48    | AVDD                     | PWR       | 3.3VAnalogSupply.ThispinshouldbedecoupledtoAGNDwitha100nFcapacitor.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
+| Pin No. | Mnemonic | Type 1 | Description |
+| - | - | - | - |
+| 14 | MP7/SDATA_OUT1 | D_IO | with a 100 nF capacitor. Multipurpose GPIO/Serial Output Port Data 1. See the Multipurpose Pins section for more details. |
+| 15 | MP6/SDATA_OUT0/ TDM_IN | D_IO | Multipurpose GPIO/Serial Output Port Data 0/TDM Data Input. See the Multipurpose Pins section for more details. |
+| 16 | MP10/OUTPUT_LRCLK | D_IO | Multipurpose GPIO/Serial Output Port LRCLK. See the Multipurpose Pins section for more details. |
+| 17 | VDRIVE | A_OUT | Drive for 1.8V Regulator. The base of the voltage regulator external PNP transistor is driven from VDRIVE. Seethe Voltage Regulator section for details. |
+| 18 | IOVDD | PWR | Supply for Input and Output Pins.The voltage on this pin sets the highest input voltage that should beseenonthedigital input pins.This pin is also the supply for the digital output signals onthe control port andMPxpins. IOVDDshould always beset to 3.3V.The current draw of this pin is variable because it is dependent on the loads of the digital outputs. |
+| 19 | MP11 | D_IO | Multipurpose GPIO or Serial Output Port BCLK (OUTPUT_BCLK). See the Multipurpose Pins section for more details. |
+| 20 | ADDR1/CDATA/WB | D_IN | I 2 CAddress 1/SPI Data Input/EEPROMWritebackTrigger. ADDR1incombination withADDR0 sets the I 2 C address of the IC so that four ADAU1401A devices can be used on the same I 2 C bus (see the I 2 CPort section for details). For moreinformation about the CDATAfunction of this pin, see the SPI Port section. A rising (default) or falling (if set by EEPROM messages) edge on theWBpin triggers a writeback of the interface registers to the external EEPROM.This function can be used to save parameter data on power-down (see the Self-Boot section for details). |
+| 21 | CLATCH/WP | D_IO | SPI Latch Signal/Self-Boot EEPROMWriteProtect.CLATCHmustgolowatthebeginning ofan SPI transaction and high at the end of a transaction. Each SPI transaction can take a different number of cycles on the CCLK pin to complete, depending on the address and read/write bit that are sent at the beginning of the SPI transaction (see the SPI Port section for details).The WPpin is an open-collector output when the device is in self-boot mode.The ADAU1401A pullsWPlow to enable writes to an external EEPROM.This pin should be pulled high to 3.3V (see the Self-Boot section for details). |
+| 22 | SDA/COUT | D_IO | I 2 C Data/SPI Data Output. SDA is a bidirectional open collector. The line connected to SDA should have a 2.2 kΩ pull-up resistor (see the I 2 C Port section for details). COUT is used for reading back registers and memory locations. It is three-stated when an SPI read is not active (see the SPI Port section for details). |
+| 23 | SCL/CCLK | D_IO | I 2 C Clock/SPI Clock. SCL is always an open-collector input when in I 2 C control mode. In self-boot mode, SCL is an open-collector output (I 2 C master). The line connected to SCL should have a 2.2 kΩ pull-up resistor (see the I 2 C Port section for details). CCLK can either run continuously or begated off betweenSPItransactions (see theSPI Port section for details). |
+| 26 | MP9/SDATA_OUT3/ AUX_ADC0 | D_IO/A_IO | Multipurpose GPIO/Serial Output Port Data 3/Auxiliary ADC Input 0. See the Multipurpose Pins section for more details. |
+| 27 | MP8/SDATA_OUT2/ AUX_ADC3 | D_IO/A_IO | Multipurpose GPIO/Serial Output Port Data 2/Auxiliary ADC Input 3. See the Multipurpose Pins section for more details. |
+| 28 | MP3/SDATA_IN3/ AUX_ADC2 | D_IO/A_IO | Multipurpose GPIO/Serial Input Port Data 3/Auxiliary ADC Input 2. See the Multipurpose Pins section for more details. |
+| 29 | MP2/SDATA_IN2/ AUX_ADC1 | D_IO/A_IO | Multipurpose GPIO/Serial Input Port Data 2/Auxiliary ADC Input 1. See the Multipurpose Pins section for more details. |
+| 30 | RSVD |  | Reserved. Tie this pin to ground, either directly or through a pull-down resistor. |
+| 31 | OSCO | D_OUT | Crystal Oscillator Circuit Output. A 100 Ωdamping resistor should be connected between this pin and the crystal. This output should not be used to directly drive a clock to another IC. If the crystal oscillator is not used, this pin can be left unconnected. See the Using the |
+| 32 | MCLKI | D_IN | Master Clock Input. This pin can either be connected to a 3.3V clock signal or be the input from the crystal oscillator circuit. See the Setting Master Clock/PLL Modesection for details. |
+| 33 | PGND | PWR | PLL Ground Pin.The AGND, DGND, and PGND pins can be tied directly together in a |
+| 34 | PVDD | PWR | 3.3V Power Supply for the PLL and the Auxiliary ADC Analog Section. This pin should be decoupled to PGND with a 100 nF capacitor. |
+| 35 | PLL_LF | A_OUT | PLLLoopFilter Connection.Two capacitorsand aresistor must beconnected to this pin, as shown in Figure 15. See the Setting Master Clock/PLL Mode section for more details. |
+| 36, 48 | AVDD | PWR | 3.3VAnalogSupply.ThispinshouldbedecoupledtoAGNDwitha100nFcapacitor. |
 
 ## ADAU1401A
 
-| Pin No.   | Mnemonic             | Type 1   | Description                                                                                                                                                                                                                                                                                                                                                                                          |
-|-----------|----------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 38, 39    | PLL_MODE0, PLL_MODE1 | D_IN     | PLL Mode Setting. These pins set the output frequency of the master clock PLL. See the Setting Master Clock/PLL Mode section for more details.                                                                                                                                                                                                                                                       |
-| 40        | CM                   | A_OUT    | 1.5V Common-Mode Reference. A 47 μF decoupling capacitor should be connected betweenthis pinand ground to reduce crosstalkbetweentheADCsand DACs.The material of the capacitors is not critical. This pin can be used to bias external analog circuits, as long as those circuits are not drawing current from the pin (such as when the CMpin is connected to the noninverting input of an op amp). |
-| 41        | FILTD                | A_OUT    | DAC Filter Decoupling Pin. A 10 μF capacitor should be connected between this pin and ground.The capacitor material is not critical. The voltage on this pin is 1.5 V.                                                                                                                                                                                                                               |
-| 43        | VOUT3                | A_OUT    | VOUT3DACOutput.The full-scale output voltage is 0.9V rms. This output can be used with an active or passive output reconstruction filter. See the Audio DACS section for details.                                                                                                                                                                                                                    |
-| 44        | VOUT2                | A_OUT    | VOUT2DACOutput.The full-scale output voltage is 0.9V rms. This output can be used with an active or passive output reconstruction filter. See the Audio DACS section for details.                                                                                                                                                                                                                    |
-| 45        | VOUT1                | A_OUT    | VOUT1DACOutput.The full-scale output voltage is 0.9V rms. This output can be used with an active or passive output reconstruction filter. See the Audio DACS section for details.                                                                                                                                                                                                                    |
-| 46        | VOUT0                | A_OUT    | VOUT0DACOutput.The full-scale output voltage is 0.9V rms. This output can be used with an active or passive output reconstruction filter. See the Audio DACS section for details.                                                                                                                                                                                                                    |
-| 47        | FILTA                | A_OUT    | ADC Filter Decoupling Pin. A 10 μF capacitor should be connected between this pin and ground.The capacitor material is not critical. The voltage on this pin is 1.5 V.                                                                                                                                                                                                                               |
+| Pin No. | Mnemonic | Type 1 | Description |
+| - | - | - | - |
+| 38, 39 | PLL_MODE0, PLL_MODE1 | D_IN | PLL Mode Setting. These pins set the output frequency of the master clock PLL. See the Setting Master Clock/PLL Mode section for more details. |
+| 40 | CM | A_OUT | 1.5V Common-Mode Reference. A 47 μF decoupling capacitor should be connected betweenthis pinand ground to reduce crosstalkbetweentheADCsand DACs.The material of the capacitors is not critical. This pin can be used to bias external analog circuits, as long as those circuits are not drawing current from the pin (such as when the CMpin is connected to the noninverting input of an op amp). |
+| 41 | FILTD | A_OUT | DAC Filter Decoupling Pin. A 10 μF capacitor should be connected between this pin and ground.The capacitor material is not critical. The voltage on this pin is 1.5 V. |
+| 43 | VOUT3 | A_OUT | VOUT3DACOutput.The full-scale output voltage is 0.9V rms. This output can be used with an active or passive output reconstruction filter. See the Audio DACS section for details. |
+| 44 | VOUT2 | A_OUT | VOUT2DACOutput.The full-scale output voltage is 0.9V rms. This output can be used with an active or passive output reconstruction filter. See the Audio DACS section for details. |
+| 45 | VOUT1 | A_OUT | VOUT1DACOutput.The full-scale output voltage is 0.9V rms. This output can be used with an active or passive output reconstruction filter. See the Audio DACS section for details. |
+| 46 | VOUT0 | A_OUT | VOUT0DACOutput.The full-scale output voltage is 0.9V rms. This output can be used with an active or passive output reconstruction filter. See the Audio DACS section for details. |
+| 47 | FILTA | A_OUT | ADC Filter Decoupling Pin. A 10 μF capacitor should be connected between this pin and ground.The capacitor material is not critical. The voltage on this pin is 1.5 V. |
 
 ## ADAU1401A
 
@@ -606,13 +606,13 @@ The ADAU1401A has a built-in power-up sequence that initializes the contents of 
 
 Table 12. Power-Up Time
 
-| MCLKIInput Frequency   | Init. Time   | MaximumProgram/ Parameter/Register BootTime(I 2 C)   | Total Time   |
-|------------------------|--------------|------------------------------------------------------|--------------|
-| 3.072 MHz(64 × f S )   | 85 ms        | 175 ms                                               | 260 ms       |
-| 11.2896MHz(256×f S )   | 23 ms        | 175 ms                                               | 198 ms       |
-| 12.288 MHz(256 × f S ) | 21 ms        | 175 ms                                               | 196 ms       |
-| 18.432 MHz(384 × f S ) | 16 ms        | 175 ms                                               | 191 ms       |
-| 24.576 MHz(512 × f S ) | 11 ms        | 175 ms                                               | 186 ms       |
+| MCLKIInput Frequency | Init. Time | MaximumProgram/ Parameter/Register BootTime(I 2 C) | Total Time |
+| - | - | - | - |
+| 3.072 MHz(64 × f S ) | 85 ms | 175 ms | 260 ms |
+| 11.2896MHz(256×f S ) | 23 ms | 175 ms | 198 ms |
+| 12.288 MHz(256 × f S ) | 21 ms | 175 ms | 196 ms |
+| 18.432 MHz(384 × f S ) | 16 ms | 175 ms | 191 ms |
+| 24.576 MHz(512 × f S ) | 11 ms | 175 ms | 186 ms |
 
 The PLL start-up time lasts for 2 18 cycles of the clock on the MCLKI pin. This time ranges from 10.7 ms for a 24.576 MHz (512 × fS) input clock to 85.3 ms for a 3.072 MHz (64 × fS) input clock and is measured from the rising edge of RESET. Following the PLL startup, the duration of the ADAU1401A boot cycle is about 42 μs for a fS of 48 kHz. The user should avoid writing to or reading from the ADAU1401A during this start-up time. For an MCLKI input signal of 12.288 MHz, the full initialization sequence (PLL startup plus boot cycle) is approximately 21 ms. As the device comes out of a reset, the clock mode is immediately set by the PLL\_MODE0 and PLL\_MODE1 pins. The reset is synchronized to the falling edge of the internal clock.
 
@@ -678,12 +678,12 @@ The MCLKI input of the ADAU1401A feeds a PLL, which generates the 50 MIPS SigmaD
 
 ## Table 13. PLL Modes
 
-| MCLKI Input Frequency   |   PLL_MODE0 |   PLL_MODE1 |
-|-------------------------|-------------|-------------|
-| 64 × f S                |           0 |           0 |
-| 256 × f S               |           0 |           1 |
-| 384 × f S               |           1 |           0 |
-| 512 × f S               |           1 |           1 |
+| MCLKI Input Frequency | PLL_MODE0 | PLL_MODE1 |
+| - | - | - |
+| 64 × f S | 0 | 0 |
+| 256 × f S | 0 | 1 |
+| 384 × f S | 1 | 0 |
+| 512 × f S | 1 | 1 |
 
 The clock mode should not be changed without also resetting the ADAU1401A. If the mode is changed during operation, a click or pop may result in the output signals. The state of the PLL\_MODEx pins should be changed while RESET is held low.
 
@@ -735,11 +735,11 @@ Table 14 lists the external and total resistor values for common signal input le
 
 Table 14. ADC Input Resistor Values
 
-|   Full-Scale RMSInput Voltage (V) |   ADC_RES Value (kΩ) |   ADC0/ADC1 Resistor Value (kΩ) |   Total ADC0/ADC1 Input Resistance (External + Internal) (kΩ) |
-|-----------------------------------|----------------------|---------------------------------|---------------------------------------------------------------|
-|                               0.9 |                   18 |                               7 |                                                             9 |
-|                               1   |                   18 |                               8 |                                                            10 |
-|                               2   |                   18 |                              18 |                                                            20 |
+| Full-Scale RMSInput Voltage (V) | ADC_RES Value (kΩ) | ADC0/ADC1 Resistor Value (kΩ) | Total ADC0/ADC1 Input Resistance (External + Internal) (kΩ) |
+| - | - | - | - |
+| 0.9 | 18 | 7 | 9 |
+| 1 | 18 | 8 | 10 |
+| 2 | 18 | 18 | 20 |
 
 Figure 17 shows a typical configuration of the ADC inputs for a 2.0 V rms input signal for a fS of 48 kHz. The 47 μF capacitors are used to ac-couple the signals so that the inputs are biased at 1.5 V .
 
@@ -777,13 +777,13 @@ All addresses can be accessed in a single-address mode or a burst mode. The firs
 
 Table 15. Control Port Pins and SELFBOOT Pin Functions
 
-| Pin            | I 2 CMode                           | SPIMode      | Self-Boot                                   |
-|----------------|-------------------------------------|--------------|---------------------------------------------|
-| SCL/CCLK       | SCL-input                           | CCLK-input   | SCL-output                                  |
-| SDA/COUT       | SDA-open-collector output and input | COUT-output  | SDA-open-collector output and input         |
-| ADDR1/CDATA/WB | ADDR1-input                         | CDATA-input  | WB-writeback trigger                        |
-| CLATCH/WP      | Unusedinput-tietogroundorIOVDD      | CLATCH-input | WP-EEPROMwriteprotect,open-collector output |
-| ADDR0          | ADDR0-input                         | ADDR0-input  | Unused input-tie to ground or IOVDD         |
+| Pin | I 2 CMode | SPIMode | Self-Boot |
+| - | - | - | - |
+| SCL/CCLK | SCL-input | CCLK-input | SCL-output |
+| SDA/COUT | SDA-open-collector output and input | COUT-output | SDA-open-collector output and input |
+| ADDR1/CDATA/WB | ADDR1-input | CDATA-input | WB-writeback trigger |
+| CLATCH/WP | Unusedinput-tietogroundorIOVDD | CLATCH-input | WP-EEPROMwriteprotect,open-collector output |
+| ADDR0 | ADDR0-input | ADDR0-input | Unused input-tie to ground or IOVDD |
 
 exceed the range of single-byte addressing. All subsequent bytes (starting with Byte 3) contain the data, such as control port data, program data, or parameter data. The number of bytes per word depends on the type of data that is being written. The exact formats for specific types of writes are shown in to . Table 22 Table 31
 
@@ -801,22 +801,22 @@ Both SDA and SCL should have 2.2 kΩ pull-up resistors on the lines connected t
 
 Table 16. ADAU1401A I 2 C Address Byte Format
 
-|   Bit 0 |   Bit 1 |   Bit 2 |   Bit 3 |   Bit 4 | Bit 5   | Bit 6   | Bit 7   |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-|       0 |       1 |       1 |       0 |       1 | ADDR1   | ADDR0   | R/W     |
+| Bit 0 | Bit 1 | Bit 2 | Bit 3 | Bit 4 | Bit 5 | Bit 6 | Bit 7 |
+| - | - | - | - | - | - | - | - |
+| 0 | 1 | 1 | 0 | 1 | ADDR1 | ADDR0 | R/W |
 
 ## Table 17. ADAU1401A I 2 C Addresses
 
-|   ADDR1 |   ADDR0 |   R/W | Slave Address   |
-|---------|---------|-------|-----------------|
-|       0 |       0 |     0 | 0x68            |
-|       0 |       0 |     1 | 0x69            |
-|       0 |       1 |     0 | 0x6A            |
-|       0 |       1 |     1 | 0x6B            |
-|       1 |       0 |     0 | 0x6C            |
-|       1 |       0 |     1 | 0x6D            |
-|       1 |       1 |     0 | 0x6E            |
-|       1 |       1 |     1 | 0x6F            |
+| ADDR1 | ADDR0 | R/W | Slave Address |
+| - | - | - | - |
+| 0 | 0 | 0 | 0x68 |
+| 0 | 0 | 1 | 0x69 |
+| 0 | 1 | 0 | 0x6A |
+| 0 | 1 | 1 | 0x6B |
+| 1 | 0 | 0 | 0x6C |
+| 1 | 0 | 1 | 0x6D |
+| 1 | 1 | 0 | 0x6E |
+| 1 | 1 | 1 | 0x6F |
 
 ## Addressing
 
@@ -868,9 +868,9 @@ Table 19. Generic Control Word Format
 
 ## Table 18. ADAU1401A SPI Address Byte Format
 
-|   Bit 0 |   Bit 1 |   Bit 2 |   Bit 3 |   Bit 4 |   Bit 5 | Bit 6   | Bit 7   |
-|---------|---------|---------|---------|---------|---------|---------|---------|
-|       0 |       0 |       0 |       0 |       0 |       0 | ADDR0   | R/W     |
+| Bit 0 | Bit 1 | Bit 2 | Bit 3 | Bit 4 | Bit 5 | Bit 6 | Bit 7 |
+| - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | 0 | 0 | ADDR0 | R/W |
 
 ## Subaddress
 
@@ -882,9 +882,9 @@ The number of data bytes varies according to the register or memory location bei
 
 A sample timing diagram of a single-write SPI operation to the parameter RAM is shown in Figure 26. A sample timing diagram of a single-read SPI operation is shown in Figure 27. In Figure 27, the COUT pin goes from three-state to being driven at the beginning of Byte 3. In this example, Byte 0 to Byte 2 contain the addresses and the R/W bit, and subsequent bytes carry the data.
 
-| Byte 0             | Byte 1             | Byte 2      | Byte 3   | Byte 4 1   |
-|--------------------|--------------------|-------------|----------|------------|
-| CHIP_ADR[6:0], R/W | 0000, SUBADR[11:8] | SUBADR[7:0] | Data     | Data       |
+| Byte 0 | Byte 1 | Byte 2 | Byte 3 | Byte 4 1 |
+| - | - | - | - | - |
+| CHIP_ADR[6:0], R/W | 0000, SUBADR[11:8] | SUBADR[7:0] | Data | Data |
 
 1 Continues to end of data.
 
@@ -930,38 +930,38 @@ The ADAU1401A writes to EEPROM Chip Address 0xA0. The LSBs of the addresses of s
 
 The maximum number of bytes that is written back from the ADAU1401A is 35 (eight 4-byte interface registers plus three bytes of EEPROM-addressing overhead). With SCL at 384 kHz, the writeback operation takes approximately 73 μs to complete after being triggered. Ensure that sufficient power is available to the system to allow enough time for a writeback to complete, especially if the WB signal is triggered from a decreasing power supply voltage.
 
-| Message ID   | Message Type                       | Following Bytes                                                                         |
-|--------------|------------------------------------|-----------------------------------------------------------------------------------------|
-| 0x00         | End                                | None                                                                                    |
-| 0x01         | Write                              | Two bytes indicating the message length followed by an appropriate number of data bytes |
-| 0x02         | Delay                              | Two bytes for delay                                                                     |
-| 0x03         | No operation executed              | None                                                                                    |
-| 0x04         | Set multiple writebacks            | None                                                                                    |
-| 0x05         | Set WBto be falling-edge sensitive | None                                                                                    |
-| 0x06         | End and wait for writeback         | None                                                                                    |
+| Message ID | Message Type | Following Bytes |
+| - | - | - |
+| 0x00 | End | None |
+| 0x01 | Write | Two bytes indicating the message length followed by an appropriate number of data bytes |
+| 0x02 | Delay | Two bytes for delay |
+| 0x03 | No operation executed | None |
+| 0x04 | Set multiple writebacks | None |
+| 0x05 | Set WBto be falling-edge sensitive | None |
+| 0x06 | End and wait for writeback | None |
 
-| 0x01                                            | 0x00                                            | 0x05                                            | 0x00                                            | 0x08                                            | 0x1C                                            | 0x00                                            | 0x40                                            |
-|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|-------------------------------------------------|
-| WRITE LENGTH                                    | WRITE LENGTH                                    | WRITE LENGTH                                    | DEVICE ADDRESS                                  | CORE CONTROL REGISTER ADDRESS                   | CORE CONTROL REGISTER ADDRESS                   | CORE CONTROL REGISTER DATA                      | CORE CONTROL REGISTER DATA                      |
-| 0x03                                            | 0x03                                            | 0x03                                            | 0x03                                            | 0x03                                            | 0x03                                            | 0x03                                            | 0x03                                            |
-| NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     |
-| 0x03                                            | 0x03                                            | 0x03                                            | 0x03                                            | 0x03                                            | 0x03                                            | 0x03                                            | 0x03                                            |
-| NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     | NO-OP BYTES                                     |
-| 0x03                                            | 0x03                                            | 0x01                                            | 0x00                                            | 0x23                                            | 0x00                                            | 0x08                                            | 0x00                                            |
-| NO-OP BYTES                                     | NO-OP BYTES                                     | WRITE                                           | LENGTH                                          | LENGTH                                          | DEVICE ADDRESS                                  | INTERFACE REGISTER ADDRESS                      | INTERFACE REGISTER ADDRESS                      |
-| 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            |
-| INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         |
-| 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            |
-| INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         |
-| 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            |
-| INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         |
-| 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            |
-| INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         | INTERFACE REGISTER DATA                         |
-| 0x01                                            | 0x01                                            | 0x61                                            | 0x00                                            | 0x04                                            | 0x00                                            | 0x00                                            | 0x00                                            |
-| WRITE LENGTH                                    | WRITE LENGTH                                    | WRITE LENGTH                                    | DEVICE ADDRESS                                  | PROGRAM RAM ADDRESS                             | PROGRAM RAM ADDRESS                             | PROGRAM RAM DATA                                | PROGRAM RAM DATA                                |
-| 0x00                                            | 0x00                                            | 0x01                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0xE8                                            | 0x01                                            |
-| PROGRAM RAM DATA                                | PROGRAM RAM DATA                                | PROGRAM RAM DATA                                | PROGRAM RAM DATA                                | PROGRAM RAM DATA                                | PROGRAM RAM DATA                                | PROGRAM RAM DATA                                | PROGRAM RAM DATA                                |
-| 0x00                                            | 0x00                                            | 0x00                                            | 0x00                                            | 0x01                                            | 0x00                                            | 0x08                                            | 0x00                                            |
+| 0x01 | 0x00 | 0x05 | 0x00 | 0x08 | 0x1C | 0x00 | 0x40 |
+| - | - | - | - | - | - | - | - |
+| WRITE LENGTH | WRITE LENGTH | WRITE LENGTH | DEVICE ADDRESS | CORE CONTROL REGISTER ADDRESS | CORE CONTROL REGISTER ADDRESS | CORE CONTROL REGISTER DATA | CORE CONTROL REGISTER DATA |
+| 0x03 | 0x03 | 0x03 | 0x03 | 0x03 | 0x03 | 0x03 | 0x03 |
+| NO-OP BYTES | NO-OP BYTES | NO-OP BYTES | NO-OP BYTES | NO-OP BYTES | NO-OP BYTES | NO-OP BYTES | NO-OP BYTES |
+| 0x03 | 0x03 | 0x03 | 0x03 | 0x03 | 0x03 | 0x03 | 0x03 |
+| NO-OP BYTES | NO-OP BYTES | NO-OP BYTES | NO-OP BYTES | NO-OP BYTES | NO-OP BYTES | NO-OP BYTES | NO-OP BYTES |
+| 0x03 | 0x03 | 0x01 | 0x00 | 0x23 | 0x00 | 0x08 | 0x00 |
+| NO-OP BYTES | NO-OP BYTES | WRITE | LENGTH | LENGTH | DEVICE ADDRESS | INTERFACE REGISTER ADDRESS | INTERFACE REGISTER ADDRESS |
+| 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 |
+| INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA |
+| 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 |
+| INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA |
+| 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 |
+| INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA |
+| 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 | 0x00 |
+| INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA | INTERFACE REGISTER DATA |
+| 0x01 | 0x01 | 0x61 | 0x00 | 0x04 | 0x00 | 0x00 | 0x00 |
+| WRITE LENGTH | WRITE LENGTH | WRITE LENGTH | DEVICE ADDRESS | PROGRAM RAM ADDRESS | PROGRAM RAM ADDRESS | PROGRAM RAM DATA | PROGRAM RAM DATA |
+| 0x00 | 0x00 | 0x01 | 0x00 | 0x00 | 0x00 | 0xE8 | 0x01 |
+| PROGRAM RAM DATA | PROGRAM RAM DATA | PROGRAM RAM DATA | PROGRAM RAM DATA | PROGRAM RAM DATA | PROGRAM RAM DATA | PROGRAM RAM DATA | PROGRAM RAM DATA |
+| 0x00 | 0x00 | 0x00 | 0x00 | 0x01 | 0x00 | 0x08 | 0x00 |
 | PROGRAM RAM DATA (CONTINUES FOR 332 MORE BYTES) | PROGRAM RAM DATA (CONTINUES FOR 332 MORE BYTES) | PROGRAM RAM DATA (CONTINUES FOR 332 MORE BYTES) | PROGRAM RAM DATA (CONTINUES FOR 332 MORE BYTES) | PROGRAM RAM DATA (CONTINUES FOR 332 MORE BYTES) | PROGRAM RAM DATA (CONTINUES FOR 332 MORE BYTES) | PROGRAM RAM DATA (CONTINUES FOR 332 MORE BYTES) | PROGRAM RAM DATA (CONTINUES FOR 332 MORE BYTES) |
 
 Figure 28. EEPROM Data Example
@@ -1014,10 +1014,10 @@ Figure 30. SigmaStudio Screen Shot
 
 Table 21. RAM Map and Read/Write Modes
 
-| Memory       | Size      | Address Range                   | Read   | Write   | Write Modes                    |
-|--------------|-----------|---------------------------------|--------|---------|--------------------------------|
-| ParameterRAM | 1024 × 32 | 0 to 1023 (0x0000 to 0x03FF)    | Yes    | Yes     | Direct write, 1 safeload write |
-| ProgramRAM   | 1024 × 40 | 1024 to 2047 (0x0400 to 0x07FF) | Yes    | Yes     | Direct write 1                 |
+| Memory | Size | Address Range | Read | Write | Write Modes |
+| - | - | - | - | - | - |
+| ParameterRAM | 1024 × 32 | 0 to 1023 (0x0000 to 0x03FF) | Yes | Yes | Direct write, 1 safeload write |
+| ProgramRAM | 1024 × 40 | 1024 to 2047 (0x0400 to 0x07FF) | Yes | Yes | Direct write 1 |
 
 1 Internal registers should be cleared first to prevent clicks and pops.
 
@@ -1053,8 +1053,8 @@ The read/write formats of the control port are designed to be byte oriented. Thi
 
 The total number of bytes for a single-location write command can vary from four bytes (for a control register write) to eight bytes (for a program RAM write). Burst mode can be used to fill contiguous register or RAM locations. A burst mode write begins by writing the address and data of the first RAM or register location to be written. Rather than ending the control port transaction (by issuing a stop command in I 2 C mode or by bringing the CLATCH signal high in SPI mode after the data-word), as would be done in a single-address write, the next data-word can be immediately written without specifying its address. The ADAU1401A control port auto-increments the address of each write, even across the boundaries of different RAMs and registers. Table 23 and Table 25 show examples of burst mode writes.
 
-| ADAU1401A   |
-|-------------|
+| ADAU1401A |
+| - |
 
 ## Table 22. Parameter RAM Read/Write Format (Single Address)
 
@@ -1220,8 +1220,8 @@ Byte 3
 
 Data[7:0]
 
-| Byte 0             | Byte 1                       | Byte 2                | Byte 3                 | Byte 4                          |
-|--------------------|------------------------------|-----------------------|------------------------|---------------------------------|
+| Byte 0 | Byte 1 | Byte 2 | Byte 3 | Byte 4 |
+| - | - | - | - | - |
 | CHIP_ADR[6:0], W/R | 0000, DATA_CAPTURE_ADR[11:8] | DATA_CAPTURE_ADR[7:0] | 000, PROGCOUNT[10:6] 1 | PROGCOUNT[5:0], 1 REGSEL[1:0] 2 |
 
 ## Table 29. Data Capture (Control Port Readback) Register Read Format
@@ -1284,27 +1284,27 @@ Blank cells within Table 32 indicate that control bits do not exist in the corre
 
 Table 32. Register Map
 
-| No.   | No.   | No.   | No.   | No.   | No.   |
-|-------|-------|-------|-------|-------|-------|
+| No. | No. | No. | No. | No. | No. |
+| - | - | - | - | - | - |
 
 ## ADAU1401A
 
-|                  |                  |             |                                              | MSB       | MSB       | MSB      | MSB       | MSB   | MSB   | MSB        | MSB        | MSB                 | MSB                | MSB                   | MSB        | MSB        | MSB         | MSB   |
-|------------------|------------------|-------------|----------------------------------------------|-----------|-----------|----------|-----------|-------|-------|------------|------------|---------------------|--------------------|-----------------------|------------|------------|-------------|-------|
-| Register Address | Register Address | No. of Byte |                                              | D31 D30   | D29       | D28      | D27 D26   | D25   | D24   | D39 D23    | D38 D22 D6 | D37 D21 D5          | D36 D35 D20 D19 D4 | D34 D18               | D33 D17    | D32 D16    | Default     |       |
-| Hex              | Dec              | s           | Name                                         | D15 D14   | D13       | D12      | D11 D10   | D9    | D8    | D7         |            |                     | D3                 | D2                    | D1         | D0         |             |       |
-| 0x081C           | 2076             | 2           | DSP core control                             | RSVD RSVD | GD1       | GD0      | RSVD RSVD | RSVD  | AACW  | GPCW       | IFCW IST   | ADM                 | DAM                | CR                    | SR1        | SR0        | 0x0000      |       |
-| 0x081D           | 2077             | 1           | Reserved                                     |           |           |          |           |       |       | RSVD       | RSVD       | RSVD                | RSVD               | RSVD                  | RSVD RSVD  | RSVD       | 0x00        |       |
-| 0x081E           | 2078             | 2           | Serial output control                        | 0         | OLRP      | OBP      | M/S OBF1  | OBF0  | OLF1  | OLF0       | FST        | TDM MSB2            | MSB1               | MSB0                  | OWL1       | OWL0       | 0x0000      |       |
-| 0x081F           | 2079             | 1           | Serial input control                         |           |           |          |           |       |       | 0          | 0          | 0                   | ILP IBP            | M2                    | M1         | M0         | 0x00        |       |
-| 0x0820           | 2080             | 3           | MPPin Config. 0[23:16] MPPin Config. 0[15:0] | MP33 MP32 |           | MP31MP30 | MP23 MP22 | MP21  | MP20  | MP53 MP13  | MP52 MP12  | MP51 MP50 MP11 MP10 | MP43 MP03          | MP42 MP02             | MP41 MP01  | MP40 MP00  | 0x00 0x0000 |       |
-| 0x0821           | 2081             | 3           | MPPin Config. 1[23:16] MPPin Config. 1[15:0] | MP93 MP92 |           | MP91MP90 | MP83 MP82 | MP81  | MP80  | MP113 MP73 | MP112 MP72 | MP111 MP71 MP70     | MP110              | MP103 MP102 MP63 MP62 | MP101 MP61 | MP100 MP60 | 0x00 0x0000 |       |
-| 0x0822           | 2082             | 2           | Auxiliary ADC and power control              | RSVD RSVD | RSVD      | RSVD     | RSVD RSVD | FIL1  | FIL0  | AAPD       | VBPD       | VRPD                | RSVD               | D0PD                  | D1PD D2PD  | D3PD       | 0x0000      |       |
-| 0x0823           | 2083             | 2           | Reserved                                     | RSVD RSVD | RSVD      | RSVD     | RSVD RSVD | RSVD  | RSVD  | RSVD       | RSVD       | RSVD                | RSVD               | RSVD RSVD             | RSVD       | RSVD       | 0x0000      |       |
-| 0x0824           | 2084 2           |             | Auxiliary ADC enable                         | AAEN RSVD | RSVD      | RSVD     | RSVD RSVD | RSVD  | RSVD  | RSVD       | RSVD       | RSVD                | RSVD               | RSVD RSVD             | RSVD       | RSVD       | 0x0000      |       |
-| 0x0825           | 2085 2           |             | Reserved                                     | RSVD RSVD | RSVD      | RSVD     | RSVD RSVD | RSVD  | RSVD  | RSVD       | RSVD       | RSVD                | RSVD               | RSVD RSVD             | RSVD       | RSVD       | 0x0000      |       |
-| 0x0826           | 2086 2           |             | Oscillator power-down                        | RSVD RSVD | RSVD      | RSVD     | RSVD RSVD | RSVD  | RSVD  | RSVD       | RSVD       | RSVD                | RSVD               | RSVD OPD              | RSVD       | RSVD       | 0x0000      |       |
-| 0x0827           | 2087 2           |             | DAC setup                                    | RSVD RSVD | RSVD RSVD | RSVD     | RSVD      | RSVD  | RSVD  | RSVD       | RSVD       | RSVD                | RSVD               | RSVD                  | RSVD DS1   | DS0        | 0x0000      |       |
+|  |  |  |  | MSB | MSB | MSB | MSB | MSB | MSB | MSB | MSB | MSB | MSB | MSB | MSB | MSB | MSB | MSB |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| Register Address | Register Address | No. of Byte |  | D31 D30 | D29 | D28 | D27 D26 | D25 | D24 | D39 D23 | D38 D22 D6 | D37 D21 D5 | D36 D35 D20 D19 D4 | D34 D18 | D33 D17 | D32 D16 | Default |  |
+| Hex | Dec | s | Name | D15 D14 | D13 | D12 | D11 D10 | D9 | D8 | D7 |  |  | D3 | D2 | D1 | D0 |  |  |
+| 0x081C | 2076 | 2 | DSP core control | RSVD RSVD | GD1 | GD0 | RSVD RSVD | RSVD | AACW | GPCW | IFCW IST | ADM | DAM | CR | SR1 | SR0 | 0x0000 |  |
+| 0x081D | 2077 | 1 | Reserved |  |  |  |  |  |  | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD RSVD | RSVD | 0x00 |  |
+| 0x081E | 2078 | 2 | Serial output control | 0 | OLRP | OBP | M/S OBF1 | OBF0 | OLF1 | OLF0 | FST | TDM MSB2 | MSB1 | MSB0 | OWL1 | OWL0 | 0x0000 |  |
+| 0x081F | 2079 | 1 | Serial input control |  |  |  |  |  |  | 0 | 0 | 0 | ILP IBP | M2 | M1 | M0 | 0x00 |  |
+| 0x0820 | 2080 | 3 | MPPin Config. 0[23:16] MPPin Config. 0[15:0] | MP33 MP32 |  | MP31MP30 | MP23 MP22 | MP21 | MP20 | MP53 MP13 | MP52 MP12 | MP51 MP50 MP11 MP10 | MP43 MP03 | MP42 MP02 | MP41 MP01 | MP40 MP00 | 0x00 0x0000 |  |
+| 0x0821 | 2081 | 3 | MPPin Config. 1[23:16] MPPin Config. 1[15:0] | MP93 MP92 |  | MP91MP90 | MP83 MP82 | MP81 | MP80 | MP113 MP73 | MP112 MP72 | MP111 MP71 MP70 | MP110 | MP103 MP102 MP63 MP62 | MP101 MP61 | MP100 MP60 | 0x00 0x0000 |  |
+| 0x0822 | 2082 | 2 | Auxiliary ADC and power control | RSVD RSVD | RSVD | RSVD | RSVD RSVD | FIL1 | FIL0 | AAPD | VBPD | VRPD | RSVD | D0PD | D1PD D2PD | D3PD | 0x0000 |  |
+| 0x0823 | 2083 | 2 | Reserved | RSVD RSVD | RSVD | RSVD | RSVD RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD RSVD | RSVD | RSVD | 0x0000 |  |
+| 0x0824 | 2084 2 |  | Auxiliary ADC enable | AAEN RSVD | RSVD | RSVD | RSVD RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD RSVD | RSVD | RSVD | 0x0000 |  |
+| 0x0825 | 2085 2 |  | Reserved | RSVD RSVD | RSVD | RSVD | RSVD RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD RSVD | RSVD | RSVD | 0x0000 |  |
+| 0x0826 | 2086 2 |  | Oscillator power-down | RSVD RSVD | RSVD | RSVD | RSVD RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD OPD | RSVD | RSVD | 0x0000 |  |
+| 0x0827 | 2087 2 |  | DAC setup | RSVD RSVD | RSVD RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD DS1 | DS0 | 0x0000 |  |
 
 ## CONTROL REGISTER DETAILS
 
@@ -1322,15 +1322,15 @@ An edge, which can be set to be either rising or falling, triggers the ADAU1401A
 
 The user can write directly to the interface registers after the interface registers control port write mode bit (IFCW) in the DSP core control register has been set. In this mode, the data in the registers is written from the control port, not from the DSP core.
 
-| D31 D15   | D30 D14   | D29 D13   | D28 D12   | D27 D11   | D26 D10   | D25 D9   | D24 D8   | D23 D7   | D22 D6   | D21 D5   | D20 D4   | D19 D3   | D18 D2   | D17 D1   | D16 D0   | Default   |
-|-----------|-----------|-----------|-----------|-----------|-----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|----------|-----------|
-| 0         | 0         | 0         | 0         | IF27      | IF26      | IF25     | IF24     | IF23     | IF22     | IF21     | IF20     | IF19     | IF18     | IF17     | IF16     | 0x0000    |
-| IF15      | IF14      | IF13      | IF12      | IF11      | IF10      | IF09     | IF08     | IF07     | IF06     | IF05     | IF04     | IF03     | IF02     | IF01     | IF00     | 0x0000    |
+| D31 D15 | D30 D14 | D29 D13 | D28 D12 | D27 D11 | D26 D10 | D25 D9 | D24 D8 | D23 D7 | D22 D6 | D21 D5 | D20 D4 | D19 D3 | D18 D2 | D17 D1 | D16 D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | IF27 | IF26 | IF25 | IF24 | IF23 | IF22 | IF21 | IF20 | IF19 | IF18 | IF17 | IF16 | 0x0000 |
+| IF15 | IF14 | IF13 | IF12 | IF11 | IF10 | IF09 | IF08 | IF07 | IF06 | IF05 | IF04 | IF03 | IF02 | IF01 | IF00 | 0x0000 |
 
-| Table 34. Interface Registers Bit Descriptions   | Table 34. Interface Registers Bit Descriptions   |
-|--------------------------------------------------|--------------------------------------------------|
-| BitName                                          | Description                                      |
-| IF[27:0]                                         | Interface register 28-bit parameter              |
+| Table 34. Interface Registers Bit Descriptions | Table 34. Interface Registers Bit Descriptions |
+| - | - |
+| BitName | Description |
+| IF[27:0] | Interface register 28-bit parameter |
 
 ## ADDRESS 2056 (0x0808)-GPIO PIN SETTING REGISTER
 
@@ -1338,15 +1338,15 @@ This register allows the user to set the GPIO pins through the control port. Hig
 
 ## Table 35. GPIO Pin Setting Register Bit Map
 
-|   D15 |   D14 |   D13 |   D12 | D11   | D10   | D9   | D8   | D7   | D6   | D5   | D4   | D3   | D2   | D1   | D0   | Default   |
-|-------|-------|-------|-------|-------|-------|------|------|------|------|------|------|------|------|------|------|-----------|
-|     0 |     0 |     0 |     0 | MP11  | MP10  | MP09 | MP08 | MP07 | MP06 | MP05 | MP04 | MP03 | MP02 | MP01 | MP00 | 0x0000    |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | MP11 | MP10 | MP09 | MP08 | MP07 | MP06 | MP05 | MP04 | MP03 | MP02 | MP01 | MP00 | 0x0000 |
 
 ## Table 36. GPIO Pin Setting Register Bit Descriptions
 
-| BitName   | Description                                                                        |
-|-----------|------------------------------------------------------------------------------------|
-| MP[11:0]  | Setting of the corresponding multipurpose pin when controlled through SPI or I 2 C |
+| BitName | Description |
+| - | - |
+| MP[11:0] | Setting of the corresponding multipurpose pin when controlled through SPI or I 2 C |
 
 ## ADAU1401A
 
@@ -1360,15 +1360,15 @@ These registers hold the data generated by the 4-channel auxiliary ADC. The ADCs
 
 Table 37. Auxiliary ADC Data Registers Bit Map
 
-|   D15 |   D14 |   D13 |   D12 | D11   | D10   | D9   | D8   | D7   | D6   | D5   | D4   | D3   | D2   | D1   | D0   | Default   |
-|-------|-------|-------|-------|-------|-------|------|------|------|------|------|------|------|------|------|------|-----------|
-|     0 |     0 |     0 |     0 | AA11  | AA10  | AA09 | AA08 | AA07 | AA06 | AA05 | AA04 | AA03 | AA02 | AA01 | AA00 | 0x0000    |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | AA11 | AA10 | AA09 | AA08 | AA07 | AA06 | AA05 | AA04 | AA03 | AA02 | AA01 | AA00 | 0x0000 |
 
 Table 38. Auxiliary ADC Data Registers Bit Descriptions
 
-| BitName   | Description                          |
-|-----------|--------------------------------------|
-| AA[11:0]  | Auxiliary ADC output data, MSB first |
+| BitName | Description |
+| - | - |
+| AA[11:0] | Auxiliary ADC output data, MSB first |
 
 of 0 to 1.0. This data-word is mapped to the 5.23 format parameter word with the four MSBs and 12 LSBs set to 0. A full-scale code of 255 results in a value of 1.0. These registers can be written to directly if the auxiliary ADC data registers control port write mode bit (AACW) is set in the DSP core control register.
 
@@ -1390,39 +1390,39 @@ The safeload logic automatically sends data to be loaded into RAM from only thos
 
 Table 39. Safeload Address and Data Register Mapping
 
-| Safeload Register   |   Safeload Address Register |   Safeload Data Register |
-|---------------------|-----------------------------|--------------------------|
-| Safeload Data 0     |                        2069 |                     2064 |
-| Safeload Data 1     |                        2070 |                     2065 |
-| Safeload Data 2     |                        2071 |                     2066 |
-| Safeload Data 3     |                        2072 |                     2067 |
-| Safeload Data 4     |                        2073 |                     2068 |
+| Safeload Register | Safeload Address Register | Safeload Data Register |
+| - | - | - |
+| Safeload Data 0 | 2069 | 2064 |
+| Safeload Data 1 | 2070 | 2065 |
+| Safeload Data 2 | 2071 | 2066 |
+| Safeload Data 3 | 2072 | 2067 |
+| Safeload Data 4 | 2073 | 2068 |
 
-| D31 D15   | D30 D14   | D29 D13   | D28 D12   | D27 D11   | D26 D10   | D25 D9   | D24 D8   | D39 D23 D7   | D38 D22 D6   | D37 D21 D5   | D36 D20 D4   | D35 D19 D3   | D34 D18 D2   | D33 D17 D1   | D32 D16 D0   | Default   |
-|-----------|-----------|-----------|-----------|-----------|-----------|----------|----------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|--------------|-----------|
-|           |           |           |           |           | D26 D10   | D25 D9   | D24 D8   | SD39         | SD38         | SD37         | SD36         | SD35         | SD34         | SD33         | SD32         | 0x00      |
-| SD31      | SD30      | SD29      | SD28      | SD27      | SD26      | SD25     | SD24     | SD23         | SD22         | SD21         | SD20         | SD19         | SD18         | SD17         | SD16         | 0x0000    |
-| SD15      | SD14      | SD13      | SD12      | SD11      | SD10      | SD09     | SD08     | SD07         | SD06         | SD05         | SD04         | SD03         | SD02         | SD01         | SD00         | 0x0000    |
+| D31 D15 | D30 D14 | D29 D13 | D28 D12 | D27 D11 | D26 D10 | D25 D9 | D24 D8 | D39 D23 D7 | D38 D22 D6 | D37 D21 D5 | D36 D20 D4 | D35 D19 D3 | D34 D18 D2 | D33 D17 D1 | D32 D16 D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+|  |  |  |  |  | D26 D10 | D25 D9 | D24 D8 | SD39 | SD38 | SD37 | SD36 | SD35 | SD34 | SD33 | SD32 | 0x00 |
+| SD31 | SD30 | SD29 | SD28 | SD27 | SD26 | SD25 | SD24 | SD23 | SD22 | SD21 | SD20 | SD19 | SD18 | SD17 | SD16 | 0x0000 |
+| SD15 | SD14 | SD13 | SD12 | SD11 | SD10 | SD09 | SD08 | SD07 | SD06 | SD05 | SD04 | SD03 | SD02 | SD01 | SD00 | 0x0000 |
 
 Table 41. Safeload Data Registers Bit Descriptions
 
-| BitName   | Description                                                                                           |
-|-----------|-------------------------------------------------------------------------------------------------------|
-| SD[39:0]  | Safeload data. Data (program, parameters, register contents) to be loaded into the RAMs or registers. |
+| BitName | Description |
+| - | - |
+| SD[39:0] | Safeload data. Data (program, parameters, register contents) to be loaded into the RAMs or registers. |
 
 ## ADDRESS 2069 TO ADDRESS 2073 (0x0815 TO 0x0819)-SAFELOAD ADDRESS REGISTERS
 
 Table 42. Safeload Address Registers Bit Map
 
-|   D15 |   D14 |   D13 |   D12 | D11   | D10   | D9   | D8   | D7   | D6   | D5   | D4   | D3   | D2   | D1   | D0   | Default   |
-|-------|-------|-------|-------|-------|-------|------|------|------|------|------|------|------|------|------|------|-----------|
-|     0 |     0 |     0 |     0 | SA11  | SA10  | SA09 | SA08 | SA07 | SA06 | SA05 | SA04 | SA03 | SA02 | SA01 | SA00 | 0x0000    |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | SA11 | SA10 | SA09 | SA08 | SA07 | SA06 | SA05 | SA04 | SA03 | SA02 | SA01 | SA00 | 0x0000 |
 
 ## Table 43. Safeload Address Registers Bit Descriptions
 
-| BitName   | Description                                                                            |
-|-----------|----------------------------------------------------------------------------------------|
-| SA[11:0]  | Safeload address. Address of the data that is to be loaded into the RAMs or registers. |
+| BitName | Description |
+| - | - |
+| SA[11:0] | Safeload address. Address of the data that is to be loaded into the RAMs or registers. |
 
 ## ADAU1401A
 
@@ -1434,21 +1434,21 @@ For each of the data capture registers, a capture count and a register select mu
 
 ## Table 44. Data Capture Registers Bit Map
 
-|   D15 |   D14 |   D13 |   D12 | D11   | D10   | D9   | D8   | D7   | D6   | D5   | D4   | D3   | D2   | D1   | D0   | Default   |
-|-------|-------|-------|-------|-------|-------|------|------|------|------|------|------|------|------|------|------|-----------|
-|     0 |     0 |     0 |     0 | PC09  | PC08  | PC07 | PC06 | PC05 | PC04 | PC03 | PC02 | PC01 | PC00 | RS01 | RS00 | 0x0000    |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | PC09 | PC08 | PC07 | PC06 | PC05 | PC04 | PC03 | PC02 | PC01 | PC00 | RS01 | RS00 | 0x0000 |
 
 ## Table 45. Data Capture Registers Bit Descriptions
 
-| BitName   | Description                                                      | Description                                                      |
-|-----------|------------------------------------------------------------------|------------------------------------------------------------------|
-| PC[9:0]   | 10-bit program counter address                                   | 10-bit program counter address                                   |
-| RS[1:0]   | Select the register to be transferred to the data capture output | Select the register to be transferred to the data capture output |
-|           | Settings                                                         | Function                                                         |
-|           | 00                                                               | Select the Multiplier X input (MULT_X_INPUT) register            |
-|           | 01                                                               | Select the MultiplierY input (MULT_Y_INPUT) register             |
-|           | 10                                                               | Select the multiplier-accumulator output (MAC_OUT) register      |
-|           | 11                                                               | Select the accumulator feedback (ACCUM_FBACK) register           |
+| BitName | Description | Description |
+| - | - | - |
+| PC[9:0] | 10-bit program counter address | 10-bit program counter address |
+| RS[1:0] | Select the register to be transferred to the data capture output | Select the register to be transferred to the data capture output |
+|  | Settings | Function |
+|  | 00 | Select the Multiplier X input (MULT_X_INPUT) register |
+|  | 01 | Select the MultiplierY input (MULT_Y_INPUT) register |
+|  | 10 | Select the multiplier-accumulator output (MAC_OUT) register |
+|  | 11 | Select the accumulator feedback (ACCUM_FBACK) register |
 
 The captured data is in 5.19, twos complement data format, which comes from the internal 5.23 data-word with the four LSBs truncated.
 
@@ -1458,87 +1458,87 @@ The data that must be written to set up the data capture is a concatenation of t
 
 Table 46. DSP Core Control Register Bit Map
 
-| D15   | D14   | D13   | D12   | D11   | D10   | D9   | D8   | D7   | D6   | D5   | D4   | D3   | D2   | D1   | D0   | Default   |
-|-------|-------|-------|-------|-------|-------|------|------|------|------|------|------|------|------|------|------|-----------|
-| RSVD  | RSVD  | GD1   | GD0   | RSVD  | RSVD  | RSVD | AACW | GPCW | IFCW | IST  | ADM  | DAM  | CR   | SR1  | SR0  | 0x0000    |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| RSVD | RSVD | GD1 | GD0 | RSVD | RSVD | RSVD | AACW | GPCW | IFCW | IST | ADM | DAM | CR | SR1 | SR0 | 0x0000 |
 
 ## Table 47. DSP Core Control Register Bit Descriptions
 
-| BitName   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-|-----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GD[1:0]   | GPIOdebouncecontrol. Sets debounce time of multipurpose pins that are set as GPIO inputs.                                                                                                                                                                                                                                                                                                                                                                                                                                              | GPIOdebouncecontrol. Sets debounce time of multipurpose pins that are set as GPIO inputs.                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| GD[1:0]   | Settings                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | Time (ms)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-| GD[1:0]   | 00                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | 20                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| GD[1:0]   | 01                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | 40                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| GD[1:0]   | 10                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | 10                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| GD[1:0]   | 11                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | 5                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| AACW      | Auxiliary ADC data registers control port write mode. Setting this bit allows data to be written directly to the auxiliary ADC data registers (Address 2057 to Address 2060) from the control port.When this bit is set, the auxiliary ADC data registers ignore the settings on the multipurpose pins.                                                                                                                                                                                                                                | Auxiliary ADC data registers control port write mode. Setting this bit allows data to be written directly to the auxiliary ADC data registers (Address 2057 to Address 2060) from the control port.When this bit is set, the auxiliary ADC data registers ignore the settings on the multipurpose pins.                                                                                                                                                                                                                                |
-| GPCW      | GPIO pin setting register control port write mode.Whenthisbit is set, the GPIO pin setting register (Address 2056) can bewritten to directly from the control port and this register ignores the input settings onthemultipurpose pins.                                                                                                                                                                                                                                                                                                | GPIO pin setting register control port write mode.Whenthisbit is set, the GPIO pin setting register (Address 2056) can bewritten to directly from the control port and this register ignores the input settings onthemultipurpose pins.                                                                                                                                                                                                                                                                                                |
-| IFCW      | Interface registers control port write mode.When this bit is set, data can be written directly to the interface registers (Address 2048 to Address 2055) from the control port. In this state, the interface registers are not written from the SigmaDSP program.                                                                                                                                                                                                                                                                      | Interface registers control port write mode.When this bit is set, data can be written directly to the interface registers (Address 2048 to Address 2055) from the control port. In this state, the interface registers are not written from the SigmaDSP program.                                                                                                                                                                                                                                                                      |
-| IST       | Initiate safeload transfer. Setting this bit to 1 initiates a safeload transfer to the parameter RAM.This bit is automatically cleared when the operation is complete. There are five safeload register pairs (address/data); only those registers that have been written since the last safeload event are transferred to the parameter RAM.                                                                                                                                                                                          | Initiate safeload transfer. Setting this bit to 1 initiates a safeload transfer to the parameter RAM.This bit is automatically cleared when the operation is complete. There are five safeload register pairs (address/data); only those registers that have been written since the last safeload event are transferred to the parameter RAM.                                                                                                                                                                                          |
-| ADM       | Mute ADCs. This bit mutes the output of the ADCs. The bit defaults to 0 and is active low; therefore, it must be set to 1 to transmit audio signals from the ADCs.                                                                                                                                                                                                                                                                                                                                                                     | Mute ADCs. This bit mutes the output of the ADCs. The bit defaults to 0 and is active low; therefore, it must be set to 1 to transmit audio signals from the ADCs.                                                                                                                                                                                                                                                                                                                                                                     |
-| DAM       | Mute DACs. This bit mutes the output of the DACs. The bit defaults to 0 and is active low; therefore, it must be set to 1 to transmit audio signals from the DACs.                                                                                                                                                                                                                                                                                                                                                                     | Mute DACs. This bit mutes the output of the DACs. The bit defaults to 0 and is active low; therefore, it must be set to 1 to transmit audio signals from the DACs.                                                                                                                                                                                                                                                                                                                                                                     |
-| CR        | Clear internal registers to 0. This bit defaults to 0 and is active low. It must be set to 1 for a signal to pass through the SigmaDSP core.                                                                                                                                                                                                                                                                                                                                                                                           | Clear internal registers to 0. This bit defaults to 0 and is active low. It must be set to 1 for a signal to pass through the SigmaDSP core.                                                                                                                                                                                                                                                                                                                                                                                           |
-| SR[1:0]   | Sample rate. These bits set the number of DSP instructions for every sample and the sample rate at which the ADAU1401A operates. At the default setting of 1×, there are 1024 instructions per audio sample. This setting should be used with sample rates such as 48 kHz and 44.1 kHz. At the 2× setting, the number of instructions per frame is halved to 512 and the ADCs and DACs nominally run at a 96 kHz sample rate. At the 4× setting, there are 256 instructions per cycle and the converters run at a 192 kHz sample rate. | Sample rate. These bits set the number of DSP instructions for every sample and the sample rate at which the ADAU1401A operates. At the default setting of 1×, there are 1024 instructions per audio sample. This setting should be used with sample rates such as 48 kHz and 44.1 kHz. At the 2× setting, the number of instructions per frame is halved to 512 and the ADCs and DACs nominally run at a 96 kHz sample rate. At the 4× setting, there are 256 instructions per cycle and the converters run at a 192 kHz sample rate. |
-| SR[1:0]   | Settings                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               | Function                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| SR[1:0]   | 00                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | 1× (1024 instructions)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-| SR[1:0]   | 01                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     | 2× (512 instructions)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| SR[1:0]   |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        | Reserved                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| SR[1:0]   | 11                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        |
+| BitName | Description | Description |
+| - | - | - |
+| GD[1:0] | GPIOdebouncecontrol. Sets debounce time of multipurpose pins that are set as GPIO inputs. | GPIOdebouncecontrol. Sets debounce time of multipurpose pins that are set as GPIO inputs. |
+| GD[1:0] | Settings | Time (ms) |
+| GD[1:0] | 00 | 20 |
+| GD[1:0] | 01 | 40 |
+| GD[1:0] | 10 | 10 |
+| GD[1:0] | 11 | 5 |
+| AACW | Auxiliary ADC data registers control port write mode. Setting this bit allows data to be written directly to the auxiliary ADC data registers (Address 2057 to Address 2060) from the control port.When this bit is set, the auxiliary ADC data registers ignore the settings on the multipurpose pins. | Auxiliary ADC data registers control port write mode. Setting this bit allows data to be written directly to the auxiliary ADC data registers (Address 2057 to Address 2060) from the control port.When this bit is set, the auxiliary ADC data registers ignore the settings on the multipurpose pins. |
+| GPCW | GPIO pin setting register control port write mode.Whenthisbit is set, the GPIO pin setting register (Address 2056) can bewritten to directly from the control port and this register ignores the input settings onthemultipurpose pins. | GPIO pin setting register control port write mode.Whenthisbit is set, the GPIO pin setting register (Address 2056) can bewritten to directly from the control port and this register ignores the input settings onthemultipurpose pins. |
+| IFCW | Interface registers control port write mode.When this bit is set, data can be written directly to the interface registers (Address 2048 to Address 2055) from the control port. In this state, the interface registers are not written from the SigmaDSP program. | Interface registers control port write mode.When this bit is set, data can be written directly to the interface registers (Address 2048 to Address 2055) from the control port. In this state, the interface registers are not written from the SigmaDSP program. |
+| IST | Initiate safeload transfer. Setting this bit to 1 initiates a safeload transfer to the parameter RAM.This bit is automatically cleared when the operation is complete. There are five safeload register pairs (address/data); only those registers that have been written since the last safeload event are transferred to the parameter RAM. | Initiate safeload transfer. Setting this bit to 1 initiates a safeload transfer to the parameter RAM.This bit is automatically cleared when the operation is complete. There are five safeload register pairs (address/data); only those registers that have been written since the last safeload event are transferred to the parameter RAM. |
+| ADM | Mute ADCs. This bit mutes the output of the ADCs. The bit defaults to 0 and is active low; therefore, it must be set to 1 to transmit audio signals from the ADCs. | Mute ADCs. This bit mutes the output of the ADCs. The bit defaults to 0 and is active low; therefore, it must be set to 1 to transmit audio signals from the ADCs. |
+| DAM | Mute DACs. This bit mutes the output of the DACs. The bit defaults to 0 and is active low; therefore, it must be set to 1 to transmit audio signals from the DACs. | Mute DACs. This bit mutes the output of the DACs. The bit defaults to 0 and is active low; therefore, it must be set to 1 to transmit audio signals from the DACs. |
+| CR | Clear internal registers to 0. This bit defaults to 0 and is active low. It must be set to 1 for a signal to pass through the SigmaDSP core. | Clear internal registers to 0. This bit defaults to 0 and is active low. It must be set to 1 for a signal to pass through the SigmaDSP core. |
+| SR[1:0] | Sample rate. These bits set the number of DSP instructions for every sample and the sample rate at which the ADAU1401A operates. At the default setting of 1×, there are 1024 instructions per audio sample. This setting should be used with sample rates such as 48 kHz and 44.1 kHz. At the 2× setting, the number of instructions per frame is halved to 512 and the ADCs and DACs nominally run at a 96 kHz sample rate. At the 4× setting, there are 256 instructions per cycle and the converters run at a 192 kHz sample rate. | Sample rate. These bits set the number of DSP instructions for every sample and the sample rate at which the ADAU1401A operates. At the default setting of 1×, there are 1024 instructions per audio sample. This setting should be used with sample rates such as 48 kHz and 44.1 kHz. At the 2× setting, the number of instructions per frame is halved to 512 and the ADCs and DACs nominally run at a 96 kHz sample rate. At the 4× setting, there are 256 instructions per cycle and the converters run at a 192 kHz sample rate. |
+| SR[1:0] | Settings | Function |
+| SR[1:0] | 00 | 1× (1024 instructions) |
+| SR[1:0] | 01 | 2× (512 instructions) |
+| SR[1:0] |  | Reserved |
+| SR[1:0] | 11 |  |
 
 ## ADDRESS 2078 (0x081E)-SERIAL OUTPUT CONTROL REGISTER
 
 Table 48. Serial Output Control Register Bit Map
 
-|   D15 |   D14 | D13   | D12   | D11   | D10   | D9   | D8   | D7   | D6   | D5   | D4   | D3   | D2   | D1   | D0   | Default   |
-|-------|-------|-------|-------|-------|-------|------|------|------|------|------|------|------|------|------|------|-----------|
-|     0 |     0 | OLRP  | OBP   | M/S   | OBF1  | OBF0 | OLF1 | OLF0 | FST  | TDM  | MSB2 | MSB1 | MSB0 | OWL1 | OWL0 | 0x0000    |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 | 0 | OLRP | OBP | M/S | OBF1 | OBF0 | OLF1 | OLF0 | FST | TDM | MSB2 | MSB1 | MSB0 | OWL1 | OWL0 | 0x0000 |
 
 ## Table 49. Serial Output Control Register Bit Descriptions
 
-| BitName   | Description                                                                                                                                                                                                                                                                                                                       | Description                                                                                                                                                                                                                                                                                                                       |
-|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| OLRP      | OUTPUT_LRCLK polarity.When this bit is set to 0, the left-channel data is clocked when OUTPUT_LRCLK is low and the right-channel data is clocked when OUTPUT_LRCLK is high.When this bit is set to 1, the right- channel data is clocked when OUTPUT_LRCLK is low and the left-channel data is clocked when OUTPUT_LRCLK is high. | OUTPUT_LRCLK polarity.When this bit is set to 0, the left-channel data is clocked when OUTPUT_LRCLK is low and the right-channel data is clocked when OUTPUT_LRCLK is high.When this bit is set to 1, the right- channel data is clocked when OUTPUT_LRCLK is low and the left-channel data is clocked when OUTPUT_LRCLK is high. |
-| OBP       | OUTPUT_BCLK polarity. This bit controls on which bit clock edge the output data is clocked. Data changes on the falling edge of OUTPUT_BCLK when this bit is set to 0 and on the rising edge when this bit is set to 1.                                                                                                           | OUTPUT_BCLK polarity. This bit controls on which bit clock edge the output data is clocked. Data changes on the falling edge of OUTPUT_BCLK when this bit is set to 0 and on the rising edge when this bit is set to 1.                                                                                                           |
-| M/S       | Master/slave. This bit sets whether the output port is a clock master or slave. The default setting is slave; on power-up, the OUTPUT_BCLK and OUTPUT_LRCLK pins are set as inputs until this bit is set to 1, at which time they become clock outputs.                                                                           | Master/slave. This bit sets whether the output port is a clock master or slave. The default setting is slave; on power-up, the OUTPUT_BCLK and OUTPUT_LRCLK pins are set as inputs until this bit is set to 1, at which time they become clock outputs.                                                                           |
-| OBF[1:0]  | OUTPUT_BCLKfrequency (master mode only).When the output port is being used as a clock master, these bits set the frequency of the output bit clock, which is divided down from an internal 1024 × f S clock (49.152 MHz for a f S of 48 kHz).                                                                                     | OUTPUT_BCLKfrequency (master mode only).When the output port is being used as a clock master, these bits set the frequency of the output bit clock, which is divided down from an internal 1024 × f S clock (49.152 MHz for a f S of 48 kHz).                                                                                     |
-| OBF[1:0]  | Settings                                                                                                                                                                                                                                                                                                                          | Function                                                                                                                                                                                                                                                                                                                          |
-| OBF[1:0]  | 00                                                                                                                                                                                                                                                                                                                                | Internal clock/16                                                                                                                                                                                                                                                                                                                 |
-| OBF[1:0]  | 01                                                                                                                                                                                                                                                                                                                                | Internal clock/8                                                                                                                                                                                                                                                                                                                  |
-| OBF[1:0]  | 10                                                                                                                                                                                                                                                                                                                                | Internal clock/4                                                                                                                                                                                                                                                                                                                  |
-| OLF[1:0]  | OUTPUT_LRCLKfrequency(master mode only).When the output port is used as a clock master, these bits set the frequency of the output word clock on the OUTPUT_LRCLKpin, which is divided downfromaninternal 1024 ×f clock (49.152MHzforaf of 48 kHz).                                                                               | OUTPUT_LRCLKfrequency(master mode only).When the output port is used as a clock master, these bits set the frequency of the output word clock on the OUTPUT_LRCLKpin, which is divided downfromaninternal 1024 ×f clock (49.152MHzforaf of 48 kHz).                                                                               |
-| OLF[1:0]  | Settings                                                                                                                                                                                                                                                                                                                          | Function                                                                                                                                                                                                                                                                                                                          |
-| OLF[1:0]  | 00                                                                                                                                                                                                                                                                                                                                | Internal clock/1024 Internal clock/512                                                                                                                                                                                                                                                                                            |
-| OLF[1:0]  | 01 10                                                                                                                                                                                                                                                                                                                             |                                                                                                                                                                                                                                                                                                                                   |
-| OLF[1:0]  | 11                                                                                                                                                                                                                                                                                                                                | Internal clock/256 Reserved                                                                                                                                                                                                                                                                                                       |
-| FST       | Frame sync type. This bit sets the type of signal on the OUTPUT_LRCLK pin.When this bit is set to 0, the signal is a word clock with a 50% duty cycle; when this bit is set to 1, the signal is a pulse with a duration of one bit                                                                                                | Frame sync type. This bit sets the type of signal on the OUTPUT_LRCLK pin.When this bit is set to 0, the signal is a word clock with a 50% duty cycle; when this bit is set to 1, the signal is a pulse with a duration of one bit                                                                                                |
-| TDM       | TDMenable. Setting this bit to 1 changes the output port from four serial stereo outputs to a single 8-channel TDMoutput stream on the SDATA_OUT0 pin (MP6).                                                                                                                                                                      | TDMenable. Setting this bit to 1 changes the output port from four serial stereo outputs to a single 8-channel TDMoutput stream on the SDATA_OUT0 pin (MP6).                                                                                                                                                                      |
-| MSB[2:0]  | MSB position. These three bits set the position of the data's MSB with respect to the LRCLK edge.The data output of the ADAU1401A is always MSB first.                                                                                                                                                                            | MSB position. These three bits set the position of the data's MSB with respect to the LRCLK edge.The data output of the ADAU1401A is always MSB first.                                                                                                                                                                            |
-| MSB[2:0]  | Settings                                                                                                                                                                                                                                                                                                                          | Function                                                                                                                                                                                                                                                                                                                          |
-| MSB[2:0]  | 000 001 010 011 100 101                                                                                                                                                                                                                                                                                                           | Delay by 1 Delay by 0 Delay by 8 Delay by 12 Delay by 16 Reserved                                                                                                                                                                                                                                                                 |
-| OWL[1:0]  | Output word length. These bits set the word length of the output data-word. All bits following the LSB are set to 0.                                                                                                                                                                                                              | Output word length. These bits set the word length of the output data-word. All bits following the LSB are set to 0.                                                                                                                                                                                                              |
-| OWL[1:0]  | Settings                                                                                                                                                                                                                                                                                                                          | Function                                                                                                                                                                                                                                                                                                                          |
-| OWL[1:0]  | 00                                                                                                                                                                                                                                                                                                                                | 24 bits                                                                                                                                                                                                                                                                                                                           |
-| OWL[1:0]  | 01 10                                                                                                                                                                                                                                                                                                                             | 20 bits 16 bits                                                                                                                                                                                                                                                                                                                   |
-| OWL[1:0]  | 11                                                                                                                                                                                                                                                                                                                                | Reserved                                                                                                                                                                                                                                                                                                                          |
+| BitName | Description | Description |
+| - | - | - |
+| OLRP | OUTPUT_LRCLK polarity.When this bit is set to 0, the left-channel data is clocked when OUTPUT_LRCLK is low and the right-channel data is clocked when OUTPUT_LRCLK is high.When this bit is set to 1, the right- channel data is clocked when OUTPUT_LRCLK is low and the left-channel data is clocked when OUTPUT_LRCLK is high. | OUTPUT_LRCLK polarity.When this bit is set to 0, the left-channel data is clocked when OUTPUT_LRCLK is low and the right-channel data is clocked when OUTPUT_LRCLK is high.When this bit is set to 1, the right- channel data is clocked when OUTPUT_LRCLK is low and the left-channel data is clocked when OUTPUT_LRCLK is high. |
+| OBP | OUTPUT_BCLK polarity. This bit controls on which bit clock edge the output data is clocked. Data changes on the falling edge of OUTPUT_BCLK when this bit is set to 0 and on the rising edge when this bit is set to 1. | OUTPUT_BCLK polarity. This bit controls on which bit clock edge the output data is clocked. Data changes on the falling edge of OUTPUT_BCLK when this bit is set to 0 and on the rising edge when this bit is set to 1. |
+| M/S | Master/slave. This bit sets whether the output port is a clock master or slave. The default setting is slave; on power-up, the OUTPUT_BCLK and OUTPUT_LRCLK pins are set as inputs until this bit is set to 1, at which time they become clock outputs. | Master/slave. This bit sets whether the output port is a clock master or slave. The default setting is slave; on power-up, the OUTPUT_BCLK and OUTPUT_LRCLK pins are set as inputs until this bit is set to 1, at which time they become clock outputs. |
+| OBF[1:0] | OUTPUT_BCLKfrequency (master mode only).When the output port is being used as a clock master, these bits set the frequency of the output bit clock, which is divided down from an internal 1024 × f S clock (49.152 MHz for a f S of 48 kHz). | OUTPUT_BCLKfrequency (master mode only).When the output port is being used as a clock master, these bits set the frequency of the output bit clock, which is divided down from an internal 1024 × f S clock (49.152 MHz for a f S of 48 kHz). |
+| OBF[1:0] | Settings | Function |
+| OBF[1:0] | 00 | Internal clock/16 |
+| OBF[1:0] | 01 | Internal clock/8 |
+| OBF[1:0] | 10 | Internal clock/4 |
+| OLF[1:0] | OUTPUT_LRCLKfrequency(master mode only).When the output port is used as a clock master, these bits set the frequency of the output word clock on the OUTPUT_LRCLKpin, which is divided downfromaninternal 1024 ×f clock (49.152MHzforaf of 48 kHz). | OUTPUT_LRCLKfrequency(master mode only).When the output port is used as a clock master, these bits set the frequency of the output word clock on the OUTPUT_LRCLKpin, which is divided downfromaninternal 1024 ×f clock (49.152MHzforaf of 48 kHz). |
+| OLF[1:0] | Settings | Function |
+| OLF[1:0] | 00 | Internal clock/1024 Internal clock/512 |
+| OLF[1:0] | 01 10 |  |
+| OLF[1:0] | 11 | Internal clock/256 Reserved |
+| FST | Frame sync type. This bit sets the type of signal on the OUTPUT_LRCLK pin.When this bit is set to 0, the signal is a word clock with a 50% duty cycle; when this bit is set to 1, the signal is a pulse with a duration of one bit | Frame sync type. This bit sets the type of signal on the OUTPUT_LRCLK pin.When this bit is set to 0, the signal is a word clock with a 50% duty cycle; when this bit is set to 1, the signal is a pulse with a duration of one bit |
+| TDM | TDMenable. Setting this bit to 1 changes the output port from four serial stereo outputs to a single 8-channel TDMoutput stream on the SDATA_OUT0 pin (MP6). | TDMenable. Setting this bit to 1 changes the output port from four serial stereo outputs to a single 8-channel TDMoutput stream on the SDATA_OUT0 pin (MP6). |
+| MSB[2:0] | MSB position. These three bits set the position of the data's MSB with respect to the LRCLK edge.The data output of the ADAU1401A is always MSB first. | MSB position. These three bits set the position of the data's MSB with respect to the LRCLK edge.The data output of the ADAU1401A is always MSB first. |
+| MSB[2:0] | Settings | Function |
+| MSB[2:0] | 000 001 010 011 100 101 | Delay by 1 Delay by 0 Delay by 8 Delay by 12 Delay by 16 Reserved |
+| OWL[1:0] | Output word length. These bits set the word length of the output data-word. All bits following the LSB are set to 0. | Output word length. These bits set the word length of the output data-word. All bits following the LSB are set to 0. |
+| OWL[1:0] | Settings | Function |
+| OWL[1:0] | 00 | 24 bits |
+| OWL[1:0] | 01 10 | 20 bits 16 bits |
+| OWL[1:0] | 11 | Reserved |
 
 ## ADDRESS 2079 (0x081F)-SERIAL INPUT CONTROL REGISTER
 
 Table 50. Serial Input Control Register Bit Map
 
-|   D7 |   D6 |   D5 | D4   | D3   | D2   | D1   | D0   | Default   |
-|------|------|------|------|------|------|------|------|-----------|
-|    0 |    0 |    0 | ILP  | IBP  | M2   | M1   | M0   | 0x00      |
+| D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | Default |
+| - | - | - | - | - | - | - | - | - |
+| 0 | 0 | 0 | ILP | IBP | M2 | M1 | M0 | 0x00 |
 
 ## Table 51. Serial Input Control Register Bit Descriptions
 
-| BitName   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ILP       | INPUT_LRCLK polarity.When this bit is set to 0, the left-channel data on the SDATA_INx pins is clocked when INPUT_LRCLK is low and the right-channel data is clocked when INPUT_LRCLK is high.When this bit is set to 1, the clocking of these channels is reversed. InTDMmodewhenthis bit is set to 0, data is clocked in, starting with the next appropriate BCLK edge (set in Bit 3 of this register) after a falling edge on the INPUT_LRCLK pin.When this bit is set to 1 and the device is running inTDMmode, the input data is valid on the BCLK edge after a rising edge on the word clock (INPUT_LRCLK). INPUT_LRCLK can also operate with a pulse input, rather than a clock. In this case, the first edge of the pulse is used by the ADAU1401A to start the data frame.When this polarity bit is set to 0, a low pulse should be used; when the bit it set to 1, a high pulse should be used.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-| IBP       | INPUT_BCLK polarity. This bit controls on which bit clock edge the input data changes and on which edge it is clocked. Data changes on the falling edge of INPUT_BCLK whenthis bit is set to 0 and on the rising edge whenthis bit is set to 1.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| M[2:0]    | Serial input mode.These three bits control the data format that the input port expects to receive. Bit 3 and Bit 4 of this control register override the settings of Bits[2:0]; therefore, all five bits must be changed together for proper operation in some modes. The clock diagrams for these modes are shown in Figure 32, Figure 33, and Figure 34. Note that for left-justified and right-justified modes, the LRCLK polarity is high and then low, which is the opposite of the default setting for the ILP bit. When these bits are set to accept a TDMinput, the ADAU1401A data starts after the edge defined by ILP.The ADAU1401ATDM data stream should be input on Pin SDATA_IN0. Figure 35 shows aTDMstream with a high-to- low triggered LRCLK and data changing on the falling edge of the BCLK. The ADAU1401A expects the MSB of each data slot to be delayed by one BCLK from the beginning of the slot, as it would in stereo I 2 S format. InTDM mode, Channel 0 to Channel 3 are in the first half of the frame, and Channel 4 to Channel 7 are in the second half. Figure 36 shows an example of aTDMstream running with a pulse word clock, which is used to interface to Analog Devices codecs in auxiliary mode.To work in this modewith either the input or output serial ports, set the ADAU1401A to begin the frame on the rising edge of LRCLK, to change data on the falling edge of BCLK, and to delay the MSBposition from the start of the word clock by one BCLK. |
-| M[2:0]    | Settings Function                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                   |
-| M[2:0]    | 000 I 2 S 001 Left-justified 010 TDM 011 Right-justified, 24 bits 100 Right-justified, 20 bits 101 Right-justified, 18 bits 110 Right-justified, 16 bits 111 Reserved                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
+| BitName | Description |
+| - | - |
+| ILP | INPUT_LRCLK polarity.When this bit is set to 0, the left-channel data on the SDATA_INx pins is clocked when INPUT_LRCLK is low and the right-channel data is clocked when INPUT_LRCLK is high.When this bit is set to 1, the clocking of these channels is reversed. InTDMmodewhenthis bit is set to 0, data is clocked in, starting with the next appropriate BCLK edge (set in Bit 3 of this register) after a falling edge on the INPUT_LRCLK pin.When this bit is set to 1 and the device is running inTDMmode, the input data is valid on the BCLK edge after a rising edge on the word clock (INPUT_LRCLK). INPUT_LRCLK can also operate with a pulse input, rather than a clock. In this case, the first edge of the pulse is used by the ADAU1401A to start the data frame.When this polarity bit is set to 0, a low pulse should be used; when the bit it set to 1, a high pulse should be used. |
+| IBP | INPUT_BCLK polarity. This bit controls on which bit clock edge the input data changes and on which edge it is clocked. Data changes on the falling edge of INPUT_BCLK whenthis bit is set to 0 and on the rising edge whenthis bit is set to 1. |
+| M[2:0] | Serial input mode.These three bits control the data format that the input port expects to receive. Bit 3 and Bit 4 of this control register override the settings of Bits[2:0]; therefore, all five bits must be changed together for proper operation in some modes. The clock diagrams for these modes are shown in Figure 32, Figure 33, and Figure 34. Note that for left-justified and right-justified modes, the LRCLK polarity is high and then low, which is the opposite of the default setting for the ILP bit. When these bits are set to accept a TDMinput, the ADAU1401A data starts after the edge defined by ILP.The ADAU1401ATDM data stream should be input on Pin SDATA_IN0. Figure 35 shows aTDMstream with a high-to- low triggered LRCLK and data changing on the falling edge of the BCLK. The ADAU1401A expects the MSB of each data slot to be delayed by one BCLK from the beginning of the slot, as it would in stereo I 2 S format. InTDM mode, Channel 0 to Channel 3 are in the first half of the frame, and Channel 4 to Channel 7 are in the second half. Figure 36 shows an example of aTDMstream running with a pulse word clock, which is used to interface to Analog Devices codecs in auxiliary mode.To work in this modewith either the input or output serial ports, set the ADAU1401A to begin the frame on the rising edge of LRCLK, to change data on the falling edge of BCLK, and to delay the MSBposition from the start of the word clock by one BCLK. |
+| M[2:0] | Settings Function |
+| M[2:0] | 000 I 2 S 001 Left-justified 010 TDM 011 Right-justified, 24 bits 100 Right-justified, 20 bits 101 Right-justified, 18 bits 110 Right-justified, 16 bits 111 Reserved |
 
 ## ADAU1401A
 
@@ -1548,82 +1548,82 @@ Each multipurpose pin can be set to different functions from these registers (Ad
 
 ## Table 52. Register 2080 Bit Map
 
-| D15   | D14   | D13   | D12   | D11   | D10   | D9   | D8   | D23 D7    | D22 D6    | D21 D5    | D20 D4    | D19 D3    | D18 D2    | D17 D1    | D16 D0    | Default     |
-|-------|-------|-------|-------|-------|-------|------|------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-----------|-------------|
-| MP33  | MP32  | MP31  | MP30  | MP23  | MP22  | MP21 | MP20 | MP53 MP13 | MP52 MP12 | MP51 MP11 | MP50 MP10 | MP43 MP03 | MP42 MP02 | MP41 MP01 | MP40 MP00 | 0x00 0x0000 |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D23 D7 | D22 D6 | D21 D5 | D20 D4 | D19 D3 | D18 D2 | D17 D1 | D16 D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| MP33 | MP32 | MP31 | MP30 | MP23 | MP22 | MP21 | MP20 | MP53 MP13 | MP52 MP12 | MP51 MP11 | MP50 MP10 | MP43 MP03 | MP42 MP02 | MP41 MP01 | MP40 MP00 | 0x00 0x0000 |
 
 ## Table 53. Register 2081 Bit Map
 
-| D15   | D14   | D13   | D12   | D11   | D10   | D9   | D8   | D23 D7     | D22 D6     | D21 D5     | D20 D4     | D19 D3     | D18 D2     | D17 D1     | D16 D0     | Default     |
-|-------|-------|-------|-------|-------|-------|------|------|------------|------------|------------|------------|------------|------------|------------|------------|-------------|
-| MP93  | MP92  | MP91  | MP90  | MP83  | MP82  | MP81 | MP80 | MP113 MP73 | MP112 MP72 | MP111 MP71 | MP110 MP70 | MP103 MP63 | MP102 MP62 | MP101 MP61 | MP100 MP60 | 0x00 0x0000 |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D23 D7 | D22 D6 | D21 D5 | D20 D4 | D19 D3 | D18 D2 | D17 D1 | D16 D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| MP93 | MP92 | MP91 | MP90 | MP83 | MP82 | MP81 | MP80 | MP113 MP73 | MP112 MP72 | MP111 MP71 | MP110 MP70 | MP103 MP63 | MP102 MP62 | MP101 MP61 | MP100 MP60 | 0x00 0x0000 |
 
 ## Table 54. Multipurpose Pin Configuration Registers Bit Descriptions
 
-| BitName   | Description                                                                     | Description                                                                                                                                                                                                                                                                                                                                           |
-|-----------|---------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MPx[3:0]  | Set the function of each multipurpose pin.                                      | Set the function of each multipurpose pin.                                                                                                                                                                                                                                                                                                            |
-|           | Settings                                                                        | Function                                                                                                                                                                                                                                                                                                                                              |
-|           | 1111 1110 1101 1100 1011 1010 1001 1000 0111 0110 0101 0100 0011 0010 0001 0000 | Auxiliary ADC input (see Table 63) Reserved Reserved Serial data port-inverted (see Table 65) Open-collector output-inverted GPIO output-inverted GPIO input, no debounce-inverted GPIO input, debounce-inverted N/A Reserved Reserved Serial data port (see Table 65) Open-collector output GPIO output GPIO input, no debounce GPIO input, debounce |
+| BitName | Description | Description |
+| - | - | - |
+| MPx[3:0] | Set the function of each multipurpose pin. | Set the function of each multipurpose pin. |
+|  | Settings | Function |
+|  | 1111 1110 1101 1100 1011 1010 1001 1000 0111 0110 0101 0100 0011 0010 0001 0000 | Auxiliary ADC input (see Table 63) Reserved Reserved Serial data port-inverted (see Table 65) Open-collector output-inverted GPIO output-inverted GPIO input, no debounce-inverted GPIO input, debounce-inverted N/A Reserved Reserved Serial data port (see Table 65) Open-collector output GPIO output GPIO input, no debounce GPIO input, debounce |
 
 control a different MP pin. Table 54 lists the function of each nibble setting within the MPx pin configuration registers. The MSB of each pin's 4-bit configuration inverts the input to or output from the pin. The internal pull-up resistor (approximately 15 kΩ) of each MPx pin is enabled when it is set as a digital input (either a GPIO input or a serial data port input).
 
-| ADAU1401A   |
-|-------------|
+| ADAU1401A |
+| - |
 
 ## ADDRESS 2082 (0x0822)-AUXILIARY ADC AND POWER CONTROL REGISTER
 
 Table 55. Auxiliary ADC and Power Control Register Bit Map
 
-| D15   | D14   | D13   | D12   | D11   | D10   | D9   | D8   | D7   | D6   | D5   | D4   | D3   | D2   | D1   | D0   | Default   |
-|-------|-------|-------|-------|-------|-------|------|------|------|------|------|------|------|------|------|------|-----------|
-| RSVD  | RSVD  | RSVD  | RSVD  | RSVD  | RSVD  | FIL1 | FIL0 | AAPD | VBPD | VRPD | RSVD | D0PD | D1PD | D2PD | D3PD | 0x0000    |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | FIL1 | FIL0 | AAPD | VBPD | VRPD | RSVD | D0PD | D1PD | D2PD | D3PD | 0x0000 |
 
 ## Table 56. Auxiliary ADC and Power Control Register Bit Descriptions
 
-| BitName   | Description                         | Description                         |
-|-----------|-------------------------------------|-------------------------------------|
-| FIL[1:0]  | Auxiliary ADC filtering             | Auxiliary ADC filtering             |
-|           | Settings                            | Function                            |
-|           | 00                                  | 4-bit hysteresis (12-bit level)     |
-|           | 01                                  | 5-bit hysteresis (12-bit level)     |
-|           | 10                                  | Filter and hysteresis bypassed      |
-|           | 11                                  | Low-pass filter bypassed            |
-| AAPD      | ADC power-down (both ADCs)          | ADC power-down (both ADCs)          |
-| VBPD      | Voltage reference buffer power-down | Voltage reference buffer power-down |
-| VRPD      | Voltage reference power-down        | Voltage reference power-down        |
-| D0PD      | DAC0 power-down                     | DAC0 power-down                     |
-| D1PD      | DAC1 power-down                     | DAC1 power-down                     |
-| D2PD      | DAC2 power-down                     | DAC2 power-down                     |
-| D3PD      | DAC3 power-down                     | DAC3 power-down                     |
+| BitName | Description | Description |
+| - | - | - |
+| FIL[1:0] | Auxiliary ADC filtering | Auxiliary ADC filtering |
+|  | Settings | Function |
+|  | 00 | 4-bit hysteresis (12-bit level) |
+|  | 01 | 5-bit hysteresis (12-bit level) |
+|  | 10 | Filter and hysteresis bypassed |
+|  | 11 | Low-pass filter bypassed |
+| AAPD | ADC power-down (both ADCs) | ADC power-down (both ADCs) |
+| VBPD | Voltage reference buffer power-down | Voltage reference buffer power-down |
+| VRPD | Voltage reference power-down | Voltage reference power-down |
+| D0PD | DAC0 power-down | DAC0 power-down |
+| D1PD | DAC1 power-down | DAC1 power-down |
+| D2PD | DAC2 power-down | DAC2 power-down |
+| D3PD | DAC3 power-down | DAC3 power-down |
 
 ## ADDRESS 2084 (0x0824)-AUXILIARY ADC ENABLE REGISTER
 
 ## Table 57. Auxiliary ADC Enable Register Bit Map
 
-| D15   | D14   | D13   | D12   | D11   | D10   | D9   | D8   | D7   | D6   | D5   | D4   | D3   | D2   | D1   | D0   | Default   |
-|-------|-------|-------|-------|-------|-------|------|------|------|------|------|------|------|------|------|------|-----------|
-| AAEN  | RSVD  | RSVD  | RSVD  | RSVD  | RSVD  | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | 0x0000    |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| AAEN | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | 0x0000 |
 
 ## Table 58. Auxiliary ADC Enable Register Bit Descriptions
 
-| BitName   | Description              |
-|-----------|--------------------------|
-| AAEN      | Enable the auxiliary ADC |
+| BitName | Description |
+| - | - |
+| AAEN | Enable the auxiliary ADC |
 
 ## ADDRESS 2086 (0x0826)-OSCILLATOR POWER-DOWN REGISTER
 
 ## Table 59. Oscillator Power-Down Register Bit Map
 
-| D15   | D14   | D13   | D12   | D11   | D10   | D9   | D8   | D7   | D6   | D5   | D4   | D3   | D2   | D1   | D0   | Default   |
-|-------|-------|-------|-------|-------|-------|------|------|------|------|------|------|------|------|------|------|-----------|
-| RSVD  | RSVD  | RSVD  | RSVD  | RSVD  | RSVD  | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | OPD  | RSVD | RSVD | 0x0000    |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | OPD | RSVD | RSVD | 0x0000 |
 
 ## Table 60. Oscillator Power-Down Register Bit Descriptions
 
-| BitName   | Description                                        |
-|-----------|----------------------------------------------------|
-| OPD       | Oscillator power-down. Powers down the oscillator. |
+| BitName | Description |
+| - | - |
+| OPD | Oscillator power-down. Powers down the oscillator. |
 
 ## ADDRESS 2087 (0x0827)-DAC SETUP REGISTER
 
@@ -1631,20 +1631,20 @@ To properly initialize the DACs, Bits DS[1:0] in this register should be set to 
 
 ## Table 61. DAC Setup Register Bit Map
 
-| D15   | D14   | D13   | D12   | D11   | D10   | D9   | D8   | D7   | D6   | D5   | D4   | D3   | D2   | D1   | D0   | Default   |
-|-------|-------|-------|-------|-------|-------|------|------|------|------|------|------|------|------|------|------|-----------|
-| RSVD  | RSVD  | RSVD  | RSVD  | RSVD  | RSVD  | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | DS1  | DS0  | 0x0000    |
+| D15 | D14 | D13 | D12 | D11 | D10 | D9 | D8 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | Default |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | RSVD | DS1 | DS0 | 0x0000 |
 
 ## Table 62. DAC Setup Register Bit Descriptions
 
-| BitName   | Description   | Description     |
-|-----------|---------------|-----------------|
-| DS[1:0]   | DAC setup.    | DAC setup.      |
-|           | Settings      | Function        |
-|           | 00            | Reserved        |
-|           | 01            | Initialize DACs |
-|           | 10            | Reserved        |
-|           | 11            | Reserved        |
+| BitName | Description | Description |
+| - | - | - |
+| DS[1:0] | DAC setup. | DAC setup. |
+|  | Settings | Function |
+|  | 00 | Reserved |
+|  | 01 | Initialize DACs |
+|  | 10 | Reserved |
+|  | 11 | Reserved |
 
 ## ADAU1401A
 
@@ -1672,20 +1672,20 @@ PVDD supplies the 3.3 V power for the auxiliary ADC analog input. The digital co
 
 Table 63. Multipurpose Pin Auxiliary ADC Mapping
 
-| Multipurpose Pin   | Function   |
-|--------------------|------------|
-| MP0                | N/A        |
-| MP1                | N/A        |
-| MP2                | ADC1       |
-| MP3                | ADC2       |
-| MP4                | N/A        |
-| MP5                | N/A        |
-| MP6                | N/A        |
-| MP7                | N/A        |
-| MP8                | ADC3       |
-| MP9                | ADC0       |
-| MP10               | N/A        |
-| MP11               | N/A        |
+| Multipurpose Pin | Function |
+| - | - |
+| MP0 | N/A |
+| MP1 | N/A |
+| MP2 | ADC1 |
+| MP3 | ADC2 |
+| MP4 | N/A |
+| MP5 | N/A |
+| MP6 | N/A |
+| MP7 | N/A |
+| MP8 | ADC3 |
+| MP9 | ADC0 |
+| MP10 | N/A |
+| MP11 | N/A |
 
 ## GENERAL-PURPOSE INPUT/OUTPUT PINS
 
@@ -1707,11 +1707,11 @@ In TDM mode, the ADAU1401A can be a master for 48 kHz and 96 kHz data, but not f
 
 Table 64. Serial Output Port Master/Slave Mode Capabilities
 
-| f S     | 2-Channel Modes (I 2 S, Left Justified, Right Justified)   | 8-ChannelTDM     |
-|---------|------------------------------------------------------------|------------------|
-| 48 kHz  | Master and slave                                           | Master and slave |
-| 96 kHz  | Master and slave                                           | Master and slave |
-| 192 kHz | Master and slave                                           | Slave only       |
+| f S | 2-Channel Modes (I 2 S, Left Justified, Right Justified) | 8-ChannelTDM |
+| - | - | - |
+| 48 kHz | Master and slave | Master and slave |
+| 96 kHz | Master and slave | Master and slave |
+| 192 kHz | Master and slave | Slave only |
 
 The serial input and output control registers allow the user to control clock polarities, clock frequencies, clock types, and data format. In all modes except for the right-justified modes (MSB delayed by 8, 12, or 16 bits), the serial port accepts an arbitrary number of bits up to a limit of 24. Extra bits do not cause an error, but are truncated internally. Proper operation of the right-justified modes requires the LSB to align with the edge of the LRCLK. The default settings of all serial port control registers correspond to 2-channel I 2 S mode. All register settings apply to both master and slave modes unless otherwise noted.
 
@@ -1731,28 +1731,28 @@ Table 66 describes the proper configurations for standard audio data formats.
 
 Table 65. Multipurpose Pin Serial Data Port Functions
 
-| Multipurpose Pin   | Function                       |
-|--------------------|--------------------------------|
-| MP0                | SDATA_IN0/TDM_IN               |
-| MP1                | SDATA_IN1                      |
-| MP2                | SDATA_IN2                      |
-| MP3                | SDATA_IN3                      |
-| MP4                | INPUT_LRCLK (slave only)       |
-| MP5                | INPUT_BCLK (slave only)        |
-| MP6                | SDATA_OUT0/TDM_OUT             |
-| MP7                | SDATA_OUT1                     |
-| MP8                | SDATA_OUT2                     |
-| MP9                | SDATA_OUT3                     |
-| MP10               | OUTPUT_LRCLK (master or slave) |
-| MP11               | OUTPUT_BCLK (master or slave)  |
+| Multipurpose Pin | Function |
+| - | - |
+| MP0 | SDATA_IN0/TDM_IN |
+| MP1 | SDATA_IN1 |
+| MP2 | SDATA_IN2 |
+| MP3 | SDATA_IN3 |
+| MP4 | INPUT_LRCLK (slave only) |
+| MP5 | INPUT_BCLK (slave only) |
+| MP6 | SDATA_OUT0/TDM_OUT |
+| MP7 | SDATA_OUT1 |
+| MP8 | SDATA_OUT2 |
+| MP9 | SDATA_OUT3 |
+| MP10 | OUTPUT_LRCLK (master or slave) |
+| MP11 | OUTPUT_BCLK (master or slave) |
 
-| Format                          | LRCLK Polarity               | LRCLK Type   | BCLK Polarity                | MSBPosition                                   |
-|---------------------------------|------------------------------|--------------|------------------------------|-----------------------------------------------|
-| I 2 S (see Figure 32)           | Frame begins on falling edge | Clock        | Data changes on falling edge | Delayed from LRCLK edge by 1 BCLK             |
-| Left-Justified (see Figure 33)  | Frame begins on rising edge  | Clock        | Data changes on falling edge | Aligned with LRCLK edge                       |
-| Right-Justified (see Figure 34) | Frame begins on rising edge  | Clock        | Data changes on falling edge | Delayed from LRCLK edge by 8, 12, or 16 BCLKs |
-| TDMwithClock(seeFigure 35)      | Frame begins on falling edge | Clock        | Data changes on falling edge | Delayed from start of word clock by 1 BCLK    |
-| TDMwithPulse(see Figure 36)     | Frame begins on rising edge  | Pulse        | Data changes on falling edge | Delayed from start of word clock by 1 BCLK    |
+| Format | LRCLK Polarity | LRCLK Type | BCLK Polarity | MSBPosition |
+| - | - | - | - | - |
+| I 2 S (see Figure 32) | Frame begins on falling edge | Clock | Data changes on falling edge | Delayed from LRCLK edge by 1 BCLK |
+| Left-Justified (see Figure 33) | Frame begins on rising edge | Clock | Data changes on falling edge | Aligned with LRCLK edge |
+| Right-Justified (see Figure 34) | Frame begins on rising edge | Clock | Data changes on falling edge | Delayed from LRCLK edge by 8, 12, or 16 BCLKs |
+| TDMwithClock(seeFigure 35) | Frame begins on falling edge | Clock | Data changes on falling edge | Delayed from start of word clock by 1 BCLK |
+| TDMwithPulse(see Figure 36) | Frame begins on rising edge | Pulse | Data changes on falling edge | Delayed from start of word clock by 1 BCLK |
 
 ## ADAU1401A
 
@@ -1826,11 +1826,11 @@ Figure 39. SPI Control Schematic
 
 Figure 40. 48-Lead Low Profile Quad Flat Package [LQFP] (ST-48) Dimensions shown in millimeters
 
-| Model 1, 2        | Temperature Range   | Package Description                      | Package Option   |
-|-------------------|---------------------|------------------------------------------|------------------|
-| ADAU1401AWBSTZ    | -40°C to +105°C     | 48-Lead LQFP 48-Lead LQFP in 13'Tape and | ST-48            |
-| ADAU1401AWBSTZ-RL | -40°C to +105°C     | Reel                                     | ST-48            |
-| EVAL-ADAU1401EBZ  |                     | Evaluation Board                         |                  |
+| Model 1, 2 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADAU1401AWBSTZ | -40°C to +105°C | 48-Lead LQFP 48-Lead LQFP in 13'Tape and | ST-48 |
+| ADAU1401AWBSTZ-RL | -40°C to +105°C | Reel | ST-48 |
+| EVAL-ADAU1401EBZ |  | Evaluation Board |  |
 
 ## ORDERING GUIDE
 

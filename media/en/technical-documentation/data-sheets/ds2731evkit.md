@@ -3,20 +3,20 @@
 
 The DS2731 evaluation kit (EV kit) demonstrates all the features of the DS2731 battery-backup power-management IC. The EV kit includes an assembled and tested PCB for easy connection to power sources and a load. Three power sources-a 3.3V auxiliary supply, a  12V  supply,  and  a  single  lithium-ion  (Li+)  batteryconnect to the DS2731 EV kit to supply the high-efficiency, synchronous buck regulator and battery charger. The IC automatically selects the best-qualified  power source for the buck regulator. Thresholds for  low-battery voltage, charge regulation voltage and current,  charge  safety  timer,  and  buck-output  voltage are set by resistors.
 
-| DESIGNATION   |   QTY | DESCRIPTION                 |
-|---------------|-------|-----------------------------|
-| C1, C7        |     2 | 10µF ceramic SMT capacitors |
-| C2, C3, C6    |     3 | 47µF ceramic SMT capacitors |
-| C4, C5        |     2 | 22µF ceramic SMT capacitors |
-| G             |     1 | Green LED L62305CT          |
-| JP1           |     1 | No power                    |
-| JP2           |     1 | 0 resistor (0603)           |
-| L1            |     1 | 2.2µH power inductor        |
-| L2            |     1 | 6.8µH power inductor        |
-| R             |     1 | Red LED L62301CT            |
-| R1            |     1 | 56.2k resistor (0603)       |
-| R2            |     1 | 10.2k resistor (0603)       |
-| R3            |     1 | 590k resistor (0603)        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7 | 2 | 10µF ceramic SMT capacitors |
+| C2, C3, C6 | 3 | 47µF ceramic SMT capacitors |
+| C4, C5 | 2 | 22µF ceramic SMT capacitors |
+| G | 1 | Green LED L62305CT |
+| JP1 | 1 | No power |
+| JP2 | 1 | 0 resistor (0603) |
+| L1 | 1 | 2.2µH power inductor |
+| L2 | 1 | 6.8µH power inductor |
+| R | 1 | Red LED L62301CT |
+| R1 | 1 | 56.2k resistor (0603) |
+| R2 | 1 | 10.2k resistor (0603) |
+| R3 | 1 | 590k resistor (0603) |
 
 <!-- image -->
 
@@ -33,23 +33,23 @@ Features
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2731EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                   |
-|----------------------|-------|---------------------------------------------------------------|
-| R4                   |     1 | 240k resistor (0603)                                          |
-| R5                   |     1 | 360k resistor (0603)                                          |
-| R6, R7, R8, R11, R12 |     5 | 4.7k resistor (0603)                                          |
-| R9                   |     1 | 0.05k resistor (1206)                                         |
-| R13                  |     1 | 2.49k resistor (0603)                                         |
-| THM1                 |     1 | 103AT-2 thermistor                                            |
-| U1                   |     1 | Cache-memory battery-backup management IC (28 TSSOP) DS2731E+ |
-| Y                    |     1 | Yellow LED L62307CT                                           |
-| -                    |     1 | PCB: DS2731 Evaluation Kit+                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4 | 1 | 240k resistor (0603) |
+| R5 | 1 | 360k resistor (0603) |
+| R6, R7, R8, R11, R12 | 5 | 4.7k resistor (0603) |
+| R9 | 1 | 0.05k resistor (1206) |
+| R13 | 1 | 2.49k resistor (0603) |
+| THM1 | 1 | 103AT-2 thermistor |
+| U1 | 1 | Cache-memory battery-backup management IC (28 TSSOP) DS2731E+ |
+| Y | 1 | Yellow LED L62307CT |
+| - | 1 | PCB: DS2731 Evaluation Kit+ |
 
 1
 
@@ -227,10 +227,10 @@ Figure 6. DS2731 EV Kit Board-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                              | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 1/09            | Initial release.                                                                         | -               |
-|                 1 | 10/09           | Changed the part number in the Ordering Informatio n table from DS2731K to DS2731EVKIT+. | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/09 | Initial release. | - |
+| 1 | 10/09 | Changed the part number in the Ordering Informatio n table from DS2731K to DS2731EVKIT+. | 1 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

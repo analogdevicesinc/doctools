@@ -24,8 +24,8 @@ Ordering Information appears at end of data sheet.
 
 ## MAX173xx EV Kit Files
 
-| FILE                                | DECRIPTION                                 |
-|-------------------------------------|--------------------------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX17300_03_10_13KEVKitGUISetup.msi | Installs all EV kit files on your computer |
 
 Windows is a registered trademark and registered service mark of Microsoft Corporation.
@@ -508,11 +508,11 @@ Figure 23. BATT Voltage and Battery Current Waveform at Overcurrent Protection E
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE               |
-|----------------------------------------|--------------|-----------------------|
-| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com/en-us  |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com |
-| Vishay                                 | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com/en-us |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -528,24 +528,24 @@ Evaluates: MAX17300-MAX17303/ MAX17310-MAX17313
 
 ## Ordering Information
 
-| PART             | FUEL GAUGE                              | PROTECTOR                                      | AUTHENTICATION   | INTERFACE   | PIN-PACKAGE   |
-|------------------|-----------------------------------------|------------------------------------------------|------------------|-------------|---------------|
-| MAX17300GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level with Internal Self-Discharge Detection | SHA-256          | I 2 C       | 14 TDFN-EP    |
-| MAX17300XEVKIT#  | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level with Internal Self-Discharge Detection | SHA-256          | I 2 C       | 15 WLP        |
-| MAX17310GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level with Internal Self-Discharge Detection | SHA-256          | 1-Wire      | 14 TDFN-EP    |
-| MAX17310XEVKIT#  | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level with Internal Self-Discharge Detection | SHA-256          | 1-Wire      | 15 WLP        |
-| MAX17301GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level                                        | SHA-256          | I 2 C       | 14 TDFN-EP    |
-| MAX17301XEVKIT#  | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level                                        | SHA-256          | I 2 C       | 15 WLP        |
-| MAX17311GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level                                        | SHA-256          | 1-Wire      | 14 TDFN-EP    |
-| MAX17311XEVKIT#  | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level                                        | SHA-256          | 1-Wire      | 15 WLP        |
-| MAX17302GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level                                        | SHA-256          | I 2 C       | 14 TDFN-EP    |
-| MAX17302XEVKIT#  | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level                                        | SHA-256          | I 2 C       | 15 WLP        |
-| MAX17312GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level                                        | SHA-256          | 1-Wire      | 14 TDFN-EP    |
-| MAX17312XEVKIT#  | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level                                        | SHA-256          | 1-Wire      | 15 WLP        |
-| MAX17303GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level                                        |                  | I 2 C       | 14 TDFN-EP    |
-| MAX17303XEVKIT#  | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level                                        |                  | I 2 C       | 15 WLP        |
-| MAX17313GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level                                        |                  | 1-Wire      | 14 TDFN-EP    |
-| MAX17313XEVKIT#  | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level                                        |                  | 1-Wire      | 15 WLP        |
+| PART | FUEL GAUGE | PROTECTOR | AUTHENTICATION | INTERFACE | PIN-PACKAGE |
+| - | - | - | - | - | - |
+| MAX17300GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level with Internal Self-Discharge Detection | SHA-256 | I 2 C | 14 TDFN-EP |
+| MAX17300XEVKIT# | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level with Internal Self-Discharge Detection | SHA-256 | I 2 C | 15 WLP |
+| MAX17310GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level with Internal Self-Discharge Detection | SHA-256 | 1-Wire | 14 TDFN-EP |
+| MAX17310XEVKIT# | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level with Internal Self-Discharge Detection | SHA-256 | 1-Wire | 15 WLP |
+| MAX17301GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level | SHA-256 | I 2 C | 14 TDFN-EP |
+| MAX17301XEVKIT# | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level | SHA-256 | I 2 C | 15 WLP |
+| MAX17311GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level | SHA-256 | 1-Wire | 14 TDFN-EP |
+| MAX17311XEVKIT# | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 2-Level | SHA-256 | 1-Wire | 15 WLP |
+| MAX17302GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level | SHA-256 | I 2 C | 14 TDFN-EP |
+| MAX17302XEVKIT# | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level | SHA-256 | I 2 C | 15 WLP |
+| MAX17312GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level | SHA-256 | 1-Wire | 14 TDFN-EP |
+| MAX17312XEVKIT# | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level | SHA-256 | 1-Wire | 15 WLP |
+| MAX17303GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level |  | I 2 C | 14 TDFN-EP |
+| MAX17303XEVKIT# | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level |  | I 2 C | 15 WLP |
+| MAX17313GEVKIT#* | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level |  | 1-Wire | 14 TDFN-EP |
+| MAX17313XEVKIT# | 1-Cell Fuel Gauge with ModelGauge m5 EZ | 1-Level |  | 1-Wire | 15 WLP |
 
 Evaluates: MAX17300-MAX17303/
 
@@ -557,67 +557,67 @@ MAX17310-MAX17313
 
 ## MAX173xxG EV Kit Bill of Materials
 
-| REF_DES                                      | DNI/DNP   | QTY   | MFG PART #                                            | MANUFACTURER                         | VALUE                        | DESCRIPTION                                                                                                                                                |
-|----------------------------------------------|-----------|-------|-------------------------------------------------------|--------------------------------------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ALRT, SCL, SCL1, SDA, SDA1                   | -         | 5     | 5002                                                  | KEYSTONE                             | N/A                          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                                                      |
-| C1, C4, C7, C26                              | -         | 4     | C0402C105K8PAC                                        | KEMET                                | 1UF                          | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                    |
-| C2, C6, C12-C15, C21, C22, C24, C25, C28-C38 | -         | 21    | GRM155R71E104KE14                                     | MURATA                               | 0.1UF                        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                               |
-| C3                                           | -         | 1     | LMK105B7474KV                                         | PANASONIC                            | 0.47UF                       | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                |
-| C5                                           | -         | 1     | C0402C103K5RAC;GRM155R71H10 3KA88;C1005X7R1H103K050BE | KEMET;MURATA;TDK                     | 0.01UF                       | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                |
-| C9                                           | -         | 1     | GRM155R71A104JA01                                     | MURATA                               | 0.1UF                        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                  |
-| C20, C23, C27                                | -         | 3     | GRM155R61A475MEAA                                     | MURATA                               | 4.7UF                        | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                                  |
-| C39, C40                                     | -         | 2     | C0402C0G500270JNP; GRM1555C1H270JA01                  | VENKEL LTD.;MURATA                   | 27PF                         | CAPACITOR; SMT; 0402; CERAMIC; 27pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC                                                                   |
-| D1                                           | -         | 1     | LTST-C190CKT                                          | LITE-ON ELECTRONICS INC.             | LTST-C190CKT                 | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC                                                                            |
-| D2-D4, D8                                    | -         | 4     | BZX384-C5V6                                           | NXP                                  | 5.6V                         | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC                                                                                   |
-| D5, D6                                       | -         | 2     | MBR0520                                               | MICRO COMMERCIAL COMPONENTS          | MBR0520                      | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD-123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC                                                                     |
-| D7                                           | -         | 1     | RB520G-30                                             | GENERIC PART                         | RB520G-30                    | DIODE; SCH; SCHOTTKY BARRIER DIODE; SMT (SOD-723); PIV=30V; IF=0.1A                                                                                        |
-| DGND, GND                                    | -         | 2     | 5011                                                  | KEYSTONE                             | N/A                          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                    |
-| DS1, DS2 J1                                  | - -       | 2 1   | LTST-C190GKT 10118193-0001LF                          | LITE-ON ELECTRONICS INC. FCI CONNECT | LTST-C190GKT 10118193-0001LF | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |
-| J2                                           | -         | 1     | PBC02SAAN                                             | SULLINS ELECTRONICS CORP.            | PBC02SAAN                    | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125                                                                     |
-| L1-L3                                        | -         | 3     | BLM18AG601SN1                                         | MURATA                               | 600                          | DEGC; INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A                                                                                               |
-| MISC1                                        | -         | 1     | AK67421-1-R                                           | ASSMANN                              | AK67421-1-R                  | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS                                                 |
-| R1                                           | -         | 1     | RC0402JR-070RL; CR0402-16W- 000RJT                    | YAGEO PHYCOMP;VENKEL LTD.            | 0                            | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                                                                                      |
-| R2, R9                                       | -         | 2     | ERJ-2RKF27R0X;RC0402FR-0727RL                         | PANASONIC;YAGEO PHICOMP              | 27                           | RESISTOR, 0402, 27 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                                    |
-| R5                                           | -         | 1     | KRL1220E-M-R010-F                                     | SUSUMU CO LTD.                       | 0.01                         | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W                                                                                                             |
-| R6, R14-R16, R34                             | -         | 5     | CRCW04021K00FK; RC0402FR- 071KL                       | VISHAY DALE;YAGEO PHICOMP            | 1K                           | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                        |
-| R8, R12, R13                                 | -         | 3     | CRCW0402150RFK; 9C04021A1500FL                        | VISHAY DALE;YAGEO                    | 150                          | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                   |
-| R11                                          | -         | 1     | CR0402-16W-3650FT                                     | VENKEL LTD.                          | 365                          | RESISTOR; 0402; 365 OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                                                    |
-| R20 R23, R26                                 | - -       | 1 2   | CRCW040210K0JN RC0805JR-070RL                         | VISHAY DALE YAGEO PHYCOMP            | 10K 0                        | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.063W; THICK FILM RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM                                              |
-| R33                                          | -         | 1     | CRCW040212K0FK                                        | VISHAY DALE                          | 12K                          | RESISTOR, 0402, 12K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                                   |
-| R35, R36, R38, R39                           | -         | 4     | ERJ-2GE0R00X                                          | PANASONIC                            | 0                            | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                       |
-| R37 R40, R41                                 | - -       | 1 2   | CRCW04021M00FK CRCW04024K70FK                         | VISHAY DALE VISHAY DALE              | 1M 4.7K                      | RESISTOR; 0402; 1M; 1%; 100PPM; 0.0625W; THICK FILM RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                              |
-| R42, R43                                     | -         | 2     | ERJ-2RKF1001X                                         | PANASONIC                            | 1K                           | RESISTOR; 0402; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                      |
-| R46, R47                                     | -         | 2     | CRCW0402470RFK                                        | VISHAY DALE                          | 470                          | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                                   |
-| RT1                                          | -         | 1     | NCP15XH103F03RC                                       | MURATA                               | 10K                          | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1%                                                                                         |
-| S1                                           | -         | 1     | EVQ-Q2K03W                                            | PANASONIC                            | EVQ-Q2K03W                   | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC                                                                 |
-| T1                                           | -         | 1     | TGM-040P3RL                                           | HALO ELECTRONICS INC                 | TGM-040P3RL                  | TRANSFORMER; SMT; 1:1:1.3:1.3; PCMCIA DC/DC CONVERTER ; CODE: T1433+2C; PKG.                                                                               |
-| U1                                           | -         | 1     | MAX17301G+                                            | MAXIM                                | MAX17301G+                   | EVKIT PART - IC; BC26; MAX17301G+; PKG. OUTLINE DRAWING: 21-0137; PKG. LAND PATTERN: 90-0063                                                               |
-| U2                                           | -         | 1     | FT2232HL                                              | FUTURE TECHNOLOGY DEVICES INTL LTD.  | FT2232HL                     | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64                                                                                            |
-| U3                                           | -         | 1     | MAX14937AWE+                                          | MAXIM                                | MAX14937AWE+                 | IC; ISO; TWO CHANNEL; 5KVRMS I2C ISOLATOR; WSOIC16 POWER                                                                                                   |
-| U4                                           | -         | 1     | MAX13253ATB+                                          | MAXIM                                | MAX13253ATB+                 | IC; DRV; 1A SPREAD-SPECTRUM; PUSH-PULL; TRANSFORMER DRIVER FOR ISOLATED SUPPLIES; TDFN10-EP                                                                |
-| U5, U6                                       | -         | 2     | MAX8511EXK33+                                         | MAXIM                                | MAX8511EXK33                 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC                                                         |
-| Y1                                           | -         | 1 1   | 7M-12.000MAAJ MAX17301GSOLDERDOWN                     | TXC CORPORATION MAXIM                | 12MHZ PCB                    | CRYSTAL; SMT; 18PF; 12MHZ; +/-30PPM; +/-30PPM PCB:MAX17301GSOLDERDOWN                                                                                      |
-| PCB                                          | -         |       | GRM1555C1E102JA01D;                                   | MURATA;TDK                           |                              |                                                                                                                                                            |
-| C16-C18                                      | DNP       | 0     | C1005C0G1E102J050BA                                   |                                      | 1000PF                       | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                 |
-| F1                                           | DNP       | 0     | SFR-0405A                                             | DEXERIALS                            | SFR-0405A                    | IC; PROT; SELF CONTROL PROTECTOR; SMT ;                                                                                                                    |
-| J3                                           | DNP       | 0     | PBC04DAAN                                             | SULLINS ELECTRONICS CORP.            | PBC04DAAN                    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65 DEGC TO +125 DEGC                                                                           |
-| Q1 Q2                                        | DNP DNP   | 0 0   | FCAB21490L 2N7002                                     | PANASONIC NXP                        | FCAB21490L 2N7002            | TRAN; NCH; CSP10; PD-(0.54W); IGSS-(0.000010A); VGS-(+/-8V); TRAN; N-CHANNEL TRENCH MOSFET; NCH; SOT-23; PD-(0.83W); I-(0.3A); V-(60V)                     |
-| Q3                                           | DNP       | 0     | FDPC4044                                              | ON SEMICONDUCTOR                     | FDPC4044                     | TRAN; COMMON DRAIN N-CHANNEL POWERTRENCH MOSFET; NCH; POWERCLIP-33; PD-(2.7W); I-(27A); V-(30V)                                                            |
-| Q5, Q6                                       | DNP       | 0     | NDS8410A                                              | FAIRCHILD SEMICONDUCTOR              | NDS8410                      | MOSFET, N-CHANNEL, SO-8, PD=2.5W, ID=+/-10A, VDSS=30V, VGS=-20V, VSD=0.8V, RDS(ON)=0.013Ohm, -55degC TO +150degC                                           |
-| R7, R24 R3, R4, R50                          | DNP DNP   | 0 0   | RC0805JR-070RL N/A                                    | YAGEO PHYCOMP N/A                    | 0 OPEN                       | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM RESISTOR; 0402; OPEN; FORMFACTOR                                                                     |
+| REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| ALRT, SCL, SCL1, SDA, SDA1 | - | 5 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| C1, C4, C7, C26 | - | 4 | C0402C105K8PAC | KEMET | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C2, C6, C12-C15, C21, C22, C24, C25, C28-C38 | - | 21 | GRM155R71E104KE14 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C3 | - | 1 | LMK105B7474KV | PANASONIC | 0.47UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C5 | - | 1 | C0402C103K5RAC;GRM155R71H10 3KA88;C1005X7R1H103K050BE | KEMET;MURATA;TDK | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C9 | - | 1 | GRM155R71A104JA01 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C20, C23, C27 | - | 3 | GRM155R61A475MEAA | MURATA | 4.7UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C39, C40 | - | 2 | C0402C0G500270JNP; GRM1555C1H270JA01 | VENKEL LTD.;MURATA | 27PF | CAPACITOR; SMT; 0402; CERAMIC; 27pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC |
+| D1 | - | 1 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | LTST-C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC |
+| D2-D4, D8 | - | 4 | BZX384-C5V6 | NXP | 5.6V | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC |
+| D5, D6 | - | 2 | MBR0520 | MICRO COMMERCIAL COMPONENTS | MBR0520 | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD-123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC |
+| D7 | - | 1 | RB520G-30 | GENERIC PART | RB520G-30 | DIODE; SCH; SCHOTTKY BARRIER DIODE; SMT (SOD-723); PIV=30V; IF=0.1A |
+| DGND, GND | - | 2 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| DS1, DS2 J1 | - - | 2 1 | LTST-C190GKT 10118193-0001LF | LITE-ON ELECTRONICS INC. FCI CONNECT | LTST-C190GKT 10118193-0001LF | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |
+| J2 | - | 1 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 |
+| L1-L3 | - | 3 | BLM18AG601SN1 | MURATA | 600 | DEGC; INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A |
+| MISC1 | - | 1 | AK67421-1-R | ASSMANN | AK67421-1-R | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS |
+| R1 | - | 1 | RC0402JR-070RL; CR0402-16W- 000RJT | YAGEO PHYCOMP;VENKEL LTD. | 0 | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+| R2, R9 | - | 2 | ERJ-2RKF27R0X;RC0402FR-0727RL | PANASONIC;YAGEO PHICOMP | 27 | RESISTOR, 0402, 27 OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R5 | - | 1 | KRL1220E-M-R010-F | SUSUMU CO LTD. | 0.01 | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W |
+| R6, R14-R16, R34 | - | 5 | CRCW04021K00FK; RC0402FR- 071KL | VISHAY DALE;YAGEO PHICOMP | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |
+| R8, R12, R13 | - | 3 | CRCW0402150RFK; 9C04021A1500FL | VISHAY DALE;YAGEO | 150 | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM |
+| R11 | - | 1 | CR0402-16W-3650FT | VENKEL LTD. | 365 | RESISTOR; 0402; 365 OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R20 R23, R26 | - - | 1 2 | CRCW040210K0JN RC0805JR-070RL | VISHAY DALE YAGEO PHYCOMP | 10K 0 | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.063W; THICK FILM RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM |
+| R33 | - | 1 | CRCW040212K0FK | VISHAY DALE | 12K | RESISTOR, 0402, 12K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R35, R36, R38, R39 | - | 4 | ERJ-2GE0R00X | PANASONIC | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| R37 R40, R41 | - - | 1 2 | CRCW04021M00FK CRCW04024K70FK | VISHAY DALE VISHAY DALE | 1M 4.7K | RESISTOR; 0402; 1M; 1%; 100PPM; 0.0625W; THICK FILM RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R42, R43 | - | 2 | ERJ-2RKF1001X | PANASONIC | 1K | RESISTOR; 0402; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| R46, R47 | - | 2 | CRCW0402470RFK | VISHAY DALE | 470 | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| RT1 | - | 1 | NCP15XH103F03RC | MURATA | 10K | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1% |
+| S1 | - | 1 | EVQ-Q2K03W | PANASONIC | EVQ-Q2K03W | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC |
+| T1 | - | 1 | TGM-040P3RL | HALO ELECTRONICS INC | TGM-040P3RL | TRANSFORMER; SMT; 1:1:1.3:1.3; PCMCIA DC/DC CONVERTER ; CODE: T1433+2C; PKG. |
+| U1 | - | 1 | MAX17301G+ | MAXIM | MAX17301G+ | EVKIT PART - IC; BC26; MAX17301G+; PKG. OUTLINE DRAWING: 21-0137; PKG. LAND PATTERN: 90-0063 |
+| U2 | - | 1 | FT2232HL | FUTURE TECHNOLOGY DEVICES INTL LTD. | FT2232HL | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64 |
+| U3 | - | 1 | MAX14937AWE+ | MAXIM | MAX14937AWE+ | IC; ISO; TWO CHANNEL; 5KVRMS I2C ISOLATOR; WSOIC16 POWER |
+| U4 | - | 1 | MAX13253ATB+ | MAXIM | MAX13253ATB+ | IC; DRV; 1A SPREAD-SPECTRUM; PUSH-PULL; TRANSFORMER DRIVER FOR ISOLATED SUPPLIES; TDFN10-EP |
+| U5, U6 | - | 2 | MAX8511EXK33+ | MAXIM | MAX8511EXK33 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC |
+| Y1 | - | 1 1 | 7M-12.000MAAJ MAX17301GSOLDERDOWN | TXC CORPORATION MAXIM | 12MHZ PCB | CRYSTAL; SMT; 18PF; 12MHZ; +/-30PPM; +/-30PPM PCB:MAX17301GSOLDERDOWN |
+| PCB | - |  | GRM1555C1E102JA01D; | MURATA;TDK |  |  |
+| C16-C18 | DNP | 0 | C1005C0G1E102J050BA |  | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| F1 | DNP | 0 | SFR-0405A | DEXERIALS | SFR-0405A | IC; PROT; SELF CONTROL PROTECTOR; SMT ; |
+| J3 | DNP | 0 | PBC04DAAN | SULLINS ELECTRONICS CORP. | PBC04DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65 DEGC TO +125 DEGC |
+| Q1 Q2 | DNP DNP | 0 0 | FCAB21490L 2N7002 | PANASONIC NXP | FCAB21490L 2N7002 | TRAN; NCH; CSP10; PD-(0.54W); IGSS-(0.000010A); VGS-(+/-8V); TRAN; N-CHANNEL TRENCH MOSFET; NCH; SOT-23; PD-(0.83W); I-(0.3A); V-(60V) |
+| Q3 | DNP | 0 | FDPC4044 | ON SEMICONDUCTOR | FDPC4044 | TRAN; COMMON DRAIN N-CHANNEL POWERTRENCH MOSFET; NCH; POWERCLIP-33; PD-(2.7W); I-(27A); V-(30V) |
+| Q5, Q6 | DNP | 0 | NDS8410A | FAIRCHILD SEMICONDUCTOR | NDS8410 | MOSFET, N-CHANNEL, SO-8, PD=2.5W, ID=+/-10A, VDSS=30V, VGS=-20V, VSD=0.8V, RDS(ON)=0.013Ohm, -55degC TO +150degC |
+| R7, R24 R3, R4, R50 | DNP DNP | 0 0 | RC0805JR-070RL N/A | YAGEO PHYCOMP N/A | 0 OPEN | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM RESISTOR; 0402; OPEN; FORMFACTOR |
 
 NOTE: DNI--&gt; DO NOT INSTALL(PACKOUT) ; DNP--&gt; DO NOT PROCURE
 
 ## MAX173xxG EV Kit BOM U1 Ordering Guide
 
-| EV KIT PART NUMBER   | U1 ORDERING INFORMATION   |
-|----------------------|---------------------------|
-| MAX17301GEVKIT#      | MAX17301G+                |
-| MAX17311GEVKIT#      | MAX17311G+                |
-| MAX17302GEVKIT#      | MAX17302G+                |
-| MAX17312GEVKIT#      | MAX17312G+                |
-| MAX17303GEVKIT#      | MAX17303G+                |
-| MAX17313GEVKIT#      | MAX17313G+                |
+| EV KIT PART NUMBER | U1 ORDERING INFORMATION |
+| - | - |
+| MAX17301GEVKIT# | MAX17301G+ |
+| MAX17311GEVKIT# | MAX17311G+ |
+| MAX17302GEVKIT# | MAX17302G+ |
+| MAX17312GEVKIT# | MAX17312G+ |
+| MAX17303GEVKIT# | MAX17303G+ |
+| MAX17313GEVKIT# | MAX17313G+ |
 
 Evaluates: MAX17300-MAX17303/ MAX17310-MAX17313
 
@@ -677,57 +677,57 @@ MAX17310-MAX17313
 
 ## MAX173xxX EV Kit Bill of Materials
 
-| REF_DES                                  | DNI/DNP   | QTY          | MFG PART #                                            | MANUFACTURER                             | VALUE                                   | DESCRIPTION                                                                                                                                     |
-|------------------------------------------|-----------|--------------|-------------------------------------------------------|------------------------------------------|-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------|
-| ALRT, SCL, SCL1, SDA, SDA1               | -         | 5            | 5002                                                  | KEYSTONE                                 | N/A                                     | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                                           |
-| C1, C4, C7, C26                          | -         | 4            | C0402C105K8PAC                                        | KEMET                                    | 1UF                                     | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                         |
-| C2, C12-C15, C21, C22, C24, C25, C28-C38 | -         | 20           | GRM155R71E104KE14                                     | MURATA                                   | 0.1UF                                   | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                    |
-| C3                                       | -         | 1            | GRM155R61A474KE15                                     | MURATA                                   | 0.47UF                                  | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R-                                                     |
-| C5                                       | -         | 1            | C0402C103K5RAC;GRM155R71H103KA8 8;C1005X7R1H103K050BE | KEMET;MURATA;TDK                         | 0.01UF                                  | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                     |
-| C6, C9                                   | -         | 2            | GRM155R71A104JA01                                     | MURATA                                   | 0.1UF                                   | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                       |
-| C16-C18                                  | -         | 3            | GRM1555C1E102JA01D;                                   | MURATA;TDK                               | 1000PF                                  | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                      |
-| C20, C23, C27                            | -         | 3            | C1005C0G1E102J050BA GRM155R61A475MEAA                 | MURATA                                   | 4.7UF                                   | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                                       |
-| C39, C40                                 | -         | 2            | C0402C0G500270JNP; GRM1555C1H270JA01                  | VENKEL LTD.;MURATA                       | 27PF                                    | CAPACITOR; SMT; 0402; CERAMIC; 27pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC                                                        |
-| D1                                       | -         | 1            | LTST-C190CKT                                          | LITE-ON ELECTRONICS INC.                 | LTST-C190CKT                            | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85                                                                      |
-| D2-D4, D8                                | -         | 4            | BZX384-C5V6                                           | NXP                                      | 5.6V                                    | DEGC DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC                                                                   |
-| D5, D6 D7                                | - -       | 2 1          | MBR0520 RB520G-30                                     | MICRO COMMERCIAL COMPONENTS GENERIC PART | MBR0520 RB520G-30                       | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD-123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC                                                          |
-| DGND, GND                                |           | 2            | 5011                                                  |                                          | N/A                                     | DIODE; SCH; SCHOTTKY BARRIER DIODE; SMT (SOD-723); PIV=30V; IF=0.1A BRONZE                                                                      |
-|                                          | -         |              |                                                       | KEYSTONE                                 |                                         | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR WIRE SILVER PLATE FINISH;                                |
-| DS1, DS2 J1                              | - -       | 2 1          | LTST-C190GKT 10118193-0001LF                          | LITE-ON ELECTRONICS INC. FCI CONNECT     | LTST-C190GKT 10118193-0001LF CONNECTOR; | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |
-|                                          |           |              |                                                       | SULLINS ELECTRONICS CORP.                |                                         | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125                                                          |
-| J2                                       | -         | 1            | PBC02SAAN                                             |                                          | PBC02SAAN                               | DEGC; INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A                                                                                    |
-| L1-L3 MISC1                              | - -       | 3 1          | BLM18AG601SN1 AK67421-1-R                             | MURATA ASSMANN                           | 600 AK67421-1-R                         | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS                                      |
-| R1                                       | -         | 1            | RC0402JR-070RL; CR0402-16W-000RJT                     | YAGEO PHYCOMP;VENKEL                     | 0                                       | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                                                                           |
-|                                          |           |              |                                                       | LTD.                                     | 27                                      | RESISTOR, 0402, 27 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                         |
-| R2, R9 R5                                | - -       | 2 1          | ERJ-2RKF27R0X;RC0402FR-0727RL KRL1220E-M-R010-F       | PANASONIC;YAGEO PHICOMP SUSUMU CO LTD.   | 0.01                                    | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W                                                                                                  |
-| R6, R14-R16,                             | -         | 5            | CRCW04021K00FK; RC0402FR-071KL                        | VISHAY DALE;YAGEO PHICOMP                | 1K                                      | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                             |
-| R34                                      |           |              |                                                       | VISHAY DALE;YAGEO                        | 150                                     | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                                                                        |
-| R8, R12, R13 R11                         | - -       | 3            | CRCW0402150RFK; 9C04021A1500FL CR0402-16W-3650FT      | VENKEL LTD.                              | 365                                     | RESISTOR; 0402; 365 OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                                         |
-| R20                                      | -         | 1 1          | CRCW040210K0JN                                        | VISHAY DALE                              | 10K                                     | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.063W; THICK FILM                                                                                         |
-| R23, R26                                 | -         | 2            | RC0805JR-070RL                                        | YAGEO PHYCOMP                            | 0                                       | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM                                                                                           |
-| R33                                      | -         | 1            | CRCW040212K0FK                                        | VISHAY DALE                              | 12K                                     | RESISTOR, 0402, 12K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                        |
-| R35, R36, R38, R39                       | -         | 4            | ERJ-2GE0R00X                                          | PANASONIC                                | 0                                       | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                            |
-| R37                                      | -         | 1            | CRCW04021M00FK                                        | VISHAY DALE                              | 1M                                      | RESISTOR; 0402; 1M; 1%; 100PPM; 0.0625W; THICK FILM                                                                                             |
-| R40, R41                                 | -         | 2            | CRCW04024K70FK                                        | VISHAY DALE                              | 4.7K                                    | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                                       |
-| R42, R43                                 | -         | 2            | ERJ-2RKF1001X                                         | PANASONIC                                | 1K                                      | RESISTOR; 0402; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                           |
-| R46, R47                                 |           | 2            | CRCW0402470RFK                                        | VISHAY DALE                              | 470 10K                                 | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1%                     |
-| RT1                                      | - -       | 1            | NCP15XH103F03RC                                       | MURATA                                   | EVQ-Q2K03W                              |                                                                                                                                                 |
-| S1                                       | -         | 1 EVQ-Q2K03W |                                                       | PANASONIC                                |                                         | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC                                                      |
-| T1                                       | -         | 1            | TGM-040P3RL                                           | HALO ELECTRONICS INC                     | TGM-040P3RL                             | TRANSFORMER; SMT; 1:1:1.3:1.3; PCMCIA DC/DC CONVERTER ;                                                                                         |
-| U1                                       | -         | 1            | MAX17301X+                                            | MAXIM                                    | MAX17301X+                              | EVKIT PART - IC; BC26; MAX17301X+; PACKAGE OUTLINE DRAWING: 21-100256; PACKAGE CODE: W151H2+1; 0.50MM PITCH                                     |
-| U2                                       | -         | 1            | FT2232HL                                              | FUTURE TECHNOLOGY DEVICES INTL LTD.      | FT2232HL                                | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64                                                                                 |
-| U3                                       | -         | 1            | MAX14937AWE+                                          | MAXIM                                    | MAX14937AWE+                            | IC; ISO; TWO CHANNEL; 5KVRMS I2C ISOLATOR; WSOIC16                                                                                              |
-| U4                                       | -         | 1            | MAX13253ATB+                                          | MAXIM                                    | MAX13253ATB+                            | IC; DRV; 1A SPREAD-SPECTRUM; PUSH-PULL; TRANSFORMER DRIVER FOR ISOLATED POWER SUPPLIES; TDFN10-EP                                               |
-| U5, U6                                   | -         | 2            | MAX8511EXK33+                                         | MAXIM                                    | MAX8511EXK33                            | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC +/-30PPM                                     |
-| Y1 PCB                                   | - -       | 1            | 7M-12.000MAAJ MAX17301XSOLDERDOWN                     | TXC CORPORATION MAXIM                    | 12MHZ PCB                               | CRYSTAL; SMT; 18PF; 12MHZ; +/-30PPM; PCB:MAX17301XSOLDERDOWN                                                                                    |
-|                                          |           | 1            |                                                       |                                          |                                         |                                                                                                                                                 |
-| F1                                       | DNP       | 0            | SFR-0405A                                             | DEXERIALS CORP.                          | SFR-0405A PBC04DAAN                     | IC; PROT; SELF CONTROL PROTECTOR; SMT ; DEGC TO +125 DEGC                                                                                       |
-| J3 Q1                                    | DNP DNP   | 0            | PBC04DAAN FCAB21490L                                  | SULLINS ELECTRONICS PANASONIC            | FCAB21490L                              | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65 TRAN; NCH; CSP10; PD-(0.54W); IGSS-(0.000010A); VGS-(+/-8V);                     |
-| Q2                                       | DNP       | 0 0          | 2N7002                                                | NXP                                      | 2N7002                                  | TRAN; N-CHANNEL TRENCH MOSFET; NCH; SOT-23; PD-(0.83W); I-(0.3A);                                                                               |
-| Q3                                       | DNP       | 0            | FDPC4044                                              | ON SEMICONDUCTOR                         | FDPC4044                                | V-(60V) TRAN; COMMONDRAIN N-CHANNEL POWERTRENCH MOSFET; NCH; POWERCLIP-33; PD-(2.7W); I-(27A); V-                                               |
-|                                          |           |              |                                                       |                                          |                                         | (30V) RDS(ON)=0.013Ohm, -                                                                                                                       |
-| Q5, Q6 R7, R24                           | DNP       | 0            | NDS8410A                                              | FAIRCHILD SEMICONDUCTOR                  | NDS8410                                 | MOSFET, N-CHANNEL, SO-8, PD=2.5W, ID=+/-10A, VDSS=30V, VGS=-20V, VSD=0.8V, 55degC TO +150degC                                                   |
-| R3, R4, R50                              | DNP DNP   | 0 0          | RC0805JR-070RL N/A                                    | YAGEO PHYCOMP N/A                        | 0 OPEN                                  | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM RESISTOR; 0402; OPEN; FORMFACTOR                                                          |
+| REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| ALRT, SCL, SCL1, SDA, SDA1 | - | 5 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| C1, C4, C7, C26 | - | 4 | C0402C105K8PAC | KEMET | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C2, C12-C15, C21, C22, C24, C25, C28-C38 | - | 20 | GRM155R71E104KE14 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C3 | - | 1 | GRM155R61A474KE15 | MURATA | 0.47UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R- |
+| C5 | - | 1 | C0402C103K5RAC;GRM155R71H103KA8 8;C1005X7R1H103K050BE | KEMET;MURATA;TDK | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C6, C9 | - | 2 | GRM155R71A104JA01 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C16-C18 | - | 3 | GRM1555C1E102JA01D; | MURATA;TDK | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| C20, C23, C27 | - | 3 | C1005C0G1E102J050BA GRM155R61A475MEAA | MURATA | 4.7UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C39, C40 | - | 2 | C0402C0G500270JNP; GRM1555C1H270JA01 | VENKEL LTD.;MURATA | 27PF | CAPACITOR; SMT; 0402; CERAMIC; 27pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC |
+| D1 | - | 1 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | LTST-C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 |
+| D2-D4, D8 | - | 4 | BZX384-C5V6 | NXP | 5.6V | DEGC DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC |
+| D5, D6 D7 | - - | 2 1 | MBR0520 RB520G-30 | MICRO COMMERCIAL COMPONENTS GENERIC PART | MBR0520 RB520G-30 | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD-123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC |
+| DGND, GND |  | 2 | 5011 |  | N/A | DIODE; SCH; SCHOTTKY BARRIER DIODE; SMT (SOD-723); PIV=30V; IF=0.1A BRONZE |
+|  | - |  |  | KEYSTONE |  | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR WIRE SILVER PLATE FINISH; |
+| DS1, DS2 J1 | - - | 2 1 | LTST-C190GKT 10118193-0001LF | LITE-ON ELECTRONICS INC. FCI CONNECT | LTST-C190GKT 10118193-0001LF CONNECTOR; | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |
+|  |  |  |  | SULLINS ELECTRONICS CORP. |  | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 |
+| J2 | - | 1 | PBC02SAAN |  | PBC02SAAN | DEGC; INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A |
+| L1-L3 MISC1 | - - | 3 1 | BLM18AG601SN1 AK67421-1-R | MURATA ASSMANN | 600 AK67421-1-R | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS |
+| R1 | - | 1 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP;VENKEL | 0 | RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+|  |  |  |  | LTD. | 27 | RESISTOR, 0402, 27 OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R2, R9 R5 | - - | 2 1 | ERJ-2RKF27R0X;RC0402FR-0727RL KRL1220E-M-R010-F | PANASONIC;YAGEO PHICOMP SUSUMU CO LTD. | 0.01 | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W |
+| R6, R14-R16, | - | 5 | CRCW04021K00FK; RC0402FR-071KL | VISHAY DALE;YAGEO PHICOMP | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |
+| R34 |  |  |  | VISHAY DALE;YAGEO | 150 | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM |
+| R8, R12, R13 R11 | - - | 3 | CRCW0402150RFK; 9C04021A1500FL CR0402-16W-3650FT | VENKEL LTD. | 365 | RESISTOR; 0402; 365 OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R20 | - | 1 1 | CRCW040210K0JN | VISHAY DALE | 10K | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.063W; THICK FILM |
+| R23, R26 | - | 2 | RC0805JR-070RL | YAGEO PHYCOMP | 0 | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM |
+| R33 | - | 1 | CRCW040212K0FK | VISHAY DALE | 12K | RESISTOR, 0402, 12K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R35, R36, R38, R39 | - | 4 | ERJ-2GE0R00X | PANASONIC | 0 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| R37 | - | 1 | CRCW04021M00FK | VISHAY DALE | 1M | RESISTOR; 0402; 1M; 1%; 100PPM; 0.0625W; THICK FILM |
+| R40, R41 | - | 2 | CRCW04024K70FK | VISHAY DALE | 4.7K | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R42, R43 | - | 2 | ERJ-2RKF1001X | PANASONIC | 1K | RESISTOR; 0402; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| R46, R47 |  | 2 | CRCW0402470RFK | VISHAY DALE | 470 10K | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1% |
+| RT1 | - - | 1 | NCP15XH103F03RC | MURATA | EVQ-Q2K03W |  |
+| S1 | - | 1 EVQ-Q2K03W |  | PANASONIC |  | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC |
+| T1 | - | 1 | TGM-040P3RL | HALO ELECTRONICS INC | TGM-040P3RL | TRANSFORMER; SMT; 1:1:1.3:1.3; PCMCIA DC/DC CONVERTER ; |
+| U1 | - | 1 | MAX17301X+ | MAXIM | MAX17301X+ | EVKIT PART - IC; BC26; MAX17301X+; PACKAGE OUTLINE DRAWING: 21-100256; PACKAGE CODE: W151H2+1; 0.50MM PITCH |
+| U2 | - | 1 | FT2232HL | FUTURE TECHNOLOGY DEVICES INTL LTD. | FT2232HL | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64 |
+| U3 | - | 1 | MAX14937AWE+ | MAXIM | MAX14937AWE+ | IC; ISO; TWO CHANNEL; 5KVRMS I2C ISOLATOR; WSOIC16 |
+| U4 | - | 1 | MAX13253ATB+ | MAXIM | MAX13253ATB+ | IC; DRV; 1A SPREAD-SPECTRUM; PUSH-PULL; TRANSFORMER DRIVER FOR ISOLATED POWER SUPPLIES; TDFN10-EP |
+| U5, U6 | - | 2 | MAX8511EXK33+ | MAXIM | MAX8511EXK33 | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 ; -40 DEGC TO +85 DEGC +/-30PPM |
+| Y1 PCB | - - | 1 | 7M-12.000MAAJ MAX17301XSOLDERDOWN | TXC CORPORATION MAXIM | 12MHZ PCB | CRYSTAL; SMT; 18PF; 12MHZ; +/-30PPM; PCB:MAX17301XSOLDERDOWN |
+|  |  | 1 |  |  |  |  |
+| F1 | DNP | 0 | SFR-0405A | DEXERIALS CORP. | SFR-0405A PBC04DAAN | IC; PROT; SELF CONTROL PROTECTOR; SMT ; DEGC TO +125 DEGC |
+| J3 Q1 | DNP DNP | 0 | PBC04DAAN FCAB21490L | SULLINS ELECTRONICS PANASONIC | FCAB21490L | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS; -65 TRAN; NCH; CSP10; PD-(0.54W); IGSS-(0.000010A); VGS-(+/-8V); |
+| Q2 | DNP | 0 0 | 2N7002 | NXP | 2N7002 | TRAN; N-CHANNEL TRENCH MOSFET; NCH; SOT-23; PD-(0.83W); I-(0.3A); |
+| Q3 | DNP | 0 | FDPC4044 | ON SEMICONDUCTOR | FDPC4044 | V-(60V) TRAN; COMMONDRAIN N-CHANNEL POWERTRENCH MOSFET; NCH; POWERCLIP-33; PD-(2.7W); I-(27A); V- |
+|  |  |  |  |  |  | (30V) RDS(ON)=0.013Ohm, - |
+| Q5, Q6 R7, R24 | DNP | 0 | NDS8410A | FAIRCHILD SEMICONDUCTOR | NDS8410 | MOSFET, N-CHANNEL, SO-8, PD=2.5W, ID=+/-10A, VDSS=30V, VGS=-20V, VSD=0.8V, 55degC TO +150degC |
+| R3, R4, R50 | DNP DNP | 0 0 | RC0805JR-070RL N/A | YAGEO PHYCOMP N/A | 0 OPEN | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM RESISTOR; 0402; OPEN; FORMFACTOR |
 
 NOTE: DNI--&gt; DO NOT INSTALL(PACKOUT) ; DNP--&gt; DO NOT PROCURE
 
@@ -737,14 +737,14 @@ Evaluates: MAX17300-MAX17303/ MAX17310-MAX17313
 
 ## MAX173xxX EV Kit BOM U1 Ordering Guide
 
-| EV KIT PART NUMBER   | U1 ORDERING INFORMATION   |
-|----------------------|---------------------------|
-| MAX17301XEVKIT#      | MAX17301X+                |
-| MAX17311XEVKIT#      | MAX17311X+                |
-| MAX17302XEVKIT#      | MAX17302X+                |
-| MAX17312XEVKIT#      | MAX17312X+                |
-| MAX17303XEVKIT#      | MAX17303X+                |
-| MAX17313XEVKIT#      | MAX17313X+                |
+| EV KIT PART NUMBER | U1 ORDERING INFORMATION |
+| - | - |
+| MAX17301XEVKIT# | MAX17301X+ |
+| MAX17311XEVKIT# | MAX17311X+ |
+| MAX17302XEVKIT# | MAX17302X+ |
+| MAX17312XEVKIT# | MAX17312X+ |
+| MAX17303XEVKIT# | MAX17303X+ |
+| MAX17313XEVKIT# | MAX17313X+ |
 
 │
 
@@ -808,47 +808,47 @@ MAX17310-MAX17313
 
 ## MAX173x0G EV Kit Bill of Materials
 
-| REF_DES                                      | DNI/DNP   |   QTY | MFG PART #                                                              | MANUFACTURER                                     | DESCRIPTION                                                                                                             |
-|----------------------------------------------|-----------|-------|-------------------------------------------------------------------------|--------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| ALRT, SCL, SCL1, SDA, SDA1                   | -         |     5 | 5002                                                                    | KEYSTONE                                         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR                                       |
-| BUMP1-BUMP4                                  | -         |     4 | SJ-5003(BLACK)                                                          | 3M ELECTRONIC SOLUTIONS DIVISION                 | BRONZE WIRE SILVER; BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER                    |
-| C1, C4, C7, C26                              | -         |     4 | C0402C105K8PAC;CC0402K RX5R6BB105                                       | KEMET;YAGEO                                      | POLYURETHANE CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                    |
-| C2, C6, C12-C15, C21, C22, C24, C25, C28-C38 | -         |    21 | GRM155R71E104KE14;C1005 X7R1E104K050BB;TMK105B7 104KVH;CGJ2B3X7R1E104K0 | MURATA;TDK;TAIYO YUDEN;TDK                       | CAP; SMT (0402); 0.1UF; 0.1; 25V; X7R; CERAMIC CHIP                                                                     |
-| C3                                           | -         |     1 | 50BB LMK105B7474KV;GRM155R7 1A474KE01                                   | PANASONIC;MURATA                                 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                             |
-| C5                                           | -         |     1 | C0402C103K5RAC;GRM155R 71H103KA88;C1005X7R1H10 3K050BE;CL05B103KB5NNN;  | KEMET;MURATA;TDK;SAMSUN G ELECTRONIC;TAIYO YUDEN | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                             |
-| C9                                           | -         |     1 | UMK105B7103KV GRM155R71A104JA01                                         | MURATA                                           | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R                               |
-| C20, C23, C27                                | -         |     3 | ZRB15XR61A475ME01; CL05A475MP5NRN;GRM155R 61A475MEAA;C1005X5R1A47       | MURATA;SAMSUNG;MURATA;T DK                       | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                               |
-| C39, C40                                     | -         |     2 | C0402C0G500270JNP; GRM1555C1H270JA01                                    | VENKEL LTD.;MURATA                               | CAPACITOR; SMT; 0402; CERAMIC; 27pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC                                |
-| D2-D4, D8                                    | -         |     4 | BZX384-C5V6                                                             | NXP                                              | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC                                                |
-| D5, D6                                       | -         |     2 | MBR0520                                                                 | MICRO COMMERCIAL COMPONENTS                      | DIODE; SCH; SCHOTTKYRECTIFIER; SMT (SOD-123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC                                   |
-| D7                                           | -         |     1 | RB520G-30                                                               | GENERIC PART                                     | DIODE; SCH; SCHOTTKYBARRIER DIODE; SMT (SOD-723); PIV=30V; IF=0.1A                                                      |
-| D9                                           | -         |     1 | RB751S40                                                                | FAIRCHILD SEMICONDUCTOR                          | DIODE; SCH; SMT (SOD-523F); PIV=40V; IF=0.03A                                                                           |
-| DGND, GND                                    | -         |     2 | 5011                                                                    | KEYSTONE                                         | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| DS1, DS2                                     | -         |     2 | LTST-C190GKT                                                            | LITE-ON ELECTRONICS INC.                         | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC                                      |
-| DS3                                          | -         |     1 | LTST-C190CKT                                                            | LITE-ON ELECTRONICS INC.                         | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC                                         |
-| J1                                           | -         |     1 | 10118193-0001LF                                                         | FCICONNECT                                       | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS                                                 |
-| J2                                           | -         |     1 | PBC02SAAN                                                               | SULLINS ELECTRONICS CORP.                        | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC;                            |
-| J3                                           | -         |     1 | PEC04DBAN                                                               | SULLINS CONNECTOR SOLUTIONS                      | CONNECTOR; MALE; THROUGH HOLE; 0.100IN CC; BREAKAWAYHEADER; RIGHT ANGLE; 8PINS                                          |
-| L1-L3                                        | -         |     3 | BLM18AG601SN1                                                           | MURATA                                           | INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A                                                                  |
-| MISC1                                        | -         |     1 | AK67421-1-R                                                             | ASSMANN                                          | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS              |
-| Q3                                           | -         |     1 | FDPC4044                                                                | ON SEMICONDUCTOR                                 | TRAN; COMMON DRAIN N-CHANNEL POWERTRENCH MOSFET; NCH; POWERCLIP-33; PD- (2.7W); I-(27A); V-(30V)                        |
-| Q4                                           | -         |     1 | BSS223PW                                                                | INFINEON                                         | TRAN; OPTIMOS SMALL-SIGNAL-TRANSISTOR; PCH; SOT323-3; PD-(0.25W); I-(-0.39A); V-(-20V)                                  |
-| R1                                           | -         |     1 | ERJ-2RKF10R0                                                            | PANASONIC                                        | RESISTOR; 0402; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                   |
-| R2, R9                                       | -         |     2 | ERJ-2RKF27R0X;RC0402FR- 0727RL;CRCW040227R0FK                           | PANASONIC;YAGEO PHICOMP;VISHAY DALE              | RESISTOR, 0402, 27 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                 |
-| R5                                           | -         |     1 | KRL1220E-M-R010-F                                                       | SUSUMU CO LTD.                                   | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W                                                                          |
-| R6, R14-R16, R34                             | -         |     5 | CRCW04021K00FK; RC0402FR- 071KL;MCR01MZPF1001                           | VISHAY DALE;YAGEO PHICOMP;ROHM SEMI              | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                     |
-| R7                                           | -         |     1 | ERJ-2RKF1004                                                            | PANASONIC                                        | RESISTOR; 0402; 1M OHM;1%; 100PPM; 0.10W; THICK FILM                                                                    |
-| R8, R12, R13                                 | -         |     3 | CRCW0402150RFK;                                                         | VISHAY DALE;YAGEO                                | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                                                |
-| R10                                          | -         |     1 | 9C04021A1500FL CR0402-16W-3650FT                                        | VENKEL LTD.                                      | RESISTOR; 0402; 365 OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                 |
-| R20                                          | -         |     1 | CRCW040210K0JN                                                          | VISHAY DALE                                      | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.063W; THICK FILM                                                                 |
-| R26                                          | -         |     1 | RC0805JR-070RL                                                          | YAGEO PHYCOMP                                    | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM                                                                   |
-| R33                                          | -         |     1 | CRCW040212K0FK;MCR01M                                                   | VISHAY DALE;ROHM                                 | RESISTOR, 0402, 12K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                |
-| R35, R36, R38, R39                           | -         |     4 | ZPF1202 ERJ-2GE0R00                                                     | SEMICONDUCTOR PANASONIC                          | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                    |
-| R37                                          | -         |     1 | CRCW04021M00FK                                                          | VISHAY DALE                                      | RESISTOR; 0402; 1M; 1%; 100PPM; 0.0625W; THICK FILM                                                                     |
-| R40, R41                                     | -         |     2 | CRCW04024K70FK;MCR01M ZPF4701                                           | VISHAY DALE;ROHM SEMICONDUCTOR                   | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                               |
-| R42, R43                                     | -         |     2 | PNM0402E5001BS                                                          | VISHAY DALE                                      | RESISTOR; 0402; 5K OHM; 0.1%; 25PPM; 0.05W; THIN FILM                                                                   |
-| R46, R47                                     | -         |     2 | CRCW0402470RFK                                                          | VISHAY DALE                                      | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                |
-| RT1                                          | -         |     1 | NCP15XH103F03                                                           | MURATA                                           | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1%                                                      |
+| REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - | - | - |
+| ALRT, SCL, SCL1, SDA, SDA1 | - | 5 | 5002 | KEYSTONE | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR |
+| BUMP1-BUMP4 | - | 4 | SJ-5003(BLACK) | 3M ELECTRONIC SOLUTIONS DIVISION | BRONZE WIRE SILVER; BUMPER; BLACK-HEMISPHERICAL SHAPE EVKIT EH0231; 0.44D/0.2BH; RESILIENT ELASTOMER |
+| C1, C4, C7, C26 | - | 4 | C0402C105K8PAC;CC0402K RX5R6BB105 | KEMET;YAGEO | POLYURETHANE CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C2, C6, C12-C15, C21, C22, C24, C25, C28-C38 | - | 21 | GRM155R71E104KE14;C1005 X7R1E104K050BB;TMK105B7 104KVH;CGJ2B3X7R1E104K0 | MURATA;TDK;TAIYO YUDEN;TDK | CAP; SMT (0402); 0.1UF; 0.1; 25V; X7R; CERAMIC CHIP |
+| C3 | - | 1 | 50BB LMK105B7474KV;GRM155R7 1A474KE01 | PANASONIC;MURATA | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C5 | - | 1 | C0402C103K5RAC;GRM155R 71H103KA88;C1005X7R1H10 3K050BE;CL05B103KB5NNN; | KEMET;MURATA;TDK;SAMSUN G ELECTRONIC;TAIYO YUDEN | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C9 | - | 1 | UMK105B7103KV GRM155R71A104JA01 | MURATA | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C20, C23, C27 | - | 3 | ZRB15XR61A475ME01; CL05A475MP5NRN;GRM155R 61A475MEAA;C1005X5R1A47 | MURATA;SAMSUNG;MURATA;T DK | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C39, C40 | - | 2 | C0402C0G500270JNP; GRM1555C1H270JA01 | VENKEL LTD.;MURATA | CAPACITOR; SMT; 0402; CERAMIC; 27pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC |
+| D2-D4, D8 | - | 4 | BZX384-C5V6 | NXP | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC |
+| D5, D6 | - | 2 | MBR0520 | MICRO COMMERCIAL COMPONENTS | DIODE; SCH; SCHOTTKYRECTIFIER; SMT (SOD-123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC |
+| D7 | - | 1 | RB520G-30 | GENERIC PART | DIODE; SCH; SCHOTTKYBARRIER DIODE; SMT (SOD-723); PIV=30V; IF=0.1A |
+| D9 | - | 1 | RB751S40 | FAIRCHILD SEMICONDUCTOR | DIODE; SCH; SMT (SOD-523F); PIV=40V; IF=0.03A |
+| DGND, GND | - | 2 | 5011 | KEYSTONE | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| DS1, DS2 | - | 2 | LTST-C190GKT | LITE-ON ELECTRONICS INC. | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC |
+| DS3 | - | 1 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC |
+| J1 | - | 1 | 10118193-0001LF | FCICONNECT | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |
+| J2 | - | 1 | PBC02SAAN | SULLINS ELECTRONICS CORP. | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC; |
+| J3 | - | 1 | PEC04DBAN | SULLINS CONNECTOR SOLUTIONS | CONNECTOR; MALE; THROUGH HOLE; 0.100IN CC; BREAKAWAYHEADER; RIGHT ANGLE; 8PINS |
+| L1-L3 | - | 3 | BLM18AG601SN1 | MURATA | INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A |
+| MISC1 | - | 1 | AK67421-1-R | ASSMANN | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS |
+| Q3 | - | 1 | FDPC4044 | ON SEMICONDUCTOR | TRAN; COMMON DRAIN N-CHANNEL POWERTRENCH MOSFET; NCH; POWERCLIP-33; PD- (2.7W); I-(27A); V-(30V) |
+| Q4 | - | 1 | BSS223PW | INFINEON | TRAN; OPTIMOS SMALL-SIGNAL-TRANSISTOR; PCH; SOT323-3; PD-(0.25W); I-(-0.39A); V-(-20V) |
+| R1 | - | 1 | ERJ-2RKF10R0 | PANASONIC | RESISTOR; 0402; 10 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| R2, R9 | - | 2 | ERJ-2RKF27R0X;RC0402FR- 0727RL;CRCW040227R0FK | PANASONIC;YAGEO PHICOMP;VISHAY DALE | RESISTOR, 0402, 27 OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R5 | - | 1 | KRL1220E-M-R010-F | SUSUMU CO LTD. | RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W |
+| R6, R14-R16, R34 | - | 5 | CRCW04021K00FK; RC0402FR- 071KL;MCR01MZPF1001 | VISHAY DALE;YAGEO PHICOMP;ROHM SEMI | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |
+| R7 | - | 1 | ERJ-2RKF1004 | PANASONIC | RESISTOR; 0402; 1M OHM;1%; 100PPM; 0.10W; THICK FILM |
+| R8, R12, R13 | - | 3 | CRCW0402150RFK; | VISHAY DALE;YAGEO | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM |
+| R10 | - | 1 | 9C04021A1500FL CR0402-16W-3650FT | VENKEL LTD. | RESISTOR; 0402; 365 OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R20 | - | 1 | CRCW040210K0JN | VISHAY DALE | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.063W; THICK FILM |
+| R26 | - | 1 | RC0805JR-070RL | YAGEO PHYCOMP | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM |
+| R33 | - | 1 | CRCW040212K0FK;MCR01M | VISHAY DALE;ROHM | RESISTOR, 0402, 12K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R35, R36, R38, R39 | - | 4 | ZPF1202 ERJ-2GE0R00 | SEMICONDUCTOR PANASONIC | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| R37 | - | 1 | CRCW04021M00FK | VISHAY DALE | RESISTOR; 0402; 1M; 1%; 100PPM; 0.0625W; THICK FILM |
+| R40, R41 | - | 2 | CRCW04024K70FK;MCR01M ZPF4701 | VISHAY DALE;ROHM SEMICONDUCTOR | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R42, R43 | - | 2 | PNM0402E5001BS | VISHAY DALE | RESISTOR; 0402; 5K OHM; 0.1%; 25PPM; 0.05W; THIN FILM |
+| R46, R47 | - | 2 | CRCW0402470RFK | VISHAY DALE | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| RT1 | - | 1 | NCP15XH103F03 | MURATA | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1% |
 
 Evaluates: MAX17300-MAX17303/ MAX17310-MAX17313
 
@@ -856,32 +856,32 @@ Evaluates: MAX17300-MAX17303/ MAX17310-MAX17313
 
 ## MAX173x0G EV Kit Bill of Materials (continued)
 
-| REF_DES   | DNI/DNP   |   QTY | MFG PART #                             | MANUFACTURER                        | DESCRIPTION                                                                                                                                                                                                                              |
-|-----------|-----------|-------|----------------------------------------|-------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| S1, S2    | -         |     2 | EVQ-Q2K03W                             | PANASONIC                           | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC                                                                                                                                               |
-| T1        | -         |     1 | TGM-040P3RL                            | HALO ELECTRONICS INC                | TRANSFORMER; SMT; 1:1:1.3:1.3; PCMCIA DC/DC CONVERTER ;                                                                                                                                                                                  |
-| U1        | -         |     1 | MAX17300G+                             | MAXIM                               | EVKIT PART - IC; MAX17300G+; 1-CELL MODELGAUGE M5 EZ FUEL GAUGE WITH PROTECTOR; INTERNAL SELF-DISCHARGE DETECTION AND SHA-256 AUTHENTICATION; PACKAGE OUTLINE DRAWING: 21-0137; PACKAGE CODE: T1433+2C; LAND PATTERN: 90-0063; TDFN14-EP |
-| U2        | -         |     1 | FT2232HL                               | FUTURE TECHNOLOGY DEVICES INTL LTD. | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64                                                                                                                                                                          |
-| U3        | -         |     1 | MAX14937AWE+                           | MAXIM                               | IC; ISO;TWO CHANNEL; 5KVRMS I2C ISOLATOR; WSOIC16                                                                                                                                                                                        |
-| U4        | -         |     1 | MAX13253ATB+                           | MAXIM                               | IC; DRV; 1A SPREAD-SPECTRUM; PUSH-PULL; TRANSFORMER DRIVER FOR ISOLATED POWER SUPPLIES; TDFN10-EP                                                                                                                                        |
-| U5, U6    | -         |     2 | MAX8511EXK33+                          | MAXIM                               | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5                                                                                                                                                              |
-| VUSB      | -         |     1 | 5000                                   | KEYSTONE                            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                                                                         |
-| Y1        | -         |     1 | 7M-12.000MAAJ                          | TXC CORPORATION                     | CRYSTAL; SMT; 18PF; 12MHZ; +/-30PPM; +/-30PPM                                                                                                                                                                                            |
-| PCB       | -         |     1 | MAX1730017310G                         | MAXIM                               | PCB:MAX1730017310G                                                                                                                                                                                                                       |
-| C16-C18   | DNP       |     0 | GRM1555C1E102JA01;C1005 C0G1E102J050BA | MURATA;TDK                          | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                                                                                               |
-| F1        | DNP       |     0 | SFR-0405A                              | DEXERIALS                           | IC; PROT; SELF CONTROL PROTECTOR; SMT ;                                                                                                                                                                                                  |
-| Q2        | DNP       |     0 | 2N7002                                 | NXP                                 | TRAN; N-CHANNEL TRENCH MOSFET; NCH; SOT-23; PD-(0.83W); I-(0.3A); V-(60V)                                                                                                                                                                |
-| Q5, Q6    | DNP       |     0 | NDS8410A                               | FAIRCHILD SEMICONDUCTOR             | MOSFET, N-CHANNEL, SO-8, PD=2.5W, ID=+/-10A, VDSS=30V, VGS=-20V, VSD=0.8V, RDS(ON)=0.013Ohm, -55degC TO +150degC                                                                                                                         |
-| R24       | DNP       |     0 | RC0805JR-070RL                         | YAGEO PHYCOMP                       | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM                                                                                                                                                                                    |
-| R50       | DNP       |     0 | N/A                                    | N/A                                 | RESISTOR; 0402; OPEN; FORMFACTOR                                                                                                                                                                                                         |
-|           |           |   105 |                                        |                                     |                                                                                                                                                                                                                                          |
+| REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - | - | - |
+| S1, S2 | - | 2 | EVQ-Q2K03W | PANASONIC | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC |
+| T1 | - | 1 | TGM-040P3RL | HALO ELECTRONICS INC | TRANSFORMER; SMT; 1:1:1.3:1.3; PCMCIA DC/DC CONVERTER ; |
+| U1 | - | 1 | MAX17300G+ | MAXIM | EVKIT PART - IC; MAX17300G+; 1-CELL MODELGAUGE M5 EZ FUEL GAUGE WITH PROTECTOR; INTERNAL SELF-DISCHARGE DETECTION AND SHA-256 AUTHENTICATION; PACKAGE OUTLINE DRAWING: 21-0137; PACKAGE CODE: T1433+2C; LAND PATTERN: 90-0063; TDFN14-EP |
+| U2 | - | 1 | FT2232HL | FUTURE TECHNOLOGY DEVICES INTL LTD. | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; LQFP64 |
+| U3 | - | 1 | MAX14937AWE+ | MAXIM | IC; ISO;TWO CHANNEL; 5KVRMS I2C ISOLATOR; WSOIC16 |
+| U4 | - | 1 | MAX13253ATB+ | MAXIM | IC; DRV; 1A SPREAD-SPECTRUM; PUSH-PULL; TRANSFORMER DRIVER FOR ISOLATED POWER SUPPLIES; TDFN10-EP |
+| U5, U6 | - | 2 | MAX8511EXK33+ | MAXIM | IC; VREG; ULTRA-LOW-NOISE, HIGH PSRR, LOW-DROPOUT, LINEAR REGULATOR; SC70-5 |
+| VUSB | - | 1 | 5000 | KEYSTONE | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| Y1 | - | 1 | 7M-12.000MAAJ | TXC CORPORATION | CRYSTAL; SMT; 18PF; 12MHZ; +/-30PPM; +/-30PPM |
+| PCB | - | 1 | MAX1730017310G | MAXIM | PCB:MAX1730017310G |
+| C16-C18 | DNP | 0 | GRM1555C1E102JA01;C1005 C0G1E102J050BA | MURATA;TDK | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| F1 | DNP | 0 | SFR-0405A | DEXERIALS | IC; PROT; SELF CONTROL PROTECTOR; SMT ; |
+| Q2 | DNP | 0 | 2N7002 | NXP | TRAN; N-CHANNEL TRENCH MOSFET; NCH; SOT-23; PD-(0.83W); I-(0.3A); V-(60V) |
+| Q5, Q6 | DNP | 0 | NDS8410A | FAIRCHILD SEMICONDUCTOR | MOSFET, N-CHANNEL, SO-8, PD=2.5W, ID=+/-10A, VDSS=30V, VGS=-20V, VSD=0.8V, RDS(ON)=0.013Ohm, -55degC TO +150degC |
+| R24 | DNP | 0 | RC0805JR-070RL | YAGEO PHYCOMP | RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM |
+| R50 | DNP | 0 | N/A | N/A | RESISTOR; 0402; OPEN; FORMFACTOR |
+|  |  | 105 |  |  |  |
 
 ## MAX173x0G EV Kit BOM U1 Ordering Guide
 
-| EV KIT PART NUMBER   | U1 ORDERING INFORMATION   |
-|----------------------|---------------------------|
-| MAX17300GEVKIT#      | MAX17300G+                |
-| MAX17310GEVKIT#      | MAX17310G+                |
+| EV KIT PART NUMBER | U1 ORDERING INFORMATION |
+| - | - |
+| MAX17300GEVKIT# | MAX17300G+ |
+| MAX17310GEVKIT# | MAX17310G+ |
 
 │
 
@@ -939,44 +939,44 @@ MAX173x0G EV Kit Layout-Bottom Layer
 
 ## MAX173x0X EV Kit Bill of Materials
 
-| REF_DES                                  | DNI/DNP   |   QTY | MFG PART #                                            | MANUFACTURER                | VALUE                                                       | DESCRIPTION                                                                                                             |
-|------------------------------------------|-----------|-------|-------------------------------------------------------|-----------------------------|-------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| ALRT, SCL, SCL1, SDA, SDA1               | -         |     5 | 5002                                                  | KEYSTONE                    | N/A                                                         | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                   |
-| C1, C4, C7, C26                          | -         |     4 | C0402C105K8PAC                                        | KEMET                       | 1UF                                                         | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R                                 |
-| C2, C12-C15, C21, C22, C24, C25, C28-C38 | -         |    20 | GRM155R71E104KE14                                     | MURATA                      | 0.1UF                                                       | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R            |
-| C3                                       | -         |     1 | GRM155R61A474KE15                                     | MURATA                      | 0.47UF                                                      | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R-                             |
-| C5                                       | -         |     1 | C0402C103K5RAC;GRM155R71H103KA88; C1005X7R1H103K050BE | KEMET;MURATA;TDK            | 0.01UF                                                      | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                             |
-| C6, C9                                   | -         |     2 | GRM155R71A104JA01                                     | MURATA                      | 0.1UF                                                       | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R                               |
-| C16-C18                                  | -         |     3 | GRM1555C1E102JA01D; C1005C0G1E102J050BA               | MURATA;TDK                  | 1000PF                                                      | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G                              |
-| C20, C23, C27                            | -         |     3 | GRM155R61A475MEAA                                     | MURATA                      | 4.7UF                                                       | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                               |
-| C39, C40                                 | -         |     2 | C0402C0G500270JNP; GRM1555C1H270JA01                  | VENKEL LTD.;MURATA          | 27PF                                                        | CAPACITOR; SMT; 0402; CERAMIC; 27pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC                                |
-| D1                                       | -         |     1 | LTST-C190CKT                                          | LITE-ON ELECTRONICS INC.    | LTST-C190CKT                                                | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC                                         |
-| D2-D4, D8                                | -         |     4 | BZX384-C5V6                                           | NXP                         | 5.6V                                                        | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC                                                |
-| D5, D6                                   | -         |     2 | MBR0520                                               | MICRO COMMERCIAL COMPONENTS | MBR0520                                                     | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD-123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC                                  |
-| D7                                       | -         |     1 | RB520G-30                                             | GENERIC PART                | RB520G-30                                                   | DIODE; SCH; SCHOTTKY BARRIER DIODE; SMT (SOD-723); PIV=30V; IF=0.1A                                                     |
-| DGND, GND                                | -         |     2 |                                                       | 5011 KEYSTONE               | N/A                                                         | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| DS1, DS2                                 | -         |     2 | LTST-C190GKT                                          | LITE-ON ELECTRONICS INC.    | LTST-C190GKT                                                | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC                                      |
-| J1                                       | -         |     1 | 10118193-0001LF                                       | FCI CONNECT                 | 10118193-0001LF                                             | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS                                                 |
-| J2                                       | -         |     1 | PBC02SAAN                                             | SULLINS ELECTRONICS CORP.   | PBC02SAAN                                                   | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC;                            |
-| L1-L3                                    | -         |     3 | BLM18AG601SN1                                         | MURATA                      | 600 INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A  | 600 INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A                                                              |
-| MISC1                                    | -         |     1 | AK67421-1-R                                           | ASSMANN                     | AK67421-1-R                                                 | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS              |
-| R1                                       | -         |     1 | RC0402JR-070RL; CR0402-16W-000RJT                     | YAGEO PHYCOMP;VENKEL LTD.   | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM     | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM                                                                 |
-| R2, R9                                   | -         |     2 | ERJ-2RKF27R0X;RC0402FR-0727RL                         | PANASONIC;YAGEO PHICOMP     | 27 RESISTOR, 0402, 27 OHM, 1%, 100PPM, 0.0625W, THICK FILM  | 27 RESISTOR, 0402, 27 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                              |
-| R5                                       | -         |     1 | KRL1220E-M-R010-F                                     | SUSUMU CO LTD.              | 0.01 RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W         | 0.01 RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W                                                                     |
-| R6, R14-R16, R34                         | -         |     5 | CRCW04021K00FK; RC0402FR-071KL                        | VISHAY DALE;YAGEO PHICOMP   | 1K RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM      | 1K RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                  |
-| R8, R12, R13                             | -         |     3 | CRCW0402150RFK; 9C04021A1500FL                        | VISHAY DALE;YAGEO           | 150 100PPM;                                                 | RESISTOR; 0402; 150 OHM; 1%; 0.0625W; THICK FILM                                                                        |
-| R11                                      | -         |     1 | CR0402-16W-3650FT                                     | VENKEL LTD.                 | 365 RESISTOR; 0402; 365 OHM; 1%; 100PPM; 0.063W; THICK FILM | 365 RESISTOR; 0402; 365 OHM; 1%; 100PPM; 0.063W; THICK FILM                                                             |
-| R20                                      | -         |     1 | CRCW040210K0JN                                        | VISHAY DALE                 | 10K                                                         | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.063W; THICK FILM                                                                 |
-| R23, R26                                 | -         |     2 | RC0805JR-070RL                                        | YAGEO PHYCOMP               |                                                             | 0 RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM                                                                 |
-| R33                                      | -         |     1 | CRCW040212K0FK                                        | VISHAY DALE                 | 12K                                                         | RESISTOR, 0402, 12K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                                |
-| R35, R36, R38, R39                       | -         |     4 | ERJ-2GE0R00X                                          | PANASONIC                   |                                                             | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                  |
+| REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| ALRT, SCL, SCL1, SDA, SDA1 | - | 5 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| C1, C4, C7, C26 | - | 4 | C0402C105K8PAC | KEMET | 1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C2, C12-C15, C21, C22, C24, C25, C28-C38 | - | 20 | GRM155R71E104KE14 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C3 | - | 1 | GRM155R61A474KE15 | MURATA | 0.47UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 10V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R- |
+| C5 | - | 1 | C0402C103K5RAC;GRM155R71H103KA88; C1005X7R1H103K050BE | KEMET;MURATA;TDK | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C6, C9 | - | 2 | GRM155R71A104JA01 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C16-C18 | - | 3 | GRM1555C1E102JA01D; C1005C0G1E102J050BA | MURATA;TDK | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 25V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| C20, C23, C27 | - | 3 | GRM155R61A475MEAA | MURATA | 4.7UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 4.7UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C39, C40 | - | 2 | C0402C0G500270JNP; GRM1555C1H270JA01 | VENKEL LTD.;MURATA | 27PF | CAPACITOR; SMT; 0402; CERAMIC; 27pF; 50V; 5%; C0G; -55degC to + 125degC; 0 +/-30PPM/degC |
+| D1 | - | 1 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | LTST-C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC |
+| D2-D4, D8 | - | 4 | BZX384-C5V6 | NXP | 5.6V | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC |
+| D5, D6 | - | 2 | MBR0520 | MICRO COMMERCIAL COMPONENTS | MBR0520 | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD-123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC |
+| D7 | - | 1 | RB520G-30 | GENERIC PART | RB520G-30 | DIODE; SCH; SCHOTTKY BARRIER DIODE; SMT (SOD-723); PIV=30V; IF=0.1A |
+| DGND, GND | - | 2 |  | 5011 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| DS1, DS2 | - | 2 | LTST-C190GKT | LITE-ON ELECTRONICS INC. | LTST-C190GKT | DIODE; LED; WATER CLEAR GREEN; SMT (0603); VF=2.1V; IF=0.03A; -55 DEGC TO +85 DEGC |
+| J1 | - | 1 | 10118193-0001LF | FCI CONNECT | 10118193-0001LF | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |
+| J2 | - | 1 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC; |
+| L1-L3 | - | 3 | BLM18AG601SN1 | MURATA | 600 INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A | 600 INDUCTOR; SMT (0603); FERRITE-BEAD; 600; TOL=+/-; 0.5A |
+| MISC1 | - | 1 | AK67421-1-R | ASSMANN | AK67421-1-R | CONNECTOR; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; STRAIGHT; 5PINS-4PINS |
+| R1 | - | 1 | RC0402JR-070RL; CR0402-16W-000RJT | YAGEO PHYCOMP;VENKEL LTD. | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM | 0 RESISTOR; 0402; 0 OHM; 5%; JUMPER; 0.063W; THICK FILM |
+| R2, R9 | - | 2 | ERJ-2RKF27R0X;RC0402FR-0727RL | PANASONIC;YAGEO PHICOMP | 27 RESISTOR, 0402, 27 OHM, 1%, 100PPM, 0.0625W, THICK FILM | 27 RESISTOR, 0402, 27 OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R5 | - | 1 | KRL1220E-M-R010-F | SUSUMU CO LTD. | 0.01 RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W | 0.01 RES; SMT (0805); 0.01; 1%; +/-50PPM/DEGC; 0.5W |
+| R6, R14-R16, R34 | - | 5 | CRCW04021K00FK; RC0402FR-071KL | VISHAY DALE;YAGEO PHICOMP | 1K RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM | 1K RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |
+| R8, R12, R13 | - | 3 | CRCW0402150RFK; 9C04021A1500FL | VISHAY DALE;YAGEO | 150 100PPM; | RESISTOR; 0402; 150 OHM; 1%; 0.0625W; THICK FILM |
+| R11 | - | 1 | CR0402-16W-3650FT | VENKEL LTD. | 365 RESISTOR; 0402; 365 OHM; 1%; 100PPM; 0.063W; THICK FILM | 365 RESISTOR; 0402; 365 OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| R20 | - | 1 | CRCW040210K0JN | VISHAY DALE | 10K | RESISTOR; 0402; 10K OHM; 5%; 200PPM; 0.063W; THICK FILM |
+| R23, R26 | - | 2 | RC0805JR-070RL | YAGEO PHYCOMP |  | 0 RESISTOR; 0805; 0 OHM; 5%; JUMPER; 0.125W; THICK FILM |
+| R33 | - | 1 | CRCW040212K0FK | VISHAY DALE | 12K | RESISTOR, 0402, 12K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| R35, R36, R38, R39 | - | 4 | ERJ-2GE0R00X | PANASONIC |  | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
 
 ## MAX173x0X EV Kit BOM U1 Ordering Guide
 
-| EV KIT PART NUMBER   | U1 ORDERING INFORMATION   |
-|----------------------|---------------------------|
-| MAX17300XEVKIT#      | MAX17300X+                |
-| MAX17310XEVKIT#      | MAX17310X+                |
+| EV KIT PART NUMBER | U1 ORDERING INFORMATION |
+| - | - |
+| MAX17300XEVKIT# | MAX17300X+ |
+| MAX17310XEVKIT# | MAX17310X+ |
 
 Evaluates: MAX17300-MAX17303/
 
@@ -1034,14 +1034,14 @@ MAX173x0X EV Kit Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                                                                                | PAGES CHANGED              |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------|
-|                 0 | 3/19            | Initial release                                                                                                                                                                                                                                                                                                                                                                            | -                          |
-|                 1 | 6/19            | Updated Ordering Information table                                                                                                                                                                                                                                                                                                                                                         | 20                         |
-|                 2 | 11/20           | Updated the MAX173xx EV Kit FIles table, Figures 2 to 12, Figure 14, Figures 16 to 18, Configuration Wizard section, Ordering Information table, MAX173xxG EV Kit BOM U1 Ordering Guide table, and MAX173xxX EV Kit BOM U1 Ordering Guide table; added the MAX17300/MAX17310 parts, Prepare for Shipping section, and Figure 15                                                            | 1, 3-12, 14-18, 22, 23, 28 |
-|                 3 | 2/21            | Updated Ordering Information table                                                                                                                                                                                                                                                                                                                                                         | 22                         |
-|                 4 | 3/21            | Added MAX173x0G EV Kit BOM , MAX173x0G EV Kit BOM U1 Ordering Guide table, MAX173x0G EV Kit Schematic , MAX173x0G EV Kit PCB Layout section, MAX173x0X EV Kit BOM , MAX173x0X EV Kit BOM U1 Ordering Guide table, MAX173x0X EV Kit Schematic , MAX173x0X EV Kit PCB Layout section, updated MAX173xxG EV Kit BOM U1 Ordering Guide table, and MAX173xxX EV Kit BOM U1 Ordering Guide table | 23, 28, 32-40              |
-|                 5 | 8/21            | Updated Ordering Information table                                                                                                                                                                                                                                                                                                                                                         | 22                         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/19 | Initial release | - |
+| 1 | 6/19 | Updated Ordering Information table | 20 |
+| 2 | 11/20 | Updated the MAX173xx EV Kit FIles table, Figures 2 to 12, Figure 14, Figures 16 to 18, Configuration Wizard section, Ordering Information table, MAX173xxG EV Kit BOM U1 Ordering Guide table, and MAX173xxX EV Kit BOM U1 Ordering Guide table; added the MAX17300/MAX17310 parts, Prepare for Shipping section, and Figure 15 | 1, 3-12, 14-18, 22, 23, 28 |
+| 3 | 2/21 | Updated Ordering Information table | 22 |
+| 4 | 3/21 | Added MAX173x0G EV Kit BOM , MAX173x0G EV Kit BOM U1 Ordering Guide table, MAX173x0G EV Kit Schematic , MAX173x0G EV Kit PCB Layout section, MAX173x0X EV Kit BOM , MAX173x0X EV Kit BOM U1 Ordering Guide table, MAX173x0X EV Kit Schematic , MAX173x0X EV Kit PCB Layout section, updated MAX173xxG EV Kit BOM U1 Ordering Guide table, and MAX173xxX EV Kit BOM U1 Ordering Guide table | 23, 28, 32-40 |
+| 5 | 8/21 | Updated Ordering Information table | 22 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

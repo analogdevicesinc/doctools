@@ -9,12 +9,12 @@ When using the DAC, the EV kit connects to the parallel port of a computer runni
 
 Note: Windows 2000 requires the installation of a driver. Refer to Win2000.pdf or Win2000.txt located on the diskette.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                 |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------|
-| C1, C15       |     2 | 1µF, 16V X5R ceramic capacitors (1206) Murata GRM319R71C105K Taiyo Yuden EMK316BJ105KF TDK C3216X7R1E105K   |
-| C2-C6         |     5 | 1µF, 10V X5R ceramic capacitors (0805) Murata GRM21BR71A105K Taiyo Yuden LMK212BJ105MG TDK C2012X5R1A105K   |
-| C7, C11       |     2 | 10µF, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J106K Taiyo Yuden JMK316BJ106ML TDK C3216X5R0J106M |
-| C8            |     1 | 0.01µF, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K Taiyo Yuden UMK107B103KZ TDK C1608X7R1H103K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C15 | 2 | 1µF, 16V X5R ceramic capacitors (1206) Murata GRM319R71C105K Taiyo Yuden EMK316BJ105KF TDK C3216X7R1E105K |
+| C2-C6 | 5 | 1µF, 10V X5R ceramic capacitors (0805) Murata GRM21BR71A105K Taiyo Yuden LMK212BJ105MG TDK C2012X5R1A105K |
+| C7, C11 | 2 | 10µF, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J106K Taiyo Yuden JMK316BJ106ML TDK C3216X5R0J106M |
+| C8 | 1 | 0.01µF, 50V X7R ceramic capacitor (0603) Murata GRM188R71H103K Taiyo Yuden UMK107B103KZ TDK C1608X7R1H103K |
 
 ## MXI
 
@@ -32,25 +32,25 @@ Note: Windows 2000 requires the installation of a driver. Refer to Win2000.pdf o
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | PIN-PACKAGE   |
-|--------------|--------------|---------------|
-| MAX1968EVKIT | 0°C to 70°C  | 28 TSSOP-EP*  |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX1968EVKIT | 0°C to 70°C | 28 TSSOP-EP* |
 
 Windows is a registered trademark of Microsoft Corp. SPI is a trademark of Motorola, Inc.
 
 ## Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                                                                          |
-|-------------------------|-------|--------------------------------------------------------------------------------------------------------------------------------------|
-| C9                      |     0 | Not installed                                                                                                                        |
-| C10, C12, C13, C14, C16 |     5 | 0.1µF, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104K                          |
-| C17                     |     1 | 0.022µF, 50V X7R ceramic capacitor (1206)                                                                                            |
-| C18                     |     1 | 180µF, 6.3V, SP-capacitor Panasonic EEFUE0J181XR                                                                                     |
-| J1                      |     1 | DB-25 male right-angle connector                                                                                                     |
-| JU1, JU2, JU4           |     3 | 3-pin headers                                                                                                                        |
-| JU3                     |     0 | Not installed                                                                                                                        |
-| L1, L2                  |     2 | 3.3µH, 3.5A inductors Sumida CDRH6D38-3R3NC                                                                                          |
-| Q1, Q2, Q3              |     3 | NPN bipolar transistors, SOT23 Central Semiconductor CMPT3904 Diodes Inc. MMBT3904 Fairchild MMBT3904 General Semiconductor MMBT3904 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9 | 0 | Not installed |
+| C10, C12, C13, C14, C16 | 5 | 0.1µF, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104K |
+| C17 | 1 | 0.022µF, 50V X7R ceramic capacitor (1206) |
+| C18 | 1 | 180µF, 6.3V, SP-capacitor Panasonic EEFUE0J181XR |
+| J1 | 1 | DB-25 male right-angle connector |
+| JU1, JU2, JU4 | 3 | 3-pin headers |
+| JU3 | 0 | Not installed |
+| L1, L2 | 2 | 3.3µH, 3.5A inductors Sumida CDRH6D38-3R3NC |
+| Q1, Q2, Q3 | 3 | NPN bipolar transistors, SOT23 Central Semiconductor CMPT3904 Diodes Inc. MMBT3904 Fairchild MMBT3904 General Semiconductor MMBT3904 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -62,47 +62,47 @@ Maxim Integrated Products 1
 
 ## MAX1968 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| R1            |     1 | 0.05 Ω ±1%, 0.5W sense resistor (2010) Vishay Dale WSL2010 0.050 1.0% IRC LRC-LR2010-01-R050-F |
-| R2            |     1 | 49.9k Ω ±1% resistor (0603)                                                                    |
-| R3, R4, R5    |     3 | 100k Ω ±1% resistors (0603)                                                                    |
-| R6-R9         |     0 | Not installed                                                                                  |
-| R10           |     1 | 510k Ω ±5% resistor (1206)                                                                     |
-| R11, R14      |     2 | 10k Ω ±5% resistors (0603)                                                                     |
-| R12           |     1 | 100k Ω ±5% resistor (0603)                                                                     |
-| R13           |     1 | 10k Ω , temp coefficient = 25ppm/°C ±0.1% resistor (0805)                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 0.05 Ω ±1%, 0.5W sense resistor (2010) Vishay Dale WSL2010 0.050 1.0% IRC LRC-LR2010-01-R050-F |
+| R2 | 1 | 49.9k Ω ±1% resistor (0603) |
+| R3, R4, R5 | 3 | 100k Ω ±1% resistors (0603) |
+| R6-R9 | 0 | Not installed |
+| R10 | 1 | 510k Ω ±5% resistor (1206) |
+| R11, R14 | 2 | 10k Ω ±5% resistors (0603) |
+| R12 | 1 | 100k Ω ±5% resistor (0603) |
+| R13 | 1 | 10k Ω , temp coefficient = 25ppm/°C ±0.1% resistor (0805) |
 
 ## Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                        |
-|--------------------|-------|----------------------------------------------------|
-| R15, R16, R17, R21 |     4 | 1k Ω ±5% resistors (0603)                          |
-| R18, R19, R20      |     3 | 4.7k Ω ±5% resistors (0603)                        |
-| R22                |     1 | 10k Ω potentiometer                                |
-| R23                |     1 | 240k Ω ±5% resistor (1206)                         |
-| SW1                |     1 | Switch, momentary, normally open                   |
-| U1                 |     1 | MAX1968EUI, 28-pin TSSOP-EP, driver for TEC module |
-| U2                 |     1 | MAX4475ASA, 8-pin SO, op amp                       |
-| U3                 |     1 | MAX4477ASA, 8-pin SO, dual op amp                  |
-| U4                 |     1 | MAX5144EUB, 10-pin µMAX, DAC                       |
-| None               |     3 | Shunts                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R15, R16, R17, R21 | 4 | 1k Ω ±5% resistors (0603) |
+| R18, R19, R20 | 3 | 4.7k Ω ±5% resistors (0603) |
+| R22 | 1 | 10k Ω potentiometer |
+| R23 | 1 | 240k Ω ±5% resistor (1206) |
+| SW1 | 1 | Switch, momentary, normally open |
+| U1 | 1 | MAX1968EUI, 28-pin TSSOP-EP, driver for TEC module |
+| U2 | 1 | MAX4475ASA, 8-pin SO, op amp |
+| U3 | 1 | MAX4477ASA, 8-pin SO, dual op amp |
+| U4 | 1 | MAX5144EUB, 10-pin µMAX, DAC |
+| None | 3 | Shunts |
 
 ## Component Suppliers
 
-| SUPPLIER                          | PHONE        | FAX          | WEBSITE               |
-|-----------------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor             | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Incorporated               | 805-446-4800 | 805-381-3899 | www.diodes.com        |
-| Fairchild                         | 888-522-5372 | -            | www.fairchildsemi.com |
-| General Semiconductor             | 760-804-9258 | 760-804-9259 | www.gensemi.com       |
-| International Resistive Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Murata                            | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Panasonic                         | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| Sumida                            | 847-545-6700 | 847-545-6720 | www.sumida.com        |
-| Taiyo Yuden                       | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                               | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay Dale                       | 402-564-3131 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | 805-381-3899 | www.diodes.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| General Semiconductor | 760-804-9258 | 760-804-9259 | www.gensemi.com |
+| International Resistive Co. (IRC) | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay Dale | 402-564-3131 | 402-563-6296 | www.vishay.com |
 
 Note: Please indicate you are using the MAX1968 when contacting these manufacturers.
 
@@ -147,26 +147,26 @@ Be sure to check module specifications before making connections. Also, it is re
 
 ## Table 1. Maximum TEC Voltage
 
-|   V MAXV (V) | V TEC(MAX) (V)   |   R2 (k Ω ) |   R3 (k Ω ) |
-|--------------|------------------|-------------|-------------|
-|            1 | 4V               |        49.9 |         100 |
-|         0.65 | 2.6V             |         130 |         100 |
+| V MAXV (V) | V TEC(MAX) (V) | R2 (k Ω ) | R3 (k Ω ) |
+| - | - | - | - |
+| 1 | 4V | 49.9 | 100 |
+| 0.65 | 2.6V | 130 | 100 |
 
 ## Table 2. Maximum Positive TEC Current
 
-|   I TECP(MAX) (A) | R6 (k Ω )   | R7 (k Ω )   |
-|-------------------|-------------|-------------|
-|               3.0 | Short       | Open        |
-|               1.5 | 100         | 100         |
-|               1.0 | 100         | 49.9        |
+| I TECP(MAX) (A) | R6 (k Ω ) | R7 (k Ω ) |
+| - | - | - |
+| 3.0 | Short | Open |
+| 1.5 | 100 | 100 |
+| 1.0 | 100 | 49.9 |
 
 ## Table 3. Maximum Negative TEC Current
 
-|   I TECN(MAX) (A) | R4 (k Ω )   | R5 (k Ω )   |
-|-------------------|-------------|-------------|
-|               3.0 | Short       | Open        |
-|               1.5 | 100         | 100         |
-|               1.0 | 100         | 49.9        |
+| I TECN(MAX) (A) | R4 (k Ω ) | R5 (k Ω ) |
+| - | - | - |
+| 3.0 | Short | Open |
+| 1.5 | 100 | 100 |
+| 1.0 | 100 | 49.9 |
 
 voltage of approximately 0.75V. This represents +25 ° C at the TEC module.
 
@@ -220,17 +220,17 @@ The components installed on the MAX1968 EV kit limit the maximum positive curren
 
 ## Table 4. Jumper Selection
 
-| JUMPER   | JUMPER POSITION   | FUNCTION                                                                             |
-|----------|-------------------|--------------------------------------------------------------------------------------|
-| JU1      | 1 and 2           | M AX 1968 sw i tchi ng fr eq uency i s 1M H z.                                       |
-| JU1      | 2 and 3*          | MAX1968 switching frequency is 500kHz.                                               |
-| JU2      | 1 and 2*          | SHDN = high. MAX1968 enabled.                                                        |
-| JU2      | 2 and 3           | SHDN = low. MAX1968 disabled.                                                        |
-| JU3      | Cut PC Trace      | Drive the CTLI pad directly with a DC voltage. Disconnects the thermal-loop circuit. |
-| JU3      | Closed*           | Thermal control loop is closed. DAC or R22 generate temperature setpoint.            |
-| JU4      | 1 and 2           | DAC generates temperature setpoint.                                                  |
-| JU4      | 2 and 3*          | R22 generates temperature setpoint.                                                  |
-| JU4      | Open              | Voltage applied to SET-POINT-IN generates temperature setpoint.                      |
+| JUMPER | JUMPER POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1 and 2 | M AX 1968 sw i tchi ng fr eq uency i s 1M H z. |
+| JU1 | 2 and 3* | MAX1968 switching frequency is 500kHz. |
+| JU2 | 1 and 2* | SHDN = high. MAX1968 enabled. |
+| JU2 | 2 and 3 | SHDN = low. MAX1968 disabled. |
+| JU3 | Cut PC Trace | Drive the CTLI pad directly with a DC voltage. Disconnects the thermal-loop circuit. |
+| JU3 | Closed* | Thermal control loop is closed. DAC or R22 generate temperature setpoint. |
+| JU4 | 1 and 2 | DAC generates temperature setpoint. |
+| JU4 | 2 and 3* | R22 generates temperature setpoint. |
+| JU4 | Open | Voltage applied to SET-POINT-IN generates temperature setpoint. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

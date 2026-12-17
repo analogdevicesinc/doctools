@@ -9,15 +9,15 @@
 
 The  MAX17501G  EV  kit  provides  a  proven  design  to evaluate  the  MAX17501G  high-efficiency,  high-voltage, synchronous  step-down  DC-DC  converter  in  a  TDFN package.  The  EV  kit  generates  12V  at  load  currents up  to  500mA  from  a  14V  to  60V  input  supply.  The  EV kit  features  a  600kHz  fixed  switching  frequency  for optimum  efficiency  and  component  size.  The  EV  kit features  a  forced-PWM  control  scheme  that  provides constant  switching-frequency  operation  at  all  load  and line conditions.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C1            |     1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA    |
-| C2            |     1 | 1 F F Q 10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K     |
-| C3            |     1 | 6800pF Q 10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E682K     |
-| C4            |     1 | 4.7 F F Q 10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR71C475K    |
-| C5            |     1 | 1200pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H122KA01D |
-| C7            |     1 | 33 F F, 80V aluminum electrolytic (D = 8mm) Panasonic EEEFK1K330P        |
-| C9            |     1 | 10pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA |
+| C2 | 1 | 1 F F Q 10%, 6.3V X7R ceramic capacitor (0603) Murata GRM188R70J105K |
+| C3 | 1 | 6800pF Q 10%, 25V X7R ceramic capacitor (0402) Murata GRM155R71E682K |
+| C4 | 1 | 4.7 F F Q 10%, 16V X7R ceramic capacitor (1206) Murata GRM31CR71C475K |
+| C5 | 1 | 1200pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H122KA01D |
+| C7 | 1 | 33 F F, 80V aluminum electrolytic (D = 8mm) Panasonic EEEFK1K330P |
+| C9 | 1 | 10pF Q 5%, 50V C0G ceramic capacitor (0402) Murata GRM1555C1H100J |
 
 ## Features
 
@@ -38,21 +38,21 @@ Ordering Information appears at end of data sheet.
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| JU1           |     1 | 3-pin header                                                            |
-| L1            |     1 | 100 F H, 1A inductor (7.6mm x 7.6mm x 4.3mm) Cooper Bussmann DR74-101-R |
-| R1            |     1 | 3.32M I Q 1% resistor (0402)                                            |
-| R2            |     1 | 316k I Q 1% resistor (0402)                                             |
-| R3            |     1 | 27.4k I Q 1% resistor (0402)                                            |
-| R4            |     1 | 174k I Q 1% resistor (0402)                                             |
-| R5            |     1 | 14k I Q 1% resistor (0402)                                              |
-| R6            |     1 | 100k I Q 1% resistor (0402)                                             |
-| R7            |     1 | 71.5k I Q 1% resistor (0402)                                            |
-| TP1, TP2      |     0 | Not installed, test points                                              |
-| U1            |     1 | Buck converter (10 TDFN-EP*) Maxim MAX17501GATB+                        |
-| -             |     1 | Shunt                                                                   |
-| -             |     1 | PCB: MAX17501GT EVALUATION KIT                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| L1 | 1 | 100 F H, 1A inductor (7.6mm x 7.6mm x 4.3mm) Cooper Bussmann DR74-101-R |
+| R1 | 1 | 3.32M I Q 1% resistor (0402) |
+| R2 | 1 | 316k I Q 1% resistor (0402) |
+| R3 | 1 | 27.4k I Q 1% resistor (0402) |
+| R4 | 1 | 174k I Q 1% resistor (0402) |
+| R5 | 1 | 14k I Q 1% resistor (0402) |
+| R6 | 1 | 100k I Q 1% resistor (0402) |
+| R7 | 1 | 71.5k I Q 1% resistor (0402) |
+| TP1, TP2 | 0 | Not installed, test points |
+| U1 | 1 | Buck converter (10 TDFN-EP*) Maxim MAX17501GATB+ |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX17501GT EVALUATION KIT |
 
 ## MAX17501G Evaluation Kit
 
@@ -60,11 +60,11 @@ Ordering Information appears at end of data sheet.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Cooper Bussmann                        | 916-941-1117 | www.cooperet.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Cooper Bussmann | 916-941-1117 | www.cooperet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX17501 when contacting these component suppliers.
 
@@ -131,10 +131,10 @@ where V INU  is the voltage at which the device is required to turn on. Ensure t
 
 ## Table 1. Regulator Enable (EN/UVLO) Jumper JU1 Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17501_ OUTPUT                                               |
-|------------------|------------------------------------------------------------|----------------------------------------------------------------|
-| Not installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
-| 2-3              | Connected to GND                                           | Disabled                                                       |
+| SHUNT POSITION | EN/UVLO PIN | MAX17501_ OUTPUT |
+| - | - | - |
+| Not installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
+| 2-3 | Connected to GND | Disabled |
 
 * Default position.
 
@@ -214,8 +214,8 @@ Figure 10. MAX17501G EV Kit PCB Layout-Top Solder Mask
 
 # Denotes RoHS compliant.
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17501GTEVKIT# | EV Kit |
 
 Figure 11. MAX17501G EV Kit PCB Layout-Bottom Solder Mask
@@ -228,9 +228,9 @@ Figure 11. MAX17501G EV Kit PCB Layout-Bottom Solder Mask
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/12           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/12 | Initial release | - |
 
 <!-- image -->
 

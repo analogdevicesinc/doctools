@@ -7,25 +7,25 @@ The EV kit can be also used to evaluate the MAX1925, which is a single-cell Li+ 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                               |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 16V X5R ceramic capacitor (1210) Taiyo Yuden EMK325BJ106MN or TDK C3225X5R1C106MT                              |
-| C2            |     1 | 22µF ±20%, 6.3V tantalum capacitor (A case) AVX TAJA226M006R                                                              |
-| C3            |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA or TDK C1608X7R1C104KT or Murata GRM39X7R104K016AD |
-| C4            |     0 | Not installed, capacitor (0603)                                                                                           |
-| D1, D2        |     2 | 1A, 30V Schottky diodes Nihon EP10QY03                                                                                    |
-| D3            |     1 | Surface-mount LED (0805)                                                                                                  |
-| JU1           |     1 | 2-pin header                                                                                                              |
-| JU2           |     0 | Not installed, shorted by PC trace                                                                                        |
-| L1            |     1 | 10µH, 1.3A inductor Toko A915AY-100M or Sumida CDRH5D28-100                                                               |
-| Q1            |     1 | P-channel MOSFET 3-pin SOT23 Fairchild FDN360P                                                                            |
-| R1            |     1 | 0.14 Ω ±1%, 1/2W sense resistor (1206) IRC LR1206-01-R140-F                                                               |
-| R2            |     1 | 100k Ω ±5% resistor (0603)                                                                                                |
-| R3, R4        |     0 | Not installed, resistors (0603)                                                                                           |
-| R5            |     1 | 10k Ω ±5% resistor (0603)                                                                                                 |
-| U1            |     1 | MAX1926ETC 12-pin thin QFN 4mm x 4mm, top mark AABF                                                                       |
-| None          |     1 | Shunt                                                                                                                     |
-| None          |     1 | MAX1926 PC board                                                                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 16V X5R ceramic capacitor (1210) Taiyo Yuden EMK325BJ106MN or TDK C3225X5R1C106MT |
+| C2 | 1 | 22µF ±20%, 6.3V tantalum capacitor (A case) AVX TAJA226M006R |
+| C3 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA or TDK C1608X7R1C104KT or Murata GRM39X7R104K016AD |
+| C4 | 0 | Not installed, capacitor (0603) |
+| D1, D2 | 2 | 1A, 30V Schottky diodes Nihon EP10QY03 |
+| D3 | 1 | Surface-mount LED (0805) |
+| JU1 | 1 | 2-pin header |
+| JU2 | 0 | Not installed, shorted by PC trace |
+| L1 | 1 | 10µH, 1.3A inductor Toko A915AY-100M or Sumida CDRH5D28-100 |
+| Q1 | 1 | P-channel MOSFET 3-pin SOT23 Fairchild FDN360P |
+| R1 | 1 | 0.14 Ω ±1%, 1/2W sense resistor (1206) IRC LR1206-01-R140-F |
+| R2 | 1 | 100k Ω ±5% resistor (0603) |
+| R3, R4 | 0 | Not installed, resistors (0603) |
+| R5 | 1 | 10k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX1926ETC 12-pin thin QFN 4mm x 4mm, top mark AABF |
+| None | 1 | Shunt |
+| None | 1 | MAX1926 PC board |
 
 - ♦ 5V to 12V Input Voltage Range
 - ♦ Up to 1A Fast Charge Current
@@ -36,8 +36,8 @@ The EV kit can be also used to evaluate the MAX1925, which is a single-cell Li+ 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE IC PACKAGE              |
-|--------------|------------------------------------|
+| PART | TEMP RANGE IC PACKAGE |
+| - | - |
 | MAX1926EVKIT | 0°C to +70°C 12 Thin QFN 4mm x 4mm |
 
 Note: To evaluate the MAX1925, request a MAX1925 free sample with the MAX1926EVKIT.
@@ -65,17 +65,17 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE         | FAX           | WEBSITE               |
-|-------------|---------------|---------------|-----------------------|
-| AVX         | 843-946-0238  | 843-626-3123  | www.avxcorp.com       |
-| Fairchild   | 888-522-5372  | 408-882-2102  | www.fairchildsemi.com |
-| IRC         | 361-992-7900  | 361-992-3377  | www.irctt.com         |
-| Murata      | 770-436-1300  | 770-436-3030  | www.murata.com        |
-| Nihon       | 81-33343-3411 | 81-33342-5407 | www.niec.co.jp        |
-| Sumida      | 847-545-6700  | 847-545-6720  | www.sumida.com        |
-| Taiyo Yuden | 800-348-2496  | 847-925-0899  | www.t-yuden.com       |
-| TDK         | 847-803-6100  | 847-390-4405  | www.component.tdk.com |
-| Toko        | 847-297-0070  | 847-699-1194  | www.tokoam.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Fairchild | 888-522-5372 | 408-882-2102 | www.fairchildsemi.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Nihon | 81-33343-3411 | 81-33342-5407 | www.niec.co.jp |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Toko | 847-297-0070 | 847-699-1194 | www.tokoam.com |
 
 Note: Please indicate that you are using the MAX1925/MAX1926 when contacting these component suppliers.
 
@@ -93,10 +93,10 @@ Jumper JU2 provides options to connect THRM to a thermistor or a 10k Ω resisto
 
 Table 1. JU1 Functions
 
-| SHUNT LOCATION   | EN PIN                     | MAX1926 OUTPUT      |
-|------------------|----------------------------|---------------------|
-| Installed        | Connected to GND           | MAX1926 is disabled |
-| Not installed    | EN internally pulled to 3V | MAX1926 is enabled  |
+| SHUNT LOCATION | EN PIN | MAX1926 OUTPUT |
+| - | - | - |
+| Installed | Connected to GND | MAX1926 is disabled |
+| Not installed | EN internally pulled to 3V | MAX1926 is enabled |
 
 ## LED States
 
@@ -108,29 +108,29 @@ To evaluate the MAX1925, replace the MAX1926ETC with a MAX1925ETC. Install 100k 
 
 Table 2. JU2 Functions
 
-| JUMPER STATE         | THRM PIN                                 | MAX1926 OUTPUT                                         |
-|----------------------|------------------------------------------|--------------------------------------------------------|
-| Open                 | Connected to a thermistor using THRM pad | MAX1926 enabled with valid THRM resistance and EN high |
-| Shorted (by Default) | Connect to a 10k Ω pulldown resistor     | MAX1926 is enabled if EN is high                       |
+| JUMPER STATE | THRM PIN | MAX1926 OUTPUT |
+| - | - | - |
+| Open | Connected to a thermistor using THRM pad | MAX1926 enabled with valid THRM resistance and EN high |
+| Shorted (by Default) | Connect to a 10k Ω pulldown resistor | MAX1926 is enabled if EN is high |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Table 3. LED States
 
-| CHARGING STATE     | CONDITION                                                                                                            | LED STATE                                                                   |
-|--------------------|----------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------|
-| Off                | EN low, or no battery, or no wall power.                                                                             | Off.                                                                        |
-| Prequal1           | Charge current = 4mA until BATT reaches 2V.                                                                          | On.                                                                         |
-| Prequal2           | Charge current = C/10 (100mA) until BATT reaches 3V.                                                                 | On.                                                                         |
-| Fast Charge        | Charge current = C = 142mV/R1 (1A).                                                                                  | On.                                                                         |
-| Full Charge        | Charge current has fallen to C/8 (125mA).                                                                            | Off.                                                                        |
-| Fault Prequal1     | BATT does not reach 2V before Prequal1 timeout.                                                                      | Blinking at 0.5Hz. Clear fault by cycling input power, THRM, or EN.         |
-| Fault Prequal2     | BATT does not reach 3V before Prequal2 timeout.                                                                      | Blinking at 0.5Hz. Clear fault by cycling input power, THRM, or EN.         |
-| Fault Full         | Charge current does not drop to C/8 (125mA) before full- charge timeout.                                             | Blinking at 0.5Hz. Clear fault by cycling input power, THRM, or EN.         |
-| Fault Batt Voltage | Battery voltage has exceeded 4.35V.                                                                                  | Blinking at 0.5Hz. Clear fault by cycling input power, THRM, or EN.         |
-| Fault Temp         | Temperature has risen above +50 ° C or fallen below 0 ° C if a thermistor is installed. Temp fault clears by itself. | MAX1925: Off.                                                               |
-| Fault Temp         | Temperature has risen above +50 ° C or fallen below 0 ° C if a thermistor is installed. Temp fault clears by itself. | MAX1926: Blinking at 0.5Hz.                                                 |
-| None               | Initial power-up or enable with no battery.                                                                          | Blinking at rapid rate as charger cycles through Reset, Prequal1, and Done. |
+| CHARGING STATE | CONDITION | LED STATE |
+| - | - | - |
+| Off | EN low, or no battery, or no wall power. | Off. |
+| Prequal1 | Charge current = 4mA until BATT reaches 2V. | On. |
+| Prequal2 | Charge current = C/10 (100mA) until BATT reaches 3V. | On. |
+| Fast Charge | Charge current = C = 142mV/R1 (1A). | On. |
+| Full Charge | Charge current has fallen to C/8 (125mA). | Off. |
+| Fault Prequal1 | BATT does not reach 2V before Prequal1 timeout. | Blinking at 0.5Hz. Clear fault by cycling input power, THRM, or EN. |
+| Fault Prequal2 | BATT does not reach 3V before Prequal2 timeout. | Blinking at 0.5Hz. Clear fault by cycling input power, THRM, or EN. |
+| Fault Full | Charge current does not drop to C/8 (125mA) before full- charge timeout. | Blinking at 0.5Hz. Clear fault by cycling input power, THRM, or EN. |
+| Fault Batt Voltage | Battery voltage has exceeded 4.35V. | Blinking at 0.5Hz. Clear fault by cycling input power, THRM, or EN. |
+| Fault Temp | Temperature has risen above +50 ° C or fallen below 0 ° C if a thermistor is installed. Temp fault clears by itself. | MAX1925: Off. |
+| Fault Temp | Temperature has risen above +50 ° C or fallen below 0 ° C if a thermistor is installed. Temp fault clears by itself. | MAX1926: Blinking at 0.5Hz. |
+| None | Initial power-up or enable with no battery. | Blinking at rapid rate as charger cycles through Reset, Prequal1, and Done. |
 
 <!-- image -->
 

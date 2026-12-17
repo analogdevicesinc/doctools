@@ -89,28 +89,28 @@ the spectrum analyzer center frequency to 315MHz, reference level to 0dBm, and s
 
 ## Performance Table
 
-|   FREQUENCY (MHZ) |   L1 (NH) |   SUPPLY CURRENT (MA) |   GAIN (DB) |   NOISE FIGURE (DB) |   INPUT P1DB (DBM) |   INPUT IP3 (DBM) |
-|-------------------|-----------|-----------------------|-------------|---------------------|--------------------|-------------------|
-|               308 |        56 |                   2.5 |        15.5 |                1.25 |                -29 |               -16 |
-|               315 |        56 |                   2.5 |        15.5 |                1.25 |                -29 |               -16 |
-|               418 |        33 |                   2.5 |        13.5 |                1.25 |                -26 |               -12 |
-|            433.92 |        33 |                   2.5 |        13.5 |                1.25 |                -26 |               -12 |
+| FREQUENCY (MHZ) | L1 (NH) | SUPPLY CURRENT (MA) | GAIN (DB) | NOISE FIGURE (DB) | INPUT P1DB (DBM) | INPUT IP3 (DBM) |
+| - | - | - | - | - | - | - |
+| 308 | 56 | 2.5 | 15.5 | 1.25 | -29 | -16 |
+| 315 | 56 | 2.5 | 15.5 | 1.25 | -29 | -16 |
+| 418 | 33 | 2.5 | 13.5 | 1.25 | -26 | -12 |
+| 433.92 | 33 | 2.5 | 13.5 | 1.25 | -26 | -12 |
 
 ## Component Suppliers
 
-| SUPPLIER                                          | WEBSITE                         |
-|---------------------------------------------------|---------------------------------|
-| AVX                                               | http://www.avx.com/             |
-| Murata                                            | http://www.murata.com/          |
-| Sullins Electronics Corps.                        | https://www.DigiKey.com/Sullins |
-| Johnson Components (Cinch Connectivity Solutions) | https://cinchconnectivity.com/  |
+| SUPPLIER | WEBSITE |
+| - | - |
+| AVX | http://www.avx.com/ |
+| Murata | http://www.murata.com/ |
+| Sullins Electronics Corps. | https://www.DigiKey.com/Sullins |
+| Johnson Components (Cinch Connectivity Solutions) | https://cinchconnectivity.com/ |
 
 Note: Indicate that you are using the MAX2634 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2634EVKIT+ | EV Kit |
 
 Evaluates: MAX2634
@@ -125,23 +125,23 @@ VCC  pin.  For  long  VCC  lines,  it  may  be  necessary  to add  additional  d
 
 ## MAX2634 EV Kit Bill of Materials
 
-| LF / RoHS   | Ref Designator                      |   Qty | Value          | Tol   | Description                           | Manufacturer                    | Part Number              | Maxim Supplied   | E#           |
-|-------------|-------------------------------------|-------|----------------|-------|---------------------------------------|---------------------------------|--------------------------|------------------|--------------|
-| --          | C1, C4, C8, C10, C13, C18, C19, C20 |     0 | Do Not Install |       | 0402 Capacitor                        | Murata                          | Leave Site Open          |                  | --           |
-| Y           | C2, C11                             |     2 | 10uF           | 10%   | Tantalum Capacitor, 'R' Case          | AVX                             | TAJR106K006              | X                | EC0629       |
-| Y           | C3, C12                             |     2 | 4.7uF          | 10%   | 0805 Capacitor                        | Murata                          | GRM219R61A475K           | X                | ECM0566      |
-| Y           | C5, C15                             |     2 | 0.022uF        | 10%   | 0402 Capacitor                        | Murata                          | GRM155R71C223K           | X                | ECM0193      |
-| Y           | C6, C17                             |     2 | 100pF          | 5%    | 0402 Capacitor                        | Murata                          | GRM1555C1H101J           | X                | ECM0122      |
-| Y           | C7, C16                             |     2 | 0.01uF         | 10%   | 0402 Capacitor                        | Murata                          | GRM155R71C103K           | X                | ECM0510      |
-| Y           | R1, R2                              |     2 | 0 ohm          |       | 0402 Resistor                         |                                 | Use Lead-Free Parts Only |                  | ER0504020R00 |
-| Y           | L1                                  |     1 | 56nH           | 3%    | 0402 Inductor                         | Murata                          | LQW15AN56NH00            | X                | EL1191       |
-| Y           | L2                                  |     1 | 33nH           | 3%    | 0402 Inductor                         | Murata                          | LQW15AN33NH00            | X                | EL0458       |
-| Y           | U1, U2                              |     2 | MAX2634        |       | LNA with Shutdown                     | Maxim Integrated Products, Inc. | MAX2634AXT+              | X                | EU02371      |
-| Y           | J1, J2, J5, J8                      |     4 | 1X2 Pin Header |       | In-Line Header, 100 mil centers       | Sullins                         | PEC36SAAN                |                  | EH0072       |
-| Y           | JP1, JP2                            |     2 | 1X3 Pin Header |       | In-Line Header, 100 mil centers       | Sullins                         | PEC36SAAN                |                  | EH0072       |
-| Y           | J3, J4, J6, J7                      |     4 | Connector      |       | SMA End Launch Jack Receptacle 0.062" | Johnson                         | 142-0701-801             |                  | EH0052       |
-| Y           | JP1, JP2 Install on Pins 1 and 2    |     2 | Shunt          |       | Shorting Jumper                       | Sullins                         | SSC02SYAN                |                  | EH0071       |
-| Y           |                                     |     1 |                |       | MAX2634 Evaluation Kit+ Circuit Board | --                              | --                       |                  | --           |
+| LF / RoHS | Ref Designator | Qty | Value | Tol | Description | Manufacturer | Part Number | Maxim Supplied | E# |
+| - | - | - | - | - | - | - | - | - | - |
+| -- | C1, C4, C8, C10, C13, C18, C19, C20 | 0 | Do Not Install |  | 0402 Capacitor | Murata | Leave Site Open |  | -- |
+| Y | C2, C11 | 2 | 10uF | 10% | Tantalum Capacitor, 'R' Case | AVX | TAJR106K006 | X | EC0629 |
+| Y | C3, C12 | 2 | 4.7uF | 10% | 0805 Capacitor | Murata | GRM219R61A475K | X | ECM0566 |
+| Y | C5, C15 | 2 | 0.022uF | 10% | 0402 Capacitor | Murata | GRM155R71C223K | X | ECM0193 |
+| Y | C6, C17 | 2 | 100pF | 5% | 0402 Capacitor | Murata | GRM1555C1H101J | X | ECM0122 |
+| Y | C7, C16 | 2 | 0.01uF | 10% | 0402 Capacitor | Murata | GRM155R71C103K | X | ECM0510 |
+| Y | R1, R2 | 2 | 0 ohm |  | 0402 Resistor |  | Use Lead-Free Parts Only |  | ER0504020R00 |
+| Y | L1 | 1 | 56nH | 3% | 0402 Inductor | Murata | LQW15AN56NH00 | X | EL1191 |
+| Y | L2 | 1 | 33nH | 3% | 0402 Inductor | Murata | LQW15AN33NH00 | X | EL0458 |
+| Y | U1, U2 | 2 | MAX2634 |  | LNA with Shutdown | Maxim Integrated Products, Inc. | MAX2634AXT+ | X | EU02371 |
+| Y | J1, J2, J5, J8 | 4 | 1X2 Pin Header |  | In-Line Header, 100 mil centers | Sullins | PEC36SAAN |  | EH0072 |
+| Y | JP1, JP2 | 2 | 1X3 Pin Header |  | In-Line Header, 100 mil centers | Sullins | PEC36SAAN |  | EH0072 |
+| Y | J3, J4, J6, J7 | 4 | Connector |  | SMA End Launch Jack Receptacle 0.062" | Johnson | 142-0701-801 |  | EH0052 |
+| Y | JP1, JP2 Install on Pins 1 and 2 | 2 | Shunt |  | Shorting Jumper | Sullins | SSC02SYAN |  | EH0071 |
+| Y |  | 1 |  |  | MAX2634 Evaluation Kit+ Circuit Board | -- | -- |  | -- |
 
 Evaluates: MAX2634
 
@@ -179,9 +179,9 @@ MAX2634 EV Kit-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

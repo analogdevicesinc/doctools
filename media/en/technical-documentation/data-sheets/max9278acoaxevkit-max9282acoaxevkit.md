@@ -11,10 +11,10 @@ Ordering Information appears at end of data sheet.
 
 ## Items Included in the EV Kit Package
 
-| DESCRIPTION                                        |   QTY |
-|----------------------------------------------------|-------|
-| MAX9278A coax EV kit or MAX9282A coax EV kit board |     1 |
-| USB cable                                          |     1 |
+| DESCRIPTION | QTY |
+| - | - |
+| MAX9278A coax EV kit or MAX9282A coax EV kit board | 1 |
+| USB cable | 1 |
 
 ## Evaluate: MAX9278A/MAX9282A
 
@@ -35,12 +35,12 @@ Note: This document applies to both coax and STP EV kits. This document covers c
 
 Figure 1. Deserializer Test Setup Block Diagram
 
-| FILE                             | DESCRIPTION                                |
-|----------------------------------|--------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAXSerDesEV-D_Vxxxx_ Install.EXE | Installs the EV kit files in your computer |
-| MAXSerDesEV-D.EXE                | Graphical user interface (GUI) application |
-| CDM20600.EXE                     | Installs the USB device driver             |
-| USB_Driver_Help_200.PDF          | USB driver installation help file          |
+| MAXSerDesEV-D.EXE | Graphical user interface (GUI) application |
+| CDM20600.EXE | Installs the USB device driver |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 <!-- image -->
 
@@ -272,23 +272,23 @@ The deserializer EV kit board layout is divided into three principal sections:
 
 ## Table 1. Jumper Description
 
-| JUMPER   | SIGNAL       | SHUNT   | FUNCTION                                     |
-|----------|--------------|---------|----------------------------------------------|
-| J1       | IN+          | -       | GMSL positive input                          |
-| J2       | IN-          | -       | GMSL negative input                          |
-| J4       | UC_PWR       | VIN     | Power UC with the board power                |
-| J4       | UC_PWR       | USB+5V  | Power UC from USB power                      |
-| J6       | I_IOVDD      | Short*  | Connect ammeter to measure DUT IOVDD current |
-| J7       | 12V jack     | -       | 12VAC adapter jack                           |
-| J9       | ENABLE       | Short*  | Pull MAX9276 ENABLE pin high                 |
-| J11      | LFL-         | Open*   | Line fault checked by DUT (local) on IN-     |
-| J12      | EXT_UC       | -       | External μC connections                      |
-| J13      | LFL+         | Short*  | Line fault checked by DUT (local) on IN+     |
-| J14      | LVDS outputs | -       | LVDS outputs header                          |
-| J16      | AVDD66       | Short*  | External UC signals level shifter V-high     |
-| J17      | UCSDAPU      | Short*  | External UC SDApullup                        |
-| J22      | TXSCLPU      | Short*  | DUTs TX/SCL pullup                           |
-| J23      | RXSDAPU      | Short*  | DUTs RX/SDA pullup                           |
+| JUMPER | SIGNAL | SHUNT | FUNCTION |
+| - | - | - | - |
+| J1 | IN+ | - | GMSL positive input |
+| J2 | IN- | - | GMSL negative input |
+| J4 | UC_PWR | VIN | Power UC with the board power |
+| J4 | UC_PWR | USB+5V | Power UC from USB power |
+| J6 | I_IOVDD | Short* | Connect ammeter to measure DUT IOVDD current |
+| J7 | 12V jack | - | 12VAC adapter jack |
+| J9 | ENABLE | Short* | Pull MAX9276 ENABLE pin high |
+| J11 | LFL- | Open* | Line fault checked by DUT (local) on IN- |
+| J12 | EXT_UC | - | External μC connections |
+| J13 | LFL+ | Short* | Line fault checked by DUT (local) on IN+ |
+| J14 | LVDS outputs | - | LVDS outputs header |
+| J16 | AVDD66 | Short* | External UC signals level shifter V-high |
+| J17 | UCSDAPU | Short* | External UC SDApullup |
+| J22 | TXSCLPU | Short* | DUTs TX/SCL pullup |
+| J23 | RXSDAPU | Short* | DUTs RX/SDA pullup |
 
 ## Evaluate: MAX9278A/MAX9282A
 
@@ -310,44 +310,44 @@ To  test  the  DUTs  with  voltage  levels  different  from  the on-board-genera
 
 ## Table 1. Jumper Description (continued)
 
-| JUMPER   | SIGNAL    | SHUNT   | FUNCTION                                                |
-|----------|-----------|---------|---------------------------------------------------------|
-| J24      | AUTO571   | Short*  | Pull MAX9277AUTOS pin high                              |
-| J29      | I_DVDD    | Short*  | Connect ammeter to measure DUT DVDD current             |
-| J30      | I_AVDD    | Short*  | Connect ammeter to measure DUTAVDD current              |
-| J35      | UCSCLPU   | Short*  | External UC SCL pullup                                  |
-| J36      | GND       | -       | GND terminal                                            |
-| J37      | AVDD_EXT  | -       | Terminal to apply external AVDD voltage                 |
-| J38      | DVDD_EXT  | -       | Terminal to apply external DVDD voltage                 |
-| J39      | +5VIN     | -       | +5VIN terminal                                          |
-| J40      | IOVDD_EXT | -       | Terminal to apply external IOVDD voltage                |
-| J47      | H_BRIDGE  | -       | MAX9276/MAX9277 Control channel signals Bridge header   |
-| J49      | P21       | Open*   | Pulls DS89C450 P2.1/A9 to GND                           |
-| J50      | P20       | Open*   | Pulls DS89C450 P2.0/A8 to GND                           |
-| J53      | PWDN76    | -       | Cut trace, 9276 PWDN pin connected to IOVDD_BR          |
-| J56      | GPI61     | Short*  | Pull MAX9276 GPI pin high                               |
-| J57      | RX/SDA_BR | Open*   | Connects application RX/SDA signals to MAX9276          |
-| J58      | TX/SCL_BR | Open*   | Connects application TX/SCL signals to MAX9276          |
-| J59      | HIM61     | Open*   | Pull MAX9276 SD/HIM pin high                            |
-| J61      | LFR-      | Open*   | Line fault checked by serializer OUT-                   |
-| J62      | LFR+      | Open*   | Line fault checked by serializer OUT+                   |
-| JU1      | SSEN      | H       | High: LVDS output at 2% spread spectrum                 |
-| JU1      | SSEN      | L*      | Low: LVDS output with no spread spectrum                |
-| JU2      | OEN       | H*      | OEN pin pulled high                                     |
-| JU2      | OEN       | L       | OEN pin pulled low                                      |
-| JU3      | MCLK/LMN1 | MCLK*   | MCLK/LMN1 pin driven by the MCLK test point             |
-| JU3      | MCLK/LMN1 | LMN1    | MCLK/LMN1 pin driven by the LMN1, IN- line-fault signal |
-| JU4      | EQS       | H       | EQS pin pulled high                                     |
-| JU4      | EQS       | L*      | EQS pin pulled low                                      |
-| JU5      | GPI       | H       | GPI pin pulled high                                     |
-| JU5      | GPI       | L*      | GPI pin pulled low                                      |
-| JU6 JU7  | ADD0      | H       | DUTADD0 pin pulled high (see Table 2)                   |
-| JU6 JU7  | ADD0      | L*      | DUTADD0 pin pulled low (see Table 2)                    |
-|          | ADD1      | H       | DUTADD1 pin pulled high (see Table 2)                   |
-|          | ADD1      | L*      | DUTADD1 pin pulled low (see Table 2)                    |
-| JU8      | HIM       | H       |                                                         |
-| JU8      | HIM       |         | DUT HIM pin pulled high                                 |
-|          |           | L*      | DUT pin pulled low                                      |
+| JUMPER | SIGNAL | SHUNT | FUNCTION |
+| - | - | - | - |
+| J24 | AUTO571 | Short* | Pull MAX9277AUTOS pin high |
+| J29 | I_DVDD | Short* | Connect ammeter to measure DUT DVDD current |
+| J30 | I_AVDD | Short* | Connect ammeter to measure DUTAVDD current |
+| J35 | UCSCLPU | Short* | External UC SCL pullup |
+| J36 | GND | - | GND terminal |
+| J37 | AVDD_EXT | - | Terminal to apply external AVDD voltage |
+| J38 | DVDD_EXT | - | Terminal to apply external DVDD voltage |
+| J39 | +5VIN | - | +5VIN terminal |
+| J40 | IOVDD_EXT | - | Terminal to apply external IOVDD voltage |
+| J47 | H_BRIDGE | - | MAX9276/MAX9277 Control channel signals Bridge header |
+| J49 | P21 | Open* | Pulls DS89C450 P2.1/A9 to GND |
+| J50 | P20 | Open* | Pulls DS89C450 P2.0/A8 to GND |
+| J53 | PWDN76 | - | Cut trace, 9276 PWDN pin connected to IOVDD_BR |
+| J56 | GPI61 | Short* | Pull MAX9276 GPI pin high |
+| J57 | RX/SDA_BR | Open* | Connects application RX/SDA signals to MAX9276 |
+| J58 | TX/SCL_BR | Open* | Connects application TX/SCL signals to MAX9276 |
+| J59 | HIM61 | Open* | Pull MAX9276 SD/HIM pin high |
+| J61 | LFR- | Open* | Line fault checked by serializer OUT- |
+| J62 | LFR+ | Open* | Line fault checked by serializer OUT+ |
+| JU1 | SSEN | H | High: LVDS output at 2% spread spectrum |
+| JU1 | SSEN | L* | Low: LVDS output with no spread spectrum |
+| JU2 | OEN | H* | OEN pin pulled high |
+| JU2 | OEN | L | OEN pin pulled low |
+| JU3 | MCLK/LMN1 | MCLK* | MCLK/LMN1 pin driven by the MCLK test point |
+| JU3 | MCLK/LMN1 | LMN1 | MCLK/LMN1 pin driven by the LMN1, IN- line-fault signal |
+| JU4 | EQS | H | EQS pin pulled high |
+| JU4 | EQS | L* | EQS pin pulled low |
+| JU5 | GPI | H | GPI pin pulled high |
+| JU5 | GPI | L* | GPI pin pulled low |
+| JU6 JU7 | ADD0 | H | DUTADD0 pin pulled high (see Table 2) |
+| JU6 JU7 | ADD0 | L* | DUTADD0 pin pulled low (see Table 2) |
+|  | ADD1 | H | DUTADD1 pin pulled high (see Table 2) |
+|  | ADD1 | L* | DUTADD1 pin pulled low (see Table 2) |
+| JU8 | HIM | H |  |
+| JU8 | HIM |  | DUT HIM pin pulled high |
+|  |  | L* | DUT pin pulled low |
 
 Evaluate: MAX9278A/MAX9282A
 
@@ -355,39 +355,39 @@ Evaluate: MAX9278A/MAX9282A
 
 ## Table 1. Jumper Description (continued)
 
-| JUMPER   | SIGNAL     | SHUNT   | FUNCTION                                                                   |
-|----------|------------|---------|----------------------------------------------------------------------------|
-| JU9      | GPIO1/LMN0 | GPIO1   | GPIO1/LMN0 pin driven by the GPIO1 (JU41) header                           |
-| JU9      | GPIO1/LMN0 | LMN0*   | GPIO1/LMN0 pin driven by the LMN0, IN+ line-fault signal                   |
-| JU10     | MS         | L*      | DUT MS pin pulled low                                                      |
-| JU10     | MS         | H       | DUT MS pin pulled high                                                     |
-| JU11     | TI         | L       | μC (U12) pin P3.5/TI is pulled low                                         |
-| JU11     | TI         | H       | μC (U12) pin P3.5/TI is pulled high                                        |
-| JU11     | TI         | Open*   | μC (U12) pin P3.5/TI is Open                                               |
-| JU13     | CDS        | L*      | DUT CDS pin pulled low                                                     |
-| JU13     | CDS        | H       | DUT CDS pin pulled high                                                    |
-| JU14     | VIN        | +5V     | DUT power levels supplied from 5V applied on +5VIN/GND terminals           |
-| JU14     | VIN        | EXT     | DUT power levels supplied from IOVDD_EXT, DVDD_EXT, and AVDD_EXT terminals |
-| JU14     | VIN        | USB*    | DUT power levels supplied from USB port                                    |
-| JU15     | DRS        | L*      | DUT DRS pin pulled low                                                     |
-|          |            | H       | DUT DRS pin pulled high                                                    |
-| JU16     | GPIO0      | L       | DUT GPIO0 pin pulled low                                                   |
-| JU16     | GPIO0      | H       | DUT GPIO0 pin pulled high                                                  |
-| JU16     | GPIO0      | Open*   | DUT GPIO0 pin left unconnected                                             |
-| JU17     | RXSDA      | RX      | UART-to-UART or UART-to-I 2 C mode of communication                        |
-| JU17     | RXSDA      | SDA*    | I 2 C-to-I 2 C mode of communication                                       |
-| JU18     | I2CSEL     | L       | DUT in UART mode of communication                                          |
-| JU18     | I2CSEL     | H*      | DUT in I 2 C mode of communication                                         |
-| JU19     | RXSDA      | TX      | UART-to-UART or UART-to-I 2 C mode of communication                        |
-| JU19     | RXSDA      | SCL*    | I 2 C-to-I 2 C mode of communication                                       |
-| JU21     | CDS_571    | H       | MAX9277 CDS_571 pin is pulled high                                         |
-| JU21     | CDS_571    | L       | MAX9277 CDS_571 pin is pulled low                                          |
-| JU21     | CDS_571    | CNTL3   | MAX9277 CDS_571 pin is driven by CNTL3 pin of the DUT (MAX9278/MAX9282)    |
-| JU21     | CDS_571    | Open*   | MAX9277 CDS_571 pin left unconnected                                       |
-| JU22     | MS_571     | H       | MAX9277 MS_571 pin is pulled high                                          |
-| JU22     | MS_571     | L       | MAX9277 MS_571 pin is pulled low                                           |
-| JU22     | MS_571     | CNTL0   | MAX9277 MS_571 pin is driven by CNTL0 pin of the DUT (MAX9278/MAX9282)     |
-| JU22     | MS_571     | Open*   | MAX9277 MS_571 pin left unconnected                                        |
+| JUMPER | SIGNAL | SHUNT | FUNCTION |
+| - | - | - | - |
+| JU9 | GPIO1/LMN0 | GPIO1 | GPIO1/LMN0 pin driven by the GPIO1 (JU41) header |
+| JU9 | GPIO1/LMN0 | LMN0* | GPIO1/LMN0 pin driven by the LMN0, IN+ line-fault signal |
+| JU10 | MS | L* | DUT MS pin pulled low |
+| JU10 | MS | H | DUT MS pin pulled high |
+| JU11 | TI | L | μC (U12) pin P3.5/TI is pulled low |
+| JU11 | TI | H | μC (U12) pin P3.5/TI is pulled high |
+| JU11 | TI | Open* | μC (U12) pin P3.5/TI is Open |
+| JU13 | CDS | L* | DUT CDS pin pulled low |
+| JU13 | CDS | H | DUT CDS pin pulled high |
+| JU14 | VIN | +5V | DUT power levels supplied from 5V applied on +5VIN/GND terminals |
+| JU14 | VIN | EXT | DUT power levels supplied from IOVDD_EXT, DVDD_EXT, and AVDD_EXT terminals |
+| JU14 | VIN | USB* | DUT power levels supplied from USB port |
+| JU15 | DRS | L* | DUT DRS pin pulled low |
+|  |  | H | DUT DRS pin pulled high |
+| JU16 | GPIO0 | L | DUT GPIO0 pin pulled low |
+| JU16 | GPIO0 | H | DUT GPIO0 pin pulled high |
+| JU16 | GPIO0 | Open* | DUT GPIO0 pin left unconnected |
+| JU17 | RXSDA | RX | UART-to-UART or UART-to-I 2 C mode of communication |
+| JU17 | RXSDA | SDA* | I 2 C-to-I 2 C mode of communication |
+| JU18 | I2CSEL | L | DUT in UART mode of communication |
+| JU18 | I2CSEL | H* | DUT in I 2 C mode of communication |
+| JU19 | RXSDA | TX | UART-to-UART or UART-to-I 2 C mode of communication |
+| JU19 | RXSDA | SCL* | I 2 C-to-I 2 C mode of communication |
+| JU21 | CDS_571 | H | MAX9277 CDS_571 pin is pulled high |
+| JU21 | CDS_571 | L | MAX9277 CDS_571 pin is pulled low |
+| JU21 | CDS_571 | CNTL3 | MAX9277 CDS_571 pin is driven by CNTL3 pin of the DUT (MAX9278/MAX9282) |
+| JU21 | CDS_571 | Open* | MAX9277 CDS_571 pin left unconnected |
+| JU22 | MS_571 | H | MAX9277 MS_571 pin is pulled high |
+| JU22 | MS_571 | L | MAX9277 MS_571 pin is pulled low |
+| JU22 | MS_571 | CNTL0 | MAX9277 MS_571 pin is driven by CNTL0 pin of the DUT (MAX9278/MAX9282) |
+| JU22 | MS_571 | Open* | MAX9277 MS_571 pin left unconnected |
 
 Evaluate: MAX9278A/MAX9282A
 
@@ -395,41 +395,41 @@ Evaluate: MAX9278A/MAX9282A
 
 ## Table 1. Jumper Description (continued)
 
-| JUMPER   | SIGNAL    | SHUNT   | FUNCTION                                                              |
-|----------|-----------|---------|-----------------------------------------------------------------------|
-|          |           | H       | MAX9277 CONF1 pin pulled high                                         |
-| JU26     | CONF1_571 | L       | MAX9277 CONF1 pin pulled high                                         |
-|          |           | Open*   | MAX9277 CONF1 pin left unconnected                                    |
-|          |           | H*      | DUT is powered up                                                     |
-| JU27     | PWDN\     | L       | DUT is powered down                                                   |
-|          |           | H       | DUT BWS pin pulled high                                               |
-| JU28     | BWS       | L*      | DUT BWS pin pulled low                                                |
-|          |           | Open    | DUT BWS pin left unconnected                                          |
-|          |           | H       | MAX9277 CONF0pin pulled high                                          |
-| JU29     | CONF0_571 | L       | MAX9277 CONF0 pin pulled high                                         |
-|          |           | Open*   | MAX9277 CONF0 pin left unconnected                                    |
-|          |           |         | MAX9277 ADD1 pin pulled high                                          |
-| JU30     | ADD1_571  | H       |                                                                       |
-|          |           | L*      | MAX9277 ADD1 pin pulled low                                           |
-| JU31     | DVDD      | INT*    | DUT DVDD source is from on-board LDO                                  |
-|          |           | EXT     | DUT DVDD source is applied on DVDD_EXT terminal                       |
-| JU32     | AVDD      | INT*    | DUTAVDD, LVDSVDD, MAX9276 AVDD source is from on-board LDO            |
-|          |           | EXT     | DUTAVDD, LVDSVDD, MAX9276 AVDD source is applied on AVDD_EXT terminal |
-|          |           | 1.8V    | DUT IOVDD = 1.8V source is from on-board LDO                          |
-| JU33     | IOVDD     | 3.3V*   | DUT IOVDD = 3.3V source is from on-board LDO                          |
-|          |           | EXT     | DUT IOVDD source is applied on IOVDD_EXT terminal                     |
-|          |           | L       | STP GMSL link (see Table 2)                                           |
-| JU34     | CXTP      | H*      | Coax+ GMSL link (see Table 2)                                         |
-|          |           | Open    | Coax- GNSL link (see Table 2)                                         |
-|          |           | H       | MAX9276 BWS pin pulled high                                           |
-| JU35     | BWS_61    | L*      | MAX9276 BWS pin pulled low                                            |
-|          |           | Open    | MAX9276 BWS pin left unconnected                                      |
-|          |           | H       | MAX9277 BWS pin pulled high                                           |
-| JU37     | BWS_571   |         | MAX9277 BWS pin pulled low                                            |
-|          |           | L* Open | MAX9277 BWS pin left unconnected                                      |
-|          |           | H       |                                                                       |
-| JU38     | ADD0_571  |         | MAX9277 ADD0 pin pulled high                                          |
-|          |           | L*      | MAX9277 ADD0 pin pulled low                                           |
+| JUMPER | SIGNAL | SHUNT | FUNCTION |
+| - | - | - | - |
+|  |  | H | MAX9277 CONF1 pin pulled high |
+| JU26 | CONF1_571 | L | MAX9277 CONF1 pin pulled high |
+|  |  | Open* | MAX9277 CONF1 pin left unconnected |
+|  |  | H* | DUT is powered up |
+| JU27 | PWDN\ | L | DUT is powered down |
+|  |  | H | DUT BWS pin pulled high |
+| JU28 | BWS | L* | DUT BWS pin pulled low |
+|  |  | Open | DUT BWS pin left unconnected |
+|  |  | H | MAX9277 CONF0pin pulled high |
+| JU29 | CONF0_571 | L | MAX9277 CONF0 pin pulled high |
+|  |  | Open* | MAX9277 CONF0 pin left unconnected |
+|  |  |  | MAX9277 ADD1 pin pulled high |
+| JU30 | ADD1_571 | H |  |
+|  |  | L* | MAX9277 ADD1 pin pulled low |
+| JU31 | DVDD | INT* | DUT DVDD source is from on-board LDO |
+|  |  | EXT | DUT DVDD source is applied on DVDD_EXT terminal |
+| JU32 | AVDD | INT* | DUTAVDD, LVDSVDD, MAX9276 AVDD source is from on-board LDO |
+|  |  | EXT | DUTAVDD, LVDSVDD, MAX9276 AVDD source is applied on AVDD_EXT terminal |
+|  |  | 1.8V | DUT IOVDD = 1.8V source is from on-board LDO |
+| JU33 | IOVDD | 3.3V* | DUT IOVDD = 3.3V source is from on-board LDO |
+|  |  | EXT | DUT IOVDD source is applied on IOVDD_EXT terminal |
+|  |  | L | STP GMSL link (see Table 2) |
+| JU34 | CXTP | H* | Coax+ GMSL link (see Table 2) |
+|  |  | Open | Coax- GNSL link (see Table 2) |
+|  |  | H | MAX9276 BWS pin pulled high |
+| JU35 | BWS_61 | L* | MAX9276 BWS pin pulled low |
+|  |  | Open | MAX9276 BWS pin left unconnected |
+|  |  | H | MAX9277 BWS pin pulled high |
+| JU37 | BWS_571 |  | MAX9277 BWS pin pulled low |
+|  |  | L* Open | MAX9277 BWS pin left unconnected |
+|  |  | H |  |
+| JU38 | ADD0_571 |  | MAX9277 ADD0 pin pulled high |
+|  |  | L* | MAX9277 ADD0 pin pulled low |
 
 Evaluate: MAX9278A/MAX9282A
 
@@ -437,46 +437,46 @@ Evaluate: MAX9278A/MAX9282A
 
 ## Table 1. Jumper Description (continued)
 
-| JUMPER   | SIGNAL   | SHUNT   | FUNCTION                                        |
-|----------|----------|---------|-------------------------------------------------|
-| JU39     | T2EX     | L       | U12-41 to GND (factory use only)                |
-| JU39     | T2EX     | H       | U12-41 to USB+5V (factory use only)             |
-| JU39     | T2EX     | Open*   | U12-41 open (factory use only)                  |
-| JU40     | GPIO1    | L       | DUT GPIO1 pin pulled low                        |
-| JU40     | GPIO1    | H       | DUT GPIO1 pin pulled high                       |
-| JU40     | GPIO1    | Open*   | DUT GPIO1 pin left unconnected                  |
-| JU51     | ADD161   | H       | MAX9276 ADD1 pin pulled high                    |
-| JU51     | ADD161   | L*      | MAX9276 ADD1 pin pulled low                     |
-| JU52     | I2CSELBR | L       | MAX9276 /MAX9277 in UART mode of communication  |
-| JU52     | I2CSELBR | H*      | MAX9276 /MAX9277 in I 2 C mode of communication |
-| J53      | MS61     | L*      | MAX9276 MS pin pulled low                       |
-| J53      | MS61     | H       | MAX9276 MS pin pulled high                      |
-| JU54     | ADD061   | H*      | MAX9276 ADD0 pin pulled high                    |
-| JU54     | ADD061   | L       | MAX9276 ADD0 pin pulled low                     |
-| JU55     | ADD261   | H       | MAX9276 ADD2 pin pulled high                    |
-| JU55     | ADD261   | L*      | MAX9276 ADD2 pin pulled low                     |
+| JUMPER | SIGNAL | SHUNT | FUNCTION |
+| - | - | - | - |
+| JU39 | T2EX | L | U12-41 to GND (factory use only) |
+| JU39 | T2EX | H | U12-41 to USB+5V (factory use only) |
+| JU39 | T2EX | Open* | U12-41 open (factory use only) |
+| JU40 | GPIO1 | L | DUT GPIO1 pin pulled low |
+| JU40 | GPIO1 | H | DUT GPIO1 pin pulled high |
+| JU40 | GPIO1 | Open* | DUT GPIO1 pin left unconnected |
+| JU51 | ADD161 | H | MAX9276 ADD1 pin pulled high |
+| JU51 | ADD161 | L* | MAX9276 ADD1 pin pulled low |
+| JU52 | I2CSELBR | L | MAX9276 /MAX9277 in UART mode of communication |
+| JU52 | I2CSELBR | H* | MAX9276 /MAX9277 in I 2 C mode of communication |
+| J53 | MS61 | L* | MAX9276 MS pin pulled low |
+| J53 | MS61 | H | MAX9276 MS pin pulled high |
+| JU54 | ADD061 | H* | MAX9276 ADD0 pin pulled high |
+| JU54 | ADD061 | L | MAX9276 ADD0 pin pulled low |
+| JU55 | ADD261 | H | MAX9276 ADD2 pin pulled high |
+| JU55 | ADD261 | L* | MAX9276 ADD2 pin pulled low |
 
 Table 2. Device Address Selection (register 0x00, 0x01)
 
-| PIN      | PIN   | PIN   | PIN   | DEVICE ADDRESS   | DEVICE ADDRESS   | DEVICE ADDRESS   | DEVICE ADDRESS   | DEVICE ADDRESS   | DEVICE ADDRESS   | DEVICE ADDRESS   | DEVICE ADDRESS   | DEVICE ADDRESS (hex)   | DEVICE ADDRESS (hex)   |
-|----------|-------|-------|-------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------|------------------------|------------------------|
-| CX/TP*   | ADD2  | ADD1  | ADD0  | D7               | D6               | D5               | D4               | D3               | D2               | D1               | D0               | SERIALIZER             | DESERIALIZER           |
-| High/Low | Low** | Low** | Low** | 1                | 0                | 0                | X                | 0                | 0                | 0                | R/W              | 80                     | 90                     |
-| High/Low | Low   | Low   | High  | 1                | 0                | 0                | X                | 0                | 1                | 0                | R/W              | 84                     | 94                     |
-| High/Low | Low   | High  | Low   | 1                | 0                | 0                | X                | 1                | 0                | 0                | R/W              | 88                     | 98                     |
-| High/Low | Low   | High  | High  | 0                | 1                | 0                | X                | 0                | 1                | 0                | R/W              | 44                     | 54                     |
-| High/Low | High  | Low   | Low   | 1                | 1                | 0                | X                | 0                | 0                | 0                | R/W              | C0                     | D0                     |
-| High/Low | High  | Low   | High  | 1                | 1                | 0                | X                | 0                | 1                | 0                | R/W              | C4                     | D4                     |
-| High/Low | High  | High  | Low   | 1                | 1                | 0                | X                | 1                | 0                | 0                | R/W              | C8                     | D8                     |
-| High/Low | High  | High  | High  | 0                | 1                | 0                | X                | 1                | 0                | 0                | R/W              | 48                     | 58                     |
-| Open     | Low   | Low   | Low   | 1                | 0                | 0                | X                | 0                | 0                | X                | R/W              | 80                     | 92                     |
-| Open     | Low   | Low   | High  | 1                | 0                | 0                | X                | 0                | 1                | X                | R/W              | 84                     | 96                     |
-| Open     | Low   | High  | Low   | 1                | 0                | 0                | X                | 1                | 0                | X                | R/W              | 88                     | 9A                     |
-| Open     | Low   | High  | High  | 0                | 1                | 0                | X                | 0                | 1                | X                | R/W              | 44                     | 56                     |
-| Open     | High  | Low   | Low   | 1                | 1                | 0                | X                | 0                | 0                | X                | R/W              | C0                     | D2                     |
-| Open     | High  | Low   | High  | 1                | 1                | 0                | X                | 0                | 1                | X                | R/W              | C4                     | D6                     |
-| Open     | High  | High  | Low   | 1                | 1                | 0                | X                | 1                | 0                | X                | R/W              | C8                     | DA                     |
-| Open     | High  | High  | High  | 0                | 1                | 0                | X                | 1                | 0                | X                | R/W              | 48                     | 5A                     |
+| PIN | PIN | PIN | PIN | DEVICE ADDRESS | DEVICE ADDRESS | DEVICE ADDRESS | DEVICE ADDRESS | DEVICE ADDRESS | DEVICE ADDRESS | DEVICE ADDRESS | DEVICE ADDRESS | DEVICE ADDRESS (hex) | DEVICE ADDRESS (hex) |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| CX/TP* | ADD2 | ADD1 | ADD0 | D7 | D6 | D5 | D4 | D3 | D2 | D1 | D0 | SERIALIZER | DESERIALIZER |
+| High/Low | Low** | Low** | Low** | 1 | 0 | 0 | X | 0 | 0 | 0 | R/W | 80 | 90 |
+| High/Low | Low | Low | High | 1 | 0 | 0 | X | 0 | 1 | 0 | R/W | 84 | 94 |
+| High/Low | Low | High | Low | 1 | 0 | 0 | X | 1 | 0 | 0 | R/W | 88 | 98 |
+| High/Low | Low | High | High | 0 | 1 | 0 | X | 0 | 1 | 0 | R/W | 44 | 54 |
+| High/Low | High | Low | Low | 1 | 1 | 0 | X | 0 | 0 | 0 | R/W | C0 | D0 |
+| High/Low | High | Low | High | 1 | 1 | 0 | X | 0 | 1 | 0 | R/W | C4 | D4 |
+| High/Low | High | High | Low | 1 | 1 | 0 | X | 1 | 0 | 0 | R/W | C8 | D8 |
+| High/Low | High | High | High | 0 | 1 | 0 | X | 1 | 0 | 0 | R/W | 48 | 58 |
+| Open | Low | Low | Low | 1 | 0 | 0 | X | 0 | 0 | X | R/W | 80 | 92 |
+| Open | Low | Low | High | 1 | 0 | 0 | X | 0 | 1 | X | R/W | 84 | 96 |
+| Open | Low | High | Low | 1 | 0 | 0 | X | 1 | 0 | X | R/W | 88 | 9A |
+| Open | Low | High | High | 0 | 1 | 0 | X | 0 | 1 | X | R/W | 44 | 56 |
+| Open | High | Low | Low | 1 | 1 | 0 | X | 0 | 0 | X | R/W | C0 | D2 |
+| Open | High | Low | High | 1 | 1 | 0 | X | 0 | 1 | X | R/W | C4 | D6 |
+| Open | High | High | Low | 1 | 1 | 0 | X | 1 | 0 | X | R/W | C8 | DA |
+| Open | High | High | High | 0 | 1 | 0 | X | 1 | 0 | X | R/W | 48 | 5A |
 
 Evaluate: MAX9278A/MAX9282A
 
@@ -508,14 +508,14 @@ Possible causes of board test failure:
 
 ## Component Suppliers
 
-| SUPPLIER                             | PHONE             | WEBSITE                 |
-|--------------------------------------|-------------------|-------------------------|
-| Amphenol RF                          | 800-627-7100      | www.amphenolrf.com      |
-| Hong Kong X'tals Ltd.                | 852-35112388      | www.hongkongcrystal.com |
-| Murata Americas                      | 770-436-1300      | www.murataamericas.com  |
-| ON Semiconductor                     | 602-244-6600      | www.onsemi.com          |
-| Rosenberger Hochfrequenztechnik GmbH | 011-49-86 84-18-0 | www.rosenberger.de      |
-| TDK Corp.                            | 847-803-6100      | www.component.tdk.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Amphenol RF | 800-627-7100 | www.amphenolrf.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| Murata Americas | 770-436-1300 | www.murataamericas.com |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Rosenberger Hochfrequenztechnik GmbH | 011-49-86 84-18-0 | www.rosenberger.de |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9278A or MAX9282A when contacting these component suppliers.
 
@@ -529,11 +529,11 @@ Click  on  the  links  below  for  component  information, schematics, and PCB l
 
 ## Ordering Information
 
-| PART                | TYPE        |
-|---------------------|-------------|
-| MAX9278A COAXEVKIT# | EV Kit      |
-| MAX9282A COAXEVKIT# | EV Kit      |
-| MAXCOAX2STP-HSD#    | Adapter Kit |
+| PART | TYPE |
+| - | - |
+| MAX9278A COAXEVKIT# | EV Kit |
+| MAX9282A COAXEVKIT# | EV Kit |
+| MAXCOAX2STP-HSD# | Adapter Kit |
 
 #Denotes RoHS compliant.
 
@@ -553,9 +553,9 @@ Note: The MAX9278A and MAX9282A deserializer coax EV kits are normally ordered w
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -569,98 +569,98 @@ DATE: 3/4/16
 
 DESIGN: max9278a\_82a\_evkit\_a
 
-|   QTY | REF_DES                                                                                                                                                | VALUE   | DNI/DNP   | MFG PART #                                        | DESCRIPTION                                                                                                   | MANUFACTURER     | COMMENTS   |
-|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------|---------|-----------|---------------------------------------------------|---------------------------------------------------------------------------------------------------------------|------------------|------------|
-|    32 | C1, C3, C5, C7, C9, C11, C23, C25, C47, C59, C104, C105, C107, C109, C116, C117, C120, C124, C127-C132, C141, C270, C301, C303, C306, C307, C309, C311 | 0.1UF   | -         | C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; -55degC to + 125degC; +/- 15% from -55degC to +125degC;  | KEMET/MURATA/TDK |            |
-|     2 | C2, C34                                                                                                                                                | 10UF    | -         | TAJB106M016RNJ                                    | CAPACITOR; SMT (3528); TANTALUM CHIP; 10UF; 16V; TOL=20%; MODEL=TAJ SERIES                                    | AVX              |            |
-|     3 | C4, C118, C133                                                                                                                                         | 10UF    | -         | C1608JB1C106M080AB                                | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 16V; TOL=20%; TG=-25 DEGC TO +85 DEGC; TC=JB                       | TDK              |            |
-|    21 | C6, C8, C10, C12, C65, C72-C76, C79, C103, C106, C108, C110, C137, C302, C304, C305, C308, C310                                                        | 0.001UF | -         | 04022R102K9B20D                                   | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.001UF; 50V; TOL=10%; MODEL=CC SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | YAGEO PHYCOMP    |            |
-|     2 | C13, C20                                                                                                                                               | 0.22UF  | -         | GRM188F51H224ZA01D                                | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 50V; TOL=20%; MODEL=Y5V; TG=-55 DEGC TO +125 DEGC; TC=+          | MURATA           |            |
+| QTY | REF_DES | VALUE | DNI/DNP | MFG PART # | DESCRIPTION | MANUFACTURER | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 32 | C1, C3, C5, C7, C9, C11, C23, C25, C47, C59, C104, C105, C107, C109, C116, C117, C120, C124, C127-C132, C141, C270, C301, C303, C306, C307, C309, C311 | 0.1UF | - | C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; -55degC to + 125degC; +/- 15% from -55degC to +125degC; | KEMET/MURATA/TDK |  |
+| 2 | C2, C34 | 10UF | - | TAJB106M016RNJ | CAPACITOR; SMT (3528); TANTALUM CHIP; 10UF; 16V; TOL=20%; MODEL=TAJ SERIES | AVX |  |
+| 3 | C4, C118, C133 | 10UF | - | C1608JB1C106M080AB | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 16V; TOL=20%; TG=-25 DEGC TO +85 DEGC; TC=JB | TDK |  |
+| 21 | C6, C8, C10, C12, C65, C72-C76, C79, C103, C106, C108, C110, C137, C302, C304, C305, C308, C310 | 0.001UF | - | 04022R102K9B20D | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.001UF; 50V; TOL=10%; MODEL=CC SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | YAGEO PHYCOMP |  |
+| 2 | C13, C20 | 0.22UF | - | GRM188F51H224ZA01D | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.22UF; 50V; TOL=20%; MODEL=Y5V; TG=-55 DEGC TO +125 DEGC; TC=+ | MURATA |  |
 
-|   QTY | REF_DES                             | VALUE   | DNI/DNP   | MFG PART #                                                                                               | DESCRIPTION                                                                                                     | MANUFACTURER                                                          | COMMENTS   |
-|-------|-------------------------------------|---------|-----------|----------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------|------------|
-|     2 | C14, C15                            | 0.22UF  | -         | C0805C224K5RAC;GRM2 1BR71H224KA;CGJ4J2X7 R1H224K125AA                                                    | CAPACITOR; SMT; 0805; CERAMIC; 0.22uF; 50V; 10%; X7R; -55degC to + 125degC                                      | KEMET/MURATA/TDK                                                      |            |
-|     7 | C16, C17, C19, C21, C22, C24, C49   | 0.1UF   | -         | C0402X7R160-104KNE; CL05B104KO5NNNC; GRM155R71C104KA88; C1005X7R1C104K; CC0402KRX7R7BB104; EMK105B7104KV | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                     | VENKEL LTD./SAMSUNG ELECTRONICS/MURATA/ TDK/YAGEO PHICOMP/TAIYO YUDEN |            |
-|     3 | C18, C28, C53                       | 3.3UF   | -         | AMK105BJ335MV-F                                                                                          | CAPACITOR; SMT (0402); CERAMIC CHIP; 3.3UF; 4V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R        | TAIYO YUDEN                                                           |            |
-|     4 | C26, C27, C121, C122                | 22PF    | -         | C0402C220J3GAC                                                                                           | CAPACITOR; SMT (0402); CERAMIC CHIP; 22PF; 25V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G                | KEMET                                                                 |            |
-|     7 | C58, C69, C70, C81, C82, C201, C202 | 4.7UF   | -         | C1608X5R0J475M080AB; GRM188R60J475ME19; JMK107BJ475MA-T                                                  | CAPACITOR; SMT (0603); CERAMIC; 4.7UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R           | TDK/MURATA/TAIYO YUDEN                                                |            |
-|     1 | C96                                 | 100UF   | -         | C3225Y5V0J107Z; GRM32EF50J107ZE20L                                                                       | CAPACITOR; SMT (1210); CERAMIC CHIP; 100UF; 6.3V; TOL=+80%-20%; MODEL=C SERIES; TG=-30 DEGC TO +85 DEGC; TC=Y5V | TDK/MURATA                                                            |            |
-|     1 | C123                                | 0.033UF | -         | GRM155R71A333KA01                                                                                        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.033UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R  | MURATA                                                                |            |
+| QTY | REF_DES | VALUE | DNI/DNP | MFG PART # | DESCRIPTION | MANUFACTURER | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 2 | C14, C15 | 0.22UF | - | C0805C224K5RAC;GRM2 1BR71H224KA;CGJ4J2X7 R1H224K125AA | CAPACITOR; SMT; 0805; CERAMIC; 0.22uF; 50V; 10%; X7R; -55degC to + 125degC | KEMET/MURATA/TDK |  |
+| 7 | C16, C17, C19, C21, C22, C24, C49 | 0.1UF | - | C0402X7R160-104KNE; CL05B104KO5NNNC; GRM155R71C104KA88; C1005X7R1C104K; CC0402KRX7R7BB104; EMK105B7104KV | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; | VENKEL LTD./SAMSUNG ELECTRONICS/MURATA/ TDK/YAGEO PHICOMP/TAIYO YUDEN |  |
+| 3 | C18, C28, C53 | 3.3UF | - | AMK105BJ335MV-F | CAPACITOR; SMT (0402); CERAMIC CHIP; 3.3UF; 4V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R | TAIYO YUDEN |  |
+| 4 | C26, C27, C121, C122 | 22PF | - | C0402C220J3GAC | CAPACITOR; SMT (0402); CERAMIC CHIP; 22PF; 25V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G | KEMET |  |
+| 7 | C58, C69, C70, C81, C82, C201, C202 | 4.7UF | - | C1608X5R0J475M080AB; GRM188R60J475ME19; JMK107BJ475MA-T | CAPACITOR; SMT (0603); CERAMIC; 4.7UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R | TDK/MURATA/TAIYO YUDEN |  |
+| 1 | C96 | 100UF | - | C3225Y5V0J107Z; GRM32EF50J107ZE20L | CAPACITOR; SMT (1210); CERAMIC CHIP; 100UF; 6.3V; TOL=+80%-20%; MODEL=C SERIES; TG=-30 DEGC TO +85 DEGC; TC=Y5V | TDK/MURATA |  |
+| 1 | C123 | 0.033UF | - | GRM155R71A333KA01 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.033UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | MURATA |  |
 
-|   QTY | REF_DES                                                                                                                                   | VALUE          | DNI/DNP   | MFG PART #                            | DESCRIPTION                                                                                                      | MANUFACTURER              | COMMENTS   |
-|-------|-------------------------------------------------------------------------------------------------------------------------------------------|----------------|-----------|---------------------------------------|------------------------------------------------------------------------------------------------------------------|---------------------------|------------|
-|     1 | C125                                                                                                                                      | 1UF            | -         | C0402X5R100-105KNE; GRM155R61A105KE15 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R                  | VENKEL LTD./MURATA        |            |
-|     1 | C126                                                                                                                                      | 10UF           | -         | CL05A106MP5NUNC                       | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TG=- 55 DEGC TO +85 DEGC; TC=X5R                                 | SAMSUNG ELECTRONICS       |            |
-|    28 | SD, WS, SCK, MCLK, TP14-TP18, CNTL1, CNTL2, ERR61, T_P14, T_P22-T_P27, T_VC2- T_VC4, GPIO061, LMN0571, GPIO161, LFLT571, LMN1571, LOCK_61 | N/A            | -         | 5000                                  | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | KEYSTONE                  |            |
-|     9 | LED11-LED13, LED15, LED_RD, LED_T2, LED_WR, ERROR61, LED_PWR                                                                              | SML-210VTT86   | -         | SML-210VTT86                          | DIODE; LED; SML-21 SERIES; RED; SMT (0805); PIV=2V; IF=0.02A                                                     | ROHM                      |            |
-|     5 | FB, FB1, FB3, FB4, FB9                                                                                                                    | 120            | -         | BLM18SG121TN1                         | INDUCTOR; SMT (0603); FERRITE-BEAD; 120; TOL=+/- 25%; 3A                                                         | MURATA                    |            |
-|     1 | H1                                                                                                                                        | PBC36DFBN      | -         | PBC36DFBN                             | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 72PINS                                                       | SULLINS ELECTRONICS CORP. |            |
-|     2 | J1, J2                                                                                                                                    | 59S2AX-400A5-A | -         | 59S2AX-400A5-A                        | CONNECTOR; FEMALE; THROUGH HOLE; FAKRA-HF RIGHT ANGLE PLUG; RIGHT ANGLE; 5PINS                                   | ROSENBERGER               |            |
+| QTY | REF_DES | VALUE | DNI/DNP | MFG PART # | DESCRIPTION | MANUFACTURER | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | C125 | 1UF | - | C0402X5R100-105KNE; GRM155R61A105KE15 | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R | VENKEL LTD./MURATA |  |
+| 1 | C126 | 10UF | - | CL05A106MP5NUNC | CAPACITOR; SMT (0402); CERAMIC CHIP; 10UF; 10V; TG=- 55 DEGC TO +85 DEGC; TC=X5R | SAMSUNG ELECTRONICS |  |
+| 28 | SD, WS, SCK, MCLK, TP14-TP18, CNTL1, CNTL2, ERR61, T_P14, T_P22-T_P27, T_VC2- T_VC4, GPIO061, LMN0571, GPIO161, LFLT571, LMN1571, LOCK_61 | N/A | - | 5000 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; | KEYSTONE |  |
+| 9 | LED11-LED13, LED15, LED_RD, LED_T2, LED_WR, ERROR61, LED_PWR | SML-210VTT86 | - | SML-210VTT86 | DIODE; LED; SML-21 SERIES; RED; SMT (0805); PIV=2V; IF=0.02A | ROHM |  |
+| 5 | FB, FB1, FB3, FB4, FB9 | 120 | - | BLM18SG121TN1 | INDUCTOR; SMT (0603); FERRITE-BEAD; 120; TOL=+/- 25%; 3A | MURATA |  |
+| 1 | H1 | PBC36DFBN | - | PBC36DFBN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 72PINS | SULLINS ELECTRONICS CORP. |  |
+| 2 | J1, J2 | 59S2AX-400A5-A | - | 59S2AX-400A5-A | CONNECTOR; FEMALE; THROUGH HOLE; FAKRA-HF RIGHT ANGLE PLUG; RIGHT ANGLE; 5PINS | ROSENBERGER |  |
 
-|   QTY | REF_DES                                                                           | VALUE     | DNI/DNP   | MFG PART #   | DESCRIPTION                                                                               | MANUFACTURER              | COMMENTS   |
-|-------|-----------------------------------------------------------------------------------|-----------|-----------|--------------|-------------------------------------------------------------------------------------------|---------------------------|------------|
-|     1 | J3                                                                                | PBC02SAAN | -         | PBC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC          | SULLINS ELECTRONICS CORP. |            |
-|    36 | J4, JU1-JU11, JU13, JU15-JU19, JU26- JU32, JU34, JU35, JU37-JU39, JU41, JU51-JU55 | PCC03SAAN | -         | PCC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC  | SULLINS                   |            |
-|    17 | J6, J9, VS, J11, J13, J16, J17, J22-J24, J29, J30, J35, J49, J50, J61, J62        | PCC02SAAN | -         | PCC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC  | SULLINS                   |            |
-|     1 | J7                                                                                | PJ-002AH  | -         | PJ-002AH     | CONNECTOR; MALE; THROUGH HOLE; DC POWER JACK; RIGHT ANGLE; 3PINS                          | CUI INC.                  |            |
-|     1 | J12                                                                               | PBC04SAAN | -         | PBC04SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS; -65 DEGC TO +125 DEGC          | SULLINS ELECTRONICS CORP. |            |
-|     1 | J14                                                                               | PEC07DAAN | -         | PEC07DAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 14PINS                                | SULLINS ELECTRONICS CORP. |            |
-|     5 | J36-J40                                                                           | MAXIMPAD  | -         | 9020 BUSS    | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE- S; 20AWG | WEICO WIRE                |            |
+| QTY | REF_DES | VALUE | DNI/DNP | MFG PART # | DESCRIPTION | MANUFACTURER | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | J3 | PBC02SAAN | - | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC | SULLINS ELECTRONICS CORP. |  |
+| 36 | J4, JU1-JU11, JU13, JU15-JU19, JU26- JU32, JU34, JU35, JU37-JU39, JU41, JU51-JU55 | PCC03SAAN | - | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC | SULLINS |  |
+| 17 | J6, J9, VS, J11, J13, J16, J17, J22-J24, J29, J30, J35, J49, J50, J61, J62 | PCC02SAAN | - | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC | SULLINS |  |
+| 1 | J7 | PJ-002AH | - | PJ-002AH | CONNECTOR; MALE; THROUGH HOLE; DC POWER JACK; RIGHT ANGLE; 3PINS | CUI INC. |  |
+| 1 | J12 | PBC04SAAN | - | PBC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS; -65 DEGC TO +125 DEGC | SULLINS ELECTRONICS CORP. |  |
+| 1 | J14 | PEC07DAAN | - | PEC07DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 14PINS | SULLINS ELECTRONICS CORP. |  |
+| 5 | J36-J40 | MAXIMPAD | - | 9020 BUSS | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE- S; 20AWG | WEICO WIRE |  |
 
-|   QTY | REF_DES                                                                                                                   | VALUE           | DNI/DNP   | MFG PART #        | DESCRIPTION                                                                  | MANUFACTURER              | COMMENTS   |
-|-------|---------------------------------------------------------------------------------------------------------------------------|-----------------|-----------|-------------------|------------------------------------------------------------------------------|---------------------------|------------|
-|     1 | J47                                                                                                                       | PEC04DAAN       | -         | PEC04DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS                    | SULLINS ELECTRONICS CORP. |            |
-|     6 | J53, J56-J59, J63                                                                                                         | PEC02SAAN       | -         | PEC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                    | SULLINS                   |            |
-|     1 | J101                                                                                                                      | 690-004-221-023 | -         | 690-004-221-023   | CONNECTOR; FEMALE; THROUGH HOLE; USB-B TYPE; SINGLE DECK; RIGHT ANGLE; 4PINS | EDAC                      |            |
-|     4 | JU14, JU21, JU22, JU33                                                                                                    | PEC04SAAN       | -         | PEC04SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                    | SULLINS ELECTRONICS CORP. |            |
-|     2 | LED10, LOCK61                                                                                                             | SML-210MTT86    | -         | SML-210MTT86      | DIODE; LED; SML-21 SERIES; GREEN; SMT (0805); PIV=2.2V; IF=0.02A             | ROHM                      |            |
-|     4 | R1, R3, R122, R210                                                                                                        | 10K             | -         | ERJ-2RKF1002      | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM                       | PANASONIC                 |            |
-|     2 | R2, R85                                                                                                                   | 24.9K           | -         | CRCW060324K9FK    | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                     | VISHAY DALE               |            |
-|    32 | R4, R5, R7-R11, R13, R17, R18, R21, R22, R24-R26, R32, R35- R38, R40, R47, R58, R62-R64, R69, R77, R101, R123, R126, R127 | 1K              | -         | CR0603-FX-1001ELF | RESISTOR; 0603; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM                        | BOURNS                    |            |
+| QTY | REF_DES | VALUE | DNI/DNP | MFG PART # | DESCRIPTION | MANUFACTURER | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | J47 | PEC04DAAN | - | PEC04DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS | SULLINS ELECTRONICS CORP. |  |
+| 6 | J53, J56-J59, J63 | PEC02SAAN | - | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS | SULLINS |  |
+| 1 | J101 | 690-004-221-023 | - | 690-004-221-023 | CONNECTOR; FEMALE; THROUGH HOLE; USB-B TYPE; SINGLE DECK; RIGHT ANGLE; 4PINS | EDAC |  |
+| 4 | JU14, JU21, JU22, JU33 | PEC04SAAN | - | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS | SULLINS ELECTRONICS CORP. |  |
+| 2 | LED10, LOCK61 | SML-210MTT86 | - | SML-210MTT86 | DIODE; LED; SML-21 SERIES; GREEN; SMT (0805); PIV=2.2V; IF=0.02A | ROHM |  |
+| 4 | R1, R3, R122, R210 | 10K | - | ERJ-2RKF1002 | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM | PANASONIC |  |
+| 2 | R2, R85 | 24.9K | - | CRCW060324K9FK | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM | VISHAY DALE |  |
+| 32 | R4, R5, R7-R11, R13, R17, R18, R21, R22, R24-R26, R32, R35- R38, R40, R47, R58, R62-R64, R69, R77, R101, R123, R126, R127 | 1K | - | CR0603-FX-1001ELF | RESISTOR; 0603; 1K OHM; 1%; 100PPM; 0.10W; THICK FILM | BOURNS |  |
 
-|   QTY | REF_DES             | VALUE   | DNI/DNP   | MFG PART #                     | DESCRIPTION                                              | MANUFACTURER          | COMMENTS   |
-|-------|---------------------|---------|-----------|--------------------------------|----------------------------------------------------------|-----------------------|------------|
-|     2 | R6, R27             | 4.99K   | -         | CRCW06034K99FK; ERJ- 3EKF4991V | RESISTOR; 0603; 4.99K; 1%; 100PPM; 0.10W; THICK FILM     | VISHAY DALE/PANASONIC |            |
-|     4 | R12, R14, R15, R203 | 30K     | -         | CRCW060330K0FK                 | RESISTOR; 0603; 30K OHM; 1%; 100PPM; 0.10W; THICK FILM   | VISHAY DALE           |            |
-|     1 | R16                 | 41.2K   | -         | CRCW060341K2FK                 | RESISTOR; 0603; 41.2K OHM; 1%; 100PPM; 0.10W; METAL FILM | VISHAY DALE           |            |
-|     2 | R19, R20            | 45.3K   | -         | CRCW060345K3FK; ERJ- 3EKF4532V | RESISTOR; 0603; 45.3KOHM; 1%; 100PPM; 0.10W; THICK FILM  | VISHAY DALE/PANASONIC |            |
-|     1 | R23                 | 11K     | -         | ERJ-3GEYJ113V                  | RESISTOR; 0603; 11K OHM; 5%; 200PPM; 0.10W; THICK FILM   | PANASONIC             |            |
-|     2 | R28, R29            | 49.9K   | -         | CRCW060349K9FK; ERJ- 3EKF4992V | RESISTOR; 0603; 49.9K OHM; 1%; 100PPM; 0.10W; THICK FILM | VISHAY DALE/PANASONIC |            |
-|     1 | R46                 | 30.1K   | -         | CRCW04023012FK                 | RESISTOR; 0402; 30.1K; 1%; 100PPM; 0.0625W; THICK FILM   | VISHAY DALE           |            |
-|     1 | R94                 | 240     | -         | ERJ-3GEYJ241V                  | RESISTOR; 0603; 240 OHM; 5%; 200PPM; 0.10W; THICK FILM   | PANASONIC             |            |
-|     1 | R95                 | 715     | -         | CRCW0603715RFK                 | RESISTOR; 0603; 715 OHM; 1%; 100PPM; 0.10W; METAL FILM   | VISHAY DALE           |            |
-|     2 | R102, R104          | 27      | -         | ERJ-2GEYJ270V                  | RESISTOR; 0402; 27 OHM; 5%; 200PPM; 0.10W; THICK FILM    | PANASONIC             |            |
-|     1 | R103                | 1.5K    | -         | ERJ-2RKF1501X                  | RESISTOR; 0402; 1.5K OHM; 1%; 100PPM; 0.10W; THICK FILM  | PANASONIC             |            |
+| QTY | REF_DES | VALUE | DNI/DNP | MFG PART # | DESCRIPTION | MANUFACTURER | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 2 | R6, R27 | 4.99K | - | CRCW06034K99FK; ERJ- 3EKF4991V | RESISTOR; 0603; 4.99K; 1%; 100PPM; 0.10W; THICK FILM | VISHAY DALE/PANASONIC |  |
+| 4 | R12, R14, R15, R203 | 30K | - | CRCW060330K0FK | RESISTOR; 0603; 30K OHM; 1%; 100PPM; 0.10W; THICK FILM | VISHAY DALE |  |
+| 1 | R16 | 41.2K | - | CRCW060341K2FK | RESISTOR; 0603; 41.2K OHM; 1%; 100PPM; 0.10W; METAL FILM | VISHAY DALE |  |
+| 2 | R19, R20 | 45.3K | - | CRCW060345K3FK; ERJ- 3EKF4532V | RESISTOR; 0603; 45.3KOHM; 1%; 100PPM; 0.10W; THICK FILM | VISHAY DALE/PANASONIC |  |
+| 1 | R23 | 11K | - | ERJ-3GEYJ113V | RESISTOR; 0603; 11K OHM; 5%; 200PPM; 0.10W; THICK FILM | PANASONIC |  |
+| 2 | R28, R29 | 49.9K | - | CRCW060349K9FK; ERJ- 3EKF4992V | RESISTOR; 0603; 49.9K OHM; 1%; 100PPM; 0.10W; THICK FILM | VISHAY DALE/PANASONIC |  |
+| 1 | R46 | 30.1K | - | CRCW04023012FK | RESISTOR; 0402; 30.1K; 1%; 100PPM; 0.0625W; THICK FILM | VISHAY DALE |  |
+| 1 | R94 | 240 | - | ERJ-3GEYJ241V | RESISTOR; 0603; 240 OHM; 5%; 200PPM; 0.10W; THICK FILM | PANASONIC |  |
+| 1 | R95 | 715 | - | CRCW0603715RFK | RESISTOR; 0603; 715 OHM; 1%; 100PPM; 0.10W; METAL FILM | VISHAY DALE |  |
+| 2 | R102, R104 | 27 | - | ERJ-2GEYJ270V | RESISTOR; 0402; 27 OHM; 5%; 200PPM; 0.10W; THICK FILM | PANASONIC |  |
+| 1 | R103 | 1.5K | - | ERJ-2RKF1501X | RESISTOR; 0402; 1.5K OHM; 1%; 100PPM; 0.10W; THICK FILM | PANASONIC |  |
 
-|   QTY | REF_DES    | VALUE        | DNI/DNP   | MFG PART #                      | DESCRIPTION                                                                                                          | MANUFACTURER               | COMMENTS                                                                                                    |
-|-------|------------|--------------|-----------|---------------------------------|----------------------------------------------------------------------------------------------------------------------|----------------------------|-------------------------------------------------------------------------------------------------------------|
-|     1 | R105       | 470          | -         | CRCW0402470RFK                  | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                             | VISHAY DALE                |                                                                                                             |
-|     1 | R112       | 10K          | -         | CRCW040210K0FK; RC0402FR-0710K  | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                                                                 | VISHAY DALE; YAGEO PHICOMP |                                                                                                             |
-|     1 | R121       | 1.1K         | -         | CRCW04021K10FK                  | RESISTOR, 0402, 1.1KOHMS, 1%, 100PPM, 0.063W, THICK FILM                                                             | VISHAY DALE                |                                                                                                             |
-|     2 | R201, R202 | 1.8K         | -         | CRCW04021K80FK; RC0402FR-071K8L | RESISTOR, 0402, 1.8K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                            | VISHAY DALE/YAGEO PHICOMP  |                                                                                                             |
-|     1 | SW122      | B3F-1000     | -         | B3F-1000                        | SWITCH; SPST; THROUGH HOLE; 24V; 0.05A; NORMALLY OPEN-HIGH FORCE TACTILE SWITCH; RCOIL= OHM; RINSULATION= OHM; OMRON | OMRON                      |                                                                                                             |
-|     1 | U1         | MAX9278AGTM+ | -         | MAX9278AGTM+                    | EVKIT PART; IC; DSRLZR; 3.12GBPS GMSL DESERIALIZER FOR COAX/STP INPUT AND LVDS OUTPUT; TQFN48-EP                     | MAXIM                      | FOR MAX9278ACOAXEVKI T USE MAX9278AGTM+ OR MAX9278AGTM/V+ ; FOR MAX9282A USE MAX9282AGTM+ OR MAX9282AGTM/V+ |
-|     1 | U2         | MAX9277GTM+  | -         | MAX9277GTM+                     | IC; SRLZR; 3.12GBPS GMSL SERIALIZERS; TQFN48-EP 7X7                                                                  | MAXIM                      |                                                                                                             |
-|     1 | U3         | MAX9276AGTN+ | -         | MAX9276AGTN+                    | IC; DSRLZR; 3.12GBPS GMSL DESERIALIZER FOR COAX/STP INPUT AND PARALLEL OUTPUT; TQFN56-EP                             | MAXIM                      |                                                                                                             |
+| QTY | REF_DES | VALUE | DNI/DNP | MFG PART # | DESCRIPTION | MANUFACTURER | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | R105 | 470 | - | CRCW0402470RFK | RESISTOR, 0402, 470 OHM, 1%, 100PPM, 0.0625W, THICK FILM | VISHAY DALE |  |
+| 1 | R112 | 10K | - | CRCW040210K0FK; RC0402FR-0710K | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM | VISHAY DALE; YAGEO PHICOMP |  |
+| 1 | R121 | 1.1K | - | CRCW04021K10FK | RESISTOR, 0402, 1.1KOHMS, 1%, 100PPM, 0.063W, THICK FILM | VISHAY DALE |  |
+| 2 | R201, R202 | 1.8K | - | CRCW04021K80FK; RC0402FR-071K8L | RESISTOR, 0402, 1.8K OHM, 1%, 100PPM, 0.0625W, THICK FILM | VISHAY DALE/YAGEO PHICOMP |  |
+| 1 | SW122 | B3F-1000 | - | B3F-1000 | SWITCH; SPST; THROUGH HOLE; 24V; 0.05A; NORMALLY OPEN-HIGH FORCE TACTILE SWITCH; RCOIL= OHM; RINSULATION= OHM; OMRON | OMRON |  |
+| 1 | U1 | MAX9278AGTM+ | - | MAX9278AGTM+ | EVKIT PART; IC; DSRLZR; 3.12GBPS GMSL DESERIALIZER FOR COAX/STP INPUT AND LVDS OUTPUT; TQFN48-EP | MAXIM | FOR MAX9278ACOAXEVKI T USE MAX9278AGTM+ OR MAX9278AGTM/V+ ; FOR MAX9282A USE MAX9282AGTM+ OR MAX9282AGTM/V+ |
+| 1 | U2 | MAX9277GTM+ | - | MAX9277GTM+ | IC; SRLZR; 3.12GBPS GMSL SERIALIZERS; TQFN48-EP 7X7 | MAXIM |  |
+| 1 | U3 | MAX9276AGTN+ | - | MAX9276AGTN+ | IC; DSRLZR; 3.12GBPS GMSL DESERIALIZER FOR COAX/STP INPUT AND PARALLEL OUTPUT; TQFN56-EP | MAXIM |  |
 
-|   QTY | REF_DES     | VALUE         | DNI/DNP   | MFG PART #           | DESCRIPTION                                                                                                             | MANUFACTURER              | COMMENTS                                                         |
-|-------|-------------|---------------|-----------|----------------------|-------------------------------------------------------------------------------------------------------------------------|---------------------------|------------------------------------------------------------------|
-|     5 | U4-U8       | 74LVC1G86GV   | -         | 74LVC1G86GV          | IC; XOR; 2-INPUT EXCLUSIVE- OR GATE; SOT753                                                                             | NXP                       |                                                                  |
-|     1 | U10         | FT232BL       | -         | FT232BL              | IC, INFC, UART INTERFACE IC USB TO SERIAL, LQFP32 7X7                                                                   | FTDI                      |                                                                  |
-|     1 | U12         | DS89C450-ENL+ | -         | DS89C450-ENL+        | IC; CTRL; ULTRA-HIGH-SPEED FLASH MICROCONTROLLERS; TQFP44                                                               | MAXIM                     |                                                                  |
-|     1 | U13         | 74AC125SC     | -         | 74AC125SC            | IC; BUF; QUAD BUFFER WITH 3- STATE OUTPUTS; NSOIC14 150MIL                                                              | GENERIC PART              |                                                                  |
-|     3 | U14,U15,U20 | MAX3378EEUD+  | -         | MAX3378EEUD+         | IC; TRANS; +/-15KV ESD- PROTECTED, 1UA, 16MBPS, QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14                              | MAXIM                     |                                                                  |
-|     1 | U16         | LM317KTTR     | -         | LM317KTTR            | IC; VREG; 3-TERMINAL ADJUSTABLE REGULATOR; TO263                                                                        | TEXAS INSTRUMENTS         |                                                                  |
-|     2 | U17,U19     | MAX1792EUA33  | -         | MAX1792EUA33         | IC; VREG; LOW-DROPOUT LINEAR REGULATOR; UMAX8                                                                           | MAXIM                     |                                                                  |
-|     1 | Y10         | 6MHZ          | -         | SSL60000N1HK188F0-0  | CRYSTAL; SMT ; 12PF; 6MHZ; +/- 30PPM; +/-50PPM; -10 DEGC TO +60 DEGC                                                    | HONG KONG CRYSTALS        |                                                                  |
-|     1 | Y12         | 14.7456MHZ    | -         | ABLS-14.7456MHZ-B4-T | CRYSTAL; SMT; 18PF; 14.7456MHZ; +/-30PPM; -20 DEGC TO +70 DEGC                                                          | ABRACON                   |                                                                  |
-|    45 | SU1-SU45    | STC02SYAN     | DNI       | STC02SYAN            | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL | SULLINS ELECTRONICS CORP. | (TO BE USED TO CONFIGURE THE EV BOARD BEFORE TESTING THE BOARD.) |
+| QTY | REF_DES | VALUE | DNI/DNP | MFG PART # | DESCRIPTION | MANUFACTURER | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 5 | U4-U8 | 74LVC1G86GV | - | 74LVC1G86GV | IC; XOR; 2-INPUT EXCLUSIVE- OR GATE; SOT753 | NXP |  |
+| 1 | U10 | FT232BL | - | FT232BL | IC, INFC, UART INTERFACE IC USB TO SERIAL, LQFP32 7X7 | FTDI |  |
+| 1 | U12 | DS89C450-ENL+ | - | DS89C450-ENL+ | IC; CTRL; ULTRA-HIGH-SPEED FLASH MICROCONTROLLERS; TQFP44 | MAXIM |  |
+| 1 | U13 | 74AC125SC | - | 74AC125SC | IC; BUF; QUAD BUFFER WITH 3- STATE OUTPUTS; NSOIC14 150MIL | GENERIC PART |  |
+| 3 | U14,U15,U20 | MAX3378EEUD+ | - | MAX3378EEUD+ | IC; TRANS; +/-15KV ESD- PROTECTED, 1UA, 16MBPS, QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14 | MAXIM |  |
+| 1 | U16 | LM317KTTR | - | LM317KTTR | IC; VREG; 3-TERMINAL ADJUSTABLE REGULATOR; TO263 | TEXAS INSTRUMENTS |  |
+| 2 | U17,U19 | MAX1792EUA33 | - | MAX1792EUA33 | IC; VREG; LOW-DROPOUT LINEAR REGULATOR; UMAX8 | MAXIM |  |
+| 1 | Y10 | 6MHZ | - | SSL60000N1HK188F0-0 | CRYSTAL; SMT ; 12PF; 6MHZ; +/- 30PPM; +/-50PPM; -10 DEGC TO +60 DEGC | HONG KONG CRYSTALS |  |
+| 1 | Y12 | 14.7456MHZ | - | ABLS-14.7456MHZ-B4-T | CRYSTAL; SMT; 18PF; 14.7456MHZ; +/-30PPM; -20 DEGC TO +70 DEGC | ABRACON |  |
+| 45 | SU1-SU45 | STC02SYAN | DNI | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL | SULLINS ELECTRONICS CORP. | (TO BE USED TO CONFIGURE THE EV BOARD BEFORE TESTING THE BOARD.) |
 
-|   QTY | REF_DES   | VALUE                | DNI/DNP   | MFG PART #          | DESCRIPTION                                                               | MANUFACTURER          | COMMENTS                                                                                                                           |
-|-------|-----------|----------------------|-----------|---------------------|---------------------------------------------------------------------------|-----------------------|------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | WIRE1     | 229730               | DNI       | 229730              | CONNECTOR; MALE; WIREMOUNT; USB TYPE-A TO TYPE-B ADAPTER; STRAIGHT; 4PINS | MSL ENTERPRISES CORP. |                                                                                                                                    |
-|     1 | WIRE2     | LEONI DACAR 302      | DNI       | LEONI DACAR 302     | EVKIT PART; HIGH QUALITY COAX CABLE; LEONI DACAR 302                      | LEONI                 | (Alternate part for WIRE2) (LEONI DACAR 302 IS THE RECOMMENDED CABLE TO USE IN ACTUAL APPLICATION AND DETAILED PRODUCT EVALUATION) |
-|     1 | WIRE2     | 02E-59K1-59K1- 02000 | DNI       | 02E-59K1-59K1-02000 | CONNECTOR; COAX; RG 174 CABLE ASSEMBLY; STRAIGHT; 2PINS                   | ROSENBERGER           | (LEONI DACAR 302 IS THE RECOMMENDED CABLE TO USE IN ACTUAL APPLICATION AND DETAILED PRODUCT EVALUATION)                            |
+| QTY | REF_DES | VALUE | DNI/DNP | MFG PART # | DESCRIPTION | MANUFACTURER | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | WIRE1 | 229730 | DNI | 229730 | CONNECTOR; MALE; WIREMOUNT; USB TYPE-A TO TYPE-B ADAPTER; STRAIGHT; 4PINS | MSL ENTERPRISES CORP. |  |
+| 1 | WIRE2 | LEONI DACAR 302 | DNI | LEONI DACAR 302 | EVKIT PART; HIGH QUALITY COAX CABLE; LEONI DACAR 302 | LEONI | (Alternate part for WIRE2) (LEONI DACAR 302 IS THE RECOMMENDED CABLE TO USE IN ACTUAL APPLICATION AND DETAILED PRODUCT EVALUATION) |
+| 1 | WIRE2 | 02E-59K1-59K1- 02000 | DNI | 02E-59K1-59K1-02000 | CONNECTOR; COAX; RG 174 CABLE ASSEMBLY; STRAIGHT; 2PINS | ROSENBERGER | (LEONI DACAR 302 IS THE RECOMMENDED CABLE TO USE IN ACTUAL APPLICATION AND DETAILED PRODUCT EVALUATION) |
 
 F
 

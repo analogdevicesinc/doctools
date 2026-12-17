@@ -47,34 +47,34 @@ Additional application and technical information can be found in the HMC788A dat
 
 ## [HMC788A-EP](https://www.analog.com/HMC788A?doc=HMC788A-EP.pdf)
 
-| TABLE OF CONTENTS                                                                                              |
-|----------------------------------------------------------------------------------------------------------------|
-| Features .............................................................................................. 1      |
-| Enhanced Product Features ............................................................ 1                       |
-| Applications....................................................................................... 1          |
-| Functional Block Diagram .............................................................. 1                      |
-| General Description......................................................................... 1                 |
-| Revision History ............................................................................... 2             |
-| Specifications..................................................................................... 3          |
-| Electrical Specifications............................................................... 3                     |
-| Absolute Maximum Ratings............................................................ 4                         |
-| REVISION HISTORY                                                                                               |
-| Changes to Ordering Guide............................................................ 8                        |
+| TABLE OF CONTENTS |
+| - |
+| Features .............................................................................................. 1 |
+| Enhanced Product Features ............................................................ 1 |
+| Applications....................................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| Electrical Specifications............................................................... 3 |
+| Absolute Maximum Ratings............................................................ 4 |
+| REVISION HISTORY |
+| Changes to Ordering Guide............................................................ 8 |
 | 10/2018-Rev. 0 to Rev.A Changes to Table 2 and Figure 2..................................................... 4 |
 
 10/2017-Revision 0: Initial Version
 
 ## Enhanced Product
 
-| Thermal Resistance.......................................................................4      |
-|-------------------------------------------------------------------------------------------------|
-| Power Derating Curves.................................................................4         |
+| Thermal Resistance.......................................................................4 |
+| - |
+| Power Derating Curves.................................................................4 |
 | ESD Caution...................................................................................4 |
-| Pin Configuration and Function Descriptions..............................5                      |
-| Interface Schematics .....................................................................5     |
-| Typical Performance Characteristics ..............................................6             |
-| Outline Dimensions..........................................................................8   |
-| Ordering Guide .............................................................................8   |
+| Pin Configuration and Function Descriptions..............................5 |
+| Interface Schematics .....................................................................5 |
+| Typical Performance Characteristics ..............................................6 |
+| Outline Dimensions..........................................................................8 |
+| Ordering Guide .............................................................................8 |
 
 ## SPECIFICATIONS
 
@@ -84,34 +84,34 @@ Collector bias voltage (VCC) = 5 V , case temperature (TCASE) = 25°C, 6.35 µH 
 
 ## Table 1.
 
-| Parameter                            | Symbol   |   Min |   Typ |   Max | Unit   | Test Conditions/Comments   |
-|--------------------------------------|----------|-------|-------|-------|--------|----------------------------|
-| OVERALL FUNCTION                     |          |       |       |       |        |                            |
-| Frequency Range                      |          |  0.01 |       |    10 | GHz    |                            |
-| Gain                                 |          |    12 |    14 |       | dB     | 0.01 GHz to 6.0 GHz        |
-|                                      |          |     9 |    12 |       | dB     | 6.0 GHz to 10.0 GHz        |
-| Gain Variation Over Temperature      |          |       | 0.004 |       | dB/°C  | 0.01 GHz to 6.0 GHz        |
-|                                      |          |       | 0.007 |       | dB/°C  | 6.0 GHz to 10.0 GHz        |
-| Reverse Isolation                    |          |       |    23 |       | dB     | 0.01 GHz to 6.0 GHz        |
-|                                      |          |       |    20 |       | dB     | 6.0 GHz to 10 GHz          |
-| RADIO FREQUENCY (RF) INPUT INTERFACE |          |       |       |       |        |                            |
-| Input Return Loss                    |          |       |    16 |       | dB     | 0.01 GHz to 6.0 GHz        |
-|                                      |          |       |     9 |       | dB     | 6.0 GHz to 10.0 GHz        |
-| RF OUTPUT INTERFACE                  |          |       |       |       |        |                            |
-| Output Power for 1 dB Compression    | P1dB     |    18 |    20 |       | dBm    | 0.01 GHz to 6.0 GHz        |
-|                                      |          |    15 |    18 |       | dBm    | 6.0 GHz to 10.0 GHz        |
-| Output Return Loss                   |          |       |     9 |       | dB     | 0.01 GHz to 6.0 GHz        |
-|                                      |          |       |    12 |       | dB     | 6.0 GHz to 10.0 GHz        |
-| DISTORTIONAND NOISE                  |          |       |       |       |        |                            |
-| Output Third-Order Intercept         | OIP3     |       |    33 |       | dBm    | 0.01 GHz to 6.0 GHz        |
-|                                      |          |       |    30 |       | dBm    | 6.0 GHz to 10.0 GHz        |
-| Noise Figure                         | NF       |       |     6 |       | dB     | 0.01 GHz to 6.0 GHz        |
-|                                      |          |       |     7 |       | dB     | 6.0 GHz to 10.0 GHz        |
-| POWER INTERFACE                      |          |       |       |       |        |                            |
-| Supply Voltage                       |          |   4.5 |     5 |   5.5 | V      |                            |
-| Supply Current                       | I CC     |    60 |    65 |       | mA     | V CC = 4.5V                |
-|                                      |          |       |    76 |       | mA     | V CC = 5V                  |
-|                                      |          |       |    87 |    90 | mA     | V CC = 5.5V                |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| OVERALL FUNCTION |  |  |  |  |  |  |
+| Frequency Range |  | 0.01 |  | 10 | GHz |  |
+| Gain |  | 12 | 14 |  | dB | 0.01 GHz to 6.0 GHz |
+|  |  | 9 | 12 |  | dB | 6.0 GHz to 10.0 GHz |
+| Gain Variation Over Temperature |  |  | 0.004 |  | dB/°C | 0.01 GHz to 6.0 GHz |
+|  |  |  | 0.007 |  | dB/°C | 6.0 GHz to 10.0 GHz |
+| Reverse Isolation |  |  | 23 |  | dB | 0.01 GHz to 6.0 GHz |
+|  |  |  | 20 |  | dB | 6.0 GHz to 10 GHz |
+| RADIO FREQUENCY (RF) INPUT INTERFACE |  |  |  |  |  |  |
+| Input Return Loss |  |  | 16 |  | dB | 0.01 GHz to 6.0 GHz |
+|  |  |  | 9 |  | dB | 6.0 GHz to 10.0 GHz |
+| RF OUTPUT INTERFACE |  |  |  |  |  |  |
+| Output Power for 1 dB Compression | P1dB | 18 | 20 |  | dBm | 0.01 GHz to 6.0 GHz |
+|  |  | 15 | 18 |  | dBm | 6.0 GHz to 10.0 GHz |
+| Output Return Loss |  |  | 9 |  | dB | 0.01 GHz to 6.0 GHz |
+|  |  |  | 12 |  | dB | 6.0 GHz to 10.0 GHz |
+| DISTORTIONAND NOISE |  |  |  |  |  |  |
+| Output Third-Order Intercept | OIP3 |  | 33 |  | dBm | 0.01 GHz to 6.0 GHz |
+|  |  |  | 30 |  | dBm | 6.0 GHz to 10.0 GHz |
+| Noise Figure | NF |  | 6 |  | dB | 0.01 GHz to 6.0 GHz |
+|  |  |  | 7 |  | dB | 6.0 GHz to 10.0 GHz |
+| POWER INTERFACE |  |  |  |  |  |  |
+| Supply Voltage |  | 4.5 | 5 | 5.5 | V |  |
+| Supply Current | I CC | 60 | 65 |  | mA | V CC = 4.5V |
+|  |  |  | 76 |  | mA | V CC = 5V |
+|  |  |  | 87 | 90 | mA | V CC = 5.5V |
 
 <!-- image -->
 
@@ -119,17 +119,17 @@ Collector bias voltage (VCC) = 5 V , case temperature (TCASE) = 25°C, 6.35 µH 
 
 Table 2.
 
-| Parameter                                                         | Rating          |
-|-------------------------------------------------------------------|-----------------|
-| V CC                                                              | 7V              |
-| RF IN (V CC = 5V)                                                 | 20dBm           |
-| Continuous Power Dissipation, P DISS 1                            |                 |
-| T CASE =85°C                                                      | 0.76W           |
-| T CASE =105°C                                                     | 0.59W           |
-| Junction (T J ) Temperature                                       | 175°C           |
-| Operating (T OPR ) Temperature Range                              | -55°C to +105°C |
-| Storage Temperature Range                                         | -65°C to +150°C |
-| Electrostatic Discharge (ESD) Sensitivity, Human Body Model (HBM) | Class 1A        |
+| Parameter | Rating |
+| - | - |
+| V CC | 7V |
+| RF IN (V CC = 5V) | 20dBm |
+| Continuous Power Dissipation, P DISS 1 |  |
+| T CASE =85°C | 0.76W |
+| T CASE =105°C | 0.59W |
+| Junction (T J ) Temperature | 175°C |
+| Operating (T OPR ) Temperature Range | -55°C to +105°C |
+| Storage Temperature Range | -65°C to +150°C |
+| Electrostatic Discharge (ESD) Sensitivity, Human Body Model (HBM) | Class 1A |
 
 - 1  For maximum power dissipation vs. case temperature, see Figure 2.
 
@@ -143,9 +143,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 3. Thermal Resistance
 
-| PackageType   |   θ JC | Unit   |
-|---------------|--------|--------|
-| CP-6-10 1     |  118.0 | °C/W   |
+| PackageType | θ JC | Unit |
+| - | - | - |
+| CP-6-10 1 | 118.0 | °C/W |
 
 - 1  Thermal impedance simulated values are based on a JEDEC 2S2P thermal test board with nine thermal vias. See JEDEC JESD51.
 
@@ -167,13 +167,13 @@ Figure 2. Maximum Power Dissipation vs. Case Temperature
 
 Figure 3. Pin Configuration
 
-| Pin No.   | Mnemonic   | Description                                                                                                                                              |
-|-----------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1, 4, 6   | NIC        | Not Internally Connected. The pins are not connected internally; however, all data shown herein was measured with these pins connected toGND externally. |
-| 2         | RF IN      | RF Input. This pin is dc-coupled and ac matched to 50 Ω. An external dc blocking capacitor is required on this pin.                                      |
-| 3         | GND        | Ground. This pin must be connected to ground.                                                                                                            |
-| 5         | RF OUT     | RF Output. This pin is ac matched to 50Ωand supplies dc bias for the output stage.                                                                       |
-|           | EPAD       | Exposed Pad. The exposed pad must be connected toGND for proper operation.                                                                               |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1, 4, 6 | NIC | Not Internally Connected. The pins are not connected internally; however, all data shown herein was measured with these pins connected toGND externally. |
+| 2 | RF IN | RF Input. This pin is dc-coupled and ac matched to 50 Ω. An external dc blocking capacitor is required on this pin. |
+| 3 | GND | Ground. This pin must be connected to ground. |
+| 5 | RF OUT | RF Output. This pin is ac matched to 50Ωand supplies dc bias for the output stage. |
+|  | EPAD | Exposed Pad. The exposed pad must be connected toGND for proper operation. |
 
 ## Table 4. Pin Function Descriptions
 
@@ -233,10 +233,10 @@ Figure 14. 6-Lead Lead Frame Chip Scale Package [LFCSP] 2 mm × 2 mm Body and 0.
 
 Dimensions shown in millimeters
 
-| Model 1           | TemperatureRange   | Moisture Sensitivity Level(MSL) Rating 2   | PackageDescription                         | Package Option   | Marking Code   |
-|-------------------|--------------------|--------------------------------------------|--------------------------------------------|------------------|----------------|
-| HMC788ACPSZ-EP-PT | -55°C to+105°C     | MSL3                                       | 6-Lead LeadFrameChip Scale Package [LFCSP] | CP-6-10          | Y6V            |
-| HMC788ACPSZ-EP-R7 | -55°C to+105°C     | MSL3                                       | 6-Lead LeadFrameChip Scale Package [LFCSP] | CP-6-10          | Y6V            |
+| Model 1 | TemperatureRange | Moisture Sensitivity Level(MSL) Rating 2 | PackageDescription | Package Option | Marking Code |
+| - | - | - | - | - | - |
+| HMC788ACPSZ-EP-PT | -55°C to+105°C | MSL3 | 6-Lead LeadFrameChip Scale Package [LFCSP] | CP-6-10 | Y6V |
+| HMC788ACPSZ-EP-R7 | -55°C to+105°C | MSL3 | 6-Lead LeadFrameChip Scale Package [LFCSP] | CP-6-10 | Y6V |
 
 ## ORDERING GUIDE
 

@@ -113,136 +113,136 @@ Refer  to  the  MAX14900E  IC  data  sheet  for  a  detailed description  of  th
 
 Table 1. Jumper Description (J3-J32)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                          |
-|----------|------------------|----------------------------------------------------------------------|
-|          | LEFT             | Do not use                                                           |
-| J3       | RIGHT            | V L powered by TP33 (V L )                                           |
-|          | OPEN*            | V L powered by the 5V regulator (see J16)                            |
-|          | LEFT             | Do not use                                                           |
-| J4       | RIGHT            | SCLK driven by signal on TP34 (SCLK)                                 |
-|          | OPEN*            | SCLK not driven                                                      |
-|          | LEFT             | Do not use                                                           |
-| J5       | RIGHT            | SDI driven by signal on TP35 (MOSI)                                  |
-|          | OPEN*            | SDI not driven                                                       |
-|          | LEFT             | Do not use                                                           |
-| J6       | RIGHT            | SDO drives signal on TP36 (MISO)                                     |
-|          | OPEN*            | SDO not driven                                                       |
-|          | LEFT             | Do not use                                                           |
-| J7       | RIGHT            | CS driven by signal on TP37 ( CS )                                   |
-|          | OPEN*            | CS not driven                                                        |
-|          |                  | Outputs TP11 (O1) and TP13 (O2) connected                            |
-| J8       | SHUNTED OPEN*    | Outputs TP11 (O1) and TP13 (O2) separate                             |
-|          | SHUNTED          | Outputs TP20 (O5) and TP23 (O6) connected                            |
-| J9       |                  |                                                                      |
-|          | OPEN*            | Outputs TP20 (O5) and TP23 (O6) separate                             |
-| J10      | SHUNTED          | Outputs TP13 (O2) and TP15 (O3) connected                            |
-|          | OPEN*            | Outputs TP13 (O2) and TP15 (O3) separate                             |
-| J11      | SHUNTED          | Outputs TP23 (O6) and TP25 (O7) connected                            |
-|          | OPEN*            | Outputs TP23 (O6) and TP25 (O7) separate                             |
-| J12      | SHUNTED          | Outputs TP15 (O3) and TP18 (O4) connected                            |
-|          | OPEN*            | Outputs TP15 (O3) and TP18 (O4) separate                             |
-| J13      | SHUNTED          | Outputs TP25 (O7) and TP28 (O8) connected separate                   |
-|          | OPEN*            | Outputs TP25 (O7) and TP28 (O8)                                      |
-|          | SHUNTED          | TP1 (IN1) pulled to V L                                              |
-| J14      | OPEN*            | TP1 (IN1) internally pulled weakly to ground                         |
-| J15      | SHUNTED*         | EN pulled to V L                                                     |
-|          | OPEN             | EN internally pulled weakly to ground                                |
-| J16      | SHUNTED*         | Power V L from the built-in 5V regulator                             |
-|          | OPEN             | Power V L according to J3                                            |
-| J17      | SHUNTED          | TP3 (IN3) pulled to V L                                              |
-|          | OPEN*            | TP3 (IN3) internally pulled weakly to ground                         |
-| J18      | SHUNTED          | SRIAL pulled to V L                                                  |
-|          | OPEN*            | SRIAL internally pulled weakly to ground                             |
-| J19      | SHUNTED OPEN*    | TP7 (IN7) pulled to V L TP7 (IN7) internally pulled weakly to ground |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+|  | LEFT | Do not use |
+| J3 | RIGHT | V L powered by TP33 (V L ) |
+|  | OPEN* | V L powered by the 5V regulator (see J16) |
+|  | LEFT | Do not use |
+| J4 | RIGHT | SCLK driven by signal on TP34 (SCLK) |
+|  | OPEN* | SCLK not driven |
+|  | LEFT | Do not use |
+| J5 | RIGHT | SDI driven by signal on TP35 (MOSI) |
+|  | OPEN* | SDI not driven |
+|  | LEFT | Do not use |
+| J6 | RIGHT | SDO drives signal on TP36 (MISO) |
+|  | OPEN* | SDO not driven |
+|  | LEFT | Do not use |
+| J7 | RIGHT | CS driven by signal on TP37 ( CS ) |
+|  | OPEN* | CS not driven |
+|  |  | Outputs TP11 (O1) and TP13 (O2) connected |
+| J8 | SHUNTED OPEN* | Outputs TP11 (O1) and TP13 (O2) separate |
+|  | SHUNTED | Outputs TP20 (O5) and TP23 (O6) connected |
+| J9 |  |  |
+|  | OPEN* | Outputs TP20 (O5) and TP23 (O6) separate |
+| J10 | SHUNTED | Outputs TP13 (O2) and TP15 (O3) connected |
+|  | OPEN* | Outputs TP13 (O2) and TP15 (O3) separate |
+| J11 | SHUNTED | Outputs TP23 (O6) and TP25 (O7) connected |
+|  | OPEN* | Outputs TP23 (O6) and TP25 (O7) separate |
+| J12 | SHUNTED | Outputs TP15 (O3) and TP18 (O4) connected |
+|  | OPEN* | Outputs TP15 (O3) and TP18 (O4) separate |
+| J13 | SHUNTED | Outputs TP25 (O7) and TP28 (O8) connected separate |
+|  | OPEN* | Outputs TP25 (O7) and TP28 (O8) |
+|  | SHUNTED | TP1 (IN1) pulled to V L |
+| J14 | OPEN* | TP1 (IN1) internally pulled weakly to ground |
+| J15 | SHUNTED* | EN pulled to V L |
+|  | OPEN | EN internally pulled weakly to ground |
+| J16 | SHUNTED* | Power V L from the built-in 5V regulator |
+|  | OPEN | Power V L according to J3 |
+| J17 | SHUNTED | TP3 (IN3) pulled to V L |
+|  | OPEN* | TP3 (IN3) internally pulled weakly to ground |
+| J18 | SHUNTED | SRIAL pulled to V L |
+|  | OPEN* | SRIAL internally pulled weakly to ground |
+| J19 | SHUNTED OPEN* | TP7 (IN7) pulled to V L TP7 (IN7) internally pulled weakly to ground |
 
 Evaluates: MAX14900E
 
 Table 1. Jumper Description (J3-J32) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                  |
-|----------|------------------|----------------------------------------------|
-| J20      | SHUNTED          | FLTR pulled to V L                           |
-| J20      | OPEN*            | FLTR internally pulled weakly to ground      |
-| J21      | SHUNTED          | TP8 (IN8) pulled to V L                      |
-| J21      | OPEN*            | TP8 (IN8) internally pulled to ground        |
-| J22      | SHUNTED*         | PUSHPL pulled to V L                         |
-| J22      | OPEN             | PUSHPL internally pulled to ground           |
-| J23      | LEFT             | FAULT output pulled to V L with 10KΩ         |
-| J23      | RIGHT*           | FAULT output state indicated by LED1 (FAULT) |
-| J23      | OPEN             | FAULT output not pulled up                   |
-| J24      | LEFT             | IN4 pulled to V L with 10KΩ                  |
-| J24      | RIGHT            | IN4 state indicated by LED2 (CERR)           |
-| J24      | OPEN*            | IN4 not pulled up                            |
-| J25-J32  | SHUNTED          | Do not use                                   |
-| J25-J32  | OPEN*            | Do not use                                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J20 | SHUNTED | FLTR pulled to V L |
+| J20 | OPEN* | FLTR internally pulled weakly to ground |
+| J21 | SHUNTED | TP8 (IN8) pulled to V L |
+| J21 | OPEN* | TP8 (IN8) internally pulled to ground |
+| J22 | SHUNTED* | PUSHPL pulled to V L |
+| J22 | OPEN | PUSHPL internally pulled to ground |
+| J23 | LEFT | FAULT output pulled to V L with 10KΩ |
+| J23 | RIGHT* | FAULT output state indicated by LED1 (FAULT) |
+| J23 | OPEN | FAULT output not pulled up |
+| J24 | LEFT | IN4 pulled to V L with 10KΩ |
+| J24 | RIGHT | IN4 state indicated by LED2 (CERR) |
+| J24 | OPEN* | IN4 not pulled up |
+| J25-J32 | SHUNTED | Do not use |
+| J25-J32 | OPEN* | Do not use |
 
 *Default position.
 
 ## Table 2. Test Point Description
 
-| TEST POINT   | DESCRIPTION                     |
-|--------------|---------------------------------|
-| TP1 (IN1)    | Drive IN1 when in parallel mode |
-| TP2 (IN2)    | Drive IN2 when in parallel mode |
-| TP3 (IN3)    | Drive IN3 when in parallel mode |
-| TP4 (IN4)    | Drive IN4 when in parallel mode |
-| TP5 (IN5)    | Drive IN5 when in parallel mode |
-| TP6 (IN6)    | Drive IN6 when in parallel mode |
-| TP7 (IN7)    | Drive IN7 when in parallel mode |
-| TP8 (IN8)    | Drive IN8 when in parallel mode |
-| TP9 (GND)    | Ground attach point             |
-| TP10 (GND)   | Ground attach point             |
-| TP11 (O1)    | Connect a load to O1 here       |
-| TP12 (GND)   | Connect the O1 return here      |
-| TP13 (O2)    | Connect a load to O2 here       |
-| TP14 (GND)   | Connect the O2 return here      |
-| TP15 (O3)    | Connect a load to O3 here       |
-| TP16 (GND)   | Connect the O3 return here      |
-| TP17 (SRIAL) | Drive SRIAL here                |
-| TP18 (O4)    | Connect a load to O4 here       |
-| TP19 (GND)   | Connect the O4 return here      |
-| TP20 (O5)    | Connect a load to O5 here       |
+| TEST POINT | DESCRIPTION |
+| - | - |
+| TP1 (IN1) | Drive IN1 when in parallel mode |
+| TP2 (IN2) | Drive IN2 when in parallel mode |
+| TP3 (IN3) | Drive IN3 when in parallel mode |
+| TP4 (IN4) | Drive IN4 when in parallel mode |
+| TP5 (IN5) | Drive IN5 when in parallel mode |
+| TP6 (IN6) | Drive IN6 when in parallel mode |
+| TP7 (IN7) | Drive IN7 when in parallel mode |
+| TP8 (IN8) | Drive IN8 when in parallel mode |
+| TP9 (GND) | Ground attach point |
+| TP10 (GND) | Ground attach point |
+| TP11 (O1) | Connect a load to O1 here |
+| TP12 (GND) | Connect the O1 return here |
+| TP13 (O2) | Connect a load to O2 here |
+| TP14 (GND) | Connect the O2 return here |
+| TP15 (O3) | Connect a load to O3 here |
+| TP16 (GND) | Connect the O3 return here |
+| TP17 (SRIAL) | Drive SRIAL here |
+| TP18 (O4) | Connect a load to O4 here |
+| TP19 (GND) | Connect the O4 return here |
+| TP20 (O5) | Connect a load to O5 here |
 
 Evaluates: MAX14900E
 
-| TEST POINT     | DESCRIPTION                                              |
-|----------------|----------------------------------------------------------|
-| TP21 (GND)     | Connect the O5 return here                               |
-| TP22 (PUSHPL)  | Drive PUSHPL here (see also J22)                         |
-| TP23 (O6)      | Connect a load to O6 here                                |
-| TP24 (GND)     | Connect the O6 return here                               |
-| TP25 (O7)      | Connect a load to O7 here                                |
-| TP26 (GND)     | Connect the O7 return here                               |
-| TP27 (FLTR)    | Drive FLTR here (see also J20)                           |
-| TP28 (O8)      | Connect a load to O8 here                                |
-| TP29 (GND)     | Connect the O8 return here                               |
-| TP30 (EN)      | Drive EN here (see also J15)                             |
-| TP31 ( FAULT ) | Indicate the state of FAULT here                         |
-| TP32 (GND)     | Digital interface ground attach point                    |
-| TP33 (V L )    | Connect an external V L supply here (see also J3 and J6) |
-| TP34 (SCLK)    | Drive optional SPI clock here                            |
-| TP35 (MOSI)    | Drive optional SPI MOSI here                             |
-| TP36 (MISO)    | Receive optional SPI MISO here                           |
-| TP37 ( CS )    | Drive optional SPI CS here                               |
-| TP38 (GND)     | SPI interface ground attach point                        |
+| TEST POINT | DESCRIPTION |
+| - | - |
+| TP21 (GND) | Connect the O5 return here |
+| TP22 (PUSHPL) | Drive PUSHPL here (see also J22) |
+| TP23 (O6) | Connect a load to O6 here |
+| TP24 (GND) | Connect the O6 return here |
+| TP25 (O7) | Connect a load to O7 here |
+| TP26 (GND) | Connect the O7 return here |
+| TP27 (FLTR) | Drive FLTR here (see also J20) |
+| TP28 (O8) | Connect a load to O8 here |
+| TP29 (GND) | Connect the O8 return here |
+| TP30 (EN) | Drive EN here (see also J15) |
+| TP31 ( FAULT ) | Indicate the state of FAULT here |
+| TP32 (GND) | Digital interface ground attach point |
+| TP33 (V L ) | Connect an external V L supply here (see also J3 and J6) |
+| TP34 (SCLK) | Drive optional SPI clock here |
+| TP35 (MOSI) | Drive optional SPI MOSI here |
+| TP36 (MISO) | Receive optional SPI MISO here |
+| TP37 ( CS ) | Drive optional SPI CS here |
+| TP38 (GND) | SPI interface ground attach point |
 
 │
 
 ## Table 3. Parallel Driving Truth Table
 
-|           | O_ STATE   | O_ STATE   |
-|-----------|------------|------------|
-| TP_ (IN_) | PUSH-PULL  | HIGH-SIDE  |
-| 0         | Low        | Off        |
-| 1         | High       | On         |
+|  | O_ STATE | O_ STATE |
+| - | - | - |
+| TP_ (IN_) | PUSH-PULL | HIGH-SIDE |
+| 0 | Low | Off |
+| 1 | High | On |
 
 ## Table 4. Global Configuration Inputs
 
-| INPUT   | CONFIGURATION FUNCTION                                                                                                      |
-|---------|-----------------------------------------------------------------------------------------------------------------------------|
-| FLTR    | Enables anti-glitch filtering on all logic inputs TP1-TP8 0 = Glitch filtering disabled 1 = Glitch filtering enabled        |
-| PUSHPL  | Configures all O1-O8 outputs as either push-pull or high-side 0 = All drivers high-side mode 1 = All drivers push-pull mode |
-| EN      | Enables normal operation of all O1-O8 outputs 0 = All outputs high impedance 1 = Normal operation                           |
+| INPUT | CONFIGURATION FUNCTION |
+| - | - |
+| FLTR | Enables anti-glitch filtering on all logic inputs TP1-TP8 0 = Glitch filtering disabled 1 = Glitch filtering enabled |
+| PUSHPL | Configures all O1-O8 outputs as either push-pull or high-side 0 = All drivers high-side mode 1 = All drivers push-pull mode |
+| EN | Enables normal operation of all O1-O8 outputs 0 = All outputs high impedance 1 = Normal operation |
 
 │
 
@@ -309,8 +309,8 @@ Evaluates: MAX14900E
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14900DEVBRD# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -319,9 +319,9 @@ Evaluates: MAX14900E
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -335,29 +335,29 @@ Evaluates: MAX14900E
 
 ## BILL OF MATERIALS (BOM)
 
-| DESIGNATOR                                                                                                                       | QTY DESCRIPTION                     | MFG      | MFG P/N            |
-|----------------------------------------------------------------------------------------------------------------------------------|-------------------------------------|----------|--------------------|
-| C1, C11, C15                                                                                                                     | 3 10uF 10V 10% X5R 1206             | Kemet    | C1206C106K8RACTU   |
-| C2                                                                                                                               | 1 10uF 50V 20% X7R 2220             | TDK      | C5750X7R1H106M     |
-| C3-C10                                                                                                                           | 8 0.1uF 50V 10% X7R 0603            | Murata   | GRM188R71H104KA93D |
-| C12, C14, C16                                                                                                                    | 3 0,1uF 16V 10% X7R 0603            | AVX      | 0603YC104KAZ2A     |
-| C13                                                                                                                              | 1 1uF 16V 10% X7R 0603              | AVX      | 0603YC105KAT2A     |
-| C17                                                                                                                              | 1 Alum 330uF 20% SMD                | Pana     | EEEFK1H331AQ       |
-| C18-C21                                                                                                                          | 4 1uF 50V 10% X7R 1206              | TDK      | C3216X7R1H105K     |
-| D2-D17                                                                                                                           | 16 Diode Gen Purp 50V 2A SMA        | On Semi  | MURA205T3G         |
-| D18                                                                                                                              | 1 TVS Diode 33VWM 58VC SMC          | STMicro  | SM30T39AY          |
-| J1-J2                                                                                                                            | 2 STD Uninsulated Banana Jack       | Pomona   | Model 3267         |
-| J3-J7, J23-J24                                                                                                                   | 7 Conn Header 50POS .100" Sngl Tin  | Various  |                    |
-| J8-J22, J25-J32                                                                                                                  | 23 Conn Header 50POS .100" Sngl Tin | Various  |                    |
-| LED1-LED2                                                                                                                        | 2 LED Red Clear 1206                | Lite-On  | LTST-C150CKT       |
-| P1                                                                                                                               | 1 Conn Header .100 Dual 72POS       | Various  |                    |
-| R1-R2, R4, R7-R22                                                                                                                | 19 RES 10K Ohm 1/10W 5% 0603        | Pana     | ERJ-3GEYJ103V      |
-| R3                                                                                                                               | 1 RES 56.0K Ohm 1/10W 1% 0603       | Pana     | ERJ-3EKF5602V      |
-| R5-R6                                                                                                                            | 2 RES 1.0K Ohm 1/10W 5% 0603        | Pana     | ERJ-3GEYJ102V      |
-| TP1-TP8, TP11, TP13, TP15, TP17- TP18, TP20, TP22-TP23, TP25, TP27- TP28, TP30-TP31, TP34-TP37 TP9-TP10, TP12, TP14, TP16, TP19, | 25 Test Point PC Multi Purpose Yel  | Keystone | 5014               |
-| TP21, TP24, TP26, TP29, TP32, TP38                                                                                               | 12 Test Point PC Multi Purpose Blk  | Keystone | 5011               |
-| TP33                                                                                                                             | 1 Test Point PC Multi Purpose Red   | Keystone | 5010               |
-| U1                                                                                                                               | 1 MAX14900EAGM+                     | Maxim    | MAX14900EAGM+CKT   |
-| U2                                                                                                                               | 1 MAX5084ATT+                       | Maxim    | MAX5084ATT+        |
-| U3                                                                                                                               | 1 MAX7317ATE+                       | Maxim    | MAX7317ATE+        |
-| U4                                                                                                                               | 1 Bus Buff Tri-St N-Inv SOT23-5     | TI       | SN74AHC1G125DBVR   |
+| DESIGNATOR | QTY DESCRIPTION | MFG | MFG P/N |
+| - | - | - | - |
+| C1, C11, C15 | 3 10uF 10V 10% X5R 1206 | Kemet | C1206C106K8RACTU |
+| C2 | 1 10uF 50V 20% X7R 2220 | TDK | C5750X7R1H106M |
+| C3-C10 | 8 0.1uF 50V 10% X7R 0603 | Murata | GRM188R71H104KA93D |
+| C12, C14, C16 | 3 0,1uF 16V 10% X7R 0603 | AVX | 0603YC104KAZ2A |
+| C13 | 1 1uF 16V 10% X7R 0603 | AVX | 0603YC105KAT2A |
+| C17 | 1 Alum 330uF 20% SMD | Pana | EEEFK1H331AQ |
+| C18-C21 | 4 1uF 50V 10% X7R 1206 | TDK | C3216X7R1H105K |
+| D2-D17 | 16 Diode Gen Purp 50V 2A SMA | On Semi | MURA205T3G |
+| D18 | 1 TVS Diode 33VWM 58VC SMC | STMicro | SM30T39AY |
+| J1-J2 | 2 STD Uninsulated Banana Jack | Pomona | Model 3267 |
+| J3-J7, J23-J24 | 7 Conn Header 50POS .100" Sngl Tin | Various |  |
+| J8-J22, J25-J32 | 23 Conn Header 50POS .100" Sngl Tin | Various |  |
+| LED1-LED2 | 2 LED Red Clear 1206 | Lite-On | LTST-C150CKT |
+| P1 | 1 Conn Header .100 Dual 72POS | Various |  |
+| R1-R2, R4, R7-R22 | 19 RES 10K Ohm 1/10W 5% 0603 | Pana | ERJ-3GEYJ103V |
+| R3 | 1 RES 56.0K Ohm 1/10W 1% 0603 | Pana | ERJ-3EKF5602V |
+| R5-R6 | 2 RES 1.0K Ohm 1/10W 5% 0603 | Pana | ERJ-3GEYJ102V |
+| TP1-TP8, TP11, TP13, TP15, TP17- TP18, TP20, TP22-TP23, TP25, TP27- TP28, TP30-TP31, TP34-TP37 TP9-TP10, TP12, TP14, TP16, TP19, | 25 Test Point PC Multi Purpose Yel | Keystone | 5014 |
+| TP21, TP24, TP26, TP29, TP32, TP38 | 12 Test Point PC Multi Purpose Blk | Keystone | 5011 |
+| TP33 | 1 Test Point PC Multi Purpose Red | Keystone | 5010 |
+| U1 | 1 MAX14900EAGM+ | Maxim | MAX14900EAGM+CKT |
+| U2 | 1 MAX5084ATT+ | Maxim | MAX5084ATT+ |
+| U3 | 1 MAX7317ATE+ | Maxim | MAX7317ATE+ |
+| U4 | 1 Bus Buff Tri-St N-Inv SOT23-5 | TI | SN74AHC1G125DBVR |

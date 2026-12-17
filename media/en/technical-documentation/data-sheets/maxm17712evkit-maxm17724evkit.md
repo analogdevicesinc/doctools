@@ -143,17 +143,17 @@ powered directly from a pre-charged capacitive source or an industrial backplane
 
 ## Table 1. Step-Down Converter (EN/UVLO) Description (JU11, JU21 and JU31)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                                                               | OUTPUT                                               |
-|------------------|-----------------------------------------------------------------------------------------------------------|------------------------------------------------------|
-| Not installed*   | Connected to the center nodes of the respective resistor-dividers (R11 and R12; R21 and R22; R31 and R32) | Programmed to startup at desired input-voltage level |
-| 1-2              | Connected to GND                                                                                          | Disabled                                             |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| Not installed* | Connected to the center nodes of the respective resistor-dividers (R11 and R12; R21 and R22; R31 and R32) | Programmed to startup at desired input-voltage level |
+| 1-2 | Connected to GND | Disabled |
 
 ## Table 2. MODE/SYNC Description (JU12, JU22 and JU32)
 
-| SHUNT POSITION   | MODE/SYNC PIN    | MODE                  |
-|------------------|------------------|-----------------------|
-| Not installed*   | Unconnected      | PFM mode of operation |
-| 1-2              | Connected to GND | PWM mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MODE |
+| - | - | - |
+| Not installed* | Unconnected | PFM mode of operation |
+| 1-2 | Connected to GND | PWM mode of operation |
 
 ## MAXM17712/MAXM17720/ MAXM17724 Evaluation Kit
 
@@ -503,8 +503,8 @@ Final\_ScanV
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17712EVKIT# | EV Kit |
 | MAXM17720EVKIT# | EV Kit |
 | MAXM17724EVKIT# | EV Kit |
@@ -513,42 +513,42 @@ Final\_ScanV
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE            |
-|-----------------|--------------------|
-| Murata Americas | www.murata.com     |
-| Taiyo Yuden     | www.yuden.co.jp    |
-| Nichicon        | www.nichicon.co.jp |
-| Vishay          | www.vishay.com     |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Taiyo Yuden | www.yuden.co.jp |
+| Nichicon | www.nichicon.co.jp |
+| Vishay | www.vishay.com |
 
 Note: Indicate that you are using the MAXM17712/ MAXM17720/MAXM17724 modules when contacting these component suppliers.
 
 ## MAXM17712/MAXM17720/MAXM17724 EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATION   | DESCRIPTION                                                 | MANUFACTURER PART NUMBER      |
-|--------|-------|---------------|-------------------------------------------------------------|-------------------------------|
-|      1 |     3 | C12, C22, C32 | 4.7μF ± 20%, 100V; Aluminium capacitor                      | NICHICON UUR2A4R7MCL6GS       |
-|      2 |     3 | C13, C23, C33 | 1μF ±10%, 100V, X7R ceramic capacitor (1206)                | TAIYO YUDEN HMK316B7105KLHT   |
-|      3 |     3 | C14, C24, C34 | 0.1μF ±10%, 100V, X7R ceramic capacitor (0603)              | TAIYO YUDEN HMK107B7104KA     |
-|      4 |     3 | C15, C25, C35 | 10μF ±10%, 10V, X7R ceramic capacitor (0603)                | MURATA GRM188Z71A106KA73      |
-|      5 |     3 | C17, C27, C37 | 2.2μF ±10%, 10V, X7R ceramic capacitor (0603)               | MURATA GRM188R71A225KE15      |
-|      6 |     3 | R11, R21, R31 | 3.32MΩ ±1% resistor (0402)                                  | VISHAY DALE CRCW04023M32FK    |
-|      7 |     1 | R12           | 953kΩ ±1% resistor (0402)                                   | VISHAY DALE CRCW0402953KFKEDC |
-|      8 |     2 | R22, R32      | 562kΩ ±1% resistor (0402)                                   | VISHAY DALE CRCW0402562KFK    |
-|      9 |     1 | R15           | 127kΩ ±1% resistor (0402)                                   | VISHAY DALE CRCW0402127KFK    |
-|     10 |     2 | R25, R35      | 78.7kΩ ±1% resistor (0402)                                  | VISHAY DALE CRCW040278K7FK    |
-|     11 |     1 | R33           | 261kΩ ±1% resistor (0402)                                   | VISHAY DALE CRCW0402261KFK    |
-|     12 |     1 | R34           | 49.9kΩ ±1% resistor (0402)                                  | VISHAY DALE CRCW040249K9FK    |
-|     13 |     3 | R16, R26, R36 | 100kΩ ±1% resistor (0402)                                   | VISHAY DALE CRCW0402100KFK    |
-|     14 |     1 | U1            | MAXM17712, 10-pin micro-SLIC Power Module                   | MAXIM MAXM17712AMB+T          |
-|     15 |     1 | U2            | MAXM17720, 10-pin micro-SLIC Power Modul                    | MAXIM MAXM17720AMB+T          |
-|     16 |     1 | U3            | MAXM17724, 10-pin micro-SLIC Power Module                   | MAXIM MAXM17724AMB+T          |
-|     17 |     3 | C11,C21,C31   | 0.1μF ± 10%, 100V X7R ceramic capacitor (0603)              | TAIYO YUDEN HMK107B7104KA     |
-|     18 |     3 | C18,C28,C38   | 0.1μF ± 10%, 16V X7R ceramic capacitor (0402)               | TAIYO YUDEN EMK105B7104KV     |
-|     19 |     1 | LEMI_1        | OPTIONAL: 82μH±20%,150mA Shielded Wirewound Inductor (2016) | MURATA LQH2MPN820MGRL         |
-|     20 |     1 | CEMI_1        | OPTIONAL: 0.47μF±10%, 100V, X7R ceramic capacitor (1206)    | MURATA GRM31MR72A474KA35L     |
-|     21 |     1 | CEMI_2        | OPTIONAL: 1μF±10%, 100V, X7R ceramic capacitor (1206)       | TAIYO YUDEN HMK316B7105KLHT   |
-|     22 |     3 | C16,C26,C36   | OPTIONAL: open (0805)                                       |                               |
-|     23 |     3 | C19,C29,C39   | OPTIONAL: open (0603)                                       |                               |
+| ITEM | QTY | DESIGNATION | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 3 | C12, C22, C32 | 4.7μF ± 20%, 100V; Aluminium capacitor | NICHICON UUR2A4R7MCL6GS |
+| 2 | 3 | C13, C23, C33 | 1μF ±10%, 100V, X7R ceramic capacitor (1206) | TAIYO YUDEN HMK316B7105KLHT |
+| 3 | 3 | C14, C24, C34 | 0.1μF ±10%, 100V, X7R ceramic capacitor (0603) | TAIYO YUDEN HMK107B7104KA |
+| 4 | 3 | C15, C25, C35 | 10μF ±10%, 10V, X7R ceramic capacitor (0603) | MURATA GRM188Z71A106KA73 |
+| 5 | 3 | C17, C27, C37 | 2.2μF ±10%, 10V, X7R ceramic capacitor (0603) | MURATA GRM188R71A225KE15 |
+| 6 | 3 | R11, R21, R31 | 3.32MΩ ±1% resistor (0402) | VISHAY DALE CRCW04023M32FK |
+| 7 | 1 | R12 | 953kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402953KFKEDC |
+| 8 | 2 | R22, R32 | 562kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402562KFK |
+| 9 | 1 | R15 | 127kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402127KFK |
+| 10 | 2 | R25, R35 | 78.7kΩ ±1% resistor (0402) | VISHAY DALE CRCW040278K7FK |
+| 11 | 1 | R33 | 261kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402261KFK |
+| 12 | 1 | R34 | 49.9kΩ ±1% resistor (0402) | VISHAY DALE CRCW040249K9FK |
+| 13 | 3 | R16, R26, R36 | 100kΩ ±1% resistor (0402) | VISHAY DALE CRCW0402100KFK |
+| 14 | 1 | U1 | MAXM17712, 10-pin micro-SLIC Power Module | MAXIM MAXM17712AMB+T |
+| 15 | 1 | U2 | MAXM17720, 10-pin micro-SLIC Power Modul | MAXIM MAXM17720AMB+T |
+| 16 | 1 | U3 | MAXM17724, 10-pin micro-SLIC Power Module | MAXIM MAXM17724AMB+T |
+| 17 | 3 | C11,C21,C31 | 0.1μF ± 10%, 100V X7R ceramic capacitor (0603) | TAIYO YUDEN HMK107B7104KA |
+| 18 | 3 | C18,C28,C38 | 0.1μF ± 10%, 16V X7R ceramic capacitor (0402) | TAIYO YUDEN EMK105B7104KV |
+| 19 | 1 | LEMI_1 | OPTIONAL: 82μH±20%,150mA Shielded Wirewound Inductor (2016) | MURATA LQH2MPN820MGRL |
+| 20 | 1 | CEMI_1 | OPTIONAL: 0.47μF±10%, 100V, X7R ceramic capacitor (1206) | MURATA GRM31MR72A474KA35L |
+| 21 | 1 | CEMI_2 | OPTIONAL: 1μF±10%, 100V, X7R ceramic capacitor (1206) | TAIYO YUDEN HMK316B7105KLHT |
+| 22 | 3 | C16,C26,C36 | OPTIONAL: open (0805) |  |
+| 23 | 3 | C19,C29,C39 | OPTIONAL: open (0603) |  |
 
 ## MAXM17712/MAXM17720/ MAXM17724 Evaluation Kit
 
@@ -598,10 +598,10 @@ MAXM17712-20-24EV kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/19            | Initial release | -               |
-|                .1 |                 | Updated typos   | 1 - 4           |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/19 | Initial release | - |
+| .1 |  | Updated typos | 1 - 4 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

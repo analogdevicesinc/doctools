@@ -31,13 +31,13 @@ Evaluates: DS28E80
 
 ## EV Kit Contents
 
-|   QTY | DESCRIPTION                                                             |
-|-------|-------------------------------------------------------------------------|
-|     5 | DS28E80Q+ 1984-bit gamma radiation resistant 1-Wire memory (6-pin TDFN) |
-|     1 | DS9120Q+ socket board (TDFN, TO-92)                                     |
-|     1 | DS9481R-3C7+ USB-to-1-Wire/iButton adapter                              |
-|     1 | USB type-A to Mini-USB type-B cable                                     |
-|     1 | RJ11 cable                                                              |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | DS28E80Q+ 1984-bit gamma radiation resistant 1-Wire memory (6-pin TDFN) |
+| 1 | DS9120Q+ socket board (TDFN, TO-92) |
+| 1 | DS9481R-3C7+ USB-to-1-Wire/iButton adapter |
+| 1 | USB type-A to Mini-USB type-B cable |
+| 1 | RJ11 cable |
 
 <!-- image -->
 
@@ -53,8 +53,8 @@ Figure 2. DS9481R-3C7+ USB-to-1-Wire/iButton Adapter
 
 ## DS28E80 EV Kit Files
 
-| FILE                                 | DESCRIPTION                             |
-|--------------------------------------|-----------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | DS28E80_Evaluation_Program_Setup.exe | Evaluation Software (Installation file) |
 
 ## Quick Start
@@ -216,14 +216,14 @@ Figure 14. Memory Tab Functions
 
 Figure 15. Write Toggle Selected
 
-| ELEMENT NAME (TYPE)                           | PURPOSE                                                                  | USAGE, SETTINGS                                                                                                                                                                                                                                                                                                                                |
-|-----------------------------------------------|--------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Parameter Byte (drop-down list)               | Starting Block Address selection                                         | Indicates the starting address to start writing or reading data from user memory.                                                                                                                                                                                                                                                              |
-| Read/Write (toggle button)                    | Toggles between read or write from selected starting block               | Switches between read or write option. The write option opens a second option to input data into the New Data edit box.                                                                                                                                                                                                                        |
-| Number of Bytes (drop-down list)              | Option displays only under reading                                       | Indicates how many bytes will be read from user memory, starting from the selected parameter byte address.                                                                                                                                                                                                                                     |
-| New Data (edit box)                           | Field in which to type data to write to DS28E80 memory                   | Disabled under Read option. Open when Write is selected.                                                                                                                                                                                                                                                                                       |
+| ELEMENT NAME (TYPE) | PURPOSE | USAGE, SETTINGS |
+| - | - | - |
+| Parameter Byte (drop-down list) | Starting Block Address selection | Indicates the starting address to start writing or reading data from user memory. |
+| Read/Write (toggle button) | Toggles between read or write from selected starting block | Switches between read or write option. The write option opens a second option to input data into the New Data edit box. |
+| Number of Bytes (drop-down list) | Option displays only under reading | Indicates how many bytes will be read from user memory, starting from the selected parameter byte address. |
+| New Data (edit box) | Field in which to type data to write to DS28E80 memory | Disabled under Read option. Open when Write is selected. |
 | Manual/From File (drop-down list) (Figure 15) | Select when user wants to type data into New Data or load data from file | If Manual is selected, the user must type data in hex representation in the field and have at least 8 bytes for an acceptable transaction. If From File is selected, program uses the selected input file and populates data into the edit box. If a file is not selected yet, the program prompts to open file and load contents to edit box. |
-| Execute (button)                              | Executes the selected options                                            | Sends command to DS28E80 to write or read bytes depending on all selections made.                                                                                                                                                                                                                                                              |
+| Execute (button) | Executes the selected options | Sends command to DS28E80 to write or read bytes depending on all selections made. |
 
 <!-- image -->
 
@@ -231,21 +231,21 @@ Figure 15. Write Toggle Selected
 
 Table 2. Memory Tab (Protected Memory Group Box)
 
-| ELEMENT NAME (TYPE)               | PURPOSE                                                                                                          | USAGE, SETTINGS                                                                                                                                                                                                                                              |
-|-----------------------------------|------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Parameter Byte (drop-down list)   | Starting Block Address selection                                                                                 | Indicates the starting address to start protecting or reading protection status.                                                                                                                                                                             |
-| Read/Protect (toggle-button)      | Toggles between read or write protect from selected starting block                                               | The Protect option disables the Number of Blocks and protects only the block selected in the Parameter Byte drop-down list.                                                                                                                                  |
-|                                   | Select if data is going to be typed in to the New Data edit box or if the data is coming from a preselected file | Manual/From File (toggle-button) values in the New Data edit box. When From File is selected, the New Data edit box is populated using the data contained in the loaded text file. To see how to load file, see the Select Programming File option under the |
-| Number of Blocks (drop-down list) | Option enabled only under reading                                                                                | Indicates how many blocks are read from user memory, starting from the selected parameter byte address.                                                                                                                                                      |
-| Execute (button)                  | Execute the selected options                                                                                     | Sends command to DS28E80 to protect or read the protection status from the selected Parameter Byte drop-down list.                                                                                                                                           |
+| ELEMENT NAME (TYPE) | PURPOSE | USAGE, SETTINGS |
+| - | - | - |
+| Parameter Byte (drop-down list) | Starting Block Address selection | Indicates the starting address to start protecting or reading protection status. |
+| Read/Protect (toggle-button) | Toggles between read or write protect from selected starting block | The Protect option disables the Number of Blocks and protects only the block selected in the Parameter Byte drop-down list. |
+|  | Select if data is going to be typed in to the New Data edit box or if the data is coming from a preselected file | Manual/From File (toggle-button) values in the New Data edit box. When From File is selected, the New Data edit box is populated using the data contained in the loaded text file. To see how to load file, see the Select Programming File option under the |
+| Number of Blocks (drop-down list) | Option enabled only under reading | Indicates how many blocks are read from user memory, starting from the selected parameter byte address. |
+| Execute (button) | Execute the selected options | Sends command to DS28E80 to protect or read the protection status from the selected Parameter Byte drop-down list. |
 
 Table 3. Memory Tab (Read Remaining Cycles Group Box)
 
-| ELEMENT NAME (TYPE)               | PURPOSE                           | USAGE, SETTINGS                                                                                         |
-|-----------------------------------|-----------------------------------|---------------------------------------------------------------------------------------------------------|
-| Parameter Byte (drop-down list)   | Starting Block Address selection  | Indicates the starting address to read the remaining writing cycles.                                    |
+| ELEMENT NAME (TYPE) | PURPOSE | USAGE, SETTINGS |
+| - | - | - |
+| Parameter Byte (drop-down list) | Starting Block Address selection | Indicates the starting address to read the remaining writing cycles. |
 | Number of Blocks (drop-down list) | Option enabled only under reading | Indicates how many blocks are read from user memory, starting from the selected parameter byte address. |
-| Execute (button)                  | Executes the selected options     | Sends command to DS28E80 to read remaining cycles.                                                      |
+| Execute (button) | Executes the selected options | Sends command to DS28E80 to read remaining cycles. |
 
 ## User Interface → 1-Wire Commands Tab
 
@@ -261,13 +261,13 @@ Figure 16. 1-Wire Commands Tab Selected
 
 ## Table 4. 1-Wire Commands
 
-| ELEMENT NAME (TYPE)             | PURPOSE                                                     | USAGE, SETTINGS                                                                                                                                                                                                                                                                |
-|---------------------------------|-------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Command Code (drop-down list)   | Selects the 1-Wire command                                  | Displays what the 1-Wire command byte is, provides information on the operation, and the expected results for each transaction (see Figure 19).                                                                                                                                |
-| Parameter Byte (drop-down list) | Starting memory block address                               | Selects the memory block to be accessed or manipulated.                                                                                                                                                                                                                        |
-| Parameter Byte Bitmap           | Displays the current memory contents of each parameter byte | Displays the parameter byte in bit format.                                                                                                                                                                                                                                     |
-| Data                            | Displays the contents of the memory block selected          | While writing, the user can manipulate the bytes in each block and write back to the memory block selected. While reading, this shows the contents in the block. Depending on the command selected, this section changes and displays results accordingly (see Figures 20-22). |
-| Log                             | 1-Wire communication commands                               | Displays all 1-Wire commands and transactions for each selected option.                                                                                                                                                                                                        |
+| ELEMENT NAME (TYPE) | PURPOSE | USAGE, SETTINGS |
+| - | - | - |
+| Command Code (drop-down list) | Selects the 1-Wire command | Displays what the 1-Wire command byte is, provides information on the operation, and the expected results for each transaction (see Figure 19). |
+| Parameter Byte (drop-down list) | Starting memory block address | Selects the memory block to be accessed or manipulated. |
+| Parameter Byte Bitmap | Displays the current memory contents of each parameter byte | Displays the parameter byte in bit format. |
+| Data | Displays the contents of the memory block selected | While writing, the user can manipulate the bytes in each block and write back to the memory block selected. While reading, this shows the contents in the block. Depending on the command selected, this section changes and displays results accordingly (see Figures 20-22). |
+| Log | 1-Wire communication commands | Displays all 1-Wire commands and transactions for each selected option. |
 
 Evaluates: DS28E80
 
@@ -313,33 +313,33 @@ Figure 23. Raw 1-Wire Tab Functions
 
 Table 5. Raw 1-Wire Tab (Low Level Group Box)
 
-| ELEMENT NAME (TYPE)                          | DESCRIPTION                                                                                                      |
-|----------------------------------------------|------------------------------------------------------------------------------------------------------------------|
-| Reset (button)                               | Generates a 1-Wire reset at the speed specified by the toggle button.                                            |
-| Standard/Overdrive (toggle button)           | Defines the speed to be used for 1-Wire communication.                                                           |
-| Strong Pullup after Next Byte (radio button) | Starts the 1-Wire strong-pullup power delivery after the next byte (either read or write).                       |
-| Strong Pullup after Next Bit (radio button)  | Starts the 1-Wire strong-pullup power delivery after the next communication bit (either read or write).          |
-| Set Power Normal (radio button)              | Ends the 1-Wire strong-pullup power-delivery mode. Returns the 1-Wire bus from power-down state to normal power. |
-| Deliver Power (button)                       | Delivers power to the device at the power selected by the radio buttons.                                         |
-| Write Bit (button)                           | Generates a write time slot on the 1-Wire bus. Bit sent is specified in the Logic 1 Logic 0 toggle button.       |
-| Write Byte(s) (button)                       | Transmits the bytes displayed in the Write Byte(s) edit box/drop-down list on the 1-Wire bus.                    |
-| Read Bytes (button)                          | Reads as many bytes from the 1-Wire bus, specified by the Number of Bytes to read counter.                       |
-| Number of Bytes (drop-down list)             | Specifies the number of bytes to be read when using the Read Bytes button.                                       |
-| Read Bit (button)                            | Generates a read-data time slot on the 1-Wire bus.                                                               |
+| ELEMENT NAME (TYPE) | DESCRIPTION |
+| - | - |
+| Reset (button) | Generates a 1-Wire reset at the speed specified by the toggle button. |
+| Standard/Overdrive (toggle button) | Defines the speed to be used for 1-Wire communication. |
+| Strong Pullup after Next Byte (radio button) | Starts the 1-Wire strong-pullup power delivery after the next byte (either read or write). |
+| Strong Pullup after Next Bit (radio button) | Starts the 1-Wire strong-pullup power delivery after the next communication bit (either read or write). |
+| Set Power Normal (radio button) | Ends the 1-Wire strong-pullup power-delivery mode. Returns the 1-Wire bus from power-down state to normal power. |
+| Deliver Power (button) | Delivers power to the device at the power selected by the radio buttons. |
+| Write Bit (button) | Generates a write time slot on the 1-Wire bus. Bit sent is specified in the Logic 1 Logic 0 toggle button. |
+| Write Byte(s) (button) | Transmits the bytes displayed in the Write Byte(s) edit box/drop-down list on the 1-Wire bus. |
+| Read Bytes (button) | Reads as many bytes from the 1-Wire bus, specified by the Number of Bytes to read counter. |
+| Number of Bytes (drop-down list) | Specifies the number of bytes to be read when using the Read Bytes button. |
+| Read Bit (button) | Generates a read-data time slot on the 1-Wire bus. |
 
 ## Table 6. Raw 1-Wire Tab (ROM Level Group Box)
 
-| ELEMENT NAME (TYPE)                   | DESCRIPTION                                                                                                                                                                                                                                                                                                                             |
-|---------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ELEMENT NAME (TYPE) | DESCRIPTION |
+| - | - |
 | ROM Used with ROM Commands (edit box) | The data in this field is used with the ROM function buttons to select a particular 1-Wire slave device. This field can be manually edited to input the ROM ID of the device to be selected. It is automatically filled when using one of the following buttons: Reset Search-ROM (first), Reset Search-ROM (next), or Reset Read ROM . |
-| Reset Search ROM (first) (button)     | Sends a 1-Wire reset and performs the search-ROM sequence to discover the first 1-Wire slave device on the network. The ROM IDs and binary search sequence, not physical location, determine the order of the devices discovered. Refer to Application Note 187: 1-Wire Search Algorithm for details.                                   |
-| Reset Search-ROM (next) (button)      | Sends a 1-Wire reset and continues the search-ROM sequence from where the last binary search left off and finds the next 1-Wire slave device on the bus.                                                                                                                                                                                |
-| Reset-Resume (button)                 | Sends a 1-Wire reset, followed by the Resume command, A5 (hex).                                                                                                                                                                                                                                                                         |
-| Reset Match ROM (button)              | Sends the 1-Wire reset followed by the Match ROM command (55h), followed by the 8 bytes of the ROM ID in the ROM Used with ROM Commands . A warning is displayed if the ROM Used with ROM Commands edit box is empty.                                                                                                                   |
-| Reset-OD Match ROM (button)           | Sends the 1-Wire reset, followed by the Overdrive Match ROM command (69h), followed by the 8 bytes of the ROM ID in the ROM Used with ROM Commands edit box.                                                                                                                                                                            |
-| Reset Read ROM (button)               | Sends the 1-Wire reset followed by the Read ROM command (33h), and then reads the 64- bit ROM ID of the 1-Wire slave device. The CRC8 within the number is checked to verify the ROM ID's validity. A warning is logged if the CRC8 is not valid. The ROM ID is also loaded into the ROM Used with ROM Commands edit box.               |
-| Reset-Skip-ROM (button)               | Sends a 1-Wire reset followed by the CCh Skip ROM command. This selects all devices on the 1-Wire bus.                                                                                                                                                                                                                                  |
-| Reset-OD Skip ROM (button)            | Sends a 1-Wire Reset followed by the 3Ch Overdrive Skip ROM command. This sets all devices on the 1-Wire bus to Overdrive speed.                                                                                                                                                                                                        |
+| Reset Search ROM (first) (button) | Sends a 1-Wire reset and performs the search-ROM sequence to discover the first 1-Wire slave device on the network. The ROM IDs and binary search sequence, not physical location, determine the order of the devices discovered. Refer to Application Note 187: 1-Wire Search Algorithm for details. |
+| Reset Search-ROM (next) (button) | Sends a 1-Wire reset and continues the search-ROM sequence from where the last binary search left off and finds the next 1-Wire slave device on the bus. |
+| Reset-Resume (button) | Sends a 1-Wire reset, followed by the Resume command, A5 (hex). |
+| Reset Match ROM (button) | Sends the 1-Wire reset followed by the Match ROM command (55h), followed by the 8 bytes of the ROM ID in the ROM Used with ROM Commands . A warning is displayed if the ROM Used with ROM Commands edit box is empty. |
+| Reset-OD Match ROM (button) | Sends the 1-Wire reset, followed by the Overdrive Match ROM command (69h), followed by the 8 bytes of the ROM ID in the ROM Used with ROM Commands edit box. |
+| Reset Read ROM (button) | Sends the 1-Wire reset followed by the Read ROM command (33h), and then reads the 64- bit ROM ID of the 1-Wire slave device. The CRC8 within the number is checked to verify the ROM ID's validity. A warning is logged if the CRC8 is not valid. The ROM ID is also loaded into the ROM Used with ROM Commands edit box. |
+| Reset-Skip-ROM (button) | Sends a 1-Wire reset followed by the CCh Skip ROM command. This selects all devices on the 1-Wire bus. |
+| Reset-OD Skip ROM (button) | Sends a 1-Wire Reset followed by the 3Ch Overdrive Skip ROM command. This sets all devices on the 1-Wire bus to Overdrive speed. |
 
 Evaluates: DS28E80
 
@@ -347,31 +347,31 @@ Evaluates: DS28E80
 
 ## Table 7. Communication Log Decoder
 
-| CODE   | 1-WIRE ACTIVITY   | DESCRIPTION                                                                                               |
-|--------|-------------------|-----------------------------------------------------------------------------------------------------------|
-| R      | Reset Pulse       | The 1-Wire master generates a reset pulse.                                                                |
-| RP     | Presence Pulse    | The 1-Wire master generates a reset pulse and receives a presence pulse.                                  |
-| RN     | No Presence Pulse | The 1-Wire master generates a reset pulse and does not receive a presence pulse.                          |
-| HH     | Writing 1 byte    | The 1-Wire master transmits a single byte. The byte value (a pair of hex digits) is shown in place of HH. |
-| [HH]   | Reading 1 byte    | The 1-Wire master reads a single byte. The byte value (a pair of hex digits) is shown in place of HH.     |
-| 1b     | Write a 1 bit     | The 1-Wire master generates a write-one time slot.                                                        |
-| 0b     | Write a 0 bit     | The 1-Wire master generates a write-zero time slot.                                                       |
-| [1b]   | Read 1 bit        | The 1-Wire master generates a read-data time slot and reads 1.                                            |
-| [0b]   | Read 0 bity       | The 1-Wire master generates a read-data time slot and reads 0.                                            |
-| //     | (none)            | Lines beginning with // are comments.                                                                     |
-| <OVD>  | Overdrive Speed   | Overdrive speed mode.                                                                                     |
-| <STD>  | Standard Speed    | Standard speed mode.                                                                                      |
+| CODE | 1-WIRE ACTIVITY | DESCRIPTION |
+| - | - | - |
+| R | Reset Pulse | The 1-Wire master generates a reset pulse. |
+| RP | Presence Pulse | The 1-Wire master generates a reset pulse and receives a presence pulse. |
+| RN | No Presence Pulse | The 1-Wire master generates a reset pulse and does not receive a presence pulse. |
+| HH | Writing 1 byte | The 1-Wire master transmits a single byte. The byte value (a pair of hex digits) is shown in place of HH. |
+| [HH] | Reading 1 byte | The 1-Wire master reads a single byte. The byte value (a pair of hex digits) is shown in place of HH. |
+| 1b | Write a 1 bit | The 1-Wire master generates a write-one time slot. |
+| 0b | Write a 0 bit | The 1-Wire master generates a write-zero time slot. |
+| [1b] | Read 1 bit | The 1-Wire master generates a read-data time slot and reads 1. |
+| [0b] | Read 0 bity | The 1-Wire master generates a read-data time slot and reads 0. |
+| // | (none) | Lines beginning with // are comments. |
+| <OVD> | Overdrive Speed | Overdrive speed mode. |
+| <STD> | Standard Speed | Standard speed mode. |
 
 ## Table 8. RJ11 Pin Assignment
 
-|   PIN NUMBER | SIGNAL NAME   | DESCRIPTION              |
-|--------------|---------------|--------------------------|
-|            1 | VCC           | Not used for the DS28E80 |
-|            2 | VCC GND       | Not used for the DS28E80 |
-|            3 | 1W            | 1-Wire data              |
-|            4 | GND           | 1-Wire ground geference  |
-|            5 | PULSE         | Not used for the DS28E80 |
-|            6 | (Reserved)    | Not used for the DS28E80 |
+| PIN NUMBER | SIGNAL NAME | DESCRIPTION |
+| - | - | - |
+| 1 | VCC | Not used for the DS28E80 |
+| 2 | VCC GND | Not used for the DS28E80 |
+| 3 | 1W | 1-Wire data |
+| 4 | GND | 1-Wire ground geference |
+| 5 | PULSE | Not used for the DS28E80 |
+| 6 | (Reserved) | Not used for the DS28E80 |
 
 ## Detailed Description of Hardware
 
@@ -399,14 +399,14 @@ Figure 25. DS9120Q+ Socket Board Composite Layout
 
 ## Table 9. PCB Color Legend
 
-| COLOR   | DESCRIPTION        |
-|---------|--------------------|
-| Red     | Top metal layer    |
-| Green   | Top silk screen    |
-| Brown   | Bottom silk screen |
-| Blue    | Bottom metal layer |
-| Grey    | All metal layers   |
-| Purple  | Board outline      |
+| COLOR | DESCRIPTION |
+| - | - |
+| Red | Top metal layer |
+| Green | Top silk screen |
+| Brown | Bottom silk screen |
+| Blue | Bottom metal layer |
+| Grey | All metal layers |
+| Purple | Board outline |
 
 ## DS28E80 Evaluation System
 
@@ -451,8 +451,8 @@ The  DS28E80  EV  kit  software  requires  the  Microsoft .NET  Framework  Versi
 
 ## Ordering Information
 
-| PART          | TYPE      |
-|---------------|-----------|
+| PART | TYPE |
+| - | - |
 | DS28E80EVKIT# | EV System |
 
 #Denotes RoHS compliant.
@@ -463,9 +463,9 @@ Evaluates: DS28E80
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/14           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

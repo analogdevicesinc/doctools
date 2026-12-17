@@ -59,24 +59,24 @@ Jumper  (JU1)  allows  connecting  the  shutdown  input ( SHDN )  of  the  MAX16
 
 ## Table 1. SHDN (JU1)
 
-| JU1 SHUNT POSITION   | DESCRIPTION                                         |
-|----------------------|-----------------------------------------------------|
-| Installed*           | Enabled. SHDN = VCC (through pullup resistor R12)   |
-| Not Installed        | Disabled. SHDN = SYSGND (through internal pulldown) |
+| JU1 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed* | Enabled. SHDN = VCC (through pullup resistor R12) |
+| Not Installed | Disabled. SHDN = SYSGND (through internal pulldown) |
 
 ## Table 2. SLEEP (JU2)
 
-| JU2 SHUNT POSITION   | DESCRIPTION                         |
-|----------------------|-------------------------------------|
-| Installed            | SLEEP (pullup through resistor R13) |
-| Not Installed*       | SLEEP (pulldown through R16)        |
+| JU2 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed | SLEEP (pullup through resistor R13) |
+| Not Installed* | SLEEP (pulldown through R16) |
 
 ## Table 3. GATE Snubber (JU3)
 
-| JU3 SHUNT POSITION   | DESCRIPTION                      |
-|----------------------|----------------------------------|
-| Installed            | GATE snubber (R3 and C7) added   |
-| Not Installed*       | GATE snubber (R3 and C7) removed |
+| JU3 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed | GATE snubber (R3 and C7) added |
+| Not Installed* | GATE snubber (R3 and C7) removed |
 
 Evaluates: MAX16141A
 
@@ -140,22 +140,22 @@ where, V OV\_TH  is the desired overvoltage threshold, R9 = 10kΩ, V TH = 0.5V 
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE NUMBER   | WEBSITE               |
-|-----------------------|----------------|-----------------------|
-| Central Semiconductor | 631-435-1110   | www.centralsemi.com   |
-| Murata                | 770-436-1300   | www.murata.com        |
-| Vishay Semiconductors | 402-563-6866   | www.vishay.com        |
-| Panasonic             | 800-344-2112   | www.panasonic.com     |
-| TDK                   | 847-803-6100   | www.component.tdk.com |
-| Kemet                 | 408-433-9931   | www.kemet.com         |
-| On Semiconductor      | 800-282-9855   | www.onsemi.com        |
+| SUPPLIER | PHONE NUMBER | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Murata | 770-436-1300 | www.murata.com |
+| Vishay Semiconductors | 402-563-6866 | www.vishay.com |
+| Panasonic | 800-344-2112 | www.panasonic.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Kemet | 408-433-9931 | www.kemet.com |
+| On Semiconductor | 800-282-9855 | www.onsemi.com |
 
 N ote: Indicate using the MAX16141A when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16141AEVKIT# | EV Kit |
 
 # Denotes RoHS compliance
@@ -168,48 +168,48 @@ Evaluates: MAX16141A
 
 ## MAX16141A EV Kit Bill of Materials
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                                                                                |
-|---------------------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| C1, C2                    |     2 | 0.1µF ±10%, 100V X7R ceramic capacitors (1206) Murata: GRM31CR72E104KW03, GRM319R72A104KA01 TDK: C3216X7R2A104K160AA Kemet: C1206C104K1RAC |
-| C3                        |     1 | 0.33µF ±10%, 250V X7R ceramic capacitor (1812) Murata, GRM43DR72E334KW01                                                                   |
-| C4                        |     1 | 330µF ±20%, 35V (case _G) electrolytic capacitor, Panasonic: EEE-FK1V331GP                                                                 |
-| C5, C6                    |     2 | Not installed, capacitor (0805)                                                                                                            |
-| C7                        |     1 | Not installed, capacitor (0603)                                                                                                            |
-| C8                        |     1 | 1000pF ±5%, 50V X7R ceramic capacitors (0603) Murata: GRM1885C1H102JA01 TDK: C1608C0G1H102J080                                             |
-| C9                        |     1 | 0.01µF ±10%, 100V X7R ceramic capacitors (0805) Murata: GRM21BR72A103KA01 TDK: C0805C103K1RA                                               |
-| COM, IN, OUT, SYSGND (X2) |     5 | 20G tinned copper bus wire from / into 'U' shaped loops (0.25in off the PCB)                                                               |
-| D1                        |     1 | Not Installed, 15V, Zener diode (SOD-123)                                                                                                  |
-| D2                        |     1 | 5.1V, Zener diode (SOD-123) Central Semi. CMHZ5231B                                                                                        |
-| D4                        |     1 | 60V, 250mA diode (MICROMELF) Vishay, BAV300                                                                                                |
-| D5                        |     1 | 75V, 300mA diode (SOD-123) DIODE, BAS16-7-F                                                                                                |
-| D6                        |     1 | TVS diode, (SMTO-263) Littlefuse                                                                                                           |
-| D7                        |     1 | 100V, 3A Schottky diode (CASE 403A) On Semiconductors: NRVTSS3100E                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 0.1µF ±10%, 100V X7R ceramic capacitors (1206) Murata: GRM31CR72E104KW03, GRM319R72A104KA01 TDK: C3216X7R2A104K160AA Kemet: C1206C104K1RAC |
+| C3 | 1 | 0.33µF ±10%, 250V X7R ceramic capacitor (1812) Murata, GRM43DR72E334KW01 |
+| C4 | 1 | 330µF ±20%, 35V (case _G) electrolytic capacitor, Panasonic: EEE-FK1V331GP |
+| C5, C6 | 2 | Not installed, capacitor (0805) |
+| C7 | 1 | Not installed, capacitor (0603) |
+| C8 | 1 | 1000pF ±5%, 50V X7R ceramic capacitors (0603) Murata: GRM1885C1H102JA01 TDK: C1608C0G1H102J080 |
+| C9 | 1 | 0.01µF ±10%, 100V X7R ceramic capacitors (0805) Murata: GRM21BR72A103KA01 TDK: C0805C103K1RA |
+| COM, IN, OUT, SYSGND (X2) | 5 | 20G tinned copper bus wire from / into 'U' shaped loops (0.25in off the PCB) |
+| D1 | 1 | Not Installed, 15V, Zener diode (SOD-123) |
+| D2 | 1 | 5.1V, Zener diode (SOD-123) Central Semi. CMHZ5231B |
+| D4 | 1 | 60V, 250mA diode (MICROMELF) Vishay, BAV300 |
+| D5 | 1 | 75V, 300mA diode (SOD-123) DIODE, BAS16-7-F |
+| D6 | 1 | TVS diode, (SMTO-263) Littlefuse |
+| D7 | 1 | 100V, 3A Schottky diode (CASE 403A) On Semiconductors: NRVTSS3100E |
 
 Evaluates: MAX16141A
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                              |
-|--------------------------------------|-------|--------------------------------------------------------------------------|
-| EN, FAULT, GATE, OVSET, SLEEP, UVSET |     6 | Test point (5002) Keystone                                               |
-| IN, OUT, SYSGND(X2)                  |     4 | Banana jacks                                                             |
-| JU1-JU3                              |     3 | 2-pin headers, 0.1in centers                                             |
-| IN1, IN2                             |     2 | 100V, 41A, n-channel MOSFETs (DPAK), On Semiconductor: NVD6824NLT4G-VF01 |
-| Q1                                   |     1 | 65V, 100mA pnp transistor (SOT- 23) On Semiconductor: BC846BLT3G         |
-| R1                                   |     1 | 0.005Ω ±1% sense resistor (2728)                                         |
-| R2                                   |     1 | 10Ω ±1% resistor (1206)                                                  |
-| R4                                   |     1 | 100Ω ±5% resistor (0603)                                                 |
-| R5, R17, R21                         |     3 | 0Ω ±1% resistor (0603)                                                   |
-| R6, R7                               |     2 | 10kΩ ±5% resistor (0603)                                                 |
-| R8, R9                               |     2 | 10kΩ ±1% resistor (0603)                                                 |
-| R10                                  |     1 | 162kΩ ±1% resistor (0603)                                                |
-| R11                                  |     1 | 175kΩ ±1% resistor (0603)                                                |
-| R12-R14, R20                         |     4 | 100kΩ ±1% resistor (0603)                                                |
-| R16                                  |     1 | 40kΩ ±5% resistor (0603)                                                 |
-| R18                                  |     1 | 0Ω ±5% resistor (0603)                                                   |
-| R19                                  |     1 | 1kΩ ±5% resistor (0603)                                                  |
-| R22                                  |     1 | 0.5Ω ±1% resistor (0603)                                                 |
-| U1                                   |     1 | MAX16141AAAF/VY+                                                         |
-| -                                    |     3 | Shunts                                                                   |
-| -                                    |     1 | PCB: MAX16141A EVALUATION KIT                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| EN, FAULT, GATE, OVSET, SLEEP, UVSET | 6 | Test point (5002) Keystone |
+| IN, OUT, SYSGND(X2) | 4 | Banana jacks |
+| JU1-JU3 | 3 | 2-pin headers, 0.1in centers |
+| IN1, IN2 | 2 | 100V, 41A, n-channel MOSFETs (DPAK), On Semiconductor: NVD6824NLT4G-VF01 |
+| Q1 | 1 | 65V, 100mA pnp transistor (SOT- 23) On Semiconductor: BC846BLT3G |
+| R1 | 1 | 0.005Ω ±1% sense resistor (2728) |
+| R2 | 1 | 10Ω ±1% resistor (1206) |
+| R4 | 1 | 100Ω ±5% resistor (0603) |
+| R5, R17, R21 | 3 | 0Ω ±1% resistor (0603) |
+| R6, R7 | 2 | 10kΩ ±5% resistor (0603) |
+| R8, R9 | 2 | 10kΩ ±1% resistor (0603) |
+| R10 | 1 | 162kΩ ±1% resistor (0603) |
+| R11 | 1 | 175kΩ ±1% resistor (0603) |
+| R12-R14, R20 | 4 | 100kΩ ±1% resistor (0603) |
+| R16 | 1 | 40kΩ ±5% resistor (0603) |
+| R18 | 1 | 0Ω ±5% resistor (0603) |
+| R19 | 1 | 1kΩ ±5% resistor (0603) |
+| R22 | 1 | 0.5Ω ±1% resistor (0603) |
+| U1 | 1 | MAX16141AAAF/VY+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX16141A EVALUATION KIT |
 
 │
 
@@ -241,9 +241,9 @@ Figure 5. MAX16141A EV Kit PCB Layout-Silk Bottom Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

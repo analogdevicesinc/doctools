@@ -7,14 +7,14 @@ During startup, the EV kit monitors the voltage difference between a power suppl
 
 The OVP and UVP thresholds are adjustable and can be disabled. The UVP threshold is set to 8V and the OVP threshold is set to 13.75V. A FAULT signal output is provided for circuit monitoring.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.01µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K or Taiyo Yuden UMK107B103KZ |
-| C2            |     1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K or Taiyo Yuden UMK107BJ104KA |
-| C3            |     1 | 1µF ± 10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105K or Taiyo Yuden EMK212BJ105KG   |
-| C4, C5        |     0 | Not installed, ceramic capacitors (1206)                                                      |
-| JU1           |     1 | 3-pin header                                                                                  |
-| N1, N2        |     2 | 30V, 75A, N-channel MOSFETs (D2-PAK) Fairchild FDB7045L                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K or Taiyo Yuden UMK107B103KZ |
+| C2 | 1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K or Taiyo Yuden UMK107BJ104KA |
+| C3 | 1 | 1µF ± 10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105K or Taiyo Yuden EMK212BJ105KG |
+| C4, C5 | 0 | Not installed, ceramic capacitors (1206) |
+| JU1 | 1 | 3-pin header |
+| N1, N2 | 2 | 30V, 75A, N-channel MOSFETs (D2-PAK) Fairchild FDB7045L |
 
 <!-- image -->
 
@@ -33,25 +33,25 @@ The OVP and UVP thresholds are adjustable and can be disabled. The UVP threshold
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX8535EVKIT | 0 ° C to +70 ° C | 8 µMAX       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8535EVKIT | 0 ° C to +70 ° C | 8 µMAX |
 
 ## Component List
 
-| DESIGNATION                    |   QTY | DESCRIPTION                         |
-|--------------------------------|-------|-------------------------------------|
-| PS_OUT+, PS_OUT-, VBUS+, VBUS- |     4 | Noninsulated banana jack connectors |
-| R1                             |     1 | 10 Ω ± 5% resistor (0805)           |
-| R2                             |     1 | 51k Ω ± 5% resistor (0805)          |
-| R3                             |     1 | 53.6k Ω ± 1% resistor (0805)        |
-| R4, R6                         |     2 | 10k Ω ± 1% resistors (0805)         |
-| R5                             |     1 | 100k Ω ± 1% resistor (0805)         |
-| R7                             |     1 | 24.9k Ω ± 1% resistor (0805)        |
-| TP1                            |     1 | PC test point, red                  |
-| U1                             |     1 | MAX8535EUA (8-pin µMAX)             |
-| None                           |     1 | Shunt (JU1)                         |
-| None                           |     1 | MAX8535 PC board                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| PS_OUT+, PS_OUT-, VBUS+, VBUS- | 4 | Noninsulated banana jack connectors |
+| R1 | 1 | 10 Ω ± 5% resistor (0805) |
+| R2 | 1 | 51k Ω ± 5% resistor (0805) |
+| R3 | 1 | 53.6k Ω ± 1% resistor (0805) |
+| R4, R6 | 2 | 10k Ω ± 1% resistors (0805) |
+| R5 | 1 | 100k Ω ± 1% resistor (0805) |
+| R7 | 1 | 24.9k Ω ± 1% resistor (0805) |
+| TP1 | 1 | PC test point, red |
+| U1 | 1 | MAX8535EUA (8-pin µMAX) |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX8535 PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -61,12 +61,12 @@ The OVP and UVP thresholds are adjustable and can be disabled. The UVP threshold
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Fairchild   | 888-522-5372 | N/A          | www.fairchildsemi.com |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay      | 203-268-6261 | 203-452-5670 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Fairchild | 888-522-5372 | N/A | www.fairchildsemi.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | 203-268-6261 | 203-452-5670 | www.vishay.com |
 
 Note: Please indicate that you are using the MAX8535 when contacting these component suppliers.
 
@@ -104,11 +104,11 @@ The GATE pin on the MAX8535 controller is the output of the internal charge pump
 
 Table 1. Jumper JU1
 
-| SHUNT LOCATION   | TIMER PIN                                 | EV KIT FUNCTION                                               |
-|------------------|-------------------------------------------|---------------------------------------------------------------|
-| 1 and 2          | Connected to ground through R7            | Normal Operation. Charge-pump frequency programmed to 250kHz. |
-| 2 and 3          | Connected to ground                       | Shutdown Mode                                                 |
-| Not Installed    | Floating (connected to the TIMER PC pad*) | Normal Operation. Charge-pump frequency defaults to 500kHz.   |
+| SHUNT LOCATION | TIMER PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1 and 2 | Connected to ground through R7 | Normal Operation. Charge-pump frequency programmed to 250kHz. |
+| 2 and 3 | Connected to ground | Shutdown Mode |
+| Not Installed | Floating (connected to the TIMER PC pad*) | Normal Operation. Charge-pump frequency defaults to 500kHz. |
 
 * User can connect to the TIMER PC pad and supply a logic signal.
 
@@ -166,13 +166,13 @@ The FAULT PC pad is connected to the MAX8535 FAULT pin.  The FAULT pin is  pulle
 
 Figure 1. MAX8535 EV Kit Schematic
 
-| FAULT STATE                | CONDITIONS                                             | MOSFETs   | FAULT OUTPUT   | LATCHING   |
-|----------------------------|--------------------------------------------------------|-----------|----------------|------------|
-| Undervoltage Lockout       | PS_OUT+ < 6.5V (typ)                                   | Off       | VBUS+          | No         |
-| Undervoltage Protection    | PS_OUT+ < 8V                                           | Off       | Low            | No         |
-| Overvoltage Protection     | PS_OUT+ > (VBUS+) + 0.01V and VBUS+ > 13.75V           | Off       | Low            | Yes        |
-| Reverse-Current Protection | PS_OUT+ < (VBUS + ) -0.03V and MOSFETs ON for t > 0.5s | Off       | Low            | Yes        |
-| Overvoltage Lockout        | PS_OUT+ > 14.5V (typ)                                  | Off       | Low            | No         |
+| FAULT STATE | CONDITIONS | MOSFETs | FAULT OUTPUT | LATCHING |
+| - | - | - | - | - |
+| Undervoltage Lockout | PS_OUT+ < 6.5V (typ) | Off | VBUS+ | No |
+| Undervoltage Protection | PS_OUT+ < 8V | Off | Low | No |
+| Overvoltage Protection | PS_OUT+ > (VBUS+) + 0.01V and VBUS+ > 13.75V | Off | Low | Yes |
+| Reverse-Current Protection | PS_OUT+ < (VBUS + ) -0.03V and MOSFETs ON for t > 0.5s | Off | Low | Yes |
+| Overvoltage Lockout | PS_OUT+ > 14.5V (typ) | Off | Low | No |
 
 <!-- image -->
 

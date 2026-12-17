@@ -13,11 +13,11 @@ Note: When  ordering  the  MAX1293XS  EV  kit  the  engineer should request a sa
 
 ## Table 1: EV Kit Options
 
-| EVKIT PART #     | TARGET DEVICE   | PACKAGE TYPE       | COMMENT                                     |
-|------------------|-----------------|--------------------|---------------------------------------------|
-| MAX1293XSEVKIT#  | Not populated   | 8-SOIC narrow-body | Request samples of target device from Maxim |
-| MAX12931BSEVKIT# | MAX12931BASA+   | 8-SOIC narrow-body | 25Mbps IC populated                         |
-| MAX12931BWEVKIT# | MAX12931BAWE+   | 16-SOIC wide-body  | 25Mbps IC populated                         |
+| EVKIT PART # | TARGET DEVICE | PACKAGE TYPE | COMMENT |
+| - | - | - | - |
+| MAX1293XSEVKIT# | Not populated | 8-SOIC narrow-body | Request samples of target device from Maxim |
+| MAX12931BSEVKIT# | MAX12931BASA+ | 8-SOIC narrow-body | 25Mbps IC populated |
+| MAX12931BWEVKIT# | MAX12931BAWE+ | 16-SOIC wide-body | 25Mbps IC populated |
 
 <!-- image -->
 
@@ -70,39 +70,39 @@ MAX12931  family  of two channel digital isolators. Once  installed,  follow  th
 
 ## Table 2. MAX1293XS and MAX1293XW Board Connectors and Shunt Positions
 
-| CONNECTOR   | SHUNT POSITION   | DESCIPTION                                         |
-|-------------|------------------|----------------------------------------------------|
-| J1          | 1                | Test point or input header for V DDA               |
-| J1          | 2                | Test point or input header for I/O; same as J2 SMA |
-| J1          | 3                | Test point or input header for I/O; same as J3 SMA |
-| J1          | 4                | Test point or input header for GNDA                |
-| J2 (SMA)    | n/a              | I/O on side A                                      |
-| J3 (SMA)    | n/a              | I/O on side A                                      |
-| J4          | Open             | Use ampere meter to measure current of side A      |
-| J4          | 1-2*             | Connect power supply to V DDA                      |
-| J5          | Open             | Use ampere meter to measure current of side B      |
-| J5          | 1-2*             | Connect power supply to V DDB                      |
-| J6 (SMA)    | n/a              | I/O on side B                                      |
-| J7 (SMA)    | n/a              | I/O on side B                                      |
-| J8          | 1                | Test point or input header for V DDB               |
-| J8          | 2                | Test point or input header for I/O; same as J6 SMA |
-| J8          | 3                | Test point or input header for I/O; same as J7 SMA |
-| J8          | 4                | Test point or input header for GNDB                |
+| CONNECTOR | SHUNT POSITION | DESCIPTION |
+| - | - | - |
+| J1 | 1 | Test point or input header for V DDA |
+| J1 | 2 | Test point or input header for I/O; same as J2 SMA |
+| J1 | 3 | Test point or input header for I/O; same as J3 SMA |
+| J1 | 4 | Test point or input header for GNDA |
+| J2 (SMA) | n/a | I/O on side A |
+| J3 (SMA) | n/a | I/O on side A |
+| J4 | Open | Use ampere meter to measure current of side A |
+| J4 | 1-2* | Connect power supply to V DDA |
+| J5 | Open | Use ampere meter to measure current of side B |
+| J5 | 1-2* | Connect power supply to V DDB |
+| J6 (SMA) | n/a | I/O on side B |
+| J7 (SMA) | n/a | I/O on side B |
+| J8 | 1 | Test point or input header for V DDB |
+| J8 | 2 | Test point or input header for I/O; same as J6 SMA |
+| J8 | 3 | Test point or input header for I/O; same as J7 SMA |
+| J8 | 4 | Test point or input header for GNDB |
 
 *Default configuration
 
 ## Table 3. MAX1293XS and MAX1293XW Test Points
 
-| TEST POINT   | DESCIPTION                     |
-|--------------|--------------------------------|
-| TP1          | Test point for V DDA           |
-| TP1A         | Test point for SMAconnector J2 |
-| TP1B         | Test point for SMAconnector J6 |
-| TP2, TP3     | Test point for GNDA            |
-| TP2A         | Test point for SMAconnector J3 |
-| TP2B         | Test point for SMAconnector J7 |
-| TP4, TP5     | Test point for GNDB            |
-| TP6          | Test point for V DDB           |
+| TEST POINT | DESCIPTION |
+| - | - |
+| TP1 | Test point for V DDA |
+| TP1A | Test point for SMAconnector J2 |
+| TP1B | Test point for SMAconnector J6 |
+| TP2, TP3 | Test point for GNDA |
+| TP2A | Test point for SMAconnector J3 |
+| TP2B | Test point for SMAconnector J7 |
+| TP4, TP5 | Test point for GNDB |
+| TP6 | Test point for V DDB |
 
 │
 
@@ -151,9 +151,9 @@ See the following links for component information, PCB layout, and schematics.
 
 ## Ordering Information
 
-| PART             | TYPE                               |
-|------------------|------------------------------------|
-| MAX1293XSEVKIT#  | EVKIT for narrow-body SOIC package |
+| PART | TYPE |
+| - | - |
+| MAX1293XSEVKIT# | EVKIT for narrow-body SOIC package |
 | MAX12931BSEVKIT# | EVKIT with installed MAX12931BASA+ |
 | MAX12931BWEVKIT# | EVKIT with installed MAX12931BAWE+ |
 
@@ -167,9 +167,9 @@ The  MAX1293XS  EV  kit  comes  with  U1  unpopulated. Order the device with the
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -179,26 +179,26 @@ Maxim Integrated cannot assume responsibility for use of any circuitry other tha
 
 Evaluates: MAX12930, MAX12931
 
-| TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                | TITLE: Bill of Materials                                                                                                | TITLE: Bill of Materials                                |
-|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------|
-| DATE: 01/12/2016                                        | DATE: 01/12/2016                                        | DATE: 01/12/2016                                        | DATE: 01/12/2016                                        | DATE: 01/12/2016                                        | DATE: 01/12/2016                                        | DATE: 01/12/2016                                                                                                        | DATE: 01/12/2016                                        |
-| DESIGN: max1293xs_evkit_a                               | DESIGN: max1293xs_evkit_a                               | DESIGN: max1293xs_evkit_a                               | DESIGN: max1293xs_evkit_a                               | DESIGN: max1293xs_evkit_a                               | DESIGN: max1293xs_evkit_a                               | DESIGN: max1293xs_evkit_a                                                                                               | DESIGN: max1293xs_evkit_a                               |
-| NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE                                                                 | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE |
-| ITEM                                                    | REF_DES                                                 | DNI/ DNP                                                | QTY MFG PART #                                          | MANUFACTURER                                            | VALUE                                                   | DESCRIPTION                                                                                                             |                                                         |
-|                                                         | 1 C3, C8                                                | -                                                       | 2 ECJ - 2FF1A106Z; CC0805ZKY5V6BB1                      | PANASONIC/YAGEO PHYCOMP                                 | 10UF                                                    | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=+80% - 20%; MODEL=Y5V; TG= - 30 DEGC TO +85 DEGC; T;                |                                                         |
-|                                                         | 2 C4, C5                                                | -                                                       | 2 GRM188R61C104KA01; EMK107BJ104KAH                     | MURATA/TAIYO YUDEN                                      | 0.1UF                                                   | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X5R;                   |                                                         |
-|                                                         | 3 J1, J8                                                | -                                                       | 2 PEC04SAAN                                             | SULLINS ELECTRONICS CORP.                               | PEC04SAAN                                               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                               |                                                         |
-|                                                         | 4 J2, J3, J6, J7                                        | -                                                       | 4 142 - 0701 - 851                                      | JOHNSON COMPONENTS                                      | 142 - 0701 - 851                                        | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                             |                                                         |
-|                                                         | 5 J4, J5                                                | -                                                       | 2 PCC02SAAN                                             | SULLINS                                                 | PCC02SAAN                                               | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125 DEGC                               |                                                         |
-|                                                         | 6 SU1, SU2                                              | -                                                       | 2 STC02SYAN                                             | SULLINS ELECTRONICS CORP.                               | STC02SYAN                                               | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |                                                         |
-|                                                         | 7 TP1, TP6                                              | -                                                       | 2                                                       | 5010 KEYSTONE                                           | N/A                                                     | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                      |                                                         |
-|                                                         | 8 TP1A, TP1B, TP2A, TP2B                                | -                                                       | 4                                                       | 5009 KEYSTONE                                           | N/A                                                     | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |                                                         |
-|                                                         | 9 TP2 - TP5                                             | -                                                       | 4                                                       | 5011 KEYSTONE                                           | N/A                                                     | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |                                                         |
-| 10                                                      | MTH1 - MTH4                                             | DNI                                                     | 4 EVKIT_STANDOFF_4 - 40_3/8                             | ?                                                       | EVKIT_STANDOF F_4 - 40_3/8                              | KIT; ASSY - STANDOFF 3/8IN; 1PC. STANDOFF/FEM/HEX/4 - 40IN/(3/8IN)/NYLON; 1PC. SCREW/SLOT/PAN/4 - 40IN/(3/8IN)/NYLON    |                                                         |
-| 11                                                      | C1, C2, C6, C7                                          | DNP                                                     | 0 GRM2195C1H103JA01                                     | MURATA                                                  | 0.01UF                                                  | CAPACITOR; SMT; 0805; CERAMIC; 0.01uF; 50V; 5%; COG; - 55degC to + 125degC; 0?30ppm/?C from - 55degC to +125degC        |                                                         |
-|                                                         | 12 R1 - R4                                              | DNP                                                     | 0 ERJ - P06J472V                                        | PANASONIC                                               | 4.7K                                                    | RESISTOR; 0805; 4.7K OHM; 5%; 200PPM; 0.25W; THICK FILM                                                                 |                                                         |
-|                                                         | 13 PCB                                                  | -                                                       | 1 MAX1293XS                                             | MAXIM                                                   | PCB                                                     | PCB Board:MAX1293XS EVALUATION KIT                                                                                      |                                                         |
-| TOTAL 29                                                | TOTAL 29                                                | TOTAL 29                                                | TOTAL 29                                                | TOTAL 29                                                | TOTAL 29                                                | TOTAL 29                                                                                                                | TOTAL 29                                                |
+| TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials | TITLE: Bill of Materials |
+| - | - | - | - | - | - | - | - |
+| DATE: 01/12/2016 | DATE: 01/12/2016 | DATE: 01/12/2016 | DATE: 01/12/2016 | DATE: 01/12/2016 | DATE: 01/12/2016 | DATE: 01/12/2016 | DATE: 01/12/2016 |
+| DESIGN: max1293xs_evkit_a | DESIGN: max1293xs_evkit_a | DESIGN: max1293xs_evkit_a | DESIGN: max1293xs_evkit_a | DESIGN: max1293xs_evkit_a | DESIGN: max1293xs_evkit_a | DESIGN: max1293xs_evkit_a | DESIGN: max1293xs_evkit_a |
+| NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE | NOTE: DNI -- > DO NOT INSTALL ; DNP -- > DO NOT PROCURE |
+| ITEM | REF_DES | DNI/ DNP | QTY MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |  |
+|  | 1 C3, C8 | - | 2 ECJ - 2FF1A106Z; CC0805ZKY5V6BB1 | PANASONIC/YAGEO PHYCOMP | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=+80% - 20%; MODEL=Y5V; TG= - 30 DEGC TO +85 DEGC; T; |  |
+|  | 2 C4, C5 | - | 2 GRM188R61C104KA01; EMK107BJ104KAH | MURATA/TAIYO YUDEN | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X5R; |  |
+|  | 3 J1, J8 | - | 2 PEC04SAAN | SULLINS ELECTRONICS CORP. | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |  |
+|  | 4 J2, J3, J6, J7 | - | 4 142 - 0701 - 851 | JOHNSON COMPONENTS | 142 - 0701 - 851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |  |
+|  | 5 J4, J5 | - | 2 PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125 DEGC |  |
+|  | 6 SU1, SU2 | - | 2 STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |  |
+|  | 7 TP1, TP6 | - | 2 | 5010 KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |  |
+|  | 8 TP1A, TP1B, TP2A, TP2B | - | 4 | 5009 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+|  | 9 TP2 - TP5 | - | 4 | 5011 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 10 | MTH1 - MTH4 | DNI | 4 EVKIT_STANDOFF_4 - 40_3/8 | ? | EVKIT_STANDOF F_4 - 40_3/8 | KIT; ASSY - STANDOFF 3/8IN; 1PC. STANDOFF/FEM/HEX/4 - 40IN/(3/8IN)/NYLON; 1PC. SCREW/SLOT/PAN/4 - 40IN/(3/8IN)/NYLON |  |
+| 11 | C1, C2, C6, C7 | DNP | 0 GRM2195C1H103JA01 | MURATA | 0.01UF | CAPACITOR; SMT; 0805; CERAMIC; 0.01uF; 50V; 5%; COG; - 55degC to + 125degC; 0?30ppm/?C from - 55degC to +125degC |  |
+|  | 12 R1 - R4 | DNP | 0 ERJ - P06J472V | PANASONIC | 4.7K | RESISTOR; 0805; 4.7K OHM; 5%; 200PPM; 0.25W; THICK FILM |  |
+|  | 13 PCB | - | 1 MAX1293XS | MAXIM | PCB | PCB Board:MAX1293XS EVALUATION KIT |  |
+| TOTAL 29 | TOTAL 29 | TOTAL 29 | TOTAL 29 | TOTAL 29 | TOTAL 29 | TOTAL 29 | TOTAL 29 |
 
 <!-- image -->
 
@@ -242,22 +242,22 @@ max1293 bw \_evkit\_a
 
 NOTE: DNI --&gt; DO NOT INSTALL ; DNP --&gt; DO NOT PROCURE
 
-| ITEM REF_DES             | DNI/D NP   | QTY MFG PART #                      | MANUFACTU RER             | VALUE                      | DESCRIPTION                                                                                                             |
-|--------------------------|------------|-------------------------------------|---------------------------|----------------------------|-------------------------------------------------------------------------------------------------------------------------|
-| 1 C3, C8                 | -          | 2 ECJ - 2FF1A106Z; CC0805ZKY5V6BB1  | PANASONIC/Y AGEO PHYCOMP  | 10UF                       | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=+80% - 20%; MODEL=Y5V; TG= - 30 DEGC TO +85 DEGC; T;                |
-| 2 C4, C5                 | -          | 2 GRM188R61C104KA01; EMK107BJ104KAH | MURATA/TAIY O YUDEN       | 0.1UF                      | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X5R;                   |
-| 3 J1, J8                 | -          | 2 PEC04SAAN                         | SULLINS ELECTRONICS CORP. | PEC04SAAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS                                                               |
-| 4 J2, J3, J6, J7         | -          | 4 142 - 0701 - 851                  | JOHNSON COMPONENTS        | 142 - 0701 - 851           | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                             |
-| 5 J4, J5                 | -          | 2 PCC02SAAN                         | SULLINS                   | PCC02SAAN                  | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125 DEGC                               |
-| 6 SU1, SU2               | -          | 2 STC02SYAN                         | SULLINS ELECTRONICS CORP. | STC02SYAN                  | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
-| 7 TP1, TP6               | -          | 2                                   | 5010 KEYSTONE             | N/A                        | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                      |
-| 8 TP1A, TP1B, TP2A, TP2B | -          | 4                                   | 5009 KEYSTONE             | N/A                        | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 9 TP2 - TP5              | -          | 4                                   | 5011 KEYSTONE             | N/A                        | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 10 MTH1 - MTH4           | DNI        | 4 EVKIT_STANDOFF_4 - 40_3/8         | ?                         | EVKIT_STAND OFF_4 - 40_3/8 | KIT; ASSY - STANDOFF 3/8IN; 1PC. STANDOFF/FEM/HEX/4 - 40IN/(3/8IN)/NYLON; 1PC. SCREW/SLOT/PAN/4 - 40IN/(3/8IN)/NYLON    |
-| 11 C1, C2, C6, C7        | DNP        | 0 GRM2195C1H103JA01                 | MURATA                    | 0.01UF                     | CAPACITOR; SMT; 0805; CERAMIC; 0.01uF; 50V; 5%; COG; - 55degC to + 125degC; 0?30ppm/?C from - 55degC to +125degC        |
-| 12 R1 - R4               | DNP        | 0 ERJ - P06J472V                    | PANASONIC                 | 4.7K                       | RESISTOR; 0805; 4.7K OHM; 5%; 200PPM; 0.25W; THICK FILM                                                                 |
-| 13 PCB                   | -          | 1 MAX1293X BW                       | MAXIM                     | PCB                        | PCB Board:MAX1293 BW EVALUATION KIT                                                                                     |
-| TOTAL                    |            | 29                                  |                           |                            |                                                                                                                         |
+| ITEM REF_DES | DNI/D NP | QTY MFG PART # | MANUFACTU RER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| 1 C3, C8 | - | 2 ECJ - 2FF1A106Z; CC0805ZKY5V6BB1 | PANASONIC/Y AGEO PHYCOMP | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=+80% - 20%; MODEL=Y5V; TG= - 30 DEGC TO +85 DEGC; T; |
+| 2 C4, C5 | - | 2 GRM188R61C104KA01; EMK107BJ104KAH | MURATA/TAIY O YUDEN | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; MODEL=; TG= - 55 DEGC TO +125 DEGC; TC=X5R; |
+| 3 J1, J8 | - | 2 PEC04SAAN | SULLINS ELECTRONICS CORP. | PEC04SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 4PINS |
+| 4 J2, J3, J6, J7 | - | 4 142 - 0701 - 851 | JOHNSON COMPONENTS | 142 - 0701 - 851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 5 J4, J5 | - | 2 PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; - 65 DEGC TO +125 DEGC |
+| 6 SU1, SU2 | - | 2 STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |
+| 7 TP1, TP6 | - | 2 | 5010 KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |
+| 8 TP1A, TP1B, TP2A, TP2B | - | 4 | 5009 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 9 TP2 - TP5 | - | 4 | 5011 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 10 MTH1 - MTH4 | DNI | 4 EVKIT_STANDOFF_4 - 40_3/8 | ? | EVKIT_STAND OFF_4 - 40_3/8 | KIT; ASSY - STANDOFF 3/8IN; 1PC. STANDOFF/FEM/HEX/4 - 40IN/(3/8IN)/NYLON; 1PC. SCREW/SLOT/PAN/4 - 40IN/(3/8IN)/NYLON |
+| 11 C1, C2, C6, C7 | DNP | 0 GRM2195C1H103JA01 | MURATA | 0.01UF | CAPACITOR; SMT; 0805; CERAMIC; 0.01uF; 50V; 5%; COG; - 55degC to + 125degC; 0?30ppm/?C from - 55degC to +125degC |
+| 12 R1 - R4 | DNP | 0 ERJ - P06J472V | PANASONIC | 4.7K | RESISTOR; 0805; 4.7K OHM; 5%; 200PPM; 0.25W; THICK FILM |
+| 13 PCB | - | 1 MAX1293X BW | MAXIM | PCB | PCB Board:MAX1293 BW EVALUATION KIT |
+| TOTAL |  | 29 |  |  |  |
 
 <!-- image -->
 

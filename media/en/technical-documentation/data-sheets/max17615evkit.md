@@ -75,10 +75,10 @@ The EN pin is internally pulled to 1.6V to have an always ON option when it is l
 
 ## Table 1. EN (JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION             | MAX17615 STATUS   |
-|----------|------------------|-------------------------|-------------------|
-| JU5      | Open*            | EN pin floating         | ON                |
-| JU5      | 1-2              | EN pin connected to GND | OFF               |
+| JUMPER | SHUNT POSITION | DESCRIPTION | MAX17615 STATUS |
+| - | - | - | - |
+| JU5 | Open* | EN pin floating | ON |
+| JU5 | 1-2 | EN pin connected to GND | OFF |
 
 *Default Position
 
@@ -118,12 +118,12 @@ Use the following equation to calculate the SETI resistance for a desired curren
 
 ## Table 2. Current-Limit Threshold (JU1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION              |
-|----------|------------------|--------------------------|
-| JU1      | 1-2              | Current limit 10mA       |
-| JU1      | 3-4              | Current limit 100mA      |
-| JU1      | 5-6*             | Current limit 250mA      |
-| JU1      | 7-8              | Current limit adjustable |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Current limit 10mA |
+| JU1 | 3-4 | Current limit 100mA |
+| JU1 | 5-6* | Current limit 250mA |
+| JU1 | 7-8 | Current limit adjustable |
 
 ## Current-Limit Type Select
 
@@ -131,11 +131,11 @@ The EV kit features jumper JU4 to select different current limit responses. See 
 
 ## Table 3. Current-Limit Type Select (JU4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION   |
-|----------|------------------|---------------|
-| JU4      | 1-2              | Latch-off     |
-| JU4      | 2-3              | Continuous    |
-| JU4      | Open*            | Autoretry     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | 1-2 | Latch-off |
+| JU4 | 2-3 | Continuous |
+| JU4 | Open* | Autoretry |
 
 ## Output Load Capacitor
 
@@ -143,10 +143,10 @@ Use JU2 to connect the OUT pins to OUT test point (TP8). Use jumper JU3 to conne
 
 ## Table 4. Output Load Capacitor (JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION             |
-|----------|------------------|-------------------------|
-| JU3      | Installed        | OUT connected to C4     |
-| JU3      | Not installed*   | OUT not connected to C4 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | Installed | OUT connected to C4 |
+| JU3 | Not installed* | OUT not connected to C4 |
 
 ## MAX17615 Evaluation Kit
 
@@ -182,22 +182,22 @@ Use JU2 to connect the OUT pins to OUT test point (TP8). Use jumper JU3 to conne
 
 ## Component Suppliers
 
-| SUPPLIER                                  | WEBSITE             |
-|-------------------------------------------|---------------------|
-| Bourns Inc.                               | www.bourns.com      |
-| FCI Electronics Interconnection Solutions | www.fciconnect.com  |
-| KEMET Corporation                         | www.kemet.com       |
-| Murata Americas                           | www.murata.com      |
-| Panasonic Corp.                           | www.panasonic.com   |
-| ON Semiconductor                          | www.onsemi.com      |
-| Diode Incorporated                        | www.diodes.com      |
-| Littlefuse                                | www.littelfuse.com  |
-| SullinsCorp Connector Solutions           | www.sullinscorp.com |
-| Keystone Electronics Corp                 | www.keyelco.com     |
-| Molex Electronic Solutions                | www.molex.com       |
-| Nichicon Corporation                      | www.nichicon.co.jp  |
-| Degson                                    | www.degson.com      |
-| Kingbright Electronic Co                  | www.kingbright.com  |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Bourns Inc. | www.bourns.com |
+| FCI Electronics Interconnection Solutions | www.fciconnect.com |
+| KEMET Corporation | www.kemet.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| ON Semiconductor | www.onsemi.com |
+| Diode Incorporated | www.diodes.com |
+| Littlefuse | www.littelfuse.com |
+| SullinsCorp Connector Solutions | www.sullinscorp.com |
+| Keystone Electronics Corp | www.keyelco.com |
+| Molex Electronic Solutions | www.molex.com |
+| Nichicon Corporation | www.nichicon.co.jp |
+| Degson | www.degson.com |
+| Kingbright Electronic Co | www.kingbright.com |
 
 Note:
 
@@ -205,8 +205,8 @@ Indicate that you are using the MAX17615 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17615EVKIT# | EV Kit |
 
 #Denotes RoHS-compliant.
@@ -219,39 +219,39 @@ Indicate that you are using the MAX17615 when contacting these component supplie
 
 ## MAX17615 EV Kit Bill of Materials
 
-| PART REFERENCE       |   QTY | DESCRIPTION                                        | MANUFACTURER PART NUMBER                       |
-|----------------------|-------|----------------------------------------------------|------------------------------------------------|
-| C1                   |     1 | 1µF 10%, 50V X5R ceramic capacitors (0603)         | Murata GRM188R61H105KAAL                       |
-| C2                   |     1 | 0.47µF 10%, 100V X7R ceramic capacitors (0805)     | Murata GRM21BR72A474KA73                       |
-| C3                   |     1 | 4.7µF 10%, 100V X7R ceramic capacitors (1210)      | Kemet C1210C475K1R2C, Murata GRM32ER72A475KE14 |
-| C4                   |     1 | 330µF 20%, 63V aluminium (10mm)                    | Nichicon UHW1J331MPD1TD                        |
-| D1                   |     1 | TVS Diode, 600W (SMB)                              | Bourns SMBJ40CA                                |
-| D2                   |     1 | Power Schottky Diode, 60V, 1A (SMA)                | Diodes Incorporated B160-13-F                  |
-| D3                   |     1 | Power Schottky Diode, 100V, 3A (SMC)               | ON Semiconductor NRVBS3100T3G                  |
-| D4                   |     1 | TVS Diode, 1500W (SMC)                             | Littlefuse 1.5SMC30A                           |
-| J1                   |     1 | USB B connector                                    | FCI Connect 61729-0010BLF                      |
-| J2, J3               |     2 | 2-Pin Green PC Terminal Block                      | Degson Electronics DG128-5.0-02P-14            |
-| JU1                  |     1 | 2x4 Dual-Row Header, 0.1in centers, cut to fit     | Sullins Connector PBC04DAAN                    |
-| JU2, JU3             |     2 | 2-Pin Single-Row Header, 0.1in centers, cut to fit | Molex Connector 22-28-4023                     |
-| JU4                  |     1 | 3-Pin Single-Row Header, 0.1in centers, cut to fit | Sullins Connector PEC03SAAN                    |
-| JU5                  |     1 | 2-Pin Single-Row Header, 0.1in centers, cut to fit | Sullins Connector PEC02SAAN                    |
-| LED1                 |     1 | Green LED (1206)                                   | Kingbright APT3216SGC                          |
-| R1                   |     1 | 1k ohm 1% resistors (0603)                         | -                                              |
-| R2, R3               |     2 | 499k ohm 1% resistors (0402)                       | -                                              |
-| R4                   |     1 | 150k ohm 1% resistor (0402)                        | -                                              |
-| R5, R13              |     2 | 5k ohm 0.1% resistors (0402)                       | -                                              |
-| R6                   |     1 | 30k ohm 1% resistors (0402)                        | -                                              |
-| R7                   |     1 | 3k ohm 1% resistors (0402)                         | -                                              |
-| R8, R15              |     2 | 1.2k ohm 1% resistors (0402)                       | -                                              |
-| R9, R11              |     2 | 2.2M ohm 5% resistors (0402)                       | -                                              |
-| R10                  |     1 | 1.3M ohm 1% resistors (0402)                       | -                                              |
-| R12                  |     1 | 86.6k ohm 1% resistors (0402)                      | -                                              |
-| R14                  |     1 | 20k ohm 1% resistors (0402)                        | -                                              |
-| R16                  |     1 | 25k ohm Trimmer Potentiometers                     | Bourns 3296Y-1-253LF                           |
-| TP1, TP9, TP11- TP13 |     5 | White Test Point                                   | Keystone Electronics Corp 5002                 |
-| TP2, TP4, TP5, TP7   |     4 | Black Test Point                                   | Keystone Electronics Corp 5001                 |
-| TP3, TP6, TP8        |     3 | Red Test Point                                     | Keystone Electronics Corp 5000                 |
-| TP10                 |     1 | Green Test Point                                   | Keystone Electronics Corp 5116                 |
+| PART REFERENCE | QTY | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - |
+| C1 | 1 | 1µF 10%, 50V X5R ceramic capacitors (0603) | Murata GRM188R61H105KAAL |
+| C2 | 1 | 0.47µF 10%, 100V X7R ceramic capacitors (0805) | Murata GRM21BR72A474KA73 |
+| C3 | 1 | 4.7µF 10%, 100V X7R ceramic capacitors (1210) | Kemet C1210C475K1R2C, Murata GRM32ER72A475KE14 |
+| C4 | 1 | 330µF 20%, 63V aluminium (10mm) | Nichicon UHW1J331MPD1TD |
+| D1 | 1 | TVS Diode, 600W (SMB) | Bourns SMBJ40CA |
+| D2 | 1 | Power Schottky Diode, 60V, 1A (SMA) | Diodes Incorporated B160-13-F |
+| D3 | 1 | Power Schottky Diode, 100V, 3A (SMC) | ON Semiconductor NRVBS3100T3G |
+| D4 | 1 | TVS Diode, 1500W (SMC) | Littlefuse 1.5SMC30A |
+| J1 | 1 | USB B connector | FCI Connect 61729-0010BLF |
+| J2, J3 | 2 | 2-Pin Green PC Terminal Block | Degson Electronics DG128-5.0-02P-14 |
+| JU1 | 1 | 2x4 Dual-Row Header, 0.1in centers, cut to fit | Sullins Connector PBC04DAAN |
+| JU2, JU3 | 2 | 2-Pin Single-Row Header, 0.1in centers, cut to fit | Molex Connector 22-28-4023 |
+| JU4 | 1 | 3-Pin Single-Row Header, 0.1in centers, cut to fit | Sullins Connector PEC03SAAN |
+| JU5 | 1 | 2-Pin Single-Row Header, 0.1in centers, cut to fit | Sullins Connector PEC02SAAN |
+| LED1 | 1 | Green LED (1206) | Kingbright APT3216SGC |
+| R1 | 1 | 1k ohm 1% resistors (0603) | - |
+| R2, R3 | 2 | 499k ohm 1% resistors (0402) | - |
+| R4 | 1 | 150k ohm 1% resistor (0402) | - |
+| R5, R13 | 2 | 5k ohm 0.1% resistors (0402) | - |
+| R6 | 1 | 30k ohm 1% resistors (0402) | - |
+| R7 | 1 | 3k ohm 1% resistors (0402) | - |
+| R8, R15 | 2 | 1.2k ohm 1% resistors (0402) | - |
+| R9, R11 | 2 | 2.2M ohm 5% resistors (0402) | - |
+| R10 | 1 | 1.3M ohm 1% resistors (0402) | - |
+| R12 | 1 | 86.6k ohm 1% resistors (0402) | - |
+| R14 | 1 | 20k ohm 1% resistors (0402) | - |
+| R16 | 1 | 25k ohm Trimmer Potentiometers | Bourns 3296Y-1-253LF |
+| TP1, TP9, TP11- TP13 | 5 | White Test Point | Keystone Electronics Corp 5002 |
+| TP2, TP4, TP5, TP7 | 4 | Black Test Point | Keystone Electronics Corp 5001 |
+| TP3, TP6, TP8 | 3 | Red Test Point | Keystone Electronics Corp 5000 |
+| TP10 | 1 | Green Test Point | Keystone Electronics Corp 5116 |
 
 ## MAX17615 Evaluation Kit
 
@@ -259,12 +259,12 @@ Indicate that you are using the MAX17615 when contacting these component supplie
 
 ## MAX17615 Evaluation Kit
 
-| U1    |   1 | 4.25V to 60V, 250mA, Current-Limiter with OV, UV and Reverse Protection (10-pin TDFN, 3mmx3mm)   | MAX17615ATB+                                             |
-|-------|-----|--------------------------------------------------------------------------------------------------|----------------------------------------------------------|
-| C6    |   0 | Not Installed; 4.7µF 20%, 80V aluminium                                                          | Panasonic EEE-FK1K4R7P, Cornell Dubilier AFK475M80D16T-F |
-| D5    |   0 | Not installed; Power Schottky Diode, 60V, 5A (SMC)                                               | Diodes Incorporated B540CQ-13-F                          |
-| D6-D8 |   0 | Power Schottky Diode, 50V, 1A (SMA)                                                              | ON Semiconductor MURA105T3G                              |
-| PCB   |   1 | PCB: MAX17615 Evaluation Kit                                                                     | -                                                        |
+| U1 | 1 | 4.25V to 60V, 250mA, Current-Limiter with OV, UV and Reverse Protection (10-pin TDFN, 3mmx3mm) | MAX17615ATB+ |
+| - | - | - | - |
+| C6 | 0 | Not Installed; 4.7µF 20%, 80V aluminium | Panasonic EEE-FK1K4R7P, Cornell Dubilier AFK475M80D16T-F |
+| D5 | 0 | Not installed; Power Schottky Diode, 60V, 5A (SMC) | Diodes Incorporated B540CQ-13-F |
+| D6-D8 | 0 | Power Schottky Diode, 50V, 1A (SMA) | ON Semiconductor MURA105T3G |
+| PCB | 1 | PCB: MAX17615 Evaluation Kit | - |
 
 ## Evaluates: MAX17615 4.25V to 60V, 250mA Current Limiter with Overvoltage, Undervoltage, and Reverse Protection
 
@@ -294,9 +294,9 @@ MAX17615 EV Kit PCB Layout -Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/22 | Initial release | - |
 
 <!-- image -->
 

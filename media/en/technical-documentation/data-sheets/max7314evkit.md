@@ -7,13 +7,13 @@ The MAX7314 EV kit also demonstrates the BLINK feature  and  includes  a  config
 
 The MAX7314 EV kit provides PCB pads for the MAX7314 2-wire serial interface signals. A Windows 2000/XP/Vista ® -compatible software is provided to access the MAX7314 IC. The MAX7314 EV kit can also be directly interfaced to a user-provided 2-wire system.
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                                          |
-|-------------------|-------|------------------------------------------------------------------------------------------------------|
-| C1, C12, C14,     |     3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K KEMET C0805C106K4PACTU            |
-| C2, C3            |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J                 |
-| C4                |     1 | 0.033µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K Taiyo Yuden EMK107BJ333KA (X5R) |
-| C5-C10 , C17, C18 |     8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K               |
-| C11, C13          |     2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X5R1C105K                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14, | 3 | 10µF ±10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K KEMET C0805C106K4PACTU |
+| C2, C3 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J |
+| C4 | 1 | 0.033µF ±10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K Taiyo Yuden EMK107BJ333KA (X5R) |
+| C5-C10 , C17, C18 | 8 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
+| C11, C13 | 2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K TDK C1608X5R1C105K |
 
 Windows Vista is a registered trademark of Microsoft Corp.
 
@@ -33,80 +33,80 @@ Windows Vista is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE    |
-|---------------|---------|
+| PART | TYPE |
+| - | - |
 | MAX7314EVKIT+ | EV Kit* |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                       |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C15, C16      |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J                              |
-| C19           |     1 | 47µF, 10V, low-ESR POSCAP (C) SANYO 10TPB47MC                                                                     |
-| C20           |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105KA AVX 06036D105KA Taiyo Yuden JMK107BJ105KA      |
-| C21           |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J475KA AVX 08056D475KA or Taiyo Yuden JMK212BJ475KG |
-| C22, C24      |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J |
+| C19 | 1 | 47µF, 10V, low-ESR POSCAP (C) SANYO 10TPB47MC |
+| C20 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105KA AVX 06036D105KA Taiyo Yuden JMK107BJ105KA |
+| C21 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J475KA AVX 08056D475KA or Taiyo Yuden JMK212BJ475KG |
+| C22, C24 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
 
 ## MAX7314 Evaluation Kit
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                           |
-|--------------------------|-------|---------------------------------------------------------------------------------------|
-| C23                      |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M TDK C1608X5R0J106M |
-| D1-D4                    |     4 | RGB LEDs (2.8mm x 3.2mm)                                                              |
-| D5-D8                    |     4 | White LEDs (PLCC-2)                                                                   |
-| D9                       |     1 | Green LED (0603)                                                                      |
-| FB1                      |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                                  |
-| H1                       |     0 | Not installed, 2 x 5-pin JTAG header                                                  |
-| JU1, JU3, JU8, JU9, JU10 |     0 | Not installed, 3-pin headers                                                          |
-| JU2                      |     1 | 5-pin header, 0.100in center                                                          |
-| JU4, JU5                 |     2 | 2-pin headers, 0.100in centers                                                        |
-| JU6, JU7                 |     0 | Not installed, 2-pin headers                                                          |
-| JU11                     |     1 | 3-pin header, 0.100in center                                                          |
-| P1                       |     1 | USB series B right-angle PC mount receptacle                                          |
-| R1, R2                   |     2 | 27 Ω ±5% resistors (0603)                                                             |
-| R3, R35, R36, R37        |     4 | 1.5k Ω ±5% resistors (0603)                                                           |
-| R4                       |     1 | 470 Ω ±5% resistor (0603)                                                             |
-| R5                       |     1 | 2.2k Ω ±5% resistor (0603)                                                            |
-| R6, R34                  |     2 | 10k Ω ±5% resistors (0603)                                                            |
-| R7                       |     1 | 169k Ω ±1% resistor (0603)                                                            |
-| R8                       |     1 | 100k Ω ±1% resistor (0603)                                                            |
-| R9-R13                   |     0 | Not installed, resistors shorted by PCB trace (0402)                                  |
-| R14                      |     1 | 220 Ω ±5% resistor (0603)                                                             |
-| R15-R18                  |     4 | 56 Ω ±5% resistors (0603)                                                             |
-| R19, R22, R25, R28       |     4 | 68 Ω ±5% resistors (0603)                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C23 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J106M TDK C1608X5R0J106M |
+| D1-D4 | 4 | RGB LEDs (2.8mm x 3.2mm) |
+| D5-D8 | 4 | White LEDs (PLCC-2) |
+| D9 | 1 | Green LED (0603) |
+| FB1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| H1 | 0 | Not installed, 2 x 5-pin JTAG header |
+| JU1, JU3, JU8, JU9, JU10 | 0 | Not installed, 3-pin headers |
+| JU2 | 1 | 5-pin header, 0.100in center |
+| JU4, JU5 | 2 | 2-pin headers, 0.100in centers |
+| JU6, JU7 | 0 | Not installed, 2-pin headers |
+| JU11 | 1 | 3-pin header, 0.100in center |
+| P1 | 1 | USB series B right-angle PC mount receptacle |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3, R35, R36, R37 | 4 | 1.5k Ω ±5% resistors (0603) |
+| R4 | 1 | 470 Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6, R34 | 2 | 10k Ω ±5% resistors (0603) |
+| R7 | 1 | 169k Ω ±1% resistor (0603) |
+| R8 | 1 | 100k Ω ±1% resistor (0603) |
+| R9-R13 | 0 | Not installed, resistors shorted by PCB trace (0402) |
+| R14 | 1 | 220 Ω ±5% resistor (0603) |
+| R15-R18 | 4 | 56 Ω ±5% resistors (0603) |
+| R19, R22, R25, R28 | 4 | 68 Ω ±5% resistors (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                      |
-|--------------------|-------|--------------------------------------------------------------------------------------------------|
-| R20, R23, R26, R29 |     4 | 120 Ω ±5% resistors (0603)                                                                       |
-| R21, R24, R27, R30 |     4 | 130 Ω ±5% resistors (0603)                                                                       |
-| R31, R32           |     2 | 165k Ω ±1% resistors (0603)                                                                      |
-| R33                |     1 | 82.5k Ω ±1% resistor (0603)                                                                      |
-| SW1                |     1 | SPST momentary-contact switch                                                                    |
-| TP12-TP15          |     4 | Multipurpose test points                                                                         |
-| U1                 |     1 | 18-port GPIO with LED intensity control (24 QSOP) Maxim MAX7314AEG+                              |
-| U2, U3             |     2 | TinyLogic HS inverters with Schmitt trigger inputs (5 SC70) Fairchild NC7S14P5X (Top Mark: S14 ) |
-| U4                 |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                                                 |
-| U5                 |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+                                                       |
-| U6                 |     1 | Adjustable-output LDO regulator (5 SC70) Maxim MAX8512EXK+                                       |
-| U7                 |     1 | UART-to-USB converter (32 TQFP) FTDI FT232BL                                                     |
-| U8                 |     1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7                                          |
-| Y1                 |     1 | 16MHz crystal                                                                                    |
-| Y2                 |     1 | 6MHz crystal                                                                                     |
-| -                  |     3 | Shunts                                                                                           |
-| -                  |     1 | PCB: MAX7314 Evaluation Kit+                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R20, R23, R26, R29 | 4 | 120 Ω ±5% resistors (0603) |
+| R21, R24, R27, R30 | 4 | 130 Ω ±5% resistors (0603) |
+| R31, R32 | 2 | 165k Ω ±1% resistors (0603) |
+| R33 | 1 | 82.5k Ω ±1% resistor (0603) |
+| SW1 | 1 | SPST momentary-contact switch |
+| TP12-TP15 | 4 | Multipurpose test points |
+| U1 | 1 | 18-port GPIO with LED intensity control (24 QSOP) Maxim MAX7314AEG+ |
+| U2, U3 | 2 | TinyLogic HS inverters with Schmitt trigger inputs (5 SC70) Fairchild NC7S14P5X (Top Mark: S14 ) |
+| U4 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U5 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U6 | 1 | Adjustable-output LDO regulator (5 SC70) Maxim MAX8512EXK+ |
+| U7 | 1 | UART-to-USB converter (32 TQFP) FTDI FT232BL |
+| U8 | 1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7 |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX7314 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corp.                              | 843-946-0238 | www.avxcorp.com             |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| SANYO Electric Co., Ltd.               | 619-661-6835 | www.sanyodevice.com         |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyodevice.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX7314 when contacting these component suppliers.
 
@@ -163,10 +163,10 @@ The MAX7314 EV kit provides jumper JU1 to select the source for the V+ rail of t
 
 ## Table 1. JU1 Configuration
 
-| SHUNT POSITION   | MAX7314 V+ PIN                                                                     | EV KIT 3.3V SUPPLY SOURCE   |
-|------------------|------------------------------------------------------------------------------------|-----------------------------|
-| 1-2*             | Connected to 3.3V                                                                  | Interface circuit           |
-| 2-3              | Connected to the VDD pad (cut the trace between pins 1-2 before shorting pins 2-3) | External supply             |
+| SHUNT POSITION | MAX7314 V+ PIN | EV KIT 3.3V SUPPLY SOURCE |
+| - | - | - |
+| 1-2* | Connected to 3.3V | Interface circuit |
+| 2-3 | Connected to the VDD pad (cut the trace between pins 1-2 before shorting pins 2-3) | External supply |
 
 ## MAX7314 2-Wire Serial Address
 
@@ -174,13 +174,13 @@ The MAX7314 EV kit provides a jumper (JU2) for configuring the 2-wire serial add
 
 ## Table 2. JU2 Configuration
 
-| SHUNT POSITION   | MAX7314 AD0 PIN      | MAX7314 2-WIRE ADDRESS   |
-|------------------|----------------------|--------------------------|
-| 1-3*             | Connected to GND     | 0x40                     |
-| 1-2              | Connected to V+      | 0x48                     |
-| 1-4              | Connected to SCL     | 0xC0                     |
-| 1-5              | Connected to SDA     | 0xC8                     |
-| Not installed    | Connected to AD0 pad | Externally set           |
+| SHUNT POSITION | MAX7314 AD0 PIN | MAX7314 2-WIRE ADDRESS |
+| - | - | - |
+| 1-3* | Connected to GND | 0x40 |
+| 1-2 | Connected to V+ | 0x48 |
+| 1-4 | Connected to SCL | 0xC0 |
+| 1-5 | Connected to SDA | 0xC8 |
+| Not installed | Connected to AD0 pad | Externally set |
 
 ## BLINK Signal Source
 
@@ -188,10 +188,10 @@ The MAX7314 EV kit provides a jumper (JU3) to select the BLINK pin's signal sour
 
 ## Table 3. JU3 Configuration
 
-| SHUNT POSITION   | MAX7314 BLINK PIN                                                                       | MAX7314 BLINK SOURCE                 |
-|------------------|-----------------------------------------------------------------------------------------|--------------------------------------|
-| 1-2*             | Connected to OSC                                                                        | EV kit oscillator**                  |
-| 2-3              | Connected to the BLINK_IN pad (cut the trace between pins 1-2 before shorting pins 2-3) | External CMOS square-wave oscillator |
+| SHUNT POSITION | MAX7314 BLINK PIN | MAX7314 BLINK SOURCE |
+| - | - | - |
+| 1-2* | Connected to OSC | EV kit oscillator** |
+| 2-3 | Connected to the BLINK_IN pad (cut the trace between pins 1-2 before shorting pins 2-3) | External CMOS square-wave oscillator |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -201,19 +201,19 @@ The MAX7314 EV kit features jumpers JU4 and JU5 to set the EV kit's oscillator f
 
 ## Table 4. JU4, JU5 Configuration
 
-| SHUNT POSITION (JU4)   | SHUNT POSITION (JU5)   | OSCILLATOR FREQUENCY (Hz)   |
-|------------------------|------------------------|-----------------------------|
-| Not installed          | Not installed          | 0.70                        |
-| Installed              | Not installed          | 1.50                        |
-| Not installed          | Installed              | 2.23                        |
-| Installed              | Installed              | 3.00*                       |
+| SHUNT POSITION (JU4) | SHUNT POSITION (JU5) | OSCILLATOR FREQUENCY (Hz) |
+| - | - | - |
+| Not installed | Not installed | 0.70 |
+| Installed | Not installed | 1.50 |
+| Not installed | Installed | 2.23 |
+| Installed | Installed | 3.00* |
 
 ## Table 5. JU6 Configuration
 
-| SHUNT POSITION               | U2/U3 VCC PIN   | OSCILLATOR OPERATION   |
-|------------------------------|-----------------|------------------------|
-| Installed* (pc short)        | Connected to V+ | Enabled                |
-| Not installed (cut pc short) | Floating        | Disabled, not powered  |
+| SHUNT POSITION | U2/U3 VCC PIN | OSCILLATOR OPERATION |
+| - | - | - |
+| Installed* (pc short) | Connected to V+ | Enabled |
+| Not installed (cut pc short) | Floating | Disabled, not powered |
 
 ## Reset Control Methods
 
@@ -221,10 +221,10 @@ The EV kit provides a switch (SW1) to reset the MAX7314 IC. Additionally, the EV
 
 Table 6. SW1 Functions
 
-| SWITCH STATE   | MAX7314 RST PIN              | MAX7314 STATE      |
-|----------------|------------------------------|--------------------|
-| Not pressed    | Connected to V+ through R34  | Normal operation   |
-| Pressed        | Connected to GND through SW1 | Reset to POR state |
+| SWITCH STATE | MAX7314 RST PIN | MAX7314 STATE |
+| - | - | - |
+| Not pressed | Connected to V+ through R34 | Normal operation |
+| Pressed | Connected to GND through SW1 | Reset to POR state |
 
 <!-- image -->
 
@@ -251,10 +251,10 @@ When evaluating the EV kit with a user-supplied interface, ensure that the SCL, 
 
 ## Table 7. JU8, JU9, and JU10 Configuration
 
-| SHUNT POSITION (JU8)   | SHUNT POSITION (JU9)   | SHUNT POSITION (JU10)   | I 2C INTERFACE                                                                                              |
-|------------------------|------------------------|-------------------------|-------------------------------------------------------------------------------------------------------------|
-| 1-2*                   | 1-2*                   | 1-2*                    | On board                                                                                                    |
-| 2-3                    | 2-3                    | 2-3                     | User-supplied (cut the trace between pins 1-2 of JU8, JU9, JU10 before shorting pins 2-3 of JU8, JU9, JU10) |
+| SHUNT POSITION (JU8) | SHUNT POSITION (JU9) | SHUNT POSITION (JU10) | I 2C INTERFACE |
+| - | - | - | - |
+| 1-2* | 1-2* | 1-2* | On board |
+| 2-3 | 2-3 | 2-3 | User-supplied (cut the trace between pins 1-2 of JU8, JU9, JU10 before shorting pins 2-3 of JU8, JU9, JU10) |
 
 <!-- image -->
 
@@ -266,10 +266,10 @@ The EV kit provides two options for powering the onboard LEDs. Jumper JU11 conne
 
 ## Table 8. JU11 Configuration
 
-| SHUNT POSITION   | LED SUPPLY VOLTAGE                                                        |
-|------------------|---------------------------------------------------------------------------|
-| 1-2*             | PC's USB port                                                             |
-| 2-3              | External supply (cut the trace between pins 1-2 before shorting pins 2-3) |
+| SHUNT POSITION | LED SUPPLY VOLTAGE |
+| - | - |
+| 1-2* | PC's USB port |
+| 2-3 | External supply (cut the trace between pins 1-2 before shorting pins 2-3) |
 
 ## Evaluating Device Inputs
 
@@ -282,12 +282,12 @@ The EV kit provides test points TP12-TP15 to allow for the use of the P12-P15 pi
 
 ## Table 9. P12-P15 Pin Components
 
-| PIN   | WLED   | RESISTOR   | TEST POINT   |
-|-------|--------|------------|--------------|
-| P12   | D5     | R18        | TP12         |
-| P13   | D6     | R17        | TP13         |
-| P14   | D7     | R16        | TP14         |
-| P15   | D8     | R15        | TP15         |
+| PIN | WLED | RESISTOR | TEST POINT |
+| - | - | - | - |
+| P12 | D5 | R18 | TP12 |
+| P13 | D6 | R17 | TP13 |
+| P14 | D7 | R16 | TP14 |
+| P15 | D8 | R15 | TP15 |
 
 ## Relay Evaluation
 
@@ -307,17 +307,17 @@ The MAX7314 EV kit software configures the 2-wire communication speed to 400kHz 
 
 Table 10. Initial Configuration
 
-| REGISTER                                                  | INITIALIZE CONDITION                                                            | REGISTER DATA   |
-|-----------------------------------------------------------|---------------------------------------------------------------------------------|-----------------|
-| Blink Phase 0 Outputs P7-P0                               | Outputs low                                                                     | 0x00            |
-| Blink Phase 0 Outputs P15-P8                              | Outputs low                                                                     | 0x00            |
-| Ports Configuration P7-P0                                 | Outputs                                                                         | 0x00            |
-| Ports Configuration P15-P8                                | Outputs                                                                         | 0x00            |
-| Blink Phase 1 Outputs P7-P0                               | High-impedance outputs                                                          | 0xFF            |
-| Blink Phase 1 Outputs P15-P8                              | High-impedance outputs                                                          | 0xFF            |
-| Master, O16 Intensity                                     | PWM oscillator is enabled; master intensity is 1/15; O16 intensity is 8/16*     | 0x17            |
-| Configuration                                             | INT /O16 is an interrupt output; blink is disabled; global intensity is enabled | 0x0C            |
-| Outputs Intensity P1, P0 . . . Outputs Intensity P15, P14 | PWM outputs (intensity duty cycle is 8/16)                                      | 0x77            |
+| REGISTER | INITIALIZE CONDITION | REGISTER DATA |
+| - | - | - |
+| Blink Phase 0 Outputs P7-P0 | Outputs low | 0x00 |
+| Blink Phase 0 Outputs P15-P8 | Outputs low | 0x00 |
+| Ports Configuration P7-P0 | Outputs | 0x00 |
+| Ports Configuration P15-P8 | Outputs | 0x00 |
+| Blink Phase 1 Outputs P7-P0 | High-impedance outputs | 0xFF |
+| Blink Phase 1 Outputs P15-P8 | High-impedance outputs | 0xFF |
+| Master, O16 Intensity | PWM oscillator is enabled; master intensity is 1/15; O16 intensity is 8/16* | 0x17 |
+| Configuration | INT /O16 is an interrupt output; blink is disabled; global intensity is enabled | 0x0C |
+| Outputs Intensity P1, P0 . . . Outputs Intensity P15, P14 | PWM outputs (intensity duty cycle is 8/16) | 0x77 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -339,11 +339,11 @@ Global and White LED Config/Status The Global and White LED Config/Status tab sh
 
 Table 11. Intensity Control Scheme
 
-| CONFIGURATION          | STATIC OUTPUTS CHECKBOX   | MASTER INTENSITY TRACK BAR       | GLOBAL INTENSITY CONTROL CHECKBOX   | GLOBAL INTENSITY TRACK BAR       |
-|------------------------|---------------------------|----------------------------------|-------------------------------------|----------------------------------|
-| Static Outputs         | /boxcheckbld              | Disabled. Set at 0/15.           | X                                   | X                                |
-| PWM Outputs            | /box2                     | Enabled. Set from 1/15 to 15/15. | /boxcheckbld                        | Enabled. Set from 1/16 to 16/16. |
-| Static and PWM Outputs | /box2                     | Enabled. Set from 1/15 to 15/15. | /box2                               | Disabled.                        |
+| CONFIGURATION | STATIC OUTPUTS CHECKBOX | MASTER INTENSITY TRACK BAR | GLOBAL INTENSITY CONTROL CHECKBOX | GLOBAL INTENSITY TRACK BAR |
+| - | - | - | - | - |
+| Static Outputs | /boxcheckbld | Disabled. Set at 0/15. | X | X |
+| PWM Outputs | /box2 | Enabled. Set from 1/15 to 15/15. | /boxcheckbld | Enabled. Set from 1/16 to 16/16. |
+| Static and PWM Outputs | /box2 | Enabled. Set from 1/15 to 15/15. | /box2 | Disabled. |
 
 X = Don't care.
 
@@ -536,9 +536,9 @@ Figure 10. MAX7314 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                         | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------|-----------------|
-|                 0 | 11/07           | Initial release                     | -               |
-|                 1 | 3/08            | Fixed incorrect section references. | 6, 9, 10        |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/07 | Initial release | - |
+| 1 | 3/08 | Fixed incorrect section references. | 6, 9, 10 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

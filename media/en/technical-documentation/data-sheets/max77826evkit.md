@@ -161,26 +161,26 @@ The summary of features is:
 
 ## Component List
 
-| PART                                      |   QTY | DESCRIPTION                                                                  |
-|-------------------------------------------|-------|------------------------------------------------------------------------------|
-| C1, C3                                    |     2 | 10μF ±10%, 6.3V, X5R ceramic capacitor (0603), Taiyo Yuden, JMK107ABJ106MA-L |
-| C12, C16, C17, C18,C20, C21, C23, C24,C25 |     9 | 4.7µF ±10%, 6.3V, X5R, ceramic capacitor (0402), Murata, GRM155R60J475KE19D  |
-| C19, C22, C28, C29, C30                   |     5 | 1μF, 6.3V, X5R, ceramic capacitor (0402), Taiyo Yuden, JMK105BJ105KA         |
-| C2, C4, C5                                |     3 | 22μF, 6.3V, X5R, ceramic capacitor (0603), Taiyo Yuden, JMK107BBJ226MA-T     |
-| C26, C27                                  |     2 | 0.1μF ±20%, 10V, X5R, ceramic capacitor (0402), Taiyo-Yuden, LMK105BJ104MA   |
-| C6, C7, C8, C9, C10, C11, C13, C14, C15   |     9 | 2.2μF, 6.3V, X5R, ceramic capacitor (0402), Murata, GRM155R60J225ME19D       |
-| CON1                                      |     1 | 20-pin, right-angle connector, Sullins, PPTC102LJBN-RC                       |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10μF ±10%, 6.3V, X5R ceramic capacitor (0603), Taiyo Yuden, JMK107ABJ106MA-L |
+| C12, C16, C17, C18,C20, C21, C23, C24,C25 | 9 | 4.7µF ±10%, 6.3V, X5R, ceramic capacitor (0402), Murata, GRM155R60J475KE19D |
+| C19, C22, C28, C29, C30 | 5 | 1μF, 6.3V, X5R, ceramic capacitor (0402), Taiyo Yuden, JMK105BJ105KA |
+| C2, C4, C5 | 3 | 22μF, 6.3V, X5R, ceramic capacitor (0603), Taiyo Yuden, JMK107BBJ226MA-T |
+| C26, C27 | 2 | 0.1μF ±20%, 10V, X5R, ceramic capacitor (0402), Taiyo-Yuden, LMK105BJ104MA |
+| C6, C7, C8, C9, C10, C11, C13, C14, C15 | 9 | 2.2μF, 6.3V, X5R, ceramic capacitor (0402), Murata, GRM155R60J225ME19D |
+| CON1 | 1 | 20-pin, right-angle connector, Sullins, PPTC102LJBN-RC |
 
 ## Component Suppliers
 
-| SUPPLIER                  | PHONE        | WEBSITE                     |
-|---------------------------|--------------|-----------------------------|
-| TDK                       | 847-803-6100 | www.comopnent.tdk.com       |
-| Murata                    | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo-Yuden               | 603-669-7587 | www.t-yuden.com             |
-| Sullins Electronics Corp. | 760-774-0125 | www.sullinselectronics.com  |
-| Samtec                    | 800-726-8329 | www.samtec.com              |
-| Toko                      | 847-297-0070 | www.toko.com                |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK | 847-803-6100 | www.comopnent.tdk.com |
+| Murata | 770-436-1300 | www.murata-northamerica.com |
+| Taiyo-Yuden | 603-669-7587 | www.t-yuden.com |
+| Sullins Electronics Corp. | 760-774-0125 | www.sullinselectronics.com |
+| Samtec | 800-726-8329 | www.samtec.com |
+| Toko | 847-297-0070 | www.toko.com |
 
 Note:
 
@@ -195,31 +195,31 @@ See the links for information on the schematic and PCB layout.
 
 ## Ordering Information
 
-| PART           | TYPE           |
-|----------------|----------------|
-| MAX77826EVKIT# | EV kit         |
-| MINIQUSB+      | Command Module |
+| PART | TYPE |
+| - | - |
+| MAX77826EVKIT# | EV kit |
+| MINIQUSB+ | Command Module |
 
 Evaluates: MAX77826
 
-| PART                                                 |   QTY | DESCRIPTION                                                                       |
-|------------------------------------------------------|-------|-----------------------------------------------------------------------------------|
-| JU1, JU2, JU3, JU4, JU5, JU6, JU10, JU12, JU13, JU14 |    10 | 3-pin header, Samtec, TSW- 103-07-L-S                                             |
-| JU7, JU8, JU9, JU11                                  |     4 | 2-pin header, Samtec, TSW- 102-07-T-S                                             |
-| LB                                                   |     1 | 0.47μH inductor (2016), DCR = 37 mΩ, I SAT = 3.5A, TOKO, DFE201610-H-R47N         |
-| LBB                                                  |     1 | 1 μ H ±30% inductor (2016), DCR = 60 mΩ, I SAT = 3.6A, TDK, TFM201610GHM- 1R0MTAA |
-| R1                                                   |     1 | 100k Ω resistor (0402)                                                            |
-| R2, R3                                               |     2 | 2.2k Ω resistor (0402)                                                            |
-| U1                                                   |     1 | PMIC (49 WLP) MAXIM, MAX77826                                                     |
-| U2                                                   |     1 | Voltage Regulator (5 SC70), MAXIM, MAX8511EXK18+                                  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3, JU4, JU5, JU6, JU10, JU12, JU13, JU14 | 10 | 3-pin header, Samtec, TSW- 103-07-L-S |
+| JU7, JU8, JU9, JU11 | 4 | 2-pin header, Samtec, TSW- 102-07-T-S |
+| LB | 1 | 0.47μH inductor (2016), DCR = 37 mΩ, I SAT = 3.5A, TOKO, DFE201610-H-R47N |
+| LBB | 1 | 1 μ H ±30% inductor (2016), DCR = 60 mΩ, I SAT = 3.6A, TDK, TFM201610GHM- 1R0MTAA |
+| R1 | 1 | 100k Ω resistor (0402) |
+| R2, R3 | 2 | 2.2k Ω resistor (0402) |
+| U1 | 1 | PMIC (49 WLP) MAXIM, MAX77826 |
+| U2 | 1 | Voltage Regulator (5 SC70), MAXIM, MAX8511EXK18+ |
 
 │
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

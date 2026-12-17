@@ -20,14 +20,14 @@ The  DS2485  evaluation  (EV)  kit  provides  the  hardware and  software  neces
 
 ## DS2485 EV Kit Contents
 
-|   QTY | DESCRIPTION                          |
-|-------|--------------------------------------|
-|     1 | DS2485 EV Kit Peripheral Module      |
-|     1 | DS9481P-300 USB-to-1-Wire Adapter    |
-|     2 | DS9121BQ Socket Board                |
-|     5 | DS2485Q+U                            |
-|     5 | DS28E07Q+U                           |
-|     1 | USB Type-A to Micro-USB Type-B Cable |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | DS2485 EV Kit Peripheral Module |
+| 1 | DS9481P-300 USB-to-1-Wire Adapter |
+| 2 | DS9121BQ Socket Board |
+| 5 | DS2485Q+U |
+| 5 | DS28E07Q+U |
+| 1 | USB Type-A to Micro-USB Type-B Cable |
 
 Ordering Information appears at end of data sheet.
 
@@ -66,10 +66,10 @@ One  Analog  Way,  Wilmington,  MA  01887  U.S.A.    |      Tel:  781.329.470   
 
 Figure 1. DS9121BQ Socket Board
 
-| REFERENCE DESIGNATOR       | JUMPER SETTING          | NOTES                            |
-|----------------------------|-------------------------|----------------------------------|
+| REFERENCE DESIGNATOR | JUMPER SETTING | NOTES |
+| - | - | - |
 | JB1, JB2, JB3, and JB4 JB5 | Not installed Installed | DS28E07Q+ inserted in the socket |
-|                            |                         | DS28E07Q+ inserted in the socket |
+|  |  | DS28E07Q+ inserted in the socket |
 
 <!-- image -->
 
@@ -100,17 +100,17 @@ The  DS2485  EV  kit  program  supports  every  command outlined  in  the  devic
 
 Table 2. Menu Tabs
 
-| TAB NAME           | DESCRIPTION                                                                                                                                                                                                                                                                                            |
-|--------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| DS2485 Commands    | Provides read and write access to the DS2485's memory pages, protection settings, and Read Status command, and allows customization of its I 2C address.                                                                                                                                               |
-| 1-Wire Interface   | Showcases the use of the integrated Search ROM accelerator, Write/Read Block functions, and Full Command Sequence used for authenticator devices.                                                                                                                                                      |
+| TAB NAME | DESCRIPTION |
+| - | - |
+| DS2485 Commands | Provides read and write access to the DS2485's memory pages, protection settings, and Read Status command, and allows customization of its I 2C address. |
+| 1-Wire Interface | Showcases the use of the integrated Search ROM accelerator, Write/Read Block functions, and Full Command Sequence used for authenticator devices. |
 | 1-Wire Port Config | Allows for customized 1-Wire timings for standard and overdrive speeds and provides access to the various registers for configuring 1-Wire pullup, thresholds, slew rate, and other registers. This tab also contains the CRC-16 computation engine, as well as the ability to perform a Master Reset. |
-| 1-Wire Scripting   | Supports the sequencing of all fundamental 1-Wire commands to develop communication sequences for any device. Script commands can easily be constructed, executed, and saved for later use.                                                                                                            |
+| 1-Wire Scripting | Supports the sequencing of all fundamental 1-Wire commands to develop communication sequences for any device. Script commands can easily be constructed, executed, and saved for later use. |
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2485EVKIT# | EV Kit |
 
 # Denotes RoHS compliant
@@ -127,19 +127,19 @@ D
 
 ## DS2485 EV Kit Peripheral Module Bill of Materials
 
-| DESIGNATOR   |   QTY | DESCRIPTION                      | MANUFACTURER       | PART NUMBER        |
-|--------------|-------|----------------------------------|--------------------|--------------------|
-| C1           |     1 | CAP CER 1UF 35V X5R 0603         | Taiyo Yuden        | GMK107BJ105KA      |
-| C2, C3       |     2 | CAP+,0.1uF,10%,50V,X7R,0603      | Murata Electronics | GRM188R71H104KA93  |
-| J1           |     1 | CONN HEADER R/A 6POS 2.54MM      | Wurth Electronics  | 61300611021        |
-| J2           |     1 | CONN+,FEMALE,6POS,.100',R/A,GOLD | Sullins Connector  | PPPC061LGBN-RC     |
-| Q1           |     1 | MOSFET P-CH 20V 630MA SOT323-3   | Infineon           | BSS209PWH6327XTSA1 |
-| R1           |     1 | RES#,100K OHM,1%,1/10W,0603,AUTO | Vishay Dale        | CRCW0603100KFK     |
-| R2           |     1 | RES#,1K OHM,1%,1/10W,0603,AUTO   | Vishay Dale        | CRCW06031K00FK     |
-| R6 1         |     1 | RES#,4.99 OHM,1%,0603 2          | Vishay Dale 3      | CRCW06034R99FK 4   |
-| R7           |     1 | RES#,1 OHM,1%,0603               | Vishay Dale        | CRCW06031R00FK     |
-| U1           |     1 | ADVANCED 1-Wire CONTROLLER       | Analog Devices     | DS2485Q+U          |
-| U2           |     1 | ESD PROTECTORS IN UDFN           | Analog Devices     | MAX13204EALT+      |
+| DESIGNATOR | QTY | DESCRIPTION | MANUFACTURER | PART NUMBER |
+| - | - | - | - | - |
+| C1 | 1 | CAP CER 1UF 35V X5R 0603 | Taiyo Yuden | GMK107BJ105KA |
+| C2, C3 | 2 | CAP+,0.1uF,10%,50V,X7R,0603 | Murata Electronics | GRM188R71H104KA93 |
+| J1 | 1 | CONN HEADER R/A 6POS 2.54MM | Wurth Electronics | 61300611021 |
+| J2 | 1 | CONN+,FEMALE,6POS,.100',R/A,GOLD | Sullins Connector | PPPC061LGBN-RC |
+| Q1 | 1 | MOSFET P-CH 20V 630MA SOT323-3 | Infineon | BSS209PWH6327XTSA1 |
+| R1 | 1 | RES#,100K OHM,1%,1/10W,0603,AUTO | Vishay Dale | CRCW0603100KFK |
+| R2 | 1 | RES#,1K OHM,1%,1/10W,0603,AUTO | Vishay Dale | CRCW06031K00FK |
+| R6 1 | 1 | RES#,4.99 OHM,1%,0603 2 | Vishay Dale 3 | CRCW06034R99FK 4 |
+| R7 | 1 | RES#,1 OHM,1%,0603 | Vishay Dale | CRCW06031R00FK |
+| U1 | 1 | ADVANCED 1-Wire CONTROLLER | Analog Devices | DS2485Q+U |
+| U2 | 1 | ESD PROTECTORS IN UDFN | Analog Devices | MAX13204EALT+ |
 
 ## DS2485 EV Kit Peripheral Module Schematic Diagram
 
@@ -215,19 +215,19 @@ D
 
 ## DS2485BQ Socket Board Bill of Materials
 
-| DESIGNATOR   |   QTY | DESCRIPTION                           | MANUFACTURER                | PART NUMBER        |
-|--------------|-------|---------------------------------------|-----------------------------|--------------------|
-| J1           |     1 | CONN FEMALE 6POS .100' R/AGOLD        | Sullins Connector Solutions | PPPC061LGBN-RC     |
-| J2           |     1 | CONN HEADER 6 POS RA2.54              | Wurth Electronics Inc.      | 61300611021        |
-| TP1-TP6      |     6 | TEST POINT PC MULTI PURPOSE BLK       | Keystone Electronics        | 5011               |
-| U1           |     1 | SOCKET+, IC TDFN, 3mm, 3x2, CLAMSHELL | PLASTRONICS                 | 06QN10T23030       |
-| C1           |     1 | CAP CER 0.47μF 16V X7R 0603           | KEMET                       | C0603C474K4RACTU   |
-| D1           |     1 | LED GREEN CLEAR 0603 SMD              | Dialight                    | 5988081107F        |
-| JB1-JB5      |     5 | CONN HEADER 2 POS 2.54                | Wurth Electronics Inc.      | 61300211121        |
-| Q1           |     1 | MOSFET N-CH 50V 200MA SOT23           | ON Semiconductor            | BSS138LT1G         |
-| R1, R3       |     2 | RES SMD, 10kΩ, 0.1%, 1/10W 0603       | Bourns Inc.                 | CRT0603-BY-10R0ELF |
-| R2           |     1 | RES SMD, 3.3kΩ, 1%, 0603              | Yageo                       | RC0402JR-071K5L    |
-| R4, R5, R6   |     3 | DNP (do not populate)                 | -                           | -                  |
+| DESIGNATOR | QTY | DESCRIPTION | MANUFACTURER | PART NUMBER |
+| - | - | - | - | - |
+| J1 | 1 | CONN FEMALE 6POS .100' R/AGOLD | Sullins Connector Solutions | PPPC061LGBN-RC |
+| J2 | 1 | CONN HEADER 6 POS RA2.54 | Wurth Electronics Inc. | 61300611021 |
+| TP1-TP6 | 6 | TEST POINT PC MULTI PURPOSE BLK | Keystone Electronics | 5011 |
+| U1 | 1 | SOCKET+, IC TDFN, 3mm, 3x2, CLAMSHELL | PLASTRONICS | 06QN10T23030 |
+| C1 | 1 | CAP CER 0.47μF 16V X7R 0603 | KEMET | C0603C474K4RACTU |
+| D1 | 1 | LED GREEN CLEAR 0603 SMD | Dialight | 5988081107F |
+| JB1-JB5 | 5 | CONN HEADER 2 POS 2.54 | Wurth Electronics Inc. | 61300211121 |
+| Q1 | 1 | MOSFET N-CH 50V 200MA SOT23 | ON Semiconductor | BSS138LT1G |
+| R1, R3 | 2 | RES SMD, 10kΩ, 0.1%, 1/10W 0603 | Bourns Inc. | CRT0603-BY-10R0ELF |
+| R2 | 1 | RES SMD, 3.3kΩ, 1%, 0603 | Yageo | RC0402JR-071K5L |
+| R4, R5, R6 | 3 | DNP (do not populate) | - | - |
 
 1
 
@@ -331,10 +331,10 @@ DS9121 EV Kit Peripheral Module Layout Diagram-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                               | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------|-----------------|
-|                 0 | 5/21            | Initial release                                           | -               |
-|                 1 | 1 2 /23         | Removed 1 of 2 DS9121BQ boards; added DS2485 EV kit board | 1-3, 5-7        |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/21 | Initial release | - |
+| 1 | 1 2 /23 | Removed 1 of 2 DS9121BQ boards; added DS2485 EV kit board | 1-3, 5-7 |
 
 <!-- image -->
 

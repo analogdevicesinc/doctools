@@ -11,18 +11,18 @@ To evaluate the MAX6674, order a free sample of the MAX6674ISA.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                 |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------|
-| C1-C4         |     4 | 0.1µF, 16V X7R ceramic capacitors Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104KA01 TDK C1608X7R1C104K     |
-| C5            |     1 | 2.2µF, 16V X7R ceramic capacitor Taiyo Yuden EMK316BJ225ML Murata GRM42-6X7R225K016 TDK C3216X7R1C225M      |
-| J1            |     1 | DB-25 male right-angle connector                                                                            |
-| J2            |     1 | Thermocouple connector, miniature size, type K Omega PCC-SMP-K                                              |
-| JU1-JU5       |     0 | Not installed                                                                                               |
-| R1            |     1 | 470k Ω ± 5% resistor                                                                                        |
-| U1            |     1 | MAX6675ISA temperature sensor                                                                               |
-| U2            |     1 | MAX1840EUB/MAX1841EUB level translator                                                                      |
-| U3            |     1 | MAX1615EUK linear voltage regulator                                                                         |
-| -             |     1 | Thermocouple, epoxy-coated tip, -10°C to +80°C, miniature-size male connector, type K Omega TC-PVC-K-24-180 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 0.1µF, 16V X7R ceramic capacitors Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104KA01 TDK C1608X7R1C104K |
+| C5 | 1 | 2.2µF, 16V X7R ceramic capacitor Taiyo Yuden EMK316BJ225ML Murata GRM42-6X7R225K016 TDK C3216X7R1C225M |
+| J1 | 1 | DB-25 male right-angle connector |
+| J2 | 1 | Thermocouple connector, miniature size, type K Omega PCC-SMP-K |
+| JU1-JU5 | 0 | Not installed |
+| R1 | 1 | 470k Ω ± 5% resistor |
+| U1 | 1 | MAX6675ISA temperature sensor |
+| U2 | 1 | MAX1840EUB/MAX1841EUB level translator |
+| U3 | 1 | MAX1615EUK linear voltage regulator |
+| - | 1 | Thermocouple, epoxy-coated tip, -10°C to +80°C, miniature-size male connector, type K Omega TC-PVC-K-24-180 |
 
 Windows is a registered trademark of Microsoft Corp. SPI is a trademark of Motorola, Inc.
 
@@ -39,9 +39,9 @@ Windows is a registered trademark of Microsoft Corp. SPI is a trademark of Motor
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX6675EVKIT | 0°C to +70°C | 8 SO         |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX6675EVKIT | 0°C to +70°C | 8 SO |
 
 ## Quick Start
 
@@ -69,12 +69,12 @@ The MAX6675 is fully assembled and tested. Follow the steps below to verify boar
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Omega Engineering     | 888-826-6342 | -            | www.omega.com         |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Omega Engineering | 888-826-6342 | - | www.omega.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6675 when contacting these component suppliers.
 

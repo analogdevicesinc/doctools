@@ -129,21 +129,21 @@ Evaluates: MAX40108
 
 ## Table 1. Jumper Descriptions (JU1-JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                     |
-|----------|------------------|-----------------------------------------------------------------|
-| JU1      | Pin 1            | Disconnects INM from GND.                                       |
-| JU1      | 1-2*             | Connects INM to GND through R1 for noninverting configuration.  |
-| JU2      | Pin 1*           | Disconnects INP from GND.                                       |
-| JU2      | 1-2              | Connects INP to GND through R2.                                 |
-| JU3      | 1-2*             | Connect SHDN to V DD to place the device into normal operation. |
-| JU3      | 2-3              | Connect SHDN to GND to place into shutdown mode.                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Pin 1 | Disconnects INM from GND. |
+| JU1 | 1-2* | Connects INM to GND through R1 for noninverting configuration. |
+| JU2 | Pin 1* | Disconnects INP from GND. |
+| JU2 | 1-2 | Connects INP to GND through R2. |
+| JU3 | 1-2* | Connect SHDN to V DD to place the device into normal operation. |
+| JU3 | 2-3 | Connect SHDN to GND to place into shutdown mode. |
 
 * Default position.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40108EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -154,26 +154,26 @@ Evaluates: MAX40108
 
 ## MAX40108 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                       | DNI/DNP   |   QTY | MFG PART #                                              | MANUFACTURER                           | VALUE        | DESCRIPTION                                                                                                                            |
-|--------|-------------------------------|-----------|-------|---------------------------------------------------------|----------------------------------------|--------------|----------------------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C7                        | -         |     2 | C0603X7R500103JNP; C0603C103J5RAC                       | VENKEL LTD; KEMET                      | 0.01µF       | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01µF; 50V; TOL = 5%; MODEL = X7R; TG = -55°C TO +125°C; TC=+/                                   |
-|      2 | C2, C18                       | -         |     2 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10 | MURATA; MURATA; MURATA                 | 4.7µF        | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7µF; 50V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R                                    |
-|      3 | GND, TP0_GND, TP4_GND-TP6_GND | -         |     5 | 5011                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH =0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;           |
-|      4 | JU1, JU2                      | -         |     2 | PCC02SAAN                                               | SULLINS                                | PCC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65°C TO +125°C                                                     |
-|      5 | JU3                           | -         |     1 | PCC03SAAN                                               | SULLINS                                | PCC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65°C TO +125°C                                                     |
-|      6 | R1                            | -         |     1 | CRCW06031K00FK; ERJ-3EKF1001                            | VISHAY DALE; PANASONIC                 | 1K           | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                                      |
-|      7 | R2, R6, R8, R12               | -         |     4 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL          | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH  | 0            | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM                                                                                    |
-|      8 | R5                            | -         |     1 | CRCW060310K0FK; ERJ-3EKF1002                            | VISHAY DALE; PANASONIC                 | 10K          | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                                     |
-|      9 | S1-S3                         | -         |     3 | S1100-B;SX1100-B; STC02SYAN                             | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B     | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT = GOLD PLATED                         |
-|     10 | TP1                           | -         |     1 | 5000                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                   |
-|     11 | TP_INAP, TP_INM, TP_OUT       | -         |     3 | 5012                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;          |
-|     12 | U1                            | -         |     1 | MAX40108ANT+                                            | MAXIM                                  | MAX40108ANT+ | EVKIT PART - IC; MAX40108ANT+; 1V LOW-POWER PRECISION OPERATIONAL AMPLIFIER; PACKAGE OUTLINE DRAWING: 21-100427; PACKAGE CODE: N60M1+1 |
-|     13 | VDD, VSS                      | -         |     2 | 5010                                                    | KEYSTONE                               | N/A          | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                            |
-|     14 | PCB                           | -         |     1 | MAX40108                                                | MAXIM                                  | PCB          | PCB:MAX40108                                                                                                                           |
-|     15 | C3, C6, C8                    | DNP       |     0 | N/A                                                     | N/A                                    | OPEN         | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                               |
-|     16 | C4, C5, C9                    | DNP       |     0 | N/A                                                     | N/A                                    | SHORT        | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                               |
-|     17 | INM, INP, OUT                 | DNP       |     0 | CN-BNC-011PG                                            | FIRST TECH ELECTRONICS, CO.            | CN-BNC-011PG | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS                                                                             |
-|     18 | R3, R4, R7, R9-R11            | DNP       |     0 | N/A                                                     | N/A                                    | OPEN         | PACKAGE OUTLINE 0603 RESISTOR                                                                                                          |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C7 | - | 2 | C0603X7R500103JNP; C0603C103J5RAC | VENKEL LTD; KEMET | 0.01µF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01µF; 50V; TOL = 5%; MODEL = X7R; TG = -55°C TO +125°C; TC=+/ |
+| 2 | C2, C18 | - | 2 | GRM31CR71H475KA12; GRJ31CR71H475KE11; GXM31CR71H475KA10 | MURATA; MURATA; MURATA | 4.7µF | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7µF; 50V; TOL = 10%; MODEL =; TG = -55°C TO +125°C; TC = X7R |
+| 3 | GND, TP0_GND, TP4_GND-TP6_GND | - | 5 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH =0.445IN; BOARD HOLE = 0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 4 | JU1, JU2 | - | 2 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65°C TO +125°C |
+| 5 | JU3 | - | 1 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65°C TO +125°C |
+| 6 | R1 | - | 1 | CRCW06031K00FK; ERJ-3EKF1001 | VISHAY DALE; PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |
+| 7 | R2, R6, R8, R12 | - | 4 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH | 0 | RESISTOR; 0603; 0 Ω ; 5%; JUMPER; 0.10W; THICK FILM |
+| 8 | R5 | - | 1 | CRCW060310K0FK; ERJ-3EKF1002 | VISHAY DALE; PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |
+| 9 | S1-S3 | - | 3 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH = 0.24IN; BLACK; INSULATION = PBT; PHOSPHOR BRONZE CONTACT = GOLD PLATED |
+| 10 | TP1 | - | 1 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH = 0.3IN; BOARD HOLE = 0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 11 | TP_INAP, TP_INM, TP_OUT | - | 3 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 12 | U1 | - | 1 | MAX40108ANT+ | MAXIM | MAX40108ANT+ | EVKIT PART - IC; MAX40108ANT+; 1V LOW-POWER PRECISION OPERATIONAL AMPLIFIER; PACKAGE OUTLINE DRAWING: 21-100427; PACKAGE CODE: N60M1+1 |
+| 13 | VDD, VSS | - | 2 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.445IN; BOARD HOLE = 0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 14 | PCB | - | 1 | MAX40108 | MAXIM | PCB | PCB:MAX40108 |
+| 15 | C3, C6, C8 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 16 | C4, C5, C9 | DNP | 0 | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| 17 | INM, INP, OUT | DNP | 0 | CN-BNC-011PG | FIRST TECH ELECTRONICS, CO. | CN-BNC-011PG | CONNECTOR; FEMALE; THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS |
+| 18 | R3, R4, R7, R9-R11 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
 
 │
 
@@ -211,9 +211,9 @@ MAX40108 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

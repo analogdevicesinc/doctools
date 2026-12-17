@@ -5,20 +5,20 @@ The MAX1124 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Part Selection Table
 
-| PART       |   RESOLUTION |   SPEED (Msps) |
-|------------|--------------|----------------|
-| MAX1121EGK |            8 |            250 |
-| MAX1122EGK |           10 |            170 |
-| MAX1123EGK |           10 |            210 |
-| MAX1124EGK |           10 |            250 |
+| PART | RESOLUTION | SPEED (Msps) |
+| - | - | - |
+| MAX1121EGK | 8 | 250 |
+| MAX1122EGK | 10 | 170 |
+| MAX1123EGK | 10 | 210 |
+| MAX1124EGK | 10 | 250 |
 
-| DESIGNATION                             |   QTY | DESCRIPTION                                                         |
-|-----------------------------------------|-------|---------------------------------------------------------------------|
-| C1-C11, C13-C16, C18, C19, C20, C36-C39 |    22 | 0.1µF ± 20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M   |
-| C12, C17                                |     0 | Not installed (0402)                                                |
-| C21-C24                                 |     4 | 0.22µF ± 20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J224M |
-| C25, C26                                |     2 | Not installed (0603)                                                |
-| C27, C28, C40                           |     3 | 47µF ± 20%, 10V tantalum capacitors (C-case) AVX TAJC476M010        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C11, C13-C16, C18, C19, C20, C36-C39 | 22 | 0.1µF ± 20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C12, C17 | 0 | Not installed (0402) |
+| C21-C24 | 4 | 0.22µF ± 20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J224M |
+| C25, C26 | 2 | Not installed (0603) |
+| C27, C28, C40 | 3 | 47µF ± 20%, 10V tantalum capacitors (C-case) AVX TAJC476M010 |
 
 <!-- image -->
 
@@ -34,21 +34,21 @@ The MAX1124 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1124EVKIT | 0 ° C to +70 ° C | 68 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1124EVKIT | 0 ° C to +70 ° C | 68 QFN |
 
 Note: To evaluate the MAX1121/MAX1122/MAX1123, request a MAX1121EGK, MAX1122EGK, or MAX1123EGK free sample with the MAX1124 EV kit.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                       |
-|--------------------|-------|-------------------------------------------------------------------|
-| C29, C30, C31, C41 |     4 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
-| C32, C33, C34, C42 |     4 | 1.0µF ± 20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M |
-| C35                |     1 | 0.01µF ± 20%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103M |
-| J1, J2, J3         |     3 | SMA PC-mount connectors                                           |
-| J4-J7              |     4 | Dual-row, 40-pin headers                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C29, C30, C31, C41 | 4 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C32, C33, C34, C42 | 4 | 1.0µF ± 20%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105M |
+| C35 | 1 | 0.01µF ± 20%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103M |
+| J1, J2, J3 | 3 | SMA PC-mount connectors |
+| J4-J7 | 4 | Dual-row, 40-pin headers |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -56,42 +56,42 @@ Note: To evaluate the MAX1121/MAX1122/MAX1123, request a MAX1121EGK, MAX1122EGK,
 
 ## MAX1124 Evaluation Kit
 
-| DESIGNATION                |   QTY | DESCRIPTION                  |
-|----------------------------|-------|------------------------------|
-| JU1                        |     0 | Not installed                |
-| JU3, JU4, JU5              |     3 | Jumper, 3-pin headers        |
-| R1, R2, R3                 |     3 | 49.9 Ω ± 1% resistors (0603) |
-| R4, R5                     |     2 | 150 Ω ± 5% resistors (0603)  |
-| R6-R9                      |     0 | Not installed (0603)         |
-| R10-R15, R42, R43          |     0 | Not installed (0603)         |
-| R16, R17                   |     2 | 10 Ω ± 1% resistors (0603)   |
-| R18-R24, R28-R32, R34, R35 |    14 | 100 Ω ± 1% resistors (0603)  |
-| R25, R26, R27, R33         |     4 | 100 Ω ± 5% resistors (0603)  |
-| R36, R37                   |     2 | 510 Ω ± 5% resistors (0603)  |
-| R38, R39, R41, R44-R68     |    28 | 510 Ω ± 5% resistors (0402)  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 0 | Not installed |
+| JU3, JU4, JU5 | 3 | Jumper, 3-pin headers |
+| R1, R2, R3 | 3 | 49.9 Ω ± 1% resistors (0603) |
+| R4, R5 | 2 | 150 Ω ± 5% resistors (0603) |
+| R6-R9 | 0 | Not installed (0603) |
+| R10-R15, R42, R43 | 0 | Not installed (0603) |
+| R16, R17 | 2 | 10 Ω ± 1% resistors (0603) |
+| R18-R24, R28-R32, R34, R35 | 14 | 100 Ω ± 1% resistors (0603) |
+| R25, R26, R27, R33 | 4 | 100 Ω ± 5% resistors (0603) |
+| R36, R37 | 2 | 510 Ω ± 5% resistors (0603) |
+| R38, R39, R41, R44-R68 | 28 | 510 Ω ± 5% resistors (0402) |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| R40           |     1 | Not installed                                                                        |
-| T1, T2        |     2 | 1:1 800MHz RF transformers Mini-Circuits ADT1-1WT                                    |
-| TP1, TP2      |     2 | Test points (Black)                                                                  |
-| U1            |     1 | Maxim MAX1124EGK (QFN-68)                                                            |
-| U2            |     1 | 3.3V differential receiver (SO-8) Fairchild 100LVEL16M ON Semiconductor MC100LVEL16D |
-| U3-U6         |     4 | 3.3V ECL quad differential receivers (SO-20) ON Semiconductor MC100LVEL17DW          |
-| Y1            |     0 | Not installed                                                                        |
-| None          |     3 | Shunts                                                                               |
-| None          |     1 | MAX1124 PC board                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R40 | 1 | Not installed |
+| T1, T2 | 2 | 1:1 800MHz RF transformers Mini-Circuits ADT1-1WT |
+| TP1, TP2 | 2 | Test points (Black) |
+| U1 | 1 | Maxim MAX1124EGK (QFN-68) |
+| U2 | 1 | 3.3V differential receiver (SO-8) Fairchild 100LVEL16M ON Semiconductor MC100LVEL16D |
+| U3-U6 | 4 | 3.3V ECL quad differential receivers (SO-20) ON Semiconductor MC100LVEL17DW |
+| Y1 | 0 | Not installed |
+| None | 3 | Shunts |
+| None | 1 | MAX1124 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | FAX          | WEBSITE               |
-|---------------|--------------|--------------|-----------------------|
-| AVX           | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Fairchild     | 888-522-5372 | -            | www.fairchildsemi.com |
-| Mini-Circuits | 718-934-4500 | 718-332-4661 | www.minicircuits.com  |
-| TDK           | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| Mini-Circuits | 718-934-4500 | 718-332-4661 | www.minicircuits.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1124 when contacting these component suppliers.
 
@@ -174,10 +174,10 @@ The MAX1124 accepts differential analog input signals. The MAX1124 EV kit only r
 
 ## Table 1. Clock Divider Shunt Settings (JU4)
 
-| SHUNT POSITION   | MAX1124 CLKDIV PIN   | DESCRIPTION               |
-|------------------|----------------------|---------------------------|
-| 1-2*             | VCC                  | Clock signal divided by 1 |
-| 2-3              | GND                  | Clock signal divided by 2 |
+| SHUNT POSITION | MAX1124 CLKDIV PIN | DESCRIPTION |
+| - | - | - |
+| 1-2* | VCC | Clock signal divided by 1 |
+| 2-3 | GND | Clock signal divided by 2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -198,10 +198,10 @@ There are two methods to set the full-scale range of the MAX1124. The MAX1124 EV
 
 Table 2. Reference Shunt Settings (JU5)
 
-| SHUNT POSITION   | DESCRIPTION                                                                    |
-|------------------|--------------------------------------------------------------------------------|
-| 1-2              | Internal reference disabled; apply a stable reference voltage at the REFIO pad |
-| 2-3*             | Internal reference enabled                                                     |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Internal reference disabled; apply a stable reference voltage at the REFIO pad |
+| 2-3* | Internal reference enabled |
 
 ## Output Signal
 
@@ -213,10 +213,10 @@ The digital output coding can be chosen to be either in two's complement or stra
 
 ## Table 3. Output Format Shunt Settings (JU3)
 
-| SHUNT POSITION   | MAX1124 T /B PIN   | DESCRIPTION                              |
-|------------------|--------------------|------------------------------------------|
-| 1-2              | VCC                | Digital output in straight offset binary |
-| 2-3*             | GND                | Digital output in two's complement       |
+| SHUNT POSITION | MAX1124 T /B PIN | DESCRIPTION |
+| - | - | - |
+| 1-2 | VCC | Digital output in straight offset binary |
+| 2-3* | GND | Digital output in two's complement |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -226,32 +226,32 @@ The digital outputs of the ADC are connected to two 40pin headers (J4 and J5). P
 
 ## Table 4. Output Bit Locations (MAX1122/MAX1123/MAX1124) (JU3)
 
-| BIT   | BIT   | UNBUFFERED (LVDS)   | BUFFERED (LVPECL)   | DESCRIPTION         |
-|-------|-------|---------------------|---------------------|---------------------|
-| D9    | P     | J6-10               | J4-10               | MSB                 |
-| D9    | N     | J6-9                | J4-9                | MSB                 |
-| D8    | P     | J6-16               | J4-16               | Data bits           |
-| D8    | N     | J6-15               | J4-15               | Data bits           |
-| D7    | P     | J6-22               | J4-22               | Data bits           |
-| D7    | N     | J6-21               | J4-21               | Data bits           |
-| D6    | P     | J6-28               | J4-28               | Data bits           |
-| D6    | N     | J6-27               | J4-27               | Data bits           |
-|       | P     | J6-34               | J4-34               | Data bits           |
-|       | N     | J6-33               | J4-33               | Data bits           |
-| D4    | P     | J6-40               | J4-40               | Data bits           |
-| D4    | N     | J6-39               | J4-39               | Data bits           |
-| D3    | P     | J7-8                | J5-8                | Data bits           |
-| D3    | N     | J7-7                | J5-7                | Data bits           |
-| D2    | P     | J7-14               | J5-14               | Data bits           |
-| D2    | N     | J7-13               | J5-13               | Data bits           |
-| D1    | P     | J7-20               | J5-20               | Data bits           |
-| D1    | N     | J7-19               | J5-19               | Data bits           |
-| D0    | P     | J7-26               | J5-26               | LSB                 |
-| D0    | N     | J7-25               | J5-25               | LSB                 |
-| OR    | P     | J6-4                | J4-4                | Overrange bit       |
-| OR    | N     | J6-3                | J4-3                | Overrange bit       |
-| DCO   | P     | J7-2                | J5-2                | Clock output signal |
-| DCO   | N     | J7-1                | J5-1                | Clock output signal |
+| BIT | BIT | UNBUFFERED (LVDS) | BUFFERED (LVPECL) | DESCRIPTION |
+| - | - | - | - | - |
+| D9 | P | J6-10 | J4-10 | MSB |
+| D9 | N | J6-9 | J4-9 | MSB |
+| D8 | P | J6-16 | J4-16 | Data bits |
+| D8 | N | J6-15 | J4-15 | Data bits |
+| D7 | P | J6-22 | J4-22 | Data bits |
+| D7 | N | J6-21 | J4-21 | Data bits |
+| D6 | P | J6-28 | J4-28 | Data bits |
+| D6 | N | J6-27 | J4-27 | Data bits |
+|  | P | J6-34 | J4-34 | Data bits |
+|  | N | J6-33 | J4-33 | Data bits |
+| D4 | P | J6-40 | J4-40 | Data bits |
+| D4 | N | J6-39 | J4-39 | Data bits |
+| D3 | P | J7-8 | J5-8 | Data bits |
+| D3 | N | J7-7 | J5-7 | Data bits |
+| D2 | P | J7-14 | J5-14 | Data bits |
+| D2 | N | J7-13 | J5-13 | Data bits |
+| D1 | P | J7-20 | J5-20 | Data bits |
+| D1 | N | J7-19 | J5-19 | Data bits |
+| D0 | P | J7-26 | J5-26 | LSB |
+| D0 | N | J7-25 | J5-25 | LSB |
+| OR | P | J6-4 | J4-4 | Overrange bit |
+| OR | N | J6-3 | J4-3 | Overrange bit |
+| DCO | P | J7-2 | J5-2 | Clock output signal |
+| DCO | N | J7-1 | J5-1 | Clock output signal |
 
 <!-- image -->
 
@@ -267,28 +267,28 @@ When evaluating the 8-bit MAX1121, do not connect the logic analyzer to the head
 
 ## Table 5. Output Bit Locations (MAX1121)
 
-| BIT   | BIT   | UNBUFFERED (LVDS)   | BUFFERED (LVPECL)   | DESCRIPTION         |
-|-------|-------|---------------------|---------------------|---------------------|
-| D7    | P     | J6-10               | J4-10               | MSB                 |
-| D7    | N     | J6-9                | J4-9                | MSB                 |
-| D6    | P     | J6-16               | J4-16               | Data bits           |
-| D6    | N     | J6-15               | J4-15               | Data bits           |
-| D5    | P     | J6-22               | J4-22               | Data bits           |
-| D5    | N     | J6-21               | J4-21               | Data bits           |
-| D4    | P     | J6-28               | J4-28               | Data bits           |
-| D4    | N     | J6-27               | J4-27               | Data bits           |
-| D3    | P     | J6-34               | J4-34               | Data bits           |
-| D3    | N     | J6-33               | J4-33               | Data bits           |
-| D2    | P     | J6-40               | J4-40               | Data bits           |
-| D2    | N     | J6-39               | J4-39               | Data bits           |
-| D1    | P     | J7-8                | J5-8                | Data bits           |
-| D1    | N     | J7-7                | J5-7                | Data bits           |
-| D0    | P     | J7-14               | J5-14               | LSB                 |
-| D0    | N     | J7-13               | J5-13               | LSB                 |
-| OR    | P     | J6-4                | J4-4                | Overrange bit       |
-| OR    | N     | J6-3                | J4-3                | Overrange bit       |
-| DCO   | P     | J7-2                | J5-2                | Clock output signal |
-| DCO   | N     | J7-1                | J5-1                | Clock output signal |
+| BIT | BIT | UNBUFFERED (LVDS) | BUFFERED (LVPECL) | DESCRIPTION |
+| - | - | - | - | - |
+| D7 | P | J6-10 | J4-10 | MSB |
+| D7 | N | J6-9 | J4-9 | MSB |
+| D6 | P | J6-16 | J4-16 | Data bits |
+| D6 | N | J6-15 | J4-15 | Data bits |
+| D5 | P | J6-22 | J4-22 | Data bits |
+| D5 | N | J6-21 | J4-21 | Data bits |
+| D4 | P | J6-28 | J4-28 | Data bits |
+| D4 | N | J6-27 | J4-27 | Data bits |
+| D3 | P | J6-34 | J4-34 | Data bits |
+| D3 | N | J6-33 | J4-33 | Data bits |
+| D2 | P | J6-40 | J4-40 | Data bits |
+| D2 | N | J6-39 | J4-39 | Data bits |
+| D1 | P | J7-8 | J5-8 | Data bits |
+| D1 | N | J7-7 | J5-7 | Data bits |
+| D0 | P | J7-14 | J5-14 | LSB |
+| D0 | N | J7-13 | J5-13 | LSB |
+| OR | P | J6-4 | J4-4 | Overrange bit |
+| OR | N | J6-3 | J4-3 | Overrange bit |
+| DCO | P | J7-2 | J5-2 | Clock output signal |
+| DCO | N | J7-1 | J5-1 | Clock output signal |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

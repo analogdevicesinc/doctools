@@ -5,23 +5,23 @@ The MAX9710 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE      |
-|--------------|------------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9710EVKIT | 0 ° C to +70 ° C | 20 Thin QFN-EP* |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1, C3, C5    |     3 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA  |
-| C2, C4, C6    |     3 | 1.0µF ± 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K Taiyo Yuden JMK107BJ105KA |
-| C7            |     1 | 100µF ± 20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J107M Taiyo Yuden JMK325BJ107M   |
-| R1, R2        |     2 | 10k Ω ± 1% resistors (0603)                                                                  |
-| R3, R4        |     2 | 20k Ω ± 1% resistors (0603)                                                                  |
-| JU1, JU2      |     2 | 3-pin headers                                                                                |
-| U1            |     1 | MAX9710ETP (20-pin TQFN, 5mm x 5mm x 0.8mm)                                                  |
-| None          |     2 | Shunts                                                                                       |
-| None          |     1 | MAX9710 EV kit PC board                                                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5 | 3 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA |
+| C2, C4, C6 | 3 | 1.0µF ± 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J105K Taiyo Yuden JMK107BJ105KA |
+| C7 | 1 | 100µF ± 20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J107M Taiyo Yuden JMK325BJ107M |
+| R1, R2 | 2 | 10k Ω ± 1% resistors (0603) |
+| R3, R4 | 2 | 20k Ω ± 1% resistors (0603) |
+| JU1, JU2 | 2 | 3-pin headers |
+| U1 | 1 | MAX9710ETP (20-pin TQFN, 5mm x 5mm x 0.8mm) |
+| None | 2 | Shunts |
+| None | 1 | MAX9710 EV kit PC board |
 
 <!-- image -->
 
@@ -61,10 +61,10 @@ The MAX9710 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9710 when contacting these component suppliers.
 
@@ -84,12 +84,12 @@ The MAX9710 EV kit provides jumpers JU1 and JU2 to control the shutdown and mute
 
 ## Table 1. Shutdown Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                     |
-|----------|------------------|---------------------------------|
-| JU1      | MUTE-SGND        | Right and left channels unmuted |
-| JU1      | MUTE-VDD         | Right and left channels muted   |
-| JU2      | SHDN -VDD        | IC enabled                      |
-| JU2      | SHDN -SGND       | IC disabled, power- saving mode |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | MUTE-SGND | Right and left channels unmuted |
+| JU1 | MUTE-VDD | Right and left channels muted |
+| JU2 | SHDN -VDD | IC enabled |
+| JU2 | SHDN -SGND | IC disabled, power- saving mode |
 
 ## Layout Considerations
 

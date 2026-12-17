@@ -32,8 +32,8 @@ Arm and Cortex are registered trademarks and Mbed is a trademark of Arm Limited 
 
 ## MAX35103EVKIT2 Files
 
-| FILE               | DESCRIPTION      |
-|--------------------|------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX35103EVKIT2.ZIP | Firmware Package |
 
 ## Quick Start
@@ -121,9 +121,9 @@ Figure 3. Ultrasonic Transducer Assembly
 
 ## Table 1. Dimension for Figure 4
 
-|      |   A (mm) |   B (mm) |   C (mm) |
-|------|----------|----------|----------|
-| DN15 |     8.25 |       62 |       12 |
+|  | A (mm) | B (mm) | C (mm) |
+| - | - | - | - |
+| DN15 | 8.25 | 62 | 12 |
 
 │
 
@@ -139,40 +139,40 @@ Figure 4. Transducer Assembly Cross Section
 
 ## Component List
 
-| DESIGNATION                                                |   QTY | DESCRIPTION                                                     |
-|------------------------------------------------------------|-------|-----------------------------------------------------------------|
-| C1, C2, C6, C7                                             |     4 | 0.01µF 100V X7R 10% (0603) capacitors Murata GCM188R72A103KA37D |
-| C3                                                         |     1 | 2.2µF 100V X7S 10% (1206) capacitor TDK C3216X7S2A225K160AB     |
-| C4, C8, C9, C34                                            |     4 | 1µF 25V X5R 10% (0603) capacitors Murata GRM188R61E105KA12D     |
-| C5                                                         |     1 | 10µF 10V X5R 10% (0805) capacitors Murata GRM21BR61A106KE19L    |
-| C10, C11                                                   |     2 | 2.2µF 16V X5R 10% (0603) capacitors Murata GRM188R61C225KE15D   |
-| C12, C14, C15, C16, C17, C18, C20, C21, C26, C31, C32, C33 |    12 | 0.1µF 50V X7R 10% (0603) capacitors Murata GRM188R71H104KA93D   |
-| C22, C24, C25, C28, C29, C30                               |     6 | 12pF 50V C0G 5% (0603) capacitors Murata GRM1885C1H120JA01D     |
-| C23, C27                                                   |     2 | 1000pF 50V X7R 10% (0603) capacitors Murata GRM188R71H102KA01D  |
-| D1                                                         |     1 | Red LED Kingbright AP2012EC                                     |
-| D2                                                         |     1 | Green LED Kingbright APT2012CGCK                                |
-| J1                                                         |     1 | 10-position 1.27mm x 1.27mm header FCI 20021121-00010C4LF       |
-| J2                                                         |     1 | 10-position fixed terminal block Phoenix Contact 1725737        |
-| J3                                                         |     1 | 6-position 2.54mm header Molex 87898-0666                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C6, C7 | 4 | 0.01µF 100V X7R 10% (0603) capacitors Murata GCM188R72A103KA37D |
+| C3 | 1 | 2.2µF 100V X7S 10% (1206) capacitor TDK C3216X7S2A225K160AB |
+| C4, C8, C9, C34 | 4 | 1µF 25V X5R 10% (0603) capacitors Murata GRM188R61E105KA12D |
+| C5 | 1 | 10µF 10V X5R 10% (0805) capacitors Murata GRM21BR61A106KE19L |
+| C10, C11 | 2 | 2.2µF 16V X5R 10% (0603) capacitors Murata GRM188R61C225KE15D |
+| C12, C14, C15, C16, C17, C18, C20, C21, C26, C31, C32, C33 | 12 | 0.1µF 50V X7R 10% (0603) capacitors Murata GRM188R71H104KA93D |
+| C22, C24, C25, C28, C29, C30 | 6 | 12pF 50V C0G 5% (0603) capacitors Murata GRM1885C1H120JA01D |
+| C23, C27 | 2 | 1000pF 50V X7R 10% (0603) capacitors Murata GRM188R71H102KA01D |
+| D1 | 1 | Red LED Kingbright AP2012EC |
+| D2 | 1 | Green LED Kingbright APT2012CGCK |
+| J1 | 1 | 10-position 1.27mm x 1.27mm header FCI 20021121-00010C4LF |
+| J2 | 1 | 10-position fixed terminal block Phoenix Contact 1725737 |
+| J3 | 1 | 6-position 2.54mm header Molex 87898-0666 |
 
 Evaluates: MAX35103, MAX32620
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                 |
-|----------------|-------|-------------------------------------------------------------|
-| L1, L3, L4, L5 |     4 | 470Ω ferrite beads (0603) Murata BLM18PG471SN1D             |
-| L2             |     1 | 33µH 30% 0.45A inductor Bourns SRN3015TA-330M               |
-| R1, R2, R6     |     3 | 150Ω 0.5% 1/16W 25ppm (0603) resistors Susumu RR0816P-151-D |
-| R3, R5         |     2 | 470Ω 0.5% 1/16W 25ppm (0603) resistors Susumu RR0816P-471-D |
-| R4             |     1 | 1kΩ 0.5% 1/16W 25ppm (0603) resistor Susumu RR0816P-102-D   |
-| R7             |     1 | 22kΩ 0.5% 1/16W 25ppm (0603) resistor Susumu RR0816P-223-D  |
-| R8             |     1 | 510Ω 0.5% 1/16W 25ppm (0603) resistor Susumu RR0816P-511-D  |
-| R9             |     1 | 220Ω 0.5% 1/16W 25ppm (0603) resistor Susumu RR0816P-221-D  |
-| S1, S2         |     2 | 10-position coded rotary switches CTS 221AMA10R             |
-| U1             |     1 | 0.5A bridge rectifier Fairchild Semiconductor MB1S          |
-| U2             |     1 | Buck switching regulator Maxim MAX15062AATA+T               |
-| U3             |     1 | 1.2V LDO Maxim MAX1963AEZT120+T                             |
-| U4             |     1 | 1.8V LDO Maxim MAX8891EXK18+T                               |
-| U5             |     1 | Arm Cortex-M4 Maxim MAX32620ICQ+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L3, L4, L5 | 4 | 470Ω ferrite beads (0603) Murata BLM18PG471SN1D |
+| L2 | 1 | 33µH 30% 0.45A inductor Bourns SRN3015TA-330M |
+| R1, R2, R6 | 3 | 150Ω 0.5% 1/16W 25ppm (0603) resistors Susumu RR0816P-151-D |
+| R3, R5 | 2 | 470Ω 0.5% 1/16W 25ppm (0603) resistors Susumu RR0816P-471-D |
+| R4 | 1 | 1kΩ 0.5% 1/16W 25ppm (0603) resistor Susumu RR0816P-102-D |
+| R7 | 1 | 22kΩ 0.5% 1/16W 25ppm (0603) resistor Susumu RR0816P-223-D |
+| R8 | 1 | 510Ω 0.5% 1/16W 25ppm (0603) resistor Susumu RR0816P-511-D |
+| R9 | 1 | 220Ω 0.5% 1/16W 25ppm (0603) resistor Susumu RR0816P-221-D |
+| S1, S2 | 2 | 10-position coded rotary switches CTS 221AMA10R |
+| U1 | 1 | 0.5A bridge rectifier Fairchild Semiconductor MB1S |
+| U2 | 1 | Buck switching regulator Maxim MAX15062AATA+T |
+| U3 | 1 | 1.2V LDO Maxim MAX1963AEZT120+T |
+| U4 | 1 | 1.8V LDO Maxim MAX8891EXK18+T |
+| U5 | 1 | Arm Cortex-M4 Maxim MAX32620ICQ+ |
 
 │
 
@@ -180,47 +180,47 @@ Evaluates: MAX35103, MAX32620
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                   |
-|---------------|-------|-----------------------------------------------|
-| U6            |     1 | Time-to-digital converter Maxim MAX35103EHJ+  |
-| U7            |     1 | I/O buffer Fairchild Semiconductor NC7WZ16P6X |
-| U8            |     1 | Solid-state relay Omron G3VM-61GR1            |
-| U9, U13       |     2 | 40V TVS diodes STMicroelectronics SMAJ40CA-TR |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U6 | 1 | Time-to-digital converter Maxim MAX35103EHJ+ |
+| U7 | 1 | I/O buffer Fairchild Semiconductor NC7WZ16P6X |
+| U8 | 1 | Solid-state relay Omron G3VM-61GR1 |
+| U9, U13 | 2 | 40V TVS diodes STMicroelectronics SMAJ40CA-TR |
 
 ## Component Suppliers
 
-| SUPPLIER                                 | PHONE                    | WEBSITE                |
-|------------------------------------------|--------------------------|------------------------|
-| Audiowell                                | +86 20 84802041          | www.audiowell.com      |
-| Murata                                   | +81 75 951 9111          | www.murata.com         |
-| ON Semiconductor/Fairchild Semiconductor | 011 421 33 790 2910      | www.onsemi.com         |
-| STMicroelectronics                       | 1 (844) STMICRO          | www.st.com             |
-| Abracon                                  | (949)546-800             | www.abracon.com        |
-| ECS                                      | (913)782-7787            | www.ecsxtal.com        |
-| Omron                                    | (224)520-7650            | www.omron.com          |
-| CTS                                      | See website              | www.ctscorp.com        |
-| Susumu                                   | (201) 461-4861           | www.susumu.co.jp       |
-| Bourns                                   | (951) 781-5500 ext. 2778 | www.bourns.com         |
-| Phoenix Context                          | (717) 944-1300           | www.phoenixcontact.com |
-| Kingbright                               | +886 2 22499224          | www.kingbright.com     |
-| FCI                                      | 1 (800) 237-2374         | www.fci.com            |
-| TDK                                      | (516) 535-2600           | www.tdk.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Audiowell | +86 20 84802041 | www.audiowell.com |
+| Murata | +81 75 951 9111 | www.murata.com |
+| ON Semiconductor/Fairchild Semiconductor | 011 421 33 790 2910 | www.onsemi.com |
+| STMicroelectronics | 1 (844) STMICRO | www.st.com |
+| Abracon | (949)546-800 | www.abracon.com |
+| ECS | (913)782-7787 | www.ecsxtal.com |
+| Omron | (224)520-7650 | www.omron.com |
+| CTS | See website | www.ctscorp.com |
+| Susumu | (201) 461-4861 | www.susumu.co.jp |
+| Bourns | (951) 781-5500 ext. 2778 | www.bourns.com |
+| Phoenix Context | (717) 944-1300 | www.phoenixcontact.com |
+| Kingbright | +886 2 22499224 | www.kingbright.com |
+| FCI | 1 (800) 237-2374 | www.fci.com |
+| TDK | (516) 535-2600 | www.tdk.com |
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX35103EVKIT2# | EV Kit |
 
 Evaluates: MAX35103, MAX32620
 
-| DESIGNATION   |   QTY | DESCRIPTION                                   |
-|---------------|-------|-----------------------------------------------|
-| U10           |     1 | EEPROM Maxim DS28EL22Q+U                      |
-| U11           |     1 | Mbed module Maxim MAX32625PICO-CO             |
-| U12           |     1 | I/O voltage level shifter Maxim MAX13032EETE+ |
-| X1            |     1 | 4MHz crystal Abracon ABLS-4.000MHZ-B2-T       |
-| X2            |     1 | 32.768kHz crystal ECS ECS-.327-12.5-17X-C-TR  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U10 | 1 | EEPROM Maxim DS28EL22Q+U |
+| U11 | 1 | Mbed module Maxim MAX32625PICO-CO |
+| U12 | 1 | I/O voltage level shifter Maxim MAX13032EETE+ |
+| X1 | 1 | 4MHz crystal Abracon ABLS-4.000MHZ-B2-T |
+| X2 | 1 | 32.768kHz crystal ECS ECS-.327-12.5-17X-C-TR |
 
 │
 
@@ -268,9 +268,9 @@ Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/17           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

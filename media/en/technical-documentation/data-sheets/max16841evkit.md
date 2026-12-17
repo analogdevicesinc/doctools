@@ -9,18 +9,18 @@ The  EV  kit  is  designed  to  pass  EM55015  Class  B specifications  and  EN6
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| AC1, LED+     |     2 | Red test points                                                                 |
-| AC2, LED-     |     2 | White test points                                                               |
-| C1            |     1 | 0.022 F F Q 10%, 630V film capacitor Panasonic ECQE6223KF                       |
-| C2            |     1 | 47000pF Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H473K           |
-| C3            |     1 | 0.1 F F Q 10%, 400V film capacitor Panasonic ECQE4104KF                         |
-| C4            |     1 | 0.22 F F Q 10%, 400V film capacitor Panasonic ECQE4224kF                        |
-| C5            |     1 | 0.01 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E103K             |
-| C6            |     1 | 4.7 F F Q 20%, 50V X7R ceramic capacitor (1210) TDK C3225X7R1H475M              |
-| C7            |     1 | 1 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105KA            |
-| C8, C9        |     2 | 470 F F Q 20%, 35V electrolytic capacitors (10mm x 16mm) Rubycon 35ZLH470M10x16 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AC1, LED+ | 2 | Red test points |
+| AC2, LED- | 2 | White test points |
+| C1 | 1 | 0.022 F F Q 10%, 630V film capacitor Panasonic ECQE6223KF |
+| C2 | 1 | 47000pF Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H473K |
+| C3 | 1 | 0.1 F F Q 10%, 400V film capacitor Panasonic ECQE4104KF |
+| C4 | 1 | 0.22 F F Q 10%, 400V film capacitor Panasonic ECQE4224kF |
+| C5 | 1 | 0.01 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E103K |
+| C6 | 1 | 4.7 F F Q 20%, 50V X7R ceramic capacitor (1210) TDK C3225X7R1H475M |
+| C7 | 1 | 1 F F Q 10%, 50V X7R ceramic capacitor (0805) Murata GRM21BR71H105KA |
+| C8, C9 | 2 | 470 F F Q 20%, 35V electrolytic capacitors (10mm x 16mm) Rubycon 35ZLH470M10x16 |
 
 <!-- image -->
 
@@ -36,17 +36,17 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C10           |     1 | 2200pF Q 20%, 6.3kV ceramic capacitor Murata DECE33J222ZC4B           |
-| C11           |     1 | 4.7 F F Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C475K |
-| C12           |     1 | 10 F F Q 20%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E106M     |
-| C13           |     1 | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K |
-| C14           |     1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K  |
-| C15           |     1 | 1000pF Q 5%, 250V C0G ceramic capacitor (0805) TDK C2012C0G2E102J     |
-| C16           |     0 | Not installed, ceramic capacitor (0603)                               |
-| C17           |     1 | 33pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H330J        |
-| C18           |     1 | 22pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H220J        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 2200pF Q 20%, 6.3kV ceramic capacitor Murata DECE33J222ZC4B |
+| C11 | 1 | 4.7 F F Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C475K |
+| C12 | 1 | 10 F F Q 20%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E106M |
+| C13 | 1 | 0.1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K |
+| C14 | 1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K |
+| C15 | 1 | 1000pF Q 5%, 250V C0G ceramic capacitor (0805) TDK C2012C0G2E102J |
+| C16 | 0 | Not installed, ceramic capacitor (0603) |
+| C17 | 1 | 33pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H330J |
+| C18 | 1 | 22pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H220J |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -54,24 +54,24 @@ Ordering Information appears at end of data sheet.
 
 ## Features
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                       |
-|----------------------|-------|-------------------------------------------------------------------|
-| D1                   |     1 | 600V, 1A bridge rectifier (DFS) Vishay DF06S-E3/45                |
-| D2                   |     1 | 100V, 3A Schottky diode (SMB) Comchip CDBB3100-G                  |
-| D3, D7, D9, D12, D13 |     5 | 75V, 150mA diodes (SOD323F) Fairchild 1N4148WS                    |
-| D4, D6               |     2 | 400V, 1A rectifier diodes (SMA) Comchip CGRA4004-G                |
-| D5                   |     1 | 150V, 3W zener diode (SMB) ON Semi 1SMB5953BT3G                   |
-| D8                   |     1 | 15V, 500mW zener diode (SOD123) Fairchild MMSZ5245B               |
-| D10                  |     1 | 4.8V, 150mW zener diode (SOT523) Diodes Inc. BZX84C5V1T           |
-| D11                  |     1 | 600V, 1A rectifier(SMB) Vishay MURS160-E3/52T                     |
-| F1                   |     1 | 250V AC, 1.25A fuse Bel Fuse Inc RST 1.25                         |
-| L1, L2, L3           |     3 | 1000 F H inductors Coilcraft LPS6235-105ML                        |
-| N1                   |     1 | 600V, 2.4A n-channel MOSFET (DPAK) STMicroelectronics STD3NK60ZT4 |
-| N2, N4               |     2 | 400V n-channel MOSFETs (SOT223) Fairchild FQT1N60C                |
-| Q1                   |     1 | 35V, 50mA npn dual transistor (SOT363) Central Semi CMKT5088      |
-| Q2                   |     1 | 600V, 800mA thyristor (SOT223) ON Semi MCR08MT1G                  |
-| R1                   |     1 | 3 I Q 1%, 1/2W resistor (1206) Susumu RL1632R-3R00-F              |
-| R2                   |     1 | 150 I Q 5%, 3/4W resistor (1812) Panasonic-ECG ERJ-S12J151        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | 600V, 1A bridge rectifier (DFS) Vishay DF06S-E3/45 |
+| D2 | 1 | 100V, 3A Schottky diode (SMB) Comchip CDBB3100-G |
+| D3, D7, D9, D12, D13 | 5 | 75V, 150mA diodes (SOD323F) Fairchild 1N4148WS |
+| D4, D6 | 2 | 400V, 1A rectifier diodes (SMA) Comchip CGRA4004-G |
+| D5 | 1 | 150V, 3W zener diode (SMB) ON Semi 1SMB5953BT3G |
+| D8 | 1 | 15V, 500mW zener diode (SOD123) Fairchild MMSZ5245B |
+| D10 | 1 | 4.8V, 150mW zener diode (SOT523) Diodes Inc. BZX84C5V1T |
+| D11 | 1 | 600V, 1A rectifier(SMB) Vishay MURS160-E3/52T |
+| F1 | 1 | 250V AC, 1.25A fuse Bel Fuse Inc RST 1.25 |
+| L1, L2, L3 | 3 | 1000 F H inductors Coilcraft LPS6235-105ML |
+| N1 | 1 | 600V, 2.4A n-channel MOSFET (DPAK) STMicroelectronics STD3NK60ZT4 |
+| N2, N4 | 2 | 400V n-channel MOSFETs (SOT223) Fairchild FQT1N60C |
+| Q1 | 1 | 35V, 50mA npn dual transistor (SOT363) Central Semi CMKT5088 |
+| Q2 | 1 | 600V, 800mA thyristor (SOT223) ON Semi MCR08MT1G |
+| R1 | 1 | 3 I Q 1%, 1/2W resistor (1206) Susumu RL1632R-3R00-F |
+| R2 | 1 | 150 I Q 5%, 3/4W resistor (1812) Panasonic-ECG ERJ-S12J151 |
 
 <!-- image -->
 
@@ -79,33 +79,33 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| R3, R4        |     2 | 549k I Q 1%, 1/4W resistors (1206)                              |
-| R5            |     1 | 100 I Q 5% resistor (0805)                                      |
-| R6, R25       |     2 | 1k I Q 5%, 1/2W resistors (1210)                                |
-| R7, R8        |     2 | 2.1k I Q 1% resistors (0805)                                    |
-| R9            |     1 | 75k I Q 1%, 1/2W resistor (1210)                                |
-| R10, R11      |     2 | 100k I Q 1%, 1/4W resistors (1206)                              |
-| R12           |     1 | 33 I Q 5%, 1/2W resistor (1206) Vishay CRCW120633R0JNEAHP       |
-| R13           |     2 | 1.24M I Q 1% resistors (0603)                                   |
-| R14           |     1 | 22 I Q 5% resistor (0805)                                       |
-| R15, R16      |     2 | 604k I Q 1% resistors (1206)                                    |
-| R17           |     1 | 73.2k I Q 1%, 1/4W resistor (0603)                              |
-| R18           |     1 | 300 I Q 5%, 1W resistor Panasonic-ECG ERG-1SJ301A               |
-| R19           |     1 | 32.4k I Q 1% resistor (0603)                                    |
-| R20           |     1 | 20.5k I Q 1% resistor (0603)                                    |
-| R21, R26      |     2 | 12.1k I Q 1% resistors (0603)                                   |
-| R22           |     1 | 68.1k I Q 1% resistor (0805)                                    |
-| R23           |     1 | 430V transient/surge absorber Panasonic ERZV10D431              |
-| R24           |     1 | 0 I Q 5% resistor (0603)                                        |
-| R27, R28      |     2 | 332k I Q 1%, 1/4W resistors (1206)                              |
-| R29           |     1 | 78.7k I Q 1% resistor (0603)                                    |
-| R30           |     1 | 22k I Q 5% resistor (0603)                                      |
-| R31           |     1 | 150k I Q 5% resistor (0603)                                     |
-| T1            |     1 | 350mA, 1.17:6.84:4.19:1 transformer Würth 750815148             |
-| U1            |     1 | Dimmable offline LED lamps controller (8 SO) Maxim MAX16841ASA+ |
-| -             |     1 | PCB: MAX16841 EVALUATION KIT                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3, R4 | 2 | 549k I Q 1%, 1/4W resistors (1206) |
+| R5 | 1 | 100 I Q 5% resistor (0805) |
+| R6, R25 | 2 | 1k I Q 5%, 1/2W resistors (1210) |
+| R7, R8 | 2 | 2.1k I Q 1% resistors (0805) |
+| R9 | 1 | 75k I Q 1%, 1/2W resistor (1210) |
+| R10, R11 | 2 | 100k I Q 1%, 1/4W resistors (1206) |
+| R12 | 1 | 33 I Q 5%, 1/2W resistor (1206) Vishay CRCW120633R0JNEAHP |
+| R13 | 2 | 1.24M I Q 1% resistors (0603) |
+| R14 | 1 | 22 I Q 5% resistor (0805) |
+| R15, R16 | 2 | 604k I Q 1% resistors (1206) |
+| R17 | 1 | 73.2k I Q 1%, 1/4W resistor (0603) |
+| R18 | 1 | 300 I Q 5%, 1W resistor Panasonic-ECG ERG-1SJ301A |
+| R19 | 1 | 32.4k I Q 1% resistor (0603) |
+| R20 | 1 | 20.5k I Q 1% resistor (0603) |
+| R21, R26 | 2 | 12.1k I Q 1% resistors (0603) |
+| R22 | 1 | 68.1k I Q 1% resistor (0805) |
+| R23 | 1 | 430V transient/surge absorber Panasonic ERZV10D431 |
+| R24 | 1 | 0 I Q 5% resistor (0603) |
+| R27, R28 | 2 | 332k I Q 1%, 1/4W resistors (1206) |
+| R29 | 1 | 78.7k I Q 1% resistor (0603) |
+| R30 | 1 | 22k I Q 5% resistor (0603) |
+| R31 | 1 | 150k I Q 5% resistor (0603) |
+| T1 | 1 | 350mA, 1.17:6.84:4.19:1 transformer Würth 750815148 |
+| U1 | 1 | Dimmable offline LED lamps controller (8 SO) Maxim MAX16841ASA+ |
+| - | 1 | PCB: MAX16841 EVALUATION KIT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -136,21 +136,21 @@ The MAX16841 EV kit demonstrates the MAX16841 LED driver IC. The device is an av
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Bel Fuse Inc.                          | 201-432-0463 | www.belfuse.com             |
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Bel Fuse Inc. | 201-432-0463 | www.belfuse.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| ON Semiconductor                       | 602-244-6600 | www.onsemi.com              |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Rubycon Corp.                          | 408-467-3864 | www.rubycon.com             |
-| Susumu International USA               | 208-328-0307 | www.susumu-usa.com          |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
-| Würth Electronik GmbH & Co. KG         | 201-785-8800 | www.we-online.com           |
+| ON Semiconductor | 602-244-6600 | www.onsemi.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Rubycon Corp. | 408-467-3864 | www.rubycon.com |
+| Susumu International USA | 208-328-0307 | www.susumu-usa.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note: Indicate you are using the MAX16841 when contacting these component suppliers.
 
@@ -192,24 +192,24 @@ The EV kit was tested with 8 LEDs for dimmer compatibility. Table 1 list the dim
 
 Table 1. Recommended Dimmers Tested on EV Kit
 
-| DIMMER                |
-|-----------------------|
+| DIMMER |
+| - |
 | Busch-Jaeger 6513-102 |
-| Busch-Jaeger 9250     |
+| Busch-Jaeger 9250 |
 | Busch-Jaeger GER 2247 |
-| Busch 2250            |
-| Busch 6519            |
-| Berker 2875           |
-| Berker 2874           |
-| Berker 2873           |
-| Merten 5724           |
-| Berker 2885           |
-| Berker 2875           |
-| Lutron GLS09-C02889   |
-| ABB STD50-3           |
-| Clipsal 32E450LM      |
-| Clipsal 32E450UDM     |
-| Clipsal 32E450TM      |
+| Busch 2250 |
+| Busch 6519 |
+| Berker 2875 |
+| Berker 2874 |
+| Berker 2873 |
+| Merten 5724 |
+| Berker 2885 |
+| Berker 2875 |
+| Lutron GLS09-C02889 |
+| ABB STD50-3 |
+| Clipsal 32E450LM |
+| Clipsal 32E450UDM |
+| Clipsal 32E450TM |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -309,18 +309,18 @@ Figure 16. Efficiency vs. Line Voltage
 
 ## Table 2. Performance Data with 8 Series LEDs
 
-|   FREQUENCY (Hz) |   VIN (V) |   PIN (W) |   ILED (mA) |   VLED (V) |   POUT (W) |   EFFICIENCY (%) |   POWER FACTOR |
-|------------------|-----------|-----------|-------------|------------|------------|------------------|----------------|
-|               60 |        90 |      6.84 |         248 |       22.6 |       5.61 |               82 |          0.948 |
-|               60 |       110 |      8.03 |         291 |       22.8 |       6.68 |             83.1 |           0.94 |
-|               60 |       120 |      8.57 |         312 |       22.9 |       7.17 |             83.6 |          0.935 |
-|               60 |       130 |      9.08 |         329 |         23 |       7.58 |             83.4 |           0.93 |
-|               50 |       185 |     11.05 |         398 |       23.3 |       9.28 |             83.9 |          0.895 |
-|               50 |       200 |     11.42 |         410 |       23.3 |        9.6 |               84 |          0.883 |
-|               50 |       215 |     11.69 |         419 |       23.3 |       9.77 |             83.5 |           0.87 |
-|               50 |       230 |      11.9 |         422 |       23.3 |       9.87 |             82.9 |          0.854 |
-|               50 |       245 |        12 |         424 |       23.3 |       9.89 |             82.4 |          0.835 |
-|               50 |       265 |     11.97 |         419 |       23.3 |       9.78 |             81.7 |          0.809 |
+| FREQUENCY (Hz) | VIN (V) | PIN (W) | ILED (mA) | VLED (V) | POUT (W) | EFFICIENCY (%) | POWER FACTOR |
+| - | - | - | - | - | - | - | - |
+| 60 | 90 | 6.84 | 248 | 22.6 | 5.61 | 82 | 0.948 |
+| 60 | 110 | 8.03 | 291 | 22.8 | 6.68 | 83.1 | 0.94 |
+| 60 | 120 | 8.57 | 312 | 22.9 | 7.17 | 83.6 | 0.935 |
+| 60 | 130 | 9.08 | 329 | 23 | 7.58 | 83.4 | 0.93 |
+| 50 | 185 | 11.05 | 398 | 23.3 | 9.28 | 83.9 | 0.895 |
+| 50 | 200 | 11.42 | 410 | 23.3 | 9.6 | 84 | 0.883 |
+| 50 | 215 | 11.69 | 419 | 23.3 | 9.77 | 83.5 | 0.87 |
+| 50 | 230 | 11.9 | 422 | 23.3 | 9.87 | 82.9 | 0.854 |
+| 50 | 245 | 12 | 424 | 23.3 | 9.89 | 82.4 | 0.835 |
+| 50 | 265 | 11.97 | 419 | 23.3 | 9.78 | 81.7 | 0.809 |
 
 <!-- image -->
 
@@ -341,9 +341,9 @@ The EV kit can be modified for nondimming applications. To configure the EV kit 
 - Remove all components shown in blocks 1-4 (i.e., C2, C4, C11; D4, D10, D12; R3-R6, R18, R25, R30, R31; N4, Q2)
 - Short	components	R2	and	D6
 
-| EDIT PEAK LIST (Final Measurement Results)                                                                                             | EDIT PEAK LIST (Final Measurement Results)                                                                  | EDIT PEAK LIST (Final Measurement Results)                                                                            | EDIT PEAK LIST (Final Measurement Results)                                                    |
-|----------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
-| Tracel: Trace2: Trace3:                                                                                                                | C15_QP1 CI5_AVG1                                                                                            | C15_QP1 CI5_AVG1                                                                                                      | C15_QP1 CI5_AVG1                                                                              |
+| EDIT PEAK LIST (Final Measurement Results) | EDIT PEAK LIST (Final Measurement Results) | EDIT PEAK LIST (Final Measurement Results) | EDIT PEAK LIST (Final Measurement Results) |
+| - | - | - | - |
+| Tracel: Trace2: Trace3: | C15_QP1 CI5_AVG1 | C15_QP1 CI5_AVG1 | C15_QP1 CI5_AVG1 |
 | TRACE 1 QuasiFeak 2 Average 2 Averag= 1 Quasi Feak 2 1 Quasi Peak 1 Quaai Peak 1 Quasi Peak 2 Average 2 Average 1 Quasi Peak 2 Average | FREQUENCY 646 kHz 574 kHz 646 kHz 582 k且z 502 k且z 1.022 MHz 730 kHz 862 kHz 214 k且z 150 k且z 774 kHz 286 K丑z | LEVELdBμV 50.22 N 4 0 . 07 N 3 9 .4 4 N 48 .97 N 38 .27 N 46 .58 N 82*9F N 4 6 . 07 N EO*EF N 45 .25 N p6*F N 37.99 N | DELTALIMITdB -5.77 -5 .92 -6.55 -7 .02 -7.72 -9 .42 -9.71 -9 .92 -10.01 -10.74 -12 .05 -12.65 |
 
 <!-- image -->
@@ -404,18 +404,18 @@ Figure 22. Efficiency vs. Line Voltage (Nondimming)
 
 ## Table 3. EV Kit Performance without Dimming
 
-|   FREQUENCY (Hz) |   VIN (V) |   PIN (W) |   I LED (mA) |   VLED (V) |   POUT (W) |   EFFICIENCY (%) |   POWER FACTOR |
-|------------------|-----------|-----------|--------------|------------|------------|------------------|----------------|
-|               60 |        90 |      6.86 |          251 |       23.2 |       5.84 |             85.1 |          0.956 |
-|               60 |       110 |       8.0 |          296 |       23.2 |       6.89 |             86.1 |          0.952 |
-|               60 |       120 |      8.54 |          316 |       23.3 |       7.39 |             86.5 |          0.949 |
-|               60 |       130 |      8.99 |          333 |       23.3 |       7.78 |             86.5 |          0.945 |
-|               50 |       185 |     11.06 |          402 |       23.3 |       9.43 |             85.3 |          0.935 |
-|               50 |       200 |     11.36 |          414 |       23.4 |       9.69 |             85.3 |          0.934 |
-|               50 |       215 |     11.64 |          421 |       23.4 |       9.87 |             84.8 |          0.931 |
-|               50 |       230 |      11.8 |          427 |       23.4 |       9.98 |             84.6 |          0.926 |
-|               50 |       245 |     11.87 |          425 |       23.4 |       9.96 |             83.9 |           0.92 |
-|               50 |       265 |     11.82 |          422 |       23.4 |       9.88 |             83.6 |          0.912 |
+| FREQUENCY (Hz) | VIN (V) | PIN (W) | I LED (mA) | VLED (V) | POUT (W) | EFFICIENCY (%) | POWER FACTOR |
+| - | - | - | - | - | - | - | - |
+| 60 | 90 | 6.86 | 251 | 23.2 | 5.84 | 85.1 | 0.956 |
+| 60 | 110 | 8.0 | 296 | 23.2 | 6.89 | 86.1 | 0.952 |
+| 60 | 120 | 8.54 | 316 | 23.3 | 7.39 | 86.5 | 0.949 |
+| 60 | 130 | 8.99 | 333 | 23.3 | 7.78 | 86.5 | 0.945 |
+| 50 | 185 | 11.06 | 402 | 23.3 | 9.43 | 85.3 | 0.935 |
+| 50 | 200 | 11.36 | 414 | 23.4 | 9.69 | 85.3 | 0.934 |
+| 50 | 215 | 11.64 | 421 | 23.4 | 9.87 | 84.8 | 0.931 |
+| 50 | 230 | 11.8 | 427 | 23.4 | 9.98 | 84.6 | 0.926 |
+| 50 | 245 | 11.87 | 425 | 23.4 | 9.96 | 83.9 | 0.92 |
+| 50 | 265 | 11.82 | 422 | 23.4 | 9.88 | 83.6 | 0.912 |
 
 <!-- image -->
 
@@ -479,8 +479,8 @@ Figure 29. MAX16841 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16841EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -489,8 +489,8 @@ Figure 29. MAX16841 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

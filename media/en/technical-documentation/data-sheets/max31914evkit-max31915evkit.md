@@ -53,14 +53,14 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Description of Jumpers
 
-| JUMPER    | DESCRIPTION                                                                                                                                                      |
-|-----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J2        | RIREF: Connects R1 to the RIREF pin.                                                                                                                             |
-| J6*       | DB0: Pulls DB0 down to GND. Used to select digital glitch filter.                                                                                                |
-| J6*       | DB1: Pulls DB1 down to GND. Used to select digital glitch filter.                                                                                                |
-| J6*       | VTSELECT: Pulls VTSELECT down to GND to set the field input trip points to CMOS-compatible logic. See the CMOS Logic-Compatible Levels section for more details. |
-| J7        | Bypass LEDs: Connects return path RTX to GND to bypass the LED.                                                                                                  |
-| FIN1-FIN8 | Field Inputs Pullup: Connects field input FINX to VIN.                                                                                                           |
+| JUMPER | DESCRIPTION |
+| - | - |
+| J2 | RIREF: Connects R1 to the RIREF pin. |
+| J6* | DB0: Pulls DB0 down to GND. Used to select digital glitch filter. |
+| J6* | DB1: Pulls DB1 down to GND. Used to select digital glitch filter. |
+| J6* | VTSELECT: Pulls VTSELECT down to GND to set the field input trip points to CMOS-compatible logic. See the CMOS Logic-Compatible Levels section for more details. |
+| J7 | Bypass LEDs: Connects return path RTX to GND to bypass the LED. |
+| FIN1-FIN8 | Field Inputs Pullup: Connects field input FINX to VIN. |
 
 Evaluate: MAX31914
 
@@ -82,24 +82,24 @@ To  set  the  input  trip  points  to  CMOS  logic  compatiable levels,  populat
 
 ## Table 2. Description of LEDs (D1-D11)
 
-| LED   | COLOR   | DESCRIPTION                                                                                                                   |
-|-------|---------|-------------------------------------------------------------------------------------------------------------------------------|
-| D1-D8 | Red     | Field Inputs: Field input is logic-high.                                                                                      |
-| D10   | Red     | FAULT : The device has detected a fault. Either the field-supply voltage is too low, the IC temperature is too high, or both. |
-| D11   | Red     | UVFAULT : The device has an undervoltage fault indicat- ing the field supply voltage is too low.                              |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D1-D8 | Red | Field Inputs: Field input is logic-high. |
+| D10 | Red | FAULT : The device has detected a fault. Either the field-supply voltage is too low, the IC temperature is too high, or both. |
+| D11 | Red | UVFAULT : The device has an undervoltage fault indicat- ing the field supply voltage is too low. |
 
 ## MAX31914/MAX31915 Evaluation KitV
 
 ## Component Suppliers
 
-| SUPPLIER         | WEBSITE                |
-|------------------|------------------------|
-| Bourns           | www.bourns.com         |
-| ON Semiconductor | www.onsemi.com         |
-| Phoenix Contact  | www.phoenixcontact.com |
-| TE Connectivity  | www.te.com             |
-| TDK Corp.        | www.tdk.com            |
-| Vishay           | www.vishay.com         |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Bourns | www.bourns.com |
+| ON Semiconductor | www.onsemi.com |
+| Phoenix Contact | www.phoenixcontact.com |
+| TE Connectivity | www.te.com |
+| TDK Corp. | www.tdk.com |
+| Vishay | www.vishay.com |
 
 Note:
 
@@ -115,8 +115,8 @@ See the following links for component information, PCB files, and schematics:
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31914EVKIT# | EV Kit |
 | MAX31915EVKIT# | EV Kit |
 
@@ -130,10 +130,10 @@ MAX31915
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                     | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------|-----------------|
-|                 0 | 8/13            | Initial release                                 | -               |
-|                 1 | 5/15            | Added MAX31914 information to EV kit data sheet | 1-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/13 | Initial release | - |
+| 1 | 5/15 | Added MAX31914 information to EV kit data sheet | 1-7 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 
@@ -1961,30 +1961,30 @@ CO0
 
 ## BILLS OF MATERIALS (BOM) 5/15 Revision
 
-| Comment                                                          | Designator                                 |   Quan | PN#                 | MFG                          |
-|------------------------------------------------------------------|--------------------------------------------|--------|---------------------|------------------------------|
-| 0.1uF                                                            | C1, C12                                    |      2 | CGA4J2X7R2A104K     | TDK                          |
-| 4.7uF                                                            | C2                                         |      1 | CGA4J3X5R1H475K     | TDK                          |
-| 10uF 60V                                                         | C11                                        |      1 | C5750X7S2A106M      | TDK                          |
-| 36V ZEN                                                          | D9                                         |      1 | 1SMB36AT3G          | ON Semi                      |
-| LED                                                              | D1, D2, D3, D4, D5, D6, D7, D8, D10, D11   |     10 | HSMS-C170           | Avago Technologies           |
-| Phoenix Contact 1984617                                          | J1                                         |      1 | 1984617             | Phoenix Contact              |
-| CON10                                                            | J5                                         |      1 | 1-282834-0          | TE Connectivity              |
-| RIREF, FIN1, FIN2, FIN3, FIN4, FIN5, FIN6, FIN7 FIN8, VCC, RIREF | J2, J15, J16, J17, J18, J19, J20, J21, J22 |      9 | 961102-6404-AR      | 3M                           |
-| 15k 1/8w                                                         | R1                                         |      1 | CRCW080515K0FKEA    | Vishay/Dale                  |
-| 150 1/3w MELF                                                    | R2                                         |      1 | MMB02070C1500FB20 0 | Vishay                       |
-| 2.2k 1/4w MELF                                                   | R3, R4, R5, R6, R7, R8, R9, R10            |      8 | MMA02040C2201FB30 0 | Vishay                       |
-| 3.3k                                                             | R11, R12                                   |      2 | CRCW0805560RFKEA    | Vishay/Dale                  |
-| GND                                                              | TP1, TP2                                   |      2 | 5001                | Keystone (02- TPMINI5001-00) |
-| 5V                                                               | TP5                                        |      1 | 5000                | Keystone (02- TPMINI5000-00) |
-| 4700pF - 2kV Caps                                                | C13, C14                                   |      2 | 1812GC472KAT1A      | AVX                          |
-| 1nF- 1kV                                                         | C21, C22                                   |      8 | C0805C102KDRACTU    | Kemet                        |
-| Jumpers                                                          |                                            |      9 | 969102-0000-DA      | 3M                           |
-| CON                                                              | J3                                         |        | M20-9991245         |                              |
-|                                                                  |                                            |      1 |                     | Harwin                       |
-| HDR_6PIN                                                         | J6                                         |      1 | 961206-6404-AR      | 3M                           |
-| HDR_16PIN                                                        | J7                                         |      1 | 961216-6404-AR      | 3M                           |
+| Comment | Designator | Quan | PN# | MFG |
+| - | - | - | - | - |
+| 0.1uF | C1, C12 | 2 | CGA4J2X7R2A104K | TDK |
+| 4.7uF | C2 | 1 | CGA4J3X5R1H475K | TDK |
+| 10uF 60V | C11 | 1 | C5750X7S2A106M | TDK |
+| 36V ZEN | D9 | 1 | 1SMB36AT3G | ON Semi |
+| LED | D1, D2, D3, D4, D5, D6, D7, D8, D10, D11 | 10 | HSMS-C170 | Avago Technologies |
+| Phoenix Contact 1984617 | J1 | 1 | 1984617 | Phoenix Contact |
+| CON10 | J5 | 1 | 1-282834-0 | TE Connectivity |
+| RIREF, FIN1, FIN2, FIN3, FIN4, FIN5, FIN6, FIN7 FIN8, VCC, RIREF | J2, J15, J16, J17, J18, J19, J20, J21, J22 | 9 | 961102-6404-AR | 3M |
+| 15k 1/8w | R1 | 1 | CRCW080515K0FKEA | Vishay/Dale |
+| 150 1/3w MELF | R2 | 1 | MMB02070C1500FB20 0 | Vishay |
+| 2.2k 1/4w MELF | R3, R4, R5, R6, R7, R8, R9, R10 | 8 | MMA02040C2201FB30 0 | Vishay |
+| 3.3k | R11, R12 | 2 | CRCW0805560RFKEA | Vishay/Dale |
+| GND | TP1, TP2 | 2 | 5001 | Keystone (02- TPMINI5001-00) |
+| 5V | TP5 | 1 | 5000 | Keystone (02- TPMINI5000-00) |
+| 4700pF - 2kV Caps | C13, C14 | 2 | 1812GC472KAT1A | AVX |
+| 1nF- 1kV | C21, C22 | 8 | C0805C102KDRACTU | Kemet |
+| Jumpers |  | 9 | 969102-0000-DA | 3M |
+| CON | J3 |  | M20-9991245 |  |
+|  |  | 1 |  | Harwin |
+| HDR_6PIN | J6 | 1 | 961206-6404-AR | 3M |
+| HDR_16PIN | J7 | 1 | 961216-6404-AR | 3M |
 
-| UVFAULT, FAULT   | TP3, TP4   |   2 | 5004   | Keystone (02- TPMINI5004-00)   |
-|------------------|------------|-----|--------|--------------------------------|
-| MAX31914/1 5     | U1         |   1 |        |                                |
+| UVFAULT, FAULT | TP3, TP4 | 2 | 5004 | Keystone (02- TPMINI5004-00) |
+| - | - | - | - | - |
+| MAX31914/1 5 | U1 | 1 |  |  |

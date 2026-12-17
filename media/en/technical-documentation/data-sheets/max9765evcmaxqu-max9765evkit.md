@@ -17,18 +17,18 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## MAX9765 EV System
 
-| PART         |   QTY | DESCRIPTION            |
-|--------------|-------|------------------------|
-| MAX9765EVKIT |     1 | MAX9765 EV kit         |
-| CMAXQUSB+    |     1 | Serial interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX9765EVKIT | 1 | MAX9765 EV kit |
+| CMAXQUSB+ | 1 | Serial interface board |
 
 ## MAX9765 EV Kit
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                      |
-|-----------------------|-------|------------------------------------------------------------------|
-| C1-C4                 |     4 | 0.68µF ±10%, 20V tantalum capacitors (R-case) AVX TAJR684K020    |
-| C5, C6                |     2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J  |
-| C8, C9, C10, C14, C15 |     5 | 1.0µF ±20%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4 | 4 | 0.68µF ±10%, 20V tantalum capacitors (R-case) AVX TAJR684K020 |
+| C5, C6 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J |
+| C8, C9, C10, C14, C15 | 5 | 1.0µF ±20%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105M |
 
 ## Features
 
@@ -48,25 +48,25 @@ SMBus is a trademark of Intel Corp. Windows is a registered trademark of Microso
 
 ## Ordering Information
 
-| PART            | TEMP RANGE   | IC PACKAGE   | SMBus INTERFACE TYPE   |
-|-----------------|--------------|--------------|------------------------|
-| MAX9765EVKIT    | 0°C to +70°C | 32 Thin QFN  | Not included           |
-| MAX9765EVCMAXQU | 0°C to +70°C | 32 Thin QFN  | CMAXQUSB               |
+| PART | TEMP RANGE | IC PACKAGE | SMBus INTERFACE TYPE |
+| - | - | - | - |
+| MAX9765EVKIT | 0°C to +70°C | 32 Thin QFN | Not included |
+| MAX9765EVCMAXQU | 0°C to +70°C | 32 Thin QFN | CMAXQUSB |
 
 Note: The MAX9765 EV kit software is provided with the MAX9765EVKIT. However, the CMAXQUSB board is required to interface the EV kit to the computer when using the software.
 
 ## Component Lists
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C11, C12, C13 |     3 | 220µF ±20%, 10V tantalum capacitors (Y-case) AVX TPSY227M010R0200 Sprague 592D227X0010V2T |
-| C16           |     1 | 1.0µF ±10%, 10V tantalum capacitor (R-case) AVX TAJR105K010                               |
-| C17, C18      |     2 | 100µF ±10%, 6.3V tantalum capacitors (W-case) AVX TAJW107K006                             |
-| R1-R6         |     6 | 15k Ω ±1% resistors (0402)                                                                |
-| R7, R8, R9    |     3 | 10k Ω ±5% resistors (0402)                                                                |
-| R11-R14       |     4 | 100k Ω ±5% resistors (0402)                                                               |
-| R15           |     1 | 680k Ω ±5% resistor (0402)                                                                |
-| R16, R17      |     0 | Not installed, resistors (0402)                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11, C12, C13 | 3 | 220µF ±20%, 10V tantalum capacitors (Y-case) AVX TPSY227M010R0200 Sprague 592D227X0010V2T |
+| C16 | 1 | 1.0µF ±10%, 10V tantalum capacitor (R-case) AVX TAJR105K010 |
+| C17, C18 | 2 | 100µF ±10%, 6.3V tantalum capacitors (W-case) AVX TAJW107K006 |
+| R1-R6 | 6 | 15k Ω ±1% resistors (0402) |
+| R7, R8, R9 | 3 | 10k Ω ±5% resistors (0402) |
+| R11-R14 | 4 | 100k Ω ±5% resistors (0402) |
+| R15 | 1 | 680k Ω ±5% resistor (0402) |
+| R16, R17 | 0 | Not installed, resistors (0402) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -78,25 +78,25 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Lists (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                    |
-|---------------|-------|------------------------------------------------|
-| R18           |     1 | 2k Ω ±1% resistor (0402)                       |
-| R19           |     0 | Not installed, resistor (0402)                 |
-| R20           |     1 | 47k Ω ±5% resistor (0402)                      |
-| J1, J3        |     2 | Phono jacks (white)                            |
-| J2, J4        |     2 | Phono jacks (red)                              |
-| J5            |     1 | Switched stereo headphone jack (3.5mm dia)     |
-| J6            |     1 | 2 x 10 right-angle female receptacle           |
-| J7            |     1 | Phono jack (black)                             |
-| J8            |     1 | Nonswitched stereo headphone jack (3.5mm dia)  |
-| JU1           |     1 | 2-pin header                                   |
-| JU2           |     1 | 3-pin header                                   |
-| JU3           |     1 | Jumper (2 x 4-pin header)                      |
-| TB1, TB2      |     2 | 2-circuit terminal blocks                      |
-| U1            |     1 | MAX9765ETJ (32-pin thin QFN)                   |
-| -             |     3 | Shunts                                         |
-| -             |     1 | PCB: MAX9765 Evaluation Kit                    |
-| -             |     1 | Software disk (CD-ROM), MAX9765 evaluation kit |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R18 | 1 | 2k Ω ±1% resistor (0402) |
+| R19 | 0 | Not installed, resistor (0402) |
+| R20 | 1 | 47k Ω ±5% resistor (0402) |
+| J1, J3 | 2 | Phono jacks (white) |
+| J2, J4 | 2 | Phono jacks (red) |
+| J5 | 1 | Switched stereo headphone jack (3.5mm dia) |
+| J6 | 1 | 2 x 10 right-angle female receptacle |
+| J7 | 1 | Phono jack (black) |
+| J8 | 1 | Nonswitched stereo headphone jack (3.5mm dia) |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| JU3 | 1 | Jumper (2 x 4-pin header) |
+| TB1, TB2 | 2 | 2-circuit terminal blocks |
+| U1 | 1 | MAX9765ETJ (32-pin thin QFN) |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX9765 Evaluation Kit |
+| - | 1 | Software disk (CD-ROM), MAX9765 evaluation kit |
 
 ## Functional Diagram
 
@@ -104,11 +104,11 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| AVX Corp.  | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Sprague    | 402-563-6866 | 402-563-6296 | www.vishay.com        |
-| TDK Corp.  | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX Corp. | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Sprague | 402-563-6866 | 402-563-6296 | www.vishay.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9765 when contacting these component suppliers.
 
@@ -251,27 +251,27 @@ Jumper JU2 controls the hardware shutdown function of the MAX9765 EV kit. This s
 
 Table 1. Shunt Settings for SMBus Address
 
-| JUMPER   | SHUNT POSITION   | MAX9765 ADDRESS PIN   | MAX9765 ADDRESS   | MAX9765 ADDRESS   |
-|----------|------------------|-----------------------|-------------------|-------------------|
-| JUMPER   | SHUNT POSITION   | MAX9765 ADDRESS PIN   | BINARY            | HEXADECIMAL       |
-| JU3      | 1-2*             | V DD                  | 1001 001Y         | 0x92h             |
-| JU3      | 3-4              | SCL                   | 1001 011Y         | 0x96h             |
-| JU3      | 5-6              | SDA                   | 1001 010Y         | 0x94h             |
-| JU3      | 7-8              | SGND                  | 1001 000Y         | 0x90h             |
+| JUMPER | SHUNT POSITION | MAX9765 ADDRESS PIN | MAX9765 ADDRESS | MAX9765 ADDRESS |
+| - | - | - | - | - |
+| JUMPER | SHUNT POSITION | MAX9765 ADDRESS PIN | BINARY | HEXADECIMAL |
+| JU3 | 1-2* | V DD | 1001 001Y | 0x92h |
+| JU3 | 3-4 | SCL | 1001 011Y | 0x96h |
+| JU3 | 5-6 | SDA | 1001 010Y | 0x94h |
+| JU3 | 7-8 | SGND | 1001 000Y | 0x90h |
 
 Table 2. Shutdown Selection
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION       |
-|----------|------------------|-------------------|
-| JU2      | 1-2*             | MAX9765 enabled   |
-| JU2      | 2-3              | MAX9765 shut down |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | MAX9765 enabled |
+| JU2 | 2-3 | MAX9765 shut down |
 
 Table 3. Manual Headphone Sense Control
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                              |
-|----------|------------------|--------------------------------------------------------------------------|
-| JU1      | Installed*       | MAX9765 EV kit headphone sense controlled by the insertion of headphones |
-| JU1      | Not installed    | MAX9765 EV kit headphone sense switch forced open                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed* | MAX9765 EV kit headphone sense controlled by the insertion of headphones |
+| JU1 | Not installed | MAX9765 EV kit headphone sense switch forced open |
 
 ## Manual Headphone Sense Control
 

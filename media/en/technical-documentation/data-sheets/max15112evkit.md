@@ -5,16 +5,16 @@
 
 The  MAX15112  evaluation  kit  (EV  kit)  provides  a  proven  design  to  evaluate  the  MAX15112  high-efficiency, 12A,  step-down  regulator  with  integrated  switches  in a  24-bump  wafer-level  package  (WLP).  The  EV  kit  is preset for 1.5V output at load currents up to 12A from a 2.7V to 5.5V input supply. The device features a 1MHz fixed  switching  frequency,  which  allows  the  EV  kit  to achieve  an  all-ceramic  capacitor  design  and  fast  transient responses.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 22 F F Q 20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J226M     |
-| C5            |     0 | Not installed, ceramic capacitor (0603)                                 |
-| C7, C8        |     2 | 100 F F Q 10%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J107M |
-| C9, C10       |     0 | Not installed, ceramic capacitors (1206)                                |
-| C11           |     1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K     |
-| C13           |     1 | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K  |
-| C14           |     1 | 22pF Q 5%, 50V ceramic capacitor (0603) Murata GRM1885C1H220J           |
-| C15           |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 22 F F Q 20%, 6.3V X5R ceramic capacitors (1206) TDK C3216X5R0J226M |
+| C5 | 0 | Not installed, ceramic capacitor (0603) |
+| C7, C8 | 2 | 100 F F Q 10%, 6.3V X5R ceramic capacitors (1206) Murata GRM31CR60J107M |
+| C9, C10 | 0 | Not installed, ceramic capacitors (1206) |
+| C11 | 1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K |
+| C13 | 1 | 0.47 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C474K |
+| C14 | 1 | 22pF Q 5%, 50V ceramic capacitor (0603) Murata GRM1885C1H220J |
+| C15 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K |
 
 ## MAX15112 Evaluation Kit Evaluates: MAX15112
 
@@ -33,28 +33,28 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                   |
-|--------------------|-------|-----------------------------------------------------------------------------------------------|
-| C16                |     1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K Murata GRM188R71H104K      |
-| C18                |     1 | 1500pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152K                          |
-| C19, C20           |     2 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106K                        |
-| C21, C22           |     2 | 1000 F F Q 20%, 10V aluminum electrolytic capacitors (10.3mm x 10.3mm) Panasonic EEEFP1A102AP |
-| C23                |     1 | 2.2 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R61C225K TDK C1608X5R1C225K      |
-| IN, OUT, PGND (x2) |     4 | Binding posts                                                                                 |
-| JU1                |     1 | 2-pin header                                                                                  |
-| JU2                |     1 | 3-pin header                                                                                  |
-| L1                 |     1 | 0.22 F H, 21A inductor Vishay IHLP2525BD01R22M01                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C16 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K Murata GRM188R71H104K |
+| C18 | 1 | 1500pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H152K |
+| C19, C20 | 2 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106K |
+| C21, C22 | 2 | 1000 F F Q 20%, 10V aluminum electrolytic capacitors (10.3mm x 10.3mm) Panasonic EEEFP1A102AP |
+| C23 | 1 | 2.2 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R61C225K TDK C1608X5R1C225K |
+| IN, OUT, PGND (x2) | 4 | Binding posts |
+| JU1 | 1 | 2-pin header |
+| JU2 | 1 | 3-pin header |
+| L1 | 1 | 0.22 F H, 21A inductor Vishay IHLP2525BD01R22M01 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                  |
-|---------------|-------|------------------------------|
-| R1            |     1 | 3.32k I Q 1% resistor (0603) |
-| R2            |     1 | 2.21k I Q 1% resistor (0603) |
-| R3            |     1 | 5.23k I Q 1% resistor (0603) |
-| R4, R5        |     2 | 100k I Q 5% resistors (0603) |
-| R6            |     1 | 100 I Q 5% resistor (0603)   |
-| R7            |     1 | 4.7 I Q 5% resistor (0603)   |
-| R8            |     1 | 1 I Q 1% resistor (0805)     |
-| R12           |     1 | 10 I Q 1% resistor (0603)    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 3.32k I Q 1% resistor (0603) |
+| R2 | 1 | 2.21k I Q 1% resistor (0603) |
+| R3 | 1 | 5.23k I Q 1% resistor (0603) |
+| R4, R5 | 2 | 100k I Q 5% resistors (0603) |
+| R6 | 1 | 100 I Q 5% resistor (0603) |
+| R7 | 1 | 4.7 I Q 5% resistor (0603) |
+| R8 | 1 | 1 I Q 1% resistor (0805) |
+| R12 | 1 | 10 I Q 1% resistor (0603) |
 
 ## Procedure
 
@@ -75,21 +75,21 @@ The  EV  kit  is  fully  assembled  and  tested.  Follow  the steps below to ver
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| R13           |     1 | 0 I Q 5% resistor (0603)                                    |
-| R14           |     1 | 470 I Q 5% resistor (0402)                                  |
-| U1            |     1 | 12A current-mode buck converter (24 WLP) Maxim MAX15112EWG+ |
-| -             |     2 | Shunts                                                      |
-| -             |     1 | PCB: MAX15112 EVALUATION KIT                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R13 | 1 | 0 I Q 5% resistor (0603) |
+| R14 | 1 | 470 I Q 5% resistor (0402) |
+| U1 | 1 | 12A current-mode buck converter (24 WLP) Maxim MAX15112EWG+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX15112 EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX15112 when contacting these component suppliers.
 
@@ -140,19 +140,19 @@ The  device  offers  selectable  skip-mode  functionality to  reduce  current  c
 
 Table 1. Regulator Enable (EN) Jumper JU1 Description
 
-| SHUNT POSITION   | EN PIN                    | DEVICE OUTPUT   |
-|------------------|---------------------------|-----------------|
-| Installed*       | Connected to IN           | Enabled         |
-| Not installed    | Pulled to PGND through R4 | Disabled        |
+| SHUNT POSITION | EN PIN | DEVICE OUTPUT |
+| - | - | - |
+| Installed* | Connected to IN | Enabled |
+| Not installed | Pulled to PGND through R4 | Disabled |
 
 * Default position.
 
 ## Table 2. Skip-Mode Input (SKIP) Jumper JU2 Description
 
-| SHUNT POSITION   | SKIP PIN          | MODE                 |
-|------------------|-------------------|----------------------|
-| 1-2              | Connected to EN   | Skip-mode operation  |
-| 2-3*             | Connected to PGND | Forced-PWM operation |
+| SHUNT POSITION | SKIP PIN | MODE |
+| - | - | - |
+| 1-2 | Connected to EN | Skip-mode operation |
+| 2-3* | Connected to PGND | Forced-PWM operation |
 
 ## MAX15112 Evaluation Kit Evaluates: MAX15112
 
@@ -192,8 +192,8 @@ Figure 7. MAX15112 EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX15112EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -204,9 +204,9 @@ Figure 7. MAX15112 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                         | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------|-----------------|
-|                 0 | 7/11            | Initial release                     | -               |
-|                 1 | 9/12            | Updated Component List and Figure 1 | 1, 4            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/11 | Initial release | - |
+| 1 | 9/12 | Updated Component List and Figure 1 | 1, 4 |
 
 <!-- image -->

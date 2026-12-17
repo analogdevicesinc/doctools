@@ -52,10 +52,10 @@ Hand-Held Instruments
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART       | TEMP. RANGE    | PIN-PACKAGE   |
-|------------|----------------|---------------|
-| MAX846AC/D | 0°C to +70°C   | Dice*         |
-| MAX846AEEE | -40°C to +85°C | 16 QSOP       |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX846AC/D | 0°C to +70°C | Dice* |
+| MAX846AEEE | -40°C to +85°C | 16 QSOP |
 
 ## \_\_\_\_\_\_\_\_\_\_Typical Operating Circuit
 
@@ -71,23 +71,23 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| DCIN, DRV, CS+, CS-, BATT to GND........................-0.3V,                               | +21V                                                                                     |
-|----------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|
-| PGND to GND.....................................................................±0.3V        |                                                                                          |
-| VL to                                                                                        | GND......................................................................-0.3V, 7V       |
-| I PWROK ................................................................................10mA |                                                                                          |
-| PWROK, ISET, CCI, CCV, OFFV, VSET, CELL2, ON to                                              | GND............................................-0.3V, VL + 0.3V                          |
-| CS+ to                                                                                       | CS-..........................................................................±0.3V       |
-| VL Short to                                                                                  | GND.........................................................Continuous                   |
-| I DRV                                                                                        | ...................................................................................100mA |
+| DCIN, DRV, CS+, CS-, BATT to GND........................-0.3V, | +21V |
+| - | - |
+| PGND to GND.....................................................................±0.3V |  |
+| VL to | GND......................................................................-0.3V, 7V |
+| I PWROK ................................................................................10mA |  |
+| PWROK, ISET, CCI, CCV, OFFV, VSET, CELL2, ON to | GND............................................-0.3V, VL + 0.3V |
+| CS+ to | CS-..........................................................................±0.3V |
+| VL Short to | GND.........................................................Continuous |
+| I DRV | ...................................................................................100mA |
 
-| Continuous Power Dissipation (T A = +70°C) QSOP (derate 8.3mW/°C above +70°C)........................667mW   |
-|--------------------------------------------------------------------------------------------------------------|
-| Operating Temperature Range                                                                                  |
-| MAX846AEEE ....................................................-40°C to +85°C                                |
-| Junction Temperature......................................................+150°C                             |
-| Storage Temperature Range.............................-65°C to +160°C                                        |
-| Lead Temperature (soldering, 10sec) .............................+300°C                                      |
+| Continuous Power Dissipation (T A = +70°C) QSOP (derate 8.3mW/°C above +70°C)........................667mW |
+| - |
+| Operating Temperature Range |
+| MAX846AEEE ....................................................-40°C to +85°C |
+| Junction Temperature......................................................+150°C |
+| Storage Temperature Range.............................-65°C to +160°C |
+| Lead Temperature (soldering, 10sec) .............................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -95,26 +95,26 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VDCIN = 10V, ON = VL, IVL = IVSET = 0mA, VCS- = VCS+ = 10V, VBATT = 4.5V, VOFFV = VCELL2 = 0V, TA = 0°C to +85°C, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                          | CONDITIONS                                             | MIN   |   TYP | MAX   | UNITS   |
-|------------------------------------|--------------------------------------------------------|-------|-------|-------|---------|
-| VL REGULATOR                       |                                                        |       |       |       |         |
-| DCIN Supply Current                | V DCIN = 20V, I DRV = I VL = 0mA                       |       |       | 5     | mA      |
-| Operating Range                    |                                                        | 3.7   |       | 20.0  | V       |
-| Output Voltage                     | 0mA < I VL < 20mA, 3.7V < V DCIN < 20V                 | 3.267 | 3.305 | 3.333 | V       |
-| Short-Circuit Current Limit        | VL = GND                                               |       |    50 |       | mA      |
-| PWROK Trip Level                   | Rising VL edge, 2% hysteresis                          | 2.9   |   3.0 | 3.1   | V       |
-| VL Undervoltage-Lockout Level      |                                                        | 2.5   |       | 2.9   | V       |
-| REFERENCE                          |                                                        |       |       |       |         |
-| Output Voltage                     | Measured at VSET, I VSET = 0mA, V ON = 0V              | -0.5% | 1.650 | +0.5% | V       |
-| Output Resistance                  |                                                        | -2%   |    20 | +2%   | k Ω     |
-| CURRENT-SENSE AMPLIFIER            |                                                        |       |       |       |         |
-| Transconductance                   | V ISET = 1.7V, V CS+ - V CS- = 165mV                   | 0.95  |     1 | 1.05  | mA/V    |
-| Output Offset Current              | V CS+ = 4V                                             |       |       | 3     | m A     |
-| Input Common-Mode Range            | Measured at V CS- , V CS+ - V CS- = 165mV              | 2.1   |       | 20.0  | V       |
-| Maximum Differential Input Voltage | V CS- = V ISET = 2.1V, CSA transconductance >0.9mA/V   | 225   |       |       | mV      |
-| CS- Lockout Voltage                | When V CS- is less than this voltage, DRV is disabled. | 1.9   |       | 2.1   | V       |
-| CS+, CS- Input Current             | V CS+ = 20V, V CS+ -V CS- = 165mV                      |       |       | 250   | m A     |
-| CS+, CS- Off Input Current         | DCIN = VL = ON = GND                                   |       |  0.01 | 10    | m A     |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| VL REGULATOR |  |  |  |  |  |
+| DCIN Supply Current | V DCIN = 20V, I DRV = I VL = 0mA |  |  | 5 | mA |
+| Operating Range |  | 3.7 |  | 20.0 | V |
+| Output Voltage | 0mA < I VL < 20mA, 3.7V < V DCIN < 20V | 3.267 | 3.305 | 3.333 | V |
+| Short-Circuit Current Limit | VL = GND |  | 50 |  | mA |
+| PWROK Trip Level | Rising VL edge, 2% hysteresis | 2.9 | 3.0 | 3.1 | V |
+| VL Undervoltage-Lockout Level |  | 2.5 |  | 2.9 | V |
+| REFERENCE |  |  |  |  |  |
+| Output Voltage | Measured at VSET, I VSET = 0mA, V ON = 0V | -0.5% | 1.650 | +0.5% | V |
+| Output Resistance |  | -2% | 20 | +2% | k Ω |
+| CURRENT-SENSE AMPLIFIER |  |  |  |  |  |
+| Transconductance | V ISET = 1.7V, V CS+ - V CS- = 165mV | 0.95 | 1 | 1.05 | mA/V |
+| Output Offset Current | V CS+ = 4V |  |  | 3 | m A |
+| Input Common-Mode Range | Measured at V CS- , V CS+ - V CS- = 165mV | 2.1 |  | 20.0 | V |
+| Maximum Differential Input Voltage | V CS- = V ISET = 2.1V, CSA transconductance >0.9mA/V | 225 |  |  | mV |
+| CS- Lockout Voltage | When V CS- is less than this voltage, DRV is disabled. | 1.9 |  | 2.1 | V |
+| CS+, CS- Input Current | V CS+ = 20V, V CS+ -V CS- = 165mV |  |  | 250 | m A |
+| CS+, CS- Off Input Current | DCIN = VL = ON = GND |  | 0.01 | 10 | m A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -126,30 +126,30 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VDCIN = 10V, ON = VL, IVL = IVSET = 0mA, VCS- = VCS+ = 10V, VBATT = 4.5V, VOFFV = VCELL2 = 0V, TA = 0°C to +85°C, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                    | CONDITIONS                                                      | MIN    |   TYP | MAX    | UNITS   |
-|------------------------------|-----------------------------------------------------------------|--------|-------|--------|---------|
-| VOLTAGE LOOP                 |                                                                 |        |       |        |         |
-| Voltage-Loop Set Point       | V VSET = 1.650V, V CELL2 = 0V, I DRV = 1mA, V DRV = 10V         | -0.25% |   4.2 | +0.25% | V       |
-| Voltage-Loop Set Point       | MAX846A V VSET = 1.650V, V CELL2 = VL, I DRV = 1mA, V DRV = 10V | -0.25% |   8.4 | +0.25% | V       |
-| VSET Common-Mode Input Range |                                                                 | 1.25   |       | 2.0    | V       |
-| CCV Output Impedance         |                                                                 |        |   150 |        | k Ω     |
-| Voltage-Loop Load Regulation | 1mA < I DRV < 5mA                                               |        |  0.05 |        | %       |
-| BATT Input Current           | V BATT = 10V, CELL2 = GND or VL                                 |        |       | 225    | m A     |
-| BATT Off Input Current       | V BATT = 10V, ON = GND, CELL2 = GND or VL                       |        |  0.01 | 1      | m A     |
-| CURRENT LOOP                 |                                                                 |        |       |        |         |
-| Current-Loop Set Point       | I DRV = 5mA, V DRV = 10V                                        | 1.634  | 1.650 | 1.666  | V       |
-| CA Voltage Gain              |                                                                 |        |     5 |        | V/V     |
-| CCI Output Impedance         |                                                                 |        |    50 |        | k Ω     |
-| Overcurrent Trip Level       | When V ISET exceeds this voltage, DRV current is disabled.      | 1.90   |       | 2.1    | V       |
-| DRIVER                       |                                                                 |        |       |        |         |
-| DRV Sink Current             | V DRV = 3V                                                      | 20     |       |        | mA      |
-| DRV Off Current              | V DRV = 20V, V ON = 0V                                          |        |   0.1 | 100    | m A     |
-| LOGIC INPUTS AND OUTPUTS     |                                                                 |        |       |        |         |
-| Input High Level             | CELL2, ON, OFFV                                                 | 2.4    |       | VL     | V       |
-| Input Low Level              | CELL2, ON, OFFV                                                 | 0      |       | 0.8    | V       |
-| Input Current                | CELL2, ON, OFFV                                                 |        |  0.01 | 1      | m A     |
-| PWROK Output Low Level       | I PWROK = 1mA, V DCIN = V VL = 2.5V                             |        |       | 0.4    | V       |
-| PWROK Output High Leakage    | V PWROK = 3.3V                                                  |        |  0.01 | 1      | m A     |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| VOLTAGE LOOP |  |  |  |  |  |
+| Voltage-Loop Set Point | V VSET = 1.650V, V CELL2 = 0V, I DRV = 1mA, V DRV = 10V | -0.25% | 4.2 | +0.25% | V |
+| Voltage-Loop Set Point | MAX846A V VSET = 1.650V, V CELL2 = VL, I DRV = 1mA, V DRV = 10V | -0.25% | 8.4 | +0.25% | V |
+| VSET Common-Mode Input Range |  | 1.25 |  | 2.0 | V |
+| CCV Output Impedance |  |  | 150 |  | k Ω |
+| Voltage-Loop Load Regulation | 1mA < I DRV < 5mA |  | 0.05 |  | % |
+| BATT Input Current | V BATT = 10V, CELL2 = GND or VL |  |  | 225 | m A |
+| BATT Off Input Current | V BATT = 10V, ON = GND, CELL2 = GND or VL |  | 0.01 | 1 | m A |
+| CURRENT LOOP |  |  |  |  |  |
+| Current-Loop Set Point | I DRV = 5mA, V DRV = 10V | 1.634 | 1.650 | 1.666 | V |
+| CA Voltage Gain |  |  | 5 |  | V/V |
+| CCI Output Impedance |  |  | 50 |  | k Ω |
+| Overcurrent Trip Level | When V ISET exceeds this voltage, DRV current is disabled. | 1.90 |  | 2.1 | V |
+| DRIVER |  |  |  |  |  |
+| DRV Sink Current | V DRV = 3V | 20 |  |  | mA |
+| DRV Off Current | V DRV = 20V, V ON = 0V |  | 0.1 | 100 | m A |
+| LOGIC INPUTS AND OUTPUTS |  |  |  |  |  |
+| Input High Level | CELL2, ON, OFFV | 2.4 |  | VL | V |
+| Input Low Level | CELL2, ON, OFFV | 0 |  | 0.8 | V |
+| Input Current | CELL2, ON, OFFV |  | 0.01 | 1 | m A |
+| PWROK Output Low Level | I PWROK = 1mA, V DCIN = V VL = 2.5V |  |  | 0.4 | V |
+| PWROK Output High Leakage | V PWROK = 3.3V |  | 0.01 | 1 | m A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -159,30 +159,30 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VDCIN = 10V, ON = VL, IVL = IVSET = 0mA, VCS- = VCS+ = 10V, VBATT = 4.5V, VOFFV = VCELL2 = 0V, TA = -40°C to +85°C, unless otherwise noted.)
 
-| PARAMETER                     | CONDITIONS                                                      | MIN    |   TYP | MAX    | UNITS   |
-|-------------------------------|-----------------------------------------------------------------|--------|-------|--------|---------|
-| VL REGULATOR                  |                                                                 |        |       |        |         |
-| DCIN Supply Current           | V DCIN = 20V, I DRV = I VL = 0mA                                |        |       | 5      | mA      |
-| Output Voltage                | 0mA < I VL < 20mA, 3.7V < V DCIN < 20V                          | 3.259  |       | 3.341  | V       |
-| PWROK Trip Level              | Rising VL edge, 2% hysteresis                                   | 2.9    |       | 3.1    | V       |
-| VL Undervoltage-Lockout Level |                                                                 | 2.5    |       | 3.0    | V       |
-| REFERENCE                     |                                                                 |        |       |        |         |
-| Output Voltage                | Measured at VSET, I VSET = 0mA, V ON = 0V                       | -0.7%  | 1.650 | +0.7%  | V       |
-| Output Resistance             |                                                                 | -2%    |    20 | +2%    | k W     |
-| CURRENT-SENSE AMPLIFIER       |                                                                 |        |       |        |         |
-| Transconductance              | V ISET = 1.7V, V CS+ - V CS- = 165mV                            | 0.93   |       | 1.07   | mA/V    |
-| Output Offset Current         | V CS+ = 4V                                                      |        |       | 5      | m A     |
-| CS+, CS- Off Input Current    | V ON = 0V, V CS+ = V CS- = 10V                                  |        |       | 10     | m A     |
-| VOLTAGE LOOP                  |                                                                 |        |       |        |         |
-| Voltage-Loop Set Point        | MAX846A V VSET = 1.650V, V CELL2 = 0V, I DRV = 1mA, V DRV = 10V | -0.35% |   4.2 | +0.35% | V       |
-| Voltage-Loop Set Point        | V VSET = 1.650V, V CELL2 = VL, I DRV = 1mA, V DRV = 10V         | -0.35% |   8.4 | +0.35% | V       |
-| BATT Off Input Current        | V BATT = 10V, ON = GND, CELL2 = GND or VL                       |        |       | 1      | m A     |
-| CURRENT LOOP                  |                                                                 |        |       |        |         |
-| Current-Loop Set Point        | I DRV = 5mA, V DRV = 10V                                        | 1.625  |       | 1.675  | V       |
-| Overcurrent Trip Level        | When V ISET exceeds this voltage, DRV current is disabled.      | 1.86   |       | 2.14   | V       |
-| DRIVER                        |                                                                 |        |       |        |         |
-| DRV Sink Current              | V DRV = 3V                                                      | 20     |       |        | mA      |
-| DRV Off Current               | V DRV = 20V , ON = GND                                          |        |       | 100    | m A     |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| VL REGULATOR |  |  |  |  |  |
+| DCIN Supply Current | V DCIN = 20V, I DRV = I VL = 0mA |  |  | 5 | mA |
+| Output Voltage | 0mA < I VL < 20mA, 3.7V < V DCIN < 20V | 3.259 |  | 3.341 | V |
+| PWROK Trip Level | Rising VL edge, 2% hysteresis | 2.9 |  | 3.1 | V |
+| VL Undervoltage-Lockout Level |  | 2.5 |  | 3.0 | V |
+| REFERENCE |  |  |  |  |  |
+| Output Voltage | Measured at VSET, I VSET = 0mA, V ON = 0V | -0.7% | 1.650 | +0.7% | V |
+| Output Resistance |  | -2% | 20 | +2% | k W |
+| CURRENT-SENSE AMPLIFIER |  |  |  |  |  |
+| Transconductance | V ISET = 1.7V, V CS+ - V CS- = 165mV | 0.93 |  | 1.07 | mA/V |
+| Output Offset Current | V CS+ = 4V |  |  | 5 | m A |
+| CS+, CS- Off Input Current | V ON = 0V, V CS+ = V CS- = 10V |  |  | 10 | m A |
+| VOLTAGE LOOP |  |  |  |  |  |
+| Voltage-Loop Set Point | MAX846A V VSET = 1.650V, V CELL2 = 0V, I DRV = 1mA, V DRV = 10V | -0.35% | 4.2 | +0.35% | V |
+| Voltage-Loop Set Point | V VSET = 1.650V, V CELL2 = VL, I DRV = 1mA, V DRV = 10V | -0.35% | 8.4 | +0.35% | V |
+| BATT Off Input Current | V BATT = 10V, ON = GND, CELL2 = GND or VL |  |  | 1 | m A |
+| CURRENT LOOP |  |  |  |  |  |
+| Current-Loop Set Point | I DRV = 5mA, V DRV = 10V | 1.625 |  | 1.675 | V |
+| Overcurrent Trip Level | When V ISET exceeds this voltage, DRV current is disabled. | 1.86 |  | 2.14 | V |
+| DRIVER |  |  |  |  |  |
+| DRV Sink Current | V DRV = 3V | 20 |  |  | mA |
+| DRV Off Current | V DRV = 20V , ON = GND |  |  | 100 | m A |
 
 Note 1: Specifications to -40°C are guaranteed by design and not production tested.
 
@@ -198,24 +198,24 @@ Note 1: Specifications to -40°C are guaranteed by design and not production tes
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-|   PIN | NAME   | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-|-------|--------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | DCIN   | Supply Input from External DC Source. 3.7V ≤ V DCIN ≤ 20V.                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|     2 | VL     | 3.3V, 20mA, 1% Linear-Regulator Output. VL powers the system µC and other components. Bypass to GND with a 4.7µF tantalum or ceramic capacitor.                                                                                                                                                                                                                                                                                                                                    |
-|     3 | CCI    | Current-Regulation-Loop Compensation Pin. Connect a compensation capacitor (typically 10nF) from CCI to VL.                                                                                                                                                                                                                                                                                                                                                                        |
-|     4 | GND    | Ground                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-|     5 | CCV    | Voltage-Regulation-Loop Compensation Pin. Connect a compensation capacitor (typically 10nF) from CCV to VL.                                                                                                                                                                                                                                                                                                                                                                        |
-|     6 | VSET   | Float-Voltage Reference-Adjust Input. Leave VSET open for a 4.2V default. See the Applications Information section for adjustment information.                                                                                                                                                                                                                                                                                                                                     |
-|     7 | ISET   | Current-Set Input/Current-Monitor Output. ISET sets the current-regulation point. Connect a resistor from ISET to GND to monitor the charging current. ISET voltage is regulated at 1.65V by the current- regulation loop. To adjust the current-regulation point, either modify the resistance from ISET to ground or connect a fixed resistor and adjust the voltage on the other side of the resistor (Figure 5). The transconductance of the current-sense amplifier is 1mA/V. |
-|     8 | OFFV   | Logic Input that disables the voltage-regulation loop. Set OFFV high for NiCd or NiMH batteries.                                                                                                                                                                                                                                                                                                                                                                                   |
-|     9 | PWROK  | Open-Drain, Power-Good Output to µC. PWROK is low when VL is less than 3V. The reset timeout peri- od can be set externally using an RC circuit (Figure 3).                                                                                                                                                                                                                                                                                                                        |
-|    10 | CELL2  | Digital Input. CELL2 programs the number of Li-Ion cells to be charged. A high level equals two cells; a low level equals one cell.                                                                                                                                                                                                                                                                                                                                                |
-|    11 | ON     | Charger ON/OFF Input. When low, the driver section is turned off and I BATT <1µA. The VL regulator is always active.                                                                                                                                                                                                                                                                                                                                                               |
-|    12 | BATT   | Battery Input. Connect BATT to positive battery terminal.                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|    13 | CS+    | Current-Sense Amplifier High-Side Input. Connect CS+ to the sense resistor's power-source side. The sense resistor may be placed on either side of the pass transistor.                                                                                                                                                                                                                                                                                                            |
-|    14 | CS-    | Current-Sense Amplifier Low-Side Input. Connect CS- to the sense resistor's battery side.                                                                                                                                                                                                                                                                                                                                                                                          |
-|    15 | PGND   | Power Ground                                                                                                                                                                                                                                                                                                                                                                                                                                                                       |
-|    16 | DRV    | External Pass Transistor (P-channel MOSFET or PNP) Base/Gate Drive Output. DRV sinks current only.                                                                                                                                                                                                                                                                                                                                                                                 |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | DCIN | Supply Input from External DC Source. 3.7V ≤ V DCIN ≤ 20V. |
+| 2 | VL | 3.3V, 20mA, 1% Linear-Regulator Output. VL powers the system µC and other components. Bypass to GND with a 4.7µF tantalum or ceramic capacitor. |
+| 3 | CCI | Current-Regulation-Loop Compensation Pin. Connect a compensation capacitor (typically 10nF) from CCI to VL. |
+| 4 | GND | Ground |
+| 5 | CCV | Voltage-Regulation-Loop Compensation Pin. Connect a compensation capacitor (typically 10nF) from CCV to VL. |
+| 6 | VSET | Float-Voltage Reference-Adjust Input. Leave VSET open for a 4.2V default. See the Applications Information section for adjustment information. |
+| 7 | ISET | Current-Set Input/Current-Monitor Output. ISET sets the current-regulation point. Connect a resistor from ISET to GND to monitor the charging current. ISET voltage is regulated at 1.65V by the current- regulation loop. To adjust the current-regulation point, either modify the resistance from ISET to ground or connect a fixed resistor and adjust the voltage on the other side of the resistor (Figure 5). The transconductance of the current-sense amplifier is 1mA/V. |
+| 8 | OFFV | Logic Input that disables the voltage-regulation loop. Set OFFV high for NiCd or NiMH batteries. |
+| 9 | PWROK | Open-Drain, Power-Good Output to µC. PWROK is low when VL is less than 3V. The reset timeout peri- od can be set externally using an RC circuit (Figure 3). |
+| 10 | CELL2 | Digital Input. CELL2 programs the number of Li-Ion cells to be charged. A high level equals two cells; a low level equals one cell. |
+| 11 | ON | Charger ON/OFF Input. When low, the driver section is turned off and I BATT <1µA. The VL regulator is always active. |
+| 12 | BATT | Battery Input. Connect BATT to positive battery terminal. |
+| 13 | CS+ | Current-Sense Amplifier High-Side Input. Connect CS+ to the sense resistor's power-source side. The sense resistor may be placed on either side of the pass transistor. |
+| 14 | CS- | Current-Sense Amplifier Low-Side Input. Connect CS- to the sense resistor's battery side. |
+| 15 | PGND | Power Ground |
+| 16 | DRV | External Pass Transistor (P-channel MOSFET or PNP) Base/Gate Drive Output. DRV sinks current only. |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Detailed Description
 
@@ -247,12 +247,12 @@ The CCI output impedance (50k Ω ) and the CCI capacitor determine the current-
 
 Table 1. Float-Voltage Accuracy
 
-| ERROR SOURCE                                                                                                                                                                                                    | ERROR   |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
-| Internal-reference accuracy                                                                                                                                                                                     | ±0.5%   |
-| VSET error due to external divider. Calculated from a 2% internal 20k Ω resistor tolerance and a 1% external RVSET resistor tolerance. The total error is 3% x (adjustment). Assume max adjustment range of 5%. | ±0.15%  |
-| VSET amplifier and divider accuracy                                                                                                                                                                             | ±0.25%  |
-| TOTAL                                                                                                                                                                                                           | ±0.9%   |
+| ERROR SOURCE | ERROR |
+| - | - |
+| Internal-reference accuracy | ±0.5% |
+| VSET error due to external divider. Calculated from a 2% internal 20k Ω resistor tolerance and a 1% external RVSET resistor tolerance. The total error is 3% x (adjustment). Assume max adjustment range of 5%. | ±0.15% |
+| VSET amplifier and divider accuracy | ±0.25% |
+| TOTAL | ±0.9% |
 
 <!-- image -->
 

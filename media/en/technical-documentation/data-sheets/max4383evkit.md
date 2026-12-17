@@ -18,9 +18,9 @@ The MAX4383 evaluation kit (EV kit) demonstrates the capability of the high-spee
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4383EVKIT | 0°C to +70°C | 14 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4383EVKIT | 0°C to +70°C | 14 TSSOP |
 
 ## Simplified Circuit
 
@@ -40,33 +40,33 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Please indicate that you are using the MAX4383 when contacting these suppliers.
 
 ## Component List
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                                   |
-|------------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1, C4                 |     2 | 3.3pF ±0.25pF, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H3R3CT                          |
-| C2                     |     1 | 68pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H680J or TDK C1608C0G1H680JT       |
-| C3                     |     1 | 27pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H270J or TDK C1608C0G1H270JT       |
-| C5                     |     1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) Taiyo Yuden UMK107CG330JZ or TDK C1608C0G1H330JT   |
-| C6                     |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J TDK C1608C0G1H101JT         |
-| C7, C9                 |     2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG or TDK C2012X5R0J106M |
-| C8, C10                |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K                              |
-| R1, R2, R4, R5, R7-R13 |    11 | 210 Ω ±1% resistors (0805)                                                                    |
-| R3                     |     1 | 100 Ω ±1% resistor (0805)                                                                     |
-| R6                     |     1 | 121 Ω ±1% resistor (0805)                                                                     |
-| R14, R15, R16          |     3 | 75 Ω ±1% resistors (0805)                                                                     |
-| R17                    |     0 | Not installed, resistor (0805)                                                                |
-| U1                     |     1 | MAX4383EUD (14-pin TSSOP)                                                                     |
-| INPUT, OUTPUT          |     2 | BNC connectors                                                                                |
-| None                   |     1 | MAX4383 PC board                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 3.3pF ±0.25pF, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H3R3CT |
+| C2 | 1 | 68pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H680J or TDK C1608C0G1H680JT |
+| C3 | 1 | 27pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H270J or TDK C1608C0G1H270JT |
+| C5 | 1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) Taiyo Yuden UMK107CG330JZ or TDK C1608C0G1H330JT |
+| C6 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J TDK C1608C0G1H101JT |
+| C7, C9 | 2 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Taiyo Yuden JMK212BJ106MG or TDK C2012X5R0J106M |
+| C8, C10 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| R1, R2, R4, R5, R7-R13 | 11 | 210 Ω ±1% resistors (0805) |
+| R3 | 1 | 100 Ω ±1% resistor (0805) |
+| R6 | 1 | 121 Ω ±1% resistor (0805) |
+| R14, R15, R16 | 3 | 75 Ω ±1% resistors (0805) |
+| R17 | 0 | Not installed, resistor (0805) |
+| U1 | 1 | MAX4383EUD (14-pin TSSOP) |
+| INPUT, OUTPUT | 2 | BNC connectors |
+| None | 1 | MAX4383 PC board |
 
 ## Required equipment:
 

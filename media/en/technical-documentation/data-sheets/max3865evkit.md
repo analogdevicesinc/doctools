@@ -5,46 +5,46 @@ The MAX3865 evaluation kit (EV kit) has one circuit for electrical  evaluation a
 
 The electrical part of the EV kit is designed to familiarize the user with the controlling action of the MAX3865. The kit contains a synthetic laser plus monitor diode, for which threshold current and gain can be varied through jumper connections. The user can program values for the bias (average) and modulation (peak-to-peak) currents in the monitor diode for a desired extinction ratio. The synthetic laser can be changed to simulate variation of temperature or approaching end of life, and the extinction ratio is  held  constant.  Parameters such as loop settling time or the restrictions imposed on the maximum currents in the laser can also be observed.
 
-| DESIGNATION       |   QTY | DESCRIPTION                                 |
-|-------------------|-------|---------------------------------------------|
-| C11-C14, C20      |     5 | 0.1µF ± 10%, 10V ceramic capacitors (0402)  |
-| C15-C18, C22, C26 |     6 | 0.01µF ± 10%, 10V ceramic capacitors (0402) |
-| C19               |     1 | 47pF ± 5%, 10V ceramic capacitor (0402)     |
-| C21               |     1 | 22pF ± 5%, 10V ceramic capacitor (0402)     |
-| C23, C24          |     2 | 10µF ± 10%, 10V tantalum capacitors         |
-| C25               |     1 | 0.01µF ± 10%, 10V ceramic capacitor (0603)  |
-| C36-C39           |     0 | Do not install (0402)                       |
-| D11, D13          |     2 | Rectifier diodes, 1A Digi-Key S1ADICT-ND    |
-| D12               |     1 | Red LED, T1 pkg Digi-Key 363-ND             |
-| J3, J4, J5        |     3 | Test points                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11-C14, C20 | 5 | 0.1µF ± 10%, 10V ceramic capacitors (0402) |
+| C15-C18, C22, C26 | 6 | 0.01µF ± 10%, 10V ceramic capacitors (0402) |
+| C19 | 1 | 47pF ± 5%, 10V ceramic capacitor (0402) |
+| C21 | 1 | 22pF ± 5%, 10V ceramic capacitor (0402) |
+| C23, C24 | 2 | 10µF ± 10%, 10V tantalum capacitors |
+| C25 | 1 | 0.01µF ± 10%, 10V ceramic capacitor (0603) |
+| C36-C39 | 0 | Do not install (0402) |
+| D11, D13 | 2 | Rectifier diodes, 1A Digi-Key S1ADICT-ND |
+| D12 | 1 | Red LED, T1 pkg Digi-Key 363-ND |
+| J3, J4, J5 | 3 | Test points |
 
 - ♦ Fully Assembled and Tested
 - ♦ Fully Matched for Best Return Loss
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3865EVKIT | -40°C to +85°C | 32 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3865EVKIT | -40°C to +85°C | 32 QFN |
 
 ## Electrical Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| J11-J15       |     5 | SMA connectors (edge mount, round contact) EFJohnson 142-0701-801 or Digi-Key J502-ND Note: Cut center pin to approximately 1/16in length. |
-| JU11-JU18     |     8 | 1-pin ✕ 2-pin headers (0.1in centers)                                                                                                      |
-| JU11-JU18     |     8 | Shunts                                                                                                                                     |
-| L12, L13      |     2 | 1.2µH inductors Coilcraft 1008 LS-122XKBC                                                                                                  |
-| Q11           |     1 | PNP transistor Central Semiconductor CMPT3906                                                                                              |
-| R9            |     1 | 100 Ω ± 1% resistor (0402)                                                                                                                 |
-| R11, R12, R13 |     3 | 33k Ω ± 5% resistors (0603)                                                                                                                |
-| R14-R17       |     4 | 3.3k Ω ± 5% resistors (0603)                                                                                                               |
-| R18, R19      |     2 | 200 Ω ± 1% resistors (0402)                                                                                                                |
-| R20           |     1 | 20 Ω ± 5% resistor (2010)                                                                                                                  |
-| R21           |     1 | 10 Ω ± 1% resistor (1210)                                                                                                                  |
-| R22           |     1 | 33 Ω ± 1% resistor (0603)                                                                                                                  |
-| R23           |     1 | 2k Ω ± 1% resistor (0603)                                                                                                                  |
-| R24           |     1 | 1.0k Ω ± 1% resistor (0603)                                                                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J11-J15 | 5 | SMA connectors (edge mount, round contact) EFJohnson 142-0701-801 or Digi-Key J502-ND Note: Cut center pin to approximately 1/16in length. |
+| JU11-JU18 | 8 | 1-pin ✕ 2-pin headers (0.1in centers) |
+| JU11-JU18 | 8 | Shunts |
+| L12, L13 | 2 | 1.2µH inductors Coilcraft 1008 LS-122XKBC |
+| Q11 | 1 | PNP transistor Central Semiconductor CMPT3906 |
+| R9 | 1 | 100 Ω ± 1% resistor (0402) |
+| R11, R12, R13 | 3 | 33k Ω ± 5% resistors (0603) |
+| R14-R17 | 4 | 3.3k Ω ± 5% resistors (0603) |
+| R18, R19 | 2 | 200 Ω ± 1% resistors (0402) |
+| R20 | 1 | 20 Ω ± 5% resistor (2010) |
+| R21 | 1 | 10 Ω ± 1% resistor (1210) |
+| R22 | 1 | 33 Ω ± 1% resistor (0603) |
+| R23 | 1 | 2k Ω ± 1% resistor (0603) |
+| R24 | 1 | 1.0k Ω ± 1% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -60,63 +60,63 @@ Features
 
 ## Electrical Component List (continued)
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                                                                                                                      |
-|----------------------------------------|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| R25-R28                                |     4 | 100k Ω variable resistors Bourns 3296W or Digi-Key 3296W-104-ND                                                                                                  |
-| R29, R30                               |     2 | 10k Ω ± 1% resistors (0402)                                                                                                                                      |
-| TP1, TP4, TP12, TP13, TP14, TP16, TP17 |     7 | Test points                                                                                                                                                      |
-| U11                                    |     1 | MAX3865 EGJ 32-pin QFN Note: U11 has an exposed paddle that requires that it be solder attached to the circuit board to ensure proper functionality of the part. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R25-R28 | 4 | 100k Ω variable resistors Bourns 3296W or Digi-Key 3296W-104-ND |
+| R29, R30 | 2 | 10k Ω ± 1% resistors (0402) |
+| TP1, TP4, TP12, TP13, TP14, TP16, TP17 | 7 | Test points |
+| U11 | 1 | MAX3865 EGJ 32-pin QFN Note: U11 has an exposed paddle that requires that it be solder attached to the circuit board to ensure proper functionality of the part. |
 
 ## Optical Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| C3            |     1 | 10µF ± 10%, 10V tantalum capacitor                                                                                                         |
-| C4            |     1 | 0.01µF ± 10%, 10V ceramic capacitor (0603)                                                                                                 |
-| C40-C43       |     0 | Do not install (0402)                                                                                                                      |
-| C51-C54       |     4 | 0.1µF ± 10%, 10V ceramic capacitors (0402)                                                                                                 |
-| C55-C58, C63  |     5 | 0.01µF ± 10%, 10V ceramic capacitors (0402)                                                                                                |
-| C59, C60      |     2 | 0.1µF ± 10%, 10V ceramic capacitors (0603)                                                                                                 |
-| C61           |     1 | 1pF ± 0.1pF, 10V ceramic capacitor (0402)                                                                                                  |
-| D2            |     1 | User-supplied diode                                                                                                                        |
-| D51           |     1 | Rectifier diode, 1A Digi-Key S1ADICT-ND                                                                                                    |
-| D52           |     1 | Red LED, T1 pkg Digi-Key P363-ND                                                                                                           |
-| J51-J54       |     4 | SMA connectors, edge mount (round contact) EFJohnson 142-0701-801 or Digi-Key J502-ND Note: Cut center pin to approximately 1/16in length. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C3 | 1 | 10µF ± 10%, 10V tantalum capacitor |
+| C4 | 1 | 0.01µF ± 10%, 10V ceramic capacitor (0603) |
+| C40-C43 | 0 | Do not install (0402) |
+| C51-C54 | 4 | 0.1µF ± 10%, 10V ceramic capacitors (0402) |
+| C55-C58, C63 | 5 | 0.01µF ± 10%, 10V ceramic capacitors (0402) |
+| C59, C60 | 2 | 0.1µF ± 10%, 10V ceramic capacitors (0603) |
+| C61 | 1 | 1pF ± 0.1pF, 10V ceramic capacitor (0402) |
+| D2 | 1 | User-supplied diode |
+| D51 | 1 | Rectifier diode, 1A Digi-Key S1ADICT-ND |
+| D52 | 1 | Red LED, T1 pkg Digi-Key P363-ND |
+| J51-J54 | 4 | SMA connectors, edge mount (round contact) EFJohnson 142-0701-801 or Digi-Key J502-ND Note: Cut center pin to approximately 1/16in length. |
 
 ## Optical Component List (continued)
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                                                                                              |
-|-----------------------------------|-------|------------------------------------------------------------------------------------------------------------------------------------------|
-| JU51, JU52, JU53, JU56            |     4 | 1 × 2 pin headers, 0.1in centers                                                                                                         |
-| JU51, JU52, JU53, JU56            |     4 | Shunts                                                                                                                                   |
-| L52                               |     1 | 1.2µH inductor Coilcraft 1008CS-122XKBC                                                                                                  |
-| L53, L54                          |     2 | 4µH inductors BLM11A102S (0805)                                                                                                          |
-| L55, L56, L57                     |     3 | 2µH inductors BLM11HA471SG (0603)                                                                                                        |
-| L58                               |     1 | 10µH inductor Coilcraft DO1608C-103                                                                                                      |
-| R2                                |     1 | 10k Ω ± 1% resistor (0402)                                                                                                               |
-| R3, R4, R6, R7                    |     0 | Do not install (0402)                                                                                                                    |
-| R8, R62                           |     2 | 100 Ω ± 1% resistors (0402)                                                                                                              |
-| R51, R52, R53                     |     3 | 33k Ω ± 5% resistors (0603)                                                                                                              |
-| R54-R57                           |     4 | 3.3k Ω ± 5% resistors (0603)                                                                                                             |
-| R58, R59                          |     2 | 200 Ω ± 1% resistors (0402)                                                                                                              |
-| R60                               |     1 | 20 Ω resistor (0402)                                                                                                                     |
-| R61                               |     1 | 24.9 Ω resistor (0402)                                                                                                                   |
-| R65-R68                           |     4 | 100k Ω variable resistors Bourns 3296W or Digi-Key 3296W-253-ND                                                                          |
-| U51                               |     1 | Note: U1 has an exposed paddle that requires that it be solder attached to the circuit board to ensure proper functionality of the part. |
-| VCC2,GND, TP2,TP3,TP52, TP53,TP54 |     7 | Test points                                                                                                                              |
-| None                              |     1 | MAX3865 EV kit circuit board, revC                                                                                                       |
-| None                              |     1 | MAX3865 EV kit data sheet                                                                                                                |
-| None                              |     1 | MAX3865 data sheet                                                                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU51, JU52, JU53, JU56 | 4 | 1 × 2 pin headers, 0.1in centers |
+| JU51, JU52, JU53, JU56 | 4 | Shunts |
+| L52 | 1 | 1.2µH inductor Coilcraft 1008CS-122XKBC |
+| L53, L54 | 2 | 4µH inductors BLM11A102S (0805) |
+| L55, L56, L57 | 3 | 2µH inductors BLM11HA471SG (0603) |
+| L58 | 1 | 10µH inductor Coilcraft DO1608C-103 |
+| R2 | 1 | 10k Ω ± 1% resistor (0402) |
+| R3, R4, R6, R7 | 0 | Do not install (0402) |
+| R8, R62 | 2 | 100 Ω ± 1% resistors (0402) |
+| R51, R52, R53 | 3 | 33k Ω ± 5% resistors (0603) |
+| R54-R57 | 4 | 3.3k Ω ± 5% resistors (0603) |
+| R58, R59 | 2 | 200 Ω ± 1% resistors (0402) |
+| R60 | 1 | 20 Ω resistor (0402) |
+| R61 | 1 | 24.9 Ω resistor (0402) |
+| R65-R68 | 4 | 100k Ω variable resistors Bourns 3296W or Digi-Key 3296W-253-ND |
+| U51 | 1 | Note: U1 has an exposed paddle that requires that it be solder attached to the circuit board to ensure proper functionality of the part. |
+| VCC2,GND, TP2,TP3,TP52, TP53,TP54 | 7 | Test points |
+| None | 1 | MAX3865 EV kit circuit board, revC |
+| None | 1 | MAX3865 EV kit data sheet |
+| None | 1 | MAX3865 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| EFJohnson  | 402-474-4800 | 402-474-4858 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| EFJohnson | 402-474-4800 | 402-474-4858 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3865 when contacting these component suppliers.
 
@@ -140,12 +140,12 @@ Note that this voltage is AC-coupled, with a time constant of 8µs. The output f
 
 Table 1. Synthetic Laser Gain Settings
 
-| GAIN SLOPE ( ∆ I MD / ∆ I MODQ )   | 1 33   | 1 100         | 1 100         | 1 300   |
-|------------------------------------|--------|---------------|---------------|---------|
-| Threshold Current                  | ≈ 20mA | ≈ 20mA        | ≈ 60mA        | ≈ 60mA  |
-| JU14                               | Open   | Open          | Short         | Short   |
-| JU15                               | Short  | Open          | Short         | Open    |
-| JU16 (MDX )                        | Short  | Open or short | Open or short | Open    |
+| GAIN SLOPE ( ∆ I MD / ∆ I MODQ ) | 1 33 | 1 100 | 1 100 | 1 300 |
+| - | - | - | - | - |
+| Threshold Current | ≈ 20mA | ≈ 20mA | ≈ 60mA | ≈ 60mA |
+| JU14 | Open | Open | Short | Short |
+| JU15 | Short | Open | Short | Open |
+| JU16 (MDX ) | Short | Open or short | Open or short | Open |
 
 <!-- image -->
 
@@ -210,24 +210,24 @@ To satisfy these constraints, the VCC\_LASER for the synthetic laser must be dis
 
 Table 2. Test Setup Summary for the AMC Mode with the Electrical EV Kit
 
-| COMPONENT   | STATE               | COMMENT                         |
-|-------------|---------------------|---------------------------------|
-| J11 (DATA-) | Unconnected         | -                               |
-| J12 (DATA+) | Data in             | 250mV P-P at 20Mbps (10MHz)     |
-| J13 (CLK+)  | Unconnected         | -                               |
-| J14 (CLK-)  | Unconnected         | -                               |
-| JU11        | Short circuit       | Disable data latch              |
-| JU12        | Open circuit        | Enable AMC mode                 |
-| JU13        | Open circuit        | Enable AMC mode                 |
-| JU14        | Open circuit        | Set laser gain and threshold    |
-| JU15        | Open circuit        | Set laser gain and threshold    |
-| JU16        | Open circuit        | Disconnect monitor-diode shunt  |
-| JU17        | Open circuit        | Use V CC_LASER ≈ (VCC + 1)      |
-| JU18        | Short circuit       | Set data reference VDR = VCC    |
-| R25         | Fully clockwise     | Set laser i BIASMAX = 100mA     |
-| R26         | Fully clockwise     | Set laser i MODMAX = 60mA       |
-| R27         | Approximately 20k Ω | Set monitor-diode i APC ≈ 250µA |
-| R28         | Approximately 20k Ω | Set monitor-diode i AMC ≈ 250µA |
+| COMPONENT | STATE | COMMENT |
+| - | - | - |
+| J11 (DATA-) | Unconnected | - |
+| J12 (DATA+) | Data in | 250mV P-P at 20Mbps (10MHz) |
+| J13 (CLK+) | Unconnected | - |
+| J14 (CLK-) | Unconnected | - |
+| JU11 | Short circuit | Disable data latch |
+| JU12 | Open circuit | Enable AMC mode |
+| JU13 | Open circuit | Enable AMC mode |
+| JU14 | Open circuit | Set laser gain and threshold |
+| JU15 | Open circuit | Set laser gain and threshold |
+| JU16 | Open circuit | Disconnect monitor-diode shunt |
+| JU17 | Open circuit | Use V CC_LASER ≈ (VCC + 1) |
+| JU18 | Short circuit | Set data reference VDR = VCC |
+| R25 | Fully clockwise | Set laser i BIASMAX = 100mA |
+| R26 | Fully clockwise | Set laser i MODMAX = 60mA |
+| R27 | Approximately 20k Ω | Set monitor-diode i APC ≈ 250µA |
+| R28 | Approximately 20k Ω | Set monitor-diode i AMC ≈ 250µA |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -328,28 +328,28 @@ Figure 2. Attachment of a Laser Diode/Monitor Diode to the MAX3865 EV Kit
 
 ## Adjustment and Control Descriptions*
 
-| COMPONENT   | COMPONENT   | COMPONENT   | COMPONENT   | NAME            | FUNCTION                                                                                           |
-|-------------|-------------|-------------|-------------|-----------------|----------------------------------------------------------------------------------------------------|
-| ELECTRICAL  | ELECTRICAL  | OPTICAL     | OPTICAL     | NAME            | FUNCTION                                                                                           |
-| JU11        | JU11        | JU51        | JU51        | RETIMING ENABLE | Enables/disables data retiming. Shunt to disable data retiming. Open for direct data transmission. |
-| JU12        | JU13        | JU52        | JU53        | MODE SELECT     | -                                                                                                  |
-| Short       | Short       | Short       | Short       | Shutdown        | Bias and modulation current off                                                                    |
-| Open        | Short       | Open        | Short       | Manual          | MODMAX and BIASMAX control current directly                                                        |
-| Short       | Open        | Short       | Open        | APC             | APCSET controls bias current for constant average power                                            |
-| Open        | Open        | Open        | Open        | AMC             | AMCSET and APCSET control currents for constant power and extinction ratio                         |
-| JU14, JU15  | JU14, JU15  | NA          | NA          | MD GAIN SETTING | Short to simulate laser to monitor diode current gains other than 0.01                             |
-| JU16        | JU16        | JU56        | JU56        | MD SHUNT        | Open if laser-to-monitor diode current gain < 0.005                                                |
-| JU17        | JU17        | NA          | NA          | ALTERNATE V CC  | Open to bias the synthetic laser at a voltage other than V CC                                      |
-| R25         | R25         | R65         | R65         | BIASMAX         | Adjusts maximum bias current set point                                                             |
-| R26         | R26         | R66         | R66         | MODMAX          | Adjusts maximum modulation current set point                                                       |
-| R27         | R27         | R67         | R67         | APC SET POINT   | Adjusts average MD current set point                                                               |
-| R28         | R28         | R68         | R68         | AMC SET POINT   | Adjusts peak-to-peak MD current set point                                                          |
-| TP1, TP14   | TP1, TP14   | TP2, TP54   | TP2, TP54   | V CC            | Supply voltage                                                                                     |
-| TP4         | TP4         | TP3         | TP3         | GND             | Ground reference                                                                                   |
-| TP12        | TP12        | TP52        | TP52        | BIAS MONITOR    | Monitor bias current                                                                               |
-| TP13        | TP13        | TP53        | TP53        | MOD MONITOR     | Monitor modulation current                                                                         |
-| TP16        | TP16        | NA          | NA          | MD MONITOR      | Monitor synthetic photo-diode current                                                              |
-| TP17        | TP17        | NA          | NA          | ALTERNATE V CC  | Attachment for alternate bias to the synthetic laser                                               |
+| COMPONENT | COMPONENT | COMPONENT | COMPONENT | NAME | FUNCTION |
+| - | - | - | - | - | - |
+| ELECTRICAL | ELECTRICAL | OPTICAL | OPTICAL | NAME | FUNCTION |
+| JU11 | JU11 | JU51 | JU51 | RETIMING ENABLE | Enables/disables data retiming. Shunt to disable data retiming. Open for direct data transmission. |
+| JU12 | JU13 | JU52 | JU53 | MODE SELECT | - |
+| Short | Short | Short | Short | Shutdown | Bias and modulation current off |
+| Open | Short | Open | Short | Manual | MODMAX and BIASMAX control current directly |
+| Short | Open | Short | Open | APC | APCSET controls bias current for constant average power |
+| Open | Open | Open | Open | AMC | AMCSET and APCSET control currents for constant power and extinction ratio |
+| JU14, JU15 | JU14, JU15 | NA | NA | MD GAIN SETTING | Short to simulate laser to monitor diode current gains other than 0.01 |
+| JU16 | JU16 | JU56 | JU56 | MD SHUNT | Open if laser-to-monitor diode current gain < 0.005 |
+| JU17 | JU17 | NA | NA | ALTERNATE V CC | Open to bias the synthetic laser at a voltage other than V CC |
+| R25 | R25 | R65 | R65 | BIASMAX | Adjusts maximum bias current set point |
+| R26 | R26 | R66 | R66 | MODMAX | Adjusts maximum modulation current set point |
+| R27 | R27 | R67 | R67 | APC SET POINT | Adjusts average MD current set point |
+| R28 | R28 | R68 | R68 | AMC SET POINT | Adjusts peak-to-peak MD current set point |
+| TP1, TP14 | TP1, TP14 | TP2, TP54 | TP2, TP54 | V CC | Supply voltage |
+| TP4 | TP4 | TP3 | TP3 | GND | Ground reference |
+| TP12 | TP12 | TP52 | TP52 | BIAS MONITOR | Monitor bias current |
+| TP13 | TP13 | TP53 | TP53 | MOD MONITOR | Monitor modulation current |
+| TP16 | TP16 | NA | NA | MD MONITOR | Monitor synthetic photo-diode current |
+| TP17 | TP17 | NA | NA | ALTERNATE V CC | Attachment for alternate bias to the synthetic laser |
 
 * See Quick Start first.
 

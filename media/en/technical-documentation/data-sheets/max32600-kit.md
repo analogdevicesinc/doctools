@@ -169,26 +169,26 @@ Table 1 details the functions of the configurable jumper headers on the EV kit b
 
 Table 1. EV Kit Jumper Functions and Default Settings
 
-| JUMPER                     | SETTING             | EFFECT OF SETTING                                                                                                                                                                                                                          |
-|----------------------------|---------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J4, J5 (V IN SEL)          | Open*               | Board is powered by the USB (CN1).                                                                                                                                                                                                         |
-| J4, J5 (V IN SEL)          | J5-2 to J4-1 Closed | Selects the external lab supply as power option for the board. The external supply must be connected through the J1(+) and J2(-) banana jacks. Note: Carefully observe polarity and the 3.6V VDD maximum.                                  |
-| J4, J5 (V IN SEL)          | J5-2 to J5-1 Closed | Selects the coin-cell battery as power option for the board. A 3V lithium coin cell (CR2032 or equivalent) must be installed in BH2. The (+) side of the battery is UP.                                                                    |
-| J4, J5 (V IN SEL)          | J5-2 to J5-3 Closed | Selects the AAA batteries as power option for the board. Two AAA cells (nominal 1.5V each) must be installed in BH1. Observe polarities as marked in the holder.                                                                           |
-| J10 (VDD BRK)              | Open                | Connection broken between the MAX32600 VDD power input and Batteries/Ext PS.                                                                                                                                                               |
-| J10 (VDD BRK)              | Closed*             | Connection enabled between the MAX32600 VDD power input and Batteries/Ext PS.                                                                                                                                                              |
-| J12 (BATT/EXT VDDIO_P BRK) | Open                | Connection broken between VDDIO_P (board peripherals power) and Batteries/Ext PS.                                                                                                                                                          |
-| J12 (BATT/EXT VDDIO_P BRK) | Closed*             | Connection enabled between VDDIO_P (board peripherals power) and Batteries/Ext PS.                                                                                                                                                         |
-| J16 (VRTC BRK)             | Open                | Connection broken between the MAX32600 VRTC and supercap.                                                                                                                                                                                  |
-| J16 (VRTC BRK)             | Closed*             | Connection enabled between the MAX32600 VRTC and supercap.                                                                                                                                                                                 |
-| J17 (VBUS VDDIO_P BRK)     | Open                | Connection broken between the 3.6V LDO and VDDIO_P.                                                                                                                                                                                        |
-| J17 (VBUS VDDIO_P BRK)     | Closed*             | Connection enabled between the 3.6V LDO and VDDIO_P.                                                                                                                                                                                       |
-| J21 (VBUS BRK)             | Open                | Connection broken between the USB connector VBUS (5V nominal) and the MAX32600 VBUS power input.                                                                                                                                           |
-| J21 (VBUS BRK)             | Closed*             | Connection enabled between the USB connector VBUS (5V nominal) and the MAX32600 VBUS power input.                                                                                                                                          |
-| J27 (TSEL)                 | Open*               | The MAX32600 TSEL input is logic 1. The MAX32600 JTAG input is connected to the Arm JTAG port.                                                                                                                                             |
-| J27 (TSEL)                 | Closed              | The MAX32600 TSEL input is logic 0. The MAX32600 JTAG input is connected to the MAX32600 test access port (TAP) controller. Note: This setting is intended for Maxim internal testing only and cannot be used for application development. |
-| J29 (TAMPER)               | Open                | The MAX32600 TamperO-to-TamperI connection is broken. If the dynamic tamper sensor function is enabled on the MAX32600, breaking this connection triggers a tamper response.                                                               |
-| J29 (TAMPER)               | Closed*             | The MAX32600 TamperO-to-TamperI connection is made. This connection should be left closed, unless you are testing the dynamic tamper sensor function.                                                                                      |
+| JUMPER | SETTING | EFFECT OF SETTING |
+| - | - | - |
+| J4, J5 (V IN SEL) | Open* | Board is powered by the USB (CN1). |
+| J4, J5 (V IN SEL) | J5-2 to J4-1 Closed | Selects the external lab supply as power option for the board. The external supply must be connected through the J1(+) and J2(-) banana jacks. Note: Carefully observe polarity and the 3.6V VDD maximum. |
+| J4, J5 (V IN SEL) | J5-2 to J5-1 Closed | Selects the coin-cell battery as power option for the board. A 3V lithium coin cell (CR2032 or equivalent) must be installed in BH2. The (+) side of the battery is UP. |
+| J4, J5 (V IN SEL) | J5-2 to J5-3 Closed | Selects the AAA batteries as power option for the board. Two AAA cells (nominal 1.5V each) must be installed in BH1. Observe polarities as marked in the holder. |
+| J10 (VDD BRK) | Open | Connection broken between the MAX32600 VDD power input and Batteries/Ext PS. |
+| J10 (VDD BRK) | Closed* | Connection enabled between the MAX32600 VDD power input and Batteries/Ext PS. |
+| J12 (BATT/EXT VDDIO_P BRK) | Open | Connection broken between VDDIO_P (board peripherals power) and Batteries/Ext PS. |
+| J12 (BATT/EXT VDDIO_P BRK) | Closed* | Connection enabled between VDDIO_P (board peripherals power) and Batteries/Ext PS. |
+| J16 (VRTC BRK) | Open | Connection broken between the MAX32600 VRTC and supercap. |
+| J16 (VRTC BRK) | Closed* | Connection enabled between the MAX32600 VRTC and supercap. |
+| J17 (VBUS VDDIO_P BRK) | Open | Connection broken between the 3.6V LDO and VDDIO_P. |
+| J17 (VBUS VDDIO_P BRK) | Closed* | Connection enabled between the 3.6V LDO and VDDIO_P. |
+| J21 (VBUS BRK) | Open | Connection broken between the USB connector VBUS (5V nominal) and the MAX32600 VBUS power input. |
+| J21 (VBUS BRK) | Closed* | Connection enabled between the USB connector VBUS (5V nominal) and the MAX32600 VBUS power input. |
+| J27 (TSEL) | Open* | The MAX32600 TSEL input is logic 1. The MAX32600 JTAG input is connected to the Arm JTAG port. |
+| J27 (TSEL) | Closed | The MAX32600 TSEL input is logic 0. The MAX32600 JTAG input is connected to the MAX32600 test access port (TAP) controller. Note: This setting is intended for Maxim internal testing only and cannot be used for application development. |
+| J29 (TAMPER) | Open | The MAX32600 TamperO-to-TamperI connection is broken. If the dynamic tamper sensor function is enabled on the MAX32600, breaking this connection triggers a tamper response. |
+| J29 (TAMPER) | Closed* | The MAX32600 TamperO-to-TamperI connection is made. This connection should be left closed, unless you are testing the dynamic tamper sensor function. |
 
 Evaluates: MAX32600
 
@@ -196,28 +196,28 @@ Evaluates: MAX32600
 
 Table 1. EV Kit Jumper Functions and Default Settings (continued)
 
-| JUMPER                    | SETTING                | EFFECT OF SETTING                                                                                                                                                                                      |
-|---------------------------|------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J35 (BLE PWR BRK)         | Open                   | Connection broken between VDDIO_P and the EM9301 BLE controller. The controller is disabled.                                                                                                           |
-| J35 (BLE PWR BRK)         | Closed*                | Connection enabled between VDDIO_P and the EM9301 BLE controller.                                                                                                                                      |
-| J36 (BLE OUT)             | Open                   | No communication/control between the MAX32600 and the BLE controller.                                                                                                                                  |
-| J36 (BLE OUT)             | 2-1*                   | SPI bus communication between the MAX32600 (SDI) and the BLE (MISO output) is connected.                                                                                                               |
-| J36 (BLE OUT)             | 2-3                    | UART communication between the MAX32600 (RX1) and the BLE (Tx) is enabled.                                                                                                                             |
-| J37 (BLE IN)              | Open                   | No communication/control between the MAX32600 and the BLE controller.                                                                                                                                  |
-| J37 (BLE IN)              | 2-1*                   | SPI bus communication between the MAX32600 (SDO) and the BLE (MOSI input) is enabled.                                                                                                                  |
-| J37 (BLE IN)              | 2-3                    | UART communication between the MAX32600 (TX1) and the BLE (Rx) is enabled.                                                                                                                             |
-| J38 (BLE INTFC SEL)       | Open*                  | SEL input to the BLE controller is set to logic 1. This enables the EM9301 SPI interface.                                                                                                              |
-| J38 (BLE INTFC SEL)       | Closed                 | SEL input to the BLE controller is set to logic 0. This enables the EM9301 UART interface.                                                                                                             |
-| J69 (PR VDD SEL)          | Open                   | No power applied to Proto Matrix J55 power rail.                                                                                                                                                       |
-| J69 (PR VDD SEL)          | 2-1*                   | VDDIO_P power connected to Proto Matrix J55 power rail.                                                                                                                                                |
-| J69 (PR VDD SEL)          | 2-3                    | VDDA3ADC power connected to Proto Matrix J55 power rail. Current constraints exist. Consult Maxim engineering before using this option.                                                                |
-| J74 (USB-UART IO LEVEL)   | Open                   | USB-UART Bridge IOs are not powered.                                                                                                                                                                   |
-| J74 (USB-UART IO LEVEL)   | 2-1*                   | USB-UART Bridge IO levels track VDDIO_P.                                                                                                                                                               |
-| J74 (USB-UART IO LEVEL)   | 2-3                    | USB-UART Bridge IO levels are fixed at 3.3V.                                                                                                                                                           |
-| J75, J76 (VDDIO_P SELECT) | Open                   | Board peripherals are not powered.                                                                                                                                                                     |
-| J75, J76 (VDDIO_P SELECT) | J76-2 to J76-1 Closed* | VDDIO output from the MAX32600 powers peripherals.                                                                                                                                                     |
-| J75, J76 (VDDIO_P SELECT) | J76-2 to J76-3 Closed  | VREG18 output from the MAX32600 powers peripherals.                                                                                                                                                    |
-| J75, J76 (VDDIO_P SELECT) | J76-2 to J75-1 Closed  | Batteries, external PS, or LDO power the peripherals. If a USB host is connected to the micro-B connector (CN1), the 3.6V LDO output overrides the battery voltages through the D1/D3 Schottky diodes. |
+| JUMPER | SETTING | EFFECT OF SETTING |
+| - | - | - |
+| J35 (BLE PWR BRK) | Open | Connection broken between VDDIO_P and the EM9301 BLE controller. The controller is disabled. |
+| J35 (BLE PWR BRK) | Closed* | Connection enabled between VDDIO_P and the EM9301 BLE controller. |
+| J36 (BLE OUT) | Open | No communication/control between the MAX32600 and the BLE controller. |
+| J36 (BLE OUT) | 2-1* | SPI bus communication between the MAX32600 (SDI) and the BLE (MISO output) is connected. |
+| J36 (BLE OUT) | 2-3 | UART communication between the MAX32600 (RX1) and the BLE (Tx) is enabled. |
+| J37 (BLE IN) | Open | No communication/control between the MAX32600 and the BLE controller. |
+| J37 (BLE IN) | 2-1* | SPI bus communication between the MAX32600 (SDO) and the BLE (MOSI input) is enabled. |
+| J37 (BLE IN) | 2-3 | UART communication between the MAX32600 (TX1) and the BLE (Rx) is enabled. |
+| J38 (BLE INTFC SEL) | Open* | SEL input to the BLE controller is set to logic 1. This enables the EM9301 SPI interface. |
+| J38 (BLE INTFC SEL) | Closed | SEL input to the BLE controller is set to logic 0. This enables the EM9301 UART interface. |
+| J69 (PR VDD SEL) | Open | No power applied to Proto Matrix J55 power rail. |
+| J69 (PR VDD SEL) | 2-1* | VDDIO_P power connected to Proto Matrix J55 power rail. |
+| J69 (PR VDD SEL) | 2-3 | VDDA3ADC power connected to Proto Matrix J55 power rail. Current constraints exist. Consult Maxim engineering before using this option. |
+| J74 (USB-UART IO LEVEL) | Open | USB-UART Bridge IOs are not powered. |
+| J74 (USB-UART IO LEVEL) | 2-1* | USB-UART Bridge IO levels track VDDIO_P. |
+| J74 (USB-UART IO LEVEL) | 2-3 | USB-UART Bridge IO levels are fixed at 3.3V. |
+| J75, J76 (VDDIO_P SELECT) | Open | Board peripherals are not powered. |
+| J75, J76 (VDDIO_P SELECT) | J76-2 to J76-1 Closed* | VDDIO output from the MAX32600 powers peripherals. |
+| J75, J76 (VDDIO_P SELECT) | J76-2 to J76-3 Closed | VREG18 output from the MAX32600 powers peripherals. |
+| J75, J76 (VDDIO_P SELECT) | J76-2 to J75-1 Closed | Batteries, external PS, or LDO power the peripherals. If a USB host is connected to the micro-B connector (CN1), the 3.6V LDO output overrides the battery voltages through the D1/D3 Schottky diodes. |
 
 * Default position.
 
@@ -250,8 +250,8 @@ Figure 2. Screenshot of Installed Files and Folders
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX32600-KIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -260,76 +260,76 @@ Figure 2. Screenshot of Installed Files and Folders
 
 ## MAX32600 EV Kit Bill of Materials
 
-| PART REFERENCE                                                                                                                                                                         | QTY   | DESCRIPTION                           |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|---------------------------------------|
-| BH1                                                                                                                                                                                    | 1     | HOLDER BATTERY 2CELL AAA PC MNT       |
-| BH2                                                                                                                                                                                    | 1     | HOLDER BATT COIN COMPACT 20MM         |
-| C1, C3, C5, C6, C10, C11, C12, C13, C14, C15, C42                                                                                                                                      | 11    | CAP CER 1UF 6.3V 10% X5R 0402         |
-| C2, C22, C25, C41, C50                                                                                                                                                                 | 5     | CAP CER 47UF 6.3V 20% X5R 1206        |
-| C4, C7, C9, C20, C24, C35                                                                                                                                                              | 6     | CAP CER 10UF 6.3V 20% X5R 0603        |
-| C8                                                                                                                                                                                     | 1     | CAP SUPER 0.022F 5.5V RADIAL          |
-| C16, C38, C39                                                                                                                                                                          | 3     | CAP CER 15PF 50V 5% NP0 0402          |
-| C17, C18, C19, C21, C23                                                                                                                                                                | 5     | CAP CER 4.7UF 4V 20% X5R 0402         |
-| C26, C27, C28, C29, C34, C40, C46, C47, C48, C49, C52, C59                                                                                                                             | 12    | CAP CER 0.1UF 16V 10% X7R 0402        |
-| C30, C31, C45, C51, C58                                                                                                                                                                | 5     | CAP CER 4700PF 25V 10% X7R 0402       |
-| C32, C33, C53, C54                                                                                                                                                                     | 4     | CAP CER 27PF 50V 5% NP0 0402          |
-| C43, C44                                                                                                                                                                               | 2     | CAP CER 100PF 50V 5% NP0 0402         |
-| C55, C56                                                                                                                                                                               | 2     | CAP CER 1000PF 50V 5% NP0 0402        |
-| C57                                                                                                                                                                                    | 1     | CAP CER 330PF 50V 5% NP0 0402         |
-| CN1                                                                                                                                                                                    | 1     | CONN RCPT MICRO USB R/A SMD           |
-| D1, D2, D3                                                                                                                                                                             | 3     | DIODE SCHOTTKY 2A 30V SOD-123FL       |
-| D4                                                                                                                                                                                     | 1     | LED GREEN 570NM 2MA PLCC-2 SMD        |
-| D5                                                                                                                                                                                     | 1     | LED RED 630NM 2MA PLCC SMD            |
-| D6                                                                                                                                                                                     | 1     | LED YELLOW 570NM 2MA PLCC-2 SMD       |
-| EVM01                                                                                                                                                                                  | -     | MAX14676 Evaluation Module            |
-| F1                                                                                                                                                                                     | 1     | POLYSWITCH .20A RESET FUSE SMD        |
-| J1, J2                                                                                                                                                                                 | 2     | BANANA JACK NON-INSULATED .350"       |
-| J3, J6, J10, J12, J13, J16, J17, J18, J19, J20, J21, J22, J27, J29, J35, J38                                                                                                           | 16    | CONN HEADER .100 SINGL STR 2POS       |
-| J4, J44, J45, J46, J47, J75                                                                                                                                                            | 6     | CONN HEADER .100 SINGL STR 1POS       |
-| J5, J36, J37, J69, J74, J76, J86                                                                                                                                                       | 7     | CONN HEADER .100 SINGL STR 3POS       |
-| J7, J9, J14, J23, J84, J88                                                                                                                                                             | 6     | CONN JACK TEST VERT INSUL MIL R BLK   |
-| J8, J11, J15, J24, J83, J87                                                                                                                                                            | 6     | CONN JACK TEST VERT INSUL MIL R RED   |
-| J25, J26, J28, J30                                                                                                                                                                     | 4     | CONN SOCKET SMA STR DIE CAST PCB      |
-| J32, J33, J34, J39, J40, J41, J42, J43, J48                                                                                                                                            | 9     | CONN HEADER .100 DUAL STR 8x2 16POS   |
-| J49, J50                                                                                                                                                                               | -     | PROTO STRIP 18X1 0.1 LEAD SPACE       |
-| J51, J52, J53, J54, J55, J56, J57, J58, J59, J60, J61, J62, J63, J64, J65, J66, J67, J68                                                                                               | -     | PROTO STRIP 20X1 0.1 LEAD SPACE       |
-| J73                                                                                                                                                                                    | 1     | CONN RCPT USB TYPE B R/A PCB          |
-| J77, J79                                                                                                                                                                               | 2     | CONN HEADER FMALE 12POS .1" GOLD      |
-| J78                                                                                                                                                                                    | 1     | CONN HEADER FEMALE 8POS .1" GOLD      |
-| J89, J90                                                                                                                                                                               | 2     | CONN IC SOCKET 18POS SIP TIN          |
-| JTP1                                                                                                                                                                                   | 1     | CONN HEADER LOPRO STR 20POS GOLD      |
-| L4                                                                                                                                                                                     | 1     | INDUCTOR 10UH 50MA 0603               |
-| Q1                                                                                                                                                                                     | 1     | TRANSISTOR GP NPN AMP SOT-23 MMBT3904 |
-| R1, R2, R14, R74, R94                                                                                                                                                                  | 5     | RES 1.0 OHM 1/8W 1% 0805 SMD          |
-| R3, R4, R5                                                                                                                                                                             | 3     | RES 0.0 OHM 1/10W JUMP 0603 SMD       |
-| R6, R21, R46                                                                                                                                                                           | 3     | RES 100 OHM 1/8W 1% 0805 SMD          |
-| R7, R19, R20, R26, R86                                                                                                                                                                 | 5     | RES 4.99K OHM 1/10W 1% 0402 SMD       |
-| R8                                                                                                                                                                                     | 1     | RES 187K OHM 1/10W 1% 0402 SMD        |
-| R9, R10, R11, R13, R15, R16, R18, R27, R28, R32, R45, R47, R52, R53, R54, R55, R64, R65, R67, R68, R69, R70, R71, R78, R80, R81, R82, R87, R88, R89, R92, R93, R95, R96, R97, R98, R99 | 37    | RES 0.0 OHM 1/10W 0402 SMD            |
-| R12, R83, R84, R85                                                                                                                                                                     | 4     | RES 100K OHM 1/10W 1% 0402 SMD        |
-| R17                                                                                                                                                                                    | 1     | RES 4.02K OHM 1/10W 1% 0402 SMD       |
-| R22, R23, R24 R25, R33, R35, R36, R38, R39, R41, R42, R43, R44, R56, R57,                                                                                                              | 3 18  | RES 499 OHM 1/10W 1% 0402 SMD         |
-| R58, R59, R75, R76, R90, R91                                                                                                                                                           |       | RES 10.0K OHM 1/10W 1% 0402 SMD       |
-| R37                                                                                                                                                                                    | 1     | RES 27.0K OHM 1/10W 1% 0402 SMD       |
-| R50, R51                                                                                                                                                                               | 2     | RES 27.4 OHM 1/10W 1% 0402 SMD        |
+| PART REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| BH1 | 1 | HOLDER BATTERY 2CELL AAA PC MNT |
+| BH2 | 1 | HOLDER BATT COIN COMPACT 20MM |
+| C1, C3, C5, C6, C10, C11, C12, C13, C14, C15, C42 | 11 | CAP CER 1UF 6.3V 10% X5R 0402 |
+| C2, C22, C25, C41, C50 | 5 | CAP CER 47UF 6.3V 20% X5R 1206 |
+| C4, C7, C9, C20, C24, C35 | 6 | CAP CER 10UF 6.3V 20% X5R 0603 |
+| C8 | 1 | CAP SUPER 0.022F 5.5V RADIAL |
+| C16, C38, C39 | 3 | CAP CER 15PF 50V 5% NP0 0402 |
+| C17, C18, C19, C21, C23 | 5 | CAP CER 4.7UF 4V 20% X5R 0402 |
+| C26, C27, C28, C29, C34, C40, C46, C47, C48, C49, C52, C59 | 12 | CAP CER 0.1UF 16V 10% X7R 0402 |
+| C30, C31, C45, C51, C58 | 5 | CAP CER 4700PF 25V 10% X7R 0402 |
+| C32, C33, C53, C54 | 4 | CAP CER 27PF 50V 5% NP0 0402 |
+| C43, C44 | 2 | CAP CER 100PF 50V 5% NP0 0402 |
+| C55, C56 | 2 | CAP CER 1000PF 50V 5% NP0 0402 |
+| C57 | 1 | CAP CER 330PF 50V 5% NP0 0402 |
+| CN1 | 1 | CONN RCPT MICRO USB R/A SMD |
+| D1, D2, D3 | 3 | DIODE SCHOTTKY 2A 30V SOD-123FL |
+| D4 | 1 | LED GREEN 570NM 2MA PLCC-2 SMD |
+| D5 | 1 | LED RED 630NM 2MA PLCC SMD |
+| D6 | 1 | LED YELLOW 570NM 2MA PLCC-2 SMD |
+| EVM01 | - | MAX14676 Evaluation Module |
+| F1 | 1 | POLYSWITCH .20A RESET FUSE SMD |
+| J1, J2 | 2 | BANANA JACK NON-INSULATED .350" |
+| J3, J6, J10, J12, J13, J16, J17, J18, J19, J20, J21, J22, J27, J29, J35, J38 | 16 | CONN HEADER .100 SINGL STR 2POS |
+| J4, J44, J45, J46, J47, J75 | 6 | CONN HEADER .100 SINGL STR 1POS |
+| J5, J36, J37, J69, J74, J76, J86 | 7 | CONN HEADER .100 SINGL STR 3POS |
+| J7, J9, J14, J23, J84, J88 | 6 | CONN JACK TEST VERT INSUL MIL R BLK |
+| J8, J11, J15, J24, J83, J87 | 6 | CONN JACK TEST VERT INSUL MIL R RED |
+| J25, J26, J28, J30 | 4 | CONN SOCKET SMA STR DIE CAST PCB |
+| J32, J33, J34, J39, J40, J41, J42, J43, J48 | 9 | CONN HEADER .100 DUAL STR 8x2 16POS |
+| J49, J50 | - | PROTO STRIP 18X1 0.1 LEAD SPACE |
+| J51, J52, J53, J54, J55, J56, J57, J58, J59, J60, J61, J62, J63, J64, J65, J66, J67, J68 | - | PROTO STRIP 20X1 0.1 LEAD SPACE |
+| J73 | 1 | CONN RCPT USB TYPE B R/A PCB |
+| J77, J79 | 2 | CONN HEADER FMALE 12POS .1" GOLD |
+| J78 | 1 | CONN HEADER FEMALE 8POS .1" GOLD |
+| J89, J90 | 2 | CONN IC SOCKET 18POS SIP TIN |
+| JTP1 | 1 | CONN HEADER LOPRO STR 20POS GOLD |
+| L4 | 1 | INDUCTOR 10UH 50MA 0603 |
+| Q1 | 1 | TRANSISTOR GP NPN AMP SOT-23 MMBT3904 |
+| R1, R2, R14, R74, R94 | 5 | RES 1.0 OHM 1/8W 1% 0805 SMD |
+| R3, R4, R5 | 3 | RES 0.0 OHM 1/10W JUMP 0603 SMD |
+| R6, R21, R46 | 3 | RES 100 OHM 1/8W 1% 0805 SMD |
+| R7, R19, R20, R26, R86 | 5 | RES 4.99K OHM 1/10W 1% 0402 SMD |
+| R8 | 1 | RES 187K OHM 1/10W 1% 0402 SMD |
+| R9, R10, R11, R13, R15, R16, R18, R27, R28, R32, R45, R47, R52, R53, R54, R55, R64, R65, R67, R68, R69, R70, R71, R78, R80, R81, R82, R87, R88, R89, R92, R93, R95, R96, R97, R98, R99 | 37 | RES 0.0 OHM 1/10W 0402 SMD |
+| R12, R83, R84, R85 | 4 | RES 100K OHM 1/10W 1% 0402 SMD |
+| R17 | 1 | RES 4.02K OHM 1/10W 1% 0402 SMD |
+| R22, R23, R24 R25, R33, R35, R36, R38, R39, R41, R42, R43, R44, R56, R57, | 3 18 | RES 499 OHM 1/10W 1% 0402 SMD |
+| R58, R59, R75, R76, R90, R91 |  | RES 10.0K OHM 1/10W 1% 0402 SMD |
+| R37 | 1 | RES 27.0K OHM 1/10W 1% 0402 SMD |
+| R50, R51 | 2 | RES 27.4 OHM 1/10W 1% 0402 SMD |
 
 ## MAX32600 EV Kit Bill of Materials (continued)
 
-| PART REFERENCE     |   QTY | DESCRIPTION                                                     |
-|--------------------|-------|-----------------------------------------------------------------|
-| R60, R63           |     2 | RES 49.9 OHM 1/10W 1% 0402 SMD                                  |
-| R61, R62           |     2 | RES 604 OHM 1/10W 1% 0402 SMD                                   |
-| SW1, SW2, SW3, SW4 |     4 | SWITCH TACT 6MM SMD MOM 160GF                                   |
-| U10                |     1 | MAX32600 (MAX32600-P85B+)                                       |
-| U2                 |     1 | IC REG LDO 3.15V/ADJ SOT23-5 (MAX8863TEUK+)                     |
-| U3                 |     1 | TVS Diodes - TVS 2Ch Differential ESD Protection (MAX3207EAUT+) |
-| U4                 |     1 | BUZZER PIEZO 25VP-P SMD                                         |
-| U5                 |     1 | LCD 8-CHAR 14-SEG 0.275" REFL (VIM-878-DP-RC-S-LV)              |
-| U7                 |     1 | BLE Controller without DCDC (EM9301V02LF024D+)                  |
-| U11                |     1 | FT230XS USB/UART Bridge (FT230XS-R)                             |
-| Y1                 |     1 | CRYSTAL 32.768KHZ 6.0PF SMD                                     |
-| Y2                 |     1 | CRYSTAL 8.000 MHZ 18PF SMD                                      |
-| Y3                 |     1 | CRYSTAL 26.0000MHZ 10PF SMD                                     |
+| PART REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| R60, R63 | 2 | RES 49.9 OHM 1/10W 1% 0402 SMD |
+| R61, R62 | 2 | RES 604 OHM 1/10W 1% 0402 SMD |
+| SW1, SW2, SW3, SW4 | 4 | SWITCH TACT 6MM SMD MOM 160GF |
+| U10 | 1 | MAX32600 (MAX32600-P85B+) |
+| U2 | 1 | IC REG LDO 3.15V/ADJ SOT23-5 (MAX8863TEUK+) |
+| U3 | 1 | TVS Diodes - TVS 2Ch Differential ESD Protection (MAX3207EAUT+) |
+| U4 | 1 | BUZZER PIEZO 25VP-P SMD |
+| U5 | 1 | LCD 8-CHAR 14-SEG 0.275" REFL (VIM-878-DP-RC-S-LV) |
+| U7 | 1 | BLE Controller without DCDC (EM9301V02LF024D+) |
+| U11 | 1 | FT230XS USB/UART Bridge (FT230XS-R) |
+| Y1 | 1 | CRYSTAL 32.768KHZ 6.0PF SMD |
+| Y2 | 1 | CRYSTAL 8.000 MHZ 18PF SMD |
+| Y3 | 1 | CRYSTAL 26.0000MHZ 10PF SMD |
 
 │
 
@@ -385,10 +385,10 @@ Figure 2. Screenshot of Installed Files and Folders
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                             | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 11/14           | Initial release                                                                                         | -               |
-|                 1 | 10/16           | Updated MAX32600 EV Kit Board image, MAX32600 EV Kit Bill of Materials , and MAX32600 EV Kit Schematics | 4, 11-20        |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/14 | Initial release | - |
+| 1 | 10/16 | Updated MAX32600 EV Kit Board image, MAX32600 EV Kit Bill of Materials , and MAX32600 EV Kit Schematics | 4, 11-20 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

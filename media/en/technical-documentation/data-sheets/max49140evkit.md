@@ -69,15 +69,15 @@ The MAX49140 EV kit provides a proven layout for the MAX49140. The MAX49140 EV k
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GCJ188R71H104KA12   |
-| C2            |     1 | 1µF ±10%, 50V X7R ceramic capacitor (0603) TAIYO YUDEN UMK107AB- 7105KA |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 50V X7R ceramic capacitor (0603) Murata GCJ188R71H104KA12 |
+| C2 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (0603) TAIYO YUDEN UMK107AB- 7105KA |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX49140EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -90,14 +90,14 @@ The MAX49140 has a built-in hysteresis  of  1.2mV  typical. If the environment n
 
 HYSTERESIS = (R3/R4) x V DD
 
-| DESIGNATION     |   QTY | DESCRIPTION                   |
-|-----------------|-------|-------------------------------|
-| GND             |     1 | Black test point              |
-| IN_P, IN_N, OUT |     3 | White test points             |
-| R1, R2, R3      |     0 | Not installed, 0603 resistors |
-| R4              |     1 | 0Ω ±5% resistor (0603)        |
-| U1              |     1 | MAX49140AXK/V+                |
-| V DD            |     1 | Red test point                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| GND | 1 | Black test point |
+| IN_P, IN_N, OUT | 3 | White test points |
+| R1, R2, R3 | 0 | Not installed, 0603 resistors |
+| R4 | 1 | 0Ω ±5% resistor (0603) |
+| U1 | 1 | MAX49140AXK/V+ |
+| V DD | 1 | Red test point |
 
 │
 
@@ -131,9 +131,9 @@ MAX49140 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

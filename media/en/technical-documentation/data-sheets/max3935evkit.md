@@ -3,38 +3,38 @@
 
 The MAX3935 evaluation kit (EV kit) is an assembled demonstration board that enables electrical evaluation of the 10.7Gbps EAM driver. The output of the evaluation  board is  interfaced to an SMA connector, which can be connected to a 50 Ω terminated oscilloscope.
 
-| DESIGNATION                               |   QTY | DESCRIPTION                                                 |
-|-------------------------------------------|-------|-------------------------------------------------------------|
-| C2, C5, C7, C19-C22                       |     7 | 1000pF10%ceramiccapacitors (0201) Murata GRM33X5R102K016A   |
-| C3, C8, C12, C13, C14, C17, C18, C25, C26 |     9 | 0.01µF10% ceramic capacitors (0402) Murata GRM36X5R103K016A |
-| C4, C9                                    |     2 | 10µF ±10% tantalum capacitors AVX TAJC106K016               |
-| C15                                       |     1 | 100pF 5%ceramic capacitor (0402) Murata GRM36COG101J050A    |
-| C16                                       |     1 | Not installed                                               |
-| R1, R15, R16, R21, R22                    |     5 | 4.99k Ω ±1% resistors (0402)                                |
-| R13                                       |     1 | 2k Ω potentiometer Digi-Key 3296W-202-ND                    |
-| R14                                       |     1 | Not installed                                               |
-| R17, R23                                  |     2 | 15k Ω ±1% resistors (0402)                                  |
-| R18, R24                                  |     2 | 200k Ω potentiometers Digi-Key 3296W-204-ND                 |
-| R19, R25                                  |     2 | Not installed                                               |
-| R20, R26                                  |     2 | 100 Ω ±1% resistors (0402)                                  |
-| R27, R29                                  |     2 | 49.9 Ω ±1% resistors (0402)                                 |
-| L1, L3                                    |     2 | 220nH inductors Coilcraft 0805CS-221XKBC                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C5, C7, C19-C22 | 7 | 1000pF10%ceramiccapacitors (0201) Murata GRM33X5R102K016A |
+| C3, C8, C12, C13, C14, C17, C18, C25, C26 | 9 | 0.01µF10% ceramic capacitors (0402) Murata GRM36X5R103K016A |
+| C4, C9 | 2 | 10µF ±10% tantalum capacitors AVX TAJC106K016 |
+| C15 | 1 | 100pF 5%ceramic capacitor (0402) Murata GRM36COG101J050A |
+| C16 | 1 | Not installed |
+| R1, R15, R16, R21, R22 | 5 | 4.99k Ω ±1% resistors (0402) |
+| R13 | 1 | 2k Ω potentiometer Digi-Key 3296W-202-ND |
+| R14 | 1 | Not installed |
+| R17, R23 | 2 | 15k Ω ±1% resistors (0402) |
+| R18, R24 | 2 | 200k Ω potentiometers Digi-Key 3296W-204-ND |
+| R19, R25 | 2 | Not installed |
+| R20, R26 | 2 | 100 Ω ±1% resistors (0402) |
+| R27, R29 | 2 | 49.9 Ω ±1% resistors (0402) |
+| L1, L3 | 2 | 220nH inductors Coilcraft 0805CS-221XKBC |
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                                                                                                                          |
-|---------------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| L4                  |     1 | EMI ferrite bead Murata BLM11HA601SG                                                                                                                                                 |
-| U1                  |     1 | MAX3935EGJ 32-pin QFN Note: U1 has an exposed paddle which requires it to be solder attached to the circuit board to insure proper functionality of part.                            |
-| U2, U3              |     2 | MAX480ESA 8-pin SO                                                                                                                                                                   |
-| U4                  |     1 | MAX6190AESA 8-pin SO                                                                                                                                                                 |
-| JU1, JU2            |     2 | 1 × 2 pin headers (0.1in centers) Digi-Key S1012-36-ND                                                                                                                               |
-| J1-J4, J9           |     5 | SMA edge-mount connectors (tab contact) EFJohnson 142-0701-851 Note: Insure that there is a continuous connection from the ground plane to the body of the connector when soldering. |
-| J5, J6, J7,TP2-TP12 |    14 | Test points, Digi-Key 5000K-ND                                                                                                                                                       |
-| JU1, JU2            |     2 | Shunts, Digi-Key S9000-ND                                                                                                                                                            |
-| None                |       | MAX3935 Rev B evaluation circuit board                                                                                                                                               |
-| None                |       | MAX3935 EV kit data sheet                                                                                                                                                            |
-| None                |       | MAX3935 data sheet                                                                                                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L4 | 1 | EMI ferrite bead Murata BLM11HA601SG |
+| U1 | 1 | MAX3935EGJ 32-pin QFN Note: U1 has an exposed paddle which requires it to be solder attached to the circuit board to insure proper functionality of part. |
+| U2, U3 | 2 | MAX480ESA 8-pin SO |
+| U4 | 1 | MAX6190AESA 8-pin SO |
+| JU1, JU2 | 2 | 1 × 2 pin headers (0.1in centers) Digi-Key S1012-36-ND |
+| J1-J4, J9 | 5 | SMA edge-mount connectors (tab contact) EFJohnson 142-0701-851 Note: Insure that there is a continuous connection from the ground plane to the body of the connector when soldering. |
+| J5, J6, J7,TP2-TP12 | 14 | Test points, Digi-Key 5000K-ND |
+| JU1, JU2 | 2 | Shunts, Digi-Key S9000-ND |
+| None |  | MAX3935 Rev B evaluation circuit board |
+| None |  | MAX3935 EV kit data sheet |
+| None |  | MAX3935 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -51,9 +51,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3935EVKIT | -40°C to +85°C | 32 QFN-EP*   |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3935EVKIT | -40°C to +85°C | 32 QFN-EP* |
 
 *Exposed pad
 
@@ -61,13 +61,13 @@ Features
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| EFJohnson  | 402-474-4800 | 402-474-4858 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| EFJohnson | 402-474-4800 | 402-474-4858 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3935 when contacting these component suppliers.
 
@@ -95,13 +95,13 @@ VMOD (Pin 20) ≥ VEE + 1.55V
 
 ## Adjustment and Control Descriptions (see Quick Start first)
 
-| COMPONENT   | NAME              | FUNCTION                                                                                                                         |
-|-------------|-------------------|----------------------------------------------------------------------------------------------------------------------------------|
-| JU2         | RETIMING ENABLE   | Enables/disables data retiming. Shunt to enable data retiming. Remove shunt for direct data transmission.                        |
-| JU1         | MODULATION ENABLE | Enables/disables the modulation outputs. Shunt for normal operation. Remove shunt to disable switching of the modulation output. |
-| R13         | PWC ADJUST        | Adjusts the EAM pulse width.                                                                                                     |
-| R18         | MOD ADJUST        | Adjusts the EAM modulation current.                                                                                              |
-| R24         | BIAS ADJUST       | Adjusts the EAM bias current.                                                                                                    |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU2 | RETIMING ENABLE | Enables/disables data retiming. Shunt to enable data retiming. Remove shunt for direct data transmission. |
+| JU1 | MODULATION ENABLE | Enables/disables the modulation outputs. Shunt for normal operation. Remove shunt to disable switching of the modulation output. |
+| R13 | PWC ADJUST | Adjusts the EAM pulse width. |
+| R18 | MOD ADJUST | Adjusts the EAM modulation current. |
+| R24 | BIAS ADJUST | Adjusts the EAM bias current. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -5,25 +5,25 @@ The MAX9741 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 The MAX9741 EV kit operates from a 10V to 25V DC power supply. The EV kit accepts differential or singleended input signals, and provides fully differential outputs.  The  EV  kit  provides  an  option  to  select  between +13dB, +16dB, +19.1dB, or +29.6dB gains. The MAX9741 EV kit offers an option to select between fixed-frequency modulation (FFM) mode or spreadspectrum modulation (SSM) mode.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C1            |     1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K TDK C1608X7R1H102KT  |
-| C2**, C3**    |     2 | 33µF ±10%, 35V tantalum capacitors (D case) AVX TAJD336K035                              |
-| C4, C5        |     2 | 2.2µF ±10%, 25V X5R ceramic capacitors (0805) TDK C2012X5R1E225K or equivalent           |
-| C12-C15, C17  |     5 | 0.47µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J474K TDK C1005X5R0J474K |
-| C16           |     1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103K                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K TDK C1608X7R1H102KT |
+| C2**, C3** | 2 | 33µF ±10%, 35V tantalum capacitors (D case) AVX TAJD336K035 |
+| C4, C5 | 2 | 2.2µF ±10%, 25V X5R ceramic capacitors (0805) TDK C2012X5R1E225K or equivalent |
+| C12-C15, C17 | 5 | 0.47µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J474K TDK C1005X5R0J474K |
+| C16 | 1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103K |
 
 ## Component List
 
-| DESIGNATION                             | QTY                                     | DESCRIPTION                                                                 |
-|-----------------------------------------|-----------------------------------------|-----------------------------------------------------------------------------|
-| C18                                     | 1                                       | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K or equivalent |
-| C19                                     | 1                                       | 0.1µF ±10%, 25V X5R ceramic capacitor (0402) TDK C1005X5R1E104K             |
-| C26, C27                                | 2                                       | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J             |
-| U1                                      | 1                                       | MAX9741ETN+ (56-pin TQFN, 8mm x 8mm)                                        |
-| OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN                                     |
-| C6, C7                                  | 0                                       | Not installed, 25V X5R or equivalent ceramic capacitors (0603)              |
-| C8-C11, C20-C23                         | 0                                       | Not installed, 25V X5R or equivalent ceramic capacitors (0805)              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) TDK C2012X7R1E105K or equivalent |
+| C19 | 1 | 0.1µF ±10%, 25V X5R ceramic capacitor (0402) TDK C1005X5R1E104K |
+| C26, C27 | 2 | 100pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H101J |
+| U1 | 1 | MAX9741ETN+ (56-pin TQFN, 8mm x 8mm) |
+| OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN |
+| C6, C7 | 0 | Not installed, 25V X5R or equivalent ceramic capacitors (0603) |
+| C8-C11, C20-C23 | 0 | Not installed, 25V X5R or equivalent ceramic capacitors (0805) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -49,20 +49,20 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE                      |
-|--------------|--------------|---------------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9741EVKIT | 0°C to +70°C | 56 TQFN-EP* (8mm x 8mm x 0.8mm) |
 
 ## MAX9741 Evaluation Kit
 
-| DESIGNATION                             | QTY                                     | DESCRIPTION                                                                           |
-|-----------------------------------------|-----------------------------------------|---------------------------------------------------------------------------------------|
-| OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN                                               |
-| C24, C25                                | 0                                       | Not installed, 25V X5R or equivalent ceramic capacitors (0402)                        |
-| C28-C31                                 | 0                                       | Not installed, stacked metallized film capacitors Panasonic ECQV1H103JL (recommended) |
-| D1                                      | 1                                       | 5.1V, 20mA zener diode (SOT-23) Central CMPZ5231B (top mark C8F)                      |
-| JU1, JU2, JU8                           | 3                                       | 2-pin headers                                                                         |
-| JU3-JU7                                 | 5                                       | 3-pin headers                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN |
+| C24, C25 | 0 | Not installed, 25V X5R or equivalent ceramic capacitors (0402) |
+| C28-C31 | 0 | Not installed, stacked metallized film capacitors Panasonic ECQV1H103JL (recommended) |
+| D1 | 1 | 5.1V, 20mA zener diode (SOT-23) Central CMPZ5231B (top mark C8F) |
+| JU1, JU2, JU8 | 3 | 2-pin headers |
+| JU3-JU7 | 5 | 3-pin headers |
 
 ## Procedures
 
@@ -71,26 +71,26 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION                             | QTY                                     | DESCRIPTION                                                         |
-|-----------------------------------------|-----------------------------------------|---------------------------------------------------------------------|
-| OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN                             |
-| JU9                                     | 1                                       | 5-pin header Waldom: 26-48-1051                                     |
-| L1-L4                                   | 0                                       | Not installed, power inductors Sumida CDRH104R series (recommended) |
-| R1                                      | 1                                       | 10k Ω ±5% resistor (0402)                                           |
-| R2-R5                                   | 0                                       | Not installed, resistors (0402)                                     |
-| OUTL+, OUTL-, OUTR+, OUTR-              | 0                                       | Not installed, test points                                          |
-| -                                       | 8                                       | Shunts                                                              |
-| -                                       | 1                                       | MAX9741 EV kit PC board                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN | OPTIONAL COMPONENTS FOR CUSTOMER DESIGN |
+| JU9 | 1 | 5-pin header Waldom: 26-48-1051 |
+| L1-L4 | 0 | Not installed, power inductors Sumida CDRH104R series (recommended) |
+| R1 | 1 | 10k Ω ±5% resistor (0402) |
+| R2-R5 | 0 | Not installed, resistors (0402) |
+| OUTL+, OUTL-, OUTR+, OUTR- | 0 | Not installed, test points |
+| - | 8 | Shunts |
+| - | 1 | MAX9741 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE         | FAX          | WEBSITE               |
-|-------------|---------------|--------------|-----------------------|
-| AVX         | 843- 946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Central     | 631-435-1110  | 631-435-1824 | www.centralsemi.com   |
-| Murata      | 770-436-1300  | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden | 800-348-2496  | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100  | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843- 946-0238 | 843-626-3123 | www.avxcorp.com |
+| Central | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX9741 when contacting these manufacturers.
 
@@ -138,13 +138,13 @@ If evaluating the MAX9741 EV kit with resistive loads, an inductor is needed in 
 
 Table 1. Recommended Filter Components
 
-| PART    | RECOMMENDED VALUE (8 Ω )   | RECOMMENDED VALUE (16 Ω )   |
-|---------|----------------------------|-----------------------------|
-| L1-L4   | 22µH                       | 47µH                        |
-| C6, C7  | 0.1µF                      | 0.047µF                     |
-| C20-C23 | 0.022µF                    | 0.01µF                      |
-| C8-C11  | 0.01µF                     | 4700pF                      |
-| R2-R5   | 100 Ω                      | 200 Ω                       |
+| PART | RECOMMENDED VALUE (8 Ω ) | RECOMMENDED VALUE (16 Ω ) |
+| - | - | - |
+| L1-L4 | 22µH | 47µH |
+| C6, C7 | 0.1µF | 0.047µF |
+| C20-C23 | 0.022µF | 0.01µF |
+| C8-C11 | 0.01µF | 4700pF |
+| R2-R5 | 100 Ω | 200 Ω |
 
 ## Jumper Selection
 
@@ -158,19 +158,19 @@ The MAX9741 features four gain settings. Jumpers JU4 and JU5 provide four option
 
 Table 2. JU3 and JU8 Jumper Selection (Shutdown)
 
-| JU3 SHUNT POSITION   | JU8 SHUNT POSITION                               | DVDD VOLTAGE (V)   | EV KIT FUNCTION          |
-|----------------------|--------------------------------------------------|--------------------|--------------------------|
-| Pins 1 and 2         | Installed ( SHDN = high)                         | DVDD = +5          | EV kit enabled (default) |
-| Pins 2 and 3         | Installed, without external signal ( SHDN = low) | DVDD = 0           | MAX9741 in shutdown      |
+| JU3 SHUNT POSITION | JU8 SHUNT POSITION | DVDD VOLTAGE (V) | EV KIT FUNCTION |
+| - | - | - | - |
+| Pins 1 and 2 | Installed ( SHDN = high) | DVDD = +5 | EV kit enabled (default) |
+| Pins 2 and 3 | Installed, without external signal ( SHDN = low) | DVDD = 0 | MAX9741 in shutdown |
 
 Table 3. JU4 and JU5 Functions (G1 and G2)
 
-| JU4 SHUNT LOCATION       | JU5 SHUNT LOCATION       | MAX9741 OUTPUT GAIN (dB)   |
-|--------------------------|--------------------------|----------------------------|
-| Pins 1 and 2 (G1 = high) | Pins 1 and 2 (G2 = high) | 16 (default)               |
-| Pins 1 and 2 (G1 = high) | Pins 2 and 3 (G2 = low)  | 13                         |
-| Pins 2 and 3 (G1 = low)  | Pins 1 and 2 (G2 = high) | 19.1                       |
-| Pins 2 and 3 (G1 = low)  | Pins 2 and 3 (G2 = low)  | 29.6                       |
+| JU4 SHUNT LOCATION | JU5 SHUNT LOCATION | MAX9741 OUTPUT GAIN (dB) |
+| - | - | - |
+| Pins 1 and 2 (G1 = high) | Pins 1 and 2 (G2 = high) | 16 (default) |
+| Pins 1 and 2 (G1 = high) | Pins 2 and 3 (G2 = low) | 13 |
+| Pins 2 and 3 (G1 = low) | Pins 1 and 2 (G2 = high) | 19.1 |
+| Pins 2 and 3 (G1 = low) | Pins 2 and 3 (G2 = low) | 29.6 |
 
 Note: Ensure a shunt is installed across pins 1 and 2 of jumper JU3.
 
@@ -190,34 +190,34 @@ The MAX9741 EV kit features an option to select between single-ended and differe
 
 Table 4. JU6 and JU7 Functions (FS1 and FS2)
 
-| JU6 SHUNT LOCATION        | JU7 SHUNT LOCATION        | MAX9741 SWITCHING FREQUENC (Hz)   |
-|---------------------------|---------------------------|-----------------------------------|
-| Pins 1 and 2 (FS1 = high) | Pins 1 and 2 (FS2 = high) | 670 ±7%, SSM (default)            |
-| Pins 1 and 2 (FS1 = high) | Pins 2 and 3 (FS2 = low)  | 470, FFM                          |
-| Pins 2 and 3 (FS1 = low)  | Pins 1 and 2 (FS2 =high)  | 930, FFM                          |
-| Pins 2 and 3 (FS1 = low)  | Pins 2 and 3 (FS2 = low)  | 670, FFM                          |
+| JU6 SHUNT LOCATION | JU7 SHUNT LOCATION | MAX9741 SWITCHING FREQUENC (Hz) |
+| - | - | - |
+| Pins 1 and 2 (FS1 = high) | Pins 1 and 2 (FS2 = high) | 670 ±7%, SSM (default) |
+| Pins 1 and 2 (FS1 = high) | Pins 2 and 3 (FS2 = low) | 470, FFM |
+| Pins 2 and 3 (FS1 = low) | Pins 1 and 2 (FS2 =high) | 930, FFM |
+| Pins 2 and 3 (FS1 = low) | Pins 2 and 3 (FS2 = low) | 670, FFM |
 
 Note: Ensure a shunt is installed across pins 1 and 2 of jumper JU3.
 
 Table 5. JU1 and JU2 Functions (Single/Differential Input Mode)
 
-| JU1 and JU2 SHUNT POSITION                        | EV KIT INPUT MODE                 | AUDIO INPUT CONNECTION                         |
-|---------------------------------------------------|-----------------------------------|------------------------------------------------|
-| Not installed                                     | Differential input mode (default) | Connected to VINL+/VINL- and VINR+/ VINR- pads |
-| Installed (VINL- and VINR- pad connected to AGND) | Single-ended input mode           | Connect to VINL+ and VINR+ pads                |
+| JU1 and JU2 SHUNT POSITION | EV KIT INPUT MODE | AUDIO INPUT CONNECTION |
+| - | - | - |
+| Not installed | Differential input mode (default) | Connected to VINL+/VINL- and VINR+/ VINR- pads |
+| Installed (VINL- and VINR- pad connected to AGND) | Single-ended input mode | Connect to VINL+ and VINR+ pads |
 
 Table 6. MAX9741 Power vs. Gain and Input Levels
 
-|   GAIN (dB) |   V IN DIFF RMS (V) |   RL ( Ω ) |   P OUT at 10% THD+N (W) |
-|-------------|---------------------|------------|--------------------------|
-|        13.0 |                2.23 |          8 |                       16 |
-|        13.0 |                3.00 |         16 |                       11 |
-|        16.0 |                1.58 |          8 |                       16 |
-|        16.0 |                2.12 |         16 |                       11 |
-|        19.1 |                1.11 |          8 |                       16 |
-|        19.1 |                1.48 |         16 |                       11 |
-|        29.6 |                0.33 |          8 |                       16 |
-|        29.6 |                0.44 |         16 |                       11 |
+| GAIN (dB) | V IN DIFF RMS (V) | RL ( Ω ) | P OUT at 10% THD+N (W) |
+| - | - | - | - |
+| 13.0 | 2.23 | 8 | 16 |
+| 13.0 | 3.00 | 16 | 11 |
+| 16.0 | 1.58 | 8 | 16 |
+| 16.0 | 2.12 | 16 | 11 |
+| 19.1 | 1.11 | 8 | 16 |
+| 19.1 | 1.48 | 16 | 11 |
+| 29.6 | 0.33 | 8 | 16 |
+| 29.6 | 0.44 | 16 | 11 |
 
 Note:
 

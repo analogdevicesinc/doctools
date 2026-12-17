@@ -20,10 +20,10 @@ Ordering Information appears at end of data sheet.
 
 ## Table 1. Enable Input Jumper Settings (JU1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                            |
-|----------|------------------|------------------------------------------------------------------------|
-| JU1      | Installed        | EN /EN is pulled down to ground. (MAX14736: enable, MAX14737: disable) |
-| JU1      | Not installed    | EN /EN is pulled up to IN. (MAX14736: disable, MAX14737: enable)       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed | EN /EN is pulled down to ground. (MAX14736: enable, MAX14737: disable) |
+| JU1 | Not installed | EN /EN is pulled up to IN. (MAX14736: disable, MAX14737: enable) |
 
 Evaluates: MAX14736/MAX14737
 
@@ -64,10 +64,10 @@ Use  JU1  to  enable/disable  the  device  (see  Table  1  for jumper settings).
 
 ## Ordering Information
 
-| PART           | TYPE   |   OVLO (V) |
-|----------------|--------|------------|
-| MAX14736EVKIT# | EVKIT  |        4.7 |
-| MAX14737EVKIT# | EVKIT  |        5.2 |
+| PART | TYPE | OVLO (V) |
+| - | - | - |
+| MAX14736EVKIT# | EVKIT | 4.7 |
+| MAX14737EVKIT# | EVKIT | 5.2 |
 
 # Denotes RoHS compliant.
 
@@ -87,10 +87,10 @@ See  the  following  links  for  the  component  information, PCB layout and sch
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                             | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------|-----------------|
-|                 0 | 7/15            | Initial release                         | -               |
-|                 1 | 8/15            | Updated Schematic and Bill-of-Materials | N/A             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/15 | Initial release | - |
+| 1 | 8/15 | Updated Schematic and Bill-of-Materials | N/A |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -110,16 +110,16 @@ Evaluates: MAX14736/MAX14737
 
 BILL OF MATERIALS (BOM) Revision 8/15
 
-| Part Reference   |   Qty | Description                                                       |
-|------------------|-------|-------------------------------------------------------------------|
-| C1               |     1 | CAPACITOR CER 0.1UF 10V ±10% X7R 0603                             |
-| C2               |     1 | CAPACITOR CER 1UF 10V ±10% X7R 0603                               |
-| JU1              |     1 | 2 PIN STRAIGHT MALE HEADER                                        |
-| LED1             |     1 | RED LED, LITE-ON LTST-C150CKT                                     |
-| R1,R2            |     2 | RES 1K OHM1%0805 SMD                                              |
-| R3               |     1 | RES 100K OHM1%0805 SMD                                            |
-| TB1, TB2         |     2 | TERMINAL BLOCK                                                    |
-| TP1, TP3         |     2 | RED TEST POINT                                                    |
-| TP2, TP4         |     2 | BLACK TEST POINT                                                  |
-| U1               |     1 | IC LOW CURRENT OVERVOLTAGE PROTECTION (MAX14736EWL+/MAX14737EWL+) |
-|                  |     1 | PCB: EPCB14736/14737                                              |
+| Part Reference | Qty | Description |
+| - | - | - |
+| C1 | 1 | CAPACITOR CER 0.1UF 10V ±10% X7R 0603 |
+| C2 | 1 | CAPACITOR CER 1UF 10V ±10% X7R 0603 |
+| JU1 | 1 | 2 PIN STRAIGHT MALE HEADER |
+| LED1 | 1 | RED LED, LITE-ON LTST-C150CKT |
+| R1,R2 | 2 | RES 1K OHM1%0805 SMD |
+| R3 | 1 | RES 100K OHM1%0805 SMD |
+| TB1, TB2 | 2 | TERMINAL BLOCK |
+| TP1, TP3 | 2 | RED TEST POINT |
+| TP2, TP4 | 2 | BLACK TEST POINT |
+| U1 | 1 | IC LOW CURRENT OVERVOLTAGE PROTECTION (MAX14736EWL+/MAX14737EWL+) |
+|  | 1 | PCB: EPCB14736/14737 |

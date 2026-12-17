@@ -73,85 +73,85 @@ The TMC2100-EVAL is part of TRINAMICs  universal  evaluation  board system  whic
 
 ## ORDER CODES
 
-| Order code         | Description                                                                 | Size [mm 2 ]   |
-|--------------------|-----------------------------------------------------------------------------|----------------|
-| TMC2100-LA         | Stepper Motor Driver IC, Step/Dir, 5-46V Supply, 1.2A, QFN36, Tray          | 5 x 6          |
-| TMC2100-LA-T       | Stepper Motor Driver IC, Step/Dir, 5-46V Supply, 1.2A, QFN36, Tape & Reel   | 5 x 6          |
-| TMC2100-TA         | Stepper Motor Driver IC, Step/Dir, 5-46V Supply, 1.4A, eTQFP48, Tray        | 7 x 7 (body)   |
-| TMC2100-TA-T       | Stepper Motor Driver IC, Step/Dir, 5-46V Supply, 1.4A, eTQFP48, Tape & Reel | 7 x 7 (body)   |
-| TMC2100-EVAL-KIT   | Full Evaluation Kit for TMC2100                                             | 126 x 85       |
-| TMC2100-EVAL       | Evaluation board for TMC2100                                                | 85 x 55        |
-| TMCSilentStepStick | Step Direction Driver Board with TMC2100                                    | 20 x 15        |
+| Order code | Description | Size [mm 2 ] |
+| - | - | - |
+| TMC2100-LA | Stepper Motor Driver IC, Step/Dir, 5-46V Supply, 1.2A, QFN36, Tray | 5 x 6 |
+| TMC2100-LA-T | Stepper Motor Driver IC, Step/Dir, 5-46V Supply, 1.2A, QFN36, Tape & Reel | 5 x 6 |
+| TMC2100-TA | Stepper Motor Driver IC, Step/Dir, 5-46V Supply, 1.4A, eTQFP48, Tray | 7 x 7 (body) |
+| TMC2100-TA-T | Stepper Motor Driver IC, Step/Dir, 5-46V Supply, 1.4A, eTQFP48, Tape & Reel | 7 x 7 (body) |
+| TMC2100-EVAL-KIT | Full Evaluation Kit for TMC2100 | 126 x 85 |
+| TMC2100-EVAL | Evaluation board for TMC2100 | 85 x 55 |
+| TMCSilentStepStick | Step Direction Driver Board with TMC2100 | 20 x 15 |
 
 ## Table of Contents
 
-| 1     | KEY CONCEPTS ...................................................4           | KEY CONCEPTS ...................................................4           |                                                  |
-|-------|-----------------------------------------------------------------------------|-----------------------------------------------------------------------------|--------------------------------------------------|
-|       | 1.1                                                                         | SOFTWARE ......................................................5            |                                                  |
-|       | 1.2                                                                         | STEP/DIR I NTERFACE                                                         | ....................................5            |
-|       | 1.3                                                                         | STANDSTILL CURRENT REDUCTION                                                | ..................5                              |
-|       | 1.4                                                                         | DIAGNOSTICS AND PROTECTION                                                  | .....................5                           |
-| 2     | PIN ASSIGNMENTS                                                             | PIN ASSIGNMENTS                                                             | ...........................................6     |
-|       | 2.1                                                                         | PACKAGE OUTLINE                                                             | ..........................................6      |
-|       | 2.2                                                                         | SIGNAL DESCRIPTIONS                                                         | ...................................7             |
-| 3     | OPERATION .........................................................8        | OPERATION .........................................................8        |                                                  |
-|       | 3.1                                                                         | CFG PIN CONFIGURATION                                                       | ..............................8                  |
-| 4     | SUGGESTIONS FOR LAYOUT ........................11                           | SUGGESTIONS FOR LAYOUT ........................11                           |                                                  |
-|       | 4.1                                                                         | BASIC HINTS FOR POWER SUPPLY                                                | ................11                               |
-|       | 4.2                                                                         | REDUCED NUMBER OF COMPONENTS                                                | .............11                                  |
-|       | 4.3                                                                         | I NTERNAL CURRENT SENSING ........................12                        |                                                  |
-|       | 4.4                                                                         | EXTERNAL 5V POWER SUPPLY                                                    | ......................12                         |
-|       | 4.5                                                                         | 5V ONLY SUPPLY                                                              | ..........................................13     |
-|       | 4.6                                                                         | HIGH MOTOR CURRENT                                                          | .................................13              |
-|       | 4.7                                                                         | DRIVER PROTECTION AND EME CIRCUITRY                                         | ...14                                            |
-| 5     | STEALTHCHOP™ ..............................................16               | STEALTHCHOP™ ..............................................16               |                                                  |
-|       | 5.1 CURRENT REGULATION                                                      | 5.1 CURRENT REGULATION                                                      | ..................................16             |
-| 5.2   |                                                                             | AUTOMATIC SCALING                                                           | ....................................16           |
-|       | 5.3                                                                         | ACCELERATION                                                                | ..............................................18 |
-| 5.4   |                                                                             | SWITCHING BETWEEN STEALTHCHOP AND                                           |                                                  |
-|       | SPREADCYCLE .............................................................19 | SPREADCYCLE .............................................................19 |                                                  |
-| 6     | SPREADCYCLE ...................................................20           | SPREADCYCLE ...................................................20           |                                                  |
-| 6.1 7 | SPREADCYCLE CHOPPER ................................21 SELECTING            | SENSE RESISTORS                                                             | ....................23                           |
-| 8     | MOTOR CURRENT CONTROL ........................24                            | MOTOR CURRENT CONTROL ........................24                            |                                                  |
-|       | ANALOG CURRENT SCALING AIN ..................24                             | ANALOG CURRENT SCALING AIN ..................24                             |                                                  |
-| 8.1   |                                                                             |                                                                             |                                                  |
-| 9     | INTERNAL SENSE RESISTORS ......................26                           | INTERNAL SENSE RESISTORS ......................26                           |                                                  |
-| 10    | DIAGNOSTICS AND PROTECTION .........28                                      | DIAGNOSTICS AND PROTECTION .........28                                      |                                                  |
-| 10.1  | TEMPERATURE MEASUREMENT .......................28                           | TEMPERATURE MEASUREMENT .......................28                           |                                                  |
+| 1 | KEY CONCEPTS ...................................................4 | KEY CONCEPTS ...................................................4 |  |
+| - | - | - | - |
+|  | 1.1 | SOFTWARE ......................................................5 |  |
+|  | 1.2 | STEP/DIR I NTERFACE | ....................................5 |
+|  | 1.3 | STANDSTILL CURRENT REDUCTION | ..................5 |
+|  | 1.4 | DIAGNOSTICS AND PROTECTION | .....................5 |
+| 2 | PIN ASSIGNMENTS | PIN ASSIGNMENTS | ...........................................6 |
+|  | 2.1 | PACKAGE OUTLINE | ..........................................6 |
+|  | 2.2 | SIGNAL DESCRIPTIONS | ...................................7 |
+| 3 | OPERATION .........................................................8 | OPERATION .........................................................8 |  |
+|  | 3.1 | CFG PIN CONFIGURATION | ..............................8 |
+| 4 | SUGGESTIONS FOR LAYOUT ........................11 | SUGGESTIONS FOR LAYOUT ........................11 |  |
+|  | 4.1 | BASIC HINTS FOR POWER SUPPLY | ................11 |
+|  | 4.2 | REDUCED NUMBER OF COMPONENTS | .............11 |
+|  | 4.3 | I NTERNAL CURRENT SENSING ........................12 |  |
+|  | 4.4 | EXTERNAL 5V POWER SUPPLY | ......................12 |
+|  | 4.5 | 5V ONLY SUPPLY | ..........................................13 |
+|  | 4.6 | HIGH MOTOR CURRENT | .................................13 |
+|  | 4.7 | DRIVER PROTECTION AND EME CIRCUITRY | ...14 |
+| 5 | STEALTHCHOP™ ..............................................16 | STEALTHCHOP™ ..............................................16 |  |
+|  | 5.1 CURRENT REGULATION | 5.1 CURRENT REGULATION | ..................................16 |
+| 5.2 |  | AUTOMATIC SCALING | ....................................16 |
+|  | 5.3 | ACCELERATION | ..............................................18 |
+| 5.4 |  | SWITCHING BETWEEN STEALTHCHOP AND |  |
+|  | SPREADCYCLE .............................................................19 | SPREADCYCLE .............................................................19 |  |
+| 6 | SPREADCYCLE ...................................................20 | SPREADCYCLE ...................................................20 |  |
+| 6.1 7 | SPREADCYCLE CHOPPER ................................21 SELECTING | SENSE RESISTORS | ....................23 |
+| 8 | MOTOR CURRENT CONTROL ........................24 | MOTOR CURRENT CONTROL ........................24 |  |
+|  | ANALOG CURRENT SCALING AIN ..................24 | ANALOG CURRENT SCALING AIN ..................24 |  |
+| 8.1 |  |  |  |
+| 9 | INTERNAL SENSE RESISTORS ......................26 | INTERNAL SENSE RESISTORS ......................26 |  |
+| 10 | DIAGNOSTICS AND PROTECTION .........28 | DIAGNOSTICS AND PROTECTION .........28 |  |
+| 10.1 | TEMPERATURE MEASUREMENT .......................28 | TEMPERATURE MEASUREMENT .......................28 |  |
 
-| 10.2   | SHORT TO GND PROTECTION                                             | .......................28                                   |
-|--------|---------------------------------------------------------------------|-------------------------------------------------------------|
-| 10.3   | EMERGENCY STOP .........................................28          |                                                             |
-| 10.4   | DIAGNOSTIC OUTPUT                                                   | ...................................28                       |
-| 11     | STEP/DIR INTERFACE                                                  | ................................30                          |
-| 11.1   | TIMING                                                              | .........................................................30 |
-| 11.2   | CHANGING RESOLUTION                                                 | ...............................31                           |
-| 11.3   | MICROPLYER STEP I NTERPOLATOR AND                                   | STAND                                                       |
-| STILL  | DETECTION .......................................................32 |                                                             |
-| 11.4   | INDEX OUTPUT                                                        | ...........................................33               |
-| 12     | POWER-UP RESET                                                      | .......................................34                   |
-| 13     | CLOCK OSCILLATOR AND INPUT                                          | ...........34                                               |
-| 13.1   | CONSIDERATIONS ON THE FREQUENCY                                     | ..........34                                                |
-| 14     | ABSOLUTE MAXIMUM RATINGS                                            | ............35                                              |
-| 15     | ELECTRICAL CHARACTERISTICS                                          | ............35                                              |
-| 15.1   | OPERATIONAL RANGE                                                   | ...................................35                       |
-| 15.2   | DC AND TIMING CHARACTERISTICS                                       | ..............36                                            |
-| 15.3   | THERMAL CHARACTERISTICS                                             | ..........................39                                |
-| 16     | LAYOUT CONSIDERATIONS                                               | .....................40                                     |
-| 16.1   | EXPOSED DIE PAD                                                     | ........................................40                  |
-| 16.2   | WIRING GND                                                          | ..............................................40            |
-| 16.3   | SUPPLY FILTERING                                                    | ........................................40                  |
-| 16.4   | LAYOUT EXAMPLE : TMC2100-BOB                                        | ..............41                                            |
-| 17     | PACKAGE MECHANICAL DATA                                             | ................43                                          |
-| 17.1   | DIMENSIONAL DRAWINGS QFN36 5X6                                      | .......43                                                   |
-| 17.2   | DIMENSIONAL DRAWINGS TQFP-EP48                                      | .......45                                                   |
-| 17.3   | PACKAGE CODES                                                       | ...........................................46               |
-| 18     | DISCLAIMER                                                          | .................................................47         |
-| 19     | ESD SENSITIVE DEVICE                                                | ............................47                              |
-| 20     | DESIGNED FOR SUSTAINABILITY                                         | .........47                                                 |
-| 21     | TABLE OF FIGURES                                                    | ....................................48                      |
-| 22     | REVISION HISTORY ...................................48              |                                                             |
-| 23     | REFERENCES                                                          | .................................................48         |
+| 10.2 | SHORT TO GND PROTECTION | .......................28 |
+| - | - | - |
+| 10.3 | EMERGENCY STOP .........................................28 |  |
+| 10.4 | DIAGNOSTIC OUTPUT | ...................................28 |
+| 11 | STEP/DIR INTERFACE | ................................30 |
+| 11.1 | TIMING | .........................................................30 |
+| 11.2 | CHANGING RESOLUTION | ...............................31 |
+| 11.3 | MICROPLYER STEP I NTERPOLATOR AND | STAND |
+| STILL | DETECTION .......................................................32 |  |
+| 11.4 | INDEX OUTPUT | ...........................................33 |
+| 12 | POWER-UP RESET | .......................................34 |
+| 13 | CLOCK OSCILLATOR AND INPUT | ...........34 |
+| 13.1 | CONSIDERATIONS ON THE FREQUENCY | ..........34 |
+| 14 | ABSOLUTE MAXIMUM RATINGS | ............35 |
+| 15 | ELECTRICAL CHARACTERISTICS | ............35 |
+| 15.1 | OPERATIONAL RANGE | ...................................35 |
+| 15.2 | DC AND TIMING CHARACTERISTICS | ..............36 |
+| 15.3 | THERMAL CHARACTERISTICS | ..........................39 |
+| 16 | LAYOUT CONSIDERATIONS | .....................40 |
+| 16.1 | EXPOSED DIE PAD | ........................................40 |
+| 16.2 | WIRING GND | ..............................................40 |
+| 16.3 | SUPPLY FILTERING | ........................................40 |
+| 16.4 | LAYOUT EXAMPLE : TMC2100-BOB | ..............41 |
+| 17 | PACKAGE MECHANICAL DATA | ................43 |
+| 17.1 | DIMENSIONAL DRAWINGS QFN36 5X6 | .......43 |
+| 17.2 | DIMENSIONAL DRAWINGS TQFP-EP48 | .......45 |
+| 17.3 | PACKAGE CODES | ...........................................46 |
+| 18 | DISCLAIMER | .................................................47 |
+| 19 | ESD SENSITIVE DEVICE | ............................47 |
+| 20 | DESIGNED FOR SUSTAINABILITY | .........47 |
+| 21 | TABLE OF FIGURES | ....................................48 |
+| 22 | REVISION HISTORY ...................................48 |  |
+| 23 | REFERENCES | .................................................48 |
 
 ## 1 Key Concepts
 
@@ -211,42 +211,42 @@ Figure 2.2 TMC2100-TA package and pinning TQFP-48 (9x9mm² with leads)
 
 ## 2.2 Signal Descriptions
 
-| Pin             | QFN36   | TQFP48                                         | Type   | Function                                                                                                                                                                                                                                                                                  |
-|-----------------|---------|------------------------------------------------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CLK             | 1       | 2                                              | DI     | CLK input. Tie to GND using short wire for internal clock or supply external clock.                                                                                                                                                                                                       |
-| CFG3            | 2       | 3                                              | DI     | Configuration input                                                                                                                                                                                                                                                                       |
-| CFG2            | 3       | 4                                              | DI     | Configuration input                                                                                                                                                                                                                                                                       |
-| CFG1            | 4       | 5                                              | DI     | Configuration input                                                                                                                                                                                                                                                                       |
-| CFG0            | 5       | 7                                              | DI     | Configuration input                                                                                                                                                                                                                                                                       |
-| STEP            | 6       | 8                                              | DI     | STEP input                                                                                                                                                                                                                                                                                |
-| DIR             | 7       | 9                                              | DI     | DIR input                                                                                                                                                                                                                                                                                 |
-| VCC_IO          | 8       | 10                                             |        | 3.3V to 5V IO supply voltage for all digital pins.                                                                                                                                                                                                                                        |
-| DNC             | 9, 17   | 11, 14, 16, 18, 20, 22, 23, 28, 41, 43, 45, 47 |        | Do not connect. Leave open!                                                                                                                                                                                                                                                               |
-| GNDD            | 10      | 12                                             |        | Digital GND. Connect to GND.                                                                                                                                                                                                                                                              |
-| N.C.            | 11      | 6, 31, 36                                      |        | Unused pin, connect to GND for compatibility to future versions.                                                                                                                                                                                                                          |
-| GNDP            | 12, 35  | 13, 48                                         |        | Power GND. Connect to GND plane near pin.                                                                                                                                                                                                                                                 |
-| OB1             | 13      | 15                                             |        | Motor coil B output 1                                                                                                                                                                                                                                                                     |
-| BRB             | 14      | 17                                             |        | Sense resistor connection for coil B. Place sense resistor to GND near pin. Tie to GND when using internal sense resistors.                                                                                                                                                               |
-| OB2             | 15      | 19                                             |        | Motor coil B output 2                                                                                                                                                                                                                                                                     |
-| VS              | 16, 31  | 21, 40                                         |        | Motor supply voltage. Provide filtering capacity near pin with short loop to nearest GNDP pin (respectively via GND plane).                                                                                                                                                               |
-| CFG4            | 18      | 24                                             | DI     | Configuration input                                                                                                                                                                                                                                                                       |
-| CFG5            | 19      | 25                                             | DI     | Configuration input                                                                                                                                                                                                                                                                       |
-| ERROR           | 20      | 26                                             | DO     | Driver error (Open drain output with 50k resistor to 2.5V)                                                                                                                                                                                                                                |
-| INDEX           | 21      | 27                                             | DO     | Microstep table position index (Open drain output with 100k pulldown resistor - use sufficient pullup resistor of 22k max.)                                                                                                                                                               |
-| CFG6_ENN        | 22      | 29                                             | DI     | Enable input (high to disable) and power down configuration                                                                                                                                                                                                                               |
-| AIN_IREF        | 23      | 30                                             | AI     | Analog reference voltage for current scaling or reference current for use of internal sense resistors (optional mode)                                                                                                                                                                     |
-| GNDA            | 24      | 32                                             |        | Analog GND. Tie to GND plane.                                                                                                                                                                                                                                                             |
-| 5VOUT           | 25      | 33                                             |        | Output of internal 5V regulator. Attach 2.2µF to 10µF ceramic capacitor to GNDA near to pin for best performance.                                                                                                                                                                         |
-| VCC             | 26      | 34                                             |        | 5V supply input for digital circuitry within chip and charge pump. Attach 470nF capacitor to GND (GND plane). Supply by 5VOUT. Use a 2.2 or 3.3 Ohm resistor for decoupling noise from 5VOUT. When using an external supply, make sure, that VCC comes up before or in parallel to 5VOUT! |
-| CPO             | 27      | 35                                             |        | Charge pump capacitor output.                                                                                                                                                                                                                                                             |
-| CPI             | 28      | 37                                             |        | Charge pump capacitor input. Tie to CPO using 22nF 50V capacitor.                                                                                                                                                                                                                         |
-| VCP             | 29      | 38                                             |        | Charge pump voltage. Tie to VS using 100nF 16V capacitor.                                                                                                                                                                                                                                 |
-| VSA             | 30      | 39                                             |        | Analog supply voltage for 5V regulator. Normally tied to VS. Provide a 100nF filtering capacitor.                                                                                                                                                                                         |
-| OA2             | 32      | 42                                             |        | Motor coil A output 2                                                                                                                                                                                                                                                                     |
-| BRA             | 33      | 44                                             |        | Sense resistor connection for coil A. Place sense resistor to GND near pin. Tie to GND when using internal sense resistors.                                                                                                                                                               |
-| OA1             | 34      | 46                                             |        | Motor coil A output 1                                                                                                                                                                                                                                                                     |
-| TST_MODE        | 36      | 1                                              | DI     | Test mode input. Tie to GND using short wire.                                                                                                                                                                                                                                             |
-| Exposed die pad | -       | -                                              |        | Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. Serves as GND pin for digital circuitry.                                                                                                                                     |
+| Pin | QFN36 | TQFP48 | Type | Function |
+| - | - | - | - | - |
+| CLK | 1 | 2 | DI | CLK input. Tie to GND using short wire for internal clock or supply external clock. |
+| CFG3 | 2 | 3 | DI | Configuration input |
+| CFG2 | 3 | 4 | DI | Configuration input |
+| CFG1 | 4 | 5 | DI | Configuration input |
+| CFG0 | 5 | 7 | DI | Configuration input |
+| STEP | 6 | 8 | DI | STEP input |
+| DIR | 7 | 9 | DI | DIR input |
+| VCC_IO | 8 | 10 |  | 3.3V to 5V IO supply voltage for all digital pins. |
+| DNC | 9, 17 | 11, 14, 16, 18, 20, 22, 23, 28, 41, 43, 45, 47 |  | Do not connect. Leave open! |
+| GNDD | 10 | 12 |  | Digital GND. Connect to GND. |
+| N.C. | 11 | 6, 31, 36 |  | Unused pin, connect to GND for compatibility to future versions. |
+| GNDP | 12, 35 | 13, 48 |  | Power GND. Connect to GND plane near pin. |
+| OB1 | 13 | 15 |  | Motor coil B output 1 |
+| BRB | 14 | 17 |  | Sense resistor connection for coil B. Place sense resistor to GND near pin. Tie to GND when using internal sense resistors. |
+| OB2 | 15 | 19 |  | Motor coil B output 2 |
+| VS | 16, 31 | 21, 40 |  | Motor supply voltage. Provide filtering capacity near pin with short loop to nearest GNDP pin (respectively via GND plane). |
+| CFG4 | 18 | 24 | DI | Configuration input |
+| CFG5 | 19 | 25 | DI | Configuration input |
+| ERROR | 20 | 26 | DO | Driver error (Open drain output with 50k resistor to 2.5V) |
+| INDEX | 21 | 27 | DO | Microstep table position index (Open drain output with 100k pulldown resistor - use sufficient pullup resistor of 22k max.) |
+| CFG6_ENN | 22 | 29 | DI | Enable input (high to disable) and power down configuration |
+| AIN_IREF | 23 | 30 | AI | Analog reference voltage for current scaling or reference current for use of internal sense resistors (optional mode) |
+| GNDA | 24 | 32 |  | Analog GND. Tie to GND plane. |
+| 5VOUT | 25 | 33 |  | Output of internal 5V regulator. Attach 2.2µF to 10µF ceramic capacitor to GNDA near to pin for best performance. |
+| VCC | 26 | 34 |  | 5V supply input for digital circuitry within chip and charge pump. Attach 470nF capacitor to GND (GND plane). Supply by 5VOUT. Use a 2.2 or 3.3 Ohm resistor for decoupling noise from 5VOUT. When using an external supply, make sure, that VCC comes up before or in parallel to 5VOUT! |
+| CPO | 27 | 35 |  | Charge pump capacitor output. |
+| CPI | 28 | 37 |  | Charge pump capacitor input. Tie to CPO using 22nF 50V capacitor. |
+| VCP | 29 | 38 |  | Charge pump voltage. Tie to VS using 100nF 16V capacitor. |
+| VSA | 30 | 39 |  | Analog supply voltage for 5V regulator. Normally tied to VS. Provide a 100nF filtering capacitor. |
+| OA2 | 32 | 42 |  | Motor coil A output 2 |
+| BRA | 33 | 44 |  | Sense resistor connection for coil A. Place sense resistor to GND near pin. Tie to GND when using internal sense resistors. |
+| OA1 | 34 | 46 |  | Motor coil A output 1 |
+| TST_MODE | 36 | 1 | DI | Test mode input. Tie to GND using short wire. |
+| Exposed die pad | - | - |  | Connect the exposed die pad to a GND plane. Provide as many as possible vias for heat transfer to GND plane. Serves as GND pin for digital circuitry. |
 
 ## 3 Operation
 
@@ -266,40 +266,40 @@ TMC2100 configuration is hard wired. All pins CFG0 to CFG6 are evaluated using t
 
 CFG6\_ENN enables the driver chip. Further, it selects whether standby current reduction is used or not.
 
-| CFG6_ENN: ENABLE PIN AND CONFIGURATION OF STANDSTILL POWER DOWN   | CFG6_ENN: ENABLE PIN AND CONFIGURATION OF STANDSTILL POWER DOWN   | CFG6_ENN: ENABLE PIN AND CONFIGURATION OF STANDSTILL POWER DOWN                                                                                                                                                                                                                                                                                                                                                           |
-|-------------------------------------------------------------------|-------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CFG6                                                              | Motor driver enable                                               | Standstill power down                                                                                                                                                                                                                                                                                                                                                                                                     |
-| GND                                                               | Enable                                                            | N                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| VCC_IO                                                            | Disable                                                           | Driver disabled.                                                                                                                                                                                                                                                                                                                                                                                                          |
-| open                                                              | Enable                                                            | Y. Motor current ramps down from 100% to 34% in 44M clock cycles (3 to 4 seconds) after standstill detection (no step pulse for more than 1M clock). In combination with StealthChop, be sure not to work with too low overall current setting, as regulation will not be able to measure the motor current after stand still current reduction. This will result in very low motor current after the stand-still period. |
+| CFG6_ENN: ENABLE PIN AND CONFIGURATION OF STANDSTILL POWER DOWN | CFG6_ENN: ENABLE PIN AND CONFIGURATION OF STANDSTILL POWER DOWN | CFG6_ENN: ENABLE PIN AND CONFIGURATION OF STANDSTILL POWER DOWN |
+| - | - | - |
+| CFG6 | Motor driver enable | Standstill power down |
+| GND | Enable | N |
+| VCC_IO | Disable | Driver disabled. |
+| open | Enable | Y. Motor current ramps down from 100% to 34% in 44M clock cycles (3 to 4 seconds) after standstill detection (no step pulse for more than 1M clock). In combination with StealthChop, be sure not to work with too low overall current setting, as regulation will not be able to measure the motor current after stand still current reduction. This will result in very low motor current after the stand-still period. |
 
 Please refer to Figure 1.2 for more information about standstill power down.
 
 A current control mode can be set with CFG3. In particular, the source for the reference voltage (on chip or external) and the method of current scaling can be chosen.
 
-| CFG3 SETS MODE OF CURRENT SETTING   | CFG3 SETS MODE OF CURRENT SETTING                                                                                                                                                               |
-|-------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CFG3                                | Current Setting                                                                                                                                                                                 |
-| GND                                 | Internal reference voltage. Current scale set by external sense resistors, only.                                                                                                                |
-| VCC_IO                              | Internal sense resistors. Use analog input current on AIN as reference current for internal sense resistor. This setting gives best results when combined with StealthChop voltage PWM chopper. |
-| open                                | External reference voltage on pin AIN. Current scale set by sense resistors and scaled by AIN.                                                                                                  |
+| CFG3 SETS MODE OF CURRENT SETTING | CFG3 SETS MODE OF CURRENT SETTING |
+| - | - |
+| CFG3 | Current Setting |
+| GND | Internal reference voltage. Current scale set by external sense resistors, only. |
+| VCC_IO | Internal sense resistors. Use analog input current on AIN as reference current for internal sense resistor. This setting gives best results when combined with StealthChop voltage PWM chopper. |
+| open | External reference voltage on pin AIN. Current scale set by sense resistors and scaled by AIN. |
 
 The desired microstep resolution for the STEP input can be chosen via CFG2 and CFG1 configurations. The driver automatically uses microstep positions which result in a symmetrical wave especially when switching to a lower microstep resolution.
 
 Note  that  SpreadCycle  mode  is  possible  with  and  without  step  interpolation  to  256  microsteps. TRINAMIC recommends using step interpolation for achieving a smoother drive. While the parameters for  SpreadCycle  can  be configured for best microstep performance, StealthChop has a fixed setting. CFG0 and CFG4 settings do not influence the StealthChop configuration. This way, it is possible to switch between SpreadCycle and StealthChop mode by simply switching CFG1 and CFG2.
 
-| CFG1 AND CFG2: SET MICROSTEP RESOLUTION FOR STEP INPUT   | CFG1 AND CFG2: SET MICROSTEP RESOLUTION FOR STEP INPUT   | CFG1 AND CFG2: SET MICROSTEP RESOLUTION FOR STEP INPUT   | CFG1 AND CFG2: SET MICROSTEP RESOLUTION FOR STEP INPUT   | CFG1 AND CFG2: SET MICROSTEP RESOLUTION FOR STEP INPUT   |
-|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|----------------------------------------------------------|
-| CFG2,                                                    | CFG1                                                     | Microsteps                                               | Interpolation                                            | Chopper Mode                                             |
-| GND,                                                     | GND                                                      | 1 (Fullstep)                                             | N                                                        | SpreadCycle                                              |
-| GND,                                                     | VCC_IO                                                   | 2 (Halfstep)                                             | N                                                        | SpreadCycle                                              |
-| GND,                                                     | open                                                     | 2 (Halfstep)                                             | Y, to 256 µsteps                                         | SpreadCycle                                              |
-| VCC_IO,                                                  | GND                                                      | 4 (Quarterstep)                                          | N                                                        | SpreadCycle                                              |
-| VCC_IO, VCC_IO                                           |                                                          | 16 µsteps                                                | N                                                        | SpreadCycle                                              |
-| VCC_IO,                                                  | open                                                     | 4 (Quarterstep)                                          | Y, to 256 µsteps                                         | SpreadCycle                                              |
-| open,                                                    | GND                                                      | 16 µsteps                                                | Y, to 256 µsteps                                         | SpreadCycle                                              |
-| open,                                                    | VCC_IO                                                   | 4 (Quarterstep)                                          | Y, to 256 µsteps                                         | StealthChop                                              |
-| open,                                                    | open                                                     | 16 µsteps                                                | Y, to 256 µsteps                                         | StealthChop                                              |
+| CFG1 AND CFG2: SET MICROSTEP RESOLUTION FOR STEP INPUT | CFG1 AND CFG2: SET MICROSTEP RESOLUTION FOR STEP INPUT | CFG1 AND CFG2: SET MICROSTEP RESOLUTION FOR STEP INPUT | CFG1 AND CFG2: SET MICROSTEP RESOLUTION FOR STEP INPUT | CFG1 AND CFG2: SET MICROSTEP RESOLUTION FOR STEP INPUT |
+| - | - | - | - | - |
+| CFG2, | CFG1 | Microsteps | Interpolation | Chopper Mode |
+| GND, | GND | 1 (Fullstep) | N | SpreadCycle |
+| GND, | VCC_IO | 2 (Halfstep) | N | SpreadCycle |
+| GND, | open | 2 (Halfstep) | Y, to 256 µsteps | SpreadCycle |
+| VCC_IO, | GND | 4 (Quarterstep) | N | SpreadCycle |
+| VCC_IO, VCC_IO |  | 16 µsteps | N | SpreadCycle |
+| VCC_IO, | open | 4 (Quarterstep) | Y, to 256 µsteps | SpreadCycle |
+| open, | GND | 16 µsteps | Y, to 256 µsteps | SpreadCycle |
+| open, | VCC_IO | 4 (Quarterstep) | Y, to 256 µsteps | StealthChop |
+| open, | open | 16 µsteps | Y, to 256 µsteps | StealthChop |
 
 ## Hint
 
@@ -307,28 +307,28 @@ Be sure to allow the motor to rest for at least 100 ms (assuming a minimum of 10
 
 CFG0,  CFG4  and  CFG5  are  intended  for  chopper  configuration.  CFG0  is  used  to  set  the  chopper  off time. This setting also limits the maximum chopper frequency. For operation with StealthChop, this parameter is not used. In case of operation with StealthChop only, any CFG0 setting is OK.
 
-| CFG0: SETS CHOPPER OFF TIME (DURATION OF SLOW DECAY PHASE)   | CFG0: SETS CHOPPER OFF TIME (DURATION OF SLOW DECAY PHASE)   | CFG0: SETS CHOPPER OFF TIME (DURATION OF SLOW DECAY PHASE)   |
-|--------------------------------------------------------------|--------------------------------------------------------------|--------------------------------------------------------------|
-| CFG0                                                         | TOFF Setting                                                 | TOFF Setting                                                 |
-| GND                                                          | 140 t CLK (recommended, most universal choice)               | low setting                                                  |
-| VCC_IO                                                       | 236 t CLK                                                    | medium setting                                               |
-| open                                                         | 332 t CLK                                                    | high setting                                                 |
+| CFG0: SETS CHOPPER OFF TIME (DURATION OF SLOW DECAY PHASE) | CFG0: SETS CHOPPER OFF TIME (DURATION OF SLOW DECAY PHASE) | CFG0: SETS CHOPPER OFF TIME (DURATION OF SLOW DECAY PHASE) |
+| - | - | - |
+| CFG0 | TOFF Setting | TOFF Setting |
+| GND | 140 t CLK (recommended, most universal choice) | low setting |
+| VCC_IO | 236 t CLK | medium setting |
+| open | 332 t CLK | high setting |
 
-| CFG4: SETS CHOPPER HYSTERESIS (TUNING OF ZERO CROSSING PRECISION)   | CFG4: SETS CHOPPER HYSTERESIS (TUNING OF ZERO CROSSING PRECISION)                      |
-|---------------------------------------------------------------------|----------------------------------------------------------------------------------------|
-| CFG4                                                                | Hysteresis Setting                                                                     |
-| GND                                                                 | 5 (recommended most universal choice): low hysteresis with ≈ 4% of full-scale current. |
-| VCC_IO                                                              | 9: medium setting with ≈ 5% of the full-scale current at sense resistor.               |
-| open                                                                | 13: high setting with ≈ 6% of full-scale current at sense resistor.                    |
+| CFG4: SETS CHOPPER HYSTERESIS (TUNING OF ZERO CROSSING PRECISION) | CFG4: SETS CHOPPER HYSTERESIS (TUNING OF ZERO CROSSING PRECISION) |
+| - | - |
+| CFG4 | Hysteresis Setting |
+| GND | 5 (recommended most universal choice): low hysteresis with ≈ 4% of full-scale current. |
+| VCC_IO | 9: medium setting with ≈ 5% of the full-scale current at sense resistor. |
+| open | 13: high setting with ≈ 6% of full-scale current at sense resistor. |
 
 CFG5 selects the comparator blank time. This time needs to safely cover the switching event and the duration of the ringing on the sense resistor. For most applications, a setting of 24 clock cycles is good. For higher capacitive loads, e.g., when filter networks are used, a setting 36 clock cycles will be required.
 
-| CFG5: SETS CHOPPER BLANK TIME (DURATION OF BLANKING OF SWITCHING SPIKE )   | CFG5: SETS CHOPPER BLANK TIME (DURATION OF BLANKING OF SWITCHING SPIKE )   | CFG5: SETS CHOPPER BLANK TIME (DURATION OF BLANKING OF SWITCHING SPIKE )   |
-|----------------------------------------------------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------------------|
-| CFG5                                                                       | Blank time (in number of clock cycles)                                     | Blank time (in number of clock cycles)                                     |
-| GND                                                                        | 16 (best performance for StealthChop)                                      | low setting                                                                |
-| VCC_IO                                                                     | 24 (recommended, most universal choice)                                    | medium setting                                                             |
-| open                                                                       | 36 (may be necessary with high capacitive loads on motor outputs)          | high setting                                                               |
+| CFG5: SETS CHOPPER BLANK TIME (DURATION OF BLANKING OF SWITCHING SPIKE ) | CFG5: SETS CHOPPER BLANK TIME (DURATION OF BLANKING OF SWITCHING SPIKE ) | CFG5: SETS CHOPPER BLANK TIME (DURATION OF BLANKING OF SWITCHING SPIKE ) |
+| - | - | - |
+| CFG5 | Blank time (in number of clock cycles) | Blank time (in number of clock cycles) |
+| GND | 16 (best performance for StealthChop) | low setting |
+| VCC_IO | 24 (recommended, most universal choice) | medium setting |
+| open | 36 (may be necessary with high capacitive loads on motor outputs) | high setting |
 
 ## EXAMPLE 1
 
@@ -452,15 +452,15 @@ A higher PWM frequency leads to increased dynamic power dissipation, but it may 
 
 Table 5.1 PWM frequency -green: recommended
 
-| PWM FREQUENCY FOR STEALTHCHOP   | PWM FREQUENCY FOR STEALTHCHOP   |
-|---------------------------------|---------------------------------|
-| Clock frequency f CLK           | f PWM =2/683 f CLK              |
-| 18MHz                           | 52.7kHz                         |
-| 16MHz                           | 46.8kHz                         |
-| (internal)                      |  38kHz                         |
-| 12MHz                           | 35.1kHz                         |
-| 10MHz                           | 29.3kHz                         |
-| 8MHz                            | 23.4kHz                         |
+| PWM FREQUENCY FOR STEALTHCHOP | PWM FREQUENCY FOR STEALTHCHOP |
+| - | - |
+| Clock frequency f CLK | f PWM =2/683 f CLK |
+| 18MHz | 52.7kHz |
+| 16MHz | 46.8kHz |
+| (internal) |  38kHz |
+| 12MHz | 35.1kHz |
+| 10MHz | 29.3kHz |
+| 8MHz | 23.4kHz |
 
 ## 5.2 Automatic Scaling
 
@@ -605,23 +605,23 @@ Figure 6.3 SpreadCycle chopper scheme showing coil current during a chopper cycl
 
 When  using  external  sense  resistors,  set  the  desired  maximum  motor  current  by  selecting  an appropriate value for the sense resistor. The following table shows the RMS current values which can be reached using standard resistors and motor types fitting without additional motor current scaling.
 
-| CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT   | CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT   | CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT   |
-|------------------------------------------------------|------------------------------------------------------|------------------------------------------------------|
-| R SENSE [Ω]                                          | RMS current [A] AIN=2.5V (or open),                  | Fitting motor type (examples)                        |
-| 1.00                                                 | 0.23                                                 |                                                      |
-| 0.82                                                 | 0.27                                                 |                                                      |
-| 0.75                                                 | 0.30                                                 | 300mA motor                                          |
-| 0.68                                                 | 0.33                                                 | 400mA motor                                          |
-| 0.50                                                 | 0.44                                                 |                                                      |
-| 470m                                                 | 0.47                                                 | 500mA motor                                          |
-| 390m                                                 | 0.56                                                 | 600mA motor                                          |
-| 330m                                                 | 0.66                                                 | 700mA motor                                          |
-| 270m                                                 | 0.79                                                 | 800mA motor                                          |
-| 220m                                                 | 0.96                                                 | 1A motor                                             |
-| 180m                                                 | 1.15                                                 | 1.2A motor                                           |
-| 150m                                                 | 1.35                                                 |                                                      |
-| 120m                                                 | 1.64*)                                               |                                                      |
-| 100m                                                 | 1.92*)                                               | 1.5A motor                                           |
+| CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT | CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT | CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT |
+| - | - | - |
+| R SENSE [Ω] | RMS current [A] AIN=2.5V (or open), | Fitting motor type (examples) |
+| 1.00 | 0.23 |  |
+| 0.82 | 0.27 |  |
+| 0.75 | 0.30 | 300mA motor |
+| 0.68 | 0.33 | 400mA motor |
+| 0.50 | 0.44 |  |
+| 470m | 0.47 | 500mA motor |
+| 390m | 0.56 | 600mA motor |
+| 330m | 0.66 | 700mA motor |
+| 270m | 0.79 | 800mA motor |
+| 220m | 0.96 | 1A motor |
+| 180m | 1.15 | 1.2A motor |
+| 150m | 1.35 |  |
+| 120m | 1.64*) |  |
+| 100m | 1.92*) | 1.5A motor |
 
 Sense resistors should be carefully selected. The full motor current flows through the sense resistors. Due to chopper operation the sense resistors see pulsed current from the MOSFET bridges. Therefore, a  low-inductance  type  such  as  film  or  composition  resistors  is  required  to  prevent  voltage  spikes causing ringing on the sense voltage inputs leading to unstable measurement results. Also, a lowinductance, low-resistance PCB layout is essential. Any common GND path for the two sense resistors must  be  avoided,  because  this  would  lead  to  coupling  between  the  two  current  sense  signals.  A massive ground plane is best. Please also refer to layout considerations in chapter 16.
 
@@ -643,12 +643,12 @@ The  basic  motor  current  is  set  by  the  resistance  of  the  sense  resist
 
 Three modes of current setting can be chosen using the CFG3 pin:
 
-| CFG3: SETS MODE OF CURRENT SETTING   | CFG3: SETS MODE OF CURRENT SETTING                                                                                                                                        |
-|--------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| CFG3                                 | Current Setting                                                                                                                                                           |
-| GND                                  | Internal reference voltage. Current scale set by sense resistors, only.                                                                                                   |
-| VCC_IO                               | Internal sense resistors. This setting gives best results when combined with StealthChop voltage PWM chopper. Tie BRA and BRB directly to GND. See chapter 9 for details. |
-| open                                 | External reference voltage on pin AIN. Current scale set by sense resistors and scaled by AIN. This allows fine tuning of current setting using a simple voltage divider. |
+| CFG3: SETS MODE OF CURRENT SETTING | CFG3: SETS MODE OF CURRENT SETTING |
+| - | - |
+| CFG3 | Current Setting |
+| GND | Internal reference voltage. Current scale set by sense resistors, only. |
+| VCC_IO | Internal sense resistors. This setting gives best results when combined with StealthChop voltage PWM chopper. Tie BRA and BRB directly to GND. See chapter 9 for details. |
+| open | External reference voltage on pin AIN. Current scale set by sense resistors and scaled by AIN. This allows fine tuning of current setting using a simple voltage divider. |
 
 Select the sense resistor to deliver enough current for the motor at full current scale (VREF=2.5V).
 
@@ -704,13 +704,13 @@ Simple PWM based current scaler
 
 The  TMC2100  provides  the  option  to  eliminate  external  sense  resistors.  In  this  mode  the  external sense  resistors  become  omitted  (shorted)  and  the  internal  on-resistance  of  the  power  MOSFETs  is used  for  current  measurement  (see  Figure  4.2).  As  MOSFETs  are  both,  temperature  dependent  and subject to production stray, a tiny external resistor connected from +5VOUT to  AIN/IREF  provides a precise absolute current reference. This resistor converts the 5 V voltage into a reference current. Be sure  to  directly  attach  BRA  and  BRB  pins  to  GND  in  this  mode  near  the  IC  package.  The  mode  is enabled by tying CFG3 to VCCIO.
 
-| COMPARING INTERNAL SENSE RESISTORS VS. SENSE RESISTORS   | COMPARING INTERNAL SENSE RESISTORS VS. SENSE RESISTORS             | COMPARING INTERNAL SENSE RESISTORS VS. SENSE RESISTORS   |
-|----------------------------------------------------------|--------------------------------------------------------------------|----------------------------------------------------------|
-| Item                                                     | Internal Sense Resistors                                           | External Sense Resistors                                 |
-| Cost                                                     | (+) Save cost for sense resistors                                  |                                                          |
-| Current precision                                        | Slightly reduced                                                   | (+) Good                                                 |
-| Current Range Recommended                                | 200mA to 1.2A RMS (StealthChop) 200mA to 1.0A RMS (SpreadCycle)    | 50mA to 1.4A RMS                                         |
-| Recommended chopper                                      | StealthChop, SpreadCycle shows slightly reduced performance at >1A | StealthChop or SpreadCycle                               |
+| COMPARING INTERNAL SENSE RESISTORS VS. SENSE RESISTORS | COMPARING INTERNAL SENSE RESISTORS VS. SENSE RESISTORS | COMPARING INTERNAL SENSE RESISTORS VS. SENSE RESISTORS |
+| - | - | - |
+| Item | Internal Sense Resistors | External Sense Resistors |
+| Cost | (+) Save cost for sense resistors |  |
+| Current precision | Slightly reduced | (+) Good |
+| Current Range Recommended | 200mA to 1.2A RMS (StealthChop) 200mA to 1.0A RMS (SpreadCycle) | 50mA to 1.4A RMS |
+| Recommended chopper | StealthChop, SpreadCycle shows slightly reduced performance at >1A | StealthChop or SpreadCycle |
 
 While the RDSon based measurements bring benefits concerning cost and size of the driver, it gives slightly less precise coil current regulation when compared to external sense resistors. The internal sense resistors have a certain temperature dependence, which is automatically compensated by the driver IC. However, for high current motors, a temperature gradient between the ICs internal sense resistors and the compensation circuit will lead to an initial current overshoot of some 10% during driver IC heat up. While this phenomenon shows for roughly a second, it might even be beneficial to enable increased torque during initial motor acceleration.
 
@@ -718,20 +718,20 @@ While the RDSon based measurements bring benefits concerning cost and size of th
 
 A reference current into the VREF pin is used as reference for the motor current. In order to realize a certain current, a single resistor (RREF) can be connected between 5VOUT and AIN (pls. refer the table for the choice of the resistor). AIN input resistance is about 1kOhm. The resulting current into AIN is amplified 3000 times. Thus, a current of 0.5mA yields a motor current of 1.5A peak. For calculation of the reference resistor, the internal resistance of AIN needs to be considered additionally. When using reference  currents  above  0.5 mA  resulting  in  higher  theoretical  current  settings  of  up  to  2 A,  the resulting current decreases linearly when chip temperature exceeds a certain maximum temperature. For a 2 A setting it decreases from 2 A at up to 100 °C down to about 1.5 A at 150 °C.
 
-| CHOICE OF R REF FOR OPERATION WITHOUT SENSE RESISTORS   | CHOICE OF R REF FOR OPERATION WITHOUT SENSE RESISTORS   | CHOICE OF R REF FOR OPERATION WITHOUT SENSE RESISTORS   |
-|---------------------------------------------------------|---------------------------------------------------------|---------------------------------------------------------|
-| R REF [Ω]                                               | Peak current [A]                                        | RMS current [A]                                         |
-| 6k8                                                     | 1.92                                                    | 1.35                                                    |
-| 7k5                                                     | 1.76                                                    | 1.24                                                    |
-| 8k2                                                     | 1.63                                                    | 1.15                                                    |
-| 9k1                                                     | 1.49                                                    | 1.05                                                    |
-| 10k                                                     | 1.36                                                    | 0.96                                                    |
-| 12k                                                     | 1.15                                                    | 0.81                                                    |
-| 15k                                                     | 0.94                                                    | 0.66                                                    |
-| 18k                                                     | 0.79                                                    | 0.55                                                    |
-| 22k                                                     | 0.65                                                    | 0.45                                                    |
-| 24k                                                     | 0.60                                                    | 0.42                                                    |
-| 27k                                                     | 0.54                                                    | 0.38                                                    |
+| CHOICE OF R REF FOR OPERATION WITHOUT SENSE RESISTORS | CHOICE OF R REF FOR OPERATION WITHOUT SENSE RESISTORS | CHOICE OF R REF FOR OPERATION WITHOUT SENSE RESISTORS |
+| - | - | - |
+| R REF [Ω] | Peak current [A] | RMS current [A] |
+| 6k8 | 1.92 | 1.35 |
+| 7k5 | 1.76 | 1.24 |
+| 8k2 | 1.63 | 1.15 |
+| 9k1 | 1.49 | 1.05 |
+| 10k | 1.36 | 0.96 |
+| 12k | 1.15 | 0.81 |
+| 15k | 0.94 | 0.66 |
+| 18k | 0.79 | 0.55 |
+| 22k | 0.65 | 0.45 |
+| 24k | 0.60 | 0.42 |
+| 27k | 0.54 | 0.38 |
 
 In RDSon measurement mode, connect the BRA and BRB pins to GND using the shortest possible path (i.e.  lowest  possible  PCB  resistance).  RDSon based measurement gives  best  results  when combined
 
@@ -795,17 +795,17 @@ Figure 11.2 shows the timing parameters for the STEP and DIR signals, and the ta
 
 Figure 11.1 STEP and DIR timing, Input pin filter
 
-| STEP and DIR interface timing                      | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   |
-|----------------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| Parameter                                          | Symbol                                     | Conditions                                 | Min                                        | Typ                                        | Max                                        | Unit                                       |
-| step frequency (at maximum microstep resolution)   | f STEP                                     |                                            |                                            |                                            | ½ f CLK                                    |                                            |
-| fullstep frequency                                 | f FS                                       |                                            |                                            |                                            | f CLK /512                                 |                                            |
-| STEP input low time *)                             | t SL                                       |                                            | max(t FILTSD , t CLK +20)                  |                                            |                                            | ns                                         |
-| STEP input high time *)                            | t SH                                       |                                            | max(t FILTSD , t CLK +20)                  |                                            |                                            | ns                                         |
-| DIR to STEP setup time                             | t DSU                                      |                                            | 20                                         |                                            |                                            | ns                                         |
-| DIR after STEP hold time                           | t DSH                                      |                                            | 20                                         |                                            |                                            | ns                                         |
-| STEP and DIR spike filtering time *)               | t FILTSD                                   | rising and falling edge                    | 36                                         | 60                                         | 85                                         | ns                                         |
-| STEP and DIR sampling relative to rising CLK input | t SDCLKHI                                  | before rising edge of CLK input            |                                            | t FILTSD                                   |                                            | ns                                         |
+| STEP and DIR interface timing | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| step frequency (at maximum microstep resolution) | f STEP |  |  |  | ½ f CLK |  |
+| fullstep frequency | f FS |  |  |  | f CLK /512 |  |
+| STEP input low time *) | t SL |  | max(t FILTSD , t CLK +20) |  |  | ns |
+| STEP input high time *) | t SH |  | max(t FILTSD , t CLK +20) |  |  | ns |
+| DIR to STEP setup time | t DSU |  | 20 |  |  | ns |
+| DIR after STEP hold time | t DSH |  | 20 |  |  | ns |
+| STEP and DIR spike filtering time *) | t FILTSD | rising and falling edge | 36 | 60 | 85 | ns |
+| STEP and DIR sampling relative to rising CLK input | t SDCLKHI | before rising edge of CLK input |  | t FILTSD |  | ns |
 
 ## 11.2 Changing Resolution
 
@@ -829,33 +829,33 @@ The first table position is 32 (90°/8=11.25° electrical), Step size is 64 (22.
 
 This way equidistant steps result and they are identical in both rotation directions. Some older drivers also use zero current (table entry 0, 0°) as well as full current (90°) within the step tables. This kind of stepping is avoided because it provides less torque and has a worse power dissipation in driver and motor.
 
-| Step position   |   table position | current coil A   | current coil B   |
-|-----------------|------------------|------------------|------------------|
-| Half step 0     |               64 | 38.3%            | 92.4%            |
-| Full step 0     |              128 | 70.7%            | 70.7%            |
-| Half step 1     |              192 | 92.4%            | 38.3%            |
-| Half step 2     |              320 | 92.4%            | -38.3%           |
-| Full step 1     |              384 | 70.7%            | -70.7%           |
-| Half step 3     |              448 | 38.3%            | -92.4%           |
-| Half step 4     |              576 | -38.3%           | -92.4%           |
-| Full step 2     |              640 | -70.7%           | -70.7%           |
-| Half step 5     |              704 | -92.4%           | -38.3%           |
-| Half step 6     |              832 | -92.4%           | 38.3%            |
-| Full step 3     |              896 | -70.7%           | 70.7%            |
-| Half step 7     |              960 | -38.3%           | 92.4%            |
+| Step position | table position | current coil A | current coil B |
+| - | - | - | - |
+| Half step 0 | 64 | 38.3% | 92.4% |
+| Full step 0 | 128 | 70.7% | 70.7% |
+| Half step 1 | 192 | 92.4% | 38.3% |
+| Half step 2 | 320 | 92.4% | -38.3% |
+| Full step 1 | 384 | 70.7% | -70.7% |
+| Half step 3 | 448 | 38.3% | -92.4% |
+| Half step 4 | 576 | -38.3% | -92.4% |
+| Full step 2 | 640 | -70.7% | -70.7% |
+| Half step 5 | 704 | -92.4% | -38.3% |
+| Half step 6 | 832 | -92.4% | 38.3% |
+| Full step 3 | 896 | -70.7% | 70.7% |
+| Half step 7 | 960 | -38.3% | 92.4% |
 
-| SETTING THE MICROSTEP RESOLUTION FOR STEP INPUT BY CFG1 AND CFG2   | SETTING THE MICROSTEP RESOLUTION FOR STEP INPUT BY CFG1 AND CFG2   | SETTING THE MICROSTEP RESOLUTION FOR STEP INPUT BY CFG1 AND CFG2   | SETTING THE MICROSTEP RESOLUTION FOR STEP INPUT BY CFG1 AND CFG2   | SETTING THE MICROSTEP RESOLUTION FOR STEP INPUT BY CFG1 AND CFG2   |
-|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|--------------------------------------------------------------------|
-| CFG2                                                               | CFG1                                                               | Microsteps                                                         | Interpolation                                                      | Chopper Mode                                                       |
-| GND                                                                | GND                                                                | 1 (Fullstep)                                                       | N                                                                  | SpreadCycle                                                        |
-| GND                                                                | VCC_IO                                                             | 2 (Halfstep)                                                       | N                                                                  | SpreadCycle                                                        |
-| GND                                                                | open                                                               | 2 (Halfstep)                                                       | Y, to 256 µsteps                                                   | SpreadCycle                                                        |
-| VCC_IO                                                             | GND                                                                | 4 (Quarterstep)                                                    | N                                                                  | SpreadCycle                                                        |
-| VCC_IO                                                             | VCC_IO                                                             | 16 µsteps                                                          | N                                                                  | SpreadCycle                                                        |
-| VCC_IO                                                             | open                                                               | 4 (Quarterstep)                                                    | Y, to 256 µsteps                                                   | SpreadCycle                                                        |
-| open                                                               | GND                                                                | 16 µsteps                                                          | Y, to 256 µsteps                                                   | SpreadCycle                                                        |
-| open                                                               | VCC_IO                                                             | 4 (Quarterstep)                                                    | Y, to 256 µsteps                                                   | StealthChop                                                        |
-| open                                                               | open                                                               | 16 µsteps                                                          | Y, to 256 µsteps                                                   | StealthChop                                                        |
+| SETTING THE MICROSTEP RESOLUTION FOR STEP INPUT BY CFG1 AND CFG2 | SETTING THE MICROSTEP RESOLUTION FOR STEP INPUT BY CFG1 AND CFG2 | SETTING THE MICROSTEP RESOLUTION FOR STEP INPUT BY CFG1 AND CFG2 | SETTING THE MICROSTEP RESOLUTION FOR STEP INPUT BY CFG1 AND CFG2 | SETTING THE MICROSTEP RESOLUTION FOR STEP INPUT BY CFG1 AND CFG2 |
+| - | - | - | - | - |
+| CFG2 | CFG1 | Microsteps | Interpolation | Chopper Mode |
+| GND | GND | 1 (Fullstep) | N | SpreadCycle |
+| GND | VCC_IO | 2 (Halfstep) | N | SpreadCycle |
+| GND | open | 2 (Halfstep) | Y, to 256 µsteps | SpreadCycle |
+| VCC_IO | GND | 4 (Quarterstep) | N | SpreadCycle |
+| VCC_IO | VCC_IO | 16 µsteps | N | SpreadCycle |
+| VCC_IO | open | 4 (Quarterstep) | Y, to 256 µsteps | SpreadCycle |
+| open | GND | 16 µsteps | Y, to 256 µsteps | SpreadCycle |
+| open | VCC_IO | 4 (Quarterstep) | Y, to 256 µsteps | StealthChop |
+| open | open | 16 µsteps | Y, to 256 µsteps | StealthChop |
 
 ## 11.3 MicroPlyer Step Interpolator and Stand Still Detection
 
@@ -913,131 +913,131 @@ A  higher  frequency  may  cause  more  electromagnetic  emission  of  the  syst
 
 The maximum ratings may not be exceeded under any circumstances. Operating the circuit at or near more  than  one  maximum  rating  at  a  time  for  extended  periods  shall  be  avoided  by  application design.
 
-| Parameter                                                          | Symbol       | Min   | Max        | Unit   |
-|--------------------------------------------------------------------|--------------|-------|------------|--------|
-| Supply voltage operating with inductive load (V VS ≥ V VSA )       | V VS , V VSA | -0.5  | 49         | V      |
-| Supply and bridge voltage max. *)                                  | V VMAX       |       | 50         | V      |
-| VSA when different from to VS                                      | V VSA        | -0.5  | V VS +0.5  | V      |
-| I/O supply voltage                                                 | V VIO        | -0.5  | 5.5        | V      |
-| digital VCC supply voltage (if not supplied by internal regulator) | V VCC        | -0.5  | 5.5        | V      |
-| Logic input voltage                                                | V I          | -0.5  | V VIO +0.5 | V      |
-| Maximum current to / from digital pins and analog low voltage I/Os | I IO         |       | +/-10      | mA     |
-| 5V regulator output current (internal plus external load)          | I 5VOUT      |       | 50         | mA     |
-| 5V regulator continuous power dissipation (V VM -5V) * I 5VOUT     | P 5VOUT      |       | 1          | W      |
-| Power bridge repetitive output current                             | I Ox         |       | 3.0        | A      |
-| Junction temperature                                               | T J          | -50   | 150        | °C     |
-| Storage temperature                                                | T STG        | -55   | 150        | °C     |
-| ESD-Protection for interface pins (Human body model, HBM)          | V ESDAP      |       | 4          | kV     |
-| ESD-Protection for handling (Human body model, HBM)                | V ESD        |       | 1          | kV     |
+| Parameter | Symbol | Min | Max | Unit |
+| - | - | - | - | - |
+| Supply voltage operating with inductive load (V VS ≥ V VSA ) | V VS , V VSA | -0.5 | 49 | V |
+| Supply and bridge voltage max. *) | V VMAX |  | 50 | V |
+| VSA when different from to VS | V VSA | -0.5 | V VS +0.5 | V |
+| I/O supply voltage | V VIO | -0.5 | 5.5 | V |
+| digital VCC supply voltage (if not supplied by internal regulator) | V VCC | -0.5 | 5.5 | V |
+| Logic input voltage | V I | -0.5 | V VIO +0.5 | V |
+| Maximum current to / from digital pins and analog low voltage I/Os | I IO |  | +/-10 | mA |
+| 5V regulator output current (internal plus external load) | I 5VOUT |  | 50 | mA |
+| 5V regulator continuous power dissipation (V VM -5V) * I 5VOUT | P 5VOUT |  | 1 | W |
+| Power bridge repetitive output current | I Ox |  | 3.0 | A |
+| Junction temperature | T J | -50 | 150 | °C |
+| Storage temperature | T STG | -55 | 150 | °C |
+| ESD-Protection for interface pins (Human body model, HBM) | V ESDAP |  | 4 | kV |
+| ESD-Protection for handling (Human body model, HBM) | V ESD |  | 1 | kV |
 
 ## 15 Electrical Characteristics
 
 ## 15.1 Operational Range
 
-| Parameter                                                                                                                                                                    | Symbol                   | Min   | Max     | Unit   |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------|-------|---------|--------|
-| Junction temperature                                                                                                                                                         | T J                      | -40   | 125     | °C     |
-| Supply voltage (using internal +5V regulator)                                                                                                                                | V VS , V VSA             | 5.5   | 46      | V      |
-| Supply voltage (internal +5V regulator bridged: V VCC =V VSA =V VS )                                                                                                         | V VS                     | 4.7   | 5.4     | V      |
-| I/O supply voltage                                                                                                                                                           | V VIO                    | 3.00  | 5.25    | V      |
-| VCC voltage (supplies digital logic and charge pump)                                                                                                                         | V VCC                    | 4.6   | 5.25    | V      |
-| RMS motor coil current per coil (value for design guideline) for QFN36 5x6 package resp. TQFP-48 package                                                                     | I RMS-QFN36 I RMS-TQFP48 |       | 1.2 1.4 | A      |
-| Peak output current per motor coil output (sine wave peak) using external or internal current sensing                                                                        | I Ox                     |       | 2.0     | A      |
-| Peak output current per motor coil output (sine wave peak) for short term operation. Limit T J ≤ 1 05°C, e.g., for 100ms short time acceleration phase below 50% duty cycle. | I Ox                     |       | 2.5     | A      |
+| Parameter | Symbol | Min | Max | Unit |
+| - | - | - | - | - |
+| Junction temperature | T J | -40 | 125 | °C |
+| Supply voltage (using internal +5V regulator) | V VS , V VSA | 5.5 | 46 | V |
+| Supply voltage (internal +5V regulator bridged: V VCC =V VSA =V VS ) | V VS | 4.7 | 5.4 | V |
+| I/O supply voltage | V VIO | 3.00 | 5.25 | V |
+| VCC voltage (supplies digital logic and charge pump) | V VCC | 4.6 | 5.25 | V |
+| RMS motor coil current per coil (value for design guideline) for QFN36 5x6 package resp. TQFP-48 package | I RMS-QFN36 I RMS-TQFP48 |  | 1.2 1.4 | A |
+| Peak output current per motor coil output (sine wave peak) using external or internal current sensing | I Ox |  | 2.0 | A |
+| Peak output current per motor coil output (sine wave peak) for short term operation. Limit T J ≤ 1 05°C, e.g., for 100ms short time acceleration phase below 50% duty cycle. | I Ox |  | 2.5 | A |
 
 ## 15.2 DC and Timing Characteristics
 
 DC characteristics contain the spread of values guaranteed within the specified supply voltage range unless otherwise specified. Typical values represent the average value of all parts measured at +25 °C. Temperature variation also causes stray to some values. A device with typical values will not leave Min/Max range within the full temperature range.
 
-| Power supply current                                         | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V                                         | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   |
-|--------------------------------------------------------------|-------------------------------------------|---------------------------------------------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|
-| Parameter                                                    | Symbol                                    | Conditions                                                                      | Min                                       | Typ                                       | Max                                       | Unit                                      |
-| Total supply current, driver disabled I VS + I VSA + I VCC   | I S                                       | f CLK =16MHz                                                                    |                                           | 15                                        | 22                                        | mA                                        |
-| Total supply current, operating, I VS + I VSA + I VCC        | I S                                       | f CLK =16MHz, 23.4kHz chopper, no load                                          |                                           | 19                                        |                                           | mA                                        |
-| Idle supply current from VS, charge pump operating           | I VS0                                     | f CLK =0Hz, driver disabled                                                     |                                           | 0.25                                      | 0.5                                       | mA                                        |
-| Static supply current from VSA with VCC supplied by 5VOUT    | I VSA0                                    | f CLK =0Hz, includes VCC supply current                                         | 1.4                                       | 2                                         | 3                                         | mA                                        |
-| Supply current, driver disabled, dependency on CLK frequency | I VCCx                                    | f CLK variable, additional to I VSA0                                            |                                           | 0.8                                       |                                           | mA/MHz                                    |
-| Internal current consumption from 5V supply on VCC pin       | I VCC                                     | f CLK =16MHz, 23.4kHz chopper                                                   |                                           | 16                                        |                                           | mA                                        |
-| IO supply current (typ. at 5V)                               | I VIO                                     | no load on outputs, inputs at V IO or GND Excludes pullup / pull-down resistors |                                           | 15                                        | 30                                        | µA                                        |
+| Power supply current | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Total supply current, driver disabled I VS + I VSA + I VCC | I S | f CLK =16MHz |  | 15 | 22 | mA |
+| Total supply current, operating, I VS + I VSA + I VCC | I S | f CLK =16MHz, 23.4kHz chopper, no load |  | 19 |  | mA |
+| Idle supply current from VS, charge pump operating | I VS0 | f CLK =0Hz, driver disabled |  | 0.25 | 0.5 | mA |
+| Static supply current from VSA with VCC supplied by 5VOUT | I VSA0 | f CLK =0Hz, includes VCC supply current | 1.4 | 2 | 3 | mA |
+| Supply current, driver disabled, dependency on CLK frequency | I VCCx | f CLK variable, additional to I VSA0 |  | 0.8 |  | mA/MHz |
+| Internal current consumption from 5V supply on VCC pin | I VCC | f CLK =16MHz, 23.4kHz chopper |  | 16 |  | mA |
+| IO supply current (typ. at 5V) | I VIO | no load on outputs, inputs at V IO or GND Excludes pullup / pull-down resistors |  | 15 | 30 | µA |
 
-| Motor driver section         | DC- and Timing-Characteristics V VS = 24.0V   | DC- and Timing-Characteristics V VS = 24.0V     | DC- and Timing-Characteristics V VS = 24.0V   | DC- and Timing-Characteristics V VS = 24.0V   | DC- and Timing-Characteristics V VS = 24.0V   | DC- and Timing-Characteristics V VS = 24.0V   |
-|------------------------------|-----------------------------------------------|-------------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|-----------------------------------------------|
-| Parameter                    | Symbol                                        | Conditions                                      | Min                                           | Typ                                           | Max                                           | Unit                                          |
-| RDS ON lowside MOSFET        | R ONL                                         | measure at 100mA, 25°C, static state            |                                               | 0.4                                           | 0.5                                           | Ω                                             |
-| RDS ON highside MOSFET       | R ONH                                         | measure at 100mA, 25°C, static state            |                                               | 0.5                                           | 0.6                                           | Ω                                             |
-| slope, MOSFET turning on     | t SLPON                                       | measured at 700mA load current (resistive load) | 50                                            | 120                                           | 220                                           | ns                                            |
-| slope, MOSFET turning off    | t SLPOFF                                      | measured at 700mA load current (resistive load) | 50                                            | 120                                           | 220                                           | ns                                            |
-| Current sourcing, driver off | I OIDLE                                       | O XX pulled to GND                              | 120                                           | 180                                           | 250                                           | µA                                            |
+| Motor driver section | DC- and Timing-Characteristics V VS = 24.0V | DC- and Timing-Characteristics V VS = 24.0V | DC- and Timing-Characteristics V VS = 24.0V | DC- and Timing-Characteristics V VS = 24.0V | DC- and Timing-Characteristics V VS = 24.0V | DC- and Timing-Characteristics V VS = 24.0V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| RDS ON lowside MOSFET | R ONL | measure at 100mA, 25°C, static state |  | 0.4 | 0.5 | Ω |
+| RDS ON highside MOSFET | R ONH | measure at 100mA, 25°C, static state |  | 0.5 | 0.6 | Ω |
+| slope, MOSFET turning on | t SLPON | measured at 700mA load current (resistive load) | 50 | 120 | 220 | ns |
+| slope, MOSFET turning off | t SLPOFF | measured at 700mA load current (resistive load) | 50 | 120 | 220 | ns |
+| Current sourcing, driver off | I OIDLE | O XX pulled to GND | 120 | 180 | 250 | µA |
 
-| Charge pump                                              | DC-Characteristics   | DC-Characteristics                  | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   |
-|----------------------------------------------------------|----------------------|-------------------------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                                                | Symbol               | Conditions                          | Min                  | Typ                  | Max                  | Unit                 |
-| Charge pump output voltage                               | V VCP -V VS          | operating, typical f chop <40kHz    | 4.0                  | V VCC - 0.3          | V VCC                | V                    |
-| Charge pump voltage threshold for undervoltage detection | V VCP -V VS          | using internal 5V regulator voltage | 3.3                  | 3.6                  | 3.8                  | V                    |
-| Charge pump frequency                                    | f CP                 |                                     |                      | 1/16 f CLKOSC        |                      |                      |
+| Charge pump | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Charge pump output voltage | V VCP -V VS | operating, typical f chop <40kHz | 4.0 | V VCC - 0.3 | V VCC | V |
+| Charge pump voltage threshold for undervoltage detection | V VCP -V VS | using internal 5V regulator voltage | 3.3 | 3.6 | 3.8 | V |
+| Charge pump frequency | f CP |  |  | 1/16 f CLKOSC |  |  |
 
-| Linear regulator                                               | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   | DC-Characteristics V VS = V VSA = 24.0V   |
-|----------------------------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|-------------------------------------------|
-| Parameter                                                      | Symbol                                    | Conditions                                | Min                                       | Typ                                       | Max                                       | Unit                                      |
-| Output voltage                                                 | V 5VOUT                                   | I 5VOUT = 0mA T J = 25°C                  | 4.80                                      | 5.0                                       | 5.25                                      | V                                         |
-| Output resistance                                              | R 5VOUT                                   | Static load                               |                                           | 3                                         |                                           |                                          |
-| Deviation of output voltage over the full temperature range    | V 5VOUT(DEV)                              | I 5VOUT = 16mA T J = full range           |                                           | +/-30                                     | +/-100                                    | mV                                        |
-| Deviation of output voltage over the full supply voltage range | V 5VOUT(DEV)                              | I 5VOUT = 0mA V VSA = variable            |                                           | +/-15                                     | +/-30                                     | mV / 10V                                  |
-| Deviation of output voltage over the full supply voltage range | V 5VOUT(DEV)                              | I 5VOUT = 16mA V VSA = variable           |                                           | -38                                       | +/-75                                     | mV / 10V                                  |
+| Linear regulator | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V | DC-Characteristics V VS = V VSA = 24.0V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Output voltage | V 5VOUT | I 5VOUT = 0mA T J = 25°C | 4.80 | 5.0 | 5.25 | V |
+| Output resistance | R 5VOUT | Static load |  | 3 |  |  |
+| Deviation of output voltage over the full temperature range | V 5VOUT(DEV) | I 5VOUT = 16mA T J = full range |  | +/-30 | +/-100 | mV |
+| Deviation of output voltage over the full supply voltage range | V 5VOUT(DEV) | I 5VOUT = 0mA V VSA = variable |  | +/-15 | +/-30 | mV / 10V |
+| Deviation of output voltage over the full supply voltage range | V 5VOUT(DEV) | I 5VOUT = 16mA V VSA = variable |  | -38 | +/-75 | mV / 10V |
 
-| Clock oscillator and input                                               | Timing-Characteristics   | Timing-Characteristics              | Timing-Characteristics   | Timing-Characteristics   | Timing-Characteristics   | Timing-Characteristics   |
-|--------------------------------------------------------------------------|--------------------------|-------------------------------------|--------------------------|--------------------------|--------------------------|--------------------------|
-| Parameter                                                                | Symbol                   | Conditions                          | Min                      | Typ                      | Max                      | Unit                     |
-| Clock oscillator frequency                                               | f CLKOSC                 | t J =-50°C                          | 9                        | 12.4                     |                          | MHz                      |
-| Clock oscillator frequency                                               | f CLKOSC                 | t J =50°C                           | 10.1                     | 13.2                     | 17.2                     | MHz                      |
-| Clock oscillator frequency                                               | f CLKOSC                 | t J =150°C                          |                          | 13.4                     | 18                       | MHz                      |
-| External clock frequency (operating)                                     | f CLK                    |                                     | 4                        | 10-16                    | 18                       | MHz                      |
-| External clock high / low level time                                     | t CLKH / t CLKL          | CLK driven to 0.1 V VIO / 0.9 V VIO | 10                       |                          |                          | ns                       |
-| External clock first cycle triggering switching to external clock source | t CLKH1                  | CLK driven high                     | 30                       | 25                       |                          | ns                       |
+| Clock oscillator and input | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics | Timing-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Clock oscillator frequency | f CLKOSC | t J =-50°C | 9 | 12.4 |  | MHz |
+| Clock oscillator frequency | f CLKOSC | t J =50°C | 10.1 | 13.2 | 17.2 | MHz |
+| Clock oscillator frequency | f CLKOSC | t J =150°C |  | 13.4 | 18 | MHz |
+| External clock frequency (operating) | f CLK |  | 4 | 10-16 | 18 | MHz |
+| External clock high / low level time | t CLKH / t CLKL | CLK driven to 0.1 V VIO / 0.9 V VIO | 10 |  |  | ns |
+| External clock first cycle triggering switching to external clock source | t CLKH1 | CLK driven high | 30 | 25 |  | ns |
 
-| Detector levels                                                     | DC-Characteristics   | DC-Characteristics                   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   |
-|---------------------------------------------------------------------|----------------------|--------------------------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                                                           | Symbol               | Conditions                           | Min                  | Typ                  | Max                  | Unit                 |
-| V VSA undervoltage threshold for RESET                              | V UV_VSA             | V VSA rising                         | 3.8                  | 4.2                  | 4.6                  | V                    |
-| V 5VOUT undervoltage threshold for RESET                            | V UV_5VOUT           | V 5VOUT rising                       |                      | 3.5                  |                      | V                    |
-| V VCC_IO undervoltage threshold for RESET                           | V UV_VIO             | V VCC_IO rising (delay typ. 10µs)    | 2.1                  | 2.55                 | 3.0                  | V                    |
-| V VCC_IO undervoltage detector hysteresis                           | V UV_VIOHYST         |                                      |                      | 0.3                  |                      | V                    |
-| Short to GND detector threshold (V VS - V Ox )                      | V OS2G               |                                      | 2                    | 2.5                  | 3                    | V                    |
-| Short to GND detector delay (high side switch on to short detected) | t S2G                | High side output clamped to V VS -3V | 0.8                  | 1.3                  | 2                    | µs                   |
-| Overtemperature recovery                                            | t OTPW               | Temperature falling                  | 100                  | 120                  | 140                  | °C                   |
-| Overtemperature shutdown                                            | t OT                 | Temperature rising                   | 135                  | 150                  | 170                  | °C                   |
+| Detector levels | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| V VSA undervoltage threshold for RESET | V UV_VSA | V VSA rising | 3.8 | 4.2 | 4.6 | V |
+| V 5VOUT undervoltage threshold for RESET | V UV_5VOUT | V 5VOUT rising |  | 3.5 |  | V |
+| V VCC_IO undervoltage threshold for RESET | V UV_VIO | V VCC_IO rising (delay typ. 10µs) | 2.1 | 2.55 | 3.0 | V |
+| V VCC_IO undervoltage detector hysteresis | V UV_VIOHYST |  |  | 0.3 |  | V |
+| Short to GND detector threshold (V VS - V Ox ) | V OS2G |  | 2 | 2.5 | 3 | V |
+| Short to GND detector delay (high side switch on to short detected) | t S2G | High side output clamped to V VS -3V | 0.8 | 1.3 | 2 | µs |
+| Overtemperature recovery | t OTPW | Temperature falling | 100 | 120 | 140 | °C |
+| Overtemperature shutdown | t OT | Temperature rising | 135 | 150 | 170 | °C |
 
-| Sense resistor voltage levels                                                                 | DC-Characteristics f CLK =16MHz   | DC-Characteristics f CLK =16MHz   | DC-Characteristics f CLK =16MHz   | DC-Characteristics f CLK =16MHz   | DC-Characteristics f CLK =16MHz   | DC-Characteristics f CLK =16MHz   |
-|-----------------------------------------------------------------------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
-| Parameter                                                                                     | Symbol                            | Conditions                        | Min                               | Typ                               | Max                               | Unit                              |
-| Sense input peak threshold voltage                                                            | V SRT                             | Sine wave peak, low hysteresis    |                                   | 320                               |                                   | mV                                |
-| Sense input tolerance / motor current full-scale tolerance -using internal reference          | I COIL                            |                                   | -5                                |                                   | +5                                | %                                 |
-| Sense input tolerance / motor current full-scale tolerance -using external reference voltage  | I COIL                            | Analog scaling via AIN            | -2                                |                                   | +2                                | %                                 |
-| Internal resistance from pin BRxy to internal sense comparator (additional to sense resistor) | R BRxy                            |                                   |                                   | 20                                |                                   | mΩ                                |
+| Sense resistor voltage levels | DC-Characteristics f CLK =16MHz | DC-Characteristics f CLK =16MHz | DC-Characteristics f CLK =16MHz | DC-Characteristics f CLK =16MHz | DC-Characteristics f CLK =16MHz | DC-Characteristics f CLK =16MHz |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Sense input peak threshold voltage | V SRT | Sine wave peak, low hysteresis |  | 320 |  | mV |
+| Sense input tolerance / motor current full-scale tolerance -using internal reference | I COIL |  | -5 |  | +5 | % |
+| Sense input tolerance / motor current full-scale tolerance -using external reference voltage | I COIL | Analog scaling via AIN | -2 |  | +2 | % |
+| Internal resistance from pin BRxy to internal sense comparator (additional to sense resistor) | R BRxy |  |  | 20 |  | mΩ |
 
-| Digital pins                                                     | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   |
-|------------------------------------------------------------------|----------------------|----------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                                                        | Symbol               | Conditions           | Min                  | Typ                  | Max                  | Unit                 |
-| Input voltage low level                                          | V INLO               |                      | -0.3                 |                      | 0.3 V VIO            | V                    |
-| Input voltage high level                                         | V INHI               |                      | 0.7 V VIO            |                      | V VIO +0.3           | V                    |
-| Input Schmitt trigger hysteresis                                 | V INHYST             |                      |                      | 0.12 V VIO           |                      | V                    |
-| Output voltage low level                                         | V OUTLO              | I OUTLO = 2mA        |                      |                      | 0.2                  | V                    |
-| Output voltage high level                                        | V OUTHI              | I OUTHI = -2mA       | V VIO -0.2           |                      |                      | V                    |
-| Input leakage current                                            | I ILEAK              |                      | -10                  |                      | 10                   | µA                   |
-| Pullup / pull-down resistors used for tristate detection on CFGx | R PU /R PD           |                      | 132                  | 166                  | 200                  | kΩ                   |
-| Tristate detection toggle frequency                              | f TOGGLE             |                      |                      | 1/1024               |                      | f CLK                |
-| Time to detect open CFG pin                                      | t CFG                |                      |                      |                      | 3072                 | t CLK                |
-| Digital pin capacitance                                          | C                    |                      |                      | 3.5                  |                      | pF                   |
+| Digital pins | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Input voltage low level | V INLO |  | -0.3 |  | 0.3 V VIO | V |
+| Input voltage high level | V INHI |  | 0.7 V VIO |  | V VIO +0.3 | V |
+| Input Schmitt trigger hysteresis | V INHYST |  |  | 0.12 V VIO |  | V |
+| Output voltage low level | V OUTLO | I OUTLO = 2mA |  |  | 0.2 | V |
+| Output voltage high level | V OUTHI | I OUTHI = -2mA | V VIO -0.2 |  |  | V |
+| Input leakage current | I ILEAK |  | -10 |  | 10 | µA |
+| Pullup / pull-down resistors used for tristate detection on CFGx | R PU /R PD |  | 132 | 166 | 200 | kΩ |
+| Tristate detection toggle frequency | f TOGGLE |  |  | 1/1024 |  | f CLK |
+| Time to detect open CFG pin | t CFG |  |  |  | 3072 | t CLK |
+| Digital pin capacitance | C |  |  | 3.5 |  | pF |
 
-| AIN/IREF input                                                                          | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   | DC-Characteristics   |
-|-----------------------------------------------------------------------------------------|----------------------|----------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                                                                               | Symbol               | Conditions           | Min                  | Typ                  | Max                  | Unit                 |
-| AIN_IREF input resistance to 2.5V (=5VOUT/2)                                            | R AIN                | Measured to GND      | 260                  | 330                  | 400                  | kΩ                   |
-| AIN_IREF input voltage range for linear current scaling                                 | V AIN                | Measured to GND      | 0                    | 0.5-2.4              | V 5VOUT /2           | V                    |
-| AIN_IREF open input voltage level                                                       | V AINO               | Open circuit voltage |                      | V 5VOUT /2           |                      | V                    |
-| AIN_IREF input resistance to GND for reference current input                            | R IREF               | Measured to GND      | 0.8                  | 1                    | 1.2                  | kΩ                   |
-| AIN_IREF current amplification for reference current to coil current at maximum setting | I REFAMPL            | I IREF = 0.25mA      |                      | 3000                 |                      | Times                |
-| Motor current full-scale tolerance -using RDSon measurement                             | I COIL               | I IREF = 0.25mA      | -10                  |                      | +10                  | %                    |
+| AIN/IREF input | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics | DC-Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| AIN_IREF input resistance to 2.5V (=5VOUT/2) | R AIN | Measured to GND | 260 | 330 | 400 | kΩ |
+| AIN_IREF input voltage range for linear current scaling | V AIN | Measured to GND | 0 | 0.5-2.4 | V 5VOUT /2 | V |
+| AIN_IREF open input voltage level | V AINO | Open circuit voltage |  | V 5VOUT /2 |  | V |
+| AIN_IREF input resistance to GND for reference current input | R IREF | Measured to GND | 0.8 | 1 | 1.2 | kΩ |
+| AIN_IREF current amplification for reference current to coil current at maximum setting | I REFAMPL | I IREF = 0.25mA |  | 3000 |  | Times |
+| Motor current full-scale tolerance -using RDSon measurement | I COIL | I IREF = 0.25mA | -10 |  | +10 | % |
 
 ## 15.3 Thermal Characteristics
 
@@ -1045,13 +1045,13 @@ The  following  table  shall  give  an  idea  on  the  thermal  resistance  of  
 
 A thermal resistance of 24 K/W for a typical board means, that the package is capable of continuously dissipating 4.1 W at an ambient temperature of 25 °C with the die temperature staying below 125 °C.
 
-| Parameter                                                                          | Symbol   | Conditions                                                                                                                                                             |   Typ | Unit   |
-|------------------------------------------------------------------------------------|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|--------|
-| Typical power dissipation                                                          | P D      | StealthChop or SpreadCycle, 0.92A RMS in two phase motor, sinewave, 40 or 20kHz chopper, 24V, internal supply, 84°C peak surface of package (motor QSH4218-035-10-027) |   2.6 | W      |
-| Thermal resistance junction to ambient on a multilayer board                       | R TMJA   | Dual signal and two internal power plane board (2s2p) as defined in JEDEC EIA JESD51-5 and JESD51-7 (FR4, 35µm CU, 84mm x 55mm, d=1.5mm)                               |  24   | K/W    |
-| Thermal resistance junction to ambient on a multilayer board for TQFP-EP48 package | R TMJA   | Dual signal and two internal power plane board (2s2p) as defined in JEDEC EIA JESD51-5 and JESD51-7 (FR4, 35µm CU, 70mm x 133mm, d=1.5mm)                              |  21   | K/W    |
-| Thermal resistance junction to board                                               | R TJB    | PCB temperature measured within 1mm distance to the package                                                                                                            |   8   | K/W    |
-| Thermal resistance junction to case                                                | R TJC    | Junction temperature to heat slug of package                                                                                                                           |   3   | K/W    |
+| Parameter | Symbol | Conditions | Typ | Unit |
+| - | - | - | - | - |
+| Typical power dissipation | P D | StealthChop or SpreadCycle, 0.92A RMS in two phase motor, sinewave, 40 or 20kHz chopper, 24V, internal supply, 84°C peak surface of package (motor QSH4218-035-10-027) | 2.6 | W |
+| Thermal resistance junction to ambient on a multilayer board | R TMJA | Dual signal and two internal power plane board (2s2p) as defined in JEDEC EIA JESD51-5 and JESD51-7 (FR4, 35µm CU, 84mm x 55mm, d=1.5mm) | 24 | K/W |
+| Thermal resistance junction to ambient on a multilayer board for TQFP-EP48 package | R TMJA | Dual signal and two internal power plane board (2s2p) as defined in JEDEC EIA JESD51-5 and JESD51-7 (FR4, 35µm CU, 70mm x 133mm, d=1.5mm) | 21 | K/W |
+| Thermal resistance junction to board | R TJB | PCB temperature measured within 1mm distance to the package | 8 | K/W |
+| Thermal resistance junction to case | R TJC | Junction temperature to heat slug of package | 3 | K/W |
 
 ## Table 15.1 Thermal Characteristics QFN5x6 and TQFP-EP48
 
@@ -1129,23 +1129,23 @@ Figure 17.1 Dimensional drawings QFN 5x6
 
 <!-- image -->
 
-| Parameter              | Ref   | Min   | Nom   | Max   |
-|------------------------|-------|-------|-------|-------|
-| total thickness        | A     | 0.8   | 0.85  | 0.9   |
-| stand off              | A1    | 0     | 0.035 | 0.05  |
-| mold thickness         | A2    | -     | 0.65  | -     |
-| lead frame thickness   | A3    |       | 0.203 |       |
-| lead width             | b     | 0.2   | 0.25  | 0.3   |
-| body size X            | D     | 4.9   | 5     | 5.1   |
-| body size Y            | E     | 5.9   | 6     | 6.1   |
-| lead pitch             | e     |       | 0.5   |       |
-| exposed die pad size X | J     | 3.5   | 3.6   | 3.7   |
-| exposed die pad size Y | K     | 4.0   | 4.1   | 4.2   |
-| lead length            | L     | 0.35  | 0.4   | 0.45  |
-| mold flatness          | bbb   |       |       | 0.1   |
-| coplanarity            | ccc   |       |       | 0.08  |
-| lead offset            | ddd   |       |       | 0.1   |
-| exposed pad offset     | eee   |       |       | 0.1   |
+| Parameter | Ref | Min | Nom | Max |
+| - | - | - | - | - |
+| total thickness | A | 0.8 | 0.85 | 0.9 |
+| stand off | A1 | 0 | 0.035 | 0.05 |
+| mold thickness | A2 | - | 0.65 | - |
+| lead frame thickness | A3 |  | 0.203 |  |
+| lead width | b | 0.2 | 0.25 | 0.3 |
+| body size X | D | 4.9 | 5 | 5.1 |
+| body size Y | E | 5.9 | 6 | 6.1 |
+| lead pitch | e |  | 0.5 |  |
+| exposed die pad size X | J | 3.5 | 3.6 | 3.7 |
+| exposed die pad size Y | K | 4.0 | 4.1 | 4.2 |
+| lead length | L | 0.35 | 0.4 | 0.45 |
+| mold flatness | bbb |  |  | 0.1 |
+| coplanarity | ccc |  |  | 0.08 |
+| lead offset | ddd |  |  | 0.1 |
+| exposed pad offset | eee |  |  | 0.1 |
 
 ## 17.2 Dimensional Drawings TQFP-EP48
 
@@ -1155,43 +1155,43 @@ Figure 17.2 Dimensional drawings TQFP-EP48
 
 <!-- image -->
 
-| Parameter                      | Ref   | Min   | Nom   | Max   |
-|--------------------------------|-------|-------|-------|-------|
-| total thickness                | A     | -     | -     | 1.2   |
-| stand off                      | A1    | 0.05  | -     | 0.15  |
-| mold thickness                 | A2    | 0.95  | 1     | 1.05  |
-| lead width (plating)           | b     | 0.17  | 0.22  | 0.27  |
-| lead width                     | b1    | 0.17  | 0.2   | 0.23  |
-| lead frame thickness (plating) | c     | 0.09  | -     | 0.2   |
-| lead frame thickness           | c1    | 0.09  | -     | 0.16  |
-| body size X (over pins)        | D     |       | 9.0   |       |
-| body size Y (over pins)        | E     |       | 9.0   |       |
-| body size X                    | D1    |       | 7.0   |       |
-| body size Y                    | E1    |       | 7.0   |       |
-| lead pitch                     | e     |       | 0.5   |       |
-| lead                           | L     | 0.45  | 0.6   | 0.75  |
-| footprint                      | L1    |       | 1 REF |       |
-|                                |      | 0°    | 3.5°  | 7°    |
-|                                |  1   | 0°    | -     | -     |
-|                                |  2   | 11°   | 12°   | 13°   |
-|                                |  3   | 11°   | 12°   | 13°   |
-|                                | R1    | 0.08  | -     | -     |
-|                                | R2    | 0.08  | -     | 0.2   |
-|                                | S     | 0.2   | -     | -     |
-| exposed die pad size X         | M     | 4.9   | 5     | 5.1   |
-| exposed die pad size Y         | N     | 4.9   | 5     | 5.1   |
-| package edge tolerance         | aaa   |       |       | 0.2   |
-| lead edge tolerance            | bbb   |       |       | 0.2   |
-| coplanarity                    | ccc   |       |       | 0.08  |
-| lead offset                    | ddd   |       |       | 0.08  |
-| mold flatness                  | eee   |       |       | 0.05  |
+| Parameter | Ref | Min | Nom | Max |
+| - | - | - | - | - |
+| total thickness | A | - | - | 1.2 |
+| stand off | A1 | 0.05 | - | 0.15 |
+| mold thickness | A2 | 0.95 | 1 | 1.05 |
+| lead width (plating) | b | 0.17 | 0.22 | 0.27 |
+| lead width | b1 | 0.17 | 0.2 | 0.23 |
+| lead frame thickness (plating) | c | 0.09 | - | 0.2 |
+| lead frame thickness | c1 | 0.09 | - | 0.16 |
+| body size X (over pins) | D |  | 9.0 |  |
+| body size Y (over pins) | E |  | 9.0 |  |
+| body size X | D1 |  | 7.0 |  |
+| body size Y | E1 |  | 7.0 |  |
+| lead pitch | e |  | 0.5 |  |
+| lead | L | 0.45 | 0.6 | 0.75 |
+| footprint | L1 |  | 1 REF |  |
+|  |  | 0° | 3.5° | 7° |
+|  |  1 | 0° | - | - |
+|  |  2 | 11° | 12° | 13° |
+|  |  3 | 11° | 12° | 13° |
+|  | R1 | 0.08 | - | - |
+|  | R2 | 0.08 | - | 0.2 |
+|  | S | 0.2 | - | - |
+| exposed die pad size X | M | 4.9 | 5 | 5.1 |
+| exposed die pad size Y | N | 4.9 | 5 | 5.1 |
+| package edge tolerance | aaa |  |  | 0.2 |
+| lead edge tolerance | bbb |  |  | 0.2 |
+| coplanarity | ccc |  |  | 0.08 |
+| lead offset | ddd |  |  | 0.08 |
+| mold flatness | eee |  |  | 0.05 |
 
 ## 17.3 Package Codes
 
-| Type       | Package          | Temperature range   | Code & marking             |
-|------------|------------------|---------------------|----------------------------|
-| TMC2100-LA | QFN36 (RoHS)     | -40°C ... +125°C    | TMC2100-LA Date code: YYWW |
-| TMC2100-TA | TQFP-EP48 (RoHS) | -40°C ... +125°C    | TMC2100-TA Date code: YYWW |
+| Type | Package | Temperature range | Code & marking |
+| - | - | - | - |
+| TMC2100-LA | QFN36 (RoHS) | -40°C ... +125°C | TMC2100-LA Date code: YYWW |
+| TMC2100-TA | TQFP-EP48 (RoHS) | -40°C ... +125°C | TMC2100-TA Date code: YYWW |
 
 ## 18 Disclaimer
 
@@ -1217,49 +1217,49 @@ Please help and design efficient and durable products made for a sustainable wor
 
 ## 21 Table of Figures
 
-| FIGURE 1.1 TMC2100 STANDALONE DRIVER APPLICATION DIAGRAM .........................................................................................4                                                                                                                                |                                                                                                                                      |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| FIGURE 1.2 STANDSTILL CURRENT REDUCTION ............................................................................................................................5                                                                                                              |                                                                                                                                      |
-| FIGURE 2.1 TMC2100-LA PACKAGE AND PINNING QFN-36 (5X6MM²) .....................................................................................6                                                                                                                                   |                                                                                                                                      |
-| FIGURE 2.2 TMC2100-TA PACKAGE AND PINNING TQFP-48 (9X9MM² WITH LEADS ) ...............................................................6                                                                                                                                            |                                                                                                                                      |
-| FIGURE 3.1 STANDALONE OPERATION EXAMPLE CIRCUIT .............................................................................................................8                                                                                                                     |                                                                                                                                      |
-| FIGURE 3.2 TMC2100 EXAMPLE CONFIGURATION FOR STEALTHCHOP .......................................................................................10                                                                                                                                 |                                                                                                                                      |
-| FIGURE 4.1 REDUCED NUMBER OF FILTERING COMPONENTS ......................................................................................................11                                                                                                                         |                                                                                                                                      |
-| FIGURE 4.2 RDSON BASED SENSING ELIMINATES HIGH CURRENT SENSE RESISTORS ..................................................................12                                                                                                                                        |                                                                                                                                      |
-| FIGURE 4.4 USING AN EXTERNAL 5V SUPPLY TO BYPASS INTERNAL REGULATOR ........................................................................13                                                                                                                                     |                                                                                                                                      |
-| FIGURE 4.5 5V ONLY OPERATION ..............................................................................................................................................13                                                                                                      |                                                                                                                                      |
-| FIGURE 4.6 DERATING OF MAXIMUM SINE WAVE PEAK CURRENT AT INCREASED DIE TEMPERATURE ...........................................14                                                                                                                                                   |                                                                                                                                      |
-| FIGURE 4.7 SIMPLE ESD ENHANCEMENT AND MORE ELABORATE MOTOR OUTPUT PROTECTION ..................................................15                                                                                                                                                  |                                                                                                                                      |
-| FIGURE 5.1 MOTOR COIL SINE WAVE CURRENT WITH STEALTHCHOP (MEASURED WITH CURRENT PROBE ) ..................................16                                                                                                                                                       |                                                                                                                                      |
-| FIGURE 5.2 SCOPE SHOT : CURRENT CAN FOLLOW ON ACCELERATION PHASE ..............................................................................17                                                                                                                                  |                                                                                                                                      |
-| FIGURE 5.3 CURRENT VS . VELOCITY DIAGRAM                                                                                                                                                                                                                                           | ...........................................................................................................................17        |
-| FIGURE 5.4 CURRENT REGULATION CANNOT FOLLOW DURING HIGH ACCELERATION PHASE ........................................................19                                                                                                                                              |                                                                                                                                      |
-| FIGURE 6.1 CHOPPER PHASES ...................................................................................................................................................20                                                                                                    |                                                                                                                                      |
-| FIGURE 6.2 NO LEDGES IN CURRENT WAVE WITH SUFFICIENT HYSTERESIS ( MAGENTA: CURRENT A, YELLOW & BLUE : SENSE RESISTOR VOLTAGES A AND B) .........................................................................................................................................21 |                                                                                                                                      |
-| FIGURE 6.3 SPREADCYCLE CHOPPER SCHEME SHOWING COIL CURRENT DURING A CHOPPER CYCLE ............................................22                                                                                                                                                   |                                                                                                                                      |
-| FIGURE 8.1 SCALING THE MOTOR CURRENT USING THE ANALOG INPUT ......................................................................................25                                                                                                                               |                                                                                                                                      |
-| FIGURE 10.1 ERROR AND INDEX OUTPUT                                                                                                                                                                                                                                                 | ..................................................................................................................................29 |
-| FIGURE 11.1 STEP AND DIR TIMING , INPUT PIN FILTER .........................................................................................................30                                                                                                                     |                                                                                                                                      |
-| FIGURE 11.2 MICROPLYER MICROSTEP INTERPOLATION WITH RISING STEP FREQUENCY (E XAMPLE : 16 TO 256) .....................32                                                                                                                                                           |                                                                                                                                      |
-| FIGURE 11.3 INDEX SIGNAL AT POSITIVE ZERO TRANSITION OF THE COIL A SINE CURVE ..........................................................33                                                                                                                                         |                                                                                                                                      |
-| FIGURE 16.1 TMC2100-BOB AS LAYOUT EXAMPLE ..................................................................................................................42                                                                                                                     |                                                                                                                                      |
-| FIGURE 17.1 DIMENSIONAL DRAWINGS QFN 5X6 ....................................................................................................................43                                                                                                                    |                                                                                                                                      |
-| FIGURE 17.2 DIMENSIONAL DRAWINGS TQFP-EP48 ...............................................................................................................45                                                                                                                       |                                                                                                                                      |
+| FIGURE 1.1 TMC2100 STANDALONE DRIVER APPLICATION DIAGRAM .........................................................................................4 |  |
+| - | - |
+| FIGURE 1.2 STANDSTILL CURRENT REDUCTION ............................................................................................................................5 |  |
+| FIGURE 2.1 TMC2100-LA PACKAGE AND PINNING QFN-36 (5X6MM²) .....................................................................................6 |  |
+| FIGURE 2.2 TMC2100-TA PACKAGE AND PINNING TQFP-48 (9X9MM² WITH LEADS ) ...............................................................6 |  |
+| FIGURE 3.1 STANDALONE OPERATION EXAMPLE CIRCUIT .............................................................................................................8 |  |
+| FIGURE 3.2 TMC2100 EXAMPLE CONFIGURATION FOR STEALTHCHOP .......................................................................................10 |  |
+| FIGURE 4.1 REDUCED NUMBER OF FILTERING COMPONENTS ......................................................................................................11 |  |
+| FIGURE 4.2 RDSON BASED SENSING ELIMINATES HIGH CURRENT SENSE RESISTORS ..................................................................12 |  |
+| FIGURE 4.4 USING AN EXTERNAL 5V SUPPLY TO BYPASS INTERNAL REGULATOR ........................................................................13 |  |
+| FIGURE 4.5 5V ONLY OPERATION ..............................................................................................................................................13 |  |
+| FIGURE 4.6 DERATING OF MAXIMUM SINE WAVE PEAK CURRENT AT INCREASED DIE TEMPERATURE ...........................................14 |  |
+| FIGURE 4.7 SIMPLE ESD ENHANCEMENT AND MORE ELABORATE MOTOR OUTPUT PROTECTION ..................................................15 |  |
+| FIGURE 5.1 MOTOR COIL SINE WAVE CURRENT WITH STEALTHCHOP (MEASURED WITH CURRENT PROBE ) ..................................16 |  |
+| FIGURE 5.2 SCOPE SHOT : CURRENT CAN FOLLOW ON ACCELERATION PHASE ..............................................................................17 |  |
+| FIGURE 5.3 CURRENT VS . VELOCITY DIAGRAM | ...........................................................................................................................17 |
+| FIGURE 5.4 CURRENT REGULATION CANNOT FOLLOW DURING HIGH ACCELERATION PHASE ........................................................19 |  |
+| FIGURE 6.1 CHOPPER PHASES ...................................................................................................................................................20 |  |
+| FIGURE 6.2 NO LEDGES IN CURRENT WAVE WITH SUFFICIENT HYSTERESIS ( MAGENTA: CURRENT A, YELLOW & BLUE : SENSE RESISTOR VOLTAGES A AND B) .........................................................................................................................................21 |  |
+| FIGURE 6.3 SPREADCYCLE CHOPPER SCHEME SHOWING COIL CURRENT DURING A CHOPPER CYCLE ............................................22 |  |
+| FIGURE 8.1 SCALING THE MOTOR CURRENT USING THE ANALOG INPUT ......................................................................................25 |  |
+| FIGURE 10.1 ERROR AND INDEX OUTPUT | ..................................................................................................................................29 |
+| FIGURE 11.1 STEP AND DIR TIMING , INPUT PIN FILTER .........................................................................................................30 |  |
+| FIGURE 11.2 MICROPLYER MICROSTEP INTERPOLATION WITH RISING STEP FREQUENCY (E XAMPLE : 16 TO 256) .....................32 |  |
+| FIGURE 11.3 INDEX SIGNAL AT POSITIVE ZERO TRANSITION OF THE COIL A SINE CURVE ..........................................................33 |  |
+| FIGURE 16.1 TMC2100-BOB AS LAYOUT EXAMPLE ..................................................................................................................42 |  |
+| FIGURE 17.1 DIMENSIONAL DRAWINGS QFN 5X6 ....................................................................................................................43 |  |
+| FIGURE 17.2 DIMENSIONAL DRAWINGS TQFP-EP48 ...............................................................................................................45 |  |
 
 ## 22 Revision History
 
 Table 22.1 Document Revisions
 
-| Version   | Date        | Author BD= Bernhard Dwersteg   | Description                                                                     |
-|-----------|-------------|--------------------------------|---------------------------------------------------------------------------------|
-| V0.90     | 2014-OKT-30 | SD                             | First complete version                                                          |
-| V1.00     | 2014-NOV-26 | BD                             | Corrected package dimensions and motor current table                            |
-| V1.08     | 2018-MAY-16 | BD                             | Added hint for CFG pin open detection, minor fixes                              |
-| V1.09     | 2018-OCT-10 | BD                             | Added description for ERROR output, minor fixes                                 |
-| V1.10     | 2019-NOV-07 | BD                             | Minor fixes, new pict., sustainability chapter                                  |
-| V1.11     | 2020-JUN-03 | BD                             | Updated logo, minor fixes                                                       |
-| V1.12     | 2022-JAN-12 | BD                             | Updated logo & order codes; P12: removed ext. VCC supply examples               |
-| V1.13     | 2022-MAY-31 | BD                             | P29: Removed UV_CP from ERROR output; P33: Corrected index pulse rel. to coil B |
+| Version | Date | Author BD= Bernhard Dwersteg | Description |
+| - | - | - | - |
+| V0.90 | 2014-OKT-30 | SD | First complete version |
+| V1.00 | 2014-NOV-26 | BD | Corrected package dimensions and motor current table |
+| V1.08 | 2018-MAY-16 | BD | Added hint for CFG pin open detection, minor fixes |
+| V1.09 | 2018-OCT-10 | BD | Added description for ERROR output, minor fixes |
+| V1.10 | 2019-NOV-07 | BD | Minor fixes, new pict., sustainability chapter |
+| V1.11 | 2020-JUN-03 | BD | Updated logo, minor fixes |
+| V1.12 | 2022-JAN-12 | BD | Updated logo & order codes; P12: removed ext. VCC supply examples |
+| V1.13 | 2022-MAY-31 | BD | P29: Removed UV_CP from ERROR output; P33: Corrected index pulse rel. to coil B |
 
 ## 23 References
 

@@ -5,22 +5,22 @@ The MAX8504 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106MT                               |
-| C2            |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104KT                               |
-| C3            |     1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA                        |
-| C4            |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475MT or Taiyo Yuden JMK212BJ475MG |
-| C5            |     1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608COG1H561JT or Taiyo Yuden UMK107CG561JZ   |
-| C6            |     0 | Not installed, capacitor (0603)                                                                |
-| J1            |     0 | Not installed, scope-probe connector                                                           |
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                                                  |
-| L1            |     1 | 4.7µH, 900mA inductor Sumida CDRH3D16-4R7NC                                                    |
-| R1, R2        |     0 | Not installed, resistors (0603)                                                                |
-| R3            |     1 | 9.1k Ω ±5% resistor (0603)                                                                     |
-| U1            |     1 | MAX8504ETC 12-pin thin QFN 4mm x 4mm, topmark: AABS                                            |
-| None          |     3 | Shunts (JU1, JU2, JU3)                                                                         |
-| None          |     1 | MAX8504 PC board                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106MT |
+| C2 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104KT |
+| C3 | 1 | 0.22µF ±10%, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA |
+| C4 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475MT or Taiyo Yuden JMK212BJ475MG |
+| C5 | 1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608COG1H561JT or Taiyo Yuden UMK107CG561JZ |
+| C6 | 0 | Not installed, capacitor (0603) |
+| J1 | 0 | Not installed, scope-probe connector |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| L1 | 1 | 4.7µH, 900mA inductor Sumida CDRH3D16-4R7NC |
+| R1, R2 | 0 | Not installed, resistors (0603) |
+| R3 | 1 | 9.1k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX8504ETC 12-pin thin QFN 4mm x 4mm, topmark: AABS |
+| None | 3 | Shunts (JU1, JU2, JU3) |
+| None | 1 | MAX8504 PC board |
 
 <!-- image -->
 
@@ -38,17 +38,17 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE      | IC PACKAGE   |
-|--------------|-----------------|--------------|
-| MAX8504EVKIT | 0 ° C to 70 ° C | 12 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8504EVKIT | 0 ° C to 70 ° C | 12 Thin QFN |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE                |
-|-------------|--------------|--------------|------------------------|
-| Sumida      | 847-545-6700 | 847-545-6720 | www.sumida.com         |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com        |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component. tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component. tdk.com |
 
 Note: Please indicate that you are using the MAX8504 when contacting these component suppliers.
 
@@ -92,10 +92,10 @@ The EV kit contains jumper JU1 to allow the user to switch the MAX8504 converter
 
 ## Table 1. Jumper JU1 (Shutdown)
 
-| SHUNT LOCATION   | SHDN PIN         | EV KIT OPERATION             |
-|------------------|------------------|------------------------------|
-| 1 and 2          | Connected to VIN | Output enabled, VOUT = 1.25V |
-| 2 and 3          | Connected to GND | Shutdown, VOUT = 0V          |
+| SHUNT LOCATION | SHDN PIN | EV KIT OPERATION |
+| - | - | - |
+| 1 and 2 | Connected to VIN | Output enabled, VOUT = 1.25V |
+| 2 and 3 | Connected to GND | Shutdown, VOUT = 0V |
 
 ## SKIP/PWM Mode
 
@@ -103,10 +103,10 @@ Installing  a  shunt  across  pins  2  and  3  of  jumper  JU2 enables skip-mode
 
 ## Table 2. Jumper JU2 (SKIP/PWM)
 
-| SHUNT LOCATION   | SKIP PIN         | EV KIT OPERATION                                                |
-|------------------|------------------|-----------------------------------------------------------------|
-| 1 and 2          | Connected to VIN | PWM operation at all loads                                      |
-| 2 and 3          | Connected to GND | SKIP mode at light loads and PWM mode at medium and heavy loads |
+| SHUNT LOCATION | SKIP PIN | EV KIT OPERATION |
+| - | - | - |
+| 1 and 2 | Connected to VIN | PWM operation at all loads |
+| 2 and 3 | Connected to GND | SKIP mode at light loads and PWM mode at medium and heavy loads |
 
 ## High-Power Bypass Mode
 
@@ -114,11 +114,11 @@ Jumper JU3 allows the user to enable or disable the high-power bypass mode of th
 
 ## Table 3. Jumper JU3 (High-Power Mode)
 
-| SHUNT LOCATION   | HP PIN              | EV KIT OPERATION                                                                          |
-|------------------|---------------------|-------------------------------------------------------------------------------------------|
-| 1 and 2          | Connected to VIN    | High-power bypass mode enabled, VOUT = VIN                                                |
-| 2 and 3          | Connected to GND    | High-power bypass mode disabled, VOUT = 1.25V                                             |
-| None             | Connected to HP pad | Output controlled by the user (user-supplied control signal must be connected to HP pad). |
+| SHUNT LOCATION | HP PIN | EV KIT OPERATION |
+| - | - | - |
+| 1 and 2 | Connected to VIN | High-power bypass mode enabled, VOUT = VIN |
+| 2 and 3 | Connected to GND | High-power bypass mode disabled, VOUT = 1.25V |
+| None | Connected to HP pad | Output controlled by the user (user-supplied control signal must be connected to HP pad). |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -142,11 +142,11 @@ Follow these steps to evaluate the MAX8500/MAX8503 converters on the MAX8504 EV 
 
 ## Table 4. Alternate Converters
 
-| PART        | GAIN   | IC TOP MARK   |
-|-------------|--------|---------------|
-| MAX8500ETC  | 1.76x  | AABQ          |
-| MAX8503ETC  | 2x     | AABU          |
-| MAX8504ETC* | N/A    | AABS          |
+| PART | GAIN | IC TOP MARK |
+| - | - | - |
+| MAX8500ETC | 1.76x | AABQ |
+| MAX8503ETC | 2x | AABU |
+| MAX8504ETC* | N/A | AABS |
 
 <!-- image -->
 

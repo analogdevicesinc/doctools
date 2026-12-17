@@ -18,8 +18,8 @@ Windows-based graphical user interface (GUI) software is available for use with 
 
 ## MAX77720 EV Kit Files
 
-| FILE         | DESCRIPTION                             |
-|--------------|-----------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX77720.exe | Installs EV kit files onto the computer |
 
 Ordering Information appears at end of data sheet.
@@ -93,17 +93,17 @@ Figure 6. MAXUSB\_INTERFACE# Board
 
 ## Table 1. Jumper Connection Guide
 
-| REFERENCE DESIGNATOR   | DEFAULT POSITION   | FUNCTION                                                                                                                                                                                                                                               |
-|------------------------|--------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1                     | 1-2                | 1-2: Connects EN to V IO (enables the IBB and BST regulators). 2-3: Connects EN to GND (disables the IBB and BST regulators).                                                                                                                          |
-| J4                     | 1-2                | 1-2: Connects nERR to V IO (install this jumper to regulate outputs). 2-3: Connects nERR to GND (pull low to flag an error).                                                                                                                           |
-| J11                    | 1-2                | 1-2: Connects the gate of the Q2 load FET to the U2 amplifier.                                                                                                                                                                                         |
-| J10                    | 1-2                | 1-2: Connects the gate of the Q1 load FET to the U2 amplifier.                                                                                                                                                                                         |
-| J12                    | 1-2                | 1-2: Connects the OUTBST to the onboard electronic load.                                                                                                                                                                                               |
-| J13                    | 1-2                | 1-2: Connects the OUTIBB to the onboard electronic load.                                                                                                                                                                                               |
-| J6                     | 1-2                | 1-2: Connects the V IO supplied by the MAXUSB_INTERFACE# board NOTE: Connect the J5 Jumper on the MAXUSB_INTERFACE# board to the desired V IO voltage (either 3.3V or 1.8V only). 2-3: Connects the V IO to the 1.2V V IO supplied by the onboard LDO. |
-| J7                     | 1-2                | 1-2: Connects the IN voltage to the onboard LDO to supply a 1.2VIO.                                                                                                                                                                                    |
-| J8                     | 1-2                | 1-2: Connects the IN voltage to the onboard LDO to supply a 3.3V rail.                                                                                                                                                                                 |
+| REFERENCE DESIGNATOR | DEFAULT POSITION | FUNCTION |
+| - | - | - |
+| J1 | 1-2 | 1-2: Connects EN to V IO (enables the IBB and BST regulators). 2-3: Connects EN to GND (disables the IBB and BST regulators). |
+| J4 | 1-2 | 1-2: Connects nERR to V IO (install this jumper to regulate outputs). 2-3: Connects nERR to GND (pull low to flag an error). |
+| J11 | 1-2 | 1-2: Connects the gate of the Q2 load FET to the U2 amplifier. |
+| J10 | 1-2 | 1-2: Connects the gate of the Q1 load FET to the U2 amplifier. |
+| J12 | 1-2 | 1-2: Connects the OUTBST to the onboard electronic load. |
+| J13 | 1-2 | 1-2: Connects the OUTIBB to the onboard electronic load. |
+| J6 | 1-2 | 1-2: Connects the V IO supplied by the MAXUSB_INTERFACE# board NOTE: Connect the J5 Jumper on the MAXUSB_INTERFACE# board to the desired V IO voltage (either 3.3V or 1.8V only). 2-3: Connects the V IO to the 1.2V V IO supplied by the onboard LDO. |
+| J7 | 1-2 | 1-2: Connects the IN voltage to the onboard LDO to supply a 1.2VIO. |
+| J8 | 1-2 | 1-2: Connects the IN voltage to the onboard LDO to supply a 3.3V rail. |
 
 ## Detailed Description of Hardware
 
@@ -134,10 +134,10 @@ Figure 7. MAX77720 Electronic Load General Overview
 
 ## Table 2. Electronic Load Jumpers and Sense Points
 
-| OUTPUT   | JUMPER A   | JUMPER B   | SENSE           |
-|----------|------------|------------|-----------------|
-| BST      | J10        | J12        | VIL_BST GNDSBST |
-| IBB      | J11        | J13        | VIL_IBB L_IBBS  |
+| OUTPUT | JUMPER A | JUMPER B | SENSE |
+| - | - | - | - |
+| BST | J10 | J12 | VIL_BST GNDSBST |
+| IBB | J11 | J13 | VIL_IBB L_IBBS |
 
 ## MAX77720 Evaluation Kit
 
@@ -339,37 +339,37 @@ Figure 21. EV Kit GUI Software Register Map Tab
 
 <!-- image -->
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX77720EVKIT# | EV Kit |
 
 ## MAX77720 EV Kit Bill of Materials
 
-| PART                                                              |   QTY | MFG PART #                                                                                    | MANUFACTURE R                         | VALUE    | DESCRIPTION                                   |
-|-------------------------------------------------------------------|-------|-----------------------------------------------------------------------------------------------|---------------------------------------|----------|-----------------------------------------------|
-| AGND, GND, GND1, GND2, IN, OUTBST, OUTIBB, PGND, PGNDBST, PGNDIBB |    10 | 9020 BUSS                                                                                     | WEICO WIRE                            | MAXIMPAD | CAP; SMT (0603); 22UF; 20%; 10V; X5R; CERAMIC |
-| C1, C3                                                            |     2 | C1608X5R1A226M08 0AC; GRM188R61A226ME 15; CL10A226MPCNUBE; CL10A226MPMNUB; GRM187R61A226ME 15 | TDK; MURATA; SAMSUNG; SAMSUNG; MURATA | 22UF     | CAP; SMT (0201); 1UF; 20%; 6.3V; X5R; CERAMIC |
+| PART | QTY | MFG PART # | MANUFACTURE R | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| AGND, GND, GND1, GND2, IN, OUTBST, OUTIBB, PGND, PGNDBST, PGNDIBB | 10 | 9020 BUSS | WEICO WIRE | MAXIMPAD | CAP; SMT (0603); 22UF; 20%; 10V; X5R; CERAMIC |
+| C1, C3 | 2 | C1608X5R1A226M08 0AC; GRM188R61A226ME 15; CL10A226MPCNUBE; CL10A226MPMNUB; GRM187R61A226ME 15 | TDK; MURATA; SAMSUNG; SAMSUNG; MURATA | 22UF | CAP; SMT (0201); 1UF; 20%; 6.3V; X5R; CERAMIC |
 
 ## Evaluates: MAX77720
 
 ## MAX77720 Evaluation Kit
 
-| C2                 |   1 | GRM033R60J105ME A2;C0603X5R0J105M 030;CL03A105MQ3C SN                                                      | MURATA; TDK; SAMSUNG                                   | 1UF    | CAP; SMT (0805); 10UF; 10%; 35V; X6S; CERAMIC                                                                          |
-|--------------------|-----|------------------------------------------------------------------------------------------------------------|--------------------------------------------------------|--------|------------------------------------------------------------------------------------------------------------------------|
-| C4, C6             |   2 | GRM21BC8YA106KE1 1                                                                                         | MURATA                                                 | 10UF   | CAP; SMT (1206); 10UF; 10%; 50V; X7T; CERAMIC                                                                          |
-| C5, C7             |   2 | GRM31CD71H106KE 11                                                                                         | MURATA                                                 | 10UF   | CAP; SMT (0402); 0.1UF; 10%; 16V; X5R; CERAMIC                                                                         |
-| C9, C16, C38       |   3 | GRM155R61C104KA8 8                                                                                         | MURATA                                                 | 0.1UF  | CAP; SMT (7343); 100UF; 20%; 16V; TANTALUM                                                                             |
-| C10                |   1 | 16TQC100MYF                                                                                                | PANASONIC                                              | 100UF  | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC                                                                         |
-| C13, C14           |   2 | C1005X7R1H104K050 BB; GRM155R71H104KE1 4; C1005X7R1H104K050 BE; UMK105B7104KV-FR; 04025C104KAT2A           | TDK; MURATA; TDK; TAIYO YUDEN; AVX                     | 0.1UF  | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R ; FORMFACTOR  |
-| C15                |   1 | ANY                                                                                                        | ANY                                                    | 1UF    | CAP; SMT (0603); 4.7UF; 10%; 10V; X5R; CERAMIC                                                                         |
-| C17, C18, C21, C22 |   4 | C0603C475K8PAC; LMK107BJ475KA; CGB3B1X5R1A475K; C1608X5R1A475K080 AC; CL10A475KP8NNN; C1608X5R1A475K080 AE | KEMET; TAIYO YUDEN; TDK; TDK; SAMSUNG ELECTRONICS; TDK | 4.7UF  | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC                                                                        |
-| C19, C20, C35, C37 |   4 | C0402C103K5RAC; GRM155R71H103KA 88; C1005X7R1H103K050 BE; CL05B103KB5NNN; UMK105B7103KV                    | KEMET; MURATA; TDK; SAMSUNG ELECTRONIC; TAIYO YUDEN    | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R; FORMFACTOR |
-| C23-C25            |   3 | ANY                                                                                                        | ANY                                                    | 0.1UF  | CAP; SMT (0402); 4700PF; 5%; 50V; X7R; CERAMIC                                                                         |
-| C26, C27           |   2 | C0402C472J5RAC                                                                                             | KEMET                                                  | 4700PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 10V; TOL=10%; MODEL=C0402C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R       |
-| C28, C29           |   2 | ANY                                                                                                        | ANY                                                    | 0.01UF | CAP; SMT (0402); 1000PF; 5%; 50V; X7R; CERAMIC                                                                         |
-| C30-C33            |   4 | GRM155R71H102JA0 1; GCM155R71H102JA3 7                                                                     | MURATA; MURATA                                         | 1000PF | CAP; SMT (0402); 1UF; 10%; 35V; X5R; CERAMIC                                                                           |
-| C34, C36           |   2 | C1005X5R1V105K050 BC                                                                                       | TDK                                                    | 1UF    | CAP; SMT (0402); 0.1UF; 10%; 25V; X7R; CERAMIC                                                                         |
-| C39                |   1 | GRM155R71E104KE1 4;                                                                                        | MURATA; TDK; TAIYO YUDEN;                              | 0.1UF  | DIODE; SCH; SMT (PMDE); PIV=60V; IF=2A                                                                                 |
+| C2 | 1 | GRM033R60J105ME A2;C0603X5R0J105M 030;CL03A105MQ3C SN | MURATA; TDK; SAMSUNG | 1UF | CAP; SMT (0805); 10UF; 10%; 35V; X6S; CERAMIC |
+| - | - | - | - | - | - |
+| C4, C6 | 2 | GRM21BC8YA106KE1 1 | MURATA | 10UF | CAP; SMT (1206); 10UF; 10%; 50V; X7T; CERAMIC |
+| C5, C7 | 2 | GRM31CD71H106KE 11 | MURATA | 10UF | CAP; SMT (0402); 0.1UF; 10%; 16V; X5R; CERAMIC |
+| C9, C16, C38 | 3 | GRM155R61C104KA8 8 | MURATA | 0.1UF | CAP; SMT (7343); 100UF; 20%; 16V; TANTALUM |
+| C10 | 1 | 16TQC100MYF | PANASONIC | 100UF | CAP; SMT (0402); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| C13, C14 | 2 | C1005X7R1H104K050 BB; GRM155R71H104KE1 4; C1005X7R1H104K050 BE; UMK105B7104KV-FR; 04025C104KAT2A | TDK; MURATA; TDK; TAIYO YUDEN; AVX | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1UF; 6.3V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R ; FORMFACTOR |
+| C15 | 1 | ANY | ANY | 1UF | CAP; SMT (0603); 4.7UF; 10%; 10V; X5R; CERAMIC |
+| C17, C18, C21, C22 | 4 | C0603C475K8PAC; LMK107BJ475KA; CGB3B1X5R1A475K; C1608X5R1A475K080 AC; CL10A475KP8NNN; C1608X5R1A475K080 AE | KEMET; TAIYO YUDEN; TDK; TDK; SAMSUNG ELECTRONICS; TDK | 4.7UF | CAP; SMT (0402); 0.01UF; 10%; 50V; X7R; CERAMIC |
+| C19, C20, C35, C37 | 4 | C0402C103K5RAC; GRM155R71H103KA 88; C1005X7R1H103K050 BE; CL05B103KB5NNN; UMK105B7103KV | KEMET; MURATA; TDK; SAMSUNG ELECTRONIC; TAIYO YUDEN | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R; FORMFACTOR |
+| C23-C25 | 3 | ANY | ANY | 0.1UF | CAP; SMT (0402); 4700PF; 5%; 50V; X7R; CERAMIC |
+| C26, C27 | 2 | C0402C472J5RAC | KEMET | 4700PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 10V; TOL=10%; MODEL=C0402C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C28, C29 | 2 | ANY | ANY | 0.01UF | CAP; SMT (0402); 1000PF; 5%; 50V; X7R; CERAMIC |
+| C30-C33 | 4 | GRM155R71H102JA0 1; GCM155R71H102JA3 7 | MURATA; MURATA | 1000PF | CAP; SMT (0402); 1UF; 10%; 35V; X5R; CERAMIC |
+| C34, C36 | 2 | C1005X5R1V105K050 BC | TDK | 1UF | CAP; SMT (0402); 0.1UF; 10%; 25V; X7R; CERAMIC |
+| C39 | 1 | GRM155R71E104KE1 4; | MURATA; TDK; TAIYO YUDEN; | 0.1UF | DIODE; SCH; SMT (PMDE); PIV=60V; IF=2A |
 
 www.analog.com
 
@@ -379,48 +379,48 @@ Analog Devices | 17
 
 ## MAX77720 Evaluation Kit
 
-|                                                                       |    | C1005X7R1E104K050 BB; TMK105B7104KVH; CGJ2B3X7R1E104K05 0BB   | TDK                      |                  |                                                                                                                    |
-|-----------------------------------------------------------------------|----|---------------------------------------------------------------|--------------------------|------------------|--------------------------------------------------------------------------------------------------------------------|
-| D1                                                                    |  1 | RB068VWM-60                                                   | ROHM SEMICONDUCT OR      | RB068VWM- 60     | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;              |
-| EN, NERR, NIRQ, POK, SCL, SDA                                         |  6 | 5002                                                          | KEYSTONE                 | N/A              | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| GNDBBS, GNDBSTS, GNDIBBS, GNDSBST, INGNDS                             |  5 | 5001                                                          | KEYSTONE                 | N/A              | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-| INBBS, INBSTS, L_IBBS, OUTBSTS, OUTIBBS, VIL_BST, VIL_IBB, VIO, V_3P3 |  9 | 5000                                                          | KEYSTONE                 | N/A              | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS                                                   |
-| J1, J4, J6                                                            |  3 | TSW-103-07-T-S                                                | SAMTEC                   | TSW-103-07- T-S  | CONNECTOR; FEMALE; THROUGH HOLE; PPP SERIES; RIGHT ANGLE; 18PINS                                                   |
-| J5                                                                    |  1 | PPPC092LJBN-RC                                                | SULLINS ELECTRONICS CORP | PPPC092LJBN- RC  | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC                            |
-| J7, J8, J10- J13                                                      |  6 | TSW-102-07-T-S                                                | SAMTEC                   | TSW-102-07- T-S  | INDUCTOR; SMT (1008); SHIELDED; 8.2UH; 20%; 1.3A                                                                   |
-| L1                                                                    |  1 | DFE252012F-8R2M                                               | MURATA                   | 8.2UH            | INDUCTOR; SMT (1008); SHIELDED; 3.3UH; 20%; 1.7A;                                                                  |
-| L2                                                                    |  1 | LSANB2520MKT3R3 M                                             | TAIYO YUDEN              | 3.3UH            | MACHINE FABRICATED; ROUND- THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                         |
-| MH1-MH4                                                               |  4 | 9032                                                          | KEYSTONE                 | 9032             | CABLE; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; 2000 MILLIMETERS; 5PINS-4PINS     |
-| MISC1                                                                 |  1 | AK67421-2                                                     | ASSMANN                  | AK67421-2        | TRAN; N-CHANNEL POWER MOSFET; NCH; TO-252AA; PD- (50W); I-(15A); V-(100V)                                          |
-| Q1                                                                    |  1 | TSM900N10CP ROG                                               | TAIWAN SEMICONDUCT OR    | TSM900N10C P ROG | TRAN; P-CHANNEL MOSFET; PCH; TO-252AA; PD-(75W); I-(- 45A); V-(-30V)                                               |
+|  |  | C1005X7R1E104K050 BB; TMK105B7104KVH; CGJ2B3X7R1E104K05 0BB | TDK |  |  |
+| - | - | - | - | - | - |
+| D1 | 1 | RB068VWM-60 | ROHM SEMICONDUCT OR | RB068VWM- 60 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| EN, NERR, NIRQ, POK, SCL, SDA | 6 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| GNDBBS, GNDBSTS, GNDIBBS, GNDSBST, INGNDS | 5 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| INBBS, INBSTS, L_IBBS, OUTBSTS, OUTIBBS, VIL_BST, VIL_IBB, VIO, V_3P3 | 9 | 5000 | KEYSTONE | N/A | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS |
+| J1, J4, J6 | 3 | TSW-103-07-T-S | SAMTEC | TSW-103-07- T-S | CONNECTOR; FEMALE; THROUGH HOLE; PPP SERIES; RIGHT ANGLE; 18PINS |
+| J5 | 1 | PPPC092LJBN-RC | SULLINS ELECTRONICS CORP | PPPC092LJBN- RC | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC |
+| J7, J8, J10- J13 | 6 | TSW-102-07-T-S | SAMTEC | TSW-102-07- T-S | INDUCTOR; SMT (1008); SHIELDED; 8.2UH; 20%; 1.3A |
+| L1 | 1 | DFE252012F-8R2M | MURATA | 8.2UH | INDUCTOR; SMT (1008); SHIELDED; 3.3UH; 20%; 1.7A; |
+| L2 | 1 | LSANB2520MKT3R3 M | TAIYO YUDEN | 3.3UH | MACHINE FABRICATED; ROUND- THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| MH1-MH4 | 4 | 9032 | KEYSTONE | 9032 | CABLE; MALE; USB; USB2.0 MICRO CONNECTION CABLE; USB B MICRO MALE TO USB A MALE; 2000 MILLIMETERS; 5PINS-4PINS |
+| MISC1 | 1 | AK67421-2 | ASSMANN | AK67421-2 | TRAN; N-CHANNEL POWER MOSFET; NCH; TO-252AA; PD- (50W); I-(15A); V-(100V) |
+| Q1 | 1 | TSM900N10CP ROG | TAIWAN SEMICONDUCT OR | TSM900N10C P ROG | TRAN; P-CHANNEL MOSFET; PCH; TO-252AA; PD-(75W); I-(- 45A); V-(-30V) |
 
 Evaluates: MAX77720
 
 ## MAX77720 Evaluation Kit
 
-| Q2                        |   1 | MCU45P03A                                      | MICRO COMMERCIAL COMPONENTS           | MCU45P03A      | RES; SMT (0603); 909K; 1%; +/- 100PPM/DEGK; 0.1000W                                                       |
-|---------------------------|-----|------------------------------------------------|---------------------------------------|----------------|-----------------------------------------------------------------------------------------------------------|
-| R1                        |   1 | CRCW0603909KFK                                 | VISHAY DALE                           | 909K           | RES; SMT (0603); 130K; 0.50%; +/-25PPM/DEGC; 0.0630W                                                      |
-| R2                        |   1 | RR0816P-134-D                                  | SUSUMU CO LTD.                        | 130K           | RESISTOR; 0402; 0 OHM; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR                                        |
-| R3, R9, R11-R18, R26, R28 |  12 | ANY                                            | ANY                                   | 0              | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR                                         |
-| R4, R7, R8, R10, R25, R27 |   6 | ANY                                            | ANY                                   | 100K           | RES; SMT (0402); 2.2K; 1%; +/- 100PPM/DEGC; 0.0630W                                                       |
-| R5, R6                    |   2 | RC0402FR-072K2L                                | YAGEO                                 | 2.2K           | RES; SMT (0402); 20K; 1%; +/- 100PPM/DEGC; 0.0630W                                                        |
-| R19, R20                  |   2 | CRCW040220K0FK                                 | VISHAY DALE                           | 20K            | RES; SMT (0402); 680; 1%; +/- 100PPM/DEGC; 0.0630W                                                        |
-| R21, R22                  |   2 | RC0402FR-07680RL                               | YAGEO                                 | 680            | RES; SMT (0402); 100; 1%; +/- 100PPM/DEGC; 0.0630W                                                        |
-| R23, R24                  |   2 | 9C04021A1000FL; RC0402FR-07100RL               | PANASONIC; YAGEO PHYCOMP              | 100            | RES; SMT (0402); 10; 1%; +/- 200PPM/DEGC; 0.0630W                                                         |
-| R29, R30                  |   2 | RC0402FR-0710RL                                | YAGEO PHYCOMP                         | 10             | RES; SMT (0402); 10K; 5%; +/- 200PPM/DEGC; 0.0630W                                                        |
-| R31, R33                  |   2 | CR0402-JW-103GLF                               | BOURNS                                | 10K            | RES; SMT (0402); 2K; 0.10%; +/- 25PPM/DEGC; 0.0630W                                                       |
-| R32, R34                  |   2 | ERA-2AEB202                                    | PANASONIC                             | 2K             | RES; SMT (0402); 470K; 1%; +/- 100PPM/DEGC; 0.0630W                                                       |
-| R35, R36                  |   2 | ERJ-2RKF4703                                   | PANASONIC                             | 470K           | RES; SMT (0402); 649K; 1%; +/- 100PPM/DEGC; 0.0630W                                                       |
-| R37, R39                  |   2 | CRCW0402649KFK                                 | VISHAY DALE                           | 649K           | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR                                           |
-| R38, R40, R42, R43        |   4 | ANY                                            | ANY                                   | 1K             | RES; SMT (0402); 1M; 1%; +/- 100PPM/DEGC; 0.0630W                                                         |
-| R41, R45                  |   2 | CRCW04021M00FK                                 | VISHAY DALE                           | 1M             | RES; SMT (2512); 0.5; 1%; +/- 100PPM/DEGC;2W                                                              |
-| R44                       |   1 | LRC-LR2512LF-01- R500-F                        | TT ELECTRONICS                        | 0.5            | RES; SMT (2512); 4.7; 5%; JUMPER; 1.0000W                                                                 |
-| R46                       |   1 | CR2512-J/-4R7ELF                               | BOURNS                                | 4.7            | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                               |
-| R47-R50                   |   4 | ERJ-2GE0R00                                    | PANASONIC                             | 0              | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                   |
-| R51                       |   1 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH | 0              | IC; CONV; WIDE OUTPUT VOLTAGE RANGE DUAL POLARITY PMIC; WLP20                                             |
-| U1                        |   1 | MAX77720SENP+                                  | ANALOG DEVICES                        | MAX77720SE NP+ | IC; OPAMP; LOW COST MICROPOWER; LOW NOISE CMOS RAIL-TO-RAIL; INPUT/OUTPUT OPERATIONAL AMPLIFIERS; TSSOP14 |
-| U2                        |   1 | AD8619ARUZ                                     | ANALOG DEVICES                        | AD8619ARUZ     | IC; DAC; ULTRA-SMALL; QUAD- CHANNEL; 12-BIT BUFFERED                                                      |
+| Q2 | 1 | MCU45P03A | MICRO COMMERCIAL COMPONENTS | MCU45P03A | RES; SMT (0603); 909K; 1%; +/- 100PPM/DEGK; 0.1000W |
+| - | - | - | - | - | - |
+| R1 | 1 | CRCW0603909KFK | VISHAY DALE | 909K | RES; SMT (0603); 130K; 0.50%; +/-25PPM/DEGC; 0.0630W |
+| R2 | 1 | RR0816P-134-D | SUSUMU CO LTD. | 130K | RESISTOR; 0402; 0 OHM; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR |
+| R3, R9, R11-R18, R26, R28 | 12 | ANY | ANY | 0 | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR |
+| R4, R7, R8, R10, R25, R27 | 6 | ANY | ANY | 100K | RES; SMT (0402); 2.2K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| R5, R6 | 2 | RC0402FR-072K2L | YAGEO | 2.2K | RES; SMT (0402); 20K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| R19, R20 | 2 | CRCW040220K0FK | VISHAY DALE | 20K | RES; SMT (0402); 680; 1%; +/- 100PPM/DEGC; 0.0630W |
+| R21, R22 | 2 | RC0402FR-07680RL | YAGEO | 680 | RES; SMT (0402); 100; 1%; +/- 100PPM/DEGC; 0.0630W |
+| R23, R24 | 2 | 9C04021A1000FL; RC0402FR-07100RL | PANASONIC; YAGEO PHYCOMP | 100 | RES; SMT (0402); 10; 1%; +/- 200PPM/DEGC; 0.0630W |
+| R29, R30 | 2 | RC0402FR-0710RL | YAGEO PHYCOMP | 10 | RES; SMT (0402); 10K; 5%; +/- 200PPM/DEGC; 0.0630W |
+| R31, R33 | 2 | CR0402-JW-103GLF | BOURNS | 10K | RES; SMT (0402); 2K; 0.10%; +/- 25PPM/DEGC; 0.0630W |
+| R32, R34 | 2 | ERA-2AEB202 | PANASONIC | 2K | RES; SMT (0402); 470K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| R35, R36 | 2 | ERJ-2RKF4703 | PANASONIC | 470K | RES; SMT (0402); 649K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| R37, R39 | 2 | CRCW0402649KFK | VISHAY DALE | 649K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM; FORMFACTOR |
+| R38, R40, R42, R43 | 4 | ANY | ANY | 1K | RES; SMT (0402); 1M; 1%; +/- 100PPM/DEGC; 0.0630W |
+| R41, R45 | 2 | CRCW04021M00FK | VISHAY DALE | 1M | RES; SMT (2512); 0.5; 1%; +/- 100PPM/DEGC;2W |
+| R44 | 1 | LRC-LR2512LF-01- R500-F | TT ELECTRONICS | 0.5 | RES; SMT (2512); 4.7; 5%; JUMPER; 1.0000W |
+| R46 | 1 | CR2512-J/-4R7ELF | BOURNS | 4.7 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| R47-R50 | 4 | ERJ-2GE0R00 | PANASONIC | 0 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |
+| R51 | 1 | RC1608J000CS; CR0603-J/-000ELF; RC0603JR-070RL | SAMSUNG ELECTRONICS; BOURNS; YAGEO PH | 0 | IC; CONV; WIDE OUTPUT VOLTAGE RANGE DUAL POLARITY PMIC; WLP20 |
+| U1 | 1 | MAX77720SENP+ | ANALOG DEVICES | MAX77720SE NP+ | IC; OPAMP; LOW COST MICROPOWER; LOW NOISE CMOS RAIL-TO-RAIL; INPUT/OUTPUT OPERATIONAL AMPLIFIERS; TSSOP14 |
+| U2 | 1 | AD8619ARUZ | ANALOG DEVICES | AD8619ARUZ | IC; DAC; ULTRA-SMALL; QUAD- CHANNEL; 12-BIT BUFFERED |
 
 www.analog.com
 
@@ -430,16 +430,16 @@ Analog Devices | 19
 
 ## MAX77720 Evaluation Kit
 
-|              |    |               |                           |                | OUTPUT DACS WITH INTERNAL REFERENCE AND I2C INTERFACE; TSSOP14               |
-|--------------|----|---------------|---------------------------|----------------|------------------------------------------------------------------------------|
-| U3           |  1 | MAX5815BAUD+  | MAXIM                     | MAX5815BAU D+  | IC; TRANS; QUAD BIDIRECTIONAL LOW-VOLTAGE LOGIC LEVEL TRANSLATOR; TDFN14-EP  |
-| U4           |  1 | MAX14611ETD+  | MAXIM                     | MAX14611ET D+  | IC; REG; LOW NOISE 500 MILLIAMPERE LDO LINEAR REGULATOR; TDFN8-EP            |
-| U5, U6       |  2 | MAX38902AATA+ | MAXIM                     | MAX38902AA TA+ | IC; EPROM; I2C-COMPATIBLE TWO-WIRE SERIAL EEPROM; 150MIL; NSOIC8             |
-| U7           |  1 | AT24CS02-SSHM | MICROCHIP                 | AT24CS02- SSHM | PCB:MAX77720                                                                 |
-| PCB          |  1 | MAX77720      | MAXIM                     | PCB            | CONNECTOR; FEMALE; MINI SHUNT; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS |
-| EV_KIT_B OX1 |  9 | NPC02SXON-RC  | SULLINS ELECTRONICS CORP. |                | CAPACITOR; SMT (0805); OPEN; FORMFACTOR                                      |
-| C11, C12     |  0 | N/A           | N/A                       | OPEN           | CAPACITOR; SMT (0402); OPEN; FORMFACTOR                                      |
-| C8           |  0 | N/A           | N/A                       | OPEN           | CAP; SMT (0603); 22UF; 20%; 10V; X5R; CERAMIC                                |
+|  |  |  |  |  | OUTPUT DACS WITH INTERNAL REFERENCE AND I2C INTERFACE; TSSOP14 |
+| - | - | - | - | - | - |
+| U3 | 1 | MAX5815BAUD+ | MAXIM | MAX5815BAU D+ | IC; TRANS; QUAD BIDIRECTIONAL LOW-VOLTAGE LOGIC LEVEL TRANSLATOR; TDFN14-EP |
+| U4 | 1 | MAX14611ETD+ | MAXIM | MAX14611ET D+ | IC; REG; LOW NOISE 500 MILLIAMPERE LDO LINEAR REGULATOR; TDFN8-EP |
+| U5, U6 | 2 | MAX38902AATA+ | MAXIM | MAX38902AA TA+ | IC; EPROM; I2C-COMPATIBLE TWO-WIRE SERIAL EEPROM; 150MIL; NSOIC8 |
+| U7 | 1 | AT24CS02-SSHM | MICROCHIP | AT24CS02- SSHM | PCB:MAX77720 |
+| PCB | 1 | MAX77720 | MAXIM | PCB | CONNECTOR; FEMALE; MINI SHUNT; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS |
+| EV_KIT_B OX1 | 9 | NPC02SXON-RC | SULLINS ELECTRONICS CORP. |  | CAPACITOR; SMT (0805); OPEN; FORMFACTOR |
+| C11, C12 | 0 | N/A | N/A | OPEN | CAPACITOR; SMT (0402); OPEN; FORMFACTOR |
+| C8 | 0 | N/A | N/A | OPEN | CAP; SMT (0603); 22UF; 20%; 10V; X5R; CERAMIC |
 
 ## Evaluates: MAX77720
 
@@ -497,9 +497,9 @@ MAX77720 EV Kit Component Placement Guide -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/23            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/23 | Initial release | - |
 
 <!-- image -->
 

@@ -9,32 +9,32 @@ The MAX8632 EV kit was conveniently designed with jumpers to select the OVP/UVP,
 
 The VIN input accepts voltages from 7V to 20.5V and VDD requires a 5V bias supply.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ±10%, 16V X7R (0603) ceramic capacitor Taiyo Yuden EMK107BJ104MA                       |
-| C2, C4A, C4B  |     3 | 10µF ±10%, 6.3V X5R (0805) ceramic capacitors Kemet C0805C106K9PAC Taiyo Yuden JMK212BJ106MG |
-| C3, C6        |     2 | 1µF ±10%, 10V X5R (0603) ceramic capacitors TDK C1608X5R1A105K                               |
-| C5            |     1 | 4.7µF ±20%, 6.3V (0805) X5R ceramic capacitor TDK C2012X5R0J475M                             |
-| C7, C10       |     2 | 0.22µF ±20%, 16V X7R (0603) ceramic capacitors TDK C1608X7R1C224M                            |
-| C8A, C8B, C8C |     3 | 10µF ±20%, 25V X5R (1210) ceramic capacitors Taiyo Yuden TMK325BJ106MM TDK C3225X5R1E106M    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 16V X7R (0603) ceramic capacitor Taiyo Yuden EMK107BJ104MA |
+| C2, C4A, C4B | 3 | 10µF ±10%, 6.3V X5R (0805) ceramic capacitors Kemet C0805C106K9PAC Taiyo Yuden JMK212BJ106MG |
+| C3, C6 | 2 | 1µF ±10%, 10V X5R (0603) ceramic capacitors TDK C1608X5R1A105K |
+| C5 | 1 | 4.7µF ±20%, 6.3V (0805) X5R ceramic capacitor TDK C2012X5R0J475M |
+| C7, C10 | 2 | 0.22µF ±20%, 16V X7R (0603) ceramic capacitors TDK C1608X7R1C224M |
+| C8A, C8B, C8C | 3 | 10µF ±20%, 25V X5R (1210) ceramic capacitors Taiyo Yuden TMK325BJ106MM TDK C3225X5R1E106M |
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE            |
-|--------------|--------------|-----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8632EVKIT | 0°C to +70°C | 28 Thin QFN 5mm x 5mm |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                  |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------|
-| C9            |     1 | 4700pF ±10%, 50V X7R (0603) ceramic capacitor Kemet C0603C472K5RAC or equivalent                             |
-| C11, C12      |     2 | 150µF, 4V, 18m Ω POS capacitors Sanyo 4TPE150MI                                                              |
-| D1            |     1 | Schottky diode, 30V, 100mA (SOD-323) Central CMDSH-3                                                         |
-| JU1-JU4, JU6  |     5 | 3-pin headers, 0.1in center 36-pin header, 0.1in center Sullins PTC36SAAN or equivalent Digi-key S1012-36-ND |
-| L1            |     1 | 1.4µH, 15.5A, 2.8m Ω power inductor Sumida CEP125-1R4MC-U                                                    |
-| Q1            |     1 | 30V, 12m Ω (SO-8) n-channel MOSFET International Rectifier IRF7821                                           |
-| Q2            |     1 | 30V, 4m Ω (SO-8) n-channel MOSFET International Rectifier IRF7832                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9 | 1 | 4700pF ±10%, 50V X7R (0603) ceramic capacitor Kemet C0603C472K5RAC or equivalent |
+| C11, C12 | 2 | 150µF, 4V, 18m Ω POS capacitors Sanyo 4TPE150MI |
+| D1 | 1 | Schottky diode, 30V, 100mA (SOD-323) Central CMDSH-3 |
+| JU1-JU4, JU6 | 5 | 3-pin headers, 0.1in center 36-pin header, 0.1in center Sullins PTC36SAAN or equivalent Digi-key S1012-36-ND |
+| L1 | 1 | 1.4µH, 15.5A, 2.8m Ω power inductor Sumida CEP125-1R4MC-U |
+| Q1 | 1 | 30V, 12m Ω (SO-8) n-channel MOSFET International Rectifier IRF7821 |
+| Q2 | 1 | 30V, 4m Ω (SO-8) n-channel MOSFET International Rectifier IRF7832 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -59,27 +59,27 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| R1            |     1 | 10 Ω ±5% (0603) resistor                                              |
-| R2, R3, R4    |     3 | 100k Ω ±5% (0603) resistors                                           |
-| R5            |     1 | 36.5k Ω ±1% (0603) resistor                                           |
-| R13           |     1 | 20 Ω ±5% (0603) resistor                                              |
-| R18           |     1 | 0 Ω ±5% (0603) resistor                                               |
-| U1            |     1 | Integrated DDR power supply (28-pin, 5mm x 5mm, Thin QFN) MAX8632ETI+ |
-| -             |     5 | Shunts Sullins STC02SYAN Digi-key S9000-ND or equivalent              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 10 Ω ±5% (0603) resistor |
+| R2, R3, R4 | 3 | 100k Ω ±5% (0603) resistors |
+| R5 | 1 | 36.5k Ω ±1% (0603) resistor |
+| R13 | 1 | 20 Ω ±5% (0603) resistor |
+| R18 | 1 | 0 Ω ±5% (0603) resistor |
+| U1 | 1 | Integrated DDR power supply (28-pin, 5mm x 5mm, Thin QFN) MAX8632ETI+ |
+| - | 5 | Shunts Sullins STC02SYAN Digi-key S9000-ND or equivalent |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
-| International Rectifier | 310-322-3331 | www.irf.com           |
-| Kemet                   | 864-963-6300 | www.kemet.com         |
-| Sanyo USA               | 619-661-6835 | www.sanyo.com         |
-| Sumida                  | 847-545-6700 | www.sumida.com        |
-| Taiyo Yuden             | 800-348-2496 | www.t-yuden.com       |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| Kemet | 864-963-6300 | www.kemet.com |
+| Sanyo USA | 619-661-6835 | www.sanyo.com |
+| Sumida | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8632 when contacting these component suppliers.
 
@@ -111,12 +111,12 @@ The MAX8632 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Table 1. Overvoltage/Undervoltage Control Input (OVP/UVP)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION              |
-|----------|------------------|--------------------------|
-| JU2      | 1-2              | Disable OVP and UVP.     |
-| JU2      | 1-3              | Enable UVP. Disable OVP. |
-| JU2      | 1-4*             | Enable OVP and UVP.      |
-| JU2      | Open             | Enable OVP. Disable UVP. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2 | Disable OVP and UVP. |
+| JU2 | 1-3 | Enable UVP. Disable OVP. |
+| JU2 | 1-4* | Enable OVP and UVP. |
+| JU2 | Open | Enable OVP. Disable UVP. |
 
 Note: Refer to the MAX8632 data sheet for additional information on OVP/UVP.
 
@@ -133,21 +133,21 @@ The output voltage of the buck regulator is preset to 1.8V on the MAX8632 EV kit
 
 Table 2. On-Time Selection Input (TON)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                |
-|----------|------------------|----------------------------|
-| JU1      | 1-2              | 600kHz switching frequency |
-| JU1      | 1-3              | 450kHz switching frequency |
-| JU1      | 1-4              | 200kHz switching frequency |
-| JU1      | Open*            | 300kHz switching frequency |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | 600kHz switching frequency |
+| JU1 | 1-3 | 450kHz switching frequency |
+| JU1 | 1-4 | 200kHz switching frequency |
+| JU1 | Open* | 300kHz switching frequency |
 
 Note: Refer to the MAX8632 data sheet for additional information on TON.
 
 Table 3. Pulse-Skipping Control Input ( SKIP )
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION          |
-|----------|------------------|----------------------|
-| JU3      | 1-2*             | Low-noise PWM mode.  |
-| JU3      | 2-3              | Pulse-skipping mode. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2* | Low-noise PWM mode. |
+| JU3 | 2-3 | Pulse-skipping mode. |
 
 Note: Refer to the MAX8632 data sheet for additional information on SKIP .
 
@@ -157,19 +157,19 @@ Note: Refer to the MAX8632 data sheet for additional information on SKIP .
 
 Table 4. Shutdown Control Input ( SHDN )
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                        |
-|----------|------------------|------------------------------------|
-| JU4      | 1-2              | The VDDQ buck output is enabled.   |
-| JU4      | 2-3*             | The VDDQ buck output is shut down. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | 1-2 | The VDDQ buck output is enabled. |
+| JU4 | 2-3* | The VDDQ buck output is shut down. |
 
 Note: Refer to the MAX8632 data sheet for additional information on SHDN .
 
 Table 5. Standby Control Input ( STBY )
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                  |
-|----------|------------------|------------------------------|
-| JU6      | 2-3              | The VTT output is shut down. |
-| JU6      | 1-2*             | Normal operation.            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | 2-3 | The VTT output is shut down. |
+| JU6 | 1-2* | Normal operation. |
 
 Note: Refer to the MAX8632 data sheet for additional information on STBY .
 

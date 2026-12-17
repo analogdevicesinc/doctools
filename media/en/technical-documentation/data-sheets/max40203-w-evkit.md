@@ -50,16 +50,16 @@ The EV kit is fully assembled and tested. Follow the below instructions  to  ver
 
 ## Table 1. Jumper Functions (J1 - J3)
 
-| JUMPER LABEL   | SHUNT POSITION   | DESCRIPTION                                                                         |
-|----------------|------------------|-------------------------------------------------------------------------------------|
-| J1             | 1-2*             | Enables U1                                                                          |
-| J1             | 2-3              | Disables U1                                                                         |
-| J2             | 1-2*             | Enables U2                                                                          |
-| J2             | 2-3              | Disables U2                                                                         |
-| J3**           | Not Installed*   | Devices U1 and U2 Enable operates independently                                     |
-| J3**           | Installed        | Connects Enable (EN) input of U1 and U2 together. User-supplied enable input signal |
-| J4             | Not Installed*   | Devices operate independently                                                       |
-| J4             | Installed        | Connect OUT(U1) and OUT(U2) together for ORing application                          |
+| JUMPER LABEL | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2* | Enables U1 |
+| J1 | 2-3 | Disables U1 |
+| J2 | 1-2* | Enables U2 |
+| J2 | 2-3 | Disables U2 |
+| J3** | Not Installed* | Devices U1 and U2 Enable operates independently |
+| J3** | Installed | Connects Enable (EN) input of U1 and U2 together. User-supplied enable input signal |
+| J4 | Not Installed* | Devices operate independently |
+| J4 | Installed | Connect OUT(U1) and OUT(U2) together for ORing application |
 
 ## Evaluates: MAX40203ANS+
 
@@ -84,18 +84,18 @@ When disabled (EN = low), the MAX40203 WLP can block voltages  up  to  6V  in  e
 
 ## MAX40203 WLP EV Kit Bill of Materials
 
-| ITEM   | REF_DES                                         | DNI/DNP   |   QTY | MFG PART #                   | MANUFACTURER              | VALUE        | DESCRIPTION                                                                                                                                               | COMMENTS   |
-|--------|-------------------------------------------------|-----------|-------|------------------------------|---------------------------|--------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 1      | C1, C2, C6                                      | -         |     3 | C1206C105K3RAC;ECJ-3YB1E105K | KEMET;PANASONIC           | 1UF          | CAPACITOR; SMT (1206); CERAMIC CHIP; 1UF; 25V;TOL=10%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=+/-                                                        |            |
-| 2      | C3, C4                                          | -         |     2 | C1608X7R1E104K080AA          | TDK                       | 0.1UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                |            |
-| 3      | C5                                              | -         |     1 | C2012X7T2E104K125AA          | TDK                       | 0.1UF        | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.1UF; 250V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7T                                               |            |
-| 4      | EN1, EN2, OUT, OUT1, OUT2, TP5, TP6, VDD1, VDD2 | -         |     9 | 5005                         | KEYSTONE                  | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                      |            |
-| 5      | GND, TP1-TP4, TP9, TP10                         | -         |     7 | 5006                         | KEYSTONE                  | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                    |            |
-| 6      | J1, J2                                          | -         |     2 | PBC03SAAN                    | SULLINS                   | PBC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC                                                                          |            |
-| 7      | J3, J4                                          | -         |     2 | PBC02SAAN                    | SULLINS ELECTRONICS CORP. | PBC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                                                 |            |
-| 8      | U1, U2                                          | -         |     2 | MAX40203ANS+                 | MAXIM                     | MAX40203ANS+ | EVKIT PART - IC; ULTRA-TINY NANOPOWER; 1A IDEAL DIODE WITH ULTRA-LOW VOLTAGE DROP; PACKAGE OUTLINE DRAWING NUMBER: 21-100273; PACKAGE CODE: N40F0+1; WLP4 |            |
-| 9      | PCB                                             | -         |     1 | MAX40203W                    | MAXIM                     | PCB          | PCB:MAX40203W                                                                                                                                             | -          |
-| TOTAL  |                                                 |           |    29 |                              |                           |              |                                                                                                                                                           |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1, C2, C6 | - | 3 | C1206C105K3RAC;ECJ-3YB1E105K | KEMET;PANASONIC | 1UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 1UF; 25V;TOL=10%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=+/- |  |
+| 2 | C3, C4 | - | 2 | C1608X7R1E104K080AA | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | C5 | - | 1 | C2012X7T2E104K125AA | TDK | 0.1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.1UF; 250V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7T |  |
+| 4 | EN1, EN2, OUT, OUT1, OUT2, TP5, TP6, VDD1, VDD2 | - | 9 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 5 | GND, TP1-TP4, TP9, TP10 | - | 7 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 6 | J1, J2 | - | 2 | PBC03SAAN | SULLINS | PBC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC |  |
+| 7 | J3, J4 | - | 2 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |  |
+| 8 | U1, U2 | - | 2 | MAX40203ANS+ | MAXIM | MAX40203ANS+ | EVKIT PART - IC; ULTRA-TINY NANOPOWER; 1A IDEAL DIODE WITH ULTRA-LOW VOLTAGE DROP; PACKAGE OUTLINE DRAWING NUMBER: 21-100273; PACKAGE CODE: N40F0+1; WLP4 |  |
+| 9 | PCB | - | 1 | MAX40203W | MAXIM | PCB | PCB:MAX40203W | - |
+| TOTAL |  |  | 29 |  |  |  |  |  |
 
 ## Theory of Operation
 
@@ -105,8 +105,8 @@ When used independently or together, enable inputs EN1 and  EN2  turn  the  devi
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40203-W-EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -139,9 +139,9 @@ MAX40203 WLP EV Kit-Silk\_Bot
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/19            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

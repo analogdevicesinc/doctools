@@ -16,12 +16,12 @@ The  MAX16138  evaluation  kit  (EV  kit)  is  designed  to evaluate the MAX1613
 
 ## MAX16138 EV Kit Files
 
-| FILE                                 | DESCRIPTION                      |
-|--------------------------------------|----------------------------------|
-| max16138_evkit_p1_Schematic.pdf      | EVKIT schematic                  |
+| FILE | DESCRIPTION |
+| - | - |
+| max16138_evkit_p1_Schematic.pdf | EVKIT schematic |
 | MAX16138_EVKIT_P1_MARKETING _PCB.PDF | EVKIT schematic EVKIT PCB LAYOUT |
-| build_bom_max16138_evkit_p1.csv      | EVKIT Bill of Materials          |
-| max16138_evkit_p1_odb.tgz            | EVKIT ODB                        |
+| build_bom_max16138_evkit_p1.csv | EVKIT Bill of Materials |
+| max16138_evkit_p1_odb.tgz | EVKIT ODB |
 
 EVKIT
 
@@ -64,10 +64,10 @@ Caution:  Do  not turn on  power  supply  until all connections are completed.
 
 ## Table 1. Jumper J1 Connection Guide
 
-| JUMPER   | SHUNT POSITION   | FEATURE                                                                                                                                      |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1-2*             | V NR = VDD (through pull-up resistor R1). BIST is completed without the device pulling RST low when performing BIST during normal operation. |
-| J1       | 2-3              | V NR = GND (through pull-down resistor R2). BIST is completed with the device pulling RST low when performing BIST during normal operation.  |
+| JUMPER | SHUNT POSITION | FEATURE |
+| - | - | - |
+| J1 | 1-2* | V NR = VDD (through pull-up resistor R1). BIST is completed without the device pulling RST low when performing BIST during normal operation. |
+| J1 | 2-3 | V NR = GND (through pull-down resistor R2). BIST is completed with the device pulling RST low when performing BIST during normal operation. |
 
 ## Detailed Description
 
@@ -83,26 +83,26 @@ Jumper (J1) allows the MAX16138 to perform BIST either with pulling RST low or w
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16138EVKIT# | EV Kit |
 
 #Denotes RoHS-compliant.
 
 ## MAX16138 EV Kit Bill of Materials
 
-| PART                                       |   QTY | DESCRIPTION                                                                                                      |
-|--------------------------------------------|-------|------------------------------------------------------------------------------------------------------------------|
-| C1                                         |     1 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata: GRM188R71E104KA01 TDK: C1608X7R1E104K080AA; C0603C104K3RAC |
-| C2                                         |     1 | Not installed, capacitor (0603)                                                                                  |
-| VDD, VMON, GND                             |     3 | 20G tinned copper bus wire from / into 'U' shaped loops (0.25in off the PCB)                                     |
-| VDD, OV , RST , BIST , CLR/BIST , GND (X2) |     7 | Test points Vero Technologies                                                                                    |
-| J1                                         |     1 | 3-pin headers, 0.1in centers                                                                                     |
-| PB                                         |     1 | 15V, 20mA 100Ω SPST push-button switch Panasonic: EVQ-Q2K03W                                                     |
-| R1-R3                                      |     1 | 10kΩ ±5% (0603)                                                                                                  |
-| U1                                         |     1 | MAX1613800/VY+                                                                                                   |
-| -                                          |     1 | Shunts                                                                                                           |
-| -                                          |     1 | PCB: MAX16138 EVALUATION KIT                                                                                     |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) Murata: GRM188R71E104KA01 TDK: C1608X7R1E104K080AA; C0603C104K3RAC |
+| C2 | 1 | Not installed, capacitor (0603) |
+| VDD, VMON, GND | 3 | 20G tinned copper bus wire from / into 'U' shaped loops (0.25in off the PCB) |
+| VDD, OV , RST , BIST , CLR/BIST , GND (X2) | 7 | Test points Vero Technologies |
+| J1 | 1 | 3-pin headers, 0.1in centers |
+| PB | 1 | 15V, 20mA 100Ω SPST push-button switch Panasonic: EVQ-Q2K03W |
+| R1-R3 | 1 | 10kΩ ±5% (0603) |
+| U1 | 1 | MAX1613800/VY+ |
+| - | 1 | Shunts |
+| - | 1 | PCB: MAX16138 EVALUATION KIT |
 
 ## Evaluates: MAX16138
 
@@ -138,10 +138,10 @@ MAX16138 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION        | PAGES CHANGED   |
-|-------------------|-----------------|--------------------|-----------------|
-|                 0 | 3/22            | Initial release    | -               |
-|                 1 | 4/22            | Added EV kit photo | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/22 | Initial release | - |
+| 1 | 4/22 | Added EV kit photo | 1 |
 
 <!-- image -->
 

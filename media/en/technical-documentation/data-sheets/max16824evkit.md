@@ -9,13 +9,13 @@ The EV kit eases evaluation of the MAX16824 pulsewidth-modulation (PWM) dimming-
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 50V X7R ceramic capacitor (1210) Murata GRM32RR71H105K or TDK C3325X7R1H105K |
-| C2            |     1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K                       |
-| R1, R2, R3    |     3 | 2 Ω ±1%, 0.25W sense resistors (1206) IRC WCR-WCR1206LF-2R00-F                         |
-| U1            |     1 | Linear HB LED driver (16-pin TSSOP-EP*) Maxim MAX16824AUE+                             |
-| -             |     1 | PCB: MAX16824 Evaluation Kit+                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (1210) Murata GRM32RR71H105K or TDK C3325X7R1H105K |
+| C2 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) Murata GRM188R61A105K |
+| R1, R2, R3 | 3 | 2 Ω ±1%, 0.25W sense resistors (1206) IRC WCR-WCR1206LF-2R00-F |
+| U1 | 1 | Linear HB LED driver (16-pin TSSOP-EP*) Maxim MAX16824AUE+ |
+| - | 1 | PCB: MAX16824 Evaluation Kit+ |
 
 ## Features
 
@@ -28,8 +28,8 @@ The EV kit eases evaluation of the MAX16824 pulsewidth-modulation (PWM) dimming-
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16824EVKIT+ | EV Kit |
 
 ## Quick Start
@@ -59,11 +59,11 @@ connections are completed.
 
 ## Component Suppliers
 
-| SUPPLIER             | PHONE        | WEBSITE               |
-|----------------------|--------------|-----------------------|
-| IRC, Inc.            | 361-992-7900 | www.irctt.com         |
-| Murata Mfg. Co., Ltd | 770-436-1300 | www.murata.com        |
-| TDK Corp.            | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
+| Murata Mfg. Co., Ltd | 770-436-1300 | www.murata.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX16824 when contacting these component suppliers.
 

@@ -99,19 +99,19 @@ where t SS  is in milliseconds and C SS  is in nanofarads.
 
 ## Table 1. Converter EN/UVLO Jumpers (JU1, JU2) Settings
 
-| SHUNT POSITION   | SHUNT POSITION   |                                                  |                     |
-|------------------|------------------|--------------------------------------------------|---------------------|
-| JU1              | JU2              | EN/UVLO PIN                                      | OUTPUT              |
-| 1-2              | Open             | Connected to VIN                                 | Enabled             |
-| Open             | 1-2              | Connected to GND                                 | Disabled            |
-| 1-2*             | 1-2*             | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 6V |
+| SHUNT POSITION | SHUNT POSITION |  |  |
+| - | - | - | - |
+| JU1 | JU2 | EN/UVLO PIN | OUTPUT |
+| 1-2 | Open | Connected to VIN | Enabled |
+| Open | 1-2 | Connected to GND | Disabled |
+| 1-2* | 1-2* | Connected to midpoint of R1, R2 resistor-divider | Enabled at VIN ≥ 6V |
 
 ## Table 2. Mode Selection Jumper (JU3) Settings
 
-| SHUNT POSITION   | MODE PIN         | MODE OF OPERATION   |
-|------------------|------------------|---------------------|
-| 1-2              | Connected to GND | Forced PWM          |
-| Open*            | Unconnected      | PFM                 |
+| SHUNT POSITION | MODE PIN | MODE OF OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | Forced PWM |
+| Open* | Unconnected | PFM |
 
 │
 
@@ -171,24 +171,24 @@ in 5V Output Voltage Applications
 
 ## MAX17552 5V EV Kit (TDFN) Bill Of Materials
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1            |     1 | 22µF, 100V electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEVFK2A220P |
-| C2            |     1 | 1µF ±10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105K       |
-| C3            |     1 | 10µF ±10%, 6.3V X7R ceramic capacitor (1206) Murata GRM31CR70J106K      |
-| C4            |     0 | Not installed, ceramic capacitor                                        |
-| C5            |     1 | 0.22uF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C224K     |
-| JU1-JU3       |     3 | 2-pin headers                                                           |
-| L1            |     1 | 220µH, 235mA inductor Coilcraft, Inc. LPS5030-224ML                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 100V electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEVFK2A220P |
+| C2 | 1 | 1µF ±10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105K |
+| C3 | 1 | 10µF ±10%, 6.3V X7R ceramic capacitor (1206) Murata GRM31CR70J106K |
+| C4 | 0 | Not installed, ceramic capacitor |
+| C5 | 1 | 0.22uF ±10%, 16V X7R ceramic capacitor (0402) Murata GRM155R71C224K |
+| JU1-JU3 | 3 | 2-pin headers |
+| L1 | 1 | 220µH, 235mA inductor Coilcraft, Inc. LPS5030-224ML |
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Coilcraft       | www.coilcraft.com |
-| Murata Americas | www.murata.com    |
-| Panasonic       | www.panasonic.com |
-| TDK corp.       | www.tdk.com       |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Panasonic | www.panasonic.com |
+| TDK corp. | www.tdk.com |
 
 Note:
 
@@ -196,24 +196,24 @@ Indicate that you are using the MAX17552ATB when contacting these component supp
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17552ATBEVKIT# | EV KIT |
 
 # Denotes RoHS compliance.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                         |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------------------------------------------------|
-| R1            |     1 | 3.01MΩ ±1% resistor (0402)                                                                                                                          |
-| R2            |     1 | 787kΩ ±1% resistor (0402)                                                                                                                           |
-| R3            |     1 | 191kΩ ±1% resistor (0402)                                                                                                                           |
-| R4            |     1 | 261kΩ ±1% resistor (0402)                                                                                                                           |
-| R5            |     1 | 49.9kΩ ±1% resistor (0402)                                                                                                                          |
-| R6            |     1 | 100kΩ ±1% resistor (0402)                                                                                                                           |
-| R7            |     1 | 22.1Ω ±1% resistor (0402)                                                                                                                           |
-| U1            |     1 | 60V, 100mA, ultra-small, high- efficiency, synchronous step-down DC-DC converter with 22µA no- load supply current (10 TDFN-EP*) Maxim MAX17552ATB+ |
-| -             |     3 | Shunts                                                                                                                                              |
-| -             |     1 | PCB: MAX17552ATB-5V EVALUATION KIT                                                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 3.01MΩ ±1% resistor (0402) |
+| R2 | 1 | 787kΩ ±1% resistor (0402) |
+| R3 | 1 | 191kΩ ±1% resistor (0402) |
+| R4 | 1 | 261kΩ ±1% resistor (0402) |
+| R5 | 1 | 49.9kΩ ±1% resistor (0402) |
+| R6 | 1 | 100kΩ ±1% resistor (0402) |
+| R7 | 1 | 22.1Ω ±1% resistor (0402) |
+| U1 | 1 | 60V, 100mA, ultra-small, high- efficiency, synchronous step-down DC-DC converter with 22µA no- load supply current (10 TDFN-EP*) Maxim MAX17552ATB+ |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX17552ATB-5V EVALUATION KIT |
 
 Evaluates: MAX17552 (TDFN)
 
@@ -253,12 +253,12 @@ MAX17552 5V EV Kit (TDFN)-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                     | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 1/14            | Initial release                                                                                                                                                                 | -               |
-|                 1 | 4/14            | Updated Ordering Information table                                                                                                                                              | 7               |
-|                 2 | 11/20           | Updated the General Description and the title                                                                                                                                   | 1-8             |
-|                 3 | 7/21            | Updated Features , Quick Start , and Detailed Description sections, TOCs, Component Suppliers table, title, and PCB layout captions; moved Ordering Information table to page 5 | 1-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/14 | Initial release | - |
+| 1 | 4/14 | Updated Ordering Information table | 7 |
+| 2 | 11/20 | Updated the General Description and the title | 1-8 |
+| 3 | 7/21 | Updated Features , Quick Start , and Detailed Description sections, TOCs, Component Suppliers table, title, and PCB layout captions; moved Ordering Information table to page 5 | 1-7 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -1,12 +1,12 @@
 <!-- lastmod 2022-08-04 -->
 ## Ordering Information
 
-| PART          | TEMP RANGE         | PIN- PACKAGE*   |   DATA RATE (kbps) | PKG CODE   |
-|---------------|--------------------|-----------------|--------------------|------------|
-| MAX3480EA CPI | 0 ° C to +70 ° C   | 28 PDIP         |               2500 | P28M-1     |
-| MAX3480EAEPI  | -40 ° C to +85 ° C | 28 PDIP         |               2500 | P28M-1     |
-| MAX3480EB CPI | 0 ° C to +70 ° C   | 28 PDIP         |                250 | P28M-1     |
-| MAX3480EBEPI  | -40 ° C to +85 ° C | 28 PDIP         |                250 | P28M-1     |
+| PART | TEMP RANGE | PIN- PACKAGE* | DATA RATE (kbps) | PKG CODE |
+| - | - | - | - | - |
+| MAX3480EA CPI | 0 ° C to +70 ° C | 28 PDIP | 2500 | P28M-1 |
+| MAX3480EAEPI | -40 ° C to +85 ° C | 28 PDIP | 2500 | P28M-1 |
+| MAX3480EB CPI | 0 ° C to +70 ° C | 28 PDIP | 250 | P28M-1 |
+| MAX3480EBEPI | -40 ° C to +85 ° C | 28 PDIP | 250 | P28M-1 |
 
 <!-- image -->
 
@@ -51,26 +51,26 @@ Maxim Integrated Products 1
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| With Respect to GND                                                          |
-|------------------------------------------------------------------------------|
-| Supply Voltage (V CC1, V CC2, V CC4, V CC5 ) .......-0.3V to +3.8V           |
+| With Respect to GND |
+| - |
+| Supply Voltage (V CC1, V CC2, V CC4, V CC5 ) .......-0.3V to +3.8V |
 | Supply Voltage (V CC3 ) ........................................-0.3V to +7V |
-| Control Input Voltage (SD, FS) ............-0.3V to (V CC3 + 0.3V)           |
-| Receiver Output Voltage (RO).............-0.3V to (V CC5 + 0.3V)             |
-| With Respect to ISO COM                                                      |
-| Control Input Voltage (ISO DE _)......-0.3V to (ISO V CC_ + 0.3V)            |
-| Driver Input Voltage (ISO DI _) .....-0.3V to (ISO V CC_ + 0.3V)             |
-| Receiver Output Voltage (ISO RO_)..-0.3V to (ISO V CC_ + 0.3V)               |
-| Driver Output Voltage (A, B)..............................-8V to +12.5V      |
-| Receiver Input Voltage (A, B)............................-8V to +12.5V       |
+| Control Input Voltage (SD, FS) ............-0.3V to (V CC3 + 0.3V) |
+| Receiver Output Voltage (RO).............-0.3V to (V CC5 + 0.3V) |
+| With Respect to ISO COM |
+| Control Input Voltage (ISO DE _)......-0.3V to (ISO V CC_ + 0.3V) |
+| Driver Input Voltage (ISO DI _) .....-0.3V to (ISO V CC_ + 0.3V) |
+| Receiver Output Voltage (ISO RO_)..-0.3V to (ISO V CC_ + 0.3V) |
+| Driver Output Voltage (A, B)..............................-8V to +12.5V |
+| Receiver Input Voltage (A, B)............................-8V to +12.5V |
 
-| LED Forward Current (DI, DE, ISO RO LED) ......................50mA                                     |
-|---------------------------------------------------------------------------------------------------------|
-| Continuous Power Dissipation (T A = +70°C) 28-Pin PDIP (derate 9.09mW/°C above +70°C)............727mW  |
+| LED Forward Current (DI, DE, ISO RO LED) ......................50mA |
+| - |
+| Continuous Power Dissipation (T A = +70°C) 28-Pin PDIP (derate 9.09mW/°C above +70°C)............727mW |
 | Operating Temperature Ranges MAX3480E_CPI..................................................0°C to +70°C |
-| MAX3480E_EPI...............................................-40°C to +85°C                               |
-| Storage Temperature Range.............................-65°C to +150°C                                   |
-| Lead Temperature (soldering, 10s) .................................+300°C                               |
+| MAX3480E_EPI...............................................-40°C to +85°C |
+| Storage Temperature Range.............................-65°C to +150°C |
+| Lead Temperature (soldering, 10s) .................................+300°C |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -78,32 +78,32 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = VCC1 = VCC2 = VCC4 = VCC5 = +3.0V to +3.6V, FS = 0, TA = TMIN to TMAX, unless otherwise noted. Typical values are at VCC = +3.3V and TA = +25°C.) (Notes 1, 2)
 
-| PARAMETER                                                      | SYMBOL   | CONDITIONS                                      | CONDITIONS                                      | MIN        | TYP        | MAX        | UNITS   |
-|----------------------------------------------------------------|----------|-------------------------------------------------|-------------------------------------------------|------------|------------|------------|---------|
-| Switch Frequency                                               | f SWL    | FS = 0                                          | FS = 0                                          | 60         | 60         | 60         | kHz     |
-|                                                                | f SWH    | FS = V CC or open                               | FS = V CC or open                               | 900        | 900        | 900        | kHz     |
-| Operating Supply Current                                       | I CC     | R L = ∞ MAX3480EA,                              | R L = ∞ MAX3480EA,                              |            | 130        | 250        | mA      |
-| Operating Supply Current                                       | I CC     | DE´ = V CC or open R L = 54 Ω                   | DE´ = V CC or open R L = 54 Ω                   | 220        | 220        | 220        | mA      |
-| Operating Supply Current                                       | I CC     | R L = ∞ MAX3480EB,                              | R L = ∞ MAX3480EB,                              |            | 80         | 200        | mA      |
-| Operating Supply Current                                       | I CC     | DE´ = V CC or open R L = 54 Ω                   | DE´ = V CC or open R L = 54 Ω                   | 180        | 180        | 180        | mA      |
-| Shutdown Supply Current (Note 3)                               | I SHDN   | SD = V CC3                                      | SD = V CC3                                      | 0.2        | 0.2        | 0.2        | µA      |
-| FS Input Threshold                                             | V FSH    | High                                            | High                                            | 2.4        | 2.4        | 2.4        | V       |
-| FS Input Threshold                                             | V FSL    | Low                                             | Low                                             | 0.8        | 0.8        | 0.8        | V       |
-| FS Input Pullup Current                                        | I FSL    | FS low                                          | FS low                                          | 50         | 50         | 50         | µA      |
-| FS Input Leakage Current                                       | I FSM    | FS high                                         | FS high                                         | 10         | 10         | 10         | pA      |
-| Input High Voltage                                             | V IH     | DE´, DI´, Figure 1                              | DE´, DI´, Figure 1                              | V CC - 0.4 | V CC - 0.4 | V CC - 0.4 | V       |
-| Input Low Voltage                                              | V IL     | DE´, DI´, Figure 1                              | DE´, DI´, Figure 1                              | 0.4        | 0.4        | 0.4        | V       |
-| Isolation Voltage                                              | V ISO    | T A = +25°C, 1min (Note 4)                      | T A = +25°C, 1min (Note 4)                      | 1260       | 1260       | 1260       | V RMS   |
-| Shutdown Input Threshold                                       | V SDH    | High                                            | High                                            | 2.4 1      | 2.4 1      | 2.4 1      | V       |
-|                                                                | V SDL    | Low                                             | Low                                             | 1 0.8      | 1 0.8      | 1 0.8      |         |
-| Isolation Resistance                                           | R ISO    | T A = +25°C, V ISO = ±50VDC                     | T A = +25°C, V ISO = ±50VDC                     | 100 10,000 | 100 10,000 | 100 10,000 | M Ω     |
-| Isolation Capacitance                                          | CISO     | f = 1MHz                                        | f = 1MHz                                        | 10         | 10         | 10         | pF      |
-| ESD Protection                                                 | ESD      | A, B, Y, and Z pins, tested at Human Body Model | A, B, Y, and Z pins, tested at Human Body Model | ±15        | ±15        | ±15        | kV      |
-| Differential Driver Output (No Load)                           | V OD1    |                                                 |                                                 | 8          | 8          | 8          | V       |
-| Differential Driver Output                                     | V OD2    | R = 50 Ω (RS-422)                               | R = 50 Ω (RS-422)                               | 2 1.5      | 2 1.5      | 2 1.5      | V       |
-|                                                                | ∆ V OD   | R = 27 Ω (RS-485), Figure 3                     | R = 27 Ω (RS-485), Figure 3                     | 5.0        | 5.0        | 5.0        |         |
-| Change in Magnitude of Driver Output Voltage for Complementary |          | R = 27 Ω or 50 Ω , Figure 3                     | Differential                                    | 0.3        | 0.3        | 0.3        | V       |
-| Output States                                                  |          | R = 27 Ω or 50 Ω , Figure 3                     | Common mode                                     | 0.3        | 0.3        | 0.3        | V       |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Switch Frequency | f SWL | FS = 0 | FS = 0 | 60 | 60 | 60 | kHz |
+|  | f SWH | FS = V CC or open | FS = V CC or open | 900 | 900 | 900 | kHz |
+| Operating Supply Current | I CC | R L = ∞ MAX3480EA, | R L = ∞ MAX3480EA, |  | 130 | 250 | mA |
+| Operating Supply Current | I CC | DE´ = V CC or open R L = 54 Ω | DE´ = V CC or open R L = 54 Ω | 220 | 220 | 220 | mA |
+| Operating Supply Current | I CC | R L = ∞ MAX3480EB, | R L = ∞ MAX3480EB, |  | 80 | 200 | mA |
+| Operating Supply Current | I CC | DE´ = V CC or open R L = 54 Ω | DE´ = V CC or open R L = 54 Ω | 180 | 180 | 180 | mA |
+| Shutdown Supply Current (Note 3) | I SHDN | SD = V CC3 | SD = V CC3 | 0.2 | 0.2 | 0.2 | µA |
+| FS Input Threshold | V FSH | High | High | 2.4 | 2.4 | 2.4 | V |
+| FS Input Threshold | V FSL | Low | Low | 0.8 | 0.8 | 0.8 | V |
+| FS Input Pullup Current | I FSL | FS low | FS low | 50 | 50 | 50 | µA |
+| FS Input Leakage Current | I FSM | FS high | FS high | 10 | 10 | 10 | pA |
+| Input High Voltage | V IH | DE´, DI´, Figure 1 | DE´, DI´, Figure 1 | V CC - 0.4 | V CC - 0.4 | V CC - 0.4 | V |
+| Input Low Voltage | V IL | DE´, DI´, Figure 1 | DE´, DI´, Figure 1 | 0.4 | 0.4 | 0.4 | V |
+| Isolation Voltage | V ISO | T A = +25°C, 1min (Note 4) | T A = +25°C, 1min (Note 4) | 1260 | 1260 | 1260 | V RMS |
+| Shutdown Input Threshold | V SDH | High | High | 2.4 1 | 2.4 1 | 2.4 1 | V |
+|  | V SDL | Low | Low | 1 0.8 | 1 0.8 | 1 0.8 |  |
+| Isolation Resistance | R ISO | T A = +25°C, V ISO = ±50VDC | T A = +25°C, V ISO = ±50VDC | 100 10,000 | 100 10,000 | 100 10,000 | M Ω |
+| Isolation Capacitance | CISO | f = 1MHz | f = 1MHz | 10 | 10 | 10 | pF |
+| ESD Protection | ESD | A, B, Y, and Z pins, tested at Human Body Model | A, B, Y, and Z pins, tested at Human Body Model | ±15 | ±15 | ±15 | kV |
+| Differential Driver Output (No Load) | V OD1 |  |  | 8 | 8 | 8 | V |
+| Differential Driver Output | V OD2 | R = 50 Ω (RS-422) | R = 50 Ω (RS-422) | 2 1.5 | 2 1.5 | 2 1.5 | V |
+|  | ∆ V OD | R = 27 Ω (RS-485), Figure 3 | R = 27 Ω (RS-485), Figure 3 | 5.0 | 5.0 | 5.0 |  |
+| Change in Magnitude of Driver Output Voltage for Complementary |  | R = 27 Ω or 50 Ω , Figure 3 | Differential | 0.3 | 0.3 | 0.3 | V |
+| Output States |  | R = 27 Ω or 50 Ω , Figure 3 | Common mode | 0.3 | 0.3 | 0.3 | V |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -115,38 +115,38 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = VCC1 = VCC2 = VCC4 = VCC5 = +3.0V to +3.6V, FS = 0, TA = TMIN to TMAX, unless otherwise noted. Typical values are at VCC = +3.3V and TA = +25°C.) (Notes 1, 2)
 
-| PARAMETER                       | SYMBOL    | CONDITIONS                  | CONDITIONS                  | CONDITIONS                  |   MIN |   TYP |   MAX | UNITS   |
-|---------------------------------|-----------|-----------------------------|-----------------------------|-----------------------------|-------|-------|-------|---------|
-| Driver Common-Mode Output       | V OC      | R = 27 Ω or 50 Ω , Figure 4 | R = 27 Ω or 50 Ω , Figure 4 | R = 27 Ω or 50 Ω , Figure 4 |       |       |     4 | V       |
-| Input Current (A, B)            | ISO I IN  | DE´ = 0, V CC = 0 or +3.6V  | MAX3480EA                   | V IN = +12V                 |       |       |  0.25 | mA      |
-| Input Current (A, B)            | ISO I IN  | DE´ = 0, V CC = 0 or +3.6V  | MAX3480EA                   | V IN = -7V                  |       |       |  -0.2 | mA      |
-| Input Current (A, B)            | ISO I IN  | DE´ = 0, V CC = 0 or +3.6V  | MAX3480EB                   | V IN = +12V                 |       |       |  0.25 | mA      |
-| Input Current (A, B)            | ISO I IN  | DE´ = 0, V CC = 0 or +3.6V  | MAX3480EB                   | V IN = -7V                  |       |       |  -0.2 | mA      |
-| Receiver Input Resistance       | R IN      | -7V ≤ V CM ≤ 12V            | -7V ≤ V CM ≤ 12V            | -7V ≤ V CM ≤ 12V            |    48 |       |       | k Ω     |
-| Receiver Differential Threshold | V TH      | -7V ≤ V CM ≤ 12V            | -7V ≤ V CM ≤ 12V            | -7V ≤ V CM ≤ 12V            |  -0.2 |       |  +0.2 | V       |
-| Receiver Input Hysteresis       | ∆ V TH    | V CM = 0                    | V CM = 0                    | V CM = 0                    |    70 |    70 |       | mV      |
-| Receiver Output Low Voltage     | V OL      | DI´ = V CC                  | DI´ = V CC                  | DI´ = V CC                  |       |       |   0.4 | V       |
-| Receiver Output High Current    | I OH      | V OUT = +3.6V, DI´ = 0      | V OUT = +3.6V, DI´ = 0      | V OUT = +3.6V, DI´ = 0      |       |       |   250 | µA      |
-| Driver Short-Circuit Current    | ISO I OSD | -7V ≤ V O ≤ 12V (Note 5)    | -7V ≤ V O ≤ 12V (Note 5)    | -7V ≤ V O ≤ 12V (Note 5)    |   100 |   100 |       | mA      |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - | - |
+| Driver Common-Mode Output | V OC | R = 27 Ω or 50 Ω , Figure 4 | R = 27 Ω or 50 Ω , Figure 4 | R = 27 Ω or 50 Ω , Figure 4 |  |  | 4 | V |
+| Input Current (A, B) | ISO I IN | DE´ = 0, V CC = 0 or +3.6V | MAX3480EA | V IN = +12V |  |  | 0.25 | mA |
+| Input Current (A, B) | ISO I IN | DE´ = 0, V CC = 0 or +3.6V | MAX3480EA | V IN = -7V |  |  | -0.2 | mA |
+| Input Current (A, B) | ISO I IN | DE´ = 0, V CC = 0 or +3.6V | MAX3480EB | V IN = +12V |  |  | 0.25 | mA |
+| Input Current (A, B) | ISO I IN | DE´ = 0, V CC = 0 or +3.6V | MAX3480EB | V IN = -7V |  |  | -0.2 | mA |
+| Receiver Input Resistance | R IN | -7V ≤ V CM ≤ 12V | -7V ≤ V CM ≤ 12V | -7V ≤ V CM ≤ 12V | 48 |  |  | k Ω |
+| Receiver Differential Threshold | V TH | -7V ≤ V CM ≤ 12V | -7V ≤ V CM ≤ 12V | -7V ≤ V CM ≤ 12V | -0.2 |  | +0.2 | V |
+| Receiver Input Hysteresis | ∆ V TH | V CM = 0 | V CM = 0 | V CM = 0 | 70 | 70 |  | mV |
+| Receiver Output Low Voltage | V OL | DI´ = V CC | DI´ = V CC | DI´ = V CC |  |  | 0.4 | V |
+| Receiver Output High Current | I OH | V OUT = +3.6V, DI´ = 0 | V OUT = +3.6V, DI´ = 0 | V OUT = +3.6V, DI´ = 0 |  |  | 250 | µA |
+| Driver Short-Circuit Current | ISO I OSD | -7V ≤ V O ≤ 12V (Note 5) | -7V ≤ V O ≤ 12V (Note 5) | -7V ≤ V O ≤ 12V (Note 5) | 100 | 100 |  | mA |
 
 ## SWITCHING CHARACTERISTICS-MAX3480EA
 
 (VCC = VCC1 = VCC2 = VCC4 = VCC5 = +3.0V to +3.6V, FS = 0, TA = TMIN to TMAX, unless otherwise noted. Typical values are at VCC = +3.3V and TA = +25°C.)
 
-| PARAMETER                                    | SYMBOL    | CONDITIONS                                               |   MIN |   TYP |   MAX | UNITS   |
-|----------------------------------------------|-----------|----------------------------------------------------------|-------|-------|-------|---------|
-| Driver Input to Output Propagation Delay     | t PLH     | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF          |       |   100 |   275 | ns      |
-| Driver Input to Output Propagation Delay     | t PHL     | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF          |       |   100 |   275 | ns      |
-| Driver Output Skew                           | t SKEW    | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF (Note 5) |       |    25 |   100 | ns      |
-| Driver Rise or Fall Time                     | t R , t F | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF          |       |    15 |    50 | ns      |
-| Driver Enable to Output High                 | t ZH      | Figures 5, 7; CL = 100pF, S2 closed                      |       |   0.5 |   1.8 | µs      |
-| Driver Enable to Output Low                  | t ZL      | Figures 5, 7; CL = 100pF, S1 closed                      |       |   0.5 |   1.8 | µs      |
-| Driver Disable Time from High                | t HZ      | Figures 5, 7; CL = 15pF, S2 closed                       |       |   0.6 |   1.8 | µs      |
-| Driver Disable Time from Low                 | t LZ      | Figures 5, 7; CL = 15pF, S1 closed                       |       |   0.6 |   1.8 | µs      |
-| Receiver Input to Output Propagation Delay   | t PLH     | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF          |       |   100 |   225 | ns      |
-| Receiver Input to Output Propagation Delay   | t PHL     | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF          |       |   120 |   225 | ns      |
-|  t PLH - t PHL  Differential Receiver Skew | t SKD     | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF          |       |    20 |   100 | ns      |
-| Maximum Data Rate                            | f MAX     | t SKEW, t SKD ≤ 25% of data period                       |   2.5 |       |       | Mbps    |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Driver Input to Output Propagation Delay | t PLH | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 100 | 275 | ns |
+| Driver Input to Output Propagation Delay | t PHL | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 100 | 275 | ns |
+| Driver Output Skew | t SKEW | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF (Note 5) |  | 25 | 100 | ns |
+| Driver Rise or Fall Time | t R , t F | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 15 | 50 | ns |
+| Driver Enable to Output High | t ZH | Figures 5, 7; CL = 100pF, S2 closed |  | 0.5 | 1.8 | µs |
+| Driver Enable to Output Low | t ZL | Figures 5, 7; CL = 100pF, S1 closed |  | 0.5 | 1.8 | µs |
+| Driver Disable Time from High | t HZ | Figures 5, 7; CL = 15pF, S2 closed |  | 0.6 | 1.8 | µs |
+| Driver Disable Time from Low | t LZ | Figures 5, 7; CL = 15pF, S1 closed |  | 0.6 | 1.8 | µs |
+| Receiver Input to Output Propagation Delay | t PLH | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 100 | 225 | ns |
+| Receiver Input to Output Propagation Delay | t PHL | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 120 | 225 | ns |
+|  t PLH - t PHL  Differential Receiver Skew | t SKD | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 20 | 100 | ns |
+| Maximum Data Rate | f MAX | t SKEW, t SKD ≤ 25% of data period | 2.5 |  |  | Mbps |
 
 <!-- image -->
 
@@ -158,20 +158,20 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = VCC1 = VCC2 = VCC4 = VCC5 = +3.0V to +3.6V, FS = 0, TA = TMIN to TMAX, unless otherwise noted. Typical values are at VCC = +3.3V and TA = +25°C.)
 
-| PARAMETER                                    | SYMBOL    | CONDITIONS                                      |   MIN |   TYP |   MAX | UNITS   |
-|----------------------------------------------|-----------|-------------------------------------------------|-------|-------|-------|---------|
-| Driver Input to Output Propagation Delay     | t PLH     | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF |       |   1.5 |   3.0 | µs      |
-| Driver Input to Output Propagation Delay     | t PHL     | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF |       |   1.2 |   3.0 | µs      |
-| Driver Output Skew                           | t SKEW    | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF |       |   300 |  1200 | ns      |
-| Driver Rise or Fall Time                     | t R , t F | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF |       |   1.0 |   2.0 | µs      |
-| Driver Enable to Output High                 | t ZH      | Figures 5, 7; CL = 100pF, S2 closed             |       |   1.2 |   4.5 | µs      |
-| Driver Enable to Output Low                  | t ZL      | Figures 5, 7; CL = 100pF, S1 closed             |       |   1.0 |   4.5 | µs      |
-| Driver Disable Time from Low                 | t LZ      | Figures 5, 7; CL = 15pF, S1 closed              |       |   1.5 |   4.5 | µs      |
-| Driver Disable Time from High                | t HZ      | Figures 5, 7; CL = 15pF, S2 closed              |       |   2.0 |   4.5 | µs      |
-| Receiver Input to Output Propagation Delay   | t PLH     | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF |       |   0.6 |   3.0 | µs      |
-| Receiver Input to Output Propagation Delay   | t PHL     | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF |       |   1.4 |   3.0 | µs      |
-|  t PLH - t PHL  Differential Receiver Skew | t SKD     | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF |       |   750 |  1500 | ns      |
-| Maximum Data Rate                            | f MAX     | t SKEW , t SKD ≤ 25% of data period             |   160 |       |       | kbps    |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Driver Input to Output Propagation Delay | t PLH | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 1.5 | 3.0 | µs |
+| Driver Input to Output Propagation Delay | t PHL | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 1.2 | 3.0 | µs |
+| Driver Output Skew | t SKEW | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 300 | 1200 | ns |
+| Driver Rise or Fall Time | t R , t F | Figures 4, 6; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 1.0 | 2.0 | µs |
+| Driver Enable to Output High | t ZH | Figures 5, 7; CL = 100pF, S2 closed |  | 1.2 | 4.5 | µs |
+| Driver Enable to Output Low | t ZL | Figures 5, 7; CL = 100pF, S1 closed |  | 1.0 | 4.5 | µs |
+| Driver Disable Time from Low | t LZ | Figures 5, 7; CL = 15pF, S1 closed |  | 1.5 | 4.5 | µs |
+| Driver Disable Time from High | t HZ | Figures 5, 7; CL = 15pF, S2 closed |  | 2.0 | 4.5 | µs |
+| Receiver Input to Output Propagation Delay | t PLH | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 0.6 | 3.0 | µs |
+| Receiver Input to Output Propagation Delay | t PHL | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 1.4 | 3.0 | µs |
+|  t PLH - t PHL  Differential Receiver Skew | t SKD | Figures 4, 8; R DIFF = 54 Ω , CL1 = CL2 = 100pF |  | 750 | 1500 | ns |
+| Maximum Data Rate | f MAX | t SKEW , t SKD ≤ 25% of data period | 160 |  |  | kbps |
 
 Note 1: All currents into device pins are positive; all currents out of device pins are negative. All voltages are referenced to logic-side ground (GND1, GND2), unless otherwise specified.
 
@@ -207,21 +207,21 @@ Note 5: Applies to peak current. See the Typical Operating Characteristics and t
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-| PIN                          | NAME                         | FUNCTION                                                                                                                                                                                                                                                                                                                                                     |
-|------------------------------|------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PINS ON THE NONISOLATED SIDE | PINS ON THE NONISOLATED SIDE | PINS ON THE NONISOLATED SIDE                                                                                                                                                                                                                                                                                                                                 |
-| 1                            | V CC1                        | Logic-Side (Nonisolated Side) +3.3V Supply Voltage Input. Connect to pins 2, 10, and 14.                                                                                                                                                                                                                                                                     |
-| 2                            | V CC2                        | Logic-Side (Nonisolated Side) +3.3V Supply Voltage Input. Connect to pins 1, 10, and 14.                                                                                                                                                                                                                                                                     |
-| 3, 4                         | D1, D2                       | Boost-Voltage Generator Outputs. See Figures 1 and 2.                                                                                                                                                                                                                                                                                                        |
-| 5, 12                        | GND1, GND2                   | Logic-Side Ground Inputs. Must be connected; not internally connected.                                                                                                                                                                                                                                                                                       |
-| 6                            | FS                           | Frequency Switch Input. If V FS = V CC , switch frequency is high; if FS = 0, switch frequency is low (normal connection).                                                                                                                                                                                                                                   |
-| 7                            | SD                           | Power-Supply Shutdown Input. Must be connected to logic ground.                                                                                                                                                                                                                                                                                              |
-| 8                            | V CC3                        | Boosted V+ Voltage Input. Must be connected as shown in Figures 1 and 2.                                                                                                                                                                                                                                                                                     |
-| 9                            | DI                           | Driver Input. With DE´ high, a low on DI´ forces output A low and output B high. Similarly, a high on DI´ forces output A high and output B low. Drives internal LED cathode through R1 (Table 1).                                                                                                                                                           |
-| 10                           | V CC4                        | Logic-Side (Nonisolated Side) +3.3V Supply Voltage Input. Connect to pins 1, 2, and 14.                                                                                                                                                                                                                                                                      |
-| 11                           | DE                           | Driver-Enable Input. The driver outputs, A and B, are enabled by bringing DE´ high. The driver outputs are high impedance when DE´ is low. If the driver outputs are enabled, the device functions as a line driver. While the driver outputs are high impedance, the device functions as a line receiver. Drives internal LED cathode through R2 (Table 1). |
-| 13                           | RO                           | Receiver Output. If A > B by 200mV, RO is low; if A < B by 200mV, RO is high. Open collector; must have pullup (R3) to V CC (Table 1).                                                                                                                                                                                                                       |
-| 14                           | V CC5                        | Logic-Side (Nonisolated Side) +3.3V Supply Voltage Input. Connect to pins 1, 2, and 10.                                                                                                                                                                                                                                                                      |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| PINS ON THE NONISOLATED SIDE | PINS ON THE NONISOLATED SIDE | PINS ON THE NONISOLATED SIDE |
+| 1 | V CC1 | Logic-Side (Nonisolated Side) +3.3V Supply Voltage Input. Connect to pins 2, 10, and 14. |
+| 2 | V CC2 | Logic-Side (Nonisolated Side) +3.3V Supply Voltage Input. Connect to pins 1, 10, and 14. |
+| 3, 4 | D1, D2 | Boost-Voltage Generator Outputs. See Figures 1 and 2. |
+| 5, 12 | GND1, GND2 | Logic-Side Ground Inputs. Must be connected; not internally connected. |
+| 6 | FS | Frequency Switch Input. If V FS = V CC , switch frequency is high; if FS = 0, switch frequency is low (normal connection). |
+| 7 | SD | Power-Supply Shutdown Input. Must be connected to logic ground. |
+| 8 | V CC3 | Boosted V+ Voltage Input. Must be connected as shown in Figures 1 and 2. |
+| 9 | DI | Driver Input. With DE´ high, a low on DI´ forces output A low and output B high. Similarly, a high on DI´ forces output A high and output B low. Drives internal LED cathode through R1 (Table 1). |
+| 10 | V CC4 | Logic-Side (Nonisolated Side) +3.3V Supply Voltage Input. Connect to pins 1, 2, and 14. |
+| 11 | DE | Driver-Enable Input. The driver outputs, A and B, are enabled by bringing DE´ high. The driver outputs are high impedance when DE´ is low. If the driver outputs are enabled, the device functions as a line driver. While the driver outputs are high impedance, the device functions as a line receiver. Drives internal LED cathode through R2 (Table 1). |
+| 13 | RO | Receiver Output. If A > B by 200mV, RO is low; if A < B by 200mV, RO is high. Open collector; must have pullup (R3) to V CC (Table 1). |
+| 14 | V CC5 | Logic-Side (Nonisolated Side) +3.3V Supply Voltage Input. Connect to pins 1, 2, and 10. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -229,22 +229,22 @@ Note 5: Applies to peak current. See the Typical Operating Characteristics and t
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description (continued)
 
-| PIN                                     | NAME                                    | FUNCTION                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|-----------------------------------------|-----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PINS ON THE ISOLATED RS-485/RS-422 SIDE | PINS ON THE ISOLATED RS-485/RS-422 SIDE | PINS ON THE ISOLATED RS-485/RS-422 SIDE                                                                                                                                                                                                                                                                                                                                                                                                                     |
-| 15                                      | ISO RO LED                              | Isolated Receiver-Output LED Anode (Input). If A > B by 200mV, ISO RO LED is high; if A < B by 200mV, ISO RO LED is low.                                                                                                                                                                                                                                                                                                                                    |
-| 16                                      | ISO COM2                                | Isolated-Supply Common Input. Connect to ISO COM1.                                                                                                                                                                                                                                                                                                                                                                                                          |
-| 17                                      | ISO DE DRV                              | Isolated Driver-Enable Drive Input. The driver outputs, A and B, are enabled by bringing DE´ high. The driver outputs are high impedance when DE´ is low. If the driver outputs are enabled, the device functions as a line driver. While the driver outputs are high impedance, the device functions as a line receiver. Open collector output; must have pullup (R4 in Figure 1) to ISO VCC and be connected to ISO DE IN for normal operation (Table 1). |
-| 18                                      | ISO V CC2                               | Isolated-Supply Positive Input Voltage. Connect to ISO V CC1 .                                                                                                                                                                                                                                                                                                                                                                                              |
-| 19                                      | ISO DI DRV                              | Isolated Driver-Input Drive. With DE´ high, a low on DI´ forces output A low and output B high. Similarly, a high on DI´ forces output A high and output B low. Open-collector output; must have pullup (R5 in Figure 1) to ISO VCC and be connected to ISO DI IN for normal operation (Table 1).                                                                                                                                                           |
-| 20                                      | ISO COM1                                | Isolated-Supply Common Output. Connect to ISO COM2. If RS-485 wires have a shield, connect ISO COM1 to shield through 100 Ω resistor.                                                                                                                                                                                                                                                                                                                       |
-| 21                                      | ISO DE IN                               | Isolated Driver-Enable Input. Connect to ISO DE DRV for normal operation.                                                                                                                                                                                                                                                                                                                                                                                   |
-| 22                                      | ISO DI IN                               | Isolated Driver Input. Connect to ISO DI DRV for normal operation.                                                                                                                                                                                                                                                                                                                                                                                          |
-| 23                                      | A                                       | Noninverting Driver Output and Noninverting Receiver Input                                                                                                                                                                                                                                                                                                                                                                                                  |
-| 24                                      | ISO RO DRV                              | Isolated Receiver-Output Drive. Connect to ISO RO LED through R6 (Table 1 and Figure 1).                                                                                                                                                                                                                                                                                                                                                                    |
-| 25                                      | B                                       | Inverting Driver Output and Inverting Receiver Input                                                                                                                                                                                                                                                                                                                                                                                                        |
-| 26                                      | ISO V CC1                               | Isolated Supply Positive Output Voltage. Connect to ISO V CC2 .                                                                                                                                                                                                                                                                                                                                                                                             |
-| 27, 28                                  | AC2, AC1                                | Internal Connections. Leave these pins unconnected.                                                                                                                                                                                                                                                                                                                                                                                                         |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| PINS ON THE ISOLATED RS-485/RS-422 SIDE | PINS ON THE ISOLATED RS-485/RS-422 SIDE | PINS ON THE ISOLATED RS-485/RS-422 SIDE |
+| 15 | ISO RO LED | Isolated Receiver-Output LED Anode (Input). If A > B by 200mV, ISO RO LED is high; if A < B by 200mV, ISO RO LED is low. |
+| 16 | ISO COM2 | Isolated-Supply Common Input. Connect to ISO COM1. |
+| 17 | ISO DE DRV | Isolated Driver-Enable Drive Input. The driver outputs, A and B, are enabled by bringing DE´ high. The driver outputs are high impedance when DE´ is low. If the driver outputs are enabled, the device functions as a line driver. While the driver outputs are high impedance, the device functions as a line receiver. Open collector output; must have pullup (R4 in Figure 1) to ISO VCC and be connected to ISO DE IN for normal operation (Table 1). |
+| 18 | ISO V CC2 | Isolated-Supply Positive Input Voltage. Connect to ISO V CC1 . |
+| 19 | ISO DI DRV | Isolated Driver-Input Drive. With DE´ high, a low on DI´ forces output A low and output B high. Similarly, a high on DI´ forces output A high and output B low. Open-collector output; must have pullup (R5 in Figure 1) to ISO VCC and be connected to ISO DI IN for normal operation (Table 1). |
+| 20 | ISO COM1 | Isolated-Supply Common Output. Connect to ISO COM2. If RS-485 wires have a shield, connect ISO COM1 to shield through 100 Ω resistor. |
+| 21 | ISO DE IN | Isolated Driver-Enable Input. Connect to ISO DE DRV for normal operation. |
+| 22 | ISO DI IN | Isolated Driver Input. Connect to ISO DI DRV for normal operation. |
+| 23 | A | Noninverting Driver Output and Noninverting Receiver Input |
+| 24 | ISO RO DRV | Isolated Receiver-Output Drive. Connect to ISO RO LED through R6 (Table 1 and Figure 1). |
+| 25 | B | Inverting Driver Output and Inverting Receiver Input |
+| 26 | ISO V CC1 | Isolated Supply Positive Output Voltage. Connect to ISO V CC2 . |
+| 27, 28 | AC2, AC1 | Internal Connections. Leave these pins unconnected. |
 
 Note: For DE ´ and DI ´ pin descriptions, see Detailed Block Diagram .
 
@@ -264,10 +264,10 @@ Figure 1. Block Diagram
 
 ## Table 1. Pullup and LED Drive Resistors
 
-| PART      |   R1 ( Ω ) |   R2 ( Ω ) |   R3 ( Ω ) |   R4 ( Ω ) |   R5 ( Ω ) |   R6 ( Ω ) | R7 ( Ω )   |
-|-----------|------------|------------|------------|------------|------------|------------|------------|
-| MAX3480EA |        100 |        100 |        680 |       3600 |       1000 |        200 | Open       |
-| MAX3480EB |        100 |        100 |       2000 |       3600 |       3600 |        200 | 430        |
+| PART | R1 ( Ω ) | R2 ( Ω ) | R3 ( Ω ) | R4 ( Ω ) | R5 ( Ω ) | R6 ( Ω ) | R7 ( Ω ) |
+| - | - | - | - | - | - | - | - |
+| MAX3480EA | 100 | 100 | 680 | 3600 | 1000 | 200 | Open |
+| MAX3480EB | 100 | 100 | 2000 | 3600 | 3600 | 200 | 430 |
 
 <!-- image -->
 
@@ -353,21 +353,21 @@ The MAX3480EA/MAX3480EB provide extra protection against ESD. The MAX3480EA/MAX3
 
 X = Don't care.
 
-| INPUTS   | INPUTS   | OUTPUTS        | OUTPUTS        |
-|----------|----------|----------------|----------------|
-| DE ´     | DI ´     | B              | A              |
-| 1        | 1        | 0              | 1              |
-| 1        | 0        | 1              | 0              |
-| 0        | X        | High Impedance | High Impedance |
+| INPUTS | INPUTS | OUTPUTS | OUTPUTS |
+| - | - | - | - |
+| DE ´ | DI ´ | B | A |
+| 1 | 1 | 0 | 1 |
+| 1 | 0 | 1 | 0 |
+| 0 | X | High Impedance | High Impedance |
 
 ## Table 3. Receiving
 
-| INPUTS   | INPUTS      | OUTPUT    |
-|----------|-------------|-----------|
-| DE ´     | A-B         | - R - O - |
-| 0        | ≥ +0.2V     | 0         |
-| 0        | ≤ -0.2V     | 1         |
-| 0        | Inputs open | 0         |
+| INPUTS | INPUTS | OUTPUT |
+| - | - | - |
+| DE ´ | A-B | - R - O - |
+| 0 | ≥ +0.2V | 0 |
+| 0 | ≤ -0.2V | 1 |
+| 0 | Inputs open | 0 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -423,14 +423,14 @@ These products contain transformers, optocouplers, and capacitors, in addition t
 
 Table 4. Maxim's ±15kV ESD-Protected Isolated RS-485 Product Family
 
-| PART      | NO. OF Tx/Rx   |   GUARANTEED DATA RATE (Mbps) | FULL/HALF DUPLEX   | SLEW-RATE LIMITED   |   NO. OF Tx/Rx ONBUS |   SUPPLY VOLTAGE (V) |
-|-----------|----------------|-------------------------------|--------------------|---------------------|----------------------|----------------------|
-| MAX1480EA | 1/1            |                          2.50 | Half               | No                  |                  128 |                  5.0 |
-| MAX1480EC | 1/1            |                          0.25 | Half               | Yes                 |                  128 |                  5.0 |
-| MAX1490EA | 1/1            |                          2.50 | Full               | No                  |                   32 |                  5.0 |
-| MAX1490EB | 1/1            |                          0.25 | Full               | Yes                 |                   32 |                  5.0 |
-| MAX3480EA | 1/1            |                          2.50 | Half               | No                  |                  128 |                  3.3 |
-| MAX3480EB | 1/1            |                          0.25 | Half               | Yes                 |                  128 |                  3.3 |
+| PART | NO. OF Tx/Rx | GUARANTEED DATA RATE (Mbps) | FULL/HALF DUPLEX | SLEW-RATE LIMITED | NO. OF Tx/Rx ONBUS | SUPPLY VOLTAGE (V) |
+| - | - | - | - | - | - | - |
+| MAX1480EA | 1/1 | 2.50 | Half | No | 128 | 5.0 |
+| MAX1480EC | 1/1 | 0.25 | Half | Yes | 128 | 5.0 |
+| MAX1490EA | 1/1 | 2.50 | Full | No | 32 | 5.0 |
+| MAX1490EB | 1/1 | 0.25 | Full | Yes | 32 | 5.0 |
+| MAX3480EA | 1/1 | 2.50 | Half | No | 128 | 3.3 |
+| MAX3480EB | 1/1 | 0.25 | Half | Yes | 128 | 3.3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

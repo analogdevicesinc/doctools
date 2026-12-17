@@ -37,27 +37,27 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Features
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                              |
-|----------------------------------|-------|--------------------------------------------------------------------------|
-| C1-C8, C114, C123                |    10 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K    |
-| C9, C10, C101, C103-C110, C121   |    12 | 0.1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K  |
-| C11, C12, C102, C113, C115, C122 |     6 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M   |
-| C13-C17                          |     5 | 0.22 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J224K |
-| C18-C25, C117                    |     0 | Not installed, capacitors (0402)                                         |
-| C111, C112                       |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J       |
-| C116                             |     1 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J225M   |
-| C118, C119                       |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H220J       |
-| C120                             |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H332K     |
-| C125, C126                       |     2 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C103K  |
-| D101                             |     1 | Green LED (0603)                                                         |
-| FB101                            |     0 | Not installed, ferrite bead-short (PC trace) (0603)                      |
-| HPGND, OUT-                      |     2 | Black multipurpose test points, 63 mil drill size                        |
-| HPJK                             |     1 | 3.5mm, 3-position stereo SMT phone jack (non switch)                     |
-| JINA1, JINB1                     |     2 | Right-angle, PC-mount, white RCA jacks                                   |
-| JINA2, JINB2                     |     2 | Right-angle, PC-mount, red RCA jacks                                     |
-| JU1, JU2, JU3                    |     3 | 2-pin headers                                                            |
-| JU4                              |     1 | 3-pin header                                                             |
-| L1, L2                           |     0 | Not installed, inductors                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8, C114, C123 | 10 | 1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K |
+| C9, C10, C101, C103-C110, C121 | 12 | 0.1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K |
+| C11, C12, C102, C113, C115, C122 | 6 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C13-C17 | 5 | 0.22 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J224K |
+| C18-C25, C117 | 0 | Not installed, capacitors (0402) |
+| C111, C112 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H100J |
+| C116 | 1 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J225M |
+| C118, C119 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H220J |
+| C120 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0402) Murata GRM155R71H332K |
+| C125, C126 | 2 | 0.01 F F Q 10%, 16V X7R ceramic capacitors (0402) Murata GRM155R71C103K |
+| D101 | 1 | Green LED (0603) |
+| FB101 | 0 | Not installed, ferrite bead-short (PC trace) (0603) |
+| HPGND, OUT- | 2 | Black multipurpose test points, 63 mil drill size |
+| HPJK | 1 | 3.5mm, 3-position stereo SMT phone jack (non switch) |
+| JINA1, JINB1 | 2 | Right-angle, PC-mount, white RCA jacks |
+| JINA2, JINB2 | 2 | Right-angle, PC-mount, red RCA jacks |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| JU4 | 1 | 3-pin header |
+| L1, L2 | 0 | Not installed, inductors |
 
 <!-- image -->
 
@@ -67,31 +67,31 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                     |
-|------------------|-------|-----------------------------------------------------------------|
-| OUT+, TPHPR      |     2 | Red multipurpose test points, 63-mill drill size                |
-| P101             |     1 | -20V, -2.4A p-channel MOSFET (3 SuperSOT) Fairchild FDN304PZ_NL |
-| R1-R10, R101     |    11 | 0 I Q 5% resistors (0402)                                       |
-| R11, R12         |     2 | 22 I Q 5% resistors (0402)                                      |
-| R13, R14, R105   |     3 | 1.5k I Q 5% resistors (0402)                                    |
-| R102             |     1 | 220 I Q 5% resistor (0402)                                      |
-| R103, R104, R109 |     0 | Not installed, resistors (0402)                                 |
-| R106, R107       |     2 | 27 I Q 5% resistors (0402)                                      |
-| R108             |     1 | 1k I Q 5% resistor (0402)                                       |
-| TPHPL            |     1 | White multipurpose test point, 63-mill drill size               |
-| U1               |     1 | Audio subsystem with I 2 C (20 WLP) Maxim MAX97003EWP+          |
-| U101             |     1 | 32-bit microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+          |
-| U102             |     0 | Not installed, EEPROM (8 SO)                                    |
-| U103             |     1 | UART-to-USB converter (32 TQFP)                                 |
-| U104             |     1 | 3.3V, 120mA regulator (5 SC70) Maxim MAX8511EXK33+T             |
-| U105             |     1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8510EXK25+T             |
-| U106             |     1 | 1.8V, 300mA regulator (5 SOT23) Maxim MAX8887EZK18+T            |
-| USB              |     1 | USB mini-B receptacle                                           |
-| Y101             |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0              |
-| Y102             |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0               |
-| -                |     1 | USB high-speed A-to-mini-B cable                                |
-| -                |     4 | Shunts                                                          |
-| -                |     1 | PCB: MAX97003 EVALUATION KIT                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| OUT+, TPHPR | 2 | Red multipurpose test points, 63-mill drill size |
+| P101 | 1 | -20V, -2.4A p-channel MOSFET (3 SuperSOT) Fairchild FDN304PZ_NL |
+| R1-R10, R101 | 11 | 0 I Q 5% resistors (0402) |
+| R11, R12 | 2 | 22 I Q 5% resistors (0402) |
+| R13, R14, R105 | 3 | 1.5k I Q 5% resistors (0402) |
+| R102 | 1 | 220 I Q 5% resistor (0402) |
+| R103, R104, R109 | 0 | Not installed, resistors (0402) |
+| R106, R107 | 2 | 27 I Q 5% resistors (0402) |
+| R108 | 1 | 1k I Q 5% resistor (0402) |
+| TPHPL | 1 | White multipurpose test point, 63-mill drill size |
+| U1 | 1 | Audio subsystem with I 2 C (20 WLP) Maxim MAX97003EWP+ |
+| U101 | 1 | 32-bit microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+ |
+| U102 | 0 | Not installed, EEPROM (8 SO) |
+| U103 | 1 | UART-to-USB converter (32 TQFP) |
+| U104 | 1 | 3.3V, 120mA regulator (5 SC70) Maxim MAX8511EXK33+T |
+| U105 | 1 | 2.5V, 120mA regulator (5 SC70) Maxim MAX8510EXK25+T |
+| U106 | 1 | 1.8V, 300mA regulator (5 SOT23) Maxim MAX8887EZK18+T |
+| USB | 1 | USB mini-B receptacle |
+| Y101 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y102 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 1 | USB high-speed A-to-mini-B cable |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX97003 EVALUATION KIT |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -101,10 +101,10 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX97003 when contacting these component suppliers.
@@ -247,16 +247,16 @@ The  MAX97003  EV  kit  evaluates  the  MAX97003  Class D audio amplifier and st
 
 Table 1. Default Shunt Positions (Ju1-Ju4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                 |
-|----------|------------------|---------------------------------------------------------------------------------------------|
-| JU1      | Closed*          | On-board I 2 C. Connects the on-board SCL signal to the SCL PCB pad.                        |
-| JU1      | Open             | User-supplied I 2 C. Open the jumper and apply the SCL signal to the SCL PCB pad.           |
-| JU2      | Closed*          | On-board I 2 C. Connects the on-board SDA signal to the SDA PCB pad.                        |
-| JU2      | Open             | User-supplied I 2 C. Open the jumper and apply the SDA signal to the SDA PCB pad.           |
-| JU3      | Closed*          | On-board VDD supply. Connects an on-board LDO, outputting 1.8V to the VDD PCB pad.          |
-| JU3      | Open             | External VDD supply. Externally supply VDD with 1.8V.                                       |
-| JU4      | 1-2*             | On-board I 2 C. Connects the on-board I 2 C pullup resistors to 3.3V.                       |
-| JU4      | 2-3              | User-supplied I 2 C. Connect the external I 2 C master's logic voltage to the VI2C PCB pad. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Closed* | On-board I 2 C. Connects the on-board SCL signal to the SCL PCB pad. |
+| JU1 | Open | User-supplied I 2 C. Open the jumper and apply the SCL signal to the SCL PCB pad. |
+| JU2 | Closed* | On-board I 2 C. Connects the on-board SDA signal to the SDA PCB pad. |
+| JU2 | Open | User-supplied I 2 C. Open the jumper and apply the SDA signal to the SDA PCB pad. |
+| JU3 | Closed* | On-board VDD supply. Connects an on-board LDO, outputting 1.8V to the VDD PCB pad. |
+| JU3 | Open | External VDD supply. Externally supply VDD with 1.8V. |
+| JU4 | 1-2* | On-board I 2 C. Connects the on-board I 2 C pullup resistors to 3.3V. |
+| JU4 | 2-3 | User-supplied I 2 C. Connect the external I 2 C master's logic voltage to the VI2C PCB pad. |
 
 <!-- image -->
 
@@ -342,8 +342,8 @@ Figure 12. MAX97003 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX97003EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -352,8 +352,8 @@ Figure 12. MAX97003 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

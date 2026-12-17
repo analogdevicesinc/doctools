@@ -152,43 +152,43 @@ Figure 4. MAX14914PMB PCB Layout-Bottom
 
 ## Bill of Materials
 
-| DESIGNATION   |   QTY | DESCRIPTION                                   |
-|---------------|-------|-----------------------------------------------|
-| C1            |     1 | 1µF ceramic capacitor (0805)                  |
-| C2            |     1 | 0.1µF ceramic capacitor (0402)                |
-| D1            |     1 | 36V diode/TVS                                 |
-| X1            |     1 | 12-pin (2x6) right-angle header, 2.54mm pitch |
-| X2            |     1 | Female DC power jack                          |
-| X3            |     1 | 2-pin terminal block                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ceramic capacitor (0805) |
+| C2 | 1 | 0.1µF ceramic capacitor (0402) |
+| D1 | 1 | 36V diode/TVS |
+| X1 | 1 | 12-pin (2x6) right-angle header, 2.54mm pitch |
+| X2 | 1 | Female DC power jack |
+| X3 | 1 | 2-pin terminal block |
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX14914PMB# | Peripheral Module |
 
 #Denotes RoHS compliant.
 
 Evaluates: MAX14914
 
-| DESIGNATION   |   QTY | DESCRIPTION                         |
-|---------------|-------|-------------------------------------|
-| R1-R3         |     3 | 2.7kΩ ±1% resistors (0201)          |
-| R4-R9         |     6 | 10kΩ ±1% resistors (0201)           |
-| R_CLIM        |     1 | 82.5kΩ ±1% resistor (1206)          |
-| LED1          |     1 | Red LED (0402)                      |
-| LED2          |     1 | Yellow LED (0402)                   |
-| LED3          |     1 | Green LED (0402)                    |
-| U1            |     1 | DIO IC (16 TQFN) Maxim MAX14914ATE+ |
-| -             |     1 | PCB: MAX41914PMB#                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1-R3 | 3 | 2.7kΩ ±1% resistors (0201) |
+| R4-R9 | 6 | 10kΩ ±1% resistors (0201) |
+| R_CLIM | 1 | 82.5kΩ ±1% resistor (1206) |
+| LED1 | 1 | Red LED (0402) |
+| LED2 | 1 | Yellow LED (0402) |
+| LED3 | 1 | Green LED (0402) |
+| U1 | 1 | DIO IC (16 TQFN) Maxim MAX14914ATE+ |
+| - | 1 | PCB: MAX41914PMB# |
 
 ## MAX14914 Peripheral Module
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/17            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

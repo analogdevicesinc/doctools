@@ -7,32 +7,32 @@ This document provides a list of test equipment required to evaluate the device,
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE                   |
-|------------|--------------|---------------------------|
-| Johnson    | 507-833-8822 | www.johnsoncomponents.com |
-| M/A-Com    | 800-366-2266 | www.macom.com             |
-| Murata     | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| M/A-Com | 800-366-2266 | www.macom.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX2041 when contacting these component suppliers.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                  |
-|--------------------------|-------|------------------------------------------------------------------------------|
-| C1                       |     1 | 4.0pF ±0.25pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H4R0C        |
-| C2, C6, C7, C8, C10, C12 |     6 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J            |
-| C3, C5, C9, C11          |     4 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K         |
-| C4                       |     1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J             |
-| J1- J4                   |     4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.0pF ±0.25pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H4R0C |
+| C2, C6, C7, C8, C10, C12 | 6 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C3, C5, C9, C11 | 4 | 0.01µF ±10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C4 | 1 | 10pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H100J |
+| J1- J4 | 4 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| R1            |     1 | 549 Ω ±1% resistor (0603) Any                                                 |
-| R2            |     1 | 47k Ω ±5% resistor (0603)                                                     |
-| T1            |     1 | 1:1 transformer (50:50) M/A-Com MABAES0029                                    |
-| TP1           |     1 | Large test point for 0.062in PC board (red) Mouser 151-107-RC or equivalent   |
-| TP2           |     1 | Large test point for 0.062in PC board (black) Mouser 151-103-RC or equivalent |
-| TP3           |     1 | Large test point for 0.062in PC board (white) Mouser 151-101-RC or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 549 Ω ±1% resistor (0603) Any |
+| R2 | 1 | 47k Ω ±5% resistor (0603) |
+| T1 | 1 | 1:1 transformer (50:50) M/A-Com MABAES0029 |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107-RC or equivalent |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103-RC or equivalent |
+| TP3 | 1 | Large test point for 0.062in PC board (white) Mouser 151-101-RC or equivalent |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -64,17 +64,17 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE      |
-|--------------|----------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX2041EVKIT | -40°C to +85°C | 20 Thin QFN-EP* |
 
 ## MAX2041 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                                                                               |
-|---------------|-------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| U1            |     1 | Mixer IC (5mm x 5mm 20-pin QFN EP) Maxim MAX2041ETP+ NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Mixer IC (5mm x 5mm 20-pin QFN EP) Maxim MAX2041ETP+ NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE A PROPER ELECTRICAL/THERMAL DESIGN. |
 
 ## Quick Start
 

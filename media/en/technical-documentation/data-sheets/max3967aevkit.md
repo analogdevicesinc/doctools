@@ -13,33 +13,33 @@ The  MAX3967A  evaluation  kit  (EV  kit)  is  an  assembled demonstration board
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                        |
-|-------------------------|-------|--------------------------------------------------------------------|
-| C1                      |     1 | 10 µ F ± 10% tantalum capacitor (B case)                           |
-| C2                      |     1 | 0.1 µ F ± 5% ceramic capacitor (0603)                              |
-| C4, C7, C8              |     3 | 0.01 µ F ± 5% ceramic capacitors (0603)                            |
-| C5, C6, C9, C11         |     4 | 0.22F ± 5% ceramic capacitors (0603)                               |
-| D1                      |     1 | LED, user supplied                                                 |
-| J1 - J4                 |     4 | SMA side mount connectors, tab contact                             |
-| JU1, JU2, JU9           |     3 | 3-pin headers, 0.1in centers                                       |
-| JU3, JU4, JU5, JU7, JU8 |     5 | 2-pin headers, 0.1in centers                                       |
-| L1                      |     1 | 1 µ H inductor 1008CS-102xjb                                       |
-| L2                      |     1 | Ferrite bead (0603) Murata BLM18PG300SN1                           |
-| Q1                      |     1 | Zetex FMMT591A PNP transistor (SOT-23)                             |
-| R1                      |     1 | 100k Ω variable resistor BOURNS 3296W-1-104 DIGI-KEY3296W-1-104-ND |
-| R2                      |     1 | 4.99 Ω ± 1% resistor (0603)                                        |
-| R3, R4                  |     2 | 453 Ω resistors (0603)                                             |
-| R5                      |     1 | 1.0k Ω ± 1% resistor (0603)                                        |
-| R6                      |     1 | 698 Ω ± 1% resistor (0603)                                         |
-| R7                      |     1 | 5k Ω variable resistor DIGI-KEY3296W-1-502-ND                      |
-| R8, R9                  |     2 | 82.5 Ω ± 1% resistors (0603)                                       |
-| R10, R12                |     2 | 121 Ω ± 1% resistors (0603)                                        |
-| R11                     |     1 | 49.9 Ω ± 1% resistor (0603)                                        |
-| R13                     |     1 | 20.0k Ω ± 1% resistor (0603)                                       |
-| TP1-3, TP7              |     4 | Test pointsDIGI-KEY 5000K-ND                                       |
-| U1                      |     1 | MAX3967AETG                                                        |
-| None                    |     8 | Shunts DIGIKEY 9000-ND                                             |
-| None                    |     1 | MAX3967A EV board, rev B                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10 µ F ± 10% tantalum capacitor (B case) |
+| C2 | 1 | 0.1 µ F ± 5% ceramic capacitor (0603) |
+| C4, C7, C8 | 3 | 0.01 µ F ± 5% ceramic capacitors (0603) |
+| C5, C6, C9, C11 | 4 | 0.22F ± 5% ceramic capacitors (0603) |
+| D1 | 1 | LED, user supplied |
+| J1 - J4 | 4 | SMA side mount connectors, tab contact |
+| JU1, JU2, JU9 | 3 | 3-pin headers, 0.1in centers |
+| JU3, JU4, JU5, JU7, JU8 | 5 | 2-pin headers, 0.1in centers |
+| L1 | 1 | 1 µ H inductor 1008CS-102xjb |
+| L2 | 1 | Ferrite bead (0603) Murata BLM18PG300SN1 |
+| Q1 | 1 | Zetex FMMT591A PNP transistor (SOT-23) |
+| R1 | 1 | 100k Ω variable resistor BOURNS 3296W-1-104 DIGI-KEY3296W-1-104-ND |
+| R2 | 1 | 4.99 Ω ± 1% resistor (0603) |
+| R3, R4 | 2 | 453 Ω resistors (0603) |
+| R5 | 1 | 1.0k Ω ± 1% resistor (0603) |
+| R6 | 1 | 698 Ω ± 1% resistor (0603) |
+| R7 | 1 | 5k Ω variable resistor DIGI-KEY3296W-1-502-ND |
+| R8, R9 | 2 | 82.5 Ω ± 1% resistors (0603) |
+| R10, R12 | 2 | 121 Ω ± 1% resistors (0603) |
+| R11 | 1 | 49.9 Ω ± 1% resistor (0603) |
+| R13 | 1 | 20.0k Ω ± 1% resistor (0603) |
+| TP1-3, TP7 | 4 | Test pointsDIGI-KEY 5000K-ND |
+| U1 | 1 | MAX3967AETG |
+| None | 8 | Shunts DIGIKEY 9000-ND |
+| None | 1 | MAX3967A EV board, rev B |
 
 - Fully Assembled and Tested
 - Single +3.3V Power Supply Operation
@@ -50,20 +50,20 @@ The  MAX3967A  evaluation  kit  (EV  kit)  is  an  assembled demonstration board
 
 ## Ordering Information
 
-| PART          | TEMP RANGE     | IC-PACKAGE   |
-|---------------|----------------|--------------|
-| MAX3967AEVKIT | -40°C to +85°C | 24 Thin QFN  |
+| PART | TEMP RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX3967AEVKIT | -40°C to +85°C | 24 Thin QFN |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Zetex      | 516-543-7100 | 516-864-7630 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Zetex | 516-543-7100 | 516-864-7630 |
 
 Note: Please indicate that you are using the MAX3967A when contacting these component suppliers.
 
@@ -111,19 +111,19 @@ For  optical  evaluation  of  the  MAX3967A,  configure  the evaluation kit as f
 
 ## Table 1. Adjustment and Control Descriptions (see Quick Start first)
 
-| COMPONENT   | NAME       | FUNCTION                                                                                                                                                                                                                 |
-|-------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| D1          | LED        | D1 is a socket for an LED in a TO-46 header. Remove R2 before inserting an LED into socket D1.                                                                                                                           |
-| JU1         | TCNOM      | JU1 connects TC to either TCNOM or TCMIN. Place a jumper on the right two pins to connect TC to TCNOM. Place a jumper on the left two pins to connect TC to the jumper JU2.                                              |
-| JU2         | TCMIN      | JU1 must have the left two pins shorted in order for JU2 to be operable. JU2 will connect TC directly to TCMIN when the right two pins are shorted or connect TC to TCMIN through R1 when the left two pins are shorted. |
-| JU3         | PB1        | Shorting JU3 connects PB1 to ground. See MAX3967A data sheet, table 1.                                                                                                                                                   |
-| JU4         | PB2        | Shorting JU4 connects PB2 to ground. See MAX3967A data sheet, table 1.                                                                                                                                                   |
-| JU5         | PB3        | Shorting JU5 connects PB3 to ground. See MAX3967A data sheet, table 1.                                                                                                                                                   |
-| JU7         | MON        | JU7 connect MONto ground through a 1k Ω resistor.                                                                                                                                                                        |
-| JU8         | MODSET     | Place a jumper on JU8 to connect MODSETto potentiometer R7.                                                                                                                                                              |
-| JU9         | TX_DISABLE | Enables/disables the output modulation. Shunt across the left two pins of JU9 to force a static zero at the outputs. TX_DISABLE has an internal pull down resistor to enable the part when this pin is left open.        |
-| R1          | R TC       | When the left two pins of JU1 and JU2 have been shorted this potentiometer is used to set the tempco of the modulation current.                                                                                          |
-| R7          | R MODSET   | When JU8 is shunted, R7 allows adjustment of the LED modulation- current amplitude.                                                                                                                                      |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| D1 | LED | D1 is a socket for an LED in a TO-46 header. Remove R2 before inserting an LED into socket D1. |
+| JU1 | TCNOM | JU1 connects TC to either TCNOM or TCMIN. Place a jumper on the right two pins to connect TC to TCNOM. Place a jumper on the left two pins to connect TC to the jumper JU2. |
+| JU2 | TCMIN | JU1 must have the left two pins shorted in order for JU2 to be operable. JU2 will connect TC directly to TCMIN when the right two pins are shorted or connect TC to TCMIN through R1 when the left two pins are shorted. |
+| JU3 | PB1 | Shorting JU3 connects PB1 to ground. See MAX3967A data sheet, table 1. |
+| JU4 | PB2 | Shorting JU4 connects PB2 to ground. See MAX3967A data sheet, table 1. |
+| JU5 | PB3 | Shorting JU5 connects PB3 to ground. See MAX3967A data sheet, table 1. |
+| JU7 | MON | JU7 connect MONto ground through a 1k Ω resistor. |
+| JU8 | MODSET | Place a jumper on JU8 to connect MODSETto potentiometer R7. |
+| JU9 | TX_DISABLE | Enables/disables the output modulation. Shunt across the left two pins of JU9 to force a static zero at the outputs. TX_DISABLE has an internal pull down resistor to enable the part when this pin is left open. |
+| R1 | R TC | When the left two pins of JU1 and JU2 have been shorted this potentiometer is used to set the tempco of the modulation current. |
+| R7 | R MODSET | When JU8 is shunted, R7 allows adjustment of the LED modulation- current amplitude. |
 
 <!-- image -->
 
@@ -167,11 +167,11 @@ Figure 6. MAX3967A EV Kit PC Board Layout - Solder Side..
 
 <!-- image -->
 
-| Temperature Coefficient   | JU1   | JU2   |
-|---------------------------|-------|-------|
-| Nominal TempCo            | BC    | open  |
-| Minimum Temp Co           | AB    | EF    |
-| MaximumTempCo             | open  | open  |
+| Temperature Coefficient | JU1 | JU2 |
+| - | - | - |
+| Nominal TempCo | BC | open |
+| Minimum Temp Co | AB | EF |
+| MaximumTempCo | open | open |
 
 Figure 7. Temperature Coefficient Jumper Table.
 

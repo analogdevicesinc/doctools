@@ -77,15 +77,15 @@ Evaluates: MAX5879
 
 ## Table 1. MAX5879 EV Kit Jumper Settings
 
-| JUMPER        | POSITION                   | EV KIT FUNCTION                                                                      |
-|---------------|----------------------------|--------------------------------------------------------------------------------------|
-| JU1           | Installed* Not Installed   | Power for U5 - MAX6161 - external reference MAX6161 NOT powered                      |
-| JU2           | Installed* Not Installed   | MAX5879 external reference connected MAX5879 using internal reference                |
-| JU3+ (DELAY)  | 1-2* 1-3 Not Installed 1-4 | High Level (VDD1.8) Mid-Level 1 (27kΩ to GND) Mid-Level 2 (floating) Low Level (GND) |
-| JU4           | 1-2 2-3*                   | External Divider Set to /1 External Divider Set to /2                                |
+| JUMPER | POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | Installed* Not Installed | Power for U5 - MAX6161 - external reference MAX6161 NOT powered |
+| JU2 | Installed* Not Installed | MAX5879 external reference connected MAX5879 using internal reference |
+| JU3+ (DELAY) | 1-2* 1-3 Not Installed 1-4 | High Level (VDD1.8) Mid-Level 1 (27kΩ to GND) Mid-Level 2 (floating) Low Level (GND) |
+| JU4 | 1-2 2-3* | External Divider Set to /1 External Divider Set to /2 |
 | JU5+ (DLLOFF) | 1-2 1-3 Not Installed 1-4* | High Level (VDD1.8) Mid-Level 1 (27kΩ to GND) Mid-Level 2 (floating) Low Level (GND) |
-| JU6           | Installed* Not Installed   | 3.3V LDO (U6) Power for AVDD3.3 Input External 3.3V/0.5A Supply for AVDD3.3 Input    |
-| JU7           | Installed* Not Installed   | 1.8V LDO (U5) Power for VDD1.8 Input External 1.8V/0.5A Supply for VDD1.8 Input      |
+| JU6 | Installed* Not Installed | 3.3V LDO (U6) Power for AVDD3.3 Input External 3.3V/0.5A Supply for AVDD3.3 Input |
+| JU7 | Installed* Not Installed | 1.8V LDO (U5) Power for VDD1.8 Input External 1.8V/0.5A Supply for VDD1.8 Input |
 
 Evaluates: MAX5879
 
@@ -103,23 +103,23 @@ Please ensure that all the USB device drivers are installed and  'ready  for  us
 
 ## Table 1. MAX5879 EV Kit Jumper Settings (continued)
 
-| JUMPER   | POSITION                 | EV KIT FUNCTION                                                                        |
-|----------|--------------------------|----------------------------------------------------------------------------------------|
-| JU8      | Installed* Not Installed | 1.8V LDO (U8) Power for AVCLK Input External 1.8V/0.5A Supply for AVCLK Input          |
-| JU9      | Installed* Not Installed | 3.3V LDO (U7) Power for Clock Divider (U7) External 3.3V/0.5A Supply for Clock Divider |
-| J1(1-2)  | Installed Not Installed* | Enable f DAC /2 Modulation Disable f DAC /2 Modulation                                 |
-| J1(3-4)  | Installed Not Installed* | Enable Internal Clock Output Divider (/2) Disable Internal Clock Output Divider (/1)   |
-| J1 (5-6) | Installed Not Installed* | 4:1 MUX Mode Operation Enabled 2:1 MUX Mode Operation Enabled                          |
+| JUMPER | POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU8 | Installed* Not Installed | 1.8V LDO (U8) Power for AVCLK Input External 1.8V/0.5A Supply for AVCLK Input |
+| JU9 | Installed* Not Installed | 3.3V LDO (U7) Power for Clock Divider (U7) External 3.3V/0.5A Supply for Clock Divider |
+| J1(1-2) | Installed Not Installed* | Enable f DAC /2 Modulation Disable f DAC /2 Modulation |
+| J1(3-4) | Installed Not Installed* | Enable Internal Clock Output Divider (/2) Disable Internal Clock Output Divider (/1) |
+| J1 (5-6) | Installed Not Installed* | 4:1 MUX Mode Operation Enabled 2:1 MUX Mode Operation Enabled |
 
 ## Table 2. Frequency-Response Selection (J1)
 
-| SHUNT POSITION   | SHUNT POSITION   | OPERATING MODE   |
-|------------------|------------------|------------------|
-| J1 (7-8)→RZ      | J1 (1-2)→RF      |                  |
-| Not installed    | Not installed    | NRZ mode*        |
-| Installed        | Not installed    | RZ mode          |
-| Not installed    | Installed        | RF mode          |
-| Installed        | Installed**      | RFZ mode**       |
+| SHUNT POSITION | SHUNT POSITION | OPERATING MODE |
+| - | - | - |
+| J1 (7-8)→RZ | J1 (1-2)→RF |  |
+| Not installed | Not installed | NRZ mode* |
+| Installed | Not installed | RZ mode |
+| Not installed | Installed | RF mode |
+| Installed | Installed** | RFZ mode** |
 
 - 3) Start the MUXDACEVKITSoftwareController.exe a. Wait for the program to initialize
 - 4) Load the FPGA configuration
@@ -206,27 +206,27 @@ The  differential  data  clock  output-signal  (DATACLK\_) frequency  is  scaled
 
 ## Table 3. Reference Voltage Selection (JU1, JU2)
 
-| SHUNT POSITIONS   | SHUNT POSITIONS   | VOLTAGE                                                                                                          |
-|-------------------|-------------------|------------------------------------------------------------------------------------------------------------------|
-| JU1               | JU2               | REFERENCE MODE                                                                                                   |
-| Installed*        | Installed*        | External 1.25V reference (U2) connected to the device's REFIO pin.                                               |
-| Not installed     | Not installed     | The device's internal 1.2V bandgap reference or user-supplied voltage reference at the REFIO pad (0.5V to 1.8V). |
+| SHUNT POSITIONS | SHUNT POSITIONS | VOLTAGE |
+| - | - | - |
+| JU1 | JU2 | REFERENCE MODE |
+| Installed* | Installed* | External 1.25V reference (U2) connected to the device's REFIO pin. |
+| Not installed | Not installed | The device's internal 1.2V bandgap reference or user-supplied voltage reference at the REFIO pad (0.5V to 1.8V). |
 
 ## Table 4. DLLOFF/DELAY (JU5, JU3)
 
-| SHUNT POSITION   | SHUNT POSITION   | f CLK (MHZ)   | EV KIT OPERATION                                                                  |
-|------------------|------------------|---------------|-----------------------------------------------------------------------------------|
-| JU5 (DLLOFF)     | JU3 (DELAY)      |               |                                                                                   |
-| 1-2              | 1-2              | 10 to 2304    | DLL disabled (one DAC clock period delay added to the DATACLKP/ DATACLKN outputs) |
-| 1-2              | 1-4              | 10 to 2304    | DLL disabled (no delay added to the DATACLKP/DATACLKN outputs)                    |
-| 1-4              | 1-2              | 2150 to 2304  | DLL enabled                                                                       |
-| 1-4              | Not installed    | 1900 to 2150  | DLL enabled                                                                       |
-| Not installed    | 1-4              | 1650 to 1900  | DLL enabled                                                                       |
-| Not installed    | 1-2              | 1400 to 1650  | DLL enabled                                                                       |
-| Not installed    | Not installed    | 1250 to 1400  | DLL enabled                                                                       |
-| 1-3              | 1-4              | 1100 to 1250  | DLL enabled                                                                       |
-| 1-3              | 1-2              | 950 to 1100   | DLL enabled                                                                       |
-| 1-3              | Not installed    | 800 to 950    | DLL enabled                                                                       |
+| SHUNT POSITION | SHUNT POSITION | f CLK (MHZ) | EV KIT OPERATION |
+| - | - | - | - |
+| JU5 (DLLOFF) | JU3 (DELAY) |  |  |
+| 1-2 | 1-2 | 10 to 2304 | DLL disabled (one DAC clock period delay added to the DATACLKP/ DATACLKN outputs) |
+| 1-2 | 1-4 | 10 to 2304 | DLL disabled (no delay added to the DATACLKP/DATACLKN outputs) |
+| 1-4 | 1-2 | 2150 to 2304 | DLL enabled |
+| 1-4 | Not installed | 1900 to 2150 | DLL enabled |
+| Not installed | 1-4 | 1650 to 1900 | DLL enabled |
+| Not installed | 1-2 | 1400 to 1650 | DLL enabled |
+| Not installed | Not installed | 1250 to 1400 | DLL enabled |
+| 1-3 | 1-4 | 1100 to 1250 | DLL enabled |
+| 1-3 | 1-2 | 950 to 1100 | DLL enabled |
+| 1-3 | Not installed | 800 to 950 | DLL enabled |
 
 ## MAX5879 Evaluation Kit User's Guide
 
@@ -236,28 +236,28 @@ The device's LVDS-level data clock outputs (DATACLKP, DATACLKN) synchronize the 
 
 Table 5. Data Clock Division (J1, Pins 3-4)
 
-| SHUNT POSITION   | DCLKDIV PIN                | EV KIT FUNCTION                |
-|------------------|----------------------------|--------------------------------|
-| Installed        | Logic High (1.8V)          | DATACLK = f DAC /8 (f CLK /4)  |
-| Not installed    | Logic Low (GND through R8) | DATACLK = f DAC /4 (f CLK /2 ) |
+| SHUNT POSITION | DCLKDIV PIN | EV KIT FUNCTION |
+| - | - | - |
+| Installed | Logic High (1.8V) | DATACLK = f DAC /8 (f CLK /4) |
+| Not installed | Logic Low (GND through R8) | DATACLK = f DAC /4 (f CLK /2 ) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | WEBSITE                     |
-|----------------------------------------|-----------------------------|
-| Fairchild Semiconductor                | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | www.hongkongcrystal.com     |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Fairchild Semiconductor | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | www.murata-northamerica.com |
-| Panasonic Corp.                        | www.panasonic.com           |
-| Taiyo Yuden                            | www.t-yuden.com             |
-| TDK Corp.                              | www.component.tdk.com       |
+| Panasonic Corp. | www.panasonic.com |
+| Taiyo Yuden | www.t-yuden.com |
+| TDK Corp. | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5879 when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART          | TYPE           |
-|---------------|----------------|
+| PART | TYPE |
+| - | - |
 | MAX5879EVKIT+ | Evaluation Kit |
 
 +Lead-free, RoHS compliant
@@ -270,31 +270,31 @@ Option  2  uses  the  external  clock  divider.  Verify  that  a shunt is not in
 
 ## Table 6. EV Kit fDAC/8 Frequency Setting
 
-| SHUNT POSITION           | SHUNT POSITION   | DATACLK   |
-|--------------------------|------------------|-----------|
-| J1                       | JU4              | FUNCTION  |
-| Installed (pins 3-4)*    | 1-2*             | Option 1  |
-| Not installed (pins 3-4) | 2-3              | Option 2  |
+| SHUNT POSITION | SHUNT POSITION | DATACLK |
+| - | - | - |
+| J1 | JU4 | FUNCTION |
+| Installed (pins 3-4)* | 1-2* | Option 1 |
+| Not installed (pins 3-4) | 2-3 | Option 2 |
 
 ## MAX5879 Evaluation Kit User's Guide
 
 ## MAX5879 EV Kit Bill of Materials
 
-|   ITEM | REFERENCE                    |   QTY | VALUE   | TOLERANCE   | DESCRIPTION                                              | PART NUMBER      | MANUFACTURER             |
-|--------|------------------------------|-------|---------|-------------|----------------------------------------------------------|------------------|--------------------------|
-|      1 | C1, C2                       |     2 | 100pF   | ±5%         | 0402 Ceramic Capacitor, SMT, 50V                         | C1005C0G1H101J   | TDK                      |
-|      2 | C3, C4, C12, C13, C52        |     5 | 0.1μF   | ±20%        | 0402 Ceramic Capacitor, SMT, 10V                         | C1005X5R1A104M   | TDK                      |
-|      3 | C5, C6, C7, C8, C24-C31, C50 |    13 | 1.0μF   | ±20%        | 0402 Ceramic Capacitor, SMT, 6.3V                        | EEEFTV151XAP     | PANASONIC                |
-|      4 | C14, C15, C16, C48           |     4 | 47μF    | ±20%        | C-Case Tantalum Capacitor, SMT, 16V                      | TPSC476M016R0350 | AVX                      |
-|      5 | C17-C23, C49                 |     8 | 10μF    | ±20%        | 0805 Ceramic Capacitor, SMT, 6.3V                        | C2012X5R0J106M   | TDK                      |
-|      6 | C32 -C47, C53-C61            |    25 | 0.1μF   | ±20%        | 0201 Ceramic Capacitor, SMT, 6.3V                        | C0603X5R0J104M   | TDK                      |
-|      7 | C51, C64, C69                |     3 | 0.01μF  | ±10%        | 0402 Ceramic Capacitor, SMT, 25V                         | C1005X5R1E103K   | TDK                      |
-|      8 | C62                          |     1 | 150μF   | ±20%        | Electrolytic Capacitor, SMT, 10V (6.3mmx 8mm)            | EEEFK1A151AP     | Panasonic                |
-|      9 | C66, C71                     |     2 | 4.7μF   | ±10%        | 0805 Ceramic Capacitor, SMT, 6.3V                        | 2012X5R0J475K    | TDK                      |
-|     10 | C67, C72                     |     2 | 6.8μF   | ±10%        | 1206 Ceramic Capacitor, SMT, 16V                         | C3216X5R1C685K   | TDK                      |
-|     11 | CLK, OUT                     |     2 | -       | -           | PC edge mount 0.92' SMA Connector                        | 32K243-40ML5     | Rosenberger              |
-|     12 | H1, H2                       |     2 | -       | -           | Vertical 2x60 surface mount high speed socket connectors | QSH-060-01-L-D-A | Samtec                   |
-|     13 | J1                           |     1 | -       | -           | 2x4 pin header(Cut to Fit)                               | PEC36SAAN        | Sullins Electronic Corp. |
+| ITEM | REFERENCE | QTY | VALUE | TOLERANCE | DESCRIPTION | PART NUMBER | MANUFACTURER |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C2 | 2 | 100pF | ±5% | 0402 Ceramic Capacitor, SMT, 50V | C1005C0G1H101J | TDK |
+| 2 | C3, C4, C12, C13, C52 | 5 | 0.1μF | ±20% | 0402 Ceramic Capacitor, SMT, 10V | C1005X5R1A104M | TDK |
+| 3 | C5, C6, C7, C8, C24-C31, C50 | 13 | 1.0μF | ±20% | 0402 Ceramic Capacitor, SMT, 6.3V | EEEFTV151XAP | PANASONIC |
+| 4 | C14, C15, C16, C48 | 4 | 47μF | ±20% | C-Case Tantalum Capacitor, SMT, 16V | TPSC476M016R0350 | AVX |
+| 5 | C17-C23, C49 | 8 | 10μF | ±20% | 0805 Ceramic Capacitor, SMT, 6.3V | C2012X5R0J106M | TDK |
+| 6 | C32 -C47, C53-C61 | 25 | 0.1μF | ±20% | 0201 Ceramic Capacitor, SMT, 6.3V | C0603X5R0J104M | TDK |
+| 7 | C51, C64, C69 | 3 | 0.01μF | ±10% | 0402 Ceramic Capacitor, SMT, 25V | C1005X5R1E103K | TDK |
+| 8 | C62 | 1 | 150μF | ±20% | Electrolytic Capacitor, SMT, 10V (6.3mmx 8mm) | EEEFK1A151AP | Panasonic |
+| 9 | C66, C71 | 2 | 4.7μF | ±10% | 0805 Ceramic Capacitor, SMT, 6.3V | 2012X5R0J475K | TDK |
+| 10 | C67, C72 | 2 | 6.8μF | ±10% | 1206 Ceramic Capacitor, SMT, 16V | C3216X5R1C685K | TDK |
+| 11 | CLK, OUT | 2 | - | - | PC edge mount 0.92' SMA Connector | 32K243-40ML5 | Rosenberger |
+| 12 | H1, H2 | 2 | - | - | Vertical 2x60 surface mount high speed socket connectors | QSH-060-01-L-D-A | Samtec |
+| 13 | J1 | 1 | - | - | 2x4 pin header(Cut to Fit) | PEC36SAAN | Sullins Electronic Corp. |
 
 Evaluates: MAX5879
 
@@ -302,26 +302,26 @@ Evaluates: MAX5879
 
 ## MAX5879 EV Kit Bill of Materials (continued)
 
-|   ITEM | REFERENCE                                 |   QTY | VALUE     | TOLERANCE   | DESCRIPTION                                             | PART NUMBER    | MANUFACTURER             |
-|--------|-------------------------------------------|-------|-----------|-------------|---------------------------------------------------------|----------------|--------------------------|
-|     14 | JU1, JU2, JU6-JU9                         |     6 | -         | -           | 2-pin headers (Cut to Fit)                              | PEC36SAAN      | Sullins Electronic Corp. |
-|     15 | JU3, JU5                                  |     2 | -         | -           | 4-pin headers (Cut to Fit)                              | PEC36SAAN      | Sullins Electronic Corp. |
-|     16 | JU4                                       |     1 | -         | -           | 3-pin headers (Cut to Fit)                              | PEC36SAAN      | Sullins Electronic Corp. |
-|     17 | L1, L2, L3, L6                            |     1 | -         | -           | 1812 Chip bead cores, SMT                               | EXC-CL4532U1   | PANASONIC                |
-|     18 | L4, L5                                    |     2 | 390nH     | ±5%         | 2520 wire-wound chip inductors, SMT, 0.47A              | 1008CS-391XJLB | Coilcraft                |
-|     19 | R2, R11, R16, R19, R21                    |     5 | 0 Ohm     | ±5%         | 0603 chip resistor, SMT                                 |                |                          |
-|     20 | R3, R4                                    |     2 | 49.9 Ohm  | ±1%         | 0402 chip resistors, SMT                                |                |                          |
-|     21 | R5                                        |     1 | 499 Ohm   | ±1%         | 0402 chip resistor, SMT                                 |                |                          |
-|     22 | R6                                        |     1 | 2.0k Ohm  | ±1%         | 0603 chip resistor, SMT                                 |                |                          |
-|     23 | R7-R10                                    |     4 | 10.0k Ohm | ±1%         | 0603 chip resistor, SMT                                 |                |                          |
-|     24 | R13                                       |     1 | 133k Ohm  | ±1%         | 0603 chip resistor, SMT                                 |                |                          |
-|     25 | R14                                       |     1 | 80.6k Ohm | ±1%         | 0603 chip resistor, SMT                                 |                |                          |
-|     26 | R15                                       |     1 | 100 Ohm   | ±1%         | 0603 chip resistor, SMT                                 |                |                          |
-|     27 | R17, R18                                  |     2 | 27k Ohm   | ±1%         | 0402 chip resistor, SMT                                 |                |                          |
-|     28 | T1-T5                                     |     5 | -         | -           | 1:1 3000MHz RF transformers                             | TC1-1-13M+     | Mini-Circuits            |
-|     29 | VDD1.8, ACLKDIV, AVDD3.3, AVCLK, VIN (x2) |     6 | -         | -           | PC Test point, red                                      | 5000           | Keystone Electronics     |
-|     30 | GND                                       |     6 | -         | -           | PC Test point, black                                    | 5001           | Keystone Electronics     |
-|     31 | U1                                        |     1 | -         | -           | 14-Bit, 2.3Gsps, digital-to-analog converter, 256 CSBGA | MAX5879EXF+D   | Maxim                    |
+| ITEM | REFERENCE | QTY | VALUE | TOLERANCE | DESCRIPTION | PART NUMBER | MANUFACTURER |
+| - | - | - | - | - | - | - | - |
+| 14 | JU1, JU2, JU6-JU9 | 6 | - | - | 2-pin headers (Cut to Fit) | PEC36SAAN | Sullins Electronic Corp. |
+| 15 | JU3, JU5 | 2 | - | - | 4-pin headers (Cut to Fit) | PEC36SAAN | Sullins Electronic Corp. |
+| 16 | JU4 | 1 | - | - | 3-pin headers (Cut to Fit) | PEC36SAAN | Sullins Electronic Corp. |
+| 17 | L1, L2, L3, L6 | 1 | - | - | 1812 Chip bead cores, SMT | EXC-CL4532U1 | PANASONIC |
+| 18 | L4, L5 | 2 | 390nH | ±5% | 2520 wire-wound chip inductors, SMT, 0.47A | 1008CS-391XJLB | Coilcraft |
+| 19 | R2, R11, R16, R19, R21 | 5 | 0 Ohm | ±5% | 0603 chip resistor, SMT |  |  |
+| 20 | R3, R4 | 2 | 49.9 Ohm | ±1% | 0402 chip resistors, SMT |  |  |
+| 21 | R5 | 1 | 499 Ohm | ±1% | 0402 chip resistor, SMT |  |  |
+| 22 | R6 | 1 | 2.0k Ohm | ±1% | 0603 chip resistor, SMT |  |  |
+| 23 | R7-R10 | 4 | 10.0k Ohm | ±1% | 0603 chip resistor, SMT |  |  |
+| 24 | R13 | 1 | 133k Ohm | ±1% | 0603 chip resistor, SMT |  |  |
+| 25 | R14 | 1 | 80.6k Ohm | ±1% | 0603 chip resistor, SMT |  |  |
+| 26 | R15 | 1 | 100 Ohm | ±1% | 0603 chip resistor, SMT |  |  |
+| 27 | R17, R18 | 2 | 27k Ohm | ±1% | 0402 chip resistor, SMT |  |  |
+| 28 | T1-T5 | 5 | - | - | 1:1 3000MHz RF transformers | TC1-1-13M+ | Mini-Circuits |
+| 29 | VDD1.8, ACLKDIV, AVDD3.3, AVCLK, VIN (x2) | 6 | - | - | PC Test point, red | 5000 | Keystone Electronics |
+| 30 | GND | 6 | - | - | PC Test point, black | 5001 | Keystone Electronics |
+| 31 | U1 | 1 | - | - | 14-Bit, 2.3Gsps, digital-to-analog converter, 256 CSBGA | MAX5879EXF+D | Maxim |
 
 Evaluates: MAX5879
 
@@ -329,17 +329,17 @@ Evaluates: MAX5879
 
 ## MAX5879 EV Kit Bill of Materials (continued)
 
-|   ITEM | REFERENCE                 |   QTY | VALUE   | TOLERANCE   | DESCRIPTION                             | PART NUMBER                                     | MANUFACTURER             |
-|--------|---------------------------|-------|---------|-------------|-----------------------------------------|-------------------------------------------------|--------------------------|
-|     32 | U2                        |     1 | -       | -           | 1.25V precision voltage reference, 8 SO | MAX6161AESA+ or MAX6161BESA+                    | Maxim                    |
-|     33 | U3                        |     1 | -       | -           | SPDTAnalog Switches, 6 SOT23            | MAX4644EUT                                      | Maxim                    |
-|     34 | U4                        |     1 | -       | -           | 3.3V LVDS Clock Driver, 16 MLF          | SY89876LMG (Top Mark 876L)                      | Micrel                   |
-|     35 | U5, U7                    |     2 | -       | -           | 500mALDO Regulator (8 TDFN-EP)          | MAX8902AATA+ (Top Mark ABG)                     | Maxim                    |
-|     36 | U6                        |     1 | -       | -           | 1A LDO Regulator (16-TSSOP-EP)          | MAX1793EUE50+ or MAX1793EUE25+ or MAX1793EUE18+ | Maxim                    |
-|     37 |                           |       |         |             |                                         |                                                 |                          |
-|     38 | 1 Oz Impedance Controlled |     1 | -       | -           | PCB: MAX5879 Evaluation Kit+            | EPCB5882+                                       | Maxim                    |
-|     39 | Package                   |     7 | -       | -           | Shunts (J1, JU1-JU5)                    | STC02SYAN                                       | Sullins Electronic Corp. |
-|     40 | Package                   |     1 | -       | -           | FMCADAPTER CARD                         | MAXDACFMCADP1                                   | Maxim                    |
+| ITEM | REFERENCE | QTY | VALUE | TOLERANCE | DESCRIPTION | PART NUMBER | MANUFACTURER |
+| - | - | - | - | - | - | - | - |
+| 32 | U2 | 1 | - | - | 1.25V precision voltage reference, 8 SO | MAX6161AESA+ or MAX6161BESA+ | Maxim |
+| 33 | U3 | 1 | - | - | SPDTAnalog Switches, 6 SOT23 | MAX4644EUT | Maxim |
+| 34 | U4 | 1 | - | - | 3.3V LVDS Clock Driver, 16 MLF | SY89876LMG (Top Mark 876L) | Micrel |
+| 35 | U5, U7 | 2 | - | - | 500mALDO Regulator (8 TDFN-EP) | MAX8902AATA+ (Top Mark ABG) | Maxim |
+| 36 | U6 | 1 | - | - | 1A LDO Regulator (16-TSSOP-EP) | MAX1793EUE50+ or MAX1793EUE25+ or MAX1793EUE18+ | Maxim |
+| 37 |  |  |  |  |  |  |  |
+| 38 | 1 Oz Impedance Controlled | 1 | - | - | PCB: MAX5879 Evaluation Kit+ | EPCB5882+ | Maxim |
+| 39 | Package | 7 | - | - | Shunts (J1, JU1-JU5) | STC02SYAN | Sullins Electronic Corp. |
+| 40 | Package | 1 | - | - | FMCADAPTER CARD | MAXDACFMCADP1 | Maxim |
 
 Evaluates: MAX5879
 
@@ -365,11 +365,11 @@ Evaluates: MAX5879
 
 ## MAXDACFMCADP1 Bill of Materials
 
-|   ITEM | REFERENCE   |   QTY | DESCRIPTION                       | PART NUMBER      | MANUFACTURER   |
-|--------|-------------|-------|-----------------------------------|------------------|----------------|
-|      1 | J1, J2      |     2 | 120 pin high-speed connector, SMT | QTH-060-01-L-D-A | SAMTEC         |
-|      2 | J3          |     1 | High pin count FMC connector, SMT | ASP-134488-01    | SAMTEC         |
-|      3 | PCB         |     1 | PCB:EPCBMAXADAPTDACFMC1           | EEEFTV151XAP     |                |
+| ITEM | REFERENCE | QTY | DESCRIPTION | PART NUMBER | MANUFACTURER |
+| - | - | - | - | - | - |
+| 1 | J1, J2 | 2 | 120 pin high-speed connector, SMT | QTH-060-01-L-D-A | SAMTEC |
+| 2 | J3 | 1 | High pin count FMC connector, SMT | ASP-134488-01 | SAMTEC |
+| 3 | PCB | 1 | PCB:EPCBMAXADAPTDACFMC1 | EEEFTV151XAP |  |
 
 ## MAXDACFMCADP1 Schematic
 
@@ -389,10 +389,10 @@ Evaluates: MAX5879
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION          | PAGES CHANGED   |
-|-------------------|-----------------|----------------------|-----------------|
-|                 0 | 8/11            | Initial release      | -               |
-|                 1 | 4/19            | Reflow of data sheet | 1-15            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/11 | Initial release | - |
+| 1 | 4/19 | Reflow of data sheet | 1-15 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/w.maximintegrated.com/en/storefront/storefront.html.
 

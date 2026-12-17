@@ -7,15 +7,15 @@ The MAX8704 EV kit has an output current limit, which prevents damage to the lin
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| C1            |     1 | 470µF ± 20%, 6.3V POSCAP capacitor (D4) Sanyo 6TPD470M            |
-| C2            |     1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M  |
-| C4, C5        |     2 | 22µF ± 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226M |
-| C6            |     1 | 0.01µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K |
-| C7            |     1 | 1µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K   |
-| C8            |     1 | 1000pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
-| C9            |     1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 470µF ± 20%, 6.3V POSCAP capacitor (D4) Sanyo 6TPD470M |
+| C2 | 1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C4, C5 | 2 | 22µF ± 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J226M |
+| C6 | 1 | 0.01µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H103K |
+| C7 | 1 | 1µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J105K |
+| C8 | 1 | 1000pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
+| C9 | 1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K |
 
 <!-- image -->
 
@@ -35,25 +35,25 @@ Preset to 1.2V or 1.5V (Jumper Selectable) Resistors)
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX8704EVKIT | 0°C to +70°C | 10 µMAX      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8704EVKIT | 0°C to +70°C | 10 µMAX |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| JU1           |     1 | 3-pin header                                                          |
-| JU2           |     1 | 2-pin header                                                          |
-| N1            |     1 | 8.7A, 20V n-channel MOSFET (8-pin SO) International Rectifier IRF7401 |
-| N2            |     1 | 115mA, 60V n-channel MOSFET (SOT23) Central Semiconductor 2N7002      |
-| R1, R2        |     0 | Not installed, resistors (0603)                                       |
-| R3            |     1 | 0.010 Ω ± 1%, 1W sense resistor (2010) IRC LRC-LRF 2010-01-R010-F     |
-| R4            |     1 | 200k Ω ± 1% resistor (0603)                                           |
-| R5, R6        |     2 | 100k Ω ± 5% resistor (0603)                                           |
-| None          |     2 | Shunts                                                                |
-| None          |     1 | MAX8704 PC board                                                      |
-| U1            |     1 | MAX8704EUB (10-pin µMAX)                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| N1 | 1 | 8.7A, 20V n-channel MOSFET (8-pin SO) International Rectifier IRF7401 |
+| N2 | 1 | 115mA, 60V n-channel MOSFET (SOT23) Central Semiconductor 2N7002 |
+| R1, R2 | 0 | Not installed, resistors (0603) |
+| R3 | 1 | 0.010 Ω ± 1%, 1W sense resistor (2010) IRC LRC-LRF 2010-01-R010-F |
+| R4 | 1 | 200k Ω ± 1% resistor (0603) |
+| R5, R6 | 2 | 100k Ω ± 5% resistor (0603) |
+| None | 2 | Shunts |
+| None | 1 | MAX8704 PC board |
+| U1 | 1 | MAX8704EUB (10-pin µMAX) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -82,13 +82,13 @@ Dual Mode is a trademark of Maxim Integrated Products, Inc.
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com           |
-| IRC                     | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Sanyo Electronic Device | 619-661-6835 | 619-661-1055 | www.sanyodevice.com   |
-| TDK                     | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| International Rectifier | 310-322-3331 | 310-726-8721 | www.irf.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Sanyo Electronic Device | 619-661-6835 | 619-661-1055 | www.sanyodevice.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8704 EV kit when contacting these component suppliers.
 
@@ -133,20 +133,20 @@ The MAX8704 EV kit features a power limit to protect the external MOSFET from ov
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | FB PIN CONNECTED TO                   | MAX8704 EV KIT OUTPUT VOLTAGE             |
-|------------------|---------------------------------------|-------------------------------------------|
-| 1-2 (default)    | V CC                                  | 1.5V                                      |
-| 2-3              | GND                                   | 1.2V                                      |
-| Not installed*   | Voltage-dividing resistors R1 and R2* | V V R R OUT = × +       0 5 1 1 2 . |
+| SHUNT LOCATION | FB PIN CONNECTED TO | MAX8704 EV KIT OUTPUT VOLTAGE |
+| - | - | - |
+| 1-2 (default) | V CC | 1.5V |
+| 2-3 | GND | 1.2V |
+| Not installed* | Voltage-dividing resistors R1 and R2* | V V R R OUT = × +       0 5 1 1 2 . |
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION          | SHDN PAD                          | SHDN PAD                          | EV KIT STATUS                                     |
-|-------------------------|-----------------------------------|-----------------------------------|---------------------------------------------------|
-| Not installed (default) | Floating                          | Floating                          | VOUT enabled                                      |
-| Not installed           | Connected to external TTL source* | Floating                          | Logic low: VOUT disabled Logic high: VOUT enabled |
-| Not installed           | Floating                          | Connected to external TTL source* | Logic low: VOUT enabled Logic high: VOUT disabled |
-| Installed               | Floating                          | Floating                          | VOUT disabled                                     |
+| SHUNT LOCATION | SHDN PAD | SHDN PAD | EV KIT STATUS |
+| - | - | - | - |
+| Not installed (default) | Floating | Floating | VOUT enabled |
+| Not installed | Connected to external TTL source* | Floating | Logic low: VOUT disabled Logic high: VOUT enabled |
+| Not installed | Floating | Connected to external TTL source* | Logic low: VOUT enabled Logic high: VOUT disabled |
+| Installed | Floating | Floating | VOUT disabled |
 
 <!-- image -->
 

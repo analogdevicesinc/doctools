@@ -11,23 +11,23 @@ Features
 
 The MAX3795 evaluation kit (EV kit) is an assembled demonstration board that provides complete optical and electrical evaluation of the MAX3795 VCSEL driver. The output of the EV kit is interfaced to an SMA connector that can be connected to a 50 Ω terminated oscilloscope. A site for a common cathode VCSEL is provided to allow optical testing.
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                        |
-|----------------------------------|-------|----------------------------------------------------|
-| C1, C2, C4-C9, C11-C13, C15- C17 |    14 | 0.01 µ F 10% ceramic capacitor (0402)              |
-| C3                               |     1 | 0.047 µ F 10% ceramic capacitor (0402)             |
-| C10                              |     1 | OPEN                                               |
-| C14                              |     1 | 10 µ F ceramic capacitor (0805)                    |
-| C18                              |     1 | 10 µ F 10% tantalum capacitor, case B              |
-| C19, C20                         |     2 | OPEN*                                              |
-| D1                               |     1 | VCSEL laser and photodiode*                        |
-| D2                               |     1 | LED, red T1 package                                |
-| J1-J7                            |     7 | SMA connectors, tab contact, Johnson 142-0701- 851 |
-| JU1-JU7, JU10, JU12-JU13         |    11 | 2-pin header, 0.1in centers                        |
-| JU14                             |     1 | 3-pin header, 0.1in centers                        |
-| None                             |    12 | Shunts                                             |
-| L1-L3                            |     3 | Ferrite Bead, Murata BLM18HD102SN1 (0603)          |
-| L4                               |     1 | 1.2 µ H inductor (1008LS) Coilcraft 1008CS-122XKBC |
-| Q1, Q2                           |     2 | NPN transistor (SOT23) Zetex FMMT491A              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4-C9, C11-C13, C15- C17 | 14 | 0.01 µ F 10% ceramic capacitor (0402) |
+| C3 | 1 | 0.047 µ F 10% ceramic capacitor (0402) |
+| C10 | 1 | OPEN |
+| C14 | 1 | 10 µ F ceramic capacitor (0805) |
+| C18 | 1 | 10 µ F 10% tantalum capacitor, case B |
+| C19, C20 | 2 | OPEN* |
+| D1 | 1 | VCSEL laser and photodiode* |
+| D2 | 1 | LED, red T1 package |
+| J1-J7 | 7 | SMA connectors, tab contact, Johnson 142-0701- 851 |
+| JU1-JU7, JU10, JU12-JU13 | 11 | 2-pin header, 0.1in centers |
+| JU14 | 1 | 3-pin header, 0.1in centers |
+| None | 12 | Shunts |
+| L1-L3 | 3 | Ferrite Bead, Murata BLM18HD102SN1 (0603) |
+| L4 | 1 | 1.2 µ H inductor (1008LS) Coilcraft 1008CS-122XKBC |
+| Q1, Q2 | 2 | NPN transistor (SOT23) Zetex FMMT491A |
 
 - Fully Assembled and Tested
 - Single +3.3V Power Supply Operation
@@ -35,34 +35,34 @@ The MAX3795 evaluation kit (EV kit) is an assembled demonstration board that pro
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP RANGE     | IC-PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3795EVKIT | -40°C to +85°C | 24 Thin QFN  |
+| PART | TEMP RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX3795EVKIT | -40°C to +85°C | 24 Thin QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION                                    |   QTY | DESCRIPTION                           |
-|------------------------------------------------|-------|---------------------------------------|
-| R1, R15                                        |     2 | 50k Ω variable resistor Bourns 3296W  |
-| R2                                             |     1 | 10k Ω variable resistor Bourns 3296W  |
-| R14                                            |     1 | 20k Ω variable resistor Bourns 3296W  |
-| R16                                            |     1 | 500k Ω variable resistor Bourns 3296W |
-| R3                                             |     1 | 402 Ω 1% resistor (0402)              |
-| R4                                             |     1 | 2.49k Ω 1% resistor (0402)            |
-| R5, R12                                        |     2 | 499 Ω 1% resistor (0402               |
-| R6, R13, R28                                   |     3 | 10.0k Ω 1% resistor (0402)            |
-| R7, R10                                        |     2 | OPEN*                                 |
-| R8                                             |     1 | 4.75k Ω 1% resistor (0402)            |
-| R9, R11                                        |     2 | 49.9 Ω 1% resistor (0402)             |
-| R26                                            |     1 | 10 Ω 1% resistor (0402)               |
-| R27                                            |     1 | 1.0k Ω 1% resistor (0402)             |
-| R34                                            |     1 | 1.0k Ω 1% resistor (0402)             |
-| R35                                            |     1 | 15k Ω 1% resistor (0402)              |
-| R36                                            |     1 | 1.69k Ω 1% resistor (0402)            |
-| R51, R53, R56-57                               |     4 | 806 Ω 1% resistor (0402)              |
-| TP1-TP3, TP5 TP6-9, TP11-12, TP13-15, TP20- 21 |    15 | Test Point                            |
-| U1                                             |     1 | MAX3795ETG (24 QFN)                   |
-| U2                                             |     1 | MAX495 (8 SO)                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R15 | 2 | 50k Ω variable resistor Bourns 3296W |
+| R2 | 1 | 10k Ω variable resistor Bourns 3296W |
+| R14 | 1 | 20k Ω variable resistor Bourns 3296W |
+| R16 | 1 | 500k Ω variable resistor Bourns 3296W |
+| R3 | 1 | 402 Ω 1% resistor (0402) |
+| R4 | 1 | 2.49k Ω 1% resistor (0402) |
+| R5, R12 | 2 | 499 Ω 1% resistor (0402 |
+| R6, R13, R28 | 3 | 10.0k Ω 1% resistor (0402) |
+| R7, R10 | 2 | OPEN* |
+| R8 | 1 | 4.75k Ω 1% resistor (0402) |
+| R9, R11 | 2 | 49.9 Ω 1% resistor (0402) |
+| R26 | 1 | 10 Ω 1% resistor (0402) |
+| R27 | 1 | 1.0k Ω 1% resistor (0402) |
+| R34 | 1 | 1.0k Ω 1% resistor (0402) |
+| R35 | 1 | 15k Ω 1% resistor (0402) |
+| R36 | 1 | 1.69k Ω 1% resistor (0402) |
+| R51, R53, R56-57 | 4 | 806 Ω 1% resistor (0402) |
+| TP1-TP3, TP5 TP6-9, TP11-12, TP13-15, TP20- 21 | 15 | Test Point |
+| U1 | 1 | MAX3795ETG (24 QFN) |
+| U2 | 1 | MAX495 (8 SO) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -72,12 +72,12 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Com ponent   Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 814-237-1431 | 814-238-0490 |
-| Zetex      | 516-543-7100 | 516-864-7630 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Zetex | 516-543-7100 | 516-864-7630 |
 
 Note: Please indicate that you are using the MAX3795 when contacting these component suppliers.
 
@@ -168,22 +168,22 @@ Note: If the voltage at TP1 exceeds VPMTH (typical 0.8V) or TP3 exceeds VBMTH (t
 
 Table 1. Adjustment and Control Descriptions (see Quick Start)
 
-| COMPONENT   | NAME            | FUNCTION                                                                                                                                                   |
-|-------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1         | COMP            | Enables/disables the APC circuit. Remove shunt to enable APC circuit.                                                                                      |
-| JU2         | PHOTODIODE      | Installing a shunt will connect the photodiode of the VCSEL to the MD pin. Used when a VCSEL is installed.                                                 |
-| JU3         | TX_DISABLE      | Enables/disables the output currents. Install a shunt to enable output currents.                                                                           |
-| JU4         | IPD             | Determines the gain of the photodiode emulator. When JU4 is open the gain is 0.02 A/A. When JU4 is shunted the gain is 0.12 A/A.                           |
-| JU5         | APC_OPEN        | Installing a shunt connects the electrical output of the part to the emulation circuit.                                                                    |
-| JU6         | FAULT           | Installing a shunt enables the external fault indicator circuit.                                                                                           |
-| JU7         | SQUELCH         | Installing a shunt enables the squelch function.                                                                                                           |
-| JU10        | VCCEXT          | Installing a shunt provides power to the emulation and fault indicator circuits.                                                                           |
-| D2          | Fault Indicator | LED is illuminated when a fault condition has occurred (Refer to the Detailed Description section of the MAX3740 data sheet).                              |
-| R1          | R PWRSET        | Adjusts transmit optical power to be maintained by the APC loop.                                                                                           |
-| R2          | R MODSET        | Adjusts the laser modulation current.                                                                                                                      |
-| R14         | R PEAKSET       | Adjusts the peaking for the falling edge of the VCSEL.                                                                                                     |
-| R15         | R BIASSET       | In closed-loop configuration it adjusts the maximum bias current available to the APC. In open-loop configuration it adjusts the bias level of the output. |
-| R16         | R TC            | Adjusts the temperature compensation of the modulation current.                                                                                            |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| JU1 | COMP | Enables/disables the APC circuit. Remove shunt to enable APC circuit. |
+| JU2 | PHOTODIODE | Installing a shunt will connect the photodiode of the VCSEL to the MD pin. Used when a VCSEL is installed. |
+| JU3 | TX_DISABLE | Enables/disables the output currents. Install a shunt to enable output currents. |
+| JU4 | IPD | Determines the gain of the photodiode emulator. When JU4 is open the gain is 0.02 A/A. When JU4 is shunted the gain is 0.12 A/A. |
+| JU5 | APC_OPEN | Installing a shunt connects the electrical output of the part to the emulation circuit. |
+| JU6 | FAULT | Installing a shunt enables the external fault indicator circuit. |
+| JU7 | SQUELCH | Installing a shunt enables the squelch function. |
+| JU10 | VCCEXT | Installing a shunt provides power to the emulation and fault indicator circuits. |
+| D2 | Fault Indicator | LED is illuminated when a fault condition has occurred (Refer to the Detailed Description section of the MAX3740 data sheet). |
+| R1 | R PWRSET | Adjusts transmit optical power to be maintained by the APC loop. |
+| R2 | R MODSET | Adjusts the laser modulation current. |
+| R14 | R PEAKSET | Adjusts the peaking for the falling edge of the VCSEL. |
+| R15 | R BIASSET | In closed-loop configuration it adjusts the maximum bias current available to the APC. In open-loop configuration it adjusts the bias level of the output. |
+| R16 | R TC | Adjusts the temperature compensation of the modulation current. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -93,10 +93,10 @@ The  module  includes  an  open-drain RESET output  to monitor output voltage. R
 
 ## Table 1. MODE Configuration (J1)
 
-| POSITION      | MODE PIN         | MAXM17532 OPERATION   |
-|---------------|------------------|-----------------------|
-| 1-2           | Connected to GND | PWM mode              |
-| Not Installed | Open             | PFM mode              |
+| POSITION | MODE PIN | MAXM17532 OPERATION |
+| - | - | - |
+| 1-2 | Connected to GND | PWM mode |
+| Not Installed | Open | PFM mode |
 
 ## EV Kit Performance Report
 
@@ -128,35 +128,35 @@ The  module  includes  an  open-drain RESET output  to monitor output voltage. R
 
 ## MAXM17532 EV Kit Bill of Materials
 
-| S NO DESIGNATION   | QTY                                                                                                              | MANUFACTURER PARTNUMBER - 1             | MANUFACTURER PARTNUMBER - 1                |
-|--------------------|------------------------------------------------------------------------------------------------------------------|-----------------------------------------|--------------------------------------------|
-| 1 C1               | DESCRIPTION 1 CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK C2012X7R1H225K                      |                                            |
-| 2 C2               | 1 CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +105 DEGC; TC=X6S                      | MURATA GRM21BC81C106KA73                |                                            |
-| 3 C5               | 1 CAPACITOR; SMT (CASE_D); ALUMINUM-ELECTROLYTIC; 22UF; 50V; TOL=20%; TG=-40 DEGC TO +85 DEGC; AUTO              | PANASONIC EEE-1HA220WAP                 |                                            |
-| 4 C7, C11          | 2 CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                     | TDK CGA2B3X7R1H104K;C1005X7R1H104K050BB | MURATA GRM155R71H104KE14;GCM155R71H104KE02 |
-| 5 R1               | 1 RESISTOR; 0402; 261K OHM; 1%; 100PPM; 0.063W; METAL FILM                                                       | VISHAY DALE CRCW0402261KFK              | VISHAY DALE                                |
-| 6 R2               | 1 RESISTOR; 0402; 49.9K; 1%; 100PPM; 0.0625W; THICK FILM                                                         | VISHAY DALE CRCW040249K9FK              | YAGEO 9C04021A4992FLHF3                    |
-| 7 R3               | 1 RESISTOR; 0402; 69.8K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                       | PANASONIC ERJ-2RKF6982X                 |                                            |
-| 8 R4               | 1 RESISTOR; 0402; 3.01M OHM; 1%; 100PPM; 0.063W; METAL FILM                                                      | VISHAY DALE CRCW04023M01FK              |                                            |
-| 9 R5               | 1 RESISTOR; 0402; 422K OHM; 1%; 100PPM; 0.063W; METAL FILM                                                       | VISHAY DALE CRCW0402422KFK              |                                            |
-| 10 R7              | 1 RESISTOR; 0402; 100K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                        | PANASONIC ERJ-2RKF1003X                 |                                            |
-| 13 U1              | 1 EVKIT PART-IC; COMPACT HIGH VOLTAGE; HIGH-EFFICIENCY STEP-DOWN POWER MODULE; PKG. CODE: M102A3+1               | MAXM17532AMB+                           | MAXIM                                      |
-| 14 C4              | 0 PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR                                                                       | N/A                                     | N/A                                        |
-| 15 C3              | 0 PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                       | N/A                                     | N/A                                        |
+| S NO DESIGNATION | QTY | MANUFACTURER PARTNUMBER - 1 | MANUFACTURER PARTNUMBER - 1 |
+| - | - | - | - |
+| 1 C1 | DESCRIPTION 1 CAPACITOR; SMT (0805); CERAMIC CHIP; 2.2UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK C2012X7R1H225K |  |
+| 2 C2 | 1 CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +105 DEGC; TC=X6S | MURATA GRM21BC81C106KA73 |  |
+| 3 C5 | 1 CAPACITOR; SMT (CASE_D); ALUMINUM-ELECTROLYTIC; 22UF; 50V; TOL=20%; TG=-40 DEGC TO +85 DEGC; AUTO | PANASONIC EEE-1HA220WAP |  |
+| 4 C7, C11 | 2 CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK CGA2B3X7R1H104K;C1005X7R1H104K050BB | MURATA GRM155R71H104KE14;GCM155R71H104KE02 |
+| 5 R1 | 1 RESISTOR; 0402; 261K OHM; 1%; 100PPM; 0.063W; METAL FILM | VISHAY DALE CRCW0402261KFK | VISHAY DALE |
+| 6 R2 | 1 RESISTOR; 0402; 49.9K; 1%; 100PPM; 0.0625W; THICK FILM | VISHAY DALE CRCW040249K9FK | YAGEO 9C04021A4992FLHF3 |
+| 7 R3 | 1 RESISTOR; 0402; 69.8K OHM; 1%; 100PPM; 0.10W; THICK FILM | PANASONIC ERJ-2RKF6982X |  |
+| 8 R4 | 1 RESISTOR; 0402; 3.01M OHM; 1%; 100PPM; 0.063W; METAL FILM | VISHAY DALE CRCW04023M01FK |  |
+| 9 R5 | 1 RESISTOR; 0402; 422K OHM; 1%; 100PPM; 0.063W; METAL FILM | VISHAY DALE CRCW0402422KFK |  |
+| 10 R7 | 1 RESISTOR; 0402; 100K OHM; 1%; 100PPM; 0.10W; THICK FILM | PANASONIC ERJ-2RKF1003X |  |
+| 13 U1 | 1 EVKIT PART-IC; COMPACT HIGH VOLTAGE; HIGH-EFFICIENCY STEP-DOWN POWER MODULE; PKG. CODE: M102A3+1 | MAXM17532AMB+ | MAXIM |
+| 14 C4 | 0 PACKAGE OUTLINE 0805 NON-POLAR CAPACITOR | N/A | N/A |
+| 15 C3 | 0 PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR | N/A | N/A |
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17532EVKIT# | EV KIT |
 
 #Denotes RoHS compliant.
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Murata Americas | www.murata.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
 
 Evaluates: MAXM17532
@@ -209,10 +209,10 @@ MAXM17532 EV Kit Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                               | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 8/17            | Initial release                                                                                                                                                                                                                           | -               |
-|                 1 | 8/18            | Updated the General Description, Features, Quick Start, and Detailed Description of Hardware sections; added Table 1 and Mode Selection (MODE) section; replaced EV Kit Performance Report, Bill of Materials, Schematic, and PCB Layout. | 1-6             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/17 | Initial release | - |
+| 1 | 8/18 | Updated the General Description, Features, Quick Start, and Detailed Description of Hardware sections; added Table 1 and Mode Selection (MODE) section; replaced EV Kit Performance Report, Bill of Materials, Schematic, and PCB Layout. | 1-6 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

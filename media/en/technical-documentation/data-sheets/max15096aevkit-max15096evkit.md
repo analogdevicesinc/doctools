@@ -11,16 +11,16 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K TDK C1608X5R1E105M   |
-| C3            |     1 | 5600pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H562K TDK C1608C0G1H562J |
-| C4            |     0 | Not installed, ceramic capacitor (1206)                                                |
-| C5            |     0 | Not installed, ceramic capacitor (0805)                                                |
-| C6-C11        |     6 | 10µF ±10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E106K TDK C3216X5R1E106M  |
-| C12           |     0 | Not installed, electrolytic capacitor (D = 11mm)                                       |
-| D1            |     1 | 18V, 600W transient voltage suppressor (SMB) Fairchild SMBJ18A                         |
-| D2            |     0 | Not installed, Schottky diode (SMA)                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 1µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E105K TDK C1608X5R1E105M |
+| C3 | 1 | 5600pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H562K TDK C1608C0G1H562J |
+| C4 | 0 | Not installed, ceramic capacitor (1206) |
+| C5 | 0 | Not installed, ceramic capacitor (0805) |
+| C6-C11 | 6 | 10µF ±10%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E106K TDK C3216X5R1E106M |
+| C12 | 0 | Not installed, electrolytic capacitor (D = 11mm) |
+| D1 | 1 | 18V, 600W transient voltage suppressor (SMB) Fairchild SMBJ18A |
+| D2 | 0 | Not installed, Schottky diode (SMA) |
 
 ## Evaluate: MAX15096/MAX15096A/MAX15096D
 
@@ -38,24 +38,24 @@ Ordering Information appears at end of data sheet.
 - Proven	PCB	Layout
 - Fully	Assembled	and	Tested
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                      |
-|------------------------------------|-------|--------------------------------------------------|
-| D3                                 |     0 | Not installed, Schottky diode (SOD523)           |
-| GATE, GDRV, REG, TIMER, UV/OV, VCC |     6 | Red test points                                  |
-| GND (x2), IN, OUT                  |     4 | Banana jacks                                     |
-| JU1                                |     1 | 3-pin header                                     |
-| JU2-JU5                            |     4 | 2-pin headers                                    |
-| Q1                                 |     1 | 30V, 65A n-channel MOSFET (DPAK) IRF IRLR8721PbF |
-| R1                                 |     1 | 178kΩ ±1% resistor (0603)                        |
-| R2                                 |     1 | 15kΩ ±1% resistor (0603)                         |
-| R3                                 |     1 | 10Ω ±5% resistor (0603)                          |
-| R4                                 |     1 | 10Ω ±5% resistor (0603)                          |
-| R5                                 |     1 | 41.2kΩ ±5% resistor (0603)                       |
-| R6                                 |     1 | 500kΩ potentiometer                              |
-| R7-R9                              |     3 | 100kΩ ±5% resistors (0603)                       |
-| R10                                |     1 | 49.9Ω ±1% resistor (0603)                        |
-| R11                                |     1 | 50kΩ potentiometer                               |
-| R12                                |     1 | 0Ω resistor (0603)                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D3 | 0 | Not installed, Schottky diode (SOD523) |
+| GATE, GDRV, REG, TIMER, UV/OV, VCC | 6 | Red test points |
+| GND (x2), IN, OUT | 4 | Banana jacks |
+| JU1 | 1 | 3-pin header |
+| JU2-JU5 | 4 | 2-pin headers |
+| Q1 | 1 | 30V, 65A n-channel MOSFET (DPAK) IRF IRLR8721PbF |
+| R1 | 1 | 178kΩ ±1% resistor (0603) |
+| R2 | 1 | 15kΩ ±1% resistor (0603) |
+| R3 | 1 | 10Ω ±5% resistor (0603) |
+| R4 | 1 | 10Ω ±5% resistor (0603) |
+| R5 | 1 | 41.2kΩ ±5% resistor (0603) |
+| R6 | 1 | 500kΩ potentiometer |
+| R7-R9 | 3 | 100kΩ ±5% resistors (0603) |
+| R10 | 1 | 49.9Ω ±1% resistor (0603) |
+| R11 | 1 | 50kΩ potentiometer |
+| R12 | 1 | 0Ω resistor (0603) |
 
 <!-- image -->
 
@@ -65,18 +65,18 @@ Ordering Information appears at end of data sheet.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| U1            |     1 | 6A hot-swap solution (16 WLP) Maxim MAX15096GWE+ or Maxim MAX15096AGWE+ or Maxim MAX15096DGWE+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | 6A hot-swap solution (16 WLP) Maxim MAX15096GWE+ or Maxim MAX15096AGWE+ or Maxim MAX15096DGWE+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| STMicroelectronics                     | 408-452-8585 | www.us.st.com               |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| STMicroelectronics | 408-452-8585 | www.us.st.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX15096 when contacting these component suppliers.
 
@@ -120,17 +120,17 @@ where	I CB is	in	A	and	R CB (the resistor between CB and ground)	is	in	Ω.
 
 ## Table 1. JU1 Jumper Selection (CB)
 
-| SHUNT POSITION   | CB PIN CONNECTED TO   | CURRENT LIMIT   |
-|------------------|-----------------------|-----------------|
-| 1-2*             | R5                    | 12A             |
-| 2-3              | R11                   | Adjustable      |
+| SHUNT POSITION | CB PIN CONNECTED TO | CURRENT LIMIT |
+| - | - | - |
+| 1-2* | R5 | 12A |
+| 2-3 | R11 | Adjustable |
 
 *Default position.
 
-| DESIGNATION   |   QTY | DESCRIPTION                  |
-|---------------|-------|------------------------------|
-| -             |     5 | Shunts                       |
-| -             |     1 | PCB: MAX15096 EVALUATION KIT |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX15096 EVALUATION KIT |
 
 ## MAX15096/A/D Evaluation Kits
 
@@ -152,17 +152,17 @@ The  EV  kit  provides  an  option  to  configure  the  undervoltage/overvoltage
 
 ## Table 2. JU2 and JU3 Jumpers Selection
 
-| SHUNT POSITION      | EN/ PRSNT CONNECTIONS                | EV KIT OPERATION           |
-|---------------------|--------------------------------------|----------------------------|
+| SHUNT POSITION | EN/ PRSNT CONNECTIONS | EV KIT OPERATION |
+| - | - | - |
 | Not installed (JU2) | EN pulled to REG with a 100kΩ pullup | OUT enabled with PRSNT low |
-| Installed (JU3)     | PRSNT forced to GND                  | OUT enabled with EN high   |
+| Installed (JU3) | PRSNT forced to GND | OUT enabled with EN high |
 
 ## Table 3. JU4 and JU5 Jumpers Selection
 
-| SHUNT POSITION      | TIMER CONNECTED TO   | t FCD      |
-|---------------------|----------------------|------------|
-| Not installed (JU4) | R6                   | Adjustable |
-| Installed (JU5)     | REG                  | 200ns      |
+| SHUNT POSITION | TIMER CONNECTED TO | t FCD |
+| - | - | - |
+| Not installed (JU4) | R6 | Adjustable |
+| Installed (JU5) | REG | 200ns |
 
 ## Evaluate: MAX15096/MAX15096A/MAX15096D
 
@@ -210,10 +210,10 @@ Figure 6. MAX15096 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
-| MAX15096EVKIT#   | EV Kit |
-| MAX15096AEVKIT#  | EV Kit |
+| PART | TYPE |
+| - | - |
+| MAX15096EVKIT# | EV Kit |
+| MAX15096AEVKIT# | EV Kit |
 | MAX15096DEVKIT#* | EV Kit |
 
 Evaluate: MAX15096/MAX15096A/MAX15096D
@@ -222,9 +222,9 @@ Evaluate: MAX15096/MAX15096A/MAX15096D
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

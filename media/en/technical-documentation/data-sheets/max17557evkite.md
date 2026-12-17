@@ -69,19 +69,19 @@ The  MAX17557EVKITE#  provides  a  proven  design  to evaluate  the  MAX17557  h
 
 Table 1. Converter EN Jumper (JU3) Settings
 
-| JUMPER   | SHUNT POSITION   | EN PIN            | MAX17557 OUTPUT   |
-|----------|------------------|-------------------|-------------------|
-| JU3      | Not installed    | Floating          | Always ON         |
-| JU3      | 2-3              | Connected to SGND | Disabled          |
+| JUMPER | SHUNT POSITION | EN PIN | MAX17557 OUTPUT |
+| - | - | - | - |
+| JU3 | Not installed | Floating | Always ON |
+| JU3 | 2-3 | Connected to SGND | Disabled |
 
 *Default position.
 
 Table 2. Mode Selection Jumper (JU1) Settings
 
-| JUMPER   | SHUNT POSITION   | MODE/SYNC PIN       | MAX17557 MODE OF OPERATION   |
-|----------|------------------|---------------------|------------------------------|
-| JU1      | 1-2              | Connected to VCCINT | DCM                          |
-| JU1      | 2-3*             | Connected to SGND   | PWM                          |
+| JUMPER | SHUNT POSITION | MODE/SYNC PIN | MAX17557 MODE OF OPERATION |
+| - | - | - | - |
+| JU1 | 1-2 | Connected to VCCINT | DCM |
+| JU1 | 2-3* | Connected to SGND | PWM |
 
 *Default position.
 
@@ -123,17 +123,17 @@ The soft-start time (t SS ) is related to the capacitor (C SS ) connected at SS 
 
 ## Table 3. Overcurrent Protection Jumper (JU2) Settings
 
-| JUMPER   | SHUNT POSITION   | MODE/SYNC PIN       | MODE OF MAX17557 OVERCURRENT PROTECTION   |
-|----------|------------------|---------------------|-------------------------------------------|
-| JU2      | 1-2              | Connected to VCCINT | Latch-off mode                            |
-| JU2      | 2-3*             | Connected to SGND   | Foldback mode                             |
+| JUMPER | SHUNT POSITION | MODE/SYNC PIN | MODE OF MAX17557 OVERCURRENT PROTECTION |
+| - | - | - | - |
+| JU2 | 1-2 | Connected to VCCINT | Latch-off mode |
+| JU2 | 2-3* | Connected to SGND | Foldback mode |
 
 ## Table 4. Soft-Stop Jumper (JU4) Settings
 
-| JUMPER   | SHUNT POSITION   | SSTPE PIN           | MAX17557 SOFT-STOP FUNCTIONALITY   |
-|----------|------------------|---------------------|------------------------------------|
-| JU4      | 1-2              | Connected to VCCINT | Enabled                            |
-| JU4      | 2-3*             | Connected to SGND   | Disabled                           |
+| JUMPER | SHUNT POSITION | SSTPE PIN | MAX17557 SOFT-STOP FUNCTIONALITY |
+| - | - | - | - |
+| JU4 | 1-2 | Connected to VCCINT | Enabled |
+| JU4 | 2-3* | Connected to SGND | Disabled |
 
 *Default position.
 
@@ -261,18 +261,18 @@ Evaluates: MAX17557 in 5V
 
 ## Component Suppliers
 
-| SUPPLIER            | WEBSITE                |
-|---------------------|------------------------|
-| Coilcraft, Inc.     | www.coilcraft.com      |
-| Murata Americas     | www.murataamericas.com |
-| Panasonic Corp.     | www.panasonic.com      |
-| Renesas Electronics | www.renesas.com        |
-| Diodes Inc.         | www.diodes.com         |
-| Yageo Corp.         | www.yageo.com          |
-| TDK                 | www.tdk.com            |
-| Taiyo Yuden         | www.ty-top.com         |
-| Comchip             | www.comchiptech.com    |
-| SullinsCorp         | www.sullinscorp.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft, Inc. | www.coilcraft.com |
+| Murata Americas | www.murataamericas.com |
+| Panasonic Corp. | www.panasonic.com |
+| Renesas Electronics | www.renesas.com |
+| Diodes Inc. | www.diodes.com |
+| Yageo Corp. | www.yageo.com |
+| TDK | www.tdk.com |
+| Taiyo Yuden | www.ty-top.com |
+| Comchip | www.comchiptech.com |
+| SullinsCorp | www.sullinscorp.com |
 
 Note:
 
@@ -280,8 +280,8 @@ Indicate that you are using the MAX17557 when contacting these component supplie
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17557EVKITE# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -292,53 +292,53 @@ Output-Voltage Application
 
 ## MAX17557EVKITE# Bill of Materials
 
-|   S. No | DESIGNATOR               | DESCRIPTION                                               |   QUALITY | MANUFACTURER PART NUMBER       |
-|---------|--------------------------|-----------------------------------------------------------|-----------|--------------------------------|
-|       1 | C3, C14, C17             | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603)           |         3 | MURATA GRM188R72A104KA35       |
-|       2 | C4, C15                  | 150pF, 5%, 100V, COG, Ceramic capacitor (0402)            |         2 | TDK C1005C0G2A151J050BA        |
-|       3 | C11                      | 150uF, 20%, 80V, Electrolytic capacitor                   |         1 | PANASONIC EEV-FK1K151Q         |
-|       4 | C12, C13                 | 4.7µF, 10%, 100V, X7R, Ceramic capacitor (1206)           |         2 | MURATA GRM31CZ72A475KE11       |
-|       5 | C18                      | 15000pF,10%,50V,X7R,0402,Ceramic capacitor(0402)          |         1 | MURATA GRM155R71H153KA12       |
-|       6 | C20                      | 0.01µF, 10%, 50V, X7R, Ceramic capacitor (0402)           |         1 | MURATA GRM155R71H103KA88       |
-|       7 | C21                      | 100pF, 5%, 50V, COG, Ceramic capacitor (0402)             |         1 | MURATA GRM1555C1H101JA01       |
-|       8 | C22                      | 1UF, 10%, 16V, X7R, Ceramic capacitor (0603)              |         1 | MURATA GRM188R71C105KA12       |
-|       9 | C23                      | 10UF, 10%, 10V, X7R, Ceramic capacitor (0805)             |         1 | TAIYO YUDEN LMK212AB7106KG     |
-|      10 | C24                      | 0.47UF, 10%, 16V, X7R, Ceramic capacitor (0603)           |         1 | MURATA GRM188R71C474KA88       |
-|      11 | C27, C32                 | 0.1UF, 10%, 16V, X7R, Ceramic capacitor (0402)            |         2 | MURATA GCM155R71C104KA55       |
-|      12 | C28                      | 180µF 20%, 6.3V ,X7R,Ceramic capacitor (1210)             |         1 | PANASONIC EEF-SE0J181R         |
-|      13 | C30, C31                 | 22UF, 20%, 25V, X7R, Ceramic capacitor (1210)             |         2 | MURATA GRM32ER71E226ME15       |
-|      14 | D1                       | ZENER DIODE, VZ=4.7V, IZ=0.005A                           |         1 | COMCHIP CZRU52C4V7             |
-|      15 | D2                       | SCHOTTKY DIODE PIV=100V; IF=1A                            |         1 | DIODES INCORPORATED DFLS1100-7 |
-|      16 | L1                       | INDUCTOR, 3.3µH, 19.4A (7mm x 7mm)                        |         1 | COILCRAFT XAL7070-332ME        |
-|      17 | Q1                       | N-CHANNEL POWER MOSFET(LFPAK) PD-(45W); I-(25A); V-(60V)  |         1 | RENESAS RJK0651DPB-00#J5       |
-|      18 | Q2                       | N-CHANNEL POWER MOSFET(LFPAK) PD-(65W); I-(45A); V-(60V)  |         1 | RENESAS RJK0653DPB-00#J5       |
-|      19 | R1, R4, R9, R12-R14, R19 | 0Ω, 5%, 1/16W, Resistor (0402)                            |         7 |                                |
-|      20 | R2                       | 2.2Ω, 1%, 1/16W, Resistor (0402)                          |         1 |                                |
-|      21 | R5                       | 49.9kΩ, 1%, 1/10W, Resistor (0603)                        |         1 |                                |
-|      22 | R6                       | 13kΩ, 1%, 1/10W, Resistor (0603)                          |         1 |                                |
-|      23 | R8                       | 0.005Ω, 1%, 1W, Resistor (2010)                           |         1 | YAGEO PE2010FKE7W0R005L        |
-|      24 | R17                      | 9.53KΩ, 1%, 1/16W, Resistor (0402)                        |         1 |                                |
-|      25 | R18                      | 10KΩ, 1%, 1/16W, Resistor (0402)                          |         1 |                                |
-|      26 | R20                      | 95.3KΩ, 1%, 1/16W, Resistor (0402)                        |         1 |                                |
-|      27 | R21                      | 18.2KΩ, 1%, 1/16W, Resistor (0402)                        |         1 |                                |
-|      28 | U1                       | HIGH-EFFICIENCY SYNCHRONOUS STEP-DOWN DC-DC CONTROLLER    |         1 | MAX17557ATP+                   |
-|      29 | JU1-JU4                  | 3-pin header (36-pin header 0.1' centers )                |         4 | Sullins: PEC03SAAN             |
-|      30 | -                        | Shunts                                                    |         4 |                                |
-|      31 | C5, C6, C9, C10          | OPTIONAL: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206) |         4 | MURATA GRM31CZ72A475KE11       |
-|      32 | L2                       | OPTIONAL: INDUCTOR, 33µH, 3.6A (6mm x 6mm)                |         1 | COILCRAFT XAL6060-333ME        |
-|      33 | C1, C19, C25             | OPEN: Capacitor (0402)                                    |         0 |                                |
-|      34 | C2, C16                  | OPEN: Capacitor (0603)                                    |         0 |                                |
-|      35 | C7, C8                   | OPEN: Capacitor (1206)                                    |         0 |                                |
-|      36 | C26                      | OPEN: Capacitor (0402)                                    |         0 |                                |
-|      37 | C29                      | OPEN: Electrolytic Capacitor                              |         0 |                                |
-|      38 | C33                      | OPEN: Capacitor (0402)                                    |         0 |                                |
-|      39 | R3, R10, R11, R16        | OPEN:Resistor (0402)                                      |         0 |                                |
+| S. No | DESIGNATOR | DESCRIPTION | QUALITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C3, C14, C17 | 0.1µF, 10%, 100V, X7R, Ceramic capacitor (0603) | 3 | MURATA GRM188R72A104KA35 |
+| 2 | C4, C15 | 150pF, 5%, 100V, COG, Ceramic capacitor (0402) | 2 | TDK C1005C0G2A151J050BA |
+| 3 | C11 | 150uF, 20%, 80V, Electrolytic capacitor | 1 | PANASONIC EEV-FK1K151Q |
+| 4 | C12, C13 | 4.7µF, 10%, 100V, X7R, Ceramic capacitor (1206) | 2 | MURATA GRM31CZ72A475KE11 |
+| 5 | C18 | 15000pF,10%,50V,X7R,0402,Ceramic capacitor(0402) | 1 | MURATA GRM155R71H153KA12 |
+| 6 | C20 | 0.01µF, 10%, 50V, X7R, Ceramic capacitor (0402) | 1 | MURATA GRM155R71H103KA88 |
+| 7 | C21 | 100pF, 5%, 50V, COG, Ceramic capacitor (0402) | 1 | MURATA GRM1555C1H101JA01 |
+| 8 | C22 | 1UF, 10%, 16V, X7R, Ceramic capacitor (0603) | 1 | MURATA GRM188R71C105KA12 |
+| 9 | C23 | 10UF, 10%, 10V, X7R, Ceramic capacitor (0805) | 1 | TAIYO YUDEN LMK212AB7106KG |
+| 10 | C24 | 0.47UF, 10%, 16V, X7R, Ceramic capacitor (0603) | 1 | MURATA GRM188R71C474KA88 |
+| 11 | C27, C32 | 0.1UF, 10%, 16V, X7R, Ceramic capacitor (0402) | 2 | MURATA GCM155R71C104KA55 |
+| 12 | C28 | 180µF 20%, 6.3V ,X7R,Ceramic capacitor (1210) | 1 | PANASONIC EEF-SE0J181R |
+| 13 | C30, C31 | 22UF, 20%, 25V, X7R, Ceramic capacitor (1210) | 2 | MURATA GRM32ER71E226ME15 |
+| 14 | D1 | ZENER DIODE, VZ=4.7V, IZ=0.005A | 1 | COMCHIP CZRU52C4V7 |
+| 15 | D2 | SCHOTTKY DIODE PIV=100V; IF=1A | 1 | DIODES INCORPORATED DFLS1100-7 |
+| 16 | L1 | INDUCTOR, 3.3µH, 19.4A (7mm x 7mm) | 1 | COILCRAFT XAL7070-332ME |
+| 17 | Q1 | N-CHANNEL POWER MOSFET(LFPAK) PD-(45W); I-(25A); V-(60V) | 1 | RENESAS RJK0651DPB-00#J5 |
+| 18 | Q2 | N-CHANNEL POWER MOSFET(LFPAK) PD-(65W); I-(45A); V-(60V) | 1 | RENESAS RJK0653DPB-00#J5 |
+| 19 | R1, R4, R9, R12-R14, R19 | 0Ω, 5%, 1/16W, Resistor (0402) | 7 |  |
+| 20 | R2 | 2.2Ω, 1%, 1/16W, Resistor (0402) | 1 |  |
+| 21 | R5 | 49.9kΩ, 1%, 1/10W, Resistor (0603) | 1 |  |
+| 22 | R6 | 13kΩ, 1%, 1/10W, Resistor (0603) | 1 |  |
+| 23 | R8 | 0.005Ω, 1%, 1W, Resistor (2010) | 1 | YAGEO PE2010FKE7W0R005L |
+| 24 | R17 | 9.53KΩ, 1%, 1/16W, Resistor (0402) | 1 |  |
+| 25 | R18 | 10KΩ, 1%, 1/16W, Resistor (0402) | 1 |  |
+| 26 | R20 | 95.3KΩ, 1%, 1/16W, Resistor (0402) | 1 |  |
+| 27 | R21 | 18.2KΩ, 1%, 1/16W, Resistor (0402) | 1 |  |
+| 28 | U1 | HIGH-EFFICIENCY SYNCHRONOUS STEP-DOWN DC-DC CONTROLLER | 1 | MAX17557ATP+ |
+| 29 | JU1-JU4 | 3-pin header (36-pin header 0.1' centers ) | 4 | Sullins: PEC03SAAN |
+| 30 | - | Shunts | 4 |  |
+| 31 | C5, C6, C9, C10 | OPTIONAL: 4.7μF, 10%, 100V, X7R, Ceramic capacitor (1206) | 4 | MURATA GRM31CZ72A475KE11 |
+| 32 | L2 | OPTIONAL: INDUCTOR, 33µH, 3.6A (6mm x 6mm) | 1 | COILCRAFT XAL6060-333ME |
+| 33 | C1, C19, C25 | OPEN: Capacitor (0402) | 0 |  |
+| 34 | C2, C16 | OPEN: Capacitor (0603) | 0 |  |
+| 35 | C7, C8 | OPEN: Capacitor (1206) | 0 |  |
+| 36 | C26 | OPEN: Capacitor (0402) | 0 |  |
+| 37 | C29 | OPEN: Electrolytic Capacitor | 0 |  |
+| 38 | C33 | OPEN: Capacitor (0402) | 0 |  |
+| 39 | R3, R10, R11, R16 | OPEN:Resistor (0402) | 0 |  |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| JU1, JU2, JU4          | 2-3                    |
-| JU3                    | 1-2                    |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1, JU2, JU4 | 2-3 |
+| JU3 | 1-2 |
 
 Evaluates: MAX17557 in 5V
 
@@ -384,9 +384,9 @@ MAX17557EVKITE# Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 12/20           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

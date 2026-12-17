@@ -9,16 +9,16 @@ The EV kit is fully assembled with the device on board and incorporates input ma
 
 ## Component List
 
-| DESIGNATION                                                   |   QTY | DESCRIPTION                                                |
-|---------------------------------------------------------------|-------|------------------------------------------------------------|
-| AMAGC, AMDET, ANTSENSE, FMAGC, FMDET, FMGAIN, LDO, VBATT (x2) |     9 | Red test points Keystone 5000                              |
-| AMIN, AMOUT, FMIN, FMOUT                                      |     4 | SMAconnectors Johnson 142-0701-801                         |
-| C1-C3, C5, C9, C12                                            |     6 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM188R71E104K |
-| C4                                                            |     1 | 0.47µF ±10% ceramic capacitor (0603) Murata GRM188R61A474K |
-| C7                                                            |     1 | 2700pF ±5% ceramic capacitor (0603) Murata GRM18885C1H272J |
-| C8                                                            |     1 | 10µF ±10% tantalum capacitor AVX TAJA106K010R              |
-| C10                                                           |     1 | 10µF ±10% tantalum capacitor AVX TAJC106K035R              |
-| C11                                                           |     1 | 100pF ±5% ceramic capacitor (0603) Murata GRM1885C1H101J   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AMAGC, AMDET, ANTSENSE, FMAGC, FMDET, FMGAIN, LDO, VBATT (x2) | 9 | Red test points Keystone 5000 |
+| AMIN, AMOUT, FMIN, FMOUT | 4 | SMAconnectors Johnson 142-0701-801 |
+| C1-C3, C5, C9, C12 | 6 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM188R71E104K |
+| C4 | 1 | 0.47µF ±10% ceramic capacitor (0603) Murata GRM188R61A474K |
+| C7 | 1 | 2700pF ±5% ceramic capacitor (0603) Murata GRM18885C1H272J |
+| C8 | 1 | 10µF ±10% tantalum capacitor AVX TAJA106K010R |
+| C10 | 1 | 10µF ±10% tantalum capacitor AVX TAJC106K035R |
+| C11 | 1 | 100pF ±5% ceramic capacitor (0603) Murata GRM1885C1H101J |
 
 ## Features
 
@@ -30,22 +30,22 @@ The EV kit is fully assembled with the device on board and incorporates input ma
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                             |
-|------------------|-------|---------------------------------------------------------|
-| C13              |     1 | 27pF ±5% ceramic capacitor (0603) Murata GRM1885C1H270J |
-| C30              |     1 | 56pF ±5% ceramic capacitor (0603) Murata GRM1885C1H560J |
-| GND              |     2 | Black test points Keystone 5001                         |
-| L1               |     1 | 82nH ±5% inductor (1008) Murata LQW2UAS82NJ00           |
-| L5               |     1 | 470nH ±5% inductor (0805) TOKO LL2012-FHLR47J           |
-| R1, R3, R10, R11 |     0 | Not installed, resistors                                |
-| R2               |     1 | 10kΩ ±5% resistor (0603)                                |
-| R4               |     1 | 43kΩ ±5% resistor (0603)                                |
-| R5               |     1 | 62Ω ±5% resistor (0603)                                 |
-| R6               |     1 | 20kΩ ±5% resistor(0603)                                 |
-| R7               |     1 | 105Ω ±1% resistor (0603)                                |
-| R8               |     1 | 0Ω ±5% resistor (0603)                                  |
-| R9               |     1 | 100kΩ ±5% resistor                                      |
-| R17              |     1 | 51Ω ±5% resistor (0603)                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 27pF ±5% ceramic capacitor (0603) Murata GRM1885C1H270J |
+| C30 | 1 | 56pF ±5% ceramic capacitor (0603) Murata GRM1885C1H560J |
+| GND | 2 | Black test points Keystone 5001 |
+| L1 | 1 | 82nH ±5% inductor (1008) Murata LQW2UAS82NJ00 |
+| L5 | 1 | 470nH ±5% inductor (0805) TOKO LL2012-FHLR47J |
+| R1, R3, R10, R11 | 0 | Not installed, resistors |
+| R2 | 1 | 10kΩ ±5% resistor (0603) |
+| R4 | 1 | 43kΩ ±5% resistor (0603) |
+| R5 | 1 | 62Ω ±5% resistor (0603) |
+| R6 | 1 | 20kΩ ±5% resistor(0603) |
+| R7 | 1 | 105Ω ±1% resistor (0603) |
+| R8 | 1 | 0Ω ±5% resistor (0603) |
+| R9 | 1 | 100kΩ ±5% resistor |
+| R17 | 1 | 51Ω ±5% resistor (0603) |
 
 <!-- image -->
 
@@ -55,20 +55,20 @@ Evaluates: MAX2180A
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                           |
-|---------------|-------|-------------------------------------------------------|
-| U1            |     1 | AM/FM automotive LNA (24 TQFN-EP*) Maxim MAX2180AETG+ |
-| -             |     5 | 4-40, 3/16 machine screws McMaster-Carr 91773A105     |
-| -             |     5 | 4-40, 5/16 machine screws McMaster-Carr 90273A107     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | AM/FM automotive LNA (24 TQFN-EP*) Maxim MAX2180AETG+ |
+| - | 5 | 4-40, 3/16 machine screws McMaster-Carr 91773A105 |
+| - | 5 | 4-40, 5/16 machine screws McMaster-Carr 90273A107 |
 
 ## Component Suppliers
 
-| SUPPLIER                   | PHONE        | WEBSITE                |
-|----------------------------|--------------|------------------------|
-| AVX North America          | 864-967-2150 | www.avx.com            |
-| Keystone Electronics Corp. | 800-221-5510 | www.keyelco.com        |
-| Murata Americas            | 800-241-6514 | www.murataamericas.com |
-| TOKOAmerica, Inc.          | 847-297-0070 | www.tokoam.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX North America | 864-967-2150 | www.avx.com |
+| Keystone Electronics Corp. | 800-221-5510 | www.keyelco.com |
+| Murata Americas | 800-241-6514 | www.murataamericas.com |
+| TOKOAmerica, Inc. | 847-297-0070 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX2180A when contacting these component suppliers.
 
@@ -101,11 +101,11 @@ Evaluates: MAX2180A
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| -             |     5 | 4-40 female standoffs, 1/4in hex x 3/8in McMaster-Carr 91780A163 |
-| -             |     1 | Metal heat sink, aluminum base                                   |
-| -             |     1 | PCB: MAX2180A EVALUATION KIT#                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| - | 5 | 4-40 female standoffs, 1/4in hex x 3/8in McMaster-Carr 91780A163 |
+| - | 1 | Metal heat sink, aluminum base |
+| - | 1 | PCB: MAX2180A EVALUATION KIT# |
 
 ## Detailed Description of Hardware
 
@@ -143,15 +143,15 @@ Two-tone distortion of the FM amplifier can be measured using a power combiner t
 
 ## Table 1. Control Performance with Test Points
 
-| TEST POINT   | FUNCTION                   | DESCRIPTION                                                                                                                          |
-|--------------|----------------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| AMAGC        | AMAGC loop control voltage | Applying a DC control voltage toAMAGC allows the user to override theAGC loop. 5V gives maximum gain; 0V gives minimum gain.         |
-| AMDET        | AMAGC threshold            | Sets theAMAGC threshold. Refer to the MAX2180A IC data sheet. Default value on the EV kit is 83dBµV (typ) (R11 = open).              |
-| ANTSENSE     | Antenna sense              | Disables the device and sets the supply current to 20mA (typ) if the antenna fault is detected. Refer to the MAX2180A IC data sheet. |
-| FMAGC        | FMAGC loop control voltage | Applying a DC control voltage to FMAGC allows the user to override theAGC loop. 0V gives maximum gain; 5V gives minimum gain.        |
-| FMDET        | FMAGC threshold            | Sets the FMAGC threshold. Refer to the MAX2180A IC data sheet. Default value on the EV kit is 99dBµV (typ) (R4 = 43kΩ).              |
-| FMGAIN       | FM gain control            | Sets the maximum value of FM gain (FMAGC = 0V). Default setting on the EV kit is 6dB (typ) (R2 = 10kΩ).                              |
-| LDO          | Regulated voltage          | Allows measurement of internal regulator voltage.                                                                                    |
+| TEST POINT | FUNCTION | DESCRIPTION |
+| - | - | - |
+| AMAGC | AMAGC loop control voltage | Applying a DC control voltage toAMAGC allows the user to override theAGC loop. 5V gives maximum gain; 0V gives minimum gain. |
+| AMDET | AMAGC threshold | Sets theAMAGC threshold. Refer to the MAX2180A IC data sheet. Default value on the EV kit is 83dBµV (typ) (R11 = open). |
+| ANTSENSE | Antenna sense | Disables the device and sets the supply current to 20mA (typ) if the antenna fault is detected. Refer to the MAX2180A IC data sheet. |
+| FMAGC | FMAGC loop control voltage | Applying a DC control voltage to FMAGC allows the user to override theAGC loop. 0V gives maximum gain; 5V gives minimum gain. |
+| FMDET | FMAGC threshold | Sets the FMAGC threshold. Refer to the MAX2180A IC data sheet. Default value on the EV kit is 99dBµV (typ) (R4 = 43kΩ). |
+| FMGAIN | FM gain control | Sets the maximum value of FM gain (FMAGC = 0V). Default setting on the EV kit is 6dB (typ) (R2 = 10kΩ). |
+| LDO | Regulated voltage | Allows measurement of internal regulator voltage. |
 
 ## Layout Considerations
 
@@ -191,8 +191,8 @@ Figure 4. MAX2180A EV Kit PCB Layout-Bottom Copper
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2180AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -201,9 +201,9 @@ Evaluates: MAX2180A
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-462, or visit Maxim Integrated's website at www.maximintegrated.com.
 

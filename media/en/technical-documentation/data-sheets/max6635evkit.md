@@ -19,24 +19,24 @@ Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
 ## Component List
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                                                  |
-|-------------------------------------|-------|----------------------------------------------------------------------------------------------|
-| ALERTA , OVERTA , SCLK, SDATA, VIN  |     5 | PC large red test points                                                                     |
-| C1, C41, C48-C53, C57               |     9 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K |
-| C2, C3, C11, C12, C36-C39, C42, C44 |    10 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K or TDK C1608X5R1C105K   |
-| C40, C43, C45                       |     3 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) KEMET C0805C106K4PAC                         |
-| C46, C47                            |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| ALERTA , OVERTA , SCLK, SDATA, VIN | 5 | PC large red test points |
+| C1, C41, C48-C53, C57 | 9 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K or TDK C1608X7R1H104K |
+| C2, C3, C11, C12, C36-C39, C42, C44 | 10 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R71C105K or TDK C1608X5R1C105K |
+| C40, C43, C45 | 3 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) KEMET C0805C106K4PAC |
+| C46, C47 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                                                          |
-|-----------------------------------|-------|------------------------------------------------------------------------------------------------------|
-| C54, C55                          |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J             |
-| C56                               |     1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R71C333K or Taiyo Yuden EMK107BJ333KA |
-| D1, D2                            |     2 | Green LEDs (0603) Panasonic LNJ314G8TRA                                                              |
-| GND(x3)                           |     3 | PC large black test points                                                                           |
-| H1                                |     0 | Not installed, 2 x 5-pin JTAG header                                                                 |
-| JU1, JU2, JU3, JU5, JU7, JU8, JU9 |     7 | 3-pin headers                                                                                        |
-| JU4, JU6                          |     2 | 4-pin headers                                                                                        |
-| J1-J4                             |     0 | Not installed, 2-pin headers                                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C54, C55 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J |
+| C56 | 1 | 0.033 F F Q 10%, 16V X5R ceramic capacitor (0603) Murata GRM188R71C333K or Taiyo Yuden EMK107BJ333KA |
+| D1, D2 | 2 | Green LEDs (0603) Panasonic LNJ314G8TRA |
+| GND(x3) | 3 | PC large black test points |
+| H1 | 0 | Not installed, 2 x 5-pin JTAG header |
+| JU1, JU2, JU3, JU5, JU7, JU8, JU9 | 7 | 3-pin headers |
+| JU4, JU6 | 2 | 4-pin headers |
+| J1-J4 | 0 | Not installed, 2-pin headers |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maximintegrated.com.
 
@@ -56,8 +56,8 @@ Features
 
 *Contact factory for availability and processing to MIL-STD-883.
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6635EVKIT+ | EV Kit |
 
 ## MAX635 Evaluation Kit
@@ -66,59 +66,59 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION                        |   QTY | DESCRIPTION                                                |
-|------------------------------------|-------|------------------------------------------------------------|
-| L1                                 |     1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1 |
-| P1                                 |     1 | USB type-B right-angle PC-mount receptacle                 |
-| R1, R4, R6, R8, R12, R13, R15, R16 |     8 | 4.7k I Q 5% resistors (0603)                               |
-| R9, R48                            |     2 | 220 I Q 5% resistors (0805)                                |
-| R10, R11, R14, R17                 |     0 | Not installed, resistors (0603)                            |
-| R35                                |     1 | 169k I Q 1% resistor (0603)                                |
-| R36                                |     1 | 100k I Q 1% resistor (0603)                                |
-| R37, R38                           |     2 | 27 I Q 5% resistors (0603)                                 |
-| R39                                |     1 | 1.5k I Q 5% resistor (0603)                                |
-| R40                                |     1 | 2.2k I Q 5% resistor (0603                                 |
-| R41                                |     1 | 470 I Q 5% resistor (0603)                                 |
-| R42                                |     1 | 10k I Q 5% resistor (0603)                                 |
-| R43-R47                            |     0 | Not installed, resistors-shorted by PCB trace (0402)       |
-| U1                                 |     1 | 12-bit temperature sensor (8 SO) Maxim MAX6635MSA          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1 |
+| P1 | 1 | USB type-B right-angle PC-mount receptacle |
+| R1, R4, R6, R8, R12, R13, R15, R16 | 8 | 4.7k I Q 5% resistors (0603) |
+| R9, R48 | 2 | 220 I Q 5% resistors (0805) |
+| R10, R11, R14, R17 | 0 | Not installed, resistors (0603) |
+| R35 | 1 | 169k I Q 1% resistor (0603) |
+| R36 | 1 | 100k I Q 1% resistor (0603) |
+| R37, R38 | 2 | 27 I Q 5% resistors (0603) |
+| R39 | 1 | 1.5k I Q 5% resistor (0603) |
+| R40 | 1 | 2.2k I Q 5% resistor (0603 |
+| R41 | 1 | 470 I Q 5% resistor (0603) |
+| R42 | 1 | 10k I Q 5% resistor (0603) |
+| R43-R47 | 0 | Not installed, resistors-shorted by PCB trace (0402) |
+| U1 | 1 | 12-bit temperature sensor (8 SO) Maxim MAX6635MSA |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| U2            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                           |
-| U3            |     1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV)            |
-| U4            |     1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+ (Top Mark: ADW) |
-| U5            |     1 | UART-to-USB converter (32 TQFP)                                            |
-| U6            |     1 | 93C46 type (64k x 16) 3-wire EEPROM (8 SO)                                 |
-| U7-U10        |     4 | Logic level translators (10 F MAX M ) Maxim MAX1840EUB+                    |
-| Y1            |     1 | 16MHz crystal                                                              |
-| Y2            |     1 | 6MHz crystal                                                               |
-| -             |     9 | Shunts (JU1-JU9 )                                                          |
-| -             |     1 | PCB: MAX6635 EVALUATION KIT+                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
+| U4 | 1 | Adjustable output LDO regulator (5 SC70) Maxim MAX8512EXK+ (Top Mark: ADW) |
+| U5 | 1 | UART-to-USB converter (32 TQFP) |
+| U6 | 1 | 93C46 type (64k x 16) 3-wire EEPROM (8 SO) |
+| U7-U10 | 4 | Logic level translators (10 F MAX M ) Maxim MAX1840EUB+ |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 1 | 6MHz crystal |
+| - | 9 | Shunts (JU1-JU9 ) |
+| - | 1 | PCB: MAX6635 EVALUATION KIT+ |
 
 F MAX is a registered trademark of Maxim Integrated Products, Inc.
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6635 when contacting these component suppliers.
 
 ## MAX6635EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX6635.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX6635.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## MAX6635 Evaluation Kit
 
@@ -241,28 +241,28 @@ The  MAX6635  EV  kit  is  a  fully  assembled  and  tested surface-mount PCB th
 
 ## Table 1. MAX6635 EV Kit Jumper Descriptions (JU1-JU9)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                             |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2              | Connects the MAX6635 to user-supplied SDA signal at the SDATA PCB pad                                                                                                                   |
-| JU1      | 2-3*             | Connects the MAX6635 to the on-board SDA signal                                                                                                                                         |
-| JU2      | 1-2              | Connects the MAX6635 to user-supplied SCL at the SCLK PCB pad                                                                                                                           |
-| JU2      | 2-3*             | Connects the MAX6635 to the on-board SCL signal                                                                                                                                         |
-| JU3      | 1-2              | Connects OVERT signal to user accessible OVERTA PCB pad                                                                                                                                 |
-| JU3      | 2-3*             | Connects the MAX6635 OVERT signal to the on-board controller                                                                                                                            |
-| JU4      | 1-2              | MAX6633: Connects pin A3 to VCC, logic-high                                                                                                                                             |
-| JU4      | 1-3              | MAX6633: Connects pin A3 to GND, logic-low                                                                                                                                              |
-| JU4      | 1-4*             | MAX6634: Connects ALERT to user-accessible OVERTA PCB pad or on-board SMBus/I 2 C interface MAX6635: Connects OVERT to user-accessible OVERTA PCB pad or on-board SMBus/I 2 C interface |
-| JU5      | 1-2              | Connects ALERT signal to user-accessible ALERTA PCB pad                                                                                                                                 |
-| JU5      | 2-3*             | Connects the MAX6635 to the ALERT on-board controller                                                                                                                                   |
-| JU6      | 1-2              | MAX6633/MAX6634: Connects pin A2 to VCC, logic-high                                                                                                                                     |
-| JU6      | 1-3              | MAX6633/MAX6634: Connects pin A2 to GND, logic-low                                                                                                                                      |
-| JU6      | 1-4*             | MAX6635: Utilizes the MAX6635 ALERT function. Connects ALERT to user accessible ALERTA PCB pad or on-board SMBus/I 2 C interface.                                                       |
-| JU7      | 1-2              | Connects pin A1 of the MAX6635 to VCC, logic-high                                                                                                                                       |
-| JU7      | 2-3*             | Connects pin A1 of the MAX6635 to GND, logic-low                                                                                                                                        |
-| JU8      | 1-2              | Connects pin A0 of the MAX6635 to VCC, logic-high                                                                                                                                       |
-| JU8      | 2-3*             | Connects pin A0 of the MAX6635 to GND, logic-low                                                                                                                                        |
-| JU9      | 1-2*             | Connects the MAX6635 to on-board +3.3V supply                                                                                                                                           |
-| JU9      | 2-3              | Connects the MAX6635 to user-supplied 3V to 5.5V supply at VIN PCB pad                                                                                                                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Connects the MAX6635 to user-supplied SDA signal at the SDATA PCB pad |
+| JU1 | 2-3* | Connects the MAX6635 to the on-board SDA signal |
+| JU2 | 1-2 | Connects the MAX6635 to user-supplied SCL at the SCLK PCB pad |
+| JU2 | 2-3* | Connects the MAX6635 to the on-board SCL signal |
+| JU3 | 1-2 | Connects OVERT signal to user accessible OVERTA PCB pad |
+| JU3 | 2-3* | Connects the MAX6635 OVERT signal to the on-board controller |
+| JU4 | 1-2 | MAX6633: Connects pin A3 to VCC, logic-high |
+| JU4 | 1-3 | MAX6633: Connects pin A3 to GND, logic-low |
+| JU4 | 1-4* | MAX6634: Connects ALERT to user-accessible OVERTA PCB pad or on-board SMBus/I 2 C interface MAX6635: Connects OVERT to user-accessible OVERTA PCB pad or on-board SMBus/I 2 C interface |
+| JU5 | 1-2 | Connects ALERT signal to user-accessible ALERTA PCB pad |
+| JU5 | 2-3* | Connects the MAX6635 to the ALERT on-board controller |
+| JU6 | 1-2 | MAX6633/MAX6634: Connects pin A2 to VCC, logic-high |
+| JU6 | 1-3 | MAX6633/MAX6634: Connects pin A2 to GND, logic-low |
+| JU6 | 1-4* | MAX6635: Utilizes the MAX6635 ALERT function. Connects ALERT to user accessible ALERTA PCB pad or on-board SMBus/I 2 C interface. |
+| JU7 | 1-2 | Connects pin A1 of the MAX6635 to VCC, logic-high |
+| JU7 | 2-3* | Connects pin A1 of the MAX6635 to GND, logic-low |
+| JU8 | 1-2 | Connects pin A0 of the MAX6635 to VCC, logic-high |
+| JU8 | 2-3* | Connects pin A0 of the MAX6635 to GND, logic-low |
+| JU9 | 1-2* | Connects the MAX6635 to on-board +3.3V supply |
+| JU9 | 2-3 | Connects the MAX6635 to user-supplied 3V to 5.5V supply at VIN PCB pad |
 
 ## MAX6635 Evaluation Kit
 
@@ -274,33 +274,33 @@ The MAX6635 EV kit provides an on-board SMBus/I 2 C interface  and  is  connecte
 
 ## Table 2. Component Suppliers
 
-| SHUNT POSITION   | MAX6635 SDA PIN                               | SDA SOURCE                                |
-|------------------|-----------------------------------------------|-------------------------------------------|
-| 1-2              | Connects to SDATA PCB pad                     | SDA signal supplied by an external source |
-| 2-3              | Connects to EV kit level translator circuitry | SDA supplied by USB Interface             |
+| SHUNT POSITION | MAX6635 SDA PIN | SDA SOURCE |
+| - | - | - |
+| 1-2 | Connects to SDATA PCB pad | SDA signal supplied by an external source |
+| 2-3 | Connects to EV kit level translator circuitry | SDA supplied by USB Interface |
 
 ## Table 3. Operating Mode
 
-| SHUNT POSITION   | MAX6635 SCL PIN                               | SCL SOURCE                                |
-|------------------|-----------------------------------------------|-------------------------------------------|
-| 1-2              | Connects to SCLK PCB pad                      | SCL signal supplied by an external source |
-| 2-3              | Connects to EV kit level translator circuitry | SCL supplied by USB Interface             |
+| SHUNT POSITION | MAX6635 SCL PIN | SCL SOURCE |
+| - | - | - |
+| 1-2 | Connects to SCLK PCB pad | SCL signal supplied by an external source |
+| 2-3 | Connects to EV kit level translator circuitry | SCL supplied by USB Interface |
 
 ## Table 4. OVERT Configuration (JU3, JU4)
 
-| SHUNT POSITION   | SHUNT POSITION   |                                    |                                         |
-|------------------|------------------|------------------------------------|-----------------------------------------|
-| JU3              | JU4              | MAX6635 OVERT PIN                  | EV KIT FUNCTION                         |
-| 1-2              | 1-4              | Connects to OVERTA PCB pad         | Signal monitored at OVERTA PCB pad      |
-| 2-3              | 1-4              | Connects to EV kit microcontroller | Signal monitored by on-board controller |
+| SHUNT POSITION | SHUNT POSITION |  |  |
+| - | - | - | - |
+| JU3 | JU4 | MAX6635 OVERT PIN | EV KIT FUNCTION |
+| 1-2 | 1-4 | Connects to OVERTA PCB pad | Signal monitored at OVERTA PCB pad |
+| 2-3 | 1-4 | Connects to EV kit microcontroller | Signal monitored by on-board controller |
 
 ## Table 5. ALERT Configuration (JU5, JU6)
 
-| SHUNT POSITION   | SHUNT POSITION   | MAX6635 ALERT                      | EV KIT FUNCTION                         |
-|------------------|------------------|------------------------------------|-----------------------------------------|
-| JU5              | JU6              | PIN                                | EV KIT FUNCTION                         |
-| 1-2              | 1-4              | Connects to ALERTA PCB pad         | Signal monitored at OVERTA PCB pad      |
-| 2-3              | 1-4              | Connects to EV kit microcontroller | Signal monitored by on-board controller |
+| SHUNT POSITION | SHUNT POSITION | MAX6635 ALERT | EV KIT FUNCTION |
+| - | - | - | - |
+| JU5 | JU6 | PIN | EV KIT FUNCTION |
+| 1-2 | 1-4 | Connects to ALERTA PCB pad | Signal monitored at OVERTA PCB pad |
+| 2-3 | 1-4 | Connects to EV kit microcontroller | Signal monitored by on-board controller |
 
 ## User-Supplied SMBus/I 2 C Interface (JU1, JU2)
 
@@ -326,20 +326,20 @@ Jumper  JU9  selects  between  the  MAX6635  EV  kit's power-supply options; eit
 
 ## Table 6. MAX6635 Slave ID Address Configuration (JU7, JU8)
 
-| SHUNT POSITION   | SHUNT POSITION   | SMBus/I 2 C SLAVE ADDRESS   |
-|------------------|------------------|-----------------------------|
-| JU7              | JU8              | SMBus/I 2 C SLAVE ADDRESS   |
-| 1-2              | 1-2              | 0x96                        |
-| 1-2              | 2-3              | 0x94                        |
-| 2-3              | 1-2              | 0x92                        |
-| 2-3              | 2-3              | 0x90                        |
+| SHUNT POSITION | SHUNT POSITION | SMBus/I 2 C SLAVE ADDRESS |
+| - | - | - |
+| JU7 | JU8 | SMBus/I 2 C SLAVE ADDRESS |
+| 1-2 | 1-2 | 0x96 |
+| 1-2 | 2-3 | 0x94 |
+| 2-3 | 1-2 | 0x92 |
+| 2-3 | 2-3 | 0x90 |
 
 ## Table 7. MAX6635 EV Kit Power-Supply Connections (JU9)
 
-| SHUNT POSITION   | MAX6635 VCC PIN            | VCC SOURCE                   |
-|------------------|----------------------------|------------------------------|
-| 1-2              | Connects to on-board +3.3V | USB circuitry                |
-| 2-3              | Connects to VIN PCB pad    | External source (3V to 5.5V) |
+| SHUNT POSITION | MAX6635 VCC PIN | VCC SOURCE |
+| - | - | - |
+| 1-2 | Connects to on-board +3.3V | USB circuitry |
+| 2-3 | Connects to VIN PCB pad | External source (3V to 5.5V) |
 
 ## Evaluating the MAX6633/MAX6634
 
@@ -353,20 +353,20 @@ To  evaluate  the  MAX6633  or  MAX6634,  replace  the MAX6635 (U1). After launc
 
 ## Table 8. Jumper JU4 Configuration
 
-| SHUNT POSITION   | PART    | SIGNAL FUNCTION                                                        |
-|------------------|---------|------------------------------------------------------------------------|
-| 1-2              | MAX6633 | Connects pin A3 to VCC, logic-high; sets slave ID address              |
-| 1-3              | MAX6633 | Connects pin A3 to GND, logic-low; sets slave ID address               |
-| 1-4              | MAX6634 | Connects ALERT output to either external signal or on-board controller |
-| 1-4              | MAX6635 | Connects OVERT output to either external signal or on-board controller |
+| SHUNT POSITION | PART | SIGNAL FUNCTION |
+| - | - | - |
+| 1-2 | MAX6633 | Connects pin A3 to VCC, logic-high; sets slave ID address |
+| 1-3 | MAX6633 | Connects pin A3 to GND, logic-low; sets slave ID address |
+| 1-4 | MAX6634 | Connects ALERT output to either external signal or on-board controller |
+| 1-4 | MAX6635 | Connects OVERT output to either external signal or on-board controller |
 
 ## Table 9. Jumper JU6 Configuration
 
-| SHUNT POSITION   | PART            | SIGNAL FUNCTION                                                        |
-|------------------|-----------------|------------------------------------------------------------------------|
-| 1-2              | MAX6633/MAX6634 | Connects pin A2 to VCC, logic-high; sets slave ID address              |
-| 1-3              | MAX6633/MAX6634 | Connects pin A2 to GND, logic-low; sets slave ID address               |
-| 1-4              | MAX6635         | Connects ALERT output to either external signal or on-board controller |
+| SHUNT POSITION | PART | SIGNAL FUNCTION |
+| - | - | - |
+| 1-2 | MAX6633/MAX6634 | Connects pin A2 to VCC, logic-high; sets slave ID address |
+| 1-3 | MAX6633/MAX6634 | Connects pin A2 to GND, logic-low; sets slave ID address |
+| 1-4 | MAX6635 | Connects ALERT output to either external signal or on-board controller |
 
 ## MAX6635 Evaluation Kit
 

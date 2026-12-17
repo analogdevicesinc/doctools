@@ -21,35 +21,35 @@ The  EV  kit  comes  with  the  MAX9611AUB+  installed (noninverting configurati
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9611EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                           |
-|----------------------------------------|-------|-----------------------------------------------------------------------|
-| C1, C12, C14, C20                      |     4 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K |
-| C2, C3                                 |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J    |
-| C4                                     |     1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K  |
-| C5-C10, C17, C18, C23                  |     9 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K   |
-| C11, C13, C21, C22, C24, C25, C29, C30 |     8 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K     |
-| C15, C16                               |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J    |
-| C19, C28                               |     0 | Not installed, ceramic capacitors (0805)                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14, C20 | 4 | 10 F F Q 10%, 16V X5R ceramic capacitors (0805) Murata GRM21BR61C106K |
+| C2, C3 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C4 | 1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E333K |
+| C5-C10, C17, C18, C23 | 9 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C11, C13, C21, C22, C24, C25, C29, C30 | 8 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K |
+| C15, C16 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C19, C28 | 0 | Not installed, ceramic capacitors (0805) |
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                              |
-|--------------------|-------|--------------------------------------------------------------------------|
-| C26                |     1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01L |
-| C27                |     1 | 10000pF Q 10%, 100V X7R ceramic capacitor (0603) TDK C1608X7R2A103K      |
-| H1                 |     0 | Not installed, 10-pin (2 x 5) header                                     |
-| JU1, JU2, JU3      |     3 | 3-pin headers                                                            |
-| JU4, JU5           |     2 | 5-pin headers                                                            |
-| L1                 |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                     |
-| M1                 |     1 | 1.49A, 30V p-channel MOSFET (3 SOT23) Vishay Si2303BDS-T1-E3             |
-| P1                 |     1 | USB type-B right-angle PC-mount receptacle                               |
-| OUT, RS+, RS-, SET |     4 | Test points, red                                                         |
-| R1, R2             |     2 | 27 I Q 5% resistors (0603)                                               |
-| R3, R14, R15       |     3 | 1.5k I Q 5% resistors (0603)                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C26 | 1 | 1 F F Q 10%, 100V X7R ceramic capacitor (1206) Murata GRM31CR72A105KA01L |
+| C27 | 1 | 10000pF Q 10%, 100V X7R ceramic capacitor (0603) TDK C1608X7R2A103K |
+| H1 | 0 | Not installed, 10-pin (2 x 5) header |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4, JU5 | 2 | 5-pin headers |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| M1 | 1 | 1.49A, 30V p-channel MOSFET (3 SOT23) Vishay Si2303BDS-T1-E3 |
+| P1 | 1 | USB type-B right-angle PC-mount receptacle |
+| OUT, RS+, RS-, SET | 4 | Test points, red |
+| R1, R2 | 2 | 27 I Q 5% resistors (0603) |
+| R3, R14, R15 | 3 | 1.5k I Q 5% resistors (0603) |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -63,60 +63,60 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| R4            |     1 | 470 I Q 5% resistor (0603)                                          |
-| R5            |     1 | 2.2k I Q 5% resistor (0603)                                         |
-| R6            |     1 | 10k I Q 5% resistor (0603)                                          |
-| R7            |     1 | 169k I Q 1% resistor (0603)                                         |
-| R8            |     1 | 100k I Q 1% resistor (0603)                                         |
-| R9-R13        |     0 | Not installed, resistors-shorted with PCB trace (0603)              |
-| R16, R23      |     2 | 20k I Q 1% resistors (0603)                                         |
-| R17           |     1 | 402 I Q 1% resistor (0603)                                          |
-| R18           |     1 | 4.02k I Q 1% resistor (0603)                                        |
-| R19, R20, R21 |     3 | 1M I Q 5% resistors (0603)                                          |
-| R22           |     1 | 1.65k W Q 1% resistor (0603)                                        |
-| R24           |     0 | Not installed, resistor (0603)                                      |
-| R25           |     1 | 8.06k I Q 1% resistor (0603)                                        |
-| R26           |     1 | 6.65k I Q 1% resistor (0603)                                        |
-| R27           |     1 | 0.1 I Q 1% current-sense resistor (1206) Vishay WSL1206R1000FEA     |
-| U1            |     1 | Current-sense amplifier, 12-bit ADC (10 F MAX M ) Maxim MAX9611AUB+ |
-| U2            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4 | 1 | 470 I Q 5% resistor (0603) |
+| R5 | 1 | 2.2k I Q 5% resistor (0603) |
+| R6 | 1 | 10k I Q 5% resistor (0603) |
+| R7 | 1 | 169k I Q 1% resistor (0603) |
+| R8 | 1 | 100k I Q 1% resistor (0603) |
+| R9-R13 | 0 | Not installed, resistors-shorted with PCB trace (0603) |
+| R16, R23 | 2 | 20k I Q 1% resistors (0603) |
+| R17 | 1 | 402 I Q 1% resistor (0603) |
+| R18 | 1 | 4.02k I Q 1% resistor (0603) |
+| R19, R20, R21 | 3 | 1M I Q 5% resistors (0603) |
+| R22 | 1 | 1.65k W Q 1% resistor (0603) |
+| R24 | 0 | Not installed, resistor (0603) |
+| R25 | 1 | 8.06k I Q 1% resistor (0603) |
+| R26 | 1 | 6.65k I Q 1% resistor (0603) |
+| R27 | 1 | 0.1 I Q 1% current-sense resistor (1206) Vishay WSL1206R1000FEA |
+| U1 | 1 | Current-sense amplifier, 12-bit ADC (10 F MAX M ) Maxim MAX9611AUB+ |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| U3            |     1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+            |
-| U4            |     1 | Adjustable-output LDO regulator (5 SC70) Maxim MAX8512EXK+ |
-| U5            |     1 | 1.8V LDO regulator (5 SC70) Maxim MAX8511EXK18+            |
-| U6            |     1 | Level translator (10 F MAX) Maxim MAX1840EUB+              |
-| U7            |     1 | UART-to-USB converter (32 TQFP)                            |
-| U8            |     1 | 93C46 type 3-wire EEPROM (8 SO)                            |
-| Y1            |     1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0 |
-| Y2            |     1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0  |
-| -             |     1 | USB high-speed A-to-B cables, 6ft                          |
-| -             |     5 | Shunts                                                     |
-| -             |     1 | PCB: MAX9611 EVALUATION KIT+                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | 2.5V LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U4 | 1 | Adjustable-output LDO regulator (5 SC70) Maxim MAX8512EXK+ |
+| U5 | 1 | 1.8V LDO regulator (5 SC70) Maxim MAX8511EXK18+ |
+| U6 | 1 | Level translator (10 F MAX) Maxim MAX1840EUB+ |
+| U7 | 1 | UART-to-USB converter (32 TQFP) |
+| U8 | 1 | 93C46 type 3-wire EEPROM (8 SO) |
+| Y1 | 1 | 16MHz crystal (HCM49) Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal (HCM49) Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 1 | USB high-speed A-to-B cables, 6ft |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX9611 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX9611 when contacting these component suppliers.
 
 ## MAX9611 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX9611.EXE             | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINSTALL.EXE           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX9611.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
@@ -144,14 +144,14 @@ Procedure The  EV  kit is  fully  assembled  and  tested.  Follow the steps belo
 
 ## Table 1. Jumper Description (JU1, JU2, JU3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                     |
-|----------|------------------|-----------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the device to the on-board +3.3V DC supply.            |
-| JU1      | 2-3              | Connects the device to the user-supplied +2.7V to +5.5V supply. |
-| JU2      | 1-2*             | Connects the device to the on-board SDA.                        |
-| JU2      | 2-3              | Connects the device to the user-supplied SDA.                   |
-| JU3      | 1-2*             | Connects the device to the on-board SCL.                        |
-| JU3      | 2-3              | Connects the device to the user-supplied SCL.                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the device to the on-board +3.3V DC supply. |
+| JU1 | 2-3 | Connects the device to the user-supplied +2.7V to +5.5V supply. |
+| JU2 | 1-2* | Connects the device to the on-board SDA. |
+| JU2 | 2-3 | Connects the device to the user-supplied SDA. |
+| JU3 | 1-2* | Connects the device to the on-board SCL. |
+| JU3 | 2-3 | Connects the device to the user-supplied SCL. |
 
 <!-- image -->
 
@@ -265,25 +265,25 @@ Figure 2. Example of an SMBusWriteByte Operation Using the Advanced User Interfa
 
 Table 2. Shunt Setting for SMBus/I²C Address
 
-| SHUNT POSITION   | SHUNT POSITION   |    |    |    |    |    |    |    |      | WRITE         | READ          |
-|------------------|------------------|----|----|----|----|----|----|----|------|---------------|---------------|
-| JU4 (A1)         | JU5 (A0)         | B7 | B6 | B5 | B4 | B3 | B2 | B1 | B0   | ADDRESS (hex) | ADDRESS (hex) |
-| 1-5              | 1-5              | 1  | 1  | 1  | 0  | 0  | 0  | 0  | R/ W | 0xE0          | 0xE1          |
-| 1-5              | 1-4              | 1  | 1  | 1  | 0  | 0  | 0  | 1  | R/ W | 0xE2          | 0xE3          |
-| 1-5              | 1-3              | 1  | 1  | 1  | 0  | 0  | 1  | 0  | R/ W | 0xE4          | 0xE5          |
-| 1-5              | 1-2              | 1  | 1  | 1  | 0  | 0  | 1  | 1  | R/ W | 0xE6          | 0xE7          |
-| 1-4              | 1-5              | 1  | 1  | 1  | 0  | 1  | 0  | 0  | R/ W | 0xE8          | 0xE9          |
-| 1-4              | 1-4              | 1  | 1  | 1  | 0  | 1  | 0  | 1  | R/ W | 0xEA          | 0xEB          |
-| 1-4              | 1-3              | 1  | 1  | 1  | 0  | 1  | 1  | 0  | R/ W | 0xEC          | 0xED          |
-| 1-4              | 1-2              | 1  | 1  | 1  | 0  | 1  | 1  | 1  | R/ W | 0xEE          | 0xEF          |
-| 1-3              | 1-5              | 1  | 1  | 1  | 1  | 0  | 0  | 0  | R/ W | 0xF0          | 0xF1          |
-| 1-3              | 1-4              | 1  | 1  | 1  | 1  | 0  | 0  | 1  | R/ W | 0xF2          | 0xF3          |
-| 1-3              | 1-3              | 1  | 1  | 1  | 1  | 0  | 1  | 0  | R/ W | 0xF4          | 0xF5          |
-| 1-3              | 1-2              | 1  | 1  | 1  | 1  | 0  | 1  | 1  | R/ W | 0xF6          | 0xF7          |
-| 1-2              | 1-5              | 1  | 1  | 1  | 1  | 1  | 0  | 0  | R/ W | 0xF8          | 0xF9          |
-| 1-2              | 1-4              | 1  | 1  | 1  | 1  | 1  | 0  | 1  | R/ W | 0xFA          | 0xFB          |
-| 1-2              | 1-3              | 1  | 1  | 1  | 1  | 1  | 1  | 0  | R/ W | 0xFC          | 0xFD          |
-| 1-2*             | 1-2*             | 1  | 1  | 1  | 1  | 1  | 1  | 1  | R/ W | 0xFE          | 0xFF          |
+| SHUNT POSITION | SHUNT POSITION |  |  |  |  |  |  |  |  | WRITE | READ |
+| - | - | - | - | - | - | - | - | - | - | - | - |
+| JU4 (A1) | JU5 (A0) | B7 | B6 | B5 | B4 | B3 | B2 | B1 | B0 | ADDRESS (hex) | ADDRESS (hex) |
+| 1-5 | 1-5 | 1 | 1 | 1 | 0 | 0 | 0 | 0 | R/ W | 0xE0 | 0xE1 |
+| 1-5 | 1-4 | 1 | 1 | 1 | 0 | 0 | 0 | 1 | R/ W | 0xE2 | 0xE3 |
+| 1-5 | 1-3 | 1 | 1 | 1 | 0 | 0 | 1 | 0 | R/ W | 0xE4 | 0xE5 |
+| 1-5 | 1-2 | 1 | 1 | 1 | 0 | 0 | 1 | 1 | R/ W | 0xE6 | 0xE7 |
+| 1-4 | 1-5 | 1 | 1 | 1 | 0 | 1 | 0 | 0 | R/ W | 0xE8 | 0xE9 |
+| 1-4 | 1-4 | 1 | 1 | 1 | 0 | 1 | 0 | 1 | R/ W | 0xEA | 0xEB |
+| 1-4 | 1-3 | 1 | 1 | 1 | 0 | 1 | 1 | 0 | R/ W | 0xEC | 0xED |
+| 1-4 | 1-2 | 1 | 1 | 1 | 0 | 1 | 1 | 1 | R/ W | 0xEE | 0xEF |
+| 1-3 | 1-5 | 1 | 1 | 1 | 1 | 0 | 0 | 0 | R/ W | 0xF0 | 0xF1 |
+| 1-3 | 1-4 | 1 | 1 | 1 | 1 | 0 | 0 | 1 | R/ W | 0xF2 | 0xF3 |
+| 1-3 | 1-3 | 1 | 1 | 1 | 1 | 0 | 1 | 0 | R/ W | 0xF4 | 0xF5 |
+| 1-3 | 1-2 | 1 | 1 | 1 | 1 | 0 | 1 | 1 | R/ W | 0xF6 | 0xF7 |
+| 1-2 | 1-5 | 1 | 1 | 1 | 1 | 1 | 0 | 0 | R/ W | 0xF8 | 0xF9 |
+| 1-2 | 1-4 | 1 | 1 | 1 | 1 | 1 | 0 | 1 | R/ W | 0xFA | 0xFB |
+| 1-2 | 1-3 | 1 | 1 | 1 | 1 | 1 | 1 | 0 | R/ W | 0xFC | 0xFD |
+| 1-2* | 1-2* | 1 | 1 | 1 | 1 | 1 | 1 | 1 | R/ W | 0xFE | 0xFF |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    7
 
@@ -343,9 +343,9 @@ Figure 8. MAX9611 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/10           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

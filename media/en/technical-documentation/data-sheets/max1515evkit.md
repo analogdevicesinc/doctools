@@ -7,14 +7,14 @@ In  non-DDR mode, the voltage at VOUT is pin selectable with the following optio
 
 The MAX1515 EV kit is conveniently designed with jumpers to activate the feedback selection (FBSEL0, FBSEL1), reference selection (REFIN), DDR mode (MODE), pulse-skipping mode ( SKIP ),  and  shutdown mode ( SHDN ).
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                             |
-|-----------------|-------|-----------------------------------------------------------------------------------------|
-| C1              |     1 | 22µF, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226                               |
-| C2              |     1 | 220µF, 4V, 15m Ω , 3.1A RMS POSCAP (D2E) Sanyo 4TPE220MF                                |
-| C3, C4, C8      |     3 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) Murata GRP155R71E103J TDK C1005X7R1E103K |
-| C5              |     1 | 470pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRP155R71H471K TDK C1005COG1H471J    |
-| C6, C7, C9, C11 |     4 | 1µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M                         |
-| C10             |     1 | 0.47µF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J474M                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226 |
+| C2 | 1 | 220µF, 4V, 15m Ω , 3.1A RMS POSCAP (D2E) Sanyo 4TPE220MF |
+| C3, C4, C8 | 3 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) Murata GRP155R71E103J TDK C1005X7R1E103K |
+| C5 | 1 | 470pF ±5%, 50V C0G ceramic capacitor (0402) Murata GRP155R71H471K TDK C1005COG1H471J |
+| C6, C7, C9, C11 | 4 | 1µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M |
+| C10 | 1 | 0.47µF ±20%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J474M |
 
 - ♦ 1.3V to 3.6V VIN Range
 - ♦ VOUT Range: 0.5V to 2.7V at 2.5A
@@ -27,27 +27,27 @@ The MAX1515 EV kit is conveniently designed with jumpers to activate the feedbac
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE          |
-|--------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1515EVKIT | 0°C to +70°C | 24 TQFN (4mm x 4mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| C12           |     1 | 0.01µF ±10%, 16V X7R reverse- termination ceramic capacitor (0306) TDK C0816X7R1C103K |
-| C13           |     1 | 100µF, 4V, 35m Ω , 1.4A RMS POSCAP (B2) Sanyo 4TPE100MZB                              |
-| D2, D3        |     0 | Not installed, diodes (SOD123)                                                        |
-| L1            |     1 | 1.2µH inductor (7.6mm x 7.6mm x 3mm) Sumida CDR7D28MN-1R2                             |
-| R1            |     1 | 110k Ω ±1% resistor (0402)                                                            |
-| R2, R3        |     2 | 10k Ω ±1% resistors (0402)                                                            |
-| R4            |     1 | 100k Ω ±5% resistor (0402)                                                            |
-| R5            |     1 | 10 Ω ±5% resistor (0402)                                                              |
-| R6            |     0 | Shorted trace resistor (0402)                                                         |
-| R7            |     0 | Not installed, resistor (0402)                                                        |
-| U1            |     1 | MAX1515ETG (4mm x 4mm 24-pin thin QFN)                                                |
-| None          |     6 | 3-pin headers                                                                         |
-| None          |     1 | MAX1515 evaluation kit PC board                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C12 | 1 | 0.01µF ±10%, 16V X7R reverse- termination ceramic capacitor (0306) TDK C0816X7R1C103K |
+| C13 | 1 | 100µF, 4V, 35m Ω , 1.4A RMS POSCAP (B2) Sanyo 4TPE100MZB |
+| D2, D3 | 0 | Not installed, diodes (SOD123) |
+| L1 | 1 | 1.2µH inductor (7.6mm x 7.6mm x 3mm) Sumida CDR7D28MN-1R2 |
+| R1 | 1 | 110k Ω ±1% resistor (0402) |
+| R2, R3 | 2 | 10k Ω ±1% resistors (0402) |
+| R4 | 1 | 100k Ω ±5% resistor (0402) |
+| R5 | 1 | 10 Ω ±5% resistor (0402) |
+| R6 | 0 | Shorted trace resistor (0402) |
+| R7 | 0 | Not installed, resistor (0402) |
+| U1 | 1 | MAX1515ETG (4mm x 4mm 24-pin thin QFN) |
+| None | 6 | 3-pin headers |
+| None | 1 | MAX1515 evaluation kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -111,21 +111,21 @@ See Tables 1-5 for all jumper setting descriptions on the MAX1515 EV kit.
 
 ## Table 1. Output Voltage Settings (FBSEL0/FBSEL1)
 
-| FBSEL0 JU0   | FBSEL1 JU1   | DESCRIPTION               |
-|--------------|--------------|---------------------------|
-| 2-3*         | 2-3*         | Adjustable V FB = V REFIN |
-| 2-3          | 1-2          | 1.5V                      |
-| 1-2          | 2-3          | 1.8V                      |
-| 1-2          | 1-2          | 2.5V                      |
+| FBSEL0 JU0 | FBSEL1 JU1 | DESCRIPTION |
+| - | - | - |
+| 2-3* | 2-3* | Adjustable V FB = V REFIN |
+| 2-3 | 1-2 | 1.5V |
+| 1-2 | 2-3 | 1.8V |
+| 1-2 | 1-2 | 2.5V |
 
 Note: Refer to the MAX1515 data sheet for additional information on FBSEL0/FBSEL1.
 
 ## Table 2. DDR Mode (MODE)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                       |
-|----------|------------------|-----------------------------------|
-| JU2      | 1-2*             | DDR mode (REFOUT is active)       |
-| JU2      | 2-3              | Non-DDR mode (REFOUT is disabled) |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2* | DDR mode (REFOUT is active) |
+| JU2 | 2-3 | Non-DDR mode (REFOUT is disabled) |
 
 Note: Refer to the MAX1515 data sheet for additional information on MODE.
 
@@ -133,19 +133,19 @@ Note: Refer to the MAX1515 data sheet for additional information on MODE.
 
 Table 3. REFIN Selection (REFIN)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| JU3      | 1-2*             | REFIN = VDDQ / 2 |
-| JU3      | 2-3              | REFIN = REF      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2* | REFIN = VDDQ / 2 |
+| JU3 | 2-3 | REFIN = REF |
 
 Note: Refer to the MAX1515 data sheet for additional information on REFIN.
 
 Table 4. Shutdown Control Input ( SHDN )
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                     |
-|----------|------------------|-------------------------------------------------------------------------------------------------|
-| JU4      | 1-2*             | The MAX1515 is in normal operation.                                                             |
-| JU4      | 2-3              | The MAX1515 is in low-power shutdown. REFOUT is only in shutdown when MODE is connected to GND. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | 1-2* | The MAX1515 is in normal operation. |
+| JU4 | 2-3 | The MAX1515 is in low-power shutdown. REFOUT is only in shutdown when MODE is connected to GND. |
 
 * = Default position.
 
@@ -155,21 +155,21 @@ Note: Refer to the MAX1515 data sheet for additional information on SHDN .
 
 Table 5. Pulse-Skipping Control Input ( SKIP )
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                   |
-|----------|------------------|-------------------------------|
-| JU5      | 1-2*             | Low-noise forced PWM mode     |
-| JU5      | 2-3              | Low-power pulse-skipping mode |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU5 | 1-2* | Low-noise forced PWM mode |
+| JU5 | 2-3 | Low-power pulse-skipping mode |
 
 Note: Refer to the MAX1515 data sheet for additional information on SKIP .
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| Murata     | 770-436-1300 | www.murata.com        |
-| Sanyo USA  | 619-661-6835 | www.sanyo.com         |
-| Sumida USA | 847-545-6700 | www.sumida.com        |
-| TDK        | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| Sanyo USA | 619-661-6835 | www.sanyo.com |
+| Sumida USA | 847-545-6700 | www.sumida.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX1515 when contacting these component suppliers.
 

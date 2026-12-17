@@ -7,17 +7,17 @@ The MAX2312/MAX2316 evaluation kits (EV kits) simplify testing of the MAX2312/MA
 
 The EV kits provide 50 Ω SMA connectors for all signal inputs and outputs. A varactor-based tank circuit is provided for the on-chip VCO and can be tuned by a potentiometer or an external voltage or phase locked with the on-chip phase-locked loop (PLL). PC board pads (J12, J13, J14, J15) are available for installing low-inductance oscilloscope probe points, if desired.
 
-| DESIGNATION                                                        |   QTY | DESCRIPTION                                                                                                      |
-|--------------------------------------------------------------------|-------|------------------------------------------------------------------------------------------------------------------|
-| C1, C33, C34                                                       |     3 | 47pF ±10%, 25V min ceramic capacitors (0402)                                                                     |
-| C2, C4, C8, C12, C23, C24, C25                                     |     7 | 330pF ±10%, 25V min ceramic capacitors (0402)                                                                    |
-| C3, C9, C10, C11, C13, C14, C16, C21, C22, C28, C35, C37, C38, C42 |    14 | 0.01µF ±10%, 25V min ceramic capacitors (0402)                                                                   |
-| C5                                                                 |     1 | 1.5pF ±0.1pF ceramic capacitor (0402) (MAX2312) or 5.0pF ±0.1pF ceramic capacitor (0402) (MAX2316)               |
-| C6, C7                                                             |     2 | 12pF ±5%, 25V min ceramic capaci- tors (0402) (MAX2312) or 18pF ±5%, 25V min ceramic capacitors (0402) (MAX2316) |
-| C15, C26, C32, C36, C39, C40                                       |     6 | Open                                                                                                             |
-| C19, C20                                                           |     2 | 8.0pF ±5%, 25V min ceramic capacitors (0402) (MAX2312) or 15pF ±5%, 25V min ceramic capacitor (0402) (MAX2316)   |
-| C27                                                                |     1 | 10µF ±10%, 16V min tantalum capacitor AVX TAJC106K016                                                            |
-| C29                                                                |     1 | 0.033µF ±10%, 25V min ceramic capacitor (0402)                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C33, C34 | 3 | 47pF ±10%, 25V min ceramic capacitors (0402) |
+| C2, C4, C8, C12, C23, C24, C25 | 7 | 330pF ±10%, 25V min ceramic capacitors (0402) |
+| C3, C9, C10, C11, C13, C14, C16, C21, C22, C28, C35, C37, C38, C42 | 14 | 0.01µF ±10%, 25V min ceramic capacitors (0402) |
+| C5 | 1 | 1.5pF ±0.1pF ceramic capacitor (0402) (MAX2312) or 5.0pF ±0.1pF ceramic capacitor (0402) (MAX2316) |
+| C6, C7 | 2 | 12pF ±5%, 25V min ceramic capaci- tors (0402) (MAX2312) or 18pF ±5%, 25V min ceramic capacitors (0402) (MAX2316) |
+| C15, C26, C32, C36, C39, C40 | 6 | Open |
+| C19, C20 | 2 | 8.0pF ±5%, 25V min ceramic capacitors (0402) (MAX2312) or 15pF ±5%, 25V min ceramic capacitor (0402) (MAX2316) |
+| C27 | 1 | 10µF ±10%, 16V min tantalum capacitor AVX TAJC106K016 |
+| C29 | 1 | 0.033µF ±10%, 25V min ceramic capacitor (0402) |
 
 - ' 3-Wire Interface
 - ' Differential Baseband Outputs
@@ -28,30 +28,30 @@ The EV kits provide 50 Ω SMA connectors for all signal inputs and outputs. A v
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE    | PIN-PACKAGE   |
-|---------------|----------------|---------------|
-| MAX2312 EVKIT | -40°C to +85°C | 28 QSOP       |
-| MAX2316 EVKIT | -40°C to +85°C | 28 QSOP       |
+| PART | TEMP. RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX2312 EVKIT | -40°C to +85°C | 28 QSOP |
+| MAX2316 EVKIT | -40°C to +85°C | 28 QSOP |
 
 Note: To evaluate the MAX2310 or MAX2314, order the MAX2310EVKIT or MAX2314 EV KIT, respectively.
 
 ## Component List
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                                                                                       |
-|--------------------------------------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C30                                        |     1 | 3300pF 10%, 25V min ceramic capacitor (0402)                                                                      |
-| R1, R11, R12, R31-R34                      |     8 | 0 Ω resistors (0402)                                                                                              |
-| R2, R6, R8, R14, R16, R18, R35             |     6 | 100 Ω ±5% resistors (0402)                                                                                        |
-| R3, R10                                    |     2 | 68 Ω ±5% resistors (0402)                                                                                         |
-| R4, R5, R23                                |     3 | 10k Ω ±5% resistors (0402)                                                                                        |
-| R7                                         |     1 | 49.9 Ω ±1% resistor (0402)                                                                                        |
-| R9                                         |     1 | 680 Ω ±5% resistor (0402)                                                                                         |
-| R13, R24                                   |     2 | 10k Ω Bourns variable resistors Digi-Key 3296W-104-ND                                                             |
-| R15, R17, R19, R20, R21, R25, R27-R30, R36 |    11 | Open                                                                                                              |
-| R22                                        |     1 | 47k Ω ±5% resistor (0402)                                                                                         |
-| T1                                         |     1 | Balun transformer Toko 458DB-1011                                                                                 |
-| L2                                         |     1 | 18nH ±5% inductor (MAX2312) Coilcraft 0805CS-180TJBC or 68nH ±5% inductor (MAX2316) Coilcraft 0805CS-680TJBC      |
-| L4                                         |     1 | 180nH ±10% inductor (MAX2312) Coilcraft 20805CS-181TKBC or 680nH ±10% inductor (MAX2316) Coilcraft 1008CS-681TKBC |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C30 | 1 | 3300pF 10%, 25V min ceramic capacitor (0402) |
+| R1, R11, R12, R31-R34 | 8 | 0 Ω resistors (0402) |
+| R2, R6, R8, R14, R16, R18, R35 | 6 | 100 Ω ±5% resistors (0402) |
+| R3, R10 | 2 | 68 Ω ±5% resistors (0402) |
+| R4, R5, R23 | 3 | 10k Ω ±5% resistors (0402) |
+| R7 | 1 | 49.9 Ω ±1% resistor (0402) |
+| R9 | 1 | 680 Ω ±5% resistor (0402) |
+| R13, R24 | 2 | 10k Ω Bourns variable resistors Digi-Key 3296W-104-ND |
+| R15, R17, R19, R20, R21, R25, R27-R30, R36 | 11 | Open |
+| R22 | 1 | 47k Ω ±5% resistor (0402) |
+| T1 | 1 | Balun transformer Toko 458DB-1011 |
+| L2 | 1 | 18nH ±5% inductor (MAX2312) Coilcraft 0805CS-180TJBC or 68nH ±5% inductor (MAX2316) Coilcraft 0805CS-680TJBC |
+| L4 | 1 | 180nH ±10% inductor (MAX2312) Coilcraft 20805CS-181TKBC or 680nH ±10% inductor (MAX2316) Coilcraft 1008CS-681TKBC |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products 1
 
@@ -63,30 +63,30 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION     |   QTY | DESCRIPTION                                           |
-|-----------------|-------|-------------------------------------------------------|
-| L6              |     1 | 270nH inductor Coilcraft 0805CS-271 XKBC              |
-| J1-J5, J7, J8   |     7 | SMA connectors (edge-mount) E.F. Johnson 142-0701-801 |
-| JU3, JU10, JU11 |     3 | Shunts                                                |
-| J6              |     1 | Open                                                  |
-| Q1              |     1 | Open                                                  |
-| D1              |     1 | Open                                                  |
-| D4              |     1 | Varactor diode Alpha SMV1255-003                      |
-| U1              |     1 | MAX2312EEI or MAX2316EEI                              |
-| None            |     1 | MAX2312/MAX2316 circuit board                         |
-| None            |     1 | MAX2310/MAX2312/MAX2314/ MAX2316 data sheet           |
-| None            |     1 | 20-pin ribbon cable                                   |
-| INTF2300 Board  |     1 | 3-wire programming and interface board                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L6 | 1 | 270nH inductor Coilcraft 0805CS-271 XKBC |
+| J1-J5, J7, J8 | 7 | SMA connectors (edge-mount) E.F. Johnson 142-0701-801 |
+| JU3, JU10, JU11 | 3 | Shunts |
+| J6 | 1 | Open |
+| Q1 | 1 | Open |
+| D1 | 1 | Open |
+| D4 | 1 | Varactor diode Alpha SMV1255-003 |
+| U1 | 1 | MAX2312EEI or MAX2316EEI |
+| None | 1 | MAX2312/MAX2316 circuit board |
+| None | 1 | MAX2310/MAX2312/MAX2314/ MAX2316 data sheet |
+| None | 1 | 20-pin ribbon cable |
+| INTF2300 Board | 1 | 3-wire programming and interface board |
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | FAX          |
-|------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Alpha Industries | 617-935-5150 | 617-933-2359 |
-| AVX              | 803-946-0690 | 803-626-3123 |
-| Coilcraft        | 847-639-6400 | 847-639-1469 |
-| Digi-Key         | 218-681-6674 | 218-681-3380 |
-| Toko             | 708-297-0070 | 708-699-1194 |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Toko | 708-297-0070 | 708-699-1194 |
 
 ## Quick Start
 
@@ -102,13 +102,13 @@ The following sections provide instructions for running the EV kits in CDMA mode
 
 ## Table 1. Recommended Equipment
 
-| EQUIPMENT                                                       | DESCRIPTION                                                                                                                                                                                                                         |
-|-----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RF Signal Generators (2)                                        | HP 8648A or equivalent. Capable of delivering -70dBm to -10dBm of out- put power in the 10MHz to 500MHz frequency range. One generator is required to test the receive signal path, and the other is for the refer- ence frequency. |
-| Oscilloscope                                                    | For viewing the demodulator outputs, 3-wire serial interface, and other functions                                                                                                                                                   |
-| Power Supply                                                    | Capable of providing at least 100mA at +2.7V to +5.5V                                                                                                                                                                               |
-| Additional Voltage Source for External Control of VGA Functions | Optional                                                                                                                                                                                                                            |
-| Personal Computer                                               | 486DX33 or better, with Windows95 ® or Windows98 ® operating system and a functional parallel port                                                                                                                                  |
+| EQUIPMENT | DESCRIPTION |
+| - | - |
+| RF Signal Generators (2) | HP 8648A or equivalent. Capable of delivering -70dBm to -10dBm of out- put power in the 10MHz to 500MHz frequency range. One generator is required to test the receive signal path, and the other is for the refer- ence frequency. |
+| Oscilloscope | For viewing the demodulator outputs, 3-wire serial interface, and other functions |
+| Power Supply | Capable of providing at least 100mA at +2.7V to +5.5V |
+| Additional Voltage Source for External Control of VGA Functions | Optional |
+| Personal Computer | 486DX33 or better, with Windows95 ® or Windows98 ® operating system and a functional parallel port |
 
 Windows95 and Windows98 are registered trademarks of Microsoft Corp.
 

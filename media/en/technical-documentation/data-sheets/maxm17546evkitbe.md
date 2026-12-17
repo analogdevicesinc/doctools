@@ -93,20 +93,20 @@ Table  2  lists  J2  jumper  settings  that  can  be  used  to configure  the  d
 
 ## Table 1. EN/UVLO Enable/Disable Configuration (J1)
 
-| SHUNT POSITION   | EN PIN                                                         | MAXM17546_OUTPUT                                            |
-|------------------|----------------------------------------------------------------|-------------------------------------------------------------|
-| 1-2              | Connected to GND                                               | Disabled                                                    |
-| Not installed*   | Connected to the center node of resistor-divider 3.32MΩ and R3 | Enabled, UVLO level set through the 3.32MΩ and R3 resistors |
+| SHUNT POSITION | EN PIN | MAXM17546_OUTPUT |
+| - | - | - |
+| 1-2 | Connected to GND | Disabled |
+| Not installed* | Connected to the center node of resistor-divider 3.32MΩ and R3 | Enabled, UVLO level set through the 3.32MΩ and R3 resistors |
 
 *Default position
 
 ## Table 2. MODE Description (J2)
 
-| SHUNT POSITION   | MODE PIN          | MAXM17546_MODE        |
-|------------------|-------------------|-----------------------|
-| Not installed    | Unconnected       | PFM mode of operation |
-| 1-2              | Connected to V CC | DCM mode of operation |
-| 2-3*             | Connected to GND  | PWM mode of operation |
+| SHUNT POSITION | MODE PIN | MAXM17546_MODE |
+| - | - | - |
+| Not installed | Unconnected | PFM mode of operation |
+| 1-2 | Connected to V CC | DCM mode of operation |
+| 2-3* | Connected to GND | PWM mode of operation |
 
 *Default position
 
@@ -124,11 +124,11 @@ Use  of  EMI  filter  components  as  shown  in  the  EV  kit schematic  results
 
 ## Table 3. EXTVCC Configuration (J3)
 
-| SHUNT POSITION   | EXTVCC PIN         | EXTVCC FUNCTION       |
-|------------------|--------------------|-----------------------|
-| Not installed    | Unconnected        | V CC Powered by V IN  |
-| 1-2              | Connected to GND   | V CC Powered by V IN  |
-| 2-3*             | Connected to V OUT | V CC Powered by V OUT |
+| SHUNT POSITION | EXTVCC PIN | EXTVCC FUNCTION |
+| - | - | - |
+| Not installed | Unconnected | V CC Powered by V IN |
+| 1-2 | Connected to GND | V CC Powered by V IN |
+| 2-3* | Connected to V OUT | V CC Powered by V OUT |
 
 *Default position
 
@@ -174,48 +174,48 @@ The MAXM17546EVKITBE# PCB provides an electrolytic capacitor (C24, 47µF/80V) to
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17546EVKITBE# | EV Kit |
 
 #Denotes RoHS compliant.
 
 ## MAXM17546EVKITBE# Bill of Materials
 
-|   ITEM |   QTY | DESIGNATION      | DESCRIPTION                                              | MANUFACTURER PART NUMBER - 1   | MANUFACTURER PART NUMBER - 2   |
-|--------|-------|------------------|----------------------------------------------------------|--------------------------------|--------------------------------|
-|      1 |     2 | C2, C3           | 220pF±5%, 100V, C0G ceramic capacitor (0603)             | TDK C1608C0G2A221J080AA        |                                |
-|      2 |     4 | C4-C7            | 4.7µF±10%, 50V, X7R ceramic capacitor (1206)             | MURATA GRM31CR71H475KA12       | MURATA GRM31CR71H475KA12       |
-|      3 |     4 | C8, C9, C15, C17 | 0.1µF±10%, 100V, X7R ceramic capacitor (0603)            | MURATA GCJ188R72A104KA01       | YAGEO CC0603KRX7R0BB104        |
-|      4 |     1 | C10              | 2.2pF±0.1p, 50V, X7R ceramic capacitor (0603)            | AVX 06035J2R2BBT               |                                |
-|      5 |     1 | C11              | 0.022µF±10%, 50V, X7R ceramic capacitor (0603)           | MURATA GCJ188R71H223KA01       | KEMET C0603C223K5RAC           |
-|      6 |     3 | C12-C14          | 22µF±10%, 25V, X7R ceramic capacitor (1210)              | MURATA GRM32ER71E226KE15       |                                |
-|      7 |     1 | C16              | 150pF±5%, 100V, C0G ceramic capacitor (0402)             | TDK C1005C0G2A151J050BA        |                                |
-|      8 |     1 | C24              | 47µF±20%, 80V, Aluminium Electrolytic                    | PANASONIC EEE-FK1K470P         |                                |
-|      9 |     1 | R1               | 249K Ω ±1% resistor (0603)                               | PANASONIC ERJ-3EKF2493         |                                |
-|     10 |     1 | R2               | 54.9K Ω ±1% resistor (0603)                              | VISHAY DALE CRCW060354K9FK     |                                |
-|     11 |     1 | R3               | 665K Ω ±1% resistor (0603)                               | VISHAY DALE CRCW0603665KFK     |                                |
-|     12 |     1 | R5               | 10K Ω ±1% resistor (0603)                                | VISHAY DALE CRCW060310K0FK     | PANASONIC ERJ-3EKF1002         |
-|     13 |     1 | R6               | 0 Ω ±1% resistor (0603)                                  | VISHAY DALE CRCW06030000ZS     | PANASONIC ERJ-3GEY0R00         |
-|     14 |     1 | U1               | MAXM17546 DC-DC Module                                   | MAXM17546ALY#                  |                                |
-|     15 |     1 | C1               | OPTIONAL : 220pF±5%, 100V, C0G ceramic capacitor (0603)  | TDK C1608C0G2A221J080AA        |                                |
-|     16 |     5 | C18-C22          | OPTIONAL : 4.7µF±10%, 50V, X7R ceramic capacitor (1206)  | MURATA GRM31CR71H475KA12       | MURATA GRJ31CR71H475KE11       |
-|     17 |     1 | C23              | OPTIONAL : 0.1µF±10%, 100V, X7R ceramic capacitor (0603) | MURATA GCJ188R72A104KA01       | YAGEO CC0603KRX7R0BB104        |
-|     18 |     1 | L1               | OPTIONAL : 8.2µH±20%, Inductor                           | Coilcraft XAL5050-822ME        |                                |
-|     19 |     1 | R4               | OPEN (0603)                                              |                                |                                |
+| ITEM | QTY | DESIGNATION | DESCRIPTION | MANUFACTURER PART NUMBER - 1 | MANUFACTURER PART NUMBER - 2 |
+| - | - | - | - | - | - |
+| 1 | 2 | C2, C3 | 220pF±5%, 100V, C0G ceramic capacitor (0603) | TDK C1608C0G2A221J080AA |  |
+| 2 | 4 | C4-C7 | 4.7µF±10%, 50V, X7R ceramic capacitor (1206) | MURATA GRM31CR71H475KA12 | MURATA GRM31CR71H475KA12 |
+| 3 | 4 | C8, C9, C15, C17 | 0.1µF±10%, 100V, X7R ceramic capacitor (0603) | MURATA GCJ188R72A104KA01 | YAGEO CC0603KRX7R0BB104 |
+| 4 | 1 | C10 | 2.2pF±0.1p, 50V, X7R ceramic capacitor (0603) | AVX 06035J2R2BBT |  |
+| 5 | 1 | C11 | 0.022µF±10%, 50V, X7R ceramic capacitor (0603) | MURATA GCJ188R71H223KA01 | KEMET C0603C223K5RAC |
+| 6 | 3 | C12-C14 | 22µF±10%, 25V, X7R ceramic capacitor (1210) | MURATA GRM32ER71E226KE15 |  |
+| 7 | 1 | C16 | 150pF±5%, 100V, C0G ceramic capacitor (0402) | TDK C1005C0G2A151J050BA |  |
+| 8 | 1 | C24 | 47µF±20%, 80V, Aluminium Electrolytic | PANASONIC EEE-FK1K470P |  |
+| 9 | 1 | R1 | 249K Ω ±1% resistor (0603) | PANASONIC ERJ-3EKF2493 |  |
+| 10 | 1 | R2 | 54.9K Ω ±1% resistor (0603) | VISHAY DALE CRCW060354K9FK |  |
+| 11 | 1 | R3 | 665K Ω ±1% resistor (0603) | VISHAY DALE CRCW0603665KFK |  |
+| 12 | 1 | R5 | 10K Ω ±1% resistor (0603) | VISHAY DALE CRCW060310K0FK | PANASONIC ERJ-3EKF1002 |
+| 13 | 1 | R6 | 0 Ω ±1% resistor (0603) | VISHAY DALE CRCW06030000ZS | PANASONIC ERJ-3GEY0R00 |
+| 14 | 1 | U1 | MAXM17546 DC-DC Module | MAXM17546ALY# |  |
+| 15 | 1 | C1 | OPTIONAL : 220pF±5%, 100V, C0G ceramic capacitor (0603) | TDK C1608C0G2A221J080AA |  |
+| 16 | 5 | C18-C22 | OPTIONAL : 4.7µF±10%, 50V, X7R ceramic capacitor (1206) | MURATA GRM31CR71H475KA12 | MURATA GRJ31CR71H475KE11 |
+| 17 | 1 | C23 | OPTIONAL : 0.1µF±10%, 100V, X7R ceramic capacitor (0603) | MURATA GCJ188R72A104KA01 | YAGEO CC0603KRX7R0BB104 |
+| 18 | 1 | L1 | OPTIONAL : 8.2µH±20%, Inductor | Coilcraft XAL5050-822ME |  |
+| 19 | 1 | R4 | OPEN (0603) |  |  |
 
 Evaluates: MAXM17546 5V Output
 
 ## Component Suppliers
 
-| SUPPLIER               | WEBSITE               |
-|------------------------|-----------------------|
-| Murata Americas        | www.murata.com        |
-| Panasonic Corp.        | www.panasonic.com     |
-| TDK Corp.              | www.component.tdk.com |
-| Vishay Intertechnology | www.vishay.com        |
-| Yageo                  | www.yageo.com         |
-| Coilcraft Inc          | www.coilcraft.com     |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| TDK Corp. | www.component.tdk.com |
+| Vishay Intertechnology | www.vishay.com |
+| Yageo | www.yageo.com |
+| Coilcraft Inc | www.coilcraft.com |
 
 Note: Indicate that you are using the MAXM17546 when contacting these component suppliers.
 
@@ -271,9 +271,9 @@ Figure 6. MAXM17546EVKITBE# 5V Output EV kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/19           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html .
 

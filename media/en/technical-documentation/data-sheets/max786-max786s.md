@@ -35,10 +35,10 @@ Other features include low-noise, fixed-frequency PWM operation at moderate to h
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART       | TEMP. RANGE   | PIN-PACKAGE   | V OUT   |
-|------------|---------------|---------------|---------|
-| MAX786CAI  | 0°C to +70°C  | 28 SSOP       | 3.3V    |
-| MAX786RCAI | 0°C to +70°C  | 28 SSOP       | 3.45V   |
+| PART | TEMP. RANGE | PIN-PACKAGE | V OUT |
+| - | - | - | - |
+| MAX786CAI | 0°C to +70°C | 28 SSOP | 3.3V |
+| MAX786RCAI | 0°C to +70°C | 28 SSOP | 3.45V |
 
 Ordering Information continued at end of data sheet.
 
@@ -56,19 +56,19 @@ For free samples &amp; the latest literature: http://www.maxim-ic.com, or phone 
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| V+ to GND................................................................-0.3V to 36V   | DH3 to LX3 ..............................................-0.3V to (BST3 + 0.3V)           |
-|-----------------------------------------------------------------------------------------|-------------------------------------------------------------------------------------------|
-| PGND to GND.......................................................................±2V   | DH5 to LX5 ..............................................-0.3V to (BST5 + 0.3V)           |
-| VL to GND..................................................................-0.3V to 7V  | REF, VL Short to GND................................................Momentary             |
-| BST3, BST5 to GND.................................................-0.3V to 36V          | REF Current........................................................................20mA   |
-| LX3 to BST3 ...............................................................-7V to 0.3V  | VL Current ..........................................................................50mA |
-| LX5 to BST5 ...............................................................-7V to 0.3V  | Continuous Power Dissipation (T A = +70°C)                                                |
-| Inputs/Outputs to GND                                                                   | SSOP (derate 9.52mW/°C above +70°C)....................762mW                              |
-| (D1, D2, SHDN, ON5, REF, SS5, CS5,                                                      | Operating Temperature Ranges                                                              |
-| FB5, SYNC, CS3,FB3, SS3, ON3)............-0.3V to (VL + 0.3V)                           | MAX786CAI/MAX786_CAI .................................0°C to +70°C                        |
-| VH to GND ...............................................................-0.3V to 20V   | MAX786EAI/MAX786_EAI...............................-40°C to +85°C                         |
-| Q1, Q2 to GND............................................-0.3V to (VH + 0.3V)           | Lead Temperature (soldering, 10sec) ............................+300°C                    |
-| DL3, DL5 to PGND.......................................-0.3V to (VL + 0.3V)             |                                                                                           |
+| V+ to GND................................................................-0.3V to 36V | DH3 to LX3 ..............................................-0.3V to (BST3 + 0.3V) |
+| - | - |
+| PGND to GND.......................................................................±2V | DH5 to LX5 ..............................................-0.3V to (BST5 + 0.3V) |
+| VL to GND..................................................................-0.3V to 7V | REF, VL Short to GND................................................Momentary |
+| BST3, BST5 to GND.................................................-0.3V to 36V | REF Current........................................................................20mA |
+| LX3 to BST3 ...............................................................-7V to 0.3V | VL Current ..........................................................................50mA |
+| LX5 to BST5 ...............................................................-7V to 0.3V | Continuous Power Dissipation (T A = +70°C) |
+| Inputs/Outputs to GND | SSOP (derate 9.52mW/°C above +70°C)....................762mW |
+| (D1, D2, SHDN, ON5, REF, SS5, CS5, | Operating Temperature Ranges |
+| FB5, SYNC, CS3,FB3, SS3, ON3)............-0.3V to (VL + 0.3V) | MAX786CAI/MAX786_CAI .................................0°C to +70°C |
+| VH to GND ...............................................................-0.3V to 20V | MAX786EAI/MAX786_EAI...............................-40°C to +85°C |
+| Q1, Q2 to GND............................................-0.3V to (VH + 0.3V) | Lead Temperature (soldering, 10sec) ............................+300°C |
+| DL3, DL5 to PGND.......................................-0.3V to (VL + 0.3V) |  |
 
 Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanent damage to the device. These are stress ratings only, and functional operation of the device at these or any other conditions beyond those indicated in the operational sections of the specifications is not implied. Exposure to absolute maximum rating conditions for extended periods may affect device reliability.
 
@@ -76,33 +76,33 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = 15V, GND = PGND = 0V, I VL = I REF = 0mA, SHDN = ON3 = ON5 = 5V, other digital input levels are 0V or +5V, T A = T MIN to T MAX , unless otherwise noted.)
 
-| PARAMETER                                             | CONDITIONS                                                                 |                                   | MIN                               | TYP                               | MAX                               | UNITS                             |
-|-------------------------------------------------------|----------------------------------------------------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
-| 3.3V AND 5V STEP-DOWN CONTROLLERS                     | 3.3V AND 5V STEP-DOWN CONTROLLERS                                          | 3.3V AND 5V STEP-DOWN CONTROLLERS | 3.3V AND 5V STEP-DOWN CONTROLLERS | 3.3V AND 5V STEP-DOWN CONTROLLERS | 3.3V AND 5V STEP-DOWN CONTROLLERS | 3.3V AND 5V STEP-DOWN CONTROLLERS |
-| Input Supply Range                                    |                                                                            |                                   | 5.5                               |                                   | 30                                | V                                 |
-| FB5 Output Voltage                                    | 0mV < (CS5-FB5) < 70mV, 6V < V + < 30V (includes load and line regulation) |                                   | 4.80                              | 5.08                              | 5.20                              | V                                 |
-| FB3 Output Voltage                                    | 0mV < (CS3-FB3) < 70mV, 6V < V + < 30V (includes load and line regulation) | MAX786                            | 3.17                              | 3.35                              | 3.46                              | V                                 |
-| FB3 Output Voltage                                    | 0mV < (CS3-FB3) < 70mV, 6V < V + < 30V (includes load and line regulation) | MAX786R                           | 3.32                              | 3.50                              | 3.60                              | V                                 |
-| FB3 Output Voltage                                    | 0mV < (CS3-FB3) < 70mV, 6V < V + < 30V (includes load and line regulation) | MAX786S                           | 3.46                              | 3.65                              | 3.75                              | V                                 |
-| Load Regulation                                       | Either controller (CS_ -FB_ = 0mV to 70mV)                                 |                                   |                                   | 2.5                               |                                   | %                                 |
-| Line Regulation                                       | Either controller (V+ = 6V to 30V)                                         |                                   |                                   | 0.03                              |                                   | %/V                               |
-| Current-Limit Voltage                                 | CS3-FB3 or CS5-FB5                                                         |                                   | 80                                | 100                               | 120                               | mV                                |
-| SS3/SS5 Source Current                                |                                                                            |                                   | 2.5                               | 4.0                               | 6.5                               | µA                                |
-| SS3/SS5 Fault Sink Current                            |                                                                            |                                   | 2                                 |                                   |                                   | mA                                |
-| INTERNAL REGULATOR AND REFERENCE                      | INTERNAL REGULATOR AND REFERENCE                                           | INTERNAL REGULATOR AND REFERENCE  | INTERNAL REGULATOR AND REFERENCE  | INTERNAL REGULATOR AND REFERENCE  | INTERNAL REGULATOR AND REFERENCE  | INTERNAL REGULATOR AND REFERENCE  |
-| VL Output Voltage                                     | ON5 = ON3 = 0V, 5.5V < V+ < 30V, 0mA < I L <                               | 25mA                              | 4.5                               |                                   | 5.5                               | V                                 |
-| VL Fault Lockout Voltage                              | Falling edge, hysteresis = 1%                                              |                                   | 3.6                               |                                   | 4.2                               | V                                 |
-| VL/FB5 Switchover Voltage                             | Rising edge of FB5, hysteresis = 1%                                        |                                   | 4.2                               |                                   | 4.7                               | V                                 |
-| REF Output Voltage                                    | No external load (Note 1)                                                  |                                   | 3.24                              |                                   | 3.36                              | V                                 |
-| REF Fault Lockout Voltage                             | Falling edge                                                               |                                   | 2.4                               |                                   | 3.2                               | V                                 |
-| REF Load Regulation                                   | 0mA < I L < 5mA (Note 2)                                                   |                                   |                                   | 30                                | 75                                | mV                                |
-| V+ Shutdown Current                                   | - S - H - D - N - = D1 = D2 = ON3 = ON5 = 0V, V+ =                         | 30V                               |                                   | 25                                | 40                                | µA                                |
-| V+ Standby Current                                    | D1 = D2 = ON3 = ON5 = 0V, V+ = 30V                                         |                                   |                                   | 70                                | 120                               | µA                                |
-| Quiescent Power Consumption (both PWM controllers on) | D1 = D2 = 0V, FB5 = CS5 = 5.25V, FB3 = CS3 = 3.5V                          |                                   |                                   | 5.5                               | 8.6                               | mW                                |
-| V+ Off Current                                        | FB5 = CS5 = 5.25V, VL switched over to FB5                                 |                                   |                                   | 30                                | 60                                | µA                                |
-| COMPARATORS                                           | COMPARATORS                                                                | COMPARATORS                       | COMPARATORS                       | COMPARATORS                       | COMPARATORS                       | COMPARATORS                       |
-| D1, D2 Trip Voltage                                   | Falling edge, hysteresis = 1%                                              |                                   | 1.61                              |                                   | 1.69                              | V                                 |
-| D1, D2 Input Current                                  | D1 = D2 = 0V, 5V                                                           |                                   |                                   |                                   | ±100                              | nA                                |
+| PARAMETER | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| 3.3V AND 5V STEP-DOWN CONTROLLERS | 3.3V AND 5V STEP-DOWN CONTROLLERS | 3.3V AND 5V STEP-DOWN CONTROLLERS | 3.3V AND 5V STEP-DOWN CONTROLLERS | 3.3V AND 5V STEP-DOWN CONTROLLERS | 3.3V AND 5V STEP-DOWN CONTROLLERS | 3.3V AND 5V STEP-DOWN CONTROLLERS |
+| Input Supply Range |  |  | 5.5 |  | 30 | V |
+| FB5 Output Voltage | 0mV < (CS5-FB5) < 70mV, 6V < V + < 30V (includes load and line regulation) |  | 4.80 | 5.08 | 5.20 | V |
+| FB3 Output Voltage | 0mV < (CS3-FB3) < 70mV, 6V < V + < 30V (includes load and line regulation) | MAX786 | 3.17 | 3.35 | 3.46 | V |
+| FB3 Output Voltage | 0mV < (CS3-FB3) < 70mV, 6V < V + < 30V (includes load and line regulation) | MAX786R | 3.32 | 3.50 | 3.60 | V |
+| FB3 Output Voltage | 0mV < (CS3-FB3) < 70mV, 6V < V + < 30V (includes load and line regulation) | MAX786S | 3.46 | 3.65 | 3.75 | V |
+| Load Regulation | Either controller (CS_ -FB_ = 0mV to 70mV) |  |  | 2.5 |  | % |
+| Line Regulation | Either controller (V+ = 6V to 30V) |  |  | 0.03 |  | %/V |
+| Current-Limit Voltage | CS3-FB3 or CS5-FB5 |  | 80 | 100 | 120 | mV |
+| SS3/SS5 Source Current |  |  | 2.5 | 4.0 | 6.5 | µA |
+| SS3/SS5 Fault Sink Current |  |  | 2 |  |  | mA |
+| INTERNAL REGULATOR AND REFERENCE | INTERNAL REGULATOR AND REFERENCE | INTERNAL REGULATOR AND REFERENCE | INTERNAL REGULATOR AND REFERENCE | INTERNAL REGULATOR AND REFERENCE | INTERNAL REGULATOR AND REFERENCE | INTERNAL REGULATOR AND REFERENCE |
+| VL Output Voltage | ON5 = ON3 = 0V, 5.5V < V+ < 30V, 0mA < I L < | 25mA | 4.5 |  | 5.5 | V |
+| VL Fault Lockout Voltage | Falling edge, hysteresis = 1% |  | 3.6 |  | 4.2 | V |
+| VL/FB5 Switchover Voltage | Rising edge of FB5, hysteresis = 1% |  | 4.2 |  | 4.7 | V |
+| REF Output Voltage | No external load (Note 1) |  | 3.24 |  | 3.36 | V |
+| REF Fault Lockout Voltage | Falling edge |  | 2.4 |  | 3.2 | V |
+| REF Load Regulation | 0mA < I L < 5mA (Note 2) |  |  | 30 | 75 | mV |
+| V+ Shutdown Current | - S - H - D - N - = D1 = D2 = ON3 = ON5 = 0V, V+ = | 30V |  | 25 | 40 | µA |
+| V+ Standby Current | D1 = D2 = ON3 = ON5 = 0V, V+ = 30V |  |  | 70 | 120 | µA |
+| Quiescent Power Consumption (both PWM controllers on) | D1 = D2 = 0V, FB5 = CS5 = 5.25V, FB3 = CS3 = 3.5V |  |  | 5.5 | 8.6 | mW |
+| V+ Off Current | FB5 = CS5 = 5.25V, VL switched over to FB5 |  |  | 30 | 60 | µA |
+| COMPARATORS | COMPARATORS | COMPARATORS | COMPARATORS | COMPARATORS | COMPARATORS | COMPARATORS |
+| D1, D2 Trip Voltage | Falling edge, hysteresis = 1% |  | 1.61 |  | 1.69 | V |
+| D1, D2 Input Current | D1 = D2 = 0V, 5V |  |  |  | ±100 | nA |
 
 2
 
@@ -114,30 +114,30 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (V+ = 15V, GND = PGND = 0V, I VL = I REF = 0mA, SHDN = ON3 = ON5 = 5V, other digital input levels are 0V or +5V, T A = T MIN to T MAX , unless otherwise noted.)
 
-| PARAMETER                     | CONDITIONS                               | MIN     |   TYP | MAX   | UNITS   |
-|-------------------------------|------------------------------------------|---------|-------|-------|---------|
-| Q1, Q2 Source Current         | VH = 15V, V OUT = 2.5V                   | 12      |    20 | 30    | µA      |
-| Q1, Q2 Sink Current           | VH = 15V, V OUT = 2.5V                   | 200     |   500 | 1000  | µA      |
-| Q1, Q2 Output High Voltage    | I SOURCE = 5µA, VH = 3V                  | VH -0.5 |       |       | V       |
-| Q1, Q2 Output Low Voltage     | I SINK = 20µA, VH = 3V                   |         |       | 0.4   | V       |
-| Quiescent VH Current          | VH = 18V, D1 = D2 = 5V, no external load |         |     4 | 10    | µA      |
-| OSCILLATOR AND INPUTS/OUTPUTS | OSCILLATOR AND INPUTS/OUTPUTS            |         |       |       |         |
-| Oscillator Frequency          | SYNC = 3.3V                              | 270     |   300 | 330   | kHz     |
-| Oscillator Frequency          | SYNC = 0V, 5V                            | 170     |   200 | 230   | kHz     |
-| SYNC High Pulse Width         |                                          | 200     |       |       | ns      |
-| SYNC Low Pulse Width          |                                          | 200     |       |       | ns      |
-| SYNC Rise/Fall Time           | Not tested                               |         |       | 200   | ns      |
-| Oscillator SYNC Range         |                                          | 240     |       | 350   | kHz     |
-| Maximum Duty Cycle            | SYNC = 3.3V                              | 89      |    92 |       | %       |
-| Maximum Duty Cycle            | SYNC = 0V or 5V                          | 92      |    95 |       | %       |
-| Input Low Voltage             | SHDN, ON3, ON5, SYNC                     |         |       | 0.8   | V       |
-| Input High Voltage            | SHDN, ON3, ON5                           | 2.4     |       |       | V       |
-| Input High Voltage            | SYNC                                     | VL -0.5 |       |       | V       |
-| Input Current                 | SHDN, ON3, ON5 V IN = 0V, 5V             |         |       | ±1    | µA      |
-| DL3/DL5 Sink/Source Current   | V OUT = 2V                               |         |     1 |       | A       |
-| DH3/DH5 Sink/Source Current   | BST3-LX3 = BST5-LX5 = 4.5V, V OUT = 2V   |         |     1 |       | A       |
-| DL3/DL5 On-Resistance         | High or low                              |         |       | 7     | Ω       |
-| DH3/DH5 On-Resistance         | High or low, BST3-LX3 = BST5-LX5 = 4.5V  |         |       | 7     | Ω       |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Q1, Q2 Source Current | VH = 15V, V OUT = 2.5V | 12 | 20 | 30 | µA |
+| Q1, Q2 Sink Current | VH = 15V, V OUT = 2.5V | 200 | 500 | 1000 | µA |
+| Q1, Q2 Output High Voltage | I SOURCE = 5µA, VH = 3V | VH -0.5 |  |  | V |
+| Q1, Q2 Output Low Voltage | I SINK = 20µA, VH = 3V |  |  | 0.4 | V |
+| Quiescent VH Current | VH = 18V, D1 = D2 = 5V, no external load |  | 4 | 10 | µA |
+| OSCILLATOR AND INPUTS/OUTPUTS | OSCILLATOR AND INPUTS/OUTPUTS |  |  |  |  |
+| Oscillator Frequency | SYNC = 3.3V | 270 | 300 | 330 | kHz |
+| Oscillator Frequency | SYNC = 0V, 5V | 170 | 200 | 230 | kHz |
+| SYNC High Pulse Width |  | 200 |  |  | ns |
+| SYNC Low Pulse Width |  | 200 |  |  | ns |
+| SYNC Rise/Fall Time | Not tested |  |  | 200 | ns |
+| Oscillator SYNC Range |  | 240 |  | 350 | kHz |
+| Maximum Duty Cycle | SYNC = 3.3V | 89 | 92 |  | % |
+| Maximum Duty Cycle | SYNC = 0V or 5V | 92 | 95 |  | % |
+| Input Low Voltage | SHDN, ON3, ON5, SYNC |  |  | 0.8 | V |
+| Input High Voltage | SHDN, ON3, ON5 | 2.4 |  |  | V |
+| Input High Voltage | SYNC | VL -0.5 |  |  | V |
+| Input Current | SHDN, ON3, ON5 V IN = 0V, 5V |  |  | ±1 | µA |
+| DL3/DL5 Sink/Source Current | V OUT = 2V |  | 1 |  | A |
+| DH3/DH5 Sink/Source Current | BST3-LX3 = BST5-LX5 = 4.5V, V OUT = 2V |  | 1 |  | A |
+| DL3/DL5 On-Resistance | High or low |  |  | 7 | Ω |
+| DH3/DH5 On-Resistance | High or low, BST3-LX3 = BST5-LX5 = 4.5V |  |  | 7 | Ω |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -213,36 +213,36 @@ I LOAD = 2A
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-|   PIN | NAME   | FUNCTION                                                                                                                                                                                                                      |
-|-------|--------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     1 | CS3    | Current-sense input for +3.3V; +100mV = current limit level referenced to FB3.                                                                                                                                                |
-|     2 | SS3    | Soft-start input for +3.3V. Ramp time to full current limit is 1ms/nF of capacitance to GND.                                                                                                                                  |
-|     3 | ON3    | ON/OFF control input disables the +3.3V PWM. Tie directly to VL for automatic start-up.                                                                                                                                       |
-|     4 | D1     | #1 level-translator/comparator noninverting input, threshold = +1.650V. Controls Q1. Tie to GND if unused.                                                                                                                    |
-|     5 | D2     | #2 level-translator/comparator noninverting input (see D1)                                                                                                                                                                    |
-|     6 | VH     | External positive supply-voltage input for the level translators/comparators                                                                                                                                                  |
-|     7 | Q2     | #2 level-translator/comparator output. Sources 20µA from VH when D2 is high. Sinks 500µA to GND when D2 is low, even with VH = 0V.                                                                                            |
-|     8 | Q1     | #1 level translator/comparator output (see Q2)                                                                                                                                                                                |
-|     9 | GND    | Low-current analog ground                                                                                                                                                                                                     |
-|    10 | REF    | 3.3V reference output. Sources up to 5mA for external loads. Bypass to GND with 1µF/mA of load or 0.22µF minimum.                                                                                                             |
-|    11 | SYNC   | Oscillator control/synchronization input. Connect to VL or GND for 200kHz; connect to REF for 300kHz. For external clock synchronization in the 240kHz to 350kHz range, a high-to-low transition causes a new cycle to start. |
-|    12 | SHDN   | Shutdown control input, active low. Tie to VL for automatic start-up. The 5V VL supply stays active in shutdown, but all other circuitry is disabled. Do not force SHDN higher than VL + 0.3V.                                |
-|    13 | ON5    | ON/OFF control input disables the +5V PWM supply. Tie to VL for automatic start-up.                                                                                                                                           |
-|    14 | SS5    | Soft-start control input for +5V. Ramp time to full current limit is 1ms/nF of capacitance to GND.                                                                                                                            |
-|    15 | CS5    | Current-sense input for +5V; +100mV = current-limit level referenced to FB5.                                                                                                                                                  |
-|    16 | DH5    | Gate-drive output for the +5V high-side MOSFET                                                                                                                                                                                |
-|    17 | LX5    | Inductor connection for the +5V supply                                                                                                                                                                                        |
-|    18 | BST5   | Boost capacitor connection for the +5V supply (0.1µF)                                                                                                                                                                         |
-|    19 | DL5    | Gate-drive output for the +5V low-side MOSFET                                                                                                                                                                                 |
-|    20 | PGND   | Power ground                                                                                                                                                                                                                  |
-|    21 | FB5    | Feedback and current-sense input for the +5V PWM                                                                                                                                                                              |
-|    22 | VL     | 5V logic supply voltage for internal circuitry. VL is always on and can source 5mA for external loads.                                                                                                                        |
-|    23 | V+     | Supply voltage input from battery, 5.5V to 30V                                                                                                                                                                                |
-|    24 | DL3    | Gate-drive output for the +3.3V low-side MOSFET                                                                                                                                                                               |
-|    25 | BST3   | Boost capacitor connection for the +3.3V supply (0.1µF)                                                                                                                                                                       |
-|    26 | LX3    | Inductor connection for the +3.3V supply                                                                                                                                                                                      |
-|    27 | DH3    | Gate-drive output for the +3.3V high-side MOSFET                                                                                                                                                                              |
-|    28 | FB3    | Feedback and current-sense input for the +5V PWM                                                                                                                                                                              |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | CS3 | Current-sense input for +3.3V; +100mV = current limit level referenced to FB3. |
+| 2 | SS3 | Soft-start input for +3.3V. Ramp time to full current limit is 1ms/nF of capacitance to GND. |
+| 3 | ON3 | ON/OFF control input disables the +3.3V PWM. Tie directly to VL for automatic start-up. |
+| 4 | D1 | #1 level-translator/comparator noninverting input, threshold = +1.650V. Controls Q1. Tie to GND if unused. |
+| 5 | D2 | #2 level-translator/comparator noninverting input (see D1) |
+| 6 | VH | External positive supply-voltage input for the level translators/comparators |
+| 7 | Q2 | #2 level-translator/comparator output. Sources 20µA from VH when D2 is high. Sinks 500µA to GND when D2 is low, even with VH = 0V. |
+| 8 | Q1 | #1 level translator/comparator output (see Q2) |
+| 9 | GND | Low-current analog ground |
+| 10 | REF | 3.3V reference output. Sources up to 5mA for external loads. Bypass to GND with 1µF/mA of load or 0.22µF minimum. |
+| 11 | SYNC | Oscillator control/synchronization input. Connect to VL or GND for 200kHz; connect to REF for 300kHz. For external clock synchronization in the 240kHz to 350kHz range, a high-to-low transition causes a new cycle to start. |
+| 12 | SHDN | Shutdown control input, active low. Tie to VL for automatic start-up. The 5V VL supply stays active in shutdown, but all other circuitry is disabled. Do not force SHDN higher than VL + 0.3V. |
+| 13 | ON5 | ON/OFF control input disables the +5V PWM supply. Tie to VL for automatic start-up. |
+| 14 | SS5 | Soft-start control input for +5V. Ramp time to full current limit is 1ms/nF of capacitance to GND. |
+| 15 | CS5 | Current-sense input for +5V; +100mV = current-limit level referenced to FB5. |
+| 16 | DH5 | Gate-drive output for the +5V high-side MOSFET |
+| 17 | LX5 | Inductor connection for the +5V supply |
+| 18 | BST5 | Boost capacitor connection for the +5V supply (0.1µF) |
+| 19 | DL5 | Gate-drive output for the +5V low-side MOSFET |
+| 20 | PGND | Power ground |
+| 21 | FB5 | Feedback and current-sense input for the +5V PWM |
+| 22 | VL | 5V logic supply voltage for internal circuitry. VL is always on and can source 5mA for external loads. |
+| 23 | V+ | Supply voltage input from battery, 5.5V to 30V |
+| 24 | DL3 | Gate-drive output for the +3.3V low-side MOSFET |
+| 25 | BST3 | Boost capacitor connection for the +3.3V supply (0.1µF) |
+| 26 | LX3 | Inductor connection for the +3.3V supply |
+| 27 | DH3 | Gate-drive output for the +3.3V high-side MOSFET |
+| 28 | FB3 | Feedback and current-sense input for the +5V PWM |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -390,33 +390,33 @@ Table 1. Surface-Mount Components
 
 (See Figure 1 for Standard Application Circuit.)
 
-| COMPONENT   | SPECIFICATION                  | MANUFACTURER          | PART NO.                       |
-|-------------|--------------------------------|-----------------------|--------------------------------|
-| C1, C10     | 33µF, 35V tantalum capacitors  | AVX Sprague           | TPSE226M035R0100 595D336X0035R |
-| C2          | 4.7µF, 6V tantalum capacitor   | AVX Sprague           | TAJB475M016 595D475X0016A      |
-| C3          | 1µF, 20V tantalum capacitor    | AVX Sprague           | TAJA105M025 595D105X0020A2B    |
-| C4, C5      | 0.1µF, 16V ceramic capacitors  | Murata-Erie           | GRM42-6X7R104K50V              |
-| C6          | 330µF, 10V tantalum capacitor  | Sprague               | 595D337X0010R                  |
-| C7, C12     | 150µF, 10V tantalum capacitors | Sprague               | 595D157X0010D                  |
-| C8, C9      | 0.01µF, 16V ceramic capacitors | Murata-Erie           | GRM42-6X7R103K50V              |
-| D2A, D2B    | 1N4148-type dual diodes        | Central Semiconductor | CMPD2836                       |
-| D1, D3      | 1N5819 SMT diodes              | Nihon                 | EC10QS04                       |
-| L1, L2      | 10µH, 2.65A inductors          | Sumida                | CDR125-100                     |
-| N1-N4       | N-channel MOSFETs (SO-8)       | Siliconix             | Si9410DY                       |
-| R1, R2      | 0.025 Ω , 1% (SMT) resistors   | IRC                   | LR2010-01-R025-F               |
+| COMPONENT | SPECIFICATION | MANUFACTURER | PART NO. |
+| - | - | - | - |
+| C1, C10 | 33µF, 35V tantalum capacitors | AVX Sprague | TPSE226M035R0100 595D336X0035R |
+| C2 | 4.7µF, 6V tantalum capacitor | AVX Sprague | TAJB475M016 595D475X0016A |
+| C3 | 1µF, 20V tantalum capacitor | AVX Sprague | TAJA105M025 595D105X0020A2B |
+| C4, C5 | 0.1µF, 16V ceramic capacitors | Murata-Erie | GRM42-6X7R104K50V |
+| C6 | 330µF, 10V tantalum capacitor | Sprague | 595D337X0010R |
+| C7, C12 | 150µF, 10V tantalum capacitors | Sprague | 595D157X0010D |
+| C8, C9 | 0.01µF, 16V ceramic capacitors | Murata-Erie | GRM42-6X7R103K50V |
+| D2A, D2B | 1N4148-type dual diodes | Central Semiconductor | CMPD2836 |
+| D1, D3 | 1N5819 SMT diodes | Nihon | EC10QS04 |
+| L1, L2 | 10µH, 2.65A inductors | Sumida | CDR125-100 |
+| N1-N4 | N-channel MOSFETs (SO-8) | Siliconix | Si9410DY |
+| R1, R2 | 0.025 Ω , 1% (SMT) resistors | IRC | LR2010-01-R025-F |
 
 Table 2. Component Suppliers
 
-| COMPANY               | FACTORY FAX [COUNTRY CODE]   | USA PHONE                     |
-|-----------------------|------------------------------|-------------------------------|
-| AVX                   | [1] (803) 626-3123           | (803) 946-0690 (800) 282-4975 |
-| Central Semiconductor | [1] (516) 435-1824           | (516) 435-1110                |
-| IRC                   | [1] (512) 992-3377           | (512) 992-7900                |
-| Murata-Erie           | [1] (814) 238-0490           | (814) 237-1431                |
-| Nihon                 | [81] 3-3494-7414             | (805) 867-2555                |
-| Siliconix             | [1] (408) 970-3950           | (408) 988-8000                |
-| Sprague               | [1] (603) 224-1430           | (603) 224-1961                |
-| Sumida                | [81] 3-3607-5144             | (847) 956-0666                |
+| COMPANY | FACTORY FAX [COUNTRY CODE] | USA PHONE |
+| - | - | - |
+| AVX | [1] (803) 626-3123 | (803) 946-0690 (800) 282-4975 |
+| Central Semiconductor | [1] (516) 435-1824 | (516) 435-1110 |
+| IRC | [1] (512) 992-3377 | (512) 992-7900 |
+| Murata-Erie | [1] (814) 238-0490 | (814) 237-1431 |
+| Nihon | [81] 3-3494-7414 | (805) 867-2555 |
+| Siliconix | [1] (408) 970-3950 | (408) 988-8000 |
+| Sprague | [1] (603) 224-1430 | (603) 224-1961 |
+| Sumida | [81] 3-3607-5144 | (847) 956-0666 |
 
 ## Internal VL and REF Supplies
 
@@ -566,12 +566,12 @@ Figure 5.  Kelvin Connections for the Current-Sense Resistors
 
 ## Table 3. EV Kit Power-Supply Controls (SW1)
 
-|   SWITCH | NAME   | FUNCTION                 | ON SETTING   | OFF SETTING   |
-|----------|--------|--------------------------|--------------|---------------|
-|        1 | SHDN   | Enable shutdown mode     | Operate      | Shutdown      |
-|        2 | ON3    | Enable 3.3V power supply | 3.3V ON      | 3.3V OFF      |
-|        3 | ON5    | Enable 5.0V power supply | 5V ON        | 5V OFF        |
-|        4 | SYNC   | Oscillator               | 200kHz       | 300kHz        |
+| SWITCH | NAME | FUNCTION | ON SETTING | OFF SETTING |
+| - | - | - | - | - |
+| 1 | SHDN | Enable shutdown mode | Operate | Shutdown |
+| 2 | ON3 | Enable 3.3V power supply | 3.3V ON | 3.3V OFF |
+| 3 | ON5 | Enable 5.0V power supply | 5V ON | 5V OFF |
+| 4 | SYNC | Oscillator | 200kHz | 300kHz |
 
 Other ways to shut down the MAX786 are suggested in  the  applications section of the MAX782/MAX783 data sheet.
 
@@ -643,17 +643,17 @@ TRANSISTOR COUNT:  1294 SUBSTRATE CONNECTED TO GND
 
 <!-- image -->
 
-| PART       | TEMP. RANGE    | PIN-PACKAGE   | V OUT   |
-|------------|----------------|---------------|---------|
-| MAX786SCAI | 0°C to +70°C   | 28 SSOP       | 3.6V    |
-| MAX786C/D  | 0°C to +70°C   | Dice*         | -       |
-| MAX786EAI  | -40°C to +85°C | 28 SSOP       | 3.3V    |
-| MAX786REAI | -40°C to +85°C | 28 SSOP       | 3.45V   |
-| MAX786SEAI | -40°C to +85°C | 28 SSOP       | 3.6V    |
+| PART | TEMP. RANGE | PIN-PACKAGE | V OUT |
+| - | - | - | - |
+| MAX786SCAI | 0°C to +70°C | 28 SSOP | 3.6V |
+| MAX786C/D | 0°C to +70°C | Dice* | - |
+| MAX786EAI | -40°C to +85°C | 28 SSOP | 3.3V |
+| MAX786REAI | -40°C to +85°C | 28 SSOP | 3.45V |
+| MAX786SEAI | -40°C to +85°C | 28 SSOP | 3.6V |
 
-| EV KIT         | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX786EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| EV KIT | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX786EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 *Contact factory for dice specifications.
 

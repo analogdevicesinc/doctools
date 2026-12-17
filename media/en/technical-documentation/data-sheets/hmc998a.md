@@ -39,20 +39,20 @@ The HMC998A is a GaAs MMIC pHEMT Distributed Power Amplifier die which operates 
 
 ## Electrical Specifications, T A = +25° C, Vdd = +15 V, Idd = 500 mA*
 
-| Parameter                                         |   Min. | Typ.   |   Max. |   Min. | Typ.   |   Max. |   Min. | Typ.    |   Max. | Units   |
-|---------------------------------------------------|--------|--------|--------|--------|--------|--------|--------|---------|--------|---------|
-| Frequency Range                                   |        | DC - 2 |        |        | 2 -18  |        |        | 18 - 22 |        | GHz     |
-| Gain                                              |     13 | 15     |        |   12.5 | 14.5   |        |     12 | 14      |        | dB      |
-| Gain Flatness                                     |        | ±0.15  |        |        | ±0.15  |        |        | ±0.15   |        | dB      |
-| Gain Variation Over Temperature                   |        | .006   |        |        | .004   |        |        | .009    |        | dB/ °C  |
-| Input Return Loss                                 |        | 14     |        |        | 18     |        |        | 15      |        | dB      |
-| Output Return Loss                                |        | 13     |        |        | 16     |        |        | 17      |        | dB      |
-| Output Power for 1 dB Compression (P1dB)          |        | 29.5   |        |   30.5 | 32.5   |        |   29.5 | 31.5    |        | dBm     |
-| Saturated Output Power (Psat)                     |        | 34     |        |        | 33.5   |        |        | 33      |        | dBm     |
-| Output Third Order Intercept (IP3)                |        | 41     |        |        | 43     |        |        | 41.5    |        | dBm     |
-| Noise Figure                                      |        | 8      |        |        | 2.5    |        |        | 3       |        | dB      |
-| Supply Current (Idd) (Vdd= 10V, Vgg1= -0.6V Typ.) |        | 500    |        |        | 500    |        |        | 500     |        | mA      |
-| Supply Voltage                                    |     11 | 15     |     15 |     11 | 15     |     15 |     11 | 15      |     15 | V       |
+| Parameter | Min. | Typ. | Max. | Min. | Typ. | Max. | Min. | Typ. | Max. | Units |
+| - | - | - | - | - | - | - | - | - | - | - |
+| Frequency Range |  | DC - 2 |  |  | 2 -18 |  |  | 18 - 22 |  | GHz |
+| Gain | 13 | 15 |  | 12.5 | 14.5 |  | 12 | 14 |  | dB |
+| Gain Flatness |  | ±0.15 |  |  | ±0.15 |  |  | ±0.15 |  | dB |
+| Gain Variation Over Temperature |  | .006 |  |  | .004 |  |  | .009 |  | dB/ °C |
+| Input Return Loss |  | 14 |  |  | 18 |  |  | 15 |  | dB |
+| Output Return Loss |  | 13 |  |  | 16 |  |  | 17 |  | dB |
+| Output Power for 1 dB Compression (P1dB) |  | 29.5 |  | 30.5 | 32.5 |  | 29.5 | 31.5 |  | dBm |
+| Saturated Output Power (Psat) |  | 34 |  |  | 33.5 |  |  | 33 |  | dBm |
+| Output Third Order Intercept (IP3) |  | 41 |  |  | 43 |  |  | 41.5 |  | dBm |
+| Noise Figure |  | 8 |  |  | 2.5 |  |  | 3 |  | dB |
+| Supply Current (Idd) (Vdd= 10V, Vgg1= -0.6V Typ.) |  | 500 |  |  | 500 |  |  | 500 |  | mA |
+| Supply Voltage | 11 | 15 | 15 | 11 | 15 | 15 | 11 | 15 | 15 | V |
 
 Product covered by one or more US and Foreign Patents: US Pat. Nos. 8,786,368; 9,425,752; Patents Pending.
 
@@ -322,28 +322,28 @@ v03.0918
 
 ## Absolute Maximum Ratings
 
-| Drain Bias Voltage (Vdd)                                     | 16V                 |
-|--------------------------------------------------------------|---------------------|
-| Gate Bias Voltage (Vgg1)                                     | -3 to 0 Vdc         |
-| RF Input Power (RFIN)                                        | 27 dBm              |
-| Output Load VSWR                                             | 7:1                 |
-| Continuous Pdiss (T= 85 °C) (derate 113.6 mW/°C above 85 °C) | 8.8W                |
-| Storage Temperature                                          | -65 to 150 °C       |
-| Operating Temperature                                        | -55 to 85 °C        |
-| ESD Sensitivity (HBM)                                        | Passed 250V Class1A |
+| Drain Bias Voltage (Vdd) | 16V |
+| - | - |
+| Gate Bias Voltage (Vgg1) | -3 to 0 Vdc |
+| RF Input Power (RFIN) | 27 dBm |
+| Output Load VSWR | 7:1 |
+| Continuous Pdiss (T= 85 °C) (derate 113.6 mW/°C above 85 °C) | 8.8W |
+| Storage Temperature | -65 to 150 °C |
+| Operating Temperature | -55 to 85 °C |
+| ESD Sensitivity (HBM) | Passed 250V Class1A |
 
 ## Outline Drawing
 
-| Standard        | Alternate   |
-|-----------------|-------------|
-| GP-1 (Gel Pack) | [2]         |
+| Standard | Alternate |
+| - | - |
+| GP-1 (Gel Pack) | [2] |
 
 ## Reliability Information
 
-| Channel Temperature                              | 175 °C    |
-|--------------------------------------------------|-----------|
-| Nominal Channel Temperature (T=85 °C, Vdd = 15V) | 161.5 °C  |
-| Thermal Resistance (channel to die bottom)       | 10.2 °C/W |
+| Channel Temperature | 175 °C |
+| - | - |
+| Nominal Channel Temperature (T=85 °C, Vdd = 15V) | 161.5 °C |
+| Thermal Resistance (channel to die bottom) | 10.2 °C/W |
 
 Stresses at or above those listed in the Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only, functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating condition for extended periods may affect product reliability.
 
@@ -357,17 +357,17 @@ Stresses at or above those listed in the Absolute Maximum Ratings may cause perm
 
 ## Pad Descriptions
 
-| Pad Number   | Function    | Description                                                                                                                                                                                     | Interface Schematic   |
-|--------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
-| 1            | RFIN        | This pad is DC coupled and matched to 50 Ohms. Blocking capacitor is required.                                                                                                                  |                       |
-| 2            | VGG2        | Gate 2 for amplifier. Attach bypass capacitors per application circuit herein. Typical opera- tion has VGG2 set internal to IC. Setting VGG2 to 9.5v externally can improve thermal resistance. |                       |
-| 3            | ACG1        | Low frequency termination. Attach bypass capacitor per application circuit herein.                                                                                                              |                       |
-| 4            | ACG2        | Low frequency termination. Attach bypass capacitors per application circuit herein.                                                                                                             |                       |
-| 5            | RFOUT & VDD | RF output for amplifier. Connect DC bias (Vdd) network to provide drain current (Idd). See application circuit herein.                                                                          |                       |
-| 6            | ACG3        | Low frequency termination. Attach bypass capacitors per application circuit herein.                                                                                                             |                       |
-| 7            | ACG4        | Low frequency termination. Attach bypass capacitor per application circuit herein.                                                                                                              |                       |
-| 8            | VGG1        | Gate control 1 for amplifier. Attach bypass capacitor per application circuit herein. Please follow 'MMIC Amplifier Biasing Procedure' application note.                                        |                       |
-| Die Bottom   | GND         | Die bottom must be connected to RF/DC ground.                                                                                                                                                   |                       |
+| Pad Number | Function | Description | Interface Schematic |
+| - | - | - | - |
+| 1 | RFIN | This pad is DC coupled and matched to 50 Ohms. Blocking capacitor is required. |  |
+| 2 | VGG2 | Gate 2 for amplifier. Attach bypass capacitors per application circuit herein. Typical opera- tion has VGG2 set internal to IC. Setting VGG2 to 9.5v externally can improve thermal resistance. |  |
+| 3 | ACG1 | Low frequency termination. Attach bypass capacitor per application circuit herein. |  |
+| 4 | ACG2 | Low frequency termination. Attach bypass capacitors per application circuit herein. |  |
+| 5 | RFOUT & VDD | RF output for amplifier. Connect DC bias (Vdd) network to provide drain current (Idd). See application circuit herein. |  |
+| 6 | ACG3 | Low frequency termination. Attach bypass capacitors per application circuit herein. |  |
+| 7 | ACG4 | Low frequency termination. Attach bypass capacitor per application circuit herein. |  |
+| 8 | VGG1 | Gate control 1 for amplifier. Attach bypass capacitor per application circuit herein. Please follow 'MMIC Amplifier Biasing Procedure' application note. |  |
+| Die Bottom | GND | Die bottom must be connected to RF/DC ground. |  |
 
 ## HMC998A
 

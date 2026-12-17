@@ -9,13 +9,13 @@ SPI is a trademark of Motorola, Inc.
 
 Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                                   |
-|--------------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1, C4-C8, C12, C17, C19 |     9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Murata GRM188R71C104K        |
-| C2, C13, C15             |     3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M or TDK C3216X5R1C106M      |
-| C3                       |     0 | Not installed, ceramic capacitor (0603)                                                       |
-| C9                       |     1 | 0.033µF ±10%, 16V (min) X5R ceramic capacitor (0603) Murata GRM188R71E333K TDK C1608X7R1E333K |
-| C10, C11                 |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4-C8, C12, C17, C19 | 9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Murata GRM188R71C104K |
+| C2, C13, C15 | 3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M or TDK C3216X5R1C106M |
+| C3 | 0 | Not installed, ceramic capacitor (0603) |
+| C9 | 1 | 0.033µF ±10%, 16V (min) X5R ceramic capacitor (0603) Murata GRM188R71E333K TDK C1608X7R1E333K |
+| C10, C11 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
 
 <!-- image -->
 
@@ -36,73 +36,73 @@ Windows and Windows Vista are registered trademarks of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5498EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                             |
-|---------------|-------|-----------------------------------------------------------------------------------------|
-| C14           |     1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K Murata GRM188R61C105K     |
-| C16, C18      |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J |
-| D1            |     1 | Green LED (0805)                                                                        |
-| FB1           |     1 | 70 Ω , 4A ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1                    |
-| J1, J2        |     2 | 4-pin headers, 0.1in centers                                                            |
-| J3            |     0 | Not installed, dual-row (2 x 6) 12-pin header, 0.1in centers                            |
-| J4            |     0 | Not installed, dual-row (2 x 5) 10-pin JTAG header, 0.1in centers                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14 | 1 | 1µF ±10%, 16V X5R ceramic capacitor (0603) TDK C1608X5R1C105K Murata GRM188R61C105K |
+| C16, C18 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J |
+| D1 | 1 | Green LED (0805) |
+| FB1 | 1 | 70 Ω , 4A ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1 |
+| J1, J2 | 2 | 4-pin headers, 0.1in centers |
+| J3 | 0 | Not installed, dual-row (2 x 6) 12-pin header, 0.1in centers |
+| J4 | 0 | Not installed, dual-row (2 x 5) 10-pin JTAG header, 0.1in centers |
 
 ## MAX5498 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| JU1, JU2      |     2 | 3-pin headers, 0.1in centers                                                               |
-| P1            |     1 | USB series-B right-angle PC-mount receptacle                                               |
-| R1, R2        |     2 | 27 Ω ±5% resistors (0603)                                                                  |
-| R3            |     1 | 1.5k Ω ±5% resistor (0603)                                                                 |
-| R4, R7        |     2 | 470 Ω ±5% resistors (0603)                                                                 |
-| R5            |     1 | 2.2k Ω ±5% resistor (0603)                                                                 |
-| R6            |     1 | 10k Ω ±5% resistor (0603)                                                                  |
-| R8, R17       |     2 | 0 Ω resistors (0603)                                                                       |
-| R9, R10, R11  |     0 | Not installed, resistors (0603)                                                            |
-| R12-R16       |     0 | Not installed, resistors-short (PC trace) (0402)                                           |
-| U1            |     1 | 10-bit (1024-tap), dual linear-taper digital potentiometer (16 TQFN-EP*) Maxim MAX5498ETE+ |
-| U2            |     1 | Low-voltage level translator (14 TSSOP) Maxim MAX3390EEUD+                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 3-pin headers, 0.1in centers |
+| P1 | 1 | USB series-B right-angle PC-mount receptacle |
+| R1, R2 | 2 | 27 Ω ±5% resistors (0603) |
+| R3 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R4, R7 | 2 | 470 Ω ±5% resistors (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R8, R17 | 2 | 0 Ω resistors (0603) |
+| R9, R10, R11 | 0 | Not installed, resistors (0603) |
+| R12-R16 | 0 | Not installed, resistors-short (PC trace) (0402) |
+| U1 | 1 | 10-bit (1024-tap), dual linear-taper digital potentiometer (16 TQFN-EP*) Maxim MAX5498ETE+ |
+| U2 | 1 | Low-voltage level translator (14 TSSOP) Maxim MAX3390EEUD+ |
 
 ## Component List (continued)
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                             |
-|---------------|-------|---------------------------------------------------------|
-| U3            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+        |
-| U4            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+              |
-| U5            |     1 | USB-to-UART converter (32 TQFP) FTDI FT232BL            |
-| U6            |     1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7 |
-| Y1            |     1 | 16MHz crystal                                           |
-| Y2            |     0 | Not installed, 32.768kHz crystal                        |
-| Y3            |     1 | 6MHz crystal                                            |
-| -             |     4 | Shunts                                                  |
-| -             |     1 | PCB: MAX5498 Evaluation Kit+                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U4 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U5 | 1 | USB-to-UART converter (32 TQFP) FTDI FT232BL |
+| U6 | 1 | 93C46 type 3-wire EEPROM (8 SO) Atmel AT93C46A-10SU-2.7 |
+| Y1 | 1 | 16MHz crystal |
+| Y2 | 0 | Not installed, 32.768kHz crystal |
+| Y3 | 1 | 6MHz crystal |
+| - | 4 | Shunts |
+| - | 1 | PCB: MAX5498 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5498, MAX5494-MAX5497, or MAX5499 when contacting these component suppliers.
 
 ## MAX5498 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX5498.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5498.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -138,11 +138,11 @@ The MAX5498 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                |
-|----------|------------------|------------------------------------------------------------|
-| J1, J2   | 3-4              | Provides a ground reference for resistor mode measurements |
-| JU1      | 1-2              | EV kit powered from USB bus voltage (5V)                   |
-| JU2      | 2-3              | VSS tied to GND (single-supply operation)                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1, J2 | 3-4 | Provides a ground reference for resistor mode measurements |
+| JU1 | 1-2 | EV kit powered from USB bus voltage (5V) |
+| JU2 | 2-3 | VSS tied to GND (single-supply operation) |
 
 ## Detailed Description of Software
 
@@ -218,10 +218,10 @@ The L terminals of each digital pot are linked to ground by placing a shunt on p
 
 ## Table 2. J1 and J2 Shunt Configuration
 
-| SHUNT POSITION   | PIN    | DESCRIPTION                                                              |
-|------------------|--------|--------------------------------------------------------------------------|
-| 3-4*             | L1, L2 | L terminals connected to GND (use when measuring digital pot resistance) |
-| Not installed    | L1, L2 | L terminals unconnected                                                  |
+| SHUNT POSITION | PIN | DESCRIPTION |
+| - | - | - |
+| 3-4* | L1, L2 | L terminals connected to GND (use when measuring digital pot resistance) |
+| Not installed | L1, L2 | L terminals unconnected |
 
 ## Evaluating the MAX5494-MAX5497 or MAX5499
 
@@ -237,11 +237,11 @@ The MAX5498 EV kit's default configuration is for singlesupply operation. The US
 
 ## Table 3. JU1 Jumper Functions
 
-| SIGNAL   | SHUNT POSITION   | EV KIT FUNCTION                                                                             |
-|----------|------------------|---------------------------------------------------------------------------------------------|
-| VDD      | 1-2*             | Power device from USB 5V supply.                                                            |
-| VDD      | Open             | Donot use-device will not be powered.                                                       |
-| VDD      | 2-3              | Power device from external power supply (2.7V to 5.25V) connected between VDD and GND pads. |
+| SIGNAL | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| VDD | 1-2* | Power device from USB 5V supply. |
+| VDD | Open | Donot use-device will not be powered. |
+| VDD | 2-3 | Power device from external power supply (2.7V to 5.25V) connected between VDD and GND pads. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -253,11 +253,11 @@ To evaluate the MAX5498 EV kit with dual supplies, disconnect the USB cable from
 
 ## Table 4. JU2 Jumper Functions
 
-| SIGNAL   | SHUNT POSITION   | EV KIT FUNCTION                                                                                                       |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------|
-| VSS      | 1-2              | Dual-supply operation. Connect external supply (-2.5V to -0.2V) between VSS and GND pads. Ensure (VDD - VSS) ≤ 5.25V. |
-| VSS      | Open             | Donot use-device will not be powered.                                                                                 |
-| VSS      | 2-3*             | Single-supply operation. VSS = GND.                                                                                   |
+| SIGNAL | SHUNT POSITION | EV KIT FUNCTION |
+| - | - | - |
+| VSS | 1-2 | Dual-supply operation. Connect external supply (-2.5V to -0.2V) between VSS and GND pads. Ensure (VDD - VSS) ≤ 5.25V. |
+| VSS | Open | Donot use-device will not be powered. |
+| VSS | 2-3* | Single-supply operation. VSS = GND. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -321,9 +321,9 @@ Figure 5. MAX5498 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                               | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 5/08            | Initial release                                                                                           | -               |
-|                 1 | 12/08           | Updated External User-Supplied SPI Interface section, deleted Figure 2, and renumbered remaining figures. | 5, 6-12         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/08 | Initial release | - |
+| 1 | 12/08 | Updated External User-Supplied SPI Interface section, deleted Figure 2, and renumbered remaining figures. | 5, 6-12 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

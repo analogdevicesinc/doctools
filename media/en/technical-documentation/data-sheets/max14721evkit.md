@@ -72,46 +72,46 @@ Use  JU4  and  JU6  to  select  the  internal/external  UVLO threshold.  Install
 
 ## Table 1. LED Indicators (LED1, LED2)
 
-| LED   | DESCRIPTION                    |
-|-------|--------------------------------|
-| LED1  | LED1 is on when IN is powered  |
-| LED2  | LED2 is on when OUT is powered |
+| LED | DESCRIPTION |
+| - | - |
+| LED1 | LED1 is on when IN is powered |
+| LED2 | LED2 is on when OUT is powered |
 
 ## Table 2. Enable Inputs Jumper Settings (JU1, JU12)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION               |
-|----------|------------------|---------------------------|
-| JU1      | 1-2              | HVEN is connected to V IN |
-| JU1      | 2-3*             | HVEN is connected to GND  |
-| JU12     | Installed        | EN is high                |
-| JU12     | Not installed*   | EN is low                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | HVEN is connected to V IN |
+| JU1 | 2-3* | HVEN is connected to GND |
+| JU12 | Installed | EN is high |
+| JU12 | Not installed* | EN is low |
 
 ## Table 3. Enable Inputs Switch Status
 
-|   EN |   HVEN | SWITCH STATUS   |
-|------|--------|-----------------|
-|    0 |      0 | On              |
-|    1 |      0 | On              |
-|    0 |      1 | Off             |
-|    1 |      1 | On              |
+| EN | HVEN | SWITCH STATUS |
+| - | - | - |
+| 0 | 0 | On |
+| 1 | 0 | On |
+| 0 | 1 | Off |
+| 1 | 1 | On |
 
 ## Table 4. OVLO Threshold Jumper Settings (JU3, JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                         |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------|
-| JU3      | Installed*       | OVLO is connected to ground; internal OVLO threshold is used (do not install JU5)                                   |
-| JU3      | Not installed    | OVLO is open                                                                                                        |
-| JU5      | Installed        | OVLO is connected to an external voltage-divider; use R2/R3 or R6 to set overvoltage threshold (do not install JU3) |
-| JU5      | Not installed*   | OVLO is open                                                                                                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | Installed* | OVLO is connected to ground; internal OVLO threshold is used (do not install JU5) |
+| JU3 | Not installed | OVLO is open |
+| JU5 | Installed | OVLO is connected to an external voltage-divider; use R2/R3 or R6 to set overvoltage threshold (do not install JU3) |
+| JU5 | Not installed* | OVLO is open |
 
 ## Table 5. UVLO Threshold Jumper Settings (JU4, JU6)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                              |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------|
-| JU4      | Installed*       | UVLO is connected to ground; internal UVLO threshold is used (do not install JU6)                                        |
-| JU4      | Not installed    | UVLO is open                                                                                                             |
-| JU6      | Installed        | UVLO is connected to an external voltage-divider; use R4/R5 or R7 to set the undervoltage threshold (do not install JU4) |
-| JU6      | Not installed*   | UVLO is open                                                                                                             |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | Installed* | UVLO is connected to ground; internal UVLO threshold is used (do not install JU6) |
+| JU4 | Not installed | UVLO is open |
+| JU6 | Installed | UVLO is connected to an external voltage-divider; use R4/R5 or R7 to set the undervoltage threshold (do not install JU4) |
+| JU6 | Not installed* | UVLO is open |
 
 │
 
@@ -127,32 +127,32 @@ RIPEN is internally pulled up. Use JU13 to enable/disable reverse current-blocki
 
 ## Table 6. Current-Limit Threshold Jumper Settings (JU7-JU10)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                         |
-|----------|------------------|-------------------------------------------------------------------------------------|
-| JU7      | Installed*       | SETI is connected to ground with a 62kΩ resistor (~0.2A current limit)              |
-| JU7      | Not installed    | SETI is not connected to ground with a 62kΩ resistor                                |
-| JU8      | Installed        | SETI is connected to ground with a 13kΩ resistor (~0.9A current limit)              |
-| JU8      | Not installed*   | SETI is not connected to ground with a 13kΩ resistor                                |
-| JU9      | Installed        | SETI is connected to ground with a 6.8kΩ resistor (~1.8A current limit)             |
-| JU9      | Not installed*   | SETI is not connected to ground with a 6.8kΩ resistor                               |
-| JU10     | Installed        | SETI is connected to ground with a 100kΩ potentiometer (programmable current limit) |
-| JU10     | Not installed*   | SETI is not connected to ground with a 100kΩ potentiometer                          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | Installed* | SETI is connected to ground with a 62kΩ resistor (~0.2A current limit) |
+| JU7 | Not installed | SETI is not connected to ground with a 62kΩ resistor |
+| JU8 | Installed | SETI is connected to ground with a 13kΩ resistor (~0.9A current limit) |
+| JU8 | Not installed* | SETI is not connected to ground with a 13kΩ resistor |
+| JU9 | Installed | SETI is connected to ground with a 6.8kΩ resistor (~1.8A current limit) |
+| JU9 | Not installed* | SETI is not connected to ground with a 6.8kΩ resistor |
+| JU10 | Installed | SETI is connected to ground with a 100kΩ potentiometer (programmable current limit) |
+| JU10 | Not installed* | SETI is not connected to ground with a 100kΩ potentiometer |
 
 ## Table 7. Reverse-Current-Blocking Jumper Settings (JU13)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION            |
-|----------|------------------|------------------------|
-| JU13     | Installed        | RIPEN is low (disable) |
-| JU13     | Not installed*   | RIPEN is high (enable) |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU13 | Installed | RIPEN is low (disable) |
+| JU13 | Not installed* | RIPEN is high (enable) |
 
 ## Table 8. Current-Limit Type Jumper Settings (JU14, JU15)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION   |
-|----------|------------------|---------------|
-| JU14     | Installed*       | CLTS2 is low  |
-| JU14     | Not installed    | CLTS2 is high |
-| JU15     | Installed        | CLTS1 is low  |
-| JU15     | Not installed*   | CLTS1 is high |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU14 | Installed* | CLTS2 is low |
+| JU14 | Not installed | CLTS2 is high |
+| JU15 | Installed | CLTS1 is low |
+| JU15 | Not installed* | CLTS1 is high |
 
 Evaluates: MAX14721-MAX14723
 
@@ -164,12 +164,12 @@ Use JU14 and JU15 to select the current-limit mode (see Table 8 for jumper setti
 
 ## Table 9. Current-Limit Type Select (CLTS1, CLTS2)
 
-|   CLTS2 |   CLTS1 | CURRENT-LIMIT TYPE   |
-|---------|---------|----------------------|
-|       0 |       0 | Latchoff mode        |
-|       0 |       1 | Autoretry mode       |
-|       1 |       0 | Continuous mode      |
-|       1 |       1 | Continuous mode      |
+| CLTS2 | CLTS1 | CURRENT-LIMIT TYPE |
+| - | - | - |
+| 0 | 0 | Latchoff mode |
+| 0 | 1 | Autoretry mode |
+| 1 | 0 | Continuous mode |
+| 1 | 1 | Continuous mode |
 
 ## Component ,QIRUPDWLRQ , PCB Layout, DQG Schematic
 
@@ -181,9 +181,9 @@ See the following links for component information, PCB layout diagrams, and sche
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
-| MAX14721EVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX14721EVKIT# | EVKIT |
 
 # Denotes RoHS compliant.
 
@@ -195,10 +195,10 @@ Evaluates: MAX14721-MAX14723
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 5/15            | Initial release                                                                            | -               |
-|                 1 | 3/16            | Updated Features , Quick Start , Reverse Current-Blocking sections, Table 7, and Schematic | 1, 3, 4         |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/15 | Initial release | - |
+| 1 | 3/16 | Updated Features , Quick Start , Reverse Current-Blocking sections, Table 7, and Schematic | 1, 3, 4 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -210,38 +210,38 @@ Evaluates: MAX14721-MAX14723
 
 TITLE: Bill of Materials - Revision 3/16
 
-| Part Reference                  |   Qty | Description                                             |
-|---------------------------------|-------|---------------------------------------------------------|
-| C1                              |     1 | CAPACITOR CER 0.1UF 100V ±10% X7R 1206                  |
-| C2, C4                          |     2 | CAPACITOR RADIAL 10UF 63V ±20%                          |
-| C3                              |     1 | CAPACITOR CER 1UF 6.3V ±10% X5R 0603                    |
-| C5                              |     1 | CAPACITOR CER 1UF 100V ±10% X7R 1206                    |
-| D1                              |     1 | DIODE 1A 50V                                            |
-| D2                              |     1 | DIODE TVS 1500 WATT TRANSIENT VOLTAGE SUPPRESSOR 1A 36V |
-| JU1                             |     1 | CONN HEADER 3PINS                                       |
-| JU3 - JU10, JU12 - JU15         |    12 | CONN HEADER 2PINS                                       |
-| LED1                            |     1 | LED GREEN 1206                                          |
-| LED2                            |     1 | LED YELLOW 1206                                         |
-| Q1                              |     1 | P - CHANNEL 60V 50A MOSFET                              |
-| R1                              |     1 | RES 220K OHM1%0805 SMD                                  |
-| R6, R7                          |     2 | RES TRIMMER POTENTIOMETER1MOHM                          |
-| R8                              |     1 | RES 62K OHM1%0805 SMD                                   |
-| R9                              |     1 | RES 13K OHM1%0805 SMD                                   |
-| R10                             |     1 | RES 6.8K OHM1%0805 SMD                                  |
-| R11                             |     1 | RES TRIMMER POTENTIOMETER 100KOHM                       |
-| R12, R13, R15, R16, R21         |     5 | RES 10K OHM1%0805 SMD                                   |
-| R14                             |     1 | RES 100K OHM1%0805 SMD                                  |
-| R17, R18                        |     2 | RES 2.7K OHM1%0805 SMD                                  |
-| R19, R20                        |     2 | RES 0 OHM0805 SMD                                       |
-| TP1, TP2, TP5, TP6, TP17, TP18  |     6 | RED TEST POINT                                          |
-| TP3, TP4, TP7, TP8, TP22 - TP27 |    10 | BLACK TEST POINT                                        |
-| TP9, TP10, TP14, TP16, TP20     |     5 | YELLOW TEST POINT                                       |
-| TP11 - TP13, TP15, TP19         |     5 | WHITE TEST POINT                                        |
-| TP21                            |     1 | ORANGE TEST POINT                                       |
-| U1                              |     1 | IC OVERCURRENT OVERVOLTAGE PROTECTOR (MAX14721ATP+)     |
-|                                 |     1 | PCB: EPCB14721                                          |
-| DNI                             |       |                                                         |
-| R2 - R5                         |     0 | RESISTOR; 0805 PACKAGE; GENERIC                         |
+| Part Reference | Qty | Description |
+| - | - | - |
+| C1 | 1 | CAPACITOR CER 0.1UF 100V ±10% X7R 1206 |
+| C2, C4 | 2 | CAPACITOR RADIAL 10UF 63V ±20% |
+| C3 | 1 | CAPACITOR CER 1UF 6.3V ±10% X5R 0603 |
+| C5 | 1 | CAPACITOR CER 1UF 100V ±10% X7R 1206 |
+| D1 | 1 | DIODE 1A 50V |
+| D2 | 1 | DIODE TVS 1500 WATT TRANSIENT VOLTAGE SUPPRESSOR 1A 36V |
+| JU1 | 1 | CONN HEADER 3PINS |
+| JU3 - JU10, JU12 - JU15 | 12 | CONN HEADER 2PINS |
+| LED1 | 1 | LED GREEN 1206 |
+| LED2 | 1 | LED YELLOW 1206 |
+| Q1 | 1 | P - CHANNEL 60V 50A MOSFET |
+| R1 | 1 | RES 220K OHM1%0805 SMD |
+| R6, R7 | 2 | RES TRIMMER POTENTIOMETER1MOHM |
+| R8 | 1 | RES 62K OHM1%0805 SMD |
+| R9 | 1 | RES 13K OHM1%0805 SMD |
+| R10 | 1 | RES 6.8K OHM1%0805 SMD |
+| R11 | 1 | RES TRIMMER POTENTIOMETER 100KOHM |
+| R12, R13, R15, R16, R21 | 5 | RES 10K OHM1%0805 SMD |
+| R14 | 1 | RES 100K OHM1%0805 SMD |
+| R17, R18 | 2 | RES 2.7K OHM1%0805 SMD |
+| R19, R20 | 2 | RES 0 OHM0805 SMD |
+| TP1, TP2, TP5, TP6, TP17, TP18 | 6 | RED TEST POINT |
+| TP3, TP4, TP7, TP8, TP22 - TP27 | 10 | BLACK TEST POINT |
+| TP9, TP10, TP14, TP16, TP20 | 5 | YELLOW TEST POINT |
+| TP11 - TP13, TP15, TP19 | 5 | WHITE TEST POINT |
+| TP21 | 1 | ORANGE TEST POINT |
+| U1 | 1 | IC OVERCURRENT OVERVOLTAGE PROTECTOR (MAX14721ATP+) |
+|  | 1 | PCB: EPCB14721 |
+| DNI |  |  |
+| R2 - R5 | 0 | RESISTOR; 0805 PACKAGE; GENERIC |
 
 Silkscreen Top
 

@@ -48,24 +48,24 @@ Evaluates: MAX42
 
 Table 1. Jumper Descriptions (JU1-JU8)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                     |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | Installed*       | Connects INAM to R1. Also shorts capacitor C5.                                                                                  |
-| JU1      | Open             | Connects INAM to R1 through capacitor C5. When AC-coupling is desired, remove the shunt and install capacitor C5.               |
-| JU2      | Installed*       | Connects INAP to JU3 position 1. Also shorts capacitor C6.                                                                      |
-| JU2      | Open             | Connects INAP to JU3 position 1 through capacitor C6. When AC-coupling is desired, remove the shunt and install capacitor C6.   |
-| JU3      | 1-2*             | Connects INAP to JU2 and C6 through R2 and R8                                                                                   |
-| JU3      | 2-3              | Connects INAP to GND through R2 and R8                                                                                          |
-| JU4      | Installed*       | Connects OUTAto OUTA                                                                                                            |
-| JU4      | Open             | Connects OUTAto OUTAthrough capacitor C10. When AC-coupling is desired, remove the shunt and install capacitor C10.             |
-| JU5      | Installed*       | Connects INBM to R11. Also shorts capacitor C15.                                                                                |
-| JU5      | Open             | Connects INBM to R11 through capacitor C15. When AC-coupling is desired, remove the shunt and install capacitor C15.            |
-| JU6      | Installed*       | Connects INBP to JU6 position 1. Also shorts capacitor C16.                                                                     |
-| JU6      | Open             | Connects INBP to JU6 position 1 through capacitor C16. When AC-coupling is desired, remove the shunt and install capacitor C16. |
-| JU7      | 1-2*             | Connects INBP to JU7 and C16 through R12 and R18                                                                                |
-| JU7      | 2-3              | Connects INBP to GND through R12 and R18                                                                                        |
-| JU8      | Installed*       | Connects OUTB to OUTB                                                                                                           |
-| JU8      | Open             | Connects OUTB to OUTB through capacitor C20. When AC-coupling is desired, remove the shunt and install capacitor C20.           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed* | Connects INAM to R1. Also shorts capacitor C5. |
+| JU1 | Open | Connects INAM to R1 through capacitor C5. When AC-coupling is desired, remove the shunt and install capacitor C5. |
+| JU2 | Installed* | Connects INAP to JU3 position 1. Also shorts capacitor C6. |
+| JU2 | Open | Connects INAP to JU3 position 1 through capacitor C6. When AC-coupling is desired, remove the shunt and install capacitor C6. |
+| JU3 | 1-2* | Connects INAP to JU2 and C6 through R2 and R8 |
+| JU3 | 2-3 | Connects INAP to GND through R2 and R8 |
+| JU4 | Installed* | Connects OUTAto OUTA |
+| JU4 | Open | Connects OUTAto OUTAthrough capacitor C10. When AC-coupling is desired, remove the shunt and install capacitor C10. |
+| JU5 | Installed* | Connects INBM to R11. Also shorts capacitor C15. |
+| JU5 | Open | Connects INBM to R11 through capacitor C15. When AC-coupling is desired, remove the shunt and install capacitor C15. |
+| JU6 | Installed* | Connects INBP to JU6 position 1. Also shorts capacitor C16. |
+| JU6 | Open | Connects INBP to JU6 position 1 through capacitor C16. When AC-coupling is desired, remove the shunt and install capacitor C16. |
+| JU7 | 1-2* | Connects INBP to JU7 and C16 through R12 and R18 |
+| JU7 | 2-3 | Connects INBP to GND through R12 and R18 |
+| JU8 | Installed* | Connects OUTB to OUTB |
+| JU8 | Open | Connects OUTB to OUTB through capacitor C20. When AC-coupling is desired, remove the shunt and install capacitor C20. |
 
 ## Detailed Description of Hardware
 
@@ -137,28 +137,28 @@ Some applications require driving large capacitive loads. To improve the stabili
 
 ## Component List
 
-| DESIGNATION                                  |   QTY | DESCRIPTION                                   |
-|----------------------------------------------|-------|-----------------------------------------------|
-| C1, C3                                       |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) |
-| C2, C4                                       |     2 | 4.7µF ±10%, 25V X5R ceramic capacitors (0805) |
-| C5-C10, C15-C20                              |     0 | Not installed, ceramic capacitors (0805)      |
-| GND                                          |     2 | Black test points                             |
-| INAM, INAP, INBM, INBP, OUTA, OUTB, VDD, VSS |     8 | Red test points                               |
-| JU1, JU2, JU4-JU6, JU8                       |     6 | 2-pin headers                                 |
-| JU3, JU7                                     |     2 | 3-pin headers                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) |
+| C2, C4 | 2 | 4.7µF ±10%, 25V X5R ceramic capacitors (0805) |
+| C5-C10, C15-C20 | 0 | Not installed, ceramic capacitors (0805) |
+| GND | 2 | Black test points |
+| INAM, INAP, INBM, INBP, OUTA, OUTB, VDD, VSS | 8 | Red test points |
+| JU1, JU2, JU4-JU6, JU8 | 6 | 2-pin headers |
+| JU3, JU7 | 2 | 3-pin headers |
 
 Evaluates: MAX44242
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                         |
-|---------------------------|-------|---------------------------------------------------------------------|
-| R1, R2, R11, R12          |     4 | 1kΩ ±1% resistors (0805)                                            |
-| R3, R4, R7, R13, R14, R17 |     0 | Not installed, resistors (0805)                                     |
-| R5, R15                   |     2 | 10kΩ ±1% resistors (0805)                                           |
-| R6, R8, R16, R18          |     4 | 0Ω ±5% resistors (0805)                                             |
-| TP1, TP2                  |     0 | Not installed, miniature test points                                |
-| U1                        |     1 | Dual low-power, rail-to-rail I/O op amp (8 µMAX) Maxim MAX44242AUA+ |
-| -                         |     8 | Shunts                                                              |
-| -                         |     1 | PCB: MAX44242 EVKIT                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R2, R11, R12 | 4 | 1kΩ ±1% resistors (0805) |
+| R3, R4, R7, R13, R14, R17 | 0 | Not installed, resistors (0805) |
+| R5, R15 | 2 | 10kΩ ±1% resistors (0805) |
+| R6, R8, R16, R18 | 4 | 0Ω ±5% resistors (0805) |
+| TP1, TP2 | 0 | Not installed, miniature test points |
+| U1 | 1 | Dual low-power, rail-to-rail I/O op amp (8 µMAX) Maxim MAX44242AUA+ |
+| - | 8 | Shunts |
+| - | 1 | PCB: MAX44242 EVKIT |
 
 │
 
@@ -180,8 +180,8 @@ Figure 4. MAX44242 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44242EVKIT# | EV Kit |
 
 # Denotes ROHS compliant.
@@ -190,9 +190,9 @@ Evaluates: MAX44242
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

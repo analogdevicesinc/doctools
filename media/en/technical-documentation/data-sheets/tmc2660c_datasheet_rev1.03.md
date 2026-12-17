@@ -75,60 +75,60 @@ Top level layout of TMC2660-EVAL
 
 ## ORDER CODES
 
-| Order code       | Description                                                                    | Size [mm²]   |
-|------------------|--------------------------------------------------------------------------------|--------------|
-| TMC2660C-PA      | Stepper Motor Driver IC, SPI, Step/Dir, 5-30V Supply, 2.8A, QFP44, Tray        | 10 x 10      |
-| TMC2660C-PA-T    | Stepper Motor Driver IC, SPI, Step/Dir, 5-30V Supply, 2.8A, QFP44, Tape & Reel | 10 x 10      |
-| TMC2660-EVAL-KIT | Evaluation board for TMC2660                                                   | 126 x 85     |
-| TMC2660-EVAL     | Evaluation Board for TMC2590 (excl. Landungsbrücke and Eselsbrücke)            | 85 x 55      |
-| TMC2660-BOB      | Breakout Board with TMC2660                                                    | 25 x 38      |
+| Order code | Description | Size [mm²] |
+| - | - | - |
+| TMC2660C-PA | Stepper Motor Driver IC, SPI, Step/Dir, 5-30V Supply, 2.8A, QFP44, Tray | 10 x 10 |
+| TMC2660C-PA-T | Stepper Motor Driver IC, SPI, Step/Dir, 5-30V Supply, 2.8A, QFP44, Tape & Reel | 10 x 10 |
+| TMC2660-EVAL-KIT | Evaluation board for TMC2660 | 126 x 85 |
+| TMC2660-EVAL | Evaluation Board for TMC2590 (excl. Landungsbrücke and Eselsbrücke) | 85 x 55 |
+| TMC2660-BOB | Breakout Board with TMC2660 | 25 x 38 |
 
 ## TABLE OF CONTENTS
 
-| 1                                                                                                   | PRINCIPLES OF OPERATION.........................4                                                            | PRINCIPLES OF OPERATION.........................4                                                            |                                                            |
-|-----------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------|------------------------------------------------------------|
-|                                                                                                     | 1.1 KEY CONCEPTS ...............................................4                                            | 1.1 KEY CONCEPTS ...............................................4                                            |                                                            |
-| 1.2                                                                                                 | CONTROL I NTERFACES ....................................5                                                    | CONTROL I NTERFACES ....................................5                                                    |                                                            |
-| 1.3                                                                                                 | MECHANICAL LOAD SENSING                                                                                      | MECHANICAL LOAD SENSING                                                                                      | .........................5                                 |
-| 1.4                                                                                                 | CURRENT CONTROL                                                                                              | CURRENT CONTROL                                                                                              | ........................................5                  |
-|                                                                                                     | ASSIGNMENTS..........................................6                                                       | ASSIGNMENTS..........................................6                                                       |                                                            |
-| 2.1                                                                                                 | PACKAGE OUTLINE                                                                                              | PACKAGE OUTLINE                                                                                              | .........................................6                 |
-| 2.2                                                                                                 | SIGNAL DESCRIPTIONS                                                                                          | SIGNAL DESCRIPTIONS                                                                                          | ..................................6                        |
-| INTERNAL ARCHITECTURE.............................8                                                 | INTERNAL ARCHITECTURE.............................8                                                          | INTERNAL ARCHITECTURE.............................8                                                          |                                                            |
-| STANDALONE OPERATION ............................9                                                  | STANDALONE OPERATION ............................9                                                           | STANDALONE OPERATION ............................9                                                           |                                                            |
-| STALLGUARD2 LOAD MEASUREMENT.......10                                                               | STALLGUARD2 LOAD MEASUREMENT.......10                                                                        | STALLGUARD2 LOAD MEASUREMENT.......10                                                                        |                                                            |
-| 5.1                                                                                                 |                                                                                                              | TUNING THE STALLGUARD2 THRESHOLD ......11                                                                    |                                                            |
-| 5.2                                                                                                 | 5.2                                                                                                          | STALLGUARD2 MEASUREMENT FREQUENCY AND FILTERING ............................................12               |                                                            |
-| 5.3                                                                                                 | 5.3                                                                                                          | DETECTING A MOTOR STALL ........................12                                                           |                                                            |
-| 5.4                                                                                                 | 5.4                                                                                                          | L IMITS OF STALLGUARD2 OPERATION                                                                             | .........12                                                |
-| COOLSTEP LOAD-ADAPTIVE CURRENT CONTROL...........................................................13 | COOLSTEP LOAD-ADAPTIVE CURRENT CONTROL...........................................................13          | COOLSTEP LOAD-ADAPTIVE CURRENT CONTROL...........................................................13          |                                                            |
-| 6.1 TUNING COOLSTEP                                                                                 | 6.1 TUNING COOLSTEP                                                                                          | 6.1 TUNING COOLSTEP                                                                                          | ......................................15                   |
-| SPI INTERFACE................................................16                                     | SPI INTERFACE................................................16                                              | SPI INTERFACE................................................16                                              |                                                            |
-| 7.1                                                                                                 | BUS SIGNALS                                                                                                  | BUS SIGNALS                                                                                                  | ...............................................16          |
-| 7.2                                                                                                 | BUS TIMING ................................................16                                                | BUS TIMING ................................................16                                                |                                                            |
-| 7.3                                                                                                 | BUS ARCHITECTURE .....................................17                                                     | BUS ARCHITECTURE .....................................17                                                     |                                                            |
-| 7.4                                                                                                 | REGISTER WRITE COMMANDS......................18                                                              | REGISTER WRITE COMMANDS......................18                                                              |                                                            |
-| 7.5                                                                                                 | DRIVER CONTROL REGISTER (DRVCTRL)                                                                            | DRIVER CONTROL REGISTER (DRVCTRL)                                                                            | ....20                                                     |
-| 7.6                                                                                                 | CHOPPER CONTROL REGISTER (CHOPCONF)..                                                                        | CHOPPER CONTROL REGISTER (CHOPCONF)..                                                                        |                                                            |
-| 7.7                                                                                                 | ...................................................................22 COOLSTEP CONTROL REGISTER (SMARTEN)... | ...................................................................22 COOLSTEP CONTROL REGISTER (SMARTEN)... |                                                            |
-| 7.8                                                                                                 | ...................................................................23 STALLGUARD2 CONTROL REGISTER           | ...................................................................23 STALLGUARD2 CONTROL REGISTER           |                                                            |
-| 7.9                                                                                                 | (SGCSCONF) .............................................24                                                   | (SGCSCONF) .............................................24                                                   | (DRVCONF)...25                                             |
-| 7.10                                                                                                | DRIVER CONTROL REGISTER READ RESPONSE ..........................................26                           | DRIVER CONTROL REGISTER READ RESPONSE ..........................................26                           |                                                            |
-| 7.11                                                                                                | DEVICE I NITIALIZATION ...............................27                                                     | DEVICE I NITIALIZATION ...............................27                                                     |                                                            |
-|                                                                                                     | STEP/DIR INTERFACE....................................28                                                     | STEP/DIR INTERFACE....................................28                                                     |                                                            |
-| 8.1                                                                                                 |                                                                                                              | TIMING                                                                                                       |                                                            |
-| 8.2                                                                                                 |                                                                                                              |                                                                                                              | ........................................................28 |
-| 8.3                                                                                                 | MICROSTEP TABLE .......................................29 CHANGING RESOLUTION                                | MICROSTEP TABLE .......................................29 CHANGING RESOLUTION                                | ..............................30                           |
-| 8.4                                                                                                 | MICROPLYER STEP I NTERPOLATOR                                                                                | MICROPLYER STEP I NTERPOLATOR                                                                                | ...............30                                          |
-| 8.5                                                                                                 | STANDSTILL CURRENT REDUCTION                                                                                 | STANDSTILL CURRENT REDUCTION                                                                                 | ................31                                         |
-|                                                                                                     | CURRENT SETTING.........................................32                                                   | CURRENT SETTING.........................................32                                                   |                                                            |
-| 9.1                                                                                                 | SENSE RESISTORS                                                                                              | SENSE RESISTORS                                                                                              | ........................................33                 |
-|                                                                                                     | CHOPPER OPERATION...................................34                                                       | CHOPPER OPERATION...................................34                                                       |                                                            |
-|                                                                                                     | SPREADCYCLE CHOPPER ...............................35                                                        | SPREADCYCLE CHOPPER ...............................35                                                        |                                                            |
-| 10.1                                                                                                |                                                                                                              |                                                                                                              |                                                            |
-| 10.2                                                                                                | CONSTANT OFF-T IME MODE ........................38 POWER MOSFET STAGE................................40      | CONSTANT OFF-T IME MODE ........................38 POWER MOSFET STAGE................................40      |                                                            |
-| 11.1                                                                                                |                                                                                                              |                                                                                                              |                                                            |
-|                                                                                                     | BREAK-B EFORE-MAKE L OGIC                                                                                    | BREAK-B EFORE-MAKE L OGIC                                                                                    | ........................40                                 |
+| 1 | PRINCIPLES OF OPERATION.........................4 | PRINCIPLES OF OPERATION.........................4 |  |
+| - | - | - | - |
+|  | 1.1 KEY CONCEPTS ...............................................4 | 1.1 KEY CONCEPTS ...............................................4 |  |
+| 1.2 | CONTROL I NTERFACES ....................................5 | CONTROL I NTERFACES ....................................5 |  |
+| 1.3 | MECHANICAL LOAD SENSING | MECHANICAL LOAD SENSING | .........................5 |
+| 1.4 | CURRENT CONTROL | CURRENT CONTROL | ........................................5 |
+|  | ASSIGNMENTS..........................................6 | ASSIGNMENTS..........................................6 |  |
+| 2.1 | PACKAGE OUTLINE | PACKAGE OUTLINE | .........................................6 |
+| 2.2 | SIGNAL DESCRIPTIONS | SIGNAL DESCRIPTIONS | ..................................6 |
+| INTERNAL ARCHITECTURE.............................8 | INTERNAL ARCHITECTURE.............................8 | INTERNAL ARCHITECTURE.............................8 |  |
+| STANDALONE OPERATION ............................9 | STANDALONE OPERATION ............................9 | STANDALONE OPERATION ............................9 |  |
+| STALLGUARD2 LOAD MEASUREMENT.......10 | STALLGUARD2 LOAD MEASUREMENT.......10 | STALLGUARD2 LOAD MEASUREMENT.......10 |  |
+| 5.1 |  | TUNING THE STALLGUARD2 THRESHOLD ......11 |  |
+| 5.2 | 5.2 | STALLGUARD2 MEASUREMENT FREQUENCY AND FILTERING ............................................12 |  |
+| 5.3 | 5.3 | DETECTING A MOTOR STALL ........................12 |  |
+| 5.4 | 5.4 | L IMITS OF STALLGUARD2 OPERATION | .........12 |
+| COOLSTEP LOAD-ADAPTIVE CURRENT CONTROL...........................................................13 | COOLSTEP LOAD-ADAPTIVE CURRENT CONTROL...........................................................13 | COOLSTEP LOAD-ADAPTIVE CURRENT CONTROL...........................................................13 |  |
+| 6.1 TUNING COOLSTEP | 6.1 TUNING COOLSTEP | 6.1 TUNING COOLSTEP | ......................................15 |
+| SPI INTERFACE................................................16 | SPI INTERFACE................................................16 | SPI INTERFACE................................................16 |  |
+| 7.1 | BUS SIGNALS | BUS SIGNALS | ...............................................16 |
+| 7.2 | BUS TIMING ................................................16 | BUS TIMING ................................................16 |  |
+| 7.3 | BUS ARCHITECTURE .....................................17 | BUS ARCHITECTURE .....................................17 |  |
+| 7.4 | REGISTER WRITE COMMANDS......................18 | REGISTER WRITE COMMANDS......................18 |  |
+| 7.5 | DRIVER CONTROL REGISTER (DRVCTRL) | DRIVER CONTROL REGISTER (DRVCTRL) | ....20 |
+| 7.6 | CHOPPER CONTROL REGISTER (CHOPCONF).. | CHOPPER CONTROL REGISTER (CHOPCONF).. |  |
+| 7.7 | ...................................................................22 COOLSTEP CONTROL REGISTER (SMARTEN)... | ...................................................................22 COOLSTEP CONTROL REGISTER (SMARTEN)... |  |
+| 7.8 | ...................................................................23 STALLGUARD2 CONTROL REGISTER | ...................................................................23 STALLGUARD2 CONTROL REGISTER |  |
+| 7.9 | (SGCSCONF) .............................................24 | (SGCSCONF) .............................................24 | (DRVCONF)...25 |
+| 7.10 | DRIVER CONTROL REGISTER READ RESPONSE ..........................................26 | DRIVER CONTROL REGISTER READ RESPONSE ..........................................26 |  |
+| 7.11 | DEVICE I NITIALIZATION ...............................27 | DEVICE I NITIALIZATION ...............................27 |  |
+|  | STEP/DIR INTERFACE....................................28 | STEP/DIR INTERFACE....................................28 |  |
+| 8.1 |  | TIMING |  |
+| 8.2 |  |  | ........................................................28 |
+| 8.3 | MICROSTEP TABLE .......................................29 CHANGING RESOLUTION | MICROSTEP TABLE .......................................29 CHANGING RESOLUTION | ..............................30 |
+| 8.4 | MICROPLYER STEP I NTERPOLATOR | MICROPLYER STEP I NTERPOLATOR | ...............30 |
+| 8.5 | STANDSTILL CURRENT REDUCTION | STANDSTILL CURRENT REDUCTION | ................31 |
+|  | CURRENT SETTING.........................................32 | CURRENT SETTING.........................................32 |  |
+| 9.1 | SENSE RESISTORS | SENSE RESISTORS | ........................................33 |
+|  | CHOPPER OPERATION...................................34 | CHOPPER OPERATION...................................34 |  |
+|  | SPREADCYCLE CHOPPER ...............................35 | SPREADCYCLE CHOPPER ...............................35 |  |
+| 10.1 |  |  |  |
+| 10.2 | CONSTANT OFF-T IME MODE ........................38 POWER MOSFET STAGE................................40 | CONSTANT OFF-T IME MODE ........................38 POWER MOSFET STAGE................................40 |  |
+| 11.1 |  |  |  |
+|  | BREAK-B EFORE-MAKE L OGIC | BREAK-B EFORE-MAKE L OGIC | ........................40 |
 
 11.2
 
@@ -324,36 +324,36 @@ Figure 2.1 TMC2660 pin assignment (top view)
 
 ## 2.2 Signal Descriptions
 
-| Pin     | Number        | Type   | Function                                                                                                                                 |
-|---------|---------------|--------|------------------------------------------------------------------------------------------------------------------------------------------|
-| OA1     | 2, 3 7, 8     | O (VS) | Bridge A1 output. Interconnect all of these pins using thick traces capable to carry the motor current and distribute heat into the PCB. |
-| OA2     | 5, 6 10, 11   | O (VS) | Bridge A2 output. Interconnect all of these pins using thick traces capable to carry the motor current and distribute heat into the PCB. |
-| OB1     | 26, 27 31, 32 | O (VS) | Bridge B1 output. Interconnect all of these pins using thick traces capable to carry the motor current and distribute heat into the PCB. |
-| OB2     | 23, 24 28, 29 | O (VS) | Bridge B2 output. Interconnect all of these pins using thick traces capable to carry the motor current and distribute heat into the PCB. |
-| VSA VSB | 4 30          |        | Bridge A/B positive power supply. Connect to VS and provide sufficient filtering capacity for chopper current ripple.                    |
+| Pin | Number | Type | Function |
+| - | - | - | - |
+| OA1 | 2, 3 7, 8 | O (VS) | Bridge A1 output. Interconnect all of these pins using thick traces capable to carry the motor current and distribute heat into the PCB. |
+| OA2 | 5, 6 10, 11 | O (VS) | Bridge A2 output. Interconnect all of these pins using thick traces capable to carry the motor current and distribute heat into the PCB. |
+| OB1 | 26, 27 31, 32 | O (VS) | Bridge B1 output. Interconnect all of these pins using thick traces capable to carry the motor current and distribute heat into the PCB. |
+| OB2 | 23, 24 28, 29 | O (VS) | Bridge B2 output. Interconnect all of these pins using thick traces capable to carry the motor current and distribute heat into the PCB. |
+| VSA VSB | 4 30 |  | Bridge A/B positive power supply. Connect to VS and provide sufficient filtering capacity for chopper current ripple. |
 
-| Pin                | Number     | Type            | Function                                                                                                                                                                                                                                                                   |
-|--------------------|------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| BRA BRB            | 9 25       | AI              | Bridge A/B negative power supply via sense resistor in bridge foot point.                                                                                                                                                                                                  |
-| SRA SRB            | 12 22      | AI              | Sense resistor inputs for chopper current regulation.                                                                                                                                                                                                                      |
-| 5VOUT              | 13         |                 | Output of the on-chip 5V linear regulator. This voltage is used to supply the low-side MOSFETs and internal analog circuitry. An external capacitor to GND close to the pin is required. Place the capacitor near pins 13 and 17. A 470nF ceramic capacitor is sufficient. |
-| SDO                | 14         | DO VIO          | SPI serial data output.                                                                                                                                                                                                                                                    |
-| SDI (CFG3)         | 15         | DI VIO          | Data input of SPI interface / Microstep resolution control input in standalone mode: 0: MRES=256 microsteps; 1: MRES=16 microsteps with interpolation                                                                                                                      |
-| SCK (CFG2)         | 16         | DI VIO          | Serial clock input of SPI interface / Chopper hysteresis control input in standalone mode: 0: HEND=4, HSTRT=2; 1: HEND=4, HSTRT=6                                                                                                                                          |
-| GND                | 17, 39, 44 |                 | Digital and analog low power GND.                                                                                                                                                                                                                                          |
-| CSN (CFG1)         | 18         | DI VIO          | Chip select input of SPI interface / Current control input in standalone mode: 0: Current scale CS=15; 1: Current scale CS=31                                                                                                                                              |
-| ENN                | 19         | DI VIO          | Power MOSFET enable input. All MOSFETs are switched off when disabled. (Active low.)                                                                                                                                                                                       |
-| CLK                | 21         | DI VIO          | System clock input for all internal operations. Tie low to use the on-chip oscillator. A high signal disables the on-chip oscillator until power down.                                                                                                                     |
-| VHS                | 35         |                 | High-side supply voltage (motor supply voltage - 10V)                                                                                                                                                                                                                      |
-| VS                 | 36         |                 | Motor supply voltage                                                                                                                                                                                                                                                       |
-| TST_ANA / ST_ALONE | 37         | AO/ DI VIO (pd) | non-C-Type: Leave open for normal operation. C-Type only: Tie to VCC_IO for non-SPI, stand-alone mode. Internal 10k pulldown resistor.                                                                                                                                     |
-| SG_TST             | 38         | DO VIO          | StallGuard2 output. Signals a motor stall. (Active high.)                                                                                                                                                                                                                  |
-| VCC_IO             | 40         |                 | Input/output supply voltage VIO for all digital pins. Tie to digital logic supply voltage. Operation is allowed in 3.3V and 5V systems.                                                                                                                                    |
-| DIR                | 41         | DI VIO          | Direction input. Sampled on an active edge of the STEP input to determine stepping direction. Sampling a low level increases the microstep counter, while sampling a high level decreases the counter. A 60-ns internal glitch filter rejects short pulses on this input.  |
-| STEP               | 42         | DI VIO          | Step input. Active edges can be rising or both rising and falling, as controlled by the DEDGE mode bit. A 60-ns internal glitch filter rejects short pulses on this input.                                                                                                 |
-| TST_MODE           | 43         | DI VIO          | Test mode input. Puts IC into test mode. Tie to GND for normal operation.                                                                                                                                                                                                  |
-| n.c.               | 1, 33      |                 | No internal connection - can be tied to any net, e.g., to improve power routing to pins VSA and VSB.                                                                                                                                                                       |
-| n.c.               | 20, 34     |                 | No internal connection                                                                                                                                                                                                                                                     |
+| Pin | Number | Type | Function |
+| - | - | - | - |
+| BRA BRB | 9 25 | AI | Bridge A/B negative power supply via sense resistor in bridge foot point. |
+| SRA SRB | 12 22 | AI | Sense resistor inputs for chopper current regulation. |
+| 5VOUT | 13 |  | Output of the on-chip 5V linear regulator. This voltage is used to supply the low-side MOSFETs and internal analog circuitry. An external capacitor to GND close to the pin is required. Place the capacitor near pins 13 and 17. A 470nF ceramic capacitor is sufficient. |
+| SDO | 14 | DO VIO | SPI serial data output. |
+| SDI (CFG3) | 15 | DI VIO | Data input of SPI interface / Microstep resolution control input in standalone mode: 0: MRES=256 microsteps; 1: MRES=16 microsteps with interpolation |
+| SCK (CFG2) | 16 | DI VIO | Serial clock input of SPI interface / Chopper hysteresis control input in standalone mode: 0: HEND=4, HSTRT=2; 1: HEND=4, HSTRT=6 |
+| GND | 17, 39, 44 |  | Digital and analog low power GND. |
+| CSN (CFG1) | 18 | DI VIO | Chip select input of SPI interface / Current control input in standalone mode: 0: Current scale CS=15; 1: Current scale CS=31 |
+| ENN | 19 | DI VIO | Power MOSFET enable input. All MOSFETs are switched off when disabled. (Active low.) |
+| CLK | 21 | DI VIO | System clock input for all internal operations. Tie low to use the on-chip oscillator. A high signal disables the on-chip oscillator until power down. |
+| VHS | 35 |  | High-side supply voltage (motor supply voltage - 10V) |
+| VS | 36 |  | Motor supply voltage |
+| TST_ANA / ST_ALONE | 37 | AO/ DI VIO (pd) | non-C-Type: Leave open for normal operation. C-Type only: Tie to VCC_IO for non-SPI, stand-alone mode. Internal 10k pulldown resistor. |
+| SG_TST | 38 | DO VIO | StallGuard2 output. Signals a motor stall. (Active high.) |
+| VCC_IO | 40 |  | Input/output supply voltage VIO for all digital pins. Tie to digital logic supply voltage. Operation is allowed in 3.3V and 5V systems. |
+| DIR | 41 | DI VIO | Direction input. Sampled on an active edge of the STEP input to determine stepping direction. Sampling a low level increases the microstep counter, while sampling a high level decreases the counter. A 60-ns internal glitch filter rejects short pulses on this input. |
+| STEP | 42 | DI VIO | Step input. Active edges can be rising or both rising and falling, as controlled by the DEDGE mode bit. A 60-ns internal glitch filter rejects short pulses on this input. |
+| TST_MODE | 43 | DI VIO | Test mode input. Puts IC into test mode. Tie to GND for normal operation. |
+| n.c. | 1, 33 |  | No internal connection - can be tied to any net, e.g., to improve power routing to pins VSA and VSB. |
+| n.c. | 20, 34 |  | No internal connection |
 
 ## 3 Internal Architecture
 
@@ -365,15 +365,15 @@ Figure 3.1 TMC2660 block diagram
 
 ## PROMINENT FEATURES INCLUDE:
 
-| Oscillator and clock selector      | provide the system clock from the on-chip oscillator or an external source.                                                                                                                          |
-|------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Step and direction interface       | uses a microstep counter and sine table to generate target currents for the coils.                                                                                                                   |
-| SPI interface                      | configures current setting, and chopper and optionally receives commands that directly set the coil current values.                                                                                  |
-| Multiplexer                        | selects either the output of the sine table or the SPI interface for controlling the current into the motor coils.                                                                                   |
-| Multipliers                        | scale down the currents to both coils when the currents are greater than those required by the load on the motor or as set by the CS current scale parameter.                                        |
-| DACs and comparators               | convert the digital current values to analog signals that are compared with the voltages on the sense resistors. Comparator outputs terminate chopper drive phases when target currents are reached. |
-| Break-before-make and gate drivers | ensure non-overlapping pulses, boost pulse voltage, and control pulse slope to the gates of the power MOSFETs.                                                                                       |
-| On-chip voltage regulators         | provide high-side voltage for P-channel MOSFET gate drivers and supply voltage for on-chip analog and digital circuits.                                                                              |
+| Oscillator and clock selector | provide the system clock from the on-chip oscillator or an external source. |
+| - | - |
+| Step and direction interface | uses a microstep counter and sine table to generate target currents for the coils. |
+| SPI interface | configures current setting, and chopper and optionally receives commands that directly set the coil current values. |
+| Multiplexer | selects either the output of the sine table or the SPI interface for controlling the current into the motor coils. |
+| Multipliers | scale down the currents to both coils when the currents are greater than those required by the load on the motor or as set by the CS current scale parameter. |
+| DACs and comparators | convert the digital current values to analog signals that are compared with the voltages on the sense resistors. Comparator outputs terminate chopper drive phases when target currents are reached. |
+| Break-before-make and gate drivers | ensure non-overlapping pulses, boost pulse voltage, and control pulse slope to the gates of the power MOSFETs. |
+| On-chip voltage regulators | provide high-side voltage for P-channel MOSFET gate drivers and supply voltage for on-chip analog and digital circuits. |
 
 ## 4 Standalone Operation
 
@@ -381,23 +381,23 @@ Standalone operation is the easiest way to use the IC. In this mode, three pins 
 
 Figure 2 Standalone configuration
 
-| CSN: SELECTION OF MOTOR CURRENT (USE FOR STANDSTILL CURRENT REDUCTION)   | CSN: SELECTION OF MOTOR CURRENT (USE FOR STANDSTILL CURRENT REDUCTION)                             |
-|--------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------|
-| CSN (CFG1)                                                               | Chopper Setting                                                                                    |
-| GND                                                                      | Current Scale CS=15. Use for standstill current reduction, or to adapt lower sense resistor value. |
-| VCC_IO                                                                   | Current Scale CS=31. Maximum current. Control motor current by adapting sense resistors.           |
+| CSN: SELECTION OF MOTOR CURRENT (USE FOR STANDSTILL CURRENT REDUCTION) | CSN: SELECTION OF MOTOR CURRENT (USE FOR STANDSTILL CURRENT REDUCTION) |
+| - | - |
+| CSN (CFG1) | Chopper Setting |
+| GND | Current Scale CS=15. Use for standstill current reduction, or to adapt lower sense resistor value. |
+| VCC_IO | Current Scale CS=31. Maximum current. Control motor current by adapting sense resistors. |
 
-| SCK: SELECTION OF CHOPPER HYSTERESIS (ADAPT FOR LOWEST MOTOR NOISE & VIBRATION)   | SCK: SELECTION OF CHOPPER HYSTERESIS (ADAPT FOR LOWEST MOTOR NOISE & VIBRATION)                                             |
-|-----------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| SCK (CFG2)                                                                        | Chopper Setting                                                                                                             |
-| GND                                                                               | Low hysteresis (HSTRT=2, HEND=4), use for larger motor.                                                                     |
-| VCC_IO                                                                            | Medium hysteresis (HSTRT=6, HEND=4), typical for Nema17 or smaller motor, or for high speed motors with high coil currents. |
+| SCK: SELECTION OF CHOPPER HYSTERESIS (ADAPT FOR LOWEST MOTOR NOISE & VIBRATION) | SCK: SELECTION OF CHOPPER HYSTERESIS (ADAPT FOR LOWEST MOTOR NOISE & VIBRATION) |
+| - | - |
+| SCK (CFG2) | Chopper Setting |
+| GND | Low hysteresis (HSTRT=2, HEND=4), use for larger motor. |
+| VCC_IO | Medium hysteresis (HSTRT=6, HEND=4), typical for Nema17 or smaller motor, or for high speed motors with high coil currents. |
 
-| SDI: SELECTION OF MICROSTEP RESOLUTION (ADAPT TO STEP PULSE GENERATOR)   | SDI: SELECTION OF MICROSTEP RESOLUTION (ADAPT TO STEP PULSE GENERATOR)   |
-|--------------------------------------------------------------------------|--------------------------------------------------------------------------|
-| SDI (CFG3)                                                               | Chopper Setting                                                          |
-| GND                                                                      | 256 Microsteps full resolution for Step/Dir interface                    |
-| VCC_IO                                                                   | 16 Microsteps with internal interpolation to 256 microsteps              |
+| SDI: SELECTION OF MICROSTEP RESOLUTION (ADAPT TO STEP PULSE GENERATOR) | SDI: SELECTION OF MICROSTEP RESOLUTION (ADAPT TO STEP PULSE GENERATOR) |
+| - | - |
+| SDI (CFG3) | Chopper Setting |
+| GND | 256 Microsteps full resolution for Step/Dir interface |
+| VCC_IO | 16 Microsteps with internal interpolation to 256 microsteps |
 
 <!-- image -->
 
@@ -427,17 +427,17 @@ Figure 5.1 StallGuard2 load measurement SG as a function of load
 
 Two parameters control StallGuard2 and one status value is returned.
 
-| Parameter   | Description                                                                                                                                                                                                                                                                                                                                                                                                                                     | Setting   | Comment            |
-|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|--------------------|
-| SGT         | 7-bit signed integer that sets the StallGuard2 threshold level for asserting the SG_TST output and sets the optimum measurement range for readout. Negative values increase sensitivity, and positive values reduce sensitivity, so more torque is required to indicate a stall. Zero is a good starting value.                                                                                                                                 | 0         | indifferent value  |
-| SGT         | 7-bit signed integer that sets the StallGuard2 threshold level for asserting the SG_TST output and sets the optimum measurement range for readout. Negative values increase sensitivity, and positive values reduce sensitivity, so more torque is required to indicate a stall. Zero is a good starting value.                                                                                                                                 | +1… +63   | less sensitivity   |
-| SGT         | 7-bit signed integer that sets the StallGuard2 threshold level for asserting the SG_TST output and sets the optimum measurement range for readout. Negative values increase sensitivity, and positive values reduce sensitivity, so more torque is required to indicate a stall. Zero is a good starting value.                                                                                                                                 | - 1… -64  | higher sensitivity |
-| SFILT       | This bit enables the StallGuard2 filter for more precision. If set, reduces the measurement frequency to one measurement per four fullsteps. If cleared, no filtering is performed. Filtering compensates for mechanical asymmetries in the construction of the motor, but at the expense of response time. Unfiltered operation is recommended for rapid stall detection. Filtered operation is recommended for more precise load measurement. | 0         | standard mode      |
-| SFILT       | This bit enables the StallGuard2 filter for more precision. If set, reduces the measurement frequency to one measurement per four fullsteps. If cleared, no filtering is performed. Filtering compensates for mechanical asymmetries in the construction of the motor, but at the expense of response time. Unfiltered operation is recommended for rapid stall detection. Filtered operation is recommended for more precise load measurement. | 1         | filtered mode      |
+| Parameter | Description | Setting | Comment |
+| - | - | - | - |
+| SGT | 7-bit signed integer that sets the StallGuard2 threshold level for asserting the SG_TST output and sets the optimum measurement range for readout. Negative values increase sensitivity, and positive values reduce sensitivity, so more torque is required to indicate a stall. Zero is a good starting value. | 0 | indifferent value |
+| SGT | 7-bit signed integer that sets the StallGuard2 threshold level for asserting the SG_TST output and sets the optimum measurement range for readout. Negative values increase sensitivity, and positive values reduce sensitivity, so more torque is required to indicate a stall. Zero is a good starting value. | +1… +63 | less sensitivity |
+| SGT | 7-bit signed integer that sets the StallGuard2 threshold level for asserting the SG_TST output and sets the optimum measurement range for readout. Negative values increase sensitivity, and positive values reduce sensitivity, so more torque is required to indicate a stall. Zero is a good starting value. | - 1… -64 | higher sensitivity |
+| SFILT | This bit enables the StallGuard2 filter for more precision. If set, reduces the measurement frequency to one measurement per four fullsteps. If cleared, no filtering is performed. Filtering compensates for mechanical asymmetries in the construction of the motor, but at the expense of response time. Unfiltered operation is recommended for rapid stall detection. Filtered operation is recommended for more precise load measurement. | 0 | standard mode |
+| SFILT | This bit enables the StallGuard2 filter for more precision. If set, reduces the measurement frequency to one measurement per four fullsteps. If cleared, no filtering is performed. Filtering compensates for mechanical asymmetries in the construction of the motor, but at the expense of response time. Unfiltered operation is recommended for rapid stall detection. Filtered operation is recommended for more precise load measurement. | 1 | filtered mode |
 
-| Status word   | Description                                                                                                                                                                                                                                                                                         | Range   | Comment                                                    |
-|---------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|------------------------------------------------------------|
-| SG            | 10-bit unsigned integer StallGuard2 measurement value. A higher value indicates lower mechanical load. A lower value indicates a higher load and therefore a higher load angle. For stall detection, adjust SGT to return an SG value of 0 or slightly higher upon maximum motor load before stall. | 0… 1023 | 0: highest load low value: high load high value: less load |
+| Status word | Description | Range | Comment |
+| - | - | - | - |
+| SG | 10-bit unsigned integer StallGuard2 measurement value. A higher value indicates lower mechanical load. A lower value indicates a higher load and therefore a higher load angle. For stall detection, adjust SGT to return an SG value of 0 or slightly higher upon maximum motor load before stall. | 0… 1023 | 0: highest load low value: high load high value: less load |
 
 ## 5.1 Tuning the StallGuard2 Threshold
 
@@ -519,10 +519,10 @@ Figure 6.1  shows  the  efficiency  gain  of  a  42mm  stepper  motor  when  usi
 
 CoolStep is controlled by several parameters, but two are critical for understanding how it works:
 
-| Parameter   | Description                                                                                                                                                                                                                                                                                                                            | Range   | Comment                                      |
-|-------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------------------------------------------|
-| SEMIN       | 4-bit unsigned integer that sets a lower threshold. If SG goes below this threshold, CoolStep increases the current to both coils. The 4-bit SEMIN value is scaled by 32 to cover the lower half of the range of the 10-bit SG value. (The name of this parameter is derived from smartEnergy, which is an earlier name for CoolStep.) | 0… 15   | lower CoolStep threshold: SEMINx32           |
-| SEMAX       | 4-bit unsigned integer that controls an upper threshold. If SG is sampled equal to or above this threshold enough times, CoolStep decreases the current to both coils. The upper threshold is (SEMIN + SEMAX + 1) x 32.                                                                                                                | 0… 15   | upper CoolStep threshold: (SEMIN+SEMAX+1)x32 |
+| Parameter | Description | Range | Comment |
+| - | - | - | - |
+| SEMIN | 4-bit unsigned integer that sets a lower threshold. If SG goes below this threshold, CoolStep increases the current to both coils. The 4-bit SEMIN value is scaled by 32 to cover the lower half of the range of the 10-bit SG value. (The name of this parameter is derived from smartEnergy, which is an earlier name for CoolStep.) | 0… 15 | lower CoolStep threshold: SEMINx32 |
+| SEMAX | 4-bit unsigned integer that controls an upper threshold. If SG is sampled equal to or above this threshold enough times, CoolStep decreases the current to both coils. The upper threshold is (SEMIN + SEMAX + 1) x 32. | 0… 15 | upper CoolStep threshold: (SEMIN+SEMAX+1)x32 |
 
 Figure 6.2 shows the operating regions of CoolStep. The black line represents the SG measurement value, the blue line represents the mechanical load applied to the motor, and the red line represents
 
@@ -534,15 +534,15 @@ Figure 6.2 CoolStep adapts motor current to the load.
 
 Four more parameters control CoolStep and one status value is returned:
 
-| Parameter   | Description                                                                                                                                                                                                                                                                                                                                                                                                 | Range   | Comment                                                                  |
-|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|--------------------------------------------------------------------------|
-| CS          | Current scale. Scales both coil current values as taken from the internal sine wave table or from the SPI interface. For high precision motor operation, work with a current scaling factor in the range 16 to 31, because scaling down the current values reduces the effective microstep resolution by making microsteps coarser. This setting also controls the maximum current value set by CoolStep ™. | 0… 31   | scaling factor: 1/32, 2/32, … 32/32                                      |
-| SEUP        | Number of increments of the coil current for each occurrence of an SG measurement below the lower threshold.                                                                                                                                                                                                                                                                                                | 0… 3    | step width is: 1, 2, 4, 8                                                |
-| SEDN        | Number of occurrences of SG measurements above the upper threshold before the coil current is decremented.                                                                                                                                                                                                                                                                                                  | 0… 3    | number of StallGuard measurements per decrement: 32, 8, 2, 1             |
-| SEIMIN      | Mode bit that controls the lower limit for scaling the coil current. If the bit is set, the limit is ¼ CS. If the bit is clear, the limit is ½ CS.                                                                                                                                                                                                                                                          | 0       | Minimum motor current: 1/2 of CS                                         |
-| SEIMIN      | Mode bit that controls the lower limit for scaling the coil current. If the bit is set, the limit is ¼ CS. If the bit is clear, the limit is ½ CS.                                                                                                                                                                                                                                                          | 1       | 1/4 of CS                                                                |
-| Status word | Description                                                                                                                                                                                                                                                                                                                                                                                                 | Range   | Comment                                                                  |
-| SE          | 5-bit unsigned integer reporting the actual cur- rent scaling value determined by CoolStep. This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. The value will not be greater than the value of CS or lower than either ¼ CS or ½ CS depending on SEIMIN setting.                                                                                                                   | 0… 31   | Actual motor current scaling factor set by CoolStep: 1/32, 2/32, … 32/32 |
+| Parameter | Description | Range | Comment |
+| - | - | - | - |
+| CS | Current scale. Scales both coil current values as taken from the internal sine wave table or from the SPI interface. For high precision motor operation, work with a current scaling factor in the range 16 to 31, because scaling down the current values reduces the effective microstep resolution by making microsteps coarser. This setting also controls the maximum current value set by CoolStep ™. | 0… 31 | scaling factor: 1/32, 2/32, … 32/32 |
+| SEUP | Number of increments of the coil current for each occurrence of an SG measurement below the lower threshold. | 0… 3 | step width is: 1, 2, 4, 8 |
+| SEDN | Number of occurrences of SG measurements above the upper threshold before the coil current is decremented. | 0… 3 | number of StallGuard measurements per decrement: 32, 8, 2, 1 |
+| SEIMIN | Mode bit that controls the lower limit for scaling the coil current. If the bit is set, the limit is ¼ CS. If the bit is clear, the limit is ½ CS. | 0 | Minimum motor current: 1/2 of CS |
+| SEIMIN | Mode bit that controls the lower limit for scaling the coil current. If the bit is set, the limit is ¼ CS. If the bit is clear, the limit is ½ CS. | 1 | 1/4 of CS |
+| Status word | Description | Range | Comment |
+| SE | 5-bit unsigned integer reporting the actual cur- rent scaling value determined by CoolStep. This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. The value will not be greater than the value of CS or lower than either ¼ CS or ½ CS depending on SEIMIN setting. | 0… 31 | Actual motor current scaling factor set by CoolStep: 1/32, 2/32, … 32/32 |
 
 ## 6.1 Tuning CoolStep
 
@@ -593,19 +593,19 @@ Figure 7.1 SPI Timing
 
 Usually, this SPI timing is referred to as SPI MODE 3. Data change is at the negative SCK edge, and SCK return to high level. CSN spans the complete 20 Bit transmission, or 24 Bit, filled with dummy bits in the MSBs.
 
-| SPI Interface Timing                             | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK                                       | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   |
-|--------------------------------------------------|--------------------------------------------|--------------------------------------------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| Parameter                                        | Symbol                                     | Conditions                                                                     | Min                                        | Typ                                        | Max                                        | Unit                                       |
-| SCK valid before or after change of CSN          | t CC                                       |                                                                                | 10                                         |                                            |                                            | ns                                         |
-| CSN high time                                    | t CSH                                      | *) Min time is for synchronous CLK with SCK high one t CH before CSN high only | t CLK                                      | >2t CLK +10                                |                                            | ns                                         |
-| SCK low time                                     | t CL                                       | *) Min time is for synchronous CLK only                                        | t CLK                                      | >t CLK +10                                 |                                            | ns                                         |
-| SCK high time                                    | t CH                                       | *) Min time is for synchronous CLK only                                        | t CLK                                      | >t CLK +10                                 |                                            | ns                                         |
-| SCK frequency using internal clock               | f SCK                                      | Assumes minimum OSC frequency                                                  |                                            |                                            | 4                                          | MHz                                        |
-| SCK frequency using external 16MHz clock         | f SCK                                      | Assumes synchronous CLK                                                        |                                            |                                            | 8                                          | MHz                                        |
-| SDI setup time before rising edge of SCK         | t DU                                       |                                                                                | 10                                         |                                            |                                            | ns                                         |
-| SDI hold time after rising edge of SCK           | t DH                                       |                                                                                | 10                                         |                                            |                                            | ns                                         |
-| Data out valid time after falling SCK clock edge | t DO                                       | No capacitive load on SDO                                                      |                                            |                                            | t FILT +5                                  | ns                                         |
-| SDI, SCK, and CSN filter delay time              | t FILT                                     | Rising and falling edge                                                        | 12                                         | 20                                         | 30                                         | ns                                         |
+| SPI Interface Timing | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| SCK valid before or after change of CSN | t CC |  | 10 |  |  | ns |
+| CSN high time | t CSH | *) Min time is for synchronous CLK with SCK high one t CH before CSN high only | t CLK | >2t CLK +10 |  | ns |
+| SCK low time | t CL | *) Min time is for synchronous CLK only | t CLK | >t CLK +10 |  | ns |
+| SCK high time | t CH | *) Min time is for synchronous CLK only | t CLK | >t CLK +10 |  | ns |
+| SCK frequency using internal clock | f SCK | Assumes minimum OSC frequency |  |  | 4 | MHz |
+| SCK frequency using external 16MHz clock | f SCK | Assumes synchronous CLK |  |  | 8 | MHz |
+| SDI setup time before rising edge of SCK | t DU |  | 10 |  |  | ns |
+| SDI hold time after rising edge of SCK | t DH |  | 10 |  |  | ns |
+| Data out valid time after falling SCK clock edge | t DO | No capacitive load on SDO |  |  | t FILT +5 | ns |
+| SDI, SCK, and CSN filter delay time | t FILT | Rising and falling edge | 12 | 20 | 30 | ns |
 
 ## 7.3 Bus Architecture
 
@@ -621,13 +621,13 @@ Figure 7.2 shows the interfaces in a typical application. The SPI bus is used by
 
 An SPI bus transaction to the TMC2660 is a write command to one of the five write-only registers that hold configuration parameters and mode bits:
 
-| Register                                      | Description                                                                                                                                                                                                                                                                               |
-|-----------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Driver Control Register (DRVCTRL)             | The DRVCTRL register has different formats for controlling the interface to the motion controller depending on whether the STEP/DIR interface is enabled.                                                                                                                                 |
-| Chopper Configuration Register (CHOPCONF)     | The CHOPCONF register holds chopper parameters and mode bits.                                                                                                                                                                                                                             |
-| CoolStep Configuration Register (SMARTEN)     | The SMARTEN register holds CoolStep parameters and a mode bit. (smartEnergy is an earlier name for CoolStep.)                                                                                                                                                                             |
-| StallGuard2 Configuration Register (SGCSCONF) | The SGCSCONF register holds StallGuard2 parameters and a mode bit.                                                                                                                                                                                                                        |
-| Driver Configuration Register (DRVCONF)       | The DRVCONF register holds parameters and mode bits used to control the power MOSFETs and the protection circuitry. It also holds the SDOFF bit which controls the STEP/DIR interface and the RDSEL parameter which controls the contents of the response returned in an SPI transaction. |
+| Register | Description |
+| - | - |
+| Driver Control Register (DRVCTRL) | The DRVCTRL register has different formats for controlling the interface to the motion controller depending on whether the STEP/DIR interface is enabled. |
+| Chopper Configuration Register (CHOPCONF) | The CHOPCONF register holds chopper parameters and mode bits. |
+| CoolStep Configuration Register (SMARTEN) | The SMARTEN register holds CoolStep parameters and a mode bit. (smartEnergy is an earlier name for CoolStep.) |
+| StallGuard2 Configuration Register (SGCSCONF) | The SGCSCONF register holds StallGuard2 parameters and a mode bit. |
+| Driver Configuration Register (DRVCONF) | The DRVCONF register holds parameters and mode bits used to control the power MOSFETs and the protection circuitry. It also holds the SDOFF bit which controls the STEP/DIR interface and the RDSEL parameter which controls the contents of the response returned in an SPI transaction. |
 
 In the following sections, multibit binary values are prefixed with a % sign, for example %0111.
 
@@ -635,55 +635,55 @@ In the following sections, multibit binary values are prefixed with a % sign, fo
 
 The table below shows the formats for the five register write commands. Bits 19, 18, and sometimes 17  select  the  register  being  written,  as  shown  in  bold.  The  DRVCTRL  register  has  two  formats,  as selected by the SDOFF bit. Bits shown as 0 must always be written as 0, and bits shown as 1 must always  be  written  with  1.  Detailed  descriptions  of  each  parameter  and  mode  bit  are  given  in  the following sections.
 
-|   Register/ Bit | DRVCTRL ( SDOFF =1)   | DRVCTRL ( SDOFF =0)   | CHOPCONF   | SMARTEN   | SGCSCONF   | DRVCONF     |
-|-----------------|-----------------------|-----------------------|------------|-----------|------------|-------------|
-|              19 | 0                     | 0                     | 1          | 1         | 1          | 1           |
-|              18 | 0                     | 0                     | 0          | 0         | 1          | 1           |
-|              17 | PHA                   | 0                     | 0          | 1         | 0          | 1           |
-|              16 | CA7                   | 0                     | TBL1       | 0         | SFILT      | TST         |
-|              15 | CA6                   | 0                     | TBL0       | SEIMIN    | 0          | SLPH1       |
-|              14 | CA5                   | 0                     | CHM        | SEDN1     | SGT6       | SLPH0       |
-|              13 | CA4                   | 0                     | RNDTF      | SEDN0     | SGT5       | SLPL1       |
-|              12 | CA3                   | 0                     | HDEC1      | 0         | SGT4       | SLPL0       |
-|              11 | CA2                   | 0                     | HDEC0      | SEMAX3    | SGT3       | 0           |
-|              10 | CA1                   | 0                     | HEND3      | SEMAX2    | SGT2       | DISS2G      |
-|               9 | CA0                   | INTPOL                | HEND2      | SEMAX1    | SGT1       | TS2G1       |
-|               8 | PHB                   | DEDGE                 | HEND1      | SEMAX0    | SGT0       | TS2G0       |
-|               7 | CB7                   | 0                     | HEND0      | 0         | 0          | SDOFF       |
-|               6 | CB6                   | 0                     | HSTRT2     | SEUP1     | 0          | VSENSE      |
-|               5 | CB5                   | 0                     | HSTRT1     | SEUP0     | 0          | RDSEL1      |
-|               4 | CB4                   | 0                     | HSTRT0     | 0         | CS4        | RDSEL0      |
-|               3 | CB3                   | MRES3                 | TOFF3      | SEMIN3    | CS3        | OTSENS *)   |
-|               2 | CB2                   | MRES2                 | TOFF2      | SEMIN2    | CS2        | SHRTSENS *) |
-|               1 | CB1                   | MRES1                 | TOFF1      | SEMIN1    | CS1        | EN_PFD *)   |
-|               0 | CB0                   | MRES0                 | TOFF0      | SEMIN0    | CS0        | EN_S2VS *)  |
+| Register/ Bit | DRVCTRL ( SDOFF =1) | DRVCTRL ( SDOFF =0) | CHOPCONF | SMARTEN | SGCSCONF | DRVCONF |
+| - | - | - | - | - | - | - |
+| 19 | 0 | 0 | 1 | 1 | 1 | 1 |
+| 18 | 0 | 0 | 0 | 0 | 1 | 1 |
+| 17 | PHA | 0 | 0 | 1 | 0 | 1 |
+| 16 | CA7 | 0 | TBL1 | 0 | SFILT | TST |
+| 15 | CA6 | 0 | TBL0 | SEIMIN | 0 | SLPH1 |
+| 14 | CA5 | 0 | CHM | SEDN1 | SGT6 | SLPH0 |
+| 13 | CA4 | 0 | RNDTF | SEDN0 | SGT5 | SLPL1 |
+| 12 | CA3 | 0 | HDEC1 | 0 | SGT4 | SLPL0 |
+| 11 | CA2 | 0 | HDEC0 | SEMAX3 | SGT3 | 0 |
+| 10 | CA1 | 0 | HEND3 | SEMAX2 | SGT2 | DISS2G |
+| 9 | CA0 | INTPOL | HEND2 | SEMAX1 | SGT1 | TS2G1 |
+| 8 | PHB | DEDGE | HEND1 | SEMAX0 | SGT0 | TS2G0 |
+| 7 | CB7 | 0 | HEND0 | 0 | 0 | SDOFF |
+| 6 | CB6 | 0 | HSTRT2 | SEUP1 | 0 | VSENSE |
+| 5 | CB5 | 0 | HSTRT1 | SEUP0 | 0 | RDSEL1 |
+| 4 | CB4 | 0 | HSTRT0 | 0 | CS4 | RDSEL0 |
+| 3 | CB3 | MRES3 | TOFF3 | SEMIN3 | CS3 | OTSENS *) |
+| 2 | CB2 | MRES2 | TOFF2 | SEMIN2 | CS2 | SHRTSENS *) |
+| 1 | CB1 | MRES1 | TOFF1 | SEMIN1 | CS1 | EN_PFD *) |
+| 0 | CB0 | MRES0 | TOFF0 | SEMIN0 | CS0 | EN_S2VS *) |
 
 ## 7.4.2 Read Response Overview
 
 The  table  below  shows  the  formats  for  the  read  response.  The  RDSEL  parameter  in  the  DRVCONF register selects the format of the read response.
 
-|   Bit | RDSEL =%00                   | RDSEL =%01                   | RDSEL =%10                   | RDSEL =%11*)                 |
-|-------|------------------------------|------------------------------|------------------------------|------------------------------|
-|    19 | MSTEP9                       | SG9                          | SG9                          | UV_7V                        |
-|    18 | MSTEP8                       | SG8                          | SG8                          | ENN input                    |
-|    17 | MSTEP7                       | SG7                          | SG7                          | S2VSB                        |
-|    16 | MSTEP6                       | SG6                          | SG6                          | S2GB                         |
-|    15 | MSTEP5                       | SG5                          | SG5                          | S2VSA                        |
-|    14 | MSTEP4                       | SG4                          | SE4                          | S2GA                         |
-|    13 | MSTEP3                       | SG3                          | SE3                          | OT150                        |
-|    12 | MSTEP2                       | SG2                          | SE2                          | OT136                        |
-|    11 | MSTEP1                       | SG1                          | SE1                          | OT120                        |
-|    10 | MSTEP0                       | SG0                          | SE0                          | OT100                        |
-|     9 | 0                            | 0                            | 0                            | 1                            |
-|     8 | 0                            | 0                            | 0                            | 1                            |
-|     7 | STST                         | STST                         | STST                         | STST                         |
-|     6 | OLB                          | OLB                          | OLB                          | OLB                          |
-|     5 | OLA                          | OLA                          | OLA                          | OLA                          |
-|     4 | SHORTB (S2GB for non-C-type) | SHORTB (S2GB for non-C-type) | SHORTB (S2GB for non-C-type) | SHORTB (S2GB for non-C-type) |
-|     3 | SHORTA (S2GA for non-C-type) | SHORTA (S2GA for non-C-type) | SHORTA (S2GA for non-C-type) | SHORTA (S2GA for non-C-type) |
-|     2 | OTPW                         | OTPW                         | OTPW                         | OTPW                         |
-|     1 | OT                           | OT                           | OT                           | OT                           |
-|     0 | SG                           | SG                           | SG                           | SG                           |
+| Bit | RDSEL =%00 | RDSEL =%01 | RDSEL =%10 | RDSEL =%11*) |
+| - | - | - | - | - |
+| 19 | MSTEP9 | SG9 | SG9 | UV_7V |
+| 18 | MSTEP8 | SG8 | SG8 | ENN input |
+| 17 | MSTEP7 | SG7 | SG7 | S2VSB |
+| 16 | MSTEP6 | SG6 | SG6 | S2GB |
+| 15 | MSTEP5 | SG5 | SG5 | S2VSA |
+| 14 | MSTEP4 | SG4 | SE4 | S2GA |
+| 13 | MSTEP3 | SG3 | SE3 | OT150 |
+| 12 | MSTEP2 | SG2 | SE2 | OT136 |
+| 11 | MSTEP1 | SG1 | SE1 | OT120 |
+| 10 | MSTEP0 | SG0 | SE0 | OT100 |
+| 9 | 0 | 0 | 0 | 1 |
+| 8 | 0 | 0 | 0 | 1 |
+| 7 | STST | STST | STST | STST |
+| 6 | OLB | OLB | OLB | OLB |
+| 5 | OLA | OLA | OLA | OLA |
+| 4 | SHORTB (S2GB for non-C-type) | SHORTB (S2GB for non-C-type) | SHORTB (S2GB for non-C-type) | SHORTB (S2GB for non-C-type) |
+| 3 | SHORTA (S2GA for non-C-type) | SHORTA (S2GA for non-C-type) | SHORTA (S2GA for non-C-type) | SHORTA (S2GA for non-C-type) |
+| 2 | OTPW | OTPW | OTPW | OTPW |
+| 1 | OT | OT | OT | OT |
+| 0 | SG | SG | SG | SG |
 
 ## 7.5 Driver Control Register (DRVCTRL)
 
@@ -699,191 +699,191 @@ SDOFF bit is clear, the STEP/DIR interface is enabled, and DRVCTRL is a configur
 
 ## 7.5.1 DRVCTRL Register in SPI Mode
 
-| DRVCTRL   | DRVCTRL   | Driver Control in SPI Mode (SDOFF=1)   | Driver Control in SPI Mode (SDOFF=1)                                                                                                                                                                    |
-|-----------|-----------|----------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bit       | Name      | Function                               | Comment                                                                                                                                                                                                 |
-| 19        | 0         | Register address bit                   |                                                                                                                                                                                                         |
-| 18        | 0         | Register address bit                   |                                                                                                                                                                                                         |
-| 17        | PHA       | Polarity A                             | Sign of current flow through coil A: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins.                                                                            |
-| 16        | CA7       | Current A MSB                          | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
-| 15        | CA6       |                                        | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
-| 14        | CA5       |                                        | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
-| 13        | CA4       |                                        | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
-| 12        | CA3       |                                        | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
-| 11        | CA2       |                                        | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
-| 10        | CA1       |                                        | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
-| 9         | CA0       | Current A LSB                          |                                                                                                                                                                                                         |
-| 8         | PHB       | Polarity B                             | Sign of current flow through coil B: 0: Current flows from OB1 pins to OB2 pins. 1: Current flows from OB2 pins to OB1 pins. Magnitude of current flow through coil B. The range                        |
-| 7         | CB7       | Current B MSB                          | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255.                                                     |
-| 6         | CB6       |                                        | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255.                                                     |
-| 5         | CB5       |                                        | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255.                                                     |
-| 4         | CB4       |                                        | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255.                                                     |
-| 3         | CB3       |                                        | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255.                                                     |
-| 2         | CB2       |                                        | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255.                                                     |
-| 1         | CB1       |                                        | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255.                                                     |
-| 0         | CB0       | Current B LSB                          | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255.                                                     |
+| DRVCTRL | DRVCTRL | Driver Control in SPI Mode (SDOFF=1) | Driver Control in SPI Mode (SDOFF=1) |
+| - | - | - | - |
+| Bit | Name | Function | Comment |
+| 19 | 0 | Register address bit |  |
+| 18 | 0 | Register address bit |  |
+| 17 | PHA | Polarity A | Sign of current flow through coil A: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins. |
+| 16 | CA7 | Current A MSB | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 15 | CA6 |  | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 14 | CA5 |  | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 13 | CA4 |  | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 12 | CA3 |  | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 11 | CA2 |  | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 10 | CA1 |  | Magnitude of current flow through coil A. The range is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 9 | CA0 | Current A LSB |  |
+| 8 | PHB | Polarity B | Sign of current flow through coil B: 0: Current flows from OB1 pins to OB2 pins. 1: Current flows from OB2 pins to OB1 pins. Magnitude of current flow through coil B. The range |
+| 7 | CB7 | Current B MSB | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 6 | CB6 |  | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 5 | CB5 |  | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 4 | CB4 |  | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 3 | CB3 |  | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 2 | CB2 |  | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 1 | CB1 |  | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
+| 0 | CB0 | Current B LSB | is 0 to 248, if hysteresis or offset are used up to their full extent. The resulting value after applying hysteresis or offset must not exceed 255. |
 
 ## 7.5.2 DRVCTRL Register in STEP/DIR Mode
 
-| DRVCTRL   | DRVCTRL   | Driver Control in STEP/DIR Mode (SDOFF=0)   | Driver Control in STEP/DIR Mode (SDOFF=0)                                                                                         |
-|-----------|-----------|---------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------|
-| Bit       | Name      | Function                                    | Comment                                                                                                                           |
-| 19        | 0         | Register address bit                        |                                                                                                                                   |
-| 18        | 0         | Register address bit                        |                                                                                                                                   |
-| 17        | 0         | Reserved                                    |                                                                                                                                   |
-| 16        | 0         | Reserved                                    |                                                                                                                                   |
-| 15        | 0         | Reserved                                    |                                                                                                                                   |
-| 14        | 0         | Reserved                                    |                                                                                                                                   |
-| 13        | 0         | Reserved                                    |                                                                                                                                   |
-| 12        | 0         | Reserved                                    |                                                                                                                                   |
-| 11        | 0         | Reserved                                    |                                                                                                                                   |
-| 10        | 0         | Reserved                                    |                                                                                                                                   |
-| 9         | INTPOL    | Enable STEP interpolation                   | 0: Disable STEP pulse interpolation. 1: Enable STEP pulse multiplication by 16.                                                   |
-| 8         | DEDGE     | Enable double edge STEP pulses              | 0: Rising STEP pulse edge is active, falling edge is inactive. 1: Both rising and falling STEP pulse edges are active.            |
-| 7         | 0         | Reserved                                    |                                                                                                                                   |
-| 6         | 0         | Reserved                                    |                                                                                                                                   |
-| 5         | 0         | Reserved                                    |                                                                                                                                   |
-| 4         | 0         | Reserved                                    |                                                                                                                                   |
-| 3         | MRES3     | Microstep resolution for STEP/DIR mode      | Microsteps per 90°: %0000: 256 %0001: 128 %0010: 64 %0011: 32 %0100: 16 %0101: 8 %0110: 4 %0111: 2 (halfstep) %1000: 1 (fullstep) |
-| 2         | MRES2     | Microstep resolution for STEP/DIR mode      | Microsteps per 90°: %0000: 256 %0001: 128 %0010: 64 %0011: 32 %0100: 16 %0101: 8 %0110: 4 %0111: 2 (halfstep) %1000: 1 (fullstep) |
-| 1         | MRES1     | Microstep resolution for STEP/DIR mode      | Microsteps per 90°: %0000: 256 %0001: 128 %0010: 64 %0011: 32 %0100: 16 %0101: 8 %0110: 4 %0111: 2 (halfstep) %1000: 1 (fullstep) |
-| 0         | MRES0     | Microstep resolution for STEP/DIR mode      | Microsteps per 90°: %0000: 256 %0001: 128 %0010: 64 %0011: 32 %0100: 16 %0101: 8 %0110: 4 %0111: 2 (halfstep) %1000: 1 (fullstep) |
+| DRVCTRL | DRVCTRL | Driver Control in STEP/DIR Mode (SDOFF=0) | Driver Control in STEP/DIR Mode (SDOFF=0) |
+| - | - | - | - |
+| Bit | Name | Function | Comment |
+| 19 | 0 | Register address bit |  |
+| 18 | 0 | Register address bit |  |
+| 17 | 0 | Reserved |  |
+| 16 | 0 | Reserved |  |
+| 15 | 0 | Reserved |  |
+| 14 | 0 | Reserved |  |
+| 13 | 0 | Reserved |  |
+| 12 | 0 | Reserved |  |
+| 11 | 0 | Reserved |  |
+| 10 | 0 | Reserved |  |
+| 9 | INTPOL | Enable STEP interpolation | 0: Disable STEP pulse interpolation. 1: Enable STEP pulse multiplication by 16. |
+| 8 | DEDGE | Enable double edge STEP pulses | 0: Rising STEP pulse edge is active, falling edge is inactive. 1: Both rising and falling STEP pulse edges are active. |
+| 7 | 0 | Reserved |  |
+| 6 | 0 | Reserved |  |
+| 5 | 0 | Reserved |  |
+| 4 | 0 | Reserved |  |
+| 3 | MRES3 | Microstep resolution for STEP/DIR mode | Microsteps per 90°: %0000: 256 %0001: 128 %0010: 64 %0011: 32 %0100: 16 %0101: 8 %0110: 4 %0111: 2 (halfstep) %1000: 1 (fullstep) |
+| 2 | MRES2 | Microstep resolution for STEP/DIR mode | Microsteps per 90°: %0000: 256 %0001: 128 %0010: 64 %0011: 32 %0100: 16 %0101: 8 %0110: 4 %0111: 2 (halfstep) %1000: 1 (fullstep) |
+| 1 | MRES1 | Microstep resolution for STEP/DIR mode | Microsteps per 90°: %0000: 256 %0001: 128 %0010: 64 %0011: 32 %0100: 16 %0101: 8 %0110: 4 %0111: 2 (halfstep) %1000: 1 (fullstep) |
+| 0 | MRES0 | Microstep resolution for STEP/DIR mode | Microsteps per 90°: %0000: 256 %0001: 128 %0010: 64 %0011: 32 %0100: 16 %0101: 8 %0110: 4 %0111: 2 (halfstep) %1000: 1 (fullstep) |
 
 ## 7.6 Chopper Control Register (CHOPCONF)
 
-| CHOPCONF   | CHOPCONF                                                     |                                                                                                                                                                                                                                                                                                                                                                                            |
-|------------|--------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bit        | Name Function                                                | Comment                                                                                                                                                                                                                                                                                                                                                                                    |
-| 19         | 1                                                            |                                                                                                                                                                                                                                                                                                                                                                                            |
-| 18         | Register address bit 0 Register address bit                  |                                                                                                                                                                                                                                                                                                                                                                                            |
-| 17         | 0 Register address bit                                       |                                                                                                                                                                                                                                                                                                                                                                                            |
-| 16         | TBL1 Blanking time                                           | interval, in system clock periods:                                                                                                                                                                                                                                                                                                                                                         |
-| 15         | TBL0                                                         | Blanking time %00: 16 %01: 24 %10: 36 %11: 54                                                                                                                                                                                                                                                                                                                                              |
-| 14         | CHM Chopper mode                                             | This mode bit affects the interpretation of the HDEC, HEND, and HSTRT parameters shown below. 0 Standard mode (SpreadCycle) 1 Constant t OFF with fast decay time.                                                                                                                                                                                                                         |
-| 13         | RNDTF Random TOFF time                                       | decay is after on time. Enable randomizing the slow decay phase duration: 0: Chopper off time is fixed as set by bits t OFF 1: Random mode, t OFF is random modulated by dN CLK = -24 … + 6 clocks.                                                                                                                                                                                        |
-| 12         | HDEC1 Hysteresis decrement interval or Fast decay mode HDEC0 | CHM=0 Hysteresis decrement period setting, in system clock periods: %00: 16 %01: 32 %10: 48                                                                                                                                                                                                                                                                                                |
-| 11 10 9    | HEND3 Hysteresis end (low) value or HEND2                    | %11: 64 CHM=1 HDEC1=0: current comparator can terminate the fast decay phase before timer expires. HDEC1=1: only the timer terminates the fast decay phase. HDEC0: MSB of fast decay time setting. CHM=0 %0000 … %1111: Hysteresis is -3, -2, - 1, 0, 1, …, 12 (1/512 of this setting adds to current setting) This is the hysteresis value which becomes used for the hysteresis chopper. |
-| 8 7        | Sine wave offset                                             | CHM=1 %0000 … %1111: Offset is -3, -2, - 1, 0, 1, …, 12 This is the sine wave offset and 1/512 of the value becomes added to the absolute value of each sine wave entry. Hysteresis start offset from HEND: %000: 1 %100: 5 %001: 2 %101: 6 %010: 3 %110: 7 %011: 4 %111: 8 Effective: HEND+HSTRT must be ≤ 15                                                                             |
-| 6          | HEND1 HEND0 HSTRT2 Hysteresis start value                    | CHM=0                                                                                                                                                                                                                                                                                                                                                                                      |
-| 5          | or                                                           |                                                                                                                                                                                                                                                                                                                                                                                            |
-|            | Fast decay time setting                                      |                                                                                                                                                                                                                                                                                                                                                                                            |
-|            | HSTRT1                                                       |                                                                                                                                                                                                                                                                                                                                                                                            |
-| 4          | HSTRT0                                                       | CHM=1 Three least-significant bits of the duration of the fast decay phase. The MSB is HDEC0. Fast decay time is a multiple of system clock periods: N CLK = 32 x ( HDEC0+HSTRT )                                                                                                                                                                                                          |
+| CHOPCONF | CHOPCONF |  |
+| - | - | - |
+| Bit | Name Function | Comment |
+| 19 | 1 |  |
+| 18 | Register address bit 0 Register address bit |  |
+| 17 | 0 Register address bit |  |
+| 16 | TBL1 Blanking time | interval, in system clock periods: |
+| 15 | TBL0 | Blanking time %00: 16 %01: 24 %10: 36 %11: 54 |
+| 14 | CHM Chopper mode | This mode bit affects the interpretation of the HDEC, HEND, and HSTRT parameters shown below. 0 Standard mode (SpreadCycle) 1 Constant t OFF with fast decay time. |
+| 13 | RNDTF Random TOFF time | decay is after on time. Enable randomizing the slow decay phase duration: 0: Chopper off time is fixed as set by bits t OFF 1: Random mode, t OFF is random modulated by dN CLK = -24 … + 6 clocks. |
+| 12 | HDEC1 Hysteresis decrement interval or Fast decay mode HDEC0 | CHM=0 Hysteresis decrement period setting, in system clock periods: %00: 16 %01: 32 %10: 48 |
+| 11 10 9 | HEND3 Hysteresis end (low) value or HEND2 | %11: 64 CHM=1 HDEC1=0: current comparator can terminate the fast decay phase before timer expires. HDEC1=1: only the timer terminates the fast decay phase. HDEC0: MSB of fast decay time setting. CHM=0 %0000 … %1111: Hysteresis is -3, -2, - 1, 0, 1, …, 12 (1/512 of this setting adds to current setting) This is the hysteresis value which becomes used for the hysteresis chopper. |
+| 8 7 | Sine wave offset | CHM=1 %0000 … %1111: Offset is -3, -2, - 1, 0, 1, …, 12 This is the sine wave offset and 1/512 of the value becomes added to the absolute value of each sine wave entry. Hysteresis start offset from HEND: %000: 1 %100: 5 %001: 2 %101: 6 %010: 3 %110: 7 %011: 4 %111: 8 Effective: HEND+HSTRT must be ≤ 15 |
+| 6 | HEND1 HEND0 HSTRT2 Hysteresis start value | CHM=0 |
+| 5 | or |  |
+|  | Fast decay time setting |  |
+|  | HSTRT1 |  |
+| 4 | HSTRT0 | CHM=1 Three least-significant bits of the duration of the fast decay phase. The MSB is HDEC0. Fast decay time is a multiple of system clock periods: N CLK = 32 x ( HDEC0+HSTRT ) |
 
-| CHOPCONF   | CHOPCONF   | Chopper Configuration   | Chopper Configuration                                                                                                                                                                                                                                         |
-|------------|------------|-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bit        | Name       | Function                | Comment                                                                                                                                                                                                                                                       |
-| 3          | TOFF3      | Off time/MOSFET disable | Duration of slow decay phase. If TOFF is 0, the MOSFETs are shut off. If TOFF is nonzero, slow decay time is a multiple of system clock periods: N CLK = 24 + (32 x TOFF) %0000: Driver disable, all bridges off %0001: 1 (use with TBL of minimum 24 clocks) |
-| 2          | TOFF2      | Off time/MOSFET disable |                                                                                                                                                                                                                                                               |
-| 1          | TOFF1      | Off time/MOSFET disable |                                                                                                                                                                                                                                                               |
-| 0          | TOFF0      | Off time/MOSFET disable | %0010 … %1111: 2 … 15                                                                                                                                                                                                                                         |
+| CHOPCONF | CHOPCONF | Chopper Configuration | Chopper Configuration |
+| - | - | - | - |
+| Bit | Name | Function | Comment |
+| 3 | TOFF3 | Off time/MOSFET disable | Duration of slow decay phase. If TOFF is 0, the MOSFETs are shut off. If TOFF is nonzero, slow decay time is a multiple of system clock periods: N CLK = 24 + (32 x TOFF) %0000: Driver disable, all bridges off %0001: 1 (use with TBL of minimum 24 clocks) |
+| 2 | TOFF2 | Off time/MOSFET disable |  |
+| 1 | TOFF1 | Off time/MOSFET disable |  |
+| 0 | TOFF0 | Off time/MOSFET disable | %0010 … %1111: 2 … 15 |
 
 ## 7.7 CoolStep Control Register (SMARTEN)
 
-| SMARTEN   | SMARTEN   | CoolStep Configuration                               | CoolStep Configuration                                                                                                                                                |
-|-----------|-----------|------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bit       | Name      | Function                                             | Comment                                                                                                                                                               |
-| 19        | 1         | Register address bit                                 |                                                                                                                                                                       |
-| 18        | 0         | Register address bit                                 |                                                                                                                                                                       |
-| 17        | 1         | Register address bit                                 |                                                                                                                                                                       |
-| 16        | 0         | Reserved                                             |                                                                                                                                                                       |
-| 15        | SEIMIN    | Minimum CoolStep current                             | 0: ½ CS current setting 1: ¼ CS current setting                                                                                                                       |
-| 14        | SEDN1     | Current decrement speed                              | Number of times that the StallGuard2 value must be sampled equal to or above the upper threshold for each decrement of the coil current: %00: 32 %01: 8 %10: 2 %11: 1 |
-| 13        | SEDN0     | Current decrement speed                              | Number of times that the StallGuard2 value must be sampled equal to or above the upper threshold for each decrement of the coil current: %00: 32 %01: 8 %10: 2 %11: 1 |
-| 12        | 0         | Reserved                                             |                                                                                                                                                                       |
-| 11        | SEMAX3    | Upper CoolStep threshold as an offset from the lower | If the StallGuard2 measurement value SG is sampled equal to or above (SEMIN+SEMAX+1) x 32 enough times, then the coil current scaling factor is decremented.          |
-| 10        | SEMAX2    | Upper CoolStep threshold as an offset from the lower | If the StallGuard2 measurement value SG is sampled equal to or above (SEMIN+SEMAX+1) x 32 enough times, then the coil current scaling factor is decremented.          |
-| 9         | SEMAX1    | Upper CoolStep threshold as an offset from the lower | If the StallGuard2 measurement value SG is sampled equal to or above (SEMIN+SEMAX+1) x 32 enough times, then the coil current scaling factor is decremented.          |
-| 8         | SEMAX0    | threshold                                            | If the StallGuard2 measurement value SG is sampled equal to or above (SEMIN+SEMAX+1) x 32 enough times, then the coil current scaling factor is decremented.          |
-| 7         | 0         | Reserved                                             |                                                                                                                                                                       |
-| 6         | SEUP1     | Current increment size                               | Number of current increment steps for each time that the StallGuard2 value SG is sampled below the lower threshold: %00: 1 %01: 2 %10: 4 %11: 8                       |
-| 5         | SEUP0     | Current increment size                               | Number of current increment steps for each time that the StallGuard2 value SG is sampled below the lower threshold: %00: 1 %01: 2 %10: 4 %11: 8                       |
-| 4         | 0         | Reserved                                             |                                                                                                                                                                       |
-| 3         | SEMIN3    | Lower CoolStep threshold/CoolStep disable            | If SEMIN is 0, CoolStep is disabled. If SEMIN is nonzero and the StallGuard2 value SG falls below SEMIN x 32, the CoolStep current scaling factor is increased.       |
-| 2         | SEMIN2    | Lower CoolStep threshold/CoolStep disable            | If SEMIN is 0, CoolStep is disabled. If SEMIN is nonzero and the StallGuard2 value SG falls below SEMIN x 32, the CoolStep current scaling factor is increased.       |
-| 1         | SEMIN1    | Lower CoolStep threshold/CoolStep disable            | If SEMIN is 0, CoolStep is disabled. If SEMIN is nonzero and the StallGuard2 value SG falls below SEMIN x 32, the CoolStep current scaling factor is increased.       |
-| 0         | SEMIN0    | Lower CoolStep threshold/CoolStep disable            | If SEMIN is 0, CoolStep is disabled. If SEMIN is nonzero and the StallGuard2 value SG falls below SEMIN x 32, the CoolStep current scaling factor is increased.       |
+| SMARTEN | SMARTEN | CoolStep Configuration | CoolStep Configuration |
+| - | - | - | - |
+| Bit | Name | Function | Comment |
+| 19 | 1 | Register address bit |  |
+| 18 | 0 | Register address bit |  |
+| 17 | 1 | Register address bit |  |
+| 16 | 0 | Reserved |  |
+| 15 | SEIMIN | Minimum CoolStep current | 0: ½ CS current setting 1: ¼ CS current setting |
+| 14 | SEDN1 | Current decrement speed | Number of times that the StallGuard2 value must be sampled equal to or above the upper threshold for each decrement of the coil current: %00: 32 %01: 8 %10: 2 %11: 1 |
+| 13 | SEDN0 | Current decrement speed | Number of times that the StallGuard2 value must be sampled equal to or above the upper threshold for each decrement of the coil current: %00: 32 %01: 8 %10: 2 %11: 1 |
+| 12 | 0 | Reserved |  |
+| 11 | SEMAX3 | Upper CoolStep threshold as an offset from the lower | If the StallGuard2 measurement value SG is sampled equal to or above (SEMIN+SEMAX+1) x 32 enough times, then the coil current scaling factor is decremented. |
+| 10 | SEMAX2 | Upper CoolStep threshold as an offset from the lower | If the StallGuard2 measurement value SG is sampled equal to or above (SEMIN+SEMAX+1) x 32 enough times, then the coil current scaling factor is decremented. |
+| 9 | SEMAX1 | Upper CoolStep threshold as an offset from the lower | If the StallGuard2 measurement value SG is sampled equal to or above (SEMIN+SEMAX+1) x 32 enough times, then the coil current scaling factor is decremented. |
+| 8 | SEMAX0 | threshold | If the StallGuard2 measurement value SG is sampled equal to or above (SEMIN+SEMAX+1) x 32 enough times, then the coil current scaling factor is decremented. |
+| 7 | 0 | Reserved |  |
+| 6 | SEUP1 | Current increment size | Number of current increment steps for each time that the StallGuard2 value SG is sampled below the lower threshold: %00: 1 %01: 2 %10: 4 %11: 8 |
+| 5 | SEUP0 | Current increment size | Number of current increment steps for each time that the StallGuard2 value SG is sampled below the lower threshold: %00: 1 %01: 2 %10: 4 %11: 8 |
+| 4 | 0 | Reserved |  |
+| 3 | SEMIN3 | Lower CoolStep threshold/CoolStep disable | If SEMIN is 0, CoolStep is disabled. If SEMIN is nonzero and the StallGuard2 value SG falls below SEMIN x 32, the CoolStep current scaling factor is increased. |
+| 2 | SEMIN2 | Lower CoolStep threshold/CoolStep disable | If SEMIN is 0, CoolStep is disabled. If SEMIN is nonzero and the StallGuard2 value SG falls below SEMIN x 32, the CoolStep current scaling factor is increased. |
+| 1 | SEMIN1 | Lower CoolStep threshold/CoolStep disable | If SEMIN is 0, CoolStep is disabled. If SEMIN is nonzero and the StallGuard2 value SG falls below SEMIN x 32, the CoolStep current scaling factor is increased. |
+| 0 | SEMIN0 | Lower CoolStep threshold/CoolStep disable | If SEMIN is 0, CoolStep is disabled. If SEMIN is nonzero and the StallGuard2 value SG falls below SEMIN x 32, the CoolStep current scaling factor is increased. |
 
 ## 7.8 StallGuard2 Control Register (SGCSCONF)
 
-| SGCSCONF   | SGCSCONF   | StallGuard 2™ and Current Setting               | StallGuard 2™ and Current Setting                                                                                                                                                                                                                                                        |
-|------------|------------|-------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bit        | Name       | Function                                        | Comment                                                                                                                                                                                                                                                                                  |
-| 19         | 1          | Register address bit                            |                                                                                                                                                                                                                                                                                          |
-| 18         | 1          | Register address bit                            |                                                                                                                                                                                                                                                                                          |
-| 17         | 0          | Register address bit                            |                                                                                                                                                                                                                                                                                          |
-| 16         | SFILT      | StallGuard2 filter enable                       | 0: Standard mode, fastest response time. 1: Filtered mode, updated once for each four fullsteps to compensate for variation in motor construction, highest accuracy.                                                                                                                     |
-| 15         | 0          | Reserved                                        |                                                                                                                                                                                                                                                                                          |
-| 14         | SGT6       | StallGuard2 threshold value                     | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
-| 13         | SGT5       | StallGuard2 threshold value                     | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
-| 12         | SGT4       | StallGuard2 threshold value                     | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
-| 11         | SGT3       | StallGuard2 threshold value                     | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
-| 10         | SGT2       | StallGuard2 threshold value                     | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
-| 9          | SGT1       | StallGuard2 threshold value                     | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
-| 8          | SGT0       | StallGuard2 threshold value                     | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
-| 7          | 0          | Reserved                                        |                                                                                                                                                                                                                                                                                          |
-| 6          | 0          | Reserved                                        |                                                                                                                                                                                                                                                                                          |
-| 5          | 0          | Reserved                                        |                                                                                                                                                                                                                                                                                          |
-| 4          | CS4        | Current scale (scales digital currents A and B) | Current scaling for SPI and step/direction operation. %00000 … %11111: 1/32, 2/32, 3/32, … 32/32 This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. Example: CS=20 is 21/32 current                                                                             |
-| 3          | CS3        | Current scale (scales digital currents A and B) | Current scaling for SPI and step/direction operation. %00000 … %11111: 1/32, 2/32, 3/32, … 32/32 This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. Example: CS=20 is 21/32 current                                                                             |
-| 2          | CS2        | Current scale (scales digital currents A and B) | Current scaling for SPI and step/direction operation. %00000 … %11111: 1/32, 2/32, 3/32, … 32/32 This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. Example: CS=20 is 21/32 current                                                                             |
-| 1          | CS1        | Current scale (scales digital currents A and B) | Current scaling for SPI and step/direction operation. %00000 … %11111: 1/32, 2/32, 3/32, … 32/32 This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. Example: CS=20 is 21/32 current                                                                             |
-| 0          | CS0        | Current scale (scales digital currents A and B) | Current scaling for SPI and step/direction operation. %00000 … %11111: 1/32, 2/32, 3/32, … 32/32 This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. Example: CS=20 is 21/32 current                                                                             |
+| SGCSCONF | SGCSCONF | StallGuard 2™ and Current Setting | StallGuard 2™ and Current Setting |
+| - | - | - | - |
+| Bit | Name | Function | Comment |
+| 19 | 1 | Register address bit |  |
+| 18 | 1 | Register address bit |  |
+| 17 | 0 | Register address bit |  |
+| 16 | SFILT | StallGuard2 filter enable | 0: Standard mode, fastest response time. 1: Filtered mode, updated once for each four fullsteps to compensate for variation in motor construction, highest accuracy. |
+| 15 | 0 | Reserved |  |
+| 14 | SGT6 | StallGuard2 threshold value | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
+| 13 | SGT5 | StallGuard2 threshold value | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
+| 12 | SGT4 | StallGuard2 threshold value | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
+| 11 | SGT3 | StallGuard2 threshold value | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
+| 10 | SGT2 | StallGuard2 threshold value | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
+| 9 | SGT1 | StallGuard2 threshold value | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
+| 8 | SGT0 | StallGuard2 threshold value | The StallGuard2 threshold value controls the optimum measurement range for readout and stall indicator output (SG_TST). A lower value results in a higher sensitivity and less torque is required to indicate a stall. The value is a two's complement signed integer. Range: -64 to +63 |
+| 7 | 0 | Reserved |  |
+| 6 | 0 | Reserved |  |
+| 5 | 0 | Reserved |  |
+| 4 | CS4 | Current scale (scales digital currents A and B) | Current scaling for SPI and step/direction operation. %00000 … %11111: 1/32, 2/32, 3/32, … 32/32 This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. Example: CS=20 is 21/32 current |
+| 3 | CS3 | Current scale (scales digital currents A and B) | Current scaling for SPI and step/direction operation. %00000 … %11111: 1/32, 2/32, 3/32, … 32/32 This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. Example: CS=20 is 21/32 current |
+| 2 | CS2 | Current scale (scales digital currents A and B) | Current scaling for SPI and step/direction operation. %00000 … %11111: 1/32, 2/32, 3/32, … 32/32 This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. Example: CS=20 is 21/32 current |
+| 1 | CS1 | Current scale (scales digital currents A and B) | Current scaling for SPI and step/direction operation. %00000 … %11111: 1/32, 2/32, 3/32, … 32/32 This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. Example: CS=20 is 21/32 current |
+| 0 | CS0 | Current scale (scales digital currents A and B) | Current scaling for SPI and step/direction operation. %00000 … %11111: 1/32, 2/32, 3/32, … 32/32 This value is biased by 1 and divided by 32, so the range is 1/32 to 32/32. Example: CS=20 is 21/32 current |
 
 ## 7.9 Driver Control Register (DRVCONF)
 
-| DRVCONF   | DRVCONF     | Driver Configuration                                  | Driver Configuration                                                                                                                                                                                                                                                           |
-|-----------|-------------|-------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bit       | Name        | Function                                              | Comment                                                                                                                                                                                                                                                                        |
-| 19        | 1           | Register address bit                                  |                                                                                                                                                                                                                                                                                |
-| 18        | 1           | Register address bit                                  |                                                                                                                                                                                                                                                                                |
-| 17        | 1           | Register address bit                                  |                                                                                                                                                                                                                                                                                |
-| 16        | TST         | Reserved TEST mode                                    | Must be cleared for normal operation. When set, the SG_TST output exposes digital test values, and the TEST_ANA output exposes analog test values.                                                                                                                             |
-| 15        | SLPH1       | Slope control, high side                              | %00: Minimum %01: Minimum (+tc) %10: Medium (+tc) %11: Maximum Temperature compensated mode (tc) increases the high- side MOSFET gate driver strength if the overtemperature temperature is reached. This compensates for temperature dependency of high-side slope control. 0 |
-| 14        | SLPH0       | Slope control, high side                              | %00: Minimum %01: Minimum (+tc) %10: Medium (+tc) %11: Maximum Temperature compensated mode (tc) increases the high- side MOSFET gate driver strength if the overtemperature temperature is reached. This compensates for temperature dependency of high-side slope control. 0 |
-| 13        | SLPL1       | Slope control, low                                    | warning                                                                                                                                                                                                                                                                        |
-| 12        | SLPL0       | side                                                  | warning                                                                                                                                                                                                                                                                        |
-| 11        | 0           | Reserved                                              | Set to                                                                                                                                                                                                                                                                         |
-| 10        | DISS2G      | Short to GND protection disable                       | 0: Short to GND protection is enabled. 1: Short to GND protection is disabled.                                                                                                                                                                                                 |
-| 9         | TS2G1       | Short to GND                                          | %00: 3.2µs.                                                                                                                                                                                                                                                                    |
-| 8         | TS2G0       | detection timer                                       | %01: 1.6µs. %10: 1.2µs. %11: 0.8µs.                                                                                                                                                                                                                                            |
-| 7         | SDOFF       | STEP/DIR interface disable                            | 0: Enable STEP and DIR interface. 1: Disable STEP and DIR interface. SPI interface is used to move motor.                                                                                                                                                                      |
-| 6         | VSENSE      | Sense resistor voltage-based current scaling          | 0: Full-scale sense resistor voltage is 310mV. 1: Full-scale sense resistor voltage is 165mV. (Full-scale refers to a current setting of 31 and a DAC value of 255.)                                                                                                           |
-| 5         | RDSEL1      | Select value for read out (RD bits)                   | %00 Microstep position read back %01 StallGuard2 level read back %10 StallGuard2 & CoolStep current level read                                                                                                                                                                 |
-| 4         | RDSEL0      | Select value for read out (RD bits)                   | back %11 *) All status flags and detectors                                                                                                                                                                                                                                     |
-| 3         | OTSENS *)   | Overtemperature sensitivity                           | 0: Shutdown at 150°C 1: Sensitive shutdown at 136°C                                                                                                                                                                                                                            |
-| 2         | SHRTSENS *) | Short to GND detection sensitivity                    | 0: Low sensitivity 1: High sensitivity - better protection for high side FETs                                                                                                                                                                                                  |
-| 1         | EN_PFD *)   | Enable Passive fast decay / 5V undervoltage threshold | 0: No additional motor dampening. 1: Motor dampening to reduce motor resonance at medium velocity. In addition, this bit reduces the lower nominal operation voltage limit from 7V to 4.5V                                                                                     |
-| 0         | EN_S2VS *)  | Enable short to VS & CLK fail protection              | 0: Short to VS and clock failsafe protection disabled 1: Short to VS / overcurrent protection enabled. In addition, enables protection against clock input CLK fail, when using an external clock source.                                                                      |
+| DRVCONF | DRVCONF | Driver Configuration | Driver Configuration |
+| - | - | - | - |
+| Bit | Name | Function | Comment |
+| 19 | 1 | Register address bit |  |
+| 18 | 1 | Register address bit |  |
+| 17 | 1 | Register address bit |  |
+| 16 | TST | Reserved TEST mode | Must be cleared for normal operation. When set, the SG_TST output exposes digital test values, and the TEST_ANA output exposes analog test values. |
+| 15 | SLPH1 | Slope control, high side | %00: Minimum %01: Minimum (+tc) %10: Medium (+tc) %11: Maximum Temperature compensated mode (tc) increases the high- side MOSFET gate driver strength if the overtemperature temperature is reached. This compensates for temperature dependency of high-side slope control. 0 |
+| 14 | SLPH0 | Slope control, high side | %00: Minimum %01: Minimum (+tc) %10: Medium (+tc) %11: Maximum Temperature compensated mode (tc) increases the high- side MOSFET gate driver strength if the overtemperature temperature is reached. This compensates for temperature dependency of high-side slope control. 0 |
+| 13 | SLPL1 | Slope control, low | warning |
+| 12 | SLPL0 | side | warning |
+| 11 | 0 | Reserved | Set to |
+| 10 | DISS2G | Short to GND protection disable | 0: Short to GND protection is enabled. 1: Short to GND protection is disabled. |
+| 9 | TS2G1 | Short to GND | %00: 3.2µs. |
+| 8 | TS2G0 | detection timer | %01: 1.6µs. %10: 1.2µs. %11: 0.8µs. |
+| 7 | SDOFF | STEP/DIR interface disable | 0: Enable STEP and DIR interface. 1: Disable STEP and DIR interface. SPI interface is used to move motor. |
+| 6 | VSENSE | Sense resistor voltage-based current scaling | 0: Full-scale sense resistor voltage is 310mV. 1: Full-scale sense resistor voltage is 165mV. (Full-scale refers to a current setting of 31 and a DAC value of 255.) |
+| 5 | RDSEL1 | Select value for read out (RD bits) | %00 Microstep position read back %01 StallGuard2 level read back %10 StallGuard2 & CoolStep current level read |
+| 4 | RDSEL0 | Select value for read out (RD bits) | back %11 *) All status flags and detectors |
+| 3 | OTSENS *) | Overtemperature sensitivity | 0: Shutdown at 150°C 1: Sensitive shutdown at 136°C |
+| 2 | SHRTSENS *) | Short to GND detection sensitivity | 0: Low sensitivity 1: High sensitivity - better protection for high side FETs |
+| 1 | EN_PFD *) | Enable Passive fast decay / 5V undervoltage threshold | 0: No additional motor dampening. 1: Motor dampening to reduce motor resonance at medium velocity. In addition, this bit reduces the lower nominal operation voltage limit from 7V to 4.5V |
+| 0 | EN_S2VS *) | Enable short to VS & CLK fail protection | 0: Short to VS and clock failsafe protection disabled 1: Short to VS / overcurrent protection enabled. In addition, enables protection against clock input CLK fail, when using an external clock source. |
 
 ## 7.10 Read Response
 
 For  every  write  command  sent  to  the  motor  driver,  a  20-bit  response  is  returned  to  the  motion controller.  The  response  has  one  of  three  formats,  as  selected  by  the  RDSEL  parameter  in  the DRVCONF register. The table below shows these formats. Software must not depend on the value of any bit shown as reserved.
 
-| DRVSTATUS   | DRVSTATUS   | DRVSTATUS   | DRVSTATUS   | DRVSTATUS   | Read Response                           | Read Response                                                                                                                                                                                                                                                                                                                                                                                                        |
-|-------------|-------------|-------------|-------------|-------------|-----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Bit         | Name        | Name        | Name        | Name        | Function                                | Comment                                                                                                                                                                                                                                                                                                                                                                                                              |
-| Bit         | RDSEL %00   | %01         | %10         | %11         | Function                                | Comment                                                                                                                                                                                                                                                                                                                                                                                                              |
-| 19          | MSTEP9      | SG9         | SG9         | UV_7V       | Microstep counter / StallGuard2 SG9:0 / | Microstep position in sine table for coil A in STEP/DIR mode. MSTEP9 is the Polarity bit: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins.                                                                                                                                                                                                                                    |
-| 18          | MSTEP8      | SG8         | SG8         | ENN in      | Microstep counter / StallGuard2 SG9:0 / | Microstep position in sine table for coil A in STEP/DIR mode. MSTEP9 is the Polarity bit: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins.                                                                                                                                                                                                                                    |
-| 17          | MSTEP7      | SG7         | SG7         | S2VSB       | Microstep counter / StallGuard2 SG9:0 / | Microstep position in sine table for coil A in STEP/DIR mode. MSTEP9 is the Polarity bit: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins.                                                                                                                                                                                                                                    |
-| 16          | MSTEP6      | SG6         | SG6         | S2GB        | Microstep counter / StallGuard2 SG9:0 / | Microstep position in sine table for coil A in STEP/DIR mode. MSTEP9 is the Polarity bit: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins.                                                                                                                                                                                                                                    |
-| 15          | MSTEP5      | SG5         | SG5         | S2VSA       | StallGuard2                             | Microstep position in sine table for coil A in STEP/DIR mode. MSTEP9 is the Polarity bit: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins.                                                                                                                                                                                                                                    |
-| 14          | MSTEP4      | SG4         | SE4         | S2GA        | SG9:5 and                               | StallGuard2 value SG9:0. StallGuard2 value SG9:5 and the actual CoolStep scaling value SE4:0.                                                                                                                                                                                                                                                                                                                        |
-| 13          | MSTEP3      | SG3         | SE3         | OT150       | CoolStep                                | StallGuard2 value SG9:0. StallGuard2 value SG9:5 and the actual CoolStep scaling value SE4:0.                                                                                                                                                                                                                                                                                                                        |
-| 12          | MSTEP2      | SG2         | SE2         | OT136       | SE4:0 /                                 | Full diagnostic: <7V VS flag, state of ENN                                                                                                                                                                                                                                                                                                                                                                           |
-| 11          | MSTEP1      | SG1         | SE1         | OT120       | Diagnostic                              | input, individual short to GND and short to                                                                                                                                                                                                                                                                                                                                                                          |
-| 10          | MSTEP0      | SG0         | SE0         | OT100       | status                                  | VS flags, temperature detector readout                                                                                                                                                                                                                                                                                                                                                                               |
-| 9           | 0           | 0           | 0           | 1           | -                                       | %11 response allows to distinguish -C type.                                                                                                                                                                                                                                                                                                                                                                          |
-| 8           | 0 1         | 0 1         | 0 1         | 0 1         |                                         | %11 response allows to distinguish -C type.                                                                                                                                                                                                                                                                                                                                                                          |
-| 7           | STST        | STST        | STST        | STST        | Standstill indicator                    | Non-C-type delivers %00 in each case. 0: No standstill condition detected. 1: No active edge occurred on the STEP input during the last 2 20 system clock cycles.                                                                                                                                                                                                                                                    |
-| 6           | OLB         | OLB         | OLB         | OLB         | Open load                               | 0: No open load condition detected. 1: No chopper event has happened the last period with constant coil                                                                                                                                                                                                                                                                                                              |
-| 5           | OLA         | OLA         | OLA         | OLA         | indicator                               | during polarity. Only a current above 1/16 of the maximum setting can clear this bit! Hint: This bit is only a status indicator. The chip takes no other action when this bit is set. False indications may occur during fast motion and at standstill. Check this bit only during slow motion.                                                                                                                      |
-| 4           | SHORTB      | SHORTB      | SHORTB      | SHORTB      | Short detection status                  | 0: No short condition. 1: Short condition. The short counter is incremented by each short circuit and the chopper cycle is suspended. The counter is decremented for each phase polarity change. The MOSFETs are shut off when the counter reaches 3 and remain shut off until the shutdown condition is cleared by disabling and re-enabling the driver. The shutdown condition reset by de-asserting the ENN input |
-| 3           | SHORTA      | SHORTA      | SHORTA      | SHORTA      | Overtemp. warning                       | becomes or clearing the TOFF parameter. 0: No overtemperature warning condition. 1: Warning threshold is active. 0: No overtemperature shutdown condition. 1: Overtemperature shutdown has occurred.                                                                                                                                                                                                                 |
-| 2           | OTPW        | OTPW        | OTPW        | OTPW        |                                         |                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| 1           | OT          | OT          | OT          | OT          | Overtemp. shutdown                      |                                                                                                                                                                                                                                                                                                                                                                                                                      |
-| 0           | SG          | SG          | SG          | SG          | StallGuard2 status                      | 0: No motor stall detected. 1: StallGuard2 threshold has been reached, and the SG_TST output is driven high.                                                                                                                                                                                                                                                                                                         |
+| DRVSTATUS | DRVSTATUS | DRVSTATUS | DRVSTATUS | DRVSTATUS | Read Response | Read Response |
+| - | - | - | - | - | - | - |
+| Bit | Name | Name | Name | Name | Function | Comment |
+| Bit | RDSEL %00 | %01 | %10 | %11 | Function | Comment |
+| 19 | MSTEP9 | SG9 | SG9 | UV_7V | Microstep counter / StallGuard2 SG9:0 / | Microstep position in sine table for coil A in STEP/DIR mode. MSTEP9 is the Polarity bit: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins. |
+| 18 | MSTEP8 | SG8 | SG8 | ENN in | Microstep counter / StallGuard2 SG9:0 / | Microstep position in sine table for coil A in STEP/DIR mode. MSTEP9 is the Polarity bit: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins. |
+| 17 | MSTEP7 | SG7 | SG7 | S2VSB | Microstep counter / StallGuard2 SG9:0 / | Microstep position in sine table for coil A in STEP/DIR mode. MSTEP9 is the Polarity bit: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins. |
+| 16 | MSTEP6 | SG6 | SG6 | S2GB | Microstep counter / StallGuard2 SG9:0 / | Microstep position in sine table for coil A in STEP/DIR mode. MSTEP9 is the Polarity bit: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins. |
+| 15 | MSTEP5 | SG5 | SG5 | S2VSA | StallGuard2 | Microstep position in sine table for coil A in STEP/DIR mode. MSTEP9 is the Polarity bit: 0: Current flows from OA1 pins to OA2 pins. 1: Current flows from OA2 pins to OA1 pins. |
+| 14 | MSTEP4 | SG4 | SE4 | S2GA | SG9:5 and | StallGuard2 value SG9:0. StallGuard2 value SG9:5 and the actual CoolStep scaling value SE4:0. |
+| 13 | MSTEP3 | SG3 | SE3 | OT150 | CoolStep | StallGuard2 value SG9:0. StallGuard2 value SG9:5 and the actual CoolStep scaling value SE4:0. |
+| 12 | MSTEP2 | SG2 | SE2 | OT136 | SE4:0 / | Full diagnostic: <7V VS flag, state of ENN |
+| 11 | MSTEP1 | SG1 | SE1 | OT120 | Diagnostic | input, individual short to GND and short to |
+| 10 | MSTEP0 | SG0 | SE0 | OT100 | status | VS flags, temperature detector readout |
+| 9 | 0 | 0 | 0 | 1 | - | %11 response allows to distinguish -C type. |
+| 8 | 0 1 | 0 1 | 0 1 | 0 1 |  | %11 response allows to distinguish -C type. |
+| 7 | STST | STST | STST | STST | Standstill indicator | Non-C-type delivers %00 in each case. 0: No standstill condition detected. 1: No active edge occurred on the STEP input during the last 2 20 system clock cycles. |
+| 6 | OLB | OLB | OLB | OLB | Open load | 0: No open load condition detected. 1: No chopper event has happened the last period with constant coil |
+| 5 | OLA | OLA | OLA | OLA | indicator | during polarity. Only a current above 1/16 of the maximum setting can clear this bit! Hint: This bit is only a status indicator. The chip takes no other action when this bit is set. False indications may occur during fast motion and at standstill. Check this bit only during slow motion. |
+| 4 | SHORTB | SHORTB | SHORTB | SHORTB | Short detection status | 0: No short condition. 1: Short condition. The short counter is incremented by each short circuit and the chopper cycle is suspended. The counter is decremented for each phase polarity change. The MOSFETs are shut off when the counter reaches 3 and remain shut off until the shutdown condition is cleared by disabling and re-enabling the driver. The shutdown condition reset by de-asserting the ENN input |
+| 3 | SHORTA | SHORTA | SHORTA | SHORTA | Overtemp. warning | becomes or clearing the TOFF parameter. 0: No overtemperature warning condition. 1: Warning threshold is active. 0: No overtemperature shutdown condition. 1: Overtemperature shutdown has occurred. |
+| 2 | OTPW | OTPW | OTPW | OTPW |  |  |
+| 1 | OT | OT | OT | OT | Overtemp. shutdown |  |
+| 0 | SG | SG | SG | SG | StallGuard2 status | 0: No motor stall detected. 1: StallGuard2 threshold has been reached, and the SG_TST output is driven high. |
 
 ## 7.11 Device Initialization
 
@@ -907,18 +907,18 @@ Figure 8.1 shows the timing parameters for the STEP and DIR signals, and the tab
 
 Figure 8.1 STEP and DIR timing.
 
-| STEP and DIR Interface Timing                      | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   | AC-Characteristics clock period is t CLK   |
-|----------------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|--------------------------------------------|
-| Parameter                                          | Symbol                                     | Conditions                                 | Min                                        | Typ                                        | Max                                        | Unit                                       |
-| Step frequency (at maximum microstep resolution)   | f STEP                                     | DEDGE=0                                    |                                            |                                            | ½ f CLK                                    |                                            |
-| Step frequency (at maximum microstep resolution)   | f STEP                                     | DEDGE=1                                    |                                            |                                            | ¼ f CLK                                    |                                            |
-| Fullstep frequency                                 | f FS                                       |                                            |                                            |                                            | f CLK /512                                 |                                            |
-| STEP input low time                                | t SL                                       |                                            | max(t FILTSD , t CLK +20)                  |                                            |                                            | ns                                         |
-| STEP input high time                               | t SH                                       |                                            | max(t FILTSD , t CLK +20)                  |                                            |                                            | ns                                         |
-| DIR to STEP setup time                             | t DSU                                      |                                            | 20                                         |                                            |                                            | ns                                         |
-| DIR after STEP hold time                           | t DSH                                      |                                            | 20                                         |                                            |                                            | ns                                         |
-| STEP and DIR spike filtering time TMC2660C *)      | t FILTSD                                   | Rising and falling edge                    | 12                                         | 20                                         | 40                                         | ns                                         |
-| STEP and DIR sampling relative to rising CLK input | t SDCLKHI                                  | Before rising edge of CLK                  |                                            | t FILTSD                                   |                                            | ns                                         |
+| STEP and DIR Interface Timing | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK | AC-Characteristics clock period is t CLK |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Step frequency (at maximum microstep resolution) | f STEP | DEDGE=0 |  |  | ½ f CLK |  |
+| Step frequency (at maximum microstep resolution) | f STEP | DEDGE=1 |  |  | ¼ f CLK |  |
+| Fullstep frequency | f FS |  |  |  | f CLK /512 |  |
+| STEP input low time | t SL |  | max(t FILTSD , t CLK +20) |  |  | ns |
+| STEP input high time | t SH |  | max(t FILTSD , t CLK +20) |  |  | ns |
+| DIR to STEP setup time | t DSU |  | 20 |  |  | ns |
+| DIR after STEP hold time | t DSH |  | 20 |  |  | ns |
+| STEP and DIR spike filtering time TMC2660C *) | t FILTSD | Rising and falling edge | 12 | 20 | 40 | ns |
+| STEP and DIR sampling relative to rising CLK input | t SDCLKHI | Before rising edge of CLK |  | t FILTSD |  | ns |
 
 ## 8.2 Microstep Table
 
@@ -926,40 +926,40 @@ The internal microstep table maps the sine function from 0° to 90°. Symmetries
 
 Figure 8.2 Internal microstep table showing the first quarter of the sine wave.
 
-| Entry    |   32-63 |   64-95 |   96-127 | 128-159   | 160-191   |   192-223 |   224-255 |
-|----------|---------|---------|----------|-----------|-----------|-----------|-----------|
-| 0-31 0 1 |      49 |      96 |      138 | 176 207   |           |       229 |       243 |
-| 1 2      |      51 |      97 |      140 | 177       | 207       |       230 |       244 |
-| 2 4      |      52 |      98 |      141 | 178       | 208       |       231 |       244 |
-| 3 5      |      54 |     100 |      142 | 179       | 209       |       231 |       244 |
-| 4 7      |      55 |     101 |      143 | 180       | 210       |       232 |       244 |
-| 5 8      |      57 |     103 |      145 | 181       | 211       |       232 |       245 |
-| 6 10     |      58 |     104 |      146 | 182       | 212       |       233 |       245 |
-| 7 11     |      60 |     105 |      147 | 183       | 212       |       233 |       245 |
-| 8 13     |      61 |     107 |      148 | 184       | 213       |       234 |       245 |
-| 9 14     |      62 |     108 |      150 | 185       | 214       |       234 |       246 |
-| 10 16    |      64 |     109 |      151 | 186       | 215       |       235 |       246 |
-| 11 17    |      65 |     111 |      152 | 187       | 215       |       235 |       246 |
-| 12 19    |      67 |     112 |      153 | 188       | 216       |       236 |       246 |
-| 13 21    |      68 |     114 |      154 | 189       | 217       |       236 |       246 |
-| 14 22    |      70 |     115 |      156 | 190       | 218       |       237 |       247 |
-| 15 24    |      71 |     116 |      157 | 191       | 218       |       237 |       247 |
-| 16 25    |      73 |     118 |      158 | 192       | 219       |       238 |       247 |
-| 17 27    |      74 |     119 |      159 | 193       | 220       |       238 |       247 |
-| 18 28    |      76 |     120 |      160 | 194       | 220       |       238 |       247 |
-| 19 30    |      77 |     122 |      161 | 195       | 221       |       239 |       247 |
-| 20 31    |      79 |     123 |      163 | 196       | 222       |       239 |       247 |
-| 21 33    |      80 |     124 |      164 | 197       | 223       |       240 |       247 |
-| 22 34    |      81 |     126 |      165 | 198       | 223       |       240 |       248 |
-| 23 36    |      83 |     127 |      166 | 199       | 224       |       240 |       248 |
-| 24 37    |      84 |     128 |      167 | 200       | 225       |       241 |       248 |
-| 25 39    |      86 |     129 |      168 | 201       | 225       |       241 |       248 |
-| 26 40    |      87 |     131 |      169 | 201       | 226       |       241 |       248 |
-| 27 42    |      89 |     132 |      170 | 202       | 226       |       242 |       248 |
-| 28 43    |      90 |     133 |      172 | 203       | 227       |       242 |       248 |
-| 29 45    |      91 |     135 |      173 | 204       | 228       |       242 |       248 |
-| 30 46    |      93 |     136 |      174 | 205       | 228       |       243 |       248 |
-| 31 48    |      94 |     137 |      175 | 206       | 229       |       243 |       248 |
+| Entry | 32-63 | 64-95 | 96-127 | 128-159 | 160-191 | 192-223 | 224-255 |
+| - | - | - | - | - | - | - | - |
+| 0-31 0 1 | 49 | 96 | 138 | 176 207 |  | 229 | 243 |
+| 1 2 | 51 | 97 | 140 | 177 | 207 | 230 | 244 |
+| 2 4 | 52 | 98 | 141 | 178 | 208 | 231 | 244 |
+| 3 5 | 54 | 100 | 142 | 179 | 209 | 231 | 244 |
+| 4 7 | 55 | 101 | 143 | 180 | 210 | 232 | 244 |
+| 5 8 | 57 | 103 | 145 | 181 | 211 | 232 | 245 |
+| 6 10 | 58 | 104 | 146 | 182 | 212 | 233 | 245 |
+| 7 11 | 60 | 105 | 147 | 183 | 212 | 233 | 245 |
+| 8 13 | 61 | 107 | 148 | 184 | 213 | 234 | 245 |
+| 9 14 | 62 | 108 | 150 | 185 | 214 | 234 | 246 |
+| 10 16 | 64 | 109 | 151 | 186 | 215 | 235 | 246 |
+| 11 17 | 65 | 111 | 152 | 187 | 215 | 235 | 246 |
+| 12 19 | 67 | 112 | 153 | 188 | 216 | 236 | 246 |
+| 13 21 | 68 | 114 | 154 | 189 | 217 | 236 | 246 |
+| 14 22 | 70 | 115 | 156 | 190 | 218 | 237 | 247 |
+| 15 24 | 71 | 116 | 157 | 191 | 218 | 237 | 247 |
+| 16 25 | 73 | 118 | 158 | 192 | 219 | 238 | 247 |
+| 17 27 | 74 | 119 | 159 | 193 | 220 | 238 | 247 |
+| 18 28 | 76 | 120 | 160 | 194 | 220 | 238 | 247 |
+| 19 30 | 77 | 122 | 161 | 195 | 221 | 239 | 247 |
+| 20 31 | 79 | 123 | 163 | 196 | 222 | 239 | 247 |
+| 21 33 | 80 | 124 | 164 | 197 | 223 | 240 | 247 |
+| 22 34 | 81 | 126 | 165 | 198 | 223 | 240 | 248 |
+| 23 36 | 83 | 127 | 166 | 199 | 224 | 240 | 248 |
+| 24 37 | 84 | 128 | 167 | 200 | 225 | 241 | 248 |
+| 25 39 | 86 | 129 | 168 | 201 | 225 | 241 | 248 |
+| 26 40 | 87 | 131 | 169 | 201 | 226 | 241 | 248 |
+| 27 42 | 89 | 132 | 170 | 202 | 226 | 242 | 248 |
+| 28 43 | 90 | 133 | 172 | 203 | 227 | 242 | 248 |
+| 29 45 | 91 | 135 | 173 | 204 | 228 | 242 | 248 |
+| 30 46 | 93 | 136 | 174 | 205 | 228 | 243 | 248 |
+| 31 48 | 94 | 137 | 175 | 206 | 229 | 243 | 248 |
 
 ## 8.3 Changing Resolution
 
@@ -967,16 +967,16 @@ The application may need to change the microstepping resolution to get the best 
 
 Table 8.1 Optimum positions for changing to halfstep and fullstep resolution
 
-| Step Position   |   MSTEP Value | Coil A Current   | Coil B Current   |
-|-----------------|---------------|------------------|------------------|
-| Half step 0     |             0 | 0%               | 100%             |
-| Full step 0     |           128 | 70.7%            | 70.7%            |
-| Half step 1     |           256 | 100%             | 0%               |
-| Full step 1     |           384 | 70.7%            | -70.7%           |
-| Half step 2     |           512 | 0%               | -100%            |
-| Full step 2     |           640 | -70.7%           | -70.7%           |
-| Half step 3     |           768 | -100%            | 0%               |
-| Full step 3     |           896 | -70.7%           | 70.7%            |
+| Step Position | MSTEP Value | Coil A Current | Coil B Current |
+| - | - | - | - |
+| Half step 0 | 0 | 0% | 100% |
+| Full step 0 | 128 | 70.7% | 70.7% |
+| Half step 1 | 256 | 100% | 0% |
+| Full step 1 | 384 | 70.7% | -70.7% |
+| Half step 2 | 512 | 0% | -100% |
+| Full step 2 | 640 | -70.7% | -70.7% |
+| Half step 3 | 768 | -100% | 0% |
+| Full step 3 | 896 | -70.7% | 70.7% |
 
 ## 8.4 MicroPlyer Step Interpolator
 
@@ -1026,11 +1026,11 @@ VFS is  the  sense  resistor  voltage  at  full  scale,  as  selected  by  the  
 
 CURRENTA/B is the value set by the current setting in SPI mode or the internal sine table in STEP/DIR mode.
 
-| Parameter   | Description                                                                                                                                                                                                                                                                                                                                                                                                | Setting   | Comment                             |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|-------------------------------------|
-| CS          | Current scale . Scales both coil current values as taken from the internal sine wave table or from the SPI interface. For high precision motor operation, work with a current scaling factor in the range 16 to 31, because scaling down the current values reduces the effective microstep resolution by making microsteps coarser. This setting also controls the maximum current value set by CoolStep. | 0 … 31    | Scaling factor: 1/32, 2/32, … 32/32 |
-| VSENSE      | Allows control of the sense resistor voltage range or adaptation of one electronic module to different maximum motor currents.                                                                                                                                                                                                                                                                             | 0         | 325mV                               |
-| VSENSE      | Allows control of the sense resistor voltage range or adaptation of one electronic module to different maximum motor currents.                                                                                                                                                                                                                                                                             | 1         | 173mV                               |
+| Parameter | Description | Setting | Comment |
+| - | - | - | - |
+| CS | Current scale . Scales both coil current values as taken from the internal sine wave table or from the SPI interface. For high precision motor operation, work with a current scaling factor in the range 16 to 31, because scaling down the current values reduces the effective microstep resolution by making microsteps coarser. This setting also controls the maximum current value set by CoolStep. | 0 … 31 | Scaling factor: 1/32, 2/32, … 32/32 |
+| VSENSE | Allows control of the sense resistor voltage range or adaptation of one electronic module to different maximum motor currents. | 0 | 325mV |
+| VSENSE | Allows control of the sense resistor voltage range or adaptation of one electronic module to different maximum motor currents. | 1 | 173mV |
 
 Pay special attention concerning the thermal design and current limits imposed by it! Be  sure  to  reduce  the  current  to  a  value  at  or  below  the  maximum  standstill  current  limits  as specified in chapter 18. This is important due to thermal restrictions for continuous current in a single bride. The worst case is standstill in a half step position where one bridge has 0  current, and the other bridge has RMS value * √2 current .
 
@@ -1050,15 +1050,15 @@ The peak sense resistor power dissipation is:
 
 For high-current applications, power dissipation is halved by using the lower sense resistor voltage setting and the corresponding lower resistance value. In this case, any voltage drop in the PCB traces has a larger influence on the result. A compact power stage layout with massive ground plane is best to avoid parasitic resistance effects.
 
-| CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT FOR CS=31   | CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT FOR CS=31   | CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT FOR CS=31   |
-|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|
-| R SENSE [Ω]                                                    | RMS current [A] VSENSE=0                                       | RMS current [A] VSENSE=1                                       |
-| 0.33                                                           | 0.7                                                            | 0.35                                                           |
-| 0.27                                                           | 0.8                                                            | 0.43                                                           |
-| 0.22                                                           | 1.0                                                            | 0.53                                                           |
-| 0.15                                                           | 1.5                                                            | 0.8                                                            |
-| 0.12                                                           | 1.8                                                            | 1.0                                                            |
-| 0.10                                                           | 2.2                                                            | 1.2                                                            |
+| CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT FOR CS=31 | CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT FOR CS=31 | CHOICE OF R SENSE AND RESULTING MAX. MOTOR CURRENT FOR CS=31 |
+| - | - | - |
+| R SENSE [Ω] | RMS current [A] VSENSE=0 | RMS current [A] VSENSE=1 |
+| 0.33 | 0.7 | 0.35 |
+| 0.27 | 0.8 | 0.43 |
+| 0.22 | 1.0 | 0.53 |
+| 0.15 | 1.5 | 0.8 |
+| 0.12 | 1.8 | 1.0 |
+| 0.10 | 2.2 | 1.2 |
 
 ## 10 Chopper Operation
 
@@ -1082,24 +1082,24 @@ There are two  chopper  modes  available: a new  high-performance  chopper  algo
 
 These parameters are used for controlling both chopper modes:
 
-| Parameter   | Description                                                                                                                                                                                                                                                                                                                                                                                                             | Setting   | Comment                                                                                                            |
-|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|--------------------------------------------------------------------------------------------------------------------|
-| TOFF        | Off time. This setting controls the duration of the slow decay time and limits the maximum chopper frequency. For most applications an off time within the range of 5µs to 20µs will fit. If the value is 0, the MOSFETs are all shut off and the motor can freewheel. If the value is 1 to 15, the number of system clock cycles in the slow decay phase is: 𝑁 𝐶𝐿𝐾 = (𝑇𝑂𝐹𝐹 ∙ 32) +24 The SD-Time is 𝑡 = 1 𝑓 𝐶𝐿𝐾 ∙𝑁 𝐶𝐿𝐾 | 0         | Chopper off.                                                                                                       |
-| TOFF        | Off time. This setting controls the duration of the slow decay time and limits the maximum chopper frequency. For most applications an off time within the range of 5µs to 20µs will fit. If the value is 0, the MOSFETs are all shut off and the motor can freewheel. If the value is 1 to 15, the number of system clock cycles in the slow decay phase is: 𝑁 𝐶𝐿𝐾 = (𝑇𝑂𝐹𝐹 ∙ 32) +24 The SD-Time is 𝑡 = 1 𝑓 𝐶𝐿𝐾 ∙𝑁 𝐶𝐿𝐾 | 1… 15     | Off time setting. A setting in the range of 2-5 is recommended for SpreadCycle, higher values for classic chopper. |
+| Parameter | Description | Setting | Comment |
+| - | - | - | - |
+| TOFF | Off time. This setting controls the duration of the slow decay time and limits the maximum chopper frequency. For most applications an off time within the range of 5µs to 20µs will fit. If the value is 0, the MOSFETs are all shut off and the motor can freewheel. If the value is 1 to 15, the number of system clock cycles in the slow decay phase is: 𝑁 𝐶𝐿𝐾 = (𝑇𝑂𝐹𝐹 ∙ 32) +24 The SD-Time is 𝑡 = 1 𝑓 𝐶𝐿𝐾 ∙𝑁 𝐶𝐿𝐾 | 0 | Chopper off. |
+| TOFF | Off time. This setting controls the duration of the slow decay time and limits the maximum chopper frequency. For most applications an off time within the range of 5µs to 20µs will fit. If the value is 0, the MOSFETs are all shut off and the motor can freewheel. If the value is 1 to 15, the number of system clock cycles in the slow decay phase is: 𝑁 𝐶𝐿𝐾 = (𝑇𝑂𝐹𝐹 ∙ 32) +24 The SD-Time is 𝑡 = 1 𝑓 𝐶𝐿𝐾 ∙𝑁 𝐶𝐿𝐾 | 1… 15 | Off time setting. A setting in the range of 2-5 is recommended for SpreadCycle, higher values for classic chopper. |
 
 Slow Decay Phase: current re-circulation
 
 <!-- image -->
 
-| Parameter   | Description                                                                                                                                                                                                                                                |   Setting | Comment                 |
-|-------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|-------------------------|
-| TBL         | Blanking time. This time needs to cover the switching event and the duration of the ringing on the sense resistor. For most low-current applications, a setting of 16 or 24 is good. For high-current applications, a setting of 36 or 54 may be required. |         0 | 16 system clock cycles  |
-| TBL         | Blanking time. This time needs to cover the switching event and the duration of the ringing on the sense resistor. For most low-current applications, a setting of 16 or 24 is good. For high-current applications, a setting of 36 or 54 may be required. |         1 | 24 system clock cycles  |
-| TBL         | Blanking time. This time needs to cover the switching event and the duration of the ringing on the sense resistor. For most low-current applications, a setting of 16 or 24 is good. For high-current applications, a setting of 36 or 54 may be required. |         2 | 36 system clock cycles  |
-| TBL         | Blanking time. This time needs to cover the switching event and the duration of the ringing on the sense resistor. For most low-current applications, a setting of 16 or 24 is good. For high-current applications, a setting of 36 or 54 may be required. |         3 | 54 system clock cycles  |
-| CHM         | Chopper mode bit. SpreadCycle is recommended for most applications.                                                                                                                                                                                        |         0 | SpreadCycle mode        |
-| CHM         | Chopper mode bit. SpreadCycle is recommended for most applications.                                                                                                                                                                                        |         1 | Constant off time mode  |
-| EN_PFD      | Enable passive fast decay. Setting this bit, adds a passive fast decay phase of 512 clock cycles for each bridge following zero crossing of the motor current. The passive fast decay will dampen the energy of motor resonances at medium velocity.       |         1 | Resonance dampening on. |
+| Parameter | Description | Setting | Comment |
+| - | - | - | - |
+| TBL | Blanking time. This time needs to cover the switching event and the duration of the ringing on the sense resistor. For most low-current applications, a setting of 16 or 24 is good. For high-current applications, a setting of 36 or 54 may be required. | 0 | 16 system clock cycles |
+| TBL | Blanking time. This time needs to cover the switching event and the duration of the ringing on the sense resistor. For most low-current applications, a setting of 16 or 24 is good. For high-current applications, a setting of 36 or 54 may be required. | 1 | 24 system clock cycles |
+| TBL | Blanking time. This time needs to cover the switching event and the duration of the ringing on the sense resistor. For most low-current applications, a setting of 16 or 24 is good. For high-current applications, a setting of 36 or 54 may be required. | 2 | 36 system clock cycles |
+| TBL | Blanking time. This time needs to cover the switching event and the duration of the ringing on the sense resistor. For most low-current applications, a setting of 16 or 24 is good. For high-current applications, a setting of 36 or 54 may be required. | 3 | 54 system clock cycles |
+| CHM | Chopper mode bit. SpreadCycle is recommended for most applications. | 0 | SpreadCycle mode |
+| CHM | Chopper mode bit. SpreadCycle is recommended for most applications. | 1 | Constant off time mode |
+| EN_PFD | Enable passive fast decay. Setting this bit, adds a passive fast decay phase of 512 clock cycles for each bridge following zero crossing of the motor current. The passive fast decay will dampen the energy of motor resonances at medium velocity. | 1 | Resonance dampening on. |
 
 ## 10.1 SpreadCycle Chopper
 
@@ -1153,27 +1153,27 @@ Figure 10.3 SpreadCycle chopper mode showing the coil current during a chopper c
 
 Three parameters control SpreadCycle mode:
 
-| Parameter   | Description                                                                                                                                                                                                                                               | Setting   | Comment                                                                                                                              |
-|-------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|--------------------------------------------------------------------------------------------------------------------------------------|
-| HSTRT       | Hysteresis start setting. Please remark, that this value is an offset to the hysteresis end value HEND.                                                                                                                                                   | 0 … 7     | This setting adds to HEND. %000: 1 %100: 5 %001: 2 %101: 6                                                                           |
-| HEND        | Hysteresis end setting. Sets the hysteresis end value after a number of decrements. Decrement interval time is controlled by HDEC. The sum HSTRT+HEND must be <16. At a current setting CS of max. 30 (amplitude reduced to 240), the sum is not limited. | 0… 2      | Negative HEND: - 3… -1 %0000: -3 %0001: -2 %0010: -1                                                                                 |
-| HEND        | Hysteresis end setting. Sets the hysteresis end value after a number of decrements. Decrement interval time is controlled by HDEC. The sum HSTRT+HEND must be <16. At a current setting CS of max. 30 (amplitude reduced to 240), the sum is not limited. | 3         | Zero HEND: 0 %0011: 0                                                                                                                |
-| HEND        | Hysteresis end setting. Sets the hysteresis end value after a number of decrements. Decrement interval time is controlled by HDEC. The sum HSTRT+HEND must be <16. At a current setting CS of max. 30 (amplitude reduced to 240), the sum is not limited. | 4… 15     | P ositive HEND: 1… 12 %0100: 1 %1010: 7 %0101: 2 %1011: 8 %0110: 3 %1100: 9 %0111: 4 %1101: 10 %1000: 5 %1110: 11 %1001: 6 %1111: 12 |
-| HDEC        | Hysteresis decrement setting. This setting determines the slope of the hysteresis during on time and during fast decay time. It sets the number of system clocks for each decrement.                                                                      | 0… 3      | 0: fast decrement 3: very slow decrement %00: 16 %01: 32 %10: 48 %11: 64                                                             |
+| Parameter | Description | Setting | Comment |
+| - | - | - | - |
+| HSTRT | Hysteresis start setting. Please remark, that this value is an offset to the hysteresis end value HEND. | 0 … 7 | This setting adds to HEND. %000: 1 %100: 5 %001: 2 %101: 6 |
+| HEND | Hysteresis end setting. Sets the hysteresis end value after a number of decrements. Decrement interval time is controlled by HDEC. The sum HSTRT+HEND must be <16. At a current setting CS of max. 30 (amplitude reduced to 240), the sum is not limited. | 0… 2 | Negative HEND: - 3… -1 %0000: -3 %0001: -2 %0010: -1 |
+| HEND | Hysteresis end setting. Sets the hysteresis end value after a number of decrements. Decrement interval time is controlled by HDEC. The sum HSTRT+HEND must be <16. At a current setting CS of max. 30 (amplitude reduced to 240), the sum is not limited. | 3 | Zero HEND: 0 %0011: 0 |
+| HEND | Hysteresis end setting. Sets the hysteresis end value after a number of decrements. Decrement interval time is controlled by HDEC. The sum HSTRT+HEND must be <16. At a current setting CS of max. 30 (amplitude reduced to 240), the sum is not limited. | 4… 15 | P ositive HEND: 1… 12 %0100: 1 %1010: 7 %0101: 2 %1011: 8 %0110: 3 %1100: 9 %0111: 4 %1101: 10 %1000: 5 %1110: 11 %1001: 6 %1111: 12 |
+| HDEC | Hysteresis decrement setting. This setting determines the slope of the hysteresis during on time and during fast decay time. It sets the number of system clocks for each decrement. | 0… 3 | 0: fast decrement 3: very slow decrement %00: 16 %01: 32 %10: 48 %11: 64 |
 
 ## EXAMPLE:
 
 A hysteresis of 4 has been chosen. You might decide to not use hysteresis decrement. In this case set:
 
-| HEND =6   | (sets an effective end value of 6-3=3)   |
-|-----------|------------------------------------------|
-| HSTRT =0  | (sets minimum hysteresis, i.e. 1: 3+1=4) |
+| HEND =6 | (sets an effective end value of 6-3=3) |
+| - | - |
+| HSTRT =0 | (sets minimum hysteresis, i.e. 1: 3+1=4) |
 
 In order to take advantage of the variable hysteresis, we can set most of the value to the HSTRT, i.e. 4, and the remaining 1 to hysteresis end. The resulting configuration register values are as follows:
 
-| HEND =0   | (sets an effective end value of -3)                         |
-|-----------|-------------------------------------------------------------|
-| HSTRT =6  | (sets an effective start value of hysteresis end +7: 7-3=4) |
+| HEND =0 | (sets an effective end value of -3) |
+| - | - |
+| HSTRT =6 | (sets an effective start value of hysteresis end +7: 7-3=4) |
 
 1100: 9
 
@@ -1205,15 +1205,15 @@ Figure 10.5 Zero crossing with correction using sine wave offset.
 
 Three parameters control constant off-time mode:
 
-| Parameter            | Description                                                                                                                                                                                                                               | Setting   | Comment                                            |
-|----------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|----------------------------------------------------|
-| TFD (HSTART & HDEC0) | Fast decay time setting. With CHM=1, these control the portion of fast decay for each chopper cycle.                                                                                                                                      | 0         | Slow decay only.                                   |
-| TFD (HSTART & HDEC0) | Fast decay time setting. With CHM=1, these control the portion of fast decay for each chopper cycle.                                                                                                                                      | 1… 15     | Duration of fast decay phase.                      |
-| OFFSET (HEND)        | Sine wave offset . With CHM=1, these bits control the sine wave offset. A positive offset corrects for zero crossing error.                                                                                                               | 0…2       | Negative offset: -3 … -1                           |
-| OFFSET (HEND)        | Sine wave offset . With CHM=1, these bits control the sine wave offset. A positive offset corrects for zero crossing error.                                                                                                               | 3         | No offset: 0                                       |
-| OFFSET (HEND)        | Sine wave offset . With CHM=1, these bits control the sine wave offset. A positive offset corrects for zero crossing error.                                                                                                               | 4… 15     | P ositive offset: 1… 12                            |
-| NCCFD (HDEC1)        | Selects usage of the current comparator for termination of the fast decay cycle. If current comparator is enabled, it terminates the fast decay cycle in case the current reaches a higher negative value than the actual positive value. | 0         | Enable comparator termination of fast decay cycle. |
-| NCCFD (HDEC1)        | Selects usage of the current comparator for termination of the fast decay cycle. If current comparator is enabled, it terminates the fast decay cycle in case the current reaches a higher negative value than the actual positive value. | 1         | End by time only.                                  |
+| Parameter | Description | Setting | Comment |
+| - | - | - | - |
+| TFD (HSTART & HDEC0) | Fast decay time setting. With CHM=1, these control the portion of fast decay for each chopper cycle. | 0 | Slow decay only. |
+| TFD (HSTART & HDEC0) | Fast decay time setting. With CHM=1, these control the portion of fast decay for each chopper cycle. | 1… 15 | Duration of fast decay phase. |
+| OFFSET (HEND) | Sine wave offset . With CHM=1, these bits control the sine wave offset. A positive offset corrects for zero crossing error. | 0…2 | Negative offset: -3 … -1 |
+| OFFSET (HEND) | Sine wave offset . With CHM=1, these bits control the sine wave offset. A positive offset corrects for zero crossing error. | 3 | No offset: 0 |
+| OFFSET (HEND) | Sine wave offset . With CHM=1, these bits control the sine wave offset. A positive offset corrects for zero crossing error. | 4… 15 | P ositive offset: 1… 12 |
+| NCCFD (HDEC1) | Selects usage of the current comparator for termination of the fast decay cycle. If current comparator is enabled, it terminates the fast decay cycle in case the current reaches a higher negative value than the actual positive value. | 0 | Enable comparator termination of fast decay cycle. |
+| NCCFD (HDEC1) | Selects usage of the current comparator for termination of the fast decay cycle. If current comparator is enabled, it terminates the fast decay cycle in case the current reaches a higher negative value than the actual positive value. | 1 | End by time only. |
 
 ## 10.2.1 Random Off Time
 
@@ -1225,9 +1225,9 @@ A  common  cause  of  motor  noise  is  a  bad  PCB  layout  causing  coupling  
 
 To minimize the effect of a beat between both chopper frequencies, an internal random generator is provided. It modulates the slow decay time setting when switched on by the RNDTF bit. The RNDTF feature further spreads the chopper spectrum, reducing electromagnetic emission on single frequencies.
 
-| Parameter   | Description                                                                                                 | Setting   | Comment                            |
-|-------------|-------------------------------------------------------------------------------------------------------------|-----------|------------------------------------|
-| RNDTF       | Enables a random off-time generator, which slightly modulates the off time t OFF using a random polynomial. | 0 1       | Disable. Random modulation enable. |
+| Parameter | Description | Setting | Comment |
+| - | - | - | - |
+| RNDTF | Enables a random off-time generator, which slightly modulates the off time t OFF using a random polynomial. | 0 1 | Disable. Random modulation enable. |
 
 ## 11 Power MOSFET Stage
 
@@ -1240,10 +1240,10 @@ The gate current for the power MOSFETs can be adapted to influence the slew rate
 
 The low-side gate driver is supplied by the 5VOUT pin. The low-side driver supplies 0V to the MOSFET gate to close the MOSFET, and 5VOUT to open it. The high-side gate driver voltage is supplied by the VS and the VHS pin. VHS is more negative than VS and allows opening the VS referenced high-side MOSFET. The high-side driver supplies VS to the P channel MOSFET gate to close the MOSFET and VHS to open it. The effective low-side gate voltage is roughly 5V; the effective high-side gate voltage is roughly 8V.
 
-| Parameter   | Description                                                                                                                                 | Setting   | Comment                                                      |
-|-------------|---------------------------------------------------------------------------------------------------------------------------------------------|-----------|--------------------------------------------------------------|
-| SLPL        | Low-side slope control. Controls the MOSFET gate driver current. Set to 0, 1 or 2. Use fastest slope to minimize package power dissipation. | 0… 3      | %00: Minimum. %01: Minimum. %10: Medium. %11: Maximum.       |
-| SLPH        | High-side slope control. Controls the MOSFET gate driver current. For the TMC2660 set identical to SLPL to match LS slope.                  | 0… 3      | %00: Minimum. %01: Minimum+TC. %10: Medium+TC. %11: Maximum. |
+| Parameter | Description | Setting | Comment |
+| - | - | - | - |
+| SLPL | Low-side slope control. Controls the MOSFET gate driver current. Set to 0, 1 or 2. Use fastest slope to minimize package power dissipation. | 0… 3 | %00: Minimum. %01: Minimum. %10: Medium. %11: Maximum. |
+| SLPH | High-side slope control. Controls the MOSFET gate driver current. For the TMC2660 set identical to SLPL to match LS slope. | 0… 3 | %00: Minimum. %01: Minimum+TC. %10: Medium+TC. %11: Maximum. |
 
 ## 11.1 Break-Before-Make Logic
 
@@ -1261,25 +1261,25 @@ The  TMC2660C  protects  the  MOSFET  power  stages  against  a  short  circuit 
 
 Figure 12.1 Short detection timing
 
-| Parameter   | Description                                                                                                                                                                                                                         | Setting   | Comment                                         |
-|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|-------------------------------------------------|
-| SHRTSENS    | The high-side overcurrent detector can be set to a higher sensitivity by setting this flag. This will allow detection of wrong cabling even with higher resistive motors.                                                           | 0/1       | 0: Low sensitivity 1: High sensitivity          |
-| TS2G        | Short detection delay for high-side and low side detectors. The short detection delay shall cover the bridge switching time. %01 will work for most applications. A higher delay makes detection less sensitive to capacitive load. | 0/1       | %00: 3.2µs. %01: 1.6µs. %10: 1.2µs. %11: 0.8µs. |
-| DIS_S2G     | Allows to disable short to VS protection.                                                                                                                                                                                           | 0/1       | Leave detection enabled for normal use (0).     |
-| EN_S2VS     | Explicitly enable short to VS and overcurrent protection by setting this bit.                                                                                                                                                       | 0/1       | Enable detection for normal use (1).            |
+| Parameter | Description | Setting | Comment |
+| - | - | - | - |
+| SHRTSENS | The high-side overcurrent detector can be set to a higher sensitivity by setting this flag. This will allow detection of wrong cabling even with higher resistive motors. | 0/1 | 0: Low sensitivity 1: High sensitivity |
+| TS2G | Short detection delay for high-side and low side detectors. The short detection delay shall cover the bridge switching time. %01 will work for most applications. A higher delay makes detection less sensitive to capacitive load. | 0/1 | %00: 3.2µs. %01: 1.6µs. %10: 1.2µs. %11: 0.8µs. |
+| DIS_S2G | Allows to disable short to VS protection. | 0/1 | Leave detection enabled for normal use (0). |
+| EN_S2VS | Explicitly enable short to VS and overcurrent protection by setting this bit. | 0/1 | Enable detection for normal use (1). |
 
 <!-- image -->
 
 As the low-side short detection includes the sense resistor, it is sensitive to the actual sense resistor and provides a good precision of overcurrent detection. This way, it will safely cover most overcurrent conditions.
 
-| Status flag             | Description                                                                                                                                                                                                                                                                                              | Range   | Comment                                |
-|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------------------------------------|
-| SHORTA S2VSA S2VSB S2GA | The SHORT bits identify a short condition on coil A or coil B persisting for multiple chopper cycles. The bits are cleared when the MOSFETs are disabled. Detailed warning for high-side or low-side FETs is available in S2VSA and S2VSB (low-side short detector) and S2GA and S2GB (high-side short 0 | / 1     | 0: No short detected 1: Short detected |
-| SHORTB                  | The SHORT bits identify a short condition on coil A or coil B persisting for multiple chopper cycles. The bits are cleared when the MOSFETs are disabled. Detailed warning for high-side or low-side FETs is available in S2VSA and S2VSB (low-side short detector) and S2GA and S2GB (high-side short 0 | / 1     |                                        |
-| S2GB                    | detector)                                                                                                                                                                                                                                                                                                | / 1     |                                        |
-|                         | The SHORT bits identify a short condition on coil A or coil B persisting for multiple chopper cycles. The bits are cleared when the MOSFETs are disabled. Detailed warning for high-side or low-side FETs is available in S2VSA and S2VSB (low-side short detector) and S2GA and S2GB (high-side short 0 | / 1     |                                        |
-|                         | The SHORT bits identify a short condition on coil A or coil B persisting for multiple chopper cycles. The bits are cleared when the MOSFETs are disabled. Detailed warning for high-side or low-side FETs is available in S2VSA and S2VSB (low-side short detector) and S2GA and S2GB (high-side short 0 | / 1     |                                        |
-|                         |                                                                                                                                                                                                                                                                                                          | / 1     |                                        |
+| Status flag | Description | Range | Comment |
+| - | - | - | - |
+| SHORTA S2VSA S2VSB S2GA | The SHORT bits identify a short condition on coil A or coil B persisting for multiple chopper cycles. The bits are cleared when the MOSFETs are disabled. Detailed warning for high-side or low-side FETs is available in S2VSA and S2VSB (low-side short detector) and S2GA and S2GB (high-side short 0 | / 1 | 0: No short detected 1: Short detected |
+| SHORTB | The SHORT bits identify a short condition on coil A or coil B persisting for multiple chopper cycles. The bits are cleared when the MOSFETs are disabled. Detailed warning for high-side or low-side FETs is available in S2VSA and S2VSB (low-side short detector) and S2GA and S2GB (high-side short 0 | / 1 |  |
+| S2GB | detector) | / 1 |  |
+|  | The SHORT bits identify a short condition on coil A or coil B persisting for multiple chopper cycles. The bits are cleared when the MOSFETs are disabled. Detailed warning for high-side or low-side FETs is available in S2VSA and S2VSB (low-side short detector) and S2GA and S2GB (high-side short 0 | / 1 |  |
+|  | The SHORT bits identify a short condition on coil A or coil B persisting for multiple chopper cycles. The bits are cleared when the MOSFETs are disabled. Detailed warning for high-side or low-side FETs is available in S2VSA and S2VSB (low-side short detector) and S2GA and S2GB (high-side short 0 | / 1 |  |
+|  |  | / 1 |  |
 
 ## Hint
 
@@ -1305,10 +1305,10 @@ False  indication may result after changing motion direction or with full- or ha
 
 The open-load detection status is indicated by two bits:
 
-| Status flag   | Description                                                                                                                                                                                                                                                                                                                              | Range   | Comment                                        |
-|---------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|------------------------------------------------|
-| OLA           | These bits indicate an open-load condition on coil A and coil B. The flags become set, if no chopper event has happened during the last period with constant coil polarity. The flag is not updated with too low actual coil current below 1/16 of maximum setting. It is a pure indicator. No action is taken depending on these flags. | 0 / 1   | 0: No open-load detected 1: Open-load detected |
-| OLB           | These bits indicate an open-load condition on coil A and coil B. The flags become set, if no chopper event has happened during the last period with constant coil polarity. The flag is not updated with too low actual coil current below 1/16 of maximum setting. It is a pure indicator. No action is taken depending on these flags. | 0 / 1   | 0: No open-load detected 1: Open-load detected |
+| Status flag | Description | Range | Comment |
+| - | - | - | - |
+| OLA | These bits indicate an open-load condition on coil A and coil B. The flags become set, if no chopper event has happened during the last period with constant coil polarity. The flag is not updated with too low actual coil current below 1/16 of maximum setting. It is a pure indicator. No action is taken depending on these flags. | 0 / 1 | 0: No open-load detected 1: Open-load detected |
+| OLB | These bits indicate an open-load condition on coil A and coil B. The flags become set, if no chopper event has happened during the last period with constant coil polarity. The flag is not updated with too low actual coil current below 1/16 of maximum setting. It is a pure indicator. No action is taken depending on these flags. | 0 / 1 | 0: No open-load detected 1: Open-load detected |
 
 ## 12.3 Temperature Sensors
 
@@ -1320,11 +1320,11 @@ After triggering the overtemperature sensor ( ot flag), the driver remains switc
 
 The high-side P-channel gate drivers have a temperature dependency which can be compensated to some  extent  by  increasing  the  gate  driver  current  when  the  warning  temperature  threshold  is reached.  The  chip  automatically  corrects  for  the  temperature  dependency  above  the  warning temperature when the temperature-compensated modes of SLPH is used. In these modes, the gate driver current is increased by one step when the temperature warning threshold is reached.
 
-| Status                 | Description                                                                                                                                                                             | Range   | Comment                                      |
-|------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|----------------------------------------------|
-| OTPW                   | Overtemperature warning. This bit indicates whether the warning threshold is reached. Software can react to this setting by reducing current.                                           | 0 / 1   | 1: temperature prewarning level reached      |
-| OT                     | Overtemperature shutdown. This bit indicates whether the shutdown threshold has been reached and the driver has been disabled.                                                          | 0 / 1   | 1: driver shut down due to over- temperature |
-| OTSENS (TMC2660C only) | Program overtemperature threshold to a reduced level to give better protection for the power stage and other components. The driver re- enables when the temperature falls below 120°C. | 0 / 1   | 0: 150°C 1: 136°C                            |
+| Status | Description | Range | Comment |
+| - | - | - | - |
+| OTPW | Overtemperature warning. This bit indicates whether the warning threshold is reached. Software can react to this setting by reducing current. | 0 / 1 | 1: temperature prewarning level reached |
+| OT | Overtemperature shutdown. This bit indicates whether the shutdown threshold has been reached and the driver has been disabled. | 0 / 1 | 1: driver shut down due to over- temperature |
+| OTSENS (TMC2660C only) | Program overtemperature threshold to a reduced level to give better protection for the power stage and other components. The driver re- enables when the temperature falls below 120°C. | 0 / 1 | 0: 150°C 1: 136°C |
 
 ## 12.4 Undervoltage Detection
 
@@ -1332,9 +1332,9 @@ The undervoltage detector monitors both the internal logic supply voltage and th
 
 In  undervoltage  conditions,  the  logic  control  block  becomes  reset  and  the  driver  is  disabled.  All MOSFETs are switched off. All internal registers are reset to zero. Software should additionally monitor the  supply  voltage  to  detect  an  undervoltage  condition.  If  software  cannot  measure  the  supply voltage, an undervoltage condition can be detected by reading out the SE current value. Following a reset due to undervoltage occurs, the CS parameter is cleared, which is reflected in an SE status of 0 in the read response.
 
-| Status                 | Description                                                                                                               | Range   | Comment                            |
-|------------------------|---------------------------------------------------------------------------------------------------------------------------|---------|------------------------------------|
-| EN_PFD (TMC2660C only) | Set this bit to allow operation with a 5V only supply. This bit additionally controls resonance dampening of the motor. 0 | / 1     | Undervoltage level 0: <7V 1: <4.5V |
+| Status | Description | Range | Comment |
+| - | - | - | - |
+| EN_PFD (TMC2660C only) | Set this bit to allow operation with a 5V only supply. This bit additionally controls resonance dampening of the motor. 0 | / 1 | Undervoltage level 0: <7V 1: <4.5V |
 
 Figure 12.2 Undervoltage reset timing
 
@@ -1372,9 +1372,9 @@ Never leave the external clock input floating. It is not allowed to remain withi
 
 The TMC2660C provides a clock failover option to switch back to internal clock, in case of the external clock failing. The function is coupled to enabling short to VS protection (EN\_S2VS).
 
-| Status                  | Description                                                                                                                                                                                                                                  | Range   | Comment                                                                            |
-|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|------------------------------------------------------------------------------------|
-| EN_S2VS (TMC2660C only) | Set this bit to enable protection against a failing external CLK source. If set, the IC switches back to external clock after 32 to 48 internal clock cycles. At the same time, this bit controls the higher side short detector sensitivity | 0 / 1   | Undervoltage level 0: Stopping clock will stop the IC. 1: CLK fail safe protection |
+| Status | Description | Range | Comment |
+| - | - | - | - |
+| EN_S2VS (TMC2660C only) | Set this bit to enable protection against a failing external CLK source. If set, the IC switches back to external clock after 32 to 48 internal clock cycles. At the same time, this bit controls the higher side short detector sensitivity | 0 / 1 | Undervoltage level 0: Stopping clock will stop the IC. 1: CLK fail safe protection |
 
 Figure 14.1 Start-up requirements of CLK input
 
@@ -1384,12 +1384,12 @@ Figure 14.1 Start-up requirements of CLK input
 
 A higher frequency allows faster step rates, faster SPI operation, and higher chopper frequencies. On the  other  hand,  it  may  cause  more  electromagnetic  emission  and  more  power  dissipation  in  the digital  logic.  Generally,  a  system  clock  frequency  of  10MHz  to  16MHz  is  best  for  most  applications, unless the motor is to operate at the highest velocities. If the application can tolerate reduced motor velocity and increased chopper noise, a clock frequency of 4MHz to 10MHz should be considered.
 
-| CLK frequency   | Comment                                                                                                                                                                                       |
-|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| internal        | 13-16MHz, typical. Tie clock input firmly to GND. See electrical characteristics for limits. The internal clock is sufficient, unless a good reproducibility of StallGuard values is desired. |
-| 4-10 MHz        | Lower range sufficient for higher inductance motors                                                                                                                                           |
-| 10-16 MHz       | Recommended for best results                                                                                                                                                                  |
-| 16-20 MHz       | Option in case a lower frequency is not available Ensure 40-60% duty cycle                                                                                                                    |
+| CLK frequency | Comment |
+| - | - |
+| internal | 13-16MHz, typical. Tie clock input firmly to GND. See electrical characteristics for limits. The internal clock is sufficient, unless a good reproducibility of StallGuard values is desired. |
+| 4-10 MHz | Lower range sufficient for higher inductance motors |
+| 10-16 MHz | Recommended for best results |
+| 16-20 MHz | Option in case a lower frequency is not available Ensure 40-60% duty cycle |
 
 ## 15 Compatibility to non-C-type
 
@@ -1416,14 +1416,14 @@ The additional settings for C-types are highlighted in this document using green
 
 The major differences to be considered when migrating an existing application from the TMC2660 to TMC2660C, are summarized in the following table:
 
-| Item                                    | Change in C-type                                                                                                                                                                                   | Impact                                                                                                                 |
-|-----------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------|
-| More silent chopper in C- type          | Internal noise sources have been reduced. Noise caused by internal wiring voltage drop makes up for up to 10mV for non-C-devices. This reflects in a slightly lower sense input threshold voltage. | More silent motor, especially with low velocity. C-type effective motor current about 2-3% higher.                     |
-| Undervoltage monitoring of VCC_IO       | IO voltage VCC_IO is monitored by the internal reset circuitry. The device becomes reset upon VCC_IO undervoltage.                                                                                 | Increased VCC_IO supply current (50µA), device resets upon VCC_IO undervoltage.                                        |
-| Hysteresis for overtemperature detector | Following overtemperature detection at 136°C or 150°C, the driver stage remains switched off until the IC cools down below 120°C.                                                                  | Longer shutdown time upon overtemperature detection, safe detection by interface.                                      |
-| Input levels depend on VCC_IO voltage   | Non-C-type input level detectors are supplied by internal 5V supply, leading to fixed 0.8V and 2.4V levels. C-types use VCC_IO supplied CMOS Schmitt- Trigger inputs instead.                      | Higher positive logic level for 5V VCC_IO supply. No change with 3.3V VCC_IO supply. Check levels in 5V systems.       |
-| Spike filtering time on STEP/DIR input  | The filtering has been improved, while reducing the filtering time in order to reduce the risk of missing short step pulses.                                                                       | Potential impact in systems with high noise level on STEP & DIR input pins.                                            |
-| CLK input filter                        | C-type provides better filtering against short pulses (10ns typ.).                                                                                                                                 | More robust against reflec- tions on CLK. Check timing in case of SPI rate at ½ f CLK . Invert CLK signal if required. |
+| Item | Change in C-type | Impact |
+| - | - | - |
+| More silent chopper in C- type | Internal noise sources have been reduced. Noise caused by internal wiring voltage drop makes up for up to 10mV for non-C-devices. This reflects in a slightly lower sense input threshold voltage. | More silent motor, especially with low velocity. C-type effective motor current about 2-3% higher. |
+| Undervoltage monitoring of VCC_IO | IO voltage VCC_IO is monitored by the internal reset circuitry. The device becomes reset upon VCC_IO undervoltage. | Increased VCC_IO supply current (50µA), device resets upon VCC_IO undervoltage. |
+| Hysteresis for overtemperature detector | Following overtemperature detection at 136°C or 150°C, the driver stage remains switched off until the IC cools down below 120°C. | Longer shutdown time upon overtemperature detection, safe detection by interface. |
+| Input levels depend on VCC_IO voltage | Non-C-type input level detectors are supplied by internal 5V supply, leading to fixed 0.8V and 2.4V levels. C-types use VCC_IO supplied CMOS Schmitt- Trigger inputs instead. | Higher positive logic level for 5V VCC_IO supply. No change with 3.3V VCC_IO supply. Check levels in 5V systems. |
+| Spike filtering time on STEP/DIR input | The filtering has been improved, while reducing the filtering time in order to reduce the risk of missing short step pulses. | Potential impact in systems with high noise level on STEP & DIR input pins. |
+| CLK input filter | C-type provides better filtering against short pulses (10ns typ.). | More robust against reflec- tions on CLK. Check timing in case of SPI rate at ½ f CLK . Invert CLK signal if required. |
 
 ## 16 Driver Protection and EME Circuitry
 
@@ -1475,129 +1475,129 @@ Figure 17.1 Layout example for TMC2660
 
 The maximum ratings may not be exceeded under any circumstances. Operating the circuit at or near more  than  one  maximum  rating  at  a  time  for  extended  periods  shall  be  avoided  by  application design.
 
-| Parameter                                                                                               | Parameter                                                        | Symbol   | Min   | Max        | Unit   |
-|---------------------------------------------------------------------------------------------------------|------------------------------------------------------------------|----------|-------|------------|--------|
-| Supply voltage                                                                                          | Supply voltage                                                   | V VS     | -0.5  | 30         | V      |
-| Supply voltage when disabled (ENN V VIO ) with I OXX =0                                                 | Supply voltage when disabled (ENN V VIO ) with I OXX =0          | V VSDIS  |       | 60         | V      |
-| Logic supply voltage                                                                                    | Logic supply voltage                                             | V VCC    | -0.5  | 6.0        | V      |
-| I/O supply voltage                                                                                      | I/O supply voltage                                               | V VIO    | -0.5  | 6.0        | V      |
-| Logic input voltage                                                                                     | Logic input voltage                                              | V I      | -0.5  | V VIO +0.5 | V      |
-| Analog input voltage                                                                                    | Analog input voltage                                             | V IA     | -0.5  | V CC +0.5  | V      |
-| Relative high-side gate driver voltage (V VM - V HS )                                                   | Relative high-side gate driver voltage (V VM - V HS )            | V HSVM   | -0.5  | 15         | V      |
-| Maximum current to/from digital pins and analog low voltage I/Os                                        | Maximum current to/from digital pins and analog low voltage I/Os | I IO     |       | +/-10      | mA     |
-| Non-destructive short time peak current into input/output pins                                          | Non-destructive short time peak current into input/output pins   | I IO     |       | 500        | mA     |
-| Bridge output peak current (10µs pulse)                                                                 | Bridge output peak current (10µs pulse)                          | I OP     |       | +/-7       | A      |
-| Output current, RMS per coil, T A ≤ 50°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | running >4 fullsteps/s                                           | I OC     |       | 2.0        | A      |
-| Output current, RMS per coil, T A ≤ 50°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | duty cycle 2s on 6s off                                          | I OC     |       | 2.5        | A      |
-| Output current, RMS per coil, T A ≤ 50°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | standstill, single coil on (halfstep position) *)                | I OC     |       | 2.2        | A      |
-| Output current, RMS per coil, T A ≤ 50°C 50cm² board with sample layout ≤ 40kHz chopper, fastest slope  | running >4 fullsteps/s                                           | I OC     |       | 2.2        | A      |
-| Output current, RMS per coil, T A ≤ 50°C 50cm² board with sample layout ≤ 40kHz chopper, fastest slope  | duty cycle 2s on 6s off                                          | I OC     |       | 2.8        | A      |
-| Output current, RMS per coil, T A ≤ 50°C 50cm² board with sample layout ≤ 40kHz chopper, fastest slope  | standstill, single coil on (halfstep position) *)                | I OC     |       | 2.4        | A      |
-| Output current, RMS per coil, T A ≤ 85°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | running >4 fullsteps/s                                           | I OC     |       | 1.6        | A      |
-| Output current, RMS per coil, T A ≤ 85°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | duty cycle 2s on 6s off                                          | I OC     |       | 2.0        | A      |
-| Output current, RMS per coil, T A ≤ 85°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | standstill, single coil on (halfstep position) *)                | I OC     |       | 1.8        | A      |
-| Output current, RMS per coil, T A ≤ 85°C                                                                | running >4 fullsteps/s                                           | I OC     |       | 1.8        | A      |
-| Output current, RMS per coil, T A ≤ 85°C                                                                | duty cycle 2s on 6s off                                          | I OC     |       | 2.3        | A      |
-| 50cm² board with sample layout ≤ 40kHz chopper, fastest slope                                           | standstill, single coil on (halfstep position) *)                | I OC     |       | 2.0        | A      |
-| 5V regulator output current                                                                             | 5V regulator output current                                      | I 5VOUT  |       | 50         | mA     |
-| 5V regulator peak power dissipation (V VM -5V) * I 5VOUT                                                | 5V regulator peak power dissipation (V VM -5V) * I 5VOUT         | P 5VOUT  |       | 1          | W      |
-| Junction temperature                                                                                    | Junction temperature                                             | T J      | -50   | 150        | °C     |
-| Storage temperature                                                                                     | Storage temperature                                              | T STG    | -55   | 150        | °C     |
-| ESD-Protection (Human body model, HBM), in application                                                  | ESD-Protection (Human body model, HBM), in application           | V ESDAP  |       | 2          | kV     |
-| ESD-Protection (Human body model, HBM), device handling                                                 | ESD-Protection (Human body model, HBM), device handling          | V ESDDH  |       | 300        | V      |
+| Parameter | Parameter | Symbol | Min | Max | Unit |
+| - | - | - | - | - | - |
+| Supply voltage | Supply voltage | V VS | -0.5 | 30 | V |
+| Supply voltage when disabled (ENN V VIO ) with I OXX =0 | Supply voltage when disabled (ENN V VIO ) with I OXX =0 | V VSDIS |  | 60 | V |
+| Logic supply voltage | Logic supply voltage | V VCC | -0.5 | 6.0 | V |
+| I/O supply voltage | I/O supply voltage | V VIO | -0.5 | 6.0 | V |
+| Logic input voltage | Logic input voltage | V I | -0.5 | V VIO +0.5 | V |
+| Analog input voltage | Analog input voltage | V IA | -0.5 | V CC +0.5 | V |
+| Relative high-side gate driver voltage (V VM - V HS ) | Relative high-side gate driver voltage (V VM - V HS ) | V HSVM | -0.5 | 15 | V |
+| Maximum current to/from digital pins and analog low voltage I/Os | Maximum current to/from digital pins and analog low voltage I/Os | I IO |  | +/-10 | mA |
+| Non-destructive short time peak current into input/output pins | Non-destructive short time peak current into input/output pins | I IO |  | 500 | mA |
+| Bridge output peak current (10µs pulse) | Bridge output peak current (10µs pulse) | I OP |  | +/-7 | A |
+| Output current, RMS per coil, T A ≤ 50°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | running >4 fullsteps/s | I OC |  | 2.0 | A |
+| Output current, RMS per coil, T A ≤ 50°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | duty cycle 2s on 6s off | I OC |  | 2.5 | A |
+| Output current, RMS per coil, T A ≤ 50°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | standstill, single coil on (halfstep position) *) | I OC |  | 2.2 | A |
+| Output current, RMS per coil, T A ≤ 50°C 50cm² board with sample layout ≤ 40kHz chopper, fastest slope | running >4 fullsteps/s | I OC |  | 2.2 | A |
+| Output current, RMS per coil, T A ≤ 50°C 50cm² board with sample layout ≤ 40kHz chopper, fastest slope | duty cycle 2s on 6s off | I OC |  | 2.8 | A |
+| Output current, RMS per coil, T A ≤ 50°C 50cm² board with sample layout ≤ 40kHz chopper, fastest slope | standstill, single coil on (halfstep position) *) | I OC |  | 2.4 | A |
+| Output current, RMS per coil, T A ≤ 85°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | running >4 fullsteps/s | I OC |  | 1.6 | A |
+| Output current, RMS per coil, T A ≤ 85°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | duty cycle 2s on 6s off | I OC |  | 2.0 | A |
+| Output current, RMS per coil, T A ≤ 85°C 20cm² board with sample layout, ≤ 40kHz chopper, fastest slope | standstill, single coil on (halfstep position) *) | I OC |  | 1.8 | A |
+| Output current, RMS per coil, T A ≤ 85°C | running >4 fullsteps/s | I OC |  | 1.8 | A |
+| Output current, RMS per coil, T A ≤ 85°C | duty cycle 2s on 6s off | I OC |  | 2.3 | A |
+| 50cm² board with sample layout ≤ 40kHz chopper, fastest slope | standstill, single coil on (halfstep position) *) | I OC |  | 2.0 | A |
+| 5V regulator output current | 5V regulator output current | I 5VOUT |  | 50 | mA |
+| 5V regulator peak power dissipation (V VM -5V) * I 5VOUT | 5V regulator peak power dissipation (V VM -5V) * I 5VOUT | P 5VOUT |  | 1 | W |
+| Junction temperature | Junction temperature | T J | -50 | 150 | °C |
+| Storage temperature | Storage temperature | T STG | -55 | 150 | °C |
+| ESD-Protection (Human body model, HBM), in application | ESD-Protection (Human body model, HBM), in application | V ESDAP |  | 2 | kV |
+| ESD-Protection (Human body model, HBM), device handling | ESD-Protection (Human body model, HBM), device handling | V ESDDH |  | 300 | V |
 
 ## 19 Electrical Characteristics
 
 ## 19.1 Operational Range
 
-| Parameter               | Symbol   |   Min |    Max | Unit   |
-|-------------------------|----------|-------|--------|--------|
-| Junction temperature    | T J      |   -40 | 125    | °C     |
-| Supply voltage TMC2660C | V VS     |     5 |  29    | V      |
-| I/O supply voltage      | V VIO    |     3 |   5.25 | V      |
+| Parameter | Symbol | Min | Max | Unit |
+| - | - | - | - | - |
+| Junction temperature | T J | -40 | 125 | °C |
+| Supply voltage TMC2660C | V VS | 5 | 29 | V |
+| I/O supply voltage | V VIO | 3 | 5.25 | V |
 
 ## 19.2 DC and AC Specifications
 
 DC characteristics contain the spread of values guaranteed within the specified supply voltage range unless otherwise specified. Typical values represent the average value of all parts measured at +25°C. Temperature variation also causes some values to stray. A device with typical values will not leave Min/Max range within the full temperature range.
 
-| Power Supply Current                                     | DC Characteristics V VS = 24.0V   | DC Characteristics V VS = 24.0V           | DC Characteristics V VS = 24.0V   | DC Characteristics V VS = 24.0V   | DC Characteristics V VS = 24.0V   | DC Characteristics V VS = 24.0V   |
-|----------------------------------------------------------|-----------------------------------|-------------------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
-| Parameter                                                | Symbol                            | Conditions                                | Min                               | Typ                               | Max                               | Unit                              |
-| Supply current, operating                                | I VS                              | f CLK =16MHz, 40kHz chopper               |                                   | 8                                 |                                   | mA                                |
-| Supply current, MOSFETs off                              | I VS                              | f CLK =12MHz                              |                                   | 5                                 |                                   | mA                                |
-| Supply current, MOSFETs off, dependency on CLK frequency | I VS                              | f CLK variable additional to I VS0        |                                   | 0.1                               |                                   | mA/ MHz                           |
-| Static supply current                                    | I VS0                             | f CLK =0Hz, digital inputs at +5V or GND  |                                   | 3.5                               | 5.7                               | mA                                |
-| Part of supply current NOT consumed from 5V supply       | I VSHV                            | MOSFETs off                               |                                   | 1.2                               |                                   | mA                                |
-| IO supply current                                        | I VIO                             | No load on outputs, inputs at V IO or GND |                                   | 50                                | 100                               | µA                                |
+| Power Supply Current | DC Characteristics V VS = 24.0V | DC Characteristics V VS = 24.0V | DC Characteristics V VS = 24.0V | DC Characteristics V VS = 24.0V | DC Characteristics V VS = 24.0V | DC Characteristics V VS = 24.0V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Supply current, operating | I VS | f CLK =16MHz, 40kHz chopper |  | 8 |  | mA |
+| Supply current, MOSFETs off | I VS | f CLK =12MHz |  | 5 |  | mA |
+| Supply current, MOSFETs off, dependency on CLK frequency | I VS | f CLK variable additional to I VS0 |  | 0.1 |  | mA/ MHz |
+| Static supply current | I VS0 | f CLK =0Hz, digital inputs at +5V or GND |  | 3.5 | 5.7 | mA |
+| Part of supply current NOT consumed from 5V supply | I VSHV | MOSFETs off |  | 1.2 |  | mA |
+| IO supply current | I VIO | No load on outputs, inputs at V IO or GND |  | 50 | 100 | µA |
 
-| High-Side Voltage Regulator                 | DC-Characteristics V VS = 24.0V   | DC-Characteristics V VS = 24.0V           | DC-Characteristics V VS = 24.0V   | DC-Characteristics V VS = 24.0V   | DC-Characteristics V VS = 24.0V   | DC-Characteristics V VS = 24.0V   |
-|---------------------------------------------|-----------------------------------|-------------------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|-----------------------------------|
-| Parameter                                   | Symbol                            | Conditions                                | Min                               | Typ                               | Max                               | Unit                              |
-| Output voltage (V VS - V HS )               | V HSVS                            | I OUT = 0mA T J = 25°C                    | 9.3                               | 10.0                              | 10.8                              | V                                 |
-| Lower voltage for VHS regulator to activate | V VS                              | VS rising, first time VHS goes up from 0V |                                   | 12.5                              | 13                                | V                                 |
-| Output resistance                           | R VHS                             | Static load                               |                                   | 50                                |                                   |                                  |
+| High-Side Voltage Regulator | DC-Characteristics V VS = 24.0V | DC-Characteristics V VS = 24.0V | DC-Characteristics V VS = 24.0V | DC-Characteristics V VS = 24.0V | DC-Characteristics V VS = 24.0V | DC-Characteristics V VS = 24.0V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Output voltage (V VS - V HS ) | V HSVS | I OUT = 0mA T J = 25°C | 9.3 | 10.0 | 10.8 | V |
+| Lower voltage for VHS regulator to activate | V VS | VS rising, first time VHS goes up from 0V |  | 12.5 | 13 | V |
+| Output resistance | R VHS | Static load |  | 50 |  |  |
 
-| Linear Regulator                                            | DC Characteristics   | DC Characteristics              | DC Characteristics   | DC Characteristics   | DC Characteristics   | DC Characteristics   |
-|-------------------------------------------------------------|----------------------|---------------------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                                                   | Symbol               | Conditions                      | Min                  | Typ                  | Max                  | Unit                 |
-| Output voltage                                              | V 5VOUT              | I 5VOUT = 10mA T J = 25°C       | 4.75                 | 5.0                  | 5.25                 | V                    |
-| Output resistance                                           | R 5VOUT              | Static load                     |                      |                      | 1                    |                     |
-| Deviation of output voltage over the full temperature range | V 5VOUT(DEV)         | I 5VOUT = 10mA T J = full range |                      | 0                    | 60                   | mV                   |
+| Linear Regulator | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Output voltage | V 5VOUT | I 5VOUT = 10mA T J = 25°C | 4.75 | 5.0 | 5.25 | V |
+| Output resistance | R 5VOUT | Static load |  |  | 1 |  |
+| Deviation of output voltage over the full temperature range | V 5VOUT(DEV) | I 5VOUT = 10mA T J = full range |  | 0 | 60 | mV |
 
-| Internal MOSFETs TMC2660C      | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V   | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V   | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V   | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V   | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V   | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V   |
-|--------------------------------|-------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|-------------------------------------------------------|
-| Parameter                      | Symbol                                                | Conditions                                            | Min                                                   | Typ                                                   | Max                                                   | Unit                                                  |
-| N-channel MOSFET on resistance | R ONN                                                 | T J = 25°C                                            |                                                       | 63                                                    | 76                                                    | mΩ                                                    |
-| P-channel MOSFET on resistance | R ONP                                                 | T J = 25°C                                            |                                                       | 93                                                    | 110                                                   | mΩ                                                    |
-| N-channel MOSFET on resistance | R ONN                                                 | T J = 150°C                                           |                                                       | 110                                                   |                                                       | mΩ                                                    |
-| P-channel MOSFET on resistance | R ONP                                                 | T J = 150°C                                           |                                                       | 160                                                   |                                                       | mΩ                                                    |
+| Internal MOSFETs TMC2660C | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V | DC Characteristics V VS = V VSX ≥ 12.0V, V BRX = 0V |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| N-channel MOSFET on resistance | R ONN | T J = 25°C |  | 63 | 76 | mΩ |
+| P-channel MOSFET on resistance | R ONP | T J = 25°C |  | 93 | 110 | mΩ |
+| N-channel MOSFET on resistance | R ONN | T J = 150°C |  | 110 |  | mΩ |
+| P-channel MOSFET on resistance | R ONP | T J = 150°C |  | 160 |  | mΩ |
 
-| Clock Oscillator and CLK Input                                  | Timing Characteristics   | Timing Characteristics                          | Timing Characteristics   | Timing Characteristics   | Timing Characteristics   | Timing Characteristics   |
-|-----------------------------------------------------------------|--------------------------|-------------------------------------------------|--------------------------|--------------------------|--------------------------|--------------------------|
-| Parameter                                                       | Symbol                   | Conditions                                      | Min                      | Typ                      | Max                      | Unit                     |
-| Clock oscillator frequency                                      | f CLKOSC                 | t J =-50°C                                      | 10.0                     | 13.5                     |                          | MHz                      |
-| Clock oscillator frequency                                      | f CLKOSC                 | t J =50°C                                       | 10.8                     | 14.3                     | 17.5                     | MHz                      |
-| Clock oscillator frequency                                      | f CLKOSC                 | t J =150°C                                      |                          | 14.5                     | 18.0                     | MHz                      |
-| External clock frequency (operating)                            | f CLK                    | Typ. at 40%/60% dutycycle, Max at 50% dutycycle | 4                        | 10-16                    | 20                       | MHz                      |
-| External clock high / low level time                            | t CLK                    |                                                 | 16                       |                          |                          | ns                       |
-| External clock first pulse to trigger switching to external CLK | t CLKH / t CLKL          |                                                 | 16                       |                          |                          | ns                       |
-| External clock transition time                                  | t TRCLK                  | V INLO to V INHI or back                        |                          |                          | 20                       | ns                       |
-| External clock timeout detection in cycles of internal f CLKOSC | x timeout                | External clock stuck at low or high             | 32                       |                          | 48                       | cycles f CLKOSC          |
+| Clock Oscillator and CLK Input | Timing Characteristics | Timing Characteristics | Timing Characteristics | Timing Characteristics | Timing Characteristics | Timing Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Clock oscillator frequency | f CLKOSC | t J =-50°C | 10.0 | 13.5 |  | MHz |
+| Clock oscillator frequency | f CLKOSC | t J =50°C | 10.8 | 14.3 | 17.5 | MHz |
+| Clock oscillator frequency | f CLKOSC | t J =150°C |  | 14.5 | 18.0 | MHz |
+| External clock frequency (operating) | f CLK | Typ. at 40%/60% dutycycle, Max at 50% dutycycle | 4 | 10-16 | 20 | MHz |
+| External clock high / low level time | t CLK |  | 16 |  |  | ns |
+| External clock first pulse to trigger switching to external CLK | t CLKH / t CLKL |  | 16 |  |  | ns |
+| External clock transition time | t TRCLK | V INLO to V INHI or back |  |  | 20 | ns |
+| External clock timeout detection in cycles of internal f CLKOSC | x timeout | External clock stuck at low or high | 32 |  | 48 | cycles f CLKOSC |
 
-| Detector Levels                                                             | DC Characteristics   | DC Characteristics                | DC Characteristics   | DC Characteristics   | DC Characteristics   | DC Characteristics   |
-|-----------------------------------------------------------------------------|----------------------|-----------------------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                                                                   | Symbol               | Conditions                        | Min                  | Typ                  | Max                  | Unit                 |
-| V VS undervoltage threshold high                                            | V UV                 | EN_PFD=0                          | 6.5                  | 7                    | 7.5                  | V                    |
-| V VS undervoltage threshold low                                             | V UV                 | EN_PFD=1                          | 3.25                 | 3.8                  | 4.25                 | V                    |
-| V VCC_IO undervoltage threshold for RESET                                   | V UV_VIO             | V VCC_IO rising (delay typ. 10µs) | 2.1                  | 2.55                 | 3.0                  | V                    |
-| V VCC_IO undervoltage detector hysteresis                                   | V UV_VIOHYS T        |                                   |                      | 0.3                  |                      | V                    |
-| Short to GND detector threshold (high setting) (V VS - V BMx )              | V BMS2G              |                                   | 1.2                  | 1.7                  | 2.3                  | V                    |
-| Short to GND detector threshold (sensitive setting) (V VS - V BMx )         | V BMS2G              |                                   | 0.7                  | 1.0                  | 1.3                  | V                    |
-| Short to VS detector threshold (V BMx )                                     | V BMS2VS             |                                   | 1.3                  | 1.5                  | 1.8                  | V                    |
-| Short to GND detector delay (low-side gate off detected to short detection) | t S2G                | TS2G=00                           | 2.0                  | 3.2                  | 4.5                  | µs                   |
-| Short to GND detector delay (low-side gate off detected to short detection) | t S2G                | TS2G=10                           |                      | 1.6                  |                      | µs                   |
-| Short to GND detector delay (low-side gate off detected to short detection) | t S2G                | TS2G=01                           |                      | 1.2                  |                      | µs                   |
-| Short to GND detector delay (low-side gate off detected to short detection) | t S2G                | TS2G=11                           |                      | 0.8                  |                      | µs                   |
-| Overtemperature warning                                                     | t OTPW               |                                   | 85                   | 100                  | 115                  | °C                   |
-| Overtemperature release                                                     | t OTR                | Temperature falling               |                      | 120                  |                      | °C                   |
-| Overtemperature shutdown lo                                                 | t OTL                | Temperature rising                |                      | 136                  |                      | °C                   |
-| Overtemperature shutdown hi                                                 | t OTH                | Temperature rising                | 135                  | 150                  | 170                  | °C                   |
+| Detector Levels | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| V VS undervoltage threshold high | V UV | EN_PFD=0 | 6.5 | 7 | 7.5 | V |
+| V VS undervoltage threshold low | V UV | EN_PFD=1 | 3.25 | 3.8 | 4.25 | V |
+| V VCC_IO undervoltage threshold for RESET | V UV_VIO | V VCC_IO rising (delay typ. 10µs) | 2.1 | 2.55 | 3.0 | V |
+| V VCC_IO undervoltage detector hysteresis | V UV_VIOHYS T |  |  | 0.3 |  | V |
+| Short to GND detector threshold (high setting) (V VS - V BMx ) | V BMS2G |  | 1.2 | 1.7 | 2.3 | V |
+| Short to GND detector threshold (sensitive setting) (V VS - V BMx ) | V BMS2G |  | 0.7 | 1.0 | 1.3 | V |
+| Short to VS detector threshold (V BMx ) | V BMS2VS |  | 1.3 | 1.5 | 1.8 | V |
+| Short to GND detector delay (low-side gate off detected to short detection) | t S2G | TS2G=00 | 2.0 | 3.2 | 4.5 | µs |
+| Short to GND detector delay (low-side gate off detected to short detection) | t S2G | TS2G=10 |  | 1.6 |  | µs |
+| Short to GND detector delay (low-side gate off detected to short detection) | t S2G | TS2G=01 |  | 1.2 |  | µs |
+| Short to GND detector delay (low-side gate off detected to short detection) | t S2G | TS2G=11 |  | 0.8 |  | µs |
+| Overtemperature warning | t OTPW |  | 85 | 100 | 115 | °C |
+| Overtemperature release | t OTR | Temperature falling |  | 120 |  | °C |
+| Overtemperature shutdown lo | t OTL | Temperature rising |  | 136 |  | °C |
+| Overtemperature shutdown hi | t OTH | Temperature rising | 135 | 150 | 170 | °C |
 
-| Sense Resistor Voltage Levels                         | DC Characteristics   | DC Characteristics       | DC Characteristics   | DC Characteristics   | DC Characteristics   | DC Characteristics   |
-|-------------------------------------------------------|----------------------|--------------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                                             | Symbol               | Conditions               | Min                  | Typ                  | Max                  | Unit                 |
-| Sense input peak threshold voltage (low sensitivity)  | V SRTRIPL            | VSENSE=0 Cx=248; Hyst.=0 | 310                  | 323                  | 340                  | mV                   |
-| Sense input peak threshold voltage (high sensitivity) | V SRTRIPH            | VSENSE=1 Cx=248; Hyst.=0 | 155                  | 173                  | 190                  | mV                   |
+| Sense Resistor Voltage Levels | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Sense input peak threshold voltage (low sensitivity) | V SRTRIPL | VSENSE=0 Cx=248; Hyst.=0 | 310 | 323 | 340 | mV |
+| Sense input peak threshold voltage (high sensitivity) | V SRTRIPH | VSENSE=1 Cx=248; Hyst.=0 | 155 | 173 | 190 | mV |
 
-| Digital Logic Levels        | DC Characteristics   | DC Characteristics   | DC Characteristics   | DC Characteristics   | DC Characteristics   | DC Characteristics   |
-|-----------------------------|----------------------|----------------------|----------------------|----------------------|----------------------|----------------------|
-| Parameter                   | Symbol               | Conditions           | Min                  | Typ                  | Max                  | Unit                 |
-| Input voltage low level a)  | V INLO               |                      | -0.3                 |                      | 0.3 V VIO            | V                    |
-| Input voltage high level a) | V INHI               |                      | 0.7 V VIO            |                      | V VIO +0.3           | V                    |
-| Output voltage low level    | V OUTLO              | I OUTLO = 2mA        |                      |                      | 0.2                  | V                    |
-| Output voltage high level   | V OUTHI              | I OUTHI = -2mA       | V VIO -0.2           |                      |                      | V                    |
-| Input leakage current       | I ILEAK              |                      | -10                  |                      | 10                   | µA                   |
-| Digital pin capacitance     | C                    |                      |                      | 3.5                  |                      | pF                   |
+| Digital Logic Levels | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics | DC Characteristics |
+| - | - | - | - | - | - | - |
+| Parameter | Symbol | Conditions | Min | Typ | Max | Unit |
+| Input voltage low level a) | V INLO |  | -0.3 |  | 0.3 V VIO | V |
+| Input voltage high level a) | V INHI |  | 0.7 V VIO |  | V VIO +0.3 | V |
+| Output voltage low level | V OUTLO | I OUTLO = 2mA |  |  | 0.2 | V |
+| Output voltage high level | V OUTHI | I OUTHI = -2mA | V VIO -0.2 |  |  | V |
+| Input leakage current | I ILEAK |  | -10 |  | 10 | µA |
+| Digital pin capacitance | C |  |  | 3.5 |  | pF |
 
 ## Notes:
 
@@ -1605,16 +1605,16 @@ DC characteristics contain the spread of values guaranteed within the specified 
 
 ## 19.3 Thermal Characteristics
 
-| Parameter                                                                                                                                       | Symbol    | Conditions                           |   Typ | Unit   |
-|-------------------------------------------------------------------------------------------------------------------------------------------------|-----------|--------------------------------------|-------|--------|
-| Thermal resistance bridge transistor junction to ambient, soldered to 4-layer 20cm² PCB (or 20cm² size per driver IC for multiple driver board) | R THA14   | one bridge chopping, fixed polarity  | 80    | K/W    |
-| Thermal resistance bridge transistor junction to ambient, soldered to 4-layer 20cm² PCB (or 20cm² size per driver IC for multiple driver board) | R THA24   | two bridges chopping, fixed polarity | 50    | K/W    |
-| Thermal resistance bridge transistor junction to ambient, soldered to 4-layer 20cm² PCB (or 20cm² size per driver IC for multiple driver board) | R THA44   | Motor running                        | 37    | K/W    |
-| Thermal resistance bridge transistor junction to ambient, soldered to 4-layer 50cm² PCB                                                         | R THA44a  | Motor running                        | 28    | K/W    |
-| Power dissipation in bridge MOSFETs (MOSFETs at 125°C) 24V, 30kHz chopper, fast slope                                                           | P BRIDGES | 2A RMS per coil                      |  2.6  | W      |
-| Power dissipation in bridge MOSFETs (MOSFETs at 125°C) 24V, 30kHz chopper, fast slope                                                           | P BRIDGES | 2.2A RMS per coil                    |  3.2  | W      |
-| Power dissipation in bridge MOSFETs (MOSFETs at 125°C) 24V, 30kHz chopper, fast slope                                                           | P BRIDGES | 2.8A RMS per coil                    |  5    | W      |
-| Additional for core                                                                                                                             | P CORE    | 24V supply, 16MHz f CLK              |  0.28 | W      |
+| Parameter | Symbol | Conditions | Typ | Unit |
+| - | - | - | - | - |
+| Thermal resistance bridge transistor junction to ambient, soldered to 4-layer 20cm² PCB (or 20cm² size per driver IC for multiple driver board) | R THA14 | one bridge chopping, fixed polarity | 80 | K/W |
+| Thermal resistance bridge transistor junction to ambient, soldered to 4-layer 20cm² PCB (or 20cm² size per driver IC for multiple driver board) | R THA24 | two bridges chopping, fixed polarity | 50 | K/W |
+| Thermal resistance bridge transistor junction to ambient, soldered to 4-layer 20cm² PCB (or 20cm² size per driver IC for multiple driver board) | R THA44 | Motor running | 37 | K/W |
+| Thermal resistance bridge transistor junction to ambient, soldered to 4-layer 50cm² PCB | R THA44a | Motor running | 28 | K/W |
+| Power dissipation in bridge MOSFETs (MOSFETs at 125°C) 24V, 30kHz chopper, fast slope | P BRIDGES | 2A RMS per coil | 2.6 | W |
+| Power dissipation in bridge MOSFETs (MOSFETs at 125°C) 24V, 30kHz chopper, fast slope | P BRIDGES | 2.2A RMS per coil | 3.2 | W |
+| Power dissipation in bridge MOSFETs (MOSFETs at 125°C) 24V, 30kHz chopper, fast slope | P BRIDGES | 2.8A RMS per coil | 5 | W |
+| Additional for core | P CORE | 24V supply, 16MHz f CLK | 0.28 | W |
 
 When operating the device near its current limits, ensure a good thermal design of the PCB layout to avoid overheating of the power integrated MOSFETs. Due to its multichip construction with individual heat transfer for each MOSFET of the power stage to the PCB using two pins, thermal characteristics depend on the layout symmetry. The actual thermal resistance also depends on the duty cycle and the die temperature. Use the thermal characteristics and the sample layout as a guideline for your own board layout. In case, the driver is to be operated at high current levels, special care should be taken to spread the heat generated by the driver power bridges efficiently within the PCB.
 
@@ -1638,24 +1638,24 @@ Attention: Drawings not to scale.
 
 Figure 20.1 Dimensional drawings (PQFP44)
 
-| Parameter                | Ref   | Min   | Nom   | Max   |
-|--------------------------|-------|-------|-------|-------|
-| Size over pins (X and Y) | A     |       | 12    |       |
-| Body size (X and Y)      | C     |       | 10    |       |
-| Pin length               | D     |       | 1     |       |
-| Total thickness          | E     |       |       | 1.6   |
-| Lead frame thickness     | F     | 0.09  |       | 0.2   |
-| Stand off                | G     | 0.05  | 0.10  | 0.15  |
-| Pin width                | H     | 0.30  |       | 0.45  |
-| Flat lead length         | I     | 0.45  |       | 0.75  |
-| Pitch                    | K     |       | 0.8   |       |
-| Coplanarity              | ccc   |       |       | 0.08  |
+| Parameter | Ref | Min | Nom | Max |
+| - | - | - | - | - |
+| Size over pins (X and Y) | A |  | 12 |  |
+| Body size (X and Y) | C |  | 10 |  |
+| Pin length | D |  | 1 |  |
+| Total thickness | E |  |  | 1.6 |
+| Lead frame thickness | F | 0.09 |  | 0.2 |
+| Stand off | G | 0.05 | 0.10 | 0.15 |
+| Pin width | H | 0.30 |  | 0.45 |
+| Flat lead length | I | 0.45 |  | 0.75 |
+| Pitch | K |  | 0.8 |  |
+| Coplanarity | ccc |  |  | 0.08 |
 
 ## 20.2 Package Code
 
-| Device   | Package       | Temperature range   | Code/marking       |
-|----------|---------------|---------------------|--------------------|
-| TMC2660C | PQFP44 (RoHS) | -40° to +125°C      | TMC2660C-PA / YYWW |
+| Device | Package | Temperature range | Code/marking |
+| - | - | - | - |
+| TMC2660C | PQFP44 (RoHS) | -40° to +125°C | TMC2660C-PA / YYWW |
 
 WW=Week, YY=Year
 
@@ -1685,40 +1685,40 @@ Please help and design efficient and durable products made for a sustainable wor
 
 ## 24 Table of Figures
 
-| Figure 1.1 Block diagram: applications...........................................................................................................................4               |       |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|
-| Figure 2.1 TMC2660 pin assignment (top view)...........................................................................................................6                         |       |
-| Figure 3.1 TMC2660 block diagram..................................................................................................................................8              |       |
-| Figure 2 Standalone configuration..................................................................................................................................9             |       |
-| Figure 5.1 StallGuard2 load measurement SG as a function of load..................................................................10                                             |       |
-| Figure 5.2 Linear interpolation for optimizing SGT with changes in velocity..................................................11                                                  |       |
-| Figure 6.1 Energy efficiency example with CoolStep ...............................................................................................13                             |       |
-| Figure 6.2 CoolStep adapts motor current to the load. ..........................................................................................14                               |       |
-| Figure 7.1 SPI Timing ........................................................................................................................................................16 |       |
-| Figure 7.2 Interfaces to a TMC429 motion controller chip and a TMC2660 motor driver.............................17                                                               |       |
-| Figure 8.1 STEP and DIR timing. ....................................................................................................................................28           |       |
-| Figure 8.2 Internal microstep table showing the first quarter of the sine wave. ..........................................29                                                     |       |
-| Figure 8.3 MicroPlyer microstep interpolation with rising STEP frequency. .....................................................30                                                |       |
-| Figure 9.1 Sense resistor grounding and protection components......................................................................33                                            |       |
-| Figure 10.1 Chopper phases. ...........................................................................................................................................34        |       |
-| Figure 10.2 No ledges in current wave with sufficient hysteresis (magenta: current A, yellow &                                                                                   | blue: |
-| sense resistor voltages A and B) ...................................................................................................................................36           |       |
-| Figure 10.3 SpreadCycle chopper mode showing the coil current during a chopper cycle.........................37                                                                  |       |
-| Figure 10.4 Constant off-time chopper with offset showing the coil current during two cycles..............38                                                                     |       |
-| Figure 10.5 Zero crossing with correction using sine wave offset......................................................................38                                         |       |
-| Figure 12.1 Short detection timing................................................................................................................................41             |       |
-| Figure 12.2 Undervoltage reset timing.........................................................................................................................44                 |       |
-| Figure 14.1 Start-up requirements of CLK input ........................................................................................................46                        |       |
-| Figure 3.10 Simple ESD enhancement and more elaborate motor output protection ..................................48                                                               |       |
-| Figure 16.1 Layout example for TMC2660....................................................................................................................50                     |       |
-| Figure 18.1 TMC2660 operating at 2.3A RMS (3.2A peak) on a 50cm² sized board .........................................55                                                         |       |
-| Figure 19.1 Dimensional drawings (PQFP44)..............................................................................................................56                        |       |
+| Figure 1.1 Block diagram: applications...........................................................................................................................4 |  |
+| - | - |
+| Figure 2.1 TMC2660 pin assignment (top view)...........................................................................................................6 |  |
+| Figure 3.1 TMC2660 block diagram..................................................................................................................................8 |  |
+| Figure 2 Standalone configuration..................................................................................................................................9 |  |
+| Figure 5.1 StallGuard2 load measurement SG as a function of load..................................................................10 |  |
+| Figure 5.2 Linear interpolation for optimizing SGT with changes in velocity..................................................11 |  |
+| Figure 6.1 Energy efficiency example with CoolStep ...............................................................................................13 |  |
+| Figure 6.2 CoolStep adapts motor current to the load. ..........................................................................................14 |  |
+| Figure 7.1 SPI Timing ........................................................................................................................................................16 |  |
+| Figure 7.2 Interfaces to a TMC429 motion controller chip and a TMC2660 motor driver.............................17 |  |
+| Figure 8.1 STEP and DIR timing. ....................................................................................................................................28 |  |
+| Figure 8.2 Internal microstep table showing the first quarter of the sine wave. ..........................................29 |  |
+| Figure 8.3 MicroPlyer microstep interpolation with rising STEP frequency. .....................................................30 |  |
+| Figure 9.1 Sense resistor grounding and protection components......................................................................33 |  |
+| Figure 10.1 Chopper phases. ...........................................................................................................................................34 |  |
+| Figure 10.2 No ledges in current wave with sufficient hysteresis (magenta: current A, yellow & | blue: |
+| sense resistor voltages A and B) ...................................................................................................................................36 |  |
+| Figure 10.3 SpreadCycle chopper mode showing the coil current during a chopper cycle.........................37 |  |
+| Figure 10.4 Constant off-time chopper with offset showing the coil current during two cycles..............38 |  |
+| Figure 10.5 Zero crossing with correction using sine wave offset......................................................................38 |  |
+| Figure 12.1 Short detection timing................................................................................................................................41 |  |
+| Figure 12.2 Undervoltage reset timing.........................................................................................................................44 |  |
+| Figure 14.1 Start-up requirements of CLK input ........................................................................................................46 |  |
+| Figure 3.10 Simple ESD enhancement and more elaborate motor output protection ..................................48 |  |
+| Figure 16.1 Layout example for TMC2660....................................................................................................................50 |  |
+| Figure 18.1 TMC2660 operating at 2.3A RMS (3.2A peak) on a 50cm² sized board .........................................55 |  |
+| Figure 19.1 Dimensional drawings (PQFP44)..............................................................................................................56 |  |
 
 ## 25 Revision History
 
-|   Version | Date        | Author BD - Bernhard Dwersteg   | Description                                                                                              |
-|-----------|-------------|---------------------------------|----------------------------------------------------------------------------------------------------------|
-|      1    | 2020-JUL-06 | BD                              | New version for -C types. Non-C-type information only for reference                                      |
-|      1.01 | 2020-AUG-11 | BD                              | Corrected pinning table                                                                                  |
-|      1.02 | 2021-JUN-17 | BD                              | Added EME example, minor fixes                                                                           |
-|      1.03 | 2022-FEB-15 | BD                              | Updated logo; corrected open load detection conditions; corrected upper limit for I VS0 from 5 to 5.7mA. |
+| Version | Date | Author BD - Bernhard Dwersteg | Description |
+| - | - | - | - |
+| 1 | 2020-JUL-06 | BD | New version for -C types. Non-C-type information only for reference |
+| 1.01 | 2020-AUG-11 | BD | Corrected pinning table |
+| 1.02 | 2021-JUN-17 | BD | Added EME example, minor fixes |
+| 1.03 | 2022-FEB-15 | BD | Updated logo; corrected open load detection conditions; corrected upper limit for I VS0 from 5 to 5.7mA. |

@@ -9,20 +9,20 @@ The MAX1217/MAX1218/MAX1219 evaluation kits (EV kits) are fully assembled and te
 
 ## EV Kit Specific Component List
 
-| EV KIT PART NUMBER   | DESIGNATION   | DESCRIPTION                     |
-|----------------------|---------------|---------------------------------|
-| MAX1217EVKIT         | U1            | Maxim MAX1217ECQ (100-pin TQFP) |
-| MAX1218EVKIT         | U1            | Maxim MAX1218ECQ (100-pin TQFP) |
-| MAX1219EVKIT         | U1            | Maxim MAX1219ECQ (100-pin TQFP) |
+| EV KIT PART NUMBER | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX1217EVKIT | U1 | Maxim MAX1217ECQ (100-pin TQFP) |
+| MAX1218EVKIT | U1 | Maxim MAX1218ECQ (100-pin TQFP) |
+| MAX1219EVKIT | U1 | Maxim MAX1219ECQ (100-pin TQFP) |
 
-| DESIGNATION                             |   QTY | DESCRIPTION                                                         |
-|-----------------------------------------|-------|---------------------------------------------------------------------|
-| C1, C3, C5, C6, C12, C13, C18, C42, C43 |     9 | 0.1µF ±20%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104M    |
-| C2, C4, C115-C123                       |    11 | 0.1µF ±20%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104M   |
-| C7, C19, C20, C33-C41, C112, C113, C114 |    15 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M    |
-| C14-C17                                 |     4 | 2.0pF ±0.25pF, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H2R0C |
-| C21-C32, C108-C111                      |    16 | 0.01µF ±5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J    |
-| C44-C70                                 |    27 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C5, C6, C12, C13, C18, C42, C43 | 9 | 0.1µF ±20%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104M |
+| C2, C4, C115-C123 | 11 | 0.1µF ±20%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104M |
+| C7, C19, C20, C33-C41, C112, C113, C114 | 15 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C14-C17 | 4 | 2.0pF ±0.25pF, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H2R0C |
+| C21-C32, C108-C111 | 16 | 0.01µF ±5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J |
+| C44-C70 | 27 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103K |
 
 ## Features
 
@@ -34,36 +34,36 @@ The MAX1217/MAX1218/MAX1219 evaluation kits (EV kits) are fully assembled and te
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| 0°C to +70°C | 100 TQFP-EP  | MAX1217EVKIT |
-| 0°C to +70°C | 100 TQFP-EP  | MAX1218EVKIT |
-| MAX1219EVKIT | 100 TQFP-EP  | 0°C to +70°C |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| 0°C to +70°C | 100 TQFP-EP | MAX1217EVKIT |
+| 0°C to +70°C | 100 TQFP-EP | MAX1218EVKIT |
+| MAX1219EVKIT | 100 TQFP-EP | 0°C to +70°C |
 
 ## Part Selection Table
 
-| PART       |   SPEED (Msps) |
-|------------|----------------|
-| MAX1219ECQ |            210 |
-| MAX1218ECQ |            170 |
-| MAX1217ECQ |            125 |
+| PART | SPEED (Msps) |
+| - | - |
+| MAX1219ECQ | 210 |
+| MAX1218ECQ | 170 |
+| MAX1217ECQ | 125 |
 
 ## Common Component List
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                        |
-|-------------------|-------|--------------------------------------------------------------------|
-| C71-C74           |     4 | 220µF ±20%, 6.3V tantalum capacitors (C-case) AVX TPSC227M006R0250 |
-| C76-C79           |     0 | Not installed (C-case)                                             |
-| C81-C84           |     4 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M   |
-| C86-C89, C91-C103 |    17 | 1.0µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M  |
-| C104-C107         |     4 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M  |
-| J1, J3, J7, J15   |     4 | SMA PC mount connectors                                            |
-| J5, J6, J14       |     3 | 2-pin headers                                                      |
-| J8, J10, J11, J13 |     4 | Dual-row, 50-pin headers                                           |
-| J9, J12           |     2 | Dual-row, 6-pin headers                                            |
-| J16, J18          |     2 | Triple-row, 75-pin headers                                         |
-| J17               |     1 | Triple-row, 9-pin header                                           |
-| JU1, JU2          |     2 | Jumpers, dual-row, 8-pin headers                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C71-C74 | 4 | 220µF ±20%, 6.3V tantalum capacitors (C-case) AVX TPSC227M006R0250 |
+| C76-C79 | 0 | Not installed (C-case) |
+| C81-C84 | 4 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C86-C89, C91-C103 | 17 | 1.0µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M |
+| C104-C107 | 4 | 4.7µF ±20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475M |
+| J1, J3, J7, J15 | 4 | SMA PC mount connectors |
+| J5, J6, J14 | 3 | 2-pin headers |
+| J8, J10, J11, J13 | 4 | Dual-row, 50-pin headers |
+| J9, J12 | 2 | Dual-row, 6-pin headers |
+| J16, J18 | 2 | Triple-row, 75-pin headers |
+| J17 | 1 | Triple-row, 9-pin header |
+| JU1, JU2 | 2 | Jumpers, dual-row, 8-pin headers |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -73,29 +73,29 @@ Maxim Integrated Products 1
 
 ## Common Component List (continued)
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                                   |
-|----------------|-------|-------------------------------------------------------------------------------|
-| R122-R147,R153 |    27 | 100 Ω ±1% resistors (0603)                                                    |
-| R149, R156     |     2 | 510 Ω ±5% resistors (0603)                                                    |
-| R154, R155     |     0 | Not installed (T93YB)                                                         |
-| T1-T4          |     4 | 1:1, 800MHz RF transformers Mini-Circuits ADT1-1WT                            |
-| TP1-TP6        |     6 | Test points (black)                                                           |
-| U1             |     1 | Note: See the EV Kit Specific Component List                                  |
-| U2             |     1 | Maxim MAX9388EUP (20-pin TSSOP)                                               |
-| U3-U9          |     7 | 3.3V, ECL, quad differential receivers (SO-20) On Semiconductor MC100LVEL17DW |
-| Y1             |     0 | Not installed (VF561E)                                                        |
-| -              |     8 | Shunts                                                                        |
-| -              |     1 | MAX1217/MAX1218/MAX1219 PC board                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R122-R147,R153 | 27 | 100 Ω ±1% resistors (0603) |
+| R149, R156 | 2 | 510 Ω ±5% resistors (0603) |
+| R154, R155 | 0 | Not installed (T93YB) |
+| T1-T4 | 4 | 1:1, 800MHz RF transformers Mini-Circuits ADT1-1WT |
+| TP1-TP6 | 6 | Test points (black) |
+| U1 | 1 | Note: See the EV Kit Specific Component List |
+| U2 | 1 | Maxim MAX9388EUP (20-pin TSSOP) |
+| U3-U9 | 7 | 3.3V, ECL, quad differential receivers (SO-20) On Semiconductor MC100LVEL17DW |
+| Y1 | 0 | Not installed (VF561E) |
+| - | 8 | Shunts |
+| - | 1 | MAX1217/MAX1218/MAX1219 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | FAX          | WEBSITE               |
-|---------------|--------------|--------------|-----------------------|
-| AVX           | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| IRC           | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Mini-Circuits | 718-934-4500 | 718-332-4661 | www.minicircuits.com  |
-| TDK           | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay        | 402-564-3131 | 402-563-6296 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Mini-Circuits | 718-934-4500 | 718-332-4661 | www.minicircuits.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | 402-564-3131 | 402-563-6296 | www.vishay.com |
 
 Note: Indicate that you are using the MAX1217/MAX1218/MAX1219 when contacting these component suppliers.
 
@@ -137,19 +137,19 @@ The MAX1217/MAX1218/MAX1219 EV kits are fully assembled and tested surface-mount
 - Analog bandpass filters (e.g., Allen Avionics, K&amp;L Microwave) for input signal and clock signal
 - Digital voltmeter
 
-| DESIGNATION                              |   QTY | DESCRIPTION                                                                         |
-|------------------------------------------|-------|-------------------------------------------------------------------------------------|
-| JU3-JU8                                  |     6 | Jumpers, 3-pin headers                                                              |
-| R1, R3, R23-R26, R121, R148,R151,R152    |    10 | 49.9 Ω ±1% resistors (0603)                                                         |
-| R2, R4, R5-R10, R13-R18, R112, R113,R150 |     0 | Not installed (0603)                                                                |
-| R19-R22                                  |     4 | 24.9 Ω ±0.1% resistors (0603) Vishay/Dale TNPW060324R9BEEA IRC PFC-W0603R-02-24R9-B |
-| R27-R107                                 |    81 | 49.9 Ω ±1% resistors (0402)                                                         |
-| R108-R111                                |     4 | 10 Ω ±0.1% resistors (0603) Vishay/Dale TNPW060310R0BEEA                            |
-| R114                                     |     1 | 4.02k Ω ±1% resistor (0603)                                                         |
-| R115                                     |     1 | 2k Ω ±1% resistor (0603)                                                            |
-| R116                                     |     1 | 5k Ω potentiometer, 19-turn, 3/8in                                                  |
-| R117, R118                               |     2 | 13.0k Ω ±1% resistors (0603)                                                        |
-| R119, R120                               |     2 | 100k Ω potentiometers, 19-turn, 3/8in                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU3-JU8 | 6 | Jumpers, 3-pin headers |
+| R1, R3, R23-R26, R121, R148,R151,R152 | 10 | 49.9 Ω ±1% resistors (0603) |
+| R2, R4, R5-R10, R13-R18, R112, R113,R150 | 0 | Not installed (0603) |
+| R19-R22 | 4 | 24.9 Ω ±0.1% resistors (0603) Vishay/Dale TNPW060324R9BEEA IRC PFC-W0603R-02-24R9-B |
+| R27-R107 | 81 | 49.9 Ω ±1% resistors (0402) |
+| R108-R111 | 4 | 10 Ω ±0.1% resistors (0603) Vishay/Dale TNPW060310R0BEEA |
+| R114 | 1 | 4.02k Ω ±1% resistor (0603) |
+| R115 | 1 | 2k Ω ±1% resistor (0603) |
+| R116 | 1 | 5k Ω potentiometer, 19-turn, 3/8in |
+| R117, R118 | 2 | 13.0k Ω ±1% resistors (0603) |
+| R119, R120 | 2 | 100k Ω potentiometers, 19-turn, 3/8in |
 
 ## MAX1217/MAX1218/MAX1219 Evaluation Kits
 
@@ -206,13 +206,13 @@ The MAX1217/MAX1218/MAX1219 EV kits feature a variety of clock input methods. A 
 
 Table 1. Clock Multiplexer Shunt Settings (JU6, JU7)
 
-| JUMPER   |              | DESCRIPTION                                                                      |
-|----------|--------------|----------------------------------------------------------------------------------|
-| JU6      | JU7          |                                                                                  |
-| 2-3*     | 2-3* Apply a | Variable-duty-cycle clock selected. signal to J7. Measure the duty cycle at J14. |
-| 1-2      | 1-2          | Differential clock signal selected. Apply a signal to J15.                       |
-| 2-3      | 1-2          | Clock disabled.                                                                  |
-| 1-2      | 2-3          | On-board crystal oscillator selected. Enable crystal using JU8.                  |
+| JUMPER |  | DESCRIPTION |
+| - | - | - |
+| JU6 | JU7 |  |
+| 2-3* | 2-3* Apply a | Variable-duty-cycle clock selected. signal to J7. Measure the duty cycle at J14. |
+| 1-2 | 1-2 | Differential clock signal selected. Apply a signal to J15. |
+| 2-3 | 1-2 | Clock disabled. |
+| 1-2 | 2-3 | On-board crystal oscillator selected. Enable crystal using JU8. |
 
 * Default configuration: JU6 (2-3), JU7 (2-3).
 
@@ -222,10 +222,10 @@ The MAX1217/MAX1218/MAX1219 feature internal divide-by-two clock circuitry. Jump
 
 Table 2. Divide-by-Two Shunt Settings (JU5)
 
-| SHUNT POSITION   | MAX1217/ MAX1218/MAX1219 CLKDIV PIN   | DESCRIPTION                   |
-|------------------|---------------------------------------|-------------------------------|
-| 1-2*             | AVCC                                  | Clock signal is divided by 1. |
-| 2-3              | GND                                   | Clock signal is divided by 2. |
+| SHUNT POSITION | MAX1217/ MAX1218/MAX1219 CLKDIV PIN | DESCRIPTION |
+| - | - | - |
+| 1-2* | AVCC | Clock signal is divided by 1. |
+| 2-3 | GND | Clock signal is divided by 2. |
 
 * Default configuration: JU5 (1-2).
 
@@ -237,10 +237,10 @@ Jumper JU8 controls the enable function of the oscillator.  See Table 3 for shun
 
 Table 3. Crystal Oscillator Shunt Settings (JU8)
 
-| SHUNT POSITION   | DESCRIPTION                  |
-|------------------|------------------------------|
-| 1-2              | Crystal oscillator enabled.  |
-| 2-3*             | Crystal oscillator disabled. |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Crystal oscillator enabled. |
+| 2-3* | Crystal oscillator disabled. |
 
 ## Variable-Duty-Cycle Clock-Shaping Circuit
 
@@ -266,12 +266,12 @@ the full-scale range. The MAX1217/MAX1218/MAX1219 feature two sets of pins to ca
 
 Table 4. Reference Shunt Settings (JU1, JU2)
 
-| SHUNT POSITION   | DESCRIPTION                                                              |
-|------------------|--------------------------------------------------------------------------|
-| 1-2              | Internal reference disabled. Apply a reference voltage at the REFIO pad. |
-| 3-4*             | Internal reference enabled.                                              |
-| 5-6              | REFADJ connected through potentiometer R119/R120 to REFIO.               |
-| 7-8              | REFADJ connected through potentiometer R119/R120 to GND.                 |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Internal reference disabled. Apply a reference voltage at the REFIO pad. |
+| 3-4* | Internal reference enabled. |
+| 5-6 | REFADJ connected through potentiometer R119/R120 to REFIO. |
+| 7-8 | REFADJ connected through potentiometer R119/R120 to GND. |
 
 * Default configuration: JU1 (3-4), JU2 (3-4).
 
@@ -285,10 +285,10 @@ The digital output coding can be set to either two's complement or straight offs
 
 Table 5. Output Format Shunt Settings (JU3, JU4)
 
-| SHUNT POSITION   | T /B PIN   | DESCRIPTION                                      |
-|------------------|------------|--------------------------------------------------|
-| 1-2              | AVCC       | Digital output in straight offset binary format. |
-| 2-3*             | GND        | Digital output in two's- complement format.      |
+| SHUNT POSITION | T /B PIN | DESCRIPTION |
+| - | - | - |
+| 1-2 | AVCC | Digital output in straight offset binary format. |
+| 2-3* | GND | Digital output in two's- complement format. |
 
 * Default configuration: JU3 (2-3), JU4 (2-3).
 
@@ -300,37 +300,37 @@ The digital outputs of the MAX1217/MAX1218/MAX1219 are connected to headers J8, 
 
 Table 6. Output Bit Locations (Differential Capture)
 
-|        | SIGNAL   | CHANNEL A UNBUFFERED = J8 BUFFERED = J11   | CHANNEL B UNBUFFERED = J10 BUFFERED = J13   |
-|--------|----------|--------------------------------------------|---------------------------------------------|
-|        | P        | 1                                          | 49                                          |
-|        | N        | 2                                          | 50                                          |
-|        | P        | 5                                          | 45                                          |
-|        | N        | 6                                          | 46                                          |
-|        | P        | 9                                          | 41                                          |
-|        | N        | 10                                         | 42                                          |
-|        | P        | 13                                         | 37                                          |
-|        | N        | 14                                         | 38                                          |
-|        | P        | 17                                         | 33                                          |
-|        | N        | 18                                         | 34                                          |
-|        | P        | 21                                         | 29                                          |
-|        | N        | 22                                         | 30                                          |
-|        | P        | 25                                         | 25                                          |
-|        | N        | 26                                         | 26                                          |
-|        | P        | 29                                         | 21                                          |
-|        | N        | 30                                         | 22                                          |
-|        | P        | 33                                         | 17                                          |
-|        | N        | 34                                         | 18                                          |
-|        | P        | 37                                         | 13                                          |
-|        | N        | 38                                         | 14                                          |
-|        | P        | 41                                         | 9                                           |
-|        | N        | 42                                         | 10                                          |
-|        | P        | 45                                         | 5                                           |
-|        | N        | 46                                         | 6                                           |
-|        | P        | 49                                         | 1                                           |
-|        | N        | 50                                         | 2                                           |
-| SIGNAL | SIGNAL   | UNBUFFERED                                 | BUFFERED                                    |
-|        | P        | J9-3                                       | J12-3                                       |
-|        | N        | J9-4                                       | J12-4                                       |
+|  | SIGNAL | CHANNEL A UNBUFFERED = J8 BUFFERED = J11 | CHANNEL B UNBUFFERED = J10 BUFFERED = J13 |
+| - | - | - | - |
+|  | P | 1 | 49 |
+|  | N | 2 | 50 |
+|  | P | 5 | 45 |
+|  | N | 6 | 46 |
+|  | P | 9 | 41 |
+|  | N | 10 | 42 |
+|  | P | 13 | 37 |
+|  | N | 14 | 38 |
+|  | P | 17 | 33 |
+|  | N | 18 | 34 |
+|  | P | 21 | 29 |
+|  | N | 22 | 30 |
+|  | P | 25 | 25 |
+|  | N | 26 | 26 |
+|  | P | 29 | 21 |
+|  | N | 30 | 22 |
+|  | P | 33 | 17 |
+|  | N | 34 | 18 |
+|  | P | 37 | 13 |
+|  | N | 38 | 14 |
+|  | P | 41 | 9 |
+|  | N | 42 | 10 |
+|  | P | 45 | 5 |
+|  | N | 46 | 6 |
+|  | P | 49 | 1 |
+|  | N | 50 | 2 |
+| SIGNAL | SIGNAL | UNBUFFERED | BUFFERED |
+|  | P | J9-3 | J12-3 |
+|  | N | J9-4 | J12-4 |
 
 P: True.
 
@@ -348,24 +348,24 @@ Output Bit Locations (Single-Ended Capture) The MAX1217/MAX1218/MAX1219 EV kits 
 
 Table 7. Output Bit Locations (Single-Ended Capture)
 
-| SIGNAL   | CHANNEL A       | CHANNEL B       |
-|----------|-----------------|-----------------|
-| SIGNAL   | J16             | J18             |
-| OR       | 1               | 73              |
-| D11      | 7               | 67              |
-| D10      | 13              | 61              |
-| D9       | 19              | 55              |
-| D8       | 25              | 49              |
-| D7       | 31              | 43              |
-| D6       | 37              | 37              |
-| D5       | 43              | 31              |
-| D4       | 49              | 25              |
-| D3       | 55              | 19              |
-| D2       | 61              | 13              |
-| D1       | 67              | 7               |
-| D0       | 73              | 1               |
-| SIGNAL   | CHANNEL A AND B | CHANNEL A AND B |
-| CLK      | J17-4           | J17-4           |
+| SIGNAL | CHANNEL A | CHANNEL B |
+| - | - | - |
+| SIGNAL | J16 | J18 |
+| OR | 1 | 73 |
+| D11 | 7 | 67 |
+| D10 | 13 | 61 |
+| D9 | 19 | 55 |
+| D8 | 25 | 49 |
+| D7 | 31 | 43 |
+| D6 | 37 | 37 |
+| D5 | 43 | 31 |
+| D4 | 49 | 25 |
+| D3 | 55 | 19 |
+| D2 | 61 | 13 |
+| D1 | 67 | 7 |
+| D0 | 73 | 1 |
+| SIGNAL | CHANNEL A AND B | CHANNEL A AND B |
+| CLK | J17-4 | J17-4 |
 
 6
 

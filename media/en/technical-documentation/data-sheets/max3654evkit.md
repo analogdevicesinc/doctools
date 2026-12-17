@@ -17,41 +17,41 @@ The  electrical  circuit  is  normally  configured  with  a  50 Ω input  for  u
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP RANGE     | IC-PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3654EVKIT | -40°C to +85°C | 16 QFN       |
+| PART | TEMP RANGE | IC-PACKAGE |
+| - | - | - |
+| MAX3654EVKIT | -40°C to +85°C | 16 QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Evaluation Component List
 
-| DESIGNATION                                       |   QTY | DESCRIPTION                               |
-|---------------------------------------------------|-------|-------------------------------------------|
-| C1, C2, C4, C5, C19-C22                           |     8 | 0.001 μ F ± 10% ceramic capacitors (0402) |
-| C3, C7, C8, C9, C12, C16, C17, C23, C24, C27, C29 |    11 | 0.1 μ F ± 5% ceramic capacitors (0603)    |
-| C6, C10, C11, C25, C26                            |     5 | 1 μ F 10V, ± 10% min ceramic capacitors   |
-| C13, C14, C28                                     |     3 | 33 μ F 10V, ± 20% min tantalum capacitors |
-| R6, R18                                           |     2 | 1.62k Ω ± 1% resistors (0402)             |
-| R2                                                |     1 | 10 Ω ± 1% resistor (0402)                 |
-| R3, R4, R5, R16, R17                              |     6 | 100k Ω ± 1% resistors (0402)              |
-| R1, R21                                           |     2 | 1k Ω ± 1% resistors (0402)                |
-| R7, R19                                           |     2 | 2.43k Ω ± 1% resistors (0402)             |
-| R9, R15                                           |     2 | 20k Ω ± 1% resistors (0402)               |
-| R12, R13                                          |     2 | 12.1 Ω ± 1% resistors (0402)              |
-| R8, R20                                           |     2 | 6.04k Ω ± 1% resistors (0402)             |
-| R22                                               |     1 | open (0402)                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4, C5, C19-C22 | 8 | 0.001 μ F ± 10% ceramic capacitors (0402) |
+| C3, C7, C8, C9, C12, C16, C17, C23, C24, C27, C29 | 11 | 0.1 μ F ± 5% ceramic capacitors (0603) |
+| C6, C10, C11, C25, C26 | 5 | 1 μ F 10V, ± 10% min ceramic capacitors |
+| C13, C14, C28 | 3 | 33 μ F 10V, ± 20% min tantalum capacitors |
+| R6, R18 | 2 | 1.62k Ω ± 1% resistors (0402) |
+| R2 | 1 | 10 Ω ± 1% resistor (0402) |
+| R3, R4, R5, R16, R17 | 6 | 100k Ω ± 1% resistors (0402) |
+| R1, R21 | 2 | 1k Ω ± 1% resistors (0402) |
+| R7, R19 | 2 | 2.43k Ω ± 1% resistors (0402) |
+| R9, R15 | 2 | 20k Ω ± 1% resistors (0402) |
+| R12, R13 | 2 | 12.1 Ω ± 1% resistors (0402) |
+| R8, R20 | 2 | 6.04k Ω ± 1% resistors (0402) |
+| R22 | 1 | open (0402) |
 
-| DESIGNATION       |   QTY | DESCRIPTION                                       |
-|-------------------|-------|---------------------------------------------------|
-| J2, J4            |     2 | BNC 75 Ω , Edge Mount Trompeter UCBJE20-1         |
-| J3                |     1 | SMA connector, tab contact, Johnson, 142-0701-851 |
-| TP1-TP13          |    13 | Test Points                                       |
-| JU1-JU3, JU5, JU6 |     5 | 2-pin headers, 0.1in centers                      |
-| L1, L5            |     2 | Bead, Murata BLM15HD182SN1 (0402)                 |
-| L2, L6            |     2 | 10 μ H inductor, TDK MLF1608E100K (0603)          |
-| U1, U3            |     2 | MAX3654ETE+                                       |
-| U2, U4            |     2 | MAX4240EUK                                        |
-| U5                |     0 | Photodiode not supplied                           |
-| U6                |     1 | Balun Pulse Engineering CX2039                    |
-| U7, U8            |     2 | Balun Pulse Engineering CX2038                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2, J4 | 2 | BNC 75 Ω , Edge Mount Trompeter UCBJE20-1 |
+| J3 | 1 | SMA connector, tab contact, Johnson, 142-0701-851 |
+| TP1-TP13 | 13 | Test Points |
+| JU1-JU3, JU5, JU6 | 5 | 2-pin headers, 0.1in centers |
+| L1, L5 | 2 | Bead, Murata BLM15HD182SN1 (0402) |
+| L2, L6 | 2 | 10 μ H inductor, TDK MLF1608E100K (0603) |
+| U1, U3 | 2 | MAX3654ETE+ |
+| U2, U4 | 2 | MAX4240EUK |
+| U5 | 0 | Photodiode not supplied |
+| U6 | 1 | Balun Pulse Engineering CX2039 |
+| U7, U8 | 2 | Balun Pulse Engineering CX2038 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,11 +63,11 @@ Features
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER          | PHONE        | WEBSITE          |
-|-------------------|--------------|------------------|
-| AVX               | 803-448-9411 | www.avxcorp.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX | 803-448-9411 | www.avxcorp.com |
 | Pulse Engineering | 858-674-8100 | www.pulseeng.com |
-| Murata            | 770-436-1300 | www.murata.com   |
+| Murata | 770-436-1300 | www.murata.com |
 
 Note: Please indicate that you are using the MAX3654 when contacting these component suppliers.
 
@@ -111,12 +111,12 @@ Photodiode lead parasitic impedances can significantly effect  performance  of  
 
 Figure 1. MAX3654 Optical EV Kit Schematic
 
-| COMPONENT   | COMPONENT   | NAME       | FUNCTION                                                                                                                                                                     |
-|-------------|-------------|------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ELECTRICAL  | OPTICAL     | NAME       | FUNCTION                                                                                                                                                                     |
-| JU5         | JU1         | MUTE       | MUTE. TTL high enables output. Low mutes output.                                                                                                                             |
-| NA          | JU2         | VAGC       | Gain Control. Set JU2 to R4 for manual gain control. Set JU2 to R3 to allow feedforward AGC operation. The electrical circuit board is always set for manual gain control.   |
-| JU6         | JU3         | Hysteresis | Hysteresis. Leave open for (minimum) ± 0.13dB hysteresis between gain switch points. Connect 20k Ω to ground for ± 0.3dB and short to GND for (maximum) ± 0.65dB hysteresis. |
+| COMPONENT | COMPONENT | NAME | FUNCTION |
+| - | - | - | - |
+| ELECTRICAL | OPTICAL | NAME | FUNCTION |
+| JU5 | JU1 | MUTE | MUTE. TTL high enables output. Low mutes output. |
+| NA | JU2 | VAGC | Gain Control. Set JU2 to R4 for manual gain control. Set JU2 to R3 to allow feedforward AGC operation. The electrical circuit board is always set for manual gain control. |
+| JU6 | JU3 | Hysteresis | Hysteresis. Leave open for (minimum) ± 0.13dB hysteresis between gain switch points. Connect 20k Ω to ground for ± 0.3dB and short to GND for (maximum) ± 0.65dB hysteresis. |
 
 <!-- image -->
 

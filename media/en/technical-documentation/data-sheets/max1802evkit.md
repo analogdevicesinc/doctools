@@ -9,29 +9,29 @@ The MAX1802 EV kit's outputs are adjustable and are suitable for applications ru
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| AVX                     | 803-946-0690 | 803-626-3123 |
-| Central Semiconductor   | 631-435-1110 | 631-435-1824 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 |
 | Fairchild Semiconductor | 408-721-2181 | 408-721-1635 |
-| Motorola                | 602-303-5454 | 602-994-6430 |
-| Sumida                  | 847-956-0666 | 847-956-0702 |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 |
-| TDK                     | 847-803-6100 | 847-803-6296 |
+| Motorola | 602-303-5454 | 602-994-6430 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
+| TDK | 847-803-6100 | 847-803-6296 |
 
 Note: Please indicate that you are using the MAX1802 when contacting these component suppliers.
 
-| DESIGNATION     |   Q T Y | DESCRIPTION                                                        |
-|-----------------|---------|--------------------------------------------------------------------|
-| C1              |       1 | 100pF ceramic capacitor (0603)                                     |
-| C2, C5, C6, C25 |       4 | 0.1 µ F ceramic capacitors (0603)                                  |
-| C3, C24         |       2 | 10 µ F, 16V cer ami c cap aci tors ( 1812) TD K C 4532X 7R1C 106M  |
-| C4, C7, C8, C9  |       4 | 1000pF ceramic capacitors (0603)                                   |
-| C10             |       1 | 4.7nF ceramic capacitor (0603)                                     |
-| C11             |       1 | 470pF ceramic capacitor (0603)                                     |
-| C12             |       1 | 4.7 µ F, 16V cer am i c cap aci tor ( 1206) TD K C 3216X 5R1C 475M |
-| C13, C17        |       2 | 1 µ F, 10V cer am i c cap aci tor s ( 0805) TD K C 2012X 5R1A105M  |
-| C14             |       1 | 10 µ F, 10V cer am i c cap aci tor ( 1206) TD K C 3216X 5R1A106M   |
+| DESIGNATION | Q T Y | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100pF ceramic capacitor (0603) |
+| C2, C5, C6, C25 | 4 | 0.1 µ F ceramic capacitors (0603) |
+| C3, C24 | 2 | 10 µ F, 16V cer ami c cap aci tors ( 1812) TD K C 4532X 7R1C 106M |
+| C4, C7, C8, C9 | 4 | 1000pF ceramic capacitors (0603) |
+| C10 | 1 | 4.7nF ceramic capacitor (0603) |
+| C11 | 1 | 470pF ceramic capacitor (0603) |
+| C12 | 1 | 4.7 µ F, 16V cer am i c cap aci tor ( 1206) TD K C 3216X 5R1C 475M |
+| C13, C17 | 2 | 1 µ F, 10V cer am i c cap aci tor s ( 0805) TD K C 2012X 5R1A105M |
+| C14 | 1 | 10 µ F, 10V cer am i c cap aci tor ( 1206) TD K C 3216X 5R1A106M |
 
 ## MAXIM
 
@@ -49,20 +49,20 @@ Note: Please indicate that you are using the MAX1802 when contacting these compo
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1802EVKIT | 0°C to +70°C  | 32 TQFP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1802EVKIT | 0°C to +70°C | 32 TQFP |
 
 ## Component List
 
-| DESIGNATION   |   Q T Y | DESCRIPTION                                                    |
-|---------------|---------|----------------------------------------------------------------|
-| C15           |       1 | 100 µ F, 10V tantalum capacitor (D case) AVX TPSD107M010R0100  |
-| C16           |       1 | 22 µ F, 16V cer am i c cap aci tor ( 1812) TDK C4532X5R1C226M  |
-| C18-C23       |       6 | 1 µ F, 25V cer am i c cap aci tor s ( 1206) TDK C3216X7R1E105M |
-| C26           |       1 | 10 µ F, 16V cer am i c cap aci tor ( 1210) TDK C3225X5R1C106M  |
-| D1, D4, D6    |       3 | P-N junction diodes (SOT323) Central Semiconductor CMSD-4448   |
-| D2, D3, D5    |       3 | Schottky diodes (SOT323) Central Semiconductor CMSSH-3         |
+| DESIGNATION | Q T Y | DESCRIPTION |
+| - | - | - |
+| C15 | 1 | 100 µ F, 10V tantalum capacitor (D case) AVX TPSD107M010R0100 |
+| C16 | 1 | 22 µ F, 16V cer am i c cap aci tor ( 1812) TDK C4532X5R1C226M |
+| C18-C23 | 6 | 1 µ F, 25V cer am i c cap aci tor s ( 1206) TDK C3216X7R1E105M |
+| C26 | 1 | 10 µ F, 16V cer am i c cap aci tor ( 1210) TDK C3225X5R1C106M |
+| D1, D4, D6 | 3 | P-N junction diodes (SOT323) Central Semiconductor CMSD-4448 |
+| D2, D3, D5 | 3 | Schottky diodes (SOT323) Central Semiconductor CMSSH-3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -82,42 +82,42 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION                  |   Q T Y | DESCRIPTION                                                                                        |
-|------------------------------|---------|----------------------------------------------------------------------------------------------------|
-| D7, D8                       |       2 | S chottky d i od es ( S OD 123) M otor ol a M BR0520L or Fai r chi l d S em i cond uctor M BR0520L |
-| D9                           |       1 | Schottky diode (S-FLAT) Toshiba CRS05 (not installed)                                              |
-| JU1-JU6                      |       6 | 3-pin headers                                                                                      |
-| JU7-JU12                     |       6 | 2-pin headers                                                                                      |
-| L1                           |       1 | 4.7 µ H inductor Sumida CR43-4R7                                                                   |
-| L2, L4                       |       2 | 10 µ H inductors Sumida CDRH6D28-100                                                               |
-| L3                           |       1 | 3.3 µ H inductor Sumida CR43-3R3                                                                   |
-| Q1, Q2, Q3, Q5               |       4 | N - channel M OS FE Ts ( S up er S OT- 3) Fai r chi l d S em i cond uctor FD N 337N                |
-| Q4                           |       1 | P - channel M O S FE T ( S O - 8) V i shay/S i l i coni x S I9803D Y                               |
-| Q6                           |       1 | N - channel M OS FE T ( S up er S OT- 3) Fai r chi l d S em i cond uctor FD N 359AN                |
-| R1                           |       1 | 40.2k Ω ± 1% resistor (0603)                                                                       |
-| R2                           |       1 | 866k Ω ± 1% resistor (0603)                                                                        |
-| R3, R19, R20, R22, R24, R28  |       6 | 100k Ω ± 1% resistors (0603)                                                                       |
-| R4, R13, R14, R15            |       4 | 10k Ω ± 5% resistors (0402)                                                                        |
-| R5, R6, R26, R27, R30, R31   |       6 | Open (0402), not installed                                                                         |
-| R7                           |       1 | Short (0603), not installed, shorted in the PC board layout                                        |
-| R8-R12                       |       5 | Open (0603), not installed                                                                         |
-| R16                          |       1 | 33k Ω ± 5% resistor (0603)                                                                         |
-| R17                          |       1 | 91k Ω ± 5% resistor (0603)                                                                         |
-| R18                          |       1 | 464k Ω ± 1% resistor (0603)                                                                        |
-| R21                          |       1 | 44.2k Ω ± 1% resistor (0603)                                                                       |
-| R23                          |       1 | 165k Ω ± 1% resistor (0603)                                                                        |
-| R25, R29                     |       2 | 301k Ω ± 1% resistors (0603)                                                                       |
-| R32, R33, R37, R38, R41, R42 |       6 | 3k Ω ± 5% resistors (1206)                                                                         |
-| R34, R35, R39, R40           |       4 | 200 Ω ± 5% resistors (1206)                                                                        |
-| R36                          |       1 | 750 Ω ± 5% resistor (1206)                                                                         |
+| DESIGNATION | Q T Y | DESCRIPTION |
+| - | - | - |
+| D7, D8 | 2 | S chottky d i od es ( S OD 123) M otor ol a M BR0520L or Fai r chi l d S em i cond uctor M BR0520L |
+| D9 | 1 | Schottky diode (S-FLAT) Toshiba CRS05 (not installed) |
+| JU1-JU6 | 6 | 3-pin headers |
+| JU7-JU12 | 6 | 2-pin headers |
+| L1 | 1 | 4.7 µ H inductor Sumida CR43-4R7 |
+| L2, L4 | 2 | 10 µ H inductors Sumida CDRH6D28-100 |
+| L3 | 1 | 3.3 µ H inductor Sumida CR43-3R3 |
+| Q1, Q2, Q3, Q5 | 4 | N - channel M OS FE Ts ( S up er S OT- 3) Fai r chi l d S em i cond uctor FD N 337N |
+| Q4 | 1 | P - channel M O S FE T ( S O - 8) V i shay/S i l i coni x S I9803D Y |
+| Q6 | 1 | N - channel M OS FE T ( S up er S OT- 3) Fai r chi l d S em i cond uctor FD N 359AN |
+| R1 | 1 | 40.2k Ω ± 1% resistor (0603) |
+| R2 | 1 | 866k Ω ± 1% resistor (0603) |
+| R3, R19, R20, R22, R24, R28 | 6 | 100k Ω ± 1% resistors (0603) |
+| R4, R13, R14, R15 | 4 | 10k Ω ± 5% resistors (0402) |
+| R5, R6, R26, R27, R30, R31 | 6 | Open (0402), not installed |
+| R7 | 1 | Short (0603), not installed, shorted in the PC board layout |
+| R8-R12 | 5 | Open (0603), not installed |
+| R16 | 1 | 33k Ω ± 5% resistor (0603) |
+| R17 | 1 | 91k Ω ± 5% resistor (0603) |
+| R18 | 1 | 464k Ω ± 1% resistor (0603) |
+| R21 | 1 | 44.2k Ω ± 1% resistor (0603) |
+| R23 | 1 | 165k Ω ± 1% resistor (0603) |
+| R25, R29 | 2 | 301k Ω ± 1% resistors (0603) |
+| R32, R33, R37, R38, R41, R42 | 6 | 3k Ω ± 5% resistors (1206) |
+| R34, R35, R39, R40 | 4 | 200 Ω ± 5% resistors (1206) |
+| R36 | 1 | 750 Ω ± 5% resistor (1206) |
 
-| DESIGNATION   |   Q T Y | DESCRIPTION                                                    |
-|---------------|---------|----------------------------------------------------------------|
-| T1            |       1 | Sumida transformer CLQ72-type package Sample number: 6333-T334 |
-| T2            |       1 | Sumida transformer CLQ72-type package Sample number: 6333-T333 |
-| U1            |       1 | MAX1802EHJ (32-pin TQFP)                                       |
-| U2            |       1 | MAX1801EKA (8-pin SOT23)                                       |
-| None          |      12 | Shunts                                                         |
+| DESIGNATION | Q T Y | DESCRIPTION |
+| - | - | - |
+| T1 | 1 | Sumida transformer CLQ72-type package Sample number: 6333-T334 |
+| T2 | 1 | Sumida transformer CLQ72-type package Sample number: 6333-T333 |
+| U1 | 1 | MAX1802EHJ (32-pin TQFP) |
+| U2 | 1 | MAX1801EKA (8-pin SOT23) |
+| None | 12 | Shunts |
 
 ## Recommended Equipment
 
@@ -154,18 +154,18 @@ To enable CORE, place jumper JU5 to the ON position.
 
 Table 1. Output Voltage and Current Capability
 
-| LABEL   | VOLTAGE/CURRENT   |
-|---------|-------------------|
-| MAIN    | +3.3V at 1A       |
-| CORE    | +1.8V at 400mA    |
-| OUT1A   | +13.5V at 10mA    |
-| OUT1B   | +5V at 50mA       |
-| OUT1C   | -9V at 10mA       |
-| OUT2A   | +13.5V at 10mA    |
-| OUT2B   | +5V at 50mA       |
-| OUT2C   | -19.0V at 10mA    |
-| OUT3    | +7V at 100mA      |
-| OUT4    | +12V at 100mA     |
+| LABEL | VOLTAGE/CURRENT |
+| - | - |
+| MAIN | +3.3V at 1A |
+| CORE | +1.8V at 400mA |
+| OUT1A | +13.5V at 10mA |
+| OUT1B | +5V at 50mA |
+| OUT1C | -9V at 10mA |
+| OUT2A | +13.5V at 10mA |
+| OUT2B | +5V at 50mA |
+| OUT2C | -19.0V at 10mA |
+| OUT3 | +7V at 100mA |
+| OUT4 | +12V at 100mA |
 
 ## OUT1\_ (Flyback Outputs)
 
@@ -253,11 +253,11 @@ Note that the voltages at OUT3 and OUT4 will drop slightly  below the battery vo
 
 ## Table 2. Flyback Converter Feedback Resistors
 
-| OUTPUT   | OUT1_   | OUT2_   |
-|----------|---------|---------|
-| OUT_A    | R30     | R26     |
-| OUT_B    | R29     | R25     |
-| OUT_C    | R31     | R27     |
+| OUTPUT | OUT1_ | OUT2_ |
+| - | - | - |
+| OUT_A | R30 | R26 |
+| OUT_B | R29 | R25 |
+| OUT_C | R31 | R27 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

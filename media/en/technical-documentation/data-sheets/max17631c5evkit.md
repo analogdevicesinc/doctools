@@ -84,11 +84,11 @@ For more details about setting the undervoltage lockout level, refer to the MAX1
 
 Table 1. Converter EN/UVLO Jumper (JU1) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                | MAX17631C OUTPUT                                                        |
-|------------------|------------------------------------------------------------|-------------------------------------------------------------------------|
-| 1-2              | Connected to VIN                                           | Enabled                                                                 |
-| Not installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level is set by the resistor-divider between VIN and SGND |
-| 2-3              | Connected to SGND                                          | Disabled                                                                |
+| SHUNT POSITION | EN/UVLO PIN | MAX17631C OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VIN | Enabled |
+| Not installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level is set by the resistor-divider between VIN and SGND |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
@@ -124,24 +124,24 @@ The MAX17631C5EVKIT# PCB has designated footprints for the placement of conducte
 
 ## Table 2. Mode Selection Jumper (JU2) Settings
 
-| SHUNT POSITION   | MODE/SYNC PIN     | MAX17631C OUTPUT      |
-|------------------|-------------------|-----------------------|
-| 1-2              | Connected to V CC | DCM mode of operation |
-| 2-3*             | Connected to SGND | PWM mode of operation |
-| Not installed    | OPEN              | PFM mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MAX17631C OUTPUT |
+| - | - | - |
+| 1-2 | Connected to V CC | DCM mode of operation |
+| 2-3* | Connected to SGND | PWM mode of operation |
+| Not installed | OPEN | PFM mode of operation |
 
 * Default position.
 
 ## Component Suppliers
 
-| SUPPLIER       | WEBSITE             |
-|----------------|---------------------|
-| Coilcraft      | www.coilcraft.com   |
-| MurataAmericas | www.murata.com      |
-| Panasonic      | www.panasonic.com   |
-| TDK Corp.      | www.tdk.com         |
-| Taiyo Yuden    | www.ty-top.com      |
-| SullinsCorp    | www.sullinscorp.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft | www.coilcraft.com |
+| MurataAmericas | www.murata.com |
+| Panasonic | www.panasonic.com |
+| TDK Corp. | www.tdk.com |
+| Taiyo Yuden | www.ty-top.com |
+| SullinsCorp | www.sullinscorp.com |
 
 Note:
 
@@ -149,9 +149,9 @@ Indicate that you are using the MAX17631C when contacting these component suppli
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
-| MAX17631C5EVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX17631C5EVKIT# | EVKIT |
 
 ## MAX17631C5EVKIT# EV Kit Performance Report
 
@@ -193,37 +193,37 @@ CONDITIONS: L2 = SHORT, C13 = C14 = OPEN
 
 ## MAX17631C5EVKIT# EV Kit Bill of Materials
 
-|   S.No | DESIGNATOR       | DESCRIPTION                                                                  |   QUANTITY | MANUFACTURER PART NUMBER    |
-|--------|------------------|------------------------------------------------------------------------------|------------|-----------------------------|
-|      1 | C1               | 2.2µF, 10%, 50V, X7R, Ceramic capacitor (1206)                               |          1 | TDK C3216X7R1H225K160AE     |
-|      2 | C2               | 2.2µF, 10%, 10V, X7R, Ceramic capacitor (0603)                               |          1 | MURATA GRM188R71A225KE15    |
-|      3 | C3               | 5600pF, 2%, 25V, COG, Ceramic capacitor (0402)                               |          1 | MURATA GRM1555C1H562GE01    |
-|      4 | C4               | 22µF, 20%, 25V, X7R, Ceramic capacitor (1210)                                |          1 | MURATA GRM32ER71E226ME15    |
-|      5 | C5, C10          | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402)                               |          2 | TAIYO YUDEN EMK105B7104KV   |
-|      6 | C11, C15         | 150pF, 10%, 100V, X7R, ceramic capacitor (0402)                              |          2 | TDK C1005C0G2A151J050BA     |
-|      7 | C9               | 0.1µF, 10%, 50V, X7R, Ceramic capacitor (0402)                               |          1 | TDK C1005X7R1H104K050BE     |
-|      8 | C6               | ALUMINUM-ELECTROLYTIC; 22UF; 50V; TOL = 20%; MODEL = FK SERIES               |          1 | PANASONIC EEE-TG1H220P      |
-|      9 | L1               | INDUCTOR, 15µH; 20%; 3.9A (5mm x 5mm)                                        |          1 | COILCRAFT XAL5050-153ME     |
-|     10 | R1               | RESISTOR, 3.32MΩ, 1% (0402)                                                  |          1 | VISHAY DALE CRCW04023M32FK  |
-|     11 | R2               | RESISTOR, 787kΩ, 1% (0402)                                                   |          1 | VISHAY DALE CRCW0402787KFK  |
-|     12 | R3               | RESISTOR, 243kΩ, 1% (0402)                                                   |          1 | PANASONIC ERJ-2RKF2433      |
-|     13 | R4               | RESISTOR, 53.6kΩ, 1% (0402)                                                  |          1 | VISHAY DALE CRCW040253K6FK  |
-|     14 | R6               | RESISTOR, 10KΩ, 1% (0402)                                                    |          1 | VISHAY DALE CRCW040210K0FK  |
-|     15 | R7               | RESISTOR, 0Ω (0402)                                                          |          2 | PANASONIC ERJ-2GE0R00       |
-|     16 | U1               | HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER (TQFN16-EP 3mm x 3mm) |          1 | MAX17631CATE+               |
-|     17 | JU1, JU2         | 3-pin header (36-pin header 0.1' centers)                                    |          2 | SULLINS PEC03SAAN           |
-|     18 | -                | Shunts                                                                       |          2 | SULLINS STC02SYAN           |
-|     19 | C13, C14         | OPTIONAL: 4.7µF, 10%, 50V, X7R, Ceramic capacitor (1210)                     |          2 | TAIYO YUDEN UMK325B7475KMHP |
-|     20 | L2               | OPTIONAL: INDUCTOR, 10μH, 2.2A (4mm x 4mm)                                   |          1 | COILCRAFT XAL4040-103ME     |
-|     21 | C7, C8, C12, C16 | OPEN: Capacitor (0402)                                                       |          0 | N/A                         |
-|     22 | R5, R8           | OPEN: Resistor ( 0402)                                                       |          0 | N/A                         |
-|     23 | FB1              | OPEN: Ferrite Bead (0805)                                                    |          0 | N/A                         |
+| S.No | DESIGNATOR | DESCRIPTION | QUANTITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C1 | 2.2µF, 10%, 50V, X7R, Ceramic capacitor (1206) | 1 | TDK C3216X7R1H225K160AE |
+| 2 | C2 | 2.2µF, 10%, 10V, X7R, Ceramic capacitor (0603) | 1 | MURATA GRM188R71A225KE15 |
+| 3 | C3 | 5600pF, 2%, 25V, COG, Ceramic capacitor (0402) | 1 | MURATA GRM1555C1H562GE01 |
+| 4 | C4 | 22µF, 20%, 25V, X7R, Ceramic capacitor (1210) | 1 | MURATA GRM32ER71E226ME15 |
+| 5 | C5, C10 | 0.1µF, 10%, 16V, X7R, Ceramic capacitor (0402) | 2 | TAIYO YUDEN EMK105B7104KV |
+| 6 | C11, C15 | 150pF, 10%, 100V, X7R, ceramic capacitor (0402) | 2 | TDK C1005C0G2A151J050BA |
+| 7 | C9 | 0.1µF, 10%, 50V, X7R, Ceramic capacitor (0402) | 1 | TDK C1005X7R1H104K050BE |
+| 8 | C6 | ALUMINUM-ELECTROLYTIC; 22UF; 50V; TOL = 20%; MODEL = FK SERIES | 1 | PANASONIC EEE-TG1H220P |
+| 9 | L1 | INDUCTOR, 15µH; 20%; 3.9A (5mm x 5mm) | 1 | COILCRAFT XAL5050-153ME |
+| 10 | R1 | RESISTOR, 3.32MΩ, 1% (0402) | 1 | VISHAY DALE CRCW04023M32FK |
+| 11 | R2 | RESISTOR, 787kΩ, 1% (0402) | 1 | VISHAY DALE CRCW0402787KFK |
+| 12 | R3 | RESISTOR, 243kΩ, 1% (0402) | 1 | PANASONIC ERJ-2RKF2433 |
+| 13 | R4 | RESISTOR, 53.6kΩ, 1% (0402) | 1 | VISHAY DALE CRCW040253K6FK |
+| 14 | R6 | RESISTOR, 10KΩ, 1% (0402) | 1 | VISHAY DALE CRCW040210K0FK |
+| 15 | R7 | RESISTOR, 0Ω (0402) | 2 | PANASONIC ERJ-2GE0R00 |
+| 16 | U1 | HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER (TQFN16-EP 3mm x 3mm) | 1 | MAX17631CATE+ |
+| 17 | JU1, JU2 | 3-pin header (36-pin header 0.1' centers) | 2 | SULLINS PEC03SAAN |
+| 18 | - | Shunts | 2 | SULLINS STC02SYAN |
+| 19 | C13, C14 | OPTIONAL: 4.7µF, 10%, 50V, X7R, Ceramic capacitor (1210) | 2 | TAIYO YUDEN UMK325B7475KMHP |
+| 20 | L2 | OPTIONAL: INDUCTOR, 10μH, 2.2A (4mm x 4mm) | 1 | COILCRAFT XAL4040-103ME |
+| 21 | C7, C8, C12, C16 | OPEN: Capacitor (0402) | 0 | N/A |
+| 22 | R5, R8 | OPEN: Resistor ( 0402) | 0 | N/A |
+| 23 | FB1 | OPEN: Ferrite Bead (0805) | 0 | N/A |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| JU1                    | OPEN                   |
-| JU2                    | 2 - 3 SHORT            |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1 | OPEN |
+| JU2 | 2 - 3 SHORT |
 
 ## MAX17631C5EVKIT# EV Kit Schematic
 
@@ -269,10 +269,10 @@ Evaluates: MAX17631
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/19            | Initial release | -               |
-|                .1 |                 | Corrected typo  | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/19 | Initial release | - |
+| .1 |  | Corrected typo | 1 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/w.maximintegrated.com/en/storefront/storefront.html.
 

@@ -5,27 +5,27 @@ The MAX1612 evaluation kit (EV kit) is a complete bridge-battery management circ
 
 The MAX1612 evaluation board can also be used to evaluate the MAX1613. Simply order a free sample of the MAX1613EEE and replace the MAX1612 with the MAX1613.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| BATT1         |     1 | 2.4V, 50mAh NiCd battery pack TNR Technical N50AAAF2SMT (2 x Sanyo N50AAA)      |
-| C1            |     1 | 0.33µF ceramic capacitor                                                        |
-| C2            |     1 | 4.7nF ceramic capacitor                                                         |
-| C3            |     1 | 68nF ceramic capacitor                                                          |
-| C4            |     1 | 1µF ceramic capacitor                                                           |
-| C5            |     1 | 100µF, 10V low-ESR tantalum cap AVX TPSD107M010R0100 or Sprague 593D107X0010D2W |
-| C6            |     1 | 22µF, 35V low-ESR tantalum cap AVX TPSE226M035R0300 or Sprague 593D226X0035E2W  |
-| C7            |     0 | Not installed                                                                   |
-| D1            |     1 | 30V, 500mA Schottky diode Motorola MBR0530                                      |
-| D2            |     1 | Not installed                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BATT1 | 1 | 2.4V, 50mAh NiCd battery pack TNR Technical N50AAAF2SMT (2 x Sanyo N50AAA) |
+| C1 | 1 | 0.33µF ceramic capacitor |
+| C2 | 1 | 4.7nF ceramic capacitor |
+| C3 | 1 | 68nF ceramic capacitor |
+| C4 | 1 | 1µF ceramic capacitor |
+| C5 | 1 | 100µF, 10V low-ESR tantalum cap AVX TPSD107M010R0100 or Sprague 593D107X0010D2W |
+| C6 | 1 | 22µF, 35V low-ESR tantalum cap AVX TPSE226M035R0300 or Sprague 593D226X0035E2W |
+| C7 | 0 | Not installed |
+| D1 | 1 | 30V, 500mA Schottky diode Motorola MBR0530 |
+| D2 | 1 | Not installed |
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | FAX          |
-|---------------|--------------|--------------|
-| Coilcraft     | 847-639-6400 | 847-639-1469 |
-| Coiltronics   | 561-241-7876 | 561-241-9339 |
-| Sprague       | 603-224-1961 | 603-224-1430 |
-| Sumida        | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Coiltronics | 561-241-7876 | 561-241-9339 |
+| Sprague | 603-224-1961 | 603-224-1430 |
+| Sumida | 847-956-0666 | 847-956-0702 |
 | TNR Technical | 714-253-9944 | 714-253-9949 |
 
 - ' Bridge-Battery Charger
@@ -36,28 +36,28 @@ The MAX1612 evaluation board can also be used to evaluate the MAX1613. Simply or
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1612EVKIT | 0°C to +70°C  | 16 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1612EVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| L1            |     1 | 22µH, 800mA power inductor Coilcraft DS1608C-223, Sumida CD43-220, or equivalent |
-| J1-J5         |     5 | 2-pin jumpers                                                                    |
-| R1            |     1 | Not installed                                                                    |
-| R2            |     1 | 2.2k Ω , 5% resistor                                                             |
-| R3            |     1 | 442k Ω , 1% resistor                                                             |
-| R4            |     1 | 20k Ω , 1% resistor                                                              |
-| R5            |     1 | 200k Ω , 1% resistor                                                             |
-| R6            |     1 | 160k Ω , 5% resistor                                                             |
-| R7, R8        |     2 | 470k Ω , 5% resistors                                                            |
-| SW1           |     1 | Momentary switch                                                                 |
-| U1            |     1 | MAX1612EEE                                                                       |
-| None          |     5 | Shunts                                                                           |
-| None          |     1 | MAX1612 printed circuit board                                                    |
-| None          |     1 | MAX1612/MAX1613 data sheet                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 22µH, 800mA power inductor Coilcraft DS1608C-223, Sumida CD43-220, or equivalent |
+| J1-J5 | 5 | 2-pin jumpers |
+| R1 | 1 | Not installed |
+| R2 | 1 | 2.2k Ω , 5% resistor |
+| R3 | 1 | 442k Ω , 1% resistor |
+| R4 | 1 | 20k Ω , 1% resistor |
+| R5 | 1 | 200k Ω , 1% resistor |
+| R6 | 1 | 160k Ω , 5% resistor |
+| R7, R8 | 2 | 470k Ω , 5% resistors |
+| SW1 | 1 | Momentary switch |
+| U1 | 1 | MAX1612EEE |
+| None | 5 | Shunts |
+| None | 1 | MAX1612 printed circuit board |
+| None | 1 | MAX1612/MAX1613 data sheet |
 
 ## Quick Start
 
@@ -86,18 +86,18 @@ Note: The board may be operated using an external 2.4V power supply instead of t
 
 ## Table 1.  Jumper Functions
 
-| JUMPER   | SHUNT POSITION   | PIN CONNECTION                     | MAX1612 OPERATION                                                                                                     |
-|----------|------------------|------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| -J1      | Shorted          | VCHARGE connected to VMAIN         | Normal connection                                                                                                     |
-| -J1      | Open             | VCHARGE disconnected               |                                                                                                                       |
-| -J2      | Shorted          | On-board battery connected         | Normal connection                                                                                                     |
-| -J2      | Open             | On-board battery disconnected      | An external battery or power supply may be connected to the BBATT pad.                                                |
-| J3       | Shorted          | CCMD pin connected to the FULL pin | Charges the battery whenever the FULL pin goes low.                                                                   |
-| J3       | Open             | CCMD pin open                      | Charge cycle controlled by an external signal connected to the CCMD pad.                                              |
-| J4       | Shorted          | BBON pin connected to the LBO pin  | Turns on the DC-DC converter whenever the LBO pin goes low.                                                           |
-| J4       | Open             | BBON pin open                      | DC-DC converter controlled by an external signal connect- ed to the BBON pad. See Figure 2 in the MAX1612 data sheet. |
-| J5       | Shorted          | DCMD pin connected to the LBO pin  | The internal timer counts down whenever the LBO pin is low.                                                           |
-| J5       | Open             | DCMD pin open                      | The countdown function is controlled by an external signal connected to the DCMD pad.                                 |
+| JUMPER | SHUNT POSITION | PIN CONNECTION | MAX1612 OPERATION |
+| - | - | - | - |
+| -J1 | Shorted | VCHARGE connected to VMAIN | Normal connection |
+| -J1 | Open | VCHARGE disconnected |  |
+| -J2 | Shorted | On-board battery connected | Normal connection |
+| -J2 | Open | On-board battery disconnected | An external battery or power supply may be connected to the BBATT pad. |
+| J3 | Shorted | CCMD pin connected to the FULL pin | Charges the battery whenever the FULL pin goes low. |
+| J3 | Open | CCMD pin open | Charge cycle controlled by an external signal connected to the CCMD pad. |
+| J4 | Shorted | BBON pin connected to the LBO pin | Turns on the DC-DC converter whenever the LBO pin goes low. |
+| J4 | Open | BBON pin open | DC-DC converter controlled by an external signal connect- ed to the BBON pad. See Figure 2 in the MAX1612 data sheet. |
+| J5 | Shorted | DCMD pin connected to the LBO pin | The internal timer counts down whenever the LBO pin is low. |
+| J5 | Open | DCMD pin open | The countdown function is controlled by an external signal connected to the DCMD pad. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

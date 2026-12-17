@@ -21,19 +21,19 @@ SPI is a trademark of Motorola, Inc.
 
 ## MAX5661 EV System
 
-| PART          |   QTY | DESCRIPTION            |
-|---------------|-------|------------------------|
-| MAX5661EVKIT+ |     1 | MAX5661 EV kit         |
-| CMAXQUSB+     |     1 | Serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX5661EVKIT+ | 1 | MAX5661 EV kit |
+| CMAXQUSB+ | 1 | Serial-interface board |
 
 ## MAX5661 EV Kit
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                       |
-|----------------------|-------|-------------------------------------------------------------------|
-| C1, C4, C6, C11, C13 |     5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1C104K  |
-| C2, C3               |     2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K  |
-| C5                   |     1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223K |
-| C7                   |     1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C6, C11, C13 | 5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1C104K |
+| C2, C3 | 2 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104K |
+| C5 | 1 | 0.022µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H223K |
+| C7 | 1 | 2.2µF ±10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K |
 
 ## Features
 
@@ -50,24 +50,24 @@ SPI is a trademark of Motorola, Inc.
 
 ## Ordering Information
 
-| PART             | TYPE      | INTERFACE                   |
-|------------------|-----------|-----------------------------|
-| MAX5661EVKIT+    | EV Kit    | User-supplied SPI interface |
-| MAX5661EVCMAXQU+ | EV System | CMAXQUSB+ board             |
+| PART | TYPE | INTERFACE |
+| - | - | - |
+| MAX5661EVKIT+ | EV Kit | User-supplied SPI interface |
+| MAX5661EVCMAXQU+ | EV System | CMAXQUSB+ board |
 
 Note: The MAX5661 EV kit software is included with the MAX5661 EV kit but is designed for use with the complete EV system. The EV system includes both the Maxim CMAXQUSB+ board and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the Maxim CMAXQUSB+ board.
 
 ## Component Lists
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                     |
-|--------------------|-------|-----------------------------------------------------------------|
-| C8                 |     1 | 3300pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H332K |
-| C9, C16            |     2 | 10µF ±20%, 50V X7R ceramic capacitors (2220) TDK C5750X7R1H106K |
-| C10, C15, C17, C18 |     4 | 10µF ±20%, 16V X7R ceramic capacitors (1206) TDK C3216X7R1C106K |
-| C12                |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105K   |
-| C14                |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C105K   |
-| D1                 |     1 | 30V Schottky diode (SOD323) Central Semi CMDSH2-4L              |
-| D2                 |     1 | 33V zener diode (SOD123) Central Semi CMHZ5257B                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 3300pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H332K |
+| C9, C16 | 2 | 10µF ±20%, 50V X7R ceramic capacitors (2220) TDK C5750X7R1H106K |
+| C10, C15, C17, C18 | 4 | 10µF ±20%, 16V X7R ceramic capacitors (1206) TDK C3216X7R1C106K |
+| C12 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) TDK C2012X7R1C105K |
+| C14 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C105K |
+| D1 | 1 | 30V Schottky diode (SOD323) Central Semi CMDSH2-4L |
+| D2 | 1 | 33V zener diode (SOD123) Central Semi CMHZ5257B |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -81,22 +81,22 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION                        |   QTY | DESCRIPTION                             |
-|------------------------------------|-------|-----------------------------------------|
-| J1                                 |     1 | 2 x 20 right-angle socket               |
-| J2                                 |     1 | 6-pin header                            |
-| JU1-JU4, JU6, JU7, JU8, JU10, JU11 |     9 | 2-pin headers                           |
-| JU5, JU12                          |     2 | 3-pin headers                           |
-| R1                                 |     1 | 499 _ ±1%, 1/2W resistor (through hole) |
-| R5, R8, R10                        |     3 | 47 _ ±5% resistors (0603)               |
-| R7, R9, R13, R14                   |     4 | 47k _ ±5% resistors (0402)              |
-| R11                                |     1 | 1.3k _ ±5% resistor (0402)              |
-| R12                                |     1 | 2k _ ±1%, 1/2W resistor (through hole)  |
-| R15                                |     1 | 2k _ ±5% resistor (0402)                |
-| U1                                 |     1 | Maxim MAX5661GCB+(64 LQFP)              |
-| U2                                 |     1 | Maxim MAX6241AESA (8 SO)                |
-| -                                  |     7 | Shunts                                  |
-| -                                  |     1 | PCB: MAX5661 Evaluation Kit+            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 2 x 20 right-angle socket |
+| J2 | 1 | 6-pin header |
+| JU1-JU4, JU6, JU7, JU8, JU10, JU11 | 9 | 2-pin headers |
+| JU5, JU12 | 2 | 3-pin headers |
+| R1 | 1 | 499 _ ±1%, 1/2W resistor (through hole) |
+| R5, R8, R10 | 3 | 47 _ ±5% resistors (0603) |
+| R7, R9, R13, R14 | 4 | 47k _ ±5% resistors (0402) |
+| R11 | 1 | 1.3k _ ±5% resistor (0402) |
+| R12 | 1 | 2k _ ±1%, 1/2W resistor (through hole) |
+| R15 | 1 | 2k _ ±5% resistor (0402) |
+| U1 | 1 | Maxim MAX5661GCB+(64 LQFP) |
+| U2 | 1 | Maxim MAX6241AESA (8 SO) |
+| - | 7 | Shunts |
+| - | 1 | PCB: MAX5661 Evaluation Kit+ |
 
 ## Quick Start
 
@@ -118,22 +118,22 @@ Note: In  the  following  sections, software-related items are identified by bol
 
 ## Component Suppliers
 
-| SUPPLIER                    | PHONE        | WEBSITE               |
-|-----------------------------|--------------|-----------------------|
-| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com   |
-| TDK Corp.                   | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5661 when contacting these component suppliers.
 
 ## MAX5661 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX5661.EXE             | Application program                        |
-| FTD2XX.INF              | USB device driver file                     |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX5661.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 - 2) Install  the  MAX5661 EV kit software on your computer by running the INSTALL.EXE program inside the temporary folder. The program files are copied and icons are created in the Windows Start menu.
 - 3) Preset the VCC power supply to +5V. Turn off the power supply.
@@ -155,30 +155,30 @@ Note: Indicate that you are using the MAX5661 when contacting these component su
 
 Table 1. MAX5661 EV Kit Jumper Functions
 
-| JUMPER   | LABELED    | POSITION    | FUNCTION                                                                                   |
-|----------|------------|-------------|--------------------------------------------------------------------------------------------|
-| JU1      | CLR        | Open*       | Normal operation                                                                           |
-| JU1      | CLR        | 1-2         | Loads DAC register from DAC clear register or zero                                         |
-| JU2      | LADC       | Open*       | Normal operation                                                                           |
-| JU2      | LADC       | 1-2         | Loads DAC register from DAC input register                                                 |
-| JU4, JU3 | CFG1, CFG0 | Open, Open* | Outputs controlled by serial interface                                                     |
-| JU4, JU3 | CFG1, CFG0 | Open, 1-2   | OUTV on, set to bipolar mode                                                               |
-| JU4, JU3 | CFG1, CFG0 | 1-2, Open   | OUTI on, set to 0 to 20mA range                                                            |
-| JU4, JU3 | CFG1, CFG0 | 1-2, 1-2    | Both outputs disabled                                                                      |
-| JU5      | 4TO20MA    | 1-2         | Selects OUTI range from 3.97mA to 20.45mA                                                  |
-| JU5      | 4TO20MA    | 2-3*        | Selects OUTI range from 0 to 20.45mA                                                       |
-| JU6      | ILD        | Open        | OUTI without loading resister                                                              |
-| JU6      | ILD        | 1-2*        | OUTI with 500 Ω loading resistor                                                           |
-| JU7      | VCLD       | Open        | OUTV without loading capacitor                                                             |
-| JU7      | VCLD       | 1-2*        | OUTV with 1µF loading capacitor                                                            |
-| JU8      | VRLD       | Open        | OUTV without loading resistor                                                              |
-| JU8      | VRLD       | 1-2*        | OUTV with 2k Ω loading resistor                                                            |
-| JU10     | SEN+       | Open        | Connects voltage-sense input SEN+ remotely                                                 |
-| JU10     | SEN+       | 1-2*        | Connects voltage-sense input SEN+ to the top terminal of the loading resistor on the board |
-| JU11     | SEN-       | Open        | Connects voltage-sense input SEN- remotely                                                 |
-| JU11     | SEN-       | 1-2*        | Connects voltage-sense input SEN- to GND on the board                                      |
-| JU12     | VICV       | 1-2*        | VDDC connects to VDDI                                                                      |
-| JU12     | VICV       | 2-3         | VDDC connects to VDDV                                                                      |
+| JUMPER | LABELED | POSITION | FUNCTION |
+| - | - | - | - |
+| JU1 | CLR | Open* | Normal operation |
+| JU1 | CLR | 1-2 | Loads DAC register from DAC clear register or zero |
+| JU2 | LADC | Open* | Normal operation |
+| JU2 | LADC | 1-2 | Loads DAC register from DAC input register |
+| JU4, JU3 | CFG1, CFG0 | Open, Open* | Outputs controlled by serial interface |
+| JU4, JU3 | CFG1, CFG0 | Open, 1-2 | OUTV on, set to bipolar mode |
+| JU4, JU3 | CFG1, CFG0 | 1-2, Open | OUTI on, set to 0 to 20mA range |
+| JU4, JU3 | CFG1, CFG0 | 1-2, 1-2 | Both outputs disabled |
+| JU5 | 4TO20MA | 1-2 | Selects OUTI range from 3.97mA to 20.45mA |
+| JU5 | 4TO20MA | 2-3* | Selects OUTI range from 0 to 20.45mA |
+| JU6 | ILD | Open | OUTI without loading resister |
+| JU6 | ILD | 1-2* | OUTI with 500 Ω loading resistor |
+| JU7 | VCLD | Open | OUTV without loading capacitor |
+| JU7 | VCLD | 1-2* | OUTV with 1µF loading capacitor |
+| JU8 | VRLD | Open | OUTV without loading resistor |
+| JU8 | VRLD | 1-2* | OUTV with 2k Ω loading resistor |
+| JU10 | SEN+ | Open | Connects voltage-sense input SEN+ remotely |
+| JU10 | SEN+ | 1-2* | Connects voltage-sense input SEN+ to the top terminal of the loading resistor on the board |
+| JU11 | SEN- | Open | Connects voltage-sense input SEN- remotely |
+| JU11 | SEN- | 1-2* | Connects voltage-sense input SEN- to GND on the board |
+| JU12 | VICV | 1-2* | VDDC connects to VDDI |
+| JU12 | VICV | 2-3 | VDDC connects to VDDV |
 
 - 10) Connect the positive terminal of the VDD power supply to both the VDDI and the VDDV pads on the EV kit and connect the negative terminal of the VDD power supply to the PGND pad on the EV kit.
 - 11) Connect the NEGATIVE terminal of the VSS power supply to the VSSV pad on the EV kit and connect the POSITIVE terminal of the VSS power supply to the PGND pad on the EV kit.
@@ -282,11 +282,11 @@ There is a 1µF load capacitor and a 2k Ω load resistor on the EV kit board fo
 
 Table 2. Operating Modes and Supply Voltage Limits
 
-| MODE                                     | VDDV (V)         | VSSV (V)         | VDDI (V)    | VDDC   |
-|------------------------------------------|------------------|------------------|-------------|--------|
-| Voltage from OUTV                        | +13.25 to +15.75 | -13.25 to -15.75 | VDDV        | VDDV   |
-| Current from OUTI                        | PGND             | PGND             | +12 to +40  | VDDI   |
-| Voltage from OUTV and Current from OUTI* | +13.25 to +15.75 | -13.25 to -15.75 | VDDV to +24 | VDDV   |
+| MODE | VDDV (V) | VSSV (V) | VDDI (V) | VDDC |
+| - | - | - | - | - |
+| Voltage from OUTV | +13.25 to +15.75 | -13.25 to -15.75 | VDDV | VDDV |
+| Current from OUTI | PGND | PGND | +12 to +40 | VDDI |
+| Voltage from OUTV and Current from OUTI* | +13.25 to +15.75 | -13.25 to -15.75 | VDDV to +24 | VDDV |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -74,22 +74,22 @@ Transistors Q1 and Q2 are included to ensure high data rates through the U5 swit
 
 ## Table 1. EV Kit Connections for RS-485 and RS-232 Modes
 
-|     | JUMPER SHUNT POSITION   | DESCRIPTION    | DESCRIPTION                 |
-|-----|-------------------------|----------------|-----------------------------|
-|     | JUMPER SHUNT POSITION   | MAX4948 SWITCH | EVALUATION MODE             |
-| JU1 | 1-2                     | Disabled       | MAX14850 alone              |
-| JU1 | 2-3*                    | Enabled        | RS-485 and RS-232 interface |
+|  | JUMPER SHUNT POSITION | DESCRIPTION | DESCRIPTION |
+| - | - | - | - |
+|  | JUMPER SHUNT POSITION | MAX4948 SWITCH | EVALUATION MODE |
+| JU1 | 1-2 | Disabled | MAX14850 alone |
+| JU1 | 2-3* | Enabled | RS-485 and RS-232 interface |
 
 ## Table 2. EV Kit A-Side Connections for RS-485 Interface Configuration
 
-| MAX14850 PIN   | TEST POINT CONNECTION   | CONNECTION TO THE RS-485 TRANSCEIVER   |
-|----------------|-------------------------|----------------------------------------|
-| OUTA1          | TP8                     | RO                                     |
-| OUTA2          | TP9                     | GND                                    |
-| INA1           | TP3                     | DI                                     |
-| INA2           | TP5                     | Unconnected                            |
-| I/OA1          | TP11                    | RE                                     |
-| I/OA2          | TP13                    | DE                                     |
+| MAX14850 PIN | TEST POINT CONNECTION | CONNECTION TO THE RS-485 TRANSCEIVER |
+| - | - | - |
+| OUTA1 | TP8 | RO |
+| OUTA2 | TP9 | GND |
+| INA1 | TP3 | DI |
+| INA2 | TP5 | Unconnected |
+| I/OA1 | TP11 | RE |
+| I/OA2 | TP13 | DE |
 
 │
 
@@ -131,14 +131,14 @@ Figure 2. Simplified Connection Diagram for Evaluating the MAX14850 in an Isolat
 
 ## Table 3. EV Kit A-Side Connections for RS-232 Interface Configuration
 
-| MAX14850 PIN   | TEST POINT CONNECTION   | CONNECTION TO THE RS-232 TRANSCEIVER   |
-|----------------|-------------------------|----------------------------------------|
-| OUTA1          | TP8                     | Unconnected                            |
-| OUTA2          | TP9                     | R1OUT                                  |
-| INA1           | TP3                     | Unconnected                            |
-| INA2           | TP5                     | T1IN                                   |
-| I/OA1          | TP11                    | R2OUT                                  |
-| I/OA2          | TP13                    | T2IN                                   |
+| MAX14850 PIN | TEST POINT CONNECTION | CONNECTION TO THE RS-232 TRANSCEIVER |
+| - | - | - |
+| OUTA1 | TP8 | Unconnected |
+| OUTA2 | TP9 | R1OUT |
+| INA1 | TP3 | Unconnected |
+| INA2 | TP5 | T1IN |
+| I/OA1 | TP11 | R2OUT |
+| I/OA2 | TP13 | T2IN |
 
 │
 
@@ -156,14 +156,14 @@ Figure 3. Simplified Connection Diagram for Evaluating the MAX14850 in an Isolat
 
 ## Table 4. EV Kit Connections for Isolated I 2 C Evaluation
 
-| MAX14850 PIN   | TEST POINT CONNECTION   | DESCRIPTION   |
-|----------------|-------------------------|---------------|
-| OUTA1          | TP8                     | Unconnected   |
-| OUTA2          | TP9                     | Unconnected   |
-| INA1           | TP3                     | Unconnected   |
-| INA2           | TP5                     | Unconnected   |
-| I/OA1          | TP11                    | SDA           |
-| I/OA2          | TP13                    | SCLK          |
+| MAX14850 PIN | TEST POINT CONNECTION | DESCRIPTION |
+| - | - | - |
+| OUTA1 | TP8 | Unconnected |
+| OUTA2 | TP9 | Unconnected |
+| INA1 | TP3 | Unconnected |
+| INA2 | TP5 | Unconnected |
+| I/OA1 | TP11 | SDA |
+| I/OA2 | TP13 | SCLK |
 
 │
 
@@ -181,14 +181,14 @@ Figure 4. Simplified Connection Diagram for Evaluating the MAX14850 in an Isolat
 
 ## Table 5. EV Kit Connections for Isolated SPI/MICROWIRE Evaluation
 
-| MAX14850 PIN   | TEST POINT CONNECTION   | DESCRIPTION   |
-|----------------|-------------------------|---------------|
-| INA1           | TP3                     | SCLK          |
-| INA2           | TP5                     | MOSI          |
-| OUTA1          | TP8                     | MISO          |
-| OUTA2          | TP9                     | Unconnected   |
-| I/OA1          | TP11                    | CS            |
-| I/OA2          | TP13                    | Unconnected   |
+| MAX14850 PIN | TEST POINT CONNECTION | DESCRIPTION |
+| - | - | - |
+| INA1 | TP3 | SCLK |
+| INA2 | TP5 | MOSI |
+| OUTA1 | TP8 | MISO |
+| OUTA2 | TP9 | Unconnected |
+| I/OA1 | TP11 | CS |
+| I/OA2 | TP13 | Unconnected |
 
 MICROWIRE is a registered trademark of National Semiconductor Corp.
 
@@ -196,13 +196,13 @@ MICROWIRE is a registered trademark of National Semiconductor Corp.
 
 ## Component Suppliers
 
-| SUPPLIER                | WEBSITE                  |
-|-------------------------|--------------------------|
-| Fairchild Semiconductor | www.fairchildsemi.com    |
-| Murata Electronics      | www.murata.com           |
-| Omron                   | www.omron.com/ecb/       |
-| ON Semiconductor        | www.onsemi.com           |
-| Pulse                   | www.pulseelectronics.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Fairchild Semiconductor | www.fairchildsemi.com |
+| Murata Electronics | www.murata.com |
+| Omron | www.omron.com/ecb/ |
+| ON Semiconductor | www.onsemi.com |
+| Pulse | www.pulseelectronics.com |
 
 Note:
 
@@ -216,8 +216,8 @@ Indicate that you are using the MAX14850 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14850EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -228,9 +228,9 @@ Evaluates: MAX14850
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/15           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/15 | Initial release | - |
 
 For information on other Maxim Integrated products, visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -242,42 +242,42 @@ Evaluates: MAX14850
 
 *EP = Exposed pad.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                             |
-|------------------|-------|-------------------------------------------------------------------------|
-| C1, C4           |     2 | 4.7µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A475K     |
-| C2               |     1 | 0.47µF ±10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C474KA55D |
-| C3               |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM219R71E105K        |
-| C5-C10           |     6 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GCM188R71H104K     |
-| C11-C16          |     6 | 0.22µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K    |
-| D1-D4            |     4 | 40V, 1A Schottky rectifiers (SOD-123) ON Semi MBR140SFT1G               |
-| LED1-LED3        |     3 | Green LEDs (1206)                                                       |
-| JU1              |     1 | 3-pin header                                                            |
-| P1               |     1 | USB micro-B connector                                                   |
-| Q1, Q2           |     2 | 50V, 100mA PNP transistors (SOT23) Fairchild MMBT5087                   |
-| R1               |     1 | 560 Ω ±5% resistor (0603)                                               |
-| R2               |     1 | 47k Ω ±5% resistor (0603)                                               |
-| R3, R4, R16, R19 |     0 | Not installed, resistors (0603)                                         |
-| R5-R8            |     4 | 2k Ω ±5% resistors (0603)                                               |
-| R9, R10          |     2 | 330 Ω ±5% resistors (0603)                                              |
-| R11, R14         |     2 | 1k Ω ±5% resistors (0603)                                               |
-| R12, R15         |     2 | 100k Ω ±5% resistors (0603)                                             |
-| R13, R17         |     2 | 100 Ω ±5% resistors (0603)                                              |
-| R18              |     1 | 120 Ω ±5% resistor (0603)                                               |
-| SW1              |     1 | Pushbutton switch                                                       |
-| T1               |     1 | 1:1:1, 1500kV basic isolation transformer Pulse P0926                   |
-| TP1              |     1 | Red test point                                                          |
-| TP2, TP21-TP23   |     4 | Black test points                                                       |
-| TP3-TP14         |    12 | White test points                                                       |
-| TP15-TP20        |     6 | Yellow test points                                                      |
-| U1               |     1 | 6-channel digital isolator (16 SO) Maxim MAX14850ASE+                   |
-| U2               |     1 | 3.3V LDO (6 SOT23) Maxim MAX8881EUT33+                                  |
-| U3               |     1 | Transformer driver (8 SO-EP*) Maxim MAX256ASA+                          |
-| U4               |     1 | Dual SPDT switch (10 µMAX®) Maxim MAX4684EUB+                           |
-| U5               |     1 | Hex SPDT (24 TQFN-EP*) Maxim MAX4948ETG+                                |
-| U6               |     1 | Switch debouncer (6 SOT23) Maxim MAX16054AZT+                           |
-| U7               |     1 | RS-485 transceiver (8 SO) Maxim MAX14841EASA+                           |
-| U8               |     1 | RS-232 transceiver (20 TQFN-EP*) Maxim MAX13235EETP+                    |
-| -                |     1 | PCB: MAX14850 EVALUATION KIT                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 4.7µF ±10%, 10V X7R ceramic capacitors (0805) Murata GRM21BR71A475K |
+| C2 | 1 | 0.47µF ±10%, 16V X7R ceramic capacitor (0603) Murata GCM188R71C474KA55D |
+| C3 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0805) Murata GRM219R71E105K |
+| C5-C10 | 6 | 0.1µF ±10%, 50V X7R ceramic capacitors (0603) Murata GCM188R71H104K |
+| C11-C16 | 6 | 0.22µF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E224K |
+| D1-D4 | 4 | 40V, 1A Schottky rectifiers (SOD-123) ON Semi MBR140SFT1G |
+| LED1-LED3 | 3 | Green LEDs (1206) |
+| JU1 | 1 | 3-pin header |
+| P1 | 1 | USB micro-B connector |
+| Q1, Q2 | 2 | 50V, 100mA PNP transistors (SOT23) Fairchild MMBT5087 |
+| R1 | 1 | 560 Ω ±5% resistor (0603) |
+| R2 | 1 | 47k Ω ±5% resistor (0603) |
+| R3, R4, R16, R19 | 0 | Not installed, resistors (0603) |
+| R5-R8 | 4 | 2k Ω ±5% resistors (0603) |
+| R9, R10 | 2 | 330 Ω ±5% resistors (0603) |
+| R11, R14 | 2 | 1k Ω ±5% resistors (0603) |
+| R12, R15 | 2 | 100k Ω ±5% resistors (0603) |
+| R13, R17 | 2 | 100 Ω ±5% resistors (0603) |
+| R18 | 1 | 120 Ω ±5% resistor (0603) |
+| SW1 | 1 | Pushbutton switch |
+| T1 | 1 | 1:1:1, 1500kV basic isolation transformer Pulse P0926 |
+| TP1 | 1 | Red test point |
+| TP2, TP21-TP23 | 4 | Black test points |
+| TP3-TP14 | 12 | White test points |
+| TP15-TP20 | 6 | Yellow test points |
+| U1 | 1 | 6-channel digital isolator (16 SO) Maxim MAX14850ASE+ |
+| U2 | 1 | 3.3V LDO (6 SOT23) Maxim MAX8881EUT33+ |
+| U3 | 1 | Transformer driver (8 SO-EP*) Maxim MAX256ASA+ |
+| U4 | 1 | Dual SPDT switch (10 µMAX®) Maxim MAX4684EUB+ |
+| U5 | 1 | Hex SPDT (24 TQFN-EP*) Maxim MAX4948ETG+ |
+| U6 | 1 | Switch debouncer (6 SOT23) Maxim MAX16054AZT+ |
+| U7 | 1 | RS-485 transceiver (8 SO) Maxim MAX14841EASA+ |
+| U8 | 1 | RS-232 transceiver (20 TQFN-EP*) Maxim MAX13235EETP+ |
+| - | 1 | PCB: MAX14850 EVALUATION KIT |
 
 <!-- image -->
 

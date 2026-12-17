@@ -5,30 +5,30 @@ The MAX3969 evaluation kit (EV kit) is a fully assembled and tested demonstratio
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                         |
-|----------------------|-------|-----------------------------------------------------|
-| C1, C10, C20         |     3 | 0.1 μ F ± 10% ceramic capacitors (0402)             |
-| C2, C3, C4           |     3 | 0.01 μ F ± 5% ceramic capacitors (0402)             |
-| C5                   |     1 | 0.027 μ F ± 10% ceramic capacitor (0603)            |
-| C6, C26              |     2 | 33 μ F ± 10% tantalum capacitors AVX TAJB336K010R   |
-| C7, C27              |     2 | 3.3 μ F ± 10% ceramic capacitors (0805)             |
-| J1-J4                |     4 | SMA connectors (edge mount) EF Johnson 142-0701-801 |
-| J5, J6, J7, TP1-TP13 |    16 | Test points Digi-Key 5000K-ND                       |
-| JU2, JU4, JU6        |     3 | 2-pin headers, 0.1in centers Digi-Key S1012-36-ND   |
-| JU2, JU4, JU6        |     3 | Shunts Digi-Key S9000-ND                            |
-| L1, L2               |     2 | 1.2 μ H inductors Coilcraft 1008LS-122XJBC          |
-| R1                   |     1 | 10k Ω ± 5% resistor (0402)                          |
-| R2, R3, R10          |     3 | Not installed                                       |
-| R6                   |     1 | 10k Ω variable resistor                             |
-| R7                   |     1 | 200k Ω variable resistor                            |
-| R8                   |     1 | 100k Ω ± 5% resistor (0402)                         |
-| R11, R12             |     2 | 84.5 Ω ± 1% resistors (0402)                        |
-| R5, R24, R25         |     3 | 49.9 Ω ± 1% resistors (0402)                        |
-| R27, R28             |     2 | 4.7k Ω ± 5% resistors (0402)                        |
-| R29, R30             |     2 | 0 Ω ± 5% resistors (0402)                           |
-| SB9                  |     1 | Solder bridge, open                                 |
-| U1                   |     1 | MAX3969ETP 20-pin Thin QFN                          |
-| None                 |     1 | MAX3969ETP EV kit circuit board, Rev B              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C10, C20 | 3 | 0.1 μ F ± 10% ceramic capacitors (0402) |
+| C2, C3, C4 | 3 | 0.01 μ F ± 5% ceramic capacitors (0402) |
+| C5 | 1 | 0.027 μ F ± 10% ceramic capacitor (0603) |
+| C6, C26 | 2 | 33 μ F ± 10% tantalum capacitors AVX TAJB336K010R |
+| C7, C27 | 2 | 3.3 μ F ± 10% ceramic capacitors (0805) |
+| J1-J4 | 4 | SMA connectors (edge mount) EF Johnson 142-0701-801 |
+| J5, J6, J7, TP1-TP13 | 16 | Test points Digi-Key 5000K-ND |
+| JU2, JU4, JU6 | 3 | 2-pin headers, 0.1in centers Digi-Key S1012-36-ND |
+| JU2, JU4, JU6 | 3 | Shunts Digi-Key S9000-ND |
+| L1, L2 | 2 | 1.2 μ H inductors Coilcraft 1008LS-122XJBC |
+| R1 | 1 | 10k Ω ± 5% resistor (0402) |
+| R2, R3, R10 | 3 | Not installed |
+| R6 | 1 | 10k Ω variable resistor |
+| R7 | 1 | 200k Ω variable resistor |
+| R8 | 1 | 100k Ω ± 5% resistor (0402) |
+| R11, R12 | 2 | 84.5 Ω ± 1% resistors (0402) |
+| R5, R24, R25 | 3 | 49.9 Ω ± 1% resistors (0402) |
+| R27, R28 | 2 | 4.7k Ω ± 5% resistors (0402) |
+| R29, R30 | 2 | 0 Ω ± 5% resistors (0402) |
+| SB9 | 1 | Solder bridge, open |
+| U1 | 1 | MAX3969ETP 20-pin Thin QFN |
+| None | 1 | MAX3969ETP EV kit circuit board, Rev B |
 
 <!-- image -->
 
@@ -42,18 +42,18 @@ The MAX3969 evaluation kit (EV kit) is a fully assembled and tested demonstratio
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP RANGE         | IC PACKAGE   |
-|-----------------|--------------------|--------------|
-| MAX3969ETPEVKIT | -40 ° C to +85 ° C | 20 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3969ETPEVKIT | -40 ° C to +85 ° C | 20 Thin QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 800-344-4539 | 218-681-3380 |
-| Murata     | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 800-344-4539 | 218-681-3380 |
+| Murata | 770-436-1300 | 770-436-3030 |
 
 Note: Please indicate that you are using the MAX3969 when ordering from these suppliers.
 

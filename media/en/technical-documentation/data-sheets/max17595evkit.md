@@ -15,13 +15,13 @@ Warning: The  EV  kit  is  designed  to  operate  with  high voltages. Dangerous
 
 Under severe fault or failure conditions, this EV kit may dissipate large amounts of power, which could result in the mechanical ejection of a component or of component debris at high velocity. Operate this EV kit with care to avoid possible personal injury.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1 F F Q 20%, 275V AC X2 plastic film capacitor (17mm x 5mm) Panasonic ECQ-U2A104ML        |
-| C2            |     1 | 0 I Q 5% resistor (0603)                                                                    |
-| C3, C12, C18  |     0 | Not installed, ceramic capacitors (0603) C3 is short (PC trace); C12, C18 are open          |
-| C4            |     1 | 56pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H560J                           |
-| C5            |     1 | 100 F F Q 20%, 450V aluminum electrolytic capacitor (25mm diameter) Panasonic ECO-S2GP101CA |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F Q 20%, 275V AC X2 plastic film capacitor (17mm x 5mm) Panasonic ECQ-U2A104ML |
+| C2 | 1 | 0 I Q 5% resistor (0603) |
+| C3, C12, C18 | 0 | Not installed, ceramic capacitors (0603) C3 is short (PC trace); C12, C18 are open |
+| C4 | 1 | 56pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H560J |
+| C5 | 1 | 100 F F Q 20%, 450V aluminum electrolytic capacitor (25mm diameter) Panasonic ECO-S2GP101CA |
 
 Features
 
@@ -38,73 +38,73 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C6, C21       |     2 | 0.47 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E474K |
-| C7            |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K   |
-| C8            |     1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K     |
-| C9            |     1 | 4.7 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H475K   |
-| C10           |     1 | 3300pF Q 10%, 250V X7R ceramic capacitor (0805) Murata GRM21AR72E332K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C6, C21 | 2 | 0.47 F F Q 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E474K |
+| C7 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| C8 | 1 | 1 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K |
+| C9 | 1 | 4.7 F F Q 10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H475K |
+| C10 | 1 | 3300pF Q 10%, 250V X7R ceramic capacitor (0805) Murata GRM21AR72E332K |
 
 ## MAX17595 Evaluation Kit Evaluates: MAX17595 as Flyback Converter
 
 ## Component List (continued)
 
-| DESIGNATION            |   QTY | DESCRIPTION                                                                         |
-|------------------------|-------|-------------------------------------------------------------------------------------|
-| R6                     |     1 | 4.99k I Q 1% resistor (0603)                                                        |
-| R7, R8, R17            |     0 | Not installed, resistors (1206)                                                     |
-| R9                     |     1 | 82.5k I Q 1% resistor (0603)                                                        |
-| R10, R11, R23-R25, R27 |     0 | Not installed, resistors (0603)                                                     |
-| R12                    |     1 | 49.9k I Q 1% resistor (0603)                                                        |
-| R13                    |     1 | 22k I Q 1% resistor (0603)                                                          |
-| R14-R16                |     3 | 402k I Q 1% resistors (1206)                                                        |
-| R18                    |     1 | 100k I Q 5% resistor (1206) Panasonic ERJ-P08J104V                                  |
-| R19                    |     1 | 10 I Q 1% resistor (0603)                                                           |
-| R20                    |     1 | 100 I Q 1% resistor (0603)                                                          |
-| R21                    |     1 | 0.2 I Q 1% resistor (1206) Panasonic ERJ-8BSFR20V                                   |
-| R22                    |     1 | 470 I Q 1% resistor (0603)                                                          |
-| R26                    |     1 | 4.99k I Q 1% resistor (0603)                                                        |
-| R28                    |     1 | 2.49k I Q 1% resistor (0603)                                                        |
-| R29                    |     1 | 221 I Q 1% resistor (0603)                                                          |
-| R30                    |     0 | Not installed, resistor (0805)                                                      |
-| T1                     |     1 | 180 F H, 0.8A, 1:0.24:0.2 transformer (EFD25) Coilcraft MA5475-AL                   |
-| U1                     |     1 | Peak-current-mode controller for flyback regulator (16 TQFN-EP*) Maxim MAX17595ATE+ |
-| U2                     |     1 | Phototransistor (6 DIP) Avago 4N35-300E                                             |
-| U3                     |     1 | 1.24V, 0.5% shunt regulator (3 SOT23) Diodes Inc. TLV431BFTA                        |
-| -                      |     1 | PCB: MAX17595 EVALUATION KIT                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6 | 1 | 4.99k I Q 1% resistor (0603) |
+| R7, R8, R17 | 0 | Not installed, resistors (1206) |
+| R9 | 1 | 82.5k I Q 1% resistor (0603) |
+| R10, R11, R23-R25, R27 | 0 | Not installed, resistors (0603) |
+| R12 | 1 | 49.9k I Q 1% resistor (0603) |
+| R13 | 1 | 22k I Q 1% resistor (0603) |
+| R14-R16 | 3 | 402k I Q 1% resistors (1206) |
+| R18 | 1 | 100k I Q 5% resistor (1206) Panasonic ERJ-P08J104V |
+| R19 | 1 | 10 I Q 1% resistor (0603) |
+| R20 | 1 | 100 I Q 1% resistor (0603) |
+| R21 | 1 | 0.2 I Q 1% resistor (1206) Panasonic ERJ-8BSFR20V |
+| R22 | 1 | 470 I Q 1% resistor (0603) |
+| R26 | 1 | 4.99k I Q 1% resistor (0603) |
+| R28 | 1 | 2.49k I Q 1% resistor (0603) |
+| R29 | 1 | 221 I Q 1% resistor (0603) |
+| R30 | 0 | Not installed, resistor (0805) |
+| T1 | 1 | 180 F H, 0.8A, 1:0.24:0.2 transformer (EFD25) Coilcraft MA5475-AL |
+| U1 | 1 | Peak-current-mode controller for flyback regulator (16 TQFN-EP*) Maxim MAX17595ATE+ |
+| U2 | 1 | Phototransistor (6 DIP) Avago 4N35-300E |
+| U3 | 1 | 1.24V, 0.5% shunt regulator (3 SOT23) Diodes Inc. TLV431BFTA |
+| - | 1 | PCB: MAX17595 EVALUATION KIT |
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| C11           |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K          |
-| C13-C16       |     4 | 22 F F Q 10%, 25V X7R ceramic capacitors (1210) Murata GRM32ER71E226K         |
-| C17           |     1 | 68nF Q 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H683K               |
-| C19           |     0 | Not installed, capacitor (0805)                                               |
-| C20           |     1 | 2200pF Q 20%, 250V X7R ceramic capacitor (11mm diameter) TDK CD12-E2GA222MYNS |
-| D1            |     1 | 600V, 1.5A bridge rectifier (DF-S) Diodes Inc. DF1506S                        |
-| D2            |     1 | 100V, 300mA fast-switching diode (SOD123) Diodes Inc. 1N4148W-7-F             |
-| D3            |     1 | 800V, 1A ultra-fast rectifier (SMA) Diodes Inc. US1K-TP                       |
-| D4            |     1 | 200V, 6A ultra-fast recovery rectifier (5 PowerDI) Diodes Inc. PDU620-13      |
-| D5            |     1 | 0 I Q 5% resistor (1206)                                                      |
-| L1            |     1 | 6.8mH, 0.8A line filter (13mm x 10mm) Würth Elektronik 7448640401             |
-| N1            |     1 | 800V, 11A n-channel MOSFET (D2PAK) ST Micro STB11NM80T4                       |
-| R1            |     1 | 10 I , 2A NTC thermistor (5mm) EPCOS B57153S0100M000                          |
-| R2-R4         |     3 | 549k I Q 1% resistors (1206)                                                  |
-| R5            |     1 | 19.8k I Q 1% resistor (0603)                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K |
+| C13-C16 | 4 | 22 F F Q 10%, 25V X7R ceramic capacitors (1210) Murata GRM32ER71E226K |
+| C17 | 1 | 68nF Q 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H683K |
+| C19 | 0 | Not installed, capacitor (0805) |
+| C20 | 1 | 2200pF Q 20%, 250V X7R ceramic capacitor (11mm diameter) TDK CD12-E2GA222MYNS |
+| D1 | 1 | 600V, 1.5A bridge rectifier (DF-S) Diodes Inc. DF1506S |
+| D2 | 1 | 100V, 300mA fast-switching diode (SOD123) Diodes Inc. 1N4148W-7-F |
+| D3 | 1 | 800V, 1A ultra-fast rectifier (SMA) Diodes Inc. US1K-TP |
+| D4 | 1 | 200V, 6A ultra-fast recovery rectifier (5 PowerDI) Diodes Inc. PDU620-13 |
+| D5 | 1 | 0 I Q 5% resistor (1206) |
+| L1 | 1 | 6.8mH, 0.8A line filter (13mm x 10mm) Würth Elektronik 7448640401 |
+| N1 | 1 | 800V, 11A n-channel MOSFET (D2PAK) ST Micro STB11NM80T4 |
+| R1 | 1 | 10 I , 2A NTC thermistor (5mm) EPCOS B57153S0100M000 |
+| R2-R4 | 3 | 549k I Q 1% resistors (1206) |
+| R5 | 1 | 19.8k I Q 1% resistor (0603) |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| EPCOS AG                               | 732-906-4300 | www.epcos.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| EPCOS AG | 732-906-4300 | www.epcos.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| STMicroelectronics                     | 408-452-8585 | www.us.st.com               |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| STMicroelectronics | 408-452-8585 | www.us.st.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX17595ATE+ when contacting these component suppliers.
 
@@ -229,8 +229,8 @@ Figure 4. MAX17595 EV Kit PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17595EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -241,11 +241,11 @@ Figure 4. MAX17595 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                  | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------|-----------------|
-|                 0 | 5/12            | Initial release                                              | -               |
-|                 1 | 4/13            | Updated Component List , EV kit specifications, and Figure 1 | 1-5             |
-|                 2 | 11/14           | Updated L1 supplier in Component List                        | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
+| 1 | 4/13 | Updated Component List , EV kit specifications, and Figure 1 | 1-5 |
+| 2 | 11/14 | Updated L1 supplier in Component List | 2 |
 
 <!-- image -->
 

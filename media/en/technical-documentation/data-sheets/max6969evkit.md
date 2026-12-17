@@ -3,13 +3,13 @@
 
 The MAX6969 evaluation kit (EV kit) is an assembled and tested printed-circuit board (PCB) that demonstrates the MAX6969 16-port, 5.5V constant-current LED driver. Windows ® 2000/XP/Vista-compatible software provides a handy user interface to exercise the features of the MAX6969.
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                                                                                          |
-|----------------------------------|-------|--------------------------------------------------------------------------------------------------------------------------------------|
-| C1-C4, C6-C9, C12, C17, C18, C37 |    12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104K                     |
-| C5                               |     1 | 4.7µF ±20%, 50V (min) X7R ceramic capacitor (2220) Murata GRM55ER72A475K TDK C5750X7R1H475M                                          |
-| C10, C39                         |     2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K Murata GRM188R61C105K AVX 0603YD105MAT KEMET C0603C105K4PAC           |
-| C11, C38, C40                    |     3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M or TDK C3216X5R1C106M Panasonic ECJ3YB1C106M KEMET C1206C106M4PAC |
-| C13                              |     1 | 33nF ±10%, 16V (min) X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA Murata GRM188R71E333K TDK C1608X7R1E333K                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C6-C9, C12, C17, C18, C37 | 12 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K Taiyo Yuden EMK107BJ104KA Murata GRM188R71C104K |
+| C5 | 1 | 4.7µF ±20%, 50V (min) X7R ceramic capacitor (2220) Murata GRM55ER72A475K TDK C5750X7R1H475M |
+| C10, C39 | 2 | 1µF ±10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K Murata GRM188R61C105K AVX 0603YD105MAT KEMET C0603C105K4PAC |
+| C11, C38, C40 | 3 | 10µF ±20%, 16V X5R ceramic capacitors (1206) Murata GRM31CR61C106M or TDK C3216X5R1C106M Panasonic ECJ3YB1C106M KEMET C1206C106M4PAC |
+| C13 | 1 | 33nF ±10%, 16V (min) X5R ceramic capacitor (0603) Taiyo Yuden EMK107BJ333KA Murata GRM188R71E333K TDK C1608X7R1E333K |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -28,63 +28,63 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6969EVKIT+ | EV kit |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                       |
-|--------------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C15, C16           |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J Taiyo Yuden UMK107CG100DZ |
-| C30, C31           |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J Taiyo Yuden UMK107CG220KZ |
-| J1                 |     1 | USB series B right-angle PC-mount receptacle                                                                      |
-| J2                 |     0 | 2 x 4 dual-row vertical header pin                                                                                |
-| J3                 |     0 | Not installed, 2 x 5-pin JTAG header                                                                              |
-| JU1, JU3, JU4, JU5 |     0 | Not installed, 3-pin headers-PCB short trace                                                                      |
-| JU2                |     0 | Not installed, 2-pin header-PCB short trace                                                                       |
-| L1                 |     1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1                                                        |
-| LED1, LED2, LED3   |     3 | Dual-digit, 0.56in 7-segment displays Lumex LDD-A514RI                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C15, C16 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J Taiyo Yuden UMK107CG100DZ |
+| C30, C31 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J Taiyo Yuden UMK107CG220KZ |
+| J1 | 1 | USB series B right-angle PC-mount receptacle |
+| J2 | 0 | 2 x 4 dual-row vertical header pin |
+| J3 | 0 | Not installed, 2 x 5-pin JTAG header |
+| JU1, JU3, JU4, JU5 | 0 | Not installed, 3-pin headers-PCB short trace |
+| JU2 | 0 | Not installed, 2-pin header-PCB short trace |
+| L1 | 1 | Ferrite bead (0603) TDK MMZ1608R301A Murata BLM18SG700 TN1 |
+| LED1, LED2, LED3 | 3 | Dual-digit, 0.56in 7-segment displays Lumex LDD-A514RI |
 
 ## MAX6969 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| LED4          |     1 | Red LED (T1-3/4)                                                             |
-| R1, R2, R3    |     3 | 2k Ω ±1% resistors (0603)                                                    |
-| R4            |     1 | 470 Ω ±5% resistor (0603)                                                    |
-| R5            |     1 | 2.2k Ω ±5% resistor (0603)                                                   |
-| R6            |     1 | 10k Ω ±5% resistor (0603)                                                    |
-| R7, R8        |     2 | 27 Ω ±5% resistors (0603)                                                    |
-| R9            |     1 | 1.5k Ω ±5% resistor (0603)                                                   |
-| R17           |     1 | 330 Ω ±5% resistor (0603)                                                    |
-| R19-R23       |     0 | Not installed                                                                |
-| U1, U2, U3    |     3 | Maxim 16-port, 5.5V constant- current LED drivers MAX6969AUG+ (24-pin TSSOP) |
-| U4            |     1 | Maxim RISC microcontroller (68-pin QFN-EP, 10mm x 10mm) MAXQ2000-RAX+        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| LED4 | 1 | Red LED (T1-3/4) |
+| R1, R2, R3 | 3 | 2k Ω ±1% resistors (0603) |
+| R4 | 1 | 470 Ω ±5% resistor (0603) |
+| R5 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R6 | 1 | 10k Ω ±5% resistor (0603) |
+| R7, R8 | 2 | 27 Ω ±5% resistors (0603) |
+| R9 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R17 | 1 | 330 Ω ±5% resistor (0603) |
+| R19-R23 | 0 | Not installed |
+| U1, U2, U3 | 3 | Maxim 16-port, 5.5V constant- current LED drivers MAX6969AUG+ (24-pin TSSOP) |
+| U4 | 1 | Maxim RISC microcontroller (68-pin QFN-EP, 10mm x 10mm) MAXQ2000-RAX+ |
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| U5            |     1 | USB UART FTDI FT232BL (32-pin TQFP, 7mm x 7mm)                 |
-| U6            |     1 | 3-wire EEPROM Atmel AT93C46A                                   |
-| U7            |     1 | Maxim LDO regulator (5-pin SO70) MAX8511EXK33+ (Top Mark: AEI) |
-| U8            |     1 | Maxim LDO regulator (5-pin SO70) MAX8511EXK25+ (Top Mark: ADV) |
-| Y2            |     1 | 16MHz crystal                                                  |
-| Y3            |     0 | Not installed                                                  |
-| Y4            |     1 | 6MHz crystal                                                   |
-| -             |     1 | PCB: MAX6969 Evaluation Kit+                                   |
-| -             |     1 | USB A-to-B cable                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U5 | 1 | USB UART FTDI FT232BL (32-pin TQFP, 7mm x 7mm) |
+| U6 | 1 | 3-wire EEPROM Atmel AT93C46A |
+| U7 | 1 | Maxim LDO regulator (5-pin SO70) MAX8511EXK33+ (Top Mark: AEI) |
+| U8 | 1 | Maxim LDO regulator (5-pin SO70) MAX8511EXK25+ (Top Mark: ADV) |
+| Y2 | 1 | 16MHz crystal |
+| Y3 | 0 | Not installed |
+| Y4 | 1 | 6MHz crystal |
+| - | 1 | PCB: MAX6969 Evaluation Kit+ |
+| - | 1 | USB A-to-B cable |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| AVX Corp.             | 843-946-0238 | www.avxcorp.com       |
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Panasonic Corp.       | 714-373-7366 | www.panasonic.com     |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX6969 when contacting these component suppliers.
 
@@ -145,28 +145,28 @@ Figure 2. The MAX6969 EV Kit Software's PC Time Demonstration (displays the 24-h
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | FUNCTION    | SHUNT POSITION   | DESCRIPTION                                                                       |
-|----------|-------------|------------------|-----------------------------------------------------------------------------------|
-| JU1      | VLED        | 1-2*             | LED1, LED2, and LED3 are powered from the 5V USB supply                           |
-| JU1      | VLED        | 2-3              | LED1, LED2, and LED3 are powered from external user-provided EXT VLED supply      |
-| JU2      | OE          | 1-2*             | OE = GND, enabling the display                                                    |
-| JU2      | OE          | No shunt         | OE may be driven externally, disabling the display, or PWM dimming the brightness |
-| JU3      | Daisy chain | 1-2*             | Daisy-chain multiple devices MAXQ2000 MISO = from JU4 pin 2                       |
-| JU3      | Daisy chain | 2-3              | See Table 2                                                                       |
-| JU4      | Daisy chain | 1-2*             | Daisy-chain multiple devices MAXQ2000 MISO = from JU5 pin 2                       |
-| JU4      | Daisy chain | 2-3              | See Table 2                                                                       |
-| JU5      | Daisy chain | 1-2              | See Table 2                                                                       |
-| JU5      | Daisy chain | 2-3*             | Daisy chain three devices: U1, U2, and U3 MAXQ2000 MISO = from U3 DOUT            |
+| JUMPER | FUNCTION | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| JU1 | VLED | 1-2* | LED1, LED2, and LED3 are powered from the 5V USB supply |
+| JU1 | VLED | 2-3 | LED1, LED2, and LED3 are powered from external user-provided EXT VLED supply |
+| JU2 | OE | 1-2* | OE = GND, enabling the display |
+| JU2 | OE | No shunt | OE may be driven externally, disabling the display, or PWM dimming the brightness |
+| JU3 | Daisy chain | 1-2* | Daisy-chain multiple devices MAXQ2000 MISO = from JU4 pin 2 |
+| JU3 | Daisy chain | 2-3 | See Table 2 |
+| JU4 | Daisy chain | 1-2* | Daisy-chain multiple devices MAXQ2000 MISO = from JU5 pin 2 |
+| JU4 | Daisy chain | 2-3 | See Table 2 |
+| JU5 | Daisy chain | 1-2 | See Table 2 |
+| JU5 | Daisy chain | 2-3* | Daisy chain three devices: U1, U2, and U3 MAXQ2000 MISO = from U3 DOUT |
 
 ## Table 2. Daisy-Chain Jumper Functions
 
-| DAISY-CHAIN DEVICE CONFIGURATION   | JU3   | JU4   | JU5   | J2 JUMPER BLOCK                                                                                |
-|------------------------------------|-------|-------|-------|------------------------------------------------------------------------------------------------|
-| U1 only                            | 2-3   | X     | X     | 1-2, 3-4, 5-6, 7-8*                                                                            |
-| U1-U2                              | 1-2*  | 2-3   | X     | 1-2, 3-4, 5-6, 7-8*                                                                            |
-| U1-U2-U3*                          | 1-2*  | 1-2*  | 2-3*  | 1-2, 3-4, 5-6, 7-8*                                                                            |
-| U1-U2-U3-external devices          | 1-2 * | 1-2*  | 1-2   | 1-2, 3-4, 5-6, 7-8*                                                                            |
-| External devices only              | X     | X     | X     | 1 = DOUT from last device 3 = CLK to all devices 5 = DIN to first device 7 = LE to all devices |
+| DAISY-CHAIN DEVICE CONFIGURATION | JU3 | JU4 | JU5 | J2 JUMPER BLOCK |
+| - | - | - | - | - |
+| U1 only | 2-3 | X | X | 1-2, 3-4, 5-6, 7-8* |
+| U1-U2 | 1-2* | 2-3 | X | 1-2, 3-4, 5-6, 7-8* |
+| U1-U2-U3* | 1-2* | 1-2* | 2-3* | 1-2, 3-4, 5-6, 7-8* |
+| U1-U2-U3-external devices | 1-2 * | 1-2* | 1-2 | 1-2, 3-4, 5-6, 7-8* |
+| External devices only | X | X | X | 1 = DOUT from last device 3 = CLK to all devices 5 = DIN to first device 7 = LE to all devices |
 
 <!-- image -->
 

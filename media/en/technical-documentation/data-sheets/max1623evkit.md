@@ -9,24 +9,24 @@ The MAX1623 EV kit can also be used to evaluate other output voltages besides 3.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| C1            |     1 | 220µF, 10V, low-ESR tantalum cap Sprague 593D227X0010E2W or AVX TPSE227M010R0100 |
-| C2            |     1 | 330µF, 10V, low-ESR tantalum cap Kemet T510X337M010AS                            |
-| C3            |     1 | 470pF ceramic capacitor                                                          |
-| C4            |     1 | 0.47µF ceramic capacitor                                                         |
-| C5            |     1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2B                            |
-| C6, C7        |     0 | Not installed                                                                    |
-| C8            |     1 | 4.7µF, 10V X5R ceramic capacitor Taiyo Yuden LMK316BJ475ML                       |
-| L1            |     1 | 4.7µH power inductor Sumida CDRH125-4R4 or Coiltronics UP2-4R7                   |
-| R TOFF        |     1 | 110k W , 1% resistor                                                             |
-| R1, R2        |     0 | Not installed                                                                    |
-| R3            |     1 | 10 Ω , 5% resistor                                                               |
-| U1            |     1 | MAX1623EAP (SSOP-20)                                                             |
-| None          |     2 | Shunts                                                                           |
-| JU1, JU2      |     2 | 3-pin headers                                                                    |
-| None          |     1 | MAX1623 PC board                                                                 |
-| None          |     1 | MAX1623 data sheet                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 220µF, 10V, low-ESR tantalum cap Sprague 593D227X0010E2W or AVX TPSE227M010R0100 |
+| C2 | 1 | 330µF, 10V, low-ESR tantalum cap Kemet T510X337M010AS |
+| C3 | 1 | 470pF ceramic capacitor |
+| C4 | 1 | 0.47µF ceramic capacitor |
+| C5 | 1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2B |
+| C6, C7 | 0 | Not installed |
+| C8 | 1 | 4.7µF, 10V X5R ceramic capacitor Taiyo Yuden LMK316BJ475ML |
+| L1 | 1 | 4.7µH power inductor Sumida CDRH125-4R4 or Coiltronics UP2-4R7 |
+| R TOFF | 1 | 110k W , 1% resistor |
+| R1, R2 | 0 | Not installed |
+| R3 | 1 | 10 Ω , 5% resistor |
+| U1 | 1 | MAX1623EAP (SSOP-20) |
+| None | 2 | Shunts |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 1 | MAX1623 PC board |
+| None | 1 | MAX1623 data sheet |
 
 <!-- image -->
 
@@ -48,21 +48,21 @@ The MAX1623 EV kit can also be used to evaluate other output voltages besides 3.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1623EVKIT | 0°C to +70°C  | 20 SSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1623EVKIT | 0°C to +70°C | 20 SSOP |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| AVX         | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
 | Coiltronics | 561-241-7876 | 561-241-9339 |
 | Dale-Vishay | 402-564-3131 | 402-563-6418 |
-| Kemet       | 408-986-0424 | 408-986-1442 |
-| Motorola    | 602-303-5454 | 602-994-6430 |
-| Sprague     | 603-224-1961 | 603-224-1430 |
-| Sumida      | 708-956-0666 | 708-956-0702 |
+| Kemet | 408-986-0424 | 408-986-1442 |
+| Motorola | 602-303-5454 | 602-994-6430 |
+| Sprague | 603-224-1961 | 603-224-1430 |
+| Sumida | 708-956-0666 | 708-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1623 when contacting these component suppliers.
@@ -89,10 +89,10 @@ The MAX1623 EV kit provides a preset 3.3V output from a +4.5V to +5.5V input vol
 
 ## Table 1. Jumper JU1 Functions (Shutdown Mode)
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1623 OUTPUT                |
-|------------------|------------------|-------------------------------|
-| 2 & 3            | Connected to VIN | MAX1623 enabled, V OUT = 3.3V |
-| 1 & 2            | Connected to GND | Shutdown mode, V OUT = 0      |
+| SHUNT LOCATION | SHDN PIN | MAX1623 OUTPUT |
+| - | - | - |
+| 2 & 3 | Connected to VIN | MAX1623 enabled, V OUT = 3.3V |
+| 1 & 2 | Connected to GND | Shutdown mode, V OUT = 0 |
 
 ## Other Output Voltages
 
@@ -104,11 +104,11 @@ Junction to ambient thermal resistance greatly depends on the amount of copper a
 
 ## Table 2. Jumper JU2 Functions (FB Selection)
 
-| SHUNT LOCATION   | FBSEL PIN        | MAX1623 OUTPUT   |
-|------------------|------------------|------------------|
-| 1 & 2            | Connected to VIN | V OUT = 2.5V     |
-| Not installed    | Floating         | V OUT = 3.3V     |
-| 2 & 3            | Connected to GND | Adjustable mode  |
+| SHUNT LOCATION | FBSEL PIN | MAX1623 OUTPUT |
+| - | - | - |
+| 1 & 2 | Connected to VIN | V OUT = 2.5V |
+| Not installed | Floating | V OUT = 3.3V |
+| 2 & 3 | Connected to GND | Adjustable mode |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -116,11 +116,11 @@ Junction to ambient thermal resistance greatly depends on the amount of copper a
 
 ## MAX1623 Evaluation Kit
 
-| SHUNT LOCATION              | FBSEL PIN        | MAX1623 OUTPUT                                                                                  |   R TOFF (k W ) (for 300kHz) |
-|-----------------------------|------------------|-------------------------------------------------------------------------------------------------|------------------------------|
-| JU2 pins 1, 2               | Connected to VIN | 2.5V                                                                                            |                          180 |
-| JU2 Not installed (default) | Floating         | 3.3V                                                                                            |                          110 |
-| JU2 pins 2, 3               | Connected to GND | Adjustable output. Cut trace between R1 pads. Refer to MAX1623 data sheet for R1 and R2 values. |                          270 |
+| SHUNT LOCATION | FBSEL PIN | MAX1623 OUTPUT | R TOFF (k W ) (for 300kHz) |
+| - | - | - | - |
+| JU2 pins 1, 2 | Connected to VIN | 2.5V | 180 |
+| JU2 Not installed (default) | Floating | 3.3V | 110 |
+| JU2 pins 2, 3 | Connected to GND | Adjustable output. Cut trace between R1 pads. Refer to MAX1623 data sheet for R1 and R2 values. | 270 |
 
 <!-- image -->
 

@@ -39,28 +39,28 @@ The switch operates with two negative control voltage inputs (VCTL = -5 V/0 V) a
 
 ## TABLE OF CONTENTS
 
-| Features ..............................................................................................                                                                                       | 1   |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----|
-| Applications.......................................................................................                                                                                           | 1   |
-| Functional Block Diagram ..............................................................                                                                                                       | 1   |
-| General Description.........................................................................                                                                                                  | 1   |
-| Revision History ...............................................................................                                                                                              | 2   |
-| Specifications.....................................................................................                                                                                           | 3   |
-| Absolute Maximum Ratings............................................................                                                                                                          | 4   |
-| Thermal Resistance ......................................................................                                                                                                     | 4   |
-| ESD Caution..................................................................................                                                                                                 | 4   |
-| Pin Configuration and Function Descriptions.............................                                                                                                                      | 5   |
-| REVISION HISTORY                                                                                                                                                                              |     |
-| 1/2020-Rev. Ato Rev. B Changes to Features Section, Figure 1, and General Description Section................................................................................................ | 1   |
-| Changes to Table 1............................................................................                                                                                                | 3   |
-| Changes to Table 3 and Table 4.......................................................                                                                                                         | 4   |
-| Changes to Figure 2 and Table 4.....................................................                                                                                                          | 5   |
-| Changes to Theory of Operation Section......................................                                                                                                                  | 8   |
-| This Hittite Microwave Products data sheet has been reformatted meet the styles and standards of Analog Devices, Inc.                                                                         | to  |
-| 3/2017-Rev. 02.0317 to Rev.A                                                                                                                                                                  |     |
-| Changes to Features Section, Figure 1, and General Description Section ................................................................................................                       | 1   |
-| ChangedV SS = -5 VtoV SS = -5 Vto -3 V, Table 1..................... 1............................................................................                                            | 3   |
-| Changes to Table                                                                                                                                                                              | 3   |
+| Features .............................................................................................. | 1 |
+| - | - |
+| Applications....................................................................................... | 1 |
+| Functional Block Diagram .............................................................. | 1 |
+| General Description......................................................................... | 1 |
+| Revision History ............................................................................... | 2 |
+| Specifications..................................................................................... | 3 |
+| Absolute Maximum Ratings............................................................ | 4 |
+| Thermal Resistance ...................................................................... | 4 |
+| ESD Caution.................................................................................. | 4 |
+| Pin Configuration and Function Descriptions............................. | 5 |
+| REVISION HISTORY |  |
+| 1/2020-Rev. Ato Rev. B Changes to Features Section, Figure 1, and General Description Section................................................................................................ | 1 |
+| Changes to Table 1............................................................................ | 3 |
+| Changes to Table 3 and Table 4....................................................... | 4 |
+| Changes to Figure 2 and Table 4..................................................... | 5 |
+| Changes to Theory of Operation Section...................................... | 8 |
+| This Hittite Microwave Products data sheet has been reformatted meet the styles and standards of Analog Devices, Inc. | to |
+| 3/2017-Rev. 02.0317 to Rev.A |  |
+| Changes to Features Section, Figure 1, and General Description Section ................................................................................................ | 1 |
+| ChangedV SS = -5 VtoV SS = -5 Vto -3 V, Table 1..................... 1............................................................................ | 3 |
+| Changes to Table | 3 |
 
 Interface Schematics .....................................................................5
 
@@ -118,37 +118,37 @@ Control voltage (VCTL) = -5 V/0 V , die temperature (TDIE) = 25°C, 50 Ω syste
 
 Table 1.
 
-| Parameter                   | Symbol          | Test Conditions/Comments      |   Min |   Typ |   Max | Unit   |
-|-----------------------------|-----------------|-------------------------------|-------|-------|-------|--------|
-| BROADBAND FREQUENCY RANGE   | f               |                               |   0.1 |       |    20 | GHz    |
-| INSERTION LOSS              |                 | 0.1 GHz to 10 GHz             |       |   1.6 |   2.2 | dB     |
-|                             |                 | 0.1 GHz to 20 GHz             |       |   2.0 |   2.7 | dB     |
-| ISOLATION                   |                 |                               |       |       |       |        |
-| BetweenRFCandRF1toRF2       |                 | 0.1 GHz to 10 GHz             |    47 |    52 |       | dB     |
-|                             |                 | 0.1 GHz to 20 GHz             |    35 |    40 |       | dB     |
-| RETURN LOSS                 |                 | 0.1 GHz to 20 GHz             |       |       |       |        |
-| RFC                         |                 |                               |     9 |    12 |       | dB     |
-| RF1 and RF2                 |                 |                               |       |       |       |        |
-| On State                    |                 |                               |    13 |    18 |       | dB     |
-| Off State                   |                 |                               |     8 |    11 |       | dB     |
-| SWITCHING CHARACTERISTICS   |                 |                               |       |       |       |        |
-| Rise and Fall Time          | t RISE , t FALL | 10% to 90% of RF output       |       |     3 |       | ns     |
-| On and Off Time             | t ON , t OFF    | 50%V CTL to 90% of RF output  |       |    10 |       | ns     |
-| INPUT LINEARITY             |                 | 0.5 GHz to 20 GHz             |       |       |       |        |
-| Input 1 dB Compression      | P1dB            | V CTL = -5V/0V                |    22 |    29 |       | dBm    |
-|                             |                 | V CTL = -3V/0V                |       |    24 |       | dBm    |
-| Input 0.1 dB Compression    | P0.1dB          | V CTL = -5V/0V                |       |    27 |       | dBm    |
-|                             |                 | V CTL = -3V/0V                |       |    21 |       | dBm    |
-| Input Third-Order Intercept | IP3             | 10 dBmper tone, 1 MHz spacing |       |       |       |        |
-|                             |                 | V CTL = -5V/0V                |    40 |    45 |       | dBm    |
-|                             |                 | V CTL = -3V/0V                |       |    44 |       | dBm    |
-| DIGITAL CONTROL INPUTS      |                 |                               |       |       |       |        |
-| Voltage                     |                 |                               |       |       |       |        |
-| Low                         | V INL           |                               |  -0.2 |       |     0 | V      |
-| High                        | V INH           |                               |    -5 |       |    -3 | V      |
-| Current                     | I CTL           |                               |       |       |       |        |
-| Low                         | I INL           | V CTL = 0V                    |       |     3 |       | µA     |
-| High                        | I INH           | V CTL = -5V to -3V            |       |    10 |       | µA     |
+| Parameter | Symbol | Test Conditions/Comments | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| BROADBAND FREQUENCY RANGE | f |  | 0.1 |  | 20 | GHz |
+| INSERTION LOSS |  | 0.1 GHz to 10 GHz |  | 1.6 | 2.2 | dB |
+|  |  | 0.1 GHz to 20 GHz |  | 2.0 | 2.7 | dB |
+| ISOLATION |  |  |  |  |  |  |
+| BetweenRFCandRF1toRF2 |  | 0.1 GHz to 10 GHz | 47 | 52 |  | dB |
+|  |  | 0.1 GHz to 20 GHz | 35 | 40 |  | dB |
+| RETURN LOSS |  | 0.1 GHz to 20 GHz |  |  |  |  |
+| RFC |  |  | 9 | 12 |  | dB |
+| RF1 and RF2 |  |  |  |  |  |  |
+| On State |  |  | 13 | 18 |  | dB |
+| Off State |  |  | 8 | 11 |  | dB |
+| SWITCHING CHARACTERISTICS |  |  |  |  |  |  |
+| Rise and Fall Time | t RISE , t FALL | 10% to 90% of RF output |  | 3 |  | ns |
+| On and Off Time | t ON , t OFF | 50%V CTL to 90% of RF output |  | 10 |  | ns |
+| INPUT LINEARITY |  | 0.5 GHz to 20 GHz |  |  |  |  |
+| Input 1 dB Compression | P1dB | V CTL = -5V/0V | 22 | 29 |  | dBm |
+|  |  | V CTL = -3V/0V |  | 24 |  | dBm |
+| Input 0.1 dB Compression | P0.1dB | V CTL = -5V/0V |  | 27 |  | dBm |
+|  |  | V CTL = -3V/0V |  | 21 |  | dBm |
+| Input Third-Order Intercept | IP3 | 10 dBmper tone, 1 MHz spacing |  |  |  |  |
+|  |  | V CTL = -5V/0V | 40 | 45 |  | dBm |
+|  |  | V CTL = -3V/0V |  | 44 |  | dBm |
+| DIGITAL CONTROL INPUTS |  |  |  |  |  |  |
+| Voltage |  |  |  |  |  |  |
+| Low | V INL |  | -0.2 |  | 0 | V |
+| High | V INH |  | -5 |  | -3 | V |
+| Current | I CTL |  |  |  |  |  |
+| Low | I INL | V CTL = 0V |  | 3 |  | µA |
+| High | I INH | V CTL = -5V to -3V |  | 10 |  | µA |
 
 <!-- image -->
 
@@ -156,24 +156,24 @@ Table 1.
 
 Table 2.
 
-| Parameter                                            | Rating                |
-|------------------------------------------------------|-----------------------|
-| V CTL                                                | -7.5 V dc to +0.5 V   |
-| RF Input Power (f = 0.5 GHz to 20 GHz, T DIE = 85°C) |                       |
-| V CTL = -5 V/0 V                                     |                       |
-| Through Path                                         | 27dBm                 |
-| Terminated Path                                      | 25dBm                 |
-| Hot Switching                                        | 23dBm                 |
-| V CTL = -3 V/0 V                                     |                       |
-| Through Path                                         | 21dBm                 |
-| Terminated Path                                      | 19dBm                 |
-| Hot Switching                                        | 17dBm                 |
-| Temperature                                          |                       |
-| Channel                                              | 150°C                 |
-| Storage                                              | -65°C to +150°C       |
-| Operating                                            | -55°C to +85°C        |
-| ESD(Electrostatic Discharge) Sensitivity             |                       |
-| Human Body Model (HBM)                               | Class 0, passed 150 V |
+| Parameter | Rating |
+| - | - |
+| V CTL | -7.5 V dc to +0.5 V |
+| RF Input Power (f = 0.5 GHz to 20 GHz, T DIE = 85°C) |  |
+| V CTL = -5 V/0 V |  |
+| Through Path | 27dBm |
+| Terminated Path | 25dBm |
+| Hot Switching | 23dBm |
+| V CTL = -3 V/0 V |  |
+| Through Path | 21dBm |
+| Terminated Path | 19dBm |
+| Hot Switching | 17dBm |
+| Temperature |  |
+| Channel | 150°C |
+| Storage | -65°C to +150°C |
+| Operating | -55°C to +85°C |
+| ESD(Electrostatic Discharge) Sensitivity |  |
+| Human Body Model (HBM) | Class 0, passed 150 V |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -183,11 +183,11 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 θJC is the junction to case bottom (channel to package bottom) thermal resistance.
 
-| Table 3. Package Option   |   θ JC | Unit   |
-|---------------------------|--------|--------|
-| C-10-9                    |        |        |
-| Through Path              |    118 | °C/W   |
-| Terminated Path           |    200 | °C/W   |
+| Table 3. Package Option | θ JC | Unit |
+| - | - | - |
+| C-10-9 |  |  |
+| Through Path | 118 | °C/W |
+| Terminated Path | 200 | °C/W |
 
 ## ESD CAUTION
 
@@ -201,14 +201,14 @@ Figure 2. Pin Configuration
 
 Table 4. Pin Function Descriptions 1
 
-| Pin No.     | Mnemonic   | Description                                                                                                                    |
-|-------------|------------|--------------------------------------------------------------------------------------------------------------------------------|
-| 1           | RF1        | RFThrow Pad 1. This pad is dc-coupled and matched to 50 Ω. Blocking capacitors are required if the RF line potential ≠ 0 V.    |
-| 2, 5, 8, 10 | CTRLA      | Control Input A. See Figure 4 for the interface schematic.                                                                     |
-| 3, 6, 9     | CTRLB      | Control Input B. See Figure 4 for the interface schematic.                                                                     |
-| 4           | RFC        | RF CommonPad.This pad is dc-coupled and matched to 50 Ω. Blocking capacitors are required if the RF line potential ≠ 0 V.      |
-| 7           | RF2        | RFThrow Pad 2. This pad is dc-coupled and matched to 50 Ω. Blocking capacitors are required if the RF line potential ≠ to 0 V. |
-| Die Bottom  | GND        | Die bottom must be connected to RF ground.                                                                                     |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RF1 | RFThrow Pad 1. This pad is dc-coupled and matched to 50 Ω. Blocking capacitors are required if the RF line potential ≠ 0 V. |
+| 2, 5, 8, 10 | CTRLA | Control Input A. See Figure 4 for the interface schematic. |
+| 3, 6, 9 | CTRLB | Control Input B. See Figure 4 for the interface schematic. |
+| 4 | RFC | RF CommonPad.This pad is dc-coupled and matched to 50 Ω. Blocking capacitors are required if the RF line potential ≠ 0 V. |
+| 7 | RF2 | RFThrow Pad 2. This pad is dc-coupled and matched to 50 Ω. Blocking capacitors are required if the RF line potential ≠ to 0 V. |
+| Die Bottom | GND | Die bottom must be connected to RF ground. |
 
 ## INTERFACE SCHEMATICS
 
@@ -280,11 +280,11 @@ Depending on the logic level applied to the CTRLx pads, one RF path is in the in
 
 Table 5. Control Voltage Truth Table
 
-| Digital Control Input   | Digital Control Input   | RF Paths            | RF Paths            |
-|-------------------------|-------------------------|---------------------|---------------------|
-| CTRLA                   | CTRLB                   | RF1 to RFC          | RF2 to RFC          |
-| High                    | Low                     | Insertion loss (on) | Isolation (off)     |
-| Low                     | High                    | Isolation (off)     | Insertion loss (on) |
+| Digital Control Input | Digital Control Input | RF Paths | RF Paths |
+| - | - | - | - |
+| CTRLA | CTRLB | RF1 to RFC | RF2 to RFC |
+| High | Low | Insertion loss (on) | Isolation (off) |
+| Low | High | Isolation (off) | Insertion loss (on) |
 
 The ideal power-up sequence is as follows:
 
@@ -336,10 +336,10 @@ Figure 15. Die Assembly Diagram
 
 Figure 16. 10-Pad Bare Die [CHIP] (C-10-9) Dimensions shown in millimeters
 
-| Model 1, 2   | Temperature Range   | Package Description    | Package Option   |
-|--------------|---------------------|------------------------|------------------|
-| HMC347A      | -55°C to +85°C      | 10-Pad Bare Die [CHIP] | C-10-9           |
-| HMC347A-SX   | -55°C to +85°C      | 10-Pad Bare Die [CHIP] | C-10-9           |
+| Model 1, 2 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| HMC347A | -55°C to +85°C | 10-Pad Bare Die [CHIP] | C-10-9 |
+| HMC347A-SX | -55°C to +85°C | 10-Pad Bare Die [CHIP] | C-10-9 |
 
 ## ORDERING GUIDE
 

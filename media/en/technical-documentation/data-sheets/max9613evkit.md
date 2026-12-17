@@ -17,36 +17,36 @@ The MAX9613 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9613EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                            |
-|----------------|-------|------------------------------------------------------------------------|
-| C1             |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K  |
-| C2             |     1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
-| C3, C4, C8, C9 |     0 | Not installed, ceramic capacitors (0805)                               |
-| GND            |     2 | Black multipurpose test points                                         |
-| INM, INP, OUTA |     3 | White multipurpose test points                                         |
-| JU1            |     1 | 2-pin header                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104K |
+| C2 | 1 | 4.7 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C3, C4, C8, C9 | 0 | Not installed, ceramic capacitors (0805) |
+| GND | 2 | Black multipurpose test points |
+| INM, INP, OUTA | 3 | White multipurpose test points |
+| JU1 | 1 | 2-pin header |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| JU2           |     1 | 3-pin header                                                                          |
-| R1, R2        |     2 | 1k I Q 1% resistors (0805)                                                            |
-| R5            |     1 | 10k I Q 1% resistor (0805)                                                            |
-| R6, R8        |     2 | 0 I Q                                                                                 |
-| VDD           |     1 | Red multipurpose test point                                                           |
-| U1            |     1 | Single low-power, rail-to-rail I/O op amp (6 SC70) Maxim MAX9613AXT+ (Top Mark: +ADK) |
-| -             |     2 | Shunts                                                                                |
-| -             |     1 | PCB: MAX9613 EVALUATION KIT+                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2 | 1 | 3-pin header |
+| R1, R2 | 2 | 1k I Q 1% resistors (0805) |
+| R5 | 1 | 10k I Q 1% resistor (0805) |
+| R6, R8 | 2 | 0 I Q |
+| VDD | 1 | Red multipurpose test point |
+| U1 | 1 | Single low-power, rail-to-rail I/O op amp (6 SC70) Maxim MAX9613AXT+ (Top Mark: +ADK) |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX9613 EVALUATION KIT+ |
 
 ## Component Supplier
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note:
@@ -81,12 +81,12 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. EV Kit Jumper Descriptions (JU1, JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                              |
-|----------|------------------|------------------------------------------|
-| JU1      | 1-2*             | Connects the INM test point to GND.      |
-| JU1      | Open             | Isolates the INM test point from GND.    |
-| JU2      | 1-2*             | Connects SHDN to VDD (normal operation). |
-| JU2      | 2-3              | Connects SHDN to GND (shutdown).         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the INM test point to GND. |
+| JU1 | Open | Isolates the INM test point from GND. |
+| JU2 | 1-2* | Connects SHDN to VDD (normal operation). |
+| JU2 | 2-3 | Connects SHDN to GND (shutdown). |
 
 * Default position.
 
@@ -194,9 +194,9 @@ Figure 8. MAX9613 EV Kit PCB Layout-Solder Side&gt;
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

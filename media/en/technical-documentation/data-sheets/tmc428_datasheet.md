@@ -109,12 +109,12 @@ The TMC428 is available in three different package variants, qualified for the i
 
 Table 3-1: TMC428 package variants
 
-| part number   | Package                                                                                                                              | JEDEC Drawing     |
-|---------------|--------------------------------------------------------------------------------------------------------------------------------------|-------------------|
-| TMC428-I      | SSOP16 - 150 mils, 16 pins, plastic package, industrial (-40°C ... +85°C) RoHS compliant since date code 0424 (YYWW =WW 24 / 2004)   | MO-137 (150 mils) |
-| TMC428-PI24   | SOP24 - 300 mils, 24 pins, plastic package, industrial (-40°C ... +85°C) RoHS compliant since date code 0518 (YYWW =WW 18 / 2005)    | MS-013 (300 mils) |
-| TMC428-A      | SSOP16 - 150 mils, 16 pins, plastic package, automotive (-40°C ... +125°C)                                                           | MO-137 (150 mils) |
-| TMC428-DI20   | DIL20 - 300 mils, 20 pins, plastic package, industrial (-40°C ... +85°C) [ This package variant is not recommended for new designs ] | MS-001 (300 mils) |
+| part number | Package | JEDEC Drawing |
+| - | - | - |
+| TMC428-I | SSOP16 - 150 mils, 16 pins, plastic package, industrial (-40°C ... +85°C) RoHS compliant since date code 0424 (YYWW =WW 24 / 2004) | MO-137 (150 mils) |
+| TMC428-PI24 | SOP24 - 300 mils, 24 pins, plastic package, industrial (-40°C ... +85°C) RoHS compliant since date code 0518 (YYWW =WW 18 / 2005) | MS-013 (300 mils) |
+| TMC428-A | SSOP16 - 150 mils, 16 pins, plastic package, automotive (-40°C ... +125°C) | MO-137 (150 mils) |
+| TMC428-DI20 | DIL20 - 300 mils, 20 pins, plastic package, industrial (-40°C ... +85°C) [ This package variant is not recommended for new designs ] | MS-001 (300 mils) |
 
 ## 4 Pinning
 
@@ -128,28 +128,28 @@ Figure 4-1: TMC428 pin out (* the DIL20 package variant is not recommended for n
 
 Table 4-1: TMC428 pin out (* the DIL20 package variant is not recommended for new designs )
 
-| Pin          | SSOP16   | SOP24         | DIL20*   | In/Out   | Description                                                                                                                                                                                                                                                    |
-|--------------|----------|---------------|----------|----------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Reset        | -        | -             | -        | -        | internal power-on reset                                                                                                                                                                                                                                        |
-| CLK          | 5        | 7             | 11       | I        | clock input                                                                                                                                                                                                                                                    |
-| nSCS_C       | 6        | 9             | 13       | I        | low active SPI chip select input driven from µC                                                                                                                                                                                                                |
-| SCK_C        | 7        | 10            | 14       | I        | serial data clock input driven from µC                                                                                                                                                                                                                         |
-| SDI_C        | 8        | 11            | 15       | I        | serial data input driven from µC                                                                                                                                                                                                                               |
-| SDO_C / nINT | 9        | 14            | 16       | O        | serial data output to µC input / multiplexed nINTERRUPT output if communication with µC is idle (resp. nSCS_C = 1) Important Note: SDO_C will never be high impedance, but this function can added with a single gate 74HCT1G125 (pls. refer Figure 4, page 9) |
-| nSCS_S       | 12       | 17            | 19       | O        | SPI chip select signal to stepper motor driving chain                                                                                                                                                                                                          |
-| nSCS2        | -        | 18            | 20       | O        | SPI chip select signal (SOP24 & DIL20 package only)                                                                                                                                                                                                            |
-| nSCS3        | -        | 19            | 1        | O        | SPI chip select signal (SOP24 & DIL20 package only)                                                                                                                                                                                                            |
-| SCK_S        | 11       | 16            | 18       | O        | serial data clock output to SPI stepper motor driver chain                                                                                                                                                                                                     |
-| SDO_S        | 10       | 15            | 17       | O        | serial data output to SPI stepper motor driver chain                                                                                                                                                                                                           |
-| SDI_S        | 16       | 23            | 5        | I        | serial data input from SPI stepper motor driver chain Note: pull-up/-down resistor at SDI_S avoids high impedance                                                                                                                                              |
-| REF1         | 1        | 2             | 6        | I        | reference switch input 1                                                                                                                                                                                                                                       |
-| REF2         | 2        | 3             | 7        | I        | reference switch input 2                                                                                                                                                                                                                                       |
-| REF3         | 3        | 4             | 8        | I        | reference switch input 3                                                                                                                                                                                                                                       |
-| V5           | 13       | 5, 20         | 2, 9     |          | +5V supply / +3.3V supply                                                                                                                                                                                                                                      |
-| V33          | 14       | 21            | 3        |          | 470 nF ceramic capacitor pin / +3.3V supply                                                                                                                                                                                                                    |
-| GND          | 15       | 8, 22         | 4, 12    |          | ground                                                                                                                                                                                                                                                         |
-| TEST         | 4        | 6             | 10       | I        | must be connected to GND as close as possible to the chip                                                                                                                                                                                                      |
-| n.c.         | -        | 1, 12, 13, 24 | -        | -        | not connected                                                                                                                                                                                                                                                  |
+| Pin | SSOP16 | SOP24 | DIL20* | In/Out | Description |
+| - | - | - | - | - | - |
+| Reset | - | - | - | - | internal power-on reset |
+| CLK | 5 | 7 | 11 | I | clock input |
+| nSCS_C | 6 | 9 | 13 | I | low active SPI chip select input driven from µC |
+| SCK_C | 7 | 10 | 14 | I | serial data clock input driven from µC |
+| SDI_C | 8 | 11 | 15 | I | serial data input driven from µC |
+| SDO_C / nINT | 9 | 14 | 16 | O | serial data output to µC input / multiplexed nINTERRUPT output if communication with µC is idle (resp. nSCS_C = 1) Important Note: SDO_C will never be high impedance, but this function can added with a single gate 74HCT1G125 (pls. refer Figure 4, page 9) |
+| nSCS_S | 12 | 17 | 19 | O | SPI chip select signal to stepper motor driving chain |
+| nSCS2 | - | 18 | 20 | O | SPI chip select signal (SOP24 & DIL20 package only) |
+| nSCS3 | - | 19 | 1 | O | SPI chip select signal (SOP24 & DIL20 package only) |
+| SCK_S | 11 | 16 | 18 | O | serial data clock output to SPI stepper motor driver chain |
+| SDO_S | 10 | 15 | 17 | O | serial data output to SPI stepper motor driver chain |
+| SDI_S | 16 | 23 | 5 | I | serial data input from SPI stepper motor driver chain Note: pull-up/-down resistor at SDI_S avoids high impedance |
+| REF1 | 1 | 2 | 6 | I | reference switch input 1 |
+| REF2 | 2 | 3 | 7 | I | reference switch input 2 |
+| REF3 | 3 | 4 | 8 | I | reference switch input 3 |
+| V5 | 13 | 5, 20 | 2, 9 |  | +5V supply / +3.3V supply |
+| V33 | 14 | 21 | 3 |  | 470 nF ceramic capacitor pin / +3.3V supply |
+| GND | 15 | 8, 22 | 4, 12 |  | ground |
+| TEST | 4 | 6 | 10 | I | must be connected to GND as close as possible to the chip |
+| n.c. | - | 1, 12, 13, 24 | - | - | not connected |
 
 ## 5 Functional Description and Block Diagram
 
@@ -209,32 +209,32 @@ To switch to the next motor, an additional bit called next motor bit (NxM-Bit) i
 
 Table 6-1: Timing characteristics of the serial microcontroller interface
 
-| Symbol      | Parameter                                   | Min              | Typ   | Max   | Unit        |
-|-------------|---------------------------------------------|------------------|-------|-------|-------------|
-| tSUCSC      | Setup Clocks for nSCS_C                     | 3                |       |       | CLK periods |
-| tHDCSC      | Hold Clocks for nSCS_C                      | 3                |       |       | CLK periods |
-| tSCKCL      | Serial Clock Low                            | 3                |       |       | CLK periods |
-| tSCKCH      | Serial Clock High                           | 3                |       |       | CLK periods |
-| tSD         | SDO_C valid after SCK_C low                 | 2.5              |       | 3.5   | CLK periods |
-| tIS         | nINTERRUPT status valid after nSCS_C low    | 2.5              |       |       | CLK periods |
-| tSI         | SDO_C valid after nSCS_C high               |                  |       | 4.5   | CLK periods |
-| tDAMAGRAMuC | Datagram Length                             | 3+3 + 32*6 = 198 |       |       | CLK periods |
-| tDAMAGRAMuC | Datagram Length                             | 12.375           |       |       | µs          |
-| fCLK        | Clock Frequency                             | 0                |       | 16    | MHz         |
-| tCLK        | Clock Period tCLK = 1 / fCLK                | 62.5             |       |       | ns          |
-| tPD         | CLK-rising-edge-to-Output Propagation Delay |                  | 5     |       | ns          |
+| Symbol | Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| tSUCSC | Setup Clocks for nSCS_C | 3 |  |  | CLK periods |
+| tHDCSC | Hold Clocks for nSCS_C | 3 |  |  | CLK periods |
+| tSCKCL | Serial Clock Low | 3 |  |  | CLK periods |
+| tSCKCH | Serial Clock High | 3 |  |  | CLK periods |
+| tSD | SDO_C valid after SCK_C low | 2.5 |  | 3.5 | CLK periods |
+| tIS | nINTERRUPT status valid after nSCS_C low | 2.5 |  |  | CLK periods |
+| tSI | SDO_C valid after nSCS_C high |  |  | 4.5 | CLK periods |
+| tDAMAGRAMuC | Datagram Length | 3+3 + 32*6 = 198 |  |  | CLK periods |
+| tDAMAGRAMuC | Datagram Length | 12.375 |  |  | µs |
+| fCLK | Clock Frequency | 0 |  | 16 | MHz |
+| tCLK | Clock Period tCLK = 1 / fCLK | 62.5 |  |  | ns |
+| tPD | CLK-rising-edge-to-Output Propagation Delay |  | 5 |  | ns |
 
 Table 6-2: Timing characteristics of the serial stepper motor driver interface
 
-| Symbol       | Parameter                        | Min             | Typ   | Max                   | Unit        |
-|--------------|----------------------------------|-----------------|-------|-----------------------|-------------|
-| tSUSCSdrv    |                                  | 8               | 16    | 256                   | CLK periods |
-| tHDSCSdrv    |                                  | 8               | 16    | 256                   | CLK periods |
-| tCKSL        |                                  | 8               | 16    | 256                   | CLK periods |
-| tCKSH        |                                  | 8               | 16    | 256                   | CLK periods |
-| tDAMAGRAMdrv | Datagram Length                  | 8+8+1*16+8+8=48 |       | 512+64*512+512= 33792 | CLK periods |
-| tDAMAGRAMdrv | Datagram Length @ fCLK = 16 MHz  | 3               |       | 2112                  | µs          |
-| tPD          | CLK-rising-edge to Outputs Delay |                 | 5     |                       | ns          |
+| Symbol | Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| tSUSCSdrv |  | 8 | 16 | 256 | CLK periods |
+| tHDSCSdrv |  | 8 | 16 | 256 | CLK periods |
+| tCKSL |  | 8 | 16 | 256 | CLK periods |
+| tCKSH |  | 8 | 16 | 256 | CLK periods |
+| tDAMAGRAMdrv | Datagram Length | 8+8+1*16+8+8=48 |  | 512+64*512+512= 33792 | CLK periods |
+| tDAMAGRAMdrv | Datagram Length @ fCLK = 16 MHz | 3 |  | 2112 | µs |
+| tPD | CLK-rising-edge to Outputs Delay |  | 5 |  | ns |
 
 The timing of the serial driver interface is programmable in a wide range. The clock divider provides 16 up to 512 clock cycles (tCLK) for a serial driver interface data clock period. The default duration of a clock period (tSCKCL+tSCKCH) of the signal nSCS\_S is 16+16=32 clock periods of the clock signal CLK. The minimal duration of a serial interface clock period (tSCKCL+tSCKCH) is 8+8=16 clock cycles of  signal  CLK  as  outlined  in  Figure  6-3.  Also,  the  polarities  of  the  signals  nSCS\_S  and  SCK\_S  are programmable to use driver chips from other vendors with inverted polarities without additional glue logic.  The input SDI\_S of the serial driver interface must always be driven to a defined level. So, to avoid  high  impedance  ('Z')  at  that  input  pin  while  the  stepper  motor  driver  chain  is  idle,  a  pull-up resistor or a pull-down resistor of 10 K is required at that input.
 
@@ -290,15 +290,15 @@ The address space is partitioned in different ranges. Each of the up to three st
 
 Table 7-1: TMC428 address space partitions
 
-| address ranges (incl. RRS)   | address ranges (incl. RRS)   | address ranges (incl. RRS)   | assignment                                             | assignment                   |
-|------------------------------|------------------------------|------------------------------|--------------------------------------------------------|------------------------------|
-| %000 0000                    | . . .                        | %000 1111                    | 16 registers for stepper motor #1                      | registers with up to 24 bits |
-| %001 0000                    | . . .                        | %001 1111                    | 16 registers for stepper motor #2                      | registers with up to 24 bits |
-| %010 0000                    | . . .                        | %010 1111                    | 16 registers for stepper motor #3                      | registers with up to 24 bits |
-| %011 0000                    | . . .                        | %011 1110                    | 15 common registers                                    | registers with up to 24 bits |
-|                              |                              | %011 1111                    | 1 global parameter register                            | registers with up to 24 bits |
-| %100 0000                    | . . .                        | %101 1111                    | 32 addresses of 2x6 bit for driver chain configuration | RAM 128x6 bit                |
-| %110 0000                    | . . .                        | %111 1111                    | 32 addresses of 2x6 bit for icrostep table             | RAM 128x6 bit                |
+| address ranges (incl. RRS) | address ranges (incl. RRS) | address ranges (incl. RRS) | assignment | assignment |
+| - | - | - | - | - |
+| %000 0000 | . . . | %000 1111 | 16 registers for stepper motor #1 | registers with up to 24 bits |
+| %001 0000 | . . . | %001 1111 | 16 registers for stepper motor #2 | registers with up to 24 bits |
+| %010 0000 | . . . | %010 1111 | 16 registers for stepper motor #3 | registers with up to 24 bits |
+| %011 0000 | . . . | %011 1110 | 15 common registers | registers with up to 24 bits |
+|  |  | %011 1111 | 1 global parameter register | registers with up to 24 bits |
+| %100 0000 | . . . | %101 1111 | 32 addresses of 2x6 bit for driver chain configuration | RAM 128x6 bit |
+| %110 0000 | . . . | %111 1111 | 32 addresses of 2x6 bit for icrostep table | RAM 128x6 bit |
 
 The stepper motors are controlled directly by writing motion parameters into associated registers. Only one register write access is necessary to change a target motion parameter. E.g. to change the target position  of  one  stepper  motor,  the  microcontroller  has  to  send  only  one  32  bit  datagram  to  the TMC428. The same is true for changing a target velocity. Some parameters are packed together in a single  data  word  at  a  single  address.  Those  parameters-  initialized  once  and  unchanged  during operation -have to be changed commonly. Access to on-chip RAM addresses concern two successive RAM addresses. So, always two data words are modified with each write access to the on-chip RAM. Once initialized after power-up, the content of the RAM is usually left unchanged.
 
@@ -398,16 +398,16 @@ These parameters represent current scaling values  Is  and are applied to the mo
 
 Table 8-1: Coil current scale factors
 
-|   i_scale |   i_scale |   i_scale | I s   | I s    | I s   |
-|-----------|-----------|-----------|-------|--------|-------|
-|         0 |         0 |         0 | 1     | = 100  | %     |
-|         0 |         0 |         1 | 1 / 8 | = 12.5 | %     |
-|         0 |         1 |         0 | 2 / 8 | = 25   | %     |
-|         0 |         1 |         1 | 3 / 8 | = 37.5 | %     |
-|         1 |         0 |         0 | 4 / 8 | = 50   | %     |
-|         1 |         0 |         1 | 5 / 8 | = 62.5 | %     |
-|         1 |         1 |         0 | 6 / 8 | = 75   | %     |
-|         1 |         1 |         1 | 7 / 8 | = 87.5 | %     |
+| i_scale | i_scale | i_scale | I s | I s | I s |
+| - | - | - | - | - | - |
+| 0 | 0 | 0 | 1 | = 100 | % |
+| 0 | 0 | 1 | 1 / 8 | = 12.5 | % |
+| 0 | 1 | 0 | 2 / 8 | = 25 | % |
+| 0 | 1 | 1 | 3 / 8 | = 37.5 | % |
+| 1 | 0 | 0 | 4 / 8 | = 50 | % |
+| 1 | 0 | 1 | 5 / 8 | = 62.5 | % |
+| 1 | 1 | 0 | 6 / 8 | = 75 | % |
+| 1 | 1 | 1 | 7 / 8 | = 87.5 | % |
 
 Important Notes: The maximum current scaling factor 1 is selected by i\_scale = %000. This is the power-on default. The minimum current scaling factor 1/8 = 0.125 is selected by i\_scale = %001. The current scaling factor Is proportionally  reduces the effective number of micro steps per full step. For example,  with i\_scale =  %100  (=  4/8  =  50%)  the  number  of  effective  micro  steps  per  full  step  is halved.
 
@@ -417,11 +417,11 @@ Table 8-2: Current scale selection scheme
 
 <!-- image -->
 
-| v = 0   |                               | I s := is_v0    |
-|---------|-------------------------------|-----------------|
-| v ≠ 0   | a threshold > 1023            | I s := is_aleat |
-| v ≠ 0   | &#124; a &#124; ≤ a threshold | I s := is_aleat |
-| v ≠ 0   | &#124; a &#124; > a threshold | I s := is_agtat |
+| v = 0 |  | I s := is_v0 |
+| - | - | - |
+| v ≠ 0 | a threshold > 1023 | I s := is_aleat |
+| v ≠ 0 | &#124; a &#124; ≤ a threshold | I s := is_aleat |
+| v ≠ 0 | &#124; a &#124; > a threshold | I s := is_agtat |
 
 The automatic motion dependent current scale feature of the TMC428 is provided primarily for micro step operation. It may also be applied for full step or half step drivers, if those provide current control bits. For those drivers, one could initialize the micro step table with a constant function, square function or sine wave using the two most significant DAC bits.
 
@@ -525,12 +525,12 @@ The  bit  called lp (latched  position)  is  a  read  only  status  bit.  The  c
 
 Table 8-3 - Outline of TMC428 motion modes
 
-| ramp_mode   | mode          | function                                                                           |
-|-------------|---------------|------------------------------------------------------------------------------------|
-| %00         | RAMP_MODE     | default mode for positioning applications with trapezoidal ramp                    |
-| %01         | SOFT_MODE     | similar to RAMP_MODE, but with soft target position approaching                    |
-| %10         | VELOCITY_MODE | mode for velocity control applications, change of velocities with linear ramps     |
-| %11         | HOLD_MODE     | velocity is controlled by the microcontroller, motion parameter limits are ignored |
+| ramp_mode | mode | function |
+| - | - | - |
+| %00 | RAMP_MODE | default mode for positioning applications with trapezoidal ramp |
+| %01 | SOFT_MODE | similar to RAMP_MODE, but with soft target position approaching |
+| %10 | VELOCITY_MODE | mode for velocity control applications, change of velocities with linear ramps |
+| %11 | HOLD_MODE | velocity is controlled by the microcontroller, motion parameter limits are ignored |
 
 The  mode  called RAMP\_MODE is  provided  as  the  default  mode  for  positioning  tasks,  while  the VELOCITY\_MODE is for applications, where stepper motors have to be driven precisely with constant velocity. The SOFT\_MODE is similar to the standard RAMP\_MODE except that the target position is approached exponentially reduced velocity. This feature can be useful for applications where vibrations at  the  target  position  have  to  be  minimized.  The HOLD\_MODE is  provided  for  motion  control applications, where the ramp generation is completely controlled by the microcontroller.
 
@@ -544,18 +544,18 @@ Figure 8-4: Left switch and right switch for reference search and automatic stop
 
 Table 8-4: Reference switch configuration bits (ref\_conf)
 
-| ref_conf mnemonic   | function   | function                                                                                                                                                  |
-|---------------------|------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------|
-| DISABLE_STOP_L      | 0 :        | Stops a motor if velocity is negative ( v_actual < 0) and the left reference switch becomes active.                                                       |
-|                     | 1 :        | Left reference switch is disabled as a an automatic stop switch.                                                                                          |
-| DISABLE_STOP_R      | 0 :        | Stops a motor if velocity is positive ( v_actual > 0) and the right reference switch becomes active.                                                      |
-|                     | 1 :        | Right reference switch is disabled as an automatic stop switch.                                                                                           |
-| SOFT_STOP           | 0 :        | Stopping takes place immediately, motion parameter limits are ignored.                                                                                    |
-|                     | 1 :        | Stopping takes place in consideration of motion parameter limits, stops with linear ramp.                                                                 |
-| REF_RnL             | 0 :        | The left reference switch controls reference switch functions.                                                                                            |
-|                     | 1 :        | The right (not left) reference switch controls reference switch functions.                                                                                |
-| lp                  | 0 :        | This is the power-on default of the lp (latched position waiting) bit.                                                                                    |
-|                     | 1 :        | x_latched has been initialized by a write access to latch the position on a change of the reference switch. It is set to '0' after a position is latched. |
+| ref_conf mnemonic | function | function |
+| - | - | - |
+| DISABLE_STOP_L | 0 : | Stops a motor if velocity is negative ( v_actual < 0) and the left reference switch becomes active. |
+|  | 1 : | Left reference switch is disabled as a an automatic stop switch. |
+| DISABLE_STOP_R | 0 : | Stops a motor if velocity is positive ( v_actual > 0) and the right reference switch becomes active. |
+|  | 1 : | Right reference switch is disabled as an automatic stop switch. |
+| SOFT_STOP | 0 : | Stopping takes place immediately, motion parameter limits are ignored. |
+|  | 1 : | Stopping takes place in consideration of motion parameter limits, stops with linear ramp. |
+| REF_RnL | 0 : | The left reference switch controls reference switch functions. |
+|  | 1 : | The right (not left) reference switch controls reference switch functions. |
+| lp | 0 : | This is the power-on default of the lp (latched position waiting) bit. |
+|  | 1 : | x_latched has been initialized by a write access to latch the position on a change of the reference switch. It is set to '0' after a position is latched. |
 
 Note: Definition of the reference switch by the configuration bit REF\_RnL has no effect on the stop function of the reference switches if DISABLE\_STOP\_L='0' respectively DISABLE\_STOP\_R='0' . The bit REF\_RnL (reference switch Right not Left) defines which switch is the reference switch: If set to '1', the right, else (set to '0') the left one is the reference switch.
 
@@ -577,16 +577,16 @@ Demultiplexing of the multiplexed interrupt status signal at the pin SDO\_C / nI
 
 Table 8-6: interrupt bit mnemonics
 
-| interrupt bit mnemonic   | function                                                                                             |
-|--------------------------|------------------------------------------------------------------------------------------------------|
-| INT_POS_END              | stepper motor reached target position                                                                |
-| INT_REF_WRONG            | reference switch signal was active outside the reference switch tolerance range ( dx_ref_tolerance ) |
-| INT_REF_MISS             | reference switch signal missing at null position                                                     |
-| INT_STOP                 | stop forced by reference switch during motion                                                        |
-| INT_STOP_LEFT_LOW        | high to low transition of left reference switch                                                      |
-| INT_STOP_RIGHT_LOW       | high to low transition of right reference switch                                                     |
-| INT_STOP_LEFT_HIGH       | low to high transition of left reference switch                                                      |
-| INT_STOP_RIGHT_HIGH      | low to high transition of right reference switch                                                     |
+| interrupt bit mnemonic | function |
+| - | - |
+| INT_POS_END | stepper motor reached target position |
+| INT_REF_WRONG | reference switch signal was active outside the reference switch tolerance range ( dx_ref_tolerance ) |
+| INT_REF_MISS | reference switch signal missing at null position |
+| INT_STOP | stop forced by reference switch during motion |
+| INT_STOP_LEFT_LOW | high to low transition of left reference switch |
+| INT_STOP_RIGHT_LOW | high to low transition of right reference switch |
+| INT_STOP_LEFT_HIGH | low to high transition of left reference switch |
+| INT_STOP_RIGHT_HIGH | low to high transition of right reference switch |
 
 Table 8-7: interrupt register &amp; interrupt mask
 
@@ -612,16 +612,16 @@ The constant 29 within the exponent is because 2^29 = 2^5 * 2^5 * 2^8 * 2^11 = 3
 
 Table 8-8: micro step resolution selection (usrs) parameter
 
-|   usrs |   usrs |   usrs |   [microsteps / full step] | significant DAC bits (controlling current amplitude)   | comment                                |
-|--------|--------|--------|----------------------------|--------------------------------------------------------|----------------------------------------|
-|      0 |      0 |      0 |                          1 | -                                                      | full step (constant current amplitude) |
-|      0 |      0 |      1 |                          2 | 5 (MSB)                                                | half step                              |
-|      0 |      1 |      0 |                          4 | 5 (MSB), 4                                             | microstepping                          |
-|      0 |      1 |      1 |                          8 | 5 (MSB), 4, 3                                          | microstepping                          |
-|      1 |      0 |      0 |                         16 | 5 (MSB), 4, 3, 2                                       | microstepping                          |
-|      1 |      0 |      1 |                         32 | 5 (MSB), 4, 3, 2, 1                                    | microstepping                          |
-|      1 |      1 |      0 |                         64 | 5 (MSB), 4, 3, 2, 1, 0 (LSB)                           | microstepping                          |
-|      1 |      1 |      1 |                         64 | 5 (MSB), 4, 3, 2, 1, 0 (LSB)                           | microstepping                          |
+| usrs | usrs | usrs | [microsteps / full step] | significant DAC bits (controlling current amplitude) | comment |
+| - | - | - | - | - | - |
+| 0 | 0 | 0 | 1 | - | full step (constant current amplitude) |
+| 0 | 0 | 1 | 2 | 5 (MSB) | half step |
+| 0 | 1 | 0 | 4 | 5 (MSB), 4 | microstepping |
+| 0 | 1 | 1 | 8 | 5 (MSB), 4, 3 | microstepping |
+| 1 | 0 | 0 | 16 | 5 (MSB), 4, 3, 2 | microstepping |
+| 1 | 0 | 1 | 32 | 5 (MSB), 4, 3, 2, 1 | microstepping |
+| 1 | 1 | 0 | 64 | 5 (MSB), 4, 3, 2, 1, 0 (LSB) | microstepping |
+| 1 | 1 | 1 | 64 | 5 (MSB), 4, 3, 2, 1, 0 (LSB) | microstepping |
 
 The angular velocity of a stepper motor can be calculated based on the full step frequency Rfs[Hz] for a given number of full steps per rotation. Similar, the angular acceleration of a stepper motor can be calculated  based  on  the  change  of  full  step  frequency  per  second RFS[Hz]. The  three  bit  wide parameter usrs (micro ( µ ) s tep r esolution s election, where u represents µ ) determines the micro step resolution for its associated stepper motor according to Table 8-8. There is an individual set of 6 DAC bits provided for each of the two phases (coils) for current control to provide up to 64 micro steps per full  step.  Depending  on  the  micro  step  resolution,  a  subset  of  6  DAC  bits  is  significant.  Using  full stepping, the current amplitude is constant for both phases (coils) of a stepper motor and the polarity of one phase (coil) changes with each full step. The micro step counters are initialized to 0 during poweron  reset.  With  each  micro  step  an  associated  counter  accumulates  the  programmed  micro  step resolution value usrs .
 
@@ -697,12 +697,12 @@ Table 9-2: Global parameter LSMD (last stepper motor driver)
 
 <!-- image -->
 
-| LSMD     | number of stepper motor drivers   |
-|----------|-----------------------------------|
-| %00 (=0) | 1                                 |
-| %01 (=1) | 2                                 |
-| %10 (=2) | 3                                 |
-| %11 (=3) | NOT ALLOWED                       |
+| LSMD | number of stepper motor drivers |
+| - | - |
+| %00 (=0) | 1 |
+| %01 (=1) | 2 |
+| %10 (=2) | 3 |
+| %11 (=3) | NOT ALLOWED |
 
 Five  bits  are  used  to  control  signal  polarities.  The  polarity  of  the  selection  signal nSCS\_S for  the stepper motor driver chain is controlled by the polarity bit polarity\_nscs\_s. The nSCS\_S signal is low active if this bit is set to '0' and it is high active, if this bit is set to '1'.
 
@@ -740,13 +740,13 @@ Figure 9-5: Reference switch multiplexing with 74HC157 (refmux=1)
 
 Table 9-3: Association of reference inputs depending on configuration bits refmux &amp; mot1r
 
-| refmux   | mot1r   | motor 1     | motor 1      | motor 2     | motor 2      | motor 3     | motor 3      |
-|----------|---------|-------------|--------------|-------------|--------------|-------------|--------------|
-| refmux   | mot1r   | left switch | right switch | left switch | right switch | left switch | right switch |
-| 0        | 0       | REF1        | %            | REF2        | %            | REF3        | %            |
-| 0        | 1       | REF1        | REF3         | REF2        | %            | %           | %            |
-| 1        | 0       | REF1_LEFT   | REF1_RIGHT   | REF2_LEFT   | REF2_RIGHT   | REF3_LEFT   | REF3_RIGHT   |
-| 1        | 1       | REF1_LEFT   | REF1_RIGHT   | REF2_LEFT   | REF2_RIGHT   | REF3_LEFT   | REF3_RIGHT   |
+| refmux | mot1r | motor 1 | motor 1 | motor 2 | motor 2 | motor 3 | motor 3 |
+| - | - | - | - | - | - | - | - |
+| refmux | mot1r | left switch | right switch | left switch | right switch | left switch | right switch |
+| 0 | 0 | REF1 | % | REF2 | % | REF3 | % |
+| 0 | 1 | REF1 | REF3 | REF2 | % | % | % |
+| 1 | 0 | REF1_LEFT | REF1_RIGHT | REF2_LEFT | REF2_RIGHT | REF3_LEFT | REF3_RIGHT |
+| 1 | 1 | REF1_LEFT | REF1_RIGHT | REF2_LEFT | REF2_RIGHT | REF3_LEFT | REF3_RIGHT |
 
 If continuous\_update is '1', internal reference switch bits are updated periodically, even if all stepper motors are at rest. Additionally, the chip select signal nSCS\_S for  the  stepper motor driver chain is also the control signal for a multiplexer in case of using the reference switch multiplexing option (see Figure 9-5). So, the continuous\_update must be set to '1' if automatic stop by reference switches is enabled, if six multiplexed reference switches are used, and to get the states of reference switches while all stepper motors are at rest.
 
@@ -802,45 +802,45 @@ Which control signals are required in a given application, depends on the choice
 
 Figure 11-1: Serially transmitted control and status signals between TMC428 and driver chain
 
-| MNEMONIC   | PRIMARY SIGNAL CODE   | PRIMARY SIGNAL CODE   |                      |      |
-|------------|-----------------------|-----------------------|----------------------|------|
-| MNEMONIC   | hex                   | bin                   | FUNCTION             |      |
-| DAC_A_0    | $00                   | %00000                | DAC A, bit 0 (LSB)   | COIL |
-| DAC_A_1    | $01                   | %00001                | DAC A, bit 1         | COIL |
-| DAC_A_2    | $02                   | %00010                | DAC A, bit 2         | COIL |
-| DAC_A_3    | $03                   | %00011                | DAC A, bit 3         | COIL |
-| DAC_A_4    | $04                   | %00100                | DAC A, bit 4         | COIL |
-| DAC_A_5    | $05                   | %00101                | DAC A, bit 5 (MSB)   | COIL |
-| PH_A       | $06                   | %00110                | phase polarity bit A | COIL |
-| FD_A       | $07                   | %00111                | fast decay bit A     | COIL |
-| DAC_B_0    | $08                   | %01000                | DAC B, bit 0 (LSB)   | COIL |
-| DAC_B_1    | $09                   | %01001                | DAC B, bit 1         | COIL |
-| DAC_B_2    | $0A                   | %01010                | DAC B, bit 2         | COIL |
-| DAC_B_3    | $0B                   | %01011                | DAC B, bit 3         | COIL |
-| DAC_B_4    | $0C                   | %01100                | DAC B, bit 4         | COIL |
-| DAC_B_5    | $0D                   | %01101                | DAC B, bit 5 (MSB)   | COIL |
-| PH_B       | $0E                   | %01110                | phase polarity bit B | COIL |
-| FD_B       | $0F                   | %01111                | fast decay bit B     | COIL |
-| Zero       | $10                   | %10000                | constant '0'         | COIL |
+| MNEMONIC | PRIMARY SIGNAL CODE | PRIMARY SIGNAL CODE |  |  |
+| - | - | - | - | - |
+| MNEMONIC | hex | bin | FUNCTION |  |
+| DAC_A_0 | $00 | %00000 | DAC A, bit 0 (LSB) | COIL |
+| DAC_A_1 | $01 | %00001 | DAC A, bit 1 | COIL |
+| DAC_A_2 | $02 | %00010 | DAC A, bit 2 | COIL |
+| DAC_A_3 | $03 | %00011 | DAC A, bit 3 | COIL |
+| DAC_A_4 | $04 | %00100 | DAC A, bit 4 | COIL |
+| DAC_A_5 | $05 | %00101 | DAC A, bit 5 (MSB) | COIL |
+| PH_A | $06 | %00110 | phase polarity bit A | COIL |
+| FD_A | $07 | %00111 | fast decay bit A | COIL |
+| DAC_B_0 | $08 | %01000 | DAC B, bit 0 (LSB) | COIL |
+| DAC_B_1 | $09 | %01001 | DAC B, bit 1 | COIL |
+| DAC_B_2 | $0A | %01010 | DAC B, bit 2 | COIL |
+| DAC_B_3 | $0B | %01011 | DAC B, bit 3 | COIL |
+| DAC_B_4 | $0C | %01100 | DAC B, bit 4 | COIL |
+| DAC_B_5 | $0D | %01101 | DAC B, bit 5 (MSB) | COIL |
+| PH_B | $0E | %01110 | phase polarity bit B | COIL |
+| FD_B | $0F | %01111 | fast decay bit B | COIL |
+| Zero | $10 | %10000 | constant '0' | COIL |
 
 Table 11-1: Primary signal codes
 
-| One                                                   | $11   | %10001   | constant '1'                                          |
-|-------------------------------------------------------|-------|----------|-------------------------------------------------------|
-| Direction                                             | $12   | %10010   | 0 : up / 1 : down resp. counter clockwise / clockwise |
-| Step                                                  | $13   | %10011   | step bit for step/direction control of drivers        |
-| UNUSED (these codes might be used for future devices) | $14   | %10100   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
-| UNUSED (these codes might be used for future devices) | $15   | %10101   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
-| UNUSED (these codes might be used for future devices) | $16   | %10110   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
-| UNUSED (these codes might be used for future devices) | $17   | %10111   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
-| UNUSED (these codes might be used for future devices) | $18   | %11000   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
-| UNUSED (these codes might be used for future devices) | $19   | %11001   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
-| UNUSED (these codes might be used for future devices) | $1°   | %11010   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
-| UNUSED (these codes might be used for future devices) | $1B   | %11011   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
-| UNUSED (these codes might be used for future devices) | $1C   | %11100   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
-| UNUSED (these codes might be used for future devices) | $1D   | %11101   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
-| UNUSED (these codes might be used for future devices) | $1E   | %11110   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
-| UNUSED (these codes might be used for future devices) | $1F   | %11111   | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20  |
+| One | $11 | %10001 | constant '1' |
+| - | - | - | - |
+| Direction | $12 | %10010 | 0 : up / 1 : down resp. counter clockwise / clockwise |
+| Step | $13 | %10011 | step bit for step/direction control of drivers |
+| UNUSED (these codes might be used for future devices) | $14 | %10100 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
+| UNUSED (these codes might be used for future devices) | $15 | %10101 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
+| UNUSED (these codes might be used for future devices) | $16 | %10110 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
+| UNUSED (these codes might be used for future devices) | $17 | %10111 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
+| UNUSED (these codes might be used for future devices) | $18 | %11000 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
+| UNUSED (these codes might be used for future devices) | $19 | %11001 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
+| UNUSED (these codes might be used for future devices) | $1° | %11010 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
+| UNUSED (these codes might be used for future devices) | $1B | %11011 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
+| UNUSED (these codes might be used for future devices) | $1C | %11100 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
+| UNUSED (these codes might be used for future devices) | $1D | %11101 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
+| UNUSED (these codes might be used for future devices) | $1E | %11110 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
+| UNUSED (these codes might be used for future devices) | $1F | %11111 | '1' for TMC428-I, TMC428-A, TMC428-PI24, TMC428-DI20 |
 
 The  control  signals  for  each  of  the  two  coils  of  a  2-phase  stepper  motor  are  6  bits  for  the  DAC controlling the current of a coil, a phase polarity bit, and a fast decay bit for those stepper motor driver chips with a fast decay feature for the coil current. These signals are available individually for each coil (COIL A and COIL B).  Constant configuration bits named Zero and One are provided. Additionally, step  and  direction  bits  are  available.  One  unique  5  bit  code  word-  named  primary  signal  code  -is assigned to each primary control signal (see Table 11-1).
 
@@ -862,44 +862,44 @@ Hint: The stepper motor driver datagram configuration can be accessed at any tim
 
 Table 11-2: Datagram example and RAM contents for three stepper motor driver chain
 
-|   position within datagram | driver              |   NxM bit | TMC428 signal code   | RAM address   | RAM data   | TMC428 mnemonic of primary signal   | TMC23x / TMC24x Bit Name   |
-|----------------------------|---------------------|-----------|----------------------|---------------|------------|-------------------------------------|----------------------------|
-|                          0 | driver#1 (SMDA=%00) |         0 | $10                  | $00           | $10        | Zero                                | MDA                        |
-|                          1 | driver#1 (SMDA=%00) |         0 | $05                  | $01           | $05        | DAC_A_5                             | CA3                        |
-|                          2 | driver#1 (SMDA=%00) |         0 | $04                  | $02           | $04        | DAC_A_4                             | CA2                        |
-|                          3 | driver#1 (SMDA=%00) |         0 | $03                  | $03           | $03        | DAC_A_3                             | CA1                        |
-|                          4 | driver#1 (SMDA=%00) |         0 | $02                  | $04           | $02        | DAC_A_2                             | CA0                        |
-|                          5 | driver#1 (SMDA=%00) |         0 | $06                  | $05           | $06        | PH_A                                | PHA                        |
-|                          6 | driver#1 (SMDA=%00) |         0 | $10                  | $06           | $10        | Zero                                | MDB                        |
-|                          7 | driver#1 (SMDA=%00) |         0 | $0D                  | $07           | $0D        | DAC_B_5                             | CB3                        |
-|                          8 | driver#1 (SMDA=%00) |         0 | $0C                  | $08           | $0C        | DAC_B_4                             | CB2                        |
-|                          9 | driver#1 (SMDA=%00) |         0 | $0B                  | $09           | $0B        | DAC_B_3                             | CB1                        |
-|                         10 | driver#1 (SMDA=%00) |         0 | $0A                  | $0A           | $0A        | DAC_B_2                             | CB0                        |
-|                         11 | driver#1 (SMDA=%00) |         1 | $0E                  | $0B           | $2E        | PH_B                                | PHB                        |
-|                         12 |                     |         0 | $10                  | $0C           | $10        | Zero                                | MDA                        |
-|                         13 | driver#2 (SMDA=%01) |         0 | $05                  | $0D           | $05        | DAC_A_5                             | CA3                        |
-|                         14 | driver#2 (SMDA=%01) |         0 | $04                  | $0E           | $04        | DAC_A_4                             | CA2                        |
-|                         15 | driver#2 (SMDA=%01) |         0 | $03                  | $0F           | $03        | DAC_A_3                             | CA1                        |
-|                         16 | driver#2 (SMDA=%01) |         0 | $02                  | $10           | $02        | DAC_A_2                             | CA0                        |
-|                         17 | driver#2 (SMDA=%01) |         0 | $06                  | $11           | $06        | PH_A                                | PHA                        |
-|                         18 | driver#2 (SMDA=%01) |         0 | $10                  | $12           | $10        | Zero                                | MDB                        |
-|                         19 | driver#2 (SMDA=%01) |         0 | $0D                  | $13           | $0D        | DAC_B_5                             | CB3                        |
-|                         20 | driver#2 (SMDA=%01) |         0 | $0C                  | $14           | $0C        | DAC_B_4                             | CB2                        |
-|                         21 | driver#2 (SMDA=%01) |         0 | $0B                  | $15           | $0B        | DAC_B_3                             | CB1                        |
-|                         22 | driver#2 (SMDA=%01) |         0 | $0A                  | $16           | $0A        | DAC_B_2                             | CB0                        |
-|                         23 |                     |         1 | $0E                  | $17           | $2E        | PH_B                                | PHB                        |
-|                         24 | driver#3 (SMDA=%10) |         0 | $07                  | $18           | $07        | FD_A                                | MDA                        |
-|                         25 |                     |         0 | $05                  | $19           | $05        | DAC_A_5                             | CA3                        |
-|                         26 |                     |         0 | $04                  | $1°           | $04        | DAC_A_4                             | CA2                        |
-|                         27 |                     |         0 | $03                  | $1B           | $03        | DAC_A_3                             | CA1                        |
-|                         28 |                     |         0 | $02                  | $1C           | $02        | DAC_A_2                             | CA0                        |
-|                         29 |                     |         0 | $06                  | $1D           | $06        | PH_A                                | PHA                        |
-|                         30 |                     |         0 | $0F                  | $1E           | $0F        | FD_B                                | MDB                        |
-|                         31 |                     |         0 | $0D                  | $1F           | $0D        | DAC_B_5                             | CB3                        |
-|                         32 |                     |         0 | $0C                  | $20           | $0C        | DAC_B_4                             | CB2                        |
-|                         33 |                     |         0 | $0B                  | $21           | $0B        | DAC_B_3                             | CB1                        |
-|                         34 |                     |         0 | $0A                  | $22           | $0A        | DAC_B_2                             | CB0                        |
-|                         35 |                     |         1 | $0E                  | $23           | $2E        | PH_B                                | PHB                        |
+| position within datagram | driver | NxM bit | TMC428 signal code | RAM address | RAM data | TMC428 mnemonic of primary signal | TMC23x / TMC24x Bit Name |
+| - | - | - | - | - | - | - | - |
+| 0 | driver#1 (SMDA=%00) | 0 | $10 | $00 | $10 | Zero | MDA |
+| 1 | driver#1 (SMDA=%00) | 0 | $05 | $01 | $05 | DAC_A_5 | CA3 |
+| 2 | driver#1 (SMDA=%00) | 0 | $04 | $02 | $04 | DAC_A_4 | CA2 |
+| 3 | driver#1 (SMDA=%00) | 0 | $03 | $03 | $03 | DAC_A_3 | CA1 |
+| 4 | driver#1 (SMDA=%00) | 0 | $02 | $04 | $02 | DAC_A_2 | CA0 |
+| 5 | driver#1 (SMDA=%00) | 0 | $06 | $05 | $06 | PH_A | PHA |
+| 6 | driver#1 (SMDA=%00) | 0 | $10 | $06 | $10 | Zero | MDB |
+| 7 | driver#1 (SMDA=%00) | 0 | $0D | $07 | $0D | DAC_B_5 | CB3 |
+| 8 | driver#1 (SMDA=%00) | 0 | $0C | $08 | $0C | DAC_B_4 | CB2 |
+| 9 | driver#1 (SMDA=%00) | 0 | $0B | $09 | $0B | DAC_B_3 | CB1 |
+| 10 | driver#1 (SMDA=%00) | 0 | $0A | $0A | $0A | DAC_B_2 | CB0 |
+| 11 | driver#1 (SMDA=%00) | 1 | $0E | $0B | $2E | PH_B | PHB |
+| 12 |  | 0 | $10 | $0C | $10 | Zero | MDA |
+| 13 | driver#2 (SMDA=%01) | 0 | $05 | $0D | $05 | DAC_A_5 | CA3 |
+| 14 | driver#2 (SMDA=%01) | 0 | $04 | $0E | $04 | DAC_A_4 | CA2 |
+| 15 | driver#2 (SMDA=%01) | 0 | $03 | $0F | $03 | DAC_A_3 | CA1 |
+| 16 | driver#2 (SMDA=%01) | 0 | $02 | $10 | $02 | DAC_A_2 | CA0 |
+| 17 | driver#2 (SMDA=%01) | 0 | $06 | $11 | $06 | PH_A | PHA |
+| 18 | driver#2 (SMDA=%01) | 0 | $10 | $12 | $10 | Zero | MDB |
+| 19 | driver#2 (SMDA=%01) | 0 | $0D | $13 | $0D | DAC_B_5 | CB3 |
+| 20 | driver#2 (SMDA=%01) | 0 | $0C | $14 | $0C | DAC_B_4 | CB2 |
+| 21 | driver#2 (SMDA=%01) | 0 | $0B | $15 | $0B | DAC_B_3 | CB1 |
+| 22 | driver#2 (SMDA=%01) | 0 | $0A | $16 | $0A | DAC_B_2 | CB0 |
+| 23 |  | 1 | $0E | $17 | $2E | PH_B | PHB |
+| 24 | driver#3 (SMDA=%10) | 0 | $07 | $18 | $07 | FD_A | MDA |
+| 25 |  | 0 | $05 | $19 | $05 | DAC_A_5 | CA3 |
+| 26 |  | 0 | $04 | $1° | $04 | DAC_A_4 | CA2 |
+| 27 |  | 0 | $03 | $1B | $03 | DAC_A_3 | CA1 |
+| 28 |  | 0 | $02 | $1C | $02 | DAC_A_2 | CA0 |
+| 29 |  | 0 | $06 | $1D | $06 | PH_A | PHA |
+| 30 |  | 0 | $0F | $1E | $0F | FD_B | MDB |
+| 31 |  | 0 | $0D | $1F | $0D | DAC_B_5 | CB3 |
+| 32 |  | 0 | $0C | $20 | $0C | DAC_B_4 | CB2 |
+| 33 |  | 0 | $0B | $21 | $0B | DAC_B_3 | CB1 |
+| 34 |  | 0 | $0A | $22 | $0A | DAC_B_2 | CB0 |
+| 35 |  | 1 | $0E | $23 | $2E | PH_B | PHB |
 
 Table 11-3: Configuration datagram sequence for the example (with '-' (don't cares))
 
@@ -919,22 +919,22 @@ where the conditional replacement  y(i) := 63 for y(i) &gt; 63 has to be done. T
 
 <!-- image -->
 
-| 32 bit DATAGRAM sent from a µC to the TMC428 via pin SDI_C   |
-|--------------------------------------------------------------|
+| 32 bit DATAGRAM sent from a µC to the TMC428 via pin SDI_C |
+| - |
 
 Table 12-1: Scheme of ¼ sine wave period with 6 bit resolution and 64 ( 32 x 2 ) values
 
 <!-- image -->
 
-| 0   | 0   | 0   | 1   | 1   | 11   | 0   | 0   |    | 1   | 0   | 1   | 1   | 9   | 0   | 0   | 1 0   | 0   | 1   |
-|-----|-----|-----|-----|-----|------|-----|-----|----|-----|-----|-----|-----|-----|-----|-----|-------|-----|-----|
-| 0   | 0   | 1   | 0   | 0   | 14   |     | 0   | 0  | 1   | 1 1 | 0   |     | 12  | 0   | 0 1 | 1     | 0   | 0   |
-| …   | …   | …   | …   | …   |      |     | …   | …  | …   | …   | …   | …   |     | … … | …   | …     | …   | …   |
-| 1   | 1   | 0   | 1   | 1   | 62   |     | 1   | 1  | 1   | 1 1 | 0   | 62  | 1   | 1   | 1 1 |       | 1   | 0   |
-| 1   | 1   | 1   | 0   | 0   | 63   |     | 1   | 1  | 1   | 1 1 | 1   | 63  |     | 1 1 | 1 1 |       | 1   | 1   |
-| 1   | 1   | 1   | 0   | 1   | 63   |     | 1   | 1  | 1   | 1 1 | 1   | 63  |     | 1 1 | 1 1 |       | 1   | 1   |
-| 1   | 1   | 1   | 1   | 0   | 63   |     | 1   | 1  | 1   | 1 1 |     | 1   | 63  | 1 1 | 1 1 |       | 1   | 1   |
-| 1   | 1   | 1   | 1   | 1   | 63   |     | 1   | 1  | 1   | 1   | 1   | 1   | 63  | 1 1 | 1   | 1     | 1   | 1   |
+| 0 | 0 | 0 | 1 | 1 | 11 | 0 | 0 |  | 1 | 0 | 1 | 1 | 9 | 0 | 0 | 1 0 | 0 | 1 |
+| - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - | - |
+| 0 | 0 | 1 | 0 | 0 | 14 |  | 0 | 0 | 1 | 1 1 | 0 |  | 12 | 0 | 0 1 | 1 | 0 | 0 |
+| … | … | … | … | … |  |  | … | … | … | … | … | … |  | … … | … | … | … | … |
+| 1 | 1 | 0 | 1 | 1 | 62 |  | 1 | 1 | 1 | 1 1 | 0 | 62 | 1 | 1 | 1 1 |  | 1 | 0 |
+| 1 | 1 | 1 | 0 | 0 | 63 |  | 1 | 1 | 1 | 1 1 | 1 | 63 |  | 1 1 | 1 1 |  | 1 | 1 |
+| 1 | 1 | 1 | 0 | 1 | 63 |  | 1 | 1 | 1 | 1 1 | 1 | 63 |  | 1 1 | 1 1 |  | 1 | 1 |
+| 1 | 1 | 1 | 1 | 0 | 63 |  | 1 | 1 | 1 | 1 1 |  | 1 | 63 | 1 1 | 1 1 |  | 1 | 1 |
+| 1 | 1 | 1 | 1 | 1 | 63 |  | 1 | 1 | 1 | 1 | 1 | 1 | 63 | 1 1 | 1 | 1 | 1 | 1 |
 
 These  64  values  represent  a  quarter  sine  period  in  the  interval  [0  ... /4[  which  is  expanded automatically by the TMC428 to a full sine cosine period (see section 12.1, page 41). The table is sent to the on-chip RAM of the TMC428 by 32 datagrams:
 
@@ -962,12 +962,12 @@ The sine is associated to phase A (PH\_A) and the cosine is associated to phase 
 
 Table 12-3: Phase Bits and Fast Decay Control Bits
 
-| MSBs of full wave index (range)   | MSBs of full wave index (range)   | Quadrant   |   PH_A (sin) |   PH_B (cos) |   FD_A (sin) |   FD_B (cos) |
-|-----------------------------------|-----------------------------------|------------|--------------|--------------|--------------|--------------|
-| %00                               | (0...63)                          | 1 st       |            1 |            1 |            0 |            1 |
-| %01                               | (64...127)                        | 2 nd       |            1 |            0 |            1 |            0 |
-| %10                               | (128...191)                       | 3 rd       |            0 |            0 |            0 |            1 |
-| %11                               | (192...255)                       | 4 th       |            0 |            1 |            1 |            0 |
+| MSBs of full wave index (range) | MSBs of full wave index (range) | Quadrant | PH_A (sin) | PH_B (cos) | FD_A (sin) | FD_B (cos) |
+| - | - | - | - | - | - | - |
+| %00 | (0...63) | 1 st | 1 | 1 | 0 | 1 |
+| %01 | (64...127) | 2 nd | 1 | 0 | 1 | 0 |
+| %10 | (128...191) | 3 rd | 0 | 0 | 0 | 1 |
+| %11 | (192...255) | 4 th | 0 | 1 | 1 | 0 |
 
 Hints: One should always initialize the whole LUT to be sure to read valid wave values, even if one changes the micro step resolution after some micro steps have been done on higher resolution. Even if one  uses  e.g.  16  times  microstepping,  one  gets  a  smoother  move  for  the  stepper  motor  if  one initializes the full sine wave LUT according to Table 12-2 - Datagrams for initialization of a quarter sine wave period microstep look-up-table on page 40 and using the MSB DAC bits (DAC\_A\_5, DAC\_A\_4, DAC\_A\_3,  DAC\_A\_2  and  DAC\_B\_5,  DAC\_B\_4,  DAC\_B\_3,  DAC\_B\_2).  So,  one  should  always completely  initialize  the  quarter  sine  wave  LUT,  no  matter  what  micro  step  resolution  is  used.  The addressing starts at 0 after power-on reset only. Changing the micro step resolution after some micro steps  have  been  made  causes  an  offset  for  the  addressing  that  has  to  be  taken  into  account  for positioning a stepper motor.
 
@@ -975,22 +975,22 @@ Table 12-4: Wave look-up table (LUT) indices for different microstep resolutions
 
 <!-- image -->
 
-| usrs      |   increment width |     | 1 st quadrant            | 2 nd quadrant             | 3 rd quadrant            | 4 th quadrant           |
-|-----------|-------------------|-----|--------------------------|---------------------------|--------------------------|-------------------------|
-| %110      |                 1 | sin | 0,1,2, 3, …, 61, 62,63,  | 63, 63, 62, 61,…, 3, 2,1, | 0,1,2, 3, …, 61, 62,63,  | 63, 63,62,61,…, 3, 2,1  |
-| %110      |                 1 | cos | 63, 63, 62, 61,…,2,1,    | 0,1,2, 3, …, 61, 62,63,   | 63, 63,62,61,…,3, 2,1,   | 0,1,2, 3, …, 61, 62,63  |
-| %101      |                 2 | sin | 0,2, 4, 6, …, 58, 60,62, | 63, 60, 58, 56,…, 4, 2,   | 0,2, 4, 6, …, 58, 60,62, | 63, 60, 58, 56,…, 4, 2  |
-| %101      |                 2 | cos | 63, 60, 58, 56,…, 4, 2,  | 0,2, 4, 6, …, 58, 60,62,  | 63, 60, 58, 56,…, 4, 2,  | 0,2, 4, 6, …, 58, 60,62 |
-| %100      |                 4 | sin | 0, 4, 8, 12, …, 56, 60,  | 63, 60, 56, …, 12, 8, 4,  | 0, 4, 8, 12, …, 56, 60,  | 63, 60, 56, …, 12, 8, 4 |
-| %100      |                 4 | cos | 63, 60, 56, …, 12, 8, 4, | 0, 4, 8, 12, …, 56, 60,   | 63, 60, 56, …, 12, 8, 4, | 0, 4, 8, 12, …, 56, 60  |
-| %011      |                 8 | sin | 0, 8, 16, 24, …, 48, 56  | 63, 56, 48, 40,…,16, 8,   | 0, 8, 16, 24, …, 48, 56  | 63, 56, 48, 40,…,16, 8  |
-| %011      |                 8 | cos | 63, 56, 48, 40,…,16, 8,  | 0, 8, 16, 24, …, 48, 56   | 63, 56, 48, 40,…,16, 8,  | 0, 8, 16, 24, …, 48, 56 |
-| %010      |                16 | sin | 0, 16, 32, 48,           | 63, 48, 32, 16,           | 0, 16, 32, 48,           | 63, 48, 32, 16          |
-| %010      |                16 | cos | 63, 48, 32, 16,          | 0, 16, 32, 48,            | 63, 48, 32, 16,          | 0, 16, 32, 48           |
-| %001 (HS) |                32 | sin | 0, 32,                   | 63, 32,                   | 0, 32,                   | 63, 32                  |
-| %001 (HS) |                32 | cos | 63, 32,                  | 0, 32,                    | 63, 32                   | 0, 32                   |
-| %000 (FS) |                64 | sin | 0,                       | 63,                       | 0,                       | 63                      |
-| %000 (FS) |                64 | cos | 63,                      | 0,                        | 63                       | 0                       |
+| usrs | increment width |  | 1 st quadrant | 2 nd quadrant | 3 rd quadrant | 4 th quadrant |
+| - | - | - | - | - | - | - |
+| %110 | 1 | sin | 0,1,2, 3, …, 61, 62,63, | 63, 63, 62, 61,…, 3, 2,1, | 0,1,2, 3, …, 61, 62,63, | 63, 63,62,61,…, 3, 2,1 |
+| %110 | 1 | cos | 63, 63, 62, 61,…,2,1, | 0,1,2, 3, …, 61, 62,63, | 63, 63,62,61,…,3, 2,1, | 0,1,2, 3, …, 61, 62,63 |
+| %101 | 2 | sin | 0,2, 4, 6, …, 58, 60,62, | 63, 60, 58, 56,…, 4, 2, | 0,2, 4, 6, …, 58, 60,62, | 63, 60, 58, 56,…, 4, 2 |
+| %101 | 2 | cos | 63, 60, 58, 56,…, 4, 2, | 0,2, 4, 6, …, 58, 60,62, | 63, 60, 58, 56,…, 4, 2, | 0,2, 4, 6, …, 58, 60,62 |
+| %100 | 4 | sin | 0, 4, 8, 12, …, 56, 60, | 63, 60, 56, …, 12, 8, 4, | 0, 4, 8, 12, …, 56, 60, | 63, 60, 56, …, 12, 8, 4 |
+| %100 | 4 | cos | 63, 60, 56, …, 12, 8, 4, | 0, 4, 8, 12, …, 56, 60, | 63, 60, 56, …, 12, 8, 4, | 0, 4, 8, 12, …, 56, 60 |
+| %011 | 8 | sin | 0, 8, 16, 24, …, 48, 56 | 63, 56, 48, 40,…,16, 8, | 0, 8, 16, 24, …, 48, 56 | 63, 56, 48, 40,…,16, 8 |
+| %011 | 8 | cos | 63, 56, 48, 40,…,16, 8, | 0, 8, 16, 24, …, 48, 56 | 63, 56, 48, 40,…,16, 8, | 0, 8, 16, 24, …, 48, 56 |
+| %010 | 16 | sin | 0, 16, 32, 48, | 63, 48, 32, 16, | 0, 16, 32, 48, | 63, 48, 32, 16 |
+| %010 | 16 | cos | 63, 48, 32, 16, | 0, 16, 32, 48, | 63, 48, 32, 16, | 0, 16, 32, 48 |
+| %001 (HS) | 32 | sin | 0, 32, | 63, 32, | 0, 32, | 63, 32 |
+| %001 (HS) | 32 | cos | 63, 32, | 0, 32, | 63, 32 | 0, 32 |
+| %000 (FS) | 64 | sin | 0, | 63, | 0, | 63 |
+| %000 (FS) | 64 | cos | 63, | 0, | 63 | 0 |
 
 ## 12.2  Partial look-up table initialization option
 
@@ -1042,27 +1042,27 @@ Figure 14-1: Package Outline Drawing SSOP16, 150 MILS
 
 Table 14-1: Dimensions of Package SSOP16, 150 MILS (Note: BSC Best Case)
 
-| Symbol   | Dimensions in MILLIMETERS   | Dimensions in MILLIMETERS   | Dimensions in MILLIMETERS   | Dimensions in INCHES   | Dimensions in INCHES   | Dimensions in INCHES   |
-|----------|-----------------------------|-----------------------------|-----------------------------|------------------------|------------------------|------------------------|
-| Symbol   | Min                         | Typ                         | Max                         | Min                    | Typ                    | Max                    |
-| A        | 1.55                        | 1.63                        | 1.73                        | 0.061                  | 0.064                  | 0.068                  |
-| A1       | 0.10                        | 0.15                        | 0.25                        | 0.004                  | 0.006                  | 0.0098                 |
-| A2       | 1.40                        | 1.47                        | 1.55                        | 0.055                  | 0.058                  | 0.061                  |
-| b        | 0.20                        |                             | 0.30                        | 0.008                  |                        | 0.012                  |
-| b        | 0.20                        | 0.25                        | 0.28                        | 0.008                  | 0.010                  | 0.011                  |
-| c        | 0.18                        |                             | 0.25                        | 0.007                  |                        | 0.010                  |
-| c        | 0.18                        | 0.20                        | 0.23                        | 0.007                  | 0.008                  | 0.009                  |
-| B        | 0.20                        | 0.25                        | 0.31                        | 0.008                  | 0.010                  | 0.012                  |
-| C        | 0.19                        | 0.20                        | 0.25                        | 0.0075                 | 0.008                  | 0.0098                 |
-| D        | 4.80                        | 4.93                        | 4.98                        | 0.189                  | 0.194                  | 0.196                  |
-| E        | 3.91 BSC                    | 3.91 BSC                    | 3.91 BSC                    | 0.154 BSC              | 0.154 BSC              | 0.154 BSC              |
-| e        | 0.635 BSC                   | 0.635 BSC                   | 0.635 BSC                   | 0.025 BSC              | 0.025 BSC              | 0.025 BSC              |
-| H        | 6.02 BSC                    | 6.02 BSC                    | 6.02 BSC                    | 0.237 BSC              | 0.237 BSC              | 0.237 BSC              |
-| h        | 0.25                        | 0.33                        | 0.41                        | 0.010                  | 0.013                  | 0.016                  |
-| L        | 0.41                        | 0.635                       | 0.89                        | 0.016                  | 0.025                  | 0.035                  |
-| N        | 16                          | 16                          | 16                          | 16                     | 16                     | 16                     |
-| S        | 0.051                       | 0.114                       | 0.178                       | 0.0020                 | 0.0045                 | 0.0070                 |
-|          | 0                           | 5                           | 8                           | 0                      | 5                      | 8                      |
+| Symbol | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in INCHES | Dimensions in INCHES | Dimensions in INCHES |
+| - | - | - | - | - | - | - |
+| Symbol | Min | Typ | Max | Min | Typ | Max |
+| A | 1.55 | 1.63 | 1.73 | 0.061 | 0.064 | 0.068 |
+| A1 | 0.10 | 0.15 | 0.25 | 0.004 | 0.006 | 0.0098 |
+| A2 | 1.40 | 1.47 | 1.55 | 0.055 | 0.058 | 0.061 |
+| b | 0.20 |  | 0.30 | 0.008 |  | 0.012 |
+| b | 0.20 | 0.25 | 0.28 | 0.008 | 0.010 | 0.011 |
+| c | 0.18 |  | 0.25 | 0.007 |  | 0.010 |
+| c | 0.18 | 0.20 | 0.23 | 0.007 | 0.008 | 0.009 |
+| B | 0.20 | 0.25 | 0.31 | 0.008 | 0.010 | 0.012 |
+| C | 0.19 | 0.20 | 0.25 | 0.0075 | 0.008 | 0.0098 |
+| D | 4.80 | 4.93 | 4.98 | 0.189 | 0.194 | 0.196 |
+| E | 3.91 BSC | 3.91 BSC | 3.91 BSC | 0.154 BSC | 0.154 BSC | 0.154 BSC |
+| e | 0.635 BSC | 0.635 BSC | 0.635 BSC | 0.025 BSC | 0.025 BSC | 0.025 BSC |
+| H | 6.02 BSC | 6.02 BSC | 6.02 BSC | 0.237 BSC | 0.237 BSC | 0.237 BSC |
+| h | 0.25 | 0.33 | 0.41 | 0.010 | 0.013 | 0.016 |
+| L | 0.41 | 0.635 | 0.89 | 0.016 | 0.025 | 0.035 |
+| N | 16 | 16 | 16 | 16 | 16 | 16 |
+| S | 0.051 | 0.114 | 0.178 | 0.0020 | 0.0045 | 0.0070 |
+|  | 0 | 5 | 8 | 0 | 5 | 8 |
 
 ## 14.2  Small Outline Package with 24 Pins (SOP24) of TMC428-PI24
 
@@ -1072,22 +1072,22 @@ Figure 14-2: Package Outline Drawing SOP24, 300 MILS
 
 Table 14-2: Dimensions of Package SOP24, 300 MILS (Note: BSC Best Case)
 
-| Symbo   | Dimensions in MILLIMETERS   | Dimensions in MILLIMETERS   | Dimensions in MILLIMETERS   | Dimensions in INCHES   | Dimensions in INCHES   | Dimensions in INCHES   |
-|---------|-----------------------------|-----------------------------|-----------------------------|------------------------|------------------------|------------------------|
-| l       | Min                         | Typ                         | Max                         | Min                    | Typ                    | Max                    |
-| A       | 2.35                        |                             | 2.65                        | 0.0926                 |                        | 0.1043                 |
-| A1      | 0.1                         |                             | 0.3                         | 0.004                  |                        | 0.0118                 |
-| A2      |                             |                             |                             |                        |                        |                        |
-| B       | 0.33                        |                             | 0.51                        | 0.013                  |                        | 0.02                   |
-| C       | 0.23                        |                             | 0.32                        | 0.0091                 |                        | 0.0125                 |
-| D       | 15.2                        |                             | 15.6                        | 0.5985                 |                        | 0.6141                 |
-| E       | 7.4                         |                             | 7.6                         | 0.2914                 |                        | 0.2992                 |
-| e       | 1.27 BSC                    | 1.27 BSC                    | 1.27 BSC                    | 0.05 BSC               | 0.05 BSC               | 0.05 BSC               |
-| H       | 10                          |                             | 10.65                       | 0.394                  |                        | 0.419                  |
-| h       | 0.25                        |                             | 0.75                        | 0.01                   |                        | 0.029                  |
-| L       | 0.4                         |                             | 1.27                        | 0.016                  |                        | 0.05                   |
-| N       | 24                          | 24                          | 24                          | 24                     | 24                     | 24                     |
-|         | 0                           |                             | 8                           | 0                      |                        | 8                      |
+| Symbo | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in INCHES | Dimensions in INCHES | Dimensions in INCHES |
+| - | - | - | - | - | - | - |
+| l | Min | Typ | Max | Min | Typ | Max |
+| A | 2.35 |  | 2.65 | 0.0926 |  | 0.1043 |
+| A1 | 0.1 |  | 0.3 | 0.004 |  | 0.0118 |
+| A2 |  |  |  |  |  |  |
+| B | 0.33 |  | 0.51 | 0.013 |  | 0.02 |
+| C | 0.23 |  | 0.32 | 0.0091 |  | 0.0125 |
+| D | 15.2 |  | 15.6 | 0.5985 |  | 0.6141 |
+| E | 7.4 |  | 7.6 | 0.2914 |  | 0.2992 |
+| e | 1.27 BSC | 1.27 BSC | 1.27 BSC | 0.05 BSC | 0.05 BSC | 0.05 BSC |
+| H | 10 |  | 10.65 | 0.394 |  | 0.419 |
+| h | 0.25 |  | 0.75 | 0.01 |  | 0.029 |
+| L | 0.4 |  | 1.27 | 0.016 |  | 0.05 |
+| N | 24 | 24 | 24 | 24 | 24 | 24 |
+|  | 0 |  | 8 | 0 |  | 8 |
 
 ## 14.3  Dual-In-Line Package with 20 Pins (DIL20) of TMC428-DI20
 
@@ -1097,25 +1097,25 @@ Figure 14-3: Package Outline Drawing DIL20, 300 MILS (not recommended for new de
 
 Table 14-3: Dimensions of Package DIL20, 300 MILS (Note: BSC Best Case)
 
-| Symbo   | Dimensions in MILLIMETERS   | Dimensions in MILLIMETERS   | Dimensions in MILLIMETERS   | Dimensions in INCHES   | Dimensions in INCHES   | Dimensions in INCHES   |
-|---------|-----------------------------|-----------------------------|-----------------------------|------------------------|------------------------|------------------------|
-| l       | Min                         | Typ                         | Max                         | Min                    | Typ                    | Max                    |
-| A       |                             |                             | 4.57                        |                        |                        | 0.180                  |
-| A1      | 0.38                        |                             |                             | 0.015                  |                        |                        |
-| A2      | 3.05                        | 3.43                        | 3.81                        | 0.120                  | 0.135                  | 0.150                  |
-| B       | 0.36                        | 0.46                        | 0.56                        | 0.014                  | 0.018                  | 0.022                  |
-| B1      | 1.14                        | 1.27                        | 1.52                        | 0.045                  | 0.050                  | 0.060                  |
-| C       | 0.20                        | 0.25                        | 0.38                        | 0.008                  | 0.010                  | 0.015                  |
-| D       | 24.0                        | 24.51                       | 25.02                       | 0.945                  | 0.965                  | 0.985                  |
-| D1      | 22.86 BSC                   | 22.86 BSC                   | 22.86 BSC                   | 0.900 BCS              | 0.900 BCS              | 0.900 BCS              |
-| E       | 7.62                        | 7.87                        | 8.26                        | 0.300                  | 0.310                  | 0.325                  |
-| E1      | 6.99                        | 7.24                        | 7.49                        | 0.275                  | 0.285                  | 0.295                  |
-| e       | 2.54 BSC                    | 2.54 BSC                    | 2.54 BSC                    | 0.100 BSC              | 0.100 BSC              | 0.100 BSC              |
-| eA      | 7.62 BSC                    | 7.62 BSC                    | 7.62 BSC                    | 0.300 BSC              | 0.300 BSC              | 0.300 BSC              |
-| eB      |                             |                             | 10.92                       |                        |                        | 0.430                  |
-| L       | 2.79                        | 3.30                        | 3.81                        | 0.110                  | 0.130                  | 0.150                  |
-| S       | 0.13                        |                             |                             | 0.005                  |                        |                        |
-| N       | 20                          | 20                          | 20                          | 20                     | 20                     | 20                     |
+| Symbo | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in MILLIMETERS | Dimensions in INCHES | Dimensions in INCHES | Dimensions in INCHES |
+| - | - | - | - | - | - | - |
+| l | Min | Typ | Max | Min | Typ | Max |
+| A |  |  | 4.57 |  |  | 0.180 |
+| A1 | 0.38 |  |  | 0.015 |  |  |
+| A2 | 3.05 | 3.43 | 3.81 | 0.120 | 0.135 | 0.150 |
+| B | 0.36 | 0.46 | 0.56 | 0.014 | 0.018 | 0.022 |
+| B1 | 1.14 | 1.27 | 1.52 | 0.045 | 0.050 | 0.060 |
+| C | 0.20 | 0.25 | 0.38 | 0.008 | 0.010 | 0.015 |
+| D | 24.0 | 24.51 | 25.02 | 0.945 | 0.965 | 0.985 |
+| D1 | 22.86 BSC | 22.86 BSC | 22.86 BSC | 0.900 BCS | 0.900 BCS | 0.900 BCS |
+| E | 7.62 | 7.87 | 8.26 | 0.300 | 0.310 | 0.325 |
+| E1 | 6.99 | 7.24 | 7.49 | 0.275 | 0.285 | 0.295 |
+| e | 2.54 BSC | 2.54 BSC | 2.54 BSC | 0.100 BSC | 0.100 BSC | 0.100 BSC |
+| eA | 7.62 BSC | 7.62 BSC | 7.62 BSC | 0.300 BSC | 0.300 BSC | 0.300 BSC |
+| eB |  |  | 10.92 |  |  | 0.430 |
+| L | 2.79 | 3.30 | 3.81 | 0.110 | 0.130 | 0.150 |
+| S | 0.13 |  |  | 0.005 |  |  |
+| N | 20 | 20 | 20 | 20 | 20 | 20 |
 
 ## 15 Marking
 
@@ -1225,20 +1225,20 @@ The on-chip voltage regulator delivers a 3.3V supply for the chip core. An exter
 
 Table 16-1: Characteristics of the on-chip voltage regulator
 
-| Symbol    | Parameter                     | Conditions                                                                                                                                                                                                                    | Min   | Typ   | Max   | Unit     |
-|-----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|-------|-------|----------|
-| TRANGEREG | Temperature range             | Industrial                                                                                                                                                                                                                    | -40   |       | 85    | °C       |
-| VDD5REG   | Supply voltage vdd5           | 5 V Operational Mode                                                                                                                                                                                                          | 4.5   | 5     | 5.5   | V        |
-| CBLOCK    | Block capacitor               | 5 V Operational Mode, x7r ceramic capacitor                                                                                                                                                                                   |       | 100   |       | nF       |
-| VDD3REG   | Supply voltage vdd3           | 3.3 V Operational Mode                                                                                                                                                                                                        | 2.9   | 3.3   | 3.6   | V        |
-| ICCNLREG  | Current consumption           | no load                                                                                                                                                                                                                       |       | 50    | 100   | µA       |
-| tSREG     | Startup time                  | no external capacitor connected                                                                                                                                                                                               |       |       | 20    | µs       |
-| tSREGC    | Startup time                  | C_load = 470 nF                                                                                                                                                                                                               |       |       | 150   | µs       |
-| TDRFT     | Temperature drift             |                                                                                                                                                                                                                               |       |       | 300   | ppm / °C |
-| VRIPPLE   | Ripple on vdd3                | With ripple over 50 mV the input thresholds may differ from that specified in the data sheet                                                                                                                                  |       |       | 100   | mV       |
-| CREG      | External capacitor            | On V33 pin, x7r ceramic, necessary capacity depending on ripple requirements. Using external capacitor with capacity other than typical, the ripple should be measured on pin v33 to be sure that requirements are satisfied. | 33    | 470   |       | nF       |
-| COPT      | Optional capacitor            | Optional parallel capacitor for additional reduction of high frequency ripple, c0g ceramic, unnecessary in most cases                                                                                                         |       | 470   |       | pF       |
-| PSRRDC    | power supply ripple rejection | DC                                                                                                                                                                                                                            |       | 50    |       | dB       |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| TRANGEREG | Temperature range | Industrial | -40 |  | 85 | °C |
+| VDD5REG | Supply voltage vdd5 | 5 V Operational Mode | 4.5 | 5 | 5.5 | V |
+| CBLOCK | Block capacitor | 5 V Operational Mode, x7r ceramic capacitor |  | 100 |  | nF |
+| VDD3REG | Supply voltage vdd3 | 3.3 V Operational Mode | 2.9 | 3.3 | 3.6 | V |
+| ICCNLREG | Current consumption | no load |  | 50 | 100 | µA |
+| tSREG | Startup time | no external capacitor connected |  |  | 20 | µs |
+| tSREGC | Startup time | C_load = 470 nF |  |  | 150 | µs |
+| TDRFT | Temperature drift |  |  |  | 300 | ppm / °C |
+| VRIPPLE | Ripple on vdd3 | With ripple over 50 mV the input thresholds may differ from that specified in the data sheet |  |  | 100 | mV |
+| CREG | External capacitor | On V33 pin, x7r ceramic, necessary capacity depending on ripple requirements. Using external capacitor with capacity other than typical, the ripple should be measured on pin v33 to be sure that requirements are satisfied. | 33 | 470 |  | nF |
+| COPT | Optional capacitor | Optional parallel capacitor for additional reduction of high frequency ripple, c0g ceramic, unnecessary in most cases |  | 470 |  | pF |
+| PSRRDC | power supply ripple rejection | DC |  | 50 |  | dB |
 
 ## 3.3V Operation (CMOS)
 
@@ -1254,14 +1254,14 @@ The TMC428 is equipped with a static and dynamic reset with internal hysteresis 
 
 Table 17-1: Characteristics of the on-chip power-on-reset
 
-| Symbol   | Parameter                            | Conditions   | Min   | Typ   |    Max | Unit   |
-|----------|--------------------------------------|--------------|-------|-------|--------|--------|
-| VDD      | Power supply range                   |              | 3.0   | 3.3   |   3.6  | V      |
-| Temp     | Temperature                          |              | -55   | 25    | 125    | °C     |
-| Vop      | Reset on/off                         |              |       |       |   0.8  | V      |
-| Voff     | Reset off                            |              | 1.58  | 2.13  |   2.85 | V      |
-| Von      | Reset on                             |              | 1.49  | 1.98  |   2.7  | V      |
-| tRESPOR  | Reset time of on-chip power-on-reset |              | 2.14  | 3.31  |   5.52 | µs     |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| VDD | Power supply range |  | 3.0 | 3.3 | 3.6 | V |
+| Temp | Temperature |  | -55 | 25 | 125 | °C |
+| Vop | Reset on/off |  |  |  | 0.8 | V |
+| Voff | Reset off |  | 1.58 | 2.13 | 2.85 | V |
+| Von | Reset on |  | 1.49 | 1.98 | 2.7 | V |
+| tRESPOR | Reset time of on-chip power-on-reset |  | 2.14 | 3.31 | 5.52 | µs |
 
 Figure 17-1: Operating principle of the power-on-reset
 
@@ -1269,86 +1269,86 @@ Figure 17-1: Operating principle of the power-on-reset
 
 ## 18 Characteristics
 
-| Symbol   | Parameter                     | Conditions                                                                                                                                                                                | Min   | Max                 | Unit   |
-|----------|-------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|---------------------|--------|
-| VDD3     | DC Supply Voltage             | Voltage at Pin V33 in 3.3V mode                                                                                                                                                           | -0.3  | 3.6                 | V      |
-| VI3      | DC Input Voltage, 3.3 V I/Os  |                                                                                                                                                                                           | -0.3  | VDD3 + 0.3          | V      |
-| VO3      | DC Output Voltage, 3.3 V I/Os |                                                                                                                                                                                           | -0.3  | VDD3 + 0.3          | V      |
-| VDD5     | DC Supply Voltage             | Voltage at Pin V5                                                                                                                                                                         | -0.3  | 5.5                 | V      |
-| VI5      | DC Input Voltage, 5V I/Os     | Continuous DC Voltage                                                                                                                                                                     | -0.3  | VDD5 + 0.3, 5.5 max | V      |
-| VO5      | DC Output Voltage, 5V I/Os    | Continuous DC Voltage                                                                                                                                                                     | -0.3  | VDD5 + 0.3, 5.5 max | V      |
-| VESD     | ESD Voltage                   | PAD cells are designed to resist ESD voltages according to Human Body Model according to MIL-STD-883, with R C = 1 - 10 M , R D = 1.5 K , and C S = 100 pF, but it can not be guaranteed. |       | 2000                | V      |
-| TEMP_D2  | Ambient Air Temperature Range | Industrial / Consumer type                                                                                                                                                                | -40   | +85                 | °C     |
-| TEMP_D3  | Ambient Air Temperature Range | Automotive type                                                                                                                                                                           | -55   | +125                | °C     |
-| TEMP_D4  | Ambient Air Temperature Range | Industrial type                                                                                                                                                                           | -40   | +105                | °C     |
-| TSG      | Storage Temperature           |                                                                                                                                                                                           | -60   | +150                | °C     |
+| Symbol | Parameter | Conditions | Min | Max | Unit |
+| - | - | - | - | - | - |
+| VDD3 | DC Supply Voltage | Voltage at Pin V33 in 3.3V mode | -0.3 | 3.6 | V |
+| VI3 | DC Input Voltage, 3.3 V I/Os |  | -0.3 | VDD3 + 0.3 | V |
+| VO3 | DC Output Voltage, 3.3 V I/Os |  | -0.3 | VDD3 + 0.3 | V |
+| VDD5 | DC Supply Voltage | Voltage at Pin V5 | -0.3 | 5.5 | V |
+| VI5 | DC Input Voltage, 5V I/Os | Continuous DC Voltage | -0.3 | VDD5 + 0.3, 5.5 max | V |
+| VO5 | DC Output Voltage, 5V I/Os | Continuous DC Voltage | -0.3 | VDD5 + 0.3, 5.5 max | V |
+| VESD | ESD Voltage | PAD cells are designed to resist ESD voltages according to Human Body Model according to MIL-STD-883, with R C = 1 - 10 M , R D = 1.5 K , and C S = 100 pF, but it can not be guaranteed. |  | 2000 | V |
+| TEMP_D2 | Ambient Air Temperature Range | Industrial / Consumer type | -40 | +85 | °C |
+| TEMP_D3 | Ambient Air Temperature Range | Automotive type | -55 | +125 | °C |
+| TEMP_D4 | Ambient Air Temperature Range | Industrial type | -40 | +105 | °C |
+| TSG | Storage Temperature |  | -60 | +150 | °C |
 
 Table 18-1 : Absolute maximum ratings
 
 Table 18-2: DC characteristics
 
-| Symbol   | Parameter             | Conditions   | Min   | Typ   | Max   | Unit   |
-|----------|-----------------------|--------------|-------|-------|-------|--------|
-| ILC      | Input Leakage Current |              |       |       | 1     | µA     |
-| CIN      | Input Capacitance     |              |       | 7     |       | pF     |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| ILC | Input Leakage Current |  |  |  | 1 | µA |
+| CIN | Input Capacitance |  |  | 7 |  | pF |
 
 Table 18-3: DC characteristics - 3.3V supply mode
 
-| Symbol                                   | Parameter                                | Conditions    | Min        | Typ   | Max        | Unit   |
-|------------------------------------------|------------------------------------------|---------------|------------|-------|------------|--------|
-| VDD3                                     | DC Supply Voltage                        |               | 3.0        | 3.3   | 3.6        | V      |
-| VI3                                      | DC Input Voltage                         |               | 0          |       | VDD3       | V      |
-| VIL3                                     | Low Level Input Voltage                  | Pin TEST only | 0          |       | 0.3 x VDD3 | V      |
-| VIH3                                     | High Level Input Voltage                 | Pin TEST only | 0.7 x VDD3 |       | VDD3 + 0.3 | V      |
-| VLTH3 Low                                | Level Input Voltage Threshold All Inputs | except TEST   | 0.9        |       | 1.2        | V      |
-| VHTH3 High Level Input Voltage Threshold | All Inputs except TEST                   | 1.5           |            |       | 1.9        | V      |
-| VHYS3                                    | Schmitt-Trigger Hysteresis               |               | 0.4        | 0.7   |            | V      |
-| VOL3 Low Level Output                    | Voltage IOL = 0.3                        | mA            |            | 0.1   |            | V      |
-| VOH3 High Level Output                   | Voltage IOH = 0.3 mA                     | VDD3 - 0.1    |            |       |            | V      |
-| VOL3 Low Level Output                    | Voltage IOL = 2                          | mA            |            |       | 0.4        |        |
-| VOH3 High Level Output                   | Voltage IOH = 2 mA                       | VDD3 -        | 0.4        |       |            | V      |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| VDD3 | DC Supply Voltage |  | 3.0 | 3.3 | 3.6 | V |
+| VI3 | DC Input Voltage |  | 0 |  | VDD3 | V |
+| VIL3 | Low Level Input Voltage | Pin TEST only | 0 |  | 0.3 x VDD3 | V |
+| VIH3 | High Level Input Voltage | Pin TEST only | 0.7 x VDD3 |  | VDD3 + 0.3 | V |
+| VLTH3 Low | Level Input Voltage Threshold All Inputs | except TEST | 0.9 |  | 1.2 | V |
+| VHTH3 High Level Input Voltage Threshold | All Inputs except TEST | 1.5 |  |  | 1.9 | V |
+| VHYS3 | Schmitt-Trigger Hysteresis |  | 0.4 | 0.7 |  | V |
+| VOL3 Low Level Output | Voltage IOL = 0.3 | mA |  | 0.1 |  | V |
+| VOH3 High Level Output | Voltage IOH = 0.3 mA | VDD3 - 0.1 |  |  |  | V |
+| VOL3 Low Level Output | Voltage IOL = 2 | mA |  |  | 0.4 |  |
+| VOH3 High Level Output | Voltage IOH = 2 mA | VDD3 - | 0.4 |  |  | V |
 
 Note: Ripple  on  VDD3  has  to  be  taken  into  account  concerning  measurement  of  thresholds  and hysteresis.
 
 Table 18-4: DC characteristics - 5V supply mode
 
-| Symbol   | Parameter                          | Conditions                      | Min        | Typ   | Max        | Unit   |
-|----------|------------------------------------|---------------------------------|------------|-------|------------|--------|
-| VDD5     | DC Supply Voltage                  |                                 | 4.5        | 5     | 5.5        | V      |
-| VI5      | DC Input Voltage                   |                                 | 0          |       | VDD5       | V      |
-| VIL5     | Low Level Input Voltage            | Pin TEST only                   | 0          |       | 0.3 x VDD5 | V      |
-| VIH5     | High Level Input Voltage           | Pin TEST only                   | 0.7 x VDD5 |       | VDD5 + 0.3 | V      |
-| VLTH5    | Low Level Input Voltage Threshold  | All Inputs except TEST, VDD5=5V | 0.9        |       | 1.2        | V      |
-| VHTH5    | High Level Input Voltage Threshold | All Inputs except TEST, VDD5=5V | 1.5        |       | 1.9        | V      |
-| VHYS5    | Schmitt-Trigger Hysteresis         |                                 | 0.4        |       | 0.7        | V      |
-| VOL5     | Low Level Output Voltage           | IOL = 0.3 mA                    |            |       | 0.1        | V      |
-| VOH5     | High Level Output Voltage          | IOH = 0.3 mA                    | VDD5 - 0.1 |       |            | V      |
-| VOL5     | Low Level Output Voltage           | IOL = 4 mA                      |            |       | 0.4        |        |
-| VOH5     | High Level Output Voltage          | IOH = 4 mA                      | VDD5 - 0.4 |       |            | V      |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| VDD5 | DC Supply Voltage |  | 4.5 | 5 | 5.5 | V |
+| VI5 | DC Input Voltage |  | 0 |  | VDD5 | V |
+| VIL5 | Low Level Input Voltage | Pin TEST only | 0 |  | 0.3 x VDD5 | V |
+| VIH5 | High Level Input Voltage | Pin TEST only | 0.7 x VDD5 |  | VDD5 + 0.3 | V |
+| VLTH5 | Low Level Input Voltage Threshold | All Inputs except TEST, VDD5=5V | 0.9 |  | 1.2 | V |
+| VHTH5 | High Level Input Voltage Threshold | All Inputs except TEST, VDD5=5V | 1.5 |  | 1.9 | V |
+| VHYS5 | Schmitt-Trigger Hysteresis |  | 0.4 |  | 0.7 | V |
+| VOL5 | Low Level Output Voltage | IOL = 0.3 mA |  |  | 0.1 | V |
+| VOH5 | High Level Output Voltage | IOH = 0.3 mA | VDD5 - 0.1 |  |  | V |
+| VOL5 | Low Level Output Voltage | IOL = 4 mA |  |  | 0.4 |  |
+| VOH5 | High Level Output Voltage | IOH = 4 mA | VDD5 - 0.4 |  |  | V |
 
-| Symbol                     | Parameter                             | Conditions   |   Min |   Typ | Max   | Unit     |
-|----------------------------|---------------------------------------|--------------|-------|-------|-------|----------|
-| Supply Current             | f = 16 MHz at Tc=25°C                 |              |  5    |  10   | mA    | ISC16MHZ |
-| Supply Current             | f = 4 MHz at Tc=25°C                  |              |  1.25 |   2.5 | mA    | ISC4MHZ  |
-| IPDN25C Power Down Current | Power Down Mode at Tc=25°C, 5V Supply |              | 70    | 150   | µA    |          |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| Supply Current | f = 16 MHz at Tc=25°C |  | 5 | 10 | mA | ISC16MHZ |
+| Supply Current | f = 4 MHz at Tc=25°C |  | 1.25 | 2.5 | mA | ISC4MHZ |
+| IPDN25C Power Down Current | Power Down Mode at Tc=25°C, 5V Supply |  | 70 | 150 | µA |  |
 
 Table 18-5: Power dissipation
 
 Table 18-6: General timing parameters
 
-| Symbol   | Parameter               | Conditions                                                   | Min   | Typ   | Max   | Unit   |
-|----------|-------------------------|--------------------------------------------------------------|-------|-------|-------|--------|
-| fCLK     | Operation Frequency     | fCLK = 1 / tCLK                                              | 0     | 4     | 16    | MHz    |
-| tCLK     | Clock Period            | Raising Edge to Raising Edge of CLK                          | 62.5  |       |       | ns     |
-| tCLK_L   | Clock Time Low          |                                                              | 25    |       |       | ns     |
-| tCLK_H   | Clock Time High         |                                                              | 25    |       |       | ns     |
-| tRISE_I  | Input Signal Rise Time  | 10% to 90% except TEST pin                                   | 0.5   |       |       | ns     |
-| tFALL_I  | Input Signal Fall Time  | 90% to 10% except TEST pin                                   | 0.5   |       |       | ns     |
-| tRISE_O  | Output Signal Rise Time | 10% to 90%                                                   |       | 3     |       | ns     |
-| tFALL_O  | Output Signal Fall Time | 90% to 10%                                                   |       | 3     |       | ns     |
-| tSU      | Setup Time              | relative to falling clock edge at CLK                        | 1     |       |       | ns     |
-| tHD      | Hold Time               | relative to falling clock edge at CLK                        | 1     |       |       | ns     |
-| tPD      | Propagation Delay Time  | 50% of rising edge of the clock CLK to the 50% of the output | 1     | 5     |       | ns     |
+| Symbol | Parameter | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| fCLK | Operation Frequency | fCLK = 1 / tCLK | 0 | 4 | 16 | MHz |
+| tCLK | Clock Period | Raising Edge to Raising Edge of CLK | 62.5 |  |  | ns |
+| tCLK_L | Clock Time Low |  | 25 |  |  | ns |
+| tCLK_H | Clock Time High |  | 25 |  |  | ns |
+| tRISE_I | Input Signal Rise Time | 10% to 90% except TEST pin | 0.5 |  |  | ns |
+| tFALL_I | Input Signal Fall Time | 90% to 10% except TEST pin | 0.5 |  |  | ns |
+| tRISE_O | Output Signal Rise Time | 10% to 90% |  | 3 |  | ns |
+| tFALL_O | Output Signal Fall Time | 90% to 10% |  | 3 |  | ns |
+| tSU | Setup Time | relative to falling clock edge at CLK | 1 |  |  | ns |
+| tHD | Hold Time | relative to falling clock edge at CLK | 1 |  |  | ns |
+| tPD | Propagation Delay Time | 50% of rising edge of the clock CLK to the 50% of the output | 1 | 5 |  | ns |
 
 Figure 18-1: General timing parameters
 
@@ -1364,167 +1364,167 @@ Figure 18-1: General timing parameters
 
 <!-- image -->
 
-|   Version | Date (Author)            | Comment                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-|-----------|--------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1    | February 23, 2001 (LL)   | First complete version published in printed form                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                    |
-|      1.01 | March 27, 2001 (LL)      | Version updated based on customer feed back                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-|      1.02 | November 21, 2001 (LL)   | Version published on www.trinamic.com and TECHlibCD                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                 |
-|      2    | October 2, 2003 (LL)     | Changed to font Arial, numbering added to headings, revision history added                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
-|      2    | November 12, 2003 (LL)   | additional hints concerning motion parameters units and signed representation and concerning signal polarities (see section 2.5, page 5), hint added concerning SPI timing of µC interface section 6.2on page 8, hint concerning power-on reset initialization values added near Table 7-2 on page 15, LP bit position corrected @Table 7-2 on page 15 and Table 8-5 on page 24, limit parameter a_max_upper_limit similar to a_max_lower_limit added as new sub-section (see page 17), interrupt register index (hint within text, section 8.13, page 24) corrected to IDX=%1011, additional statements concerning the functional difference of stop switch and reference switch in context of parameter dx_ref_tolerance section 8.15 on page 27, hints concerning MSB order concerning sending and receiving via the µC SPI interface, hints concerning the functional difference between stop switch and reference switch, description concerning latching the position (under control of REF_RnL bit) corrected is section 8.16 on page 27, function of the CDGW status bit explained in more detail concerning datagram_high_word and datagram_low_word (section 9.1 on page 27) and cover_datagram (section 9.3 on page 28), correction of maximum value of clk2_div and formula to calculate the datagram frequency f_datagram[Hz] added to section 9.7 on page 29, numbering within table of table concerning Table 9-2: Global parameter LSMD (last stepper motor driver) on page 30 corrected, Figure 11-1 on page 36 added to outline the driver chain configuration principle, imaginary example for Stepper Motor Driver Datagram Configuration (see page 38) changed to real example for the TMC236 / TMC239 / TMC246 / TMC249 family, section 12.1 (page 41) concerning indexing the wave LUT added, optional capacitor Copt added to drawing Figure 16-1on page 49, calculation of the number of steps during acceleration added to section 8.14, Table 18-1 on page 51 temperature ranges completed, example on page 53 for calculation of p_mul & p_div replaced |
-|      2    | October 1 st , 2004 (LL) | Changes concerning new company TRINAMIC Motion Control GmbH & Co. KG                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                |
-|      2.01 | October 7 th , 2004 (LL) | One of twice repeated phrase 'A write to one of these …' removed within section 9.1 on page 27, equation '&#124; ramp_div and pulse_div &#124; <= 1' corrected ( and replaced by -) section 8.7.1 on page 17, formula q = p/p' corrected to q = p'/p within section 8.11.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
-|      2.02 | April 21 th , 2006 (LL)  | Hints added (section 3, page 5, Table 3-1; section 4, page 6, Figure 4-1, page 6, Table 4-1, page 6; section 14.3, page 47, Figure 14-3) not to use the package DIL20 variant for new designs - pls. contact our sales via info@trinamic.com for details concerning last order etc. ; specification of industrial temperature range added to section 3, page 5, Table 3-1; hexadecimal representation in Table 12-2 on page 40 %11 01111 0 00000000 00 101100 00 101011 : 44 & 43 : $DE001C1B corrected to %11 01111 0 00000000 00 101100 00 101011 : 44 & 43 : $DE002C2B; mnemonic for RAM data of code $04 changed from DAC_A_3 to correct DAC_A_4 (Table 11-2, page 38); formula for continuos update frequency (f_cupd_s[Hz]) corrected (end of section 9.7); high active interrupt status bit (former named nINT) renamed to INT to avoid confusing caused by the low active interrupt status output signal (still named SDO_C / nINT), section 6.4, page 11, Table 6-4, page 12, section 6.5, page 13, section 8.13, page 24; hint to an application note 'TMC428 - Getting Started' available on www.trinamic.com                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                            |
-|      2.02 | April 26 th , 2006 (LL)  | added section 13, page 44. section 1, page 1 DIL20 package option removed from feature list; hint added not to use the DIL20 package (TMC428-DI20) for new designs (Figure 2-2, page 4); hint added how to make the SDO_C high impedance (Figure 4, page 9); this version of the data sheet is published on www.trinamic.com and TECHlibCD                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                          |
+| Version | Date (Author) | Comment |
+| - | - | - |
+| 1 | February 23, 2001 (LL) | First complete version published in printed form |
+| 1.01 | March 27, 2001 (LL) | Version updated based on customer feed back |
+| 1.02 | November 21, 2001 (LL) | Version published on www.trinamic.com and TECHlibCD |
+| 2 | October 2, 2003 (LL) | Changed to font Arial, numbering added to headings, revision history added |
+| 2 | November 12, 2003 (LL) | additional hints concerning motion parameters units and signed representation and concerning signal polarities (see section 2.5, page 5), hint added concerning SPI timing of µC interface section 6.2on page 8, hint concerning power-on reset initialization values added near Table 7-2 on page 15, LP bit position corrected @Table 7-2 on page 15 and Table 8-5 on page 24, limit parameter a_max_upper_limit similar to a_max_lower_limit added as new sub-section (see page 17), interrupt register index (hint within text, section 8.13, page 24) corrected to IDX=%1011, additional statements concerning the functional difference of stop switch and reference switch in context of parameter dx_ref_tolerance section 8.15 on page 27, hints concerning MSB order concerning sending and receiving via the µC SPI interface, hints concerning the functional difference between stop switch and reference switch, description concerning latching the position (under control of REF_RnL bit) corrected is section 8.16 on page 27, function of the CDGW status bit explained in more detail concerning datagram_high_word and datagram_low_word (section 9.1 on page 27) and cover_datagram (section 9.3 on page 28), correction of maximum value of clk2_div and formula to calculate the datagram frequency f_datagram[Hz] added to section 9.7 on page 29, numbering within table of table concerning Table 9-2: Global parameter LSMD (last stepper motor driver) on page 30 corrected, Figure 11-1 on page 36 added to outline the driver chain configuration principle, imaginary example for Stepper Motor Driver Datagram Configuration (see page 38) changed to real example for the TMC236 / TMC239 / TMC246 / TMC249 family, section 12.1 (page 41) concerning indexing the wave LUT added, optional capacitor Copt added to drawing Figure 16-1on page 49, calculation of the number of steps during acceleration added to section 8.14, Table 18-1 on page 51 temperature ranges completed, example on page 53 for calculation of p_mul & p_div replaced |
+| 2 | October 1 st , 2004 (LL) | Changes concerning new company TRINAMIC Motion Control GmbH & Co. KG |
+| 2.01 | October 7 th , 2004 (LL) | One of twice repeated phrase 'A write to one of these …' removed within section 9.1 on page 27, equation '&#124; ramp_div and pulse_div &#124; <= 1' corrected ( and replaced by -) section 8.7.1 on page 17, formula q = p/p' corrected to q = p'/p within section 8.11. |
+| 2.02 | April 21 th , 2006 (LL) | Hints added (section 3, page 5, Table 3-1; section 4, page 6, Figure 4-1, page 6, Table 4-1, page 6; section 14.3, page 47, Figure 14-3) not to use the package DIL20 variant for new designs - pls. contact our sales via info@trinamic.com for details concerning last order etc. ; specification of industrial temperature range added to section 3, page 5, Table 3-1; hexadecimal representation in Table 12-2 on page 40 %11 01111 0 00000000 00 101100 00 101011 : 44 & 43 : $DE001C1B corrected to %11 01111 0 00000000 00 101100 00 101011 : 44 & 43 : $DE002C2B; mnemonic for RAM data of code $04 changed from DAC_A_3 to correct DAC_A_4 (Table 11-2, page 38); formula for continuos update frequency (f_cupd_s[Hz]) corrected (end of section 9.7); high active interrupt status bit (former named nINT) renamed to INT to avoid confusing caused by the low active interrupt status output signal (still named SDO_C / nINT), section 6.4, page 11, Table 6-4, page 12, section 6.5, page 13, section 8.13, page 24; hint to an application note 'TMC428 - Getting Started' available on www.trinamic.com |
+| 2.02 | April 26 th , 2006 (LL) | added section 13, page 44. section 1, page 1 DIL20 package option removed from feature list; hint added not to use the DIL20 package (TMC428-DI20) for new designs (Figure 2-2, page 4); hint added how to make the SDO_C high impedance (Figure 4, page 9); this version of the data sheet is published on www.trinamic.com and TECHlibCD |
 
-|   2.03 | December 18 th , 2008 (LL)   | end of section 8.12 lp & ref_conf & ramp_mode (rm) (IDX=%1010) and table 8.4 v_max (IDX=%0011) corrected concerning x_latched that processes on each signal edge and not only on rising signal edges; section 8.16 x_latched (IDX=%1110) on page 27 corrected concerning x_latched that processes on each signal edge and not only on rising signal edges; hint concerning RoHS compliance for the available variants TMC428-I and TMC428-PI24 added in section 3 Package Variants on page 5; section 6.5; section 6.5 Simple Datagram Examples corrected, page 13; RE1_LEFT corrected in REF1_LEFT in Table 9-3: Association of reference inputs depending on configuration bits refmux & mot1r, page 33; section 20 Revision History (page 54) added to the Table of Contents (TOC), author's initials added to date column of the revision history for internal documentation purposes; section 2.6 Representation of Signed Values by Two's Complement, page 5 correction of a_threshold; section 8.9 is_agtat & is_aleat & is_v0 & a_threshold (IDX=%1000), page 18 update, correction, and hints concerning setting of a_threshold > 1023; table Table 8-2: Current scale selection scheme updated concerning a_threshold > 1023 and hint added. A hint concerning inputs REF1, REF2, REF3 added in section 4, page 6.   |
-|--------|------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|   2.04 | May 25, 2009 (LL)            | section 8.16 page 27 (if when corrected to when);                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                              |
-|   2.05 | May 28, 2010 (LL)            | Hint added concerning changing of pluse_div while VELOCITY_MODE or HOLD_MODE that might force am internal step pulse depending on the current position (section 8.14 pulse_div & ramp_div & usrs (IDX=%1100) page 26);                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
+| 2.03 | December 18 th , 2008 (LL) | end of section 8.12 lp & ref_conf & ramp_mode (rm) (IDX=%1010) and table 8.4 v_max (IDX=%0011) corrected concerning x_latched that processes on each signal edge and not only on rising signal edges; section 8.16 x_latched (IDX=%1110) on page 27 corrected concerning x_latched that processes on each signal edge and not only on rising signal edges; hint concerning RoHS compliance for the available variants TMC428-I and TMC428-PI24 added in section 3 Package Variants on page 5; section 6.5; section 6.5 Simple Datagram Examples corrected, page 13; RE1_LEFT corrected in REF1_LEFT in Table 9-3: Association of reference inputs depending on configuration bits refmux & mot1r, page 33; section 20 Revision History (page 54) added to the Table of Contents (TOC), author's initials added to date column of the revision history for internal documentation purposes; section 2.6 Representation of Signed Values by Two's Complement, page 5 correction of a_threshold; section 8.9 is_agtat & is_aleat & is_v0 & a_threshold (IDX=%1000), page 18 update, correction, and hints concerning setting of a_threshold > 1023; table Table 8-2: Current scale selection scheme updated concerning a_threshold > 1023 and hint added. A hint concerning inputs REF1, REF2, REF3 added in section 4, page 6. |
+| - | - | - |
+| 2.04 | May 25, 2009 (LL) | section 8.16 page 27 (if when corrected to when); |
+| 2.05 | May 28, 2010 (LL) | Hint added concerning changing of pluse_div while VELOCITY_MODE or HOLD_MODE that might force am internal step pulse depending on the current position (section 8.14 pulse_div & ramp_div & usrs (IDX=%1100) page 26); |
 
 ## 21 Table of Figures
 
-| Figure 2-1: TMC428 application environment with TMC428 in SSOP16 package.................................. Figure 2-2: Usage of drivers without serial data output (SDO) with TMC428 in larger packages (* the   | 3                                                                                                                     |
-|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------------------------------|
-| DI20 package variant is not recommended for new designs ) ..........................................................                                                                                             | 4                                                                                                                     |
-| Figure 4-1: TMC428 pin out (* the DIL20 package variant is not recommended for new designs )                                                                                                                     | .......... 6                                                                                                          |
-| Figure 5-1: TMC428 functional block diagram.........................................................................................                                                                             | 7                                                                                                                     |
-| Figure 6-1: Timing diagram of the serial µC interface                                                                                                                                                            | ............................................................................. 8                                       |
-| Figure 4 : Making the TMC428 SDO_C output high impedance with single gate 74HCT1G125............                                                                                                                 | 9                                                                                                                     |
-| Figure 6-3: Timing diagram of the serial stepper motor driver interface................................................                                                                                          | 10                                                                                                                    |
-| Figure 8-1: Velocity ramp parameters and velocity                                                                                                                                                                | profiles................................................................... 16                                        |
-| Figure 8-2: Ramp generator and pulse generator .................................................................................                                                                                 | 20                                                                                                                    |
-| Figure 8-3: Proportionality parameter p and outline of velocity profile(s) ..............................................                                                                                        | 21                                                                                                                    |
-| Figure 8-4: Left switch and right switch for reference search and automatic stop function...................                                                                                                     | 23                                                                                                                    |
-| Figure 9-1: Example of status bit mapping for a chain of three TMC246 or TMC249...........................                                                                                                       | 27                                                                                                                    |
-| Figure 9-2: Cover datagram example....................................................................................................                                                                           | 28                                                                                                                    |
-| Figure 9-3: Reference switch configuration 'left-side-only' for mot1r=0 (and refmux=0).......................                                                                                                    | 32                                                                                                                    |
-| Figure 9-4: Reference switch configuration 'two-one-null' for mot1r=1 (and                                                                                                                                       | refmux=0)........................ 32                                                                                  |
-| Figure 9-5: Reference switch multiplexing with 74HC157 (refmux=1)                                                                                                                                                | .................................................. 32                                                                 |
-| Figure 9-6: Triple switch configuration 'left stop switch - reference switch - right stop switch'                                                                                                                | ............ 33                                                                                                       |
-| Figure 9-7: Reference search................................................................................................................                                                                     | 34                                                                                                                    |
-| Figure 9-8: Reference switch gateing for exact simultanous stepper motor start .................................                                                                                                 | 34                                                                                                                    |
-| Figure 11-1: Serially transmitted control and status signals between TMC428 and driver chain                                                                                                                     | .......... 36                                                                                                         |
-| Figure 12-1: Microstep enhancemant by introduction of a shape function f σ ( ) ...................................                                                                                               | 43                                                                                                                    |
-| Figure 14-1: Package Outline Drawing SSOP16, 150 MILS                                                                                                                                                            | ................................................................. 45                                                  |
-| Figure 14-2: Package Outline Drawing SOP24, 300 MILS....................................................................                                                                                         | 46                                                                                                                    |
-| Figure 14-3: Package Outline Drawing DIL20, 300 MILS (not recommended for new designs)...........                                                                                                                | 47                                                                                                                    |
-| Figure 16-1: 3.3V operation (CMOS) vs. 5V operation (TTL)................................................................                                                                                        | 49                                                                                                                    |
-| Figure 17-1: Operating principle of the power-on-reset.........................................................................                                                                                  | 50                                                                                                                    |
-| Figure 18-1: General timing parameters................................................................................................                                                                           | 52                                                                                                                    |
-| 22 Table of Tables                                                                                                                                                                                               |                                                                                                                       |
-| Table 3-1: TMC428 package variants Table 4-1: TMC428 pin out (* the DIL20 package variant is not recommended for new designs )                                                                                   | ..................................................................................................... 5 ........... 6 |
-| Table 6-1: Timing characteristics of the serial microcontroller interface ...............................................                                                                                        | 10                                                                                                                    |
-| Table 6-2: Timing characteristics of the serial stepper motor driver interface.......................................                                                                                            | 10                                                                                                                    |
-| Table 6-3 : 32 bit DATAGRAM structure sent from µC (MSB sent first) ...............................................                                                                                              | 11                                                                                                                    |
-| Table 6-4: 32 bit DATAGRAM structure received by µC (MSB received first).......................................                                                                                                  | 12                                                                                                                    |
-| Table 7-1: TMC428 address space partitions........................................................................................                                                                               | 14                                                                                                                    |
-| Table 7-2: TMC428 register address mapping......................................................................................                                                                                 | 15                                                                                                                    |
-| Table 8-1: Coil current scale factors......................................................................................................                                                                      | 18                                                                                                                    |
-| Table 8-2: Current scale selection scheme...........................................................................................                                                                             | 19                                                                                                                    |
-| Table 8-3 - Outline of TMC428 motion modes .....................................................................................                                                                                 | 22                                                                                                                    |
-| Table 8-4: Reference switch configuration bits (ref_conf) .....................................................................                                                                                  | 23                                                                                                                    |
-| Table 8-5: lp & ref_conf & ramp_mode (rm) data bit positions..............................................................                                                                                       | 24                                                                                                                    |
-| Table 8-6: interrupt bit mnemonics........................................................................................................                                                                       | 25                                                                                                                    |
-| Table 8-7: interrupt register & interrupt mask........................................................................................                                                                           | 25                                                                                                                    |
-| Table 8-8: micro step resolution selection (usrs) parameter                                                                                                                                                      | ................................................................. 26                                                  |
-| Table 9-1: Stepper motor global parameter register..............................................................................                                                                                 | 30                                                                                                                    |
-| Table 9-2: Global parameter LSMD (last stepper motor driver)                                                                                                                                                     | ............................................................ 30                                                       |
-| Table 9-3: Association of reference inputs depending on configuration bits refmux & mot1r                                                                                                                        | ............... 33                                                                                                    |
-| Table 10-1: Partitioning of the on-chip RAM address space                                                                                                                                                        | 35                                                                                                                    |
-| ................................................................. Table 11-1: Primary signal codes ..........................................................................................................    | 37                                                                                                                    |
-| Table 11-2: Datagram example and RAM contents for three stepper motor driver chain.....................                                                                                                          | 38 39                                                                                                                 |
-| Table 11-3: Configuration datagram sequence for the example (with '-' (don't cares)).........................                                                                                                    |                                                                                                                       |
+| Figure 2-1: TMC428 application environment with TMC428 in SSOP16 package.................................. Figure 2-2: Usage of drivers without serial data output (SDO) with TMC428 in larger packages (* the | 3 |
+| - | - |
+| DI20 package variant is not recommended for new designs ) .......................................................... | 4 |
+| Figure 4-1: TMC428 pin out (* the DIL20 package variant is not recommended for new designs ) | .......... 6 |
+| Figure 5-1: TMC428 functional block diagram......................................................................................... | 7 |
+| Figure 6-1: Timing diagram of the serial µC interface | ............................................................................. 8 |
+| Figure 4 : Making the TMC428 SDO_C output high impedance with single gate 74HCT1G125............ | 9 |
+| Figure 6-3: Timing diagram of the serial stepper motor driver interface................................................ | 10 |
+| Figure 8-1: Velocity ramp parameters and velocity | profiles................................................................... 16 |
+| Figure 8-2: Ramp generator and pulse generator ................................................................................. | 20 |
+| Figure 8-3: Proportionality parameter p and outline of velocity profile(s) .............................................. | 21 |
+| Figure 8-4: Left switch and right switch for reference search and automatic stop function................... | 23 |
+| Figure 9-1: Example of status bit mapping for a chain of three TMC246 or TMC249........................... | 27 |
+| Figure 9-2: Cover datagram example.................................................................................................... | 28 |
+| Figure 9-3: Reference switch configuration 'left-side-only' for mot1r=0 (and refmux=0)....................... | 32 |
+| Figure 9-4: Reference switch configuration 'two-one-null' for mot1r=1 (and | refmux=0)........................ 32 |
+| Figure 9-5: Reference switch multiplexing with 74HC157 (refmux=1) | .................................................. 32 |
+| Figure 9-6: Triple switch configuration 'left stop switch - reference switch - right stop switch' | ............ 33 |
+| Figure 9-7: Reference search................................................................................................................ | 34 |
+| Figure 9-8: Reference switch gateing for exact simultanous stepper motor start ................................. | 34 |
+| Figure 11-1: Serially transmitted control and status signals between TMC428 and driver chain | .......... 36 |
+| Figure 12-1: Microstep enhancemant by introduction of a shape function f σ ( ) ................................... | 43 |
+| Figure 14-1: Package Outline Drawing SSOP16, 150 MILS | ................................................................. 45 |
+| Figure 14-2: Package Outline Drawing SOP24, 300 MILS.................................................................... | 46 |
+| Figure 14-3: Package Outline Drawing DIL20, 300 MILS (not recommended for new designs)........... | 47 |
+| Figure 16-1: 3.3V operation (CMOS) vs. 5V operation (TTL)................................................................ | 49 |
+| Figure 17-1: Operating principle of the power-on-reset......................................................................... | 50 |
+| Figure 18-1: General timing parameters................................................................................................ | 52 |
+| 22 Table of Tables |  |
+| Table 3-1: TMC428 package variants Table 4-1: TMC428 pin out (* the DIL20 package variant is not recommended for new designs ) | ..................................................................................................... 5 ........... 6 |
+| Table 6-1: Timing characteristics of the serial microcontroller interface ............................................... | 10 |
+| Table 6-2: Timing characteristics of the serial stepper motor driver interface....................................... | 10 |
+| Table 6-3 : 32 bit DATAGRAM structure sent from µC (MSB sent first) ............................................... | 11 |
+| Table 6-4: 32 bit DATAGRAM structure received by µC (MSB received first)....................................... | 12 |
+| Table 7-1: TMC428 address space partitions........................................................................................ | 14 |
+| Table 7-2: TMC428 register address mapping...................................................................................... | 15 |
+| Table 8-1: Coil current scale factors...................................................................................................... | 18 |
+| Table 8-2: Current scale selection scheme........................................................................................... | 19 |
+| Table 8-3 - Outline of TMC428 motion modes ..................................................................................... | 22 |
+| Table 8-4: Reference switch configuration bits (ref_conf) ..................................................................... | 23 |
+| Table 8-5: lp & ref_conf & ramp_mode (rm) data bit positions.............................................................. | 24 |
+| Table 8-6: interrupt bit mnemonics........................................................................................................ | 25 |
+| Table 8-7: interrupt register & interrupt mask........................................................................................ | 25 |
+| Table 8-8: micro step resolution selection (usrs) parameter | ................................................................. 26 |
+| Table 9-1: Stepper motor global parameter register.............................................................................. | 30 |
+| Table 9-2: Global parameter LSMD (last stepper motor driver) | ............................................................ 30 |
+| Table 9-3: Association of reference inputs depending on configuration bits refmux & mot1r | ............... 33 |
+| Table 10-1: Partitioning of the on-chip RAM address space | 35 |
+| ................................................................. Table 11-1: Primary signal codes .......................................................................................................... | 37 |
+| Table 11-2: Datagram example and RAM contents for three stepper motor driver chain..................... | 38 39 |
+| Table 11-3: Configuration datagram sequence for the example (with '-' (don't cares))......................... |  |
 
-| Table 12-1: Scheme of ¼sine wave period with 6 bit resolution and 64 ( 32 x 2 ) values....................                                                                                                                                                                 | Table 12-1: Scheme of ¼sine wave period with 6 bit resolution and 64 ( 32 x 2 ) values....................                                                                                                                                                                 | Table 12-1: Scheme of ¼sine wave period with 6 bit resolution and 64 ( 32 x 2 ) values....................                                                                                                                                                                 | 40                                                                                                                                                                                                                                                                         |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Table 12-2 - Datagrams for initialization of a quarter sine wave period microstep look-up-table .........                                                                                                                                                                  | Table 12-2 - Datagrams for initialization of a quarter sine wave period microstep look-up-table .........                                                                                                                                                                  | Table 12-2 - Datagrams for initialization of a quarter sine wave period microstep look-up-table .........                                                                                                                                                                  | 40                                                                                                                                                                                                                                                                         |
-| Table 12-3: Phase Bits and Fast Decay Control Bits.............................................................................                                                                                                                                            | Table 12-3: Phase Bits and Fast Decay Control Bits.............................................................................                                                                                                                                            | Table 12-3: Phase Bits and Fast Decay Control Bits.............................................................................                                                                                                                                            | 41                                                                                                                                                                                                                                                                         |
-| Table 12-4: Wave look-up table (LUT) indices for different microstep resolutions ...............................                                                                                                                                                           | Table 12-4: Wave look-up table (LUT) indices for different microstep resolutions ...............................                                                                                                                                                           | Table 12-4: Wave look-up table (LUT) indices for different microstep resolutions ...............................                                                                                                                                                           | 42                                                                                                                                                                                                                                                                         |
-| Table 14-1: Dimensions of Package SSOP16, 150 MILS (Note: BSC Best Case)............................                                                                                                                                                                       | Table 14-1: Dimensions of Package SSOP16, 150 MILS (Note: BSC Best Case)............................                                                                                                                                                                       | Table 14-1: Dimensions of Package SSOP16, 150 MILS (Note: BSC Best Case)............................                                                                                                                                                                       | 45                                                                                                                                                                                                                                                                         |
-| Table 14-2: Dimensions of Package SOP24, 300 MILS (Note: BSC Best Case) ..............................                                                                                                                                                                     | Table 14-2: Dimensions of Package SOP24, 300 MILS (Note: BSC Best Case) ..............................                                                                                                                                                                     | Table 14-2: Dimensions of Package SOP24, 300 MILS (Note: BSC Best Case) ..............................                                                                                                                                                                     | 46                                                                                                                                                                                                                                                                         |
-| Table 14-3: Dimensions of Package DIL20, 300 MILS (Note: BSC Best Case) ................................                                                                                                                                                                   | Table 14-3: Dimensions of Package DIL20, 300 MILS (Note: BSC Best Case) ................................                                                                                                                                                                   | Table 14-3: Dimensions of Package DIL20, 300 MILS (Note: BSC Best Case) ................................                                                                                                                                                                   | 47                                                                                                                                                                                                                                                                         |
-| Table 16-1: Characteristics of the on-chip voltage regulator.................................................................                                                                                                                                              | Table 16-1: Characteristics of the on-chip voltage regulator.................................................................                                                                                                                                              | Table 16-1: Characteristics of the on-chip voltage regulator.................................................................                                                                                                                                              | 49                                                                                                                                                                                                                                                                         |
-| Table 17-1: Characteristics of the on-chip power-on-reset....................................................................                                                                                                                                              | Table 17-1: Characteristics of the on-chip power-on-reset....................................................................                                                                                                                                              | Table 17-1: Characteristics of the on-chip power-on-reset....................................................................                                                                                                                                              | 50                                                                                                                                                                                                                                                                         |
-| Table 18-1 : Absolute maximum ratings................................................................................................                                                                                                                                      | Table 18-1 : Absolute maximum ratings................................................................................................                                                                                                                                      | Table 18-1 : Absolute maximum ratings................................................................................................                                                                                                                                      | 51                                                                                                                                                                                                                                                                         |
-| Table 18-2: DC characteristics ..............................................................................................................                                                                                                                              | Table 18-2: DC characteristics ..............................................................................................................                                                                                                                              | Table 18-2: DC characteristics ..............................................................................................................                                                                                                                              | 51                                                                                                                                                                                                                                                                         |
-| Table 18-3: DC characteristics - 3.3V supply mode .............................................................................                                                                                                                                            | Table 18-3: DC characteristics - 3.3V supply mode .............................................................................                                                                                                                                            | Table 18-3: DC characteristics - 3.3V supply mode .............................................................................                                                                                                                                            | 51                                                                                                                                                                                                                                                                         |
-| Table 18-4: DC characteristics - 5V supply mode ................................................................................                                                                                                                                           | Table 18-4: DC characteristics - 5V supply mode ................................................................................                                                                                                                                           | Table 18-4: DC characteristics - 5V supply mode ................................................................................                                                                                                                                           | 51                                                                                                                                                                                                                                                                         |
-| Table 18-5: Power dissipation ...............................................................................................................                                                                                                                              | Table 18-5: Power dissipation ...............................................................................................................                                                                                                                              | Table 18-5: Power dissipation ...............................................................................................................                                                                                                                              | 52                                                                                                                                                                                                                                                                         |
-| Table 18-6: General timing parameters.................................................................................................                                                                                                                                     | Table 18-6: General timing parameters.................................................................................................                                                                                                                                     | Table 18-6: General timing parameters.................................................................................................                                                                                                                                     | 52                                                                                                                                                                                                                                                                         |
-| 23 Table of Contents                                                                                                                                                                                                                                                       | 23 Table of Contents                                                                                                                                                                                                                                                       | 23 Table of Contents                                                                                                                                                                                                                                                       | 23 Table of Contents                                                                                                                                                                                                                                                       |
-| 1                                                                                                                                                                                                                                                                          | Features........................................................................................................................................... 1                                                                                                                      | Features........................................................................................................................................... 1                                                                                                                      | Features........................................................................................................................................... 1                                                                                                                      |
-| 2 General Description ....................................................................................................................... 3                                                                                                                            | 2 General Description ....................................................................................................................... 3                                                                                                                            | 2 General Description ....................................................................................................................... 3                                                                                                                            | 2 General Description ....................................................................................................................... 3                                                                                                                            |
-| 2.1                                                                                                                                                                                                                                                                        | 2.1                                                                                                                                                                                                                                                                        | Step Frequencies                                                                                                                                                                                                                                                           | ...................................................................................................................... 4                                                                                                                                                   |
-| 2.2                                                                                                                                                                                                                                                                        | 2.2                                                                                                                                                                                                                                                                        | Modes of Motion........................................................................................................................                                                                                                                                    | 4                                                                                                                                                                                                                                                                          |
-| 2.3                                                                                                                                                                                                                                                                        | 2.3                                                                                                                                                                                                                                                                        | Notation of Number Systems & Notation of Two to the Power of n ..........................................                                                                                                                                                                  | 5                                                                                                                                                                                                                                                                          |
-| 2.4                                                                                                                                                                                                                                                                        | 2.4                                                                                                                                                                                                                                                                        | Signal Polarities.........................................................................................................................                                                                                                                                 | 5                                                                                                                                                                                                                                                                          |
-| 2.5                                                                                                                                                                                                                                                                        | 2.5                                                                                                                                                                                                                                                                        | Units of Motion Parameters.......................................................................................................                                                                                                                                          | 5                                                                                                                                                                                                                                                                          |
-| 2.6                                                                                                                                                                                                                                                                        | 2.6                                                                                                                                                                                                                                                                        | Representation of Signed Values by Two's Complement.........................................................                                                                                                                                                               | 5                                                                                                                                                                                                                                                                          |
-| 2.7                                                                                                                                                                                                                                                                        | 2.7                                                                                                                                                                                                                                                                        | Tables of Contents....................................................................................................................                                                                                                                                     | 5                                                                                                                                                                                                                                                                          |
-| 3 Package Variants............................................................................................................................ 5                                                                                                                           | 3 Package Variants............................................................................................................................ 5                                                                                                                           | 3 Package Variants............................................................................................................................ 5                                                                                                                           | 3 Package Variants............................................................................................................................ 5                                                                                                                           |
-| 4                                                                                                                                                                                                                                                                          | Pinning ............................................................................................................................................ 6                                                                                                                     | Pinning ............................................................................................................................................ 6                                                                                                                     | Pinning ............................................................................................................................................ 6                                                                                                                     |
+| Table 12-1: Scheme of ¼sine wave period with 6 bit resolution and 64 ( 32 x 2 ) values.................... | Table 12-1: Scheme of ¼sine wave period with 6 bit resolution and 64 ( 32 x 2 ) values.................... | Table 12-1: Scheme of ¼sine wave period with 6 bit resolution and 64 ( 32 x 2 ) values.................... | 40 |
+| - | - | - | - |
+| Table 12-2 - Datagrams for initialization of a quarter sine wave period microstep look-up-table ......... | Table 12-2 - Datagrams for initialization of a quarter sine wave period microstep look-up-table ......... | Table 12-2 - Datagrams for initialization of a quarter sine wave period microstep look-up-table ......... | 40 |
+| Table 12-3: Phase Bits and Fast Decay Control Bits............................................................................. | Table 12-3: Phase Bits and Fast Decay Control Bits............................................................................. | Table 12-3: Phase Bits and Fast Decay Control Bits............................................................................. | 41 |
+| Table 12-4: Wave look-up table (LUT) indices for different microstep resolutions ............................... | Table 12-4: Wave look-up table (LUT) indices for different microstep resolutions ............................... | Table 12-4: Wave look-up table (LUT) indices for different microstep resolutions ............................... | 42 |
+| Table 14-1: Dimensions of Package SSOP16, 150 MILS (Note: BSC Best Case)............................ | Table 14-1: Dimensions of Package SSOP16, 150 MILS (Note: BSC Best Case)............................ | Table 14-1: Dimensions of Package SSOP16, 150 MILS (Note: BSC Best Case)............................ | 45 |
+| Table 14-2: Dimensions of Package SOP24, 300 MILS (Note: BSC Best Case) .............................. | Table 14-2: Dimensions of Package SOP24, 300 MILS (Note: BSC Best Case) .............................. | Table 14-2: Dimensions of Package SOP24, 300 MILS (Note: BSC Best Case) .............................. | 46 |
+| Table 14-3: Dimensions of Package DIL20, 300 MILS (Note: BSC Best Case) ................................ | Table 14-3: Dimensions of Package DIL20, 300 MILS (Note: BSC Best Case) ................................ | Table 14-3: Dimensions of Package DIL20, 300 MILS (Note: BSC Best Case) ................................ | 47 |
+| Table 16-1: Characteristics of the on-chip voltage regulator................................................................. | Table 16-1: Characteristics of the on-chip voltage regulator................................................................. | Table 16-1: Characteristics of the on-chip voltage regulator................................................................. | 49 |
+| Table 17-1: Characteristics of the on-chip power-on-reset.................................................................... | Table 17-1: Characteristics of the on-chip power-on-reset.................................................................... | Table 17-1: Characteristics of the on-chip power-on-reset.................................................................... | 50 |
+| Table 18-1 : Absolute maximum ratings................................................................................................ | Table 18-1 : Absolute maximum ratings................................................................................................ | Table 18-1 : Absolute maximum ratings................................................................................................ | 51 |
+| Table 18-2: DC characteristics .............................................................................................................. | Table 18-2: DC characteristics .............................................................................................................. | Table 18-2: DC characteristics .............................................................................................................. | 51 |
+| Table 18-3: DC characteristics - 3.3V supply mode ............................................................................. | Table 18-3: DC characteristics - 3.3V supply mode ............................................................................. | Table 18-3: DC characteristics - 3.3V supply mode ............................................................................. | 51 |
+| Table 18-4: DC characteristics - 5V supply mode ................................................................................ | Table 18-4: DC characteristics - 5V supply mode ................................................................................ | Table 18-4: DC characteristics - 5V supply mode ................................................................................ | 51 |
+| Table 18-5: Power dissipation ............................................................................................................... | Table 18-5: Power dissipation ............................................................................................................... | Table 18-5: Power dissipation ............................................................................................................... | 52 |
+| Table 18-6: General timing parameters................................................................................................. | Table 18-6: General timing parameters................................................................................................. | Table 18-6: General timing parameters................................................................................................. | 52 |
+| 23 Table of Contents | 23 Table of Contents | 23 Table of Contents | 23 Table of Contents |
+| 1 | Features........................................................................................................................................... 1 | Features........................................................................................................................................... 1 | Features........................................................................................................................................... 1 |
+| 2 General Description ....................................................................................................................... 3 | 2 General Description ....................................................................................................................... 3 | 2 General Description ....................................................................................................................... 3 | 2 General Description ....................................................................................................................... 3 |
+| 2.1 | 2.1 | Step Frequencies | ...................................................................................................................... 4 |
+| 2.2 | 2.2 | Modes of Motion........................................................................................................................ | 4 |
+| 2.3 | 2.3 | Notation of Number Systems & Notation of Two to the Power of n .......................................... | 5 |
+| 2.4 | 2.4 | Signal Polarities......................................................................................................................... | 5 |
+| 2.5 | 2.5 | Units of Motion Parameters....................................................................................................... | 5 |
+| 2.6 | 2.6 | Representation of Signed Values by Two's Complement......................................................... | 5 |
+| 2.7 | 2.7 | Tables of Contents.................................................................................................................... | 5 |
+| 3 Package Variants............................................................................................................................ 5 | 3 Package Variants............................................................................................................................ 5 | 3 Package Variants............................................................................................................................ 5 | 3 Package Variants............................................................................................................................ 5 |
+| 4 | Pinning ............................................................................................................................................ 6 | Pinning ............................................................................................................................................ 6 | Pinning ............................................................................................................................................ 6 |
 | 5 Functional Description and Block Diagram................................................................................. 7 6 Serial Peripheral Interfaces ........................................................................................................... 8 | 5 Functional Description and Block Diagram................................................................................. 7 6 Serial Peripheral Interfaces ........................................................................................................... 8 | 5 Functional Description and Block Diagram................................................................................. 7 6 Serial Peripheral Interfaces ........................................................................................................... 8 | 5 Functional Description and Block Diagram................................................................................. 7 6 Serial Peripheral Interfaces ........................................................................................................... 8 |
-| 6.1                                                                                                                                                                                                                                                                        | 6.1                                                                                                                                                                                                                                                                        | Automatic Power-On Reset.......................................................................................................                                                                                                                                            | 8                                                                                                                                                                                                                                                                          |
-| 6.2                                                                                                                                                                                                                                                                        | 6.2                                                                                                                                                                                                                                                                        | Serial Peripheral Interface for                                                                                                                                                                                                                                            | 8                                                                                                                                                                                                                                                                          |
-| 6.3                                                                                                                                                                                                                                                                        | 6.3                                                                                                                                                                                                                                                                        | µC.............................................................................................. Serial Peripheral Interface to Stepper Motor Driver Chain........................................................                                                         | 9                                                                                                                                                                                                                                                                          |
-| 6.4                                                                                                                                                                                                                                                                        | 6.4                                                                                                                                                                                                                                                                        | Datagram Structure.................................................................................................................                                                                                                                                        | 11                                                                                                                                                                                                                                                                         |
-| 6.5                                                                                                                                                                                                                                                                        | 6.5                                                                                                                                                                                                                                                                        | Simple Datagram Examples ...................................................................................................                                                                                                                                               | 13                                                                                                                                                                                                                                                                         |
-| 7 Address Space Partitions............................................................................................................ 14                                                                                                                                  | 7 Address Space Partitions............................................................................................................ 14                                                                                                                                  | 7 Address Space Partitions............................................................................................................ 14                                                                                                                                  | 7 Address Space Partitions............................................................................................................ 14                                                                                                                                  |
-| 7.1                                                                                                                                                                                                                                                                        | 7.1                                                                                                                                                                                                                                                                        | Read and Write .......................................................................................................................                                                                                                                                     | 14                                                                                                                                                                                                                                                                         |
-| 7.2                                                                                                                                                                                                                                                                        | 7.2                                                                                                                                                                                                                                                                        | Register Set.............................................................................................................................                                                                                                                                  | 14                                                                                                                                                                                                                                                                         |
-| 7.3                                                                                                                                                                                                                                                                        | 7.3                                                                                                                                                                                                                                                                        | RAM Area................................................................................................................................                                                                                                                                   | 14                                                                                                                                                                                                                                                                         |
-| 8 Register Description .................................................................................................................... 16                                                                                                                             | 8 Register Description .................................................................................................................... 16                                                                                                                             | 8 Register Description .................................................................................................................... 16                                                                                                                             | 8 Register Description .................................................................................................................... 16                                                                                                                             |
-| 8.1                                                                                                                                                                                                                                                                        | 8.1                                                                                                                                                                                                                                                                        | x_target (IDX=%0000).............................................................................................................                                                                                                                                          | 16                                                                                                                                                                                                                                                                         |
-| 8.2                                                                                                                                                                                                                                                                        | 8.2                                                                                                                                                                                                                                                                        | x_actual (IDX=%0001)............................................................................................................                                                                                                                                           | 16                                                                                                                                                                                                                                                                         |
-| 8.3                                                                                                                                                                                                                                                                        | 8.3                                                                                                                                                                                                                                                                        | v_min (IDX=%0010)................................................................................................................                                                                                                                                          | 16                                                                                                                                                                                                                                                                         |
-| 8.4                                                                                                                                                                                                                                                                        | 8.4                                                                                                                                                                                                                                                                        | v_max (IDX=%0011)...............................................................................................................                                                                                                                                           | 17                                                                                                                                                                                                                                                                         |
-| 8.5                                                                                                                                                                                                                                                                        | 8.5                                                                                                                                                                                                                                                                        | v_target (IDX=%0100).............................................................................................................                                                                                                                                          | 17                                                                                                                                                                                                                                                                         |
-| 8.6                                                                                                                                                                                                                                                                        | 8.6                                                                                                                                                                                                                                                                        | v_actual (IDX=%0101) ............................................................................................................                                                                                                                                          | 17                                                                                                                                                                                                                                                                         |
-| 8.7                                                                                                                                                                                                                                                                        | 8.7                                                                                                                                                                                                                                                                        | a_max (IDX=%0110)...............................................................................................................                                                                                                                                           | 17                                                                                                                                                                                                                                                                         |
-| 8.7.1 8.8                                                                                                                                                                                                                                                                  | 8.7.1 8.8                                                                                                                                                                                                                                                                  | a_max_lower_limit & a_max_upper_limit for ramp_div pulse_div ................................ a_actual (IDX=%0111)............................................................................................................                                             | 17 18                                                                                                                                                                                                                                                                      |
+| 6.1 | 6.1 | Automatic Power-On Reset....................................................................................................... | 8 |
+| 6.2 | 6.2 | Serial Peripheral Interface for | 8 |
+| 6.3 | 6.3 | µC.............................................................................................. Serial Peripheral Interface to Stepper Motor Driver Chain........................................................ | 9 |
+| 6.4 | 6.4 | Datagram Structure................................................................................................................. | 11 |
+| 6.5 | 6.5 | Simple Datagram Examples ................................................................................................... | 13 |
+| 7 Address Space Partitions............................................................................................................ 14 | 7 Address Space Partitions............................................................................................................ 14 | 7 Address Space Partitions............................................................................................................ 14 | 7 Address Space Partitions............................................................................................................ 14 |
+| 7.1 | 7.1 | Read and Write ....................................................................................................................... | 14 |
+| 7.2 | 7.2 | Register Set............................................................................................................................. | 14 |
+| 7.3 | 7.3 | RAM Area................................................................................................................................ | 14 |
+| 8 Register Description .................................................................................................................... 16 | 8 Register Description .................................................................................................................... 16 | 8 Register Description .................................................................................................................... 16 | 8 Register Description .................................................................................................................... 16 |
+| 8.1 | 8.1 | x_target (IDX=%0000)............................................................................................................. | 16 |
+| 8.2 | 8.2 | x_actual (IDX=%0001)............................................................................................................ | 16 |
+| 8.3 | 8.3 | v_min (IDX=%0010)................................................................................................................ | 16 |
+| 8.4 | 8.4 | v_max (IDX=%0011)............................................................................................................... | 17 |
+| 8.5 | 8.5 | v_target (IDX=%0100)............................................................................................................. | 17 |
+| 8.6 | 8.6 | v_actual (IDX=%0101) ............................................................................................................ | 17 |
+| 8.7 | 8.7 | a_max (IDX=%0110)............................................................................................................... | 17 |
+| 8.7.1 8.8 | 8.7.1 8.8 | a_max_lower_limit & a_max_upper_limit for ramp_div pulse_div ................................ a_actual (IDX=%0111)............................................................................................................ | 17 18 |
 
-| 8.9                                                                                                                                   | is_agtat & is_aleat & is_v0 & a_threshold (IDX=%1000) ........................................................                                                                                                         | 18                                                                                                                                               |
-|---------------------------------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| 8.10                                                                                                                                  | pmul & pdiv (IDX=%1001)................................................................................................... ........................................................................................... | 19                                                                                                                                               |
-| 8.11                                                                                                                                  | Calculation of p_mul and p_div                                                                                                                                                                                         | 21                                                                                                                                               |
-| 8.11.1                                                                                                                                | Optimized Calculation of p_mul and p_div.......................................................................                                                                                                        | 22                                                                                                                                               |
-| 8.12                                                                                                                                  | lp & ref_conf & ramp_mode (rm) (IDX=%1010)                                                                                                                                                                             | .................................................................. 22                                                                            |
-| 8.13                                                                                                                                  | interrupt_mask & interrupt_flags (IDX=%1011)...................................................................                                                                                                        | 24                                                                                                                                               |
-| 8.14                                                                                                                                  | pulse_div & ramp_div & usrs (IDX=%1100) ........................................................................                                                                                                       | 26                                                                                                                                               |
-| 8.15                                                                                                                                  | dx_ref_tolerance (IDX=%1101)...........................................................................................                                                                                                | 27                                                                                                                                               |
-| 8.16                                                                                                                                  | x_latched (IDX=%1110) ......................................................................................................                                                                                           | 27                                                                                                                                               |
-| 8.17                                                                                                                                  | Unused Address (IDX=%1111) ...........................................................................................                                                                                                 | 27                                                                                                                                               |
-| 9 Global Parameter Registers ........................................................................................................ | 9 Global Parameter Registers ........................................................................................................                                                                                  | 27                                                                                                                                               |
-| 9.1                                                                                                                                   | datagram_low_word (JDX=%0000) & datagram_high_word (JDX=%0001) ..........................                                                                                                                              | 27                                                                                                                                               |
-| 9.2                                                                                                                                   | cover_pos & cover_len (JDX=%0010)....................................................................................                                                                                                  | 28                                                                                                                                               |
-| 9.3                                                                                                                                   | cover_datagram (JDX=%0011)...............................................................................................                                                                                              | 28                                                                                                                                               |
-| 9.4                                                                                                                                   | Unused Addresses (JDX={%0011, ..., %0111, %1001, ..., %1101}) ......................................                                                                                                                   | 29                                                                                                                                               |
-| 9.5                                                                                                                                   | power_down (JDX=%1000) ....................................................................................................                                                                                            | 29                                                                                                                                               |
-| 9.6                                                                                                                                   | Reference Switches l3 & r3 & l2 & r2 & l2 & r1 (JDX=%1110)................................................                                                                                                             | 29                                                                                                                                               |
-| 9.7                                                                                                                                   | Stepper Motor Global Parameter Register (JDX=%1111)                                                                                                                                                                    | ...................................................... 29                                                                                        |
-| 9.8                                                                                                                                   | Triple Switch Configuration                                                                                                                                                                                            | ..................................................................................................... 33                                         |
-| 9.9                                                                                                                                   | Reference Search                                                                                                                                                                                                       | ................................................................................................................... 34                           |
-| 9.10                                                                                                                                  | Simultanous Start of up to Three Stepper Motors...............................................................                                                                                                         | 34                                                                                                                                               |
-| 10                                                                                                                                    | RAM Address Partitioning and Data Organization................................................................ 35                                                                                                      | RAM Address Partitioning and Data Organization................................................................ 35                                |
-| 11 Stepper Motor Driver Datagram Configuration...................................................................... 36               | 11 Stepper Motor Driver Datagram Configuration...................................................................... 36                                                                                                | 11 Stepper Motor Driver Datagram Configuration...................................................................... 36                          |
-| 11.1                                                                                                                                  | Initialization of on-chip-RAM by µC after power-on .............................................................                                                                                                       | 37                                                                                                                                               |
-| 11.2                                                                                                                                  | An Example of a Stepper Motor Driver Datagram Configuration ........................................                                                                                                                   | 38                                                                                                                                               |
-| 12                                                                                                                                    | Initialization of the Micro Step Look-Up-Table ......................................................................                                                                                                  | 39                                                                                                                                               |
-| 12.1                                                                                                                                  | Stepping through the Wave Look-Up-Table........................................................................                                                                                                        | 41                                                                                                                                               |
-| 12.2                                                                                                                                  | Partial look-up table initialization option...............................................................................                                                                                             | 42                                                                                                                                               |
-| 12.3                                                                                                                                  | Micro Step Enhancement ....................................................................................................                                                                                            | 43                                                                                                                                               |
-| 13                                                                                                                                    | How to get Started in Running a Motor..................................................................................                                                                                                | 44                                                                                                                                               |
-| 14                                                                                                                                    | Package Outlines and Dimensions......................................................................................... 45                                                                                            | Package Outlines and Dimensions......................................................................................... 45                      |
-| 14.1                                                                                                                                  | Shrink Small Outline Package with 16 Pins (SSOP16, 150 MIL) of TMC428-I and TMC428- 45                                                                                                                                 |                                                                                                                                                  |
-| A 14.2                                                                                                                                | Small Outline Package with 24 Pins (SOP24) of TMC428-PI24 .........................................                                                                                                                    | 46                                                                                                                                               |
-| 14.3                                                                                                                                  | Dual-In-Line Package with 20 Pins (DIL20) of TMC428-DI20.............................................                                                                                                                  | 47                                                                                                                                               |
-| 15                                                                                                                                    | Marking...................................................................................................................................... 48                                                                       | Marking...................................................................................................................................... 48 |
-|                                                                                                                                       | Power-On-Reset........................................................................................................................                                                                                 | 50                                                                                                                                               |
-| 17                                                                                                                                    |                                                                                                                                                                                                                        |                                                                                                                                                  |
-| 18                                                                                                                                    | Characteristics..........................................................................................................................                                                                              | 51                                                                                                                                               |
-| 20                                                                                                                                    | Revision History .......................................................................................................................                                                                               | 54                                                                                                                                               |
-| 21                                                                                                                                    | Table of Figures........................................................................................................................                                                                               | 56                                                                                                                                               |
-| 23                                                                                                                                    | Table of Contents .....................................................................................................................                                                                                | 57                                                                                                                                               |
+| 8.9 | is_agtat & is_aleat & is_v0 & a_threshold (IDX=%1000) ........................................................ | 18 |
+| - | - | - |
+| 8.10 | pmul & pdiv (IDX=%1001)................................................................................................... ........................................................................................... | 19 |
+| 8.11 | Calculation of p_mul and p_div | 21 |
+| 8.11.1 | Optimized Calculation of p_mul and p_div....................................................................... | 22 |
+| 8.12 | lp & ref_conf & ramp_mode (rm) (IDX=%1010) | .................................................................. 22 |
+| 8.13 | interrupt_mask & interrupt_flags (IDX=%1011)................................................................... | 24 |
+| 8.14 | pulse_div & ramp_div & usrs (IDX=%1100) ........................................................................ | 26 |
+| 8.15 | dx_ref_tolerance (IDX=%1101)........................................................................................... | 27 |
+| 8.16 | x_latched (IDX=%1110) ...................................................................................................... | 27 |
+| 8.17 | Unused Address (IDX=%1111) ........................................................................................... | 27 |
+| 9 Global Parameter Registers ........................................................................................................ | 9 Global Parameter Registers ........................................................................................................ | 27 |
+| 9.1 | datagram_low_word (JDX=%0000) & datagram_high_word (JDX=%0001) .......................... | 27 |
+| 9.2 | cover_pos & cover_len (JDX=%0010).................................................................................... | 28 |
+| 9.3 | cover_datagram (JDX=%0011)............................................................................................... | 28 |
+| 9.4 | Unused Addresses (JDX={%0011, ..., %0111, %1001, ..., %1101}) ...................................... | 29 |
+| 9.5 | power_down (JDX=%1000) .................................................................................................... | 29 |
+| 9.6 | Reference Switches l3 & r3 & l2 & r2 & l2 & r1 (JDX=%1110)................................................ | 29 |
+| 9.7 | Stepper Motor Global Parameter Register (JDX=%1111) | ...................................................... 29 |
+| 9.8 | Triple Switch Configuration | ..................................................................................................... 33 |
+| 9.9 | Reference Search | ................................................................................................................... 34 |
+| 9.10 | Simultanous Start of up to Three Stepper Motors............................................................... | 34 |
+| 10 | RAM Address Partitioning and Data Organization................................................................ 35 | RAM Address Partitioning and Data Organization................................................................ 35 |
+| 11 Stepper Motor Driver Datagram Configuration...................................................................... 36 | 11 Stepper Motor Driver Datagram Configuration...................................................................... 36 | 11 Stepper Motor Driver Datagram Configuration...................................................................... 36 |
+| 11.1 | Initialization of on-chip-RAM by µC after power-on ............................................................. | 37 |
+| 11.2 | An Example of a Stepper Motor Driver Datagram Configuration ........................................ | 38 |
+| 12 | Initialization of the Micro Step Look-Up-Table ...................................................................... | 39 |
+| 12.1 | Stepping through the Wave Look-Up-Table........................................................................ | 41 |
+| 12.2 | Partial look-up table initialization option............................................................................... | 42 |
+| 12.3 | Micro Step Enhancement .................................................................................................... | 43 |
+| 13 | How to get Started in Running a Motor.................................................................................. | 44 |
+| 14 | Package Outlines and Dimensions......................................................................................... 45 | Package Outlines and Dimensions......................................................................................... 45 |
+| 14.1 | Shrink Small Outline Package with 16 Pins (SSOP16, 150 MIL) of TMC428-I and TMC428- 45 |  |
+| A 14.2 | Small Outline Package with 24 Pins (SOP24) of TMC428-PI24 ......................................... | 46 |
+| 14.3 | Dual-In-Line Package with 20 Pins (DIL20) of TMC428-DI20............................................. | 47 |
+| 15 | Marking...................................................................................................................................... 48 | Marking...................................................................................................................................... 48 |
+|  | Power-On-Reset........................................................................................................................ | 50 |
+| 17 |  |  |
+| 18 | Characteristics.......................................................................................................................... | 51 |
+| 20 | Revision History ....................................................................................................................... | 54 |
+| 21 | Table of Figures........................................................................................................................ | 56 |
+| 23 | Table of Contents ..................................................................................................................... | 57 |
 
 Please  refer  to  www.trinamic.com  for  updated  data  sheets  and  application  notes  on  this product and on other products.
 

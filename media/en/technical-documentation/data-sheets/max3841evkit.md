@@ -5,29 +5,29 @@ The MAX3841 DC-coupled evaluation kit (EV kit) simplifies  evaluation  of  the  
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION                                            |   QTY | DESCRIPTION                               |
-|--------------------------------------------------------|-------|-------------------------------------------|
-| C1, C7, C13, C22, C27, C30                             |     6 | 33 µ F ± 10% tantalum capacitors (B case) |
-| C2, C8, C12, C14, C26, C29                             |     6 | 2.2 µ F ± 10% ceramic capacitors (0805)   |
-| C3, C4, C6, C9, C10, C11, C16, C17, C23, C24, C25, C28 |    12 | 0.01 µ F ± 10% ceramic capacitors (0201)  |
-| C5, C15, C18-C21                                       |     6 | 0.1 µ F ± 10% ceramic capacitors (0402)   |
-| J1-J8, J10, J12, J14, J16                              |    12 | SMA connectors (edge mount, tab contact)  |
-| JU1, JU3, JU8, JU9                                     |     4 | 3-pin headers, 0.1in centers              |
-| JU2, JU4-JU7                                           |     5 | 2-pin headers, 0.1in centers              |
-| JU1-JU9                                                |     9 | Shunts Digi-Key S9000-ND                  |
-| L1-L6                                                  |     6 | 56nH inductors Coilcraft 0805CS-560XKBC   |
-| TP5-TP10, J9, J11, J13, J15, J18, J19, J20             |    13 | Test points Digi-Key 5000K-ND             |
-| U1                                                     |     1 | MAX3841ETG 24-pin Thin QFN                |
-| None                                                   |     1 | MAX3841 EV kit circuit board, Rev A       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7, C13, C22, C27, C30 | 6 | 33 µ F ± 10% tantalum capacitors (B case) |
+| C2, C8, C12, C14, C26, C29 | 6 | 2.2 µ F ± 10% ceramic capacitors (0805) |
+| C3, C4, C6, C9, C10, C11, C16, C17, C23, C24, C25, C28 | 12 | 0.01 µ F ± 10% ceramic capacitors (0201) |
+| C5, C15, C18-C21 | 6 | 0.1 µ F ± 10% ceramic capacitors (0402) |
+| J1-J8, J10, J12, J14, J16 | 12 | SMA connectors (edge mount, tab contact) |
+| JU1, JU3, JU8, JU9 | 4 | 3-pin headers, 0.1in centers |
+| JU2, JU4-JU7 | 5 | 2-pin headers, 0.1in centers |
+| JU1-JU9 | 9 | Shunts Digi-Key S9000-ND |
+| L1-L6 | 6 | 56nH inductors Coilcraft 0805CS-560XKBC |
+| TP5-TP10, J9, J11, J13, J15, J18, J19, J20 | 13 | Test points Digi-Key 5000K-ND |
+| U1 | 1 | MAX3841ETG 24-pin Thin QFN |
+| None | 1 | MAX3841 EV kit circuit board, Rev A |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 800-344-4539 | 218-681-3380 |
-| Murata     | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 800-344-4539 | 218-681-3380 |
+| Murata | 770-436-1300 | 770-436-3030 |
 
 Note: Please indicate that you are using the MAX3841 when ordering from these suppliers.
 
@@ -45,9 +45,9 @@ Note: Please indicate that you are using the MAX3841 when ordering from these su
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP RANGE         | IC PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX3841EVKIT | -40 ° C to +85 ° C | 24 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3841EVKIT | -40 ° C to +85 ° C | 24 Thin QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Quick Start
 
@@ -94,17 +94,17 @@ Each  of  the  LVCMOS  control  inputs  (ENO1,  ENO2, SEL1, SEL2) can be set hig
 
 Table 1. Output Controls
 
-|   ENO1 |   ENO2 | SEL1   | SEL2   | OUT1     | OUT2     |
-|--------|--------|--------|--------|----------|----------|
-|      0 |      0 | 0      | 0      | IN2      | IN1      |
-|      0 |      0 | 0      | 1      | IN2      | IN2      |
-|      0 |      0 | 1      | 0      | IN1      | IN1      |
-|      0 |      0 | 1      | 1      | IN1      | IN2      |
-|      0 |      1 | 0      | X      | IN2      | Disabled |
-|      0 |      1 | 1      | X      | IN1      | Disabled |
-|      1 |      0 | X      | 0      | Disabled | IN1      |
-|      1 |      0 | X      | 1      | Disabled | IN2      |
-|      1 |      1 | X      | X      | Disabled | Disabled |
+| ENO1 | ENO2 | SEL1 | SEL2 | OUT1 | OUT2 |
+| - | - | - | - | - | - |
+| 0 | 0 | 0 | 0 | IN2 | IN1 |
+| 0 | 0 | 0 | 1 | IN2 | IN2 |
+| 0 | 0 | 1 | 0 | IN1 | IN1 |
+| 0 | 0 | 1 | 1 | IN1 | IN2 |
+| 0 | 1 | 0 | X | IN2 | Disabled |
+| 0 | 1 | 1 | X | IN1 | Disabled |
+| 1 | 0 | X | 0 | Disabled | IN1 |
+| 1 | 0 | X | 1 | Disabled | IN2 |
+| 1 | 1 | X | X | Disabled | Disabled |
 
 1 = Pins 2 and 3 shunted.
 

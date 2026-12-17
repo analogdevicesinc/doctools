@@ -15,19 +15,19 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX6960 EV System
 
-| PART         |   QTY | DESCRIPTION    |
-|--------------|-------|----------------|
-| MAX6960EVKIT |     1 | MAX6960 EV kit |
-| CMODUSB      |     1 | CMODUSB board  |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6960EVKIT | 1 | MAX6960 EV kit |
+| CMODUSB | 1 | CMODUSB board |
 
 ## MAX6960 EV Kit
 
-| DESIGNATION                               |   QTY | DESCRIPTION                                                      |
-|-------------------------------------------|-------|------------------------------------------------------------------|
-| C1-C4, C6-C9, C11-C14, C16, C17, C18, C32 |    16 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
-| C20-C26, C30, C33                         |     9 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K   |
-| C27                                       |     1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J226M  |
-| C28                                       |     1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A225M  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C6-C9, C11-C14, C16, C17, C18, C32 | 16 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C20-C26, C30, C33 | 9 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C27 | 1 | 22µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J226M |
+| C28 | 1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0805) TDK C2012X5R1A225M |
 
 ## Features
 
@@ -43,22 +43,22 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART                | TYPE                  | INTERFACE        |
-|---------------------|-----------------------|------------------|
+| PART | TYPE | INTERFACE |
+| - | - | - |
 | MAX6960EVKIT EV kit | User-supplied MAX6960 | serial interface |
-| MAX6960EVCMODU      | EV system             | CMODUSB board    |
+| MAX6960EVCMODU | EV system | CMODUSB board |
 
 Note: The MAX6960 software is included with the MAX6960 EV kit, but is designed for use with the complete EV system. The EV system (MAX6960EVCMODU) includes both the CMODUSB board and the EV kit. If the Windows software will not be used, the EV kit board can be purchased without the CMODUSB board.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| C29           |     1 | 470pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H471K |
-| C31           |     1 | 120µF, 4V SP capacitor Panasonic EEFUD0G121R                    |
-| D1-D4         |     4 | 2.4in 8 x 8 cathode-row bicolor LED displays Lumex LDM-244288MI |
-| J1            |     1 | 2 x 20 right-angle female connector                             |
-| J2            |     1 | 2 x 20 right-angle male connector                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C29 | 1 | 470pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H471K |
+| C31 | 1 | 120µF, 4V SP capacitor Panasonic EEFUD0G121R |
+| D1-D4 | 4 | 2.4in 8 x 8 cathode-row bicolor LED displays Lumex LDM-244288MI |
+| J1 | 1 | 2 x 20 right-angle female connector |
+| J2 | 1 | 2 x 20 right-angle male connector |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -72,47 +72,47 @@ Maxim Integrated Products
 
 ## MAX6960 EV Kit
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                 | DESCRIPTION                                                     |
-|-------------------------|-------|-----------------------------------------------------------------------------|-----------------------------------------------------------------|
-| JU1-JU5, JU7-JU11, JU13 |    11 | 3-pin headers                                                               | 3-pin headers                                                   |
-| JU6, JU14-JU17          |     5 | 2-pin headers                                                               | 2-pin headers                                                   |
-| JU12                    |     0 | PC board trace power jumper, not installed (open)                           | PC board trace power jumper, not installed (open)               |
-| L1                      |     1 | 1.5µH inductor (I SAT = 4A) Sumida CDRH6D28 4762T064                        | 1.5µH inductor (I SAT = 4A) Sumida CDRH6D28 4762T064            |
-| R1, R2, R3, R6, R7      |     5 | 1k Ω ±5% resistors (0603)                                                   | 1k Ω ±5% resistors (0603)                                       |
-| R4                      |     1 | 10 Ω ±5% resistor (0603)                                                    | 10 Ω ±5% resistor (0603)                                        |
-| R5                      |     1 | 84.5k Ω ±1% resistor (0603)                                                 | 84.5k Ω ±1% resistor (0603)                                     |
-| RP1-RP8                 |     0 | 20k Ω potentiometers, top adjust, not installed                             | 20k Ω potentiometers, top adjust, not installed                 |
-| U1-U4                   |     4 | MAX6960ATH (44-pin TQFN, 7mm x 7mm x 0.8mm)                                 | MAX6960ATH (44-pin TQFN, 7mm x 7mm x 0.8mm)                     |
-| U5-U9, U13              |     6 | Three-state logic buffers (5-pin SOT23) Fairchild Semiconductor NC7SZ126M5X | Top mark 7Z26                                                   |
-| U10                     |     1 | 4MHz silicon oscillator (3-pin SC70) Maxim MAX7375AXR405-T                  | Top mark AOR                                                    |
-| U11                     |     1 | 8-channel multiplexer (16-pin TSSOP) Maxim MAX4617EUE                       | 8-channel multiplexer (16-pin TSSOP) Maxim MAX4617EUE           |
-| U12                     |     1 | 3A step-down switching regulator (16-pin QSOP) Maxim MAX1831EEE             | 3A step-down switching regulator (16-pin QSOP) Maxim MAX1831EEE |
-| -                       |    16 | Shunts                                                                      | Shunts                                                          |
-| -                       |     1 | MAX6960EVKIT blank PC board                                                 | MAX6960EVKIT blank PC board                                     |
-| -                       |     1 | MAX6960EVKIT SW CD-ROM                                                      | MAX6960EVKIT SW CD-ROM                                          |
+| DESIGNATION | QTY | DESCRIPTION | DESCRIPTION |
+| - | - | - | - |
+| JU1-JU5, JU7-JU11, JU13 | 11 | 3-pin headers | 3-pin headers |
+| JU6, JU14-JU17 | 5 | 2-pin headers | 2-pin headers |
+| JU12 | 0 | PC board trace power jumper, not installed (open) | PC board trace power jumper, not installed (open) |
+| L1 | 1 | 1.5µH inductor (I SAT = 4A) Sumida CDRH6D28 4762T064 | 1.5µH inductor (I SAT = 4A) Sumida CDRH6D28 4762T064 |
+| R1, R2, R3, R6, R7 | 5 | 1k Ω ±5% resistors (0603) | 1k Ω ±5% resistors (0603) |
+| R4 | 1 | 10 Ω ±5% resistor (0603) | 10 Ω ±5% resistor (0603) |
+| R5 | 1 | 84.5k Ω ±1% resistor (0603) | 84.5k Ω ±1% resistor (0603) |
+| RP1-RP8 | 0 | 20k Ω potentiometers, top adjust, not installed | 20k Ω potentiometers, top adjust, not installed |
+| U1-U4 | 4 | MAX6960ATH (44-pin TQFN, 7mm x 7mm x 0.8mm) | MAX6960ATH (44-pin TQFN, 7mm x 7mm x 0.8mm) |
+| U5-U9, U13 | 6 | Three-state logic buffers (5-pin SOT23) Fairchild Semiconductor NC7SZ126M5X | Top mark 7Z26 |
+| U10 | 1 | 4MHz silicon oscillator (3-pin SC70) Maxim MAX7375AXR405-T | Top mark AOR |
+| U11 | 1 | 8-channel multiplexer (16-pin TSSOP) Maxim MAX4617EUE | 8-channel multiplexer (16-pin TSSOP) Maxim MAX4617EUE |
+| U12 | 1 | 3A step-down switching regulator (16-pin QSOP) Maxim MAX1831EEE | 3A step-down switching regulator (16-pin QSOP) Maxim MAX1831EEE |
+| - | 16 | Shunts | Shunts |
+| - | 1 | MAX6960EVKIT blank PC board | MAX6960EVKIT blank PC board |
+| - | 1 | MAX6960EVKIT SW CD-ROM | MAX6960EVKIT SW CD-ROM |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Lumex, Inc. | 800-278-5666 | www.lumex.com         |
-| Panasonic   | 714-373-7366 | www.panasonic.com     |
-| Sumida USA  | 847-545-6700 | www.sumida.com        |
-| TDK         | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Lumex, Inc. | 800-278-5666 | www.lumex.com |
+| Panasonic | 714-373-7366 | www.panasonic.com |
+| Sumida USA | 847-545-6700 | www.sumida.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX6960 when contacting these component suppliers.
 
 ## MAX6960 EV Kit Files
 
-| FILE                    | DESCRIPTION                                  |
-|-------------------------|----------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer.  |
-| MAX6960.EXE             | Runs application program.                    |
-| HELPFILE.HTM            | Opens the MAX6960 EV kit Helpfile.           |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer. |
+| MAX6960.EXE | Runs application program. |
+| HELPFILE.HTM | Opens the MAX6960 EV kit Helpfile. |
 | TROUBLESHOOTING USB.PDF | Opens the USB driver installation help file. |
-| FTD2XX.INF              | USB device driver file.                      |
-| UNINST.INI              | Uninstalls the EV kit software.              |
-| *.CM2                   | MAX6960 8-bit write script files.            |
+| FTD2XX.INF | USB device driver file. |
+| UNINST.INI | Uninstalls the EV kit software. |
+| *.CM2 | MAX6960 8-bit write script files. |
 
 ## Quick Start
 
@@ -131,16 +131,16 @@ This quick start includes directions for using only one MAX6960 EV kit board. Se
 - 1) Verify  jumper J1 on the CMODUSB board is connected to pins 2-3. This process sets the logic supply to 3.3V.
 - 2) Verify  the  following  MAX6960 EV kit jumpers are in the default positions:
 
-| JU1: (2-3)   | JU10: (2-3)    |
-|--------------|----------------|
-| JU2: (2-3)   | JU11: (2-3)    |
-| JU3: (1-2)   | JU12: (Open)   |
-| JU4: (2-3)   | JU13: (1-2)    |
-| JU5: (2-3)   | JU14: (1 only) |
-| JU6: (1-2)   | JU15: (1-2)    |
-| JU7: (2-3)   | JU16: (1-2)    |
-| JU8: (2-3)   | JU15: (1 only) |
-| JU9: (1-2)   |                |
+| JU1: (2-3) | JU10: (2-3) |
+| - | - |
+| JU2: (2-3) | JU11: (2-3) |
+| JU3: (1-2) | JU12: (Open) |
+| JU4: (2-3) | JU13: (1-2) |
+| JU5: (2-3) | JU14: (1 only) |
+| JU6: (1-2) | JU15: (1-2) |
+| JU7: (2-3) | JU16: (1-2) |
+| JU8: (2-3) | JU15: (1 only) |
+| JU9: (1-2) |  |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -173,16 +173,16 @@ The 8 and 16-bit addr modes tab ,  shown in Figure 1, allows the user to execute
 
 <!-- image -->
 
-| DESCRIPTION                                                                                                                                                                                                           |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Allows the user to select the active register tab.                                                                                                                                                                    |
-| Shows the CMODUSB debugging tools.                                                                                                                                                                                    |
-| Gives access to the Helpfile and the About box.                                                                                                                                                                       |
-| Automatically sets the global driver devices and the global driver rows registers of the master MAX6960 to the correct values when cascading boards.                                                                  |
+| DESCRIPTION |
+| - |
+| Allows the user to select the active register tab. |
+| Shows the CMODUSB debugging tools. |
+| Gives access to the Helpfile and the About box. |
+| Automatically sets the global driver devices and the global driver rows registers of the master MAX6960 to the correct values when cascading boards. |
 | Resets all the registers to the software reset settings. For example: • 2-bits/pixel bicolor mode → Register 0x0D = 0xC1 • 4 driver devices (N-1) → Register 0x0E = 0x03 • 2 driver rows (N-1) → Register 0x0F = 0x01 |
-| Resets all the registers to the IC power-on reset (POR) settings shown in the MAX6960 data sheet.                                                                                                                     |
-| Displays the CMODUSB connection status. CMOD___ means that it supports both the CMODUSB or CMOD232 boards.                                                                                                            |
-| Exits the program.                                                                                                                                                                                                    |
+| Resets all the registers to the IC power-on reset (POR) settings shown in the MAX6960 data sheet. |
+| Displays the CMODUSB connection status. CMOD___ means that it supports both the CMODUSB or CMOD232 boards. |
+| Exits the program. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -240,10 +240,10 @@ The CMODUSB board uses a MAX1658 linear regulator. Jumper J1 selects between a 5
 
 ## Table 2. CMODUSB Jumper J1 (System Supply Voltage)
 
-| JUMPER   | SHUNT POSITION   | SYSTEM SUPPLY VOLTAGE (DV DD )   |
-|----------|------------------|----------------------------------|
-| J1       | 1-2              | 5V                               |
-| J1       | 2-3*             | 3.3V                             |
+| JUMPER | SHUNT POSITION | SYSTEM SUPPLY VOLTAGE (DV DD ) |
+| - | - | - |
+| J1 | 1-2 | 5V |
+| J1 | 2-3* | 3.3V |
 
 ## MAX6960 EV Kit
 
@@ -253,11 +253,11 @@ Tables 3 through 19 explain the functionality of each jumper when using only one
 
 ## Table 3. Digit 0 Current Setting (RISET0-U1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU1      | 1-2              | All U1 digit 0 segment currents adjustable from 20mA to 40mA. |
-| JU1      | 2-3*             | All U1 digit 0 segment currents set to 40mA.                  |
-| JU1      | Open             | All U1 digit 0 segment currents set to 20mA.                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | All U1 digit 0 segment currents adjustable from 20mA to 40mA. |
+| JU1 | 2-3* | All U1 digit 0 segment currents set to 40mA. |
+| JU1 | Open | All U1 digit 0 segment currents set to 20mA. |
 
 <!-- image -->
 
@@ -265,26 +265,26 @@ Tables 3 through 19 explain the functionality of each jumper when using only one
 
 ## Table 4. Digit 1 Current Setting (RISET1-U1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU2      | 1-2              | All U1 digit 1 segment currents adjustable from 20mA to 40mA. |
-| JU2      | 2-3*             | All U1 digit 1 segment currents set to 40mA.                  |
-| JU2      | Open             | All U1 digit 1 segment currents set to 20mA.                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2 | All U1 digit 1 segment currents adjustable from 20mA to 40mA. |
+| JU2 | 2-3* | All U1 digit 1 segment currents set to 40mA. |
+| JU2 | Open | All U1 digit 1 segment currents set to 20mA. |
 
 ## Table 5. Address Data Input (ADDIN-U1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                             |
-|----------|------------------|-------------------------------------------------------------------------|
-| JU3      | 1-2*             | ADDIN of U1 is connected to +3.3V to indicate the first MAX6960 device. |
-| JU3      | 2-3              | See the Cascading MAX6960 EV Kit Boards section for details.            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2* | ADDIN of U1 is connected to +3.3V to indicate the first MAX6960 device. |
+| JU3 | 2-3 | See the Cascading MAX6960 EV Kit Boards section for details. |
 
 ## Table 6. Digit 0 Current Setting (RISET0-U2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU4      | 1-2              | All U2 digit 0 segment currents adjustable from 20mA to 40mA. |
-| JU4      | 2-3*             | All U2 digit 0 segment currents set to 40mA.                  |
-| JU4      | Open             | All U2 digit 0 segment currents set to 20mA.                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | 1-2 | All U2 digit 0 segment currents adjustable from 20mA to 40mA. |
+| JU4 | 2-3* | All U2 digit 0 segment currents set to 40mA. |
+| JU4 | Open | All U2 digit 0 segment currents set to 20mA. |
 
 SPI is a trademark of Motorola, Inc.
 
@@ -292,55 +292,55 @@ SPI is a trademark of Motorola, Inc.
 
 ## Table 7. Digit 1 Current Setting (RISET1-U2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU5      | 1-2              | All U2 digit 1 segment currents adjustable from 20mA to 40mA. |
-| JU5      | 2-3*             | All U2 digit 1 segment currents set to 40mA.                  |
-| JU5      | Open             | All U2 digit 1 segment currents set to 20mA.                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU5 | 1-2 | All U2 digit 1 segment currents adjustable from 20mA to 40mA. |
+| JU5 | 2-3* | All U2 digit 1 segment currents set to 40mA. |
+| JU5 | Open | All U2 digit 1 segment currents set to 20mA. |
 
 ## Table 8. U2 New Row Selection (NEWROWBUS-U2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                       |
-|----------|------------------|-----------------------------------------------------------------------------------|
-| JU6      | Short*           | ADDOUTU2 is connected to NEWROWBUS to start the second row of 8 x 8 LED displays. |
-| JU6      | Open             | See the Cascading MAX6960 EV Kit Boards section for details.                      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | Short* | ADDOUTU2 is connected to NEWROWBUS to start the second row of 8 x 8 LED displays. |
+| JU6 | Open | See the Cascading MAX6960 EV Kit Boards section for details. |
 
 * Default configuration.
 
 ## Table 9. Digit 0 Current Setting (RISET0-U3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU7      | 1-2              | All U3 digit 0 segment currents adjustable from 20mA to 40mA. |
-| JU7      | 2-3*             | All U3 digit 0 segment currents set to 40mA.                  |
-| JU7      | Open             | All U3 digit 0 segment currents set to 20mA.                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | 1-2 | All U3 digit 0 segment currents adjustable from 20mA to 40mA. |
+| JU7 | 2-3* | All U3 digit 0 segment currents set to 40mA. |
+| JU7 | Open | All U3 digit 0 segment currents set to 20mA. |
 
 8
 
 ## Table 10. Digit 1 Current Setting (RISET1-U3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU8      | 1-2              | All U3 digit 1 segment currents adjustable from 20mA to 40mA. |
-| JU8      | 2-3*             | All U3 digit 1 segment currents set to 40mA.                  |
-| JU8      | Open             | All U3 digit 1 segment currents set to 20mA.                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU8 | 1-2 | All U3 digit 1 segment currents adjustable from 20mA to 40mA. |
+| JU8 | 2-3* | All U3 digit 1 segment currents set to 40mA. |
+| JU8 | Open | All U3 digit 1 segment currents set to 20mA. |
 
 ## Table 11. Address Data Input (ADDIN-U3)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                          |
-|----------|------------------|--------------------------------------------------------------------------------------|
-| JU9      | 1-2*             | ADDIN of U3 is connected to NEWROWBUS to start the second row of 8 x 8 LED displays. |
-| JU9      | 2-3              | See the Cascading MAX6960 EV Kit Boards section for details.                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU9 | 1-2* | ADDIN of U3 is connected to NEWROWBUS to start the second row of 8 x 8 LED displays. |
+| JU9 | 2-3 | See the Cascading MAX6960 EV Kit Boards section for details. |
 
 * Default configuration.
 
 ## Table 12. Digit 0 Current Setting (RISET0-U4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU10     | 1-2              | All U4 digit 0 segment currents adjustable from 20mA to 40mA. |
-| JU10     | 2-3*             | All U4 digit 0 segment currents set to 40mA.                  |
-| JU10     | Open             | All U4 digit 0 segment currents set to 20mA.                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU10 | 1-2 | All U4 digit 0 segment currents adjustable from 20mA to 40mA. |
+| JU10 | 2-3* | All U4 digit 0 segment currents set to 40mA. |
+| JU10 | Open | All U4 digit 0 segment currents set to 20mA. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -348,38 +348,38 @@ SPI is a trademark of Motorola, Inc.
 
 ## Table 13. Digit 1 Current Setting (RISET1-U4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                   |
-|----------|------------------|---------------------------------------------------------------|
-| JU11     | 1-2              | All U4 digit 1 segment currents adjustable from 20mA to 40mA. |
-| JU11     | 2-3*             | All U4 digit 1 segment currents set to 40mA.                  |
-| JU11     | Open             | All U4 digit 1 segment currents set to 20mA.                  |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU11 | 1-2 | All U4 digit 1 segment currents adjustable from 20mA to 40mA. |
+| JU11 | 2-3* | All U4 digit 1 segment currents set to 40mA. |
+| JU11 | Open | All U4 digit 1 segment currents set to 20mA. |
 
 * Default configuration.
 
 ## Table 14. +5V Power-Line Pass Through
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                 |
-|----------|------------------|-----------------------------------------------------------------------------|
-| JU12     | Short            | See the Cascading MAX6960 EV Kit Boards section for details.                |
-| JU12     | Open*            | User applies +5V between the +5V and GND pads for the first MAX6960 EV kit. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU12 | Short | See the Cascading MAX6960 EV Kit Boards section for details. |
+| JU12 | Open* | User applies +5V between the +5V and GND pads for the first MAX6960 EV kit. |
 
 * Default configuration.
 
 Table 15. Oscillator Buffer Output (OSC)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                     |
-|----------|------------------|-----------------------------------------------------------------|
-| JU13     | 1-2*             | The MAX7375 silicon oscillator is routed to U1, U2, U3, and U4. |
-| JU13     | 2-3              | See the Cascading MAX6960 EV Kit Boards section for details.    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU13 | 1-2* | The MAX7375 silicon oscillator is routed to U1, U2, U3, and U4. |
+| JU13 | 2-3 | See the Cascading MAX6960 EV Kit Boards section for details. |
 
 * Default configuration.
 
 ## Table 16. NEWROWBUS Pass Through
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                  |
-|----------|------------------|--------------------------------------------------------------|
-| JU14     | Short            | See the Cascading MAX6960 EV Kit Boards section for details. |
-| JU14     | Open*            | Do not short this jumper when using only one MAX6960 EV kit. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU14 | Short | See the Cascading MAX6960 EV Kit Boards section for details. |
+| JU14 | Open* | Do not short this jumper when using only one MAX6960 EV kit. |
 
 * Default configuration.
 
@@ -389,28 +389,28 @@ Table 15. Oscillator Buffer Output (OSC)
 
 ## Table 17. Put U8 in a Known State
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                  |
-|----------|------------------|--------------------------------------------------------------|
-| JU15     | Short*           | Put U8 in a known state when using only one MAX6960 EV kit.  |
-| JU15     | Open             | See the Cascading MAX6960 EV Kit Boards section for details. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU15 | Short* | Put U8 in a known state when using only one MAX6960 EV kit. |
+| JU15 | Open | See the Cascading MAX6960 EV Kit Boards section for details. |
 
 * Default configuration.
 
 ## Table 18. LED Open Circuit Test (U1COL1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                |
-|----------|------------------|--------------------------------------------------------------------------------------------|
-| JU16     | Short*           | Normal operation.                                                                          |
-| JU16     | Open             | Creates an open circuit on the U1COL1 line of D1 and is used for an LED open circuit test. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU16 | Short* | Normal operation. |
+| JU16 | Open | Creates an open circuit on the U1COL1 line of D1 and is used for an LED open circuit test. |
 
 * Default configuration.
 
 ## Table 19. ADDCLK Pass Through (ADDCLK)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                  |
-|----------|------------------|--------------------------------------------------------------|
-| JU17     | Short            | See the Cascading MAX6960 EV Kit Boards section for details. |
-| JU17     | Open*            | Do not short this jumper when using only one MAX6960 EV kit. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU17 | Short | See the Cascading MAX6960 EV Kit Boards section for details. |
+| JU17 | Open* | Do not short this jumper when using only one MAX6960 EV kit. |
 
 * Default configuration.
 
@@ -422,25 +422,25 @@ The MAX6960 EV kit board was carefully designed to cascade up to five MAX6960 EV
 
 Table 20. Using One MAX6960 EV Kit Board
 
-| MAX6960 EV KIT 1   |
-|--------------------|
-| JU1: (2-3)         |
-| JU2: (2-3)         |
-| JU3: (1-2)         |
-| JU4: (2-3)         |
-| JU5: (2-3)         |
-| JU6: (1-2)         |
-| JU7: (2-3)         |
-| JU8: (2-3)         |
-| JU9: (1-2)         |
-| JU10: (2-3)        |
-| JU11: (2-3)        |
-| JU12: (Open)       |
-| JU13: (1-2)        |
-| JU14: (1 only)     |
-| JU15: (1-2)        |
-| JU16: (1-2)        |
-| JU17: (1 only)     |
+| MAX6960 EV KIT 1 |
+| - |
+| JU1: (2-3) |
+| JU2: (2-3) |
+| JU3: (1-2) |
+| JU4: (2-3) |
+| JU5: (2-3) |
+| JU6: (1-2) |
+| JU7: (2-3) |
+| JU8: (2-3) |
+| JU9: (1-2) |
+| JU10: (2-3) |
+| JU11: (2-3) |
+| JU12: (Open) |
+| JU13: (1-2) |
+| JU14: (1 only) |
+| JU15: (1-2) |
+| JU16: (1-2) |
+| JU17: (1 only) |
 
 The sections below show the jumper settings for cascading two, three, four, and five MAX6960 EV kit boards.
 
@@ -448,25 +448,25 @@ Cascading Two MAX6960 EV Kit Boards Table 21 shows the jumper settings when casc
 
 Table 21. Cascading Two MAX6960 EV Kit Boards
 
-| MAX6960 EV KIT 1   | MAX6960 EV KIT 2   |
-|--------------------|--------------------|
-| JU1: (2-3)         | JU1: (2-3)         |
-| JU2: (2-3)         | JU2: (2-3)         |
-| JU3: (1-2)         | JU3: (2-3)         |
-| JU4: (2-3)         | JU4: (2-3)         |
-| JU5: (2-3)         | JU5: (2-3)         |
-| JU6: (1 only)      | JU6: (1-2)         |
-| JU7: (2-3)         | JU7: (2-3)         |
-| JU8: (2-3)         | JU8: (2-3)         |
-| JU9: (1-2)         | JU9: (2-3)         |
-| JU10: (2-3)        | JU10: (2-3)        |
-| JU11: (2-3)        | JU11: (2-3)        |
-| JU12: (Open)       | JU12: (Short)      |
-| JU13: (1-2)        | JU13: (2-3)        |
-| JU14: (1 only)     | JU14: (1-2)        |
-| JU15: (1-2)        | JU15: (1 only)     |
-| JU16: (1-2)        | JU16: (1-2)        |
-| JU17: (1 only)     | JU17: (1-2)        |
+| MAX6960 EV KIT 1 | MAX6960 EV KIT 2 |
+| - | - |
+| JU1: (2-3) | JU1: (2-3) |
+| JU2: (2-3) | JU2: (2-3) |
+| JU3: (1-2) | JU3: (2-3) |
+| JU4: (2-3) | JU4: (2-3) |
+| JU5: (2-3) | JU5: (2-3) |
+| JU6: (1 only) | JU6: (1-2) |
+| JU7: (2-3) | JU7: (2-3) |
+| JU8: (2-3) | JU8: (2-3) |
+| JU9: (1-2) | JU9: (2-3) |
+| JU10: (2-3) | JU10: (2-3) |
+| JU11: (2-3) | JU11: (2-3) |
+| JU12: (Open) | JU12: (Short) |
+| JU13: (1-2) | JU13: (2-3) |
+| JU14: (1 only) | JU14: (1-2) |
+| JU15: (1-2) | JU15: (1 only) |
+| JU16: (1-2) | JU16: (1-2) |
+| JU17: (1 only) | JU17: (1-2) |
 
 Note: Bolded text indicates changes from the default settings.
 
@@ -482,25 +482,25 @@ Table 22 shows the jumper settings when cascading three MAX6960 EV kits. The 5V 
 
 Table 22. Cascading Three MAX6960 EV Kit Boards
 
-| MAX6960 EV KIT 1   | MAX6960 EV KIT 2   | MAX6960 EV KIT 3   |
-|--------------------|--------------------|--------------------|
-| JU1: (2-3)         | JU1: (2-3)         | JU1: (2-3)         |
-| JU2: (2-3)         | JU2: (2-3)         | JU2: (2-3)         |
-| JU3: (1-2)         | JU3: (2-3)         | JU3: (2-3)         |
-| JU4: (2-3)         | JU4: (2-3)         | JU4: (2-3)         |
-| JU5: (2-3)         | JU5: (2-3)         | JU5: (2-3)         |
-| JU6: (1 only)      | JU6: (1 only)      | JU6: (1-2)         |
-| JU7: (2-3)         | JU7: (2-3)         | JU7: (2-3)         |
-| JU8: (2-3)         | JU8: (2-3)         | JU8: (2-3)         |
-| JU9: (1-2)         | JU9: (2-3)         | JU9: (2-3)         |
-| JU10: (2-3)        | JU10: (2-3)        | JU10: (2-3)        |
-| JU11: (2-3)        | JU11: (2-3)        | JU11: (2-3)        |
-| JU12: (Open)       | JU12: (Short)      | JU12: (Short)      |
-| JU13: (1-2)        | JU13: (2-3)        | JU13: (2-3)        |
-| JU14: (1 only)     | JU14: (1-2)        | JU14: (1-2)        |
-| JU15: (1-2)        | JU15: (1 only)     | JU15: (1 only)     |
-| JU16: (1-2)        | JU16: (1-2)        | JU16: (1-2)        |
-| JU17: (1 only)     | JU17: (1-2)        | JU17: (1-2)        |
+| MAX6960 EV KIT 1 | MAX6960 EV KIT 2 | MAX6960 EV KIT 3 |
+| - | - | - |
+| JU1: (2-3) | JU1: (2-3) | JU1: (2-3) |
+| JU2: (2-3) | JU2: (2-3) | JU2: (2-3) |
+| JU3: (1-2) | JU3: (2-3) | JU3: (2-3) |
+| JU4: (2-3) | JU4: (2-3) | JU4: (2-3) |
+| JU5: (2-3) | JU5: (2-3) | JU5: (2-3) |
+| JU6: (1 only) | JU6: (1 only) | JU6: (1-2) |
+| JU7: (2-3) | JU7: (2-3) | JU7: (2-3) |
+| JU8: (2-3) | JU8: (2-3) | JU8: (2-3) |
+| JU9: (1-2) | JU9: (2-3) | JU9: (2-3) |
+| JU10: (2-3) | JU10: (2-3) | JU10: (2-3) |
+| JU11: (2-3) | JU11: (2-3) | JU11: (2-3) |
+| JU12: (Open) | JU12: (Short) | JU12: (Short) |
+| JU13: (1-2) | JU13: (2-3) | JU13: (2-3) |
+| JU14: (1 only) | JU14: (1-2) | JU14: (1-2) |
+| JU15: (1-2) | JU15: (1 only) | JU15: (1 only) |
+| JU16: (1-2) | JU16: (1-2) | JU16: (1-2) |
+| JU17: (1 only) | JU17: (1-2) | JU17: (1-2) |
 
 Note: Bolded text indicates changes from the default settings.
 
@@ -512,25 +512,25 @@ Table 23 shows the jumper settings when cascading four  MAX6960 EV kits. The 5V 
 
 Table 23. Cascading Four MAX6960 EV Kit Boards
 
-| MAX6960 EV KIT 1   | MAX6960 EV KIT 2   | MAX6960 EV KIT 3   | MAX6960 EV KIT 4   |
-|--------------------|--------------------|--------------------|--------------------|
-| JU1: (2-3)         | JU1: (2-3)         | JU1: (2-3)         | JU1: (2-3)         |
-| JU2: (2-3)         | JU2: (2-3)         | JU2: (2-3)         | JU2: (2-3)         |
-| JU3: (1-2)         | JU3: (2-3)         | JU3: (2-3)         | JU3: (2-3)         |
-| JU4: (2-3)         | JU4: (2-3)         | JU4: (2-3)         | JU4: (2-3)         |
-| JU5: (2-3)         | JU5: (2-3)         | JU5: (2-3)         | JU5: (2-3)         |
-| JU6: (1 only)      | JU6: (1 only)      | JU6: (1 only)      | JU6: (1-2)         |
-| JU7: (2-3)         | JU7: (2-3)         | JU7: (2-3)         | JU7: (2-3)         |
-| JU8: (2-3)         | JU8: (2-3)         | JU8: (2-3)         | JU8: (2-3)         |
-| JU9: (1-2)         | JU9: (2-3)         | JU9: (2-3)         | JU9: (2-3)         |
-| JU10: (2-3)        | JU10: (2-3)        | JU10: (2-3)        | JU10: (2-3)        |
-| JU11: (2-3)        | JU11: (2-3)        | JU11: (2-3)        | JU11: (2-3)        |
-| JU12: (Open)       | JU12: (Short)      | JU12: (Short)      | JU12: (Short)      |
-| JU13: (1-2)        | JU13: (2-3)        | JU13: (2-3)        | JU13: (2-3)        |
-| JU14: (1 only)     | JU14: (1-2)        | JU14: (1-2)        | JU14: (1-2)        |
-| JU15: (1-2)        | JU15: (1 only)     | JU15: (1 only)     | JU15: (1 only)     |
-| JU16: (1-2)        | JU16: (1-2)        | JU16: (1-2)        | JU16: (1-2)        |
-| JU17: (1 only)     | JU17: (1-2)        | JU17: (1-2)        | JU17: (1-2)        |
+| MAX6960 EV KIT 1 | MAX6960 EV KIT 2 | MAX6960 EV KIT 3 | MAX6960 EV KIT 4 |
+| - | - | - | - |
+| JU1: (2-3) | JU1: (2-3) | JU1: (2-3) | JU1: (2-3) |
+| JU2: (2-3) | JU2: (2-3) | JU2: (2-3) | JU2: (2-3) |
+| JU3: (1-2) | JU3: (2-3) | JU3: (2-3) | JU3: (2-3) |
+| JU4: (2-3) | JU4: (2-3) | JU4: (2-3) | JU4: (2-3) |
+| JU5: (2-3) | JU5: (2-3) | JU5: (2-3) | JU5: (2-3) |
+| JU6: (1 only) | JU6: (1 only) | JU6: (1 only) | JU6: (1-2) |
+| JU7: (2-3) | JU7: (2-3) | JU7: (2-3) | JU7: (2-3) |
+| JU8: (2-3) | JU8: (2-3) | JU8: (2-3) | JU8: (2-3) |
+| JU9: (1-2) | JU9: (2-3) | JU9: (2-3) | JU9: (2-3) |
+| JU10: (2-3) | JU10: (2-3) | JU10: (2-3) | JU10: (2-3) |
+| JU11: (2-3) | JU11: (2-3) | JU11: (2-3) | JU11: (2-3) |
+| JU12: (Open) | JU12: (Short) | JU12: (Short) | JU12: (Short) |
+| JU13: (1-2) | JU13: (2-3) | JU13: (2-3) | JU13: (2-3) |
+| JU14: (1 only) | JU14: (1-2) | JU14: (1-2) | JU14: (1-2) |
+| JU15: (1-2) | JU15: (1 only) | JU15: (1 only) | JU15: (1 only) |
+| JU16: (1-2) | JU16: (1-2) | JU16: (1-2) | JU16: (1-2) |
+| JU17: (1 only) | JU17: (1-2) | JU17: (1-2) | JU17: (1-2) |
 
 Note: Bolded text indicates changes from the default settings.
 
@@ -544,25 +544,25 @@ Table 24 shows the jumper settings when cascading five MAX6960 EV kits. The 5V s
 
 ## Table 24. Cascading Five MAX6960 EV Kit Boards
 
-| MAX6960 EV KIT 1   | MAX6960 EV KIT 2   | MAX6960 EV KIT 3   | MAX6960 EV KIT 4   | MAX6960 EV KIT 5   |
-|--------------------|--------------------|--------------------|--------------------|--------------------|
-| JU1: (2-3)         | JU1: (2-3)         | JU1: (2-3)         | JU1: (2-3)         | JU1: (2-3)         |
-| JU2: (2-3)         | JU2: (2-3)         | JU2: (2-3)         | JU2: (2-3)         | JU2: (2-3)         |
-| JU3: (1-2)         | JU3: (2-3)         | JU3: (2-3)         | JU3: (2-3)         | JU3: (2-3)         |
-| JU4: (2-3)         | JU4: (2-3)         | JU4: (2-3)         | JU4: (2-3)         | JU4: (2-3)         |
-| JU5: (2-3)         | JU5: (2-3)         | JU5: (2-3)         | JU5: (2-3)         | JU5: (2-3)         |
-| JU6: (1 only)      | JU6: (1 only)      | JU6: (1 only)      | JU6: (1 only)      | JU6: (1-2)         |
-| JU7: (2-3)         | JU7: (2-3)         | JU7: (2-3)         | JU7: (2-3)         | JU7: (2-3)         |
-| JU8: (2-3)         | JU8: (2-3)         | JU8: (2-3)         | JU8: (2-3)         | JU8: (2-3)         |
-| JU9: (1-2)         | JU9: (2-3)         | JU9: (2-3)         | JU9: (2-3)         | JU9: (2-3)         |
-| JU10: (2-3)        | JU10: (2-3)        | JU10: (2-3)        | JU10: (2-3)        | JU10: (2-3)        |
-| JU11: (2-3)        | JU11: (2-3)        | JU11: (2-3)        | JU11: (2-3)        | JU11: (2-3)        |
-| JU12: (Open)       | JU12: (Short)      | JU12: (Short)      | JU12: (Short)      | JU12: (Short)      |
-| JU13: (1-2)        | JU13: (2-3)        | JU13: (2-3)        | JU13: (2-3)        | JU13: (2-3)        |
-| JU14: (1 only)     | JU14: (1-2)        | JU14: (1-2)        | JU14: (1-2)        | JU14: (1-2)        |
-| JU15: (1-2)        | JU15: (1 only)     | JU15: (1 only)     | JU15: (1 only)     | JU15: (1 only)     |
-| JU16: (1-2)        | JU16: (1-2)        | JU16: (1-2)        | JU16: (1-2)        | JU16: (1-2)        |
-| JU17: (1 only)     | JU17: (1-2)        | JU17: (1-2)        | JU17: (1-2)        | JU17: (1-2)        |
+| MAX6960 EV KIT 1 | MAX6960 EV KIT 2 | MAX6960 EV KIT 3 | MAX6960 EV KIT 4 | MAX6960 EV KIT 5 |
+| - | - | - | - | - |
+| JU1: (2-3) | JU1: (2-3) | JU1: (2-3) | JU1: (2-3) | JU1: (2-3) |
+| JU2: (2-3) | JU2: (2-3) | JU2: (2-3) | JU2: (2-3) | JU2: (2-3) |
+| JU3: (1-2) | JU3: (2-3) | JU3: (2-3) | JU3: (2-3) | JU3: (2-3) |
+| JU4: (2-3) | JU4: (2-3) | JU4: (2-3) | JU4: (2-3) | JU4: (2-3) |
+| JU5: (2-3) | JU5: (2-3) | JU5: (2-3) | JU5: (2-3) | JU5: (2-3) |
+| JU6: (1 only) | JU6: (1 only) | JU6: (1 only) | JU6: (1 only) | JU6: (1-2) |
+| JU7: (2-3) | JU7: (2-3) | JU7: (2-3) | JU7: (2-3) | JU7: (2-3) |
+| JU8: (2-3) | JU8: (2-3) | JU8: (2-3) | JU8: (2-3) | JU8: (2-3) |
+| JU9: (1-2) | JU9: (2-3) | JU9: (2-3) | JU9: (2-3) | JU9: (2-3) |
+| JU10: (2-3) | JU10: (2-3) | JU10: (2-3) | JU10: (2-3) | JU10: (2-3) |
+| JU11: (2-3) | JU11: (2-3) | JU11: (2-3) | JU11: (2-3) | JU11: (2-3) |
+| JU12: (Open) | JU12: (Short) | JU12: (Short) | JU12: (Short) | JU12: (Short) |
+| JU13: (1-2) | JU13: (2-3) | JU13: (2-3) | JU13: (2-3) | JU13: (2-3) |
+| JU14: (1 only) | JU14: (1-2) | JU14: (1-2) | JU14: (1-2) | JU14: (1-2) |
+| JU15: (1-2) | JU15: (1 only) | JU15: (1 only) | JU15: (1 only) | JU15: (1 only) |
+| JU16: (1-2) | JU16: (1-2) | JU16: (1-2) | JU16: (1-2) | JU16: (1-2) |
+| JU17: (1 only) | JU17: (1-2) | JU17: (1-2) | JU17: (1-2) | JU17: (1-2) |
 
 Note: Bolded text indicates changes from the default settings.
 

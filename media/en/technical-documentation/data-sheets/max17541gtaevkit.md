@@ -98,10 +98,10 @@ Calculate R5 as follows:
 
 ## Table 1. Regulator Enable (EN/UVLO) Jumper JU1 Settings
 
-| SHUNT POSITION   | EV/UVLO PIN                                                | MAX17541G 3.3V OUTPUT                                          |
-|------------------|------------------------------------------------------------|----------------------------------------------------------------|
-| Not installed*   | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
-| 2-3              | Connected to GND                                           | Disabled                                                       |
+| SHUNT POSITION | EV/UVLO PIN | MAX17541G 3.3V OUTPUT |
+| - | - | - |
+| Not installed* | Connected to the center node of resistor-divider R1 and R2 | Enabled, UVLO level set through the R1 and R2 resistor-divider |
+| 2-3 | Connected to GND | Disabled |
 
 *Default position.
 
@@ -139,11 +139,11 @@ Figure 4. MAX17541G 3.3V Output 250mA to 500mA Load Transient
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Murata Americas | www.murata.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
 | Panasonic Corp. | www.panasonic.com |
-| Wurth Group     | www.we-online.com |
+| Wurth Group | www.we-online.com |
 
 Note: Indicate that you are using the MAX17541G when contacting these component suppliers.
 
@@ -157,8 +157,8 @@ See the following links for component information, PCB layout, and schematic:
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17541GTAEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -171,9 +171,9 @@ See the following links for component information, PCB layout, and schematic:
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -215,28 +215,28 @@ A REV
 
 BILL OF MATERIALS (Revision 7/15)
 
-|   Reference | Description                                   |   Quantity | Designator       | Part Number                   |
-|-------------|-----------------------------------------------|------------|------------------|-------------------------------|
-|           1 | 1μF ±10%, 50V X7R ceramic capacitor (1206)    |          1 | C1               | Murata GRM31MR71H105K         |
-|           2 | 1μF ±10%, 6.3V X7R ceramic capacitor (0603)   |          1 | C2               | Murata GRM188R70J105K         |
-|           3 | 3300pF ±10%, 50V X7R ceramic capacitor (0402) |          1 | C3               | Murata GRM155R71H332K         |
-|           4 | 10uF ±10%, 6.3V X7R ceramic capacitor (1206)  |          1 | C4               | Murata GRM31CR70J106K         |
-|           5 | 3300pF ±10%, 50V X7R ceramic capacitor (0402) |          1 | C5               | Murata GRM155R71H332K         |
-|           6 | 33uF 50V aluminum electrolytic (D=6.3mm)      |          1 | C7               | Panasonic EEE-FK1H330XP       |
-|           7 | 27pF ±5%, 50V C0G ceramic capacitor (0402)    |          1 | C9               | Murata GRM1555C1H270J         |
-|           8 | 3-pin header (36-pin header 0.1' centers )    |          1 | JU1              | Sullins: PTC36SAAN            |
-|           9 | 33uH Inductor (5mm x 5mmx 4mm)                |          1 | L1               | Wurth Electronics 74404054330 |
-|          10 | 3.32M ohm ±1%, resistor (0402)                |          1 | R1               |                               |
-|          11 | 825k ohm ±1%, resistor (0402)                 |          1 | R2               |                               |
-|          12 | 14.7k ohm ±1%, resistor (0402)                |          1 | R3               |                               |
-|          13 | 48.7k ±1% ohm resistor (0402)                 |          1 | R4               |                               |
-|          14 | 18.2k ±1% ohm resistor (0402)                 |          1 | R5               |                               |
-|          15 | 10k ohm ±1%, resistor (0402)                  |          1 | R6               |                               |
-|          16 | Not installed, resistor (0402)                |          0 | R7               |                               |
-|          17 | Buck Converter (10TDFN 3mmx2mm) MAX17541GATB+ |          1 | U1               | MAX17541GATB+                 |
-|          18 | Shunt                                         |          1 | See Jumper Table | SULLINS STC02SYAN             |
+| Reference | Description | Quantity | Designator | Part Number |
+| - | - | - | - | - |
+| 1 | 1μF ±10%, 50V X7R ceramic capacitor (1206) | 1 | C1 | Murata GRM31MR71H105K |
+| 2 | 1μF ±10%, 6.3V X7R ceramic capacitor (0603) | 1 | C2 | Murata GRM188R70J105K |
+| 3 | 3300pF ±10%, 50V X7R ceramic capacitor (0402) | 1 | C3 | Murata GRM155R71H332K |
+| 4 | 10uF ±10%, 6.3V X7R ceramic capacitor (1206) | 1 | C4 | Murata GRM31CR70J106K |
+| 5 | 3300pF ±10%, 50V X7R ceramic capacitor (0402) | 1 | C5 | Murata GRM155R71H332K |
+| 6 | 33uF 50V aluminum electrolytic (D=6.3mm) | 1 | C7 | Panasonic EEE-FK1H330XP |
+| 7 | 27pF ±5%, 50V C0G ceramic capacitor (0402) | 1 | C9 | Murata GRM1555C1H270J |
+| 8 | 3-pin header (36-pin header 0.1' centers ) | 1 | JU1 | Sullins: PTC36SAAN |
+| 9 | 33uH Inductor (5mm x 5mmx 4mm) | 1 | L1 | Wurth Electronics 74404054330 |
+| 10 | 3.32M ohm ±1%, resistor (0402) | 1 | R1 |  |
+| 11 | 825k ohm ±1%, resistor (0402) | 1 | R2 |  |
+| 12 | 14.7k ohm ±1%, resistor (0402) | 1 | R3 |  |
+| 13 | 48.7k ±1% ohm resistor (0402) | 1 | R4 |  |
+| 14 | 18.2k ±1% ohm resistor (0402) | 1 | R5 |  |
+| 15 | 10k ohm ±1%, resistor (0402) | 1 | R6 |  |
+| 16 | Not installed, resistor (0402) | 0 | R7 |  |
+| 17 | Buck Converter (10TDFN 3mmx2mm) MAX17541GATB+ | 1 | U1 | MAX17541GATB+ |
+| 18 | Shunt | 1 | See Jumper Table | SULLINS STC02SYAN |
 
-| Jumper Table   | Jumper Table   |
-|----------------|----------------|
-| JUMPER         | SHUNT POSITION |
-| JU1            | 1-2            |
+| Jumper Table | Jumper Table |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU1 | 1-2 |

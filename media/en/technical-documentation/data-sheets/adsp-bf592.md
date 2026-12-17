@@ -65,25 +65,25 @@ ADSP-BF592
 
 ## TABLE OF CONTENTS
 
-| Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .   | . 1   |
-|------------------------------------------------------------------------------------|-------|
-| Memory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       | . 1   |
-| Peripherals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .        | . 1   |
-| Table of Contents . . . . . . . . . . . . . . . . . . . . . . . .                  | . 2   |
-| Revision History . . . . . . . . . . . . . . . . . . . . . . . . .                 | . 2   |
-| General Description . . . . . . . . . . . . . . . . . . . .                        | . 3   |
-| Portable Low Power Architecture                                                    | . 3   |
-| System Integration . . . . . . . . . . . . . . . . . . .                           | . 3   |
-| Blackfin Processor Core . . . . . . . . . . . . .                                  | . 3   |
-| Memory Architecture . . . . . . . . . . . . . . .                                  | . 5   |
-| Event Handling . . . . . . . . . . . . . . . . . . . . . . .                       | . 5   |
-| DMAControllers . . . . . . . . . . . . . . . . . . . . .                           | . 6   |
-| Processor Peripherals . . . . . . . . . . . . . . . .                              | . 6   |
-| Dynamic Power Management . . . . .                                                 | . 8   |
-| Voltage Regulation . . . . . . . . . . . . . . . . . . .                           | . 9   |
-| Clock Signals . . . . . . . . . . . . . . . . . . . . . . . . . .                  | . 9   |
-| Booting Modes . . . . . . . . . . . . . . . . . . . . . . . .                      | 11    |
-| Instruction Set Description . . . . . . . .                                        | 12    |
+| Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| - | - |
+| Memory . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| Peripherals . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 1 |
+| Table of Contents . . . . . . . . . . . . . . . . . . . . . . . . | . 2 |
+| Revision History . . . . . . . . . . . . . . . . . . . . . . . . . | . 2 |
+| General Description . . . . . . . . . . . . . . . . . . . . | . 3 |
+| Portable Low Power Architecture | . 3 |
+| System Integration . . . . . . . . . . . . . . . . . . . | . 3 |
+| Blackfin Processor Core . . . . . . . . . . . . . | . 3 |
+| Memory Architecture . . . . . . . . . . . . . . . | . 5 |
+| Event Handling . . . . . . . . . . . . . . . . . . . . . . . | . 5 |
+| DMAControllers . . . . . . . . . . . . . . . . . . . . . | . 6 |
+| Processor Peripherals . . . . . . . . . . . . . . . . | . 6 |
+| Dynamic Power Management . . . . . | . 8 |
+| Voltage Regulation . . . . . . . . . . . . . . . . . . . | . 9 |
+| Clock Signals . . . . . . . . . . . . . . . . . . . . . . . . . . | . 9 |
+| Booting Modes . . . . . . . . . . . . . . . . . . . . . . . . | 11 |
+| Instruction Set Description . . . . . . . . | 12 |
 
 ## REVISION HISTORY
 
@@ -133,23 +133,23 @@ The ADSP-BF592 processor is completely code compatible with other Blackfin proce
 
 ## Table 1. Processor Features
 
-| Feature                                                                                                                                 | ADSP-BF592    |
-|-----------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| Timer/Counters withPWM SPORTs SPIs UART Parallel Peripheral TWI GPIOs Memory (bytes) L1 Instruction SRAM L1 InstructionROM L1 Data SRAM | 3             |
-|                                                                                                                                         | 2             |
-|                                                                                                                                         | 2             |
-|                                                                                                                                         | 1             |
-| Interface                                                                                                                               | 1             |
-|                                                                                                                                         | 1             |
-|                                                                                                                                         | 32            |
-|                                                                                                                                         | 32K           |
-|                                                                                                                                         | 64K           |
-|                                                                                                                                         | 32K           |
-| L1 Scratchpad SRAM                                                                                                                      | 4K            |
-| L3 BootROM                                                                                                                              | 4K            |
-| Maximum Instruction Rate 1                                                                                                              | 400MHz        |
-| Maximum System Clock Speed                                                                                                              | 100MHz        |
-| Package Options                                                                                                                         | 64-Lead LFCSP |
+| Feature | ADSP-BF592 |
+| - | - |
+| Timer/Counters withPWM SPORTs SPIs UART Parallel Peripheral TWI GPIOs Memory (bytes) L1 Instruction SRAM L1 InstructionROM L1 Data SRAM | 3 |
+|  | 2 |
+|  | 2 |
+|  | 1 |
+| Interface | 1 |
+|  | 1 |
+|  | 32 |
+|  | 32K |
+|  | 64K |
+|  | 32K |
+| L1 Scratchpad SRAM | 4K |
+| L3 BootROM | 4K |
+| Maximum Instruction Rate 1 | 400MHz |
+| Maximum System Clock Speed | 100MHz |
+| Package Options | 64-Lead LFCSP |
 
 1 Maximum instruction rate is not available with every possible SCLK selection.
 
@@ -385,13 +385,13 @@ The processor provides five operating modes, each with a different performance/p
 
 ## Table 2. Power Settings
 
-| Mode/State   | PLL               | PLL Bypassed   | Core Clock (CCLK)   | System Clock (SCLK)   | Core Power   |
-|--------------|-------------------|----------------|---------------------|-----------------------|--------------|
-| Full On      | Enabled           | No             | Enabled             | Enabled               | On           |
-| Active       | Enabled/ Disabled | Yes            | Enabled             | Enabled               | On           |
-| Sleep        | Enabled           | -              | Disabled            | Enabled               | On           |
-| Deep Sleep   | Disabled          | -              | Disabled            | Disabled              | On           |
-| Hibernate    | Disabled          | -              | Disabled            | Disabled              | Off          |
+| Mode/State | PLL | PLL Bypassed | Core Clock (CCLK) | System Clock (SCLK) | Core Power |
+| - | - | - | - | - | - |
+| Full On | Enabled | No | Enabled | Enabled | On |
+| Active | Enabled/ Disabled | Yes | Enabled | Enabled | On |
+| Sleep | Enabled | - | Disabled | Enabled | On |
+| Deep Sleep | Disabled | - | Disabled | Disabled | On |
+| Hibernate | Disabled | - | Disabled | Disabled | Off |
 
 ## Full-On Operating Mode-Maximum Performance
 
@@ -429,10 +429,10 @@ As shown in Table 3, the processor supports two different power domains, which m
 
 ## Table 3. Power Domains
 
-| Power Domain                    | V DD Range   |
-|---------------------------------|--------------|
-| All internal logic and memories | V DDINT      |
-| All other I/O                   | V DDEXT      |
+| Power Domain | V DD Range |
+| - | - |
+| All internal logic and memories | V DDINT |
+| All other I/O | V DDEXT |
 
 The dynamic power management feature of the processor allows both the processor's input voltage (VDDINT) and clock frequency (fCCLK) to be dynamically controlled.
 
@@ -498,12 +498,12 @@ All on-chip peripherals are clocked by the system clock (SCLK). The system clock
 
 ## Table 4. Example System Clock Ratios
 
-| SignalName   | Divider Ratio   | Example Frequency Ratios (MHz)   | Example Frequency Ratios (MHz)   |
-|--------------|-----------------|----------------------------------|----------------------------------|
-| SSEL3-0      | VCO/SCLK        | VCO                              | SCLK                             |
-| 0010         | 2:1             | 100                              | 50                               |
-| 0110         | 6:1             | 300                              | 50                               |
-| 1010         | 10:1            | 400                              | 40                               |
+| SignalName | Divider Ratio | Example Frequency Ratios (MHz) | Example Frequency Ratios (MHz) |
+| - | - | - | - |
+| SSEL3-0 | VCO/SCLK | VCO | SCLK |
+| 0010 | 2:1 | 100 | 50 |
+| 0110 | 6:1 | 300 | 50 |
+| 1010 | 10:1 | 400 | 40 |
 
 Note that the divisor ratio must be chosen to limit the system clock frequency to its maximum of fSCLK. The SSEL value can be changed dynamically without any PLL lock latencies by writing the appropriate values to the PLL divisor register (PLL\_DIV).
 
@@ -511,13 +511,13 @@ The core clock (CCLK) frequency can also be dynamically changed by means of the 
 
 ## Table 5. Core Clock Ratios
 
-| SignalName   | Divider Ratio   | Example Frequency Ratios (MHz)   | Example Frequency Ratios (MHz)   |
-|--------------|-----------------|----------------------------------|----------------------------------|
-| CSEL1-0      | VCO/CCLK        | VCO                              | CCLK                             |
-| 00           | 1:1             | 300                              | 300                              |
-| 01           | 2:1             | 300                              | 150                              |
-| 10           | 4:1             | 400                              | 100                              |
-| 11           | 8:1             | 200                              | 25                               |
+| SignalName | Divider Ratio | Example Frequency Ratios (MHz) | Example Frequency Ratios (MHz) |
+| - | - | - | - |
+| CSEL1-0 | VCO/CCLK | VCO | CCLK |
+| 00 | 1:1 | 300 | 300 |
+| 01 | 2:1 | 300 | 150 |
+| 10 | 4:1 | 400 | 100 |
+| 11 | 8:1 | 200 | 25 |
 
 The maximum CCLK frequency both depends on the part's instruction rate (see Ordering Guide) and depends on the applied VDDINT voltage. See Table 8 for details. The maximal system clock rate (SCLK) depends on the chip package and the applied VDDINT and VDDEXT voltages (see Table 10).
 
@@ -527,16 +527,16 @@ The processor has several mechanisms (listed in Table 6) for automatically loadi
 
 Table 6. Booting Modes
 
-|   BMODE2-0 | Description                         |
-|------------|-------------------------------------|
-|        000 | Idle/No boot                        |
-|        001 | Reserved                            |
-|        010 | SPI1 flash using SPI1_SSEL5 on PG11 |
-|        011 | External SPI1 host                  |
-|        100 | SPI0 flash using SPI0_SSEL2 on PF8  |
-|        101 | Boot from PPI port                  |
-|        110 | Boot from UART host device          |
-|        111 | Execute from internalL1ROM          |
+| BMODE2-0 | Description |
+| - | - |
+| 000 | Idle/No boot |
+| 001 | Reserved |
+| 010 | SPI1 flash using SPI1_SSEL5 on PG11 |
+| 011 | External SPI1 host |
+| 100 | SPI0 flash using SPI0_SSEL2 on PF8 |
+| 101 | Boot from PPI port |
+| 110 | Boot from UART host device |
+| 111 | Execute from internalL1ROM |
 
 The boot modes listed in Table 6 provide a number of mechanisms for automatically loading the processor's internal and external memories after a reset. By default, all boot modes use the slowest meaningful configuration settings. Default settings can be altered via the initialization code feature at boot time. The BMODE pins of the reset configuration register, sampled during power-on resets and software-initiated resets, implement the modes shown in Table 6.
 
@@ -650,36 +650,36 @@ During and immediately after reset, all processor signals are three-stated with 
 
 Table 7. Signal Descriptions
 
-| SignalName                               | Type   | Function                                                                                                                      | Driver Type   |
-|------------------------------------------|--------|-------------------------------------------------------------------------------------------------------------------------------|---------------|
-| Port F: GPIO and Multiplexed Peripherals |        |                                                                                                                               |               |
-| PF0-GPIO/ DR1SEC / PPI_D8 / WAKEN1       | I/O    | GPIO/ SPORT1 Receive Data Secondary / PPI Data 8 / WakeEnable 1                                                               | A             |
-| PF1-GPIO/ DR1PRI / PPI_D9                | I/O    | GPIO/ SPORT1 Receive Data Primary / PPI Data 9                                                                                | A             |
-| PF2-GPIO/ RSCLK1 / PPI_D10               | I/O    | GPIO/ SPORT1 Receive Serial Clock / PPI Data 10                                                                               | A             |
-| PF3-GPIO/ RFS1 / PPI_D11                 | I/O    | GPIO/ SPORT1 Receive Frame Sync / PPI Data 11                                                                                 | A             |
-| PF4-GPIO/ DT1SEC / PPI_D12               | I/O    | GPIO/ SPORT1 Transmit Data Secondary / PPI Data 12                                                                            | A             |
-| PF5-GPIO/ DT1PRI / PPI_D13               | I/O    | GPIO/ SPORT1 Transmit Data Primary / PPI Data 13                                                                              | A             |
-| PF6-GPIO/ TSCLK1 / PPI_D14               | I/O    | GPIO/ SPORT1 Transmit Serial Clock / PPI Data 14                                                                              | A             |
-| PF7-GPIO/ TFS1 / PPI_D15                 | I/O    | GPIO/ SPORT1 Transmit Frame Sync / PPI Data 15                                                                                | A             |
-| PF8-GPIO/ TMR2 / SPI0_SSEL2 / WAKEN0     | I/O    | GPIO/ Timer 2/SPI0 Slave Select Enable 2 / WakeEnable 0                                                                       | A             |
-| PF9-GPIO/ TMR0 / PPI_FS1 /SPI0_SSEL3     | I/O    | GPIO/ Timer 0 / PPI Frame Sync 1 / SPI0 Slave Select Enable 3                                                                 | A             |
-| PF10-GPIO/ TMR1 / PPI_FS2                | I/O    | GPIO/ Timer 1 / PPI Frame Sync 2                                                                                              | A             |
-| PF11-GPIO/ UA_TX / SPI0_SSEL4            | I/O    | GPIO/ UARTTransmit / SPI0 Slave Select Enable 4                                                                               | A             |
-| PF12-GPIO/ UA_RX / SPI0_SSEL7 / TACI2-0  | I/O    | GPIO/ UARTReceive / SPI0 Slave Select Enable 7 / Timers 2-0 Alternate Input Capture                                           | A             |
-| PF13-GPIO/ SPI0_MOSI / SPI1_SSEL3        | I/O    | GPIO/ SPI0 Master Out Slave In / SPI1 Slave Select Enable 3                                                                   | A             |
-| PF14-GPIO/ SPI0_MISO / SPI1_SSEL4        | I/O    | GPIO/ SPI0 Master In Slave Out / SPI1 Slave Select Enable 4 (This pin should always be pulled high through a 4.7 kΩ resistor, | A             |
-| PF15-GPIO/ SPI0_SCK / SPI1_SSEL5         | I/O    | GPIO/ SPI0 Clock / SPI1 Slave Select Enable 5                                                                                 | A             |
-| Port G: GPIO and Multiplexed Peripherals |        |                                                                                                                               |               |
-| PG0-GPIO/ DR0SEC / SPI0_SSEL1 / SPI0_SS  | I/O    | GPIO/ SPORT0 Receive Data Secondary / SPI0 Slave Select Enable 1 / SPI0 Slave Select Input                                    | A             |
-| PG1-GPIO/ DR0PRI / SPI1_SSEL1 / WAKEN3   | I/O    | GPIO/ SPORT0 Receive Data Primary / SPI1 Slave Select Enable 1 / WakeEnable 3                                                 | A             |
-| PG2-GPIO/ RSCLK0 / SPI0_SSEL5            | I/O    | GPIO/ SPORT0 Receive Serial Clock / SPI0 Slave Select Enable 5                                                                | A             |
-| PG3-GPIO/ RFS0 / PPI_FS3                 | I/O    | GPIO/ SPORT0 Receive Frame Sync / PPI Frame Sync 3                                                                            | A             |
-| PG4-GPIO(HWAIT)/ DT0SEC / SPI0_SSEL6     | I/O    | GPIO (HWAIT output for Slave Boot Modes)/ SPORT0 Transmit Data Secondary / SPI0 Slave Select Enable 6                         | A             |
-| PG5-GPIO/ DT0PRI / SPI1_SSEL6            | I/O    | GPIO/ SPORT0 Transmit Data Primary / SPI1 Slave Select Enable 6                                                               | A             |
-| PG6-GPIO/ TSCLK0                         | I/O    | GPIO/ SPORT0 Transmit Serial Clock                                                                                            | A             |
-| PG7-GPIO/ TFS0 / SPI1_SSEL7              | I/O    | GPIO/ SPORT0 Transmit Frame Sync / SPI1 Slave Select Enable 7                                                                 | A             |
-| PG8-GPIO/ SPI1_SCK / PPI_D0              | I/O    | GPIO/ SPI1 Clock / PPI Data 0                                                                                                 | A             |
-| PG9-GPIO/ SPI1_MOSI / PPI_D1             | I/O    | GPIO/ SPI1 Master Out Slave In / PPI Data 1                                                                                   | A             |
+| SignalName | Type | Function | Driver Type |
+| - | - | - | - |
+| Port F: GPIO and Multiplexed Peripherals |  |  |  |
+| PF0-GPIO/ DR1SEC / PPI_D8 / WAKEN1 | I/O | GPIO/ SPORT1 Receive Data Secondary / PPI Data 8 / WakeEnable 1 | A |
+| PF1-GPIO/ DR1PRI / PPI_D9 | I/O | GPIO/ SPORT1 Receive Data Primary / PPI Data 9 | A |
+| PF2-GPIO/ RSCLK1 / PPI_D10 | I/O | GPIO/ SPORT1 Receive Serial Clock / PPI Data 10 | A |
+| PF3-GPIO/ RFS1 / PPI_D11 | I/O | GPIO/ SPORT1 Receive Frame Sync / PPI Data 11 | A |
+| PF4-GPIO/ DT1SEC / PPI_D12 | I/O | GPIO/ SPORT1 Transmit Data Secondary / PPI Data 12 | A |
+| PF5-GPIO/ DT1PRI / PPI_D13 | I/O | GPIO/ SPORT1 Transmit Data Primary / PPI Data 13 | A |
+| PF6-GPIO/ TSCLK1 / PPI_D14 | I/O | GPIO/ SPORT1 Transmit Serial Clock / PPI Data 14 | A |
+| PF7-GPIO/ TFS1 / PPI_D15 | I/O | GPIO/ SPORT1 Transmit Frame Sync / PPI Data 15 | A |
+| PF8-GPIO/ TMR2 / SPI0_SSEL2 / WAKEN0 | I/O | GPIO/ Timer 2/SPI0 Slave Select Enable 2 / WakeEnable 0 | A |
+| PF9-GPIO/ TMR0 / PPI_FS1 /SPI0_SSEL3 | I/O | GPIO/ Timer 0 / PPI Frame Sync 1 / SPI0 Slave Select Enable 3 | A |
+| PF10-GPIO/ TMR1 / PPI_FS2 | I/O | GPIO/ Timer 1 / PPI Frame Sync 2 | A |
+| PF11-GPIO/ UA_TX / SPI0_SSEL4 | I/O | GPIO/ UARTTransmit / SPI0 Slave Select Enable 4 | A |
+| PF12-GPIO/ UA_RX / SPI0_SSEL7 / TACI2-0 | I/O | GPIO/ UARTReceive / SPI0 Slave Select Enable 7 / Timers 2-0 Alternate Input Capture | A |
+| PF13-GPIO/ SPI0_MOSI / SPI1_SSEL3 | I/O | GPIO/ SPI0 Master Out Slave In / SPI1 Slave Select Enable 3 | A |
+| PF14-GPIO/ SPI0_MISO / SPI1_SSEL4 | I/O | GPIO/ SPI0 Master In Slave Out / SPI1 Slave Select Enable 4 (This pin should always be pulled high through a 4.7 kΩ resistor, | A |
+| PF15-GPIO/ SPI0_SCK / SPI1_SSEL5 | I/O | GPIO/ SPI0 Clock / SPI1 Slave Select Enable 5 | A |
+| Port G: GPIO and Multiplexed Peripherals |  |  |  |
+| PG0-GPIO/ DR0SEC / SPI0_SSEL1 / SPI0_SS | I/O | GPIO/ SPORT0 Receive Data Secondary / SPI0 Slave Select Enable 1 / SPI0 Slave Select Input | A |
+| PG1-GPIO/ DR0PRI / SPI1_SSEL1 / WAKEN3 | I/O | GPIO/ SPORT0 Receive Data Primary / SPI1 Slave Select Enable 1 / WakeEnable 3 | A |
+| PG2-GPIO/ RSCLK0 / SPI0_SSEL5 | I/O | GPIO/ SPORT0 Receive Serial Clock / SPI0 Slave Select Enable 5 | A |
+| PG3-GPIO/ RFS0 / PPI_FS3 | I/O | GPIO/ SPORT0 Receive Frame Sync / PPI Frame Sync 3 | A |
+| PG4-GPIO(HWAIT)/ DT0SEC / SPI0_SSEL6 | I/O | GPIO (HWAIT output for Slave Boot Modes)/ SPORT0 Transmit Data Secondary / SPI0 Slave Select Enable 6 | A |
+| PG5-GPIO/ DT0PRI / SPI1_SSEL6 | I/O | GPIO/ SPORT0 Transmit Data Primary / SPI1 Slave Select Enable 6 | A |
+| PG6-GPIO/ TSCLK0 | I/O | GPIO/ SPORT0 Transmit Serial Clock | A |
+| PG7-GPIO/ TFS0 / SPI1_SSEL7 | I/O | GPIO/ SPORT0 Transmit Frame Sync / SPI1 Slave Select Enable 7 | A |
+| PG8-GPIO/ SPI1_SCK / PPI_D0 | I/O | GPIO/ SPI1 Clock / PPI Data 0 | A |
+| PG9-GPIO/ SPI1_MOSI / PPI_D1 | I/O | GPIO/ SPI1 Master Out Slave In / PPI Data 1 | A |
 
 create a crystal oscillator circuit. During hibernate, all signals are three-stated with the following exceptions: EXT\_WAKE is driven low and XTAL is driven to a solid logic level.
 
@@ -689,40 +689,40 @@ Adding a parallel termination to EXTCLK may prove useful in further enhancing si
 
 Table 7. Signal Descriptions (Continued)
 
-| SignalName                               | Type Function   | Type Function                                                                                                                                                         | Driver Type   |
-|------------------------------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------------|
-| PG10-GPIO/ SPI1_MISO / PPI_D2            | I/O             | GPIO/ SPI1 Master In Slave Out / PPI Data 2 (This pin should always bepulled high through a 4.7 kΩresistor if booting via the SPI port.)                              | A             |
-| PG11-GPIO/ SPI1_SSEL5 / PPI_D3           | I/O             | GPIO/ SPI1 Slave Select Enable 5 / PPI Data 3                                                                                                                         | A             |
-| PG12-GPIO/ SPI1_SSEL2 / PPI_D4 / WAKEN2  | I/O             | GPIO/ SPI1 Slave Select Enable 2 Output / PPI Data 4 / WakeEnable 2                                                                                                   | A             |
-| PG13-GPIO/ SPI1_SSEL1 / SPI1_SS / PPI_D5 | I/O             | GPIO/ SPI1 Slave Select Enable 1 Output / PPI Data 5 / SPI1 Slave Select Input                                                                                        | A             |
-| PG14-GPIO/ SPI1_SSEL4 / PPI_D6 / TACLK1  | I/O             | GPIO/ SPI1 Slave Select Enable 4 / PPI Data 6 / Timer 1 Auxiliary Clock Input                                                                                         | A             |
-| PG15-GPIO/ SPI1_SSEL6 / PPI_D7 / TACLK2  | I/O             | GPIO/ SPI1 Slave Select Enable 6 / PPI Data 7 / Timer 2 Auxiliary Clock Input                                                                                         | A             |
-| TWI                                      |                 |                                                                                                                                                                       |               |
-| SCL                                      | I/O             | TWI Serial Clock (This signal is an open-drain output and requires a pull-up resistor. Consult version 2.1 of the I 2 C specification for the proper resistor value.) | B             |
-| SDA                                      | I/O             | TWI Serial Data (This signal is an open-drain output and requires a pull-up resistor. Consult version 2.1 of the I 2 C specification for the proper resistor value.)  | B             |
-| JTAG Port                                |                 |                                                                                                                                                                       |               |
-| TCK                                      | I               | JTAG CLK                                                                                                                                                              |               |
-| TDO                                      | O               | JTAG Serial Data Out                                                                                                                                                  | A             |
-| TDI                                      | I               | JTAG Serial Data In                                                                                                                                                   |               |
-| TMS                                      | I               | JTAG Mode Select                                                                                                                                                      |               |
-| TRST                                     | I               | JTAG Reset                                                                                                                                                            |               |
-| EMU                                      | O               | Emulation Output                                                                                                                                                      | A             |
-| Clock                                    |                 |                                                                                                                                                                       |               |
-| CLKIN                                    | I               | CLK/Crystal In                                                                                                                                                        |               |
-| XTAL                                     | O               | Crystal Output                                                                                                                                                        |               |
-| EXTCLK                                   | O               | External Clock Output pin/System Clock Output                                                                                                                         | C             |
-| ModeControls                             |                 |                                                                                                                                                                       |               |
-| RESET                                    | I               | Reset                                                                                                                                                                 |               |
-| NMI                                      | I               | Nonmaskable Interrupt                                                                                                                                                 |               |
-| BMODE2-0                                 | I               | Boot Mode Strap 2-0                                                                                                                                                   |               |
-| PPI_CLK                                  | I               | PPI Clock Input                                                                                                                                                       |               |
-| External Regulator Control               |                 |                                                                                                                                                                       |               |
-| PG                                       | I               | Power Good indication                                                                                                                                                 |               |
-| EXT_WAKE                                 | O               | Wake up Indication                                                                                                                                                    | A             |
-| Power Supplies                           |                 | ALL SUPPLIESMUSTBEPOWERED See Operating Conditions.                                                                                                                   |               |
-| V DDEXT                                  | P               | I/O Power Supply                                                                                                                                                      |               |
-| V DDINT                                  | P               | Internal Power Supply                                                                                                                                                 |               |
-| GND                                      | G               | Ground for All Supplies (Back Side of LFCSP Package.)                                                                                                                 |               |
+| SignalName | Type Function | Type Function | Driver Type |
+| - | - | - | - |
+| PG10-GPIO/ SPI1_MISO / PPI_D2 | I/O | GPIO/ SPI1 Master In Slave Out / PPI Data 2 (This pin should always bepulled high through a 4.7 kΩresistor if booting via the SPI port.) | A |
+| PG11-GPIO/ SPI1_SSEL5 / PPI_D3 | I/O | GPIO/ SPI1 Slave Select Enable 5 / PPI Data 3 | A |
+| PG12-GPIO/ SPI1_SSEL2 / PPI_D4 / WAKEN2 | I/O | GPIO/ SPI1 Slave Select Enable 2 Output / PPI Data 4 / WakeEnable 2 | A |
+| PG13-GPIO/ SPI1_SSEL1 / SPI1_SS / PPI_D5 | I/O | GPIO/ SPI1 Slave Select Enable 1 Output / PPI Data 5 / SPI1 Slave Select Input | A |
+| PG14-GPIO/ SPI1_SSEL4 / PPI_D6 / TACLK1 | I/O | GPIO/ SPI1 Slave Select Enable 4 / PPI Data 6 / Timer 1 Auxiliary Clock Input | A |
+| PG15-GPIO/ SPI1_SSEL6 / PPI_D7 / TACLK2 | I/O | GPIO/ SPI1 Slave Select Enable 6 / PPI Data 7 / Timer 2 Auxiliary Clock Input | A |
+| TWI |  |  |  |
+| SCL | I/O | TWI Serial Clock (This signal is an open-drain output and requires a pull-up resistor. Consult version 2.1 of the I 2 C specification for the proper resistor value.) | B |
+| SDA | I/O | TWI Serial Data (This signal is an open-drain output and requires a pull-up resistor. Consult version 2.1 of the I 2 C specification for the proper resistor value.) | B |
+| JTAG Port |  |  |  |
+| TCK | I | JTAG CLK |  |
+| TDO | O | JTAG Serial Data Out | A |
+| TDI | I | JTAG Serial Data In |  |
+| TMS | I | JTAG Mode Select |  |
+| TRST | I | JTAG Reset |  |
+| EMU | O | Emulation Output | A |
+| Clock |  |  |  |
+| CLKIN | I | CLK/Crystal In |  |
+| XTAL | O | Crystal Output |  |
+| EXTCLK | O | External Clock Output pin/System Clock Output | C |
+| ModeControls |  |  |  |
+| RESET | I | Reset |  |
+| NMI | I | Nonmaskable Interrupt |  |
+| BMODE2-0 | I | Boot Mode Strap 2-0 |  |
+| PPI_CLK | I | PPI Clock Input |  |
+| External Regulator Control |  |  |  |
+| PG | I | Power Good indication |  |
+| EXT_WAKE | O | Wake up Indication | A |
+| Power Supplies |  | ALL SUPPLIESMUSTBEPOWERED See Operating Conditions. |  |
+| V DDEXT | P | I/O Power Supply |  |
+| V DDINT | P | Internal Power Supply |  |
+| GND | G | Ground for All Supplies (Back Side of LFCSP Package.) |  |
 
 ## ADSP-BF592
 
@@ -734,23 +734,23 @@ Specifications are subject to change without notice.
 
 ## OPERATING CONDITIONS
 
-| Parameter   | Parameter                     | Conditions                                | Min           | Nominal     | Max           | Unit   |
-|-------------|-------------------------------|-------------------------------------------|---------------|-------------|---------------|--------|
-| V DDINT     | Internal Supply Voltage       |                                           | 1.1           |             | 1.47          | V      |
-| V DDEXT     | External Supply Voltage       |                                           | 1.7           | 1.8/2.5/3.3 | 3.6           | V      |
-| V IH        | High Level Input Voltage 1, 2 | V DDEXT = 1.9 V                           | 1.1           |             |               | V      |
-| V IHCLKIN   | High Level Input Voltage 1, 2 | V DDEXT = 1.9 V                           | 1.2           |             |               | V      |
-| V IH        | High Level Input Voltage 1, 2 | V DDEXT = 2.75 V                          | 1.7           |             |               | V      |
-| V IH        | High Level Input Voltage 1, 2 | V DDEXT = 3.6 V                           | 2.0           |             |               | V      |
-| V IHCLKIN   | High Level Input Voltage 1, 2 | V DDEXT = 3.6 V                           | 2.2           |             |               | V      |
-| V IHTWI     | High Level Input Voltage 3    | V DDEXT = 1.90 V/2.75 V/3.6 V             | 0.7 × V DDEXT |             | 3.6           | V      |
-| V IL        | Low Level Input Voltage 1, 2  | V DDEXT = 1.7 V                           |               |             | 0.6           | V      |
-| V IL        | Low Level Input Voltage 1, 2  | V DDEXT = 2.25 V                          |               |             | 0.7           | V      |
-| V IL        | Low Level Input Voltage 1, 2  | V DDEXT = 3.0 V                           |               |             | 0.8           | V      |
-| V ILTWI     | Low Level Input Voltage 3     | V DDEXT = Minimum                         |               |             | 0.3 × V DDEXT | V      |
-| T J         | Junction Temperature          | 64-Lead LFCSP@T AMBIENT = 0°C to +70°C    | 0             |             | 80            | °C     |
-| T J         | Junction Temperature          | 64-Lead LFCSP@T AMBIENT = -40°C to +85°C  | -40           |             | +95           | °C     |
-| T J         | Junction Temperature          | 64-Lead LFCSP@T AMBIENT = -40°C to +105°C | -40           |             | +115          | °C     |
+| Parameter | Parameter | Conditions | Min | Nominal | Max | Unit |
+| - | - | - | - | - | - | - |
+| V DDINT | Internal Supply Voltage |  | 1.1 |  | 1.47 | V |
+| V DDEXT | External Supply Voltage |  | 1.7 | 1.8/2.5/3.3 | 3.6 | V |
+| V IH | High Level Input Voltage 1, 2 | V DDEXT = 1.9 V | 1.1 |  |  | V |
+| V IHCLKIN | High Level Input Voltage 1, 2 | V DDEXT = 1.9 V | 1.2 |  |  | V |
+| V IH | High Level Input Voltage 1, 2 | V DDEXT = 2.75 V | 1.7 |  |  | V |
+| V IH | High Level Input Voltage 1, 2 | V DDEXT = 3.6 V | 2.0 |  |  | V |
+| V IHCLKIN | High Level Input Voltage 1, 2 | V DDEXT = 3.6 V | 2.2 |  |  | V |
+| V IHTWI | High Level Input Voltage 3 | V DDEXT = 1.90 V/2.75 V/3.6 V | 0.7 × V DDEXT |  | 3.6 | V |
+| V IL | Low Level Input Voltage 1, 2 | V DDEXT = 1.7 V |  |  | 0.6 | V |
+| V IL | Low Level Input Voltage 1, 2 | V DDEXT = 2.25 V |  |  | 0.7 | V |
+| V IL | Low Level Input Voltage 1, 2 | V DDEXT = 3.0 V |  |  | 0.8 | V |
+| V ILTWI | Low Level Input Voltage 3 | V DDEXT = Minimum |  |  | 0.3 × V DDEXT | V |
+| T J | Junction Temperature | 64-Lead LFCSP@T AMBIENT = 0°C to +70°C | 0 |  | 80 | °C |
+| T J | Junction Temperature | 64-Lead LFCSP@T AMBIENT = -40°C to +85°C | -40 |  | +95 | °C |
+| T J | Junction Temperature | 64-Lead LFCSP@T AMBIENT = -40°C to +105°C | -40 |  | +115 | °C |
 
 ## ADSP-BF592 Clock Related Operating Conditions
 
@@ -758,52 +758,52 @@ Table 8 describes the core clock timing requirements for the ADSP-BF592 processo
 
 ## Table 8. Core Clock (CCLK) Requirements
 
-| Parameter   | Parameter                                           | MinV DDINT   | NomV DDINT   | MaxCCLK Frequency   | Unit   |
-|-------------|-----------------------------------------------------|--------------|--------------|---------------------|--------|
-| f CCLK      | Core Clock Frequency (All Models)                   | 1.33 V       | 1.400 V      | 400                 | MHz    |
-|             | Core Clock Frequency (Industrial/Commercial Models) | 1.16 V       | 1.225 V      | 300                 | MHz    |
-|             | Core Clock Frequency (Industrial/Commercial Models) | 1.10 V       | 1.150 V      | 250 1               | MHz    |
+| Parameter | Parameter | MinV DDINT | NomV DDINT | MaxCCLK Frequency | Unit |
+| - | - | - | - | - | - |
+| f CCLK | Core Clock Frequency (All Models) | 1.33 V | 1.400 V | 400 | MHz |
+|  | Core Clock Frequency (Industrial/Commercial Models) | 1.16 V | 1.225 V | 300 | MHz |
+|  | Core Clock Frequency (Industrial/Commercial Models) | 1.10 V | 1.150 V | 250 1 | MHz |
 
 ## Table 9. Phase-Locked Loop Operating Conditions
 
-| Parameter   | Min                                              | Max              | Unit   |
-|-------------|--------------------------------------------------|------------------|--------|
-| f VCO       | Voltage Controlled Oscillator (VCO) Frequency 72 | Instruction Rate | MHz    |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| f VCO | Voltage Controlled Oscillator (VCO) Frequency 72 | Instruction Rate | MHz |
 
 ## Table 10. Maximum SCLK Conditions
 
-| Parameter 1   |                                          |   V DDEXT 1.8 V/2.5 V/3.3 VNominal | Unit   |
-|---------------|------------------------------------------|------------------------------------|--------|
-| f SCLK        | CLKOUT/SCLK Frequency (V DDINT  1.16 V) |                                100 | MHz    |
-|               | CLKOUT/SCLK Frequency (V DDINT <1.16 V)  |                                 80 | MHz    |
+| Parameter 1 |  | V DDEXT 1.8 V/2.5 V/3.3 VNominal | Unit |
+| - | - | - | - |
+| f SCLK | CLKOUT/SCLK Frequency (V DDINT  1.16 V) | 100 | MHz |
+|  | CLKOUT/SCLK Frequency (V DDINT <1.16 V) | 80 | MHz |
 
 ## ADSP-BF592
 
 ## ELECTRICAL CHARACTERISTICS
 
-| Parameter       |                                    | Test Conditions                                                                      | Min   | Typical   | Max                        | Unit   |
-|-----------------|------------------------------------|--------------------------------------------------------------------------------------|-------|-----------|----------------------------|--------|
-| V OH            | High Level Output Voltage          | V DDEXT = 1.7 V, I OH = -0.5mA                                                       | 1.35  |           |                            | V      |
-| V OH            | High Level Output Voltage          | V DDEXT = 2.25 V, I OH = -0.5mA                                                      | 2.0   |           |                            | V      |
-| V OH            | High Level Output Voltage          | V DDEXT = 3.0 V, I OH = -0.5mA                                                       | 2.4   |           |                            | V      |
-| V OL            | Low Level Output Voltage           | V DDEXT = 1.7 V/2.25 V/3.0 V, I OL = 2.0mA                                           |       |           | 0.4                        | V      |
-| V OLTWI         | Low Level Output Voltage           | V DDEXT = 1.7 V/2.25 V/3.0 V, I OL = 2.0mA                                           |       |           | 0.4                        | V V    |
-| I IH            | High Level Input Current 1         | V DDEXT =3.6 V, V IN = 3.6 V                                                         |       |           | 10                         | µA     |
-| I IL            | Low Level Input Current 1          | V DDEXT =3.6 V, V IN = 0 V                                                           |       |           | 10                         | µA     |
-| I IHP           | High Level Input Current JTAG 2    | V DDEXT = 3.6 V, V IN = 3.6 V                                                        | 10    |           | 50                         | µA     |
-| I OZH           | Three-State Leakage Current 3      | V DDEXT = 3.6 V, V IN = 3.6 V                                                        |       |           | 10                         | µA     |
-| I OZHTWI        | Three-State Leakage Current 4      | V DDEXT =3.0 V, V IN = 3.6 V                                                         |       |           | 10                         | µA     |
-| I OZL           | Three-State Leakage Current 3      | V DDEXT = 3.6 V, V IN = 0 V                                                          |       |           | 10                         | µA     |
-| C IN            | Input Capacitance 5                | f IN = 1 MHz, T AMBIENT = 25°C, V IN = 2.5 V                                         |       | 4         | 8 6                        | pF     |
-| I DDDEEPSLEEP 7 | V DDINT Current in Deep Sleep Mode | V DDINT =1.2V, f CCLK =0MHz,f SCLK = 0 MHz, T J = 25°C, ASF = 0.00                   |       | 0.8       |                            | mA     |
-| I DDSLEEP       | V DDINT Current in Sleep Mode      | V DDINT = 1.2 V, f SCLK = 25 MHz, T J = 25°C                                         |       | 4         |                            | mA     |
-| I DD-IDLE       | V DDINT Current in Idle            | V DDINT = 1.2 V, f CCLK = 50 MHz, T J = 25°C, ASF = 0.35                             |       | 6         |                            | mA     |
-| I DD-TYP        | V DDINT Current                    | V DDINT = 1.3 V, f CCLK = 200 MHz, T J = 25°C, ASF = 1.00                            |       | 40        |                            | mA     |
-| I DD-TYP        | V DDINT Current                    | V DDINT = 1.3 V, f CCLK = 300 MHz, T J = 25°C, ASF = 1.00                            |       | 66        |                            | mA     |
-| I DD-TYP        | V DDINT Current                    | V DDINT = 1.4 V, f CCLK = 400 MHz, T J = 25°C, ASF = 1.00                            |       | 91        |                            | mA     |
-| I DDHIBERNATE 7 | Hibernate State Current            | V DDEXT =3.3 V, T J = 25°C, CLKIN = 0 MHz with voltage regulator off (V DDINT = 0 V) |       | 20        |                            | μA     |
-| I DDDEEPSLEEP 7 | V DDINT Current in Deep Sleep Mode | f CCLK = 0 MHz, f SCLK = 0 MHz                                                       |       |           | Table 12                   | mA     |
-| I DDINT 8       | V DDINT Current                    | f CCLK  0 MHz, f SCLK  0MHz                                                       |       |           | Table 12 + (Table 13 ×ASF) | mA     |
+| Parameter |  | Test Conditions | Min | Typical | Max | Unit |
+| - | - | - | - | - | - | - |
+| V OH | High Level Output Voltage | V DDEXT = 1.7 V, I OH = -0.5mA | 1.35 |  |  | V |
+| V OH | High Level Output Voltage | V DDEXT = 2.25 V, I OH = -0.5mA | 2.0 |  |  | V |
+| V OH | High Level Output Voltage | V DDEXT = 3.0 V, I OH = -0.5mA | 2.4 |  |  | V |
+| V OL | Low Level Output Voltage | V DDEXT = 1.7 V/2.25 V/3.0 V, I OL = 2.0mA |  |  | 0.4 | V |
+| V OLTWI | Low Level Output Voltage | V DDEXT = 1.7 V/2.25 V/3.0 V, I OL = 2.0mA |  |  | 0.4 | V V |
+| I IH | High Level Input Current 1 | V DDEXT =3.6 V, V IN = 3.6 V |  |  | 10 | µA |
+| I IL | Low Level Input Current 1 | V DDEXT =3.6 V, V IN = 0 V |  |  | 10 | µA |
+| I IHP | High Level Input Current JTAG 2 | V DDEXT = 3.6 V, V IN = 3.6 V | 10 |  | 50 | µA |
+| I OZH | Three-State Leakage Current 3 | V DDEXT = 3.6 V, V IN = 3.6 V |  |  | 10 | µA |
+| I OZHTWI | Three-State Leakage Current 4 | V DDEXT =3.0 V, V IN = 3.6 V |  |  | 10 | µA |
+| I OZL | Three-State Leakage Current 3 | V DDEXT = 3.6 V, V IN = 0 V |  |  | 10 | µA |
+| C IN | Input Capacitance 5 | f IN = 1 MHz, T AMBIENT = 25°C, V IN = 2.5 V |  | 4 | 8 6 | pF |
+| I DDDEEPSLEEP 7 | V DDINT Current in Deep Sleep Mode | V DDINT =1.2V, f CCLK =0MHz,f SCLK = 0 MHz, T J = 25°C, ASF = 0.00 |  | 0.8 |  | mA |
+| I DDSLEEP | V DDINT Current in Sleep Mode | V DDINT = 1.2 V, f SCLK = 25 MHz, T J = 25°C |  | 4 |  | mA |
+| I DD-IDLE | V DDINT Current in Idle | V DDINT = 1.2 V, f CCLK = 50 MHz, T J = 25°C, ASF = 0.35 |  | 6 |  | mA |
+| I DD-TYP | V DDINT Current | V DDINT = 1.3 V, f CCLK = 200 MHz, T J = 25°C, ASF = 1.00 |  | 40 |  | mA |
+| I DD-TYP | V DDINT Current | V DDINT = 1.3 V, f CCLK = 300 MHz, T J = 25°C, ASF = 1.00 |  | 66 |  | mA |
+| I DD-TYP | V DDINT Current | V DDINT = 1.4 V, f CCLK = 400 MHz, T J = 25°C, ASF = 1.00 |  | 91 |  | mA |
+| I DDHIBERNATE 7 | Hibernate State Current | V DDEXT =3.3 V, T J = 25°C, CLKIN = 0 MHz with voltage regulator off (V DDINT = 0 V) |  | 20 |  | μA |
+| I DDDEEPSLEEP 7 | V DDINT Current in Deep Sleep Mode | f CCLK = 0 MHz, f SCLK = 0 MHz |  |  | Table 12 | mA |
+| I DDINT 8 | V DDINT Current | f CCLK  0 MHz, f SCLK  0MHz |  |  | Table 12 + (Table 13 ×ASF) | mA |
 
 ## Total Power Dissipation
 
@@ -818,43 +818,43 @@ There are two parts to the dynamic component. The first part is due to transisto
 
 Table 12. Static Current - IDD-DEEPSLEEP (mA)
 
-|            | Voltage (V DDINT ) 1   | Voltage (V DDINT ) 1   | Voltage (V DDINT ) 1   | Voltage (V DDINT ) 1   | Voltage (V DDINT ) 1   | Voltage (V DDINT ) 1   | Voltage (V DDINT ) 1   | Voltage (V DDINT ) 1   |
-|------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|
-| T J (°C) 1 | 1.15V                  | 1.20V                  | 1.25V                  | 1.30V                  | 1.35V                  | 1.40V                  | 1.45V                  | 1.50V                  |
-| 25         | 0.85                   | 0.98                   | 1.13                   | 1.29                   | 1.46                   | 1.62                   | 1.85                   | 2.07                   |
-| 40         | 1.57                   | 1.8                    | 2.01                   | 2.16                   | 2.51                   | 2.74                   | 3.05                   | 3.36                   |
-| 55         | 2.57                   | 2.88                   | 3.2                    | 3.5                    | 3.84                   | 4.22                   | 4.63                   | 5.05                   |
-| 70         | 4.04                   | 4.45                   | 4.86                   | 5.3                    | 5.81                   | 6.31                   | 6.87                   | 7.45                   |
-| 85         | 6.52                   | 7.12                   | 7.73                   | 8.36                   | 9.09                   | 9.86                   | 10.67                  | 11.54                  |
-| 100        | 9.67                   | 10.51                  | 11.37                  | 12.24                  | 13.21                  | 14.26                  | 15.37                  | 16.55                  |
-| 115        | 14.18                  | 15.29                  | 16.45                  | 17.71                  | 19.05                  | 20.45                  | 21.96                  | 23.56                  |
+|  | Voltage (V DDINT ) 1 | Voltage (V DDINT ) 1 | Voltage (V DDINT ) 1 | Voltage (V DDINT ) 1 | Voltage (V DDINT ) 1 | Voltage (V DDINT ) 1 | Voltage (V DDINT ) 1 | Voltage (V DDINT ) 1 |
+| - | - | - | - | - | - | - | - | - |
+| T J (°C) 1 | 1.15V | 1.20V | 1.25V | 1.30V | 1.35V | 1.40V | 1.45V | 1.50V |
+| 25 | 0.85 | 0.98 | 1.13 | 1.29 | 1.46 | 1.62 | 1.85 | 2.07 |
+| 40 | 1.57 | 1.8 | 2.01 | 2.16 | 2.51 | 2.74 | 3.05 | 3.36 |
+| 55 | 2.57 | 2.88 | 3.2 | 3.5 | 3.84 | 4.22 | 4.63 | 5.05 |
+| 70 | 4.04 | 4.45 | 4.86 | 5.3 | 5.81 | 6.31 | 6.87 | 7.45 |
+| 85 | 6.52 | 7.12 | 7.73 | 8.36 | 9.09 | 9.86 | 10.67 | 11.54 |
+| 100 | 9.67 | 10.51 | 11.37 | 12.24 | 13.21 | 14.26 | 15.37 | 16.55 |
+| 115 | 14.18 | 15.29 | 16.45 | 17.71 | 19.05 | 20.45 | 21.96 | 23.56 |
 
 1 Valid temperature and voltage ranges are model-specific. See Operating Conditions.
 
 Table 13. Dynamic Current in CCLK Domain (mA, with ASF = 1.0) 1
 
-| f CCLK (MHz) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   | Voltage (V DDINT ) 2   |
-|------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|------------------------|
-| f CCLK (MHz) 2   | 1.15V                  | 1.20V                  | 1.25V                  | 1.30V                  | 1.35V                  | 1.40V                  | 1.45V                  | 1.50V                  |
-| 400              | N/A                    | N/A                    | N/A                    | N/A                    | 85.31                  | 88.96                  | 92.81                  | 96.63                  |
-| 350              | N/A                    | N/A                    | N/A                    | 72.08                  | 75.41                  | 78.70                  | 82.07                  | 85.46                  |
-| 300              | N/A                    | 57.52                  | 60.38                  | 63.22                  | 66.14                  | 69.02                  | 71.93                  | 75.05                  |
-| 250              | 46.10                  | 48.43                  | 50.76                  | 53.19                  | 55.68                  | 58.17                  | 60.69                  | 63.23                  |
-| 200              | 37.86                  | 39.80                  | 41.76                  | 43.79                  | 45.81                  | 47.85                  | 49.97                  | 52.09                  |
-| 100              | 21.45                  | 22.56                  | 23.78                  | 24.98                  | 25.97                  | 26.64                  | 27.92                  | 29.98                  |
+| f CCLK (MHz) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 | Voltage (V DDINT ) 2 |
+| - | - | - | - | - | - | - | - | - |
+| f CCLK (MHz) 2 | 1.15V | 1.20V | 1.25V | 1.30V | 1.35V | 1.40V | 1.45V | 1.50V |
+| 400 | N/A | N/A | N/A | N/A | 85.31 | 88.96 | 92.81 | 96.63 |
+| 350 | N/A | N/A | N/A | 72.08 | 75.41 | 78.70 | 82.07 | 85.46 |
+| 300 | N/A | 57.52 | 60.38 | 63.22 | 66.14 | 69.02 | 71.93 | 75.05 |
+| 250 | 46.10 | 48.43 | 50.76 | 53.19 | 55.68 | 58.17 | 60.69 | 63.23 |
+| 200 | 37.86 | 39.80 | 41.76 | 43.79 | 45.81 | 47.85 | 49.97 | 52.09 |
+| 100 | 21.45 | 22.56 | 23.78 | 24.98 | 25.97 | 26.64 | 27.92 | 29.98 |
 
 The ASF is combined with the CCLK frequency and VDDINT dependent data in Table 13 to calculate this part. The second part is due to transistor switching in the system clock (SCLK) domain, which is included in the IDDINT specification equation.
 
 Table 11. Activity Scaling Factors (ASF) 1
 
-| I DDINT Power Vector   |   Activity Scaling Factor (ASF) |
-|------------------------|---------------------------------|
-| I DD-PEAK              |                            1.29 |
-| I DD-HIGH              |                            1.26 |
-| I DD-TYP               |                            1    |
-| I DD-APP               |                            0.83 |
-| I DD-NOP               |                            0.66 |
-| I DD-IDLE              |                            0.33 |
+| I DDINT Power Vector | Activity Scaling Factor (ASF) |
+| - | - |
+| I DD-PEAK | 1.29 |
+| I DD-HIGH | 1.26 |
+| I DD-TYP | 1 |
+| I DD-APP | 0.83 |
+| I DD-NOP | 0.66 |
+| I DD-IDLE | 0.33 |
 
 1 See Estimating Power for ASDP-BF534/BF536/BF537 Blackfin Processors (EE-297) . The power vector information also applies to the ADSP-BF592 processor.
 
@@ -866,26 +866,26 @@ Stresses greater than those listed in Table 14 may cause permanent damage to the
 
 Table 14. Absolute Maximum Ratings
 
-| Parameter                                | Rating                   |
-|------------------------------------------|--------------------------|
-| Internal Supply Voltage (V DDINT )       | -0.3 V to +1.50 V        |
-| External (I/O) Supply Voltage (V DDEXT ) | -0.3 V to +3.8 V         |
-| Input Voltage 1, 2                       | -0.5 V to +3.6 V         |
-| Output Voltage Swing                     | -0.5 V to V DDEXT +0.5 V |
-| I OH /I OL Current per Pin Group         | 55 mA(Max)               |
-| I OH /I OL Current per Individual Pin    | 25 mA(Max)               |
-| Storage Temperature Range                | -65°C to +150°C          |
-| Junction Temperature While Biased        | +110°C                   |
+| Parameter | Rating |
+| - | - |
+| Internal Supply Voltage (V DDINT ) | -0.3 V to +1.50 V |
+| External (I/O) Supply Voltage (V DDEXT ) | -0.3 V to +3.8 V |
+| Input Voltage 1, 2 | -0.5 V to +3.6 V |
+| Output Voltage Swing | -0.5 V to V DDEXT +0.5 V |
+| I OH /I OL Current per Pin Group | 55 mA(Max) |
+| I OH /I OL Current per Individual Pin | 25 mA(Max) |
+| Storage Temperature Range | -65°C to +150°C |
+| Junction Temperature While Biased | +110°C |
 
 Table 15. Maximum Duty Cycle for Input Transient Voltage 1
 
-|   V IN Min (V) 2 |   V IN Max(V) 2 | MaximumDutyCycle 3   |
-|------------------|-----------------|----------------------|
-|             -0.5 |             3.8 | 100%                 |
-|             -0.7 |             4   | 40%                  |
-|             -0.8 |             4.1 | 25%                  |
-|             -0.9 |             4.2 | 15%                  |
-|             -1   |             4.3 | 10%                  |
+| V IN Min (V) 2 | V IN Max(V) 2 | MaximumDutyCycle 3 |
+| - | - | - |
+| -0.5 | 3.8 | 100% |
+| -0.7 | 4 | 40% |
+| -0.8 | 4.1 | 25% |
+| -0.9 | 4.2 | 15% |
+| -1 | 4.3 | 10% |
 
 Table 14 specifies the maximum total source/sink (IOH/IOL) current for a group of pins and for individual pins. Permanent damage can occur if this value is exceeded. To understand this specification, if pins PF0 and PF1 from Group 1 in Table 16 were sourcing or sinking 10 mA each, the total current for those pins would be 20 mA. This would allow up to 35 mA total that could be sourced or sunk by the remaining pins in the group without damaging the device. It should also be noted that the maximum source or sink current for an individual pin cannot exceed 25 mA. The list of all groups and their pins are shown in
 
@@ -893,20 +893,20 @@ Table 16. Note that the VOH and VOL specifications have separate per-pin maximum
 
 Table 16. Total Current Pin Groups-VDDEXT Groups
 
-|   Group | Pins in Group                             |
-|---------|-------------------------------------------|
-|       1 | PF0, PF1, PF2, PF3                        |
-|       2 | PF4, PF5, PF6, PF7                        |
-|       3 | PF8, PF9, PF10, PF11                      |
-|       4 | PF12, PF13, PF14, PF15                    |
-|       5 | PG3, PG2, PG1, PG0                        |
-|       6 | PG7, PG6, PG5, PG4                        |
-|       7 | PG11, PG10, PG9, PG8                      |
-|       8 | PG15, PG14, PG13, PG12                    |
-|       9 | TDI, TDO, EMU, TCK, TRST, TMS             |
-|      10 | BMODE2, BMODE1, BMODE0                    |
-|      11 | EXT_WAKE, PG, RESET, NMI, PPI_CLK, EXTCLK |
-|      12 | SDA, SCL, CLKIN, XTAL                     |
+| Group | Pins in Group |
+| - | - |
+| 1 | PF0, PF1, PF2, PF3 |
+| 2 | PF4, PF5, PF6, PF7 |
+| 3 | PF8, PF9, PF10, PF11 |
+| 4 | PF12, PF13, PF14, PF15 |
+| 5 | PG3, PG2, PG1, PG0 |
+| 6 | PG7, PG6, PG5, PG4 |
+| 7 | PG11, PG10, PG9, PG8 |
+| 8 | PG15, PG14, PG13, PG12 |
+| 9 | TDI, TDO, EMU, TCK, TRST, TMS |
+| 10 | BMODE2, BMODE1, BMODE0 |
+| 11 | EXT_WAKE, PG, RESET, NMI, PPI_CLK, EXTCLK |
+| 12 | SDA, SCL, CLKIN, XTAL |
 
 ## ESD SENSITIVITY
 
@@ -926,15 +926,15 @@ Table 17 and Figure 6 describe clock and reset operations. Per the CCLK and SCLK
 
 Table 17. Clock and Reset Timing
 
-| Parameter                |                                  | V DDEXT 1.8 Min Max   | VNominal   | V DDEXT 2.5 V/3.3 Min Max   | VNominal   | Unit   |
-|--------------------------|----------------------------------|-----------------------|------------|-----------------------------|------------|--------|
-| Timing Requirement s     | Timing Requirement s             |                       |            |                             |            |        |
-| f CKIN                   | CLKIN Period 1, 2, 3, 4          | 12                    | 50         | 12                          | 50         | MHz    |
-| t CKINL                  | CLKIN Low Pulse 1                | 10                    |            | 10                          |            | ns     |
-| t CKINH                  | CLKIN High Pulse 1               | 10                    |            | 10                          |            | ns     |
-| t WRST                   | RESET Asserted Pulse Width Low 5 | 11 × t CKIN           |            | 11 × t CKIN                 |            | ns     |
-| Switching Characteristic | Switching Characteristic         |                       |            |                             |            |        |
-| t BUFDLAY                | CLKIN to CLKBUF 6 Delay          | 11                    |            |                             | 10         | ns     |
+| Parameter |  | V DDEXT 1.8 Min Max | VNominal | V DDEXT 2.5 V/3.3 Min Max | VNominal | Unit |
+| - | - | - | - | - | - | - |
+| Timing Requirement s | Timing Requirement s |  |  |  |  |  |
+| f CKIN | CLKIN Period 1, 2, 3, 4 | 12 | 50 | 12 | 50 | MHz |
+| t CKINL | CLKIN Low Pulse 1 | 10 |  | 10 |  | ns |
+| t CKINH | CLKIN High Pulse 1 | 10 |  | 10 |  | ns |
+| t WRST | RESET Asserted Pulse Width Low 5 | 11 × t CKIN |  | 11 × t CKIN |  | ns |
+| Switching Characteristic | Switching Characteristic |  |  |  |  |  |
+| t BUFDLAY | CLKIN to CLKBUF 6 Delay | 11 |  |  | 10 | ns |
 
 Figure 6. Clock and Reset Timing
 
@@ -944,10 +944,10 @@ Figure 6. Clock and Reset Timing
 
 ## Table 18. Power-Up Reset Timing
 
-| Parameter          | Parameter                                                                                         | Min           | Max   | Unit   |
-|--------------------|---------------------------------------------------------------------------------------------------|---------------|-------|--------|
-| Timing Requirement | Timing Requirement                                                                                |               |       |        |
-| t RST_IN_PWR       | RESET Deasserted after the V DDINT , V DDEXT , and CLKIN Pins are Stable and within Specification | 3500 × t CKIN |       | μs     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirement | Timing Requirement |  |  |  |
+| t RST_IN_PWR | RESET Deasserted after the V DDINT , V DDEXT , and CLKIN Pins are Stable and within Specification | 3500 × t CKIN |  | μs |
 
 Figure 7. Power-Up Reset Timing
 
@@ -959,22 +959,22 @@ Table 19 and Figure 8 through Figure 12 describe parallel peripheral interface o
 
 ## Table 19. Parallel Peripheral Interface Timing
 
-| Parameter                                                   |                                                                                          | V DDEXT = 1.8V Min Max   | V DDEXT = 2.5 V/3.3V Min Max   | Unit   |
-|-------------------------------------------------------------|------------------------------------------------------------------------------------------|--------------------------|--------------------------------|--------|
-| Timing Requirements                                         | Timing Requirements                                                                      |                          |                                |        |
-| t PCLKW                                                     | PPI_CLK Width 1                                                                          | t SCLK -1.5              | t SCLK -1.5                    | ns     |
-| t PCLK                                                      | PPI_CLK Period 1                                                                         | 2 × t SCLK -1.5          | 2 × t SCLK -1.5                | ns     |
-| Timing Requirements-GP Input and Frame Capture Modes        | Timing Requirements-GP Input and Frame Capture Modes                                     |                          |                                |        |
-| t PSUD                                                      | External Frame Sync Startup Delay 2                                                      | 4 × t PCLK               | 4 × t PCLK                     | ns     |
-| t SFSPE                                                     | External Frame Sync Setup Before PPI_CLK (Nonsampling Edge for Rx, Sampling Edge for Tx) | 6.7                      | 6.7                            | ns     |
-| t HFSPE                                                     | External Frame Sync Hold After PPI_CLK                                                   | 1.8                      | 1.6                            | ns     |
-| t SDRPE                                                     | Receive Data Setup Before PPI_CLK                                                        | 4.1                      | 3.5                            | ns     |
-| t HDRPE                                                     | Receive Data Hold After PPI_CLK                                                          | 2                        | 1.6                            | ns     |
-| Switching Characteristics-GP Output and Frame Capture Modes | Switching Characteristics-GP Output and Frame Capture Modes                              |                          |                                |        |
-| t DFSPE                                                     | Internal Frame Sync Delay After PPI_CLK                                                  | 9.0                      | 8.0                            | ns     |
-| t HOFSPE                                                    | Internal Frame Sync Hold After PPI_CLK                                                   | 1.7                      | 1.7                            | ns     |
-| t DDTPE                                                     | Transmit Data Delay After PPI_CLK                                                        | 8.7                      | 8.0                            | ns     |
-| t HDTPE                                                     | Transmit Data Hold After PPI_CLK                                                         | 2.3                      | 1.9                            | ns     |
+| Parameter |  | V DDEXT = 1.8V Min Max | V DDEXT = 2.5 V/3.3V Min Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t PCLKW | PPI_CLK Width 1 | t SCLK -1.5 | t SCLK -1.5 | ns |
+| t PCLK | PPI_CLK Period 1 | 2 × t SCLK -1.5 | 2 × t SCLK -1.5 | ns |
+| Timing Requirements-GP Input and Frame Capture Modes | Timing Requirements-GP Input and Frame Capture Modes |  |  |  |
+| t PSUD | External Frame Sync Startup Delay 2 | 4 × t PCLK | 4 × t PCLK | ns |
+| t SFSPE | External Frame Sync Setup Before PPI_CLK (Nonsampling Edge for Rx, Sampling Edge for Tx) | 6.7 | 6.7 | ns |
+| t HFSPE | External Frame Sync Hold After PPI_CLK | 1.8 | 1.6 | ns |
+| t SDRPE | Receive Data Setup Before PPI_CLK | 4.1 | 3.5 | ns |
+| t HDRPE | Receive Data Hold After PPI_CLK | 2 | 1.6 | ns |
+| Switching Characteristics-GP Output and Frame Capture Modes | Switching Characteristics-GP Output and Frame Capture Modes |  |  |  |
+| t DFSPE | Internal Frame Sync Delay After PPI_CLK | 9.0 | 8.0 | ns |
+| t HOFSPE | Internal Frame Sync Hold After PPI_CLK | 1.7 | 1.7 | ns |
+| t DDTPE | Transmit Data Delay After PPI_CLK | 8.7 | 8.0 | ns |
+| t HDTPE | Transmit Data Hold After PPI_CLK | 2.3 | 1.9 | ns |
 
 Figure 8. PPI with External Frame Sync Timing
 
@@ -1004,22 +1004,22 @@ Table 20 through Table 24 and Figure 13 through Figure 17 describe serial port o
 
 ## Table 20. Serial Ports-External Clock
 
-| Parameter                 |                                                                        | Min          | V DDEXT 1.8V Nominal Max   | V DDEXT 2.5 V/3.3V Nominal Min Max   |    | Unit   |
-|---------------------------|------------------------------------------------------------------------|--------------|----------------------------|--------------------------------------|----|--------|
-| Timing Requirements       | Timing Requirements                                                    |              |                            |                                      |    |        |
-| t SFSE                    | TFSx/RFSx Setup Before TSCLKx/RSCLKx 1                                 | 3            |                            | 3                                    |    | ns     |
-| t HFSE                    | TFSx/RFSx Hold After TSCLKx/RSCLKx 1                                   | 3            |                            | 3                                    |    | ns     |
-| t SDRE                    | Receive Data Setup Before RSCLKx 1                                     | 3            |                            | 3                                    |    | ns     |
-| t HDRE                    | Receive Data Hold After RSCLKx 1                                       | 3.5          |                            | 3                                    |    | ns     |
-| t SCLKEW                  | TSCLKx/RSCLKx Width                                                    | 4.5          |                            | 4.5                                  |    | ns     |
-| t SCLKE                   | TSCLKx/RSCLKx Period                                                   | 2 × t SCLK   |                            | 2 × t SCLK                           |    | ns     |
-| t SUDTE                   | Start-Up Delay From SPORT Enable To First External TFSx 2              | 4 × t TSCLKE |                            | 4 × t TSCLKE                         |    | ns     |
-| t SUDRE                   | Start-Up Delay From SPORT Enable To First External RFSx 2              | 4 × t RSCLKE |                            | 4 × t RSCLKE                         |    | ns     |
-| Switching Characteristics | Switching Characteristics                                              |              |                            |                                      |    |        |
-| t DFSE                    | TFSx/RFSx Delay After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 3 | 10           |                            |                                      | 10 | ns     |
-| t HOFSE                   | TFSx/RFSx Hold After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 1  | 0            |                            | 0                                    |    | ns     |
-| t DDTE                    | Transmit Data Delay After TSCLKx 1                                     |              | 11                         |                                      | 10 | ns     |
-| t HDTE                    | Transmit Data Hold After TSCLKx 1                                      | 0            |                            | 0                                    |    | ns     |
+| Parameter |  | Min | V DDEXT 1.8V Nominal Max | V DDEXT 2.5 V/3.3V Nominal Min Max |  | Unit |
+| - | - | - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |  |  |
+| t SFSE | TFSx/RFSx Setup Before TSCLKx/RSCLKx 1 | 3 |  | 3 |  | ns |
+| t HFSE | TFSx/RFSx Hold After TSCLKx/RSCLKx 1 | 3 |  | 3 |  | ns |
+| t SDRE | Receive Data Setup Before RSCLKx 1 | 3 |  | 3 |  | ns |
+| t HDRE | Receive Data Hold After RSCLKx 1 | 3.5 |  | 3 |  | ns |
+| t SCLKEW | TSCLKx/RSCLKx Width | 4.5 |  | 4.5 |  | ns |
+| t SCLKE | TSCLKx/RSCLKx Period | 2 × t SCLK |  | 2 × t SCLK |  | ns |
+| t SUDTE | Start-Up Delay From SPORT Enable To First External TFSx 2 | 4 × t TSCLKE |  | 4 × t TSCLKE |  | ns |
+| t SUDRE | Start-Up Delay From SPORT Enable To First External RFSx 2 | 4 × t RSCLKE |  | 4 × t RSCLKE |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |  |
+| t DFSE | TFSx/RFSx Delay After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 3 | 10 |  |  | 10 | ns |
+| t HOFSE | TFSx/RFSx Hold After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 1 | 0 |  | 0 |  | ns |
+| t DDTE | Transmit Data Delay After TSCLKx 1 |  | 11 |  | 10 | ns |
+| t HDTE | Transmit Data Hold After TSCLKx 1 | 0 |  | 0 |  | ns |
 
 1 Referenced to sample edge.
 
@@ -1029,20 +1029,20 @@ Table 20 through Table 24 and Figure 13 through Figure 17 describe serial port o
 
 ## Table 21. Serial Ports-Internal Clock
 
-|                           |                                                                        | V DDEXT 1.8V Nominal   |     | V DDEXT 2.5 V/3.3V Nominal   |     |      |
-|---------------------------|------------------------------------------------------------------------|------------------------|-----|------------------------------|-----|------|
-| Parameter                 |                                                                        | Min                    | Max | Min                          | Max | Unit |
-| Timing Requirements       | Timing Requirements                                                    |                        |     |                              |     |      |
-| t SFSI                    | TFSx/RFSx Setup Before TSCLKx/RSCLKx 1                                 | 11.5                   |     | 9.6                          | ns  |      |
-| t HFSI                    | TFSx/RFSx Hold After TSCLKx/RSCLKx 1                                   | -1.5                   |     | -1.5                         | ns  |      |
-| t SDRI                    | Receive Data Setup Before RSCLKx 1                                     | 11.5                   |     | 11.3                         | ns  |      |
-| t HDRI                    | Receive Data Hold After RSCLKx 1                                       | -1.5                   |     | -1.5                         | ns  |      |
-| Switching Characteristics | Switching Characteristics                                              |                        |     |                              |     |      |
-| t SCLKIW                  | TSCLKx/RSCLKx Width                                                    | 7                      |     | 8                            |     | ns   |
-| t DFSI                    | TFSx/RFSx Delay After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 2 |                        | 4   |                              | 3   | ns   |
-| t HOFSI                   | TFSx/RFSx Hold After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 2  | -2                     |     | -2                           |     | ns   |
-| t DDTI                    | Transmit Data Delay After TSCLKx 2                                     |                        | 4   |                              | 3   | ns   |
-| t HDTI                    | Transmit Data Hold After TSCLKx 2                                      | -1.8                   |     | -1.5                         | ns  |      |
+|  |  | V DDEXT 1.8V Nominal |  | V DDEXT 2.5 V/3.3V Nominal |  |  |
+| - | - | - | - | - | - | - |
+| Parameter |  | Min | Max | Min | Max | Unit |
+| Timing Requirements | Timing Requirements |  |  |  |  |  |
+| t SFSI | TFSx/RFSx Setup Before TSCLKx/RSCLKx 1 | 11.5 |  | 9.6 | ns |  |
+| t HFSI | TFSx/RFSx Hold After TSCLKx/RSCLKx 1 | -1.5 |  | -1.5 | ns |  |
+| t SDRI | Receive Data Setup Before RSCLKx 1 | 11.5 |  | 11.3 | ns |  |
+| t HDRI | Receive Data Hold After RSCLKx 1 | -1.5 |  | -1.5 | ns |  |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |  |
+| t SCLKIW | TSCLKx/RSCLKx Width | 7 |  | 8 |  | ns |
+| t DFSI | TFSx/RFSx Delay After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 2 |  | 4 |  | 3 | ns |
+| t HOFSI | TFSx/RFSx Hold After TSCLKx/RSCLKx (Internally Generated TFSx/RFSx) 2 | -2 |  | -2 |  | ns |
+| t DDTI | Transmit Data Delay After TSCLKx 2 |  | 4 |  | 3 | ns |
+| t HDTI | Transmit Data Hold After TSCLKx 2 | -1.8 |  | -1.5 | ns |  |
 
 1 Referenced to sample edge.
 
@@ -1056,13 +1056,13 @@ Figure 14. Serial Port Start Up with External Clock and Frame Sync
 
 ## Table 22. Serial Ports-Enable and Three-State
 
-| Parameter                 |                                           | V DDEXT 1.8V Nominal Min Max   | V DDEXT 1.8V Nominal Min Max   | V DDEXT 2.5 V/3.3V Nominal Min Max   | V DDEXT 2.5 V/3.3V Nominal Min Max   | Unit   |
-|---------------------------|-------------------------------------------|--------------------------------|--------------------------------|--------------------------------------|--------------------------------------|--------|
-| Switching Characteristics | Switching Characteristics                 |                                |                                |                                      |                                      |        |
-| t DTENE                   | Data Enable Delay from External TSCLKx 1  | 0                              |                                | 0                                    |                                      | ns     |
-| t DDTTE                   | Data Disable Delay from External TSCLKx 1 |                                | t SCLK + 1                     |                                      | t SCLK + 1                           | ns     |
-| t DTENI                   | Data Enable Delay from Internal TSCLKx 1  | -2                             |                                | -2                                   |                                      | ns     |
-| t DDTTI                   | Data Disable Delay from Internal TSCLKx 1 |                                | t SCLK + 1                     |                                      | t SCLK + 1                           | ns     |
+| Parameter |  | V DDEXT 1.8V Nominal Min Max | V DDEXT 1.8V Nominal Min Max | V DDEXT 2.5 V/3.3V Nominal Min Max | V DDEXT 2.5 V/3.3V Nominal Min Max | Unit |
+| - | - | - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |  |
+| t DTENE | Data Enable Delay from External TSCLKx 1 | 0 |  | 0 |  | ns |
+| t DDTTE | Data Disable Delay from External TSCLKx 1 |  | t SCLK + 1 |  | t SCLK + 1 | ns |
+| t DTENI | Data Enable Delay from Internal TSCLKx 1 | -2 |  | -2 |  | ns |
+| t DDTTI | Data Disable Delay from Internal TSCLKx 1 |  | t SCLK + 1 |  | t SCLK + 1 | ns |
 
 Figure 15. Serial Ports - Enable and Three-State
 
@@ -1074,11 +1074,11 @@ Figure 15. Serial Ports - Enable and Three-State
 
 ## Table 23. Serial Ports-External Late Frame Sync
 
-| Parameter                 | Parameter                                                    | Min   | V DDEXT 1.8V Nominal Max   | V DDEXT 2.5 V/3.3V Nominal Min Max   | Unit   |
-|---------------------------|--------------------------------------------------------------|-------|----------------------------|--------------------------------------|--------|
-| Switching Characteristics | Switching Characteristics                                    |       |                            |                                      |        |
-| t DDTLFSE                 | Data Delay from Late External TFSx                           |       | 12                         | 10                                   | ns     |
-| t DTENLFSE                | DataEnablefromExternalRFSxinmulti-channelmodewith MFD=0 1, 2 | 0     |                            | 0                                    | ns     |
+| Parameter | Parameter | Min | V DDEXT 1.8V Nominal Max | V DDEXT 2.5 V/3.3V Nominal Min Max | Unit |
+| - | - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |
+| t DDTLFSE | Data Delay from Late External TFSx |  | 12 | 10 | ns |
+| t DTENLFSE | DataEnablefromExternalRFSxinmulti-channelmodewith MFD=0 1, 2 | 0 |  | 0 | ns |
 
 Figure 16. Serial Ports - External Late Frame Sync
 
@@ -1086,16 +1086,16 @@ Figure 16. Serial Ports - External Late Frame Sync
 
 ## Table 24. Serial Ports-Gated Clock Mode
 
-|                           |                                             | V DDEXT 1.8V Nominal Min Max   | Parameter   | V DDEXT 2.5 V/3.3 VNominal Min Max   | Unit   |
-|---------------------------|---------------------------------------------|--------------------------------|-------------|--------------------------------------|--------|
-| Timing Requirements       | Timing Requirements                         |                                |             |                                      |        |
-| t SDRI                    | Receive Data Setup Before TSCLKx            | 11.3                           |             | 8.7                                  | ns     |
-| t HDRI                    | Receive Hold After TSCLKx                   | 0                              |             | 0                                    | ns     |
-| Switching Characteristics | Switching Characteristics                   |                                |             |                                      |        |
-| t DDTI                    | Transmit Data Delay After TSCLKx            | 3                              |             | 3                                    | ns     |
-| t HDTI                    | Transmit Data Hold After TSCLKx             | -1.8                           |             | -1.8                                 | ns     |
-| t DFTSCLKCNV              | First TSCLKx edge delay after TFSx/TMR1 Low | 0.5 × t TSCLK - 3              |             | 0.5 × t TSCLK - 3                    | ns     |
-| t DCNVLTSCLK              | TFSx/TMR1 High Delay After Last TSCLKx Edge | t TSCLK - 3                    |             | t TSCLK - 3                          | ns     |
+|  |  | V DDEXT 1.8V Nominal Min Max | Parameter | V DDEXT 2.5 V/3.3 VNominal Min Max | Unit |
+| - | - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |  |
+| t SDRI | Receive Data Setup Before TSCLKx | 11.3 |  | 8.7 | ns |
+| t HDRI | Receive Hold After TSCLKx | 0 |  | 0 | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |
+| t DDTI | Transmit Data Delay After TSCLKx | 3 |  | 3 | ns |
+| t HDTI | Transmit Data Hold After TSCLKx | -1.8 |  | -1.8 | ns |
+| t DFTSCLKCNV | First TSCLKx edge delay after TFSx/TMR1 Low | 0.5 × t TSCLK - 3 |  | 0.5 × t TSCLK - 3 | ns |
+| t DCNVLTSCLK | TFSx/TMR1 High Delay After Last TSCLKx Edge | t TSCLK - 3 |  | t TSCLK - 3 | ns |
 
 ## GATED CLOCK MODE DATA RECEIVE
 
@@ -1115,21 +1115,21 @@ Table 25 and Figure 18 describe SPI port master operations.
 
 Figure 18. Serial Peripheral Interface (SPI) Port-Master Timing
 
-|                           |                                                 | V DDEXT 1.8V Nominal   | 2.5   | V DDEXT V/3.3V Nominal   |     |      |
-|---------------------------|-------------------------------------------------|------------------------|-------|--------------------------|-----|------|
-| Parameter                 |                                                 | Min                    | Max   | Min                      | Max | Unit |
-| Timing Requirements       | Timing Requirements                             |                        |       |                          |     |      |
-| t SSPIDM                  | Data Input Valid to SCK Edge (Data Input Setup) | 11.6                   |       | 9.6                      | ns  |      |
-| t HSPIDM                  | SCK Sampling Edge to Data Input Invalid         | -1.5                   |       | -1.5                     | ns  |      |
-| Switching Characteristics | Switching Characteristics                       |                        |       |                          |     |      |
-| t SDSCIM                  | SPI_SELx low to First SCK Edge                  | 2 × t SCLK - 1.5       |       | 2 × t SCLK - 1.5         | ns  |      |
-| t SPICHM                  | Serial Clock High Period                        | 2 × t SCLK - 1.5       |       | 2 × t SCLK - 1.5         | ns  |      |
-| t SPICLM                  | Serial Clock Low Period                         | 2 × t SCLK - 1.5       |       | 2 × t SCLK - 1.5         | ns  |      |
-| t SPICLK                  | Serial Clock Period                             | 4 × t SCLK - 1.5       |       | 4 × t SCLK - 1.5         | ns  |      |
-| t HDSM                    | Last SCK Edge to SPI_SELx High                  | 2 × t SCLK - 2         |       | 2 × t SCLK - 1.5         | ns  |      |
-| t SPITDM                  | Sequential Transfer Delay                       | 2 × t SCLK - 1.5       |       | 2 × t SCLK - 1.5         |     | ns   |
-| t DDSPIDM                 | SCK Edge to Data Out Valid (Data Out Delay)     | 0                      | 6     | 0                        | 6   | ns   |
-| t HDSPIDM                 | SCK Edge to Data Out Invalid (Data Out Hold)    | -1                     |       | -1                       | ns  |      |
+|  |  | V DDEXT 1.8V Nominal | 2.5 | V DDEXT V/3.3V Nominal |  |  |
+| - | - | - | - | - | - | - |
+| Parameter |  | Min | Max | Min | Max | Unit |
+| Timing Requirements | Timing Requirements |  |  |  |  |  |
+| t SSPIDM | Data Input Valid to SCK Edge (Data Input Setup) | 11.6 |  | 9.6 | ns |  |
+| t HSPIDM | SCK Sampling Edge to Data Input Invalid | -1.5 |  | -1.5 | ns |  |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |  |
+| t SDSCIM | SPI_SELx low to First SCK Edge | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 | ns |  |
+| t SPICHM | Serial Clock High Period | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 | ns |  |
+| t SPICLM | Serial Clock Low Period | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 | ns |  |
+| t SPICLK | Serial Clock Period | 4 × t SCLK - 1.5 |  | 4 × t SCLK - 1.5 | ns |  |
+| t HDSM | Last SCK Edge to SPI_SELx High | 2 × t SCLK - 2 |  | 2 × t SCLK - 1.5 | ns |  |
+| t SPITDM | Sequential Transfer Delay | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 |  | ns |
+| t DDSPIDM | SCK Edge to Data Out Valid (Data Out Delay) | 0 | 6 | 0 | 6 | ns |
+| t HDSPIDM | SCK Edge to Data Out Invalid (Data Out Hold) | -1 |  | -1 | ns |  |
 
 <!-- image -->
 
@@ -1141,22 +1141,22 @@ Table 26 and Figure 19 describe SPI port slave operations.
 
 Figure 19. Serial Peripheral Interface (SPI) Port-Slave Timing
 
-| Parameter                 |                                                 | V DDEXT 1.8V Nominal Min   | 2.5 V/3.3V Max Min   | V DDEXT Nominal Max   | Unit   |
-|---------------------------|-------------------------------------------------|----------------------------|----------------------|-----------------------|--------|
-| Timing Requirements       | Timing Requirements                             |                            |                      |                       |        |
-| t SPICHS                  | Serial Clock High Period                        | 2 × t SCLK - 1.5           |                      | 2 × t SCLK - 1.5      | ns     |
-| t SPICLS                  | Serial Clock Low Period                         | 2 × t SCLK - 1.5           |                      | 2 × t SCLK - 1.5      | ns     |
-| t SPICLK                  | Serial Clock Period                             | 4 × t SCLK                 |                      | 4 × t SCLK            | ns     |
-| t HDS                     | Last SCK Edge to SPI_SS Not Asserted            | 2 × t SCLK - 1.5           |                      | 2 × t SCLK - 1.5      | ns     |
-| t SPITDS                  | Sequential Transfer Delay                       | 2 × t SCLK - 1.5           |                      | 2 × t SCLK - 1.5      | ns     |
-| t SDSCI                   | SPI_SS Assertion to First SCK Edge              | 2 × t SCLK - 1.5           |                      | 2 × t SCLK - 1.5      | ns     |
-| t SSPID                   | Data Input Valid to SCK Edge (Data Input Setup) | 1.6                        |                      | 1.6                   | ns     |
-| t HSPID                   | SCK Sampling Edge to Data Input Invalid         | 2                          |                      | 1.6                   | ns     |
-| Switching Characteristics | Switching Characteristics                       |                            |                      |                       |        |
-| t DSOE                    | SPI_SS Assertion to Data Out Active             | 0                          | 12                   | 0 10.3                | ns     |
-| t DSDHI                   | SPI_SS Deassertion to Data High Impedance       | 0                          | 11                   | 0 9                   | ns     |
-| t DDSPID                  | SCK Edge to Data Out Valid (Data Out Delay)     |                            | 10                   | 10                    | ns     |
-| t HDSPID                  | SCK Edge to Data Out Invalid (Data Out Hold)    | 0                          |                      | 0                     | ns     |
+| Parameter |  | V DDEXT 1.8V Nominal Min | 2.5 V/3.3V Max Min | V DDEXT Nominal Max | Unit |
+| - | - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |  |
+| t SPICHS | Serial Clock High Period | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 | ns |
+| t SPICLS | Serial Clock Low Period | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 | ns |
+| t SPICLK | Serial Clock Period | 4 × t SCLK |  | 4 × t SCLK | ns |
+| t HDS | Last SCK Edge to SPI_SS Not Asserted | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 | ns |
+| t SPITDS | Sequential Transfer Delay | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 | ns |
+| t SDSCI | SPI_SS Assertion to First SCK Edge | 2 × t SCLK - 1.5 |  | 2 × t SCLK - 1.5 | ns |
+| t SSPID | Data Input Valid to SCK Edge (Data Input Setup) | 1.6 |  | 1.6 | ns |
+| t HSPID | SCK Sampling Edge to Data Input Invalid | 2 |  | 1.6 | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |
+| t DSOE | SPI_SS Assertion to Data Out Active | 0 | 12 | 0 10.3 | ns |
+| t DSDHI | SPI_SS Deassertion to Data High Impedance | 0 | 11 | 0 9 | ns |
+| t DDSPID | SCK Edge to Data Out Valid (Data Out Delay) |  | 10 | 10 | ns |
+| t HDSPID | SCK Edge to Data Out Invalid (Data Out Hold) | 0 |  | 0 | ns |
 
 <!-- image -->
 
@@ -1174,13 +1174,13 @@ Table 27 and Figure 20 describe general-purpose port operations.
 
 Figure 20. General-Purpose Port Timing
 
-|                          | V DDEXT 1.8V/2.5 V/3.3V Nominal   | V DDEXT 1.8V/2.5 V/3.3V Nominal   |      |
-|--------------------------|-----------------------------------|-----------------------------------|------|
-| Parameter                | Min                               | Max                               | Unit |
-| Timing Requirement       |                                   |                                   |      |
-| t WFI General-Purpose    | t SCLK + 1                        | ns                                |      |
-| Switching Characteristic |                                   |                                   |      |
-| t GPOD General-Purpose   | 0                                 | 11                                | ns   |
+|  | V DDEXT 1.8V/2.5 V/3.3V Nominal | V DDEXT 1.8V/2.5 V/3.3V Nominal |  |
+| - | - | - | - |
+| Parameter | Min | Max | Unit |
+| Timing Requirement |  |  |  |
+| t WFI General-Purpose | t SCLK + 1 | ns |  |
+| Switching Characteristic |  |  |  |
+| t GPOD General-Purpose | 0 | 11 | ns |
 
 <!-- image -->
 
@@ -1190,17 +1190,17 @@ Table 28 and Figure 21 describe timer expired operations. The input signal is as
 
 ## Table 28. Timer Cycle Timing
 
-|                           |                                                          | V DDEXT 1.8V Nominal   |                     | V 2.5 V/3.3V   | DDEXT Nominal       |      |
-|---------------------------|----------------------------------------------------------|------------------------|---------------------|----------------|---------------------|------|
-| Parameter                 |                                                          | Min                    | Max                 | Min            | Max                 | Unit |
-| Timing Requirements       | Timing Requirements                                      |                        |                     |                |                     |      |
-| t WL                      | Timer Pulse Width Input Low (Measured In SCLK Cycles) 1  | 1 × t SCLK             |                     | 1 × t SCLK     |                     | ns   |
-| t WH                      | Timer Pulse Width Input High (Measured In SCLK Cycles) 1 | 1 × t SCLK             |                     | 1 × t SCLK     |                     | ns   |
-| t TIS                     | Timer Input Setup Time Before CLKOUT Low 2               | 10                     |                     | 8              |                     | ns   |
-| t TIH                     | Timer Input Hold Time After CLKOUT Low 2                 | -2                     |                     | -2             |                     | ns   |
-| Switching Characteristics | Switching Characteristics                                |                        |                     |                |                     |      |
-| t HTO                     | Timer Pulse Width Output (Measured In SCLK Cycles)       | 1 × t SCLK - 2         | (2 32 - 1) × t SCLK | t SCLK - 1.5   | (2 32 - 1) × t SCLK | ns   |
-| t TOD                     | Timer Output Update Delay After CLKOUT High              |                        | 6                   |                | 6                   | ns   |
+|  |  | V DDEXT 1.8V Nominal |  | V 2.5 V/3.3V | DDEXT Nominal |  |
+| - | - | - | - | - | - | - |
+| Parameter |  | Min | Max | Min | Max | Unit |
+| Timing Requirements | Timing Requirements |  |  |  |  |  |
+| t WL | Timer Pulse Width Input Low (Measured In SCLK Cycles) 1 | 1 × t SCLK |  | 1 × t SCLK |  | ns |
+| t WH | Timer Pulse Width Input High (Measured In SCLK Cycles) 1 | 1 × t SCLK |  | 1 × t SCLK |  | ns |
+| t TIS | Timer Input Setup Time Before CLKOUT Low 2 | 10 |  | 8 |  | ns |
+| t TIH | Timer Input Hold Time After CLKOUT Low 2 | -2 |  | -2 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |  |
+| t HTO | Timer Pulse Width Output (Measured In SCLK Cycles) | 1 × t SCLK - 2 | (2 32 - 1) × t SCLK | t SCLK - 1.5 | (2 32 - 1) × t SCLK | ns |
+| t TOD | Timer Output Update Delay After CLKOUT High |  | 6 |  | 6 | ns |
 
 Figure 21. Timer Cycle Timing
 
@@ -1214,11 +1214,11 @@ Table 29 and Figure 22 describe timer clock timing.
 
 Figure 22. Timer Clock Timing
 
-|                          | V DDEXT = 1.8V Max   | V DDEXT = 2.5V/3.3V   | V DDEXT = 2.5V/3.3V   |      |
-|--------------------------|----------------------|-----------------------|-----------------------|------|
-| Parameter                |                      | Min                   | Max                   | Unit |
-| Switching Characteristic |                      |                       |                       |      |
-| t TODP Timer Output      | 12.64                |                       | 12.64                 | ns   |
+|  | V DDEXT = 1.8V Max | V DDEXT = 2.5V/3.3V | V DDEXT = 2.5V/3.3V |  |
+| - | - | - | - | - |
+| Parameter |  | Min | Max | Unit |
+| Switching Characteristic |  |  |  |  |
+| t TODP Timer Output | 12.64 |  | 12.64 | ns |
 
 <!-- image -->
 
@@ -1230,18 +1230,18 @@ Table 30 and Figure 23 describe JTAG port operations.
 
 ## Table 30. JTAG Port Timing
 
-| Parameter                 |                                             | V DDEXT 1.8V Nominal Min   | Max   | V DDEXT 2.5 V/3.3V Nominal Min Max   | Unit   |
-|---------------------------|---------------------------------------------|----------------------------|-------|--------------------------------------|--------|
-| Timing Requirements       |                                             |                            |       |                                      |        |
-| t TCK                     | TCK Period                                  | 20                         |       | 20                                   | ns     |
-| t STAP                    | TDI, TMS Setup Before TCK High              | 4                          |       | 4                                    | ns     |
-| t HTAP                    | TDI, TMS Hold After TCK High                | 4                          |       | 4                                    | ns     |
-| t SSYS                    | System Inputs Setup Before TCK High 1       | 4                          |       | 5                                    | ns     |
-| t HSYS                    | System Inputs Hold After TCK High 1         | 5                          |       | 5                                    | ns     |
-| t TRSTW                   | TRST Pulse Width 2 (measured in TCK cycles) | 4                          |       | 4                                    | TCK    |
-| Switching Characteristics | Switching Characteristics                   |                            |       |                                      |        |
-| t DTDO                    | TDODelay from TCK Low                       |                            | 10    | 10                                   | ns     |
-| t DSYS                    | System Outputs Delay After TCK Low 3        |                            | 13    | 13                                   | ns     |
+| Parameter |  | V DDEXT 1.8V Nominal Min | Max | V DDEXT 2.5 V/3.3V Nominal Min Max | Unit |
+| - | - | - | - | - | - |
+| Timing Requirements |  |  |  |  |  |
+| t TCK | TCK Period | 20 |  | 20 | ns |
+| t STAP | TDI, TMS Setup Before TCK High | 4 |  | 4 | ns |
+| t HTAP | TDI, TMS Hold After TCK High | 4 |  | 4 | ns |
+| t SSYS | System Inputs Setup Before TCK High 1 | 4 |  | 5 | ns |
+| t HSYS | System Inputs Hold After TCK High 1 | 5 |  | 5 | ns |
+| t TRSTW | TRST Pulse Width 2 (measured in TCK cycles) | 4 |  | 4 | TCK |
+| Switching Characteristics | Switching Characteristics |  |  |  |  |
+| t DTDO | TDODelay from TCK Low |  | 10 | 10 | ns |
+| t DSYS | System Outputs Delay After TCK Low 3 |  | 13 | 13 | ns |
 
 Figure 23. JTAG Port Timing
 
@@ -1403,16 +1403,16 @@ PD = power dissipation (see Total Power Dissipation for the method to calculate 
 
 Table 31. Thermal Characteristics
 
-| Parameter   | Condition             |   Typical | Unit   |
-|-------------|-----------------------|-----------|--------|
-| θ JA        | 0 linear m/s air flow |     23.5  | °C/W   |
-| θ JMA       | 1 linear m/s air flow |     20.9  | °C/W   |
-| θ JMA       | 2 linear m/s air flow |     20.2  | °C/W   |
-| θ JB        |                       |     11.2  | °C/W   |
-| θ JC        |                       |      9.5  | °C/W   |
-| Ψ JT        | 0 linear m/s air flow |      0.21 | °C/W   |
-| Ψ JT        | 1 linear m/s air flow |      0.36 | °C/W   |
-| Ψ JT        | 2 linear m/s air flow |      0.43 | °C/W   |
+| Parameter | Condition | Typical | Unit |
+| - | - | - | - |
+| θ JA | 0 linear m/s air flow | 23.5 | °C/W |
+| θ JMA | 1 linear m/s air flow | 20.9 | °C/W |
+| θ JMA | 2 linear m/s air flow | 20.2 | °C/W |
+| θ JB |  | 11.2 | °C/W |
+| θ JC |  | 9.5 | °C/W |
+| Ψ JT | 0 linear m/s air flow | 0.21 | °C/W |
+| Ψ JT | 1 linear m/s air flow | 0.36 | °C/W |
+| Ψ JT | 2 linear m/s air flow | 0.43 | °C/W |
 
 Values of  JA are provided for package comparison and printed circuit board design considerations.  JA can be used for a first order approximation of TJ by the equation:
 
@@ -1436,47 +1436,47 @@ Table 32 lists the LFCSP leads by signal mnemonic. Table 33 lists the LFCSP by l
 
 Table 32. 64-Lead LFCSP Lead Assignment (Alphabetical by Signal)
 
-| Signal      | Lead No.   | Signal   | Lead No.   | Signal   | Lead No.   | Signal   |   Lead No. |
-|-------------|------------|----------|------------|----------|------------|----------|------------|
-| BMODE0      | 29         | PF7      | 7          | PG6      | 38         | TDO      |         23 |
-| BMODE1      | 28         | PF8      | 10         | PG7      | 39         | TMS      |         21 |
-| BMODE2      | 27         | PF9      | 11         | PG8      | 42         | TRST     |         20 |
-| EXTCLK/SCLK | 57         | PF10     | 12         | PG9      | 43         | V DDEXT  |          3 |
-| CLKIN       | 61         | PF11     | 13         | PG10     | 44         | V DDEXT  |         14 |
-| EMU         | 19         | PF12     | 15         | PG11     | 45         | V DDEXT  |         25 |
-| EXT_WAKE    | 51         | PF13     | 16         | PG12     | 47         | V DDEXT  |         35 |
-| GND         | 30         | PF14     | 17         | PG13     | 48         | V DDEXT  |         46 |
-| NMI         | 54         | PF15     | 18         | PG14     | 49         | V DDEXT  |         58 |
-| PF0         | 63         | PG       | 52         | PG15     | 50         | V DDINT  |          8 |
-| PF1         | 64         | PG0      | 31         | PPI_CLK  | 56         | V DDINT  |          9 |
-| PF2         | 1          | PG1      | 32         | RESET    | 53         | V DDINT  |         26 |
-| PF3         | 2          | PG2      | 33         | SCL      | 60         | V DDINT  |         40 |
-| PF4         | 4          | PG3      | 34         | SDA      | 59         | V DDINT  |         41 |
-| PF5         | 5          | PG4      | 36         | TCK      | 24         | V DDINT  |         55 |
-| PF6         | 6          | PG5      | 37         | TDI      | 22         | XTAL     |         62 |
-|             |            |          |            |          |            | GND *    |         65 |
+| Signal | Lead No. | Signal | Lead No. | Signal | Lead No. | Signal | Lead No. |
+| - | - | - | - | - | - | - | - |
+| BMODE0 | 29 | PF7 | 7 | PG6 | 38 | TDO | 23 |
+| BMODE1 | 28 | PF8 | 10 | PG7 | 39 | TMS | 21 |
+| BMODE2 | 27 | PF9 | 11 | PG8 | 42 | TRST | 20 |
+| EXTCLK/SCLK | 57 | PF10 | 12 | PG9 | 43 | V DDEXT | 3 |
+| CLKIN | 61 | PF11 | 13 | PG10 | 44 | V DDEXT | 14 |
+| EMU | 19 | PF12 | 15 | PG11 | 45 | V DDEXT | 25 |
+| EXT_WAKE | 51 | PF13 | 16 | PG12 | 47 | V DDEXT | 35 |
+| GND | 30 | PF14 | 17 | PG13 | 48 | V DDEXT | 46 |
+| NMI | 54 | PF15 | 18 | PG14 | 49 | V DDEXT | 58 |
+| PF0 | 63 | PG | 52 | PG15 | 50 | V DDINT | 8 |
+| PF1 | 64 | PG0 | 31 | PPI_CLK | 56 | V DDINT | 9 |
+| PF2 | 1 | PG1 | 32 | RESET | 53 | V DDINT | 26 |
+| PF3 | 2 | PG2 | 33 | SCL | 60 | V DDINT | 40 |
+| PF4 | 4 | PG3 | 34 | SDA | 59 | V DDINT | 41 |
+| PF5 | 5 | PG4 | 36 | TCK | 24 | V DDINT | 55 |
+| PF6 | 6 | PG5 | 37 | TDI | 22 | XTAL | 62 |
+|  |  |  |  |  |  | GND * | 65 |
 
 Table 33. 64-Lead LFCSP Lead Assignment (Numerical by Lead Number)
 
-| Lead No.   | Signal   | Lead No.   | Signal   | Lead No.   | Signal   |   Lead No. | Signal      |
-|------------|----------|------------|----------|------------|----------|------------|-------------|
-| 1          | PF2      | 17         | PF14     | 33         | PG2      |         49 | PG14        |
-| 2          | PF3      | 18         | PF15     | 34         | PG3      |         50 | PG15        |
-| 3          | V DDEXT  | 19         | EMU      | 35         | V DDEXT  |         51 | EXT_WAKE    |
-| 4          | PF4      | 20         | TRST     | 36         | PG4      |         52 | PG          |
-| 5          | PF5      | 21         | TMS      | 37         | PG5      |         53 | RESET       |
-| 6          | PF6      | 22         | TDI      | 38         | PG6      |         54 | NMI         |
-| 7          | PF7      | 23         | TDO      | 39         | PG7      |         55 | V DDINT     |
-| 8          | V DDINT  | 24         | TCK      | 40         | V DDINT  |         56 | PPI_CLK     |
-| 9          | V DDINT  | 25         | V DDEXT  | 41         | V DDINT  |         57 | EXTCLK/SCLK |
-| 10         | PF8      | 26         | V DDINT  | 42         | PG8      |         58 | V DDEXT     |
-| 11         | PF9      | 27         | BMODE2   | 43         | PG9      |         59 | SDA         |
-| 12         | PF10     | 28         | BMODE1   | 44         | PG10     |         60 | SCL         |
-| 13         | PF11     | 29         | BMODE0   | 45         | PG11     |         61 | CLKIN       |
-| 14         | V DDEXT  | 30         | GND      | 46         | V DDEXT  |         62 | XTAL        |
-| 15         | PF12     | 31         | PG0      | 47         | PG12     |         63 | PF0         |
-| 16         | PF13     | 32         | PG1      | 48         | PG13     |         64 | PF1         |
-|            |          |            |          |            |          |         65 | GND *       |
+| Lead No. | Signal | Lead No. | Signal | Lead No. | Signal | Lead No. | Signal |
+| - | - | - | - | - | - | - | - |
+| 1 | PF2 | 17 | PF14 | 33 | PG2 | 49 | PG14 |
+| 2 | PF3 | 18 | PF15 | 34 | PG3 | 50 | PG15 |
+| 3 | V DDEXT | 19 | EMU | 35 | V DDEXT | 51 | EXT_WAKE |
+| 4 | PF4 | 20 | TRST | 36 | PG4 | 52 | PG |
+| 5 | PF5 | 21 | TMS | 37 | PG5 | 53 | RESET |
+| 6 | PF6 | 22 | TDI | 38 | PG6 | 54 | NMI |
+| 7 | PF7 | 23 | TDO | 39 | PG7 | 55 | V DDINT |
+| 8 | V DDINT | 24 | TCK | 40 | V DDINT | 56 | PPI_CLK |
+| 9 | V DDINT | 25 | V DDEXT | 41 | V DDINT | 57 | EXTCLK/SCLK |
+| 10 | PF8 | 26 | V DDINT | 42 | PG8 | 58 | V DDEXT |
+| 11 | PF9 | 27 | BMODE2 | 43 | PG9 | 59 | SDA |
+| 12 | PF10 | 28 | BMODE1 | 44 | PG10 | 60 | SCL |
+| 13 | PF11 | 29 | BMODE0 | 45 | PG11 | 61 | CLKIN |
+| 14 | V DDEXT | 30 | GND | 46 | V DDEXT | 62 | XTAL |
+| 15 | PF12 | 31 | PG0 | 47 | PG12 | 63 | PF0 |
+| 16 | PF13 | 32 | PG1 | 48 | PG13 | 64 | PF1 |
+|  |  |  |  |  |  | 65 | GND * |
 
 Figure 42 shows the top view of the LFCSP lead configuration. Figure 43 shows the bottom view of the LFCSP lead configuration.
 
@@ -1504,11 +1504,11 @@ PKG 006709/6712
 
 ## ORDERING GUIDE
 
-| Model 1, 2       | Temperature Range 3   | Instruction Rate (Max)   | Package Description   | Package Option   |
-|------------------|-----------------------|--------------------------|-----------------------|------------------|
-| ADSP-BF592KCPZ-2 | 0ºC to +70ºC          | 200 MHz                  | 64-Lead LFCSP         | CP-64-4          |
-| ADSP-BF592KCPZ   | 0ºC to +70ºC          | 400 MHz                  | 64-Lead LFCSP         | CP-64-4          |
-| ADSP-BF592BCPZ-2 | -40ºC to +85ºC        | 200 MHz                  | 64-Lead LFCSP         | CP-64-4          |
-| ADSP-BF592BCPZ   | -40ºC to +85ºC        | 400 MHz                  | 64-Lead LFCSP         | CP-64-4          |
+| Model 1, 2 | Temperature Range 3 | Instruction Rate (Max) | Package Description | Package Option |
+| - | - | - | - | - |
+| ADSP-BF592KCPZ-2 | 0ºC to +70ºC | 200 MHz | 64-Lead LFCSP | CP-64-4 |
+| ADSP-BF592KCPZ | 0ºC to +70ºC | 400 MHz | 64-Lead LFCSP | CP-64-4 |
+| ADSP-BF592BCPZ-2 | -40ºC to +85ºC | 200 MHz | 64-Lead LFCSP | CP-64-4 |
+| ADSP-BF592BCPZ | -40ºC to +85ºC | 400 MHz | 64-Lead LFCSP | CP-64-4 |
 
 <!-- image -->

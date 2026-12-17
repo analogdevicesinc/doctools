@@ -11,19 +11,19 @@ The  MAXADC-RTD evaluation kit  (EV  kit)  evaluates  the MAX11213  ultra-low-po
 
 The EV kit includes Windows XP M -, Windows Vista M -, and Windows  7 M -compatible  software  for  data  acquisition through a USB cable.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                  |
-|------------------|-------|----------------------------------------------|
-| C1, C2           |     2 | 18pF Q 5%, 50V ceramic capacitors (0603)     |
-| C3-C6, C13       |     5 | 1 F F Q 10%, 16V ceramic capacitors (0603)   |
-| C7, C9, C10, C11 |     4 | 0.1 F F Q 10%, 25V ceramic capacitors (0603) |
-| C8               |     1 | 10 F F Q 10%, 10V ceramic capacitor (0805)   |
-| C12              |     1 | 1000pF Q 5%, 25V ceramic capacitor (0805)    |
-| D1               |     1 | Green LED (0603)                             |
-| D2               |     1 | Yellow LED (0603)                            |
-| J1               |     0 | Not installed, 10-pin JTAG connector         |
-| J2               |     1 | Mini-USB type-B receptacle                   |
-| J11              |     0 | Not installed, 2-pin header                  |
-| PT1000           |     1 | 1k I RTD temperature sensor (1206)           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 18pF Q 5%, 50V ceramic capacitors (0603) |
+| C3-C6, C13 | 5 | 1 F F Q 10%, 16V ceramic capacitors (0603) |
+| C7, C9, C10, C11 | 4 | 0.1 F F Q 10%, 25V ceramic capacitors (0603) |
+| C8 | 1 | 10 F F Q 10%, 10V ceramic capacitor (0805) |
+| C12 | 1 | 1000pF Q 5%, 25V ceramic capacitor (0805) |
+| D1 | 1 | Green LED (0603) |
+| D2 | 1 | Yellow LED (0603) |
+| J1 | 0 | Not installed, 10-pin JTAG connector |
+| J2 | 1 | Mini-USB type-B receptacle |
+| J11 | 0 | Not installed, 2-pin header |
+| PT1000 | 1 | 1k I RTD temperature sensor (1206) |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -45,19 +45,19 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                       |
-|---------------|-------|-------------------------------------------------------------------|
-| R2, R3        |     2 | 27 I Q 5% resistors (0603)                                        |
-| R4            |     1 | 27k I Q 0.1%, 1/4W through-hole resistor                          |
-| R5            |     0 | Not installed, resistor (1206)                                    |
-| R6, R7        |     2 | 1k I Q 5% resistors (0603)                                        |
-| R8            |     0 | Not installed, resistor (0402)                                    |
-| TP1, TP2      |     0 | Not installed, 1-pin test points                                  |
-| U1            |     1 | Ultra-low-power ADC (16 QSOP) Maxim MAX11213EEE+                  |
-| U2            |     1 | 16-bit RISC microcontroller (64 LQFP) Maxim MAXQ622G-0000+        |
-| U4            |     1 | Ultra-low-noise LDO linear regulator (5 SC70) Maxim MAX8511EXK33+ |
-| Y1            |     1 | 12MHz crystal                                                     |
-| -             |     1 | PCB: MAXADC-RTD#                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2, R3 | 2 | 27 I Q 5% resistors (0603) |
+| R4 | 1 | 27k I Q 0.1%, 1/4W through-hole resistor |
+| R5 | 0 | Not installed, resistor (1206) |
+| R6, R7 | 2 | 1k I Q 5% resistors (0603) |
+| R8 | 0 | Not installed, resistor (0402) |
+| TP1, TP2 | 0 | Not installed, 1-pin test points |
+| U1 | 1 | Ultra-low-power ADC (16 QSOP) Maxim MAX11213EEE+ |
+| U2 | 1 | 16-bit RISC microcontroller (64 LQFP) Maxim MAXQ622G-0000+ |
+| U4 | 1 | Ultra-low-noise LDO linear regulator (5 SC70) Maxim MAX8511EXK33+ |
+| Y1 | 1 | 12MHz crystal |
+| - | 1 | PCB: MAXADC-RTD# |
 
 ## MAXADC-RTD Evaluation Kit
 
@@ -112,10 +112,10 @@ Use  the  following  steps  to  acquire  data  through  the MAXADC-RTD:
 
 ## Table 1. MAXADC-RTD Connector J11 Description
 
-|   PIN NO. | LABEL   | FUNCTION                                  |
-|-----------|---------|-------------------------------------------|
-|         1 | VUSB    | +5V, 300mA supply for an external circuit |
-|         2 | GND     | Digital ground pin                        |
+| PIN NO. | LABEL | FUNCTION |
+| - | - | - |
+| 1 | VUSB | +5V, 300mA supply for an external circuit |
+| 2 | GND | Digital ground pin |
 
 ## MAXADC-RTD Evaluation Kit
 
@@ -153,13 +153,13 @@ TMS
 
 <!-- image -->
 
-|   PIN NO. | LABEL   | FUNCTION                          |
-|-----------|---------|-----------------------------------|
-|         6 | RST     | Microcontroller MAXQ622 reset pin |
-|         7 | N.C.    | No connection                     |
-|         8 | N.C.    | No connection                     |
-|         9 | TDI     | Test data input                   |
-|        10 | GND     | Digital ground pin                |
+| PIN NO. | LABEL | FUNCTION |
+| - | - | - |
+| 6 | RST | Microcontroller MAXQ622 reset pin |
+| 7 | N.C. | No connection |
+| 8 | N.C. | No connection |
+| 9 | TDI | Test data input |
+| 10 | GND | Digital ground pin |
 
 FUNCTION
 
@@ -213,8 +213,8 @@ Figure 7. MAXADC-RTD PCB Layout-Solder Side
 
 ## Ordering Information
 
-| PART        | TYPE   |
-|-------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXADC-RTD# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -225,8 +225,8 @@ Figure 7. MAXADC-RTD PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/11            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/11 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

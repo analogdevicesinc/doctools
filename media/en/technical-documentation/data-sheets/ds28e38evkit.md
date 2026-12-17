@@ -9,13 +9,13 @@ The  DS28E38  evaluation  system  (EV  system)  provides the  hardware  and  sof
 
 ## EV Kit Contents
 
-|   QTY | DESCRIPTION                                                                   |
-|-------|-------------------------------------------------------------------------------|
-|     5 | DS28E38Q+ DeepCover Secure Authenticator with ChipDNA PUF Protection (6 TDFN) |
-|     5 | DS2476Q+ DeepCover Secure Coprocessor (6 TDFN)                                |
-|     2 | DS9121AQ+ Socket Board (6 TDFN)                                               |
-|     1 | DS9481P-300# USB to 1W/I 2 CAdapter                                           |
-|     1 | USB Type-A to Micro-USB Type-B Cable                                          |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | DS28E38Q+ DeepCover Secure Authenticator with ChipDNA PUF Protection (6 TDFN) |
+| 5 | DS2476Q+ DeepCover Secure Coprocessor (6 TDFN) |
+| 2 | DS9121AQ+ Socket Board (6 TDFN) |
+| 1 | DS9481P-300# USB to 1W/I 2 CAdapter |
+| 1 | USB Type-A to Micro-USB Type-B Cable |
 
 Windows is a registered trademark and registered service mark of Microsoft Corporation.
 
@@ -343,31 +343,31 @@ The DS28E38 EV kit hardware includes the MAXQ1010 microcontroller  with  USB  an
 
 #Denotes RoHS compliant.
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | DS28E38EVKIT# | EV Kit |
 
 │
 
 ## DS9121AQ EV Kit Bill of Materials
 
-| DESIGNATOR     |   QTY | DESCRIPTION                                      | MANURACTURER                               | PART NO.          |
-|----------------|-------|--------------------------------------------------|--------------------------------------------|-------------------|
-| J3             |     1 | 4 Pin 100mil Female Connector                    | Samtec                                     | SSQ-104-02-T-S-RA |
-| R3, R4         |     2 | RES 3.3K OHM 1/10W 1% 0603 SMD                   | Panasonic Electronic Components            | ERJ-3EKF3301V     |
-| R1, R2, R5, R6 |     4 | RES SMD 1K OHM 1% 1/10W 0603, RES SMD 10K OHM 1% | 1/10W 0603 Panasonic Electronic Components | ERJ-3EKF1002V     |
-| R7, R8         |     2 | RES SMD 10K OHM 1% 1/10W 0603                    | Panasonic Electronic Components            | ERJ-3EKF1002V     |
-| C1             |     1 | CAP CER 0.47UF 16V X7R 060                       | Kemet                                      | C0603C474K4RACTU  |
-| Q1, Q2         |     2 | MOSFET N-CH 50V 200MA SOT-23                     | ON SEMICONDUCTOR                           | BSS138LT1G        |
-| D1, D2         |     2 | LED INGAN GREEN CLEAR 0603 SMD                   | Dialight                                   | 598-8081-107F     |
-| J1             |     1 | CONN HEADER FEMALE 6POS .1" GOLD                 | TE Connectivity                            | 9-146285-0        |
-| J2             |     1 | CONN HEADER FEMALE 6POS .1" GOLD                 | TE Connectivity                            | 9-146285-0        |
-| JP1            |     1 | HDR,BRKWAY,.100 3POS VERT,0.318"                 | Tyco Electronics                           | 9-146276-0        |
-| U1             |     1 | TDFN,3MM,x2,CLAMSHELL,BURNIN                     | PLASTRONICS                                | 06QN10T23030      |
-| JB1, JB2       |     2 | JUMPER BLOCK, .100 2POS VERT,0.318"              | Tyco Electronics                           | 22-28-4363        |
-| Pack Out       |     5 | DEEPCOVER SECURE COPROCESSOR                     | Maxim Integrated                           | DS2476Q+          |
-| Pack Out       |     5 | 2K EEPROM ECC/SHA2 SECURE AUTHEN                 | Maxim Integrated                           | DS28E38Q+         |
-| Pack Out       |     3 | SHUNT+,LP W/HANDLE 2 POS 30AU                    | Tyco Electronics                           | 881545-2          |
+| DESIGNATOR | QTY | DESCRIPTION | MANURACTURER | PART NO. |
+| - | - | - | - | - |
+| J3 | 1 | 4 Pin 100mil Female Connector | Samtec | SSQ-104-02-T-S-RA |
+| R3, R4 | 2 | RES 3.3K OHM 1/10W 1% 0603 SMD | Panasonic Electronic Components | ERJ-3EKF3301V |
+| R1, R2, R5, R6 | 4 | RES SMD 1K OHM 1% 1/10W 0603, RES SMD 10K OHM 1% | 1/10W 0603 Panasonic Electronic Components | ERJ-3EKF1002V |
+| R7, R8 | 2 | RES SMD 10K OHM 1% 1/10W 0603 | Panasonic Electronic Components | ERJ-3EKF1002V |
+| C1 | 1 | CAP CER 0.47UF 16V X7R 060 | Kemet | C0603C474K4RACTU |
+| Q1, Q2 | 2 | MOSFET N-CH 50V 200MA SOT-23 | ON SEMICONDUCTOR | BSS138LT1G |
+| D1, D2 | 2 | LED INGAN GREEN CLEAR 0603 SMD | Dialight | 598-8081-107F |
+| J1 | 1 | CONN HEADER FEMALE 6POS .1" GOLD | TE Connectivity | 9-146285-0 |
+| J2 | 1 | CONN HEADER FEMALE 6POS .1" GOLD | TE Connectivity | 9-146285-0 |
+| JP1 | 1 | HDR,BRKWAY,.100 3POS VERT,0.318" | Tyco Electronics | 9-146276-0 |
+| U1 | 1 | TDFN,3MM,x2,CLAMSHELL,BURNIN | PLASTRONICS | 06QN10T23030 |
+| JB1, JB2 | 2 | JUMPER BLOCK, .100 2POS VERT,0.318" | Tyco Electronics | 22-28-4363 |
+| Pack Out | 5 | DEEPCOVER SECURE COPROCESSOR | Maxim Integrated | DS2476Q+ |
+| Pack Out | 5 | 2K EEPROM ECC/SHA2 SECURE AUTHEN | Maxim Integrated | DS28E38Q+ |
+| Pack Out | 3 | SHUNT+,LP W/HANDLE 2 POS 30AU | Tyco Electronics | 881545-2 |
 
 6
 
@@ -415,11 +415,11 @@ Sheet        o Stewart  Merkel C:\Users\..\DS9121AQEVKITRev1.SchDocDrawn  By:
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                  | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------|-----------------|
-|                 0 | 8/17            | Initial release              | -               |
-|                 1 | 8/17            | Updated Ordering Information | 26              |
-|                 2 | 3/19            | Updated Quick Start section  | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/17 | Initial release | - |
+| 1 | 8/17 | Updated Ordering Information | 26 |
+| 2 | 3/19 | Updated Quick Start section | 2 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

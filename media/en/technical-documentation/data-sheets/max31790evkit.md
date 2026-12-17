@@ -37,63 +37,63 @@ Evaluates: MAX31790
 
 ## Component List
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                         |
-|---------------------------|-------|---------------------------------------------------------------------|
-| B1                        |     1 | Green banana jack Deltron 571-0500                                  |
-| B2                        |     1 | Black banana jack Deltron 571-0100                                  |
-| B3                        |     1 | Yellow banana jack Deltron 571-0700                                 |
-| C1                        |     1 | 0.1µF ±10%,100V X7R ceramic capacitor (0805) TDK CGA4J2X7R2A104K    |
-| C1I, C6I, C7I, C11I, C13I |     5 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K    |
-| C2I, C5I                  |     2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K   |
-| C3                        |     1 | 4.7µF ±10%, 50V X5R ceramic capacitor (0805) TDK CGA4J3X5R1H475K    |
-| C3I, C9I, C10I, C12I      |     4 | 1.0µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
-| C4                        |     1 | 6.8µF ±20%, 50V tantalum capacitor (2812) Vishay 595D685X0050C2T    |
-| C4I, C8I                  |     2 | 0.01µF ±10%, 50V ceramic capacitors (0603) Murata GRM188R71H103K    |
-| C8, C9                    |     2 | 12pF ±05%, 100V ceramic capacitors (0805) AVX 08051A120JAT2A        |
-| C14I                      |     1 | 220nF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A224K     |
-| D1I                       |     1 | Red LED (1206) Knightbright APTR3216EC                              |
-| D2I                       |     1 | Dual LED (0805) Kingbright APHBM2012SURKCGKC                        |
-| D3I                       |     1 | Schottky diode (MINI2-F1) Panasonic-SSG DB2W31900L                  |
-| D7, D8                    |     2 | Red LEDs (1206) Knightbright APTR3216EC                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| B1 | 1 | Green banana jack Deltron 571-0500 |
+| B2 | 1 | Black banana jack Deltron 571-0100 |
+| B3 | 1 | Yellow banana jack Deltron 571-0700 |
+| C1 | 1 | 0.1µF ±10%,100V X7R ceramic capacitor (0805) TDK CGA4J2X7R2A104K |
+| C1I, C6I, C7I, C11I, C13I | 5 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C2I, C5I | 2 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J475K |
+| C3 | 1 | 4.7µF ±10%, 50V X5R ceramic capacitor (0805) TDK CGA4J3X5R1H475K |
+| C3I, C9I, C10I, C12I | 4 | 1.0µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C105K |
+| C4 | 1 | 6.8µF ±20%, 50V tantalum capacitor (2812) Vishay 595D685X0050C2T |
+| C4I, C8I | 2 | 0.01µF ±10%, 50V ceramic capacitors (0603) Murata GRM188R71H103K |
+| C8, C9 | 2 | 12pF ±05%, 100V ceramic capacitors (0805) AVX 08051A120JAT2A |
+| C14I | 1 | 220nF ±10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A224K |
+| D1I | 1 | Red LED (1206) Knightbright APTR3216EC |
+| D2I | 1 | Dual LED (0805) Kingbright APHBM2012SURKCGKC |
+| D3I | 1 | Schottky diode (MINI2-F1) Panasonic-SSG DB2W31900L |
+| D7, D8 | 2 | Red LEDs (1206) Knightbright APTR3216EC |
 
 Evaluates: MAX31790
 
-| DESIGNATION                                                                   |   QTY | DESCRIPTION                                           |
-|-------------------------------------------------------------------------------|-------|-------------------------------------------------------|
-| J1, J101, J201, J301, J401, J501, J601                                        |     7 | 2-pin headers, 2.54mm pitch 3M 961102-6404-AR         |
-| J1I                                                                           |     1 | USB_ 5-pin female header Molex 54819-0519             |
-| J2-J4, J7, J8                                                                 |     5 | 3-pin headers, 2.54mm pitch 3M 961103-6404-AR         |
-| J2I, J3I                                                                      |     2 | Solder bridges                                        |
-| J5, J6                                                                        |     2 | 8-pin (2 x 4) headers, 2.54mm pitch 3M 961208-6404-AR |
-| J11                                                                           |     1 | 5-pin BNC TE connector AMP 5227161-1                  |
-| J100, J200, J300, J400, J500, J600, J700, J800, J900, J1000, J1100, J1200     |    12 | 4-pin headers, 2.54mm pitch 3M 961104-6404-AR         |
-| Q1I                                                                           |     1 | nMOS (SOT323) ON Semi NTS4001NT1G                     |
-| R1-R4, R101, R103, R201, R203, R301, R303, R401, R403, R501, R503, R601, R603 |    16 | 4.7kΩ ±1% resistors (0805) Vishay CRCW08054K70FKEA    |
-| R1I, R7I, R8I                                                                 |     3 | 330Ω ±1% resistors (0603) Vishay CRCW0603330RFKEA     |
-| R2I, R3I                                                                      |     2 | 24.9Ω ±1% resistors (0603) Vishay CRCW060324R9FKEA    |
-| R4I                                                                           |     1 | 100kΩ ±1% resistor (0603) Vishay CRCW0603100KFKEA     |
-| R5, R6                                                                        |     2 | 1.21kΩ ±1% resistors (0805) Vishay CRCW08051K20FKEA   |
-| R5I, R6I                                                                      |     2 | 10kΩ ±1% resistors (0603) Vishay CRCW060310K0FKEA     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1, J101, J201, J301, J401, J501, J601 | 7 | 2-pin headers, 2.54mm pitch 3M 961102-6404-AR |
+| J1I | 1 | USB_ 5-pin female header Molex 54819-0519 |
+| J2-J4, J7, J8 | 5 | 3-pin headers, 2.54mm pitch 3M 961103-6404-AR |
+| J2I, J3I | 2 | Solder bridges |
+| J5, J6 | 2 | 8-pin (2 x 4) headers, 2.54mm pitch 3M 961208-6404-AR |
+| J11 | 1 | 5-pin BNC TE connector AMP 5227161-1 |
+| J100, J200, J300, J400, J500, J600, J700, J800, J900, J1000, J1100, J1200 | 12 | 4-pin headers, 2.54mm pitch 3M 961104-6404-AR |
+| Q1I | 1 | nMOS (SOT323) ON Semi NTS4001NT1G |
+| R1-R4, R101, R103, R201, R203, R301, R303, R401, R403, R501, R503, R601, R603 | 16 | 4.7kΩ ±1% resistors (0805) Vishay CRCW08054K70FKEA |
+| R1I, R7I, R8I | 3 | 330Ω ±1% resistors (0603) Vishay CRCW0603330RFKEA |
+| R2I, R3I | 2 | 24.9Ω ±1% resistors (0603) Vishay CRCW060324R9FKEA |
+| R4I | 1 | 100kΩ ±1% resistor (0603) Vishay CRCW0603100KFKEA |
+| R5, R6 | 2 | 1.21kΩ ±1% resistors (0805) Vishay CRCW08051K20FKEA |
+| R5I, R6I | 2 | 10kΩ ±1% resistors (0603) Vishay CRCW060310K0FKEA |
 
 ## MAX31790 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                       |
-|--------------------------------------------|-------|---------------------------------------------------|
-| R7-R10, R100, R200, R300, R400, R500, R600 |    10 | 0Ω ±1% resistors (0805) Vishay CRCW0805000RFKEA   |
-| R9I                                        |     1 | 2.2kΩ ±1% resistor (0603) Vishay CRCW06032K20FKEA |
-| R10I                                       |     1 | 4.7kΩ ±1% resistor (0603) Vishay CRCW06034K70FKEA |
-| R11                                        |     1 | 100Ω ±10% resistor (0805) Vishay CRCW0805100RFKEA |
-| TP1-TP5, TP22-TP28, TP40-TP57              |    30 | White test points Keystone 5012                   |
-| TP6-TP8, TP30-TP35                         |     9 | Black test points Keystone 5011                   |
-| TP29                                       |     1 | Red test point Keystone 5010                      |
-| TP37                                       |     1 | Yellow test point Keystone 5014                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7-R10, R100, R200, R300, R400, R500, R600 | 10 | 0Ω ±1% resistors (0805) Vishay CRCW0805000RFKEA |
+| R9I | 1 | 2.2kΩ ±1% resistor (0603) Vishay CRCW06032K20FKEA |
+| R10I | 1 | 4.7kΩ ±1% resistor (0603) Vishay CRCW06034K70FKEA |
+| R11 | 1 | 100Ω ±10% resistor (0805) Vishay CRCW0805100RFKEA |
+| TP1-TP5, TP22-TP28, TP40-TP57 | 30 | White test points Keystone 5012 |
+| TP6-TP8, TP30-TP35 | 9 | Black test points Keystone 5011 |
+| TP29 | 1 | Red test point Keystone 5010 |
+| TP37 | 1 | Yellow test point Keystone 5014 |
 
 ## MAX31790 EV Kit Files
 
-| FILE                      | DESCRIPTION         |
-|---------------------------|---------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX31790EVKitSoftware.EXE | Application program |
 
 Note:
@@ -118,17 +118,17 @@ Evaluates: MAX31790
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                      |
-|---------------|-------|--------------------------------------------------|
-| U1            |     1 | Fan controller (28 TQFN-EP*) Maxim MAX31790ATI+  |
-| U1I           |     1 | Current-limit switch (5 SOT70) Maxim MAX4787EXK+ |
-| U2I           |     1 | Linear regulator (5 SOT23) Maxim MAX8868EUK33+   |
-| U3I           |     1 | USB transceiver (16 TSSOP) Maxim MAX3344EEUE+    |
-| U4I           |     1 | FXMA108 Fairchild FXMA108BQX                     |
-| U5I           |     1 | PIC Microchip PIC18LF2550-I/SO                   |
-| X1            |     1 | 12pF crystal Epson C-002SH 32.7680KA-A           |
-| X1I           |     1 | 4-pin CMOS oscillator AVX KC3225A48.0000C30E00   |
-| -             |     1 | PCB: MAX31790 6 FAN CONTROLLER, 12 FAN MONITOR   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Fan controller (28 TQFN-EP*) Maxim MAX31790ATI+ |
+| U1I | 1 | Current-limit switch (5 SOT70) Maxim MAX4787EXK+ |
+| U2I | 1 | Linear regulator (5 SOT23) Maxim MAX8868EUK33+ |
+| U3I | 1 | USB transceiver (16 TSSOP) Maxim MAX3344EEUE+ |
+| U4I | 1 | FXMA108 Fairchild FXMA108BQX |
+| U5I | 1 | PIC Microchip PIC18LF2550-I/SO |
+| X1 | 1 | 12pF crystal Epson C-002SH 32.7680KA-A |
+| X1I | 1 | 4-pin CMOS oscillator AVX KC3225A48.0000C30E00 |
+| - | 1 | PCB: MAX31790 6 FAN CONTROLLER, 12 FAN MONITOR |
 
 ## Setup Procedure
 
@@ -252,24 +252,24 @@ All the startup configuration jumpers (J2-J8) are located on  the  left  side  o
 
 ## Table 1. Hardware Configurations
 
-| HARDWAREACTION                                                  | COMPONENTS                            | DESCRIPTION                                                                             |
-|-----------------------------------------------------------------|---------------------------------------|-----------------------------------------------------------------------------------------|
-| Connect user-supplied Fan1-Fan6                                 | J100, J200, J300, J400, J500, J600,   | Connect a user-supplied fan to the correct GND, VFAN, TACH, and PWM headers.            |
-| Connect user-supplied Fan7-Fan12                                | J700, J800, J900, J1000, J1100, J1200 | Connect a user-supplied fan to the correct GND, VFAN, TACH, and PWM headers.            |
-| Connect FULL_SPEED and FAN_FAIL pins to user-supplied interface | R9, R10                               | Remove resistors R9 and R10 and connect to the FULL_SPD and FAN_FAIL test points.       |
-| Connect user-supplied I 2 C interface                           | R7, R8                                | Remove resistors R7 and R8 and connect to user-supplied I 2 C interface to test points. |
-| Change startup configuration jumpers                            | J2-J8                                 | Adjust the jumper/shunt positions according to the silkscreen labels.                   |
+| HARDWAREACTION | COMPONENTS | DESCRIPTION |
+| - | - | - |
+| Connect user-supplied Fan1-Fan6 | J100, J200, J300, J400, J500, J600, | Connect a user-supplied fan to the correct GND, VFAN, TACH, and PWM headers. |
+| Connect user-supplied Fan7-Fan12 | J700, J800, J900, J1000, J1100, J1200 | Connect a user-supplied fan to the correct GND, VFAN, TACH, and PWM headers. |
+| Connect FULL_SPEED and FAN_FAIL pins to user-supplied interface | R9, R10 | Remove resistors R9 and R10 and connect to the FULL_SPD and FAN_FAIL test points. |
+| Connect user-supplied I 2 C interface | R7, R8 | Remove resistors R7 and R8 and connect to user-supplied I 2 C interface to test points. |
+| Change startup configuration jumpers | J2-J8 | Adjust the jumper/shunt positions according to the silkscreen labels. |
 
 ## Table 2. Description of LEDs
 
-| LED         | COLOR                   | DESCRIPTION                                                                                                                 |
-|-------------|-------------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| D1l (FAULT) | Red                     | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit.                                |
-| D2l (COM)   | Red                     | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received. |
-| D2l (COM)   | Off                     | Initialized: Hardware has been initialized by software.                                                                     |
-| D2l (COM)   | Red and Flashing Orange | Waiting: Hardware is powered on and waiting for the software to be opened.                                                  |
-| D6          | Red                     | FULL_SPEED: LED connected to the active-low FULL_SPEED input. LED turns red when the FULL_SPEED signal is logic-low.        |
-| D7          | Red                     | FAN_FAIL: LED connected to the active-low open-drain FAN_FAIL output. LED turns red when the FAN_FAIL signal is logic-low.  |
+| LED | COLOR | DESCRIPTION |
+| - | - | - |
+| D1l (FAULT) | Red | USB Power Fault: A fault occurred due to overvoltage limit, current limit, or thermal limit. |
+| D2l (COM) | Red | Communication: After the software has initialized the hardware, the LED flashes red when a command from the PC is received. |
+| D2l (COM) | Off | Initialized: Hardware has been initialized by software. |
+| D2l (COM) | Red and Flashing Orange | Waiting: Hardware is powered on and waiting for the software to be opened. |
+| D6 | Red | FULL_SPEED: LED connected to the active-low FULL_SPEED input. LED turns red when the FULL_SPEED signal is logic-low. |
+| D7 | Red | FAN_FAIL: LED connected to the active-low open-drain FAN_FAIL output. LED turns red when the FAN_FAIL signal is logic-low. |
 
 Evaluates: MAX31790
 
@@ -279,11 +279,11 @@ All efforts were made to ensure that each EV kit works on the first try, right o
 
 ## Table 3. Troubleshooting
 
-| SYMPTOM                                                      | CHECK                                       | SOLUTION                                                                                                                                                                                   |
-|--------------------------------------------------------------|---------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GUI indicates: Hardware not found                            | Is the LED labeled D1l red?                 | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface.                          |
-| GUI indicates: Hardware not found                            | Are any of the LEDs illuminated?            | If not, then the PCB may not be getting power from the user- supplied power supply. Verify the power-supply bias with a voltmeter, measuring from VCC to GND. Valid levels are 3V to 5.5V. |
-| GUI Status indicates : Error communicating with the MAX31790 | Slave address jumper configuration (J5, J6) | Check the current setting of the slave address jumper configurations (J5, J6) and input the resulting slave address in the Slave ID (Hex) input box, then pressing the Set button.         |
+| SYMPTOM | CHECK | SOLUTION |
+| - | - | - |
+| GUI indicates: Hardware not found | Is the LED labeled D1l red? | If yes, then the electronic fuse is in a fault state. Inspect for electrical shorts on the PCB and make sure that the PCB is not sitting on a conductive surface. |
+| GUI indicates: Hardware not found | Are any of the LEDs illuminated? | If not, then the PCB may not be getting power from the user- supplied power supply. Verify the power-supply bias with a voltmeter, measuring from VCC to GND. Valid levels are 3V to 5.5V. |
+| GUI Status indicates : Error communicating with the MAX31790 | Slave address jumper configuration (J5, J6) | Check the current setting of the slave address jumper configurations (J5, J6) and input the resulting slave address in the Slave ID (Hex) input box, then pressing the Set button. |
 
 Evaluates: MAX31790
 
@@ -319,8 +319,8 @@ Figure 7. MAX31790 EV Kit PCB Layout-Bottom
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX31790EVKIT# | EV Kit |
 
 # Denotes an RoHS-compliant device that may include lead(Pb), which is exempt under the RoHS requirements.
@@ -331,9 +331,9 @@ Evaluates: MAX31790
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 1/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -77,8 +77,8 @@ Log Data Tab
 
 ## ORDERING INFORMATION
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2786EVKIT+ | EV Kit |
 
 ## SETUP AND INSTALLATION
@@ -209,6 +209,6 @@ for  easy  import  into  a  spreadsheet.  The  most  recent  50  samples  are  d
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                          | PAGES CHANGED   |
-|-----------------|------------------------------------------------------|-----------------|
-| 10/09           | Changed the part number from DS2786K to DS2786EVKIT. | All             |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 10/09 | Changed the part number from DS2786K to DS2786EVKIT. | All |

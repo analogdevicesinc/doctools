@@ -71,21 +71,21 @@ The  MAX20474  EV  kit  is  delivered  fully  assembled  and tested.  The  MAX20
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER             | SHUNT POSITION   | FUNCTION                         |
-|--------------------|------------------|----------------------------------|
-| J1-ENABLE          | 1-2              | Enable boost controller          |
-| J2-MODE            | 1-2              | Default FPWM operation           |
-| J3-SPREAD SPECTRUM | 2-3              | Default spread spectrum disabled |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| J1-ENABLE | 1-2 | Enable boost controller |
+| J2-MODE | 1-2 | Default FPWM operation |
+| J3-SPREAD SPECTRUM | 2-3 | Default spread spectrum disabled |
 
 ## Table 2. Test Points
 
-| TEST POINT   | FUNCTION                                             |
-|--------------|------------------------------------------------------|
-| VIN_TP       | Test point for the input voltage                     |
-| LX_TP        | Test point for the switch node voltage               |
-| VOUT_TP      | Test point for the output voltage                    |
-| SIG_INJP     | Test point for positive transformer signal injection |
-| SIG_INJN     | Test point for negative transformer signal injection |
+| TEST POINT | FUNCTION |
+| - | - |
+| VIN_TP | Test point for the input voltage |
+| LX_TP | Test point for the switch node voltage |
+| VOUT_TP | Test point for the output voltage |
+| SIG_INJP | Test point for positive transformer signal injection |
+| SIG_INJN | Test point for negative transformer signal injection |
 
 ## Detailed Description
 
@@ -101,15 +101,15 @@ The ENABLE pin is an active high input. However, by con -necting ENABLE to groun
 
 ## Table 3. Test Loops
 
-| TEST LOOP   | FUNCTION                                     |
-|-------------|----------------------------------------------|
-| VIN_AV      | Test loop for V IN and AV (shorted together) |
-| V OUT       | Test loop for the output voltage             |
-| SYNC        | Test loop for the external clock             |
-| EN          | Test loop for the enable pin                 |
-| BIAS        | Test loop for the bias pin                   |
-| RESET       | Test loop for the RESET pin                  |
-| PGND (1-4)  | Test loops for power ground                  |
+| TEST LOOP | FUNCTION |
+| - | - |
+| VIN_AV | Test loop for V IN and AV (shorted together) |
+| V OUT | Test loop for the output voltage |
+| SYNC | Test loop for the external clock |
+| EN | Test loop for the enable pin |
+| BIAS | Test loop for the bias pin |
+| RESET | Test loop for the RESET pin |
+| PGND (1-4) | Test loops for power ground |
 
 disables the MAX20474. When J1 is in position 1-2, the MAX20474 is enabled. If J1 is in position 2-3 or left open, the MAX20474 is disabled.
 
@@ -131,36 +131,36 @@ For a given output voltage, the correct value of external components must be ins
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20474EVKIT# | EV KIT |
 
 #Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
 
 ## MAX20474 EV Kit Bill of Materials
 
-|   QTY | REF_DES                                          | DNI/DNP   | VALUE           | MFG PART #                                                                           | MANUFACTURER                                 | DESCRIPTION                                                                      |
-|-------|--------------------------------------------------|-----------|-----------------|--------------------------------------------------------------------------------------|----------------------------------------------|----------------------------------------------------------------------------------|
-|     1 | U1                                               | -         | MAX20474ATDA/V+ | MAX20474ATDA/V+                                                                      | MAXIM                                        | SYNCHRONOUS BOOST CONVERTER;                                                     |
-|    10 | BIAS, EN, PGND1-PGND4, RESET, SYNC, VIN_AV, VOUT | -         | MAXIMPAD        | 9020 BUSS                                                                            | WEICO WIRE                                   | WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                         |
-|     1 | C1                                               | -         | 0.1UF           | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB         | MURATA; TDK; TAIYO YUDEN; TDK                | CAP; SMT (0402); 0.1UF; 10%; 25V; X7R; CERAMIC                                   |
-|     1 | C2                                               | -         | 2.2UF           | GRM188R71A225KE15; CL10B225KP8NNN; C1608X7R1A225K080AC; C0603C225K8RAC               | MURATA; SAMSUNG; TDK; KEMET                  | CAP; SMT (0603); 2.2UF; 10%; 10V; X7R; CERAMIC                                   |
-|     1 | C3                                               | -         | 10UF            | CGA4J1X7S1C106K125; GCM21BC71C106KE35                                                | TDK; MURATA                                  | CAP; SMT (0805); 10UF; 10%; 16V; X7S; CERAMIC                                    |
-|     2 | C4, C12                                          | -         | 0.22UF          | CGA3E3X7R1H224K080AB                                                                 | TDK                                          | CAP; SMT (0603); 0.22UF; 10%; 50V; X7R; CERAMIC                                  |
-|     1 | C7                                               | -         | 22UF            | GRM32ER71E226KE15; CL32B226KAJNFN; CL32B226KAJNNW; TMK325B7226KM; C1210C226K3RAC7210 | MURATA; SAMSUNG; SAMSUNG; TAIYO YUDEN; KEMET | CAP; SMT (1210); 22UF; 10%; 25V; X7R; CERAMIC                                    |
-|     1 | C9                                               | -         | 10UF            | GRM188R6YA106MA73                                                                    | MURATA                                       | CAP; SMT (0603); 10UF; 20%; 35V; X5R; CERAMIC                                    |
-|     1 | C10                                              | -         | 470UF           | T530X477M006ATE004; 6THB470M                                                         | KEMET; PANASONIC                             | CAP; SMT (7343-43); 470UF; 20%; 6.3V; POLYMER                                    |
-|     3 | J1-J3                                            | -         | PEC03SAAN       | PEC03SAAN                                                                            | SULLINS                                      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                        |
-|     1 | L1                                               | -         | 1UH             | TFM252012ALMA1R0MTAA                                                                 | TDK                                          | INDUCTOR; SMT; THIN FILM; 1UH; 20%; 4.1A                                         |
-|     3 | LX_TP, VIN_TP, VOUT_TP                           | -         | N/A             | 5005                                                                                 | KEYSTONE                                     | TEST POINT;BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;    |
-|     4 | PGND5, PGND6, VIN_PLUG, VOUT_PLUG                | -         | 108-0740-001    | 108-0740-001                                                                         | EMERSON NETWORK POWER                        | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                         |
-|     1 | R1                                               | -         | 10K             | CRCW060310K0JN;ERJ-3GEYJ103                                                          | VISHAY DALE; PANASONIC                       | RES; SMT (0603); 10K; 5%; +/-200PPM/DEGK; 0.1000W                                |
-|     1 | R2                                               | -         | 10              | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0                                         | VISHAY DALE; ROHM                            | RES; SMT (0603); 10; 1%; +/-100PPM/DEGC; 0.1000W                                 |
-|     1 | R3                                               | -         | 90.9K           | ERJ-3EKF9092                                                                         | PANASONIC                                    | RES; SMT (0603); 90.9K; 1%; +/-100PPM/DEGC; 0.1000W                              |
-|     1 | R4                                               | -         | 6.49K           | CRCW06036K49FK; ERJ-3EKF6491                                                         | VISHAY DALE; PANASONIC                       | RES; SMT (0603); 6.49K; 1%; +/-100PPM/DEGC; 0.1000W                              |
-|     2 | SIG_INJN, SIG_INJP                               | -         | N/A             | 5007                                                                                 | KEYSTONE                                     | TEST POINT; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|     0 | C5, C6, C8                                       | DNP       | 22UF            | GRM32ER71E226KE15; CL32B226KAJNFN; CL32B226KAJNNW; TMK325B7226KM; C1210C226K3RAC7210 | MURATA; SAMSUNG; SAMSUNG; TAIYO YUDEN; KEMET | CAP; SMT (1210); 22UF; 10%; 25V; X7R; CERAMIC                                    |
-|     0 | C11                                              | DNP       | 1PF             | CL10C010BBNC; C1608C0G1H010B                                                         | SAMSUNG ELECTRONICS; TDK                     | CAP; SMT (0603); 1PF; 50V; C0G; CERAMIC                                          |
+| QTY | REF_DES | DNI/DNP | VALUE | MFG PART # | MANUFACTURER | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | U1 | - | MAX20474ATDA/V+ | MAX20474ATDA/V+ | MAXIM | SYNCHRONOUS BOOST CONVERTER; |
+| 10 | BIAS, EN, PGND1-PGND4, RESET, SYNC, VIN_AV, VOUT | - | MAXIMPAD | 9020 BUSS | WEICO WIRE | WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| 1 | C1 | - | 0.1UF | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB | MURATA; TDK; TAIYO YUDEN; TDK | CAP; SMT (0402); 0.1UF; 10%; 25V; X7R; CERAMIC |
+| 1 | C2 | - | 2.2UF | GRM188R71A225KE15; CL10B225KP8NNN; C1608X7R1A225K080AC; C0603C225K8RAC | MURATA; SAMSUNG; TDK; KEMET | CAP; SMT (0603); 2.2UF; 10%; 10V; X7R; CERAMIC |
+| 1 | C3 | - | 10UF | CGA4J1X7S1C106K125; GCM21BC71C106KE35 | TDK; MURATA | CAP; SMT (0805); 10UF; 10%; 16V; X7S; CERAMIC |
+| 2 | C4, C12 | - | 0.22UF | CGA3E3X7R1H224K080AB | TDK | CAP; SMT (0603); 0.22UF; 10%; 50V; X7R; CERAMIC |
+| 1 | C7 | - | 22UF | GRM32ER71E226KE15; CL32B226KAJNFN; CL32B226KAJNNW; TMK325B7226KM; C1210C226K3RAC7210 | MURATA; SAMSUNG; SAMSUNG; TAIYO YUDEN; KEMET | CAP; SMT (1210); 22UF; 10%; 25V; X7R; CERAMIC |
+| 1 | C9 | - | 10UF | GRM188R6YA106MA73 | MURATA | CAP; SMT (0603); 10UF; 20%; 35V; X5R; CERAMIC |
+| 1 | C10 | - | 470UF | T530X477M006ATE004; 6THB470M | KEMET; PANASONIC | CAP; SMT (7343-43); 470UF; 20%; 6.3V; POLYMER |
+| 3 | J1-J3 | - | PEC03SAAN | PEC03SAAN | SULLINS | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 1 | L1 | - | 1UH | TFM252012ALMA1R0MTAA | TDK | INDUCTOR; SMT; THIN FILM; 1UH; 20%; 4.1A |
+| 3 | LX_TP, VIN_TP, VOUT_TP | - | N/A | 5005 | KEYSTONE | TEST POINT;BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 4 | PGND5, PGND6, VIN_PLUG, VOUT_PLUG | - | 108-0740-001 | 108-0740-001 | EMERSON NETWORK POWER | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |
+| 1 | R1 | - | 10K | CRCW060310K0JN;ERJ-3GEYJ103 | VISHAY DALE; PANASONIC | RES; SMT (0603); 10K; 5%; +/-200PPM/DEGK; 0.1000W |
+| 1 | R2 | - | 10 | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0 | VISHAY DALE; ROHM | RES; SMT (0603); 10; 1%; +/-100PPM/DEGC; 0.1000W |
+| 1 | R3 | - | 90.9K | ERJ-3EKF9092 | PANASONIC | RES; SMT (0603); 90.9K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 1 | R4 | - | 6.49K | CRCW06036K49FK; ERJ-3EKF6491 | VISHAY DALE; PANASONIC | RES; SMT (0603); 6.49K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 2 | SIG_INJN, SIG_INJP | - | N/A | 5007 | KEYSTONE | TEST POINT; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 0 | C5, C6, C8 | DNP | 22UF | GRM32ER71E226KE15; CL32B226KAJNFN; CL32B226KAJNNW; TMK325B7226KM; C1210C226K3RAC7210 | MURATA; SAMSUNG; SAMSUNG; TAIYO YUDEN; KEMET | CAP; SMT (1210); 22UF; 10%; 25V; X7R; CERAMIC |
+| 0 | C11 | DNP | 1PF | CL10C010BBNC; C1608C0G1H010B | SAMSUNG ELECTRONICS; TDK | CAP; SMT (0603); 1PF; 50V; C0G; CERAMIC |
 
 ## MAX20474 EV Kit Schematic
 
@@ -202,9 +202,9 @@ MAX20474 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 7/21            | Release for Market Intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/21 | Release for Market Intro | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

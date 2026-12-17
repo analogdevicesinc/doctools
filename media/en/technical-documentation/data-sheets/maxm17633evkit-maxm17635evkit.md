@@ -135,26 +135,26 @@ Use  of  EMI  filter  components  as  shown  in  the  EV  kits schematic  result
 
 ## Table 1. EN/UVLO Jumper Description (JU101, JU201 and JU301)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                                                                     | OUTPUT                                               |
-|------------------|-----------------------------------------------------------------------------------------------------------------|------------------------------------------------------|
-| Not installed*   | Connected to the center nodes of the respective resistor-dividers (R101 and R102, R201 and R202, R301 and R302) | Programmed to startup at desired input-voltage level |
-| 1-2              | Connected to VIN                                                                                                | Enabled when input-voltage is above 1.215V           |
-| 2-3              | Connected to GND                                                                                                | Disabled                                             |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| Not installed* | Connected to the center nodes of the respective resistor-dividers (R101 and R102, R201 and R202, R301 and R302) | Programmed to startup at desired input-voltage level |
+| 1-2 | Connected to VIN | Enabled when input-voltage is above 1.215V |
+| 2-3 | Connected to GND | Disabled |
 
 ## Table 2. MODE/SYNC Jumper Description (JU102, JU202, JU302)
 
-| SHUNT POSITION   | MODE/ SYNC PIN    | MODE                  |
-|------------------|-------------------|-----------------------|
-| Not installed*   | Unconnected       | PFM mode of operation |
-| 1-2              | Connected to V CC | DCM mode of operation |
-| 2-3              | Connected to GND  | PWM mode of operation |
+| SHUNT POSITION | MODE/ SYNC PIN | MODE |
+| - | - | - |
+| Not installed* | Unconnected | PFM mode of operation |
+| 1-2 | Connected to V CC | DCM mode of operation |
+| 2-3 | Connected to GND | PWM mode of operation |
 
 ## Table 3. EXTVCC Jumper Description (JU203)
 
-| SHUNT POSITION   | MODE/SYNC PIN     | MODE                                                 |
-|------------------|-------------------|------------------------------------------------------|
-| 1-2*             | Connected to VOUT | Internal LDO is driven from the output of the module |
-| 2-3              | Connected to GND  | Internal LDO is driven from the input of the module  |
+| SHUNT POSITION | MODE/SYNC PIN | MODE |
+| - | - | - |
+| 1-2* | Connected to VOUT | Internal LDO is driven from the output of the module |
+| 2-3 | Connected to GND | Internal LDO is driven from the input of the module |
 
 ## MAXM17633/MAXM17634/ MAXM17635 Evaluation Kits
 
@@ -282,13 +282,13 @@ RE 30MHz-1GHz\_0-360Deg\_90Deg step\_1-4mtr Height\_Quick Scan\_Config 4.TIL
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Murata Americas | www.murata.com    |
-| Vishay          | www.vishay.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Vishay | www.vishay.com |
 | Panasonic Corp. | www.panasonic.com |
-| Bourns Inc.     | www.bourns.com    |
-| TDK Corp.       | www.tdk.com       |
+| Bourns Inc. | www.bourns.com |
+| TDK Corp. | www.tdk.com |
 
 Note: Indicate that you are using the MAXM17633/ MAXM17634/MAXM17635 modules when contacting these component suppliers.
 
@@ -316,8 +316,8 @@ RE 30MHz-1GHz\_0-360deg\_90 dge step\_1-4 mtr height\_Quick Scan\_MAXM17635\_Tes
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM17633EVKIT# | EV Kit |
 | MAXM17634EVKIT# | EV Kit |
 | MAXM17635EVKIT# | EV Kit |
@@ -330,37 +330,37 @@ Final\_ScanV
 
 uSLIC is a trademark of Maxim Integrated Products, Inc.
 
-|   ITEM QTY | DESIGNATOR                                                                | DESCRIPTION                                              | MANUFACTURER PART NO.      |
-|------------|---------------------------------------------------------------------------|----------------------------------------------------------|----------------------------|
-|          1 | 3 C101, C201, C301                                                        | 10µF±20%, 50V, Aluminimum-Electrolytic Capacitor         | Panasonic EEE-TG1H100P     |
-|          2 | 3 C102, C202, C302                                                        | 4.7µF±10%, 50V, X7R ceramic capacitor (1206)             | Murata GRM31CR71H475KA12   |
-|          3 | 6 C103, C108, C203, C208, C303, C308                                      | 0.1µF±10%, 100V, X7R ceramic capacitor (0603)            | Murata GRM188R72A104KA35   |
-|          4 | 12 C104, C107, C112, C116, C204, C207, C212, C216, C304, C307, C312, C316 | 220pF±10%, 100V, X7R ceramic capacitor (0402)            | Murata GRM155R72A221KA01   |
-|          5 | 3 C105, C205, C305                                                        | 2.2µF±10%, 6.3V, X7R ceramic capacitor (0603)            | Murata GRM188R70J225KE15   |
-|          6 | 3 C106, C206, C306                                                        | 5600pF±10%, 25V, X7R ceramic capacitor (0402)            | Murata GRM155R71E562KA01   |
-|          7 | 3 C111, C211, C311                                                        | 0.1µF±10%, 50V, X7R ceramic capacitor (0402)             | Murata GRM155R71H104KE14   |
-|          8 | 6 C113, C115, C213, C215, C313, C315                                      | 0.1µF±10%, 25V, X7R ceramic capacitor (0402)             | Murata GRM155R71E104KE14   |
-|          9 | 1 C114                                                                    | 47µF±10%, 10V, X7R ceramic capacitor (1210)              | Murata GRM32ER71A476KE15   |
-|         10 | 1 C214                                                                    | 22µF±10%, 25V, X7R ceramic capacitor (1210)              | Murata GRM32ER71E226KE15   |
-|         11 | 1 C314                                                                    | 10µF±10%, 50V, X7R ceramic capacitor (1210)              | Murata GRM32ER71H106KA12   |
-|         12 | 3 R101, R201, R301                                                        | 3.32MΩ ±1% resistor (0402)                               | Vishay Dale CRCW04023M32FK |
-|         13 | 1 R102                                                                    | 1.43MΩ ±1% resistor (0402)                               | Vishay Dale CRCW04021M43FK |
-|         14 | 1 R103                                                                    | 24.3kΩ ±1% resistor (0402)                               | Vishay Dale CRCW040224K3FK |
-|         15 | 4 R104, R204, R303, R304                                                  | 10kΩ ±1% resistor (0402)                                 | Vishay Dale CRCW040210K0FK |
-|         16 | 1 R202                                                                    | 787kΩ ±1% resistor (0402)                                | Vishay Dale CRCW0402787KFK |
-|         17 | 1 R203                                                                    | 19.1kΩ ±1% resistor (0402)                               | Vishay Dale CRCW040219K1FK |
-|         18 | 1 R302                                                                    | 267kΩ ±1% resistor (0402)                                | Vishay Dale CRCW0402267KFK |
-|         19 | 1 R305                                                                    | 453kΩ ±1% resistor (0402)                                | Vishay Dale CRCW0402453KFK |
-|         20 | 1 R306                                                                    | 36.5kΩ ±1% resistor (0402)                               | Vishay Dale CRCW040236K5FK |
-|         21 | 1 U101                                                                    | MAXM17633, 24-pin uSLIC™ Step down Power Module          | Maxim MAXM17633AMG+        |
-|         22 | 1 U201                                                                    | MAXM17634, 24-pin uSLIC™ Step down Power Module          | Maxim MAXM17634AMG+        |
-|         23 | 1 U301                                                                    | MAXM17635, 24-pin uSLIC™ Step down Power Module          | Maxim MAXM17635AMG+        |
-|         24 | 2 C109, C209                                                              | OPTIONAL: 0.22µF±10%, 100V, X7R ceramic capacitor (1206) | TDK C3216X7R2A224K115AA    |
-|         25 | 1 C309                                                                    | OPTIONAL: 0.1µF±10%, 100V, X7R ceramic capacitor (1206)  | Murata GRM319R72A104KA01   |
-|         26 | 2 L101, L201                                                              | OPTIONAL: 22µH Ferrite Wirewound Inductor                | Bourns SRN4018-220M        |
-|         27 | 1 L301                                                                    | OPTIONAL: 10µH Ferrite Wirewound Inductor                | Bourns SRN4018-100M        |
-|         28 | 3 C110, C210, C310                                                        | Package Outline 1206 capacitor                           | OPEN                       |
-|         29 | 2 R105, R205                                                              | Package Outline 0402 resistor                            | OPEN                       |
+| ITEM QTY | DESIGNATOR | DESCRIPTION | MANUFACTURER PART NO. |
+| - | - | - | - |
+| 1 | 3 C101, C201, C301 | 10µF±20%, 50V, Aluminimum-Electrolytic Capacitor | Panasonic EEE-TG1H100P |
+| 2 | 3 C102, C202, C302 | 4.7µF±10%, 50V, X7R ceramic capacitor (1206) | Murata GRM31CR71H475KA12 |
+| 3 | 6 C103, C108, C203, C208, C303, C308 | 0.1µF±10%, 100V, X7R ceramic capacitor (0603) | Murata GRM188R72A104KA35 |
+| 4 | 12 C104, C107, C112, C116, C204, C207, C212, C216, C304, C307, C312, C316 | 220pF±10%, 100V, X7R ceramic capacitor (0402) | Murata GRM155R72A221KA01 |
+| 5 | 3 C105, C205, C305 | 2.2µF±10%, 6.3V, X7R ceramic capacitor (0603) | Murata GRM188R70J225KE15 |
+| 6 | 3 C106, C206, C306 | 5600pF±10%, 25V, X7R ceramic capacitor (0402) | Murata GRM155R71E562KA01 |
+| 7 | 3 C111, C211, C311 | 0.1µF±10%, 50V, X7R ceramic capacitor (0402) | Murata GRM155R71H104KE14 |
+| 8 | 6 C113, C115, C213, C215, C313, C315 | 0.1µF±10%, 25V, X7R ceramic capacitor (0402) | Murata GRM155R71E104KE14 |
+| 9 | 1 C114 | 47µF±10%, 10V, X7R ceramic capacitor (1210) | Murata GRM32ER71A476KE15 |
+| 10 | 1 C214 | 22µF±10%, 25V, X7R ceramic capacitor (1210) | Murata GRM32ER71E226KE15 |
+| 11 | 1 C314 | 10µF±10%, 50V, X7R ceramic capacitor (1210) | Murata GRM32ER71H106KA12 |
+| 12 | 3 R101, R201, R301 | 3.32MΩ ±1% resistor (0402) | Vishay Dale CRCW04023M32FK |
+| 13 | 1 R102 | 1.43MΩ ±1% resistor (0402) | Vishay Dale CRCW04021M43FK |
+| 14 | 1 R103 | 24.3kΩ ±1% resistor (0402) | Vishay Dale CRCW040224K3FK |
+| 15 | 4 R104, R204, R303, R304 | 10kΩ ±1% resistor (0402) | Vishay Dale CRCW040210K0FK |
+| 16 | 1 R202 | 787kΩ ±1% resistor (0402) | Vishay Dale CRCW0402787KFK |
+| 17 | 1 R203 | 19.1kΩ ±1% resistor (0402) | Vishay Dale CRCW040219K1FK |
+| 18 | 1 R302 | 267kΩ ±1% resistor (0402) | Vishay Dale CRCW0402267KFK |
+| 19 | 1 R305 | 453kΩ ±1% resistor (0402) | Vishay Dale CRCW0402453KFK |
+| 20 | 1 R306 | 36.5kΩ ±1% resistor (0402) | Vishay Dale CRCW040236K5FK |
+| 21 | 1 U101 | MAXM17633, 24-pin uSLIC™ Step down Power Module | Maxim MAXM17633AMG+ |
+| 22 | 1 U201 | MAXM17634, 24-pin uSLIC™ Step down Power Module | Maxim MAXM17634AMG+ |
+| 23 | 1 U301 | MAXM17635, 24-pin uSLIC™ Step down Power Module | Maxim MAXM17635AMG+ |
+| 24 | 2 C109, C209 | OPTIONAL: 0.22µF±10%, 100V, X7R ceramic capacitor (1206) | TDK C3216X7R2A224K115AA |
+| 25 | 1 C309 | OPTIONAL: 0.1µF±10%, 100V, X7R ceramic capacitor (1206) | Murata GRM319R72A104KA01 |
+| 26 | 2 L101, L201 | OPTIONAL: 22µH Ferrite Wirewound Inductor | Bourns SRN4018-220M |
+| 27 | 1 L301 | OPTIONAL: 10µH Ferrite Wirewound Inductor | Bourns SRN4018-100M |
+| 28 | 3 C110, C210, C310 | Package Outline 1206 capacitor | OPEN |
+| 29 | 2 R105, R205 | Package Outline 0402 resistor | OPEN |
 
 ## MAXM17633/MAXM17634/MAXM17635 EV Kit Schematics
 
@@ -418,9 +418,9 @@ MAXM17633/MAXM17634/MAXM17635 EV Kits-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/19           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

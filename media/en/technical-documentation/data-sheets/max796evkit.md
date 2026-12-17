@@ -31,8 +31,8 @@ The MAX796 EV kit can be used to evaluate the MAX799 IC by replacing the IC and 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| EV KIT         | V OUT           | BOARD TYPE    |
-|----------------|-----------------|---------------|
+| EV KIT | V OUT | BOARD TYPE |
+| - | - | - |
 | MAX796EVKIT-SO | +5V/+15V (dual) | Surface Mount |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_MAX796 EV Kit
@@ -45,31 +45,31 @@ The MAX796 EV kit can be used to evaluate the MAX799 IC by replacing the IC and 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                |
-|---------------|-------|------------------------------------------------------------------------------------------------------------|
-| C1, C11       |     2 | 22µF, 35V low-ESR capacitors AVX TPSE226M035R0300 Sprague 595D226X0035R2T                                  |
-| C2, C21       |     2 | 220µF, 10V low-ESR capacitors 0.075 Ω max Sprague 594D227X0010R2T                                          |
-| C3, C8        |     2 | 0.1µF ceramic capacitors                                                                                   |
-| C4            |     1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2T                                                      |
-| C5            |     1 | 0.33µF ceramic capacitor                                                                                   |
-| C6            |     1 | 0.01µF ceramic capacitor                                                                                   |
-| C7            |     1 | 22µF, 25V low-ESR capacitor AVX TPSD226M025D0200 Sprague 595D226X0025D2T                                   |
-| C9            |     1 | 4700pF ceramic capacitor                                                                                   |
-| C10           |     0 | Leave this site empty                                                                                      |
-| D1            |     1 | 1A, 40V Schottky diode Motorola MBRS140T3 Nihon EC10QS04 International Rectifier 10BQ040                   |
-| D2            |     1 | 100mA, 30V Schottky diode Central Semiconductor CMPSH-3 Motorola MBR0530                                   |
-| D3            |     1 | 1A, 100V fast-recovery diode Nihon EC11FS1 Motorola MBRS1100T3                                             |
-| D4            |     1 | 250mW, 18V zener diode Central Semiconductor CMPZ5248B Motorola MMBZ5248B                                  |
-| Q1, Q2        |     2 | 5A, 30V logic-level N-channel MOSFETs Motorola MMSF5N03HD International Rectifier IRF7201 Siliconix Si9410 |
-| R1            |     1 | 0.020 Ω sense resistor Dale WSL-2010-R020-F IRC LR2010-R020-F                                              |
-| R2            |     1 | 210k Ω , 1% resistor                                                                                       |
-| R3            |     1 | 49.9k Ω , 1% resistor                                                                                      |
-| R4, R5        |     0 | Leave these sites open                                                                                     |
-| R6            |     1 | 22 Ω , 5% resistor                                                                                         |
-| R7            |     1 | 100k Ω , 5% resistor                                                                                       |
-| R8            |     1 | 1M Ω , 5% resistor                                                                                         |
-| T1            |     1 | Transformer (1:2.2 turns ratio) Dale LPE-6562-A092 Transpower TTI-5870                                     |
-| U1            |     1 | Maxim MAX796CSE                                                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C11 | 2 | 22µF, 35V low-ESR capacitors AVX TPSE226M035R0300 Sprague 595D226X0035R2T |
+| C2, C21 | 2 | 220µF, 10V low-ESR capacitors 0.075 Ω max Sprague 594D227X0010R2T |
+| C3, C8 | 2 | 0.1µF ceramic capacitors |
+| C4 | 1 | 4.7µF, 16V tantalum capacitor Sprague 595D475X0016A2T |
+| C5 | 1 | 0.33µF ceramic capacitor |
+| C6 | 1 | 0.01µF ceramic capacitor |
+| C7 | 1 | 22µF, 25V low-ESR capacitor AVX TPSD226M025D0200 Sprague 595D226X0025D2T |
+| C9 | 1 | 4700pF ceramic capacitor |
+| C10 | 0 | Leave this site empty |
+| D1 | 1 | 1A, 40V Schottky diode Motorola MBRS140T3 Nihon EC10QS04 International Rectifier 10BQ040 |
+| D2 | 1 | 100mA, 30V Schottky diode Central Semiconductor CMPSH-3 Motorola MBR0530 |
+| D3 | 1 | 1A, 100V fast-recovery diode Nihon EC11FS1 Motorola MBRS1100T3 |
+| D4 | 1 | 250mW, 18V zener diode Central Semiconductor CMPZ5248B Motorola MMBZ5248B |
+| Q1, Q2 | 2 | 5A, 30V logic-level N-channel MOSFETs Motorola MMSF5N03HD International Rectifier IRF7201 Siliconix Si9410 |
+| R1 | 1 | 0.020 Ω sense resistor Dale WSL-2010-R020-F IRC LR2010-R020-F |
+| R2 | 1 | 210k Ω , 1% resistor |
+| R3 | 1 | 49.9k Ω , 1% resistor |
+| R4, R5 | 0 | Leave these sites open |
+| R6 | 1 | 22 Ω , 5% resistor |
+| R7 | 1 | 100k Ω , 5% resistor |
+| R8 | 1 | 1M Ω , 5% resistor |
+| T1 | 1 | Transformer (1:2.2 turns ratio) Dale LPE-6562-A092 Transpower TTI-5870 |
+| U1 | 1 | Maxim MAX796CSE |
 
 See Table 2 in the MAX796/MAX797/MAX799 data sheet for component supplier phone/fax numbers.
 
@@ -87,20 +87,20 @@ Jumper J3 comes installed for 300kHz operation. Component values may need to be 
 
 ## Table 1. Pull-Up/Down Resistors
 
-| RESISTOR   | FUNCTION                                                                      |
-|------------|-------------------------------------------------------------------------------|
-| R4, R5     | Adjustable-mode resistor dividers, not installed. V OUT = 2.505V (1 + R4/R5). |
-| R6         | Current-sense noise filter resistor (optional).                               |
-| R7         | 100k Ω SYNC pull-up resistor, usually short- ed out (SYNC to REF).            |
-| R8         | 1M Ω SHDN pull-down resistor, usually short- ed out (SHDN to V+).             |
+| RESISTOR | FUNCTION |
+| - | - |
+| R4, R5 | Adjustable-mode resistor dividers, not installed. V OUT = 2.505V (1 + R4/R5). |
+| R6 | Current-sense noise filter resistor (optional). |
+| R7 | 100k Ω SYNC pull-up resistor, usually short- ed out (SYNC to REF). |
+| R8 | 1M Ω SHDN pull-down resistor, usually short- ed out (SHDN to V+). |
 
 ## Table 2. Jumper Connections
 
-| JUMPER   | FUNCTION                                                              |
-|----------|-----------------------------------------------------------------------|
-| J1       | On/off control. Remove to force shutdown mode.                        |
-| J2       | Output voltage select. Install in position 1-2 for 5V, 2-3 for 3.3V.  |
-| J3       | Frequency select. Install in position 1-2 for 300kHz, 2-3 for 150kHz. |
+| JUMPER | FUNCTION |
+| - | - |
+| J1 | On/off control. Remove to force shutdown mode. |
+| J2 | Output voltage select. Install in position 1-2 for 5V, 2-3 for 3.3V. |
+| J3 | Frequency select. Install in position 1-2 for 300kHz, 2-3 for 150kHz. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

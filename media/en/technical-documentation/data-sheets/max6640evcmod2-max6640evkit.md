@@ -19,11 +19,11 @@ The MAX6640EVKIT can also evaluate the MAX6639. Order a free sample of the MAX66
 
 ## Component List
 
-| PART         |   QTY | DESCRIPTION                              |
-|--------------|-------|------------------------------------------|
-| MAX6640EVKIT |     1 | MAX6640 evaluation kit                   |
-| CMOD232      |     1 | SMBus/I 2 C interface board              |
-| AC adapter   |     1 | 9VDC at 200mA (powers the CMOD232 board) |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6640EVKIT | 1 | MAX6640 evaluation kit |
+| CMOD232 | 1 | SMBus/I 2 C interface board |
+| AC adapter | 1 | 9VDC at 200mA (powers the CMOD232 board) |
 
 SMBus is a trademark of Intel Corp.
 
@@ -39,29 +39,29 @@ SMBus is a trademark of Intel Corp.
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | SMBus INTERFACE TYPE   |
-|----------------|--------------|------------------------|
-| MAX6640EVKIT   | 0°C to +70°C | Not included           |
-| MAX6640EVCMOD2 | 0°C to +70°C | CMOD232                |
+| PART | TEMP RANGE | SMBus INTERFACE TYPE |
+| - | - | - |
+| MAX6640EVKIT | 0°C to +70°C | Not included |
+| MAX6640EVCMOD2 | 0°C to +70°C | CMOD232 |
 
 Note: The MAX6640 EV kit software is provided with the MAX6640EVKIT. However, the CMOD232 board is required to interface the EV kit to the computer when using the software.
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                 |
-|--------------------|-------|---------------------------------------------------------------------------------------------|
-| C1                 |     1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01 TDK C1608X7R1C104K   |
-| C2, C3             |     2 | 2200pF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H222K TDK C1608X7R1H222K    |
-| J1, J2             |     2 | 3-pin headers, 0.1in pitch, vertical, friction lock                                         |
-| J3                 |     1 | 2 x 10 right-angle female receptacle Methode Electronics RS2R-20-G SamTec SSW-110-02-S-D-RA |
-| JU1                |     0 | Not installed                                                                               |
-| JU2, JU3, JU4, JU5 |     0 | Not installed                                                                               |
-| N1, N2             |     2 | n-channel MOSFET, 1.4A, 30V, SOT23 Fairchild NDS351AN                                       |
-| Q1, Q2             |     2 | 2N3906-type pnp transistor, SOT23 Central Semiconductor CMPT3906 Diodes, Inc. MMBT3906      |
-| R1                 |     1 | 47 Ω ±5% resistor (0603)                                                                    |
-| R2, R4             |     2 | 4.7k Ω ± 5% resistors (0603)                                                                |
-| R3, R5-R11         |     8 | 10k Ω ± 5% resistors (0603)                                                                 |
-| U1                 |     1 | MAX6640AEE (16-pin QSOP)                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01 TDK C1608X7R1C104K |
+| C2, C3 | 2 | 2200pF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H222K TDK C1608X7R1H222K |
+| J1, J2 | 2 | 3-pin headers, 0.1in pitch, vertical, friction lock |
+| J3 | 1 | 2 x 10 right-angle female receptacle Methode Electronics RS2R-20-G SamTec SSW-110-02-S-D-RA |
+| JU1 | 0 | Not installed |
+| JU2, JU3, JU4, JU5 | 0 | Not installed |
+| N1, N2 | 2 | n-channel MOSFET, 1.4A, 30V, SOT23 Fairchild NDS351AN |
+| Q1, Q2 | 2 | 2N3906-type pnp transistor, SOT23 Central Semiconductor CMPT3906 Diodes, Inc. MMBT3906 |
+| R1 | 1 | 47 Ω ±5% resistor (0603) |
+| R2, R4 | 2 | 4.7k Ω ± 5% resistors (0603) |
+| R3, R5-R11 | 8 | 10k Ω ± 5% resistors (0603) |
+| U1 | 1 | MAX6640AEE (16-pin QSOP) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -75,13 +75,13 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          | WEBSITE               |
-|-------------------------|--------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes, Inc.            | 805-446-4800 | 805-446-4850 | www.diodes.com        |
-| Fairchild Semiconductor | 888-522-5372 | -            | www.fairchildsemi.com |
-| Murata                  | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| TDK                     | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes, Inc. | 805-446-4800 | 805-446-4850 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | - | www.fairchildsemi.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX6640 when contacting these manufacturers.
 
@@ -139,21 +139,21 @@ The MAX6640 remote temperature sensor is optimized for use with a diode-connecte
 
 Table 1. Global Configuration Register Checkboxes
 
-|   BIT | NAME                             | STATE      | DESCRIPTION                                                                                                                                                              |
-|-------|----------------------------------|------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | STOP                             | Checked    | Places the MAX6640 in software standby mode.                                                                                                                             |
-|     7 | STOP                             | Unchecked* | Places the MAX6640 in operational mode.                                                                                                                                  |
-|     6 | POR                              | Checked    | Resets all registers to their default values including the global configuration register. After selecting the POR checkbox, the checkbox returns to the unchecked state. |
-|     6 | POR                              | Unchecked* | Normal operation.                                                                                                                                                        |
-|     5 | SMB Timeout Enabled              | Checked*   | Enables the SMBus timeout.                                                                                                                                               |
-|     5 | SMB Timeout Enabled              | Unchecked  | Disables the SMBus timeout, as well as alert response, thus providing true I 2 C compatibility.                                                                          |
-|     4 | Channel 2 Source = Local         | Checked*   | The local sensor on the MAX6640 is the source for channel 2.                                                                                                             |
-|     4 | Channel 2 Source = Local         | Unchecked  | The remote sensor connected to DXP2 is the source for channel 2.                                                                                                         |
-|     3 | High-Freq Enabled (MAX6639 only) | Checked    | Enables high-frequency PWM output on the MAX6639.                                                                                                                        |
-|     3 | High-Freq Enabled (MAX6639 only) | Unchecked  | Enables low-frequency PWM output.                                                                                                                                        |
-|     2 | Reserved                         | NA         | Not used.                                                                                                                                                                |
-|     1 | Reserved                         | NA         | Not used.                                                                                                                                                                |
-|     0 | Reserved                         | NA         | Not used.                                                                                                                                                                |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | STOP | Checked | Places the MAX6640 in software standby mode. |
+| 7 | STOP | Unchecked* | Places the MAX6640 in operational mode. |
+| 6 | POR | Checked | Resets all registers to their default values including the global configuration register. After selecting the POR checkbox, the checkbox returns to the unchecked state. |
+| 6 | POR | Unchecked* | Normal operation. |
+| 5 | SMB Timeout Enabled | Checked* | Enables the SMBus timeout. |
+| 5 | SMB Timeout Enabled | Unchecked | Disables the SMBus timeout, as well as alert response, thus providing true I 2 C compatibility. |
+| 4 | Channel 2 Source = Local | Checked* | The local sensor on the MAX6640 is the source for channel 2. |
+| 4 | Channel 2 Source = Local | Unchecked | The remote sensor connected to DXP2 is the source for channel 2. |
+| 3 | High-Freq Enabled (MAX6639 only) | Checked | Enables high-frequency PWM output on the MAX6639. |
+| 3 | High-Freq Enabled (MAX6639 only) | Unchecked | Enables low-frequency PWM output. |
+| 2 | Reserved | NA | Not used. |
+| 1 | Reserved | NA | Not used. |
+| 0 | Reserved | NA | Not used. |
 
 * POR state.
 
@@ -195,39 +195,39 @@ Read the status by clicking on the Read Status button.
 
 ## Table 2. Mask Register Checkboxes
 
-|   BIT | NAME                 | STATE      | DESCRIPTION                                              |
-|-------|----------------------|------------|----------------------------------------------------------|
-|     7 | Channel 1 ALERT Mask | Checked    | Disables the channel 1 ALERT interrupts.                 |
-|     7 | Channel 1 ALERT Mask | Unchecked* | Enables the channel 1 ALERT interrupts.                  |
-|     6 | Channel 2 ALERT Mask | Checked    | Disables the channel 2 ALERT interrupts.                 |
-|     6 | Channel 2 ALERT Mask | Unchecked* | Enables the channel 2 ALERT interrupts.                  |
-|     5 | Channel 1 OT Mask    | Checked    | Prevents OT from being asserted by a channel 1 fault.    |
-|     5 | Channel 1 OT Mask    | Unchecked* | Allows OT to be asserted by a channel 1 fault.           |
-|     4 | Channel 2 OT Mask    | Checked    | Prevents OT from being asserted by a channel 2 fault.    |
-|     4 | Channel 2 OT Mask    | Unchecked* | Allows OT to be asserted by a channel 2 fault.           |
-|     3 | Channel 1 THERM Mask | Checked    | Prevents THERM from being asserted by a channel 1 fault. |
-|     3 | Channel 1 THERM Mask | Unchecked* | Allows THERM to be asserted by a channel 1 fault.        |
-|     2 | Channel 2 THERM Mask | Checked    | Prevents THERM from being asserted by a channel 2 fault. |
-|     2 | Channel 2 THERM Mask | Unchecked* | Allows THERM to be asserted by a channel 2 fault.        |
-|     1 | FAN 1 Fault Mask     | Checked*   | Prevents FANFAIL from being asserted by a fan 1 fault.   |
-|     1 | FAN 1 Fault Mask     | Unchecked  | Allows FANFAIL to be asserted by a fan 1 fault.          |
-|     0 | FAN 2 Fault Mask     | Checked*   | Prevents FANFAIL from being asserted by a fan 2 fault.   |
-|     0 | FAN 2 Fault Mask     | Unchecked  | Allows FANFAIL to be asserted by a fan 2 fault.          |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | Channel 1 ALERT Mask | Checked | Disables the channel 1 ALERT interrupts. |
+| 7 | Channel 1 ALERT Mask | Unchecked* | Enables the channel 1 ALERT interrupts. |
+| 6 | Channel 2 ALERT Mask | Checked | Disables the channel 2 ALERT interrupts. |
+| 6 | Channel 2 ALERT Mask | Unchecked* | Enables the channel 2 ALERT interrupts. |
+| 5 | Channel 1 OT Mask | Checked | Prevents OT from being asserted by a channel 1 fault. |
+| 5 | Channel 1 OT Mask | Unchecked* | Allows OT to be asserted by a channel 1 fault. |
+| 4 | Channel 2 OT Mask | Checked | Prevents OT from being asserted by a channel 2 fault. |
+| 4 | Channel 2 OT Mask | Unchecked* | Allows OT to be asserted by a channel 2 fault. |
+| 3 | Channel 1 THERM Mask | Checked | Prevents THERM from being asserted by a channel 1 fault. |
+| 3 | Channel 1 THERM Mask | Unchecked* | Allows THERM to be asserted by a channel 1 fault. |
+| 2 | Channel 2 THERM Mask | Checked | Prevents THERM from being asserted by a channel 2 fault. |
+| 2 | Channel 2 THERM Mask | Unchecked* | Allows THERM to be asserted by a channel 2 fault. |
+| 1 | FAN 1 Fault Mask | Checked* | Prevents FANFAIL from being asserted by a fan 1 fault. |
+| 1 | FAN 1 Fault Mask | Unchecked | Allows FANFAIL to be asserted by a fan 1 fault. |
+| 0 | FAN 2 Fault Mask | Checked* | Prevents FANFAIL from being asserted by a fan 2 fault. |
+| 0 | FAN 2 Fault Mask | Unchecked | Allows FANFAIL to be asserted by a fan 2 fault. |
 
 * POR state.
 
 ## Table 3. Status Register
 
-|   BIT | NAME            | DESCRIPTION                                                                                                                                                                                          |
-|-------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|     7 | Channel 1 ALERT | The temperature of channel 1 is above the value set in the channel 1 ALERT limit register.                                                                                                           |
-|     6 | Channel 2 ALERT | The temperature of channel 2 is above the value set in the channel 2 ALERT limit register.                                                                                                           |
-|     5 | Channel 1 OT    | The temperature of channel 1 has exceeded the value set in the channel 1 OT limit register. This bit returns to zero when the temperature of channel 1 drops 5°C below the channel 1 OT limit.       |
-|     4 | Channel 2 OT    | The temperature of channel 2 has exceeded the value set in the channel 2 OT limit register. This bit returns to zero when the temperature of channel 2 drops 5°C below the channel 2 OT limit.       |
-|     3 | Channel 1 THERM | The temperature of channel 1 has exceeded the value set in the channel 1 THERM limit register. This bit returns to zero when the temperature of channel 1 drops 5°C below the channel 1 THERM limit. |
-|     2 | Channel 2 THERM | The temperature of channel 2 has exceeded the value set in the channel 2 THERM limit register. This bit returns to zero when the temperature of channel 2 drops 5°C below the channel 2 THERM limit. |
-|     1 | Fan 1 Fault     | A fault has been detected on fan 1. Refer to the MAX6640 data sheet for a detailed description.                                                                                                      |
-|     0 | Fan 2 Fault     | A fault has been detected on fan 2. Refer to the MAX6640 data sheet for a detailed description.                                                                                                      |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | Channel 1 ALERT | The temperature of channel 1 is above the value set in the channel 1 ALERT limit register. |
+| 6 | Channel 2 ALERT | The temperature of channel 2 is above the value set in the channel 2 ALERT limit register. |
+| 5 | Channel 1 OT | The temperature of channel 1 has exceeded the value set in the channel 1 OT limit register. This bit returns to zero when the temperature of channel 1 drops 5°C below the channel 1 OT limit. |
+| 4 | Channel 2 OT | The temperature of channel 2 has exceeded the value set in the channel 2 OT limit register. This bit returns to zero when the temperature of channel 2 drops 5°C below the channel 2 OT limit. |
+| 3 | Channel 1 THERM | The temperature of channel 1 has exceeded the value set in the channel 1 THERM limit register. This bit returns to zero when the temperature of channel 1 drops 5°C below the channel 1 THERM limit. |
+| 2 | Channel 2 THERM | The temperature of channel 2 has exceeded the value set in the channel 2 THERM limit register. This bit returns to zero when the temperature of channel 2 drops 5°C below the channel 2 THERM limit. |
+| 1 | Fan 1 Fault | A fault has been detected on fan 1. Refer to the MAX6640 data sheet for a detailed description. |
+| 0 | Fan 2 Fault | A fault has been detected on fan 2. Refer to the MAX6640 data sheet for a detailed description. |
 
 ## Fan 1 and Fan 2 Configuration 1
 

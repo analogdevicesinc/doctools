@@ -3,14 +3,14 @@
 
 The MAX8544 evaluation kit (EV kit) contains a fully assembled and tested circuit using the MAX8544 stepdown controller. The MAX8544 circuit is designed to operate from a 10.8V to 13.2V input and provide a 2.5V output at up to 15A. The EV kit contains a second circuit  (not  populated) for  evaluating the MAX8543. By changing the appropriate external components, both circuits  can  be  configured to operate with input voltages from 3V to 13.2V and provide an output that is adjustable from 0.8V to (0.9 x VIN).
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                     |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------------|
-| C13           |     1 | 1µF ± 10%, 25V X7R ceramic capacitor (1206) Panasonic ECJ3YB1E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K |
-| C14           |     1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K Taiyo Yuden UMK107BJ104KA                      |
-| C15, C16      |     2 | 180µF, 4V, 10m Ω aluminum polymer SPCAPs Panasonic EEFUE0G181XR                                                 |
-|               |       | 0.47µF ± 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A474K                                              |
-| C18, C19, C20 |     3 | 10µF ± 20%, 16V X5R ceramic capacitors (1206) Panasonic ECJ3YB1C106M TDK C3216X5R1C106M                         |
-| C21           |     1 | 0.22µF ± 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA TDK C1608X7R1A224K                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 1µF ± 10%, 25V X7R ceramic capacitor (1206) Panasonic ECJ3YB1E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K |
+| C14 | 1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K Taiyo Yuden UMK107BJ104KA |
+| C15, C16 | 2 | 180µF, 4V, 10m Ω aluminum polymer SPCAPs Panasonic EEFUE0G181XR |
+|  |  | 0.47µF ± 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A474K |
+| C18, C19, C20 | 3 | 10µF ± 20%, 16V X5R ceramic capacitors (1206) Panasonic ECJ3YB1C106M TDK C3216X5R1C106M |
+| C21 | 1 | 0.22µF ± 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA TDK C1608X7R1A224K |
 
 - ♦ Up to 15A Output Current Capability
 - ♦ 10.8V to 13.2V Input Voltage Range
@@ -24,24 +24,24 @@ The MAX8544 evaluation kit (EV kit) contains a fully assembled and tested circui
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX8544EVKIT | 0 ° C to +70 ° C | 20 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8544EVKIT | 0 ° C to +70 ° C | 20 QSOP |
 
 ## Component List
 
 ## MAX8544 Circuit
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                                                       |
-|-------------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C22               |     1 | 220pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221K                                                  |
-| C23               |     1 | 10pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H100J                                                    |
-| C26               |     1 | 470µF ± 20%, 16V aluminum electrolytic (E) capacitor Rubycon 16MBZ470M                                            |
-| C27, C29, C37,C38 |     0 | Not installed (0603)                                                                                              |
-| C28               |     1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) Panasonic ECJ2FB0J106M Taiyo-Yuden JMK212BJ106MG TDK C2012X5R0J106M |
-| C32               |     0 | Not installed (1206)                                                                                              |
-| C33               |     1 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J                                                   |
-| D3                |     1 | Schottky diode, 100mA, 30V (SOT323) Central CMSSH-3                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C22 | 1 | 220pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221K |
+| C23 | 1 | 10pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H100J |
+| C26 | 1 | 470µF ± 20%, 16V aluminum electrolytic (E) capacitor Rubycon 16MBZ470M |
+| C27, C29, C37,C38 | 0 | Not installed (0603) |
+| C28 | 1 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) Panasonic ECJ2FB0J106M Taiyo-Yuden JMK212BJ106MG TDK C2012X5R0J106M |
+| C32 | 0 | Not installed (1206) |
+| C33 | 1 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J |
+| D3 | 1 | Schottky diode, 100mA, 30V (SOT323) Central CMSSH-3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -55,75 +55,75 @@ Maxim Integrated Products
 
 ## MAX8544 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| D4            |     1 | Switching diode, 250mA, 100V (SOT23) Central CMPD914 |
-| JU4-JU7       |     4 | 3-pin headers                                        |
-| L2            |     1 | 0.82µH inductor Vishay IHLP-5050FD-01 .82µH          |
-| N5, N6        |     2 | n-channel MOSFETs International Rectifier IRF7821    |
-| N7, N8        |     2 | n-channel MOSFETs International Rectifier IRF7832    |
-| R10, R20      |     0 | Not installed (0805)                                 |
-| R12           |     0 | Not installed (2512) PC board short                  |
-| R13           |     1 | 17.4k Ω ± 1% resistor (0603)                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D4 | 1 | Switching diode, 250mA, 100V (SOT23) Central CMPD914 |
+| JU4-JU7 | 4 | 3-pin headers |
+| L2 | 1 | 0.82µH inductor Vishay IHLP-5050FD-01 .82µH |
+| N5, N6 | 2 | n-channel MOSFETs International Rectifier IRF7821 |
+| N7, N8 | 2 | n-channel MOSFETs International Rectifier IRF7832 |
+| R10, R20 | 0 | Not installed (0805) |
+| R12 | 0 | Not installed (2512) PC board short |
+| R13 | 1 | 17.4k Ω ± 1% resistor (0603) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                    |
-|---------------|-------|----------------------------------------------------------------------------------------------------------------|
-| C1, C2        |     0 | 180µF, 4V, 10m Ω aluminum polymer SPCAPs Panasonic EEFUE0G181XR                                                |
-| C3, C40       |     0 | 0.47µF ± 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A474K                                             |
-| C4            |     0 | 0.1µF ± 10% 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K Taiyo Yuden UMK107BJ104KA                      |
-| C5-C8         |     0 | 10µF ± 20% 16V X5R ceramic capacitors (1206) Panasonic ECJ3YB1C106M TDK C3216X5R1C106M                         |
-| C9            |     0 | 1µF ± 10% 25V X7R ceramic capacitor (1206) Panasonic ECJ3YB1E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K |
-| C10           |     0 | 0.22µF ± 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA TDK C1608X7R1A224K                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 0 | 180µF, 4V, 10m Ω aluminum polymer SPCAPs Panasonic EEFUE0G181XR |
+| C3, C40 | 0 | 0.47µF ± 10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A474K |
+| C4 | 0 | 0.1µF ± 10% 50V X7R ceramic capacitor (0603) TDK C1608X7R1H104K Taiyo Yuden UMK107BJ104KA |
+| C5-C8 | 0 | 10µF ± 20% 16V X5R ceramic capacitors (1206) Panasonic ECJ3YB1C106M TDK C3216X5R1C106M |
+| C9 | 0 | 1µF ± 10% 25V X7R ceramic capacitor (1206) Panasonic ECJ3YB1E105K Taiyo Yuden TMK316BJ105KL TDK C3216X7R1E105K |
+| C10 | 0 | 0.22µF ± 10%, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA TDK C1608X7R1A224K |
 
 ## Component List (continued)
 
 ## MAX8544 Circuit
 
-| DESIGNATION   |   QTY | DESCRIPTION                         |
-|---------------|-------|-------------------------------------|
-| R14           |     1 | 8.06k Ω ± 1% resistor (0603)        |
-| R15           |     1 | 90.9k Ω ± 1% resistor (0603)        |
-| R16           |     1 | 9.31k Ω ± 1% resistor (0603)        |
-| R17, R18      |     2 | 1.3k Ω ± 5% resistors (0603)        |
-| R19           |     1 | 42.2k Ω ± 1% resistor (0603)        |
-| R21, R24      |     2 | 100k Ω ± 5% resistors (0603)        |
-| R22           |     1 | 200k Ω ± 5% resistor (0603)         |
-| R23           |     1 | 220k Ω ± 5% resistor (0603)         |
-| R27, R30      |     0 | Not installed (0603)                |
-| R31           |     0 | Not installed (0603) PC board short |
-| U2            |     1 | MAX8544EEP                          |
-| -             |     4 | Shunts                              |
-| -             |     1 | MAX8544EVKIT PC board               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R14 | 1 | 8.06k Ω ± 1% resistor (0603) |
+| R15 | 1 | 90.9k Ω ± 1% resistor (0603) |
+| R16 | 1 | 9.31k Ω ± 1% resistor (0603) |
+| R17, R18 | 2 | 1.3k Ω ± 5% resistors (0603) |
+| R19 | 1 | 42.2k Ω ± 1% resistor (0603) |
+| R21, R24 | 2 | 100k Ω ± 5% resistors (0603) |
+| R22 | 1 | 200k Ω ± 5% resistor (0603) |
+| R23 | 1 | 220k Ω ± 5% resistor (0603) |
+| R27, R30 | 0 | Not installed (0603) |
+| R31 | 0 | Not installed (0603) PC board short |
+| U2 | 1 | MAX8544EEP |
+| - | 4 | Shunts |
+| - | 1 | MAX8544EVKIT PC board |
 
 ## Component List
 
 ## Optional MAX8543 Circuit
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                                                       |
-|-------------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| C11               |     0 | 12pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H120J                                                    |
-| C12               |     0 | 220pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221K                                                  |
-| C24               |     0 | 470µF ± 20%, 6.3V POSCAP Sanyo 6TPB470M                                                                           |
-| C25, C31, C35,C36 |     0 | Not installed (0603)                                                                                              |
-| C30               |     0 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) Panasonic ECJ2FB0J106M Taiyo-Yuden JMK212BJ106MG TDK C2012X5R0J106M |
-| C34               |     0 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J                                                   |
-| D1                |     0 | Schottky diode, 100mA, 30V (SOT323) Central CMSSH-3                                                               |
-| D2                |     0 | Switching diode, 250mA,100V (SOT23) Central CMPD914                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11 | 0 | 12pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H120J |
+| C12 | 0 | 220pF ± 10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H221K |
+| C24 | 0 | 470µF ± 20%, 6.3V POSCAP Sanyo 6TPB470M |
+| C25, C31, C35,C36 | 0 | Not installed (0603) |
+| C30 | 0 | 10µF ± 20%, 6.3V X5R ceramic capacitor (0805) Panasonic ECJ2FB0J106M Taiyo-Yuden JMK212BJ106MG TDK C2012X5R0J106M |
+| C34 | 0 | 100pF ± 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H101J |
+| D1 | 0 | Schottky diode, 100mA, 30V (SOT323) Central CMSSH-3 |
+| D2 | 0 | Switching diode, 250mA,100V (SOT23) Central CMPD914 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 <!-- image -->
 
-| DESIGNATION   |   QTY | DESCRIPTION                             |
-|---------------|-------|-----------------------------------------|
-| JU1, JU2, JU3 |     0 | 3-pin headers                           |
-| L1            |     0 | 0.33µH inductor Coilcraft DO3316P-331HC |
-| N1, N2        |     0 | n-channel MOSFETs Vishay Si4866DY       |
-| N3, N4        |     0 | n-channel MOSFETs Vishay Si4866DY       |
-| R1            |     0 | 17.4k Ω ± 1% resistor (0603)            |
-| R2            |     0 | 8.06k Ω ± 1% resistor (0603)            |
-| R3            |     0 | Not installed (2512) PC board short     |
-| R4, R5        |     0 | 680 Ω ± 5% resistors (0603)             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3 | 0 | 3-pin headers |
+| L1 | 0 | 0.33µH inductor Coilcraft DO3316P-331HC |
+| N1, N2 | 0 | n-channel MOSFETs Vishay Si4866DY |
+| N3, N4 | 0 | n-channel MOSFETs Vishay Si4866DY |
+| R1 | 0 | 17.4k Ω ± 1% resistor (0603) |
+| R2 | 0 | 8.06k Ω ± 1% resistor (0603) |
+| R3 | 0 | Not installed (2512) PC board short |
+| R4, R5 | 0 | 680 Ω ± 5% resistors (0603) |
 
 ## Quick Start
 
@@ -156,17 +156,17 @@ The MAX8544 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Optional MAX8543 Circuit
 
-| DESIGNATION   |   QTY | DESCRIPTION                         |
-|---------------|-------|-------------------------------------|
-| R6            |     0 | 53.6k Ω ± 1% resistor (0603)        |
-| R7            |     0 | 100k Ω ± 5% resistor (0603)         |
-| R8            |     0 | 200k Ω ± 5% resistor (0603)         |
-| R9, R25       |     0 | Not installed (0805)                |
-| R11           |     0 | 150k Ω ± 5% resistor (0603)         |
-| R26           |     0 | Not installed (0603)                |
-| R28, R29      |     0 | Not installed (0603) PC board short |
-| U1            |     0 | MAX8543EEE                          |
-| -             |     0 | Shunts                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6 | 0 | 53.6k Ω ± 1% resistor (0603) |
+| R7 | 0 | 100k Ω ± 5% resistor (0603) |
+| R8 | 0 | 200k Ω ± 5% resistor (0603) |
+| R9, R25 | 0 | Not installed (0805) |
+| R11 | 0 | 150k Ω ± 5% resistor (0603) |
+| R26 | 0 | Not installed (0603) |
+| R28, R29 | 0 | Not installed (0603) PC board short |
+| U1 | 0 | MAX8543EEE |
+| - | 0 | Shunts |
 
 ## Detailed Description
 
@@ -186,26 +186,26 @@ Use JU7 to select the circuit behavior following an overcurrent condition (valle
 
 ## Table 1. JU1, JU4 Enable/Shutdown Selection
 
-| JUMPER POSITION   | FUNCTION   |
-|-------------------|------------|
-| 1-2               | Shutdown   |
-| 2-3               | Enable     |
+| JUMPER POSITION | FUNCTION |
+| - | - |
+| 1-2 | Shutdown |
+| 2-3 | Enable |
 
 ## Table 2. JU2, JU3, JU5, and JU6 Peak Current-Limit Threshold Select
 
-| JU2/JU5 POSITION   | JU3/JU6 POSITION   | CURRENT-LIMIT THRESHOLD   |
-|--------------------|--------------------|---------------------------|
-| 1-2                | 1-2                | 50mV                      |
-| 1-2                | 2-3                | 100mV                     |
-| 2-3                | 1-2                | 150mV                     |
-| 2-3                | 2-3                | 200mV                     |
+| JU2/JU5 POSITION | JU3/JU6 POSITION | CURRENT-LIMIT THRESHOLD |
+| - | - | - |
+| 1-2 | 1-2 | 50mV |
+| 1-2 | 2-3 | 100mV |
+| 2-3 | 1-2 | 150mV |
+| 2-3 | 2-3 | 200mV |
 
 ## Table 3. JU7 Current-Limit Mode
 
-| JU7 POSITION   | CURRENT-LIMIT MODE   |
-|----------------|----------------------|
-| 1-2            | Autorecover          |
-| 2-3            | Latch-off            |
+| JU7 POSITION | CURRENT-LIMIT MODE |
+| - | - |
+| 1-2 | Autorecover |
+| 2-3 | Latch-off |
 
 ## Power-OK (POK)
 
@@ -243,19 +243,19 @@ To optimize efficiency, the MAX8544 EV kit is configured to use the inductor res
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
-| Coilcraft               | 847-639-6400 | www.coilcraft.com     |
-| International Rectifier | 310-322-3331 | www.irf.com           |
-| Kamaya                  | 260-489-1533 | www.kamaya.com        |
-| Murata                  | 814-237-1431 | www.murata.com        |
-| Panasonic               | 714-373-7939 | www.panasonic.com     |
-| Rubycon                 | 0265-72-7111 | www.rubycon.co.jp     |
-| Sanyo                   | 619-661-6835 | www.sanyo.com         |
-| Taiyo Yuden             | 408-573-4150 | www.t-yuden.com       |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
-| Vishay                  | 402-564-3131 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Rubycon | 0265-72-7111 | www.rubycon.co.jp |
+| Sanyo | 619-661-6835 | www.sanyo.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-564-3131 | www.vishay.com |
 
 Note:
 

@@ -7,19 +7,19 @@ The MAX1434/MAX1436/MAX1437/MAX1438 evaluation kits  (EV  kits)  are  fully  ass
 
 ## Part Selection Table
 
-| PART NUMBER   |   BITS |   SPEED (Msps) |
-|---------------|--------|----------------|
-| MAX1434ECQ+D  |     10 |             50 |
-| MAX1436ECQ+D  |     12 |             40 |
-| MAX1437ECQ+D  |     12 |             50 |
-| MAX1438ECQ+D  |     12 |             65 |
+| PART NUMBER | BITS | SPEED (Msps) |
+| - | - | - |
+| MAX1434ECQ+D | 10 | 50 |
+| MAX1436ECQ+D | 12 | 40 |
+| MAX1437ECQ+D | 12 | 50 |
+| MAX1438ECQ+D | 12 | 65 |
 
-| DESIGNATION                                                   |   QTY | DESCRIPTION                                                       |
-|---------------------------------------------------------------|-------|-------------------------------------------------------------------|
-| C1-C8, C10, C11, C12, C57-C64, C81-C85, C139, C140, C147-C156 |    36 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K  |
-| C9, C29-C44, C56, C77, C78, C80, C92, C93, C134-C137, C146    |    28 | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K |
-| C13-C20, C65-C72                                              |     0 | Not installed, ceramic capacitors (0603)                          |
-| C21-C28, C126-C133                                            |    16 | 39pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H390J    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C8, C10, C11, C12, C57-C64, C81-C85, C139, C140, C147-C156 | 36 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K |
+| C9, C29-C44, C56, C77, C78, C80, C92, C93, C134-C137, C146 | 28 | 1.0µF ±10%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105K |
+| C13-C20, C65-C72 | 0 | Not installed, ceramic capacitors (0603) |
+| C21-C28, C126-C133 | 16 | 39pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H390J |
 
 ## Features
 
@@ -33,8 +33,8 @@ The MAX1434/MAX1436/MAX1437/MAX1438 evaluation kits  (EV  kits)  are  fully  ass
 
 ## Ordering Information
 
-| PART   | TYPE         |
-|--------|--------------|
+| PART | TYPE |
+| - | - |
 | EV Kit | MAX1434EVKIT |
 | EV Kit | MAX1436EVKIT |
 | EV Kit | MAX1437EVKIT |
@@ -42,14 +42,14 @@ The MAX1434/MAX1436/MAX1437/MAX1438 evaluation kits  (EV  kits)  are  fully  ass
 
 ## Component List
 
-| DESIGNATION                   |   QTY | DESCRIPTION                                                        |
-|-------------------------------|-------|--------------------------------------------------------------------|
-| C45, C46, C47, C86-C89, C143  |     8 | 220µF ±20%, 6.3V tantalum capacitors (C-case) AVX TPSC227M006R0250 |
-| C48, C49, C50, C144           |     0 | Not installed, capacitors (C-case)                                 |
-| C51, C52, C53, C90, C91, C145 |     6 | 10µF ±10%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106K    |
-| C54                           |     1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M   |
-| C55, C157-C176                |    21 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103K  |
-| C73-C76, C122-C125            |     0 | Not installed, ceramic capacitors (0402)                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C45, C46, C47, C86-C89, C143 | 8 | 220µF ±20%, 6.3V tantalum capacitors (C-case) AVX TPSC227M006R0250 |
+| C48, C49, C50, C144 | 0 | Not installed, capacitors (C-case) |
+| C51, C52, C53, C90, C91, C145 | 6 | 10µF ±10%, 10V X5R ceramic capacitors (1210) TDK C3225X5R1A106K |
+| C54 | 1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M |
+| C55, C157-C176 | 21 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103K |
+| C73-C76, C122-C125 | 0 | Not installed, ceramic capacitors (0402) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,78 +63,78 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                        |
-|---------------------------|-------|------------------------------------------------------------------------------------|
-| R45-R50, R100-R103        |    10 | 100 Ω ±1% resistors (0603)                                                         |
-| R51                       |     1 | 100k Ω potentiometer, 19-turn, 3/8in                                               |
-| R52, R53, R56             |     3 | 4.02k Ω ±1% resistors (0603)                                                       |
-| R54                       |     1 | 5k Ω potentiometer, 19-turn, 3/8in                                                 |
-| R55                       |     1 | 2k Ω ±1% resistor (0603)                                                           |
-| R57                       |     1 | 13.0k Ω ±1% resistor (0603)                                                        |
-| R94, R95                  |     2 | 4.7k Ω ±5% resistors (0603)                                                        |
-| R96, R97                  |     2 | 330 Ω ±5% resistors (1206)                                                         |
-| R99                       |     1 | 162 Ω ±1% resistor (0603)                                                          |
-| R104                      |     1 | 10k Ω ±5% resistor (0603)                                                          |
-| SW1                       |     1 | Momentary contact switch                                                           |
-| T1-T8                     |     8 | 1:1 800MHz RF transformers Mini-Circuits ADT1-1WT                                  |
-| TP1-TP8, TP13, TP14, TP15 |     0 | Test points, not installed                                                         |
-| TP9-TP12                  |     4 | PC test points (red)                                                               |
-| TP16                      |     1 | PC test point (black)                                                              |
-| U1                        |     1 | See EV kit specific component list                                                 |
-| U2                        |     1 | Single LVDS line receivers (8 SO) Maxim MAX9111ESA                                 |
-| U3                        |     1 | Low-noise, low-distortion op amp (5 SOT23) Maxim MAX4250EUK                        |
-| U4                        |     1 | TinyLogic UHS dual inverter (6 SC70) Fairchild NC7WZ04P6X                          |
-| U5                        |     1 | Virtex II platform FPGA (256 FGBGA) Xilinx XC2V80-5FG256C or Xilinx XC2V80-5FG256I |
-| U6                        |     1 | PROM (SO-20) Xilinx XC18V01SO20C                                                   |
-| U7-U16                    |    10 | LVDS/anything-to-LVPECL translators (8 µMAX ® ) Maxim MAX9375EUA                   |
-| None                      |    14 | Shunts (JU1-JU14)                                                                  |
-| None                      |     1 | PCB: MAX1434/6/7/8 EVALUATION KIT                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R45-R50, R100-R103 | 10 | 100 Ω ±1% resistors (0603) |
+| R51 | 1 | 100k Ω potentiometer, 19-turn, 3/8in |
+| R52, R53, R56 | 3 | 4.02k Ω ±1% resistors (0603) |
+| R54 | 1 | 5k Ω potentiometer, 19-turn, 3/8in |
+| R55 | 1 | 2k Ω ±1% resistor (0603) |
+| R57 | 1 | 13.0k Ω ±1% resistor (0603) |
+| R94, R95 | 2 | 4.7k Ω ±5% resistors (0603) |
+| R96, R97 | 2 | 330 Ω ±5% resistors (1206) |
+| R99 | 1 | 162 Ω ±1% resistor (0603) |
+| R104 | 1 | 10k Ω ±5% resistor (0603) |
+| SW1 | 1 | Momentary contact switch |
+| T1-T8 | 8 | 1:1 800MHz RF transformers Mini-Circuits ADT1-1WT |
+| TP1-TP8, TP13, TP14, TP15 | 0 | Test points, not installed |
+| TP9-TP12 | 4 | PC test points (red) |
+| TP16 | 1 | PC test point (black) |
+| U1 | 1 | See EV kit specific component list |
+| U2 | 1 | Single LVDS line receivers (8 SO) Maxim MAX9111ESA |
+| U3 | 1 | Low-noise, low-distortion op amp (5 SOT23) Maxim MAX4250EUK |
+| U4 | 1 | TinyLogic UHS dual inverter (6 SC70) Fairchild NC7WZ04P6X |
+| U5 | 1 | Virtex II platform FPGA (256 FGBGA) Xilinx XC2V80-5FG256C or Xilinx XC2V80-5FG256I |
+| U6 | 1 | PROM (SO-20) Xilinx XC18V01SO20C |
+| U7-U16 | 10 | LVDS/anything-to-LVPECL translators (8 µMAX ® ) Maxim MAX9375EUA |
+| None | 14 | Shunts (JU1-JU14) |
+| None | 1 | PCB: MAX1434/6/7/8 EVALUATION KIT |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                                |
-|----------------------------------------|-------|----------------------------------------------------------------------------|
-| C79, C138, C142                        |     3 | 10µF ±10%, 4V X5R ceramic capacitors (0603) TDK C1608X5R0G106K             |
-| C94-C121                               |    28 | 0.1µF ±20%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104M          |
-| C141                                   |     1 | 100µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J107M           |
-| D1                                     |     1 | Dual Schottky diode (SOT23) Central Semi CMPD6263S or Diodes Inc. BAS70-04 |
-| D2, D3                                 |     2 | Green surface-mount LEDs (0603)                                            |
-| IN0-IN7, CLOCK                         |     9 | SMA PC-mount vertical connectors                                           |
-| J1-J8, JU14                            |     9 | 2-pin headers                                                              |
-| J9-J13, J15                            |     6 | Dual-row, 40-pin (2 x 20) headers                                          |
-| J14                                    |     1 | 9-pin header                                                               |
-| JU1-JU11, JU13                         |    12 | 3-pin headers                                                              |
-| JU12                                   |     1 | Dual-row, 8-pin (2 x 4) header                                             |
-| N1                                     |     1 | Digital logic n-channel MOSFET (SOT23) Central Semi 2N7002                 |
-| R1-R8, R22-R25, R62-R73                |     0 | Not installed, resistors (0603)                                            |
-| R9-R16, R26-R35, R77-R81, R87-R93, R98 |     0 | Not installed, resistors (0402)                                            |
-| R17-R21, R58-R61                       |     9 | 49.9 Ω ±1% resistors (0603)                                                |
-| R36, R105-R133                         |    30 | 49.9 Ω ±1% resistors (0402)                                                |
-| R37-R44, R74, R75, R76, R82-R86        |    16 | 10 Ω ±1% resistors (0805)                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C79, C138, C142 | 3 | 10µF ±10%, 4V X5R ceramic capacitors (0603) TDK C1608X5R0G106K |
+| C94-C121 | 28 | 0.1µF ±20%, 6.3V X5R ceramic capacitors (0201) TDK C0603X5R0J104M |
+| C141 | 1 | 100µF ±20%, 6.3V X5R ceramic capacitor (1210) TDK C3225X5R0J107M |
+| D1 | 1 | Dual Schottky diode (SOT23) Central Semi CMPD6263S or Diodes Inc. BAS70-04 |
+| D2, D3 | 2 | Green surface-mount LEDs (0603) |
+| IN0-IN7, CLOCK | 9 | SMA PC-mount vertical connectors |
+| J1-J8, JU14 | 9 | 2-pin headers |
+| J9-J13, J15 | 6 | Dual-row, 40-pin (2 x 20) headers |
+| J14 | 1 | 9-pin header |
+| JU1-JU11, JU13 | 12 | 3-pin headers |
+| JU12 | 1 | Dual-row, 8-pin (2 x 4) header |
+| N1 | 1 | Digital logic n-channel MOSFET (SOT23) Central Semi 2N7002 |
+| R1-R8, R22-R25, R62-R73 | 0 | Not installed, resistors (0603) |
+| R9-R16, R26-R35, R77-R81, R87-R93, R98 | 0 | Not installed, resistors (0402) |
+| R17-R21, R58-R61 | 9 | 49.9 Ω ±1% resistors (0603) |
+| R36, R105-R133 | 30 | 49.9 Ω ±1% resistors (0402) |
+| R37-R44, R74, R75, R76, R82-R86 | 16 | 10 Ω ±1% resistors (0805) |
 
 ## MAX1434/MAX1436/MAX1437/MAX1438 Evaluation Kits
 
 ## EV Kit Component List
 
-| EV KIT PART NUMBER   | DESIGNATION   | DESCRIPTION                                  |
-|----------------------|---------------|----------------------------------------------|
-| MAX1434EVKIT         | U1            | MAX1434ECQ+D (100 TQFP-EP 14mm x 14mm x 1mm) |
-| MAX1436EVKIT         | U1            | MAX1436ECQ+D (100 TQFP-EP 14mm x 14mm x 1mm) |
-| MAX1437EVKIT         | U1            | MAX1437ECQ+D (100 TQFP-EP 14mm x 14mm x 1mm) |
-| MAX1438EVKIT         | U1            | MAX1438ECQ+D (100 TQFP-EP 14mm x 14mm x 1mm) |
+| EV KIT PART NUMBER | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX1434EVKIT | U1 | MAX1434ECQ+D (100 TQFP-EP 14mm x 14mm x 1mm) |
+| MAX1436EVKIT | U1 | MAX1436ECQ+D (100 TQFP-EP 14mm x 14mm x 1mm) |
+| MAX1437EVKIT | U1 | MAX1437ECQ+D (100 TQFP-EP 14mm x 14mm x 1mm) |
+| MAX1438EVKIT | U1 | MAX1438ECQ+D (100 TQFP-EP 14mm x 14mm x 1mm) |
 
 ## Component Suppliers
 
-| SUPPLIER                      | PHONE        | WEBSITE                |
-|-------------------------------|--------------|------------------------|
-| AVX Corporation               | 843-946-0238 | www.avxcorp.com        |
-| Central Semiconductor Corp.   | 631-435-1110 | www.centralsemi.com    |
-| Diodes Incorporated           | 805-446-4800 | www.diodes.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
 | Fairchild Semiconductor Corp. | 888-522-5372 | www.fairchildsemi..com |
-| Mini-Circuits                 | 718-934-4500 | www.minicircuits.com   |
-| TDK Corp.                     | 847-803-6100 | www.component.tdk.com  |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX1434, MAX1436, MAX1437, or MAX1438 when contacting these component suppliers.
 
@@ -246,38 +246,38 @@ Jumper JU4 controls the power-management feature of data converter U1. See Table
 
 Table 1. Power-Down Jumper Settings (JU4)
 
-| SHUNT POSITION   | POWER-DOWN CONNECTIONS   | EV KIT FUNCTION   |
-|------------------|--------------------------|-------------------|
-| 1-2              | AVDD                     | ADC disabled      |
-| 2-3*             | GND                      | ADC enabled       |
+| SHUNT POSITION | POWER-DOWN CONNECTIONS | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | AVDD | ADC disabled |
+| 2-3* | GND | ADC enabled |
 
 Table 2. MAX1434 PLL Jumper Settings (JU5, JU6, JU13)
 
-| JUMPER      | JUMPER     | JUMPER     | CLOCK INPUT RANGE (MHz)   | CLOCK INPUT RANGE (MHz)   |
-|-------------|------------|------------|---------------------------|---------------------------|
-| JU13 (PLL1) | JU6 (PLL2) | JU5 (PLL3) | MIN                       | MAX                       |
-| 2-3         | 2-3        | 2-3        | Unused                    | Unused                    |
-| 2-3*        | 2-3*       | 1-2*       | 39.0                      | 50.0                      |
-| 2-3         | 1-2        | 2-3        | 27.0                      | 39.0                      |
-| 2-3         | 1-2        | 1-2        | 19.5                      | 27.0                      |
-| 1-2         | 2-3        | 2-3        | 13.5                      | 19.5                      |
-| 1-2         | 2-3        | 1-2        | 9.8                       | 13.5                      |
-| 1-2         | 1-2        | 2-3        | 6.8                       | 9.8                       |
-| 1-2         | 1-2        | 1-2        | 4.8                       | 6.8                       |
+| JUMPER | JUMPER | JUMPER | CLOCK INPUT RANGE (MHz) | CLOCK INPUT RANGE (MHz) |
+| - | - | - | - | - |
+| JU13 (PLL1) | JU6 (PLL2) | JU5 (PLL3) | MIN | MAX |
+| 2-3 | 2-3 | 2-3 | Unused | Unused |
+| 2-3* | 2-3* | 1-2* | 39.0 | 50.0 |
+| 2-3 | 1-2 | 2-3 | 27.0 | 39.0 |
+| 2-3 | 1-2 | 1-2 | 19.5 | 27.0 |
+| 1-2 | 2-3 | 2-3 | 13.5 | 19.5 |
+| 1-2 | 2-3 | 1-2 | 9.8 | 13.5 |
+| 1-2 | 1-2 | 2-3 | 6.8 | 9.8 |
+| 1-2 | 1-2 | 1-2 | 4.8 | 6.8 |
 
 Table 3. MAX1436 PLL Jumper Settings (JU5, JU6, JU13)
 
-| JUMPER      | JUMPER     | JUMPER     | CLOCK INPUT RANGE (MHz)   | CLOCK INPUT RANGE (MHz)   |
-|-------------|------------|------------|---------------------------|---------------------------|
-| JU13 (PLL1) | JU6 (PLL2) | JU5 (PLL3) | MIN                       | MAX                       |
-| 2-3         | 2-3        | 2-3        | Unused                    | Unused                    |
-| 2-3*        | 2-3*       | 1-2*       | 32.5                      | 40.0                      |
-| 2-3         | 1-2        | 2-3        | 22.5                      | 32.5                      |
-| 2-3         | 1-2        | 1-2        | 16.3                      | 22.5                      |
-| 1-2         | 2-3        | 2-3        | 11.3                      | 16.3                      |
-| 1-2         | 2-3        | 1-2        | 8.1                       | 11.3                      |
-| 1-2         | 1-2        | 2-3        | 5.6                       | 8.1                       |
-| 1-2         | 1-2        | 1-2        | 4.0                       | 5.6                       |
+| JUMPER | JUMPER | JUMPER | CLOCK INPUT RANGE (MHz) | CLOCK INPUT RANGE (MHz) |
+| - | - | - | - | - |
+| JU13 (PLL1) | JU6 (PLL2) | JU5 (PLL3) | MIN | MAX |
+| 2-3 | 2-3 | 2-3 | Unused | Unused |
+| 2-3* | 2-3* | 1-2* | 32.5 | 40.0 |
+| 2-3 | 1-2 | 2-3 | 22.5 | 32.5 |
+| 2-3 | 1-2 | 1-2 | 16.3 | 22.5 |
+| 1-2 | 2-3 | 2-3 | 11.3 | 16.3 |
+| 1-2 | 2-3 | 1-2 | 8.1 | 11.3 |
+| 1-2 | 1-2 | 2-3 | 5.6 | 8.1 |
+| 1-2 | 1-2 | 1-2 | 4.0 | 5.6 |
 
 ## Clock
 
@@ -299,31 +299,31 @@ When driving the EV kit with clock signals lower than the maximum specified samp
 
 Table 4. MAX1437 PLL Jumper Settings (JU5, JU6, JU13)
 
-| JUMPER      | JUMPER     | JUMPER     | CLOCK INPUT RANGE (MHz)   | CLOCK INPUT RANGE (MHz)   |
-|-------------|------------|------------|---------------------------|---------------------------|
-| JU13 (PLL1) | JU6 (PLL2) | JU5 (PLL3) | MIN                       | MAX                       |
-| 2-3*        | 2-3*       | 2-3*       | 45.0                      | 50.0                      |
-| 2-3         | 2-3        | 1-2        | 32.5                      | 45.0                      |
-| 2-3         | 1-2        | 2-3        | 22.5                      | 32.5                      |
-| 2-3         | 1-2        | 1-2        | 16.3                      | 22.5                      |
-| 1-2         | 2-3        | 2-3        | 11.3                      | 16.3                      |
-| 1-2         | 2-3        | 1-2        | 8.1                       | 11.3                      |
-| 1-2         | 1-2        | 2-3        | 5.6                       | 8.1                       |
-| 1-2         | 1-2        | 1-2        | 4.0                       | 5.6                       |
+| JUMPER | JUMPER | JUMPER | CLOCK INPUT RANGE (MHz) | CLOCK INPUT RANGE (MHz) |
+| - | - | - | - | - |
+| JU13 (PLL1) | JU6 (PLL2) | JU5 (PLL3) | MIN | MAX |
+| 2-3* | 2-3* | 2-3* | 45.0 | 50.0 |
+| 2-3 | 2-3 | 1-2 | 32.5 | 45.0 |
+| 2-3 | 1-2 | 2-3 | 22.5 | 32.5 |
+| 2-3 | 1-2 | 1-2 | 16.3 | 22.5 |
+| 1-2 | 2-3 | 2-3 | 11.3 | 16.3 |
+| 1-2 | 2-3 | 1-2 | 8.1 | 11.3 |
+| 1-2 | 1-2 | 2-3 | 5.6 | 8.1 |
+| 1-2 | 1-2 | 1-2 | 4.0 | 5.6 |
 
 Table 5. MAX1438 PLL Jumper Settings (JU5, JU6, JU13)
 
-| JUMPER      | JUMPER     | JUMPER     | CLOCK INPUT RANGE (MHz)   | CLOCK INPUT RANGE (MHz)   |
-|-------------|------------|------------|---------------------------|---------------------------|
-| JU13 (PLL1) | JU6 (PLL2) | JU5 (PLL3) | MIN                       | MAX                       |
-| 2-3*        | 2-3*       | 2-3*       | 45.0                      | 65.0                      |
-| 2-3         | 2-3        | 1-2        | 32.5                      | 45.0                      |
-| 2-3         | 1-2        | 2-3        | 22.5                      | 32.5                      |
-| 2-3         | 1-2        | 1-2        | 16.3                      | 22.5                      |
-| 1-2         | 2-3        | 2-3        | 11.3                      | 16.3                      |
-| 1-2         | 2-3        | 1-2        | 8.1                       | 11.3                      |
-| 1-2         | 1-2        | 2-3        | 5.6                       | 8.1                       |
-| 1-2         | 1-2        | 1-2        | 4.0                       | 5.6                       |
+| JUMPER | JUMPER | JUMPER | CLOCK INPUT RANGE (MHz) | CLOCK INPUT RANGE (MHz) |
+| - | - | - | - | - |
+| JU13 (PLL1) | JU6 (PLL2) | JU5 (PLL3) | MIN | MAX |
+| 2-3* | 2-3* | 2-3* | 45.0 | 65.0 |
+| 2-3 | 2-3 | 1-2 | 32.5 | 45.0 |
+| 2-3 | 1-2 | 2-3 | 22.5 | 32.5 |
+| 2-3 | 1-2 | 1-2 | 16.3 | 22.5 |
+| 1-2 | 2-3 | 2-3 | 11.3 | 16.3 |
+| 1-2 | 2-3 | 1-2 | 8.1 | 11.3 |
+| 1-2 | 1-2 | 2-3 | 5.6 | 8.1 |
+| 1-2 | 1-2 | 1-2 | 4.0 | 5.6 |
 
 ## Input Signal
 
@@ -335,12 +335,12 @@ The EV kit can be configured to use the ADC's 1.24V internal reference, or a sta
 
 ## Table 6. Reference Jumper Settings (JU12)
 
-| SHUNT POSITION   | REFADJ PIN CONNECTION                  | EV KIT FUNCTION                                                                                                                     |
-|------------------|----------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2              | Connected to AVDD                      | Internal reference disabled. Apply an external reference voltage at the REFIO pad. Verify that a shunt is installed on jumper JU14. |
-| 3-4*             | Connected to GND                       | Internal reference enabled. Verify that a shunt is not installed on jumper JU14.                                                    |
-| 5-6**            | Connected to REFIO through R57 and R51 | Increase full-scale range by adjusting potentiometer R51.                                                                           |
-| 7-8**            | Connected to GND through R57 and R51   | Compensate for gain errors by adjusting potentiometer R51.                                                                          |
+| SHUNT POSITION | REFADJ PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to AVDD | Internal reference disabled. Apply an external reference voltage at the REFIO pad. Verify that a shunt is installed on jumper JU14. |
+| 3-4* | Connected to GND | Internal reference enabled. Verify that a shunt is not installed on jumper JU14. |
+| 5-6** | Connected to REFIO through R57 and R51 | Increase full-scale range by adjusting potentiometer R51. |
+| 7-8** | Connected to GND through R57 and R51 | Compensate for gain errors by adjusting potentiometer R51. |
 
 ence. Use the 2 x 4 header JU12 to configure the desired reference mode. See Table 6 for the appropriate shunt settings.
 
@@ -354,10 +354,10 @@ The digital output coding can be chosen to be two's complement or straight offse
 
 Table 7. Output Format Jumper Settings (JU7)
 
-| SHUNT POSITION   | T /B PIN CONNECTION   | DESCRIPTION                                                                       |
-|------------------|-----------------------|-----------------------------------------------------------------------------------|
-| 1-2              | AVDD                  | Straight Offset Binary Selected. Digital output in straight offset binary format. |
-| 2-3*             | GND                   | Two's Complement Selected. Digital output in two's- complement format.            |
+| SHUNT POSITION | T /B PIN CONNECTION | DESCRIPTION |
+| - | - | - |
+| 1-2 | AVDD | Straight Offset Binary Selected. Digital output in straight offset binary format. |
+| 2-3* | GND | Two's Complement Selected. Digital output in two's- complement format. |
 
 *Default configuration: JU7 (2-3).
 
@@ -373,17 +373,17 @@ The ADC features trimmed, internal 100 Ω termination resistors between the pos
 
 Table 8. Double-Termination Jumper Settings (JU1)
 
-| SHUNT POSITION   | DT PIN CONNECTION   | EV KIT FUNCTION                                             |
-|------------------|---------------------|-------------------------------------------------------------|
-| 1-2              | AVDD                | Double Termination Selected. Outputs are double-terminated. |
-| 2-3*             | GND                 | Single Termination Selected. Outputs are single-terminated. |
+| SHUNT POSITION | DT PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | AVDD | Double Termination Selected. Outputs are double-terminated. |
+| 2-3* | GND | Single Termination Selected. Outputs are single-terminated. |
 
 ## Table 10. LVDS Test Pattern Jumper Settings (JU3)
 
-| SHUNT POSITION   | LVDSTEST PIN CONNECTION   | EV KIT FUNCTION                                               |
-|------------------|---------------------------|---------------------------------------------------------------|
-| 1-2              | AVDD                      | Test pattern transmitted, LSB first, on all SLVS/LVDS outputs |
-| 2-3*             | GND                       | Normal operation                                              |
+| SHUNT POSITION | LVDSTEST PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | AVDD | Test pattern transmitted, LSB first, on all SLVS/LVDS outputs |
+| 2-3* | GND | Normal operation |
 
 ## SLVS/LVDS Outputs
 
@@ -391,10 +391,10 @@ The ADC is capable of generating SLVS or LVDS signals at its outputs. Jumper JU2
 
 ## Table 9. SLVS/ LVDS Jumper Settings (JU7)
 
-| SHUNT POSITION   | SLVS/ LVDS PIN CONNECTION   | ADC OUTPUT   |
-|------------------|-----------------------------|--------------|
-| 1-2              | AVDD                        | SLVS         |
-| 2-3*             | GND                         | LVDS         |
+| SHUNT POSITION | SLVS/ LVDS PIN CONNECTION | ADC OUTPUT |
+| - | - | - |
+| 1-2 | AVDD | SLVS |
+| 2-3* | GND | LVDS |
 
 ## LVDS Test Pattern
 
@@ -408,28 +408,28 @@ The digital outputs of the ADC are connected to the 40pin header J9. All PC boar
 
 ## Table 11. Output Bit Locations
 
-| SIGNAL   | SIGNAL   | UNBUFFERED (LVDS or SLVS)   | BUFFERED (LVPECL)   | DESCRIPTION   |
-|----------|----------|-----------------------------|---------------------|---------------|
-| CH0      | P        | J9-1                        | J15-1               | Channel 0     |
-| CH0      | N        | J9-2                        | J15-2               | Channel 0     |
-| CH1      | P        | J9-5                        | J15-5               | Channel 1     |
-| CH1      | N        | J9-6                        | J15-6               | Channel 1     |
-| CH2      | P        | J9-9                        | J15-9               | Channel 2     |
-| CH2      | N        | J9-10                       | J15-10              | Channel 2     |
-| CH3      | P        | J9-13                       | J15-13              | Channel 3     |
-| CH3      | N        | J9-14                       | J15-14              | Channel 3     |
-| CLKOUT   | P        | J9-17                       | J15-17              | Clock         |
-| CLKOUT   | N        | J9-18                       | J15-18              | Clock         |
-| FRAME    | P        | J9-21                       | J15-21              | Frame         |
-| FRAME    | N        | J9-22                       | J15-22              | Frame         |
-| CH4      | P        | J9-25                       | J15-25              | Channel 4     |
-| CH4      | N        | J9-26                       | J15-26              | Channel 4     |
-| CH5      | P        | J9-29                       | J15-29              | Channel 5     |
-| CH5      | N        | J9-30                       | J15-30              | Channel 5     |
-| CH6      | P        | J9-33                       | J15-33              | Channel 6     |
-| CH6      | N        | J9-34                       | J15-34              | Channel 6     |
-| CH7      | P        | J9-37                       | J15-37              | Channel 7     |
-| CH7      | N        | J9-38                       | J15-38              | Channel 7     |
+| SIGNAL | SIGNAL | UNBUFFERED (LVDS or SLVS) | BUFFERED (LVPECL) | DESCRIPTION |
+| - | - | - | - | - |
+| CH0 | P | J9-1 | J15-1 | Channel 0 |
+| CH0 | N | J9-2 | J15-2 | Channel 0 |
+| CH1 | P | J9-5 | J15-5 | Channel 1 |
+| CH1 | N | J9-6 | J15-6 | Channel 1 |
+| CH2 | P | J9-9 | J15-9 | Channel 2 |
+| CH2 | N | J9-10 | J15-10 | Channel 2 |
+| CH3 | P | J9-13 | J15-13 | Channel 3 |
+| CH3 | N | J9-14 | J15-14 | Channel 3 |
+| CLKOUT | P | J9-17 | J15-17 | Clock |
+| CLKOUT | N | J9-18 | J15-18 | Clock |
+| FRAME | P | J9-21 | J15-21 | Frame |
+| FRAME | N | J9-22 | J15-22 | Frame |
+| CH4 | P | J9-25 | J15-25 | Channel 4 |
+| CH4 | N | J9-26 | J15-26 | Channel 4 |
+| CH5 | P | J9-29 | J15-29 | Channel 5 |
+| CH5 | N | J9-30 | J15-30 | Channel 5 |
+| CH6 | P | J9-33 | J15-33 | Channel 6 |
+| CH6 | N | J9-34 | J15-34 | Channel 6 |
+| CH7 | P | J9-37 | J15-37 | Channel 7 |
+| CH7 | N | J9-38 | J15-38 | Channel 7 |
 
 P = True (+).
 
@@ -449,32 +449,32 @@ Channel 0 through channel 7 data is captured on headers J10-J13. Only four chann
 
 Table 12. Output Channel Locations (JU9, JU10, JU11)
 
-| JU9 (S2) SHUNT POSITION   | JU10 (S1) SHUNT POSITION   | JU11 (S0) SHUNT POSITION   | J10   | J11   | J12   | J13   |
-|---------------------------|----------------------------|----------------------------|-------|-------|-------|-------|
-| 2-3                       | 2-3                        | 2-3                        | CH0   | CH1   | CH2   | CH3   |
-| 2-3                       | 2-3                        | 1-2                        | CH4   | CH5   | CH6   | CH7   |
-| 2-3                       | 1-2                        | 2-3                        | CH0   | CH4   | CH1   | CH5   |
-| 2-3                       | 1-2                        | 1-2                        | CH0   | CH6   | CH1   | CH7   |
-| 1-2                       | 2-3                        | 2-3                        | CH2   | CH4   | CH3   | CH5   |
-| 1-2                       | 2-3                        | 1-2                        | CH2   | CH6   | CH3   | CH7   |
+| JU9 (S2) SHUNT POSITION | JU10 (S1) SHUNT POSITION | JU11 (S0) SHUNT POSITION | J10 | J11 | J12 | J13 |
+| - | - | - | - | - | - | - |
+| 2-3 | 2-3 | 2-3 | CH0 | CH1 | CH2 | CH3 |
+| 2-3 | 2-3 | 1-2 | CH4 | CH5 | CH6 | CH7 |
+| 2-3 | 1-2 | 2-3 | CH0 | CH4 | CH1 | CH5 |
+| 2-3 | 1-2 | 1-2 | CH0 | CH6 | CH1 | CH7 |
+| 1-2 | 2-3 | 2-3 | CH2 | CH4 | CH3 | CH5 |
+| 1-2 | 2-3 | 1-2 | CH2 | CH6 | CH3 | CH7 |
 
 Table 13. Output Bit Locations (J10-J13)
 
-| BIT   | POSITION   | POSITION   | POSITION   | POSITION   |
-|-------|------------|------------|------------|------------|
-| CLK   | J10-38     | J11-38     | J12-38     | J13-38     |
-| D11   | J10-26     | J11-26     | J12-26     | J13-26     |
-| D10   | J10-24     | J11-24     | J12-24     | J13-24     |
-| D9    | J10-22     | J11-22     | J12-22     | J13-22     |
-| D8    | J10-20     | J11-20     | J12-20     | J13-20     |
-| D7    | J10-18     | J11-18     | J12-18     | J13-18     |
-| D6    | J10-16     | J11-16     | J12-16     | J13-16     |
-| D5    | J10-14     | J11-14     | J12-14     | J13-14     |
-| D4    | J10-12     | J11-12     | J12-12     | J13-12     |
-| D3    | J10-10     | J11-10     | J12-10     | J13-10     |
-| D2    | J10-8      | J11-8      | J12-8      | J13-8      |
-| D1    | J10-6      | J11-6      | J12-6      | J13-6      |
-| D0    | J10-4      | J11-4      | J12-4      | J13-4      |
+| BIT | POSITION | POSITION | POSITION | POSITION |
+| - | - | - | - | - |
+| CLK | J10-38 | J11-38 | J12-38 | J13-38 |
+| D11 | J10-26 | J11-26 | J12-26 | J13-26 |
+| D10 | J10-24 | J11-24 | J12-24 | J13-24 |
+| D9 | J10-22 | J11-22 | J12-22 | J13-22 |
+| D8 | J10-20 | J11-20 | J12-20 | J13-20 |
+| D7 | J10-18 | J11-18 | J12-18 | J13-18 |
+| D6 | J10-16 | J11-16 | J12-16 | J13-16 |
+| D5 | J10-14 | J11-14 | J12-14 | J13-14 |
+| D4 | J10-12 | J11-12 | J12-12 | J13-12 |
+| D3 | J10-10 | J11-10 | J12-10 | J13-10 |
+| D2 | J10-8 | J11-8 | J12-8 | J13-8 |
+| D1 | J10-6 | J11-6 | J12-6 | J13-6 |
+| D0 | J10-4 | J11-4 | J12-4 | J13-4 |
 
 Note: Remaining pins are no connects.
 
@@ -488,10 +488,10 @@ Jumper JU8 controls the output enabled of the deserializer. See Table 14 for jum
 
 Table 14. Deserializer Output Enables (JU8)
 
-| SHUNT POSITION   | EV KIT FUNCTION              |
-|------------------|------------------------------|
-| 1-2              | Deserializer output disabled |
-| 2-3*             | Deserializer output enabled  |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| 1-2 | Deserializer output disabled |
+| 2-3* | Deserializer output enabled |
 
 <!-- image -->
 
@@ -625,9 +625,9 @@ Figure 14. MAX1434/MAX1436/MAX1437/MAX1438 EV Kit Component Placement Guide-Sold
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                             | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 6/05            | Initial release                                                                                         | -               |
-|                 1 | 8/10            | Added lead-free parts to Part Selection Table and EV Kit Component List and updated Component Suppliers | 1, 3            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/05 | Initial release | - |
+| 1 | 8/10 | Added lead-free parts to Part Selection Table and EV Kit Component List and updated Component Suppliers | 1, 3 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

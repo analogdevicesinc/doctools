@@ -71,65 +71,65 @@ Two 2.5 V precision voltage reference outputs (For details, see ADC/DAC Specific
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
-| TABLE OF CONTENTS                                                                                                                                                        |         |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------|---------|
-| System Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                  | . . . 1 |
-| Analog Front End . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                       | . . . 1 |
-| Table of Contents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                    | . . . 2 |
-| Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                   | . . . 2 |
-| General Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                          | . . . 3 |
-| Analog Front End . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                             | . . . 4 |
-| Arm Cortex-M4 Core . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                     | . . . 7 |
-| EmbeddedICE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                        | . . . 7 |
-| Processor Infrastructure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                     | . . . 8 |
-| Memory Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                    | . . . 8 |
-| System Acceleration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                | . 10    |
-| Security Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                          | . 10    |
-| Security Features Disclaimer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                           | . 11    |
-| Processor Reliability Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                           | . 11    |
-| Additional Processor Peripherals . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                   | . 11    |
-| Clock and Power Management . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                   | . 14    |
-| System Debug Unit (SDU) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                            | . 16    |
-| Development Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                | . 17    |
-| Additional Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                     | . 17    |
-| Related Signal Chains . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                  | . 17    |
-| ADSP-CM40xF Detailed Signal Descriptions . . . . . . . . . . . . . . .                                                                                                   | . 18    |
-| ADSP-CM403F 120-Lead LQFP Signal Descriptions . . . . .                                                                                                                  | . 22    |
-| ADSP-CM403F GPIO Multiplexing for 120-Lead LQFP .                                                                                                                        | . 27    |
-| ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Signal Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .      | . 29    |
-| REVISION HISTORY 4/2026-Rev. Ato Rev. B                                                                                                                                  |         |
-| Changes to ADSP-CM40x Family Product Features . . . . . .                                                                                                                | . . . 3 |
-| Changes to Boot Modes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                | . 10    |
-| Changes to ADSP-CM40xF Detailed Signal Description .                                                                                                                     | . 18    |
-| Changes to Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                                | . 64    |
-| Changes to TWI0VSEL Settings and VDD_EXT/VBUSTWI . . . . . . . . . .                                                                                                     | . 64    |
-| Changes to Flash Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                          | . 73    |
-| Changes to Equivalent Device Loading for AC Measurements (Includes All Fixtures) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 107     |
-| Changes to Environmental Conditions . . . . . . . . . . . . . . . . . . . . . . .                                                                                        | 107     |
-| Changes to Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                      | 123     |
+| TABLE OF CONTENTS |  |
+| - | - |
+| System Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . 1 |
+| Analog Front End . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . 1 |
+| Table of Contents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . 2 |
+| Revision History . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . 2 |
+| General Description . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . 3 |
+| Analog Front End . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . 4 |
+| Arm Cortex-M4 Core . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . 7 |
+| EmbeddedICE . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . 7 |
+| Processor Infrastructure . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . 8 |
+| Memory Architecture . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . . . 8 |
+| System Acceleration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 10 |
+| Security Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 10 |
+| Security Features Disclaimer . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 11 |
+| Processor Reliability Features . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 11 |
+| Additional Processor Peripherals . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 11 |
+| Clock and Power Management . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 14 |
+| System Debug Unit (SDU) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 16 |
+| Development Tools . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 17 |
+| Additional Information . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 17 |
+| Related Signal Chains . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 17 |
+| ADSP-CM40xF Detailed Signal Descriptions . . . . . . . . . . . . . . . | . 18 |
+| ADSP-CM403F 120-Lead LQFP Signal Descriptions . . . . . | . 22 |
+| ADSP-CM403F GPIO Multiplexing for 120-Lead LQFP . | . 27 |
+| ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Signal Descriptions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 29 |
+| REVISION HISTORY 4/2026-Rev. Ato Rev. B |  |
+| Changes to ADSP-CM40x Family Product Features . . . . . . | . . . 3 |
+| Changes to Boot Modes . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 10 |
+| Changes to ADSP-CM40xF Detailed Signal Description . | . 18 |
+| Changes to Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 64 |
+| Changes to TWI0VSEL Settings and VDD_EXT/VBUSTWI . . . . . . . . . . | . 64 |
+| Changes to Flash Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 73 |
+| Changes to Equivalent Device Loading for AC Measurements (Includes All Fixtures) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 107 |
+| Changes to Environmental Conditions . . . . . . . . . . . . . . . . . . . . . . . | 107 |
+| Changes to Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 123 |
 
-| ADSP-CM407F/ADSP-CM408F GPIO Multiplexing for                                                                                                                  | 176-   |
-|----------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|
-| Lead LQFP . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                          | . 37   |
-| ADSP-CM409F 212-Ball BGA Signal Descriptions . . . . . . .                                                                                                     | . 40   |
-| ADSP-CM409F GPIO Multiplexing for 212-Ball BGA . . .                                                                                                           | . 48   |
-| ADSP-CM40xF Designer Quick Reference . . . . . . . . . . . . . . . . .                                                                                         | . 51   |
-| Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                     | . 64   |
-| Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                         | . 64   |
-| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                           | . 66   |
-| ADC/DAC Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                 | . 68   |
-| Flash Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                   | . 73   |
-| Absolute Maximum Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                     | . 74   |
-| ESD Sensitivity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                              | . 74   |
-| Timing Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                        | . 75   |
-| Output Drive Currents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                            | 106    |
-| Test Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                | 106    |
-| Environmental Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                                   | 107    |
-| ADSP-CM403F 120-Lead LQFP Lead Assignments . . . . . .                                                                                                         | 109    |
-| ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Lead Assignments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 112    |
-| ADSP-CM409F 212-Ball BGA Ball Assignments . . . . . . . . . .                                                                                                  | 116    |
-| Outline Dimensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                                 | 120    |
-| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .                                           | 123    |
+| ADSP-CM407F/ADSP-CM408F GPIO Multiplexing for | 176- |
+| - | - |
+| Lead LQFP . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 37 |
+| ADSP-CM409F 212-Ball BGA Signal Descriptions . . . . . . . | . 40 |
+| ADSP-CM409F GPIO Multiplexing for 212-Ball BGA . . . | . 48 |
+| ADSP-CM40xF Designer Quick Reference . . . . . . . . . . . . . . . . . | . 51 |
+| Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 64 |
+| Operating Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 64 |
+| Electrical Characteristics . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 66 |
+| ADC/DAC Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 68 |
+| Flash Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 73 |
+| Absolute Maximum Ratings . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 74 |
+| ESD Sensitivity . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 74 |
+| Timing Specifications . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | . 75 |
+| Output Drive Currents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 106 |
+| Test Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 106 |
+| Environmental Conditions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 107 |
+| ADSP-CM403F 120-Lead LQFP Lead Assignments . . . . . . | 109 |
+| ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Lead Assignments . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 112 |
+| ADSP-CM409F 212-Ball BGA Ball Assignments . . . . . . . . . . | 116 |
+| Outline Dimensions . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 120 |
+| Ordering Guide . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | 123 |
 
 ## GENERAL DESCRIPTION
 
@@ -141,26 +141,26 @@ By integrating a rich set of industry-leading system peripherals and memory (sho
 
 Table 1. ADSP-CM40x Family Product Features
 
-| Generic                 | ADSP-CM403F                   | ADSP-CM407F                    | ADSP-CM407F                    | ADSP-CM408F                    | ADSP-CM408F                    | ADSP-CM409F                    |
-|-------------------------|-------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|--------------------------------|
-| Package                 | 120-Lead LQFP                 | 176-Lead LQFP                  | 176-Lead LQFP                  | 176-Lead LQFP                  | 176-Lead LQFP                  | 212-Ball BGA                   |
-| GPIOs                   | 40                            | 91                             | 91                             | 91                             | 91                             | 91                             |
-| SMC                     | 16-Bit Asynchronous/5 Address | 16-Bit Asynchronous/24 Address | 16-Bit Asynchronous/24 Address | 16-Bit Asynchronous/24 Address | 16-Bit Asynchronous/24 Address | 16-Bit Asynchronous/24 Address |
-| ADC ENOB (No Averaging) | 13+                           | 11+                            | 11+                            | 13+                            | 13+                            | 13+                            |
-| ADC Inputs              | 24                            | 16                             | 16                             | 16                             | 16                             | 24                             |
-| DAC Outputs             | 2                             | N/A                            | N/A                            | N/A                            | N/A                            | 2                              |
-| SPORTs                  | 3 Half-SPORTs                 | 4 Half-SPORTs                  | 4 Half-SPORTs                  | 4 Half-SPORTs                  | 4 Half-SPORTs                  | 4 Half-SPORTs                  |
-| Ethernet                | N/A                           | 1                              | N/A                            | 1                              | N/A                            | 1                              |
-| USB                     | N/A                           | 1                              | 1                              | 1                              | 1                              | 1                              |
-| External SPI            | 1                             | 2                              | 2                              | 2                              | 2                              | 2                              |
-| HAE                     | 1                             | 1                              | 1                              | 1                              | 1                              | 1                              |
-| CAN                     | 2                             | 2                              | 2                              | 2                              | 2                              | 2                              |
-| UART                    | 3                             | 3                              | 3                              | 3                              | 3                              | 3                              |
-| Feature Set Code        | C                             | A                              | B                              | A                              | B                              | A                              |
-| L1 SRAM (kB)            | 384                           | 384                            | 384                            | 384                            | 384                            | 384                            |
-| Flash (kB)              | 2048                          | 2048                           | 2048                           | 2048                           | 2048                           | 2048                           |
-| Core Clock (MHz)        | 240                           | 240                            | 240                            | 240                            | 240                            | 240                            |
-| Model                   | ADSP-CM403CSWZ-CF1            | ADSP-CM407CSWZ-AF1             | ADSP-CM407CSWZ-BF1             | ADSP-CM408CSWZ-AF1             | ADSP-CM408CSWZ-BF1             | ADSP-CM409CBCZ-AF1             |
+| Generic | ADSP-CM403F | ADSP-CM407F | ADSP-CM407F | ADSP-CM408F | ADSP-CM408F | ADSP-CM409F |
+| - | - | - | - | - | - | - |
+| Package | 120-Lead LQFP | 176-Lead LQFP | 176-Lead LQFP | 176-Lead LQFP | 176-Lead LQFP | 212-Ball BGA |
+| GPIOs | 40 | 91 | 91 | 91 | 91 | 91 |
+| SMC | 16-Bit Asynchronous/5 Address | 16-Bit Asynchronous/24 Address | 16-Bit Asynchronous/24 Address | 16-Bit Asynchronous/24 Address | 16-Bit Asynchronous/24 Address | 16-Bit Asynchronous/24 Address |
+| ADC ENOB (No Averaging) | 13+ | 11+ | 11+ | 13+ | 13+ | 13+ |
+| ADC Inputs | 24 | 16 | 16 | 16 | 16 | 24 |
+| DAC Outputs | 2 | N/A | N/A | N/A | N/A | 2 |
+| SPORTs | 3 Half-SPORTs | 4 Half-SPORTs | 4 Half-SPORTs | 4 Half-SPORTs | 4 Half-SPORTs | 4 Half-SPORTs |
+| Ethernet | N/A | 1 | N/A | 1 | N/A | 1 |
+| USB | N/A | 1 | 1 | 1 | 1 | 1 |
+| External SPI | 1 | 2 | 2 | 2 | 2 | 2 |
+| HAE | 1 | 1 | 1 | 1 | 1 | 1 |
+| CAN | 2 | 2 | 2 | 2 | 2 | 2 |
+| UART | 3 | 3 | 3 | 3 | 3 | 3 |
+| Feature Set Code | C | A | B | A | B | A |
+| L1 SRAM (kB) | 384 | 384 | 384 | 384 | 384 | 384 |
+| Flash (kB) | 2048 | 2048 | 2048 | 2048 | 2048 | 2048 |
+| Core Clock (MHz) | 240 | 240 | 240 | 240 | 240 | 240 |
+| Model | ADSP-CM403CSWZ-CF1 | ADSP-CM407CSWZ-AF1 | ADSP-CM407CSWZ-BF1 | ADSP-CM408CSWZ-AF1 | ADSP-CM408CSWZ-BF1 | ADSP-CM409CBCZ-AF1 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -362,41 +362,41 @@ Accesses in this region (0x2000\_0000 to 0x3FFF\_FFFF) are performed by the Arm 
 
 <!-- image -->
 
-| [ )))) ))))   | 5HVHUYHG                        |
-|---------------|---------------------------------|
-| [ )           | 0 3005 5HJLVWHUV %              |
-| [ )           |                                 |
-| [ (           |                                 |
-| [ (           | 5HVHUYHG                        |
-| [ ( ) )       | &RUH6LJKW 520 .%                |
-| [ (           | $50 33% 'HYLFHV .%              |
-| [ (           | $V\QF 0%                        |
-| [ &           | 0HPRU\ %DQN                     |
-| [ $           | 5HVHUYHG                        |
-| [             | $V\QF 0HPRU\ %DQN 0%            |
-| [             | 5HVHUYHG                        |
-| [             | $V\QF 0HPRU\ %DQN 0%            |
-| [             | 5HVHUYHG                        |
-| [             | $V\QF 0HPRU\ %DQN 0%            |
-|               | 5HVHUYHG                        |
-| [             | 63, $GGUHVV 6SDFH 0%            |
-|               | 5HVHUYHG                        |
-| [ [           | 6\VWHP 005 %LW %DQG $OLDV 0%    |
-| [             | 5HVHUYHG                        |
-| [             | 6\VWHP 005 5HJLVWHUV 0%         |
-| [ &           | 'DWD 65$0 %LW %DQG $OLDV PD[ 0% |
-| [             |                                 |
-| [             | 5HVHUYHG                        |
-| [             | / 0DLQ 65$0 'DWD PD[ .%         |
-| [ $           | 5HVHUYHG                        |
-| [             | 0HP< 63, 60& &RGH 6SDFH 0%      |
-| [             | 5HVHUYHG                        |
-| [             | 0HP; 63, )ODVK 0%               |
-| [             | 5HVHUYHG                        |
-|               | / &RGH 65$0 PD[ .%              |
-| [             |                                 |
-| [             | / %RRW 520                      |
-|               | .%                              |
+| [ )))) )))) | 5HVHUYHG |
+| - | - |
+| [ ) | 0 3005 5HJLVWHUV % |
+| [ ) |  |
+| [ ( |  |
+| [ ( | 5HVHUYHG |
+| [ ( ) ) | &RUH6LJKW 520 .% |
+| [ ( | $50 33% 'HYLFHV .% |
+| [ ( | $V\QF 0% |
+| [ & | 0HPRU\ %DQN |
+| [ $ | 5HVHUYHG |
+| [ | $V\QF 0HPRU\ %DQN 0% |
+| [ | 5HVHUYHG |
+| [ | $V\QF 0HPRU\ %DQN 0% |
+| [ | 5HVHUYHG |
+| [ | $V\QF 0HPRU\ %DQN 0% |
+|  | 5HVHUYHG |
+| [ | 63, $GGUHVV 6SDFH 0% |
+|  | 5HVHUYHG |
+| [ [ | 6\VWHP 005 %LW %DQG $OLDV 0% |
+| [ | 5HVHUYHG |
+| [ | 6\VWHP 005 5HJLVWHUV 0% |
+| [ & | 'DWD 65$0 %LW %DQG $OLDV PD[ 0% |
+| [ |  |
+| [ | 5HVHUYHG |
+| [ | / 0DLQ 65$0 'DWD PD[ .% |
+| [ $ | 5HVHUYHG |
+| [ | 0HP< 63, 60& &RGH 6SDFH 0% |
+| [ | 5HVHUYHG |
+| [ | 0HP; 63, )ODVK 0% |
+| [ | 5HVHUYHG |
+|  | / &RGH 65$0 PD[ .% |
+| [ |  |
+| [ | / %RRW 520 |
+|  | .% |
 
 ## External Asynchronous Parallel Flash/RAM
 
@@ -426,12 +426,12 @@ The boot modes are shown in Table 2. These modes are implemented by the SYS\_BMO
 
 Table 2. Boot Modes
 
-|   SYS_BMODE[1:0] Setting | Description                                                                                                             |
-|--------------------------|-------------------------------------------------------------------------------------------------------------------------|
-|                       00 | NoBoot/FlashErase.Theprocessordoesnot boot. Rather, the boot kernel continually pollsforaflasheraseoperationviatheTAPC. |
-|                       01 | Flash Boot. Boot from integrated Flash memory through the SPI2.                                                         |
-|                       10 | SPI Slave Boot. Boot through the SPI0 peripheral configured as a slave.                                                 |
-|                       11 | UART Boot. Boot through the UART0 peripheral configured as a slave.                                                     |
+| SYS_BMODE[1:0] Setting | Description |
+| - | - |
+| 00 | NoBoot/FlashErase.Theprocessordoesnot boot. Rather, the boot kernel continually pollsforaflasheraseoperationviatheTAPC. |
+| 01 | Flash Boot. Boot from integrated Flash memory through the SPI2. |
+| 10 | SPI Slave Boot. Boot through the SPI0 peripheral configured as a slave. |
+| 11 | UART Boot. Boot through the UART0 peripheral configured as a slave. |
 
 ## SYSTEM ACCELERATION
 
@@ -684,12 +684,12 @@ The processor provides three operating modes, each with a different performance/
 
 ## Table 3. Power Settings
 
-| Mode       | CGUPLL   | CGUPLL Bypassed   | f CCLK   | f SCLK   | Core Power   |
-|------------|----------|-------------------|----------|----------|--------------|
-| Full On    | Enabled  | No                | Enabled  | Enabled  | On           |
-| Active     | Enabled  | Yes               | Enabled  | Enabled  | On           |
-|            | Disabled | Yes               | Enabled  | Enabled  | On           |
-| Deep Sleep | Disabled | -                 | Disabled | Disabled | On           |
+| Mode | CGUPLL | CGUPLL Bypassed | f CCLK | f SCLK | Core Power |
+| - | - | - | - | - | - |
+| Full On | Enabled | No | Enabled | Enabled | On |
+| Active | Enabled | Yes | Enabled | Enabled | On |
+|  | Disabled | Yes | Enabled | Enabled | On |
+| Deep Sleep | Disabled | - | Disabled | Disabled | On |
 
 ## Crystal Oscillator (SYS\_XTAL)
 
@@ -733,12 +733,12 @@ SYS\_CLKOUT can be used to output one of several different clocks used on the pr
 
 Table 4. SYS\_CLKOUT Source and Divider Options
 
-| Clock Source        | Divider                     |
-|---------------------|-----------------------------|
-| CCLK (Core Clock)   | By 4                        |
-| OCLK (Output Clock) | Programmable                |
-| USBCLK              | Programmable                |
-| CLKBUF              | None, direct from SYS_CLKIN |
+| Clock Source | Divider |
+| - | - |
+| CCLK (Core Clock) | By 4 |
+| OCLK (Output Clock) | Programmable |
+| USBCLK | Programmable |
+| CLKBUF | None, direct from SYS_CLKIN |
 
 ## Power Management
 
@@ -748,11 +748,11 @@ The dynamic power management feature of the processor allows the processor's cor
 
 Table 5. Power Domains
 
-| Power Domain       | V DD Range   |
-|--------------------|--------------|
-| All Internal Logic | V DD_INT     |
-| Digital I/O        | V DD_EXT     |
-| Analog             | V DD_ANA     |
+| Power Domain | V DD Range |
+| - | - |
+| All Internal Logic | V DD_INT |
+| Digital I/O | V DD_EXT |
+| Analog | V DD_ANA |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -856,76 +856,76 @@ Table 6 provides a detailed description of each pin.
 
 Table 6. ADSP-CM40xF Detailed Signal Description
 
-| SignalName   | Direction Description   | Direction Description                                                                                                                                                                                                                             |
-|--------------|-------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ADC_VINnn    | Input                   | Channel nn. Single-Ended Analog Input for ADCs. nn = 00 to 11 for each ADC                                                                                                                                                                        |
-| BYP_An       |                         | On-chip Analog PowerRegulation Bypass Filter Nodefor ADC. Connect to decoupling capacitors. n =0, 1                                                                                                                                               |
-| BYP_D0       |                         | On-chip Digital Power Regulation Bypass Filter Node for Analog Subsystem. Connect to decoupling capacitors.                                                                                                                                       |
-| CAN_RX       | Input                   | CANReceive. Typically an external CAN transceiver's RX output.                                                                                                                                                                                    |
-| CAN_TX       | Output                  | CANTransmit. Typically an external CAN transceiver's TX input.                                                                                                                                                                                    |
-| CNT_OUTA     | Output                  | Counter Output Divider A. Frequency scaled output in Quadrature encoder mode of GP Counter                                                                                                                                                        |
-| CNT_OUTB     | Output                  | Counter Output Divider B. Frequency scaled output in Quadrature encoder mode of GP Counter                                                                                                                                                        |
-| CNT_DG       | Input                   | CNTCount DownandGate. Depending on the mode of operation this input acts either as a count down signal or a gate signal. Count Down: This input causes the GP counter to decrement. Gate: Stops the GP counter from incrementing or decrementing. |
-| CNT_UD       | Input                   | Count UpandDirection. Depending on the modeof operation this input acts either as a count up signal or a direction signal. Count Up: This input causes the GP counter to increment.                                                               |
-| CNT_ZM       | Input                   | Count Zero Marker. Input that connects to the zero marker output of a rotary device or detects the pressing of a push button.                                                                                                                     |
-| CPTMR_INn    | Input                   | Capture Timer Input Pins. n = 0, 1, 2                                                                                                                                                                                                             |
-| DACn_VOUT    | Output                  | DACOutput. Analog voltage output. n = 0, 1                                                                                                                                                                                                        |
-| ETH_CRS      | Input                   | EMACCarrier Sense. Multiplexed on alternate clock cycles. CRS: Asserted by the PHY when either the transmit or receive medium is not idle. Deasserted when both are idle. RXDV: Asserted by the PHY when the data on RXDn is valid.               |
-| ETH_MDC      | Output                  | EMACManagementChannelClock. Clocks the MDCinput of the PHY.                                                                                                                                                                                       |
-| ETH_MDIO     | I/O                     | EMACManagementChannelSerial Data. Bidirectional data bus for PHY control.                                                                                                                                                                         |
-| ETH_PTPAUXIN | Input                   | EMACPTPAuxiliaryTrigger Input. Assert this signal to take an auxiliary snapshot of the time and store it in the auxiliary time stamp FIFO.                                                                                                        |
-| ETH_PTPCLKIN | Input                   | EMACPTPClock Input. Optional external PTP clock input.                                                                                                                                                                                            |
-| ETH_PTPPPS   | Output                  | EMACPTPPulse-Per-Second Output. When the Advanced Time Stamp feature is enabled, this signal is asserted based on the PPS mode selected. Otherwise, PTPPPS is asserted every time the seconds counter is incremented.                             |
-| ETH_REFCLK   | Input                   | EMACReference Clock. Externally supplied Ethernet clock.                                                                                                                                                                                          |
-| ETH_RXDn     | Input                   | EMACReceive Data n. Receive data bus. n = 0, 1                                                                                                                                                                                                    |
-| ETH_TXDn     | Output                  | EMACTransmit Data n. Transmit data bus. n = 0, 1                                                                                                                                                                                                  |
-| ETH_TXEN     | I/O                     | EMACTransmit Enable. When asserted indicates that the data on TXDn is valid.                                                                                                                                                                      |
-| JTG_SWCLK    | Input                   | Serial Wire Clock. Clocks data into and out of the target during debug.                                                                                                                                                                           |
-| JTG_SWDIO    | I/O                     | Serial Wire Data IO. Sends and receives serial data to and from the target during debug.                                                                                                                                                          |
-| JTG_SWO      | Output                  | Serial Wire Out. Provides trace data to the emulator.                                                                                                                                                                                             |
-| JTG_TCK      | Input                   | JTAG Clock. JTAG test access port clock.                                                                                                                                                                                                          |
-| JTG_TDI      | Input                   | JTAG Serial Data In. JTAG test access port data input.                                                                                                                                                                                            |
-| JTG_TDO      | Output                  | JTAG Serial Data Out. JTAG test access port data output.                                                                                                                                                                                          |
-| JTG_TMS      | Input                   | JTAG ModeSelect. JTAG test access port mode select.                                                                                                                                                                                               |
+| SignalName | Direction Description | Direction Description |
+| - | - | - |
+| ADC_VINnn | Input | Channel nn. Single-Ended Analog Input for ADCs. nn = 00 to 11 for each ADC |
+| BYP_An |  | On-chip Analog PowerRegulation Bypass Filter Nodefor ADC. Connect to decoupling capacitors. n =0, 1 |
+| BYP_D0 |  | On-chip Digital Power Regulation Bypass Filter Node for Analog Subsystem. Connect to decoupling capacitors. |
+| CAN_RX | Input | CANReceive. Typically an external CAN transceiver's RX output. |
+| CAN_TX | Output | CANTransmit. Typically an external CAN transceiver's TX input. |
+| CNT_OUTA | Output | Counter Output Divider A. Frequency scaled output in Quadrature encoder mode of GP Counter |
+| CNT_OUTB | Output | Counter Output Divider B. Frequency scaled output in Quadrature encoder mode of GP Counter |
+| CNT_DG | Input | CNTCount DownandGate. Depending on the mode of operation this input acts either as a count down signal or a gate signal. Count Down: This input causes the GP counter to decrement. Gate: Stops the GP counter from incrementing or decrementing. |
+| CNT_UD | Input | Count UpandDirection. Depending on the modeof operation this input acts either as a count up signal or a direction signal. Count Up: This input causes the GP counter to increment. |
+| CNT_ZM | Input | Count Zero Marker. Input that connects to the zero marker output of a rotary device or detects the pressing of a push button. |
+| CPTMR_INn | Input | Capture Timer Input Pins. n = 0, 1, 2 |
+| DACn_VOUT | Output | DACOutput. Analog voltage output. n = 0, 1 |
+| ETH_CRS | Input | EMACCarrier Sense. Multiplexed on alternate clock cycles. CRS: Asserted by the PHY when either the transmit or receive medium is not idle. Deasserted when both are idle. RXDV: Asserted by the PHY when the data on RXDn is valid. |
+| ETH_MDC | Output | EMACManagementChannelClock. Clocks the MDCinput of the PHY. |
+| ETH_MDIO | I/O | EMACManagementChannelSerial Data. Bidirectional data bus for PHY control. |
+| ETH_PTPAUXIN | Input | EMACPTPAuxiliaryTrigger Input. Assert this signal to take an auxiliary snapshot of the time and store it in the auxiliary time stamp FIFO. |
+| ETH_PTPCLKIN | Input | EMACPTPClock Input. Optional external PTP clock input. |
+| ETH_PTPPPS | Output | EMACPTPPulse-Per-Second Output. When the Advanced Time Stamp feature is enabled, this signal is asserted based on the PPS mode selected. Otherwise, PTPPPS is asserted every time the seconds counter is incremented. |
+| ETH_REFCLK | Input | EMACReference Clock. Externally supplied Ethernet clock. |
+| ETH_RXDn | Input | EMACReceive Data n. Receive data bus. n = 0, 1 |
+| ETH_TXDn | Output | EMACTransmit Data n. Transmit data bus. n = 0, 1 |
+| ETH_TXEN | I/O | EMACTransmit Enable. When asserted indicates that the data on TXDn is valid. |
+| JTG_SWCLK | Input | Serial Wire Clock. Clocks data into and out of the target during debug. |
+| JTG_SWDIO | I/O | Serial Wire Data IO. Sends and receives serial data to and from the target during debug. |
+| JTG_SWO | Output | Serial Wire Out. Provides trace data to the emulator. |
+| JTG_TCK | Input | JTAG Clock. JTAG test access port clock. |
+| JTG_TDI | Input | JTAG Serial Data In. JTAG test access port data input. |
+| JTG_TDO | Output | JTAG Serial Data Out. JTAG test access port data output. |
+| JTG_TMS | Input | JTAG ModeSelect. JTAG test access port mode select. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
-| SignalName   | Direction   | Description                                                                                                                                                                                                                                                       |
-|--------------|-------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JTG_TRST     | Input       | JTAG Reset. JTAG test access port reset.                                                                                                                                                                                                                          |
-| Px_nn        | I/O         | Position n. General purpose input/output. See the GP Ports chapter in the processor hardware reference for programming information.                                                                                                                               |
-| PWM_AH       | Output      | PWMChannelAHighSide. High side drive signal.                                                                                                                                                                                                                      |
-| PWM_AL       | Output      | PWMChannelALowSide. Low side drive signal.                                                                                                                                                                                                                        |
-| PWM_BH       | Output      | PWMChannelBHighSide. High side drive signal.                                                                                                                                                                                                                      |
-| PWM_BL       | Output      | PWMChannelBLowSide. Low side drive signal.                                                                                                                                                                                                                        |
-| PWM_CH       | Output      | PWMChannelCHighSide. High side drive signal.                                                                                                                                                                                                                      |
-| PWM_CL       | Output      | PWMChannelCLowSide. Low side drive signal.                                                                                                                                                                                                                        |
-| PWM_DH       | Output      | PWMChannelDHighSide. High side drive signal.                                                                                                                                                                                                                      |
-| PWM_DL       | Output      | PWMChannelDLowSide. Low side drive signal.                                                                                                                                                                                                                        |
-| PWM_SYNC     | I/O         | PWMSynchronizationsignal. This is an inputpinwhenPWMisconfigured to receive external sync signal. It is an output pin whenPWMSync is generated internally.                                                                                                        |
-| PWM_TRIPn    | Input       | PWMTripInput. When asserted the selected PWMchannel outputs are shut down immediately.                                                                                                                                                                            |
-| REFCAP       | Analog      | Output of BandGap Generator Filter Node                                                                                                                                                                                                                           |
-| SINC_CLKn    | Output      | SINC Clock n. n = 0, 1                                                                                                                                                                                                                                            |
-| SINC_Dn      | Input       | SINC Data n. n = 0 to 3                                                                                                                                                                                                                                           |
-| SMC_Ann      | Output      | SMCAddress n. Address bus. n = 0 to 24                                                                                                                                                                                                                            |
-| SMC_ABEn     | Output      | SMCByteEnable n. Indicates whether the lower or upper byte of a memory is being accessed. Whenanasynchronouswriteismadetotheupperbyteofa16-bitmemory,SMC_ABE1=0andSMC_ABE0=1. Whenanasynchronouswriteismadetothelowerbyteofa16-bitmemory,SMC_ABE1=1andSMC_ABE0=0. |
-| SMC_AMSn     | Output      | SMCMemorySelect n. Typically connects to the chip select of a memory device. n = 0, 1, 2, 3                                                                                                                                                                       |
-| SMC_AOE      | Output      | SMCOutput Enable. Asserts at the beginning of the setup period of a read access.                                                                                                                                                                                  |
-| SMC_ARDY     | Input       | SMCAsynchronousReady. FlowcontrolsignalusedbymemorydevicestoindicatetotheSMCwhenfurther transactions may proceed.                                                                                                                                                 |
-| SMC_ARE      | Output      | SMCReadEnable. Asserts at the beginning of a read access.                                                                                                                                                                                                         |
-| SMC_AWE      | Output      | SMCWrite Enable. Asserts for the duration of a write access period.                                                                                                                                                                                               |
-| SMC_Dnn      | I/O         | SMCDatan. Bidirectional data bus. n = 0 to 15                                                                                                                                                                                                                     |
-| SPI_CLK      | I/O         | SPI Clock. Input in slave mode, output in master mode.                                                                                                                                                                                                            |
-| SPI_D2       | I/O         | SPI Data 2. Used to transfer serial data in quad mode. Open drain in ODMmode.                                                                                                                                                                                     |
-| SPI_D3       | I/O         | SPI Data 3. Used to transfer serial data in quad mode. Open drain in ODMmode.                                                                                                                                                                                     |
-| SPI_MISO     | I/O         | SPI MasterIn, Slave Out. Used to transfer serial data. Operates in the samedirection as SPI_MOSI in dual and quad modes. Open drain in ODMmode.                                                                                                                   |
-| SPI_MOSI     | I/O         | SPI MasterOut,SlaveIn. Used to transfer serial data. Operates in the samedirection as SPI_MISO in dualand quad modes. Open drain in ODMmode.                                                                                                                      |
-| SPI_RDY      | I/O         | SPI Ready. Optional flow signal to hold-off faster masters. Output in slave mode, input in master mode.                                                                                                                                                           |
-| SPI_SELn     | Output      | SPI Slave Select Output n. Used in master mode to enable the desired slave.                                                                                                                                                                                       |
-| SPI_SS       | Input       | SPI Slave Select Input. Slave mode: acts as the slave select input. Master mode: optionally serves as an error detection input for the SPI when there are multiple masters.                                                                                       |
-| SPT_ACLK     | I/O         | SPORT AChannel Clock. Data and frame sync are driven/sampled with respect to this clock. This signal can be either internally or externally generated.                                                                                                            |
-| SPT_AD0      | I/O         | SPORTAChannelData0. PrimarybidirectionaldataI/O.Thissignalcanbeconfiguredasanoutputtotransmit serial data, or as an input to receive serial data.                                                                                                                 |
-| SPT_AD1      | I/O         | SPORT AChannel Data 1. Secondary bidirectional data I/O. This signal can be configured as an output to transmit serial data, or as an input to receive serial data.                                                                                               |
+| SignalName | Direction | Description |
+| - | - | - |
+| JTG_TRST | Input | JTAG Reset. JTAG test access port reset. |
+| Px_nn | I/O | Position n. General purpose input/output. See the GP Ports chapter in the processor hardware reference for programming information. |
+| PWM_AH | Output | PWMChannelAHighSide. High side drive signal. |
+| PWM_AL | Output | PWMChannelALowSide. Low side drive signal. |
+| PWM_BH | Output | PWMChannelBHighSide. High side drive signal. |
+| PWM_BL | Output | PWMChannelBLowSide. Low side drive signal. |
+| PWM_CH | Output | PWMChannelCHighSide. High side drive signal. |
+| PWM_CL | Output | PWMChannelCLowSide. Low side drive signal. |
+| PWM_DH | Output | PWMChannelDHighSide. High side drive signal. |
+| PWM_DL | Output | PWMChannelDLowSide. Low side drive signal. |
+| PWM_SYNC | I/O | PWMSynchronizationsignal. This is an inputpinwhenPWMisconfigured to receive external sync signal. It is an output pin whenPWMSync is generated internally. |
+| PWM_TRIPn | Input | PWMTripInput. When asserted the selected PWMchannel outputs are shut down immediately. |
+| REFCAP | Analog | Output of BandGap Generator Filter Node |
+| SINC_CLKn | Output | SINC Clock n. n = 0, 1 |
+| SINC_Dn | Input | SINC Data n. n = 0 to 3 |
+| SMC_Ann | Output | SMCAddress n. Address bus. n = 0 to 24 |
+| SMC_ABEn | Output | SMCByteEnable n. Indicates whether the lower or upper byte of a memory is being accessed. Whenanasynchronouswriteismadetotheupperbyteofa16-bitmemory,SMC_ABE1=0andSMC_ABE0=1. Whenanasynchronouswriteismadetothelowerbyteofa16-bitmemory,SMC_ABE1=1andSMC_ABE0=0. |
+| SMC_AMSn | Output | SMCMemorySelect n. Typically connects to the chip select of a memory device. n = 0, 1, 2, 3 |
+| SMC_AOE | Output | SMCOutput Enable. Asserts at the beginning of the setup period of a read access. |
+| SMC_ARDY | Input | SMCAsynchronousReady. FlowcontrolsignalusedbymemorydevicestoindicatetotheSMCwhenfurther transactions may proceed. |
+| SMC_ARE | Output | SMCReadEnable. Asserts at the beginning of a read access. |
+| SMC_AWE | Output | SMCWrite Enable. Asserts for the duration of a write access period. |
+| SMC_Dnn | I/O | SMCDatan. Bidirectional data bus. n = 0 to 15 |
+| SPI_CLK | I/O | SPI Clock. Input in slave mode, output in master mode. |
+| SPI_D2 | I/O | SPI Data 2. Used to transfer serial data in quad mode. Open drain in ODMmode. |
+| SPI_D3 | I/O | SPI Data 3. Used to transfer serial data in quad mode. Open drain in ODMmode. |
+| SPI_MISO | I/O | SPI MasterIn, Slave Out. Used to transfer serial data. Operates in the samedirection as SPI_MOSI in dual and quad modes. Open drain in ODMmode. |
+| SPI_MOSI | I/O | SPI MasterOut,SlaveIn. Used to transfer serial data. Operates in the samedirection as SPI_MISO in dualand quad modes. Open drain in ODMmode. |
+| SPI_RDY | I/O | SPI Ready. Optional flow signal to hold-off faster masters. Output in slave mode, input in master mode. |
+| SPI_SELn | Output | SPI Slave Select Output n. Used in master mode to enable the desired slave. |
+| SPI_SS | Input | SPI Slave Select Input. Slave mode: acts as the slave select input. Master mode: optionally serves as an error detection input for the SPI when there are multiple masters. |
+| SPT_ACLK | I/O | SPORT AChannel Clock. Data and frame sync are driven/sampled with respect to this clock. This signal can be either internally or externally generated. |
+| SPT_AD0 | I/O | SPORTAChannelData0. PrimarybidirectionaldataI/O.Thissignalcanbeconfiguredasanoutputtotransmit serial data, or as an input to receive serial data. |
+| SPT_AD1 | I/O | SPORT AChannel Data 1. Secondary bidirectional data I/O. This signal can be configured as an output to transmit serial data, or as an input to receive serial data. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -933,49 +933,49 @@ Table 6.
 
 ADSP-CM40xF Detailed Signal Description (Continued)
 
-| SignalName   | Direction Description   | Direction Description                                                                                                                                                                                                                                                      |
-|--------------|-------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SPT_AFS      | I/O                     | SPORT AChannel Frame Sync. The frame sync pulse initiates shifting of serial data. This signal is either generated internally or externally.                                                                                                                               |
-| SPT_ATDV     | Output                  | SPORT AChannel Transmit Data Valid. This signal is optional and only active when SPORT is configured in multi-channel transmit mode. It is asserted during enabled slots.                                                                                                  |
-| SPT_BCLK     | I/O                     | SPORTBChannel Clock. Data and frame sync are driven/sampled with respect to this clock. This signal can be either internally or externally generated.                                                                                                                      |
-| SPT_BD0      | I/O                     | SPORTBChannelData0. PrimarybidirectionaldataI/O.Thissignalcanbeconfiguredasanoutputtotransmit serial data, or as an input to receive serial data.                                                                                                                          |
-| SPT_BD1      | I/O                     | SPORT BChannel Data 1. Secondary bidirectional data I/O. This signal can be configured as an output to transmit serial data, or as an input to receive serial data.                                                                                                        |
-| SPT_BFS      | I/O                     | SPORT BChannel Frame Sync. The frame sync pulse initiates shifting of serial data. This signal is either generated internally or externally.                                                                                                                               |
-| SPT_BTDV     | Output                  | SPORTBChannel Transmit Data Valid. This signal is optional and only active when SPORT is configured in multi-channel transmit mode. It is asserted during enabled slots.                                                                                                   |
-| SYS_BMODEn   | Input                   | Boot ModeControl n. Selects the boot mode of the processor. n = 0, 1                                                                                                                                                                                                       |
-| SYS_CLKIN    | Input                   | Processor Clock/Crystal Input. Connect to an external clock source or crystal.                                                                                                                                                                                             |
-| SYS_CLKOUT   | Output                  | Processor Clock Output. Outputs internal clocks. Clocks may be divided down. See the CGU chapter in the processor hardware reference for more details.                                                                                                                     |
-| SYS_DSWAKEn  | Input                   | System Deep Sleep Wakeupinputs. n = 0 to 3                                                                                                                                                                                                                                 |
-| SYS_FAULT    | Output                  | System Fault. Indicates system fault.                                                                                                                                                                                                                                      |
-| SYS_HWRST    | Input                   | Processor Hardware Reset Control. Resets the device when asserted.                                                                                                                                                                                                         |
-| SYS_NMI      | Input                   | Non-maskable Interrupt. See the processor hardware and programming references for more details.                                                                                                                                                                            |
-| SYS_RESOUT   | Output                  | Processor Reset Output. Indicates that the device is in the reset state.                                                                                                                                                                                                   |
-| SYS_XTAL     | Output                  | System Crystal Output. Drives an external crystal. Must be left unconnected if an external clock is driving CLKIN.                                                                                                                                                         |
-| TM_ACIn      | Input                   | GPTimerAlternateCaptureInputn. ProvidesanadditionalinputforGPTimersinWIDCAP,WATCHDOG,and PININT modes. n = 0 to 5                                                                                                                                                          |
-| TM_ACLKn     | Input                   | GPTimer Alternate Clock n. Provides an additional time base for use by an individual timer. n = 0 to 5                                                                                                                                                                     |
-| TM_CLK       | Input                   | GPTimer Clock. Provides an additional global time base for use by all the GP timers.                                                                                                                                                                                       |
-| TM_TMRn      | I/O                     | GPTimerTimern. Themaininput/outputsignalforeachtimer.n=0to7.InPWMOUTmode,outputisdriven onthispin.InWidthcapturemode,itactsasinputandTimermeasureswidthand/orperiodofincomingsignal on this pin. In EXTCLK mode, Timer counts number of incoming signal edges on this pin. |
-| TRACE_CLK    | Output                  | EmbeddedTrace Module Clock. Reference clock for the Trace Unit.                                                                                                                                                                                                            |
-| TRACE_Dn     | Output                  | EmbeddedTraceModuleDatan. OutputdataforclockedmodesandchangesonbothedgesofTRACE_CLK. n = 0 to 3                                                                                                                                                                            |
-| TWI_SCL      | I/O                     | TWI Serial Clock. Clock output when master, clock input when slave. Compatible with I 2 C bus standard.                                                                                                                                                                    |
-| TWI_SDA      | I/O                     | TWI Serial Data. Receives or transmits data. Compatible with I 2 C bus standard.                                                                                                                                                                                           |
-| UART_CTS     | Input                   | UARTClear to Send. Input Hardware Flow control signal. Transmitter initiates the transfer only when this signal is active.                                                                                                                                                 |
-| UART_RTS     | Output                  | UARTRequest to Send. Output Hardware Flow control signal. Receiver activates this signal when it is ready to receive new transfers.                                                                                                                                        |
-| UART_RX      | Input                   | UARTReceive. Receiveinput.Typicallyconnectstoatransceiverthatmeetstheelectricalrequirements of the device being communicated with.                                                                                                                                         |
-| UART_TX      | Output                  | UARTTransmit. Transmit output. Typically connects to a transceiver that meets the electrical requirements of the device being communicated with.                                                                                                                           |
-| USB_DM       | I/O                     | USBData -. Bidirectional differential data line.                                                                                                                                                                                                                           |
-| USB_DP       | I/O                     | USBData + . Bidirectional differential data line.                                                                                                                                                                                                                          |
+| SignalName | Direction Description | Direction Description |
+| - | - | - |
+| SPT_AFS | I/O | SPORT AChannel Frame Sync. The frame sync pulse initiates shifting of serial data. This signal is either generated internally or externally. |
+| SPT_ATDV | Output | SPORT AChannel Transmit Data Valid. This signal is optional and only active when SPORT is configured in multi-channel transmit mode. It is asserted during enabled slots. |
+| SPT_BCLK | I/O | SPORTBChannel Clock. Data and frame sync are driven/sampled with respect to this clock. This signal can be either internally or externally generated. |
+| SPT_BD0 | I/O | SPORTBChannelData0. PrimarybidirectionaldataI/O.Thissignalcanbeconfiguredasanoutputtotransmit serial data, or as an input to receive serial data. |
+| SPT_BD1 | I/O | SPORT BChannel Data 1. Secondary bidirectional data I/O. This signal can be configured as an output to transmit serial data, or as an input to receive serial data. |
+| SPT_BFS | I/O | SPORT BChannel Frame Sync. The frame sync pulse initiates shifting of serial data. This signal is either generated internally or externally. |
+| SPT_BTDV | Output | SPORTBChannel Transmit Data Valid. This signal is optional and only active when SPORT is configured in multi-channel transmit mode. It is asserted during enabled slots. |
+| SYS_BMODEn | Input | Boot ModeControl n. Selects the boot mode of the processor. n = 0, 1 |
+| SYS_CLKIN | Input | Processor Clock/Crystal Input. Connect to an external clock source or crystal. |
+| SYS_CLKOUT | Output | Processor Clock Output. Outputs internal clocks. Clocks may be divided down. See the CGU chapter in the processor hardware reference for more details. |
+| SYS_DSWAKEn | Input | System Deep Sleep Wakeupinputs. n = 0 to 3 |
+| SYS_FAULT | Output | System Fault. Indicates system fault. |
+| SYS_HWRST | Input | Processor Hardware Reset Control. Resets the device when asserted. |
+| SYS_NMI | Input | Non-maskable Interrupt. See the processor hardware and programming references for more details. |
+| SYS_RESOUT | Output | Processor Reset Output. Indicates that the device is in the reset state. |
+| SYS_XTAL | Output | System Crystal Output. Drives an external crystal. Must be left unconnected if an external clock is driving CLKIN. |
+| TM_ACIn | Input | GPTimerAlternateCaptureInputn. ProvidesanadditionalinputforGPTimersinWIDCAP,WATCHDOG,and PININT modes. n = 0 to 5 |
+| TM_ACLKn | Input | GPTimer Alternate Clock n. Provides an additional time base for use by an individual timer. n = 0 to 5 |
+| TM_CLK | Input | GPTimer Clock. Provides an additional global time base for use by all the GP timers. |
+| TM_TMRn | I/O | GPTimerTimern. Themaininput/outputsignalforeachtimer.n=0to7.InPWMOUTmode,outputisdriven onthispin.InWidthcapturemode,itactsasinputandTimermeasureswidthand/orperiodofincomingsignal on this pin. In EXTCLK mode, Timer counts number of incoming signal edges on this pin. |
+| TRACE_CLK | Output | EmbeddedTrace Module Clock. Reference clock for the Trace Unit. |
+| TRACE_Dn | Output | EmbeddedTraceModuleDatan. OutputdataforclockedmodesandchangesonbothedgesofTRACE_CLK. n = 0 to 3 |
+| TWI_SCL | I/O | TWI Serial Clock. Clock output when master, clock input when slave. Compatible with I 2 C bus standard. |
+| TWI_SDA | I/O | TWI Serial Data. Receives or transmits data. Compatible with I 2 C bus standard. |
+| UART_CTS | Input | UARTClear to Send. Input Hardware Flow control signal. Transmitter initiates the transfer only when this signal is active. |
+| UART_RTS | Output | UARTRequest to Send. Output Hardware Flow control signal. Receiver activates this signal when it is ready to receive new transfers. |
+| UART_RX | Input | UARTReceive. Receiveinput.Typicallyconnectstoatransceiverthatmeetstheelectricalrequirements of the device being communicated with. |
+| UART_TX | Output | UARTTransmit. Transmit output. Typically connects to a transceiver that meets the electrical requirements of the device being communicated with. |
+| USB_DM | I/O | USBData -. Bidirectional differential data line. |
+| USB_DP | I/O | USBData + . Bidirectional differential data line. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
-| Table 6. ADSP-CM40xF Detailed Signal Description (Continued)   | Table 6. ADSP-CM40xF Detailed Signal Description (Continued)   | Table 6. ADSP-CM40xF Detailed Signal Description (Continued)                                                                                                                                                                                                            |
-|----------------------------------------------------------------|----------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| SignalName                                                     | Direction                                                      | Description                                                                                                                                                                                                                                                             |
-| USB_ID                                                         | Input                                                          | USBOTGID. Senses whether the controller is a host or device. This signal is pulled low when an A-type plug issensed (signifying that theUSBcontrolleristheAdevice),buttheinputishighwhenaB-typeplugissensed (signifying that the USB controller is the B device).       |
-| USB_VBC                                                        | Output                                                         | USBVBUSControl. ControlsanexternalvoltagesourcetosupplyVBUSwheninhostmode.Maybeconfigured as open drain. Polarity is configurable as well.                                                                                                                              |
-| USB_VBUS                                                       | I/O                                                            | USBBus Voltage. Connects to bus voltage in host and device modes.                                                                                                                                                                                                       |
-| VREFn                                                          | I/O                                                            | VoltageReferenceforADC. Wheninternal reference is selected for ADC, the VREFpin is used for connecting bypass caps. Whenexternal reference is selected, an external reference device should be connected to these pins to supply the external reference voltage. n=0,1. |
-| VREG_BASE                                                      | Output                                                         | Voltage RegulatorBase Node. Connected to Base of PNPtransistor whenusing internal VDD_INTreference.                                                                                                                                                                     |
+| Table 6. ADSP-CM40xF Detailed Signal Description (Continued) | Table 6. ADSP-CM40xF Detailed Signal Description (Continued) | Table 6. ADSP-CM40xF Detailed Signal Description (Continued) |
+| - | - | - |
+| SignalName | Direction | Description |
+| USB_ID | Input | USBOTGID. Senses whether the controller is a host or device. This signal is pulled low when an A-type plug issensed (signifying that theUSBcontrolleristheAdevice),buttheinputishighwhenaB-typeplugissensed (signifying that the USB controller is the B device). |
+| USB_VBC | Output | USBVBUSControl. ControlsanexternalvoltagesourcetosupplyVBUSwheninhostmode.Maybeconfigured as open drain. Polarity is configurable as well. |
+| USB_VBUS | I/O | USBBus Voltage. Connects to bus voltage in host and device modes. |
+| VREFn | I/O | VoltageReferenceforADC. Wheninternal reference is selected for ADC, the VREFpin is used for connecting bypass caps. Whenexternal reference is selected, an external reference device should be connected to these pins to supply the external reference voltage. n=0,1. |
+| VREG_BASE | Output | Voltage RegulatorBase Node. Connected to Base of PNPtransistor whenusing internal VDD_INTreference. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -990,245 +990,245 @@ The processor's pin definitions are shown in Table 7. The columns in this table 
 
 Table 7. ADSP-CM403F 120-Lead LQFP Signal Descriptions
 
-| SignalName   | Description                                                                                                  | Port      | PinName    |
-|--------------|--------------------------------------------------------------------------------------------------------------|-----------|------------|
-| ADC0_VIN00   | Channel 0 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN00 |
-| ADC0_VIN01   | Channel 1 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN01 |
-| ADC0_VIN02   | Channel 2 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN02 |
-| ADC0_VIN03   | Channel 3 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN03 |
-| ADC0_VIN04   | Channel 4 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN04 |
-| ADC0_VIN05   | Channel 5 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN05 |
-| ADC0_VIN06   | Channel 6 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN06 |
-| ADC0_VIN07   | Channel 7 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN07 |
-| ADC0_VIN08   | Channel 8 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN08 |
-| ADC0_VIN09   | Channel 9 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN09 |
-| ADC0_VIN10   | Channel 10 Single-Ended Analog Input for ADC0                                                                | Not Muxed | ADC0_VIN10 |
-| ADC0_VIN11   | Channel 11 Single-Ended Analog Input for ADC0                                                                | Not Muxed | ADC0_VIN11 |
-| ADC1_VIN00   | Channel 0 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN00 |
-| ADC1_VIN01   | Channel 1 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN01 |
-| ADC1_VIN02   | Channel 2 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN02 |
-| ADC1_VIN03   | Channel 3 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN03 |
-| ADC1_VIN04   | Channel 4 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN04 |
-| ADC1_VIN05   | Channel 5 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN05 |
-| ADC1_VIN06   | Channel 6 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN06 |
-| ADC1_VIN07   | Channel 7 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN07 |
-| ADC1_VIN08   | Channel 8 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN08 |
-| ADC1_VIN09   | Channel 9 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN09 |
-| ADC1_VIN10   | Channel 10 Single-Ended Analog Input for ADC1                                                                | Not Muxed | ADC1_VIN10 |
-| ADC1_VIN11   | Channel 11 Single-Ended Analog Input for ADC1                                                                | Not Muxed | ADC1_VIN11 |
-| BYP_A0       | On-chip Analog Power Regulation Bypass Filter Nodefor ADC0(see recommended bypass - Figure 4)                | Not Muxed | BYP_A0     |
-| BYP_A1       | On-chip Analog Power Regulation Bypass Filter Nodefor ADC1(see recommended bypass - Figure 4)                | Not Muxed | BYP_A1     |
-| BYP_D0       | On-chip Digital Power Regulation Bypass Filter Node for Analog Subsystem (see recommended bypass - Figure 4) | Not Muxed | BYP_D0     |
-| CAN0_RX      | CAN0 Receive                                                                                                 | B         | PB_15      |
-| CAN0_TX      | CAN0 Transmit                                                                                                | C         | PC_00      |
-| CAN1_RX      | CAN1 Receive                                                                                                 | B         | PB_10      |
-| CAN1_TX      | CAN1 Transmit                                                                                                | B         | PB_11      |
-| CNT0_DG      | CNT0 Count Down and Gate                                                                                     | B         | PB_02      |
-| CNT0_OUTA    | CNT0 Output Divider A                                                                                        | B         | PB_13      |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| ADC0_VIN00 | Channel 0 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN00 |
+| ADC0_VIN01 | Channel 1 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN01 |
+| ADC0_VIN02 | Channel 2 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN02 |
+| ADC0_VIN03 | Channel 3 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN03 |
+| ADC0_VIN04 | Channel 4 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN04 |
+| ADC0_VIN05 | Channel 5 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN05 |
+| ADC0_VIN06 | Channel 6 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN06 |
+| ADC0_VIN07 | Channel 7 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN07 |
+| ADC0_VIN08 | Channel 8 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN08 |
+| ADC0_VIN09 | Channel 9 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN09 |
+| ADC0_VIN10 | Channel 10 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN10 |
+| ADC0_VIN11 | Channel 11 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN11 |
+| ADC1_VIN00 | Channel 0 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN00 |
+| ADC1_VIN01 | Channel 1 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN01 |
+| ADC1_VIN02 | Channel 2 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN02 |
+| ADC1_VIN03 | Channel 3 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN03 |
+| ADC1_VIN04 | Channel 4 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN04 |
+| ADC1_VIN05 | Channel 5 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN05 |
+| ADC1_VIN06 | Channel 6 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN06 |
+| ADC1_VIN07 | Channel 7 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN07 |
+| ADC1_VIN08 | Channel 8 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN08 |
+| ADC1_VIN09 | Channel 9 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN09 |
+| ADC1_VIN10 | Channel 10 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN10 |
+| ADC1_VIN11 | Channel 11 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN11 |
+| BYP_A0 | On-chip Analog Power Regulation Bypass Filter Nodefor ADC0(see recommended bypass - Figure 4) | Not Muxed | BYP_A0 |
+| BYP_A1 | On-chip Analog Power Regulation Bypass Filter Nodefor ADC1(see recommended bypass - Figure 4) | Not Muxed | BYP_A1 |
+| BYP_D0 | On-chip Digital Power Regulation Bypass Filter Node for Analog Subsystem (see recommended bypass - Figure 4) | Not Muxed | BYP_D0 |
+| CAN0_RX | CAN0 Receive | B | PB_15 |
+| CAN0_TX | CAN0 Transmit | C | PC_00 |
+| CAN1_RX | CAN1 Receive | B | PB_10 |
+| CAN1_TX | CAN1 Transmit | B | PB_11 |
+| CNT0_DG | CNT0 Count Down and Gate | B | PB_02 |
+| CNT0_OUTA | CNT0 Output Divider A | B | PB_13 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 7. ADSP-CM403F 120-Lead LQFP Signal Descriptions (Continued)
 
-| SignalName    | Description                                                           | Port         | PinName       |
-|---------------|-----------------------------------------------------------------------|--------------|---------------|
-| CNT0_OUTB     | CNT0 Output Divider B                                                 | B            | PB_14         |
-| CNT0_UD       | CNT0 Count Up and Direction                                           | B            | PB_01         |
-| CNT0_ZM       | CNT0 Count Zero Marker                                                | B            | PB_00         |
-| CNT1_DG       | CNT1 Count Down and Gate                                              | B            | PB_05         |
-| CNT1_UD       | CNT1 Count Up and Direction                                           | B            | PB_04         |
-| CNT1_ZM       | CNT1 Count Zero Marker                                                | B            | PB_03         |
-| CPTMR0_IN0    | CPTMR0 Capture Timer0 Input 0                                         | B            | PB_07         |
-| CPTMR0_IN1    | CPTMR0 Capture Timer0 Input 1                                         | B            | PB_08         |
-| CPTMR0_IN2    | CPTMR0 Capture Timer0 Input 2                                         | B            | PB_09         |
-| DAC0_VOUT     | Analog Voltage Output 0                                               | Not Muxed    | DAC0_VOUT     |
-| DAC1_VOUT     | Analog Voltage Output 1                                               | Not Muxed    | DAC1_VOUT     |
-| GND           | Digital Ground                                                        | Not Muxed    | GND           |
-| GND_ANA0      | Analog Ground return for VDD_ANA0 (see recommended bypass - Figure 4) | Not Muxed    | GND_ANA0      |
-| GND_ANA1      | Analog Ground return for VDD_ANA1 (see recommended bypass - Figure 4) | Not Muxed    | GND_ANA1      |
-| GND_ANA2      | Analog Ground (see recommended bypass - Figure 4)                     | Not Muxed    | GND_ANA2      |
-| GND_ANA3      | Analog Ground (see recommended bypass - Figure 4)                     | Not Muxed    | GND_ANA3      |
-| GND_VREF0     | Ground return for VREF0 (see recommendedbypassfilter - Figure         | 4) Not Muxed | GND_VREF0     |
-| GND_VREF1     | Ground return for VREF1 (see recommendedbypassfilter - Figure 4)      | Not Muxed    | GND_VREF1     |
-| JTG_TCK/SWCLK | JTAG Clock/Serial Wire Clock                                          | Not Muxed    | JTG_TCK/SWCLK |
-| JTG_TDI       | JTAG Serial Data In                                                   | Not Muxed    | JTG_TDI       |
-| JTG_TDO/SWO   | JTAG Serial Data Out/Serial Wire Trace Output                         | Not Muxed    | JTG_TDO/SWO   |
-| JTG_TMS/SWDIO | JTAG Mode Select/Serial Wire Debug Data I/O                           | Not Muxed    | JTG_TMS/SWDIO |
-| JTG_TRST      | JTAG Reset                                                            | Not Muxed    | JTG_TRST      |
-| PA_00-PA_15   | Port A Positions 0 - 15                                               | A            | PA_00 - PA_15 |
-| PB_00-PB_15   | Port B Positions 0 - 15                                               | B            | PB_00 - PB_15 |
-| PC_00-PC_07   | Port C Positions 0 - 7                                                | C            | PC_00 - PC_07 |
-| PWM0_AH       | PWM0Channel A High Side                                               | A            | PA_02         |
-| PWM0_AL       | PWM0Channel A Low Side                                                | A            | PA_03         |
-| PWM0_BH       | PWM0Channel B High Side                                               | A            | PA_04         |
-| PWM0_BL       | PWM0Channel B Low Side                                                | A            | PA_05         |
-| PWM0_CH       | PWM0Channel C High Side                                               | A            | PA_06         |
-| PWM0_CL       | PWM0Channel C Low Side                                                | A            | PA_07         |
-| PWM0_DH       | PWM0Channel DHigh Side                                                | B            | PB_00         |
-| PWM0_DL       | PWM0Channel DLowSide                                                  | B            | PB_01         |
-| PWM0_SYNC     | PWM0Sync                                                              | A            | PA_00         |
-| PWM0_TRIP0    | PWM0Trip Input 0                                                      | A            | PA_01         |
-| PWM1_AH       | PWM1Channel A High Side                                               | A            | PA_12         |
-| PWM1_AL       | PWM1Channel A Low Side                                                | A            | PA_13         |
-| PWM1_BH       | PWM1Channel B High Side                                               | A            | PA_14         |
-| PWM1_BL       | PWM1Channel B Low Side                                                | A            | PA_15         |
-| PWM1_CH       | PWM1Channel C High Side                                               | A            | PA_08         |
-| PWM1_CL       | PWM1Channel C Low Side                                                | A            | PA_09         |
-| PWM1_DH       | PWM1Channel DHigh Side                                                | B            | PB_02         |
-|               | PWM1Sync                                                              | A            | PA_10         |
-| PWM1_SYNC     |                                                                       |              |               |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| CNT0_OUTB | CNT0 Output Divider B | B | PB_14 |
+| CNT0_UD | CNT0 Count Up and Direction | B | PB_01 |
+| CNT0_ZM | CNT0 Count Zero Marker | B | PB_00 |
+| CNT1_DG | CNT1 Count Down and Gate | B | PB_05 |
+| CNT1_UD | CNT1 Count Up and Direction | B | PB_04 |
+| CNT1_ZM | CNT1 Count Zero Marker | B | PB_03 |
+| CPTMR0_IN0 | CPTMR0 Capture Timer0 Input 0 | B | PB_07 |
+| CPTMR0_IN1 | CPTMR0 Capture Timer0 Input 1 | B | PB_08 |
+| CPTMR0_IN2 | CPTMR0 Capture Timer0 Input 2 | B | PB_09 |
+| DAC0_VOUT | Analog Voltage Output 0 | Not Muxed | DAC0_VOUT |
+| DAC1_VOUT | Analog Voltage Output 1 | Not Muxed | DAC1_VOUT |
+| GND | Digital Ground | Not Muxed | GND |
+| GND_ANA0 | Analog Ground return for VDD_ANA0 (see recommended bypass - Figure 4) | Not Muxed | GND_ANA0 |
+| GND_ANA1 | Analog Ground return for VDD_ANA1 (see recommended bypass - Figure 4) | Not Muxed | GND_ANA1 |
+| GND_ANA2 | Analog Ground (see recommended bypass - Figure 4) | Not Muxed | GND_ANA2 |
+| GND_ANA3 | Analog Ground (see recommended bypass - Figure 4) | Not Muxed | GND_ANA3 |
+| GND_VREF0 | Ground return for VREF0 (see recommendedbypassfilter - Figure | 4) Not Muxed | GND_VREF0 |
+| GND_VREF1 | Ground return for VREF1 (see recommendedbypassfilter - Figure 4) | Not Muxed | GND_VREF1 |
+| JTG_TCK/SWCLK | JTAG Clock/Serial Wire Clock | Not Muxed | JTG_TCK/SWCLK |
+| JTG_TDI | JTAG Serial Data In | Not Muxed | JTG_TDI |
+| JTG_TDO/SWO | JTAG Serial Data Out/Serial Wire Trace Output | Not Muxed | JTG_TDO/SWO |
+| JTG_TMS/SWDIO | JTAG Mode Select/Serial Wire Debug Data I/O | Not Muxed | JTG_TMS/SWDIO |
+| JTG_TRST | JTAG Reset | Not Muxed | JTG_TRST |
+| PA_00-PA_15 | Port A Positions 0 - 15 | A | PA_00 - PA_15 |
+| PB_00-PB_15 | Port B Positions 0 - 15 | B | PB_00 - PB_15 |
+| PC_00-PC_07 | Port C Positions 0 - 7 | C | PC_00 - PC_07 |
+| PWM0_AH | PWM0Channel A High Side | A | PA_02 |
+| PWM0_AL | PWM0Channel A Low Side | A | PA_03 |
+| PWM0_BH | PWM0Channel B High Side | A | PA_04 |
+| PWM0_BL | PWM0Channel B Low Side | A | PA_05 |
+| PWM0_CH | PWM0Channel C High Side | A | PA_06 |
+| PWM0_CL | PWM0Channel C Low Side | A | PA_07 |
+| PWM0_DH | PWM0Channel DHigh Side | B | PB_00 |
+| PWM0_DL | PWM0Channel DLowSide | B | PB_01 |
+| PWM0_SYNC | PWM0Sync | A | PA_00 |
+| PWM0_TRIP0 | PWM0Trip Input 0 | A | PA_01 |
+| PWM1_AH | PWM1Channel A High Side | A | PA_12 |
+| PWM1_AL | PWM1Channel A Low Side | A | PA_13 |
+| PWM1_BH | PWM1Channel B High Side | A | PA_14 |
+| PWM1_BL | PWM1Channel B Low Side | A | PA_15 |
+| PWM1_CH | PWM1Channel C High Side | A | PA_08 |
+| PWM1_CL | PWM1Channel C Low Side | A | PA_09 |
+| PWM1_DH | PWM1Channel DHigh Side | B | PB_02 |
+|  | PWM1Sync | A | PA_10 |
+| PWM1_SYNC |  |  |  |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 7. ADSP-CM403F 120-Lead LQFP Signal Descriptions (Continued)
 
-| SignalName   | Description                                              | Port      | PinName   |
-|--------------|----------------------------------------------------------|-----------|-----------|
-| PWM1_TRIP0   | PWM1Trip Input 0                                         | A         | PA_11     |
-| PWM2_AH      | PWM2Channel A High Side                                  | B         | PB_06     |
-| PWM2_AL      | PWM2Channel A Low Side                                   | B         | PB_07     |
-| PWM2_BH      | PWM2Channel B High Side                                  | B         | PB_08     |
-| PWM2_BL      | PWM2Channel B Low Side                                   | B         | PB_09     |
-| PWM2_CH      | PWM2Channel C High Side                                  | C         | PC_03     |
-| PWM2_CL      | PWM2Channel C Low Side                                   | C         | PC_04     |
-| PWM2_DH      | PWM2Channel DHigh Side                                   | C         | PC_05     |
-| PWM2_DL      | PWM2Channel DLowSide                                     | C         | PC_06     |
-| PWM2_SYNC    | PWM2Sync                                                 | B         | PB_04     |
-| PWM2_TRIP0   | PWM2Trip Input 0                                         | B         | PB_05     |
-| REFCAP       | Output of BandGap Generator Filter Node (see recommended | Not Muxed | REFCAP    |
-|              | bypass filter - Figure 4)                                |           |           |
-| SINC0_CLK0   | SINC0 Clock 0                                            | B         | PB_10     |
-| SINC0_CLK1   | SINC0 Clock 1                                            | C         | PC_07     |
-| SINC0_D0     | SINC0 Data 0                                             | B         | PB_11     |
-| SINC0_D1     | SINC0 Data 1                                             | B         | PB_12     |
-| SINC0_D2     | SINC0 Data 2                                             | B         | PB_13     |
-| SINC0_D3     | SINC0 Data 3                                             | B         | PB_14     |
-| SMC0_A01     | SMC0 Address 1                                           | B         | PB_13     |
-| SMC0_A02     | SMC0 Address 2                                           | B         | PB_14     |
-| SMC0_A03     | SMC0 Address 3                                           | B         | PB_15     |
-| SMC0_A04     | SMC0 Address 4                                           | C         | PC_00     |
-| SMC0_A05     | SMC0 Address 5                                           | C         | PC_01     |
-| SMC0_AMS0    | SMC0 Memory Select 0                                     | B         | PB_11     |
-| SMC0_AMS2    | SMC0 Memory Select 2                                     | A         | PA_07     |
-| SMC0_AOE     | SMC0 Output Enable                                       | B         | PB_12     |
-| SMC0_ARDY    | SMC0 Asynchronous Ready                                  | B         | PB_08     |
-| SMC0_ARE     | SMC0 Read Enable                                         | B         | PB_09     |
-| SMC0_AWE     | SMC0 Write Enable                                        | B         | PB_10     |
-| SMC0_D00     | SMC0 Data 0                                              | A         | PA_08     |
-| SMC0_D01     | SMC0 Data 1                                              | A         | PA_09     |
-| SMC0_D02     | SMC0 Data 2                                              | A         | PA_10     |
-| SMC0_D03     | SMC0 Data 3                                              | A         | PA_11     |
-| SMC0_D04     | SMC0 Data 4                                              | A         | PA_12     |
-| SMC0_D05     | SMC0 Data 5                                              | A         | PA_13     |
-| SMC0_D06     | SMC0 Data 6                                              | A         | PA_14     |
-| SMC0_D07     | SMC0 Data 7                                              | A         | PA_15     |
-| SMC0_D08     | SMC0 Data 8                                              | B         | PB_00     |
-| SMC0_D09     | SMC0 Data 9                                              | B         | PB_01     |
-| SMC0_D10     | SMC0 Data 10                                             | B         | PB_02     |
-| SMC0_D11     | SMC0 Data 11                                             | B         | PB_03     |
-| SMC0_D12     | SMC0 Data 12                                             | B         | PB_04     |
-| SMC0_D13     | SMC0 Data 13                                             | B         | PB_05     |
-| SMC0_D14     | SMC0 Data 14 SMC0 Data 15                                | B B       | PB_06     |
-| SMC0_D15     |                                                          |           | PB_07     |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| PWM1_TRIP0 | PWM1Trip Input 0 | A | PA_11 |
+| PWM2_AH | PWM2Channel A High Side | B | PB_06 |
+| PWM2_AL | PWM2Channel A Low Side | B | PB_07 |
+| PWM2_BH | PWM2Channel B High Side | B | PB_08 |
+| PWM2_BL | PWM2Channel B Low Side | B | PB_09 |
+| PWM2_CH | PWM2Channel C High Side | C | PC_03 |
+| PWM2_CL | PWM2Channel C Low Side | C | PC_04 |
+| PWM2_DH | PWM2Channel DHigh Side | C | PC_05 |
+| PWM2_DL | PWM2Channel DLowSide | C | PC_06 |
+| PWM2_SYNC | PWM2Sync | B | PB_04 |
+| PWM2_TRIP0 | PWM2Trip Input 0 | B | PB_05 |
+| REFCAP | Output of BandGap Generator Filter Node (see recommended | Not Muxed | REFCAP |
+|  | bypass filter - Figure 4) |  |  |
+| SINC0_CLK0 | SINC0 Clock 0 | B | PB_10 |
+| SINC0_CLK1 | SINC0 Clock 1 | C | PC_07 |
+| SINC0_D0 | SINC0 Data 0 | B | PB_11 |
+| SINC0_D1 | SINC0 Data 1 | B | PB_12 |
+| SINC0_D2 | SINC0 Data 2 | B | PB_13 |
+| SINC0_D3 | SINC0 Data 3 | B | PB_14 |
+| SMC0_A01 | SMC0 Address 1 | B | PB_13 |
+| SMC0_A02 | SMC0 Address 2 | B | PB_14 |
+| SMC0_A03 | SMC0 Address 3 | B | PB_15 |
+| SMC0_A04 | SMC0 Address 4 | C | PC_00 |
+| SMC0_A05 | SMC0 Address 5 | C | PC_01 |
+| SMC0_AMS0 | SMC0 Memory Select 0 | B | PB_11 |
+| SMC0_AMS2 | SMC0 Memory Select 2 | A | PA_07 |
+| SMC0_AOE | SMC0 Output Enable | B | PB_12 |
+| SMC0_ARDY | SMC0 Asynchronous Ready | B | PB_08 |
+| SMC0_ARE | SMC0 Read Enable | B | PB_09 |
+| SMC0_AWE | SMC0 Write Enable | B | PB_10 |
+| SMC0_D00 | SMC0 Data 0 | A | PA_08 |
+| SMC0_D01 | SMC0 Data 1 | A | PA_09 |
+| SMC0_D02 | SMC0 Data 2 | A | PA_10 |
+| SMC0_D03 | SMC0 Data 3 | A | PA_11 |
+| SMC0_D04 | SMC0 Data 4 | A | PA_12 |
+| SMC0_D05 | SMC0 Data 5 | A | PA_13 |
+| SMC0_D06 | SMC0 Data 6 | A | PA_14 |
+| SMC0_D07 | SMC0 Data 7 | A | PA_15 |
+| SMC0_D08 | SMC0 Data 8 | B | PB_00 |
+| SMC0_D09 | SMC0 Data 9 | B | PB_01 |
+| SMC0_D10 | SMC0 Data 10 | B | PB_02 |
+| SMC0_D11 | SMC0 Data 11 | B | PB_03 |
+| SMC0_D12 | SMC0 Data 12 | B | PB_04 |
+| SMC0_D13 | SMC0 Data 13 | B | PB_05 |
+| SMC0_D14 | SMC0 Data 14 SMC0 Data 15 | B B | PB_06 |
+| SMC0_D15 |  |  | PB_07 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 7. ADSP-CM403F 120-Lead LQFP Signal Descriptions (Continued)
 
-| SignalName   | Description                          | Port      | PinName    |
-|--------------|--------------------------------------|-----------|------------|
-| SPI0_CLK     | SPI0 Clock                           | C         | PC_03      |
-| SPI0_D2      | SPI0 Data 2                          | B         | PB_10      |
-| SPI0_D3      | SPI0 Data 3                          | B         | PB_11      |
-| SPI0_MISO    | SPI0 Master In, Slave Out            | C         | PC_04      |
-| SPI0_MOSI    | SPI0 Master Out, Slave In            | C         | PC_05      |
-| SPI0_RDY     | SPI0 Ready                           | C         | PC_02      |
-| SPI0_SEL1    | SPI0 Slave Select Output 1           | C         | PC_06      |
-| SPI0_SEL2    | SPI0 Slave Select Output 2           | B         | PB_13      |
-| SPI0_SEL3    | SPI0 Slave Select Output 3           | B         | PB_14      |
-| SPI0_SS      | SPI0 Slave Select Input              | B         | PB_14      |
-| SPT0_ACLK    | SPORT0 Channel A Clock               | B         | PB_00      |
-| SPT0_AD0     | SPORT0 Channel A Data 0              | B         | PB_02      |
-| SPT0_AD1     | SPORT0 Channel A Data 1              | B         | PB_03      |
-| SPT0_AFS     | SPORT0 Channel A Frame Sync          | B         | PB_01      |
-| SPT0_ATDV    | SPORT0 Channel A Transmit Data Valid | B         | PB_04      |
-| SPT1_ACLK    | SPORT1 Channel A Clock               | A         | PA_00      |
-| SPT1_AD0     | SPORT1 Channel A Data 0              | A         | PA_02      |
-| SPT1_AD1     | SPORT1 Channel A Data 1              | A         | PA_03      |
-| SPT1_AFS     | SPORT1 Channel A Frame Sync          | A         | PA_01      |
-| SPT1_ATDV    | SPORT1 Channel A Transmit Data Valid | B         | PB_15      |
-| SPT1_BCLK    | SPORT1 Channel B Clock               | A         | PA_04      |
-| SPT1_BD0     | SPORT1 Channel B Data 0              | A         | PA_06      |
-| SPT1_BD1     | SPORT1 Channel B Data 1              | A         | PA_07      |
-| SPT1_BFS     | SPORT1 Channel B Frame Sync          | A         | PA_05      |
-| SPT1_BTDV    | SPORT1 Channel B Transmit Data Valid | C         | PC_00      |
-| SYS_BMODE0   | Boot Mode Control 0                  | Not Muxed | SYS_BMODE0 |
-| SYS_BMODE1   | Boot Mode Control 1                  | Not Muxed | SYS_BMODE1 |
-| SYS_CLKIN    | Clock/Crystal Input                  | Not Muxed | SYS_CLKIN  |
-| SYS_CLKOUT   | Processor Clock Output               | Not Muxed | SYS_CLKOUT |
-| SYS_DSWAKE0  | Deep Sleep Wake-up 0                 | C         | PC_06      |
-| SYS_DSWAKE1  | Deep Sleep Wake-up 1                 | C         | PC_07      |
-| SYS_DSWAKE2  | Deep Sleep Wake-up 2                 | B         | PB_14      |
-| SYS_DSWAKE3  | Deep Sleep Wake-up 3                 | B         | PB_13      |
-| SYS_FAULT    | System Fault Output                  | Not Muxed | SYS_FAULT  |
-| SYS_HWRST    | Processor Hardware Reset Control     | Not Muxed | SYS_HWRST  |
-| SYS_NMI      | Nonmaskable Interrupt                | Not Muxed | SYS_NMI    |
-| SYS_RESOUT   | Reset Output                         | Not Muxed | SYS_RESOUT |
-| SYS_XTAL     | Crystal Output                       | Not Muxed | SYS_XTAL   |
-| TM0_ACI1     | TIMER0 Alternate Capture Input 1     | B         | PB_10      |
-| TM0_ACI2     | TIMER0 Alternate Capture Input 2     | B         | PB_08      |
-| TM0_ACI3     | TIMER0 Alternate Capture Input 3     | B         | PB_12      |
-| TM0_ACI4     | TIMER0 Alternate Capture Input 4     | B         | PB_15      |
-| TM0_ACI5     | TIMER0 Alternate Capture Input 5     | C         | PC_01      |
-| TM0_ACLK0    | TIMER0 Alternate Clock 0             | B         | PB_13      |
-| TM0_ACLK1    | TIMER0 Alternate Clock 1             | B         | PB_11      |
-| TM0_ACLK2    | TIMER0 Alternate Clock 2             | A         | PA_11      |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| SPI0_CLK | SPI0 Clock | C | PC_03 |
+| SPI0_D2 | SPI0 Data 2 | B | PB_10 |
+| SPI0_D3 | SPI0 Data 3 | B | PB_11 |
+| SPI0_MISO | SPI0 Master In, Slave Out | C | PC_04 |
+| SPI0_MOSI | SPI0 Master Out, Slave In | C | PC_05 |
+| SPI0_RDY | SPI0 Ready | C | PC_02 |
+| SPI0_SEL1 | SPI0 Slave Select Output 1 | C | PC_06 |
+| SPI0_SEL2 | SPI0 Slave Select Output 2 | B | PB_13 |
+| SPI0_SEL3 | SPI0 Slave Select Output 3 | B | PB_14 |
+| SPI0_SS | SPI0 Slave Select Input | B | PB_14 |
+| SPT0_ACLK | SPORT0 Channel A Clock | B | PB_00 |
+| SPT0_AD0 | SPORT0 Channel A Data 0 | B | PB_02 |
+| SPT0_AD1 | SPORT0 Channel A Data 1 | B | PB_03 |
+| SPT0_AFS | SPORT0 Channel A Frame Sync | B | PB_01 |
+| SPT0_ATDV | SPORT0 Channel A Transmit Data Valid | B | PB_04 |
+| SPT1_ACLK | SPORT1 Channel A Clock | A | PA_00 |
+| SPT1_AD0 | SPORT1 Channel A Data 0 | A | PA_02 |
+| SPT1_AD1 | SPORT1 Channel A Data 1 | A | PA_03 |
+| SPT1_AFS | SPORT1 Channel A Frame Sync | A | PA_01 |
+| SPT1_ATDV | SPORT1 Channel A Transmit Data Valid | B | PB_15 |
+| SPT1_BCLK | SPORT1 Channel B Clock | A | PA_04 |
+| SPT1_BD0 | SPORT1 Channel B Data 0 | A | PA_06 |
+| SPT1_BD1 | SPORT1 Channel B Data 1 | A | PA_07 |
+| SPT1_BFS | SPORT1 Channel B Frame Sync | A | PA_05 |
+| SPT1_BTDV | SPORT1 Channel B Transmit Data Valid | C | PC_00 |
+| SYS_BMODE0 | Boot Mode Control 0 | Not Muxed | SYS_BMODE0 |
+| SYS_BMODE1 | Boot Mode Control 1 | Not Muxed | SYS_BMODE1 |
+| SYS_CLKIN | Clock/Crystal Input | Not Muxed | SYS_CLKIN |
+| SYS_CLKOUT | Processor Clock Output | Not Muxed | SYS_CLKOUT |
+| SYS_DSWAKE0 | Deep Sleep Wake-up 0 | C | PC_06 |
+| SYS_DSWAKE1 | Deep Sleep Wake-up 1 | C | PC_07 |
+| SYS_DSWAKE2 | Deep Sleep Wake-up 2 | B | PB_14 |
+| SYS_DSWAKE3 | Deep Sleep Wake-up 3 | B | PB_13 |
+| SYS_FAULT | System Fault Output | Not Muxed | SYS_FAULT |
+| SYS_HWRST | Processor Hardware Reset Control | Not Muxed | SYS_HWRST |
+| SYS_NMI | Nonmaskable Interrupt | Not Muxed | SYS_NMI |
+| SYS_RESOUT | Reset Output | Not Muxed | SYS_RESOUT |
+| SYS_XTAL | Crystal Output | Not Muxed | SYS_XTAL |
+| TM0_ACI1 | TIMER0 Alternate Capture Input 1 | B | PB_10 |
+| TM0_ACI2 | TIMER0 Alternate Capture Input 2 | B | PB_08 |
+| TM0_ACI3 | TIMER0 Alternate Capture Input 3 | B | PB_12 |
+| TM0_ACI4 | TIMER0 Alternate Capture Input 4 | B | PB_15 |
+| TM0_ACI5 | TIMER0 Alternate Capture Input 5 | C | PC_01 |
+| TM0_ACLK0 | TIMER0 Alternate Clock 0 | B | PB_13 |
+| TM0_ACLK1 | TIMER0 Alternate Clock 1 | B | PB_11 |
+| TM0_ACLK2 | TIMER0 Alternate Clock 2 | A | PA_11 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 7. ADSP-CM403F 120-Lead LQFP Signal Descriptions (Continued)
 
-| SignalName   | Description                                                                                     | Port      | PinName   |
-|--------------|-------------------------------------------------------------------------------------------------|-----------|-----------|
-| TM0_ACLK3    | TIMER0 Alternate Clock 3                                                                        | A         | PA_10     |
-| TM0_ACLK4    | TIMER0 Alternate Clock 4                                                                        | A         | PA_09     |
-| TM0_ACLK5    | TIMER0 Alternate Clock 5                                                                        | A         | PA_08     |
-| TM0_CLK      | TIMER0 Clock                                                                                    | B         | PB_06     |
-| TM0_TMR0     | TIMER0 Timer 0                                                                                  | B         | PB_07     |
-| TM0_TMR1     | TIMER0 Timer 1                                                                                  | B         | PB_08     |
-| TM0_TMR2     | TIMER0 Timer 2                                                                                  | B         | PB_09     |
-| TM0_TMR3     | TIMER0 Timer 3                                                                                  | A         | PA_15     |
-| TM0_TMR4     | TIMER0 Timer 4                                                                                  | A         | PA_12     |
-| TM0_TMR5     | TIMER0 Timer 5                                                                                  | A         | PA_13     |
-| TM0_TMR6     | TIMER0 Timer 6                                                                                  | A         | PA_14     |
-| TM0_TMR7     | TIMER0 Timer 7                                                                                  | B         | PB_05     |
-| TRACE_CLK    | Embedded Trace Module Clock                                                                     | B         | PB_00     |
-| TRACE_D00    | Embedded Trace Module Data 0                                                                    | B         | PB_01     |
-| TRACE_D01    | Embedded Trace Module Data 1                                                                    | B         | PB_02     |
-| TRACE_D02    | Embedded Trace Module Data 2                                                                    | B         | PB_03     |
-| TRACE_D03    | Embedded Trace Module Data 3                                                                    | C         | PC_02     |
-| TWI0_SCL     | TWI0 Serial Clock                                                                               | Not Muxed | TWI0_SCL  |
-| TWI0_SDA     | TWI0 Serial Data                                                                                | Not Muxed | TWI0_SDA  |
-| UART0_CTS    | UART0 Clear to Send                                                                             | B         | PB_05     |
-| UART0_RTS    | UART0 Request to Send                                                                           | B         | PB_04     |
-| UART0_RX     | UART0 Receive                                                                                   | C         | PC_01     |
-| UART0_TX     | UART0 Transmit                                                                                  | C         | PC_02     |
-| UART1_CTS    | UART1 Clear to Send                                                                             | A         | PA_11     |
-| UART1_RTS    | UART1 Request to Send                                                                           | C         | PC_07     |
-| UART1_RX     | UART1 Receive                                                                                   | B         | PB_08     |
-| UART1_RX     | UART1 Receive                                                                                   | B         | PB_15     |
-| UART1_TX     | UART1 Transmit                                                                                  | B         | PB_09     |
-| UART1_TX     | UART1 Transmit                                                                                  | C         | PC_00     |
-| UART2_RX     | UART2 Receive                                                                                   | B         | PB_12     |
-| UART2_TX     | UART2 Transmit                                                                                  | C         | PC_07     |
-| VDD_ANA0     | Analog Voltage Domain (see recommended bypass - Figure 4)                                       | Not Muxed | VDD_ANA0  |
-| VDD_ANA1     | Analog Voltage Domain (see recommended bypass - Figure 4)                                       | Not Muxed | VDD_ANA1  |
-| VDD_EXT      | External Voltage Domain                                                                         | Not Muxed | VDD_EXT   |
-| VDD_INT      | Internal Voltage Domain                                                                         | Not Muxed | VDD_INT   |
-| VDD_VREG     | VREG Supply Voltage                                                                             | Not Muxed | VDD_VREG  |
-| VREF0        | Voltage Reference for ADC0. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF0     |
-| VREF1        | Voltage Reference for ADC1. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF1     |
-| VREG_BASE    | Voltage Regulator Base Node                                                                     | Not Muxed | VREG_BASE |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| TM0_ACLK3 | TIMER0 Alternate Clock 3 | A | PA_10 |
+| TM0_ACLK4 | TIMER0 Alternate Clock 4 | A | PA_09 |
+| TM0_ACLK5 | TIMER0 Alternate Clock 5 | A | PA_08 |
+| TM0_CLK | TIMER0 Clock | B | PB_06 |
+| TM0_TMR0 | TIMER0 Timer 0 | B | PB_07 |
+| TM0_TMR1 | TIMER0 Timer 1 | B | PB_08 |
+| TM0_TMR2 | TIMER0 Timer 2 | B | PB_09 |
+| TM0_TMR3 | TIMER0 Timer 3 | A | PA_15 |
+| TM0_TMR4 | TIMER0 Timer 4 | A | PA_12 |
+| TM0_TMR5 | TIMER0 Timer 5 | A | PA_13 |
+| TM0_TMR6 | TIMER0 Timer 6 | A | PA_14 |
+| TM0_TMR7 | TIMER0 Timer 7 | B | PB_05 |
+| TRACE_CLK | Embedded Trace Module Clock | B | PB_00 |
+| TRACE_D00 | Embedded Trace Module Data 0 | B | PB_01 |
+| TRACE_D01 | Embedded Trace Module Data 1 | B | PB_02 |
+| TRACE_D02 | Embedded Trace Module Data 2 | B | PB_03 |
+| TRACE_D03 | Embedded Trace Module Data 3 | C | PC_02 |
+| TWI0_SCL | TWI0 Serial Clock | Not Muxed | TWI0_SCL |
+| TWI0_SDA | TWI0 Serial Data | Not Muxed | TWI0_SDA |
+| UART0_CTS | UART0 Clear to Send | B | PB_05 |
+| UART0_RTS | UART0 Request to Send | B | PB_04 |
+| UART0_RX | UART0 Receive | C | PC_01 |
+| UART0_TX | UART0 Transmit | C | PC_02 |
+| UART1_CTS | UART1 Clear to Send | A | PA_11 |
+| UART1_RTS | UART1 Request to Send | C | PC_07 |
+| UART1_RX | UART1 Receive | B | PB_08 |
+| UART1_RX | UART1 Receive | B | PB_15 |
+| UART1_TX | UART1 Transmit | B | PB_09 |
+| UART1_TX | UART1 Transmit | C | PC_00 |
+| UART2_RX | UART2 Receive | B | PB_12 |
+| UART2_TX | UART2 Transmit | C | PC_07 |
+| VDD_ANA0 | Analog Voltage Domain (see recommended bypass - Figure 4) | Not Muxed | VDD_ANA0 |
+| VDD_ANA1 | Analog Voltage Domain (see recommended bypass - Figure 4) | Not Muxed | VDD_ANA1 |
+| VDD_EXT | External Voltage Domain | Not Muxed | VDD_EXT |
+| VDD_INT | Internal Voltage Domain | Not Muxed | VDD_INT |
+| VDD_VREG | VREG Supply Voltage | Not Muxed | VDD_VREG |
+| VREF0 | Voltage Reference for ADC0. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF0 |
+| VREF1 | Voltage Reference for ADC1. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF1 |
+| VREG_BASE | Voltage Regulator Base Node | Not Muxed | VREG_BASE |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -1238,60 +1238,60 @@ Table 8 through Table 10 identify the pin functions that are multiplexed on the 
 
 Table 8. Signal Multiplexing for Port A (120-Lead LQFP)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PA_00        | PWM0_SYNC                |                          | SPT1_ACLK                |                          |                                  |
-| PA_01        | PWM0_TRIP0               |                          | SPT1_AFS                 |                          |                                  |
-| PA_02        | PWM0_AH                  |                          | SPT1_AD0                 |                          |                                  |
-| PA_03        | PWM0_AL                  |                          | SPT1_AD1                 |                          |                                  |
-| PA_04        | PWM0_BH                  |                          | SPT1_BCLK                |                          |                                  |
-| PA_05        | PWM0_BL                  |                          | SPT1_BFS                 |                          |                                  |
-| PA_06        | PWM0_CH                  |                          | SPT1_BD0                 |                          |                                  |
-| PA_07        | PWM0_CL                  | SMC0_AMS2                | SPT1_BD1                 |                          |                                  |
-| PA_08        | PWM1_CH                  |                          | SMC0_D00                 |                          | TM0_ACLK5                        |
-| PA_09        | PWM1_CL                  |                          | SMC0_D01                 |                          | TM0_ACLK4                        |
-| PA_10        | PWM1_SYNC                |                          | SMC0_D02                 |                          | TM0_ACLK3                        |
-| PA_11        | PWM1_TRIP0               | UART1_CTS                | SMC0_D03                 |                          | TM0_ACLK2                        |
-| PA_12        | PWM1_AH                  | TM0_TMR4                 | SMC0_D04                 |                          |                                  |
-| PA_13        | PWM1_AL                  | TM0_TMR5                 | SMC0_D05                 |                          |                                  |
-| PA_14        | PWM1_BH                  | TM0_TMR6                 | SMC0_D06                 |                          |                                  |
-| PA_15        | PWM1_BL                  | TM0_TMR3                 | SMC0_D07                 |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PA_00 | PWM0_SYNC |  | SPT1_ACLK |  |  |
+| PA_01 | PWM0_TRIP0 |  | SPT1_AFS |  |  |
+| PA_02 | PWM0_AH |  | SPT1_AD0 |  |  |
+| PA_03 | PWM0_AL |  | SPT1_AD1 |  |  |
+| PA_04 | PWM0_BH |  | SPT1_BCLK |  |  |
+| PA_05 | PWM0_BL |  | SPT1_BFS |  |  |
+| PA_06 | PWM0_CH |  | SPT1_BD0 |  |  |
+| PA_07 | PWM0_CL | SMC0_AMS2 | SPT1_BD1 |  |  |
+| PA_08 | PWM1_CH |  | SMC0_D00 |  | TM0_ACLK5 |
+| PA_09 | PWM1_CL |  | SMC0_D01 |  | TM0_ACLK4 |
+| PA_10 | PWM1_SYNC |  | SMC0_D02 |  | TM0_ACLK3 |
+| PA_11 | PWM1_TRIP0 | UART1_CTS | SMC0_D03 |  | TM0_ACLK2 |
+| PA_12 | PWM1_AH | TM0_TMR4 | SMC0_D04 |  |  |
+| PA_13 | PWM1_AL | TM0_TMR5 | SMC0_D05 |  |  |
+| PA_14 | PWM1_BH | TM0_TMR6 | SMC0_D06 |  |  |
+| PA_15 | PWM1_BL | TM0_TMR3 | SMC0_D07 |  |  |
 
 Table 9. Signal Multiplexing for Port B (120-Lead LQFP)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PB_00        | PWM0_DH                  | TRACE_CLK                | SPT0_ACLK                | SMC0_D08                 | CNT0_ZM                          |
-| PB_01        | PWM0_DL                  | TRACE_D00                | SPT0_AFS                 | SMC0_D09                 | CNT0_UD                          |
-| PB_02        | PWM1_DH                  | TRACE_D01                | SPT0_AD0                 | SMC0_D10                 | CNT0_DG                          |
-| PB_03        | PWM1_DL                  | TRACE_D02                | SPT0_AD1                 | SMC0_D11                 | CNT1_ZM                          |
-| PB_04        | PWM2_SYNC                | UART0_RTS                | SPT0_ATDV                | SMC0_D12                 | CNT1_UD                          |
-| PB_05        | PWM2_TRIP0               | UART0_CTS                | TM0_TMR7                 | SMC0_D13                 | CNT1_DG                          |
-| PB_06        | PWM2_AH                  | TM0_CLK                  |                          | SMC0_D14                 |                                  |
-| PB_07        | PWM2_AL                  | TM0_TMR0                 |                          | SMC0_D15                 | CPTMR0_IN0                       |
-| PB_08        | PWM2_BH                  | TM0_TMR1                 | UART1_RX                 | SMC0_ARDY                | TM0_ACI2/ CPTMR0_IN1             |
-| PB_09        | PWM2_BL                  | TM0_TMR2                 | UART1_TX                 | SMC0_ARE                 | CPTMR0_IN2                       |
-| PB_10        | SINC0_CLK0               | SPI0_D2                  | CAN1_RX                  | SMC0_AWE                 | TM0_ACI1                         |
-| PB_11        | SINC0_D0                 | SPI0_D3                  | CAN1_TX                  | SMC0_AMS0                | TM0_ACLK1                        |
-| PB_12        | SINC0_D1                 |                          | UART2_RX                 | SMC0_AOE                 | TM0_ACI3                         |
-| PB_13        | SINC0_D2                 | CNT0_OUTA                | SPI0_SEL2                | SMC0_A01                 | TM0_ACLK0/ SYS_DSWAKE3           |
-| PB_14        | SINC0_D3                 | CNT0_OUTB                | SPI0_SEL3                | SMC0_A02                 | SPI0_SS/ SYS_DSWAKE2             |
-| PB_15        | CAN0_RX                  | SPT1_ATDV                | UART1_RX                 | SMC0_A03                 | TM0_ACI4                         |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PB_00 | PWM0_DH | TRACE_CLK | SPT0_ACLK | SMC0_D08 | CNT0_ZM |
+| PB_01 | PWM0_DL | TRACE_D00 | SPT0_AFS | SMC0_D09 | CNT0_UD |
+| PB_02 | PWM1_DH | TRACE_D01 | SPT0_AD0 | SMC0_D10 | CNT0_DG |
+| PB_03 | PWM1_DL | TRACE_D02 | SPT0_AD1 | SMC0_D11 | CNT1_ZM |
+| PB_04 | PWM2_SYNC | UART0_RTS | SPT0_ATDV | SMC0_D12 | CNT1_UD |
+| PB_05 | PWM2_TRIP0 | UART0_CTS | TM0_TMR7 | SMC0_D13 | CNT1_DG |
+| PB_06 | PWM2_AH | TM0_CLK |  | SMC0_D14 |  |
+| PB_07 | PWM2_AL | TM0_TMR0 |  | SMC0_D15 | CPTMR0_IN0 |
+| PB_08 | PWM2_BH | TM0_TMR1 | UART1_RX | SMC0_ARDY | TM0_ACI2/ CPTMR0_IN1 |
+| PB_09 | PWM2_BL | TM0_TMR2 | UART1_TX | SMC0_ARE | CPTMR0_IN2 |
+| PB_10 | SINC0_CLK0 | SPI0_D2 | CAN1_RX | SMC0_AWE | TM0_ACI1 |
+| PB_11 | SINC0_D0 | SPI0_D3 | CAN1_TX | SMC0_AMS0 | TM0_ACLK1 |
+| PB_12 | SINC0_D1 |  | UART2_RX | SMC0_AOE | TM0_ACI3 |
+| PB_13 | SINC0_D2 | CNT0_OUTA | SPI0_SEL2 | SMC0_A01 | TM0_ACLK0/ SYS_DSWAKE3 |
+| PB_14 | SINC0_D3 | CNT0_OUTB | SPI0_SEL3 | SMC0_A02 | SPI0_SS/ SYS_DSWAKE2 |
+| PB_15 | CAN0_RX | SPT1_ATDV | UART1_RX | SMC0_A03 | TM0_ACI4 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 10. Signal Multiplexing for Port C (120-Lead LQFP)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PC_00        | CAN0_TX                  | SPT1_BTDV                | UART1_TX                 | SMC0_A04                 |                                  |
-| PC_01        | UART0_RX                 |                          |                          | SMC0_A05                 | TM0_ACI5                         |
-| PC_02        | UART0_TX                 | TRACE_D03                | SPI0_RDY                 |                          |                                  |
-| PC_03        | SPI0_CLK                 | PWM2_CH                  |                          |                          |                                  |
-| PC_04        | SPI0_MISO                | PWM2_CL                  |                          |                          |                                  |
-| PC_05        | SPI0_MOSI                | PWM2_DH                  |                          |                          |                                  |
-| PC_06        | SPI0_SEL1                | PWM2_DL                  |                          |                          | SYS_DSWAKE0                      |
-| PC_07        | SINC0_CLK1               | UART2_TX                 | UART1_RTS                |                          | SYS_DSWAKE1                      |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PC_00 | CAN0_TX | SPT1_BTDV | UART1_TX | SMC0_A04 |  |
+| PC_01 | UART0_RX |  |  | SMC0_A05 | TM0_ACI5 |
+| PC_02 | UART0_TX | TRACE_D03 | SPI0_RDY |  |  |
+| PC_03 | SPI0_CLK | PWM2_CH |  |  |  |
+| PC_04 | SPI0_MISO | PWM2_CL |  |  |  |
+| PC_05 | SPI0_MOSI | PWM2_DH |  |  |  |
+| PC_06 | SPI0_SEL1 | PWM2_DL |  |  | SYS_DSWAKE0 |
+| PC_07 | SINC0_CLK1 | UART2_TX | UART1_RTS |  | SYS_DSWAKE1 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -1306,363 +1306,363 @@ The processor's pin definitions are shown Table 11. The columns in this table pr
 
 Table 11. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Signal Descriptions
 
-| SignalName   | Description                                                                                                  | Port      | PinName    |
-|--------------|--------------------------------------------------------------------------------------------------------------|-----------|------------|
-| ADC0_VIN00   | Channel 0 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN00 |
-| ADC0_VIN01   | Channel 1 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN01 |
-| ADC0_VIN02   | Channel 2 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN02 |
-| ADC0_VIN03   | Channel 3 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN03 |
-| ADC0_VIN04   | Channel 4 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN04 |
-| ADC0_VIN05   | Channel 5 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN05 |
-| ADC0_VIN06   | Channel 6 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN06 |
-| ADC0_VIN07   | Channel 7 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN07 |
-| ADC1_VIN00   | Channel 0 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN00 |
-| ADC1_VIN01   | Channel 1 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN01 |
-| ADC1_VIN02   | Channel 2 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN02 |
-| ADC1_VIN03   | Channel 3 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN03 |
-| ADC1_VIN04   | Channel 4 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN04 |
-| ADC1_VIN05   | Channel 5 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN05 |
-| ADC1_VIN06   | Channel 6 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN06 |
-| ADC1_VIN07   | Channel 7 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN07 |
-| BYP_A0       | On-chipAnalogPowerRegulationBypassFilterNodeforADC0(see recommended bypass - Figure 4)                       | Not Muxed | BYP_A0     |
-| BYP_A1       | On-chipAnalogPowerRegulationBypassFilterNodeforADC1(see recommended bypass - Figure 4)                       | Not Muxed | BYP_A1     |
-| BYP_D0       | On-chip Digital Power Regulation Bypass Filter Node for Analog Subsystem (see recommended bypass - Figure 4) | Not Muxed | BYP_D0     |
-| CAN0_RX      | CAN0 Receive                                                                                                 | B         | PB_15      |
-| CAN0_TX      | CAN0 Transmit                                                                                                | C         | PC_00      |
-| CAN1_RX      | CAN1 Receive                                                                                                 | B         | PB_10      |
-| CAN1_TX      | CAN1 Transmit                                                                                                | B         | PB_11      |
-| CNT0_DG      | CNT0 Count Down and Gate                                                                                     | B         | PB_02      |
-| CNT0_OUTA    | CNT0 Output Divider A                                                                                        | B         | PB_13      |
-| CNT0_OUTA    | CNT0 Output Divider A                                                                                        | F         | PF_00      |
-| CNT0_OUTB    | CNT0 Output Divider B                                                                                        | B         | PB_14      |
-| CNT0_OUTB    | CNT0 Output Divider B                                                                                        | F         | PF_01      |
-| CNT0_UD      | CNT0 Count Up and Direction                                                                                  | B         | PB_01      |
-| CNT0_ZM      | CNT0 Count Zero Marker                                                                                       | B         | PB_00      |
-| CNT1_DG      | CNT1 Count Down and Gate                                                                                     | B         | PB_05      |
-| CNT1_OUTA    | CNT1 Output Divider A                                                                                        | E         | PE_14      |
-| CNT1_OUTB    | CNT1 Output Divider B                                                                                        | E         | PE_15      |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| ADC0_VIN00 | Channel 0 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN00 |
+| ADC0_VIN01 | Channel 1 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN01 |
+| ADC0_VIN02 | Channel 2 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN02 |
+| ADC0_VIN03 | Channel 3 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN03 |
+| ADC0_VIN04 | Channel 4 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN04 |
+| ADC0_VIN05 | Channel 5 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN05 |
+| ADC0_VIN06 | Channel 6 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN06 |
+| ADC0_VIN07 | Channel 7 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN07 |
+| ADC1_VIN00 | Channel 0 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN00 |
+| ADC1_VIN01 | Channel 1 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN01 |
+| ADC1_VIN02 | Channel 2 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN02 |
+| ADC1_VIN03 | Channel 3 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN03 |
+| ADC1_VIN04 | Channel 4 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN04 |
+| ADC1_VIN05 | Channel 5 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN05 |
+| ADC1_VIN06 | Channel 6 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN06 |
+| ADC1_VIN07 | Channel 7 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN07 |
+| BYP_A0 | On-chipAnalogPowerRegulationBypassFilterNodeforADC0(see recommended bypass - Figure 4) | Not Muxed | BYP_A0 |
+| BYP_A1 | On-chipAnalogPowerRegulationBypassFilterNodeforADC1(see recommended bypass - Figure 4) | Not Muxed | BYP_A1 |
+| BYP_D0 | On-chip Digital Power Regulation Bypass Filter Node for Analog Subsystem (see recommended bypass - Figure 4) | Not Muxed | BYP_D0 |
+| CAN0_RX | CAN0 Receive | B | PB_15 |
+| CAN0_TX | CAN0 Transmit | C | PC_00 |
+| CAN1_RX | CAN1 Receive | B | PB_10 |
+| CAN1_TX | CAN1 Transmit | B | PB_11 |
+| CNT0_DG | CNT0 Count Down and Gate | B | PB_02 |
+| CNT0_OUTA | CNT0 Output Divider A | B | PB_13 |
+| CNT0_OUTA | CNT0 Output Divider A | F | PF_00 |
+| CNT0_OUTB | CNT0 Output Divider B | B | PB_14 |
+| CNT0_OUTB | CNT0 Output Divider B | F | PF_01 |
+| CNT0_UD | CNT0 Count Up and Direction | B | PB_01 |
+| CNT0_ZM | CNT0 Count Zero Marker | B | PB_00 |
+| CNT1_DG | CNT1 Count Down and Gate | B | PB_05 |
+| CNT1_OUTA | CNT1 Output Divider A | E | PE_14 |
+| CNT1_OUTB | CNT1 Output Divider B | E | PE_15 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 11. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Signal Descriptions (Continued)
 
-| SignalName    | Description                                                           | Port         | PinName       |
-|---------------|-----------------------------------------------------------------------|--------------|---------------|
-| CNT1_UD       | CNT1 Count Up and Direction                                           | B            | PB_04         |
-| CNT1_ZM       | CNT1 Count Zero Marker                                                | B            | PB_03         |
-| CNT2_DG       | CNT2 Count Down and Gate                                              | E            | PE_10         |
-| CNT2_UD       | CNT2 Count Up and Direction                                           | E            | PE_09         |
-| CNT2_ZM       | CNT2 Count Zero Marker                                                | E            | PE_08         |
-| CNT3_DG       | CNT3 Count Down and Gate                                              | E            | PE_13         |
-| CNT3_UD       | CNT3 Count Up and Direction                                           | E            | PE_12         |
-| CNT3_ZM       | CNT3 Count Zero Marker                                                | E            | PE_11         |
-| CPTMR0_IN0    | CPTMR0 Capture Timer0 Input 0                                         | B            | PB_07         |
-| CPTMR0_IN1    | CPTMR0 Capture Timer0 Input 1                                         | B            | PB_08         |
-| CPTMR0_IN2    | CPTMR0 Capture Timer0 Input 2                                         | B            | PB_09         |
-| ETH0_CRS      | EMAC0 Carrier Sense/RMII Receive Data Valid                           | E            | PE_09         |
-| ETH0_MDC      | EMAC0 Management Channel Clock                                        | E            | PE_11         |
-| ETH0_MDIO     | EMAC0 Management Channel Serial Data                                  | E            | PE_10         |
-| ETH0_PTPAUXIN | EMAC0 PTP Auxiliary Trigger Input                                     | E            | PE_07         |
-| ETH0_PTPCLKIN | EMAC0 PTP Clock Input                                                 | E            | PE_06         |
-| ETH0_PTPPPS   | EMAC0 PTP Pulse-Per-Second Output                                     | E            | PE_08         |
-| ETH0_REFCLK   | EMAC0 Reference Clock                                                 | E            | PE_15         |
-| ETH0_RXD0     | EMAC0 Receive Data 0                                                  | F            | PF_00         |
-| ETH0_RXD1     | EMAC0 Receive Data 1                                                  | F            | PF_01         |
-| ETH0_TXD0     | EMAC0 Transmit Data 0                                                 | E            | PE_12         |
-| ETH0_TXD1     | EMAC0 Transmit Data 1                                                 | E            | PE_13         |
-| ETH0_TXEN     | EMAC0 Transmit Enable                                                 | E            | PE_14         |
-| GND           | Digital Ground                                                        | Not Muxed    | GND           |
-| GND_ANA0      | Analog Ground return for VDD_ANA0 (see recommended bypass - Figure 4) | Not Muxed    | GND_ANA0      |
-| GND_ANA1      | Analog Ground return for VDD_ANA1 (see recommended bypass - Figure 4) | Not Muxed    | GND_ANA1      |
-| GND_ANA2      | Analog Ground (see recommended bypass - Figure 4)                     | Not Muxed    | GND_ANA2      |
-| GND_ANA3      | Analog Ground (see recommended bypass - Figure 4)                     | Not Muxed    | GND_ANA3      |
-| GND_VREF0     | Groundreturnfor VREF0(seerecommendedbypassfilter - Figure             | 4) Not Muxed | GND_VREF0     |
-| GND_VREF1     | Groundreturnfor VREF1(seerecommendedbypassfilter - Figure 4)          | Not Muxed    | GND_VREF1     |
-| JTG_TCK/SWCLK | JTAG Clock/Serial Wire Clock                                          | Not Muxed    | JTG_TCK/SWCLK |
-| JTG_TDI       | JTAG Serial Data In                                                   | Not Muxed    | JTG_TDI       |
-| JTG_TDO/SWO   | JTAG Serial Data Out/Serial Wire Trace Output                         | Not Muxed    | JTG_TDO/SWO   |
-| JTG_TMS/SWDIO | JTAG Mode Select/Serial Wire Debug Data I/O                           | Not Muxed    | JTG_TMS/SWDIO |
-| JTG_TRST      | JTAG Reset                                                            | Not Muxed    | JTG_TRST      |
-| PA_00-PA_15   | Port A Positions 0 - 15                                               | A            | PA_00 - PA_15 |
-| PB_00-PB_15   | Port B Positions 0 - 15                                               | B            | PB_00 - PB_15 |
-| PC_00-PC_15   | Port C Positions 0 - 15                                               | C            | PC_00 - PC_15 |
-| PD_00-PD_15   | Port DPositions 0 - 15                                                | D            | PD_00 - PD_15 |
-| PE_00-PE_15   | Port E Positions 0 - 15                                               | E            | PE_00 - PE_15 |
-| PF_00-PF_10   | Port F Positions 0 - 10                                               | F            | PF_00 - PF_10 |
-| PWM0_AH       | PWM0Channel A High Side                                               | A            | PA_02         |
-| PWM0_AL       | PWM0Channel A Low Side                                                | A            | PA_03         |
-| PWM0_BH       | PWM0Channel B High Side                                               | A            | PA_04         |
-| PWM0_BL       | PWM0Channel B Low Side                                                | A            | PA_05         |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| CNT1_UD | CNT1 Count Up and Direction | B | PB_04 |
+| CNT1_ZM | CNT1 Count Zero Marker | B | PB_03 |
+| CNT2_DG | CNT2 Count Down and Gate | E | PE_10 |
+| CNT2_UD | CNT2 Count Up and Direction | E | PE_09 |
+| CNT2_ZM | CNT2 Count Zero Marker | E | PE_08 |
+| CNT3_DG | CNT3 Count Down and Gate | E | PE_13 |
+| CNT3_UD | CNT3 Count Up and Direction | E | PE_12 |
+| CNT3_ZM | CNT3 Count Zero Marker | E | PE_11 |
+| CPTMR0_IN0 | CPTMR0 Capture Timer0 Input 0 | B | PB_07 |
+| CPTMR0_IN1 | CPTMR0 Capture Timer0 Input 1 | B | PB_08 |
+| CPTMR0_IN2 | CPTMR0 Capture Timer0 Input 2 | B | PB_09 |
+| ETH0_CRS | EMAC0 Carrier Sense/RMII Receive Data Valid | E | PE_09 |
+| ETH0_MDC | EMAC0 Management Channel Clock | E | PE_11 |
+| ETH0_MDIO | EMAC0 Management Channel Serial Data | E | PE_10 |
+| ETH0_PTPAUXIN | EMAC0 PTP Auxiliary Trigger Input | E | PE_07 |
+| ETH0_PTPCLKIN | EMAC0 PTP Clock Input | E | PE_06 |
+| ETH0_PTPPPS | EMAC0 PTP Pulse-Per-Second Output | E | PE_08 |
+| ETH0_REFCLK | EMAC0 Reference Clock | E | PE_15 |
+| ETH0_RXD0 | EMAC0 Receive Data 0 | F | PF_00 |
+| ETH0_RXD1 | EMAC0 Receive Data 1 | F | PF_01 |
+| ETH0_TXD0 | EMAC0 Transmit Data 0 | E | PE_12 |
+| ETH0_TXD1 | EMAC0 Transmit Data 1 | E | PE_13 |
+| ETH0_TXEN | EMAC0 Transmit Enable | E | PE_14 |
+| GND | Digital Ground | Not Muxed | GND |
+| GND_ANA0 | Analog Ground return for VDD_ANA0 (see recommended bypass - Figure 4) | Not Muxed | GND_ANA0 |
+| GND_ANA1 | Analog Ground return for VDD_ANA1 (see recommended bypass - Figure 4) | Not Muxed | GND_ANA1 |
+| GND_ANA2 | Analog Ground (see recommended bypass - Figure 4) | Not Muxed | GND_ANA2 |
+| GND_ANA3 | Analog Ground (see recommended bypass - Figure 4) | Not Muxed | GND_ANA3 |
+| GND_VREF0 | Groundreturnfor VREF0(seerecommendedbypassfilter - Figure | 4) Not Muxed | GND_VREF0 |
+| GND_VREF1 | Groundreturnfor VREF1(seerecommendedbypassfilter - Figure 4) | Not Muxed | GND_VREF1 |
+| JTG_TCK/SWCLK | JTAG Clock/Serial Wire Clock | Not Muxed | JTG_TCK/SWCLK |
+| JTG_TDI | JTAG Serial Data In | Not Muxed | JTG_TDI |
+| JTG_TDO/SWO | JTAG Serial Data Out/Serial Wire Trace Output | Not Muxed | JTG_TDO/SWO |
+| JTG_TMS/SWDIO | JTAG Mode Select/Serial Wire Debug Data I/O | Not Muxed | JTG_TMS/SWDIO |
+| JTG_TRST | JTAG Reset | Not Muxed | JTG_TRST |
+| PA_00-PA_15 | Port A Positions 0 - 15 | A | PA_00 - PA_15 |
+| PB_00-PB_15 | Port B Positions 0 - 15 | B | PB_00 - PB_15 |
+| PC_00-PC_15 | Port C Positions 0 - 15 | C | PC_00 - PC_15 |
+| PD_00-PD_15 | Port DPositions 0 - 15 | D | PD_00 - PD_15 |
+| PE_00-PE_15 | Port E Positions 0 - 15 | E | PE_00 - PE_15 |
+| PF_00-PF_10 | Port F Positions 0 - 10 | F | PF_00 - PF_10 |
+| PWM0_AH | PWM0Channel A High Side | A | PA_02 |
+| PWM0_AL | PWM0Channel A Low Side | A | PA_03 |
+| PWM0_BH | PWM0Channel B High Side | A | PA_04 |
+| PWM0_BL | PWM0Channel B Low Side | A | PA_05 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 11. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Signal Descriptions (Continued)
 
-| SignalName        | Description                                                                        | Port      | PinName     |
-|-------------------|------------------------------------------------------------------------------------|-----------|-------------|
-| PWM0_CH           | PWM0Channel C High Side                                                            | A         | PA_06       |
-| PWM0_CL           | PWM0Channel C Low Side                                                             | A         | PA_07       |
-| PWM0_DH           | PWM0Channel DHigh Side                                                             | B         | PB_00       |
-| PWM0_DL           | PWM0Channel DLowSide                                                               | B         | PB_01       |
-| PWM0_SYNC         | PWM0Sync                                                                           | A         | PA_00       |
-| PWM0_TRIP0        | PWM0Trip Input 0                                                                   | A         | PA_01       |
-| PWM1_AH           | PWM1Channel A High Side                                                            | A         | PA_12       |
-| PWM1_AL           | PWM1Channel A Low Side                                                             | A         | PA_13       |
-| PWM1_BH           | PWM1Channel B High Side                                                            | A         | PA_14       |
-| PWM1_BL           | PWM1Channel B Low Side                                                             | A         | PA_15       |
-| PWM1_CH           | PWM1Channel C High Side                                                            | A         | PA_08       |
-| PWM1_CL           | PWM1Channel C Low Side                                                             | A         | PA_09       |
-| PWM1_DH           | PWM1Channel DHigh Side                                                             | B         | PB_02       |
-| PWM1_DL           | PWM1Channel DLowSide                                                               | B         | PB_03       |
-| PWM1_SYNC         | PWM1Sync                                                                           | A         | PA_10       |
-| PWM1_TRIP0        | PWM1Trip Input 0                                                                   | A         | PA_11       |
-| PWM2_AH           | PWM2Channel A High Side                                                            | B         | PB_06       |
-| PWM2_AL           | PWM2Channel A Low Side                                                             | B         | PB_07       |
-| PWM2_BH           | PWM2Channel B High Side                                                            | B         | PB_08       |
-| PWM2_BL           | PWM2Channel B Low Side                                                             | B         | PB_09       |
-| PWM2_CH           | PWM2Channel C High Side                                                            | C         | PC_03       |
-| PWM2_CL           | PWM2Channel C Low Side                                                             | C         | PC_04       |
-| PWM2_DH           | PWM2Channel DHigh Side                                                             | C         | PC_05       |
-| PWM2_DL           | PWM2Channel DLowSide                                                               | C         | PC_06       |
-| PWM2_SYNC         | PWM2Sync                                                                           | B         | PB_04       |
-| PWM2_TRIP0        | PWM2Trip Input 0                                                                   | B         | PB_05       |
-| REFCAP            | Output of BandGap Generator Filter Node (see recommended bypass filter - Figure 4) | Not Muxed | REFCAP      |
-| SINC0_CLK0        | SINC0 Clock 0                                                                      | B         | PB_10       |
-| SINC0_CLK1        | SINC0 Clock 1                                                                      | C         | PC_07       |
-| SINC0_D0          | SINC0 Data 0                                                                       | B         | PB_11       |
-| SINC0_D1          | SINC0 Data 1                                                                       | B         | PB_12       |
-| SINC0_D2          | SINC0 Data 2                                                                       | B         | PB_13       |
-| SINC0_D3          | SINC0 Data 3                                                                       | B         | PB_14       |
-| SMC0_A01          | SMC0 Address 1                                                                     | B         | PB_13       |
-| SMC0_A01          | SMC0 Address 1                                                                     | F         | PF_05       |
-| SMC0_A02          | SMC0 Address 2                                                                     | B         | PB_14       |
-| SMC0_A02          | SMC0 Address 2                                                                     | F         | PF_06       |
-| SMC0_A03          | SMC0 Address 3                                                                     | B         | PB_15       |
-| SMC0_A03          | SMC0 Address 3                                                                     | F         | PF_07       |
-| SMC0_A04          | SMC0 Address 4                                                                     | C         | PC_00       |
-| SMC0_A04          | SMC0 Address 4                                                                     | F         | PF_08       |
-| SMC0_A05          | SMC0 Address 5                                                                     | C         | PC_01       |
-| SMC0_A05          | SMC0 Address 5                                                                     | F         | PF_09       |
-| SMC0_A06 SMC0_A07 | SMC0 Address 6 SMC0 Address 7                                                      | D D       | PD_08 PD_09 |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| PWM0_CH | PWM0Channel C High Side | A | PA_06 |
+| PWM0_CL | PWM0Channel C Low Side | A | PA_07 |
+| PWM0_DH | PWM0Channel DHigh Side | B | PB_00 |
+| PWM0_DL | PWM0Channel DLowSide | B | PB_01 |
+| PWM0_SYNC | PWM0Sync | A | PA_00 |
+| PWM0_TRIP0 | PWM0Trip Input 0 | A | PA_01 |
+| PWM1_AH | PWM1Channel A High Side | A | PA_12 |
+| PWM1_AL | PWM1Channel A Low Side | A | PA_13 |
+| PWM1_BH | PWM1Channel B High Side | A | PA_14 |
+| PWM1_BL | PWM1Channel B Low Side | A | PA_15 |
+| PWM1_CH | PWM1Channel C High Side | A | PA_08 |
+| PWM1_CL | PWM1Channel C Low Side | A | PA_09 |
+| PWM1_DH | PWM1Channel DHigh Side | B | PB_02 |
+| PWM1_DL | PWM1Channel DLowSide | B | PB_03 |
+| PWM1_SYNC | PWM1Sync | A | PA_10 |
+| PWM1_TRIP0 | PWM1Trip Input 0 | A | PA_11 |
+| PWM2_AH | PWM2Channel A High Side | B | PB_06 |
+| PWM2_AL | PWM2Channel A Low Side | B | PB_07 |
+| PWM2_BH | PWM2Channel B High Side | B | PB_08 |
+| PWM2_BL | PWM2Channel B Low Side | B | PB_09 |
+| PWM2_CH | PWM2Channel C High Side | C | PC_03 |
+| PWM2_CL | PWM2Channel C Low Side | C | PC_04 |
+| PWM2_DH | PWM2Channel DHigh Side | C | PC_05 |
+| PWM2_DL | PWM2Channel DLowSide | C | PC_06 |
+| PWM2_SYNC | PWM2Sync | B | PB_04 |
+| PWM2_TRIP0 | PWM2Trip Input 0 | B | PB_05 |
+| REFCAP | Output of BandGap Generator Filter Node (see recommended bypass filter - Figure 4) | Not Muxed | REFCAP |
+| SINC0_CLK0 | SINC0 Clock 0 | B | PB_10 |
+| SINC0_CLK1 | SINC0 Clock 1 | C | PC_07 |
+| SINC0_D0 | SINC0 Data 0 | B | PB_11 |
+| SINC0_D1 | SINC0 Data 1 | B | PB_12 |
+| SINC0_D2 | SINC0 Data 2 | B | PB_13 |
+| SINC0_D3 | SINC0 Data 3 | B | PB_14 |
+| SMC0_A01 | SMC0 Address 1 | B | PB_13 |
+| SMC0_A01 | SMC0 Address 1 | F | PF_05 |
+| SMC0_A02 | SMC0 Address 2 | B | PB_14 |
+| SMC0_A02 | SMC0 Address 2 | F | PF_06 |
+| SMC0_A03 | SMC0 Address 3 | B | PB_15 |
+| SMC0_A03 | SMC0 Address 3 | F | PF_07 |
+| SMC0_A04 | SMC0 Address 4 | C | PC_00 |
+| SMC0_A04 | SMC0 Address 4 | F | PF_08 |
+| SMC0_A05 | SMC0 Address 5 | C | PC_01 |
+| SMC0_A05 | SMC0 Address 5 | F | PF_09 |
+| SMC0_A06 SMC0_A07 | SMC0 Address 6 SMC0 Address 7 | D D | PD_08 PD_09 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 11. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Signal Descriptions (Continued)
 
-| SignalName   | Description             | Port      | PinName   |
-|--------------|-------------------------|-----------|-----------|
-| SMC0_A08     | SMC0 Address 8          | D         | PD_10     |
-| SMC0_A09     | SMC0 Address 9          | D         | PD_11     |
-| SMC0_A10     | SMC0 Address 10         | D         | PD_12     |
-| SMC0_A11     | SMC0 Address 11         | D         | PD_13     |
-| SMC0_A12     | SMC0 Address 12         | D         | PD_14     |
-| SMC0_A13     | SMC0 Address 13         | D         | PD_15     |
-| SMC0_A14     | SMC0 Address 14         | E         | PE_00     |
-| SMC0_A15     | SMC0 Address 15         | E         | PE_01     |
-| SMC0_A16     | SMC0 Address 16         | E         | PE_02     |
-| SMC0_A17     | SMC0 Address 17         | E         | PE_03     |
-| SMC0_A18     | SMC0 Address 18         | E         | PE_04     |
-| SMC0_A19     | SMC0 Address 19         | E         | PE_05     |
-| SMC0_A20     | SMC0 Address 20         | E         | PE_06     |
-| SMC0_A21     | SMC0 Address 21         | E         | PE_07     |
-| SMC0_A22     | SMC0 Address 22         | E         | PE_08     |
-| SMC0_A23     | SMC0 Address 23         | E         | PE_09     |
-| SMC0_A24     | SMC0 Address 24         | E         | PE_11     |
-| SMC0_ABE0    | SMC0 Byte Enable 0      | F         | PF_10     |
-| SMC0_ABE1    | SMC0 Byte Enable 1      | F         | PF_02     |
-| SMC0_AMS0    | SMC0 Memory Select 0    | B         | PB_11     |
-| SMC0_AMS0    | SMC0 Memory Select 0    | Not Muxed | SMC0_AMS0 |
-| SMC0_AMS1    | SMC0 Memory Select 1    | E         | PE_10     |
-| SMC0_AMS2    | SMC0 Memory Select 2    | A         | PA_07     |
-| SMC0_AMS3    | SMC0 Memory Select 3    | C         | PC_11     |
-| SMC0_AOE     | SMC0 Output Enable      | B         | PB_12     |
-| SMC0_AOE     | SMC0 Output Enable      | F         | PF_03     |
-| SMC0_ARDY    | SMC0 Asynchronous Ready | B         | PB_08     |
-| SMC0_ARDY    | SMC0 Asynchronous Ready | F         | PF_04     |
-| SMC0_ARE     | SMC0 Read Enable        | B         | PB_09     |
-| SMC0_ARE     | SMC0 Read Enable        | Not Muxed | SMC0_ARE  |
-| SMC0_AWE     | SMC0 Write Enable       | B         | PB_10     |
-| SMC0_AWE     | SMC0 Write Enable       | Not Muxed | SMC0_AWE  |
-| SMC0_D00     | SMC0 Data 0             | A         | PA_08     |
-| SMC0_D00     | SMC0 Data 0             | C         | PC_08     |
-| SMC0_D01     | SMC0 Data 1             | A         | PA_09     |
-| SMC0_D01     | SMC0 Data 1             | C         | PC_09     |
-| SMC0_D02     | SMC0 Data 2             | A         | PA_10     |
-| SMC0_D02     | SMC0 Data 2             | C         | PC_10     |
-| SMC0_D03     | SMC0 Data 3             | A         | PA_11     |
-| SMC0_D03     | SMC0 Data 3             | C         | PC_11     |
-| SMC0_D04     | SMC0 Data 4             | A         | PA_12     |
-| SMC0_D04     | SMC0 Data 4             | C         | PC_12     |
-| SMC0_D05     | SMC0 Data 5             | A         | PA_13     |
-| SMC0_D05     | SMC0 Data 5             | C         | PC_13     |
-| SMC0_D06     | SMC0 Data 6             | A         | PA_14     |
-| SMC0_D06     | SMC0 Data 6             | C         | PC_14     |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| SMC0_A08 | SMC0 Address 8 | D | PD_10 |
+| SMC0_A09 | SMC0 Address 9 | D | PD_11 |
+| SMC0_A10 | SMC0 Address 10 | D | PD_12 |
+| SMC0_A11 | SMC0 Address 11 | D | PD_13 |
+| SMC0_A12 | SMC0 Address 12 | D | PD_14 |
+| SMC0_A13 | SMC0 Address 13 | D | PD_15 |
+| SMC0_A14 | SMC0 Address 14 | E | PE_00 |
+| SMC0_A15 | SMC0 Address 15 | E | PE_01 |
+| SMC0_A16 | SMC0 Address 16 | E | PE_02 |
+| SMC0_A17 | SMC0 Address 17 | E | PE_03 |
+| SMC0_A18 | SMC0 Address 18 | E | PE_04 |
+| SMC0_A19 | SMC0 Address 19 | E | PE_05 |
+| SMC0_A20 | SMC0 Address 20 | E | PE_06 |
+| SMC0_A21 | SMC0 Address 21 | E | PE_07 |
+| SMC0_A22 | SMC0 Address 22 | E | PE_08 |
+| SMC0_A23 | SMC0 Address 23 | E | PE_09 |
+| SMC0_A24 | SMC0 Address 24 | E | PE_11 |
+| SMC0_ABE0 | SMC0 Byte Enable 0 | F | PF_10 |
+| SMC0_ABE1 | SMC0 Byte Enable 1 | F | PF_02 |
+| SMC0_AMS0 | SMC0 Memory Select 0 | B | PB_11 |
+| SMC0_AMS0 | SMC0 Memory Select 0 | Not Muxed | SMC0_AMS0 |
+| SMC0_AMS1 | SMC0 Memory Select 1 | E | PE_10 |
+| SMC0_AMS2 | SMC0 Memory Select 2 | A | PA_07 |
+| SMC0_AMS3 | SMC0 Memory Select 3 | C | PC_11 |
+| SMC0_AOE | SMC0 Output Enable | B | PB_12 |
+| SMC0_AOE | SMC0 Output Enable | F | PF_03 |
+| SMC0_ARDY | SMC0 Asynchronous Ready | B | PB_08 |
+| SMC0_ARDY | SMC0 Asynchronous Ready | F | PF_04 |
+| SMC0_ARE | SMC0 Read Enable | B | PB_09 |
+| SMC0_ARE | SMC0 Read Enable | Not Muxed | SMC0_ARE |
+| SMC0_AWE | SMC0 Write Enable | B | PB_10 |
+| SMC0_AWE | SMC0 Write Enable | Not Muxed | SMC0_AWE |
+| SMC0_D00 | SMC0 Data 0 | A | PA_08 |
+| SMC0_D00 | SMC0 Data 0 | C | PC_08 |
+| SMC0_D01 | SMC0 Data 1 | A | PA_09 |
+| SMC0_D01 | SMC0 Data 1 | C | PC_09 |
+| SMC0_D02 | SMC0 Data 2 | A | PA_10 |
+| SMC0_D02 | SMC0 Data 2 | C | PC_10 |
+| SMC0_D03 | SMC0 Data 3 | A | PA_11 |
+| SMC0_D03 | SMC0 Data 3 | C | PC_11 |
+| SMC0_D04 | SMC0 Data 4 | A | PA_12 |
+| SMC0_D04 | SMC0 Data 4 | C | PC_12 |
+| SMC0_D05 | SMC0 Data 5 | A | PA_13 |
+| SMC0_D05 | SMC0 Data 5 | C | PC_13 |
+| SMC0_D06 | SMC0 Data 6 | A | PA_14 |
+| SMC0_D06 | SMC0 Data 6 | C | PC_14 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 11. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Signal Descriptions (Continued)
 
-| SignalName   | Description                    | Port   | PinName   |
-|--------------|--------------------------------|--------|-----------|
-| SMC0_D07     | SMC0 Data 7                    | A      | PA_15     |
-| SMC0_D07     | SMC0 Data 7                    | C      | PC_15     |
-| SMC0_D08     | SMC0 Data 8                    | B      | PB_00     |
-| SMC0_D08     | SMC0 Data 8                    | D      | PD_00     |
-| SMC0_D09     | SMC0 Data 9                    | B      | PB_01     |
-| SMC0_D09     | SMC0 Data 9                    | D      | PD_01     |
-| SMC0_D10     | SMC0 Data 10                   | B      | PB_02     |
-| SMC0_D10     | SMC0 Data 10                   | D      | PD_02     |
-| SMC0_D11     | SMC0 Data 11                   | B      | PB_03     |
-| SMC0_D11     | SMC0 Data 11                   | D      | PD_03     |
-| SMC0_D12     | SMC0 Data 12                   | B      | PB_04     |
-| SMC0_D12     | SMC0 Data 12                   | D      | PD_04     |
-| SMC0_D13     | SMC0 Data 13                   | B      | PB_05     |
-| SMC0_D13     | SMC0 Data 13                   | D      | PD_05     |
-| SMC0_D14     | SMC0 Data 14                   | B      | PB_06     |
-| SMC0_D14     | SMC0 Data 14                   | D      | PD_06     |
-| SMC0_D15     | SMC0 Data 15                   | B      | PB_07     |
-| SMC0_D15     | SMC0 Data 15                   | D      | PD_07     |
-| SPI0_CLK     | SPI0 Clock                     | C      | PC_03     |
-| SPI0_D2      | SPI0 Data 2                    | B      | PB_10     |
-| SPI0_D3      | SPI0 Data 3                    | B      | PB_11     |
-| SPI0_MISO    | SPI0 Master In, Slave Out      | C      | PC_04     |
-| SPI0_MOSI    | SPI0 Master Out, Slave In      | C      | PC_05     |
-| SPI0_RDY     | SPI0 Ready                     | C      | PC_02     |
-| SPI0_SEL1    | SPI0 Slave Select Output 1     | C      | PC_06     |
-| SPI0_SEL2    | SPI0 Slave Select Output 2     | B      | PB_13     |
-| SPI0_SEL3    | SPI0 Slave Select Output 3     | B      | PB_14     |
-| SPI0_SS      | SPI0 Slave Select Input        | B      | PB_14     |
-| SPI1_CLK     | SPI1 Clock                     | C      | PC_12     |
-| SPI1_MISO    | SPI1 Master In, Slave Out      | C      | PC_13     |
-| SPI1_MOSI    | SPI1 Master Out, Slave In      | C      | PC_14     |
-| SPI1_SEL1    | SPI1 Slave Select Output 1     | C      | PC_15     |
-| SPI1_SEL2    | SPI1 Slave Select Output 2     | B      | PB_06     |
-| SPI1_SEL3    | SPI1 Slave Select Output 3     | B      | PB_07     |
-| SPI1_SS      | SPI1 Slave Select Input        | C      | PC_15     |
-| SPT0_ACLK    | SPORT0 Channel A Clock         | B      | PB_00     |
-| SPT0_ACLK    | SPORT0 Channel A Clock         | E      | PE_00     |
-| SPT0_AD0     | SPORT0 Channel A Data 0        | B      | PB_02     |
-| SPT0_AD0     | SPORT0 Channel A Data 0        | E      | PE_02     |
-| SPT0_AD1     | SPORT0 Channel A Data 1        | B      | PB_03     |
-| SPT0_AD1     | SPORT0 Channel A Data 1        | E      | PE_03     |
-| SPT0_AFS     | SPORT0 Channel A Frame Sync    | B      | PB_01     |
-| SPT0_AFS     | SPORT0 Channel A Frame Sync    | E      | PE_01     |
-| SPT0_ATDV    | SPORT0 Channel A Transmit Data | B      | PB_04     |
-| SPT0_BD0     | SPORT0 Channel B Data 0        | C      | PC_10     |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| SMC0_D07 | SMC0 Data 7 | A | PA_15 |
+| SMC0_D07 | SMC0 Data 7 | C | PC_15 |
+| SMC0_D08 | SMC0 Data 8 | B | PB_00 |
+| SMC0_D08 | SMC0 Data 8 | D | PD_00 |
+| SMC0_D09 | SMC0 Data 9 | B | PB_01 |
+| SMC0_D09 | SMC0 Data 9 | D | PD_01 |
+| SMC0_D10 | SMC0 Data 10 | B | PB_02 |
+| SMC0_D10 | SMC0 Data 10 | D | PD_02 |
+| SMC0_D11 | SMC0 Data 11 | B | PB_03 |
+| SMC0_D11 | SMC0 Data 11 | D | PD_03 |
+| SMC0_D12 | SMC0 Data 12 | B | PB_04 |
+| SMC0_D12 | SMC0 Data 12 | D | PD_04 |
+| SMC0_D13 | SMC0 Data 13 | B | PB_05 |
+| SMC0_D13 | SMC0 Data 13 | D | PD_05 |
+| SMC0_D14 | SMC0 Data 14 | B | PB_06 |
+| SMC0_D14 | SMC0 Data 14 | D | PD_06 |
+| SMC0_D15 | SMC0 Data 15 | B | PB_07 |
+| SMC0_D15 | SMC0 Data 15 | D | PD_07 |
+| SPI0_CLK | SPI0 Clock | C | PC_03 |
+| SPI0_D2 | SPI0 Data 2 | B | PB_10 |
+| SPI0_D3 | SPI0 Data 3 | B | PB_11 |
+| SPI0_MISO | SPI0 Master In, Slave Out | C | PC_04 |
+| SPI0_MOSI | SPI0 Master Out, Slave In | C | PC_05 |
+| SPI0_RDY | SPI0 Ready | C | PC_02 |
+| SPI0_SEL1 | SPI0 Slave Select Output 1 | C | PC_06 |
+| SPI0_SEL2 | SPI0 Slave Select Output 2 | B | PB_13 |
+| SPI0_SEL3 | SPI0 Slave Select Output 3 | B | PB_14 |
+| SPI0_SS | SPI0 Slave Select Input | B | PB_14 |
+| SPI1_CLK | SPI1 Clock | C | PC_12 |
+| SPI1_MISO | SPI1 Master In, Slave Out | C | PC_13 |
+| SPI1_MOSI | SPI1 Master Out, Slave In | C | PC_14 |
+| SPI1_SEL1 | SPI1 Slave Select Output 1 | C | PC_15 |
+| SPI1_SEL2 | SPI1 Slave Select Output 2 | B | PB_06 |
+| SPI1_SEL3 | SPI1 Slave Select Output 3 | B | PB_07 |
+| SPI1_SS | SPI1 Slave Select Input | C | PC_15 |
+| SPT0_ACLK | SPORT0 Channel A Clock | B | PB_00 |
+| SPT0_ACLK | SPORT0 Channel A Clock | E | PE_00 |
+| SPT0_AD0 | SPORT0 Channel A Data 0 | B | PB_02 |
+| SPT0_AD0 | SPORT0 Channel A Data 0 | E | PE_02 |
+| SPT0_AD1 | SPORT0 Channel A Data 1 | B | PB_03 |
+| SPT0_AD1 | SPORT0 Channel A Data 1 | E | PE_03 |
+| SPT0_AFS | SPORT0 Channel A Frame Sync | B | PB_01 |
+| SPT0_AFS | SPORT0 Channel A Frame Sync | E | PE_01 |
+| SPT0_ATDV | SPORT0 Channel A Transmit Data | B | PB_04 |
+| SPT0_BD0 | SPORT0 Channel B Data 0 | C | PC_10 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 11. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Signal Descriptions (Continued)
 
-| SignalName   | Description                          | Port      | PinName    |
-|--------------|--------------------------------------|-----------|------------|
-| SPT0_BD1     | SPORT0 Channel B Data 1              | C         | PC_11      |
-| SPT0_BFS     | SPORT0 Channel B Frame Sync          | C         | PC_09      |
-| SPT0_BTDV    | SPORT0 Channel B Transmit Data Valid | B         | PB_12      |
-| SPT1_ACLK    | SPORT1 Channel A Clock               | A         | PA_00      |
-| SPT1_AD0     | SPORT1 Channel A Data 0              | A         | PA_02      |
-| SPT1_AD1     | SPORT1 Channel A Data 1              | A         | PA_03      |
-| SPT1_AFS     | SPORT1 Channel A Frame Sync          | A         | PA_01      |
-| SPT1_ATDV    | SPORT1 Channel A Transmit Data Valid | B         | PB_15      |
-| SPT1_BCLK    | SPORT1 Channel B Clock               | A         | PA_04      |
-| SPT1_BD0     | SPORT1 Channel B Data 0              | A         | PA_06      |
-| SPT1_BD1     | SPORT1 Channel B Data 1              | A         | PA_07      |
-| SPT1_BFS     | SPORT1 Channel B Frame Sync          | A         | PA_05      |
-| SPT1_BTDV    | SPORT1 Channel B Transmit Data Valid | C         | PC_00      |
-| SYS_BMODE0   | Boot Mode Control 0                  | Not Muxed | SYS_BMODE0 |
-| SYS_BMODE1   | Boot Mode Control 1                  | Not Muxed | SYS_BMODE1 |
-| SYS_CLKIN    | Clock/Crystal Input                  | Not Muxed | SYS_CLKIN  |
-| SYS_CLKOUT   | Processor Clock Output               | Not Muxed | SYS_CLKOUT |
-| SYS_DSWAKE0  | Deep Sleep Wake-up 0                 | C         | PC_06      |
-| SYS_DSWAKE1  | Deep Sleep Wake-up 1                 | C         | PC_07      |
-| SYS_DSWAKE2  | Deep Sleep Wake-up 2                 | B         | PB_14      |
-| SYS_DSWAKE3  | Deep Sleep Wake-up 3                 | B         | PB_13      |
-| SYS_FAULT    | System Fault Output                  | Not Muxed | SYS_FAULT  |
-| SYS_HWRST    | Processor Hardware Reset Control     | Not Muxed | SYS_HWRST  |
-| SYS_NMI      | Nonmaskable Interrupt                | Not Muxed | SYS_NMI    |
-| SYS_RESOUT   | Reset Output                         | Not Muxed | SYS_RESOUT |
-| SYS_XTAL     | Crystal Output                       | Not Muxed | SYS_XTAL   |
-| TM0_ACI1     | TIMER0 Alternate Capture Input 1     | B         | PB_10      |
-| TM0_ACI1     | TIMER0 Alternate Capture Input 1     | D         | PD_13      |
-| TM0_ACI2     | TIMER0 Alternate Capture Input 2     | B         | PB_08      |
-| TM0_ACI2     | TIMER0 Alternate Capture Input 2     | D         | PD_12      |
-| TM0_ACI3     | TIMER0 Alternate Capture Input 3     | B         | PB_12      |
-| TM0_ACI3     | TIMER0 Alternate Capture Input 3     | D         | PD_11      |
-| TM0_ACI4     | TIMER0 Alternate Capture Input 4     | B         | PB_15      |
-| TM0_ACI4     | TIMER0 Alternate Capture Input 4     | D         | PD_10      |
-| TM0_ACI5     | TIMER0 Alternate Capture Input 5     | C         | PC_01      |
-| TM0_ACI5     | TIMER0 Alternate Capture Input 5     | D         | PD_09      |
-| TM0_ACLK0    | TIMER0 Alternate Clock 0             | B         | PB_13      |
-| TM0_ACLK1    | TIMER0 Alternate Clock 1             | B         | PB_11      |
-| TM0_ACLK2    | TIMER0 Alternate Clock 2             | A         | PA_11      |
-| TM0_ACLK3    | TIMER0 Alternate Clock 3             | A         | PA_10      |
-| TM0_ACLK4    | TIMER0 Alternate Clock 4             | A         | PA_09      |
-| TM0_ACLK5    | TIMER0 Alternate Clock 5             | A         | PA_08      |
-| TM0_CLK      | TIMER0 Clock                         | B         | PB_06      |
-| TM0_CLK      | TIMER0 Clock                         | D         | PD_08      |
-| TM0_TMR0     | TIMER0 Timer 0                       | B         | PB_07      |
-| TM0_TMR0     | TIMER0 Timer 0                       | D         | PD_00      |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| SPT0_BD1 | SPORT0 Channel B Data 1 | C | PC_11 |
+| SPT0_BFS | SPORT0 Channel B Frame Sync | C | PC_09 |
+| SPT0_BTDV | SPORT0 Channel B Transmit Data Valid | B | PB_12 |
+| SPT1_ACLK | SPORT1 Channel A Clock | A | PA_00 |
+| SPT1_AD0 | SPORT1 Channel A Data 0 | A | PA_02 |
+| SPT1_AD1 | SPORT1 Channel A Data 1 | A | PA_03 |
+| SPT1_AFS | SPORT1 Channel A Frame Sync | A | PA_01 |
+| SPT1_ATDV | SPORT1 Channel A Transmit Data Valid | B | PB_15 |
+| SPT1_BCLK | SPORT1 Channel B Clock | A | PA_04 |
+| SPT1_BD0 | SPORT1 Channel B Data 0 | A | PA_06 |
+| SPT1_BD1 | SPORT1 Channel B Data 1 | A | PA_07 |
+| SPT1_BFS | SPORT1 Channel B Frame Sync | A | PA_05 |
+| SPT1_BTDV | SPORT1 Channel B Transmit Data Valid | C | PC_00 |
+| SYS_BMODE0 | Boot Mode Control 0 | Not Muxed | SYS_BMODE0 |
+| SYS_BMODE1 | Boot Mode Control 1 | Not Muxed | SYS_BMODE1 |
+| SYS_CLKIN | Clock/Crystal Input | Not Muxed | SYS_CLKIN |
+| SYS_CLKOUT | Processor Clock Output | Not Muxed | SYS_CLKOUT |
+| SYS_DSWAKE0 | Deep Sleep Wake-up 0 | C | PC_06 |
+| SYS_DSWAKE1 | Deep Sleep Wake-up 1 | C | PC_07 |
+| SYS_DSWAKE2 | Deep Sleep Wake-up 2 | B | PB_14 |
+| SYS_DSWAKE3 | Deep Sleep Wake-up 3 | B | PB_13 |
+| SYS_FAULT | System Fault Output | Not Muxed | SYS_FAULT |
+| SYS_HWRST | Processor Hardware Reset Control | Not Muxed | SYS_HWRST |
+| SYS_NMI | Nonmaskable Interrupt | Not Muxed | SYS_NMI |
+| SYS_RESOUT | Reset Output | Not Muxed | SYS_RESOUT |
+| SYS_XTAL | Crystal Output | Not Muxed | SYS_XTAL |
+| TM0_ACI1 | TIMER0 Alternate Capture Input 1 | B | PB_10 |
+| TM0_ACI1 | TIMER0 Alternate Capture Input 1 | D | PD_13 |
+| TM0_ACI2 | TIMER0 Alternate Capture Input 2 | B | PB_08 |
+| TM0_ACI2 | TIMER0 Alternate Capture Input 2 | D | PD_12 |
+| TM0_ACI3 | TIMER0 Alternate Capture Input 3 | B | PB_12 |
+| TM0_ACI3 | TIMER0 Alternate Capture Input 3 | D | PD_11 |
+| TM0_ACI4 | TIMER0 Alternate Capture Input 4 | B | PB_15 |
+| TM0_ACI4 | TIMER0 Alternate Capture Input 4 | D | PD_10 |
+| TM0_ACI5 | TIMER0 Alternate Capture Input 5 | C | PC_01 |
+| TM0_ACI5 | TIMER0 Alternate Capture Input 5 | D | PD_09 |
+| TM0_ACLK0 | TIMER0 Alternate Clock 0 | B | PB_13 |
+| TM0_ACLK1 | TIMER0 Alternate Clock 1 | B | PB_11 |
+| TM0_ACLK2 | TIMER0 Alternate Clock 2 | A | PA_11 |
+| TM0_ACLK3 | TIMER0 Alternate Clock 3 | A | PA_10 |
+| TM0_ACLK4 | TIMER0 Alternate Clock 4 | A | PA_09 |
+| TM0_ACLK5 | TIMER0 Alternate Clock 5 | A | PA_08 |
+| TM0_CLK | TIMER0 Clock | B | PB_06 |
+| TM0_CLK | TIMER0 Clock | D | PD_08 |
+| TM0_TMR0 | TIMER0 Timer 0 | B | PB_07 |
+| TM0_TMR0 | TIMER0 Timer 0 | D | PD_00 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 11. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Signal Descriptions (Continued)
 
-| SignalName   | Description                                               | Port      | PinName   |
-|--------------|-----------------------------------------------------------|-----------|-----------|
-| TM0_TMR1     | TIMER0 Timer 1                                            | B         | PB_08     |
-| TM0_TMR1     | TIMER0 Timer 1                                            | D         | PD_01     |
-| TM0_TMR2     | TIMER0 Timer 2                                            | B         | PB_09     |
-| TM0_TMR2     | TIMER0 Timer 2                                            | D         | PD_02     |
-| TM0_TMR3     | TIMER0 Timer 3                                            | A         | PA_15     |
-| TM0_TMR3     | TIMER0 Timer 3                                            | D         | PD_03     |
-| TM0_TMR4     | TIMER0 Timer 4                                            | A         | PA_12     |
-| TM0_TMR4     | TIMER0 Timer 4                                            | D         | PD_04     |
-| TM0_TMR5     | TIMER0 Timer 5                                            | A         | PA_13     |
-| TM0_TMR5     | TIMER0 Timer 5                                            | D         | PD_05     |
-| TM0_TMR6     | TIMER0 Timer 6                                            | A         | PA_14     |
-| TM0_TMR6     | TIMER0 Timer 6                                            | D         | PD_06     |
-| TM0_TMR7     | TIMER0 Timer 7                                            | B         | PB_05     |
-| TM0_TMR7     | TIMER0 Timer 7                                            | D         | PD_07     |
-| TRACE_CLK    | Embedded Trace Module Clock                               | B         | PB_00     |
-| TRACE_D00    | Embedded Trace Module Data 0                              | B         | PB_01     |
-| TRACE_D01    | Embedded Trace Module Data 1                              | B         | PB_02     |
-| TRACE_D02    | Embedded Trace Module Data 2                              | B         | PB_03     |
-| TRACE_D03    | Embedded Trace Module Data 3                              | C         | PC_02     |
-| TRACE_D03    | Embedded Trace Module Data 3                              | F         | PF_02     |
-| TWI0_SCL     | TWI0 Serial Clock                                         | Not Muxed | TWI0_SCL  |
-| TWI0_SDA     | TWI0 Serial Data                                          | Not Muxed | TWI0_SDA  |
-| UART0_CTS    | UART0 Clear to Send                                       | B         | PB_05     |
-| UART0_RTS    | UART0 Request to Send                                     | B         | PB_04     |
-| UART0_RX     | UART0 Receive                                             | C         | PC_01     |
-| UART0_TX     | UART0 Transmit                                            | C         | PC_02     |
-| UART1_CTS    | UART1 Clear to Send                                       | A         | PA_11     |
-| UART1_RTS    | UART1 Request to Send                                     | C         | PC_07     |
-| UART1_RX     | UART1 Receive                                             | B         | PB_08     |
-| UART1_RX     | UART1 Receive                                             | B         | PB_15     |
-| UART1_TX     | UART1 Transmit                                            | B         | PB_09     |
-| UART1_TX     | UART1 Transmit                                            | C         | PC_00     |
-| UART2_RX     | UART2 Receive                                             | B         | PB_12     |
-| UART2_TX     | UART2 Transmit                                            | C         | PC_07     |
-| USB0_DM      | USB0 Data -                                               | Not Muxed | USB0_DM   |
-| USB0_DP      | USB0 Data +                                               | Not Muxed | USB0_DP   |
-| USB0_ID      | USB0 OTG ID                                               | Not Muxed | USB0_ID   |
-| USB0_VBC     | USB0 VBUS Control                                         | F         | PF_02     |
-| USB0_VBUS    | USB0 Bus Voltage                                          | Not Muxed | USB0_VBUS |
-| VDD_ANA0     | Analog Voltage Domain (see recommended bypass - Figure 4) | Not Muxed | VDD_ANA0  |
-| VDD_ANA1     | Analog Voltage Domain (see recommended bypass - Figure 4) | Not Muxed | VDD_ANA1  |
-| VDD_EXT      | External Voltage Domain                                   | Not Muxed | VDD_EXT   |
-| VDD_INT      | Internal Voltage Domain                                   | Not Muxed | VDD_INT   |
-| VDD_VREG     | VREG Supply Voltage                                       | Not Muxed | VDD_VREG  |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| TM0_TMR1 | TIMER0 Timer 1 | B | PB_08 |
+| TM0_TMR1 | TIMER0 Timer 1 | D | PD_01 |
+| TM0_TMR2 | TIMER0 Timer 2 | B | PB_09 |
+| TM0_TMR2 | TIMER0 Timer 2 | D | PD_02 |
+| TM0_TMR3 | TIMER0 Timer 3 | A | PA_15 |
+| TM0_TMR3 | TIMER0 Timer 3 | D | PD_03 |
+| TM0_TMR4 | TIMER0 Timer 4 | A | PA_12 |
+| TM0_TMR4 | TIMER0 Timer 4 | D | PD_04 |
+| TM0_TMR5 | TIMER0 Timer 5 | A | PA_13 |
+| TM0_TMR5 | TIMER0 Timer 5 | D | PD_05 |
+| TM0_TMR6 | TIMER0 Timer 6 | A | PA_14 |
+| TM0_TMR6 | TIMER0 Timer 6 | D | PD_06 |
+| TM0_TMR7 | TIMER0 Timer 7 | B | PB_05 |
+| TM0_TMR7 | TIMER0 Timer 7 | D | PD_07 |
+| TRACE_CLK | Embedded Trace Module Clock | B | PB_00 |
+| TRACE_D00 | Embedded Trace Module Data 0 | B | PB_01 |
+| TRACE_D01 | Embedded Trace Module Data 1 | B | PB_02 |
+| TRACE_D02 | Embedded Trace Module Data 2 | B | PB_03 |
+| TRACE_D03 | Embedded Trace Module Data 3 | C | PC_02 |
+| TRACE_D03 | Embedded Trace Module Data 3 | F | PF_02 |
+| TWI0_SCL | TWI0 Serial Clock | Not Muxed | TWI0_SCL |
+| TWI0_SDA | TWI0 Serial Data | Not Muxed | TWI0_SDA |
+| UART0_CTS | UART0 Clear to Send | B | PB_05 |
+| UART0_RTS | UART0 Request to Send | B | PB_04 |
+| UART0_RX | UART0 Receive | C | PC_01 |
+| UART0_TX | UART0 Transmit | C | PC_02 |
+| UART1_CTS | UART1 Clear to Send | A | PA_11 |
+| UART1_RTS | UART1 Request to Send | C | PC_07 |
+| UART1_RX | UART1 Receive | B | PB_08 |
+| UART1_RX | UART1 Receive | B | PB_15 |
+| UART1_TX | UART1 Transmit | B | PB_09 |
+| UART1_TX | UART1 Transmit | C | PC_00 |
+| UART2_RX | UART2 Receive | B | PB_12 |
+| UART2_TX | UART2 Transmit | C | PC_07 |
+| USB0_DM | USB0 Data - | Not Muxed | USB0_DM |
+| USB0_DP | USB0 Data + | Not Muxed | USB0_DP |
+| USB0_ID | USB0 OTG ID | Not Muxed | USB0_ID |
+| USB0_VBC | USB0 VBUS Control | F | PF_02 |
+| USB0_VBUS | USB0 Bus Voltage | Not Muxed | USB0_VBUS |
+| VDD_ANA0 | Analog Voltage Domain (see recommended bypass - Figure 4) | Not Muxed | VDD_ANA0 |
+| VDD_ANA1 | Analog Voltage Domain (see recommended bypass - Figure 4) | Not Muxed | VDD_ANA1 |
+| VDD_EXT | External Voltage Domain | Not Muxed | VDD_EXT |
+| VDD_INT | Internal Voltage Domain | Not Muxed | VDD_INT |
+| VDD_VREG | VREG Supply Voltage | Not Muxed | VDD_VREG |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 11. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Signal Descriptions (Continued)
 
-| SignalName   | Description                                                                                     | Port      | PinName   |
-|--------------|-------------------------------------------------------------------------------------------------|-----------|-----------|
-| VREF0        | Voltage Reference for ADC0. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF0     |
-| VREF1        | Voltage Reference for ADC1. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF1     |
-| VREG_BASE    | Voltage Regulator Base Node                                                                     | Not Muxed | VREG_BASE |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| VREF0 | Voltage Reference for ADC0. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF0 |
+| VREF1 | Voltage Reference for ADC1. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF1 |
+| VREG_BASE | Voltage Regulator Base Node | Not Muxed | VREG_BASE |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -1672,128 +1672,128 @@ Table 12 through Table 17 identify the pin functions that are multiplexed on the
 
 Table 12. Signal Multiplexing for Port A (176-Lead LQFP)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PA_00        | PWM0_SYNC                |                          | SPT1_ACLK                |                          |                                  |
-| PA_01        | PWM0_TRIP0               |                          | SPT1_AFS                 |                          |                                  |
-| PA_02        | PWM0_AH                  |                          | SPT1_AD0                 |                          |                                  |
-| PA_03        | PWM0_AL                  |                          | SPT1_AD1                 |                          |                                  |
-| PA_04        | PWM0_BH                  |                          | SPT1_BCLK                |                          |                                  |
-| PA_05        | PWM0_BL                  |                          | SPT1_BFS                 |                          |                                  |
-| PA_06        | PWM0_CH                  |                          | SPT1_BD0                 |                          |                                  |
-| PA_07        | PWM0_CL                  | SMC0_AMS2                | SPT1_BD1                 |                          |                                  |
-| PA_08        | PWM1_CH                  |                          | SMC0_D00                 |                          | TM0_ACLK5                        |
-| PA_09        | PWM1_CL                  |                          | SMC0_D01                 |                          | TM0_ACLK4                        |
-| PA_10        | PWM1_SYNC                |                          | SMC0_D02                 |                          | TM0_ACLK3                        |
-| PA_11        | PWM1_TRIP0               | UART1_CTS                | SMC0_D03                 |                          | TM0_ACLK2                        |
-| PA_12        | PWM1_AH                  | TM0_TMR4                 | SMC0_D04                 |                          |                                  |
-| PA_13        | PWM1_AL                  | TM0_TMR5                 | SMC0_D05                 |                          |                                  |
-| PA_14        | PWM1_BH                  | TM0_TMR6                 | SMC0_D06                 |                          |                                  |
-| PA_15        | PWM1_BL                  | TM0_TMR3                 | SMC0_D07                 |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PA_00 | PWM0_SYNC |  | SPT1_ACLK |  |  |
+| PA_01 | PWM0_TRIP0 |  | SPT1_AFS |  |  |
+| PA_02 | PWM0_AH |  | SPT1_AD0 |  |  |
+| PA_03 | PWM0_AL |  | SPT1_AD1 |  |  |
+| PA_04 | PWM0_BH |  | SPT1_BCLK |  |  |
+| PA_05 | PWM0_BL |  | SPT1_BFS |  |  |
+| PA_06 | PWM0_CH |  | SPT1_BD0 |  |  |
+| PA_07 | PWM0_CL | SMC0_AMS2 | SPT1_BD1 |  |  |
+| PA_08 | PWM1_CH |  | SMC0_D00 |  | TM0_ACLK5 |
+| PA_09 | PWM1_CL |  | SMC0_D01 |  | TM0_ACLK4 |
+| PA_10 | PWM1_SYNC |  | SMC0_D02 |  | TM0_ACLK3 |
+| PA_11 | PWM1_TRIP0 | UART1_CTS | SMC0_D03 |  | TM0_ACLK2 |
+| PA_12 | PWM1_AH | TM0_TMR4 | SMC0_D04 |  |  |
+| PA_13 | PWM1_AL | TM0_TMR5 | SMC0_D05 |  |  |
+| PA_14 | PWM1_BH | TM0_TMR6 | SMC0_D06 |  |  |
+| PA_15 | PWM1_BL | TM0_TMR3 | SMC0_D07 |  |  |
 
 Table 13. Signal Multiplexing for Port B (176-Lead LQFP)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PB_00        | PWM0_DH                  | TRACE_CLK                | SPT0_ACLK                | SMC0_D08                 | CNT0_ZM                          |
-| PB_01        | PWM0_DL                  | TRACE_D00                | SPT0_AFS                 | SMC0_D09                 | CNT0_UD                          |
-| PB_02        | PWM1_DH                  | TRACE_D01                | SPT0_AD0                 | SMC0_D10                 | CNT0_DG                          |
-| PB_03        | PWM1_DL                  | TRACE_D02                | SPT0_AD1                 | SMC0_D11                 | CNT1_ZM                          |
-| PB_04        | PWM2_SYNC                | UART0_RTS                | SPT0_ATDV                | SMC0_D12                 | CNT1_UD                          |
-| PB_05        | PWM2_TRIP0               | UART0_CTS                | TM0_TMR7                 | SMC0_D13                 | CNT1_DG                          |
-| PB_06        | PWM2_AH                  | TM0_CLK                  | SPI1_SEL2                | SMC0_D14                 |                                  |
-| PB_07        | PWM2_AL                  | TM0_TMR0                 | SPI1_SEL3                | SMC0_D15                 | CPTMR0_IN0                       |
-| PB_08        | PWM2_BH                  | TM0_TMR1                 | UART1_RX                 | SMC0_ARDY                | TM0_ACI2/ CPTMR0_IN1             |
-| PB_09        | PWM2_BL                  | TM0_TMR2                 | UART1_TX                 | SMC0_ARE                 | CPTMR0_IN2                       |
-| PB_10        | SINC0_CLK0               | SPI0_D2                  | CAN1_RX                  | SMC0_AWE                 | TM0_ACI1                         |
-| PB_11        | SINC0_D0                 | SPI0_D3                  | CAN1_TX                  | SMC0_AMS0                | TM0_ACLK1                        |
-| PB_12        | SINC0_D1                 | SPT0_BTDV                | UART2_RX                 | SMC0_AOE                 | TM0_ACI3                         |
-| PB_13        | SINC0_D2                 | CNT0_OUTA                | SPI0_SEL2                | SMC0_A01                 | TM0_ACLK0/ SYS_DSWAKE3           |
-| PB_14        | SINC0_D3                 | CNT0_OUTB                | SPI0_SEL3                | SMC0_A02                 | SPI0_SS/ SYS_DSWAKE2             |
-| PB_15        | CAN0_RX                  | SPT1_ATDV                | UART1_RX                 | SMC0_A03                 | TM0_ACI4                         |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PB_00 | PWM0_DH | TRACE_CLK | SPT0_ACLK | SMC0_D08 | CNT0_ZM |
+| PB_01 | PWM0_DL | TRACE_D00 | SPT0_AFS | SMC0_D09 | CNT0_UD |
+| PB_02 | PWM1_DH | TRACE_D01 | SPT0_AD0 | SMC0_D10 | CNT0_DG |
+| PB_03 | PWM1_DL | TRACE_D02 | SPT0_AD1 | SMC0_D11 | CNT1_ZM |
+| PB_04 | PWM2_SYNC | UART0_RTS | SPT0_ATDV | SMC0_D12 | CNT1_UD |
+| PB_05 | PWM2_TRIP0 | UART0_CTS | TM0_TMR7 | SMC0_D13 | CNT1_DG |
+| PB_06 | PWM2_AH | TM0_CLK | SPI1_SEL2 | SMC0_D14 |  |
+| PB_07 | PWM2_AL | TM0_TMR0 | SPI1_SEL3 | SMC0_D15 | CPTMR0_IN0 |
+| PB_08 | PWM2_BH | TM0_TMR1 | UART1_RX | SMC0_ARDY | TM0_ACI2/ CPTMR0_IN1 |
+| PB_09 | PWM2_BL | TM0_TMR2 | UART1_TX | SMC0_ARE | CPTMR0_IN2 |
+| PB_10 | SINC0_CLK0 | SPI0_D2 | CAN1_RX | SMC0_AWE | TM0_ACI1 |
+| PB_11 | SINC0_D0 | SPI0_D3 | CAN1_TX | SMC0_AMS0 | TM0_ACLK1 |
+| PB_12 | SINC0_D1 | SPT0_BTDV | UART2_RX | SMC0_AOE | TM0_ACI3 |
+| PB_13 | SINC0_D2 | CNT0_OUTA | SPI0_SEL2 | SMC0_A01 | TM0_ACLK0/ SYS_DSWAKE3 |
+| PB_14 | SINC0_D3 | CNT0_OUTB | SPI0_SEL3 | SMC0_A02 | SPI0_SS/ SYS_DSWAKE2 |
+| PB_15 | CAN0_RX | SPT1_ATDV | UART1_RX | SMC0_A03 | TM0_ACI4 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 14. Signal Multiplexing for Port C (176-Lead LQFP)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PC_00        | CAN0_TX                  | SPT1_BTDV                | UART1_TX                 | SMC0_A04                 | TM0_ACI5                         |
-| PC_01        | UART0_RX                 |                          |                          | SMC0_A05                 |                                  |
-| PC_02        | UART0_TX                 | TRACE_D03                | SPI0_RDY                 |                          |                                  |
-| PC_03        | SPI0_CLK                 | PWM2_CH                  |                          |                          |                                  |
-| PC_04        | SPI0_MISO                | PWM2_CL                  |                          |                          |                                  |
-| PC_05        | SPI0_MOSI                | PWM2_DH                  |                          |                          |                                  |
-| PC_06        | SPI0_SEL1                | PWM2_DL                  |                          |                          | SYS_DSWAKE0                      |
-| PC_07        | SINC0_CLK1               | UART2_TX                 | UART1_RTS                |                          | SYS_DSWAKE1                      |
-| PC_08        |                          | SPT0_BCLK                | SMC0_D00                 |                          |                                  |
-| PC_09        |                          | SPT0_BFS                 | SMC0_D01                 |                          |                                  |
-| PC_10        |                          | SPT0_BD0                 | SMC0_D02                 |                          |                                  |
-| PC_11        | SMC0_AMS3                | SPT0_BD1                 | SMC0_D03                 |                          |                                  |
-| PC_12        |                          | SPI1_CLK                 | SMC0_D04                 |                          |                                  |
-| PC_13        |                          | SPI1_MISO                | SMC0_D05                 |                          |                                  |
-| PC_14        |                          | SPI1_MOSI                | SMC0_D06                 |                          |                                  |
-| PC_15        |                          | SPI1_SEL1                | SMC0_D07                 |                          | SPI1_SS                          |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PC_00 | CAN0_TX | SPT1_BTDV | UART1_TX | SMC0_A04 | TM0_ACI5 |
+| PC_01 | UART0_RX |  |  | SMC0_A05 |  |
+| PC_02 | UART0_TX | TRACE_D03 | SPI0_RDY |  |  |
+| PC_03 | SPI0_CLK | PWM2_CH |  |  |  |
+| PC_04 | SPI0_MISO | PWM2_CL |  |  |  |
+| PC_05 | SPI0_MOSI | PWM2_DH |  |  |  |
+| PC_06 | SPI0_SEL1 | PWM2_DL |  |  | SYS_DSWAKE0 |
+| PC_07 | SINC0_CLK1 | UART2_TX | UART1_RTS |  | SYS_DSWAKE1 |
+| PC_08 |  | SPT0_BCLK | SMC0_D00 |  |  |
+| PC_09 |  | SPT0_BFS | SMC0_D01 |  |  |
+| PC_10 |  | SPT0_BD0 | SMC0_D02 |  |  |
+| PC_11 | SMC0_AMS3 | SPT0_BD1 | SMC0_D03 |  |  |
+| PC_12 |  | SPI1_CLK | SMC0_D04 |  |  |
+| PC_13 |  | SPI1_MISO | SMC0_D05 |  |  |
+| PC_14 |  | SPI1_MOSI | SMC0_D06 |  |  |
+| PC_15 |  | SPI1_SEL1 | SMC0_D07 |  | SPI1_SS |
 
 Table 15. Signal Multiplexing for Port D (176-Lead LQFP)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PD_00        |                          |                          | SMC0_D08                 | TM0_TMR0                 |                                  |
-| PD_01        |                          |                          | SMC0_D09                 | TM0_TMR1                 |                                  |
-| PD_02        |                          |                          | SMC0_D10                 | TM0_TMR2                 |                                  |
-| PD_03        |                          |                          | SMC0_D11                 | TM0_TMR3                 |                                  |
-| PD_04        |                          |                          | SMC0_D12                 | TM0_TMR4                 |                                  |
-| PD_05        |                          |                          | SMC0_D13                 | TM0_TMR5                 |                                  |
-| PD_06        |                          |                          | SMC0_D14                 | TM0_TMR6                 |                                  |
-| PD_07        |                          |                          | SMC0_D15                 | TM0_TMR7                 |                                  |
-| PD_08        |                          |                          | SMC0_A06                 | TM0_CLK                  |                                  |
-| PD_09        |                          |                          | SMC0_A07                 | TM0_ACI5                 |                                  |
-| PD_10        |                          |                          | SMC0_A08                 | TM0_ACI4                 |                                  |
-| PD_11        |                          |                          | SMC0_A09                 | TM0_ACI3                 |                                  |
-| PD_12        |                          |                          | SMC0_A10                 | TM0_ACI2                 |                                  |
-| PD_13        |                          |                          | SMC0_A11                 | TM0_ACI1                 |                                  |
-| PD_14        |                          |                          | SMC0_A12                 |                          |                                  |
-| PD_15        |                          |                          | SMC0_A13                 |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PD_00 |  |  | SMC0_D08 | TM0_TMR0 |  |
+| PD_01 |  |  | SMC0_D09 | TM0_TMR1 |  |
+| PD_02 |  |  | SMC0_D10 | TM0_TMR2 |  |
+| PD_03 |  |  | SMC0_D11 | TM0_TMR3 |  |
+| PD_04 |  |  | SMC0_D12 | TM0_TMR4 |  |
+| PD_05 |  |  | SMC0_D13 | TM0_TMR5 |  |
+| PD_06 |  |  | SMC0_D14 | TM0_TMR6 |  |
+| PD_07 |  |  | SMC0_D15 | TM0_TMR7 |  |
+| PD_08 |  |  | SMC0_A06 | TM0_CLK |  |
+| PD_09 |  |  | SMC0_A07 | TM0_ACI5 |  |
+| PD_10 |  |  | SMC0_A08 | TM0_ACI4 |  |
+| PD_11 |  |  | SMC0_A09 | TM0_ACI3 |  |
+| PD_12 |  |  | SMC0_A10 | TM0_ACI2 |  |
+| PD_13 |  |  | SMC0_A11 | TM0_ACI1 |  |
+| PD_14 |  |  | SMC0_A12 |  |  |
+| PD_15 |  |  | SMC0_A13 |  |  |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 16. Signal Multiplexing for Port E (176-Lead LQFP)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PE_00        |                          |                          | SMC0_A14                 | SPT0_ACLK                |                                  |
-| PE_01        |                          |                          | SMC0_A15                 | SPT0_AFS                 |                                  |
-| PE_02        |                          |                          | SMC0_A16                 | SPT0_AD0                 |                                  |
-| PE_03        |                          |                          | SMC0_A17                 | SPT0_AD1                 |                                  |
-| PE_04        |                          |                          | SMC0_A18                 |                          |                                  |
-| PE_05        |                          |                          | SMC0_A19                 |                          |                                  |
-| PE_06        |                          | ETH0_PTPCLKIN            | SMC0_A20                 |                          |                                  |
-| PE_07        |                          | ETH0_PTPAUXIN            | SMC0_A21                 |                          |                                  |
-| PE_08        |                          | ETH0_PTPPPS              | SMC0_A22                 |                          | CNT2_ZM                          |
-| PE_09        |                          | ETH0_CRS                 | SMC0_A23                 |                          | CNT2_UD                          |
-| PE_10        |                          | ETH0_MDIO                | SMC0_AMS1                |                          | CNT2_DG                          |
-| PE_11        | ETH0_MDC                 |                          | SMC0_A24                 |                          | CNT3_ZM                          |
-| PE_12        | ETH0_TXD0                |                          |                          |                          | CNT3_UD                          |
-| PE_13        | ETH0_TXD1                |                          |                          |                          | CNT3_DG                          |
-| PE_14        | ETH0_TXEN                | CNT1_OUTA                |                          |                          |                                  |
-| PE_15        | ETH0_REFCLK              | CNT1_OUTB                |                          |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PE_00 |  |  | SMC0_A14 | SPT0_ACLK |  |
+| PE_01 |  |  | SMC0_A15 | SPT0_AFS |  |
+| PE_02 |  |  | SMC0_A16 | SPT0_AD0 |  |
+| PE_03 |  |  | SMC0_A17 | SPT0_AD1 |  |
+| PE_04 |  |  | SMC0_A18 |  |  |
+| PE_05 |  |  | SMC0_A19 |  |  |
+| PE_06 |  | ETH0_PTPCLKIN | SMC0_A20 |  |  |
+| PE_07 |  | ETH0_PTPAUXIN | SMC0_A21 |  |  |
+| PE_08 |  | ETH0_PTPPPS | SMC0_A22 |  | CNT2_ZM |
+| PE_09 |  | ETH0_CRS | SMC0_A23 |  | CNT2_UD |
+| PE_10 |  | ETH0_MDIO | SMC0_AMS1 |  | CNT2_DG |
+| PE_11 | ETH0_MDC |  | SMC0_A24 |  | CNT3_ZM |
+| PE_12 | ETH0_TXD0 |  |  |  | CNT3_UD |
+| PE_13 | ETH0_TXD1 |  |  |  | CNT3_DG |
+| PE_14 | ETH0_TXEN | CNT1_OUTA |  |  |  |
+| PE_15 | ETH0_REFCLK | CNT1_OUTB |  |  |  |
 
 Table 17. Signal Multiplexing for Port F (176-Lead LQFP)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PF_00        | ETH0_RXD0                | CNT0_OUTA                |                          |                          |                                  |
-| PF_01        | ETH0_RXD1                | CNT0_OUTB                |                          |                          |                                  |
-| PF_02        | USB0_VBC                 | TRACE_D03                | SMC0_ABE1                |                          |                                  |
-| PF_03        |                          |                          | SMC0_AOE                 |                          |                                  |
-| PF_04        |                          |                          | SMC0_ARDY                |                          |                                  |
-| PF_05        |                          |                          | SMC0_A01                 |                          |                                  |
-| PF_06        |                          |                          | SMC0_A02                 |                          |                                  |
-| PF_07        |                          |                          | SMC0_A03                 |                          |                                  |
-| PF_08        |                          |                          | SMC0_A04                 |                          |                                  |
-| PF_09        |                          |                          | SMC0_A05                 |                          |                                  |
-| PF_10        |                          |                          | SMC0_ABE0                |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PF_00 | ETH0_RXD0 | CNT0_OUTA |  |  |  |
+| PF_01 | ETH0_RXD1 | CNT0_OUTB |  |  |  |
+| PF_02 | USB0_VBC | TRACE_D03 | SMC0_ABE1 |  |  |
+| PF_03 |  |  | SMC0_AOE |  |  |
+| PF_04 |  |  | SMC0_ARDY |  |  |
+| PF_05 |  |  | SMC0_A01 |  |  |
+| PF_06 |  |  | SMC0_A02 |  |  |
+| PF_07 |  |  | SMC0_A03 |  |  |
+| PF_08 |  |  | SMC0_A04 |  |  |
+| PF_09 |  |  | SMC0_A05 |  |  |
+| PF_10 |  |  | SMC0_ABE0 |  |  |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -1808,372 +1808,372 @@ The processor's pin definitions are shown in Table 18. The columns in this table
 
 Table 18. ADSP-CM409F 212-Ball BGA Signal Descriptions
 
-| SignalName   | Description                                                                                                  | Port      | PinName    |
-|--------------|--------------------------------------------------------------------------------------------------------------|-----------|------------|
-| ADC0_VIN00   | Channel 0 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN00 |
-| ADC0_VIN01   | Channel 1 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN01 |
-| ADC0_VIN02   | Channel 2 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN02 |
-| ADC0_VIN03   | Channel 3 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN03 |
-| ADC0_VIN04   | Channel 4 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN04 |
-| ADC0_VIN05   | Channel 5 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN05 |
-| ADC0_VIN06   | Channel 6 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN06 |
-| ADC0_VIN07   | Channel 7 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN07 |
-| ADC0_VIN08   | Channel 8 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN08 |
-| ADC0_VIN09   | Channel 9 Single-Ended Analog Input for ADC0                                                                 | Not Muxed | ADC0_VIN09 |
-| ADC0_VIN10   | Channel 10 Single-Ended Analog Input for ADC0                                                                | Not Muxed | ADC0_VIN10 |
-| ADC0_VIN11   | Channel 11 Single-Ended Analog Input for ADC0                                                                | Not Muxed | ADC0_VIN11 |
-| ADC1_VIN00   | Channel 0 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN00 |
-| ADC1_VIN01   | Channel 1 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN01 |
-| ADC1_VIN02   | Channel 2 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN02 |
-| ADC1_VIN03   | Channel 3 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN03 |
-| ADC1_VIN04   | Channel 4 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN04 |
-| ADC1_VIN05   | Channel 5 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN05 |
-| ADC1_VIN06   | Channel 6 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN06 |
-| ADC1_VIN07   | Channel 7 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN07 |
-| ADC1_VIN08   | Channel 8 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN08 |
-| ADC1_VIN09   | Channel 9 Single-Ended Analog Input for ADC1                                                                 | Not Muxed | ADC1_VIN09 |
-| ADC1_VIN10   | Channel 10 Single-Ended Analog Input for ADC1                                                                | Not Muxed | ADC1_VIN10 |
-| ADC1_VIN11   | Channel 11 Single-Ended Analog Input for ADC1                                                                | Not Muxed | ADC1_VIN11 |
-| BYP_A0       | On-chip Analog Power Regulation Bypass Filter Nodefor ADC0(see recommended bypass - Figure 4)                | Not Muxed | BYP_A0     |
-| BYP_A1       | On-chip Analog Power Regulation Bypass Filter Nodefor ADC1(see recommended bypass - Figure 4)                | Not Muxed | BYP_A1     |
-| BYP_D0       | On-chip Digital Power Regulation Bypass Filter Node for Analog Subsystem (see recommended bypass - Figure 4) | Not Muxed | BYP_D0     |
-| CAN0_RX      | CAN0 Receive                                                                                                 | B         | PB_15      |
-| CAN0_TX      | CAN0 Transmit                                                                                                | C         | PC_00      |
-| CAN1_RX      | CAN1 Receive                                                                                                 | B         | PB_10      |
-| CAN1_TX      | CAN1 Transmit                                                                                                | B         | PB_11      |
-| CNT0_DG      | CNT0 Count Down and Gate                                                                                     | B         | PB_02      |
-| CNT0_OUTA    | CNT0 Output Divider A                                                                                        | B         | PB_13      |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| ADC0_VIN00 | Channel 0 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN00 |
+| ADC0_VIN01 | Channel 1 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN01 |
+| ADC0_VIN02 | Channel 2 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN02 |
+| ADC0_VIN03 | Channel 3 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN03 |
+| ADC0_VIN04 | Channel 4 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN04 |
+| ADC0_VIN05 | Channel 5 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN05 |
+| ADC0_VIN06 | Channel 6 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN06 |
+| ADC0_VIN07 | Channel 7 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN07 |
+| ADC0_VIN08 | Channel 8 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN08 |
+| ADC0_VIN09 | Channel 9 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN09 |
+| ADC0_VIN10 | Channel 10 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN10 |
+| ADC0_VIN11 | Channel 11 Single-Ended Analog Input for ADC0 | Not Muxed | ADC0_VIN11 |
+| ADC1_VIN00 | Channel 0 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN00 |
+| ADC1_VIN01 | Channel 1 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN01 |
+| ADC1_VIN02 | Channel 2 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN02 |
+| ADC1_VIN03 | Channel 3 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN03 |
+| ADC1_VIN04 | Channel 4 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN04 |
+| ADC1_VIN05 | Channel 5 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN05 |
+| ADC1_VIN06 | Channel 6 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN06 |
+| ADC1_VIN07 | Channel 7 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN07 |
+| ADC1_VIN08 | Channel 8 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN08 |
+| ADC1_VIN09 | Channel 9 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN09 |
+| ADC1_VIN10 | Channel 10 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN10 |
+| ADC1_VIN11 | Channel 11 Single-Ended Analog Input for ADC1 | Not Muxed | ADC1_VIN11 |
+| BYP_A0 | On-chip Analog Power Regulation Bypass Filter Nodefor ADC0(see recommended bypass - Figure 4) | Not Muxed | BYP_A0 |
+| BYP_A1 | On-chip Analog Power Regulation Bypass Filter Nodefor ADC1(see recommended bypass - Figure 4) | Not Muxed | BYP_A1 |
+| BYP_D0 | On-chip Digital Power Regulation Bypass Filter Node for Analog Subsystem (see recommended bypass - Figure 4) | Not Muxed | BYP_D0 |
+| CAN0_RX | CAN0 Receive | B | PB_15 |
+| CAN0_TX | CAN0 Transmit | C | PC_00 |
+| CAN1_RX | CAN1 Receive | B | PB_10 |
+| CAN1_TX | CAN1 Transmit | B | PB_11 |
+| CNT0_DG | CNT0 Count Down and Gate | B | PB_02 |
+| CNT0_OUTA | CNT0 Output Divider A | B | PB_13 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 18. ADSP-CM409F 212-Ball BGA Signal Descriptions (Continued)
 
-| SignalName    | Description                                                      | Port         | PinName       |
-|---------------|------------------------------------------------------------------|--------------|---------------|
-| CNT0_OUTA     | CNT0 Output Divider A                                            | F            | PF_00         |
-| CNT0_OUTB     | CNT0 Output Divider B                                            | B            | PB_14         |
-| CNT0_OUTB     | CNT0 Output Divider B                                            | F            | PF_01         |
-| CNT0_UD       | CNT0 Count Up and Direction                                      | B            | PB_01         |
-| CNT0_ZM       | CNT0 Count Zero Marker                                           | B            | PB_00         |
-| CNT1_DG       | CNT1 Count Down and Gate                                         | B            | PB_05         |
-| CNT1_OUTA     | CNT1 Output Divider A                                            | E            | PE_14         |
-| CNT1_OUTB     | CNT1 Output Divider B                                            | E            | PE_15         |
-| CNT1_UD       | CNT1 Count Up and Direction                                      | B            | PB_04         |
-| CNT1_ZM       | CNT1 Count Zero Marker                                           | B            | PB_03         |
-| CNT2_DG       | CNT2 Count Down and Gate                                         | E            | PE_10         |
-| CNT2_UD       | CNT2 Count Up and Direction                                      | E            | PE_09         |
-| CNT2_ZM       | CNT2 Count Zero Marker                                           | E            | PE_08         |
-| CNT3_DG       | CNT3 Count Down and Gate                                         | E            | PE_13         |
-| CNT3_UD       | CNT3 Count Up and Direction                                      | E            | PE_12         |
-| CNT3_ZM       | CNT3 Count Zero Marker                                           | E            | PE_11         |
-| CPTMR0_IN0    | CPTMR0 Capture Timer0 Input 0                                    | B            | PB_07         |
-| CPTMR0_IN1    | CPTMR0 Capture Timer0 Input 1                                    | B            | PB_08         |
-| CPTMR0_IN2    | CPTMR0 Capture Timer0 Input 2                                    | B            | PB_09         |
-| DAC0_VOUT     | Analog Voltage Output 0                                          | Not Muxed    | DAC0_VOUT     |
-| DAC1_VOUT     | Analog Voltage Output 1                                          | Not Muxed    | DAC1_VOUT     |
-| ETH0_CRS      | EMAC0 Carrier Sense/RMII Receive Data Valid                      | E            | PE_09         |
-| ETH0_MDC      | EMAC0 Management Channel Clock                                   | E            | PE_11         |
-| ETH0_MDIO     | EMAC0 Management Channel Serial Data                             | E            | PE_10         |
-| ETH0_PTPAUXIN | EMAC0 PTP Auxiliary Trigger Input                                | E            | PE_07         |
-| ETH0_PTPCLKIN | EMAC0 PTP Clock Input                                            | E            | PE_06         |
-| ETH0_PTPPPS   | EMAC0 PTP Pulse-Per-Second Output                                | E            | PE_08         |
-| ETH0_REFCLK   | EMAC0 Reference Clock                                            | E            | PE_15         |
-| ETH0_RXD0     | EMAC0 Receive Data 0                                             | F            | PF_00         |
-| ETH0_RXD1     | EMAC0 Receive Data 1                                             | F            | PF_01         |
-| ETH0_TXD0     | EMAC0 Transmit Data 0                                            | E            | PE_12         |
-| ETH0_TXD1     | EMAC0 Transmit Data 1                                            | E            | PE_13         |
-| ETH0_TXEN     | EMAC0 Transmit Enable                                            | E            | PE_14         |
-| GND           | Digital Ground                                                   | Not Muxed    | GND           |
-| GND_ANA       | Analog Ground returns for VDD_ANA domain                         | Not Muxed    | GND_ANA       |
-| GND_VREF0     | Ground return for VREF0 (see recommendedbypassfilter - Figure 4) | Not Muxed    | GND_VREF0     |
-| GND_VREF1     | Ground return for VREF1 (see recommendedbypassfilter - Figure    | 4) Not Muxed | GND_VREF1     |
-| JTG_TCK/SWCLK | JTAG Clock/Serial Wire Clock                                     | Not Muxed    | JTG_TCK/SWCLK |
-| JTG_TDI       | JTAG Serial Data In                                              | Not Muxed    | JTG_TDI       |
-| JTG_TDO/SWO   | JTAG Serial Data Out/Serial Wire Trace Output                    | Not Muxed    | JTG_TDO/SWO   |
-| JTG_TMS/SWDIO | JTAG Mode Select/Serial Wire Debug Data I/O                      | Not Muxed    | JTG_TMS/SWDIO |
-| JTG_TRST      | JTAG Reset                                                       | Not Muxed    | JTG_TRST      |
-| PA_00-PA_15   | Port A Positions 0 - 15                                          | A            | PA_00 - PA_15 |
-| PB_00-PB_15   | Port B Positions 0 - 15                                          | B            | PB_00 - PB_15 |
-| PC_00-PC_15   | Port C Positions 0 - 15                                          | C            | PC_00 - PC_15 |
-| PD_00-PD_15   | Port DPositions 0 - 15                                           | D            | PD_00 - PD_15 |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| CNT0_OUTA | CNT0 Output Divider A | F | PF_00 |
+| CNT0_OUTB | CNT0 Output Divider B | B | PB_14 |
+| CNT0_OUTB | CNT0 Output Divider B | F | PF_01 |
+| CNT0_UD | CNT0 Count Up and Direction | B | PB_01 |
+| CNT0_ZM | CNT0 Count Zero Marker | B | PB_00 |
+| CNT1_DG | CNT1 Count Down and Gate | B | PB_05 |
+| CNT1_OUTA | CNT1 Output Divider A | E | PE_14 |
+| CNT1_OUTB | CNT1 Output Divider B | E | PE_15 |
+| CNT1_UD | CNT1 Count Up and Direction | B | PB_04 |
+| CNT1_ZM | CNT1 Count Zero Marker | B | PB_03 |
+| CNT2_DG | CNT2 Count Down and Gate | E | PE_10 |
+| CNT2_UD | CNT2 Count Up and Direction | E | PE_09 |
+| CNT2_ZM | CNT2 Count Zero Marker | E | PE_08 |
+| CNT3_DG | CNT3 Count Down and Gate | E | PE_13 |
+| CNT3_UD | CNT3 Count Up and Direction | E | PE_12 |
+| CNT3_ZM | CNT3 Count Zero Marker | E | PE_11 |
+| CPTMR0_IN0 | CPTMR0 Capture Timer0 Input 0 | B | PB_07 |
+| CPTMR0_IN1 | CPTMR0 Capture Timer0 Input 1 | B | PB_08 |
+| CPTMR0_IN2 | CPTMR0 Capture Timer0 Input 2 | B | PB_09 |
+| DAC0_VOUT | Analog Voltage Output 0 | Not Muxed | DAC0_VOUT |
+| DAC1_VOUT | Analog Voltage Output 1 | Not Muxed | DAC1_VOUT |
+| ETH0_CRS | EMAC0 Carrier Sense/RMII Receive Data Valid | E | PE_09 |
+| ETH0_MDC | EMAC0 Management Channel Clock | E | PE_11 |
+| ETH0_MDIO | EMAC0 Management Channel Serial Data | E | PE_10 |
+| ETH0_PTPAUXIN | EMAC0 PTP Auxiliary Trigger Input | E | PE_07 |
+| ETH0_PTPCLKIN | EMAC0 PTP Clock Input | E | PE_06 |
+| ETH0_PTPPPS | EMAC0 PTP Pulse-Per-Second Output | E | PE_08 |
+| ETH0_REFCLK | EMAC0 Reference Clock | E | PE_15 |
+| ETH0_RXD0 | EMAC0 Receive Data 0 | F | PF_00 |
+| ETH0_RXD1 | EMAC0 Receive Data 1 | F | PF_01 |
+| ETH0_TXD0 | EMAC0 Transmit Data 0 | E | PE_12 |
+| ETH0_TXD1 | EMAC0 Transmit Data 1 | E | PE_13 |
+| ETH0_TXEN | EMAC0 Transmit Enable | E | PE_14 |
+| GND | Digital Ground | Not Muxed | GND |
+| GND_ANA | Analog Ground returns for VDD_ANA domain | Not Muxed | GND_ANA |
+| GND_VREF0 | Ground return for VREF0 (see recommendedbypassfilter - Figure 4) | Not Muxed | GND_VREF0 |
+| GND_VREF1 | Ground return for VREF1 (see recommendedbypassfilter - Figure | 4) Not Muxed | GND_VREF1 |
+| JTG_TCK/SWCLK | JTAG Clock/Serial Wire Clock | Not Muxed | JTG_TCK/SWCLK |
+| JTG_TDI | JTAG Serial Data In | Not Muxed | JTG_TDI |
+| JTG_TDO/SWO | JTAG Serial Data Out/Serial Wire Trace Output | Not Muxed | JTG_TDO/SWO |
+| JTG_TMS/SWDIO | JTAG Mode Select/Serial Wire Debug Data I/O | Not Muxed | JTG_TMS/SWDIO |
+| JTG_TRST | JTAG Reset | Not Muxed | JTG_TRST |
+| PA_00-PA_15 | Port A Positions 0 - 15 | A | PA_00 - PA_15 |
+| PB_00-PB_15 | Port B Positions 0 - 15 | B | PB_00 - PB_15 |
+| PC_00-PC_15 | Port C Positions 0 - 15 | C | PC_00 - PC_15 |
+| PD_00-PD_15 | Port DPositions 0 - 15 | D | PD_00 - PD_15 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 18. ADSP-CM409F 212-Ball BGA Signal Descriptions (Continued)
 
-| SignalName   | Description                                                 | Port      | PinName       |
-|--------------|-------------------------------------------------------------|-----------|---------------|
-| PE_00-PE_15  | Port E Positions 0 - 15                                     | E         | PE_00 - PE_15 |
-| PF_00-PF_10  | Port F Positions 0 - 15                                     | F         | PF_00 - PF_10 |
-| PWM0_AH      | PWM0Channel A High Side                                     | A         | PA_02         |
-| PWM0_AL      | PWM0Channel A Low Side                                      | A         | PA_03         |
-| PWM0_BH      | PWM0Channel B High Side                                     | A         | PA_04         |
-| PWM0_BL      | PWM0Channel B Low Side                                      | A         | PA_05         |
-| PWM0_CH      | PWM0Channel C High Side                                     | A         | PA_06         |
-| PWM0_CL      | PWM0Channel C Low Side                                      | A         | PA_07         |
-| PWM0_DH      | PWM0Channel DHigh Side                                      | B         | PB_00         |
-| PWM0_DL      | PWM0Channel DLowSide                                        | B         | PB_01         |
-| PWM0_SYNC    | PWM0Sync                                                    | A         | PA_00         |
-| PWM0_TRIP0   | PWM0Trip Input 0                                            | A         | PA_01         |
-| PWM1_AH      | PWM1Channel A High Side                                     | A         | PA_12         |
-| PWM1_AL      | PWM1Channel A Low Side                                      | A         | PA_13         |
-| PWM1_BH      | PWM1Channel B High Side                                     | A         | PA_14         |
-| PWM1_BL      | PWM1Channel B Low Side                                      | A         | PA_15         |
-| PWM1_CH      | PWM1Channel C High Side                                     | A         | PA_08         |
-| PWM1_CL      | PWM1Channel C Low Side                                      | A         | PA_09         |
-| PWM1_DH      | PWM1Channel DHigh Side                                      | B         | PB_02         |
-| PWM1_DL      | PWM1Channel DLowSide                                        | B         | PB_03         |
-| PWM1_SYNC    | PWM1Sync                                                    | A         | PA_10         |
-| PWM1_TRIP0   | PWM1Trip Input 0                                            | A         | PA_11         |
-| PWM2_AH      | PWM2Channel A High Side                                     | B         | PB_06         |
-| PWM2_AL      | PWM2Channel A Low Side                                      | B         | PB_07         |
-| PWM2_BH      | PWM2Channel B High Side                                     | B         | PB_08         |
-| PWM2_BL      | PWM2Channel B Low Side                                      | B         | PB_09         |
-| PWM2_CH      | PWM2Channel C High Side                                     | C         | PC_03         |
-| PWM2_CL      | PWM2Channel C Low Side                                      | C         | PC_04         |
-| PWM2_DH      | PWM2Channel DHigh Side                                      | C         | PC_05         |
-| PWM2_DL      | PWM2Channel DLowSide                                        | C         | PC_06         |
-| PWM2_SYNC    | PWM2Sync                                                    | B         | PB_04         |
-| PWM2_TRIP0   | PWM2Trip Input 0                                            | B         | PB_05         |
-| REFCAP       | Output of BandGap Generator Filter Node (see recommended 4) | Not Muxed | REFCAP        |
-|              | bypass filter - Figure                                      |           |               |
-| SINC0_CLK0   | SINC0 Clock 0                                               | B         | PB_10         |
-| SINC0_CLK1   | SINC0 Clock 1                                               | C         | PC_07         |
-| SINC0_D0     | SINC0 Data 0                                                | B         | PB_11         |
-| SINC0_D1     | SINC0 Data 1                                                | B         | PB_12         |
-| SINC0_D2     | SINC0 Data 2                                                | B         | PB_13         |
-| SINC0_D3     | SINC0 Data 3                                                | B         | PB_14         |
-| SMC0_A01     | SMC0 Address 1                                              | B         | PB_13         |
-| SMC0_A01     | SMC0 Address 1                                              | F         | PF_05         |
-| SMC0_A02     | SMC0 Address 2                                              | B         | PB_14         |
-| SMC0_A02     | SMC0 Address 2                                              | F         | PF_06         |
-| SMC0_A03     | SMC0 Address 3                                              | B         | PB_15         |
-| SMC0_A03     | SMC0 Address 3                                              | F         | PF_07         |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| PE_00-PE_15 | Port E Positions 0 - 15 | E | PE_00 - PE_15 |
+| PF_00-PF_10 | Port F Positions 0 - 15 | F | PF_00 - PF_10 |
+| PWM0_AH | PWM0Channel A High Side | A | PA_02 |
+| PWM0_AL | PWM0Channel A Low Side | A | PA_03 |
+| PWM0_BH | PWM0Channel B High Side | A | PA_04 |
+| PWM0_BL | PWM0Channel B Low Side | A | PA_05 |
+| PWM0_CH | PWM0Channel C High Side | A | PA_06 |
+| PWM0_CL | PWM0Channel C Low Side | A | PA_07 |
+| PWM0_DH | PWM0Channel DHigh Side | B | PB_00 |
+| PWM0_DL | PWM0Channel DLowSide | B | PB_01 |
+| PWM0_SYNC | PWM0Sync | A | PA_00 |
+| PWM0_TRIP0 | PWM0Trip Input 0 | A | PA_01 |
+| PWM1_AH | PWM1Channel A High Side | A | PA_12 |
+| PWM1_AL | PWM1Channel A Low Side | A | PA_13 |
+| PWM1_BH | PWM1Channel B High Side | A | PA_14 |
+| PWM1_BL | PWM1Channel B Low Side | A | PA_15 |
+| PWM1_CH | PWM1Channel C High Side | A | PA_08 |
+| PWM1_CL | PWM1Channel C Low Side | A | PA_09 |
+| PWM1_DH | PWM1Channel DHigh Side | B | PB_02 |
+| PWM1_DL | PWM1Channel DLowSide | B | PB_03 |
+| PWM1_SYNC | PWM1Sync | A | PA_10 |
+| PWM1_TRIP0 | PWM1Trip Input 0 | A | PA_11 |
+| PWM2_AH | PWM2Channel A High Side | B | PB_06 |
+| PWM2_AL | PWM2Channel A Low Side | B | PB_07 |
+| PWM2_BH | PWM2Channel B High Side | B | PB_08 |
+| PWM2_BL | PWM2Channel B Low Side | B | PB_09 |
+| PWM2_CH | PWM2Channel C High Side | C | PC_03 |
+| PWM2_CL | PWM2Channel C Low Side | C | PC_04 |
+| PWM2_DH | PWM2Channel DHigh Side | C | PC_05 |
+| PWM2_DL | PWM2Channel DLowSide | C | PC_06 |
+| PWM2_SYNC | PWM2Sync | B | PB_04 |
+| PWM2_TRIP0 | PWM2Trip Input 0 | B | PB_05 |
+| REFCAP | Output of BandGap Generator Filter Node (see recommended 4) | Not Muxed | REFCAP |
+|  | bypass filter - Figure |  |  |
+| SINC0_CLK0 | SINC0 Clock 0 | B | PB_10 |
+| SINC0_CLK1 | SINC0 Clock 1 | C | PC_07 |
+| SINC0_D0 | SINC0 Data 0 | B | PB_11 |
+| SINC0_D1 | SINC0 Data 1 | B | PB_12 |
+| SINC0_D2 | SINC0 Data 2 | B | PB_13 |
+| SINC0_D3 | SINC0 Data 3 | B | PB_14 |
+| SMC0_A01 | SMC0 Address 1 | B | PB_13 |
+| SMC0_A01 | SMC0 Address 1 | F | PF_05 |
+| SMC0_A02 | SMC0 Address 2 | B | PB_14 |
+| SMC0_A02 | SMC0 Address 2 | F | PF_06 |
+| SMC0_A03 | SMC0 Address 3 | B | PB_15 |
+| SMC0_A03 | SMC0 Address 3 | F | PF_07 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 18. ADSP-CM409F 212-Ball BGA Signal Descriptions (Continued)
 
-| SignalName   | Description             | Port      | PinName   |
-|--------------|-------------------------|-----------|-----------|
-| SMC0_A04     | SMC0 Address 4          | C         | PC_00     |
-| SMC0_A04     | SMC0 Address 4          | F         | PF_08     |
-| SMC0_A05     | SMC0 Address 5          | C         | PC_01     |
-| SMC0_A05     | SMC0 Address 5          | F         | PF_09     |
-| SMC0_A06     | SMC0 Address 6          | D         | PD_08     |
-| SMC0_A07     | SMC0 Address 7          | D         | PD_09     |
-| SMC0_A08     | SMC0 Address 8          | D         | PD_10     |
-| SMC0_A09     | SMC0 Address 9          | D         | PD_11     |
-| SMC0_A10     | SMC0 Address 10         | D         | PD_12     |
-| SMC0_A11     | SMC0 Address 11         | D         | PD_13     |
-| SMC0_A12     | SMC0 Address 12         | D         | PD_14     |
-| SMC0_A13     | SMC0 Address 13         | D         | PD_15     |
-| SMC0_A14     | SMC0 Address 14         | E         | PE_00     |
-| SMC0_A15     | SMC0 Address 15         | E         | PE_01     |
-| SMC0_A16     | SMC0 Address 16         | E         | PE_02     |
-| SMC0_A17     | SMC0 Address 17         | E         | PE_03     |
-| SMC0_A18     | SMC0 Address 18         | E         | PE_04     |
-| SMC0_A19     | SMC0 Address 19         | E         | PE_05     |
-| SMC0_A20     | SMC0 Address 20         | E         | PE_06     |
-| SMC0_A21     | SMC0 Address 21         | E         | PE_07     |
-| SMC0_A22     | SMC0 Address 22         | E         | PE_08     |
-| SMC0_A23     | SMC0 Address 23         | E         | PE_09     |
-| SMC0_A24     | SMC0 Address 24         | E         | PE_11     |
-| SMC0_ABE0    | SMC0 Byte Enable 0      | F         | PF_10     |
-| SMC0_ABE1    | SMC0 Byte Enable 1      | F         | PF_02     |
-| SMC0_AMS0    | SMC0 Memory Select 0    | B         | PB_11     |
-| SMC0_AMS0    | SMC0 Memory Select 0    | Not Muxed | SMC0_AMS0 |
-| SMC0_AMS1    | SMC0 Memory Select 1    | E         | PE_10     |
-| SMC0_AMS2    | SMC0 Memory Select 2    | A         | PA_07     |
-| SMC0_AMS3    | SMC0 Memory Select 3    | C         | PC_11     |
-| SMC0_AOE     | SMC0 Output Enable      | B         | PB_12     |
-| SMC0_AOE     | SMC0 Output Enable      | F         | PF_03     |
-| SMC0_ARDY    | SMC0 Asynchronous Ready | B         | PB_08     |
-| SMC0_ARDY    | SMC0 Asynchronous Ready | F         | PF_04     |
-| SMC0_ARE     | SMC0 Read Enable        | B         | PB_09     |
-| SMC0_ARE     | SMC0 Read Enable        | Not Muxed | SMC0_ARE  |
-| SMC0_AWE     | SMC0 Write Enable       | B         | PB_10     |
-| SMC0_AWE     | SMC0 Write Enable       | Not Muxed | SMC0_AWE  |
-| SMC0_D00     | SMC0 Data 0             | A         | PA_08     |
-| SMC0_D00     | SMC0 Data 0             | C         | PC_08     |
-| SMC0_D01     | SMC0 Data 1             | A         | PA_09     |
-| SMC0_D01     | SMC0 Data 1             | C         | PC_09     |
-| SMC0_D02     | SMC0 Data 2             | A         | PA_10     |
-| SMC0_D02     | SMC0 Data 2             | C         | PC_10     |
-| SMC0_D03     | SMC0 Data 3             | A         | PA_11     |
-| SMC0_D03     | SMC0 Data 3             | C         | PC_11     |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| SMC0_A04 | SMC0 Address 4 | C | PC_00 |
+| SMC0_A04 | SMC0 Address 4 | F | PF_08 |
+| SMC0_A05 | SMC0 Address 5 | C | PC_01 |
+| SMC0_A05 | SMC0 Address 5 | F | PF_09 |
+| SMC0_A06 | SMC0 Address 6 | D | PD_08 |
+| SMC0_A07 | SMC0 Address 7 | D | PD_09 |
+| SMC0_A08 | SMC0 Address 8 | D | PD_10 |
+| SMC0_A09 | SMC0 Address 9 | D | PD_11 |
+| SMC0_A10 | SMC0 Address 10 | D | PD_12 |
+| SMC0_A11 | SMC0 Address 11 | D | PD_13 |
+| SMC0_A12 | SMC0 Address 12 | D | PD_14 |
+| SMC0_A13 | SMC0 Address 13 | D | PD_15 |
+| SMC0_A14 | SMC0 Address 14 | E | PE_00 |
+| SMC0_A15 | SMC0 Address 15 | E | PE_01 |
+| SMC0_A16 | SMC0 Address 16 | E | PE_02 |
+| SMC0_A17 | SMC0 Address 17 | E | PE_03 |
+| SMC0_A18 | SMC0 Address 18 | E | PE_04 |
+| SMC0_A19 | SMC0 Address 19 | E | PE_05 |
+| SMC0_A20 | SMC0 Address 20 | E | PE_06 |
+| SMC0_A21 | SMC0 Address 21 | E | PE_07 |
+| SMC0_A22 | SMC0 Address 22 | E | PE_08 |
+| SMC0_A23 | SMC0 Address 23 | E | PE_09 |
+| SMC0_A24 | SMC0 Address 24 | E | PE_11 |
+| SMC0_ABE0 | SMC0 Byte Enable 0 | F | PF_10 |
+| SMC0_ABE1 | SMC0 Byte Enable 1 | F | PF_02 |
+| SMC0_AMS0 | SMC0 Memory Select 0 | B | PB_11 |
+| SMC0_AMS0 | SMC0 Memory Select 0 | Not Muxed | SMC0_AMS0 |
+| SMC0_AMS1 | SMC0 Memory Select 1 | E | PE_10 |
+| SMC0_AMS2 | SMC0 Memory Select 2 | A | PA_07 |
+| SMC0_AMS3 | SMC0 Memory Select 3 | C | PC_11 |
+| SMC0_AOE | SMC0 Output Enable | B | PB_12 |
+| SMC0_AOE | SMC0 Output Enable | F | PF_03 |
+| SMC0_ARDY | SMC0 Asynchronous Ready | B | PB_08 |
+| SMC0_ARDY | SMC0 Asynchronous Ready | F | PF_04 |
+| SMC0_ARE | SMC0 Read Enable | B | PB_09 |
+| SMC0_ARE | SMC0 Read Enable | Not Muxed | SMC0_ARE |
+| SMC0_AWE | SMC0 Write Enable | B | PB_10 |
+| SMC0_AWE | SMC0 Write Enable | Not Muxed | SMC0_AWE |
+| SMC0_D00 | SMC0 Data 0 | A | PA_08 |
+| SMC0_D00 | SMC0 Data 0 | C | PC_08 |
+| SMC0_D01 | SMC0 Data 1 | A | PA_09 |
+| SMC0_D01 | SMC0 Data 1 | C | PC_09 |
+| SMC0_D02 | SMC0 Data 2 | A | PA_10 |
+| SMC0_D02 | SMC0 Data 2 | C | PC_10 |
+| SMC0_D03 | SMC0 Data 3 | A | PA_11 |
+| SMC0_D03 | SMC0 Data 3 | C | PC_11 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 18. ADSP-CM409F 212-Ball BGA Signal Descriptions (Continued)
 
-| SignalName        | Description                                     | Port   | PinName     |
-|-------------------|-------------------------------------------------|--------|-------------|
-| SMC0_D04          | SMC0 Data 4                                     | A      | PA_12       |
-| SMC0_D04          | SMC0 Data 4                                     | C      | PC_12       |
-| SMC0_D05          | SMC0 Data 5                                     | A      | PA_13       |
-| SMC0_D05          | SMC0 Data 5                                     | C      | PC_13       |
-| SMC0_D06          | SMC0 Data 6                                     | A      | PA_14       |
-| SMC0_D06          | SMC0 Data 6                                     | C      | PC_14       |
-| SMC0_D07          | SMC0 Data 7                                     | A      | PA_15       |
-| SMC0_D07          | SMC0 Data 7                                     | C      | PC_15       |
-| SMC0_D08          | SMC0 Data 8                                     | B      | PB_00       |
-| SMC0_D08          | SMC0 Data 8                                     | D      | PD_00       |
-| SMC0_D09          | SMC0 Data 9                                     | B      | PB_01       |
-| SMC0_D09          | SMC0 Data 9                                     | D      | PD_01       |
-| SMC0_D10          | SMC0 Data 10                                    | B      | PB_02       |
-| SMC0_D10          | SMC0 Data 10                                    | D      | PD_02       |
-| SMC0_D11          | SMC0 Data 11                                    | B      | PB_03       |
-| SMC0_D11          | SMC0 Data 11                                    | D      | PD_03       |
-| SMC0_D12          | SMC0 Data 12                                    | B      | PB_04       |
-| SMC0_D12          | SMC0 Data 12                                    | D      | PD_04       |
-| SMC0_D13          | SMC0 Data 13                                    | B      | PB_05       |
-| SMC0_D13          | SMC0 Data 13                                    | D      | PD_05       |
-| SMC0_D14          | SMC0 Data 14                                    | B      | PB_06       |
-| SMC0_D14          | SMC0 Data 14                                    | D      | PD_06       |
-| SMC0_D15          | SMC0 Data 15                                    | B      | PB_07       |
-| SMC0_D15          | SMC0 Data 15                                    | D      | PD_07       |
-| SPI0_CLK          | SPI0 Clock                                      | C      | PC_03       |
-| SPI0_D2           | SPI0 Data 2                                     | B      | PB_10       |
-| SPI0_D3           | SPI0 Data 3                                     | B      | PB_11       |
-| SPI0_MISO         | SPI0 Master In, Slave Out                       | C      | PC_04       |
-| SPI0_MOSI         | SPI0 Master Out, Slave In                       | C      | PC_05       |
-| SPI0_RDY          | SPI0 Ready                                      | C      | PC_02       |
-| SPI0_SEL1         | SPI0 Slave Select Output 1                      | C      | PC_06       |
-| SPI0_SEL2         | SPI0 Slave Select Output 2                      | B      | PB_13       |
-| SPI0_SEL3         | SPI0 Slave Select Output 3                      | B      | PB_14       |
-| SPI0_SS           | SPI0 Slave Select Input                         | B      | PB_14       |
-| SPI1_CLK          | SPI1 Clock                                      | C      | PC_12       |
-| SPI1_MISO         | SPI1 Master In, Slave Out                       | C      | PC_13       |
-| SPI1_MOSI         | SPI1 Master Out, Slave In                       | C      | PC_14       |
-| SPI1_SEL1         | SPI1 Slave Select Output 1                      | C      | PC_15       |
-| SPI1_SEL2         | SPI1 Slave Select Output 2                      | B      | PB_06       |
-| SPI1_SEL3         | SPI1 Slave Select Output 3                      | B      | PB_07       |
-| SPI1_SS           | SPI1 Slave Select Input                         | C      | PC_15       |
-| SPT0_ACLK         | SPORT0 Channel A Clock                          | B      | PB_00       |
-| SPT0_ACLK         | SPORT0 Channel A Clock                          | E      | PE_00       |
-| SPT0_AD0          | SPORT0 Channel A Data 0                         | B      | PB_02       |
-| SPT0_AD0 SPT0_AD1 | SPORT0 Channel A Data 0 SPORT0 Channel A Data 1 | E B    | PE_02 PB_03 |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| SMC0_D04 | SMC0 Data 4 | A | PA_12 |
+| SMC0_D04 | SMC0 Data 4 | C | PC_12 |
+| SMC0_D05 | SMC0 Data 5 | A | PA_13 |
+| SMC0_D05 | SMC0 Data 5 | C | PC_13 |
+| SMC0_D06 | SMC0 Data 6 | A | PA_14 |
+| SMC0_D06 | SMC0 Data 6 | C | PC_14 |
+| SMC0_D07 | SMC0 Data 7 | A | PA_15 |
+| SMC0_D07 | SMC0 Data 7 | C | PC_15 |
+| SMC0_D08 | SMC0 Data 8 | B | PB_00 |
+| SMC0_D08 | SMC0 Data 8 | D | PD_00 |
+| SMC0_D09 | SMC0 Data 9 | B | PB_01 |
+| SMC0_D09 | SMC0 Data 9 | D | PD_01 |
+| SMC0_D10 | SMC0 Data 10 | B | PB_02 |
+| SMC0_D10 | SMC0 Data 10 | D | PD_02 |
+| SMC0_D11 | SMC0 Data 11 | B | PB_03 |
+| SMC0_D11 | SMC0 Data 11 | D | PD_03 |
+| SMC0_D12 | SMC0 Data 12 | B | PB_04 |
+| SMC0_D12 | SMC0 Data 12 | D | PD_04 |
+| SMC0_D13 | SMC0 Data 13 | B | PB_05 |
+| SMC0_D13 | SMC0 Data 13 | D | PD_05 |
+| SMC0_D14 | SMC0 Data 14 | B | PB_06 |
+| SMC0_D14 | SMC0 Data 14 | D | PD_06 |
+| SMC0_D15 | SMC0 Data 15 | B | PB_07 |
+| SMC0_D15 | SMC0 Data 15 | D | PD_07 |
+| SPI0_CLK | SPI0 Clock | C | PC_03 |
+| SPI0_D2 | SPI0 Data 2 | B | PB_10 |
+| SPI0_D3 | SPI0 Data 3 | B | PB_11 |
+| SPI0_MISO | SPI0 Master In, Slave Out | C | PC_04 |
+| SPI0_MOSI | SPI0 Master Out, Slave In | C | PC_05 |
+| SPI0_RDY | SPI0 Ready | C | PC_02 |
+| SPI0_SEL1 | SPI0 Slave Select Output 1 | C | PC_06 |
+| SPI0_SEL2 | SPI0 Slave Select Output 2 | B | PB_13 |
+| SPI0_SEL3 | SPI0 Slave Select Output 3 | B | PB_14 |
+| SPI0_SS | SPI0 Slave Select Input | B | PB_14 |
+| SPI1_CLK | SPI1 Clock | C | PC_12 |
+| SPI1_MISO | SPI1 Master In, Slave Out | C | PC_13 |
+| SPI1_MOSI | SPI1 Master Out, Slave In | C | PC_14 |
+| SPI1_SEL1 | SPI1 Slave Select Output 1 | C | PC_15 |
+| SPI1_SEL2 | SPI1 Slave Select Output 2 | B | PB_06 |
+| SPI1_SEL3 | SPI1 Slave Select Output 3 | B | PB_07 |
+| SPI1_SS | SPI1 Slave Select Input | C | PC_15 |
+| SPT0_ACLK | SPORT0 Channel A Clock | B | PB_00 |
+| SPT0_ACLK | SPORT0 Channel A Clock | E | PE_00 |
+| SPT0_AD0 | SPORT0 Channel A Data 0 | B | PB_02 |
+| SPT0_AD0 SPT0_AD1 | SPORT0 Channel A Data 0 SPORT0 Channel A Data 1 | E B | PE_02 PB_03 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 18. ADSP-CM409F 212-Ball BGA Signal Descriptions (Continued)
 
-| SignalName   | Description                          | Port      | PinName    |
-|--------------|--------------------------------------|-----------|------------|
-| SPT0_AD1     | SPORT0 Channel A Data 1              | E         | PE_03      |
-| SPT0_AFS     | SPORT0 Channel A Frame Sync          | B         | PB_01      |
-| SPT0_AFS     | SPORT0 Channel A Frame Sync          | E         | PE_01      |
-| SPT0_ATDV    | SPORT0 Channel A Transmit Data Valid | B         | PB_04      |
-| SPT0_BCLK    | SPORT0 Channel B Clock               | C         | PC_08      |
-| SPT0_BD0     | SPORT0 Channel B Data 0              | C         | PC_10      |
-| SPT0_BD1     | SPORT0 Channel B Data 1              | C         | PC_11      |
-| SPT0_BFS     | SPORT0 Channel B Frame Sync          | C         | PC_09      |
-| SPT0_BTDV    | SPORT0 Channel B Transmit Data Valid | B         | PB_12      |
-| SPT1_ACLK    | SPORT1 Channel A Clock               | A         | PA_00      |
-| SPT1_AD0     | SPORT1 Channel A Data 0              | A         | PA_02      |
-| SPT1_AD1     | SPORT1 Channel A Data 1              | A         | PA_03      |
-| SPT1_AFS     | SPORT1 Channel A Frame Sync          | A         | PA_01      |
-| SPT1_ATDV    | SPORT1 Channel A Transmit Data Valid | B         | PB_15      |
-| SPT1_BCLK    | SPORT1 Channel B Clock               | A         | PA_04      |
-| SPT1_BD0     | SPORT1 Channel B Data 0              | A         | PA_06      |
-| SPT1_BD1     | SPORT1 Channel B Data 1              | A         | PA_07      |
-| SPT1_BFS     | SPORT1 Channel B Frame Sync          | A         | PA_05      |
-| SPT1_BTDV    | SPORT1 Channel B Transmit Data Valid | C         | PC_00      |
-| SYS_BMODE0   | Boot Mode Control 0                  | Not Muxed | SYS_BMODE0 |
-| SYS_BMODE1   | Boot Mode Control 1                  | Not Muxed | SYS_BMODE1 |
-| SYS_CLKIN    | Clock/Crystal Input                  | Not Muxed | SYS_CLKIN  |
-| SYS_CLKOUT   | Processor Clock Output               | Not Muxed | SYS_CLKOUT |
-| SYS_DSWAKE0  | Deep Sleep Wake-up 0                 | C         | PC_06      |
-| SYS_DSWAKE1  | Deep Sleep Wake-up 1                 | C         | PC_07      |
-| SYS_DSWAKE2  | Deep Sleep Wake-up 2                 | B         | PB_14      |
-| SYS_DSWAKE3  | Deep Sleep Wake-up 3                 | B         | PB_13      |
-| SYS_FAULT    | System Fault Output                  | Not Muxed | SYS_FAULT  |
-| SYS_HWRST    | Processor Hardware Reset Control     | Not Muxed | SYS_HWRST  |
-| SYS_NMI      | Nonmaskable Interrupt                | Not Muxed | SYS_NMI    |
-| SYS_RESOUT   | Reset Output                         | Not Muxed | SYS_RESOUT |
-| SYS_XTAL     | Crystal Output                       | Not Muxed | SYS_XTAL   |
-| TM0_ACI1     | TIMER0 Alternate Capture Input 1     | B         | PB_10      |
-| TM0_ACI1     | TIMER0 Alternate Capture Input 1     | D         | PD_13      |
-| TM0_ACI2     | TIMER0 Alternate Capture Input 2     | B         | PB_08      |
-| TM0_ACI2     | TIMER0 Alternate Capture Input 2     | D         | PD_12      |
-| TM0_ACI3     | TIMER0 Alternate Capture Input 3     | B         | PB_12      |
-| TM0_ACI3     | TIMER0 Alternate Capture Input 3     | D         | PD_11      |
-| TM0_ACI4     | TIMER0 Alternate Capture Input 4     | B         | PB_15      |
-| TM0_ACI4     | TIMER0 Alternate Capture Input 4     | D         | PD_10      |
-| TM0_ACI5     | TIMER0 Alternate Capture Input 5     | C         | PC_01      |
-| TM0_ACI5     | TIMER0 Alternate Capture Input 5     | D         | PD_09      |
-| TM0_ACLK0    | TIMER0 Alternate Clock 0             | B         | PB_13      |
-| TM0_ACLK1    | TIMER0 Alternate Clock 1             | B         | PB_11      |
-| TM0_ACLK2    | TIMER0 Alternate Clock 2             | A         | PA_11      |
-| TM0_ACLK3    | TIMER0 Alternate Clock 3             | A         | PA_10      |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| SPT0_AD1 | SPORT0 Channel A Data 1 | E | PE_03 |
+| SPT0_AFS | SPORT0 Channel A Frame Sync | B | PB_01 |
+| SPT0_AFS | SPORT0 Channel A Frame Sync | E | PE_01 |
+| SPT0_ATDV | SPORT0 Channel A Transmit Data Valid | B | PB_04 |
+| SPT0_BCLK | SPORT0 Channel B Clock | C | PC_08 |
+| SPT0_BD0 | SPORT0 Channel B Data 0 | C | PC_10 |
+| SPT0_BD1 | SPORT0 Channel B Data 1 | C | PC_11 |
+| SPT0_BFS | SPORT0 Channel B Frame Sync | C | PC_09 |
+| SPT0_BTDV | SPORT0 Channel B Transmit Data Valid | B | PB_12 |
+| SPT1_ACLK | SPORT1 Channel A Clock | A | PA_00 |
+| SPT1_AD0 | SPORT1 Channel A Data 0 | A | PA_02 |
+| SPT1_AD1 | SPORT1 Channel A Data 1 | A | PA_03 |
+| SPT1_AFS | SPORT1 Channel A Frame Sync | A | PA_01 |
+| SPT1_ATDV | SPORT1 Channel A Transmit Data Valid | B | PB_15 |
+| SPT1_BCLK | SPORT1 Channel B Clock | A | PA_04 |
+| SPT1_BD0 | SPORT1 Channel B Data 0 | A | PA_06 |
+| SPT1_BD1 | SPORT1 Channel B Data 1 | A | PA_07 |
+| SPT1_BFS | SPORT1 Channel B Frame Sync | A | PA_05 |
+| SPT1_BTDV | SPORT1 Channel B Transmit Data Valid | C | PC_00 |
+| SYS_BMODE0 | Boot Mode Control 0 | Not Muxed | SYS_BMODE0 |
+| SYS_BMODE1 | Boot Mode Control 1 | Not Muxed | SYS_BMODE1 |
+| SYS_CLKIN | Clock/Crystal Input | Not Muxed | SYS_CLKIN |
+| SYS_CLKOUT | Processor Clock Output | Not Muxed | SYS_CLKOUT |
+| SYS_DSWAKE0 | Deep Sleep Wake-up 0 | C | PC_06 |
+| SYS_DSWAKE1 | Deep Sleep Wake-up 1 | C | PC_07 |
+| SYS_DSWAKE2 | Deep Sleep Wake-up 2 | B | PB_14 |
+| SYS_DSWAKE3 | Deep Sleep Wake-up 3 | B | PB_13 |
+| SYS_FAULT | System Fault Output | Not Muxed | SYS_FAULT |
+| SYS_HWRST | Processor Hardware Reset Control | Not Muxed | SYS_HWRST |
+| SYS_NMI | Nonmaskable Interrupt | Not Muxed | SYS_NMI |
+| SYS_RESOUT | Reset Output | Not Muxed | SYS_RESOUT |
+| SYS_XTAL | Crystal Output | Not Muxed | SYS_XTAL |
+| TM0_ACI1 | TIMER0 Alternate Capture Input 1 | B | PB_10 |
+| TM0_ACI1 | TIMER0 Alternate Capture Input 1 | D | PD_13 |
+| TM0_ACI2 | TIMER0 Alternate Capture Input 2 | B | PB_08 |
+| TM0_ACI2 | TIMER0 Alternate Capture Input 2 | D | PD_12 |
+| TM0_ACI3 | TIMER0 Alternate Capture Input 3 | B | PB_12 |
+| TM0_ACI3 | TIMER0 Alternate Capture Input 3 | D | PD_11 |
+| TM0_ACI4 | TIMER0 Alternate Capture Input 4 | B | PB_15 |
+| TM0_ACI4 | TIMER0 Alternate Capture Input 4 | D | PD_10 |
+| TM0_ACI5 | TIMER0 Alternate Capture Input 5 | C | PC_01 |
+| TM0_ACI5 | TIMER0 Alternate Capture Input 5 | D | PD_09 |
+| TM0_ACLK0 | TIMER0 Alternate Clock 0 | B | PB_13 |
+| TM0_ACLK1 | TIMER0 Alternate Clock 1 | B | PB_11 |
+| TM0_ACLK2 | TIMER0 Alternate Clock 2 | A | PA_11 |
+| TM0_ACLK3 | TIMER0 Alternate Clock 3 | A | PA_10 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 18. ADSP-CM409F 212-Ball BGA Signal Descriptions (Continued)
 
-| SignalName   | Description                                               | Port      | PinName   |
-|--------------|-----------------------------------------------------------|-----------|-----------|
-| TM0_ACLK4    | TIMER0 Alternate Clock 4                                  | A         | PA_09     |
-| TM0_ACLK5    | TIMER0 Alternate Clock 5                                  | A         | PA_08     |
-| TM0_CLK      | TIMER0 Clock                                              | B         | PB_06     |
-| TM0_CLK      | TIMER0 Clock                                              | D         | PD_08     |
-| TM0_TMR0     | TIMER0 Timer 0                                            | B         | PB_07     |
-| TM0_TMR0     | TIMER0 Timer 0                                            | D         | PD_00     |
-| TM0_TMR1     | TIMER0 Timer 1                                            | B         | PB_08     |
-| TM0_TMR1     | TIMER0 Timer 1                                            | D         | PD_01     |
-| TM0_TMR2     | TIMER0 Timer 2                                            | B         | PB_09     |
-| TM0_TMR2     | TIMER0 Timer 2                                            | D         | PD_02     |
-| TM0_TMR3     | TIMER0 Timer 3                                            | A         | PA_15     |
-| TM0_TMR3     | TIMER0 Timer 3                                            | D         | PD_03     |
-| TM0_TMR4     | TIMER0 Timer 4                                            | A         | PA_12     |
-| TM0_TMR4     | TIMER0 Timer 4                                            | D         | PD_04     |
-| TM0_TMR5     | TIMER0 Timer 5                                            | A         | PA_13     |
-| TM0_TMR5     | TIMER0 Timer 5                                            | D         | PD_05     |
-| TM0_TMR6     | TIMER0 Timer 6                                            | A         | PA_14     |
-| TM0_TMR6     | TIMER0 Timer 6                                            | D         | PD_06     |
-| TM0_TMR7     | TIMER0 Timer 7                                            | B         | PB_05     |
-| TM0_TMR7     | TIMER0 Timer 7                                            | D         | PD_07     |
-| TRACE_CLK    | Embedded Trace Module Clock                               | B         | PB_00     |
-| TRACE_D00    | Embedded Trace Module Data 0                              | B         | PB_01     |
-| TRACE_D01    | Embedded Trace Module Data 1                              | B         | PB_02     |
-| TRACE_D02    | Embedded Trace Module Data 2                              | B         | PB_03     |
-| TRACE_D03    | Embedded Trace Module Data 3                              | C         | PC_02     |
-| TRACE_D03    | Embedded Trace Module Data 3                              | F         | PF_02     |
-| TWI0_SCL     | TWI0 Serial Clock                                         | Not Muxed | TWI0_SCL  |
-| TWI0_SDA     | TWI0 Serial Data                                          | Not Muxed | TWI0_SDA  |
-| UART0_CTS    | UART0 Clear to Send                                       | B         | PB_05     |
-| UART0_RTS    | UART0 Request to Send                                     | B         | PB_04     |
-| UART0_RX     | UART0 Receive                                             | C         | PC_01     |
-| UART0_TX     | UART0 Transmit                                            | C         | PC_02     |
-| UART1_CTS    | UART1 Clear to Send                                       | A         | PA_11     |
-| UART1_RTS    | UART1 Request to Send                                     | C         | PC_07     |
-| UART1_RX     | UART1 Receive                                             | B         | PB_08     |
-| UART1_RX     | UART1 Receive                                             | B         | PB_15     |
-| UART1_TX     | UART1 Transmit                                            | B         | PB_09     |
-| UART1_TX     | UART1 Transmit                                            | C         | PC_00     |
-| UART2_RX     | UART2 Receive                                             | B         | PB_12     |
-| UART2_TX     | UART2 Transmit                                            | C         | PC_07     |
-| USB0_DM      | USB0 Data -                                               | Not Muxed | USB0_DM   |
-| USB0_DP      | USB0 Data +                                               | Not Muxed | USB0_DP   |
-| USB0_ID      | USB0 OTG ID                                               | Not Muxed | USB0_ID   |
-| USB0_VBC     | USB0 VBUS Control                                         | F         | PF_02     |
-| USB0_VBUS    | USB0 Bus Voltage                                          | Not Muxed | USB0_VBUS |
-| VDD_ANA0     | Analog Voltage Domain (see recommended bypass - Figure 4) | Not Muxed | VDD_ANA0  |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| TM0_ACLK4 | TIMER0 Alternate Clock 4 | A | PA_09 |
+| TM0_ACLK5 | TIMER0 Alternate Clock 5 | A | PA_08 |
+| TM0_CLK | TIMER0 Clock | B | PB_06 |
+| TM0_CLK | TIMER0 Clock | D | PD_08 |
+| TM0_TMR0 | TIMER0 Timer 0 | B | PB_07 |
+| TM0_TMR0 | TIMER0 Timer 0 | D | PD_00 |
+| TM0_TMR1 | TIMER0 Timer 1 | B | PB_08 |
+| TM0_TMR1 | TIMER0 Timer 1 | D | PD_01 |
+| TM0_TMR2 | TIMER0 Timer 2 | B | PB_09 |
+| TM0_TMR2 | TIMER0 Timer 2 | D | PD_02 |
+| TM0_TMR3 | TIMER0 Timer 3 | A | PA_15 |
+| TM0_TMR3 | TIMER0 Timer 3 | D | PD_03 |
+| TM0_TMR4 | TIMER0 Timer 4 | A | PA_12 |
+| TM0_TMR4 | TIMER0 Timer 4 | D | PD_04 |
+| TM0_TMR5 | TIMER0 Timer 5 | A | PA_13 |
+| TM0_TMR5 | TIMER0 Timer 5 | D | PD_05 |
+| TM0_TMR6 | TIMER0 Timer 6 | A | PA_14 |
+| TM0_TMR6 | TIMER0 Timer 6 | D | PD_06 |
+| TM0_TMR7 | TIMER0 Timer 7 | B | PB_05 |
+| TM0_TMR7 | TIMER0 Timer 7 | D | PD_07 |
+| TRACE_CLK | Embedded Trace Module Clock | B | PB_00 |
+| TRACE_D00 | Embedded Trace Module Data 0 | B | PB_01 |
+| TRACE_D01 | Embedded Trace Module Data 1 | B | PB_02 |
+| TRACE_D02 | Embedded Trace Module Data 2 | B | PB_03 |
+| TRACE_D03 | Embedded Trace Module Data 3 | C | PC_02 |
+| TRACE_D03 | Embedded Trace Module Data 3 | F | PF_02 |
+| TWI0_SCL | TWI0 Serial Clock | Not Muxed | TWI0_SCL |
+| TWI0_SDA | TWI0 Serial Data | Not Muxed | TWI0_SDA |
+| UART0_CTS | UART0 Clear to Send | B | PB_05 |
+| UART0_RTS | UART0 Request to Send | B | PB_04 |
+| UART0_RX | UART0 Receive | C | PC_01 |
+| UART0_TX | UART0 Transmit | C | PC_02 |
+| UART1_CTS | UART1 Clear to Send | A | PA_11 |
+| UART1_RTS | UART1 Request to Send | C | PC_07 |
+| UART1_RX | UART1 Receive | B | PB_08 |
+| UART1_RX | UART1 Receive | B | PB_15 |
+| UART1_TX | UART1 Transmit | B | PB_09 |
+| UART1_TX | UART1 Transmit | C | PC_00 |
+| UART2_RX | UART2 Receive | B | PB_12 |
+| UART2_TX | UART2 Transmit | C | PC_07 |
+| USB0_DM | USB0 Data - | Not Muxed | USB0_DM |
+| USB0_DP | USB0 Data + | Not Muxed | USB0_DP |
+| USB0_ID | USB0 OTG ID | Not Muxed | USB0_ID |
+| USB0_VBC | USB0 VBUS Control | F | PF_02 |
+| USB0_VBUS | USB0 Bus Voltage | Not Muxed | USB0_VBUS |
+| VDD_ANA0 | Analog Voltage Domain (see recommended bypass - Figure 4) | Not Muxed | VDD_ANA0 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 18. ADSP-CM409F 212-Ball BGA Signal Descriptions (Continued)
 
-| SignalName   | Description                                                                                     | Port      | PinName   |
-|--------------|-------------------------------------------------------------------------------------------------|-----------|-----------|
-| VDD_ANA1     | Analog Voltage Domain (see recommended bypass - Figure 4)                                       | Not Muxed | VDD_ANA1  |
-| VDD_EXT      | External Voltage Domain                                                                         | Not Muxed | VDD_EXT   |
-| VDD_INT      | Internal Voltage Domain                                                                         | Not Muxed | VDD_INT   |
-| VDD_VREG     | VREG Supply Voltage                                                                             | Not Muxed | VDD_VREG  |
-| VREF0        | Voltage Reference for ADC0. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF0     |
-| VREF1        | Voltage Reference for ADC1. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF1     |
-| VREG_BASE    | Voltage Regulator Base Node                                                                     | Not Muxed | VREG_BASE |
+| SignalName | Description | Port | PinName |
+| - | - | - | - |
+| VDD_ANA1 | Analog Voltage Domain (see recommended bypass - Figure 4) | Not Muxed | VDD_ANA1 |
+| VDD_EXT | External Voltage Domain | Not Muxed | VDD_EXT |
+| VDD_INT | Internal Voltage Domain | Not Muxed | VDD_INT |
+| VDD_VREG | VREG Supply Voltage | Not Muxed | VDD_VREG |
+| VREF0 | Voltage Reference for ADC0. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF0 |
+| VREF1 | Voltage Reference for ADC1. Default configuration is Output (see recommended bypass - Figure 4) | Not Muxed | VREF1 |
+| VREG_BASE | Voltage Regulator Base Node | Not Muxed | VREG_BASE |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -2183,128 +2183,128 @@ Table 19 through Table 24 identify the pin functions that are multiplexed on the
 
 Table 19. Signal Multiplexing for Port A (212-Ball BGA)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PA_00        | PWM0_SYNC                |                          | SPT1_ACLK                |                          |                                  |
-| PA_01        | PWM0_TRIP0               |                          | SPT1_AFS                 |                          |                                  |
-| PA_02        | PWM0_AH                  |                          | SPT1_AD0                 |                          |                                  |
-| PA_03        | PWM0_AL                  |                          | SPT1_AD1                 |                          |                                  |
-| PA_04        | PWM0_BH                  |                          | SPT1_BCLK                |                          |                                  |
-| PA_05        | PWM0_BL                  |                          | SPT1_BFS                 |                          |                                  |
-| PA_06        | PWM0_CH                  |                          | SPT1_BD0                 |                          |                                  |
-| PA_07        | PWM0_CL                  | SMC0_AMS2                | SPT1_BD1                 |                          |                                  |
-| PA_08        | PWM1_CH                  |                          | SMC0_D00                 |                          | TM0_ACLK5                        |
-| PA_09        | PWM1_CL                  |                          | SMC0_D01                 |                          | TM0_ACLK4                        |
-| PA_10        | PWM1_SYNC                |                          | SMC0_D02                 |                          | TM0_ACLK3                        |
-| PA_11        | PWM1_TRIP0               | UART1_CTS                | SMC0_D03                 |                          | TM0_ACLK2                        |
-| PA_12        | PWM1_AH                  | TM0_TMR4                 | SMC0_D04                 |                          |                                  |
-| PA_13        | PWM1_AL                  | TM0_TMR5                 | SMC0_D05                 |                          |                                  |
-| PA_14        | PWM1_BH                  | TM0_TMR6                 | SMC0_D06                 |                          |                                  |
-| PA_15        | PWM1_BL                  | TM0_TMR3                 | SMC0_D07                 |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PA_00 | PWM0_SYNC |  | SPT1_ACLK |  |  |
+| PA_01 | PWM0_TRIP0 |  | SPT1_AFS |  |  |
+| PA_02 | PWM0_AH |  | SPT1_AD0 |  |  |
+| PA_03 | PWM0_AL |  | SPT1_AD1 |  |  |
+| PA_04 | PWM0_BH |  | SPT1_BCLK |  |  |
+| PA_05 | PWM0_BL |  | SPT1_BFS |  |  |
+| PA_06 | PWM0_CH |  | SPT1_BD0 |  |  |
+| PA_07 | PWM0_CL | SMC0_AMS2 | SPT1_BD1 |  |  |
+| PA_08 | PWM1_CH |  | SMC0_D00 |  | TM0_ACLK5 |
+| PA_09 | PWM1_CL |  | SMC0_D01 |  | TM0_ACLK4 |
+| PA_10 | PWM1_SYNC |  | SMC0_D02 |  | TM0_ACLK3 |
+| PA_11 | PWM1_TRIP0 | UART1_CTS | SMC0_D03 |  | TM0_ACLK2 |
+| PA_12 | PWM1_AH | TM0_TMR4 | SMC0_D04 |  |  |
+| PA_13 | PWM1_AL | TM0_TMR5 | SMC0_D05 |  |  |
+| PA_14 | PWM1_BH | TM0_TMR6 | SMC0_D06 |  |  |
+| PA_15 | PWM1_BL | TM0_TMR3 | SMC0_D07 |  |  |
 
 Table 20. Signal Multiplexing for Port B (212-Ball BGA)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PB_00        | PWM0_DH                  | TRACE_CLK                | SPT0_ACLK                | SMC0_D08                 | CNT0_ZM                          |
-| PB_01        | PWM0_DL                  | TRACE_D00                | SPT0_AFS                 | SMC0_D09                 | CNT0_UD                          |
-| PB_02        | PWM1_DH                  | TRACE_D01                | SPT0_AD0                 | SMC0_D10                 | CNT0_DG                          |
-| PB_03        | PWM1_DL                  | TRACE_D02                | SPT0_AD1                 | SMC0_D11                 | CNT1_ZM                          |
-| PB_04        | PWM2_SYNC                | UART0_RTS                | SPT0_ATDV                | SMC0_D12                 | CNT1_UD                          |
-| PB_05        | PWM2_TRIP0               | UART0_CTS                | TM0_TMR7                 | SMC0_D13                 | CNT1_DG                          |
-| PB_06        | PWM2_AH                  | TM0_CLK                  | SPI1_SEL2                | SMC0_D14                 |                                  |
-| PB_07        | PWM2_AL                  | TM0_TMR0                 | SPI1_SEL3                | SMC0_D15                 | CPTMR0_IN0                       |
-| PB_08        | PWM2_BH                  | TM0_TMR1                 | UART1_RX                 | SMC0_ARDY                | TM0_ACI2/ CPTMR0_IN1             |
-| PB_09        | PWM2_BL                  | TM0_TMR2                 | UART1_TX                 | SMC0_ARE                 | CPTMR0_IN2                       |
-| PB_10        | SINC0_CLK0               | SPI0_D2                  | CAN1_RX                  | SMC0_AWE                 | TM0_ACI1                         |
-| PB_11        | SINC0_D0                 | SPI0_D3                  | CAN1_TX                  | SMC0_AMS0                | TM0_ACLK1                        |
-| PB_12        | SINC0_D1                 | SPT0_BTDV                | UART2_RX                 | SMC0_AOE                 | TM0_ACI3                         |
-| PB_13        | SINC0_D2                 | CNT0_OUTA                | SPI0_SEL2                | SMC0_A01                 | TM0_ACLK0/ SYS_DSWAKE3           |
-| PB_14        | SINC0_D3                 | CNT0_OUTB                | SPI0_SEL3                | SMC0_A02                 | SPI0_SS/ SYS_DSWAKE2             |
-| PB_15        | CAN0_RX                  | SPT1_ATDV                | UART1_RX                 | SMC0_A03                 | TM0_ACI4                         |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PB_00 | PWM0_DH | TRACE_CLK | SPT0_ACLK | SMC0_D08 | CNT0_ZM |
+| PB_01 | PWM0_DL | TRACE_D00 | SPT0_AFS | SMC0_D09 | CNT0_UD |
+| PB_02 | PWM1_DH | TRACE_D01 | SPT0_AD0 | SMC0_D10 | CNT0_DG |
+| PB_03 | PWM1_DL | TRACE_D02 | SPT0_AD1 | SMC0_D11 | CNT1_ZM |
+| PB_04 | PWM2_SYNC | UART0_RTS | SPT0_ATDV | SMC0_D12 | CNT1_UD |
+| PB_05 | PWM2_TRIP0 | UART0_CTS | TM0_TMR7 | SMC0_D13 | CNT1_DG |
+| PB_06 | PWM2_AH | TM0_CLK | SPI1_SEL2 | SMC0_D14 |  |
+| PB_07 | PWM2_AL | TM0_TMR0 | SPI1_SEL3 | SMC0_D15 | CPTMR0_IN0 |
+| PB_08 | PWM2_BH | TM0_TMR1 | UART1_RX | SMC0_ARDY | TM0_ACI2/ CPTMR0_IN1 |
+| PB_09 | PWM2_BL | TM0_TMR2 | UART1_TX | SMC0_ARE | CPTMR0_IN2 |
+| PB_10 | SINC0_CLK0 | SPI0_D2 | CAN1_RX | SMC0_AWE | TM0_ACI1 |
+| PB_11 | SINC0_D0 | SPI0_D3 | CAN1_TX | SMC0_AMS0 | TM0_ACLK1 |
+| PB_12 | SINC0_D1 | SPT0_BTDV | UART2_RX | SMC0_AOE | TM0_ACI3 |
+| PB_13 | SINC0_D2 | CNT0_OUTA | SPI0_SEL2 | SMC0_A01 | TM0_ACLK0/ SYS_DSWAKE3 |
+| PB_14 | SINC0_D3 | CNT0_OUTB | SPI0_SEL3 | SMC0_A02 | SPI0_SS/ SYS_DSWAKE2 |
+| PB_15 | CAN0_RX | SPT1_ATDV | UART1_RX | SMC0_A03 | TM0_ACI4 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 21. Signal Multiplexing for Port C (212-Ball BGA)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PC_00        | CAN0_TX                  | SPT1_BTDV                | UART1_TX                 | SMC0_A04                 |                                  |
-| PC_01        | UART0_RX                 |                          |                          | SMC0_A05                 | TM0_ACI5                         |
-| PC_02        | UART0_TX                 | TRACE_D03                | SPI0_RDY                 |                          |                                  |
-| PC_03        | SPI0_CLK                 | PWM2_CH                  |                          |                          |                                  |
-| PC_04        | SPI0_MISO                | PWM2_CL                  |                          |                          |                                  |
-| PC_05        | SPI0_MOSI                | PWM2_DH                  |                          |                          |                                  |
-| PC_06        | SPI0_SEL1                | PWM2_DL                  |                          |                          | SYS_DSWAKE0                      |
-| PC_07        | SINC0_CLK1               | UART2_TX                 | UART1_RTS                |                          | SYS_DSWAKE1                      |
-| PC_08        |                          | SPT0_BCLK                | SMC0_D00                 |                          |                                  |
-| PC_09        |                          | SPT0_BFS                 | SMC0_D01                 |                          |                                  |
-| PC_10        |                          | SPT0_BD0                 | SMC0_D02                 |                          |                                  |
-| PC_11        | SMC0_AMS3                | SPT0_BD1                 | SMC0_D03                 |                          |                                  |
-| PC_12        |                          | SPI1_CLK                 | SMC0_D04                 |                          |                                  |
-| PC_13        |                          | SPI1_MISO                | SMC0_D05                 |                          |                                  |
-| PC_14        |                          | SPI1_MOSI                | SMC0_D06                 |                          |                                  |
-| PC_15        |                          | SPI1_SEL1                | SMC0_D07                 |                          | SPI1_SS                          |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PC_00 | CAN0_TX | SPT1_BTDV | UART1_TX | SMC0_A04 |  |
+| PC_01 | UART0_RX |  |  | SMC0_A05 | TM0_ACI5 |
+| PC_02 | UART0_TX | TRACE_D03 | SPI0_RDY |  |  |
+| PC_03 | SPI0_CLK | PWM2_CH |  |  |  |
+| PC_04 | SPI0_MISO | PWM2_CL |  |  |  |
+| PC_05 | SPI0_MOSI | PWM2_DH |  |  |  |
+| PC_06 | SPI0_SEL1 | PWM2_DL |  |  | SYS_DSWAKE0 |
+| PC_07 | SINC0_CLK1 | UART2_TX | UART1_RTS |  | SYS_DSWAKE1 |
+| PC_08 |  | SPT0_BCLK | SMC0_D00 |  |  |
+| PC_09 |  | SPT0_BFS | SMC0_D01 |  |  |
+| PC_10 |  | SPT0_BD0 | SMC0_D02 |  |  |
+| PC_11 | SMC0_AMS3 | SPT0_BD1 | SMC0_D03 |  |  |
+| PC_12 |  | SPI1_CLK | SMC0_D04 |  |  |
+| PC_13 |  | SPI1_MISO | SMC0_D05 |  |  |
+| PC_14 |  | SPI1_MOSI | SMC0_D06 |  |  |
+| PC_15 |  | SPI1_SEL1 | SMC0_D07 |  | SPI1_SS |
 
 Table 22. Signal Multiplexing for Port D (212-Ball BGA)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PD_00        |                          |                          | SMC0_D08                 | TM0_TMR0                 |                                  |
-| PD_01        |                          |                          | SMC0_D09                 | TM0_TMR1                 |                                  |
-| PD_02        |                          |                          | SMC0_D10                 | TM0_TMR2                 |                                  |
-| PD_03        |                          |                          | SMC0_D11                 | TM0_TMR3                 |                                  |
-| PD_04        |                          |                          | SMC0_D12                 | TM0_TMR4                 |                                  |
-| PD_05        |                          |                          | SMC0_D13                 | TM0_TMR5                 |                                  |
-| PD_06        |                          |                          | SMC0_D14                 | TM0_TMR6                 |                                  |
-| PD_07        |                          |                          | SMC0_D15                 | TM0_TMR7                 |                                  |
-| PD_08        |                          |                          | SMC0_A06                 | TM0_CLK                  |                                  |
-| PD_09        |                          |                          | SMC0_A07                 | TM0_ACI5                 |                                  |
-| PD_10        |                          |                          | SMC0_A08                 | TM0_ACI4                 |                                  |
-| PD_11        |                          |                          | SMC0_A09                 | TM0_ACI3                 |                                  |
-| PD_12        |                          |                          | SMC0_A10                 | TM0_ACI2                 |                                  |
-| PD_13        |                          |                          | SMC0_A11                 | TM0_ACI1                 |                                  |
-| PD_14        |                          |                          | SMC0_A12                 |                          |                                  |
-| PD_15        |                          |                          | SMC0_A13                 |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PD_00 |  |  | SMC0_D08 | TM0_TMR0 |  |
+| PD_01 |  |  | SMC0_D09 | TM0_TMR1 |  |
+| PD_02 |  |  | SMC0_D10 | TM0_TMR2 |  |
+| PD_03 |  |  | SMC0_D11 | TM0_TMR3 |  |
+| PD_04 |  |  | SMC0_D12 | TM0_TMR4 |  |
+| PD_05 |  |  | SMC0_D13 | TM0_TMR5 |  |
+| PD_06 |  |  | SMC0_D14 | TM0_TMR6 |  |
+| PD_07 |  |  | SMC0_D15 | TM0_TMR7 |  |
+| PD_08 |  |  | SMC0_A06 | TM0_CLK |  |
+| PD_09 |  |  | SMC0_A07 | TM0_ACI5 |  |
+| PD_10 |  |  | SMC0_A08 | TM0_ACI4 |  |
+| PD_11 |  |  | SMC0_A09 | TM0_ACI3 |  |
+| PD_12 |  |  | SMC0_A10 | TM0_ACI2 |  |
+| PD_13 |  |  | SMC0_A11 | TM0_ACI1 |  |
+| PD_14 |  |  | SMC0_A12 |  |  |
+| PD_15 |  |  | SMC0_A13 |  |  |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 23. Signal Multiplexing for Port E (212-Ball BGA)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PE_00        |                          |                          | SMC0_A14                 | SPT0_ACLK                |                                  |
-| PE_01        |                          |                          | SMC0_A15                 | SPT0_AFS                 |                                  |
-| PE_02        |                          |                          | SMC0_A16                 | SPT0_AD0                 |                                  |
-| PE_03        |                          |                          | SMC0_A17                 | SPT0_AD1                 |                                  |
-| PE_04        |                          |                          | SMC0_A18                 |                          |                                  |
-| PE_05        |                          |                          | SMC0_A19                 |                          |                                  |
-| PE_06        |                          | ETH0_PTPCLKIN            | SMC0_A20                 |                          |                                  |
-| PE_07        |                          | ETH0_PTPAUXIN            | SMC0_A21                 |                          |                                  |
-| PE_08        |                          | ETH0_PTPPPS              | SMC0_A22                 |                          | CNT2_ZM                          |
-| PE_09        |                          | ETH0_CRS                 | SMC0_A23                 |                          | CNT2_UD                          |
-| PE_10        |                          | ETH0_MDIO                | SMC0_AMS1                |                          | CNT2_DG                          |
-| PE_11        | ETH0_MDC                 |                          | SMC0_A24                 |                          | CNT3_ZM                          |
-| PE_12        | ETH0_TXD0                |                          |                          |                          | CNT3_UD                          |
-| PE_13        | ETH0_TXD1                |                          |                          |                          | CNT3_DG                          |
-| PE_14        | ETH0_TXEN                | CNT1_OUTA                |                          |                          |                                  |
-| PE_15        | ETH0_REFCLK              | CNT1_OUTB                |                          |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PE_00 |  |  | SMC0_A14 | SPT0_ACLK |  |
+| PE_01 |  |  | SMC0_A15 | SPT0_AFS |  |
+| PE_02 |  |  | SMC0_A16 | SPT0_AD0 |  |
+| PE_03 |  |  | SMC0_A17 | SPT0_AD1 |  |
+| PE_04 |  |  | SMC0_A18 |  |  |
+| PE_05 |  |  | SMC0_A19 |  |  |
+| PE_06 |  | ETH0_PTPCLKIN | SMC0_A20 |  |  |
+| PE_07 |  | ETH0_PTPAUXIN | SMC0_A21 |  |  |
+| PE_08 |  | ETH0_PTPPPS | SMC0_A22 |  | CNT2_ZM |
+| PE_09 |  | ETH0_CRS | SMC0_A23 |  | CNT2_UD |
+| PE_10 |  | ETH0_MDIO | SMC0_AMS1 |  | CNT2_DG |
+| PE_11 | ETH0_MDC |  | SMC0_A24 |  | CNT3_ZM |
+| PE_12 | ETH0_TXD0 |  |  |  | CNT3_UD |
+| PE_13 | ETH0_TXD1 |  |  |  | CNT3_DG |
+| PE_14 | ETH0_TXEN | CNT1_OUTA |  |  |  |
+| PE_15 | ETH0_REFCLK | CNT1_OUTB |  |  |  |
 
 Table 24. Signal Multiplexing for Port F (212-Ball BGA)
 
-| SignalName   | Multiplexed Function 0   | Multiplexed Function 1   | Multiplexed Function 2   | Multiplexed Function 3   | Multiplexed Function Input Tap   |
-|--------------|--------------------------|--------------------------|--------------------------|--------------------------|----------------------------------|
-| PF_00        | ETH0_RXD0                | CNT0_OUTA                |                          |                          |                                  |
-| PF_01        | ETH0_RXD1                | CNT0_OUTB                |                          |                          |                                  |
-| PF_02        | USB0_VBC                 | TRACE_D03                | SMC0_ABE1                |                          |                                  |
-| PF_03        |                          |                          | SMC0_AOE                 |                          |                                  |
-| PF_04        |                          |                          | SMC0_ARDY                |                          |                                  |
-| PF_05        |                          |                          | SMC0_A01                 |                          |                                  |
-| PF_06        |                          |                          | SMC0_A02                 |                          |                                  |
-| PF_07        |                          |                          | SMC0_A03                 |                          |                                  |
-| PF_08        |                          |                          | SMC0_A04                 |                          |                                  |
-| PF_09        |                          |                          | SMC0_A05                 |                          |                                  |
-| PF_10        |                          |                          | SMC0_ABE0                |                          |                                  |
+| SignalName | Multiplexed Function 0 | Multiplexed Function 1 | Multiplexed Function 2 | Multiplexed Function 3 | Multiplexed Function Input Tap |
+| - | - | - | - | - | - |
+| PF_00 | ETH0_RXD0 | CNT0_OUTA |  |  |  |
+| PF_01 | ETH0_RXD1 | CNT0_OUTB |  |  |  |
+| PF_02 | USB0_VBC | TRACE_D03 | SMC0_ABE1 |  |  |
+| PF_03 |  |  | SMC0_AOE |  |  |
+| PF_04 |  |  | SMC0_ARDY |  |  |
+| PF_05 |  |  | SMC0_A01 |  |  |
+| PF_06 |  |  | SMC0_A02 |  |  |
+| PF_07 |  |  | SMC0_A03 |  |  |
+| PF_08 |  |  | SMC0_A04 |  |  |
+| PF_09 |  |  | SMC0_A05 |  |  |
+| PF_10 |  |  | SMC0_ABE0 |  |  |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -2323,252 +2323,252 @@ Table 25 provides a quick reference summary of pin related information for circu
 
 Table 25. ADSP-CM40xF Designer Quick Reference
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|----------------------------------------------------------------------|
-| ADC0_VIN00   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 0 Single-Ended Analog Input for ADC0 Notes: No notes.  |
-| ADC0_VIN01   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 1 Single-Ended Analog Input for ADC0 Notes: No notes.  |
-| ADC0_VIN02   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 2 Single-Ended Analog Input for ADC0 Notes: No notes.  |
-| ADC0_VIN03   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 3 Single-Ended Analog Input for ADC0 Notes: No notes.  |
-| ADC0_VIN04   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 4 Single-Ended Analog Input for ADC0 Notes: No notes.  |
-| ADC0_VIN05   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 5 Single-Ended Analog Input for ADC0                   |
-| ADC0_VIN06   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 6 Single-Ended Analog Input for ADC0 Notes: No notes.  |
-| ADC0_VIN07   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 7 Single-Ended Analog Input for ADC0 Notes: No notes.  |
-| ADC0_VIN08   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 8 Single-Ended Analog Input for ADC0 Notes: No notes.  |
-| ADC0_VIN09   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 9 Single-Ended Analog Input for ADC0 Notes: No notes.  |
-| ADC0_VIN10   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 10 Single-Ended Analog Input for ADC0 Notes: No notes. |
-| ADC0_VIN11   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 11 Single-Ended Analog Input for ADC0 Notes: No notes. |
-| ADC1_VIN00   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 0 Single-Ended Analog Input for ADC1 Notes: No notes.  |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| ADC0_VIN00 | a | na | none | none | none | VDD_ANA | Desc: Channel 0 Single-Ended Analog Input for ADC0 Notes: No notes. |
+| ADC0_VIN01 | a | na | none | none | none | VDD_ANA | Desc: Channel 1 Single-Ended Analog Input for ADC0 Notes: No notes. |
+| ADC0_VIN02 | a | na | none | none | none | VDD_ANA | Desc: Channel 2 Single-Ended Analog Input for ADC0 Notes: No notes. |
+| ADC0_VIN03 | a | na | none | none | none | VDD_ANA | Desc: Channel 3 Single-Ended Analog Input for ADC0 Notes: No notes. |
+| ADC0_VIN04 | a | na | none | none | none | VDD_ANA | Desc: Channel 4 Single-Ended Analog Input for ADC0 Notes: No notes. |
+| ADC0_VIN05 | a | na | none | none | none | VDD_ANA | Desc: Channel 5 Single-Ended Analog Input for ADC0 |
+| ADC0_VIN06 | a | na | none | none | none | VDD_ANA | Desc: Channel 6 Single-Ended Analog Input for ADC0 Notes: No notes. |
+| ADC0_VIN07 | a | na | none | none | none | VDD_ANA | Desc: Channel 7 Single-Ended Analog Input for ADC0 Notes: No notes. |
+| ADC0_VIN08 | a | na | none | none | none | VDD_ANA | Desc: Channel 8 Single-Ended Analog Input for ADC0 Notes: No notes. |
+| ADC0_VIN09 | a | na | none | none | none | VDD_ANA | Desc: Channel 9 Single-Ended Analog Input for ADC0 Notes: No notes. |
+| ADC0_VIN10 | a | na | none | none | none | VDD_ANA | Desc: Channel 10 Single-Ended Analog Input for ADC0 Notes: No notes. |
+| ADC0_VIN11 | a | na | none | none | none | VDD_ANA | Desc: Channel 11 Single-Ended Analog Input for ADC0 Notes: No notes. |
+| ADC1_VIN00 | a | na | none | none | none | VDD_ANA | Desc: Channel 0 Single-Ended Analog Input for ADC1 Notes: No notes. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                                                        |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ADC1_VIN01   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 1 Single-Ended Analog Input for ADC1 Notes: No notes.                                                                                                                                                                          |
-| ADC1_VIN02   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 2 Single-Ended Analog Input for ADC1 Notes: No notes.                                                                                                                                                                          |
-| ADC1_VIN03   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 3 Single-Ended Analog Input for ADC1 Notes: No notes.                                                                                                                                                                          |
-| ADC1_VIN04   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 4 Single-Ended Analog Input for ADC1 Notes: No notes.                                                                                                                                                                          |
-| ADC1_VIN05   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 5 Single-Ended Analog Input for ADC1 Notes: No notes.                                                                                                                                                                          |
-| ADC1_VIN06   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 6 Single-Ended Analog Input for ADC1 Notes: No notes.                                                                                                                                                                          |
-| ADC1_VIN07   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 7 Single-Ended Analog Input for ADC1 Notes: No notes.                                                                                                                                                                          |
-| ADC1_VIN08   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 8 Single-Ended Analog Input for ADC1 Notes: No notes.                                                                                                                                                                          |
-| ADC1_VIN09   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 9 Single-Ended Analog Input for ADC1 Notes: No notes.                                                                                                                                                                          |
-| ADC1_VIN10   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 10 Single-Ended Analog Input for ADC1 Notes: No notes.                                                                                                                                                                         |
-| ADC1_VIN11   | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Channel 11 Single-Ended Analog Input for ADC1 Notes: No notes.                                                                                                                                                                         |
-| BYP_A0       | a      | na            | none       | none         | H             | VDD_ANA        | Desc: On-chip Analog Power Regulation Bypass Filter Node for ADC0 (see recommended bypass - Figure 4) Notes: This pin should never be loaded with resistive or inductive load or connected to anything but the recom- mended capacitor.      |
-| BYP_A1       | a      | na            | none       | none         | H             | VDD_ANA        | Desc: On-chip Analog Power Regulation Bypass Filter Node for ADC1 (see recommended bypass - Figure 4) Notes: This pin should never be loaded with resistive or inductive load or connected to anything but the recom- mended capacitor.      |
-| BYP_D0       | a      | na            | none       | none         | H             | VDD_EXT        | Desc:On-chipDigitalPowerRegulationBypassFilterNodefor Analog Subsystem (see recommended bypass - Figure 4) Notes: This pin should never be loaded with resistive or inductive load or connected to anything but the recom- mended capacitor. |
-| DAC0_VOUT    | a      | na            | none       | none         | L             | VDD_ANA        | Desc: Analog Voltage Output 0 Notes: No notes.                                                                                                                                                                                               |
-| DAC1_VOUT    | a      | na            | none       | none         | L             | VDD_ANA        | Desc: Analog Voltage Output 1 Notes: No notes.                                                                                                                                                                                               |
-| GND          | g      | na            | none       | none         | none          | VDD_EXT and    | Desc: Digital Ground                                                                                                                                                                                                                         |
-| GND_ANA      | g      | na            | none       | none         | none          | VDD_ANA        | Desc: Analog Ground returns for VDD_ANA domain Notes: No notes.                                                                                                                                                                              |
-| GND_ANA0     | g      | na            | none       | none         | none          | VDD_ANA        | Desc: Analog Ground return for VDD_ANA0 (see recom- mended bypass - Figure 4) Notes: No notes                                                                                                                                                |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| ADC1_VIN01 | a | na | none | none | none | VDD_ANA | Desc: Channel 1 Single-Ended Analog Input for ADC1 Notes: No notes. |
+| ADC1_VIN02 | a | na | none | none | none | VDD_ANA | Desc: Channel 2 Single-Ended Analog Input for ADC1 Notes: No notes. |
+| ADC1_VIN03 | a | na | none | none | none | VDD_ANA | Desc: Channel 3 Single-Ended Analog Input for ADC1 Notes: No notes. |
+| ADC1_VIN04 | a | na | none | none | none | VDD_ANA | Desc: Channel 4 Single-Ended Analog Input for ADC1 Notes: No notes. |
+| ADC1_VIN05 | a | na | none | none | none | VDD_ANA | Desc: Channel 5 Single-Ended Analog Input for ADC1 Notes: No notes. |
+| ADC1_VIN06 | a | na | none | none | none | VDD_ANA | Desc: Channel 6 Single-Ended Analog Input for ADC1 Notes: No notes. |
+| ADC1_VIN07 | a | na | none | none | none | VDD_ANA | Desc: Channel 7 Single-Ended Analog Input for ADC1 Notes: No notes. |
+| ADC1_VIN08 | a | na | none | none | none | VDD_ANA | Desc: Channel 8 Single-Ended Analog Input for ADC1 Notes: No notes. |
+| ADC1_VIN09 | a | na | none | none | none | VDD_ANA | Desc: Channel 9 Single-Ended Analog Input for ADC1 Notes: No notes. |
+| ADC1_VIN10 | a | na | none | none | none | VDD_ANA | Desc: Channel 10 Single-Ended Analog Input for ADC1 Notes: No notes. |
+| ADC1_VIN11 | a | na | none | none | none | VDD_ANA | Desc: Channel 11 Single-Ended Analog Input for ADC1 Notes: No notes. |
+| BYP_A0 | a | na | none | none | H | VDD_ANA | Desc: On-chip Analog Power Regulation Bypass Filter Node for ADC0 (see recommended bypass - Figure 4) Notes: This pin should never be loaded with resistive or inductive load or connected to anything but the recom- mended capacitor. |
+| BYP_A1 | a | na | none | none | H | VDD_ANA | Desc: On-chip Analog Power Regulation Bypass Filter Node for ADC1 (see recommended bypass - Figure 4) Notes: This pin should never be loaded with resistive or inductive load or connected to anything but the recom- mended capacitor. |
+| BYP_D0 | a | na | none | none | H | VDD_EXT | Desc:On-chipDigitalPowerRegulationBypassFilterNodefor Analog Subsystem (see recommended bypass - Figure 4) Notes: This pin should never be loaded with resistive or inductive load or connected to anything but the recom- mended capacitor. |
+| DAC0_VOUT | a | na | none | none | L | VDD_ANA | Desc: Analog Voltage Output 0 Notes: No notes. |
+| DAC1_VOUT | a | na | none | none | L | VDD_ANA | Desc: Analog Voltage Output 1 Notes: No notes. |
+| GND | g | na | none | none | none | VDD_EXT and | Desc: Digital Ground |
+| GND_ANA | g | na | none | none | none | VDD_ANA | Desc: Analog Ground returns for VDD_ANA domain Notes: No notes. |
+| GND_ANA0 | g | na | none | none | none | VDD_ANA | Desc: Analog Ground return for VDD_ANA0 (see recom- mended bypass - Figure 4) Notes: No notes |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName    | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                                                          |
-|---------------|--------|---------------|------------|--------------|---------------|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| GND_ANA1      | g      | na            | none       | none         | none          | VDD_ANA        | Desc: Analog Ground return for VDD_ANA1 (see recom- mended bypass - Figure 4) Notes: No notes.                                                                                                                                                 |
-| GND_ANA2      | g      | na            | none       | none         | none          | VDD_ANA        | Desc: Analog Ground (see recommended bypass - Figure 4) Notes: No notes.                                                                                                                                                                       |
-| GND_ANA3      | g      | na            | none       | none         | none          | VDD_ANA        | Desc: Analog Ground (see recommended bypass - Figure 4) Notes: No notes.                                                                                                                                                                       |
-| GND_VREF0     | g      | na            | none       | none         | none          | VDD_ANA        | Desc: Ground return for VREF0 (see recommended bypass filter - Figure 4) Notes: No notes.                                                                                                                                                      |
-| GND_VREF1     | g      | na            | none       | none         | none          | VDD_ANA        | Desc: Ground return for VREF1 (see recommended bypass filter - Figure 4)                                                                                                                                                                       |
-| JTG_TCK/SWCLK | I/O    | na            | pd         | pd           | none          | VDD_EXT        | Desc: JTAG Clock/Serial Wire Clock Notes: No notes.                                                                                                                                                                                            |
-| JTG_TDI       | I/O    | na            | pu         | pu           | none          | VDD_EXT        | Desc: JTAG Serial Data In                                                                                                                                                                                                                      |
-| JTG_TDO/SWO   | I/O    | A             | none       | none         | none          | VDD_EXT        | Desc: JTAG Serial Data Out/Serial Wire Trace Output Notes: No notes.                                                                                                                                                                           |
-| JTG_TMS/SWDIO | I/O    | A             | pu         | pu           | none          | VDD_EXT        | Desc: JTAG Mode Select/Serial Wire Debug Data I/O Notes: No notes.                                                                                                                                                                             |
-| JTG_TRST      | I/O    | A             | pu         | pu           | none          | VDD_EXT        | Desc: JTAG Reset Notes: Requires pull-up if using TRACE functionality; otherwise pull-down should be connected.                                                                                                                                |
-| PA_00         | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PA Position 0 &#124; PWM0Sync &#124; SPORT1 Channel A Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                |
-| PA_01         | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PA Position 1 &#124; PWM0Trip Input 0 &#124; SPORT1 Channel A Frame Sync Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.   |
-| PA_02         | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PA Position 2 &#124; PWM0Channel A High Side &#124; SPORT1 Channel A Data 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                    |
-| PA_03         | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | PORT_INEN and PADS_PCFG0 registers. Desc: PA Position 3 &#124; PWM0Channel A Low Side &#124; SPORT1 Channel A Data 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
-| PA_04         | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PA Position 4 &#124; PWM0Channel B High Side &#124; SPORT1 Channel B Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| GND_ANA1 | g | na | none | none | none | VDD_ANA | Desc: Analog Ground return for VDD_ANA1 (see recom- mended bypass - Figure 4) Notes: No notes. |
+| GND_ANA2 | g | na | none | none | none | VDD_ANA | Desc: Analog Ground (see recommended bypass - Figure 4) Notes: No notes. |
+| GND_ANA3 | g | na | none | none | none | VDD_ANA | Desc: Analog Ground (see recommended bypass - Figure 4) Notes: No notes. |
+| GND_VREF0 | g | na | none | none | none | VDD_ANA | Desc: Ground return for VREF0 (see recommended bypass filter - Figure 4) Notes: No notes. |
+| GND_VREF1 | g | na | none | none | none | VDD_ANA | Desc: Ground return for VREF1 (see recommended bypass filter - Figure 4) |
+| JTG_TCK/SWCLK | I/O | na | pd | pd | none | VDD_EXT | Desc: JTAG Clock/Serial Wire Clock Notes: No notes. |
+| JTG_TDI | I/O | na | pu | pu | none | VDD_EXT | Desc: JTAG Serial Data In |
+| JTG_TDO/SWO | I/O | A | none | none | none | VDD_EXT | Desc: JTAG Serial Data Out/Serial Wire Trace Output Notes: No notes. |
+| JTG_TMS/SWDIO | I/O | A | pu | pu | none | VDD_EXT | Desc: JTAG Mode Select/Serial Wire Debug Data I/O Notes: No notes. |
+| JTG_TRST | I/O | A | pu | pu | none | VDD_EXT | Desc: JTAG Reset Notes: Requires pull-up if using TRACE functionality; otherwise pull-down should be connected. |
+| PA_00 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PA Position 0 &#124; PWM0Sync &#124; SPORT1 Channel A Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PA_01 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PA Position 1 &#124; PWM0Trip Input 0 &#124; SPORT1 Channel A Frame Sync Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PA_02 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PA Position 2 &#124; PWM0Channel A High Side &#124; SPORT1 Channel A Data 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PA_03 | I/O | A | pu or none | pu | none | VDD_EXT | PORT_INEN and PADS_PCFG0 registers. Desc: PA Position 3 &#124; PWM0Channel A Low Side &#124; SPORT1 Channel A Data 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PA_04 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PA Position 4 &#124; PWM0Channel B High Side &#124; SPORT1 Channel B Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                                                                                              |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PA_05        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PA Position 5 &#124; PWM0Channel B Low Side &#124; SPORT1 Channel B Frame Sync Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                     |
-| PA_06        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PA Position 6 &#124; PWM0Channel C High Side &#124; SPORT1 Channel B Data 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                        |
-| PA_07        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PA Position 7 &#124; PWM0Channel C Low Side &#124; SMC0 Memory Select 2 &#124; SPORT1 Channel B Data 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.         |
-| PA_08        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PA Position 8 &#124; PWM1Channel C High Side &#124; SMC0Data 0 &#124; TM0 Timer5 Alternate Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                   |
-| PA_09        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PA Position 9 &#124; PWM1Channel C Low Side &#124; SMC0 Data 1 &#124; TM0 Timer4 Alternate Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                   |
-| PA_10        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PA Position10&#124;PWM1Sync&#124;SMC0Data2&#124;TM0Timer3 Alternate Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                          |
-| PA_11        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PAPosition11&#124;PWM1TripInput0&#124;UART1CleartoSend &#124; SMC0 Data 3 &#124; TM0 Timer2 Alternate Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                         |
-| PA_12        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PAPosition12&#124;PWM1ChannelAHighSide&#124;TM0Timer 4 &#124; SMC0 Data 4 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                           |
-| PA_13        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | PORT_INEN and PADS_PCFG0 registers. Desc: PA Position13&#124;PWM1ChannelALowSide&#124; TM0Timer 5 &#124; SMC0 Data 5 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
-| PA_14        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PAPosition14&#124;PWM1ChannelBHighSide&#124;TM0Timer 6 &#124; SMC0 Data 6 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                       |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PA_05 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PA Position 5 &#124; PWM0Channel B Low Side &#124; SPORT1 Channel B Frame Sync Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PA_06 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PA Position 6 &#124; PWM0Channel C High Side &#124; SPORT1 Channel B Data 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PA_07 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PA Position 7 &#124; PWM0Channel C Low Side &#124; SMC0 Memory Select 2 &#124; SPORT1 Channel B Data 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PA_08 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PA Position 8 &#124; PWM1Channel C High Side &#124; SMC0Data 0 &#124; TM0 Timer5 Alternate Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PA_09 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PA Position 9 &#124; PWM1Channel C Low Side &#124; SMC0 Data 1 &#124; TM0 Timer4 Alternate Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PA_10 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PA Position10&#124;PWM1Sync&#124;SMC0Data2&#124;TM0Timer3 Alternate Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PA_11 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PAPosition11&#124;PWM1TripInput0&#124;UART1CleartoSend &#124; SMC0 Data 3 &#124; TM0 Timer2 Alternate Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PA_12 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PAPosition12&#124;PWM1ChannelAHighSide&#124;TM0Timer 4 &#124; SMC0 Data 4 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PA_13 | I/O | A | pu or none | pu | none | VDD_EXT | PORT_INEN and PADS_PCFG0 registers. Desc: PA Position13&#124;PWM1ChannelALowSide&#124; TM0Timer 5 &#124; SMC0 Data 5 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PA_14 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PAPosition14&#124;PWM1ChannelBHighSide&#124;TM0Timer 6 &#124; SMC0 Data 6 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                                                                                                                                            |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PA_15        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PA Position 15 &#124;PWM1ChannelBLowSide &#124; TM0Timer 3 &#124; SMC0 Data 7 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                                                |
-| PB_00        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position0&#124;PWM0ChannelDHighSide&#124;Embedded Trace Module Clock &#124; SPORT0 Channel AClock &#124;SMC0 Data 8 &#124; CNT0 Count Zero Marker Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                             |
-| PB_01        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position 1 &#124; PWM0Channel DLowSide &#124; Embedded Trace Module Data 0 &#124; SPORT0 Channel AFrame Sync &#124; SMC0 Data 9 &#124; CNT0 Count Up and Direction Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                            |
-| PB_02        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position2&#124;PWM1ChannelDHighSide&#124;Embedded Trace Module Data 1 &#124; SPORT0 Channel AData 0 &#124; SMC0Data 10 &#124; CNT0 Count Down and Gate Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                        |
-| PB_03        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position 3 &#124; PWM1Channel DLowSide &#124; Embedded Trace Module Data 2 &#124; SPORT0 Channel AData 1 &#124; SMC0Data 11 &#124; CNT1 Count Zero Marker Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
-| PB_04        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position 4 &#124; PWM2Sync &#124; UART0 Request to Send &#124; SPORT0ChannelATransmitDataValid&#124;SMC0Data12&#124;CNT1 Count Up and Direction Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.           |
-| PB_05        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position 5 &#124; PWM2TripInput 0 &#124; UART0Clear to Send &#124; TM0 Timer 7 &#124; SMC0 Data 13 &#124; CNT1 Count Down and Gate Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                            |
-| PB_06        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position 6 &#124; PWM2Channel A High Side &#124; TM0 CommonClock &#124; SPI1 Slave Select Output 2 &#124; SMC0 Data 14 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                        |
-| PB_07        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PBPosition7&#124;PWM2ChannelALowSide&#124;TM0Timer0 &#124; SPI1 Slave Select Output 3 &#124; SMC0 Data 15 &#124; Capture Timer0 Input 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                       |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PA_15 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PA Position 15 &#124;PWM1ChannelBLowSide &#124; TM0Timer 3 &#124; SMC0 Data 7 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PB_00 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position0&#124;PWM0ChannelDHighSide&#124;Embedded Trace Module Clock &#124; SPORT0 Channel AClock &#124;SMC0 Data 8 &#124; CNT0 Count Zero Marker Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PB_01 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position 1 &#124; PWM0Channel DLowSide &#124; Embedded Trace Module Data 0 &#124; SPORT0 Channel AFrame Sync &#124; SMC0 Data 9 &#124; CNT0 Count Up and Direction Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PB_02 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position2&#124;PWM1ChannelDHighSide&#124;Embedded Trace Module Data 1 &#124; SPORT0 Channel AData 0 &#124; SMC0Data 10 &#124; CNT0 Count Down and Gate Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PB_03 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position 3 &#124; PWM1Channel DLowSide &#124; Embedded Trace Module Data 2 &#124; SPORT0 Channel AData 1 &#124; SMC0Data 11 &#124; CNT1 Count Zero Marker Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PB_04 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position 4 &#124; PWM2Sync &#124; UART0 Request to Send &#124; SPORT0ChannelATransmitDataValid&#124;SMC0Data12&#124;CNT1 Count Up and Direction Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PB_05 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position 5 &#124; PWM2TripInput 0 &#124; UART0Clear to Send &#124; TM0 Timer 7 &#124; SMC0 Data 13 &#124; CNT1 Count Down and Gate Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PB_06 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position 6 &#124; PWM2Channel A High Side &#124; TM0 CommonClock &#124; SPI1 Slave Select Output 2 &#124; SMC0 Data 14 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PB_07 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PBPosition7&#124;PWM2ChannelALowSide&#124;TM0Timer0 &#124; SPI1 Slave Select Output 3 &#124; SMC0 Data 15 &#124; Capture Timer0 Input 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                                                                                                                                                                                       |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PB_08        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position 8 &#124; PWM2Channel B High Side &#124; TM0 Timer 1 &#124; UART1 Receive &#124; SMC0 Asynchronous Ready &#124; TM0 Timer2 Alternate Capture Input &#124; Capture Timer0 Input 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.             |
-| PB_09        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PBPosition9&#124;PWM2ChannelBLowSide&#124;TM0Timer2 &#124;UART1Transmit&#124;SMC0ReadEnable&#124;CaptureTimer0Input2 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                                                                         |
-| PB_10        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position 10 &#124; SINC0 Clock 0 &#124; SPI0 Data 2 &#124; CAN1 Receive &#124; SMC0 Write Enable &#124; TM0Timer1 Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                                                |
-| PB_11        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position 11 &#124; SINC0 Data 0 &#124; SPI0 Data 3 &#124; CAN1 Transmit &#124; SMC0 Memory Select 0 &#124; TM0 Timer1 Alternate Clock Notes: By default, the internal termination pull-up is active.                                                                                                                                                               |
-| PB_12        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position 12 &#124; SINC0 Data 1 &#124; SPORT0 Channel B Transmit Data Valid &#124; UART2 Receive &#124; SMC0 Output Enable &#124; TM0 Timer3 Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                 |
-| PB_13        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position 13 &#124; SINC0 Data 2 &#124; CNT0 Output Divider A&#124; SPI0SlaveSelectOutput2&#124;SMC0Address1&#124;SYS0DeepSleep Wakeup 3 &#124; TM0 Timer0 Alternate Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                |
-| PB_14        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PB Position 14 &#124; SINC0 Data 3 &#124; CNT0 Output Divider B &#124; SPI0SlaveSelectOutput3&#124;SMC0Address2&#124;SYS0DeepSleep Wakeup 2 &#124; SPI0 Slave Select Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                  |
-| PB_15        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | PORT_INEN and PADS_PCFG0 registers. Desc: PB Position 15 &#124; CAN0 Receive &#124; SPORT1 Channel A Transmit Data Valid &#124; UART1 Receive &#124; SMC0 Address 3 &#124; TM0 Timer4 Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
-| PC_00        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 0 &#124; CAN0 Transmit &#124; SPORT1 Channel B Transmit Data Valid &#124; UART1 Transmit &#124; SMC0 Address 4 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                                              |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PB_08 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position 8 &#124; PWM2Channel B High Side &#124; TM0 Timer 1 &#124; UART1 Receive &#124; SMC0 Asynchronous Ready &#124; TM0 Timer2 Alternate Capture Input &#124; Capture Timer0 Input 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PB_09 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PBPosition9&#124;PWM2ChannelBLowSide&#124;TM0Timer2 &#124;UART1Transmit&#124;SMC0ReadEnable&#124;CaptureTimer0Input2 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PB_10 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position 10 &#124; SINC0 Clock 0 &#124; SPI0 Data 2 &#124; CAN1 Receive &#124; SMC0 Write Enable &#124; TM0Timer1 Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PB_11 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position 11 &#124; SINC0 Data 0 &#124; SPI0 Data 3 &#124; CAN1 Transmit &#124; SMC0 Memory Select 0 &#124; TM0 Timer1 Alternate Clock Notes: By default, the internal termination pull-up is active. |
+| PB_12 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position 12 &#124; SINC0 Data 1 &#124; SPORT0 Channel B Transmit Data Valid &#124; UART2 Receive &#124; SMC0 Output Enable &#124; TM0 Timer3 Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PB_13 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position 13 &#124; SINC0 Data 2 &#124; CNT0 Output Divider A&#124; SPI0SlaveSelectOutput2&#124;SMC0Address1&#124;SYS0DeepSleep Wakeup 3 &#124; TM0 Timer0 Alternate Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PB_14 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PB Position 14 &#124; SINC0 Data 3 &#124; CNT0 Output Divider B &#124; SPI0SlaveSelectOutput3&#124;SMC0Address2&#124;SYS0DeepSleep Wakeup 2 &#124; SPI0 Slave Select Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PB_15 | I/O | A | pu or none | pu | none | VDD_EXT | PORT_INEN and PADS_PCFG0 registers. Desc: PB Position 15 &#124; CAN0 Receive &#124; SPORT1 Channel A Transmit Data Valid &#124; UART1 Receive &#124; SMC0 Address 3 &#124; TM0 Timer4 Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PC_00 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 0 &#124; CAN0 Transmit &#124; SPORT1 Channel B Transmit Data Valid &#124; UART1 Transmit &#124; SMC0 Address 4 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                                                                                                     |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PC_01        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 1 &#124; UART0 Receive &#124; SMC0 Address 5 &#124; TM0 Timer5 Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                        |
-| PC_02        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 2 &#124; UART0 Transmit &#124; Embedded Trace Module Data 3 &#124; SPI0 Ready Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                 |
-| PC_03        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 3 &#124; SPI0 Clock &#124; PWM2Channel C High Side Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                        |
-| PC_04        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PCPosition4&#124;SPI0MasterIn,SlaveOut&#124;PWM2Channel C Low Side Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                                         |
-| PC_05        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PCPosition5&#124;SPI0MasterOut,SlaveIn&#124;PWM2Channel DHigh Side Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                                         |
-| PC_06        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 6 &#124; SPI0 Slave Select Output 1 &#124;PWM2 Channel DLowSide &#124; SYS0 Deep Sleep Wakeup 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.           |
-| PC_07        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 7 &#124; SINC0 Clock 1 &#124; UART2 Transmit &#124; UART1 Request to Send &#124; SYS0 Deep Sleep Wakeup 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
-| PC_08        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 8 &#124; SPORT0 Channel B Clock &#124; SMC0 Data 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                                            |
-| PC_09        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 9 &#124; SPORT0 Channel B Frame Sync &#124; SMC0 Data 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                   |
-| PC_10        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PCPosition10&#124;SPORT0ChannelBData0&#124;SMC0Data2 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                                   |
-| PC_11        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 11 &#124; SMC0 Memory Select 3 &#124; SPT0 Channel B Data 1 &#124; SMC0 Data 3 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                            |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PC_01 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 1 &#124; UART0 Receive &#124; SMC0 Address 5 &#124; TM0 Timer5 Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PC_02 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 2 &#124; UART0 Transmit &#124; Embedded Trace Module Data 3 &#124; SPI0 Ready Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PC_03 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 3 &#124; SPI0 Clock &#124; PWM2Channel C High Side Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PC_04 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PCPosition4&#124;SPI0MasterIn,SlaveOut&#124;PWM2Channel C Low Side Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PC_05 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PCPosition5&#124;SPI0MasterOut,SlaveIn&#124;PWM2Channel DHigh Side Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PC_06 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 6 &#124; SPI0 Slave Select Output 1 &#124;PWM2 Channel DLowSide &#124; SYS0 Deep Sleep Wakeup 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PC_07 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 7 &#124; SINC0 Clock 1 &#124; UART2 Transmit &#124; UART1 Request to Send &#124; SYS0 Deep Sleep Wakeup 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PC_08 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 8 &#124; SPORT0 Channel B Clock &#124; SMC0 Data 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PC_09 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 9 &#124; SPORT0 Channel B Frame Sync &#124; SMC0 Data 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PC_10 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PCPosition10&#124;SPORT0ChannelBData0&#124;SMC0Data2 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PC_11 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 11 &#124; SMC0 Memory Select 3 &#124; SPT0 Channel B Data 1 &#124; SMC0 Data 3 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                                                                                 |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PC_12        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 12 &#124; SPI1 Clock &#124; SMC0 Data 4 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                               |
-| PC_13        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 13 &#124; SPI1 Master In, Slave Out &#124; SMC0 Data 5 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                |
-| PC_14        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 14 &#124; SPI1 Master Out, Slave In &#124; SMC0 Data 6 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                    |
-| PC_15        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PC Position 15 &#124; SPI1 Slave Select Output 1 &#124; SMC0Data 7 &#124; SPI1 Slave Select Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
-| PD_00        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 0 &#124; SMC0 Data 8 &#124; TM0 Timer 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                               |
-| PD_01        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 1 &#124; SMC0 Data 9 &#124; TM0 Timer 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                               |
-| PD_02        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 2 &#124; SMC0 Data 10 &#124; TM0 Timer 2 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                              |
-| PD_03        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 3 &#124; SMC0 Data 11 &#124; TM0 Timer 3 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                              |
-| PD_04        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 4 &#124; SMC0 Data 12 &#124; TM0 Timer 4 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                              |
-| PD_05        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 5 &#124; SMC0 Data 13 &#124; TM0 Timer 5 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                                  |
-| PD_06        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 6 &#124; SMC0 Data 14 &#124; TM0 Timer 6 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                                  |
-| PD_07        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 7 &#124; SMC0 Data 15 &#124; TM0 Timer 7 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                              |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PC_12 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 12 &#124; SPI1 Clock &#124; SMC0 Data 4 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PC_13 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 13 &#124; SPI1 Master In, Slave Out &#124; SMC0 Data 5 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PC_14 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 14 &#124; SPI1 Master Out, Slave In &#124; SMC0 Data 6 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PC_15 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PC Position 15 &#124; SPI1 Slave Select Output 1 &#124; SMC0Data 7 &#124; SPI1 Slave Select Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PD_00 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 0 &#124; SMC0 Data 8 &#124; TM0 Timer 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PD_01 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 1 &#124; SMC0 Data 9 &#124; TM0 Timer 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PD_02 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 2 &#124; SMC0 Data 10 &#124; TM0 Timer 2 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PD_03 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 3 &#124; SMC0 Data 11 &#124; TM0 Timer 3 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PD_04 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 4 &#124; SMC0 Data 12 &#124; TM0 Timer 4 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PD_05 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 5 &#124; SMC0 Data 13 &#124; TM0 Timer 5 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PD_06 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 6 &#124; SMC0 Data 14 &#124; TM0 Timer 6 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PD_07 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 7 &#124; SMC0 Data 15 &#124; TM0 Timer 7 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                                                    |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PD_08        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 8 &#124; SMC0 Address 6 &#124; TM0 CommonClock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.           |
-| PD_09        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 9 &#124; SMC0 Address 7 &#124; TM0 Timer5 Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                            |
-| PD_10        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PDPosition10&#124;SMC0Address8&#124;TM0Timer4Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                      |
-| PD_11        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PDPosition11&#124;SMC0Address9&#124;TM0Timer3Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                      |
-| PD_12        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PDPosition12&#124;SMC0Address10&#124;TM0Timer2Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                     |
-| PD_13        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PDPosition13&#124;SMC0Address11&#124;TM0Timer1Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
-| PD_14        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 14 &#124; SMC0 Address 12 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                    |
-| PD_15        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PD Position 15 &#124; SMC0 Address 13 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                    |
-| PE_00        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 0 &#124; SMC0 Address 14 &#124; SPORT0 Channel A Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                       |
-| PE_01        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 1 &#124; SMC0 Address 15 &#124; SPORT0 Channel A Frame Sync Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                  |
-| PE_02        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PEPosition2&#124;SMC0Address16&#124;SPORT0ChannelData0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PD_08 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 8 &#124; SMC0 Address 6 &#124; TM0 CommonClock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PD_09 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 9 &#124; SMC0 Address 7 &#124; TM0 Timer5 Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PD_10 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PDPosition10&#124;SMC0Address8&#124;TM0Timer4Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PD_11 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PDPosition11&#124;SMC0Address9&#124;TM0Timer3Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PD_12 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PDPosition12&#124;SMC0Address10&#124;TM0Timer2Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PD_13 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PDPosition13&#124;SMC0Address11&#124;TM0Timer1Alternate Capture Input Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PD_14 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 14 &#124; SMC0 Address 12 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PD_15 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PD Position 15 &#124; SMC0 Address 13 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PE_00 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 0 &#124; SMC0 Address 14 &#124; SPORT0 Channel A Clock Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PE_01 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 1 &#124; SMC0 Address 15 &#124; SPORT0 Channel A Frame Sync Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PE_02 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PEPosition2&#124;SMC0Address16&#124;SPORT0ChannelData0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                                                                                                 |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PE_03        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc:PEPosition3&#124;SMC0Address17&#124;SPORT0ChannelData1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                             |
-| PE_04        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 4 &#124; SMC0 Address 18 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                                              |
-| PE_05        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 5 &#124; SMC0 Address 19 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                                              |
-| PE_06        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 6 &#124; ETH0 PTP Clock Input &#124;SMC0 Address 20 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                   |
-| PE_07        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 7 &#124; ETH0 PTP Auxiliary Trigger Input &#124; SMC0 Address 21 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                      |
-| PE_08        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 8 &#124; ETH0 PTP Pulse-Per-Second Output &#124; SMC0 Address 22 &#124; CNT2 Count Zero Marker Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.        |
-| PE_09        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 9 &#124; ETH0 Carrier Sense &#124; SMC0 Address 23 &#124; CNT2 Count Up and Direction Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                 |
-| PE_10        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position10&#124;ETH0ManagementChannelSerialData &#124; SMC0 Memory Select 1 &#124; CNT2 Count Down and Gate Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                        |
-| PE_11        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 11 &#124; ETH0 Management Channel Clock &#124; SMC0 Address 24 &#124; CNT3 Count Zero Marker Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                              |
-| PE_12        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | PORT_INEN and PADS_PCFG0 registers. Desc: PE Position 12 &#124; ETH0 Transmit Data 0 &#124; CNT3 Count Up and Direction Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
-| PE_13        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 13 &#124; ETH0 Transmit Data 1 &#124; CNT3 Count Down and Gate Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                        |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PE_03 | I/O | A | pu or none | pu | none | VDD_EXT | Desc:PEPosition3&#124;SMC0Address17&#124;SPORT0ChannelData1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PE_04 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 4 &#124; SMC0 Address 18 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PE_05 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 5 &#124; SMC0 Address 19 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PE_06 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 6 &#124; ETH0 PTP Clock Input &#124;SMC0 Address 20 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PE_07 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 7 &#124; ETH0 PTP Auxiliary Trigger Input &#124; SMC0 Address 21 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PE_08 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 8 &#124; ETH0 PTP Pulse-Per-Second Output &#124; SMC0 Address 22 &#124; CNT2 Count Zero Marker Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PE_09 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 9 &#124; ETH0 Carrier Sense &#124; SMC0 Address 23 &#124; CNT2 Count Up and Direction Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PE_10 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position10&#124;ETH0ManagementChannelSerialData &#124; SMC0 Memory Select 1 &#124; CNT2 Count Down and Gate Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PE_11 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 11 &#124; ETH0 Management Channel Clock &#124; SMC0 Address 24 &#124; CNT3 Count Zero Marker Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PE_12 | I/O | A | pu or none | pu | none | VDD_EXT | PORT_INEN and PADS_PCFG0 registers. Desc: PE Position 12 &#124; ETH0 Transmit Data 0 &#124; CNT3 Count Up and Direction Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PE_13 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 13 &#124; ETH0 Transmit Data 1 &#124; CNT3 Count Down and Gate Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                                                                                    |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PE_14        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 14 &#124; ETH0 Transmit Enable &#124; CNT1 Output Divider A Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                  |
-| PE_15        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PE Position 15 &#124; ETH0 Reference Clock &#124; CNT1 Output Divider B Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                  |
-| PF_00        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PF Position 0 &#124; ETH0 Receive Data 0 &#124; CNT0 Output Divider A Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                |
-| PF_01        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PF Position 1 &#124; ETH0 Receive Data 1 &#124; CNT0 Output Divider B Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the                                                                    |
-| PF_02        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PF Position 2 &#124; USB0 VBUS Control &#124; Embedded Trace Module Data 3 &#124; SMC0 Byte Enable 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
-| PF_03        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PF Position 3 &#124; SMC0 Output Enable Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                              |
-| PF_04        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PF Position 4 &#124; SMC0 Asynchronous Ready Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                         |
-| PF_05        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PF Position 5 &#124; SMC0 Address 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                                  |
-| PF_06        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PF Position 6 &#124; SMC0 Address 2 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                                  |
-| PF_07        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PF Position 7 &#124; SMC0 Address 3 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                                  |
-| PF_08        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PF Position 8 &#124; SMC0 Address 4 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.                                                                  |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PE_14 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 14 &#124; ETH0 Transmit Enable &#124; CNT1 Output Divider A Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PE_15 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PE Position 15 &#124; ETH0 Reference Clock &#124; CNT1 Output Divider B Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PF_00 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PF Position 0 &#124; ETH0 Receive Data 0 &#124; CNT0 Output Divider A Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PF_01 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PF Position 1 &#124; ETH0 Receive Data 1 &#124; CNT0 Output Divider B Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the |
+| PF_02 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PF Position 2 &#124; USB0 VBUS Control &#124; Embedded Trace Module Data 3 &#124; SMC0 Byte Enable 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PF_03 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PF Position 3 &#124; SMC0 Output Enable Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PF_04 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PF Position 4 &#124; SMC0 Asynchronous Ready Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PF_05 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PF Position 5 &#124; SMC0 Address 1 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PF_06 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PF Position 6 &#124; SMC0 Address 2 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PF_07 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PF Position 7 &#124; SMC0 Address 3 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PF_08 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PF Position 8 &#124; SMC0 Address 4 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                        |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| PF_09        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PF Position 9 &#124; SMC0 Address 5 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers.      |
-| PF_10        | I/O    | A             | pu or none | pu           | none          | VDD_EXT        | Desc: PF Position 10 &#124; SMC0 Byte Enable 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
-| REFCAP       | a      | na            | none       | none         | none          | VDD_ANA        | Desc: Output of BandGap Generator Filter Node (see recom- mended bypass filter - Figure 4) Notes: No notes.                                                                                                  |
-| SMC0_AMS0    | I/O    | A             | pu         | pu           | none          | VDD_EXT        | Desc: SMC0 Memory Select 0 Notes: No notes.                                                                                                                                                                  |
-| SMC0_ARE     | I/O    | A             | pu         | pu           | none          | VDD_EXT        | Desc: SMC0 Read Enable                                                                                                                                                                                       |
-| SMC0_AWE     | I/O    | A             | pu         | pu           | none          | VDD_EXT        | Desc: SMC0 Write Enable Notes: No notes.                                                                                                                                                                     |
-| SYS_BMODE0   | I/O    | na            | none       | none         | none          | VDD_EXT        | Desc: Boot Mode Control 0 Notes: No notes.                                                                                                                                                                   |
-| SYS_BMODE1   | I/O    | na            | none       | none         | none          | VDD_EXT        | Desc: Boot Mode Control 1 Notes: No notes.                                                                                                                                                                   |
-| SYS_CLKIN    | I/O    | na            | none       | none         | none          | VDD_EXT        | Desc: Clock/Crystal Input Notes: No notes.                                                                                                                                                                   |
-| SYS_CLKOUT   | I/O    | na            | pu         | none         | L             | VDD_EXT        | Desc: Processor Clock Output Notes: No notes.                                                                                                                                                                |
-| SYS_FAULT    | I/O    | A             | none       | none         | none          | VDD_EXT        | Desc: System Fault Output                                                                                                                                                                                    |
-| SYS_HWRST    | I/O    | na            | none       | none         | none          | VDD_EXT        | Notes: Open drain, requires an external pull-up resistor. Desc: Processor Hardware Reset Control Notes: No notes.                                                                                            |
-| SYS_NMI      | I/O    | A             | none       | none         | none          | VDD_EXT        | Desc: Non-maskable Interrupt Notes: Requires an external pull-up resistor.                                                                                                                                   |
-| SYS_RESOUT   | I/O    | A             | pu         | none         | L             | VDD_EXT        | Desc: Reset Output                                                                                                                                                                                           |
-| SYS_XTAL     | a      | na            | none       | none         | none          | VDD_EXT        | Desc: Crystal Output Notes: Leave unconnected if an oscillator is used to provide SYS_CLKIN. Active during reset.                                                                                            |
-| TWI0_SCL     | I/O    | B             | none       | none         | none          | VDD_EXT        | Desc: TWI0 Serial Clock Notes: Open drain, requires external pullup resistor. Consult Version 2.1 of the I2C specification for the proper resistor                                                           |
-| TWI0_SDA     | I/O    | B             | none       | none         | none          | VDD_EXT        | Desc: TWI0 Serial Data Notes: en drain, requires external pullup resistor. Consult Version 2.1 of the I2C specification for the proper resistor value. If TWI is not used, connect to ground.                |
-| USB0_DM      | I/O    | D             | none       | none         | none          | VDD_EXT        | Desc: USB0 Data - Notes: Pull low if not using USB.                                                                                                                                                          |
-| USB0_DP      | I/O    | D             | none       | none         | none          | VDD_EXT        | Desc: USB0 Data + Notes: Pull low if not using USB.                                                                                                                                                          |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| PF_09 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PF Position 9 &#124; SMC0 Address 5 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| PF_10 | I/O | A | pu or none | pu | none | VDD_EXT | Desc: PF Position 10 &#124; SMC0 Byte Enable 0 Notes: By default, the internal termination pull-up is active. The state of pull-ups can be configured by configuring the PORT_INEN and PADS_PCFG0 registers. |
+| REFCAP | a | na | none | none | none | VDD_ANA | Desc: Output of BandGap Generator Filter Node (see recom- mended bypass filter - Figure 4) Notes: No notes. |
+| SMC0_AMS0 | I/O | A | pu | pu | none | VDD_EXT | Desc: SMC0 Memory Select 0 Notes: No notes. |
+| SMC0_ARE | I/O | A | pu | pu | none | VDD_EXT | Desc: SMC0 Read Enable |
+| SMC0_AWE | I/O | A | pu | pu | none | VDD_EXT | Desc: SMC0 Write Enable Notes: No notes. |
+| SYS_BMODE0 | I/O | na | none | none | none | VDD_EXT | Desc: Boot Mode Control 0 Notes: No notes. |
+| SYS_BMODE1 | I/O | na | none | none | none | VDD_EXT | Desc: Boot Mode Control 1 Notes: No notes. |
+| SYS_CLKIN | I/O | na | none | none | none | VDD_EXT | Desc: Clock/Crystal Input Notes: No notes. |
+| SYS_CLKOUT | I/O | na | pu | none | L | VDD_EXT | Desc: Processor Clock Output Notes: No notes. |
+| SYS_FAULT | I/O | A | none | none | none | VDD_EXT | Desc: System Fault Output |
+| SYS_HWRST | I/O | na | none | none | none | VDD_EXT | Notes: Open drain, requires an external pull-up resistor. Desc: Processor Hardware Reset Control Notes: No notes. |
+| SYS_NMI | I/O | A | none | none | none | VDD_EXT | Desc: Non-maskable Interrupt Notes: Requires an external pull-up resistor. |
+| SYS_RESOUT | I/O | A | pu | none | L | VDD_EXT | Desc: Reset Output |
+| SYS_XTAL | a | na | none | none | none | VDD_EXT | Desc: Crystal Output Notes: Leave unconnected if an oscillator is used to provide SYS_CLKIN. Active during reset. |
+| TWI0_SCL | I/O | B | none | none | none | VDD_EXT | Desc: TWI0 Serial Clock Notes: Open drain, requires external pullup resistor. Consult Version 2.1 of the I2C specification for the proper resistor |
+| TWI0_SDA | I/O | B | none | none | none | VDD_EXT | Desc: TWI0 Serial Data Notes: en drain, requires external pullup resistor. Consult Version 2.1 of the I2C specification for the proper resistor value. If TWI is not used, connect to ground. |
+| USB0_DM | I/O | D | none | none | none | VDD_EXT | Desc: USB0 Data - Notes: Pull low if not using USB. |
+| USB0_DP | I/O | D | none | none | none | VDD_EXT | Desc: USB0 Data + Notes: Pull low if not using USB. |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 25. ADSP-CM40xF Designer Quick Reference (Continued)
 
-| SignalName   | Type   | Driver Type   | Int Term   | Reset Term   | Reset Drive   | Power Domain   | Description and Notes                                                                                                                                                                                                                                                                                                                                       |
-|--------------|--------|---------------|------------|--------------|---------------|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| USB0_ID      | I/O    | na            | none       | none         | none          | VDD_EXT        | Desc: USB0 OTG ID Notes: If USB is not used, connect to ground.                                                                                                                                                                                                                                                                                             |
-| USB0_VBUS    | I/O    | E             | none       | none         | none          | VDD_EXT        | Desc: USB0 Bus Voltage Notes: If USB is not used, pull low.                                                                                                                                                                                                                                                                                                 |
-| VDD_ANA0     | s      | na            | none       | none         | none          | na             | Desc: Analog Power Supply Voltage 3.13 V to 3.47 V (see recommended bypass - Figure 4) Notes: No notes.                                                                                                                                                                                                                                                     |
-| VDD_ANA1     | s      | na            | none       | none         | none          | na             | Desc: Analog Power Supply Voltage 3.13 V to 3.47 V (see recommended bypass - Figure 4) Notes: No notes.                                                                                                                                                                                                                                                     |
-| VDD_EXT      | s      | na            | none       | none         | none          | na             | Desc: External Voltage Domain Notes: No notes.                                                                                                                                                                                                                                                                                                              |
-| VDD_INT      | s      | na            | none       | none         | none          | na             | Desc: Internal Voltage Domain Notes: No notes.                                                                                                                                                                                                                                                                                                              |
-| VDD_VREG     | s      | na            | none       | none         | none          | na             | Desc: VREG Supply Voltage Notes: No notes.                                                                                                                                                                                                                                                                                                                  |
-| VREF0        | a      | na            | none       | none         | none          | na             | Desc: Voltage Reference for ADC0. Default configuration is Output (see recommended bypass - Figure 4) Notes: When using internal ADC reference, this pin should neverbeloadedwithresistiveorinductiveloadorconnected to anything but the recommended capacitor. When using external ADC reference, connect to externally generated reference voltage supply |
-| VREF1        | a      | na            | none       | none         | none          | na             | Desc: Voltage Reference for ADC1. Default configuration is Output (see recommended bypass - Figure 4) Notes: When using internal ADC reference, this pin should neverbeloadedwithresistiveorinductiveloadorconnected to anything but the recommended capacitor. When using external ADC reference, connect to externally generated reference voltage supply |
-| VREG_BASE    | a      | na            | none       | none         | none          | na             | Desc: Voltage Regulator Base Node Notes: When unused, connect to GNDor pull low                                                                                                                                                                                                                                                                             |
+| SignalName | Type | Driver Type | Int Term | Reset Term | Reset Drive | Power Domain | Description and Notes |
+| - | - | - | - | - | - | - | - |
+| USB0_ID | I/O | na | none | none | none | VDD_EXT | Desc: USB0 OTG ID Notes: If USB is not used, connect to ground. |
+| USB0_VBUS | I/O | E | none | none | none | VDD_EXT | Desc: USB0 Bus Voltage Notes: If USB is not used, pull low. |
+| VDD_ANA0 | s | na | none | none | none | na | Desc: Analog Power Supply Voltage 3.13 V to 3.47 V (see recommended bypass - Figure 4) Notes: No notes. |
+| VDD_ANA1 | s | na | none | none | none | na | Desc: Analog Power Supply Voltage 3.13 V to 3.47 V (see recommended bypass - Figure 4) Notes: No notes. |
+| VDD_EXT | s | na | none | none | none | na | Desc: External Voltage Domain Notes: No notes. |
+| VDD_INT | s | na | none | none | none | na | Desc: Internal Voltage Domain Notes: No notes. |
+| VDD_VREG | s | na | none | none | none | na | Desc: VREG Supply Voltage Notes: No notes. |
+| VREF0 | a | na | none | none | none | na | Desc: Voltage Reference for ADC0. Default configuration is Output (see recommended bypass - Figure 4) Notes: When using internal ADC reference, this pin should neverbeloadedwithresistiveorinductiveloadorconnected to anything but the recommended capacitor. When using external ADC reference, connect to externally generated reference voltage supply |
+| VREF1 | a | na | none | none | none | na | Desc: Voltage Reference for ADC1. Default configuration is Output (see recommended bypass - Figure 4) Notes: When using internal ADC reference, this pin should neverbeloadedwithresistiveorinductiveloadorconnected to anything but the recommended capacitor. When using external ADC reference, connect to externally generated reference voltage supply |
+| VREG_BASE | a | na | none | none | none | na | Desc: Voltage Regulator Base Node Notes: When unused, connect to GNDor pull low |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -2578,25 +2578,25 @@ For information about product specifications, contact your Analog Devices repres
 
 ## OPERATING CONDITIONS
 
-| Parameter    |                                 | Conditions        | Min             |   Nominal | Max             | Unit   |
-|--------------|---------------------------------|-------------------|-----------------|-----------|-----------------|--------|
-| V DD_INT     | Digital Internal Supply Voltage | f CCLK ≤ 240 MHz  | 1.14            |      1.20 | 1.26            | V      |
-| V DD_EXT 1   | Digital External Supply Voltage |                   | 3.13            |      3.30 | 3.47            | V      |
-| V DD_ANA 1   | Analog Supply Voltage           |                   | 3.13            |      3.30 | 3.47            | V      |
-| V IH 2       | High Level Input Voltage        | V DD_EXT = 3.47 V | 2.0             |           |                 | V      |
-| V IH_CLKIN 3 | High Level Input Voltage        | V DD_EXT = 3.47 V | 2.2             |           |                 | V      |
-| V IHTWI 4, 5 | High Level Input Voltage        | V DD_EXT = 3.47 V | 0.7 × V VBUSTWI |           | V VBUSTWI       | V      |
-| V IL 2       | Low Level Input Voltage         | V DD_EXT = 3.13 V |                 |           | 0.8             | V      |
-| V ILTWI 4, 5 | Low Level Input Voltage         | V DD_EXT = 3.13 V |                 |           | 0.3 × V VBUSTWI | V      |
-| T J          | Junction Temperature            |                   | -40             |           | +125            | °C     |
+| Parameter |  | Conditions | Min | Nominal | Max | Unit |
+| - | - | - | - | - | - | - |
+| V DD_INT | Digital Internal Supply Voltage | f CCLK ≤ 240 MHz | 1.14 | 1.20 | 1.26 | V |
+| V DD_EXT 1 | Digital External Supply Voltage |  | 3.13 | 3.30 | 3.47 | V |
+| V DD_ANA 1 | Analog Supply Voltage |  | 3.13 | 3.30 | 3.47 | V |
+| V IH 2 | High Level Input Voltage | V DD_EXT = 3.47 V | 2.0 |  |  | V |
+| V IH_CLKIN 3 | High Level Input Voltage | V DD_EXT = 3.47 V | 2.2 |  |  | V |
+| V IHTWI 4, 5 | High Level Input Voltage | V DD_EXT = 3.47 V | 0.7 × V VBUSTWI |  | V VBUSTWI | V |
+| V IL 2 | Low Level Input Voltage | V DD_EXT = 3.13 V |  |  | 0.8 | V |
+| V ILTWI 4, 5 | Low Level Input Voltage | V DD_EXT = 3.13 V |  |  | 0.3 × V VBUSTWI | V |
+| T J | Junction Temperature |  | -40 |  | +125 | °C |
 
 ## Table 26. TWI0VSEL 1  Settings and VDD\_EXT/VBUSTWI
 
-|          |                  | V BUSTWI   | V BUSTWI   | V BUSTWI   |      |
-|----------|------------------|------------|------------|------------|------|
-| TWI0VSEL | V DD_EXT Nominal | Min        | Nominal    | Max        | Unit |
-| 0 2      | 3.30             | 3.13       | 3.30       | 3.47       | V    |
-| 0        | 3.30             | 4.75       | 5.00       | 5.25       | V    |
+|  |  | V BUSTWI | V BUSTWI | V BUSTWI |  |
+| - | - | - | - | - | - |
+| TWI0VSEL | V DD_EXT Nominal | Min | Nominal | Max | Unit |
+| 0 2 | 3.30 | 3.13 | 3.30 | 3.47 | V |
+| 0 | 3.30 | 4.75 | 5.00 | 5.25 | V |
 
 ## Clock Related Operating Conditions
 
@@ -2608,30 +2608,30 @@ Figure 10. Clock Relationships and Divider Values
 
 Table 27. Clock Related Operating Conditions
 
-| Parameter        |                                                            | Restriction              |   Min | Typ   |   Max | Unit   |
-|------------------|------------------------------------------------------------|--------------------------|-------|-------|-------|--------|
-| f PLLCLK         | PLL Clock Frequency                                        |                          |   250 |       |   960 | MHz    |
-| f CCLK           | Core Clock Frequency                                       | f CCLK ≥ f SCLK          |       |       |   240 | MHz    |
-| f SCLK           | SCLK Frequency 1, 2                                        |                          |       |       |   100 | MHz    |
-| f USBCLK         | USBCLK Frequency 3, 4                                      | f SCLK ≥ f USBCLK        |       |       |    60 | MHz    |
-| f OCLK           | Output Clock Frequency                                     |                          |       |       |    50 | MHz    |
-| f TCK            | JTG_TCK Frequency                                          | f TCK ≤ f SCLK /2        |       |       |    50 | MHz    |
-| f SYS_CLKOUTJ    | SYS_CLKOUT Period Jitter 5, 6                              |                          |       | ±1    |       | %      |
-| f ADCC_ACLK_PROG | Programmed ADCC ADC0 (A) Clock                             |                          |       |       |    50 | MHz    |
-| f ADCC_BCLK_PROG | Programmed ADCC ADC1 (B) Clock                             |                          |       |       |    50 | MHz    |
-| f DACC_ACLK_PROG | Programmed DACC DAC0 (A) Clock                             |                          |       |       |    50 | MHz    |
-| f DACC_BCLK_PROG | Programmed DACC DAC1 (B) Clock                             |                          |       |       |    50 | MHz    |
-| f SPTCLKPROG     | ProgrammedSPTClockWhenTransmitting Data and Frame Sync     |                          |       |       |    50 | MHz    |
-| f SPTCLKPROG     | Programmed SPT Clock When Receiving Data and Frame Sync    |                          |       |       |    50 | MHz    |
-| f SPTCLKEXT      | ExternalSPTClockWhenTransmittingData and Frame Sync 7, 8   | f SPTCLKEXT ≤ f SCLK     |       |       |    50 | MHz    |
-| f SPTCLKEXT      | External SPT Clock When Receiving Data and Frame Sync 7, 8 | f SPTCLKEXT ≤ f SCLK     |       |       |    50 | MHz    |
-| f SPICLKPROG     | Programmed SPI Clock WhenTransmitting Data 7, 8            |                          |       |       |    50 | MHz    |
-| f SPICLKPROG     | Programmed SPI Clock When Receiving Data                   |                          |       |       |    50 | MHz    |
-| f SPICLKEXT      | External SPI Clock When Transmitting Data 7, 8             | f SPICLKEXT ≤ f SCLK     |       |       |    50 | MHz    |
-| f SPICLKEXT      | External SPI Clock When Receiving Data 7, 8                | f SPICLKEXT ≤ f SCLK     |       |       |    50 | MHz    |
-| f TMRCLKEXT      | External TMR Clock                                         | f TMRCLKEXT ≤ f SCLK /4  |       |       |    25 | MHz    |
-| f SINCLKPROG     | Programmed SINC Clock                                      | f SINCLKPROG ≤ f SCLK /4 |       |       |    20 | MHz    |
-| f REFCLKEXT      | External Ethernet MACClock                                 | f REFCLKEXT ≤ f SCLK     |       |       |    50 | MHz    |
+| Parameter |  | Restriction | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| f PLLCLK | PLL Clock Frequency |  | 250 |  | 960 | MHz |
+| f CCLK | Core Clock Frequency | f CCLK ≥ f SCLK |  |  | 240 | MHz |
+| f SCLK | SCLK Frequency 1, 2 |  |  |  | 100 | MHz |
+| f USBCLK | USBCLK Frequency 3, 4 | f SCLK ≥ f USBCLK |  |  | 60 | MHz |
+| f OCLK | Output Clock Frequency |  |  |  | 50 | MHz |
+| f TCK | JTG_TCK Frequency | f TCK ≤ f SCLK /2 |  |  | 50 | MHz |
+| f SYS_CLKOUTJ | SYS_CLKOUT Period Jitter 5, 6 |  |  | ±1 |  | % |
+| f ADCC_ACLK_PROG | Programmed ADCC ADC0 (A) Clock |  |  |  | 50 | MHz |
+| f ADCC_BCLK_PROG | Programmed ADCC ADC1 (B) Clock |  |  |  | 50 | MHz |
+| f DACC_ACLK_PROG | Programmed DACC DAC0 (A) Clock |  |  |  | 50 | MHz |
+| f DACC_BCLK_PROG | Programmed DACC DAC1 (B) Clock |  |  |  | 50 | MHz |
+| f SPTCLKPROG | ProgrammedSPTClockWhenTransmitting Data and Frame Sync |  |  |  | 50 | MHz |
+| f SPTCLKPROG | Programmed SPT Clock When Receiving Data and Frame Sync |  |  |  | 50 | MHz |
+| f SPTCLKEXT | ExternalSPTClockWhenTransmittingData and Frame Sync 7, 8 | f SPTCLKEXT ≤ f SCLK |  |  | 50 | MHz |
+| f SPTCLKEXT | External SPT Clock When Receiving Data and Frame Sync 7, 8 | f SPTCLKEXT ≤ f SCLK |  |  | 50 | MHz |
+| f SPICLKPROG | Programmed SPI Clock WhenTransmitting Data 7, 8 |  |  |  | 50 | MHz |
+| f SPICLKPROG | Programmed SPI Clock When Receiving Data |  |  |  | 50 | MHz |
+| f SPICLKEXT | External SPI Clock When Transmitting Data 7, 8 | f SPICLKEXT ≤ f SCLK |  |  | 50 | MHz |
+| f SPICLKEXT | External SPI Clock When Receiving Data 7, 8 | f SPICLKEXT ≤ f SCLK |  |  | 50 | MHz |
+| f TMRCLKEXT | External TMR Clock | f TMRCLKEXT ≤ f SCLK /4 |  |  | 25 | MHz |
+| f SINCLKPROG | Programmed SINC Clock | f SINCLKPROG ≤ f SCLK /4 |  |  | 20 | MHz |
+| f REFCLKEXT | External Ethernet MACClock | f REFCLKEXT ≤ f SCLK |  |  | 50 | MHz |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -2639,28 +2639,28 @@ Table 27. Clock Related Operating Conditions
 
 ## ELECTRICAL CHARACTERISTICS
 
-| Parameter      | Parameter                                        | Conditions                                                                               |   Min | Typ           | Max                      | Unit   |
-|----------------|--------------------------------------------------|------------------------------------------------------------------------------------------|-------|---------------|--------------------------|--------|
-| V OH 1         | High Level Output Voltage                        | V DD_EXT = 3.13 V, I OH = -0.5mA                                                         |   2.4 |               |                          | V      |
-| V OL 2         | Low Level Output Voltage                         | V DD_EXT = 3.13 V, I OL = 2.0mA                                                          |       |               | 0.4                      | V      |
-| I IH 3         | High Level Input Current                         | V DD_EXT =3.47 V, V IN = 3.47 V                                                          |       |               | 10                       | µA     |
-| I IL 3         | Low Level Input Current                          | V DD_EXT =3.47 V, V IN = 0 V                                                             |       |               | 10                       | µA     |
-| I IH_PD 4      | High Level Input Current With Pull-down Resistor | V DD_EXT = 3.47 V, V IN = 3.47 V                                                         |    25 |               | 100                      | µA     |
-| I IL_PU 5      | Low Level Input Current With Pull-up Resistor    | V DD_EXT = 3.47 V, V IN = 0 V                                                            |    25 |               | 100                      | µA     |
-| I IL_USB0 6    | Low Level Input Current                          | V DD_EXT = 3.47 V, V IN = 0 V                                                            |       |               | 200                      | µA     |
-| I OZH 7        | Three-State Leakage Current                      | V DD_EXT = 3.47 V, V IN = 3.47 V                                                         |       |               | 10                       | µA     |
-| I OZL_PU 8     | Three-StateLeakageCurrentWithPull- up Resistor   | V DD_EXT = 3.47 V, V IN = 0 V                                                            |    25 |               | 100                      | µA     |
-| I OZHTWI 9     | Three-State Leakage Current                      | V DD_EXT =3.47 V, V IN = 5.5 V                                                           |       |               | 10                       | µA     |
-| I OZL 7        | Three-State Leakage Current                      | V DD_EXT = 3.47 V, V IN = 0 V                                                            |       |               | 10                       | µA     |
-| C IN 10        | Input Capacitance                                | T J = 25°C                                                                               |       | 4.2           | 5.2                      | pF     |
-| C IN_TWI 9     | Input Capacitance                                | T J = 25°C                                                                               |       | 8.3           | 8.6                      | pF     |
-| I DDINT_STATIC | V DD_INT Static Current                          | f CCLK = 0MHz f SCLK = 0 MHz                                                             |       | See Figure 11 |                          | mA     |
-| I DD_IDLE      | V DD_INT Current in Idle                         | f CCLK = 200MHz ASF = 0.31 (idle), f SCLK = 100 MHz No DMAactivity T J = 25°C            |       | 59            |                          | mA     |
-| I DD_TYP       | V DD_INT Current                                 | f CCLK = 200MHz ASF = 1.0 (typical), f SCLK = 100 MHz DMAdata rate = 100 MB/s T J = 25°C |       | 97            |                          | mA     |
-| I DD_TYP       | V DD_INT Current                                 | f CCLK = 240MHz ASF = 1.0 (typical), f SCLK = 96 MHz DMAdata rate = 100 MB/s T J = 25°C  |       | 104           |                          | mA     |
-| I DD_INT       | V DD_INT Current                                 | f CCLK > 0MHz f SCLK ≥ 0 MHz                                                             |       |               | See I DDINT_TOT equation | mA     |
-| I DD_EXT       | V DD_EXT Current                                 |                                                                                          |       |               | See I DDEXT_TOT equation | mA     |
-| I DD_ANA       | V DD_ANA0 + V DD_ANA1 Current                    |                                                                                          |    60 |               | 70                       | mA     |
+| Parameter | Parameter | Conditions | Min | Typ | Max | Unit |
+| - | - | - | - | - | - | - |
+| V OH 1 | High Level Output Voltage | V DD_EXT = 3.13 V, I OH = -0.5mA | 2.4 |  |  | V |
+| V OL 2 | Low Level Output Voltage | V DD_EXT = 3.13 V, I OL = 2.0mA |  |  | 0.4 | V |
+| I IH 3 | High Level Input Current | V DD_EXT =3.47 V, V IN = 3.47 V |  |  | 10 | µA |
+| I IL 3 | Low Level Input Current | V DD_EXT =3.47 V, V IN = 0 V |  |  | 10 | µA |
+| I IH_PD 4 | High Level Input Current With Pull-down Resistor | V DD_EXT = 3.47 V, V IN = 3.47 V | 25 |  | 100 | µA |
+| I IL_PU 5 | Low Level Input Current With Pull-up Resistor | V DD_EXT = 3.47 V, V IN = 0 V | 25 |  | 100 | µA |
+| I IL_USB0 6 | Low Level Input Current | V DD_EXT = 3.47 V, V IN = 0 V |  |  | 200 | µA |
+| I OZH 7 | Three-State Leakage Current | V DD_EXT = 3.47 V, V IN = 3.47 V |  |  | 10 | µA |
+| I OZL_PU 8 | Three-StateLeakageCurrentWithPull- up Resistor | V DD_EXT = 3.47 V, V IN = 0 V | 25 |  | 100 | µA |
+| I OZHTWI 9 | Three-State Leakage Current | V DD_EXT =3.47 V, V IN = 5.5 V |  |  | 10 | µA |
+| I OZL 7 | Three-State Leakage Current | V DD_EXT = 3.47 V, V IN = 0 V |  |  | 10 | µA |
+| C IN 10 | Input Capacitance | T J = 25°C |  | 4.2 | 5.2 | pF |
+| C IN_TWI 9 | Input Capacitance | T J = 25°C |  | 8.3 | 8.6 | pF |
+| I DDINT_STATIC | V DD_INT Static Current | f CCLK = 0MHz f SCLK = 0 MHz |  | See Figure 11 |  | mA |
+| I DD_IDLE | V DD_INT Current in Idle | f CCLK = 200MHz ASF = 0.31 (idle), f SCLK = 100 MHz No DMAactivity T J = 25°C |  | 59 |  | mA |
+| I DD_TYP | V DD_INT Current | f CCLK = 200MHz ASF = 1.0 (typical), f SCLK = 100 MHz DMAdata rate = 100 MB/s T J = 25°C |  | 97 |  | mA |
+| I DD_TYP | V DD_INT Current | f CCLK = 240MHz ASF = 1.0 (typical), f SCLK = 96 MHz DMAdata rate = 100 MB/s T J = 25°C |  | 104 |  | mA |
+| I DD_INT | V DD_INT Current | f CCLK > 0MHz f SCLK ≥ 0 MHz |  |  | See I DDINT_TOT equation | mA |
+| I DD_EXT | V DD_EXT Current |  |  |  | See I DDEXT_TOT equation | mA |
+| I DD_ANA | V DD_ANA0 + V DD_ANA1 Current |  | 60 |  | 70 | mA |
 
 ## Total Power Dissipation (PD)
 
@@ -2717,11 +2717,11 @@ I DDINT\_CCLK\_DYN (mA) = 0.192 × f CCLK (MHz) × ASF × VDD\_INT (V)
 
 ## Table 28. Activity Scaling Factors (ASF)
 
-| I DD_INT Power Vector   |   ASF |
-|-------------------------|-------|
-| I DD-PEAK               |  1.85 |
-| I DD-COREMARK (typical) |   1.0 |
-| I DD-IDLE               |  0.31 |
+| I DD_INT Power Vector | ASF |
+| - | - |
+| I DD-PEAK | 1.85 |
+| I DD-COREMARK (typical) | 1.0 |
+| I DD-IDLE | 0.31 |
 
 ## System Clock Current
 
@@ -2743,74 +2743,74 @@ IDDINT\_DMA\_DR\_DYN (mA) = 0.0475 × data rate (MB/s) × VDD\_INT (V)
 
 Typical values assume VDD\_ANA = 3.3 V, VREF = 2.5 V.
 
-| Parameter                         |   Min | Typ         | Max   | Unit   | Conditions                                                              |
-|-----------------------------------|-------|-------------|-------|--------|-------------------------------------------------------------------------|
-| ANALOG INPUT                      |       |             |       |        | ADC0_V IN, 00-11 , ADC1_V IN, 00-11                                     |
-| Requirement                       |       |             |       |        |                                                                         |
-| Single-Ended Input Voltage Range  |     0 | 2.5         | 2.75  | V      | For input voltage >2.5 V,mustuseexternal voltage reference (input mode) |
-| Characteristic                    |       |             |       |        |                                                                         |
-| DCLeakage Current                 |       |             | ±1    | μA     |                                                                         |
-| Input Resistance                  |       | 85          |       | Ω      | See Figure 5                                                            |
-| Input Capacitance                 |       | 9.0         |       | pF     | Condition 1 = track, See Figure 5 parasitic                             |
-|                                   |       | 1.5         |       | pF     | Condition 2 = hold, includes all capacitances, See Figure 5             |
-| VOLTAGE REFERENCE (OUTPUT MODE)   |       |             |       |        | V REF0 , V REF1                                                         |
-| Characteristic                    |       |             |       |        |                                                                         |
-| Output Voltage                    |       | 2.5 ± 0.25% |       | V      |                                                                         |
-| Output Voltage Thermal Hysteresis |       | 50          |       | ppm    |                                                                         |
-| Output Impedance                  |       | 0.5         | 1.0   | Ω      |                                                                         |
-| Temperature Coefficient           |       | 20          |       | ppm/°C | T J = -40°C to +125°C                                                   |
-| VOLTAGE REFERENCE (INPUT MODE)    |       |             |       |        | V REF0 , V REF1                                                         |
-| Requirement                       |       |             |       |        |                                                                         |
-| Input Voltage Range               |     0 | 2.5         | 2.75  | V      | Requires 750 μA capable source current                                  |
-| DCLeakage Current                 |       |             | 300   | μA     |                                                                         |
-| Input Capacitance                 |       | 0.6         |       | pF     |                                                                         |
-| STATIC PERFORMANCE                |       |             |       |        |                                                                         |
-| DC ACCURACY                       |       |             |       |        | ADC0_V IN, 00-11 , ADC1_V IN, 00-11                                     |
-| Characteristic                    |       |             |       |        |                                                                         |
-| Resolution                        |       | 16          |       | Bits   | No missing codes, natural binary coding                                 |
-| ADSP-CM403F/ADSP-CM408F/          |       |             |       |        |                                                                         |
-| ADSP-CM409F                       |       |             |       |        |                                                                         |
-| Differential Nonlinearity (DNL)   | -0.99 |             | +1.5  | LSB    | See Figure 12                                                           |
-| Integral Nonlinearity (INL)       |       | ±3.0        | ±5.0  | LSB    |                                                                         |
-| Offset Error                      |       | ±5.0        | ±10   | LSB    |                                                                         |
-| Offset Error Match                |       | ±2.0        |       | LSB    | Channel-to-channel, within one ADC                                      |
-| Offset Drift                      |       | ±2.0        |       | ppm/°C |                                                                         |
-| Gain Error                        |       | ±32         | ±250  | LSB    |                                                                         |
-| Gain Error Match                  |       | ±2.0        |       | LSB    |                                                                         |
-| ADSP-CM407F                       |       |             |       |        |                                                                         |
-| Differential Nonlinearity (DNL)   | -0.99 |             | +2.0  | LSB    | See Figure 12                                                           |
-| Integral Nonlinearity (INL)       |       | ±10.0       | ±12.0 | LSB    |                                                                         |
-| Offset Error                      |       | ±10.0       | ±12.0 | LSB    |                                                                         |
-| Offset Error Match                |       | ±2.0        |       | LSB    | Channel-to-channel, within one ADC                                      |
-| Offset Drift                      |       | ±2.0        |       | ppm/°C |                                                                         |
-| Gain Error                        |       | ±64         | ±300  | LSB    |                                                                         |
-| Gain Error Match                  |       | ±2.0        |       | LSB    |                                                                         |
+| Parameter | Min | Typ | Max | Unit | Conditions |
+| - | - | - | - | - | - |
+| ANALOG INPUT |  |  |  |  | ADC0_V IN, 00-11 , ADC1_V IN, 00-11 |
+| Requirement |  |  |  |  |  |
+| Single-Ended Input Voltage Range | 0 | 2.5 | 2.75 | V | For input voltage >2.5 V,mustuseexternal voltage reference (input mode) |
+| Characteristic |  |  |  |  |  |
+| DCLeakage Current |  |  | ±1 | μA |  |
+| Input Resistance |  | 85 |  | Ω | See Figure 5 |
+| Input Capacitance |  | 9.0 |  | pF | Condition 1 = track, See Figure 5 parasitic |
+|  |  | 1.5 |  | pF | Condition 2 = hold, includes all capacitances, See Figure 5 |
+| VOLTAGE REFERENCE (OUTPUT MODE) |  |  |  |  | V REF0 , V REF1 |
+| Characteristic |  |  |  |  |  |
+| Output Voltage |  | 2.5 ± 0.25% |  | V |  |
+| Output Voltage Thermal Hysteresis |  | 50 |  | ppm |  |
+| Output Impedance |  | 0.5 | 1.0 | Ω |  |
+| Temperature Coefficient |  | 20 |  | ppm/°C | T J = -40°C to +125°C |
+| VOLTAGE REFERENCE (INPUT MODE) |  |  |  |  | V REF0 , V REF1 |
+| Requirement |  |  |  |  |  |
+| Input Voltage Range | 0 | 2.5 | 2.75 | V | Requires 750 μA capable source current |
+| DCLeakage Current |  |  | 300 | μA |  |
+| Input Capacitance |  | 0.6 |  | pF |  |
+| STATIC PERFORMANCE |  |  |  |  |  |
+| DC ACCURACY |  |  |  |  | ADC0_V IN, 00-11 , ADC1_V IN, 00-11 |
+| Characteristic |  |  |  |  |  |
+| Resolution |  | 16 |  | Bits | No missing codes, natural binary coding |
+| ADSP-CM403F/ADSP-CM408F/ |  |  |  |  |  |
+| ADSP-CM409F |  |  |  |  |  |
+| Differential Nonlinearity (DNL) | -0.99 |  | +1.5 | LSB | See Figure 12 |
+| Integral Nonlinearity (INL) |  | ±3.0 | ±5.0 | LSB |  |
+| Offset Error |  | ±5.0 | ±10 | LSB |  |
+| Offset Error Match |  | ±2.0 |  | LSB | Channel-to-channel, within one ADC |
+| Offset Drift |  | ±2.0 |  | ppm/°C |  |
+| Gain Error |  | ±32 | ±250 | LSB |  |
+| Gain Error Match |  | ±2.0 |  | LSB |  |
+| ADSP-CM407F |  |  |  |  |  |
+| Differential Nonlinearity (DNL) | -0.99 |  | +2.0 | LSB | See Figure 12 |
+| Integral Nonlinearity (INL) |  | ±10.0 | ±12.0 | LSB |  |
+| Offset Error |  | ±10.0 | ±12.0 | LSB |  |
+| Offset Error Match |  | ±2.0 |  | LSB | Channel-to-channel, within one ADC |
+| Offset Drift |  | ±2.0 |  | ppm/°C |  |
+| Gain Error |  | ±64 | ±300 | LSB |  |
+| Gain Error Match |  | ±2.0 |  | LSB |  |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
-| Parameter                                      |   Min |   Typ |   Max | Unit   | Conditions                                                                                 |
-|------------------------------------------------|-------|-------|-------|--------|--------------------------------------------------------------------------------------------|
-| DYNAMIC PERFORMANCE                            |       |       |       |        |                                                                                            |
-| Throughput                                     |       |       |  2.63 |        | ADC0_V IN, 00-11 , ADC1_V IN, 00-11                                                        |
-| Conversion Rate                                |       |       |       | MSPS   |                                                                                            |
-| Acquisition time AC ACCURACY                   |       |   150 |       | ns     | ADC0_V IN, 00-11 , ADC1_V IN, 00-11                                                        |
-| Characteristic                                 |       |       |       |        |                                                                                            |
-| 1                                              |       |       |       |        |                                                                                            |
-| Signal-to-Noise Ratio (SNR)                    | 80.25 | 81.25 |       | dB     |                                                                                            |
-| Signal-to-(Noise + Distortion) Ratio (SINAD) 1 |    80 |    81 |       | dB     |                                                                                            |
-| Total Harmonic Distortion (THD) 1              |       |   -92 |       | dB     |                                                                                            |
-| Spurious-Free Dynamic Range (SFDR) 1           |       |    90 |       | dBc    |                                                                                            |
-| Dynamic Range                                  |    82 |    83 |       | dB     | V IN = V REF /2 (dc)                                                                       |
-| Effective Number of Bits (ENOB)                |  13.0 |  13.2 |       | Bits   |                                                                                            |
-| ADSP-CM407F                                    |       |       |       |        |                                                                                            |
-| Signal-to-Noise Ratio (SNR) 1                  |    73 |    74 |       | dB     |                                                                                            |
-| Signal-to-(Noise + Distortion) Ratio (SINAD) 1 |    72 |    73 |       | dB     |                                                                                            |
-| Total Harmonic Distortion (THD) 1              |       |   -88 |       | dB     |                                                                                            |
-| Spurious-Free Dynamic Range (SFDR) 1           |       |    88 |       | dBc    |                                                                                            |
-| Dynamic Range                                  |  74.5 |  75.5 |       | dB     | V IN = V REF /2 (dc)                                                                       |
-| Effective Number of Bits (ENOB)                |  11.6 |  11.8 |       | Bits   |                                                                                            |
-| Channel-to-Channel Isolation                   |       |   -95 |       | dB     | Any channel pair referencedonsameADC Selected channel = 1 kHz, unselected channel = 10 kHz |
-| ADC-to-ADC Isolation                           |       |  -100 |       | dB     | Any channel pair referenced on opposite ADC                                                |
+| Parameter | Min | Typ | Max | Unit | Conditions |
+| - | - | - | - | - | - |
+| DYNAMIC PERFORMANCE |  |  |  |  |  |
+| Throughput |  |  | 2.63 |  | ADC0_V IN, 00-11 , ADC1_V IN, 00-11 |
+| Conversion Rate |  |  |  | MSPS |  |
+| Acquisition time AC ACCURACY |  | 150 |  | ns | ADC0_V IN, 00-11 , ADC1_V IN, 00-11 |
+| Characteristic |  |  |  |  |  |
+| 1 |  |  |  |  |  |
+| Signal-to-Noise Ratio (SNR) | 80.25 | 81.25 |  | dB |  |
+| Signal-to-(Noise + Distortion) Ratio (SINAD) 1 | 80 | 81 |  | dB |  |
+| Total Harmonic Distortion (THD) 1 |  | -92 |  | dB |  |
+| Spurious-Free Dynamic Range (SFDR) 1 |  | 90 |  | dBc |  |
+| Dynamic Range | 82 | 83 |  | dB | V IN = V REF /2 (dc) |
+| Effective Number of Bits (ENOB) | 13.0 | 13.2 |  | Bits |  |
+| ADSP-CM407F |  |  |  |  |  |
+| Signal-to-Noise Ratio (SNR) 1 | 73 | 74 |  | dB |  |
+| Signal-to-(Noise + Distortion) Ratio (SINAD) 1 | 72 | 73 |  | dB |  |
+| Total Harmonic Distortion (THD) 1 |  | -88 |  | dB |  |
+| Spurious-Free Dynamic Range (SFDR) 1 |  | 88 |  | dBc |  |
+| Dynamic Range | 74.5 | 75.5 |  | dB | V IN = V REF /2 (dc) |
+| Effective Number of Bits (ENOB) | 11.6 | 11.8 |  | Bits |  |
+| Channel-to-Channel Isolation |  | -95 |  | dB | Any channel pair referencedonsameADC Selected channel = 1 kHz, unselected channel = 10 kHz |
+| ADC-to-ADC Isolation |  | -100 |  | dB | Any channel pair referenced on opposite ADC |
 
 1 fIN = 1 kHz, 0 V to 2.5 V input, 2.63 MSPS.
 
@@ -2820,35 +2820,35 @@ Typical values assume VDD\_ANA = 3.3 V, VREF = 2.5 V.
 
 Typical values assume VDD\_ANA = 3.3 V, VREF = 2.5 V.
 
-| Parameter                                    | Min   | Typ        | Max        | Unit   | Conditions                                                         |
-|----------------------------------------------|-------|------------|------------|--------|--------------------------------------------------------------------|
-| ANALOG OUTPUT                                |       |            |            |        | DAC0_VOUT, DAC1_VOUT                                               |
-| Characteristic                               |       |            |            |        |                                                                    |
-| Output Voltage Range                         |       | 0.1 to 2.5 |            | V      |                                                                    |
-| Output Impedance                             |       | 0.6 2 10   |            | Ω Ω Ω  | Normal operation DAC @full scale DAC @zero scale                   |
-| Update Rate                                  |       |            | 50         | kHz    |                                                                    |
-| Short Circuit Current toGND                  |       |            |            | mA     |                                                                    |
-|                                              |       | 30         |            |        |                                                                    |
-| Short Circuit Current to V DD                |       | 30         |            | mA     |                                                                    |
-| STATIC PERFORMANCE                           |       |            |            |        |                                                                    |
-| DC ACCURACY                                  |       |            |            |        | R L = 500 Ω, C L = 100 pF                                          |
-| Characteristic                               |       |            |            |        |                                                                    |
-| Resolution                                   |       | 12         |            | Bits   |                                                                    |
-| Differential Nonlinearity (DNL)              |       | ±0.99      | -0.99/+1.2 | LSB    | Guaranteed monotonic                                               |
-| Integral Nonlinearity (INL)                  |       | ±2.0       | ±3.5       | LSB    |                                                                    |
-| Offset Error                                 |       | ±1.0       |            | mV     | Measured at Code 0x000                                             |
-| Gain Error                                   |       | ±4.0       |            | %FSR   | %of full scale, measured at Code 0xFFF                             |
-| DCIsolation                                  |       |            | 50         | uV     | Static output of DAC0_VOUT while DAC1_VOUT toggles 0 to full scale |
-| DYNAMIC PERFORMANCE                          |       |            |            |        |                                                                    |
-| AC ACCURACY                                  |       |            |            |        | R L = 500 Ω, C L = 100 pF                                          |
-| Characteristic                               |       |            |            |        |                                                                    |
-| Signal-to-Noise Ratio (SNR)                  |       | 67         | 65         | dB     |                                                                    |
-| Signal-to-(Noise + Distortion) Ratio (SINAD) |       | 62         | 59         | dB     |                                                                    |
-| Total Harmonic Distortion                    |       | 63         |            | dB     |                                                                    |
-| Dynamic Range                                |       | 68         |            | dB     |                                                                    |
-| Settling Time                                |       | 1.5        |            | μs     | From ¼to ¾full scale                                               |
-| Slew Rate                                    |       | 1.5        |            | V/μs   |                                                                    |
-| D/A Glitch Energy                            |       | 8          |            | nV-s   | Measured when code changes from 0x7FF to 0x800                     |
+| Parameter | Min | Typ | Max | Unit | Conditions |
+| - | - | - | - | - | - |
+| ANALOG OUTPUT |  |  |  |  | DAC0_VOUT, DAC1_VOUT |
+| Characteristic |  |  |  |  |  |
+| Output Voltage Range |  | 0.1 to 2.5 |  | V |  |
+| Output Impedance |  | 0.6 2 10 |  | Ω Ω Ω | Normal operation DAC @full scale DAC @zero scale |
+| Update Rate |  |  | 50 | kHz |  |
+| Short Circuit Current toGND |  |  |  | mA |  |
+|  |  | 30 |  |  |  |
+| Short Circuit Current to V DD |  | 30 |  | mA |  |
+| STATIC PERFORMANCE |  |  |  |  |  |
+| DC ACCURACY |  |  |  |  | R L = 500 Ω, C L = 100 pF |
+| Characteristic |  |  |  |  |  |
+| Resolution |  | 12 |  | Bits |  |
+| Differential Nonlinearity (DNL) |  | ±0.99 | -0.99/+1.2 | LSB | Guaranteed monotonic |
+| Integral Nonlinearity (INL) |  | ±2.0 | ±3.5 | LSB |  |
+| Offset Error |  | ±1.0 |  | mV | Measured at Code 0x000 |
+| Gain Error |  | ±4.0 |  | %FSR | %of full scale, measured at Code 0xFFF |
+| DCIsolation |  |  | 50 | uV | Static output of DAC0_VOUT while DAC1_VOUT toggles 0 to full scale |
+| DYNAMIC PERFORMANCE |  |  |  |  |  |
+| AC ACCURACY |  |  |  |  | R L = 500 Ω, C L = 100 pF |
+| Characteristic |  |  |  |  |  |
+| Signal-to-Noise Ratio (SNR) |  | 67 | 65 | dB |  |
+| Signal-to-(Noise + Distortion) Ratio (SINAD) |  | 62 | 59 | dB |  |
+| Total Harmonic Distortion |  | 63 |  | dB |  |
+| Dynamic Range |  | 68 |  | dB |  |
+| Settling Time |  | 1.5 |  | μs | From ¼to ¾full scale |
+| Slew Rate |  | 1.5 |  | V/μs |  |
+| D/A Glitch Energy |  | 8 |  | nV-s | Measured when code changes from 0x7FF to 0x800 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -2919,10 +2919,10 @@ Table 29 lists parameters for the Flash suspend command.
 
 ## Table 29. Suspend Parameters
 
-| Parameter                | Conditions                                                        |   Typ 1 | Max   | Unit   |
-|--------------------------|-------------------------------------------------------------------|---------|-------|--------|
-| Resume to Next Suspend 2 | Program resume to program suspend. Erase resume to erase suspend. |     400 |       | µs     |
-| Suspend Latency          | Suspend to read ready                                             |     100 |       | µs     |
+| Parameter | Conditions | Typ 1 | Max | Unit |
+| - | - | - | - | - |
+| Resume to Next Suspend 2 | Program resume to program suspend. Erase resume to erase suspend. | 400 |  | µs |
+| Suspend Latency | Suspend to read ready | 100 |  | µs |
 
 ## Flash AC Characteristics and Operating Conditions
 
@@ -2930,15 +2930,15 @@ Table 30 identifies Flash specific operating conditions.
 
 Table 30. AC Characteristics and Operating Conditions
 
-| Parameter                                                                   | Symbol   | Min   |   Typ 1 |   Max | Unit   |
-|-----------------------------------------------------------------------------|----------|-------|---------|-------|--------|
-| Clock Frequency for All Commands other than Read (SPI-ER, QIO-SPI Protocol) | f C      | DC    |         |   100 | MHz    |
-| Clock Frequency for Read Commands                                           | f R      | DC    |         |    50 | MHz    |
-| Write Status Register Time                                                  | t W      |       |       2 |    15 | ms     |
-| Page Program Cycle Time (256 bytes)                                         | t PP     |       |     0.2 |   0.8 | ms     |
-| Sector Erase Cycle Time (4 K byte)                                          | t SE     |       |      70 |   300 | ms     |
-| Block Erase Time (32 K byte)                                                | t BCKE   |       |     0.1 |   0.5 | sec    |
-| Bulk Erase Cycle Time (16 Mb)                                               | t BE     |       |       4 |    12 | sec    |
+| Parameter | Symbol | Min | Typ 1 | Max | Unit |
+| - | - | - | - | - | - |
+| Clock Frequency for All Commands other than Read (SPI-ER, QIO-SPI Protocol) | f C | DC |  | 100 | MHz |
+| Clock Frequency for Read Commands | f R | DC |  | 50 | MHz |
+| Write Status Register Time | t W |  | 2 | 15 | ms |
+| Page Program Cycle Time (256 bytes) | t PP |  | 0.2 | 0.8 | ms |
+| Sector Erase Cycle Time (4 K byte) | t SE |  | 70 | 300 | ms |
+| Block Erase Time (32 K byte) | t BCKE |  | 0.1 | 0.5 | sec |
+| Bulk Erase Cycle Time (16 Mb) | t BE |  | 4 | 12 | sec |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -2950,33 +2950,33 @@ Stresses at or above those listed in Table 31 may cause permanent damage to the 
 
 Table 31. Absolute Maximum Ratings
 
-| Parameter                                 | Rating                      |
-|-------------------------------------------|-----------------------------|
-| Internal Supply Voltage (V DD_INT )       | -0.33 V to +1.32 V          |
-| External (I/O) Supply Voltage (V DD_EXT ) | -0.33 V to +3.63 V          |
-| Analog Supply Voltage (V DD_ANA )         | -0.33 V to +3.63 V          |
-| Digital Input Voltage 1, 2                | -0.33 V to +3.63 V          |
-| TWI Digital Input Voltage 1, 2, 3         | -0.33 V to +5.50 V          |
-| Digital Output Voltage Swing              | -0.33 V to V DD_EXT + 0.5 V |
-| Analog Input Voltage 4                    | -0.33 V to +3.63 V          |
-| Voltage Reference Input Voltage           | -0.33 V to +2.75 V          |
-| USB0_Dx Input                             | -0.33 V to +5.25 V          |
-| USB0_VBUS Input Voltage                   | -0.33 V to +6.00 V          |
-| I OH /I OL Current per Signal 1           | 6 mA(max)                   |
-| Storage Temperature Range                 | -65°C to +150°C             |
-| Junction Temperature While Biased         | +125°C                      |
+| Parameter | Rating |
+| - | - |
+| Internal Supply Voltage (V DD_INT ) | -0.33 V to +1.32 V |
+| External (I/O) Supply Voltage (V DD_EXT ) | -0.33 V to +3.63 V |
+| Analog Supply Voltage (V DD_ANA ) | -0.33 V to +3.63 V |
+| Digital Input Voltage 1, 2 | -0.33 V to +3.63 V |
+| TWI Digital Input Voltage 1, 2, 3 | -0.33 V to +5.50 V |
+| Digital Output Voltage Swing | -0.33 V to V DD_EXT + 0.5 V |
+| Analog Input Voltage 4 | -0.33 V to +3.63 V |
+| Voltage Reference Input Voltage | -0.33 V to +2.75 V |
+| USB0_Dx Input | -0.33 V to +5.25 V |
+| USB0_VBUS Input Voltage | -0.33 V to +6.00 V |
+| I OH /I OL Current per Signal 1 | 6 mA(max) |
+| Storage Temperature Range | -65°C to +150°C |
+| Junction Temperature While Biased | +125°C |
 
 Table 32. Maximum Duty Cycle for Input Transient Voltage 1
 
-|   MaximumDutyCycle (%) 2 |   V IN Min (V) 3 |   V IN Max(V) 3 |
-|--------------------------|------------------|-----------------|
-|                      100 |            -0.33 |           +3.63 |
-|                       50 |            -0.46 |           +3.78 |
-|                       40 |            -0.52 |           +3.85 |
-|                       25 |            -0.63 |           +3.96 |
-|                       20 |            -0.67 |           +3.99 |
-|                       15 |            -0.70 |           +4.03 |
-|                       10 |            -0.73 |           +4.07 |
+| MaximumDutyCycle (%) 2 | V IN Min (V) 3 | V IN Max(V) 3 |
+| - | - | - |
+| 100 | -0.33 | +3.63 |
+| 50 | -0.46 | +3.78 |
+| 40 | -0.52 | +3.85 |
+| 25 | -0.63 | +3.96 |
+| 20 | -0.67 | +3.99 |
+| 15 | -0.70 | +4.03 |
+| 10 | -0.73 | +4.07 |
 
 ## ESD SENSITIVITY
 
@@ -2994,14 +2994,14 @@ Table 33 and Figure 23 describe clock and reset operations related to the clock 
 
 ## Table 33. Clock and Reset Timing
 
-| Parameter           |                                                          | Min Max     | Unit   |
-|---------------------|----------------------------------------------------------|-------------|--------|
-| Timing Requirements |                                                          |             |        |
-| f CKIN              | SYS_CLKIN Frequency (Using a Crystal) 1, 2, 3            | 20 50       | MHz    |
-| f CKIN              | SYS_CLKIN Frequency (Using a Crystal Oscillator) 1, 2, 3 | 20 60       | MHz    |
-| t CKINL             | SYS_CLKIN Low Pulse 1                                    | 6.67        | ns     |
-| t CKINH             | SYS_CLKIN High Pulse 1                                   | 6.67        | ns     |
-| t WRST              | SYS_HWRST Asserted Pulse Width Low 4                     | 11 × t CKIN | ns     |
+| Parameter |  | Min Max | Unit |
+| - | - | - | - |
+| Timing Requirements |  |  |  |
+| f CKIN | SYS_CLKIN Frequency (Using a Crystal) 1, 2, 3 | 20 50 | MHz |
+| f CKIN | SYS_CLKIN Frequency (Using a Crystal Oscillator) 1, 2, 3 | 20 60 | MHz |
+| t CKINL | SYS_CLKIN Low Pulse 1 | 6.67 | ns |
+| t CKINH | SYS_CLKIN High Pulse 1 | 6.67 | ns |
+| t WRST | SYS_HWRST Asserted Pulse Width Low 4 | 11 × t CKIN | ns |
 
 Figure 23. Clock and Reset Timing
 
@@ -3019,10 +3019,10 @@ Table 34 and Figure 24 show the relationship between power supply startup and pr
 
 Figure 24. Power-Up Reset Timing
 
-| Parameter          | Parameter                                                                                                                                           | Min         | Max   | Unit   |
-|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------|-------------|-------|--------|
-| Timing Requirement | Timing Requirement                                                                                                                                  |             |       |        |
-| t RST_IN_PWR       | SYS_HWRST and JTG_TRST Deasserted after V DD_INT , V DD_EXT , V DD_VREG , V DD_ANA0 , V DD_ANA1 , and SYS_CLKIN are Stable and Within Specification | 11 × t CKIN |       | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirement | Timing Requirement |  |  |  |
+| t RST_IN_PWR | SYS_HWRST and JTG_TRST Deasserted after V DD_INT , V DD_EXT , V DD_VREG , V DD_ANA0 , V DD_ANA1 , and SYS_CLKIN are Stable and Within Specification | 11 × t CKIN |  | ns |
 
 <!-- image -->
 
@@ -3032,18 +3032,18 @@ Table 35 and Figure 25 show asynchronous memory read timing, related to the stat
 
 Table 35. Asynchronous Memory Read (BxMODE = b#00)
 
-| Parameter                 |                                                 | Min Max                            |                             | Unit   |
-|---------------------------|-------------------------------------------------|------------------------------------|-----------------------------|--------|
-| Timing Requirements       | Timing Requirements                             |                                    |                             |        |
-| t SDATARE                 | DATA in Setup Before SMC0_ARE High              | 8.2                                |                             | ns     |
-| t HDATARE                 | DATA in Hold After SMC0_ARE High                | 0                                  |                             | ns     |
-| t DARDYARE                | SMC0_ARDY Valid After SMC0_ARE Low 1, 2         |                                    | (RAT - 2.5) × t SCLK - 17.5 | ns     |
-| Switching Characteristics | Switching Characteristics                       |                                    |                             |        |
-| t ADDRARE                 | SMC0_Ax/SMC0_AMSx Assertion Before              | (PREST + RST + PREAT) × t SCLK - 3 |                             | ns     |
-| t AOEARE                  | SMC0_AOE Assertion Before SMC0_ARE Low          | (RST + PREAT) × t SCLK - 3         |                             | ns     |
-| t HARE                    | Output 4 Hold After SMC0_ARE High 5             | RHT × t SCLK -2                    |                             | ns     |
-| t WARE                    | SMC0_ARE Active Low Width 6                     | RAT × t SCLK - 2                   |                             | ns     |
-| t DAREARDY                | SMC0_ARE High Delay After SMC0_ARDY Assertion 1 | 2.5 × t SCLK                       | 3.5 × t SCLK + 17.5         | ns     |
+| Parameter |  | Min Max |  | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SDATARE | DATA in Setup Before SMC0_ARE High | 8.2 |  | ns |
+| t HDATARE | DATA in Hold After SMC0_ARE High | 0 |  | ns |
+| t DARDYARE | SMC0_ARDY Valid After SMC0_ARE Low 1, 2 |  | (RAT - 2.5) × t SCLK - 17.5 | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t ADDRARE | SMC0_Ax/SMC0_AMSx Assertion Before | (PREST + RST + PREAT) × t SCLK - 3 |  | ns |
+| t AOEARE | SMC0_AOE Assertion Before SMC0_ARE Low | (RST + PREAT) × t SCLK - 3 |  | ns |
+| t HARE | Output 4 Hold After SMC0_ARE High 5 | RHT × t SCLK -2 |  | ns |
+| t WARE | SMC0_ARE Active Low Width 6 | RAT × t SCLK - 2 |  | ns |
+| t DAREARDY | SMC0_ARE High Delay After SMC0_ARDY Assertion 1 | 2.5 × t SCLK | 3.5 × t SCLK + 17.5 | ns |
 
 Figure 25. Asynchronous Read
 
@@ -3059,14 +3059,14 @@ Table 36 and Figure 26 show asynchronous flash memory read timing, related to th
 
 ## Table 36. Asynchronous Flash Read
 
-| Parameter                 | Min                                                         | Max                | Unit   |
-|---------------------------|-------------------------------------------------------------|--------------------|--------|
-| Switching Characteristics | Switching Characteristics                                   |                    |        |
-| t AMSADV                  | SMC0_Ax (Address)/SMC0_AMSx Assertion Before SMC0_AOE Low 1 | PREST × t SCLK - 2 | ns     |
-| t WADV                    | SMC0_AOE Active Low Width 2                                 | RST × t SCLK - 3   | ns     |
-| t DADVARE                 | SMC0_ARE Low Delay From SMC0_AOE High 3                     | PREAT × t SCLK - 3 | ns     |
-| t HARE                    | Output 4 Hold After SMC0_ARE High 5                         | RHT × t SCLK - 2   | ns     |
-| t WARE 6                  | SMC0_ARE Active Low Width 7                                 | RAT × t SCLK - 2   | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |
+| t AMSADV | SMC0_Ax (Address)/SMC0_AMSx Assertion Before SMC0_AOE Low 1 | PREST × t SCLK - 2 | ns |
+| t WADV | SMC0_AOE Active Low Width 2 | RST × t SCLK - 3 | ns |
+| t DADVARE | SMC0_ARE Low Delay From SMC0_AOE High 3 | PREAT × t SCLK - 3 | ns |
+| t HARE | Output 4 Hold After SMC0_ARE High 5 | RHT × t SCLK - 2 | ns |
+| t WARE 6 | SMC0_ARE Active Low Width 7 | RAT × t SCLK - 2 | ns |
 
 Figure 26. Asynchronous Flash Read
 
@@ -3078,14 +3078,14 @@ Table 37 and Figure 27 show asynchronous memory page mode read timing, related t
 
 Table 37. Asynchronous Page Mode Read
 
-| Parameter                 | Min                                                                |                                          | Unit   |
-|---------------------------|--------------------------------------------------------------------|------------------------------------------|--------|
-| Switching Characteristics | Switching Characteristics                                          |                                          |        |
-| t AV                      | SMC0_Ax (Address) Valid for First Address Min Width 1              | (PREST + RST + PREAT + RAT) × t SCLK - 2 | ns     |
-| t AV1                     | SMC0_Ax (Address) Valid for Subsequent SMC0_Ax (Address) Min Width | PGWS×t SCLK - 2                          | ns     |
-| t WADV                    | SMC0_AOE Active Low Width 2                                        | RST × t SCLK - 3                         | ns     |
-| t HARE                    | Output 3 Hold After SMC0_ARE High 4                                | RHT × t SCLK - 2                         | ns     |
-| t WARE 5                  | SMC0_ARE Active Low Width 6                                        | RAT × t SCLK - 2                         | ns     |
+| Parameter | Min |  | Unit |
+| - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |
+| t AV | SMC0_Ax (Address) Valid for First Address Min Width 1 | (PREST + RST + PREAT + RAT) × t SCLK - 2 | ns |
+| t AV1 | SMC0_Ax (Address) Valid for Subsequent SMC0_Ax (Address) Min Width | PGWS×t SCLK - 2 | ns |
+| t WADV | SMC0_AOE Active Low Width 2 | RST × t SCLK - 3 | ns |
+| t HARE | Output 3 Hold After SMC0_ARE High 4 | RHT × t SCLK - 2 | ns |
+| t WARE 5 | SMC0_ARE Active Low Width 6 | RAT × t SCLK - 2 | ns |
 
 Figure 27. Asynchronous Page Mode Read
 
@@ -3101,17 +3101,17 @@ Table 38 and Figure 28 show asynchronous memory write timing, related to the sta
 
 ## Table 38. Asynchronous Memory Write (BxMODE = b#00)
 
-| Parameter    | Min                                               | Max                                  | Unit   |
-|--------------|---------------------------------------------------|--------------------------------------|--------|
-| Timing       | Requirement                                       |                                      |        |
-| t DARDYAWE 1 | SMC0_ARDY Valid After SMC0_AWE Low 2              | (WAT - 2.5) × t SCLK - 17.5          | ns     |
-| Switching    | Characteristics                                   |                                      |        |
-| t ENDAT      | DATA Enable After SMC0_AMSx Assertion             | -3                                   | ns     |
-| t DDAT       | DATA Disable After SMC0_AMSx Deassertion          | 3                                    | ns     |
-| t AMSAWE     | SMC0_Ax/SMC0_AMSx Assertion Before SMC0_AWE Low 3 | (PREST + WST + PREAT) × t SCLK - 6.4 | ns     |
-| t HAWE       | Output 4 Hold After SMC0_AWE High 5               | WHT×t SCLK - 2                       | ns     |
-| t WAWE 6     | SMC0_AWE Active Low Width 2                       | WAT × t SCLK - 2                     | ns     |
-| t DAWEARDY 1 | SMC0_AWE High Delay After SMC0_ARDY Assertion 2.5 | × t SCLK 3.5 × t SCLK + 17.5         | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing | Requirement |  |  |
+| t DARDYAWE 1 | SMC0_ARDY Valid After SMC0_AWE Low 2 | (WAT - 2.5) × t SCLK - 17.5 | ns |
+| Switching | Characteristics |  |  |
+| t ENDAT | DATA Enable After SMC0_AMSx Assertion | -3 | ns |
+| t DDAT | DATA Disable After SMC0_AMSx Deassertion | 3 | ns |
+| t AMSAWE | SMC0_Ax/SMC0_AMSx Assertion Before SMC0_AWE Low 3 | (PREST + WST + PREAT) × t SCLK - 6.4 | ns |
+| t HAWE | Output 4 Hold After SMC0_AWE High 5 | WHT×t SCLK - 2 | ns |
+| t WAWE 6 | SMC0_AWE Active Low Width 2 | WAT × t SCLK - 2 | ns |
+| t DAWEARDY 1 | SMC0_AWE High Delay After SMC0_ARDY Assertion 2.5 | × t SCLK 3.5 × t SCLK + 17.5 | ns |
 
 4
 
@@ -3131,14 +3131,14 @@ Table 39 and Figure 29 show asynchronous flash memory write timing, related to t
 
 ## Table 39. Asynchronous Flash Write
 
-| Parameter   | Min                                               | Max                  | Unit   |
-|-------------|---------------------------------------------------|----------------------|--------|
-| Switching   | Characteristics                                   |                      |        |
-| t AMSADV    | SMC0_Ax/SMC0_AMSx Assertion Before SMC0_AOE Low 1 | PREST × t SCLK - 2   | ns     |
-| t DADVAWE   | SMC0_AWE Low Delay From SMC0_AOE High 2           | PREAT × t SCLK - 6.2 | ns     |
-| t WADV      | SMC0_AOE Active Low Width 3                       | WST × t SCLK - 3     | ns     |
-| t HAWE      | Output 4 Hold After SMC0_AWE High 5               | WHT×t SCLK - 2       | ns     |
-| t WAWE 6    | SMC0_AWE Active Low Width 7                       | WAT × t SCLK - 2     | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Switching | Characteristics |  |  |
+| t AMSADV | SMC0_Ax/SMC0_AMSx Assertion Before SMC0_AOE Low 1 | PREST × t SCLK - 2 | ns |
+| t DADVAWE | SMC0_AWE Low Delay From SMC0_AOE High 2 | PREAT × t SCLK - 6.2 | ns |
+| t WADV | SMC0_AOE Active Low Width 3 | WST × t SCLK - 3 | ns |
+| t HAWE | Output 4 Hold After SMC0_AWE High 5 | WHT×t SCLK - 2 | ns |
+| t WAWE 6 | SMC0_AWE Active Low Width 7 | WAT × t SCLK - 2 | ns |
 
 Figure 29. Asynchronous Flash Write
 
@@ -3150,10 +3150,10 @@ Table 40 describes timing that applies to all memory accesses, related to the st
 
 ## Table 40. All Accesses
 
-| Parameter                       | Min                    | Max   | Unit   |
-|---------------------------------|------------------------|-------|--------|
-| Switching Characteristic        |                        |       |        |
-| t TURN SMC0_AMSx Inactive Width | (IT + TT) × t SCLK - 2 |       | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Switching Characteristic |  |  |  |
+| t TURN SMC0_AMSx Inactive Width | (IT + TT) × t SCLK - 2 |  | ns |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -3175,37 +3175,37 @@ When internally generated, the programmed SPORT clock (fSPTCLKPROG) frequency in
 
 Table 41. Serial Ports-External Clock
 
-| Parameter                 |                                                                                                | Min                   |   Max | Unit   |
-|---------------------------|------------------------------------------------------------------------------------------------|-----------------------|-------|--------|
-| Timing Requirements       | Timing Requirements                                                                            |                       |       |        |
-| t SFSE                    | Frame Sync Setup Before SPT_CLK (ExternallyGeneratedFrameSyncineitherTransmitorReceive Mode) 1 | 2                     |       | ns     |
-| t HFSE                    | Frame Sync Hold After SPT_CLK (ExternallyGeneratedFrameSyncineitherTransmitorReceive Mode) 1   | 2.7                   |       | ns     |
-| t SDRE                    | Receive Data Setup Before Receive SPT_CLK 1                                                    | 2                     |       | ns     |
-| t HDRE                    | Receive Data Hold After SPT_CLK 1                                                              | 2.7                   |       | ns     |
-| t SCLKW                   | SPT_CLK Width 2                                                                                | 0.5 × t SPTCLKEXT - 1 |       | ns     |
-| t SPTCLK                  | SPT_CLK Period 2                                                                               | t SPTCLKEXT - 1       |       | ns     |
-| Switching Characteristics | Switching Characteristics                                                                      |                       |       |        |
-| t DFSE                    | Frame Sync Delay After SPT_CLK (InternallyGeneratedFrameSyncineitherTransmitorReceive Mode) 3  |                       |  14.5 | ns     |
-| t HOFSE                   | Frame Sync Hold After SPT_CLK (InternallyGeneratedFrameSyncineitherTransmitorReceive Mode) 3   | 2                     |       | ns     |
-| t DDTE                    | Transmit Data Delay After Transmit SPT_CLK 3                                                   |                       |    14 | ns     |
-| t HDTE                    | Transmit Data Hold After Transmit SPT_CLK 3                                                    | 2                     |       | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SFSE | Frame Sync Setup Before SPT_CLK (ExternallyGeneratedFrameSyncineitherTransmitorReceive Mode) 1 | 2 |  | ns |
+| t HFSE | Frame Sync Hold After SPT_CLK (ExternallyGeneratedFrameSyncineitherTransmitorReceive Mode) 1 | 2.7 |  | ns |
+| t SDRE | Receive Data Setup Before Receive SPT_CLK 1 | 2 |  | ns |
+| t HDRE | Receive Data Hold After SPT_CLK 1 | 2.7 |  | ns |
+| t SCLKW | SPT_CLK Width 2 | 0.5 × t SPTCLKEXT - 1 |  | ns |
+| t SPTCLK | SPT_CLK Period 2 | t SPTCLKEXT - 1 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DFSE | Frame Sync Delay After SPT_CLK (InternallyGeneratedFrameSyncineitherTransmitorReceive Mode) 3 |  | 14.5 | ns |
+| t HOFSE | Frame Sync Hold After SPT_CLK (InternallyGeneratedFrameSyncineitherTransmitorReceive Mode) 3 | 2 |  | ns |
+| t DDTE | Transmit Data Delay After Transmit SPT_CLK 3 |  | 14 | ns |
+| t HDTE | Transmit Data Hold After Transmit SPT_CLK 3 | 2 |  | ns |
 
 Table 42. Serial Ports-Internal Clock
 
-| Parameter                 |                                                                                                        | Min                    |   Max | Unit   |
-|---------------------------|--------------------------------------------------------------------------------------------------------|------------------------|-------|--------|
-| Timing Requirements       | Timing Requirements                                                                                    |                        |       |        |
-| t SFSI                    | Frame Sync Setup Before SPT_CLK (Externally Generated Frame Sync in either Transmit or Receive Mode) 1 | 12                     |       | ns     |
-| t HFSI                    | Frame Sync Hold After SPT_CLK (Externally Generated Frame Sync in either Transmit or Receive Mode) 1   | -0.5                   |       | ns     |
-| t SDRI                    | Receive Data Setup Before SPT_CLK 1                                                                    | 3.4                    |       | ns     |
-| t HDRI                    | Receive Data Hold After SPT_CLK 1                                                                      | 1.5                    |       | ns     |
-| Switching Characteristics | Switching Characteristics                                                                              |                        |       |        |
-| t DFSI                    | Frame Sync Delay After SPT_CLK (Internally Generated Frame Sync in Transmit or Receive Mode) 2         |                        |   3.5 | ns     |
-| t HOFSI                   | Frame Sync Hold After SPT_CLK (Internally Generated Frame Sync in Transmit or Receive Mode) 2          | -1                     |       | ns     |
-| t DDTI                    | Transmit Data Delay After SPT_CLK 2                                                                    |                        |   3.5 | ns     |
-| t HDTI                    | Transmit Data Hold After SPT_CLK 2                                                                     | -1.25                  |       | ns     |
-| t SCLKIW                  | SPT_CLK Width 3                                                                                        | 0.5 × t SPTCLKPROG - 1 |       | ns     |
-| t SPTCLK                  | SPT_CLK Period 3                                                                                       | t SPTCLKPROG - 1       |       | ns     |
+| Parameter |  | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SFSI | Frame Sync Setup Before SPT_CLK (Externally Generated Frame Sync in either Transmit or Receive Mode) 1 | 12 |  | ns |
+| t HFSI | Frame Sync Hold After SPT_CLK (Externally Generated Frame Sync in either Transmit or Receive Mode) 1 | -0.5 |  | ns |
+| t SDRI | Receive Data Setup Before SPT_CLK 1 | 3.4 |  | ns |
+| t HDRI | Receive Data Hold After SPT_CLK 1 | 1.5 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DFSI | Frame Sync Delay After SPT_CLK (Internally Generated Frame Sync in Transmit or Receive Mode) 2 |  | 3.5 | ns |
+| t HOFSI | Frame Sync Hold After SPT_CLK (Internally Generated Frame Sync in Transmit or Receive Mode) 2 | -1 |  | ns |
+| t DDTI | Transmit Data Delay After SPT_CLK 2 |  | 3.5 | ns |
+| t HDTI | Transmit Data Hold After SPT_CLK 2 | -1.25 |  | ns |
+| t SCLKIW | SPT_CLK Width 3 | 0.5 × t SPTCLKPROG - 1 |  | ns |
+| t SPTCLK | SPT_CLK Period 3 | t SPTCLKPROG - 1 |  | ns |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -3217,13 +3217,13 @@ Figure 30. Serial Ports
 
 Table 43. Serial Ports-Enable and Three-State
 
-| Parameter                 | Min                                           |   Max | Unit   |
-|---------------------------|-----------------------------------------------|-------|--------|
-| Switching Characteristics | Switching Characteristics                     |       |        |
-| t DDTEN                   | Data Enable from External Transmit SPT_CLK 1  |     1 | ns     |
-| t DDTTE                   | Data Disable from External Transmit SPT_CLK 1 |    14 | ns     |
-| t DDTIN                   | Data Enable from Internal Transmit SPT_CLK 1  |    -1 | ns     |
-| t DDTTI                   | Data Disable from Internal Transmit SPT_CLK 1 |   2.8 | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |
+| t DDTEN | Data Enable from External Transmit SPT_CLK 1 | 1 | ns |
+| t DDTTE | Data Disable from External Transmit SPT_CLK 1 | 14 | ns |
+| t DDTIN | Data Enable from Internal Transmit SPT_CLK 1 | -1 | ns |
+| t DDTTI | Data Disable from Internal Transmit SPT_CLK 1 | 2.8 | ns |
 
 Figure 31. Serial Ports-Enable and Three-State
 
@@ -3237,13 +3237,13 @@ The SPT\_TDV output signal becomes active in SPORT multichannel mode. During tra
 
 Table 44. Serial Ports-Transmit Data Valid (TDV)
 
-| Parameter                 | Parameter                                                    |   Min |   Max | Unit   |
-|---------------------------|--------------------------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                                    |       |       |        |
-| t DRDVEN                  | Data-Valid Enable Delay from Drive Edge of External Clock 1  |     2 |       | ns     |
-| t DFDVEN                  | Data-Valid Disable Delay from Drive Edge of External Clock 1 |       |    14 | ns     |
-| t DRDVIN                  | Data-Valid Enable Delay from Drive Edge of Internal Clock 1  |    -1 |       | ns     |
-| t DFDVIN                  | Data-Valid Disable Delay from Drive Edge of Internal Clock 1 |       |   3.5 | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DRDVEN | Data-Valid Enable Delay from Drive Edge of External Clock 1 | 2 |  | ns |
+| t DFDVEN | Data-Valid Disable Delay from Drive Edge of External Clock 1 |  | 14 | ns |
+| t DRDVIN | Data-Valid Enable Delay from Drive Edge of Internal Clock 1 | -1 |  | ns |
+| t DFDVIN | Data-Valid Disable Delay from Drive Edge of Internal Clock 1 |  | 3.5 | ns |
 
 SPT\_CLK
 
@@ -3267,11 +3267,11 @@ tDFDVEN
 
 Table 45. Serial Ports-External Late Frame Sync
 
-| Parameter                 | Parameter                                                                                                                |   Min |   Max | Unit   |
-|---------------------------|--------------------------------------------------------------------------------------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                                                                                                |       |       |        |
-| t DDTLFSE                 | Dataand Data-Valid Enable Delay from Late External Transmit FrameSyncor External Receive Frame Sync with MCE = 1,MFD=0 1 |       |    14 | ns     |
-| t DDTENFS                 | Data Enable for MCE = 1,MFD=0 1                                                                                          |   0.5 |       | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DDTLFSE | Dataand Data-Valid Enable Delay from Late External Transmit FrameSyncor External Receive Frame Sync with MCE = 1,MFD=0 1 |  | 14 | ns |
+| t DDTENFS | Data Enable for MCE = 1,MFD=0 1 | 0.5 |  | ns |
 
 Figure 33. External Late Frame Sync
 
@@ -3298,20 +3298,20 @@ Table 46 and Figure 34 describe serial peripheral interface (SPI) port master op
 
 Table 46. Serial Peripheral Interface (SPI) Port-Master Timing
 
-| Parameter                 |                                                                                                   | Min                                           | Unit   |
-|---------------------------|---------------------------------------------------------------------------------------------------|-----------------------------------------------|--------|
-| Timing Requirements       | Timing Requirements                                                                               |                                               |        |
-| t SSPIDM                  | Data Input Valid to SPI_CLK Edge (Data Input Setup)                                               | 3.2                                           | ns     |
-| t HSPIDM                  | SPI_CLK Sampling Edge to Data Input Invalid                                                       | 1.3                                           | ns     |
-| Switching Characteristics | Switching Characteristics                                                                         |                                               |        |
-| t SDSCIM                  | SPI_SEL low to First SPI_CLK Edge for CPHA = 1 1                                                  | [t SCLK - 2] or [18]                          | ns     |
-| t SPICHM                  | SPI_CLK High Period 2                                                                             | 0.5 × t SPICLKPROG - 1                        | ns     |
-| t SPICLM                  | SPI_CLK Low Period 2                                                                              | 0.5 × t SPICLKPROG - 1                        | ns     |
-| t SPICLK                  | SPI_CLK Period 2                                                                                  | t SPICLKPROG - 1                              | ns     |
-| t HDSM                    | Last SPI_CLK Edge to SPI_SEL High for CPHA = 1 1 Last SPI_CLK Edge to SPI_SEL High for CPHA = 0 1 | [1.5 × t SCLK -2] or [13] [t SCLK -2] or [18] | ns ns  |
-| t SPITDM                  | Sequential Transfer Delay 1, 3                                                                    | [t SCLK - 1] or [19]                          | ns     |
-| t DDSPIDM                 | SPI_CLK Edge to Data Out Valid (Data Out Delay)                                                   |                                               | ns     |
-| t HDSPIDM                 | SPI_CLK Edge to Data Out Invalid (Data Out Hold)                                                  | -1.5                                          | ns     |
+| Parameter |  | Min | Unit |
+| - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |
+| t SSPIDM | Data Input Valid to SPI_CLK Edge (Data Input Setup) | 3.2 | ns |
+| t HSPIDM | SPI_CLK Sampling Edge to Data Input Invalid | 1.3 | ns |
+| Switching Characteristics | Switching Characteristics |  |  |
+| t SDSCIM | SPI_SEL low to First SPI_CLK Edge for CPHA = 1 1 | [t SCLK - 2] or [18] | ns |
+| t SPICHM | SPI_CLK High Period 2 | 0.5 × t SPICLKPROG - 1 | ns |
+| t SPICLM | SPI_CLK Low Period 2 | 0.5 × t SPICLKPROG - 1 | ns |
+| t SPICLK | SPI_CLK Period 2 | t SPICLKPROG - 1 | ns |
+| t HDSM | Last SPI_CLK Edge to SPI_SEL High for CPHA = 1 1 Last SPI_CLK Edge to SPI_SEL High for CPHA = 0 1 | [1.5 × t SCLK -2] or [13] [t SCLK -2] or [18] | ns ns |
+| t SPITDM | Sequential Transfer Delay 1, 3 | [t SCLK - 1] or [19] | ns |
+| t DDSPIDM | SPI_CLK Edge to Data Out Valid (Data Out Delay) |  | ns |
+| t HDSPIDM | SPI_CLK Edge to Data Out Invalid (Data Out Hold) | -1.5 | ns |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -3335,22 +3335,22 @@ Table 47 and Figure 35 describe serial peripheral interface (SPI) port slave ope
 
 Table 47. Serial Peripheral Interface (SPI) Port-Slave Timing
 
-| Parameter                 | Parameter                                           | Min                   |   Max | Unit   |
-|---------------------------|-----------------------------------------------------|-----------------------|-------|--------|
-| Timing Requirements       | Timing Requirements                                 |                       |       |        |
-| t SPICHS                  | SPI_CLK High Period 1                               | 0.5 × t SPICLKEXT - 1 |       | ns     |
-| t SPICLS                  | SPI_CLK Low Period 1                                | 0.5 × t SPICLKEXT - 1 |       | ns     |
-| t SPICLK                  | SPI_CLK Period 1                                    | t SPICLKEXT - 1       |       | ns     |
-| t HDS                     | Last SPI_CLK Edge to SPI_SS Not Asserted            | 5                     |       | ns     |
-| t SPITDS                  | Sequential Transfer Delay                           | t SPICLK - 1          |       | ns     |
-| t SDSCI                   | SPI_SS Assertion to First SPI_CLK Edge              | 10.5                  |       | ns     |
-| t SSPID                   | Data Input Valid to SPI_CLK Edge (Data Input Setup) | 2                     |       | ns     |
-| t HSPID                   | SPI_CLK Sampling Edge to Data Input Invalid         | 1.6                   |       | ns     |
-| Switching Characteristics | Switching Characteristics                           |                       |       |        |
-| t DSOE                    | SPI_SS Assertion to Data Out Active                 | 0                     |    14 | ns     |
-| t DSDHI                   | SPI_SS Deassertion to Data High Impedance           | 0                     |  12.5 | ns     |
-| t DDSPID                  | SPI_CLK Edge to Data Out Valid (Data Out Delay)     |                       |    14 | ns     |
-| t HDSPID                  | SPI_CLK Edge to Data Out Invalid (Data Out Hold)    | 0                     |       | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SPICHS | SPI_CLK High Period 1 | 0.5 × t SPICLKEXT - 1 |  | ns |
+| t SPICLS | SPI_CLK Low Period 1 | 0.5 × t SPICLKEXT - 1 |  | ns |
+| t SPICLK | SPI_CLK Period 1 | t SPICLKEXT - 1 |  | ns |
+| t HDS | Last SPI_CLK Edge to SPI_SS Not Asserted | 5 |  | ns |
+| t SPITDS | Sequential Transfer Delay | t SPICLK - 1 |  | ns |
+| t SDSCI | SPI_SS Assertion to First SPI_CLK Edge | 10.5 |  | ns |
+| t SSPID | Data Input Valid to SPI_CLK Edge (Data Input Setup) | 2 |  | ns |
+| t HSPID | SPI_CLK Sampling Edge to Data Input Invalid | 1.6 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DSOE | SPI_SS Assertion to Data Out Active | 0 | 14 | ns |
+| t DSDHI | SPI_SS Deassertion to Data High Impedance | 0 | 12.5 | ns |
+| t DDSPID | SPI_CLK Edge to Data Out Valid (Data Out Delay) |  | 14 | ns |
+| t HDSPID | SPI_CLK Edge to Data Out Invalid (Data Out Hold) | 0 |  | ns |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -3364,11 +3364,11 @@ Figure 35. Serial Peripheral Interface (SPI) Port-Slave Timing
 
 Table 48. SPI Port-SPI\_RDY Slave Timing
 
-| Parameter                 | Parameter                                                               | Min        | Max             | Unit   |
-|---------------------------|-------------------------------------------------------------------------|------------|-----------------|--------|
-| Switching Characteristics | Switching Characteristics                                               |            |                 |        |
-| t DSPISCKRDYSR            | SPI_RDY Deassertion from Last Input SPI_CLK Edge in Slave Mode Receive  | 3 × t SCLK | 4 × t SCLK + 10 | ns     |
-| t DSPISCKRDYST            | SPI_RDY Deassertion from Last Input SPI_CLK Edge in Slave Mode Transmit | 4 × t SCLK | 5 × t SCLK + 10 | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DSPISCKRDYSR | SPI_RDY Deassertion from Last Input SPI_CLK Edge in Slave Mode Receive | 3 × t SCLK | 4 × t SCLK + 10 | ns |
+| t DSPISCKRDYST | SPI_RDY Deassertion from Last Input SPI_CLK Edge in Slave Mode Transmit | 4 × t SCLK | 5 × t SCLK + 10 | ns |
 
 <!-- image -->
 
@@ -3380,11 +3380,11 @@ Figure 37. SPI\_RDY Deassertion from Valid Input SPI\_CLK Edge in Slave Mode Tra
 
 Table 50. SPI Port-ODM Slave Mode
 
-| Parameter           | Parameter                                          |   Min |   Max | Unit   |
-|---------------------|----------------------------------------------------|-------|-------|--------|
-| Timing Requirements | Timing Requirements                                |       |       |        |
-| t HDSPIODMS         | SPI_CLK Edge to High Impedance from Data Out Valid |     0 |       | ns     |
-| t DDSPIODMS         | SPI_CLK Edge to Data Out Valid from High Impedance |       |    11 | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t HDSPIODMS | SPI_CLK Edge to High Impedance from Data Out Valid | 0 |  | ns |
+| t DDSPIODMS | SPI_CLK Edge to Data Out Valid from High Impedance |  | 11 | ns |
 
 <!-- image -->
 
@@ -3398,11 +3398,11 @@ In Figure 38 and Figure 39, the outputs can be SPI\_MOSI, SPI\_MISO, SPI\_D2, an
 
 Figure 38. ODM Master
 
-| Parameter                 | Parameter                                          |   Min |   Max | Unit   |
-|---------------------------|----------------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                          |       |       |        |
-| t HDSPIODMM               | SPI_CLK Edge to High Impedance from Data Out Valid |    -1 |       | ns     |
-| t DDSPIODMM               | SPI_CLK Edge to Data Out Valid from High Impedance |       |     6 | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t HDSPIODMM | SPI_CLK Edge to High Impedance from Data Out Valid | -1 |  | ns |
+| t DDSPIODMM | SPI_CLK Edge to Data Out Valid from High Impedance |  | 6 | ns |
 
 <!-- image -->
 
@@ -3414,16 +3414,16 @@ SPI\_RDY is used to provide flow control. The CPOL and CPHA bits are set in SPI\
 
 Table 51. SPI Port-SPI\_RDY Master Timing
 
-| Parameter                 | Parameter                                                                                                                                             | Min                             | Max                             | Unit   |
-|---------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------|---------------------------------|--------|
-| Timing Requirements       | Timing Requirements                                                                                                                                   |                                 |                                 |        |
-| t SRDYSCKM0               | Minimum Setup Time for SPI_RDY Deassertion in Master ModeBeforeLastValid SPI_CLK EdgeofValid Data Transfer to Block Subsequent Transfer with CPHA = 0 | (2 + 2 × BAUD 1 ) × t SCLK + 10 |                                 | ns     |
-| t SRDYSCKM1               | Minimum Setup Time for SPI_RDY Deassertion in Master ModeBeforeLastValid SPI_CLK EdgeofValid Data Transfer to Block Subsequent Transfer with CPHA = 1 | (2 + 2 × BAUD 1 ) × t SCLK + 10 |                                 | ns     |
-| Switching Characteristics | Switching Characteristics                                                                                                                             |                                 |                                 |        |
-| t SRDYSCKM                | Time Between Assertion of SPI_RDY by Slave and First Edge of SPI_CLK for NewSPI Transfer with CPHA/CPOL = 0 and BAUD = 0 (STOP, LEAD, LAG = 0)        | 4.5 × t SCLK                    | 5.5 × t SCLK + 10               | ns     |
-|                           | Time Between Assertion of SPI_RDY by Slave and First Edge of SPI_CLK for NewSPI Transfer with CPHA/CPOL = 1 and BAUD = 0 (STOP, LEAD, LAG = 0)        | 4 × t SCLK                      | 5 × t SCLK + 10                 | ns     |
-|                           | Time Between Assertion of SPI_RDY by Slave and First Edge of SPI_CLK for NewSPI Transfer with CPHA/CPOL = 0 and BAUD ≥ 1 (STOP, LEAD, LAG = 0)        | (1 + 1.5 × BAUD 1 ) × t SCLK    | (2+2.5×BAUD 1 )×t SCLK +10      | ns     |
-|                           | Time Between Assertion of SPI_RDY by Slave and First Edge of SPI_CLK for NewSPI Transfer with CPHA/CPOL = 1 and BAUD ≥ 1 (STOP, LEAD, LAG = 0)        | (1 + 1 × BAUD 1 ) × t SCLK      | (2 + 2 × BAUD 1 ) × t SCLK + 10 | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t SRDYSCKM0 | Minimum Setup Time for SPI_RDY Deassertion in Master ModeBeforeLastValid SPI_CLK EdgeofValid Data Transfer to Block Subsequent Transfer with CPHA = 0 | (2 + 2 × BAUD 1 ) × t SCLK + 10 |  | ns |
+| t SRDYSCKM1 | Minimum Setup Time for SPI_RDY Deassertion in Master ModeBeforeLastValid SPI_CLK EdgeofValid Data Transfer to Block Subsequent Transfer with CPHA = 1 | (2 + 2 × BAUD 1 ) × t SCLK + 10 |  | ns |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t SRDYSCKM | Time Between Assertion of SPI_RDY by Slave and First Edge of SPI_CLK for NewSPI Transfer with CPHA/CPOL = 0 and BAUD = 0 (STOP, LEAD, LAG = 0) | 4.5 × t SCLK | 5.5 × t SCLK + 10 | ns |
+|  | Time Between Assertion of SPI_RDY by Slave and First Edge of SPI_CLK for NewSPI Transfer with CPHA/CPOL = 1 and BAUD = 0 (STOP, LEAD, LAG = 0) | 4 × t SCLK | 5 × t SCLK + 10 | ns |
+|  | Time Between Assertion of SPI_RDY by Slave and First Edge of SPI_CLK for NewSPI Transfer with CPHA/CPOL = 0 and BAUD ≥ 1 (STOP, LEAD, LAG = 0) | (1 + 1.5 × BAUD 1 ) × t SCLK | (2+2.5×BAUD 1 )×t SCLK +10 | ns |
+|  | Time Between Assertion of SPI_RDY by Slave and First Edge of SPI_CLK for NewSPI Transfer with CPHA/CPOL = 1 and BAUD ≥ 1 (STOP, LEAD, LAG = 0) | (1 + 1 × BAUD 1 ) × t SCLK | (2 + 2 × BAUD 1 ) × t SCLK + 10 | ns |
 
 Figure 40. SPI\_RDY Setup Before SPI\_CLK with CPHA = 0
 
@@ -3445,10 +3445,10 @@ Figure 42. SPI\_CLK Switching Diagram after SPI\_RDY Assertion, CPHA = x
 
 Table 52. SPI Port-Memory Map Mode Timing
 
-| Parameter                | Parameter                               |   Min |   Max | Unit   |
-|--------------------------|-----------------------------------------|-------|-------|--------|
-| Switching Characteristic | Switching Characteristic                |       |       |        |
-| t ZDSPIDM                | SPI_CLK Edge to Data-Out High Impedance |    -1 |    +8 | ns     |
+| Parameter | Parameter | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristic | Switching Characteristic |  |  |  |
+| t ZDSPIDM | SPI_CLK Edge to Data-Out High Impedance | -1 | +8 | ns |
 
 <!-- image -->
 
@@ -3464,10 +3464,10 @@ Table 53 and Figure 45 describe I/O timing, related to the general-purpose ports
 
 Table 53. General-Purpose I/O Port Timing
 
-| Parameter                                            | Min        | Max   | Unit   |
-|------------------------------------------------------|------------|-------|--------|
-| Timing Requirement                                   |            |       |        |
-| t WFI General-Purpose I/O Port Pin Input Pulse Width | 2 × t SCLK |       | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirement |  |  |  |
+| t WFI General-Purpose I/O Port Pin Input Pulse Width | 2 × t SCLK |  | ns |
 
 Figure 45. General-Purpose Port Timing
 
@@ -3481,24 +3481,24 @@ Table 54, Table 55, and Figure 46 describe timer expired operations, related to 
 
 Table 54. Timer Cycle Timing (Internal Mode)
 
-| Parameter                | Min                                                      | Max                           | Unit   |
-|--------------------------|----------------------------------------------------------|-------------------------------|--------|
-| Timing Requirements      |                                                          |                               |        |
-| t WL                     | Timer Pulse Width Input Low (Measured In SCLK Cycles) 1  | 2 × t SCLK                    | ns     |
-| t WH                     | Timer Pulse Width Input High (Measured In SCLK Cycles) 1 | 2 × t SCLK                    | ns     |
-| Switching Characteristic |                                                          |                               |        |
-| t HTO                    | Timer Pulse Width Output (Measured In SCLK Cycles) 2     | t SCLK × WIDTH - 1.5 t SCLK × | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirements |  |  |  |
+| t WL | Timer Pulse Width Input Low (Measured In SCLK Cycles) 1 | 2 × t SCLK | ns |
+| t WH | Timer Pulse Width Input High (Measured In SCLK Cycles) 1 | 2 × t SCLK | ns |
+| Switching Characteristic |  |  |  |
+| t HTO | Timer Pulse Width Output (Measured In SCLK Cycles) 2 | t SCLK × WIDTH - 1.5 t SCLK × | ns |
 
 Table 55. Timer Cycle Timing (External Mode)
 
-| Parameter                |                                                            | Min Max                 | Unit                    |    |
-|--------------------------|------------------------------------------------------------|-------------------------|-------------------------|----|
-| Timing Requirements      | Timing Requirements                                        |                         |                         |    |
-| t WL                     | Timer Pulse Width Input Low (Measured In EXT_CLK Cycles) 1 | 2 × t EXT_CLK           |                         | ns |
-| t WH                     | Timer Pulse Width Input High (Measured In EXT_CLK Cycles)  | 2 × t EXT_CLK           |                         | ns |
-| t EXT_CLK                | Timer External Clock Period 2                              | t TMRCLKEXT             |                         | ns |
-| Switching Characteristic | Switching Characteristic                                   |                         |                         |    |
-| t HTO                    | Timer Pulse Width Output (Measured In EXT_CLK Cycles) 3    | t EXT_CLK × WIDTH - 1.5 | t EXT_CLK × WIDTH + 1.5 | ns |
+| Parameter |  | Min Max | Unit |  |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t WL | Timer Pulse Width Input Low (Measured In EXT_CLK Cycles) 1 | 2 × t EXT_CLK |  | ns |
+| t WH | Timer Pulse Width Input High (Measured In EXT_CLK Cycles) | 2 × t EXT_CLK |  | ns |
+| t EXT_CLK | Timer External Clock Period 2 | t TMRCLKEXT |  | ns |
+| Switching Characteristic | Switching Characteristic |  |  |  |
+| t HTO | Timer Pulse Width Output (Measured In EXT_CLK Cycles) 3 | t EXT_CLK × WIDTH - 1.5 | t EXT_CLK × WIDTH + 1.5 | ns |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -3514,10 +3514,10 @@ Table 56 and Figure 47 describe timing, related to the general-purpose counter (
 
 Figure 47. Up/Down Counter/Rotary Encoder Timing
 
-| Parameter          | Min        | Max   | Unit   |
-|--------------------|------------|-------|--------|
-| Timing Requirement |            |       |        |
-| t WCOUNT           | 2 × t SCLK |       | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirement |  |  |  |
+| t WCOUNT | 2 × t SCLK |  | ns |
 
 <!-- image -->
 
@@ -3527,13 +3527,13 @@ Table 57 and Figure 48 describe timing, related to the pulse width modulator (PW
 
 ## Table 57. PWM Timing
 
-| Parameter                 | Min                                      | Max                           | Unit   |
-|---------------------------|------------------------------------------|-------------------------------|--------|
-| Timing Requirement        |                                          |                               |        |
-| t ES                      | External Sync Pulse Width                | 2 × t SCLK                    | ns     |
-| Switching Characteristics |                                          |                               |        |
-| t DODIS                   | Output Inactive (Off) After Trip Input 1 | 15                            | ns     |
-| t DOE                     | Output Delay After External Sync 1, 2    | 2 × t SCLK + 5.5 5 × t SCLK + | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirement |  |  |  |
+| t ES | External Sync Pulse Width | 2 × t SCLK | ns |
+| Switching Characteristics |  |  |  |
+| t DODIS | Output Inactive (Off) After Trip Input 1 | 15 | ns |
+| t DOE | Output Delay After External Sync 1, 2 | 2 × t SCLK + 5.5 5 × t SCLK + | ns |
 
 Figure 48. PWM Timing
 
@@ -3549,10 +3549,10 @@ Table 58, Table 59, Figure 49, and Figure 50 describe heightened-precision pulse
 
 ## Table 58. PWM-Heightened-Precision Mode, Output Pulse
 
-| Parameter                              | Min                         | Max                         | Unit   |
-|----------------------------------------|-----------------------------|-----------------------------|--------|
-| Switching Characteristic               |                             |                             |        |
-| t HPWMW HP-PWM Output Pulse Width 1, 2 | (N + m×0.25) × t SCLK - 0.5 | (N + m×0.25) × t SCLK + 0.5 | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Switching Characteristic |  |  |  |
+| t HPWMW HP-PWM Output Pulse Width 1, 2 | (N + m×0.25) × t SCLK - 0.5 | (N + m×0.25) × t SCLK + 0.5 | ns |
 
 Figure 49. PWM Heightened-Precision Mode Timing, Output Pulse
 
@@ -3560,10 +3560,10 @@ Figure 49. PWM Heightened-Precision Mode Timing, Output Pulse
 
 Table 59. PWM-Heightened-Precision Mode, Output Skew
 
-| Parameter                  | Min   |   Max | Unit   |
-|----------------------------|-------|-------|--------|
-| Switching Characteristic   |       |       |        |
-| t HPWMS HP-PWM Output Skew |       |   1.0 | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Switching Characteristic |  |  |  |
+| t HPWMS HP-PWM Output Skew |  | 1.0 | ns |
 
 Figure 50. PWM Heightened-Precision Mode Timing, Output Skew
 
@@ -3591,13 +3591,13 @@ Table 60 through Table 62 and Figure 51 through Figure 53 describe the 10/100 Et
 
 ## Table 60. 10/100 Ethernet MAC Controller (EMAC) Timing: RMII Receive Signal
 
-| Parameter 1         |                                                                 | Min Max           | Unit              |    |
-|---------------------|-----------------------------------------------------------------|-------------------|-------------------|----|
-| Timing Requirements | Timing Requirements                                             |                   |                   |    |
-| t REFCLK            | ETHx_REFCLK Period 2                                            | t REFCLKEXT -1%   |                   | ns |
-| t REFCLKW           | ETHx_REFCLK Width 2                                             | t REFCLKEXT × 35% | t REFCLKEXT × 65% | ns |
-| t REFCLKIS          | Rx Input Valid to RMII ETHx_REFCLK Rising Edge (Data In Setup)  | 4                 |                   | ns |
-| t REFCLKIH          | RMII ETHx_REFCLK Rising Edge to Rx Input Invalid (Data In Hold) | 2.0               |                   | ns |
+| Parameter 1 |  | Min Max | Unit |  |
+| - | - | - | - | - |
+| Timing Requirements | Timing Requirements |  |  |  |
+| t REFCLK | ETHx_REFCLK Period 2 | t REFCLKEXT -1% |  | ns |
+| t REFCLKW | ETHx_REFCLK Width 2 | t REFCLKEXT × 35% | t REFCLKEXT × 65% | ns |
+| t REFCLKIS | Rx Input Valid to RMII ETHx_REFCLK Rising Edge (Data In Setup) | 4 |  | ns |
+| t REFCLKIH | RMII ETHx_REFCLK Rising Edge to Rx Input Invalid (Data In Hold) | 2.0 |  | ns |
 
 Figure 51. 10/100 Ethernet MAC Controller Timing: RMII Receive Signal
 
@@ -3605,11 +3605,11 @@ Figure 51. 10/100 Ethernet MAC Controller Timing: RMII Receive Signal
 
 Table 61. 10/100 Ethernet MAC Controller (EMAC) Timing: RMII Transmit Signal
 
-| Parameter 1               | Parameter 1                                                             |   Min |   Max | Unit   |
-|---------------------------|-------------------------------------------------------------------------|-------|-------|--------|
-| Switching Characteristics | Switching Characteristics                                               |       |       |        |
-| t REFCLKOV                | RMII ETHx_REFCLK Rising Edge to Transmit Output Valid (Data Out Valid)  |       |    14 | ns     |
-| t REFCLKOH                | RMII ETHx_REFCLK Rising Edge to Transmit Output Invalid (Data Out Hold) |     2 |       | ns     |
+| Parameter 1 | Parameter 1 | Min | Max | Unit |
+| - | - | - | - | - |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t REFCLKOV | RMII ETHx_REFCLK Rising Edge to Transmit Output Valid (Data Out Valid) |  | 14 | ns |
+| t REFCLKOH | RMII ETHx_REFCLK Rising Edge to Transmit Output Invalid (Data Out Hold) | 2 |  | ns |
 
 Figure 52. 10/100 Ethernet MAC Controller Timing: RMII Transmit Signal
 
@@ -3621,14 +3621,14 @@ Figure 52. 10/100 Ethernet MAC Controller Timing: RMII Transmit Signal
 
 Table 62. 10/100 Ethernet MAC Controller (EMAC) Timing: RMII Station Management
 
-| Parameter 1               | Min                                                      | Max          | Unit   |
-|---------------------------|----------------------------------------------------------|--------------|--------|
-| Timing Requirements       |                                                          |              |        |
-| t MDIOS                   | ETHx_MDIO Input Valid to ETHx_MDC Rising Edge (Setup)    | 14           | ns     |
-| t MDCIH                   | ETHx_MDC Rising Edge to ETHx_MDIO Input Invalid (Hold)   | 0            | ns     |
-| Switching Characteristics |                                                          |              |        |
-| t MDCOV                   | ETHx_MDC Falling Edge to ETHx_MDIO Output Valid          | t SCLK + 5   | ns     |
-| t MDCOH                   | ETHx_MDC Falling Edge to ETHx_MDIO Output Invalid (Hold) | t SCLK - 2.5 | ns     |
+| Parameter 1 | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirements |  |  |  |
+| t MDIOS | ETHx_MDIO Input Valid to ETHx_MDC Rising Edge (Setup) | 14 | ns |
+| t MDCIH | ETHx_MDC Rising Edge to ETHx_MDIO Input Invalid (Hold) | 0 | ns |
+| Switching Characteristics |  |  |  |
+| t MDCOV | ETHx_MDC Falling Edge to ETHx_MDIO Output Valid | t SCLK + 5 | ns |
+| t MDCOH | ETHx_MDC Falling Edge to ETHx_MDIO Output Invalid (Hold) | t SCLK - 2.5 | ns |
 
 Figure 53. 10/100 Ethernet MAC Controller Timing: RMII Station Management
 
@@ -3644,14 +3644,14 @@ $$t SINCLKPROG 1 f SINCLKPROG - - - - - - - - - - - - - - - - - - - - - - - - - 
 
 ## Table 63. SINC Filter Timing
 
-| Parameter                 | Min                                   | Max                      | Unit   |
-|---------------------------|---------------------------------------|--------------------------|--------|
-| Timing Requirements       |                                       |                          |        |
-| t SSINC                   | SINC0_Dx Setup Before SINC0_CLKx Rise | 9                        | ns     |
-| t HSINC                   | SINC0_Dx Hold After SINC0_CLKx Rise   | 0                        | ns     |
-| Switching Characteristics |                                       |                          |        |
-| t SINCLK                  | SINC0_CLKx Period 1                   | t SINCLKPROG - 2.5       | ns     |
-| t SINCLKW                 | SINC0_CLKx Width 1                    | 0.5 × t SINCLKPROG - 2.5 | ns     |
+| Parameter | Min | Max | Unit |
+| - | - | - | - |
+| Timing Requirements |  |  |  |
+| t SSINC | SINC0_Dx Setup Before SINC0_CLKx Rise | 9 | ns |
+| t HSINC | SINC0_Dx Hold After SINC0_CLKx Rise | 0 | ns |
+| Switching Characteristics |  |  |  |
+| t SINCLK | SINC0_CLKx Period 1 | t SINCLKPROG - 2.5 | ns |
+| t SINCLKW | SINC0_CLKx Width 1 | 0.5 × t SINCLKPROG - 2.5 | ns |
 
 Figure 54. SINC Filter Timing
 
@@ -3667,11 +3667,11 @@ Figure 54. SINC Filter Timing
 
 Figure 55. Trace Timing
 
-| Parameter                 |                            | Min Max          | Unit   |
-|---------------------------|----------------------------|------------------|--------|
-| Switching Characteristics |                            |                  |        |
-| t DDTRACE                 | Data Delay After TRACE_CLK | 0.5 × t SCLK + 2 | ns     |
-| t HDTRACE                 | Data Hold After TRACE_CLK  | 0.5 × t SCLK - 2 | ns     |
+| Parameter |  | Min Max | Unit |
+| - | - | - | - |
+| Switching Characteristics |  |  |  |
+| t DDTRACE | Data Delay After TRACE_CLK | 0.5 × t SCLK + 2 | ns |
+| t HDTRACE | Data Hold After TRACE_CLK | 0.5 × t SCLK - 2 | ns |
 
 <!-- image -->
 
@@ -3683,15 +3683,15 @@ Table 65 and Figure 56 describe the serial wire debug (SWD) operations.
 
 Figure 56. Serial Wire Debug (SWD) Timing
 
-| Parameter                 |                               |   Min Max | Unit   |
-|---------------------------|-------------------------------|-----------|--------|
-| Timing Requirements       |                               |           |        |
-| t SWCLK                   | SWCLK Period                  |        20 | ns     |
-| t SSWDIO                  | SWDIO Setup Before SWCLK High |         4 | ns     |
-| t HSWDIO                  | SWDIO Hold After SWCLK High   |         4 | ns     |
-| Switching Characteristics |                               |           |        |
-| t DSWDIO                  | SWDIO Delay After SWCLK High  |      12.5 | ns     |
-| t HOSWDIO                 | SWDIO Hold After SWCLK High   |       3.5 | ns     |
+| Parameter |  | Min Max | Unit |
+| - | - | - | - |
+| Timing Requirements |  |  |  |
+| t SWCLK | SWCLK Period | 20 | ns |
+| t SSWDIO | SWDIO Setup Before SWCLK High | 4 | ns |
+| t HSWDIO | SWDIO Hold After SWCLK High | 4 | ns |
+| Switching Characteristics |  |  |  |
+| t DSWDIO | SWDIO Delay After SWCLK High | 12.5 | ns |
+| t HOSWDIO | SWDIO Hold After SWCLK High | 3.5 | ns |
 
 <!-- image -->
 
@@ -3701,18 +3701,18 @@ Table 66 and Figure 57 provide I/O timing, related to the debug interface (JTAG 
 
 ## Table 66. JTAG Emulation Port Timing
 
-| Parameter                 |                                                   |   Min Max |      | Unit   |
-|---------------------------|---------------------------------------------------|-----------|------|--------|
-| Timing Requirements       |                                                   |           |      |        |
-| t TCK                     | JTG_TCK Period                                    |        20 |      | ns     |
-| t STAP                    | JTG_TDI, JTG_TMS Setup Before JTG_TCK High        |         4 |      | ns     |
-| t HTAP                    | JTG_TDI, JTG_TMS Hold After JTG_TCK High          |         4 |      | ns     |
-| t SSYS                    | System Inputs Setup Before JTG_TCK High 1         |        12 |      | ns     |
-| t HSYS                    | System Inputs Hold After JTG_TCK High 1           |         5 |      | ns     |
-| t TRSTW                   | JTG_TRST Pulse Width (Measured in JTG_TCK cycles) |         4 |      | t TCK  |
-| Switching Characteristics | Switching Characteristics                         |           |      |        |
-| t DTDO                    | JTG_TDO Delay from JTG_TCK Low                    |           | 13.5 | ns     |
-| t DSYS                    | System Outputs Delay After JTG_TCK Low 3          |           |   17 | ns     |
+| Parameter |  | Min Max |  | Unit |
+| - | - | - | - | - |
+| Timing Requirements |  |  |  |  |
+| t TCK | JTG_TCK Period | 20 |  | ns |
+| t STAP | JTG_TDI, JTG_TMS Setup Before JTG_TCK High | 4 |  | ns |
+| t HTAP | JTG_TDI, JTG_TMS Hold After JTG_TCK High | 4 |  | ns |
+| t SSYS | System Inputs Setup Before JTG_TCK High 1 | 12 |  | ns |
+| t HSYS | System Inputs Hold After JTG_TCK High 1 | 5 |  | ns |
+| t TRSTW | JTG_TRST Pulse Width (Measured in JTG_TCK cycles) | 4 |  | t TCK |
+| Switching Characteristics | Switching Characteristics |  |  |  |
+| t DTDO | JTG_TDO Delay from JTG_TCK Low |  | 13.5 | ns |
+| t DSYS | System Outputs Delay After JTG_TCK Low 3 |  | 17 | ns |
 
 Figure 57. JTAG Emulation Port Timing
 
@@ -3818,39 +3818,39 @@ Note that the thermal characteristics values provided in Table 67, Table 68, and
 
 Table 67. Thermal Characteristics (120-Lead LQFP)
 
-| Parameter   | Conditions            |   Typical | Unit   |
-|-------------|-----------------------|-----------|--------|
-| θ JA        | 0 linear m/s air flow |      21.5 | °C/W   |
-| θ JA        | 1 linear m/s air flow |      19.2 | °C/W   |
-| θ JA        | 2 linear m/s air flow |      18.4 | °C/W   |
-| θ JC        |                       |      9.29 | °C/W   |
-| Ψ JT        | 0 linear m/s air flow |      0.25 | °C/W   |
-| Ψ JT        | 1 linear m/s air flow |      0.40 | °C/W   |
-| Ψ JT        | 2 linear m/s air flow |      0.56 | °C/W   |
+| Parameter | Conditions | Typical | Unit |
+| - | - | - | - |
+| θ JA | 0 linear m/s air flow | 21.5 | °C/W |
+| θ JA | 1 linear m/s air flow | 19.2 | °C/W |
+| θ JA | 2 linear m/s air flow | 18.4 | °C/W |
+| θ JC |  | 9.29 | °C/W |
+| Ψ JT | 0 linear m/s air flow | 0.25 | °C/W |
+| Ψ JT | 1 linear m/s air flow | 0.40 | °C/W |
+| Ψ JT | 2 linear m/s air flow | 0.56 | °C/W |
 
 Table 68. Thermal Characteristics (176-Lead LQFP)
 
-| Parameter   | Conditions            |   Typical | Unit   |
-|-------------|-----------------------|-----------|--------|
-| θ JA        | 0 linear m/s air flow |      21.5 | °C/W   |
-| θ JA        | 1 linear m/s air flow |      19.3 | °C/W   |
-| θ JA        | 2 linear m/s air flow |      18.5 | °C/W   |
-| θ JC        |                       |      9.24 | °C/W   |
-| Ψ JT        | 0 linear m/s air flow |      0.25 | °C/W   |
-| Ψ JT        | 1 linear m/s air flow |      0.37 | °C/W   |
-| Ψ JT        | 2 linear m/s air flow |      0.48 | °C/W   |
+| Parameter | Conditions | Typical | Unit |
+| - | - | - | - |
+| θ JA | 0 linear m/s air flow | 21.5 | °C/W |
+| θ JA | 1 linear m/s air flow | 19.3 | °C/W |
+| θ JA | 2 linear m/s air flow | 18.5 | °C/W |
+| θ JC |  | 9.24 | °C/W |
+| Ψ JT | 0 linear m/s air flow | 0.25 | °C/W |
+| Ψ JT | 1 linear m/s air flow | 0.37 | °C/W |
+| Ψ JT | 2 linear m/s air flow | 0.48 | °C/W |
 
 Table 69. Thermal Characteristics (212-Ball BGA)
 
-| Parameter   | Conditions            |   Typical | Unit   |
-|-------------|-----------------------|-----------|--------|
-| θ JA        | 0 linear m/s air flow |      30.0 | °C/W   |
-| θ JA        | 1 linear m/s air flow |      27.5 | °C/W   |
-| θ JA        | 2 linear m/s air flow |      26.5 | °C/W   |
-| θ JC        |                       |       9.2 | °C/W   |
-| Ψ JT        | 0 linear m/s air flow |      0.15 | °C/W   |
-| Ψ JT        | 1 linear m/s air flow |      0.24 | °C/W   |
-| Ψ JT        | 2 linear m/s air flow |      0.27 | °C/W   |
+| Parameter | Conditions | Typical | Unit |
+| - | - | - | - |
+| θ JA | 0 linear m/s air flow | 30.0 | °C/W |
+| θ JA | 1 linear m/s air flow | 27.5 | °C/W |
+| θ JA | 2 linear m/s air flow | 26.5 | °C/W |
+| θ JC |  | 9.2 | °C/W |
+| Ψ JT | 0 linear m/s air flow | 0.15 | °C/W |
+| Ψ JT | 1 linear m/s air flow | 0.24 | °C/W |
+| Ψ JT | 2 linear m/s air flow | 0.27 | °C/W |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -3860,39 +3860,39 @@ Table 70 lists the 120-lead LQFP package by lead number and Table 71 lists the 1
 
 Table 70. ADSP-CM403F120-Lead LQFP Lead Assignments (Numerical by Lead Number)
 
-|   Lead No. | PinName       |   Lead No. | PinName       |   Lead No. | PinName    |   Lead No. | PinName    |
-|------------|---------------|------------|---------------|------------|------------|------------|------------|
-|          1 | PA_13         |         32 | JTG_TRST      |         63 | ADC1_VIN05 |         94 | DAC0_VOUT  |
-|          2 | VDD_EXT       |         33 | JTG_TDO/SWO   |         64 | ADC1_VIN06 |         95 | VDD_EXT    |
-|          3 | PA_12         |         34 | JTG_TMS/SWDIO |         65 | ADC1_VIN07 |         96 | VDD_INT    |
-|          4 | PA_11         |         35 | PC_07         |         66 | ADC1_VIN08 |         97 | VDD_EXT    |
-|          5 | PA_10         |         36 | VDD_EXT       |         67 | ADC1_VIN09 |         98 | GND        |
-|          6 | PA_09         |         37 | PC_06         |         68 | ADC1_VIN10 |         99 | SYS_NMI    |
-|          7 | PA_08         |         38 | PC_05         |         69 | ADC1_VIN11 |        100 | VDD_EXT    |
-|          8 | PA_07         |         39 | PC_04         |         70 | VDD_ANA1   |        101 | VDD_EXT    |
-|          9 | VDD_EXT       |         40 | PC_03         |         71 | GND_ANA1   |        102 | PB_10      |
-|         10 | PA_06         |         41 | PC_02         |         72 | BYP_A1     |        103 | PB_08      |
-|         11 | PA_05         |         42 | PC_01         |         73 | VREF1      |        104 | PB_09      |
-|         12 | PA_04         |         43 | VDD_EXT       |         74 | GND_VREF1  |        105 | PB_06      |
-|         13 | PA_03         |         44 | VDD_INT       |         75 | REFCAP     |        106 | PB_07      |
-|         14 | PA_02         |         45 | PC_00         |         76 | GND_VREF0  |        107 | PB_05      |
-|         15 | PA_01         |         46 | PB_14         |         77 | VREF0      |        108 | VDD_INT    |
-|         16 | VDD_INT       |         47 | PB_15         |         78 | BYP_A0     |        109 | VDD_EXT    |
-|         17 | VDD_EXT       |         48 | PB_13         |         79 | GND_ANA0   |        110 | PB_04      |
-|         18 | SYS_RESOUT    |         49 | VDD_EXT       |         80 | VDD_ANA0   |        111 | PB_03      |
-|         19 | PA_00         |         50 | PB_11         |         81 | ADC0_VIN11 |        112 | PB_02      |
-|         20 | SYS_FAULT     |         51 | PB_12         |         82 | ADC0_VIN10 |        113 | PB_01      |
-|         21 | SYS_HWRST     |         52 | GND           |         83 | ADC0_VIN09 |        114 | PB_00      |
-|         22 | VDD_EXT       |         53 | VDD_EXT       |         84 | ADC0_VIN08 |        115 | PA_15      |
-|         23 | SYS_XTAL      |         54 | VDD_INT       |         85 | ADC0_VIN07 |        116 | VDD_EXT    |
-|         24 | SYS_CLKIN     |         55 | BYP_D0        |         86 | ADC0_VIN06 |        117 | PA_14      |
-|         25 | VREG_BASE     |         56 | DAC1_VOUT     |         87 | ADC0_VIN05 |        118 | SYS_CLKOUT |
-|         26 | VDD_VREG      |         57 | ADC1_VIN00    |         88 | ADC0_VIN04 |        119 | SYS_BMODE1 |
-|         27 | VDD_EXT       |         58 | ADC1_VIN01    |         89 | ADC0_VIN03 |        120 | SYS_BMODE0 |
-|         28 | TWI0_SCL      |         59 | ADC1_VIN02    |         90 | GND_ANA2   |        121 | GND        |
-|         29 | TWI0_SDA      |         60 | ADC1_VIN03    |         91 | ADC0_VIN02 |            |            |
-|         30 | JTG_TDI       |         61 | GND_ANA3      |         92 | ADC0_VIN01 |            |            |
-|         31 | JTG_TCK/SWCLK |         62 | ADC1_VIN04    |         93 | ADC0_VIN00 |            |            |
+| Lead No. | PinName | Lead No. | PinName | Lead No. | PinName | Lead No. | PinName |
+| - | - | - | - | - | - | - | - |
+| 1 | PA_13 | 32 | JTG_TRST | 63 | ADC1_VIN05 | 94 | DAC0_VOUT |
+| 2 | VDD_EXT | 33 | JTG_TDO/SWO | 64 | ADC1_VIN06 | 95 | VDD_EXT |
+| 3 | PA_12 | 34 | JTG_TMS/SWDIO | 65 | ADC1_VIN07 | 96 | VDD_INT |
+| 4 | PA_11 | 35 | PC_07 | 66 | ADC1_VIN08 | 97 | VDD_EXT |
+| 5 | PA_10 | 36 | VDD_EXT | 67 | ADC1_VIN09 | 98 | GND |
+| 6 | PA_09 | 37 | PC_06 | 68 | ADC1_VIN10 | 99 | SYS_NMI |
+| 7 | PA_08 | 38 | PC_05 | 69 | ADC1_VIN11 | 100 | VDD_EXT |
+| 8 | PA_07 | 39 | PC_04 | 70 | VDD_ANA1 | 101 | VDD_EXT |
+| 9 | VDD_EXT | 40 | PC_03 | 71 | GND_ANA1 | 102 | PB_10 |
+| 10 | PA_06 | 41 | PC_02 | 72 | BYP_A1 | 103 | PB_08 |
+| 11 | PA_05 | 42 | PC_01 | 73 | VREF1 | 104 | PB_09 |
+| 12 | PA_04 | 43 | VDD_EXT | 74 | GND_VREF1 | 105 | PB_06 |
+| 13 | PA_03 | 44 | VDD_INT | 75 | REFCAP | 106 | PB_07 |
+| 14 | PA_02 | 45 | PC_00 | 76 | GND_VREF0 | 107 | PB_05 |
+| 15 | PA_01 | 46 | PB_14 | 77 | VREF0 | 108 | VDD_INT |
+| 16 | VDD_INT | 47 | PB_15 | 78 | BYP_A0 | 109 | VDD_EXT |
+| 17 | VDD_EXT | 48 | PB_13 | 79 | GND_ANA0 | 110 | PB_04 |
+| 18 | SYS_RESOUT | 49 | VDD_EXT | 80 | VDD_ANA0 | 111 | PB_03 |
+| 19 | PA_00 | 50 | PB_11 | 81 | ADC0_VIN11 | 112 | PB_02 |
+| 20 | SYS_FAULT | 51 | PB_12 | 82 | ADC0_VIN10 | 113 | PB_01 |
+| 21 | SYS_HWRST | 52 | GND | 83 | ADC0_VIN09 | 114 | PB_00 |
+| 22 | VDD_EXT | 53 | VDD_EXT | 84 | ADC0_VIN08 | 115 | PA_15 |
+| 23 | SYS_XTAL | 54 | VDD_INT | 85 | ADC0_VIN07 | 116 | VDD_EXT |
+| 24 | SYS_CLKIN | 55 | BYP_D0 | 86 | ADC0_VIN06 | 117 | PA_14 |
+| 25 | VREG_BASE | 56 | DAC1_VOUT | 87 | ADC0_VIN05 | 118 | SYS_CLKOUT |
+| 26 | VDD_VREG | 57 | ADC1_VIN00 | 88 | ADC0_VIN04 | 119 | SYS_BMODE1 |
+| 27 | VDD_EXT | 58 | ADC1_VIN01 | 89 | ADC0_VIN03 | 120 | SYS_BMODE0 |
+| 28 | TWI0_SCL | 59 | ADC1_VIN02 | 90 | GND_ANA2 | 121 | GND |
+| 29 | TWI0_SDA | 60 | ADC1_VIN03 | 91 | ADC0_VIN02 |  |  |
+| 30 | JTG_TDI | 61 | GND_ANA3 | 92 | ADC0_VIN01 |  |  |
+| 31 | JTG_TCK/SWCLK | 62 | ADC1_VIN04 | 93 | ADC0_VIN00 |  |  |
 
 * Pin no. 121 is the GND supply (see Figure 65) for the processor; this pad must connect to GND.
 
@@ -3900,39 +3900,39 @@ Table 70. ADSP-CM403F120-Lead LQFP Lead Assignments (Numerical by Lead Number)
 
 Table 71. ADSP-CM403F 120-Lead LQFP Lead Assignments (Alphabetical by Pin Name)
 
-| PinName    |   Lead No. | PinName       |   Lead No. | PinName    |   Lead No. | PinName   |   Lead No. |
-|------------|------------|---------------|------------|------------|------------|-----------|------------|
-| ADC0_VIN00 |         93 | GND           |        121 | PB_03      |        111 | TWI0_SCL  |         28 |
-| ADC0_VIN01 |         92 | GND_ANA0      |         79 | PB_04      |        110 | TWI0_SDA  |         29 |
-| ADC0_VIN02 |         91 | GND_ANA1      |         71 | PB_05      |        107 | VDD_ANA0  |         80 |
-| ADC0_VIN03 |         89 | GND_ANA2      |         90 | PB_06      |        105 | VDD_ANA1  |         70 |
-| ADC0_VIN04 |         88 | GND_ANA3      |         61 | PB_07      |        106 | VDD_EXT   |          2 |
-| ADC0_VIN05 |         87 | GND_VREF0     |         76 | PB_08      |        103 | VDD_EXT   |          9 |
-| ADC0_VIN06 |         86 | GND_VREF1     |         74 | PB_09      |        104 | VDD_EXT   |         17 |
-| ADC0_VIN07 |         85 | JTG_TCK/SWCLK |         31 | PB_10      |        102 | VDD_EXT   |         22 |
-| ADC0_VIN08 |         84 | JTG_TDI       |         30 | PB_11      |         50 | VDD_EXT   |         27 |
-| ADC0_VIN09 |         83 | JTG_TDO/SWO   |         33 | PB_12      |         51 | VDD_EXT   |         36 |
-| ADC0_VIN10 |         82 | JTG_TMS/SWDIO |         34 | PB_13      |         48 | VDD_EXT   |         43 |
-| ADC0_VIN11 |         81 | JTG_TRST      |         32 | PB_14      |         46 | VDD_EXT   |         49 |
-| ADC1_VIN00 |         57 | PA_00         |         19 | PB_15      |         47 | VDD_EXT   |         53 |
-| ADC1_VIN01 |         58 | PA_01         |         15 | PC_00      |         45 | VDD_EXT   |         95 |
-| ADC1_VIN02 |         59 | PA_02         |         14 | PC_01      |         42 | VDD_EXT   |         97 |
-| ADC1_VIN03 |         60 | PA_03         |         13 | PC_02      |         41 | VDD_EXT   |        100 |
-| ADC1_VIN04 |         62 | PA_04         |         12 | PC_03      |         40 | VDD_EXT   |        101 |
-| ADC1_VIN05 |         63 | PA_05         |         11 | PC_04      |         39 | VDD_EXT   |        109 |
-| ADC1_VIN06 |         64 | PA_06         |         10 | PC_05      |         38 | VDD_EXT   |        116 |
-| ADC1_VIN07 |         65 | PA_07         |          8 | PC_06      |         37 | VDD_INT   |         16 |
-| ADC1_VIN08 |         66 | PA_08         |          7 | PC_07      |         35 | VDD_INT   |         44 |
-| ADC1_VIN09 |         67 | PA_09         |          6 | REFCAP     |         75 | VDD_INT   |         54 |
-| ADC1_VIN10 |         68 | PA_10         |          5 | SYS_BMODE0 |        120 | VDD_INT   |         96 |
-| ADC1_VIN11 |         69 | PA_11         |          4 | SYS_BMODE1 |        119 | VDD_INT   |        108 |
-| BYP_A0     |         78 | PA_12         |          3 | SYS_CLKIN  |         24 | VDD_VREG  |         26 |
-| BYP_A1     |         72 | PA_13         |          1 | SYS_CLKOUT |        118 | VREF0     |         77 |
-| BYP_D0     |         55 | PA_14         |        117 | SYS_FAULT  |         20 | VREF1     |         73 |
-| DAC0_VOUT  |         94 | PA_15         |        115 | SYS_HWRST  |         21 | VREG_BASE |         25 |
-| DAC1_VOUT  |         56 | PB_00         |        114 | SYS_NMI    |         99 |           |            |
-| GND        |         52 | PB_01         |        113 | SYS_RESOUT |         18 |           |            |
-| GND        |         98 | PB_02         |        112 | SYS_XTAL   |         23 |           |            |
+| PinName | Lead No. | PinName | Lead No. | PinName | Lead No. | PinName | Lead No. |
+| - | - | - | - | - | - | - | - |
+| ADC0_VIN00 | 93 | GND | 121 | PB_03 | 111 | TWI0_SCL | 28 |
+| ADC0_VIN01 | 92 | GND_ANA0 | 79 | PB_04 | 110 | TWI0_SDA | 29 |
+| ADC0_VIN02 | 91 | GND_ANA1 | 71 | PB_05 | 107 | VDD_ANA0 | 80 |
+| ADC0_VIN03 | 89 | GND_ANA2 | 90 | PB_06 | 105 | VDD_ANA1 | 70 |
+| ADC0_VIN04 | 88 | GND_ANA3 | 61 | PB_07 | 106 | VDD_EXT | 2 |
+| ADC0_VIN05 | 87 | GND_VREF0 | 76 | PB_08 | 103 | VDD_EXT | 9 |
+| ADC0_VIN06 | 86 | GND_VREF1 | 74 | PB_09 | 104 | VDD_EXT | 17 |
+| ADC0_VIN07 | 85 | JTG_TCK/SWCLK | 31 | PB_10 | 102 | VDD_EXT | 22 |
+| ADC0_VIN08 | 84 | JTG_TDI | 30 | PB_11 | 50 | VDD_EXT | 27 |
+| ADC0_VIN09 | 83 | JTG_TDO/SWO | 33 | PB_12 | 51 | VDD_EXT | 36 |
+| ADC0_VIN10 | 82 | JTG_TMS/SWDIO | 34 | PB_13 | 48 | VDD_EXT | 43 |
+| ADC0_VIN11 | 81 | JTG_TRST | 32 | PB_14 | 46 | VDD_EXT | 49 |
+| ADC1_VIN00 | 57 | PA_00 | 19 | PB_15 | 47 | VDD_EXT | 53 |
+| ADC1_VIN01 | 58 | PA_01 | 15 | PC_00 | 45 | VDD_EXT | 95 |
+| ADC1_VIN02 | 59 | PA_02 | 14 | PC_01 | 42 | VDD_EXT | 97 |
+| ADC1_VIN03 | 60 | PA_03 | 13 | PC_02 | 41 | VDD_EXT | 100 |
+| ADC1_VIN04 | 62 | PA_04 | 12 | PC_03 | 40 | VDD_EXT | 101 |
+| ADC1_VIN05 | 63 | PA_05 | 11 | PC_04 | 39 | VDD_EXT | 109 |
+| ADC1_VIN06 | 64 | PA_06 | 10 | PC_05 | 38 | VDD_EXT | 116 |
+| ADC1_VIN07 | 65 | PA_07 | 8 | PC_06 | 37 | VDD_INT | 16 |
+| ADC1_VIN08 | 66 | PA_08 | 7 | PC_07 | 35 | VDD_INT | 44 |
+| ADC1_VIN09 | 67 | PA_09 | 6 | REFCAP | 75 | VDD_INT | 54 |
+| ADC1_VIN10 | 68 | PA_10 | 5 | SYS_BMODE0 | 120 | VDD_INT | 96 |
+| ADC1_VIN11 | 69 | PA_11 | 4 | SYS_BMODE1 | 119 | VDD_INT | 108 |
+| BYP_A0 | 78 | PA_12 | 3 | SYS_CLKIN | 24 | VDD_VREG | 26 |
+| BYP_A1 | 72 | PA_13 | 1 | SYS_CLKOUT | 118 | VREF0 | 77 |
+| BYP_D0 | 55 | PA_14 | 117 | SYS_FAULT | 20 | VREF1 | 73 |
+| DAC0_VOUT | 94 | PA_15 | 115 | SYS_HWRST | 21 | VREG_BASE | 25 |
+| DAC1_VOUT | 56 | PB_00 | 114 | SYS_NMI | 99 |  |  |
+| GND | 52 | PB_01 | 113 | SYS_RESOUT | 18 |  |  |
+| GND | 98 | PB_02 | 112 | SYS_XTAL | 23 |  |  |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -3954,37 +3954,37 @@ Table 72 lists the 176-lead LQFP package by lead number and Table 73 lists the 1
 
 Table 72. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Lead Assignments (Numerical by Lead Number)
 
-|   Lead No. | PinName    |   Lead No. | PinName       |   Lead No. | PinName    |   Lead No. | PinName   |
-|------------|------------|------------|---------------|------------|------------|------------|-----------|
-|          1 | PA_13      |         46 | JTG_TRST      |         91 | PE_05      |        136 | VDD_EXT   |
-|          2 | VDD_EXT    |         47 | JTG_TDO/SWO   |         92 | PE_04      |        137 | VDD_EXT   |
-|          3 | PA_12      |         48 | JTG_TMS/SWDIO |         93 | VDD_EXT    |        138 | PD_12     |
-|          4 | PA_11      |         49 | PC_07         |         94 | VDD_INT    |        139 | PD_13     |
-|          5 | PC_15      |         50 | VDD_EXT       |         95 | BYP_D0     |        140 | PD_10     |
-|          6 | PA_10      |         51 | PC_05         |         96 | GND_ANA3   |        141 | PD_11     |
-|          7 | PC_14      |         52 | PC_06         |         97 | ADC1_VIN00 |        142 | PD_08     |
-|          8 | VDD_EXT    |         53 | PF_10         |         98 | ADC1_VIN01 |        143 | PD_09     |
-|          9 | PC_13      |         54 | PC_04         |         99 | ADC1_VIN02 |        144 | VDD_EXT   |
-|         10 | PC_11      |         55 | PF_08         |        100 | ADC1_VIN03 |        145 | PD_07     |
-|         11 | PC_12      |         56 | PF_09         |        101 | ADC1_VIN04 |        146 | PD_06     |
-|         12 | PA_09      |         57 | VDD_EXT       |        102 | ADC1_VIN05 |        147 | SMC0_AMS0 |
-|         13 | PA_08      |         58 | PF_06         |        103 | ADC1_VIN06 |        148 | SMC0_AWE  |
-|         14 | PA_07      |         59 | PF_07         |        104 | ADC1_VIN07 |        149 | SMC0_ARE  |
-|         15 | VDD_EXT    |         60 | PC_03         |        105 | VDD_ANA1   |        150 | VDD_EXT   |
-|         16 | PA_06      |         61 | PF_05         |        106 | GND_ANA1   |        151 | PB_10     |
-|         17 | PA_05      |         62 | PC_01         |        107 | BYP_A1     |        152 | PB_09     |
-|         18 | PA_04      |         63 | PC_02         |        108 | VREF1      |        153 | PB_08     |
-|         19 | PA_03      |         64 | VDD_EXT       |        109 | GND_VREF1  |        154 | PB_07     |
-|         20 | PA_02      |         65 | VDD_INT       |        110 | REFCAP     |        155 | PB_06     |
-|         21 | PA_01      |         66 | PC_00         |        111 | GND_VREF0  |        156 | PB_05     |
-|         22 | VDD_INT    |         67 | PF_04         |        112 | VREF0      |        157 | VDD_INT   |
-|         23 | VDD_EXT    |         68 | PF_03         |        113 | BYP_A0     |        158 | VDD_EXT   |
-|         24 | SYS_RESOUT |         69 | PF_02         |        114 | GND_ANA0   |        159 | PB_03     |
-|         25 | PA_00      |         70 | PF_01         |        115 | VDD_ANA0   |        160 | PB_04     |
-|         26 | SYS_FAULT  |         71 | PF_00         |        116 | ADC0_VIN07 |        161 | PD_05     |
-|         27 | SYS_HWRST  |         72 | VDD_EXT       |        117 | ADC0_VIN06 |        162 | PB_02     |
-|         28 | VDD_EXT    |         73 | PE_15         |        118 | ADC0_VIN05 |        163 | PD_03     |
-|         29 | SYS_XTAL   |         74 | PE_14         |        119 | ADC0_VIN04 |        164 | PD_04     |
+| Lead No. | PinName | Lead No. | PinName | Lead No. | PinName | Lead No. | PinName |
+| - | - | - | - | - | - | - | - |
+| 1 | PA_13 | 46 | JTG_TRST | 91 | PE_05 | 136 | VDD_EXT |
+| 2 | VDD_EXT | 47 | JTG_TDO/SWO | 92 | PE_04 | 137 | VDD_EXT |
+| 3 | PA_12 | 48 | JTG_TMS/SWDIO | 93 | VDD_EXT | 138 | PD_12 |
+| 4 | PA_11 | 49 | PC_07 | 94 | VDD_INT | 139 | PD_13 |
+| 5 | PC_15 | 50 | VDD_EXT | 95 | BYP_D0 | 140 | PD_10 |
+| 6 | PA_10 | 51 | PC_05 | 96 | GND_ANA3 | 141 | PD_11 |
+| 7 | PC_14 | 52 | PC_06 | 97 | ADC1_VIN00 | 142 | PD_08 |
+| 8 | VDD_EXT | 53 | PF_10 | 98 | ADC1_VIN01 | 143 | PD_09 |
+| 9 | PC_13 | 54 | PC_04 | 99 | ADC1_VIN02 | 144 | VDD_EXT |
+| 10 | PC_11 | 55 | PF_08 | 100 | ADC1_VIN03 | 145 | PD_07 |
+| 11 | PC_12 | 56 | PF_09 | 101 | ADC1_VIN04 | 146 | PD_06 |
+| 12 | PA_09 | 57 | VDD_EXT | 102 | ADC1_VIN05 | 147 | SMC0_AMS0 |
+| 13 | PA_08 | 58 | PF_06 | 103 | ADC1_VIN06 | 148 | SMC0_AWE |
+| 14 | PA_07 | 59 | PF_07 | 104 | ADC1_VIN07 | 149 | SMC0_ARE |
+| 15 | VDD_EXT | 60 | PC_03 | 105 | VDD_ANA1 | 150 | VDD_EXT |
+| 16 | PA_06 | 61 | PF_05 | 106 | GND_ANA1 | 151 | PB_10 |
+| 17 | PA_05 | 62 | PC_01 | 107 | BYP_A1 | 152 | PB_09 |
+| 18 | PA_04 | 63 | PC_02 | 108 | VREF1 | 153 | PB_08 |
+| 19 | PA_03 | 64 | VDD_EXT | 109 | GND_VREF1 | 154 | PB_07 |
+| 20 | PA_02 | 65 | VDD_INT | 110 | REFCAP | 155 | PB_06 |
+| 21 | PA_01 | 66 | PC_00 | 111 | GND_VREF0 | 156 | PB_05 |
+| 22 | VDD_INT | 67 | PF_04 | 112 | VREF0 | 157 | VDD_INT |
+| 23 | VDD_EXT | 68 | PF_03 | 113 | BYP_A0 | 158 | VDD_EXT |
+| 24 | SYS_RESOUT | 69 | PF_02 | 114 | GND_ANA0 | 159 | PB_03 |
+| 25 | PA_00 | 70 | PF_01 | 115 | VDD_ANA0 | 160 | PB_04 |
+| 26 | SYS_FAULT | 71 | PF_00 | 116 | ADC0_VIN07 | 161 | PD_05 |
+| 27 | SYS_HWRST | 72 | VDD_EXT | 117 | ADC0_VIN06 | 162 | PB_02 |
+| 28 | VDD_EXT | 73 | PE_15 | 118 | ADC0_VIN05 | 163 | PD_03 |
+| 29 | SYS_XTAL | 74 | PE_14 | 119 | ADC0_VIN04 | 164 | PD_04 |
 
 * Pin no. 177 is the GND supply (see Figure 67) for the processor; this pad must connect to GND.
 
@@ -3992,83 +3992,83 @@ Table 72. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Lead Assignments (Numerical by L
 
 Table 72. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Lead Assignments (Numerical by Lead Number) (Continued)
 
-|   Lead No. | PinName       |   Lead No. | PinName   |   Lead No. | PinName    |   Lead No. | PinName    |
-|------------|---------------|------------|-----------|------------|------------|------------|------------|
-|         30 | SYS_CLKIN     |         75 | PE_13     |        120 | ADC0_VIN03 |        165 | VDD_EXT    |
-|         31 | VREG_BASE     |         76 | PB_14     |        121 | ADC0_VIN02 |        166 | PD_01      |
-|         32 | VDD_VREG      |         77 | PB_15     |        122 | ADC0_VIN01 |        167 | PD_02      |
-|         33 | VDD_EXT       |         78 | PB_13     |        123 | ADC0_VIN00 |        168 | PB_01      |
-|         34 | USB0_DM       |         79 | VDD_EXT   |        124 | GND_ANA2   |        169 | PD_00      |
-|         35 | USB0_DP       |         80 | PB_11     |        125 | VDD_EXT    |        170 | PA_15      |
-|         36 | USB0_VBUS     |         81 | PB_12     |        126 | PE_03      |        171 | PB_00      |
-|         37 | USB0_ID       |         82 | PE_12     |        127 | PE_02      |        172 | VDD_EXT    |
-|         38 | PC_10         |         83 | GND       |        128 | VDD_INT    |        173 | PA_14      |
-|         39 | PC_08         |         84 | PE_11     |        129 | VDD_EXT    |        174 | SYS_CLKOUT |
-|         40 | PC_09         |         85 | PE_10     |        130 | PE_01      |        175 | SYS_BMODE1 |
-|         41 | VDD_EXT       |         86 | VDD_EXT   |        131 | GND        |        176 | SYS_BMODE0 |
-|         42 | TWI0_SCL      |         87 | PE_09     |        132 | SYS_NMI    |        177 | GND        |
-|         43 | TWI0_SDA      |         88 | PE_08     |        133 | PE_00      |            |            |
-|         44 | JTG_TDI       |         89 | PE_07     |        134 | PD_15      |            |            |
-|         45 | JTG_TCK/SWCLK |         90 | PE_06     |        135 | PD_14      |            |            |
+| Lead No. | PinName | Lead No. | PinName | Lead No. | PinName | Lead No. | PinName |
+| - | - | - | - | - | - | - | - |
+| 30 | SYS_CLKIN | 75 | PE_13 | 120 | ADC0_VIN03 | 165 | VDD_EXT |
+| 31 | VREG_BASE | 76 | PB_14 | 121 | ADC0_VIN02 | 166 | PD_01 |
+| 32 | VDD_VREG | 77 | PB_15 | 122 | ADC0_VIN01 | 167 | PD_02 |
+| 33 | VDD_EXT | 78 | PB_13 | 123 | ADC0_VIN00 | 168 | PB_01 |
+| 34 | USB0_DM | 79 | VDD_EXT | 124 | GND_ANA2 | 169 | PD_00 |
+| 35 | USB0_DP | 80 | PB_11 | 125 | VDD_EXT | 170 | PA_15 |
+| 36 | USB0_VBUS | 81 | PB_12 | 126 | PE_03 | 171 | PB_00 |
+| 37 | USB0_ID | 82 | PE_12 | 127 | PE_02 | 172 | VDD_EXT |
+| 38 | PC_10 | 83 | GND | 128 | VDD_INT | 173 | PA_14 |
+| 39 | PC_08 | 84 | PE_11 | 129 | VDD_EXT | 174 | SYS_CLKOUT |
+| 40 | PC_09 | 85 | PE_10 | 130 | PE_01 | 175 | SYS_BMODE1 |
+| 41 | VDD_EXT | 86 | VDD_EXT | 131 | GND | 176 | SYS_BMODE0 |
+| 42 | TWI0_SCL | 87 | PE_09 | 132 | SYS_NMI | 177 | GND |
+| 43 | TWI0_SDA | 88 | PE_08 | 133 | PE_00 |  |  |
+| 44 | JTG_TDI | 89 | PE_07 | 134 | PD_15 |  |  |
+| 45 | JTG_TCK/SWCLK | 90 | PE_06 | 135 | PD_14 |  |  |
 
 * Pin no. 177 is the GND supply (see Figure 67) for the processor; this pad must connect to GND.
 
 Table 73. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Lead Assignments (Alphabetical by Pin Name)
 
-| PinName    |   Lead No. | PinName   |   Lead No. | PinName   |   Lead No. | PinName    |   Lead No. |
-|------------|------------|-----------|------------|-----------|------------|------------|------------|
-| ADC0_VIN00 |        123 | PA_12     |          3 | PD_09     |        143 | SYS_RESOUT |         24 |
-| ADC0_VIN01 |        122 | PA_13     |          1 | PD_10     |        140 | SYS_XTAL   |         29 |
-| ADC0_VIN02 |        121 | PA_14     |        173 | PD_11     |        141 | TWI0_SCL   |         42 |
-| ADC0_VIN03 |        120 | PA_15     |        170 | PD_12     |        138 | TWI0_SDA   |         43 |
-| ADC0_VIN04 |        119 | PB_00     |        171 | PD_13     |        139 | USB0_DM    |         34 |
-| ADC0_VIN05 |        118 | PB_01     |        168 | PD_14     |        135 | USB0_DP    |         35 |
-| ADC0_VIN06 |        117 | PB_02     |        162 | PD_15     |        134 | USB0_ID    |         37 |
-| ADC0_VIN07 |        116 | PB_03     |        159 | PE_00     |        133 | USB0_VBUS  |         36 |
-| ADC1_VIN00 |         97 | PB_04     |        160 | PE_01     |        130 | VDD_ANA0   |        115 |
-| ADC1_VIN01 |         98 | PB_05     |        156 | PE_02     |        127 | VDD_ANA1   |        105 |
-| ADC1_VIN02 |         99 | PB_06     |        155 | PE_03     |        126 | VDD_EXT    |          2 |
-| ADC1_VIN03 |        100 | PB_07     |        154 | PE_04     |         92 | VDD_EXT    |          8 |
-| ADC1_VIN04 |        101 | PB_08     |        153 | PE_05     |         91 | VDD_EXT    |         15 |
-| ADC1_VIN05 |        102 | PB_09     |        152 | PE_06     |         90 | VDD_EXT    |         23 |
-| ADC1_VIN06 |        103 | PB_10     |        151 | PE_07     |         89 | VDD_EXT    |         28 |
-| ADC1_VIN07 |        104 | PB_11     |         80 | PE_08     |         88 | VDD_EXT    |         33 |
-| BYP_A0     |        113 | PB_12     |         81 | PE_09     |         87 | VDD_EXT    |         41 |
-| BYP_A1     |        107 | PB_13     |         78 | PE_10     |         85 | VDD_EXT    |         50 |
-| BYP_D0     |         95 | PB_14     |         76 | PE_11     |         84 | VDD_EXT    |         57 |
-| GND        |         83 | PB_15     |         77 | PE_12     |         82 | VDD_EXT    |         64 |
-| GND        |        131 | PC_00     |         66 | PE_13     |         75 | VDD_EXT    |         72 |
-| GND        |        177 | PC_01     |         62 | PE_14     |         74 | VDD_EXT    |         79 |
-| GND_ANA0   |        114 | PC_02     |         63 | PE_15     |         73 | VDD_EXT    |         86 |
-| GND_ANA1   |        106 | PC_03     |         60 | PF_00     |         71 | VDD_EXT    |         93 |
+| PinName | Lead No. | PinName | Lead No. | PinName | Lead No. | PinName | Lead No. |
+| - | - | - | - | - | - | - | - |
+| ADC0_VIN00 | 123 | PA_12 | 3 | PD_09 | 143 | SYS_RESOUT | 24 |
+| ADC0_VIN01 | 122 | PA_13 | 1 | PD_10 | 140 | SYS_XTAL | 29 |
+| ADC0_VIN02 | 121 | PA_14 | 173 | PD_11 | 141 | TWI0_SCL | 42 |
+| ADC0_VIN03 | 120 | PA_15 | 170 | PD_12 | 138 | TWI0_SDA | 43 |
+| ADC0_VIN04 | 119 | PB_00 | 171 | PD_13 | 139 | USB0_DM | 34 |
+| ADC0_VIN05 | 118 | PB_01 | 168 | PD_14 | 135 | USB0_DP | 35 |
+| ADC0_VIN06 | 117 | PB_02 | 162 | PD_15 | 134 | USB0_ID | 37 |
+| ADC0_VIN07 | 116 | PB_03 | 159 | PE_00 | 133 | USB0_VBUS | 36 |
+| ADC1_VIN00 | 97 | PB_04 | 160 | PE_01 | 130 | VDD_ANA0 | 115 |
+| ADC1_VIN01 | 98 | PB_05 | 156 | PE_02 | 127 | VDD_ANA1 | 105 |
+| ADC1_VIN02 | 99 | PB_06 | 155 | PE_03 | 126 | VDD_EXT | 2 |
+| ADC1_VIN03 | 100 | PB_07 | 154 | PE_04 | 92 | VDD_EXT | 8 |
+| ADC1_VIN04 | 101 | PB_08 | 153 | PE_05 | 91 | VDD_EXT | 15 |
+| ADC1_VIN05 | 102 | PB_09 | 152 | PE_06 | 90 | VDD_EXT | 23 |
+| ADC1_VIN06 | 103 | PB_10 | 151 | PE_07 | 89 | VDD_EXT | 28 |
+| ADC1_VIN07 | 104 | PB_11 | 80 | PE_08 | 88 | VDD_EXT | 33 |
+| BYP_A0 | 113 | PB_12 | 81 | PE_09 | 87 | VDD_EXT | 41 |
+| BYP_A1 | 107 | PB_13 | 78 | PE_10 | 85 | VDD_EXT | 50 |
+| BYP_D0 | 95 | PB_14 | 76 | PE_11 | 84 | VDD_EXT | 57 |
+| GND | 83 | PB_15 | 77 | PE_12 | 82 | VDD_EXT | 64 |
+| GND | 131 | PC_00 | 66 | PE_13 | 75 | VDD_EXT | 72 |
+| GND | 177 | PC_01 | 62 | PE_14 | 74 | VDD_EXT | 79 |
+| GND_ANA0 | 114 | PC_02 | 63 | PE_15 | 73 | VDD_EXT | 86 |
+| GND_ANA1 | 106 | PC_03 | 60 | PF_00 | 71 | VDD_EXT | 93 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 73. ADSP-CM407F/ADSP-CM408F 176-Lead LQFP Lead Assignments (Alphabetical by Pin Name) (Continued)
 
-| PinName       |   Lead No. | PinName   |   Lead No. | PinName    |   Lead No. | PinName   |   Lead No. |
-|---------------|------------|-----------|------------|------------|------------|-----------|------------|
-| GND_ANA2      |        124 | PC_04     |         54 | PF_01      |         70 | VDD_EXT   |        125 |
-| GND_ANA3      |         96 | PC_05     |         51 | PF_02      |         69 | VDD_EXT   |        129 |
-| GND_VREF0     |        111 | PC_06     |         52 | PF_03      |         68 | VDD_EXT   |        136 |
-| GND_VREF1     |        109 | PC_07     |         49 | PF_04      |         67 | VDD_EXT   |        137 |
-| JTG_TCK/SWCLK |         45 | PC_08     |         39 | PF_05      |         61 | VDD_EXT   |        144 |
-| JTG_TDI       |         44 | PC_09     |         40 | PF_06      |         58 | VDD_EXT   |        150 |
-| JTG_TDO/SWO   |         47 | PC_10     |         38 | PF_07      |         59 | VDD_EXT   |        158 |
-| JTG_TMS/SWDIO |         48 | PC_11     |         10 | PF_08      |         55 | VDD_EXT   |        165 |
-| JTG_TRST      |         46 | PC_12     |         11 | PF_09      |         56 | VDD_EXT   |        172 |
-| PA_00         |         25 | PC_13     |          9 | PF_10      |         53 | VDD_INT   |         22 |
-| PA_01         |         21 | PC_14     |          7 | REFCAP     |        110 | VDD_INT   |         65 |
-| PA_02         |         20 | PC_15     |          5 | SMC0_AMS0  |        147 | VDD_INT   |         94 |
-| PA_03         |         19 | PD_00     |        169 | SMC0_ARE   |        149 | VDD_INT   |        128 |
-| PA_04         |         18 | PD_01     |        166 | SMC0_AWE   |        148 | VDD_INT   |        157 |
-| PA_05         |         17 | PD_02     |        167 | SYS_BMODE0 |        176 | VDD_VREG  |         32 |
-| PA_06         |         16 | PD_03     |        163 | SYS_BMODE1 |        175 | VREF0     |        112 |
-| PA_07         |         14 | PD_04     |        164 | SYS_CLKIN  |         30 | VREF1     |        108 |
-| PA_08         |         13 | PD_05     |        161 | SYS_CLKOUT |        174 | VREG_BASE |         31 |
-| PA_09         |         12 | PD_06     |        146 | SYS_FAULT  |         26 |           |            |
-| PA_10         |          6 | PD_07     |        145 | SYS_HWRST  |         27 |           |            |
-| PA_11         |          4 | PD_08     |        142 | SYS_NMI    |        132 |           |            |
+| PinName | Lead No. | PinName | Lead No. | PinName | Lead No. | PinName | Lead No. |
+| - | - | - | - | - | - | - | - |
+| GND_ANA2 | 124 | PC_04 | 54 | PF_01 | 70 | VDD_EXT | 125 |
+| GND_ANA3 | 96 | PC_05 | 51 | PF_02 | 69 | VDD_EXT | 129 |
+| GND_VREF0 | 111 | PC_06 | 52 | PF_03 | 68 | VDD_EXT | 136 |
+| GND_VREF1 | 109 | PC_07 | 49 | PF_04 | 67 | VDD_EXT | 137 |
+| JTG_TCK/SWCLK | 45 | PC_08 | 39 | PF_05 | 61 | VDD_EXT | 144 |
+| JTG_TDI | 44 | PC_09 | 40 | PF_06 | 58 | VDD_EXT | 150 |
+| JTG_TDO/SWO | 47 | PC_10 | 38 | PF_07 | 59 | VDD_EXT | 158 |
+| JTG_TMS/SWDIO | 48 | PC_11 | 10 | PF_08 | 55 | VDD_EXT | 165 |
+| JTG_TRST | 46 | PC_12 | 11 | PF_09 | 56 | VDD_EXT | 172 |
+| PA_00 | 25 | PC_13 | 9 | PF_10 | 53 | VDD_INT | 22 |
+| PA_01 | 21 | PC_14 | 7 | REFCAP | 110 | VDD_INT | 65 |
+| PA_02 | 20 | PC_15 | 5 | SMC0_AMS0 | 147 | VDD_INT | 94 |
+| PA_03 | 19 | PD_00 | 169 | SMC0_ARE | 149 | VDD_INT | 128 |
+| PA_04 | 18 | PD_01 | 166 | SMC0_AWE | 148 | VDD_INT | 157 |
+| PA_05 | 17 | PD_02 | 167 | SYS_BMODE0 | 176 | VDD_VREG | 32 |
+| PA_06 | 16 | PD_03 | 163 | SYS_BMODE1 | 175 | VREF0 | 112 |
+| PA_07 | 14 | PD_04 | 164 | SYS_CLKIN | 30 | VREF1 | 108 |
+| PA_08 | 13 | PD_05 | 161 | SYS_CLKOUT | 174 | VREG_BASE | 31 |
+| PA_09 | 12 | PD_06 | 146 | SYS_FAULT | 26 |  |  |
+| PA_10 | 6 | PD_07 | 145 | SYS_HWRST | 27 |  |  |
+| PA_11 | 4 | PD_08 | 142 | SYS_NMI | 132 |  |  |
 
 * Pin no. 177 is the GND supply (see Figure 67) for the processor; this pad must connect to GND.
 
@@ -4092,135 +4092,135 @@ Table 74 lists the 212-ball BGA package by ball number and Table 75 lists the 21
 
 Table 74. ADSP-CM409F 212-Ball BGA Ball Assignments (Numerical by Ball Number)
 
-| Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   | BallName      |
-|------------|------------|------------|------------|------------|------------|------------|---------------|
-| A01        | GND        | D01        | PA_10      | K03        | VREG_BASE  | T05        | VDD_EXT       |
-| A02        | PA_14      | D02        | PA_11      | K07        | GND        | T06        | PF_06         |
-| A03        | PB_00      | D03        | PA_13      | K08        | GND        | T07        | PF_05         |
-| A04        | PD_00      | D07        | VDD_INT    | K09        | GND        | T08        | PC_01         |
-| A05        | PD_02      | D08        | VDD_EXT    | K11        | GND_ANA    | T09        | PF_02         |
-| A06        | PD_03      | D09        | VDD_EXT    | K12        | GND_ANA    | T10        | PE_15         |
-| A07        | PB_03      | D10        | VDD_EXT    | K16        | REFCAP     | T11        | PB_15         |
-| A08        | PB_06      | D11        | VDD_EXT    | K17        | GND_ANA    | T12        | PB_11         |
-| A09        | PB_09      | D12        | VDD_INT    | K18        | VDD_ANA1   | T13        | PE_11         |
-| A10        | SMC0_AMS0  | D16        | DAC0_VOUT  | L01        | SYS_FAULT  | T14        | VDD_EXT       |
-| A11        | SMC0_AWE   | D17        | ADC0_VIN03 | L02        | SYS_RESOUT | T15        | VDD_EXT       |
-| A12        | PD_08      | D18        | ADC0_VIN04 | L03        | VDD_EXT    | T16        | GND_ANA       |
-| A13        | PD_10      | E01        | PC_14      | L07        | GND        | T17        | ADC1_VIN01    |
-| A14        | PD_14      | E02        | PC_13      | L08        | GND        | T18        | ADC1_VIN03    |
-| A15        | PE_00      | E03        | PA_12      | L09        | GND        | U01        | JTG_TRST      |
-| A16        | PE_02      | E16        | BYP_A0     | L11        | GND_ANA    | U02        | GND           |
-| A17        | PE_03      | E17        | ADC0_VIN05 | L12        | GND_ANA    | U03        | JTG_TDO/SWO   |
-| A18        | GND_ANA    | E18        | ADC0_VIN06 | L16        | VREF1      | U04        | PC_05         |
-| B01        | SYS_BMODE1 | F01        | PA_09      | L17        | ADC1_VIN11 | U05        | PF_10         |
-| B02        | GND        | F02        | PC_12      | L18        | GND_ANA    | U06        | PF_09         |
-| B03        | SYS_CLKOUT | F03        | PC_11      | M01        | SYS_XTAL   | U07        | PC_03         |
-| B04        | PA_15      | F16        | GND_ANA    | M02        | SYS_CLKIN  | U08        | PC_02         |
-| B05        | PB_01      | F17        | ADC0_VIN07 | M03        | PA_00      | U09        | PF_03         |
-| B06        | PD_04      | F18        | ADC0_VIN08 | M16        | GND_VREF1  | U10        | PF_00         |
-| B07        | PB_02      | G01        | PA_07      | M17        | ADC1_VIN10 | U11        | PE_14         |
-| B08        | PB_05      | G02        | PA_06      | M18        | ADC1_VIN09 | U12        | PB_13         |
-| B09        | PB_08      | G03        | PA_08      | N01        | USB0_DM    | U13        | PB_12         |
-| B10        | SMC0_ARE   | G16        | GND_VREF0  | N02        | USB0_VBUS  | U14        | PE_09         |
-| B11        | PD_07      | G17        | ADC0_VIN10 | N03        | PC_10      | U15        | PE_08         |
-| B12        | PD_11      | G18        | ADC0_VIN09 | N16        | GND_ANA    | U16        | PE_06         |
-| B13        | PD_12      | H01        | PA_05      | N17        | ADC1_VIN07 | U17        | GND_ANA       |
-| B14        | PD_15      | H02        | PA_04      | N18        | ADC1_VIN08 | U18        | ADC1_VIN00    |
-| B15        | SYS_NMI    | H03        | VDD_INT    | P01        | USB0_DP    | V01        | GND           |
-| B16        | PE_01      | H07        | GND        | P02        | USB0_ID    | V02        | JTG_TMS/SWDIO |
-| B17        | GND_ANA    | H08        | GND        | P03        | PC_08      | V03        | PC_07         |
-| B18        | ADC0_VIN00 | H09        | GND        | P16        | BYP_A1     | V04        | PC_06         |
-| C01        | PC_15      | H11        | GND_ANA    | P17        | ADC1_VIN05 | V05        | PC_04         |
-| C02        | SYS_BMODE0 | H12        | GND_ANA    | P18        | ADC1_VIN06 | V06        | PF_08         |
-| C03        | GND        | H16        | VREF0      | R01        | TWI0_SDA   | V07        | PF_07         |
-| C04        | VDD_EXT    | H17        | ADC0_VIN11 | R02        | TWI0_SCL   | V08        | PC_00         |
-| C05        | VDD_EXT    | H18        | GND_ANA    |            | PC_09      | V09        | PF_04         |
-| C06        | PD_01      | J01        | PA_03      | R03 R07    | VDD_EXT    | V10        | PF_01         |
+| Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName |
+| - | - | - | - | - | - | - | - |
+| A01 | GND | D01 | PA_10 | K03 | VREG_BASE | T05 | VDD_EXT |
+| A02 | PA_14 | D02 | PA_11 | K07 | GND | T06 | PF_06 |
+| A03 | PB_00 | D03 | PA_13 | K08 | GND | T07 | PF_05 |
+| A04 | PD_00 | D07 | VDD_INT | K09 | GND | T08 | PC_01 |
+| A05 | PD_02 | D08 | VDD_EXT | K11 | GND_ANA | T09 | PF_02 |
+| A06 | PD_03 | D09 | VDD_EXT | K12 | GND_ANA | T10 | PE_15 |
+| A07 | PB_03 | D10 | VDD_EXT | K16 | REFCAP | T11 | PB_15 |
+| A08 | PB_06 | D11 | VDD_EXT | K17 | GND_ANA | T12 | PB_11 |
+| A09 | PB_09 | D12 | VDD_INT | K18 | VDD_ANA1 | T13 | PE_11 |
+| A10 | SMC0_AMS0 | D16 | DAC0_VOUT | L01 | SYS_FAULT | T14 | VDD_EXT |
+| A11 | SMC0_AWE | D17 | ADC0_VIN03 | L02 | SYS_RESOUT | T15 | VDD_EXT |
+| A12 | PD_08 | D18 | ADC0_VIN04 | L03 | VDD_EXT | T16 | GND_ANA |
+| A13 | PD_10 | E01 | PC_14 | L07 | GND | T17 | ADC1_VIN01 |
+| A14 | PD_14 | E02 | PC_13 | L08 | GND | T18 | ADC1_VIN03 |
+| A15 | PE_00 | E03 | PA_12 | L09 | GND | U01 | JTG_TRST |
+| A16 | PE_02 | E16 | BYP_A0 | L11 | GND_ANA | U02 | GND |
+| A17 | PE_03 | E17 | ADC0_VIN05 | L12 | GND_ANA | U03 | JTG_TDO/SWO |
+| A18 | GND_ANA | E18 | ADC0_VIN06 | L16 | VREF1 | U04 | PC_05 |
+| B01 | SYS_BMODE1 | F01 | PA_09 | L17 | ADC1_VIN11 | U05 | PF_10 |
+| B02 | GND | F02 | PC_12 | L18 | GND_ANA | U06 | PF_09 |
+| B03 | SYS_CLKOUT | F03 | PC_11 | M01 | SYS_XTAL | U07 | PC_03 |
+| B04 | PA_15 | F16 | GND_ANA | M02 | SYS_CLKIN | U08 | PC_02 |
+| B05 | PB_01 | F17 | ADC0_VIN07 | M03 | PA_00 | U09 | PF_03 |
+| B06 | PD_04 | F18 | ADC0_VIN08 | M16 | GND_VREF1 | U10 | PF_00 |
+| B07 | PB_02 | G01 | PA_07 | M17 | ADC1_VIN10 | U11 | PE_14 |
+| B08 | PB_05 | G02 | PA_06 | M18 | ADC1_VIN09 | U12 | PB_13 |
+| B09 | PB_08 | G03 | PA_08 | N01 | USB0_DM | U13 | PB_12 |
+| B10 | SMC0_ARE | G16 | GND_VREF0 | N02 | USB0_VBUS | U14 | PE_09 |
+| B11 | PD_07 | G17 | ADC0_VIN10 | N03 | PC_10 | U15 | PE_08 |
+| B12 | PD_11 | G18 | ADC0_VIN09 | N16 | GND_ANA | U16 | PE_06 |
+| B13 | PD_12 | H01 | PA_05 | N17 | ADC1_VIN07 | U17 | GND_ANA |
+| B14 | PD_15 | H02 | PA_04 | N18 | ADC1_VIN08 | U18 | ADC1_VIN00 |
+| B15 | SYS_NMI | H03 | VDD_INT | P01 | USB0_DP | V01 | GND |
+| B16 | PE_01 | H07 | GND | P02 | USB0_ID | V02 | JTG_TMS/SWDIO |
+| B17 | GND_ANA | H08 | GND | P03 | PC_08 | V03 | PC_07 |
+| B18 | ADC0_VIN00 | H09 | GND | P16 | BYP_A1 | V04 | PC_06 |
+| C01 | PC_15 | H11 | GND_ANA | P17 | ADC1_VIN05 | V05 | PC_04 |
+| C02 | SYS_BMODE0 | H12 | GND_ANA | P18 | ADC1_VIN06 | V06 | PF_08 |
+| C03 | GND | H16 | VREF0 | R01 | TWI0_SDA | V07 | PF_07 |
+| C04 | VDD_EXT | H17 | ADC0_VIN11 | R02 | TWI0_SCL | V08 | PC_00 |
+| C05 | VDD_EXT | H18 | GND_ANA |  | PC_09 | V09 | PF_04 |
+| C06 | PD_01 | J01 | PA_03 | R03 R07 | VDD_EXT | V10 | PF_01 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 74. ADSP-CM409F 212-Ball BGA Ball Assignments (Numerical by Ball Number) (Continued)
 
-| Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   | BallName      | Ball No.   | BallName   |
-|------------|------------|------------|------------|------------|---------------|------------|------------|
-| C07        | PD_05      | J02        | PA_02      | R08        | VDD_INT       | V11        | PE_13      |
-| C08        | PB_04      | J03        | VDD_VREG   | R09        | VDD_EXT       | V12        | PB_14      |
-| C09        | PB_07      | J07        | GND        | R10        | VDD_INT       | V13        | PE_12      |
-| C10        | PB_10      | J08        | GND        | R11        | GND           | V14        | PE_10      |
-| C11        | PD_06      | J09        | GND        | R12        | BYP_D0        | V15        | PE_07      |
-| C12        | PD_09      | J11        | GND_ANA    | R16        | DAC1_VOUT     | V16        | PE_05      |
-| C13        | PD_13      | J12        | GND_ANA    | R17        | ADC1_VIN02    | V17        | PE_04      |
-| C14        | GND        | J16        | GND_ANA    | R18        | ADC1_VIN04    | V18        | GND_ANA    |
-| C15        | VDD_EXT    | J17        | GND_ANA    | T01        | JTG_TDI       |            |            |
-| C16        | GND_ANA    | J18        | VDD_ANA0   | T02        | JTG_TCK/SWCLK |            |            |
-| C17        | ADC0_VIN01 | K01        | PA_01      | T03        | GND           |            |            |
-| C18        | ADC0_VIN02 | K02        | SYS_HWRST  | T04        | VDD_EXT       |            |            |
+| Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName |
+| - | - | - | - | - | - | - | - |
+| C07 | PD_05 | J02 | PA_02 | R08 | VDD_INT | V11 | PE_13 |
+| C08 | PB_04 | J03 | VDD_VREG | R09 | VDD_EXT | V12 | PB_14 |
+| C09 | PB_07 | J07 | GND | R10 | VDD_INT | V13 | PE_12 |
+| C10 | PB_10 | J08 | GND | R11 | GND | V14 | PE_10 |
+| C11 | PD_06 | J09 | GND | R12 | BYP_D0 | V15 | PE_07 |
+| C12 | PD_09 | J11 | GND_ANA | R16 | DAC1_VOUT | V16 | PE_05 |
+| C13 | PD_13 | J12 | GND_ANA | R17 | ADC1_VIN02 | V17 | PE_04 |
+| C14 | GND | J16 | GND_ANA | R18 | ADC1_VIN04 | V18 | GND_ANA |
+| C15 | VDD_EXT | J17 | GND_ANA | T01 | JTG_TDI |  |  |
+| C16 | GND_ANA | J18 | VDD_ANA0 | T02 | JTG_TCK/SWCLK |  |  |
+| C17 | ADC0_VIN01 | K01 | PA_01 | T03 | GND |  |  |
+| C18 | ADC0_VIN02 | K02 | SYS_HWRST | T04 | VDD_EXT |  |  |
 
 Table 75. ADSP-CM409F 212-Ball BGA Ball Assignments (Alphabetical by Ball Name)
 
-| BallName   | Ball No.   | BallName      | Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   |
-|------------|------------|---------------|------------|------------|------------|------------|------------|
-| ADC0_VIN00 | B18        | GND_ANA       | H12        | PB_15      | T11        | PF_05      | T07        |
-| ADC0_VIN01 | C17        | GND_ANA       | H18        | PC_00      | V08        | PF_06      | T06        |
-| ADC0_VIN02 | C18        | GND_ANA       | J11        | PC_01      | T08        | PF_07      | V07        |
-| ADC0_VIN03 | D17        | GND_ANA       | J12        | PC_02      | U08        | PF_08      | V06        |
-| ADC0_VIN04 | D18        | GND_ANA       | J16        | PC_03      | U07        | PF_09      | U06        |
-| ADC0_VIN05 | E17        | GND_ANA       | J17        | PC_04      | V05        | PF_10      | U05        |
-| ADC0_VIN06 | E18        | GND_ANA       | K11        | PC_05      | U04        | REFCAP     | K16        |
-| ADC0_VIN07 | F17        | GND_ANA       | K12        | PC_06      | V04        | SMC0_AMS0  | A10        |
-| ADC0_VIN08 | F18        | GND_ANA       | K17        | PC_07      | V03        | SMC0_ARE   | B10        |
-| ADC0_VIN09 | G18        | GND_ANA       | L11        | PC_08      | P03        | SMC0_AWE   | A11        |
-| ADC0_VIN10 | G17        | GND_ANA       | L12        | PC_09      | R03        | SYS_BMODE0 | C02        |
-| ADC0_VIN11 | H17        | GND_ANA       | L18        | PC_10      | N03        | SYS_BMODE1 | B01        |
-| ADC1_VIN00 | U18        | GND_ANA       | N16        | PC_11      | F03        | SYS_CLKIN  | M02        |
-| ADC1_VIN01 | T17        | GND_ANA       | T16        | PC_12      | F02        | SYS_CLKOUT | B03        |
-| ADC1_VIN02 | R17        | GND_ANA       | U17        | PC_13      | E02        | SYS_FAULT  | L01        |
-| ADC1_VIN03 | T18        | GND_ANA       | V18        | PC_14      | E01        | SYS_HWRST  | K02        |
-| ADC1_VIN04 | R18        | GND_VREF0     | G16        | PC_15      | C01        | SYS_NMI    | B15        |
-| ADC1_VIN05 | P17        | GND_VREF1     | M16        | PD_00      | A04        | SYS_RESOUT | L02        |
-| ADC1_VIN06 | P18        | JTG_TCK/SWCLK | T02        | PD_01      | C06        | SYS_XTAL   | M01        |
-| ADC1_VIN07 | N17        | JTG_TDI       | T01        | PD_02      | A05        | TWI0_SCL   | R02        |
-| ADC1_VIN08 | N18        | JTG_TDO/SWO   | U03        | PD_03      | A06        | TWI0_SDA   | R01        |
-| ADC1_VIN09 | M18        | JTG_TMS/SWDIO | V02        | PD_04      | B06        | USB0_DM    | N01        |
-| ADC1_VIN10 | M17        | JTG_TRST      | U01        | PD_05      | C07        | USB0_DP    | P01        |
-| ADC1_VIN11 | L17        | PA_00         | M03        | PD_06      | C11        | USB0_ID    | P02        |
-| BYP_A0     | E16        | PA_01         | K01        | PD_07      | B11        | USB0_VBUS  | N02        |
-| BYP_A1     | P16        | PA_02         | J02        | PD_08      | A12        | VDD_ANA0   | J18        |
-| BYP_D0     | R12        | PA_03         | J01        | PD_09      | C12        | VDD_ANA1   | K18        |
-| DAC0_VOUT  | D16        | PA_04         | H02        | PD_10      | A13        | VDD_EXT    | C04        |
-| DAC1_VOUT  | R16        | PA_05         | H01        | PD_11      | B12        | VDD_EXT    | C05        |
-| GND        | A01        | PA_06         | G02        | PD_12      | B13        | VDD_EXT    | C15        |
+| BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. |
+| - | - | - | - | - | - | - | - |
+| ADC0_VIN00 | B18 | GND_ANA | H12 | PB_15 | T11 | PF_05 | T07 |
+| ADC0_VIN01 | C17 | GND_ANA | H18 | PC_00 | V08 | PF_06 | T06 |
+| ADC0_VIN02 | C18 | GND_ANA | J11 | PC_01 | T08 | PF_07 | V07 |
+| ADC0_VIN03 | D17 | GND_ANA | J12 | PC_02 | U08 | PF_08 | V06 |
+| ADC0_VIN04 | D18 | GND_ANA | J16 | PC_03 | U07 | PF_09 | U06 |
+| ADC0_VIN05 | E17 | GND_ANA | J17 | PC_04 | V05 | PF_10 | U05 |
+| ADC0_VIN06 | E18 | GND_ANA | K11 | PC_05 | U04 | REFCAP | K16 |
+| ADC0_VIN07 | F17 | GND_ANA | K12 | PC_06 | V04 | SMC0_AMS0 | A10 |
+| ADC0_VIN08 | F18 | GND_ANA | K17 | PC_07 | V03 | SMC0_ARE | B10 |
+| ADC0_VIN09 | G18 | GND_ANA | L11 | PC_08 | P03 | SMC0_AWE | A11 |
+| ADC0_VIN10 | G17 | GND_ANA | L12 | PC_09 | R03 | SYS_BMODE0 | C02 |
+| ADC0_VIN11 | H17 | GND_ANA | L18 | PC_10 | N03 | SYS_BMODE1 | B01 |
+| ADC1_VIN00 | U18 | GND_ANA | N16 | PC_11 | F03 | SYS_CLKIN | M02 |
+| ADC1_VIN01 | T17 | GND_ANA | T16 | PC_12 | F02 | SYS_CLKOUT | B03 |
+| ADC1_VIN02 | R17 | GND_ANA | U17 | PC_13 | E02 | SYS_FAULT | L01 |
+| ADC1_VIN03 | T18 | GND_ANA | V18 | PC_14 | E01 | SYS_HWRST | K02 |
+| ADC1_VIN04 | R18 | GND_VREF0 | G16 | PC_15 | C01 | SYS_NMI | B15 |
+| ADC1_VIN05 | P17 | GND_VREF1 | M16 | PD_00 | A04 | SYS_RESOUT | L02 |
+| ADC1_VIN06 | P18 | JTG_TCK/SWCLK | T02 | PD_01 | C06 | SYS_XTAL | M01 |
+| ADC1_VIN07 | N17 | JTG_TDI | T01 | PD_02 | A05 | TWI0_SCL | R02 |
+| ADC1_VIN08 | N18 | JTG_TDO/SWO | U03 | PD_03 | A06 | TWI0_SDA | R01 |
+| ADC1_VIN09 | M18 | JTG_TMS/SWDIO | V02 | PD_04 | B06 | USB0_DM | N01 |
+| ADC1_VIN10 | M17 | JTG_TRST | U01 | PD_05 | C07 | USB0_DP | P01 |
+| ADC1_VIN11 | L17 | PA_00 | M03 | PD_06 | C11 | USB0_ID | P02 |
+| BYP_A0 | E16 | PA_01 | K01 | PD_07 | B11 | USB0_VBUS | N02 |
+| BYP_A1 | P16 | PA_02 | J02 | PD_08 | A12 | VDD_ANA0 | J18 |
+| BYP_D0 | R12 | PA_03 | J01 | PD_09 | C12 | VDD_ANA1 | K18 |
+| DAC0_VOUT | D16 | PA_04 | H02 | PD_10 | A13 | VDD_EXT | C04 |
+| DAC1_VOUT | R16 | PA_05 | H01 | PD_11 | B12 | VDD_EXT | C05 |
+| GND | A01 | PA_06 | G02 | PD_12 | B13 | VDD_EXT | C15 |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
 Table 75. ADSP-CM409F 212-Ball BGA Ball Assignments (Alphabetical by Ball Name) (Continued)
 
-| BallName   | Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   | BallName   | Ball No.   |
-|------------|------------|------------|------------|------------|------------|------------|------------|
-| GND        | B02        | PA_07      | G01        | PD_13      | C13        | VDD_EXT    | D08        |
-| GND        | C03        | PA_08      | G03        | PD_14      | A14        | VDD_EXT    | D09        |
-| GND        | C14        | PA_09      | F01        | PD_15      | B14        | VDD_EXT    | D10        |
-| GND        | H07        | PA_10      | D01        | PE_00      | A15        | VDD_EXT    | D11        |
-| GND        | H08        | PA_11      | D02        | PE_01      | B16        | VDD_EXT    | L03        |
-| GND        | H09        | PA_12      | E03        | PE_02      | A16        | VDD_EXT    | R07        |
-| GND        | J07        | PA_13      | D03        | PE_03      | A17        | VDD_EXT    | R09        |
-| GND        | J08        | PA_14      | A02        | PE_04      | V17        | VDD_EXT    | T04        |
-| GND        | J09        | PA_15      | B04        | PE_05      | V16        | VDD_EXT    | T05        |
-| GND        | K07        | PB_00      | A03        | PE_06      | U16        | VDD_EXT    | T14        |
-| GND        | K08        | PB_01      | B05        | PE_07      | V15        | VDD_EXT    | T15        |
-| GND        | K09        | PB_02      | B07        | PE_08      | U15        | VDD_INT    | D07        |
-| GND        | L07        | PB_03      | A07        | PE_09      | U14        | VDD_INT    | D12        |
-| GND        | L08        | PB_04      | C08        | PE_10      | V14        | VDD_INT    | H03        |
-| GND        | L09        | PB_05      | B08        | PE_11      | T13        | VDD_INT    | R08        |
-| GND        | R11        | PB_06      | A08        | PE_12      | V13        | VDD_INT    | R10        |
-| GND        | T03        | PB_07      | C09        | PE_13      | V11        | VDD_VREG   | J03        |
-| GND        | U02        | PB_08      | B09        | PE_14      | U11        | VREF0      | H16        |
-| GND        | V01        | PB_09      | A09        | PE_15      | T10        | VREF1      | L16        |
-| GND_ANA    | A18        | PB_10      | C10        | PF_00      | U10        | VREG_BASE  | K03        |
-| GND_ANA    | B17        | PB_11      | T12        | PF_01      | V10        |            |            |
-| GND_ANA    | C16        | PB_12      | U13        | PF_02      | T09        |            |            |
-| GND_ANA    | F16        | PB_13      | U12        | PF_03      | U09        |            |            |
-| GND_ANA    | H11        | PB_14      | V12        | PF_04      | V09        |            |            |
+| BallName | Ball No. | BallName | Ball No. | BallName | Ball No. | BallName | Ball No. |
+| - | - | - | - | - | - | - | - |
+| GND | B02 | PA_07 | G01 | PD_13 | C13 | VDD_EXT | D08 |
+| GND | C03 | PA_08 | G03 | PD_14 | A14 | VDD_EXT | D09 |
+| GND | C14 | PA_09 | F01 | PD_15 | B14 | VDD_EXT | D10 |
+| GND | H07 | PA_10 | D01 | PE_00 | A15 | VDD_EXT | D11 |
+| GND | H08 | PA_11 | D02 | PE_01 | B16 | VDD_EXT | L03 |
+| GND | H09 | PA_12 | E03 | PE_02 | A16 | VDD_EXT | R07 |
+| GND | J07 | PA_13 | D03 | PE_03 | A17 | VDD_EXT | R09 |
+| GND | J08 | PA_14 | A02 | PE_04 | V17 | VDD_EXT | T04 |
+| GND | J09 | PA_15 | B04 | PE_05 | V16 | VDD_EXT | T05 |
+| GND | K07 | PB_00 | A03 | PE_06 | U16 | VDD_EXT | T14 |
+| GND | K08 | PB_01 | B05 | PE_07 | V15 | VDD_EXT | T15 |
+| GND | K09 | PB_02 | B07 | PE_08 | U15 | VDD_INT | D07 |
+| GND | L07 | PB_03 | A07 | PE_09 | U14 | VDD_INT | D12 |
+| GND | L08 | PB_04 | C08 | PE_10 | V14 | VDD_INT | H03 |
+| GND | L09 | PB_05 | B08 | PE_11 | T13 | VDD_INT | R08 |
+| GND | R11 | PB_06 | A08 | PE_12 | V13 | VDD_INT | R10 |
+| GND | T03 | PB_07 | C09 | PE_13 | V11 | VDD_VREG | J03 |
+| GND | U02 | PB_08 | B09 | PE_14 | U11 | VREF0 | H16 |
+| GND | V01 | PB_09 | A09 | PE_15 | T10 | VREF1 | L16 |
+| GND_ANA | A18 | PB_10 | C10 | PF_00 | U10 | VREG_BASE | K03 |
+| GND_ANA | B17 | PB_11 | T12 | PF_01 | V10 |  |  |
+| GND_ANA | C16 | PB_12 | U13 | PF_02 | T09 |  |  |
+| GND_ANA | F16 | PB_13 | U12 | PF_03 | U09 |  |  |
+| GND_ANA | H11 | PB_14 | V12 | PF_04 | V09 |  |  |
 
 ## ADSP-CM403F/CM407F/CM408F/CM409F
 
@@ -4280,13 +4280,13 @@ Figure 71. 212-Ball Chip Scale Package Ball Grid Array [CSP\_BGA] (BC-212-1) Dim
 
 ## ORDERING GUIDE
 
-| Model 1            | Processor Instruction Rate (Max)   | ADC ENOB   | Ethernet   | Temperature Range 2   | Package Description                               | Package Option   |
-|--------------------|------------------------------------|------------|------------|-----------------------|---------------------------------------------------|------------------|
-| ADSP-CM403CSWZ-CF1 | 240MHz                             | 13+        | N/A        | -40°C to +125°C       | 120-Lead LowProfile QuadFlat Package, Exposed Pad | SW-120-3         |
-| ADSP-CM407CSWZ-AF1 | 240MHz                             | 11+        | 1          | -40°C to +125°C       | 176-Lead LowProfile QuadFlat Package, Exposed Pad | SW-176-3         |
-| ADSP-CM407CSWZ-BF1 | 240MHz                             | 11+        | N/A        | -40°C to +125°C       | 176-Lead LowProfile QuadFlat Package, Exposed Pad | SW-176-3         |
-| ADSP-CM408CSWZ-AF1 | 240MHz                             | 13+        | 1          | -40°C to +125°C       | 176-Lead LowProfile QuadFlat Package, Exposed Pad | SW-176-3         |
-| ADSP-CM408CSWZ-BF1 | 240MHz                             | 13+        | N/A        | -40°C to +125°C       | 176-Lead LowProfile QuadFlat Package, Exposed Pad | SW-176-3         |
-| ADSP-CM409CBCZ-AF1 | 240MHz                             | 13+        | 1          | -40°C to +125°C       | 212-Ball Chip Scale Package Ball Grid Array       | BC-212-1         |
+| Model 1 | Processor Instruction Rate (Max) | ADC ENOB | Ethernet | Temperature Range 2 | Package Description | Package Option |
+| - | - | - | - | - | - | - |
+| ADSP-CM403CSWZ-CF1 | 240MHz | 13+ | N/A | -40°C to +125°C | 120-Lead LowProfile QuadFlat Package, Exposed Pad | SW-120-3 |
+| ADSP-CM407CSWZ-AF1 | 240MHz | 11+ | 1 | -40°C to +125°C | 176-Lead LowProfile QuadFlat Package, Exposed Pad | SW-176-3 |
+| ADSP-CM407CSWZ-BF1 | 240MHz | 11+ | N/A | -40°C to +125°C | 176-Lead LowProfile QuadFlat Package, Exposed Pad | SW-176-3 |
+| ADSP-CM408CSWZ-AF1 | 240MHz | 13+ | 1 | -40°C to +125°C | 176-Lead LowProfile QuadFlat Package, Exposed Pad | SW-176-3 |
+| ADSP-CM408CSWZ-BF1 | 240MHz | 13+ | N/A | -40°C to +125°C | 176-Lead LowProfile QuadFlat Package, Exposed Pad | SW-176-3 |
+| ADSP-CM409CBCZ-AF1 | 240MHz | 13+ | 1 | -40°C to +125°C | 212-Ball Chip Scale Package Ball Grid Array | BC-212-1 |
 
 <!-- image -->

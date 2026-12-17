@@ -100,20 +100,20 @@ External LED2 indicates that an UVLO fault has occurred.
 
 Table 1. Default Jumper Settings (JU1 -JU11, JU13)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                          |
-|----------|------------------|--------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Sets current threshold to 0.709A.                                                                                                    |
-| JU1      | 3-4              | Sets current threshold to 2.304A.                                                                                                    |
-| JU1      | 5-6              | Sets current threshold to 4.197A.                                                                                                    |
-| JU1      | 7-8              | Adjustable current limit using a potentiometer.                                                                                      |
-| JU2      | 1-2              | Connects the SETI pin to GND, asserts the FLAG output, and sets the current limit to 0A.                                             |
-| JU2      | Open*            | Allows the user to connect JU1 shunts to configure the current limit.                                                                |
-| JU3      | 1-2*             | Connects the UVLO pin to GND and enables the internal UVLO threshold.                                                                |
-| JU3      | Open             | Allows the user to connect an external resistor-divider to set a user-defined UVLO threshold. Note: JU5 should also be connected.    |
-| JU4      | 1-2*             | Connects the OVLO pin to GND and enables the internal OVLO threshold.                                                                |
-| JU4      | Open             | Allows the user to connect an external resistor-divider to set a user-defined OVLO thresh - old. Note: JU5 should also be connected. |
-| JU5      | 1-2              | Allows the user to connect an external resistor-divider to set a user-defined OVLO and UVLO threshold.                               |
-| JU5      | Open*            | Connect JU3 and JU4 or connect an external resistor-divider for normal UVLO/OVLO operation.                                          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Sets current threshold to 0.709A. |
+| JU1 | 3-4 | Sets current threshold to 2.304A. |
+| JU1 | 5-6 | Sets current threshold to 4.197A. |
+| JU1 | 7-8 | Adjustable current limit using a potentiometer. |
+| JU2 | 1-2 | Connects the SETI pin to GND, asserts the FLAG output, and sets the current limit to 0A. |
+| JU2 | Open* | Allows the user to connect JU1 shunts to configure the current limit. |
+| JU3 | 1-2* | Connects the UVLO pin to GND and enables the internal UVLO threshold. |
+| JU3 | Open | Allows the user to connect an external resistor-divider to set a user-defined UVLO threshold. Note: JU5 should also be connected. |
+| JU4 | 1-2* | Connects the OVLO pin to GND and enables the internal OVLO threshold. |
+| JU4 | Open | Allows the user to connect an external resistor-divider to set a user-defined OVLO thresh - old. Note: JU5 should also be connected. |
+| JU5 | 1-2 | Allows the user to connect an external resistor-divider to set a user-defined OVLO and UVLO threshold. |
+| JU5 | Open* | Connect JU3 and JU4 or connect an external resistor-divider for normal UVLO/OVLO operation. |
 
 │
 
@@ -131,31 +131,31 @@ Evaluates: MAX14571-MAX14573
 
 Table 1. Default Jumper Settings (JU1 -JU11, JU13) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                      |
-|----------|------------------|------------------------------------------------------------------|
-| JU6      | 1-2              | Connects HVEN to V IN and disables the device.                   |
-| JU6      | Open*            | If open connect JU7.                                             |
-| JU7      | 1-2*             | Connects HVEN to GND for normal operation.                       |
-| JU7      | Open             | If open, connect JU6.                                            |
-| JU8      | 1-2*             | Connects EN to VBUS and enables the device for normal operation. |
-| JU8      | Open             | Disables the device.                                             |
-| JU9      | 1-2*             | Enables reverse-current flow protection.                         |
-| JU9      | Open             | Disables reverse-current flow protection.                        |
-| JU10     | 1-2*             | Allows LED2 to indicate a FLAG fault.                            |
-| JU10     | Open             | Use external circuitry to connect to the FLAG output.            |
-| JU11     | 1-2              | Connects OUT to IN.                                              |
-| JU11     | Open*            | Normal operation.                                                |
-| JU13     | 1-2              | Adds 2 330µF capacitors to OUT.                                  |
-| JU13     | Open*            | Normal operation.                                                |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU6 | 1-2 | Connects HVEN to V IN and disables the device. |
+| JU6 | Open* | If open connect JU7. |
+| JU7 | 1-2* | Connects HVEN to GND for normal operation. |
+| JU7 | Open | If open, connect JU6. |
+| JU8 | 1-2* | Connects EN to VBUS and enables the device for normal operation. |
+| JU8 | Open | Disables the device. |
+| JU9 | 1-2* | Enables reverse-current flow protection. |
+| JU9 | Open | Disables reverse-current flow protection. |
+| JU10 | 1-2* | Allows LED2 to indicate a FLAG fault. |
+| JU10 | Open | Use external circuitry to connect to the FLAG output. |
+| JU11 | 1-2 | Connects OUT to IN. |
+| JU11 | Open* | Normal operation. |
+| JU13 | 1-2 | Adds 2 330µF capacitors to OUT. |
+| JU13 | Open* | Normal operation. |
 
 ## Table 2. Current-Limit/Threshold Setting (JU1)
 
-| SHUNT POSITION   | RSETI                       | ILIM (mA)   |
-|------------------|-----------------------------|-------------|
-| 1-2              | 16.2kΩ                      | 709mA       |
-| 3-4              | 4.99kΩ                      | 2.304A      |
-| 5-6              | 2.74kΩ                      | 4.197A      |
-| 7-8              | 1kΩ + 25kΩ (Adjustable pot) | Adjustable  |
+| SHUNT POSITION | RSETI | ILIM (mA) |
+| - | - | - |
+| 1-2 | 16.2kΩ | 709mA |
+| 3-4 | 4.99kΩ | 2.304A |
+| 5-6 | 2.74kΩ | 4.197A |
+| 7-8 | 1kΩ + 25kΩ (Adjustable pot) | Adjustable |
 
 │
 
@@ -163,32 +163,32 @@ Table 1. Default Jumper Settings (JU1 -JU11, JU13) (continued)
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                              |
-|----------------|-------|--------------------------------------------------------------------------|
-| C1             |     1 | 1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K         |
-| C2             |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K       |
-| C3             |     1 | 0.47µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X5R1H474K         |
-| C4             |     1 | 4.4µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H475K       |
-| C5-C8          |     4 | 330µF ±20%, 50V aluminum (12.5mm) Panasonic EEVFK1H331Q                  |
-| D1             |     1 | 60V, 5A power Schottky diode (SMC) STMicroelectronics STPS5L60S          |
-| D2             |     1 | 600W TVS diode (SMB) STMicro SM6T36CA                                    |
-| GND            |     2 | Black banana jacks Keystone 7007                                         |
-| IN, OUT        |     2 | Red banana jacks Keystone 7006                                           |
-| J1             |     1 | USB type-B connector FCI 61729-0010BLF                                   |
-| JU1            |     1 | 8-pin (2 x 4) dual-row header, 0.1in centers Sullins Connector PEC36DAAN |
-| JU2-JU11, JU13 |    11 | 2-pin single-row headers Sullins PEC36SAAN                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E105K |
+| C2 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E104K |
+| C3 | 1 | 0.47µF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X5R1H474K |
+| C4 | 1 | 4.4µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31CR71H475K |
+| C5-C8 | 4 | 330µF ±20%, 50V aluminum (12.5mm) Panasonic EEVFK1H331Q |
+| D1 | 1 | 60V, 5A power Schottky diode (SMC) STMicroelectronics STPS5L60S |
+| D2 | 1 | 600W TVS diode (SMB) STMicro SM6T36CA |
+| GND | 2 | Black banana jacks Keystone 7007 |
+| IN, OUT | 2 | Red banana jacks Keystone 7006 |
+| J1 | 1 | USB type-B connector FCI 61729-0010BLF |
+| JU1 | 1 | 8-pin (2 x 4) dual-row header, 0.1in centers Sullins Connector PEC36DAAN |
+| JU2-JU11, JU13 | 11 | 2-pin single-row headers Sullins PEC36SAAN |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| FCI (Berg Electronics)                 | 717-938-7200 | www.fciconnect.com          |
-| Keystone Electronics Corp.             | 209-796-2032 | www.keyelco.com             |
-| Lumex Inc.                             | 800-278-5666 | www.lumex.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| FCI (Berg Electronics) | 717-938-7200 | www.fciconnect.com |
+| Keystone Electronics Corp. | 209-796-2032 | www.keyelco.com |
+| Lumex Inc. | 800-278-5666 | www.lumex.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| STMicroelectronics                     | 408-452-8585 | www.us.st.com               |
-| Sullins                                | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| STMicroelectronics | 408-452-8585 | www.us.st.com |
+| Sullins | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -198,26 +198,26 @@ Evaluates: MAX14571-MAX14573
 
 *EP = Exposed pad.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                            |
-|--------------------|-------|------------------------------------------------------------------------|
-| LED1               |     1 | Green LED (1206) Lumex SML-LX1206GW-TR                                 |
-| LED2               |     1 | Red LED (1206) Lumex SML-LX1206IC-TR                                   |
-| R1, R3, R15        |     3 | 1kΩ ±5% resistors (0805)                                               |
-| R2                 |     1 | 10kΩ ±5% resistor (0805)                                               |
-| R4, R13, R14, R17  |     4 | 100kΩ ±5% resistors (0805)                                             |
-| R5, R10, R12       |     0 | Not installed, resistors (0805)                                        |
-| R6                 |     1 | 16.2kΩ ±1% resistor (0805)                                             |
-| R7                 |     1 | 4.99kΩ ±1% resistor (0805)                                             |
-| R8                 |     1 | 2.74kΩ ±1% resistor (0805)                                             |
-| R9, R11            |     2 | 2.2MΩ ±1% resistors (0805)                                             |
-| R16                |     1 | 25kΩ trimmer potentiometer Murata PV37Y253C01B00                       |
-| TP1, TP9- TP12     |     5 | Yellow test points Keystone 5014                                       |
-| TP2, TP4, TP5, TP7 |     4 | Black test points Keystone 5011                                        |
-| TP3, TP6, TP8      |     3 | Red test points Keystone 5010                                          |
-| U1                 |     1 | Overvoltage and overcurrent protector (14 SSOP-EP*) Maxim MAX14571EUD+ |
-| U2                 |     1 | Dual buffer (6 SC70, 1.25mm wide) Fairchild NC7WZ07P6X                 |
-| -                  |    13 | Shunts                                                                 |
-| -                  |     1 | PCB: MAX14571 EVKIT                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| LED1 | 1 | Green LED (1206) Lumex SML-LX1206GW-TR |
+| LED2 | 1 | Red LED (1206) Lumex SML-LX1206IC-TR |
+| R1, R3, R15 | 3 | 1kΩ ±5% resistors (0805) |
+| R2 | 1 | 10kΩ ±5% resistor (0805) |
+| R4, R13, R14, R17 | 4 | 100kΩ ±5% resistors (0805) |
+| R5, R10, R12 | 0 | Not installed, resistors (0805) |
+| R6 | 1 | 16.2kΩ ±1% resistor (0805) |
+| R7 | 1 | 4.99kΩ ±1% resistor (0805) |
+| R8 | 1 | 2.74kΩ ±1% resistor (0805) |
+| R9, R11 | 2 | 2.2MΩ ±1% resistors (0805) |
+| R16 | 1 | 25kΩ trimmer potentiometer Murata PV37Y253C01B00 |
+| TP1, TP9- TP12 | 5 | Yellow test points Keystone 5014 |
+| TP2, TP4, TP5, TP7 | 4 | Black test points Keystone 5011 |
+| TP3, TP6, TP8 | 3 | Red test points Keystone 5010 |
+| U1 | 1 | Overvoltage and overcurrent protector (14 SSOP-EP*) Maxim MAX14571EUD+ |
+| U2 | 1 | Dual buffer (6 SC70, 1.25mm wide) Fairchild NC7WZ07P6X |
+| - | 13 | Shunts |
+| - | 1 | PCB: MAX14571 EVKIT |
 
 Figure 1. MAX14571 EV Kit Schematic
 
@@ -239,8 +239,8 @@ Figure 4. MAX14571 EV Kit PCB Layout -Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14571EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -249,9 +249,9 @@ Figure 4. MAX14571 EV Kit PCB Layout -Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/13            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/13 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

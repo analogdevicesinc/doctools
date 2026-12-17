@@ -24,36 +24,36 @@ For maximum versatility, these parts can operate with 76V input common-mode volt
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4080EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1            |     1 | 4.7µF ±10%, 100V X5R ceramic capacitor (2220) TDK C5750X5R2A475M                       |
-| C2            |     1 | 0.1µF ±10%, 100V X5R ceramic capacitor (1206) TDK C3216X5R2A104K                       |
-| C3, C4, C5    |     0 | Not installed, ceramic capacitors (1206)                                               |
-| C6, C7        |     2 | 0.1µF ±10%, 25V X5R ceramic capacitors (0603) TDK C1608X5R1E104K                       |
-| C8            |     0 | Not installed, ceramic capacitor (0603)                                                |
-| JU1, JU2      |     2 | 3-pin headers                                                                          |
-| R1            |     1 | 0.1 Ω ±1% current-sense resistor (1206) IRC LRC-LR1206LF-01-R100-F                     |
-| R2, R3, R4    |     0 | Not installed, resistors-short (PC trace) (0603)                                       |
-| U1            |     1 | Maxim high-side, current-sense amplifier with voltage output MAX4080SAUA+ (8-pin µMAX) |
-| -             |     2 | Shunts                                                                                 |
-| -             |     1 | PCB: MAX4080 Evaluation Kit+                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±10%, 100V X5R ceramic capacitor (2220) TDK C5750X5R2A475M |
+| C2 | 1 | 0.1µF ±10%, 100V X5R ceramic capacitor (1206) TDK C3216X5R2A104K |
+| C3, C4, C5 | 0 | Not installed, ceramic capacitors (1206) |
+| C6, C7 | 2 | 0.1µF ±10%, 25V X5R ceramic capacitors (0603) TDK C1608X5R1E104K |
+| C8 | 0 | Not installed, ceramic capacitor (0603) |
+| JU1, JU2 | 2 | 3-pin headers |
+| R1 | 1 | 0.1 Ω ±1% current-sense resistor (1206) IRC LRC-LR1206LF-01-R100-F |
+| R2, R3, R4 | 0 | Not installed, resistors-short (PC trace) (0603) |
+| U1 | 1 | Maxim high-side, current-sense amplifier with voltage output MAX4080SAUA+ (8-pin µMAX) |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX4080 Evaluation Kit+ |
 
 ## MAX4080 Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| IRC, Inc.  | 361-992-7900 | www.irctt.com         |
-| TDK Corp.  | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4080 or MAX4081 when contacting these component suppliers.
 
@@ -137,13 +137,13 @@ Use jumpers JU1 and JU2 to set the VREF on the EV kit. See Table 1 for jumper se
 
 ## Table 1. JU1 and JU2 Jumper Settings
 
-| SHUNT POSITION   | SHUNT POSITION   | V REF            |
-|------------------|------------------|------------------|
-| JU1              | JU2              |                  |
-| 1-2              | 1-2              | REFIN*           |
-| 1-2              | 2-3              | REFIN/2          |
-| 2-3              | 1-2              | (V CC + REFIN)/2 |
-| 2-3              | 2-3              | V CC /2          |
+| SHUNT POSITION | SHUNT POSITION | V REF |
+| - | - | - |
+| JU1 | JU2 |  |
+| 1-2 | 1-2 | REFIN* |
+| 1-2 | 2-3 | REFIN/2 |
+| 2-3 | 1-2 | (V CC + REFIN)/2 |
+| 2-3 | 2-3 | V CC /2 |
 
 *Default position.
 

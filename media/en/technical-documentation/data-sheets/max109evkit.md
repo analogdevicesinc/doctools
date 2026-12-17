@@ -3,14 +3,14 @@
 
 The MAX109 evaluation kit (EV kit) is a fully assembled and tested PCB that contains all the components necessary to evaluate the performance of the MAX109 8bit,  2.2Gsps analog-to-digital converter (ADC) with track/hold amplifier and 1:4 demultiplexed LVDS outputs. The MAX109 EV kit analog and clock input signals can either be differential or single-ended. The EV kit circuit provides connectors to configure the ADC's control inputs. The demultiplexed ADC LVDS digital outputs can be captured with a user-supplied high-speed logic analyzer or data-acquisition system. A heatsink-fan module is provided to better control the MAX109 die temperature and further improve the converter's dynamic performance.
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                                                   |
-|--------------------------------------|-------|-----------------------------------------------------------------------------------------------|
-| CLKN, CLKP, RSTINN, RSTINP, INN, INP |     6 | SMA edge-mount connectors                                                                     |
-| C1-C7, C9, C11, C51-C82              |    41 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103K Taiyo Yuden TMK105BJ103KV   |
-| C8                                   |     1 | 3.3µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J335K Taiyo Yuden JMK212BJ335KG |
-| C10, C22-C27                         |     7 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K Taiyo Yuden LMK107BJ105KA      |
-| C12-C16                              |     5 | 330µF ±20%, 10V tantalum capacitors (D) AVX TPSD337M010R0050                                  |
-| C17-C21                              |     5 | 33µF ±20%, 10V tantalum capacitors (B) AVX TPSB336M010R0250                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| CLKN, CLKP, RSTINN, RSTINP, INN, INP | 6 | SMA edge-mount connectors |
+| C1-C7, C9, C11, C51-C82 | 41 | 0.01µF ±10%, 25V X7R ceramic capacitors (0402) TDK C1005X7R1E103K Taiyo Yuden TMK105BJ103KV |
+| C8 | 1 | 3.3µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J335K Taiyo Yuden JMK212BJ335KG |
+| C10, C22-C27 | 7 | 1µF ±10%, 10V X7R ceramic capacitors (0603) TDK C1608X7R1A105K Taiyo Yuden LMK107BJ105KA |
+| C12-C16 | 5 | 330µF ±20%, 10V tantalum capacitors (D) AVX TPSD337M010R0050 |
+| C17-C21 | 5 | 33µF ±20%, 10V tantalum capacitors (B) AVX TPSB336M010R0250 |
 
 <!-- image -->
 
@@ -28,48 +28,48 @@ Features
 
 ## Ordering Information
 
-| PART        | TYPE   |
-|-------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX109EVKIT | EV Kit |
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                                     |
-|---------------------|-------|-------------------------------------------------------------------------------------------------|
-| C28-C47, C49, C50   |    22 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104KV      |
-| C48                 |     0 | Not installed, ceramic capacitor (1210)                                                         |
-| D1                  |     1 | 20V, 1A Schottky diode (SOD-123) Central Semiconductor CMMSH1- 20+, lead-free (Top Mark: CS20F) |
-| GNDI, GNDA          |     2 | Test point (black)                                                                              |
-| J1, J2, J3          |     3 | Dual-row (2 x 25) 50-pin headers                                                                |
-| JU1, JU2, JU3       |     3 | 2-pin headers                                                                                   |
-| JU4-JU10            |     7 | 3-pin headers                                                                                   |
-| R1, R2              |     2 | 10k multiturn potentiometer, 1/4in                                                              |
-| R3, R4              |     2 | 49.9 ±1% resistors (0603)                                                                       |
-| R5-R39              |    35 | 100 ±1% resistors (0402)                                                                        |
-| R40                 |     1 | 60.4k ±1% resistor (0603)                                                                       |
-| R41                 |     1 | 100k ±1% resistors (0603)                                                                       |
-| TEMP, TP1, TP2, VTT |     4 | Test points (red)                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C28-C47, C49, C50 | 22 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K Taiyo Yuden LMK105BJ104KV |
+| C48 | 0 | Not installed, ceramic capacitor (1210) |
+| D1 | 1 | 20V, 1A Schottky diode (SOD-123) Central Semiconductor CMMSH1- 20+, lead-free (Top Mark: CS20F) |
+| GNDI, GNDA | 2 | Test point (black) |
+| J1, J2, J3 | 3 | Dual-row (2 x 25) 50-pin headers |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| JU4-JU10 | 7 | 3-pin headers |
+| R1, R2 | 2 | 10k multiturn potentiometer, 1/4in |
+| R3, R4 | 2 | 49.9 ±1% resistors (0603) |
+| R5-R39 | 35 | 100 ±1% resistors (0402) |
+| R40 | 1 | 60.4k ±1% resistor (0603) |
+| R41 | 1 | 100k ±1% resistors (0603) |
+| TEMP, TP1, TP2, VTT | 4 | Test points (red) |
 
 ## MAX109 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                 |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------|
-| U1            |     1 | 8-bit, 2.2Gsps ADC with LVDS outputs (256 SBGA) Maxim MAX109EHF-D                                           |
-| U2            |     1 | 500mA adjustable LDO (6 SOT23) Maxim MAX1818EUT15# (Top Mark: AAS0) or Maxim MAX1818EUT20# (Top Mark: AANV) |
-| -             |     1 | Heatsink with fan (30mm x 30mm x 10mm) Cofan 30-1101 02                                                     |
-| -             |     9 | Shunts (JU1-JU9)                                                                                            |
-| -             |     1 | PCB: MAX109 Evaluation Kit                                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | 8-bit, 2.2Gsps ADC with LVDS outputs (256 SBGA) Maxim MAX109EHF-D |
+| U2 | 1 | 500mA adjustable LDO (6 SOT23) Maxim MAX1818EUT15# (Top Mark: AAS0) or Maxim MAX1818EUT20# (Top Mark: AANV) |
+| - | 1 | Heatsink with fan (30mm x 30mm x 10mm) Cofan 30-1101 02 |
+| - | 9 | Shunts (JU1-JU9) |
+| - | 1 | PCB: MAX109 Evaluation Kit |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| AVX Corp.             | 843-946-0238 | www.avxcorp.com       |
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com   |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX109 when contacting these component suppliers.
 
@@ -182,10 +182,10 @@ The REFOUT voltage output is also connected to potentiometers R1 and R2, which a
 
 Table 1. Reference Voltage (Jumper JU1)
 
-| SHUNT POSITION   | REFIN PIN           | EV KIT OPERATION                                                                                                                                  |
-|------------------|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| Installed        | Connected to REFOUT | REFIN connected to 2.5V precision reference REFOUT                                                                                                |
-| Not installed    | Not connected       | User-supplied reference voltage must be connected to pin 1 of jumper JU1 (connect the ground connection of the voltage reference to the GNDI pad) |
+| SHUNT POSITION | REFIN PIN | EV KIT OPERATION |
+| - | - | - |
+| Installed | Connected to REFOUT | REFIN connected to 2.5V precision reference REFOUT |
+| Not installed | Not connected | User-supplied reference voltage must be connected to pin 1 of jumper JU1 (connect the ground connection of the voltage reference to the GNDI pad) |
 
 ## Offset Adjustment
 
@@ -193,10 +193,10 @@ The MAX109 provides a VOSADJ pin that can be used to  compensate for system offs
 
 ## Table 2. VOSADJ (Jumper JU2)
 
-| SHUNT POSITION   | VOSADJ PIN                    | EV KIT OPERATION                                             |
-|------------------|-------------------------------|--------------------------------------------------------------|
-| Installed        | Connected to potentiometer R1 | VOSADJ pin voltage can be adjusted from 0 to 2.5V through R1 |
-| Not installed    | Internally connected          | VOSADJ pin voltage set to 1.25V                              |
+| SHUNT POSITION | VOSADJ PIN | EV KIT OPERATION |
+| - | - | - |
+| Installed | Connected to potentiometer R1 | VOSADJ pin voltage can be adjusted from 0 to 2.5V through R1 |
+| Not installed | Internally connected | VOSADJ pin voltage set to 1.25V |
 
 ## Sampling Adjustment
 
@@ -208,10 +208,10 @@ The MAX109 provides a SAMPADJ pin that can be used to  adjust the proper samplin
 
 Table 3. SAMPADJ (Jumper JU3)
 
-| SHUNT POSITION   | SAMPADJ PIN                   | EV KIT OPERATION                                              |
-|------------------|-------------------------------|---------------------------------------------------------------|
-| Installed        | Connected to potentiometer R2 | SAMPADJ pin voltage can be adjusted from 0 to 2.5V through R2 |
-| Not installed    | Internally connected          | SAMPADJ pin voltage set to 0V                                 |
+| SHUNT POSITION | SAMPADJ PIN | EV KIT OPERATION |
+| - | - | - |
+| Installed | Connected to potentiometer R2 | SAMPADJ pin voltage can be adjusted from 0 to 2.5V through R2 |
+| Not installed | Internally connected | SAMPADJ pin voltage set to 0V |
 
 ## T/H-Amplifier-to-Quantizer Capture Adjustment
 
@@ -219,10 +219,10 @@ The MAX109 DELGATE0 and DELGATE1 pins are used to configure the proper quantizer
 
 Table 4. Timing Adjustments for T/H Amplifier and Quantizer (Jumpers JU4 and JU5)
 
-| SAMPLING CLOCK SPEED        | JUMPER JU4 (DELGATE0) SHUNT POSITION   | JUMPER JU5 (DELGATE1) SHUNT POSITION   | TIME DELAY BETWEEN T/H AND QUANTIZER   |
-|-----------------------------|----------------------------------------|----------------------------------------|----------------------------------------|
-| f CLK = 2.2Gsps             | 1-2                                    | 2-3                                    | 25ps                                   |
-| f CLK = 1.75Gsps to 2.2Gsps | 2-3                                    | 1-2                                    | 50ps                                   |
+| SAMPLING CLOCK SPEED | JUMPER JU4 (DELGATE0) SHUNT POSITION | JUMPER JU5 (DELGATE1) SHUNT POSITION | TIME DELAY BETWEEN T/H AND QUANTIZER |
+| - | - | - | - |
+| f CLK = 2.2Gsps | 1-2 | 2-3 | 25ps |
+| f CLK = 1.75Gsps to 2.2Gsps | 2-3 | 1-2 | 50ps |
 
 Note: Jumpers JU4 and JU5 1-2/1-2 and 2-3/2-3 shunt config- urations are not allowed.
 
@@ -242,11 +242,11 @@ The MAX109's internal 1:4 demultiplexer spreads the ADC core's 8-bit data across
 
 ## Table 5. Data Rate Selection for Demultiplexer Operation Setting (Jumpers JU6 and JU7)
 
-| JU6 SHUNT POSITION (QDR)   | JU7 SHUNT POSITION (DDR)   | DEMULTIPLEXER OPERATION   | DCO SPEED   |
-|----------------------------|----------------------------|---------------------------|-------------|
-| X                          | 2-3                        | SDR mode                  | f CLK /4    |
-| 2-3                        | 1-2                        | DDR mode                  | f CLK /8    |
-| 1-2                        | 1-2                        | QDR mode                  | f CLK /16   |
+| JU6 SHUNT POSITION (QDR) | JU7 SHUNT POSITION (DDR) | DEMULTIPLEXER OPERATION | DCO SPEED |
+| - | - | - | - |
+| X | 2-3 | SDR mode | f CLK /4 |
+| 2-3 | 1-2 | DDR mode | f CLK /8 |
+| 1-2 | 1-2 | QDR mode | f CLK /16 |
 
 X = Don't care.
 
@@ -254,12 +254,12 @@ X = Don't care.
 
 Table 6. Output Bit Locations
 
-| CHANNEL   | BIT D7 (P/N)   | BIT D6 (P/N)   | BIT D5 (P/N)   | BIT D4 (P/N)   | BIT D3 (P/N)   | BIT D2 (P/N)   | BIT D1 (P/N)   | BIT D0 (P/N)   |
-|-----------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|----------------|
-| A         | J3-28/27       | J3-8/7         | J2-42/41       | J2-26/25       | J2-2/1         | J1-36/35       | J1-20/19       | J1-4/3         |
-| B         | J3-32/31       | J3-12/11       | J2-46/45       | J2-30/29       | J2-6/5         | J1-40/39       | J1-24/23       | J1-8/7         |
-| C         | J3-36/35       | J3-16/15       | J2-50/49       | J2-34/33       | J2-10/9        | J1-44/43       | J1-28/27       | J1-12/11       |
-| D         | J3-40/39       | J3-20/19       | J3-4/3         | J2-38/37       | J2-14/13       | J1-48/47       | J1-32/31       | J1-16/15       |
+| CHANNEL | BIT D7 (P/N) | BIT D6 (P/N) | BIT D5 (P/N) | BIT D4 (P/N) | BIT D3 (P/N) | BIT D2 (P/N) | BIT D1 (P/N) | BIT D0 (P/N) |
+| - | - | - | - | - | - | - | - | - |
+| A | J3-28/27 | J3-8/7 | J2-42/41 | J2-26/25 | J2-2/1 | J1-36/35 | J1-20/19 | J1-4/3 |
+| B | J3-32/31 | J3-12/11 | J2-46/45 | J2-30/29 | J2-6/5 | J1-40/39 | J1-24/23 | J1-8/7 |
+| C | J3-36/35 | J3-16/15 | J2-50/49 | J2-34/33 | J2-10/9 | J1-44/43 | J1-28/27 | J1-12/11 |
+| D | J3-40/39 | J3-20/19 | J3-4/3 | J2-38/37 | J2-14/13 | J1-48/47 | J1-32/31 | J1-16/15 |
 
 P = True/positive.
 
@@ -267,11 +267,11 @@ N = Complementary/negative.
 
 Table 7. Output Bit Locations
 
-| SIGNAL   | LOCATION (P/N)   |
-|----------|------------------|
-| J2-18/17 | DCO              |
-| J2-22/21 | DOR              |
-| J3-24/23 | RSTOUT           |
+| SIGNAL | LOCATION (P/N) |
+| - | - |
+| J2-18/17 | DCO |
+| J2-22/21 | DOR |
+| J3-24/23 | RSTOUT |
 
 P = True/positive.
 
@@ -299,10 +299,10 @@ The MAX109 features a pseudorandom number (PRN) generator for testing the demult
 
 Table 8. PRN Settings (Jumper JU8)
 
-| SHUNT POSITION   | PRN PIN           | PRN GENERATOR   |
-|------------------|-------------------|-----------------|
-| 1-2              | Connected to VCCD | Enabled         |
-| 2-3              | Connected to GNDD | Disabled        |
+| SHUNT POSITION | PRN PIN | PRN GENERATOR |
+| - | - | - |
+| 1-2 | Connected to VCCD | Enabled |
+| 2-3 | Connected to GNDD | Disabled |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

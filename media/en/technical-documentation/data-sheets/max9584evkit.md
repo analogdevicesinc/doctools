@@ -5,24 +5,24 @@ The MAX9584 evaluation kit (EV kit) is an assembled and tested PCB that demonstr
 
 ## Component List
 
-| DESIGNATION                           |   QTY | DESCRIPTION                                                                                              |
-|---------------------------------------|-------|----------------------------------------------------------------------------------------------------------|
-| C1                                    |     1 | 10µF ±10%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR60J106K TDK C2012X5R0J106K                    |
-| C2                                    |     1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104KT or equivalent |
-| C3, C4, C5                            |     0 | Not installed, aluminum electrolytic capacitors (6.3mm x 6.0mm)                                          |
-| IN_A, IN_B, IN_C, OUT_A, OUT_B, OUT_C |     6 | 75 Ω BNC PCB-mount jack connectors                                                                       |
-| R1-R6                                 |     6 | 75 Ω ±1% resistors (0603)                                                                                |
-| R7, R8, R9                            |     3 | 0 Ω resistors (0603)                                                                                     |
-| U1                                    |     1 | MAX9584AUA+ (8-pin µMAX)                                                                                 |
-| -                                     |     1 | PCB: MAX9584 Evaluation Kit+                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±10%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR60J106K TDK C2012X5R0J106K |
+| C2 | 1 | 0.1µF ±10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104KT or equivalent |
+| C3, C4, C5 | 0 | Not installed, aluminum electrolytic capacitors (6.3mm x 6.0mm) |
+| IN_A, IN_B, IN_C, OUT_A, OUT_B, OUT_C | 6 | 75 Ω BNC PCB-mount jack connectors |
+| R1-R6 | 6 | 75 Ω ±1% resistors (0603) |
+| R7, R8, R9 | 3 | 0 Ω resistors (0603) |
+| U1 | 1 | MAX9584AUA+ (8-pin µMAX) |
+| - | 1 | PCB: MAX9584 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9584 when contacting these component suppliers.
 
@@ -39,9 +39,9 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE   |
-|---------------|---------------|--------------|
-| MAX9584EVKIT+ | 0°C to +70°C* | 8 µMAX ®     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9584EVKIT+ | 0°C to +70°C* | 8 µMAX ® |
 
 µMAX is a registered trademark of Maxim Integrated Products, Inc.
 

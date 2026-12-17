@@ -13,33 +13,33 @@ The MAX147 EV kit evaluates both the MAX147 and the MAX146. To evaluate the MAX1
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                          |
-|--------------------------|-------|--------------------------------------|
-| C1, C7-C14               |     9 | 0.01µF ceramic capacitors            |
-| C2, C4, C6, C15, C17-C20 |     8 | 0.1µF ceramic capacitors             |
-| C3                       |     1 | 4.7µF tantalum capacitor             |
-| C5                       |     1 | 10µF tantalum capacitor              |
-| C16                      |     1 | 0.047µF ceramic capacitor            |
-| J1                       |     1 | 2x20 right-angle socket              |
-| J18                      |     1 | 10-pin header                        |
-| JU1, JU2, JU5            |     3 | 2-pin jumpers                        |
-| R1-R8                    |     8 | 1k Ω , 5% resistors                  |
-| R9                       |     1 | 10k Ω , 5%, 10-pin SIP resistor pack |
-| R10-R13                  |     0 | Open                                 |
-| R14                      |     1 | 220k Ω , 5% resistor                 |
-| R15                      |     1 | 180k Ω , 5% resistor                 |
-| R16                      |     1 | 100k Ω trim pot                      |
-| R17, R21                 |     2 | 1M Ω , 5% resistors                  |
-| R18                      |     1 | 100 Ω , 5% resistor                  |
-| U1                       |     1 | Maxim MAX147BCPP                     |
-| U2                       |     1 | Maxim MAX872CPA                      |
-| U3                       |     1 | Maxim MAX393CPE                      |
-| U4                       |     1 | Maxim MAX666CPA                      |
-| U5                       |     1 | Maxim MAX495CPA                      |
-| U6                       |     1 | 74HCT04                              |
-| U7                       |     1 | Maxim MAX494CPD                      |
-| None                     |     1 | PC board                             |
-| None                     |     1 | Software disk, MAX147 Evaluation Kit |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7-C14 | 9 | 0.01µF ceramic capacitors |
+| C2, C4, C6, C15, C17-C20 | 8 | 0.1µF ceramic capacitors |
+| C3 | 1 | 4.7µF tantalum capacitor |
+| C5 | 1 | 10µF tantalum capacitor |
+| C16 | 1 | 0.047µF ceramic capacitor |
+| J1 | 1 | 2x20 right-angle socket |
+| J18 | 1 | 10-pin header |
+| JU1, JU2, JU5 | 3 | 2-pin jumpers |
+| R1-R8 | 8 | 1k Ω , 5% resistors |
+| R9 | 1 | 10k Ω , 5%, 10-pin SIP resistor pack |
+| R10-R13 | 0 | Open |
+| R14 | 1 | 220k Ω , 5% resistor |
+| R15 | 1 | 180k Ω , 5% resistor |
+| R16 | 1 | 100k Ω trim pot |
+| R17, R21 | 2 | 1M Ω , 5% resistors |
+| R18 | 1 | 100 Ω , 5% resistor |
+| U1 | 1 | Maxim MAX147BCPP |
+| U2 | 1 | Maxim MAX872CPA |
+| U3 | 1 | Maxim MAX393CPE |
+| U4 | 1 | Maxim MAX666CPA |
+| U5 | 1 | Maxim MAX495CPA |
+| U6 | 1 | 74HCT04 |
+| U7 | 1 | Maxim MAX494CPD |
+| None | 1 | PC board |
+| None | 1 | Software disk, MAX147 Evaluation Kit |
 
 - ¤ Proven PC Board Layout
 - ¤ Complete Evaluation System
@@ -50,29 +50,29 @@ The MAX147 EV kit evaluates both the MAX147 and the MAX146. To evaluate the MAX1
 
 ## Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE   |
-|-----------------|---------------|--------------|
-| MAX147EVKIT-DIP | 0°C to +70°C  | Through-Hole |
-| MAX147EVC16-DIP | 0°C to +70°C  | Through-Hole |
-| MAX147EVC32-DIP | 0°C to +70°C  | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX147EVKIT-DIP | 0°C to +70°C | Through-Hole |
+| MAX147EVC16-DIP | 0°C to +70°C | Through-Hole |
+| MAX147EVC32-DIP | 0°C to +70°C | Through-Hole |
 
 ## MAX147EVC16
 
 ## System Component List
 
-|   QTY | DESCRIPTION                             |
-|-------|-----------------------------------------|
-|     1 | MAX147 Evaluation Kit (MAX147EVKIT-DIP) |
-|     1 | 68HC16 µC Module (68HC16MODULE-DIP)     |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MAX147 Evaluation Kit (MAX147EVKIT-DIP) |
+| 1 | 68HC16 µC Module (68HC16MODULE-DIP) |
 
 ## MAX147EVC32
 
 ## System Component List
 
-|   QTY | DESCRIPTION                             |
-|-------|-----------------------------------------|
-|     1 | MAX147 Evaluation Kit (MAX147EVKIT-DIP) |
-|     1 | 80C32 µC Module (80C32MODULE-DIP)       |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MAX147 Evaluation Kit (MAX147EVKIT-DIP) |
+| 1 | 80C32 µC Module (80C32MODULE-DIP) |
 
 ## MAX147 Stand-Alone EV Kit
 
@@ -174,18 +174,18 @@ The EV kit software program KIT147.S19 loaded into the 68HC16 module uses a 24-b
 
 Table 1. Recommended QSPI Setup Parameters for 24 Bits per Transfer (used in KIT147.S19)
 
-| PARAMETER   | VALUE                                                                                                      |
-|-------------|------------------------------------------------------------------------------------------------------------|
-| SPBR        | 5 (1.68MHz)                                                                                                |
-| CPOL        | 0 (clock is idle low)                                                                                      |
-| CPHA        | 0 (data is stable on clock rising edge)                                                                    |
-| BITS        | 16 (when enabled)                                                                                          |
-| DTL         | 4 (7.6µs delay used in internal clock mode)                                                                |
-| TR0         | 0000 0000 1xxx xxyy (configure and start conversion)                                                       |
-| TR1         | 0000 0000 0000 0000 (read data)                                                                            |
-| CR0         | External clock: 1000 xxx0 (hold CS low). Internal clock: 1010 xxx0 (hold CS low; DT delay after transfer). |
-| CR1         | 0100 xxx0 (16-bit enable)                                                                                  |
-| RR1         | Received data, left justified, with one lead- ing zero bit                                                 |
+| PARAMETER | VALUE |
+| - | - |
+| SPBR | 5 (1.68MHz) |
+| CPOL | 0 (clock is idle low) |
+| CPHA | 0 (data is stable on clock rising edge) |
+| BITS | 16 (when enabled) |
+| DTL | 4 (7.6µs delay used in internal clock mode) |
+| TR0 | 0000 0000 1xxx xxyy (configure and start conversion) |
+| TR1 | 0000 0000 0000 0000 (read data) |
+| CR0 | External clock: 1000 xxx0 (hold CS low). Internal clock: 1010 xxx0 (hold CS low; DT delay after transfer). |
+| CR1 | 0100 xxx0 (16-bit enable) |
+| RR1 | Received data, left justified, with one lead- ing zero bit |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -211,16 +211,16 @@ The MAX146 can use either its internal reference or an external reference. On th
 
 ## Table 2. Recommended QSPI Setup Parameters for 16 Bits per Transfer (used in KIT14716.S19)
 
-| PARAMETER   | VALUE                                                                                                   |
-|-------------|---------------------------------------------------------------------------------------------------------|
-| SPBR        | 5 (1.68MHz)                                                                                             |
-| CPOL        | 0 (clock is idle low)                                                                                   |
-| CPHA        | 0 (data is stable on clock rising edge)                                                                 |
-| BITS        | 16                                                                                                      |
-| DTL         | 4 (7.6µs delay used in internal clock mode)                                                             |
-| TR0         | 0000 0001 xxxx xyy0 (configure and start conversion)                                                    |
-| CR0         | External clock: 1100 xxx0 (16-bit transfer). Internal clock: 1110 xxx0 (16-bit transfer with DT delay). |
-| RR0         | Received data, left justified                                                                           |
+| PARAMETER | VALUE |
+| - | - |
+| SPBR | 5 (1.68MHz) |
+| CPOL | 0 (clock is idle low) |
+| CPHA | 0 (data is stable on clock rising edge) |
+| BITS | 16 |
+| DTL | 4 (7.6µs delay used in internal clock mode) |
+| TR0 | 0000 0001 xxxx xyy0 (configure and start conversion) |
+| CR0 | External clock: 1100 xxx0 (16-bit transfer). Internal clock: 1110 xxx0 (16-bit transfer with DT delay). |
+| RR0 | Received data, left justified |
 
 For lowest component count, enable the MAX146's internal  reference by removing the shunts from JU2 and JU5. This enables the internal bandgap reference and the reference buffer, driving VREF internally to 2.5V. A 0.01µF ceramic bypass capacitor near REFADJ (C1 on the EV kit) provides noise filtering for the bandgap reference.
 
@@ -250,26 +250,26 @@ When using an input buffer, the buffer output cannot reach the power-supply rail
 
 Table 3. MAX147 EV Kit Command Reference
 
-| KEY                    | FUNCTION                                                                                                                                                                                                                                                     |
-|------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 0, 1, 2, 3, 4, 5, 6, 7 | Enables or disables the corresponding input channel 0, 1, 2, 3, 4, 5, 6, or 7. The EV kit software scans all enabled channels.                                                                                                                               |
-| C                      | Displays the conversion results in decimal form.                                                                                                                                                                                                             |
-| D                      | Delay between samples. Delays longer than one second are handled by the IBM PC; otherwise, the µC module han- dles the delay. Timing is approximate and should be verified with an oscilloscope.                                                             |
-| L                      | Enables or disables data logging. If the -L command-line option was not specified, the L command prompts for a log-file name.                                                                                                                                |
-| O                      | Oscilloscope demo. Samples are collected and discarded as fast as possible. Observe waveforms and timing with an oscilloscope.                                                                                                                               |
-| P                      | Power-up delay. Timing is approximate and should be verified with an oscilloscope. When using an external refer- ence, power-up delay is not necessary and should be set to zero. Power-up delay is used regardless of which power-cycling mode is selected. |
-| S                      | Samples one of the eight inputs at high speed. The sampling rate is controlled by the P and D delays. Due to pro- gram overhead, the O and S commands operate at different rates. Timing should be verified with an oscilloscope.                            |
-| V                      | Displays the conversion results in volts.                                                                                                                                                                                                                    |
-| F1                     | Chooses input scale (unipolar, bipolar, unipolar differential, bipolar differential) for all enabled channels. Disabled channels are unaffected.                                                                                                             |
-| F3                     | Writes a marker into the data-log file.                                                                                                                                                                                                                      |
-| F4                     | Measures the value of a user-applied COM voltage.                                                                                                                                                                                                            |
-| F5                     | Changes the assumed value of VREF.                                                                                                                                                                                                                           |
-| F6                     | Changes the assumed voltage at COM. Selecting G connects the COM pin to ground; selecting E connects the COM pin to the EXTCOM input pad.                                                                                                                    |
-| F7                     | Internal clock mode                                                                                                                                                                                                                                          |
-| F8                     | External clock mode                                                                                                                                                                                                                                          |
-| ,                      | Selects power-down mode.                                                                                                                                                                                                                                     |
-| ALT+T                  | Switches back to terminal mode.                                                                                                                                                                                                                              |
-| ALT+X                  | Exits to DOS.                                                                                                                                                                                                                                                |
+| KEY | FUNCTION |
+| - | - |
+| 0, 1, 2, 3, 4, 5, 6, 7 | Enables or disables the corresponding input channel 0, 1, 2, 3, 4, 5, 6, or 7. The EV kit software scans all enabled channels. |
+| C | Displays the conversion results in decimal form. |
+| D | Delay between samples. Delays longer than one second are handled by the IBM PC; otherwise, the µC module han- dles the delay. Timing is approximate and should be verified with an oscilloscope. |
+| L | Enables or disables data logging. If the -L command-line option was not specified, the L command prompts for a log-file name. |
+| O | Oscilloscope demo. Samples are collected and discarded as fast as possible. Observe waveforms and timing with an oscilloscope. |
+| P | Power-up delay. Timing is approximate and should be verified with an oscilloscope. When using an external refer- ence, power-up delay is not necessary and should be set to zero. Power-up delay is used regardless of which power-cycling mode is selected. |
+| S | Samples one of the eight inputs at high speed. The sampling rate is controlled by the P and D delays. Due to pro- gram overhead, the O and S commands operate at different rates. Timing should be verified with an oscilloscope. |
+| V | Displays the conversion results in volts. |
+| F1 | Chooses input scale (unipolar, bipolar, unipolar differential, bipolar differential) for all enabled channels. Disabled channels are unaffected. |
+| F3 | Writes a marker into the data-log file. |
+| F4 | Measures the value of a user-applied COM voltage. |
+| F5 | Changes the assumed value of VREF. |
+| F6 | Changes the assumed voltage at COM. Selecting G connects the COM pin to ground; selecting E connects the COM pin to the EXTCOM input pad. |
+| F7 | Internal clock mode |
+| F8 | External clock mode |
+| , | Selects power-down mode. |
+| ALT+T | Switches back to terminal mode. |
+| ALT+X | Exits to DOS. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -277,31 +277,31 @@ Table 3. MAX147 EV Kit Command Reference
 
 ## Table 4. Command-Line Options when Starting MAX147 Software
 
-| COMMAND    | FUNCTION                                                                    |
-|------------|-----------------------------------------------------------------------------|
-| 1          | Defaults to COM1 PC serial port.                                            |
-| 2          | Defaults to COM2 PC serial port.                                            |
-| MONO       | For use with monochrome or LCD display.                                     |
+| COMMAND | FUNCTION |
+| - | - |
+| 1 | Defaults to COM1 PC serial port. |
+| 2 | Defaults to COM2 PC serial port. |
+| MONO | For use with monochrome or LCD display. |
 | -Lfilename | Opens file filename for data logging and enables the data-logging commands. |
-| VREF vvv   | Specifies the actual measured voltage at the VREF pin (nominally 2.5V).     |
-| COM vvv    | Specifies the voltage at the COM pin.                                       |
-| ?          | Lists command-line options.                                                 |
-| 146        | Enables MAX146-specific program features (FASTPD power-down mode).          |
+| VREF vvv | Specifies the actual measured voltage at the VREF pin (nominally 2.5V). |
+| COM vvv | Specifies the voltage at the COM pin. |
+| ? | Lists command-line options. |
+| 146 | Enables MAX146-specific program features (FASTPD power-down mode). |
 
 ## Table 5. Jumper Settings on MAX147 EV Kit
 
-| JUMPER   | STATE                  | FUNCTION                                                                     |
-|----------|------------------------|------------------------------------------------------------------------------|
-| JU1      | Closed                 | Ties SHDN to pin 29 on the µC module.                                        |
-| JU1      | Open (default)         | Forces SHDN to float.                                                        |
-| JU2*     | Closed (default)       | Disable internal reference. VREF is an input.                                |
-| JU2*     | Open                   | Enable internal reference. VREF is a 2.5V output ( not allowed with MAX147). |
-| JU3      | Closed (default trace) | Current-sense jumper. The MAX147 draws its +3V supply through this trace.    |
-| JU3      | Open                   | Do not operate kit with JU3 open.                                            |
-| JU4      | Closed (default trace) | Switch U3 drives COM.                                                        |
-| JU4      | Open                   | COM must be driven by an external source.                                    |
-| JU5*     | Closed (default)       | Drive VREF with external reference.                                          |
-| JU5*     | Open                   | Use internal reference ( not allowed with MAX147).                           |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Closed | Ties SHDN to pin 29 on the µC module. |
+| JU1 | Open (default) | Forces SHDN to float. |
+| JU2* | Closed (default) | Disable internal reference. VREF is an input. |
+| JU2* | Open | Enable internal reference. VREF is a 2.5V output ( not allowed with MAX147). |
+| JU3 | Closed (default trace) | Current-sense jumper. The MAX147 draws its +3V supply through this trace. |
+| JU3 | Open | Do not operate kit with JU3 open. |
+| JU4 | Closed (default trace) | Switch U3 drives COM. |
+| JU4 | Open | COM must be driven by an external source. |
+| JU5* | Closed (default) | Drive VREF with external reference. |
+| JU5* | Open | Use internal reference ( not allowed with MAX147). |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -371,28 +371,28 @@ Maxim cannot assume responsibility for use of any circuitry other than circuitry
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_68HC16 Module Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| C1, C2, C3    |     3 | 1µF ceramic capacitors                                     |
-| C4, C5        |     2 | 22µF, 25V radial-lead electrolytic capacitors              |
-| C6, C7        |     2 | 22pF capacitors                                            |
-| C8            |     1 | 0.01µF capacitor                                           |
-| C9            |     0 | Reference designator, not used                             |
-| C10-C14       |     5 | 0.1µF capacitors                                           |
-| D1            |     1 | 1N4001 diode                                               |
-| J1            |     1 | 40-pin right-angle male connector                          |
-| J2            |     1 | 2-circuit terminal block                                   |
-| J3            |     1 | Right-angle printed circuit board mount, DB9 female socket |
-| J4            |     0 | Open                                                       |
-| JU1           |     0 | Open                                                       |
-| JU2           |     0 | Reference designator, not used                             |
-| JU3           |     0 | Open                                                       |
-| JU4           |     0 | Open                                                       |
-| JU5           |     0 | Open                                                       |
-| L1            |     0 | Open                                                       |
-| L2            |     0 | Open                                                       |
-| LED1          |     1 | Light-emitting diode                                       |
-| R1            |     1 | 10M Ω , 5% resistor                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 1µF ceramic capacitors |
+| C4, C5 | 2 | 22µF, 25V radial-lead electrolytic capacitors |
+| C6, C7 | 2 | 22pF capacitors |
+| C8 | 1 | 0.01µF capacitor |
+| C9 | 0 | Reference designator, not used |
+| C10-C14 | 5 | 0.1µF capacitors |
+| D1 | 1 | 1N4001 diode |
+| J1 | 1 | 40-pin right-angle male connector |
+| J2 | 1 | 2-circuit terminal block |
+| J3 | 1 | Right-angle printed circuit board mount, DB9 female socket |
+| J4 | 0 | Open |
+| JU1 | 0 | Open |
+| JU2 | 0 | Reference designator, not used |
+| JU3 | 0 | Open |
+| JU4 | 0 | Open |
+| JU5 | 0 | Open |
+| L1 | 0 | Open |
+| L2 | 0 | Open |
+| LED1 | 1 | Light-emitting diode |
+| R1 | 1 | 10M Ω , 5% resistor |
 
 ## 68HC16 Module \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_General Description
 
@@ -404,27 +404,27 @@ QSPI is a trademark of Motorola Corp.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                |
-|---------------|-------|------------------------------------------------------------|
-| R2            |     1 | 330k Ω , 5% resistor                                       |
-| R3, R4        |     2 | 10k Ω , 5% resistors                                       |
-| R5            |     1 | 470 Ω , 5% resistor                                        |
-| R6            |     1 | 10k Ω SIP resistor                                         |
-| SW1           |     1 | Slide switch                                               |
-| SW2           |     1 | Momentary pushbutton switch                                |
-| U1            |     1 | 68HC16 µC MC68HC16Z1CFC16 (132-pin plastic quad flat pack) |
-| U2            |     1 | Maxim MAX233CPP                                            |
-| U3            |     1 | 27C256 EPROM containing monitor program                    |
-| U4            |     1 | 7805 regulator, TO-220 size                                |
-| U5            |     1 | 62256 (32K x 8) static RAM                                 |
-| U6            |     1 | 74HCT245 bidirectional buffer                              |
-| U7            |     1 | Maxim MAX707CPA                                            |
-| Y1            |     1 | 32.768kHz watch crystal                                    |
-| None          |     4 | Rubber feet                                                |
-| None          |     1 | 28-pin socket for U3                                       |
-| None          |     1 | 20-pin socket for U6                                       |
-| None          |     1 | 3" x 5" printed circuit board                              |
-| None          |     1 | Heatsink for U4, thermalloy # 6078                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R2 | 1 | 330k Ω , 5% resistor |
+| R3, R4 | 2 | 10k Ω , 5% resistors |
+| R5 | 1 | 470 Ω , 5% resistor |
+| R6 | 1 | 10k Ω SIP resistor |
+| SW1 | 1 | Slide switch |
+| SW2 | 1 | Momentary pushbutton switch |
+| U1 | 1 | 68HC16 µC MC68HC16Z1CFC16 (132-pin plastic quad flat pack) |
+| U2 | 1 | Maxim MAX233CPP |
+| U3 | 1 | 27C256 EPROM containing monitor program |
+| U4 | 1 | 7805 regulator, TO-220 size |
+| U5 | 1 | 62256 (32K x 8) static RAM |
+| U6 | 1 | 74HCT245 bidirectional buffer |
+| U7 | 1 | Maxim MAX707CPA |
+| Y1 | 1 | 32.768kHz watch crystal |
+| None | 4 | Rubber feet |
+| None | 1 | 28-pin socket for U3 |
+| None | 1 | 20-pin socket for U6 |
+| None | 1 | 3" x 5" printed circuit board |
+| None | 1 | Heatsink for U4, thermalloy # 6078 |
 
 ## 68HC16 Module \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Detailed Description
 
@@ -466,51 +466,51 @@ The 68HC16 µC generates various enable signals for different address ranges. Th
 
 Table 1.  Serial Communications Port J3
 
-|   PIN | NAME   | FUNCTION                                         |
-|-------|--------|--------------------------------------------------|
-|     1 | DCD    | Handshake; hard-wired to DTR and DSR             |
-|     2 | RXD    | RS-232-compatible data output from 68HC16 module |
-|     3 | TXD    | RS-232-compatible data input to 68HC16 module    |
-|     4 | DTR    | Handshake; hard-wired to DCD and DSR             |
-|     5 | GND    | Signal ground connection                         |
-|     6 | DSR    | Handshake; hard-wired to DCD and DTR             |
-|     7 | RTS    | Handshake; hard-wired to CTS                     |
-|     8 | CTS    | Handshake; hard-wired to RTS                     |
-|     9 | None   | Unused                                           |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | DCD | Handshake; hard-wired to DTR and DSR |
+| 2 | RXD | RS-232-compatible data output from 68HC16 module |
+| 3 | TXD | RS-232-compatible data input to 68HC16 module |
+| 4 | DTR | Handshake; hard-wired to DCD and DSR |
+| 5 | GND | Signal ground connection |
+| 6 | DSR | Handshake; hard-wired to DCD and DTR |
+| 7 | RTS | Handshake; hard-wired to CTS |
+| 8 | CTS | Handshake; hard-wired to RTS |
+| 9 | None | Unused |
 
 Table 2.  40-Pin Data-Connector Signals
 
-| PIN   | NAME    | FUNCTION                     |
-|-------|---------|------------------------------|
-| 1-4   | GND     | Ground                       |
-| 5, 6  | VPREREG | Unregulated input voltage    |
-| 7, 8  | VCC     | +5V from on-board regulator  |
-| 9     | RD      | Read strobe                  |
-| 10    | WR      | Write strobe                 |
-| 11    | 7E000   | Chip select for 7E000-7E7FF  |
-| 12    | 7E800   | Chip select for 7E800-7EFFF  |
-| 13    | 7F000   | Chip select for 7F000-7F7FF  |
-| 14    | 7F800   | Chip select for 7F800-7FFFF  |
-| 15    | A00     | Address bit 0 (LSB)          |
-| 16    | A01     | Address bit 1                |
-| 17    | A02     | Address bit 2                |
-| 18    | A03     | Address bit 3                |
-| 19    | EXTD0   | Buffered data bus 0 (LSB)    |
-| 20-26 | EXTD1-7 | Buffered data bus bits 1-7   |
-| 27    | IC1     | General I/O port bit 0 (LSB) |
-| 28    | IC2     | General I/O port bit 1       |
-| 29    | IC3     | General I/O port bit 2       |
-| 30    | OC1     | General I/O port bit 3       |
-| 31    | OC2     | General I/O port bit 4       |
-| 32    | OC3     | General I/O port bit 5       |
-| 33    | OC4     | General I/O port bit 6       |
-| 34    | IC4     | General I/O port bit 7       |
-| 35    | MISO    | QSPI master-in, slave-out    |
-| 36    | MOSI    | QSPI master-out, slave-in    |
-| 37    | SCK     | QSPI serial clock            |
-| 38    | PCS0/SS | QSPI chip-select output      |
-| 39    | CLKOUT  | System clock output          |
-| 40    | PWMA    | Pulse-width-modulator output |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1-4 | GND | Ground |
+| 5, 6 | VPREREG | Unregulated input voltage |
+| 7, 8 | VCC | +5V from on-board regulator |
+| 9 | RD | Read strobe |
+| 10 | WR | Write strobe |
+| 11 | 7E000 | Chip select for 7E000-7E7FF |
+| 12 | 7E800 | Chip select for 7E800-7EFFF |
+| 13 | 7F000 | Chip select for 7F000-7F7FF |
+| 14 | 7F800 | Chip select for 7F800-7FFFF |
+| 15 | A00 | Address bit 0 (LSB) |
+| 16 | A01 | Address bit 1 |
+| 17 | A02 | Address bit 2 |
+| 18 | A03 | Address bit 3 |
+| 19 | EXTD0 | Buffered data bus 0 (LSB) |
+| 20-26 | EXTD1-7 | Buffered data bus bits 1-7 |
+| 27 | IC1 | General I/O port bit 0 (LSB) |
+| 28 | IC2 | General I/O port bit 1 |
+| 29 | IC3 | General I/O port bit 2 |
+| 30 | OC1 | General I/O port bit 3 |
+| 31 | OC2 | General I/O port bit 4 |
+| 32 | OC3 | General I/O port bit 5 |
+| 33 | OC4 | General I/O port bit 6 |
+| 34 | IC4 | General I/O port bit 7 |
+| 35 | MISO | QSPI master-in, slave-out |
+| 36 | MOSI | QSPI master-out, slave-in |
+| 37 | SCK | QSPI serial clock |
+| 38 | PCS0/SS | QSPI chip-select output |
+| 39 | CLKOUT | System clock output |
+| 40 | PWMA | Pulse-width-modulator output |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -518,30 +518,30 @@ Table 2.  40-Pin Data-Connector Signals
 
 Table 3. 68HC16 Module Memory Map (all address values are in 20-bit hex)
 
-| PIN         | FUNCTION                                      |
-|-------------|-----------------------------------------------|
-| 00000-07FFF | Boot ROM (U3, strobed by CSBOOT)              |
-| 08000-0FFFF | Shadow of boot ROM                            |
-| 10000-17FFF | User RAM (U5, strobed by CS0 and CS2)         |
-| 18000-1FFFF | Shadow of user RAM                            |
-| 20000-203FF | Internal standby RAM; 1kbyte                  |
-| 20400-7DFFF | Unused                                        |
-| 7E000-7E7FF | External chip select (J1 pin 11) (CS7)        |
-| 7E800-7EFFF | External chip select (J1 pin 12) (CS8)        |
-| 7F000-7F7FF | External chip select (J1 pin 13) (CS9)        |
-| 7F800-7FFFF | External chip select (J1 pin 14) (CS10)       |
-| 80000-F7FFF | Not accessed by the 68HC16                    |
-| F8000-FF6FF | Unused                                        |
-| FF700-FF73F | 68HC16's built-in ADC (not used)              |
-| FF740-FF8FF | Unused                                        |
-| FF900-FF93F | General-purpose timer module (GPT)            |
-| FF940-FF9FF | Unused                                        |
-| FFA00-FFA7F | System integration module (SIM)               |
-| FFA80-FFAFF | Unused                                        |
+| PIN | FUNCTION |
+| - | - |
+| 00000-07FFF | Boot ROM (U3, strobed by CSBOOT) |
+| 08000-0FFFF | Shadow of boot ROM |
+| 10000-17FFF | User RAM (U5, strobed by CS0 and CS2) |
+| 18000-1FFFF | Shadow of user RAM |
+| 20000-203FF | Internal standby RAM; 1kbyte |
+| 20400-7DFFF | Unused |
+| 7E000-7E7FF | External chip select (J1 pin 11) (CS7) |
+| 7E800-7EFFF | External chip select (J1 pin 12) (CS8) |
+| 7F000-7F7FF | External chip select (J1 pin 13) (CS9) |
+| 7F800-7FFFF | External chip select (J1 pin 14) (CS10) |
+| 80000-F7FFF | Not accessed by the 68HC16 |
+| F8000-FF6FF | Unused |
+| FF700-FF73F | 68HC16's built-in ADC (not used) |
+| FF740-FF8FF | Unused |
+| FF900-FF93F | General-purpose timer module (GPT) |
+| FF940-FF9FF | Unused |
+| FFA00-FFA7F | System integration module (SIM) |
+| FFA80-FFAFF | Unused |
 | FFB00-FFB07 | Internal standby RAM (SRAM) control registers |
-| FFB08-FFBFF | Unused                                        |
-| FFC00-FFDFF | Queued serial module (QSM)                    |
-| FFE00-FFFFF | Unused                                        |
+| FFB08-FFBFF | Unused |
+| FFC00-FFDFF | Queued serial module (QSM) |
+| FFE00-FFFFF | Unused |
 
 <!-- image -->
 
@@ -573,19 +573,19 @@ If the LED remains on and does not flash, then the problem is either U3 (the EPR
 
 Figure 1. 68HC16 Module Schematic
 
-| ADDRESS RANGE   | CSBOOT   | CS0   | CS1   | CS2   | CS5   | CS6   | CS7   | CS8   | CS9   | CS10   |
-|-----------------|----------|-------|-------|-------|-------|-------|-------|-------|-------|--------|
-| 0xxxx read      | L        | H     | H     | H     | H     | H     | H     | H     | H     | H      |
-| 1xxxx read      | H        | H     | H     | L     | H     | H     | H     | H     | H     | H      |
-| 1xxxx write     | H        | L     | H     | H     | H     | H     | H     | H     | H     | H      |
-| 7E0xx read      | H        | H     | L     | H     | H     | L     | L     | H     | H     | H      |
-| 7E0xx write     | H        | H     | H     | H     | L     | L     | L     | H     | H     | H      |
-| 7E8xx read      | H        | H     | L     | H     | H     | L     | H     | L     | H     | H      |
-| 7E8xx write     | H        | H     | H     | H     | L     | L     | H     | L     | H     | H      |
-| 7F0xx read      | H        | H     | L     | H     | H     | L     | H     | H     | L     | H      |
-| 7F0xx write     | H        | H     | H     | H     | L     | L     | H     | H     | L     | H      |
-| 7F8xx read      | H        | H     | L     | H     | H     | L     | H     | H     | H     | L      |
-| 7F8xx write     | H        | H     | H     | H     | L     | L     | H     | H     | H     | L      |
+| ADDRESS RANGE | CSBOOT | CS0 | CS1 | CS2 | CS5 | CS6 | CS7 | CS8 | CS9 | CS10 |
+| - | - | - | - | - | - | - | - | - | - | - |
+| 0xxxx read | L | H | H | H | H | H | H | H | H | H |
+| 1xxxx read | H | H | H | L | H | H | H | H | H | H |
+| 1xxxx write | H | L | H | H | H | H | H | H | H | H |
+| 7E0xx read | H | H | L | H | H | L | L | H | H | H |
+| 7E0xx write | H | H | H | H | L | L | L | H | H | H |
+| 7E8xx read | H | H | L | H | H | L | H | L | H | H |
+| 7E8xx write | H | H | H | H | L | L | H | L | H | H |
+| 7F0xx read | H | H | L | H | H | L | H | H | L | H |
+| 7F0xx write | H | H | H | H | L | L | H | H | L | H |
+| 7F8xx read | H | H | L | H | H | L | H | H | H | L |
+| 7F8xx write | H | H | H | H | L | L | H | H | H | L |
 
 <!-- image -->
 
@@ -633,33 +633,33 @@ Figure 4.  68HC16 Module PC Board Layout-Solder Side
 
 ## \_\_\_\_80C32 Module Component List
 
-| DESIGNATION                           |   QTY | DESCRIPTION                               |
-|---------------------------------------|-------|-------------------------------------------|
-| C1, C2                                |     2 | 15pF ceramic capacitors                   |
-| C4, C5, C6, C7, C8, C9, C10, C11, C12 |     9 | 0.1µF, 50V ceramic capacitors             |
-| C3, C13, C14                          |     3 | 22µF, 16V radial electrolytic capacitors  |
-| D1                                    |     1 | 1N4001 diode                              |
-| J1                                    |     1 | 40-pin right-angle male connector         |
-| J2                                    |     1 | DB9 right-angle socket                    |
-| R1                                    |     1 | 620 Ω resistor                            |
-| RS1                                   |     1 | 10k Ω 10-pin, 9-resistor SIP              |
-| SW1                                   |     1 | Power switch                              |
-| SW2                                   |     1 | Reset switch                              |
-| IC1                                   |     1 | 80C32                                     |
-| IC2                                   |     1 | MAX233CPP                                 |
-| IC3                                   |     1 | 27C64                                     |
-| IC4                                   |     1 | 74HCT573                                  |
-| IC5                                   |     1 | 74HCT139                                  |
-| IC6                                   |     1 | 74HCT08                                   |
-| IC7                                   |     1 | 74HCT245                                  |
-| IC8                                   |     1 | 62256                                     |
-| IC9                                   |     1 | 78M05                                     |
-| IC10                                  |     1 | MAX707CPA                                 |
-| Y1                                    |     1 | 11.059MHz crystal                         |
-| None                                  |     1 | 2-pin power connector                     |
-| None                                  |     1 | 28-pin 600-mil socket for IC3 (the EPROM) |
-| None                                  |     4 | Rubber feet                               |
-| None                                  |     1 | 3.00" x 5.50" PC board                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 15pF ceramic capacitors |
+| C4, C5, C6, C7, C8, C9, C10, C11, C12 | 9 | 0.1µF, 50V ceramic capacitors |
+| C3, C13, C14 | 3 | 22µF, 16V radial electrolytic capacitors |
+| D1 | 1 | 1N4001 diode |
+| J1 | 1 | 40-pin right-angle male connector |
+| J2 | 1 | DB9 right-angle socket |
+| R1 | 1 | 620 Ω resistor |
+| RS1 | 1 | 10k Ω 10-pin, 9-resistor SIP |
+| SW1 | 1 | Power switch |
+| SW2 | 1 | Reset switch |
+| IC1 | 1 | 80C32 |
+| IC2 | 1 | MAX233CPP |
+| IC3 | 1 | 27C64 |
+| IC4 | 1 | 74HCT573 |
+| IC5 | 1 | 74HCT139 |
+| IC6 | 1 | 74HCT08 |
+| IC7 | 1 | 74HCT245 |
+| IC8 | 1 | 62256 |
+| IC9 | 1 | 78M05 |
+| IC10 | 1 | MAX707CPA |
+| Y1 | 1 | 11.059MHz crystal |
+| None | 1 | 2-pin power connector |
+| None | 1 | 28-pin 600-mil socket for IC3 (the EPROM) |
+| None | 4 | Rubber feet |
+| None | 1 | 3.00" x 5.50" PC board |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_80C32 Module
 
@@ -713,14 +713,14 @@ Logic on the module board generates various enable signals for different address
 
 Table 1.  Address Ranges in Hexadecimal
 
-| ADDRESS RANGE (HEX)   | ADDRESS RANGE (HEX)   | ENABLE SIGNAL   |
-|-----------------------|-----------------------|-----------------|
-| 0000                  | 3FFF                  | ROM             |
-| 4000                  | BFFF                  | RAM             |
-| C000                  | CFFF                  | CS0             |
-| D000                  | DFFF                  | CS1             |
-| E000                  | EFFF                  | CS2             |
-| F000                  | FFFF                  | CS3             |
+| ADDRESS RANGE (HEX) | ADDRESS RANGE (HEX) | ENABLE SIGNAL |
+| - | - | - |
+| 0000 | 3FFF | ROM |
+| 4000 | BFFF | RAM |
+| C000 | CFFF | CS0 |
+| D000 | DFFF | CS1 |
+| E000 | EFFF | CS2 |
+| F000 | FFFF | CS3 |
 
 ## Data I/O Connector
 
@@ -728,21 +728,21 @@ A 40-pin connector mounted on the edge of the printed circuit  board provides co
 
 Table 2.  I/O Connector Pin Functions
 
-| PIN   | FUNCTION                                 | DESCRIPTION              |
-|-------|------------------------------------------|--------------------------|
-| 1-4   | Ground Pre-regulator input Regulated +5V |                          |
-| 5, 6  |                                          |                          |
-| 7, 8  |                                          |                          |
-| 9     | RD                                       | Read strobe              |
-| 10    | WR                                       | Write strobe             |
-| 11    | CS0                                      | Address C000-CFFF        |
-| 12    | CS1                                      | Address D000-DFFF        |
-| 13    | CS2                                      | Address E000-EFFF        |
-| 14    | CS3                                      | Address F000-FFFF        |
-| 15-18 | ADDR0-ADDR3                              | Lowest 4 bits of address |
-| 19-26 | DB0-DB7                                  | 8-bit data bus           |
-| 27-34 | P1.0-P1.7                                | 8 bits of port 1         |
-| 35-40 | Reserved                                 |                          |
+| PIN | FUNCTION | DESCRIPTION |
+| - | - | - |
+| 1-4 | Ground Pre-regulator input Regulated +5V |  |
+| 5, 6 |  |  |
+| 7, 8 |  |  |
+| 9 | RD | Read strobe |
+| 10 | WR | Write strobe |
+| 11 | CS0 | Address C000-CFFF |
+| 12 | CS1 | Address D000-DFFF |
+| 13 | CS2 | Address E000-EFFF |
+| 14 | CS3 | Address F000-FFFF |
+| 15-18 | ADDR0-ADDR3 | Lowest 4 bits of address |
+| 19-26 | DB0-DB7 | 8-bit data bus |
+| 27-34 | P1.0-P1.7 | 8 bits of port 1 |
+| 35-40 | Reserved |  |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

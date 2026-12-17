@@ -5,29 +5,29 @@ The MAX2745 evaluation kit (EV kit) simplifies evaluation  of  the  MAX2745 glob
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| Alpha      | 360-647-2360 | 360-671-4936 |
-| ATC        | 949-583-9119 | 949-583-9213 |
-| CoilCraft  | 847-639-6400 | 847-639-1469 |
-| Kayama     | 219-489-1533 | 219-489-2261 |
-| Murata     | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Alpha | 360-647-2360 | 360-671-4936 |
+| ATC | 949-583-9119 | 949-583-9213 |
+| CoilCraft | 847-639-6400 | 847-639-1469 |
+| Kayama | 219-489-1533 | 219-489-2261 |
+| Murata | 770-436-1300 | 770-436-3030 |
 
 Note: Indicate you are using the MAX2745 when contacting these manufacturers.
 
-| DESIGNATION                                                | QTY   | DESCRIPTION                                          |
-|------------------------------------------------------------|-------|------------------------------------------------------|
-| C1, C3, C6, C7, C9-C15, C17, C22, C33, C53, C54, C109-C114 | 22    | 100nF ± 10% (0402) capacitors Murata GRM155R61A104K  |
-| C2, C23, C32                                               | 3     | 100pF ± 5% (0402) capacitors Murata GRM1555C1H101J   |
-| C4, C8                                                     | 2     | 220pF ± 10% (0402) capacitors Murata GRM155R71H221K  |
-| C5                                                         | 1     | 1000pF ± 10% (0402) capacitor Murata GRM155R71H102K  |
-| C16, C59, C60                                              | 3     | 1500pF ± 10% (0402) capacitors Murata GRM155R71H152K |
-| C18, C19                                                   | 2     | 39pF ± 5% (0402) capacitors Murata GRM1555C1H390J    |
-| C27-C30, C48-C51                                           | 0**   | Open (0402) capacitors                               |
-| C36, C43, C47, C52                                         | 4     | 22pF ± 5% (0402) capacitors Murata GRM1555C1H220J    |
-| C66                                                        | 1     | 12pF ± 5% (0402) capacitor Murata GRM1555C1H120J     |
-| C80                                                        | 0***  | Open ± 10% (0402) capacitor Murata                   |
-| C81, C100                                                  | 2     | 6800pF ± 10% (0402) capacitors Murata GRM155R71E682K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C6, C7, C9-C15, C17, C22, C33, C53, C54, C109-C114 | 22 | 100nF ± 10% (0402) capacitors Murata GRM155R61A104K |
+| C2, C23, C32 | 3 | 100pF ± 5% (0402) capacitors Murata GRM1555C1H101J |
+| C4, C8 | 2 | 220pF ± 10% (0402) capacitors Murata GRM155R71H221K |
+| C5 | 1 | 1000pF ± 10% (0402) capacitor Murata GRM155R71H102K |
+| C16, C59, C60 | 3 | 1500pF ± 10% (0402) capacitors Murata GRM155R71H152K |
+| C18, C19 | 2 | 39pF ± 5% (0402) capacitors Murata GRM1555C1H390J |
+| C27-C30, C48-C51 | 0** | Open (0402) capacitors |
+| C36, C43, C47, C52 | 4 | 22pF ± 5% (0402) capacitors Murata GRM1555C1H220J |
+| C66 | 1 | 12pF ± 5% (0402) capacitor Murata GRM1555C1H120J |
+| C80 | 0*** | Open ± 10% (0402) capacitor Murata |
+| C81, C100 | 2 | 6800pF ± 10% (0402) capacitors Murata GRM155R71E682K |
 
 <!-- image -->
 
@@ -40,26 +40,26 @@ Note: Indicate you are using the MAX2745 when contacting these manufacturers.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE     | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2745EVKIT | -40°C to +85°C | 48 TQFP-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2745EVKIT | -40°C to +85°C | 48 TQFP-EP* |
 
 ## Component List
 
-| DESIGNATION             | QTY   | DESCRIPTION                                                |
-|-------------------------|-------|------------------------------------------------------------|
-| C98                     | 1     | 1.0µF ± 20% (0603) capacitor Taiyo Yuden JMK107BJ105MA-B   |
-| C101                    | 1     | 10pF ± 0.5pF (0402) capacitor Murata GRM1555C1H100B        |
-| C102                    | 1     | 1pF ± 0.1pF (0402) capacitor Murata GRM1555C1H1R0B         |
-| C105, C106              | 2     | 1.0µF ± 10% (2012) capacitors AVX TAJR105K016              |
-| C107                    | 1     | 10nF ± 10% (0402) capacitor Murata GRM155R71C103K          |
-| F5                      | 1     | 1.575GHz GPS RF saw filter Murata SAFSE1G57AB0T00R00       |
-| J5                      | 1     | Connector DSUB 25-R DB25 M PC board connector AMP 747238-4 |
-| J19-J22, J35-J38        | 0**   | Open, SMA edge-mount connectors                            |
-| J24, J26, J28, J33, J34 | 5     | SMA edge-mount connectors Johnson 142-0701-801             |
-| JP1-JP12                | 12    | Shunts Digi-Key S9000-ND                                   |
-| JP1-JP6, JP12           | 7     | 2-pin headers, 0.1in center Sullins PTC36SAAN              |
-| JP7-JP11                | 5     | 3-pin headers, 0.1in center Sullins PTC36SAAN              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C98 | 1 | 1.0µF ± 20% (0603) capacitor Taiyo Yuden JMK107BJ105MA-B |
+| C101 | 1 | 10pF ± 0.5pF (0402) capacitor Murata GRM1555C1H100B |
+| C102 | 1 | 1pF ± 0.1pF (0402) capacitor Murata GRM1555C1H1R0B |
+| C105, C106 | 2 | 1.0µF ± 10% (2012) capacitors AVX TAJR105K016 |
+| C107 | 1 | 10nF ± 10% (0402) capacitor Murata GRM155R71C103K |
+| F5 | 1 | 1.575GHz GPS RF saw filter Murata SAFSE1G57AB0T00R00 |
+| J5 | 1 | Connector DSUB 25-R DB25 M PC board connector AMP 747238-4 |
+| J19-J22, J35-J38 | 0** | Open, SMA edge-mount connectors |
+| J24, J26, J28, J33, J34 | 5 | SMA edge-mount connectors Johnson 142-0701-801 |
+| JP1-JP12 | 12 | Shunts Digi-Key S9000-ND |
+| JP1-JP6, JP12 | 7 | 2-pin headers, 0.1in center Sullins PTC36SAAN |
+| JP7-JP11 | 5 | 3-pin headers, 0.1in center Sullins PTC36SAAN |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -69,21 +69,21 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX2745 Evaluation Kit
 
-| DESIGNATION                           | QTY   | DESCRIPTION                                        |
-|---------------------------------------|-------|----------------------------------------------------|
-| L58                                   | 1     | 8.2nH ± 0.1nH (0402) inductor Murata LQP15MN8N2B02 |
-| L60                                   | 0***  | Open ± 0.1nH (0402) inductor Murata                |
-| R1                                    | 1     | 70k Ω ± 1% (0402), 1/16W resistor                  |
-| R5, R8                                | 2     | 820 Ω ± 1% (0402), 1/16W resistors                 |
-| R6, R18, R19, R20, R27, R69, R70, R77 | 8     | 0 Ω ± 1% (0402), 1/16W resistors                   |
-| R9                                    | 1     | 100k Ω ± 1% (0402), 1/16W resistor                 |
-| R10-R13                               | 4     | 200 Ω ± 1% (0402), 1/16W resistors                 |
-| R14-R17                               | 4     | 10k Ω ± 1% (0402), 1/16W resistors                 |
-| R22-R25                               | 0**   | Open, ± 1%, 1/16W resistors                        |
-| R59                                   | 0***  | Open, ± 1% (0402), 1/16W resistor                  |
-| R62                                   | 1     | 22.1k Ω ± 1% (0402), 1/16W resistor                |
-| R71                                   | 1     | 220 Ω ± 5% (0402), 1/10W resistor                  |
-| R79-R86                               | 8     | 30k Ω ± 1% (0402), 1/16W resistors                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L58 | 1 | 8.2nH ± 0.1nH (0402) inductor Murata LQP15MN8N2B02 |
+| L60 | 0*** | Open ± 0.1nH (0402) inductor Murata |
+| R1 | 1 | 70k Ω ± 1% (0402), 1/16W resistor |
+| R5, R8 | 2 | 820 Ω ± 1% (0402), 1/16W resistors |
+| R6, R18, R19, R20, R27, R69, R70, R77 | 8 | 0 Ω ± 1% (0402), 1/16W resistors |
+| R9 | 1 | 100k Ω ± 1% (0402), 1/16W resistor |
+| R10-R13 | 4 | 200 Ω ± 1% (0402), 1/16W resistors |
+| R14-R17 | 4 | 10k Ω ± 1% (0402), 1/16W resistors |
+| R22-R25 | 0** | Open, ± 1%, 1/16W resistors |
+| R59 | 0*** | Open, ± 1% (0402), 1/16W resistor |
+| R62 | 1 | 22.1k Ω ± 1% (0402), 1/16W resistor |
+| R71 | 1 | 220 Ω ± 5% (0402), 1/10W resistor |
+| R79-R86 | 8 | 30k Ω ± 1% (0402), 1/16W resistors |
 
 ## Detailed Description
 
@@ -115,15 +115,15 @@ Digital Controls There are two DIP switches (S2, S3) on the MAX2745 EV kit that 
 
 ## Component List (continued)
 
-| DESIGNATION   | QTY   | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| S2, S3        | 2     | DIP switches SW4 SMT CTS 204-12ST                               |
-| TP1-TP5       | 5     | Test points, PC mini, 0.040 red Digi-key 5000K-ND               |
-| U1            | 0***  | Open TXCO, 16.367667MHz, SM Rakon                               |
-| U3            | 1     | MAX2745ECM IC, GPS RF, SM Maxim MAX2745ECM                      |
-| U4            | 1     | MAX8510EXK27 low-noise linear regulator Maxim MAX8510EXK27      |
-| U12           | 1     | Hex buffer/driver with open drain Texas Instruments SN74LV07ADR |
-| Y1            | 1     | 16.368327MHZ XTL Rakon IDD30UM-1SJ 16.367MHz/XZB548             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| S2, S3 | 2 | DIP switches SW4 SMT CTS 204-12ST |
+| TP1-TP5 | 5 | Test points, PC mini, 0.040 red Digi-key 5000K-ND |
+| U1 | 0*** | Open TXCO, 16.367667MHz, SM Rakon |
+| U3 | 1 | MAX2745ECM IC, GPS RF, SM Maxim MAX2745ECM |
+| U4 | 1 | MAX8510EXK27 low-noise linear regulator Maxim MAX8510EXK27 |
+| U12 | 1 | Hex buffer/driver with open drain Texas Instruments SN74LV07ADR |
+| Y1 | 1 | 16.368327MHZ XTL Rakon IDD30UM-1SJ 16.367MHz/XZB548 |
 
 ## Jumper Description
 

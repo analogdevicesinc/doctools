@@ -105,11 +105,11 @@ Compliance to conducted emissions (CE) standards requires an EMI filter at the i
 
 ## Table 1. EN/UVLO Jumper Description (JU101 and JU201)
 
-| SHUNT POSITION   | EN/UVLO PIN                                                                                                                          | OUTPUT                                                |
-|------------------|--------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------------------|
-| Not installed*   | Connected to the center nodes of the respective resistor-dividers (R101 and R102 for the MAX17570C; R201 and R202 for the MAX17570F) | Programmed to start up at desired input-voltage level |
-| 1-2              | Connected to V IN                                                                                                                    | Enabled                                               |
-| 2-3              | Connected to PGND                                                                                                                    | Disabled                                              |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| Not installed* | Connected to the center nodes of the respective resistor-dividers (R101 and R102 for the MAX17570C; R201 and R202 for the MAX17570F) | Programmed to start up at desired input-voltage level |
+| 1-2 | Connected to V IN | Enabled |
+| 2-3 | Connected to PGND | Disabled |
 
 *Default position.
 
@@ -169,22 +169,22 @@ www.analog.com
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE           |
-|-----------------|-------------------|
-| Murata Americas | www.murata.com    |
-| Kemet           | www.kemet.com     |
-| Taiyo Yuden     | www.yuden.co.jp   |
-| Coilcraft       | www.coilcraft.com |
-| Vishay          | www.vishay.com    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Kemet | www.kemet.com |
+| Taiyo Yuden | www.yuden.co.jp |
+| Coilcraft | www.coilcraft.com |
+| Vishay | www.vishay.com |
 | Panasonic Corp. | www.panasonic.com |
-| Wurth           | www.we-online.com |
+| Wurth | www.we-online.com |
 
 Note : When contacting these component suppliers, indicate that the MAX17570 is being used.
 
 ## Ordering Information
 
-| PART              | TYPE   |
-|-------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17570C12EVKIT# | EV Kit |
 | MAX17570F12EVKIT# | EV Kit |
 
@@ -192,48 +192,48 @@ Note : When contacting these component suppliers, indicate that the MAX17570 is 
 
 ## MAX17570C EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATION   | DESCRIPTION                                            | MANUFACTURER PART NUMBER   |
-|--------|-------|---------------|--------------------------------------------------------|----------------------------|
-|      1 |     2 | C101, C106    | 0.1μF ±10%, 100V, X7R Ceramic Capacitor (0603)         | TAIYO YUDEN HMK107B7104KA  |
-|      2 |     1 | C103          | 10μF ±20%, 100V, Aluminum Electrolytic Capacitor       | KEMET EDK106M100A9HAA      |
-|      3 |     1 | C105          | 220pF ±10%, 100V, Ceramic Capacitor (0402)             | MURATA GRM155R72A221KA01   |
-|      4 |     1 | C107          | 1μF ±10%, 100V, X7R Ceramic Capacitor (1206)           | TAIYO YUDEN HMK316B7105KLH |
-|      5 |     1 | C108          | 1μF ±10%, 16V, X7R Ceramic Capacitor (0603)            | TAIYO YUDEN EMK107B7105KA  |
-|      6 |     1 | C110          | 10μF ±10%, 25V, X7R Ceramic Capacitor (1206)           | MURATA GRM31CR71E106KA12   |
-|      7 |     1 | C111          | 0.1μF ±10%, 25V, X7R Ceramic Capacitor (0402)          | MURATA GRM155R71E104KE14   |
-|      8 |     1 | L102          | 100μH ±20%, Inductor 0.7A                              | WURTH 74404054101          |
-|      9 |     1 | R101          | 3.32MΩ ±1% Resistor (0402)                             | VISHAY DALE CRCW04023M32FK |
-|     10 |     1 | R102          | 294kΩ ±1% Resistor (0402)                              | VISHAY DALE CRCW0402294KFK |
-|     11 |     1 | R103          | 9.76kΩ ±1% Resistor (0402)                             | PANASONIC ERJ-2RKF9761     |
-|     12 |     1 | R104          | 10kΩ ±1% Resistor (0402)                               | VISHAY DALE CRCW040210K0FK |
-|     13 |     1 | R105          | 499kΩ ±1% Resistor (0402)                              | PANASONIC ERJ-2RKF4993     |
-|     14 |     1 | R106          | 40.2kΩ ±1% Resistor (0402)                             | VISHAY DALE CRCW040240K2FK |
-|     15 |     1 | U101          | MAX17570C, Integrated Step-Down Converter              | MAXIM MAX17570CATA+        |
-|     16 |     1 | L101          | OPTIONAL: 82μH ±20%, Inductor 0.88A                    | COILCRAFT LPS4040-823MR    |
-|     17 |     2 | C102, C104    | OPTIONAL: 1μF ±10%, 100V, X7R Ceramic Capacitor (1206) | TAIYO YUDEN HMK316B7105KLH |
-|     18 |     1 | C109          | OPEN: Capacitor (0402)                                 | -                          |
+| ITEM | QTY | DESIGNATION | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 2 | C101, C106 | 0.1μF ±10%, 100V, X7R Ceramic Capacitor (0603) | TAIYO YUDEN HMK107B7104KA |
+| 2 | 1 | C103 | 10μF ±20%, 100V, Aluminum Electrolytic Capacitor | KEMET EDK106M100A9HAA |
+| 3 | 1 | C105 | 220pF ±10%, 100V, Ceramic Capacitor (0402) | MURATA GRM155R72A221KA01 |
+| 4 | 1 | C107 | 1μF ±10%, 100V, X7R Ceramic Capacitor (1206) | TAIYO YUDEN HMK316B7105KLH |
+| 5 | 1 | C108 | 1μF ±10%, 16V, X7R Ceramic Capacitor (0603) | TAIYO YUDEN EMK107B7105KA |
+| 6 | 1 | C110 | 10μF ±10%, 25V, X7R Ceramic Capacitor (1206) | MURATA GRM31CR71E106KA12 |
+| 7 | 1 | C111 | 0.1μF ±10%, 25V, X7R Ceramic Capacitor (0402) | MURATA GRM155R71E104KE14 |
+| 8 | 1 | L102 | 100μH ±20%, Inductor 0.7A | WURTH 74404054101 |
+| 9 | 1 | R101 | 3.32MΩ ±1% Resistor (0402) | VISHAY DALE CRCW04023M32FK |
+| 10 | 1 | R102 | 294kΩ ±1% Resistor (0402) | VISHAY DALE CRCW0402294KFK |
+| 11 | 1 | R103 | 9.76kΩ ±1% Resistor (0402) | PANASONIC ERJ-2RKF9761 |
+| 12 | 1 | R104 | 10kΩ ±1% Resistor (0402) | VISHAY DALE CRCW040210K0FK |
+| 13 | 1 | R105 | 499kΩ ±1% Resistor (0402) | PANASONIC ERJ-2RKF4993 |
+| 14 | 1 | R106 | 40.2kΩ ±1% Resistor (0402) | VISHAY DALE CRCW040240K2FK |
+| 15 | 1 | U101 | MAX17570C, Integrated Step-Down Converter | MAXIM MAX17570CATA+ |
+| 16 | 1 | L101 | OPTIONAL: 82μH ±20%, Inductor 0.88A | COILCRAFT LPS4040-823MR |
+| 17 | 2 | C102, C104 | OPTIONAL: 1μF ±10%, 100V, X7R Ceramic Capacitor (1206) | TAIYO YUDEN HMK316B7105KLH |
+| 18 | 1 | C109 | OPEN: Capacitor (0402) | - |
 
 ## MAX17570F EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATION   | DESCRIPTION                                            | MANUFACTURER PART NUMBER   |
-|--------|-------|---------------|--------------------------------------------------------|----------------------------|
-|      1 |     2 | C201, C206    | 0.1μF ±10%, 100V, X7R Ceramic Capacitor (0603)         | TAIYO YUDEN HMK107B7104KA  |
-|      2 |     1 | C203          | 10μF ±20%, 100V, Aluminum Electrolytic Capacitor       | KEMET EDK106M100A9HAA      |
-|      3 |     1 | C205          | 220pF ±10%, 100V, Ceramic Capacitor (0402)             | MURATA GRM155R72A221KA01   |
-|      4 |     1 | C207          | 1μF ±10%, 100V, X7R Ceramic Capacitor (1206)           | TAIYO YUDEN HMK316B7105KLH |
-|      5 |     1 | C208          | 1μF ±10%, 16V, X7R Ceramic Capacitor (0603)            | TAIYO YUDEN EMK107B7105KA  |
-|      6 |     1 | C210          | 10μF ±10%, 25V, X7R Ceramic Capacitor (1206)           | MURATA GRM31CR71E106KA12   |
-|      7 |     1 | C211          | 0.1μF ±10%, 25V, X7R Ceramic Capacitor (0402)          | MURATA GRM155R71E104KE14   |
-|      8 |     1 | L202          | 100μH ±20%, Inductor 0.7A                              | WURTH 74404054101          |
-|      9 |     1 | R201          | 3.32MΩ ±1% Resistor (0402)                             | VISHAY DALE CRCW04023M32FK |
-|     10 |     1 | R202          | 294kΩ ±1% Resistor (0402)                              | VISHAY DALE CRCW0402294KFK |
-|     11 |     1 | R203          | 9.76kΩ ±1% Resistor (0402)                             | PANASONIC ERJ-2RKF9761     |
-|     12 |     1 | R204          | 10kΩ ±1% Resistor (0402)                               | VISHAY DALE CRCW040210K0FK |
-|     13 |     1 | R205          | 499kΩ ±1% Resistor (0402)                              | PANASONIC ERJ-2RKF4993     |
-|     14 |     1 | R206          | 40.2kΩ ±1% Resistor (0402)                             | VISHAY DALE CRCW040240K2FK |
-|     15 |     1 | U201          | MAX17570F, Integrated Step-Down Converter              | MAXIM MAX17570FATA+        |
-|     16 |     1 | L201          | OPTIONAL: 82μH ±20%, Inductor 0.88A                    | COILCRAFT LPS4040-823MR    |
-|     17 |     2 | C202, C204    | OPTIONAL: 1μF ±10%, 100V, X7R Ceramic Capacitor (1206) | TAIYO YUDEN HMK316B7105KLH |
+| ITEM | QTY | DESIGNATION | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 2 | C201, C206 | 0.1μF ±10%, 100V, X7R Ceramic Capacitor (0603) | TAIYO YUDEN HMK107B7104KA |
+| 2 | 1 | C203 | 10μF ±20%, 100V, Aluminum Electrolytic Capacitor | KEMET EDK106M100A9HAA |
+| 3 | 1 | C205 | 220pF ±10%, 100V, Ceramic Capacitor (0402) | MURATA GRM155R72A221KA01 |
+| 4 | 1 | C207 | 1μF ±10%, 100V, X7R Ceramic Capacitor (1206) | TAIYO YUDEN HMK316B7105KLH |
+| 5 | 1 | C208 | 1μF ±10%, 16V, X7R Ceramic Capacitor (0603) | TAIYO YUDEN EMK107B7105KA |
+| 6 | 1 | C210 | 10μF ±10%, 25V, X7R Ceramic Capacitor (1206) | MURATA GRM31CR71E106KA12 |
+| 7 | 1 | C211 | 0.1μF ±10%, 25V, X7R Ceramic Capacitor (0402) | MURATA GRM155R71E104KE14 |
+| 8 | 1 | L202 | 100μH ±20%, Inductor 0.7A | WURTH 74404054101 |
+| 9 | 1 | R201 | 3.32MΩ ±1% Resistor (0402) | VISHAY DALE CRCW04023M32FK |
+| 10 | 1 | R202 | 294kΩ ±1% Resistor (0402) | VISHAY DALE CRCW0402294KFK |
+| 11 | 1 | R203 | 9.76kΩ ±1% Resistor (0402) | PANASONIC ERJ-2RKF9761 |
+| 12 | 1 | R204 | 10kΩ ±1% Resistor (0402) | VISHAY DALE CRCW040210K0FK |
+| 13 | 1 | R205 | 499kΩ ±1% Resistor (0402) | PANASONIC ERJ-2RKF4993 |
+| 14 | 1 | R206 | 40.2kΩ ±1% Resistor (0402) | VISHAY DALE CRCW040240K2FK |
+| 15 | 1 | U201 | MAX17570F, Integrated Step-Down Converter | MAXIM MAX17570FATA+ |
+| 16 | 1 | L201 | OPTIONAL: 82μH ±20%, Inductor 0.88A | COILCRAFT LPS4040-823MR |
+| 17 | 2 | C202, C204 | OPTIONAL: 1μF ±10%, 100V, X7R Ceramic Capacitor (1206) | TAIYO YUDEN HMK316B7105KLH |
 
 www.analog.com
 
@@ -291,9 +291,9 @@ Figure 8. MAX17570C/MAX17570F EV Kits PCB Layout Diagram -Bottom Silkscreen
 
 ## MAX17570C/MAX17570F Evaluation Kits
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/23            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/23 | Initial release | - |
 
 <!-- image -->
 

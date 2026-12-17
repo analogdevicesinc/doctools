@@ -35,33 +35,33 @@ The emulator contains ESD (electrostatic discharge) sensitive devices. Electrost
 
 ## Contents
 
-| Preface                                                                                                                                                               |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Purpose of This Manual.................................................................................................................................1-1            |
-| Intended Audience.........................................................................................................................................1-1         |
-| Manual Contents...........................................................................................................................................1-1         |
-| What's New in this Manual...........................................................................................................................1-2               |
-| Technical Support..........................................................................................................................................1-2        |
-| Product Information......................................................................................................................................1-3          |
-| Analog Devices Website.................................................................................................................................1-3            |
-| EngineerZone ................................................................................................................................................1-3      |
-| Notation Conventions ...................................................................................................................................1-4           |
-| Getting Started                                                                                                                                                       |
-| Contents of Emulator Package.......................................................................................................................2-1                |
-| PC Configuration..........................................................................................................................................2-2         |
-| Emulator Installation.....................................................................................................................................2-2         |
-| Installing the Emulator Software ................................................................................................................2-2                  |
-| ICE-1500: Configuring Operating Voltage of the JTAG/SWD Interface....................................................2-2                                              |
-| Verifying Driver Installation and Attaching to an Emulation Target...........................................................2-2                                      |
-| Applying Power to the Emulator.................................................................................................................2-3                    |
-| Configurator Software ...................................................................................................................................2-4          |
-| JTAG/SWD Frequency ..................................................................................................................................2-4              |
-| Troubleshooting and Warranty ......................................................................................................................2-5                |
-| Hardware Description                                                                                                                                                  |
+| Preface |
+| - |
+| Purpose of This Manual.................................................................................................................................1-1 |
+| Intended Audience.........................................................................................................................................1-1 |
+| Manual Contents...........................................................................................................................................1-1 |
+| What's New in this Manual...........................................................................................................................1-2 |
+| Technical Support..........................................................................................................................................1-2 |
+| Product Information......................................................................................................................................1-3 |
+| Analog Devices Website.................................................................................................................................1-3 |
+| EngineerZone ................................................................................................................................................1-3 |
+| Notation Conventions ...................................................................................................................................1-4 |
+| Getting Started |
+| Contents of Emulator Package.......................................................................................................................2-1 |
+| PC Configuration..........................................................................................................................................2-2 |
+| Emulator Installation.....................................................................................................................................2-2 |
+| Installing the Emulator Software ................................................................................................................2-2 |
+| ICE-1500: Configuring Operating Voltage of the JTAG/SWD Interface....................................................2-2 |
+| Verifying Driver Installation and Attaching to an Emulation Target...........................................................2-2 |
+| Applying Power to the Emulator.................................................................................................................2-3 |
+| Configurator Software ...................................................................................................................................2-4 |
+| JTAG/SWD Frequency ..................................................................................................................................2-4 |
+| Troubleshooting and Warranty ......................................................................................................................2-5 |
+| Hardware Description |
 | LED...............................................................................................................................................................3-1 |
-| Connectors ....................................................................................................................................................3-2    |
-| Resetting the Target.......................................................................................................................................3-2        |
-| Custom Processor Boards...............................................................................................................................3-2             |
+| Connectors ....................................................................................................................................................3-2 |
+| Resetting the Target.......................................................................................................................................3-2 |
+| Custom Processor Boards...............................................................................................................................3-2 |
 
 ## Support References
 
@@ -176,17 +176,17 @@ Use EngineerZone to connect with other DSP developers who face similar design ch
 
 Text conventions used in this manual are identified and described as follows. Additional conventions, which apply only to specific chapters, can appear throughout this document.
 
-| Example            | Description                                                                                                                                                                                                                                                                                                            |
-|--------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| File > Close       | Titles in bold style indicate the location of an item within the CrossCore Embedded Studio IDE's menu system (for example, the Close command appears on the File menu).                                                                                                                                                |
-| {this &#124; that} | Alternative required items in syntax descriptions appear within curly brackets and separated by vertical bars; read the example as this or that . One or the other is required.                                                                                                                                        |
-| [this &#124; that] | Optional items in syntax descriptions appear within brackets and separated by vertical bars; read the example as an optional this or that .                                                                                                                                                                            |
-| [this, …]          | Optional item lists in syntax descriptions appear within brackets delimited by commas and ter- minated with an ellipsis; read the example as an optional comma-separated list of this .                                                                                                                                |
-| .SECTION           | Commands, directives, keywords, and feature names are in text with letter gothic font.                                                                                                                                                                                                                                 |
-| filename           | Non-keyword placeholders appear in text with letter gothic font and italic style format.                                                                                                                                                                                                                               |
-| NOTE:              | NOTE: For correct operation, ... A note provides supplementary information on a related topic. In the online version of this book, the word NOTE: appears instead of this symbol.                                                                                                                                      |
-| CAUTION:           | CAUTION: Incorrect device operation may result if ... CAUTION: Device damage may result if ... A caution identifies conditions or inappropriate usage of the product that could lead to undesir- able results or product damage. In the online version of this book, the word CAUTION: appears instead of this symbol. |
-| ATTENTION:         | ATTENTION: Injury to device users may result if ... A warning identifies conditions or inappropriate usage of the product that could lead to condi- tions that are potentially hazardous for devices users. In the online version of this book, the word ATTENTION: appears instead of this symbol.                    |
+| Example | Description |
+| - | - |
+| File > Close | Titles in bold style indicate the location of an item within the CrossCore Embedded Studio IDE's menu system (for example, the Close command appears on the File menu). |
+| {this &#124; that} | Alternative required items in syntax descriptions appear within curly brackets and separated by vertical bars; read the example as this or that . One or the other is required. |
+| [this &#124; that] | Optional items in syntax descriptions appear within brackets and separated by vertical bars; read the example as an optional this or that . |
+| [this, …] | Optional item lists in syntax descriptions appear within brackets delimited by commas and ter- minated with an ellipsis; read the example as an optional comma-separated list of this . |
+| .SECTION | Commands, directives, keywords, and feature names are in text with letter gothic font. |
+| filename | Non-keyword placeholders appear in text with letter gothic font and italic style format. |
+| NOTE: | NOTE: For correct operation, ... A note provides supplementary information on a related topic. In the online version of this book, the word NOTE: appears instead of this symbol. |
+| CAUTION: | CAUTION: Incorrect device operation may result if ... CAUTION: Device damage may result if ... A caution identifies conditions or inappropriate usage of the product that could lead to undesir- able results or product damage. In the online version of this book, the word CAUTION: appears instead of this symbol. |
+| ATTENTION: | ATTENTION: Injury to device users may result if ... A warning identifies conditions or inappropriate usage of the product that could lead to condi- tions that are potentially hazardous for devices users. In the online version of this book, the word ATTENTION: appears instead of this symbol. |
 
 ## 2   Getting Started
 
@@ -256,10 +256,10 @@ ADDITIONAL INFORMATION: If you connect to the ICE before installing the software
 
 Table 2-1: Operating Voltage
 
-| Target Voltage   | P6 Settings (Installed Jumpers)   |
-|------------------|-----------------------------------|
-| 3.3 V            | 1 and 2(default)                  |
-| 1.8 V            | 2 and 3                           |
+| Target Voltage | P6 Settings (Installed Jumpers) |
+| - | - |
+| 3.3 V | 1 and 2(default) |
+| 1.8 V | 2 and 3 |
 
 ## Verifying Driver Installation and Attaching to an Emulation Target
 

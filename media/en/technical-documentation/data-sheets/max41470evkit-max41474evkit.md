@@ -99,16 +99,16 @@ Additional Register and QuickStart files may be included in future GUI versions.
 
 ## Table 1. MAX4147X EV Kit Installed Files and Folders
 
-| FILE NAME                | DESCRIPTION                                           |
-|--------------------------|-------------------------------------------------------|
-| ISMRadiosGUISetup.msi    | Application GUI                                       |
-| MaximStyle.dll           | Supporting DLL file for software operation            |
-| MAX4147X_Registers.xml   | Register definition file for MAX4147X                 |
-| MAX4146X_Registers.xml * | Register definition file for MAX4146X                 |
-| MAX1471_Registers.xml *  | Register definition file for MAX1471                  |
-| MAX4147X_QuickStart.xml  | Quick start configuration file for MAX4147X           |
-| MAX1471_QuickStart.xml * | Quick start configuration file for MAX1471            |
-| Firmware                 | Folder for current FW at the time of the GUI download |
+| FILE NAME | DESCRIPTION |
+| - | - |
+| ISMRadiosGUISetup.msi | Application GUI |
+| MaximStyle.dll | Supporting DLL file for software operation |
+| MAX4147X_Registers.xml | Register definition file for MAX4147X |
+| MAX4146X_Registers.xml * | Register definition file for MAX4146X |
+| MAX1471_Registers.xml * | Register definition file for MAX1471 |
+| MAX4147X_QuickStart.xml | Quick start configuration file for MAX4147X |
+| MAX1471_QuickStart.xml * | Quick start configuration file for MAX1471 |
+| Firmware | Folder for current FW at the time of the GUI download |
 
 * Not used in this evaluation, but provided with the common platform.
 
@@ -124,16 +124,16 @@ No changes are needed for the FTHR board when first receiving a MAX4147X EV kit-
 
 ## Table 2. MAX41470 EV Kit Jumper Settings
 
-| JUMPERS   | POSITION       | EV KIT FUNCTION                               |
-|-----------|----------------|-----------------------------------------------|
-| JU1       | None Installed | PWRDN open Power-down state controlled by MCU |
-| JU2       | None Installed | I 2 C mode                                    |
-| JU3       | None Installed | I 2 C mode                                    |
-| JU5       | 1-2*           | Power from L3OUT (FTHR board)                 |
-| JU5       | 2-3            | Power from PMOD interface (VDD, pin 6 of JU4) |
-| JU8       | 1-2            | Not used                                      |
-| JU8       | 2-3*           | CLK output disabled                           |
-| JU9       | 1-2            | CLK output enabled (10k Ω to GND)             |
+| JUMPERS | POSITION | EV KIT FUNCTION |
+| - | - | - |
+| JU1 | None Installed | PWRDN open Power-down state controlled by MCU |
+| JU2 | None Installed | I 2 C mode |
+| JU3 | None Installed | I 2 C mode |
+| JU5 | 1-2* | Power from L3OUT (FTHR board) |
+| JU5 | 2-3 | Power from PMOD interface (VDD, pin 6 of JU4) |
+| JU8 | 1-2 | Not used |
+| JU8 | 2-3* | CLK output disabled |
+| JU9 | 1-2 | CLK output enabled (10k Ω to GND) |
 
 * Default position
 
@@ -143,25 +143,25 @@ JU4, JU6, and JU7 not installed
 
 ## Table 3. MAX41473/74 EV Kit Jumper Settings
 
-| JUMPERS   | POSITION        | EV KIT FUNCTION                               | EV KIT FUNCTION                                                           |
-|-----------|-----------------|-----------------------------------------------|---------------------------------------------------------------------------|
-| JU1       | 1-2             | PWRDN to VDD                                  | Preset device in power-down state                                         |
-| JU1       | 2-3             | PWRDN to GND                                  | Preset device not in power-down state                                     |
-| JU1       | Not Installed * | PWRDN open                                    | Power-down state controlled by MCU                                        |
-| JU2       | 1-2 †           | I 2 C/PRE to VDD                              | I 2 C mode                                                                |
-| JU2       | 2-3             | I 2 C/PRE to GND                              | Serial interface disabled (or open jumper); see preset tables for details |
-| JU2       | 4-5             | SEL0 to VDD                                   | See preset tables for details                                             |
-| JU2       | 5-6             | SEL0 to GND                                   | See preset tables for details                                             |
-| JU2       | Not Installed   | SEL0 Open                                     | See preset tables for details                                             |
-| JU3       | 1-2 †           | I 2 C pullup resistor R8 connected to VDD     | I 2 C pullup resistor R8 connected to VDD                                 |
-| JU3       | 3-4 †           | I 2 C pullup resistor R9 connected to VDD     | I 2 C pullup resistor R9 connected to VDD                                 |
-| JU3       | Not Installed ‡ | Pullup resistors disconnected                 | Pullup resistors disconnected                                             |
-| JU5       | 1-2*            | Power from L3OUT (FTHR board)                 | Power from L3OUT (FTHR board)                                             |
-| JU5       | 2-3             | Power from PMOD interface (VDD, pin 6 of JU4) | Power from PMOD interface (VDD, pin 6 of JU4)                             |
-| JU8       | 1-2             | SEL1 to VDD                                   | See preset tables for details                                             |
-| JU8       | 2-3             | SEL1 to GND                                   | See preset tables for details                                             |
-| JU8       | Not Installed   | SEL1 Open                                     | See preset tables for details                                             |
-| JU9       | None Installed  | SPI mode                                      | SPI mode                                                                  |
+| JUMPERS | POSITION | EV KIT FUNCTION | EV KIT FUNCTION |
+| - | - | - | - |
+| JU1 | 1-2 | PWRDN to VDD | Preset device in power-down state |
+| JU1 | 2-3 | PWRDN to GND | Preset device not in power-down state |
+| JU1 | Not Installed * | PWRDN open | Power-down state controlled by MCU |
+| JU2 | 1-2 † | I 2 C/PRE to VDD | I 2 C mode |
+| JU2 | 2-3 | I 2 C/PRE to GND | Serial interface disabled (or open jumper); see preset tables for details |
+| JU2 | 4-5 | SEL0 to VDD | See preset tables for details |
+| JU2 | 5-6 | SEL0 to GND | See preset tables for details |
+| JU2 | Not Installed | SEL0 Open | See preset tables for details |
+| JU3 | 1-2 † | I 2 C pullup resistor R8 connected to VDD | I 2 C pullup resistor R8 connected to VDD |
+| JU3 | 3-4 † | I 2 C pullup resistor R9 connected to VDD | I 2 C pullup resistor R9 connected to VDD |
+| JU3 | Not Installed ‡ | Pullup resistors disconnected | Pullup resistors disconnected |
+| JU5 | 1-2* | Power from L3OUT (FTHR board) | Power from L3OUT (FTHR board) |
+| JU5 | 2-3 | Power from PMOD interface (VDD, pin 6 of JU4) | Power from PMOD interface (VDD, pin 6 of JU4) |
+| JU8 | 1-2 | SEL1 to VDD | See preset tables for details |
+| JU8 | 2-3 | SEL1 to GND | See preset tables for details |
+| JU8 | Not Installed | SEL1 Open | See preset tables for details |
+| JU9 | None Installed | SPI mode | SPI mode |
 
 ‡ Default for MAX41473 or MAX41474 in Preset mode
 
@@ -348,26 +348,26 @@ Setup and connect the MAX41473/74 EV kit hardware for stand-alone operation as f
 
 ## Table 4. MAX41473EVKIT Preset States, ASK
 
-| SEL1 (JU2,8)   | SEL0 (JU2,5)   | I2C/PRESET   |   FREQUENCY (MHz) | DATA RATE (kbps)*   |   IF FREQUENCY (kHz) |   RECEIVER BW [CHF] (kHz) |
-|----------------|----------------|--------------|-------------------|---------------------|----------------------|---------------------------|
-| Gnd            | Gnd            | Gnd          |               315 | 0.25 to 2.55        |                  200 |                       170 |
-| Gnd            | Gnd            | Open         |               315 | 15 to 25            |                  400 |                       340 |
-| Gnd            | Open           | Gnd          |               318 | 0.25 to 2.55        |                  200 |                       170 |
-| Gnd            | Open           | Open         |               318 | 15 to 25            |                  400 |                       340 |
-| Gnd            | VDD            | Gnd          |             319.5 | 0.25 to 2.55        |                  200 |                       170 |
-| Gnd            | VDD            | Open         |             319.5 | 15 to 25            |                  400 |                       340 |
-| Open           | Gnd            | Gnd          |            433.42 | 0.25 to 2.55        |                  200 |                       170 |
-| Open           | Gnd            | Open         |            433.42 | 15 to 25            |                  400 |                       340 |
-| Open           | Open           | Gnd          |            433.92 | 0.25 to 2.55        |                  200 |                       170 |
-| Open           | Open           | Open         |            433.92 | 15 to 25            |                  400 |                       340 |
-| Open           | VDD            | Gnd          |             868.3 | 0.25 to 2.55        |                  400 |                       340 |
-| Open           | VDD            | Open         |             868.3 | 15 to 25            |                  400 |                       340 |
-| VDD            | Gnd            | Gnd          |             868.5 | 0.25 to 2.55        |                  400 |                       340 |
-| VDD            | Gnd            | Open         |             868.5 | 15 to 25            |                  400 |                       340 |
-| VDD            | Open           | Gnd          |               915 | 0.25 to 2.55        |                  400 |                       340 |
-| VDD            | Open           | Open         |               915 | 15 to 25            |                  400 |                       340 |
-| VDD            | VDD            | Gnd          |            868.35 | 0.25 to 2.55        |                  400 |                       340 |
-| VDD            | VDD            | Open         |            868.35 | 15 to 25            |                  400 |                       340 |
+| SEL1 (JU2,8) | SEL0 (JU2,5) | I2C/PRESET | FREQUENCY (MHz) | DATA RATE (kbps)* | IF FREQUENCY (kHz) | RECEIVER BW [CHF] (kHz) |
+| - | - | - | - | - | - | - |
+| Gnd | Gnd | Gnd | 315 | 0.25 to 2.55 | 200 | 170 |
+| Gnd | Gnd | Open | 315 | 15 to 25 | 400 | 340 |
+| Gnd | Open | Gnd | 318 | 0.25 to 2.55 | 200 | 170 |
+| Gnd | Open | Open | 318 | 15 to 25 | 400 | 340 |
+| Gnd | VDD | Gnd | 319.5 | 0.25 to 2.55 | 200 | 170 |
+| Gnd | VDD | Open | 319.5 | 15 to 25 | 400 | 340 |
+| Open | Gnd | Gnd | 433.42 | 0.25 to 2.55 | 200 | 170 |
+| Open | Gnd | Open | 433.42 | 15 to 25 | 400 | 340 |
+| Open | Open | Gnd | 433.92 | 0.25 to 2.55 | 200 | 170 |
+| Open | Open | Open | 433.92 | 15 to 25 | 400 | 340 |
+| Open | VDD | Gnd | 868.3 | 0.25 to 2.55 | 400 | 340 |
+| Open | VDD | Open | 868.3 | 15 to 25 | 400 | 340 |
+| VDD | Gnd | Gnd | 868.5 | 0.25 to 2.55 | 400 | 340 |
+| VDD | Gnd | Open | 868.5 | 15 to 25 | 400 | 340 |
+| VDD | Open | Gnd | 915 | 0.25 to 2.55 | 400 | 340 |
+| VDD | Open | Open | 915 | 15 to 25 | 400 | 340 |
+| VDD | VDD | Gnd | 868.35 | 0.25 to 2.55 | 400 | 340 |
+| VDD | VDD | Open | 868.35 | 15 to 25 | 400 | 340 |
 
 ## Evaluates: MAX41470,
 
@@ -386,35 +386,35 @@ Setup and connect the MAX41473/74 EV kit hardware for stand-alone operation as f
 
 ## Table 5. MAX41474EVKIT Preset States, FSK
 
-| SEL1 (JU2,8)   | SEL0 (JU2,5)   | I2C/PRESET   |   FREQUENCY (MHz) | DATA RATE (kbps)*   |   IF FREQUENCY (kHz) |   RECEIVER BW [CHF] (kHz) | DEVIATION (kHz)   |
-|----------------|----------------|--------------|-------------------|---------------------|----------------------|---------------------------|-------------------|
-| Gnd            | Gnd            | Gnd          |               315 | 0.5 to 2.55         |                  200 |                       170 | 32 to 47          |
-| Gnd            | Gnd            | Open         |               315 | 15 to 25            |                  400 |                       340 | 64 to 94          |
-| Gnd            | Open           | Gnd          |               318 | 0.5 to 2.55         |                  200 |                       170 | 32 to 47          |
-| Gnd            | Open           | Open         |               318 | 15 to 25            |                  400 |                       340 | 64 to 94          |
-| Gnd            | VDD            | Gnd          |             319.5 | 0.5 to 2.55         |                  200 |                       170 | 32 to 47          |
-| Gnd            | VDD            | Open         |             319.5 | 15 to 25            |                  400 |                       340 | 64 to 94          |
-| Open           | Gnd            | Gnd          |            433.42 | 0.5 to 2.55         |                  200 |                       170 | 32 to 47          |
-| Open           | Gnd            | Open         |            433.42 | 15 to 25            |                  400 |                       340 | 64 to 94          |
-| Open           | Open           | Gnd          |            433.92 | 0.5 to 2.55         |                  200 |                       170 | 32 to 47          |
-| Open           | Open           | Open         |            433.92 | 15 to 25            |                  400 |                       340 | 64 to 94          |
-| Open           | VDD            | Gnd          |             868.3 | 0.5 to 2.55         |                  400 |                       340 | 64 to 94          |
-| Open           | VDD            | Open         |             868.3 | 15 to 25            |                  400 |                       340 | 64 to 94          |
-| VDD            | Gnd            | Gnd          |             868.5 | 0.5 to 2.55         |                  400 |                       340 | 64 to 94          |
-| VDD            | Gnd            | Open         |             868.5 | 15 to 25            |                  400 |                       340 | 64 to 94          |
-| VDD            | Open           | Gnd          |               915 | 0.5 to 2.55         |                  400 |                       340 | 64 to 94          |
-| VDD            | Open           | Open         |               915 | 15 to 25            |                  400 |                       340 | 64 to 94          |
-| VDD            | VDD            | Gnd          |            868.35 | 0.5 to 2.55         |                  400 |                       340 | 64 to 94          |
-| VDD            | VDD            | Open         |            868.35 | 15 to 25            |                  400 |                       340 | 64 to 94          |
+| SEL1 (JU2,8) | SEL0 (JU2,5) | I2C/PRESET | FREQUENCY (MHz) | DATA RATE (kbps)* | IF FREQUENCY (kHz) | RECEIVER BW [CHF] (kHz) | DEVIATION (kHz) |
+| - | - | - | - | - | - | - | - |
+| Gnd | Gnd | Gnd | 315 | 0.5 to 2.55 | 200 | 170 | 32 to 47 |
+| Gnd | Gnd | Open | 315 | 15 to 25 | 400 | 340 | 64 to 94 |
+| Gnd | Open | Gnd | 318 | 0.5 to 2.55 | 200 | 170 | 32 to 47 |
+| Gnd | Open | Open | 318 | 15 to 25 | 400 | 340 | 64 to 94 |
+| Gnd | VDD | Gnd | 319.5 | 0.5 to 2.55 | 200 | 170 | 32 to 47 |
+| Gnd | VDD | Open | 319.5 | 15 to 25 | 400 | 340 | 64 to 94 |
+| Open | Gnd | Gnd | 433.42 | 0.5 to 2.55 | 200 | 170 | 32 to 47 |
+| Open | Gnd | Open | 433.42 | 15 to 25 | 400 | 340 | 64 to 94 |
+| Open | Open | Gnd | 433.92 | 0.5 to 2.55 | 200 | 170 | 32 to 47 |
+| Open | Open | Open | 433.92 | 15 to 25 | 400 | 340 | 64 to 94 |
+| Open | VDD | Gnd | 868.3 | 0.5 to 2.55 | 400 | 340 | 64 to 94 |
+| Open | VDD | Open | 868.3 | 15 to 25 | 400 | 340 | 64 to 94 |
+| VDD | Gnd | Gnd | 868.5 | 0.5 to 2.55 | 400 | 340 | 64 to 94 |
+| VDD | Gnd | Open | 868.5 | 15 to 25 | 400 | 340 | 64 to 94 |
+| VDD | Open | Gnd | 915 | 0.5 to 2.55 | 400 | 340 | 64 to 94 |
+| VDD | Open | Open | 915 | 15 to 25 | 400 | 340 | 64 to 94 |
+| VDD | VDD | Gnd | 868.35 | 0.5 to 2.55 | 400 | 340 | 64 to 94 |
+| VDD | VDD | Open | 868.35 | 15 to 25 | 400 | 340 | 64 to 94 |
 
 ## Table 6. MAX4147X EV Kit Test Points
 
-| NAME   | COLOR   | EV KIT FUNCTION                           |
-|--------|---------|-------------------------------------------|
-| 3V NOM | Red     | 1.8V to 3.6V power supply pin             |
-| GND    | Black   | Ground                                    |
-| DATA   | Yellow  | RX data                                   |
-| RSSI   | Green   | RSSI data (MAX41473/MAX41474 preset only) |
+| NAME | COLOR | EV KIT FUNCTION |
+| - | - | - |
+| 3V NOM | Red | 1.8V to 3.6V power supply pin |
+| GND | Black | Ground |
+| DATA | Yellow | RX data |
+| RSSI | Green | RSSI data (MAX41473/MAX41474 preset only) |
 
 ## Detailed Description
 
@@ -752,26 +752,26 @@ The REV\_NUM register (0x1F) provides a readable revision  number  for  the  dev
 
 ## MAX4147X EV Kit Bill of Materials
 
-| PART                |   QTY | DESCRIPTION                                            |
-|---------------------|-------|--------------------------------------------------------|
-| C1                  |     1 | 100pF ± 5% Capacitor (0402) Murata GRM1555C1H101JA01   |
-| C3                  |     1 | 0.01µF ± 5% Capacitor (0603) Murata GRM1885C1H103JA01  |
-| C5, C6              |     1 | 5pF ± 0.25pF Capacitor (0402) Murata GRM0225C1H5R0CA03 |
-| DATA                |     1 | Test Point Keystone 5014                               |
-| SDIO/RSSI           |     1 | Test Point Keystone 5126                               |
-| GND, GND1           |     2 | Test Point Keystone 5011                               |
-| 3V NOM              |     1 | Test Point Keystone 5010                               |
-| H1                  |     1 | Connector Male Through Hole Sullins PRPC016SFAN-RC     |
-| H2                  |     1 | Connector Male Through Hole Sullins PRPC012SFAN-RC     |
-| J2/LNA_ INPUT       |     1 | Connector End Launch Johnson Components 142-0701- 851  |
-| JU1, JU5            |     2 | Connectors Male Through Hole Sullins PEC03SAAN         |
-| JU2                 |     1 | Connectors Male Through Hole Sullins PEC09SAAN         |
-| JU3                 |     1 | Connectors Male Through Hole Sullins PBC02DAAN         |
-| SU1-SU6             |     6 | Test Point Jumpers Sullins STC02SYAN                   |
-| R1-R4, R10-R12, R19 |     8 | 0Ω ± 0% Resistor (0603) Vishay Dale CRCW06030000Z0     |
-| R8, R9              |     2 | 4.7kΩ ± 5% Resistor (0603) Panasonic ERJ-3GEYJ472V     |
-| U1                  |     1 | MAX41470GTC+, MAX41473GTC+, MAX41474GTC+               |
-| Y1                  |     1 | 16MHz Crystal Epson TSX-3225 16.0000MF18X-AC0          |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 100pF ± 5% Capacitor (0402) Murata GRM1555C1H101JA01 |
+| C3 | 1 | 0.01µF ± 5% Capacitor (0603) Murata GRM1885C1H103JA01 |
+| C5, C6 | 1 | 5pF ± 0.25pF Capacitor (0402) Murata GRM0225C1H5R0CA03 |
+| DATA | 1 | Test Point Keystone 5014 |
+| SDIO/RSSI | 1 | Test Point Keystone 5126 |
+| GND, GND1 | 2 | Test Point Keystone 5011 |
+| 3V NOM | 1 | Test Point Keystone 5010 |
+| H1 | 1 | Connector Male Through Hole Sullins PRPC016SFAN-RC |
+| H2 | 1 | Connector Male Through Hole Sullins PRPC012SFAN-RC |
+| J2/LNA_ INPUT | 1 | Connector End Launch Johnson Components 142-0701- 851 |
+| JU1, JU5 | 2 | Connectors Male Through Hole Sullins PEC03SAAN |
+| JU2 | 1 | Connectors Male Through Hole Sullins PEC09SAAN |
+| JU3 | 1 | Connectors Male Through Hole Sullins PBC02DAAN |
+| SU1-SU6 | 6 | Test Point Jumpers Sullins STC02SYAN |
+| R1-R4, R10-R12, R19 | 8 | 0Ω ± 0% Resistor (0603) Vishay Dale CRCW06030000Z0 |
+| R8, R9 | 2 | 4.7kΩ ± 5% Resistor (0603) Panasonic ERJ-3GEYJ472V |
+| U1 | 1 | MAX41470GTC+, MAX41473GTC+, MAX41474GTC+ |
+| Y1 | 1 | 16MHz Crystal Epson TSX-3225 16.0000MF18X-AC0 |
 
 Evaluates: MAX41470,
 
@@ -779,23 +779,23 @@ MAX41473, and MAX41474
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE              |
-|----------------------------------------|--------------|----------------------|
-| Epson America                          | 562-290-4677 | www5.epsondevice.com |
-| Johnson Components/Cinch               |              | belfuse.com/cinch    |
-| Keystone                               | 800-221-5510 | www.keyelco.com      |
-| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com       |
-| Panasonic                              |              |                      |
-| Sullins                                | 760-744-0125 | www.sullinscorp.com  |
-| Vishay Dale                            | 800-433-5700 | www.vishay.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Epson America | 562-290-4677 | www5.epsondevice.com |
+| Johnson Components/Cinch |  | belfuse.com/cinch |
+| Keystone | 800-221-5510 | www.keyelco.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com |
+| Panasonic |  |  |
+| Sullins | 760-744-0125 | www.sullinscorp.com |
+| Vishay Dale | 800-433-5700 | www.vishay.com |
 
 Note: Indicate that you are using the MAX4147X when contacting these component suppliers.
 
 ## Ordering Information
 
-| PART           | TYPE                 |
-|----------------|----------------------|
-| MAX41470EVKIT# | EV Kit               |
+| PART | TYPE |
+| - | - |
+| MAX41470EVKIT# | EV Kit |
 | MAX41473EVKIT# | Preset / I 2 C - ASK |
 | MAX41474EVKIT# | Preset / I 2 C - FSK |
 
@@ -1087,10 +1087,10 @@ Evaluates: MAX41470,
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                 | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------|-----------------|
-|                 0 | 9/20            | Initial release             | -               |
-|                 1 | 10/20           | Added MAX41473 and MAX41474 | All             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/20 | Initial release | - |
+| 1 | 10/20 | Added MAX41473 and MAX41474 | All |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

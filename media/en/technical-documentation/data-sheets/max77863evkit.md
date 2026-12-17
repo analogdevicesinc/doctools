@@ -76,39 +76,39 @@ This concludes the initial setup procedure. Users are now encouraged to explore 
 
 Table 1. Default Shunt Positions and Jumper Descriptions
 
-| REFERENCE DESIGNATOR   | DEFAULT POSITION   | FUNCTION                                          |
-|------------------------|--------------------|---------------------------------------------------|
-| J3                     | Open               | ACOK = Open                                       |
-| J4                     | 1-2                | Connects VLOGIC to MBATT                          |
-| J5                     | 1-2                | Connects GPIOINA to MBATT                         |
-| J6                     | 1-2                | Connects GPIOINB to MBATT                         |
-| J7                     | Open               | Connects MAX77863 EV Kit to MAXUSB Daughter Board |
-| J8                     | 1-2                | Connects SHDN to MBATT                            |
-| J9                     | 1-2                | Connects LID to MBATT                             |
-| J12                    | 2-3                | Connects EN1 to GND                               |
-| J13                    | 1-2                | Connects EN2 to VLOGIC                            |
+| REFERENCE DESIGNATOR | DEFAULT POSITION | FUNCTION |
+| - | - | - |
+| J3 | Open | ACOK = Open |
+| J4 | 1-2 | Connects VLOGIC to MBATT |
+| J5 | 1-2 | Connects GPIOINA to MBATT |
+| J6 | 1-2 | Connects GPIOINB to MBATT |
+| J7 | Open | Connects MAX77863 EV Kit to MAXUSB Daughter Board |
+| J8 | 1-2 | Connects SHDN to MBATT |
+| J9 | 1-2 | Connects LID to MBATT |
+| J12 | 2-3 | Connects EN1 to GND |
+| J13 | 1-2 | Connects EN2 to VLOGIC |
 
 ## Table 2. Default Flexible Power Sequencing (FPS) Setting (MAX77863A)
 
-|        |                  | FPS SETTING    | FPS SETTING     | FPS SETTING       |
-|--------|------------------|----------------|-----------------|-------------------|
-| OUTPUT | EXPECTED VOLTAGE | FPS SOURCE     | POWER-UP (SLOT) | POWER-DOWN (SLOT) |
-| SD0    | 0.9              | FPS0           | 2               | 5                 |
-| SD1    | 1.1              | FPS0           | 6               | 1                 |
-| SD2    | 0.9              | FPS0           | 1               | 6                 |
-| SD3    | 1.8              | FPS0           | 0               | 7                 |
-| LDO0   | 1.8              | Not Configured | 0               | 0                 |
-| LDO1   | 1.8              | FPS0           | 6               | 1                 |
-| LDO2   | 3.3              | FPS0           | 3               | 4                 |
-| LDO3   | 1.8              | FPS0           | 3               | 4                 |
-| LDO4   | 0.8              | FPS0           | 6               | 1                 |
-| LDO5   | 1.8              | FPS0           | 4               | 3                 |
-| LDO6   | 1.8              | FPS0           | 5               | 2                 |
-| LDO7   | 0.85             | FPS0           | 2               | 5                 |
-| LDO8   | 1.8              | FPS0           | 3               | 4                 |
-| GPIO1  | N/A              | FPS0           | 7               | 0                 |
-| GPIO2  | N/A              | FPS0           | 7               | 0                 |
-| GPIO3  | N/A              | FPS0           | 7               | 0                 |
+|  |  | FPS SETTING | FPS SETTING | FPS SETTING |
+| - | - | - | - | - |
+| OUTPUT | EXPECTED VOLTAGE | FPS SOURCE | POWER-UP (SLOT) | POWER-DOWN (SLOT) |
+| SD0 | 0.9 | FPS0 | 2 | 5 |
+| SD1 | 1.1 | FPS0 | 6 | 1 |
+| SD2 | 0.9 | FPS0 | 1 | 6 |
+| SD3 | 1.8 | FPS0 | 0 | 7 |
+| LDO0 | 1.8 | Not Configured | 0 | 0 |
+| LDO1 | 1.8 | FPS0 | 6 | 1 |
+| LDO2 | 3.3 | FPS0 | 3 | 4 |
+| LDO3 | 1.8 | FPS0 | 3 | 4 |
+| LDO4 | 0.8 | FPS0 | 6 | 1 |
+| LDO5 | 1.8 | FPS0 | 4 | 3 |
+| LDO6 | 1.8 | FPS0 | 5 | 2 |
+| LDO7 | 0.85 | FPS0 | 2 | 5 |
+| LDO8 | 1.8 | FPS0 | 3 | 4 |
+| GPIO1 | N/A | FPS0 | 7 | 0 |
+| GPIO2 | N/A | FPS0 | 7 | 0 |
+| GPIO3 | N/A | FPS0 | 7 | 0 |
 
 │
 
@@ -159,52 +159,52 @@ Figure 6. FPS Configuration Portion of the EV Kit GUI
 
 # Denotes RoHS compliant.
 
-| PART           | TYPE   |
-|----------------|--------|
-| MAX77863EVKIT# | EVKIT  |
+| PART | TYPE |
+| - | - |
+| MAX77863EVKIT# | EVKIT |
 
 ## MAX77863 EV Kit Bill of Materials
 
-| Item   |   QTY | REFERENCE DESIGNATOR                                                                                         | DESCRIPTION                                                                              | PART NAME                                                                                      | VALUE     | ASSEMBLY INSTRUCTIONS            |
-|--------|-------|--------------------------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------|------------------------------------------------------------------------------------------------|-----------|----------------------------------|
-| 1      |     1 | BATT                                                                                                         | 3.0V Manganese Li+ Rechargeable SMD                                                      | Panasonic - BSG, ML614S/F9FE (Digi- key P297-ND)                                               |           | Do not stuff                     |
-| 2      |     7 | C12-13 C42 C44-47                                                                                            | 0.1uF, 10V, X5R, Ceramic capacitor, 0402                                                 | Murata, GRM155R61A104KA01D                                                                     | 0.1uF     |                                  |
-| 3      |    10 | C14-20 C22-24                                                                                                | 1.0uF, 6.3V, X5R, ±10% Ceramic Capacitor, 0402                                           | Murata, GRM155R60J105KE19D                                                                     | 1.0uF     |                                  |
-| 4      |    12 | C28 C31 C33-35 C38-39 C49-50 C52-54                                                                          | 1.0uF, 6.3V, X5R, ±10% Ceramic Capacitor, 0402                                           | Murata, GRM155R60J105KE19D                                                                     | 1.0uF     | Do not stuff                     |
-| 5      |     2 | C9 C11                                                                                                       | 10uF, 6.3V, X5R ±20% Ceramic Capacitor, 0805                                             | Taiyo-Yuden, JMK212BJ106MG-T                                                                   | 10uF      |                                  |
-| 6      |     3 | C5 C8 C10                                                                                                    | 2.2uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0603                                          | Taiyo Yuden, JMK107BJ225MA                                                                     | 2.2uF     |                                  |
-| 7      |     2 | C21 C30                                                                                                      | 2.2uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0402                                          | Murata, GRM155R60J225ME19D                                                                     | 2.2uF     |                                  |
-| 8      |     5 | C32 C36 C51 C55-56                                                                                           | 2.2uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0402                                          | Murata, GRM155R60J225ME19D                                                                     | 2.2uF     | Do not stuff                     |
-| 9      |     6 | C2 C4 C6-7 C26-27                                                                                            | 22uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0805                                           | Taiyo-Yuden, JMK212BJ226KA                                                                     | 22uF      |                                  |
-| 10     |     2 | C1 C3                                                                                                        | 4.7uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0805                                          | Taiyo Yuden, JMK212BJ475KG                                                                     | 4.7uF     |                                  |
-| 11     |     1 | C29                                                                                                          | 4.7uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0603                                          | Murata, GRM188R60J475KE19D                                                                     | 4.7uF     |                                  |
-| 12     |     1 | C37                                                                                                          | 4.7uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0603                                          | Murata, GRM188R60J475KE19D                                                                     | 4.7uF     | Do not stuff                     |
-| 13     |     4 | C25 C40-41 C43                                                                                               | Open ceramic capacitor, 0402                                                             |                                                                                                | OPEN      | Do not stuff                     |
-| 14     |     1 | C57                                                                                                          | 100uF, 6.3V, Tantalum Capacitor, 1210                                                    | AVX, TCJB107M006R0045                                                                          | 100uF     |                                  |
-| 15     |     1 | J7                                                                                                           | 2X9 RIGHT ANGLE RECEPTACLE(0.1IN)                                                        | Sullins, PPPC092LJBN-RC                                                                        |           |                                  |
-| 16     |     1 | C48                                                                                                          | 0.02F 3.3V Coin Capacitor, 3.8mm diameter, 1.55mm max height.                            | Seiko Instruments Inc., XH311HG- IV07E                                                         | 0.02F     |                                  |
-| 17     |     1 | J14                                                                                                          | 1x4 HEADER 0.1"                                                                          | SAMTEC, TSW-150-05-T-S (Digi-key, SAM1019-50-ND) this is a 1x50 header than is hand cut to 1x4 |           |                                  |
-|        |     8 | J3-6 J8-9 J12-13                                                                                             | 1x3 HEADER 0.1"                                                                          | SAMTEC, TSW-150-05-T-S (Digi-key, SAM1019-50-ND) this is a 1x50 header then is hand cut to 1x3 |           |                                  |
-| 18 19  |     3 | L0 L1 L4                                                                                                     | 1uH, 4.2A, 33mOhm Inductor                                                               | Toko, DFE252012F-1R0M                                                                          | 1uH       |                                  |
-| 20     |     2 | L2 L3                                                                                                        | 1uH, 3.5A, 40mOhm Inductor                                                               | Toko, DFE201612E-1R0M                                                                          | 1uH       |                                  |
-| 21     |     1 | D1                                                                                                           | Surface Mount LED RED, 0603                                                              | LITE-ON, LTST-C190YKT                                                                          |           |                                  |
-|        |     5 | GND GND5-7 MBATT                                                                                             | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG | WEICO WIRE, 9020 BUSS                                                                          | Maxim Pad |                                  |
-| 22 23  |     1 | U1                                                                                                           | 9X10 WLP PMIC                                                                            | Maxim, MAX77863AEWJ+                                                                           |           |                                  |
-| 24     |    10 | R4-6 R12 R68-70 R83 R102 R117                                                                                | 0 ohm SMT Resistor, 0805                                                                 |                                                                                                | 0         |                                  |
-| 25     |    20 | R24 R36 R67 R13-14 R16 R80-82 R17 R84-85 R18 R106 R108-112 R19                                               | 0 ohm SMT Resistor, 0402                                                                 |                                                                                                | 0         |                                  |
-| 26     |     4 | R22 R39 R41 R65                                                                                              | 100K SMT Resistor, 0402                                                                  |                                                                                                | 100K      |                                  |
-| 27     |    19 | R1 R3 R28 R31 R34 R37 R40 R43 R46 R49 R52 R56 R59 R62 R73-76 R89                                             | 22 ohm SMT Resistor, 0402                                                                |                                                                                                | 22        |                                  |
-| 28     |     1 | R71                                                                                                          | 220 ohm SMT Resistor, 0402                                                               |                                                                                                | 220       |                                  |
-|        |    32 | R2 R15 R20-21 R23 R25-27 R29-30 R32-33 R35 R38 R42 R44-45 R47-48 R50-51 R53-55 R57-58 R60-61 R63-64 R66 R100 | Open SMT Resistor, 0402                                                                  |                                                                                                | open      | Do not stuff                     |
-| 29     |     1 | R11                                                                                                          | Open SMT Resistor, 0805                                                                  |                                                                                                | open      | Do not stuff                     |
-| 30     |     2 | J1-2                                                                                                         | SMA 50 Ohm straight PC Mount Jack                                                        | Johnson, 142-0701-231                                                                          |           | Do not stuff                     |
-| 31 32  |     2 | SW1-2                                                                                                        | Receptacle Switch, momentary, normally open                                              | Panasonic, EVQ-Q2K03W                                                                          |           |                                  |
-| 33     |    22 | 9 11 13 15 BBAT INI2C INSD LDO0-8 VSD0-4                                                                     | Test Point, Red                                                                          | Keystone, 5010 (Digikey Part Number 5010K-ND)                                                  |           |                                  |
-| 34     |     4 | GPIOINA GPIOINB VDD VLOGIC                                                                                   | Test Point, Red                                                                          | Keystone, 5000 (Digikey Part Number 5000K-ND)                                                  |           |                                  |
-|        |    19 | EN0-2 GPIO0-2 LID NIRQ NRST_IO SCL SDA SHDN ACOK 32KOUT GPIO3-7                                              | Test Point, White                                                                        | Keystone, 5002 (Digikey Part Number 5002K-ND)                                                  |           |                                  |
-| 35     |     1 | PACK-OUT                                                                                                     | MAXUSB_INTERFACE BOARD, MAXIM                                                            | MAXUSB_INTERFACE                                                                               |           | Please include this in box stock |
-| 36     |     3 | GND1 GND4 GND0                                                                                               | Test Point, Black                                                                        | Keystone, 5011 (Digikey Part Number 5011K-ND)                                                  |           |                                  |
-| 37     |     1 | Y1                                                                                                           | Crystal Oscillator, 32.768kHz                                                            | EPSON, FC-13532.7680KA-A                                                                       | 32.768khz |                                  |
+| Item | QTY | REFERENCE DESIGNATOR | DESCRIPTION | PART NAME | VALUE | ASSEMBLY INSTRUCTIONS |
+| - | - | - | - | - | - | - |
+| 1 | 1 | BATT | 3.0V Manganese Li+ Rechargeable SMD | Panasonic - BSG, ML614S/F9FE (Digi- key P297-ND) |  | Do not stuff |
+| 2 | 7 | C12-13 C42 C44-47 | 0.1uF, 10V, X5R, Ceramic capacitor, 0402 | Murata, GRM155R61A104KA01D | 0.1uF |  |
+| 3 | 10 | C14-20 C22-24 | 1.0uF, 6.3V, X5R, ±10% Ceramic Capacitor, 0402 | Murata, GRM155R60J105KE19D | 1.0uF |  |
+| 4 | 12 | C28 C31 C33-35 C38-39 C49-50 C52-54 | 1.0uF, 6.3V, X5R, ±10% Ceramic Capacitor, 0402 | Murata, GRM155R60J105KE19D | 1.0uF | Do not stuff |
+| 5 | 2 | C9 C11 | 10uF, 6.3V, X5R ±20% Ceramic Capacitor, 0805 | Taiyo-Yuden, JMK212BJ106MG-T | 10uF |  |
+| 6 | 3 | C5 C8 C10 | 2.2uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0603 | Taiyo Yuden, JMK107BJ225MA | 2.2uF |  |
+| 7 | 2 | C21 C30 | 2.2uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0402 | Murata, GRM155R60J225ME19D | 2.2uF |  |
+| 8 | 5 | C32 C36 C51 C55-56 | 2.2uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0402 | Murata, GRM155R60J225ME19D | 2.2uF | Do not stuff |
+| 9 | 6 | C2 C4 C6-7 C26-27 | 22uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0805 | Taiyo-Yuden, JMK212BJ226KA | 22uF |  |
+| 10 | 2 | C1 C3 | 4.7uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0805 | Taiyo Yuden, JMK212BJ475KG | 4.7uF |  |
+| 11 | 1 | C29 | 4.7uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0603 | Murata, GRM188R60J475KE19D | 4.7uF |  |
+| 12 | 1 | C37 | 4.7uF, 6.3V, X5R, ±20%, Ceramic Capacitor, 0603 | Murata, GRM188R60J475KE19D | 4.7uF | Do not stuff |
+| 13 | 4 | C25 C40-41 C43 | Open ceramic capacitor, 0402 |  | OPEN | Do not stuff |
+| 14 | 1 | C57 | 100uF, 6.3V, Tantalum Capacitor, 1210 | AVX, TCJB107M006R0045 | 100uF |  |
+| 15 | 1 | J7 | 2X9 RIGHT ANGLE RECEPTACLE(0.1IN) | Sullins, PPPC092LJBN-RC |  |  |
+| 16 | 1 | C48 | 0.02F 3.3V Coin Capacitor, 3.8mm diameter, 1.55mm max height. | Seiko Instruments Inc., XH311HG- IV07E | 0.02F |  |
+| 17 | 1 | J14 | 1x4 HEADER 0.1" | SAMTEC, TSW-150-05-T-S (Digi-key, SAM1019-50-ND) this is a 1x50 header than is hand cut to 1x4 |  |  |
+|  | 8 | J3-6 J8-9 J12-13 | 1x3 HEADER 0.1" | SAMTEC, TSW-150-05-T-S (Digi-key, SAM1019-50-ND) this is a 1x50 header then is hand cut to 1x3 |  |  |
+| 18 19 | 3 | L0 L1 L4 | 1uH, 4.2A, 33mOhm Inductor | Toko, DFE252012F-1R0M | 1uH |  |
+| 20 | 2 | L2 L3 | 1uH, 3.5A, 40mOhm Inductor | Toko, DFE201612E-1R0M | 1uH |  |
+| 21 | 1 | D1 | Surface Mount LED RED, 0603 | LITE-ON, LTST-C190YKT |  |  |
+|  | 5 | GND GND5-7 MBATT | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG | WEICO WIRE, 9020 BUSS | Maxim Pad |  |
+| 22 23 | 1 | U1 | 9X10 WLP PMIC | Maxim, MAX77863AEWJ+ |  |  |
+| 24 | 10 | R4-6 R12 R68-70 R83 R102 R117 | 0 ohm SMT Resistor, 0805 |  | 0 |  |
+| 25 | 20 | R24 R36 R67 R13-14 R16 R80-82 R17 R84-85 R18 R106 R108-112 R19 | 0 ohm SMT Resistor, 0402 |  | 0 |  |
+| 26 | 4 | R22 R39 R41 R65 | 100K SMT Resistor, 0402 |  | 100K |  |
+| 27 | 19 | R1 R3 R28 R31 R34 R37 R40 R43 R46 R49 R52 R56 R59 R62 R73-76 R89 | 22 ohm SMT Resistor, 0402 |  | 22 |  |
+| 28 | 1 | R71 | 220 ohm SMT Resistor, 0402 |  | 220 |  |
+|  | 32 | R2 R15 R20-21 R23 R25-27 R29-30 R32-33 R35 R38 R42 R44-45 R47-48 R50-51 R53-55 R57-58 R60-61 R63-64 R66 R100 | Open SMT Resistor, 0402 |  | open | Do not stuff |
+| 29 | 1 | R11 | Open SMT Resistor, 0805 |  | open | Do not stuff |
+| 30 | 2 | J1-2 | SMA 50 Ohm straight PC Mount Jack | Johnson, 142-0701-231 |  | Do not stuff |
+| 31 32 | 2 | SW1-2 | Receptacle Switch, momentary, normally open | Panasonic, EVQ-Q2K03W |  |  |
+| 33 | 22 | 9 11 13 15 BBAT INI2C INSD LDO0-8 VSD0-4 | Test Point, Red | Keystone, 5010 (Digikey Part Number 5010K-ND) |  |  |
+| 34 | 4 | GPIOINA GPIOINB VDD VLOGIC | Test Point, Red | Keystone, 5000 (Digikey Part Number 5000K-ND) |  |  |
+|  | 19 | EN0-2 GPIO0-2 LID NIRQ NRST_IO SCL SDA SHDN ACOK 32KOUT GPIO3-7 | Test Point, White | Keystone, 5002 (Digikey Part Number 5002K-ND) |  |  |
+| 35 | 1 | PACK-OUT | MAXUSB_INTERFACE BOARD, MAXIM | MAXUSB_INTERFACE |  | Please include this in box stock |
+| 36 | 3 | GND1 GND4 GND0 | Test Point, Black | Keystone, 5011 (Digikey Part Number 5011K-ND) |  |  |
+| 37 | 1 | Y1 | Crystal Oscillator, 32.768kHz | EPSON, FC-13532.7680KA-A | 32.768khz |  |
 
 Evaluates: MAX77863
 
@@ -264,10 +264,10 @@ MAX77863 EV Kit PCB Layout-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                            | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------|-----------------|
-|                 0 | 10/19           | Initial release                        | -               |
-|                 1 | 6/20            | Replaced schematic and corrected typos | 1-3, 7-9        |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/19 | Initial release | - |
+| 1 | 6/20 | Replaced schematic and corrected typos | 1-3, 7-9 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

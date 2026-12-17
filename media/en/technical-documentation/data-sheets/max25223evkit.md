@@ -24,12 +24,12 @@ Ordering Information appears at end of data sheet.
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                              |
-|----------|------------------|-------------------------------------------------------|
-| EN       | Middle-ON        | Buck controller enabled                               |
-| SPS      | Middle-OFF       | Spread spectrum disabled                              |
-| J1       | Installed        | PGOOD is pulled up by VBIAS when OUT is in regulation |
-| FSYNC    | Middle-PWM       | Forced-PWM mode                                       |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| EN | Middle-ON | Buck controller enabled |
+| SPS | Middle-OFF | Spread spectrum disabled |
+| J1 | Installed | PGOOD is pulled up by VBIAS when OUT is in regulation |
+| FSYNC | Middle-PWM | Forced-PWM mode |
 
 ©
 
@@ -72,20 +72,20 @@ SYNC can be used to synchronize with other supplies if a clock source is present
 
 ## MAX25223 EV Kit Bill of Materials
 
-| PART               |   QTY | DESCRIPTION                                                                      |
-|--------------------|-------|----------------------------------------------------------------------------------|
-| C4, C9             |     2 | 4.7µF ± 10%, 50V, X7R ceramic capacitors (1206) TDK CGA5L3X7R1H475K160AE         |
-| C3                 |     1 | 47µF, 50V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE-FK1H470P |
-| C10, C11, C12, C13 |     4 | 10µF ±10%, 16V X7S ceramic capacitor (0805) TDK CGA4J1X7S1C106K125AE             |
-| C8                 |     1 | 1µF ±10%, 35V X7R ceramic capacitor (0603) TDK CGA3E1X7R1V105K080AC              |
-| C6                 |     1 | 0.1µF ±10% 50V X7R ceramic capacitor (0402) TDK CGA2B3X7R1H104K                  |
-| C5, C7             |     2 | 0.1µF ±10% 50V X7R ceramic capacitor (0603) TDK CGA3E2X7R1H104M080AE             |
-| C1, C2             |     2 | 1µF ±10% 50V X7R ceramic capacitor (0805) TDK CGA4J3X7R1H105M125AB               |
-| L1                 |     1 | 2A ferrite bead (1210) Taiyo Yuden FBMH3225HM102NT                               |
-| L2                 |     1 | 2.2µH power inductor Coilcraft XAL6030-222                                       |
-| R1                 |     2 | 10kΩ ±5% resistor (0603) Panasonic Electronic Components ERA-2AED103X            |
-| R2                 |     1 | 0Ω resistor (0402) Panasonic Electronic Components P0.0JCT-ND                    |
-| U1                 |     1 | Automotive mini-buck (20-pin SW-TQFN) DNP                                        |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| C4, C9 | 2 | 4.7µF ± 10%, 50V, X7R ceramic capacitors (1206) TDK CGA5L3X7R1H475K160AE |
+| C3 | 1 | 47µF, 50V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE-FK1H470P |
+| C10, C11, C12, C13 | 4 | 10µF ±10%, 16V X7S ceramic capacitor (0805) TDK CGA4J1X7S1C106K125AE |
+| C8 | 1 | 1µF ±10%, 35V X7R ceramic capacitor (0603) TDK CGA3E1X7R1V105K080AC |
+| C6 | 1 | 0.1µF ±10% 50V X7R ceramic capacitor (0402) TDK CGA2B3X7R1H104K |
+| C5, C7 | 2 | 0.1µF ±10% 50V X7R ceramic capacitor (0603) TDK CGA3E2X7R1H104M080AE |
+| C1, C2 | 2 | 1µF ±10% 50V X7R ceramic capacitor (0805) TDK CGA4J3X7R1H105M125AB |
+| L1 | 1 | 2A ferrite bead (1210) Taiyo Yuden FBMH3225HM102NT |
+| L2 | 1 | 2.2µH power inductor Coilcraft XAL6030-222 |
+| R1 | 2 | 10kΩ ±5% resistor (0603) Panasonic Electronic Components ERA-2AED103X |
+| R2 | 1 | 0Ω resistor (0402) Panasonic Electronic Components P0.0JCT-ND |
+| U1 | 1 | Automotive mini-buck (20-pin SW-TQFN) DNP |
 
 │
 
@@ -101,19 +101,19 @@ The EV kit  comes installed  with  the  fixed-output,  5V/2.1MHz variant  (MAX25
 
 ## MAX25223 EV Kit Bill of Materials (continued)
 
-| PART                                   |   QTY | DESCRIPTION                                     |
-|----------------------------------------|-------|-------------------------------------------------|
-| J1                                     |     1 | 2-pin headers (0.1in spacing) Sullins PEC02SAAN |
-| EN, SPS, FSYNC                         |     3 | 3-pin headers (0.1in spacing) Sullins PEC03SAAN |
-| SUP_FILTER, SUP, VOUT, GND, GND2, GND3 |     6 | 5020, Keystone                                  |
-| PGOOD, BIAS, FBR                       |     3 | 5012, Keystone                                  |
-| -                                      |     4 | Shunt jumper (0.1in spacing, black)             |
-| -                                      |     1 | PCB: MAX25223 EV kit                            |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 2-pin headers (0.1in spacing) Sullins PEC02SAAN |
+| EN, SPS, FSYNC | 3 | 3-pin headers (0.1in spacing) Sullins PEC03SAAN |
+| SUP_FILTER, SUP, VOUT, GND, GND2, GND3 | 6 | 5020, Keystone |
+| PGOOD, BIAS, FBR | 3 | 5012, Keystone |
+| - | 4 | Shunt jumper (0.1in spacing, black) |
+| - | 1 | PCB: MAX25223 EV kit |
 
 ## Ordering Information
 
-| PART           | TYPE                     |
-|----------------|--------------------------|
+| PART | TYPE |
+| - | - |
 | MAX25223EVKIT# | 5V output, 2.1MHz EV kit |
 
 │
@@ -160,9 +160,9 @@ MAX25223 EV Kit Component Placement-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/21           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/21 | Initial release | - |
 
 <!-- image -->
 

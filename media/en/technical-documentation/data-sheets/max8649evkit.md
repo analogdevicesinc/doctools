@@ -25,23 +25,23 @@ Features
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8649EV KIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                                      |   QTY | DESCRIPTION                                                                                   |
-|--------------------------------------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1, C4-C7, C10-C14, C25, C26, C28, C29, C31, C32 |    16 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1C104K Murata GRM155R71C104K     |
-| C2, C3                                           |     2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J106M Taiyo Yuden JMK107BJ106MA |
-| C8                                               |     1 | 10 F F Q 20%, 16V X5R ceramic capacitor (1206) Murata GRM31CR61C106M TDK C3216X5R1C106M       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4-C7, C10-C14, C25, C26, C28, C29, C31, C32 | 16 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0402) TDK C1005X7R1C104K Murata GRM155R71C104K |
+| C2, C3 | 2 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J106M Taiyo Yuden JMK107BJ106MA |
+| C8 | 1 | 10 F F Q 20%, 16V X5R ceramic capacitor (1206) Murata GRM31CR61C106M TDK C3216X5R1C106M |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                              |
-|---------------|-------|------------------------------------------------------------------------------------------|
-| C9, C21, C23  |     3 | 10 F F Q 20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106M Murata GRM219R61A106K |
-| C15, C16      |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H220J Murata GRM1555C1H220J    |
-| C17, C18      |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H100J Murata GRM1555C1H100J    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9, C21, C23 | 3 | 10 F F Q 20%, 10V X5R ceramic capacitors (0805) TDK C2012X5R1A106M Murata GRM219R61A106K |
+| C15, C16 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H220J Murata GRM1555C1H220J |
+| C17, C18 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H100J Murata GRM1555C1H100J |
 
 ## Evaluates:  MAX8649 MAX8649 Evaluation Kit
 
@@ -49,83 +49,83 @@ Features
 
 * EP = Exposed pad.
 
-| DESIGNATION               |   QTY | DESCRIPTION                                                                                |
-|---------------------------|-------|--------------------------------------------------------------------------------------------|
-| C19, C20, C24, C35, C36   |     5 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K Murata GRM185R61C105K    |
-| C22                       |     1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E333K Murata GRM155R71E333K |
-| C30                       |     0 | Not installed, ceramic capacitor (0402)                                                    |
-| C40                       |     1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K Murata GRM188R60J225K  |
-| D1                        |     0 | Not installed, diode (0603)                                                                |
-| D2                        |     1 | Dual common-cathode Schottky diode (SOT323) Central Semi CMSSH-3C LEAD FREE                |
-| D3, D4                    |     2 | Green LEDs (0603) Panasonic LNJ308G8TRA                                                    |
-| J1                        |     1 | USB type-B receptacle Assmann AU-Y1007-R Tyco AMP 292304-1 Molex 67068-9000                |
-| J2                        |     0 | Not installed, 2 x 5 JTAG header, 0.1in (pin 7 removed)                                    |
-| J3                        |     1 | BNC PCB-mount jack                                                                         |
-| JU1, JU2, JU3             |     3 | 4-pin headers, 0.1in                                                                       |
-| JU4                       |     1 | 5-pin header, 0.1in                                                                        |
-| JU6, JU7, JU8             |     3 | 2-pin headers, 0.1in                                                                       |
-| L1                        |     1 | 1 F H Q 30%, 2500mA, 45m I inductor (4.8mm x 4.6mm x 1mm) TDK VLF5010S-1R0N2R5             |
-| L2                        |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                                       |
-| R1, R29                   |     2 | 0 I resistors (0402)                                                                       |
-| R2-R8, R17, R18, R31, R33 |     0 | Not installed, resistors (0402) R2, R3, R17, R18, R31, R33 are open; R4-R8 are PCB short   |
-| R9, R10                   |     2 | 27 I Q 5% resistors (0402)                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C19, C20, C24, C35, C36 | 5 | 1 F F Q 10%, 16V X5R ceramic capacitors (0603) TDK C1608X5R1C105K Murata GRM185R61C105K |
+| C22 | 1 | 0.033 F F Q 10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E333K Murata GRM155R71E333K |
+| C30 | 0 | Not installed, ceramic capacitor (0402) |
+| C40 | 1 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K Murata GRM188R60J225K |
+| D1 | 0 | Not installed, diode (0603) |
+| D2 | 1 | Dual common-cathode Schottky diode (SOT323) Central Semi CMSSH-3C LEAD FREE |
+| D3, D4 | 2 | Green LEDs (0603) Panasonic LNJ308G8TRA |
+| J1 | 1 | USB type-B receptacle Assmann AU-Y1007-R Tyco AMP 292304-1 Molex 67068-9000 |
+| J2 | 0 | Not installed, 2 x 5 JTAG header, 0.1in (pin 7 removed) |
+| J3 | 1 | BNC PCB-mount jack |
+| JU1, JU2, JU3 | 3 | 4-pin headers, 0.1in |
+| JU4 | 1 | 5-pin header, 0.1in |
+| JU6, JU7, JU8 | 3 | 2-pin headers, 0.1in |
+| L1 | 1 | 1 F H Q 30%, 2500mA, 45m I inductor (4.8mm x 4.6mm x 1mm) TDK VLF5010S-1R0N2R5 |
+| L2 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| R1, R29 | 2 | 0 I resistors (0402) |
+| R2-R8, R17, R18, R31, R33 | 0 | Not installed, resistors (0402) R2, R3, R17, R18, R31, R33 are open; R4-R8 are PCB short |
+| R9, R10 | 2 | 27 I Q 5% resistors (0402) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| R11           |     1 | 1.5k I Q 5% resistor (0402)                                                  |
-| R12           |     1 | 470 I Q 5% resistor (0402)                                                   |
-| R13           |     1 | 2.2k I Q 5% resistor (0402)                                                  |
-| R14           |     1 | 10k I Q 5% resistor (0402)                                                   |
-| R15, R25      |     2 | 196k I Q 1% resistors (0402)                                                 |
-| R16, R20      |     2 | 100k I Q 1% resistors (0402)                                                 |
-| R19           |     1 | 11 I Q 1% resistor (0402)                                                    |
-| R21           |     1 | 37.4k I Q 1% resistor (0402)                                                 |
-| R22           |     1 | 63.4k I Q 1% resistor (0402)                                                 |
-| R23           |     1 | 374k I Q 1% resistor (0402)                                                  |
-| R24           |     1 | 590k I Q 1% resistor (0402)                                                  |
-| R26, R30      |     2 | 10k I Q 1% resistors (0402)                                                  |
-| R27           |     1 | 100 I Q 1% resistor (0402)                                                   |
-| R28           |     1 | 49.9 I Q 1% resistor (1206)                                                  |
-| R32           |     1 | 220 I 5% resistor (0402)                                                     |
-| U1            |     1 | 1.8A step-down regulator (16 WLP) Maxim MAX8649EWE+T                         |
-| U2            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+                             |
-| U3            |     1 | USB UART (32 TQFP) FTDI FT232BL                                              |
-| U4            |     1 | EEPROM (8 SO) Atmel AT93C46EN-SH-B                                           |
-| U5, U7        |     2 | Adjustable-output LDO regulators (5 SC70) Maxim MAX8512EXK+T                 |
-| U6, U11       |     2 | 2.5V LDO regulators (5 SC70) Maxim MAX8511EXK25+T                            |
-| U8            |     1 | Quad low-voltage level translator (14 TDFN-EP*) Maxim MAX3378EETD+           |
-| U9            |     1 | Dual low-voltage level translator (8 SOT23) Maxim MAX3373EEKA+               |
-| U10           |     1 | 3.3V ultra-low-power series voltage reference (5 SOT23) Maxim MAX6129BEUK33+ |
-| Y1            |     1 | 16MHz crystal Suntsu SCS20B-16.000MHZ Vishay XT9S20ANA16M                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R11 | 1 | 1.5k I Q 5% resistor (0402) |
+| R12 | 1 | 470 I Q 5% resistor (0402) |
+| R13 | 1 | 2.2k I Q 5% resistor (0402) |
+| R14 | 1 | 10k I Q 5% resistor (0402) |
+| R15, R25 | 2 | 196k I Q 1% resistors (0402) |
+| R16, R20 | 2 | 100k I Q 1% resistors (0402) |
+| R19 | 1 | 11 I Q 1% resistor (0402) |
+| R21 | 1 | 37.4k I Q 1% resistor (0402) |
+| R22 | 1 | 63.4k I Q 1% resistor (0402) |
+| R23 | 1 | 374k I Q 1% resistor (0402) |
+| R24 | 1 | 590k I Q 1% resistor (0402) |
+| R26, R30 | 2 | 10k I Q 1% resistors (0402) |
+| R27 | 1 | 100 I Q 1% resistor (0402) |
+| R28 | 1 | 49.9 I Q 1% resistor (1206) |
+| R32 | 1 | 220 I 5% resistor (0402) |
+| U1 | 1 | 1.8A step-down regulator (16 WLP) Maxim MAX8649EWE+T |
+| U2 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | USB UART (32 TQFP) FTDI FT232BL |
+| U4 | 1 | EEPROM (8 SO) Atmel AT93C46EN-SH-B |
+| U5, U7 | 2 | Adjustable-output LDO regulators (5 SC70) Maxim MAX8512EXK+T |
+| U6, U11 | 2 | 2.5V LDO regulators (5 SC70) Maxim MAX8511EXK25+T |
+| U8 | 1 | Quad low-voltage level translator (14 TDFN-EP*) Maxim MAX3378EETD+ |
+| U9 | 1 | Dual low-voltage level translator (8 SOT23) Maxim MAX3373EEKA+ |
+| U10 | 1 | 3.3V ultra-low-power series voltage reference (5 SOT23) Maxim MAX6129BEUK33+ |
+| Y1 | 1 | 16MHz crystal Suntsu SCS20B-16.000MHZ Vishay XT9S20ANA16M |
 
 ## Evaluates:  MAX8649 MAX8649 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| Y2            |     1 | 6MHz crystal Suntsu SCS22B-6.000MHZ Vishay XT9S20ANA6M |
-| -             |     1 | USB cable                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y2 | 1 | 6MHz crystal Suntsu SCS22B-6.000MHZ Vishay XT9S20ANA6M |
+| - | 1 | USB cable |
 
-| DESIGNATION   |   QTY | DESCRIPTION                  |
-|---------------|-------|------------------------------|
-| -             |     7 | Shunts, 2 positions          |
-| -             |     1 | PCB: MAX8649 EVALUATION KIT+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| - | 7 | Shunts, 2 positions |
+| - | 1 | PCB: MAX8649 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Assmann Electronic                     | 480-897-7001 | www.assmann.com             |
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
-| Molex                                  | 800-786-6539 | www.molex.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Assmann Electronic | 480-897-7001 | www.assmann.com |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
+| Molex | 800-786-6539 | www.molex.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Suntsu Frequency Control               | 949-305-0220 | www.suntsuinc.com           |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Tyco Electronics                       | 800-522-6752 | www.tycoelectronics.com     |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Suntsu Frequency Control | 949-305-0220 | www.suntsuinc.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Tyco Electronics | 800-522-6752 | www.tycoelectronics.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -133,13 +133,13 @@ Indicate that you are using the MAX8649 when contacting these component supplier
 
 ## MAX8649 EV Kit Files
 
-| FILE                | DESCRIPTION                               |
-|---------------------|-------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on the computer |
-| MAX8649.EXE         | Application program                       |
-| FTD2XX.INF          | USB driver file                           |
-| UNINST.INI          | Uninstalls the EV kit software            |
-| USB_Driver_Help.PDF | USB driver installation help file         |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on the computer |
+| MAX8649.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -198,22 +198,22 @@ To  evaluate  the  external  synchronization  feature  of  the IC, connect the s
 
 Table 1. Jumper Settings (JU1, JU2, JU3)
 
-| JUMPER   | SHUNT POSITION   | SHUNT POSITION                             | SHUNT POSITION   |
-|----------|------------------|--------------------------------------------|------------------|
-| JUMPER   | 1-2              | 1-3                                        | 1-4              |
-| JU1      | Disables the IC  | EV kit software controls the enable signal | Enables the IC   |
-| JU2      | Sets VID0 low    | EV kit software controls the VID0 signal   | Sets VID0 high   |
-| JU3      | Sets VID1 low    | EV kit software controls the VID1 signal   | Sets VID1 high   |
+| JUMPER | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION |
+| - | - | - | - |
+| JUMPER | 1-2 | 1-3 | 1-4 |
+| JU1 | Disables the IC | EV kit software controls the enable signal | Enables the IC |
+| JU2 | Sets VID0 low | EV kit software controls the VID0 signal | Sets VID0 high |
+| JU3 | Sets VID1 low | EV kit software controls the VID1 signal | Sets VID1 high |
 
 ## Table 2. Jumper Settings (JU4)
 
-| SHUNT POSITION   |   VDD (V) |
-|------------------|-----------|
-| Open             |       3.6 |
-| 1-2              |       1.8 |
-| 1-3              |       2.8 |
-| 1-4              |         3 |
-| 1-5              |       1.6 |
+| SHUNT POSITION | VDD (V) |
+| - | - |
+| Open | 3.6 |
+| 1-2 | 1.8 |
+| 1-3 | 2.8 |
+| 1-4 | 3 |
+| 1-5 | 1.6 |
 
 ## Detailed Description of Software
 
@@ -227,19 +227,19 @@ The Mode Selection tab  sheet  (Figure  1)  controls  the three  digital  inputs
 
 Table 3. Jumper Functions (JU6, JU7, JU8)
 
-| JUMPER   | SHUNT POSITION                                                                                                                                   | SHUNT POSITION                                                           |
-|----------|--------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------|
-|          | OPEN                                                                                                                                             | 1-2                                                                      |
-| JU6      | JU6 can be left open when software control of EN, VID0, and VID1 is not used. Remove JU6 when making quiescent current measurements.             | Short JU6 when using software control for the EN, VID0, or VID1 signals. |
-| JU7      | Remove JU7 and JU8 when using an external I 2 C master. Connect SDA to pin 2 of JU7 and SCL to pin 2 of JU8. Install pullup resistors R2 and R3. | JU7 and JU8 must be shorted to use the on-board I 2 C interface.         |
-| JU8      |                                                                                                                                                  | JU7 and JU8 must be shorted to use the on-board I 2 C interface.         |
+| JUMPER | SHUNT POSITION | SHUNT POSITION |
+| - | - | - |
+|  | OPEN | 1-2 |
+| JU6 | JU6 can be left open when software control of EN, VID0, and VID1 is not used. Remove JU6 when making quiescent current measurements. | Short JU6 when using software control for the EN, VID0, or VID1 signals. |
+| JU7 | Remove JU7 and JU8 when using an external I 2 C master. Connect SDA to pin 2 of JU7 and SCL to pin 2 of JU8. Install pullup resistors R2 and R3. | JU7 and JU8 must be shorted to use the on-board I 2 C interface. |
+| JU8 |  | JU7 and JU8 must be shorted to use the on-board I 2 C interface. |
 
 ## Table 4. LED Indicators
 
-| LED   | FUNCTION                                                           |
-|-------|--------------------------------------------------------------------|
-| D3    | Indicates power is present at IN, and from USB                     |
-| D4    | Indicates the interface circuit is communicating with the computer |
+| LED | FUNCTION |
+| - | - |
+| D3 | Indicates power is present at IN, and from USB |
+| D4 | Indicates the interface circuit is communicating with the computer |
 
 ## Mode Configuration Tab
 
@@ -327,9 +327,9 @@ Figure 9. MAX8649 EV Kit PCB Layout- Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/10 | Initial release | - |
 
 <!-- image -->
 

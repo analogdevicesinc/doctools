@@ -19,8 +19,8 @@ The  Pmod  PCB  dimension  is  just  45mm  long  x  20mm wide, with the width de
 
 ## MAX22190PMB# EV Kit File
 
-| FILE                     | DECRIPTION                                           |
-|--------------------------|------------------------------------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | Munich_GUISetupV2.21.ZIP | Munich GUI Software for use with the USB2PMB adapter |
 
 Ordering Information appears at end of data sheet.
@@ -105,17 +105,17 @@ Note that this SPI interface has no galvanic isolation. If isolation is required
 
 ## Table 1. MAX22190PMB# X2 Connector Pinout
 
-| X2 PIN                     | CONNECTION   |
-|----------------------------|--------------|
-| 1                          | IN1          |
-| 3                          | IN2          |
-| 5                          | IN3          |
-| 7                          | IN4          |
-| 9                          | IN5          |
-| 11                         | IN6          |
-| 13                         | IN7          |
-| 15                         | IN8          |
-| 2, 4, 6, 8, 10, 12, 14, 16 | GND          |
+| X2 PIN | CONNECTION |
+| - | - |
+| 1 | IN1 |
+| 3 | IN2 |
+| 5 | IN3 |
+| 7 | IN4 |
+| 9 | IN5 |
+| 11 | IN6 |
+| 13 | IN7 |
+| 15 | IN8 |
+| 2, 4, 6, 8, 10, 12, 14, 16 | GND |
 
 ## MAX22190PMB#
 
@@ -171,33 +171,33 @@ Figure 7. MAX22190PMB# Software IN2 High
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX22190PMB# | Peripheral Module |
 
 ## MAX22190PMB# Bill of Materials
 
-| ITEM   | REF_DES      | DNI/DNP   |   QTY | MFG PART #                           | MANUFACTURER              | VALUE             | DESCRIPTION                                                                                                                                           | COMMENTS   |
-|--------|--------------|-----------|-------|--------------------------------------|---------------------------|-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 1      | C9, C11, C13 | -         |     3 | CC0603KRX7R0BB104                    | YAGEO                     | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                           |            |
-| 2      | C10, C14     | -         |     2 | C2012X7S2A105K125; GRJ21BC72A105KE11 | TDK;MURATA                | 1UF               | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                                                             |            |
-| 3      | C12          | -         |     1 | UMK107AB7105KA                       | TAIYO YUDEN               | 1UF               | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                              |            |
-| 4      | FAULTB       | -         |     1 | LTST-C193KRKT-2A                     | LITE-ON ELECTRONICS INC.  | LTST-C193KRKT-2A  | DIODE; LED; EXTRA THIN; EXTRA BRIGHT; RED; SMT (0603); VF=2.2V; IF=0.002A                                                                             |            |
-| 5      | LED1-LED8    | -         |     8 | LTST-C193KGKT-5A                     | LITE-ON ELECTRONICS INC.  | LTST-C193KGKT-5A  | DIODE; LED; STANDARD; YELLOW-GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC                                                             |            |
-| 6      | R1-R8        | -         |     8 | CRCW12061K50FKEAHP                   | VISHAY DALE               | 1.5K              | RES; SMT (1206); 1.5K; 1%; +/-100PPM/DEGC; 0.75W                                                                                                      |            |
-| 7      | R9           | -         |     1 | ERJ-2RKF2402X                        | PANASONIC                 | 24K               | RESISTOR; 0402; 24K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                |            |
-| 8      | R10          | -         |     1 | ERJ-2RKF7501                         | PANASONIC                 | 7.5K              | RESISTOR; 0402; 7.5K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                                                |            |
-| 9      | R11, R13     | -         |     2 | ERJ-2GE0R00X                         | PANASONIC                 |                   | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                |            |
-| 10     | R15, R16     | -         |     2 | ERJ-2RKF1002                         | PANASONIC                 | 10K               | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                |            |
-| 11     | R17-R23      | -         |     7 | ERJ-2GEJ220X                         | PANASONIC                 |                   | 22 RESISTOR; 0402; 22 OHM; 5%; 200PPM; 0.10W; METAL FILM                                                                                              |            |
-| 12     | READYB       | -         |     1 | LTST-C193KSKT-5A                     | LITE-ON ELECTRONICS INC.  | LTST-C193KSKT-5A  | DIODE; LED; YELLOW; SMT (0603); VF=2V; IF=0.005A                                                                                                      |            |
-| 13     | U1           | -         |     1 | MAX22190ATJ+                         | MAXIM INTEGRATED          | MAX22190ATJ+      | EVKIT PART-IC; OCTAL INDUSTRIAL DIGITAL INPUT WITH DIAGNOSTICS; PACKAGE OUTLINE: 21-0140; PACKAGE CODE: T3255+6; LAND PATTERN NO.: 90-0603; TQFN32-EP |            |
-| 14     | X1           | -         |     1 | TSW-106-08-S-D-RA                    | SAMTEC                    | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS;                                                                                             |            |
-| 15     | X2           | -         |     1 | PBC08DAAN                            | SULLINS ELECTRONICS CORP. | PBC08DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC                                                                     |            |
-| 16     | PCB          | -         |     1 | MAX22190PMB_DEMO_A                   | MAXIM                     | PCB               | PCB:MAX22190PMB_DEMO_A                                                                                                                                | -          |
-| 17     | C1-C8        | DNP       |     0 | GCM155R72A102KA37                    | MURATA                    | 1000PF            | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                                                    |            |
-| 18     | R12, R14     | DNP       |     0 | ERJ-2GE0R00X                         | PANASONIC                 |                   | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                                                                |            |
-| TOTAL  | TOTAL        | 41        |    41 | 41                                   | 41                        | 41                | 41                                                                                                                                                    | 41         |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C9, C11, C13 | - | 3 | CC0603KRX7R0BB104 | YAGEO | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 2 | C10, C14 | - | 2 | C2012X7S2A105K125; GRJ21BC72A105KE11 | TDK;MURATA | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 3 | C12 | - | 1 | UMK107AB7105KA | TAIYO YUDEN | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 4 | FAULTB | - | 1 | LTST-C193KRKT-2A | LITE-ON ELECTRONICS INC. | LTST-C193KRKT-2A | DIODE; LED; EXTRA THIN; EXTRA BRIGHT; RED; SMT (0603); VF=2.2V; IF=0.002A |  |
+| 5 | LED1-LED8 | - | 8 | LTST-C193KGKT-5A | LITE-ON ELECTRONICS INC. | LTST-C193KGKT-5A | DIODE; LED; STANDARD; YELLOW-GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC |  |
+| 6 | R1-R8 | - | 8 | CRCW12061K50FKEAHP | VISHAY DALE | 1.5K | RES; SMT (1206); 1.5K; 1%; +/-100PPM/DEGC; 0.75W |  |
+| 7 | R9 | - | 1 | ERJ-2RKF2402X | PANASONIC | 24K | RESISTOR; 0402; 24K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 8 | R10 | - | 1 | ERJ-2RKF7501 | PANASONIC | 7.5K | RESISTOR; 0402; 7.5K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 9 | R11, R13 | - | 2 | ERJ-2GE0R00X | PANASONIC |  | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |  |
+| 10 | R15, R16 | - | 2 | ERJ-2RKF1002 | PANASONIC | 10K | RESISTOR; 0402; 10K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 11 | R17-R23 | - | 7 | ERJ-2GEJ220X | PANASONIC |  | 22 RESISTOR; 0402; 22 OHM; 5%; 200PPM; 0.10W; METAL FILM |  |
+| 12 | READYB | - | 1 | LTST-C193KSKT-5A | LITE-ON ELECTRONICS INC. | LTST-C193KSKT-5A | DIODE; LED; YELLOW; SMT (0603); VF=2V; IF=0.005A |  |
+| 13 | U1 | - | 1 | MAX22190ATJ+ | MAXIM INTEGRATED | MAX22190ATJ+ | EVKIT PART-IC; OCTAL INDUSTRIAL DIGITAL INPUT WITH DIAGNOSTICS; PACKAGE OUTLINE: 21-0140; PACKAGE CODE: T3255+6; LAND PATTERN NO.: 90-0603; TQFN32-EP |  |
+| 14 | X1 | - | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; |  |
+| 15 | X2 | - | 1 | PBC08DAAN | SULLINS ELECTRONICS CORP. | PBC08DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC |  |
+| 16 | PCB | - | 1 | MAX22190PMB_DEMO_A | MAXIM | PCB | PCB:MAX22190PMB_DEMO_A | - |
+| 17 | C1-C8 | DNP | 0 | GCM155R72A102KA37 | MURATA | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 18 | R12, R14 | DNP | 0 | ERJ-2GE0R00X | PANASONIC |  | 0 RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |  |
+| TOTAL | TOTAL | 41 | 41 | 41 | 41 | 41 | 41 | 41 |
 
 Evaluates: MAX22190
 
@@ -237,9 +237,9 @@ MAX22190PMB#-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

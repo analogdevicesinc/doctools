@@ -7,29 +7,29 @@ Access to the device input and output is provided through 50 Ω SMA connectors.
 
 ## Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                  |
-|---------------------|-------|--------------------------------------------------------------|
-| C1-C3, C6           |     4 | 0.1µF, 25V min, 10% ceramic capacitors                       |
-| C4, C7              |     2 | 0.001µF, 25V min, 10%ceramic capacitors                      |
-| C5                  |     1 | 10µF ±10%, 10V min tantalum capacitor AVX TAJB106K010        |
-| R1                  |     1 | 51 Ω , 5% resistor                                           |
-| R2, R6-R13, R16-R20 |    14 | Not installed.                                               |
-| R3, R4              |     2 | 8.2 Ω 1% resistors                                           |
-| R5                  |     1 | 24 Ω 5% resistor                                             |
-| R14, R15            |     2 | 100k Ω 5% resistors                                          |
-| J1, J4              |     2 | SMA connectors (edge mount)                                  |
-| L1-L4               |     4 | 1.2µH inductors Coilcraft 1008LS-122XKBC                     |
-| T1                  |     1 | 4-to-1 transformer (2:1 voltage ratio) Mini-Circuits T4-1-2W |
-| JU5-JU8             |     4 | 3-pin headers (0.1' centers)                                 |
-| JU1-JU3             |     3 | 2-pin headers (0.1' centers)                                 |
-| J5                  |     1 | Female, right-angle DB25 connector                           |
-| None                |     7 | Shunt                                                        |
-| B1                  |     1 | Surface-mount bead core Panasonic EXC-CL3216U                |
-| +5V, GND            |     2 | Test points                                                  |
-| U1                  |     1 | MAX3532EAX                                                   |
-| None                |     1 | MAX3532 data sheet                                           |
-| None                |     1 | MAX3532 circuit board                                        |
-| None                |     1 | MAX3532 software disk                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C3, C6 | 4 | 0.1µF, 25V min, 10% ceramic capacitors |
+| C4, C7 | 2 | 0.001µF, 25V min, 10%ceramic capacitors |
+| C5 | 1 | 10µF ±10%, 10V min tantalum capacitor AVX TAJB106K010 |
+| R1 | 1 | 51 Ω , 5% resistor |
+| R2, R6-R13, R16-R20 | 14 | Not installed. |
+| R3, R4 | 2 | 8.2 Ω 1% resistors |
+| R5 | 1 | 24 Ω 5% resistor |
+| R14, R15 | 2 | 100k Ω 5% resistors |
+| J1, J4 | 2 | SMA connectors (edge mount) |
+| L1-L4 | 4 | 1.2µH inductors Coilcraft 1008LS-122XKBC |
+| T1 | 1 | 4-to-1 transformer (2:1 voltage ratio) Mini-Circuits T4-1-2W |
+| JU5-JU8 | 4 | 3-pin headers (0.1' centers) |
+| JU1-JU3 | 3 | 2-pin headers (0.1' centers) |
+| J5 | 1 | Female, right-angle DB25 connector |
+| None | 7 | Shunt |
+| B1 | 1 | Surface-mount bead core Panasonic EXC-CL3216U |
+| +5V, GND | 2 | Test points |
+| U1 | 1 | MAX3532EAX |
+| None | 1 | MAX3532 data sheet |
+| None | 1 | MAX3532 circuit board |
+| None | 1 | MAX3532 software disk |
 
 QuickBasic is a trademark of Microsoft Corp.
 
@@ -46,18 +46,18 @@ P7
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX3532EVKIT | -40°C to +85°C | 36 SSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3532EVKIT | -40°C to +85°C | 36 SSOP |
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | FAX          |
-|---------------|--------------|--------------|
-| AVX           | 803-946-0690 | 803-626-3123 |
-| Coilcraft     | 847-639-6400 | 847-639-1469 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
 | Mini-Circuits | 718-834-4500 | 718-832-4961 |
-| Panasonic     | 714-373-7939 | 714-373-7183 |
+| Panasonic | 714-373-7939 | 714-373-7183 |
 
 Note: Please indicate that your are using the MAX3532 when contacting these suppliers.
 

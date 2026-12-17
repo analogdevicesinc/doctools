@@ -7,18 +7,18 @@ The MAX2310/MAX2314 evaluation kits (EV kits) simplify testing of the MAX2310/MA
 
 The EV kits provide 50 Ω SMA connectors for all signal inputs and outputs. A varactor-based tank circuit is provided for the on-chip VCO and can be tuned by a potentiometer or an external voltage or phase locked with the on-chip phase-locked loop (PLL). PC board pads (J12, J13, J14, J15) are available for installing low-inductance oscilloscope probe points, if desired.
 
-| DESIGNATION                                                              |   QTY | DESCRIPTION                                              |
-|--------------------------------------------------------------------------|-------|----------------------------------------------------------|
-| C1, C33, C34                                                             |     3 | 47pF ±10%, 25V min ceramic capacitors (0402)             |
-| C2                                                                       |     1 | 5pF ±0.1pF, 25V min ceramic capacitor (0402)             |
-| C3, C4                                                                   |     2 | 18pF ±10%, 25V min ceramic capacitors (0402)             |
-| C5                                                                       |     1 | 1.5pF ±0.1pF, 25V min ceramic capacitor (0402) (MAX2310) |
-| C6, C7                                                                   |     2 | 12pF ±10%, 25V min ceramic capacitors (0402) (MAX2310)   |
-| C8, C12, C23, C24, C25                                                   |     5 | 330pF ±10%, 25V min ceramic capacitors (0402)            |
-| C9, C10, C11, C13, C14, C15, C18, C21, C22, C28, C35, C37, C38, C42, C46 |    15 | 0.01µF ±10%, 25V min ceramic capacitors (0402)           |
-| C16, C26, C31, C32, C36, C39, C40, C41, C45                              |     9 | Open                                                     |
-| C17                                                                      |     1 | 10pF ±10%, 25V min ceramic capacitor (0402)              |
-| C19, C20                                                                 |     2 | 8pF ±10%, 25V min ceramic capacitors (0402)              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C33, C34 | 3 | 47pF ±10%, 25V min ceramic capacitors (0402) |
+| C2 | 1 | 5pF ±0.1pF, 25V min ceramic capacitor (0402) |
+| C3, C4 | 2 | 18pF ±10%, 25V min ceramic capacitors (0402) |
+| C5 | 1 | 1.5pF ±0.1pF, 25V min ceramic capacitor (0402) (MAX2310) |
+| C6, C7 | 2 | 12pF ±10%, 25V min ceramic capacitors (0402) (MAX2310) |
+| C8, C12, C23, C24, C25 | 5 | 330pF ±10%, 25V min ceramic capacitors (0402) |
+| C9, C10, C11, C13, C14, C15, C18, C21, C22, C28, C35, C37, C38, C42, C46 | 15 | 0.01µF ±10%, 25V min ceramic capacitors (0402) |
+| C16, C26, C31, C32, C36, C39, C40, C41, C45 | 9 | Open |
+| C17 | 1 | 10pF ±10%, 25V min ceramic capacitor (0402) |
+| C19, C20 | 2 | 8pF ±10%, 25V min ceramic capacitors (0402) |
 
 - ♦ 3-Wire Interface
 - ♦ Differential Baseband Outputs
@@ -29,30 +29,30 @@ The EV kits provide 50 Ω SMA connectors for all signal inputs and outputs. A v
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE    | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2310 EVKIT | -40°C to +85°C | 28 QSOP      |
-| MAX2314 EVKIT | -40°C to +85°C | 28 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2310 EVKIT | -40°C to +85°C | 28 QSOP |
+| MAX2314 EVKIT | -40°C to +85°C | 28 QSOP |
 
 Note: To evaluate the MAX2312 or MAX2316, order the MAX2312EVKIT or MAX2316EVKIT.
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                       |
-|--------------------------|-------|---------------------------------------------------|
-| C27                      |     1 | 10µF ±10%, 16V min tantalum cap AVX TAJC106K016   |
-| C29                      |     1 | 0.033µF ±10%, 25V min ceramic capacitor (0402)    |
-| C30                      |     1 | 3300pF ±10%, 25V min ceramic capacitor (0402)     |
-| D1                       |     1 | Open                                              |
-| D3                       |     1 | Varactor diode Alpha SMV1255-003                  |
-| D4                       |     1 | Varactor diode (MAX2310) Alpha SMV1255-003        |
-| INTF2300 Interface Board |     1 | 3-wire programming and interface board            |
-| L1                       |     1 | 68nH inductor Coilcraft 0805CS-680 XJBC           |
-| L2                       |     1 | 18nH inductor (MAX2310) Coilcraft 0805CS-220 XJBC |
-| L3                       |     1 | 1µH inductor Coilcraft 1008CS-102 XKBC            |
-| L4                       |     1 | 180nH inductor Coilcraft 0805CS-181TKBC (MAX2310) |
-| L4                       |     1 | 680nH inductor Coilcraft 0805CS-681TKBC (MAX2314) |
-| L5                       |     1 | 270nH inductor Coilcraft 0805CS-271 XKBC          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C27 | 1 | 10µF ±10%, 16V min tantalum cap AVX TAJC106K016 |
+| C29 | 1 | 0.033µF ±10%, 25V min ceramic capacitor (0402) |
+| C30 | 1 | 3300pF ±10%, 25V min ceramic capacitor (0402) |
+| D1 | 1 | Open |
+| D3 | 1 | Varactor diode Alpha SMV1255-003 |
+| D4 | 1 | Varactor diode (MAX2310) Alpha SMV1255-003 |
+| INTF2300 Interface Board | 1 | 3-wire programming and interface board |
+| L1 | 1 | 68nH inductor Coilcraft 0805CS-680 XJBC |
+| L2 | 1 | 18nH inductor (MAX2310) Coilcraft 0805CS-220 XJBC |
+| L3 | 1 | 1µH inductor Coilcraft 1008CS-102 XKBC |
+| L4 | 1 | 180nH inductor Coilcraft 0805CS-181TKBC (MAX2310) |
+| L4 | 1 | 680nH inductor Coilcraft 0805CS-681TKBC (MAX2314) |
+| L5 | 1 | 270nH inductor Coilcraft 0805CS-271 XKBC |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -66,37 +66,37 @@ Features
 
 ## Component List (continued)
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                           |
-|--------------------------------------------|-------|-------------------------------------------------------|
-| Q1                                         |     1 | Open                                                  |
-| R1, R10, R12, R31-R34                      |     6 | 0 Ω resistors (0402)                                  |
-| R11                                        |     1 | 0 Ω resistors (0402) (MAX2310)                        |
-| R4, R5                                     |     2 | 10k Ω ±5% (0402) (MAX2310)                            |
-| R2, R3, R23                                |     3 | 10k Ω ±5% resistors (0402)                            |
-| C43                                        |     1 | 1000pF ±10% (0402) (MAX2314)                          |
-| R6                                         |     1 | 100 Ω ±5% resistor (0402) (MAX2310)                   |
-| R8, R14, R16, R18                          |     4 | 100 Ω ±5% resistors (0402)                            |
-| R7                                         |     1 | 49.9 Ω ±1% resistor (0402)                            |
-| R9                                         |     1 | 680 Ω ±1% resistor (0402)                             |
-| R13, R24                                   |     2 | 10k Ω Bourns variable resistors Digi-Key 3296W-104-ND |
-| R15, R17, R19, R20, R21, R25, R27-R30, R35 |    11 | Open                                                  |
-| R22, R26                                   |     2 | 47k Ω ±5% resistors (0402)                            |
-| T1                                         |     1 | Balun transformer Toko DB458-1011                     |
-| U1                                         |     1 | Maxim MAX2310EEI or MAX2314EEI IC                     |
-| None                                       |     1 | MAX2310/MAX2314 circuit board                         |
-| None                                       |     1 | MAX2310/MAX2312/MAX2314/ MAX2316 data sheet           |
-| None                                       |     1 | 20-pin ribbon cable                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1 | 1 | Open |
+| R1, R10, R12, R31-R34 | 6 | 0 Ω resistors (0402) |
+| R11 | 1 | 0 Ω resistors (0402) (MAX2310) |
+| R4, R5 | 2 | 10k Ω ±5% (0402) (MAX2310) |
+| R2, R3, R23 | 3 | 10k Ω ±5% resistors (0402) |
+| C43 | 1 | 1000pF ±10% (0402) (MAX2314) |
+| R6 | 1 | 100 Ω ±5% resistor (0402) (MAX2310) |
+| R8, R14, R16, R18 | 4 | 100 Ω ±5% resistors (0402) |
+| R7 | 1 | 49.9 Ω ±1% resistor (0402) |
+| R9 | 1 | 680 Ω ±1% resistor (0402) |
+| R13, R24 | 2 | 10k Ω Bourns variable resistors Digi-Key 3296W-104-ND |
+| R15, R17, R19, R20, R21, R25, R27-R30, R35 | 11 | Open |
+| R22, R26 | 2 | 47k Ω ±5% resistors (0402) |
+| T1 | 1 | Balun transformer Toko DB458-1011 |
+| U1 | 1 | Maxim MAX2310EEI or MAX2314EEI IC |
+| None | 1 | MAX2310/MAX2314 circuit board |
+| None | 1 | MAX2310/MAX2312/MAX2314/ MAX2316 data sheet |
+| None | 1 | 20-pin ribbon cable |
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | FAX          |
-|------------------|--------------|--------------|
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
 | Alpha Industries | 617-935-5150 | 617-933-2359 |
-| AVX              | 803-946-0690 | 803-626-3123 |
-| Coilcraft        | 847-639-6400 | 847-639-1469 |
-| Digi-Key         | 218-681-6674 | 218-681-3380 |
-| Murata           | 949-852-2001 | 949-852-2002 |
-| Toko             | 708-297-0070 | 708-699-1194 |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Murata | 949-852-2001 | 949-852-2002 |
+| Toko | 708-297-0070 | 708-699-1194 |
 
 ## Quick Start
 
@@ -104,14 +104,14 @@ The MAX2310/MAX2314 EV kits are fully assembled and factory tested. Follow the i
 
 Table 1. Recommended Equipment
 
-| EQUIPMENT                 | DESCRIPTION                                                                                                                                                                                                                        |
-|---------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| RF Signal Generators (2)  | HP 8648A or equivalent. Capable of delivering -70dBm to -10dBm of out- put power in the 10MHz to 500MHz frequency range. One generator is required to test the receive signal path and the other is for the refer- ence frequency. |
-| Oscilloscope              | For viewing the demodulator out- puts, 3-wire serial interface, and other functions                                                                                                                                                |
-| Power Supply              | Capable of providing at least 100mA at +2.7V to +5.5V                                                                                                                                                                              |
-| Additional Voltage Source | For external control of VGA functions (optional)                                                                                                                                                                                   |
-| Personal Computer         | 486DX33 or better, with Windows95 ® or Windows98 ® operating system and a functional parallel port.                                                                                                                                |
-| INTF2300 Interface Board  | Provided with EV kit                                                                                                                                                                                                               |
+| EQUIPMENT | DESCRIPTION |
+| - | - |
+| RF Signal Generators (2) | HP 8648A or equivalent. Capable of delivering -70dBm to -10dBm of out- put power in the 10MHz to 500MHz frequency range. One generator is required to test the receive signal path and the other is for the refer- ence frequency. |
+| Oscilloscope | For viewing the demodulator out- puts, 3-wire serial interface, and other functions |
+| Power Supply | Capable of providing at least 100mA at +2.7V to +5.5V |
+| Additional Voltage Source | For external control of VGA functions (optional) |
+| Personal Computer | 486DX33 or better, with Windows95 ® or Windows98 ® operating system and a functional parallel port. |
+| INTF2300 Interface Board | Provided with EV kit |
 
 Windows95 and Windows98 are registered trademarks of Microsoft Corp.
 

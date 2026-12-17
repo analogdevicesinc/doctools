@@ -5,20 +5,20 @@ The MAX1585 evaluation kit is a fully assembled and tested circuit that accepts 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE IC PACKAGE                  |
-|--------------|----------------------------------------|
+| PART | TEMP RANGE IC PACKAGE |
+| - | - |
 | MAX1585EVKIT | 0 ° C to +70 ° C 32 Thin QFN 5mm x 5mm |
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                                                                |
-|----------------------------------|-------|------------------------------------------------------------------------------------------------------------|
-| C1                               |     1 | 0.01µF ± 10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1E103K or equivalent                            |
-| C2                               |     1 | 4700pF ± 10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E472K Taiyo Yuden TMK105BJ472KV or equivalent  |
-| C3, C5                           |     2 | 1500pF ± 10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H152K Taiyo Yuden UMK105BJ152KV or equivalent |
-| C4                               |     1 | 470pF ± 10%, 50V X7R ceramic capacitor (0402) Murata GRP155R71H471K or equivalent                          |
-| C6                               |     1 | 4.7µF ± 20%, 25V X5R ceramic capacitor (1210) Taiyo Yuden TMK325BJ475MN                                    |
-| C7, C21                          |     0 | Not installed (1210)                                                                                       |
-| C8                               |     1 | 4.7µF ± 20%, 10V X5R ceramic capacitor (1206) Taiyo Yuden LMK316BJ475ML                                    |
-| C9, C10, C17, C18, C19, C24, C27 |     7 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) Panasonic ECJ2FB0J106M or Taiyo Yuden JMK212BJ106MG         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.01µF ± 10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1E103K or equivalent |
+| C2 | 1 | 4700pF ± 10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E472K Taiyo Yuden TMK105BJ472KV or equivalent |
+| C3, C5 | 2 | 1500pF ± 10%, 50V X7R ceramic capacitors (0402) TDK C1005X7R1H152K Taiyo Yuden UMK105BJ152KV or equivalent |
+| C4 | 1 | 470pF ± 10%, 50V X7R ceramic capacitor (0402) Murata GRP155R71H471K or equivalent |
+| C6 | 1 | 4.7µF ± 20%, 25V X5R ceramic capacitor (1210) Taiyo Yuden TMK325BJ475MN |
+| C7, C21 | 0 | Not installed (1210) |
+| C8 | 1 | 4.7µF ± 20%, 10V X5R ceramic capacitor (1206) Taiyo Yuden LMK316BJ475ML |
+| C9, C10, C17, C18, C19, C24, C27 | 7 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) Panasonic ECJ2FB0J106M or Taiyo Yuden JMK212BJ106MG |
 
 - ♦ Up to 95% Efficiency
 - ♦ 2.8V to 5V Input Voltage Range
@@ -34,18 +34,18 @@ The MAX1585 evaluation kit is a fully assembled and tested circuit that accepts 
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C11, C13      |     2 | 47µF ± 20%, 6.3V X5R ceramic capacitors (1812) Taiyo Yuden JMK432BJ476MM                      |
-| C12           |     1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA or equivalent         |
-| C14           |     1 | 330pF ± 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H331J                            |
-| C15           |     0 | Not installed (0402)                                                                          |
-| C16           |     0 | Not installed (0805)                                                                          |
-| C20           |     1 | 560pF ± 10%, 50V X7R ceramic capacitor (0402) Murata GRP155R71H561K                           |
-| C22           |     0 | Not installed 15pF ± 5%, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H150J or equivalent |
-| C23           |     1 | 1µF ± 20%, 10V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105MA                         |
-| D1, D2, D3    |     3 | Schottky diodes 500mA (SOD-123) Central CMHSH5-2L or IRF MBR0520                              |
-| D4            |     1 | Schottky diode 2.0A, 30V (SMA) Nihon EC21QS03L                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C11, C13 | 2 | 47µF ± 20%, 6.3V X5R ceramic capacitors (1812) Taiyo Yuden JMK432BJ476MM |
+| C12 | 1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) Taiyo Yuden EMK107BJ104KA or equivalent |
+| C14 | 1 | 330pF ± 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H331J |
+| C15 | 0 | Not installed (0402) |
+| C16 | 0 | Not installed (0805) |
+| C20 | 1 | 560pF ± 10%, 50V X7R ceramic capacitor (0402) Murata GRP155R71H561K |
+| C22 | 0 | Not installed 15pF ± 5%, 50V C0G ceramic capacitor (0402) Murata GRP1555C1H150J or equivalent |
+| C23 | 1 | 1µF ± 20%, 10V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BJ105MA |
+| D1, D2, D3 | 3 | Schottky diodes 500mA (SOD-123) Central CMHSH5-2L or IRF MBR0520 |
+| D4 | 1 | Schottky diode 2.0A, 30V (SMA) Nihon EC21QS03L |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -57,66 +57,66 @@ The MAX1585 evaluation kit is a fully assembled and tested circuit that accepts 
 
 ## MAX1585 Evaluation Kit
 
-| DESIGNATION                      |   QTY | DESCRIPTION                                                    |
-|----------------------------------|-------|----------------------------------------------------------------|
-| D5, D7                           |     0 | Not installed (SOD-123)                                        |
-| D6                               |     0 | Not installed (SOD-123) Schottky diode 0.5A, 60V Nihon EP05Q06 |
-| JU1-JU5                          |     5 | 3-pin headers                                                  |
-| JU6, JU8, JU10, JU11, JU13, JU15 |     0 | Not installed Cut here-short                                   |
-| JU7, JU9, JU12, JU14, JU16       |     0 | Not installed Cut here-open                                    |
-| L1                               |     1 | 5.0µH inductor Sumida CDRH6D38-5R0                             |
-| L2                               |     1 | 22µH inductor Sumida CDRH5D28-220                              |
-| L3                               |     1 | 2.0µH inductor Sumida CDRH4D28-2R0                             |
-| L4                               |     1 | 10µH inductor Sumida CDRH5D28-100                              |
-| L5, L7                           |     0 | Not installed                                                  |
-| L6                               |     1 | 3.6µH inductor (D63LCB) TOKO A921CY-3R6M                       |
-| N1                               |     1 | n-channel MOSFET (SOT23) Fairchild FDN337                      |
-| N2                               |     0 | Not installed (6-pin SOT)                                      |
-| N3                               |     0 | Not installed (SOT23)                                          |
-| P1, P2                           |     2 | p-channel MOSFETs (SOT23) Fairchild FDN360P                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D5, D7 | 0 | Not installed (SOD-123) |
+| D6 | 0 | Not installed (SOD-123) Schottky diode 0.5A, 60V Nihon EP05Q06 |
+| JU1-JU5 | 5 | 3-pin headers |
+| JU6, JU8, JU10, JU11, JU13, JU15 | 0 | Not installed Cut here-short |
+| JU7, JU9, JU12, JU14, JU16 | 0 | Not installed Cut here-open |
+| L1 | 1 | 5.0µH inductor Sumida CDRH6D38-5R0 |
+| L2 | 1 | 22µH inductor Sumida CDRH5D28-220 |
+| L3 | 1 | 2.0µH inductor Sumida CDRH4D28-2R0 |
+| L4 | 1 | 10µH inductor Sumida CDRH5D28-100 |
+| L5, L7 | 0 | Not installed |
+| L6 | 1 | 3.6µH inductor (D63LCB) TOKO A921CY-3R6M |
+| N1 | 1 | n-channel MOSFET (SOT23) Fairchild FDN337 |
+| N2 | 0 | Not installed (6-pin SOT) |
+| N3 | 0 | Not installed (SOT23) |
+| P1, P2 | 2 | p-channel MOSFETs (SOT23) Fairchild FDN360P |
 
 ## Component List (continued)
 
-| DESIGNATION                            |   QTY | DESCRIPTION                                                       |
-|----------------------------------------|-------|-------------------------------------------------------------------|
-| P3, P4                                 |     0 | Not installed (SOT23)                                             |
-| R1                                     |     1 | 33.2k Ω ± 1% resistor (0603)                                      |
-| R2                                     |     1 | 40.2k Ω ± 1% resistor (0603)                                      |
-| R3                                     |     1 | 150k Ω ± 1% resistor (0603)                                       |
-| R4                                     |     1 | 61.9k Ω ± 1% resistor (0603)                                      |
-| R5                                     |     1 | 100k Ω ± 5% resistor (0603)                                       |
-| R6                                     |     1 | 1M Ω ± 1% resistor (0603)                                         |
-| R7, R11, R13                           |     3 | 90.9k Ω ± 1% resistors (0603)                                     |
-| R8                                     |     1 | 562k Ω ± 1% resistor (0603)                                       |
-| R9                                     |     1 | 93.1k Ω ± 1% resistor (0603)                                      |
-| R10, R15                               |     2 | 18.2k Ω ± 1% resistors (0603)                                     |
-| R12                                    |     1 | 274k Ω ± 1% resistor (0603)                                       |
-| R14                                    |     1 | 30.1k Ω ± 1% resistor (0603)                                      |
-| R16, R17, R18, R21, R23, R24, R25, R26 |     0 | Not installed (0603)                                              |
-| R19                                    |     1 | 20k Ω ± 1% resistor (0603)                                        |
-| R20                                    |     1 | 1M Ω ± 5% resistor (0603)                                         |
-| R22                                    |     1 | 1.21k Ω ± 1% resistor (0603)                                      |
-| T1                                     |     0 | Not installed (CLQ72) transformer Sumida sample number: 6333-T500 |
-| U1                                     |     1 | MAX1585ETJ (32-pin thinQFN 5mmx5mm)                               |
-| U2                                     |     0 | Not installed (8-pin SOT23)                                       |
-| None                                   |     5 | Shunts, 2-position                                                |
-| None                                   |     1 | MAX1585 EV kit PC board                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P3, P4 | 0 | Not installed (SOT23) |
+| R1 | 1 | 33.2k Ω ± 1% resistor (0603) |
+| R2 | 1 | 40.2k Ω ± 1% resistor (0603) |
+| R3 | 1 | 150k Ω ± 1% resistor (0603) |
+| R4 | 1 | 61.9k Ω ± 1% resistor (0603) |
+| R5 | 1 | 100k Ω ± 5% resistor (0603) |
+| R6 | 1 | 1M Ω ± 1% resistor (0603) |
+| R7, R11, R13 | 3 | 90.9k Ω ± 1% resistors (0603) |
+| R8 | 1 | 562k Ω ± 1% resistor (0603) |
+| R9 | 1 | 93.1k Ω ± 1% resistor (0603) |
+| R10, R15 | 2 | 18.2k Ω ± 1% resistors (0603) |
+| R12 | 1 | 274k Ω ± 1% resistor (0603) |
+| R14 | 1 | 30.1k Ω ± 1% resistor (0603) |
+| R16, R17, R18, R21, R23, R24, R25, R26 | 0 | Not installed (0603) |
+| R19 | 1 | 20k Ω ± 1% resistor (0603) |
+| R20 | 1 | 1M Ω ± 5% resistor (0603) |
+| R22 | 1 | 1.21k Ω ± 1% resistor (0603) |
+| T1 | 0 | Not installed (CLQ72) transformer Sumida sample number: 6333-T500 |
+| U1 | 1 | MAX1585ETJ (32-pin thinQFN 5mmx5mm) |
+| U2 | 0 | Not installed (8-pin SOT23) |
+| None | 5 | Shunts, 2-position |
+| None | 1 | MAX1585 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
 | Fairchild Semiconductor | 408-721-2181 | www.fairchildsemi.com |
-| International Rectifier | 310-322-3331 | www.irf.com           |
-| Kamaya                  | 260-489-1533 | www.kamaya.com        |
-| Murata                  | 814-237-1431 | www.murata.com        |
-| Panasonic               | 714-373-7939 | www.panasonic.com     |
-| Sumida                  | 847-956-0666 | www.sumida.com        |
-| Taiyo Yuden             | 408-573-4150 | www.t-yuden.com       |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
-| TOKO                    | 847-297-0070 | www.toko.com          |
-| Vishay                  | 402-563-6866 | www.vishay.com        |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Sumida | 847-956-0666 | www.sumida.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.toko.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -146,13 +146,13 @@ Follow the steps below to verify operation of the MAX1585 EV kit:
 
 ## Table 1. Output Voltages and Maximum Currents
 
-| OUTPUT   |   VOLTAGE (V) | MAXIMUM CURRENT (mA)   |
-|----------|---------------|------------------------|
-| OUTSU    |           5.0 | 1000 (Note 1)          |
-| OUTSD    |           1.5 | 250                    |
-| OUT1     |          15.0 | 130                    |
-| OUT2B    |          -7.5 | 50                     |
-| OUT3     |           3.3 | 300                    |
+| OUTPUT | VOLTAGE (V) | MAXIMUM CURRENT (mA) |
+| - | - | - |
+| OUTSU | 5.0 | 1000 (Note 1) |
+| OUTSD | 1.5 | 250 |
+| OUT1 | 15.0 | 130 |
+| OUT2B | -7.5 | 50 |
+| OUT3 | 3.3 | 300 |
 
 Note 1: If OUT3 is operating and powered from OUTSU (JU8 shorted and JU7 open), subtract 70% of the OUT3 load current from the maximum load capability of OUTSU.
 
@@ -196,13 +196,13 @@ AUX1OK is  an  open-drain  output  that  pulls  low  when OUT1 has successfully 
 
 ## Table 2. Jumper Functions
 
-| JUMPER   | SHORT PINS 1-2            | SHORT PINS 2-3   |
-|----------|---------------------------|------------------|
-| JU1      | All outputs are shut down | OUTSU enabled    |
-| JU2      | OUTSD shut down           | OUTSD enabled    |
-| JU3      | OUT1 shut down            | OUT1 enabled     |
-| JU4      | OUT2 shut down            | OUT2 enabled     |
-| JU5      | OUT3 shut down            | OUT3 enabled     |
+| JUMPER | SHORT PINS 1-2 | SHORT PINS 2-3 |
+| - | - | - |
+| JU1 | All outputs are shut down | OUTSU enabled |
+| JU2 | OUTSD shut down | OUTSD enabled |
+| JU3 | OUT1 shut down | OUT1 enabled |
+| JU4 | OUT2 shut down | OUT2 enabled |
+| JU5 | OUT3 shut down | OUT3 enabled |
 
 ## Auxiliary Output 2 (OUT2B)
 
@@ -222,19 +222,19 @@ The switching frequency of the MAX1585 is adjustable. Typically, frequencies fro
 
 ## Table 3. PC Board Jumper Functions
 
-| JUMPER   | DEFAULT   | FUNCTION                                                                                                                                                                                                        |
-|----------|-----------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU6      | Short     | Connects the ground planes together. This must remain shorted for proper circuit operation.                                                                                                                     |
-| JU7      | Open      | Select the input power for the auxiliary 3 converter. Short only one of these jumpers. Short JU7 to connect the auxiliary 3 input power to IN, or short JU8 to connect to OUTSU.                                |
-| JU8      | Short     | Select the input power for the auxiliary 3 converter. Short only one of these jumpers. Short JU7 to connect the auxiliary 3 input power to IN, or short JU8 to connect to OUTSU.                                |
-| JU9      | Open      | Select the input power for the step-down converter. Short only one of these jumpers. Short JU9 to connect the step-down input power to OUTSU, or short JU10 to connect to IN.                                   |
-| JU10     | Short     | Select the input power for the step-down converter. Short only one of these jumpers. Short JU9 to connect the step-down input power to OUTSU, or short JU10 to connect to IN.                                   |
-| JU11     | Short     | Select which signal controls the optional power sequencing of OUTSU. JU11 is for SCF and JU12 is for AUX1OK . Short only one of these jumpers. See the Optional OUTSU Load Disconnect section.                  |
-| JU12     | Open      | Select which signal controls the optional power sequencing of OUTSU. JU11 is for SCF and JU12 is for AUX1OK . Short only one of these jumpers. See the Optional OUTSU Load Disconnect section.                  |
-| JU13     | Short     | Shorts the optional MOSFET that controls power sequencing for OUTSU. Open JU13 and install P3 if OUTSU power sequencing is used; otherwise, leave JU13 shorted. See the Optional OUTSU Load Disconnect section. |
-| JU14     | Open      | Allow the CC3 compensation components to be connected to either ground (JU14) or FB3 (JU15). Short only one of these jumpers.                                                                                   |
-| JU15     | Short     | Allow the CC3 compensation components to be connected to either ground (JU14) or FB3 (JU15). Short only one of these jumpers.                                                                                   |
-| JU16     | Open      | Selects topology for auxiliary output 2 with the MAX1584. Short for step-up, or leave open for transformer flyback. See the Evaluating the MAX1584 section.                                                     |
+| JUMPER | DEFAULT | FUNCTION |
+| - | - | - |
+| JU6 | Short | Connects the ground planes together. This must remain shorted for proper circuit operation. |
+| JU7 | Open | Select the input power for the auxiliary 3 converter. Short only one of these jumpers. Short JU7 to connect the auxiliary 3 input power to IN, or short JU8 to connect to OUTSU. |
+| JU8 | Short | Select the input power for the auxiliary 3 converter. Short only one of these jumpers. Short JU7 to connect the auxiliary 3 input power to IN, or short JU8 to connect to OUTSU. |
+| JU9 | Open | Select the input power for the step-down converter. Short only one of these jumpers. Short JU9 to connect the step-down input power to OUTSU, or short JU10 to connect to IN. |
+| JU10 | Short | Select the input power for the step-down converter. Short only one of these jumpers. Short JU9 to connect the step-down input power to OUTSU, or short JU10 to connect to IN. |
+| JU11 | Short | Select which signal controls the optional power sequencing of OUTSU. JU11 is for SCF and JU12 is for AUX1OK . Short only one of these jumpers. See the Optional OUTSU Load Disconnect section. |
+| JU12 | Open | Select which signal controls the optional power sequencing of OUTSU. JU11 is for SCF and JU12 is for AUX1OK . Short only one of these jumpers. See the Optional OUTSU Load Disconnect section. |
+| JU13 | Short | Shorts the optional MOSFET that controls power sequencing for OUTSU. Open JU13 and install P3 if OUTSU power sequencing is used; otherwise, leave JU13 shorted. See the Optional OUTSU Load Disconnect section. |
+| JU14 | Open | Allow the CC3 compensation components to be connected to either ground (JU14) or FB3 (JU15). Short only one of these jumpers. |
+| JU15 | Short | Allow the CC3 compensation components to be connected to either ground (JU14) or FB3 (JU15). Short only one of these jumpers. |
+| JU16 | Open | Selects topology for auxiliary output 2 with the MAX1584. Short for step-up, or leave open for transformer flyback. See the Evaluating the MAX1584 section. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

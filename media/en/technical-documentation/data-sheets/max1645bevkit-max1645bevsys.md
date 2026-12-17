@@ -13,23 +13,23 @@ The MAX1645B evaluation system (EV system) consists of a MAX1645B EV kit and the
 
 ## EV System
 
-| DESIGNATION   |   QTY | DESCRIPTION        |
-|---------------|-------|--------------------|
-| None          |     1 | MAX1645B EV kit    |
-| None          |     1 | SMBUSMON Interface |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| None | 1 | MAX1645B EV kit |
+| None | 1 | SMBUSMON Interface |
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                    |
-|-------------------|-------|----------------------------------------------------------------|
-| C1, C2            |     2 | 22µF, 35V low-ESR tantalum caps AVX TPSE226M035R0300           |
-| C3, C4            |     2 | 22µF, 25V low-ESR tantalum caps AVX TPSD226M025R0200           |
-| C5, C19, C20      |     3 | 1µF, 50V ceramic capacitors (1210) Murata GRM42-2X7R105K050    |
-| C6, C7, C12       |     3 | 1µF, 10V ceramic capacitors (0805) Taiyo Yuden LMK212BJ105MG   |
-| C8, C14, C15, C16 |     4 | 0.1µF, 16V ceramic capacitors (0603) Taiyo Yuden EMK107BJ104MA |
-| C9, C10, C11      |     3 | 0.01µF ceramic capacitors (0603)                               |
-| C13               |     1 | 1500pF ceramic capacitor (0603)                                |
-| C18, C23, C24     |     3 | 0.1µF, 50V ceramic capacitors (0805) Taiyo Yuden UMK212BJ104MG |
-| D1, D2            |     2 | 40V, 2A Schottky diodes Central Semiconductor CMSH2-40         |
-| D3, D4            |     2 | Schottky diodes (SOT23) Central Semiconductor CMPSH-3          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 22µF, 35V low-ESR tantalum caps AVX TPSE226M035R0300 |
+| C3, C4 | 2 | 22µF, 25V low-ESR tantalum caps AVX TPSD226M025R0200 |
+| C5, C19, C20 | 3 | 1µF, 50V ceramic capacitors (1210) Murata GRM42-2X7R105K050 |
+| C6, C7, C12 | 3 | 1µF, 10V ceramic capacitors (0805) Taiyo Yuden LMK212BJ105MG |
+| C8, C14, C15, C16 | 4 | 0.1µF, 16V ceramic capacitors (0603) Taiyo Yuden EMK107BJ104MA |
+| C9, C10, C11 | 3 | 0.01µF ceramic capacitors (0603) |
+| C13 | 1 | 1500pF ceramic capacitor (0603) |
+| C18, C23, C24 | 3 | 0.1µF, 50V ceramic capacitors (0805) Taiyo Yuden UMK212BJ104MG |
+| D1, D2 | 2 | 40V, 2A Schottky diodes Central Semiconductor CMSH2-40 |
+| D3, D4 | 2 | Schottky diodes (SOT23) Central Semiconductor CMPSH-3 |
 
 SMBus is a registered trademark of Intel Corp. Windows 95/98 are registered trademarks of Microsoft Corp.
 
@@ -46,28 +46,28 @@ SMBus is a registered trademark of Intel Corp. Windows 95/98 are registered trad
 
 ## Ordering Information
 
-| PART           | TEMP RANGE   | IC PACKAGE   |
-|----------------|--------------|--------------|
-| MAX1645B EVKIT | 0°C to +70°C | 28 QSOP      |
-| MAX1645B EVSYS | 0°C to +70°C | 28 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1645B EVKIT | 0°C to +70°C | 28 QSOP |
+| MAX1645B EVSYS | 0°C to +70°C | 28 QSOP |
 
 ## EV Kit Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                          |
-|----------------------|-------|------------------------------------------------------|
-| H1                   |     1 | 2x10 right-angle female header                       |
-| H2                   |     1 | 5-element terminal block                             |
-| JU1, JU2, JU3        |     3 | 2-pin headers                                        |
-| L1                   |     1 | 22µH, 3.6A inductor Sumida CDRH127-220               |
-| LED1                 |     1 | Red LED                                              |
-| N1                   |     1 | 30V, 11.5A N-channel MOSFET Fairchild FDS6680        |
-| N2                   |     1 | 30V, 8.4A N-channel MOSFET Fairchild FDS6612A        |
-| P1, P2               |     2 | 30V, 11A P-channel MOSFETs Fairchild FDS6675         |
-| R1                   |     1 | 0.040 Ω ±1%, 0.5W resistor Dale WSL-2010/0.040 Ω /1% |
-| R2                   |     1 | 0.050 Ω ±1%, 0.5W resistor Dale WSL-2010/0.050 Ω /1% |
-| R3, R4               |     2 | 100k Ω ±1% resistors (0603)                          |
-| R5, R7, R9, R10, R17 |     5 | 10k Ω ±5% resistors (0603)                           |
-| R6                   |     1 | 10k Ω ±1% resistor (0603)                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| H1 | 1 | 2x10 right-angle female header |
+| H2 | 1 | 5-element terminal block |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| L1 | 1 | 22µH, 3.6A inductor Sumida CDRH127-220 |
+| LED1 | 1 | Red LED |
+| N1 | 1 | 30V, 11.5A N-channel MOSFET Fairchild FDS6680 |
+| N2 | 1 | 30V, 8.4A N-channel MOSFET Fairchild FDS6612A |
+| P1, P2 | 2 | 30V, 11A P-channel MOSFETs Fairchild FDS6675 |
+| R1 | 1 | 0.040 Ω ±1%, 0.5W resistor Dale WSL-2010/0.040 Ω /1% |
+| R2 | 1 | 0.050 Ω ±1%, 0.5W resistor Dale WSL-2010/0.050 Ω /1% |
+| R3, R4 | 2 | 100k Ω ±1% resistors (0603) |
+| R5, R7, R9, R10, R17 | 5 | 10k Ω ±5% resistors (0603) |
+| R6 | 1 | 10k Ω ±1% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -79,27 +79,27 @@ Maxim Integrated Products
 
 ## EV Kit Component List (cont.)
 
-| DESIGNATION   |   QTY | DESCRIPTION                 |
-|---------------|-------|-----------------------------|
-| R8, R13       |     2 | 1k Ω ±5% resistors (0603)   |
-| R11, R16      |     2 | 1 Ω ±5% resistors (0603)    |
-| R12           |     1 | 33 Ω ±5% resistor (0603)    |
-| R14, R15      |     2 | 4.7 Ω ±5% resistors (0603)  |
-| U1            |     1 | MAX1645BEEI (28-pin QSOP)   |
-| None          |     3 | Shunts (JU1, JU2, JU3)      |
-| None          |     1 | MAX1645B EV kit software CD |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8, R13 | 2 | 1k Ω ±5% resistors (0603) |
+| R11, R16 | 2 | 1 Ω ±5% resistors (0603) |
+| R12 | 1 | 33 Ω ±5% resistor (0603) |
+| R14, R15 | 2 | 4.7 Ω ±5% resistors (0603) |
+| U1 | 1 | MAX1645BEEI (28-pin QSOP) |
+| None | 3 | Shunts (JU1, JU2, JU3) |
+| None | 1 | MAX1645B EV kit software CD |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
-| AVX                   | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
 | Central Semiconductor | 516-435-1110 | 516-435-1824 |
-| Dale                  | 402-564-3131 | 402-563-6418 |
-| Fairchild             | 408-822-2000 | 408-822-2102 |
-| Murata                | 814-237-1431 | 814-238-0490 |
-| Sumida                | 847-956-0666 | 847-956-0702 |
-| Taiyo Yuden           | 408-573-4150 | 408-573-4159 |
+| Dale | 402-564-3131 | 402-563-6418 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1645B when contacting the above component suppliers.
 
@@ -116,14 +116,14 @@ Note: Please indicate that you are using the MAX1645B when contacting the above 
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | STATE   | FUNCTION                                                                                                      |
-|----------|---------|---------------------------------------------------------------------------------------------------------------|
-| JU1      | Closed* | SCL pulled up to V DD through a 10k Ω resistor.                                                               |
-| JU1      | Open    | SCL not pulled up to V DD ; SCL must be pulled up to external supply.                                         |
-| JU2      | Closed* | SDA pulled up to V DD through a 10k Ω resistor.                                                               |
-| JU2      | Open    | SDA not pulled up to V DD ; SDA must be pulled up to external supply.                                         |
-| JU3      | Closed* | 10k Ω resistor connected between thermistor and ground nodes, simulating the attach- ment of a smart battery. |
-| JU3      | Open    | 10k Ω resistor disconnected; for use when an actual smart battery will be connected to the EV kit.            |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Closed* | SCL pulled up to V DD through a 10k Ω resistor. |
+| JU1 | Open | SCL not pulled up to V DD ; SCL must be pulled up to external supply. |
+| JU2 | Closed* | SDA pulled up to V DD through a 10k Ω resistor. |
+| JU2 | Open | SDA not pulled up to V DD ; SDA must be pulled up to external supply. |
+| JU3 | Closed* | 10k Ω resistor connected between thermistor and ground nodes, simulating the attach- ment of a smart battery. |
+| JU3 | Open | 10k Ω resistor disconnected; for use when an actual smart battery will be connected to the EV kit. |
 
 - 2) Carefully connect the boards by aligning the 20-pin connector of the MAX1645B EV kit with the 20-pin header of the SMBUSMON board. Gently press them together.
 - 3) Connect a cable from the computer's serial port to the SMBUSMON interface board. Use a straight-through 9-pin female-to-male cable.

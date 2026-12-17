@@ -53,16 +53,16 @@ MAX40012-MAX40015
 
 Table 1. How Devices Behave Under Various Input Voltage Conditions
 
-| PART                                  | V REF    | INPUT POLARITY   | INPUT VOLTAGE CONDITIONS   | ACTION AT OUTPUT   |
-|---------------------------------------|----------|------------------|----------------------------|--------------------|
-| MAX40002, MAX40004 MAX40012, MAX40014 | External | Noninverting     | V IN > V REF               | Output goes high   |
-| MAX40002, MAX40004 MAX40012, MAX40014 | External | Noninverting     | V IN < V REF               | Output goes low    |
-| MAX40003, MAX40005 MAX40013, MAX40015 | External | Inverting        | V IN > V REF               | Output goes low    |
-| MAX40003, MAX40005 MAX40013, MAX40015 | External | Inverting        | V IN < V REF               | Output goes high   |
-| MAX40002, MAX40004 MAX40012, MAX40014 | Internal | Noninverting     | V IN > V REF _INT          | Output goes high   |
-| MAX40002, MAX40004 MAX40012, MAX40014 | Internal | Noninverting     | V IN < V REF _INT          | Output goes low    |
-| MAX40003, MAX40005                    | Internal | Inverting        | V IN > V REF _INT          | Output goes low    |
-| MAX40013, MAX40015                    | Internal | Inverting        | V IN < V REF _INT          | Output goes high   |
+| PART | V REF | INPUT POLARITY | INPUT VOLTAGE CONDITIONS | ACTION AT OUTPUT |
+| - | - | - | - | - |
+| MAX40002, MAX40004 MAX40012, MAX40014 | External | Noninverting | V IN > V REF | Output goes high |
+| MAX40002, MAX40004 MAX40012, MAX40014 | External | Noninverting | V IN < V REF | Output goes low |
+| MAX40003, MAX40005 MAX40013, MAX40015 | External | Inverting | V IN > V REF | Output goes low |
+| MAX40003, MAX40005 MAX40013, MAX40015 | External | Inverting | V IN < V REF | Output goes high |
+| MAX40002, MAX40004 MAX40012, MAX40014 | Internal | Noninverting | V IN > V REF _INT | Output goes high |
+| MAX40002, MAX40004 MAX40012, MAX40014 | Internal | Noninverting | V IN < V REF _INT | Output goes low |
+| MAX40003, MAX40005 | Internal | Inverting | V IN > V REF _INT | Output goes low |
+| MAX40013, MAX40015 | Internal | Inverting | V IN < V REF _INT | Output goes high |
 
 ## Detailed Description of Hardware
 
@@ -74,12 +74,12 @@ The V CC /REF pad on the EV kit is used to either supply a 1.7V to 5.5V V CC  vo
 
 ## Ordering Information
 
-| PART*          | U1 IC (INSTALLED)   |   V REF (V) | TYPE   | SWAP U1 IC TO EVALUATE   |
-|----------------|---------------------|-------------|--------|--------------------------|
-| MAX40002EVKIT# | MAX40002ANS02+      |         0.2 | EV Kit | MAX40012                 |
-| MAX40003EVKIT# | MAX40003ANS02+      |         0.2 | EV Kit | MAX40013                 |
-| MAX40004EVKIT# | MAX40004ANS02+      |         0.2 | EV Kit | MAX40014                 |
-| MAX40005EVKIT# | MAX40005ANS02+      |         0.2 | EV Kit | MAX40015                 |
+| PART* | U1 IC (INSTALLED) | V REF (V) | TYPE | SWAP U1 IC TO EVALUATE |
+| - | - | - | - | - |
+| MAX40002EVKIT# | MAX40002ANS02+ | 0.2 | EV Kit | MAX40012 |
+| MAX40003EVKIT# | MAX40003ANS02+ | 0.2 | EV Kit | MAX40013 |
+| MAX40004EVKIT# | MAX40004ANS02+ | 0.2 | EV Kit | MAX40014 |
+| MAX40005EVKIT# | MAX40005ANS02+ | 0.2 | EV Kit | MAX40015 |
 
 # Denotes RoHS-compliant
 
@@ -91,17 +91,17 @@ The V PU   pad  on  the  EV  kit  is  used  to  connect  a  pullup supply  volta
 
 ## MAX40002-MAX40005 EV Kit Bill of Materials*
 
-| ITEM   | REF_DES           | DNI/ DNP   |   QTY | MFG PART #                          | MFCTR               | VALUE         | DESCRIPTION                                                                                                            |
-|--------|-------------------|------------|-------|-------------------------------------|---------------------|---------------|------------------------------------------------------------------------------------------------------------------------|
-| 1      | C1                | -          |     1 | GRM21BR71A475KA7 3; LMK212B7475KG-T | MURATA/TAI YO YUDEN | 4.7UF         | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R           |
-| 2      | C2, C4            | -          |     2 | C1608X7R1E104K080 AA                | TDK                 | 0.1UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R             |
-| 3      | GND, TP1, TP2     | -          |     3 | 5006                                | KEYSTONE            | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-| 4      | IN, OUT, VCC, VPU | -          |     4 | 5005                                | KEYSTONE            | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-| 5      | U1                | -          |     1 | MAX40004ANS+                        | MAXIM               | MAX4000 4ANS+ | EVKIT PART-IC; COMP; 600NA; 4- BUMP ULTRA-TINY COMPARATOR; PACKAGE OUTLINE: 21-100103; PACKAGE CODE: N40C0+1; WLP4     |
-| 6      | C3                | DNP        |     0 | C1608X7R1E104K080 AA                | TDK                 | 0.1UF         | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R             |
-| 7      | R1, R2            | DNP        |     0 | ERA-3ARB104                         | PANASONIC           | 100K          | RESISTOR; 0603; 100K OHM; 0.1%; 10PPM; 0.1W; THIN FILM                                                                 |
-| 8      | PCB               | -          |     1 | MAX40004                            | MAXIM               | PCB           | PCB Board:MAX40004 EVALUATION KIT                                                                                      |
-| TOTAL  |                   |            |    12 |                                     |                     |               |                                                                                                                        |
+| ITEM | REF_DES | DNI/ DNP | QTY | MFG PART # | MFCTR | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1 | - | 1 | GRM21BR71A475KA7 3; LMK212B7475KG-T | MURATA/TAI YO YUDEN | 4.7UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 2 | C2, C4 | - | 2 | C1608X7R1E104K080 AA | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | GND, TP1, TP2 | - | 3 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 4 | IN, OUT, VCC, VPU | - | 4 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 5 | U1 | - | 1 | MAX40004ANS+ | MAXIM | MAX4000 4ANS+ | EVKIT PART-IC; COMP; 600NA; 4- BUMP ULTRA-TINY COMPARATOR; PACKAGE OUTLINE: 21-100103; PACKAGE CODE: N40C0+1; WLP4 |
+| 6 | C3 | DNP | 0 | C1608X7R1E104K080 AA | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 7 | R1, R2 | DNP | 0 | ERA-3ARB104 | PANASONIC | 100K | RESISTOR; 0603; 100K OHM; 0.1%; 10PPM; 0.1W; THIN FILM |
+| 8 | PCB | - | 1 | MAX40004 | MAXIM | PCB | PCB Board:MAX40004 EVALUATION KIT |
+| TOTAL |  |  | 12 |  |  |  |  |
 
 *Specified for the MAX40004. For other variants, change U1 to the desired device. All other components are the same.
 
@@ -151,10 +151,10 @@ MAX40012-MAX40015
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                        | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------|-----------------|
-|                 0 | 1/17            | Initial release                                    | -               |
-|                 1 | 2/20            | Added MAX40012-MAX40015 part numbers to data sheet | 1-6             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/17 | Initial release | - |
+| 1 | 2/20 | Added MAX40012-MAX40015 part numbers to data sheet | 1-6 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

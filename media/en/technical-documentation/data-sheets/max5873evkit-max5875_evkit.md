@@ -7,21 +7,21 @@ The  MAX5873/MAX5874/MAX5875  evaluation  kits  (EV kits)  are  fully  assembled
 
 ## Part Selection Table
 
-| PART NUMBER   |   BITS |   SPEED (Msps) |
-|---------------|--------|----------------|
-| MAX5873EGK+D  |     12 |            200 |
-| MAX5874EGK+D  |     14 |            200 |
-| MAX5875EGK+D  |     16 |            200 |
+| PART NUMBER | BITS | SPEED (Msps) |
+| - | - | - |
+| MAX5873EGK+D | 12 | 200 |
+| MAX5874EGK+D | 14 | 200 |
+| MAX5875EGK+D | 16 | 200 |
 
 ## Common Component List
 
-| DESIGNATION         |   QTY | DESCRIPTION                                                                                   |
-|---------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1, C2, C4-C14, C37 |    14 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or Taiyo Yuden LMK105BJ104KV |
-| C3                  |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Samsung CL05A105KQ5NNNC                           |
-| C15-C19             |     5 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K                                |
-| C20-C24             |     5 | 10µF ±10%, 10V tantalum capacitors (A) AVX TAJA106K010R or Kemet T494A106K010AS               |
-| C25-C29             |     5 | 47µF ±10%, 6.3V tantalum capacitors (B) AVX TAJB476K006R or Kemet T494B476K006AS              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C4-C14, C37 | 14 | 0.1µF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104K or Taiyo Yuden LMK105BJ104KV |
+| C3 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0402) Samsung CL05A105KQ5NNNC |
+| C15-C19 | 5 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| C20-C24 | 5 | 10µF ±10%, 10V tantalum capacitors (A) AVX TAJA106K010R or Kemet T494A106K010AS |
+| C25-C29 | 5 | 47µF ±10%, 6.3V tantalum capacitors (B) AVX TAJB476K006R or Kemet T494B476K006AS |
 
 ## Evaluate: MAX5873/MAX5874/ MAX5875
 
@@ -39,11 +39,11 @@ The  MAX5873/MAX5874/MAX5875  evaluation  kits  (EV kits)  are  fully  assembled
 
 ## Ordering Information
 
-| PART          | TEMP RANGE*   | IC PACKAGE   |
-|---------------|---------------|--------------|
-| MAX5873EVKIT# | 0°C to +70°C  | 68 QFN-EP†   |
-| MAX5874EVKIT# | 0°C to +70°C  | 68 QFN-EP†   |
-| MAX5875EVKIT# | 0°C to +70°C  | 68 QFN-EP†   |
+| PART | TEMP RANGE* | IC PACKAGE |
+| - | - | - |
+| MAX5873EVKIT# | 0°C to +70°C | 68 QFN-EP† |
+| MAX5874EVKIT# | 0°C to +70°C | 68 QFN-EP† |
+| MAX5875EVKIT# | 0°C to +70°C | 68 QFN-EP† |
 
 *EV kit PC board temperature range only.
 
@@ -51,19 +51,19 @@ The  MAX5873/MAX5874/MAX5875  evaluation  kits  (EV kits)  are  fully  assembled
 
 #Denotes the RoHS-compliant device.
 
-| DESIGNATION                |   QTY | DESCRIPTION                                      |
-|----------------------------|-------|--------------------------------------------------|
-| C30-C36                    |     0 | Not installed, ceramic capacitors (0603)         |
-| CLK, OUTPUTI, OUTPUTQ      |     3 | SMAPC-mount vertical connectors                  |
-| J1, J2                     |     2 | 2 x 20-pin surface-mount headers (0.1in)         |
-| JU1, JU2, JU3              |     3 | 3-pin headers                                    |
-| JU4, JU5                   |     2 | 2-pin headers                                    |
-| L1-L5                      |     5 | Ferrite bead cores (0805) Fair-Rite 2508051217Z0 |
-| OUTIP, OUTIN, OUTQP, OUTQN |     0 | Not installed, SMAconnectors                     |
-| R1, R2, R4, R5             |     4 | 49.9Ω ±0.1% resistors (0603) ERA-3AEB49R9V       |
-| R3, R6                     |     2 | 100Ω ±1% resistors (0603)                        |
-| R7                         |     1 | 2kΩ ±1% resistor (0603)                          |
-| R8, R9                     |     2 | 24.9Ω ±1% resistors (0603)                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C30-C36 | 0 | Not installed, ceramic capacitors (0603) |
+| CLK, OUTPUTI, OUTPUTQ | 3 | SMAPC-mount vertical connectors |
+| J1, J2 | 2 | 2 x 20-pin surface-mount headers (0.1in) |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4, JU5 | 2 | 2-pin headers |
+| L1-L5 | 5 | Ferrite bead cores (0805) Fair-Rite 2508051217Z0 |
+| OUTIP, OUTIN, OUTQP, OUTQN | 0 | Not installed, SMAconnectors |
+| R1, R2, R4, R5 | 4 | 49.9Ω ±0.1% resistors (0603) ERA-3AEB49R9V |
+| R3, R6 | 2 | 100Ω ±1% resistors (0603) |
+| R7 | 1 | 2kΩ ±1% resistor (0603) |
+| R8, R9 | 2 | 24.9Ω ±1% resistors (0603) |
 
 <!-- image -->
 
@@ -71,20 +71,20 @@ The  MAX5873/MAX5874/MAX5875  evaluation  kits  (EV kits)  are  fully  assembled
 
 ## Common Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                |
-|---------------|-------|--------------------------------------------|
-| R10-R47       |     0 | Not installed, resistors (0603)            |
-| T1, T2, T3    |     3 | 1:1 RF transformers Mini-Circuits ADTL1-12 |
-| T4, T5        |     2 | 1:1 RF transformers Coilcraft TTWB3010-1   |
-| U1            |     1 | See the EV Kit Specific Component List     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R10-R47 | 0 | Not installed, resistors (0603) |
+| T1, T2, T3 | 3 | 1:1 RF transformers Mini-Circuits ADTL1-12 |
+| T4, T5 | 2 | 1:1 RF transformers Coilcraft TTWB3010-1 |
+| U1 | 1 | See the EV Kit Specific Component List |
 
 ## EV Kit Specific Component List
 
-| EV KIT PART NUMBER   | DESIGNATION   | DESCRIPTION                                     |
-|----------------------|---------------|-------------------------------------------------|
-| MAX5873EVKIT#        | U1            | MAX5873EGK (68-pin QFN-EP, 10mm x 10mm x 0.9mm) |
-| MAX5874EVKIT#        | U1            | MAX5874EGK (68-pin QFN-EP, 10mm x 10mm x 0.9mm) |
-| MAX5875EVKIT#        | U1            | MAX5875EGK (68-pin QFN-EP, 10mm x 10mm x 0.9mm) |
+| EV KIT PART NUMBER | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX5873EVKIT# | U1 | MAX5873EGK (68-pin QFN-EP, 10mm x 10mm x 0.9mm) |
+| MAX5874EVKIT# | U1 | MAX5874EGK (68-pin QFN-EP, 10mm x 10mm x 0.9mm) |
+| MAX5875EVKIT# | U1 | MAX5875EGK (68-pin QFN-EP, 10mm x 10mm x 0.9mm) |
 
 ## Quick Start
 
@@ -106,24 +106,24 @@ Evaluate: MAX5873/MAX5874/
 
 MAX5875
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| U2            |     1 | 1.25V voltage reference (8-pin SO) MAX6161AESA or MAX6161BESA |
-| -             |     5 | Shunts (JU1-JU5)                                              |
-| -             |     1 | MAX5875 PC board                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | 1.25V voltage reference (8-pin SO) MAX6161AESA or MAX6161BESA |
+| - | 5 | Shunts (JU1-JU5) |
+| - | 1 | MAX5875 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | WEBSITE               |
-|--------------------|--------------|-----------------------|
-| AVX                | 843-946-0238 | www.avxcorp.com       |
-| Coilcraft          | 847-639-6400 | www.coilcraft.com     |
-| Fair-Rite Products | 845-895-2055 | www.fair-rite.com     |
-| IRC                | 361-992-7900 | www.irctt.com         |
-| Kemet              | 864-963-6300 | www.kemet.com         |
-| Mini-Circuits      | 718-934-4500 | www.minicircuits.com  |
-| Taiyo Yuden        | 800-348-2496 | www.t-yuden.com       |
-| TDK                | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX | 843-946-0238 | www.avxcorp.com |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
+| Fair-Rite Products | 845-895-2055 | www.fair-rite.com |
+| IRC | 361-992-7900 | www.irctt.com |
+| Kemet | 864-963-6300 | www.kemet.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5873/MAX5874/ MAX5875 when contacting these manufacturers.
 
@@ -178,19 +178,19 @@ The  DAC  SELIQ  and  XOR  functions  can  also  be  controlled  by  applying a 
 
 ## Table 1. TORB Configuration (Jumper JU3)
 
-| SHUNT POSITION   | TORB PIN CONNECTION                       | EV KIT FUNCTION                              |
-|------------------|-------------------------------------------|----------------------------------------------|
-| 1-2              | Connected to DVDD2                        | Two's-complement digital signal input format |
-| 2-3              | Connected to DGND                         | Offset binary digital signal input format    |
-| Not Installed    | The DAC has an internal pulldown resistor | Offset binary digital signal input format    |
+| SHUNT POSITION | TORB PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to DVDD2 | Two's-complement digital signal input format |
+| 2-3 | Connected to DGND | Offset binary digital signal input format |
+| Not Installed | The DAC has an internal pulldown resistor | Offset binary digital signal input format |
 
 ## Table 2. DORI Configuration Mode (Jumper JU1)
 
-| SHUNT LOCATION   | DORI PIN CONNECTION                       | EV KIT FUNCTION                      |
-|------------------|-------------------------------------------|--------------------------------------|
-| 1-2              | Connected to DVDD2                        | Dual-port (parallel) input mode      |
-| 2-3              | Connected to DGND                         | Single-port (interleaved) input mode |
-| Not Installed    | The DAC has an internal pulldown resistor | Single-port (interleaved) input mode |
+| SHUNT LOCATION | DORI PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to DVDD2 | Dual-port (parallel) input mode |
+| 2-3 | Connected to DGND | Single-port (interleaved) input mode |
+| Not Installed | The DAC has an internal pulldown resistor | Single-port (interleaved) input mode |
 
 │
 
@@ -234,10 +234,10 @@ The DAC's EV kit power-down mode can be configured with  jumper  JU2.  Install  
 
 Table 3. Reference Voltage (Jumpers JU4 and JU5)
 
-| SHUNT LOCATION ON JUMPER JU4   | SHUNT LOCATION ON JUMPER JU5   | REFIO PIN CONNECTION                                              | EV KIT FUNCTION                                                          |
-|--------------------------------|--------------------------------|-------------------------------------------------------------------|--------------------------------------------------------------------------|
-| Not Installed                  | Not Installed                  | Open (REFIO becomes the output of the internal bandgap reference) | Internal 1.20V reference enabled or connect an external reference to TP1 |
-| Installed                      | Installed                      | Connected to U2 (MAX6161)                                         | U2 provides a precision 1.25V voltage reference                          |
+| SHUNT LOCATION ON JUMPER JU4 | SHUNT LOCATION ON JUMPER JU5 | REFIO PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - | - |
+| Not Installed | Not Installed | Open (REFIO becomes the output of the internal bandgap reference) | Internal 1.20V reference enabled or connect an external reference to TP1 |
+| Installed | Installed | Connected to U2 (MAX6161) | U2 provides a precision 1.25V voltage reference |
 
 Note:
 
@@ -245,11 +245,11 @@ Installing JU5 without JU4 is NOT allowed.
 
 ## Table 4. Power-Down Configuration (Jumper JU2)
 
-| SHUNT LOCATION   | PD PIN CONNECTION                         | EV KIT FUNCTION   |
-|------------------|-------------------------------------------|-------------------|
-| 1-2              | Connected to DVDD2                        | Power-down        |
-| 2-3              | Connected to DGND                         | Normal operation  |
-| Not Installed    | The DAC has an internal pulldown resistor | Normal operation  |
+| SHUNT LOCATION | PD PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Connected to DVDD2 | Power-down |
+| 2-3 | Connected to DGND | Normal operation |
+| Not Installed | The DAC has an internal pulldown resistor | Normal operation |
 
 │
 
@@ -267,42 +267,42 @@ The MAX5873/MAX5874/MAX5875 EV kit is a four-layer PC  board  design  optimized 
 
 ## Table 5. MAX5873, MAX5874, MAX5875 EV Kit Board Connector Guide
 
-| EV KIT CONNECTOR PIN   | MAX5875 INPUT   | MAX5874 INPUT   | MAX5873 INPUT   |
-|------------------------|-----------------|-----------------|-----------------|
-| J1-37                  | XOR             | XOR             | XOR             |
-| J1-33                  | SELIQ           | SELIQ           | SELIQ           |
-| J2-9                   | A0 (LSB)        | N.C.            | N.C.            |
-| J2-11                  | A1              | N.C.            | N.C.            |
-| J2-13                  | A2              | A0 (LSB)        | N.C.            |
-| J2-15                  | A3              | A1              | N.C.            |
-| J2-17                  | A4              | A2              | A0 (LSB)        |
-| J2-19                  | A5              | A3              | A1              |
-| J2-21                  | A6              | A4              | A2              |
-| J2-23                  | A7              | A5              | A3              |
-| J2-25                  | A8              | A6              | A4              |
-| J2-27                  | A9              | A7              | A5              |
-| J2-29                  | A10             | A8              | A6              |
-| J2-31                  | A11             | A9              | A7              |
-| J2-33                  | A12             | A10             | A8              |
-| J2-35                  | A13             | A11             | A9              |
-| J2-37                  | A14             | A12             | A10             |
-| J2-39                  | A15 (MSB)       | A13 (MSB)       | A11 (MSB)       |
-| J1-1                   | B0 (LSB)        | N.C.            | N.C.            |
-| J1-3                   | B1              | N.C.            | N.C.            |
-| J1-5                   | B2              | B0 (LSB)        | N.C.            |
-| J1-7                   | B3              | B1              | N.C.            |
-| J1-9                   | B4              | B2              | B0 (LSB)        |
-| J1-11                  | B5              | B3              | B1              |
-| J1-13                  | B6              | B4              | B2              |
-| J1-15                  | B7              | B5              | B3              |
-| J1-17                  | B8              | B6              | B4              |
-| J1-19                  | B9              | B7              | B5              |
-| J1-21                  | B10             | B8              | B6              |
-| J1-23                  | B11             | B9              | B7              |
-| J1-25                  | B12             | B10             | B8              |
-| J1-27                  | B13             | B11             | B9              |
-| J1-29                  | B14             | B12             | B10             |
-| J1-31                  | B15 (MSB)       | B13 (MSB)       | B11 (MSB)       |
+| EV KIT CONNECTOR PIN | MAX5875 INPUT | MAX5874 INPUT | MAX5873 INPUT |
+| - | - | - | - |
+| J1-37 | XOR | XOR | XOR |
+| J1-33 | SELIQ | SELIQ | SELIQ |
+| J2-9 | A0 (LSB) | N.C. | N.C. |
+| J2-11 | A1 | N.C. | N.C. |
+| J2-13 | A2 | A0 (LSB) | N.C. |
+| J2-15 | A3 | A1 | N.C. |
+| J2-17 | A4 | A2 | A0 (LSB) |
+| J2-19 | A5 | A3 | A1 |
+| J2-21 | A6 | A4 | A2 |
+| J2-23 | A7 | A5 | A3 |
+| J2-25 | A8 | A6 | A4 |
+| J2-27 | A9 | A7 | A5 |
+| J2-29 | A10 | A8 | A6 |
+| J2-31 | A11 | A9 | A7 |
+| J2-33 | A12 | A10 | A8 |
+| J2-35 | A13 | A11 | A9 |
+| J2-37 | A14 | A12 | A10 |
+| J2-39 | A15 (MSB) | A13 (MSB) | A11 (MSB) |
+| J1-1 | B0 (LSB) | N.C. | N.C. |
+| J1-3 | B1 | N.C. | N.C. |
+| J1-5 | B2 | B0 (LSB) | N.C. |
+| J1-7 | B3 | B1 | N.C. |
+| J1-9 | B4 | B2 | B0 (LSB) |
+| J1-11 | B5 | B3 | B1 |
+| J1-13 | B6 | B4 | B2 |
+| J1-15 | B7 | B5 | B3 |
+| J1-17 | B8 | B6 | B4 |
+| J1-19 | B9 | B7 | B5 |
+| J1-21 | B10 | B8 | B6 |
+| J1-23 | B11 | B9 | B7 |
+| J1-25 | B12 | B10 | B8 |
+| J1-27 | B13 | B11 | B9 |
+| J1-29 | B14 | B12 | B10 |
+| J1-31 | B15 (MSB) | B13 (MSB) | B11 (MSB) |
 
 N.C. = No connection.
 
@@ -350,11 +350,11 @@ Figure 9. MAX5873/MAX5874/MAX5875 EV Kit PC Board Layout-Solder Side (Layer 4)
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 3/05            | Initial release                                                                                                            | -               |
-|                 1 | 6/06            | The existing MAX5875 EV Kit Data Sheet is modified so that it can also be used with the MAX5873 EV Kit and MAX5874 EV Kit. | 1-14            |
-|                 2 | 1/21            | Updated Ordering Information table, Common Component List table, EV Kit Specific Component List table                      | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/05 | Initial release | - |
+| 1 | 6/06 | The existing MAX5875 EV Kit Data Sheet is modified so that it can also be used with the MAX5873 EV Kit and MAX5874 EV Kit. | 1-14 |
+| 2 | 1/21 | Updated Ordering Information table, Common Component List table, EV Kit Specific Component List table | 1, 2 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

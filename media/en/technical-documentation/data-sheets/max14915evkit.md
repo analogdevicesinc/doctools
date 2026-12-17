@@ -45,8 +45,8 @@ Evaluates: MAX14915
 
 ## MAX14915 EV kit Files
 
-| FILE                        | DECRIPTION                |
-|-----------------------------|---------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX14915EV kitSetupV1.0.exe | Application Program (GUI) |
 
 ## Quick Start
@@ -108,18 +108,18 @@ The  MAX14915EV  kit#  can  be  used  as  a  standalone board  connected  to  th
 
 Table 1. MAX14915 Board Shunt Positions &amp; Settings
 
-| HEADER   | SHUNT POSITION   | DESCIPTION                                                                                                                                   |
-|----------|------------------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| J3       | 1-2*             | VLED supplied from VDD.                                                                                                                      |
-| J3       | Open             | Use an external VLED source. Apply VLED power between VLED test point and GND (TP4).                                                         |
-| J4       | 1-2              | Select 3.3V logic level (VL=VA).                                                                                                             |
-| J4       | Open*            | Logic voltage (VL) supplied from USB2GPIO board (3.3V). Use an external source between VL and GND (TP11) if another host controller is used. |
-| J5       | Open*            | Internal 3.3V VA regulator enabled.                                                                                                          |
-| J5       | 1-2              | Internal VA regulator disabled (REGEN=GND). Use an external VA source between VA test point and GND (TP4).                                   |
-| J6       | 1-2              | Set address bit A0 = 1.                                                                                                                      |
-| J6       | 2-3*             | Set address bit A0 = 0.                                                                                                                      |
-| J7       | 1-2              | Set address bit A1 = 1.                                                                                                                      |
-| J7       | 2-3*             | Set address bit A1 = 0.                                                                                                                      |
+| HEADER | SHUNT POSITION | DESCIPTION |
+| - | - | - |
+| J3 | 1-2* | VLED supplied from VDD. |
+| J3 | Open | Use an external VLED source. Apply VLED power between VLED test point and GND (TP4). |
+| J4 | 1-2 | Select 3.3V logic level (VL=VA). |
+| J4 | Open* | Logic voltage (VL) supplied from USB2GPIO board (3.3V). Use an external source between VL and GND (TP11) if another host controller is used. |
+| J5 | Open* | Internal 3.3V VA regulator enabled. |
+| J5 | 1-2 | Internal VA regulator disabled (REGEN=GND). Use an external VA source between VA test point and GND (TP4). |
+| J6 | 1-2 | Set address bit A0 = 1. |
+| J6 | 2-3* | Set address bit A0 = 0. |
+| J7 | 1-2 | Set address bit A1 = 1. |
+| J7 | 2-3* | Set address bit A1 = 0. |
 
 * Default configuration
 
@@ -173,51 +173,51 @@ Figure 4. Register Settings Tab
 
 #Denotes RoHS compliant.
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14915EV kit# | EV kit |
 
 ## MAX14915 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                           |   QTY | MFG PART #                                               | MANUFACTURER                 | VALUE            | DESCRIPTION                                                                                                              | COMMENTS   |
-|--------|-----------------------------------|-------|----------------------------------------------------------|------------------------------|------------------|--------------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | C1, C10-C16                       |     8 | CGA3EANP02A103J080AC                                     | TDK                          | 0.01UF           | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 100V; TOL=5%; MODEL=MULTILAYER CERAMIC CHIP CAPACITOR; TC=NPO               |            |
-|      2 | C5                                |     1 | C3225X7S1H106K250AB                                      | TDK                          | 10UF             | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S                                |            |
-|      3 | C6, C9                            |     2 | GRM188R72A104KA35; CC0603KRX7R0BB104                     | MURATA;TDK                   | 0.1UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                              |            |
-|      4 | C7, C17                           |     2 | GMK212B7105KG                                            | TAIYO YUDEN                  | 1.0UF            | CAPACITOR; SMT (0805); CERAMIC; 1UF; 35V; TOL=10%; MODEL=GMK SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                    |            |
-|      5 | C8                                |     1 | CGA4J1X7S1C106K125; GCM21BC71C106KE35                    | TDK;MURATA                   | 10UF             | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO                          |            |
-|      6 | D1                                |     1 | SMBJ36A-E3                                               | VISHAY GENERAL SEMICONDUCTOR | 36V              | DIODE; TVS; SMB (DO-214AA); VRM=36V; IPP=10.3A                                                                           |            |
-|      7 | DS1-DS8                           |     8 | LGL29K-G2J1-24-Z                                         | OSRAM                        | LGL29K-G2J1-24-Z | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A                                                                     |            |
-|      8 | DS9                               |     1 | LTST-C171GKT                                             | LITE-ON ELECTRONICS INC.     | LTST-C171GKT     | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=5.0V; IF=0.12A; -55 DEGC TO +85 DEGC                                        |            |
-|      9 | DS10-DS19                         |    10 | LS L29K-G1J2-1-Z                                         | OSRAM                        | LS L29K-G1J2-1-Z | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; - 40 DEGC TO +100 DEGC                                           |            |
-|     10 | J1, J2                            |     2 | 3267                                                     | POMONA ELECTRONICS           | 3267             | CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN                                            |            |
-|     11 | J3-J5                             |     3 | PCC02SAAN                                                | SULLINS                      | PCC02SAAN        | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                 |            |
-|     12 | J6, J7                            |     2 | PCC03SAAN                                                | SULLINS                      | PCC03SAAN        | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                 |            |
-|     13 | J8, J9                            |     2 | OSTTE080104                                              | ON-SHORE TECHNOLOGY INC.     | OSTTE080104      | CONNECTOR; MALE; THROUGH HOLE; TERMINAL BLOCKS-WIRE TO BOARD; STRAIGHT; 8PINS                                            |            |
-|     14 | J10                               |     1 | 68021-220HLF                                             | AMPHENOL ICC                 | 68021-220HLF     | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BERGSTIK II BREAKAWAY HEADER; RIGHT ANGLE; 20PINS;                             |            |
-|     15 | J11                               |     1 | PBC08DAAN                                                | SULLINS ELECTRONICS CORP.    | PBC08DAAN        | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC                                        |            |
-|     16 | J17-J20                           |     4 | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901 | GENERIC PART                 | N/A              | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL                                                          |            |
-|     17 | J17-J20                           |     4 | MCH_SO_F_HEX_4-40X1/2                                    | GENERIC PART                 | N/A              | STANDOFF; FEMALE- THREADED; HEX; 4-40; 1/2IN; ALUMINUM                                                                   |            |
-|     18 | OUT1-OUT8                         |     8 | 5013 KEYSTONE                                            | 5013 KEYSTONE                | N/A              | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|     19 | R1                                |     1 | CRCW060324K9FK                                           | VISHAY DALE                  | 24.9K            | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                 |            |
-|     20 | R2, R3, R5-R8, R16, R17, R20, R21 |    10 | CRCW06031K00FK; ERJ-3EKF1001V                            | VISHAY DALE;PANASONIC        | 1K               | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                        |            |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C10-C16 | 8 | CGA3EANP02A103J080AC | TDK | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 100V; TOL=5%; MODEL=MULTILAYER CERAMIC CHIP CAPACITOR; TC=NPO |  |
+| 2 | C5 | 1 | C3225X7S1H106K250AB | TDK | 10UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S |  |
+| 3 | C6, C9 | 2 | GRM188R72A104KA35; CC0603KRX7R0BB104 | MURATA;TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 4 | C7, C17 | 2 | GMK212B7105KG | TAIYO YUDEN | 1.0UF | CAPACITOR; SMT (0805); CERAMIC; 1UF; 35V; TOL=10%; MODEL=GMK SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 5 | C8 | 1 | CGA4J1X7S1C106K125; GCM21BC71C106KE35 | TDK;MURATA | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S; AUTO |  |
+| 6 | D1 | 1 | SMBJ36A-E3 | VISHAY GENERAL SEMICONDUCTOR | 36V | DIODE; TVS; SMB (DO-214AA); VRM=36V; IPP=10.3A |  |
+| 7 | DS1-DS8 | 8 | LGL29K-G2J1-24-Z | OSRAM | LGL29K-G2J1-24-Z | DIODE; LED; SMARTLED; GREEN; SMT; PIV=1.7V; IF=0.02A |  |
+| 8 | DS9 | 1 | LTST-C171GKT | LITE-ON ELECTRONICS INC. | LTST-C171GKT | DIODE; LED; STANDARD; GREEN; SMT (0805); PIV=5.0V; IF=0.12A; -55 DEGC TO +85 DEGC |  |
+| 9 | DS10-DS19 | 10 | LS L29K-G1J2-1-Z | OSRAM | LS L29K-G1J2-1-Z | DIODE; LED; SMART; RED; SMT (0603); PIV=1.8V; IF=0.02A; - 40 DEGC TO +100 DEGC |  |
+| 10 | J1, J2 | 2 | 3267 | POMONA ELECTRONICS | 3267 | CONNECTOR; MALE; PANELMOUNT; STANDARD UNINSULATED BANANA JACK; STRAIGHT; 1PIN |  |
+| 11 | J3-J5 | 3 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 12 | J6, J7 | 2 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |  |
+| 13 | J8, J9 | 2 | OSTTE080104 | ON-SHORE TECHNOLOGY INC. | OSTTE080104 | CONNECTOR; MALE; THROUGH HOLE; TERMINAL BLOCKS-WIRE TO BOARD; STRAIGHT; 8PINS |  |
+| 14 | J10 | 1 | 68021-220HLF | AMPHENOL ICC | 68021-220HLF | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; BERGSTIK II BREAKAWAY HEADER; RIGHT ANGLE; 20PINS; |  |
+| 15 | J11 | 1 | PBC08DAAN | SULLINS ELECTRONICS CORP. | PBC08DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 16PINS; -65 DEGC TO +125 DEGC |  |
+| 16 | J17-J20 | 4 | 91772A108; PHILLIPS-PAN_4-40X3/8IN; PMSSS4400038PH; 9901 | GENERIC PART | N/A | MACHINE SCREW; PHILLIPS; PAN; 4-40; 3/8IN; 18-8 STAINLESS STEEL |  |
+| 17 | J17-J20 | 4 | MCH_SO_F_HEX_4-40X1/2 | GENERIC PART | N/A | STANDOFF; FEMALE- THREADED; HEX; 4-40; 1/2IN; ALUMINUM |  |
+| 18 | OUT1-OUT8 | 8 | 5013 KEYSTONE | 5013 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 19 | R1 | 1 | CRCW060324K9FK | VISHAY DALE | 24.9K | RESISTOR; 0603; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 20 | R2, R3, R5-R8, R16, R17, R20, R21 | 10 | CRCW06031K00FK; ERJ-3EKF1001V | VISHAY DALE;PANASONIC | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |  |
 
 ## MAX14915 EV Kit Bill of Materials (continued)
 
-| ITEM   | REF_DES                   |   QTY | MFG PART #                   | MANUFACTURER          | VALUE    | DESCRIPTION                                                                                                                           | COMMENTS   |
-|--------|---------------------------|-------|------------------------------|-----------------------|----------|---------------------------------------------------------------------------------------------------------------------------------------|------------|
-| 21     | R4                        |     1 | CRCW0603162KFK               | VISHAY DALE           | 162K     | RESISTOR; 0603; 162K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                                |            |
-| 22     | R10                       |     1 | ERJ-3EKF28R0V                | PANASONIC             |          | 28 RESISTOR; 0603; 28 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                              |            |
-| 23     | R12-R15                   |     4 | CRCW06035K60FK               | VISHAY DALE           | 5.6K     | RESISTOR, 0603, 5.6K OHM, 1%, 100PPM, 0.10W, THICK FILM                                                                               |            |
-| 24     | R18, R19                  |     2 | CRCW060310K0FK; ERJ-3EKF1002 | VISHAY DALE;PANASONIC | 10K      | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM                                                                                    |            |
-| 25     | SU1, SU2, SU4-SU6         |     5 | S1100-B;SX1100-B             | KYCON;KYCON           | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                               |            |
-| 26     | VA, VL, TP1, VLED         |     4 | 5010                         | KEYSTONE              | N/A      | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE;                                                                                    |            |
-| 27     | TP2, TP4, TP11, TP20-TP22 |     6 | 5011                         | KEYSTONE              | N/A      | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;               |            |
-| 28     | TP6, TP9                  |     2 | 5009                         | KEYSTONE              | N/A      | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;               |            |
-| 29     | TP12-TP15                 |     4 | 5004                         | KEYSTONE              | N/A      | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                   |            |
-| 30     | U1                        |     1 | MAX14915                     | MAXIM                 | MAX14915 | EVKIT PART-IC; SWTC; OCTAL HIGH-SIDE SWITCH WITH DIAGNOSTIC; FCQFN48-EP; PACKAGE OUTLINE: 21-100232; PACKAGE LAND PATTERN: 90- 100077 |            |
-| 31     | PCB                       |     1 | MAX                          | MAXIM                 | PCB      | PCB:MAX                                                                                                                               |            |
-| TOTAL  |                           |   103 |                              |                       |          |                                                                                                                                       |            |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| 21 | R4 | 1 | CRCW0603162KFK | VISHAY DALE | 162K | RESISTOR; 0603; 162K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 22 | R10 | 1 | ERJ-3EKF28R0V | PANASONIC |  | 28 RESISTOR; 0603; 28 OHM; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 23 | R12-R15 | 4 | CRCW06035K60FK | VISHAY DALE | 5.6K | RESISTOR, 0603, 5.6K OHM, 1%, 100PPM, 0.10W, THICK FILM |  |
+| 24 | R18, R19 | 2 | CRCW060310K0FK; ERJ-3EKF1002 | VISHAY DALE;PANASONIC | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 25 | SU1, SU2, SU4-SU6 | 5 | S1100-B;SX1100-B | KYCON;KYCON | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |  |
+| 26 | VA, VL, TP1, VLED | 4 | 5010 | KEYSTONE | N/A | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; |  |
+| 27 | TP2, TP4, TP11, TP20-TP22 | 6 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 28 | TP6, TP9 | 2 | 5009 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 29 | TP12-TP15 | 4 | 5004 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 30 | U1 | 1 | MAX14915 | MAXIM | MAX14915 | EVKIT PART-IC; SWTC; OCTAL HIGH-SIDE SWITCH WITH DIAGNOSTIC; FCQFN48-EP; PACKAGE OUTLINE: 21-100232; PACKAGE LAND PATTERN: 90- 100077 |  |
+| 31 | PCB | 1 | MAX | MAXIM | PCB | PCB:MAX |  |
+| TOTAL |  | 103 |  |  |  |  |  |
 
 ## MAX14915 EV Kit Schematic
 
@@ -265,9 +265,9 @@ MAX14915 EV Kit-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

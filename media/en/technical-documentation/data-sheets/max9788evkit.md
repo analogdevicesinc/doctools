@@ -5,21 +5,21 @@ The MAX9788 evaluation kit (EV kit) is a fully assembled and tested PCB that use
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| C1, C2, C3    |     3 | 0.1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K          |
-| C5, C6        |     2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K            |
-| C7            |     1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K           |
-| C8, C9, C10   |     3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M           |
-| C11, C12      |     0 | Not installed, capacitors (0603)                                              |
-| JU1           |     1 | 3-pin header                                                                  |
-| OUT           |     1 | 3.5mm stereo phone jack (3-position, non-switch)                              |
-| R1-R4         |     4 | 10k Ω ±0.5% precision thick-film chip resistors (0603) Panasonic ERJ3RBD1002V |
-| R5            |     1 | 100k Ω ±1% resistor (0603)                                                    |
-| R6, R7        |     2 | 5.1 Ω ±5% resistors (0805)                                                    |
-| U1            |     1 | MAX9788EBP+ (20-bump, 4 x 5 UCSP, 2mm x 2.5mm)                                |
-| -             |     1 | Shunt                                                                         |
-| -             |     1 | PCB: MAX9788EVKIT+                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 0.1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K |
+| C5, C6 | 2 | 1µF ±10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J105K |
+| C7 | 1 | 4.7µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J475K |
+| C8, C9, C10 | 3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J106M |
+| C11, C12 | 0 | Not installed, capacitors (0603) |
+| JU1 | 1 | 3-pin header |
+| OUT | 1 | 3.5mm stereo phone jack (3-position, non-switch) |
+| R1-R4 | 4 | 10k Ω ±0.5% precision thick-film chip resistors (0603) Panasonic ERJ3RBD1002V |
+| R5 | 1 | 100k Ω ±1% resistor (0603) |
+| R6, R7 | 2 | 5.1 Ω ±5% resistors (0805) |
+| U1 | 1 | MAX9788EBP+ (20-bump, 4 x 5 UCSP, 2mm x 2.5mm) |
+| - | 1 | Shunt |
+| - | 1 | PCB: MAX9788EVKIT+ |
 
 <!-- image -->
 
@@ -34,16 +34,16 @@ Features
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE               |
-|---------------|---------------|--------------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9788EVKIT+ | 0°C to +70°C* | 20 UCSP-20 (2mm x 2.5mm) |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE           |
-|-----------------------|--------------|-------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com    |
-| Panasonic Corp.       | 714-373-7366 | www.panasonic.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 714-373-7366 | www.panasonic.com |
 
 Note: Indicate that you are using the MAX9788 when contacting these component suppliers.
 
@@ -88,11 +88,11 @@ Jumper JU1 controls the shutdown pin ( SHDN )  of  the MAX9788 IC. The shutdown 
 
 ## Table 1. Shutdown Mode, JU1 Jumper Selection
 
-| SHUNT POSITION   | MAX9788 SHDN PIN CONNECTED TO   | EV KIT FUNCTION                                                                            |
-|------------------|---------------------------------|--------------------------------------------------------------------------------------------|
-| 1-2*             | VDD                             | EV kit enabled                                                                             |
-| 2-3              | GND                             | Shutdown mode                                                                              |
-| None             | External logic controller       | SHDN driven by external logic controller. Shutdown is active low and 1.8V logic compliant. |
+| SHUNT POSITION | MAX9788 SHDN PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| 1-2* | VDD | EV kit enabled |
+| 2-3 | GND | Shutdown mode |
+| None | External logic controller | SHDN driven by external logic controller. Shutdown is active low and 1.8V logic compliant. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

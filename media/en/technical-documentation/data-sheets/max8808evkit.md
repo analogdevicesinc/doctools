@@ -5,21 +5,21 @@ The MAX8808 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                           |
-|---------------|-------|-----------------------------------------------------------------------|
-| C1            |     1 | 1µF, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105KA93        |
-| C2            |     1 | 0.47µF, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J474KE19    |
-| C3            |     1 | 1µF, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105KE19       |
-| C4            |     0 | Not installed                                                         |
-| D1            |     1 | Small SMD green LED (0805) Chicago Miniature 7012X5 Mouser 606-7012X5 |
-| JU1           |     1 | 3-pin header                                                          |
-| R1            |     1 | 2.8k Ω ±1% resistor (0402)                                            |
-| R2            |     1 | 100k Ω resistor (0402)                                                |
-| R3            |     1 | 300 Ω ±5% resistor (0402)                                             |
-| R4            |     0 | Not installed, PC board trace short                                   |
-| U1            |     1 | MAX8808XETA(8-pinTDFN2mmx2mm)                                         |
-| -             |     1 | Shunt, installed on JU1 Digikey S9000-ND or equivalent                |
-| -             |     1 | MAX8808 EV kit PC board                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF, 16V X5R ceramic capacitor (0603) Murata GRM188R61C105KA93 |
+| C2 | 1 | 0.47µF, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J474KE19 |
+| C3 | 1 | 1µF, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J105KE19 |
+| C4 | 0 | Not installed |
+| D1 | 1 | Small SMD green LED (0805) Chicago Miniature 7012X5 Mouser 606-7012X5 |
+| JU1 | 1 | 3-pin header |
+| R1 | 1 | 2.8k Ω ±1% resistor (0402) |
+| R2 | 1 | 100k Ω resistor (0402) |
+| R3 | 1 | 300 Ω ±5% resistor (0402) |
+| R4 | 0 | Not installed, PC board trace short |
+| U1 | 1 | MAX8808XETA(8-pinTDFN2mmx2mm) |
+| - | 1 | Shunt, installed on JU1 Digikey S9000-ND or equivalent |
+| - | 1 | MAX8808 EV kit PC board |
 
 <!-- image -->
 
@@ -40,18 +40,18 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE         |
-|--------------|--------------|--------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8808EVKIT | 0°C to +70°C | 8 TDFN (2mm x 2mm) |
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | WEBSITE               |
-|-------------|--------------|-----------------------|
-| Murata      | 770-436-1300 | www.murata.com        |
-| Panasonic   | 714-373-7366 | www.panasonic.com     |
-| Taiyo Yuden | 800-348-2496 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata | 770-436-1300 | www.murata.com |
+| Panasonic | 714-373-7366 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate you are using the MAX8808X/Y/Z when contacting these manufacturers.
 
@@ -129,11 +129,11 @@ Figure 1. MAX8808 EV Kit Schematic
 
 ## Table 1. CHG States
 
-| CHARGE MODE     | GREEN LED ( CHG )    | CONDITIONS                    |
-|-----------------|----------------------|-------------------------------|
-| Charging        | On (logic-low)       | Prequalification, fast-charge |
-| Charge complete | Off (high impedance) | Top-off charge                |
-| Disable mode    | Off (high impedance) | Charger is off                |
+| CHARGE MODE | GREEN LED ( CHG ) | CONDITIONS |
+| - | - | - |
+| Charging | On (logic-low) | Prequalification, fast-charge |
+| Charge complete | Off (high impedance) | Top-off charge |
+| Disable mode | Off (high impedance) | Charger is off |
 
 ## MAX8808 Evaluation Kit
 

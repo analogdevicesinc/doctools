@@ -5,24 +5,24 @@ The MAX3274 evaluation kit (EV kit) simplifies evaluation of the MAX3274 limitin
 
 ## Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                    |
-|--------------------------|-------|----------------------------------------------------------------|
-| C1, C4                   |     2 | 33µF ± 10%, 10V min tantalum capacitors (case B)               |
-| C2, C5-C15               |    12 | 0.1µF ± 10%, 10V min ceramic capacitors (0402)                 |
-| C3                       |     1 | 0.1µF ± 10%, 10V min ceramic capacitor (0603)                  |
-| J1-J8                    |     8 | SMA connectors, edge mount, tab centers EFJohnson 142-0701-851 |
-| JU1-JU4, JU6, JU7        |     6 | 2-pin headers, 0.1in centers                                   |
-| JU1-JU4, JU6, JU7        |     6 | Shunts                                                         |
-| L1                       |     1 | 4.7µH inductor Coilcraft 1008CT-040XKBC (1008)                 |
-| R1, R2, R6, R8           |     4 | 4.7k Ω ± 5% resistors (0402)                                   |
-| R3                       |     1 | 1.5k Ω ± 1% resistor (0402)                                    |
-| R4                       |     1 | 681 Ω ± 1% resistor (0402)                                     |
-| R5                       |     2 | 401 Ω ± 1% resistor (0402)                                     |
-| R9, R10                  |     2 | Open                                                           |
-| TP1, TP2, GND, VCC, VLOS |     5 | Test points Digi-Key 5000K-ND                                  |
-| U1                       |     1 | MAX3274UGE (MAX3274EVKIT)                                      |
-| None                     |     1 | MAX3274, rev B, EV kit circuit board                           |
-| None                     |     1 | MAX3274 data sheet                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4 | 2 | 33µF ± 10%, 10V min tantalum capacitors (case B) |
+| C2, C5-C15 | 12 | 0.1µF ± 10%, 10V min ceramic capacitors (0402) |
+| C3 | 1 | 0.1µF ± 10%, 10V min ceramic capacitor (0603) |
+| J1-J8 | 8 | SMA connectors, edge mount, tab centers EFJohnson 142-0701-851 |
+| JU1-JU4, JU6, JU7 | 6 | 2-pin headers, 0.1in centers |
+| JU1-JU4, JU6, JU7 | 6 | Shunts |
+| L1 | 1 | 4.7µH inductor Coilcraft 1008CT-040XKBC (1008) |
+| R1, R2, R6, R8 | 4 | 4.7k Ω ± 5% resistors (0402) |
+| R3 | 1 | 1.5k Ω ± 1% resistor (0402) |
+| R4 | 1 | 681 Ω ± 1% resistor (0402) |
+| R5 | 2 | 401 Ω ± 1% resistor (0402) |
+| R9, R10 | 2 | Open |
+| TP1, TP2, GND, VCC, VLOS | 5 | Test points Digi-Key 5000K-ND |
+| U1 | 1 | MAX3274UGE (MAX3274EVKIT) |
+| None | 1 | MAX3274, rev B, EV kit circuit board |
+| None | 1 | MAX3274 data sheet |
 
 <!-- image -->
 
@@ -34,18 +34,18 @@ The MAX3274 evaluation kit (EV kit) simplifies evaluation of the MAX3274 limitin
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX3274EVKIT | 0°C to +85°C | 16 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3274EVKIT | 0°C to +85°C | 16 QFN |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-946-0690 | 803-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 770-436-1300 | 770-436-3030 |
-| Venkel     | 800-950-8365 | 512-794-0087 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 770-436-1300 | 770-436-3030 |
+| Venkel | 800-950-8365 | 512-794-0087 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -73,12 +73,12 @@ The calibration strip can be used to calibrate out the effects of the circuit bo
 
 ## Table 1. Jumpers
 
-| NAME          | FUNCTION                                                                           |
-|---------------|------------------------------------------------------------------------------------|
-| JU1, JU2, JU3 | Select loss-of-signal threshold level                                              |
-| JU4           | Selects input bandwidth, open for 1.0625Gbps and closed for 2.125Gbps              |
-| JU6           | Closed to enable squelch, opened to disable squelch                                |
-| JU7           | When using an external pullup supply for LOS and LOS other than VCC, remove jumper |
+| NAME | FUNCTION |
+| - | - |
+| JU1, JU2, JU3 | Select loss-of-signal threshold level |
+| JU4 | Selects input bandwidth, open for 1.0625Gbps and closed for 2.125Gbps |
+| JU6 | Closed to enable squelch, opened to disable squelch |
+| JU7 | When using an external pullup supply for LOS and LOS other than VCC, remove jumper |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

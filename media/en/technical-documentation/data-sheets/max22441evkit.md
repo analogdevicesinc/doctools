@@ -65,10 +65,10 @@ The MAX22441CE EV kit is fully assembled and ready for evaluation. The MAX2244XE
 
 ## Table 1. EV Kit Options
 
-| EV KIT PART #    | TARGET DEVICE   | PACKAGE TYPE   | COMMENT                                       |
-|------------------|-----------------|----------------|-----------------------------------------------|
-| MAX22441CEEVKIT# | MAX22441CAEE+   | 16-pin QSOP    | IC Installed                                  |
-| MAX2244XEEVKIT#  | Not Populated   | 16-pin QSOP    | Request Samples of Target Device from Factory |
+| EV KIT PART # | TARGET DEVICE | PACKAGE TYPE | COMMENT |
+| - | - | - | - |
+| MAX22441CEEVKIT# | MAX22441CAEE+ | 16-pin QSOP | IC Installed |
+| MAX2244XEEVKIT# | Not Populated | 16-pin QSOP | Request Samples of Target Device from Factory |
 
 Evaluate: MAX22440/1/2, MAX22840/1/2, MAX22880/1/2
 
@@ -78,51 +78,51 @@ MAX22880/1/2
 
 Table 2. EV Kit Shunt Positions
 
-| CONNECTOR   | SHUNT POSITION   | DESCRIPTION                                                                                             |
-|-------------|------------------|---------------------------------------------------------------------------------------------------------|
-| SIDE A      | SIDE A           | SIDE A                                                                                                  |
-| J1 (ENA)    | 1-2*             | Connect side A enable pin ENA to V DDA . Side A outputs are enabled when ENA is connected to V DDA .    |
-| J1 (ENA)    | 2-3              | Connect side A enable pin ENA to GNDA. Side A outputs are high-impedance when ENA is connected to GNDA. |
-| J1 (ENA)    | Open             | Side A enable pin is not connected when U1 is installed with the MAX22440.                              |
-| J3          | 1                | Test point or input header for V DDA .                                                                  |
-| J3          | 2                | Test point or input header for GNDA.                                                                    |
-| J3          | 3                | Test point or input header for I/O; same as A1 SMA.                                                     |
-| J3          | 4                | Test point or input header for I/O; same as A2 SMA.                                                     |
-| J3          | 5                | Test point or input header for I/O; same as A3 SMA.                                                     |
-| J3          | 6                | Test point or input header for I/O; same as A4 SMA.                                                     |
-| J3          | 7                | Test point or input header for ENA.                                                                     |
-| J3          | 8                | Test point or input header for GNDA.                                                                    |
-| SIDE B      | SIDE B           | SIDE B                                                                                                  |
-| J2 (ENB)    | 1-2*             | Connect side B enable pin ENB to V DDB . Side B outputs are enabled when ENB is connected to V DDB .    |
-| J2 (ENB)    | 2-3              | Connect side B enable pin ENB to GNDB. Side B outputs are high-impedance when ENB is connected to GNDB. |
-| J4          | 1                | Test point or input header for V DDB .                                                                  |
-| J4          | 2                | Test point or input header for GNDB.                                                                    |
-| J4          | 3                | Test point or input header for I/O; same as B1 SMA.                                                     |
-| J4          | 4                | Test point or input header for I/O; same as B2 SMA.                                                     |
-| J4          | 5                | Test point or input header for I/O; same as B3 SMA.                                                     |
-| J4          | 6                | Test point or input header for I/O; same as B4 SMA.                                                     |
-| J4          | 7                | Test point or input header for ENB.                                                                     |
-| J4          | 8                | Test point or input header for GNDB.                                                                    |
+| CONNECTOR | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| SIDE A | SIDE A | SIDE A |
+| J1 (ENA) | 1-2* | Connect side A enable pin ENA to V DDA . Side A outputs are enabled when ENA is connected to V DDA . |
+| J1 (ENA) | 2-3 | Connect side A enable pin ENA to GNDA. Side A outputs are high-impedance when ENA is connected to GNDA. |
+| J1 (ENA) | Open | Side A enable pin is not connected when U1 is installed with the MAX22440. |
+| J3 | 1 | Test point or input header for V DDA . |
+| J3 | 2 | Test point or input header for GNDA. |
+| J3 | 3 | Test point or input header for I/O; same as A1 SMA. |
+| J3 | 4 | Test point or input header for I/O; same as A2 SMA. |
+| J3 | 5 | Test point or input header for I/O; same as A3 SMA. |
+| J3 | 6 | Test point or input header for I/O; same as A4 SMA. |
+| J3 | 7 | Test point or input header for ENA. |
+| J3 | 8 | Test point or input header for GNDA. |
+| SIDE B | SIDE B | SIDE B |
+| J2 (ENB) | 1-2* | Connect side B enable pin ENB to V DDB . Side B outputs are enabled when ENB is connected to V DDB . |
+| J2 (ENB) | 2-3 | Connect side B enable pin ENB to GNDB. Side B outputs are high-impedance when ENB is connected to GNDB. |
+| J4 | 1 | Test point or input header for V DDB . |
+| J4 | 2 | Test point or input header for GNDB. |
+| J4 | 3 | Test point or input header for I/O; same as B1 SMA. |
+| J4 | 4 | Test point or input header for I/O; same as B2 SMA. |
+| J4 | 5 | Test point or input header for I/O; same as B3 SMA. |
+| J4 | 6 | Test point or input header for I/O; same as B4 SMA. |
+| J4 | 7 | Test point or input header for ENB. |
+| J4 | 8 | Test point or input header for GNDB. |
 
 *Default option.
 
 Table 3. EV Kit Connector Configurations
 
-| CONNECTOR   | U1 DEVICE     | U1 DEVICE     | U1 DEVICE     |
-|-------------|---------------|---------------|---------------|
-|             | MAX22440      | MAX22441      | MAX22442      |
-| SIDE A      | SIDE A        | SIDE A        | SIDE A        |
-| A1 (SMA)    | IN1           | IN1           | IN1           |
-| A2 (SMA)    | IN2           | IN2           | IN2           |
-| A3 (SMA)    | IN3           | IN3           | OUT3          |
-| A4 (SMA)    | IN4           | OUT4          | OUT4          |
+| CONNECTOR | U1 DEVICE | U1 DEVICE | U1 DEVICE |
+| - | - | - | - |
+|  | MAX22440 | MAX22441 | MAX22442 |
+| SIDE A | SIDE A | SIDE A | SIDE A |
+| A1 (SMA) | IN1 | IN1 | IN1 |
+| A2 (SMA) | IN2 | IN2 | IN2 |
+| A3 (SMA) | IN3 | IN3 | OUT3 |
+| A4 (SMA) | IN4 | OUT4 | OUT4 |
 | REFA1 (SMA) | I/O on Side A | I/O on Side A | I/O on Side A |
 | REFA2 (SMA) | I/O on Side A | I/O on Side A | I/O on Side A |
-| SIDE B      | SIDE B        | SIDE B        | SIDE B        |
-| B1 (SMA)    | OUT1          | OUT1          | OUT1          |
-| B2 (SMA)    | OUT2          | OUT2          | OUT2          |
-| B3 (SMA)    | OUT3          | OUT3          | IN3           |
-| B4 (SMA)    | OUT4          | IN4           | IN4           |
+| SIDE B | SIDE B | SIDE B | SIDE B |
+| B1 (SMA) | OUT1 | OUT1 | OUT1 |
+| B2 (SMA) | OUT2 | OUT2 | OUT2 |
+| B3 (SMA) | OUT3 | OUT3 | IN3 |
+| B4 (SMA) | OUT4 | IN4 | IN4 |
 | REFB1 (SMA) | I/O on Side B | I/O on Side B | I/O on Side B |
 | REFB2 (SMA) | I/O on Side B | I/O on Side B | I/O on Side B |
 
@@ -174,10 +174,10 @@ When installing U1, make sure pin 1 of the device is mounted onto pin 1 of U1 on
 
 ## Ordering Information
 
-| PART             | TYPE                                |
-|------------------|-------------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX22441CEEVKIT# | EV Kit installed with MAX22441CAEE+ |
-| MAX2244XEEVKIT#  | EV Kit for 16-pin QSOP package      |
+| MAX2244XEEVKIT# | EV Kit for 16-pin QSOP package |
 
 #Denotes RoHS-compliant.
 
@@ -187,22 +187,22 @@ When installing U1, make sure pin 1 of the device is mounted onto pin 1 of U1 on
 
 ## MAX22440-MAX22442 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                   | DNP   |   QTY | MFG PART#                                                                                      | MANUFACTU -RER                               | VALUE         | DESCRIPTION                                                                                                                   |
-|--------|-------------------------------------------|-------|-------|------------------------------------------------------------------------------------------------|----------------------------------------------|---------------|-------------------------------------------------------------------------------------------------------------------------------|
-|      1 | A1-A4, B1- B4, REFA1, REFA2, REFB1, REFB2 | -     |    12 | 142-0701-851                                                                                   | JOHNSON COMPONENT S                          | 142- 0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS;                                                   |
-|      2 | C1, C2                                    | -     |     2 | GCJ188R71H104KA 12;GCM188R71H10 4K;CGA3E2X7R1H1 04K080AA;CGA3E2 X7R1H104K080AD; CL10B104KB8WPN | MURATA;MU RATA;TDK;T DK;SAMSUN G             | 0.1UF         | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC                                                                                |
-|      3 | C3, C4                                    | -     |     2 | GRM21BR71H105K A12;CL21B105KBF NNN;C2012X7R1H1 05K085AC;UMK212 B7105KG                         | MURATA;SA MSUNG ELECTRONIC S;TDK;TAIYO YUDEN | 1UF           | CAP; SMT (0805); 1UF; 10%; 50V; X7R; CERAMIC                                                                                  |
-|      4 | J1, J2                                    | -     |     2 | PEC03SAAN                                                                                      | SULLINS                                      | PEC03S AAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                                     |
-|      5 | J3, J4                                    | -     |     2 | 5-146128-6                                                                                     | TE CONNECTIVI TY                             | 5- 146128-6   | CONNECTOR; MALE; SMT; BREAKAWAY ; STRAIGHT; 8PINS                                                                             |
-|      6 | MTH1-MTH4                                 | -     |     4 | 9032                                                                                           | KEYSTONE                                     | 9032          | MACHINE FABRICATED; ROUND- THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                    |
-|      7 | R1-R8                                     | -     |     8 | CRCW040220R0FK                                                                                 | VISHAY DALE                                  | 20            | RES; SMT (0402); 20; 1%; +/- 100PPM/DEGC; 0.0630W                                                                             |
-|      8 | SU1, SU2                                  | -     |     2 | S1100-B;SX1100- B;STC02SYAN                                                                    | KYCON;KYC ON;SULLINS ELECTRONIC S CORP.      | SX1100- B     | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                       |
-|      9 | TP1_GNDA, TP1_GNDB, TP2_GNDA, TP2_GNDB    | -     |     4 | 5011                                                                                           | KEYSTONE                                     | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;       |
-|     10 | TP_VDDA, TP_VDDB                          | -     |     2 | 5013                                                                                           | KEYSTONE                                     | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;      |
-|     11 | U1                                        | -     |     1 | MAX22440-2                                                                                     | MAXIM                                        | MAX224 40-2   | EVKIT PART - IC; MAX2244X SERIES; PACKAGE DRAWING NUMBER: 21- 0055; PACKAGE LAND PATTERN: 90- 0167; PACKAGE CODE: N/A; QSOP16 |
-|     12 | PCB                                       | -     |     1 | MAX2244XE                                                                                      | MAXIM                                        | PCB           | PCB:MAX2244XE                                                                                                                 |
-|     13 | RA1-RA4, RB1-RB4                          | DNP   |     0 | N/A                                                                                            | N/A                                          | OPEN          | PACKAGE OUTLINE 0402 RESISTOR                                                                                                 |
-|     14 | CA1-CA4, CB1-CB4                          | DNP   |     0 | N/A                                                                                            | N/A                                          | OPEN          | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                                      |
+| ITEM | REF_DES | DNP | QTY | MFG PART# | MANUFACTU -RER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | A1-A4, B1- B4, REFA1, REFA2, REFB1, REFB2 | - | 12 | 142-0701-851 | JOHNSON COMPONENT S | 142- 0701-851 | CONNECTOR; END LAUNCH JACK RECEPTACLE; BOARDMOUNT; STRAIGHT THROUGH; 2PINS; |
+| 2 | C1, C2 | - | 2 | GCJ188R71H104KA 12;GCM188R71H10 4K;CGA3E2X7R1H1 04K080AA;CGA3E2 X7R1H104K080AD; CL10B104KB8WPN | MURATA;MU RATA;TDK;T DK;SAMSUN G | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 50V; X7R; CERAMIC |
+| 3 | C3, C4 | - | 2 | GRM21BR71H105K A12;CL21B105KBF NNN;C2012X7R1H1 05K085AC;UMK212 B7105KG | MURATA;SA MSUNG ELECTRONIC S;TDK;TAIYO YUDEN | 1UF | CAP; SMT (0805); 1UF; 10%; 50V; X7R; CERAMIC |
+| 4 | J1, J2 | - | 2 | PEC03SAAN | SULLINS | PEC03S AAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 5 | J3, J4 | - | 2 | 5-146128-6 | TE CONNECTIVI TY | 5- 146128-6 | CONNECTOR; MALE; SMT; BREAKAWAY ; STRAIGHT; 8PINS |
+| 6 | MTH1-MTH4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND- THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 7 | R1-R8 | - | 8 | CRCW040220R0FK | VISHAY DALE | 20 | RES; SMT (0402); 20; 1%; +/- 100PPM/DEGC; 0.0630W |
+| 8 | SU1, SU2 | - | 2 | S1100-B;SX1100- B;STC02SYAN | KYCON;KYC ON;SULLINS ELECTRONIC S CORP. | SX1100- B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 9 | TP1_GNDA, TP1_GNDB, TP2_GNDA, TP2_GNDB | - | 4 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 10 | TP_VDDA, TP_VDDB | - | 2 | 5013 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 11 | U1 | - | 1 | MAX22440-2 | MAXIM | MAX224 40-2 | EVKIT PART - IC; MAX2244X SERIES; PACKAGE DRAWING NUMBER: 21- 0055; PACKAGE LAND PATTERN: 90- 0167; PACKAGE CODE: N/A; QSOP16 |
+| 12 | PCB | - | 1 | MAX2244XE | MAXIM | PCB | PCB:MAX2244XE |
+| 13 | RA1-RA4, RB1-RB4 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 RESISTOR |
+| 14 | CA1-CA4, CB1-CB4 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |
 
 ## MAX22440/1/2 Evaluation Kits
 
@@ -262,9 +262,9 @@ MAX22440-MAX22442 EV Kit PCB Layout -Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/22            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/22 | Initial release | - |
 
 <!-- image -->
 

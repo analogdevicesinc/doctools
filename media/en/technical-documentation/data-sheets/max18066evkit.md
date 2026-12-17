@@ -78,40 +78,40 @@ PGOOD is an open-drain output that goes high impedance when V FB exceeds 0.56V (
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX18066EVKIT# | EV Kit |
 
 #Denotes RoHS
 
 ## MAX18066 EV Kit Bill of Materials
 
-| DESIGNATION        |   QTY | MFG & PART NUMBER       | DESCRIPTION                                                    |
-|--------------------|-------|-------------------------|----------------------------------------------------------------|
-| C1                 |     1 | Panasonic EEEFK1E470P   | 47μF ±20%, 25V aluminum electrolytic capacitor (6.3mm x 5.8mm) |
-| C2                 |     1 | Murata GRM31CR61E106K   | 10uF ±10%, 25V X5R ceramic capacitor (1206)                    |
-| C3                 |     1 | Murata GRM188R71E104K   | 0.1uF ±10%, 25V X7R ceramic capacitor (0603)                   |
-| C4                 |     1 | Murata GRM188R71C105K   | 1uF ±10%, 16V X7R ceramic capacitor (0603)                     |
-| C7, C8             |     2 | Murata GRM188R71E103K   | 0.01uF ±10%, 25V X7R ceramic capacitor (0603)                  |
-| C9                 |     1 | TDK C2012X5R1A476M125AC | 47uF ±20%, 10V X5R ceramic capacitor (0805)                    |
-| C13                |     1 | Murata GRM188R71H272K   | 2.7nF ±10%, 50V X7R ceramic capacitor (0603)                   |
-| C15                |     1 | Murata GRM1885C1H470J   | 47pF ±5%, 50V C0G ceramic capacitor (0603)                     |
-| EN                 |     1 | SULLINS PEC36SAAN       | 2-pin Header                                                   |
-| GND, GND, IN, VOUT |     8 | WEICO WIRE 9020 Buss    | BUSS, 20G plated solid copper                                  |
-| L1                 |     1 | Coilcraft XAL4020-222ME | 2.2uH, 5A Inductor , (4mmX4mm)                                 |
-| R2, R6, R8         |     3 | Any                     | 10k ohm ±1%, resistor (0603)                                   |
-| R5                 |     1 | Any                     | 20k ohm ±1%, resistor (0603)                                   |
-| R7                 |     1 | Any                     | 5.11k ohm ±1%, resistor (0603)                                 |
-| R10                |     1 | Any                     | 1 ohm ±1%, resistor (0402)                                     |
-| U1                 |     1 | Maxim MAX18066          | MAX18066EWE+ 4A buck converter (16 WLP)                        |
-| -                  |     1 | Any                     | Shunt                                                          |
-| -                  |     1 | Maxim MAX18066 PCB      | PC Board: MAX18066 EV Kit                                      |
+| DESIGNATION | QTY | MFG & PART NUMBER | DESCRIPTION |
+| - | - | - | - |
+| C1 | 1 | Panasonic EEEFK1E470P | 47μF ±20%, 25V aluminum electrolytic capacitor (6.3mm x 5.8mm) |
+| C2 | 1 | Murata GRM31CR61E106K | 10uF ±10%, 25V X5R ceramic capacitor (1206) |
+| C3 | 1 | Murata GRM188R71E104K | 0.1uF ±10%, 25V X7R ceramic capacitor (0603) |
+| C4 | 1 | Murata GRM188R71C105K | 1uF ±10%, 16V X7R ceramic capacitor (0603) |
+| C7, C8 | 2 | Murata GRM188R71E103K | 0.01uF ±10%, 25V X7R ceramic capacitor (0603) |
+| C9 | 1 | TDK C2012X5R1A476M125AC | 47uF ±20%, 10V X5R ceramic capacitor (0805) |
+| C13 | 1 | Murata GRM188R71H272K | 2.7nF ±10%, 50V X7R ceramic capacitor (0603) |
+| C15 | 1 | Murata GRM1885C1H470J | 47pF ±5%, 50V C0G ceramic capacitor (0603) |
+| EN | 1 | SULLINS PEC36SAAN | 2-pin Header |
+| GND, GND, IN, VOUT | 8 | WEICO WIRE 9020 Buss | BUSS, 20G plated solid copper |
+| L1 | 1 | Coilcraft XAL4020-222ME | 2.2uH, 5A Inductor , (4mmX4mm) |
+| R2, R6, R8 | 3 | Any | 10k ohm ±1%, resistor (0603) |
+| R5 | 1 | Any | 20k ohm ±1%, resistor (0603) |
+| R7 | 1 | Any | 5.11k ohm ±1%, resistor (0603) |
+| R10 | 1 | Any | 1 ohm ±1%, resistor (0402) |
+| U1 | 1 | Maxim MAX18066 | MAX18066EWE+ 4A buck converter (16 WLP) |
+| - | 1 | Any | Shunt |
+| - | 1 | Maxim MAX18066 PCB | PC Board: MAX18066 EV Kit |
 
 ## Jumper Table
 
-| JUMPER   | SHUNT POSITION   |
-|----------|------------------|
-| EN       | One pin          |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| EN | One pin |
 
 Evaluates: MAX18066
 
@@ -149,9 +149,9 @@ MAX18066 EV Component Placement Guide-Bottom View
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://w.maximintegrated.com/en/storefront/storefront.html.
 

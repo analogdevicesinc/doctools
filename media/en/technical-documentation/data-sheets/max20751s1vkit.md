@@ -167,9 +167,9 @@ J8-5 and J8-6 are the bias-voltage test points.
 
 ## Ordering Information
 
-| PART             | TYPE                                                       |
-|------------------|------------------------------------------------------------|
-| MAX20751S1VKIT#  | MAX20751 EV Kit                                            |
+| PART | TYPE |
+| - | - |
+| MAX20751S1VKIT# | MAX20751 EV Kit |
 | MAXPOWERTOOL002# | PowerTool USB-to-PMBus Interface Dongle for Power Products |
 
 # Denotes RoHS compliant.
@@ -202,10 +202,10 @@ Click on the links below for component information, schematics, and PCB layout d
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                          | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 12/15           | Initial release                                                                                      | -               |
-|                 1 | 4/16            | Updates to General Description , Features , and Quick Start sections; update to Billing of Materials | 1-2, 6          |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/15 | Initial release | - |
+| 1 | 4/16 | Updates to General Description , Features , and Quick Start sections; update to Billing of Materials | 1-2, 6 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -219,73 +219,73 @@ Evaluates: MAX20751/VT1697SB
 
 MAX20751S1VKIT# BOM; Rev 1; 4/16
 
-| QTY Reference Designators                                                                       | Description                                                | Case Size            | Manufacturer Part Number                | Manufacturer            |
-|-------------------------------------------------------------------------------------------------|------------------------------------------------------------|----------------------|-----------------------------------------|-------------------------|
-| 13 C1000 C2000 C3000 C4000 C5066 C5079 C5080 C5081                                              | 47uF, 25V, 20%, X5R 1206                                   |                      | C3216X5R1E476M                          | TDK                     |
-| C5082 C5089 C5093 C5094 C5106 6 C1001 C2001 C3001 C4001 C5067 C5084                             | 1000pF, 50V, 10%, X7R 0402                                 |                      | 04022R102K9B20D                         | Phycomp                 |
-| 7 C1002 C2002 C3002 C4002 C5062 C5064 C5103 4 C1003                                             | 0.1uF, 25V, 10%, X7R 0402                                  | 0402                 | C1005X7R1E104K050BB GRM155R71H223KA12D  | TDK Murata              |
-| C2003 C3003 C4003 8 C1004 C2004 C2005 C3004 C3005 C4004 C4005 C5088                             | 22000pF, 50V, 10%, X7R 25V, 10%, X7R                       | 0603                 | CGA3E1X7R1E105K                         | TDK                     |
-| 8 C1006 C1010 C2006 C2010                                                                       | 1uF, 0.22uF, 16V, 10%, X7R                                 | 0402                 | GRM155R71C224KA12D                      | Murata                  |
-| C3006 C3010 C4006 C4010 30 C106 C107 C117 C124 C125 C126 C127 C132 C133 C154                    | 100uf, 6.3V, 20%, X5R                                      | 1206                 | C3216X5R0J107M160AB                     | TDK                     |
-| C134 C135 C136 C137 C142 C143 C145 C151 C152 C155 C161 C162 C163 C164 C165 C169 C170 C171 1 C11 | C172 1200pF, 25V, 10%, X7R 0402                            |                      | GRM155R71H122KA01D                      | Murata Taiyo Yuden      |
-| 1 C12 5 C14 C1011 C2011 C3011 C4011                                                             | 0.1uF, 10V, 10%, X7R 2.2uF, 6.3V, 10%, X7S                 | 0402 0402            | LMK105 BJ104KV C1005X7S0J225K050BC      | TDK                     |
-| 2 C17 R54 4 C181 C292 C297 C5110                                                                | 10000pF, 16V, 5%, X7R 1.0uF, 6.3V, 10%, X5R                | 0402 0402            | 0402YC103JAT2A C1005X5R0J105K           | AVX TDK                 |
-| 1 C184                                                                                          | 47uF, 6.3V, 20%, X5R                                       | 0805                 | JMK212 BJ476MG                          | TaiyoYuden              |
-| 1 C185 8 C298 C299 C5069 C5070 C5071                                                            | 4.7uF, 6.3V, 20%, X5R 100uF, 25V, 20%, TANTALUM            | 0402 7343(D)         | GRM155R60J475ME47D T521X107M025ATE060   | Murata Kemet            |
-| C289 C290 C293 5 C3 C100 C101 C102 C103                                                         | 0.1uF, 16V, 10%, X7R                                       | 0402                 | GRM155R71C104KA88D                      | Murata                  |
-| 5 C4 C291 C5060 C5061 C5100                                                                     | 1.0uF, 25V, 20%, X5R                                       | 0402                 | TMK105BJ105MV-F                         | Taiyo Yuden             |
-| 1 C4030 C5092 C5095 C5104 C5105                                                                 | 5600pF, 25V, 5%, X7R                                       | 0402                 | 04023C562JAT2A GRM21BC81E106ME11L       | AVX                     |
-| 7 C5063 C5086 C5087 2 C5065 C5101                                                               | 10uF, 25V, 20%, X6S 16V, 10%, X5R                          | 0805 0805            | C2012X5R1C226K                          | Murata TDK              |
-| 1 C5068                                                                                         | 22uF, 33pF, 50V, 5%, NPO                                   | 0603                 | GRM1555C1H330JA01D                      | Murata                  |
-| 1 C5077 C5078                                                                                   | 220pF, 50V, 10%, X7R                                       | 0402 0805            | GRM155R71H221KA01D TMK212BBJ106KG-T     | Murata                  |
-| 3 C5090 C5107 1                                                                                 | 10uF, 25V, 10%, X5R                                        | 0603                 | EMK107BBJ106MA-T                        | Taiyo Yuden             |
-| C5083 1 C5085                                                                                   | 10uF, 16V, 20%, X5R 0.22uF, 25V, 10%, X6S                  | 0402                 | C1005X6S1E224K                          | Taiyo Yuden TDK         |
-| 4 C5096 C5097 C5098 C5099 5 C7 C8 C9 C34 C5073                                                  | 56pF, 50V, 5%, NPO 22pF, 50V, 5%, NPO                      | 0402                 | GRM1555C1H560JA01D GRM1555C1H220JA01D   | Murata Murata           |
-| 1 D14                                                                                           |                                                            | 0402 DO-214AC        |                                         | Bourns                  |
-|                                                                                                 | SMAJ20A Diode TVS, 400W, Vrc=32.4V, Ipp=12.3A              |                      |                                         |                         |
-| 1 D15 D5                                                                                        | MBRS130L, 40A, 30V                                         | SMB                  |                                         | Fairchild Semiconductor |
-| 1 4                                                                                             | GREEN LED 2 PIN-1X2 Straight                               | 1206                 | LTST-C150GKT                            | Lite-On                 |
-| J27 J30 J81 J82 3 J34 MTG11 MTG12                                                               | FINGERS_MOLEX, 24 signal, 14 power.                        |                      | TSW-101-07-L-D                          | Samtec                  |
-| 1 J55                                                                                           | Edge Finger Connector 1 PIN-1X1 Straight                   |                      | TSW-101-07-L-S                          | Samtec                  |
-| 1 J78                                                                                           | 2_PIN-Single Row Terminal Block, 2 position                |                      | A382202                                 | Cooper Bussmann         |
-| 1 J8                                                                                            | 8 PIN-2X4 Straight                                         |                      | 87215-1                                 | AMP                     |
-| 1 J80 1 L1                                                                                      | 16 PIN-BoxHeader 2x8 3.3uH, 1.23A, 167mOhm                 | 2x2mm                | TSW-108-07-T-D EPL2014-332MLB           | SamTec Coilcraft        |
-| 2 L2 L3 1                                                                                       | 100nH, +/-20%, 30A, 0.3mOhm, 2-phase                       | 18x11x10mm 6x6x3.5mm | CTX17-18913-R LPS6235-333MR             | Cooper Coilcraft        |
-| L4 4 MTG1 MTG2 MTG3 MTG4                                                                        | 33uH, +/-20%, Low DCR Standoff-Hex Standoff, F/F, 4-40, 1" |                      | 2205                                    | Keystone                |
-| 1 Q3                                                                                            | BSS138-N-Channel Logic Level                               | 4-40 Hex SOT-23      | BSS138                                  | Fairchild               |
-|                                                                                                 | Enhancement                                                |                      |                                         |                         |
-| 1 R1 5 R1002                                                                                    | 402Ω, 1%, 1/16W                                            | 402                  | CRCW0402402RFKED                        | Vishay Panasonic        |
-| R2002 R3002 R4002 R5197 1 R104 R107                                                             | 4.7Ω, 5%, 1/16W 100Ω, 1%, 1/4W                             | 0402 1206            | ERJ-2GEJ4R7X RCWP1206101F ERJ-2RKF5113X | Vishay Dale Panasonic   |
-| 1 R109 R115 R139 R140 R157 R169 R5207 R5208                                                     | 511KΩ, 1%, 1/16W 1KΩ, 1%, 1/16W                            | 0402 0402            | ERJ-2RKF1001X                           | Panasonic               |
-| 8 1 R11                                                                                         | 226Ω, 1%, 1/16W                                            | 0402                 | ERJ-2RKF2260X                           | Panasonic               |
-| 1 R13                                                                                           | 18.2KΩ, 1%, 1/16W                                          | 0402                 | ERJ-2RKF1822X                           | Panasonic               |
-| 1 R148 1                                                                                        | 0Ω, 5%, 1/16W                                              | 0603 0402            | ERJ-3GEY0R00V RR0510P-203-D             | Panasonic Susumu        |
-| R15 1 R21                                                                                       | 20KΩ, 0.5%, 1/16W 115Ω, .5%, 1/16W                         | 0402                 | RR0510P-1150-D                          | Susumu                  |
-| 1 R22 4 R24 R30 R66 R74                                                                         | 95.3Ω, 1%, 1/10W                                           | 0402 0402            | ERJ-2RKF95R3X ERJ-2RKF3011X             | Panasonic Panasonic     |
-| 1 R25                                                                                           | 3.01KΩ, 1%, 1/16W 274Ω, 1%, 1/16W                          | 0402                 | ERJ-2RKF2740X                           | Panasonic               |
-| 1 R26                                                                                           | 402Ω, 1%, 1/16W                                            | 0402                 | ERJ-2RKF4020X CRCW0402383RFKED          | Panasonic Vishay        |
-| 1 R36 1                                                                                         | 383Ω, 1%, 1/16W                                            | 0402 0402            | CRCW040229K4FKED                        | Vishay                  |
-| R37 1 R40 6                                                                                     | 29.4KΩ, 1%, 1/16W 10KΩ, .1%, 1/10W                         | 0603                 | PTN0603E1002BST ERJ-2RKF10R0X           | Vishay                  |
-| R41 R103 R1000 R2000 R3000 R4000 R42 R67 R100 R5187                                             | 10Ω, 1%, 1/16W 0Ω, 5%, 1/16W                               | 0402 0402            | ERJ-2GE0R00X                            | Panasonic Panasonic     |
-| 13 R101 R102 R105 R106 R108 R5185 R5186 R5188 R5204                                             |                                                            |                      |                                         |                         |
-| R43 R44 R45 R91 R48 R50                                                                         | 10KΩ, 1%, 1/16W 1KΩ, 1%, 1/16W                             | 0402 0603            | ERJ-2RKF1002X ERJ-3EKF1001V             | Panasonic Panasonic     |
-| 4 2 1 1                                                                                         | 2.15KΩ, 1%, 1/16W                                          | 0402                 | ERJ-2RKF2151X                           | Panasonic               |
-| R49 R5180 R5181                                                                                 | 1.00MΩ, 1%, 1/16W 301KΩ, 1%, 1/10W                         | 0402 0402            | ERJ2RKF1004X ERJ-2RKF3013X              | Panasonic Panasonic     |
-| 1 1 R5182 5                                                                                     | 100Ω, .5%, 1/16W                                           | 0402 0603            | RR0510P-101-D ERJ-3GSYJ4R7V             | Susumu                  |
-| R5183 R5193 R5194 R5195 R5196 R52                                                               | 4.7Ω, 5%, 1/16W 1.2KΩ, 1%, 1/16W                           | 0402                 |                                         | Panasonic Yageo         |
-| R5202 R5206                                                                                     | 0.005Ω, 1%, 5W                                             | 2818                 | 9C04021A1201FLHF3 WSH28185L000FEK       | Vishay                  |
-| 1 2 1                                                                                           | 3.30KΩ, 1%, 1/16W                                          | 0402                 | ERJ-2RKF3301X ERJ-3EKF1000V             | Panasonic               |
-| R5203 2 R68 R84 4 R7                                                                            | 100Ω, 1%, 1/16W                                            | 0603 0402            | ERJ-2RKF4990X                           | Panasonic Panasonic     |
-| R8 R9 R14 1 R72 R77                                                                             | 499Ω, 1%, 1/16W 680Ω, .5%, 1/16W                           | 0402                 | RR0510P-681-D ERJ-3GSYJ103V             | Susumu Panasonic        |
-| 1 1 SW1                                                                                         | 10KΩ, 5%, 1/16W DPDT-DPDT, 6pins, 1switch                  | 0603                 | GT21MCBE                                | C&K                     |
-| 6 TP16 TP17 TP18 TP23 TP24 TP25                                                                 | TP-Miniature Style Test Point Terminals                    |                      | 5000                                    | Keystone                |
-| 5 TP19 TP20 TP21 TP22 TP36                                                                      | TP_Loop-BLACK-Large Test Point w/Loop, BLACK               |                      | 5006                                    | Keystone                |
-| 3 TP26 TP27 TP35                                                                                | TP_Loop-RED-Large Test Point w/Loop, RED                   |                      | 5005                                    |                         |
-| 1                                                                                               | MAX20751 Multiphase Master Controller                      |                      |                                         | Keystone                |
-| U1                                                                                              |                                                            | QFN-36               | MAX20751EKX+                            | Maxim Integrated        |
-| 4 U3000 U4000                                                                                   | with PMBus VT1697SB Slave Power Stage, 14V, 50A            | QFN-16               | VT1697SBFQX                             | Maxim Integrated        |
-| U1000 1                                                                                         | MAX17501E IC REG BUCK SYNC 3.3V 0.5A 10TDFN                |                      | MAX17501EATB+                           | Maxim Integrated        |
-| U2000 U4001                                                                                     |                                                            | 10-TDFN(3x2)         |                                         |                         |
+| QTY Reference Designators | Description | Case Size | Manufacturer Part Number | Manufacturer |
+| - | - | - | - | - |
+| 13 C1000 C2000 C3000 C4000 C5066 C5079 C5080 C5081 | 47uF, 25V, 20%, X5R 1206 |  | C3216X5R1E476M | TDK |
+| C5082 C5089 C5093 C5094 C5106 6 C1001 C2001 C3001 C4001 C5067 C5084 | 1000pF, 50V, 10%, X7R 0402 |  | 04022R102K9B20D | Phycomp |
+| 7 C1002 C2002 C3002 C4002 C5062 C5064 C5103 4 C1003 | 0.1uF, 25V, 10%, X7R 0402 | 0402 | C1005X7R1E104K050BB GRM155R71H223KA12D | TDK Murata |
+| C2003 C3003 C4003 8 C1004 C2004 C2005 C3004 C3005 C4004 C4005 C5088 | 22000pF, 50V, 10%, X7R 25V, 10%, X7R | 0603 | CGA3E1X7R1E105K | TDK |
+| 8 C1006 C1010 C2006 C2010 | 1uF, 0.22uF, 16V, 10%, X7R | 0402 | GRM155R71C224KA12D | Murata |
+| C3006 C3010 C4006 C4010 30 C106 C107 C117 C124 C125 C126 C127 C132 C133 C154 | 100uf, 6.3V, 20%, X5R | 1206 | C3216X5R0J107M160AB | TDK |
+| C134 C135 C136 C137 C142 C143 C145 C151 C152 C155 C161 C162 C163 C164 C165 C169 C170 C171 1 C11 | C172 1200pF, 25V, 10%, X7R 0402 |  | GRM155R71H122KA01D | Murata Taiyo Yuden |
+| 1 C12 5 C14 C1011 C2011 C3011 C4011 | 0.1uF, 10V, 10%, X7R 2.2uF, 6.3V, 10%, X7S | 0402 0402 | LMK105 BJ104KV C1005X7S0J225K050BC | TDK |
+| 2 C17 R54 4 C181 C292 C297 C5110 | 10000pF, 16V, 5%, X7R 1.0uF, 6.3V, 10%, X5R | 0402 0402 | 0402YC103JAT2A C1005X5R0J105K | AVX TDK |
+| 1 C184 | 47uF, 6.3V, 20%, X5R | 0805 | JMK212 BJ476MG | TaiyoYuden |
+| 1 C185 8 C298 C299 C5069 C5070 C5071 | 4.7uF, 6.3V, 20%, X5R 100uF, 25V, 20%, TANTALUM | 0402 7343(D) | GRM155R60J475ME47D T521X107M025ATE060 | Murata Kemet |
+| C289 C290 C293 5 C3 C100 C101 C102 C103 | 0.1uF, 16V, 10%, X7R | 0402 | GRM155R71C104KA88D | Murata |
+| 5 C4 C291 C5060 C5061 C5100 | 1.0uF, 25V, 20%, X5R | 0402 | TMK105BJ105MV-F | Taiyo Yuden |
+| 1 C4030 C5092 C5095 C5104 C5105 | 5600pF, 25V, 5%, X7R | 0402 | 04023C562JAT2A GRM21BC81E106ME11L | AVX |
+| 7 C5063 C5086 C5087 2 C5065 C5101 | 10uF, 25V, 20%, X6S 16V, 10%, X5R | 0805 0805 | C2012X5R1C226K | Murata TDK |
+| 1 C5068 | 22uF, 33pF, 50V, 5%, NPO | 0603 | GRM1555C1H330JA01D | Murata |
+| 1 C5077 C5078 | 220pF, 50V, 10%, X7R | 0402 0805 | GRM155R71H221KA01D TMK212BBJ106KG-T | Murata |
+| 3 C5090 C5107 1 | 10uF, 25V, 10%, X5R | 0603 | EMK107BBJ106MA-T | Taiyo Yuden |
+| C5083 1 C5085 | 10uF, 16V, 20%, X5R 0.22uF, 25V, 10%, X6S | 0402 | C1005X6S1E224K | Taiyo Yuden TDK |
+| 4 C5096 C5097 C5098 C5099 5 C7 C8 C9 C34 C5073 | 56pF, 50V, 5%, NPO 22pF, 50V, 5%, NPO | 0402 | GRM1555C1H560JA01D GRM1555C1H220JA01D | Murata Murata |
+| 1 D14 |  | 0402 DO-214AC |  | Bourns |
+|  | SMAJ20A Diode TVS, 400W, Vrc=32.4V, Ipp=12.3A |  |  |  |
+| 1 D15 D5 | MBRS130L, 40A, 30V | SMB |  | Fairchild Semiconductor |
+| 1 4 | GREEN LED 2 PIN-1X2 Straight | 1206 | LTST-C150GKT | Lite-On |
+| J27 J30 J81 J82 3 J34 MTG11 MTG12 | FINGERS_MOLEX, 24 signal, 14 power. |  | TSW-101-07-L-D | Samtec |
+| 1 J55 | Edge Finger Connector 1 PIN-1X1 Straight |  | TSW-101-07-L-S | Samtec |
+| 1 J78 | 2_PIN-Single Row Terminal Block, 2 position |  | A382202 | Cooper Bussmann |
+| 1 J8 | 8 PIN-2X4 Straight |  | 87215-1 | AMP |
+| 1 J80 1 L1 | 16 PIN-BoxHeader 2x8 3.3uH, 1.23A, 167mOhm | 2x2mm | TSW-108-07-T-D EPL2014-332MLB | SamTec Coilcraft |
+| 2 L2 L3 1 | 100nH, +/-20%, 30A, 0.3mOhm, 2-phase | 18x11x10mm 6x6x3.5mm | CTX17-18913-R LPS6235-333MR | Cooper Coilcraft |
+| L4 4 MTG1 MTG2 MTG3 MTG4 | 33uH, +/-20%, Low DCR Standoff-Hex Standoff, F/F, 4-40, 1" |  | 2205 | Keystone |
+| 1 Q3 | BSS138-N-Channel Logic Level | 4-40 Hex SOT-23 | BSS138 | Fairchild |
+|  | Enhancement |  |  |  |
+| 1 R1 5 R1002 | 402Ω, 1%, 1/16W | 402 | CRCW0402402RFKED | Vishay Panasonic |
+| R2002 R3002 R4002 R5197 1 R104 R107 | 4.7Ω, 5%, 1/16W 100Ω, 1%, 1/4W | 0402 1206 | ERJ-2GEJ4R7X RCWP1206101F ERJ-2RKF5113X | Vishay Dale Panasonic |
+| 1 R109 R115 R139 R140 R157 R169 R5207 R5208 | 511KΩ, 1%, 1/16W 1KΩ, 1%, 1/16W | 0402 0402 | ERJ-2RKF1001X | Panasonic |
+| 8 1 R11 | 226Ω, 1%, 1/16W | 0402 | ERJ-2RKF2260X | Panasonic |
+| 1 R13 | 18.2KΩ, 1%, 1/16W | 0402 | ERJ-2RKF1822X | Panasonic |
+| 1 R148 1 | 0Ω, 5%, 1/16W | 0603 0402 | ERJ-3GEY0R00V RR0510P-203-D | Panasonic Susumu |
+| R15 1 R21 | 20KΩ, 0.5%, 1/16W 115Ω, .5%, 1/16W | 0402 | RR0510P-1150-D | Susumu |
+| 1 R22 4 R24 R30 R66 R74 | 95.3Ω, 1%, 1/10W | 0402 0402 | ERJ-2RKF95R3X ERJ-2RKF3011X | Panasonic Panasonic |
+| 1 R25 | 3.01KΩ, 1%, 1/16W 274Ω, 1%, 1/16W | 0402 | ERJ-2RKF2740X | Panasonic |
+| 1 R26 | 402Ω, 1%, 1/16W | 0402 | ERJ-2RKF4020X CRCW0402383RFKED | Panasonic Vishay |
+| 1 R36 1 | 383Ω, 1%, 1/16W | 0402 0402 | CRCW040229K4FKED | Vishay |
+| R37 1 R40 6 | 29.4KΩ, 1%, 1/16W 10KΩ, .1%, 1/10W | 0603 | PTN0603E1002BST ERJ-2RKF10R0X | Vishay |
+| R41 R103 R1000 R2000 R3000 R4000 R42 R67 R100 R5187 | 10Ω, 1%, 1/16W 0Ω, 5%, 1/16W | 0402 0402 | ERJ-2GE0R00X | Panasonic Panasonic |
+| 13 R101 R102 R105 R106 R108 R5185 R5186 R5188 R5204 |  |  |  |  |
+| R43 R44 R45 R91 R48 R50 | 10KΩ, 1%, 1/16W 1KΩ, 1%, 1/16W | 0402 0603 | ERJ-2RKF1002X ERJ-3EKF1001V | Panasonic Panasonic |
+| 4 2 1 1 | 2.15KΩ, 1%, 1/16W | 0402 | ERJ-2RKF2151X | Panasonic |
+| R49 R5180 R5181 | 1.00MΩ, 1%, 1/16W 301KΩ, 1%, 1/10W | 0402 0402 | ERJ2RKF1004X ERJ-2RKF3013X | Panasonic Panasonic |
+| 1 1 R5182 5 | 100Ω, .5%, 1/16W | 0402 0603 | RR0510P-101-D ERJ-3GSYJ4R7V | Susumu |
+| R5183 R5193 R5194 R5195 R5196 R52 | 4.7Ω, 5%, 1/16W 1.2KΩ, 1%, 1/16W | 0402 |  | Panasonic Yageo |
+| R5202 R5206 | 0.005Ω, 1%, 5W | 2818 | 9C04021A1201FLHF3 WSH28185L000FEK | Vishay |
+| 1 2 1 | 3.30KΩ, 1%, 1/16W | 0402 | ERJ-2RKF3301X ERJ-3EKF1000V | Panasonic |
+| R5203 2 R68 R84 4 R7 | 100Ω, 1%, 1/16W | 0603 0402 | ERJ-2RKF4990X | Panasonic Panasonic |
+| R8 R9 R14 1 R72 R77 | 499Ω, 1%, 1/16W 680Ω, .5%, 1/16W | 0402 | RR0510P-681-D ERJ-3GSYJ103V | Susumu Panasonic |
+| 1 1 SW1 | 10KΩ, 5%, 1/16W DPDT-DPDT, 6pins, 1switch | 0603 | GT21MCBE | C&K |
+| 6 TP16 TP17 TP18 TP23 TP24 TP25 | TP-Miniature Style Test Point Terminals |  | 5000 | Keystone |
+| 5 TP19 TP20 TP21 TP22 TP36 | TP_Loop-BLACK-Large Test Point w/Loop, BLACK |  | 5006 | Keystone |
+| 3 TP26 TP27 TP35 | TP_Loop-RED-Large Test Point w/Loop, RED |  | 5005 |  |
+| 1 | MAX20751 Multiphase Master Controller |  |  | Keystone |
+| U1 |  | QFN-36 | MAX20751EKX+ | Maxim Integrated |
+| 4 U3000 U4000 | with PMBus VT1697SB Slave Power Stage, 14V, 50A | QFN-16 | VT1697SBFQX | Maxim Integrated |
+| U1000 1 | MAX17501E IC REG BUCK SYNC 3.3V 0.5A 10TDFN |  | MAX17501EATB+ | Maxim Integrated |
+| U2000 U4001 |  | 10-TDFN(3x2) |  |  |
 
 D
 

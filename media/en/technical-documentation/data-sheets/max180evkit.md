@@ -24,9 +24,9 @@ TheEVkit alsosupports theMAX181analog-to-digital converter(ADC). TheMAX181is sim
 
 ## Ordering Information
 
-| PART        | TEMP.RANGE   | BOARDTYPE                        |
-|-------------|--------------|----------------------------------|
-| MAX180EVKIT |              | 0°Cto+70'CPlasticDIP-ThroughHole |
+| PART | TEMP.RANGE | BOARDTYPE |
+| - | - | - |
+| MAX180EVKIT |  | 0°Cto+70'CPlasticDIP-ThroughHole |
 
 ## EV Kit
 
@@ -44,46 +44,46 @@ Maxim Integrated Products1
 
 ## Component List
 
-| DESIGNATION                                               |   QUANTITY | DESCRIPTION               |
-|-----------------------------------------------------------|------------|---------------------------|
-| C3,C4                                                     |          2 | 15pFcapacitors            |
-| C1,C5,C6,C6,C9, C10,C11,C12,C13, C21,C23 C16,C17,C19,C20, |         15 | 0.1μF capacitors          |
-| C2.C7,C15                                                 |          3 | 4.7uF16Vcapacitors        |
-| C8,C18                                                    |          2 | 47uF16Vcapacitors         |
-| C14,C22                                                   |          2 | 100uF16Vcapacitors        |
-| CR1.CR2                                                   |          2 | 1N4001diodes              |
-| CR3.CR4                                                   |          2 | 1N4148diodes              |
-| CR5                                                       |          1 | 1N5817diode               |
-| JU1                                                       |          1 | 2-pinpowerconnector       |
-| JU2                                                       |          1 | D25 right-angle connector |
-| L1                                                        |          1 | 330uH inductor            |
-| Q1                                                        |          1 | 2N7000                    |
-| R1,R4                                                     |          2 | 10kQ5%resistor            |
-| R2,R3                                                     |          2 | 100kQ5%resistors          |
-| RP1                                                       |          1 | 10kQ9-resistor SIP        |
-| RP2                                                       |          1 | 100kQ9-resistor SIP       |
-| S1                                                        |          1 | powerswitch               |
-| U1                                                        |          1 | 74HCT138                  |
-| U2                                                        |          1 | 80C32                     |
-| U3                                                        |          1 | 74HCT393                  |
-| U4                                                        |          1 | 74HCT373                  |
-| U5                                                        |          1 | 74HCT245                  |
-| U6                                                        |          1 | MAX180ACPL or MAX181ACPL  |
-| U7                                                        |          1 | MAX667CPA                 |
-| U8                                                        |          1 | MAX699CPA                 |
-| U9                                                        |          1 | 27C64                     |
-| U10                                                       |          1 | 6264LP                    |
-| U11                                                       |          1 | MAX233ACPP                |
-| U12                                                       |          1 | 74HCT7266                 |
-| U13                                                       |          1 | MAX636BCPA                |
-| Y1                                                        |          1 | 11.059MHz crystal         |
-| None                                                      |          1 | 28-pinICsocket            |
-| None                                                      |          1 | 40-pinICsocket            |
-| None                                                      |          1 | 81/2"x5"PCboard           |
-| JU4                                                       |          1 | 2-pin jumper              |
-| JU5                                                       |          1 | 3-pin jumper              |
-| None                                                      |          2 | shunts                    |
-| None                                                      |          1 | MAX180/MAX181 datasheet   |
+| DESIGNATION | QUANTITY | DESCRIPTION |
+| - | - | - |
+| C3,C4 | 2 | 15pFcapacitors |
+| C1,C5,C6,C6,C9, C10,C11,C12,C13, C21,C23 C16,C17,C19,C20, | 15 | 0.1μF capacitors |
+| C2.C7,C15 | 3 | 4.7uF16Vcapacitors |
+| C8,C18 | 2 | 47uF16Vcapacitors |
+| C14,C22 | 2 | 100uF16Vcapacitors |
+| CR1.CR2 | 2 | 1N4001diodes |
+| CR3.CR4 | 2 | 1N4148diodes |
+| CR5 | 1 | 1N5817diode |
+| JU1 | 1 | 2-pinpowerconnector |
+| JU2 | 1 | D25 right-angle connector |
+| L1 | 1 | 330uH inductor |
+| Q1 | 1 | 2N7000 |
+| R1,R4 | 2 | 10kQ5%resistor |
+| R2,R3 | 2 | 100kQ5%resistors |
+| RP1 | 1 | 10kQ9-resistor SIP |
+| RP2 | 1 | 100kQ9-resistor SIP |
+| S1 | 1 | powerswitch |
+| U1 | 1 | 74HCT138 |
+| U2 | 1 | 80C32 |
+| U3 | 1 | 74HCT393 |
+| U4 | 1 | 74HCT373 |
+| U5 | 1 | 74HCT245 |
+| U6 | 1 | MAX180ACPL or MAX181ACPL |
+| U7 | 1 | MAX667CPA |
+| U8 | 1 | MAX699CPA |
+| U9 | 1 | 27C64 |
+| U10 | 1 | 6264LP |
+| U11 | 1 | MAX233ACPP |
+| U12 | 1 | 74HCT7266 |
+| U13 | 1 | MAX636BCPA |
+| Y1 | 1 | 11.059MHz crystal |
+| None | 1 | 28-pinICsocket |
+| None | 1 | 40-pinICsocket |
+| None | 1 | 81/2"x5"PCboard |
+| JU4 | 1 | 2-pin jumper |
+| JU5 | 1 | 3-pin jumper |
+| None | 2 | shunts |
+| None | 1 | MAX180/MAX181 datasheet |
 
 ## Quick Start
 
@@ -131,15 +131,15 @@ The 80C32's 8-bit data bus and the controi signals (PSEN, RD, WR, and ANYRD) are
 
 The 80C32's PORT 1 (P1) is a general purpose I/O port. Thebitshavebeenassigned thefollowinguses:
 
-|         | Bit O-Programmed Heartbeat to the MAX699 Watchdog   |
-|---------|-----------------------------------------------------|
-| Bit1-   | High-Byte Enable(HBEN) to the MAX180                |
-| Bit 2-  | BUSYfrom theMAX180                                  |
-| Bit 3 - |                                                     |
-| Bit 4   |                                                     |
-|         | Available for Prototyping                           |
-| Bit6    |                                                     |
-| Bit7-J  |                                                     |
+|  | Bit O-Programmed Heartbeat to the MAX699 Watchdog |
+| - | - |
+| Bit1- | High-Byte Enable(HBEN) to the MAX180 |
+| Bit 2- | BUSYfrom theMAX180 |
+| Bit 3 - |  |
+| Bit 4 |  |
+|  | Available for Prototyping |
+| Bit6 |  |
+| Bit7-J |  |
 
 <!-- image -->
 
@@ -195,12 +195,12 @@ In addition, the MAX180's HBEN and BUSY pins are connected to two of the 80C32's
 
 A write to theMAX180startsa conversion.The bit pattern written to theMAX180conveys thefollowing information:
 
-| BITO BIT 1   | AO A1   | Analog Input Channel Select {(0...7}   |
-|--------------|---------|----------------------------------------|
-| BIT2         | A2      |                                        |
-| BIT3         | BIP     | Bipolar (not unipolar select)          |
-| BIT 4        | DIFF    | Differential (not single-ended select) |
-| BIT5         | Ignored | Ignored                                |
+| BITO BIT 1 | AO A1 | Analog Input Channel Select {(0...7} |
+| - | - | - |
+| BIT2 | A2 |  |
+| BIT3 | BIP | Bipolar (not unipolar select) |
+| BIT 4 | DIFF | Differential (not single-ended select) |
+| BIT5 | Ignored | Ignored |
 
 TheMAX180'sBUSYpin ismonitored todetect conversion end.The MAX180 is read twice at the end of the conversiontoobtainboth data bytesthatmake up thefull 12-bit word. The first read is made with HBEN low to get theleast significant byte of the conversion.The second read is madewithHBEN highto get theupperfour bits (most significant nibble) of the conversion.
 
@@ -212,22 +212,22 @@ TheMAX180 evaluationboard attachestoa dumbterminalorapersonalcomputerrunningater
 
 Thefollowingdiagramsshowtheconnectionsbetween theterminalandtheMAX180EVkit.
 
-|                | sttl   | INPUT/OUTPUT DEFINITIONS   |                                      |
-|----------------|--------|----------------------------|--------------------------------------|
-| IO_PORT        | reg    | P1                         |                                      |
-| TIC_TOC        |        | 01h                        | ；watchdog-timer reset pulse          |
-| b_TIC_rOC HBEN | reg    | P1.0 02h                   | ；A2D converter::High-byte Enab       |
-| nBUSY          | reg    | P1.1 04h                   | ；A2D converter::-BUSY                |
-| b_BUSY         | reg    | P1.2                       |                                      |
-| max180         | reg    | Oe0ooh                     | ;A2D converter is at {E0ooh...FFFFh} |
-| a2d_start      | reg    | 1ch                        | ；starts A2D conversion pattern       |
-| a2d_stop       | reg    | 1dh                        | ;ends A2D conversion pattern         |
-| a2d_hi         | reg    | 1eh                        | ;A2D conversion result MSB           |
-| a2d_low        | reg    | 1fh                        | ;A2D conversion result LSB           |
-| a2d_flags      | reg    | 21h                        | ; conversion flags                   |
-| bip_flag       | reg    | 21h.3                      | ; set=bipolar; rest=unipolar         |
-| diff_flag      | reg    | 21h.4                      | ;set=differential;reset=single-ended |
-| channel        | reg    | 23h                        | ；current channel register            |
+|  | sttl | INPUT/OUTPUT DEFINITIONS |  |
+| - | - | - | - |
+| IO_PORT | reg | P1 |  |
+| TIC_TOC |  | 01h | ；watchdog-timer reset pulse |
+| b_TIC_rOC HBEN | reg | P1.0 02h | ；A2D converter::High-byte Enab |
+| nBUSY | reg | P1.1 04h | ；A2D converter::-BUSY |
+| b_BUSY | reg | P1.2 |  |
+| max180 | reg | Oe0ooh | ;A2D converter is at {E0ooh...FFFFh} |
+| a2d_start | reg | 1ch | ；starts A2D conversion pattern |
+| a2d_stop | reg | 1dh | ;ends A2D conversion pattern |
+| a2d_hi | reg | 1eh | ;A2D conversion result MSB |
+| a2d_low | reg | 1fh | ;A2D conversion result LSB |
+| a2d_flags | reg | 21h | ; conversion flags |
+| bip_flag | reg | 21h.3 | ; set=bipolar; rest=unipolar |
+| diff_flag | reg | 21h.4 | ;set=differential;reset=single-ended |
+| channel | reg | 23h | ；current channel register |
 
 ## MAX180 Evaluation Kit
 
@@ -247,35 +247,35 @@ Terminal Connector (DTE) (DCE)
 
 MAX180 Connector
 
-| Signal   |   Pin | Pin        | Signal   |
-|----------|-------|------------|----------|
-| Ground   |     1 | 1          | Ground   |
-| TxD      |     2 | 2          | RxD      |
-| RxD      |     3 | 3          | TxD      |
-| RTS      |     4 | 4          | RTS      |
-| CTS      |     5 | 5          | CTS      |
-| DSR      |     6 | 6          | DSR      |
-| Ground   |     7 | 7          | Ground   |
-| DCD      |     8 | 8          | DCD      |
-| DTR      |       | 20 --.. 20 | DTR      |
-| RI       |       | 22         | R1       |
+| Signal | Pin | Pin | Signal |
+| - | - | - | - |
+| Ground | 1 | 1 | Ground |
+| TxD | 2 | 2 | RxD |
+| RxD | 3 | 3 | TxD |
+| RTS | 4 | 4 | RTS |
+| CTS | 5 | 5 | CTS |
+| DSR | 6 | 6 | DSR |
+| Ground | 7 | 7 | Ground |
+| DCD | 8 | 8 | DCD |
+| DTR |  | 20 --.. 20 | DTR |
+| RI |  | 22 | R1 |
 
 22 ---.
 
 For D9 (9-pin) to D25 (25-pin) connectors (standard adapters are available for this configuration):
 
-| Terminal Connector(DTE)   | Terminal Connector(DTE)   | MAX180 Connector(DCE)   | MAX180 Connector(DCE)   |
-|---------------------------|---------------------------|-------------------------|-------------------------|
-| Signal                    | Pin                       | Pin                     | Signal                  |
-| DCD                       | 1 -- 8                    | 1 -- 8                  | DCD                     |
-| RxD                       | 2 3                       | 2 3                     | RxD                     |
-| TxD                       | 3 2                       | 3 2                     | TxD                     |
-| DTR                       | 4 == 20                   | 4 == 20                 | DTR                     |
-| Ground                    | 5 7                       | 5 7                     | Ground                  |
-| DSR                       | 6                         | 6                       | DSR                     |
-| RTS                       | 7 4                       | 7 4                     | RTS                     |
-| CTS                       | 8 5                       | 8 5                     | CTS                     |
-| RI                        | 22                        | 22                      | RI                      |
+| Terminal Connector(DTE) | Terminal Connector(DTE) | MAX180 Connector(DCE) | MAX180 Connector(DCE) |
+| - | - | - | - |
+| Signal | Pin | Pin | Signal |
+| DCD | 1 -- 8 | 1 -- 8 | DCD |
+| RxD | 2 3 | 2 3 | RxD |
+| TxD | 3 2 | 3 2 | TxD |
+| DTR | 4 == 20 | 4 == 20 | DTR |
+| Ground | 5 7 | 5 7 | Ground |
+| DSR | 6 | 6 | DSR |
+| RTS | 7 4 | 7 4 | RTS |
+| CTS | 8 5 | 8 5 | CTS |
+| RI | 22 | 22 | RI |
 
 For Macintosh mini 8-pin to D25 connectors: Terminal connector(DTE) MAX180 connector(DCE)
 
@@ -507,12 +507,12 @@ The RAM Related commands are usefu! when the optional 8kbyte RAM chip is install
 
 The monitor continuously fills the RAM with the following bitpatternsand thenreadsthedatabacktoverifyRAM integrity.
 
-|   BINARY | HEX   |
-|----------|-------|
-|          | 00    |
-| 11111111 | FF    |
-| 01010101 | 55    |
-| 10101010 | AA    |
+| BINARY | HEX |
+| - | - |
+|  | 00 |
+| 11111111 | FF |
+| 01010101 | 55 |
+| 10101010 | AA |
 
 The RAM test runs until the monitor receives any character. The results are displayed as errors, which are detected at the beginning of each test pattern run.
 
@@ -618,18 +618,18 @@ C2, C7, C15 ..... . 4.7μF C8, C18 C14, C22 . ..100μF
 RP1.. ..10kΩ RP2.... .100kΩ
 ```
 
-| U1..    | .74HCT138   |
-|---------|-------------|
-| U2..    | 80C32       |
-|         | .74HCT393   |
-| U4.     | .74HCT373   |
-|         | 74HCT245    |
-|         | MAX667      |
-| U8....  | MAX699      |
-| U10...  | .6264       |
-| U11.... | MAX233      |
-|         | .74HCT7266  |
-| U13..   | .MAX636     |
+| U1.. | .74HCT138 |
+| - | - |
+| U2.. | 80C32 |
+|  | .74HCT393 |
+| U4. | .74HCT373 |
+|  | 74HCT245 |
+|  | MAX667 |
+| U8.... | MAX699 |
+| U10... | .6264 |
+| U11.... | MAX233 |
+|  | .74HCT7266 |
+| U13.. | .MAX636 |
 
 When assembly is complete, carefully examine the board for misinserted components and soldering faults. Remove excess flux and read the setup instructions.
 

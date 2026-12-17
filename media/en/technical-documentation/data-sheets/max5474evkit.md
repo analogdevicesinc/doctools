@@ -7,12 +7,12 @@ The MAX5474 EV kit provides three options to control the  MAX5474 wiper position
 
 The EV kit can operate from a 3.3V source generated from the USB interface circuit or from a 2.7V to 5.25V external DC power supply. The EV kit can also evaluate the MAX5475 (100k Ω ) after IC replacement (U1).
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                                            |
-|--------------------------|-------|----------------------------------------------------------------------------------------|
-| C1, C3-C10, C17, C21-C26 |    16 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
-| C2, C13, C15             |     3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M TDK C2012X5R0J106M |
-| C11, C12                 |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J   |
-| C14, C16, C27            |     3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X5R1A105K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3-C10, C17, C21-C26 | 16 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K TDK C1608X7R1C104K |
+| C2, C13, C15 | 3 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M TDK C2012X5R0J106M |
+| C11, C12 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J TDK C1608C0G1H100J |
+| C14, C16, C27 | 3 | 1µF ±10%, 10V X5R ceramic capacitors (0603) Murata GRM188R61A105K TDK C1608X5R1A105K |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -35,24 +35,24 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX5474EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS-compliant.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C18, C19      |     2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J   |
-| C20           |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K TDK C1608X7R1H332K |
-| D1            |     1 | Green LED (0603) Panasonic LNJ314G8TRA                                                 |
-| FB1           |     0 | Not installed, ferrite-bead inductor-short (PC trace) (0603)                           |
-| H1            |     0 | Not installed, dual-row 10-pin (2 x 5) header                                          |
-| J1            |     0 | Not installed, dual-row 10-pin (2 x 5) header-short                                    |
-| JU1           |     1 | 3-pin header                                                                           |
-| JU2, JU3, JU4 |     3 | 3-way, 4-pin headers                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18, C19 | 2 | 22pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J TDK C1608C0G1H220J |
+| C20 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K TDK C1608X7R1H332K |
+| D1 | 1 | Green LED (0603) Panasonic LNJ314G8TRA |
+| FB1 | 0 | Not installed, ferrite-bead inductor-short (PC trace) (0603) |
+| H1 | 0 | Not installed, dual-row 10-pin (2 x 5) header |
+| J1 | 0 | Not installed, dual-row 10-pin (2 x 5) header-short |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3, JU4 | 3 | 3-way, 4-pin headers |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -60,59 +60,59 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX5474 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| JU5, JU6      |     2 | 2-pin headers                                                                                  |
-| P1            |     1 | USB type-B right-angle male receptacle                                                         |
-| R1            |     1 | 0 Ω ±5% resistor (0603)                                                                        |
-| R2            |     1 | 220 Ω ±5% resistor (0603)                                                                      |
-| R3            |     1 | 10k Ω ±5% resistor (0603)                                                                      |
-| R4            |     1 | 2.2k Ω ±5% resistor (0603)                                                                     |
-| R5            |     1 | 1.5k Ω ±5% resistor (0603)                                                                     |
-| R6, R7        |     2 | 27 Ω ±5% resistors (0603)                                                                      |
-| R8            |     0 | Not installed, resistor (0402)                                                                 |
-| R9, R10       |     2 | 100k Ω ±5% resistors (0603)                                                                    |
-| R11           |     1 | 51k Ω ±5% resistor (0603)                                                                      |
-| SW1, SW2      |     2 | Single-pole/double-throw (SPDT) slide switches                                                 |
-| SW3           |     1 | Momentary pushbutton switch                                                                    |
-| U1            |     1 | Maxim 32-tap, 50k Ω nonvolatile, linear-taper digital potentiometer MAX5474EKA+T (8-pin SOT23) |
-| U2            |     1 | Maxim microcontroller Maxim MAXQ2000-RAX+ (68-pin QFN-EP, 10mm x 10mm)                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU5, JU6 | 2 | 2-pin headers |
+| P1 | 1 | USB type-B right-angle male receptacle |
+| R1 | 1 | 0 Ω ±5% resistor (0603) |
+| R2 | 1 | 220 Ω ±5% resistor (0603) |
+| R3 | 1 | 10k Ω ±5% resistor (0603) |
+| R4 | 1 | 2.2k Ω ±5% resistor (0603) |
+| R5 | 1 | 1.5k Ω ±5% resistor (0603) |
+| R6, R7 | 2 | 27 Ω ±5% resistors (0603) |
+| R8 | 0 | Not installed, resistor (0402) |
+| R9, R10 | 2 | 100k Ω ±5% resistors (0603) |
+| R11 | 1 | 51k Ω ±5% resistor (0603) |
+| SW1, SW2 | 2 | Single-pole/double-throw (SPDT) slide switches |
+| SW3 | 1 | Momentary pushbutton switch |
+| U1 | 1 | Maxim 32-tap, 50k Ω nonvolatile, linear-taper digital potentiometer MAX5474EKA+T (8-pin SOT23) |
+| U2 | 1 | Maxim microcontroller Maxim MAXQ2000-RAX+ (68-pin QFN-EP, 10mm x 10mm) |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Panasonic Corp.       | 800-344-2112 | www.panasonic.com     |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX5474 when contacting these component suppliers.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| U3            |     1 | 93C46 type 3-wire EEPROM (8-pin SO), 16-bit architecture Atmel AT93C46A-10SU-2.7 |
-| U4            |     1 | UART-to-USB converter (TQFP-32L, 7mm x 7mm) FTDI FT232BL                         |
-| U5            |     1 | Maxim 3.3V regulator MAX8511EXK33+T (5-pin SC70)                                 |
-| U6            |     1 | Maxim 2.5V regulator MAX8511EXK25+T (5-pin SC70)                                 |
-| U7, U8        |     2 | Maxim low-voltage logic-level translators MAX3374EEKA+T (8-pin SOT23)            |
-| U9            |     1 | Maxim CMOS switch debouncer MAX6816EUS+T (4-pin SOT143)                          |
-| Y1            |     1 | 16MHz crystal Citizen HCM49-16.000MABJ-UT                                        |
-| Y2            |     1 | 6MHz crystal Citizen HCM49-6.000MABJ-UT                                          |
-| -             |     6 | Shunts                                                                           |
-| -             |     1 | USB high-speed A-to-B cable, 6ft                                                 |
-| -             |     1 | PCB: MAX5474 Evaluation Kit+                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U3 | 1 | 93C46 type 3-wire EEPROM (8-pin SO), 16-bit architecture Atmel AT93C46A-10SU-2.7 |
+| U4 | 1 | UART-to-USB converter (TQFP-32L, 7mm x 7mm) FTDI FT232BL |
+| U5 | 1 | Maxim 3.3V regulator MAX8511EXK33+T (5-pin SC70) |
+| U6 | 1 | Maxim 2.5V regulator MAX8511EXK25+T (5-pin SC70) |
+| U7, U8 | 2 | Maxim low-voltage logic-level translators MAX3374EEKA+T (8-pin SOT23) |
+| U9 | 1 | Maxim CMOS switch debouncer MAX6816EUS+T (4-pin SOT143) |
+| Y1 | 1 | 16MHz crystal Citizen HCM49-16.000MABJ-UT |
+| Y2 | 1 | 6MHz crystal Citizen HCM49-6.000MABJ-UT |
+| - | 6 | Shunts |
+| - | 1 | USB high-speed A-to-B cable, 6ft |
+| - | 1 | PCB: MAX5474 Evaluation Kit+ |
 
 ## MAX5474 EV Kit Software Files
 
-| FILE                | DESCRIPTION                               |
-|---------------------|-------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on the computer |
-| MAX5474.EXE         | Application program                       |
-| USB_Driver_Help.PDF | USB driver installation help file         |
-| FTD2XX.INF          | USB driver file                           |
-| UNINST.INI          | Uninstalls the EV kit software            |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on the computer |
+| MAX5474.EXE | Application program |
+| USB_Driver_Help.PDF | USB driver installation help file |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV kit software |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -179,12 +179,12 @@ The MAX5474 EV kit circuit features three logic-input signals to control the MAX
 
 ## Table 2. JU2, JU3, JU4 Jumper Functions ( CS , U/ D , INC )
 
-| SHUNT POSITION   | INTERFACE CONTROL SIGNALS CONNECTED TO   | INTERFACE SIGNALS CONTROLLED BY                                                                                                                                        |
-|------------------|------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2              | PCB pads                                 | User-supplied external signals (EV kit software not updated)                                                                                                           |
-| 1-3*             | USB interface circuit                    | USB interface circuit and EV kit software                                                                                                                              |
-| 1-4              | Switches                                 | Stand-alone operation, switches SW1, SW2, SW3 (EV kit software not updated): • SW1 controls the CS signal • SW2 controls the U/ D signal • SW3 controls the INC signal |
-| Open             | No connect                               | Do not use this configuration                                                                                                                                          |
+| SHUNT POSITION | INTERFACE CONTROL SIGNALS CONNECTED TO | INTERFACE SIGNALS CONTROLLED BY |
+| - | - | - |
+| 1-2 | PCB pads | User-supplied external signals (EV kit software not updated) |
+| 1-3* | USB interface circuit | USB interface circuit and EV kit software |
+| 1-4 | Switches | Stand-alone operation, switches SW1, SW2, SW3 (EV kit software not updated): • SW1 controls the CS signal • SW2 controls the U/ D signal • SW3 controls the INC signal |
+| Open | No connect | Do not use this configuration |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -196,11 +196,11 @@ The MAX5474 EV kit can be powered by an external 2.7V to 5.25V DC power supply. 
 
 ## Table 1. JU1 Jumper Functions (VDD)
 
-| SHUNT POSITION   | V DD PIN CONNECTED TO   | EV KIT POWERED FROM                     |
-|------------------|-------------------------|-----------------------------------------|
-| 1-2*             | 3.3V                    | USB interface circuit                   |
-| Open             | No connect              | Do not use (EV kit will not be powered) |
-| 2-3              | VIN                     | External power supply                   |
+| SHUNT POSITION | V DD PIN CONNECTED TO | EV KIT POWERED FROM |
+| - | - | - |
+| 1-2* | 3.3V | USB interface circuit |
+| Open | No connect | Do not use (EV kit will not be powered) |
+| 2-3 | VIN | External power supply |
 
 The stand-alone-operation switches can be used to store the MAX5474 wiper position into nonvolatile memory.  To  store  the  MAX5474 wiper position into nonvolatile  memory, set the wiper to the desired position and slide the SPDT switch SW1 ( CS )  from EN to  DIS (rising edge), while pushbutton switch SW3 ( INC ) is not depressed (high). The wiper returns to this stored position upon power-up.
 
@@ -210,10 +210,10 @@ The MAX5474 EV kit provides an option to configure the MAX5474 as a voltage-divi
 
 ## Table 3. JU5 Jumper Functions (L Signal and GND)
 
-| SHUNT POSITION   | L PIN CONNECTED TO   | EV KIT FUNCTIONS                      |
-|------------------|----------------------|---------------------------------------|
-| Not installed*   | L PCB pad            | Potentiometer or variable resistor    |
-| Installed        | GND                  | Voltage-divider with ground reference |
+| SHUNT POSITION | L PIN CONNECTED TO | EV KIT FUNCTIONS |
+| - | - | - |
+| Not installed* | L PCB pad | Potentiometer or variable resistor |
+| Installed | GND | Voltage-divider with ground reference |
 
 ## Variable Resistor or Potentiometer
 
@@ -221,10 +221,10 @@ The MAX5474 EV kit configures the MAX5474 as a potentiometer by default. The EV 
 
 ## Table 4. JU6 Jumper Functions (H and W pins)
 
-| SHUNT POSITION   | H AND WPINS   | EV KIT FUNCTIONS   |
-|------------------|---------------|--------------------|
-| Not installed*   | Not connected | Potentiometer      |
-| Installed        | Connected     | Variable resistor  |
+| SHUNT POSITION | H AND WPINS | EV KIT FUNCTIONS |
+| - | - | - |
+| Not installed* | Not connected | Potentiometer |
+| Installed | Connected | Variable resistor |
 
 <!-- image -->
 
@@ -236,11 +236,11 @@ The MAX5474 EV kit features three switches to control the MAX5474 interface sign
 
 ## Table 5. Stand-Alone Operation for SW1, SW2, SW3 Switch Functions ( CS , U/ D , INC Signals)
 
-| SWITCH   | LOGIC- INPUT PINS   | LOGIC-INPUT PINS FUNCTION                                                                        |
-|----------|---------------------|--------------------------------------------------------------------------------------------------|
-| SW1      | CS                  | High = U1 disabled Low = U1 enabled                                                              |
-| SW2      | U/ D                | High = Increment up Low = Decrement down                                                         |
-| SW3      | INC                 | Increment if: CS = low, U/ D = high, and INC = ↓ Decrement if: CS = low, U/ D = low, and INC = ↓ |
+| SWITCH | LOGIC- INPUT PINS | LOGIC-INPUT PINS FUNCTION |
+| - | - | - |
+| SW1 | CS | High = U1 disabled Low = U1 enabled |
+| SW2 | U/ D | High = Increment up Low = Decrement down |
+| SW3 | INC | Increment if: CS = low, U/ D = high, and INC = ↓ Decrement if: CS = low, U/ D = low, and INC = ↓ |
 
 Note: For stand-alone operation:
 

@@ -21,42 +21,42 @@ The EV kit can also be used to evaluate the MAX9934F current-sense amplifier. Se
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9934TEVKIT+ | EV Kit |
 
 ## Selector Guide
 
-| PART     | GAIN      | OUTPUT   | LOGIC PIN         |
-|----------|-----------|----------|-------------------|
-| MAX9934T | 25 F A/mV | Current  | Chip-select input |
-| MAX9934F | 5 F A/mV  | Current  | Chip-select input |
+| PART | GAIN | OUTPUT | LOGIC PIN |
+| - | - | - | - |
+| MAX9934T | 25 F A/mV | Current | Chip-select input |
+| MAX9934F | 5 F A/mV | Current | Chip-select input |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     1 | 4.7 F F Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM219R71C475K  |
-| C2, C4, C5    |     3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C3            |     1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
-| C6            |     0 | Not installed, ceramic capacitor (0603)                                |
-| GND           |     2 | Black miniature PCB test points                                        |
-| GND, OUT_REF  |     2 | Black multipurpose PCB test points                                     |
-| JU1, JU2, JU3 |     3 | 2-pin headers                                                          |
-| OUT           |     1 | Red multipurpose PCB test point                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7 F F Q 10%, 16V X7R ceramic capacitor (0805) Murata GRM219R71C475K |
+| C2, C4, C5 | 3 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C3 | 1 | 0.01 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C103K |
+| C6 | 0 | Not installed, ceramic capacitor (0603) |
+| GND | 2 | Black miniature PCB test points |
+| GND, OUT_REF | 2 | Black multipurpose PCB test points |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| OUT | 1 | Red multipurpose PCB test point |
 
 UCSP is a trademark and µMAX is a registered trademark of Maxim Integrated Products, Inc.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| R1            |     1 | 10m I Q 0.1%, Q 15ppm/°C 4-terminal resistor (2512) Vishay Y14870R01000B9 |
-| R2            |     1 | 10k I Q 0.1%, Q 25ppm/°C resistor (0603) Panasonic ERA-3YEB103V           |
-| R3, R4        |     2 | 10k I Q 5% resistors (0603)                                               |
-| RS+, RS-      |     2 | White miniature PCB test points                                           |
-| U1            |     1 | Current-sense amplifier (6 UCSP K ) Maxim MAX9934TART+ (Top Mark: AAF)    |
-| U2            |     1 | Current-sense amplifier (8 F MAX M ) Maxim MAX9934TAUA+                   |
-| -             |     3 | Shunts (JU1, JU2, JU3)                                                    |
-| -             |     1 | PCB: MAX9934T EVALUATION KIT+                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 10m I Q 0.1%, Q 15ppm/°C 4-terminal resistor (2512) Vishay Y14870R01000B9 |
+| R2 | 1 | 10k I Q 0.1%, Q 25ppm/°C resistor (0603) Panasonic ERA-3YEB103V |
+| R3, R4 | 2 | 10k I Q 5% resistors (0603) |
+| RS+, RS- | 2 | White miniature PCB test points |
+| U1 | 1 | Current-sense amplifier (6 UCSP K ) Maxim MAX9934TART+ (Top Mark: AAF) |
+| U2 | 1 | Current-sense amplifier (8 F MAX M ) Maxim MAX9934TAUA+ |
+| - | 3 | Shunts (JU1, JU2, JU3) |
+| - | 1 | PCB: MAX9934T EVALUATION KIT+ |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -66,11 +66,11 @@ Maxim Integrated Products 1
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -128,10 +128,10 @@ Jumpers JU2 and JU3 enable or disable the respective amplifier's  output  by  co
 
 Table 1. U1 CS Pin Logic Input (JU2)
 
-| SHUNT POSITION   | U1 CS PIN CONNECTION        | EV KIT FUNCTION                     |
-|------------------|-----------------------------|-------------------------------------|
-| Not installed    | Pulled up to VCC through R3 | U1 output enabled                   |
-| Installed        | GND                         | U1 output disabled (high impedance) |
+| SHUNT POSITION | U1 CS PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| Not installed | Pulled up to VCC through R3 | U1 output enabled |
+| Installed | GND | U1 output disabled (high impedance) |
 
 <!-- image -->
 
@@ -145,10 +145,10 @@ The  device  provides  a  current  output  that  can  be measured  across  the  
 
 Table 2. U2 CS Pin Logic Input (JU3)
 
-| SHUNT POSITION   | U2 CS PIN CONNECTION        | EV KIT FUNCTION                     |
-|------------------|-----------------------------|-------------------------------------|
-| Not installed    | Pulled up to VCC through R4 | U2 output enabled                   |
-| Installed        | GND                         | U2 output disabled (high impedance) |
+| SHUNT POSITION | U2 CS PIN CONNECTION | EV KIT FUNCTION |
+| - | - | - |
+| Not installed | Pulled up to VCC through R4 | U2 output enabled |
+| Installed | GND | U2 output disabled (high impedance) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -184,9 +184,9 @@ Figure 4. MAX9934T EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/10 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

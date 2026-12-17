@@ -107,21 +107,21 @@ The EV kits provide jumpers (JU102, JU202, JU302) that allow the converters to o
 
 Table 1. Converter EN/UVLO Jumper (JU101, JU201, and JU301) Settings
 
-| SHUNT POSITION   | EN/UVLO PIN                                                                                             | OUTPUT                                                                    |
-|------------------|---------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------|
-| 1-2              | Connected to V IN                                                                                       | Enabled                                                                   |
-| Not installed*   | Connected to center node of respective resistive dividers (R101 and R102, R201 and R202, R301 and R302) | Enabled, UVLO level is set by the resistor- divider between V IN and SGND |
-| 2-3              | Connected to SGND                                                                                       | Disabled                                                                  |
+| SHUNT POSITION | EN/UVLO PIN | OUTPUT |
+| - | - | - |
+| 1-2 | Connected to V IN | Enabled |
+| Not installed* | Connected to center node of respective resistive dividers (R101 and R102, R201 and R202, R301 and R302) | Enabled, UVLO level is set by the resistor- divider between V IN and SGND |
+| 2-3 | Connected to SGND | Disabled |
 
 * Default position.
 
 Table 2. Mode Selection Jumper (JU102, JU202, and JU302) Settings
 
-| SHUNT POSITION   | MODE/SYNC PIN     | MODE                  |
-|------------------|-------------------|-----------------------|
-| 1-2              | Connected to V CC | DCM mode of operation |
-| 2-3              | Connected to SGND | PWM mode of operation |
-| Not installed*   | Unconnected       | PFM mode of operation |
+| SHUNT POSITION | MODE/SYNC PIN | MODE |
+| - | - | - |
+| 1-2 | Connected to V CC | DCM mode of operation |
+| 2-3 | Connected to SGND | PWM mode of operation |
+| Not installed* | Unconnected | PFM mode of operation |
 
 * Default position.
 
@@ -273,13 +273,13 @@ CONDITIONS: 1.85Ω RESISTIVE LOAD
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE             |
-|-----------------|---------------------|
-| Coilcraft       | www.coilcraft.com   |
-| Murata Americas | www.murata.com      |
-| Panasonic       | www.panasonic.com   |
-| TDK corp.       | www.tdk.com         |
-| SullinsCorp     | www.sullinscorp.com |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Coilcraft | www.coilcraft.com |
+| Murata Americas | www.murata.com |
+| Panasonic | www.panasonic.com |
+| TDK corp. | www.tdk.com |
+| SullinsCorp | www.sullinscorp.com |
 
 Note: Indicate that you are using the MAX17644A/MAX17644B/ MAX17644C when contacting these component suppliers.
 
@@ -293,10 +293,10 @@ MAX17644C, V OUT3 = 5V, 2.7A LOAD CURRENT
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
-| MAX17644AEVKIT#  | EV Kit |
-| MAX17644BEVKIT#  | EV Kit |
+| PART | TYPE |
+| - | - |
+| MAX17644AEVKIT# | EV Kit |
+| MAX17644BEVKIT# | EV Kit |
 | MAX17644C5EVKIT# | EV Kit |
 
 # Denotes RoHS compliance.
@@ -307,45 +307,45 @@ MAX17644C, V OUT3 = 5V, 2.7A LOAD CURRENT
 
 ## MAX17644 EV Kit Bill of Materials
 
-|   S.No | DESIGNATOR                               | DESCRIPTION                                                                   |   QUANITITY | MANUFACTURER PART NUMBER       |
-|--------|------------------------------------------|-------------------------------------------------------------------------------|-------------|--------------------------------|
-|      1 | C101, C201, C301                         | 47µF; 20%; 50V; Electrolytic Capacitor                                        |           3 | PANASONIC EEE-TG1H470UP        |
-|      2 | C102, C202, C302                         | 4.7µF±10%; 50V; X7R; Ceramic Capacitor (1206)                                 |           3 | MURATA GRM31CR71H475KA12       |
-|      3 | C103, C113, C203, C213, C303, C313       | 0.1µF±10%; 100V; X7R; Ceramic Capacitor (0603)                                |           6 | MURATA GRM188R72A104KA35       |
-|      4 | C104, C112, C204, C212, C304, C312       | 150pF±5%; 100V; C0G; Ceramic Capacitor (0402)                                 |           6 | TDK C1005C0G2A151J050BA        |
-|      5 | C105, C205, C305                         | 2.2µF±10%; 10V; X7R; Ceramic Capacitor (0603)                                 |           3 | MURATA GRM188R71A225KE15       |
-|      6 | C106, C206, C306                         | 5600pF±10%; 25V; X7R; Ceramic Capacitor (0402)                                |           3 | MURATA GRM155R71E562KA01       |
-|      7 | C107, C110, C207, C210, C307, C310       | 0.1µF±10%; 16V; X7R; Ceramic Capacitor (0402)                                 |           6 | TDK C1005X7R1C104K050BC        |
-|      8 | C108                                     | 47µF±10%; 10V; X7R; Ceramic Capacitor (1210)                                  |           1 | MURATA GRM32ER71A476KE15       |
-|      9 | C208, C308                               | 22µF±20%; 16V; X7R; Ceramic Capacitor (1210)                                  |           2 | TDK C3225X7R1C226M250AC        |
-|     10 | JU101, JU102, JU201, JU202, JU301, JU302 | 3-pin Header (2.54mm)                                                         |           6 | SULLINS PEC03SAAN              |
-|     11 | L101                                     | 5.6µH±20%; IRMS = 7.2A; Inductor (5.3mmx5.5mm)                                |           1 | COILCRAFT XAL5050-562ME        |
-|     12 | L201, L301                               | 8.2µH±20%; IRMS = 4.5A; Inductor (5.3mmx5.5mm)                                |           2 | COILCRAFT XAL5050-822ME        |
-|     13 | R101, R201, R301                         | 3.32MΩ ±1%; 0.063W, Resistor (0402)                                           |           3 |                                |
-|     14 | R102                                     | 1.37MΩ±1%; 0.063W, Resistor (0402)                                            |           1 |                                |
-|     15 | R103, R203, R303                         | 40.2kΩ±1%; 0.063W, Resistor (0402)                                            |           3 |                                |
-|     16 | R104, R204, R304                         | 10kΩ±1%; 0.063W, Resistor (0402)                                              |           3 |                                |
-|     17 | R105, R107, R206, R207, R306             | 0; Jumper; 0.1W, Resistor (0402)                                              |           5 |                                |
-|     18 | R202, R302                               | 825kΩ±1%; 0.063W, Resistor (0402)                                             |           2 |                                |
-|     19 | R307                                     | 200kΩ±1%; 0.063W, Resistor (0402)                                             |           1 |                                |
-|     20 | R308                                     | 44.2kΩ±1%; 0.1W, Resistor (0402)                                              |           1 |                                |
-|     21 | SU101, SU102, SU201, SU202, SU301, SU302 | Jumper Socket (2.54mm)                                                        |           6 | SULLINS STC02SYAN              |
-|     22 | U101                                     | High-Efficiency, Synchronous Step-Down DC-DC Converter (16 Pin TQFN, 3mmx3mm) |           1 | MAXIM INTEGRATED MAX17644AATE+ |
-|     23 | U201                                     | High-Efficiency, Synchronous Step-Down DC-DC Converter (16 Pin TQFN, 3mmx3mm) |           1 | MAXIM INTEGRATED MAX17644BATE+ |
-|     24 | U301                                     | High-Efficiency, Synchronous Step-Down DC-DC Converter (16 Pin TQFN, 3mmx3mm) |           1 | MAXIM INTEGRATED MAX17644CATE+ |
-|     25 | C315-C317                                | Optional: 4.7µF±10%; 50V; X7R; Ceramic Capacitor (1206)                       |           3 | MURATA GRM31CR71H475KA12       |
-|     26 | L302                                     | Optional: 15μH±20%; IRMS = 2.2A, Inductor (4mm x 4mm)                         |           1 | COILCRAFT XAL4040-153ME        |
-|     27 | C115-C117, C215-C217                     | Open: Capacitor (1210)                                                        |           0 |                                |
-|     28 | L102, L202                               | Open: Inductor (4mmx4mm)                                                      |           0 |                                |
-|     29 | C109, C209, C309                         | Open: Capacitor (1210)                                                        |           0 |                                |
-|     30 | C111, C114, C211, C214, C311, C314       | Open: Capacitor (0402)                                                        |           0 |                                |
-|     31 | R106, R108, R205, R208, R305             | Open: Resistor (0402)                                                         |           0 |                                |
+| S.No | DESIGNATOR | DESCRIPTION | QUANITITY | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C101, C201, C301 | 47µF; 20%; 50V; Electrolytic Capacitor | 3 | PANASONIC EEE-TG1H470UP |
+| 2 | C102, C202, C302 | 4.7µF±10%; 50V; X7R; Ceramic Capacitor (1206) | 3 | MURATA GRM31CR71H475KA12 |
+| 3 | C103, C113, C203, C213, C303, C313 | 0.1µF±10%; 100V; X7R; Ceramic Capacitor (0603) | 6 | MURATA GRM188R72A104KA35 |
+| 4 | C104, C112, C204, C212, C304, C312 | 150pF±5%; 100V; C0G; Ceramic Capacitor (0402) | 6 | TDK C1005C0G2A151J050BA |
+| 5 | C105, C205, C305 | 2.2µF±10%; 10V; X7R; Ceramic Capacitor (0603) | 3 | MURATA GRM188R71A225KE15 |
+| 6 | C106, C206, C306 | 5600pF±10%; 25V; X7R; Ceramic Capacitor (0402) | 3 | MURATA GRM155R71E562KA01 |
+| 7 | C107, C110, C207, C210, C307, C310 | 0.1µF±10%; 16V; X7R; Ceramic Capacitor (0402) | 6 | TDK C1005X7R1C104K050BC |
+| 8 | C108 | 47µF±10%; 10V; X7R; Ceramic Capacitor (1210) | 1 | MURATA GRM32ER71A476KE15 |
+| 9 | C208, C308 | 22µF±20%; 16V; X7R; Ceramic Capacitor (1210) | 2 | TDK C3225X7R1C226M250AC |
+| 10 | JU101, JU102, JU201, JU202, JU301, JU302 | 3-pin Header (2.54mm) | 6 | SULLINS PEC03SAAN |
+| 11 | L101 | 5.6µH±20%; IRMS = 7.2A; Inductor (5.3mmx5.5mm) | 1 | COILCRAFT XAL5050-562ME |
+| 12 | L201, L301 | 8.2µH±20%; IRMS = 4.5A; Inductor (5.3mmx5.5mm) | 2 | COILCRAFT XAL5050-822ME |
+| 13 | R101, R201, R301 | 3.32MΩ ±1%; 0.063W, Resistor (0402) | 3 |  |
+| 14 | R102 | 1.37MΩ±1%; 0.063W, Resistor (0402) | 1 |  |
+| 15 | R103, R203, R303 | 40.2kΩ±1%; 0.063W, Resistor (0402) | 3 |  |
+| 16 | R104, R204, R304 | 10kΩ±1%; 0.063W, Resistor (0402) | 3 |  |
+| 17 | R105, R107, R206, R207, R306 | 0; Jumper; 0.1W, Resistor (0402) | 5 |  |
+| 18 | R202, R302 | 825kΩ±1%; 0.063W, Resistor (0402) | 2 |  |
+| 19 | R307 | 200kΩ±1%; 0.063W, Resistor (0402) | 1 |  |
+| 20 | R308 | 44.2kΩ±1%; 0.1W, Resistor (0402) | 1 |  |
+| 21 | SU101, SU102, SU201, SU202, SU301, SU302 | Jumper Socket (2.54mm) | 6 | SULLINS STC02SYAN |
+| 22 | U101 | High-Efficiency, Synchronous Step-Down DC-DC Converter (16 Pin TQFN, 3mmx3mm) | 1 | MAXIM INTEGRATED MAX17644AATE+ |
+| 23 | U201 | High-Efficiency, Synchronous Step-Down DC-DC Converter (16 Pin TQFN, 3mmx3mm) | 1 | MAXIM INTEGRATED MAX17644BATE+ |
+| 24 | U301 | High-Efficiency, Synchronous Step-Down DC-DC Converter (16 Pin TQFN, 3mmx3mm) | 1 | MAXIM INTEGRATED MAX17644CATE+ |
+| 25 | C315-C317 | Optional: 4.7µF±10%; 50V; X7R; Ceramic Capacitor (1206) | 3 | MURATA GRM31CR71H475KA12 |
+| 26 | L302 | Optional: 15μH±20%; IRMS = 2.2A, Inductor (4mm x 4mm) | 1 | COILCRAFT XAL4040-153ME |
+| 27 | C115-C117, C215-C217 | Open: Capacitor (1210) | 0 |  |
+| 28 | L102, L202 | Open: Inductor (4mmx4mm) | 0 |  |
+| 29 | C109, C209, C309 | Open: Capacitor (1210) | 0 |  |
+| 30 | C111, C114, C211, C214, C311, C314 | Open: Capacitor (0402) | 0 |  |
+| 31 | R106, R108, R205, R208, R305 | Open: Resistor (0402) | 0 |  |
 
-| DEFAULT JUMPER TABLE   |                |
-|------------------------|----------------|
-| JUMPER                 | SHUNT POSITION |
-| JU101, JU201, JU301    | Open           |
-| JU102, JU202, JU302    | Open           |
+| DEFAULT JUMPER TABLE |  |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU101, JU201, JU301 | Open |
+| JU102, JU202, JU302 | Open |
 
 ## Evaluate: MAX17644 in 3.3V and 5V Output-Voltage Applications
 
@@ -413,9 +413,9 @@ MAX17644 EV Kits-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/www.maximintegrated.com/en/storefront/storefront.html.
 

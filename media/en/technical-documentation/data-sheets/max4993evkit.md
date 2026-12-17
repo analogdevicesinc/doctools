@@ -3,13 +3,13 @@
 
 The MAX4993 evaluation kit (EV kit) demonstrates the MAX4993 double-pole/double-throw (DPDT) analog switch featuring low on-resistance (0.3 Ω RON) and slow turn-on time for click-and-pop reduction in portable audio applications. The IC features a space-saving package, low THD+N (0.004%), and low supply current (1.2µA at 3V). The EV kit can operate from a 1.8V to 5.5V DC power supply and comes configured to operate from USB power.
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                 |
-|--------------------|-------|-----------------------------------------------------------------------------|
-| C1, C3, C4, C5, C8 |     5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K         |
-| C2                 |     1 | 10µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K           |
-| C6, C7             |     2 | 220µF ±10%, 6.3V low-ESR tantalum capacitors (D size) KEMET B45197A1227K409 |
-| FB1                |     0 | Not installed, ferrite-bead inductor-short (0603)                           |
-| GND, OUTL, OUTR    |     0 | Not installed, miniature PCB test points                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C4, C5, C8 | 5 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C2 | 1 | 10µF ±10%, 10V X7R ceramic capacitor (0805) Murata GRM21BR71A106K |
+| C6, C7 | 2 | 220µF ±10%, 6.3V low-ESR tantalum capacitors (D size) KEMET B45197A1227K409 |
+| FB1 | 0 | Not installed, ferrite-bead inductor-short (0603) |
+| GND, OUTL, OUTR | 0 | Not installed, miniature PCB test points |
 
 <!-- image -->
 
@@ -25,30 +25,30 @@ The MAX4993 evaluation kit (EV kit) demonstrates the MAX4993 double-pole/double-
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX4993EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                    |
-|---------------|-------|----------------------------------------------------------------|
-| JU1, JU2, JU3 |     3 | 3-pin headers                                                  |
-| JU4, JU5      |     2 | 2-pin headers                                                  |
-| OUT           |     1 | Stereo headphone jack (3.5mm)                                  |
-| R1-R4         |     4 | 0 Ω ±5% resistors (1206)                                       |
-| R5, R7        |     2 | 330 Ω ±5% resistors (0603)                                     |
-| R6, R8        |     2 | 150 Ω ±5% resistors (0603)                                     |
-| U1            |     1 | DPDT audio switch (10 UTQFN) Maxim MAX4993EVB+ (Top Mark: AAF) |
-| USB           |     1 | USB type-B right-angle receptacle                              |
-| -             |     5 | Shunts (JU1-JU5)                                               |
-| -             |     1 | PCB: MAX4993 Evaluation Kit+                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2, JU3 | 3 | 3-pin headers |
+| JU4, JU5 | 2 | 2-pin headers |
+| OUT | 1 | Stereo headphone jack (3.5mm) |
+| R1-R4 | 4 | 0 Ω ±5% resistors (1206) |
+| R5, R7 | 2 | 330 Ω ±5% resistors (0603) |
+| R6, R8 | 2 | 150 Ω ±5% resistors (0603) |
+| U1 | 1 | DPDT audio switch (10 UTQFN) Maxim MAX4993EVB+ (Top Mark: AAF) |
+| USB | 1 | USB type-B right-angle receptacle |
+| - | 5 | Shunts (JU1-JU5) |
+| - | 1 | PCB: MAX4993 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| KEMET Corp.                            | 864-963-6300 | www.kemet.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| KEMET Corp. | 864-963-6300 | www.kemet.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX4993 when contacting these suppliers.
@@ -96,10 +96,10 @@ Jumper JU1 provides two options for powering the MAX4993 VCC supply input. VCC c
 
 ## Table 1. Power Supply Configuration (JU1)
 
-| SHUNT POSITION   | VCC PIN CONNECTION   | MAX4993 VCC POWER                                                       |
-|------------------|----------------------|-------------------------------------------------------------------------|
-| 1-2*             | +5V bus              | Connect a powered USB cable to receptacle USB. VCC set to 5V USB power. |
-| 2-3              | VIN PCB pad          | User-provided DC power supply. VCC range: 1.8V to 5.5V.                 |
+| SHUNT POSITION | VCC PIN CONNECTION | MAX4993 VCC POWER |
+| - | - | - |
+| 1-2* | +5V bus | Connect a powered USB cable to receptacle USB. VCC set to 5V USB power. |
+| 2-3 | VIN PCB pad | User-provided DC power supply. VCC range: 1.8V to 5.5V. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -115,19 +115,19 @@ Jumper JU3 configures the MAX4993 enable input, EN . The EN signal can also be d
 
 Table 2. Digital Control Configuration (JU2)
 
-| SHUNT POSITION   | CB PIN                  | SWITCH POSITION                                     |
-|------------------|-------------------------|-----------------------------------------------------|
-| 1-2*             | Connected to VCC        | NO_                                                 |
-| 2-3              | Connected to GND        | NC_                                                 |
-| -                | Connected to CB PCB pad | Driven by external controller. Remove capacitor C8. |
+| SHUNT POSITION | CB PIN | SWITCH POSITION |
+| - | - | - |
+| 1-2* | Connected to VCC | NO_ |
+| 2-3 | Connected to GND | NC_ |
+| - | Connected to CB PCB pad | Driven by external controller. Remove capacitor C8. |
 
 Table 3. Switch Enable Configuration (JU3)
 
-| SHUNT POSITION   | EN PIN                  | SWITCH ENABLE                  |
-|------------------|-------------------------|--------------------------------|
-| 1-2              | Connected to VCC        | Switches set to high impedance |
-| 2-3*             | Connected to GND        | Switches enabled               |
-| -                | Connected to EN PCB pad | Driven by external controller  |
+| SHUNT POSITION | EN PIN | SWITCH ENABLE |
+| - | - | - |
+| 1-2 | Connected to VCC | Switches set to high impedance |
+| 2-3* | Connected to GND | Switches enabled |
+| - | Connected to EN PCB pad | Driven by external controller |
 
 <!-- image -->
 

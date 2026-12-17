@@ -118,46 +118,46 @@ When  reconfiguring  the  EV  kit's  switching  frequency, it  may  be  necessar
 
 ## Table 1. Default Setting of MAX17558 EV kit
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                                            |
-|----------|------------------|---------------------------------------------------------------------|
-| JU1      | Unconnected      | Configure controller 1 and controller 2 180° out-of-phase operation |
-| JU2      | 1-2              | Select 75mV current-limit threshold                                 |
-| JU3      | 1-2              | Select the PWM mode of operation                                    |
-| JU4      | Unconnected      | Enable controller 1                                                 |
-| JU5      | Unconnected      | Enable controller 2                                                 |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Unconnected | Configure controller 1 and controller 2 180° out-of-phase operation |
+| JU2 | 1-2 | Select 75mV current-limit threshold |
+| JU3 | 1-2 | Select the PWM mode of operation |
+| JU4 | Unconnected | Enable controller 1 |
+| JU5 | Unconnected | Enable controller 2 |
 
 ## Table 2. Enable Control (JU4, JU5)
 
-| JUMPER   | SHUNT POSITION   | EN                                              | MAX17558 OUTPUT                                                     |
-|----------|------------------|-------------------------------------------------|---------------------------------------------------------------------|
-| JU4      | Not installed    | Unconnected                                     | Enabled                                                             |
-| JU4      | 1-2              | Connected to the midpoint of input UVLO divider | Enabled, UVLO level is set by the resistor divider from VIN to GND. |
-| JU4      | 2-3              | Connected to GND                                | Disabled                                                            |
-| JU5      | Not installed    | Unconnected                                     | Enabled                                                             |
-| JU5      | 1-2              | Connected to the midpoint of input UVLO divider | Enabled, UVLO level is set by the resistor divider from VIN to GND. |
-| JU5      | 2-3              | Connected to GND                                | Disabled                                                            |
+| JUMPER | SHUNT POSITION | EN | MAX17558 OUTPUT |
+| - | - | - | - |
+| JU4 | Not installed | Unconnected | Enabled |
+| JU4 | 1-2 | Connected to the midpoint of input UVLO divider | Enabled, UVLO level is set by the resistor divider from VIN to GND. |
+| JU4 | 2-3 | Connected to GND | Disabled |
+| JU5 | Not installed | Unconnected | Enabled |
+| JU5 | 1-2 | Connected to the midpoint of input UVLO divider | Enabled, UVLO level is set by the resistor divider from VIN to GND. |
+| JU5 | 2-3 | Connected to GND | Disabled |
 
 ## Table 3. Mode Selection (JU3)
 
-| SHUNT POSITION   | SKIP PIN                                    | LIGHT-LOAD OPERATING MODE   |
-|------------------|---------------------------------------------|-----------------------------|
-| 1-2              | Connected to VCCINT                         | PWM mode                    |
-| 2-3              | Connected to VCCINT through a 100K resistor | DCM mode                    |
+| SHUNT POSITION | SKIP PIN | LIGHT-LOAD OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to VCCINT | PWM mode |
+| 2-3 | Connected to VCCINT through a 100K resistor | DCM mode |
 
 ## Table 4. Phase-Shift Selection (JU1)
 
-| SHUNT POSITION   | SEL_PH PIN          | PHASE-SHIFT   |
-|------------------|---------------------|---------------|
-| 1-2              | Connected to VCCINT | 0°            |
-| Not installed    | Unconnected         | 180°          |
+| SHUNT POSITION | SEL_PH PIN | PHASE-SHIFT |
+| - | - | - |
+| 1-2 | Connected to VCCINT | 0° |
+| Not installed | Unconnected | 180° |
 
 ## Table 5. Peak Current-Limit Threshold Selection (JU2)
 
-| SHUT POSITION   | ILIM Pin            | PEAK CURRENT LIMIT THRESHOLD   |
-|-----------------|---------------------|--------------------------------|
-| 1-2             | Connected to VCCINT | 75mV                           |
-| Not installed   | Unconnected         | 50mV                           |
-| 2-3             | Connected to GND    | 30mV                           |
+| SHUT POSITION | ILIM Pin | PEAK CURRENT LIMIT THRESHOLD |
+| - | - | - |
+| 1-2 | Connected to VCCINT | 75mV |
+| Not installed | Unconnected | 50mV |
+| 2-3 | Connected to GND | 30mV |
 
 │
 
@@ -195,16 +195,16 @@ Evaluates: MAX17558
 
 ## Component Suppliers
 
-| SUPPLIER                        | WEBSITE                      |
-|---------------------------------|------------------------------|
-| Wurth Elektronik                | www.we-online.com            |
-| Renesas Electronics             | am.renesas.com               |
-| Murata Americas                 | www.murata.com               |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Wurth Elektronik | www.we-online.com |
+| Renesas Electronics | am.renesas.com |
+| Murata Americas | www.murata.com |
 | Panasonic Electronic Components | www.panasonic.com/industrial |
-| Vishay Dale                     | www.vishay.com               |
-| TDK Corp.                       | www.tdk.com                  |
-| Rubycon Corp.                   | www.rubycon.com              |
-| TT Electronics/Welwyn           | www.welwyn-tt.com            |
+| Vishay Dale | www.vishay.com |
+| TDK Corp. | www.tdk.com |
+| Rubycon Corp. | www.rubycon.com |
+| TT Electronics/Welwyn | www.welwyn-tt.com |
 
 Note: Indicate that you are using the MAX17558 when contacting these component suppliers.
 
@@ -218,8 +218,8 @@ See the following links for component information, PCB layout diagrams, and sche
 
 ## Ordering Information
 
-| PART             | TYPE   |
-|------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17558DPEVKIT# | EV kit |
 
 #Denotes RoHS compliant.
@@ -234,9 +234,9 @@ Evaluates: MAX17558
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -248,51 +248,51 @@ Evaluates: MAX17558
 
 EMK107B7105KA
 
-| Designation        |   Qty | Description                                                                                                              |
-|--------------------|-------|--------------------------------------------------------------------------------------------------------------------------|
-| C1                 |     1 | 150uF,80V Panasonic Electronic EEV-FK1K151Q                                                                              |
-| C2-C9,             |     8 | CAP CER 4.7UF 80V 10% X7R 1210 Murata GRM32ER71K475ME14                                                                  |
-| C10, C11, C14, C15 |     4 | 180uF,6.3V RUBYCON 6SW180M                                                                                               |
-| C12, C13, C16, C17 |     4 | 10uF,10V,X7R,1210,10% Murata GRM32DR71A106KA01                                                                           |
-| C18                |     1 | 1uF,100V,X7R,0805,10% TDK C2012X7S2A105K125                                                                              |
-| C19, C31, C32      |     3 | CAP CER 1UF 16V 10% X7R 0603 KEMET C0603C105K4RAC /MURATA GRM188R71C105KA12/TDK C1608X7R1C105K/TAIYO YUDEN EMK107B7105KA |
-| C20                |     1 | 10uF,10V,X7R,0805,10% Murata GRM188R71C153KA01                                                                           |
-| C21                |     1 | 0.015uF,10V(16V),10%,X7R, 0603 Murata GRM188R71C153KA01                                                                  |
-| C22                |     1 | 0.012uF,10V(16V),10%,X7R, 0603 Murata GRM188R71C123KA01                                                                  |
-| C23                |     1 | 120pF,50V,COG,10%,0603 KEMET C0603C121K5GAC                                                                              |
-| C24-C27            |     4 | 1nF,16V,X7R,0603,10% Murata GRM188R71C102KA01                                                                            |
-| C28                |     1 | 1uF,100V,X7R,1206,10% MURATA GRM31CR72A105KA01L/TDK C3216X7R2A105K160                                                    |
-| C29                |     1 | 0.22uF,25V,X7R,0603,10% KEMET C0603C224K3RAC/ MURATA GRM188R71E224KA88/                                                  |
-| C30                |     1 | 10UF,10V,X7R,10%,1206 Murata GRM31CR71A106KA01L                                                                          |
-| R1,R2              |     2 | 5mΩ, 1.5W,1%,2010 TT Electronics LRMAT2010-R005F                                                                         |
-| R3, R5, R10,R11    |     4 | 0Ω ±1% resistor (0603)                                                                                                   |
-| R6,R15             |     2 | 100KΩ ±1% resistor (0603)                                                                                                |
+| Designation | Qty | Description |
+| - | - | - |
+| C1 | 1 | 150uF,80V Panasonic Electronic EEV-FK1K151Q |
+| C2-C9, | 8 | CAP CER 4.7UF 80V 10% X7R 1210 Murata GRM32ER71K475ME14 |
+| C10, C11, C14, C15 | 4 | 180uF,6.3V RUBYCON 6SW180M |
+| C12, C13, C16, C17 | 4 | 10uF,10V,X7R,1210,10% Murata GRM32DR71A106KA01 |
+| C18 | 1 | 1uF,100V,X7R,0805,10% TDK C2012X7S2A105K125 |
+| C19, C31, C32 | 3 | CAP CER 1UF 16V 10% X7R 0603 KEMET C0603C105K4RAC /MURATA GRM188R71C105KA12/TDK C1608X7R1C105K/TAIYO YUDEN EMK107B7105KA |
+| C20 | 1 | 10uF,10V,X7R,0805,10% Murata GRM188R71C153KA01 |
+| C21 | 1 | 0.015uF,10V(16V),10%,X7R, 0603 Murata GRM188R71C153KA01 |
+| C22 | 1 | 0.012uF,10V(16V),10%,X7R, 0603 Murata GRM188R71C123KA01 |
+| C23 | 1 | 120pF,50V,COG,10%,0603 KEMET C0603C121K5GAC |
+| C24-C27 | 4 | 1nF,16V,X7R,0603,10% Murata GRM188R71C102KA01 |
+| C28 | 1 | 1uF,100V,X7R,1206,10% MURATA GRM31CR72A105KA01L/TDK C3216X7R2A105K160 |
+| C29 | 1 | 0.22uF,25V,X7R,0603,10% KEMET C0603C224K3RAC/ MURATA GRM188R71E224KA88/ |
+| C30 | 1 | 10UF,10V,X7R,10%,1206 Murata GRM31CR71A106KA01L |
+| R1,R2 | 2 | 5mΩ, 1.5W,1%,2010 TT Electronics LRMAT2010-R005F |
+| R3, R5, R10,R11 | 4 | 0Ω ±1% resistor (0603) |
+| R6,R15 | 2 | 100KΩ ±1% resistor (0603) |
 
-| R7                                                                            |   1 | 32.4KΩ ±1% resistor (0603)                                                                            |
-|-------------------------------------------------------------------------------|-----|-------------------------------------------------------------------------------------------------------|
-| R8                                                                            |   1 | 8.06K Ω ±1% resistor (0603)                                                                           |
-| R9,R12                                                                        |   2 | 1Ω ±1% resistor (0603)                                                                                |
-| R13, R22, R24, R29, R31, R32                                                  |   6 | 0Ω ±1% resistor (0603)                                                                                |
-| R14                                                                           |   1 | 53.6KΩ ±1% resistor (0603)                                                                            |
-| R20,R21                                                                       |   2 | 10KΩ ±1% resistor (0603)                                                                              |
-| R25                                                                           |   1 | 69.8KΩ ±1% resistor (0603)                                                                            |
-| R26                                                                           |   1 | 22.1Ω ±1% resistor (0603)                                                                             |
-| R27                                                                           |   1 | 324KΩ ±1% resistor (0603)                                                                             |
-| R28                                                                           |   1 | 49.9KΩ ±1% resistor (0603)                                                                            |
-| R33                                                                           |   1 | 2.2Ω ±1% resistor (0603)                                                                              |
-| L1,L2                                                                         |   2 | 2.2μH, 11.5A Inductor , Wurth Electronics 7447709002                                                  |
-| L3                                                                            |   1 | 100μH, 0.19A Inductor , COIL CRAFT LPS3015-104MR                                                      |
-| Q1, Q3, Q5, Q7                                                                |   4 | 60V, 25A N-Channel MOSFET (LFPAK) Renesas RJK0651DPB-00#J5                                            |
-| Q2, Q4, Q6, Q8                                                                |   4 | 60V, 45A MOSFET (LFPAK) Renesas RJK0653DPB-00#J5                                                      |
-| D1,D2                                                                         |   2 | 100V Schottky Diode (POWERDI 123) Diodes Incorporated DFLS 1100-7                                     |
-| U1                                                                            |   1 | Wide 4.5V to 60V Input, Dual Output, Step-Down DC-DC Controller (32 TQFN-EP) Maxim                    |
-| U2                                                                            |   1 | ULTRA-SMALL; HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER WITH 22uA NO-LOAD SUPPLY CURRENT; |
-| EN1, EN2, GND, VIN, PGND, VOUT, PGND3, PGOOD1, PGOOD2, TRACK1, TRACK2, VCCINT |  12 | 20G tinned copper Bus wire formed into 'U' shaped loops (0.25' off the PC board)                      |
-| JU1                                                                           |   1 | 2-pin header ( 0.1' pitch)                                                                            |
-| JU2, JU3,JU4,JU5                                                              |   4 | 3-pin header ( 0.1' pitch) Sullins PREC003SAAN-RC                                                     |
-| VIN,PGND,VOUT1,PGND,VOUT2,PGND                                                |   6 | Non -Insulate Jack Keystone Electronics 575-4                                                         |
-| C33, C34                                                                      |   2 | OPEN                                                                                                  |
-| R4, R16-R19, R23, R30                                                         |   7 | OPEN                                                                                                  |
+| R7 | 1 | 32.4KΩ ±1% resistor (0603) |
+| - | - | - |
+| R8 | 1 | 8.06K Ω ±1% resistor (0603) |
+| R9,R12 | 2 | 1Ω ±1% resistor (0603) |
+| R13, R22, R24, R29, R31, R32 | 6 | 0Ω ±1% resistor (0603) |
+| R14 | 1 | 53.6KΩ ±1% resistor (0603) |
+| R20,R21 | 2 | 10KΩ ±1% resistor (0603) |
+| R25 | 1 | 69.8KΩ ±1% resistor (0603) |
+| R26 | 1 | 22.1Ω ±1% resistor (0603) |
+| R27 | 1 | 324KΩ ±1% resistor (0603) |
+| R28 | 1 | 49.9KΩ ±1% resistor (0603) |
+| R33 | 1 | 2.2Ω ±1% resistor (0603) |
+| L1,L2 | 2 | 2.2μH, 11.5A Inductor , Wurth Electronics 7447709002 |
+| L3 | 1 | 100μH, 0.19A Inductor , COIL CRAFT LPS3015-104MR |
+| Q1, Q3, Q5, Q7 | 4 | 60V, 25A N-Channel MOSFET (LFPAK) Renesas RJK0651DPB-00#J5 |
+| Q2, Q4, Q6, Q8 | 4 | 60V, 45A MOSFET (LFPAK) Renesas RJK0653DPB-00#J5 |
+| D1,D2 | 2 | 100V Schottky Diode (POWERDI 123) Diodes Incorporated DFLS 1100-7 |
+| U1 | 1 | Wide 4.5V to 60V Input, Dual Output, Step-Down DC-DC Controller (32 TQFN-EP) Maxim |
+| U2 | 1 | ULTRA-SMALL; HIGH-EFFICIENCY; SYNCHRONOUS STEP-DOWN DC-DC CONVERTER WITH 22uA NO-LOAD SUPPLY CURRENT; |
+| EN1, EN2, GND, VIN, PGND, VOUT, PGND3, PGOOD1, PGOOD2, TRACK1, TRACK2, VCCINT | 12 | 20G tinned copper Bus wire formed into 'U' shaped loops (0.25' off the PC board) |
+| JU1 | 1 | 2-pin header ( 0.1' pitch) |
+| JU2, JU3,JU4,JU5 | 4 | 3-pin header ( 0.1' pitch) Sullins PREC003SAAN-RC |
+| VIN,PGND,VOUT1,PGND,VOUT2,PGND | 6 | Non -Insulate Jack Keystone Electronics 575-4 |
+| C33, C34 | 2 | OPEN |
+| R4, R16-R19, R23, R30 | 7 | OPEN |
 
 <!-- image -->
 

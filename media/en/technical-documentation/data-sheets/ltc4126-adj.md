@@ -35,17 +35,17 @@ The  constant-current  constant-voltage  Li-Ion  battery charger has automatic r
 
 The small package and minimal external component count make the LTC4126-ADJ and its variants suitable for hearing aid applications and other low power portable devices. See the chart below.
 
-| PARAMETER           | PARAMETER           | LTC4126-ADJ   | LTC4126-10   | LTC4126       |
-|---------------------|---------------------|---------------|--------------|---------------|
-| Charge Current      | Charge Current      | Programmable  | 10mA         | 7.5mA         |
-| Charge Timer        | Charge Timer        | 6 Hours       | 3 Hours      | 6 Hours       |
-| Charge Voltage      | Charge Voltage      | 4.2V          | 4.1V/4.2V    | 4.2V/4.35V    |
-| EN Pin Polarity     | EN Pin Polarity     | Active High   | Active Low   | Active High   |
-| EN Pin Pull-Up      | EN Pin Pull-Up      | N/A           | 1MΩ          | N/A           |
-| NTC Upper Threshold | NTC Upper Threshold | 76.5% of V CC | 62% of V CC  | 76.5% of V CC |
-| V LOBAT3            | V LOBAT3            | 3.2V          | 3.5V         | 3.2V          |
-| DC/DC Mode 3        | Threshold           | 1.1V          | 1.05V        | 1.1V          |
-| DC/DC Mode 3        | Timing              | 110ms         | 1.7s         | 110ms         |
+| PARAMETER | PARAMETER | LTC4126-ADJ | LTC4126-10 | LTC4126 |
+| - | - | - | - | - |
+| Charge Current | Charge Current | Programmable | 10mA | 7.5mA |
+| Charge Timer | Charge Timer | 6 Hours | 3 Hours | 6 Hours |
+| Charge Voltage | Charge Voltage | 4.2V | 4.1V/4.2V | 4.2V/4.35V |
+| EN Pin Polarity | EN Pin Polarity | Active High | Active Low | Active High |
+| EN Pin Pull-Up | EN Pin Pull-Up | N/A | 1MΩ | N/A |
+| NTC Upper Threshold | NTC Upper Threshold | 76.5% of V CC | 62% of V CC | 76.5% of V CC |
+| V LOBAT3 | V LOBAT3 | 3.2V | 3.5V | 3.2V |
+| DC/DC Mode 3 | Threshold | 1.1V | 1.05V | 1.1V |
+| DC/DC Mode 3 | Timing | 110ms | 1.7s | 110ms |
 
 All registered trademarks and trademarks are the property of their respective owners.
 
@@ -57,26 +57,26 @@ Top and Bottom View of the IC with Complete Application Circuit
 
 (Notes 1, 2)
 
-| Input Supply Voltages                                                                     |
-|-------------------------------------------------------------------------------------------|
-| V CC ........................................................... -0.3V to 6V              |
-| ACIN ..........................................................-10V to 6V                 |
-| ACIN - V CC Differential ...........................-16V to 0.3V                          |
-| Input/Output Currents                                                                     |
-| I ACIN ................................................................ 200mA             |
-| I OUT ................................................................. -60mA             |
-| BAT .............................................................. -0.3V to 6V            |
-| PBEN , NTC, EN, PROG.........................-0.3V to [Max (V CC , BAT) + 0.3V]           |
-| CHRG ........................................................... -0.3V to 6V              |
-| Operating Junction Temperature Range...-20°C to 85°C                                      |
+| Input Supply Voltages |
+| - |
+| V CC ........................................................... -0.3V to 6V |
+| ACIN ..........................................................-10V to 6V |
+| ACIN - V CC Differential ...........................-16V to 0.3V |
+| Input/Output Currents |
+| I ACIN ................................................................ 200mA |
+| I OUT ................................................................. -60mA |
+| BAT .............................................................. -0.3V to 6V |
+| PBEN , NTC, EN, PROG.........................-0.3V to [Max (V CC , BAT) + 0.3V] |
+| CHRG ........................................................... -0.3V to 6V |
+| Operating Junction Temperature Range...-20°C to 85°C |
 | Storage Temperature Range .................. -40°C to 125°C Maximum Reflow (Package Body) |
-| Temperature..........................................................260°C                |
+| Temperature..........................................................260°C |
 
 ## ORDER INFORMATION
 
-| TAPE AND REEL PART NUMBER   | PART MARKING*   | FINISH CODE   | PAD FINISH   | PACKAGE** TYPE                             |   MSL RATING | TEMPERATURE RANGE   |
-|-----------------------------|-----------------|---------------|--------------|--------------------------------------------|--------------|---------------------|
-| LTC4126EV-ADJ#TRPBF         | LHNJ            | e4            | Au (RoHS)    | LQFN (Laminate Package with QFN Footprint) |            3 | -20°C to 85°C       |
+| TAPE AND REEL PART NUMBER | PART MARKING* | FINISH CODE | PAD FINISH | PACKAGE** TYPE | MSL RATING | TEMPERATURE RANGE |
+| - | - | - | - | - | - | - |
+| LTC4126EV-ADJ#TRPBF | LHNJ | e4 | Au (RoHS) | LQFN (Laminate Package with QFN Footprint) | 3 | -20°C to 85°C |
 
 Consult Marketing for parts specified with wider operating temperature ranges. *Device temperature grade is identified by a label on the shipping container . Parts ending with PBF are RoHS and WEEE compliant. **The LTC4126-ADJ package dimension is 2mm × 2mm × 0.74mm compared to a standard QFN package dimension of 2mm × 2mm × 0.75mm.
 
@@ -88,17 +88,17 @@ Tape and reel specifications. Some packages are available in 500 unit reels thro
 
 The l denotes the specifications which apply over the specified operating temperature range, otherwise specifications are at T A  = 25°C (Notes 2, 3). V ACIN  = V CC  = 5V, V BAT  = 3.8V, unless otherwise noted.
 
-| SYMBOL   | PARAMETER              | CONDITIONS                                                      |   MIN |   TYP |   MAX | UNITS   |
-|----------|------------------------|-----------------------------------------------------------------|-------|-------|-------|---------|
-| V CC     | Input Voltage Range    |                                                                 |   2.7 |       |   5.5 | V       |
-| V BAT    | Battery Voltage Range  | Charging                                                        |   2.7 |       |  4.25 | V       |
-|          |                        | Not Charging, DC/DC On                                          |   3.1 |       |  4.25 | V       |
-| I VCC    | V CC Quiescent Current | Charging Done, DC/DC Off, V NTC > V DIS                         |       |    50 |    80 | µA      |
-|          |                        | Charging Done, DC/DC Off, V NTC < V DIS                         |       |    42 |    70 | µA      |
-| I BATQ   | BAT Quiescent Current  | Charging Done, DC/DC Off, V BAT = 4.25V                         |       |     4 |     8 | µA      |
-|          |                        | V ACIN = V CC = 0, DC/DC On, I OUT = 0                          |       |    37 |    75 | µA      |
-|          |                        | V ACIN = V CC = 0, DC/DC Off                                    |       |     5 |    10 | µA      |
-|          |                        | V ACIN = V CC = 0, Battery Disconnected (V BAT < V DISCONNECT ) |       |     0 |   0.1 | µA      |
+| SYMBOL | PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| V CC | Input Voltage Range |  | 2.7 |  | 5.5 | V |
+| V BAT | Battery Voltage Range | Charging | 2.7 |  | 4.25 | V |
+|  |  | Not Charging, DC/DC On | 3.1 |  | 4.25 | V |
+| I VCC | V CC Quiescent Current | Charging Done, DC/DC Off, V NTC > V DIS |  | 50 | 80 | µA |
+|  |  | Charging Done, DC/DC Off, V NTC < V DIS |  | 42 | 70 | µA |
+| I BATQ | BAT Quiescent Current | Charging Done, DC/DC Off, V BAT = 4.25V |  | 4 | 8 | µA |
+|  |  | V ACIN = V CC = 0, DC/DC On, I OUT = 0 |  | 37 | 75 | µA |
+|  |  | V ACIN = V CC = 0, DC/DC Off |  | 5 | 10 | µA |
+|  |  | V ACIN = V CC = 0, Battery Disconnected (V BAT < V DISCONNECT ) |  | 0 | 0.1 | µA |
 
 ## PIN CONFIGURATION
 
@@ -106,69 +106,69 @@ The l denotes the specifications which apply over the specified operating temper
 
 <!-- image -->
 
-| SYMBOL                    | PARAMETER                                                                          | CONDITIONS                                                                | CONDITIONS                | MIN                       | TYP                       | MAX                       | UNITS                     |
-|---------------------------|------------------------------------------------------------------------------------|---------------------------------------------------------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
-| AC Rectification          | AC Rectification                                                                   | AC Rectification                                                          | AC Rectification          | AC Rectification          | AC Rectification          | AC Rectification          | AC Rectification          |
-| V CC(HIGH)                | V CC High Voltage Limit                                                            | V CC Rising                                                               |                           | 5.25                      | 5.5                       | 5.75                      | V                         |
-| V CC(LOW)                 | V CC Low Voltage Limit                                                             | V CC Falling                                                              |                           | 4.75                      | 5                         | 5.25                      | V                         |
-| V CC(LOW)                 | ACIN to V CC Voltage Drop                                                          | 7.5mA from ACIN to V CC                                                   |                           |                           | 0.6                       |                           | V                         |
-| Battery Charger           | Battery Charger                                                                    | Battery Charger                                                           | Battery Charger           | Battery Charger           | Battery Charger           | Battery Charger           | Battery Charger           |
-| V CHG                     | Battery Charge Voltage                                                             |                                                                           | l                         | 4.158                     | 4.200                     | 4.242                     | V                         |
-| I CHG                     | Battery Charge Current                                                             | R PROG = 0Ω                                                               | l                         | 47 40                     | 50 50                     | 53 60                     | mA mA                     |
-| I CHG                     | Battery Charge Current                                                             | R PROG = 107kΩ                                                            | l                         | 0.76                      | 1.01                      | 1.26                      | mA                        |
-| I CHG                     | Battery Charge Current                                                             | R PROG = 0Ω to 107kΩ, As a Percentage of Typical Value                    | l                         | 75                        | 100                       | 125                       | %                         |
-| ∆V UVLO                   | V CC -to-V BAT Differential Undervoltage Lockout Threshold (Indicated at ACPR Pin) | V CC Falling V CC Rising                                                  |                           | 9 55                      | 27 80                     | 45 105                    | mV mV                     |
-| ∆V UVCL                   | V CC -to-V BAT Differential Undervoltage Current Limit Threshold Voltage           | I BAT = 0.9 • I CHG I BAT = 0.1 • I CHG                                   |                           |                           | 200 120                   |                           | mV mV                     |
-| I DUVCL                   | Charge Current Threshold for DUVCL Fault Indication                                | (V CC - V BAT ) Falling (V CC - V BAT ) Rising                            |                           |                           | 40 60                     |                           | % %                       |
-| V RECHRG                  | Recharge Battery Threshold Voltage                                                 | As a Percentage of V CHG                                                  |                           | 96.5                      | 97.5                      | 98.5                      | %                         |
-| t TERMINATE               | Safety Timer Termination Period                                                    | Timer Starts at the Beginning of the Charge Cycle, V CC > (V BAT + 100mV) |                           | 5.1                       | 6                         | 6.9                       | hours                     |
-| f SLOW                    | Slow Blink Frequency                                                               |                                                                           |                           |                           | 1.14                      |                           | Hz                        |
-| f FAST                    | Fast Blink Frequency                                                               |                                                                           |                           |                           | 4.58                      |                           | Hz                        |
-| V COLD                    | Cold Temperature Fault Threshold Voltage                                           | Rising Threshold Voltage                                                  |                           | 75.0                      | 76.5                      | 78                        | %V CC                     |
-| V COLD                    | Cold Temperature Fault Threshold Voltage                                           | Hysteresis                                                                |                           |                           | 1.5                       |                           | %V CC                     |
-| V HOT                     | Hot Temperature Fault Threshold Voltage                                            | Falling Threshold Voltage                                                 |                           | 33.4                      | 34.9                      | 36.4                      | %V CC                     |
-| V HOT                     | Hot Temperature Fault Threshold Voltage                                            | Hysteresis                                                                |                           |                           | 1.5                       |                           | %V CC                     |
-| V DIS                     | NTC Disable Threshold Voltage                                                      |                                                                           |                           |                           | 150                       | 250                       | mV                        |
-| I NTC                     | NTC Leakage Current                                                                | V NTC = 2.5V                                                              |                           | -100                      |                           | 100                       | nA                        |
-| I NTC                     | NTC Leakage Current                                                                | V NTC = 0V                                                                |                           |                           | -150                      |                           | nA                        |
-| Step-Down DC/DC Regulator | Step-Down DC/DC Regulator                                                          | Step-Down DC/DC Regulator                                                 | Step-Down DC/DC Regulator | Step-Down DC/DC Regulator | Step-Down DC/DC Regulator | Step-Down DC/DC Regulator | Step-Down DC/DC Regulator |
-| V OUT                     | DC/DC Regulator Output Voltage                                                     | V BAT > V LOBAT1 or V DISCONNECT < V BAT < V LOBAT2 , I OUT = 0           | l                         | 1.16                      | 1.2                       | 1.24                      | V                         |
-| V OUT                     | DC/DC Regulator Output Voltage                                                     | V LOBAT2 < V BAT < V LOBAT1 , I OUT = 0                                   |                           |                           | V BAT /3                  |                           | V                         |
-| V LOBAT1                  | Low Battery Alert 1 Threshold                                                      | V BAT Falling                                                             | l                         | 3.52                      | 3.6                       | 3.68                      | V                         |
-| V LOBAT1                  | Low Battery Alert 1 Threshold                                                      | Hysteresis                                                                |                           |                           | 100                       |                           | mV                        |
-| V LOBAT2                  | Low Battery Alert 2 Threshold                                                      | V BAT Falling                                                             | l                         | 3.22                      | 3.3                       | 3.38                      | V                         |
-| V LOBAT2                  | Low Battery Alert 2 Threshold                                                      | Hysteresis                                                                |                           |                           | 100                       |                           | mV                        |
-| V LOBAT3                  | Low Battery Alert 3 Threshold                                                      | V BAT Falling                                                             | l                         | 3.12                      | 3.2                       | 3.28                      | V                         |
-| V LOBAT3                  | Low Battery Alert 3 Threshold                                                      | Hysteresis                                                                |                           |                           | 100                       |                           | mV                        |
-| V DISCONNECT              | Low Battery Disconnect Threshold Voltage                                           | V BAT Falling                                                             | l                         | 2.93                      | 3                         | 3.07                      | V                         |
-| f SW                      | DC/DC Switching Frequency                                                          | 3:1 Mode (V BAT > V LOBAT2 )                                              | l l                       | 40                        | 50                        | 60                        | kHz kHz                   |
-| R                         | Effective Open-Loop Output Resistance (Note                                        | 2:1 Mode (V BAT < V LOBAT2 ) 4) V = 3.5V, I = 3mA                         |                           | 60                        | 75 4.6                    | 90 6.5                    | Ω                         |
+| SYMBOL | PARAMETER | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| AC Rectification | AC Rectification | AC Rectification | AC Rectification | AC Rectification | AC Rectification | AC Rectification | AC Rectification |
+| V CC(HIGH) | V CC High Voltage Limit | V CC Rising |  | 5.25 | 5.5 | 5.75 | V |
+| V CC(LOW) | V CC Low Voltage Limit | V CC Falling |  | 4.75 | 5 | 5.25 | V |
+| V CC(LOW) | ACIN to V CC Voltage Drop | 7.5mA from ACIN to V CC |  |  | 0.6 |  | V |
+| Battery Charger | Battery Charger | Battery Charger | Battery Charger | Battery Charger | Battery Charger | Battery Charger | Battery Charger |
+| V CHG | Battery Charge Voltage |  | l | 4.158 | 4.200 | 4.242 | V |
+| I CHG | Battery Charge Current | R PROG = 0Ω | l | 47 40 | 50 50 | 53 60 | mA mA |
+| I CHG | Battery Charge Current | R PROG = 107kΩ | l | 0.76 | 1.01 | 1.26 | mA |
+| I CHG | Battery Charge Current | R PROG = 0Ω to 107kΩ, As a Percentage of Typical Value | l | 75 | 100 | 125 | % |
+| ∆V UVLO | V CC -to-V BAT Differential Undervoltage Lockout Threshold (Indicated at ACPR Pin) | V CC Falling V CC Rising |  | 9 55 | 27 80 | 45 105 | mV mV |
+| ∆V UVCL | V CC -to-V BAT Differential Undervoltage Current Limit Threshold Voltage | I BAT = 0.9 • I CHG I BAT = 0.1 • I CHG |  |  | 200 120 |  | mV mV |
+| I DUVCL | Charge Current Threshold for DUVCL Fault Indication | (V CC - V BAT ) Falling (V CC - V BAT ) Rising |  |  | 40 60 |  | % % |
+| V RECHRG | Recharge Battery Threshold Voltage | As a Percentage of V CHG |  | 96.5 | 97.5 | 98.5 | % |
+| t TERMINATE | Safety Timer Termination Period | Timer Starts at the Beginning of the Charge Cycle, V CC > (V BAT + 100mV) |  | 5.1 | 6 | 6.9 | hours |
+| f SLOW | Slow Blink Frequency |  |  |  | 1.14 |  | Hz |
+| f FAST | Fast Blink Frequency |  |  |  | 4.58 |  | Hz |
+| V COLD | Cold Temperature Fault Threshold Voltage | Rising Threshold Voltage |  | 75.0 | 76.5 | 78 | %V CC |
+| V COLD | Cold Temperature Fault Threshold Voltage | Hysteresis |  |  | 1.5 |  | %V CC |
+| V HOT | Hot Temperature Fault Threshold Voltage | Falling Threshold Voltage |  | 33.4 | 34.9 | 36.4 | %V CC |
+| V HOT | Hot Temperature Fault Threshold Voltage | Hysteresis |  |  | 1.5 |  | %V CC |
+| V DIS | NTC Disable Threshold Voltage |  |  |  | 150 | 250 | mV |
+| I NTC | NTC Leakage Current | V NTC = 2.5V |  | -100 |  | 100 | nA |
+| I NTC | NTC Leakage Current | V NTC = 0V |  |  | -150 |  | nA |
+| Step-Down DC/DC Regulator | Step-Down DC/DC Regulator | Step-Down DC/DC Regulator | Step-Down DC/DC Regulator | Step-Down DC/DC Regulator | Step-Down DC/DC Regulator | Step-Down DC/DC Regulator | Step-Down DC/DC Regulator |
+| V OUT | DC/DC Regulator Output Voltage | V BAT > V LOBAT1 or V DISCONNECT < V BAT < V LOBAT2 , I OUT = 0 | l | 1.16 | 1.2 | 1.24 | V |
+| V OUT | DC/DC Regulator Output Voltage | V LOBAT2 < V BAT < V LOBAT1 , I OUT = 0 |  |  | V BAT /3 |  | V |
+| V LOBAT1 | Low Battery Alert 1 Threshold | V BAT Falling | l | 3.52 | 3.6 | 3.68 | V |
+| V LOBAT1 | Low Battery Alert 1 Threshold | Hysteresis |  |  | 100 |  | mV |
+| V LOBAT2 | Low Battery Alert 2 Threshold | V BAT Falling | l | 3.22 | 3.3 | 3.38 | V |
+| V LOBAT2 | Low Battery Alert 2 Threshold | Hysteresis |  |  | 100 |  | mV |
+| V LOBAT3 | Low Battery Alert 3 Threshold | V BAT Falling | l | 3.12 | 3.2 | 3.28 | V |
+| V LOBAT3 | Low Battery Alert 3 Threshold | Hysteresis |  |  | 100 |  | mV |
+| V DISCONNECT | Low Battery Disconnect Threshold Voltage | V BAT Falling | l | 2.93 | 3 | 3.07 | V |
+| f SW | DC/DC Switching Frequency | 3:1 Mode (V BAT > V LOBAT2 ) | l l | 40 | 50 | 60 | kHz kHz |
+| R | Effective Open-Loop Output Resistance (Note | 2:1 Mode (V BAT < V LOBAT2 ) 4) V = 3.5V, I = 3mA |  | 60 | 75 4.6 | 90 6.5 | Ω |
 
 ## ELECTRICAL CHARACTERISTICS
 
 The l denotes the specifications which apply over the specified operating junction temperature range, otherwise specifications are at T A  = 25°C (Notes 2, 3). V ACIN  = V CC  = 5V, V BAT  = 3.8V, unless otherwise noted.
 
-| SYMBOL                                 | PARAMETER                              | CONDITIONS      |    | MIN         |   TYP |   MAX | UNITS   |
-|----------------------------------------|----------------------------------------|-----------------|----|-------------|-------|-------|---------|
-| I LIM                                  | OUT Current Limit                      | V OUT = 0V      |    |             |    80 |       | mA      |
-| Pushbutton Pin ( PBEN )                | Pushbutton Pin ( PBEN )                |                 |    |             |       |       |         |
-| V IL                                   | Logic Low Input Voltage                |                 | l  |             |       |   0.4 | V       |
-| V IH                                   | Logic High Input Voltage               |                 | l  | 1.1         |       |       | V       |
-| R PU                                   | Pull-up Resistance to BAT              | V PBEN < V IL   |    |             |     4 |       | MΩ      |
-| I IH                                   | Logic High Input Leakage               | V PBEN = V BAT  |    |             |     0 |   0.1 | μA      |
-| t DBL                                  | Debounce Time Low                      |                 |    | 348         |   425 |   503 | ms      |
-| t DBH                                  | Debounce Time High                     |                 |    | 23          |    43 |    63 | ms      |
-| EN Pin                                 | EN Pin                                 |                 |    |             |       |       |         |
-| V IL                                   | Logic Low Input Voltage                |                 | l  |             |       |   0.4 | V       |
-| V IH                                   | Logic High Input Voltage               |                 | l  | 1.1         |       |       | V       |
-| I IL                                   | Logic Low Input Leakage                |                 |    |             |     0 |     1 | μA      |
-| I IH                                   | Logic High Input Leakage               |                 |    |             |     0 |     1 | μA      |
-| Logic Output Pins (STAT1, STAT2, ACPR) | Logic Output Pins (STAT1, STAT2, ACPR) |                 |    |             |       |       |         |
-| V OL                                   | Logic Low Output Voltage               | 100μA into Pin  |    |             |       |   0.2 | V       |
-| V OH                                   | Logic High Output Voltage              | 25μA out of Pin |    | V OUT - 0.2 |       |       | V       |
-| Open-Drain Output ( CHRG )             | Open-Drain Output ( CHRG )             |                 |    |             |       |       |         |
-|                                        | Pin Leakage Current                    | V CHRG = 5V     |    |             |     0 |   0.5 | μA      |
-|                                        | Pin Pull-Down Current                  | V CHRG = 400mV  |    | 200         |   300 |   450 | μA      |
+| SYMBOL | PARAMETER | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| I LIM | OUT Current Limit | V OUT = 0V |  |  | 80 |  | mA |
+| Pushbutton Pin ( PBEN ) | Pushbutton Pin ( PBEN ) |  |  |  |  |  |  |
+| V IL | Logic Low Input Voltage |  | l |  |  | 0.4 | V |
+| V IH | Logic High Input Voltage |  | l | 1.1 |  |  | V |
+| R PU | Pull-up Resistance to BAT | V PBEN < V IL |  |  | 4 |  | MΩ |
+| I IH | Logic High Input Leakage | V PBEN = V BAT |  |  | 0 | 0.1 | μA |
+| t DBL | Debounce Time Low |  |  | 348 | 425 | 503 | ms |
+| t DBH | Debounce Time High |  |  | 23 | 43 | 63 | ms |
+| EN Pin | EN Pin |  |  |  |  |  |  |
+| V IL | Logic Low Input Voltage |  | l |  |  | 0.4 | V |
+| V IH | Logic High Input Voltage |  | l | 1.1 |  |  | V |
+| I IL | Logic Low Input Leakage |  |  |  | 0 | 1 | μA |
+| I IH | Logic High Input Leakage |  |  |  | 0 | 1 | μA |
+| Logic Output Pins (STAT1, STAT2, ACPR) | Logic Output Pins (STAT1, STAT2, ACPR) |  |  |  |  |  |  |
+| V OL | Logic Low Output Voltage | 100μA into Pin |  |  |  | 0.2 | V |
+| V OH | Logic High Output Voltage | 25μA out of Pin |  | V OUT - 0.2 |  |  | V |
+| Open-Drain Output ( CHRG ) | Open-Drain Output ( CHRG ) |  |  |  |  |  |  |
+|  | Pin Leakage Current | V CHRG = 5V |  |  | 0 | 0.5 | μA |
+|  | Pin Pull-Down Current | V CHRG = 400mV |  | 200 | 300 | 450 | μA |
 
 Note 1: Stresses beyond those listed under Absolute Maximum Ratings may cause permanent damage to the device. Exposure to any Absolute Maximum Rating condition for extended periods may affect device reliability and lifetime.
 
@@ -680,12 +680,12 @@ are 0Ω and 107kΩ, respectively. Examples of R PROG  and I CHG  are listed in T
 
 Table 1. I CHG  vs R PROG
 
-|   R PROG (kΩ) |   I CHG (mA) |
-|---------------|--------------|
-|             0 |           50 |
-|          8.87 |           10 |
-|          52.3 |            2 |
-|           107 |            1 |
+| R PROG (kΩ) | I CHG (mA) |
+| - | - |
+| 0 | 50 |
+| 8.87 | 10 |
+| 52.3 | 2 |
+| 107 | 1 |
 
 As soon as the voltage at the V CC  pin rises 80mV (typical) above the BAT pin voltage, the charger attempts to charge the battery and a new charge cycle is initiated. A 6-hour charge termination timer starts at the beginning of this new charge cycle. When the V CC -to-BAT differential voltage rises above 154mV (typical), the charger enters constant-current (CC) mode and charges the battery at the full programmed current. When the BAT pin approaches the  final  charge  voltage,  the  charger  enters  constantvoltage (CV) mode and the charge current begins to drop. The charge current continues to drop while the BAT pin voltage is maintained at the proper charge voltage. This state of CC/CV charging is indicated by a slow blinking LED (typically 1.14Hz) at the CHRG pin.
 
@@ -721,13 +721,13 @@ The  status  of  the  battery  charger  is  indicated  via  the open-drain CHRG 
 
 Table 2. Charger Status Indication
 
-| CHRG                |   ACPR | STAT1   | STAT2   | STATUS                                                                 |
-|---------------------|--------|---------|---------|------------------------------------------------------------------------|
-| Hi-Impedance        |      0 | X       | X       | Not Charging, No Power, STAT pins indicate Battery Level (see Table 3) |
-| Pulled LOW          |      1 | 0       | 0       | Done Charging                                                          |
-| Blink Slow (1.14Hz) |      1 | 0       | 1       | Charging                                                               |
-| Blink Fast (4.58Hz) |      1 | 1       | 0       | Temperature Fault/Bad Battery                                          |
-| Blink Fast (4.58Hz) |      1 | 1       | 1       | Differential Undervoltage Current Limit (DUVCL)                        |
+| CHRG | ACPR | STAT1 | STAT2 | STATUS |
+| - | - | - | - | - |
+| Hi-Impedance | 0 | X | X | Not Charging, No Power, STAT pins indicate Battery Level (see Table 3) |
+| Pulled LOW | 1 | 0 | 0 | Done Charging |
+| Blink Slow (1.14Hz) | 1 | 0 | 1 | Charging |
+| Blink Fast (4.58Hz) | 1 | 1 | 0 | Temperature Fault/Bad Battery |
+| Blink Fast (4.58Hz) | 1 | 1 | 1 | Differential Undervoltage Current Limit (DUVCL) |
 
 ## OPERATION
 
@@ -795,13 +795,13 @@ The  LTC4126-ADJ  is  equipped  with  a  battery  voltage monitor which reports 
 
 Table 3. Battery Level Indication
 
-|   ACPR | STAT1   | STAT2   | STATUS                                             |
-|--------|---------|---------|----------------------------------------------------|
-|      0 | 0       | 0       | V BAT < 3.2V, Low Battery Alert 3                  |
-|      0 | 0       | 1       | 3.2V < V BAT < 3.3V                                |
-|      0 | 1       | 0       | 3.3V < V BAT < 3.6V                                |
-|      0 | 1       | 1       | V BAT > 3.6V                                       |
-|      1 | X       | X       | Power Available, STAT Pins Indicate Charger Status |
+| ACPR | STAT1 | STAT2 | STATUS |
+| - | - | - | - |
+| 0 | 0 | 0 | V BAT < 3.2V, Low Battery Alert 3 |
+| 0 | 0 | 1 | 3.2V < V BAT < 3.3V |
+| 0 | 1 | 0 | 3.3V < V BAT < 3.6V |
+| 0 | 1 | 1 | V BAT > 3.6V |
+| 1 | X | X | Power Available, STAT Pins Indicate Charger Status |
 
 ## Battery Disconnect/Ship Mode
 
@@ -987,26 +987,26 @@ To ensure optimum performance from the LTC4126-ADJ, use the components listed in
 
 Table 4. Recommended Components for the Receiver Shown in Figure 7
 
-| ITEM   | PART DESCRIPTION                          | MANUFACTURER/PART NUMBER        |
-|--------|-------------------------------------------|---------------------------------|
-| L RX   | Receive Coil, 13µH, 10mm                  | Wurth 760308101208              |
-| C RX   | Capacitor , C0G, 33nF, ±5%, 50V, 0805 or  | TDK C2012C0G1H333J125AA         |
-|        | Capacitor , C0G, 33nF, ±5%, 50V, 1206     | Murata GCM3195C1H333JA16D       |
-| C OUT  | Capacitor , X5R, 2.2uF , ±10%, 6.3V, 0402 | Murata GRM155R60J225KE95D       |
-| D1     | LED, 620nm, Red, 0603, SMD                | Rohm Semiconductor SML-311UTT86 |
+| ITEM | PART DESCRIPTION | MANUFACTURER/PART NUMBER |
+| - | - | - |
+| L RX | Receive Coil, 13µH, 10mm | Wurth 760308101208 |
+| C RX | Capacitor , C0G, 33nF, ±5%, 50V, 0805 or | TDK C2012C0G1H333J125AA |
+|  | Capacitor , C0G, 33nF, ±5%, 50V, 1206 | Murata GCM3195C1H333JA16D |
+| C OUT | Capacitor , X5R, 2.2uF , ±10%, 6.3V, 0402 | Murata GRM155R60J225KE95D |
+| D1 | LED, 620nm, Red, 0603, SMD | Rohm Semiconductor SML-311UTT86 |
 
 Table 5. Recommended Components for the Transmitter Shown in Figure 7
 
-| ITEM   | PART DESCRIPTION                                          | MANUFACTURER/PART NUMBER   |
-|--------|-----------------------------------------------------------|----------------------------|
-| L TX   | Transmit Coil, 7.5µH, 28mm × 15mm                         | Wurth 760308103206         |
-| C TX1  | Capacitor , C0G, 33nF, ±5%, 50V, 0805                     | TDK C2012C0G1H333J125AA    |
-| C TX2  | Capacitor , C0G, 1nF, ±5%, 50V, 0603                      | TDK C1608C0G1H102J080AA    |
-| M1     | MOSFET, N-CH 20V, 6A, SOT-23-3                            | Vishay Si2312CDS-T1-GE3    |
-| R SET  | Resistor , 205kΩ, ±1%, 1/16W, 0402                        | Vishay CRCW0402205KFKED    |
-| U1     | IC, Voltage Controlled Silicon Oscillator , 2mm × 3mm DFN | Analog Devices LTC6990IDCB |
-| C1     | Capacitor , X5R, 4.7μF, ±20%, 6.3V, 0402                  | TDK C1005X5R0J475M         |
-| C2     | Capacitor , X5R, 100μF, ±20%, 6.3V, 1206                  | Murata GRM31CR60J107ME39L  |
+| ITEM | PART DESCRIPTION | MANUFACTURER/PART NUMBER |
+| - | - | - |
+| L TX | Transmit Coil, 7.5µH, 28mm × 15mm | Wurth 760308103206 |
+| C TX1 | Capacitor , C0G, 33nF, ±5%, 50V, 0805 | TDK C2012C0G1H333J125AA |
+| C TX2 | Capacitor , C0G, 1nF, ±5%, 50V, 0603 | TDK C1608C0G1H102J080AA |
+| M1 | MOSFET, N-CH 20V, 6A, SOT-23-3 | Vishay Si2312CDS-T1-GE3 |
+| R SET | Resistor , 205kΩ, ±1%, 1/16W, 0402 | Vishay CRCW0402205KFKED |
+| U1 | IC, Voltage Controlled Silicon Oscillator , 2mm × 3mm DFN | Analog Devices LTC6990IDCB |
+| C1 | Capacitor , X5R, 4.7μF, ±20%, 6.3V, 0402 | TDK C1005X5R0J475M |
+| C2 | Capacitor , X5R, 100μF, ±20%, 6.3V, 1206 | Murata GRM31CR60J107ME39L |
 
 ## COMPONENT SELECTION FOR CHRG STATUS INDICATOR
 
@@ -1014,10 +1014,10 @@ The LED connected at the CHRG pin  is  powered  by  a  300µA (typical)  pull-do
 
 Table 6. Recommended LEDs
 
-| MANUFACTURER/ PART NUMBER        | PART DESCRIPTION           |
-|----------------------------------|----------------------------|
+| MANUFACTURER/ PART NUMBER | PART DESCRIPTION |
+| - | - |
 | Rohm Semiconductor, SML-311UTT86 | LED, 620nm, RED, 0603, SMD |
-| Lite-On Inc., LTST-C193KRKT-5A   | LED, RED, 0603, SMT        |
+| Lite-On Inc., LTST-C193KRKT-5A | LED, RED, 0603, SMT |
 
 ## Temperature Qualified Charging
 
@@ -1099,15 +1099,15 @@ Wireless 10mA Li-Ion Battery Charger (4.2V) Tuned at 204kHz with Pushbutton Enab
 
 ## RELATED PARTS
 
-| PART NUMBER         | DESCRIPTION                                                            | COMMENTS                                                                                                                                                                                                                                                |
-|---------------------|------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| LTC4120             | 400mA Wireless Power Receiver Buck Battery Charger                     | Wireless 1 to 2 Cell Li-Ion Charger , 400mA Charge Current, Dynamic Harmonization Control, Wide Input Range: 12.5V to 40V, 16-Lead 3mm × 3mm QFN Package                                                                                                |
-| LTC4123             | Low Power Wireless Charger for Hearing Aids                            | Wireless Single NiMH Charger , Integrated Rectifier with Overvoltage Limit, 25mA Charge Current, Zn-Air Detect, Temperature Compensated Charge Voltage, 6-Lead 2mm × 2mm DFN Package                                                                    |
-| LTC4124             | 100mA Wireless Li-Ion Charger with Low Battery Disconnect              | Wireless Single Li-Ion Charger with PowerPath ™ , Pin-Selectable Charge Current: 10mA/25mA/50mA/100mA, Pin-Selectable Charge Voltage: 4.0V/4.1V/4.2V/4.35V, 12- Lead 2mm × 2mm QFN Package                                                              |
-| LTC4125             | 5W Auto Resonant Wireless Power Transmitter                            | Monolithic Auto Resonant Full Bridge Driver , Transmit Power Automatically Adjusts to Receiver Load, Foreign Object Detection, Wide Operating Switching Frequency Range: 50kHz to 250kHz, Input Voltage Range 3V to 5.5V, 20-Lead 4mm × 5mm QFN Package |
-| LTC4126/ LTC4126-10 | 7.5mA/10mA Wireless Li-Ion Charger with 1.2V Step-Down DC/DC Converter | Wireless Single Li-Ion Charger , Integrated Rectifier with Overvoltage Limit, 7.5mA/10mA Charge Current, Pin Selectable Float Voltages (LTC4126: 4.2V, 4.35V/LTC4126-10: 4.1V, 4.2V), 12-Lead 2mm × 2mm QFN Package                                     |
-| LTC6990             | TimerBlox: Voltage Controlled Silicon Oscillator                       | Fixed-Frequency or Voltage-Controlled Operation, Frequency Range of 488Hz to 2MHz, Low-Profile SOT-23 and 2mm × 3mm DFN Packages                                                                                                                        |
-| LTC6992             | TimerBlox: Voltage Controlled Pulse-Width Modulator (PWM)              | Pulse Width Modulation by 0V to 1V Analog Input, Frequency Range of 3.81Hz to 1MHz, Low-Profile SOT-23 and 2mm × 3mm DFN Packages                                                                                                                       |
+| PART NUMBER | DESCRIPTION | COMMENTS |
+| - | - | - |
+| LTC4120 | 400mA Wireless Power Receiver Buck Battery Charger | Wireless 1 to 2 Cell Li-Ion Charger , 400mA Charge Current, Dynamic Harmonization Control, Wide Input Range: 12.5V to 40V, 16-Lead 3mm × 3mm QFN Package |
+| LTC4123 | Low Power Wireless Charger for Hearing Aids | Wireless Single NiMH Charger , Integrated Rectifier with Overvoltage Limit, 25mA Charge Current, Zn-Air Detect, Temperature Compensated Charge Voltage, 6-Lead 2mm × 2mm DFN Package |
+| LTC4124 | 100mA Wireless Li-Ion Charger with Low Battery Disconnect | Wireless Single Li-Ion Charger with PowerPath ™ , Pin-Selectable Charge Current: 10mA/25mA/50mA/100mA, Pin-Selectable Charge Voltage: 4.0V/4.1V/4.2V/4.35V, 12- Lead 2mm × 2mm QFN Package |
+| LTC4125 | 5W Auto Resonant Wireless Power Transmitter | Monolithic Auto Resonant Full Bridge Driver , Transmit Power Automatically Adjusts to Receiver Load, Foreign Object Detection, Wide Operating Switching Frequency Range: 50kHz to 250kHz, Input Voltage Range 3V to 5.5V, 20-Lead 4mm × 5mm QFN Package |
+| LTC4126/ LTC4126-10 | 7.5mA/10mA Wireless Li-Ion Charger with 1.2V Step-Down DC/DC Converter | Wireless Single Li-Ion Charger , Integrated Rectifier with Overvoltage Limit, 7.5mA/10mA Charge Current, Pin Selectable Float Voltages (LTC4126: 4.2V, 4.35V/LTC4126-10: 4.1V, 4.2V), 12-Lead 2mm × 2mm QFN Package |
+| LTC6990 | TimerBlox: Voltage Controlled Silicon Oscillator | Fixed-Frequency or Voltage-Controlled Operation, Frequency Range of 488Hz to 2MHz, Low-Profile SOT-23 and 2mm × 3mm DFN Packages |
+| LTC6992 | TimerBlox: Voltage Controlled Pulse-Width Modulator (PWM) | Pulse Width Modulation by 0V to 1V Analog Input, Frequency Range of 3.81Hz to 1MHz, Low-Profile SOT-23 and 2mm × 3mm DFN Packages |
 
 <!-- image -->
 

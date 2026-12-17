@@ -9,29 +9,29 @@ The MAX606 EV kit can also be used to evaluate the MAX607, which operates at 500
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| C1            |     1 | 2.2µF, 10V ceramic capacitor Taiyo Yuden LMK212BJ225MG-T |
-| C2            |     1 | 4.7µF, 16V ceramic capacitor Taiyo Yuden EMK316BJ475ML-T |
-| C4            |     1 | 0.01µF ceramic capacitor                                 |
-| C5            |     1 | 0.1µF ceramic capacitor                                  |
-| C6*           |     1 | 22µF, 16V tantalum capacitor                             |
-| L1            |     1 | 5µH, 1A inductor Sumida CLS62B-5R0                       |
-| D1            |     1 | Schottky diode Zetex ZHCS1000                            |
-| R1            |     1 | 1M Ω , 5% resistor                                       |
-| JU1           |     1 | 2-pin header                                             |
-| None          |     1 | Shunt                                                    |
-| U1            |     1 | MAX606EUA (8-pin µMAX)                                   |
-| None          |     1 | MAX606 PC board                                          |
-| C3, R2, R3    |     0 | Not installed                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF, 10V ceramic capacitor Taiyo Yuden LMK212BJ225MG-T |
+| C2 | 1 | 4.7µF, 16V ceramic capacitor Taiyo Yuden EMK316BJ475ML-T |
+| C4 | 1 | 0.01µF ceramic capacitor |
+| C5 | 1 | 0.1µF ceramic capacitor |
+| C6* | 1 | 22µF, 16V tantalum capacitor |
+| L1 | 1 | 5µH, 1A inductor Sumida CLS62B-5R0 |
+| D1 | 1 | Schottky diode Zetex ZHCS1000 |
+| R1 | 1 | 1M Ω , 5% resistor |
+| JU1 | 1 | 2-pin header |
+| None | 1 | Shunt |
+| U1 | 1 | MAX606EUA (8-pin µMAX) |
+| None | 1 | MAX606 PC board |
+| C3, R2, R3 | 0 | Not installed |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Sumida      | 847-956-0666 | 847-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Sumida | 847-956-0666 | 847-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
-| Zetex       | 516-543-7100 | 516-864-7630 |
+| Zetex | 516-543-7100 | 516-864-7630 |
 
 Note: Please indicate that you are using the MAX606 when contacting the above component suppliers.
 
@@ -49,9 +49,9 @@ Note: Please indicate that you are using the MAX606 when contacting the above co
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART        | TEMP. RANGE   | IC PACKAGE   |
-|-------------|---------------|--------------|
-| MAX606EVKIT | 0°C to +70°C  | 8 µMAX       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX606EVKIT | 0°C to +70°C | 8 µMAX |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -79,13 +79,13 @@ The 2-pin header JU1 selects the shutdown mode for the MAX606 and JU2 selects th
 
 ## Table 1.  Jumper Functions
 
-| JUMPER   | STATE                | FUNCTION                                                                                         |
-|----------|----------------------|--------------------------------------------------------------------------------------------------|
-| JU1      | Open                 | SHDN pin connected to GND through a 1M Ω resistor. MAX606 in shutdown mode, V OUT = V IN - V D . |
-| JU1      | Closed*              | SHDN pin connected to VIN. MAX606 enabled, V OUT = 5V.                                           |
-| JU2      | 1-2* (default trace) | FB pin connected to VIN. V OUT = 5V.                                                             |
-| JU2      | 2-3                  | FB pin connected to GND. V OUT = 12V.                                                            |
-| JU2      | Open                 | FB pin connected to resistor- divider R2 and R3, for adjustable output voltage.                  |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | Open | SHDN pin connected to GND through a 1M Ω resistor. MAX606 in shutdown mode, V OUT = V IN - V D . |
+| JU1 | Closed* | SHDN pin connected to VIN. MAX606 enabled, V OUT = 5V. |
+| JU2 | 1-2* (default trace) | FB pin connected to VIN. V OUT = 5V. |
+| JU2 | 2-3 | FB pin connected to GND. V OUT = 12V. |
+| JU2 | Open | FB pin connected to resistor- divider R2 and R3, for adjustable output voltage. |
 
 Figure 1.  MAX606 EV Kit Schematic
 

@@ -25,32 +25,32 @@ Features
 
 ## Ordering Information
 
-| PART             | TYPE                    |
-|------------------|-------------------------|
+| PART | TYPE |
+| - | - |
 | MAXQUSBJTAG-KIT# | MAXQ USB-to-JTAG EV Kit |
 
 #Denotes a RoHS-compliant device that may include lead that is exempt under the RoHS requirements.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                          |
-|---------------|-------|------------------------------------------------------|
-| C1, C2, C3    |     3 | 0.1 F F -20%/+80%, 16V capaci- tors (0603)           |
-| C4            |     1 | 1 F F Q 10%, 6.3V capacitor (0603)                   |
-| C5            |     1 | 4.7 F F Q 20%, 6.3V capacitor (0603)                 |
-| D1            |     1 | Green surface-mount LED Lite-On IT LTST-C190GKT      |
-| D2            |     1 | Red surface-mount LED Lite-On IT LTST-C190CKT        |
-| J1            |     0 | Not populated                                        |
-| J2            |     1 | 2 x 5, 0.100in-spaced header (JTAG) Molex 90131-0125 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 0.1 F F -20%/+80%, 16V capaci- tors (0603) |
+| C4 | 1 | 1 F F Q 10%, 6.3V capacitor (0603) |
+| C5 | 1 | 4.7 F F Q 20%, 6.3V capacitor (0603) |
+| D1 | 1 | Green surface-mount LED Lite-On IT LTST-C190GKT |
+| D2 | 1 | Red surface-mount LED Lite-On IT LTST-C190CKT |
+| J1 | 0 | Not populated |
+| J2 | 1 | 2 x 5, 0.100in-spaced header (JTAG) Molex 90131-0125 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| J3            |     1 | USB mini-B connector Hirose Electric UX60-MB-5ST                         |
-| R1, R2        |     2 | 680 I Q 5%, 1/10W resistors (0603)                                       |
-| U1            |     1 | Low-power LCD microcontroller (56 TQFN-EP*) Maxim MAXQ2000-RBX+          |
-| U2            |     1 | FTDI USB-to-UART converter FTDI FT232RL                                  |
-| U3            |     1 | LDO linear voltage regulator (+2.5V output) (6 SOT23) Maxim MAX6329ZLUT+ |
-| -             |     1 | PCB: MAXQUSBJTAGEVKIT#, REV B/REV C                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3 | 1 | USB mini-B connector Hirose Electric UX60-MB-5ST |
+| R1, R2 | 2 | 680 I Q 5%, 1/10W resistors (0603) |
+| U1 | 1 | Low-power LCD microcontroller (56 TQFN-EP*) Maxim MAXQ2000-RBX+ |
+| U2 | 1 | FTDI USB-to-UART converter FTDI FT232RL |
+| U3 | 1 | LDO linear voltage regulator (+2.5V output) (6 SOT23) Maxim MAX6329ZLUT+ |
+| - | 1 | PCB: MAXQUSBJTAGEVKIT#, REV B/REV C |
 
 ## MAXQ USB-to-JTAG Evaluation Kit
 
@@ -76,17 +76,17 @@ IAR Embedded Workbench is a registered trademark of IAR Systems AB.
 
 ## Table 1. USB-to-JTAG Interface Pin Definitions
 
-| HEADER PIN   | PIN NAME   | DESCRIPTION                                                                         |
-|--------------|------------|-------------------------------------------------------------------------------------|
-| 1            | TCK        | JTAG interface: test clock                                                          |
-| 2, 10        | GND        | Ground                                                                              |
-| 3            | TDO        | JTAG interface: test data out                                                       |
-| 4            | VREF       | Not connected on this design. JTAG pins are driven at a fixed +3.3V level.          |
-| 5            | TMS        | JTAG interface: test mode select                                                    |
-| 6            | RST        | Active-low reset                                                                    |
-| 7            | KEY        | No connection. This pin can be removed/cut to fit JTAG cables that have been keyed. |
-| 8            | VP50       | Connected to the USB VBUS supply on this design.                                    |
-| 9            | TDI        | JTAG interface: test data in                                                        |
+| HEADER PIN | PIN NAME | DESCRIPTION |
+| - | - | - |
+| 1 | TCK | JTAG interface: test clock |
+| 2, 10 | GND | Ground |
+| 3 | TDO | JTAG interface: test data out |
+| 4 | VREF | Not connected on this design. JTAG pins are driven at a fixed +3.3V level. |
+| 5 | TMS | JTAG interface: test mode select |
+| 6 | RST | Active-low reset |
+| 7 | KEY | No connection. This pin can be removed/cut to fit JTAG cables that have been keyed. |
+| 8 | VP50 | Connected to the USB VBUS supply on this design. |
+| 9 | TDI | JTAG interface: test data in |
 
 supply voltage is also provided at pin 8 (VP50) on the outgoing  JTAG  interface  connector,  which  allows  the EV kit on the other end of the JTAG connector cable to also power itself from the USB bus supply if configured to do so.
 
@@ -167,10 +167,10 @@ Figure 9. MAXQ USB-to-JTAG EV Kit Schematic (Rev B/Rev C)
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                     | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------|-----------------|
-|                 0 | 3/10            | Initial release                 | -               |
-|                 1 | 11/10           | Updated the General Description | 1               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/10 | Initial release | - |
+| 1 | 11/10 | Updated the General Description | 1 |
 
 <!-- image -->
 

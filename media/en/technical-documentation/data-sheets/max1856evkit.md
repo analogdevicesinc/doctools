@@ -5,15 +5,15 @@ The MAX1856 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The MAX1856 EV kit switching frequency is set at 250kHz but can range from 100kHz to 500kHz or may be driven by an external clock. The MAX1856 EV kit demonstrates low quiescent current and high efficiency (over 80%). The MAX1856 comes in the 10-pin µMAX package.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1            |     1 | 22µF, 100V aluminum electrolytic capacitor (8 x 11.5) Sanyo 100MV22AX   |
-| C2            |     1 | 100µF, 35V aluminum electrolytic capacitor (8 x 11.5) Sanyo 35MV100AX   |
-| C3, C4        |     2 | 10µF ± 10%, 25V X5R ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM |
-| C5            |     1 | 100pF ± 10%, 200V COG ceramic capacitor (0805) Murata GRM40COG101K200   |
-| C6, C7        |     0 | Not installed                                                           |
-| C8            |     1 | 470pF ± 10%, 200V X7R ceramic capacitor (0805) Murata GRM40X7R471K200   |
-| C9            |     1 | 1µF ± 10%, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMK316BJ105KL   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 22µF, 100V aluminum electrolytic capacitor (8 x 11.5) Sanyo 100MV22AX |
+| C2 | 1 | 100µF, 35V aluminum electrolytic capacitor (8 x 11.5) Sanyo 35MV100AX |
+| C3, C4 | 2 | 10µF ± 10%, 25V X5R ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM |
+| C5 | 1 | 100pF ± 10%, 200V COG ceramic capacitor (0805) Murata GRM40COG101K200 |
+| C6, C7 | 0 | Not installed |
+| C8 | 1 | 470pF ± 10%, 200V X7R ceramic capacitor (0805) Murata GRM40X7R471K200 |
+| C9 | 1 | 1µF ± 10%, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMK316BJ105KL |
 
 <!-- image -->
 
@@ -35,21 +35,21 @@ VOUT1 = -72V at 100mA VOUT2 = -24V at 400mA
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1856EVKIT | 0°C to +70°C | 10 µMAX      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1856EVKIT | 0°C to +70°C | 10 µMAX |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| C10, C13      |     2 | 1000pF ± 5%, 50V NP0 ceramic capacitors (0805) AVX 0805-5A-102-JAT-2A              |
-|               |       | 1µF ± 10%, 10V X7R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG              |
-| C12           |     1 | 2.2µF ± 10%, 10V ceramic capacitor (1206) Murata GRM42-6X7R225K010AD               |
-| D1            |     1 | 1A, 400V, ultra-fast-recovery diode (SMB) Central Semiconductor Corp CMR1U-04      |
-| D2            |     0 | Not installed                                                                      |
-| D3            |     1 | 1A, 200V, ultra-fast-recovery diode (SMB) Central Semiconductor Corp CMR1U-02      |
-| T1            |     1 | 22µH, 1:2:2:2, 6.7A transformer Coiltronics CTX01-14853 or ICE Components ICA-0635 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10, C13 | 2 | 1000pF ± 5%, 50V NP0 ceramic capacitors (0805) AVX 0805-5A-102-JAT-2A |
+|  |  | 1µF ± 10%, 10V X7R ceramic capacitor (0805) Taiyo Yuden LMK212BJ105KG |
+| C12 | 1 | 2.2µF ± 10%, 10V ceramic capacitor (1206) Murata GRM42-6X7R225K010AD |
+| D1 | 1 | 1A, 400V, ultra-fast-recovery diode (SMB) Central Semiconductor Corp CMR1U-04 |
+| D2 | 0 | Not installed |
+| D3 | 1 | 1A, 200V, ultra-fast-recovery diode (SMB) Central Semiconductor Corp CMR1U-02 |
+| T1 | 1 | 22µH, 1:2:2:2, 6.7A transformer Coiltronics CTX01-14853 or ICE Components ICA-0635 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -61,41 +61,41 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| N1            |     1 | 3.8A, 55V, N-channel MOSFET (SOT223) International Rectifier IRLL2705              |
-| R1            |     1 | 200 Ω ± 5% resistor (2512)                                                         |
-| R2, R3        |     0 | Not installed                                                                      |
-| R4, R5        |     2 | 10 Ω ± 5% resistors (1206)                                                         |
-| R6            |     1 | 0.033 Ω ± 1% resistor (2010) IRC LRC-LRF2010-01-R033-F or Dale WSL 2010 0.033 Ω 1% |
-| R7            |     1 | 100 Ω ± 5% resistor (0805)                                                         |
-| R8            |     1 | 200k Ω ± 1% resistor (0805)                                                        |
-| R9            |     1 | 5.11k Ω ± 1% resistor (0805)                                                       |
-| R10           |     1 | 681k Ω ± 1% resistor (0805)                                                        |
-| R11           |     1 | 174k Ω ± 1% resistor (0805)                                                        |
-| R12           |     1 | 100k Ω ± 5% resistor (0805)                                                        |
-| R13           |     0 | Not installed                                                                      |
-| U1            |     1 | MAX1856EUB (10-pin µMAX)                                                           |
-| JU1           |     1 | 2-pin header                                                                       |
-| None          |     1 | Shunt (JU1)                                                                        |
-| None          |     1 | MAX1856 PC board                                                                   |
-| None          |     1 | MAX1856 data sheet                                                                 |
-| None          |     1 | MAX1856 EV kit data sheet                                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1 | 1 | 3.8A, 55V, N-channel MOSFET (SOT223) International Rectifier IRLL2705 |
+| R1 | 1 | 200 Ω ± 5% resistor (2512) |
+| R2, R3 | 0 | Not installed |
+| R4, R5 | 2 | 10 Ω ± 5% resistors (1206) |
+| R6 | 1 | 0.033 Ω ± 1% resistor (2010) IRC LRC-LRF2010-01-R033-F or Dale WSL 2010 0.033 Ω 1% |
+| R7 | 1 | 100 Ω ± 5% resistor (0805) |
+| R8 | 1 | 200k Ω ± 1% resistor (0805) |
+| R9 | 1 | 5.11k Ω ± 1% resistor (0805) |
+| R10 | 1 | 681k Ω ± 1% resistor (0805) |
+| R11 | 1 | 174k Ω ± 1% resistor (0805) |
+| R12 | 1 | 100k Ω ± 5% resistor (0805) |
+| R13 | 0 | Not installed |
+| U1 | 1 | MAX1856EUB (10-pin µMAX) |
+| JU1 | 1 | 2-pin header |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX1856 PC board |
+| None | 1 | MAX1856 data sheet |
+| None | 1 | MAX1856 EV kit data sheet |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | FAX          |
-|-------------------------|--------------|--------------|
-| AVX                     | 803-946-0690 | 803-626-3123 |
-| Central Semiconductor   | 631-435-1110 | 631-435-3388 |
-| Coiltronics             | 561-241-7876 | 561-241-9339 |
-| Dale Electronics Inc.   | 650-526-8333 | 650-965-1644 |
-| ICE Components          | 703-257-7740 | 703-257-7547 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
+| Central Semiconductor | 631-435-1110 | 631-435-3388 |
+| Coiltronics | 561-241-7876 | 561-241-9339 |
+| Dale Electronics Inc. | 650-526-8333 | 650-965-1644 |
+| ICE Components | 703-257-7740 | 703-257-7547 |
 | International Rectifier | 310-322-3331 | 310-322-3332 |
-| IRC                     | 650-367-9000 | 650-367-7158 |
-| Murata                  | 814-237-1431 | 814-238-0490 |
-| Sanyo USA               | 619-661-6835 | 619-661-1055 |
-| Taiyo Yuden             | 408-573-4150 | 408-573-4159 |
+| IRC | 650-367-9000 | 650-367-7158 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Sanyo USA | 619-661-6835 | 619-661-1055 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1856 when contacting these component suppliers.
 
@@ -157,11 +157,11 @@ The external frequency source must be a TTL level and have a 20% to 45% duty cyc
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SYNC /SHDN PIN                                           | MAX1856 OUTPUT                              |
-|------------------|----------------------------------------------------------|---------------------------------------------|
-| 1-2              | Connected to VIN                                         | MAX1856 enabled, VOUT1 = -72V, VOUT2 = -24V |
-| None             | No external frequency source connected to SYNC/ SHDN pad | Shutdown mode, VOUT1 = VOUT2 = 0            |
-| None             | External frequency source* connected to SYNC/ SHDN pad   | MAX1856 enabled, VOUT1 = -72V, VOUT2 = -24V |
+| SHUNT LOCATION | SYNC /SHDN PIN | MAX1856 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to VIN | MAX1856 enabled, VOUT1 = -72V, VOUT2 = -24V |
+| None | No external frequency source connected to SYNC/ SHDN pad | Shutdown mode, VOUT1 = VOUT2 = 0 |
+| None | External frequency source* connected to SYNC/ SHDN pad | MAX1856 enabled, VOUT1 = -72V, VOUT2 = -24V |
 
 *External frequency source must have a duty cycle within the 20% to 45% range.
 

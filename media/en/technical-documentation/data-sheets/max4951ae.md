@@ -42,9 +42,9 @@ Data Storage/Work Stations
 
 ## Ordering Information
 
-| PART          | TEMP RANGE       | PIN-PACKAGE   |
-|---------------|------------------|---------------|
-| MAX4951AECTP+ | 0 N C to +70 N C | 20 TQFN-EP *  |
+| PART | TEMP RANGE | PIN-PACKAGE |
+| - | - | - |
+| MAX4951AECTP+ | 0 N C to +70 N C | 20 TQFN-EP * |
 
 + Denotes a lead(Pb)-free/RoHS-compliant package. * EP = Exposed pad.
 
@@ -58,13 +58,13 @@ Data Storage/Work Stations
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| (Voltages Referenced to GND.)                                                                    |              |
-|--------------------------------------------------------------------------------------------------|--------------|
-| VCC ...................................................................... -0.3V to              | +4.0V        |
-| HAP, HAM, DBP, DBM, EN, CAD , BA, BB (Note 1) ......................... -0.3V to                 | (VCC + 0.3V) |
-| Short-Circuit Output Current (HBP, HBM, DAP, DAM).............................................   | Q 30mA       |
-| Continuous Current at Inputs (HAP, HAM, DBP, DBM)............................................... | Q 5mA        |
-| Continuous Current (EN, CAD , BA, BB)........................................................    | Q 5mA        |
+| (Voltages Referenced to GND.) |  |
+| - | - |
+| VCC ...................................................................... -0.3V to | +4.0V |
+| HAP, HAM, DBP, DBM, EN, CAD , BA, BB (Note 1) ......................... -0.3V to | (VCC + 0.3V) |
+| Short-Circuit Output Current (HBP, HBM, DAP, DAM)............................................. | Q 30mA |
+| Continuous Current at Inputs (HAP, HAM, DBP, DBM)............................................... | Q 5mA |
+| Continuous Current (EN, CAD , BA, BB)........................................................ | Q 5mA |
 
 Note 1: All I/O pins are clamped by internal diodes.
 
@@ -76,42 +76,42 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +3.0V to +3.6V, CL = 10nF, RL = 50 I ,  TA  =  0 N C to +70 N C, unless otherwise noted. Typical values are at VCC = +3.3V, TA = +25 N C.) (Note 3)
 
-| PARAMETER                                | SYMBOL         | CONDITIONS            | MIN            | TYP            | MAX            | UNITS          |
-|------------------------------------------|----------------|-----------------------|----------------|----------------|----------------|----------------|
-| Operating Power-Supply Range             | VCC            |                       | 3.0            |                | 3.6            | V              |
-| Operating Supply Current                 | ICC            | BA = BB = VCC         |                | 75             | 100            | mA             |
-| Operating Supply Current                 | ICC            | BA = BB = GND         |                | 70             | 90             | mA             |
-| Power-Down Supply Current                | IPWDN          | EN = GND or CAD = VCC |                | 0.35           | 2              | mA             |
-| Differential Input Resistance            | Z RX-DIFF-DC   |                       | 85             | 100            | 115            | I              |
-| Differential Output Resistance           | Z TX-DIFF-DC   |                       | 85             | 100            | 115            | I              |
-| AC PERFORMANCE                           | AC PERFORMANCE | AC PERFORMANCE        | AC PERFORMANCE | AC PERFORMANCE | AC PERFORMANCE | AC PERFORMANCE |
-| Differential Input Return Loss (Note 4)  | RL RX-DIFF     | f = 150MHz to 300MHz  |                |                | -18            | dB             |
-| Differential Input Return Loss (Note 4)  | RL RX-DIFF     | f = 300MHz to 600MHz  |                |                | -14            | dB             |
-| Differential Input Return Loss (Note 4)  | RL RX-DIFF     | f = 600MHz to 1200MHz |                |                | -10            | dB             |
-| Differential Input Return Loss (Note 4)  | RL RX-DIFF     | f = 1.2GHz to 2.4GHz  |                |                | -8             | dB             |
-| Differential Input Return Loss (Note 4)  | RL RX-DIFF     | f = 2.4GHz to 3.0GHz  |                |                | -3             | dB             |
-| Common-Mode Input Return Loss (Note 4)   | RL RX-CM       | f = 150MHz to 300MHz  |                |                | -5             | dB             |
-| Common-Mode Input Return Loss (Note 4)   | RL RX-CM       | f = 300MHz to 600MHz  |                |                | -5             | dB             |
-| Common-Mode Input Return Loss (Note 4)   | RL RX-CM       | f = 600MHz to 1200MHz |                |                | -2             | dB             |
-| Common-Mode Input Return Loss (Note 4)   | RL RX-CM       | f = 1.2GHz to 2.4GHz  |                |                | -2             | dB             |
-| Common-Mode Input Return Loss (Note 4)   | RL RX-CM       | f = 2.4GHz to 3.0GHz  |                |                | -2             | dB             |
-| Differential Output Return Loss (Note 4) | RL TX-DIFF     | f = 150MHz to 300MHz  |                |                | -14            | dB             |
-| Differential Output Return Loss (Note 4) | RL TX-DIFF     | f = 300MHz to 600MHz  |                |                | -8             | dB             |
-| Differential Output Return Loss (Note 4) | RL TX-DIFF     | f = 600MHz to 1200MHz |                |                | -6             | dB             |
-| Differential Output Return Loss (Note 4) | RL TX-DIFF     | f = 1.2GHz to 2.4GHz  |                |                | -6             | dB             |
-| Differential Output Return Loss (Note 4) | RL TX-DIFF     | f = 2.4GHz to 3.0GHz  |                |                | -3             | dB             |
+| PARAMETER | SYMBOL | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - |
+| Operating Power-Supply Range | VCC |  | 3.0 |  | 3.6 | V |
+| Operating Supply Current | ICC | BA = BB = VCC |  | 75 | 100 | mA |
+| Operating Supply Current | ICC | BA = BB = GND |  | 70 | 90 | mA |
+| Power-Down Supply Current | IPWDN | EN = GND or CAD = VCC |  | 0.35 | 2 | mA |
+| Differential Input Resistance | Z RX-DIFF-DC |  | 85 | 100 | 115 | I |
+| Differential Output Resistance | Z TX-DIFF-DC |  | 85 | 100 | 115 | I |
+| AC PERFORMANCE | AC PERFORMANCE | AC PERFORMANCE | AC PERFORMANCE | AC PERFORMANCE | AC PERFORMANCE | AC PERFORMANCE |
+| Differential Input Return Loss (Note 4) | RL RX-DIFF | f = 150MHz to 300MHz |  |  | -18 | dB |
+| Differential Input Return Loss (Note 4) | RL RX-DIFF | f = 300MHz to 600MHz |  |  | -14 | dB |
+| Differential Input Return Loss (Note 4) | RL RX-DIFF | f = 600MHz to 1200MHz |  |  | -10 | dB |
+| Differential Input Return Loss (Note 4) | RL RX-DIFF | f = 1.2GHz to 2.4GHz |  |  | -8 | dB |
+| Differential Input Return Loss (Note 4) | RL RX-DIFF | f = 2.4GHz to 3.0GHz |  |  | -3 | dB |
+| Common-Mode Input Return Loss (Note 4) | RL RX-CM | f = 150MHz to 300MHz |  |  | -5 | dB |
+| Common-Mode Input Return Loss (Note 4) | RL RX-CM | f = 300MHz to 600MHz |  |  | -5 | dB |
+| Common-Mode Input Return Loss (Note 4) | RL RX-CM | f = 600MHz to 1200MHz |  |  | -2 | dB |
+| Common-Mode Input Return Loss (Note 4) | RL RX-CM | f = 1.2GHz to 2.4GHz |  |  | -2 | dB |
+| Common-Mode Input Return Loss (Note 4) | RL RX-CM | f = 2.4GHz to 3.0GHz |  |  | -2 | dB |
+| Differential Output Return Loss (Note 4) | RL TX-DIFF | f = 150MHz to 300MHz |  |  | -14 | dB |
+| Differential Output Return Loss (Note 4) | RL TX-DIFF | f = 300MHz to 600MHz |  |  | -8 | dB |
+| Differential Output Return Loss (Note 4) | RL TX-DIFF | f = 600MHz to 1200MHz |  |  | -6 | dB |
+| Differential Output Return Loss (Note 4) | RL TX-DIFF | f = 1.2GHz to 2.4GHz |  |  | -6 | dB |
+| Differential Output Return Loss (Note 4) | RL TX-DIFF | f = 2.4GHz to 3.0GHz |  |  | -3 | dB |
 
 <!-- image -->
 
-| Continuous Power Dissipation (T A = +70 N C)                                                                                           |
-|----------------------------------------------------------------------------------------------------------------------------------------|
-| 20-Pin TQFN (derate 25.6mW/ N C above +70 N C) ..... 2051mW Junction-to-Case Thermal Resistance ( B JC ) (Note 2)                      |
-| 20-Pin TQFN ................................................................ 6 N C/W                                                   |
+| Continuous Power Dissipation (T A = +70 N C) |
+| - |
+| 20-Pin TQFN (derate 25.6mW/ N C above +70 N C) ..... 2051mW Junction-to-Case Thermal Resistance ( B JC ) (Note 2) |
+| 20-Pin TQFN ................................................................ 6 N C/W |
 | Junction-to-Ambient Thermal Resistance ( B JA ) (Note 2) 20-Pin TQFN .............................................................. 39 |
-| N C/W                                                                                                                                  |
-| Operating Temperature Range ........................... 0 N C to +70 N C                                                               |
-| Storage Temperature Range ......................... -55 N C to +150 N C                                                                |
-| Lead Temperature (soldering, 10s) ...............................+300 N C                                                              |
+| N C/W |
+| Operating Temperature Range ........................... 0 N C to +70 N C |
+| Storage Temperature Range ......................... -55 N C to +150 N C |
+| Lead Temperature (soldering, 10s) ...............................+300 N C |
 
 ## SATA I/II Bidirectional Redriver with High ESD and Cable Detect
 
@@ -119,31 +119,31 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = +3.0V to +3.6V, CL = 10nF, RL = 50 I ,  TA  =  0 N C to +70 N C, unless otherwise noted. Typical values are at VCC = +3.3V, TA = +25 N C.) (Note 3)
 
-| PARAMETER                        | SYMBOL                           | CONDITIONS                       |                                  | MIN                              | TYP                              | MAX                              | UNITS                            |
-|----------------------------------|----------------------------------|----------------------------------|----------------------------------|----------------------------------|----------------------------------|----------------------------------|----------------------------------|
-| Common-Mode Return Loss (Note 4) |                                  | f = 150MHz to 300MHz             | f = 150MHz to 300MHz             |                                  |                                  | -8                               | dB                               |
-|                                  |                                  | f = 300MHz to 600MHz             | f = 300MHz to 600MHz             |                                  |                                  | -5                               | dB                               |
-|                                  | RL TX-CM                         | f = 600MHz to 1200MHz            | f = 600MHz to 1200MHz            |                                  |                                  | -2                               | dB                               |
-|                                  |                                  | f = 1.2GHz to 2.4GHz             | f = 1.2GHz to 2.4GHz             |                                  |                                  | -2                               | dB                               |
-|                                  |                                  | f = 2.4GHz to 3.0GHz             | f = 2.4GHz to 3.0GHz             |                                  |                                  | -2                               | dB                               |
-| Differential Input Signal Range  | V RX-DFF-PP                      | SATA 1.5Gbps/3.0Gbps             | SATA 1.5Gbps/3.0Gbps             | 220                              |                                  | 1600                             | mVP-P                            |
-| Differential Output Swing        | V TX-DFF-PP                      |                                  | BA = BB = GND                    | 425                              | 525                              | 625                              | mVP-P                            |
-| Differential Output Swing        | V TX-DFF-PP                      |                                  | BA = BB = VCC                    | 525                              | 625                              | 725                              | mVP-P                            |
-| Differential Output Swing        | V TX-DFF-PP                      | f = 1.5GHz                       | BA = BB = GND                    | 400                              | 500                              | 600                              | mVP-P                            |
-| Differential Output Swing        | V TX-DFF-PP                      | f = 1.5GHz                       | BA = BB = VCC                    | 500                              | 600                              | 700                              | mVP-P                            |
-| Propagation Delay                | t PD                             |                                  |                                  |                                  | 240                              |                                  | ps                               |
-| Output Rise/Fall Time            | t R/F                            | Figure 1, (Notes 4, 5)           | Figure 1, (Notes 4, 5)           | 67                               |                                  | 136                              | ps                               |
-| Deterministic Jitter             | T TX-DJ-DD                       | Up to 3.0Gbps (Notes 4, 6)       | Up to 3.0Gbps (Notes 4, 6)       |                                  |                                  | 15                               | ps P-P                           |
-| Random Jitter                    | T TX-RJ-DD                       | Up to 3.0Gbps (Notes 4, 6)       | Up to 3.0Gbps (Notes 4, 6)       |                                  |                                  | 1.8                              | psRMS                            |
-| OOB Detector Threshold           | V TH-OOB                         | SATA OOB pattern                 | SATA OOB pattern                 | 50                               |                                  | 200                              | mVP-P                            |
-| OOB Output Startup/Shutdown Time | tOOB                             | (Note 7)                         | (Note 7)                         |                                  | 3                                | 5                                | ns                               |
+| PARAMETER | SYMBOL | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| Common-Mode Return Loss (Note 4) |  | f = 150MHz to 300MHz | f = 150MHz to 300MHz |  |  | -8 | dB |
+|  |  | f = 300MHz to 600MHz | f = 300MHz to 600MHz |  |  | -5 | dB |
+|  | RL TX-CM | f = 600MHz to 1200MHz | f = 600MHz to 1200MHz |  |  | -2 | dB |
+|  |  | f = 1.2GHz to 2.4GHz | f = 1.2GHz to 2.4GHz |  |  | -2 | dB |
+|  |  | f = 2.4GHz to 3.0GHz | f = 2.4GHz to 3.0GHz |  |  | -2 | dB |
+| Differential Input Signal Range | V RX-DFF-PP | SATA 1.5Gbps/3.0Gbps | SATA 1.5Gbps/3.0Gbps | 220 |  | 1600 | mVP-P |
+| Differential Output Swing | V TX-DFF-PP |  | BA = BB = GND | 425 | 525 | 625 | mVP-P |
+| Differential Output Swing | V TX-DFF-PP |  | BA = BB = VCC | 525 | 625 | 725 | mVP-P |
+| Differential Output Swing | V TX-DFF-PP | f = 1.5GHz | BA = BB = GND | 400 | 500 | 600 | mVP-P |
+| Differential Output Swing | V TX-DFF-PP | f = 1.5GHz | BA = BB = VCC | 500 | 600 | 700 | mVP-P |
+| Propagation Delay | t PD |  |  |  | 240 |  | ps |
+| Output Rise/Fall Time | t R/F | Figure 1, (Notes 4, 5) | Figure 1, (Notes 4, 5) | 67 |  | 136 | ps |
+| Deterministic Jitter | T TX-DJ-DD | Up to 3.0Gbps (Notes 4, 6) | Up to 3.0Gbps (Notes 4, 6) |  |  | 15 | ps P-P |
+| Random Jitter | T TX-RJ-DD | Up to 3.0Gbps (Notes 4, 6) | Up to 3.0Gbps (Notes 4, 6) |  |  | 1.8 | psRMS |
+| OOB Detector Threshold | V TH-OOB | SATA OOB pattern | SATA OOB pattern | 50 |  | 200 | mVP-P |
+| OOB Output Startup/Shutdown Time | tOOB | (Note 7) | (Note 7) |  | 3 | 5 | ns |
 | CONTROL LOGIC (BA, BB, EN, CAD ) | CONTROL LOGIC (BA, BB, EN, CAD ) | CONTROL LOGIC (BA, BB, EN, CAD ) | CONTROL LOGIC (BA, BB, EN, CAD ) | CONTROL LOGIC (BA, BB, EN, CAD ) | CONTROL LOGIC (BA, BB, EN, CAD ) | CONTROL LOGIC (BA, BB, EN, CAD ) | CONTROL LOGIC (BA, BB, EN, CAD ) |
-| Input Logic High                 | V IH                             |                                  |                                  | 1.4                              |                                  |                                  | V                                |
-| Input Logic Low                  | V IL                             |                                  |                                  |                                  |                                  | 0.6                              | V                                |
-| Input Logic Hysteresis           | V HYST                           |                                  |                                  |                                  | 0.1                              |                                  | V                                |
-| Pullup/Pulldown Input Resistor   | RUP/DOWN                         |                                  |                                  |                                  | 330                              |                                  | k I                              |
-| ESD PROTECTION                   | ESD PROTECTION                   | ESD PROTECTION                   | ESD PROTECTION                   | ESD PROTECTION                   | ESD PROTECTION                   | ESD PROTECTION                   | ESD PROTECTION                   |
-| All Pins                         |                                  | Human Body Model                 | Human Body Model                 | Q 8                              |                                  |                                  | kV                               |
+| Input Logic High | V IH |  |  | 1.4 |  |  | V |
+| Input Logic Low | V IL |  |  |  |  | 0.6 | V |
+| Input Logic Hysteresis | V HYST |  |  |  | 0.1 |  | V |
+| Pullup/Pulldown Input Resistor | RUP/DOWN |  |  |  | 330 |  | k I |
+| ESD PROTECTION | ESD PROTECTION | ESD PROTECTION | ESD PROTECTION | ESD PROTECTION | ESD PROTECTION | ESD PROTECTION | ESD PROTECTION |
+| All Pins |  | Human Body Model | Human Body Model | Q 8 |  |  | kV |
 
 Note 3: All devices are 100% production tested at TA = +25 N C. All temperature limits are guaranteed by design.
 
@@ -183,23 +183,23 @@ Figure 1. Circuit for Measuring tR/F for MAX4951AE (See SATA Specifications for 
 
 ## Pin Description
 
-| PIN           | NAME   | FUNCTION                                                                                                                                                                              |
-|---------------|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1             | HAP    | Noninverting Input from Host Channel A                                                                                                                                                |
-| 2             | HAM    | Inverting Input from Host Channel A                                                                                                                                                   |
-| 3, 13, 17, 19 | GND    | Ground                                                                                                                                                                                |
-| 4             | HBM    | Inverting Output to Host Channel B                                                                                                                                                    |
-| 5             | HBP    | Noninverting Output to Host Channel B                                                                                                                                                 |
-| 6, 10, 16, 20 | VCC    | Positive Supply Voltage Input. Bypass VCC to GND with 0.1 F F and 0.001 F F capacitors in parallel and as close as possible to the device.                                            |
-| 7             | EN     | Active-High Enable Input. Drive EN low to put device in standby mode. Drive EN high for normal operation. EN is internally pulled down with a 330k I (typ) resistor.                  |
-| 8             | BB     | Channel-B Boost Enable Input. Drive BB high to enable channel-B output boost. Drive BB low for standard SATA output level. BB is internally pulled down with a 330k I (typ) resistor. |
-| 9             | BA     | Channel-A Boost Enable Input. Drive BA high to enable channel-A output boost. Drive BA low for standard SATA output level. BA is internally pulled down with a 330k I (typ) resistor. |
-| 11            | DBP    | Noninverting Input from Device Channel B                                                                                                                                              |
-| 12            | DBM    | Inverting Input from Device Channel B                                                                                                                                                 |
-| 14            | DAM    | Inverting Output to Device Channel A                                                                                                                                                  |
-| 15            | DAP    | Noninverting Output to Device Channel A                                                                                                                                               |
-| 18            | CAD    | Active-Low Cable-Detect Input. Drive CAD high to put device in standby mode. Drive CAD low for normal operation. CAD is internally pulled up with a 330k I (typ) resistor.            |
-| -             | EP     | Exposed Pad. Internally connected to GND. EP must be electrically connected to a ground plane for proper thermal and electrical operation.                                            |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | HAP | Noninverting Input from Host Channel A |
+| 2 | HAM | Inverting Input from Host Channel A |
+| 3, 13, 17, 19 | GND | Ground |
+| 4 | HBM | Inverting Output to Host Channel B |
+| 5 | HBP | Noninverting Output to Host Channel B |
+| 6, 10, 16, 20 | VCC | Positive Supply Voltage Input. Bypass VCC to GND with 0.1 F F and 0.001 F F capacitors in parallel and as close as possible to the device. |
+| 7 | EN | Active-High Enable Input. Drive EN low to put device in standby mode. Drive EN high for normal operation. EN is internally pulled down with a 330k I (typ) resistor. |
+| 8 | BB | Channel-B Boost Enable Input. Drive BB high to enable channel-B output boost. Drive BB low for standard SATA output level. BB is internally pulled down with a 330k I (typ) resistor. |
+| 9 | BA | Channel-A Boost Enable Input. Drive BA high to enable channel-A output boost. Drive BA low for standard SATA output level. BA is internally pulled down with a 330k I (typ) resistor. |
+| 11 | DBP | Noninverting Input from Device Channel B |
+| 12 | DBM | Inverting Input from Device Channel B |
+| 14 | DAM | Inverting Output to Device Channel A |
+| 15 | DAP | Noninverting Output to Device Channel A |
+| 18 | CAD | Active-Low Cable-Detect Input. Drive CAD high to put device in standby mode. Drive CAD low for normal operation. CAD is internally pulled up with a 330k I (typ) resistor. |
+| - | EP | Exposed Pad. Internally connected to GND. EP must be electrically connected to a ground plane for proper thermal and electrical operation. |
 
 ## SATA I/II Bidirectional Redriver with High ESD and Cable Detect
 
@@ -207,19 +207,19 @@ Figure 1. Circuit for Measuring tR/F for MAX4951AE (See SATA Specifications for 
 
 <!-- image -->
 
-|   EN |   CAD | STATUS            |
-|------|-------|-------------------|
-|    0 |     0 | Low-Power Standby |
-|    0 |     1 | Low-Power Standby |
-|    1 |     0 | Active            |
-|    1 |     1 | Low-Power Standby |
+| EN | CAD | STATUS |
+| - | - | - |
+| 0 | 0 | Low-Power Standby |
+| 0 | 1 | Low-Power Standby |
+| 1 | 0 | Active |
+| 1 | 1 | Low-Power Standby |
 
-|   BB |   BA | OUTPUT LEVELS                  |
-|------|------|--------------------------------|
-|    0 |    0 | A and B are Standard Levels    |
-|    0 |    1 | A is Boosted and B is Standard |
-|    1 |    0 | A is Standard and B is Boosted |
-|    1 |    1 | A and B are Boosted            |
+| BB | BA | OUTPUT LEVELS |
+| - | - | - |
+| 0 | 0 | A and B are Standard Levels |
+| 0 | 1 | A is Boosted and B is Standard |
+| 1 | 0 | A is Standard and B is Boosted |
+| 1 | 1 | A and B are Boosted |
 
 Note: BA, BB, and EN are internally pulled down to GND by 330k I resistors. CAD is internally pulled up to VCC by a 330k I resistor.
 
@@ -311,9 +311,9 @@ PROCESS: BiCMOS
 
 For the latest package outline information and land patterns, go to www.maxim-ic.com/packages .
 
-| PACKAGE TYPE   | PACKAGE CODE   | DOCUMENT NO.   |
-|----------------|----------------|----------------|
-| 20 TQFN-EP     | T2044+2        | 21-0139        |
+| PACKAGE TYPE | PACKAGE CODE | DOCUMENT NO. |
+| - | - | - |
+| 20 TQFN-EP | T2044+2 | 21-0139 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

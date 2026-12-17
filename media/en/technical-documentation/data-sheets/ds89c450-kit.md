@@ -32,9 +32,9 @@ The  DS89C450  EV  kit  can  also  be  used  as  a programming and development p
 
 ## ORDERING INFORMATION
 
-| PART          | TEMP RANGE   | DIMENSIONS          |
-|---------------|--------------|---------------------|
-| DS89C450-KIT# | Room         | Approx. 16cm x 10cm |
+| PART | TEMP RANGE | DIMENSIONS |
+| - | - | - |
+| DS89C450-KIT# | Room | Approx. 16cm x 10cm |
 
 # Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
 
@@ -44,35 +44,35 @@ Figure 1. DS89C450 Evaluation Kit Board
 
 ## COMPONENT LIST
 
-| DESIGNATION        | QTY   | DESCRIPTION                            | SUPPLIER   | PART               |
-|--------------------|-------|----------------------------------------|------------|--------------------|
-| C1, C6             | 2     | 100  F, 25V radial capacitors         | Panasonic  | ECA-1EM101         |
-| C2, C7             | 2     | 22  F, 10V tantalum capacitors        | Panasonic  | ECS-T1AX226R       |
-| C3, C4, C5, C8-C15 | 11    | 0.1  F capacitors (0805)              | Generic    | -                  |
-| C16, C17           | 2     | 22pF capacitors                        | Panasonic  | ECJ-2VC1H220J      |
-| J1                 | 1     | 2mm male power-barrel connector        | CUI Inc.   | PJ-002A            |
-| J2, J3             | 2     | DB9 RS-232 female connectors           | Amp/Tyco   | 745781-4           |
-| J4                 | 1     | Micro header pins (unpopulated)        | -          | -                  |
-| J5                 | 1     | Spare input header pins (unpopulated)  | -          | -                  |
-| JP1, JP2           | 2     | Solder pad jumpers (closed)            | -          | -                  |
-| R1, R4             | 2     | 1.1k  resistors (0805)                | Generic    | -                  |
-| R2, R3             | 2     | 10k  resistors (0805)                 | Generic    | -                  |
-| R5                 | 1     | 680  resistor (0805)                  | Generic    | -                  |
-| RN1, RN3, RN4      | 3     | 330  resistor pack (8)                | CTS        | 770101331          |
-| RN2                | 1     | 3.3k  resistor pack (8)               | CTS        | 770101332          |
-| SW1, SW4, SW5      | 3     | DIP switches x8                        | C&K        | SDA08H1BD          |
-| SW2, SW3           | 2     | SPST pushbutton                        | Panasonic  | EVQ-PAC04M         |
-| U1                 | 1     | 350mA linear regulator (5V)            | Maxim      | MAX1659ESA+        |
-| U2                 | 1     | 350mA linear regulator (3.3V)          | Maxim      | MAX1658ESA+        |
-| U3                 | 1     | DS89C450 microcontroller (40-pin PDIP) | Maxim      | DS89C450-MNL+      |
-| U4                 | 1     | Quad buffer                            | Fairchild  | 74AC125            |
-| U5                 | 1     | Preprogrammed 44-pin CPLD              | Xilinx     | XC9536XL- 10PCG44C |
-| U6                 | 1     | 128k x 8 asynchronous cache SRAM       | Cypress    | CY7C1009D-10VXI    |
-| U7                 | -     | Unpopulated                            | -          | -                  |
-| U8                 | 1     | RS-232 transceiver (2 Tx, 2 Rx)        | Maxim      | MAX233ACWP+        |
-| U9                 | 1     | Inverting octal buffer                 | Fairchild  | 74AC540            |
-| U10                | 1     | LED x10 display (Port 1 + power)       | Lumex      | SSA-LXB10IW-GF/LP  |
-| Y1                 | 1     | 16.384MHz crystal (socketed)           | Citizen    | HC49US16.384MABJ   |
+| DESIGNATION | QTY | DESCRIPTION | SUPPLIER | PART |
+| - | - | - | - | - |
+| C1, C6 | 2 | 100  F, 25V radial capacitors | Panasonic | ECA-1EM101 |
+| C2, C7 | 2 | 22  F, 10V tantalum capacitors | Panasonic | ECS-T1AX226R |
+| C3, C4, C5, C8-C15 | 11 | 0.1  F capacitors (0805) | Generic | - |
+| C16, C17 | 2 | 22pF capacitors | Panasonic | ECJ-2VC1H220J |
+| J1 | 1 | 2mm male power-barrel connector | CUI Inc. | PJ-002A |
+| J2, J3 | 2 | DB9 RS-232 female connectors | Amp/Tyco | 745781-4 |
+| J4 | 1 | Micro header pins (unpopulated) | - | - |
+| J5 | 1 | Spare input header pins (unpopulated) | - | - |
+| JP1, JP2 | 2 | Solder pad jumpers (closed) | - | - |
+| R1, R4 | 2 | 1.1k  resistors (0805) | Generic | - |
+| R2, R3 | 2 | 10k  resistors (0805) | Generic | - |
+| R5 | 1 | 680  resistor (0805) | Generic | - |
+| RN1, RN3, RN4 | 3 | 330  resistor pack (8) | CTS | 770101331 |
+| RN2 | 1 | 3.3k  resistor pack (8) | CTS | 770101332 |
+| SW1, SW4, SW5 | 3 | DIP switches x8 | C&K | SDA08H1BD |
+| SW2, SW3 | 2 | SPST pushbutton | Panasonic | EVQ-PAC04M |
+| U1 | 1 | 350mA linear regulator (5V) | Maxim | MAX1659ESA+ |
+| U2 | 1 | 350mA linear regulator (3.3V) | Maxim | MAX1658ESA+ |
+| U3 | 1 | DS89C450 microcontroller (40-pin PDIP) | Maxim | DS89C450-MNL+ |
+| U4 | 1 | Quad buffer | Fairchild | 74AC125 |
+| U5 | 1 | Preprogrammed 44-pin CPLD | Xilinx | XC9536XL- 10PCG44C |
+| U6 | 1 | 128k x 8 asynchronous cache SRAM | Cypress | CY7C1009D-10VXI |
+| U7 | - | Unpopulated | - | - |
+| U8 | 1 | RS-232 transceiver (2 Tx, 2 Rx) | Maxim | MAX233ACWP+ |
+| U9 | 1 | Inverting octal buffer | Fairchild | 74AC540 |
+| U10 | 1 | LED x10 display (Port 1 + power) | Lumex | SSA-LXB10IW-GF/LP |
+| Y1 | 1 | 16.384MHz crystal (socketed) | Citizen | HC49US16.384MABJ |
 
 ## TYPICAL OPERATING CIRCUIT
 
@@ -160,12 +160,12 @@ The DS89C450 EV kit schematics are featured in the following pages.
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                | PAGES CHANGED   |
-|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-| 071707          | Changed U6 Cypress part number to CY7C1009BN-12VC in the Components List and in the schematic sheet 4 of 6                                                                                                                                                                                                 | 2               |
-| 080907          | Added information about switch SW4.1; updated schematic sheet 6 of 6 (corrected references of SW1.1-SW1.8 to SW4.1-SW1.8)                                                                                                                                                                                  | 5               |
-| 090707          | Added 'for the DS500(T)' to the General Description describing where to go for DS5000(T) instructions and sample programs (for clarification)                                                                                                                                                              | 1               |
-| 8/10            | Changed the ordering number from DS89C450-K00 to DS89C450-KIT# (added RoHS changes); updated the Component Lis t part numbers for SW1 and U5, and changed the part numbers to lead(Pb)-free for U1, U2, U3, and U8; changed the Technical Suppor t section to Using the DS89C450 EV Kit with the DS5000(T) | 1, 2, 6         |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 071707 | Changed U6 Cypress part number to CY7C1009BN-12VC in the Components List and in the schematic sheet 4 of 6 | 2 |
+| 080907 | Added information about switch SW4.1; updated schematic sheet 6 of 6 (corrected references of SW1.1-SW1.8 to SW4.1-SW1.8) | 5 |
+| 090707 | Added 'for the DS500(T)' to the General Description describing where to go for DS5000(T) instructions and sample programs (for clarification) | 1 |
+| 8/10 | Changed the ordering number from DS89C450-K00 to DS89C450-KIT# (added RoHS changes); updated the Component Lis t part numbers for SW1 and U5, and changed the part numbers to lead(Pb)-free for U1, U2, U3, and U8; changed the Technical Suppor t section to Using the DS89C450 EV Kit with the DS5000(T) | 1, 2, 6 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

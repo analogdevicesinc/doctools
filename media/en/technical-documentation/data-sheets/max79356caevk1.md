@@ -86,12 +86,12 @@ The host processor can update the MAC and PHY firm -ware through UART0 using a s
 
 ## Table 1. Gain Inputs
 
-|   GAIN1 (G1) |   GAIN0 (G0) |   GAIN (V/V) |
-|--------------|--------------|--------------|
-|            0 |            0 |            6 |
-|            0 |            1 |           12 |
-|            1 |            0 |           15 |
-|            1 |            1 |           18 |
+| GAIN1 (G1) | GAIN0 (G0) | GAIN (V/V) |
+| - | - | - |
+| 0 | 0 | 6 |
+| 0 | 1 | 12 |
+| 1 | 0 | 15 |
+| 1 | 1 | 18 |
 
 ## Evaluates: MAX79356
 
@@ -109,12 +109,12 @@ The MAX79356 also acquires the status of the line driver, the status is also ava
 
 Figure 3. MAX79356 EV Kit Block Diagram
 
-|   STATUS 1 |   STATUS 0 | CONDITION                       |
-|------------|------------|---------------------------------|
-|          0 |          0 | Overtemperature Shutdown Active |
-|          0 |          1 | High Temperature Warning Active |
-|          1 |          0 | Overcurrent Active              |
-|          1 |          1 | Normal Operation                |
+| STATUS 1 | STATUS 0 | CONDITION |
+| - | - | - |
+| 0 | 0 | Overtemperature Shutdown Active |
+| 0 | 1 | High Temperature Warning Active |
+| 1 | 0 | Overcurrent Active |
+| 1 | 1 | Normal Operation |
 
 <!-- image -->
 
@@ -148,8 +148,8 @@ Figure 4. Location of the Heatsink
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX79356CAEVK1# | EV kit |
 
 #Denotes RoHS compliant.
@@ -158,37 +158,37 @@ Figure 4. Location of the Heatsink
 
 ## MAX79356 Bill of Materials
 
-|   QTY | DESIGNATOR                             | DESCRIPTION                   | MANUFACTURER         | MANUFACTURER P/N      |
-|-------|----------------------------------------|-------------------------------|----------------------|-----------------------|
-|     1 | C1                                     | 330uF                         | Nichicon             | UVZ1H331MPD           |
-|     1 | C2                                     | 1.0uF                         | Taiyo- Yuden         | TMK212B7105KG -T      |
-|     4 | C4, C10, C29, C30                      | 10uF                          | Murata               | GRM21BC8YA106KE11L    |
-|     1 | C5                                     | 4.7uF                         | TDK                  | GRM21BC8YA106KE11L    |
-|     5 | C9, C13, C15, C17, C24                 | 1.0uF                         | Taiyo- Yuden         | TMK105BJ105MV - F     |
-|     8 | C11, C12, C14, C16, C18, C25, C31, C32 | 100nF                         | Taiyo- Yuden         | GMK105BJ104KV - F     |
-|     2 | C19, C20                               | 0.47uF                        | Murata               | GRM155R61A474KE15D    |
-|     2 | C21, C22                               | 1nF                           | Murata               | GRM155R61A102KA01D    |
-|     2 | C23, C26                               | 27pF                          | Panasonic            | ECJ - 0EC1H270J       |
-|     2 | C27, C28                               | 220nF                         | Murata               | GRM155R71C224KA12D    |
-|     1 | C36                                    | 1.5uF                         | Murata               | GRM43DR72A155KA01L    |
-|     1 | C37                                    | 1uF                           | Panasonic            | ECW - FD2W105J4       |
-|     1 | C40                                    | 0.68uF                        | TDK                  | CGA3E3X5R1H684M080AB  |
-|     1 | D1                                     | 3SMC15A TR13                  | On Semi              | 3SMC15A TR13          |
-|     2 | D2, D3                                 | LED, BLUE                     | Kingbright           | APT1608PBC/A          |
-|     1 | D4                                     | LED, RED                      | Lite -On             | LTST - C190CKT        |
-|     1 | D5                                     | LED, GREEN                    | Lite -On             | LTST - C190GKT        |
-|     4 | D9, D12, D13, D14                      | MBR230S1F                     | Diodes Inc.          | MBR230S1F             |
-|     2 | D15, D16                               | D1N4148                       | Fairchild            | 1N4148TR              |
-|     4 | FB1, FB2, FB3, FB5                     | MMZ1608Y152B                  | TDK                  | MMZ1608Y152BTA00      |
-|     1 | F1                                     | 1.5A                          | Littelfuse           | 045901.5UR            |
-|     1 | F3                                     | Fuse                          | Littelfuse           | 2 of A32373- ND       |
-|     3 | JU4, JU7, JU8                          | Audio Jack 3.5mm              | CUI                  | SJ -3523- SMT - TR    |
-|     1 | J1                                     | COAXIAL, POWER, RA, CTR PIN + | CUI                  | PJ - 002AH - SMT - TR |
-|     2 | J2, J3                                 | 6pin                          | Sullins              | PBC36SAAN             |
-|     2 | J4, J5                                 | RA 10Pos                      | Molex                | 901220125             |
-|     2 | J6, J7                                 | TP_KEYSTONE_5019              | Keystone             | 5019                  |
-|     1 | P1                                     | LP Inlet IEC - 320            | Qualtek              | 770W - X2/10          |
-|     1 | Q1                                     | BC849/INF                     | Micro- Commercial Co | BC849C - TP           |
+| QTY | DESIGNATOR | DESCRIPTION | MANUFACTURER | MANUFACTURER P/N |
+| - | - | - | - | - |
+| 1 | C1 | 330uF | Nichicon | UVZ1H331MPD |
+| 1 | C2 | 1.0uF | Taiyo- Yuden | TMK212B7105KG -T |
+| 4 | C4, C10, C29, C30 | 10uF | Murata | GRM21BC8YA106KE11L |
+| 1 | C5 | 4.7uF | TDK | GRM21BC8YA106KE11L |
+| 5 | C9, C13, C15, C17, C24 | 1.0uF | Taiyo- Yuden | TMK105BJ105MV - F |
+| 8 | C11, C12, C14, C16, C18, C25, C31, C32 | 100nF | Taiyo- Yuden | GMK105BJ104KV - F |
+| 2 | C19, C20 | 0.47uF | Murata | GRM155R61A474KE15D |
+| 2 | C21, C22 | 1nF | Murata | GRM155R61A102KA01D |
+| 2 | C23, C26 | 27pF | Panasonic | ECJ - 0EC1H270J |
+| 2 | C27, C28 | 220nF | Murata | GRM155R71C224KA12D |
+| 1 | C36 | 1.5uF | Murata | GRM43DR72A155KA01L |
+| 1 | C37 | 1uF | Panasonic | ECW - FD2W105J4 |
+| 1 | C40 | 0.68uF | TDK | CGA3E3X5R1H684M080AB |
+| 1 | D1 | 3SMC15A TR13 | On Semi | 3SMC15A TR13 |
+| 2 | D2, D3 | LED, BLUE | Kingbright | APT1608PBC/A |
+| 1 | D4 | LED, RED | Lite -On | LTST - C190CKT |
+| 1 | D5 | LED, GREEN | Lite -On | LTST - C190GKT |
+| 4 | D9, D12, D13, D14 | MBR230S1F | Diodes Inc. | MBR230S1F |
+| 2 | D15, D16 | D1N4148 | Fairchild | 1N4148TR |
+| 4 | FB1, FB2, FB3, FB5 | MMZ1608Y152B | TDK | MMZ1608Y152BTA00 |
+| 1 | F1 | 1.5A | Littelfuse | 045901.5UR |
+| 1 | F3 | Fuse | Littelfuse | 2 of A32373- ND |
+| 3 | JU4, JU7, JU8 | Audio Jack 3.5mm | CUI | SJ -3523- SMT - TR |
+| 1 | J1 | COAXIAL, POWER, RA, CTR PIN + | CUI | PJ - 002AH - SMT - TR |
+| 2 | J2, J3 | 6pin | Sullins | PBC36SAAN |
+| 2 | J4, J5 | RA 10Pos | Molex | 901220125 |
+| 2 | J6, J7 | TP_KEYSTONE_5019 | Keystone | 5019 |
+| 1 | P1 | LP Inlet IEC - 320 | Qualtek | 770W - X2/10 |
+| 1 | Q1 | BC849/INF | Micro- Commercial Co | BC849C - TP |
 
 Evaluates: MAX79356
 
@@ -196,32 +196,32 @@ Evaluates: MAX79356
 
 ## MAX79356 Bill of Materials (continued)
 
-| QTY   | DESIGNATOR                                                                             | DESCRIPTION      | MANUFACTURER     | MANUFACTURER P/N    |
-|-------|----------------------------------------------------------------------------------------|------------------|------------------|---------------------|
-| 1     | R3                                                                                     | 2K               | Panasonic        | ERJ - 2RKF2001X     |
-| 1     | R4                                                                                     | 220              | Rohm             | MCR01MRTF2200       |
-| 4     | R6, R7, R24, R34                                                                       | 0 Ohm            | Vishay- Dale     | CRCW04020000Z0ED    |
-| 2     | R8, R9                                                                                 | 1K               | Vishay- Dale     | CRCW04021K00FKED    |
-| 1     | R10                                                                                    | 1M               | Vishay- Dale     | CRCW04021M00FKED    |
-| 3     | R11, R12, R18                                                                          | 10K              | Vishay- Dale     | CRCW040210K0FKED    |
-| 2     | R13, R14                                                                               | 82               | Vishay- Dale     | CRCW040282R0FKED    |
-| 1     | R22                                                                                    | 29.4K            | Stackpole        | RC0603FR - 0729K4L  |
-| 1     | R2 3                                                                                   | 20K              | Vishay- Dale     | CRCW040220K0FK      |
-| 4     | R26, R28, R29, R32                                                                     | 68K              | Panasonic        | ERJ - 12ZYJ683U     |
-| 1     | R30                                                                                    | 18.2K            | Vishay- Dale     | CRCW201018K2FKEFHP  |
-| 1     | R31                                                                                    | 110              | Rohm             | LTR50UZPF1100       |
-| 2     | SW1, SW2                                                                               | B3FS - 1000      | Omron            | B3FS - 1000P        |
-| 6     | +12V, 3.3V, TP21, TP25, TP26, TP27                                                     | RED              | Keystone         | 5000                |
-| 4     | AGND, DGND, LD_GND, TXEN                                                               | BLACK            | Keystone         | 5001                |
-| 1 2   | RXN, RXP, RX_N, RX_P, OUT_N, OUT_P, DIO.16, LDIN_N, LDIN_P, STATUS0, STATUS1, ZC_PULSE | WHITE            | Keystone         | 5002                |
-| 1     | TX1                                                                                    | 60PR970          | Vitec            | 60PR970             |
-| 1     | U1                                                                                     | TCMT1107         | Vishay           | TCMT1107            |
-| 1     | U2                                                                                     | MAX16910CASA8/V+ | Maxim Integrated | MAX16910CASA8/V+T   |
-| 1     | U4                                                                                     | MAX79356         | Maxim Integrated | MAX79356ECM+T       |
-| 1     | U5                                                                                     | MAX44211         | Maxim Integrated | MAX44211ETP+        |
-| 1     | Y1                                                                                     | 16 MHz           | TXC              | 9B - 16.000MEEJ - B |
-| 1     | Z2                                                                                     | SMCJ440CA        | Littelfuse       | SMCJ440CA           |
-| 1     | Z3                                                                                     | 3SMC20CA         | Central          | 3SMC20CA TR13       |
+| QTY | DESIGNATOR | DESCRIPTION | MANUFACTURER | MANUFACTURER P/N |
+| - | - | - | - | - |
+| 1 | R3 | 2K | Panasonic | ERJ - 2RKF2001X |
+| 1 | R4 | 220 | Rohm | MCR01MRTF2200 |
+| 4 | R6, R7, R24, R34 | 0 Ohm | Vishay- Dale | CRCW04020000Z0ED |
+| 2 | R8, R9 | 1K | Vishay- Dale | CRCW04021K00FKED |
+| 1 | R10 | 1M | Vishay- Dale | CRCW04021M00FKED |
+| 3 | R11, R12, R18 | 10K | Vishay- Dale | CRCW040210K0FKED |
+| 2 | R13, R14 | 82 | Vishay- Dale | CRCW040282R0FKED |
+| 1 | R22 | 29.4K | Stackpole | RC0603FR - 0729K4L |
+| 1 | R2 3 | 20K | Vishay- Dale | CRCW040220K0FK |
+| 4 | R26, R28, R29, R32 | 68K | Panasonic | ERJ - 12ZYJ683U |
+| 1 | R30 | 18.2K | Vishay- Dale | CRCW201018K2FKEFHP |
+| 1 | R31 | 110 | Rohm | LTR50UZPF1100 |
+| 2 | SW1, SW2 | B3FS - 1000 | Omron | B3FS - 1000P |
+| 6 | +12V, 3.3V, TP21, TP25, TP26, TP27 | RED | Keystone | 5000 |
+| 4 | AGND, DGND, LD_GND, TXEN | BLACK | Keystone | 5001 |
+| 1 2 | RXN, RXP, RX_N, RX_P, OUT_N, OUT_P, DIO.16, LDIN_N, LDIN_P, STATUS0, STATUS1, ZC_PULSE | WHITE | Keystone | 5002 |
+| 1 | TX1 | 60PR970 | Vitec | 60PR970 |
+| 1 | U1 | TCMT1107 | Vishay | TCMT1107 |
+| 1 | U2 | MAX16910CASA8/V+ | Maxim Integrated | MAX16910CASA8/V+T |
+| 1 | U4 | MAX79356 | Maxim Integrated | MAX79356ECM+T |
+| 1 | U5 | MAX44211 | Maxim Integrated | MAX44211ETP+ |
+| 1 | Y1 | 16 MHz | TXC | 9B - 16.000MEEJ - B |
+| 1 | Z2 | SMCJ440CA | Littelfuse | SMCJ440CA |
+| 1 | Z3 | 3SMC20CA | Central | 3SMC20CA TR13 |
 
 Evaluates: MAX79356
 
@@ -253,9 +253,9 @@ Evaluates: MAX79356
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 8/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 8/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at w.maximintegrated.com.
 

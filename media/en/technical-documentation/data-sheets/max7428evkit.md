@@ -7,21 +7,21 @@ Order the complete EV system (MAX7428EVC16) for comprehensive evaluation of the 
 
 ## MAX7428EVC16 Parts List
 
-|   QTY | DESCRIPTION      |
-|-------|------------------|
-|     1 | MAX7428EVKIT     |
-|     1 | 68HC16MODULE-DIP |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MAX7428EVKIT |
+| 1 | 68HC16MODULE-DIP |
 
-| REFERENCE                                            |   QTY | DESCRIPTION                                                          |
-|------------------------------------------------------|-------|----------------------------------------------------------------------|
-| C1, C4-C12                                           |    10 | 0.1µF, 10V X7R ceramic capacitors (0805)                             |
-| C2                                                   |     1 | 0.01µF, 10V X7R ceramic capacitor (0805)                             |
-| C3                                                   |     1 | 1000pF, 10V X7R ceramic capacitor (0805)                             |
-| C13                                                  |     1 | 10µF, 10V tantalum capacitor (B)                                     |
-| C14, C15, C16                                        |     3 | 220µF, 6V aluminum electrolytic capacitors (8 × 10.5) Sanyo 6CV220EX |
-| C17, C18, C19                                        |     0 | Open (reserved for Sanyo 4CV820EX)                                   |
-| FB1, FB2                                             |     2 | Ferrite beads (0805) Murata BLM21A102S                               |
-| INA1, INA2, INA3, INB1, INB2, INB3, OUT1, OUT2, OUT3 |     9 | BNC female jacks                                                     |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4-C12 | 10 | 0.1µF, 10V X7R ceramic capacitors (0805) |
+| C2 | 1 | 0.01µF, 10V X7R ceramic capacitor (0805) |
+| C3 | 1 | 1000pF, 10V X7R ceramic capacitor (0805) |
+| C13 | 1 | 10µF, 10V tantalum capacitor (B) |
+| C14, C15, C16 | 3 | 220µF, 6V aluminum electrolytic capacitors (8 × 10.5) Sanyo 6CV220EX |
+| C17, C18, C19 | 0 | Open (reserved for Sanyo 4CV820EX) |
+| FB1, FB2 | 2 | Ferrite beads (0805) Murata BLM21A102S |
+| INA1, INA2, INA3, INB1, INB2, INB3, OUT1, OUT2, OUT3 | 9 | BNC female jacks |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -37,31 +37,31 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX7428EVKIT | 0°C to +70°C | User supplied    |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX7428EVKIT | 0°C to +70°C | User supplied |
 | MAX7428EVC16 | 0°C to +70°C | Windows software |
 
 ## Component Supplier
 
-| SUPPLIER   | TELEPHONE    | FAX          | WEBSITE       |
-|------------|--------------|--------------|---------------|
-| Sanyo USA  | 619-661-6835 | 619-661-1055 | www.sanyo.com |
+| SUPPLIER | TELEPHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Sanyo USA | 619-661-6835 | 619-661-1055 | www.sanyo.com |
 
 ## Component List
 
-| REFERENCE   |   QTY | DESCRIPTION                                         |
-|-------------|-------|-----------------------------------------------------|
-| J1          |     1 | 2 × 20 right-angle socket                           |
-| JU1-JU4     |     4 | 2-pin headers                                       |
-| R1, R2, R3  |     3 | 301k Ω ± 1% surface-mount resistors (1206)          |
-| R4, R5, R6  |     3 | 75 Ω ± 1% surface-mount resistors (1206)            |
-| R7          |     1 | 10k Ω ± 5% surface-mount resistor (1206)            |
-| R8-R13      |     6 | 1M Ω ± 5% surface-mount resistors (1206) (optional) |
-| TB1         |     1 | 0.200in screw terminal block                        |
-| U1, U2, U3  |     3 | MAX7428EKA                                          |
-| None        |     1 | PC board                                            |
-| None        |     1 | 3.5in software disk                                 |
+| REFERENCE | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 2 × 20 right-angle socket |
+| JU1-JU4 | 4 | 2-pin headers |
+| R1, R2, R3 | 3 | 301k Ω ± 1% surface-mount resistors (1206) |
+| R4, R5, R6 | 3 | 75 Ω ± 1% surface-mount resistors (1206) |
+| R7 | 1 | 10k Ω ± 5% surface-mount resistor (1206) |
+| R8-R13 | 6 | 1M Ω ± 5% surface-mount resistors (1206) (optional) |
+| TB1 | 1 | 0.200in screw terminal block |
+| U1, U2, U3 | 3 | MAX7428EKA |
+| None | 1 | PC board |
+| None | 1 | 3.5in software disk |
 
 ## Quick Start
 
@@ -86,16 +86,16 @@ Maxim Integrated Products 1
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                                                                  |
-|----------|------------|---------------------------------------------------------------------------|
-| JU1      | Closed     | U1 common sync                                                            |
-| JU1      | Open*      | U1 sync open                                                              |
-| JU2      | Closed     | U2 common sync                                                            |
-| JU2      | Open*      | U2 sync open                                                              |
-| JU3      | Closed     | U3 common sync                                                            |
-| JU3      | Open*      | U3 sync open                                                              |
-| JU4      | Closed*    | U1, U2, U3 are powered by 5V from the 68HC16 module                       |
-| JU4      | Open       | U1, U2, U3 require external 5V power source applied at terminal block TB1 |
+| JUMPER | POSITION | FUNCTION |
+| - | - | - |
+| JU1 | Closed | U1 common sync |
+| JU1 | Open* | U1 sync open |
+| JU2 | Closed | U2 common sync |
+| JU2 | Open* | U2 sync open |
+| JU3 | Closed | U3 common sync |
+| JU3 | Open* | U3 sync open |
+| JU4 | Closed* | U1, U2, U3 are powered by 5V from the 68HC16 module |
+| JU4 | Open | U1, U2, U3 require external 5V power source applied at terminal block TB1 |
 
 *Indicates default configuration
 

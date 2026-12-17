@@ -16,43 +16,43 @@ The MAX2720/MAX2721 evaluation kits (EV kits) simplify evaluation of the MAX2720
 
 ## Ordering Information
 
-| PART          | TEMP. RANGE        | IC PACKAGE   |
-|---------------|--------------------|--------------|
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
 | MAX2720 EVKIT | -40 ° C to +85 ° C | 20 TSSOP-EP* |
 | MAX2721 EVKIT | -40 ° C to +85 ° C | 20 TSSOP-EP* |
 
 ## Components Common to MAX2720/MAX2721
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                               |
-|---------------------------------|-------|-----------------------------------------------------------|
-| C1, C4, C8, C9, C14, C17        |     6 | 470pF ± 10% ceramic caps (0402) Murata GRM36X7R471K050A   |
-| C2                              |     1 | 2pF ± 0.25pF ceramic cap (0402) Murata GRM36COG020C050A   |
-| C3, C10, C13                    |     3 | 1000pF ± 10% ceramic caps (0402) Murata GRM36X7R102K050A  |
-| C6, C7, C15, C16, C22, C23, C24 |     7 | 0.1 µ F ± 10% ceramic caps (0603) Murata GRM39X7R104K016A |
-| C11                             |     1 | 3.0pF ± 0.25pF ceramic cap (0402) Murata GRM36COG030C050A |
-| C18                             |     1 | 47pF ± 5% ceramic cap (0402) Murata GRM36COG470J050A      |
-| C19                             |     1 | 10 µ F ± 10% tantalum capacitor AVX TAJC106K010           |
-| C20, C21                        |     0 | Not installed                                             |
-| L1                              |     0 | Not installed                                             |
-| L2                              |     1 | 3.9nH ± 5% inductor Toko LL1608-FS3N9J                    |
-| R1, R3                          |     2 | 100k Ω resistors (0402)                                   |
-| R2                              |     1 | 10k Ω resistor (0402)                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C8, C9, C14, C17 | 6 | 470pF ± 10% ceramic caps (0402) Murata GRM36X7R471K050A |
+| C2 | 1 | 2pF ± 0.25pF ceramic cap (0402) Murata GRM36COG020C050A |
+| C3, C10, C13 | 3 | 1000pF ± 10% ceramic caps (0402) Murata GRM36X7R102K050A |
+| C6, C7, C15, C16, C22, C23, C24 | 7 | 0.1 µ F ± 10% ceramic caps (0603) Murata GRM39X7R104K016A |
+| C11 | 1 | 3.0pF ± 0.25pF ceramic cap (0402) Murata GRM36COG030C050A |
+| C18 | 1 | 47pF ± 5% ceramic cap (0402) Murata GRM36COG470J050A |
+| C19 | 1 | 10 µ F ± 10% tantalum capacitor AVX TAJC106K010 |
+| C20, C21 | 0 | Not installed |
+| L1 | 0 | Not installed |
+| L2 | 1 | 3.9nH ± 5% inductor Toko LL1608-FS3N9J |
+| R1, R3 | 2 | 100k Ω resistors (0402) |
+| R2 | 1 | 10k Ω resistor (0402) |
 
-| DESIGNATION            |   QTY | DESCRIPTION                                       |
-|------------------------|-------|---------------------------------------------------|
-| R4                     |     1 | 20k Ω potentiometer Bournes Digi-Key 3296W-203-ND |
-| R5, R7, R9, R11        |     4 | 1.00k Ω± 1% resistors (0603)                      |
-| R6, R8, R10, R45       |     4 | 49.9 Ω ± 1% resistors (0603)                      |
-| J1, J3, J4, J5, J7, J8 |     6 | SMA edge-mount connectors EFJohnson 142-0701-801  |
-| J2, J6                 |     0 | Not installed                                     |
-| J10, J11, J12          |     3 | Test points                                       |
-| JU2                    |     0 | Not installed                                     |
-| JU4, JU5               |     2 | 1x3-pin headers (0.1in center)                    |
-| JU6                    |     1 | 1x2-pin header (0.1in center)                     |
-| None                   |     3 | Shunts (JU4, JU5, JU6)                            |
-| None                   |     1 | MAX2720/MAX2721 PC board                          |
-| None                   |     1 | MAX2720/MAX2721 EV kit data sheet                 |
-| None                   |     1 | MAX2720/MAX2721 data sheet                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R4 | 1 | 20k Ω potentiometer Bournes Digi-Key 3296W-203-ND |
+| R5, R7, R9, R11 | 4 | 1.00k Ω± 1% resistors (0603) |
+| R6, R8, R10, R45 | 4 | 49.9 Ω ± 1% resistors (0603) |
+| J1, J3, J4, J5, J7, J8 | 6 | SMA edge-mount connectors EFJohnson 142-0701-801 |
+| J2, J6 | 0 | Not installed |
+| J10, J11, J12 | 3 | Test points |
+| JU2 | 0 | Not installed |
+| JU4, JU5 | 2 | 1x3-pin headers (0.1in center) |
+| JU6 | 1 | 1x2-pin header (0.1in center) |
+| None | 3 | Shunts (JU4, JU5, JU6) |
+| None | 1 | MAX2720/MAX2721 PC board |
+| None | 1 | MAX2720/MAX2721 EV kit data sheet |
+| None | 1 | MAX2720/MAX2721 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -66,22 +66,22 @@ For free samples and the latest literature, visit www.maxim-ic.com or phone 1-80
 
 ## Specific Components
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| C5            |     1 | 8.0pF ± 0.5pF ceramic cap (0402) Murata GRM36COG080D050A |
-| C12           |     1 | 0 Ω resistor (0402)                                      |
-| L3            |     1 | 1.5nH ± 5% inductor Toko LL1608-FS1N5J                   |
-| L4            |     1 | 1pF ± 0.25pF ceramic cap (0402) Murata GRM36COG010C050A  |
-| U1            |     1 | MAX2720EUP, 20-pin TSSOP-EP                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 1 | 8.0pF ± 0.5pF ceramic cap (0402) Murata GRM36COG080D050A |
+| C12 | 1 | 0 Ω resistor (0402) |
+| L3 | 1 | 1.5nH ± 5% inductor Toko LL1608-FS1N5J |
+| L4 | 1 | 1pF ± 0.25pF ceramic cap (0402) Murata GRM36COG010C050A |
+| U1 | 1 | MAX2720EUP, 20-pin TSSOP-EP |
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEB                |
-|------------|--------------|--------------|--------------------|
-| AVX        | 843-448-9411 | 843-448-1943 | www.avxcorp. com   |
-| EFJohnson  | 402-474-4800 | 402-474-4858 | www.efjohnson. com |
-| Murata     | 800-831-9172 | 814-238-0490 | www.murata. com    |
-| Toko       | 800-pik-toko | 708-699-1194 | www.tokoam. com    |
+| SUPPLIER | PHONE | FAX | WEB |
+| - | - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 | www.avxcorp. com |
+| EFJohnson | 402-474-4800 | 402-474-4858 | www.efjohnson. com |
+| Murata | 800-831-9172 | 814-238-0490 | www.murata. com |
+| Toko | 800-pik-toko | 708-699-1194 | www.tokoam. com |
 
 ## Quick Start
 
@@ -101,13 +101,13 @@ For free samples and the latest literature, visit www.maxim-ic.com or phone 1-80
 
 ## Specific Components
 
-| DESIGNATION   |   QTY | DESCRIPTION                                              |
-|---------------|-------|----------------------------------------------------------|
-| C5            |     1 | 6.0pF ± 0.5pF ceramic cap (0402) Murata GRM36COG060D050A |
-| C12           |     1 | 27pF ± 5% ceramic cap (0402) Murata GRM36COG270J050A     |
-| L3            |     1 | 1.2nH ± 5% inductor Toko LL 1608-FS1N2J                  |
-| L4            |     1 | 3.3nH ± 5% inductor Toko LL1608-FS3N3J                   |
-| U1            |     1 | MAX2721EUP, 20-pin TSSOP-EP                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 1 | 6.0pF ± 0.5pF ceramic cap (0402) Murata GRM36COG060D050A |
+| C12 | 1 | 27pF ± 5% ceramic cap (0402) Murata GRM36COG270J050A |
+| L3 | 1 | 1.2nH ± 5% inductor Toko LL 1608-FS1N2J |
+| L4 | 1 | 3.3nH ± 5% inductor Toko LL1608-FS3N3J |
+| U1 | 1 | MAX2721EUP, 20-pin TSSOP-EP |
 
 - (Optional) A second power supply for varying the gain of the modulator
 

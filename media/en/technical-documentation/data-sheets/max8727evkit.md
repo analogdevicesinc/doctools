@@ -5,15 +5,15 @@ The MAX8727 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The MAX8727 EV kit features low quiescent current and high conversion efficiency (90%). The high switching frequency allows for the use of small surface-mount components.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                   |
-|---------------|-------|-----------------------------------------------------------------------------------------------|
-| C1            |     0 | Not installed, ceramic capacitor (0805)                                                       |
-| C2            |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106K Taiyo Yuden JMK212BJ106K   |
-| C3            |     1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105K                             |
-| C4            |     1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K                          |
-| C5            |     1 | 330pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H331K                            |
-| C6            |     1 | 39pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H390J Taiyo Yuden UMK107CG390JZ    |
-| C7, C8, C9    |     3 | 4.7µF ±20%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E475M Taiyo Yuden TMK316BJ475KL |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, ceramic capacitor (0805) |
+| C2 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106K Taiyo Yuden JMK212BJ106K |
+| C3 | 1 | 1µF ±10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J105K |
+| C4 | 1 | 0.033µF ±10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E333K |
+| C5 | 1 | 330pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H331K |
+| C6 | 1 | 39pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H390J Taiyo Yuden UMK107CG390JZ |
+| C7, C8, C9 | 3 | 4.7µF ±20%, 25V X7R ceramic capacitors (1206) Murata GRM31CR71E475M Taiyo Yuden TMK316BJ475KL |
 
 ## MAXIM
 
@@ -28,26 +28,26 @@ The MAX8727 EV kit features low quiescent current and high conversion efficiency
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE          |
-|--------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX8727EVKIT | 0°C to +70°C | 10 TDFN (3mm x 3mm) |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C10           |     1 | 100µF ±20%, 6.3V aluminum electrolytic capacitor (SMT: 6.3mm x 6.0mm) Sanyo 6CV100AX |
-| D1            |     1 | 3A, 30V Schottky diode (M-flat) Toshiba CMS02                                        |
-| JU1           |     1 | 2-pin header                                                                         |
-| JU2           |     0 | Not installed, 3-pin header                                                          |
-| L1            |     1 | 3.6µH ±30%, 3.5A power inductor Sumida CDR7D28MNNP-3R6                               |
-| R1            |     1 | 309k Ω ±1% resistor (0603)                                                           |
-| R2            |     1 | 28.0k Ω ±1% resistor (0603)                                                          |
-| R3, R4        |     2 | 100k Ω ±5% resistors (0603)                                                          |
-| R5            |     0 | N ot i nstal l ed ; shor t b y P C tr ace ( 0603)                                    |
-| U1            |     1 | MAX8727ETB+ (10-pin TDFN 3mm x 3mm) (top mark AMV)                                   |
-| -             |     1 | Shunt                                                                                |
-| -             |     1 | MAX8727 EV kit PC board                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 100µF ±20%, 6.3V aluminum electrolytic capacitor (SMT: 6.3mm x 6.0mm) Sanyo 6CV100AX |
+| D1 | 1 | 3A, 30V Schottky diode (M-flat) Toshiba CMS02 |
+| JU1 | 1 | 2-pin header |
+| JU2 | 0 | Not installed, 3-pin header |
+| L1 | 1 | 3.6µH ±30%, 3.5A power inductor Sumida CDR7D28MNNP-3R6 |
+| R1 | 1 | 309k Ω ±1% resistor (0603) |
+| R2 | 1 | 28.0k Ω ±1% resistor (0603) |
+| R3, R4 | 2 | 100k Ω ±5% resistors (0603) |
+| R5 | 0 | N ot i nstal l ed ; shor t b y P C tr ace ( 0603) |
+| U1 | 1 | MAX8727ETB+ (10-pin TDFN 3mm x 3mm) (top mark AMV) |
+| - | 1 | Shunt |
+| - | 1 | MAX8727 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -93,17 +93,17 @@ The MAX8727 EV kit provides the option to configure the switching frequency of t
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION          | SHDN PIN                    | MAX8727 OUTPUT                        |
-|-------------------------|-----------------------------|---------------------------------------|
-| Installed               | Connected to GND            | Shutdown mode, V OUT = V IN - V DIODE |
-| Not installed (default) | Connected to VIN through R4 | MAX8727 enabled, V OUT = 15V          |
+| SHUNT LOCATION | SHDN PIN | MAX8727 OUTPUT |
+| - | - | - |
+| Installed | Connected to GND | Shutdown mode, V OUT = V IN - V DIODE |
+| Not installed (default) | Connected to VIN through R4 | MAX8727 enabled, V OUT = 15V |
 
 ## Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION   | FREQ PIN                                                                   | SWITCHING FREQUENCY   |
-|------------------|----------------------------------------------------------------------------|-----------------------|
-| 1-2 (default)    | Connected to VIN with a PC trace                                           | 1.2MHz                |
-| 2-3              | Connected to GND (cut the trace between pins 1-2 before shorting pins 2-3) | 640kHz                |
+| SHUNT LOCATION | FREQ PIN | SWITCHING FREQUENCY |
+| - | - | - |
+| 1-2 (default) | Connected to VIN with a PC trace | 1.2MHz |
+| 2-3 | Connected to GND (cut the trace between pins 1-2 before shorting pins 2-3) | 640kHz |
 
 ## Evaluating Other Output Voltages
 
@@ -119,13 +119,13 @@ where VFB = 1.24V. For significantly different operation points, the EV kit may 
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE              |
-|-------------|--------------|--------------|----------------------|
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com       |
-| Sanyo       | 619-661-4134 | 619-661-1055 | www.sanyovideo.com   |
-| Sumida      | 847-545-6700 | 847-545-6720 | www.sumida.com       |
-| Taiyo Yuden | 408-573-4150 | 408-573-4159 | www.t-yuden.com      |
-| Toshiba     | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Sanyo | 619-661-4134 | 619-661-1055 | www.sanyovideo.com |
+| Sumida | 847-545-6700 | 847-545-6720 | www.sumida.com |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 | www.t-yuden.com |
+| Toshiba | 949-455-2000 | 949-859-3963 | www.toshiba.com/taec |
 
 Note: Indicate that you are using the MAX8727 when contacting these suppliers.
 

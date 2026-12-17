@@ -5,12 +5,12 @@
 
 The MAX8621Z evaluation kit (EV kit) is a fully assembled and tested circuit board that evaluates the MAX8621Z dual step-down, DC-DC power-management IC for portable devices. The MAX8621Z EV kit BUCK1 and BUCK2 4MHz hysteretic step-down DC-DC converters are preset to 1.375V and 1.8V output voltages, respectively,  and each can supply 500mA output current. The OUT1 and OUT2 LDOs each supply 2.6V (default EV kit setting) at 300mA. The OUT3 and OUT4 LDOs each supply 1.8V and 3V (default EV kit setting), respectively, at 150mA. Proper power sequencing is built in to the MAX8621Y/MAX8621Z. The four LDO output voltages are pin selectable by SEL1 and SEL2 for flexibility. OUT2, OUT3, and OUT4 have individual logic-controlled shutdown. A microprocessor reset output ( RESET )  monitors VOUT1 and warns the system of impending power loss, allowing safe shutdown. RESET asserts during power-up, power-down, shutdown, and fault conditions when VOUT1 is  below its regulation voltage. An additional 200mA driver output is provided to control LED backlighting or provide an open-drain connection for resistors such as in feedback networks. The MAX8621Z EV kit operates from a 2.6V to 5.5V supply voltage. The MAX8621Z EV kit can also evaluate the MAX8621Y. To evaluate the MAX8621Y, order a free sample along with this EV kit.
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                             |
-|-----------------|-------|-------------------------------------------------------------------------|
-| C1              |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM219R60J106K      |
-| C2, C3, C5, C10 |     4 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475KE19 |
-| C4              |     1 | 0.01µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A103K        |
-| C6, C8          |     2 | 150pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H151J         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) Murata GRM219R60J106K |
+| C2, C3, C5, C10 | 4 | 4.7µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J475KE19 |
+| C4 | 1 | 0.01µF ±10%, 10V X5R ceramic capacitor (0402) TDK C1005X5R1A103K |
+| C6, C8 | 2 | 150pF ±5%, 50V C0G ceramic capacitors (0402) TDK C1005C0G1H151J |
 
 ## Features
 
@@ -24,24 +24,24 @@ The MAX8621Z evaluation kit (EV kit) is a fully assembled and tested circuit boa
 
 ## Ordering Information
 
-| PART          | TEMP RANGE IC PACKAGE            |
-|---------------|----------------------------------|
+| PART | TEMP RANGE IC PACKAGE |
+| - | - |
 | MAX8621ZEVKIT | 0°C to +70°C 24 TQFN (4mm x 4mm) |
 
 ## Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                             |
-|------------------|-------|-------------------------------------------------------------------------|
-| C7, C9, C11, C12 |     4 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225KE19 |
-| JU1, JU2         |     2 | 2-pin headers                                                           |
-| JU3-JU7          |     5 | 3-pin headers                                                           |
-| L1, L2           |     2 | 2.2µH inductor (1210), 790mA, 0.13 Ω Murata LQH32CN2R2M53               |
-| R1, R3           |     2 | 150k Ω ±1% resistors (0402)                                             |
-| R2               |     1 | 115k Ω ±1% resistor (0402)                                              |
-| R4               |     1 | 75k Ω ±1% resistor (0402)                                               |
-| U1               |     1 | MAX8621ZETG                                                             |
-| -                |     7 | Shunts                                                                  |
-| -                |     1 | MAX8621Z EV kit PC board                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C7, C9, C11, C12 | 4 | 2.2µF ±10%, 6.3V X5R ceramic capacitors (0603) Murata GRM188R60J225KE19 |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3-JU7 | 5 | 3-pin headers |
+| L1, L2 | 2 | 2.2µH inductor (1210), 790mA, 0.13 Ω Murata LQH32CN2R2M53 |
+| R1, R3 | 2 | 150k Ω ±1% resistors (0402) |
+| R2 | 1 | 115k Ω ±1% resistor (0402) |
+| R4 | 1 | 75k Ω ±1% resistor (0402) |
+| U1 | 1 | MAX8621ZETG |
+| - | 7 | Shunts |
+| - | 1 | MAX8621Z EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -65,11 +65,11 @@ The MAX8621Z EV kit is fully assembled and tested. Follow the steps below to ver
 
 ## Component Suppliers
 
-| SUPPLIER   | PART                  | PHONE        | WEBSITE               |
-|------------|-----------------------|--------------|-----------------------|
-| Murata     | Inductors, Capacitors | 814-237-1431 | www.murata.om         |
-| TDK        | Capacitors            | 888-835-6646 | www.component.tdk.com |
-| Vishay     | Resistors             | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PART | PHONE | WEBSITE |
+| - | - | - | - |
+| Murata | Inductors, Capacitors | 814-237-1431 | www.murata.om |
+| TDK | Capacitors | 888-835-6646 | www.component.tdk.com |
+| Vishay | Resistors | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX8621Z EV Kit when contacting these component suppliers.
 
@@ -102,47 +102,47 @@ The MAX8621Z EV kit provides two step-down DC-DC converters with 500mA output cu
 
 Table 1. Default EV Kit Output Voltages and Maximum Currents
 
-| OUTPUT   |   VOLTAGE (V) |   MAXIMUM CURRENT (mA) |
-|----------|---------------|------------------------|
-| BUCK1    |         1.375 |                    500 |
-| BUCK2    |           1.8 |                    500 |
-| OUT1     |           2.6 |                    300 |
-| OUT2     |           2.6 |                    300 |
-| OUT3     |           1.8 |                    150 |
-| OUT4     |           3.0 |                    150 |
+| OUTPUT | VOLTAGE (V) | MAXIMUM CURRENT (mA) |
+| - | - | - |
+| BUCK1 | 1.375 | 500 |
+| BUCK2 | 1.8 | 500 |
+| OUT1 | 2.6 | 300 |
+| OUT2 | 2.6 | 300 |
+| OUT3 | 1.8 | 150 |
+| OUT4 | 3.0 | 150 |
 
 ## Table 2. JU1 and JU2 Jumper Function
 
-| LABEL (JUMPER)   | OUTPUT               | SHUNT CONNECTED   | SHUNT NOT CONNECTED   |
-|------------------|----------------------|-------------------|-----------------------|
-| PWRON (JU1)      | Power-On of MAX8621Z | MAX8621Z On*      | MAX8621Z Off          |
-| EN2 (JU2)        | OUT2                 | OFF               | ON*                   |
+| LABEL (JUMPER) | OUTPUT | SHUNT CONNECTED | SHUNT NOT CONNECTED |
+| - | - | - | - |
+| PWRON (JU1) | Power-On of MAX8621Z | MAX8621Z On* | MAX8621Z Off |
+| EN2 (JU2) | OUT2 | OFF | ON* |
 
 * Default Position
 
 Table 3. JU3, JU4, and JU5 Jumper Functions
 
-| LABEL (JUMPER)   | OUTPUT   | PINS 1 AND 2   | PINS 2 AND 3       |
-|------------------|----------|----------------|--------------------|
-| EN3 (JU3)        | OUT3     | ON             | OFF*               |
-| EN4 (JU4)        | OUT4     | ON             | OFF*               |
-| ENDR (JU5)       | DR       | DR Low         | DR High Impedance* |
+| LABEL (JUMPER) | OUTPUT | PINS 1 AND 2 | PINS 2 AND 3 |
+| - | - | - | - |
+| EN3 (JU3) | OUT3 | ON | OFF* |
+| EN4 (JU4) | OUT4 | ON | OFF* |
+| ENDR (JU5) | DR | DR Low | DR High Impedance* |
 
 * Default Position
 
 ## Table 4. SEL1 (JU7) and SEL2 (JU6) Output Voltage Selection (MAX8621Z)
 
-| SEL1 (JU7)   | SEL2 (JU6)   |   OUT1 (V) |   OUT2 (V) |   OUT3 (V) |   OUT4 (V) |
-|--------------|--------------|------------|------------|------------|------------|
-| IN           | IN           |        2.8 |        2.6 |        3.0 |        3.0 |
-| IN           | OPEN         |        2.6 |        2.6 |        3.0 |        3.0 |
-| IN           | GND          |        2.6 |        2.6 |        2.9 |        2.9 |
-| OPEN         | IN           |        2.6 |        2.6 |        3.0 |        3.3 |
-| OPEN*        | OPEN*        |        2.6 |        2.6 |        1.8 |        3.0 |
-| OPEN         | GND          |        2.6 |        2.6 |        2.8 |        3.0 |
-| GND          | IN           |        2.9 |        3.1 |        1.8 |        1.5 |
-| GND          | OPEN         |        3.0 |        2.9 |        2.9 |        2.9 |
-| GND          | GND          |        3.0 |        2.5 |        2.9 |        2.9 |
+| SEL1 (JU7) | SEL2 (JU6) | OUT1 (V) | OUT2 (V) | OUT3 (V) | OUT4 (V) |
+| - | - | - | - | - | - |
+| IN | IN | 2.8 | 2.6 | 3.0 | 3.0 |
+| IN | OPEN | 2.6 | 2.6 | 3.0 | 3.0 |
+| IN | GND | 2.6 | 2.6 | 2.9 | 2.9 |
+| OPEN | IN | 2.6 | 2.6 | 3.0 | 3.3 |
+| OPEN* | OPEN* | 2.6 | 2.6 | 1.8 | 3.0 |
+| OPEN | GND | 2.6 | 2.6 | 2.8 | 3.0 |
+| GND | IN | 2.9 | 3.1 | 1.8 | 1.5 |
+| GND | OPEN | 3.0 | 2.9 | 2.9 | 2.9 |
+| GND | GND | 3.0 | 2.5 | 2.9 | 2.9 |
 
 * Default Position
 
@@ -160,15 +160,15 @@ As shown in Table 4, the LDO output voltages-OUT1, OUT2, OUT3, and OUT4-are pin 
 
 ## Table 5. Suggested Component Values for Various Step-Down Output Voltages
 
-|   OUTPUT VOLTAGE (V) |   R1 (k Ω ) |   R2 (k Ω ) |   C6 (pF) |
-|----------------------|-------------|-------------|-----------|
-|                  0.9 |         150 |         300 |       150 |
-|                  1.1 |         150 |         178 |       150 |
-|                  1.2 |         150 |         150 |       150 |
-|                  1.3 |         150 |         130 |       150 |
-|                  1.4 |         150 |         113 |       150 |
-|                  1.5 |         150 |         100 |       150 |
-|                  1.8 |         150 |          75 |       150 |
+| OUTPUT VOLTAGE (V) | R1 (k Ω ) | R2 (k Ω ) | C6 (pF) |
+| - | - | - | - |
+| 0.9 | 150 | 300 | 150 |
+| 1.1 | 150 | 178 | 150 |
+| 1.2 | 150 | 150 | 150 |
+| 1.3 | 150 | 130 | 150 |
+| 1.4 | 150 | 113 | 150 |
+| 1.5 | 150 | 100 | 150 |
+| 1.8 | 150 | 75 | 150 |
 
 ## LDO Output Capacitor Selection
 

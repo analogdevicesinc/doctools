@@ -29,9 +29,9 @@ ADH463-701LH250
 
 The case outline is as follows:
 
-| Outline Letter   | Descriptive Designator   | Terminals   | Lead Finish   | Package style                |
-|------------------|--------------------------|-------------|---------------|------------------------------|
-| X                | E-12-6                   | 12 Lead     | Gold          | Ceramic Hermetic SMT (LH250) |
+| Outline Letter | Descriptive Designator | Terminals | Lead Finish | Package style |
+| - | - | - | - | - |
+| X | E-12-6 | 12 Lead | Gold | Ceramic Hermetic SMT (LH250) |
 
 ## FUNCTIONAL BLOCK DIAGRAM 1/
 
@@ -55,17 +55,17 @@ Fax: 800.262.5643   © 2023 Analog Devices, Inc. All rights reserved.
 
 Figure 2 - Terminal Connections
 
-| Package:X       | Package:X       | Package:X   | Package:X                                   | Package:X           |
-|-----------------|-----------------|-------------|---------------------------------------------|---------------------|
-| Pin Number      | Terminal Symbol | LeadType    | Pin Description                             | Interface Schematic |
-| 1,2,4,5,7,8 ,10 | GND             | Power       | Ground 1/                                   |                     |
-| 3               | RFIN            | RF I/O      | RF Input 2/                                 |                     |
-| 6               | Vgg1            | Power       | Gate Control                                |                     |
-| 9               | RFOUT           | RF I/O      | RF Output 2/                                |                     |
-| 11              | Vdd             | Power       | Power Supply Voltage                        |                     |
-| 12              | Vgg2            | Power       | Optional Gate Control if AGC is required 3/ |                     |
-| Package Base    | GND             | Power       | Ground 1/                                   |                     |
-| Package Lid     | GND             | Power       | Ground 1/                                   |                     |
+| Package:X | Package:X | Package:X | Package:X | Package:X |
+| - | - | - | - | - |
+| Pin Number | Terminal Symbol | LeadType | Pin Description | Interface Schematic |
+| 1,2,4,5,7,8 ,10 | GND | Power | Ground 1/ |  |
+| 3 | RFIN | RF I/O | RF Input 2/ |  |
+| 6 | Vgg1 | Power | Gate Control |  |
+| 9 | RFOUT | RF I/O | RF Output 2/ |  |
+| 11 | Vdd | Power | Power Supply Voltage |  |
+| 12 | Vgg2 | Power | Optional Gate Control if AGC is required 3/ |  |
+| Package Base | GND | Power | Ground 1/ |  |
+| Package Lid | GND | Power | Ground 1/ |  |
 
 1/ The package bottom has an exposed metal pad that must connect the printed circuit board (PCB) RF/DC ground.
 
@@ -75,31 +75,31 @@ Figure 2 - Terminal Connections
 
 ## 4.0 Specifications
 
-| 4.1.   | Absolute Maximum Ratings 1/                                                                 |                        |
-|--------|---------------------------------------------------------------------------------------------|------------------------|
-|        | Drain Bias Voltage (Vdd)..................................................................  | +9 Vdc                 |
-|        | Gate Bias Voltage (Vgg1).................................................................   | -2 Vdc to 0 Vdc        |
-|        | Gate Bias Current (Igg1) .................................................................. | 2.5 mA                 |
-|        | Gate Bias Voltage (Vgg2) (AGC) .....................................................        | (Vdd -9) Vdc to +2 Vdc |
-|        | RF Input Power (RFIN) (Vdd= +5 Vdc) ............................................            | +18 dBm 2/             |
-|        | Continuous Pdiss (T = 85  C) (derate 16.7 mW/  C above 85  C) ..                         | 1.08W                  |
-|        | Channel Temperature.......................................................................  | +175  C               |
-|        | Storage Temperature Range ...........................................................       | -65  C to +150  C    |
-|        | Junction Temperature Maximum (T J ) ..............................................          | 102.97  C             |
-|        | Thermal Resistance (Channel to package bottom) .........................                    | 59.9  C/W             |
-|        | ESD Sensitivity (HBM) ....................................................................  | Class 0B, passed 150 V |
-| 4.2.   | Recommended Operating Conditions                                                            |                        |
-|        | Ambient Operating Temperature Range (T A )...................................               | -40  C to +85  C     |
-| 4.3.   | Nominal Operating Performance Characteristics 3/                                            |                        |
-|        | Input Return Loss (S11) (2-6 GHz) ..................................................        | 15 dB                  |
-|        | Input Return Loss (S11) (6-16 GHz)................................................          | 15 dB                  |
-|        | Input Return Loss (S11) (16-20 GHz)..............................................           | 9 dB                   |
-|        | Output Return Loss (S22) (2-6 GHz)...............................................           | 11 dB                  |
-|        | Output Return Loss (S22) (6-16 GHz).............................................            | 15 dB                  |
-|        | Output Return Loss (S22) (16-20 GHz)...........................................             | 9 dB                   |
-|        | Saturated Output Power (2-6 GHz)..................................................          | 21.5 dBm               |
-|        | Saturated Output Power (6-16 GHz)................................................           | 20.5 dBm               |
-|        | Saturated Output Power (16-20 GHz)..............................................            | 19 dBm                 |
+| 4.1. | Absolute Maximum Ratings 1/ |  |
+| - | - | - |
+|  | Drain Bias Voltage (Vdd).................................................................. | +9 Vdc |
+|  | Gate Bias Voltage (Vgg1)................................................................. | -2 Vdc to 0 Vdc |
+|  | Gate Bias Current (Igg1) .................................................................. | 2.5 mA |
+|  | Gate Bias Voltage (Vgg2) (AGC) ..................................................... | (Vdd -9) Vdc to +2 Vdc |
+|  | RF Input Power (RFIN) (Vdd= +5 Vdc) ............................................ | +18 dBm 2/ |
+|  | Continuous Pdiss (T = 85  C) (derate 16.7 mW/  C above 85  C) .. | 1.08W |
+|  | Channel Temperature....................................................................... | +175  C |
+|  | Storage Temperature Range ........................................................... | -65  C to +150  C |
+|  | Junction Temperature Maximum (T J ) .............................................. | 102.97  C |
+|  | Thermal Resistance (Channel to package bottom) ......................... | 59.9  C/W |
+|  | ESD Sensitivity (HBM) .................................................................... | Class 0B, passed 150 V |
+| 4.2. | Recommended Operating Conditions |  |
+|  | Ambient Operating Temperature Range (T A )................................... | -40  C to +85  C |
+| 4.3. | Nominal Operating Performance Characteristics 3/ |  |
+|  | Input Return Loss (S11) (2-6 GHz) .................................................. | 15 dB |
+|  | Input Return Loss (S11) (6-16 GHz)................................................ | 15 dB |
+|  | Input Return Loss (S11) (16-20 GHz).............................................. | 9 dB |
+|  | Output Return Loss (S22) (2-6 GHz)............................................... | 11 dB |
+|  | Output Return Loss (S22) (6-16 GHz)............................................. | 15 dB |
+|  | Output Return Loss (S22) (16-20 GHz)........................................... | 9 dB |
+|  | Saturated Output Power (2-6 GHz).................................................. | 21.5 dBm |
+|  | Saturated Output Power (6-16 GHz)................................................ | 20.5 dBm |
+|  | Saturated Output Power (16-20 GHz).............................................. | 19 dBm |
 
 1/ Stresses above those listed under Absolute Maximum Ratings may cause permanent damage to the device.  This is a stress rating only; functional operation of the device at these or any other conditions outside of those indicated in the operation sections of this specification is not implied.  Exposure to absolute maximum ratings for extended periods may affect device reliability.
 
@@ -111,47 +111,47 @@ Figure 2 - Terminal Connections
 
 ## TABLE I - ELECTRICAL PERFORMANCE CHARACTERISTICS
 
-| Parameter                                        | Symbol                                       | Conditions 1/                                | GroupA                                       | Limits                                       | Limits                                       | Units                                        |
-|--------------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|----------------------------------------------|
-| See notes at end of table                        |                                              | Unless otherwise specified                   | Subgroups                                    | Min                                          | Max                                          |                                              |
-| Frequency = 2 GHz Continuous Wave(CW) input      | Frequency = 2 GHz Continuous Wave(CW) input  | Frequency = 2 GHz Continuous Wave(CW) input  | Frequency = 2 GHz Continuous Wave(CW) input  | Frequency = 2 GHz Continuous Wave(CW) input  | Frequency = 2 GHz Continuous Wave(CW) input  | Frequency = 2 GHz Continuous Wave(CW) input  |
-| Gain                                             | S21                                          | RFIN =-25 dBm                                | 4,5,6                                        | 11.5                                         |                                              | dB                                           |
-|                                                  |                                              | RFIN =-25 dBm                                | 4                                            |                                              | ± 0.35                                       | dB                                           |
-| Gain Flatness                                    | ∆GP                                          |                                              | 5,6                                          |                                              | ± 0.45                                       | dB                                           |
-| Gain Variation Over Temperature 2/               | S21/ ⁰ C                                     | RFIN =-25 dBm                                | 4, 5, 6                                      |                                              | 0.025                                        | dB/ ⁰ C                                     |
-| Noise Figure                                     | NF                                           |                                              | 4                                            |                                              | 5.5                                          | dB                                           |
-| Output Power for 1dB Compression 2/ 3/           | OP1dB                                        |                                              | 5,6 4,5,6                                    | 16                                           | 6                                            | dB dBm                                       |
-|                                                  |                                              |                                              | 4,5                                          | 25                                           |                                              |                                              |
-| Output Third Order Intercept 2/ 4/               | OIP3                                         |                                              | 6                                            | 22                                           |                                              | dBm                                          |
-| Frequency = 6 GHz Continuous Wave(CW) input      | Frequency = 6 GHz Continuous Wave(CW) input  | Frequency = 6 GHz Continuous Wave(CW) input  | Frequency = 6 GHz Continuous Wave(CW) input  | Frequency = 6 GHz Continuous Wave(CW) input  | Frequency = 6 GHz Continuous Wave(CW) input  | Frequency = 6 GHz Continuous Wave(CW) input  |
-| Gain                                             | S21                                          | RFIN =-25 dBm                                | 4,5,6                                        | 11.5                                         |                                              | dB                                           |
-|                                                  | ∆GP                                          | RFIN =-25 dBm                                | 4                                            |                                              | ± 0.7                                        | dB                                           |
-| Gain Flatness                                    |                                              |                                              | 5,6                                          |                                              | ± 0.85                                       | dB                                           |
-| Gain Variation Over Temperature 2/               | S21/ ⁰ C                                     | RFIN =-25 dBm                                | 4, 5, 6                                      |                                              | 0.025                                        | dB/ ⁰ C                                     |
-| Noise Figure                                     | NF                                           |                                              | 4                                            |                                              | 5.5                                          | dB                                           |
-| Output Power for 1dB Compression 2/ 3/           | OP1dB                                        |                                              | 5,6 4,5,6                                    | 16                                           | 6                                            | dB dBm                                       |
-|                                                  |                                              |                                              | 4,5                                          | 25                                           |                                              |                                              |
-| Output Third Order Intercept 2/ 4/               | OIP3                                         |                                              | 6                                            | 22                                           |                                              | dBm                                          |
-| Frequency = 16 GHz Continuous Wave(CW) input     | Frequency = 16 GHz Continuous Wave(CW) input | Frequency = 16 GHz Continuous Wave(CW) input | Frequency = 16 GHz Continuous Wave(CW) input | Frequency = 16 GHz Continuous Wave(CW) input | Frequency = 16 GHz Continuous Wave(CW) input | Frequency = 16 GHz Continuous Wave(CW) input |
-| Gain                                             | S21                                          | RFIN =-25 dBm                                | 4,5,6                                        | 10.2                                         |                                              | dB                                           |
-|                                                  | ∆GP                                          | RFIN =-25 dBm                                | 4                                            |                                              | ± 0.9                                        | dB                                           |
-| Gain Flatness Gain Variation Over Temperature 2/ | S21/ ⁰ C                                     | RFIN =-25 dBm                                | 5,6 4, 5, 6                                  |                                              | ± 1.35 0.025                                 | dB dB/ C                                    |
-|                                                  |                                              |                                              | 4                                            |                                              | 4.5                                          | ⁰ dB                                         |
-| Noise Figure                                     | NF                                           |                                              | 5,6                                          |                                              | 5.5                                          | dB                                           |
-| Output Power for 1dB Compression 2/ 3/           | OP1dB                                        |                                              | 4,5,6                                        | 13                                           |                                              | dBm                                          |
-|                                                  |                                              |                                              | 4                                            | 23                                           |                                              |                                              |
-| Output Third Order Intercept 2/ 4/               | OIP3                                         |                                              | 5                                            | 22                                           |                                              | dBm                                          |
-| Frequency = 20 GHz Continuous Wave(CW) input     | Frequency = 20 GHz Continuous Wave(CW) input | Frequency = 20 GHz Continuous Wave(CW) input | Frequency = 20 GHz Continuous Wave(CW) input | Frequency = 20 GHz Continuous Wave(CW) input | Frequency = 20 GHz Continuous Wave(CW) input | Frequency = 20 GHz Continuous Wave(CW) input |
-| Gain                                             | S21                                          | RFIN =-25 dBm                                | 4,5,6                                        | 8                                            |                                              | dB                                           |
-| Gain Flatness                                    | ∆GP                                          | RFIN =-25 dBm                                | 4                                            |                                              | ± 0.9 ±                                      | dB dB                                        |
-| Gain Variation Over Temperature 2/               | S21/ ⁰ C                                     | RFIN =-25 dBm                                | 5,6 4, 5, 6                                  |                                              | 1.35 0.025                                   | dB/ ⁰ C                                     |
-|                                                  |                                              |                                              | 4                                            |                                              | 5.5                                          | dB                                           |
-| Noise Figure                                     | NF                                           |                                              | 5,6                                          |                                              | 6.5                                          | dB                                           |
-| Output Power for 1dB Compression 2/ 3/           | OP1dB                                        |                                              | 4,5,6                                        | 10                                           |                                              | dBm                                          |
-|                                                  |                                              |                                              | 4                                            | 20                                           |                                              |                                              |
-| Output Third Order Intercept 2/ 4/               | OIP3                                         |                                              | 5 6                                          | 18 15                                        |                                              | dBm                                          |
-| Power Supplies                                   | Power Supplies                               | Power Supplies                               | Power Supplies                               | Power Supplies                               | Power Supplies                               | Power Supplies                               |
-| Quiescent supply current                         | Idd                                          | No signal at RFIN                            | 1, 2, 3                                      |                                              | 80                                           | mA                                           |
+| Parameter | Symbol | Conditions 1/ | GroupA | Limits | Limits | Units |
+| - | - | - | - | - | - | - |
+| See notes at end of table |  | Unless otherwise specified | Subgroups | Min | Max |  |
+| Frequency = 2 GHz Continuous Wave(CW) input | Frequency = 2 GHz Continuous Wave(CW) input | Frequency = 2 GHz Continuous Wave(CW) input | Frequency = 2 GHz Continuous Wave(CW) input | Frequency = 2 GHz Continuous Wave(CW) input | Frequency = 2 GHz Continuous Wave(CW) input | Frequency = 2 GHz Continuous Wave(CW) input |
+| Gain | S21 | RFIN =-25 dBm | 4,5,6 | 11.5 |  | dB |
+|  |  | RFIN =-25 dBm | 4 |  | ± 0.35 | dB |
+| Gain Flatness | ∆GP |  | 5,6 |  | ± 0.45 | dB |
+| Gain Variation Over Temperature 2/ | S21/ ⁰ C | RFIN =-25 dBm | 4, 5, 6 |  | 0.025 | dB/ ⁰ C  |
+| Noise Figure | NF |  | 4 |  | 5.5 | dB |
+| Output Power for 1dB Compression 2/ 3/ | OP1dB |  | 5,6 4,5,6 | 16 | 6 | dB dBm |
+|  |  |  | 4,5 | 25 |  |  |
+| Output Third Order Intercept 2/ 4/ | OIP3 |  | 6 | 22 |  | dBm |
+| Frequency = 6 GHz Continuous Wave(CW) input | Frequency = 6 GHz Continuous Wave(CW) input | Frequency = 6 GHz Continuous Wave(CW) input | Frequency = 6 GHz Continuous Wave(CW) input | Frequency = 6 GHz Continuous Wave(CW) input | Frequency = 6 GHz Continuous Wave(CW) input | Frequency = 6 GHz Continuous Wave(CW) input |
+| Gain | S21 | RFIN =-25 dBm | 4,5,6 | 11.5 |  | dB |
+|  | ∆GP | RFIN =-25 dBm | 4 |  | ± 0.7 | dB |
+| Gain Flatness |  |  | 5,6 |  | ± 0.85 | dB |
+| Gain Variation Over Temperature 2/ | S21/ ⁰ C | RFIN =-25 dBm | 4, 5, 6 |  | 0.025 | dB/ ⁰ C  |
+| Noise Figure | NF |  | 4 |  | 5.5 | dB |
+| Output Power for 1dB Compression 2/ 3/ | OP1dB |  | 5,6 4,5,6 | 16 | 6 | dB dBm |
+|  |  |  | 4,5 | 25 |  |  |
+| Output Third Order Intercept 2/ 4/ | OIP3 |  | 6 | 22 |  | dBm |
+| Frequency = 16 GHz Continuous Wave(CW) input | Frequency = 16 GHz Continuous Wave(CW) input | Frequency = 16 GHz Continuous Wave(CW) input | Frequency = 16 GHz Continuous Wave(CW) input | Frequency = 16 GHz Continuous Wave(CW) input | Frequency = 16 GHz Continuous Wave(CW) input | Frequency = 16 GHz Continuous Wave(CW) input |
+| Gain | S21 | RFIN =-25 dBm | 4,5,6 | 10.2 |  | dB |
+|  | ∆GP | RFIN =-25 dBm | 4 |  | ± 0.9 | dB |
+| Gain Flatness Gain Variation Over Temperature 2/ | S21/ ⁰ C | RFIN =-25 dBm | 5,6 4, 5, 6 |  | ± 1.35 0.025 | dB dB/ C  |
+|  |  |  | 4 |  | 4.5 | ⁰ dB |
+| Noise Figure | NF |  | 5,6 |  | 5.5 | dB |
+| Output Power for 1dB Compression 2/ 3/ | OP1dB |  | 4,5,6 | 13 |  | dBm |
+|  |  |  | 4 | 23 |  |  |
+| Output Third Order Intercept 2/ 4/ | OIP3 |  | 5 | 22 |  | dBm |
+| Frequency = 20 GHz Continuous Wave(CW) input | Frequency = 20 GHz Continuous Wave(CW) input | Frequency = 20 GHz Continuous Wave(CW) input | Frequency = 20 GHz Continuous Wave(CW) input | Frequency = 20 GHz Continuous Wave(CW) input | Frequency = 20 GHz Continuous Wave(CW) input | Frequency = 20 GHz Continuous Wave(CW) input |
+| Gain | S21 | RFIN =-25 dBm | 4,5,6 | 8 |  | dB |
+| Gain Flatness | ∆GP | RFIN =-25 dBm | 4 |  | ± 0.9 ± | dB dB |
+| Gain Variation Over Temperature 2/ | S21/ ⁰ C | RFIN =-25 dBm | 5,6 4, 5, 6 |  | 1.35 0.025 | dB/ ⁰ C  |
+|  |  |  | 4 |  | 5.5 | dB |
+| Noise Figure | NF |  | 5,6 |  | 6.5 | dB |
+| Output Power for 1dB Compression 2/ 3/ | OP1dB |  | 4,5,6 | 10 |  | dBm |
+|  |  |  | 4 | 20 |  |  |
+| Output Third Order Intercept 2/ 4/ | OIP3 |  | 5 6 | 18 15 |  | dBm |
+| Power Supplies | Power Supplies | Power Supplies | Power Supplies | Power Supplies | Power Supplies | Power Supplies |
+| Quiescent supply current | Idd | No signal at RFIN | 1, 2, 3 |  | 80 | mA |
 
 ## TABLE I NOTES:
 
@@ -165,13 +165,13 @@ Figure 2 - Terminal Connections
 
 ## TABLE IIA - ELECTRICAL TEST REQUIREMENTS
 
-| Test Requirements                       | Subgroups (in accordance with MIL-PRF-38535, Table III)   |
-|-----------------------------------------|-----------------------------------------------------------|
-| Interim Electrical Parameters           | 1                                                         |
-| Final Electrical Parameters             | 1, 4 1/ 2/                                                |
-| Group A Test Requirements               | 1, 2, 3, 4, 5, 6                                          |
-| Group C end-point electrical parameters | 1, 4 2/                                                   |
-| Group Dend-point electrical parameters  | 1, 4                                                      |
+| Test Requirements | Subgroups (in accordance with MIL-PRF-38535, Table III) |
+| - | - |
+| Interim Electrical Parameters | 1 |
+| Final Electrical Parameters | 1, 4 1/ 2/ |
+| Group A Test Requirements | 1, 2, 3, 4, 5, 6 |
+| Group C end-point electrical parameters | 1, 4 2/ |
+| Group Dend-point electrical parameters | 1, 4 |
 
 Table IIA Notes:
 
@@ -181,10 +181,10 @@ Table IIA Notes:
 
 ## TABLE IIB - BURN-IN / LIFE TEST DELTA LIMITS 1/
 
-| Parameter            | Symbol   | Delta   | Units   |
-|----------------------|----------|---------|---------|
-| Gain 2/ 3/           | S21      | ±1.0    | dB      |
-| Supply Current 2/ 4/ | Idd      | ±10     | %       |
+| Parameter | Symbol | Delta | Units |
+| - | - | - | - |
+| Gain 2/ 3/ | S21 | ±1.0 | dB |
+| Supply Current 2/ 4/ | Idd | ±10 | % |
 
 Table IIB Notes:
 
@@ -230,14 +230,14 @@ The LH250 package and outline dimensions can be found at http://www.analog.com o
 
 ## ORDERING GUIDE
 
-| Model           | Temperature Range   | Package Description                   | Package Option   |
-|-----------------|---------------------|---------------------------------------|------------------|
-| ADH463-701LH250 | -40 °C to +85 °C    | 12 Lead Ceramic Leadless Chip Carrier | LH250 (E-12-6)   |
+| Model | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADH463-701LH250 | -40 °C to +85 °C | 12 Lead Ceramic Leadless Chip Carrier | LH250 (E-12-6) |
 
-| Revision History   | Revision History        | Revision History   |
-|--------------------|-------------------------|--------------------|
-| Rev                | Description of Change   | Date               |
-| A                  | Initial Product Release | 4/20/23            |
-| B                  | UpdateTable I           | 5/9/23             |
+| Revision History | Revision History | Revision History |
+| - | - | - |
+| Rev | Description of Change | Date |
+| A | Initial Product Release | 4/20/23 |
+| B | UpdateTable I | 5/9/23 |
 
 <!-- image -->

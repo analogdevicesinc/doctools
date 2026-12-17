@@ -7,24 +7,24 @@ The MAX1698 features digital soft-start and adjustable lossless LED current cont
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF, 25V X5R ceramic cap (1812) Taiyo Yuden TMK432BJ106KM                             |
-| C2            |     1 | 1µF, 25V X5R ceramic cap (1206) Taiyo Yuden TMK316BJ105KL or Murata GRM42-6X7R105K025A |
-| C3            |     1 | 1µF, 6.3V X5R ceramic cap (0603) Taiyo Yuden JMK107BJ105KA                             |
-| D1            |     1 | 40V, 0.5A Schottky diode (SOD-123) Motorola MBR0540T1 or Nihon EP05Q04                 |
-| D2            |     1 | 24V, 350mW zener diode (SOT-23) Central Semiconductor CMPZ5253B                        |
-| D3-D11        |     9 | White LEDs Nichia NSPW500BS (T-1-3/4)                                                  |
-| L1            |     1 | 10µH inductor Sumida CDRH5D18-100NC                                                    |
-| N1            |     1 | 30V, 2.2A, N-channel MOSFET (SuperSOT™-3) Fairchild Semiconductor FDN337N              |
-| R1            |     1 | 500k Ω potentiometer Bourns 3352E-1-504                                                |
-| R2, R3, R4    |     3 | 15 Ω ±1% resistors (0805)                                                              |
-| U1            |     1 | MAX1698EUB (10-pin µMAX)                                                               |
-| JU1           |     1 | 3-pin header                                                                           |
-| None          |     1 | Shunt (JU1)                                                                            |
-| None          |     1 | MAX1698 PC board                                                                       |
-| None          |     1 | MAX1698 data sheet                                                                     |
-| None          |     1 | MAX1698 EV kit data sheet                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF, 25V X5R ceramic cap (1812) Taiyo Yuden TMK432BJ106KM |
+| C2 | 1 | 1µF, 25V X5R ceramic cap (1206) Taiyo Yuden TMK316BJ105KL or Murata GRM42-6X7R105K025A |
+| C3 | 1 | 1µF, 6.3V X5R ceramic cap (0603) Taiyo Yuden JMK107BJ105KA |
+| D1 | 1 | 40V, 0.5A Schottky diode (SOD-123) Motorola MBR0540T1 or Nihon EP05Q04 |
+| D2 | 1 | 24V, 350mW zener diode (SOT-23) Central Semiconductor CMPZ5253B |
+| D3-D11 | 9 | White LEDs Nichia NSPW500BS (T-1-3/4) |
+| L1 | 1 | 10µH inductor Sumida CDRH5D18-100NC |
+| N1 | 1 | 30V, 2.2A, N-channel MOSFET (SuperSOT™-3) Fairchild Semiconductor FDN337N |
+| R1 | 1 | 500k Ω potentiometer Bourns 3352E-1-504 |
+| R2, R3, R4 | 3 | 15 Ω ±1% resistors (0805) |
+| U1 | 1 | MAX1698EUB (10-pin µMAX) |
+| JU1 | 1 | 3-pin header |
+| None | 1 | Shunt (JU1) |
+| None | 1 | MAX1698 PC board |
+| None | 1 | MAX1698 data sheet |
+| None | 1 | MAX1698 EV kit data sheet |
 
 - ♦ Input Voltage Down to +0.8V
 - ♦ 3x3 White LED Array
@@ -37,22 +37,22 @@ The MAX1698 features digital soft-start and adjustable lossless LED current cont
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1698EVKIT | 0°C to +70°C  | 10 µMAX      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1698EVKIT | 0°C to +70°C | 10 µMAX |
 
 ## Component Suppliers
 
-| SUPPLIER                   | PHONE        | FAX          |
-|----------------------------|--------------|--------------|
-| Central Semiconductor      | 516-435-1110 | 516-435-1824 |
-| Fairchild                  | 408-822-2000 | 408-822-2102 |
-| Motorola                   | 602-303-5454 | 602-994-6430 |
-| Murata                     | 814-956-0666 | 847-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Central Semiconductor | 516-435-1110 | 516-435-1824 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| Motorola | 602-303-5454 | 602-994-6430 |
+| Murata | 814-956-0666 | 847-238-0490 |
 | Nichia America Corporation | 408-573-0933 | 408-573-0934 |
-| Nihon USA                  | 661-867-2555 | 661-867-2698 |
-| Sumida                     | 708-956-0666 | 708-956-0702 |
-| Taiyo Yuden                | 408-573-4150 | 408-573-4159 |
+| Nihon USA | 661-867-2555 | 661-867-2698 |
+| Sumida | 708-956-0666 | 708-956-0702 |
+| Taiyo Yuden | 408-573-4150 | 408-573-4159 |
 
 Note: Please indicate that you are using the MAX1698 when contacting these component suppliers.
 
@@ -111,10 +111,10 @@ Zener diode D2 clamps the output voltage VOUT at +24V if the LED array circuit o
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1698 OUTPUT                      |
-|------------------|------------------|-------------------------------------|
-| 1 and 2          | Connected to VCC | MAX1698 enabled, V OUT = up to +24V |
-| 2 and 3          | Connected to GND | Shutdown mode, V OUT = V IN - V D1  |
+| SHUNT LOCATION | SHDN PIN | MAX1698 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VCC | MAX1698 enabled, V OUT = up to +24V |
+| 2 and 3 | Connected to GND | Shutdown mode, V OUT = V IN - V D1 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

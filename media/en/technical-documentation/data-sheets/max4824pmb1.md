@@ -37,28 +37,28 @@ Pmod is a trademark of Digilent Inc.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                            |
-|---------------|-------|--------------------------------------------------------|
-| J1            |     1 | 12-pin (2 x 6) right-angle male header                 |
-| J2            |     1 | 10-pin (2 x 5) straight male header                    |
-| R1-R8         |     8 | 150 I Q 5% resistors (0603)                            |
-| U1            |     1 | 8-channel relay driver (20 TQFN-EP*) Maxim MAX4824ETP+ |
-| -             |     1 | PCB: EPCB4824PM1                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 12-pin (2 x 6) right-angle male header |
+| J2 | 1 | 10-pin (2 x 5) straight male header |
+| R1-R8 | 8 | 150 I Q 5% resistors (0603) |
+| U1 | 1 | 8-channel relay driver (20 TQFN-EP*) Maxim MAX4824ETP+ |
+| - | 1 | PCB: EPCB4824PM1 |
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                               |
-|---------------|-------|---------------------------------------------------------------------------|
-| C1            |     1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K          |
-| C2            |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01D |
-| C3            |     1 | 2.2 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A225K/0.80   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K |
+| C2 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01D |
+| C3 | 1 | 2.2 F F Q 10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A225K/0.80 |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX4824PMB1 when contacting these component suppliers.
 
@@ -80,37 +80,37 @@ Example software and drivers are available that execute directly  without  modif
 
 ## Table 1. Connector J1 (GPIO Communication)
 
-|   PIN | SIGNAL   | DESCRIPTION                                                                                                         |
-|-------|----------|---------------------------------------------------------------------------------------------------------------------|
-|     1 | CS       | Chip-select input. This active-low signal latches in the values of LVL and A2, A1, A0.                              |
-|     2 | LVL      | Level input. When latched by CS , this signal determines whether a relay at a given address (A2, A1, A0) is active. |
-|     3 | A1       | A1 input. Relay address bit 1.                                                                                      |
-|     4 | A0       | A0 input. Relay address bit 0.                                                                                      |
-|     5 | GND      | Ground                                                                                                              |
-|     6 | VCC      | Power supply                                                                                                        |
-|     7 | A2       | A2 input. Relay address bit 2.                                                                                      |
-|     8 | RES      | Reset Input. This active-low pin sets all eight relays inactive.                                                    |
-|     9 | SET      | Set Input. This active-low pin sets all eight relays active.                                                        |
-|    10 | PSAVE    | Reduces coil current to relay hold-current threshold.                                                               |
-|    11 | GND      | Ground                                                                                                              |
-|    12 | VCC      | Power supply                                                                                                        |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | CS | Chip-select input. This active-low signal latches in the values of LVL and A2, A1, A0. |
+| 2 | LVL | Level input. When latched by CS , this signal determines whether a relay at a given address (A2, A1, A0) is active. |
+| 3 | A1 | A1 input. Relay address bit 1. |
+| 4 | A0 | A0 input. Relay address bit 0. |
+| 5 | GND | Ground |
+| 6 | VCC | Power supply |
+| 7 | A2 | A2 input. Relay address bit 2. |
+| 8 | RES | Reset Input. This active-low pin sets all eight relays inactive. |
+| 9 | SET | Set Input. This active-low pin sets all eight relays active. |
+| 10 | PSAVE | Reduces coil current to relay hold-current threshold. |
+| 11 | GND | Ground |
+| 12 | VCC | Power supply |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 Table 2. Connector J2
 
-|   PIN | SIGNAL   | DESCRIPTION         |
-|-------|----------|---------------------|
-|     1 | OUT3     | Open-drain output 1 |
-|     2 | OUT2     | Open-drain output 2 |
-|     3 | OUT4     | Open-drain output 3 |
-|     4 | OUT1     | Open-drain output 4 |
-|     5 | OUT5     | Open-drain output 5 |
-|     6 | OUT8     | Open-drain output 6 |
-|     7 | OUT6     | Open-drain output 7 |
-|     8 | OUT7     | Open-drain output 8 |
-|     9 | GND      | Ground              |
-|    10 | VCC      | Power supply        |
+| PIN | SIGNAL | DESCRIPTION |
+| - | - | - |
+| 1 | OUT3 | Open-drain output 1 |
+| 2 | OUT2 | Open-drain output 2 |
+| 3 | OUT4 | Open-drain output 3 |
+| 4 | OUT1 | Open-drain output 4 |
+| 5 | OUT5 | Open-drain output 5 |
+| 6 | OUT8 | Open-drain output 6 |
+| 7 | OUT6 | Open-drain output 7 |
+| 8 | OUT7 | Open-drain output 8 |
+| 9 | GND | Ground |
+| 10 | VCC | Power supply |
 
 ## MAX4824PMB1 Peripheral Module
 
@@ -166,8 +166,8 @@ Figure 7. MAX4824PMB1 Peripheral Module Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART         | TYPE              |
-|--------------|-------------------|
+| PART | TYPE |
+| - | - |
 | MAX4824PMB1# | Peripheral Module |
 
 # Denotes RoHS compliant.
@@ -176,8 +176,8 @@ Figure 7. MAX4824PMB1 Peripheral Module Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/12 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

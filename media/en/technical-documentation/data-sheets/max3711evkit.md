@@ -5,21 +5,21 @@
 
 The MAX3711 evaluation kit (EV kit) is a fully assembled and  tested  demonstration  board  that  provides  electrical  and  optical  evaluation  of  the  MAX3711,  which  is a  125Mbps  to  3.125Gbps  integrated  limiting  amplifier with  a  dual-loop  laser  driver.  The  controlling  software communicates with the  EV  kit  through  the  USB  port  of the included card and provides simplified control of all functions of the device. The EV kit can be fully powered by  the  USB  port  or  the  user  can  choose  to  power  the device with an external 3.3V supply while the USB port supplies  the  included  HFRD-46-1  USB  daughter  card. The  laser  connection  on  the  evaluation  board  allows attachment of lasers in TOSA packages.
 
-| DESIGNATION                             |   QTY | DESCRIPTION                              |
-|-----------------------------------------|-------|------------------------------------------|
-| C1, C4, C5, C8, C26, C27, C38           |     7 | 1000pF Q 10% ceramic capacitors (0402)   |
-| C2, C3, C6, C7, C12, C13, C16, C17, C28 |     9 | 0.01 F F Q 10% ceramic capacitors (0402) |
-| C9                                      |     1 | 1pF Q 0.25pF ceramic capacitor (0402)    |
-| C10                                     |     1 | 6.8pF Q 5% ceramic capacitor (0402)      |
-| C11                                     |     1 | 22pF Q 10% ceramic capacitor (0402)      |
-| C14                                     |     1 | 8.2pF Q 0.25pF ceramic capacitor (0402)  |
-| C15                                     |     1 | 100pF Q 5% ceramic capacitor (0402)      |
-| C18                                     |     1 | 12pF Q 10% ceramic capacitor (0402)      |
-| C23, C29                                |     2 | 10 F F Q 20% ceramic capacitors (0603)   |
-| C24, C25, C31, C35, C37                 |     5 | 0.1 F F Q 10% ceramic capacitors (0402)  |
-| D1, D2                                  |     2 | Red LEDs                                 |
-| D4, D7                                  |     2 | Green LEDs                               |
-| D5                                      |     1 | Laser (user installed)                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C5, C8, C26, C27, C38 | 7 | 1000pF Q 10% ceramic capacitors (0402) |
+| C2, C3, C6, C7, C12, C13, C16, C17, C28 | 9 | 0.01 F F Q 10% ceramic capacitors (0402) |
+| C9 | 1 | 1pF Q 0.25pF ceramic capacitor (0402) |
+| C10 | 1 | 6.8pF Q 5% ceramic capacitor (0402) |
+| C11 | 1 | 22pF Q 10% ceramic capacitor (0402) |
+| C14 | 1 | 8.2pF Q 0.25pF ceramic capacitor (0402) |
+| C15 | 1 | 100pF Q 5% ceramic capacitor (0402) |
+| C18 | 1 | 12pF Q 10% ceramic capacitor (0402) |
+| C23, C29 | 2 | 10 F F Q 20% ceramic capacitors (0603) |
+| C24, C25, C31, C35, C37 | 5 | 0.1 F F Q 10% ceramic capacitors (0402) |
+| D1, D2 | 2 | Red LEDs |
+| D4, D7 | 2 | Green LEDs |
+| D5 | 1 | Laser (user installed) |
 
 ## MAX3711 Evaluation Kit
 
@@ -37,35 +37,35 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                                              |   QTY | DESCRIPTION                           |
-|----------------------------------------------------------|-------|---------------------------------------|
-| J1-J4, J7, J8                                            |     6 | Edge-mount SMA connectors             |
-| J10                                                      |     1 | PC-mount SMB connector                |
-| J13, J15, TP1-TP6, TP9-TP13, TP17-TP19, TP21, TP22, TP25 |    19 | Test points                           |
-| J14                                                      |     1 | Micropitch connector                  |
-| JU19-JU21                                                |     3 | 2-pin headers, 0.1in centers          |
-| JU26                                                     |     1 | 3-pin header, 0.1in centers           |
-| L1                                                       |     1 | Ferrite bead (0402) Murata BLM15HG102 |
-| L2                                                       |     1 | 47nH Q 20% inductor                   |
-| L3, L5, L6                                               |     3 | 4.7 F H Q 20% inductors               |
-| Q1, Q2                                                   |     2 | npn transistors Zetex FMMT491A        |
-| R1, R3                                                   |     2 | 4.7k I Q 5% resistors (0402)          |
-| R2                                                       |     0 | Not installed, resistor (0402)        |
-| R4, R51                                                  |     2 | 10.0k I Q 1% resistors (0402)         |
-| R5, R6                                                   |     2 | 0 I resistors (0402)                  |
-| R8                                                       |     1 | 6.04k I Q 1% resistor (0402)          |
-| R9                                                       |     1 | 47 I Q 5% resistor (0402)             |
-| R10                                                      |     1 | 82 I Q 5% resistor (0402)             |
-| R11                                                      |     1 | 220 I Q 5% resistor (0402)            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1-J4, J7, J8 | 6 | Edge-mount SMA connectors |
+| J10 | 1 | PC-mount SMB connector |
+| J13, J15, TP1-TP6, TP9-TP13, TP17-TP19, TP21, TP22, TP25 | 19 | Test points |
+| J14 | 1 | Micropitch connector |
+| JU19-JU21 | 3 | 2-pin headers, 0.1in centers |
+| JU26 | 1 | 3-pin header, 0.1in centers |
+| L1 | 1 | Ferrite bead (0402) Murata BLM15HG102 |
+| L2 | 1 | 47nH Q 20% inductor |
+| L3, L5, L6 | 3 | 4.7 F H Q 20% inductors |
+| Q1, Q2 | 2 | npn transistors Zetex FMMT491A |
+| R1, R3 | 2 | 4.7k I Q 5% resistors (0402) |
+| R2 | 0 | Not installed, resistor (0402) |
+| R4, R51 | 2 | 10.0k I Q 1% resistors (0402) |
+| R5, R6 | 2 | 0 I resistors (0402) |
+| R8 | 1 | 6.04k I Q 1% resistor (0402) |
+| R9 | 1 | 47 I Q 5% resistor (0402) |
+| R10 | 1 | 82 I Q 5% resistor (0402) |
+| R11 | 1 | 220 I Q 5% resistor (0402) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                 |
-|---------------|-------|-----------------------------|
-| R12           |     1 | 39 I Q 5% resistor (0402)   |
-| R14, R15      |     2 | 22 I Q 5% resistors (0402)  |
-| R24           |     1 | 100 I Q 1% resistor (0402)  |
-| R32, R35-R38  |     0 | Not installed, resistors    |
-| R50, R52-R54  |     4 | 1k I Q 1% resistors (0402)  |
-| S1            |     1 | SP3T switch Alps SSSS211900 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R12 | 1 | 39 I Q 5% resistor (0402) |
+| R14, R15 | 2 | 22 I Q 5% resistors (0402) |
+| R24 | 1 | 100 I Q 1% resistor (0402) |
+| R32, R35-R38 | 0 | Not installed, resistors |
+| R50, R52-R54 | 4 | 1k I Q 1% resistors (0402) |
+| S1 | 1 | SP3T switch Alps SSSS211900 |
 
 - MAX3711 EV kit
 - Windows M PC
@@ -88,18 +88,18 @@ Windows is a registered trademark and registered service mark of Microsoft Corpo
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| U1            |     1 | Limiting amplifier and laser driver (24 TQFN-EP*) Maxim MAX3711ETG+ |
-| U2            |     1 | EEPROM                                                              |
-| -             |     1 | HFRD-46-1 USB interface card                                        |
-| -             |     1 | PCB: MAX3711 EVALUATION BOARD+                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Limiting amplifier and laser driver (24 TQFN-EP*) Maxim MAX3711ETG+ |
+| U2 | 1 | EEPROM |
+| - | 1 | HFRD-46-1 USB interface card |
+| - | 1 | PCB: MAX3711 EVALUATION BOARD+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated (Zetex)            | 805-446-4800 | www.diodes.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated (Zetex) | 805-446-4800 | www.diodes.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
 
 Note: Indicate that you are using the MAX3711 when contacting these component suppliers.
@@ -237,8 +237,8 @@ Figure 9. MAX3711 EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3711EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -253,9 +253,9 @@ Figure 9. MAX3711 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/12 | Initial release | - |
 
 <!-- image -->
 

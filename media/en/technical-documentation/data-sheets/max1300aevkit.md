@@ -15,13 +15,13 @@ Contact the factory for free samples of the pin-compatible MAX1300BEUG+ to evalu
 
 Ordering Information appears at end of data sheet.
 
-| DESIGNATION                                                                                                                     |   QTY | DESCRIPTION                                                          |
-|---------------------------------------------------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------|
-| C1-C4, C16, C17, C20-C24, C27, C28, C31, C37, C100, C101, C104-C108, C111, C112, C125, C127, C143, C144, C145, C171, C173, C174 |    32 | 0.1µF Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K    |
-| C5, C6, C15                                                                                                                     |     3 | 220pF Q 5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C1H221J  |
-| C7-C13                                                                                                                          |     7 | 0.1µF Q 10%, 16V X7R ceramic capacitors (0805) Murata GRM219R71C104K |
-| C18, C19, C102, C117, C119, C123, C124, C126, C128                                                                              |     9 | 10µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K  |
-| C25, C26, C116, C118, C122, C175                                                                                                |     6 | 4.7µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR71E475M |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C4, C16, C17, C20-C24, C27, C28, C31, C37, C100, C101, C104-C108, C111, C112, C125, C127, C143, C144, C145, C171, C173, C174 | 32 | 0.1µF Q 10%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C5, C6, C15 | 3 | 220pF Q 5%, 50V C0G ceramic capacitors (0805) Murata GRM2165C1H221J |
+| C7-C13 | 7 | 0.1µF Q 10%, 16V X7R ceramic capacitors (0805) Murata GRM219R71C104K |
+| C18, C19, C102, C117, C119, C123, C124, C126, C128 | 9 | 10µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E106K |
+| C25, C26, C116, C118, C122, C175 | 6 | 4.7µF Q 10%, 25V X5R ceramic capacitors (1206) Murata GRM31CR71E475M |
 
 Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Corp.
 
@@ -40,94 +40,40 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List
 
-| DESIGNATION                                                                                          |   QTY | DESCRIPTION                                                           |
-|------------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------|
-| C29                                                                                                  |     1 | 0.1µF Q 5 %, 50V C0G ceramic capacitor (1206) Murata GRM31C5C14104J   |
-| C103, C170                                                                                           |     2 | 1µF Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K    |
-| C109, C110, C142                                                                                     |     3 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J    |
-| C113, C114                                                                                           |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J    |
-| C115                                                                                                 |     1 | 0.033µF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K |
-| C120, C121                                                                                           |     2 | 47µF Q 20%, 6.3V capacitors (B1) SANYO 6TPC47MB                       |
-| C129, C131, C133, C135, C139, C146, C148, C150, C152, C154, C156, C158, C160, C162, C164, C166, C168 |    17 | 47nF Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C473K   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C29 | 1 | 0.1µF Q 5 %, 50V C0G ceramic capacitor (1206) Murata GRM31C5C14104J |
+| C103, C170 | 2 | 1µF Q 10%, 16V X5R ceramic capacitors (0603) Murata GRM188R61C105K |
+| C109, C110, C142 | 3 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C113, C114 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J |
+| C115 | 1 | 0.033µF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K |
+| C120, C121 | 2 | 47µF Q 20%, 6.3V capacitors (B1) SANYO 6TPC47MB |
+| C129, C131, C133, C135, C139, C146, C148, C150, C152, C154, C156, C158, C160, C162, C164, C166, C168 | 17 | 47nF Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C473K |
 
-| DESIGNATION                                                                                    |   QTY | DESCRIPTION                                                           |
-|------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------|
-| C130, C132, C134, C136, C147, C149, C151, C153, C155, C157, C159, C161, C163, C165, C167, C169 |    16 | 1nF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K    |
-| C137, C138                                                                                     |     2 | 39pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H390J    |
-| C140, C172                                                                                     |     2 | 0.01µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
-| C141                                                                                           |     1 | 15pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H150J     |
-| D1, D2                                                                                         |     2 | 50V, 1A general-purpose diodes (SMA)                                  |
-| D3                                                                                             |     1 | Green LED (0603)                                                      |
-| D4                                                                                             |     1 | 15V zener diode (DO35) Diodes Inc 1N5245B-T                           |
-| D5-D8                                                                                          |     4 | 30V, 1A Schottky diodes (SOD123) Diodes Inc. B130LAW                  |
-| J100                                                                                           |     0 | Not installed, dual-row 24-pin (2 x 12) header                        |
-| J101                                                                                           |     1 | 20-pin (2 x 10) header                                                |
-| JSPI                                                                                           |     0 | Not installed, 6-pin header                                           |
-| JTAG1                                                                                          |     1 | 6-pin header                                                          |
-| JTAG2                                                                                          |     1 | 10-pin (2 x 5) header                                                 |
-| JU1-JU8, JU10, JU11, JU12                                                                      |    11 | 3-pin headers                                                         |
-| JU9, JU101-JU104                                                                               |     5 | 2-pin headers                                                         |
-| JU105                                                                                          |     0 | Not installed, 3-pin header                                           |
-| JU107-JU110                                                                                    |     0 | Not installed, 2-pin headers                                          |
-| L100                                                                                           |     1 | Ferrite bead (0603) TDK MMZ1608R301A                                  |
-| L101                                                                                           |     1 | 22µH, 0.11 I , 300mA inductor Coilcraft DS1608C-223ML                 |
-| LED1, LED2, LED3                                                                               |     3 | Red LEDs (0603) Panasonic LNJ208R8ARA                                 |
-| P100                                                                                           |     1 | USB type-B right-angle PC-mount receptacle                            |
-| PGND, VIN                                                                                      |     2 | Uninsulated banana panel jacks                                        |
-
-## MAX1300A Evaluation Kit
-
-## Evaluates: MAX1300A/MAX1300B
-
-## Component List (continued)
-
-| DESIGNATION                                    |   QTY | DESCRIPTION                                                                      |
-|------------------------------------------------|-------|----------------------------------------------------------------------------------|
-| Q100                                           |     0 | Not installed, p-channel FET (SOT223) Fairchild NDT456P                          |
-| R1, R2                                         |     2 | 100 I Q 1% resistors (0603)                                                      |
-| R3-R8                                          |     6 | 21 I Q 1% resistors (0603)                                                       |
-| R9                                             |     1 | 0 I Q 5% resistor                                                                |
-| R10-R13, R101-R105                             |     0 | Not installed, resistors (0603) R10-R13 are open; R101-R105 are short (PC trace) |
-| R14, R151                                      |     2 | 390 I Q 5% resistors (0603)                                                      |
-| R15-R19, R154, R157                            |     7 | 330 I Q 5% resistors (0603)                                                      |
-| R20, R21, R22                                  |     3 | 51 I Q 5% resistors (0603)                                                       |
-| R100, R133                                     |     2 | 1k I Q 5% resistors (0603)                                                       |
-| R106, R128, R129, R130, R132                   |     5 | 10k I Q 5% resistors (0603)                                                      |
-| R107                                           |     1 | 2.2k I Q 5% resistor (0603)                                                      |
-| R108                                           |     1 | 1.5k I Q 5% resistor (0603)                                                      |
-| R109, R110                                     |     2 | 27 I Q 5% resistors (0603)                                                       |
-| R111, R114, R120                               |     3 | 100k I Q 5% resistors (0603)                                                     |
-| R112                                           |     1 | 18.7k I Q 1% resistor (0603)                                                     |
-| R113, R115, R116, R119, R122, R123             |     6 | 10k I Q 1% resistors (0603)                                                      |
-| R117                                           |     1 | 1M I Q 5% resistor (0603)                                                        |
-| R118                                           |     1 | 34k I Q 1% resistor (0603)                                                       |
-| R121                                           |     1 | 30k I Q 1% resistor (0603)                                                       |
-| R124                                           |     1 | 20k I Q 1% resistor (0603)                                                       |
-| R125, R126, R127                               |     3 | 200 I Q 5% resistors (0603)                                                      |
-| R131, R140                                     |     2 | 680 I Q 5% resistors (0603)                                                      |
-| R134, R136, R144, R145                         |     4 | 10 I Q 5% resistors (0603)                                                       |
-| R135, R137, R138, R139, R141, R149, R150, R153 |     8 | 4.7k I Q 5% resistors (0603)                                                     |
-| R142                                           |     1 | 56 I Q 5% resistor (0603)                                                        |
-| R143                                           |     1 | 150 I Q 5% resistor (0603)                                                       |
-| R146, R147, R148, R152                         |     4 | 100 I Q 5% resistors (0603)                                                      |
-| R155, R156, R158                               |     3 | 180 I Q 5% resistors (0603)                                                      |
-| R159                                           |     1 | 47k I Q 5% resistor (0603)                                                       |
-| S100                                           |     1 | 4-position DIP switch                                                            |
-| T1                                             |     1 | 198µH, 1:1:2.6:2.6, 400kHz transformer (8 Gull Wing) HALO Electronics TGM-H281NF |
-
-| DESIGNATION          |   QTY | DESCRIPTION                                               |
-|----------------------|-------|-----------------------------------------------------------|
-| TP1, TP3, TP5, TP101 |     4 | Red multipurpose test points                              |
-| TP2, TP4, TP6, TP100 |     4 | Black multipurpose test points                            |
-| U1                   |     1 | 16-bit ADC (24 TSSOP) Maxim MAX1300AEUG+                  |
-| U2, U3               |     0 | Not installed, input buffers (8 SO) Maxim MAX9632ASA+     |
-| U4                   |     1 | 4.096V reference (8 SO) Maxim MAX6126AASA41+              |
-| U5, U6, U7           |     3 | High-speed optocouplers (8 DIP) Vishay VO2631             |
-| U8, U9               |     2 | 5V linear regulators (8 SO) Maxim MAX1659ESA+             |
-| U10                  |     1 | H-bridge driver (8 SO-EP) Maxim MAX256ASA+                |
-| U100                 |     1 | Low-power microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+ |
-| U101                 |     1 | USB-to-UART converter (32 TQFP)                           |
-| U102                 |     1 | 93C46A 3-wire EEPROM (8 SO)                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C130, C132, C134, C136, C147, C149, C151, C153, C155, C157, C159, C161, C163, C165, C167, C169 | 16 | 1nF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H102K |
+| C137, C138 | 2 | 39pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H390J |
+| C140, C172 | 2 | 0.01µF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103K |
+| C141 | 1 | 15pF Q 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H150J |
+| D1, D2 | 2 | 50V, 1A general-purpose diodes (SMA) |
+| D3 | 1 | Green LED (0603) |
+| D4 | 1 | 15V zener diode (DO35) Diodes Inc 1N5245B-T |
+| D5-D8 | 4 | 30V, 1A Schottky diodes (SOD123) Diodes Inc. B130LAW |
+| J100 | 0 | Not installed, dual-row 24-pin (2 x 12) header |
+| J101 | 1 | 20-pin (2 x 10) header |
+| JSPI | 0 | Not installed, 6-pin header |
+| JTAG1 | 1 | 6-pin header |
+| JTAG2 | 1 | 10-pin (2 x 5) header |
+| JU1-JU8, JU10, JU11, JU12 | 11 | 3-pin headers |
+| JU9, JU101-JU104 | 5 | 2-pin headers |
+| JU105 | 0 | Not installed, 3-pin header |
+| JU107-JU110 | 0 | Not installed, 2-pin headers |
+| L100 | 1 | Ferrite bead (0603) TDK MMZ1608R301A |
+| L101 | 1 | 22µH, 0.11 I , 300mA inductor Coilcraft DS1608C-223ML |
+| LED1, LED2, LED3 | 3 | Red LEDs (0603) Panasonic LNJ208R8ARA |
+| P100 | 1 | USB type-B right-angle PC-mount receptacle |
+| PGND, VIN | 2 | Uninsulated banana panel jacks |
 
 ## MAX1300A Evaluation Kit
 
@@ -135,37 +81,91 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 ## Component List (continued)
 
-| DESIGNATION      |   QTY | DESCRIPTION                                        |
-|------------------|-------|----------------------------------------------------|
-| U103, U104. U106 |     3 | LDOs (16 TSSOP-EP) Maxim MAX1793EUE33+             |
-| U105             |     1 | Step-up regulator (8 µMAX M ) Maxim MAX1795EUA+    |
-| U107             |     1 | LDO (6 SOT23) Maxim MAX1983EUT+                    |
-| U108             |     1 | SRAM (48 TSOP)                                     |
-| U109             |     0 | Not installed, flash PROM (20 VO)                  |
-| U110             |     1 | Atmel SPI K flash (8 SO)                           |
-| U111             |     1 | Spartan 3A FPGA (144-TQFP) Xilinx XC3S50A-4TQG144I |
-| Y100             |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
-| Y101             |     0 | Not installed, 32.768kHz crystal                   |
-| Y102             |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0  |
-| Y103             |     1 | 50MHz oscillator                                   |
-| -                |     1 | USB high-speed A-to-B cables, 5ft (1.5m)           |
-| -                |    16 | Shunts                                             |
-| -                |     1 | PCB: MAX1300A EVALUATION KIT                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q100 | 0 | Not installed, p-channel FET (SOT223) Fairchild NDT456P |
+| R1, R2 | 2 | 100 I Q 1% resistors (0603) |
+| R3-R8 | 6 | 21 I Q 1% resistors (0603) |
+| R9 | 1 | 0 I Q 5% resistor |
+| R10-R13, R101-R105 | 0 | Not installed, resistors (0603) R10-R13 are open; R101-R105 are short (PC trace) |
+| R14, R151 | 2 | 390 I Q 5% resistors (0603) |
+| R15-R19, R154, R157 | 7 | 330 I Q 5% resistors (0603) |
+| R20, R21, R22 | 3 | 51 I Q 5% resistors (0603) |
+| R100, R133 | 2 | 1k I Q 5% resistors (0603) |
+| R106, R128, R129, R130, R132 | 5 | 10k I Q 5% resistors (0603) |
+| R107 | 1 | 2.2k I Q 5% resistor (0603) |
+| R108 | 1 | 1.5k I Q 5% resistor (0603) |
+| R109, R110 | 2 | 27 I Q 5% resistors (0603) |
+| R111, R114, R120 | 3 | 100k I Q 5% resistors (0603) |
+| R112 | 1 | 18.7k I Q 1% resistor (0603) |
+| R113, R115, R116, R119, R122, R123 | 6 | 10k I Q 1% resistors (0603) |
+| R117 | 1 | 1M I Q 5% resistor (0603) |
+| R118 | 1 | 34k I Q 1% resistor (0603) |
+| R121 | 1 | 30k I Q 1% resistor (0603) |
+| R124 | 1 | 20k I Q 1% resistor (0603) |
+| R125, R126, R127 | 3 | 200 I Q 5% resistors (0603) |
+| R131, R140 | 2 | 680 I Q 5% resistors (0603) |
+| R134, R136, R144, R145 | 4 | 10 I Q 5% resistors (0603) |
+| R135, R137, R138, R139, R141, R149, R150, R153 | 8 | 4.7k I Q 5% resistors (0603) |
+| R142 | 1 | 56 I Q 5% resistor (0603) |
+| R143 | 1 | 150 I Q 5% resistor (0603) |
+| R146, R147, R148, R152 | 4 | 100 I Q 5% resistors (0603) |
+| R155, R156, R158 | 3 | 180 I Q 5% resistors (0603) |
+| R159 | 1 | 47k I Q 5% resistor (0603) |
+| S100 | 1 | 4-position DIP switch |
+| T1 | 1 | 198µH, 1:1:2.6:2.6, 400kHz transformer (8 Gull Wing) HALO Electronics TGM-H281NF |
+
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TP1, TP3, TP5, TP101 | 4 | Red multipurpose test points |
+| TP2, TP4, TP6, TP100 | 4 | Black multipurpose test points |
+| U1 | 1 | 16-bit ADC (24 TSSOP) Maxim MAX1300AEUG+ |
+| U2, U3 | 0 | Not installed, input buffers (8 SO) Maxim MAX9632ASA+ |
+| U4 | 1 | 4.096V reference (8 SO) Maxim MAX6126AASA41+ |
+| U5, U6, U7 | 3 | High-speed optocouplers (8 DIP) Vishay VO2631 |
+| U8, U9 | 2 | 5V linear regulators (8 SO) Maxim MAX1659ESA+ |
+| U10 | 1 | H-bridge driver (8 SO-EP) Maxim MAX256ASA+ |
+| U100 | 1 | Low-power microcontroller (68 QFN-EP) Maxim MAXQ2000-RAX+ |
+| U101 | 1 | USB-to-UART converter (32 TQFP) |
+| U102 | 1 | 93C46A 3-wire EEPROM (8 SO) |
+
+## MAX1300A Evaluation Kit
+
+## Evaluates: MAX1300A/MAX1300B
+
+## Component List (continued)
+
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U103, U104. U106 | 3 | LDOs (16 TSSOP-EP) Maxim MAX1793EUE33+ |
+| U105 | 1 | Step-up regulator (8 µMAX M ) Maxim MAX1795EUA+ |
+| U107 | 1 | LDO (6 SOT23) Maxim MAX1983EUT+ |
+| U108 | 1 | SRAM (48 TSOP) |
+| U109 | 0 | Not installed, flash PROM (20 VO) |
+| U110 | 1 | Atmel SPI K flash (8 SO) |
+| U111 | 1 | Spartan 3A FPGA (144-TQFP) Xilinx XC3S50A-4TQG144I |
+| Y100 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y101 | 0 | Not installed, 32.768kHz crystal |
+| Y102 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| Y103 | 1 | 50MHz oscillator |
+| - | 1 | USB high-speed A-to-B cables, 5ft (1.5m) |
+| - | 16 | Shunts |
+| - | 1 | PCB: MAX1300A EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                         | PHONE         | WEBSITE                     |
-|----------------------------------|---------------|-----------------------------|
-| Coilcraft, Inc.                  | 847-639-6400  | www.coilcraft.com           |
-| Diodes Incorporated              | 805-446-4800  | www.diodes.com              |
-| Fairchild Semiconductor          | 888-522-5372  | www.fairchildsemi.com       |
-| HALO Electronics, Inc.           | 650-903-3800  | www.haloelectronics.com     |
-| Hong Kong X'tals Ltd.            | +852-35112388 | www.hongkongcrystal.com     |
-| Murata Electronics North America | 770-436-1300  | www.murata-northamerica.com |
-| Panasonic Corp.                  | 800-344-2112  | www.panasonic.com           |
-| SANYO Electric Co., Ltd.         | 619-661-6835  | www.sanyo.com               |
-| TDK Corp.                        | 847-803-6100  | www.component.tdk.com       |
-| Vishay                           | 402-563-6866  | www.vishay.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| HALO Electronics, Inc. | 650-903-3800 | www.haloelectronics.com |
+| Hong Kong X'tals Ltd. | +852-35112388 | www.hongkongcrystal.com |
+| Murata Electronics North America | 770-436-1300 | www.murata-northamerica.com |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| SANYO Electric Co., Ltd. | 619-661-6835 | www.sanyo.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX1300A when contacting these component suppliers.
 
@@ -177,13 +177,13 @@ SPI is a trademark of Motorola, Inc.
 
 ## MAX1300A EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX1300A.EXE            | Application program                        |
-| CDM20600.EXE            | Installs the USB device driver             |
-| UNINSTALL.EXE           | Uninstalls the EV kit software             |
-| USB_Driver_Help_200.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX1300A.EXE | Application program |
+| CDM20600.EXE | Installs the USB device driver |
+| UNINSTALL.EXE | Uninstalls the EV kit software |
+| USB_Driver_Help_200.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -306,47 +306,47 @@ Figure 6. MAX1300A EV Kit Software (Single Conversion Tab)
 
 Table 1. Master-Side Jumper Settings (JU101-JU104)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                           |
-|----------|------------------|-----------------------------------------------------------------------|
-| JU101    | Installed*       | The on-board LDO (U103) provides 3.6V to the EV kit for internal use. |
-| JU101    | Not installed    | Disconnects the output of the on-board LDO (U103).                    |
-| JU102    | Installed*       | The on-board LDO (U104) provides 2.5V to the EV kit for internal use. |
-| JU102    | Not installed    | Disconnects the output of the on-board LDO (U104).                    |
-| JU103    | 1-2*             | The on-board LDO (U106) provides 5V to the EV kit for internal use.   |
-| JU103    | 2-3              | Disconnects the output of the on-board LDO (U106).                    |
-| JU104    | Installed*       | The on-board LDO (U107) provides 1.2V to the EV kit for internal use. |
-| JU104    | Not installed    | Disconnects the output of the on-board LDO (U106).                    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU101 | Installed* | The on-board LDO (U103) provides 3.6V to the EV kit for internal use. |
+| JU101 | Not installed | Disconnects the output of the on-board LDO (U103). |
+| JU102 | Installed* | The on-board LDO (U104) provides 2.5V to the EV kit for internal use. |
+| JU102 | Not installed | Disconnects the output of the on-board LDO (U104). |
+| JU103 | 1-2* | The on-board LDO (U106) provides 5V to the EV kit for internal use. |
+| JU103 | 2-3 | Disconnects the output of the on-board LDO (U106). |
+| JU104 | Installed* | The on-board LDO (U107) provides 1.2V to the EV kit for internal use. |
+| JU104 | Not installed | Disconnects the output of the on-board LDO (U106). |
 
 * Default position.
 
 Table 2. IC-Side Jumper Settings (JU1-JU12)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                             |
-|----------|------------------|-------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | On-board SPI. Connects the CS signal to the internal interface.                                                         |
-| JU1      | 2-3              | User-supplied SPI. Apply the CS signal to the CS PCB pad.                                                               |
-| JU2      | 1-2*             | On-board SPI. Connects the DIN signal to the internal interface.                                                        |
-| JU2      | 2-3              | User-supplied SPI. Apply the DIN signal to the DIN PCB pad.                                                             |
-| JU3      | 1-2*             | On-board SPI. Connects the SSTRB signal to the internal interface.                                                      |
-| JU3      | 2-3              | User-supplied SPI. Apply the SSTRB signal to the SSTRB PCB pad.                                                         |
-| JU4      | 1-2*             | On-board SPI. Connects the SCLK signal to the internal interface.                                                       |
-| JU4      | 2-3              | User-supplied SPI. Apply the SCLK signal to the SCLK PCB pad.                                                           |
-| JU5      | 1-2*             | On-board SPI. Connects the DOUT signal to the internal interface.                                                       |
-| JU5      | 2-3              | User-supplied SPI. Apply the DOUT signal to the DOUT PCB pad.                                                           |
-| JU6      | 1-2              | AIN0 uses the input buffer (U2).                                                                                        |
-| JU6      | 2-3*             | AIN0 bypasses the input buffer.                                                                                         |
-| JU7      | 1-2              | AIN1 uses the input buffer (U3).                                                                                        |
-| JU7      | 2-3*             | AIN1 bypasses the input buffer.                                                                                         |
-| JU8      | 1-2*             | Connects the on-board external reference (U4) to the ADC reference input of U1.                                         |
-| JU8      | 2-3              | Connects the ADC reference input pin to the VREF PCB pad.                                                               |
-| JU9      | Installed*       | Uses the external ADC reference.                                                                                        |
-| JU9      | Not installed    | Uses the internal ADC reference.                                                                                        |
-| JU10     | 1-2*             | DVDD powered by the on-board supply.                                                                                    |
-| JU10     | 2-3              | DVDD powered by the user-supplied voltage on the EXT_DVDD test point.                                                   |
-| JU11     | 1-2*             | AVDD powered by the on-board supply.                                                                                    |
-| JU11     | 2-3              | AVDD powered by the user-supplied voltage on the EXT_AVDD test point.                                                   |
-| JU12     | 1-2*             | DVDDO powered by the on-board supply.                                                                                   |
-| JU12     | 2-3              | DVDDO powered by the user-supplied voltage on the EXT_DVDDO test point. Change this setting only for user-supplied SPI. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | On-board SPI. Connects the CS signal to the internal interface. |
+| JU1 | 2-3 | User-supplied SPI. Apply the CS signal to the CS PCB pad. |
+| JU2 | 1-2* | On-board SPI. Connects the DIN signal to the internal interface. |
+| JU2 | 2-3 | User-supplied SPI. Apply the DIN signal to the DIN PCB pad. |
+| JU3 | 1-2* | On-board SPI. Connects the SSTRB signal to the internal interface. |
+| JU3 | 2-3 | User-supplied SPI. Apply the SSTRB signal to the SSTRB PCB pad. |
+| JU4 | 1-2* | On-board SPI. Connects the SCLK signal to the internal interface. |
+| JU4 | 2-3 | User-supplied SPI. Apply the SCLK signal to the SCLK PCB pad. |
+| JU5 | 1-2* | On-board SPI. Connects the DOUT signal to the internal interface. |
+| JU5 | 2-3 | User-supplied SPI. Apply the DOUT signal to the DOUT PCB pad. |
+| JU6 | 1-2 | AIN0 uses the input buffer (U2). |
+| JU6 | 2-3* | AIN0 bypasses the input buffer. |
+| JU7 | 1-2 | AIN1 uses the input buffer (U3). |
+| JU7 | 2-3* | AIN1 bypasses the input buffer. |
+| JU8 | 1-2* | Connects the on-board external reference (U4) to the ADC reference input of U1. |
+| JU8 | 2-3 | Connects the ADC reference input pin to the VREF PCB pad. |
+| JU9 | Installed* | Uses the external ADC reference. |
+| JU9 | Not installed | Uses the internal ADC reference. |
+| JU10 | 1-2* | DVDD powered by the on-board supply. |
+| JU10 | 2-3 | DVDD powered by the user-supplied voltage on the EXT_DVDD test point. |
+| JU11 | 1-2* | AVDD powered by the on-board supply. |
+| JU11 | 2-3 | AVDD powered by the user-supplied voltage on the EXT_AVDD test point. |
+| JU12 | 1-2* | DVDDO powered by the on-board supply. |
+| JU12 | 2-3 | DVDDO powered by the user-supplied voltage on the EXT_DVDDO test point. Change this setting only for user-supplied SPI. |
 
 * Default position.
 
@@ -468,8 +468,8 @@ Figure 13. MAX1300A EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX1300AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant
@@ -480,9 +480,9 @@ Figure 13. MAX1300A EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 2/12            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/12 | Initial release | - |
 
 <!-- image -->
 

@@ -7,24 +7,24 @@ The board connects to the parallel port of an IBM-compatible computer and is con
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                                                 |
-|-----------------|-------|---------------------------------------------------------------------------------------------|
-| C1, C7, C13     |     3 | 0.1µF capacitors                                                                            |
-| C2              |     1 | 0.33µF, 16V capacitor Murata-Erie GRM42-6X7R334K016, or AVX 1206YC334MAT2A                  |
-| C3, C8, C9, C12 |     4 | 1µF, 25V capacitors Sprague 595D155X0025A2T                                                 |
-| C4              |     0 | Open                                                                                        |
-| C5              |     1 | 0.01µF capacitor                                                                            |
-| C6              |     1 | 100µF, 10V, low-ESR tantalum capacitor Sprague 593D107X0010D10D2W, or AVX TPS D107K010R0100 |
-| C10, C14, C15   |     3 | 22µF, 25V low-ESR capacitors Sprague 593D226X0025D2W, or AVX TPS D226K025R0200              |
-| C11             |     1 | 3.3µF, 25V capacitor Sprague 595D335X0025B2T                                                |
-| D1, D7          |     2 | 50V, 250mA switching diodes Central Semiconductor CMPD4150                                  |
-| D2, D3, D5      |     3 | 30V, 1A Schottky diodes Motorola MBRS130T3, or Nihon EC10QS03                               |
-| D4              |     1 | Red LED diode                                                                               |
-| D6              |     1 | 100V, 1A fast-recovery diode Motorola MBRS1100T3, or Nihon EC11FS2                          |
-| L1              |     1 | 33µH, 2A inductor Coilcraft D03316-33, or Sumida CDR125-330                                 |
-| J1, J3          |     2 | 2-pin power connectors                                                                      |
-| J2              |     1 | 25-pin DB connector (male right-angle)                                                      |
-| JU1, JU2        |     2 | 3-pin headers                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7, C13 | 3 | 0.1µF capacitors |
+| C2 | 1 | 0.33µF, 16V capacitor Murata-Erie GRM42-6X7R334K016, or AVX 1206YC334MAT2A |
+| C3, C8, C9, C12 | 4 | 1µF, 25V capacitors Sprague 595D155X0025A2T |
+| C4 | 0 | Open |
+| C5 | 1 | 0.01µF capacitor |
+| C6 | 1 | 100µF, 10V, low-ESR tantalum capacitor Sprague 593D107X0010D10D2W, or AVX TPS D107K010R0100 |
+| C10, C14, C15 | 3 | 22µF, 25V low-ESR capacitors Sprague 593D226X0025D2W, or AVX TPS D226K025R0200 |
+| C11 | 1 | 3.3µF, 25V capacitor Sprague 595D335X0025B2T |
+| D1, D7 | 2 | 50V, 250mA switching diodes Central Semiconductor CMPD4150 |
+| D2, D3, D5 | 3 | 30V, 1A Schottky diodes Motorola MBRS130T3, or Nihon EC10QS03 |
+| D4 | 1 | Red LED diode |
+| D6 | 1 | 100V, 1A fast-recovery diode Motorola MBRS1100T3, or Nihon EC11FS2 |
+| L1 | 1 | 33µH, 2A inductor Coilcraft D03316-33, or Sumida CDR125-330 |
+| J1, J3 | 2 | 2-pin power connectors |
+| J2 | 1 | 25-pin DB connector (male right-angle) |
+| JU1, JU2 | 2 | 3-pin headers |
 
 Component List continued on next page.
 
@@ -48,9 +48,9 @@ WIXVW
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX781EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX781EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_EV Kit
 
@@ -62,21 +62,21 @@ WIXVW
 
 ## \_\_\_\_\_\_\_Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| Q1            |     1 | SMT 2N3904 NPN transistor Central Semiconductor CMPT3904         |
-| R1, R2        |     2 | 100k Ω , 5% resistors                                            |
-| R3            |     1 | 10k Ω , 5% resistor                                              |
-| R4            |     1 | 0.2 Ω , 10% resistor IRC LC 2010-R200K, or Dale WSL 2010-R200K   |
-| R5            |     1 | 300 Ω , 5% resistor                                              |
-| R6            |     1 | 6-pin, 100k Ω SIP resistor                                       |
-| R7            |     1 | 0.082 Ω , 1% resistor IRC LC 2010-R082F, or Dale WSL 2010-R082F  |
-| T1            |     1 | Flyback transformer Dale LPE-6562-A070, or LPE-5047-A154         |
-| U1            |     1 | Maxim MAX781CBX                                                  |
-| U2            |     1 | Dual 50V, 3A, N-channel MOSFET Motorola MMDF1N05E, or IR IRF7102 |
-| U3            |     1 | Dual 20V, 2A, P-channel MOSFET Motorola MMDF2P02E, or IR IRF7104 |
-| None          |     1 | 5 1/4" floppy disk                                               |
-| None          |     1 | 3.50" x 4.00" printed circuit board                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q1 | 1 | SMT 2N3904 NPN transistor Central Semiconductor CMPT3904 |
+| R1, R2 | 2 | 100k Ω , 5% resistors |
+| R3 | 1 | 10k Ω , 5% resistor |
+| R4 | 1 | 0.2 Ω , 10% resistor IRC LC 2010-R200K, or Dale WSL 2010-R200K |
+| R5 | 1 | 300 Ω , 5% resistor |
+| R6 | 1 | 6-pin, 100k Ω SIP resistor |
+| R7 | 1 | 0.082 Ω , 1% resistor IRC LC 2010-R082F, or Dale WSL 2010-R082F |
+| T1 | 1 | Flyback transformer Dale LPE-6562-A070, or LPE-5047-A154 |
+| U1 | 1 | Maxim MAX781CBX |
+| U2 | 1 | Dual 50V, 3A, N-channel MOSFET Motorola MMDF1N05E, or IR IRF7102 |
+| U3 | 1 | Dual 20V, 2A, P-channel MOSFET Motorola MMDF2P02E, or IR IRF7104 |
+| None | 1 | 5 1/4" floppy disk |
+| None | 1 | 3.50" x 4.00" printed circuit board |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -89,21 +89,21 @@ The EV kit software is provided on a 5 1/4" floppy disk. Copy the disk to anothe
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER                 | PHONE                         | FAX                           |
-|--------------------------|-------------------------------|-------------------------------|
-| AVX                      | (207) 282-5111                | (207) 283-1941                |
-| Central Semiconductor    | (516) 435-1110                | (516) 435-1824                |
-| CoilCraft                | (708) 639-6400                | (708) 639-1469                |
-| Dale (Inductors)         | (605) 668-4131                | (605) 665-1627                |
-| Dale (Resistors)         | (402) 564-3131                | (402) 563-1841                |
-| International Rectifier  | (310) 322-3331                | (301) 322-3332                |
-| IRC                      | (512) 992-7900                | (512) 992-3377                |
-| Motorola (Power Devices) | (602) 244-3576                | (602) 244-4015                |
-| Murata-Erie              | (814) 237-1431                | (814) 238-0490                |
-| Nihon (USA) (Japan)      | (805) 867-2555 81-3-3494-7411 | (805) 867-2556 81-3-3494-7414 |
-| Siliconix                | (408) 988-8000                | (408) 970-3950                |
-| Sprague                  | (603) 224-1961                | (603) 224-1430                |
-| Sumida (USA) (Japan)     | (708) 956-0666 81-3-3607-5111 | (708) 956-0702 81-3-3607-5144 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (207) 282-5111 | (207) 283-1941 |
+| Central Semiconductor | (516) 435-1110 | (516) 435-1824 |
+| CoilCraft | (708) 639-6400 | (708) 639-1469 |
+| Dale (Inductors) | (605) 668-4131 | (605) 665-1627 |
+| Dale (Resistors) | (402) 564-3131 | (402) 563-1841 |
+| International Rectifier | (310) 322-3331 | (301) 322-3332 |
+| IRC | (512) 992-7900 | (512) 992-3377 |
+| Motorola (Power Devices) | (602) 244-3576 | (602) 244-4015 |
+| Murata-Erie | (814) 237-1431 | (814) 238-0490 |
+| Nihon (USA) (Japan) | (805) 867-2555 81-3-3494-7411 | (805) 867-2556 81-3-3494-7414 |
+| Siliconix | (408) 988-8000 | (408) 970-3950 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida (USA) (Japan) | (708) 956-0666 81-3-3607-5111 | (708) 956-0702 81-3-3607-5144 |
 
 This supply is only required for the battery-charging feature.
 
@@ -141,12 +141,12 @@ The shutdown (SHDN) pin is controlled by JU2. Placing a shunt across pins 1 &amp
 
 Table 1.  25-Pin Connector Pinout
 
-|   CABLE PIN | MAX781 FUNCTION     | PARALLEL PORT FUNCTION   |
-|-------------|---------------------|--------------------------|
-|           2 | Chip Enable (CE)    | Output Bit 0             |
-|           3 | Serial Clock (SCLK) | Output Bit 1             |
-|           4 | Data Input (DIN)    | Output Bit 2             |
-|          13 | Data Output (DOUT)  | Input (SEL)              |
+| CABLE PIN | MAX781 FUNCTION | PARALLEL PORT FUNCTION |
+| - | - | - |
+| 2 | Chip Enable (CE) | Output Bit 0 |
+| 3 | Serial Clock (SCLK) | Output Bit 1 |
+| 4 | Data Input (DIN) | Output Bit 2 |
+| 13 | Data Output (DOUT) | Input (SEL) |
 
 tery  (+)  and  forces  the  MAX781  into  shutdown mode. Moving the shunt to pins 2 &amp; 3 grounds the SHDN pin and enables the MAX781. Remove the shunt if an external source is connected to the SHDN pad.
 
@@ -180,15 +180,15 @@ The top portion of the display indicates the programmed configuration of the MAX
 
 Table 2.  Keyboard Commands
 
-| KEY       | FUNCTION                                                                             |
-|-----------|--------------------------------------------------------------------------------------|
-| <-, ->    | The directional arrows move the cursor to select the bits of the 32-bit data stream. |
-| Home      | Moves the cursor to Bit 0.                                                           |
-| End       | Moves the cursor to Bit 31.                                                          |
-| Enter     | Sends the new 32-bit stream to the MAX781.                                           |
-| 0, Delete | Clears the selected bit.                                                             |
-| 1, Insert | Sets the selected bit.                                                               |
-| Esc       | Exits the program.                                                                   |
+| KEY | FUNCTION |
+| - | - |
+| <-, -> | The directional arrows move the cursor to select the bits of the 32-bit data stream. |
+| Home | Moves the cursor to Bit 0. |
+| End | Moves the cursor to Bit 31. |
+| Enter | Sends the new 32-bit stream to the MAX781. |
+| 0, Delete | Clears the selected bit. |
+| 1, Insert | Sets the selected bit. |
+| Esc | Exits the program. |
 
 ## MAX781 Evaluation Kit
 

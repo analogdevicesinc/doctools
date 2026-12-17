@@ -7,13 +7,13 @@ The MAX4450 evaluation kit (EV kit) demonstrates the capability of the high-spee
 
 <!-- image -->
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------|
-| C1            |     1 | 330pF ±2%, 50V COG ceramic capacitor (0603) Murata GRM1885C1H331GA01D                          |
-| C2            |     1 | 100pF ±2%, 50V COG ceramic capacitor (0603) Murata GRM1885C1H101GA01D                          |
-| C3            |     1 | 82pF ±2%, 50V COG ceramic capacitor (0603) Murata GRM1885C1H820GZ01D                           |
-| C4, C5        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603)                                                  |
-| C6, C7        |     2 | 10µF ±10%, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK316BJ106KL or TDK C3216X5R0J106KT |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 330pF ±2%, 50V COG ceramic capacitor (0603) Murata GRM1885C1H331GA01D |
+| C2 | 1 | 100pF ±2%, 50V COG ceramic capacitor (0603) Murata GRM1885C1H101GA01D |
+| C3 | 1 | 82pF ±2%, 50V COG ceramic capacitor (0603) Murata GRM1885C1H820GZ01D |
+| C4, C5 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) |
+| C6, C7 | 2 | 10µF ±10%, 6.3V X5R ceramic capacitors (1206) Taiyo Yuden JMK316BJ106KL or TDK C3216X5R0J106KT |
 
 <!-- image -->
 
@@ -32,24 +32,24 @@ The MAX4450 evaluation kit (EV kit) demonstrates the capability of the high-spee
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX4450EVKIT | 0°C to +70°C | 5 SOT23      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX4450EVKIT | 0°C to +70°C | 5 SOT23 |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                     |
-|---------------|-------|-------------------------------------------------|
-| R1, R6, R11   |     3 | 75 Ω ±1% resistors (0603)                       |
-| R2            |     1 | 221 Ω ±1% resistor (0603)                       |
-| R3            |     1 | 332 Ω ±1% resistor (0603)                       |
-| R4, R5        |     2 | 604 Ω ±1% resistors (0603)                      |
-| R7-R10        |     0 | Not installed (0603)                            |
-| U1            |     1 | MAX4450EUK, 5-pin SOT23                         |
-| INPUT, OUTPUT |     2 | 75 Ω BNC connectors, A/D Electronics 580-072-10 |
-| None          |     1 | MAX4450 PC board                                |
-| None          |     1 | MAX4450 data sheet                              |
-| None          |     1 | MAX4450 EV kit data sheet                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1, R6, R11 | 3 | 75 Ω ±1% resistors (0603) |
+| R2 | 1 | 221 Ω ±1% resistor (0603) |
+| R3 | 1 | 332 Ω ±1% resistor (0603) |
+| R4, R5 | 2 | 604 Ω ±1% resistors (0603) |
+| R7-R10 | 0 | Not installed (0603) |
+| U1 | 1 | MAX4450EUK, 5-pin SOT23 |
+| INPUT, OUTPUT | 2 | 75 Ω BNC connectors, A/D Electronics 580-072-10 |
+| None | 1 | MAX4450 PC board |
+| None | 1 | MAX4450 data sheet |
+| None | 1 | MAX4450 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -85,12 +85,12 @@ The MAX4450 EV kit is a fully assembled and tested surface-mount circuit board t
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | FAX          | WEBSITE               |
-|-----------------|--------------|--------------|-----------------------|
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
 | A/D Electronics | 253-851-8005 | 253-858-9869 | www.adelectronics.com |
-| Murata          | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| Taiyo Yuden     | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK             | 847-803-6100 | 847-390-4498 | www.component.tdk.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4498 | www.component.tdk.com |
 
 Note:
 
@@ -140,12 +140,12 @@ In  the  circuit  shown  in  Figure  9,  the  average  group delay variation acr
 
 ## Table 1. Group Delay Results with Varying Resistor Values
 
-| RESISTOR CONFIGURATION   | RESISTOR CONFIGURATION   | SIGNAL FREQUENCY AT 4.5MHz   | SIGNAL FREQUENCY AT 4.5MHz   |
-|--------------------------|--------------------------|------------------------------|------------------------------|
-| R3 ( Ω )                 | R8 ( Ω )                 | AVERAGE GROUP DELAY (ns)     | SIGNAL LOSS (dB)             |
-| 332                      | 0 (shorted)              | 25                           | -2.1                         |
-| 301                      | 31.6                     | 15                           | -2.2                         |
-| 274                      | 59                       | 7                            | -2.4                         |
+| RESISTOR CONFIGURATION | RESISTOR CONFIGURATION | SIGNAL FREQUENCY AT 4.5MHz | SIGNAL FREQUENCY AT 4.5MHz |
+| - | - | - | - |
+| R3 ( Ω ) | R8 ( Ω ) | AVERAGE GROUP DELAY (ns) | SIGNAL LOSS (dB) |
+| 332 | 0 (shorted) | 25 | -2.1 |
+| 301 | 31.6 | 15 | -2.2 |
+| 274 | 59 | 7 | -2.4 |
 
 ## Termination
 

@@ -50,25 +50,25 @@ The  power  on  the  EV  kit  is  derived  from  a  single  3.3V source.  Connec
 
 ## Table 1. Jumper Table (J1-J5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                 |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1-2*             | V LDO is connected to the output of the transformer circuit.                                                                                                                |
-| J1       | 2-3              | V LDO is connected to ground. Connect an external 5V to V DDB to power the iso- lated side of the MAX14882.                                                                 |
-| J2       | 1-2              | POL is connected to V DDA .                                                                                                                                                 |
-| J2       | 2-3*             | POL is connected to GNDA.                                                                                                                                                   |
-| J3       | Open             | On-board termination network is not connected to CANH. Open jumpers J3 and J4 to disable on-board termination between CANH and CANL.                                        |
-| J3       | Closed*          | On-board termination network is connected between CANH and CANL. Close J4 to enable split termination with the capacitor to GNDB. Open J4 for resistive termina- tion only. |
-| J4       | Open             | Split termination capacitor is not connected to GNDB. Open J3 and J4 to disable the on-board termination between CANH and CANL.                                             |
-| J4       | Closed*          | Split termination capacitor is conneced to the GNDB.                                                                                                                        |
-| J5       | 1-2              | TXD is connected to V DDA .                                                                                                                                                 |
-| J5       | 2-3*             | TXD is connected to GNDA.                                                                                                                                                   |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2* | V LDO is connected to the output of the transformer circuit. |
+| J1 | 2-3 | V LDO is connected to ground. Connect an external 5V to V DDB to power the iso- lated side of the MAX14882. |
+| J2 | 1-2 | POL is connected to V DDA . |
+| J2 | 2-3* | POL is connected to GNDA. |
+| J3 | Open | On-board termination network is not connected to CANH. Open jumpers J3 and J4 to disable on-board termination between CANH and CANL. |
+| J3 | Closed* | On-board termination network is connected between CANH and CANL. Close J4 to enable split termination with the capacitor to GNDB. Open J4 for resistive termina- tion only. |
+| J4 | Open | Split termination capacitor is not connected to GNDB. Open J3 and J4 to disable the on-board termination between CANH and CANL. |
+| J4 | Closed* | Split termination capacitor is conneced to the GNDB. |
+| J5 | 1-2 | TXD is connected to V DDA . |
+| J5 | 2-3* | TXD is connected to GNDA. |
 
 *Default position.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14882EVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
@@ -85,26 +85,26 @@ The  MAX14882  EV  kit  includes  test  points  to  access CANH (T12) and CANL (
 
 ## MAX14882 EV Kit Bill of Materials
 
-|   ITEM | REF_DES               | DNI/DNP   |   QTY | MFGPART #                                                          | MANUFACTURER                | VALUE         | DESCRIPTION                                                                                                                |
-|--------|-----------------------|-----------|-------|--------------------------------------------------------------------|-----------------------------|---------------|----------------------------------------------------------------------------------------------------------------------------|
-|      1 | C1, C4, C7            | -         |     3 | 8.85E+11                                                           | WURTH ELECTRONICS INC       | 0.1UF         | CAP; SMT (0603); 0.1UF; 10%; 25V; X7R; CERAMIC CHIP                                                                        |
-|      2 | C2, C6, C8            | -         |     3 | GRM188R71E105KA12D; CGA3E1X7R1E105K; TMK107B7105KA; 06033C105KAT2A | MURATA;TDK;TAIYO YUDEN;AVX  | 1UF           | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                   |
-|      3 | C3, C5                | -         |     2 | GRM21BR61E106K; C2012X5R1E106K125AB; C2012X5R1E106K                | MURATA;TDK;TDK              | 10UF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X5R                          |
-|      4 | C9                    | -         |     1 | C0603C470J5GAC; 06035A470JAT2A                                     | KEMET;AVX                   | 47PF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 47PF; 50V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G                           |
-|      5 | D1, D2                | -         |     2 | MBR0520                                                            | MICRO COMMERCIAL COMPONENTS | MBR0520       | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD-123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC                                     |
-|      6 | J1, J2, J5            | -         |     3 | 61300311121                                                        | WURTH ELECTRONICS INC       | 61300311121   | CONNECTOR; MALE; THROUGH HOLE; 2.54MM PIN HEADER; STRAIGHT; 3PINS                                                          |
-|      7 | J3, J4                | -         |     2 | PBC02SAAN                                                          | SULLINS ELECTRONICS CORP.   | PBC02SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                                  |
-|      8 | P3                    | -         |     1 | 1935187                                                            | PHOENIX CONTACT             | 1935187       | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 4PINS                                                     |
-|      9 | R2, R3                | -         |     2 | CRCW080560R4FK                                                     | VISHAY DALE                 | 60.4          | RESISTOR; 0805; 60.4 OHM; 1%; 100PPM; 0.125W; THICK FILM                                                                   |
-|     10 | T2, T3, T10, T11, T14 | -         |     5 | 5011                                                               | N/A                         | 5011          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;    |
-|     11 | T4, T6, T7, T12, T13  | -         |     5 | 5014                                                               | N/A                         | 5014          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |
-|     12 | T8, T9, T15           | -         |     3 | 5010                                                               | N/A                         | 5010          | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE                                                                          |
-|     13 | TX1                   | -         |     1 | TGMR-1464V6LF                                                      | HALO ELECTRONICS, INC       | TGMR-1464V6LF | TRANSFORMER; SMT; 1:2.4; POWER TRANSFORMER; DRAFT DATASHEET ONLY                                                           |
-|     14 | U1                    | -         |     1 | MAX14882AWE+                                                       | MAXIM                       | MAX14882AWE+  | EVKIT PART-IC; RV57; PACKAGE OUTLINE DRAWING: 21-0042; LAND PATTERN DRAWING: 90-0107; PACKAGE CODE: W16+10; WSOIC16 300MIL |
-|     15 | PCB                   | -         |     1 | MAX14882                                                           | MAXIM                       | PCB           | PCB:MAX14882                                                                                                               |
-|     16 | C10                   | DNP       |     0 | B32620A0472J                                                       | EPCOS                       | 4700PF        | CAPACITOR; THROUGH HOLE-RADIAL LEAD; POLYPROPYLENE; 4700pF; 1000V; TOL=5%; TG=-55degC TO +105degC                          |
-|     17 | P2                    | DNP       |     0 | PBC06SAAN                                                          | SULLINS ELECTRONICS CORP.   | PBC06SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; -65 DEGC TO +125 DEGC                                           |
-|     18 | R1                    | DNP       |     0 | CRCW060349R9FK                                                     | VISHAY DALE                 | 49.9          | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                    |
+| ITEM | REF_DES | DNI/DNP | QTY | MFGPART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C4, C7 | - | 3 | 8.85E+11 | WURTH ELECTRONICS INC | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 25V; X7R; CERAMIC CHIP |
+| 2 | C2, C6, C8 | - | 3 | GRM188R71E105KA12D; CGA3E1X7R1E105K; TMK107B7105KA; 06033C105KAT2A | MURATA;TDK;TAIYO YUDEN;AVX | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 3 | C3, C5 | - | 2 | GRM21BR61E106K; C2012X5R1E106K125AB; C2012X5R1E106K | MURATA;TDK;TDK | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X5R |
+| 4 | C9 | - | 1 | C0603C470J5GAC; 06035A470JAT2A | KEMET;AVX | 47PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 47PF; 50V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G |
+| 5 | D1, D2 | - | 2 | MBR0520 | MICRO COMMERCIAL COMPONENTS | MBR0520 | DIODE; SCH; SCHOTTKY RECTIFIER; SMT (SOD-123); PIV=20V; IF=0.5A; -55 DEGC TO +150 DEGC |
+| 6 | J1, J2, J5 | - | 3 | 61300311121 | WURTH ELECTRONICS INC | 61300311121 | CONNECTOR; MALE; THROUGH HOLE; 2.54MM PIN HEADER; STRAIGHT; 3PINS |
+| 7 | J3, J4 | - | 2 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 8 | P3 | - | 1 | 1935187 | PHOENIX CONTACT | 1935187 | CONNECTOR; FEMALE; THROUGH HOLE; GREEN TERMINAL BLOCK; STRAIGHT; 4PINS |
+| 9 | R2, R3 | - | 2 | CRCW080560R4FK | VISHAY DALE | 60.4 | RESISTOR; 0805; 60.4 OHM; 1%; 100PPM; 0.125W; THICK FILM |
+| 10 | T2, T3, T10, T11, T14 | - | 5 | 5011 | N/A | 5011 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 11 | T4, T6, T7, T12, T13 | - | 5 | 5014 | N/A | 5014 | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 12 | T8, T9, T15 | - | 3 | 5010 | N/A | 5010 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE |
+| 13 | TX1 | - | 1 | TGMR-1464V6LF | HALO ELECTRONICS, INC | TGMR-1464V6LF | TRANSFORMER; SMT; 1:2.4; POWER TRANSFORMER; DRAFT DATASHEET ONLY |
+| 14 | U1 | - | 1 | MAX14882AWE+ | MAXIM | MAX14882AWE+ | EVKIT PART-IC; RV57; PACKAGE OUTLINE DRAWING: 21-0042; LAND PATTERN DRAWING: 90-0107; PACKAGE CODE: W16+10; WSOIC16 300MIL |
+| 15 | PCB | - | 1 | MAX14882 | MAXIM | PCB | PCB:MAX14882 |
+| 16 | C10 | DNP | 0 | B32620A0472J | EPCOS | 4700PF | CAPACITOR; THROUGH HOLE-RADIAL LEAD; POLYPROPYLENE; 4700pF; 1000V; TOL=5%; TG=-55degC TO +105degC |
+| 17 | P2 | DNP | 0 | PBC06SAAN | SULLINS ELECTRONICS CORP. | PBC06SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; -65 DEGC TO +125 DEGC |
+| 18 | R1 | DNP | 0 | CRCW060349R9FK | VISHAY DALE | 49.9 | RESISTOR; 0603; 49.9 OHM; 1%; 100PPM; 0.10W; THICK FILM |
 
 TOTAL
 
@@ -150,9 +150,9 @@ MAX14882 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

@@ -5,20 +5,20 @@ The MAX1538 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 The EV kit uses eight P-channel MOSFETs to steer current between the power sources and the load. The battery minimum voltage level sets the threshold for battery undervoltage conditions and can be adjusted from 4.65V to 13.0V.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| C1            |     1 | 1.0µF ±20%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105M                             |
-| C2            |     1 | Not installed (2220)                                                                        |
-| C3            |     1 | Not installed (D-case)                                                                      |
-| C4, C5, C6    |     3 | 47µF, 35V low-ESR tantalum capacitors (E-case) AVX TPSE476M035R0250 or AVX TPSE476M035R0200 |
-| C7, C11       |     2 | 0.1µF ±20%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104M                            |
-| C8, C9        |     2 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M                            |
-| C10           |     1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M                            |
-| C12, C13      |     0 | Not installed (0805)                                                                        |
-| C14           |     1 | 1.0µF, 50V X7R ceramic capacitor (1206) TDK C3216X7R1H105M                                  |
-| D1            |     1 | Dual diode (SOT23) Central Semiconductor CMPD3003C Top mark = LLC                           |
-| D2, D3, D4    |     3 | Green surface-mount LEDs (SS) Panasonic LNJ308G8LRA                                         |
-| J1            |     1 | Dual-row, 16-pin header                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1.0µF ±20%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105M |
+| C2 | 1 | Not installed (2220) |
+| C3 | 1 | Not installed (D-case) |
+| C4, C5, C6 | 3 | 47µF, 35V low-ESR tantalum capacitors (E-case) AVX TPSE476M035R0250 or AVX TPSE476M035R0200 |
+| C7, C11 | 2 | 0.1µF ±20%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H104M |
+| C8, C9 | 2 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
+| C10 | 1 | 4.7µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475M |
+| C12, C13 | 0 | Not installed (0805) |
+| C14 | 1 | 1.0µF, 50V X7R ceramic capacitor (1206) TDK C3216X7R1H105M |
+| D1 | 1 | Dual diode (SOT23) Central Semiconductor CMPD3003C Top mark = LLC |
+| D2, D3, D4 | 3 | Green surface-mount LEDs (SS) Panasonic LNJ308G8LRA |
+| J1 | 1 | Dual-row, 16-pin header |
 
 <!-- image -->
 
@@ -36,32 +36,32 @@ The EV kit uses eight P-channel MOSFETs to steer current between the power sourc
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1538EVKIT | 0 ° C to +70 ° C | 28 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1538EVKIT | 0 ° C to +70 ° C | 28 Thin QFN |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                         |
-|---------------|-------|-------------------------------------------------------------------------------------|
-| JU1-JU5       |     5 | Not installed (SIP-2)                                                               |
-| N1-N3         |     3 | Digital logic N-channel MOSFETs (SOT23) Central Semiconductor 2N7002 Top mark = 702 |
-| P1-P8         |     8 | 30V P-channel MOSFETs (8-pin SO) Fairchild FDS6679                                  |
-| R1            |     1 | 100k Ω ±5% resistor (0402)                                                          |
-| R2, R3        |     2 | 10k Ω potentiometers, 12-turn, 1/4in                                                |
-| R4, R5, R6    |     3 | 330k Ω ±5% resistors (0402)                                                         |
-| R7            |     1 | 10m Ω ±2%, reverse-geometry sense resistor (1225) IRC LRC-LRF1225-01-R010-F         |
-| R8, R9, R14   |     3 | 620 Ω ±5% resistors (1206)                                                          |
-| R10-R13       |     4 | 160k Ω ±5% resistors (0402)                                                         |
-| R15, R16      |     2 | 500k Ω potentiometers, 12-turn, 1/4in                                               |
-| R17, R18      |     2 | Not installed (2010)                                                                |
-| SW1-SW3       |     3 | 3-position, SPDT, slide switches                                                    |
-| TB1-TB4       |     4 | 2-circuit terminal blocks                                                           |
-| TP1-TP12      |    12 | Test points                                                                         |
-| U1            |     1 | Maxim MAX1538ETI (28-pin QFN)                                                       |
-| U2            |     1 | Maxim MAX1615EUK (5-pin SOT23) Top mark = ABZD                                      |
-| U3, U4        |     2 | Maxim MAX6817EUT (6-pin SOT23) Top mark = AAAU                                      |
-| None          |     1 | MAX1538 EV Kit PC board                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1-JU5 | 5 | Not installed (SIP-2) |
+| N1-N3 | 3 | Digital logic N-channel MOSFETs (SOT23) Central Semiconductor 2N7002 Top mark = 702 |
+| P1-P8 | 8 | 30V P-channel MOSFETs (8-pin SO) Fairchild FDS6679 |
+| R1 | 1 | 100k Ω ±5% resistor (0402) |
+| R2, R3 | 2 | 10k Ω potentiometers, 12-turn, 1/4in |
+| R4, R5, R6 | 3 | 330k Ω ±5% resistors (0402) |
+| R7 | 1 | 10m Ω ±2%, reverse-geometry sense resistor (1225) IRC LRC-LRF1225-01-R010-F |
+| R8, R9, R14 | 3 | 620 Ω ±5% resistors (1206) |
+| R10-R13 | 4 | 160k Ω ±5% resistors (0402) |
+| R15, R16 | 2 | 500k Ω potentiometers, 12-turn, 1/4in |
+| R17, R18 | 2 | Not installed (2010) |
+| SW1-SW3 | 3 | 3-position, SPDT, slide switches |
+| TB1-TB4 | 4 | 2-circuit terminal blocks |
+| TP1-TP12 | 12 | Test points |
+| U1 | 1 | Maxim MAX1538ETI (28-pin QFN) |
+| U2 | 1 | Maxim MAX1615EUK (5-pin SOT23) Top mark = ABZD |
+| U3, U4 | 2 | Maxim MAX6817EUT (6-pin SOT23) Top mark = AAAU |
+| None | 1 | MAX1538 EV Kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -86,14 +86,14 @@ The MAX1538 EV kit is fully assembled and tested. Follow the steps below to veri
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| AVX                   | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Fairchild             | 888-522-5372 | -            | www.fairchildsemi.com |
-| IRC                   | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Panasonic             | 714-373-7366 | 714-737-7323 | www.panasonic.com     |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Fairchild | 888-522-5372 | - | www.fairchildsemi.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1538 when contacting these component suppliers.
 
@@ -175,24 +175,24 @@ The MAX1538 EV kit features LEDs that indicate the status of the MAX1538 output 
 
 Table 1. Output Indicator Status
 
-| OUTPUT    | OUTPUT    | OUTPUT    | STATE           | STATE                           |
-|-----------|-----------|-----------|-----------------|---------------------------------|
-| OUT2 (D4) | OUT1 (D3) | OUT0 (D2) | SOURCE          | DESCRIPTION                     |
-| 0         | 0         | 0         | Battery A       | Supplying EXTLD                 |
-| 0         | 0         | 1         | Battery B       | Supplying EXTLD                 |
-| 0         | 1         | 0         | AC adapter      | Supplying EXTLD                 |
-| 0         | 1         | 1         | Airline adapter | Supplying EXTLD                 |
-| 1         | 0         | 0         | Battery A       | Relearning mode supplying EXTLD |
-| 1         | 0         | 1         | Battery B       | Relearning mode supplying EXTLD |
-| 1         | 1         | 0         | Battery A       | Charging                        |
-| 1         | 1         | 1         | Battery B       | Charging                        |
+| OUTPUT | OUTPUT | OUTPUT | STATE | STATE |
+| - | - | - | - | - |
+| OUT2 (D4) | OUT1 (D3) | OUT0 (D2) | SOURCE | DESCRIPTION |
+| 0 | 0 | 0 | Battery A | Supplying EXTLD |
+| 0 | 0 | 1 | Battery B | Supplying EXTLD |
+| 0 | 1 | 0 | AC adapter | Supplying EXTLD |
+| 0 | 1 | 1 | Airline adapter | Supplying EXTLD |
+| 1 | 0 | 0 | Battery A | Relearning mode supplying EXTLD |
+| 1 | 0 | 1 | Battery B | Relearning mode supplying EXTLD |
+| 1 | 1 | 0 | Battery A | Charging |
+| 1 | 1 | 1 | Battery B | Charging |
 
 Table 2. External Controller Connections
 
-| MAX1538 PIN CONNECTIONS   | MAX1538 PIN CONNECTIONS   | MAX1538 PIN CONNECTIONS   | MAX1538 PIN CONNECTIONS   | MAX1538 PIN CONNECTIONS   | MAX1538 PIN CONNECTIONS   | MAX1538 PIN CONNECTIONS   | MAX1538 PIN CONNECTIONS   |
-|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
-| HOSTVCC*                  | OUT0                      | OUT1                      | OUT2                      | CHRG                      | RELRN                     | BATSEL                    | GND                       |
-| J1-1                      | J1-7                      | J1-5                      | J1-3                      | J1-9                      | J1-11                     | J1-13                     | J1-15**                   |
+| MAX1538 PIN CONNECTIONS | MAX1538 PIN CONNECTIONS | MAX1538 PIN CONNECTIONS | MAX1538 PIN CONNECTIONS | MAX1538 PIN CONNECTIONS | MAX1538 PIN CONNECTIONS | MAX1538 PIN CONNECTIONS | MAX1538 PIN CONNECTIONS |
+| - | - | - | - | - | - | - | - |
+| HOSTVCC* | OUT0 | OUT1 | OUT2 | CHRG | RELRN | BATSEL | GND |
+| J1-1 | J1-7 | J1-5 | J1-3 | J1-9 | J1-11 | J1-13 | J1-15** |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

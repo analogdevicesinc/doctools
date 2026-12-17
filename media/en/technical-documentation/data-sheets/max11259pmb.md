@@ -49,8 +49,8 @@ Evaluates: MAX11259
 
 ## MAX11259PMB Peripheral Module Files
 
-| FILE                              | DECRIPTION                |
-|-----------------------------------|---------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX11253_54_59EvkitSetupV1.12.exe | Application Program (GUI) |
 
 ## Quick Start
@@ -96,29 +96,29 @@ Evaluates: MAX11259
 
 Table 1. MAX11259PMB Board Jumper Settings
 
-| HEADER    | JUMPER POSITION   | DESCRIPTION                                                    |
-|-----------|-------------------|----------------------------------------------------------------|
-| JMP1/JMP2 | 1-2*/1-2*         | Select address 0x30                                            |
-| JMP1/JMP2 | 1-2/1-3           | Select address 0x31                                            |
-| JMP1/JMP2 | 1-2/1-4           | Select address 0x33                                            |
-| JMP1/JMP2 | 1-3/1-2           | Select address 0x34                                            |
-| JMP1/JMP2 | 1-3/1-3           | Select address 0x35                                            |
-| JMP1/JMP2 | 1-3/1-4           | Select address 0x37                                            |
-| JMP1/JMP2 | 1-4/1-2           | Select address 0x3C                                            |
-| JMP1/JMP2 | 1-4/1-3           | Select address 0x3D                                            |
-| JMP1/JMP2 | 1-4/1-4           | Select address 0x3F                                            |
-| J2        | 1-2               | Use MAX6072 VREF /2 as VCOM                                    |
-| J2        | 2-3*              | Use GND as VCOM                                                |
-| J4        | 1-2*              | Select +3.3V for DVDD                                          |
-| J4        | Open              | Select user-provided supply for DVDD at J4-1                   |
-| J5        | 1-2*              | Select +3.0V forAVDD                                           |
-| J5        | Open              | Select user-provided supply for DVDD at J5-1                   |
-| J6        | 1-2*              | Select GND for AVSS                                            |
-| J6        | Open              | Select user-provided supply for AVSS at J6-1                   |
-| J7        | Open*             | Use internal 1.8V subregulator if DVDD ≥ 2.0V                  |
-| J7        | 1-2               | Use DVDD for internal logic if DVDD ≤ 2.0V                     |
-| J8        | 1-2*              | Select VREF from the on-board MAX6072 as the voltage reference |
-| J8        | 2-3               | SelectAVDD as the voltage reference                            |
+| HEADER | JUMPER POSITION | DESCRIPTION |
+| - | - | - |
+| JMP1/JMP2 | 1-2*/1-2* | Select address 0x30 |
+| JMP1/JMP2 | 1-2/1-3 | Select address 0x31 |
+| JMP1/JMP2 | 1-2/1-4 | Select address 0x33 |
+| JMP1/JMP2 | 1-3/1-2 | Select address 0x34 |
+| JMP1/JMP2 | 1-3/1-3 | Select address 0x35 |
+| JMP1/JMP2 | 1-3/1-4 | Select address 0x37 |
+| JMP1/JMP2 | 1-4/1-2 | Select address 0x3C |
+| JMP1/JMP2 | 1-4/1-3 | Select address 0x3D |
+| JMP1/JMP2 | 1-4/1-4 | Select address 0x3F |
+| J2 | 1-2 | Use MAX6072 VREF /2 as VCOM |
+| J2 | 2-3* | Use GND as VCOM |
+| J4 | 1-2* | Select +3.3V for DVDD |
+| J4 | Open | Select user-provided supply for DVDD at J4-1 |
+| J5 | 1-2* | Select +3.0V forAVDD |
+| J5 | Open | Select user-provided supply for DVDD at J5-1 |
+| J6 | 1-2* | Select GND for AVSS |
+| J6 | Open | Select user-provided supply for AVSS at J6-1 |
+| J7 | Open* | Use internal 1.8V subregulator if DVDD ≥ 2.0V |
+| J7 | 1-2 | Use DVDD for internal logic if DVDD ≤ 2.0V |
+| J8 | 1-2* | Select VREF from the on-board MAX6072 as the voltage reference |
+| J8 | 2-3 | SelectAVDD as the voltage reference |
 
 *Default configuration
 
@@ -370,17 +370,17 @@ The peripheral module receives power from a single DC source  of    +3.3V  (50mA
 
 ## Table 2. Reference Source Options
 
-| REF SOURCE     | JUMPER   | CONNECTION                                    | FUNCTION                        |
-|----------------|----------|-----------------------------------------------|---------------------------------|
-| MAX6072 (2.5V) | J8       | 1-2                                           | Select U3 MAX6072               |
-| AVDD           | J8       | 2-3                                           | SelectAVDD                      |
-| User- Supplied | J8       | Open. Connect user-supplied reference to J8-2 | Select User- Supplied Reference |
+| REF SOURCE | JUMPER | CONNECTION | FUNCTION |
+| - | - | - | - |
+| MAX6072 (2.5V) | J8 | 1-2 | Select U3 MAX6072 |
+| AVDD | J8 | 2-3 | SelectAVDD |
+| User- Supplied | J8 | Open. Connect user-supplied reference to J8-2 | Select User- Supplied Reference |
 
 ## Table 3. Power Supply to the Board
 
-| POWER             | JUMPERS   |
-|-------------------|-----------|
-| An external +3.3V | J1-6      |
+| POWER | JUMPERS |
+| - | - |
+| An external +3.3V | J1-6 |
 
 │
 
@@ -414,10 +414,10 @@ See the following links for component information, schematic diagrams, and PCB l
 
 ## Ordering Information
 
-| PART          | TYPE                                       |
-|---------------|--------------------------------------------|
-| MAX11259PMB#  | Peripheral Module                          |
-| USB2PMB2#     | Munich Adapter Board                       |
+| PART | TYPE |
+| - | - |
+| MAX11259PMB# | Peripheral Module |
+| USB2PMB2# | Munich Adapter Board |
 | MAX11259SYS1# | Peripheral Module and Munich Adapter Board |
 
 #Denotes RoHS compliant.
@@ -430,9 +430,9 @@ The MAX11259PMB# comes with a MAX11259AWX+ in a 36-bump WLP package.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -448,32 +448,32 @@ DATE: 06/15/2015
 
 DESIGN: MAX11259PMB rev A
 
-|   ITEM |   QTY | REF DES                   | MFG PART #                                   | MANUFACTURER          | VALUE             | DESCRIPTION                                                                                                                                                                                                                  |
-|--------|-------|---------------------------|----------------------------------------------|-----------------------|-------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     7 | C1, C8, C12, C19-C21, C27 | C1608X7R1V105K080AC                          | TDK                   | 1UF               | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 35V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                                                                     |
-|      2 |     7 | C2-C7, C25                | GRM1555C1H102JA01; C1005C0G1H102J050         | MURATA; TDK           | 1000PF            | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC                                                                                                                                           |
-|      3 |     6 | C9, C11, C15-C17, C26     | C0603C104K5RAC; C1608X7R1H104K               | KEMET; TDK            | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;NOTE: NOT RECOMMENDED FOR NEW DESIGN USE 20-000u1-01                                                                              |
-|      4 |     2 | C10, C18                  | C1608C0G1E103J                               | TDK                   | 0.01UF            | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 25V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF;                                                                               |
-|      5 |     5 | C13, C14, C22-C24         | C2012X7R1E475K125AB                          | TDK                   | 4.7UF             | 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                                                                                                                       |
-|      6 |     1 | J1                        | TSW-106-08-S-D-RA                            | SAMTEC                | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; THIS PART IS DEDICATED FOR PMOD PERIPHERAL BOARD                                                                                                                   |
-|      7 |     2 | J2, J8                    | PCC03SAAN                                    | SULLINS               | PCC03SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                                                                                                                     |
-|      8 |     1 | J3                        | PBC12SAAN                                    | SULLINS ELECTRONICS   | COPBC12SAAN       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 12PINS; -65 DEGC TO +125 DEGC                                                                                                                                            |
-|      9 |     4 | J4-J7                     | PCC02SAAN                                    | SULLINS               | PCC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                                                                                                                     |
-|     10 |     1 | J9                        | PBC07SAAN                                    | SULLINS ELECTRONICS   | COPBC07SAAN       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65 DEGC TO +125 DEGC                                                                                                                                             |
-|     11 |     1 | J10                       | PBC06SAAN                                    | SULLINS ELECTRONICS   | COPBC06SAAN       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; -65 DEGC TO +125 DEGC                                                                                                                                             |
-|     12 |     1 | J11                       | OSTVN12A150                                  | ON-SHORE TECHNOLOGY   | OSTVN12A150       | CONNECTOR; FEMALE; THROUGH HOLE; SCREW TYPE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 12PINS                                                                                                                                       |
-|     13 |     2 | JMP1, JMP2                | 22-28-4043                                   | MOLEX                 | 22-28-4043        | CONNECTOR; MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 4PINS                                                                                                                                                      |
-|     14 |     6 | R1-R6                     | ERJ-3EKF28R0V                                | PANASONIC             |                   | 28 RESISTOR; 0603; 28 OHM; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                                                     |
-|     15 |    12 | R7-R18                    | CRCW04021M00FK                               | VISHAY DALE           | 1M                | RESISTOR; 0402; 1M; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                                                                                          |
-|     16 |    12 | R19-R30                   | CRCW040210R0FK; 9C04021A10R0FL               | VISHAY DALE           |                   | 10 RESISTOR; 0402; 10 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                                                                                   |
-|     17 |     3 | R31, R34, R35             | CRCW060310K0FK; 9C06031A1002FK; ERJ-3EKF1002 | VISHAY DALE/YAGEO PHI | 10K               | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM TEST POINT; JUMPER; STR; TOTAL                                                                                                                                            |
-|     18 |     7 | SU1-SU7                   | SX1100-B                                     | KYCON                 | SX1100-B          | LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED                                                                                                                                                     |
-|     19 |     3 | TP1, TP3, TP7             | 5000                                         | KEYSTONE              | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST                                                  |
-|     20 |     3 | TP2, TP5, TP6             | 5001                                         | KEYSTONE              | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; |
-|     21 |     1 | TP4                       |                                              | 5004 KEYSTONE         | N/A               | BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST                                                                                                                                  |
-|     22 |     1 | U1                        | MAX11259EWX+                                 | MAXIM                 | MAX11259EWX+      | EVKIT PART - IC; MAX11259; WLP36; OUTLINE DWG21-0898; PKG CODE W362C2+1                                                                                                                                                      |
-|     23 |     1 | U2                        | MAX8510EXK29+                                | MAXIM                 | MAX8510EXK29+     | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW- DROPOUT; 0.12A LINEAR REGULATOR; SC70-5                                                                                                                                           |
-|     24 |     1 | U3                        | MAX6072AAUB25+                               | MAXIM                 | MAX6072AAUB25+    | IC; VREF; HIG-PRECISION; DUAL-OUTPUT SERIES VOLTAGE REFERENCE; UMAX10                                                                                                                                                        |
+| ITEM | QTY | REF DES | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 7 | C1, C8, C12, C19-C21, C27 | C1608X7R1V105K080AC | TDK | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 35V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 2 | 7 | C2-C7, C25 | GRM1555C1H102JA01; C1005C0G1H102J050 | MURATA; TDK | 1000PF | CAPACITOR; SMT (0402); CERAMIC CHIP; 1000PF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC |
+| 3 | 6 | C9, C11, C15-C17, C26 | C0603C104K5RAC; C1608X7R1H104K | KEMET; TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;NOTE: NOT RECOMMENDED FOR NEW DESIGN USE 20-000u1-01 |
+| 4 | 2 | C10, C18 | C1608C0G1E103J | TDK | 0.01UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.01UF; 25V; TOL=5%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=C0G CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; |
+| 5 | 5 | C13, C14, C22-C24 | C2012X7R1E475K125AB | TDK | 4.7UF | 25V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| 6 | 1 | J1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; THIS PART IS DEDICATED FOR PMOD PERIPHERAL BOARD |
+| 7 | 2 | J2, J8 | PCC03SAAN | SULLINS | PCC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 8 | 1 | J3 | PBC12SAAN | SULLINS ELECTRONICS | COPBC12SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 12PINS; -65 DEGC TO +125 DEGC |
+| 9 | 4 | J4-J7 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 10 | 1 | J9 | PBC07SAAN | SULLINS ELECTRONICS | COPBC07SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 7PINS; -65 DEGC TO +125 DEGC |
+| 11 | 1 | J10 | PBC06SAAN | SULLINS ELECTRONICS | COPBC06SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; -65 DEGC TO +125 DEGC |
+| 12 | 1 | J11 | OSTVN12A150 | ON-SHORE TECHNOLOGY | OSTVN12A150 | CONNECTOR; FEMALE; THROUGH HOLE; SCREW TYPE; GREEN TERMINAL BLOCK; RIGHT ANGLE; 12PINS |
+| 13 | 2 | JMP1, JMP2 | 22-28-4043 | MOLEX | 22-28-4043 | CONNECTOR; MALE; THROUGH HOLE; FLAT VERTICAL BREAKAWAY; STRAIGHT; 4PINS |
+| 14 | 6 | R1-R6 | ERJ-3EKF28R0V | PANASONIC |  | 28 RESISTOR; 0603; 28 OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 15 | 12 | R7-R18 | CRCW04021M00FK | VISHAY DALE | 1M | RESISTOR; 0402; 1M; 1%; 100PPM; 0.0625W; THICK FILM |
+| 16 | 12 | R19-R30 | CRCW040210R0FK; 9C04021A10R0FL | VISHAY DALE |  | 10 RESISTOR; 0402; 10 OHM; 1%; 100PPM; 0.0625W; THICK FILM |
+| 17 | 3 | R31, R34, R35 | CRCW060310K0FK; 9C06031A1002FK; ERJ-3EKF1002 | VISHAY DALE/YAGEO PHI | 10K | RESISTOR; 0603; 10K; 1%; 100PPM; 0.10W; THICK FILM TEST POINT; JUMPER; STR; TOTAL |
+| 18 | 7 | SU1-SU7 | SX1100-B | KYCON | SX1100-B | LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 19 | 3 | TP1, TP3, TP7 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 20 | 3 | TP2, TP5, TP6 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; |
+| 21 | 1 | TP4 |  | 5004 KEYSTONE | N/A | BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 22 | 1 | U1 | MAX11259EWX+ | MAXIM | MAX11259EWX+ | EVKIT PART - IC; MAX11259; WLP36; OUTLINE DWG21-0898; PKG CODE W362C2+1 |
+| 23 | 1 | U2 | MAX8510EXK29+ | MAXIM | MAX8510EXK29+ | IC; VREG; ULTRA-LOW-NOISE; HIGH PSRR; LOW- DROPOUT; 0.12A LINEAR REGULATOR; SC70-5 |
+| 24 | 1 | U3 | MAX6072AAUB25+ | MAXIM | MAX6072AAUB25+ | IC; VREF; HIG-PRECISION; DUAL-OUTPUT SERIES VOLTAGE REFERENCE; UMAX10 |
 
 TOTAL
 

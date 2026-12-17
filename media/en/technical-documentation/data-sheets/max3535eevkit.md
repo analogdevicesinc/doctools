@@ -11,20 +11,20 @@ The isolated H-bridge DC-DC converter operation at 420kHz allows the use of cera
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| C1, C3        |     2 | 10µF ±10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A106K                 |
-| C2, C4        |     2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K                |
-| D1            |     1 | 30V, 200mA Schottky diode (SOT-23) Central Semiconductor CBAT54C                   |
-| JU1           |     1 | 3-pin header                                                                       |
-| JU2, JU3, JU4 |     3 | 2-pin headers                                                                      |
-| R1, R2        |     0 | Not installed, resistors (0805) 10k Ω ±1% resistor recommended                     |
-| R3, R4        |     2 | 100k Ω ±5% resistors (0805)                                                        |
-| T1            |     1 | 500µH, 3kV RMS 1CT:1:33CT turns transformer (6 pin) HALO Electronics TGMR-340NA5RL |
-| U1            |     1 | MAX3535EEWI+ (28-pin Wide SO)                                                      |
-| -             |     4 | Shunts (JU1-JU4)                                                                   |
-| -             |     4 | Rubber bumpers                                                                     |
-| -             |     1 | PCB: MAX3535EEVKIT+                                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 10µF ±10%, 10V X7R ceramic capacitors (1206) Murata GRM31CR71A106K |
+| C2, C4 | 2 | 0.1µF ±10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E104K |
+| D1 | 1 | 30V, 200mA Schottky diode (SOT-23) Central Semiconductor CBAT54C |
+| JU1 | 1 | 3-pin header |
+| JU2, JU3, JU4 | 3 | 2-pin headers |
+| R1, R2 | 0 | Not installed, resistors (0805) 10k Ω ±1% resistor recommended |
+| R3, R4 | 2 | 100k Ω ±5% resistors (0805) |
+| T1 | 1 | 500µH, 3kV RMS 1CT:1:33CT turns transformer (6 pin) HALO Electronics TGMR-340NA5RL |
+| U1 | 1 | MAX3535EEWI+ (28-pin Wide SO) |
+| - | 4 | Shunts (JU1-JU4) |
+| - | 4 | Rubber bumpers |
+| - | 1 | PCB: MAX3535EEVKIT+ |
 
 For pricing, delivery, and ordering information, please contact Maxim/Dallas Direct! at 1-888-629-4642, or visit Maxim's website at www.maxim-ic.com.
 
@@ -43,17 +43,17 @@ Features
 
 ## Ordering Information
 
-| PART           | TEMP RANGE    | IC PACKAGE   |
-|----------------|---------------|--------------|
-| MAX3535EEVKIT+ | 0°C to +70°C* | 28 Wide SO   |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3535EEVKIT+ | 0°C to +70°C* | 28 Wide SO |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE                 |
-|-----------------------|--------------|-------------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com     |
-| HALO Electronics      | 650-903-3800 | www.haloelectronics.com |
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| HALO Electronics | 650-903-3800 | www.haloelectronics.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX3535E when contact- ing these component suppliers.
 
@@ -138,25 +138,25 @@ Evaluating the HALO TGM-350NA Transformer Use the layout of the MAX3535E EV kit 
 
 <!-- image -->
 
-| SHUNT LOCATION   | DE PIN                                           | RE PIN                                       | MAX3535E DRIVER/ RECEIVER MODE                                  |
-|------------------|--------------------------------------------------|----------------------------------------------|-----------------------------------------------------------------|
-| 1-2              | Connected to RE and R4 pulled up to V CC1        | Connected to DE and pulled up to V CC1 by R4 | Driver is enabled, receiver is disabled and vice versa.         |
-| 2-3* (default)   | Connected to DE PC pad and R4 pulled up to V CC1 | Connected to GND                             | Receiver is always on and driver is enabled with the DE signal. |
-| None*            | Connected to DE PC pad and R4 pulled up to V CC1 | Connected to RE PC pad only                  | Independent control of driver- and receiver- enable states.     |
+| SHUNT LOCATION | DE PIN | RE PIN | MAX3535E DRIVER/ RECEIVER MODE |
+| - | - | - | - |
+| 1-2 | Connected to RE and R4 pulled up to V CC1 | Connected to DE and pulled up to V CC1 by R4 | Driver is enabled, receiver is disabled and vice versa. |
+| 2-3* (default) | Connected to DE PC pad and R4 pulled up to V CC1 | Connected to GND | Receiver is always on and driver is enabled with the DE signal. |
+| None* | Connected to DE PC pad and R4 pulled up to V CC1 | Connected to RE PC pad only | Independent control of driver- and receiver- enable states. |
 
 Table 2. Slew-Rate Functions (JU2)
 
-| SHUNT LOCATION   | SLO PIN           | SLEW-RATE (DATA RATE)   |
-|------------------|-------------------|-------------------------|
-| None             | Not connected     | Fast (up to 1000kbps)   |
-| Installed        | Connected to SGND | Slow (up to 400kbps)    |
+| SHUNT LOCATION | SLO PIN | SLEW-RATE (DATA RATE) |
+| - | - | - |
+| None | Not connected | Fast (up to 1000kbps) |
+| Installed | Connected to SGND | Slow (up to 400kbps) |
 
 Table 3. Communication Mode Functions (JU3 and JU4)
 
-| JU3 SHUNT LOCATION   | JU4 SHUNT LOCATION   | COMMUNICATION MODE   |
-|----------------------|----------------------|----------------------|
-| Installed            | Installed            | Half duplex          |
-| None                 | None                 | Full duplex          |
+| JU3 SHUNT LOCATION | JU4 SHUNT LOCATION | COMMUNICATION MODE |
+| - | - | - |
+| Installed | Installed | Half duplex |
+| None | None | Full duplex |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

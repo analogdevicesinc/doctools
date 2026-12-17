@@ -78,18 +78,18 @@ The V OUT  output voltage can be dynamically adjusted by feeding an analog volta
 
 The MAX17292 IC can be synchronized using an external clock applied to the FSET/SYNC and AGND test points. A falling clock edge on FSET/SYNC turns on the external MOSFET by driving  DRV  high  after  a  short  delay.  The MAX17292 can be synchronized with an external  clock source within the 1MHz to 2.5MHz range, and a logic-high voltage range of 2.5V to 5V.
 
-| SHUNT POSITION   | EN PIN                              | EV KIT OPERATION            |
-|------------------|-------------------------------------|-----------------------------|
-| Installed*       | Connected to V BAT                  | Enabled                     |
-| Installed        | Connected toAGND                    | Disabled                    |
-| Removed          | Connected to an external controller | External controller enabled |
+| SHUNT POSITION | EN PIN | EV KIT OPERATION |
+| - | - | - |
+| Installed* | Connected to V BAT | Enabled |
+| Installed | Connected toAGND | Disabled |
+| Removed | Connected to an external controller | External controller enabled |
 
 ## Table 2. Bootstrap Mode (JU2)
 
-| SHUNT POSITION   | SUP PIN            | EV KIT OPERATION   |
-|------------------|--------------------|--------------------|
-| 1-2*             | Connected to V BAT | Normal             |
-| 2-3              | Connected to V OUT | Bootstrapped       |
+| SHUNT POSITION | SUP PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2* | Connected to V BAT | Normal |
+| 2-3 | Connected to V OUT | Bootstrapped |
 
 * Default position.
 
@@ -126,21 +126,21 @@ Evaluates: MAX17292
 - 5)  Connect  the  COMP  PCB  pin  on  the  master  to  the COMP pin on the slave through a SMA cable.
 - 6)  Connect the SYNCO test point on the master to the FSET/SYNC test point on the slave.
 
-| SHUNT POSITION   | SUP PIN            | EV KIT OPERATION   |
-|------------------|--------------------|--------------------|
-| 1-2*             | Connected to V BAT | Normal             |
-| 2-3              | Connected to V OUT | Bootstrapped       |
+| SHUNT POSITION | SUP PIN | EV KIT OPERATION |
+| - | - | - |
+| 1-2* | Connected to V BAT | Normal |
+| 2-3 | Connected to V OUT | Bootstrapped |
 
 ## Component Suppliers
 
-| SUPPLIER                | WEBSITE               |
-|-------------------------|-----------------------|
+| SUPPLIER | WEBSITE |
+| - | - |
 | Fairchild Semiconductor | www.fairchildsemi.com |
-| Kemet                   | www.kemet.com         |
-| Murata Americas         | www.murata.com        |
-| NXP                     | www.nxp.com           |
-| Panasonic Corp.         | www.panasonic.com     |
-| Wurth Electronik GmbH   | www.we-online.com     |
+| Kemet | www.kemet.com |
+| Murata Americas | www.murata.com |
+| NXP | www.nxp.com |
+| Panasonic Corp. | www.panasonic.com |
+| Wurth Electronik GmbH | www.we-online.com |
 
 Note:
 
@@ -152,39 +152,39 @@ Indicate that you are using the MAX17292 when contacting these component supplie
 
 ## MAX17292 EV Bill of Materials
 
-| Reference Designators                        |   Qty | Description                                                                                                       |
-|----------------------------------------------|-------|-------------------------------------------------------------------------------------------------------------------|
-| AGND                                         |     1 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
-| EN, FB, FSET/ SYNC, PGOOD, PVL, REFIN, SYNCO |     7 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH   |
-| C1                                           |     1 | CAPACITOR; SMT; (1210); CERAMIC CHIP; 47UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R       |
-| C2                                           |     1 | CAPACITOR; SMT; (0603); CERAMIC; 6200pF; 50V; ±5%; C0G, NP0; -55degC to + 125degC.                                |
-| C3                                           |     1 | CAPACITOR; SMT; (0603); CERAMIC; 150pF; 50V; ±5%; C0G, NP0; -55degC to + 125degC.                                 |
-| C4                                           |     1 | CAPACITOR; SMT; (SMD); ALUMINUM-ELECTROLYTIC; 47UF; 50V; TOL=20%                                                  |
-| C5, C11                                      |     2 | CAPACITOR; SMT; (0805); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                         |
-| C6                                           |     1 | CAPACITOR; SMT; (0603); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                      |
-| C12                                          |     1 | CAPACITOR; SMT; (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;                      |
-| COMP                                         |     1 | CONNECTOR; FEMALE THREADED; THROUGH HOLE; SMA; STRAIGHT THROUGH; 5PINS                                            |
-| D1                                           |     1 | DIODE; SCH; SMT; (SOT-1289); PIV=45V; IF=15A                                                                      |
-| JU1, JU2                                     |     2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                         |
-| JU3                                          |     1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                         |
-| L1                                           |     1 | 0.47uH, 18A inductor (7mm x 6.9mm)                                                                                |
-| N1                                           |     1 | TRAN; N-CHANNEL POWERTRENCH MOSFET; NCH; SO-8; PD-(2.5W); I-(10A); V-(60V)                                        |
-| R1                                           |     1 | RESISTOR; 0402; 90.9 kOHM; 1%; 100PPM; 0.10W; METAL FILM                                                          |
-| R2                                           |     1 | RESISTOR; 0402; 13.0 kOHM; 1%; 100PPM; 0.10W; METAL FILM                                                          |
-| R3                                           |     1 | RESISTOR; 1812; 0.022 OHM; 1%; 300PPM; 0.5W; THICK FILM                                                           |
-| R4                                           |     1 | RESISTOR; 0402; 1 kOHM; 1%                                                                                        |
-| R5                                           |     1 | RESISTOR; 0402; 6.81 kOHM; 1%                                                                                     |
-| R6                                           |     1 | RESISTOR; 0402; 10 kOHM; 5%                                                                                       |
-| R7                                           |     1 | RESISTOR; 0402; 12.1 kOHM; 1%                                                                                     |
-| R9                                           |     1 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                                                              |
-| PGND (2x), VOUT, SUP                         |     4 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN                                                           |
-| U1                                           |     1 | EVKIT PART-IC; MAX17292; PACKAGE OUTLINE: 21-0136; PACKAGE CODE: T1233-4; TQFN12-EP                               |
-| C7                                           |     0 | PACKAGE OUTLINE 1210 NON-POLAR CAPACITOR                                                                          |
-| C8                                           |     0 | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR                                                                          |
-| C9, C10                                      |     0 | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                          |
-| R8, R11                                      |     0 | PACKAGE OUTLINE 0402 RESISTOR                                                                                     |
-| R14, R15                                     |     0 | PACKAGE OUTLINE 0603 RESISTOR                                                                                     |
-| PCB                                          |     1 | PCB Board:MAX17292 EVALUATION KIT                                                                                 |
+| Reference Designators | Qty | Description |
+| - | - | - |
+| AGND | 1 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| EN, FB, FSET/ SYNC, PGOOD, PVL, REFIN, SYNCO | 7 | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| C1 | 1 | CAPACITOR; SMT; (1210); CERAMIC CHIP; 47UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| C2 | 1 | CAPACITOR; SMT; (0603); CERAMIC; 6200pF; 50V; ±5%; C0G, NP0; -55degC to + 125degC. |
+| C3 | 1 | CAPACITOR; SMT; (0603); CERAMIC; 150pF; 50V; ±5%; C0G, NP0; -55degC to + 125degC. |
+| C4 | 1 | CAPACITOR; SMT; (SMD); ALUMINUM-ELECTROLYTIC; 47UF; 50V; TOL=20% |
+| C5, C11 | 2 | CAPACITOR; SMT; (0805); CERAMIC CHIP; 1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C6 | 1 | CAPACITOR; SMT; (0603); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |
+| C12 | 1 | CAPACITOR; SMT; (0402); CERAMIC CHIP; 0.1UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; |
+| COMP | 1 | CONNECTOR; FEMALE THREADED; THROUGH HOLE; SMA; STRAIGHT THROUGH; 5PINS |
+| D1 | 1 | DIODE; SCH; SMT; (SOT-1289); PIV=45V; IF=15A |
+| JU1, JU2 | 2 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| JU3 | 1 | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| L1 | 1 | 0.47uH, 18A inductor (7mm x 6.9mm) |
+| N1 | 1 | TRAN; N-CHANNEL POWERTRENCH MOSFET; NCH; SO-8; PD-(2.5W); I-(10A); V-(60V) |
+| R1 | 1 | RESISTOR; 0402; 90.9 kOHM; 1%; 100PPM; 0.10W; METAL FILM |
+| R2 | 1 | RESISTOR; 0402; 13.0 kOHM; 1%; 100PPM; 0.10W; METAL FILM |
+| R3 | 1 | RESISTOR; 1812; 0.022 OHM; 1%; 300PPM; 0.5W; THICK FILM |
+| R4 | 1 | RESISTOR; 0402; 1 kOHM; 1% |
+| R5 | 1 | RESISTOR; 0402; 6.81 kOHM; 1% |
+| R6 | 1 | RESISTOR; 0402; 10 kOHM; 5% |
+| R7 | 1 | RESISTOR; 0402; 12.1 kOHM; 1% |
+| R9 | 1 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| PGND (2x), VOUT, SUP | 4 | CONNECTOR; MALE; PANELMOUNT; BANANAJACK; STRAIGHT; 1PIN |
+| U1 | 1 | EVKIT PART-IC; MAX17292; PACKAGE OUTLINE: 21-0136; PACKAGE CODE: T1233-4; TQFN12-EP |
+| C7 | 0 | PACKAGE OUTLINE 1210 NON-POLAR CAPACITOR |
+| C8 | 0 | PACKAGE OUTLINE 0402 NON-POLAR CAPACITOR |
+| C9, C10 | 0 | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |
+| R8, R11 | 0 | PACKAGE OUTLINE 0402 RESISTOR |
+| R14, R15 | 0 | PACKAGE OUTLINE 0603 RESISTOR |
+| PCB | 1 | PCB Board:MAX17292 EVALUATION KIT |
 
 │
 
@@ -228,8 +228,8 @@ MAX17292 EV Kit-Solder Side
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17292 EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -240,9 +240,9 @@ Evaluates: MAX17292
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/16            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

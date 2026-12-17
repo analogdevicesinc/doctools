@@ -71,8 +71,8 @@ Figure 4. USB2GPIOISO# Orientation and Pinouts
 
 # Denotes RoHS compliant
 
-| PART         | TYPE          |
-|--------------|---------------|
+| PART | TYPE |
+| - | - |
 | USB2GPIOISO# | Adapter Board |
 
 │
@@ -81,14 +81,14 @@ Figure 4. USB2GPIOISO# Orientation and Pinouts
 
 ## USB2GPIOISO# Adapter Board Bill of Materials
 
-| DESCRIPTION CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM FILM RESISTOR, 0603, 470 OHM, 1%, 100PPM, 0.10W, THICK FILM POWER; 3.75KVRMS; SPI DIGITAL ISOLATOR; DIODE; LED; SML-P1 SERIES; PICOLED; BLUE; SMT (0402); VF=2.9V; IF=0.005A BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE BREAKAWAY HEADER; RIGHT ANGLE; 12PINS; BERGSTIK II BREAKAWAY HEADER; RIGHT ANGLE; CONNECTOR; FEMALE; THROUGH HOLE; 0.1IN CC; HEADER; 2 ROW; RIGHT ANGLE; 12PINS CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS PCB:USB2GPIO_ISO_APPS_B   |
-|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| VALUE 10UF 0.1UF N/A 10K 1K 470 + SMLP12BC7T N/A 68021-212HLF ICC 68021-220HLF PPPC062LJBN- RC PPTC102LJBN- RC PCB                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                         |
-| MANUFACTURER SAMSUNG ELECTRONICS MURATA; TDK 5001 KEYSTONE VISHAY DALE; YAGEO PHICOMP VISHAY DALE VISHAY DALE/PANASONIC MAXIM ROHM 5000 KEYSTONE FCI CONNECT AMPHENOL ELECTRONICS CORP. ELECTRONICS CORP MAXIM                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             |
-| MFG PART # CL21B106KOQNNN GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA 4 CRCW040210K0FK; RC0402FR-0710K 1 TNPW04021K00BE 2 CRCW0603470RFK; ERJ-3EKF4700 4 MAX14483AAP+ 2 SMLP12BC7T 1 1 68021-212HLF 1 68021-220HLF 1 PPPC062LJBN-RC 1 PPTC102LJBN-RC 1 USB2GPIO_ISO_APPS_B 36 ; DNP--> DO NOT PROCURE                                                                                                                                                                                                                                                                                                                                                                                                                          |
-| QTY 8 8 1                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  |
-| REF_DES DNI/ DNP C1, C3, C5, C7, C10, C12, C14, C16 - C2, C4, C6, C8, C9, C11, C13, C15 - GND - R1-R4 - R5 - RP1, RP2 - U1-U4 - VDD_FIELD, VDD_LOGIC - VDD_S - XMA - XMB - XSA - XSB - PCB -                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                               |
-| ITEM 1 2 3 4 5 6 7 8 9 10 11 12 13 14 TOTAL NOTE: DNI--> DO NOT INSTALL(PACKOUT)                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                           |
+| DESCRIPTION CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM FILM RESISTOR, 0603, 470 OHM, 1%, 100PPM, 0.10W, THICK FILM POWER; 3.75KVRMS; SPI DIGITAL ISOLATOR; DIODE; LED; SML-P1 SERIES; PICOLED; BLUE; SMT (0402); VF=2.9V; IF=0.005A BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE BREAKAWAY HEADER; RIGHT ANGLE; 12PINS; BERGSTIK II BREAKAWAY HEADER; RIGHT ANGLE; CONNECTOR; FEMALE; THROUGH HOLE; 0.1IN CC; HEADER; 2 ROW; RIGHT ANGLE; 12PINS CONNECTOR; FEMALE; THROUGH HOLE; BREAKAWAY HEADER; RIGHT ANGLE; 20PINS PCB:USB2GPIO_ISO_APPS_B |
+| - |
+| VALUE 10UF 0.1UF N/A 10K 1K 470 + SMLP12BC7T N/A 68021-212HLF ICC 68021-220HLF PPPC062LJBN- RC PPTC102LJBN- RC PCB |
+| MANUFACTURER SAMSUNG ELECTRONICS MURATA; TDK 5001 KEYSTONE VISHAY DALE; YAGEO PHICOMP VISHAY DALE VISHAY DALE/PANASONIC MAXIM ROHM 5000 KEYSTONE FCI CONNECT AMPHENOL ELECTRONICS CORP. ELECTRONICS CORP MAXIM |
+| MFG PART # CL21B106KOQNNN GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AA 4 CRCW040210K0FK; RC0402FR-0710K 1 TNPW04021K00BE 2 CRCW0603470RFK; ERJ-3EKF4700 4 MAX14483AAP+ 2 SMLP12BC7T 1 1 68021-212HLF 1 68021-220HLF 1 PPPC062LJBN-RC 1 PPTC102LJBN-RC 1 USB2GPIO_ISO_APPS_B 36 ; DNP--> DO NOT PROCURE |
+| QTY 8 8 1 |
+| REF_DES DNI/ DNP C1, C3, C5, C7, C10, C12, C14, C16 - C2, C4, C6, C8, C9, C11, C13, C15 - GND - R1-R4 - R5 - RP1, RP2 - U1-U4 - VDD_FIELD, VDD_LOGIC - VDD_S - XMA - XMB - XSA - XSB - PCB - |
+| ITEM 1 2 3 4 5 6 7 8 9 10 11 12 13 14 TOTAL NOTE: DNI--> DO NOT INSTALL(PACKOUT) |
 
 ## USB2GPIOISO# Adapter Board Schematic
 
@@ -132,9 +132,9 @@ USB2GPIOISO# Adapter Board-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 04/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 04/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

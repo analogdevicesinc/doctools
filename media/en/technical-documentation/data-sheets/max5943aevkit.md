@@ -7,15 +7,15 @@ The MAX5943A evaluation kit (EV kit) circuit demonstrates the hot-swap, current-
 
 The MAX5943A EV kit features several jumpers to evaluate different configurations of the MAX5943A. The output current limit, current-limit timeout period, ORing threshold, and fault-management features are programmable. The undervoltage lockout threshold is configurable by installing external components. Shutdown mode can be controlled with an on-board switch or with an external logic signal. A FAULT output signal is provided for fault condition monitoring.
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                                                   |
-|-------------------|-------|-----------------------------------------------------------------------------------------------|
-| C1, C3            |     2 | 1µF ±10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H105K                                |
-| C2                |     1 | 470µF ± 20%, 63V electrolytic capacitor (16mm x 16.5mm) Sanyo 63CVFS470FS                     |
-| C4, C5            |     0 | Not installed, ceramic capacitors (0805)                                                      |
-| C6                |     1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H104K or Taiyo Yuden UMK212BJ104KG |
-| D1                |     0 | Not installed, Schottky diode (SMA)                                                           |
-| IN, GND, OUT, GND |     4 | Noninsulated banana jack connectors                                                           |
-| JU1, JU2, JU3     |     3 | 2-pin headers                                                                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3 | 2 | 1µF ±10%, 50V X7R ceramic capacitors (1206) TDK C3216X7R1H105K |
+| C2 | 1 | 470µF ± 20%, 63V electrolytic capacitor (16mm x 16.5mm) Sanyo 63CVFS470FS |
+| C4, C5 | 0 | Not installed, ceramic capacitors (0805) |
+| C6 | 1 | 0.1µF ± 10%, 50V X7R ceramic capacitor (0805) TDK C2012X7R1H104K or Taiyo Yuden UMK212BJ104KG |
+| D1 | 0 | Not installed, Schottky diode (SMA) |
+| IN, GND, OUT, GND | 4 | Noninsulated banana jack connectors |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
 
 FireWire is a registered trademark of Apple Computer, Inc.
 
@@ -40,28 +40,28 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX5943AEVKIT | 0°C to +70°C | 16 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5943AEVKIT | 0°C to +70°C | 16 QSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                      |
-|---------------|-------|------------------------------------------------------------------|
-| JU4, JU5      |     2 | 3-pin headers                                                    |
-| N1            |     1 | 40V, 7.2A, dual n-channel MOSFET (8-SO PowerPAK) Vishay Si7958DP |
-| R1            |     1 | 30m Ω ± 1%, 1/2W sense resistor (1206) IRC LRC-LR1206-01-R030-F  |
-| R2            |     1 | 51k Ω ± 5% resistor (0805)                                       |
-| R3, R7, R8    |     3 | 100k Ω ± 1% resistors (0805)                                     |
-| R4, R10-R13   |     0 | Not installed, resistors (0805)                                  |
-| R5, R6        |     2 | 8.06k Ω ± 1% resistors (0805)                                    |
-| R9            |     1 | 10k Ω ± 5% resistor (1206)                                       |
-| SW1           |     1 | Momentary contact switch                                         |
-| TP1, TP2      |     2 | Test points, red                                                 |
-| TP3           |     1 | Test loop, red                                                   |
-| U1            |     1 | MAX5943AEEE (16-pin QSOP)                                        |
-| None          |     5 | Shunts                                                           |
-| None          |     1 | MAX5943A PC board                                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU4, JU5 | 2 | 3-pin headers |
+| N1 | 1 | 40V, 7.2A, dual n-channel MOSFET (8-SO PowerPAK) Vishay Si7958DP |
+| R1 | 1 | 30m Ω ± 1%, 1/2W sense resistor (1206) IRC LRC-LR1206-01-R030-F |
+| R2 | 1 | 51k Ω ± 5% resistor (0805) |
+| R3, R7, R8 | 3 | 100k Ω ± 1% resistors (0805) |
+| R4, R10-R13 | 0 | Not installed, resistors (0805) |
+| R5, R6 | 2 | 8.06k Ω ± 1% resistors (0805) |
+| R9 | 1 | 10k Ω ± 5% resistor (1206) |
+| SW1 | 1 | Momentary contact switch |
+| TP1, TP2 | 2 | Test points, red |
+| TP3 | 1 | Test loop, red |
+| U1 | 1 | MAX5943AEEE (16-pin QSOP) |
+| None | 5 | Shunts |
+| None | 1 | MAX5943A PC board |
 
 1
 
@@ -69,13 +69,13 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE               |
-|-------------|--------------|--------------|-----------------------|
-| IRC         | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Sanyo       | 619-661-6835 | 619-661-1055 | www.sanyodevice.com   |
-| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK         | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay      | -            | -            | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Sanyo | 619-661-6835 | 619-661-1055 | www.sanyodevice.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay | - | - | www.vishay.com |
 
 Note: Indicate that you are using the MAX5943A when contacting these component suppliers.
 
@@ -130,11 +130,11 @@ The output current limit ILIM is determined by the value of sense resistor R1 an
 
 ## Table 1. ILIM Configuration
 
-| JUMPER JU5 SHUNT POSITION   | ILIM PIN CONNECTION   |   CURRENT-LIMIT THRESHOLD VOLTAGE (V TH , mV) |   EV KIT OUTPUT CURRENT (I LIM , A) |
-|-----------------------------|-----------------------|-----------------------------------------------|-------------------------------------|
-| Not installed               | Floating              |                                            40 |                                 1.3 |
-| 2-3                         | Connected to GND      |                                            50 |                                 1.6 |
-| 1-2                         | Connected to IN       |                                            60 |                                   2 |
+| JUMPER JU5 SHUNT POSITION | ILIM PIN CONNECTION | CURRENT-LIMIT THRESHOLD VOLTAGE (V TH , mV) | EV KIT OUTPUT CURRENT (I LIM , A) |
+| - | - | - | - |
+| Not installed | Floating | 40 | 1.3 |
+| 2-3 | Connected to GND | 50 | 1.6 |
+| 1-2 | Connected to IN | 60 | 2 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -160,10 +160,10 @@ where tILIM is the new timeout, in milliseconds. Refer to the Current-Limit/Circ
 
 ## Table 2. Current-Limit Timer Configuration
 
-| JUMPER JU1 SHUNT POSITION   | TIM PIN CONNECTION                                     |   OVERCURRENT TIMEOUT PERIOD LIMIT (ms) |
-|-----------------------------|--------------------------------------------------------|-----------------------------------------|
-| Installed                   | Connected to GND through a 4.03k Ω equivalent resistor |                                     1.1 |
-| Not installed               | Connected to GND through a 8.06k Ω resistor            |                                       2 |
+| JUMPER JU1 SHUNT POSITION | TIM PIN CONNECTION | OVERCURRENT TIMEOUT PERIOD LIMIT (ms) |
+| - | - | - |
+| Installed | Connected to GND through a 4.03k Ω equivalent resistor | 1.1 |
+| Not installed | Connected to GND through a 8.06k Ω resistor | 2 |
 
 175ms by removing resistor R6, the shunt on jumper JU1, and leaving resistor R10 pads open, which lets the TIM pin float. Note: Long timeout periods may produce excessive heating and electrical stresses in R1, N1-A, N1-B, and other components in the power path. Verify that the components on the board can handle the electrical and thermal stresses with the new timeout period.
 
@@ -177,18 +177,18 @@ When the ORing function is enabled, the MAX5943A controller turns MOSFET N1-A on
 
 ## Table 3. ONQ1 Configuration
 
-| JUMPER JU3 SHUNT POSITION   | ONQ1 PIN CONNECTION                  | EV KIT ORing FUNCTION   |
-|-----------------------------|--------------------------------------|-------------------------|
-| Not installed               | Connected to GND through resistor R7 | Enabled                 |
-| Installed                   | Connected to IN                      | Disabled                |
+| JUMPER JU3 SHUNT POSITION | ONQ1 PIN CONNECTION | EV KIT ORing FUNCTION |
+| - | - | - |
+| Not installed | Connected to GND through resistor R7 | Enabled |
+| Installed | Connected to IN | Disabled |
 
 ## Table 4. ORing Threshold Voltage Configuration*
 
-| JUMPER JU4 SHUNT POSITION   | OR_ADJ PIN CONNECTION   |   ORing THRESHOLD VOLTAGE (V OR , mV) |
-|-----------------------------|-------------------------|---------------------------------------|
-| 2-3                         | Connected to GND        |                                     5 |
-| Not installed               | Floating                |                                   7.5 |
-| 1-2                         | Connected to IN         |                                    10 |
+| JUMPER JU4 SHUNT POSITION | OR_ADJ PIN CONNECTION | ORing THRESHOLD VOLTAGE (V OR , mV) |
+| - | - | - |
+| 2-3 | Connected to GND | 5 |
+| Not installed | Floating | 7.5 |
+| 1-2 | Connected to IN | 10 |
 
 ## FAULT
 
@@ -206,10 +206,10 @@ In  autoretry  mode, after a fault condition has occurred, the MAX5943A controll
 
 ## Table 5. LATCH Configuration
 
-| JUMPER JU2 SHUNT POSITION   | LATCH PIN CONNECTION                 | EV KIT FAULT MODE   |
-|-----------------------------|--------------------------------------|---------------------|
-| Not installed               | Connected to GND through resistor R8 | Autoretry           |
-| Installed                   | Connected to IN                      | Latched             |
+| JUMPER JU2 SHUNT POSITION | LATCH PIN CONNECTION | EV KIT FAULT MODE |
+| - | - | - |
+| Not installed | Connected to GND through resistor R8 | Autoretry |
+| Installed | Connected to IN | Latched |
 
 ## Evaluating the MAX5943B/C/D/E
 
@@ -252,13 +252,13 @@ R13 should be 3k Ω to minimize the effect of C5 slowing the gate discharge rat
 
 ## Selector Guide
 
-| PART     |   DEFAULT TIMEOUT, TIM = IN (ms) | PROGRAMMABLE TIMEOUT RANGE (4k Ω < R6 < 50k Ω )   |   MAXIMUM TIMEOUT, TIM = FLOATING (ms) | ACTIVE CURRENT- LIMIT FUNCTION   |
-|----------|----------------------------------|---------------------------------------------------|----------------------------------------|----------------------------------|
-| MAX5943A |                                2 | 1.04ms to 11.05ms                                 |                                    175 | Yes                              |
-| MAX5943B |                              0.5 | 32.5µs to 345µs                                   |                                    5.5 | No                               |
-| MAX5943C |                                1 | 65µs to 690µs                                     |                                   10.9 | No                               |
-| MAX5943D |                                2 | 130µs to 1.38ms                                   |                                   21.9 | No                               |
-| MAX5943E |                                4 | 260µs to 2.76ms                                   |                                     44 | No                               |
+| PART | DEFAULT TIMEOUT, TIM = IN (ms) | PROGRAMMABLE TIMEOUT RANGE (4k Ω < R6 < 50k Ω ) | MAXIMUM TIMEOUT, TIM = FLOATING (ms) | ACTIVE CURRENT- LIMIT FUNCTION |
+| - | - | - | - | - |
+| MAX5943A | 2 | 1.04ms to 11.05ms | 175 | Yes |
+| MAX5943B | 0.5 | 32.5µs to 345µs | 5.5 | No |
+| MAX5943C | 1 | 65µs to 690µs | 10.9 | No |
+| MAX5943D | 2 | 130µs to 1.38ms | 21.9 | No |
+| MAX5943E | 4 | 260µs to 2.76ms | 44 | No |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

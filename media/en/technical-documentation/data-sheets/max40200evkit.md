@@ -49,14 +49,14 @@ The EV kit is fully assembled and tested. Follow the below instructions  to  ver
 
 ## Table 1. Jumper Functions (J1 - J3)
 
-| JUMPER LABEL   | DEFAULT POSITION   | FUNCTION                                                                            |
-|----------------|--------------------|-------------------------------------------------------------------------------------|
-| J1             | 1-2*               | Enables U1                                                                          |
-| J1             | 2-3                | Disables U1                                                                         |
-| J2             | 1-2*               | Enables U2                                                                          |
-| J2             | 2-3                | Disables U2                                                                         |
-| J3             | Not Installed*     | Devices U1 and U2 Enable operates independently                                     |
-| J3             | Installed (Note 1) | Connects Enable (EN) input of U1 and U2 together. User-supplied enable input signal |
+| JUMPER LABEL | DEFAULT POSITION | FUNCTION |
+| - | - | - |
+| J1 | 1-2* | Enables U1 |
+| J1 | 2-3 | Disables U1 |
+| J2 | 1-2* | Enables U2 |
+| J2 | 2-3 | Disables U2 |
+| J3 | Not Installed* | Devices U1 and U2 Enable operates independently |
+| J3 | Installed (Note 1) | Connects Enable (EN) input of U1 and U2 together. User-supplied enable input signal |
 
 ## Evaluates: MAX40200 'Ideal-Diode' in a 4-Bump WLP
 
@@ -83,18 +83,18 @@ When  disabled  (EN  =  low),  the  MAX40200  can  block voltages  up  to  6V  i
 
 ## MAX40200 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                              | DNI/DNP   |   QTY | MFG PART #                          | MANUFACTURER              | VALUE        | DESCRIPTION                                                                                                            | COMMENTS   |
-|--------|--------------------------------------|-----------|-------|-------------------------------------|---------------------------|--------------|------------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | C1, C2                               | -         |     2 | GRM188R71E105KA12D; CGA3E1X7R1E105K | MURATA                    | 1UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R             |            |
-|      2 | C3, C4                               | -         |     2 | C1608X7R1E104K080AA                 | TDK                       | 0.1UF        | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R             |            |
-|      3 | C5                                   | -         |     1 | C0805C104K5RAC; GRM21BR71H104K      | KEMET                     | 0.1UF        | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R                     |            |
-|      4 | C6                                   | -         |     1 | 08053C105JAT2A                      | AVX                       | 1UF          | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 25V; TOL=5%; MODEL=X7R; TG=-55 DEGC TO +85 DEGC; TC=+/-                      |            |
-|      5 | EN1, EN2, OUT, TP5-TP8, VBAT1, VBAT2 | -         |     9 | 5005                                | KEYSTONE                  | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;   |            |
-|      6 | GND, TP1-TP4, TP9, TP10              | -         |     7 | 5006                                | KEYSTONE                  | N/A          | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|      7 | J1, J2                               | -         |     2 | PBC03SAAN                           | SULLINS                   | PBC03SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC                                       |            |
-|      8 | J3                                   | -         |     1 | PBC02SAAN                           | SULLINS ELECTRONICS CORP. | PBC02SAAN    | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC                                       |            |
-|      9 | U1,U2                                | -         |     2 | MAX40200ANS+                        | MAXIM                     | MAX40200ANS+ | EVKIT PART-IC; SWTC; IDEAL DIODE; OZ34; PACKAGE OUTLINE: 21-0744; PACKAGE CODE: N40C0-1; WLP4                          |            |
-|     10 | PCB                                  | -         |     1 | MAX                                 | MAXIM                     | PCB          | PCB Board:MAX40200 EVALUATION KIT                                                                                      |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C1, C2 | - | 2 | GRM188R71E105KA12D; CGA3E1X7R1E105K | MURATA | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 2 | C3, C4 | - | 2 | C1608X7R1E104K080AA | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 25V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | C5 | - | 1 | C0805C104K5RAC; GRM21BR71H104K | KEMET | 0.1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; MODEL=; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 4 | C6 | - | 1 | 08053C105JAT2A | AVX | 1UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 1UF; 25V; TOL=5%; MODEL=X7R; TG=-55 DEGC TO +85 DEGC; TC=+/- |  |
+| 5 | EN1, EN2, OUT, TP5-TP8, VBAT1, VBAT2 | - | 9 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 6 | GND, TP1-TP4, TP9, TP10 | - | 7 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 7 | J1, J2 | - | 2 | PBC03SAAN | SULLINS | PBC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS; -65 DEGC TO +125 DEGC |  |
+| 8 | J3 | - | 1 | PBC02SAAN | SULLINS ELECTRONICS CORP. | PBC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS; -65 DEGC TO +125 DEGC |  |
+| 9 | U1,U2 | - | 2 | MAX40200ANS+ | MAXIM | MAX40200ANS+ | EVKIT PART-IC; SWTC; IDEAL DIODE; OZ34; PACKAGE OUTLINE: 21-0744; PACKAGE CODE: N40C0-1; WLP4 |  |
+| 10 | PCB | - | 1 | MAX | MAXIM | PCB | PCB Board:MAX40200 EVALUATION KIT |  |
 
 ## Evaluates: MAX40200 'Ideal-Diode' in a 4-Bump WLP
 
@@ -134,17 +134,17 @@ MAX40200 EV Kit-Top
 
 # Denotes RoHS compliant.
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX40200EVKIT# | EV Kit |
 
 │
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/16           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/16 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

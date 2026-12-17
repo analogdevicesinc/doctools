@@ -5,20 +5,20 @@ The MAX1198 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Selector Guide
 
-| PART        | SPEED (Msps)           |
-|-------------|------------------------|
-| MAX1198ECM  | 100                    |
-| MAX1197ECM  | 60                     |
-| MAX1195ECM  | 40                     |
+| PART | SPEED (Msps) |
+| - | - |
+| MAX1198ECM | 100 |
+| MAX1197ECM | 60 |
+| MAX1195ECM | 40 |
 | MAX1196ECM* | 40, multiplexed output |
 
-| DESIGNATION                                                                           |   QTY | DESCRIPTION                                                                                |
-|---------------------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------------------|
-| C1-C5, C7, C9, C11, C16-C19, C21, C23, C27, C31, C33, C34, C36-C39, C42-C49, C51, C52 |    32 | 0.1µF ±10%, 16V ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA or TDK C1608X7R1C104KT |
-| C6, C50                                                                               |     0 | Not installed (0603)                                                                       |
-| C8, C10, C20, C22, C26, C32, C35, C40, C41                                            |     9 | 2.2µF ±10%, 10V tantalum capacitors (A case) AVX TAJA225K010R or Kemet T494A225K010AS      |
-| C12-C15                                                                               |     4 | 10µF ±20%, 10V tantalum capacitors (B case) AVX TAJB106M010 or Kemet T494B106K010AS        |
-| C24, C25, C28, C29                                                                    |     4 | 22pF ± 5%, 50V ceramic capacitors (0603) Murata GRM39COHG220J050AD or TDK C1608COG1H220JT  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5, C7, C9, C11, C16-C19, C21, C23, C27, C31, C33, C34, C36-C39, C42-C49, C51, C52 | 32 | 0.1µF ±10%, 16V ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA or TDK C1608X7R1C104KT |
+| C6, C50 | 0 | Not installed (0603) |
+| C8, C10, C20, C22, C26, C32, C35, C40, C41 | 9 | 2.2µF ±10%, 10V tantalum capacitors (A case) AVX TAJA225K010R or Kemet T494A225K010AS |
+| C12-C15 | 4 | 10µF ±20%, 10V tantalum capacitors (B case) AVX TAJB106M010 or Kemet T494B106K010AS |
+| C24, C25, C28, C29 | 4 | 22pF ± 5%, 50V ceramic capacitors (0603) Murata GRM39COHG220J050AD or TDK C1608COG1H220JT |
 
 <!-- image -->
 
@@ -33,8 +33,8 @@ The MAX1198 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1198EVKIT | 0 ° C to +70 ° C | 48 TQFP-EP** |
 
 ** EP = Exposed paddle.
@@ -43,15 +43,15 @@ Note: To evaluate the MAX1195/MAX1196/MAX1197, request a free sample with the MA
 
 ## Component List
 
-| DESIGNATION                               |   QTY | DESCRIPTION                                                                               |
-|-------------------------------------------|-------|-------------------------------------------------------------------------------------------|
-| C30                                       |     1 | 1000pF ±10%, 50V ceramic capacitor (0603) TDK C1608X7R1H102KT or Murata GRM39X7R102K050AD |
-| J1                                        |     1 | 2 × 25-pin header                                                                         |
-| JU1-JU8                                   |     8 | 3-pin headers                                                                             |
-| L1, L2                                    |     2 | Ferrite chip beads, 90 Ω at 100MHz (1206) Fair-Rite Products Corp. 2512069007Y0           |
-| R1, R6, R19, R29, R30, R49, R59, R60, R69 |     0 | Not installed (0603)                                                                      |
-| R2-R5, R35, R51-R58, R61-R68, R70, R71    |    26 | 49.9 Ω ±1% resistors (0603)                                                               |
-| R7                                        |     1 | 0 Ω ±5% resistor (0603)                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C30 | 1 | 1000pF ±10%, 50V ceramic capacitor (0603) TDK C1608X7R1H102KT or Murata GRM39X7R102K050AD |
+| J1 | 1 | 2 × 25-pin header |
+| JU1-JU8 | 8 | 3-pin headers |
+| L1, L2 | 2 | Ferrite chip beads, 90 Ω at 100MHz (1206) Fair-Rite Products Corp. 2512069007Y0 |
+| R1, R6, R19, R29, R30, R49, R59, R60, R69 | 0 | Not installed (0603) |
+| R2-R5, R35, R51-R58, R61-R68, R70, R71 | 26 | 49.9 Ω ±1% resistors (0603) |
+| R7 | 1 | 0 Ω ±5% resistor (0603) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,26 +63,26 @@ Maxim Integrated Products
 
 ## Component List (continued)
 
-| DESIGNATION                               |   QTY | DESCRIPTION                                                                                                  |
-|-------------------------------------------|-------|--------------------------------------------------------------------------------------------------------------|
-| R8, R21-R28, R41-R48, R50                 |    21 | 100 Ω ±1% resistors (0603)                                                                                   |
-| R9, R10, R13, R14, R36                    |     5 | 2k Ω ±1% resistors (0603)                                                                                    |
-| R11                                       |     1 | 6.04k Ω ±1% resistor (0603)                                                                                  |
-| R12, R37                                  |     2 | 4.02k Ω ±1% resistors (0603)                                                                                 |
-| R15-R18                                   |     4 | 24.9 Ω ±1% resistors (0603)                                                                                  |
-| R20                                       |     1 | 10k Ω ±1% resistor (0603)                                                                                    |
-| R31, R32, R33                             |     0 | Not installed (0805)                                                                                         |
-| R34                                       |     1 | 5k Ω 12-turn potentiometer                                                                                   |
-| R38                                       |     1 | 3.9 Ω ±5% resistor (0805)                                                                                    |
-| S/E_INA, D/E_INA, S/E_INB, D/E_INB, CLOCK |     5 | SMA PC-mount connectors                                                                                      |
-| T1, T2                                    |     2 | RF transformers Mini-Circuits TT1-6-KK81                                                                     |
-| U1                                        |     1 | MAX1198ECM (48-pin TQFP-EP)                                                                                  |
-| U2                                        |     1 | Dual CMOS differential line receiver (8-pin SO) MAX9113ESA                                                   |
-| U3, U4                                    |     2 | Buffers/drivers 3-state output (48-pin TSSOP) Texas Instruments SN74ALVCH16244DGG or Pericom PI74ALVCH16244A |
-| None                                      |     8 | Shunts (JU1-JU8)                                                                                             |
-| None                                      |     1 | MAX1198 EV kit PC board                                                                                      |
-| None                                      |     1 | MAX1198 data sheet                                                                                           |
-| None                                      |     1 | MAX1198 EV kit data sheet                                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8, R21-R28, R41-R48, R50 | 21 | 100 Ω ±1% resistors (0603) |
+| R9, R10, R13, R14, R36 | 5 | 2k Ω ±1% resistors (0603) |
+| R11 | 1 | 6.04k Ω ±1% resistor (0603) |
+| R12, R37 | 2 | 4.02k Ω ±1% resistors (0603) |
+| R15-R18 | 4 | 24.9 Ω ±1% resistors (0603) |
+| R20 | 1 | 10k Ω ±1% resistor (0603) |
+| R31, R32, R33 | 0 | Not installed (0805) |
+| R34 | 1 | 5k Ω 12-turn potentiometer |
+| R38 | 1 | 3.9 Ω ±5% resistor (0805) |
+| S/E_INA, D/E_INA, S/E_INB, D/E_INB, CLOCK | 5 | SMA PC-mount connectors |
+| T1, T2 | 2 | RF transformers Mini-Circuits TT1-6-KK81 |
+| U1 | 1 | MAX1198ECM (48-pin TQFP-EP) |
+| U2 | 1 | Dual CMOS differential line receiver (8-pin SO) MAX9113ESA |
+| U3, U4 | 2 | Buffers/drivers 3-state output (48-pin TSSOP) Texas Instruments SN74ALVCH16244DGG or Pericom PI74ALVCH16244A |
+| None | 8 | Shunts (JU1-JU8) |
+| None | 1 | MAX1198 EV kit PC board |
+| None | 1 | MAX1198 data sheet |
+| None | 1 | MAX1198 EV kit data sheet |
 
 ## Quick Start
 
@@ -119,16 +119,16 @@ Note: Both channels can be operated independently or simultaneously.
 
 ## Component Suppliers
 
-| SUPPLIER           | PHONE        | FAX          | WEBSITE               |
-|--------------------|--------------|--------------|-----------------------|
-| AVX                | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Fair-Rite Products | 845-895-2055 | 845-895-2629 | www.fair-rite.com     |
-| Kemet              | 864-963-6300 | 864-963-6322 | www.kemet.com         |
-| Mini-Circuits      | 718-934-4500 | 718-332-4661 | www.minicircuits.com  |
-| Pericom            | 800-435-2336 | 408-435-0800 | www.pericom.com       |
-| Taiyo Yuden        | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Texas Instruments  | 972-644-5580 | 214-480-7800 | www.ti.com            |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Fair-Rite Products | 845-895-2055 | 845-895-2629 | www.fair-rite.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Mini-Circuits | 718-934-4500 | 718-332-4661 | www.minicircuits.com |
+| Pericom | 800-435-2336 | 408-435-0800 | www.pericom.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Texas Instruments | 972-644-5580 | 214-480-7800 | www.ti.com |
 
 Note: Please indicate that you are using the MAX1198 when contacting these component suppliers.
 
@@ -190,12 +190,12 @@ Two drivers buffer the ADC's channel A and B digital outputs. Each buffer is abl
 
 ## Table 1. Single-Ended/Differential Operation Jumper Configuration
 
-| JUMPER   | SHUNT POSITION   | PIN CONNECTION                                                                | EV KIT OPERATION                                                     |
-|----------|------------------|-------------------------------------------------------------------------------|----------------------------------------------------------------------|
-| JU1, JU2 | 1 and 2          | INA+ pin connected to SMA connector S/E_INA and INA- pin connected to COM pin | Analog input signal is applied to channel A as a single-ended input. |
-| JU1, JU2 | 2 and 3          | INA+ and INA- pins connected to transformer T1                                | Analog input signal is applied to channel A as a differential input. |
-| JU3, JU4 | 1 and 2          | INB+ pin connected to SMA connector S/E_INB and INB- pin connected to COM pin | Analog input signal is applied to channel B as a single-ended input. |
-| JU3, JU4 | 2 and 3          | INB+ and INB- pins connected to transformer T2                                | Analog input signal is applied to channel B as a differential input. |
+| JUMPER | SHUNT POSITION | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| JU1, JU2 | 1 and 2 | INA+ pin connected to SMA connector S/E_INA and INA- pin connected to COM pin | Analog input signal is applied to channel A as a single-ended input. |
+| JU1, JU2 | 2 and 3 | INA+ and INA- pins connected to transformer T1 | Analog input signal is applied to channel A as a differential input. |
+| JU3, JU4 | 1 and 2 | INB+ pin connected to SMA connector S/E_INB and INB- pin connected to COM pin | Analog input signal is applied to channel B as a single-ended input. |
+| JU3, JU4 | 2 and 3 | INB+ and INB- pins connected to transformer T2 | Analog input signal is applied to channel B as a differential input. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -205,32 +205,32 @@ Two drivers buffer the ADC's channel A and B digital outputs. Each buffer is abl
 
 Table 2. Output Enable/Power-Down/Sleep-Mode Configuration
 
-| JUMPER   | SHUNT POSITION   | PIN CONNECTION           | EV KIT OPERATION                                       |
-|----------|------------------|--------------------------|--------------------------------------------------------|
-| JU6      | 1 and 2          | SLEEP connected to VDDUT | MAX1198 is disabled except for the internal reference. |
-| JU6      | 2 and 3          | SLEEP connected to DGND  | MAX1198 in normal operation mode.                      |
-| JU7      | 1 and 2          | PD connected to VDDUT    | MAX1198 is powered down.                               |
-| JU7      | 2 and 3          | PD connected to DGND     | MAX1198 in normal operation mode.                      |
-| JU8      | 1 and 2          | OE connected to VDDUT    | Digital outputs disabled.                              |
-| JU8      | 2 and 3          | OE connected to DGND     | Digital outputs enabled.                               |
+| JUMPER | SHUNT POSITION | PIN CONNECTION | EV KIT OPERATION |
+| - | - | - | - |
+| JU6 | 1 and 2 | SLEEP connected to VDDUT | MAX1198 is disabled except for the internal reference. |
+| JU6 | 2 and 3 | SLEEP connected to DGND | MAX1198 in normal operation mode. |
+| JU7 | 1 and 2 | PD connected to VDDUT | MAX1198 is powered down. |
+| JU7 | 2 and 3 | PD connected to DGND | MAX1198 in normal operation mode. |
+| JU8 | 1 and 2 | OE connected to VDDUT | Digital outputs disabled. |
+| JU8 | 2 and 3 | OE connected to DGND | Digital outputs enabled. |
 
 ## Table 3. Output Format
 
-| JUMPER   | SHUNT POSITION   | MAX1198 T/B PIN    | OPERATION                                |
-|----------|------------------|--------------------|------------------------------------------|
-| JU5      | 1 and 2          | Connected to VDDUT | Digital output in two's complement       |
-| JU5      | 2 and 3          | Connected to DGND  | Digital output in straight offset binary |
+| JUMPER | SHUNT POSITION | MAX1198 T/B PIN | OPERATION |
+| - | - | - | - |
+| JU5 | 1 and 2 | Connected to VDDUT | Digital output in two's complement |
+| JU5 | 2 and 3 | Connected to DGND | Digital output in straight offset binary |
 
 Table 4. Output Bit Location (Nonmultiplexed/Multiplexed Output Operation)
 
-| CHANNEL                         | A/B STATE                       | BIT D0                          | BIT D1                          | BIT D2                          | BIT D3                          | BIT D4                          | BIT D5                          | BIT D6                          | BIT D7                          |
-|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|
+| CHANNEL | A/B STATE | BIT D0 | BIT D1 | BIT D2 | BIT D3 | BIT D4 | BIT D5 | BIT D6 | BIT D7 |
+| - | - | - | - | - | - | - | - | - | - |
 | NONMULTIPLEXED OUTPUT OPERATION | NONMULTIPLEXED OUTPUT OPERATION | NONMULTIPLEXED OUTPUT OPERATION | NONMULTIPLEXED OUTPUT OPERATION | NONMULTIPLEXED OUTPUT OPERATION | NONMULTIPLEXED OUTPUT OPERATION | NONMULTIPLEXED OUTPUT OPERATION | NONMULTIPLEXED OUTPUT OPERATION | NONMULTIPLEXED OUTPUT OPERATION | NONMULTIPLEXED OUTPUT OPERATION |
-| A CLK ↑                         | N/A                             | J1-15 A0                        | J1-13 A1                        | J1-11 A2                        | J1-9 A3                         | J1-7 A4                         | J1-5 A5                         | J1-3 A6                         | J1-1 A7                         |
-| B CLK ↑                         | N/A                             | J1-27 B0                        | J1-29 B1                        | J1-31 B2                        | J1-33 B3                        | J1-35 B4                        | J1-37 B5                        | J1-39 B6                        | J1-41 B7                        |
-| MULTIPLEXED OUTPUT OPERATION*   | MULTIPLEXED OUTPUT OPERATION*   | MULTIPLEXED OUTPUT OPERATION*   | MULTIPLEXED OUTPUT OPERATION*   | MULTIPLEXED OUTPUT OPERATION*   | MULTIPLEXED OUTPUT OPERATION*   | MULTIPLEXED OUTPUT OPERATION*   | MULTIPLEXED OUTPUT OPERATION*   | MULTIPLEXED OUTPUT OPERATION*   | MULTIPLEXED OUTPUT OPERATION*   |
-| A CLK ↓                         | 1                               | J1-15 A0                        | J1-13 A1                        | J1-11 A2                        | J1-9 A3                         | J1-7 A4                         | J1-5 A5                         | J1-3 A6                         | J1-1 A7                         |
-| B CLK ↑                         | 0                               | J1-15 A0                        | J1-13 A1                        | J1-11 A2                        | J1-9 A3                         | J1-7 A4                         | J1-5 A5                         | J1-3 A6                         | J1-1 A7                         |
+| A CLK ↑ | N/A | J1-15 A0 | J1-13 A1 | J1-11 A2 | J1-9 A3 | J1-7 A4 | J1-5 A5 | J1-3 A6 | J1-1 A7 |
+| B CLK ↑ | N/A | J1-27 B0 | J1-29 B1 | J1-31 B2 | J1-33 B3 | J1-35 B4 | J1-37 B5 | J1-39 B6 | J1-41 B7 |
+| MULTIPLEXED OUTPUT OPERATION* | MULTIPLEXED OUTPUT OPERATION* | MULTIPLEXED OUTPUT OPERATION* | MULTIPLEXED OUTPUT OPERATION* | MULTIPLEXED OUTPUT OPERATION* | MULTIPLEXED OUTPUT OPERATION* | MULTIPLEXED OUTPUT OPERATION* | MULTIPLEXED OUTPUT OPERATION* | MULTIPLEXED OUTPUT OPERATION* | MULTIPLEXED OUTPUT OPERATION* |
+| A CLK ↓ | 1 | J1-15 A0 | J1-13 A1 | J1-11 A2 | J1-9 A3 | J1-7 A4 | J1-5 A5 | J1-3 A6 | J1-1 A7 |
+| B CLK ↑ | 0 | J1-15 A0 | J1-13 A1 | J1-11 A2 | J1-9 A3 | J1-7 A4 | J1-5 A5 | J1-3 A6 | J1-1 A7 |
 
 <!-- image -->
 

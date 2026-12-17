@@ -5,27 +5,27 @@ The MAX1582 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | www.centralsemi.com   |
-| Kamaya                | 260-489-1533 | www.kamaya.com        |
-| Murata                | 814-237-1431 | www.murata.com        |
-| Nichia                | 248-352-6575 | www.nichia.com        |
-| Panasonic             | 714-373-7939 | www.panasonic.com     |
-| Sumida                | 847-956-0666 | www.sumida.com        |
-| Taiyo Yuden           | 408-573-4150 | www.t-yuden.com       |
-| TDK                   | 847-803-6100 | www.component.tdk.com |
-| TOKO                  | 847-297-0070 | www.toko.com          |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Kamaya | 260-489-1533 | www.kamaya.com |
+| Murata | 814-237-1431 | www.murata.com |
+| Nichia | 248-352-6575 | www.nichia.com |
+| Panasonic | 714-373-7939 | www.panasonic.com |
+| Sumida | 847-956-0666 | www.sumida.com |
+| Taiyo Yuden | 408-573-4150 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| TOKO | 847-297-0070 | www.toko.com |
 
 Note: When contacting these suppliers, please specify you are using the MAX1582.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                          |
-|---------------|-------|------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 2.2µF, 6.3V X5R capacitor (0603) Taiyo Yuden JMK107BJ225KA, or Panasonic ECJ1VB0J225M, or equivalent |
-| C2            |     1 | 0.1µF, 50V X7R capacitor (0603) TDK C1608X7R1H104KT or equivalent                                    |
-| C3            |     1 | 0.022µF X7R capacitor (0603) Taiyo Yuden TMK107BJ223KA or equivalent                                 |
-| D1            |     1 | 30V, 200mA Schottky diode (SOD- 323) Central CMDSH2-3                                                |
-| D2-D7         |     6 | White LEDs Nichia NSCW215T                                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF, 6.3V X5R capacitor (0603) Taiyo Yuden JMK107BJ225KA, or Panasonic ECJ1VB0J225M, or equivalent |
+| C2 | 1 | 0.1µF, 50V X7R capacitor (0603) TDK C1608X7R1H104KT or equivalent |
+| C3 | 1 | 0.022µF X7R capacitor (0603) Taiyo Yuden TMK107BJ223KA or equivalent |
+| D1 | 1 | 30V, 200mA Schottky diode (SOD- 323) Central CMDSH2-3 |
+| D2-D7 | 6 | White LEDs Nichia NSCW215T |
 
 <!-- image -->
 
@@ -45,23 +45,23 @@ Note: When contacting these suppliers, please specify you are using the MAX1582.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE         | IC PACKAGE   |
-|--------------|--------------------|--------------|
-| MAX1582EVKIT | -30 ° C to +85 ° C | 12 Thin QFN  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1582EVKIT | -30 ° C to +85 ° C | 12 Thin QFN |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                     |
-|---------------|-------|---------------------------------------------------------------------------------|
-| JU1, JU2      |     2 | 3-pin headers                                                                   |
-| JU3           |     1 | 2-pin header                                                                    |
-| L1            |     1 | 22µH inductor (1210) 250mA, 710m Ω , 2.5 mm x 2.2 mm x 2.0mm Murata LQH32CN220K |
-| R1            |     1 | 7.5 Ω ±1% resistor (0603)                                                       |
-| R2            |     1 | 100k Ω ±5% resistor (0603)                                                      |
-| U1            |     1 | MAX1582ETC (12-pin thin QFN 4 x 4)                                              |
-| U2            |     1 | MAX1582EBE (UCSP 4 x 4)                                                         |
-| None          |     3 | Shunts                                                                          |
-| None          |     1 | MAX1582 EV kit PC board                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3 | 1 | 2-pin header |
+| L1 | 1 | 22µH inductor (1210) 250mA, 710m Ω , 2.5 mm x 2.2 mm x 2.0mm Murata LQH32CN220K |
+| R1 | 1 | 7.5 Ω ±1% resistor (0603) |
+| R2 | 1 | 100k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX1582ETC (12-pin thin QFN 4 x 4) |
+| U2 | 1 | MAX1582EBE (UCSP 4 x 4) |
+| None | 3 | Shunts |
+| None | 1 | MAX1582 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -93,20 +93,20 @@ The LEDs on the MAX1582 EV kit are divided into two groups-a main group consisti
 
 ## Table 1. Jumper Functions
 
-| JUMPER   | POSITION   | FUNCTION                                                              | LEDs AFFECTED                                                         |
-|----------|------------|-----------------------------------------------------------------------|-----------------------------------------------------------------------|
-| JU1      | 1, 2       | Disable                                                               | D2-D5 (main group)                                                    |
-| JU1      | 2, 3       | Enable                                                                | D2-D5 (main group)                                                    |
-| JU2      | 1, 2       | Disable                                                               | D6, D7 (subgroup)                                                     |
-| JU2      | 2, 3       | Enable                                                                | D6, D7 (subgroup)                                                     |
-| JU3      | Short      | 100k Ω pullup resistor connected from CTRL to V+.                     | 100k Ω pullup resistor connected from CTRL to V+.                     |
-| JU3      | Open       | CTRL open-must be driven externally.                                  | CTRL open-must be driven externally.                                  |
-| JU4      | Short      | Shorts D2 so only D3, D4, and D5 are used in the LED main group.      | Shorts D2 so only D3, D4, and D5 are used in the LED main group.      |
-| JU4      | Open       | All four LEDs (D2-D5) are used.                                       | All four LEDs (D2-D5) are used.                                       |
-| JU5      | Short      | LED main group connected.                                             | LED main group connected.                                             |
-| JU5      | Open       | LED main group disconnected; connect external LEDs from OUT1 to OUT2. | LED main group disconnected; connect external LEDs from OUT1 to OUT2. |
-| JU6      | Short      | LED subgroup connected.                                               | LED subgroup connected.                                               |
-| JU6      | Open       | LED subgroup disconnected; connect external LEDs from OUT2 to CS.     | LED subgroup disconnected; connect external LEDs from OUT2 to CS.     |
+| JUMPER | POSITION | FUNCTION | LEDs AFFECTED |
+| - | - | - | - |
+| JU1 | 1, 2 | Disable | D2-D5 (main group) |
+| JU1 | 2, 3 | Enable | D2-D5 (main group) |
+| JU2 | 1, 2 | Disable | D6, D7 (subgroup) |
+| JU2 | 2, 3 | Enable | D6, D7 (subgroup) |
+| JU3 | Short | 100k Ω pullup resistor connected from CTRL to V+. | 100k Ω pullup resistor connected from CTRL to V+. |
+| JU3 | Open | CTRL open-must be driven externally. | CTRL open-must be driven externally. |
+| JU4 | Short | Shorts D2 so only D3, D4, and D5 are used in the LED main group. | Shorts D2 so only D3, D4, and D5 are used in the LED main group. |
+| JU4 | Open | All four LEDs (D2-D5) are used. | All four LEDs (D2-D5) are used. |
+| JU5 | Short | LED main group connected. | LED main group connected. |
+| JU5 | Open | LED main group disconnected; connect external LEDs from OUT1 to OUT2. | LED main group disconnected; connect external LEDs from OUT1 to OUT2. |
+| JU6 | Short | LED subgroup connected. | LED subgroup connected. |
+| JU6 | Open | LED subgroup disconnected; connect external LEDs from OUT2 to CS. | LED subgroup disconnected; connect external LEDs from OUT2 to CS. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

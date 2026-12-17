@@ -11,36 +11,36 @@ The headphone amplifiers operate from a 3V to 5.5V DC power supply, and deliver 
 
 The MAX9752A EV kit maximum gain is jumper selectable. The EV kit features an analog volume control and an audible alert input for  evaluating  the  MAX9752A/ MAX9752B/MAX9752C. The volume control and audible alert input can be reconfigured to accept a second audio source when evaluating the MAX9753, which features a 2:1 multiplexer that allows two audio sources to feed the EV kit.
 
-| DESIGNATION                                 | QTY                                         | DESCRIPTION                                                      |
-|---------------------------------------------|---------------------------------------------|------------------------------------------------------------------|
-| C1, C12, C14                                | 3                                           | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
-| C2                                          | 1                                           | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M  |
-| C4-C8, C10, C16                             | 7                                           | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K   |
-| R1                                          | 1                                           | 47k Ω ±5% resistor (0603)                                        |
-| U1                                          | 1                                           | MAX9752AETI (28-pin TQFN-EP, 5mm x 5mm)                          |
-| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION                      |
-| C3                                          | 1                                           | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
-| C9                                          | 1                                           | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K    |
-| C11                                         | 1                                           | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C12, C14 | 3 | 0.1µF ±10%, 25V X7R ceramic capacitors (0603) TDK C1608X7R1E104K |
+| C2 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106M |
+| C4-C8, C10, C16 | 7 | 1µF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105K |
+| R1 | 1 | 47k Ω ±5% resistor (0603) |
+| U1 | 1 | MAX9752AETI (28-pin TQFN-EP, 5mm x 5mm) |
+| OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION | OPTIONAL COMPONENTS FOR CUSTOMER EVALUATION |
+| C3 | 1 | 1000pF ±10%, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
+| C9 | 1 | 1µF ±10%, 10V X5R ceramic capacitor (0603) TDK C1608X5R1A105K |
+| C11 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| C13*, C15*    |     2 | 100µF ±20%, 6.3V X5R ceramic capacitors (1210) TDK C3225X5R0J107M                               |
-| C17-C30       |     0 | Not installed, capacitors (0603)                                                                |
-| J1            |     1 | 3.5mm switched stereo jack                                                                      |
-| JU1-JU4       |     4 | 3-pin headers                                                                                   |
-| JU5           |     1 | 2-pin header                                                                                    |
-| L1-L5         |     5 | 100 Ω at 100MHz, 50m Ω DCR, 3A (0603) ferrite beads TDK MPZ1608S101A                            |
-| L6-L9         |     0 | Not installed, inductors TOKO D53LC series recommended                                          |
-| R2            |     1 | 10k Ω thumb-wheel potentiometer                                                                 |
-| R3-R6         |     0 | Not installed, resistors (0603)                                                                 |
-| T1, T2        |     0 | Not installed, common-mode chokes 50VDC, 1ADC, 800 Ω at 100MHz TDK ACM4532-801-2P-X recommended |
-| -             |     5 | Shunts                                                                                          |
-| -             |     1 | MAX9752A EV kit PC board                                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13*, C15* | 2 | 100µF ±20%, 6.3V X5R ceramic capacitors (1210) TDK C3225X5R0J107M |
+| C17-C30 | 0 | Not installed, capacitors (0603) |
+| J1 | 1 | 3.5mm switched stereo jack |
+| JU1-JU4 | 4 | 3-pin headers |
+| JU5 | 1 | 2-pin header |
+| L1-L5 | 5 | 100 Ω at 100MHz, 50m Ω DCR, 3A (0603) ferrite beads TDK MPZ1608S101A |
+| L6-L9 | 0 | Not installed, inductors TOKO D53LC series recommended |
+| R2 | 1 | 10k Ω thumb-wheel potentiometer |
+| R3-R6 | 0 | Not installed, resistors (0603) |
+| T1, T2 | 0 | Not installed, common-mode chokes 50VDC, 1ADC, 800 Ω at 100MHz TDK ACM4532-801-2P-X recommended |
+| - | 5 | Shunts |
+| - | 1 | MAX9752A EV kit PC board |
 
 Maxim Integrated Products
 
@@ -62,18 +62,18 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX9752AEVKIT | 0°C to +70°C | 28 TQFN-EP*  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9752AEVKIT | 0°C to +70°C | 28 TQFN-EP* |
 
 ## MAX9752A Evaluation Kit
 
 ## Component Suppliers
 
-| SUPPLIER     | PHONE        | FAX          | WEBSITE               |
-|--------------|--------------|--------------|-----------------------|
-| TDK          | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| TOKO America | 847-297-0070 | 847-699-1194 | www.tokoam.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| TOKO America | 847-297-0070 | 847-699-1194 | www.tokoam.com |
 
 Note: Indicate that you are using the MAX9752A EV kit when contacting these component suppliers.
 
@@ -133,20 +133,20 @@ The MAX9752A/MAX9752B/MAX9752C/MAX9753/ MAX9754 are designed to pass FCC Class B
 
 ## Table 1. Suggested Filtering Components for a 4 Ω Load with a 30kHz Cutoff Frequency
 
-| COMPONENT   | VALUE   |
-|-------------|---------|
-| L6-L9       | 15µH    |
-| C21-C24     | 0.033µF |
-| C25-C26     | 0.15µF  |
-| C27-C30     | 0.068µF |
-| R3-R6       | 22 Ω    |
+| COMPONENT | VALUE |
+| - | - |
+| L6-L9 | 15µH |
+| C21-C24 | 0.033µF |
+| C25-C26 | 0.15µF |
+| C27-C30 | 0.068µF |
+| R3-R6 | 22 Ω |
 
 ## Table 3. JU1 Jumper Selection ( SHDN )
 
-| SHUNT POSITION                                         | SHDN PIN                         | EV KIT FUNCTION                                                   |
-|--------------------------------------------------------|----------------------------------|-------------------------------------------------------------------|
-| 1-2 (default)                                          | High                             | Enabled                                                           |
-| 2-3                                                    | Low                              | Disabled                                                          |
+| SHUNT POSITION | SHDN PIN | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 (default) | High | Enabled |
+| 2-3 | Low | Disabled |
 | None (external logic controller connected to SHDN pad) | Connected to external controller | SHDN driven by external logic controller. Shutdown is active low. |
 
 <!-- image -->
@@ -171,37 +171,37 @@ Jumper JU5 selects between the speaker mode and the headphone mode for the MAX97
 
 ## Table 2. Recommended EMI Filter Components
 
-| COMPONENT   | VALUE                                                                  |
-|-------------|------------------------------------------------------------------------|
-| C17-C20     | 100pF                                                                  |
-| T1, T2      | Common-mode chokes 800 Ω at 100MHz, 50V DC, 1 ADC TDK ACM4532-801-2P-X |
+| COMPONENT | VALUE |
+| - | - |
+| C17-C20 | 100pF |
+| T1, T2 | Common-mode chokes 800 Ω at 100MHz, 50V DC, 1 ADC TDK ACM4532-801-2P-X |
 
 ## MAX9752A Evaluation Kit
 
 ## Table 4. JU2 and JU3 Jumper Selection (GAIN)
 
-| SHUNT POSITION   | SHUNT POSITION   | SPEAKER MODE GAIN (dB) JU5 INSTALLED   | SPEAKER MODE GAIN (dB) JU5 INSTALLED   | SPEAKER MODE GAIN (dB) JU5 INSTALLED   | HEADPHONE MODE GAIN (dB) JU5 NOT INSTALLED   |
-|------------------|------------------|----------------------------------------|----------------------------------------|----------------------------------------|----------------------------------------------|
-| JU3 (GAIN2)      | JU2 (GAIN1)      | MAX9752A                               | MAX9752B                               | MAX9752C                               | MAX9752A or MAX9752B or MAX9752C             |
-| 2-3 (Low)        | 2-3 (Low)        | 9                                      | 15                                     | 6                                      | 0                                            |
-| 2-3 (Low)        | 1-2 (High)       | 10.5                                   | 16.5                                   | 7.5                                    | 0                                            |
-| 1-2 (High)       | 2-3 (Low)        | 12                                     | 18                                     | 9                                      | 3                                            |
-| 1-2 (High)       | 1-2 (High)       | 13.5                                   | 19.5                                   | 10.5                                   | 3                                            |
+| SHUNT POSITION | SHUNT POSITION | SPEAKER MODE GAIN (dB) JU5 INSTALLED | SPEAKER MODE GAIN (dB) JU5 INSTALLED | SPEAKER MODE GAIN (dB) JU5 INSTALLED | HEADPHONE MODE GAIN (dB) JU5 NOT INSTALLED |
+| - | - | - | - | - | - |
+| JU3 (GAIN2) | JU2 (GAIN1) | MAX9752A | MAX9752B | MAX9752C | MAX9752A or MAX9752B or MAX9752C |
+| 2-3 (Low) | 2-3 (Low) | 9 | 15 | 6 | 0 |
+| 2-3 (Low) | 1-2 (High) | 10.5 | 16.5 | 7.5 | 0 |
+| 1-2 (High) | 2-3 (Low) | 12 | 18 | 9 | 3 |
+| 1-2 (High) | 1-2 (High) | 13.5 | 19.5 | 10.5 | 3 |
 
 ## Table 5. JU4 Jumper Selection (VOLUME)
 
-| SHUNT POSITION   | MAX9752A/MAX9752B/MAX9752C PIN 28 (VOL)                    | EV KIT FUNCTION                                                |
-|------------------|------------------------------------------------------------|----------------------------------------------------------------|
-| 1-2              | Not allowed when evaluating the MAX9752A/MAX9752B/MAX9752C | See Evaluating the MAX9753 or Evaluating the MAX9754 section   |
-| 2-3              | Connected to the thumb-wheel potentiometer R2              | MAX9752A/MAX9752B/MAX9752C's analog volume control is selected |
+| SHUNT POSITION | MAX9752A/MAX9752B/MAX9752C PIN 28 (VOL) | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | Not allowed when evaluating the MAX9752A/MAX9752B/MAX9752C | See Evaluating the MAX9753 or Evaluating the MAX9754 section |
+| 2-3 | Connected to the thumb-wheel potentiometer R2 | MAX9752A/MAX9752B/MAX9752C's analog volume control is selected |
 
 ## Table 6. JU5 Jumper Selection (SPKR/HP)
 
-| SHUNT POSITION                        | EV KIT FUNCTION       |
-|---------------------------------------|-----------------------|
-| Not Installed                         | Forced headphone mode |
-| Installed (No headphone plug into J1) | Speaker mode          |
-| Installed (Headphone plug into J1)    | Headphone mode        |
+| SHUNT POSITION | EV KIT FUNCTION |
+| - | - |
+| Not Installed | Forced headphone mode |
+| Installed (No headphone plug into J1) | Speaker mode |
+| Installed (Headphone plug into J1) | Headphone mode |
 
 ## Evaluating the MAX9753
 
@@ -233,24 +233,24 @@ Jumper JU4 selects between the analog volume control (VOL) for the MAX9752A/MAX9
 
 Table 7. JU2 Jumper Selection (MAX9753 GAIN)
 
-| SHUNT POSITION   | MAX9753 PIN 24 (GAIN) CONNECTED   |   SPEAKER MODE GAIN (dB) JU5 INSTALLED |   HEADPHONE MODE GAIN (dB) JU5 NOT INSTALLED |
-|------------------|-----------------------------------|----------------------------------------|----------------------------------------------|
-| 1-2              | VDD                               |                                      9 |                                            0 |
-| 2-3              | GND                               |                                   10.5 |                                            3 |
+| SHUNT POSITION | MAX9753 PIN 24 (GAIN) CONNECTED | SPEAKER MODE GAIN (dB) JU5 INSTALLED | HEADPHONE MODE GAIN (dB) JU5 NOT INSTALLED |
+| - | - | - | - |
+| 1-2 | VDD | 9 | 0 |
+| 2-3 | GND | 10.5 | 3 |
 
 Table 8. JU3 Jumper Selection (MAX9753 INPUT)
 
-| SHUNT POSITION   | MAX9753 PIN 23 (IN1/ 2 ) CONNECTED   | STEREO INPUT SOURCE SELECTED                                               |
-|------------------|--------------------------------------|----------------------------------------------------------------------------|
-| 1-2              | VDD                                  | The stereo source that is connected to the IN_L and IN_R pads is selected. |
-| 2-3              | GND                                  | The stereo source connected to the PC_BEEP and INRB pads is selected.*     |
+| SHUNT POSITION | MAX9753 PIN 23 (IN1/ 2 ) CONNECTED | STEREO INPUT SOURCE SELECTED |
+| - | - | - |
+| 1-2 | VDD | The stereo source that is connected to the IN_L and IN_R pads is selected. |
+| 2-3 | GND | The stereo source connected to the PC_BEEP and INRB pads is selected.* |
 
 Table 9. JU4 Jumper Selection (MAX9753 SECOND RIGHT INPUT)
 
-| SHUNT POSITION   | MAX9753 PIN 28 (INR2)                              | EV KIT FUNCTION                                   |
-|------------------|----------------------------------------------------|---------------------------------------------------|
-| 1-2              | AC-coupled to the INRB PC board pad on the EV kit. | MAX9753's second right input channel is selected. |
-| 2-3              | Not allowed when evaluating the MAX9753.           | See the Jumper Selection section.                 |
+| SHUNT POSITION | MAX9753 PIN 28 (INR2) | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | AC-coupled to the INRB PC board pad on the EV kit. | MAX9753's second right input channel is selected. |
+| 2-3 | Not allowed when evaluating the MAX9753. | See the Jumper Selection section. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -281,24 +281,24 @@ Jumper JU4 selects between the analog volume control (VOL) for the MAX9752A/MAX9
 
 Table 10. JU2 Jumper Selection (MAX9754 GAIN)
 
-| SHUNT POSITION   | MAX9754 PIN 24 (GAIN) CONNECTED   |   SPEAKER MODE GAIN (dB) JU5 INSTALLED |   HEADPHONE MODE GAIN (dB) JU5 NOT INSTALLED |
-|------------------|-----------------------------------|----------------------------------------|----------------------------------------------|
-| 1-2              | VDD                               |                                      9 |                                            0 |
-| 2-3              | GND                               |                                   10.5 |                                            3 |
+| SHUNT POSITION | MAX9754 PIN 24 (GAIN) CONNECTED | SPEAKER MODE GAIN (dB) JU5 INSTALLED | HEADPHONE MODE GAIN (dB) JU5 NOT INSTALLED |
+| - | - | - | - |
+| 1-2 | VDD | 9 | 0 |
+| 2-3 | GND | 10.5 | 3 |
 
 ## Table 11. JU3 Jumper Selection (MAX9754 PIN 23)
 
-| SHUNT POSITION    | MAX9754 PIN 23 (GND) CONNECTED   | EV KIT FUNCTION   |
-|-------------------|----------------------------------|-------------------|
-| 1-2 (Not Allowed) | VDD (Not Allowed)                | Not Functional    |
-| 2-3 (Required)    | GND                              | Normal Operation  |
+| SHUNT POSITION | MAX9754 PIN 23 (GND) CONNECTED | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 (Not Allowed) | VDD (Not Allowed) | Not Functional |
+| 2-3 (Required) | GND | Normal Operation |
 
 ## Table 12. JU4 Jumper Selection (MAX9754 INR)
 
-| SHUNT POSITION   | MAX9754 PIN 28 (INR)                     | EV KIT FUNCTION                            |
-|------------------|------------------------------------------|--------------------------------------------|
-| 1-2              | AC coupled to the INRB pad on the EV kit | MAX9754's right input channel is selected. |
-| 2-3              | Not allowed when evaluating the MAX9754  | See the Jumper Selection section.          |
+| SHUNT POSITION | MAX9754 PIN 28 (INR) | EV KIT FUNCTION |
+| - | - | - |
+| 1-2 | AC coupled to the INRB pad on the EV kit | MAX9754's right input channel is selected. |
+| 2-3 | Not allowed when evaluating the MAX9754 | See the Jumper Selection section. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

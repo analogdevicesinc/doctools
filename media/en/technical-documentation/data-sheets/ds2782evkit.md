@@ -229,6 +229,6 @@ for  easy  import  into  a  spreadsheet.  The  most  recent  50  samples  are  d
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                           | PAGES CHANGED   |
-|-----------------|-------------------------------------------------------|-----------------|
-| 9/09            | Changed the part number from DS2782K to DS2782EVKIT+. | All             |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 9/09 | Changed the part number from DS2782K to DS2782EVKIT+. | All |

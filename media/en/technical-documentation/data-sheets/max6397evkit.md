@@ -32,8 +32,8 @@ The  MAX6397  EV  kit  is  fully  assembled  and  tested. Follow  these  steps  
 
 ## Ordering Information
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX6397EVKIT | EV Kit |
 
 <!-- image -->
@@ -78,13 +78,13 @@ Three-pin jumper J2 selects between overvoltage mode and  overvoltage  limiter  
 
 ## Table 1. Jumper Function
 
-| JUMPER   | SHUNT POSITION AND FUNCTION        | SHUNT POSITION AND FUNCTION        |
-|----------|------------------------------------|------------------------------------|
-| JUMPER   | 1 and 2                            | 2 and 3                            |
-| J1       | Shorted: RC input filter disabled* | Shorted: RC input filter disabled* |
-| J2       | Overvoltage mode*                  | Overvoltage limiter mode           |
-| J3       | M2 gate drive is disabled*         | M2 gate drive is enabled           |
-| J4       | U1 is enabled*                     | U1 is disabled                     |
+| JUMPER | SHUNT POSITION AND FUNCTION | SHUNT POSITION AND FUNCTION |
+| - | - | - |
+| JUMPER | 1 and 2 | 2 and 3 |
+| J1 | Shorted: RC input filter disabled* | Shorted: RC input filter disabled* |
+| J2 | Overvoltage mode* | Overvoltage limiter mode |
+| J3 | M2 gate drive is disabled* | M2 gate drive is enabled |
+| J4 | U1 is enabled* | U1 is disabled |
 
 *Default position.
 
@@ -92,32 +92,32 @@ Three-pin jumper J2 selects between overvoltage mode and  overvoltage  limiter  
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                        |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------|
-| C1, C7        |     2 | 22µF, 100V aluminum electrolytic capacitors Vishay 222215364229                                                    |
-| C2, C8-C12    |     0 | Not installed, capacitors                                                                                          |
-| C3            |     0 | Not installed, capacitor (1206)                                                                                    |
-| C4            |     1 | 10µF, 10V X7R ceramic capacitor Murata GRM31CR71A106KA01B or TDK C3216X7R1C106K                                    |
-| C5            |     0 | Not installed, capacitor (1206)                                                                                    |
-| C6            |     1 | 0.1µF, 100V X7R ceramic capacitor TDK C3216X7R2A104K or AVX 12061C104KAT2A                                         |
-| C13           |     0 | Not installed, 150µF/100V electrolytic capacitor Vishay BC Components 118AHT-222211829151 or Epcos B41693A9157Q009 |
-| D1            |     1 | 8A/100V Schottky diode International Rectifier 8TQ100S-IS or STMicroelectronics STPS8H100G                         |
-| D2            |     1 | 60V, 600W TVS diode Diodes Inc. SMBJ54A or Fairchild SMBJ54A                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C7 | 2 | 22µF, 100V aluminum electrolytic capacitors Vishay 222215364229 |
+| C2, C8-C12 | 0 | Not installed, capacitors |
+| C3 | 0 | Not installed, capacitor (1206) |
+| C4 | 1 | 10µF, 10V X7R ceramic capacitor Murata GRM31CR71A106KA01B or TDK C3216X7R1C106K |
+| C5 | 0 | Not installed, capacitor (1206) |
+| C6 | 1 | 0.1µF, 100V X7R ceramic capacitor TDK C3216X7R2A104K or AVX 12061C104KAT2A |
+| C13 | 0 | Not installed, 150µF/100V electrolytic capacitor Vishay BC Components 118AHT-222211829151 or Epcos B41693A9157Q009 |
+| D1 | 1 | 8A/100V Schottky diode International Rectifier 8TQ100S-IS or STMicroelectronics STPS8H100G |
+| D2 | 1 | 60V, 600W TVS diode Diodes Inc. SMBJ54A or Fairchild SMBJ54A |
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE                |
-|-------------------------|--------------|------------------------|
-| AVX North America       | 864-967-2150 | www.avx.com            |
-| Central Semiconductor   | 631-435-1110 | www.centralsemi.com    |
-| Diodes Incorporated     | 805-446-4800 | www.diodes.com         |
-| ECS                     | 714-895-6351 | www.ecsconn.com        |
-| EPCOSAG                 | 732-906-4300 | www.epcos.com          |
-| International Rectifier | 310-322-3331 | www.irf.com            |
-| Murata Americas         | 800-241-6574 | www.murataamericas.com |
-| STMicroelectronics      | 408-452-8585 | www.us.st.com          |
-| TDK Corp.               | 847-803-6100 | www.component.tdk.com  |
-| Vishay                  | 402-563-6866 | www.vishay.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX North America | 864-967-2150 | www.avx.com |
+| Central Semiconductor | 631-435-1110 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| ECS | 714-895-6351 | www.ecsconn.com |
+| EPCOSAG | 732-906-4300 | www.epcos.com |
+| International Rectifier | 310-322-3331 | www.irf.com |
+| Murata Americas | 800-241-6574 | www.murataamericas.com |
+| STMicroelectronics | 408-452-8585 | www.us.st.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate you are using the MAX6397 when contacting these component suppliers.
 
@@ -125,21 +125,21 @@ Evaluates: MAX6397
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                        |
-|---------------|-------|------------------------------------------------------------------------------------|
-| D3            |     1 | 18V zener diode Central Semi CMPZ5248B or Diodes Inc. MMBZ5248BT                   |
-| D4            |     0 | Not installed, optional TVS diode (DO-15)                                          |
-| J1            |     0 | Not installed, 2-pin header                                                        |
-| J2-J4         |     3 | 3-pin headers                                                                      |
-| M1            |     1 | 100V, 33A n-channel MOSFET International Rectifier IRF540NS or Fairchild FQB33N10  |
-| M2            |     1 | 100V, 23A p-channel MOSFET International Rectifier IRF9540NS or Fairchild FQB22P10 |
-| R1            |     1 | 649kΩ ± 1% resistor (0805)                                                         |
-| R2            |     1 | 49.9kΩ ± 1% resistor (0805)                                                        |
-| R3, R5        |     2 | 100kΩ ± 1% resistors (0805)                                                        |
-| R4            |     0 | Not installed, resistor (0805)                                                     |
-| R6            |     1 | 2.2MΩ ± 1% resistor (0805)                                                         |
-| U1            |     1 | High-voltage overvoltage-protection circuit (8 TDFN-EP*) Maxim MAX6397LATA-T       |
-| -             |     1 | PCB: MAX6397 EVALUATION KIT                                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D3 | 1 | 18V zener diode Central Semi CMPZ5248B or Diodes Inc. MMBZ5248BT |
+| D4 | 0 | Not installed, optional TVS diode (DO-15) |
+| J1 | 0 | Not installed, 2-pin header |
+| J2-J4 | 3 | 3-pin headers |
+| M1 | 1 | 100V, 33A n-channel MOSFET International Rectifier IRF540NS or Fairchild FQB33N10 |
+| M2 | 1 | 100V, 23A p-channel MOSFET International Rectifier IRF9540NS or Fairchild FQB22P10 |
+| R1 | 1 | 649kΩ ± 1% resistor (0805) |
+| R2 | 1 | 49.9kΩ ± 1% resistor (0805) |
+| R3, R5 | 2 | 100kΩ ± 1% resistors (0805) |
+| R4 | 0 | Not installed, resistor (0805) |
+| R6 | 1 | 2.2MΩ ± 1% resistor (0805) |
+| U1 | 1 | High-voltage overvoltage-protection circuit (8 TDFN-EP*) Maxim MAX6397LATA-T |
+| - | 1 | PCB: MAX6397 EVALUATION KIT |
 
 Figure 1. MAX6397 EV Kit Schematic
 
@@ -161,9 +161,9 @@ Figure 4. MAX6397 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                          | PAGES CHANGED   |
-|-------------------|-----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 2 | 4/15            | Deleted automotive reference in General Description and Detailed Description sections; moved Component List and Component Suppliers tables to page 3 and Quick Start section to page 1; added Revision History table | 1, 2, 4, 8      |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 2 | 4/15 | Deleted automotive reference in General Description and Detailed Description sections; moved Component List and Component Suppliers tables to page 3 and Quick Start section to page 1; added Revision History table | 1, 2, 4, 8 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

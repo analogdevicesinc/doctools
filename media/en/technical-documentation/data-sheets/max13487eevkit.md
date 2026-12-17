@@ -13,14 +13,14 @@ The DC-DC converter circuit uses a surface-mount transformer to provide galvanic
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                          |
-|----------------|-------|----------------------------------------------------------------------|
-| C1             |     1 | 10µF ±10%, 10V X7R ceramic capacitor (1206) Murata GRM31CR71A106K    |
-| C2             |     1 | 0.47µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM219R71C474K  |
-| C3, C5, C6, C7 |     4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K  |
-| C4             |     1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C105K     |
-| D1, D2         |     2 | 30V, 1A Schottky diodes (SOD123) Diodes Inc. B130LAW                 |
-| D3             |     1 | 15V, 350mW ±5% zener diode (SOT-23) Central Semiconductor CMPZ5245B+ |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±10%, 10V X7R ceramic capacitor (1206) Murata GRM31CR71A106K |
+| C2 | 1 | 0.47µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM219R71C474K |
+| C3, C5, C6, C7 | 4 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C4 | 1 | 1µF ±10%, 16V X7R ceramic capacitor (0805) Murata GRM21BR71C105K |
+| D1, D2 | 2 | 30V, 1A Schottky diodes (SOD123) Diodes Inc. B130LAW |
+| D3 | 1 | 15V, 350mW ±5% zener diode (SOT-23) Central Semiconductor CMPZ5245B+ |
 
 ## MAX13487E Evaluation Kit
 
@@ -41,23 +41,23 @@ The DC-DC converter circuit uses a surface-mount transformer to provide galvanic
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX13487EEVKIT# | EV Kit |
 
 #Denotes RoHS compliant.
 
-| DESIGNATION             |   QTY | DESCRIPTION                                                                               |
-|-------------------------|-------|-------------------------------------------------------------------------------------------|
-| JU1, JU3, JU4, JU5, JU6 |     5 | 2-pin headers                                                                             |
-| JU2                     |     1 | 3-pin header                                                                              |
-| R1                      |     1 | 39.2k W ±1% resistor (0603)                                                               |
-| R2, R9                  |     2 | 100k W ±5% resistors (0603)                                                               |
-| R4, R5                  |     2 | 270 W ±5% resistors (0805)                                                                |
-| R6, R8                  |     2 | 220 W ±5% resistors (0805)                                                                |
-| R7                      |     1 | 120 W ±5% resistor (0805)                                                                 |
-| T1                      |     1 | 1:2.66-turn 3kV RMS isolation transformer (6-pin Gull Wing) HALO Electronics TGMR-380V6LF |
-| U1                      |     1 | Half-duplex, high-speed transceiver (8 SO) ADI MAX13487EESA+                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU1, JU3, JU4, JU5, JU6 | 5 | 2-pin headers |
+| JU2 | 1 | 3-pin header |
+| R1 | 1 | 39.2k W ±1% resistor (0603) |
+| R2, R9 | 2 | 100k W ±5% resistors (0603) |
+| R4, R5 | 2 | 270 W ±5% resistors (0805) |
+| R6, R8 | 2 | 220 W ±5% resistors (0805) |
+| R7 | 1 | 120 W ±5% resistor (0805) |
+| T1 | 1 | 1:2.66-turn 3kV RMS isolation transformer (6-pin Gull Wing) HALO Electronics TGMR-380V6LF |
+| U1 | 1 | Half-duplex, high-speed transceiver (8 SO) ADI MAX13487EESA+ |
 
 19-3204; Rev 2; 8/25
 
@@ -67,10 +67,10 @@ One  Analog  Way,  Wilmington,  MA  01887  U.S.A.    |      Tel:  781.329.4700  
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| U2            |     1 | Integrated primary-side controller and H-bridge driver (8 SO-EP*) ADI MAX256ASA+ |
-| U3            |     1 | Linear regulator (8 SO) ADI MAX1659ESA+                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U2 | 1 | Integrated primary-side controller and H-bridge driver (8 SO-EP*) ADI MAX256ASA+ |
+| U3 | 1 | Linear regulator (8 SO) ADI MAX1659ESA+ |
 
 *EP = Exposed pad.
 
@@ -98,12 +98,12 @@ The  MAX13487E  EV  kit  is  fully  assembled  and  tested. Follow the steps bel
 - 7) Using the logic signal generator, apply a +5V logic signal to the TXD PCB pad and PGND.
 - 8) Verify the isolated output signals at A and B pads with the osciloscope.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                       |
-|---------------|-------|---------------------------------------------------|
-| U4, U5        |     2 | 15Mbps CMOS photocouplers (5 SO) CEL/NEC PS9151-A |
-| -             |     6 | Shunts (JU1-JU6)                                  |
-| -             |     4 | Rubber bumpers                                    |
-| -             |     1 | PCB: MAX13487E Evaluation Kit#                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U4, U5 | 2 | 15Mbps CMOS photocouplers (5 SO) CEL/NEC PS9151-A |
+| - | 6 | Shunts (JU1-JU6) |
+| - | 4 | Rubber bumpers |
+| - | 1 | PCB: MAX13487E Evaluation Kit# |
 
 Note: The total output load current at the isolated output VOUT should be limited to less than 300mA.
 
@@ -143,18 +143,18 @@ The two-layer PCB is designed for 2500V RMS  isolation, with  300  mils  spacing
 
 ## Table 1. JU1 and JU2 Shutdown Mode Control
 
-| JU1 SHUNT POSITION   | MAX256 MODE PIN             | JU2 SHUNT POSITION   | MAX13487E SHDN PIN   | EV KIT OPERATION MODE                         |
-|----------------------|-----------------------------|----------------------|----------------------|-----------------------------------------------|
-| Not installed        | Connected to VIN through R2 | 1-2                  | Connected to VOUT    | All ICs operational                           |
-| Installed            | Connected to PGND           | 2-3                  | Connected to GND     | Shutdown                                      |
-| Not installed        | Connected to VIN through R2 | 2-3                  | Connected to GND     | MAX13487E shutdown, all other ICs operational |
+| JU1 SHUNT POSITION | MAX256 MODE PIN | JU2 SHUNT POSITION | MAX13487E SHDN PIN | EV KIT OPERATION MODE |
+| - | - | - | - | - |
+| Not installed | Connected to VIN through R2 | 1-2 | Connected to VOUT | All ICs operational |
+| Installed | Connected to PGND | 2-3 | Connected to GND | Shutdown |
+| Not installed | Connected to VIN through R2 | 2-3 | Connected to GND | MAX13487E shutdown, all other ICs operational |
 
 ## Table 2. Driver and Receiver JU3 Functions
 
-| SHUNT POSITION   | RE PIN                      | MAX13487E AUTODIRECTION OR RECEIVER MODE   |
-|------------------|-----------------------------|--------------------------------------------|
-| Installed        | Connected to VOUT           | AutoDirection enabled*                     |
-| Not installed    | Connected to GND through R9 | Receiver RO output enabled                 |
+| SHUNT POSITION | RE PIN | MAX13487E AUTODIRECTION OR RECEIVER MODE |
+| - | - | - |
+| Installed | Connected to VOUT | AutoDirection enabled* |
+| Not installed | Connected to GND through R9 | Receiver RO output enabled |
 
 ## MAX13487E Evaluation Kit
 
@@ -168,17 +168,17 @@ Jumper JU5 is provided for terminating the A and B bus lines when the MAX13487E 
 
 ## Table 3. JU6, JU4 Functions, Pullup, Pulldown Resistors
 
-| SHUNT POSITION   | AAND B LINE SIGNAL                                                |
-|------------------|-------------------------------------------------------------------|
-| None             | Not pulled up or down                                             |
-| Installed        | A signal pulled up, connected to VOUT B signal pulled down to GND |
+| SHUNT POSITION | AAND B LINE SIGNAL |
+| - | - |
+| None | Not pulled up or down |
+| Installed | A signal pulled up, connected to VOUT B signal pulled down to GND |
 
 ## Table 4. JU5 Functions, Bus Termination
 
-| SHUNT POSITION   | A-B PINS AND RS-485 BUS TERMINATION   | EV KIT BUS CONNECTION   |
-|------------------|---------------------------------------|-------------------------|
-| None             | Not terminated                        | Mid point               |
-| Installed        | Terminated                            | End of bus line         |
+| SHUNT POSITION | A-B PINS AND RS-485 BUS TERMINATION | EV KIT BUS CONNECTION |
+| - | - | - |
+| None | Not terminated | Mid point |
+| Installed | Terminated | End of bus line |
 
 ## Evaluating the MAX13488E IC and Other Transformer Configurations/Designs
 
@@ -220,11 +220,11 @@ Figure 4. MAX13487E EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 1/08            | Initial release                                                                                             | -               |
-|                 1 | 11/08           | Revised data sheet in several places with changes to resistors R6 and R8.                                   | 1, 2, 4, 5      |
-|                 2 | 8/25            | Revised data sheet with new transformer part number and removed reference of RS-422 and Component Suppliers | 1, 2            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 1/08 | Initial release | - |
+| 1 | 11/08 | Revised data sheet in several places with changes to resistors R6 and R8. | 1, 2, 4, 5 |
+| 2 | 8/25 | Revised data sheet with new transformer part number and removed reference of RS-422 and Component Suppliers | 1, 2 |
 
 <!-- image -->
 

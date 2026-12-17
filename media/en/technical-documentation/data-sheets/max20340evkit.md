@@ -21,8 +21,8 @@ The MAX20340 evaluation kit (EV kit) is a fully assembled and tested PCB that ev
 
 ## MAX20340 EV Kit Files
 
-| FILE              | DECRIPTION     |
-|-------------------|----------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX20340EVKit.exe | PC GUI Program |
 
 Ordering Information appears at end of data sheet.
@@ -176,36 +176,36 @@ The MAX20340 EV kit evaluates the MAX20340 bidirec -tional  powerline  communica
 
 Table 1. Jumper Table (JU1-JU26)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                       |
-|----------|------------------|-----------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connect SDAof U2 to SDAof MAX32625PICO. (Assuming a shunt is installed on JU12)   |
-| JU2      | 1-2*             | Connect SCL of U2 to SCL of MAX32625PICO. (Assuming a shunt is installed on JU13) |
-| JU3      | 1-2*             | Connect SDAof U1 to SDAof MAX32625PICO. (Assuming a shunt is installed on JU12)   |
-| JU4      | 1-2*             | Connect SCL of U1 to SCL of MAX32625PICO. (Assuming a shunt is installed on JU13) |
-| JU5      | 1-2              | Connect VCC2 of U2 to external power supply applied at VEXT.                      |
-| JU5      | 2-3*             | Connect VCC2 of U2 to BBOUT of U6.                                                |
-| JU6      | Open*            | Disconnect VCC1 of U1 to CHGIN of U5.                                             |
-| JU6      | Closed           | Connect VCC1 of U1 to CHGIN of U5.                                                |
-| JU7      | 1-2              | Connect VBAT1 of U1 to external power supply applied at VEXT.                     |
-| JU7      | 2-3              | Connect VBAT1 of U1 to VBAT of U5.                                                |
-| JU8      | 1-2              | Connect VBAT2 of U2 to external power supply applied at VEXT.                     |
-| JU8      | 2-3*             | Connect VBAT2 of U2 to BBOUT of U6.                                               |
-| JU9      | 1-2*             | Connect VIO to 3.3V of MAX32625PICO.                                              |
-| JU10     | 1-2*             | Connect INT2 of U2 to LED indicator.                                              |
-| JU11     | 1-2*             | Connect INT1 of U1 to LED indicator.                                              |
-| JU12     | 1-2*             | Connect SDAline to MAX32625PICO.                                                  |
-| JU13     | 1-2*             | Connect SCL line to MAX32625PICO.                                                 |
-| JU14     | Open             | Pull EN of U1 high to VIO to put it in low power shutdown state.                  |
-| JU14     | 1-2              | Connect EN of U1 to GPIO of the MAX32625PICO.                                     |
-| JU14     | 2-3*             | Connect EN of U1 to ground to exit low power shutdown state.                      |
-| JU15     | Open             | Pull EN of U2 high to VIO to put it in low power shutdown state.                  |
-| JU15     | 1-2              | Connect EN of U2 to GPIO of the MAX32625PICO.                                     |
-| JU15     | 2-3*             | Connect EN of U2 to ground to exit low power shutdown state.                      |
-| JU16     | 1-2*             | Connect PLC line between U1 and U2.                                               |
-| JU17     | 1-2*             | Select 19.1KΩ resistor for RSEL of U1.                                            |
-| JU17     | 3-4              | Select 24.9KΩ resistor for RSEL of U1.                                            |
-| JU17     | 5-6              | Select 31.6KΩ resistor for RSEL of U1.                                            |
-| JU17     | 7-8              | Select 43KΩ resistor for RSEL of U1.                                              |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connect SDAof U2 to SDAof MAX32625PICO. (Assuming a shunt is installed on JU12) |
+| JU2 | 1-2* | Connect SCL of U2 to SCL of MAX32625PICO. (Assuming a shunt is installed on JU13) |
+| JU3 | 1-2* | Connect SDAof U1 to SDAof MAX32625PICO. (Assuming a shunt is installed on JU12) |
+| JU4 | 1-2* | Connect SCL of U1 to SCL of MAX32625PICO. (Assuming a shunt is installed on JU13) |
+| JU5 | 1-2 | Connect VCC2 of U2 to external power supply applied at VEXT. |
+| JU5 | 2-3* | Connect VCC2 of U2 to BBOUT of U6. |
+| JU6 | Open* | Disconnect VCC1 of U1 to CHGIN of U5. |
+| JU6 | Closed | Connect VCC1 of U1 to CHGIN of U5. |
+| JU7 | 1-2 | Connect VBAT1 of U1 to external power supply applied at VEXT. |
+| JU7 | 2-3 | Connect VBAT1 of U1 to VBAT of U5. |
+| JU8 | 1-2 | Connect VBAT2 of U2 to external power supply applied at VEXT. |
+| JU8 | 2-3* | Connect VBAT2 of U2 to BBOUT of U6. |
+| JU9 | 1-2* | Connect VIO to 3.3V of MAX32625PICO. |
+| JU10 | 1-2* | Connect INT2 of U2 to LED indicator. |
+| JU11 | 1-2* | Connect INT1 of U1 to LED indicator. |
+| JU12 | 1-2* | Connect SDAline to MAX32625PICO. |
+| JU13 | 1-2* | Connect SCL line to MAX32625PICO. |
+| JU14 | Open | Pull EN of U1 high to VIO to put it in low power shutdown state. |
+| JU14 | 1-2 | Connect EN of U1 to GPIO of the MAX32625PICO. |
+| JU14 | 2-3* | Connect EN of U1 to ground to exit low power shutdown state. |
+| JU15 | Open | Pull EN of U2 high to VIO to put it in low power shutdown state. |
+| JU15 | 1-2 | Connect EN of U2 to GPIO of the MAX32625PICO. |
+| JU15 | 2-3* | Connect EN of U2 to ground to exit low power shutdown state. |
+| JU16 | 1-2* | Connect PLC line between U1 and U2. |
+| JU17 | 1-2* | Select 19.1KΩ resistor for RSEL of U1. |
+| JU17 | 3-4 | Select 24.9KΩ resistor for RSEL of U1. |
+| JU17 | 5-6 | Select 31.6KΩ resistor for RSEL of U1. |
+| JU17 | 7-8 | Select 43KΩ resistor for RSEL of U1. |
 
 │
 
@@ -217,21 +217,21 @@ EV kit  uses  the  IC  in  a  9-bump  (1.358mm  x  1.358mm) wafer-level package 
 
 ## Table 1. Jumper Table (JU1-JU26) (continued)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                 |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------|
-| JU18     | 1-2              | Select 3.9kΩ resistor for RSEL of U2.                                                                                       |
-| JU18     | 3-4              | Select 6.65kΩ resistor for RSEL of U2.                                                                                      |
-| JU18     | 5-6              | Select 10.2kΩ resistor for RSEL of U2.                                                                                      |
-| JU18     | 7-8*             | Select 14.3kΩ resistor for RSEL of U2.                                                                                      |
-| JU19     | 1-2*             | Connect BBIN of U6 to external power supply applied at VEXT.                                                                |
-| JU19     | 2-3              | Connect BBIN of U6 to MAX32625PICO 5V.                                                                                      |
-| JU20     | 1-2              | Connect FAST to CAP pin of U6.                                                                                              |
-| JU21     | 1-2              | Do not install a shunt on JU21. It is for connecting an optional external battery pack to the MAX20335 battery charger.     |
-| JU23     | 1-2*             | Connect VBUS of USB1 to external power supply applied at VEXT.                                                              |
-| JU24     | 1-2              | Connect 2.2µF capacitor to CHGIN of U5.                                                                                     |
-| JU25     | 1-2*             | Connect the fixed-value R8 to form the bottom resistor of the resistor divider between VBAT of U5 and AIN2 of MAX32625PICO. |
-| JU25     | 2-3              | Connect the potentiometer to form the bottom resistor of the resistor divider between VBAT of U5 and AIN2 of MAX32625PICO.  |
-| JU26     | 1-2              | Connect output capacitor C1 to VCC1 of U1. Install this shunt if LDO of U1 is enabled.                                      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU18 | 1-2 | Select 3.9kΩ resistor for RSEL of U2. |
+| JU18 | 3-4 | Select 6.65kΩ resistor for RSEL of U2. |
+| JU18 | 5-6 | Select 10.2kΩ resistor for RSEL of U2. |
+| JU18 | 7-8* | Select 14.3kΩ resistor for RSEL of U2. |
+| JU19 | 1-2* | Connect BBIN of U6 to external power supply applied at VEXT. |
+| JU19 | 2-3 | Connect BBIN of U6 to MAX32625PICO 5V. |
+| JU20 | 1-2 | Connect FAST to CAP pin of U6. |
+| JU21 | 1-2 | Do not install a shunt on JU21. It is for connecting an optional external battery pack to the MAX20335 battery charger. |
+| JU23 | 1-2* | Connect VBUS of USB1 to external power supply applied at VEXT. |
+| JU24 | 1-2 | Connect 2.2µF capacitor to CHGIN of U5. |
+| JU25 | 1-2* | Connect the fixed-value R8 to form the bottom resistor of the resistor divider between VBAT of U5 and AIN2 of MAX32625PICO. |
+| JU25 | 2-3 | Connect the potentiometer to form the bottom resistor of the resistor divider between VBAT of U5 and AIN2 of MAX32625PICO. |
+| JU26 | 1-2 | Connect output capacitor C1 to VCC1 of U1. Install this shunt if LDO of U1 is enabled. |
 
 *Default position.
 
@@ -337,8 +337,8 @@ Figure 12. Enter maintenance mode on the MAX32625PICO.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX20340EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
@@ -349,61 +349,61 @@ Figure 12. Enter maintenance mode on the MAX32625PICO.
 
 ## MAX20340 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                                        | DNI/DNP   |   QTY | MFGPART #                                                           | MANUFACTURER                                  | VALUE             | DESCRIPTION                                                                                               |
-|--------|----------------------------------------------------------------|-----------|-------|---------------------------------------------------------------------|-----------------------------------------------|-------------------|-----------------------------------------------------------------------------------------------------------|
-|      1 | C1, C10-C12,                                                   | -         |     6 | GRM155R60J226ME11                                                   | MURATA                                        | 22UF              | CAPACITOR; SMT (0402); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TC=X5R ;                                        |
-|      2 | C16, C17 C2-C4, C8                                             | -         |     4 | 0603ZC105KAT2A                                                      | AVX                                           | 1UF               | CAP; SMT (0603); 1UF; 10%; 10V; X7R; CERAMIC CHIP                                                         |
-|      3 | C5                                                             | -         |     1 | 6TPE220MAZB                                                         | PANASONIC                                     | 220UF             | CAP; SMT (CASE_B2); 220UF; 20%; 6.3V; TANTALUM CHIP                                                       |
-|      4 | C6, C20                                                        | -         |     2 | GRM21BR61A106KE19; ECJ-2FB1A106; CL21A106KPCLQNC; GRM219R61A106KE44 | MURATA;PANASONIC; SAMSUNG ELECTRONICS; MURATA | 10UF              | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R          |
-|      5 | C9                                                             | -         |     1 | C1608X5R1H104K080AA                                                 | TDK                                           | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
-|      6 | C13                                                            | -         |     1 | GRM033R61A105ME15                                                   | MURATA                                        | 1UF               | CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R                   |
-|      7 | C14, C15, C19                                                  | -         |     3 | C1005X5R1V225M050BC                                                 | TDK                                           | 2.2UF             | CAPACITOR; SMT (0402); CERAMIC CHIP; 2.2UF; 35V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
-|      8 | DS1-DS3                                                        | -         |     3 | LG L29K-G2J1-24                                                     | OSRAM                                         | LG L29K-G2J1-24   | DIODE; LED; SMT (0603); Vf=1.7V; If(test)=0.002A; -40 DEGC TO +100 DEGC                                   |
-|      9 | J1                                                             | -         |     1 | SSQ-102-02-T-S-RA                                                   | SAMTEC                                        | SSQ-102-02-T-S-RA | CONNECTOR; FEMALE; THROUGH HOLE; 0.025IN SQUARE POST SOCKET; SSQ SERIES; RIGHT ANGLE; 2PINS               |
-|     10 | J2                                                             | -         |     1 | M20-9960246                                                         | HARWIN                                        | M20-9960246       | CONNECTOR; MALE; THROUGH HOLE; PIN HEADER ASSEMBLY; M20 SERIES; RIGHT ANGLE; 2PINS                        |
-|     11 | J3, JU1-JU4, JU6, JU9-JU13, JU16, JU20, JU21, JU23, JU24, JU26 | -         |    17 | PCC02SAAN                                                           | SULLINS                                       | PCC02SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                  |
-|     12 | JU5, JU7, JU8, JU14, JU15, JU19, JU25                          | -         |     7 | PEC03SAAN                                                           | SULLINS                                       | PEC03SAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                 |
-|     13 | JU17, JU18                                                     | -         |     2 | PEC04DAAN                                                           | SULLINS ELECTRONICS CORP.                     | PEC04DAAN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS                                                 |
-|     14 | L1                                                             | -         |     1 | DFE252012F-1R0M=P2; DFE252012F-1R0M                                 | MURATA;MURATA                                 | 1UH               | INDUCTOR; SMT (1008); METAL; 1UH; 20%; 3.3A                                                               |
-|     15 | MH1-MH4                                                        | -         |     4 | 9032                                                                | KEYSTONE                                      | 9032              | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NOTHREAD; M3.5; 5/8IN; NYLON                                  |
-|     16 | R1, R2, R25                                                    | -         |     3 | CRCW0402499RFK                                                      | VISHAY DALE                                   | 499               | RESISTOR; 0402; 499 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                                  |
-|     17 | R3                                                             | -         |     1 | ERA-2AEB392                                                         | PANASONIC                                     | 3.9K              | RESISTOR; 0402; 3.9K OHM; 0.1%; 25PPM; 0.063W; THICK FILM                                                 |
-|     18 | R4                                                             | -         |     1 | ERJ-2RKF6651                                                        | PANASONIC                                     | 6.65K             | RESISTOR; 0402; 6.65K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                  |
-|     19 | R5                                                             | -         |     1 | CRCW040210K2FK; CR0402-16W-1022                                     | VISHAY DALE;VENKEL LTD                        | 10.2K             | RESISTOR; 0402; 10.2K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                 |
-|     20 | R6                                                             | -         |     1 | CRCW040214K3FK                                                      | VISHAY DALE                                   | 14.3K             | RESISTOR, 0402, 14.3K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                |
-|     21 | R7                                                             | -         |     1 | CRCW06031M50FK                                                      | VISHAY DALE                                   | 1.5M              | RESISTOR, 0603, 1.5M OHM, 1%, 100PPM, 0.10W, THICK FILM                                                   |
-|     22 | R8                                                             | -         |     1 | ERJ-PB6D4993                                                        | PANASONIC                                     | 499K              | RES; SMT (0805); 499K; 0.5%; +/-50PPM/DEGC; 0.25W                                                         |
-|     23 | R9, R34                                                        | -         |     2 | 3296Y-1-504LF                                                       | BOURNS                                        | 500K              | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 500K OHM; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER            |
-|     24 | R15                                                            | -         |     1 | CR0402-16W-1912FT; CRCW040219K1FK                                   | VENKEL LTD.;VISHAY DALE                       | 19.1K             | RESISTOR; 0402; 19.1K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                 |
-|     25 | R16                                                            | -         |     1 | ERJ-2RKF2492                                                        | PANASONIC                                     | 24.9K             | RESISTOR; 0402; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                                                  |
-|     26 | R17                                                            | -         |     1 | CRCW040231K6FK                                                      | VISHAY DALE                                   | 31.6K             | RESISTOR; 0402; 31.6K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                 |
-|     27 | R18                                                            | -         |     1 | CRCW040243K0FK                                                      | VISHAY DALE                                   | 43K               | RESISTOR; 0402; 43K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                   |
-|     28 | R19-R24                                                        | -         |     6 | CRCW04024K70FK; MCR01MZPF4701                                       | VISHAY DALE; ROHM SEMICONDUCTOR               | 4.7K              | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM                                                 |
-|     29 | R26, R31                                                       | -         |     2 | CRCW040210K0FK; RC0402FR-0710KL                                     | VISHAY DALE;YAGEO PHICOMP                     | 10K               | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM                                                      |
-|     30 | R27                                                            | -         |     1 | ERA-3AEB104; AT0603BRD07100KL                                       | PANASONIC;YAGEO                               | 100K              | RESISTOR; 0603; 100K OHM; 0.1%; 25PPM; 0.1W; THIN FILM                                                    |
+| ITEM | REF_DES | DNI/DNP | QTY | MFGPART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | C1, C10-C12, | - | 6 | GRM155R60J226ME11 | MURATA | 22UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 22UF; 6.3V; TOL=20%; TC=X5R ; |
+| 2 | C16, C17 C2-C4, C8 | - | 4 | 0603ZC105KAT2A | AVX | 1UF | CAP; SMT (0603); 1UF; 10%; 10V; X7R; CERAMIC CHIP |
+| 3 | C5 | - | 1 | 6TPE220MAZB | PANASONIC | 220UF | CAP; SMT (CASE_B2); 220UF; 20%; 6.3V; TANTALUM CHIP |
+| 4 | C6, C20 | - | 2 | GRM21BR61A106KE19; ECJ-2FB1A106; CL21A106KPCLQNC; GRM219R61A106KE44 | MURATA;PANASONIC; SAMSUNG ELECTRONICS; MURATA | 10UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 10V; TOL=10%; MODEL=; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 5 | C9 | - | 1 | C1608X5R1H104K080AA | TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 6 | C13 | - | 1 | GRM033R61A105ME15 | MURATA | 1UF | CAPACITOR; SMT (0201); CERAMIC CHIP; 1UF; 10V; TOL=20%; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 7 | C14, C15, C19 | - | 3 | C1005X5R1V225M050BC | TDK | 2.2UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 2.2UF; 35V; TOL=20%; MODEL=C SERIES; TG=-55 DEGC TO +85 DEGC; TC=X5R |
+| 8 | DS1-DS3 | - | 3 | LG L29K-G2J1-24 | OSRAM | LG L29K-G2J1-24 | DIODE; LED; SMT (0603); Vf=1.7V; If(test)=0.002A; -40 DEGC TO +100 DEGC |
+| 9 | J1 | - | 1 | SSQ-102-02-T-S-RA | SAMTEC | SSQ-102-02-T-S-RA | CONNECTOR; FEMALE; THROUGH HOLE; 0.025IN SQUARE POST SOCKET; SSQ SERIES; RIGHT ANGLE; 2PINS |
+| 10 | J2 | - | 1 | M20-9960246 | HARWIN | M20-9960246 | CONNECTOR; MALE; THROUGH HOLE; PIN HEADER ASSEMBLY; M20 SERIES; RIGHT ANGLE; 2PINS |
+| 11 | J3, JU1-JU4, JU6, JU9-JU13, JU16, JU20, JU21, JU23, JU24, JU26 | - | 17 | PCC02SAAN | SULLINS | PCC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 12 | JU5, JU7, JU8, JU14, JU15, JU19, JU25 | - | 7 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |
+| 13 | JU17, JU18 | - | 2 | PEC04DAAN | SULLINS ELECTRONICS CORP. | PEC04DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 8PINS |
+| 14 | L1 | - | 1 | DFE252012F-1R0M=P2; DFE252012F-1R0M | MURATA;MURATA | 1UH | INDUCTOR; SMT (1008); METAL; 1UH; 20%; 3.3A |
+| 15 | MH1-MH4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NOTHREAD; M3.5; 5/8IN; NYLON |
+| 16 | R1, R2, R25 | - | 3 | CRCW0402499RFK | VISHAY DALE | 499 | RESISTOR; 0402; 499 OHM; 1%; 100PPM; 0.0625W; THICK FILM |
+| 17 | R3 | - | 1 | ERA-2AEB392 | PANASONIC | 3.9K | RESISTOR; 0402; 3.9K OHM; 0.1%; 25PPM; 0.063W; THICK FILM |
+| 18 | R4 | - | 1 | ERJ-2RKF6651 | PANASONIC | 6.65K | RESISTOR; 0402; 6.65K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 19 | R5 | - | 1 | CRCW040210K2FK; CR0402-16W-1022 | VISHAY DALE;VENKEL LTD | 10.2K | RESISTOR; 0402; 10.2K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| 20 | R6 | - | 1 | CRCW040214K3FK | VISHAY DALE | 14.3K | RESISTOR, 0402, 14.3K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| 21 | R7 | - | 1 | CRCW06031M50FK | VISHAY DALE | 1.5M | RESISTOR, 0603, 1.5M OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| 22 | R8 | - | 1 | ERJ-PB6D4993 | PANASONIC | 499K | RES; SMT (0805); 499K; 0.5%; +/-50PPM/DEGC; 0.25W |
+| 23 | R9, R34 | - | 2 | 3296Y-1-504LF | BOURNS | 500K | RESISTOR; THROUGH-HOLE-RADIAL LEAD; 500K OHM; 10%; 100PPM; 0.5W; SQUARE TRIMMING POTENTIOMETER |
+| 24 | R15 | - | 1 | CR0402-16W-1912FT; CRCW040219K1FK | VENKEL LTD.;VISHAY DALE | 19.1K | RESISTOR; 0402; 19.1K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| 25 | R16 | - | 1 | ERJ-2RKF2492 | PANASONIC | 24.9K | RESISTOR; 0402; 24.9K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| 26 | R17 | - | 1 | CRCW040231K6FK | VISHAY DALE | 31.6K | RESISTOR; 0402; 31.6K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| 27 | R18 | - | 1 | CRCW040243K0FK | VISHAY DALE | 43K | RESISTOR; 0402; 43K OHM; 1%; 100PPM; 0.063W; THICK FILM |
+| 28 | R19-R24 | - | 6 | CRCW04024K70FK; MCR01MZPF4701 | VISHAY DALE; ROHM SEMICONDUCTOR | 4.7K | RESISTOR, 0402, 4.7K OHM, 1%, 100PPM, 0.0625W, THICK FILM |
+| 29 | R26, R31 | - | 2 | CRCW040210K0FK; RC0402FR-0710KL | VISHAY DALE;YAGEO PHICOMP | 10K | RESISTOR; 0402; 10K; 1%; 100PPM; 0.0625W; THICK FILM |
+| 30 | R27 | - | 1 | ERA-3AEB104; AT0603BRD07100KL | PANASONIC;YAGEO | 100K | RESISTOR; 0603; 100K OHM; 0.1%; 25PPM; 0.1W; THIN FILM |
 
 Evaluates: MAX20340
 
 ## MAX20340 EV Kit Bill of Materials (continued)
 
-| ITEM   | REF_DES             | DNI/DNP   |   QTY | MFGPART #                        | MANUFACTURER                           | VALUE           | DESCRIPTION                                                                                                                                       |
-|--------|---------------------|-----------|-------|----------------------------------|----------------------------------------|-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| 31     | R29, R30, R32, R33  | -         |     4 | RC0603FR-0710KL; AC0603FR-0710KL | YAGEO;YAGEO                            | 10K             | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                                             |
-| 32     | R35                 | -         |     1 | RNCP0603FTD2K00                  | STACKPOLE ELECTRONICS INC.             | 2K              | RESISTOR; 0603; 2K OHM; 1%; 100PPM; 0.125W; THICK FILM                                                                                            |
-| 33     | SU1-SU19, SU23-SU25 | -         |    22 | S1100-B;SX1100-B; STC02SYAN      | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B        | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED                                          |
-| 34     | TP1-TP3, TP13-TP16  | -         |     7 | 5011                             | KEYSTONE                               | N/A             | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                           |
-| 35     | TP4                 | -         |     1 |                                  | 5010 KEYSTONE                          | N/A             | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                                             |
-| 36     | TP5, TP10           | -         |     2 |                                  | 5004 KEYSTONE                          | N/A             | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                               |
-| 37     | TP6-TP9             | -         |     4 | 5000                             | KEYSTONE                               | N/A             | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                  |
-| 38     | U1, U2              | -         |     2 | MAX20340                         | MAXIM                                  | MAX20340        | EVKIT PART - IC; MAX20340; BI-DIRECTIONAL POWER LINE COMMUNICATION MANAGEMENT IC; WLP9; PACKAGE OUTLINE DRAWING: 21-100389; PACKAGE CODE: W91R1+1 |
-| 39     | U3                  | -         |     1 | MAX32625PICO                     | MAXIM                                  | MAX32625PICO    | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD;                                  |
-| 40     | U4                  | -         |     1 | NC7WZ07P6X                       | FAIRCHILD SEMICONDUCTOR                | NC7WZ07P6X      | IC; BUF; TINY LOGIC ULTRA-HIGH SPEED DUAL BUFFER; SC70-6                                                                                          |
-| 41     | U5                  | -         |     1 | MAX20335                         | MAXIM                                  | MAX20335        | EVKIT PART - IC; PWRM; WEARABLE CHARGE MANAGEMENT SOLUTION; WLP36;                                                                                |
-| 42     | U6                  | -         |     1 | MAX20343EEWE+                    | MAXIM                                  | MAX20343EEWE+   | EVKIT PART - IC; ULTRA-LOW QUIESCENT CURRENT; LOW NOISE 3.5W BUCKBOOST REGULATOR; WLP16; PACKAGE OUTLINE: 21-100328; PACKAGE CODE: W161C2+1       |
-| 43     | USB1                | -         |     1 | 10118192-0001LF                  | FCI CONNECT                            | 10118192-0001LF | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS                                                                           |
-| 44     | PCB                 | -         |     1 | MAX20340                         | MAXIM                                  | PCB             | PCB:MAX20340                                                                                                                                      |
-| 45     | PS1-PS3             | DNP       |     0 | 131-4353-00                      | TEKTRONICS                             | 131-4353-00     | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS                                                                   |
-| TOTAL  |                     |           |   127 |                                  |                                        |                 |                                                                                                                                                   |
+| ITEM | REF_DES | DNI/DNP | QTY | MFGPART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 31 | R29, R30, R32, R33 | - | 4 | RC0603FR-0710KL; AC0603FR-0710KL | YAGEO;YAGEO | 10K | RESISTOR; 0603; 10K OHM; 1%; 100PPM; 0.1W; THICK FILM |
+| 32 | R35 | - | 1 | RNCP0603FTD2K00 | STACKPOLE ELECTRONICS INC. | 2K | RESISTOR; 0603; 2K OHM; 1%; 100PPM; 0.125W; THICK FILM |
+| 33 | SU1-SU19, SU23-SU25 | - | 22 | S1100-B;SX1100-B; STC02SYAN | KYCON;KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT; PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 34 | TP1-TP3, TP13-TP16 | - | 7 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 35 | TP4 | - | 1 |  | 5010 KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 36 | TP5, TP10 | - | 2 |  | 5004 KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 37 | TP6-TP9 | - | 4 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 38 | U1, U2 | - | 2 | MAX20340 | MAXIM | MAX20340 | EVKIT PART - IC; MAX20340; BI-DIRECTIONAL POWER LINE COMMUNICATION MANAGEMENT IC; WLP9; PACKAGE OUTLINE DRAWING: 21-100389; PACKAGE CODE: W91R1+1 |
+| 39 | U3 | - | 1 | MAX32625PICO | MAXIM | MAX32625PICO | MODULE; BOARD; MAX32625PICO BOARD DESIGN FOR MAX32625 ARM CORTEX-M4F; BOARD; LAMINATED PLASTIC WITH COPPER CLAD; |
+| 40 | U4 | - | 1 | NC7WZ07P6X | FAIRCHILD SEMICONDUCTOR | NC7WZ07P6X | IC; BUF; TINY LOGIC ULTRA-HIGH SPEED DUAL BUFFER; SC70-6 |
+| 41 | U5 | - | 1 | MAX20335 | MAXIM | MAX20335 | EVKIT PART - IC; PWRM; WEARABLE CHARGE MANAGEMENT SOLUTION; WLP36; |
+| 42 | U6 | - | 1 | MAX20343EEWE+ | MAXIM | MAX20343EEWE+ | EVKIT PART - IC; ULTRA-LOW QUIESCENT CURRENT; LOW NOISE 3.5W BUCKBOOST REGULATOR; WLP16; PACKAGE OUTLINE: 21-100328; PACKAGE CODE: W161C2+1 |
+| 43 | USB1 | - | 1 | 10118192-0001LF | FCI CONNECT | 10118192-0001LF | CONNECTOR; FEMALE; SMT; MICRO USB B TYPE RECEPTACLE; RIGHT ANGLE; 5PINS |
+| 44 | PCB | - | 1 | MAX20340 | MAXIM | PCB | PCB:MAX20340 |
+| 45 | PS1-PS3 | DNP | 0 | 131-4353-00 | TEKTRONICS | 131-4353-00 | CONNECTOR; WIREMOUNT; CIRCUIT BOARD TEST POINT MINIATURE PROBE; STRAIGHT; 4PINS |
+| TOTAL |  |  | 127 |  |  |  |  |
 
 │
 
@@ -457,10 +457,10 @@ MAX20340 EV Kit PCB Layout-Silkscreen Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 12/19           | Initial release                                                                                                                                                                                                 | -               |
-|                 1 | 4/20            | Updated the General Description , Features , Procedure, Options Menu, Detailed Description of Hardware sections; Replaced Figures 1-6; Added the Dual Slave Mode and Firmware Update sections, and Figures 7-12 | 1-9             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/19 | Initial release | - |
+| 1 | 4/20 | Updated the General Description , Features , Procedure, Options Menu, Detailed Description of Hardware sections; Replaced Figures 1-6; Added the Dual Slave Mode and Firmware Update sections, and Figures 7-12 | 1-9 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -15,26 +15,26 @@ Note that the MAX3793  evaluation  kit provides an electrical interface to the I
 
 /G03
 
-| DESIGNATION       |   QTY | DESCRIPTION                               |
-|-------------------|-------|-------------------------------------------|
-| C1                |     1 | 470pF ± 20% Bondable Capacitor (25x25)    |
-| C12               |     1 | 33 µ F ± 10% Tantalum Capacitor (B Case)) |
-| C13               |     1 | 2.2 µ F ± 10% Ceramic Capacitor (0805)    |
-| C16               |     1 | 0.6pF ± 0.05pF Bondable Capacitor (12x12) |
-| C2, C6, C11, C14  |     4 | 0.1 µ F ± 10% Ceramic Capacitor (0402)    |
-| C3 - C5, C7 - C10 |     7 | 1 µ F ± 10% Ceramic Capacitor (0402)      |
-| J13, J14, T1 - T8 |    10 | TESTPOINT DIGI-KEY 5000K-ND               |
-| J1 - J7           |     7 | SMA connectors (edge-mount, tab contact)  |
-| JU1, JU2          |     2 | 2-pin headers (0.1in centers)             |
-| L1                |     1 | 4.7 µ F ± 5% Inductor (0603)              |
-| R11, R12          |     2 | 10k Ω ± 1% resistor (0402)                |
-| R1, R2, R4, R8    |     4 | 324 Ω ± 1% resistor (0402)                |
-| R13               |     1 | 49.9 Ω ± 1% resistor (0402)               |
-| R3, R6            |     2 | 4.99k Ω ± 1% resistor (0402)              |
-| R5, R7            |     2 | 53.6 Ω ± 1% resistor (0402)               |
-| R9, R10           |     2 | 0 Ω ± 5% resistor (0603)                  |
-| U1                |     1 | MAX3793E/D DIE                            |
-| PD1               |     1 | User Supplied 4 or 5 PIN TO CAN           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 470pF ± 20% Bondable Capacitor (25x25) |
+| C12 | 1 | 33 µ F ± 10% Tantalum Capacitor (B Case)) |
+| C13 | 1 | 2.2 µ F ± 10% Ceramic Capacitor (0805) |
+| C16 | 1 | 0.6pF ± 0.05pF Bondable Capacitor (12x12) |
+| C2, C6, C11, C14 | 4 | 0.1 µ F ± 10% Ceramic Capacitor (0402) |
+| C3 - C5, C7 - C10 | 7 | 1 µ F ± 10% Ceramic Capacitor (0402) |
+| J13, J14, T1 - T8 | 10 | TESTPOINT DIGI-KEY 5000K-ND |
+| J1 - J7 | 7 | SMA connectors (edge-mount, tab contact) |
+| JU1, JU2 | 2 | 2-pin headers (0.1in centers) |
+| L1 | 1 | 4.7 µ F ± 5% Inductor (0603) |
+| R11, R12 | 2 | 10k Ω ± 1% resistor (0402) |
+| R1, R2, R4, R8 | 4 | 324 Ω ± 1% resistor (0402) |
+| R13 | 1 | 49.9 Ω ± 1% resistor (0402) |
+| R3, R6 | 2 | 4.99k Ω ± 1% resistor (0402) |
+| R5, R7 | 2 | 53.6 Ω ± 1% resistor (0402) |
+| R9, R10 | 2 | 0 Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX3793E/D DIE |
+| PD1 | 1 | User Supplied 4 or 5 PIN TO CAN |
 
 /G30/G24/G3B/G16/G1A/G1C/G16/G03/G28/G59/G44/G4F/G58/G44/G57/G4C/G52/G51/G03/G2E/G4C/G57/G03
 
@@ -54,21 +54,21 @@ Note that the MAX3793  evaluation  kit provides an electrical interface to the I
 
 /G03
 
-| PART          | TEMP. RANGE    | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX3793 EVKIT | -40°C to +85°C | DIE          |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3793 EVKIT | -40°C to +85°C | DIE |
 
 /G42/G42/G42/G42/G42/G42/G42/G42/G42/G42/G42/G42/G42/G42
 
 ## /G26/G52/G50/G53/G52/G51/G48/G51/G57/G03/G36/G58/G53/G53/G4F/G4C/G48/G55/G56/G03
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-444-2863 | 843-626-3123 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-444-2863 | 843-626-3123 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
 | EF Johnson | 402-474-4800 | 402-474-4858 |
-| Murata     | 415-964-6321 | 415-964-8165 |
+| Murata | 415-964-6321 | 415-964-8165 |
 
 Note: Please indicate that you are using the MAX3793 when ordering from these suppliers.
 

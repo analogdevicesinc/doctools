@@ -43,46 +43,46 @@ EtherCAT® is a registered trademark and patented technology, licensed by Beckho
 
 ## Contents
 
-| 2 Order Codes 3                       | 2 Order Codes 3                                                          | 2 Order Codes 3                                                                | 4     |
-|---------------------------------------|--------------------------------------------------------------------------|--------------------------------------------------------------------------------|-------|
-| Mechanical and Electrical Interfacing | Mechanical and Electrical Interfacing                                    | Mechanical and Electrical Interfacing                                          | 5     |
-|                                       | 3.1                                                                      | Size of the Board . . . . . . . . . . . .                                      | 5     |
-|                                       | 3.2                                                                      | . . . . Board Mounting Considerations . . . . . . .                            | 5     |
-| 4 Pinout and Pin Descriptions         | 4 Pinout and Pin Descriptions                                            | 4 Pinout and Pin Descriptions                                                  | 6     |
-|                                       | 4.1                                                                      | Package Pinout . . . . . . . . . . . . . . . . .                               | 6     |
-|                                       | 4.2                                                                      | Pin Table . . . . . . . . . . . . . . . . . . . . .                            | 7     |
-| 5                                     | System Architecture                                                      | System Architecture                                                            | 10    |
-|                                       | External Components                                                      | External Components                                                            | 11    |
-| 6                                     | 6.1                                                                      | 6.1                                                                            | 11    |
-| 6.2                                   | Analog Input . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | Analog Input . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .       |       |
-|                                       | Power Supply Requirements . . .                                          | Power Supply Requirements . . .                                                | 11    |
-| 6.3                                   |                                                                          | Power Stage - MOSFET Bridge . . . . . . . .                                    | 12    |
-|                                       | 6.3.1                                                                    | Tuning of the MOSFET Bridge . . . . .                                          | 14    |
-|                                       | 6.3.2                                                                    | Bridge Optimization Example . . . . .                                          | 16    |
-|                                       | 6.3.3                                                                    | Bridge Layout Considerations . . . .                                           | 17    |
-|                                       | 6.3.4                                                                    | Current Sensing Resistors . . . . . . .                                        | 17    |
-|                                       | 6.4                                                                      | Diagnostics and Protections . . . . . . . . .                                  | 19    |
-|                                       | 6.4.1                                                                    | Temperature Sensors                                                            | 19    |
-|                                       | 6.4.2                                                                    | . . . . . . . . . Gate Driver Short Circuit Protection .                       | 19    |
-|                                       | 6.4.3                                                                    | Avoiding Power Supply Overshoot . .                                            | 21    |
-| 7                                     | CANopen-over-EtherCAT Protocol Version                                   | CANopen-over-EtherCAT Protocol Version                                         | 21    |
-| 8                                     | Communication Interfaces                                                 | Communication Interfaces                                                       | 21    |
-|                                       | 8.1 EtherCAT SPI PDI . . . . . . . . . . . . . . . . . . .               | 8.1 EtherCAT SPI PDI . . . . . . . . . . . . . . . . . . .                     | 21    |
-| 9                                     | Absolute Maximum Ratings                                                 | Absolute Maximum Ratings                                                       | 22    |
-| 10                                    | Electrical Characteristics                                               | Electrical Characteristics                                                     | 23    |
-| 11                                    | Figures Index                                                            | Figures Index                                                                  | 26    |
-| 12                                    | Tables Index                                                             | Tables Index                                                                   | 27    |
-| 13                                    | Supplemental Directives                                                  | Supplemental Directives                                                        | 28    |
-| 13.1                                  |                                                                          | Producer Information . . . . . . . . . . . . . Copyright .                     | 28    |
-| 13.3                                  | 13.2                                                                     | . . . . . . . . . . . . . . . . . . . Trademark Designations and Symbols . . . | 28 28 |
-|                                       |                                                                          | . . . .                                                                        |       |
-| 13.4                                  |                                                                          | Target User . . . . . . . . . . . . . . .                                      | 28    |
-|                                       | 13.5                                                                     | Disclaimer: Life Support Systems . . . . . .                                   | 28    |
-| 13.6                                  |                                                                          | Disclaimer: Intended Use . . . . . . . . . . .                                 | 28    |
-| 14 Revision                           |                                                                          |                                                                                |       |
-|                                       |                                                                          |                                                                                | 30    |
-| 14.1                                  | History Hardware Revision                                                | . . . . . . . . . . . . . . .                                                  | 30    |
-| 14.2                                  | Document Revision                                                        | . . . . . . . . . . . . . .                                                    | 30    |
+| 2 Order Codes 3 | 2 Order Codes 3 | 2 Order Codes 3 | 4 |
+| - | - | - | - |
+| Mechanical and Electrical Interfacing | Mechanical and Electrical Interfacing | Mechanical and Electrical Interfacing | 5 |
+|  | 3.1 | Size of the Board . . . . . . . . . . . . | 5 |
+|  | 3.2 | . . . . Board Mounting Considerations . . . . . . . | 5 |
+| 4 Pinout and Pin Descriptions | 4 Pinout and Pin Descriptions | 4 Pinout and Pin Descriptions | 6 |
+|  | 4.1 | Package Pinout . . . . . . . . . . . . . . . . . | 6 |
+|  | 4.2 | Pin Table . . . . . . . . . . . . . . . . . . . . . | 7 |
+| 5 | System Architecture | System Architecture | 10 |
+|  | External Components | External Components | 11 |
+| 6 | 6.1 | 6.1 | 11 |
+| 6.2 | Analog Input . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . | Analog Input . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . |  |
+|  | Power Supply Requirements . . . | Power Supply Requirements . . . | 11 |
+| 6.3 |  | Power Stage - MOSFET Bridge . . . . . . . . | 12 |
+|  | 6.3.1 | Tuning of the MOSFET Bridge . . . . . | 14 |
+|  | 6.3.2 | Bridge Optimization Example . . . . . | 16 |
+|  | 6.3.3 | Bridge Layout Considerations . . . . | 17 |
+|  | 6.3.4 | Current Sensing Resistors . . . . . . . | 17 |
+|  | 6.4 | Diagnostics and Protections . . . . . . . . . | 19 |
+|  | 6.4.1 | Temperature Sensors | 19 |
+|  | 6.4.2 | . . . . . . . . . Gate Driver Short Circuit Protection . | 19 |
+|  | 6.4.3 | Avoiding Power Supply Overshoot . . | 21 |
+| 7 | CANopen-over-EtherCAT Protocol Version | CANopen-over-EtherCAT Protocol Version | 21 |
+| 8 | Communication Interfaces | Communication Interfaces | 21 |
+|  | 8.1 EtherCAT SPI PDI . . . . . . . . . . . . . . . . . . . | 8.1 EtherCAT SPI PDI . . . . . . . . . . . . . . . . . . . | 21 |
+| 9 | Absolute Maximum Ratings | Absolute Maximum Ratings | 22 |
+| 10 | Electrical Characteristics | Electrical Characteristics | 23 |
+| 11 | Figures Index | Figures Index | 26 |
+| 12 | Tables Index | Tables Index | 27 |
+| 13 | Supplemental Directives | Supplemental Directives | 28 |
+| 13.1 |  | Producer Information . . . . . . . . . . . . . Copyright . | 28 |
+| 13.3 | 13.2 | . . . . . . . . . . . . . . . . . . . Trademark Designations and Symbols . . . | 28 28 |
+|  |  | . . . . |  |
+| 13.4 |  | Target User . . . . . . . . . . . . . . . | 28 |
+|  | 13.5 | Disclaimer: Life Support Systems . . . . . . | 28 |
+| 13.6 |  | Disclaimer: Intended Use . . . . . . . . . . . | 28 |
+| 14 Revision |  |  |  |
+|  |  |  | 30 |
+| 14.1 | History Hardware Revision | . . . . . . . . . . . . . . . | 30 |
+| 14.2 | Document Revision | . . . . . . . . . . . . . . | 30 |
 
 3
 
@@ -133,9 +133,9 @@ The TMCM-1690-CoE comes preprogrammed with CANopen-over-EtherCAT (CoE) protocol 
 
 Table 1: TMCM-1690-CoE Order Codes
 
-| Order Code      | Description                                                                                                                      | Size (L x WxH)      |
-|-----------------|----------------------------------------------------------------------------------------------------------------------------------|---------------------|
-| TMCM-1690-CoE   | 60V/10A RMS FOC servo controller and gate driver module for BLDC and DC motors with CANopen-over-EtherCAT (CoE) soft- ware stack | 27.0mm x 22.5mmx3mm |
+| Order Code | Description | Size (L x WxH) |
+| - | - | - |
+| TMCM-1690-CoE | 60V/10A RMS FOC servo controller and gate driver module for BLDC and DC motors with CANopen-over-EtherCAT (CoE) soft- ware stack | 27.0mm x 22.5mmx3mm |
 | TMCM-1690-CoE-T | 60V/10A RMS FOC servo controller and gate driver module for BLDC and DC motors with CANopen-over-EtherCAT (CoE) soft- ware stack | 27.0mm x 22.5mmx3mm |
 
 ( -T = tape and reel version )
@@ -178,70 +178,70 @@ Figure 3: TMCM-1690-CoE Pinout (Top View)
 
 ## 4.2 Pin Table
 
-| Pin Assignments   | Pin Assignments   | Pin Assignments   | Pin Assignments   | Pin Assignments                                                                                                                                                                                                                                                                                                                                                                                  |
-|-------------------|-------------------|-------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Pin               | Name              | Direction         | Ref Supply        | Description                                                                                                                                                                                                                                                                                                                                                                                      |
-| 1,17, 27,43       | GND               | -                 | -                 | System ground                                                                                                                                                                                                                                                                                                                                                                                    |
-| 2                 | IRQ_PDI           | input             | +3.3V             | Interrupt signal for PDI from external ESC                                                                                                                                                                                                                                                                                                                                                       |
-| 3                 | SPI1_CSN          | output            | +3.3V             | SPI1 PDI to external ESC, chip select output                                                                                                                                                                                                                                                                                                                                                     |
-| 4                 | SPI1_MOSI         | output            | +3.3V             | SPI1 PDI to external ESC, serial data output                                                                                                                                                                                                                                                                                                                                                     |
-| 5                 | SPI1_MISO         | input             | +3.3V             | SPI1 PDI to external ESC, serial data input                                                                                                                                                                                                                                                                                                                                                      |
-| 6                 | SPI1_SCK          | output            | +3.3V             | SPI1 PDI to external ESC, serial clock output                                                                                                                                                                                                                                                                                                                                                    |
-| 7                 | W_RS-             | input             | +3.3V             | Motor phase Wload-side current sense resistor connection                                                                                                                                                                                                                                                                                                                                         |
-| 8                 | W_RS+             | input             | +3.3V             | Motor phase Wpower-side current sense resis- tor connection                                                                                                                                                                                                                                                                                                                                      |
-| 9                 | V_RS-             | input             | +3.3V             | Motor phase V load-side current sense resistor connection                                                                                                                                                                                                                                                                                                                                        |
-| 10                | V_RS+             | input             | +3.3V             | Motor phase V power-side current sense resis- tor connection                                                                                                                                                                                                                                                                                                                                     |
-| 11                | U_RS-             | input             | +3.3V             | Motor phase U load-side current sense resistor connection                                                                                                                                                                                                                                                                                                                                        |
-| 12                | U_RS+             | input             | +3.3V             | Motor phase U power-side current sense resis- tor connection                                                                                                                                                                                                                                                                                                                                     |
-| 13                | GPIO2             | in/out            | +3.3V             | SW con/uniFB01gurable general purpose IO. Output mode = push-pull. Input mode with con/uniFB01g- urable built-in pull-up resistor.                                                                                                                                                                                                                                                               |
-| 14                | +12V              | in/out            | -                 | Output of internal gate voltage regulator and supply pin of low side gate drivers. Attach 2.2 µ F to 22 µ F ceramic capacitor to GNDplane near to pin for best performance. Use at least 5 to 10 times more capacity than for bootstrap capaci- tors. In case an external gate voltage supply is available, tie VSA and +12V to the external sup- ply. See section on power supply requirements. |
-| 15                | +VSA              | input             | -                 | Analoggatedriver supply for internal regulators. Provide a 100nF /uniFB01ltering capacitor to GND. See power supply requirements section.                                                                                                                                                                                                                                                        |
-| 16                | +VM               | input             | -                 | Motor supply voltage. Provide /uniFB01ltering capacity near pin with short loop to GND plane. Must be tied to the positive bridge supply voltage. Se- vere ringing must be avoided. See power supply requirements section.                                                                                                                                                                       |
+| Pin Assignments | Pin Assignments | Pin Assignments | Pin Assignments | Pin Assignments |
+| - | - | - | - | - |
+| Pin | Name | Direction | Ref Supply | Description |
+| 1,17, 27,43 | GND | - | - | System ground |
+| 2 | IRQ_PDI | input | +3.3V | Interrupt signal for PDI from external ESC |
+| 3 | SPI1_CSN | output | +3.3V | SPI1 PDI to external ESC, chip select output |
+| 4 | SPI1_MOSI | output | +3.3V | SPI1 PDI to external ESC, serial data output |
+| 5 | SPI1_MISO | input | +3.3V | SPI1 PDI to external ESC, serial data input |
+| 6 | SPI1_SCK | output | +3.3V | SPI1 PDI to external ESC, serial clock output |
+| 7 | W_RS- | input | +3.3V | Motor phase Wload-side current sense resistor connection |
+| 8 | W_RS+ | input | +3.3V | Motor phase Wpower-side current sense resis- tor connection |
+| 9 | V_RS- | input | +3.3V | Motor phase V load-side current sense resistor connection |
+| 10 | V_RS+ | input | +3.3V | Motor phase V power-side current sense resis- tor connection |
+| 11 | U_RS- | input | +3.3V | Motor phase U load-side current sense resistor connection |
+| 12 | U_RS+ | input | +3.3V | Motor phase U power-side current sense resis- tor connection |
+| 13 | GPIO2 | in/out | +3.3V | SW con/uniFB01gurable general purpose IO. Output mode = push-pull. Input mode with con/uniFB01g- urable built-in pull-up resistor. |
+| 14 | +12V | in/out | - | Output of internal gate voltage regulator and supply pin of low side gate drivers. Attach 2.2 µ F to 22 µ F ceramic capacitor to GNDplane near to pin for best performance. Use at least 5 to 10 times more capacity than for bootstrap capaci- tors. In case an external gate voltage supply is available, tie VSA and +12V to the external sup- ply. See section on power supply requirements. |
+| 15 | +VSA | input | - | Analoggatedriver supply for internal regulators. Provide a 100nF /uniFB01ltering capacitor to GND. See power supply requirements section. |
+| 16 | +VM | input | - | Motor supply voltage. Provide /uniFB01ltering capacity near pin with short loop to GND plane. Must be tied to the positive bridge supply voltage. Se- vere ringing must be avoided. See power supply requirements section. |
 
 <!-- image -->
 
-|   Pin | Name   | Direction   | Ref Supply   | Description                                                                                                                                                                                                                               |
-|-------|--------|-------------|--------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|    18 | LSW    | output      | +VM          | Low-side gate drive output. Connect to gate of the Wphase low-side n-channel MOSFET.                                                                                                                                                      |
-|    19 | W      | input       | +VM          | Bridge center and bootstrap capacitor negative connection. Connect to source pin of the high side Wphase MOSFET.                                                                                                                          |
-|    20 | HSW    | output      | +VM          | High-side gate drive output. Connect to gate of the Wphase high-side n-channel MOSFET.                                                                                                                                                    |
-|    21 | LSV    | output      | +VM          | Low-side gate drive output. Connect to gate of the V phase low-side n-channel MOSFET.                                                                                                                                                     |
-|    22 | V      | input       | +VM          | Bridge center and bootstrap capacitor negative connection. Connect to source pin of the high side V phase MOSFET.                                                                                                                         |
-|    23 | HSV    | output      | +VM          | High-side gate drive output. Connect to gate of the V phase high-side n-channel MOSFET.                                                                                                                                                   |
-|    24 | LSU    | output      | +VM          | Low-side gate drive output. Connect to gate of the U phase low-side n-channel MOSFET.                                                                                                                                                     |
-|    25 | U      | input       | +VM          | Bridge center and bootstrap capacitor negative connection. Connect to source pin of the high side U phase MOSFET.                                                                                                                         |
-|    26 | HSU    | output      | +VM          | High-side gate drive output. Connect to gate of the U phase high-side n-channel MOSFET.                                                                                                                                                   |
-|    28 | REF_R  | input       | +3.3V        | Right reference switch input. When enabled in software, the REF_R switch input stops mo- tor movement in positive direction (position counter increasing) while activated.                                                                |
-|    29 | REF_L  | input       | +3.3V        | Left reference switch input. When enabled in software, the REF_L input stops motor move- ment in negative direction (position counter de- creasing) while activated.                                                                      |
-|    30 | AIN    | input       | +3.3V        | General purpose analog input using the inte- grated ADC of the on-board microcontroller. The resolution of this converter is 12 bit. The analog input can also be used as a digital input. The analog input voltage range is 0V to +3.3V. |
-|    31 | TEMP   | input       | +3.3V        | Analog input for temperature measurement. Connect a 10kΩ thermal resistor (NTC) to +3.3V and a 2.2kΩ resistor to ground from this pin.                                                                                                    |
-|    32 | HALL_U | input       | +3.3V        | Digital HALL sensor input, channel U                                                                                                                                                                                                      |
-|    33 | HALL_V | input       | +3.3V        | Digital HALL sensor input, channel V                                                                                                                                                                                                      |
-|    34 | HALL_W | input       | +3.3V        | Digital HALL sensor input, channelW                                                                                                                                                                                                       |
-|    35 | ENC_N  | input       | +3.3V        | Incremental encoder input index channel                                                                                                                                                                                                   |
-|    36 | ENC_B  | input       | +3.3V        | Incremental encoder input channel B                                                                                                                                                                                                       |
+| Pin | Name | Direction | Ref Supply | Description |
+| - | - | - | - | - |
+| 18 | LSW | output | +VM | Low-side gate drive output. Connect to gate of the Wphase low-side n-channel MOSFET. |
+| 19 | W | input | +VM | Bridge center and bootstrap capacitor negative connection. Connect to source pin of the high side Wphase MOSFET. |
+| 20 | HSW | output | +VM | High-side gate drive output. Connect to gate of the Wphase high-side n-channel MOSFET. |
+| 21 | LSV | output | +VM | Low-side gate drive output. Connect to gate of the V phase low-side n-channel MOSFET. |
+| 22 | V | input | +VM | Bridge center and bootstrap capacitor negative connection. Connect to source pin of the high side V phase MOSFET. |
+| 23 | HSV | output | +VM | High-side gate drive output. Connect to gate of the V phase high-side n-channel MOSFET. |
+| 24 | LSU | output | +VM | Low-side gate drive output. Connect to gate of the U phase low-side n-channel MOSFET. |
+| 25 | U | input | +VM | Bridge center and bootstrap capacitor negative connection. Connect to source pin of the high side U phase MOSFET. |
+| 26 | HSU | output | +VM | High-side gate drive output. Connect to gate of the U phase high-side n-channel MOSFET. |
+| 28 | REF_R | input | +3.3V | Right reference switch input. When enabled in software, the REF_R switch input stops mo- tor movement in positive direction (position counter increasing) while activated. |
+| 29 | REF_L | input | +3.3V | Left reference switch input. When enabled in software, the REF_L input stops motor move- ment in negative direction (position counter de- creasing) while activated. |
+| 30 | AIN | input | +3.3V | General purpose analog input using the inte- grated ADC of the on-board microcontroller. The resolution of this converter is 12 bit. The analog input can also be used as a digital input. The analog input voltage range is 0V to +3.3V. |
+| 31 | TEMP | input | +3.3V | Analog input for temperature measurement. Connect a 10kΩ thermal resistor (NTC) to +3.3V and a 2.2kΩ resistor to ground from this pin. |
+| 32 | HALL_U | input | +3.3V | Digital HALL sensor input, channel U |
+| 33 | HALL_V | input | +3.3V | Digital HALL sensor input, channel V |
+| 34 | HALL_W | input | +3.3V | Digital HALL sensor input, channelW |
+| 35 | ENC_N | input | +3.3V | Incremental encoder input index channel |
+| 36 | ENC_B | input | +3.3V | Incremental encoder input channel B |
 
 <!-- image -->
 
-|   Pin | Name            | Direction   | Ref Supply   | Description                                                                                                                                                                           |
-|-------|-----------------|-------------|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|    37 | ENC_A           | input       | +3.3V        | Incremental encoder input channel A                                                                                                                                                   |
-|    38 | BRAKE           | output      | +3.3V        | PWM output for brake chopper circuit. The BRAKE output can be used to limit the supply voltage. Connect it to an external MOSFET with load resistor to dump energy into the resistor. |
-|    39 | NC              | -           | -            | Not connected.                                                                                                                                                                        |
-|    40 | ENABLE          | input       | +3.3V        | Enable pin. Drive low to put TMCM-1690-CoE in low power mode. Drive high to +3.3V rail for op- eration. Pulled low by a built-in pull-up resistor when left open.                     |
-|    41 | nRST            | input       | +3.3V        | Resets the entire module when pulled low. As the module is reset automatically on power up, the nRST pin can normally be left open: it is pulled high by a built-in pull-up resistor. |
-|    42 | +3.3V           | input       | -            | +3.3V logic and interface supply voltage. See section on power supply requirements.                                                                                                   |
-|    44 | RXD             | input       | +3.3V        | UART interface receive line                                                                                                                                                           |
-|    45 | TXD             | output      | +3.3V        | UART interface transmit line                                                                                                                                                          |
-|    46 | LED_ERROR       | output      | +3.3V        | LED output for CANopen-over-EtherCAT ERROR signal.                                                                                                                                    |
-|    47 | ENC2_A_SPI_MOSI | in/out      | +3.3V        | SPI serial data output (for external absolute en- coder) or incremental encoder 2 A input.                                                                                            |
-|    48 | ENC2_B_SPI_MISO | input       | +3.3V        | SPI serial data input (for external absolute en- coder) or incremental encoder 2 B input.                                                                                             |
-|    49 | ENC2_N_SPI_SCK  | in/out      | +3.3V        | SPI serial clock (for external absolute encoder) or incremental encoder 2 N input.                                                                                                    |
-|    50 | SPI_CSN         | output      | +3.3V        | SPI chip select output (for external absolute en- coder)                                                                                                                              |
-|    51 | ECAT_SYNC0      | input       | +3.3V        | EtherCAT SYNC0 input signal from external ESC                                                                                                                                         |
-|    52 | ECAT_SYNC1      | input       | +3.3V        | EtherCAT SYNC1 input signal from external ESC                                                                                                                                         |
-|    53 | LED_RUN         | output      | +3.3V        | LED output for CANopen-over-EtherCAT RUN signal.                                                                                                                                      |
-|    54 | CSM             | input       | +3.3V        | Tie to Ground. For future use.                                                                                                                                                        |
+| Pin | Name | Direction | Ref Supply | Description |
+| - | - | - | - | - |
+| 37 | ENC_A | input | +3.3V | Incremental encoder input channel A |
+| 38 | BRAKE | output | +3.3V | PWM output for brake chopper circuit. The BRAKE output can be used to limit the supply voltage. Connect it to an external MOSFET with load resistor to dump energy into the resistor. |
+| 39 | NC | - | - | Not connected. |
+| 40 | ENABLE | input | +3.3V | Enable pin. Drive low to put TMCM-1690-CoE in low power mode. Drive high to +3.3V rail for op- eration. Pulled low by a built-in pull-up resistor when left open. |
+| 41 | nRST | input | +3.3V | Resets the entire module when pulled low. As the module is reset automatically on power up, the nRST pin can normally be left open: it is pulled high by a built-in pull-up resistor. |
+| 42 | +3.3V | input | - | +3.3V logic and interface supply voltage. See section on power supply requirements. |
+| 44 | RXD | input | +3.3V | UART interface receive line |
+| 45 | TXD | output | +3.3V | UART interface transmit line |
+| 46 | LED_ERROR | output | +3.3V | LED output for CANopen-over-EtherCAT ERROR signal. |
+| 47 | ENC2_A_SPI_MOSI | in/out | +3.3V | SPI serial data output (for external absolute en- coder) or incremental encoder 2 A input. |
+| 48 | ENC2_B_SPI_MISO | input | +3.3V | SPI serial data input (for external absolute en- coder) or incremental encoder 2 B input. |
+| 49 | ENC2_N_SPI_SCK | in/out | +3.3V | SPI serial clock (for external absolute encoder) or incremental encoder 2 N input. |
+| 50 | SPI_CSN | output | +3.3V | SPI chip select output (for external absolute en- coder) |
+| 51 | ECAT_SYNC0 | input | +3.3V | EtherCAT SYNC0 input signal from external ESC |
+| 52 | ECAT_SYNC1 | input | +3.3V | EtherCAT SYNC1 input signal from external ESC |
+| 53 | LED_RUN | output | +3.3V | LED output for CANopen-over-EtherCAT RUN signal. |
+| 54 | CSM | input | +3.3V | Tie to Ground. For future use. |
 
 Table 2: Pin Assignments TMCM-1690-CoE
 
@@ -315,12 +315,12 @@ DRVSTRENGTH setting
 
 Gate Resistor
 
-|          |        | R G Ω              |
-|----------|--------|--------------------|
-| < 10     | 0 or 1 | ≤ 10 (recommended) |
-| 10 to 20 | 0 to 2 | ≤ 5 (optional)     |
-| 20 to 80 | 1 to 3 | ≤ 2.5 (optional)   |
-| > 80     | 3      | ≤ 1 (optional)     |
+|  |  | R G Ω |
+| - | - | - |
+| < 10 | 0 or 1 | ≤ 10 (recommended) |
+| 10 to 20 | 0 to 2 | ≤ 5 (optional) |
+| 20 to 80 | 1 to 3 | ≤ 2.5 (optional) |
+| > 80 | 3 | ≤ 1 (optional) |
 
 [
 
@@ -482,23 +482,23 @@ The SPI uses SPI mode 3. The SPI\_MISO pin is set to high impedance when the SPI
 
 Table 4: Absolute Maximum Ratings
 
-| Symbol                                         | Description                                                                                            | Min   | Max   | Unit   |
-|------------------------------------------------|--------------------------------------------------------------------------------------------------------|-------|-------|--------|
-| VM                                             | Motor supply voltage range                                                                             | -0.5  | 65    | V      |
-| VM                                             | Short duration max (limited by peak voltage on charge pump output and internal bootstrap cap voltages) |       | 70    | V      |
-| VSA                                            | Motor driver supply voltage range                                                                      | -0.5  | 65    | V      |
-| +12V                                           | Motor driver supply voltage range                                                                      | -0.5  | 15    | V      |
-| +3.3V                                          | Logic supply voltage range                                                                             | -0.3  | 4     | V      |
-| U, V,W                                         | Peak voltage due to inductive kick                                                                     | -6    | VSA+6 | V      |
-| LSU, LSV, LSW                                  |                                                                                                        | -0.5  | 15    | V      |
-| HSU, HSV, HSW                                  |                                                                                                        | -0.5  | VM+15 | V      |
-| _RS+, U_RS-, V_RS+, V_RS-, W_RS+, W_RS-        |                                                                                                        | -5    | 70    | V      |
-| U_RS+ to U_RS-, V_RS+ to V_RS-, W_RS+ to W_RS- |                                                                                                        | -2    | 2     | V      |
-| All other pins                                 |                                                                                                        | -0.3  | 4     | V      |
-| Continuous cur- rent into RS+ and RS-          |                                                                                                        | -10   | 10    | mA     |
-| Continuous cur- rent into any other pin        |                                                                                                        | -5    | 5     | mA     |
-| T ENV                                          | Operating temperature range                                                                            | -30   | 60    | °C     |
-| T SHELF                                        | Storage temperature range                                                                              | -40   | 125   | °C     |
+| Symbol | Description | Min | Max | Unit |
+| - | - | - | - | - |
+| VM | Motor supply voltage range | -0.5 | 65 | V |
+| VM | Short duration max (limited by peak voltage on charge pump output and internal bootstrap cap voltages) |  | 70 | V |
+| VSA | Motor driver supply voltage range | -0.5 | 65 | V |
+| +12V | Motor driver supply voltage range | -0.5 | 15 | V |
+| +3.3V | Logic supply voltage range | -0.3 | 4 | V |
+| U, V,W | Peak voltage due to inductive kick | -6 | VSA+6 | V |
+| LSU, LSV, LSW |  | -0.5 | 15 | V |
+| HSU, HSV, HSW |  | -0.5 | VM+15 | V |
+| _RS+, U_RS-, V_RS+, V_RS-, W_RS+, W_RS- |  | -5 | 70 | V |
+| U_RS+ to U_RS-, V_RS+ to V_RS-, W_RS+ to W_RS- |  | -2 | 2 | V |
+| All other pins |  | -0.3 | 4 | V |
+| Continuous cur- rent into RS+ and RS- |  | -10 | 10 | mA |
+| Continuous cur- rent into any other pin |  | -5 | 5 | mA |
+| T ENV | Operating temperature range | -30 | 60 | °C |
+| T SHELF | Storage temperature range | -40 | 125 | °C |
 
 Stresses outside the ranges listed in Table 4 may cause permanent damage to the device. This is a stress rating only and functional operation of the device at those or any other conditions above those indicated in the operation listings of this speci/uniFB01cation is not implied. Exposure close to or outside the maximum rating conditions for extended periods may affect device reliability.
 
@@ -508,74 +508,74 @@ Stresses outside the ranges listed in Table 4 may cause permanent damage to the 
 
 ## 10 Electrical Characteristics
 
-| Symbol                                                         | Description                                                                | Min                                                            | Typ                                                            | Max                                                            | Unit                                                           |
-|----------------------------------------------------------------|----------------------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|----------------------------------------------------------------|
-| POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES                   | POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES                               | POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES                   | POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES                   | POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES                   | POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES                   |
-| V VM_IN                                                        | VM Input Operating Voltage Range                                           | 10                                                             | 48                                                             | 60                                                             | V                                                              |
-| V VSA_IN                                                       | VSA Input Operating Voltage Range                                          | 10                                                             | 12                                                             | 60                                                             | V                                                              |
-| V +12V_IN                                                      | +12V Input Operating Voltage Range                                         | 11                                                             | 12                                                             | 13                                                             | V                                                              |
-| V +3.3V_IN                                                     | +3.3V Input Operating Voltage Range                                        | 3.0                                                            | 3.3                                                            | 3.6                                                            | V                                                              |
-| GATE DRIVER POWER SUPPLY CURRENT RATINGS                       | GATE DRIVER POWER SUPPLY CURRENT RATINGS                                   | GATE DRIVER POWER SUPPLY CURRENT RATINGS                       | GATE DRIVER POWER SUPPLY CURRENT RATINGS                       | GATE DRIVER POWER SUPPLY CURRENT RATINGS                       | GATE DRIVER POWER SUPPLY CURRENT RATINGS                       |
-| I S                                                            | Total gate driver supply current, driver disabled                          |                                                                | 10                                                             | 15                                                             | mA                                                             |
-| I VSA                                                          | VSA Supply current with f CLK = 24MHz, in- ternal clock, driver disabled   |                                                                | 7                                                              |                                                                | mA                                                             |
-| LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V) | LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V)             | LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V) | LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V) | LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V) | LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V) |
-| V 12VOUT                                                       | See section on power supply require- ments.                                | 10.8                                                           | 11.5                                                           | 12.2                                                           | V                                                              |
-| DIGITAL PINS                                                   | DIGITAL PINS                                                               | DIGITAL PINS                                                   | DIGITAL PINS                                                   | DIGITAL PINS                                                   | DIGITAL PINS                                                   |
-| V IL                                                           | Input logic level low                                                      |                                                                |                                                                | 0.3 x V +3.3V                                                  | V                                                              |
-| V IH                                                           | Input logic level high                                                     | 0.7 x V +3.3V                                                  |                                                                |                                                                | V                                                              |
-| V IN_HYST                                                      | Input logic level hysteresis                                               |                                                                | 0.1 x V +3.3V                                                  |                                                                | V                                                              |
-| V OL                                                           | Output low voltage, I OUT_LO = 2mA                                         |                                                                |                                                                | 0.2                                                            | V                                                              |
-| V OH                                                           | Output high voltage, I OUT_HI = -2mA                                       | V +3.3V - 0.2                                                  |                                                                |                                                                | V                                                              |
-| I LEAK                                                         | Input leakage current                                                      | -10                                                            |                                                                | 10                                                             | µ A                                                            |
-| AIN, TEMP                                                      | AIN, TEMP                                                                  | AIN, TEMP                                                      | AIN, TEMP                                                      | AIN, TEMP                                                      | AIN, TEMP                                                      |
-| V I                                                            | Input voltage range                                                        | 0                                                              |                                                                | 3.3                                                            | V                                                              |
-|                                                                | Resolution                                                                 |                                                                | 12                                                             |                                                                | bits                                                           |
-| GATE DRIVER                                                    | GATE DRIVER                                                                | GATE DRIVER                                                    | GATE DRIVER                                                    | GATE DRIVER                                                    | GATE DRIVER                                                    |
-| R ONL                                                          | R DS_ON Low-Side Off-State Driver                                          |                                                                | 1.0                                                            | 1.6                                                            | Ω                                                              |
-| R ONH                                                          | R DS_ON High-Side Off-State Driver                                         |                                                                | 1.3                                                            | 2.0                                                            | Ω                                                              |
-| I SLPONLS0_2V                                                  | Low-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 0  |                                                                | 400                                                            |                                                                | mA                                                             |
-| I SLPONLS2_2V                                                  | Low-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 2  |                                                                | 800                                                            |                                                                | mA                                                             |
-| I SLPONLS3_2V                                                  | Low-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 3  |                                                                | 1200                                                           |                                                                | mA                                                             |
-| I SLPOFFLS0_4V                                                 | Low-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 0 |                                                                | 600                                                            |                                                                | mA                                                             |
+| Symbol | Description | Min | Typ | Max | Unit |
+| - | - | - | - | - | - |
+| POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES | POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES | POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES | POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES | POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES | POWER SUPPLY INPUTS OPERATING VOLTAGE RANGES |
+| V VM_IN | VM Input Operating Voltage Range | 10 | 48 | 60 | V |
+| V VSA_IN | VSA Input Operating Voltage Range | 10 | 12 | 60 | V |
+| V +12V_IN | +12V Input Operating Voltage Range | 11 | 12 | 13 | V |
+| V +3.3V_IN | +3.3V Input Operating Voltage Range | 3.0 | 3.3 | 3.6 | V |
+| GATE DRIVER POWER SUPPLY CURRENT RATINGS | GATE DRIVER POWER SUPPLY CURRENT RATINGS | GATE DRIVER POWER SUPPLY CURRENT RATINGS | GATE DRIVER POWER SUPPLY CURRENT RATINGS | GATE DRIVER POWER SUPPLY CURRENT RATINGS | GATE DRIVER POWER SUPPLY CURRENT RATINGS |
+| I S | Total gate driver supply current, driver disabled |  | 10 | 15 | mA |
+| I VSA | VSA Supply current with f CLK = 24MHz, in- ternal clock, driver disabled |  | 7 |  | mA |
+| LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V) | LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V) | LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V) | LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V) | LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V) | LINEAR REGULATOR (+12V OUT PIN -ONLY WHEN OPERATING BELOW 24V) |
+| V 12VOUT | See section on power supply require- ments. | 10.8 | 11.5 | 12.2 | V |
+| DIGITAL PINS | DIGITAL PINS | DIGITAL PINS | DIGITAL PINS | DIGITAL PINS | DIGITAL PINS |
+| V IL | Input logic level low |  |  | 0.3 x V +3.3V | V |
+| V IH | Input logic level high | 0.7 x V +3.3V |  |  | V |
+| V IN_HYST | Input logic level hysteresis |  | 0.1 x V +3.3V |  | V |
+| V OL | Output low voltage, I OUT_LO = 2mA |  |  | 0.2 | V |
+| V OH | Output high voltage, I OUT_HI = -2mA | V +3.3V - 0.2 |  |  | V |
+| I LEAK | Input leakage current | -10 |  | 10 | µ A |
+| AIN, TEMP | AIN, TEMP | AIN, TEMP | AIN, TEMP | AIN, TEMP | AIN, TEMP |
+| V I | Input voltage range | 0 |  | 3.3 | V |
+|  | Resolution |  | 12 |  | bits |
+| GATE DRIVER | GATE DRIVER | GATE DRIVER | GATE DRIVER | GATE DRIVER | GATE DRIVER |
+| R ONL | R DS_ON Low-Side Off-State Driver |  | 1.0 | 1.6 | Ω |
+| R ONH | R DS_ON High-Side Off-State Driver |  | 1.3 | 2.0 | Ω |
+| I SLPONLS0_2V | Low-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 0 |  | 400 |  | mA |
+| I SLPONLS2_2V | Low-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 2 |  | 800 |  | mA |
+| I SLPONLS3_2V | Low-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 3 |  | 1200 |  | mA |
+| I SLPOFFLS0_4V | Low-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 0 |  | 600 |  | mA |
 
 <!-- image -->
 
-| I SLPOFFLS2_4V                            | Low-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 2                                        |              | 1200          |      | mA   |
-|-------------------------------------------|-------------------------------------------------------------------------------------------------------------------|--------------|---------------|------|------|
-| I SLPOFFLS3_4V                            | Low-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 3                                        |              | 1800          |      | mA   |
-| I SLPONHS0_2V                             | High-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 0                                        |              | 400           |      | mA   |
-| I SLPONHS2_2V                             | High-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 2                                        |              | 800           |      | mA   |
-| I SLPONHS3_2V                             | High-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 3                                        |              | 1200          |      | mA   |
-| I SLPOFFHS0_4V                            | High-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 0                                       |              | 600           |      | mA   |
-| I SLPOFFHS2_4V                            | High-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 2                                       |              | 1200          |      | mA   |
-| I SLPOFFHS3_4V                            | High-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 3                                       |              | 1800          |      | mA   |
-| t BBM0                                    | MinimumEffective BBMTime,Individual LS and HS signals (Singleline = 0)                                            | 30           | 50            | 70   | ns   |
-| t DLY                                     | Propagation Delay Time, Time from LS/HS Input signal change to start of driver output change                      | 65           | 85            | 110  | ns   |
-| t DLY_MATCH                               | Propagation Delay Matching, Individual LS and HS signals (Singleline = 0)                                         |              |               | 10   | ns   |
-| V CP                                      | Charge Pump Output Voltage                                                                                        | V 12VOUT - 2 | V 12VOUT - 1  |      | V    |
-| V VCP - V VM                              | Charge Pump Voltage Threshold for Un- dervoltage Detection, rising, using inter- nal 5V regulator voltage         | 4.5          | 5.5           | 6.5  | V    |
-| f CP                                      | Charge Pump Frequency                                                                                             |              | 1/32 f CLKOSC |      | Hz   |
-| GATE DRIVER INTERNAL CLOCK                | GATE DRIVER INTERNAL CLOCK                                                                                        |              |               |      |      |
-| f CLKOSC                                  | T J = -50°C                                                                                                       |              | 23.4          |      | MHz  |
-| f CLKOSC                                  | T J = 50°C                                                                                                        | 23.0         | 24.0          | 26.0 | MHz  |
-| f CLKOSC                                  | T J = 150°C                                                                                                       |              | 24.2          |      | MHz  |
-| SHORT DETECTION (VS CONNECTS TO VM INSIDE | SHORT DETECTION (VS CONNECTS TO VM INSIDE                                                                         | TMCM-1690)   |               |      |      |
-| t SD0                                     | Short-to-GND Detection Delay, FILT_ISENSE = 0, S2xx_LEVEL = 6, shortdelay = 0                                     | 0.5          | 0.85          | 1.1  | µ s  |
-| t SD1                                     | Short-to-GND Detection Delay, shortde- lay = 1                                                                    | 1.1          | 1.6           | 2.2  | µ s  |
-| V BM                                      | Short Detection Level S2VS , Measure- ment includes drop in case of bottom shunt current sensing, S2VS_LEVEL = 15 | 1.4          | 1.56          | 1.72 | V    |
+| I SLPOFFLS2_4V | Low-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 2 |  | 1200 |  | mA |
+| - | - | - | - | - | - |
+| I SLPOFFLS3_4V | Low-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 3 |  | 1800 |  | mA |
+| I SLPONHS0_2V | High-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 0 |  | 400 |  | mA |
+| I SLPONHS2_2V | High-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 2 |  | 800 |  | mA |
+| I SLPONHS3_2V | High-Side Gate Driver Current, Turning on, at V GS = 2V, DRIVESTRENGTH = 3 |  | 1200 |  | mA |
+| I SLPOFFHS0_4V | High-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 0 |  | 600 |  | mA |
+| I SLPOFFHS2_4V | High-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 2 |  | 1200 |  | mA |
+| I SLPOFFHS3_4V | High-Side Gate Driver Current, Turning off, at V GS = 4V, DRIVESTRENGTH = 3 |  | 1800 |  | mA |
+| t BBM0 | MinimumEffective BBMTime,Individual LS and HS signals (Singleline = 0) | 30 | 50 | 70 | ns |
+| t DLY | Propagation Delay Time, Time from LS/HS Input signal change to start of driver output change | 65 | 85 | 110 | ns |
+| t DLY_MATCH | Propagation Delay Matching, Individual LS and HS signals (Singleline = 0) |  |  | 10 | ns |
+| V CP | Charge Pump Output Voltage | V 12VOUT - 2 | V 12VOUT - 1 |  | V |
+| V VCP - V VM | Charge Pump Voltage Threshold for Un- dervoltage Detection, rising, using inter- nal 5V regulator voltage | 4.5 | 5.5 | 6.5 | V |
+| f CP | Charge Pump Frequency |  | 1/32 f CLKOSC |  | Hz |
+| GATE DRIVER INTERNAL CLOCK | GATE DRIVER INTERNAL CLOCK |  |  |  |  |
+| f CLKOSC | T J = -50°C |  | 23.4 |  | MHz |
+| f CLKOSC | T J = 50°C | 23.0 | 24.0 | 26.0 | MHz |
+| f CLKOSC | T J = 150°C |  | 24.2 |  | MHz |
+| SHORT DETECTION (VS CONNECTS TO VM INSIDE | SHORT DETECTION (VS CONNECTS TO VM INSIDE | TMCM-1690) |  |  |  |
+| t SD0 | Short-to-GND Detection Delay, FILT_ISENSE = 0, S2xx_LEVEL = 6, shortdelay = 0 | 0.5 | 0.85 | 1.1 | µ s |
+| t SD1 | Short-to-GND Detection Delay, shortde- lay = 1 | 1.1 | 1.6 | 2.2 | µ s |
+| V BM | Short Detection Level S2VS , Measure- ment includes drop in case of bottom shunt current sensing, S2VS_LEVEL = 15 | 1.4 | 1.56 | 1.72 | V |
 
 <!-- image -->
 
-| V BM                 | Short Detection Level S2VS, Measure- ment includes drop in case of bottom shunt current sensing, S2VS_LEVEL = 6   | 0.550   | 0.625   | 0.700   | V   |
-|----------------------|-------------------------------------------------------------------------------------------------------------------|---------|---------|---------|-----|
-| V VS - V BM          | S2G_LEVEL = 15, VM < 52V                                                                                          | 1.30    | 1.56    | 1.85    | V   |
-| V VS - V BM          | S2G_LEVEL = 15, VM < 60V                                                                                          | 1.00    |         |         | V   |
-| V VS - V BM          | S2G_LEVEL = 6, VM < 52V                                                                                           | 0.460   | 0.625   | 0.850   | V   |
-| V VS - V BM          | S2G_LEVEL = 6, VM < 60V                                                                                           | 0.200   |         |         | V   |
-| CURRENT SENSE INPUTS | CURRENT SENSE INPUTS                                                                                              |         |         |         |     |
-| V CM                 | Input common-mode range                                                                                           | -0.3    |         | 65      | V   |
-| V SENSE              | Input differential voltage range                                                                                  | -0.165  |         | 0.165   | V   |
-|                      | Nominal gain                                                                                                      |         | 10      |         | V/V |
+| V BM | Short Detection Level S2VS, Measure- ment includes drop in case of bottom shunt current sensing, S2VS_LEVEL = 6 | 0.550 | 0.625 | 0.700 | V |
+| - | - | - | - | - | - |
+| V VS - V BM | S2G_LEVEL = 15, VM < 52V | 1.30 | 1.56 | 1.85 | V |
+| V VS - V BM | S2G_LEVEL = 15, VM < 60V | 1.00 |  |  | V |
+| V VS - V BM | S2G_LEVEL = 6, VM < 52V | 0.460 | 0.625 | 0.850 | V |
+| V VS - V BM | S2G_LEVEL = 6, VM < 60V | 0.200 |  |  | V |
+| CURRENT SENSE INPUTS | CURRENT SENSE INPUTS |  |  |  |  |
+| V CM | Input common-mode range | -0.3 |  | 65 | V |
+| V SENSE | Input differential voltage range | -0.165 |  | 0.165 | V |
+|  | Nominal gain |  | 10 |  | V/V |
 
 Table 5: General Operational Ratings of the Module
 
@@ -583,28 +583,28 @@ Table 5: General Operational Ratings of the Module
 
 ## 11 Figures Index
 
-| 1   | Board Dimensions and Pin Positions                                                                                           | 5    | 10   | Ringing of Output                                              | (Green)                         | and        |    |
-|-----|------------------------------------------------------------------------------------------------------------------------------|------|------|----------------------------------------------------------------|---------------------------------|------------|----|
-| 2   | . Pin Dimensions and Recommended Pad Size . . . . . . . . . . . . . . . . .                                                  | 5    |      | Gate Voltages (Yellow, DRVSTRENGTH = 0 . . .                   | Blue) . . . . .                 | with . . . | 15 |
-| 3   | TMCM-1690-CoE Pinout (Top View) . . TMCM-1690-CoE System                                                                     | 6 10 | 11   | Ringing of Output Gate Voltages (Yellow, DRVSTRENGTH = 2 . . . | (Green) Blue) . . . . .         | and with   | 15 |
-| 4 5 | Architecture                                                                                                                 | 12   |      |                                                                |                                 | . . .      |    |
-| 6   | Protection of AIN for Higher Voltage Control . . . . . . . . . . . . . . . . . . Power Supply Con/uniFB01gurations . . . . . | 11   | 12   | Ringing of Output                                              | (Green)                         | and        |    |
-| 7   | Miller Charge Determines Switching Slope . . . . . . . . . . . . . . . . . . .                                               |      |      | Gate Voltages (Yellow, DRVSTRENGTH = 3 . . .                   | Blue) . . . . .                 | with . . . | 16 |
-|     | Slopes, Miller Plateau, and Blanking                                                                                         | 13   | 13   | Bridge Design Example                                          | . . . . . .                     | . . .      | 16 |
-| 8   | Time . . . . . . . . . . . . . . . . . . . .                                                                                 | 13   | 14   |                                                                | Bottom Shunt Current Sense . .  | . . .      | 18 |
-|     | Bridge Protection Options and Power                                                                                          |      | 15   |                                                                | Thermistor Implementation . . . | . . .      | 19 |
-| 9   | Routing Ringing Mitigation . . . . . . .                                                                                     | 15   | 16   |                                                                | Short Detection (U/V/W Outputs) | . . .      | 20 |
+| 1 | Board Dimensions and Pin Positions | 5 | 10 | Ringing of Output | (Green) | and |  |
+| - | - | - | - | - | - | - | - |
+| 2 | . Pin Dimensions and Recommended Pad Size . . . . . . . . . . . . . . . . . | 5 |  | Gate Voltages (Yellow, DRVSTRENGTH = 0 . . . | Blue) . . . . . | with . . . | 15 |
+| 3 | TMCM-1690-CoE Pinout (Top View) . . TMCM-1690-CoE System | 6 10 | 11 | Ringing of Output Gate Voltages (Yellow, DRVSTRENGTH = 2 . . . | (Green) Blue) . . . . . | and with | 15 |
+| 4 5 | Architecture | 12 |  |  |  | . . . |  |
+| 6 | Protection of AIN for Higher Voltage Control . . . . . . . . . . . . . . . . . . Power Supply Con/uniFB01gurations . . . . . | 11 | 12 | Ringing of Output | (Green) | and |  |
+| 7 | Miller Charge Determines Switching Slope . . . . . . . . . . . . . . . . . . . |  |  | Gate Voltages (Yellow, DRVSTRENGTH = 3 . . . | Blue) . . . . . | with . . . | 16 |
+|  | Slopes, Miller Plateau, and Blanking | 13 | 13 | Bridge Design Example | . . . . . . | . . . | 16 |
+| 8 | Time . . . . . . . . . . . . . . . . . . . . | 13 | 14 |  | Bottom Shunt Current Sense . . | . . . | 18 |
+|  | Bridge Protection Options and Power |  | 15 |  | Thermistor Implementation . . . | . . . | 19 |
+| 9 | Routing Ringing Mitigation . . . . . . . | 15 | 16 |  | Short Detection (U/V/W Outputs) | . . . | 20 |
 
 <!-- image -->
 
 ## 12 Tables Index
 
-| 1 TMCM-1690-CoE Order Codes         | 4 5 General Operational Ratings of the          |
-|-------------------------------------|-------------------------------------------------|
-| 2 Pin Assignments TMCM-1690-CoE     | 9 Module . . . . . . . . . . . . . . . . . . 25 |
-| 3 MOSFETMillerChargevs. DRVSTRENGTH | 6 Hardware Revision . . . . . . . . . . . 30    |
-| Setting and Gate Resistor R G       | 14 7 Document Revision . . . . . . . . . . . 30 |
-| 4 Absolute Maximum Ratings .        | 22                                              |
+| 1 TMCM-1690-CoE Order Codes | 4 5 General Operational Ratings of the |
+| - | - |
+| 2 Pin Assignments TMCM-1690-CoE | 9 Module . . . . . . . . . . . . . . . . . . 25 |
+| 3 MOSFETMillerChargevs. DRVSTRENGTH | 6 Hardware Revision . . . . . . . . . . . 30 |
+| Setting and Gate Resistor R G | 14 7 Document Revision . . . . . . . . . . . 30 |
+| 4 Absolute Maximum Ratings . | 22 |
 
 <!-- image -->
 
@@ -664,17 +664,17 @@ This product documentation is related and/or associated with additional tool kit
 
 Table 6: Hardware Revision
 
-| Version   | Date   | Description             |
-|-----------|--------|-------------------------|
-| V1.00     | 12/23  | Initial release version |
+| Version | Date | Description |
+| - | - | - |
+| V1.00 | 12/23 | Initial release version |
 
 ## 14.2 Document Revision
 
-|   Version | Date   | Description                                                                                            |
-|-----------|--------|--------------------------------------------------------------------------------------------------------|
-|         0 | 12/23  | Initial release version                                                                                |
-|         1 | 04/24  | Order codes updated Section "Current Sensing Resistors" updated Figure 6 and Figure 8 quality improved |
-|         2 | 07/24  | Simpli/uniFB01ed block diagram improved                                                                |
+| Version | Date | Description |
+| - | - | - |
+| 0 | 12/23 | Initial release version |
+| 1 | 04/24 | Order codes updated Section "Current Sensing Resistors" updated Figure 6 and Figure 8 quality improved |
+| 2 | 07/24 | Simpli/uniFB01ed block diagram improved |
 
 Table 7: Document Revision
 

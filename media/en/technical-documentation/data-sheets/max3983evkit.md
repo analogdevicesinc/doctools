@@ -5,26 +5,26 @@ The  MAX3983  evaluation  kit  (EV  Kit)  is  an  assembled demonstration board 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Component List
 
-| DESIGNATION              |   QTY | DESCRIPTION                                       |
-|--------------------------|-------|---------------------------------------------------|
-| C1-C32, C35- C44         |    42 | 0.01 µ F ± 5% ceramic capacitors (0402)           |
-| C33                      |     1 | 33 µ F tantalum capacitor                         |
-| C34, C45, C46, C49       |     4 | 0.1 µ F ± 5% ceramic capacitors (0402)            |
-| C47, C48, C50, C51       |     4 | Not Installed                                     |
-| J1-J18                   |    18 | SMA connectors, edge mount                        |
-| JP1, JP2, JP8, JP9, JP12 |     5 | 2-pin headers, 0.1in centers                      |
-| JP3                      |     1 | 3-pin header, 0.1in centers                       |
-| JP5                      |     1 | 3-pin + 1-pin header, 0.1in centers               |
-| JP10, JP11               |     2 | Not Installed                                     |
-| L1                       |     1 | 4.7 µ H Inductor Coilcraft DS1608C-472            |
-| P1                       |     1 | 4x IB Connector FCI 58369- 111120 or 58369-112110 |
-| R1-R8                    |     8 | 4.7k Ω ± 5% resistors (0402)                      |
-| R10 - R18                |     9 | Not Installed                                     |
-| TP1-TP11                 |    11 | Test points Digi-Key 5000K-ND                     |
-| U1                       |     1 | MAX3983UGK 68-QFN*                                |
-| U2                       |     1 | OR Gate Fairchild NC7S32P5X SC70                  |
-| None                     |       | MAX3983 evaluation circuit board, rev A           |
-| None                     |       | MAX3983 data sheet                                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C32, C35- C44 | 42 | 0.01 µ F ± 5% ceramic capacitors (0402) |
+| C33 | 1 | 33 µ F tantalum capacitor |
+| C34, C45, C46, C49 | 4 | 0.1 µ F ± 5% ceramic capacitors (0402) |
+| C47, C48, C50, C51 | 4 | Not Installed |
+| J1-J18 | 18 | SMA connectors, edge mount |
+| JP1, JP2, JP8, JP9, JP12 | 5 | 2-pin headers, 0.1in centers |
+| JP3 | 1 | 3-pin header, 0.1in centers |
+| JP5 | 1 | 3-pin + 1-pin header, 0.1in centers |
+| JP10, JP11 | 2 | Not Installed |
+| L1 | 1 | 4.7 µ H Inductor Coilcraft DS1608C-472 |
+| P1 | 1 | 4x IB Connector FCI 58369- 111120 or 58369-112110 |
+| R1-R8 | 8 | 4.7k Ω ± 5% resistors (0402) |
+| R10 - R18 | 9 | Not Installed |
+| TP1-TP11 | 11 | Test points Digi-Key 5000K-ND |
+| U1 | 1 | MAX3983UGK 68-QFN* |
+| U2 | 1 | OR Gate Fairchild NC7S32P5X SC70 |
+| None |  | MAX3983 evaluation circuit board, rev A |
+| None |  | MAX3983 data sheet |
 
 * Note :  U1  has  an  exposed  pad  which  requires  it  to  be solder  attached  to  the  circuit  board  to  insure  proper functionality of the part.
 
@@ -38,18 +38,18 @@ The  MAX3983  evaluation  kit  (EV  Kit)  is  an  assembled demonstration board 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_ Ordering Information
 
-| PART          | TEMP. RANGE      | IC PACKAGE   |
-|---------------|------------------|--------------|
-| MAX3983 EVKIT | 0 ° C to +85 ° C | 68 QFN       |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3983 EVKIT | 0 ° C to +85 ° C | 68 QFN |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-448-1943 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Digi-Key   | 218-681-6674 | 218-681-3380 |
-| Murata     | 770-436-1300 | 770-436-3030 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Digi-Key | 218-681-6674 | 218-681-3380 |
+| Murata | 770-436-1300 | 770-436-3030 |
 
 Note: Please  indicate  that  you  are  using  the  MAX3983 when ordering from these suppliers.
 
@@ -78,25 +78,25 @@ Features
 
 ## Jumper Descriptions
 
-| NAME            | TYPE                 | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                          |
-|-----------------|----------------------|------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TX_PE1 (JP1)    | 2-pin header         | OPEN             | Enables most-significant bit of TX pre-emphasis control                                                                                                                              |
-| TX_PE1 (JP1)    | 2-pin header         | SHUNT (GND)      | Disables most-significant bit of TX pre-emphasis control                                                                                                                             |
-| TX_PE0 (JP12)   | 2-pin header         | OPEN             | Enables least-significant bit of TX pre-emphasis control                                                                                                                             |
-| TX_PE0 (JP12)   | 2-pin header         | SHUNT (GND)      | Disables least-significant bit of TX pre-emphasis control                                                                                                                            |
-| RX_PE (JP8)     | 2-pin header         | OPEN             | Sets RX pre-emphasis to 6dB                                                                                                                                                          |
-| RX_PE (JP8)     | 2-pin header         | SHUNT (GND)      | Sets RX pre-emphasis to 3dB                                                                                                                                                          |
-| LOOPBACK (JP9)  | 2-pin header         | OPEN             | Enables loopback from TX_IN[1:4] to RX_OUT[1:4]                                                                                                                                      |
-| LOOPBACK (JP9)  | 2-pin header         | SHUNT (GND)      | Disables loopback                                                                                                                                                                    |
-| PULLUP (JP2)    | 2-pin header         | OPEN             | Allows external voltage (3.0V to 5.5V) applied at V PULLUP pin as SD resistor pullup voltage                                                                                         |
-| PULLUP (JP2)    | 2-pin header         | SHUNT (V CC )    | Sets Vcc as the SD resistor pullup voltage                                                                                                                                           |
-| TX_ENABLE (JP3) | 3-pin header         | OPEN             | Enables the TX section of the MAX3983                                                                                                                                                |
-| TX_ENABLE (JP3) | 3-pin header         | TX_AUTO_EN       | Enables auto-detection in the TX section, when EV board is set up in the Auto-Detect configuration. See Auto-Detect Configuration in Detailed Description.                           |
-| TX_ENABLE (JP3) | 3-pin header         | TX_DISABLE       | Disables the TX section of the MAX3983                                                                                                                                               |
-| RX_ENABLE (JP5) | 3-pin + 1-pin header | OPEN             | Enables the RX section of the MAX3983                                                                                                                                                |
-| RX_ENABLE (JP5) | 3-pin + 1-pin header | RX_AUTO_EN       | Enables auto-detection in the RX section when EV board is set up in the Auto-Detect configuration. See Auto-Detect Configuration in Detailed Description.                            |
-| RX_ENABLE (JP5) | 3-pin + 1-pin header | RX_DISABLE       | Disables the RX section of the MAX3983                                                                                                                                               |
-| RX_ENABLE (JP5) | 3-pin + 1-pin header |                  | Sets RX_ENABLE high whenever LOOPBACK or all of RX_SD[1:4] are high when EV board is set up in the Auto-Detect configuration. See Auto-Detect Configuration in Detailed Description. |
+| NAME | TYPE | SHUNT POSITION | DESCRIPTION |
+| - | - | - | - |
+| TX_PE1 (JP1) | 2-pin header | OPEN | Enables most-significant bit of TX pre-emphasis control |
+| TX_PE1 (JP1) | 2-pin header | SHUNT (GND) | Disables most-significant bit of TX pre-emphasis control |
+| TX_PE0 (JP12) | 2-pin header | OPEN | Enables least-significant bit of TX pre-emphasis control |
+| TX_PE0 (JP12) | 2-pin header | SHUNT (GND) | Disables least-significant bit of TX pre-emphasis control |
+| RX_PE (JP8) | 2-pin header | OPEN | Sets RX pre-emphasis to 6dB |
+| RX_PE (JP8) | 2-pin header | SHUNT (GND) | Sets RX pre-emphasis to 3dB |
+| LOOPBACK (JP9) | 2-pin header | OPEN | Enables loopback from TX_IN[1:4] to RX_OUT[1:4] |
+| LOOPBACK (JP9) | 2-pin header | SHUNT (GND) | Disables loopback |
+| PULLUP (JP2) | 2-pin header | OPEN | Allows external voltage (3.0V to 5.5V) applied at V PULLUP pin as SD resistor pullup voltage |
+| PULLUP (JP2) | 2-pin header | SHUNT (V CC ) | Sets Vcc as the SD resistor pullup voltage |
+| TX_ENABLE (JP3) | 3-pin header | OPEN | Enables the TX section of the MAX3983 |
+| TX_ENABLE (JP3) | 3-pin header | TX_AUTO_EN | Enables auto-detection in the TX section, when EV board is set up in the Auto-Detect configuration. See Auto-Detect Configuration in Detailed Description. |
+| TX_ENABLE (JP3) | 3-pin header | TX_DISABLE | Disables the TX section of the MAX3983 |
+| RX_ENABLE (JP5) | 3-pin + 1-pin header | OPEN | Enables the RX section of the MAX3983 |
+| RX_ENABLE (JP5) | 3-pin + 1-pin header | RX_AUTO_EN | Enables auto-detection in the RX section when EV board is set up in the Auto-Detect configuration. See Auto-Detect Configuration in Detailed Description. |
+| RX_ENABLE (JP5) | 3-pin + 1-pin header | RX_DISABLE | Disables the RX section of the MAX3983 |
+| RX_ENABLE (JP5) | 3-pin + 1-pin header |  | Sets RX_ENABLE high whenever LOOPBACK or all of RX_SD[1:4] are high when EV board is set up in the Auto-Detect configuration. See Auto-Detect Configuration in Detailed Description. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

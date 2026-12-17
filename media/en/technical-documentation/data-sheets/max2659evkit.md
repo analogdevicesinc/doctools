@@ -3,14 +3,14 @@
 
 The MAX2659 evaluation kit (EV kit) simplifies evaluation  of  the  MAX2659 GPS/GNSS low-noise amplifier (LNA). The MAX2659 high-gain, LNA is designed for GPS, Galileo, and GLONASS applications. The EV kit enables testing of the device's performance and requires no additional support circuitry. The MAX2659 EV kit is fully assembled with the MAX2659 IC on-board and incorporates input matching components to optimize performance. The EV kit's signal inputs and outputs use SMA connectors to facilitate the connection of RF test equipment.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                            |
-|---------------|-------|------------------------------------------------------------------------|
-| C1            |     1 | 470pF ±10% ceramic capacitor (0402) Murata GRM155R71H471K              |
-| C2, C4        |     2 | 39pF ±5% capacitors (0402) Murata GRM1555C1H390J                       |
-| C3, C5        |     2 | 0.033µF ±10% ceramic capacitors (0402) Murata GRM155R71A333K           |
-| C6            |     1 | 10µF ±10% tantalum capacitor (C case) AVX TAJC106K016                  |
-| C7            |     1 | 0.01µF ±10% ceramic capacitor (0402) Murata GRM155R71C103K             |
-| JU1           |     1 | 1 x 3-pin header, 3in inline header, 100-mil centers Sullins PEC36SAAN |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 470pF ±10% ceramic capacitor (0402) Murata GRM155R71H471K |
+| C2, C4 | 2 | 39pF ±5% capacitors (0402) Murata GRM1555C1H390J |
+| C3, C5 | 2 | 0.033µF ±10% ceramic capacitors (0402) Murata GRM155R71A333K |
+| C6 | 1 | 10µF ±10% tantalum capacitor (C case) AVX TAJC106K016 |
+| C7 | 1 | 0.01µF ±10% ceramic capacitor (0402) Murata GRM155R71C103K |
+| JU1 | 1 | 1 x 3-pin header, 3in inline header, 100-mil centers Sullins PEC36SAAN |
 
 <!-- image -->
 
@@ -24,29 +24,29 @@ The MAX2659 evaluation kit (EV kit) simplifies evaluation  of  the  MAX2659 GPS/
 
 ## Ordering Information
 
-| PART          | TEMP RANGE     | IC PACKAGE   |
-|---------------|----------------|--------------|
-| MAX2659EVKIT+ | -40°C to +85°C | 6 µDFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2659EVKIT+ | -40°C to +85°C | 6 µDFN |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| JU2, JU3      |     2 | PC mini-red test points Keystone 5000                         |
-| L1            |     1 | 6.8nH ±5% inductor (0402) Murata LQW15AN6N8H00                |
-| P1, P2        |     2 | SMA edge-mount connectors, round contact Johnson 142-0701-801 |
-| P3            |     0 | Not installed                                                 |
-| R1, R2        |     2 | 0 Ω ±5% resistors (0402)                                      |
-| R4            |     1 | 10k Ω ±5% resistor (0402)                                     |
-| U1            |     1 | MAX2659ELT+ GPS LNA (6-pin µDFN, 1.5mm x 1mm x 0.75mm)        |
-| -             |     1 | PCB: MAX2659 Evaluation Kit+                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JU2, JU3 | 2 | PC mini-red test points Keystone 5000 |
+| L1 | 1 | 6.8nH ±5% inductor (0402) Murata LQW15AN6N8H00 |
+| P1, P2 | 2 | SMA edge-mount connectors, round contact Johnson 142-0701-801 |
+| P3 | 0 | Not installed |
+| R1, R2 | 2 | 0 Ω ±5% resistors (0402) |
+| R4 | 1 | 10k Ω ±5% resistor (0402) |
+| U1 | 1 | MAX2659ELT+ GPS LNA (6-pin µDFN, 1.5mm x 1mm x 0.75mm) |
+| - | 1 | PCB: MAX2659 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE         |
-|-----------------------|--------------|-----------------|
-| AVX Corp.             | 843-946-0238 | www.avxcorp.com |
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com  |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corp. | 843-946-0238 | www.avxcorp.com |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
 
 Note: Indicate that you are using the MAX2659 when contacting these component suppliers.
 

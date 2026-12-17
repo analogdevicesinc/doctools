@@ -54,14 +54,14 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 Table 1. Default Jumper Settings
 
-| JUMPER     | DEFAULT SHUNT POSITION   | FUNCTION                                     |
-|------------|--------------------------|----------------------------------------------|
-| JU1_EN1    | Pins 2-3                 | Enable for VOUT1                             |
-| JU2_EN2    | Pins 2-3                 | Enable for VOUT2                             |
-| JU3_FSYNC  | Pins 2-3                 | Mode selection between skip enabled and FPWM |
-| JU4_PGOOD1 | Installed                | Connect PGOOD1 to BIAS by pullup resistor    |
-| JU5_PGOOD2 | Installed                | Connect PGOOD2 to BIAS by pullup resistor    |
-| JU6_EXTVCC | Pins 1-2                 | Connect EXTVCC to VOUT1, VOUT2, orAGND       |
+| JUMPER | DEFAULT SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1_EN1 | Pins 2-3 | Enable for VOUT1 |
+| JU2_EN2 | Pins 2-3 | Enable for VOUT2 |
+| JU3_FSYNC | Pins 2-3 | Mode selection between skip enabled and FPWM |
+| JU4_PGOOD1 | Installed | Connect PGOOD1 to BIAS by pullup resistor |
+| JU5_PGOOD2 | Installed | Connect PGOOD2 to BIAS by pullup resistor |
+| JU6_EXTVCC | Pins 1-2 | Connect EXTVCC to VOUT1, VOUT2, orAGND |
 
 Note: For 3-pin connectors, pin 1 is denoted by a silkscreen triangle.
 
@@ -109,19 +109,19 @@ Order MAX20034HFEVKIT# to evaluate 2.2MHz operation. Order  MAX20034EVKIT#  to  
 
 ## Table 2. Component Selections
 
-| COMPONENT   | f SW = 2.2MHz   | f SW = 400kHz   |
-|-------------|-----------------|-----------------|
-| C10/C28     | 820pF           | 1500pF          |
-| C12/C26     | 2pF             | 2pF             |
-| L1/L3       | 2.2µH           | 4.7µH           |
-| R9/R20      | 51.1kΩ          | 24.9kΩ          |
-| R19         | 12kΩ            | 73.2kΩ          |
+| COMPONENT | f SW = 2.2MHz | f SW = 400kHz |
+| - | - | - |
+| C10/C28 | 820pF | 1500pF |
+| C12/C26 | 2pF | 2pF |
+| L1/L3 | 2.2µH | 4.7µH |
+| R9/R20 | 51.1kΩ | 24.9kΩ |
+| R19 | 12kΩ | 73.2kΩ |
 
 ## Ordering Information
 
-| PART             | TYPE   | f SW   |
-|------------------|--------|--------|
-| MAX20034EVKIT#   | EV Kit | 400kHz |
+| PART | TYPE | f SW |
+| - | - | - |
+| MAX20034EVKIT# | EV Kit | 400kHz |
 | MAX20034HFEVKIT# | EV Kit | 2.2MHz |
 
 #Denotes RoHS compliant.
@@ -132,38 +132,38 @@ Order MAX20034HFEVKIT# to evaluate 2.2MHz operation. Order  MAX20034EVKIT#  to  
 
 ## MAX20034 EV Kit Bill of Materials
 
-| PART                                            |   QTY | DESCRIPTION                                                                                                                                                 | MFG PART #                                |
-|-------------------------------------------------|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------------------------------------|
-| C1, C2, C30, C32                                |     4 | CAPACITOR; SMT (1210); CERAMIC; 47UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                      | MURATA, GRM32ER71A476KE15                 |
-| C3, C5, C29, C31, C37-C40                       |     8 | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                   | TDK, C1005C0G1H101G050                    |
-| C4, C33                                         |     2 | CAPACITOR; SMT (1210); CERAMIC; 47UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                      | MURATA, GRM32ER71A476KE15                 |
-| C6, C7, C20, C35, C36                           |     5 | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF ; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                                                           | TDK, CGA5L3X7R1H475K160AB                 |
-| C8, C13, C23, C34                               |     4 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                  | TDK, CGA2B3X7R1H104K; C1005X7R1H104K050BB |
-| C10, C28                                        |     2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 820PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                   | MURATA, GRM1555C1H821GA01                 |
-| C11, C16                                        |     2 | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                                                            | TDK, CGA6P3X7R1H475K                      |
-| C12, C26                                        |     2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 2PF; 50V; TOL=0.1PF; TG=-55 DEGC TO +125 DEGC; TC=C0G                                                                  | TDK, C1005C0G1H020B050                    |
-| C17                                             |     1 | CAPACITOR; SMT (CASE_D); ALUMINUM-ELECTROLYTIC; 47UF; 50V; TOL=20%; TG=-55 DEGC TO +105 DEGC; AUTO                                                          | PANASONIC, EEE-FT1H470AP                  |
-| C18                                             |     1 | CAPACITOR; SMT (1206); CERAMIC CHIP; 6.8UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                  | TDK, C1206C685K4RAC; C3216X7R1C685K160AC  |
-| C21                                             |     1 | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                                                  | MURATA, GRM188R71A225KE15; CL10B225KP8NNN |
-| D2, D3                                          |     2 | DIODE; SCH; SCHOTTKY DIODE; SMT (SOD-323); PIV=30V; IF=0.2A                                                                                                 | ON SEMICONDUCTOR, BAT54H                  |
-| JU1_EN1, JU2_EN2, JU3_FSYNC                     |     3 | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS                                                                                            | SAMTEC, TSW-103-07-T-S                    |
-| JU4_PGOOD1, JU5_PGOOD2                          |     2 | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC                                                                     | SAMTEC, TSW-102-07-T-S                    |
-| JU6_EXTVCC                                      |     1 | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS                                                                           | SAMTEC, TSW-104-07-L-S                    |
-| L1, L3                                          |     2 | EVKIT PART-INDUCTOR; SMT; SHIELDED; 2.2UH; TOL=+/-20%; 12A; NOTE: ALTERNATE FOOTPRINT IS CAPABLE TO HOST IHLP- 4040DZ-01; IHLP-2525CZ-L7 AND XAL50XX SERIES | VISHAY DALE, IHLP4040DZER2R2M01           |
-| L2                                              |     1 | INDUCTOR; SMT (1206); FERRITE-BEAD; 1000; TOL=+/-25%; 1A                                                                                                    | FAIR-RITE, 2512061027Y1                   |
-| PGND, PGND1, PGND2, VBATT, VBATTF, VOUT1, VOUT2 |     7 | EVK KIT PARTS; MAXIM PAD; NO WIRE TO BE SOLDERED ON THE MAXIMPAD                                                                                            | MAXIMPAD                                  |
-| Q1, Q2, Q3, Q4                                  |     4 | TRAN; POWER MOSFET; SINGLE N-CHANNEL; NCH; SO-8FL; PD- (55W); I-(87A); V-(40V)                                                                              | ON SEMICONDUCTOR, NVMFS5C456NLT1G         |
-| R1, R6, R12, R13, R22, R27                      |     6 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM                                                                                                         | VISHAY DALE, CRCW04020000Z0EDHP           |
-| R2, R3, R7, R25, R26, R29, R31, R34             |     8 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM                                                                                                         | VISHAY DALE, CRCW04020000Z0EDHP           |
-| R4, R24, R28, R30                               |     4 | RESISTOR; 0402; 20 OHM; 1%; 0.063W, THICK FILM                                                                                                              | VISHAY DALE, CRCW040220R0FK               |
-| R5, R23                                         |     2 | RESISTOR; 1206; 0.015 OHM; 1%; 100PPM; 0.5W; THICK FILM                                                                                                     | LRC-LRF1206LF-01-R015F                    |
-| R9, R14, R15, R20                               |     4 | RESISTOR; 0402; 51.1K OHM; 1%; 100PPM; 0.063W; THICK FILM                                                                                                   | VISHAY DALE, CRCW040251K1FK               |
-| R10, R11, R17, R18                              |     4 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM                                                                                                         | VISHAY DALE, CRCW06030000Z0               |
-| R16                                             |     1 | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                       | VISHAY DALE, CRCW0402100KFK               |
-| R19                                             |     1 | RESISTOR; 0402; 12.1K; 1%; 100PPM; 0.0625W; THICK FILM                                                                                                      | VISHAY DALE, CRCW040212K1FK               |
-| TP_FSYNC, TP_PGOOD1, TP_PGOOD2                  |     3 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; NOT FOR COLD TEST                                                                                        | KEYSTONE, 5010                            |
-| U1                                              |     1 | EVKIT PART-IC; AUTOMOTIVE START-STOP POWER SUPPLY; QFN28-EP; PACKAGE CODE: T2855Y-5C MAX20034ATIR/VY+                                                       | MAX20034                                  |
-| -                                               |     1 | PCB: MAX20034EVKIT                                                                                                                                          | MAX20034                                  |
+| PART | QTY | DESCRIPTION | MFG PART # |
+| - | - | - | - |
+| C1, C2, C30, C32 | 4 | CAPACITOR; SMT (1210); CERAMIC; 47UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | MURATA, GRM32ER71A476KE15 |
+| C3, C5, C29, C31, C37-C40 | 8 | CAPACITOR; SMT (0402); CERAMIC CHIP; 100PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G | TDK, C1005C0G1H101G050 |
+| C4, C33 | 2 | CAPACITOR; SMT (1210); CERAMIC; 47UF; 10V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | MURATA, GRM32ER71A476KE15 |
+| C6, C7, C20, C35, C36 | 5 | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF ; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO | TDK, CGA5L3X7R1H475K160AB |
+| C8, C13, C23, C34 | 4 | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK, CGA2B3X7R1H104K; C1005X7R1H104K050BB |
+| C10, C28 | 2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 820PF; 50V; TOL=2%; TG=-55 DEGC TO +125 DEGC; TC=C0G | MURATA, GRM1555C1H821GA01 |
+| C11, C16 | 2 | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO | TDK, CGA6P3X7R1H475K |
+| C12, C26 | 2 | CAPACITOR; SMT (0402); CERAMIC CHIP; 2PF; 50V; TOL=0.1PF; TG=-55 DEGC TO +125 DEGC; TC=C0G | TDK, C1005C0G1H020B050 |
+| C17 | 1 | CAPACITOR; SMT (CASE_D); ALUMINUM-ELECTROLYTIC; 47UF; 50V; TOL=20%; TG=-55 DEGC TO +105 DEGC; AUTO | PANASONIC, EEE-FT1H470AP |
+| C18 | 1 | CAPACITOR; SMT (1206); CERAMIC CHIP; 6.8UF; 16V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK, C1206C685K4RAC; C3216X7R1C685K160AC |
+| C21 | 1 | CAPACITOR; SMT (0603); CERAMIC CHIP; 2.2UF; 10V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | MURATA, GRM188R71A225KE15; CL10B225KP8NNN |
+| D2, D3 | 2 | DIODE; SCH; SCHOTTKY DIODE; SMT (SOD-323); PIV=30V; IF=0.2A | ON SEMICONDUCTOR, BAT54H |
+| JU1_EN1, JU2_EN2, JU3_FSYNC | 3 | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS | SAMTEC, TSW-103-07-T-S |
+| JU4_PGOOD1, JU5_PGOOD2 | 2 | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 2PINS; -55 DEGC TO +105 DEGC | SAMTEC, TSW-102-07-T-S |
+| JU6_EXTVCC | 1 | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS | SAMTEC, TSW-104-07-L-S |
+| L1, L3 | 2 | EVKIT PART-INDUCTOR; SMT; SHIELDED; 2.2UH; TOL=+/-20%; 12A; NOTE: ALTERNATE FOOTPRINT IS CAPABLE TO HOST IHLP- 4040DZ-01; IHLP-2525CZ-L7 AND XAL50XX SERIES | VISHAY DALE, IHLP4040DZER2R2M01 |
+| L2 | 1 | INDUCTOR; SMT (1206); FERRITE-BEAD; 1000; TOL=+/-25%; 1A | FAIR-RITE, 2512061027Y1 |
+| PGND, PGND1, PGND2, VBATT, VBATTF, VOUT1, VOUT2 | 7 | EVK KIT PARTS; MAXIM PAD; NO WIRE TO BE SOLDERED ON THE MAXIMPAD | MAXIMPAD |
+| Q1, Q2, Q3, Q4 | 4 | TRAN; POWER MOSFET; SINGLE N-CHANNEL; NCH; SO-8FL; PD- (55W); I-(87A); V-(40V) | ON SEMICONDUCTOR, NVMFS5C456NLT1G |
+| R1, R6, R12, R13, R22, R27 | 6 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM | VISHAY DALE, CRCW04020000Z0EDHP |
+| R2, R3, R7, R25, R26, R29, R31, R34 | 8 | RESISTOR; 0402; 0 OHM; 0%; JUMPER; 0.2W; THICK FILM | VISHAY DALE, CRCW04020000Z0EDHP |
+| R4, R24, R28, R30 | 4 | RESISTOR; 0402; 20 OHM; 1%; 0.063W, THICK FILM | VISHAY DALE, CRCW040220R0FK |
+| R5, R23 | 2 | RESISTOR; 1206; 0.015 OHM; 1%; 100PPM; 0.5W; THICK FILM | LRC-LRF1206LF-01-R015F |
+| R9, R14, R15, R20 | 4 | RESISTOR; 0402; 51.1K OHM; 1%; 100PPM; 0.063W; THICK FILM | VISHAY DALE, CRCW040251K1FK |
+| R10, R11, R17, R18 | 4 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.1W; THICK FILM | VISHAY DALE, CRCW06030000Z0 |
+| R16 | 1 | RESISTOR; 0402; 100K; 1%; 100PPM; 0.0625W; THICK FILM | VISHAY DALE, CRCW0402100KFK |
+| R19 | 1 | RESISTOR; 0402; 12.1K; 1%; 100PPM; 0.0625W; THICK FILM | VISHAY DALE, CRCW040212K1FK |
+| TP_FSYNC, TP_PGOOD1, TP_PGOOD2 | 3 | TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE; NOT FOR COLD TEST | KEYSTONE, 5010 |
+| U1 | 1 | EVKIT PART-IC; AUTOMOTIVE START-STOP POWER SUPPLY; QFN28-EP; PACKAGE CODE: T2855Y-5C MAX20034ATIR/VY+ | MAX20034 |
+| - | 1 | PCB: MAX20034EVKIT | MAX20034 |
 
 │
 
@@ -209,9 +209,9 @@ MAX20034 EV Kit Component Placement Guide-Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 11/17           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/17 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

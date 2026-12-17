@@ -17,18 +17,18 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## MAX9850 EV System
 
-| PART          |   QTY | DESCRIPTION                              |
-|---------------|-------|------------------------------------------|
-| MAX9850EVKIT# |     1 | MAX9850 EV kit                           |
-| CMOD232+      |     1 | SMBus/I 2 C interface board              |
-| AC Adapter    |     1 | 9VDC at 200mA (powers the CMOD232 board) |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX9850EVKIT# | 1 | MAX9850 EV kit |
+| CMOD232+ | 1 | SMBus/I 2 C interface board |
+| AC Adapter | 1 | 9VDC at 200mA (powers the CMOD232 board) |
 
 ## MAX9850 EV Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 220µF ±20%, 6.3V tantalum capacitors (C-case) AVX TPSC227M006R0070 or AVX TPSC227M006R0100 |
-| C3, C4        |     0 | Not installed, capacitors (C-case)                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 220µF ±20%, 6.3V tantalum capacitors (C-case) AVX TPSC227M006R0070 or AVX TPSC227M006R0100 |
+| C3, C4 | 0 | Not installed, capacitors (C-case) |
 
 ## Features
 
@@ -44,10 +44,10 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART             | TEMP RANGE   | IC PACKAGE   | I 2 C INTERFACE TYPE   |
-|------------------|--------------|--------------|------------------------|
-| MAX9850EVKIT #   | 0°C to +70°C | 28 TQFN      | Not included           |
-| MAX9850EVCMOD2 # | 0°C to +70°C | 28 TQFN      | CMOD232                |
+| PART | TEMP RANGE | IC PACKAGE | I 2 C INTERFACE TYPE |
+| - | - | - | - |
+| MAX9850EVKIT # | 0°C to +70°C | 28 TQFN | Not included |
+| MAX9850EVCMOD2 # | 0°C to +70°C | 28 TQFN | CMOD232 |
 
 #Denotes RoHS compliant.
 
@@ -57,13 +57,13 @@ Note: The CMOD232 board is required to interface the EV kit to the computer when
 
 ## MAX9850 EV Kit (continued)
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                       |
-|--------------------------------------|-------|-------------------------------------------------------------------|
-| C5-C8                                |     4 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M  |
-| C9-C12, C15- C23, C30, C31, C37, C43 |    17 | 1.0µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M |
-| C13                                  |     1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M  |
-| C14                                  |     1 | 0.47µF ±20%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C474M  |
-| C24-C29, C35, C44, C45               |     9 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5-C8 | 4 | 10µF ±20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C9-C12, C15- C23, C30, C31, C37, C43 | 17 | 1.0µF ±20%, 6.3V X5R ceramic capacitors (0402) TDK C1005X5R0J105M |
+| C13 | 1 | 2.2µF ±20%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225M |
+| C14 | 1 | 0.47µF ±20%, 16V X7R ceramic capacitor (0603) TDK C1608X7R1C474M |
+| C24-C29, C35, C44, C45 | 9 | 0.1µF ±20%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104M |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -73,32 +73,32 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component Lists (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| R11           |     1 | 3.01 k Ω ±1% resistor (0603)                                                                    |
-| R14           |     0 | Not installed, resistor-short (PC trace) (1206)                                                 |
-| R15           |     1 | 4.7 k Ω ±5% resistor (0603)                                                                     |
-| SW1           |     0 | Not installed                                                                                   |
-| U1            |     1 | Stereo audio DAC (28 TQFN) Maxi m MAX9850ETI+                                                   |
-| U2            |     1 | 192 k Hz digital audio receiver (28 TSSOP) Cirrus Logic CS8416-CZZ                              |
-| U3            |     1 | Level translator (10 µMAX ® ) Maxi m MAX1840EUB+                                                |
-| U4            |     1 | 16-bit, dual-supply bus transceiver (48 TSSOP) Texas Instru m ents SN74AVCAH164245GR            |
-| U5            |     1 | Dual/triple voltage m icroprocessor supervisor (5 SC70) (Top Mar k : AFS) Maxi m MAX6736XKTGD3+ |
-| U6, U7        |     2 | 2:1 noninverting m ultiplexers (6 SC70) Fairchild Se m i NC7SV157P6X_NL (Top Mar k : VF7)       |
-| U8            |     1 | Sch m itt trigger buffer (5 SC70) Fairchild Se m i NC7SV17P5X_NL (Top Mar k : V17)              |
-| Y1            |     1 | Low-jitter crystal cloc k oscillator CTS Frequency Controls CB3LV-3C-12.0000-T                  |
-| -             |     3 | Shunts                                                                                          |
-| -             |     1 | PCB: MAX9850 Evaluation Kit#                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R11 | 1 | 3.01 k Ω ±1% resistor (0603) |
+| R14 | 0 | Not installed, resistor-short (PC trace) (1206) |
+| R15 | 1 | 4.7 k Ω ±5% resistor (0603) |
+| SW1 | 0 | Not installed |
+| U1 | 1 | Stereo audio DAC (28 TQFN) Maxi m MAX9850ETI+ |
+| U2 | 1 | 192 k Hz digital audio receiver (28 TSSOP) Cirrus Logic CS8416-CZZ |
+| U3 | 1 | Level translator (10 µMAX ® ) Maxi m MAX1840EUB+ |
+| U4 | 1 | 16-bit, dual-supply bus transceiver (48 TSSOP) Texas Instru m ents SN74AVCAH164245GR |
+| U5 | 1 | Dual/triple voltage m icroprocessor supervisor (5 SC70) (Top Mar k : AFS) Maxi m MAX6736XKTGD3+ |
+| U6, U7 | 2 | 2:1 noninverting m ultiplexers (6 SC70) Fairchild Se m i NC7SV157P6X_NL (Top Mar k : VF7) |
+| U8 | 1 | Sch m itt trigger buffer (5 SC70) Fairchild Se m i NC7SV17P5X_NL (Top Mar k : V17) |
+| Y1 | 1 | Low-jitter crystal cloc k oscillator CTS Frequency Controls CB3LV-3C-12.0000-T |
+| - | 3 | Shunts |
+| - | 1 | PCB: MAX9850 Evaluation Kit# |
 
 #Denotes RoHS co m pliant.
 
 ## Component Suppliers
 
-| SUPPLIER        | PHONE        | FAX          | WEBSITE               |
-|-----------------|--------------|--------------|-----------------------|
-| AVX Corp.       | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Coilcraft, Inc. | 847-639-6400 | 847-639-1469 | www.coilcraft.com     |
-| TDK Corp.       | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX Corp. | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Coilcraft, Inc. | 847-639-6400 | 847-639-1469 | www.coilcraft.com |
+| TDK Corp. | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9850 when contacting these co m ponent suppliers.
 
@@ -106,40 +106,40 @@ Note: Indicate that you are using the MAX9850 when contacting these co m ponent 
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                       |
-|------------------------------|-------|-------------------------------------------------------------------|
-| C32, C33, C34, C36, C38, C39 |     6 | 0.01µF ±5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J  |
-| C40                          |     1 | 0.022µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K |
-| C41                          |     1 | 1000pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H102J   |
-| C42                          |     0 | Not installed (0603)                                              |
-| J1                           |     1 | 2 x 10 right-angle female receptacle                              |
-| J2                           |     1 | Digital audio optical receiver Toshiba TORX147L                   |
-| J3, J5                       |     2 | Phono jacks, red                                                  |
-| J4, J6                       |     2 | Phono jacks, white                                                |
-| J7                           |     1 | Phono jack, yellow                                                |
-| J8                           |     1 | Switched stereo headphone jack (3.5mm dia)                        |
-| J9                           |     1 | SMA PC-mount connector                                            |
-| J10                          |     1 | 8-pin header                                                      |
-| JU1                          |     1 | Dual-row 6-pin header                                             |
-| JU2                          |     1 | 2-pin header                                                      |
-| JU3                          |     1 | 3-pin header                                                      |
-| L1                           |     1 | 3.3µH ±10%, 270mA inductor (1812) Coilcraft 1812CS-332XKL         |
-| L2                           |     1 | 47µH ±10%, 200mA inductor (1812) Coilcraft 1812LS-473XKL          |
-| R1, R2, R3, R13              |     4 | 1k ±5% resistors (0603)                                           |
-| R4                           |     1 | 47k ±5% resistor (0603)                                           |
-| R5                           |     1 | 75 ±5% resistor (0603)                                            |
-| R6, R7, R8, R12              |     0 | Not installed, resistors (0603)                                   |
-| R9, R10                      |     2 | 1k ±5% resistors (0402)                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C32, C33, C34, C36, C38, C39 | 6 | 0.01µF ±5%, 25V C0G ceramic capacitors (0603) TDK C1608C0G1E103J |
+| C40 | 1 | 0.022µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E223K |
+| C41 | 1 | 1000pF ±5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H102J |
+| C42 | 0 | Not installed (0603) |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| J2 | 1 | Digital audio optical receiver Toshiba TORX147L |
+| J3, J5 | 2 | Phono jacks, red |
+| J4, J6 | 2 | Phono jacks, white |
+| J7 | 1 | Phono jack, yellow |
+| J8 | 1 | Switched stereo headphone jack (3.5mm dia) |
+| J9 | 1 | SMA PC-mount connector |
+| J10 | 1 | 8-pin header |
+| JU1 | 1 | Dual-row 6-pin header |
+| JU2 | 1 | 2-pin header |
+| JU3 | 1 | 3-pin header |
+| L1 | 1 | 3.3µH ±10%, 270mA inductor (1812) Coilcraft 1812CS-332XKL |
+| L2 | 1 | 47µH ±10%, 200mA inductor (1812) Coilcraft 1812LS-473XKL |
+| R1, R2, R3, R13 | 4 | 1k ±5% resistors (0603) |
+| R4 | 1 | 47k ±5% resistor (0603) |
+| R5 | 1 | 75 ±5% resistor (0603) |
+| R6, R7, R8, R12 | 0 | Not installed, resistors (0603) |
+| R9, R10 | 2 | 1k ±5% resistors (0402) |
 
 ## MAX9850 Evaluation System/Evaluation Kit
 
 ## MAX9850 EV Kit Files
 
-| FILE        | DESCRIPTION                                |
-|-------------|--------------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | INSTALL.EXE | Installs the EV kit files on your computer |
-| MAX9850.EXE | Application program                        |
-| UNINST.INI  | Uninstalls the EV kit software             |
+| MAX9850.EXE | Application program |
+| UNINST.INI | Uninstalls the EV kit software |
 
 ## Quick Start
 
@@ -246,8 +246,8 @@ Headphone volume can be adjusted in dB increments by adjusting the Volume Contro
 
 Additional headphone control is also provided through the Headphone Features box. Slew Rate Control is controlled through the respective check and drop-
 
-| Master Clock: 11.294 MHz   | Internal Clock: 11.294 MHz   | Charge Pump Clock = 666.7 kHz   |
-|----------------------------|------------------------------|---------------------------------|
+| Master Clock: 11.294 MHz | Internal Clock: 11.294 MHz | Charge Pump Clock = 666.7 kHz |
+| - | - | - |
 
 <!-- image -->
 
@@ -443,19 +443,19 @@ To simulate a pair of headphones being inserted into the headphone jack J8, remo
 
 *Default Configuration: JU1 (1-2)
 
-| SHUNT POSITION   | MAX9850 ADDRESS PIN   | MAX9850 ADDRESS   | MAX9850 ADDRESS   |
-|------------------|-----------------------|-------------------|-------------------|
-| SHUNT POSITION   | MAX9850 ADDRESS PIN   | BINARY            | HEXADECIMAL       |
-| 1-2*             | GND                   | 0010 000Y         | 0x20h             |
-| 3-4              | AV DD                 | 0010 001Y         | 0x22h             |
-| 5-6              | SDA                   | 0010 011Y         | 0x26h             |
+| SHUNT POSITION | MAX9850 ADDRESS PIN | MAX9850 ADDRESS | MAX9850 ADDRESS |
+| - | - | - | - |
+| SHUNT POSITION | MAX9850 ADDRESS PIN | BINARY | HEXADECIMAL |
+| 1-2* | GND | 0010 000Y | 0x20h |
+| 3-4 | AV DD | 0010 001Y | 0x22h |
+| 5-6 | SDA | 0010 011Y | 0x26h |
 
 ## Table 2. Manual Headphones Sense Control (JU2)
 
-| SHUNT POSITION   | DESCRIPTION                                                              |
-|------------------|--------------------------------------------------------------------------|
-| Installed*       | MAX9850 EVKIT headphone sense controlled by the insertion of headphones. |
-| Not Installed    | MAX9850 EVKIT headphone sense switch forced open.                        |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed* | MAX9850 EVKIT headphone sense controlled by the insertion of headphones. |
+| Not Installed | MAX9850 EVKIT headphone sense switch forced open. |
 
 *Default Configuration: JU2 (Installed)
 
@@ -463,10 +463,10 @@ To simulate a pair of headphones being inserted into the headphone jack J8, remo
 
 *Default Configuration: JU3 (1-2)
 
-| SHUNT POSITION   | DESCRIPTION                                                                                                     |
-|------------------|-----------------------------------------------------------------------------------------------------------------|
-| 1-2*             | GPIO pin pulled up to 3.3V. Monitor GPIO signal at the GPIO pad.                                                |
-| 2-3              | GPIO pin left open. Connect a pullup resistor to the desired voltage. Monitor GPIO signal at the GPIO_OPEN pad. |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | GPIO pin pulled up to 3.3V. Monitor GPIO signal at the GPIO pad. |
+| 2-3 | GPIO pin left open. Connect a pullup resistor to the desired voltage. Monitor GPIO signal at the GPIO_OPEN pad. |
 
 If  the  on-board digital receiver IC is to be used with an alternative I 2 C interface, connect a 3.3V power supply between the VMOD and GND pads on the MAX9850 EV kit. The I 2 C address of the digital receiver is fixed at 0x28.
 
@@ -578,8 +578,8 @@ Figure 21. MAX9850 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                 | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------------------------|-----------------|
-|                 3 | 3/09            | Updated Component List and Figures 15a-21 . | 1, 2, 3, 15-21  |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 3 | 3/09 | Updated Component List and Figures 15a-21 . | 1, 2, 3, 15-21 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.

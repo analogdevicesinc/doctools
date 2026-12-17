@@ -5,15 +5,15 @@ The MAX1744 evaluation kit (EV kit) provides a selectable  3.3V  or  5V  output 
 
 This EV kit is a fully assembled and tested circuit board. It can also be used to evaluate the MAX1745, which has an adjustable output voltage, by selecting feedback resistors R2 and R3.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 120µF, 63V electrolytic capacitors Sanyo 63MV120GX                                                                                                         |
-| C3            |     1 | 220µF, 10V tantalum capacitor AVX TPSE227M010R0100 or Sprague 593D227X0010E 2W                                                                             |
-| C4, C5        |     2 | 4.7µF, 16V tantalum capacitors Sprague 595D475X0016A 2B                                                                                                    |
-| C6            |     1 | 0.1µF ceramic capacitor (1206)                                                                                                                             |
-| C7            |     1 | 0.47µF ceramic capacitor (1206)                                                                                                                            |
-| D1            |     1 | 2A, 60V Schottky diode Nihon EC21QS06 or Central Semiconductor CMSH2-60                                                                                    |
-| L1            |     1 | 22µH inductor Sumida CDRH104R-220MC (shielded), Sumida CDRH124- 220MC (shielded), Coilcraft DO3316P-223 (unshielded), or Coiltronics UP2B-220 (unshielded) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 120µF, 63V electrolytic capacitors Sanyo 63MV120GX |
+| C3 | 1 | 220µF, 10V tantalum capacitor AVX TPSE227M010R0100 or Sprague 593D227X0010E 2W |
+| C4, C5 | 2 | 4.7µF, 16V tantalum capacitors Sprague 595D475X0016A 2B |
+| C6 | 1 | 0.1µF ceramic capacitor (1206) |
+| C7 | 1 | 0.47µF ceramic capacitor (1206) |
+| D1 | 1 | 2A, 60V Schottky diode Nihon EC21QS06 or Central Semiconductor CMSH2-60 |
+| L1 | 1 | 22µH inductor Sumida CDRH104R-220MC (shielded), Sumida CDRH124- 220MC (shielded), Coilcraft DO3316P-223 (unshielded), or Coiltronics UP2B-220 (unshielded) |
 
 <!-- image -->
 
@@ -32,25 +32,25 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | IC PACKAGE   |
-|--------------|---------------|--------------|
-| MAX1744EVKIT | 0°C to +70°C  | 10 µMAX      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1744EVKIT | 0°C to +70°C | 10 µMAX |
 
 Note: To evaluate the MAX1745, request a MAX1745EUB free sample with the MAX1744EVKIT.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                          |
-|---------------|-------|----------------------------------------------------------------------|
-| P1            |     1 | 60V P-channel MOSFET Fairchild NDS9407                               |
-| R1            |     1 | 0.033 Ω ± 1% resistor (2010) Dale WSL-2010-R033F or IRC LR2010-R033F |
-| R2, R3        |     0 | Not installed                                                        |
-| U1            |     1 | MAX1744EUB (10-pin µMAX)                                             |
-| JU1, JU2      |     2 | 3-pin headers                                                        |
-| None          |     2 | Shunts                                                               |
-| None          |     1 | MAX1744/MAX1745 PC board                                             |
-| None          |     1 | MAX1744/MAX1745 data sheet                                           |
-| None          |     1 | MAX1744 EV kit data sheet                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P1 | 1 | 60V P-channel MOSFET Fairchild NDS9407 |
+| R1 | 1 | 0.033 Ω ± 1% resistor (2010) Dale WSL-2010-R033F or IRC LR2010-R033F |
+| R2, R3 | 0 | Not installed |
+| U1 | 1 | MAX1744EUB (10-pin µMAX) |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts |
+| None | 1 | MAX1744/MAX1745 PC board |
+| None | 1 | MAX1744/MAX1745 data sheet |
+| None | 1 | MAX1744 EV kit data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -73,17 +73,17 @@ The MAX1744 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Table 1. Jumper JU1 Functions (Shutdown Mode)
 
-| SHUNT LOCATION   | SHDN PIN         | OUTPUT VOLTAGE           |
-|------------------|------------------|--------------------------|
-| 1 and 2          | Connected to VL  | MAX1744 enabled          |
-| 2 and 3          | Connected to GND | Shutdown mode, V OUT = 0 |
+| SHUNT LOCATION | SHDN PIN | OUTPUT VOLTAGE |
+| - | - | - |
+| 1 and 2 | Connected to VL | MAX1744 enabled |
+| 2 and 3 | Connected to GND | Shutdown mode, V OUT = 0 |
 
 ## Table 2. Jumper JU2 Functions (Output Voltage Selection)
 
-| SHUNT LOCATION   | 3 /5 PIN         | OUTPUT VOLTAGE   |
-|------------------|------------------|------------------|
-| 1 and 2          | Connected to VL  | V OUT = 5V       |
-| 2 and 3          | Connected to GND | V OUT = 3.3V     |
+| SHUNT LOCATION | 3 /5 PIN | OUTPUT VOLTAGE |
+| - | - | - |
+| 1 and 2 | Connected to VL | V OUT = 5V |
+| 2 and 3 | Connected to GND | V OUT = 3.3V |
 
 ## Detailed Description Evaluating Other Output Voltages
 
@@ -91,19 +91,19 @@ To generate output voltages other than 3.3V or 5V, replace the MAX1744 with the 
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
-| AVX                   | 803-946-0690 | 803-626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
 | Central Semiconductor | 516-435-1110 | 516-435-1824 |
-| Coilcraft             | 708-639-6400 | 708-639-1469 |
-| Coiltronics           | 561-241-7876 | 561-241-9339 |
-| Dale-Vishay           | 402-564-3131 | 402-563-6418 |
-| Fairchild             | 408-721-2181 | 408-721-1635 |
-| IRC                   | 361-992-7900 | 361-992-3377 |
-| Nihon                 | 847-843-7500 | 847-843-2798 |
-| Sanyo                 | 619-661-6835 | 619-661-1055 |
-| Sprague               | 603-224-1961 | 603-224-1430 |
-| Sumida                | 708-956-0666 | 708-956-0702 |
+| Coilcraft | 708-639-6400 | 708-639-1469 |
+| Coiltronics | 561-241-7876 | 561-241-9339 |
+| Dale-Vishay | 402-564-3131 | 402-563-6418 |
+| Fairchild | 408-721-2181 | 408-721-1635 |
+| IRC | 361-992-7900 | 361-992-3377 |
+| Nihon | 847-843-7500 | 847-843-2798 |
+| Sanyo | 619-661-6835 | 619-661-1055 |
+| Sprague | 603-224-1961 | 603-224-1430 |
+| Sumida | 708-956-0666 | 708-956-0702 |
 
 Note: Please indicate that you are using the MAX1744/MAX1745 when contacting these component suppliers.
 

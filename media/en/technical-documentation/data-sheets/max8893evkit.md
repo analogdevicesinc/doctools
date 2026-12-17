@@ -29,25 +29,25 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8893EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                                                  |
-|--------------------|-------|----------------------------------------------------------------------------------------------------------------------------------------------|
-| C1, C2, C3, C5-C10 |     9 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K Taiyo Yuden JMK107BJ225KA Murata GRM188R60J225K                         |
-| C11                |     1 | 1 F F Q 10% 16V X7R ceramic capacitor (0603) TDK C1608X7R1C105KB                                                                             |
-| C4                 |     1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C104K or 0.1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J104K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3, C5-C10 | 9 | 2.2 F F Q 10%, 6.3V X5R ceramic capacitors (0603) TDK C1608X5R0J225K Taiyo Yuden JMK107BJ225KA Murata GRM188R60J225K |
+| C11 | 1 | 1 F F Q 10% 16V X7R ceramic capacitor (0603) TDK C1608X7R1C105KB |
+| C4 | 1 | 0.1 F F Q 10%, 16V X7R ceramic capacitor (0402) TDK C1005X7R1C104K or 0.1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J104K |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                           |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------------------------------------|
-| D1            |     1 | Red LED Panasonic LNJ208R8ARA                                                                                                                         |
-| J1            |     1 | 2 x 10 right-angle receptacle Methode M65S-R220-11-01W                                                                                                |
-| JU1-JU8       |     8 | 3-pin headers, 0.1in centers Sullins PEC36SAAN                                                                                                        |
-| L1            |     1 | 2.2 F H Q 20% inductor TDK VLF3012ST-2R2M1R4, 72m I , 1.4A (2.8mm x 3mm) or 2.2 F H Q 30% inductor TDK VLCF4028T-2R2N1R9-2, 43m I , 1.94A (4mm x 4mm) |
-| L2-L7         |     0 | Not installed chip inductors-PCB trace short (0603)                                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D1 | 1 | Red LED Panasonic LNJ208R8ARA |
+| J1 | 1 | 2 x 10 right-angle receptacle Methode M65S-R220-11-01W |
+| JU1-JU8 | 8 | 3-pin headers, 0.1in centers Sullins PEC36SAAN |
+| L1 | 1 | 2.2 F H Q 20% inductor TDK VLF3012ST-2R2M1R4, 72m I , 1.4A (2.8mm x 3mm) or 2.2 F H Q 30% inductor TDK VLCF4028T-2R2N1R9-2, 43m I , 1.94A (4mm x 4mm) |
+| L2-L7 | 0 | Not installed chip inductors-PCB trace short (0603) |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim's website at www.maximintegrated.com.
 
@@ -55,45 +55,45 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                  |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------|
-| P1            |     1 | USB type-B right-angle PC-mount receptacle FCI 61729-0010BLF Assmann Electronics AU-Y1007-R Molex 67068-9000 |
-| P2, P3        |     2 | USB type-A right-angle PC-mount receptacle Assmann Electronics AU-Y1006-R Molex 67643-3911                   |
-| Q1            |     1 | Dual n-channel MOSFET (6 SSOT) Fairchild FDC6305N                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| P1 | 1 | USB type-B right-angle PC-mount receptacle FCI 61729-0010BLF Assmann Electronics AU-Y1007-R Molex 67068-9000 |
+| P2, P3 | 2 | USB type-A right-angle PC-mount receptacle Assmann Electronics AU-Y1006-R Molex 67643-3911 |
+| Q1 | 1 | Dual n-channel MOSFET (6 SSOT) Fairchild FDC6305N |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                       |
-|---------------|-------|---------------------------------------------------|
-| Q2            |     1 | Dual p-channel MOSFET (6 SSOT) Fairchild FDC6312P |
-| R1, R2        |     2 | 2.2k I Q 5% resistors (0402)                      |
-| R3, R4        |     2 | 10k I Q 5% resistors (0603)                       |
-| R5            |     1 | 270 I Q 5% resistor (0603)                        |
-| U1            |     1 | Power-management IC (30 WLP) Maxim MAX8893CEWV+   |
-| -             |     8 | Shunts Sullins STC02SYAN                          |
-| -             |     1 | PCB: MAX8893 EVKIT+                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Q2 | 1 | Dual p-channel MOSFET (6 SSOT) Fairchild FDC6312P |
+| R1, R2 | 2 | 2.2k I Q 5% resistors (0402) |
+| R3, R4 | 2 | 10k I Q 5% resistors (0603) |
+| R5 | 1 | 270 I Q 5% resistor (0603) |
+| U1 | 1 | Power-management IC (30 WLP) Maxim MAX8893CEWV+ |
+| - | 8 | Shunts Sullins STC02SYAN |
+| - | 1 | PCB: MAX8893 EVKIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Assmann Electronic                     | 480-897-7001 | www.assmann.com             |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Molex                                  | 800-786-6539 | www.molex.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Assmann Electronic | 480-897-7001 | www.assmann.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Molex | 800-786-6539 | www.molex.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp                         | 800-344-2112 | www.panasonic.com           |
-| Sullins Electronics Corp.              | 760-744-0125 | www.sullinselectronics.com  |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Panasonic Corp | 800-344-2112 | www.panasonic.com |
+| Sullins Electronics Corp. | 760-744-0125 | www.sullinselectronics.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8893C when contacting these component suppliers.
 
 ## MAX8893 EV Kit Files
 
-| FILE                    | DESCRIPTION                                |
-|-------------------------|--------------------------------------------|
-| INSTALL.EXE             | Installs the EV kit files on your computer |
-| MAX8893.EXE             | Application program                        |
-| UNINST.INI              | Uninstalls the EV kit software             |
-| TROUBLESHOOTING_USB.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX8893.EXE | Application program |
+| UNINST.INI | Uninstalls the EV kit software |
+| TROUBLESHOOTING_USB.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -136,17 +136,17 @@ Note: The MAX8893A/MAX8893B LDOs have a different default output voltage. Refer 
 
 Table 1. MAX8893 EV Kit Jumper Setting (JU1-JU8)
 
-| JUMPER   | SHUNT POSITION                                  | SHUNT POSITION                                 |
-|----------|-------------------------------------------------|------------------------------------------------|
-| JUMPER   | 1-2                                             | 2-3                                            |
-| JU1      | Enable LDO1                                     | Disable LDO1*                                  |
-| JU2      | Enable LDO2                                     | Disable LDO2*                                  |
-| JU3      | Enable LDO3                                     | Disable LDO3*                                  |
-| JU4      | Enable LDO4 and LDO5                            | Disable LDO4 and LDO5*                         |
-| JU5      | Enable VBUCK                                    | Disable VBUCK*                                 |
-| JU6      | Enable load switch                              | Disable load switch*                           |
-| JU7      | Disable USB switch*                             | Enable USB switch                              |
-| JU8      | COM1 and COM2 connected to NO1 and NO2 (P1-P3)* | COM1 and COM2 connected to NC1 and NC2 (P1-P2) |
+| JUMPER | SHUNT POSITION | SHUNT POSITION |
+| - | - | - |
+| JUMPER | 1-2 | 2-3 |
+| JU1 | Enable LDO1 | Disable LDO1* |
+| JU2 | Enable LDO2 | Disable LDO2* |
+| JU3 | Enable LDO3 | Disable LDO3* |
+| JU4 | Enable LDO4 and LDO5 | Disable LDO4 and LDO5* |
+| JU5 | Enable VBUCK | Disable VBUCK* |
+| JU6 | Enable load switch | Disable load switch* |
+| JU7 | Disable USB switch* | Enable USB switch |
+| JU8 | COM1 and COM2 connected to NO1 and NO2 (P1-P3)* | COM1 and COM2 connected to NC1 and NC2 (P1-P2) |
 
 ## MAX8893 Evaluation Kit
 
@@ -238,10 +238,10 @@ Evaluating the MAX8893A and MAX8893B To evaluate the MAX8893A or MAX8893B, caref
 
 ## Table 2. Relay Operation (JU8)
 
-| SHUNT POSITION   | CB PIN            | DESCRIPTION                                             |
-|------------------|-------------------|---------------------------------------------------------|
-| 1-2*             | Connected to BATT | P1 USB bus voltage (V1) routed to USB port P3 (V3 = V1) |
-| 2-3*             | Connected to GND  | P1 USB bus voltage (V1) routed to USB port P2 (V2 = V1) |
+| SHUNT POSITION | CB PIN | DESCRIPTION |
+| - | - | - |
+| 1-2* | Connected to BATT | P1 USB bus voltage (V1) routed to USB port P3 (V3 = V1) |
+| 2-3* | Connected to GND | P1 USB bus voltage (V1) routed to USB port P2 (V2 = V1) |
 
 ## Evaluates:  MAX8893A/MAX8893B/MAX8893C MAX8893 Evaluation Kit
 

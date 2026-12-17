@@ -11,13 +11,13 @@ The  DS28E36  evaluation  system  (EV  system)  provides the  hardware  and  sof
 
 ## EV System Contents
 
-|   QTY | DESCRIPTION                                                           |
-|-------|-----------------------------------------------------------------------|
-|     5 | Includes five DS28E36BQ+ DeepCover Secure Authenticators (6-pin TDFN) |
-|     5 | DS2476BQ+ DeepCover Secure Coprocessor (6-pin TDFN)                   |
-|     2 | DS9121AQ+ socket boards (6-pin TDFN)                                  |
-|     1 | DS9481P-300# USB-to-I 2 C/1-Wire Adapter                              |
-|     1 | USB Type-A to USB Mini Type-B cable                                   |
+| QTY | DESCRIPTION |
+| - | - |
+| 5 | Includes five DS28E36BQ+ DeepCover Secure Authenticators (6-pin TDFN) |
+| 5 | DS2476BQ+ DeepCover Secure Coprocessor (6-pin TDFN) |
+| 2 | DS9121AQ+ socket boards (6-pin TDFN) |
+| 1 | DS9481P-300# USB-to-I 2 C/1-Wire Adapter |
+| 1 | USB Type-A to USB Mini Type-B cable |
 
 Ordering Information appears at end of data sheet.
 
@@ -184,8 +184,8 @@ Figure 13. DS28E36 EVKIT Developer Software (Note: The light version is similar,
 
 ## Ordering Information
 
-| PART          | TYPE      |
-|---------------|-----------|
+| PART | TYPE |
+| - | - |
 | DS28E36EVKIT# | EV System |
 
 # Denotes RoHS compliant.
@@ -194,38 +194,38 @@ Figure 13. DS28E36 EVKIT Developer Software (Note: The light version is similar,
 
 ## DS9481P-300 Bill of Materials
 
-| Designator                   | Quantity Description                              | Manufacturer                            | Part Number                             |
-|------------------------------|---------------------------------------------------|-----------------------------------------|-----------------------------------------|
-| C1, C2, C4, C7, C9, C11, C12 | 7 1uF Ceramic Capacitor (0402)                    | TDK Corporation                         | C1005X5R0J105M050BB                     |
-| C3, C8, C13                  | 3 0.1uF Ceramic Capacitor (0402)                  | TDK Corporation                         | C1005X5R0J104K050BA                     |
-| C5, C6                       | 2 10pF Ceramic Capacitor (0603)                   | TDK Corporation                         | C1608C0G1H100D080AA                     |
-| C10                          | 1 10pF Ceramic Capacitor (0402)                   | MURATA                                  | GRM1555C1H100J                          |
-| CN1                          | 1 USB Micro B Connector                           | FCI                                     | 10103594-0001LF                         |
-| D1                           | 1 Orange LED (0603)                               | Panasonic                               | LNJ826W83RA                             |
-| FB1, FB2                     | 2 Ferrite (0603)                                  | Murata Electronics North BLM18KG221SN1D | Murata Electronics North BLM18KG221SN1D |
-| J1                           | 1 PMOD Receptacle                                 | Samtec                                  | SSW-106-02-T-S-RA                       |
-| Q1                           | 1 N-Channel MOSFET(SOT-23)                        | Diodes Inc.                             | 2N7002-7                                |
-| Q2                           | 1 P-Channel MOSFET (SOT-23)                       | International Rectifier                 | PMV65XP,215                             |
-| R1                           | 1 10 Ω Resistor (0603)                            | Vishay Dale                             | CRCW060310R0JNEA                        |
-| R2                           | 1 1.5kΩ Resistor (0402)                           | Vishay Dale                             | CRCW04021K50JNED                        |
-| R3, R6, R7                   | 3 100kΩ 1% Resistor (0402)                        | Vishay Dale                             | CRCW0402100KFKED                        |
-| R4                           | 1 32.4kΩ 1% Resistor (0402)                       | Vishay Dale                             | CRCW040232K4FKED                        |
-| R5                           | 1 4.7kΩ Resistor (0402)                           | Panasonic                               | ERJ-2GEJ472X                            |
-| R8                           | 1 1kΩ Resistor (0402)                             | Vishay Dale                             | CRCW04021K00JNED                        |
-| R9                           | 1 2.2kΩ Resistor (0402)                           | Panasonic                               | ERJ-2GEJ222X                            |
-| R10                          | 1 499Ω Resistor (0402)                            | Vishay Dale                             | CRCW0402499RFKED                        |
-| R11                          | 1 4.99Ω 1% 1/8W Resistor (0805)                   | Vishay Dale                             | CRCW08054R99FKEA                        |
-| R12                          | 1 680Ω Resistor (0402)                            | Panasonic                               | ERJ-2GEJ681X                            |
-| R13, R14                     | 2 1.74kΩ Resistor (0402)                          | Panasonic Electronic Co ERJ-2RKF1741X   | Panasonic Electronic Co ERJ-2RKF1741X   |
-| RT1                          | 1 PTC Fuse (1206)                                 | Bourns Inc.                             | MF-NSMF012-2                            |
-| S1                           | 1 Tactile Switch                                  | Omron Electronics Inc                   | B3U-1000P                               |
-| U1                           | 1 Security Token Microcontroller with RTC and USB | Maxim Integrated                        | MAXQ1010-A01+                           |
-| U2                           | 1 High PSRR, Low-Dropout, 150mA Linear Regulator  | Maxim Integrated                        | MAX8891EXK33+                           |
-| U3                           | 1 Dual High-Speed Differential ESD-Protection IC  | Maxim Integrated                        | MAX3207EAUT+                            |
-| U4                           | 1 40ns Single-Supply Comparator                   | Maxim Integrated                        | MAX9140AAXK+                            |
-| U5                           | 1 4 Channel +/- 30kv ESD Protector                | Maxim Integrated                        | MAX13204EALT+                           |
-| X1                           | 1 12MHz Crystal                                   | EPSON                                   | FA-238V 12.0000MB-K3                    |
-| X2                           | 1 Do Not Populate (3.20x1.50mm)                   |                                         |                                         |
+| Designator | Quantity Description | Manufacturer | Part Number |
+| - | - | - | - |
+| C1, C2, C4, C7, C9, C11, C12 | 7 1uF Ceramic Capacitor (0402) | TDK Corporation | C1005X5R0J105M050BB |
+| C3, C8, C13 | 3 0.1uF Ceramic Capacitor (0402) | TDK Corporation | C1005X5R0J104K050BA |
+| C5, C6 | 2 10pF Ceramic Capacitor (0603) | TDK Corporation | C1608C0G1H100D080AA |
+| C10 | 1 10pF Ceramic Capacitor (0402) | MURATA | GRM1555C1H100J |
+| CN1 | 1 USB Micro B Connector | FCI | 10103594-0001LF |
+| D1 | 1 Orange LED (0603) | Panasonic | LNJ826W83RA |
+| FB1, FB2 | 2 Ferrite (0603) | Murata Electronics North BLM18KG221SN1D | Murata Electronics North BLM18KG221SN1D |
+| J1 | 1 PMOD Receptacle | Samtec | SSW-106-02-T-S-RA |
+| Q1 | 1 N-Channel MOSFET(SOT-23) | Diodes Inc. | 2N7002-7 |
+| Q2 | 1 P-Channel MOSFET (SOT-23) | International Rectifier | PMV65XP,215 |
+| R1 | 1 10 Ω Resistor (0603) | Vishay Dale | CRCW060310R0JNEA |
+| R2 | 1 1.5kΩ Resistor (0402) | Vishay Dale | CRCW04021K50JNED |
+| R3, R6, R7 | 3 100kΩ 1% Resistor (0402) | Vishay Dale | CRCW0402100KFKED |
+| R4 | 1 32.4kΩ 1% Resistor (0402) | Vishay Dale | CRCW040232K4FKED |
+| R5 | 1 4.7kΩ Resistor (0402) | Panasonic | ERJ-2GEJ472X |
+| R8 | 1 1kΩ Resistor (0402) | Vishay Dale | CRCW04021K00JNED |
+| R9 | 1 2.2kΩ Resistor (0402) | Panasonic | ERJ-2GEJ222X |
+| R10 | 1 499Ω Resistor (0402) | Vishay Dale | CRCW0402499RFKED |
+| R11 | 1 4.99Ω 1% 1/8W Resistor (0805) | Vishay Dale | CRCW08054R99FKEA |
+| R12 | 1 680Ω Resistor (0402) | Panasonic | ERJ-2GEJ681X |
+| R13, R14 | 2 1.74kΩ Resistor (0402) | Panasonic Electronic Co ERJ-2RKF1741X | Panasonic Electronic Co ERJ-2RKF1741X |
+| RT1 | 1 PTC Fuse (1206) | Bourns Inc. | MF-NSMF012-2 |
+| S1 | 1 Tactile Switch | Omron Electronics Inc | B3U-1000P |
+| U1 | 1 Security Token Microcontroller with RTC and USB | Maxim Integrated | MAXQ1010-A01+ |
+| U2 | 1 High PSRR, Low-Dropout, 150mA Linear Regulator | Maxim Integrated | MAX8891EXK33+ |
+| U3 | 1 Dual High-Speed Differential ESD-Protection IC | Maxim Integrated | MAX3207EAUT+ |
+| U4 | 1 40ns Single-Supply Comparator | Maxim Integrated | MAX9140AAXK+ |
+| U5 | 1 4 Channel +/- 30kv ESD Protector | Maxim Integrated | MAX13204EALT+ |
+| X1 | 1 12MHz Crystal | EPSON | FA-238V 12.0000MB-K3 |
+| X2 | 1 Do Not Populate (3.20x1.50mm) |  |  |
 
 ## DS9481P-300 Schematics
 
@@ -249,21 +249,21 @@ Evaluates: DS28E36 and DS2476
 
 ## DS9121AQ Bill of Materials
 
-| Comment               | Description                                            | Designator                      | Footprint             | LibRef            |   Quantity |
-|-----------------------|--------------------------------------------------------|---------------------------------|-----------------------|-------------------|------------|
-| 0.47uF                |                                                        | C1                              | CAP0603-3D            | CAP               |          1 |
-| GREEN LED             | LED INGAN GREEN CLEAR 0603 SMD                         | D1, D2                          | 0603LED-3DGREEN       | LED               |          2 |
-| PMOD Input            | CONN HEADER FEMALE 6POS .1" GOLD                       | J1                              | SIP6-SOCKET2-LA-3D    | CON6              |          1 |
-| PMOD Output           | CONN HEADER FEMALE 6POS .1" GOLD                       | J2                              | SIP6-HEADER-RA-LH- 3D | CON6              |          1 |
-| I2CPORT (DNP)         | 4 Pin 100mil Female Connector                          | J3                              | SIP4                  | CON4              |          1 |
-| JUMPBLOCK 1           |                                                        | JB1, JB2                        | SIP2SHUNT-3D          | JUMPBLOCK 1       |          2 |
-| JUMPER                | HDR,BRKWAY,.100 3POS VERT,0.318"                       | JP1                             | SIP3SHUNT1-2-3D       | CON3              |          1 |
-| CON2                  |                                                        | JP2                             | SIP2                  | CON2              |          1 |
-| BSS138LT1G            | MOSFET N-CH 50V 200MA SOT-23                           | Q1, Q2                          | 16001-3D              | NCHAN FET         |          2 |
-| 10K                   | RESSMD 1KOHM 1% 1/10W 0603, RESSMD 10KOHM 1%1/10W 0603 | R1, R2, R5, R6                  | 0603-3D               | RESISTOR          |          4 |
-| 3.3k                  | RES 3.3KOHM 1/10W 1%0603 SMD                           | R3, R4                          | 0603-3D               | RESISTOR          |          2 |
-| DNP                   | RESSMD 10KOHM 1% 1/10W 0603                            | R7, R8                          | 0603-3D               | RESISTOR          |          2 |
-| TDFN Socket Supports: | TDFN,3MM,x2,CLAMSHELL,BURNIN U1                        | TDFN,3MM,x2,CLAMSHELL,BURNIN U1 | TDFN3X2BURN           | TDFN Socket 3x3mm |          1 |
+| Comment | Description | Designator | Footprint | LibRef | Quantity |
+| - | - | - | - | - | - |
+| 0.47uF |  | C1 | CAP0603-3D | CAP | 1 |
+| GREEN LED | LED INGAN GREEN CLEAR 0603 SMD | D1, D2 | 0603LED-3DGREEN | LED | 2 |
+| PMOD Input | CONN HEADER FEMALE 6POS .1" GOLD | J1 | SIP6-SOCKET2-LA-3D | CON6 | 1 |
+| PMOD Output | CONN HEADER FEMALE 6POS .1" GOLD | J2 | SIP6-HEADER-RA-LH- 3D | CON6 | 1 |
+| I2CPORT (DNP) | 4 Pin 100mil Female Connector | J3 | SIP4 | CON4 | 1 |
+| JUMPBLOCK 1 |  | JB1, JB2 | SIP2SHUNT-3D | JUMPBLOCK 1 | 2 |
+| JUMPER | HDR,BRKWAY,.100 3POS VERT,0.318" | JP1 | SIP3SHUNT1-2-3D | CON3 | 1 |
+| CON2 |  | JP2 | SIP2 | CON2 | 1 |
+| BSS138LT1G | MOSFET N-CH 50V 200MA SOT-23 | Q1, Q2 | 16001-3D | NCHAN FET | 2 |
+| 10K | RESSMD 1KOHM 1% 1/10W 0603, RESSMD 10KOHM 1%1/10W 0603 | R1, R2, R5, R6 | 0603-3D | RESISTOR | 4 |
+| 3.3k | RES 3.3KOHM 1/10W 1%0603 SMD | R3, R4 | 0603-3D | RESISTOR | 2 |
+| DNP | RESSMD 10KOHM 1% 1/10W 0603 | R7, R8 | 0603-3D | RESISTOR | 2 |
+| TDFN Socket Supports: | TDFN,3MM,x2,CLAMSHELL,BURNIN U1 | TDFN,3MM,x2,CLAMSHELL,BURNIN U1 | TDFN3X2BURN | TDFN Socket 3x3mm | 1 |
 
 ## DS9121AQ Schematics
 
@@ -309,18 +309,18 @@ Evaluates: DS28E36 and DS2476
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                             | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|               0   | 12/17           | Initial release                                                                                                                                                         | -               |
-|               0.1 |                 | Updated broken hyperlinks                                                                                                                                               | 2               |
-|               1   | 5/18            | Updated Recommended Equipment section and Figure 10                                                                                                                     | 2, 5            |
-|               2   | 7/18            | Updated DS9121AQ Bill of Materials and DS9121AQ Schematics                                                                                                              | 11              |
-|               3   | 9/18            | Updated part numbers in Recommended Equipment section and Figure 10 caption                                                                                             | 2, 5            |
-|               4   | 10/18           | Updated General Description , EV System Contents , Recommended Equipment , and Hardware Setup and Driver Installation Quick Start Procedure sections                    | 1, 2, 5         |
-|               5   | 5/19            | Updated Quick Start section                                                                                                                                             | 2               |
-|               6   | 7/19            | Updated part numbers in EV System Contents , Recommended Equipment , and Hardware Setup and Driver Installation Quick Start Procedure sections                          | 1, 2, 5         |
-|               7   | 8/19            | Updated part numbers in EV System Contents , Recommended Equipment , and Hardware Setup and Driver Installation Quick Start Procedure sections, and DS9121AQ Schematics | 1, 2, 5, 11     |
-|               8   | 1/20            | Updated Figure 1, Quick Start , Figure 10, DS9121AQ Bill of Materials , DS9121AQ Schematics , and PCB Layout                                                            | 1, 5, 11-14     |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 12/17 | Initial release | - |
+| 0.1 |  | Updated broken hyperlinks | 2 |
+| 1 | 5/18 | Updated Recommended Equipment section and Figure 10 | 2, 5 |
+| 2 | 7/18 | Updated DS9121AQ Bill of Materials and DS9121AQ Schematics | 11 |
+| 3 | 9/18 | Updated part numbers in Recommended Equipment section and Figure 10 caption | 2, 5 |
+| 4 | 10/18 | Updated General Description , EV System Contents , Recommended Equipment , and Hardware Setup and Driver Installation Quick Start Procedure sections | 1, 2, 5 |
+| 5 | 5/19 | Updated Quick Start section | 2 |
+| 6 | 7/19 | Updated part numbers in EV System Contents , Recommended Equipment , and Hardware Setup and Driver Installation Quick Start Procedure sections | 1, 2, 5 |
+| 7 | 8/19 | Updated part numbers in EV System Contents , Recommended Equipment , and Hardware Setup and Driver Installation Quick Start Procedure sections, and DS9121AQ Schematics | 1, 2, 5, 11 |
+| 8 | 1/20 | Updated Figure 1, Quick Start , Figure 10, DS9121AQ Bill of Materials , DS9121AQ Schematics , and PCB Layout | 1, 5, 11-14 |
 
 <!-- image -->
 

@@ -3,15 +3,15 @@
 
 The MAX8537 evaluation kit (EV kit) is a fully assembled and tested circuit board that demonstrates the MAX8537 dual, out-of-phase, PWM synchronous buck controller. The EV kit is a complete power-management solution for a double-date-rate (DDR) memory supply. It generates the main memory voltage (VDDQ), the tracking sinking/ sourcing termination voltage (VTT), and the reference voltage (VTTR). The EV kit takes a 12V input voltage and converts the voltage down to 2.5V for the VDDQ supply, 1.25V for the VTT supply, and 1.25V for the VTTR reference. The 2.5V (VDDQ) supply is capable of sourcing 20A, the 1.25V (VTT) supply is capable of sinking/sourcing 8A, and VTTR is capable of sinking/sourcing 15mA.
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                                                                      |
-|-----------------------|-------|------------------------------------------------------------------------------------------------------------------|
-| C1, C3, C26, C28, C29 |     5 | 1000µF ± 20%, 25V, 12.5mm x 20mm, aluminum electrolytic capacitors Panasonic EEUFC1E102B Sanyo 25MV1000AX        |
-| C2, C4                |     2 | 10µF ± 20%, 25V X5R (1210) ceramic capacitors Taiyo Yuden TMK325BJ106MM                                          |
-| C5, C6                |     2 | 0.47µF ± 10%, 10V X5R (0603) ceramic capacitors Taiyo Yuden LMK107BJ474KA TDK C1608X5R1A474K                     |
-| C7, C10, C23, C24     |     4 | 0.01µF ± 20%, 50V X7R (0603) ceramic capacitors Kemet C0603C103M5RAC Taiyo Yuden UMK107B103MZ TDK C1608X7R1H103K |
-| C8, C9, C35, C41      |     0 | Not installed (0603)                                                                                             |
-| C11, C30, C31, C32    |     4 | 680µF, 2.5V, 6m Ω , D4-size POSCAPs Sanyo 2R5TPD680M6                                                            |
-| C12, C36              |     2 | 220µF, 4V, 5m Ω , E-size SP-caps Panasonic EEFSE0G221R                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C3, C26, C28, C29 | 5 | 1000µF ± 20%, 25V, 12.5mm x 20mm, aluminum electrolytic capacitors Panasonic EEUFC1E102B Sanyo 25MV1000AX |
+| C2, C4 | 2 | 10µF ± 20%, 25V X5R (1210) ceramic capacitors Taiyo Yuden TMK325BJ106MM |
+| C5, C6 | 2 | 0.47µF ± 10%, 10V X5R (0603) ceramic capacitors Taiyo Yuden LMK107BJ474KA TDK C1608X5R1A474K |
+| C7, C10, C23, C24 | 4 | 0.01µF ± 20%, 50V X7R (0603) ceramic capacitors Kemet C0603C103M5RAC Taiyo Yuden UMK107B103MZ TDK C1608X7R1H103K |
+| C8, C9, C35, C41 | 0 | Not installed (0603) |
+| C11, C30, C31, C32 | 4 | 680µF, 2.5V, 6m Ω , D4-size POSCAPs Sanyo 2R5TPD680M6 |
+| C12, C36 | 2 | 220µF, 4V, 5m Ω , E-size SP-caps Panasonic EEFSE0G221R |
 
 <!-- image -->
 
@@ -30,19 +30,19 @@ The MAX8537 evaluation kit (EV kit) is a fully assembled and tested circuit boar
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX8537EVKIT | 0°C to +70°C | 28 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8537EVKIT | 0°C to +70°C | 28 QSOP |
 
 ## Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                               |
-|--------------------|-------|-----------------------------------------------------------------------------------------------------------|
-| C13                |     1 | 10µF ± 20%, 6.3V X5R (0805) ceramic capacitor Taiyo Yuden JMK212BJ106MG TDK C2012X5R0J106M                |
-| C14                |     1 | 1µF ± 10%, 25V X7R (1206) ceramic capacitor Kemet C1206C105K3RAC Murata GRM31MR71E105K TDK C3216X7R1E105K |
-| C15                |     1 | 1µF ± 10%, 10V X5R (0603) ceramic capacitor Murata GRM188R61A105K TDK C1608X5R1A105K                      |
-| C16                |     1 | 1µF ± 10%, 16V X7R (0805) ceramic capacitor Kemet C0805C105K4RAC Murata GRM21BR71C105K TDK C2012X7R1C105K |
-| C17, C19, C39, C42 |     4 | 1500pF ± 20%, 25V X7R (0603) ceramic capacitors Kemet C0603C152M3RAC                                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C13 | 1 | 10µF ± 20%, 6.3V X5R (0805) ceramic capacitor Taiyo Yuden JMK212BJ106MG TDK C2012X5R0J106M |
+| C14 | 1 | 1µF ± 10%, 25V X7R (1206) ceramic capacitor Kemet C1206C105K3RAC Murata GRM31MR71E105K TDK C3216X7R1E105K |
+| C15 | 1 | 1µF ± 10%, 10V X5R (0603) ceramic capacitor Murata GRM188R61A105K TDK C1608X5R1A105K |
+| C16 | 1 | 1µF ± 10%, 16V X7R (0805) ceramic capacitor Kemet C0805C105K4RAC Murata GRM21BR71C105K TDK C2012X7R1C105K |
+| C17, C19, C39, C42 | 4 | 1500pF ± 20%, 25V X7R (0603) ceramic capacitors Kemet C0603C152M3RAC |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -52,50 +52,50 @@ Maxim Integrated Products
 
 ## MAX8537 Evaluation Kit
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                                |
-|--------------------|-------|------------------------------------------------------------------------------------------------------------|
-| C18                |     1 | 6.8pF ± 5%, 50V C0G (0603) ceramic capacitor Kemet C0603C689M5GAC                                          |
-| C20                |     1 | 39pF ± 5%, 50V C0G (0603) ceramic capacitor Kemet C0603C390M5GAC TDK C1608C0G1H390J                        |
-| C21                |     1 | 3900pF ± 20%, 10V X7R (0603) ceramic capacitor Kemet C0603C392M8RAC                                        |
-| C22                |     1 | 820pF ± 20%, 10V X7R (0603) ceramic capacitor Kemet C0603C821M8RAC                                         |
-| C25                |     1 | 220pF ± 5%, 50V C0G (0603) ceramic capacitor Kemet C0603C221J5GAC Murata GRM1885C1H221J TDK C1608C0G1H221J |
-| C27                |     0 | Not installed, 12.5mm x 20mm                                                                               |
-| C33, C34, C37, C38 |     0 | Not installed, E-size                                                                                      |
-| C40                |     1 | 2200pF ± 20%, 25V X7R (0603) ceramic capacitor Kemet C0603C222M3RAC                                        |
-| D1, D2             |     2 | Schottky diode, 0.1A, 30V SOD-323 Central Semiconductor CMDSH-3 (top mark = S1)                            |
-| JU1-JU4            |     4 | 3-pin headers, 0.1in center                                                                                |
-| JU5, JU6, JU7      |     0 | Not installed, 2-pin headers, 0.1in center                                                                 |
-| L1                 |     1 | 0.9µH, 25A, 1.15m Ω inductor BI Technologies HM73-40R90 TOKO FDH1065-R91M                                  |
-| L2                 |     1 | 0.8µH, 16A, 2.33m Ω inductor Panasonic ETQP3H0R8BFA                                                        |
-| N1                 |     1 | MOSFET, n-channel, 30V, 8.3A, 17m Ω , SO-8 International Rectifier IRF7807V                                |
-| N2, N5             |     0 | Not installed, SO8                                                                                         |
-| N3, N4, N6         |     3 | MOSFETs, n-channel, 30V, 13.6A, 9.5m Ω , SO-8 International Rectifier IRF7821                              |
-| N7, N8             |     2 | MOSFETs, n-channel, 30V, 20A, 4.8m Ω , SO-8 International Rectifier IRF7832                                |
-| Q1                 |     0 | Not installed, SOT223 Fairchild PZT3906                                                                    |
-| R1                 |     0 | Not installed (2512)                                                                                       |
-| R2                 |     1 | 1.69k Ω ± 1% (0603) resistor                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C18 | 1 | 6.8pF ± 5%, 50V C0G (0603) ceramic capacitor Kemet C0603C689M5GAC |
+| C20 | 1 | 39pF ± 5%, 50V C0G (0603) ceramic capacitor Kemet C0603C390M5GAC TDK C1608C0G1H390J |
+| C21 | 1 | 3900pF ± 20%, 10V X7R (0603) ceramic capacitor Kemet C0603C392M8RAC |
+| C22 | 1 | 820pF ± 20%, 10V X7R (0603) ceramic capacitor Kemet C0603C821M8RAC |
+| C25 | 1 | 220pF ± 5%, 50V C0G (0603) ceramic capacitor Kemet C0603C221J5GAC Murata GRM1885C1H221J TDK C1608C0G1H221J |
+| C27 | 0 | Not installed, 12.5mm x 20mm |
+| C33, C34, C37, C38 | 0 | Not installed, E-size |
+| C40 | 1 | 2200pF ± 20%, 25V X7R (0603) ceramic capacitor Kemet C0603C222M3RAC |
+| D1, D2 | 2 | Schottky diode, 0.1A, 30V SOD-323 Central Semiconductor CMDSH-3 (top mark = S1) |
+| JU1-JU4 | 4 | 3-pin headers, 0.1in center |
+| JU5, JU6, JU7 | 0 | Not installed, 2-pin headers, 0.1in center |
+| L1 | 1 | 0.9µH, 25A, 1.15m Ω inductor BI Technologies HM73-40R90 TOKO FDH1065-R91M |
+| L2 | 1 | 0.8µH, 16A, 2.33m Ω inductor Panasonic ETQP3H0R8BFA |
+| N1 | 1 | MOSFET, n-channel, 30V, 8.3A, 17m Ω , SO-8 International Rectifier IRF7807V |
+| N2, N5 | 0 | Not installed, SO8 |
+| N3, N4, N6 | 3 | MOSFETs, n-channel, 30V, 13.6A, 9.5m Ω , SO-8 International Rectifier IRF7821 |
+| N7, N8 | 2 | MOSFETs, n-channel, 30V, 20A, 4.8m Ω , SO-8 International Rectifier IRF7832 |
+| Q1 | 0 | Not installed, SOT223 Fairchild PZT3906 |
+| R1 | 0 | Not installed (2512) |
+| R2 | 1 | 1.69k Ω ± 1% (0603) resistor |
 
 ## Component List (continued)
 
-| DESIGNATION             |   QTY | DESCRIPTION                  |
-|-------------------------|-------|------------------------------|
-| R3                      |     1 | 1.05k Ω ± 1% (0603) resistor |
-| R4                      |     0 | Not installed (2512)         |
-| R5, R6, R19, R20        |     4 | 100k Ω ± 5% (0603) resistors |
-| R7                      |     1 | 2.2 Ω ± 5% (0603) resistor   |
-| R8                      |     1 | 4.7 Ω ± 5% (0603) resistor   |
-| R9                      |     1 | 51.1k Ω ± 1% (0603) resistor |
-| R10                     |     1 | 30.1k Ω ± 1% (0603) resistor |
-| R11                     |     1 | 110k Ω ± 5% (0603) resistor  |
-| R12                     |     1 | 2.7k Ω ± 5% (0603) resistor  |
-| R13                     |     1 | 1.2k Ω ± 5% (0603) resistor  |
-| R14                     |     1 | 22k Ω ± 5% (0603) resistor   |
-| R15                     |     1 | 21.5k Ω ± 1% (0603) resistor |
-| R16, R17, R18           |     3 | 10k Ω ± 1% (0603) resistors  |
-| R21, R26                |     2 | 4.7 Ω ± 5% (1206) resistors  |
-| R22                     |     1 | 2.0 Ω ± 5% (1206) resistor   |
-| R23, R24, R25, R31, R32 |     0 | Not installed (0603)         |
-| R27, R28                |     2 | 1.0 Ω ± 5% (0603) resistors  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R3 | 1 | 1.05k Ω ± 1% (0603) resistor |
+| R4 | 0 | Not installed (2512) |
+| R5, R6, R19, R20 | 4 | 100k Ω ± 5% (0603) resistors |
+| R7 | 1 | 2.2 Ω ± 5% (0603) resistor |
+| R8 | 1 | 4.7 Ω ± 5% (0603) resistor |
+| R9 | 1 | 51.1k Ω ± 1% (0603) resistor |
+| R10 | 1 | 30.1k Ω ± 1% (0603) resistor |
+| R11 | 1 | 110k Ω ± 5% (0603) resistor |
+| R12 | 1 | 2.7k Ω ± 5% (0603) resistor |
+| R13 | 1 | 1.2k Ω ± 5% (0603) resistor |
+| R14 | 1 | 22k Ω ± 5% (0603) resistor |
+| R15 | 1 | 21.5k Ω ± 1% (0603) resistor |
+| R16, R17, R18 | 3 | 10k Ω ± 1% (0603) resistors |
+| R21, R26 | 2 | 4.7 Ω ± 5% (1206) resistors |
+| R22 | 1 | 2.0 Ω ± 5% (1206) resistor |
+| R23, R24, R25, R31, R32 | 0 | Not installed (0603) |
+| R27, R28 | 2 | 1.0 Ω ± 5% (0603) resistors |
 
 5% (0603) resistors
 
@@ -133,18 +133,18 @@ The MAX8537 EV kit is a fully assembled and tested surface-mount board. Follow t
 
 Table 1. Jumpers Selection
 
-| JUMPER   | JUMPER POSITON   | FUNCTION                                                                                                                  |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Output Current-Limit Setting for VOUT2. Connects ILIM2 to the drain of the high-side MOSFET (N1/N2) for lossless sensing. |
-| JU1      | 2-3              | Connects ILIM2 to the current-sense resistor (R1) for more accurate sensing.                                              |
-| JU2      | 1-2*             | Output Current-Limit Setting for VOUT1. Connects ILIM1 to the drain of the high-side MOSFET (N3/N4) for lossless sensing. |
-| JU2      | 2-3              | Connects ILIM1 to the current-sense resistor (R4) for more accurate sensing.                                              |
-| JU3      | 1-2*             | Enables VOUT2.                                                                                                            |
-| JU3      | 2-3              | Disables VOUT2.                                                                                                           |
-| JU3      | Open             | Drive pad EN2 with an external logic signal.                                                                              |
-| JU4      | 1-2*             | Enables VOUT1.                                                                                                            |
-| JU4      | 2-3              | Disables VOUT1.                                                                                                           |
-| JU4      | Open             | Drive pad EN1 with an external logic signal.                                                                              |
+| JUMPER | JUMPER POSITON | FUNCTION |
+| - | - | - |
+| JU1 | 1-2* | Output Current-Limit Setting for VOUT2. Connects ILIM2 to the drain of the high-side MOSFET (N1/N2) for lossless sensing. |
+| JU1 | 2-3 | Connects ILIM2 to the current-sense resistor (R1) for more accurate sensing. |
+| JU2 | 1-2* | Output Current-Limit Setting for VOUT1. Connects ILIM1 to the drain of the high-side MOSFET (N3/N4) for lossless sensing. |
+| JU2 | 2-3 | Connects ILIM1 to the current-sense resistor (R4) for more accurate sensing. |
+| JU3 | 1-2* | Enables VOUT2. |
+| JU3 | 2-3 | Disables VOUT2. |
+| JU3 | Open | Drive pad EN2 with an external logic signal. |
+| JU4 | 1-2* | Enables VOUT1. |
+| JU4 | 2-3 | Disables VOUT1. |
+| JU4 | Open | Drive pad EN1 with an external logic signal. |
 
 - 9) Turn on the power supply.
 - 10) Verify that the VOUT1 voltage is 2.5V.
@@ -187,18 +187,18 @@ The MAX8537 is set up for lossless current sensing. To use current-sense resisto
 
 ## Component Suppliers
 
-| SUPPLIER                      | PHONE        | FAX          | WEBSITE                |
-|-------------------------------|--------------|--------------|------------------------|
-| BI Technologies               | 714-447-2300 | 714-447-2400 | www.bitechnologies.com |
-| Central Semiconductor         | 631-435-1110 | 631-435-1824 | www.centralsemi.com    |
-| International Rectifier (IRF) | 310-322-3331 | 310-726-8721 | www.irf.com            |
-| Kemet                         | 864-963-6300 | 864-963-6322 | www.kemet.com          |
-| Murata                        | 770-436-1300 | 770-436-3030 | www.murata.com         |
-| Panasonic                     | 714-373-7366 | 714-737-7323 | www.panasonic.com      |
-| Sanyo                         | 619-661-6835 | 619-661-1055 | www.sanyo.com          |
-| Taiyo Yuden                   | 800-348-2496 | 847-925-0899 | www.t-yuden.com        |
-| TDK                           | 847-803-6100 | 847-390-4405 | www.component.tdk.com  |
-| TOKO                          | 847-297-0070 | 847-699-1194 | www.tokoam.com         |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| BI Technologies | 714-447-2300 | 714-447-2400 | www.bitechnologies.com |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| International Rectifier (IRF) | 310-322-3331 | 310-726-8721 | www.irf.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| Panasonic | 714-373-7366 | 714-737-7323 | www.panasonic.com |
+| Sanyo | 619-661-6835 | 619-661-1055 | www.sanyo.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| TOKO | 847-297-0070 | 847-699-1194 | www.tokoam.com |
 
 Note:
 

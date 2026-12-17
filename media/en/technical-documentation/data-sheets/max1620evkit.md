@@ -7,32 +7,32 @@ The MAX1620 EV kit is a fully assembled and tested surface-mount circuit board. 
 
 ## Component List
 
-| DESIGNATION                                                                                   | QTY                                                                                           | DESCRIPTION                                                                                   |
-|-----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|-----------------------------------------------------------------------------------------------|
-| C1, C6                                                                                        | 2                                                                                             | 22µF, 35V tantalum capacitors AVX TPSE226M035R0300 or Sprague 593D226X0035E2T                 |
-| C2, C3                                                                                        | 2                                                                                             | 0.1µF ceramic capacitors                                                                      |
-| C5                                                                                            | 1                                                                                             | 100pF ceramic capacitor                                                                       |
-| D1                                                                                            | 1                                                                                             | Schottky diode Motorola MBR0540T1                                                             |
-| D4                                                                                            | 1                                                                                             | Schottky diode Central Semiconductor CMPSH-3                                                  |
-| L1                                                                                            | 1                                                                                             | 100µH inductor Sumida CD54-101                                                                |
-| N1                                                                                            | 1                                                                                             | N-channel MOSFET Motorola MMFT3055VL                                                          |
-| Q1                                                                                            | 1                                                                                             | 2N2907A transistor Central Semiconductor CMPT2907A                                            |
-| R1                                                                                            | 1                                                                                             | 82k Ω , 5% resistor                                                                           |
-| R2, R8, R9, R10                                                                               | 4                                                                                             | 100k Ω , 5% resistors                                                                         |
-| R3, R4                                                                                        | 2                                                                                             | 300k Ω , 5% resistors                                                                         |
-| R5                                                                                            | 1                                                                                             | 2.2M Ω , 5% resistor                                                                          |
-| R6, R7                                                                                        | 2                                                                                             | 56k Ω , 5% resistors                                                                          |
-| R11                                                                                           | 1                                                                                             | 10k Ω , 5% resistor                                                                           |
-| U1                                                                                            | 1                                                                                             | MAX1620EEE (QSOP-16)                                                                          |
-| JU3                                                                                           | 1                                                                                             | 3-pin header                                                                                  |
-| None                                                                                          | 1                                                                                             | Shunt (JU3)                                                                                   |
-| JU8                                                                                           | 1                                                                                             | 2-pin header                                                                                  |
-| None                                                                                          | 1                                                                                             | MAX1620/MAX1621 PC board                                                                      |
-| None                                                                                          | 1                                                                                             | MAX1620/MAX1621 data sheet                                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C6 | 2 | 22µF, 35V tantalum capacitors AVX TPSE226M035R0300 or Sprague 593D226X0035E2T |
+| C2, C3 | 2 | 0.1µF ceramic capacitors |
+| C5 | 1 | 100pF ceramic capacitor |
+| D1 | 1 | Schottky diode Motorola MBR0540T1 |
+| D4 | 1 | Schottky diode Central Semiconductor CMPSH-3 |
+| L1 | 1 | 100µH inductor Sumida CD54-101 |
+| N1 | 1 | N-channel MOSFET Motorola MMFT3055VL |
+| Q1 | 1 | 2N2907A transistor Central Semiconductor CMPT2907A |
+| R1 | 1 | 82k Ω , 5% resistor |
+| R2, R8, R9, R10 | 4 | 100k Ω , 5% resistors |
+| R3, R4 | 2 | 300k Ω , 5% resistors |
+| R5 | 1 | 2.2M Ω , 5% resistor |
+| R6, R7 | 2 | 56k Ω , 5% resistors |
+| R11 | 1 | 10k Ω , 5% resistor |
+| U1 | 1 | MAX1620EEE (QSOP-16) |
+| JU3 | 1 | 3-pin header |
+| None | 1 | Shunt (JU3) |
+| JU8 | 1 | 2-pin header |
+| None | 1 | MAX1620/MAX1621 PC board |
+| None | 1 | MAX1620/MAX1621 data sheet |
 | 1 Shunt Additional components for negative output (included in the EV kit) but not installed: | 1 Shunt Additional components for negative output (included in the EV kit) but not installed: | 1 Shunt Additional components for negative output (included in the EV kit) but not installed: |
-| C4                                                                                            | 1                                                                                             | 1µF ceramic capacitor                                                                         |
-| C7                                                                                            | 1                                                                                             | 22µF, 35V tantalum capacitor AVX TPSE226M035R0300 or Sprague 593D226X0035E2T                  |
-| D2, D3                                                                                        | 2                                                                                             | Schottky diodes Motorola MBR0540T1                                                            |
+| C4 | 1 | 1µF ceramic capacitor |
+| C7 | 1 | 22µF, 35V tantalum capacitor AVX TPSE226M035R0300 or Sprague 593D226X0035E2T |
+| D2, D3 | 2 | Schottky diodes Motorola MBR0540T1 |
 
 SMBus is a trademark of Intel Corp.
 
@@ -48,25 +48,25 @@ SMBus is a trademark of Intel Corp.
 
 ## Ordering Information
 
-| PART         | TEMP. RANGE   | BOARD TYPE    |
-|--------------|---------------|---------------|
-| MAX1620EVKIT | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1620EVKIT | 0°C to +70°C | Surface Mount |
 
 Note: To evaluate the MAX1621, request a free MAX1621EEE sample with the MAX1620 EV kit.
 
 ## Component Suppliers
 
-| SUPPLIER*             | PHONE        | FAX          |
-|-----------------------|--------------|--------------|
-| AVX                   | 803-946-0690 | 803-626-3123 |
+| SUPPLIER* | PHONE | FAX |
+| - | - | - |
+| AVX | 803-946-0690 | 803-626-3123 |
 | Central Semiconductor | 516-435-1110 | 516-435-1824 |
-| Coilcraft             | 847-639-6400 | 847-639-1469 |
-| Coiltronics           | 561-241-7876 | 561-241-9339 |
-| Dale-Vishay           | 402-564-3131 | 402-563-6418 |
-| Motorola              | 602-303-5454 | 602-994-6430 |
-| Sprague               | 603-224-1961 | 603-224-1430 |
-| Sumida                | 847-956-0666 | 847-956-0702 |
-| Vishay/Vitramon       | 203-268-6261 | 203-452-5670 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Coiltronics | 561-241-7876 | 561-241-9339 |
+| Dale-Vishay | 402-564-3131 | 402-563-6418 |
+| Motorola | 602-303-5454 | 602-994-6430 |
+| Sprague | 603-224-1961 | 603-224-1430 |
+| Sumida | 847-956-0666 | 847-956-0702 |
+| Vishay/Vitramon | 203-268-6261 | 203-452-5670 |
 
 ## Quick Start
 
@@ -116,10 +116,10 @@ This EV kit is shipped with the MAX1620's polarity pin (POL) tied to VIN for con
 
 Table 1. Jumper JU8 Settings
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1620 OUTPUT                                  |
-|------------------|------------------|-------------------------------------------------|
-| On               | Connected to GND | Shutdown mode, V OUT = V BATT , V OUTSW = float |
-| Off              | Connected to VIN | MAX1620 enabled, V OUT = +17.8V                 |
+| SHUNT LOCATION | SHDN PIN | MAX1620 OUTPUT |
+| - | - | - |
+| On | Connected to GND | Shutdown mode, V OUT = V BATT , V OUTSW = float |
+| Off | Connected to VIN | MAX1620 enabled, V OUT = +17.8V |
 
 ## Negative Output Voltage
 
@@ -136,22 +136,22 @@ To evaluate the MAX1621, remove the MAX1620 IC and resistors R8, R9, and R10.
 
 ## Table 2. Jumper JU3 Settings
 
-| SHUNT LOCATION   | POL PIN          | MAX1620 OUTPUT                  |
-|------------------|------------------|---------------------------------|
-| 1 and 2          | Connected to VIN | Positive output, V OUT = +17.8V |
-| 2 and 3          | Connected to GND | Negative output, V OUT = -16.7V |
+| SHUNT LOCATION | POL PIN | MAX1620 OUTPUT |
+| - | - | - |
+| 1 and 2 | Connected to VIN | Positive output, V OUT = +17.8V |
+| 2 and 3 | Connected to GND | Negative output, V OUT = -16.7V |
 
 Table 3. Jumper JU1-JU7 Settings
 
-| JUMPER   | POSITIVE OUT   | NEGATIVE OUT   |
-|----------|----------------|----------------|
-| JU1      | Short          | Open           |
-| JU2      | Open           | Short          |
-| JU3      | Short 1 and 2  | Short 2 and 3  |
-| JU4      | Short          | Open           |
-| JU5      | Short          | Open           |
-| JU6      | Open           | Short          |
-| JU7      | Open           | Short          |
+| JUMPER | POSITIVE OUT | NEGATIVE OUT |
+| - | - | - |
+| JU1 | Short | Open |
+| JU2 | Open | Short |
+| JU3 | Short 1 and 2 | Short 2 and 3 |
+| JU4 | Short | Open |
+| JU5 | Short | Open |
+| JU6 | Open | Short |
+| JU7 | Open | Short |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

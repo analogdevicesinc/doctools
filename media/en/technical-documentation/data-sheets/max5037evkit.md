@@ -11,15 +11,15 @@ Pentium is a registered trademark of Intel Corp.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                             |
-|---------------|-------|-------------------------------------------------------------------------|
-| C1, C2        |     2 | 47µF ± 20%, 16V X5R ceramic capacitors (2220) TDK C5750X5R1C476M        |
-| C3-C11        |     9 | 22µF ± 20%, 16V X5R ceramic capacitors (1812) TDK C4532X5R1C226M        |
-| C12-C21       |    10 | 270µF, 2V, 15m Ω low-ESR specialty capacitors Panasonic EEFUE0D271R     |
-| C22, C23      |     2 | 100µF ± 10%, 6.3V ceramic capacitors (2220) Murata GRM55FR60J107KA01L   |
-| C24-C29       |     6 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M       |
-| C30, C42      |     2 | 0 Ω resistors (0603)                                                    |
-| C31, C35, C37 |     3 | 0.01µF ± 5%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103KA01 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 47µF ± 20%, 16V X5R ceramic capacitors (2220) TDK C5750X5R1C476M |
+| C3-C11 | 9 | 22µF ± 20%, 16V X5R ceramic capacitors (1812) TDK C4532X5R1C226M |
+| C12-C21 | 10 | 270µF, 2V, 15m Ω low-ESR specialty capacitors Panasonic EEFUE0D271R |
+| C22, C23 | 2 | 100µF ± 10%, 6.3V ceramic capacitors (2220) Murata GRM55FR60J107KA01L |
+| C24-C29 | 6 | 10µF ± 20%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106M |
+| C30, C42 | 2 | 0 Ω resistors (0603) |
+| C31, C35, C37 | 3 | 0.01µF ± 5%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H103KA01 |
 
 <!-- image -->
 
@@ -46,9 +46,9 @@ Pentium is a registered trademark of Intel Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX5037EVKIT | 0 ° C to +60 ° C | 44 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5037EVKIT | 0 ° C to +60 ° C | 44 QFN |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -58,45 +58,45 @@ Maxim Integrated Products
 
 ## MAX5037 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C32, C41      |     2 | 0.47µF ± 10%, 16V capacitors (0805) TDK C1608X5R1A474K                   |
-| C33, C36, C38 |     3 | 470pF ± 5%, 16V COG ceramic capacitors (0603) Murata GRM1885C1H471JAB01  |
-| C34           |     1 | 4700pF ± 5%, 16V X7R ceramic capacitor (0603) Vishay VJ0603Y471JXJ       |
-| C39, C44, C45 |     3 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01  |
-| C40           |     1 | 1µF, 10V Y5V ceramic capacitor (0603) Murata GRM188F51A105               |
-| C43           |     1 | 4.7µF ± 10%, 16V X7R ceramic capacitor (0805) Murata GRM40-034X5R475K6.3 |
-| CON1          |     0 | Not installed                                                            |
-| D1, D2        |     2 | Schottky diodes ON Semi MBRS340T3                                        |
-| D3, D4        |     2 | Schottky diodes ON Semi MBR0520LT1                                       |
-| HS1, HS2      |     2 | Surface-mount flatback heatsinks AAVID NP973541                          |
-| JP3, JP4      |     2 | 3-pin headers Digi-Key S1012-03-ND                                       |
-| JP5           |     1 | 2-pin header Digi-Key S1012-02-ND                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C32, C41 | 2 | 0.47µF ± 10%, 16V capacitors (0805) TDK C1608X5R1A474K |
+| C33, C36, C38 | 3 | 470pF ± 5%, 16V COG ceramic capacitors (0603) Murata GRM1885C1H471JAB01 |
+| C34 | 1 | 4700pF ± 5%, 16V X7R ceramic capacitor (0603) Vishay VJ0603Y471JXJ |
+| C39, C44, C45 | 3 | 0.1µF ± 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104KA01 |
+| C40 | 1 | 1µF, 10V Y5V ceramic capacitor (0603) Murata GRM188F51A105 |
+| C43 | 1 | 4.7µF ± 10%, 16V X7R ceramic capacitor (0805) Murata GRM40-034X5R475K6.3 |
+| CON1 | 0 | Not installed |
+| D1, D2 | 2 | Schottky diodes ON Semi MBRS340T3 |
+| D3, D4 | 2 | Schottky diodes ON Semi MBR0520LT1 |
+| HS1, HS2 | 2 | Surface-mount flatback heatsinks AAVID NP973541 |
+| JP3, JP4 | 2 | 3-pin headers Digi-Key S1012-03-ND |
+| JP5 | 1 | 2-pin header Digi-Key S1012-02-ND |
 
 ## Component List (continued)
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                     |
-|----------------|-------|-----------------------------------------------------------------|
-| L1, L2         |     2 | 0.6µH ± 10% power inductors, 13mm × 13mm Panasonic ETQP1H0R6BFX |
-| Q1, Q2, Q5, Q6 |     4 | MOSFETs PowerPAK SO-8 Vishay-Siliconix Si7860DP                 |
-| Q3, Q4, Q7, Q8 |     4 | MOSFETs PowerPAK SO-8 Vishay-Siliconix Si7886DP                 |
-| R1-R4          |     4 | 0.0027 Ω resistors (2512) Panasonic ERJM1WSF2M7U                |
-| R5             |     1 | 10 Ω ± 1% resistor (0603)                                       |
-| R6, R19, R21   |     3 | Not installed                                                   |
-| R7, R15        |     2 | 3.3 Ω ± 1% resistors (0805)                                     |
-| R8             |     1 | 2.2 Ω ± 1% resistor (0805)                                      |
-| R9             |     1 | 7.5k Ω ± 1% resistor (0603)                                     |
-| R10, R18       |     2 | 1k Ω ± 1% resistors (0603)                                      |
-| R11, R14       |     2 | 49.9 Ω ± 1% resistors (0603)                                    |
-| R12, R20       |     2 | 0 Ω ± 1% resistors (0805)                                       |
-| R13, R16       |     2 | 0 Ω ± 1% resistors (0603)                                       |
-| R17            |     1 | 1 Ω ± 1% resistor (0603)                                        |
-| R22, R23       |     2 | 37.4k Ω ± 1% resistors (0603)                                   |
-| R24            |     1 | 4.99k Ω ± 1% resistor (0603)                                    |
-| R25            |     1 | 10k Ω ± 1% resistor (0603)                                      |
-| SCR1           |     1 | SCR 200V, 12A D-Pack Teccor S2012D                              |
-| U1             |     1 | MAX5037ETH, dual-phase controller (44-pin QFN)                  |
-| None           |     2 | Shunts, JP3-2/3, JP4-2/3 Digi-Key SD9000-ND                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1, L2 | 2 | 0.6µH ± 10% power inductors, 13mm × 13mm Panasonic ETQP1H0R6BFX |
+| Q1, Q2, Q5, Q6 | 4 | MOSFETs PowerPAK SO-8 Vishay-Siliconix Si7860DP |
+| Q3, Q4, Q7, Q8 | 4 | MOSFETs PowerPAK SO-8 Vishay-Siliconix Si7886DP |
+| R1-R4 | 4 | 0.0027 Ω resistors (2512) Panasonic ERJM1WSF2M7U |
+| R5 | 1 | 10 Ω ± 1% resistor (0603) |
+| R6, R19, R21 | 3 | Not installed |
+| R7, R15 | 2 | 3.3 Ω ± 1% resistors (0805) |
+| R8 | 1 | 2.2 Ω ± 1% resistor (0805) |
+| R9 | 1 | 7.5k Ω ± 1% resistor (0603) |
+| R10, R18 | 2 | 1k Ω ± 1% resistors (0603) |
+| R11, R14 | 2 | 49.9 Ω ± 1% resistors (0603) |
+| R12, R20 | 2 | 0 Ω ± 1% resistors (0805) |
+| R13, R16 | 2 | 0 Ω ± 1% resistors (0603) |
+| R17 | 1 | 1 Ω ± 1% resistor (0603) |
+| R22, R23 | 2 | 37.4k Ω ± 1% resistors (0603) |
+| R24 | 1 | 4.99k Ω ± 1% resistor (0603) |
+| R25 | 1 | 10k Ω ± 1% resistor (0603) |
+| SCR1 | 1 | SCR 200V, 12A D-Pack Teccor S2012D |
+| U1 | 1 | MAX5037ETH, dual-phase controller (44-pin QFN) |
+| None | 2 | Shunts, JP3-2/3, JP4-2/3 Digi-Key SD9000-ND |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -104,15 +104,15 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | FAX          | WEBSITE                 |
-|------------------|--------------|--------------|-------------------------|
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
 | AAVID Thermalloy | 603-224-9988 | 603-223-1790 | www.aavidthermalloy.com |
-| Murata           | 770-436-1300 | 770-436-3030 | www.murata.com          |
-| ON Semiconductor | 602-244-6600 | 602-244-3345 | www.on-semi.com         |
-| Panasonic        | 714-373-7939 | 714-373-7183 | www.panasonic.com       |
-| TDK              | 847-803-6100 | 847-390-4405 | www.tdk.com             |
-| Teccor           | 972-580-7777 | 972-550-1309 | www.teccor.com          |
-| Vishay           | 402-563-6866 | 402-563-6296 | www.vishay.com          |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| ON Semiconductor | 602-244-6600 | 602-244-3345 | www.on-semi.com |
+| Panasonic | 714-373-7939 | 714-373-7183 | www.panasonic.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.tdk.com |
+| Teccor | 972-580-7777 | 972-550-1309 | www.teccor.com |
+| Vishay | 402-563-6866 | 402-563-6296 | www.vishay.com |
 
 Note: When contacting these suppliers, please indicate you are using the MAX5037.
 
@@ -166,41 +166,41 @@ Step Load = 9A to 52A
 
 ## Table 1. Output Voltage vs. DAC Codes
 
-| VID INPUTS (0 = Connected to SGND, 1 = Open Circuit)   | VID INPUTS (0 = Connected to SGND, 1 = Open Circuit)   | VID INPUTS (0 = Connected to SGND, 1 = Open Circuit)   | VID INPUTS (0 = Connected to SGND, 1 = Open Circuit)   | VID INPUTS (0 = Connected to SGND, 1 = Open Circuit)   | OUTPUT VOLTAGE (V)   |
-|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|--------------------------------------------------------|----------------------|
-| VID4                                                   | VID3                                                   | VID2                                                   | VID1                                                   | VID0                                                   | V OUT                |
-| 1                                                      | 1                                                      | 1                                                      | 1                                                      | 1                                                      | Output off           |
-| 1                                                      | 1                                                      | 1                                                      | 1                                                      | 0                                                      | 1.100                |
-| 1                                                      | 1                                                      | 1                                                      | 0                                                      | 1                                                      | 1.125                |
-| 1                                                      | 1                                                      | 1                                                      | 0                                                      | 0                                                      | 1.150                |
-| 1                                                      | 1                                                      | 0                                                      | 1                                                      | 1                                                      | 1.175                |
-| 1                                                      | 1                                                      | 0                                                      | 1                                                      | 0                                                      | 1.200                |
-| 1                                                      | 1                                                      | 0                                                      | 0                                                      | 1                                                      | 1.225                |
-| 1                                                      | 1                                                      | 0                                                      | 0                                                      | 0                                                      | 1.250                |
-| 1                                                      | 0                                                      | 1                                                      | 1                                                      | 1                                                      | 1.275                |
-| 1                                                      | 0                                                      | 1                                                      | 1                                                      | 0                                                      | 1.300                |
-| 1                                                      | 0                                                      | 1                                                      | 0                                                      | 1                                                      | 1.325                |
-| 1                                                      | 0                                                      | 1                                                      | 0                                                      | 0                                                      | 1.350                |
-| 1                                                      | 0                                                      | 0                                                      | 1                                                      | 1                                                      | 1.375                |
-| 1                                                      | 0                                                      | 0                                                      | 1                                                      | 0                                                      | 1.400                |
-| 1                                                      | 0                                                      | 0                                                      | 0                                                      | 1                                                      | 1.425                |
-| 1                                                      | 0                                                      | 0                                                      | 0                                                      | 0                                                      | 1.450                |
-| 0                                                      | 1                                                      | 1                                                      | 1                                                      | 1                                                      | 1.475                |
-| 0                                                      | 1                                                      | 1                                                      | 1                                                      | 0                                                      | 1.500                |
-| 0                                                      | 1                                                      | 1                                                      | 0                                                      | 1                                                      | 1.525                |
-| 0                                                      | 1                                                      | 1                                                      | 0                                                      | 0                                                      | 1.550                |
-| 0                                                      | 1                                                      | 0                                                      | 1                                                      | 1                                                      | 1.575                |
-| 0                                                      | 1                                                      | 0                                                      | 1                                                      | 0                                                      | 1.600                |
-| 0                                                      | 1                                                      | 0                                                      | 0                                                      | 1                                                      | 1.625                |
-| 0                                                      | 1                                                      | 0                                                      | 0                                                      | 0                                                      | 1.650                |
-| 0                                                      | 0                                                      | 1                                                      | 1                                                      | 1                                                      | 1.675                |
-| 0                                                      | 0                                                      | 1                                                      | 1                                                      | 0                                                      | 1.700                |
-| 0                                                      | 0                                                      | 1                                                      | 0                                                      | 1                                                      | 1.725                |
-| 0                                                      | 0                                                      | 1                                                      | 0                                                      | 0                                                      | 1.750                |
-| 0                                                      | 0                                                      | 0                                                      | 1                                                      | 1                                                      | 1.775                |
-| 0                                                      | 0                                                      | 0                                                      | 1                                                      | 0                                                      | 1.800                |
-| 0                                                      | 0                                                      | 0                                                      | 0                                                      | 1                                                      | 1.825                |
-| 0                                                      | 0                                                      | 0                                                      | 0                                                      | 0                                                      | 1.850                |
+| VID INPUTS (0 = Connected to SGND, 1 = Open Circuit) | VID INPUTS (0 = Connected to SGND, 1 = Open Circuit) | VID INPUTS (0 = Connected to SGND, 1 = Open Circuit) | VID INPUTS (0 = Connected to SGND, 1 = Open Circuit) | VID INPUTS (0 = Connected to SGND, 1 = Open Circuit) | OUTPUT VOLTAGE (V) |
+| - | - | - | - | - | - |
+| VID4 | VID3 | VID2 | VID1 | VID0 | V OUT |
+| 1 | 1 | 1 | 1 | 1 | Output off |
+| 1 | 1 | 1 | 1 | 0 | 1.100 |
+| 1 | 1 | 1 | 0 | 1 | 1.125 |
+| 1 | 1 | 1 | 0 | 0 | 1.150 |
+| 1 | 1 | 0 | 1 | 1 | 1.175 |
+| 1 | 1 | 0 | 1 | 0 | 1.200 |
+| 1 | 1 | 0 | 0 | 1 | 1.225 |
+| 1 | 1 | 0 | 0 | 0 | 1.250 |
+| 1 | 0 | 1 | 1 | 1 | 1.275 |
+| 1 | 0 | 1 | 1 | 0 | 1.300 |
+| 1 | 0 | 1 | 0 | 1 | 1.325 |
+| 1 | 0 | 1 | 0 | 0 | 1.350 |
+| 1 | 0 | 0 | 1 | 1 | 1.375 |
+| 1 | 0 | 0 | 1 | 0 | 1.400 |
+| 1 | 0 | 0 | 0 | 1 | 1.425 |
+| 1 | 0 | 0 | 0 | 0 | 1.450 |
+| 0 | 1 | 1 | 1 | 1 | 1.475 |
+| 0 | 1 | 1 | 1 | 0 | 1.500 |
+| 0 | 1 | 1 | 0 | 1 | 1.525 |
+| 0 | 1 | 1 | 0 | 0 | 1.550 |
+| 0 | 1 | 0 | 1 | 1 | 1.575 |
+| 0 | 1 | 0 | 1 | 0 | 1.600 |
+| 0 | 1 | 0 | 0 | 1 | 1.625 |
+| 0 | 1 | 0 | 0 | 0 | 1.650 |
+| 0 | 0 | 1 | 1 | 1 | 1.675 |
+| 0 | 0 | 1 | 1 | 0 | 1.700 |
+| 0 | 0 | 1 | 0 | 1 | 1.725 |
+| 0 | 0 | 1 | 0 | 0 | 1.750 |
+| 0 | 0 | 0 | 1 | 1 | 1.775 |
+| 0 | 0 | 0 | 1 | 0 | 1.800 |
+| 0 | 0 | 0 | 0 | 1 | 1.825 |
+| 0 | 0 | 0 | 0 | 0 | 1.850 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -224,42 +224,42 @@ Figure 1. Outline Drawing of MAX5037 EV Kit
 
 ## Table 2. Edge-Connector Pin Configuration
 
-|   PIN | FUNCTION   |   PIN | FUNCTION   |
-|-------|------------|-------|------------|
-|     1 | VIN+       |    16 | VO+        |
-|     2 | VIN+       |    17 | VO-        |
-|     3 | VIN+       |    18 | VO+        |
-|     4 | VIN+       |    19 | VO-        |
-|     5 | Rsvd       |    20 | VO+        |
-|     6 | Key        |    21 | VO-        |
-|     7 | VID3       |    22 | VO+        |
-|     8 | VID1       |    23 | VO-        |
-|     9 | Rsvd       |    24 | VO+        |
-|    10 | PGOOD      |    25 | VO-        |
-|    11 | SENSE-     |    26 | VO+        |
-|    12 | Rsvd       |    27 | VO-        |
-|    13 | VO-        |    28 | VO+        |
-|    14 | VO+        |    29 | VO-        |
-|    15 | VO-        |    30 | VO+        |
+| PIN | FUNCTION | PIN | FUNCTION |
+| - | - | - | - |
+| 1 | VIN+ | 16 | VO+ |
+| 2 | VIN+ | 17 | VO- |
+| 3 | VIN+ | 18 | VO+ |
+| 4 | VIN+ | 19 | VO- |
+| 5 | Rsvd | 20 | VO+ |
+| 6 | Key | 21 | VO- |
+| 7 | VID3 | 22 | VO+ |
+| 8 | VID1 | 23 | VO- |
+| 9 | Rsvd | 24 | VO+ |
+| 10 | PGOOD | 25 | VO- |
+| 11 | SENSE- | 26 | VO+ |
+| 12 | Rsvd | 27 | VO- |
+| 13 | VO- | 28 | VO+ |
+| 14 | VO+ | 29 | VO- |
+| 15 | VO- | 30 | VO+ |
 
-|   PIN | FUNCTION   |   PIN | FUNCTION   |
-|-------|------------|-------|------------|
-|    31 | VO-        |    47 | VO+        |
-|    32 | VO-        |    48 | VO-        |
-|    33 | VO+        |    49 | VO+        |
-|    34 | VO-        |    50 | VO+        |
-|    35 | VO+        |    51 | Rsvd       |
-|    36 | VO-        |    52 | SENSE+     |
-|    37 | VO+        |    53 | EN         |
-|    38 | VO-        |    54 | NC         |
-|    39 | VO+        |    55 | VID0       |
-|    40 | VO-        |    56 | VID2       |
-|    41 | VO+        |    57 | VID4       |
-|    42 | VO-        |    58 | VRM-pres   |
-|    43 | VO+        |    59 | VIN-       |
-|    44 | VO-        |    60 | VIN-       |
-|    45 | VO+        |    61 | VIN-       |
-|    46 | VO-        |    62 | VIN-       |
+| PIN | FUNCTION | PIN | FUNCTION |
+| - | - | - | - |
+| 31 | VO- | 47 | VO+ |
+| 32 | VO- | 48 | VO- |
+| 33 | VO+ | 49 | VO+ |
+| 34 | VO- | 50 | VO+ |
+| 35 | VO+ | 51 | Rsvd |
+| 36 | VO- | 52 | SENSE+ |
+| 37 | VO+ | 53 | EN |
+| 38 | VO- | 54 | NC |
+| 39 | VO+ | 55 | VID0 |
+| 40 | VO- | 56 | VID2 |
+| 41 | VO+ | 57 | VID4 |
+| 42 | VO- | 58 | VRM-pres |
+| 43 | VO+ | 59 | VIN- |
+| 44 | VO- | 60 | VIN- |
+| 45 | VO+ | 61 | VIN- |
+| 46 | VO- | 62 | VIN- |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -7,14 +7,14 @@ The MAX1541 EV kit provides a dynamically adjustable 1.0V/1.5V output voltage (O
 
 This EV kit is a fully assembled and tested circuit board. It also allows the evaluation of other dynamically adjustable output voltages in the 0.7V to 5.5V range by changing resistors R9, R10, and R11 (OUT1) and other fixed output voltages in the 0.7V to 5.5V range by changing resistors R18 and R19 (OUT2).
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 10µF, 25V ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM or TDK C4532X5R1E106M          |
-| C3            |     1 | 470µF, 4V, 10m Ω low-ESR capacitor Sanyo 4TPD470M                                            |
-| C4            |     1 | 220µF, 4V, 15m Ω low-ESR capacitor Sanyo 4TPE220MF                                           |
-| C5, C6        |     2 | 1µF ± 20%, 10V X5R ceramic capacitors (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X5R1A105M |
-| C7, C8, C14   |     3 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K or TDK C1608X7R1E104K   |
-| C9            |     1 | 47pF ± 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF, 25V ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM or TDK C4532X5R1E106M |
+| C3 | 1 | 470µF, 4V, 10m Ω low-ESR capacitor Sanyo 4TPD470M |
+| C4 | 1 | 220µF, 4V, 15m Ω low-ESR capacitor Sanyo 4TPE220MF |
+| C5, C6 | 2 | 1µF ± 20%, 10V X5R ceramic capacitors (0805) Taiyo Yuden LMK212BJ105KG or TDK C2012X5R1A105M |
+| C7, C8, C14 | 3 | 0.1µF ± 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E104K or TDK C1608X7R1E104K |
+| C9 | 1 | 47pF ± 5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J |
 
 <!-- image -->
 
@@ -34,21 +34,21 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE            |
-|--------------|--------------|-----------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1541EVKIT | 0°C to +70°C | 40 Thin QFN 6mm x 6mm |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                     |
-|---------------|-------|-------------------------------------------------------------------------------------------------|
-| C10           |     1 | 0.22µF, 25V X5R ceramic capacitor (0805) Murata GRM219R71E224KC01D or Taiyo Yuden EMK212BJ224KG |
-| C11           |     1 | 1000pF ± 10%, 50V C0G ceramic capacitor (0603) TDK1608X7R1H102K or Murata GRM188R71H102K        |
-| C12, C13      |     2 | 470pF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H471K                            |
-| C15           |     1 | 10µF, 10V tantalum capacitor (case B) AVX TAJB10M010R                                           |
-| C16           |     1 | 3.3µF, 35V tantalum capacitor (case B) AVX TAJB335M035R                                         |
-| C17-C22       |     0 | Not installed (0603)                                                                            |
-| D1, D2        |     2 | 100mA, 30V Schottky diodes Central Semiconductor CMPSH-3                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10 | 1 | 0.22µF, 25V X5R ceramic capacitor (0805) Murata GRM219R71E224KC01D or Taiyo Yuden EMK212BJ224KG |
+| C11 | 1 | 1000pF ± 10%, 50V C0G ceramic capacitor (0603) TDK1608X7R1H102K or Murata GRM188R71H102K |
+| C12, C13 | 2 | 470pF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H471K |
+| C15 | 1 | 10µF, 10V tantalum capacitor (case B) AVX TAJB10M010R |
+| C16 | 1 | 3.3µF, 35V tantalum capacitor (case B) AVX TAJB335M035R |
+| C17-C22 | 0 | Not installed (0603) |
+| D1, D2 | 2 | 100mA, 30V Schottky diodes Central Semiconductor CMPSH-3 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -58,50 +58,50 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX1541 Evaluation Kit
 
-| DESIGNATION                             |   QTY | DESCRIPTION                                                                     |
-|-----------------------------------------|-------|---------------------------------------------------------------------------------|
-| D3, D4                                  |     2 | 1A, 30V Schottky diodes Nihon EP10QY03 or Toshiba CRS02                         |
-| JU1, JU2, JU8, JU9                      |     4 | 3-pin headers, 0.1 centers                                                      |
-| JU3, JU6, JU7                           |     3 | 4-pin headers, 0.1 centers                                                      |
-| L1                                      |     1 | 1.8µH, 5.4A power inductor Sumida CDEP105(L)-1R8                                |
-| L2                                      |     1 | 4.3µH, 6.8A power inductor Sumida CDEP105(L)-4R3                                |
-| N1A, N1B, N2A, N2B                      |     2 | Dual N-channel MOSFETs Fairchild FDS6982A                                       |
-| R1                                      |     1 | 20 Ω ± 5% resistor (0805)                                                       |
-| R2, R3                                  |     2 | 0.015 Ω ± 1%, 1/2W resistors (2010) IRC LR2010-01-R015-F or Dale WSL-2010-R015F |
-| R4, R6, R7, R8, R19, R23, R27, R28, R34 |     9 | 0 Ω resistors (0603)                                                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D3, D4 | 2 | 1A, 30V Schottky diodes Nihon EP10QY03 or Toshiba CRS02 |
+| JU1, JU2, JU8, JU9 | 4 | 3-pin headers, 0.1 centers |
+| JU3, JU6, JU7 | 3 | 4-pin headers, 0.1 centers |
+| L1 | 1 | 1.8µH, 5.4A power inductor Sumida CDEP105(L)-1R8 |
+| L2 | 1 | 4.3µH, 6.8A power inductor Sumida CDEP105(L)-4R3 |
+| N1A, N1B, N2A, N2B | 2 | Dual N-channel MOSFETs Fairchild FDS6982A |
+| R1 | 1 | 20 Ω ± 5% resistor (0805) |
+| R2, R3 | 2 | 0.015 Ω ± 1%, 1/2W resistors (2010) IRC LR2010-01-R015-F or Dale WSL-2010-R015F |
+| R4, R6, R7, R8, R19, R23, R27, R28, R34 | 9 | 0 Ω resistors (0603) |
 
 ## Component List (continued)
 
-| DESIGNATION                                              |   QTY | DESCRIPTION                           |
-|----------------------------------------------------------|-------|---------------------------------------|
-| R5, R16, R17, R18, R22, R24, R25, R31, R32, R33, R35-R38 |     0 | Not installed (0603)                  |
-| R9, R10                                                  |     2 | 75k Ω ± 1% resistors (0603)           |
-| R11                                                      |     1 | 150k Ω ± 1% resistor (0603)           |
-| R12, R14                                                 |     2 | 100k Ω ± 1% resistors (0603)          |
-| R13, R15                                                 |     2 | 49.9k Ω ± 1% resistors (0603)         |
-| R20, R21                                                 |     2 | 100k Ω ± 5% resistors (0603)          |
-| R26                                                      |     1 | 10 Ω ± 5% resistor (0805)             |
-| R29, R30                                                 |     0 | Not installed (short PC trace) (0603) |
-| U1                                                       |     1 | MAX1541ETL(40-pinQFN6mmx6mm)          |
-| None                                                     |     4 | Rubber bumpers                        |
-| None                                                     |     7 | Shunts, 0.1 centers                   |
-| None                                                     |     1 | MAX1541 PC board                      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R5, R16, R17, R18, R22, R24, R25, R31, R32, R33, R35-R38 | 0 | Not installed (0603) |
+| R9, R10 | 2 | 75k Ω ± 1% resistors (0603) |
+| R11 | 1 | 150k Ω ± 1% resistor (0603) |
+| R12, R14 | 2 | 100k Ω ± 1% resistors (0603) |
+| R13, R15 | 2 | 49.9k Ω ± 1% resistors (0603) |
+| R20, R21 | 2 | 100k Ω ± 5% resistors (0603) |
+| R26 | 1 | 10 Ω ± 5% resistor (0805) |
+| R29, R30 | 0 | Not installed (short PC trace) (0603) |
+| U1 | 1 | MAX1541ETL(40-pinQFN6mmx6mm) |
+| None | 4 | Rubber bumpers |
+| None | 7 | Shunts, 0.1 centers |
+| None | 1 | MAX1541 PC board |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| AVX                   | 843-946-0238 | 843-626-3123 | www.avxcorp.com       |
-| Central Semiconductor | 516-435-1110 | 516-435-1824 | www.centralsemi.com   |
-| Dale-Vishay           | 402-564-3131 | 402-63-6296  | www.vishay.com        |
-| Fairchild             | 408-721-2181 | 408-721-1635 | www.fairchildsemi.com |
-| IRC                   | 361-992-7900 | 361-992-3377 | www.irctt.com         |
-| Murata                | 770-436-1300 | 770-436-3636 | www.murata.com        |
-| Nihon                 | 847-843-7500 | 847-843-2798 | www.niec.co.jp        |
-| Sanyo                 | 619-661-6835 | 619-661-1055 | www.sanyodevice.com   |
-| Sumida                | 708-956-0666 | 708-956-0702 | www.sumida.com        |
-| Taiyo Yuden           | 800-348-2496 | 847-925-0899 | www.t-yuden.com       |
-| TDK                   | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Central Semiconductor | 516-435-1110 | 516-435-1824 | www.centralsemi.com |
+| Dale-Vishay | 402-564-3131 | 402-63-6296 | www.vishay.com |
+| Fairchild | 408-721-2181 | 408-721-1635 | www.fairchildsemi.com |
+| IRC | 361-992-7900 | 361-992-3377 | www.irctt.com |
+| Murata | 770-436-1300 | 770-436-3636 | www.murata.com |
+| Nihon | 847-843-7500 | 847-843-2798 | www.niec.co.jp |
+| Sanyo | 619-661-6835 | 619-661-1055 | www.sanyodevice.com |
+| Sumida | 708-956-0666 | 708-956-0702 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | 847-925-0899 | www.t-yuden.com |
+| TDK | 847-390-4373 | 847-390-4428 | www.component.tdk.com |
 
 Note:
 
@@ -132,11 +132,11 @@ Please indicate that you are using the MAX1541 when contacting these component s
 
 ## Table 1. Jumper JU1 Functions (Output Voltage OUT1 Control)
 
-| JU1             | ON1 PIN                                                        | OUT1                                                      |
-|-----------------|----------------------------------------------------------------|-----------------------------------------------------------|
-| 1 & 2 (default) | Connected to V CC .                                            | OUT1 enabled, V OUT1 = 1.5V .                             |
-| 2 & 3           | Connected to GND.                                              | OUT1 shutdown mode.                                       |
-| Not installed   | ON1 must be driven by an external signal connected to ON1 pad. | OUT1 operation depends on the external ON1 signal levels. |
+| JU1 | ON1 PIN | OUT1 |
+| - | - | - |
+| 1 & 2 (default) | Connected to V CC . | OUT1 enabled, V OUT1 = 1.5V . |
+| 2 & 3 | Connected to GND. | OUT1 shutdown mode. |
+| Not installed | ON1 must be driven by an external signal connected to ON1 pad. | OUT1 operation depends on the external ON1 signal levels. |
 
 <!-- image -->
 
@@ -144,20 +144,20 @@ Please indicate that you are using the MAX1541 when contacting these component s
 
 ## Table 2. Jumper JU2 Functions (Output Voltage OUT2 Control)
 
-| JU2             | ON2 PIN                                                        | OUT2                                                      |
-|-----------------|----------------------------------------------------------------|-----------------------------------------------------------|
-| 1 & 2 (default) | Connected to V CC .                                            | OUT2 enabled, V OUT2 = 2.5V .                             |
-| 2 & 3           | Connected to GND.                                              | OUT2 shutdown mode.                                       |
-| Not installed   | ON2 must be driven by an external signal connected to ON1 pad. | OUT2 operation depends on the external ON2 signal levels. |
+| JU2 | ON2 PIN | OUT2 |
+| - | - | - |
+| 1 & 2 (default) | Connected to V CC . | OUT2 enabled, V OUT2 = 2.5V . |
+| 2 & 3 | Connected to GND. | OUT2 shutdown mode. |
+| Not installed | ON2 must be driven by an external signal connected to ON1 pad. | OUT2 operation depends on the external ON2 signal levels. |
 
 ## Table 3. Jumper JU3 Functions (LowNoise Mode)
 
-| JU3             | SKIP PIN            | OPERATIONAL MODE                                              |
-|-----------------|---------------------|---------------------------------------------------------------|
-| 1 & 2 (default) | Connected to V CC . | Low-noise mode, OUT1andOUT2are inforced-PWM mode.             |
-| 1 & 3           | Connected to REF.   | OUT1 is in pulse- skipping mode; OUT2 is in forced- PWM mode. |
-| 1 & 4           | Connected to GND.   | OUT1 and OUT2 are in pulse-skipping mode.                     |
-| Not installed   | Open.               | OUT1 is in forced- PWM mode; OUT2 is in pulse-skipping mode.  |
+| JU3 | SKIP PIN | OPERATIONAL MODE |
+| - | - | - |
+| 1 & 2 (default) | Connected to V CC . | Low-noise mode, OUT1andOUT2are inforced-PWM mode. |
+| 1 & 3 | Connected to REF. | OUT1 is in pulse- skipping mode; OUT2 is in forced- PWM mode. |
+| 1 & 4 | Connected to GND. | OUT1 and OUT2 are in pulse-skipping mode. |
+| Not installed | Open. | OUT1 is in forced- PWM mode; OUT2 is in pulse-skipping mode. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -165,41 +165,41 @@ Please indicate that you are using the MAX1541 when contacting these component s
 
 ## Table 4. Jumper JU6 Functions (Overvoltage/Undervoltage Protection Selection)
 
-| JU6             | OVP/UVP PIN         | UVP                                              | OVP/DISCHARGE MODE                                                    |
-|-----------------|---------------------|--------------------------------------------------|-----------------------------------------------------------------------|
+| JU6 | OVP/UVP PIN | UVP | OVP/DISCHARGE MODE |
+| - | - | - | - |
 | 1 & 2 (default) | Connected to V CC . | UVP is enabled; UVP threshold is 70% of nominal. | OVP and discharge mode are enabled; OVP threshold is 116% of nominal. |
-| 1 & 3           | Connected to REF.   | UVP is enabled.                                  | OVP and discharge mode are disabled.                                  |
-| 1 & 4           | Connected to GND.   | UVP is disabled.                                 | OVP and discharge mode are disabled.                                  |
-| Not installed   | Floating.           | UVP is disabled.                                 | OVP and discharge mode are enabled.                                   |
+| 1 & 3 | Connected to REF. | UVP is enabled. | OVP and discharge mode are disabled. |
+| 1 & 4 | Connected to GND. | UVP is disabled. | OVP and discharge mode are disabled. |
+| Not installed | Floating. | UVP is disabled. | OVP and discharge mode are enabled. |
 
 Note: The MAX1541 detects and latches the discharge-mode state set by OVP/UVP on startup.
 
 Table 5. Jumper JU7 Functions (Switching-Frequency Selection)
 
-| JU7             | TON PIN             | FREQUENCY (OUT1/OUT2) (kHz)   |
-|-----------------|---------------------|-------------------------------|
-| 1 & 2           | Connected to V CC . | 235/170                       |
-| 1 & 3 (default) | Connected to REF.   | 485/355 (as shipped)          |
-| 1 & 4           | Connected to GND.   | 620/460                       |
-| Not installed   | Floating.           | 345/255                       |
+| JU7 | TON PIN | FREQUENCY (OUT1/OUT2) (kHz) |
+| - | - | - |
+| 1 & 2 | Connected to V CC . | 235/170 |
+| 1 & 3 (default) | Connected to REF. | 485/355 (as shipped) |
+| 1 & 4 | Connected to GND. | 620/460 |
+| Not installed | Floating. | 345/255 |
 
 Note: Do not change the operating frequency without first recalculating component values because the frequency has a significant effect on preferred inductor value, peak current-limit level,  MOSFET heating, PFM/PWM switchover point, output noise, efficiency, and other critical parameters.
 
 Table 6. Jumper JU8 Functions (GATE)
 
-| JU8             | GATE PIN                                                        | OUT1                                                                                                   |
-|-----------------|-----------------------------------------------------------------|--------------------------------------------------------------------------------------------------------|
-| 1 & 2 (default) | Connected to GND.                                               | A logic low on GATE turns off the internal MOSFET so thatOD appears as high impedance, V OUT1 = 1.5V . |
-| 2 & 3           | Connected to V CC .                                             | A logic high on GATE turns on the internal MOSFET, pulling ODto ground, V OUT1 = 1.0V.                 |
-| Not installed   | GATE must be driven by an external signal connected toGATE pad. | OUT1 voltage depends on the external GATE signal levels.                                               |
+| JU8 | GATE PIN | OUT1 |
+| - | - | - |
+| 1 & 2 (default) | Connected to GND. | A logic low on GATE turns off the internal MOSFET so thatOD appears as high impedance, V OUT1 = 1.5V . |
+| 2 & 3 | Connected to V CC . | A logic high on GATE turns on the internal MOSFET, pulling ODto ground, V OUT1 = 1.0V. |
+| Not installed | GATE must be driven by an external signal connected toGATE pad. | OUT1 voltage depends on the external GATE signal levels. |
 
 Table 7. Jumper JU9 Functions (Linear Regulator LDOOUT Control)
 
-| JU9             | LDOON PIN                                   | LDOOUT                                                    |
-|-----------------|---------------------------------------------|-----------------------------------------------------------|
-| 1 & 2 (default) | Connected to LDOIN through JU5.             | LDOOUT enabled, V LDOOUT = 5V .                           |
-| 2 & 3           | Connected to GND.                           | Shutdown mode.                                            |
-| Not installed   | LDOON connected to voltage-divider R24/R25. | R24 and R25 set the LDOIN undervoltage lockout threshold. |
+| JU9 | LDOON PIN | LDOOUT |
+| - | - | - |
+| 1 & 2 (default) | Connected to LDOIN through JU5. | LDOOUT enabled, V LDOOUT = 5V . |
+| 2 & 3 | Connected to GND. | Shutdown mode. |
+| Not installed | LDOON connected to voltage-divider R24/R25. | R24 and R25 set the LDOIN undervoltage lockout threshold. |
 
 ## Evaluating Other Dynamic Output Voltages (OUT1)
 

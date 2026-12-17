@@ -7,22 +7,22 @@ The EV kit is designed with 50 Ω controlled-impedance traces in a four-layer P
 
 ## Component List
 
-| DESIGNATION                                            |   QTY | DESCRIPTION                                                                                              |
-|--------------------------------------------------------|-------|----------------------------------------------------------------------------------------------------------|
-| C1, C2                                                 |     2 | 10µF ± 10%, 10V tantalum capacitors (case B) AVX TAJB106K010R Kemet T494B106010AS                        |
-| C3-C11                                                 |     9 | 0.1µF ± 10%, 16V X7R ceramic chip capacitors (0603) Murata GRM39X7R104K016A or Taiyo Yuden EMK107BJ104KA |
-| C12-C20                                                |     9 | 0.01µF ± 10%, 16V X7R ceramic capacitors (0402) Taiyo Yuden EMK105BJ103KW or Murata GRM36X7R103K016AD    |
-| IN0-IN3, IN0 - IN3 , OUT0-OUT3, OUT0 - OUT3 , CLK, CLK |    18 | SMA edge-mount connectors Johnson Components 142-0701-801                                                |
-| JU1-JU4                                                |     4 | 3-pin jumpers                                                                                            |
-| R1, R2                                                 |     0 | Not installed resistor (0402)                                                                            |
-| R3-R8                                                  |     6 | 49.9 Ω ± 1% resistors (0402)                                                                             |
-| R9-R36                                                 |    28 | 100 Ω ± 1%, 1/8W resistors (1206)                                                                        |
-| U1                                                     |     1 | MAX9400EHJ (32-pin 5mm x 5mm TQFP)                                                                       |
-| SEL, SEL , EN, EN                                      |     0 | Not installed, SMA edge-mount connectors                                                                 |
-| None                                                   |     4 | Shunts                                                                                                   |
-| None                                                   |     1 | MAX9400 PC board                                                                                         |
-| None                                                   |     1 | MAX9400 EV kit data sheet                                                                                |
-| None                                                   |     1 | MAX9400 data sheet                                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ± 10%, 10V tantalum capacitors (case B) AVX TAJB106K010R Kemet T494B106010AS |
+| C3-C11 | 9 | 0.1µF ± 10%, 16V X7R ceramic chip capacitors (0603) Murata GRM39X7R104K016A or Taiyo Yuden EMK107BJ104KA |
+| C12-C20 | 9 | 0.01µF ± 10%, 16V X7R ceramic capacitors (0402) Taiyo Yuden EMK105BJ103KW or Murata GRM36X7R103K016AD |
+| IN0-IN3, IN0 - IN3 , OUT0-OUT3, OUT0 - OUT3 , CLK, CLK | 18 | SMA edge-mount connectors Johnson Components 142-0701-801 |
+| JU1-JU4 | 4 | 3-pin jumpers |
+| R1, R2 | 0 | Not installed resistor (0402) |
+| R3-R8 | 6 | 49.9 Ω ± 1% resistors (0402) |
+| R9-R36 | 28 | 100 Ω ± 1%, 1/8W resistors (1206) |
+| U1 | 1 | MAX9400EHJ (32-pin 5mm x 5mm TQFP) |
+| SEL, SEL , EN, EN | 0 | Not installed, SMA edge-mount connectors |
+| None | 4 | Shunts |
+| None | 1 | MAX9400 PC board |
+| None | 1 | MAX9400 EV kit data sheet |
+| None | 1 | MAX9400 data sheet |
 
 <!-- image -->
 
@@ -43,9 +43,9 @@ Up to 2.0GHz (MAX9401/MAX9405)
 
 ## Ordering Information
 
-| PART         | TEMP RANGE       | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX9400EVKIT | 0 ° C to +70 ° C | 32 TQFP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9400EVKIT | 0 ° C to +70 ° C | 32 TQFP |
 
 Note: To evaluate the MAX9401-MAX9405, request a MAX9401EHJ/MAX9402EHJ/MAX9403EHJ/MAX9404EHJ/ MAX9405EHJ free sample with the MAX9400EVKIT.
 
@@ -74,11 +74,11 @@ Maxim Integrated Products
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          | WEBSITE         |
-|-------------|--------------|--------------|-----------------|
-| AVX         | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
-| Kemet       | 864-963-6300 | 864-963-6322 | www.kemet.com   |
-| Murata      | 770-436-1300 | 770-436-3030 | www.murata.com  |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| AVX | 843-946-0238 | 843-626-3123 | www.avxcorp.com |
+| Kemet | 864-963-6300 | 864-963-6322 | www.kemet.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
 | Taiyo Yuden | 800-348-2496 | 847-945-0899 | www.t-yuden.com |
 
 Note: Please indicate that you are using the MAX9400-MAX9405 when contacting these component suppliers.
@@ -119,30 +119,30 @@ EN, EN ,  SEL,  and SEL can be controlled by either jumpers or external signals.
 
 Table 1. VCC and VEE Range
 
-| DEVICE   |   V CC (V) | V EE RANGE (V)   |
-|----------|------------|------------------|
-| MAX9400  |        2.0 | -3.5 to -0.375   |
-| MAX9401  |        3.3 | -2.2 to +0.3     |
-| MAX9402  |        2.0 | -3.5 to -0.375   |
-| MAX9403  |        2.0 | -3.5 to -0.375   |
-| MAX9404  |        3.3 | -2.2 to +0.3     |
-| MAX9405  |        2.0 | -3.5 to -0.375   |
+| DEVICE | V CC (V) | V EE RANGE (V) |
+| - | - | - |
+| MAX9400 | 2.0 | -3.5 to -0.375 |
+| MAX9401 | 3.3 | -2.2 to +0.3 |
+| MAX9402 | 2.0 | -3.5 to -0.375 |
+| MAX9403 | 2.0 | -3.5 to -0.375 |
+| MAX9404 | 3.3 | -2.2 to +0.3 |
+| MAX9405 | 2.0 | -3.5 to -0.375 |
 
 Table 2. Jumper JU3 and JU4 Functions
 
-| JU3 LOCATION                                   | EN PIN                                         | JU4 LOCATION                                   | EN PIN                                         | OUTPUT       |
-|------------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|--------------|
-| 1 and 2                                        | C onnected to V C C                            | 2 and 3                                        | C onnected to GN D                             | E nab l ed   |
-| 2 and 3                                        | C onnected to GN D                             | 1 and 2                                        | C onnected to V C C                            | D i sab l ed |
-| All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | U ndefi ned  |
+| JU3 LOCATION | EN PIN | JU4 LOCATION | EN PIN | OUTPUT |
+| - | - | - | - | - |
+| 1 and 2 | C onnected to V C C | 2 and 3 | C onnected to GN D | E nab l ed |
+| 2 and 3 | C onnected to GN D | 1 and 2 | C onnected to V C C | D i sab l ed |
+| All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | U ndefi ned |
 
 Table 3. Jumpers JU1 and JU2 Functions
 
-| JU1 LOCATION   | SEL PIN                                        | JU2 LOCATION                                   | SEL PIN                                        | O PER A T I N G M O D E   |
-|----------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|---------------------------|
-| 1 and 2        | Connected to V CC                              | 2 and 3                                        | Connected to GN D                              | Asynchr onous m od e      |
-| 2 and 3        | Connected to GN D                              | 1 and 2                                        | Connected to V CC                              | Synchronous mode          |
-|                | All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | Undefined                 |
+| JU1 LOCATION | SEL PIN | JU2 LOCATION | SEL PIN | O PER A T I N G M O D E |
+| - | - | - | - | - |
+| 1 and 2 | Connected to V CC | 2 and 3 | Connected to GN D | Asynchr onous m od e |
+| 2 and 3 | Connected to GN D | 1 and 2 | Connected to V CC | Synchronous mode |
+|  | All other combinations (not driven externally) | All other combinations (not driven externally) | All other combinations (not driven externally) | Undefined |
 
 <!-- image -->
 
@@ -161,14 +161,14 @@ The MAX9400 EV kit can be used to evaluate the MAX9401-MAX9405 after modificatio
 
 ## Table 4. On-Chip Input and Output Termination
 
-| NAME    | INPUT TERMINATION RESISTOR   | OUTPUT TERMINATION RESISTOR   |
-|---------|------------------------------|-------------------------------|
-| MAX9400 | Open                         | Open                          |
-| MAX9401 | Open                         | Open                          |
-| MAX9402 | Open                         | 50 Ω                          |
-| MAX9403 | 100 Ω                        | Open                          |
-| MAX9404 | 100 Ω                        | Open                          |
-| MAX9405 | 100 Ω                        | 50 Ω                          |
+| NAME | INPUT TERMINATION RESISTOR | OUTPUT TERMINATION RESISTOR |
+| - | - | - |
+| MAX9400 | Open | Open |
+| MAX9401 | Open | Open |
+| MAX9402 | Open | 50 Ω |
+| MAX9403 | 100 Ω | Open |
+| MAX9404 | 100 Ω | Open |
+| MAX9405 | 100 Ω | 50 Ω |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

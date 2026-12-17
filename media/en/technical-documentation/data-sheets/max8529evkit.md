@@ -5,15 +5,15 @@ The MAX8529 evaluation kit (EV kit) is a fully assembled and tested surface-moun
 
 ## Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                        |
-|----------------------|-------|--------------------------------------------------------------------|
-| C1A, C1B, C12A, C12B |     4 | 22µF, 6.3V X5R ceramic capacitors (1210) Taiyo Yuden JMK325BJ226MM |
-| C2, C11              |     2 | 10µF, 25V X5R ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM  |
-| C3, C10              |     2 | 0.1µF, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K        |
-| C4                   |     1 | 330pF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H331K         |
-| C5                   |     1 | 1000pF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K        |
-| C6, C14              |     2 | 27pF, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H270J         |
-| C7                   |     1 | 0.22µF, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224MA |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1A, C1B, C12A, C12B | 4 | 22µF, 6.3V X5R ceramic capacitors (1210) Taiyo Yuden JMK325BJ226MM |
+| C2, C11 | 2 | 10µF, 25V X5R ceramic capacitors (1812) Taiyo Yuden TMK432BJ106KM |
+| C3, C10 | 2 | 0.1µF, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| C4 | 1 | 330pF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H331K |
+| C5 | 1 | 1000pF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H102K |
+| C6, C14 | 2 | 27pF, 50V C0G ceramic capacitors (0603) TDK C1608C0G1H270J |
+| C7 | 1 | 0.22µF, 10V X5R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224MA |
 
 <!-- image -->
 
@@ -36,9 +36,9 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX8529EVKIT | 0°C to +70°C | 24 QSOP      |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX8529EVKIT | 0°C to +70°C | 24 QSOP |
 
 ## Recommended Equipment
 
@@ -64,50 +64,50 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## MAX8529 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C8            |     1 | 0.22µF, 35V X5R ceramic capacitor (0805) Taiyo Yuden GMK212BJ224KG |
-| C9            |     1 | 4.7µF, 10V X5R ceramic capacitor (1206) Taiyo Yuden LMK316BJ475ML  |
-| C13           |     1 | 390pF, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H391J         |
-| C15           |     1 | 1500pF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K        |
-| C16, C17      |     0 | Not installed                                                      |
-| D1            |     1 | 100mA, 30V, dual Schottky diode Central Semiconductor CMPSH-3A     |
-| L1            |     1 | 1.2µH, 5A inductor Coilcraft D01813P-122HC                         |
-| L2            |     1 | 2.2µH, 7A inductor Coilcraft D03316P-222HC                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C8 | 1 | 0.22µF, 35V X5R ceramic capacitor (0805) Taiyo Yuden GMK212BJ224KG |
+| C9 | 1 | 4.7µF, 10V X5R ceramic capacitor (1206) Taiyo Yuden LMK316BJ475ML |
+| C13 | 1 | 390pF, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H391J |
+| C15 | 1 | 1500pF, 50V X7R ceramic capacitor (0603) TDK C1608X7R1H152K |
+| C16, C17 | 0 | Not installed |
+| D1 | 1 | 100mA, 30V, dual Schottky diode Central Semiconductor CMPSH-3A |
+| L1 | 1 | 1.2µH, 5A inductor Coilcraft D01813P-122HC |
+| L2 | 1 | 2.2µH, 7A inductor Coilcraft D03316P-222HC |
 
 ## Component List (continued)
 
-| DESIGNATION      |   QTY | DESCRIPTION                                           |
-|------------------|-------|-------------------------------------------------------|
-| N1, N2           |     2 | Dual N-channel MOSFETs, 30V, 35m Ω Fairchild FDS6912A |
-| R1, R2, R11, R12 |     4 | 6.8 Ω ±5% resistors (0603)                            |
-| R3               |     1 | 21.5k Ω ±1% resistor (0603)                           |
-| R4               |     1 | 26.7k Ω ±1% resistor (0603)                           |
-| R5               |     1 | 620 Ω ±5% resistor (0603)                             |
-| R6, R16          |     2 | 10k Ω ±5% resistors (0603)                            |
-| R7               |     1 | 22k Ω ±5% resistor (0603)                             |
-| R8, R18          |     2 | 68k Ω ±5% resistors (0603)                            |
-| R9, R20, R21     |     3 | 100k Ω ±5% resistors (0603)                           |
-| R10              |     1 | 10 Ω ±5% resistor (0603)                              |
-| R13              |     1 | 24.9k Ω ±1% resistor (0603)                           |
-| R14              |     1 | 10.7k Ω ±1% resistor (0603)                           |
-| R15              |     1 | 560 Ω ±5% resistor (0603)                             |
-| R17              |     1 | 130k Ω ±5% resistor (0603)                            |
-| R19              |     1 | 4.99k Ω ±1% resistor (0603)                           |
-| R22              |     0 | Not installed                                         |
-| U1               |     1 | MAX8529EEG                                            |
-| None             |     1 | MAX8529 EV kit PC board                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| N1, N2 | 2 | Dual N-channel MOSFETs, 30V, 35m Ω Fairchild FDS6912A |
+| R1, R2, R11, R12 | 4 | 6.8 Ω ±5% resistors (0603) |
+| R3 | 1 | 21.5k Ω ±1% resistor (0603) |
+| R4 | 1 | 26.7k Ω ±1% resistor (0603) |
+| R5 | 1 | 620 Ω ±5% resistor (0603) |
+| R6, R16 | 2 | 10k Ω ±5% resistors (0603) |
+| R7 | 1 | 22k Ω ±5% resistor (0603) |
+| R8, R18 | 2 | 68k Ω ±5% resistors (0603) |
+| R9, R20, R21 | 3 | 100k Ω ±5% resistors (0603) |
+| R10 | 1 | 10 Ω ±5% resistor (0603) |
+| R13 | 1 | 24.9k Ω ±1% resistor (0603) |
+| R14 | 1 | 10.7k Ω ±1% resistor (0603) |
+| R15 | 1 | 560 Ω ±5% resistor (0603) |
+| R17 | 1 | 130k Ω ±5% resistor (0603) |
+| R19 | 1 | 4.99k Ω ±1% resistor (0603) |
+| R22 | 0 | Not installed |
+| U1 | 1 | MAX8529EEG |
+| None | 1 | MAX8529 EV kit PC board |
 
 ## Component Suppliers
 
-| SUPPLIER                | COMPONENT   | PHONE        | WEBSITE                  |
-|-------------------------|-------------|--------------|--------------------------|
-| Central Semiconductor   | Diodes      | 631-435-1110 | www.centralsemi.com      |
-| Coilcraft               | Inductors   | 800-322-2645 | www.coilcraft.com        |
-| Fairchild Semiconductor | MOSFETs     | 800-341-0392 | www.fairchildsemi.com    |
-| Panasonic               | Resistors   | 714-373-7366 | www.maco.panasonic.co.jp |
-| Taiyo Yuden             | Capacitors  | 408-573-4150 | www.t-yuden.com          |
-| TDK                     | Capacitors  | 888-835-6646 | www.component.tdk.com    |
+| SUPPLIER | COMPONENT | PHONE | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | Diodes | 631-435-1110 | www.centralsemi.com |
+| Coilcraft | Inductors | 800-322-2645 | www.coilcraft.com |
+| Fairchild Semiconductor | MOSFETs | 800-341-0392 | www.fairchildsemi.com |
+| Panasonic | Resistors | 714-373-7366 | www.maco.panasonic.co.jp |
+| Taiyo Yuden | Capacitors | 408-573-4150 | www.t-yuden.com |
+| TDK | Capacitors | 888-835-6646 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX8529 when contacting these suppliers.
 

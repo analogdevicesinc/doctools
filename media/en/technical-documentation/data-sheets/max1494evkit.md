@@ -15,12 +15,12 @@ The MAX1494 EV kit provides a proven PC board layout to facilitate evaluation of
 
 The MAX1494 EV system operates from a user-supplied 7VDC to 20VDC power supply. The evaluation software runs under Windows 95/98/2000/XP on a PC, interfacing to the EV system board through the computer's  serial  communications port. See the Quick Start section for setup and operating instructions.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C1, C2        |     2 | 10µF ± 20%, 10V X7R ceramic capacitors (1210) TDK C3225X7R1C106M   |
-| C3-C6         |     4 | 0.47µF ± 10%, 16V X7R ceramic capacitors (0805) TDK C2012X7R1C474K |
-| C7, C8, C9    |     3 | 0.1µF ± 20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K  |
-| CLK           |     1 | BNC 50 Ω PC board vertical mount A/D ELECTRONICS 580-002-00        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 10µF ± 20%, 10V X7R ceramic capacitors (1210) TDK C3225X7R1C106M |
+| C3-C6 | 4 | 0.47µF ± 10%, 16V X7R ceramic capacitors (0805) TDK C2012X7R1C474K |
+| C7, C8, C9 | 3 | 0.1µF ± 20%, 16V X7R ceramic capacitors (0603) TDK C1608X7R1C104K |
+| CLK | 1 | BNC 50 Ω PC board vertical mount A/D ELECTRONICS 580-002-00 |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -32,30 +32,30 @@ Windows is a registered trademark of Microsoft Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | INTERFACE TYPE   |
-|--------------|--------------|------------------|
-| MAX1494EVKIT | 0°C to +70°C | User supplied    |
+| PART | TEMP RANGE | INTERFACE TYPE |
+| - | - | - |
+| MAX1494EVKIT | 0°C to +70°C | User supplied |
 | MAX1494EVC16 | 0°C to +70°C | Windows software |
 
 Note: The MAX1494 evaluation software is designed for use with the complete evaluation system (MAX1494EVC16). The MAX1494EVC16 includes the 68HC16MODULE-DIP module together with the MAX1494EVKIT. If the MAX1494 evaluation software will not be used, the MAX1494EVKIT board can be purchased by itself, without the µC.
 
 ## MAX1494EV16 System Component List
 
-| PART             |   QTY | DESCRIPTION      |
-|------------------|-------|------------------|
-| MAX1494EVKIT     |     1 | MAX1494 EV kit   |
-| 68HC16MODULE-DIP |     1 | 68HC16 µC module |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX1494EVKIT | 1 | MAX1494 EV kit |
+| 68HC16MODULE-DIP | 1 | 68HC16 µC module |
 
 ## MAX1494EVKIT Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                               |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------|
-| FB1           |     1 | Ferrite bead (0805) Murata BLM21AH102SN1                                                                  |
-| J1            |     1 | 2 x 20 right angle socket, SamTec SSW-120-02-S-D-RA Methode Electronics RS2R-40-G                         |
-| JU1           |     1 | 3-pin header                                                                                              |
-| JU1-JU6       |     6 | Shunts                                                                                                    |
-| JU2-JU6       |     5 | 2-pin headers                                                                                             |
-| LCD1          |     1 | Triplexed liquid crystal display (LCD), ICL7129 type DCI Inc. 04-0925-00 or Varitronix VIM-503-DP-FC-S-HV |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| FB1 | 1 | Ferrite bead (0805) Murata BLM21AH102SN1 |
+| J1 | 1 | 2 x 20 right angle socket, SamTec SSW-120-02-S-D-RA Methode Electronics RS2R-40-G |
+| JU1 | 1 | 3-pin header |
+| JU1-JU6 | 6 | Shunts |
+| JU2-JU6 | 5 | 2-pin headers |
+| LCD1 | 1 | Triplexed liquid crystal display (LCD), ICL7129 type DCI Inc. 04-0925-00 or Varitronix VIM-503-DP-FC-S-HV |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -73,19 +73,19 @@ Features
 
 ## MAX1494EVKIT Component List (continued)
 
-| DESIGNATION            |   QTY | DESCRIPTION                                     |
-|------------------------|-------|-------------------------------------------------|
-| LCD1 (2 rows)          |     2 | 15-pin socket strips                            |
-| R1                     |     1 | 133k Ω ±1% resistor (1206)                      |
-| R2                     |     1 | 100k Ω ±1% resistor (1206)                      |
-| R3-R7                  |     5 | 1k Ω ±5% resistors (1206)                       |
-| TP1-TP4                |     4 | 8-pin headers                                   |
-| U1                     |     1 | MAX1494CCJ (32-pin TQFP)                        |
-| U2                     |     1 | MAX1615EUK-T                                    |
-| U3, U4                 |     2 | MAX1840EUB or MAX1841EUB                        |
-| U5                     |     1 | MAX6062AEUR-T                                   |
-| AIN+, AIN-, REF+, REF- |     4 | Noninsulated banana jacks Mouser 530-108-0740-1 |
-| None                   |     1 | MAX1494 EV kit PC board                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| LCD1 (2 rows) | 2 | 15-pin socket strips |
+| R1 | 1 | 133k Ω ±1% resistor (1206) |
+| R2 | 1 | 100k Ω ±1% resistor (1206) |
+| R3-R7 | 5 | 1k Ω ±5% resistors (1206) |
+| TP1-TP4 | 4 | 8-pin headers |
+| U1 | 1 | MAX1494CCJ (32-pin TQFP) |
+| U2 | 1 | MAX1615EUK-T |
+| U3, U4 | 2 | MAX1840EUB or MAX1841EUB |
+| U5 | 1 | MAX6062AEUR-T |
+| AIN+, AIN-, REF+, REF- | 4 | Noninsulated banana jacks Mouser 530-108-0740-1 |
+| None | 1 | MAX1494 EV kit PC board |
 
 ## Quick Start
 
@@ -129,9 +129,9 @@ The evaluation software implements several math functions  found in physical sys
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          | WEBSITE               |
-|------------|--------------|--------------|-----------------------|
-| TDK        | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -165,24 +165,24 @@ The evaluation software implements several math functions  found in physical sys
 
 Table 1. Graph Tool Buttons
 
-| TOOL   | FUNCTION                                                 |
-|--------|----------------------------------------------------------|
-|        | Show the entire available input range.                   |
-|        | Expand the graph data to fill the window.                |
-|        | Move the view left or right.                             |
-|        | Move the view up or down.                                |
-|        | Expand or contract the x-axis.                           |
-|        | Expand or contract the y-axis.                           |
-|        | Load data from a file.                                   |
-|        | Save data to a file.                                     |
-|        | Option to write a header line when saving data.          |
-|        | Option to write line numbers when saving data.           |
-|        | View code vs. time plot.                                 |
-|        | View histogram plot (cumulative frequency of each code). |
-|        | View table.                                              |
-|        | Show minimum in tabular view.                            |
-|        | Show maximum in tabular view.                            |
-|        | Show span in tabular view. Span = maximum - minimum.     |
+| TOOL | FUNCTION |
+| - | - |
+|  | Show the entire available input range. |
+|  | Expand the graph data to fill the window. |
+|  | Move the view left or right. |
+|  | Move the view up or down. |
+|  | Expand or contract the x-axis. |
+|  | Expand or contract the y-axis. |
+|  | Load data from a file. |
+|  | Save data to a file. |
+|  | Option to write a header line when saving data. |
+|  | Option to write line numbers when saving data. |
+|  | View code vs. time plot. |
+|  | View histogram plot (cumulative frequency of each code). |
+|  | View table. |
+|  | Show minimum in tabular view. |
+|  | Show maximum in tabular view. |
+|  | Show span in tabular view. Span = maximum - minimum. |
 
 control bit  to  one  if  it  is  not  already  set.  The  software also offers to clear the seg\_sel control bit to zero if it is not already clear.
 
@@ -204,17 +204,17 @@ The Control Register tab provides access to all control register bits.  Drop dow
 
 <!-- image -->
 
-| TOOL   | FUNCTION                                                                                                        |
-|--------|-----------------------------------------------------------------------------------------------------------------|
-|        | Show number of samples in tabular view.                                                                         |
-|        | Show sum of the samples in tabular view.                                                                        |
-|        | Show sum of the squares of the samples in tabular view.                                                         |
-|        | Show arithmetic mean in tabular view: Mean n = ∑ × ( )                                                          |
-|        | Show standard deviation in tabular view: S dard deviation n n n n n tan = × ( ) × ∑       ∑ ( ) 2 2 1 - - |
-|        | Show root of the mean of the squares (RMS) in tabular view: RMS n = ∑ × ( ) 2                                   |
-|        | Channel 0 enable (ADC result)                                                                                   |
-|        | Channel 1 enable (math result)                                                                                  |
-|        | Channel 2 enable (20-bit ADC result)                                                                            |
+| TOOL | FUNCTION |
+| - | - |
+|  | Show number of samples in tabular view. |
+|  | Show sum of the samples in tabular view. |
+|  | Show sum of the squares of the samples in tabular view. |
+|  | Show arithmetic mean in tabular view: Mean n = ∑ × ( ) |
+|  | Show standard deviation in tabular view: S dard deviation n n n n n tan = × ( ) × ∑       ∑ ( ) 2 2 1 - - |
+|  | Show root of the mean of the squares (RMS) in tabular view: RMS n = ∑ × ( ) 2 |
+|  | Channel 0 enable (ADC result) |
+|  | Channel 1 enable (math result) |
+|  | Channel 2 enable (20-bit ADC result) |
 
 ## Limit Registers, ADC Offset, ADC Result, LCD, Peak
 
@@ -236,20 +236,20 @@ Whenever the LCD Segments tab is activated, the software offers to set the seg\_
 
 ## Table 2. Jumper Functions
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                          |
-|----------|------------------|---------------------------------------------------|
-| JU1      | 1-2*             | DV DD = +5V.                                      |
-| JU1      | 2-3              | DV DD = +3V.                                      |
-| JU2      | Closed*          | V DISP = GND.                                     |
-| JU2      | Open             | Apply V DISP voltage at VDISP pad.                |
-| JU3      | Closed*          | Banana jack AIN+ connects to AIN+ input pin.      |
-| JU3      | Open             | Insert custom filtering between JU3 pins 1 and 2. |
-| JU4      | Closed*          | Banana jack AIN- connects to AIN- input pin.      |
-| JU4      | Open             | Insert custom filtering between JU4 pins 1 and 2. |
-| JU5      | Closed*          | REF- = GND.                                       |
-| JU5      | Open             | REF- must be provided by user.                    |
-| JU6      | Closed*          | REF+ = +2.048V from U5, MAX6062.                  |
-| JU6      | Open             | REF+ must be provided by user.                    |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| JU1 | 1-2* | DV DD = +5V. |
+| JU1 | 2-3 | DV DD = +3V. |
+| JU2 | Closed* | V DISP = GND. |
+| JU2 | Open | Apply V DISP voltage at VDISP pad. |
+| JU3 | Closed* | Banana jack AIN+ connects to AIN+ input pin. |
+| JU3 | Open | Insert custom filtering between JU3 pins 1 and 2. |
+| JU4 | Closed* | Banana jack AIN- connects to AIN- input pin. |
+| JU4 | Open | Insert custom filtering between JU4 pins 1 and 2. |
+| JU5 | Closed* | REF- = GND. |
+| JU5 | Open | REF- must be provided by user. |
+| JU6 | Closed* | REF+ = +2.048V from U5, MAX6062. |
+| JU6 | Open | REF+ must be provided by user. |
 
 LCDs with only 12 segment lines (such as the VIM503) do not support hold or peak annunciators, however, the device and the kit do support hold or peak annunciators.
 
@@ -273,15 +273,15 @@ The MAX1494 device under test (U1) is a low-power, 4.5-digit ADC with integrated
 
 ## Table 3. Stand-Alone Interface Pin Functions
 
-|   U1 PIN | MAX1494 FUNCTION   | MAX1493/MAX1495 FUNCTION   |
-|----------|--------------------|----------------------------|
-|        7 | EOC                | RANGE                      |
-|        8 | CS                 | DPSET1                     |
-|        9 | DIN                | DPSET2                     |
-|       10 | SCLK               | PEAK                       |
-|       11 | DOUT               | HOLD                       |
-|       28 | VDISP              | DPON                       |
-|       30 | CLK                | INTREF                     |
+| U1 PIN | MAX1494 FUNCTION | MAX1493/MAX1495 FUNCTION |
+| - | - | - |
+| 7 | EOC | RANGE |
+| 8 | CS | DPSET1 |
+| 9 | DIN | DPSET2 |
+| 10 | SCLK | PEAK |
+| 11 | DOUT | HOLD |
+| 28 | VDISP | DPON |
+| 30 | CLK | INTREF |
 
 The EV kit includes a MAX1615 +3V/+5V linear regulator (U2) and a set of MAX1840/MAX1841 level shifters (U3 and U4) to support using the +3V MAX1494 with the +5V µC.
 

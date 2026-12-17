@@ -5,31 +5,31 @@ The MAX2406 evaluation kit (EV kit) simplifies testing of the  MAX2406. This EV 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION                   |   QTY | DESCRIPTION                             |
-|-------------------------------|-------|-----------------------------------------|
-| C1, C2                        |     2 | 47pF ceramic capacitors                 |
-| C3, C7, C8, C13               |     4 | 220pF ceramic capacitors                |
-| C4, C5, C11, C12              |     4 | 1000pF ceramic capacitors               |
-| C6, C15                       |     2 | 1pF ceramic capacitors                  |
-| C9                            |     1 | 10µF tantalum capacitor AVX TAJC106K016 |
-| C10, C14                      |     2 | 0.1µF ceramic capacitors                |
-| IF, LNAIN, LO, LNAOUT, RXMXIN |     5 | SMA connectors (PC edge mount)          |
-| JU1                           |     1 | 3-pin header                            |
-| L1, L2, L6, L7                |     4 | 27nH inductors Coilcraft 1008CS-270XMBC |
-| L3                            |     1 | 4:1 balun Toko 617DB-1010 type B4F      |
-| L4                            |     0 | Not installed                           |
-| L5                            |     1 | 4.7nH inductor Toko LL2012-F4N7S        |
-| R1                            |     1 | 1k Ω resistor                           |
-| R2, R3                        |     2 | 0 Ω resistors                           |
-| R4                            |     0 | Not installed                           |
-| U1                            |     1 | MAX2406EEP (20 QSOP)                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 47pF ceramic capacitors |
+| C3, C7, C8, C13 | 4 | 220pF ceramic capacitors |
+| C4, C5, C11, C12 | 4 | 1000pF ceramic capacitors |
+| C6, C15 | 2 | 1pF ceramic capacitors |
+| C9 | 1 | 10µF tantalum capacitor AVX TAJC106K016 |
+| C10, C14 | 2 | 0.1µF ceramic capacitors |
+| IF, LNAIN, LO, LNAOUT, RXMXIN | 5 | SMA connectors (PC edge mount) |
+| JU1 | 1 | 3-pin header |
+| L1, L2, L6, L7 | 4 | 27nH inductors Coilcraft 1008CS-270XMBC |
+| L3 | 1 | 4:1 balun Toko 617DB-1010 type B4F |
+| L4 | 0 | Not installed |
+| L5 | 1 | 4.7nH inductor Toko LL2012-F4N7S |
+| R1 | 1 | 1k Ω resistor |
+| R2, R3 | 2 | 0 Ω resistors |
+| R4 | 0 | Not installed |
+| U1 | 1 | MAX2406EEP (20 QSOP) |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE/ FAX                     | INTERNET                 |
-|------------|--------------------------------|--------------------------|
-| Coilcraft  | (847) 639-6400/ (847) 639-1469 | http://www.coilcraft.com |
-| AVX        | (803) 946-0690/ (803) 626-3123 | http://www.avxcorp.com   |
+| SUPPLIER | PHONE/ FAX | INTERNET |
+| - | - | - |
+| Coilcraft | (847) 639-6400/ (847) 639-1469 | http://www.coilcraft.com |
+| AVX | (803) 946-0690/ (803) 626-3123 | http://www.avxcorp.com |
 
 <!-- image -->
 
@@ -42,9 +42,9 @@ The MAX2406 evaluation kit (EV kit) simplifies testing of the  MAX2406. This EV 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART         | TEMP. RANGE    | IC PACKAGE   |
-|--------------|----------------|--------------|
-| MAX2406EVKIT | -40°C to +85°C | 20 QSOP      |
+| PART | TEMP. RANGE | IC PACKAGE |
+| - | - | - |
+| MAX2406EVKIT | -40°C to +85°C | 20 QSOP |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 

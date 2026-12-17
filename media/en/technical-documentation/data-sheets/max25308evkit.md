@@ -85,52 +85,52 @@ The default device populated on the board is a MAX25308AATEA/V+.  This  is  a  3
 
 ## MAX25308 EV Kit Jumpers, Test points, and Connectors
 
-| JUMPER/TEST POINTS/CONNECTORS   | TYPE       | SIGNAL   | DEFAULT POSITION   | FUNCTION                                                                                  |
-|---------------------------------|------------|----------|--------------------|-------------------------------------------------------------------------------------------|
-| EN_1                            | Jumper     | EN1      | OFF                | Jumper for activating Channel 1 enable signal                                             |
-| EN_2                            | Jumper     | EN2      | OFF                | Jumper for activating Channel 2 enable signal                                             |
-| EN_3                            | Jumper     | EN3      | OFF                | Jumper for activating Channel 3 enable signal                                             |
-| RESETB1                         | Jumper     | RESETB1  | NA                 | Jumper to connect Channel 1 power good (RESETB) signal                                    |
-| RESETB2                         | Jumper     | RESETB2  | NA                 | Jumper to connect Channel 2 power good (RESETB) signal                                    |
-| RESETB3                         | Jumper     | RESETB3  | NA                 | Jumper to connect Channel 3 power good (RESETB) signal                                    |
-| IN_1-2                          | Jumper     | V IN1    | NA                 | Jumper to connect IN2 and IN1. IN2 is supplied from channel1 input (IN1)                  |
-| IN_1-3                          | Jumper     | V IN1    | NA                 | Jumper to connect IN3 and IN1. IN3 is supplied from channel1 input (IN1)                  |
-| RESETB_1                        | Test point | RESETB1  | NA                 | Test point to monitor Channel 1 power good signal                                         |
-| RESETB_2                        | Test point | RESETB2  | NA                 | Test point to monitor Channel 2 power good signal                                         |
-| RESETB_3                        | Test point | RESETB3  | NA                 | Test point to monitor Channel 3 power good signal                                         |
-| IN1_S                           | Test point | V IN1    | NA                 | Test point to measure Channel 1 input voltage                                             |
-| IN2_S                           | Test point | V IN2    | NA                 | Test point to measure Channel 2 input voltage                                             |
-| IN3_S                           | Test point | V IN3    | NA                 | Test point to measure Channel 3 input voltage                                             |
-| OUT1_S                          | Test point | V OUT1   | NA                 | Test point to monitor Channel 1 output voltage                                            |
-| OUT2_S                          | Test point | V OUT2   | NA                 | Test point to monitor Channel 2 output voltage                                            |
-| OUT3_S                          | Test point | V OUT3   | NA                 | Test point to monitor Channel 3 output voltage                                            |
-| VOUT1                           | Connector  | V OUT1   | NA                 | SMAconnector to measure Channel 1 output voltage. Can also be used for noise measurement. |
-| VOUT2                           | Connector  | V OUT2   | NA                 | SMAconnector to measure Channel 1 output voltage. Can also be used for noise measurement. |
-| VOUT3                           | Connector  | V OUT3   | NA                 | SMAconnector to measure Channel 1 output voltage. Can also be used for noise measurement. |
-| GNDS_1, GNDS_2, GNDS_3          | Test point | GND      | NA                 | Additional ground points provided                                                         |
+| JUMPER/TEST POINTS/CONNECTORS | TYPE | SIGNAL | DEFAULT POSITION | FUNCTION |
+| - | - | - | - | - |
+| EN_1 | Jumper | EN1 | OFF | Jumper for activating Channel 1 enable signal |
+| EN_2 | Jumper | EN2 | OFF | Jumper for activating Channel 2 enable signal |
+| EN_3 | Jumper | EN3 | OFF | Jumper for activating Channel 3 enable signal |
+| RESETB1 | Jumper | RESETB1 | NA | Jumper to connect Channel 1 power good (RESETB) signal |
+| RESETB2 | Jumper | RESETB2 | NA | Jumper to connect Channel 2 power good (RESETB) signal |
+| RESETB3 | Jumper | RESETB3 | NA | Jumper to connect Channel 3 power good (RESETB) signal |
+| IN_1-2 | Jumper | V IN1 | NA | Jumper to connect IN2 and IN1. IN2 is supplied from channel1 input (IN1) |
+| IN_1-3 | Jumper | V IN1 | NA | Jumper to connect IN3 and IN1. IN3 is supplied from channel1 input (IN1) |
+| RESETB_1 | Test point | RESETB1 | NA | Test point to monitor Channel 1 power good signal |
+| RESETB_2 | Test point | RESETB2 | NA | Test point to monitor Channel 2 power good signal |
+| RESETB_3 | Test point | RESETB3 | NA | Test point to monitor Channel 3 power good signal |
+| IN1_S | Test point | V IN1 | NA | Test point to measure Channel 1 input voltage |
+| IN2_S | Test point | V IN2 | NA | Test point to measure Channel 2 input voltage |
+| IN3_S | Test point | V IN3 | NA | Test point to measure Channel 3 input voltage |
+| OUT1_S | Test point | V OUT1 | NA | Test point to monitor Channel 1 output voltage |
+| OUT2_S | Test point | V OUT2 | NA | Test point to monitor Channel 2 output voltage |
+| OUT3_S | Test point | V OUT3 | NA | Test point to monitor Channel 3 output voltage |
+| VOUT1 | Connector | V OUT1 | NA | SMAconnector to measure Channel 1 output voltage. Can also be used for noise measurement. |
+| VOUT2 | Connector | V OUT2 | NA | SMAconnector to measure Channel 1 output voltage. Can also be used for noise measurement. |
+| VOUT3 | Connector | V OUT3 | NA | SMAconnector to measure Channel 1 output voltage. Can also be used for noise measurement. |
+| GNDS_1, GNDS_2, GNDS_3 | Test point | GND | NA | Additional ground points provided |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25308EVKIT# | EV Kit |
 
 ## MAX25308 EV Kit Bill of Materials
 
-| REFERENCE                                                    | VALUE   | DESCRIPTION                                                                                                           | MANUFACTURER                      | MFG PART #                     |
-|--------------------------------------------------------------|---------|-----------------------------------------------------------------------------------------------------------------------|-----------------------------------|--------------------------------|
-| C2, C3                                                       | 1UF     | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                              | TDK                               | CGA3E1X7R1E105K080AC           |
-| C1, C4                                                       | 4.7UF   | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R          | TDK                               | CGA4J3X7R1C475K125AE           |
-| C5, C6                                                       | 2.2UF   | CAPACITOR; SMT (0603); CERAMIC; 2.2UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R                                | TDK                               | CGA3E1X7R0J225K080AC           |
-| C7-C9                                                        | 0.01UF  | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R                            | MURATA                            | GRM155R71H103JA88              |
-| C10                                                          | 150UF   | CAP TANT POLY 150UF 6.3V 2917 (7343 Metric) 25mOhm                                                                    | Panasonic Electronic Components   | 6THE150M                       |
-| EN_1-EN_3                                                    | -       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                             | SULLINS                           | PEC03SAAN                      |
-| GNDS_1-GNDS_3, IN1_S-IN3_S, OUT1_S-OUT3_S, RESETB_1-RESETB_3 | -       | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISHED | Keystone Electronics              | 5005                           |
-| IN1-IN3, OUT1-OUT3, PGND1-PGND3                              | -       | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE- S; 20AWG                             | WEICO WIRE                        | 9020 BUSS                      |
-| IN_1-2, IN_1-3, RESETB1-RESETB3                              | -       | CONNECTOR; MALE; 2.54MM PIN HEADER; STRAIGHT; 2PINS                                                                   | WURTH ELECTRONICS INC             | 61300211121                    |
-| R1-R6                                                        | 10K     | RESISTOR; 0603; 10K OHM; 0.1%; 25PPM; 0.1W; THICK FILM                                                                | VISHAY DALE;KOA SPEER ELECTRONICS | TNPW060310K0BE; RN731JTTD1002B |
-| VOUT1-VOUT3                                                  | -       | CONNECTOR; FEMALE; SMA MIXED TECHNOLOGY; STRAIGHT; 5PINS                                                              | SAMTEC                            | SMA-J-P-H-ST-MT1               |
-| J1                                                           | -       | EVKIT PART - IC                                                                                                       | MAXIM                             | MAX25308AATEA/V+               |
+| REFERENCE | VALUE | DESCRIPTION | MANUFACTURER | MFG PART # |
+| - | - | - | - | - |
+| C2, C3 | 1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 1UF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK | CGA3E1X7R1E105K080AC |
+| C1, C4 | 4.7UF | CAPACITOR; SMT (0805); CERAMIC CHIP; 4.7UF; 16V; TOL=10%; MODEL=GRM SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK | CGA4J3X7R1C475K125AE |
+| C5, C6 | 2.2UF | CAPACITOR; SMT (0603); CERAMIC; 2.2UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R | TDK | CGA3E1X7R0J225K080AC |
+| C7-C9 | 0.01UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.01UF; 50V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R | MURATA | GRM155R71H103JA88 |
+| C10 | 150UF | CAP TANT POLY 150UF 6.3V 2917 (7343 Metric) 25mOhm | Panasonic Electronic Components | 6THE150M |
+| EN_1-EN_3 | - | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS | SULLINS | PEC03SAAN |
+| GNDS_1-GNDS_3, IN1_S-IN3_S, OUT1_S-OUT3_S, RESETB_1-RESETB_3 | - | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISHED | Keystone Electronics | 5005 |
+| IN1-IN3, OUT1-OUT3, PGND1-PGND3 | - | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE- S; 20AWG | WEICO WIRE | 9020 BUSS |
+| IN_1-2, IN_1-3, RESETB1-RESETB3 | - | CONNECTOR; MALE; 2.54MM PIN HEADER; STRAIGHT; 2PINS | WURTH ELECTRONICS INC | 61300211121 |
+| R1-R6 | 10K | RESISTOR; 0603; 10K OHM; 0.1%; 25PPM; 0.1W; THICK FILM | VISHAY DALE;KOA SPEER ELECTRONICS | TNPW060310K0BE; RN731JTTD1002B |
+| VOUT1-VOUT3 | - | CONNECTOR; FEMALE; SMA MIXED TECHNOLOGY; STRAIGHT; 5PINS | SAMTEC | SMA-J-P-H-ST-MT1 |
+| J1 | - | EVKIT PART - IC | MAXIM | MAX25308AATEA/V+ |
 
 Evaluates: MAX25308
 
@@ -172,9 +172,9 @@ Figure 7. MAX25308 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 4/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 4/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

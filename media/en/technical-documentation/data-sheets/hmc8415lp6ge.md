@@ -31,20 +31,20 @@ The HMC8415LP6GE is ideal for pulsed applications, such as wireless weather, mar
 
 ## TABLE OF CONTENTS
 
-| Features .............................................................................................. 1   |
-|-------------------------------------------------------------------------------------------------------------|
-| Applications....................................................................................... 1       |
-| Functional Block Diagram .............................................................. 1                   |
-| General Description......................................................................... 1              |
-| Revision History ............................................................................... 2          |
-| Specifications..................................................................................... 3       |
-| Electrical Specifications............................................................... 3                  |
-| Total Target Quiescent Current byV DDxA /V DDxB ....................... 4                                   |
-| Absolute Maximum Ratings............................................................ 5                      |
-| Thermal Resistance ...................................................................... 5                 |
-| ESD Caution.................................................................................. 5             |
-| Pin Configuration and Function Descriptions............................. 6                                  |
-| Interface Schematics..................................................................... 7                 |
+| Features .............................................................................................. 1 |
+| - |
+| Applications....................................................................................... 1 |
+| Functional Block Diagram .............................................................. 1 |
+| General Description......................................................................... 1 |
+| Revision History ............................................................................... 2 |
+| Specifications..................................................................................... 3 |
+| Electrical Specifications............................................................... 3 |
+| Total Target Quiescent Current byV DDxA /V DDxB ....................... 4 |
+| Absolute Maximum Ratings............................................................ 5 |
+| Thermal Resistance ...................................................................... 5 |
+| ESD Caution.................................................................................. 5 |
+| Pin Configuration and Function Descriptions............................. 6 |
+| Interface Schematics..................................................................... 7 |
 
 ## REVISION HISTORY
 
@@ -58,18 +58,18 @@ Changes to Ordering Guide ......................................................
 
 9/2018-Revision 0: Initial Version
 
-| Typical Performance Characteristics ..............................................8                                                                       |    |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------|----|
-| Theory of Operation ......................................................................                                                                | 14 |
-| Applications Information..............................................................                                                                    | 15 |
-| Typical Application Circuit and Pulsor Circuit .....................                                                                                      | 17 |
+| Typical Performance Characteristics ..............................................8 |  |
+| - | - |
+| Theory of Operation ...................................................................... | 14 |
+| Applications Information.............................................................. | 15 |
+| Typical Application Circuit and Pulsor Circuit ..................... | 17 |
 | Using the EV1HMC8415LP6G with the Drain Bias Pulsor Board................................................................................................ | 19 |
-| Recommended Bias Sequence..................................................                                                                               | 20 |
-| Making Average to Pulsed Approximations ...............................                                                                                   | 21 |
-| Evaluation PCB...............................................................................                                                             | 22 |
-| Bill of Materials...........................................................................                                                              | 22 |
-| Outline Dimensions.......................................................................                                                                 | 23 |
-| Ordering Guide ..........................................................................                                                                 | 23 |
+| Recommended Bias Sequence.................................................. | 20 |
+| Making Average to Pulsed Approximations ............................... | 21 |
+| Evaluation PCB............................................................................... | 22 |
+| Bill of Materials........................................................................... | 22 |
+| Outline Dimensions....................................................................... | 23 |
+| Ordering Guide .......................................................................... | 23 |
 
 ## SPECIFICATIONS
 
@@ -79,45 +79,45 @@ TA = 25°C, VDDxA/VDDxB = 28 V , target quiescent current (IDQ) = 1000 mA, drain
 
 Table 1.
 
-| Parameter                 | Symbol   |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                                                                                                                                     |
-|---------------------------|----------|-------|-------|-------|--------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| FREQUENCY RANGE           |          |     9 |       |    10 | GHz    |                                                                                                                                                              |
-| GAIN                      |          |       |       |       |        |                                                                                                                                                              |
-| Small Signal Small Signal |          |    30 |  32.5 |       | dB     |                                                                                                                                                              |
-| Flatness                  |          |       |     1 |       | dB     |                                                                                                                                                              |
-| Power Gain                |          |       |    23 |       | dB     | Input power (P IN ) = 23dBm                                                                                                                                  |
-|                           |          |       |    24 |       | dB     | P IN = 21dBm                                                                                                                                                 |
-| RETURN LOSS               |          |       |       |       |        |                                                                                                                                                              |
-| Input                     |          |       |    20 |       | dB     |                                                                                                                                                              |
-| Output                    |          |       |    10 |       | dB     |                                                                                                                                                              |
-| POWER                     |          |       |       |       |        |                                                                                                                                                              |
-| Output Power              | P OUT    |       |    46 |       | dBm    | P IN = 23dBm                                                                                                                                                 |
-|                           |          |       |    45 |       | dBm    | P IN = 21dBm                                                                                                                                                 |
-| Power Added Efficiency    | PAE      |       |    40 |       | %      | P IN = 23dBm                                                                                                                                                 |
-|                           |          |       |  37.5 |       | %      | P IN = 21dBm                                                                                                                                                 |
-| TARGET QUIESCENT CURRENT  | I DQ     |       |  1000 |       | mA     | Adjust theV GG (V GGxA /V GGxB ) between -4.0V and -1.5V to achieve an I DQ = 1000 mAtypical,V GG (V GGxA /V GGxB ) = -2.5V typical to achieve I DQ = 1000mA |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  | 9 |  | 10 | GHz |  |
+| GAIN |  |  |  |  |  |  |
+| Small Signal Small Signal |  | 30 | 32.5 |  | dB |  |
+| Flatness |  |  | 1 |  | dB |  |
+| Power Gain |  |  | 23 |  | dB | Input power (P IN ) = 23dBm |
+|  |  |  | 24 |  | dB | P IN = 21dBm |
+| RETURN LOSS |  |  |  |  |  |  |
+| Input |  |  | 20 |  | dB |  |
+| Output |  |  | 10 |  | dB |  |
+| POWER |  |  |  |  |  |  |
+| Output Power | P OUT |  | 46 |  | dBm | P IN = 23dBm |
+|  |  |  | 45 |  | dBm | P IN = 21dBm |
+| Power Added Efficiency | PAE |  | 40 |  | % | P IN = 23dBm |
+|  |  |  | 37.5 |  | % | P IN = 21dBm |
+| TARGET QUIESCENT CURRENT | I DQ |  | 1000 |  | mA | Adjust theV GG (V GGxA /V GGxB ) between -4.0V and -1.5V to achieve an I DQ = 1000 mAtypical,V GG (V GGxA /V GGxB ) = -2.5V typical to achieve I DQ = 1000mA |
 
 TA = 25°C, VDDxA/VDDxB = 28 V , IDQ = 1000 mA, drain bias pulse width = 100 µs, 10% duty cycle, and the frequency range = 10 GHz to 10.5 GHz, unless otherwise noted.
 
 Table 2.
 
-| Parameter                | Symbol      | Typ         | Unit        | Test Conditions/Comments                                                                                                                                     |             |             |
-|--------------------------|-------------|-------------|-------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|-------------|
-| FREQUENCY RANGE          |             |             | GHz         |                                                                                                                                                              |             |             |
-| GAIN                     | GAIN        | GAIN        | GAIN        | GAIN                                                                                                                                                         | GAIN        | GAIN        |
-| Small Signal             |             | 28          | dB          |                                                                                                                                                              |             |             |
-| Small Signal Flatness    |             | 5           | dB          |                                                                                                                                                              |             |             |
-| Power Gain               |             | 22          | dB          | P IN = 23dBm                                                                                                                                                 |             |             |
-|                          |             | 23.5        | dB          | P IN = 21dBm                                                                                                                                                 |             |             |
-| RETURN LOSS              | RETURN LOSS | RETURN LOSS | RETURN LOSS | RETURN LOSS                                                                                                                                                  | RETURN LOSS | RETURN LOSS |
-| Input                    |             | 17          | dB          |                                                                                                                                                              |             |             |
-| Output                   |             | 8           | dB          |                                                                                                                                                              |             |             |
-| POWER                    | POWER       | POWER       | POWER       | POWER                                                                                                                                                        | POWER       | POWER       |
-| Output Power             | P OUT       | 45          | dBm         | P IN = 23dBm                                                                                                                                                 |             |             |
-|                          |             | 44.5        | dBm         | P IN = 21dBm                                                                                                                                                 |             |             |
-| Power Added Efficiency   | PAE         | 37.5        | %           | P IN = 23dBm                                                                                                                                                 |             |             |
-|                          |             | 37.5        | %           | P IN = 21dBm                                                                                                                                                 |             |             |
-| TARGET QUIESCENT CURRENT | I DQ        | 1000        | mA          | Adjust theV GG (V GGxA /V GGxB ) between -4.0V and -1.5V to achieve an I DQ = 1000 mAtypical,V GG (V GGxA /V GGxB ) = -2.5V typical to achieve I DQ = 1000mA |             |             |
+| Parameter | Symbol | Typ | Unit | Test Conditions/Comments |  |  |
+| - | - | - | - | - | - | - |
+| FREQUENCY RANGE |  |  | GHz |  |  |  |
+| GAIN | GAIN | GAIN | GAIN | GAIN | GAIN | GAIN |
+| Small Signal |  | 28 | dB |  |  |  |
+| Small Signal Flatness |  | 5 | dB |  |  |  |
+| Power Gain |  | 22 | dB | P IN = 23dBm |  |  |
+|  |  | 23.5 | dB | P IN = 21dBm |  |  |
+| RETURN LOSS | RETURN LOSS | RETURN LOSS | RETURN LOSS | RETURN LOSS | RETURN LOSS | RETURN LOSS |
+| Input |  | 17 | dB |  |  |  |
+| Output |  | 8 | dB |  |  |  |
+| POWER | POWER | POWER | POWER | POWER | POWER | POWER |
+| Output Power | P OUT | 45 | dBm | P IN = 23dBm |  |  |
+|  |  | 44.5 | dBm | P IN = 21dBm |  |  |
+| Power Added Efficiency | PAE | 37.5 | % | P IN = 23dBm |  |  |
+|  |  | 37.5 | % | P IN = 21dBm |  |  |
+| TARGET QUIESCENT CURRENT | I DQ | 1000 | mA | Adjust theV GG (V GGxA /V GGxB ) between -4.0V and -1.5V to achieve an I DQ = 1000 mAtypical,V GG (V GGxA /V GGxB ) = -2.5V typical to achieve I DQ = 1000mA |  |  |
 
 <!-- image -->
 
@@ -127,32 +127,32 @@ Table 2.
 
 Table 3.
 
-| Parameter                                                      | Symbol   | Min   | Typ            | Max   | Unit   | Test Conditions/Comments                                                                 |
-|----------------------------------------------------------------|----------|-------|----------------|-------|--------|------------------------------------------------------------------------------------------|
-| TARGET QUIESCENT CURRENT                                       | I DQ     |       |                |       |        | Adjust theV GG (V GGxA /V GGxB ) from -4.0V to -1.5V to achieve an I DQ = 1000 mAtypical |
-| V DDxA /V DDxB = 24V V DDxA /V DDxB = 28V V DDxA /V DDxB = 32V |          |       | 1000 1000 1000 |       | mA mA  |                                                                                          |
-|                                                                |          |       |                |       | mA     |                                                                                          |
+| Parameter | Symbol | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - | - |
+| TARGET QUIESCENT CURRENT | I DQ |  |  |  |  | Adjust theV GG (V GGxA /V GGxB ) from -4.0V to -1.5V to achieve an I DQ = 1000 mAtypical |
+| V DDxA /V DDxB = 24V V DDxA /V DDxB = 28V V DDxA /V DDxB = 32V |  |  | 1000 1000 1000 |  | mA mA |  |
+|  |  |  |  |  | mA |  |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
 Table 4.
 
-| Parameter                                                                                                                           | Rating                 |
-|-------------------------------------------------------------------------------------------------------------------------------------|------------------------|
-| Bias Voltage                                                                                                                        |                        |
-| Drain (V DDxA /V DDxB )                                                                                                             | 35V dc                 |
-| Gate (V GGxA /V GGxB )                                                                                                              | -8V dc to -1V dc       |
-| Radio Frequency Input Power (RFIN)                                                                                                  | 30 dBm                 |
-| Maximum Drain Bias                                                                                                                  |                        |
-| Pulse Width (PW)                                                                                                                    | 500 µs                 |
-| Duty Cycle                                                                                                                          | 20%                    |
-| MaximumPulsedPowerDissipation,P DISS (T BASE =85°C, Derate 752 mW/°C Above 85°C), Drain Bias Pulse Width = 200 µs at 20% Duty Cycle | 105.3W                 |
-| Nominal Pulsed Peak ChannelTemperature, Drain Bias Pulse Width = 200 µs at 20% Duty Cycle, P IN = 23 dBm, P DISS = 58Wat 9.0 GHz    | 162°C                  |
-| Maximum Channel Temperature                                                                                                         | 225°C                  |
-| Maximum Peak Reflow Temperature for Moisture Sensitivity Level 3 (MSL3) 1                                                           | 260°C                  |
-| Storage Temperature Range                                                                                                           | -65°Cto+150°C          |
-| Operating Temperature Range                                                                                                         | -40°C to +85°C         |
-| Electrostatic Discharge (ESD) Sensitivity Human Body Model (HBM)                                                                    | Class 1A, Passed 250 V |
+| Parameter | Rating |
+| - | - |
+| Bias Voltage |  |
+| Drain (V DDxA /V DDxB ) | 35V dc |
+| Gate (V GGxA /V GGxB ) | -8V dc to -1V dc |
+| Radio Frequency Input Power (RFIN) | 30 dBm |
+| Maximum Drain Bias |  |
+| Pulse Width (PW) | 500 µs |
+| Duty Cycle | 20% |
+| MaximumPulsedPowerDissipation,P DISS (T BASE =85°C, Derate 752 mW/°C Above 85°C), Drain Bias Pulse Width = 200 µs at 20% Duty Cycle | 105.3W |
+| Nominal Pulsed Peak ChannelTemperature, Drain Bias Pulse Width = 200 µs at 20% Duty Cycle, P IN = 23 dBm, P DISS = 58Wat 9.0 GHz | 162°C |
+| Maximum Channel Temperature | 225°C |
+| Maximum Peak Reflow Temperature for Moisture Sensitivity Level 3 (MSL3) 1 | 260°C |
+| Storage Temperature Range | -65°Cto+150°C |
+| Operating Temperature Range | -40°C to +85°C |
+| Electrostatic Discharge (ESD) Sensitivity Human Body Model (HBM) | Class 1A, Passed 250 V |
 
 1 See the Ordering Guide section for additional information.
 
@@ -166,9 +166,9 @@ Thermal performance is directly linked to printed circuit board (PCB) design and
 
 ## Table 5. Thermal Resistance
 
-| PackageType 1, 2   |   θ JC | Unit   |
-|--------------------|--------|--------|
-| CP-40-7            |   1.33 | °C/W   |
+| PackageType 1, 2 | θ JC | Unit |
+| - | - | - |
+| CP-40-7 | 1.33 | °C/W |
 
 1  The thermal resistance (θJC) was determined by measuring θJC under the following conditions: the heat transfer is due solely to the thermal conduction from the channel through the ground pad to the PCB, and the ground pad is held constant at the operating temperature of 85°C. 2
 
@@ -184,15 +184,15 @@ Drain bias pulse width = 200 µs at 20% duty cycle.
 
 Figure 2. Pin Configuration
 
-| Pin No.                                                | Mnemonic                                        | Description                                                                                                                                                                                        |
-|--------------------------------------------------------|-------------------------------------------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1to 3, 7to10, 14, 17, 18, 21to24, 28 to 30, 33, 34, 37 | NIC                                             | No Internal Connection. These pins must be connected to RF and dc ground.                                                                                                                          |
-| 4, 6, 25, 27                                           | GND                                             | Ground. These pins must be connected to RF and dc ground. See Figure 3 for the GNDinterface schematic.                                                                                             |
-| 5                                                      | RFIN                                            | RF Input. This pin is ac-coupled and matched to 50 Ω. See Figure 4 for the RFIN interface schematic.                                                                                               |
-| 11 to13, 38 to 40                                      | V GG1B ,V GG2B, V GG3B , V GG1A ,V GG2A, V GG3A | Gate Control Voltage Pins. External bypass capacitors of 1 µF, 100 pF, and 2.2 nF are required. See Figure 5 for theV GG1B ,V GG2B ,V GG3B ,V GG1A ,V GG2A , andV GG3A interface schematic.        |
-| 15, 16, 19, 20, 31, 32, 35, 36                         | V DD1B ,V DD2B ,V DD3B , V DD1A ,V DD2A ,V DD3A | Drain Bias Pins for the Amplifier. External bypass capacitors of 1 nF and 3.3Ω resistors are required. See Figure 7 for theV DD1B ,V DD2B ,V DD3B ,V DD1A ,V DD2A , andV DD3A interface schematic. |
-| 26                                                     | RFOUT                                           | RF Output. This pin is ac-coupled and matched to 50 Ω. See Figure 6 for the RFOUT interface schematic.                                                                                             |
-|                                                        | EPAD                                            | Exposed Pad. The exposed pad must be connected to RF and dc ground.                                                                                                                                |
+| Pin No. | Mnemonic | Description |
+| - | - | - |
+| 1to 3, 7to10, 14, 17, 18, 21to24, 28 to 30, 33, 34, 37 | NIC | No Internal Connection. These pins must be connected to RF and dc ground. |
+| 4, 6, 25, 27 | GND | Ground. These pins must be connected to RF and dc ground. See Figure 3 for the GNDinterface schematic. |
+| 5 | RFIN | RF Input. This pin is ac-coupled and matched to 50 Ω. See Figure 4 for the RFIN interface schematic. |
+| 11 to13, 38 to 40 | V GG1B ,V GG2B, V GG3B , V GG1A ,V GG2A, V GG3A | Gate Control Voltage Pins. External bypass capacitors of 1 µF, 100 pF, and 2.2 nF are required. See Figure 5 for theV GG1B ,V GG2B ,V GG3B ,V GG1A ,V GG2A , andV GG3A interface schematic. |
+| 15, 16, 19, 20, 31, 32, 35, 36 | V DD1B ,V DD2B ,V DD3B , V DD1A ,V DD2A ,V DD3A | Drain Bias Pins for the Amplifier. External bypass capacitors of 1 nF and 3.3Ω resistors are required. See Figure 7 for theV DD1B ,V DD2B ,V DD3B ,V DD1A ,V DD2A , andV DD3A interface schematic. |
+| 26 | RFOUT | RF Output. This pin is ac-coupled and matched to 50 Ω. See Figure 6 for the RFOUT interface schematic. |
+|  | EPAD | Exposed Pad. The exposed pad must be connected to RF and dc ground. |
 
 ## Table 6. Pin Function Descriptions
 
@@ -424,13 +424,13 @@ Transient thermal measurements were performed on the HMC8415LP6GE amplifier at s
 
 Table 7. Pulse Settings and Thermal Resistance Values
 
-| Pulse Settings   | Pulse Settings   |             |
-|------------------|------------------|-------------|
-| PulseWidth (µs)  | Duty Cycle (%)   | θ JC (°C/W) |
-| 20               | 2                | 0.5         |
-| 50               | 5                | 0.69        |
-| 100              | 10               | 0.95        |
-| 200              | 20               | 1.33        |
+| Pulse Settings | Pulse Settings |  |
+| - | - | - |
+| PulseWidth (µs) | Duty Cycle (%) | θ JC (°C/W) |
+| 20 | 2 | 0.5 |
+| 50 | 5 | 0.69 |
+| 100 | 10 | 0.95 |
+| 200 | 20 | 1.33 |
 
 The largest total θJC listed in Table 7 is the same value as listed in Table 5 because this value represents the worst case, pulsed bias operation. Narrower pulse widths and/or lower duty cycles can result in greater reliability.
 
@@ -509,17 +509,17 @@ Figure 50. Evaluation PCB
 
 Table 8. Bill of Materials for the Evaluation PCB EV1HMC8415LP6G (600-01639-00-2)
 
-| Item                                                                 | Description                                                                      |
-|----------------------------------------------------------------------|----------------------------------------------------------------------------------|
-| J1, J2                                                               | SMA connectors                                                                   |
-| J3, J4                                                               | DC pins                                                                          |
-| R1 to R9, R13 to R15, R19 to R21, R25 to R27, R31 to R33, R37 to R39 | 0 Ωresistors, 0402 package                                                       |
-| C2, C4, C6, C8, C10, C12                                             | 1000 pF capacitors, 0402 package                                                 |
-| C1, C3, C5, C7, C9, C11                                              | 100 pF capacitors, 0402 package                                                  |
-| C13, C15, C17, C19, C21, C23                                         | 2200 pF capacitors, 0603 package                                                 |
-| C25, C27, C29, C31, C33, C35                                         | 1 µF capacitors, 0603 package                                                    |
-| U1                                                                   | HMC8415LP6GE                                                                     |
-| PCB                                                                  | 600-01639-00-2 evaluation PCB; circuit board material: Rogers 4350 or Arlon 25FR |
+| Item | Description |
+| - | - |
+| J1, J2 | SMA connectors |
+| J3, J4 | DC pins |
+| R1 to R9, R13 to R15, R19 to R21, R25 to R27, R31 to R33, R37 to R39 | 0 Ωresistors, 0402 package |
+| C2, C4, C6, C8, C10, C12 | 1000 pF capacitors, 0402 package |
+| C1, C3, C5, C7, C9, C11 | 100 pF capacitors, 0402 package |
+| C13, C15, C17, C19, C21, C23 | 2200 pF capacitors, 0603 package |
+| C25, C27, C29, C31, C33, C35 | 1 µF capacitors, 0603 package |
+| U1 | HMC8415LP6GE |
+| PCB | 600-01639-00-2 evaluation PCB; circuit board material: Rogers 4350 or Arlon 25FR |
 
 ## OUTLINE DIMENSIONS
 
@@ -535,10 +535,10 @@ Figure 51. 40-Lead Lead Frame Chip Scale Package [LFCSP] 6 mm × 6 mm Body and 0
 
 ## ORDERING GUIDE
 
-| Model 1        | Temperature Range   |   MSLRating 2 | Package Description 3                         | Package Option   |
-|----------------|---------------------|---------------|-----------------------------------------------|------------------|
-| HMC8415LP6GE   | -40°C to +85°C      |             3 | 40-Lead Lead Frame Chip Scale Package [LFCSP] | CP-40-7          |
-| HMC8415LP6GETR | -40°C to +85°C      |             3 | 40-Lead Lead Frame Chip Scale Package [LFCSP] | CP-40-7          |
-| EV1HMC8415LP6G |                     |               | Evaluation Board                              |                  |
+| Model 1 | Temperature Range | MSLRating 2 | Package Description 3 | Package Option |
+| - | - | - | - | - |
+| HMC8415LP6GE | -40°C to +85°C | 3 | 40-Lead Lead Frame Chip Scale Package [LFCSP] | CP-40-7 |
+| HMC8415LP6GETR | -40°C to +85°C | 3 | 40-Lead Lead Frame Chip Scale Package [LFCSP] | CP-40-7 |
+| EV1HMC8415LP6G |  |  | Evaluation Board |  |
 
 <!-- image -->

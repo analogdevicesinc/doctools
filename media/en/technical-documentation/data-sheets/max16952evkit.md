@@ -21,37 +21,37 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION                         |   QTY | DESCRIPTION                                                            |
-|-------------------------------------|-------|------------------------------------------------------------------------|
-| BIAS, EN, FSYNC, OUT (x2), SUP (x2) |     7 | Red multipurpose test points                                           |
-| C1, C4                              |     2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
-| C2                                  |     1 | 47 F F Q 20%, 50V electrolytic capacitor (D8) Panasonic EEE-FK1H470XP  |
-| C5, C9                              |     0 | Not installed, ceramic capacitors (0603)                               |
-| C6, C7                              |     2 | 47 F F Q 20%, 6.3V X7R ceramic capacitors (1210) Murata GRM32ER70J476M |
-| C8                                  |     1 | 2.2 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K  |
-| C10                                 |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K   |
-| C11, C13                            |     2 | 4.7 F F Q 10%, 50V X7R ceramic capacitors (1206) Murata GRM31CR71H475K |
-| D1                                  |     1 | 60V, 3A Schottky diode (SMB) Diodes Inc. B360B-13-F                    |
-| D2                                  |     1 | Red LED (0603)                                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| BIAS, EN, FSYNC, OUT (x2), SUP (x2) | 7 | Red multipurpose test points |
+| C1, C4 | 2 | 0.1 F F Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H104K |
+| C2 | 1 | 47 F F Q 20%, 50V electrolytic capacitor (D8) Panasonic EEE-FK1H470XP |
+| C5, C9 | 0 | Not installed, ceramic capacitors (0603) |
+| C6, C7 | 2 | 47 F F Q 20%, 6.3V X7R ceramic capacitors (1210) Murata GRM32ER70J476M |
+| C8 | 1 | 2.2 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A225K |
+| C10 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K |
+| C11, C13 | 2 | 4.7 F F Q 10%, 50V X7R ceramic capacitors (1206) Murata GRM31CR71H475K |
+| D1 | 1 | 60V, 3A Schottky diode (SMB) Diodes Inc. B360B-13-F |
+| D2 | 1 | Red LED (0603) |
 
-| DESIGNATION     |   QTY | DESCRIPTION                                                   |
-|-----------------|-------|---------------------------------------------------------------|
-| D3              |     0 | Not installed, Schottky diode (3 SOT23)                       |
-| JU1             |     1 | 3-pin header                                                  |
-| JU2             |     1 | 2-pin header                                                  |
-| L1              |     1 | 1.5 F H, 18A inductor Würth 7443330150                        |
-| N1, N2          |     2 | 40V, 7.6A n-channel MOSFETs (8 SO) Fairchild FDS8449          |
-| PGND (x5), SGND |     6 | Black multipurpose test points                                |
-| R2, R5, R6      |     0 | Not installed, resistors (0603)                               |
-| R4              |     1 | 0.015 I Q 1%, 1/2W resistor (1206) IRC LRF1206LF-01-R015-F    |
-| R7, R12         |     2 | 0 I Q 5% resistors (0603)                                     |
-| R8              |     1 | 13.0k I Q 1% resistor (0603)                                  |
-| R9              |     1 | 30k I Q 5% resistor (0603)                                    |
-| R10             |     1 | 10k I Q 5% resistor (0603)                                    |
-| R11             |     1 | 51.1k I Q 1% resistor (0603)                                  |
-| U1              |     1 | Synchronous buck converter (16 TSSOP-EP) Maxim MAX16952AUE/V+ |
-| -               |     2 | Shunts                                                        |
-| -               |     1 | PCB: MAX16952 EVALUATION KIT                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D3 | 0 | Not installed, Schottky diode (3 SOT23) |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| L1 | 1 | 1.5 F H, 18A inductor Würth 7443330150 |
+| N1, N2 | 2 | 40V, 7.6A n-channel MOSFETs (8 SO) Fairchild FDS8449 |
+| PGND (x5), SGND | 6 | Black multipurpose test points |
+| R2, R5, R6 | 0 | Not installed, resistors (0603) |
+| R4 | 1 | 0.015 I Q 1%, 1/2W resistor (1206) IRC LRF1206LF-01-R015-F |
+| R7, R12 | 2 | 0 I Q 5% resistors (0603) |
+| R8 | 1 | 13.0k I Q 1% resistor (0603) |
+| R9 | 1 | 30k I Q 5% resistor (0603) |
+| R10 | 1 | 10k I Q 5% resistor (0603) |
+| R11 | 1 | 51.1k I Q 1% resistor (0603) |
+| U1 | 1 | Synchronous buck converter (16 TSSOP-EP) Maxim MAX16952AUE/V+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX16952 EVALUATION KIT |
 
 ## MAX16952 Evaluation Kit Evaluates: MAX16952
 
@@ -80,14 +80,14 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Component  Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Würth Electronik GmbH & Co. KG         | 201-785-8800 | www.we-online.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note: Indicate that you are using the MAX16952 when contacting these component suppliers.
 
@@ -107,13 +107,13 @@ Jumper JU1 configures the EV kit for external synchronization,  forced  fixed-fr
 
 Table 1. Jumper Descriptions (JU1, JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                                                       |
-|----------|------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2              | Connects FSYNC to V BIAS to enable continuous PWM mode.                                                                                                                           |
-| JU1      | 2-3*             | Connects FSYNC to AGND to enable SKIP mode under light-load conditions.                                                                                                           |
-| JU1      | Open             | When FSYNC is unconnected or when a clock source is present, continuous PWM mode is enabled. FSYNC can be used to synchronize with other supplies when a clock source is present. |
-| JU2      | Closed           | Connects EN to AGND (shutdown).                                                                                                                                                   |
-| JU2      | Open*            | Connects EN to VSUP through a pullup resistor (normal operation).                                                                                                                 |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Connects FSYNC to V BIAS to enable continuous PWM mode. |
+| JU1 | 2-3* | Connects FSYNC to AGND to enable SKIP mode under light-load conditions. |
+| JU1 | Open | When FSYNC is unconnected or when a clock source is present, continuous PWM mode is enabled. FSYNC can be used to synchronize with other supplies when a clock source is present. |
+| JU2 | Closed | Connects EN to AGND (shutdown). |
+| JU2 | Open* | Connects EN to VSUP through a pullup resistor (normal operation). |
 
 * Default position.
 
@@ -188,8 +188,8 @@ Figure 7. MAX16952 EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX16952EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -200,10 +200,10 @@ Figure 7. MAX16952 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                      | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 2/11            | Initial release                                                                                                  | -               |
-|                 1 | 1/12            | Changed V OUT max from 12V to 10V in the Configuring the Output Voltage (OUT) section to match the IC data sheet | 3               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/11 | Initial release | - |
+| 1 | 1/12 | Changed V OUT max from 12V to 10V in the Configuring the Output Voltage (OUT) section to match the IC data sheet | 3 |
 
 <!-- image -->
 

@@ -15,69 +15,69 @@ The MAX3761 evaluation kit (EV kit) simplifies evaluation  of  the  MAX3761 limi
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER              | PHONE          | FAX            |
-|-----------------------|----------------|----------------|
-| AVX                   | (803) 946-0690 | (803) 626-3123 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 | (803) 626-3123 |
 | Central Semiconductor | (603) 224-1961 | (603) 224-1430 |
-| Coilcraft             | (847) 639-6400 | (847) 639-1469 |
-| Sprague               | (516) 435-1110 | (516) 435-1824 |
-| Zetex USA             | (516) 543-7100 | (516) 864-7630 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Sprague | (516) 435-1110 | (516) 435-1824 |
+| Zetex USA | (516) 543-7100 | (516) 864-7630 |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE    | BOARD TYPE    |
-|-----------------|----------------|---------------|
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
 | MAX3761EVKIT-SO | -40°C to +85°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                          |
-|--------------------------------------------|-------|------------------------------------------------------|
-| C1                                         |     1 | 33µF, 35V, ±10% tantalum cap Sprague 595D336X9035R2  |
-| C2                                         |     1 | 3.3µF, 25V, ±10% tantalum cap Sprague 595D335X9025B2 |
-| C3, C5, C7, C9, C30                        |     5 | 0.027µF, 25V ceramic capacitors                      |
-| C4, C6, C8, C10, C11                       |     5 | 100pF, 25V ceramic capacitors                        |
-| C12, C13, C14, C15                         |     0 | Open                                                 |
-| C16, C17                                   |     2 | 5600pF, 25V ceramic capacitors                       |
-| C26, R24, R28                              |     3 | 0.1µF, 25V ceramic capacitors                        |
-| C29                                        |     1 | 390pF, 25V ceramic capacitor                         |
-| CAZ1                                       |     1 | 150pF, 16V ceramic capacitor                         |
-| R2, R3, R15, R16, R19, R20, R23, R27       |     8 | 0 Ω resistors                                        |
-| R4                                         |     1 | 100k Ω potentiometer                                 |
-| R5, R40                                    |     2 | 2k Ω , 5% resistors                                  |
-| R6                                         |     1 | 100k Ω , 5% resistor                                 |
-| R7                                         |     1 | 5.1k Ω , 5% resistor                                 |
-| R8, R10, R11, R14, R17, R18, R21, R22, R26 |     0 | Open                                                 |
-| R9, R13, R41, R42, R44                     |     5 | 1k Ω , 5% resistors                                  |
-| R12                                        |     1 | 100 Ω , 5% resistor                                  |
-| R25, R29                                   |     2 | 330 Ω , 5% resistors                                 |
-| R37                                        |     1 | 49.9 Ω , 1% resistor                                 |
-| R38, R39                                   |     2 | 820 Ω , 5% resistors                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 33µF, 35V, ±10% tantalum cap Sprague 595D336X9035R2 |
+| C2 | 1 | 3.3µF, 25V, ±10% tantalum cap Sprague 595D335X9025B2 |
+| C3, C5, C7, C9, C30 | 5 | 0.027µF, 25V ceramic capacitors |
+| C4, C6, C8, C10, C11 | 5 | 100pF, 25V ceramic capacitors |
+| C12, C13, C14, C15 | 0 | Open |
+| C16, C17 | 2 | 5600pF, 25V ceramic capacitors |
+| C26, R24, R28 | 3 | 0.1µF, 25V ceramic capacitors |
+| C29 | 1 | 390pF, 25V ceramic capacitor |
+| CAZ1 | 1 | 150pF, 16V ceramic capacitor |
+| R2, R3, R15, R16, R19, R20, R23, R27 | 8 | 0 Ω resistors |
+| R4 | 1 | 100k Ω potentiometer |
+| R5, R40 | 2 | 2k Ω , 5% resistors |
+| R6 | 1 | 100k Ω , 5% resistor |
+| R7 | 1 | 5.1k Ω , 5% resistor |
+| R8, R10, R11, R14, R17, R18, R21, R22, R26 | 0 | Open |
+| R9, R13, R41, R42, R44 | 5 | 1k Ω , 5% resistors |
+| R12 | 1 | 100 Ω , 5% resistor |
+| R25, R29 | 2 | 330 Ω , 5% resistors |
+| R37 | 1 | 49.9 Ω , 1% resistor |
+| R38, R39 | 2 | 820 Ω , 5% resistors |
 
 *Contact factory for availability.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
-| DESIGNATION                    | QTY   | DESCRIPTION                                                 |
-|--------------------------------|-------|-------------------------------------------------------------|
-| R43                            | 1     | 10k Ω potentiometer                                         |
-| D3                             | 0     | User-supplied photodiode                                    |
-| D4                             | 1     | High-speed switching diode Central Semiconductor CMPD4448BK |
-| L1, L2, L3                     | 3     | 5.6µH inductors Coilcraft 1008LS-562                        |
-| L4                             | 1     | 4.7µH inductor Coilcraft 1008CS-472                         |
-| L5, L6                         | 0     | Open                                                        |
-| L7                             | 1     | 15µH inductor Coilcraft 1812CS-15XKBC                       |
-| U1                             | 1     | MAX3761EEP                                                  |
-| U2                             | 1*    | MAX3760ESA                                                  |
-| Q3, Q4                         | 2     | PNP small-signal transistors Zetex BCX71KCT                 |
-| PREAMP, OUT+, OUT-, LOS+, LOS- | 5     | SMA connectors (edge mount) E. F. Johnson 142-0701-801      |
-| VIN+, VIN-                     | 2     | SMA connectors (PC mount)                                   |
-| JU4, JU6, JU7, INV             | 4     | 2-pin headers                                               |
-| JU3, JU5                       | 2     | 3-pin headers                                               |
-| VTH, RSSI                      | 2     | 1-pin headers                                               |
-| None                           | 3     | Shunts for JU3, JU5, JU6                                    |
-| None                           | 1     | MAX3761/MAX3762 circuit board                               |
-| None                           | 1     | MAX3761 data sheet                                          |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R43 | 1 | 10k Ω potentiometer |
+| D3 | 0 | User-supplied photodiode |
+| D4 | 1 | High-speed switching diode Central Semiconductor CMPD4448BK |
+| L1, L2, L3 | 3 | 5.6µH inductors Coilcraft 1008LS-562 |
+| L4 | 1 | 4.7µH inductor Coilcraft 1008CS-472 |
+| L5, L6 | 0 | Open |
+| L7 | 1 | 15µH inductor Coilcraft 1812CS-15XKBC |
+| U1 | 1 | MAX3761EEP |
+| U2 | 1* | MAX3760ESA |
+| Q3, Q4 | 2 | PNP small-signal transistors Zetex BCX71KCT |
+| PREAMP, OUT+, OUT-, LOS+, LOS- | 5 | SMA connectors (edge mount) E. F. Johnson 142-0701-801 |
+| VIN+, VIN- | 2 | SMA connectors (PC mount) |
+| JU4, JU6, JU7, INV | 4 | 2-pin headers |
+| JU3, JU5 | 2 | 3-pin headers |
+| VTH, RSSI | 2 | 1-pin headers |
+| None | 3 | Shunts for JU3, JU5, JU6 |
+| None | 1 | MAX3761/MAX3762 circuit board |
+| None | 1 | MAX3761 data sheet |
 
 1
 

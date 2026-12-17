@@ -64,8 +64,8 @@ The evaluation board circuit is  designed  to  provide  the  DS2704  with  a  st
 
 + Denotes lead(Pb)-free and RoHS compliant.
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2704EVKIT+ | EV Kit |
 
 Windows XP is a registered trademark of Microsoft Corp.
@@ -150,11 +150,11 @@ The DS2704 uses an 8 byte Secret, the 8 byte ROM ID code of the device and an 8 
 
 <!-- image -->
 
-| MSB   | LSB Secret   | LSB Secret   | LSB Secret   | Clear Secret                |
-|-------|--------------|--------------|--------------|-----------------------------|
-| 8     | 63           | C9           | 46           | Lock Secret                 |
-| BF    | CA           | 6B           | 2B           | Compute Next Secret         |
-|       |              |              |              | Compute Next Secret with ID |
+| MSB | LSB Secret | LSB Secret | LSB Secret | Clear Secret |
+| - | - | - | - | - |
+| 8 | 63 | C9 | 46 | Lock Secret |
+| BF | CA | 6B | 2B | Compute Next Secret |
+|  |  |  |  | Compute Next Secret with ID |
 
 The user is able to clear the 8 bytes of the Secret by left-clicking on the Clear Secret button.  The topright text box is the LSB of the Secret, and the bottom-left text box is the MSB of the Secret.  (All text boxes are displayed in this same format.)
 
@@ -170,10 +170,10 @@ The DS2704 has 2 commands to compute the Next Secret.  The Compute Next Secret w
 
 <!-- image -->
 
-|   ROMID | ROMID   | ROMID   |   ROMID |
-|---------|---------|---------|---------|
-|      26 | D4      | EC      |      32 |
-|      32 | 00      | 00      |      10 |
+| ROMID | ROMID | ROMID | ROMID |
+| - | - | - | - |
+| 26 | D4 | EC | 32 |
+| 32 | 00 | 00 | 10 |
 
 The ROM ID code is unique for each DS2704 device and cannot be changed by the User.  The user can load the ROM ID of the device into the ROM ID text boxes by using the Read ROM or Search ROM functions described in the 1 Wire Commands section.
 
@@ -181,10 +181,10 @@ The ROM ID code is unique for each DS2704 device and cannot be changed by the Us
 
 <!-- image -->
 
-| Challenqe   | Challenqe   |   Challenqe | Challenqe   |                     |
-|-------------|-------------|-------------|-------------|---------------------|
-| 9           | FE          |          37 | 4C          | Randomize Challenge |
-| 7E          | 4B          |          07 |             | Write Challenge     |
+| Challenqe | Challenqe | Challenqe | Challenqe |  |
+| - | - | - | - | - |
+| 9 | FE | 37 | 4C | Randomize Challenge |
+| 7E | 4B | 07 |  | Write Challenge |
 
 The Challenge is a random 8 byte block that is used by the DS2704 to perform the SHA-1 encryption algorithm.  Each time the SHA-1 is performed, either during a Compute Next Secret or a Compute MAC (see below) the Challenge is left in an undefined state.  Therefore the user must left-click on the Write Challenge button prior to each computation in order to get a proper SHA-1 calculation.
 
@@ -194,13 +194,13 @@ The user can left-click on the Randomize Challenge button to load a random chall
 
 <!-- image -->
 
-|    | MAC   | MAC   | MAC   | MAC   |
-|----|-------|-------|-------|-------|
-| A  | 66    | 9A    | 16    | 74    |
-| B  | 6D    | B1    | A7    | BC    |
-| C  | 8F    | 27    | 80    | 9     |
-| D  | B0    |       | 22    | FB    |
-| E  | BF    | F4    | 90    | 81    |
+|  | MAC | MAC | MAC | MAC |
+| - | - | - | - | - |
+| A | 66 | 9A | 16 | 74 |
+| B | 6D | B1 | A7 | BC |
+| C | 8F | 27 | 80 | 9 |
+| D | B0 |  | 22 | FB |
+| E | BF | F4 | 90 | 81 |
 
 The MAC is the 20 byte message digest that is the result of the SHA-1 encryption algorithm.  When the Secret has been loaded properly, the ROM ID has been read, and the Challenge has been written to the device, left-clicking on the Compute MAC or Compute MAC with ID button will perform the SHA-1 calculation, read back the results, and then display them in the MAC text boxes.
 
@@ -208,13 +208,13 @@ The software will also perform the SHA-1 calculations based on the Secret, ROM I
 
 <!-- image -->
 
-| Software : Computed MAC   | Software : Computed MAC   | Software : Computed MAC   | Software : Computed MAC   | Software : Computed MAC   |
-|---------------------------|---------------------------|---------------------------|---------------------------|---------------------------|
-| A                         | 66                        | 94                        | 16                        | 74                        |
-| B                         | 6D                        | B1                        | A7                        | BC                        |
-| C                         | 8F                        | 27                        | 80                        | 9                         |
-| D                         | B0                        | A3                        | 22                        | FB                        |
-| E                         | BF                        | F4                        | 90                        | 81                        |
+| Software : Computed MAC | Software : Computed MAC | Software : Computed MAC | Software : Computed MAC | Software : Computed MAC |
+| - | - | - | - | - |
+| A | 66 | 94 | 16 | 74 |
+| B | 6D | B1 | A7 | BC |
+| C | 8F | 27 | 80 | 9 |
+| D | B0 | A3 | 22 | FB |
+| E | BF | F4 | 90 | 81 |
 
 If the MAC is 'Not Verified', make sure that the Challenge was written prior to computing the MAC.  If the 'Not Verified' error continues, perhaps the Secret in the device does not match what is in the Secret text boxes and the user will need to clear the Secret of the DS2704.
 
@@ -276,6 +276,6 @@ A CRC of the data read from memory is read from the DS2704 following the reading
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                          | PAGES CHANGED   |
-|-----------------|------------------------------------------------------|-----------------|
-| 10/09           | Changed the part number from DS2704K to DS2704EVKIT. | All             |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 10/09 | Changed the part number from DS2704K to DS2704EVKIT. | All |

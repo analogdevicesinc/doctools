@@ -114,16 +114,16 @@ The  DS1631  is  powered  through  USB  by  default  when a  Pmod-compatible  ma
 
 ## DS1631 EV System Bill of Materials
 
-|   ITEM | REF_DES               | DNI/DNP   |   QTY | MFG PART #                                              | MANUFACTURER   | VALUE             | DESCRIPTION                                                                                                                  | COMMENTS   |
-|--------|-----------------------|-----------|-------|---------------------------------------------------------|----------------|-------------------|------------------------------------------------------------------------------------------------------------------------------|------------|
-|      1 | A0-A2, SCL, SDA, TOUT |           |     6 | 5007                                                    | KEYSTONE       | N/A               | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |            |
-|      2 | C1                    |           |     1 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AE | MURATA; TDK    | 0.1UF             | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO                             |            |
-|      3 | GND                   |           |     1 | 5006                                                    | KEYSTONE       | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;       |            |
-|      4 | J1                    |           |     1 | TSW-106-08-S-D-RA                                       | SAMTEC         | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS;                                                                    |            |
-|      5 | R1, R2                |           |     2 | CRCW06034K70FK                                          | VISHAY DALE    | 4.7K              | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM                                                                          |            |
-|      6 | U1                    |           |     1 | DS1631AU+                                               | MAXIM          | DS1631AU+         | IC; DTHM; HIGH-PRECISION DIGITAL THERMOMETER AND THERMOSTAT; UMAX8                                                           |            |
-|      7 | VDD                   |           |     1 | 5005                                                    | KEYSTONE       | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;         |            |
-|      8 | PCB                   | -         |     1 | MAXDS1631                                               | MAXIM          | PCB               | PCB Board:DS1631 EVALUATION KIT                                                                                              |            |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | A0-A2, SCL, SDA, TOUT |  | 6 | 5007 | KEYSTONE | N/A | TEST POINT; PIN DIA = 0.125IN; TOTAL LENGTH = 0.35IN; BOARD HOLE = 0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 2 | C1 |  | 1 | GCJ188R71H104KA12; GCM188R71H104K; CGA3E2X7R1H104K080AE | MURATA; TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |  |
+| 3 | GND |  | 1 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 4 | J1 |  | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; |  |
+| 5 | R1, R2 |  | 2 | CRCW06034K70FK | VISHAY DALE | 4.7K | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 6 | U1 |  | 1 | DS1631AU+ | MAXIM | DS1631AU+ | IC; DTHM; HIGH-PRECISION DIGITAL THERMOMETER AND THERMOSTAT; UMAX8 |  |
+| 7 | VDD |  | 1 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 8 | PCB | - | 1 | MAXDS1631 | MAXIM | PCB | PCB Board:DS1631 EVALUATION KIT |  |
 
 TOTAL
 
@@ -159,11 +159,11 @@ DS1631 EV System-Top
 
 # Denotes RoHS compliant.
 
-| PART          | TYPE          |
-|---------------|---------------|
-| DS1631EVSYS1# | EV System     |
-| DS1631EVKIT#  | EV Kit        |
-| USB2PMB2#     | Adapter Board |
+| PART | TYPE |
+| - | - |
+| DS1631EVSYS1# | EV System |
+| DS1631EVKIT# | EV Kit |
+| USB2PMB2# | Adapter Board |
 
 │
 
@@ -171,9 +171,9 @@ DS1631 EV System-Top
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 7/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 7/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

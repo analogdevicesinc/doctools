@@ -9,14 +9,14 @@ This  document  provides  a  list  of  equipment  required  to evaluate the devi
 
 ## Component List
 
-| DESIGNATION                                                     |   QTY | DESCRIPTION                                                                  |
-|-----------------------------------------------------------------|-------|------------------------------------------------------------------------------|
-| ADDR                                                            |     0 | Not installed, 3-pin (1 x 3) inline header, 0.01in centers Sullins PEC36SAAN |
-| BB_I_O/P, BB_Q_O/P                                              |     2 | 50Ω BNC PC mounts Amphenol 31-5329-52RFX                                     |
-| BB_IN, BB_IP, BB_QN, BB_QP, CP_OUT, J12, J13, J17, REF_O/P, VGC |    10 | PC mini red test points Keystone 5000                                        |
-| C1-C6, C9, C14                                                  |     8 | 1000pF ±10% ceramic capacitors (0603) Murata GRM188R71H102K                  |
-| C7, C13, C19, C20, C75                                          |     5 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM188R71C104K                   |
-| C8, C12, C25-C29                                                |     0 | Not installed, capacitors                                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| ADDR | 0 | Not installed, 3-pin (1 x 3) inline header, 0.01in centers Sullins PEC36SAAN |
+| BB_I_O/P, BB_Q_O/P | 2 | 50Ω BNC PC mounts Amphenol 31-5329-52RFX |
+| BB_IN, BB_IP, BB_QN, BB_QP, CP_OUT, J12, J13, J17, REF_O/P, VGC | 10 | PC mini red test points Keystone 5000 |
+| C1-C6, C9, C14 | 8 | 1000pF ±10% ceramic capacitors (0603) Murata GRM188R71H102K |
+| C7, C13, C19, C20, C75 | 5 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM188R71C104K |
+| C8, C12, C25-C29 | 0 | Not installed, capacitors |
 
 ## Features
 
@@ -31,19 +31,19 @@ This  document  provides  a  list  of  equipment  required  to evaluate the devi
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2120EVKIT+ | EV Kit |
 
-| DESIGNATION       |   QTY | DESCRIPTION                                                  |
-|-------------------|-------|--------------------------------------------------------------|
-| C10, C11          |     2 | 0.047μF ±10% ceramic capacitors (0603) Murata GRM188R71C473K |
-| C15               |     1 | 0.033μF ±10% ceramic capacitor (0603) Murata GRM188R61A334K  |
-| C16               |     1 | 0.022μF ±10% ceramic capacitor (0603) Murata GRM188R71H223K  |
-| C17, C18          |     2 | 10μF ±10% tantalum capacitors (C Case) AVX TAJC016K016       |
-| C22               |     1 | 43.2Ω ±1% resistor (0603)*                                   |
-| C23, C24, C71-C73 |     5 | 330pF ±5% ceramic capacitors (0603) Murata GRM1885C1H331J    |
-| J6                |     1 | DB25 right-angle male connector AMP 5747238-4                |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10, C11 | 2 | 0.047μF ±10% ceramic capacitors (0603) Murata GRM188R71C473K |
+| C15 | 1 | 0.033μF ±10% ceramic capacitor (0603) Murata GRM188R61A334K |
+| C16 | 1 | 0.022μF ±10% ceramic capacitor (0603) Murata GRM188R71H223K |
+| C17, C18 | 2 | 10μF ±10% tantalum capacitors (C Case) AVX TAJC016K016 |
+| C22 | 1 | 43.2Ω ±1% resistor (0603)* |
+| C23, C24, C71-C73 | 5 | 330pF ±5% ceramic capacitors (0603) Murata GRM1885C1H331J |
+| J6 | 1 | DB25 right-angle male connector AMP 5747238-4 |
 
 <!-- image -->
 
@@ -53,49 +53,49 @@ Evaluates: MAX210
 
 ## Component List (continued)
 
-| DESIGNATION                                                         |   QTY | DESCRIPTION                                                                   |
-|---------------------------------------------------------------------|-------|-------------------------------------------------------------------------------|
-| JP_VCC, VCC_BB, VCC_DIG, VCC_LO, VCC_RF1, VCC_RF2, VCC_SYN, VCC_VCO |     0 | Not installed, 2-pin (1 x 2) inline headers, 0.01in centers Sullins PEC36SAAN |
-| L1                                                                  |     1 | 33pF ±5% capacitor (0603) Murata GRM1885C1H330J                               |
-| R2, R12, R18-R20, R22, R25, R27-R33                                 |     0 | Not installed, resistors                                                      |
-| R3, R7, R15-R17, R21                                                |     6 | 0Ω ±5% resistors (0603)*                                                      |
-| R4, R5, R13, R24                                                    |     4 | 1kΩ ±5% resistors (0603)*                                                     |
-| R6                                                                  |     1 | 820Ω ±5% resistor (0603)*                                                     |
-| R8                                                                  |     1 | 86.6Ω ±1% resistor (0603)*                                                    |
-| R9-R11, R41, R42                                                    |     5 | 100Ω ±1% resistors (0603)*                                                    |
-| R14, R43                                                            |     2 | 5.1kΩ ±5% resistors (0603)*                                                   |
-| R23, R26                                                            |     2 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM188R71C104K                    |
-| R46, R47                                                            |     2 | 2.7kΩ ±5% resistors (0603)*                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| JP_VCC, VCC_BB, VCC_DIG, VCC_LO, VCC_RF1, VCC_RF2, VCC_SYN, VCC_VCO | 0 | Not installed, 2-pin (1 x 2) inline headers, 0.01in centers Sullins PEC36SAAN |
+| L1 | 1 | 33pF ±5% capacitor (0603) Murata GRM1885C1H330J |
+| R2, R12, R18-R20, R22, R25, R27-R33 | 0 | Not installed, resistors |
+| R3, R7, R15-R17, R21 | 6 | 0Ω ±5% resistors (0603)* |
+| R4, R5, R13, R24 | 4 | 1kΩ ±5% resistors (0603)* |
+| R6 | 1 | 820Ω ±5% resistor (0603)* |
+| R8 | 1 | 86.6Ω ±1% resistor (0603)* |
+| R9-R11, R41, R42 | 5 | 100Ω ±1% resistors (0603)* |
+| R14, R43 | 2 | 5.1kΩ ±5% resistors (0603)* |
+| R23, R26 | 2 | 0.1µF ±10% ceramic capacitors (0603) Murata GRM188R71C104K |
+| R46, R47 | 2 | 2.7kΩ ±5% resistors (0603)* |
 
 ## Component Suppliers
 
-| SUPPLIER                   | WEBSITE                     |
-|----------------------------|-----------------------------|
-| AMP/Tyco Electronics       | www.tycoelectronics.com     |
-| Amphenol RF                | www.amphenolrf.com          |
-| AVX Corp.                  | www.avxcorp.com             |
-| Digi-Key Corp.             | www.digikey.com             |
-| Emerson Network Power      | www.emersonnetworkpower.com |
-| Keystone Electronics Corp. | www.keyelco.com             |
-| Murata Americas            | www.murataamericas.com      |
-| Sullins Electronics Corp.  | www.sullinselectronics.com  |
-| Texas instruments          | www.ti.com                  |
+| SUPPLIER | WEBSITE |
+| - | - |
+| AMP/Tyco Electronics | www.tycoelectronics.com |
+| Amphenol RF | www.amphenolrf.com |
+| AVX Corp. | www.avxcorp.com |
+| Digi-Key Corp. | www.digikey.com |
+| Emerson Network Power | www.emersonnetworkpower.com |
+| Keystone Electronics Corp. | www.keyelco.com |
+| Murata Americas | www.murataamericas.com |
+| Sullins Electronics Corp. | www.sullinselectronics.com |
+| Texas instruments | www.ti.com |
 
 Note: Indicate that you are using the MAX2120 when contacting these component suppliers.
 
 Evaluates: MAX210
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                |
-|---------------|-------|--------------------------------------------------------------------------------------------------------------------------------------------|
-| REF_INPUT     |     0 | Not installed, SMAedge-mount connector, round contact Emerson 142-0701-801                                                                 |
-| RF_INPUT      |     1 | SMAedge-mount connector, round contact Emerson 142-0701-801                                                                                |
-| U1            |     1 | DVBS tuner (28 TQFN-EP**) Maxim MAX2120CTI+                                                                                                |
-| U2, U4        |     0 | Not installed, single-supply op amps with R2R outputs Maxim MAX4453ESA                                                                     |
-| U3            |     1 | 74LV07A hex buffer/driver OC TI SN74LV07ADR                                                                                                |
-| U5            |     0 | Not installed, open I/O comparator Maxim MAX985                                                                                            |
-| Y1            |     1 | 4MHz crystal Citizen America 300-8526-1-ND Digi-Key HCM49-4.000MABJ-UT                                                                     |
-| -             |     0 | Not installed, shunts (JP_VCC, VCC_BB, VCC_DIG, VCC_LO, VCC_RF1, VCC_RF2, VCC_SYN, VCC_VCO) Shorting jumpers, 2 position Sullins SSC02SYAN |
-| -             |     1 | PCB: MAX2112/20 EVALUATION KIT                                                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| REF_INPUT | 0 | Not installed, SMAedge-mount connector, round contact Emerson 142-0701-801 |
+| RF_INPUT | 1 | SMAedge-mount connector, round contact Emerson 142-0701-801 |
+| U1 | 1 | DVBS tuner (28 TQFN-EP**) Maxim MAX2120CTI+ |
+| U2, U4 | 0 | Not installed, single-supply op amps with R2R outputs Maxim MAX4453ESA |
+| U3 | 1 | 74LV07A hex buffer/driver OC TI SN74LV07ADR |
+| U5 | 0 | Not installed, open I/O comparator Maxim MAX985 |
+| Y1 | 1 | 4MHz crystal Citizen America 300-8526-1-ND Digi-Key HCM49-4.000MABJ-UT |
+| - | 0 | Not installed, shunts (JP_VCC, VCC_BB, VCC_DIG, VCC_LO, VCC_RF1, VCC_RF2, VCC_SYN, VCC_VCO) Shorting jumpers, 2 position Sullins SSC02SYAN |
+| - | 1 | PCB: MAX2112/20 EVALUATION KIT |
 
 *Use lead-free parts only.
 
@@ -194,11 +194,11 @@ Figure 6. MAX2120 EV Kit PCB Layout-Bottom Soldermask
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                   | PAGES CHANGED   |
-|-------------------|-----------------|-----------------------------------------------|-----------------|
-|                 0 | 11/07           | Initial release                               | -               |
-|                 1 | 5/10            | Updated L1 in the Component List and Figure 1 | 2, 5            |
-|                 2 | 11/14           | Updated Quick Start section                   | 3               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/07 | Initial release | - |
+| 1 | 5/10 | Updated L1 in the Component List and Figure 1 | 2, 5 |
+| 2 | 11/14 | Updated Quick Start section | 3 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-8-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

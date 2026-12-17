@@ -68,11 +68,11 @@ The  JP3  jumper  is  used  to  set  the  SDO\_SA0\_MAIN manually to either VDD\
 
 ## Table 3. JP4 Jumper Setting
 
-| SHUNT POSITION   | VDD_CORE_DUT   | VDD_CORE     | VDD_IO       | DESCRIPTION                                                                                                                                                                                              |
-|------------------|----------------|--------------|--------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1-2              | VDD_IO         | -            | 1.8V to 3.3V | Analog supply of the device (VDD_CORE_DUT) is connected to the digital supply (VDD_IO).                                                                                                                  |
-| 3-4              | VDD_CORE       | 1.8V to 3.3V | -            | Analog supply of the device (VDD_CORE_DUT) is connected to the VDD_CORE input (default setting) .                                                                                                        |
-| 5-6              | VDD_REG        | -            | -            | Analog supply of the device (VDD_CORE_DUT) is connected to the regulated power output. The output voltage of the regulator can be adjusted via resistors R1 and R2 (VDD_REG = 1.8V at default setting) . |
+| SHUNT POSITION | VDD_CORE_DUT | VDD_CORE | VDD_IO | DESCRIPTION |
+| - | - | - | - | - |
+| 1-2 | VDD_IO | - | 1.8V to 3.3V | Analog supply of the device (VDD_CORE_DUT) is connected to the digital supply (VDD_IO). |
+| 3-4 | VDD_CORE | 1.8V to 3.3V | - | Analog supply of the device (VDD_CORE_DUT) is connected to the VDD_CORE input (default setting) . |
+| 5-6 | VDD_REG | - | - | Analog supply of the device (VDD_CORE_DUT) is connected to the regulated power output. The output voltage of the regulator can be adjusted via resistors R1 and R2 (VDD_REG = 1.8V at default setting) . |
 
 │
 
@@ -88,16 +88,16 @@ The JP5 jumper is used to set the regulator input voltage to either VDD\_CORE or
 
 ## Table 1. JP2 Jumper Setting
 
-| SHUNT POSITION   | DESCRIPTION                                                               |
-|------------------|---------------------------------------------------------------------------|
-| 1-2              | Chip select pin for I 2 C/SPI (CS_MAIN) is shorted to VDD_IO (logic-high) |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Chip select pin for I 2 C/SPI (CS_MAIN) is shorted to VDD_IO (logic-high) |
 
 ## Table 2. JP3 Jumper Setting
 
-| SHUNT POSITION   | DESCRIPTION                                                                                   |
-|------------------|-----------------------------------------------------------------------------------------------|
-| 1-2              | SPI serial data out or I 2 C slave address LSB (SDO_SA0_MAIN) is shorted to VDD_IO (logic 1). |
-| 2-3              | SPI serial data out or I 2 C slave address LSB (SDO_SA0_MAIN) is shorted to GND (logic 0).    |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | SPI serial data out or I 2 C slave address LSB (SDO_SA0_MAIN) is shorted to VDD_IO (logic 1). |
+| 2-3 | SPI serial data out or I 2 C slave address LSB (SDO_SA0_MAIN) is shorted to GND (logic 0). |
 
 Evaluates: MAX21000
 
@@ -107,10 +107,10 @@ Evaluates: MAX21000
 
 Figure 2. MAX21000 EV Board Schematic
 
-| SHUNT POSITION   | DESCRIPTION                                                                     |
-|------------------|---------------------------------------------------------------------------------|
-| 1-2              | Voltage regulator input is shorted to the VDD_AUX voltage.                      |
-| 2-3              | Voltage regulator input is shorted to the VDD_CORE voltage ( default setting ). |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Voltage regulator input is shorted to the VDD_AUX voltage. |
+| 2-3 | Voltage regulator input is shorted to the VDD_CORE voltage ( default setting ). |
 
 <!-- image -->
 
@@ -140,36 +140,36 @@ Figure 5. MAX21000 EV Board Layout-Bottom View
 
 ## Component List
 
-| DESIGNATOR   |   COUNT | DESCRIPTION                         |
-|--------------|---------|-------------------------------------|
-| C1, C2       |       2 | Capacitors 100nF (10V 10% X7R 0402) |
-| C4           |       1 | Capacitor 1µF (10V 10% X6S 0402)    |
-| C5           |       1 | Capacitor 3.3µF (6.3V 10% X5R 0402) |
-| P1, P3       |       2 | Headers 4x2, 2.54mm pitch           |
-| P2, P4       |       2 | Headers 3x2, 2.54mm pitch           |
-| U1           |       1 | MAX21000 IMU                        |
-| FL1          |       1 | Inductor 2.7µF (10µA 10% 2Ω 0402)   |
-| JP2          |       1 | Jumper, 2-pin through hole          |
-| JP3          |       1 | Jumper, 3-pin through hole          |
+| DESIGNATOR | COUNT | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | Capacitors 100nF (10V 10% X7R 0402) |
+| C4 | 1 | Capacitor 1µF (10V 10% X6S 0402) |
+| C5 | 1 | Capacitor 3.3µF (6.3V 10% X5R 0402) |
+| P1, P3 | 2 | Headers 4x2, 2.54mm pitch |
+| P2, P4 | 2 | Headers 3x2, 2.54mm pitch |
+| U1 | 1 | MAX21000 IMU |
+| FL1 | 1 | Inductor 2.7µF (10µA 10% 2Ω 0402) |
+| JP2 | 1 | Jumper, 2-pin through hole |
+| JP3 | 1 | Jumper, 3-pin through hole |
 
 ## Ordering Information
 
-| PART           | PIN-PACKAGE   |
-|----------------|---------------|
-| MAX21000EVBRD# | EV board      |
+| PART | PIN-PACKAGE |
+| - | - |
+| MAX21000EVBRD# | EV board |
 
 Evaluates: MAX21000
 
-| DESIGNATOR   |   COUNT | DESCRIPTION                                           |
-|--------------|---------|-------------------------------------------------------|
-| JP4          |       1 | Header 3x2 (2.54mm) or 0805 surface mount 0Ω resistor |
-| JP5          |       1 | Jumper, 3-pin (0402 surface mount 0Ω resistor)        |
-| U2           |       1 | MAX1819 regulator (500mA LDO)                         |
-| R4           |       1 | Resistor 0Ω (1/10W 0603)                              |
-| R3           |       1 | Resistor 100kΩ (1% 1/16W 0402)                        |
-| R1           |       1 | Resistor 22kΩ (1% 1/10W 0603)                         |
-| R2           |       1 | Resistor 49.9kΩK (1% 1/10W 0603)                      |
-| R5, R6, R7   |       3 | Resistors (do not mount)                              |
+| DESIGNATOR | COUNT | DESCRIPTION |
+| - | - | - |
+| JP4 | 1 | Header 3x2 (2.54mm) or 0805 surface mount 0Ω resistor |
+| JP5 | 1 | Jumper, 3-pin (0402 surface mount 0Ω resistor) |
+| U2 | 1 | MAX1819 regulator (500mA LDO) |
+| R4 | 1 | Resistor 0Ω (1/10W 0603) |
+| R3 | 1 | Resistor 100kΩ (1% 1/16W 0402) |
+| R1 | 1 | Resistor 22kΩ (1% 1/10W 0603) |
+| R2 | 1 | Resistor 49.9kΩK (1% 1/10W 0603) |
+| R5, R6, R7 | 3 | Resistors (do not mount) |
 
 │
 
@@ -179,10 +179,10 @@ Evaluates: MAX21000
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION               | PAGES CHANGED   |
-|-------------------|-----------------|---------------------------|-----------------|
-|                 0 | 3/13            | Initial release           | -               |
-|                 1 | 3/15            | Revised EV kit data sheet | 1-5             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/13 | Initial release | - |
+| 1 | 3/15 | Revised EV kit data sheet | 1-5 |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

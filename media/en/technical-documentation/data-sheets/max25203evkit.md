@@ -9,14 +9,14 @@ The MAX25203 features a power-OK monitor, overvoltage and undervoltage lockout. 
 
 ## MA25203 EV Kit Files
 
-| FILE                     | DESCRIPTION           |
-|--------------------------|-----------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | SetupMAX25203EVkitV1.exe | Windows GUI Installer |
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX25203EVKIT# | EV Kit |
 
 ## Features
@@ -72,17 +72,17 @@ The EV kit is fully assembled and tested. Use the following steps to verify boar
 
 ## Table 1. Jumper Settings
 
-| JUMPER   | DESCRIPTION                                                                                                                                                                                          | DEFAULT   |
-|----------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
-| J1       | Feedback Select. Connect 1-2 for external feedback divider (40V output). Connect 2-3 to use I2C or PWM input for setting the output voltage.                                                         | 1-2       |
-| J2       | SCL pullup resistor.                                                                                                                                                                                 | 1-2       |
-| J3       | SDApullup resistor.                                                                                                                                                                                  | 1-2       |
-| J10      | Enable. Connect 1-2 to enable controller, or 2-3 to disable.                                                                                                                                         | 1-2       |
-| J13      | PGOOD LED and pullup resistor. Connect 1-2 to use LED and pullup.                                                                                                                                    | 1-2       |
-| J22      | Test header. Do not connect.                                                                                                                                                                         | OPEN      |
-| J26      | PWM input. Leave open when using the PWM input to control the output voltage. Connect 2-3 to set PWM low (recommended when not using the PWM input). Connect 1-2 to set PWM high.                    | 2-3       |
-| J27      | Leave open                                                                                                                                                                                           | OPEN      |
-| J28      | FSYNC clock select. Leave open when synchronizing the clock to an external source connected to FSYNC. Connect 1-2 for internal clock with forced PWM switching. Connect 2-3 for skip mode operation. | 1-2       |
+| JUMPER | DESCRIPTION | DEFAULT |
+| - | - | - |
+| J1 | Feedback Select. Connect 1-2 for external feedback divider (40V output). Connect 2-3 to use I2C or PWM input for setting the output voltage. | 1-2 |
+| J2 | SCL pullup resistor. | 1-2 |
+| J3 | SDApullup resistor. | 1-2 |
+| J10 | Enable. Connect 1-2 to enable controller, or 2-3 to disable. | 1-2 |
+| J13 | PGOOD LED and pullup resistor. Connect 1-2 to use LED and pullup. | 1-2 |
+| J22 | Test header. Do not connect. | OPEN |
+| J26 | PWM input. Leave open when using the PWM input to control the output voltage. Connect 2-3 to set PWM low (recommended when not using the PWM input). Connect 1-2 to set PWM high. | 2-3 |
+| J27 | Leave open | OPEN |
+| J28 | FSYNC clock select. Leave open when synchronizing the clock to an external source connected to FSYNC. Connect 1-2 for internal clock with forced PWM switching. Connect 2-3 for skip mode operation. | 1-2 |
 
 Windows 7 and Windows 10 are registered trademarks and registered service marks of Microsoft Corporation.
 
@@ -144,24 +144,24 @@ Figure 1. MAX25203 EV Kit GUI
 
 ## MAX25203 EV Kit Bill of Materials
 
-| REF DES                      |   QTY | MANUFACTURER PART NUMBER              | VALUE   | DESCRIPTION                                                                                             |
-|------------------------------|-------|---------------------------------------|---------|---------------------------------------------------------------------------------------------------------|
-| C1                           |     1 | MURATAGCM188R71E- 472KA37             | 4700PF  | CAPACITOR; SMT (0603); CERAMIC CHIP; 4700PF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;AUTO        |
-| C2, C6, C8-C11               |     6 | PANASONIC EEH-ZC1H121P                | 120UF   | CAP; SMT (CASE_G); 120UF; 20%; 50V; ALUMI- NUM-ELECTROLYTIC                                             |
-| C3                           |     1 | TDK CGA3E2X7R1H- 473K080AA            | 0.047UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=X7R |
-| C4                           |     1 | TDK CGA3E1X7R- 0J225K080AC            | 2.2UF   | CAPACITOR; SMT (0603); CERAMIC; 2.2UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO            |
-| C5                           |     1 | MURATAGC- M1885C2A220JA16             | 22PF    | CAPACITOR; SMT (0603); CERAMIC CHIP; 22PF; 100V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G;AUTO          |
-| C7, C13, C20, C21, C43, C44  |     6 | MURATAGCJ188R71H- 104KA12             | 0.1UF   | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;AUTO         |
-| C12                          |     1 | TDK CGA5L3X7R1H475K- 160AB            | 4.7UF   | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;AUTO         |
-| C22                          |     1 | MURATAGCM21BR71C- 475KA73             | 4.7UF   | CAP; SMT (0805); 4.7UF; 10%; 16V; X7R; CERAMIC CHIP; NOTE:AUTO                                          |
-| C24, C25, C32, C34, C36      |     5 | UNITED CHEMI-CON EMH- S101ARA151MKG5S | 150UF   | CAP; SMT (CASE_KG5); 150UF; 20%; 100V; ALUMINUM-ELECTROLYTIC                                            |
-| C28, C35, C37, C38, C40, C41 |     6 | TDK CGA6M3X- 7S2A475K200AE            | 4.7UF   | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S;AUTO        |
-| D1, D2                       |     2 | DIODES INC BAV116WSQ                  |         | DIODE; SWT; SMT (SOD-323); PIV=85V; IF=0.215A                                                           |
-| DRV                          |     1 | KEYSTONE 5007                         |         | TEST POINT                                                                                              |
-| DS1                          |     1 | LITE-ON LTST-C190KRKT                 |         | DIODE; LED; ULTRA BRIGHTAlInCaP CHIP LED; RED; SMT; VF=2V; IF=0.025A                                    |
-| J1, J10, J22, J26, J28       |     5 | SULLINS PCC03SAAN                     |         | CONNECTOR; MALE; THROUGH HOLE; BREAK- AWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC              |
-| J2, J3, J13, J18, J19        |     5 | SULLINS PCC02SAAN                     |         | CONNECTOR; MALE; THROUGH HOLE; BREAK- AWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC              |
-| J4                           |     1 | SULLINS PPTC102LJBN-RC                |         | CONNECTOR; FEMALE; THROUGH HOLE; BREAK- AWAY HEADER; RIGHTANGLE; 20PINS                                 |
+| REF DES | QTY | MANUFACTURER PART NUMBER | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| C1 | 1 | MURATAGCM188R71E- 472KA37 | 4700PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 4700PF; 25V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;AUTO |
+| C2, C6, C8-C11 | 6 | PANASONIC EEH-ZC1H121P | 120UF | CAP; SMT (CASE_G); 120UF; 20%; 50V; ALUMI- NUM-ELECTROLYTIC |
+| C3 | 1 | TDK CGA3E2X7R1H- 473K080AA | 0.047UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=X7R |
+| C4 | 1 | TDK CGA3E1X7R- 0J225K080AC | 2.2UF | CAPACITOR; SMT (0603); CERAMIC; 2.2UF; 6.3V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R; AUTO |
+| C5 | 1 | MURATAGC- M1885C2A220JA16 | 22PF | CAPACITOR; SMT (0603); CERAMIC CHIP; 22PF; 100V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=C0G;AUTO |
+| C7, C13, C20, C21, C43, C44 | 6 | MURATAGCJ188R71H- 104KA12 | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;AUTO |
+| C12 | 1 | TDK CGA5L3X7R1H475K- 160AB | 4.7UF | CAPACITOR; SMT (1206); CERAMIC CHIP; 4.7UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;AUTO |
+| C22 | 1 | MURATAGCM21BR71C- 475KA73 | 4.7UF | CAP; SMT (0805); 4.7UF; 10%; 16V; X7R; CERAMIC CHIP; NOTE:AUTO |
+| C24, C25, C32, C34, C36 | 5 | UNITED CHEMI-CON EMH- S101ARA151MKG5S | 150UF | CAP; SMT (CASE_KG5); 150UF; 20%; 100V; ALUMINUM-ELECTROLYTIC |
+| C28, C35, C37, C38, C40, C41 | 6 | TDK CGA6M3X- 7S2A475K200AE | 4.7UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 4.7UF; 100V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7S;AUTO |
+| D1, D2 | 2 | DIODES INC BAV116WSQ |  | DIODE; SWT; SMT (SOD-323); PIV=85V; IF=0.215A |
+| DRV | 1 | KEYSTONE 5007 |  | TEST POINT |
+| DS1 | 1 | LITE-ON LTST-C190KRKT |  | DIODE; LED; ULTRA BRIGHTAlInCaP CHIP LED; RED; SMT; VF=2V; IF=0.025A |
+| J1, J10, J22, J26, J28 | 5 | SULLINS PCC03SAAN |  | CONNECTOR; MALE; THROUGH HOLE; BREAK- AWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| J2, J3, J13, J18, J19 | 5 | SULLINS PCC02SAAN |  | CONNECTOR; MALE; THROUGH HOLE; BREAK- AWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| J4 | 1 | SULLINS PPTC102LJBN-RC |  | CONNECTOR; FEMALE; THROUGH HOLE; BREAK- AWAY HEADER; RIGHTANGLE; 20PINS |
 
 │
 
@@ -171,27 +171,27 @@ Evaluates: MAX25203
 
 ## MAX25203 EV Kit Bill of Materials (continued)
 
-| REF DES                           |   QTY | MANUFACTURER PART NUMBER          | VALUE   | DESCRIPTION                                                                       |
-|-----------------------------------|-------|-----------------------------------|---------|-----------------------------------------------------------------------------------|
-| J11, J12, J14, J15                |     4 | SAMTEC SSM-103-L-DV               |         | CONNECTOR; FEMALE; SMT; DOUBLE ROW; STRAIGHT; 6PINS                               |
-| J16, J17                          |     2 | KEYSTONE 8199-2                   |         | PC SCREW TERMINAL; THROUGH-HOLE; STRAIGHT; 6-32 X 1/4L SCREW; RED; 6PINS          |
-| J20, J21                          |     2 | SAMTEC SSW-112-22-F-D-VS          |         | CONNECTOR; FEMALE; SMT; 0.025 POST SOCK- ET; STRAIGHT; 24PINS                     |
-| J27                               |     1 | SAMTEC TSW-104-07-L-S             |         | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS |
-| J29, J30, J33, J34                |     4 | KEYSTONE 8199-3                   |         | PC SCREW TERMINAL; THROUGH-HOLE; STRAIGHT; 6-32 X 1/4L SCREW; BLACK; 6PINS        |
-| J31, J32                          |     2 | KEYSTONE 8199-7                   |         | PC SCREW TERMINAL; THROUGH-HOLE; STRAIGHT; 6-32 X 1/4L SCREW; YELLOW; 6PINS       |
-| L1, L2                            |     2 | COILCRAFT XAL1010-332ME           | 3.3UH   | INDUCTOR; SMT; COMPOSITE CORE; 3.3UH; TOL=+/-20%; 18.2A                           |
-| LX1, LX2                          |     2 | HARWIN S2751-46                   |         | TESTPOINT; SMT; TEST TERMINAL 2MMX1.2MM; TIN FINISH                               |
-| MH1-MH4                           |     4 | KEYSTONE 9032                     |         | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON         |
-| Q1-Q6                             |     6 | ON SEMICONDUCTOR NVMF- S6H824NT1G |         | TRAN; NCH; SO-8FL; PD-(115W); I-(107A); V-(80V)                                   |
-| Q7                                |     1 | ON SEMICONDUCTOR SMP3003-DL-1E    |         | TRAN; PCH; POWER MOSFET; SOT-263-2L; PD- (90W); I-(-100A); V-(-75V)               |
-| R1                                |     1 |                                   | 301K    | RESISTOR; 0603; 301K; 1%; 100PPM; 0.1W; THICK FILM                                |
-| R2                                |     1 |                                   | 200K    | RESISTOR; 0603; 200K OHM; 0.1%; 100PPM; 0.1W; THICK FILM                          |
-| R3                                |     1 |                                   | 5.1K    | RESISTOR; 0603; 5.1K OHM; 0.1%; 25PPM; 0.1W; THIN FILM                            |
-| R4                                |     1 |                                   | 17.4K   | RESISTOR; 0603; 17.4K OHM; 1%; 100PPM; 0.10W; THICK FILM                          |
-| R5-R8                             |     4 |                                   | 2.7     | RESISTOR, 0603, 2.7 OHM, 1%, 100PPM, 0.10W, THICK FILM                            |
-| R11, R12, R15- R18, R30, R33, R35 |     9 |                                   | 0       | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM                              |
-| R13, R14                          |     2 |                                   | 0.002   | RES; SMT (2512); 0.002; 2%; +/-100PPM/DEGC; 3W                                    |
-| R19, R20                          |     2 |                                   | 4.7K    | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM                               |
+| REF DES | QTY | MANUFACTURER PART NUMBER | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| J11, J12, J14, J15 | 4 | SAMTEC SSM-103-L-DV |  | CONNECTOR; FEMALE; SMT; DOUBLE ROW; STRAIGHT; 6PINS |
+| J16, J17 | 2 | KEYSTONE 8199-2 |  | PC SCREW TERMINAL; THROUGH-HOLE; STRAIGHT; 6-32 X 1/4L SCREW; RED; 6PINS |
+| J20, J21 | 2 | SAMTEC SSW-112-22-F-D-VS |  | CONNECTOR; FEMALE; SMT; 0.025 POST SOCK- ET; STRAIGHT; 24PINS |
+| J27 | 1 | SAMTEC TSW-104-07-L-S |  | EVKIT PART-CONNECTOR; MALE; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 4PINS |
+| J29, J30, J33, J34 | 4 | KEYSTONE 8199-3 |  | PC SCREW TERMINAL; THROUGH-HOLE; STRAIGHT; 6-32 X 1/4L SCREW; BLACK; 6PINS |
+| J31, J32 | 2 | KEYSTONE 8199-7 |  | PC SCREW TERMINAL; THROUGH-HOLE; STRAIGHT; 6-32 X 1/4L SCREW; YELLOW; 6PINS |
+| L1, L2 | 2 | COILCRAFT XAL1010-332ME | 3.3UH | INDUCTOR; SMT; COMPOSITE CORE; 3.3UH; TOL=+/-20%; 18.2A |
+| LX1, LX2 | 2 | HARWIN S2751-46 |  | TESTPOINT; SMT; TEST TERMINAL 2MMX1.2MM; TIN FINISH |
+| MH1-MH4 | 4 | KEYSTONE 9032 |  | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| Q1-Q6 | 6 | ON SEMICONDUCTOR NVMF- S6H824NT1G |  | TRAN; NCH; SO-8FL; PD-(115W); I-(107A); V-(80V) |
+| Q7 | 1 | ON SEMICONDUCTOR SMP3003-DL-1E |  | TRAN; PCH; POWER MOSFET; SOT-263-2L; PD- (90W); I-(-100A); V-(-75V) |
+| R1 | 1 |  | 301K | RESISTOR; 0603; 301K; 1%; 100PPM; 0.1W; THICK FILM |
+| R2 | 1 |  | 200K | RESISTOR; 0603; 200K OHM; 0.1%; 100PPM; 0.1W; THICK FILM |
+| R3 | 1 |  | 5.1K | RESISTOR; 0603; 5.1K OHM; 0.1%; 25PPM; 0.1W; THIN FILM |
+| R4 | 1 |  | 17.4K | RESISTOR; 0603; 17.4K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| R5-R8 | 4 |  | 2.7 | RESISTOR, 0603, 2.7 OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| R11, R12, R15- R18, R30, R33, R35 | 9 |  | 0 | RESISTOR; 0603; 0 OHM; 0%; JUMPER; 0.10W; THICK FILM |
+| R13, R14 | 2 |  | 0.002 | RES; SMT (2512); 0.002; 2%; +/-100PPM/DEGC; 3W |
+| R19, R20 | 2 |  | 4.7K | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM |
 
 │
 
@@ -199,28 +199,28 @@ Evaluates: MAX25203
 
 ## MAX25203 EV Kit Bill of Materials (continued)
 
-| REF DES                      |   QTY | MANUFACTURER PART NUMBER   | VALUE   | DESCRIPTION                                                                       |
-|------------------------------|-------|----------------------------|---------|-----------------------------------------------------------------------------------|
-| R26, R28                     |     2 |                            | 10K     | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM                            |
-| R27                          |     1 |                            | 1K      | RESISTOR; 0603; 1K OHM; 5%; 200PPM; 0.10W; THICK FILM                             |
-| R29                          |     1 |                            | 20      | RESISTOR, 0603, 20 OHM, 1%, 100PPM, 0.10W, THICK FILM                             |
-| R31                          |     1 |                            | 100K    | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM                               |
-| R32                          |     1 |                            | 49.9K   | RESISTOR; 0603; 49.9K OHM; 1%; 100PPM; 0.10W; THICK FILM                          |
-| U1                           |     1 | MAXIM MAX25203ATJA/VY+     |         | DUAL-PHASE SYNCHRONOUS BOOST CONTROL- LER                                         |
-| U2                           |     2 | SAMTEC BCS-110-L-S-TE      |         | CONNECTOR; FEMALE; THROUGH HOLE; TIGER CLAW PASS-THROUGH SOCKET; STRAIGHT; 10PINS |
-| U2_MODULE                    |     1 | MAXIM MAX32625PICO         |         |                                                                                   |
-| C23, C26, C30, C33, C39, C42 |     0 |                            | DNI     |                                                                                   |
-| C27, C29, C31                |     0 |                            | DNI     |                                                                                   |
-| D3                           |     0 |                            | DNI     |                                                                                   |
-| D4                           |     0 |                            | DNI     |                                                                                   |
-| D5, D6                       |     0 |                            | DNI     |                                                                                   |
-| J5-J9                        |     0 |                            | DNI     |                                                                                   |
-| Q8                           |     0 |                            | DNI     |                                                                                   |
-| R9, R10, R34                 |     0 |                            | DNI     |                                                                                   |
-| R21, R23                     |     0 |                            | DNI     |                                                                                   |
-| R22, R24                     |     0 |                            | DNI     |                                                                                   |
-| R25                          |     0 |                            | DNI     |                                                                                   |
-| C14-C19                      |     0 |                            | DNI     |                                                                                   |
+| REF DES | QTY | MANUFACTURER PART NUMBER | VALUE | DESCRIPTION |
+| - | - | - | - | - |
+| R26, R28 | 2 |  | 10K | RESISTOR; 0603; 10K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| R27 | 1 |  | 1K | RESISTOR; 0603; 1K OHM; 5%; 200PPM; 0.10W; THICK FILM |
+| R29 | 1 |  | 20 | RESISTOR, 0603, 20 OHM, 1%, 100PPM, 0.10W, THICK FILM |
+| R31 | 1 |  | 100K | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM |
+| R32 | 1 |  | 49.9K | RESISTOR; 0603; 49.9K OHM; 1%; 100PPM; 0.10W; THICK FILM |
+| U1 | 1 | MAXIM MAX25203ATJA/VY+ |  | DUAL-PHASE SYNCHRONOUS BOOST CONTROL- LER |
+| U2 | 2 | SAMTEC BCS-110-L-S-TE |  | CONNECTOR; FEMALE; THROUGH HOLE; TIGER CLAW PASS-THROUGH SOCKET; STRAIGHT; 10PINS |
+| U2_MODULE | 1 | MAXIM MAX32625PICO |  |  |
+| C23, C26, C30, C33, C39, C42 | 0 |  | DNI |  |
+| C27, C29, C31 | 0 |  | DNI |  |
+| D3 | 0 |  | DNI |  |
+| D4 | 0 |  | DNI |  |
+| D5, D6 | 0 |  | DNI |  |
+| J5-J9 | 0 |  | DNI |  |
+| Q8 | 0 |  | DNI |  |
+| R9, R10, R34 | 0 |  | DNI |  |
+| R21, R23 | 0 |  | DNI |  |
+| R22, R24 | 0 |  | DNI |  |
+| R25 | 0 |  | DNI |  |
+| C14-C19 | 0 |  | DNI |  |
 
 │
 
@@ -302,9 +302,9 @@ MAX25203 EV Kit PCB Layout-BOTTOM
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/21            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/21 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

@@ -63,20 +63,20 @@ The  EV  kit  is  powered  by  a  user-supplied  4.5V  to  60V
 
 ## Table 1. Enable (JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION               | MAX17610 STATUS   |
-|----------|------------------|---------------------------|-------------------|
-| JU5      | 1-2*             | EN pin connected to V BUS | ON                |
-| JU5      | 2-3              | EN pin connected to GND   | OFF               |
-| JU5      | Open             | EN pin floating           | ON                |
+| JUMPER | SHUNT POSITION | DESCRIPTION | MAX17610 STATUS |
+| - | - | - | - |
+| JU5 | 1-2* | EN pin connected to V BUS | ON |
+| JU5 | 2-3 | EN pin connected to GND | OFF |
+| JU5 | Open | EN pin floating | ON |
 
 ## Table 2. Current-Limit Threshold (JU1)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION              |
-|----------|------------------|--------------------------|
-| JU1      | 1-2*             | Current limit 0.1A       |
-| JU1      | 3-4              | Current limit 0.5A       |
-| JU1      | 5-6              | Current limit 1.0A       |
-| JU1      | 7-8              | Current limit adjustable |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Current limit 0.1A |
+| JU1 | 3-4 | Current limit 0.5A |
+| JU1 | 5-6 | Current limit 1.0A |
+| JU1 | 7-8 | Current limit adjustable |
 
 ## Evaluates: MAX17610 - 4.5V to 60V, 1A, Reverse-Voltage Protector with Forward Current Limit
 
@@ -100,18 +100,18 @@ The EV kit features jumper JU4 to select different currentlimit responses. See T
 
 ## Table 3. Current-Limit Type Select (JU4)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION   |
-|----------|------------------|---------------|
-| JU4      | 1-2              | Latch-off     |
-| JU4      | 2-3              | Continuous    |
-| JU4      | Open*            | Autoretry     |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | 1-2 | Latch-off |
+| JU4 | 2-3 | Continuous |
+| JU4 | Open* | Autoretry |
 
 ## Table 4. Output Load Capacitor (JU7)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                     |
-|----------|------------------|---------------------------------|
-| JU7      | Installed        | OUT connected to C4 and C5.     |
-| JU7      | Not installed*   | OUT not connected to C4 and C5. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU7 | Installed | OUT connected to C4 and C5. |
+| JU7 | Not installed* | OUT not connected to C4 and C5. |
 
 Evaluates: MAX17610 - 4.5V to 60V, 1A, Reverse-Voltage Protector with Forward Current Limit
 
@@ -155,18 +155,18 @@ with Forward Current Limit
 
 ## Component Suppliers
 
-| SUPPLIER                                  | WEBSITE                |
-|-------------------------------------------|------------------------|
-| Bourns, Inc.                              | www.bourns.com         |
-| Fairchild Semiconductor                   | www.fairchildsemi.com  |
-| FCI Electronics Interconnection Solutions | www.fciconnect.com     |
-| Lite-On, Inc.                             | www.us.liteon.com      |
-| Lumex Inc.                                | www.lumex.com          |
-| Murata Americas                           | www.murata.com         |
-| Panasonic Corp.                           | www.panasonic.com      |
-| Phoenix Contact, Inc.                     | www.phoenixcontact.com |
-| STMicroelectronics                        | www.us.st.com          |
-| TDK Corp.                                 | www.component.tdk.com  |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Bourns, Inc. | www.bourns.com |
+| Fairchild Semiconductor | www.fairchildsemi.com |
+| FCI Electronics Interconnection Solutions | www.fciconnect.com |
+| Lite-On, Inc. | www.us.liteon.com |
+| Lumex Inc. | www.lumex.com |
+| Murata Americas | www.murata.com |
+| Panasonic Corp. | www.panasonic.com |
+| Phoenix Contact, Inc. | www.phoenixcontact.com |
+| STMicroelectronics | www.us.st.com |
+| TDK Corp. | www.component.tdk.com |
 
 Note:
 
@@ -174,8 +174,8 @@ Indicate that you are using the MAX17610 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17610EVKIT# | EV Kit |
 
 Evaluates: MAX17610 - 4.5V to 60V, 1A, Reverse-Voltage Protector with Forward Current Limit
@@ -184,39 +184,39 @@ Evaluates: MAX17610 - 4.5V to 60V, 1A, Reverse-Voltage Protector with Forward Cu
 
 ## MAX17610 EV Kit Bill of Materials
 
-| PART REFERENCE     |   QTY | DESCRIPTION                                                                                     | MANUFACTURER PART NUMBER                       |
-|--------------------|-------|-------------------------------------------------------------------------------------------------|------------------------------------------------|
-| C1                 |     1 | 1µF 10%, 25V X7R ceramic capacitors (0603)                                                      | Murata GRM188R61E105KA12                       |
-| C2                 |     1 | 0.47µF 10%, 100V X7R ceramic capacitors (0805)                                                  | Murata GRM21BR72A474KA73L                      |
-| C3                 |     1 | 4.7µF 10%, 100V X7R ceramic capacitors (1210)                                                   | Kemet C1210C475K1R2C, Murata GRM32ER72A475KE14 |
-| C4                 |     1 | 330µF 20%, 50V aluminium (10mm)                                                                 | Panasonic EEU-EB1H331                          |
-| D1                 |     1 | TVS Diode, 600W (SMB)                                                                           | Bourns SMBJ40CA                                |
-| D2                 |     1 | Power Schottky Diode, 60V, 5A (SMC)                                                             | Diodes Incorporated B560CQ-13-F                |
-| D3                 |     1 | Power Schottky Diode, 60V, 1A (SMA)                                                             | Diodes Incorporated B160-13-F                  |
-| J1                 |     1 | USB B connector                                                                                 | FCI Connect 61729-0010BLF                      |
-| J2, J3             |     2 | 2-Pin Green PC Terminal Block                                                                   | Degson Electronics DG128-5.0-02P-14            |
-| JU1                |     1 | 2x4 Dual-Row Header, 0.1in centers, cut to fit                                                  | Sullins Connector PBC04DAAN                    |
-| JU3, JU6, JU7      |     3 | 2-Pin Single-Row Header, 0.1in centers, cut to fit                                              | Molex Connector 22-28-4023                     |
-| JU4, JU5           |     2 | 3-Pin Single-Row Header, 0.1in centers, cut to fit                                              | Sullins Connector PEC03SAAN                    |
-| LED1               |     1 | Green LED (1206)                                                                                | Kingbright APT3216SGC                          |
-| R1                 |     1 | 1k ohm 1% resistors (0603)                                                                      | -                                              |
-| R2, R3             |     2 | 10k ohm 1% resistors (0402)                                                                     | -                                              |
-| R4                 |     1 | 150k ohm 5% resistor (0402)                                                                     | -                                              |
-| R5, R13            |     2 | 5k ohm 0.1% resistors (0402)                                                                    | -                                              |
-| R6                 |     1 | 15k ohm 1% resistors (0402)                                                                     | -                                              |
-| R7                 |     1 | 3k ohm 1% resistors (0402)                                                                      | -                                              |
-| R8                 |     1 | 1.5k ohm 1% resistors (0402)                                                                    | -                                              |
-| R14                |     1 | 20k ohm 1% resistors (0402)                                                                     | -                                              |
-| R15                |     1 | 1k ohm 1% resistors (0402)                                                                      | -                                              |
-| R16                |     1 | 20k ohm Trimmer Potentiometers                                                                  | Bourns 3296W-1-203LF                           |
-| TP1, TP9, TP11     |     3 | White Test Point                                                                                | Keystone Electronics Corp 5002                 |
-| TP2, TP4, TP5, TP7 |     4 | Black Test Point                                                                                | Keystone Electronics Corp 5001                 |
-| TP3, TP6, TP8      |     3 | Red Test Point                                                                                  | Keystone Electronics Corp 5000                 |
-| TP10               |     1 | Green Test Point                                                                                | Keystone Electronics Corp 5116                 |
-| U1                 |     1 | 4.5V to 60V, 1A, Reverse Voltage Protector with Forward Current Limit (12-pin TDFN-EP, 3mmx3mm) | MAX17610ATC+                                   |
-| C5                 |     0 | Not Installed; 330µF 20%, 50V aluminium (10mm)                                                  | Panasonic EEU-EB1H331                          |
-| D4                 |     0 | Not Installed; TVS Diode, 600W (SMB)                                                            | Bourns SMBJ40CA                                |
-| PCB                |     1 | PCB: MAX17610 Evaluation Kit                                                                    | -                                              |
+| PART REFERENCE | QTY | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - |
+| C1 | 1 | 1µF 10%, 25V X7R ceramic capacitors (0603) | Murata GRM188R61E105KA12 |
+| C2 | 1 | 0.47µF 10%, 100V X7R ceramic capacitors (0805) | Murata GRM21BR72A474KA73L |
+| C3 | 1 | 4.7µF 10%, 100V X7R ceramic capacitors (1210) | Kemet C1210C475K1R2C, Murata GRM32ER72A475KE14 |
+| C4 | 1 | 330µF 20%, 50V aluminium (10mm) | Panasonic EEU-EB1H331 |
+| D1 | 1 | TVS Diode, 600W (SMB) | Bourns SMBJ40CA |
+| D2 | 1 | Power Schottky Diode, 60V, 5A (SMC) | Diodes Incorporated B560CQ-13-F |
+| D3 | 1 | Power Schottky Diode, 60V, 1A (SMA) | Diodes Incorporated B160-13-F |
+| J1 | 1 | USB B connector | FCI Connect 61729-0010BLF |
+| J2, J3 | 2 | 2-Pin Green PC Terminal Block | Degson Electronics DG128-5.0-02P-14 |
+| JU1 | 1 | 2x4 Dual-Row Header, 0.1in centers, cut to fit | Sullins Connector PBC04DAAN |
+| JU3, JU6, JU7 | 3 | 2-Pin Single-Row Header, 0.1in centers, cut to fit | Molex Connector 22-28-4023 |
+| JU4, JU5 | 2 | 3-Pin Single-Row Header, 0.1in centers, cut to fit | Sullins Connector PEC03SAAN |
+| LED1 | 1 | Green LED (1206) | Kingbright APT3216SGC |
+| R1 | 1 | 1k ohm 1% resistors (0603) | - |
+| R2, R3 | 2 | 10k ohm 1% resistors (0402) | - |
+| R4 | 1 | 150k ohm 5% resistor (0402) | - |
+| R5, R13 | 2 | 5k ohm 0.1% resistors (0402) | - |
+| R6 | 1 | 15k ohm 1% resistors (0402) | - |
+| R7 | 1 | 3k ohm 1% resistors (0402) | - |
+| R8 | 1 | 1.5k ohm 1% resistors (0402) | - |
+| R14 | 1 | 20k ohm 1% resistors (0402) | - |
+| R15 | 1 | 1k ohm 1% resistors (0402) | - |
+| R16 | 1 | 20k ohm Trimmer Potentiometers | Bourns 3296W-1-203LF |
+| TP1, TP9, TP11 | 3 | White Test Point | Keystone Electronics Corp 5002 |
+| TP2, TP4, TP5, TP7 | 4 | Black Test Point | Keystone Electronics Corp 5001 |
+| TP3, TP6, TP8 | 3 | Red Test Point | Keystone Electronics Corp 5000 |
+| TP10 | 1 | Green Test Point | Keystone Electronics Corp 5116 |
+| U1 | 1 | 4.5V to 60V, 1A, Reverse Voltage Protector with Forward Current Limit (12-pin TDFN-EP, 3mmx3mm) | MAX17610ATC+ |
+| C5 | 0 | Not Installed; 330µF 20%, 50V aluminium (10mm) | Panasonic EEU-EB1H331 |
+| D4 | 0 | Not Installed; TVS Diode, 600W (SMB) | Bourns SMBJ40CA |
+| PCB | 1 | PCB: MAX17610 Evaluation Kit | - |
 
 Evaluates: MAX17610 - 4.5V to 60V, 1A, Reverse-Voltage Protector with Forward Current Limit
 
@@ -252,9 +252,9 @@ MAX17610 EV Kit  PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/18            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

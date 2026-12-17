@@ -7,10 +7,10 @@ The MAX1452 evaluation system (EV system) includes a MAX32625PICO board and the 
 
 ## MAX1452 EV System Files
 
-| FILE               | DESCRIPTION    |
-|--------------------|----------------|
-| MAX1452EVKit.exe   | PC GUI Program |
-| MAX1452Adapter.bin | Firmware       |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX1452EVKit.exe | PC GUI Program |
+| MAX1452Adapter.bin | Firmware |
 
 ## MAX1452 EV Kit Photo
 
@@ -275,28 +275,28 @@ The MAX1452 EV system is powered directly from the MAX32625PICO through USB to M
 
 ## Table 1. Description of Jumpers
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                              |
-|----------|------------------|--------------------------------------------------------------------------|
-| JU1      | 1-2*             | The On-board LDO provide 5V output to the EV System                      |
-| JU1      | Open             | Disconnect the output of the on-board LDO                                |
-| JU2      | 1-2              | Connect DIO to V OUT for single- pin programming                         |
-| JU2      | Open*            | Disconnect DIO to V OUT                                                  |
-| JU3      | 1-2*             | Unlock MAX1452 digital interface and place the part in digital mode      |
-| JU3      | Open             | Unlock pin low and set secure lock byte to place the part in analog mode |
-| 1.8V     | 1-2              | MAX32625PICO board provides 1.8V output                                  |
-| 1.8V     | Open*            | Disconnect output of 1.8V                                                |
-| 3.3V     | 1-2*             | MAX32625PICO board provides 3.3V output to the EV system                 |
-| 3.3V     | Open             | Disconnect the output 3.3V of MAX32625PICO board                         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | The On-board LDO provide 5V output to the EV System |
+| JU1 | Open | Disconnect the output of the on-board LDO |
+| JU2 | 1-2 | Connect DIO to V OUT for single- pin programming |
+| JU2 | Open* | Disconnect DIO to V OUT |
+| JU3 | 1-2* | Unlock MAX1452 digital interface and place the part in digital mode |
+| JU3 | Open | Unlock pin low and set secure lock byte to place the part in analog mode |
+| 1.8V | 1-2 | MAX32625PICO board provides 1.8V output |
+| 1.8V | Open* | Disconnect output of 1.8V |
+| 3.3V | 1-2* | MAX32625PICO board provides 3.3V output to the EV system |
+| 3.3V | Open | Disconnect the output 3.3V of MAX32625PICO board |
 
 Evaluates: MAX1452
 
 ## Ordering Information
 
-| PART           | TYPE                              |
-|----------------|-----------------------------------|
-| MAX1452EVSYS#  | EV System (EV kit + Master Board) |
-| MAX1452BEVKIT# | Rev B EV kit                      |
-| MAX32625PICO#  | Master Board                      |
+| PART | TYPE |
+| - | - |
+| MAX1452EVSYS# | EV System (EV kit + Master Board) |
+| MAX1452BEVKIT# | Rev B EV kit |
+| MAX32625PICO# | Master Board |
 
 # Denotes RoHS compliant
 
@@ -304,55 +304,55 @@ Evaluates: MAX1452
 
 ## MAX1452BEVKIT# Bill of Materials
 
-|   ITEM | REF_DES                |   QTY | MFG PART #                                                                                | MANUFACTURER                                   | VALUE          | DESCRIPTION                                                                                                        |
-|--------|------------------------|-------|-------------------------------------------------------------------------------------------|------------------------------------------------|----------------|--------------------------------------------------------------------------------------------------------------------|
-|      1 | 1.8V, 3.3V, JU1-JU3    |     5 | PEC02SAAN                                                                                 | SULLINS                                        | PEC02SAAN      | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS                                                          |
-|      2 | C1, C11, C14, C16, C22 |     5 | C0402C105K8PAC; CC0402KRX5R6BB105                                                         | KEMET; YAGEO                                   | 1UF            | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC                                                                       |
-|      3 | C2-C9                  |     8 | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB              | MURATA;TDK; TAIYO YUDEN; TDK                   | 0.1UF          | CAP; SMT (0402); 0.1UF; 10%; 25V; X7R; CERAMIC                                                                     |
-|      4 | C10, C20               |     2 | C0402C475M7PAC; GRM155R60G475M; GRM155R60J475ME47                                         | KEMET; MURATA; MURATA                          | 4.7UF          | CAP; SMT (0402); 4.7UF; 20%; 4V; X5R; CERAMIC                                                                      |
-|      5 | C12, C13, C21, C23-C26 |     7 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC                     | MURATA; MURATA; AVX; SAMSUNG                   | 10UF           | CAP; SMT (0402); 10UF; 20%; 10V; X5R; CERAMIC                                                                      |
-|      6 | C15                    |     1 | GRM155R60J106ME44; GRM155R60J106ME47; C1005X5R0J106M050BC; CL05A106MQ5NUN; C0402C106M9PAC | MURATA;MURATA; TDK; SAMSUNG ELECTRONICS; KEMET | 10UF           | CAP; SMT (0402); 10UF; 20%; 6.3V; X5R; CERAMIC                                                                     |
-|      7 | C17                    |     1 | T520B227M006ATE045; TCJB227M006R0200                                                      | KEMET; AVX                                     | 220UF          | CAP; SMT (3528); 220UF; 20%; 6.3V; TANTALUM                                                                        |
-|      8 | C18                    |     1 | GRM188R60G476ME15                                                                         | MURATA                                         | 47UF           | CAP; SMT (0603); 47UF; 20%; 4V; X5R; CERAMIC                                                                       |
-|      9 | C19                    |     1 | GRM188R60J476ME15                                                                         | MURATA                                         | 47UF           | CAP; SMT; 47UF; 20%; 6.3V; X5R; CERAMIC CHIP;                                                                      |
-|     10 | D1                     |     1 | BAT54                                                                                     | ON SEMICONDUCTOR                               | BAT54          | DIODE; SCH; SMT (SOT-23); PIV=30V; IF=0.2A                                                                         |
-|     11 | GND1-GND3              |     3 | 5001                                                                                      | KEYSTONE                                       | N/A            | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
-|     12 | H1, H2                 |     2 | PPPC101LFBN-RC                                                                            | SULLINS ELECTRONICS CORP.                      | PPPC101LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER CONNECTOR; STRAIGHT; 10PINS                                                |
-|     13 | L1                     |     1 | LQH32CN220K23                                                                             | MURATA                                         | 22UH           | INDUCTOR; 1210; 22UH; +/-10%; 0.25A; -40DEGC TO +85DEGC                                                            |
-|     14 | MTH1-MTH4              |     4 | 9032                                                                                      | KEYSTONE                                       | 9032           | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                          |
-|     15 | Q1, Q2                 |     2 | FDS8958B                                                                                  | ON SEMICONDUCTOR                               | FDS8958B       | TRAN; DUAL N AND P-CHANNEL POWER TRENCH MOSFET; DCH; SO-8; PD-(2W); I-(N+6.4A; P-4.5A); V-(N+30V; P+30V)           |
-|     16 | R3-R6                  |     4 | ERJ-2GE0R00                                                                               | PANASONIC                                      | 0              | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W                                                                        |
-|     17 | R7                     |     1 | CRCW04024K70FK; MCR01MZPF4701                                                             | VISHAY DALE; ROHM SEMICONDUCTOR                | 4.7K           | RES; SMT (0402); 4.7K; 1%; +/-100PPM/DEGC; 0.0630W                                                                 |
-|     18 | R8                     |     1 | ERJ-2RKF5100                                                                              | PANASONIC                                      | 510            | RES; SMT (0402); 510; 1%; +/-100PPM/DEGC; 0.1000W                                                                  |
-|     19 | R9                     |     1 | ERA-2AEB113                                                                               | PANASONIC                                      | 11K            | RES; SMT (0402); 11K; 0.10%; +/-25PPM/DEGC; 0.0630W                                                                |
-|     20 | R10                    |     1 | ERJ-2RKF1004                                                                              | PANASONIC                                      | 1M             | RES; SMT (0402); 1M; 1%; +/-100PPM/DEGC; 0.1000W                                                                   |
+| ITEM | REF_DES | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - |
+| 1 | 1.8V, 3.3V, JU1-JU3 | 5 | PEC02SAAN | SULLINS | PEC02SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 2PINS |
+| 2 | C1, C11, C14, C16, C22 | 5 | C0402C105K8PAC; CC0402KRX5R6BB105 | KEMET; YAGEO | 1UF | CAP; SMT (0402); 1UF; 10%; 10V; X5R; CERAMIC |
+| 3 | C2-C9 | 8 | GRM155R71E104KE14; C1005X7R1E104K050BB; TMK105B7104KVH; CGJ2B3X7R1E104K050BB | MURATA;TDK; TAIYO YUDEN; TDK | 0.1UF | CAP; SMT (0402); 0.1UF; 10%; 25V; X7R; CERAMIC |
+| 4 | C10, C20 | 2 | C0402C475M7PAC; GRM155R60G475M; GRM155R60J475ME47 | KEMET; MURATA; MURATA | 4.7UF | CAP; SMT (0402); 4.7UF; 20%; 4V; X5R; CERAMIC |
+| 5 | C12, C13, C21, C23-C26 | 7 | GRM155R61A106ME44; GRM155R61A106ME11; 0402ZD106MAT2A; CL05A106MP5NUNC | MURATA; MURATA; AVX; SAMSUNG | 10UF | CAP; SMT (0402); 10UF; 20%; 10V; X5R; CERAMIC |
+| 6 | C15 | 1 | GRM155R60J106ME44; GRM155R60J106ME47; C1005X5R0J106M050BC; CL05A106MQ5NUN; C0402C106M9PAC | MURATA;MURATA; TDK; SAMSUNG ELECTRONICS; KEMET | 10UF | CAP; SMT (0402); 10UF; 20%; 6.3V; X5R; CERAMIC |
+| 7 | C17 | 1 | T520B227M006ATE045; TCJB227M006R0200 | KEMET; AVX | 220UF | CAP; SMT (3528); 220UF; 20%; 6.3V; TANTALUM |
+| 8 | C18 | 1 | GRM188R60G476ME15 | MURATA | 47UF | CAP; SMT (0603); 47UF; 20%; 4V; X5R; CERAMIC |
+| 9 | C19 | 1 | GRM188R60J476ME15 | MURATA | 47UF | CAP; SMT; 47UF; 20%; 6.3V; X5R; CERAMIC CHIP; |
+| 10 | D1 | 1 | BAT54 | ON SEMICONDUCTOR | BAT54 | DIODE; SCH; SMT (SOT-23); PIV=30V; IF=0.2A |
+| 11 | GND1-GND3 | 3 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 12 | H1, H2 | 2 | PPPC101LFBN-RC | SULLINS ELECTRONICS CORP. | PPPC101LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; HEADER CONNECTOR; STRAIGHT; 10PINS |
+| 13 | L1 | 1 | LQH32CN220K23 | MURATA | 22UH | INDUCTOR; 1210; 22UH; +/-10%; 0.25A; -40DEGC TO +85DEGC |
+| 14 | MTH1-MTH4 | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 15 | Q1, Q2 | 2 | FDS8958B | ON SEMICONDUCTOR | FDS8958B | TRAN; DUAL N AND P-CHANNEL POWER TRENCH MOSFET; DCH; SO-8; PD-(2W); I-(N+6.4A; P-4.5A); V-(N+30V; P+30V) |
+| 16 | R3-R6 | 4 | ERJ-2GE0R00 | PANASONIC | 0 | RES; SMT (0402); 0; JUMPER; JUMPER; 0.1000W |
+| 17 | R7 | 1 | CRCW04024K70FK; MCR01MZPF4701 | VISHAY DALE; ROHM SEMICONDUCTOR | 4.7K | RES; SMT (0402); 4.7K; 1%; +/-100PPM/DEGC; 0.0630W |
+| 18 | R8 | 1 | ERJ-2RKF5100 | PANASONIC | 510 | RES; SMT (0402); 510; 1%; +/-100PPM/DEGC; 0.1000W |
+| 19 | R9 | 1 | ERA-2AEB113 | PANASONIC | 11K | RES; SMT (0402); 11K; 0.10%; +/-25PPM/DEGC; 0.0630W |
+| 20 | R10 | 1 | ERJ-2RKF1004 | PANASONIC | 1M | RES; SMT (0402); 1M; 1%; +/-100PPM/DEGC; 0.1000W |
 
 Evaluates: MAX1452
 
 ## MAX1452BEVKIT# Bill of Materials (continued)
 
-| ITEM   | REF_DES   |     |   QTY | MFG PART #                       | MANUFACTURER               | VALUE             | DESCRIPTION                                                                                                                                      |
-|--------|-----------|-----|-------|----------------------------------|----------------------------|-------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|
-| 21     | R11       |     |     1 | ERJ-2RKF3402                     | PANASONIC                  | 34K               | RES; SMT (0402); 34K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                |
-| 22     | R12, R15  |     |     2 | CRCW040210K0FK; RC0402FR-0710KL  | VISHAY DALE; YAGEO PHICOMP | 10K               | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.0630W                                                                                                |
-| 23     | R13       |     |     1 | CRCW0402100KFK; RC0402FR-07100KL | VISHAY;YAGEO               | 100K              | RES; SMT (0402); 100K; 1%; +/-100PPM/DEGC; 0.0630W                                                                                               |
-| 24     | R14       |     |     1 | ERJ-2RKF3002                     | PANASONIC                  | 30K               | RES; SMT (0402); 30K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                |
-| 25     | RL1, RL2  |     |     2 | 3570-1333-053                    | COMUS INTERNATIONAL        | 3570-1333-053     | RELAY; SPST; 3570 1333 SERIES; GENERAL PURPOSE SIP; WITH DIODE; THROUGH HOLE; 5V; RCOIL = 500 OHM; RINSULATION = 1000G OHM; 1A; SOCKETED VERSION |
-| 26     | S1        |     |     1 | NPH-8-100GH                      | NOVA SENSOR                | NPH-8-100GH       | IC; SNSR; 15PSI; STRAIGHT; WHEATSTONE BRIDGE; SOLID STATE MEDIUM PRESSURE SENSORS; TO-8                                                          |
-| 27     | S2        |     |     1 | PPTC042LFBN-RC                   | SULLINS ELECTRONICS CORP.  | PPTC042LFBN-RC    | CONNECTOR; FEMALE; THROUGH HOLE; DUAL ROW HEADER; STRAIGHT; 8PINS                                                                                |
-| 28     | TP1-TP16  |     |    16 | 5000                             | KEYSTONE                   | N/A               | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                 |
-| 29     | U1        |     |     1 | MAX1452AAE+                      | MAXIM                      | MAX1452AAE+       | IC; SNSR; LOW-COST PRECISION SENSOR; SIGNAL CONDITIONER ; SSOP16                                                                                 |
-| 30     | U2        |     |     1 | MAX6126AASA21+                   | MAXIM                      | MAX6126AASA21+    | IC; VREF; ULTRA-HIGH PRESCISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; NSOIC8                                                               |
-| 31     | U3        |     |     1 | MAX1134BCAP+                     | MAXIM                      | MAX1134BCAP+      | IC; ADC; 16-BIT ADC; 150KSPS; SSOP20                                                                                                             |
-| 32     | U5        |     |     1 | MAX3390EEUD+                     | MAXIM                      | MAX3390EEUD+      | IC; TRANS; 15KV ESD-PROTECTED; 1UA; 16MBPS; QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14                                                           |
-| 33     | U6        |     |     1 | CAHCT1G126QDCKRQ1                | TEXAS INSTRUMENTS          | CAHCT1G126QDCKRQ1 | IC; BUF; SINGLE BUS BUFFER GATE WITH 3-STATE OUTPUT; SC70-5                                                                                      |
-| 34     | U7, U11   |     |     2 | 74LVC2G04GW                      | NEXPERIA                   | 74LVC2G04GW       | IC; INV; DUAL INVERTER; SOT363-6                                                                                                                 |
-| 35     | U8        |     |     1 | MAX1795EUA+                      | MAXIM                      | MAX1795EUA+       | IC; VCON; LOW-SUPPLY-CURRENT;STEP-UP DC-DC CONVERTERS WITH TRUE SHUTDOWN; UMAX8                                                                  |
-| 36     | U9        |     |     1 | MAX1793EUE50+                    | MAXIM                      | MAX1793EUE50+     | IC; VREG; LOW-DROPOUT LOW IQ 1A LINEAR REGULATOR; TSSOP16                                                                                        |
-| 37     | U10       |     |     1 | MAX3379EEUD+                     | MAXIM                      | MAX3379EEUD+      | IC; TRANS; 15KV ESD-PROTECTED; 1 MICROAMPERE; 16MBPS; QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14                                                 |
-| 38     | PCB       |     |     1 | MAX1452                          | MAXIM                      | PCB               | PCB:MAX1452                                                                                                                                      |
-| 39     | R1, R2    | DNP |     0 | N/A                              | N/A                        | OPEN              | RESISTOR; 0402; OPEN; FORMFACTOR                                                                                                                 |
-| TOTAL  |           |     |    88 |                                  |                            |                   |                                                                                                                                                  |
+| ITEM | REF_DES |  | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 21 | R11 |  | 1 | ERJ-2RKF3402 | PANASONIC | 34K | RES; SMT (0402); 34K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 22 | R12, R15 |  | 2 | CRCW040210K0FK; RC0402FR-0710KL | VISHAY DALE; YAGEO PHICOMP | 10K | RES; SMT (0402); 10K; 1%; +/-100PPM/DEGC; 0.0630W |
+| 23 | R13 |  | 1 | CRCW0402100KFK; RC0402FR-07100KL | VISHAY;YAGEO | 100K | RES; SMT (0402); 100K; 1%; +/-100PPM/DEGC; 0.0630W |
+| 24 | R14 |  | 1 | ERJ-2RKF3002 | PANASONIC | 30K | RES; SMT (0402); 30K; 1%; +/-100PPM/DEGC; 0.1000W |
+| 25 | RL1, RL2 |  | 2 | 3570-1333-053 | COMUS INTERNATIONAL | 3570-1333-053 | RELAY; SPST; 3570 1333 SERIES; GENERAL PURPOSE SIP; WITH DIODE; THROUGH HOLE; 5V; RCOIL = 500 OHM; RINSULATION = 1000G OHM; 1A; SOCKETED VERSION |
+| 26 | S1 |  | 1 | NPH-8-100GH | NOVA SENSOR | NPH-8-100GH | IC; SNSR; 15PSI; STRAIGHT; WHEATSTONE BRIDGE; SOLID STATE MEDIUM PRESSURE SENSORS; TO-8 |
+| 27 | S2 |  | 1 | PPTC042LFBN-RC | SULLINS ELECTRONICS CORP. | PPTC042LFBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; DUAL ROW HEADER; STRAIGHT; 8PINS |
+| 28 | TP1-TP16 |  | 16 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| 29 | U1 |  | 1 | MAX1452AAE+ | MAXIM | MAX1452AAE+ | IC; SNSR; LOW-COST PRECISION SENSOR; SIGNAL CONDITIONER ; SSOP16 |
+| 30 | U2 |  | 1 | MAX6126AASA21+ | MAXIM | MAX6126AASA21+ | IC; VREF; ULTRA-HIGH PRESCISION; ULTRA-LOW NOISE; SERIES VOLTAGE REFERENCE; NSOIC8 |
+| 31 | U3 |  | 1 | MAX1134BCAP+ | MAXIM | MAX1134BCAP+ | IC; ADC; 16-BIT ADC; 150KSPS; SSOP20 |
+| 32 | U5 |  | 1 | MAX3390EEUD+ | MAXIM | MAX3390EEUD+ | IC; TRANS; 15KV ESD-PROTECTED; 1UA; 16MBPS; QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14 |
+| 33 | U6 |  | 1 | CAHCT1G126QDCKRQ1 | TEXAS INSTRUMENTS | CAHCT1G126QDCKRQ1 | IC; BUF; SINGLE BUS BUFFER GATE WITH 3-STATE OUTPUT; SC70-5 |
+| 34 | U7, U11 |  | 2 | 74LVC2G04GW | NEXPERIA | 74LVC2G04GW | IC; INV; DUAL INVERTER; SOT363-6 |
+| 35 | U8 |  | 1 | MAX1795EUA+ | MAXIM | MAX1795EUA+ | IC; VCON; LOW-SUPPLY-CURRENT;STEP-UP DC-DC CONVERTERS WITH TRUE SHUTDOWN; UMAX8 |
+| 36 | U9 |  | 1 | MAX1793EUE50+ | MAXIM | MAX1793EUE50+ | IC; VREG; LOW-DROPOUT LOW IQ 1A LINEAR REGULATOR; TSSOP16 |
+| 37 | U10 |  | 1 | MAX3379EEUD+ | MAXIM | MAX3379EEUD+ | IC; TRANS; 15KV ESD-PROTECTED; 1 MICROAMPERE; 16MBPS; QUAD LOW-VOLTAGE LEVEL TRANSLATOR; TSSOP14 |
+| 38 | PCB |  | 1 | MAX1452 | MAXIM | PCB | PCB:MAX1452 |
+| 39 | R1, R2 | DNP | 0 | N/A | N/A | OPEN | RESISTOR; 0402; OPEN; FORMFACTOR |
+| TOTAL |  |  | 88 |  |  |  |  |
 
 │
 
@@ -428,9 +428,9 @@ Evaluates: MAX1452
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION              | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------|-----------------|
-|                 0 | 5/21            | Release for Market Intro | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/21 | Release for Market Intro | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

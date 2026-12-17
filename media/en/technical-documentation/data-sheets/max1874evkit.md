@@ -7,18 +7,18 @@ The MAX1874 EV kit has four jumpers (JU1-JU4) to easily change the battery charg
 
 The DC input accepts up to 18V, but inhibits charging above 6.2V. The USB input accepts inputs up to 6.5V.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------|
-| C1            |     1 | 4.7µF ± 10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475K             |
-| C2            |     1 | 1µF ± 10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K                |
-| C3            |     1 | 2.2µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K             |
-| C4            |     1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ225MG        |
-| C5            |     1 | 4.7µF ± 20%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E475M              |
-| C6            |     1 | 0.1µF ± 10%, 10V X5R capacitor (0402) TDK C1005X5R1A104K                      |
-| D1            |     0 | Not installed (SOD-123)                                                       |
-| D2, D3        |     2 | 500mA Schottky diodes (SOD-123) Fairchild Semiconductor MBR0520L Top-Mark: B2 |
-| D4            |     1 | Small red LED                                                                 |
-| J1            |     1 | Male USB type-B connector, right angle Assmann Electronics AU-Y1007           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ± 10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J475K |
+| C2 | 1 | 1µF ± 10%, 10V X7R ceramic capacitor (0603) TDK C1608X7R1A105K |
+| C3 | 1 | 2.2µF ± 10%, 6.3V X5R ceramic capacitor (0603) TDK C1608X5R0J225K |
+| C4 | 1 | 2.2µF ±20%, 10V X5R ceramic capacitor (0805) Taiyo Yuden LMK212BJ225MG |
+| C5 | 1 | 4.7µF ± 20%, 25V X7R ceramic capacitor (1210) TDK C3225X7R1E475M |
+| C6 | 1 | 0.1µF ± 10%, 10V X5R capacitor (0402) TDK C1005X5R1A104K |
+| D1 | 0 | Not installed (SOD-123) |
+| D2, D3 | 2 | 500mA Schottky diodes (SOD-123) Fairchild Semiconductor MBR0520L Top-Mark: B2 |
+| D4 | 1 | Small red LED |
+| J1 | 1 | Male USB type-B connector, right angle Assmann Electronics AU-Y1007 |
 
 - ♦ DC Input Up to 18V
 - ♦ USB Input Up to 6.5V
@@ -29,28 +29,28 @@ The DC input accepts up to 18V, but inhibits charging above 6.2V. The USB input 
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE          |
-|--------------|--------------|---------------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX1874EVKIT | 0°C to +70°C | 16 (5 ✕ 5) Thin QFN |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                 |
-|---------------|-------|---------------------------------------------------------------------------------------------|
-| J2            |     1 | 2mm power jack, right angle                                                                 |
-| JU1, JU2      |     2 | 3-pin headers                                                                               |
-| JU3, JU4      |     2 | 2-pin headers                                                                               |
-| None          |     4 | Shunts                                                                                      |
-| Q1            |     0 | Not installed (SuperSOT-3)                                                                  |
-| Q2, Q3        |     2 | P-channel MOSFETs 0.055 Ω , -20V (SuperSOT-3) Fairchild Semiconductor FDN302P Top-Mark: 302 |
-| R1            |     1 | 10k Ω ± 5% resistor (0603)                                                                  |
-| R2            |     1 | 1k Ω ± 5% resistor (0603)                                                                   |
-| R3, R4        |     0 | Not installed (0603)                                                                        |
-| R5            |     1 | 100k Ω ± 1% resistor (0603)                                                                 |
-| R6            |     1 | 301k Ω ± 1% resistor (0603)                                                                 |
-| R7            |     1 | 3k Ω ± 5% resistor (0603)                                                                   |
-| U1            |     1 | MAX1874ETE (16-pin 5 ✕ 5 thin QFN)                                                          |
-| None          |     1 | MAX1874 EV kit PC board                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J2 | 1 | 2mm power jack, right angle |
+| JU1, JU2 | 2 | 3-pin headers |
+| JU3, JU4 | 2 | 2-pin headers |
+| None | 4 | Shunts |
+| Q1 | 0 | Not installed (SuperSOT-3) |
+| Q2, Q3 | 2 | P-channel MOSFETs 0.055 Ω , -20V (SuperSOT-3) Fairchild Semiconductor FDN302P Top-Mark: 302 |
+| R1 | 1 | 10k Ω ± 5% resistor (0603) |
+| R2 | 1 | 1k Ω ± 5% resistor (0603) |
+| R3, R4 | 0 | Not installed (0603) |
+| R5 | 1 | 100k Ω ± 1% resistor (0603) |
+| R6 | 1 | 301k Ω ± 1% resistor (0603) |
+| R7 | 1 | 3k Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX1874ETE (16-pin 5 ✕ 5 thin QFN) |
+| None | 1 | MAX1874 EV kit PC board |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,11 +68,11 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER                | PHONE        | WEBSITE               |
-|-------------------------|--------------|-----------------------|
-| Assmann Electronics     | 877-277-6266 | www.usa-assmann.com   |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Assmann Electronics | 877-277-6266 | www.usa-assmann.com |
 | Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
-| TDK                     | 847-803-6100 | www.component.tdk.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
 
 Note: Please indicate that you are using the MAX1874 when contacting these component suppliers.
 
@@ -104,35 +104,35 @@ The MAX1874 EV kit is fully assembled and tested. Follow these steps to verify b
 
 ## Table 1. Enable Charging (EN)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION               |
-|----------|------------------|---------------------------|
-| JU1      | 1-2              | Enable charging (default) |
-| JU1      | 2-3              | Disable charging          |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2 | Enable charging (default) |
+| JU1 | 2-3 | Disable charging |
 
 Caution: Do not connect an external controller to the EN pad while a shunt is on jumper JU1.
 
 ## Table 2. Maximum USB Charging Current (USEL)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                |
-|----------|------------------|--------------------------------------------|
-| JU2      | 1-2              | Maximum of 500mA of USB charging (default) |
-| JU2      | 2-3              | Maximum of 100mA of USB charging           |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU2 | 1-2 | Maximum of 500mA of USB charging (default) |
+| JU2 | 2-3 | Maximum of 100mA of USB charging |
 
 Caution: Do not connect an external controller to the USEL pad while a shunt is on jumper JU2.
 
 ## Table 3. Thermistor Setting (THRM)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                           |
-|----------|------------------|---------------------------------------------------------------------------------------|
-| JU3      | ON               | Disable thermistor sensing (default)                                                  |
-| JU3      | OFF              | Enable thermistor sensing (see the Using Thermistor Sensing section for more details) |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | ON | Disable thermistor sensing (default) |
+| JU3 | OFF | Enable thermistor sensing (see the Using Thermistor Sensing section for more details) |
 
 ## Table 4. DC Input Fast-Charge Current (DCI)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                     |
-|----------|------------------|-------------------------------------------------|
-| JU4      | ON               | DC input fast-charge current is 750mA (default) |
-| JU4      | OFF              | DC input fast-charge current is 1A              |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | ON | DC input fast-charge current is 750mA (default) |
+| JU4 | OFF | DC input fast-charge current is 1A |
 
 <!-- image -->
 

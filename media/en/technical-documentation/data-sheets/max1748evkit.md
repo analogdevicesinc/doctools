@@ -7,14 +7,14 @@ The positive charge-pump circuit is configured for a +15V output that provides &
 
 The MAX1748 EV kit demonstrates low-quiescent current  and  high  efficiency  (over  86%)  for  maximum  battery life.  Operation at 1MHz allows the use of tiny surface-mount components. The MAX1748 TSSOP package (1.1mm max) with low-profile external components allows this circuit to be less than 1.2mm high. The MAX1748 EV kit can also be used to evaluate the MAX1779 IC.
 
-| DESIGNATION              |   QTY | DESCRIPTION                                                        |
-|--------------------------|-------|--------------------------------------------------------------------|
-| C1, C16, C17, C18, C21   |     5 | 3.3µF, 10V X7R ceramic capacitors (1210) Taiyo Yuden LMK325BJ335KD |
-| C2, C4, C5, C6, C22, C23 |     6 | 0.1µF, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104MA |
-| C3                       |     0 | Not installed (R) Sprague 592D336X0016R2T recommended              |
-| C7, C15, C24             |     3 | 1µF, 16V X7R ceramic capacitors (1206) Murata GRM319R71C105K       |
-| C8                       |     1 | 470pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H47IJ      |
-| C9                       |     1 | 0.22µF, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C16, C17, C18, C21 | 5 | 3.3µF, 10V X7R ceramic capacitors (1210) Taiyo Yuden LMK325BJ335KD |
+| C2, C4, C5, C6, C22, C23 | 6 | 0.1µF, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104MA |
+| C3 | 0 | Not installed (R) Sprague 592D336X0016R2T recommended |
+| C7, C15, C24 | 3 | 1µF, 16V X7R ceramic capacitors (1206) Murata GRM319R71C105K |
+| C8 | 1 | 470pF, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H47IJ |
+| C9 | 1 | 0.22µF, 10V X7R ceramic capacitor (0603) Taiyo Yuden LMK107BJ224KA |
 
 <!-- image -->
 
@@ -37,25 +37,25 @@ The MAX1748 EV kit demonstrates low-quiescent current  and  high  efficiency  (o
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX1748EVKIT | 0°C to +70°C | 16 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX1748EVKIT | 0°C to +70°C | 16 TSSOP |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                        |
-|---------------|-------|--------------------------------------------------------------------|
-| C10-C13       |     0 | Not installed (0805)                                               |
-| C14           |     1 | 0.15µF, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMK316BJ154MD |
-| C19, C20      |     0 | Not installed, ceramic capacitors (0603)                           |
-| D1            |     1 | 1.0A, 30V Schottky diode (S-flat) Toshiba CRS02 or Nihon EP10QY03  |
-| D2, D3        |     2 | 200mA, 25V Schottky diodes (SOT23) Fairchild BAT54S                |
-| D4, D5        |     0 | Not installed (SOT23)                                              |
-| L1            |     1 | 6.8µH inductor Coilcraft LPO2506IB-682                             |
-| R1            |     1 | 348k Ω ±1% resistor (0805)                                         |
-| R3            |     1 | 549k Ω ±1% resistor (0805)                                         |
-| R2, R4, R6    |     3 | 49.9k Ω ±1% resistors (0805)                                       |
-| R5            |     1 | 200k Ω ±1% resistor (0805)                                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C10-C13 | 0 | Not installed (0805) |
+| C14 | 1 | 0.15µF, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMK316BJ154MD |
+| C19, C20 | 0 | Not installed, ceramic capacitors (0603) |
+| D1 | 1 | 1.0A, 30V Schottky diode (S-flat) Toshiba CRS02 or Nihon EP10QY03 |
+| D2, D3 | 2 | 200mA, 25V Schottky diodes (SOT23) Fairchild BAT54S |
+| D4, D5 | 0 | Not installed (SOT23) |
+| L1 | 1 | 6.8µH inductor Coilcraft LPO2506IB-682 |
+| R1 | 1 | 348k Ω ±1% resistor (0805) |
+| R3 | 1 | 549k Ω ±1% resistor (0805) |
+| R2, R4, R6 | 3 | 49.9k Ω ±1% resistors (0805) |
+| R5 | 1 | 200k Ω ±1% resistor (0805) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -65,16 +65,16 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION               |
-|---------------|-------|---------------------------|
-| R7            |     0 | Not installed (0805)      |
-| R8, R9        |     2 | 1M Ω ±5% resistors (0805) |
-| U1            |     1 | MAX1748EUE (16-pin TSSOP) |
-| JU1, JU4, JU5 |     3 | 3-pin headers             |
-| None          |     3 | Shunts (JU1, JU4, JU5)    |
-| None          |     1 | MAX1748 PC board          |
-| None          |     1 | MAX1748 data sheet        |
-| None          |     1 | MAX1748 EV kit data sheet |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R7 | 0 | Not installed (0805) |
+| R8, R9 | 2 | 1M Ω ±5% resistors (0805) |
+| U1 | 1 | MAX1748EUE (16-pin TSSOP) |
+| JU1, JU4, JU5 | 3 | 3-pin headers |
+| None | 3 | Shunts (JU1, JU4, JU5) |
+| None | 1 | MAX1748 PC board |
+| None | 1 | MAX1748 data sheet |
+| None | 1 | MAX1748 EV kit data sheet |
 
 ## Quick Start
 
@@ -97,15 +97,15 @@ The positive charge-pump regulator generates a +15V output and can provide &gt;2
 
 ## Component Suppliers
 
-| SUPPLIER    | PHONE        | FAX          |
-|-------------|--------------|--------------|
-| Coilcraft   | 847-639-6400 | 847-639-1469 |
-| Fairchild   | 408-822-2000 | 408-822-2102 |
-| Murata      | 814-237-1431 | 814-238-0490 |
-| Sprague     | 603-224-1961 | 603-224-1430 |
-| Sumida      | 708-956-0666 | 708-956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Fairchild | 408-822-2000 | 408-822-2102 |
+| Murata | 814-237-1431 | 814-238-0490 |
+| Sprague | 603-224-1961 | 603-224-1430 |
+| Sumida | 708-956-0666 | 708-956-0702 |
 | Taiyo Yuden | 408-573-4150 | 408-573-4159 |
-| Toshiba     | 949-455-2000 | 949-859-3963 |
+| Toshiba | 949-455-2000 | 949-859-3963 |
 
 Note: Please indicate that you are using the MAX1748/MAX1779 when contacting these component suppliers.
 
@@ -137,23 +137,23 @@ The MAX1748 EV kit features an option to choose which voltage source feeds the p
 
 Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1748 OUTPUT                     |
-|------------------|------------------|------------------------------------|
-| 1-2              | Connected to PIN | MAX1748 enabled, V1 = +10V         |
-| 2-3              | Connected to GND | Shutdown mode, V1 = P IN - V DIODE |
+| SHUNT LOCATION | SHDN PIN | MAX1748 OUTPUT |
+| - | - | - |
+| 1-2 | Connected to PIN | MAX1748 enabled, V1 = +10V |
+| 2-3 | Connected to GND | Shutdown mode, V1 = P IN - V DIODE |
 
 Table 2. Jumper JU2 Functions
 
-| SHUNT LOCATION                                     | R3               | OPERATING MODE                       |
-|----------------------------------------------------|------------------|--------------------------------------|
-| 1-2 (PC trace shorts 1-2)                          | Connected to VP  | Regulate VP, doubler output voltage  |
+| SHUNT LOCATION | R3 | OPERATING MODE |
+| - | - | - |
+| 1-2 (PC trace shorts 1-2) | Connected to VP | Regulate VP, doubler output voltage |
 | 2-3 (cut open trace across 1-2 , short across 2-3) | Connected to VPA | Regulate VPA, tripler output voltage |
 
 ## Table 3. Jumper JU3 Functions
 
-| SHUNT LOCATION                                     | R5               | OPERATING MODE                                |
-|----------------------------------------------------|------------------|-----------------------------------------------|
-| 1-2 (PC trace shorts 1-2)                          | Connected to VN  | Regulate VN, -5V output voltage               |
+| SHUNT LOCATION | R5 | OPERATING MODE |
+| - | - | - |
+| 1-2 (PC trace shorts 1-2) | Connected to VN | Regulate VN, -5V output voltage |
 | 2, 3 (cut open trace across 1-2, short across 2-3) | Connected to VNA | Regulate VNA, negative doubler output voltage |
 
 ## Negative Voltage Source
@@ -198,34 +198,34 @@ To generate a different negative output voltage, select different external volta
 
 ## Table 4. Jumper JU4 Functions
 
-| SHUNT LOCATION   | SUPP PIN         | OPERATING MODE                                        |
-|------------------|------------------|-------------------------------------------------------|
-| 1-2              | Connected to PIN | PIN voltage source feeds positive charge-pump input   |
-| 2-3              | Connected to V1  | Boost converter (V1) feeds positive charge-pump input |
+| SHUNT LOCATION | SUPP PIN | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to PIN | PIN voltage source feeds positive charge-pump input |
+| 2-3 | Connected to V1 | Boost converter (V1) feeds positive charge-pump input |
 
 ## Table 5. Jumper JU5 Functions
 
-| SHUNT LOCATION   | SUPN PIN         | OPERATING MODE                                        |
-|------------------|------------------|-------------------------------------------------------|
-| 1-2              | Connected to PIN | PIN voltage source feeds negative charge-pump input   |
-| 2-3              | Connected to V1  | Boost converter (V1) feeds negative charge-pump input |
+| SHUNT LOCATION | SUPN PIN | OPERATING MODE |
+| - | - | - |
+| 1-2 | Connected to PIN | PIN voltage source feeds negative charge-pump input |
+| 2-3 | Connected to V1 | Boost converter (V1) feeds negative charge-pump input |
 
 ## Table 6. Component List
 
-|          |     | DESCRIPTION                                                                   | DESCRIPTION                                                                   |
-|----------|-----|-------------------------------------------------------------------------------|-------------------------------------------------------------------------------|
-| PART     | QTY | V OUT = 5.1V, V IN = 3.0V, I OUT = 50MA (MAX)                                 | V OUT = 5.1V, V IN = 3.0V, I OUT = 100MA (MAX)                                |
-| C4, C6   | 2   | 0.22µF, 16V X7R ceramic capacitors (0603)                                     | 0.22µF, 16V X7R ceramic capacitors (0603)                                     |
-| C8       | 1   | 0.0022µF, 10V X5R ceramic capacitor (0603)                                    | 0.0022µF, 10V X5R ceramic capacitor (0603)                                    |
-| C18      | 0   | Open                                                                          | Open                                                                          |
-| C19      | 1   | 220pF, 10V X5R ceramic capacitor (0603)                                       | 470pF, 10V X5R ceramic capacitor (0603)                                       |
-| C21, C17 | 2   | 4.7µF, 6.3V X7R ceramic capacitors (1210)                                     | 10µF, 6.3V X7R ceramic capacitors (1210)                                      |
-| L1       | 1   | 10µH, 0.3A inductor Coilcraft LPO2506IB-103 or Sumida CMD4D08-100 recommended | 33µH, 0.3A inductor Sumida CMD4D08-330 or Coilcraft LPO2506IB-333 recommended |
-| R1       | 1   | 154k Ω ± 1% resistor (0805)                                                   | 154k Ω ± 1% resistor (0805)                                                   |
-| R3       | 1   | 309k Ω ± 1% resistor (0805)                                                   | 309k Ω ± 1% resistor (0805)                                                   |
-| R5       | 1   | 158k Ω ± 1% resistor (0805)                                                   | 158k Ω ± 1% resistor (0805)                                                   |
-| R7       | 1   | 10k Ω ± 5% resistor (0805)                                                    | 24k Ω ± 5% resistor (0805)                                                    |
-| U1       | 1   | MAX1779EUE (16-pin TSSOP)                                                     | MAX1779EUE (16-pin TSSOP)                                                     |
+|  |  | DESCRIPTION | DESCRIPTION |
+| - | - | - | - |
+| PART | QTY | V OUT = 5.1V, V IN = 3.0V, I OUT = 50MA (MAX) | V OUT = 5.1V, V IN = 3.0V, I OUT = 100MA (MAX) |
+| C4, C6 | 2 | 0.22µF, 16V X7R ceramic capacitors (0603) | 0.22µF, 16V X7R ceramic capacitors (0603) |
+| C8 | 1 | 0.0022µF, 10V X5R ceramic capacitor (0603) | 0.0022µF, 10V X5R ceramic capacitor (0603) |
+| C18 | 0 | Open | Open |
+| C19 | 1 | 220pF, 10V X5R ceramic capacitor (0603) | 470pF, 10V X5R ceramic capacitor (0603) |
+| C21, C17 | 2 | 4.7µF, 6.3V X7R ceramic capacitors (1210) | 10µF, 6.3V X7R ceramic capacitors (1210) |
+| L1 | 1 | 10µH, 0.3A inductor Coilcraft LPO2506IB-103 or Sumida CMD4D08-100 recommended | 33µH, 0.3A inductor Sumida CMD4D08-330 or Coilcraft LPO2506IB-333 recommended |
+| R1 | 1 | 154k Ω ± 1% resistor (0805) | 154k Ω ± 1% resistor (0805) |
+| R3 | 1 | 309k Ω ± 1% resistor (0805) | 309k Ω ± 1% resistor (0805) |
+| R5 | 1 | 158k Ω ± 1% resistor (0805) | 158k Ω ± 1% resistor (0805) |
+| R7 | 1 | 10k Ω ± 5% resistor (0805) | 24k Ω ± 5% resistor (0805) |
+| U1 | 1 | MAX1779EUE (16-pin TSSOP) | MAX1779EUE (16-pin TSSOP) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

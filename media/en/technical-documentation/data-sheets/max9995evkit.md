@@ -9,31 +9,31 @@ Contact MaximDirect sales and availability of these kits.
 
 ## Component Suppliers
 
-| SUPPLIER      | PHONE        | WEBSITE                   |
-|---------------|--------------|---------------------------|
-| Coilcraft     | 800-322-2645 | www.coilcraft.com         |
-| Digi-Key      | 800-344-4539 | www.digikey.com           |
-| Johnson       | 507-833-8822 | www.johnsoncomponents.com |
-| Mini-Circuits | 718-934-4500 | www.minicircuits.com      |
-| Murata        | 770-436-1300 | www.murata.com            |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Coilcraft | 800-322-2645 | www.coilcraft.com |
+| Digi-Key | 800-344-4539 | www.digikey.com |
+| Johnson | 507-833-8822 | www.johnsoncomponents.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Murata | 770-436-1300 | www.murata.com |
 
 Note: When contacting these suppliers, indicate that you are using the MAX9995.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                            |
-|------------------|-------|------------------------------------------------------------------------|
-| C1, C8           |     2 | 4pF ± 0.25pF, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H4R0C  |
-| C2, C7           |     2 | 10pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H100J     |
-| C3, C6           |     2 | 0.033µF ± 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E333K |
-| C4, C5, C14, C16 |     4 | 22pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H220J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C8 | 2 | 4pF ± 0.25pF, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H4R0C |
+| C2, C7 | 2 | 10pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H100J |
+| C3, C6 | 2 | 0.033µF ± 10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E333K |
+| C4, C5, C14, C16 | 4 | 22pF ± 5%, 50V C0G ceramic capacitors (0402) Murata GRP1555C1H220J |
 
 ## Component List
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                                                  |
-|------------------------------|-------|------------------------------------------------------------------------------|
-| C9, C13, C15, C17, C18       |     5 | 0.01µF ± 10%, 25V X7R ceramic capacitors (0402) Murata GRP155R71E103K        |
-| C10, C11, C12, C19, C20, C21 |     6 | 150pF ± 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H151J          |
-| J1-J6                        |     6 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
-| L1, L2, L4, L5               |     4 | 330nH ± 5% wire-wound inductors (0805) Coilcraft 0805CS-331XJBC              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C9, C13, C15, C17, C18 | 5 | 0.01µF ± 10%, 25V X7R ceramic capacitors (0402) Murata GRP155R71E103K |
+| C10, C11, C12, C19, C20, C21 | 6 | 150pF ± 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H151J |
+| J1-J6 | 6 | PC board edge-mount SMA RF connectors (flat-tab launch) Johnson 142-0741-856 |
+| L1, L2, L4, L5 | 4 | 330nH ± 5% wire-wound inductors (0805) Coilcraft 0805CS-331XJBC |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -63,22 +63,22 @@ Features
 
 ## Ordering Information
 
-| PART         | TEMP RANGE             | IC PACKAGE      |
-|--------------|------------------------|-----------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9995EVKIT | T C = -40°C to +85°C** | 36 Thin QFN-EP* |
 
 ## MAX9995 Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| L3, L6        |     2 | 10nH ± 5% wire-wound inductors (0603) Coilcraft 0603CS-10NXJBC             |
-| R1, R4        |     2 | 1.21k Ω ±1% resistors (0402)                                               |
-| R2, R5        |     2 | 392 Ω ± 1% resistors (0402)                                                |
-| R3, R6        |     2 | 10 Ω ± 1% resistors (1206)                                                 |
-| R7            |     1 | 47k Ω ± 5% resistor (0603)                                                 |
-| T1, T2        |     2 | 4:1 transformers ( 200:50 ) Mini Circuits TC4-1W-7A                        |
-| TP1           |     1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent   |
-| TP2           |     1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L3, L6 | 2 | 10nH ± 5% wire-wound inductors (0603) Coilcraft 0603CS-10NXJBC |
+| R1, R4 | 2 | 1.21k Ω ±1% resistors (0402) |
+| R2, R5 | 2 | 392 Ω ± 1% resistors (0402) |
+| R3, R6 | 2 | 10 Ω ± 1% resistors (1206) |
+| R7 | 1 | 47k Ω ± 5% resistor (0603) |
+| T1, T2 | 2 | 4:1 transformers ( 200:50 ) Mini Circuits TC4-1W-7A |
+| TP1 | 1 | Large test point for 0.062in PC board (red) Mouser 151-107 or equivalent |
+| TP2 | 1 | Large test point for 0.062in PC board (black) Mouser 151-103 or equivalent |
 
 ## Quick Start
 
@@ -100,10 +100,10 @@ This section provides a step-by-step guide to testing the basic functionality of
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                                                                                                                                    |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TP3           |     1 | Large test point for 0.062in PC board (white) Mouser 151-101 or equivalent                                                                                                                                                                     |
-| U1            |     1 | Active dual mixer IC (6mm x 6mm thin QFN, exposed paddle) Maxim: MAX9995ETX NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE PROPER ELECTRICAL/THERMAL DESIGN. |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TP3 | 1 | Large test point for 0.062in PC board (white) Mouser 151-101 or equivalent |
+| U1 | 1 | Active dual mixer IC (6mm x 6mm thin QFN, exposed paddle) Maxim: MAX9995ETX NOTE: U1 HAS AN EXPOSED PADDLE CONDUCTOR THAT REQUIRES IT TO BE SOLDER ATTACHED TO A GROUNDED PAD ON THE CIRCUIT BOARD TO ENSURE PROPER ELECTRICAL/THERMAL DESIGN. |
 
 - LO2 signal source: 0dBm into DUT at 1701MHz (fIF = 199MHz)
 - 4) Disable all three signal sources. Connect the LO1 and LO2 signal sources to the EV kit LO inputs.
@@ -124,16 +124,16 @@ Adjust the center and span of the spectrum analyzer to observe the IF output ton
 
 ## Table 1. Test Equipment
 
-| EQUIPMENT          |   QTY | DESCRIPTION                    |
-|--------------------|-------|--------------------------------|
-| HP E3631A          |     1 | DC power supply                |
-| Fluke 75 Series II |     1 | Digital multimeter (ammeter)   |
-| HP/Agilent 8648B   |     3 | RF signal generators           |
-| HP 437B            |     1 | RF power meter                 |
-| HP 8561            |     1 | Spectrum analyzer              |
-| HP 8482A           |     1 | High-power sensor (power head) |
-| 3dB pad            |     4 | 3dB attenuators                |
-| 50 Ω termination   |     1 | 50 Ω (1W) termination          |
+| EQUIPMENT | QTY | DESCRIPTION |
+| - | - | - |
+| HP E3631A | 1 | DC power supply |
+| Fluke 75 Series II | 1 | Digital multimeter (ammeter) |
+| HP/Agilent 8648B | 3 | RF signal generators |
+| HP 437B | 1 | RF power meter |
+| HP 8561 | 1 | Spectrum analyzer |
+| HP 8482A | 1 | High-power sensor (power head) |
+| 3dB pad | 4 | 3dB attenuators |
+| 50 Ω termination | 1 | 50 Ω (1W) termination |
 
 get an accurate output power measurement.
 

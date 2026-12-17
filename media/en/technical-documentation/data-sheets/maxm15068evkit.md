@@ -97,11 +97,11 @@ The  MAXM15068  EV  kit  PCB  provides  an  optional electrolytic  capacitor  (C
 
 *Default position
 
-| POSITION       | EN/UVLO PIN                                                 | MAXM15068_ OUTPUT                                     |
-|----------------|-------------------------------------------------------------|-------------------------------------------------------|
+| POSITION | EN/UVLO PIN | MAXM15068_ OUTPUT |
+| - | - | - |
 | Not Installed* | Connected to the center node of resistor-divider R1 and R2. | Programmed to startup at desired input-voltage level. |
-| 1-2            | Connected to V IN                                           | Enabled if V IN is greater than V IN(MIN).            |
-| 2-3            | Connected to GND                                            | Disabled                                              |
+| 1-2 | Connected to V IN | Enabled if V IN is greater than V IN(MIN). |
+| 2-3 | Connected to GND | Disabled |
 
 Figure 1. EMI Filter Components
 
@@ -133,9 +133,9 @@ An  internal  regulator  provides  a  5V  nominal  supply  to power the internal
 
 Table 2. Mode of Operation (J2)
 
-| POSITION       | MODE PIN                                       |
-|----------------|------------------------------------------------|
-| 1-2            | Operates in PWM mode.                          |
+| POSITION | MODE PIN |
+| - | - |
+| 1-2 | Operates in PWM mode. |
 | Not Installed* | Operates in PFM mode at light-load conditions. |
 
 *Default position
@@ -172,29 +172,29 @@ CONDITIONS : V IN  = 24V, V OUT = 12V, I OUT  = 0.2A
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAXM15068EVKIT# | EV Kit |
 
 ## MAXM15068 12V EV Kit Bill of Materials
 
-|   ITEM |   QTY | DESIGNATION   | DESCRIPTION                                                 | MANUFACTURER PART NUMBER    |
-|--------|-------|---------------|-------------------------------------------------------------|-----------------------------|
-|      1 |     2 | C1, C4        | 0.1μF±10%, 100V, X7R ceramic capacitor (0603)               | TAIYO YUDEN HMK107B7104KA   |
-|      2 |     1 | C2            | 4.7μF±20%, 100V, Aluminum Electrolytic capacitor            | NICHICON UUR2A4R7MCL6GS     |
-|      3 |     1 | C3            | 1μF±10%, 100V, X7R ceramic capacitor (1206)                 | TAIYO YUDEN HMK316B7105KLHT |
-|      4 |     1 | C5            | 1μF±10%, 16V, X7R ceramic capacitor (0603)                  | TAIYO YUDEN EMK107B7105KA   |
-|      5 |     1 | C6            | 4.7μF±10%, 25V, X7R ceramic capacitor (0805)                | MURATA GRM21BZ71E475KE15    |
-|      6 |     1 | C7            | 0.1μF±10%, 16V, X7R ceramic capacitor (0402)                | TAIYO YUDEN EMK105B7104KV-F |
-|      7 |     1 | R1            | 2.2MΩ±1% resistor (0402)                                    | VISHAY DALE CRCW04022M20FK  |
-|      8 |     1 | R2            | 191kΩ±1% resistor (0402)                                    | VISHAY DALE CRCW0402191KFK  |
-|      9 |     1 | R3            | 931kΩ±1% resistor (0402)                                    | VISHAY DALE CRCW0402931KFK  |
-|     10 |     2 | R4            | 75kΩ±1% resistor (0402)                                     | VISHAY DALE CRCW040275K0FK  |
-|     11 |     1 | R5            | 100kΩ±1% resistor (0402)                                    | VISHAY DALE CRCW0402100KFK  |
-|     12 |     1 | U1            | MAXM15068, 10-pin micro-SLIC Power Module                   | MAXIM MAXM15068AMB+T        |
-|     13 |     1 | L EMI_1       | OPTIONAL: 82µH±20%,150mA Shielded Wirewound Inductor (2016) | MURATA LQH2MPN820MGRL       |
-|     14 |     1 | C EMI_1       | OPTIONAL: 0.47μF±10%, 100V, X7R ceramic capacitor (1206)    | MURATA GRM31MR72A474KA35L   |
-|     15 |     1 | C EMI_2       | OPTIONAL: 1μF±10%, 100V, X7R ceramic capacitor (1206)       | TAIYO YUDEN HMK316B7105KLHT |
+| ITEM | QTY | DESIGNATION | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | 2 | C1, C4 | 0.1μF±10%, 100V, X7R ceramic capacitor (0603) | TAIYO YUDEN HMK107B7104KA |
+| 2 | 1 | C2 | 4.7μF±20%, 100V, Aluminum Electrolytic capacitor | NICHICON UUR2A4R7MCL6GS |
+| 3 | 1 | C3 | 1μF±10%, 100V, X7R ceramic capacitor (1206) | TAIYO YUDEN HMK316B7105KLHT |
+| 4 | 1 | C5 | 1μF±10%, 16V, X7R ceramic capacitor (0603) | TAIYO YUDEN EMK107B7105KA |
+| 5 | 1 | C6 | 4.7μF±10%, 25V, X7R ceramic capacitor (0805) | MURATA GRM21BZ71E475KE15 |
+| 6 | 1 | C7 | 0.1μF±10%, 16V, X7R ceramic capacitor (0402) | TAIYO YUDEN EMK105B7104KV-F |
+| 7 | 1 | R1 | 2.2MΩ±1% resistor (0402) | VISHAY DALE CRCW04022M20FK |
+| 8 | 1 | R2 | 191kΩ±1% resistor (0402) | VISHAY DALE CRCW0402191KFK |
+| 9 | 1 | R3 | 931kΩ±1% resistor (0402) | VISHAY DALE CRCW0402931KFK |
+| 10 | 2 | R4 | 75kΩ±1% resistor (0402) | VISHAY DALE CRCW040275K0FK |
+| 11 | 1 | R5 | 100kΩ±1% resistor (0402) | VISHAY DALE CRCW0402100KFK |
+| 12 | 1 | U1 | MAXM15068, 10-pin micro-SLIC Power Module | MAXIM MAXM15068AMB+T |
+| 13 | 1 | L EMI_1 | OPTIONAL: 82µH±20%,150mA Shielded Wirewound Inductor (2016) | MURATA LQH2MPN820MGRL |
+| 14 | 1 | C EMI_1 | OPTIONAL: 0.47μF±10%, 100V, X7R ceramic capacitor (1206) | MURATA GRM31MR72A474KA35L |
+| 15 | 1 | C EMI_2 | OPTIONAL: 1μF±10%, 100V, X7R ceramic capacitor (1206) | TAIYO YUDEN HMK316B7105KLHT |
 
 Evaluates: MAXM15068 12V
 
@@ -202,12 +202,12 @@ Output-Voltage Application
 
 ## Component Suppliers
 
-| SUPPLIER        | WEBSITE            |
-|-----------------|--------------------|
-| Murata Americas | www.murata.com     |
-| Nichicon        | www.nichicon.co.jp |
-| Vishay Dale     | www.vishay.com     |
-| Taiyo Yuden     | www.yuden.co.jp    |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Nichicon | www.nichicon.co.jp |
+| Vishay Dale | www.vishay.com |
+| Taiyo Yuden | www.yuden.co.jp |
 
 Note: Indicate that you are using the MAXM15068 when contacting these component suppliers.
 
@@ -253,9 +253,9 @@ MAXM15068 EV Kit PCB Layout-Silk Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/19           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/19 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https:/w.maximintegrated.com/en/storefront/storefront.html.
 

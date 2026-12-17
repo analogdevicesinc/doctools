@@ -13,20 +13,20 @@ The EV kit comes with the MAX7325ATG+ installed.
 
 ## MAX7325 EV System
 
-| PART          |   QTY | DESCRIPTION            |
-|---------------|-------|------------------------|
-| MAX7325EVKIT+ |     1 | MAX7325 EV kit         |
-| CMAXQUSB+     |     1 | Serial-interface board |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX7325EVKIT+ | 1 | MAX7325 EV kit |
+| CMAXQUSB+ | 1 | Serial-interface board |
 
 ## MAX7325 EV kit
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                     |
-|----------------|-------|-----------------------------------------------------------------|
-| C1             |     1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106K |
-| C2             |     1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
-| C3             |     1 | 47pF ±10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H470J  |
-| D1, D3, D5, D6 |     4 | Red LEDs (PLCC)                                                 |
-| D2, D4         |     2 | Green LEDs (PLCC)                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J106K |
+| C2 | 1 | 0.1µF ±10%, 25V X7R ceramic capacitor (0603) TDK C1608X7R1E104K |
+| C3 | 1 | 47pF ±10%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H470J |
+| D1, D3, D5, D6 | 4 | Red LEDs (PLCC) |
+| D2, D4 | 2 | Green LEDs (PLCC) |
 
 Windows is a registered trademark of Microsoft Corp.
 
@@ -46,9 +46,9 @@ Features
 
 ## Ordering Information
 
-| TYPE      | PART              |
-|-----------|-------------------|
-| EV Kit    | MAX7325EVKIT +    |
+| TYPE | PART |
+| - | - |
+| EV Kit | MAX7325EVKIT + |
 | EV System | MAX7325EVCMAXQU + |
 
 +Denotes lead-free and RoHS-compliant.
@@ -57,39 +57,39 @@ Note: The MAX7325 EV kit software is designed for use with the complete EV syste
 
 ## Component Lists
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                      |
-|---------------|-------|------------------------------------------------------------------------------------------------------------------|
-| J1            |     1 | 2 x 10 right-angle female receptacle                                                                             |
-| JU1, JU2      |     2 | 5-pin, 4-way headers                                                                                             |
-| JU3           |     1 | 2-pin header                                                                                                     |
-| JU4           |     1 | 3-pin header                                                                                                     |
-| R1-R6         |     6 | 150 Ω ±5% resistors (0603)                                                                                       |
-| R7, R8, R9    |     3 | 10k Ω ±5% resistors (0603)                                                                                       |
-| R10, R11      |     0 | Not installed, resistors (0603)                                                                                  |
-| R12           |     1 | 2k Ω ±5% resistor (0603)                                                                                         |
-| S1-S4         |     4 | Pushbutton switches                                                                                              |
-| U1            |     1 | Maxim I 2C port expander with 8 push-pull outputs and 8 open-drain I/Os MAX7325ATG+ (24-pin TQFN-EP*, 4mm x 4mm) |
-| -             |     1 | PCB: MAX7325 Evaluation Kit+                                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1, JU2 | 2 | 5-pin, 4-way headers |
+| JU3 | 1 | 2-pin header |
+| JU4 | 1 | 3-pin header |
+| R1-R6 | 6 | 150 Ω ±5% resistors (0603) |
+| R7, R8, R9 | 3 | 10k Ω ±5% resistors (0603) |
+| R10, R11 | 0 | Not installed, resistors (0603) |
+| R12 | 1 | 2k Ω ±5% resistor (0603) |
+| S1-S4 | 4 | Pushbutton switches |
+| U1 | 1 | Maxim I 2C port expander with 8 push-pull outputs and 8 open-drain I/Os MAX7325ATG+ (24-pin TQFN-EP*, 4mm x 4mm) |
+| - | 1 | PCB: MAX7325 Evaluation Kit+ |
 
 ## MAX7325 Evaluation Kit/Evaluation System
 
 ## Component Supplier
 
-| SUPPLIER   | PHONE        | WEBSITE               |
-|------------|--------------|-----------------------|
-| TDK Corp.  | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX7325 when contacting this component supplier.
 
 ## MAX7325 EV Kit Files
 
-| FILE                | DESCRIPTION                                |
-|---------------------|--------------------------------------------|
-| INSTALL.EXE         | Installs the EV kit files on your computer |
-| MAX7325.EXE         | Application program                        |
-| FTD2XX.INF          | USB device driver file                     |
-| UNINST.INI          | Uninstalls the EV kit software             |
-| USB_Driver_Help.PDF | USB driver installation help file          |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| MAX7325.EXE | Application program |
+| FTD2XX.INF | USB device driver file |
+| UNINST.INI | Uninstalls the EV kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 ## Quick Start
 
@@ -162,25 +162,25 @@ The I2C Addresses drop-down list automatically detects the MAX7325's I 2 C slave
 
 ## Table 1. The I 2 C Address Configuration
 
-| SHUNT POSITION   | SHUNT POSITION   | I 2C ADDRESS                        |
-|------------------|------------------|-------------------------------------|
-| JU2              | JU1              |                                     |
-| 1-4 (SCL)*       | 1-3 (GND)*       | 1100000x (0xC0) and 1010000x (0xA0) |
-| 1-4 (SCL)        | 1-2 (VCC)        | 1100001x (0xC2) and 1010001x (0xA2) |
-| 1-4 (SCL)        | 1-4 (SCL)        | 1100010x (0xC4) and 1010010x (0xA4) |
-| 1-4 (SCL)        | 1-5 (SDA)        | 1100011x (0xC6) and 1010011x (0xA6) |
-| 1-5 (SDA)        | 1-3 (GND)        | 1100100x (0xC8) and 1010100x (0xA8) |
-| 1-5 (SDA)        | 1-2 (VCC)        | 1100101x (0xCA) and 1010101x (0xAA) |
-| 1-5 (SDA)        | 1-4 (SCL)        | 1100110x (0xCC) and 1010110x (0xAC) |
-| 1-5 (SDA)        | 1-5 (SDA)        | 1100111x (0xCE) and 1010111x (0xAE) |
-| 1-3 (GND)        | 1-3 (GND)        | 1101000x (0xD0) and 1011000x (0xB0) |
-| 1-3 (GND)        | 1-2 (VCC)        | 1101001x (0xD2) and 1011001x (0xB2) |
-| 1-3 (GND)        | 1-4 (SCL)        | 1101010x (0xD4) and 1011010x (0xB4) |
-| 1-3 (GND)        | 1-5 (SDA)        | 1101011x (0xD6) and 1011011x (0xB6) |
-| 1-2 (VCC)        | 1-3 (GND)        | 1101100x (0xD8) and 1011100x (0xB8) |
-| 1-2 (VCC)        | 1-2 (VCC)        | 1101101x (0xDA) and 1011101x (0xBA) |
-| 1-2 (VCC)        | 1-4 (SCL)        | 1101110x (0xDC) and 1011110x (0xBC) |
-| 1-2 (VCC)        | 1-5 (SDA)        | 1101111x (0xDE) and 1011111x (0xBE) |
+| SHUNT POSITION | SHUNT POSITION | I 2C ADDRESS |
+| - | - | - |
+| JU2 | JU1 |  |
+| 1-4 (SCL)* | 1-3 (GND)* | 1100000x (0xC0) and 1010000x (0xA0) |
+| 1-4 (SCL) | 1-2 (VCC) | 1100001x (0xC2) and 1010001x (0xA2) |
+| 1-4 (SCL) | 1-4 (SCL) | 1100010x (0xC4) and 1010010x (0xA4) |
+| 1-4 (SCL) | 1-5 (SDA) | 1100011x (0xC6) and 1010011x (0xA6) |
+| 1-5 (SDA) | 1-3 (GND) | 1100100x (0xC8) and 1010100x (0xA8) |
+| 1-5 (SDA) | 1-2 (VCC) | 1100101x (0xCA) and 1010101x (0xAA) |
+| 1-5 (SDA) | 1-4 (SCL) | 1100110x (0xCC) and 1010110x (0xAC) |
+| 1-5 (SDA) | 1-5 (SDA) | 1100111x (0xCE) and 1010111x (0xAE) |
+| 1-3 (GND) | 1-3 (GND) | 1101000x (0xD0) and 1011000x (0xB0) |
+| 1-3 (GND) | 1-2 (VCC) | 1101001x (0xD2) and 1011001x (0xB2) |
+| 1-3 (GND) | 1-4 (SCL) | 1101010x (0xD4) and 1011010x (0xB4) |
+| 1-3 (GND) | 1-5 (SDA) | 1101011x (0xD6) and 1011011x (0xB6) |
+| 1-2 (VCC) | 1-3 (GND) | 1101100x (0xD8) and 1011100x (0xB8) |
+| 1-2 (VCC) | 1-2 (VCC) | 1101101x (0xDA) and 1011101x (0xBA) |
+| 1-2 (VCC) | 1-4 (SCL) | 1101110x (0xDC) and 1011110x (0xBC) |
+| 1-2 (VCC) | 1-5 (SDA) | 1101111x (0xDE) and 1011111x (0xBE) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -202,10 +202,10 @@ The hardware-reset function is controlled by jumper JU3, as shown in Table 2. Pu
 
 ## Table 2. RST Jumper Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION      |
-|----------|------------------|------------------|
-| JU3      | 1-2              | Reset            |
-| JU3      | Open*            | Normal operation |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU3 | 1-2 | Reset |
+| JU3 | Open* | Normal operation |
 
 ## Power Supplies
 
@@ -215,10 +215,10 @@ If a user-supplied power supply is used, ensure that the voltage setting is comp
 
 ## Table 3. V+ Selection Configuration
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                    |
-|----------|------------------|------------------------------------------------|
-| JU4      | 1-2              | User-supplied 1.71V to 5.5V power supply (VDD) |
-| JU4      | 2-3*             | Powered by CMAXQUSB                            |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU4 | 1-2 | User-supplied 1.71V to 5.5V power supply (VDD) |
+| JU4 | 2-3* | Powered by CMAXQUSB |
 
 ## User-Supplied I 2 C Interface
 

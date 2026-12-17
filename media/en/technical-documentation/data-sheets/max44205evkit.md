@@ -47,18 +47,18 @@ The EV kit is fully assembled and tested. Follow the steps below to verify the b
 
 Table 1. Jumper Functions (Ju1-Ju5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                |
-|----------|------------------|--------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Normal operation                                                                           |
-| JU1      | 2-3              | SHDN . MAX44205 is in shutdown mode.                                                       |
-| JU2      | 1-2*             | VCLPH is connected to VS+.                                                                 |
-| JU2      | 2-3              | External VCLPH. Apply a voltage no greater than (VS+) + 0.42V at the EXT_VCLPH test point. |
-| JU3      | 1-2*             | VCLPL is connected to VS-.                                                                 |
-| JU3      | 2-3              | External VCLPL. Apply a voltage no greater than (VS-) + 0.54V at the EXT_VCLPL test point. |
-| JU4      | Not installed    | User-supplied VOCM. Apply (VS-) + 1.2V to (VS+) - 1.2V at the VOCM test point.             |
-| JU4      | Installed*       | VOCM is connected to GND.                                                                  |
-| JU5      | Not installed*   | Disconnects VS- from GND.                                                                  |
-| JU5      | Installed        | Connects VS- to GND.                                                                       |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Normal operation |
+| JU1 | 2-3 | SHDN . MAX44205 is in shutdown mode. |
+| JU2 | 1-2* | VCLPH is connected to VS+. |
+| JU2 | 2-3 | External VCLPH. Apply a voltage no greater than (VS+) + 0.42V at the EXT_VCLPH test point. |
+| JU3 | 1-2* | VCLPL is connected to VS-. |
+| JU3 | 2-3 | External VCLPL. Apply a voltage no greater than (VS-) + 0.54V at the EXT_VCLPL test point. |
+| JU4 | Not installed | User-supplied VOCM. Apply (VS-) + 1.2V to (VS+) - 1.2V at the VOCM test point. |
+| JU4 | Installed* | VOCM is connected to GND. |
+| JU5 | Not installed* | Disconnects VS- from GND. |
+| JU5 | Installed | Connects VS- to GND. |
 
 Note:
 
@@ -128,15 +128,15 @@ Figure 5. MAX44205 EV Kit Component Placement GuideSolder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44205EVKIT# | EV Kit |
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 9/14            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/14 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 

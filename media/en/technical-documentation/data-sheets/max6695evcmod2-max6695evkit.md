@@ -15,11 +15,11 @@ Order the MAX6695EVCMOD2 for a complete PC-based evaluation of the MAX6695. Orde
 
 ## MAX6695EVCMOD2 (MAX6695 EV System) Component List
 
-| PART         |   QTY | DESCRIPTION                              |
-|--------------|-------|------------------------------------------|
-| MAX6695EVKIT |     1 | MAX6695 evaluation kit                   |
-| CMOD232      |     1 | SMBus/I 2C interface board               |
-| AC adapter   |     1 | 9VDC at 200mA (powers the CMOD232 board) |
+| PART | QTY | DESCRIPTION |
+| - | - | - |
+| MAX6695EVKIT | 1 | MAX6695 evaluation kit |
+| CMOD232 | 1 | SMBus/I 2C interface board |
+| AC adapter | 1 | 9VDC at 200mA (powers the CMOD232 board) |
 
 SMBus is a trademark of Intel Corp.
 
@@ -38,25 +38,25 @@ SMBus is a trademark of Intel Corp.
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | SMBus INTERFACE TYPE   |
-|--------------|--------------|------------------------|
-| 0°C to +70°C | Not included | MAX6695EVKIT           |
-| 0°C to +70°C | CMOD232      | MAX6695EVCMOD2         |
+| PART | TEMP RANGE | SMBus INTERFACE TYPE |
+| - | - | - |
+| 0°C to +70°C | Not included | MAX6695EVKIT |
+| 0°C to +70°C | CMOD232 | MAX6695EVCMOD2 |
 
 Note: The MAX6695 EV kit software is provided with the MAX6695EVKIT. However, the CMOD232 board is required to interface the EV kit to the computer when using the software.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                                   |
-|---------------|-------|-------------------------------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01 TDK C1608X7R1C104K                                     |
-| C2, C3        |     2 | 2200pF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H222K TDK C1608X7R1H222K                                      |
-| J1            |     1 | 2 x 10 right-angle female receptacle                                                                                          |
-| JU1, JU2, JU3 |     0 | Not installed                                                                                                                 |
-| Q1, Q2        |     2 | 2N3906-type pnp transistors, SOT23 Central Semiconductor CMPT3906 Diodes Incorporated MMBT3906 Vishay Semiconductors MMBT3906 |
-| R1            |     1 | 47 Ω ± 5% resistor (0603)                                                                                                     |
-| R2-R6         |     5 | 4.7k Ω ± 5% resistors (0603)                                                                                                  |
-| U1            |     1 | MAX6695AUB (10-pin µMAX ® )                                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 0.1µF ± 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C104KA01 TDK C1608X7R1C104K |
+| C2, C3 | 2 | 2200pF ± 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H222K TDK C1608X7R1H222K |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1, JU2, JU3 | 0 | Not installed |
+| Q1, Q2 | 2 | 2N3906-type pnp transistors, SOT23 Central Semiconductor CMPT3906 Diodes Incorporated MMBT3906 Vishay Semiconductors MMBT3906 |
+| R1 | 1 | 47 Ω ± 5% resistor (0603) |
+| R2-R6 | 5 | 4.7k Ω ± 5% resistors (0603) |
+| U1 | 1 | MAX6695AUB (10-pin µMAX ® ) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -68,13 +68,13 @@ For pricing, delivery, and ordering information, please contact Maxim/Dallas Dir
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | FAX          | WEBSITE               |
-|-----------------------|--------------|--------------|-----------------------|
-| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com   |
-| Diodes Incorporated   | 805-446-4800 | 805-381-3899 | www.diodes.com        |
-| Murata                | 770-436-1300 | 770-436-3030 | www.murata.com        |
-| TDK                   | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
-| Vishay Semiconductor  | 760-804-9258 | 760-804-9259 | www.vishay.com        |
+| SUPPLIER | PHONE | FAX | WEBSITE |
+| - | - | - | - |
+| Central Semiconductor | 631-435-1110 | 631-435-1824 | www.centralsemi.com |
+| Diodes Incorporated | 805-446-4800 | 805-381-3899 | www.diodes.com |
+| Murata | 770-436-1300 | 770-436-3030 | www.murata.com |
+| TDK | 847-803-6100 | 847-390-4405 | www.component.tdk.com |
+| Vishay Semiconductor | 760-804-9258 | 760-804-9259 | www.vishay.com |
 
 Note: Indicate you are using the MAX6695 when contacting these manufacturers.
 
@@ -143,23 +143,23 @@ The configuration register has several functions. Figure 2 shows the checkboxes 
 
 Table 1. Configuration Register Checkboxes
 
-|   BIT | NAME                 | STATE     | DESCRIPTION                                                                                    |
-|-------|----------------------|-----------|------------------------------------------------------------------------------------------------|
-|     7 | Mask alert           | Checked   | Disables the ALERT interrupts.                                                                 |
-|     7 | Mask alert           | Unchecked | Enables the ALERT interrupts.                                                                  |
-|     6 | STOP                 | Checked   | Places the MAX6695 in software standby mode.                                                   |
-|     6 | STOP                 | Unchecked | Places the MAX6695 in operational mode.                                                        |
-|     5 | Fault queue          | Checked   | MAX6695 requires four consecutive faults before over-temperature2 output is set.               |
-|     5 | Fault queue          | Unchecked | MAX6695 requires only one fault before any over-temperature2 output is set.                    |
-|     4 | Reserved             | -         | Not used.                                                                                      |
-|     3 | Remote 2 select      | Checked   | Selects external 2 sensor for reading and writing.                                             |
-|     3 | Remote 2 select      | Unchecked | Selects external 1 sensor for reading and writing.                                             |
-|     2 | SMB timeout disabled | Checked   | Disables the SMBus timeout, as well as alert response, thus providing true I 2C compatibility. |
-|     2 | SMB timeout disabled | Unchecked | Enables the SMBus timeout.                                                                     |
-|     1 | Mask alert CH2       | Checked   | Disables any alert response caused by external 2 sensor.                                       |
-|     1 | Mask alert CH2       | Unchecked | Enables alert response caused by external 2 sensor.                                            |
-|     0 | Mask alert CH1       | Checked   | Disables any alert response caused by external 1 sensor.                                       |
-|     0 | Mask alert CH1       | Unchecked | Enables alert response caused by external 1 sensor.                                            |
+| BIT | NAME | STATE | DESCRIPTION |
+| - | - | - | - |
+| 7 | Mask alert | Checked | Disables the ALERT interrupts. |
+| 7 | Mask alert | Unchecked | Enables the ALERT interrupts. |
+| 6 | STOP | Checked | Places the MAX6695 in software standby mode. |
+| 6 | STOP | Unchecked | Places the MAX6695 in operational mode. |
+| 5 | Fault queue | Checked | MAX6695 requires four consecutive faults before over-temperature2 output is set. |
+| 5 | Fault queue | Unchecked | MAX6695 requires only one fault before any over-temperature2 output is set. |
+| 4 | Reserved | - | Not used. |
+| 3 | Remote 2 select | Checked | Selects external 2 sensor for reading and writing. |
+| 3 | Remote 2 select | Unchecked | Selects external 1 sensor for reading and writing. |
+| 2 | SMB timeout disabled | Checked | Disables the SMBus timeout, as well as alert response, thus providing true I 2C compatibility. |
+| 2 | SMB timeout disabled | Unchecked | Enables the SMBus timeout. |
+| 1 | Mask alert CH2 | Checked | Disables any alert response caused by external 2 sensor. |
+| 1 | Mask alert CH2 | Unchecked | Enables alert response caused by external 2 sensor. |
+| 0 | Mask alert CH1 | Checked | Disables any alert response caused by external 1 sensor. |
+| 0 | Mask alert CH1 | Unchecked | Enables alert response caused by external 1 sensor. |
 
 <!-- image -->
 
@@ -185,29 +185,29 @@ The message ALERT appears in the Alert box when an interrupt condition occurs un
 
 ## Table 2. Status1 Register
 
-|   BIT | NAME                        | DESCRIPTION                                                                                                 |
-|-------|-----------------------------|-------------------------------------------------------------------------------------------------------------|
-|     7 | Busy                        | The MAX6695 is performing a conversion at the time the status is read.                                      |
-|     6 | Internal high (hot) limit   | The temperature of the MAX6695 is above the value set in the internal high (hot) limit register.            |
-|     5 | Internal low (cold) limit   | The temperature of the MAX6695 is below the value set in the internal low (cold) limit register.            |
-|     4 | External 1 high (hot) limit | The temperature of the external 1 sensor is above the value set in the external 1 hot limit register.       |
-|     3 | External 1 low (cold) limit | The temperature of the external 1 sensor is below the value set in the external 1 cold limit register.      |
-|     2 | Diode 1 open                | External 1 sensor diode is open.                                                                            |
-|     1 | External 1 OverTemp1        | The temperature of the external 1 sensor is above the value set in the external 1 OverTemp1 limit register. |
-|     0 | Internal OverTemp1          | The temperature of the MAX6695 is above the value set in the internal OverTemp1 limit register.             |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | Busy | The MAX6695 is performing a conversion at the time the status is read. |
+| 6 | Internal high (hot) limit | The temperature of the MAX6695 is above the value set in the internal high (hot) limit register. |
+| 5 | Internal low (cold) limit | The temperature of the MAX6695 is below the value set in the internal low (cold) limit register. |
+| 4 | External 1 high (hot) limit | The temperature of the external 1 sensor is above the value set in the external 1 hot limit register. |
+| 3 | External 1 low (cold) limit | The temperature of the external 1 sensor is below the value set in the external 1 cold limit register. |
+| 2 | Diode 1 open | External 1 sensor diode is open. |
+| 1 | External 1 OverTemp1 | The temperature of the external 1 sensor is above the value set in the external 1 OverTemp1 limit register. |
+| 0 | Internal OverTemp1 | The temperature of the MAX6695 is above the value set in the internal OverTemp1 limit register. |
 
 ## Table 3. Status2 Register
 
-|   BIT | NAME                        | DESCRIPTION                                                                                                  |
-|-------|-----------------------------|--------------------------------------------------------------------------------------------------------------|
-|     7 | Internal OverTemp2          | The temperature of the MAX6695 is above the value set in the internal OverTemp2 limit register.              |
-|     6 | External 2 OverTemp2        | The temperature of the external 2 sensor is above the value set in the external 2 OverTemp2 limit register.  |
-|     5 | External 1 OverTemp2        | The temperature of the external 1 sensor is above the value set in the external 1 OverTemp2 limit register.  |
-|     4 | External 2 high (hot) limit | The temperature of the external 2 sensor is above the value set in the external 2 high (hot) limit register. |
-|     3 | External 2 low (cold) limit | The temperature of the external 2 sensor is below the value set in the external 2 low (cold) limit register. |
-|     2 | Diode 2 open                | External 2 sensor diode is open.                                                                             |
-|     1 | External 2 OverTemp1        | The temperature of the external 2 sensor is above the value set in the external 2 OverTemp1 limit register.  |
-|     0 | Reserved                    | Not used.                                                                                                    |
+| BIT | NAME | DESCRIPTION |
+| - | - | - |
+| 7 | Internal OverTemp2 | The temperature of the MAX6695 is above the value set in the internal OverTemp2 limit register. |
+| 6 | External 2 OverTemp2 | The temperature of the external 2 sensor is above the value set in the external 2 OverTemp2 limit register. |
+| 5 | External 1 OverTemp2 | The temperature of the external 1 sensor is above the value set in the external 1 OverTemp2 limit register. |
+| 4 | External 2 high (hot) limit | The temperature of the external 2 sensor is above the value set in the external 2 high (hot) limit register. |
+| 3 | External 2 low (cold) limit | The temperature of the external 2 sensor is below the value set in the external 2 low (cold) limit register. |
+| 2 | Diode 2 open | External 2 sensor diode is open. |
+| 1 | External 2 OverTemp1 | The temperature of the external 2 sensor is above the value set in the external 2 OverTemp1 limit register. |
+| 0 | Reserved | Not used. |
 
 ## Automatic Read
 

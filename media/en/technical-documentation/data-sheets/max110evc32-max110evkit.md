@@ -20,11 +20,11 @@ The MAX110 EV kit and EV system evaluate both the MAX110 and MAX111. To evaluate
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE   |
-|-----------------|---------------|--------------|
-| MAX110EVC32-DIP | 0°C to +70°C  | Through-Hole |
-| MAX110EVKIT-DIP | 0°C to +70°C  | Through-Hole |
-| 80C32MODULE-DIP | 0°C to +70°C  | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX110EVC32-DIP | 0°C to +70°C | Through-Hole |
+| MAX110EVKIT-DIP | 0°C to +70°C | Through-Hole |
+| 80C32MODULE-DIP | 0°C to +70°C | Through-Hole |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_EV System
 
@@ -40,40 +40,40 @@ Maxim Integrated Products
 
 ## \_\_\_\_\_\_\_\_EV System Component List
 
-|   QTY | DESCRIPTION                             |
-|-------|-----------------------------------------|
-|     1 | MAX110 evaluation kit (MAX110EVKIT-DIP) |
-|     1 | 80C32 µC module (80C32MODULE-DIP)       |
+| QTY | DESCRIPTION |
+| - | - |
+| 1 | MAX110 evaluation kit (MAX110EVKIT-DIP) |
+| 1 | 80C32 µC module (80C32MODULE-DIP) |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_EV Kit Component List
 
-| DESIGNATION     |   QTY | DESCRIPTION                              |
-|-----------------|-------|------------------------------------------|
-| C1-C5, C7-10    |     9 | 0.1µF ceramic capacitors                 |
-| C11-C15         |     5 | 10µF, 16V radial tantalum capacitors     |
-| C6-C16, C17,C18 |     4 | 1µF ceramic capacitors                   |
-| R1-R4           |     4 | 1k Ω , 5% resistors                      |
-| R5              |     1 | 10k Ω , 8-pin SIP resistor, pin 1 common |
-| R6, R7, R8      |     3 | 100 Ω , 5% resistors                     |
-| R9              |     1 | 200 Ω multi-turn potentiometer           |
-| R10             |     1 | 2.43k Ω , 1% resistor                    |
-| R11             |     1 | 10k Ω , 1% resistor                      |
-| R12             |     0 | Leave this site empty                    |
-| U1              |     1 | MAX110CPE                                |
-| U2              |     1 | ICL7660CPA                               |
-| U3              |     1 | 1.024MHz crystal oscillator module       |
-| U4              |     1 | MAX873CPA                                |
-| J1, J4, J5      |     3 | 3-pin headers                            |
-| J7, J8          |     2 | 2-pin headers                            |
-| J2, J3, J9      |     0 | Leave these sites empty                  |
-| J6              |     0 | Unused reference designator              |
-| H1              |     1 | 10-pin header                            |
-| None            |     1 | Female data connector                    |
-| None            |     5 | Shunts                                   |
-| None            |     1 | 14-pin socket for U3                     |
-| None            |     1 | 16-pin socket for U1                     |
-| None            |     1 | 4.5" x 3" PC board                       |
-| None            |     4 | Rubber feet                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C5, C7-10 | 9 | 0.1µF ceramic capacitors |
+| C11-C15 | 5 | 10µF, 16V radial tantalum capacitors |
+| C6-C16, C17,C18 | 4 | 1µF ceramic capacitors |
+| R1-R4 | 4 | 1k Ω , 5% resistors |
+| R5 | 1 | 10k Ω , 8-pin SIP resistor, pin 1 common |
+| R6, R7, R8 | 3 | 100 Ω , 5% resistors |
+| R9 | 1 | 200 Ω multi-turn potentiometer |
+| R10 | 1 | 2.43k Ω , 1% resistor |
+| R11 | 1 | 10k Ω , 1% resistor |
+| R12 | 0 | Leave this site empty |
+| U1 | 1 | MAX110CPE |
+| U2 | 1 | ICL7660CPA |
+| U3 | 1 | 1.024MHz crystal oscillator module |
+| U4 | 1 | MAX873CPA |
+| J1, J4, J5 | 3 | 3-pin headers |
+| J7, J8 | 2 | 2-pin headers |
+| J2, J3, J9 | 0 | Leave these sites empty |
+| J6 | 0 | Unused reference designator |
+| H1 | 1 | 10-pin header |
+| None | 1 | Female data connector |
+| None | 5 | Shunts |
+| None | 1 | 14-pin socket for U3 |
+| None | 1 | 16-pin socket for U1 |
+| None | 1 | 4.5" x 3" PC board |
+| None | 4 | Rubber feet |
 
 ## \_\_\_MAX110 EV System Quick Start
 
@@ -143,16 +143,16 @@ To drive the MAX110 with an external clock, use the following procedure:
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | DEFAULT SETTING   |
-|----------|-------------------|
-| J1       | 1-2               |
-| J2       | shorted by trace  |
-| J3       | shorted by trace  |
-| J4       | 1-2               |
-| J5       | 1-2               |
-| J7       | closed            |
-| J8       | closed            |
-| J9       | shorted by trace  |
+| JUMPER | DEFAULT SETTING |
+| - | - |
+| J1 | 1-2 |
+| J2 | shorted by trace |
+| J3 | shorted by trace |
+| J4 | 1-2 |
+| J5 | 1-2 |
+| J7 | closed |
+| J8 | closed |
+| J9 | shorted by trace |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -180,29 +180,29 @@ The MAX110 EV kit software can be used to measure the  supply current of the MAX
 
 ## Table 2. Jumper Settings on MAX110 EV Kit
 
-| JUMPER   | SETTING   | FUNCTION                                                                                                                  |
-|----------|-----------|---------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1-2       | XCLK is the clock input to the MAX110.                                                                                    |
-| J1       | 2-3       | XCLK is the output from the MAX110's internal RC oscillator.                                                              |
-| J1       | open      | Do not operate the EV kit with J1 open.                                                                                   |
-| J2       | closed    | VREF- connects to ground.                                                                                                 |
-| J2       | open      | VREF- does not connect to ground.                                                                                         |
-| J3       | 2-3       | VREF+ connects to the on-board 2V reference.                                                                              |
-| J3       | 1-2       | VREF+ connects to the on-board 2.5V reference.                                                                            |
-| J3       | open      | VREF+ connects to a user-supplied reference.                                                                              |
-| J4       | 1-2       | U1 = MAX110, V SS = -5V from ICL7660                                                                                      |
-| J4       | 2-3       | U1 = MAX111, V SS = ground                                                                                                |
-| J4       | open      | V SS must be supplied by the user.                                                                                        |
-| J5       | 1-2       | XCLK is driven by the crystal oscillator U3 (note that when J5 is in 1-2 position, J1 must be in 1-2 position).           |
-| J5       | 2-3       | XCLK connects to EXTCLK edge pad.                                                                                         |
-| J5       | open      | XCLK is isolated.                                                                                                         |
-| J6       | -         | None                                                                                                                      |
-| J7       | closed    | IN1- connects to ground.                                                                                                  |
-| J7       | open      | IN1- does not connect to ground.                                                                                          |
-| J8       | closed    | IN2- connects to ground.                                                                                                  |
-| J8       | open      | IN2- does not connect to ground.                                                                                          |
-| J9       | closed    | The V DD supply to the MAX110 flows through this jumper. Use this site to measure the supply current drawn by the MAX110. |
-| J9       | open      | Do not operate the EV kit with J9 open.                                                                                   |
+| JUMPER | SETTING | FUNCTION |
+| - | - | - |
+| J1 | 1-2 | XCLK is the clock input to the MAX110. |
+| J1 | 2-3 | XCLK is the output from the MAX110's internal RC oscillator. |
+| J1 | open | Do not operate the EV kit with J1 open. |
+| J2 | closed | VREF- connects to ground. |
+| J2 | open | VREF- does not connect to ground. |
+| J3 | 2-3 | VREF+ connects to the on-board 2V reference. |
+| J3 | 1-2 | VREF+ connects to the on-board 2.5V reference. |
+| J3 | open | VREF+ connects to a user-supplied reference. |
+| J4 | 1-2 | U1 = MAX110, V SS = -5V from ICL7660 |
+| J4 | 2-3 | U1 = MAX111, V SS = ground |
+| J4 | open | V SS must be supplied by the user. |
+| J5 | 1-2 | XCLK is driven by the crystal oscillator U3 (note that when J5 is in 1-2 position, J1 must be in 1-2 position). |
+| J5 | 2-3 | XCLK connects to EXTCLK edge pad. |
+| J5 | open | XCLK is isolated. |
+| J6 | - | None |
+| J7 | closed | IN1- connects to ground. |
+| J7 | open | IN1- does not connect to ground. |
+| J8 | closed | IN2- connects to ground. |
+| J8 | open | IN2- does not connect to ground. |
+| J9 | closed | The V DD supply to the MAX110 flows through this jumper. Use this site to measure the supply current drawn by the MAX110. |
+| J9 | open | Do not operate the EV kit with J9 open. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -260,19 +260,19 @@ The MAX110 program displays its Terminal screen when it is establishing communic
 
 ## Table 3. Command-Line Options
 
-| OPTION   | FUNCTION                                                                                                                         |
-|----------|----------------------------------------------------------------------------------------------------------------------------------|
-| ?        | Display program version and list of command- line options.                                                                       |
-| -V       | Specify the reference voltage ("-V2.5" means 2.5 volts).                                                                         |
-| -A       | Specify the size of the rolling average queue ("-A10" means average the last 10 readings).                                       |
-| +O       | Allow the bar graph to display overrange values correctly.                                                                       |
-| -O       | Do not compensate the bar-graph display for overrange values. Values beyond ±VREF will display incorrectly due to code aliasing. |
-| 1        | Default to COM1.                                                                                                                 |
-| 2        | Default to COM2.                                                                                                                 |
-| 3        | Default to COM3.                                                                                                                 |
-| 4        | Default to COM4.                                                                                                                 |
-| -Lmyfile | Specify log file "myfile" to store control-panel readings.                                                                       |
-| CONTINUE | Assume that the RAM resident program is already loaded.                                                                          |
+| OPTION | FUNCTION |
+| - | - |
+| ? | Display program version and list of command- line options. |
+| -V | Specify the reference voltage ("-V2.5" means 2.5 volts). |
+| -A | Specify the size of the rolling average queue ("-A10" means average the last 10 readings). |
+| +O | Allow the bar graph to display overrange values correctly. |
+| -O | Do not compensate the bar-graph display for overrange values. Values beyond ±VREF will display incorrectly due to code aliasing. |
+| 1 | Default to COM1. |
+| 2 | Default to COM2. |
+| 3 | Default to COM3. |
+| 4 | Default to COM4. |
+| -Lmyfile | Specify log file "myfile" to store control-panel readings. |
+| CONTINUE | Assume that the RAM resident program is already loaded. |
 
 The MAX110 Control Panel screen displays the current and average values for the MAX110's two input channels, and offers convenient control of the configuration settings. Pressing TAB selects a switch, and SPACE BAR manipulates the switch. The '1' and '2' keys enable and disable polling for inputs 1 and 2, respectively. The input values may be displayed as raw ADC counts or as real voltages. Data logging can be enabled if the program is started with the log file command-line option. Table 6 lists the commands available in the Control Panel screen.
 
@@ -280,42 +280,42 @@ The MAX110 Shutdown Power Cycling screen allows evaluation of the shutdown mode.
 
 ## Table 4. Opening Screen Commands
 
-| KEY       | FUNCTION                      |
-|-----------|-------------------------------|
-| SPACE BAR | Select next serial port       |
-| ENTER     | Use the selected serial port. |
-| ALT+X     | Exit the program.             |
+| KEY | FUNCTION |
+| - | - |
+| SPACE BAR | Select next serial port |
+| ENTER | Use the selected serial port. |
+| ALT+X | Exit the program. |
 
 ## Table 5. Terminal Screen Commands
 
-| KEY   | FUNCTION                                                 |
-|-------|----------------------------------------------------------|
+| KEY | FUNCTION |
+| - | - |
 | ALT+P | Return to Opening screen to select a different COM port. |
-| ALT+L | Begin downloading code to 80C32.                         |
-| ALT+C | Start the Control Panel screen.                          |
-| ALT+B | Display the baud-rate menu.                              |
-| ALT+1 | Use 1200 baud.                                           |
-| ALT+2 | Use 2400 baud.                                           |
-| ALT+4 | Use 4800 baud.                                           |
-| ALT+9 | Use 9600 baud.                                           |
-| ALT+R | Send the cold-restart command to 80C32.                  |
-| ALT+X | Exit the program.                                        |
+| ALT+L | Begin downloading code to 80C32. |
+| ALT+C | Start the Control Panel screen. |
+| ALT+B | Display the baud-rate menu. |
+| ALT+1 | Use 1200 baud. |
+| ALT+2 | Use 2400 baud. |
+| ALT+4 | Use 4800 baud. |
+| ALT+9 | Use 9600 baud. |
+| ALT+R | Send the cold-restart command to 80C32. |
+| ALT+X | Exit the program. |
 
 ## Table 6. Control Panel Commands
 
-| KEY       | FUNCTION                                                                                                                          |
-|-----------|-----------------------------------------------------------------------------------------------------------------------------------|
-| TAB       | Highlight the next switch.                                                                                                        |
-| SHIFT+TAB | Highlight the previous switch.                                                                                                    |
-| SPACE BAR | Toggle the highlighted switch.                                                                                                    |
-| 1         | Enable or disable polling of input 1.                                                                                             |
-| 2         | Enable or disable polling of input 2.                                                                                             |
-| C         | Display readings as raw ADC counts.                                                                                               |
-| V         | Display readings as real voltages.                                                                                                |
-| L         | Enable or disable data logging. This command is available only if the MAX110 program was started with the -L command-line option. |
-| S         | Enter the Shutdown Power Cycling screen.                                                                                          |
-| B         | Enter the Bit Manipulation Panel screen.                                                                                          |
-| ALT+X     | Exit the program.                                                                                                                 |
+| KEY | FUNCTION |
+| - | - |
+| TAB | Highlight the next switch. |
+| SHIFT+TAB | Highlight the previous switch. |
+| SPACE BAR | Toggle the highlighted switch. |
+| 1 | Enable or disable polling of input 1. |
+| 2 | Enable or disable polling of input 2. |
+| C | Display readings as raw ADC counts. |
+| V | Display readings as real voltages. |
+| L | Enable or disable data logging. This command is available only if the MAX110 program was started with the -L command-line option. |
+| S | Enter the Shutdown Power Cycling screen. |
+| B | Enter the Bit Manipulation Panel screen. |
+| ALT+X | Exit the program. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -333,22 +333,22 @@ To enable datalogging, start up the MAX110 program using the command-line option
 
 Table 7. Shutdown Power Cycling Panel Commands
 
-| KEY   | FUNCTION                                                                                                                          |
-|-------|-----------------------------------------------------------------------------------------------------------------------------------|
-| D     | Power-down the MAX110 using settings 1-2.                                                                                         |
-| U     | Power-up the MAX110 using settings 4-8.                                                                                           |
-| P     | Power-cycle the MAX110 using settings 1-8.                                                                                        |
-| 1     | Toggle the value of the PD bit used in shutdown mode.                                                                             |
-| 2     | Toggle the value of the PDX bit used in shutdown mode.                                                                            |
-| 3     | Set the sleep time (the length of time the P command will remain in shutdown mode).                                               |
-| 4     | Toggle whether a NO OP cycle should be performed during wake-up.                                                                  |
-| 5     | Toggle the value of the PD bit used in active mode.                                                                               |
-| 6     | Toggle the value of the PDX bit used in active mode.                                                                              |
-| 7     | Toggle whether an AUTO NULL cycle should be per- formed during wake-up.                                                           |
-| 8     | Toggle whether a GAIN CAL cycle should be per- formed during wake-up.                                                             |
-| L     | Enable or disable data logging. This command is available only if the MAX110 program was started with the -L command-line option. |
-| C     | Return to the Control Panel.                                                                                                      |
-| ALT+X | Exit the program.                                                                                                                 |
+| KEY | FUNCTION |
+| - | - |
+| D | Power-down the MAX110 using settings 1-2. |
+| U | Power-up the MAX110 using settings 4-8. |
+| P | Power-cycle the MAX110 using settings 1-8. |
+| 1 | Toggle the value of the PD bit used in shutdown mode. |
+| 2 | Toggle the value of the PDX bit used in shutdown mode. |
+| 3 | Set the sleep time (the length of time the P command will remain in shutdown mode). |
+| 4 | Toggle whether a NO OP cycle should be performed during wake-up. |
+| 5 | Toggle the value of the PD bit used in active mode. |
+| 6 | Toggle the value of the PDX bit used in active mode. |
+| 7 | Toggle whether an AUTO NULL cycle should be per- formed during wake-up. |
+| 8 | Toggle whether a GAIN CAL cycle should be per- formed during wake-up. |
+| L | Enable or disable data logging. This command is available only if the MAX110 program was started with the -L command-line option. |
+| C | Return to the Control Panel. |
+| ALT+X | Exit the program. |
 
 <!-- image -->
 
@@ -364,25 +364,25 @@ Note that due to overrange, conversion counts may extend beyond 16384 to approxi
 
 Table 8. Bit Manipulation Panel Commands
 
-| KEY       | FUNCTION                              |
-|-----------|---------------------------------------|
-| TAB       | Highlight the next bit.               |
-| SHIFT+TAB | Highlight the previous bit.           |
-| SPACE BAR | Toggle the highlighted bit.           |
-| 1         | Enable or disable polling of input 1. |
-| 2         | Enable or disable polling of input 2. |
-| C         | Enter the Control Panel.              |
-| ALT+X     | Exit the program.                     |
+| KEY | FUNCTION |
+| - | - |
+| TAB | Highlight the next bit. |
+| SHIFT+TAB | Highlight the previous bit. |
+| SPACE BAR | Toggle the highlighted bit. |
+| 1 | Enable or disable polling of input 1. |
+| 2 | Enable or disable polling of input 2. |
+| C | Enter the Control Panel. |
+| ALT+X | Exit the program. |
 
 Table 9. Description of Log-File Format
 
-| 1. <log file> ::=          | { <record> <return character> }                        |
-|----------------------------|--------------------------------------------------------|
-| 2. <record> ::=            | <channel 1 reading>                                    |
-| 2. <record> ::=            | &#124; <channel 1 reading> <comma> <channel 2 reading> |
-| 2. <record> ::=            | &#124; <channel 2 reading>                             |
-| 3. <channel 1 reading> ::= | <signed integer>                                       |
-| 4. <channel 2 reading> ::= | <signed integer>                                       |
+| 1. <log file> ::= | { <record> <return character> } |
+| - | - |
+| 2. <record> ::= | <channel 1 reading> |
+| 2. <record> ::= | &#124; <channel 1 reading> <comma> <channel 2 reading> |
+| 2. <record> ::= | &#124; <channel 2 reading> |
+| 3. <channel 1 reading> ::= | <signed integer> |
+| 4. <channel 2 reading> ::= | <signed integer> |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -390,15 +390,15 @@ Table 9. Description of Log-File Format
 
 ## Table 10. Data-Connector Interface
 
-| PIN No.   | 80C32   | MAX110            | FUNCTION                           |
-|-----------|---------|-------------------|------------------------------------|
-| 1-4       | GND     | GND               | Ground                             |
-| 7, 8      | +5V     | +5V               | +5V Supply to MAX110 EV Kit        |
-| 27        | P1.0    | - C - S -         | Active-Low Chip Select to MAX110   |
-| 28        | P1.1    | SCK               | Rising-Edge Clock Input to MAX110  |
-| 29        | P1.2    | DIN               | Serial Data Input to MAX110        |
-| 30        | P1.3    | DOUT              | Serial Data Output from MAX110     |
-| 31        | P1.4    | - B - U - S - Y - | Active-Low Busy Output from MAX110 |
+| PIN No. | 80C32 | MAX110 | FUNCTION |
+| - | - | - | - |
+| 1-4 | GND | GND | Ground |
+| 7, 8 | +5V | +5V | +5V Supply to MAX110 EV Kit |
+| 27 | P1.0 | - C - S - | Active-Low Chip Select to MAX110 |
+| 28 | P1.1 | SCK | Rising-Edge Clock Input to MAX110 |
+| 29 | P1.2 | DIN | Serial Data Input to MAX110 |
+| 30 | P1.3 | DOUT | Serial Data Output from MAX110 |
+| 31 | P1.4 | - B - U - S - Y - | Active-Low Busy Output from MAX110 |
 
 ## Source Code
 
@@ -478,33 +478,33 @@ Figure 6. MAX110 EV Kit PC Board Layout-Solder Side
 
 ## \_\_\_\_80C32 Module Component List
 
-| DESIGNATION                           |   QTY | DESCRIPTION                               |
-|---------------------------------------|-------|-------------------------------------------|
-| C1, C2                                |     2 | 15pF ceramic capacitors                   |
-| C4, C5, C6, C7, C8, C9, C10, C11, C12 |     9 | 0.1µF, 50V ceramic capacitors             |
-| C3, C13, C14                          |     3 | 22µF, 16V radial electrolytic capacitors  |
-| D1                                    |     1 | 1N4001 diode                              |
-| J1                                    |     1 | 40-pin right-angle male connector         |
-| J2                                    |     1 | DB9 right-angle socket                    |
-| R1                                    |     1 | 620 Ω resistor                            |
-| RS1                                   |     1 | 10k Ω , 10-pin, 9-resistor SIP            |
-| SW1                                   |     1 | Power switch                              |
-| SW2                                   |     1 | Reset switch                              |
-| IC1                                   |     1 | 80C32                                     |
-| IC2                                   |     1 | MAX233CPP                                 |
-| IC3                                   |     1 | 27C64                                     |
-| IC4                                   |     1 | 74HCT573                                  |
-| IC5                                   |     1 | 74HCT139                                  |
-| IC6                                   |     1 | 74HCT08                                   |
-| IC7                                   |     1 | 74HCT245                                  |
-| IC8                                   |     1 | 62256                                     |
-| IC9                                   |     1 | 78M05                                     |
-| IC10                                  |     1 | MAX707CPA                                 |
-| Y1                                    |     1 | 11.059MHz crystal                         |
-| None                                  |     1 | 2-pin power connector                     |
-| None                                  |     1 | 28-pin 600-mil socket for IC3 (the EPROM) |
-| None                                  |     4 | Rubber feet                               |
-| None                                  |     1 | 3.00" x 5.50" PC board                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 15pF ceramic capacitors |
+| C4, C5, C6, C7, C8, C9, C10, C11, C12 | 9 | 0.1µF, 50V ceramic capacitors |
+| C3, C13, C14 | 3 | 22µF, 16V radial electrolytic capacitors |
+| D1 | 1 | 1N4001 diode |
+| J1 | 1 | 40-pin right-angle male connector |
+| J2 | 1 | DB9 right-angle socket |
+| R1 | 1 | 620 Ω resistor |
+| RS1 | 1 | 10k Ω , 10-pin, 9-resistor SIP |
+| SW1 | 1 | Power switch |
+| SW2 | 1 | Reset switch |
+| IC1 | 1 | 80C32 |
+| IC2 | 1 | MAX233CPP |
+| IC3 | 1 | 27C64 |
+| IC4 | 1 | 74HCT573 |
+| IC5 | 1 | 74HCT139 |
+| IC6 | 1 | 74HCT08 |
+| IC7 | 1 | 74HCT245 |
+| IC8 | 1 | 62256 |
+| IC9 | 1 | 78M05 |
+| IC10 | 1 | MAX707CPA |
+| Y1 | 1 | 11.059MHz crystal |
+| None | 1 | 2-pin power connector |
+| None | 1 | 28-pin 600-mil socket for IC3 (the EPROM) |
+| None | 4 | Rubber feet |
+| None | 1 | 3.00" x 5.50" PC board |
 
 ## 80C32 Module \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_General Description
 
@@ -550,14 +550,14 @@ Logic on the module board generates various enable signals for different address
 
 Table 11. Address Ranges in Hexadecimal
 
-| ADDRESS RANGE (HEX)   | ADDRESS RANGE (HEX)   | ENABLE SIGNAL   |
-|-----------------------|-----------------------|-----------------|
-| 0000                  | ➔ 3FFF                | ROM             |
-| 4000                  | ➔ BFFF                | RAM             |
-| C000                  | ➔ CFFF                | CS0             |
-| D000                  | ➔ DFFF                | CS1             |
-| E000                  | ➔ EFFF                | CS2             |
-| F000                  | ➔ FFFF                | CS3             |
+| ADDRESS RANGE (HEX) | ADDRESS RANGE (HEX) | ENABLE SIGNAL |
+| - | - | - |
+| 0000 | ➔ 3FFF | ROM |
+| 4000 | ➔ BFFF | RAM |
+| C000 | ➔ CFFF | CS0 |
+| D000 | ➔ DFFF | CS1 |
+| E000 | ➔ EFFF | CS2 |
+| F000 | ➔ FFFF | CS3 |
 
 ## Data I/O Connector
 
@@ -565,21 +565,21 @@ A 40-pin connector mounted on the edge of the printed circuit  board provides co
 
 Table 12. I/O Connector Pin Functions
 
-| PIN   | FUNCTION            | DESCRIPTION              |
-|-------|---------------------|--------------------------|
-| 1-4   | Ground              |                          |
-| 5, 6  | Pre-regulator input |                          |
-| 7, 8  | Regulated +5V       |                          |
-| 9     | RD                  | Read strobe              |
-| 10    | WR                  | Write strobe             |
-| 11    | CS0                 | Address C000-CFFF        |
-| 12    | CS1                 | Address D000-DFFF        |
-| 13    | CS2                 | Address E000-EFFF        |
-| 14    | CS3                 | Address F000-FFFF        |
-| 15-18 | ADDR0-ADDR3         | Lowest 4 bits of address |
-| 19-26 | DB0-DB7             | 8-bit data bus           |
-| 27-34 | P1.0-P1.7           | 8 bits of port 1         |
-| 35-40 | Reserved            |                          |
+| PIN | FUNCTION | DESCRIPTION |
+| - | - | - |
+| 1-4 | Ground |  |
+| 5, 6 | Pre-regulator input |  |
+| 7, 8 | Regulated +5V |  |
+| 9 | RD | Read strobe |
+| 10 | WR | Write strobe |
+| 11 | CS0 | Address C000-CFFF |
+| 12 | CS1 | Address D000-DFFF |
+| 13 | CS2 | Address E000-EFFF |
+| 14 | CS3 | Address F000-FFFF |
+| 15-18 | ADDR0-ADDR3 | Lowest 4 bits of address |
+| 19-26 | DB0-DB7 | 8-bit data bus |
+| 27-34 | P1.0-P1.7 | 8 bits of port 1 |
+| 35-40 | Reserved |  |
 
 ## Software Architecture
 

@@ -9,17 +9,17 @@ The EV kit operates from a single 3.3V supply. In addition, a 1.2V power-supply 
 
 The MAX9121 EV kit can also be used to evaluate the MAX9122, which is the same as the MAX9121 but with integrated 107 Ω (nominal) termination resistors. Additional pads on the board are provided for dynamically driving the enable and disable control signals with a pulse generator.
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                                           |
-|------------------|-------|---------------------------------------------------------------------------------------|
-| C1, C4, C9       |     3 | 10µF ± 10%, 10V tantalum capacitors (Case B) AVX TAJB106K010R or Kemet T494B106K010AS |
-| C2, C11          |     2 | 1000pF ± 10%, 50V X7R ceramic chip capacitors (0402) Murata GRM36X7R102K050A          |
-| C3, C5-C8, C10   |     6 | 0.1µF ± 10%, 16V X7R ceramic chip capacitors (0603) Murata GRM39X7R104K016A           |
-| C12-C23          |    12 | 10pF ± 0.1pF, 50V ceramic chip capacitors (0402) Murata GRM36COG100B050A              |
-| R1, R6, R23, R24 |     0 | Not installed, open resistor pads (0402)                                              |
-| R2-R5, R7-R22    |    20 | 49.9 Ω ± 1% resistors (0402)                                                          |
-| R25-R28          |     4 | 100 Ω ± 1% resistors (0402)                                                           |
-| R29-R32          |     4 | 2.0k Ω ± 1% resistors (0603)                                                          |
-| R33-R40          |     8 | 0 Ω resistors (0603)                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C4, C9 | 3 | 10µF ± 10%, 10V tantalum capacitors (Case B) AVX TAJB106K010R or Kemet T494B106K010AS |
+| C2, C11 | 2 | 1000pF ± 10%, 50V X7R ceramic chip capacitors (0402) Murata GRM36X7R102K050A |
+| C3, C5-C8, C10 | 6 | 0.1µF ± 10%, 16V X7R ceramic chip capacitors (0603) Murata GRM39X7R104K016A |
+| C12-C23 | 12 | 10pF ± 0.1pF, 50V ceramic chip capacitors (0402) Murata GRM36COG100B050A |
+| R1, R6, R23, R24 | 0 | Not installed, open resistor pads (0402) |
+| R2-R5, R7-R22 | 20 | 49.9 Ω ± 1% resistors (0402) |
+| R25-R28 | 4 | 100 Ω ± 1% resistors (0402) |
+| R29-R32 | 4 | 2.0k Ω ± 1% resistors (0603) |
+| R33-R40 | 8 | 0 Ω resistors (0603) |
 
 <!-- image -->
 
@@ -35,39 +35,39 @@ The MAX9121 EV kit can also be used to evaluate the MAX9122, which is the same a
 
 ## Ordering Information
 
-| PART         | TEMP RANGE   | IC PACKAGE   |
-|--------------|--------------|--------------|
-| MAX9121EVKIT | 0°C to +70°C | 16 TSSOP     |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX9121EVKIT | 0°C to +70°C | 16 TSSOP |
 
 Note: To evaluate the MAX9122, request a MAX9122EUE free sample with the MAX9121EVKIT.
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 803-943-0690 | 803-626-3123 |
-| Kemet      | 408-986-0424 | 408-986-1442 |
-| Murata     | 814-237-1431 | 814-238-0490 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 803-943-0690 | 803-626-3123 |
+| Kemet | 408-986-0424 | 408-986-1442 |
+| Murata | 814-237-1431 | 814-238-0490 |
 
 Note: Please indicate that you are using the MAX9121/MAX9122/ MAX9123 when contacting these component suppliers.
 
 ## Component List
 
-| DESIGNATION                                |   QTY | DESCRIPTION                                 |
-|--------------------------------------------|-------|---------------------------------------------|
-| R41-R48                                    |     0 | Not installed, open resistor pads (0603)    |
-| R49, R50                                   |     0 | Not installed, shorted resistor pads (0603) |
-| JU1-JU6, JU15-JU20                         |    12 | 3-pin headers                               |
-| JU7-JU14                                   |     8 | 4-pin headers                               |
-| JU21-JU28                                  |     8 | 2-pin headers                               |
-| DEN, DEN , REN, REN                        |     0 | Not installed, SMA edge-mount connectors    |
-| DIN1-DIN 4, RIN1- to RIN4-, RIN1+ to RIN4+ |    12 | SMA edge-mount connectors                   |
-| U1                                         |     1 | MAX9123EUE (16-pin TSSOP)                   |
-| U2                                         |     1 | MAX9121EUE (16-pin TSSOP)                   |
-| None                                       |     8 | Shunts (JU1, JU6, JU15-JU20)                |
-| None                                       |     1 | MAX9121 PC board                            |
-| None                                       |     1 | MAX9121 EV kit data sheet                   |
-| None                                       |     1 | MAX9121/MAX9122 data sheet                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R41-R48 | 0 | Not installed, open resistor pads (0603) |
+| R49, R50 | 0 | Not installed, shorted resistor pads (0603) |
+| JU1-JU6, JU15-JU20 | 12 | 3-pin headers |
+| JU7-JU14 | 8 | 4-pin headers |
+| JU21-JU28 | 8 | 2-pin headers |
+| DEN, DEN , REN, REN | 0 | Not installed, SMA edge-mount connectors |
+| DIN1-DIN 4, RIN1- to RIN4-, RIN1+ to RIN4+ | 12 | SMA edge-mount connectors |
+| U1 | 1 | MAX9123EUE (16-pin TSSOP) |
+| U2 | 1 | MAX9121EUE (16-pin TSSOP) |
+| None | 8 | Shunts (JU1, JU6, JU15-JU20) |
+| None | 1 | MAX9121 PC board |
+| None | 1 | MAX9121 EV kit data sheet |
+| None | 1 | MAX9121/MAX9122 data sheet |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -90,29 +90,29 @@ The MAX9121 EV kit is a fully assembled and tested surface-mount board. The EV k
 
 ## Table 1. Input Signals to Driver Circuit Using JU2 to JU5
 
-| JUMPER   | SHUNT LOCATION           | DRIVER INPUT SIGNAL   |
-|----------|--------------------------|-----------------------|
-| JU2      | 1 and 2 connected to VCC | IN1 = high            |
-| JU2      | 2 and 3 connected to GND | IN1 = low             |
-| JU3      | 1 and 2 connected to VCC | IN2 = high            |
-| JU3      | 2 and 3 connected to GND | IN2 = low             |
-| JU4      | 1 and 2 connected to VCC | IN3 = high            |
-| JU4      | 2 and 3 connected to GND | IN3 = low             |
-| JU5      | 1 and 2 connected to VCC | IN4 = high            |
-| JU5      | 2 and 3 connected to GND | IN4 = low             |
+| JUMPER | SHUNT LOCATION | DRIVER INPUT SIGNAL |
+| - | - | - |
+| JU2 | 1 and 2 connected to VCC | IN1 = high |
+| JU2 | 2 and 3 connected to GND | IN1 = low |
+| JU3 | 1 and 2 connected to VCC | IN2 = high |
+| JU3 | 2 and 3 connected to GND | IN2 = low |
+| JU4 | 1 and 2 connected to VCC | IN3 = high |
+| JU4 | 2 and 3 connected to GND | IN3 = low |
+| JU5 | 1 and 2 connected to VCC | IN4 = high |
+| JU5 | 2 and 3 connected to GND | IN4 = low |
 
 ## Table 2. Driver Probing Connections
 
-| CHANNEL NAME   | IC OUTPUT PIN NAME   | TESTING POINT   | PROBING HEADER (4 PIN), PIN NO.   | PROBING (OUT+ - OUT-)      |
-|----------------|----------------------|-----------------|-----------------------------------|----------------------------|
-| Channel 1      | OUT1-                | DOUT1-          | JU7, pins 2 (+) and 1 (-)         | JU7, pins 3 (+) and 2 (-)  |
-| Channel 1      | OUT1+                | DOUT1+          | JU7, pins 3 (+) and 4 (-)         | JU7, pins 3 (+) and 2 (-)  |
-| Channel 2      | OUT2+                | DOUT2+          | JU8, pins 2 (+) and 1 (-)         | JU8, pins 2 (+) and 3 (-)  |
-| Channel 2      | OUT2-                | DOUT2-          | JU8, pins 3 (+) and 4 (-)         | JU8, pins 2 (+) and 3 (-)  |
-| Channel 3      | OUT3-                | DOUT3-          | JU9, pins 2 (+) and 1 (-)         | JU9, pins 3 (+) and 2 (-)  |
-| Channel 3      | OUT3+                | DOUT3+          | JU9, pins 3 (+) and 4 (-)         | JU9, pins 3 (+) and 2 (-)  |
-| Channel 4      | OUT4+                | DOUT4+          | JU10, pins 2 (+) and 1 (-)        | JU10, pins 2 (+) and 3 (-) |
-| Channel 4      | OUT4-                | DOUT4-          | JU10, pins 3 (+) and 4 (-)        | JU10, pins 2 (+) and 3 (-) |
+| CHANNEL NAME | IC OUTPUT PIN NAME | TESTING POINT | PROBING HEADER (4 PIN), PIN NO. | PROBING (OUT+ - OUT-) |
+| - | - | - | - | - |
+| Channel 1 | OUT1- | DOUT1- | JU7, pins 2 (+) and 1 (-) | JU7, pins 3 (+) and 2 (-) |
+| Channel 1 | OUT1+ | DOUT1+ | JU7, pins 3 (+) and 4 (-) | JU7, pins 3 (+) and 2 (-) |
+| Channel 2 | OUT2+ | DOUT2+ | JU8, pins 2 (+) and 1 (-) | JU8, pins 2 (+) and 3 (-) |
+| Channel 2 | OUT2- | DOUT2- | JU8, pins 3 (+) and 4 (-) | JU8, pins 2 (+) and 3 (-) |
+| Channel 3 | OUT3- | DOUT3- | JU9, pins 2 (+) and 1 (-) | JU9, pins 3 (+) and 2 (-) |
+| Channel 3 | OUT3+ | DOUT3+ | JU9, pins 3 (+) and 4 (-) | JU9, pins 3 (+) and 2 (-) |
+| Channel 4 | OUT4+ | DOUT4+ | JU10, pins 2 (+) and 1 (-) | JU10, pins 2 (+) and 3 (-) |
+| Channel 4 | OUT4- | DOUT4- | JU10, pins 3 (+) and 4 (-) | JU10, pins 2 (+) and 3 (-) |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -143,16 +143,16 @@ Follow the steps below to verify receiver circuit operation. Do not turn on the 
 
 Table 3. Receiver Probing Connections
 
-| CHANNEL NAME   | IC OUTPUT PIN NAME   | TESTING POINT   | PROBING HEADER (4 PIN), PIN NO.   | OUTPUT SIGNAL   | PROBING HEADER (2 PIN)   |
-|----------------|----------------------|-----------------|-----------------------------------|-----------------|--------------------------|
-| Channel 1      | IN1-                 | IN1-            | JU11, pins 2 (+) and 1 (-)        | OUT1            | JU25                     |
-| Channel 1      | IN1+                 | IN1+            | JU11, pins 3 (+) and 4 (-)        | OUT1            | JU25                     |
-| Channel 2      | IN2+                 | IN2+            | JU12, pins 2 (+) and 1 (-)        | OUT2            | JU26                     |
-| Channel 2      | IN2-                 | IN2-            | JU12, pins 3 (+) and 4 (-)        | OUT2            | JU26                     |
-| Channel 3      | IN3-                 | IN3-            | JU13, pins 2 (+) and 1 (-)        | OUT3            | JU27                     |
-| Channel 3      | IN3+                 | IN3+            | JU13, pins 3 (+) and 4 (-)        | OUT3            | JU27                     |
-| Channel 4      | IN4+                 | IN4+            | JU14, pins 2 (+) and 1 (-)        | OUT4            | JU28                     |
-| Channel 4      | IN4-                 | IN4-            | JU14, pins 3 (+) and 4 (-)        | OUT4            | JU28                     |
+| CHANNEL NAME | IC OUTPUT PIN NAME | TESTING POINT | PROBING HEADER (4 PIN), PIN NO. | OUTPUT SIGNAL | PROBING HEADER (2 PIN) |
+| - | - | - | - | - | - |
+| Channel 1 | IN1- | IN1- | JU11, pins 2 (+) and 1 (-) | OUT1 | JU25 |
+| Channel 1 | IN1+ | IN1+ | JU11, pins 3 (+) and 4 (-) | OUT1 | JU25 |
+| Channel 2 | IN2+ | IN2+ | JU12, pins 2 (+) and 1 (-) | OUT2 | JU26 |
+| Channel 2 | IN2- | IN2- | JU12, pins 3 (+) and 4 (-) | OUT2 | JU26 |
+| Channel 3 | IN3- | IN3- | JU13, pins 2 (+) and 1 (-) | OUT3 | JU27 |
+| Channel 3 | IN3+ | IN3+ | JU13, pins 3 (+) and 4 (-) | OUT3 | JU27 |
+| Channel 4 | IN4+ | IN4+ | JU14, pins 2 (+) and 1 (-) | OUT4 | JU28 |
+| Channel 4 | IN4- | IN4- | JU14, pins 3 (+) and 4 (-) | OUT4 | JU28 |
 
 - 4) Connect a function generator that provides square waves to the input of the receiver circuit (connect the noninverting signal to SMA connector RIN1+ and the inverting signal to SMA connector RIN1-) with the following setting:
 - a) Frequency = 10MHz
@@ -214,11 +214,11 @@ To evaluate LVDS differential line driver (MAX9123) and receiver (MAX9121) toget
 
 ## Table 4. JU1, JU6, JU15, and JU20 Setting and Enable/Disable Logic Level
 
-| JUMPER    | SHUNT LOCATION             | ENABLE/DISABLE LOGIC LEVEL   |
-|-----------|----------------------------|------------------------------|
-| JU1, JU6, | 1 and 2, connected to V CC | High                         |
-| JU15,     | 2 and 3, connected to GND  | Low                          |
-| JU20      | Open, no shunt             | Float                        |
+| JUMPER | SHUNT LOCATION | ENABLE/DISABLE LOGIC LEVEL |
+| - | - | - |
+| JU1, JU6, | 1 and 2, connected to V CC | High |
+| JU15, | 2 and 3, connected to GND | Low |
+| JU20 | Open, no shunt | Float |
 
 Follow  these  steps  to  verify  board  operation. Do not turn on the power supply until all connections are completed:
 
@@ -242,11 +242,11 @@ The MAX9121 EV kit can also evaluate the MAX9122, a differential  line  receiver
 
 ## Table 5. Enable and Disable Truth Table
 
-| DEN (REN)              | DEN ( REN )            | OPERATION FUNCTION   |
-|------------------------|------------------------|----------------------|
-| High                   | Low                    | U1 (U2) enable       |
-| High                   | Float                  | U1 (U2) enable       |
-| All other combinations | All other combinations | U1 (U2) disable      |
+| DEN (REN) | DEN ( REN ) | OPERATION FUNCTION |
+| - | - | - |
+| High | Low | U1 (U2) enable |
+| High | Float | U1 (U2) enable |
+| All other combinations | All other combinations | U1 (U2) disable |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

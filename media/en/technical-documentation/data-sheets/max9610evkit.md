@@ -5,11 +5,11 @@ The MAX9610 evaluation kit (EV kit) provides a proven design to evaluate the MAX
 
 The MAX9610 EV kit PCB comes with a MAX9610FELT+ installed,  which is  the  50V/V  gain  version.  Contact the factory  for  free  samples  of  the  pin-compatible MAX9610TELT+ and MAX9610HELT+, which are 25V/V and 100V/V gain versions, respectively.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                          |
-|---------------|-------|--------------------------------------------------------------------------------------|
-| C1            |     1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K |
-| C2            |     0 | Not installed, ceramic capacitor (0603)                                              |
-| R1            |     1 | 0.05 ±0.5%, 0.5W 4-terminal current-sense resistor (1206) Ohmite LVK12R050DER        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1µF ±10%, 50V X7R ceramic capacitor (1206) Murata GRM31MR71H105KA TDK C3216X7R1H105K |
+| C2 | 0 | Not installed, ceramic capacitor (0603) |
+| R1 | 1 | 0.05 ±0.5%, 0.5W 4-terminal current-sense resistor (1206) Ohmite LVK12R050DER |
 
 <!-- image -->
 
@@ -26,25 +26,25 @@ Features
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9610EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| TP1, TP2      |     2 | Test points                                                   |
-| U1            |     1 | Precision current-sense amplifier (6 µDFN) Maxim MAX9610FELT+ |
-| -             |     1 | PCB: MAX9610 Evaluation Kit+                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| TP1, TP2 | 2 | Test points |
+| U1 | 1 | Precision current-sense amplifier (6 µDFN) Maxim MAX9610FELT+ |
+| - | 1 | PCB: MAX9610 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Ohmite Mfg. Co.                        | 866-964-6483 | www.ohmite.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Ohmite Mfg. Co. | 866-964-6483 | www.ohmite.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9610 when contacting these component suppliers.
 

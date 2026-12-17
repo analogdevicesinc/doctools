@@ -5,25 +5,25 @@ The MAX8902 evaluation kit (EV kit) is a fully assembled and tested PCB for eval
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                            |
-|---------------|-------|----------------------------------------------------------------------------------------|
-| C1*, C3       |     2 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106K Murata GRM21BR60J106K |
-| C2            |     1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103K                       |
-| C4            |     0 | Not installed, capacitor (0805)                                                        |
-| C5            |     0 | Not installed, capacitor (0402)                                                        |
-| JU1, JU2, JU3 |     3 | 3-pin headers, 0.1in                                                                   |
-| R1            |     1 | 0 Ω resistor (0402)                                                                    |
-| R2, R3        |     0 | Not installed, resistors (0402)                                                        |
-| U1            |     1 | Low dropout linear regulator (8 TDFN-EP**) Maxim MAX8902AATA+                          |
-| -             |     3 | Shunts, 2 position                                                                     |
-| -             |     1 | PCB: MAX8902 Evaluation Kit+                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1*, C3 | 2 | 10µF ±10%, 6.3V X5R ceramic capacitors (0805) TDK C2012X5R0J106K Murata GRM21BR60J106K |
+| C2 | 1 | 0.01µF ±10%, 25V X7R ceramic capacitor (0402) TDK C1005X7R1E103K |
+| C4 | 0 | Not installed, capacitor (0805) |
+| C5 | 0 | Not installed, capacitor (0402) |
+| JU1, JU2, JU3 | 3 | 3-pin headers, 0.1in |
+| R1 | 1 | 0 Ω resistor (0402) |
+| R2, R3 | 0 | Not installed, resistors (0402) |
+| U1 | 1 | Low dropout linear regulator (8 TDFN-EP**) Maxim MAX8902AATA+ |
+| - | 3 | Shunts, 2 position |
+| - | 1 | PCB: MAX8902 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                      |
-|----------------------------------------|--------------|------------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata- northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com        |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX8902A or MAX8902B when contacting these component suppliers.
 
@@ -45,8 +45,8 @@ Note: Indicate that you are using the MAX8902A or MAX8902B when contacting these
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8902EVKIT+ | EV Kit |
 
 +Denotes lead-free and RoHS compliant.
@@ -95,8 +95,8 @@ The MAX8902B uses external feedback resistors to set the output regulation volta
 
 ## Table 1. JU1 Settings (MAX8902A and MAX8902B)
 
-| 1-2      | 2-3    |
-|----------|--------|
+| 1-2 | 2-3 |
+| - | - |
 | Shutdown | Enable |
 
 where VFB is the feedback regulation voltage of 0.6V. When setting the output to 0.6V, short R1 and leave R2 open.
@@ -111,17 +111,17 @@ Jumper JU1 is provided to enable or disable the IC by connecting EN to IN or GND
 
 ## Table 2. JU2 and JU3 Settings (MAX8902A Only)
 
-|   OUTPUT VOLTAGE (V) | JU2   | JU3   |
-|----------------------|-------|-------|
-|                  1.5 | 2-3   | Open  |
-|                  1.8 | Open  | 1-2   |
-|                  2.0 | Open  | 2-3   |
-|                  2.5 | Open  | Open  |
-|                  3.0 | 1-2   | 1-2   |
-|                  3.1 | 1-2   | 2-3   |
-|                  3.3 | 1-2   | Open  |
-|                  4.6 | 2-3   | 1-2   |
-|                  4.7 | 2-3   | 2-3   |
+| OUTPUT VOLTAGE (V) | JU2 | JU3 |
+| - | - | - |
+| 1.5 | 2-3 | Open |
+| 1.8 | Open | 1-2 |
+| 2.0 | Open | 2-3 |
+| 2.5 | Open | Open |
+| 3.0 | 1-2 | 1-2 |
+| 3.1 | 1-2 | 2-3 |
+| 3.3 | 1-2 | Open |
+| 4.6 | 2-3 | 1-2 |
+| 4.7 | 2-3 | 2-3 |
 
 Figure 1. MAX8902 EV Kit Schematic
 
@@ -163,10 +163,10 @@ Figure 5. MAX8902 EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                    | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------|-----------------|
-|                 0 | 2/08            | Initial release                                | -               |
-|                 1 | 9/08            | Matching EV kit data sheet with IC data sheet. | 2               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/08 | Initial release | - |
+| 1 | 9/08 | Matching EV kit data sheet with IC data sheet. | 2 |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

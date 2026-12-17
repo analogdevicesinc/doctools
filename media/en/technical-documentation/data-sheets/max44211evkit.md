@@ -53,23 +53,23 @@ The  MAX44211  EV  kit  is  fully  assembled  and  tested. Follow  the  steps  b
 
 Table 1. Jumper Description
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                   |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------|
-| JU1      | Installed*       | Connects the G1 pin of the MAX44211 to DVDD for appropriate gain selection. See Table 2.                      |
-| JU1      | Not installed    | Disconnects the G1 pin of the MAX44211 from DVDD for appropriate gain selection. See Table 2.                 |
-| JU2      | Installed*       | Connects the G0 pin of the MAX44211 to DVDD for appropriate gain selection. See Table 2.                      |
-| JU2      | Not installed    | Disconnects the G1 pin of the MAX44211 from DVDD for appropriate gain selection. See Table 2.                 |
-| JU3      | Installed*       | Enables TXEN.                                                                                                 |
-| JU3      | Not installed    | Disables TXEN.                                                                                                |
-| JU4      | Installed        | ARIB mode.                                                                                                    |
-| JU4      | Not installed*   | Standard mode.                                                                                                |
-| JU5      | 1-2*             | Sets the output current limit to 2A.                                                                          |
-| JU5      | 2-3              | Do not connect.                                                                                               |
-| JU5      | Not installed    | Sets the output current limit as defined by a user-supplied resistor connected between the ILSET pin and GND. |
-| JU6      | Installed*       | Connects the OUT- output of the MAX9626 to the input of the MAX44211.                                         |
-| JU6      | Not installed    | Disconnects the OUT- output of the MAX9626 to the input of the MAX44211.                                      |
-| JU7      | Installed*       | Connects the OUT+ output of the MAX9626 to the input of the MAX44211.                                         |
-| JU7      | Not installed    | Disconnects the OUT+ output of the MAX9626 to the input of the MAX44211.                                      |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Installed* | Connects the G1 pin of the MAX44211 to DVDD for appropriate gain selection. See Table 2. |
+| JU1 | Not installed | Disconnects the G1 pin of the MAX44211 from DVDD for appropriate gain selection. See Table 2. |
+| JU2 | Installed* | Connects the G0 pin of the MAX44211 to DVDD for appropriate gain selection. See Table 2. |
+| JU2 | Not installed | Disconnects the G1 pin of the MAX44211 from DVDD for appropriate gain selection. See Table 2. |
+| JU3 | Installed* | Enables TXEN. |
+| JU3 | Not installed | Disables TXEN. |
+| JU4 | Installed | ARIB mode. |
+| JU4 | Not installed* | Standard mode. |
+| JU5 | 1-2* | Sets the output current limit to 2A. |
+| JU5 | 2-3 | Do not connect. |
+| JU5 | Not installed | Sets the output current limit as defined by a user-supplied resistor connected between the ILSET pin and GND. |
+| JU6 | Installed* | Connects the OUT- output of the MAX9626 to the input of the MAX44211. |
+| JU6 | Not installed | Disconnects the OUT- output of the MAX9626 to the input of the MAX44211. |
+| JU7 | Installed* | Connects the OUT+ output of the MAX9626 to the input of the MAX44211. |
+| JU7 | Not installed | Disconnects the OUT+ output of the MAX9626 to the input of the MAX44211. |
 
 ## Detailed Description of Hardware
 
@@ -87,12 +87,12 @@ Evaluates: MAX44211
 
 ## Table 2. Gain Settings (Jumpers JU1 and JU2)
 
-|   Gain (V/V) | G1 (JU1)      | G0 (JU0)      |
-|--------------|---------------|---------------|
-|            6 | Not installed | Not installed |
-|           12 | Not installed | Installed     |
-|           15 | Installed     | Not installed |
-|           18 | Installed*    | Installed*    |
+| Gain (V/V) | G1 (JU1) | G0 (JU0) |
+| - | - | - |
+| 6 | Not installed | Not installed |
+| 12 | Not installed | Installed |
+| 15 | Installed | Not installed |
+| 18 | Installed* | Installed* |
 
 of +3.3V be applied between the VCC\_U2 and VEE\_U2 test points. The single-ended signal can be applied at the SD\_IN BNC. Shunts must be installed at jumpers JU6 and JU7 to drive the MAX44211 analog inputs.
 
@@ -124,29 +124,29 @@ See the following links for component information:
 
 ## Table 3. Status
 
-|   STATUS1 |   STATUS0 | DEVICE STATUS                    |
-|-----------|-----------|----------------------------------|
-|         0 |         0 | Overtemperature shut-down active |
-|         0 |         1 | High temperature warning active  |
-|         1 |         0 | Overcurrent active               |
-|         1 |         1 | Normal operation                 |
+| STATUS1 | STATUS0 | DEVICE STATUS |
+| - | - | - |
+| 0 | 0 | Overtemperature shut-down active |
+| 0 | 1 | High temperature warning active |
+| 1 | 0 | Overcurrent active |
+| 1 | 1 | Normal operation |
 
 ## Table 4. Connector Pin Assignment
 
-|   J1 | SIGNAL   |
-|------|----------|
-|    1 | G0       |
-|    2 | G1       |
-|    3 | STATUS0  |
-|    4 | STATUS1  |
-|    5 | DGND     |
-|    6 | DVDD     |
-|    7 | MODE     |
-|    8 | TXEN     |
-|    9 | INP      |
-|   10 | INN      |
-|   11 | AGND     |
-|   12 | AVDD     |
+| J1 | SIGNAL |
+| - | - |
+| 1 | G0 |
+| 2 | G1 |
+| 3 | STATUS0 |
+| 4 | STATUS1 |
+| 5 | DGND |
+| 6 | DVDD |
+| 7 | MODE |
+| 8 | TXEN |
+| 9 | INP |
+| 10 | INN |
+| 11 | AGND |
+| 12 | AVDD |
 
 Evaluates: MAX44211
 
@@ -190,17 +190,17 @@ Figure 7. MAX44211 EV Kit Component Placement Guide-Solder Side
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX44211EVKIT# | EV Kit |
 
 # RoHS-compliant
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 6/15            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/15 | Initial release | - |
 
 For pricing, delivery, and ordering information, please contact Maxim Direct at 1-888-629-4642, or visit Maxim Integrated's website at www.maximintegrated.com.
 
@@ -210,36 +210,36 @@ Evaluates: MAX44211
 
 MAX44211 EVKIT BOM  6/15
 
-| TITLE: Bill of Materials DATE: 05/15/2015   | TITLE: Bill of Materials DATE: 05/15/2015   | TITLE: Bill of Materials DATE: 05/15/2015   | TITLE: Bill of Materials DATE: 05/15/2015   | TITLE: Bill of Materials DATE: 05/15/2015   | TITLE: Bill of Materials DATE: 05/15/2015                                                                                                   |          |
-|---------------------------------------------|---------------------------------------------|---------------------------------------------|---------------------------------------------|---------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|----------|
-| ITEM                                        | REF_DES DNI                                 | MFGPART #                                   | MANUFACTURER                                | VALUE                                       | DESCRIPTION                                                                                                                                 | COMMENTS |
-| X2, X5,                                     |                                             |                                             |                                             |                                             | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK;                                                               |          |
-| 1 X1, X23,                                  | X21- AGND, -                                | 8                                           | 5011 ?                                      |                                             | 5011 PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                                                              |          |
-| AVDD, DVDD,                                 | DGND                                        |                                             |                                             |                                             |                                                                                                                                             |          |
-| 2 VOCM, VCC_U2, VEE_U2                      | -                                           | 5                                           | 5010 ?                                      |                                             | 5010 TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE                                                                                      |          |
-| C1, C2, C7-C11,                             | C17 -                                       | 8 C0603C104K5RAC; C1608X7R1H104K            | KEMET; TDK                                  | 0.1UF                                       | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;NOTE:                                            |          |
-| 4 C3, C4, C12-C14                           | -                                           | 5 GRM32ER71H106KA12L; CL32B106KBJNNN        | MURATA; SAMSUNG ELECTRONICS                 | 10UF                                        | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R CAPACITOR; SMT (1812); CERAMIC CHIP; 1.5UF; 100V; |          |
-| 5 C5                                        | -                                           | 1 C4532X7R2A155K230KA                       | TDK                                         | 1.5UF                                       | TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R CAPACITOR; SMT (2220); CERAMIC CHIP; 1UF; 450V;                                   |          |
-| 6 C6                                        | -                                           | 1 C5750X7T2W105K250KE                       | TDK                                         | 1UF                                         | TG=-55 DEGC TO +125 DEGC; TC=X7T CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V;                                                            |          |
-|                                             | C16 -                                       | 1 CL21B106KOQNNN                            | SAMSUNG ELECTRONICS                         | 10UF                                        | TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R DIODE; TVS; SMC; PIV=440V;                                                                        |          |
-|                                             | D1 -                                        | 1 SMCJ440CA                                 | LITTLE FUSE                                 | 440V                                        | IF=2.1A; -65 DEGC TO +150 DEGC                                                                                                              |          |
-|                                             | D3-D6 -                                     | 4 B350A                                     | DIODES INCORPORATED                         | B350A                                       | DIODE; SCH; SMA(DO- 214AC); PIV=50V; IF=3A                                                                                                  |          |
-|                                             | D7 -                                        | 1 1SMB5934BT3G                              | ON SEMICONDUCTOR                            | 24V                                         | DIODE; ZNR; SMB (DO- 214AA); VZ=24V; IZ=0.0156A TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD                                        |          |
-| 11 MODE, ILSET                              | TXEN, -                                     | 3                                           | 5000 KEYSTONE                               | N/A                                         | HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD                            |          |
-| 12 IN+, IN-, STATUS1                        | STATUS0, -                                  | 4                                           | 5002 KEYSTONE                               | N/A                                         | HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; CONNECTOR; FEMALE;                                                                         |          |
-| 13 J3, INM,                                 | INP -                                       | 3 CN-BNC-011PG                              | FIRST TECH ELECTRONICS, CO.                 | CN-BNC-011PG                                | THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT                                                          |          |
-| 14 J1                                       | -                                           | 1 TSW-106-08-S-D-RA                         | SAMTEC                                      | TSW-106-08-S-D-RA                           | ANGLE; 12PINS CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT;                                                                           |          |
-| 15 JU1-JU4,                                 | JU6, JU7 -                                  | 6 PEC02SAAN                                 | SULLINS                                     | PEC02SAAN PEC03SAAN                         | 2PINS CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS CONNECTOR; MALE;                                                            |          |
-| 16 JU5                                      | -                                           | 1 PEC03SAAN                                 | SULLINS ELECTRONICS                         |                                             | THROUGH HOLE; AC RECEPTACLE; STRAIGHT;                                                                                                      |          |
-| 17 OUT                                      | -                                           | 1 770WX203                                  | QUALTEK CORP.                               | 770WX203                                    | 2PINS TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE                                         |          |
-| 18 OUT+, OUT-                               | -                                           | 2                                           | 5012 ?                                      | 100K                                        | 5012 WIRE SILVER PLATE FINISH;                                                                                                              |          |
-| 19 R1-R5,                                   | R7, R12 -                                   | 7 CRCW06031003FK; ERJ- 3EKF1003             | VISHAY DALE/PANASONIC                       |                                             | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM RESISTOR; 0603; 29.4K OHM; 1%; 100PPM; 0.10W; THICK                                     |          |
-|                                             | R6 -                                        | 1 RC0603FR-0729K4L CR0603-16W-000T; CR0603- | YAGEO PHYCOMP                               | 29.4K                                       | FILM RESISTOR; 0603; 0 OHM; 5%;                                                                                                             |          |
-|                                             | R8-R11 - -                                  | 4 16W-000RJT CRCW06031001FK; ERJ-           | VENKEL LTD. VISHAY DALE;                    | 1K                                          | 0 JUMPER; 0.063W; THICK FILM RESISTOR; 0603; 1K; 1%;                                                                                        |          |
-|                                             | R13, R14 T1                                 | 2 3EKF1001V                                 | PANASONIC VITEC                             |                                             | 100PPM; 0.10W; THICK FILM TRANSFORMER; TH; 10; 1.333                                                                                        |          |
-|                                             | -                                           | 1 60PR970                                   |                                             | 60PR970                                     | : 1; VITEC IC; DRV; HIGH-CURRENT DIFFERENTIAL LINE DRIVER FOR POWERLINE COMMUNICATION;                                                      |          |
-|                                             | U1 -                                        | 1 MAX44211ETP+                              | MAXIM                                       | MAX44211ETP+                                | TQFN20- EP 4X4 IC; AMP; LOW-NOISE, LOW- DISTORTION, 1.35GHZ FULLY DIFFERENTIAL AMPLIFIER;                                                   |          |
-|                                             | U2 -                                        | 1 MAX9626ATC+                               | MAXIM                                       | MAX9626ATC+                                 | TQFN12-EP 3X3 CAPACITOR; THROUGH HOLE- RADIAL LEAD; POLYESTER;                                                                              |          |
-|                                             | C15 DNP                                     | 1 ECQ-U2A105ML                              | PANASONIC                                   | 1UF                                         | 1UF; 275V; TOL=20%; MODEL=ECQ-UL SERIES; TG=- 40 DEGC TO 1OO DEGC CAPACITOR; 1210 PACKAGE;                                                  |          |
-|                                             | C18-C21 DNP                                 | 4 N/A                                       | N/A                                         | ?                                           | GENERIC DIODE; TVS; SMC; PIV=440V;                                                                                                          | OPEN     |
-|                                             | D2 DNP                                      | 1 SMCJ440CA                                 | LITTLE FUSE                                 | 440V                                        | IF=2.1A; -65 DEGC TO +150 DEGC                                                                                                              |          |
+| TITLE: Bill of Materials DATE: 05/15/2015 | TITLE: Bill of Materials DATE: 05/15/2015 | TITLE: Bill of Materials DATE: 05/15/2015 | TITLE: Bill of Materials DATE: 05/15/2015 | TITLE: Bill of Materials DATE: 05/15/2015 | TITLE: Bill of Materials DATE: 05/15/2015 |  |
+| - | - | - | - | - | - | - |
+| ITEM | REF_DES DNI | MFGPART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| X2, X5, |  |  |  |  | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; |  |
+| 1 X1, X23, | X21- AGND, - | 8 | 5011 ? |  | 5011 PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| AVDD, DVDD, | DGND |  |  |  |  |  |
+| 2 VOCM, VCC_U2, VEE_U2 | - | 5 | 5010 ? |  | 5010 TESTPOINT WITH 1.80MM HOLE DIA, RED, MULTIPURPOSE |  |
+| C1, C2, C7-C11, | C17 - | 8 C0603C104K5RAC; C1608X7R1H104K | KEMET; TDK | 0.1UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.1UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R;NOTE: |  |
+| 4 C3, C4, C12-C14 | - | 5 GRM32ER71H106KA12L; CL32B106KBJNNN | MURATA; SAMSUNG ELECTRONICS | 10UF | CAPACITOR; SMT (1210); CERAMIC CHIP; 10UF; 50V; TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R CAPACITOR; SMT (1812); CERAMIC CHIP; 1.5UF; 100V; |  |
+| 5 C5 | - | 1 C4532X7R2A155K230KA | TDK | 1.5UF | TOL=10%; MODEL=C SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R CAPACITOR; SMT (2220); CERAMIC CHIP; 1UF; 450V; |  |
+| 6 C6 | - | 1 C5750X7T2W105K250KE | TDK | 1UF | TG=-55 DEGC TO +125 DEGC; TC=X7T CAPACITOR; SMT (0805); CERAMIC CHIP; 10UF; 16V; |  |
+|  | C16 - | 1 CL21B106KOQNNN | SAMSUNG ELECTRONICS | 10UF | TOL=10%; TG=-55 DEGC TO +125 DEGC; TC=X7R DIODE; TVS; SMC; PIV=440V; |  |
+|  | D1 - | 1 SMCJ440CA | LITTLE FUSE | 440V | IF=2.1A; -65 DEGC TO +150 DEGC |  |
+|  | D3-D6 - | 4 B350A | DIODES INCORPORATED | B350A | DIODE; SCH; SMA(DO- 214AC); PIV=50V; IF=3A |  |
+|  | D7 - | 1 1SMB5934BT3G | ON SEMICONDUCTOR | 24V | DIODE; ZNR; SMB (DO- 214AA); VZ=24V; IZ=0.0156A TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD |  |
+| 11 MODE, ILSET | TXEN, - | 3 | 5000 KEYSTONE | N/A | HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD |  |
+| 12 IN+, IN-, STATUS1 | STATUS0, - | 4 | 5002 KEYSTONE | N/A | HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; CONNECTOR; FEMALE; |  |
+| 13 J3, INM, | INP - | 3 CN-BNC-011PG | FIRST TECH ELECTRONICS, CO. | CN-BNC-011PG | THROUGH HOLE; BNC JACK; STRAIGHT; 5PINS CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT |  |
+| 14 J1 | - | 1 TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | ANGLE; 12PINS CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; |  |
+| 15 JU1-JU4, | JU6, JU7 - | 6 PEC02SAAN | SULLINS | PEC02SAAN PEC03SAAN | 2PINS CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS CONNECTOR; MALE; |  |
+| 16 JU5 | - | 1 PEC03SAAN | SULLINS ELECTRONICS |  | THROUGH HOLE; AC RECEPTACLE; STRAIGHT; |  |
+| 17 OUT | - | 1 770WX203 | QUALTEK CORP. | 770WX203 | 2PINS TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE |  |
+| 18 OUT+, OUT- | - | 2 | 5012 ? | 100K | 5012 WIRE SILVER PLATE FINISH; |  |
+| 19 R1-R5, | R7, R12 - | 7 CRCW06031003FK; ERJ- 3EKF1003 | VISHAY DALE/PANASONIC |  | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM RESISTOR; 0603; 29.4K OHM; 1%; 100PPM; 0.10W; THICK |  |
+|  | R6 - | 1 RC0603FR-0729K4L CR0603-16W-000T; CR0603- | YAGEO PHYCOMP | 29.4K | FILM RESISTOR; 0603; 0 OHM; 5%; |  |
+|  | R8-R11 - - | 4 16W-000RJT CRCW06031001FK; ERJ- | VENKEL LTD. VISHAY DALE; | 1K | 0 JUMPER; 0.063W; THICK FILM RESISTOR; 0603; 1K; 1%; |  |
+|  | R13, R14 T1 | 2 3EKF1001V | PANASONIC VITEC |  | 100PPM; 0.10W; THICK FILM TRANSFORMER; TH; 10; 1.333 |  |
+|  | - | 1 60PR970 |  | 60PR970 | : 1; VITEC IC; DRV; HIGH-CURRENT DIFFERENTIAL LINE DRIVER FOR POWERLINE COMMUNICATION; |  |
+|  | U1 - | 1 MAX44211ETP+ | MAXIM | MAX44211ETP+ | TQFN20- EP 4X4 IC; AMP; LOW-NOISE, LOW- DISTORTION, 1.35GHZ FULLY DIFFERENTIAL AMPLIFIER; |  |
+|  | U2 - | 1 MAX9626ATC+ | MAXIM | MAX9626ATC+ | TQFN12-EP 3X3 CAPACITOR; THROUGH HOLE- RADIAL LEAD; POLYESTER; |  |
+|  | C15 DNP | 1 ECQ-U2A105ML | PANASONIC | 1UF | 1UF; 275V; TOL=20%; MODEL=ECQ-UL SERIES; TG=- 40 DEGC TO 1OO DEGC CAPACITOR; 1210 PACKAGE; |  |
+|  | C18-C21 DNP | 4 N/A | N/A | ? | GENERIC DIODE; TVS; SMC; PIV=440V; | OPEN |
+|  | D2 DNP | 1 SMCJ440CA | LITTLE FUSE | 440V | IF=2.1A; -65 DEGC TO +150 DEGC |  |

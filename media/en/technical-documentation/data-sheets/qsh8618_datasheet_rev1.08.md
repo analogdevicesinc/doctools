@@ -47,36 +47,36 @@ QSH-8618
 
 ## Table of contents
 
-| 1   | Life support policy............................................................................................................................        | Life support policy............................................................................................................................   |
-|-----|--------------------------------------------------------------------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------|
-| 2   | Features ........................................................................................................................................... 6 |                                                                                                                                                   |
-| 3   | Order Codes ..................................................................................................................................... 8    |                                                                                                                                                   |
-| 4   | Dimensions of the QSH8618 motors................................................................................................ 9                     |                                                                                                                                                   |
-| 5   | Leadwire configurations of the QSH8618 motors ......................................................................... 10                             |                                                                                                                                                   |
-| 5.1 | QSH8618-65-59-340 leadwire configuration ......................................................................... 10                                  |                                                                                                                                                   |
-| 5.2 | QSH8618-80-55-460 leadwire configuration ......................................................................... 10                                  |                                                                                                                                                   |
-| 5.3 | QSH8618-96-55-700 leadwire configuration ......................................................................... 10                                  |                                                                                                                                                   |
-| 5.4 | QSH8618-118-60-870 leadwire configuration ....................................................................... 11                                   |                                                                                                                                                   |
-| 5.5 | QSH8618-156-62-1280 leadwire configuration ..................................................................... 11                                    |                                                                                                                                                   |
-| 6   | 12                                                                                                                                                     |                                                                                                                                                   |
-|     | Torque figures................................................................................................................................         |                                                                                                                                                   |
-|     | 6.2 QSH8618-80-55-460............................................................................................................... 12                |                                                                                                                                                   |
-|     | 6.3 QSH8618-96-55-700............................................................................................................... 13                |                                                                                                                                                   |
-| 6.4 | QSH8618-118-60-870............................................................................................................. 13                     |                                                                                                                                                   |
-|     | 6.5 QSH8618-156-62-1280........................................................................................................... 14                  |                                                                                                                                                   |
-| 7   | Considerations for operation......................................................................................................... 15               |                                                                                                                                                   |
-| 7.1 | Choosing the best fitting motor for an application................................................................ 15                                  |                                                                                                                                                   |
-|     | 7.1.1 Determining the maximum torque required by your application................................. 15                                                  |                                                                                                                                                   |
-|     | Choosing the optimum current setting ......................................................................... 16                                      |                                                                                                                                                   |
-|     | 7.2.1                                                                                                                                                  |                                                                                                                                                   |
-| 7.3 | 7.2.2 Choosing the standby current ....................................................................................... 16                          |                                                                                                                                                   |
-|     | Motor Driver Supply Voltage.................................................................................................. 16                       |                                                                                                                                                   |
-|     | 7.3.1 Determining if the given driver voltage is sufficient ..................................................... 17                                   |                                                                                                                                                   |
-| 7.4 | Back EMF (BEMF).................................................................................................................... 17                 |                                                                                                                                                   |
-| 7.5 | Choosing the Commutation Scheme...................................................................................... 18                               |                                                                                                                                                   |
-|     | 7.5.1 Fullstepping ................................................................................................................... 19              |                                                                                                                                                   |
-|     | Revision history.............................................................................................................................. 19      |                                                                                                                                                   |
-| 8   | 8.1 Document revision ................................................................................................................. 19             |                                                                                                                                                   |
+| 1 | Life support policy............................................................................................................................ | Life support policy............................................................................................................................ |
+| - | - | - |
+| 2 | Features ........................................................................................................................................... 6 |  |
+| 3 | Order Codes ..................................................................................................................................... 8 |  |
+| 4 | Dimensions of the QSH8618 motors................................................................................................ 9 |  |
+| 5 | Leadwire configurations of the QSH8618 motors ......................................................................... 10 |  |
+| 5.1 | QSH8618-65-59-340 leadwire configuration ......................................................................... 10 |  |
+| 5.2 | QSH8618-80-55-460 leadwire configuration ......................................................................... 10 |  |
+| 5.3 | QSH8618-96-55-700 leadwire configuration ......................................................................... 10 |  |
+| 5.4 | QSH8618-118-60-870 leadwire configuration ....................................................................... 11 |  |
+| 5.5 | QSH8618-156-62-1280 leadwire configuration ..................................................................... 11 |  |
+| 6 | 12 |  |
+|  | Torque figures................................................................................................................................ |  |
+|  | 6.2 QSH8618-80-55-460............................................................................................................... 12 |  |
+|  | 6.3 QSH8618-96-55-700............................................................................................................... 13 |  |
+| 6.4 | QSH8618-118-60-870............................................................................................................. 13 |  |
+|  | 6.5 QSH8618-156-62-1280........................................................................................................... 14 |  |
+| 7 | Considerations for operation......................................................................................................... 15 |  |
+| 7.1 | Choosing the best fitting motor for an application................................................................ 15 |  |
+|  | 7.1.1 Determining the maximum torque required by your application................................. 15 |  |
+|  | Choosing the optimum current setting ......................................................................... 16 |  |
+|  | 7.2.1 |  |
+| 7.3 | 7.2.2 Choosing the standby current ....................................................................................... 16 |  |
+|  | Motor Driver Supply Voltage.................................................................................................. 16 |  |
+|  | 7.3.1 Determining if the given driver voltage is sufficient ..................................................... 17 |  |
+| 7.4 | Back EMF (BEMF).................................................................................................................... 17 |  |
+| 7.5 | Choosing the Commutation Scheme...................................................................................... 18 |  |
+|  | 7.5.1 Fullstepping ................................................................................................................... 19 |  |
+|  | Revision history.............................................................................................................................. 19 |  |
+| 8 | 8.1 Document revision ................................................................................................................. 19 |  |
 
 ## 1 Life support policy
 
@@ -107,54 +107,54 @@ These four phase hybrid stepper motors are optimized for microstepping and give 
 - 4 wire connection
 - CE approved
 
-| Specifications                                | Units   | QSH8618     | QSH8618     | QSH8618     | QSH8618    | QSH8618     | QSH8618       |
-|-----------------------------------------------|---------|-------------|-------------|-------------|------------|-------------|---------------|
-| Specifications                                | Units   | -65-59- 340 | -65-59- 340 | -80-55- 460 | -96-55-700 | -118-60-870 | -156-62- 1280 |
-| Wiring                                        |         | PAR         | SER         |             |            |             |               |
-| Rated Voltage                                 | V       | 1.65        | 3.42        | 2.3         | 2.56       | 2.7         | 3.5           |
-| Rated Phase Current (nominal)                 | A       | 5.9         | 3           | 5.5         | 5.5        | 6           | 6.2           |
-| Phase Resistance at 20°C                      | Ω       | 0.28        | 1.14        | 0.42        | 0.45       | 0.45        | 0.75          |
-| Phase Inductance (typ.)                       | mH      | 1.7         | 6.8         | 3.5         | 4.5        | 5.1         | 9             |
-| Holding Torque (typ.)                         | Nm      | 3.4         | 3.4         | 4.6         | 7.0        | 8.7         | 12.8          |
-| Detent Torque                                 | Nm      | 0.078       | 0.078       | 0.117       |            | 0.235       | 0.353         |
-| Rotor Inertia                                 | gcm 2   | 1000        | 1000        | 1400        | 2700       | 2700        | 4000          |
-| Weight (Mass)                                 | Kg      | 1.7         | 1.7         | 2.3         | 2.8        | 3.8         | 5.4           |
-| Insulation Class                              |         | B           | B           | B           | B          | B           | B             |
-| Insulation Resistance                         | Ω       | 100M        | 100M        | 100M        | 100M       | 100M        | 100M          |
-| Dialectic Strength (for one minute)           | VAC     | 500         | 500         | 500         | 500        | 500         | 500           |
-| Connection Wires                              | N°      | 8           | 8           | 4           | 4          | 4           | 4             |
-| Max applicable Voltage                        | V       | 100         | 100         | 140         | 140        | 140         | 160           |
-| Step Angle                                    | °       | 1.8         | 1.8         | 1.8         | 1.8        | 1.8         | 1.8           |
-| Step angle Accuracy                           | %       | 5           | 5           | 5           | 5          | 5           | 5             |
-| Flange Size (max.)                            | mm      | 85.85       | 85.85       | 85.85       | 85.85      | 85.85       | 85.85         |
-| Motor Length (max.)                           | mm      | 65.0        | 65.0        | 80.0        | 96         | 118.0       | 156.0         |
-| Axis Diameter                                 | mm      | 12.0        | 12.0        | 12.7        | 12.7       | 12.7        | 15.875        |
-| Axis Length (visible part, typ.)              | mm      | 31.75       | 31.75       | 31.75       | 31.75      | 24.0        | 24.0          |
-| Axis D-cut (1.1mm depth)                      | mm      | -           | -           | 25.0        | 25.0       | (25.0)      | (25.0)        |
-| Shaft Radial Play (450g load)                 | mm      | 0.02        | 0.02        | 0.02        | 0.02       | 0.02        | 0.02          |
-| Shaft Axial Play (450g load)                  | mm      | 0.08        | 0.08        | 0.08        | 0.08       | 0.08        | 0.08          |
-| Maximum Radial Force (20 mmfrom front flange) | N       | 220         | 220         | 220         | 220        | 220         | 220           |
+| Specifications | Units | QSH8618 | QSH8618 | QSH8618 | QSH8618 | QSH8618 | QSH8618 |
+| - | - | - | - | - | - | - | - |
+| Specifications | Units | -65-59- 340 | -65-59- 340 | -80-55- 460 | -96-55-700 | -118-60-870 | -156-62- 1280 |
+| Wiring |  | PAR | SER |  |  |  |  |
+| Rated Voltage | V | 1.65 | 3.42 | 2.3 | 2.56 | 2.7 | 3.5 |
+| Rated Phase Current (nominal) | A | 5.9 | 3 | 5.5 | 5.5 | 6 | 6.2 |
+| Phase Resistance at 20°C | Ω | 0.28 | 1.14 | 0.42 | 0.45 | 0.45 | 0.75 |
+| Phase Inductance (typ.) | mH | 1.7 | 6.8 | 3.5 | 4.5 | 5.1 | 9 |
+| Holding Torque (typ.) | Nm | 3.4 | 3.4 | 4.6 | 7.0 | 8.7 | 12.8 |
+| Detent Torque | Nm | 0.078 | 0.078 | 0.117 |  | 0.235 | 0.353 |
+| Rotor Inertia | gcm 2 | 1000 | 1000 | 1400 | 2700 | 2700 | 4000 |
+| Weight (Mass) | Kg | 1.7 | 1.7 | 2.3 | 2.8 | 3.8 | 5.4 |
+| Insulation Class |  | B | B | B | B | B | B |
+| Insulation Resistance | Ω | 100M | 100M | 100M | 100M | 100M | 100M |
+| Dialectic Strength (for one minute) | VAC | 500 | 500 | 500 | 500 | 500 | 500 |
+| Connection Wires | N° | 8 | 8 | 4 | 4 | 4 | 4 |
+| Max applicable Voltage | V | 100 | 100 | 140 | 140 | 140 | 160 |
+| Step Angle | ° | 1.8 | 1.8 | 1.8 | 1.8 | 1.8 | 1.8 |
+| Step angle Accuracy | % | 5 | 5 | 5 | 5 | 5 | 5 |
+| Flange Size (max.) | mm | 85.85 | 85.85 | 85.85 | 85.85 | 85.85 | 85.85 |
+| Motor Length (max.) | mm | 65.0 | 65.0 | 80.0 | 96 | 118.0 | 156.0 |
+| Axis Diameter | mm | 12.0 | 12.0 | 12.7 | 12.7 | 12.7 | 15.875 |
+| Axis Length (visible part, typ.) | mm | 31.75 | 31.75 | 31.75 | 31.75 | 24.0 | 24.0 |
+| Axis D-cut (1.1mm depth) | mm | - | - | 25.0 | 25.0 | (25.0) | (25.0) |
+| Shaft Radial Play (450g load) | mm | 0.02 | 0.02 | 0.02 | 0.02 | 0.02 | 0.02 |
+| Shaft Axial Play (450g load) | mm | 0.08 | 0.08 | 0.08 | 0.08 | 0.08 | 0.08 |
+| Maximum Radial Force (20 mmfrom front flange) | N | 220 | 220 | 220 | 220 | 220 | 220 |
 
 Table 2.1: Motor technical data
 
-| Maximum Axial Force                   | N   | 60       | 60       | 60       | 60       | 60       |
-|---------------------------------------|-----|----------|----------|----------|----------|----------|
-| Ambient Temperature                   | °C  | - 20…+50 | - 20…+50 | - 20…+50 | - 20…+50 | - 20…+50 |
-| Temp Rise (rated current, 2 phase on) | °C  | max. 80  | max. 80  | max. 80  | max. 80  | max. 80  |
-| Winding Thermal Time Constant         | min |          |          | 58       |          | 60       |
-| Surface Thermal Time Constant         | min |          |          | 64       |          | 60       |
+| Maximum Axial Force | N | 60 | 60 | 60 | 60 | 60 |
+| - | - | - | - | - | - | - |
+| Ambient Temperature | °C | - 20…+50 | - 20…+50 | - 20…+50 | - 20…+50 | - 20…+50 |
+| Temp Rise (rated current, 2 phase on) | °C | max. 80 | max. 80 | max. 80 | max. 80 | max. 80 |
+| Winding Thermal Time Constant | min |  |  | 58 |  | 60 |
+| Surface Thermal Time Constant | min |  |  | 64 |  | 60 |
 
 ## 3 Order Codes
 
 Table 3.1: Order codes
 
-| Order code          | Description                                           | Dimensions (mm)       |
-|---------------------|-------------------------------------------------------|-----------------------|
-| QSH8618-65-59-340   | QMot stepper motor 86mm, 3.0A (SER)/5.9A (PAR), 3.4Nm | 85.85 x 85.85 x 65.0  |
-| QSH8618-80-55-460   | QMot stepper motor 86mm, 5.5A, 4.6Nm                  | 85.85 x 85.85 x 80.0  |
-| QSH8618-96-55-700   | QMot stepper motor 86mm, 5.5A, 7.0Nm                  | 85.85 x 85.85 x 96.0  |
-| QSH8618-118-60-870  | QMot stepper motor 86mm, 6.0A, 8.7Nm                  | 85.85 x 85.85 x 118.0 |
-| QSH8618-156-62-1280 | QMot stepper motor 86mm, 6.2A, 12.8Nm                 | 85.85 x 85.85 x 156.0 |
+| Order code | Description | Dimensions (mm) |
+| - | - | - |
+| QSH8618-65-59-340 | QMot stepper motor 86mm, 3.0A (SER)/5.9A (PAR), 3.4Nm | 85.85 x 85.85 x 65.0 |
+| QSH8618-80-55-460 | QMot stepper motor 86mm, 5.5A, 4.6Nm | 85.85 x 85.85 x 80.0 |
+| QSH8618-96-55-700 | QMot stepper motor 86mm, 5.5A, 7.0Nm | 85.85 x 85.85 x 96.0 |
+| QSH8618-118-60-870 | QMot stepper motor 86mm, 6.0A, 8.7Nm | 85.85 x 85.85 x 118.0 |
+| QSH8618-156-62-1280 | QMot stepper motor 86mm, 6.2A, 12.8Nm | 85.85 x 85.85 x 156.0 |
 
 ## 4 Dimensions of the QSH8618 motors
 
@@ -170,16 +170,16 @@ Figure 4.1: Dimensions of the QSH8618 motor family
 
 Table 5.1: QSH8618-65-59-340 leadwire configuration
 
-| Cable type   | Gauge        | Coil   | Function           | Length       |
-|--------------|--------------|--------|--------------------|--------------|
-| Red          | UL1430 AWG20 | A      | Motor coil A pin 1 | 300mm+/-10mm |
-| Yellow       | UL1430 AWG20 | A-     | Motor coil A pin 2 | 300mm+/-10mm |
-| Blue         | UL1430 AWG20 | C-     | Motor coil C pin 2 | 300mm+/-10mm |
-| Black        | UL1430 AWG20 | C      | Motor coil C pin 1 | 300mm+/-10mm |
-| White        | UL1430 AWG20 | B      | Motor coil B pin 1 | 300mm+/-10mm |
-| Orange       | UL1430 AWG20 | B-     | Motor coil B pin 2 | 300mm+/-10mm |
-| Brown        | UL1430 AWG20 | D-     | Motor coil D pin 2 | 300mm+/-10mm |
-| Green        | UL1430 AWG20 | D      | Motor coil D pin 1 | 300mm+/-10mm |
+| Cable type | Gauge | Coil | Function | Length |
+| - | - | - | - | - |
+| Red | UL1430 AWG20 | A | Motor coil A pin 1 | 300mm+/-10mm |
+| Yellow | UL1430 AWG20 | A- | Motor coil A pin 2 | 300mm+/-10mm |
+| Blue | UL1430 AWG20 | C- | Motor coil C pin 2 | 300mm+/-10mm |
+| Black | UL1430 AWG20 | C | Motor coil C pin 1 | 300mm+/-10mm |
+| White | UL1430 AWG20 | B | Motor coil B pin 1 | 300mm+/-10mm |
+| Orange | UL1430 AWG20 | B- | Motor coil B pin 2 | 300mm+/-10mm |
+| Brown | UL1430 AWG20 | D- | Motor coil D pin 2 | 300mm+/-10mm |
+| Green | UL1430 AWG20 | D | Motor coil D pin 1 | 300mm+/-10mm |
 
 ## Please note:
 
@@ -190,45 +190,45 @@ Table 5.1: QSH8618-65-59-340 leadwire configuration
 
 Table 5.2: QSH8618-80-55-460 leadwire configuration
 
-| Cable type   | Gauge        | Coil   | Function           | Length       |
-|--------------|--------------|--------|--------------------|--------------|
-| Red          | UL1430 AWG20 | A      | Motor coil A pin 1 | 300mm+/-10mm |
-| White        | UL1430 AWG20 | A-     | Motor coil A pin 2 | 300mm+/-10mm |
-| Yellow       | UL1430 AWG20 | B      | Motor coil B pin 1 | 300mm+/-10mm |
-| Green        | UL1430 AWG20 | B-     | Motor coil B pin 2 | 300mm+/-10mm |
+| Cable type | Gauge | Coil | Function | Length |
+| - | - | - | - | - |
+| Red | UL1430 AWG20 | A | Motor coil A pin 1 | 300mm+/-10mm |
+| White | UL1430 AWG20 | A- | Motor coil A pin 2 | 300mm+/-10mm |
+| Yellow | UL1430 AWG20 | B | Motor coil B pin 1 | 300mm+/-10mm |
+| Green | UL1430 AWG20 | B- | Motor coil B pin 2 | 300mm+/-10mm |
 
 ## 5.3 QSH8618-96-55-700 leadwire configuration
 
 Table 5.3: QSH8618-96-55-700 leadwire configuration
 
-| Cable type   | Gauge        | Coil   | Function           | Length       |
-|--------------|--------------|--------|--------------------|--------------|
-| Red          | UL1430 AWG20 | A      | Motor coil A pin 1 | 300mm+/-10mm |
-| White        | UL1430 AWG20 | A-     | Motor coil A pin 2 | 300mm+/-10mm |
-| Yellow       | UL1430 AWG20 | B      | Motor coil B pin 1 | 300mm+/-10mm |
-| Green        | UL1430 AWG20 | B-     | Motor coil B pin 2 | 300mm+/-10mm |
+| Cable type | Gauge | Coil | Function | Length |
+| - | - | - | - | - |
+| Red | UL1430 AWG20 | A | Motor coil A pin 1 | 300mm+/-10mm |
+| White | UL1430 AWG20 | A- | Motor coil A pin 2 | 300mm+/-10mm |
+| Yellow | UL1430 AWG20 | B | Motor coil B pin 1 | 300mm+/-10mm |
+| Green | UL1430 AWG20 | B- | Motor coil B pin 2 | 300mm+/-10mm |
 
 ## 5.4 QSH8618-118-60-870 leadwire configuration
 
 Table 5.4: QSH8618-118-60-870 leadwire configuration
 
-| Cable type   | Gauge        | Coil   | Function           | Length       |
-|--------------|--------------|--------|--------------------|--------------|
-| Red          | UL1430 AWG20 | A      | Motor coil A pin 1 | 300mm+/-10mm |
-| White        | UL1430 AWG20 | A-     | Motor coil A pin 2 | 300mm+/-10mm |
-| Yellow       | UL1430 AWG20 | B      | Motor coil B pin 1 | 300mm+/-10mm |
-| Green        | UL1430 AWG20 | B-     | Motor coil B pin 2 | 300mm+/-10mm |
+| Cable type | Gauge | Coil | Function | Length |
+| - | - | - | - | - |
+| Red | UL1430 AWG20 | A | Motor coil A pin 1 | 300mm+/-10mm |
+| White | UL1430 AWG20 | A- | Motor coil A pin 2 | 300mm+/-10mm |
+| Yellow | UL1430 AWG20 | B | Motor coil B pin 1 | 300mm+/-10mm |
+| Green | UL1430 AWG20 | B- | Motor coil B pin 2 | 300mm+/-10mm |
 
 ## 5.5 QSH8618-156-62-1280 leadwire configuration
 
 Table 5.5: QSH8618-156-62-1280 leadwire configuration
 
-| Cable type   | Gauge        | Coil   | Function           | Length       |
-|--------------|--------------|--------|--------------------|--------------|
-| Red          | UL1430 AWG20 | A      | Motor coil A pin 1 | 300mm+/-10mm |
-| White        | UL1430 AWG20 | A-     | Motor coil A pin 2 | 300mm+/-10mm |
-| Yellow       | UL1430 AWG20 | B      | Motor coil B pin 1 | 300mm+/-10mm |
-| Green        | UL1430 AWG20 | B-     | Motor coil B pin 2 | 300mm+/-10mm |
+| Cable type | Gauge | Coil | Function | Length |
+| - | - | - | - | - |
+| Red | UL1430 AWG20 | A | Motor coil A pin 1 | 300mm+/-10mm |
+| White | UL1430 AWG20 | A- | Motor coil A pin 2 | 300mm+/-10mm |
+| Yellow | UL1430 AWG20 | B | Motor coil B pin 1 | 300mm+/-10mm |
+| Green | UL1430 AWG20 | B- | Motor coil B pin 2 | 300mm+/-10mm |
 
 ## 6 Torque figures
 
@@ -290,21 +290,21 @@ Just try a motor with a torque 3050% above the application's maximum requirement
 
 Basically, the motor torque is proportional to the motor current, as long as the current stays at a reasonable level. At the same time, the power consumption of the motor (and driver) is proportional to the square of the motor current. Optimally, the motor should be chosen to bring the required performance at the rated motor current. For a short time, the motor current may be raised above this level in order to get increased torque, but care has to be taken in order not to exceed the maximum coil temperature of 130°C respectively a continuous motor operation temperature of 90°C.
 
-| Percentage of rated current   | Percentage of motor torque   | Percentage of static motor power dissipation   | Comment                                                                              |
-|-------------------------------|------------------------------|------------------------------------------------|--------------------------------------------------------------------------------------|
-| 150%                          | ≤150%                        | 225%                                           | Limit operation to a few seconds                                                     |
-| 125%                          | 125%                         | 156%                                           | Operation possible for a limited time                                                |
-| 100%                          | 100%                         | 100% = 2 * I RMS_RATED * R COIL                | Normal operation                                                                     |
-| 85%                           | 85%                          | 72%                                            | Normal operation                                                                     |
-| 75%                           | 75%                          | 56%                                            | Normal operation                                                                     |
-| 50%                           | 50%                          | 25%                                            | Reduced microstep exactness due to torque reducing in the magnitude of detent torque |
+| Percentage of rated current | Percentage of motor torque | Percentage of static motor power dissipation | Comment |
+| - | - | - | - |
+| 150% | ≤150% | 225% | Limit operation to a few seconds |
+| 125% | 125% | 156% | Operation possible for a limited time |
+| 100% | 100% | 100% = 2 * I RMS_RATED * R COIL | Normal operation |
+| 85% | 85% | 72% | Normal operation |
+| 75% | 75% | 56% | Normal operation |
+| 50% | 50% | 25% | Reduced microstep exactness due to torque reducing in the magnitude of detent torque |
 
 Table 7.1: Motor current settings
 
-| 38%   | 38%               | 14%   | - ' -                                                               |
-|-------|-------------------|-------|---------------------------------------------------------------------|
-| 25%   | 25%               | 6%    | - ' -                                                               |
-| 0%    | see detent torque | 0%    | Motor might loose position if the application's friction is too low |
+| 38% | 38% | 14% | - ' - |
+| - | - | - | - |
+| 25% | 25% | 6% | - ' - |
+| 0% | see detent torque | 0% | Motor might loose position if the application's friction is too low |
 
 ## 7.2.1 Choosing the optimum current setting
 
@@ -334,11 +334,11 @@ UCOIL\_NOM = I RMS\_RATED * RCOIL
 
 Table 7.2: Driver supply voltage considerations
 
-| Parameter                           | Value                                  | Comment                                                                                                                                                                                                       |
-|-------------------------------------|----------------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Minimum driver supply voltage       | 2 * U COIL_NOM                         | Very limited motor velocity. Only slow movement without torque reduction. Chopper noise might become audible.                                                                                                 |
-| Optimum driver supply voltage       | ≥ 4 * U COIL_NOM and ≤ 22 * U COIL_NOM | Choose the best fitting voltage in this range using the motor torque curve and the driver data. You can scale the torque curve proportionally to the actual driver supply voltage.                            |
-| Maximum rated driver supply voltage | 25 * U COIL_NOM                        | When exceeding this value, the magnetic switching losses in the motor reach a relevant magnitude and the motor might get too hot at nominal current. Thus there is no benefit in further raising the voltage. |
+| Parameter | Value | Comment |
+| - | - | - |
+| Minimum driver supply voltage | 2 * U COIL_NOM | Very limited motor velocity. Only slow movement without torque reduction. Chopper noise might become audible. |
+| Optimum driver supply voltage | ≥ 4 * U COIL_NOM and ≤ 22 * U COIL_NOM | Choose the best fitting voltage in this range using the motor torque curve and the driver data. You can scale the torque curve proportionally to the actual driver supply voltage. |
+| Maximum rated driver supply voltage | 25 * U COIL_NOM | When exceeding this value, the magnetic switching losses in the motor reach a relevant magnitude and the motor might get too hot at nominal current. Thus there is no benefit in further raising the voltage. |
 
 ## 7.3.1 Determining if the given driver voltage is sufficient
 
@@ -376,12 +376,12 @@ While the motor performance curves are depicted for fullstepping and halfsteppin
 
 Table 7.3: Comparing microstepping and fullstepping
 
-| Driver Scheme                                               | Resolution                                | Velocity range                                                            | Torque                                                                       | Comments                                                              |
-|-------------------------------------------------------------|-------------------------------------------|---------------------------------------------------------------------------|------------------------------------------------------------------------------|-----------------------------------------------------------------------|
-| Fullstepping                                                | 200 steps per rotation                    | Low to very high. Skip resonance areas in low to medium velocity range.   | Full torque if dam- pener used, otherwise reduced torque in re- sonance area | Audible noise especially at low velocities                            |
-| Halfstepping                                                | 200 steps per rotation * 2                | Low to very high. Skip resonance areas in low to me- dium velocity range. | Full torque if dam- pener used, otherwise reduced torque in re- sonance area | Audible noise especially at low velocities                            |
-| Microstepping                                               | 200 * (number of microsteps) per rotation | Low to high.                                                              | Reduced torque at very high velocity                                         | Low noise, smooth motor behavior                                      |
-| Mixed: Micro- stepping and fullstepping for high velocities | 200 * (number of microsteps) per rotation | Low to very high.                                                         | Full torque                                                                  | At high velocities, there is no audible difference for full- stepping |
+| Driver Scheme | Resolution | Velocity range | Torque | Comments |
+| - | - | - | - | - |
+| Fullstepping | 200 steps per rotation | Low to very high. Skip resonance areas in low to medium velocity range. | Full torque if dam- pener used, otherwise reduced torque in re- sonance area | Audible noise especially at low velocities |
+| Halfstepping | 200 steps per rotation * 2 | Low to very high. Skip resonance areas in low to me- dium velocity range. | Full torque if dam- pener used, otherwise reduced torque in re- sonance area | Audible noise especially at low velocities |
+| Microstepping | 200 * (number of microsteps) per rotation | Low to high. | Reduced torque at very high velocity | Low noise, smooth motor behavior |
+| Mixed: Micro- stepping and fullstepping for high velocities | 200 * (number of microsteps) per rotation | Low to very high. | Full torque | At high velocities, there is no audible difference for full- stepping |
 
 Microstepping gives the best performance for most applications and can be considered as state-ofthe art. However, fullstepping allows some ten percent higher motor velocities, when compared to microstepping. A combination of microstepping at low and medium velocities and fullstepping at high velocities gives best performance at all velocities and is most universal. Most Trinamic driver modules support all three modes.
 
@@ -401,14 +401,14 @@ A resonance dampener might be required, if the resonance frequencies cannot be s
 
 Table 8.1: Document revision
 
-|   Version | Date            | Author   | Description                                                                    |
-|-----------|-----------------|----------|--------------------------------------------------------------------------------|
-|      1    | Initial Version | GE       | Initial version                                                                |
-|      1.01 | 2008-MAR-20     | GE       | Picture of motor has been added                                                |
-|      1.02 | 2008-APR-01     | GE       | Max. operating voltage added                                                   |
-|      1.03 | 2009-MAY-15     | SD       | QSH8618-96-55-700 added, dimension drawings renewed, minor changes             |
-|      1.04 | 2010-OCT-12     | SD       | Minor changes                                                                  |
-|      1.05 | 2010-OCT-25     | SD       | QSH8618-65-59-340 leadwire configuration corrected.                            |
-|      1.06 | 2011-MAR-18     | SD       | Dimensions corrected and updated                                               |
-|      1.07 | 2019-DEC-11     | SK       | Motor drawings updated.                                                        |
-|      1.08 | 2020-AUG-13     | SK       | Motor cable length information added. Thermal time constant information added. |
+| Version | Date | Author | Description |
+| - | - | - | - |
+| 1 | Initial Version | GE | Initial version |
+| 1.01 | 2008-MAR-20 | GE | Picture of motor has been added |
+| 1.02 | 2008-APR-01 | GE | Max. operating voltage added |
+| 1.03 | 2009-MAY-15 | SD | QSH8618-96-55-700 added, dimension drawings renewed, minor changes |
+| 1.04 | 2010-OCT-12 | SD | Minor changes |
+| 1.05 | 2010-OCT-25 | SD | QSH8618-65-59-340 leadwire configuration corrected. |
+| 1.06 | 2011-MAR-18 | SD | Dimensions corrected and updated |
+| 1.07 | 2019-DEC-11 | SK | Motor drawings updated. |
+| 1.08 | 2020-AUG-13 | SK | Motor cable length information added. Thermal time constant information added. |

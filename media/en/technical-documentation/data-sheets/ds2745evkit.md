@@ -66,8 +66,8 @@ User Memory
 
 ## ORDERING INFORMATION
 
-| PART         | TYPE   |
-|--------------|--------|
+| PART | TYPE |
+| - | - |
 | DS2745EVKIT+ | EV Kit |
 
 Windows XP is a registered trademark of Microsoft Corp.
@@ -204,6 +204,6 @@ for  easy  import  into  a  spreadsheet.  The  most  recent  50  samples  are  d
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                          | PAGES CHANGED   |
-|-----------------|------------------------------------------------------|-----------------|
-| 11/09           | Changed the part number from DS2745K to DS2745EVKIT. | All             |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 11/09 | Changed the part number from DS2745K to DS2745EVKIT. | All |

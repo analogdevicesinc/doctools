@@ -19,21 +19,21 @@ Order the MAX1662EVKIT if you already have an SMBus interface.
 
 ## MAX1662EVKIT \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION      |   QTY | DESCRIPTION                                                    |
-|------------------|-------|----------------------------------------------------------------|
-| C1, C2, C3       |     0 | Not installed                                                  |
-| C4               |     1 | 0.1µF ceramic capacitor                                        |
-| J1               |     1 | 2 x 10 right-angle female receptacle                           |
-| JU1              |     1 | 3-pin jumper                                                   |
-| LED1, LED2, LED3 |     3 | Red light-emitting diodes                                      |
-| R1, R4, R7       |     3 | 10k Ω , 5% resistors                                           |
-| R2, R5, R8       |     3 | 200k Ω , 5% resistors                                          |
-| R10              |     1 | 100 Ω , 5% resistor                                            |
-| R3, R6, R9       |     3 | 1k Ω , 5% resistors                                            |
-| P1, P2, P3       |     3 | Logic-level, P-channel MOSFETs International Rectifier IRF7406 |
-| SW1              |     1 | Slide switch                                                   |
-| U1               |     1 | Maxim MAX1662EUB                                               |
-| None             |     1 | 3 1/2" software disk 'MAX1662 Evaluation Kit'                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 0 | Not installed |
+| C4 | 1 | 0.1µF ceramic capacitor |
+| J1 | 1 | 2 x 10 right-angle female receptacle |
+| JU1 | 1 | 3-pin jumper |
+| LED1, LED2, LED3 | 3 | Red light-emitting diodes |
+| R1, R4, R7 | 3 | 10k Ω , 5% resistors |
+| R2, R5, R8 | 3 | 200k Ω , 5% resistors |
+| R10 | 1 | 100 Ω , 5% resistor |
+| R3, R6, R9 | 3 | 1k Ω , 5% resistors |
+| P1, P2, P3 | 3 | Logic-level, P-channel MOSFETs International Rectifier IRF7406 |
+| SW1 | 1 | Slide switch |
+| U1 | 1 | Maxim MAX1662EUB |
+| None | 1 | 3 1/2" software disk 'MAX1662 Evaluation Kit' |
 
 SMBus is a trademark of Intel Corp. Windows is a trademark of Microsoft Corp.
 
@@ -50,24 +50,24 @@ Features
 
 ## Ordering Information
 
-| PART         | INTERFACE TYPE   | IC PACKAGE   |
-|--------------|------------------|--------------|
-| MAX1662EVKIT | User-Supplied    | 10 µMAX      |
-| MAX1662EVSYS | Windows Software | 10 µMAX      |
+| PART | INTERFACE TYPE | IC PACKAGE |
+| - | - | - |
+| MAX1662EVKIT | User-Supplied | 10 µMAX |
+| MAX1662EVSYS | Windows Software | 10 µMAX |
 
 Note:  The MAX1662 software can be used only with the complete evaluation system MAX1662EVSYS, which includes the MAXSMBUS interface board and the MAX1662EVKIT.
 
 ## MAX1662EVSYS \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION   |
-|---------------|-------|---------------|
-| None          |     1 | MAX1662EVKIT  |
-| None          |     1 | MAXSMBUS      |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| None | 1 | MAX1662EVKIT |
+| None | 1 | MAXSMBUS |
 
 ## Component Suppliers
 
-| SUPPLIER*               | PHONE          | FAX            |
-|-------------------------|----------------|----------------|
+| SUPPLIER* | PHONE | FAX |
+| - | - | - |
 | International Rectifier | (310) 322-3331 | (310) 322-3332 |
 
 1
@@ -157,30 +157,30 @@ The 3-pin header JU1 controls the address (pin 6) on the IC (Table 1).
 
 ## Table 1.  JU1 Shunt Settings for SMBus Address
 
-| JUMPER   | STATE   | ADDRESS   | ADDRESS   | ADDRESS   |
-|----------|---------|-----------|-----------|-----------|
-| JUMPER   | STATE   | MAX1661   | MAX1662   | MAX1663   |
-| JU1      | GND     | 0100000   | 0100001   | 0100010   |
-| JU1      | Open    | 0111100   | 0111101   | 0111110   |
-| JU1      | VCC     | 1001000   | 1001001   | 1001010   |
+| JUMPER | STATE | ADDRESS | ADDRESS | ADDRESS |
+| - | - | - | - | - |
+| JUMPER | STATE | MAX1661 | MAX1662 | MAX1663 |
+| JU1 | GND | 0100000 | 0100001 | 0100010 |
+| JU1 | Open | 0111100 | 0111101 | 0111110 |
+| JU1 | VCC | 1001000 | 1001001 | 1001010 |
 
 Note:  When changing JU1's setting, move switch SW1 off, then on. Also note that the MAX1662 reads the address select pin at device power-up only.
 
 ## Table 2.  External Load Configuration
 
-| I/O   | MOSFET   | CONNECT LOAD TO PADS   | CUT TRACE   |
-|-------|----------|------------------------|-------------|
-| I/O1  | P1       | D1-GND                 | JU4         |
-| I/O2  | P2       | D2-GND                 | JU7         |
-| I/O3  | P3       | D3-GND                 | JU10        |
+| I/O | MOSFET | CONNECT LOAD TO PADS | CUT TRACE |
+| - | - | - | - |
+| I/O1 | P1 | D1-GND | JU4 |
+| I/O2 | P2 | D2-GND | JU7 |
+| I/O3 | P3 | D3-GND | JU10 |
 
 Table 3.  External Power Supply Configuration
 
-| I/O   | MOSFET   | APPLY VOLTAGE TO PADS   | CUT TRACE   |
-|-------|----------|-------------------------|-------------|
-| I/O1  | P1       | S1-GND                  | JU3         |
-| I/O2  | P2       | S2-GND                  | JU6         |
-| I/O3  | P3       | S3-GND                  | JU9         |
+| I/O | MOSFET | APPLY VOLTAGE TO PADS | CUT TRACE |
+| - | - | - | - |
+| I/O1 | P1 | S1-GND | JU3 |
+| I/O2 | P2 | S2-GND | JU6 |
+| I/O3 | P3 | S3-GND | JU9 |
 
 ## Driving an External Load
 
@@ -208,29 +208,29 @@ The MAX1662 EV kit can switch 28V if a voltage divider is  used to prevent the g
 
 Table 4.  Jumper Function Table
 
-| JUMPER                     | STATE                   | FUNCTION                            |
-|----------------------------|-------------------------|-------------------------------------|
-| JU1                        | 1-2*                    | Address pin connected to V CC .     |
-| JU1                        | 2-3                     | Address pin connected to GND.       |
-| JU1                        | Open                    | Address pin floating.               |
-| JU2                        | Open                    | Configure for GPIO.                 |
-| JU2                        | Closed (Default Trace)* | Use supplied MOSFET.                |
-| JU3                        | Open                    | Use a higher voltage on the MOSFET. |
-| JU3                        | Closed (Default Trace)* | Drive MOSFET with the boards 5V.    |
-| JU4                        | Open                    | Drive an external load.             |
-| JU4                        | Closed (Default Trace)* | Use LED1.                           |
-| JU5                        | Open                    | Configure for GPIO.                 |
-| JU5                        | Closed (Default Trace)* | Use supplied MOSFET.                |
-| JU6                        | Open                    | Use a higher voltage on the MOSFET. |
-| JU6                        | Closed (Default Trace)* | Drive MOSFET with the boards 5V.    |
-| JU7                        | Open                    | Drive an external load.             |
-| JU7                        | Closed (Default Trace)* | Use LED2.                           |
-| JU8                        | Open                    | Configure for GPIO.                 |
-| JU8                        | Closed (Default Trace)* | Use supplied MOSFET.                |
-| JU9                        | Open                    | Use a higher voltage on the MOSFET. |
-| JU9                        | Closed (Default Trace)* | Drive MOSFET with the boards 5V.    |
-| default jumper state. JU10 | Open                    | Drive an external load.             |
-| default jumper state. JU10 | Closed (Default Trace)* | Use LED3.                           |
+| JUMPER | STATE | FUNCTION |
+| - | - | - |
+| JU1 | 1-2* | Address pin connected to V CC . |
+| JU1 | 2-3 | Address pin connected to GND. |
+| JU1 | Open | Address pin floating. |
+| JU2 | Open | Configure for GPIO. |
+| JU2 | Closed (Default Trace)* | Use supplied MOSFET. |
+| JU3 | Open | Use a higher voltage on the MOSFET. |
+| JU3 | Closed (Default Trace)* | Drive MOSFET with the boards 5V. |
+| JU4 | Open | Drive an external load. |
+| JU4 | Closed (Default Trace)* | Use LED1. |
+| JU5 | Open | Configure for GPIO. |
+| JU5 | Closed (Default Trace)* | Use supplied MOSFET. |
+| JU6 | Open | Use a higher voltage on the MOSFET. |
+| JU6 | Closed (Default Trace)* | Drive MOSFET with the boards 5V. |
+| JU7 | Open | Drive an external load. |
+| JU7 | Closed (Default Trace)* | Use LED2. |
+| JU8 | Open | Configure for GPIO. |
+| JU8 | Closed (Default Trace)* | Use supplied MOSFET. |
+| JU9 | Open | Use a higher voltage on the MOSFET. |
+| JU9 | Closed (Default Trace)* | Drive MOSFET with the boards 5V. |
+| default jumper state. JU10 | Open | Drive an external load. |
+| default jumper state. JU10 | Closed (Default Trace)* | Use LED3. |
 
 *Indicates default jumper state.
 
@@ -298,27 +298,27 @@ MAXSMBus is an interface between an IBM-compatible PC  and  System  Management  
 
 ## Maxim SMBus Interface Board \_\_\_\_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ \_ Component List
 
-| DESIGNATION          |   QTY | DESCRIPTION                        |
-|----------------------|-------|------------------------------------|
-| C1, C2, C3           |     3 | 0.1µF ceramic capacitors           |
-| C4-C9                |     6 | 3.3µF, 25V tantalum capacitors     |
-| D1                   |     1 | 1N5235B zener diode, 6.8V          |
-| D2                   |     1 | 1N5229B zener diode, 4.3V          |
-| D3                   |     1 | 1N4148 small signal diode          |
-| J1                   |     1 | DB25 right angle plug              |
-| J2                   |     1 | Not installed                      |
-| P1                   |     1 | 2 x 10 right angle male header     |
-| R1, R2, R3, R10, R11 |     5 | 47k Ω , 5% resistors               |
-| R4-R7                |     4 | 4.7k Ω , 5% resistors              |
-| R8, R9               |     2 | 1k Ω , 5% resistors                |
-| U1                   |     1 | 74HC05 hex open-collector inverter |
-| U2                   |     1 | 74HC04 hex inverter                |
-| U3                   |     1 | 74HC08 quad AND gate               |
-| U4                   |     1 | 74HC74 dual D flip-flop            |
-| U5                   |     1 | +5V, 100mA regulator, LM78L05ACM   |
-| U6                   |     1 | MAX865EUA (8 µMAX)                 |
-| U7                   |     1 | MAX367CWN (18 SO)                  |
-| NONE                 |     1 | PC board                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C3 | 3 | 0.1µF ceramic capacitors |
+| C4-C9 | 6 | 3.3µF, 25V tantalum capacitors |
+| D1 | 1 | 1N5235B zener diode, 6.8V |
+| D2 | 1 | 1N5229B zener diode, 4.3V |
+| D3 | 1 | 1N4148 small signal diode |
+| J1 | 1 | DB25 right angle plug |
+| J2 | 1 | Not installed |
+| P1 | 1 | 2 x 10 right angle male header |
+| R1, R2, R3, R10, R11 | 5 | 47k Ω , 5% resistors |
+| R4-R7 | 4 | 4.7k Ω , 5% resistors |
+| R8, R9 | 2 | 1k Ω , 5% resistors |
+| U1 | 1 | 74HC05 hex open-collector inverter |
+| U2 | 1 | 74HC04 hex inverter |
+| U3 | 1 | 74HC08 quad AND gate |
+| U4 | 1 | 74HC74 dual D flip-flop |
+| U5 | 1 | +5V, 100mA regulator, LM78L05ACM |
+| U6 | 1 | MAX865EUA (8 µMAX) |
+| U7 | 1 | MAX367CWN (18 SO) |
+| NONE | 1 | PC board |
 
 SMBus is a trademark of Intel Corp.
 
@@ -332,8 +332,8 @@ SMBus is a trademark of Intel Corp.
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART     | BOARD TYPE                        |
-|----------|-----------------------------------|
+| PART | BOARD TYPE |
+| - | - |
 | MAXSMBus | Companion Board for SMBus EV Kits |
 
 ## \_\_\_MAXSMBus Functionality Check
@@ -374,13 +374,13 @@ Flip-flop U4A detects the start condition (falling edge of SMBDATA when SMBCLK i
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Troubleshooting Guide
 
-| SYMPTOMS                       | CAUSE                                                              | SOLUTION                                                                                                                                                                                                                                                                                              |
-|--------------------------------|--------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Can't Find the Interface Board | Board not connected to parallel printer port                       | Verify that the cable is a 25-pin parallel port I/O extension cable with a plug on one end and a socket on the other end. Verify that the cable is connected to a printer port, not a floppy disk, SCSI, or serial communications port.                                                               |
-| Clock or Data Stuck Low        | Board is connected to cor- rect port, but SMBus is not functioning | Check power connections on the interface board. Check clock and data signal connections. Try operating the interface board without the companion Maxim evaluation kit-this should cause the address-not-acknowledged symptom described below.                                                         |
-| Address Not Acknowledged       | SMBus is OK, but no response at expected SMBus address             | Verify that the companion board is connected to the MAXSMBus interface board. Verify that the companion board is powered. If the companion offers a choice of addresses, confirm that the soft- ware and hardware addresses match. Some devices only read the address select pins at device power-up. |
-| Erratic Operation              | Conflict with local printer driver                                 | Disable print manager in Windows printer control panel. Disable printer driver.                                                                                                                                                                                                                       |
-| Erratic Operation              | Operating system conflict                                          | 1) Use computer with commercially available BIOS. 2) Make a bootable floppy disk, remove unnecessary device dri- vers from A:config.sys, and boot system from floppy.                                                                                                                                 |
+| SYMPTOMS | CAUSE | SOLUTION |
+| - | - | - |
+| Can't Find the Interface Board | Board not connected to parallel printer port | Verify that the cable is a 25-pin parallel port I/O extension cable with a plug on one end and a socket on the other end. Verify that the cable is connected to a printer port, not a floppy disk, SCSI, or serial communications port. |
+| Clock or Data Stuck Low | Board is connected to cor- rect port, but SMBus is not functioning | Check power connections on the interface board. Check clock and data signal connections. Try operating the interface board without the companion Maxim evaluation kit-this should cause the address-not-acknowledged symptom described below. |
+| Address Not Acknowledged | SMBus is OK, but no response at expected SMBus address | Verify that the companion board is connected to the MAXSMBus interface board. Verify that the companion board is powered. If the companion offers a choice of addresses, confirm that the soft- ware and hardware addresses match. Some devices only read the address select pins at device power-up. |
+| Erratic Operation | Conflict with local printer driver | Disable print manager in Windows printer control panel. Disable printer driver. |
+| Erratic Operation | Operating system conflict | 1) Use computer with commercially available BIOS. 2) Make a bootable floppy disk, remove unnecessary device dri- vers from A:config.sys, and boot system from floppy. |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -388,26 +388,26 @@ Flip-flop U4A detects the start condition (falling edge of SMBDATA when SMBCLK i
 
 Table 1.  DB25 Connector Signals
 
-| PIN   | NAME              | FUNCTION                                                                                                                                                |
-|-------|-------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1     | SPARE OUTPUT A    | Spare output                                                                                                                                            |
-| 2     | SMBCLK _ - OUT    | When high, drives SMBCLK signal low                                                                                                                     |
-| 3     | SMBDATA _ - OUT   | When high, drives SMBDATA signal low                                                                                                                    |
-| 4     | SMBUS_OUT         | When high, drives SMBSUS signal low                                                                                                                     |
-| 5     | LOOPBACK          | Loopback connection for port verification                                                                                                               |
-| 6     | MASK _ - ALERT1   | When high, allows ALERT1 to trigger INT low                                                                                                             |
-| 7     | MASK _ - ALERT2   | When high, allows ALERT2 to trigger INT low                                                                                                             |
-| 8     | MASK _ - START    | When high, allows a start condition to trigger INT low                                                                                                  |
-| 9     | CAPTURE_ENABLE    | When high, enables slave / bus monitor circuitry. This circuit waits until SMBCLK is pulled low, and then it holds SMBCLK until the software resets it. |
-| 10    | INT               | Active low interrupt input                                                                                                                              |
-| 11    | SMBDATA _ - IN    | When high, indicates that SMBDATA is low                                                                                                                |
-| 12    | SMBCLK _ - IN     | When high, indicates that SMBCLK is low                                                                                                                 |
-| 13    | LOOPBACK          | Loopback connection for port verification                                                                                                               |
-| 14    | SPARE OUTPUT B    | Spare output                                                                                                                                            |
-| 15    | HOLDING _ - CLOCK | When low, indicates that interface board is holding SMBCLK low                                                                                          |
-| 16    | UNUSED            | Not used                                                                                                                                                |
-| 17    | UNUSED            | Not used                                                                                                                                                |
-| 18-25 | GND               | Signal ground return                                                                                                                                    |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | SPARE OUTPUT A | Spare output |
+| 2 | SMBCLK _ - OUT | When high, drives SMBCLK signal low |
+| 3 | SMBDATA _ - OUT | When high, drives SMBDATA signal low |
+| 4 | SMBUS_OUT | When high, drives SMBSUS signal low |
+| 5 | LOOPBACK | Loopback connection for port verification |
+| 6 | MASK _ - ALERT1 | When high, allows ALERT1 to trigger INT low |
+| 7 | MASK _ - ALERT2 | When high, allows ALERT2 to trigger INT low |
+| 8 | MASK _ - START | When high, allows a start condition to trigger INT low |
+| 9 | CAPTURE_ENABLE | When high, enables slave / bus monitor circuitry. This circuit waits until SMBCLK is pulled low, and then it holds SMBCLK until the software resets it. |
+| 10 | INT | Active low interrupt input |
+| 11 | SMBDATA _ - IN | When high, indicates that SMBDATA is low |
+| 12 | SMBCLK _ - IN | When high, indicates that SMBCLK is low |
+| 13 | LOOPBACK | Loopback connection for port verification |
+| 14 | SPARE OUTPUT B | Spare output |
+| 15 | HOLDING _ - CLOCK | When low, indicates that interface board is holding SMBCLK low |
+| 16 | UNUSED | Not used |
+| 17 | UNUSED | Not used |
+| 18-25 | GND | Signal ground return |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -417,28 +417,28 @@ Table 1.  DB25 Connector Signals
 
 Table 2.  Right-Angle Header P1 Signals
 
-|   PIN | NAME           | FUNCTION                                                                |
-|-------|----------------|-------------------------------------------------------------------------|
-|     1 | DUT +5V        | +5V at 20mA power supply to Maxim companion board                       |
-|     2 | GND            | Signal ground return                                                    |
-|     3 | DUT SDA        | SMBDATA interface signal                                                |
-|     4 | GND            | Signal ground return                                                    |
-|     5 | GND            | Signal ground return                                                    |
-|     6 | GND            | Signal ground return                                                    |
-|     7 | DUT SCL        | SMBCLK interface signal                                                 |
-|     8 | GND            | Signal ground return                                                    |
-|     9 | DUTSMBSUS      | SMBSUS interface signal                                                 |
-|    10 | GND            | Signal ground return                                                    |
-|    11 | DUTSMBALERT    | Primary ALERT interface signal                                          |
-|    12 | GND            | Signal ground return                                                    |
-|    13 | DUTALERT2      | Secondary ALERT interface signal                                        |
-|    14 | GND            | Signal ground return                                                    |
-|    15 | SPARE OUTPUT A | Spare output from pin 1 of the DB25 connector                           |
-|    16 | GND            | Signal ground return                                                    |
-|    17 | SPARE OUTPUT B | Spare output from pin 14 of the DB25 connector                          |
-|    18 | GND            | Signal ground return                                                    |
-|    19 | GND            | Signal ground return                                                    |
-|    20 | RAW POWER      | Unregulated, unprotected power-supply input to MAXSMBus interface board |
+| PIN | NAME | FUNCTION |
+| - | - | - |
+| 1 | DUT +5V | +5V at 20mA power supply to Maxim companion board |
+| 2 | GND | Signal ground return |
+| 3 | DUT SDA | SMBDATA interface signal |
+| 4 | GND | Signal ground return |
+| 5 | GND | Signal ground return |
+| 6 | GND | Signal ground return |
+| 7 | DUT SCL | SMBCLK interface signal |
+| 8 | GND | Signal ground return |
+| 9 | DUTSMBSUS | SMBSUS interface signal |
+| 10 | GND | Signal ground return |
+| 11 | DUTSMBALERT | Primary ALERT interface signal |
+| 12 | GND | Signal ground return |
+| 13 | DUTALERT2 | Secondary ALERT interface signal |
+| 14 | GND | Signal ground return |
+| 15 | SPARE OUTPUT A | Spare output from pin 1 of the DB25 connector |
+| 16 | GND | Signal ground return |
+| 17 | SPARE OUTPUT B | Spare output from pin 14 of the DB25 connector |
+| 18 | GND | Signal ground return |
+| 19 | GND | Signal ground return |
+| 20 | RAW POWER | Unregulated, unprotected power-supply input to MAXSMBus interface board |
 
 Note: Odd-numbered pins are on the outer row. Even-numbered pins are on the inner row. All right-angle header signals pass through the MAX367 circuit protector, except 20.
 

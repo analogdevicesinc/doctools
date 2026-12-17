@@ -24,21 +24,21 @@ The device's I 2 C/2-wire and SPI K control bus are interfaced to the on-board M
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9880AEVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
 
 ## Component List
 
-| DESIGNATION                                                                         |   QTY | DESCRIPTION                                                                                        |
-|-------------------------------------------------------------------------------------|-------|----------------------------------------------------------------------------------------------------|
-| CLK, DATA                                                                           |     0 | Not installed, miniature test points                                                               |
-| C1-C9, C12- C17, C23-C26, C33, C43, C50, C53, C54, C67, C68, C71, C77-C86, C92, C93 |    39 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K                               |
-| C10                                                                                 |     1 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J225M Taiyo Yuden JMK105BJ225MV-F |
-| C11, C18                                                                            |     2 | 220 F F Q 20%, 4V tantalum capacitors (S case) Nichicon F950G227MSAAM1Q2                           |
-| C19, C20, C31, C32, C57                                                             |     5 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K                            |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| CLK, DATA | 0 | Not installed, miniature test points |
+| C1-C9, C12- C17, C23-C26, C33, C43, C50, C53, C54, C67, C68, C71, C77-C86, C92, C93 | 39 | 1 F F Q 10%, 10V X5R ceramic capacitors (0402) Murata GRM155R61A105K |
+| C10 | 1 | 2.2 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Murata GRM155R60J225M Taiyo Yuden JMK105BJ225MV-F |
+| C11, C18 | 2 | 220 F F Q 20%, 4V tantalum capacitors (S case) Nichicon F950G227MSAAM1Q2 |
+| C19, C20, C31, C32, C57 | 5 | 0.01 F F Q 10%, 25V X7R ceramic capacitors (0402) Murata GRM155R71E103K |
 
 Windows, Windows XP, and Windows Vista are registered
 
@@ -46,63 +46,63 @@ SPI is a trademark of Motorola, Inc. trademarks of Microsoft Corp.
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION                                                              |   QTY | DESCRIPTION                                                                                    |
-|--------------------------------------------------------------------------|-------|------------------------------------------------------------------------------------------------|
-| C21, C22, C27, C29, C35, C40, C42, C44-C47, C51, C55, C56, C69, C75, C76 |    17 | 0.1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K                        |
-| C28                                                                      |     1 | 4700pF Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K TDK C1608X7R1E473K        |
-| C30                                                                      |     1 | 0.47 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J474K TDK C1608X5R0J474K     |
-| C34, C36, C37, C41, C73, C74                                             |     6 | 8pF Q 0.5pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H8R0D Taiyo Yuden UMK105CH080DV |
-| C38, C58-C65, C87-C90                                                    |     0 | Not installed, ceramic capacitors (0402)                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C21, C22, C27, C29, C35, C40, C42, C44-C47, C51, C55, C56, C69, C75, C76 | 17 | 0.1 F F Q 10%, 6.3V X5R ceramic capacitors (0402) Murata GRM155R60J104K |
+| C28 | 1 | 4700pF Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E473K TDK C1608X7R1E473K |
+| C30 | 1 | 0.47 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Murata GRM188R60J474K TDK C1608X5R0J474K |
+| C34, C36, C37, C41, C73, C74 | 6 | 8pF Q 0.5pF, 50V C0G ceramic capacitors (0402) Murata GRM1555C1H8R0D Taiyo Yuden UMK105CH080DV |
+| C38, C58-C65, C87-C90 | 0 | Not installed, ceramic capacitors (0402) |
 
 ## MAX9880A Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION                                                   |   QTY | DESCRIPTION                                                                           |
-|---------------------------------------------------------------|-------|---------------------------------------------------------------------------------------|
-| C39                                                           |     1 | 33000pF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K                 |
-| C48, C49                                                      |     2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J TDK C1608C0G1H180J |
-| C52, C70, C91                                                 |     3 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0805) Murata GRM219R60J106K                |
-| C66, C72                                                      |     2 | 47 F F Q 20%, 6.3V tantalum capacitors (0805) AVX TLJR476M006R3200                    |
-| D1                                                            |     1 | Yellow LED (0603)                                                                     |
-| D2                                                            |     1 | Red LED (0603)                                                                        |
-| FB1, FB2                                                      |     2 | 0 I resistors (0603)                                                                  |
-| J1, J9                                                        |     2 | Phono jacks (side-entry PCB mount), white                                             |
-| J2, J8                                                        |     2 | Phono jacks (side-entry PCB mount), red                                               |
-| J3                                                            |     1 | 4-conductor, 3.5mm stereo headphone jack                                              |
-| J4                                                            |     1 | 3.5mm stereo headphone jack                                                           |
-| J5                                                            |     1 | Fiber optic transmitting module Toshiba TOTX147AL                                     |
-| J6                                                            |     1 | Fiber optic receiving module Toshiba TORX147L                                         |
-| J7, J10                                                       |     2 | Mini-USB type-B connectors                                                            |
-| JU1-JU11, JU14-JU18, JU21, JU22, JU24, JU25, JU26, JU28, JU29 |    23 | 2-pin headers, 0.1in centers                                                          |
-| JU12                                                          |     1 | 5-pin header, 0.1in centers                                                           |
-| JU13, JU19, JU27                                              |     3 | 3 x 4-pin headers, 0.1in centers                                                      |
-| JU20                                                          |     1 | 3 x 2-pin header, 0.1in centers                                                       |
-| JU23, JU30                                                    |     0 | Not installed, 3-pin headers, 0.1in centers                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C39 | 1 | 33000pF Q 10%, 16V X7R ceramic capacitor (0603) Murata GRM188R71C333K |
+| C48, C49 | 2 | 18pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H180J TDK C1608C0G1H180J |
+| C52, C70, C91 | 3 | 10 F F Q 10%, 6.3V X5R ceramic capacitors (0805) Murata GRM219R60J106K |
+| C66, C72 | 2 | 47 F F Q 20%, 6.3V tantalum capacitors (0805) AVX TLJR476M006R3200 |
+| D1 | 1 | Yellow LED (0603) |
+| D2 | 1 | Red LED (0603) |
+| FB1, FB2 | 2 | 0 I resistors (0603) |
+| J1, J9 | 2 | Phono jacks (side-entry PCB mount), white |
+| J2, J8 | 2 | Phono jacks (side-entry PCB mount), red |
+| J3 | 1 | 4-conductor, 3.5mm stereo headphone jack |
+| J4 | 1 | 3.5mm stereo headphone jack |
+| J5 | 1 | Fiber optic transmitting module Toshiba TOTX147AL |
+| J6 | 1 | Fiber optic receiving module Toshiba TORX147L |
+| J7, J10 | 2 | Mini-USB type-B connectors |
+| JU1-JU11, JU14-JU18, JU21, JU22, JU24, JU25, JU26, JU28, JU29 | 23 | 2-pin headers, 0.1in centers |
+| JU12 | 1 | 5-pin header, 0.1in centers |
+| JU13, JU19, JU27 | 3 | 3 x 4-pin headers, 0.1in centers |
+| JU20 | 1 | 3 x 2-pin header, 0.1in centers |
+| JU23, JU30 | 0 | Not installed, 3-pin headers, 0.1in centers |
 
-| DESIGNATION                |   QTY | DESCRIPTION                                                                   |
-|----------------------------|-------|-------------------------------------------------------------------------------|
-| L1                         |     1 | 47 F H inductor Murata LQH43MN470J03L                                         |
-| R1-R4, R27                 |     5 | 2.2k I Q 1% resistors (0402)                                                  |
-| R5, R6, R8, R28, R39       |     5 | 10k I Q 5% resistors (0402)                                                   |
-| R7, R15, R16, R29, R45-R48 |     0 | Not installed, resistors (0402)                                               |
-| R9-R14, R30- R33, R41-R44  |    14 | 0 I resistors (0402)                                                          |
-| R17                        |     1 | 402 I Q 1% resistor (0603)                                                    |
-| R18                        |     1 | 47k I Q 5% resistor (0603)                                                    |
-| R19, R20                   |     2 | 220 I Q 5% resistors (0603)                                                   |
-| R21, R22, R23              |     3 | 1.5k I Q 5% resistors (0603)                                                  |
-| R24, R25                   |     2 | 27 I Q 5% resistors (0603)                                                    |
-| R26                        |     1 | 470 I Q 5% resistor (0603)                                                    |
-| R34, R37                   |     2 | 1.5k I Q 5% resistors (0402)                                                  |
-| R35, R36                   |     2 | 22 I Q 5% resistors (0402)                                                    |
-| R38                        |     1 | 1M I Q 5% resistor (0402)                                                     |
-| TP1-TP5                    |     5 | Miniature test points                                                         |
-| U1                         |     1 | Audio codec (48 WLP) Maxim MAX9880AEWM+                                       |
-| U2, U3                     |     0 | Not installed, SPDM left-input Class D amplifiers (9 WLP)                     |
-| U4                         |     1 | Bidirectional 4-channel level translator (12 UCSP K ) Maxim MAX13042EEBC+     |
-| U5                         |     1 | Microcontroller (56 TQFN-EP) Maxim MAXQ2000-RBX+                              |
-| U6, U7                     |     2 | 3.3V low-noise linear regulators (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI) |
-| U8, U9                     |     2 | 1.8V low-noise linear regulators (5 SC70) Maxim MAX8510EXK18+ (Top Mark: AEA) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 47 F H inductor Murata LQH43MN470J03L |
+| R1-R4, R27 | 5 | 2.2k I Q 1% resistors (0402) |
+| R5, R6, R8, R28, R39 | 5 | 10k I Q 5% resistors (0402) |
+| R7, R15, R16, R29, R45-R48 | 0 | Not installed, resistors (0402) |
+| R9-R14, R30- R33, R41-R44 | 14 | 0 I resistors (0402) |
+| R17 | 1 | 402 I Q 1% resistor (0603) |
+| R18 | 1 | 47k I Q 5% resistor (0603) |
+| R19, R20 | 2 | 220 I Q 5% resistors (0603) |
+| R21, R22, R23 | 3 | 1.5k I Q 5% resistors (0603) |
+| R24, R25 | 2 | 27 I Q 5% resistors (0603) |
+| R26 | 1 | 470 I Q 5% resistor (0603) |
+| R34, R37 | 2 | 1.5k I Q 5% resistors (0402) |
+| R35, R36 | 2 | 22 I Q 5% resistors (0402) |
+| R38 | 1 | 1M I Q 5% resistor (0402) |
+| TP1-TP5 | 5 | Miniature test points |
+| U1 | 1 | Audio codec (48 WLP) Maxim MAX9880AEWM+ |
+| U2, U3 | 0 | Not installed, SPDM left-input Class D amplifiers (9 WLP) |
+| U4 | 1 | Bidirectional 4-channel level translator (12 UCSP K ) Maxim MAX13042EEBC+ |
+| U5 | 1 | Microcontroller (56 TQFN-EP) Maxim MAXQ2000-RBX+ |
+| U6, U7 | 2 | 3.3V low-noise linear regulators (5 SC70) Maxim MAX8511EXK33+ (Top Mark: AEI) |
+| U8, U9 | 2 | 1.8V low-noise linear regulators (5 SC70) Maxim MAX8510EXK18+ (Top Mark: AEA) |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -112,36 +112,36 @@ SPI is a trademark of Motorola, Inc. trademarks of Microsoft Corp.
 
 ## Component List (continued)
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                  |
-|---------------|-------|------------------------------------------------------------------------------|
-| U10           |     1 | 2.5V low-noise linear regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
-| U11           |     1 | Digital audio transceiver (28 SO) Cirrus CS8427-CSZ                          |
-| U12           |     1 | USB audio codec (32 QFP) Texas Instruments PCM2707PJT                        |
-| U13           |     1 | USB-to-UART converter (32 QFN) FTDI FT232BQ                                  |
-| U14           |     1 | EEPROM (8 SO) Atmel AT93C46EN-SH-B                                           |
-| U15, U16      |     2 | 1.8V digital microphones (6 LGA)                                             |
-| U17           |     1 | Logic-level translator (10-pin F MAX M ) Maxim MAX1840EUB+                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U10 | 1 | 2.5V low-noise linear regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
+| U11 | 1 | Digital audio transceiver (28 SO) Cirrus CS8427-CSZ |
+| U12 | 1 | USB audio codec (32 QFP) Texas Instruments PCM2707PJT |
+| U13 | 1 | USB-to-UART converter (32 QFN) FTDI FT232BQ |
+| U14 | 1 | EEPROM (8 SO) Atmel AT93C46EN-SH-B |
+| U15, U16 | 2 | 1.8V digital microphones (6 LGA) |
+| U17 | 1 | Logic-level translator (10-pin F MAX M ) Maxim MAX1840EUB+ |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                     |
-|---------------|-------|-----------------------------------------------------------------|
-| Y1            |     1 | 12.288MHz crystal (3.2mm x 2.5mm) Kyocera CX3225SB12288D0FLJZ1  |
-| Y2            |     1 | 13MHz crystal oscillator (2.5mm x 2mm) ECS Inc. ECS-2033-130-BN |
-| Y3            |     1 | 16MHz crystal oscillator (3.2mm x 2.5mm)                        |
-| Y4            |     1 | 12MHz crystal oscillator (3.2mm x 2.5mm)                        |
-| Y5            |     1 | 6MHz crystal                                                    |
-| -             |    38 | Shunts                                                          |
-| -             |     1 | PCB: MAX9880A EVALUATION KIT                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| Y1 | 1 | 12.288MHz crystal (3.2mm x 2.5mm) Kyocera CX3225SB12288D0FLJZ1 |
+| Y2 | 1 | 13MHz crystal oscillator (2.5mm x 2mm) ECS Inc. ECS-2033-130-BN |
+| Y3 | 1 | 16MHz crystal oscillator (3.2mm x 2.5mm) |
+| Y4 | 1 | 12MHz crystal oscillator (3.2mm x 2.5mm) |
+| Y5 | 1 | 6MHz crystal |
+| - | 38 | Shunts |
+| - | 1 | PCB: MAX9880A EVALUATION KIT |
 
 ## Component Suppliers
 
-| SUPPLIER                                    | PHONE        | WEBSITE                     |
-|---------------------------------------------|--------------|-----------------------------|
-| AVX Corporation                             | 843-946-0238 | www.avx.com                 |
-| Murata Electronics North America, Inc.      | 770-436-1300 | www.murata-northamerica.com |
-| Nichicon USA                                | 858-824-1515 | www.nichicon-us.com         |
-| Taiyo Yuden                                 | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                                   | 847-803-6100 | www.component.tdk.com       |
-| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avx.com |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
+| Nichicon USA | 858-824-1515 | www.nichicon-us.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Toshiba America Electronic Components, Inc. | 949-623-2900 | www.toshiba.com/taec |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -183,11 +183,11 @@ The EV kit is fully assembled and tested. Follow the steps below to verify board
 
 ## Table 1. Remaining Jumper Positions (JU1-JU12, JU14-JU18, JU21, JU22, JU24, JU25, JU26, JU28, JU29)
 
-| JUMPER                                       | SHUNT POSITION   |
-|----------------------------------------------|------------------|
-| JU1-JU11, JU18, JU24, JU25, JU26, JU28, JU29 | Not installed    |
-| JU12                                         | 1-4              |
-| JU14-JU17, JU21, JU22                        | Installed        |
+| JUMPER | SHUNT POSITION |
+| - | - |
+| JU1-JU11, JU18, JU24, JU25, JU26, JU28, JU29 | Not installed |
+| JU12 | 1-4 |
+| JU14-JU17, JU21, JU22 | Installed |
 
 4      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -213,35 +213,35 @@ The software also includes a Status group box (see the Status Register section),
 
 ## Table 2. Command Buttons
 
-| BUTTON         | FUNCTIONALITY                                                                                                                                                     |
-|----------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Read All       | Reads all device registers and updates all three tabs to reflect the state of the device registers.                                                               |
-| Write All      | Writes all the hex values (0x??) shown on the Control Registers tab to the associated register on the U1 device.                                                  |
-| Reset          | Resets the device to its power-on-reset (POR) state.                                                                                                              |
-| Connect        | Attempts to establish a connection to the EV kit. First establishing a connection with the EV kit's on-board microcontroller (MAXQ2000) and then with the device. |
-| MAX9880A Power | Toggles the device SHDN bit. When enabled, the button's image turns blue.                                                                                         |
+| BUTTON | FUNCTIONALITY |
+| - | - |
+| Read All | Reads all device registers and updates all three tabs to reflect the state of the device registers. |
+| Write All | Writes all the hex values (0x??) shown on the Control Registers tab to the associated register on the U1 device. |
+| Reset | Resets the device to its power-on-reset (POR) state. |
+| Connect | Attempts to establish a connection to the EV kit. First establishing a connection with the EV kit's on-board microcontroller (MAXQ2000) and then with the device. |
+| MAX9880A Power | Toggles the device SHDN bit. When enabled, the button's image turns blue. |
 
 ## Table 3. Menu Bar Items
 
-| MENU ITEMS                               | DESCRIPTION                                                                                                                                                                                                      |
-|------------------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| File                                     |                                                                                                                                                                                                                  |
-| &#124; Load Settings CTRL+O              | Loads/saves a .ax27 configuration file (see the Save/Load Settings section).                                                                                                                                     |
-| &#124; Save Settings CTRL+S &#124; Exit  | Closes the software.                                                                                                                                                                                             |
-| View                                     | View                                                                                                                                                                                                             |
-| &#124; Show S/PDIF Transceiver Registers | Enables the CS8427 register tab, providing access to the digital audio transceiver's (U11) registers (refer to the Cirrus Logic CS8427 data sheet for details).                                                  |
-| Options                                  |                                                                                                                                                                                                                  |
-| &#124; Auto Connect                      | Enables continuous device detection.                                                                                                                                                                             |
-| &#124; Auto Read Status                  | Enables polling of the Status register (0x00).                                                                                                                                                                   |
-| &#124; Interrupt Enables                 | Set/clear the device's interrupt enables.                                                                                                                                                                        |
-| &#124; I 2 C Clock Speed                 | Provides I 2 C clock options: 100kHz or 400kHz.                                                                                                                                                                  |
-| Tools                                    |                                                                                                                                                                                                                  |
-| &#124; Interface (Advanced User) F1      | Opens the Advanced User Interface window (see the Advanced User Interface section).                                                                                                                              |
-| &#124; Quick Start F3                    | Automatically establishes a connection with the EV kit and the U1 device (I 2 C mode only), then enables the U1 device and configures it for USB audio input (see the Quick Start sec- tion for hardware setup). |
-| &#124; Quick Connect F4                  | Establishes a connection with the EV kit and the U1 device (I 2 C mode only), then enables the device.                                                                                                           |
-| Help                                     |                                                                                                                                                                                                                  |
-| &#124; Help F2                           | Provides instructions on where to find the latest EV kit data sheet.                                                                                                                                             |
-| &#124; About                             | Provides software information.                                                                                                                                                                                   |
+| MENU ITEMS | DESCRIPTION |
+| - | - |
+| File |  |
+| &#124; Load Settings CTRL+O | Loads/saves a .ax27 configuration file (see the Save/Load Settings section). |
+| &#124; Save Settings CTRL+S &#124; Exit | Closes the software. |
+| View | View |
+| &#124; Show S/PDIF Transceiver Registers | Enables the CS8427 register tab, providing access to the digital audio transceiver's (U11) registers (refer to the Cirrus Logic CS8427 data sheet for details). |
+| Options |  |
+| &#124; Auto Connect | Enables continuous device detection. |
+| &#124; Auto Read Status | Enables polling of the Status register (0x00). |
+| &#124; Interrupt Enables | Set/clear the device's interrupt enables. |
+| &#124; I 2 C Clock Speed | Provides I 2 C clock options: 100kHz or 400kHz. |
+| Tools |  |
+| &#124; Interface (Advanced User) F1 | Opens the Advanced User Interface window (see the Advanced User Interface section). |
+| &#124; Quick Start F3 | Automatically establishes a connection with the EV kit and the U1 device (I 2 C mode only), then enables the U1 device and configures it for USB audio input (see the Quick Start sec- tion for hardware setup). |
+| &#124; Quick Connect F4 | Establishes a connection with the EV kit and the U1 device (I 2 C mode only), then enables the device. |
+| Help |  |
+| &#124; Help F2 | Provides instructions on where to find the latest EV kit data sheet. |
+| &#124; About | Provides software information. |
 
 6      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -307,29 +307,29 @@ Figure 5. Control Registers Tab
 
 ## Table 4. S/PDIF Transceiver Window Controls
 
-| CONTROL                        | DESCRIPTION                                                                                                                                                                                                       |
-|--------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Enable SPDIF checkbox          | Enables autoconfiguration of the CS8427 digital audio transceiver (U11).                                                                                                                                          |
-| Autoconfigure CODEC checkbox   | When checked, it enables auto configuration of the U1 device. When not checked, the U1 device must be manually configured.                                                                                        |
-| Signal Path radio buttons      | Provides three auto-configure options ( Playback only , Record only , and Playback and Record ) used to auto configure the U1 and U11 devices (see below for signal path details).                                |
-| LRCLK Frequency drop-down list | Provides LRCLK frequency options. Refer to the Clock Control section in the MAX9880A IC data sheet.                                                                                                               |
-| Cancel button                  | Closes the window without making configuration changes.                                                                                                                                                           |
-| Configure button               | Auto configures the U11 device (if Enable SPDIF is checked) or auto configures the U1 device (if Autoconfigure CODEC is checked); autoconfigurations are based on the Signal Path and LRCLK Frequency selections. |
+| CONTROL | DESCRIPTION |
+| - | - |
+| Enable SPDIF checkbox | Enables autoconfiguration of the CS8427 digital audio transceiver (U11). |
+| Autoconfigure CODEC checkbox | When checked, it enables auto configuration of the U1 device. When not checked, the U1 device must be manually configured. |
+| Signal Path radio buttons | Provides three auto-configure options ( Playback only , Record only , and Playback and Record ) used to auto configure the U1 and U11 devices (see below for signal path details). |
+| LRCLK Frequency drop-down list | Provides LRCLK frequency options. Refer to the Clock Control section in the MAX9880A IC data sheet. |
+| Cancel button | Closes the window without making configuration changes. |
+| Configure button | Auto configures the U11 device (if Enable SPDIF is checked) or auto configures the U1 device (if Autoconfigure CODEC is checked); autoconfigurations are based on the Signal Path and LRCLK Frequency selections. |
 
 ## Table 5. USB Audio (Enable Window)
 
-| BUTTON DESCRIPTION                                                                           |
-|----------------------------------------------------------------------------------------------|
-| Yes Enables the USB audio playback and auto configures the U1 device.                        |
-| No Enables the USB audio playback only (the U1 device must be manually configured).          |
+| BUTTON DESCRIPTION |
+| - |
+| Yes Enables the USB audio playback and auto configures the U1 device. |
+| No Enables the USB audio playback only (the U1 device must be manually configured). |
 | Cancel Closes the window (the USB audio is not enabled and the U1 device is not configured). |
 
 ## Table 6. USB Audio (Disable Window)
 
-| BUTTON   | DESCRIPTION*                                                |
-|----------|-------------------------------------------------------------|
-| OK       | Disables the USB audio playback.                            |
-| Cancel   | Closes the window (the USB audio playback is not disabled). |
+| BUTTON | DESCRIPTION* |
+| - | - |
+| OK | Disables the USB audio playback. |
+| Cancel | Closes the window (the USB audio playback is not disabled). |
 
 ## S/PDIF Audio
 
@@ -371,16 +371,16 @@ Figure 7b. USB Stereo Audio DAC (Disable Window)
 
 ## Table 8. DAI\_ Basic Window Controls
 
-| CONTROL                        | DESCRIPTION                                                                                          |
-|--------------------------------|------------------------------------------------------------------------------------------------------|
-| MCLK Frequency edit box        | Derives the PSCLK setting from the MCLK frequency.                                                   |
-| Master/Slave drop-down list    | Sets the master mode bit (MAS_).                                                                     |
+| CONTROL | DESCRIPTION |
+| - | - |
+| MCLK Frequency edit box | Derives the PSCLK setting from the MCLK frequency. |
+| Master/Slave drop-down list | Sets the master mode bit (MAS_). |
 | Audio Selection drop-down list | Configures the connection between S1/S2 pins and DAI1/DAI2 signal paths (SEL_, SDOEN_, SDIEN_ bits). |
-| LRCLK Frequency drop-down list | Configures clock control when the interface is set for normal or PLL mode.                           |
-| Configuration drop-down list   | Configures the delay mode, TDM mode, and TDM slot.                                                   |
-| Configure button               | Configures the U1 device and closes the window.                                                      |
-| Advanced Mode button           | Opens the digital audio interface's advanced window.                                                 |
-| Cancel button                  | Closes the window without configuring the U1 device.                                                 |
+| LRCLK Frequency drop-down list | Configures clock control when the interface is set for normal or PLL mode. |
+| Configuration drop-down list | Configures the delay mode, TDM mode, and TDM slot. |
+| Configure button | Configures the U1 device and closes the window. |
+| Advanced Mode button | Opens the digital audio interface's advanced window. |
+| Cancel button | Closes the window without configuring the U1 device. |
 
 <!-- image -->
 
@@ -394,13 +394,13 @@ See  the Digital  Audio  Interface  1  -  Basic and Digital Audio Interface 1 - 
 
 ## Table 7. Status Bits
 
-| LABEL                | BIT (REGISTER)   |
-|----------------------|------------------|
-| Full Scale           | CLD (0x00)       |
-| Volume Slew Complete | SLD (0x00)       |
-| PLL Unlock           | ULK (0x00)       |
-| Jack Detect          | JDET (0x00)      |
-| SHDN (shutdown)      | SHDN (0x27)      |
+| LABEL | BIT (REGISTER) |
+| - | - |
+| Full Scale | CLD (0x00) |
+| Volume Slew Complete | SLD (0x00) |
+| PLL Unlock | ULK (0x00) |
+| Jack Detect | JDET (0x00) |
+| SHDN (shutdown) | SHDN (0x27) |
 
 ## MAX9880A Evaluation Kit
 
@@ -426,14 +426,14 @@ Figure 8. Digital Audio Interface 1 - Basic Window
 
 ## Table 9. DAI\_ Advanced Window Controls
 
-| GROUP BOX       | DESCRIPTION                                                                                                                                                                    |
-|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Audio Selection | Configures SDOEN_, SDIEN_, and SEL_ of both digital audio interfaces.                                                                                                          |
-| Data Loop       | Configures the DL_ bit of the audio interface. Also sets the SEL_ bit of the other audio interface if SDINS1 to SDOUTS2 is selected.                                           |
-| Configuration   | Configures MAS_, BSEL_, WCI_, BCI_, DLY_, and HIZOFF_ of the audio interface. Also configures DMONO for DAI1 (DAI1 window only) and WS and DHF for DAI2 (DAI2 window only).    |
-| TDM Mode        | Configures TDM_, SLOTL_, SLOTR_, and FSW_.                                                                                                                                     |
-| Data Delay      | Configures SLOTDLY_.                                                                                                                                                           |
-| Clock Control   | Configures PSCLK, FREQ1, NI_, and PLL_. The Rapid Lock Mode checkbox enables rapid lock mode when the device is configured for slave mode (MAS_ bit = 0) and the PLL_ bit = 1. |
+| GROUP BOX | DESCRIPTION |
+| - | - |
+| Audio Selection | Configures SDOEN_, SDIEN_, and SEL_ of both digital audio interfaces. |
+| Data Loop | Configures the DL_ bit of the audio interface. Also sets the SEL_ bit of the other audio interface if SDINS1 to SDOUTS2 is selected. |
+| Configuration | Configures MAS_, BSEL_, WCI_, BCI_, DLY_, and HIZOFF_ of the audio interface. Also configures DMONO for DAI1 (DAI1 window only) and WS and DHF for DAI2 (DAI2 window only). |
+| TDM Mode | Configures TDM_, SLOTL_, SLOTR_, and FSW_. |
+| Data Delay | Configures SLOTDLY_. |
+| Clock Control | Configures PSCLK, FREQ1, NI_, and PLL_. The Rapid Lock Mode checkbox enables rapid lock mode when the device is configured for slave mode (MAS_ bit = 0) and the PLL_ bit = 1. |
 
 12      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -481,13 +481,13 @@ Figure 12. SPDM Bocks
 
 ## Table 10. Digital Gain Blocks
 
-| REGISTER         | GUI BLOCK(S)                                   |
-|------------------|------------------------------------------------|
-| Sidetone         | Sidetone gain block                            |
-| Stereo DAC Level | Gain block from the Digital Interface 2 block  |
-| Voice DAC Level  | Gain blocks from the Digital Interface 1 block |
-| Left ADC Level   | Gain block from the ADC Filtering block        |
-| Right ADC Level  |                                                |
+| REGISTER | GUI BLOCK(S) |
+| - | - |
+| Sidetone | Sidetone gain block |
+| Stereo DAC Level | Gain block from the Digital Interface 2 block |
+| Voice DAC Level | Gain blocks from the Digital Interface 1 block |
+| Left ADC Level | Gain block from the ADC Filtering block |
+| Right ADC Level |  |
 
 <!-- image -->
 
@@ -621,13 +621,13 @@ Figure 16. Headphone Modes (2 of 8)
 
 ## Table 11. Jack Detect/Jack Status Controls
 
-| GUI CONTROL                        | DESCRIPTION                                                                                         |
-|------------------------------------|-----------------------------------------------------------------------------------------------------|
-| Jack Detection radio buttons       | Configures JDTEN bit (enable: JDETEN = 1).                                                          |
-| Jack Detect Debounce radio buttons | Configures the JDEB bits.                                                                           |
-| Jack Sense group box               | Displays the status of the JACKSNS bits. This requires that Jack Detection be enabled (JDETEN = 1). |
-| Jack Action group box              | Displays the results of the Jack Detection logic, when JDETEN = 1.                                  |
-| Jack Sense Weak Pullup group box   | Configures the JDWK bit.                                                                            |
+| GUI CONTROL | DESCRIPTION |
+| - | - |
+| Jack Detection radio buttons | Configures JDTEN bit (enable: JDETEN = 1). |
+| Jack Detect Debounce radio buttons | Configures the JDEB bits. |
+| Jack Sense group box | Displays the status of the JACKSNS bits. This requires that Jack Detection be enabled (JDETEN = 1). |
+| Jack Action group box | Displays the results of the Jack Detection logic, when JDETEN = 1. |
+| Jack Sense Weak Pullup group box | Configures the JDWK bit. |
 
 <!-- image -->
 
@@ -671,13 +671,13 @@ SMBus is a trademark of Intel Corp.
 
 ## Table 12. GPIO Functionality
 
-| MAXQ2000 GPIO   | NET NAME     | I/O    | FUNCTIONALITY                                                          |
-|-----------------|--------------|--------|------------------------------------------------------------------------|
-| K1              | 9880A_ IRQ   | Input  | Used to monitor the U1 device's IRQ pin.                               |
-| K2              | CS2          | Output | Chip select for U1 device's SPI interface.                             |
-| K3              | CONNECT      | Output | Enables/disables PC detection of the USB audio DAC (U12).              |
-| K4              | CS8427_RST   | Output | Controls the RST pin of the digital audio interface transceiver (U11). |
-| K5              | 9880A_SELECT | Input  | Used to poll the U1 device's SELECT pin.                               |
+| MAXQ2000 GPIO | NET NAME | I/O | FUNCTIONALITY |
+| - | - | - | - |
+| K1 | 9880A_ IRQ | Input | Used to monitor the U1 device's IRQ pin. |
+| K2 | CS2 | Output | Chip select for U1 device's SPI interface. |
+| K3 | CONNECT | Output | Enables/disables PC detection of the USB audio DAC (U12). |
+| K4 | CS8427_RST | Output | Controls the RST pin of the digital audio interface transceiver (U11). |
+| K5 | 9880A_SELECT | Input | Used to poll the U1 device's SELECT pin. |
 
 <!-- image -->
 
@@ -715,13 +715,13 @@ The  MAX9880A  EV  kit  evaluates  the  MAX9880A  lowpower,  high-performance,  
 
 ## Table 13. SPI Interface
 
-| MAXQ2000 SPI INTERFACE   | MAXQ2000 GPIO   | NET NAME   | FUNCTION                              |
-|--------------------------|-----------------|------------|---------------------------------------|
-| SEG1/P0.1                | K2              | CS2        | Chip select for the U1 SPI interface  |
-| P5.4/ SS                 | K9              | CS1        | Chip select for the U11 SPI interface |
-| P5.6/SCLK                | K10             | CCLK       | SPI SCLK clock                        |
-| P5.7/MISO                | K11             | MAXQ_MISO  | Master in/slave out                   |
-| P5.5/MOSI                | K12             | CDIN       | Master out/slave in                   |
+| MAXQ2000 SPI INTERFACE | MAXQ2000 GPIO | NET NAME | FUNCTION |
+| - | - | - | - |
+| SEG1/P0.1 | K2 | CS2 | Chip select for the U1 SPI interface |
+| P5.4/ SS | K9 | CS1 | Chip select for the U11 SPI interface |
+| P5.6/SCLK | K10 | CCLK | SPI SCLK clock |
+| P5.7/MISO | K11 | MAXQ_MISO | Master in/slave out |
+| P5.5/MOSI | K12 | CDIN | Master out/slave in |
 
 <!-- image -->
 
@@ -749,31 +749,31 @@ Refer to the Serial Peripheral Interface (SPI) and I 2 C Serial Interface sectio
 
 ## Table 14. JU12 Function
 
-| SHUNT POSITION   | U1 MCLK INPUT                               | FREQUENCY                             |
-|------------------|---------------------------------------------|---------------------------------------|
-| 1-2              | Connected to ground                         | -                                     |
-| 1-3              | Connected to pin 10 (RMCK) of U11           | MCLK = 256 x S/PDIF input sample rate |
-| 1-4*             | Connected to on-board crystal oscillator Y2 | MCLK = 13MHz                          |
-| 1-5              | Connected to pin 18 (FUNC2) of U12          | MCLK = 256 x USB input sample rate    |
+| SHUNT POSITION | U1 MCLK INPUT | FREQUENCY |
+| - | - | - |
+| 1-2 | Connected to ground | - |
+| 1-3 | Connected to pin 10 (RMCK) of U11 | MCLK = 256 x S/PDIF input sample rate |
+| 1-4* | Connected to on-board crystal oscillator Y2 | MCLK = 13MHz |
+| 1-5 | Connected to pin 18 (FUNC2) of U12 | MCLK = 256 x USB input sample rate |
 
 * Default position.
 
 ## Table 15. JU21 Function
 
-| SHUNT POSITION   | U1 SELECT PIN                            | DESCRIPTION                        |
-|------------------|------------------------------------------|------------------------------------|
-| Installed*       | Connected to ground                      | U1 device interface = I 2 C/2-wire |
-| Not installed    | Connected to DVDDIO through resistor R39 | U1 device interface = SPI          |
+| SHUNT POSITION | U1 SELECT PIN | DESCRIPTION |
+| - | - | - |
+| Installed* | Connected to ground | U1 device interface = I 2 C/2-wire |
+| Not installed | Connected to DVDDIO through resistor R39 | U1 device interface = SPI |
 
 * Default position.
 
 ## Table 16. JU20 and JU27 Function
 
-| U1 INTERFACE   | SHUNT POSITION        | SHUNT POSITION       |                                                                                   |
-|----------------|-----------------------|----------------------|-----------------------------------------------------------------------------------|
-| U1 INTERFACE   | JU20                  | JU27                 | DESCRIPTION                                                                       |
-| I 2 C/2-wire*  | Pins 2-3 of each row* | Not installed*       | The U1 device's I 2 C interface is connected to the EV kit's I 2 C con- trol bus. |
-| SPI            | Not installed         | Pins 2-3 of each row | The U1 device's SPI interface is connected to the EV kit's SPI con- trol bus.     |
+| U1 INTERFACE | SHUNT POSITION | SHUNT POSITION |  |
+| - | - | - | - |
+| U1 INTERFACE | JU20 | JU27 | DESCRIPTION |
+| I 2 C/2-wire* | Pins 2-3 of each row* | Not installed* | The U1 device's I 2 C interface is connected to the EV kit's I 2 C con- trol bus. |
+| SPI | Not installed | Pins 2-3 of each row | The U1 device's SPI interface is connected to the EV kit's SPI con- trol bus. |
 
 24      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -799,31 +799,31 @@ To  access  the  SPDM  output  signals,  shunts  must  be installed on jumpers J
 
 Table 17. Microphone Input Configuration
 
-| SHUNT POSITION   | SHUNT POSITION   | MICROPHONE INPUTS                | DESCRIPTION                                                                                                                                 |
-|------------------|------------------|----------------------------------|---------------------------------------------------------------------------------------------------------------------------------------------|
-| JU8              | JU9              | MICROPHONE INPUTS                | DESCRIPTION                                                                                                                                 |
-| Not installed    | Not installed    | Two analog microphones*          | Analog microphones connected across MICLN, MICLP, MICRN, and MICRP pads.                                                                    |
-| Installed        | installed        | Two digital microphones          | On-board digital microphones (U15 and U16) connected to device's left microphone inputs.                                                    |
-| Installed        | Installed        | Analog and digital micro- phones | On-board digital microphones (U15 and U16) connected to left microphone inputs and analog microphone connected across MICRN and MICRP pads. |
+| SHUNT POSITION | SHUNT POSITION | MICROPHONE INPUTS | DESCRIPTION |
+| - | - | - | - |
+| JU8 | JU9 | MICROPHONE INPUTS | DESCRIPTION |
+| Not installed | Not installed | Two analog microphones* | Analog microphones connected across MICLN, MICLP, MICRN, and MICRP pads. |
+| Installed | installed | Two digital microphones | On-board digital microphones (U15 and U16) connected to device's left microphone inputs. |
+| Installed | Installed | Analog and digital micro- phones | On-board digital microphones (U15 and U16) connected to left microphone inputs and analog microphone connected across MICRN and MICRP pads. |
 
 Table 18. Analog Microphone Configuration
 
-|                                | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   | SHUNT POSITION   |
-|--------------------------------|------------------|------------------|------------------|------------------|------------------|------------------|
-| ANALOG MICROPHONE              | JU1              | JU2              | JU5              | JU6              | JU3              | JU4              |
-| Single-ended (without MICBIAS) | X                | Installed        | Installed        | X                | Not installed    | Not installed    |
-| Single-ended (with MICBIAS)    | X                | Not installed    | Not installed    | X                | Installed        | Installed        |
-| Differential (without MICBIAS) | Installed        | Not installed    | Not installed    | Installed        | Not installed    | Not installed    |
-| Differential (with MICBIAS)    | Installed        | Not installed    | Not installed    | Installed        | Installed        | Installed        |
+|  | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION | SHUNT POSITION |
+| - | - | - | - | - | - | - |
+| ANALOG MICROPHONE | JU1 | JU2 | JU5 | JU6 | JU3 | JU4 |
+| Single-ended (without MICBIAS) | X | Installed | Installed | X | Not installed | Not installed |
+| Single-ended (with MICBIAS) | X | Not installed | Not installed | X | Installed | Installed |
+| Differential (without MICBIAS) | Installed | Not installed | Not installed | Installed | Not installed | Not installed |
+| Differential (with MICBIAS) | Installed | Not installed | Not installed | Installed | Installed | Installed |
 
 X = Don't care.
 
 ## Table 19. JU7 Function
 
-| SHUNT POSITION   | U1 JACKSNS/AUX PIN                                                             | MODE                    |
-|------------------|--------------------------------------------------------------------------------|-------------------------|
-| Installed        | Connected to the JACKSNS pad                                                   | Jack detection          |
-| Not installed*   | Connected to the AUX pad through resistor-dividers R5 (10k I ) and R6 (10k I ) | DC voltage measurements |
+| SHUNT POSITION | U1 JACKSNS/AUX PIN | MODE |
+| - | - | - |
+| Installed | Connected to the JACKSNS pad | Jack detection |
+| Not installed* | Connected to the AUX pad through resistor-dividers R5 (10k I ) and R6 (10k I ) | DC voltage measurements |
 
 <!-- image -->
 
@@ -857,16 +857,16 @@ The U1 device supports three headphone output modes, single-ended,  differential
 
 Table 20. Audio Inputs
 
-| AUDIO INPUT   | U1 PIN        | DESCRIPTION                             |
-|---------------|---------------|-----------------------------------------|
-| J1            | LINL          | Single-ended left line input (LINEINL)  |
-| J2            | LINR          | Single-ended right line input (LINEINR) |
-| J6            | S1 interface* | S/PDIF audio input from U11             |
-| J10           | S2 interface* | USB audio input from U12                |
-| MICL_ pad     | MICL_         | Left analog microphone                  |
-| MICR_ pad     | MICR_         | Right analog microphone                 |
-| U15           | MICL_         | Left digital microphone (DIGMIC_)       |
-| U16           | MICL_         | Right digital microphone (DIGMIC_)      |
+| AUDIO INPUT | U1 PIN | DESCRIPTION |
+| - | - | - |
+| J1 | LINL | Single-ended left line input (LINEINL) |
+| J2 | LINR | Single-ended right line input (LINEINR) |
+| J6 | S1 interface* | S/PDIF audio input from U11 |
+| J10 | S2 interface* | USB audio input from U12 |
+| MICL_ pad | MICL_ | Left analog microphone |
+| MICR_ pad | MICR_ | Right analog microphone |
+| U15 | MICL_ | Left digital microphone (DIGMIC_) |
+| U16 | MICL_ | Right digital microphone (DIGMIC_) |
 
 pads provided on the EV kit, in conjunction with the JU10 and JU11 jumpers. Refer to the Headphone Modes section of the MAX9880A IC data sheet.
 
@@ -880,15 +880,15 @@ A fifth  LDO linear regulator (U7) provides power to the MAXQ2000  circuit,  lev
 
 Table 21. Audio Outputs
 
-| AUDIO OUTPUT   | U1 PIN                  | DESCRIPTION                                       |
-|----------------|-------------------------|---------------------------------------------------|
-| J3             | ROUTP and LOUTP         | Single-ended headphone output with jack detection |
-| J4             | ROUTP, LOUTP, and LOUTN | Capless headphone output                          |
-| J5             | S1 interface*           | S/PDIF audio output on U11                        |
-| J8             | LOUTR                   | Single-ended line output (OUTR)                   |
-| J9             | LOUTL                   | Single-ended line output (OUTL)                   |
-| ROUT_ pads     | ROUT_                   | Right headphone output                            |
-| LOUT_ pads     | LOUT_                   | Left headphone output                             |
+| AUDIO OUTPUT | U1 PIN | DESCRIPTION |
+| - | - | - |
+| J3 | ROUTP and LOUTP | Single-ended headphone output with jack detection |
+| J4 | ROUTP, LOUTP, and LOUTN | Capless headphone output |
+| J5 | S1 interface* | S/PDIF audio output on U11 |
+| J8 | LOUTR | Single-ended line output (OUTR) |
+| J9 | LOUTL | Single-ended line output (OUTL) |
+| ROUT_ pads | ROUT_ | Right headphone output |
+| LOUT_ pads | LOUT_ | Left headphone output |
 
 26      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -906,29 +906,29 @@ The digital audio transceiver connects to TOSLINK connectors J5 and J6 for audio
 
 Table 22. JU10 and JU11 Function
 
-| SHUNT POSITION   | HEADPHONE MODE                                              |
-|------------------|-------------------------------------------------------------|
-| Installed        | Single-ended (clickless)                                    |
-| Not installed*   | Differential, capacitorless, or single-ended (fast turn-on) |
+| SHUNT POSITION | HEADPHONE MODE |
+| - | - |
+| Installed | Single-ended (clickless) |
+| Not installed* | Differential, capacitorless, or single-ended (fast turn-on) |
 
 * Default position.
 
 Table 23. JU14-JU17 and JU22 Functions
 
-| SHUNT POSITION   | DVDD (JU14)                                                         | MICVDD (JU22)                                                       | PVDD (JU16)                                                         | AVDD (JU15)                                                         | DVDDIO* (JU17)                                                      |
-|------------------|---------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------------------------|---------------------------------------------------------------------|
-| Installed**      | 1.8V                                                                | 1.8V                                                                | 1.8V                                                                | 1.8V                                                                | 3.3V                                                                |
-| Not installed    | Connect an external supply across their respective pads and ground. | Connect an external supply across their respective pads and ground. | Connect an external supply across their respective pads and ground. | Connect an external supply across their respective pads and ground. | Connect an external supply across their respective pads and ground. |
+| SHUNT POSITION | DVDD (JU14) | MICVDD (JU22) | PVDD (JU16) | AVDD (JU15) | DVDDIO* (JU17) |
+| - | - | - | - | - | - |
+| Installed** | 1.8V | 1.8V | 1.8V | 1.8V | 3.3V |
+| Not installed | Connect an external supply across their respective pads and ground. | Connect an external supply across their respective pads and ground. | Connect an external supply across their respective pads and ground. | Connect an external supply across their respective pads and ground. | Connect an external supply across their respective pads and ground. |
 
 Table 24. S1 Interface Header (JU13)
 
-| JU13              | JU13                | JU13               |
-|-------------------|---------------------|--------------------|
+| JU13 | JU13 | JU13 |
+| - | - | - |
 | POSITION 1 (LEFT) | POSITION 2 (CENTER) | POSITION 3 (RIGHT) |
-| GND               | DACIN1              | U11_DAC            |
-| GND               | ADCOUT1             | U11_ADC            |
-| GND               | LRCLK1              | U11_LRCLK          |
-| GND               | BCLK1               | U11_BCLK           |
+| GND | DACIN1 | U11_DAC |
+| GND | ADCOUT1 | U11_ADC |
+| GND | LRCLK1 | U11_LRCLK |
+| GND | BCLK1 | U11_BCLK |
 
 <!-- image -->
 
@@ -940,13 +940,13 @@ The  USB  stereo  audio  DAC  connects  to  the  mini-USB connector  J10  for  a
 
 Table 25. S2 Interface Header (JU19)
 
-| JU19              | JU19                | JU19                |
-|-------------------|---------------------|---------------------|
+| JU19 | JU19 | JU19 |
+| - | - | - |
 | POSITION 1 (LEFT) | POSITION 2 (CENTER) | POSITION 3* (RIGHT) |
-| GND               | DACIN2              | U12_DAC             |
-| GND               | ADCOUT2             | U12_ADC             |
-| GND               | LRCLK2              | U12_LRCLK           |
-| GND               | BCLK2               | U12_BCLK            |
+| GND | DACIN2 | U12_DAC |
+| GND | ADCOUT2 | U12_ADC |
+| GND | LRCLK2 | U12_LRCLK |
+| GND | BCLK2 | U12_BCLK |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    27
 
@@ -1064,7 +1064,7 @@ Figure 28. MAX9880A EV Kit PCB Layout-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                              | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------|-----------------|
-|                 0 | 9/10            | Initial release                          | -               |
-|                 1 | 5/11            | Replaced obsolete components U15 and U16 | 3, 5, 28, 35    |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 9/10 | Initial release | - |
+| 1 | 5/11 | Replaced obsolete components U15 and U16 | 3, 5, 28, 35 |

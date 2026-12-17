@@ -43,26 +43,26 @@ Evaluates: MAX77505
 
 VIN  = 7.6V, V OUT  = 3.3V, T A  = T J  = -40°C to +125°C, typical values are at T A  = T J  = +25°C, unless otherwise noted.
 
-| PARAMETER                         | CONDITIONS                                | MIN   | TYP   | MAX   | UNITS   |
-|-----------------------------------|-------------------------------------------|-------|-------|-------|---------|
-| Operating Input Voltage Range     |                                           | 2.5   |       | 16    | V       |
-| Output Voltage Range              | Selectable through R SEL . Default = 3.3V | 0.8   |       | 5.5   | V       |
-| Input Undervoltage Lockout (UVLO) | V IN Rising                               | 2.4   | 2.45  | 2.5   |         |
-|                                   | V IN Falling                              | 2.325 | 2.375 | 2.425 | V       |
-| Shutdown Current                  | EN = Low, V IN < 13V, T J = +25°C         |       | 70    | 300   | nA      |
-| Quiescent Current                 | EN = High, No Load, T J = +25°C           |       | 800   |       | µA      |
+| PARAMETER | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - |
+| Operating Input Voltage Range |  | 2.5 |  | 16 | V |
+| Output Voltage Range | Selectable through R SEL . Default = 3.3V | 0.8 |  | 5.5 | V |
+| Input Undervoltage Lockout (UVLO) | V IN Rising | 2.4 | 2.45 | 2.5 |  |
+|  | V IN Falling | 2.325 | 2.375 | 2.425 | V |
+| Shutdown Current | EN = Low, V IN < 13V, T J = +25°C |  | 70 | 300 | nA |
+| Quiescent Current | EN = High, No Load, T J = +25°C |  | 800 |  | µA |
 
 ## Table 2. Jumper Connection Guide
 
-| JUMPER   | NODE   | SHUNT POSITION   | FUNCTION                                                |
-|----------|--------|------------------|---------------------------------------------------------|
-| J1       | EN     | 1-2*             | Connects EN to IN to enable the MAX77505.               |
-| J1       | EN     | 3-4              | Connects EN to SW1 through a 10k Ω pullup resistor.     |
-| J1       | EN     | 5-6              | Connects EN to GND to disable the MAX77505.             |
-| J2       | POK    | 1-2              | Connects POKB to VIO** through a 10k Ω pullup resistor. |
-| J2       | POK    | 2-3*             | Connects POKB to VL through a 10k Ω pullup resistor.    |
-| J3       | SEL    | 1-2*             | Connects SEL to a 0 Ω resistor (Sets V OUT to 3.3V).    |
-| J3       | SEL    | 2-3              | Connects SEL to the on-board potentiometer.             |
+| JUMPER | NODE | SHUNT POSITION | FUNCTION |
+| - | - | - | - |
+| J1 | EN | 1-2* | Connects EN to IN to enable the MAX77505. |
+| J1 | EN | 3-4 | Connects EN to SW1 through a 10k Ω pullup resistor. |
+| J1 | EN | 5-6 | Connects EN to GND to disable the MAX77505. |
+| J2 | POK | 1-2 | Connects POKB to VIO** through a 10k Ω pullup resistor. |
+| J2 | POK | 2-3* | Connects POKB to VL through a 10k Ω pullup resistor. |
+| J3 | SEL | 1-2* | Connects SEL to a 0 Ω resistor (Sets V OUT to 3.3V). |
+| J3 | SEL | 2-3 | Connects SEL to the on-board potentiometer. |
 
 *Default position
 
@@ -112,10 +112,10 @@ The part supports output voltage of 0.8V to 5.5V, however, the minimum recommend
 
 ## Table 3. Recommended Output Capacitance
 
-| OUTPUT VOLTAGE (V)   |   MINIMUM EFFECTIVE OUTPUT CAPACITANCE (µF) |
-|----------------------|---------------------------------------------|
-| 0.8 to 1.5           |                                          20 |
-| 1.5 to 5.5           |                                          10 |
+| OUTPUT VOLTAGE (V) | MINIMUM EFFECTIVE OUTPUT CAPACITANCE (µF) |
+| - | - |
+| 0.8 to 1.5 | 20 |
+| 1.5 to 5.5 | 10 |
 
 This evaluation kit should be used with the following documents:
 
@@ -136,24 +136,24 @@ Use the following steps to evaluate a different output voltage.
 
 ## Table 4. Output Voltage Selection
 
-| R SEL (Ω)   |   V OUT (V) | R SEL (Ω)   |   V OUT (V) |
-|-------------|-------------|-------------|-------------|
-| ≤95.3       |         3.3 | 3.74k       |         3   |
-| 200         |         0.8 | 8.06k       |         3.2 |
-| 309         |         0.9 | 12.4k       |         3.4 |
-| 422         |         1   | 16.9        |         3.6 |
-| 536         |         1.1 | 21.5k       |         3.7 |
-| 649         |         1.2 | 26.1        |         3.8 |
-| 768         |         1.3 | 30.9        |         4   |
-| 909         |         1.5 | 36.5        |         4.2 |
-| 1.05k       |         1.8 | 42.2k       |         4.3 |
-| 1.21k       |         1.9 | 48.7k       |         4.5 |
-| 1.40k       |         2.2 | 56.2k       |         5   |
-| 1.62k       |         2.3 | 64.9k       |         5.2 |
-| 1.87k       |         2.5 | 75.0k       |         5.3 |
-| 2.15k       |         2.7 | 86.6k       |         5.5 |
-| 2.49k       |         2.8 | 100k        |         3.1 |
-| 3.87k       |         2.9 | ≥115k       |         4.8 |
+| R SEL (Ω) | V OUT (V) | R SEL (Ω) | V OUT (V) |
+| - | - | - | - |
+| ≤95.3 | 3.3 | 3.74k | 3 |
+| 200 | 0.8 | 8.06k | 3.2 |
+| 309 | 0.9 | 12.4k | 3.4 |
+| 422 | 1 | 16.9 | 3.6 |
+| 536 | 1.1 | 21.5k | 3.7 |
+| 649 | 1.2 | 26.1 | 3.8 |
+| 768 | 1.3 | 30.9 | 4 |
+| 909 | 1.5 | 36.5 | 4.2 |
+| 1.05k | 1.8 | 42.2k | 4.3 |
+| 1.21k | 1.9 | 48.7k | 4.5 |
+| 1.40k | 2.2 | 56.2k | 5 |
+| 1.62k | 2.3 | 64.9k | 5.2 |
+| 1.87k | 2.5 | 75.0k | 5.3 |
+| 2.15k | 2.7 | 86.6k | 5.5 |
+| 2.49k | 2.8 | 100k | 3.1 |
+| 3.87k | 2.9 | ≥115k | 4.8 |
 
 ## Measuring the Efficiency
 
@@ -215,9 +215,9 @@ The MAX77505 is rated for operation under junction temperatures up to +125°C. N
 
 ## Ordering Information
 
-| PART            | U1 IC         | DEFAULT OUTPUT VOLTAGE   | TYPE   |
-|-----------------|---------------|--------------------------|--------|
-| MAX77505QEVKIT# | MAX77505AEFB+ | 3.3V                     | EV Kit |
+| PART | U1 IC | DEFAULT OUTPUT VOLTAGE | TYPE |
+| - | - | - | - |
+| MAX77505QEVKIT# | MAX77505AEFB+ | 3.3V | EV Kit |
 
 Evaluates: MAX77505
 
@@ -225,26 +225,26 @@ Evaluates: MAX77505
 
 ## MAX77505 EV Kit Bill of Materials
 
-| PART                                                             | QTY                                                              | MFG PART #                                                       | MANUFACTURER                                                     | VALUE                                                            | DESCRIPTION                                                                                                                                                       |
-|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|------------------------------------------------------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| C1, C2                                                           | 2                                                                | CGA4J1X7R1V475K125AE; CGA4J1X7R1V475K125AC                       | TDK;TDK                                                          | 4.7UF                                                            | CAP; SMT (0805); 4.7UF; 10%; 35V; X7R; CERAMIC                                                                                                                    |
-| C3                                                               | 1                                                                | C1005X7R1E224K050BB                                              | TDK                                                              | 0.22UF                                                           | CAP; SMT (0402); 0.22UF; 10%; 25V; X7R; CERAMIC                                                                                                                   |
-| C5                                                               | 1                                                                | C1005X7S0J225K050BC; RM155C70J225KE11                            | TDK;MURATA                                                       | 2.2UF                                                            | CAP; SMT (0402); 2.2UF; 10%; 6.3V; X7S; CERAMIC                                                                                                                   |
-| C6, C7                                                           | 2                                                                | GRM21BC71E106KE11                                                | MURATA                                                           | 10UF                                                             | CAP; SMT (0805); 10UF; 10%; 25V; X7S; CERAMIC                                                                                                                     |
-| L1                                                               | 1                                                                | 0420CDMCCDS-1R5MC                                                | SUMIDA                                                           | 1.5UH                                                            | INDUCTOR; SMT; COMPOSITE; 1.5UH; 20%; 4.9A                                                                                                                        |
-| U1                                                               | 1                                                                | MAX77505AEFB+                                                    | ANALOG DEVICES                                                   | MAX77 505AEF B+                                                  | EVKIT PART - IC; MAX77505AEFB+; 16V LOW IQ 3A/1.5A BUCK CONVERTER; PACKAGE CODE: F102A2F+3; PACKAGE OUTLINE DRAWING: 21-100644; LAND PATTERN: 90-100218; FC2QFN10 |
-| R3                                                               | 1                                                                | RC1608J000CS;CR0603-J/- 000ELF;RC0603JR-070RL                    | SAMSUNG ELECTRONICS;BO URNS;YAGEO PH                             | 0                                                                | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                                                                                           |
-| C8-C10                                                           | DNP                                                              | N/A                                                              | N/A                                                              | OPEN                                                             | CAPACITOR; SMT (0402); OPEN; FORMFACTOR                                                                                                                           |
-| R1                                                               | DNP                                                              | N/A                                                              | N/A                                                              | OPEN                                                             | RESISTOR; 0603; OPEN; FORMFACTOR                                                                                                                                  |
-| Components below this line are outside of the immediate MAX77505 | Components below this line are outside of the immediate MAX77505 | Components below this line are outside of the immediate MAX77505 | Components below this line are outside of the immediate MAX77505 | Components below this line are outside of the immediate MAX77505 | Components below this line are outside of the immediate MAX77505                                                                                                  |
-| AGND, AGND1, IN, OUT, PGND,                                      | 6                                                                | 9020 BUSS                                                        | WEICO WIRE                                                       | MAXIM PAD                                                        | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                                                          |
-| EN, POKB, SEL                                                    | 3                                                                | 5002                                                             | KEYSTONE                                                         | N/A                                                              | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                                                             |
-| EXT_VI O, INS, OUTS, VL                                          | 4                                                                | 5000                                                             | KEYSTONE                                                         | N/A                                                              | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                  |
-| J1                                                               | 1                                                                | PBC03DAAN                                                        | SULLINS ELECTRONICS CORP.                                        | PBC03 DAAN                                                       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; -65 DEGC TO +125 DEGC                                                                                  |
-| J2, J3                                                           | 2                                                                | PCC03SAAN                                                        | SULLINS                                                          | PCC03 SAAN                                                       | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                                                          |
-| MH1- MH4                                                         | 4                                                                | 9032                                                             | KEYSTONE                                                         | 9032                                                             | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                         |
-| PGND1 S, PGNDS                                                   | 2                                                                | 5001                                                             | KEYSTONE                                                         | N/A                                                              | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;                                                |
-| R2                                                               | 1                                                                | 3296Y-1-204LF                                                    | BOURNS                                                           | 200K                                                             | RESISTOR; THROUGH HOLE-RADIAL LEAD; 3296 SERIES; 200K OHM; 10%; 100PPM; 0.5W                                                                                      |
+| PART | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| C1, C2 | 2 | CGA4J1X7R1V475K125AE; CGA4J1X7R1V475K125AC | TDK;TDK | 4.7UF | CAP; SMT (0805); 4.7UF; 10%; 35V; X7R; CERAMIC |
+| C3 | 1 | C1005X7R1E224K050BB | TDK | 0.22UF | CAP; SMT (0402); 0.22UF; 10%; 25V; X7R; CERAMIC |
+| C5 | 1 | C1005X7S0J225K050BC; RM155C70J225KE11 | TDK;MURATA | 2.2UF | CAP; SMT (0402); 2.2UF; 10%; 6.3V; X7S; CERAMIC |
+| C6, C7 | 2 | GRM21BC71E106KE11 | MURATA | 10UF | CAP; SMT (0805); 10UF; 10%; 25V; X7S; CERAMIC |
+| L1 | 1 | 0420CDMCCDS-1R5MC | SUMIDA | 1.5UH | INDUCTOR; SMT; COMPOSITE; 1.5UH; 20%; 4.9A |
+| U1 | 1 | MAX77505AEFB+ | ANALOG DEVICES | MAX77 505AEF B+ | EVKIT PART - IC; MAX77505AEFB+; 16V LOW IQ 3A/1.5A BUCK CONVERTER; PACKAGE CODE: F102A2F+3; PACKAGE OUTLINE DRAWING: 21-100644; LAND PATTERN: 90-100218; FC2QFN10 |
+| R3 | 1 | RC1608J000CS;CR0603-J/- 000ELF;RC0603JR-070RL | SAMSUNG ELECTRONICS;BO URNS;YAGEO PH | 0 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |
+| C8-C10 | DNP | N/A | N/A | OPEN | CAPACITOR; SMT (0402); OPEN; FORMFACTOR |
+| R1 | DNP | N/A | N/A | OPEN | RESISTOR; 0603; OPEN; FORMFACTOR |
+| Components below this line are outside of the immediate MAX77505 | Components below this line are outside of the immediate MAX77505 | Components below this line are outside of the immediate MAX77505 | Components below this line are outside of the immediate MAX77505 | Components below this line are outside of the immediate MAX77505 | Components below this line are outside of the immediate MAX77505 |
+| AGND, AGND1, IN, OUT, PGND, | 6 | 9020 BUSS | WEICO WIRE | MAXIM PAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |
+| EN, POKB, SEL | 3 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |
+| EXT_VI O, INS, OUTS, VL | 4 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| J1 | 1 | PBC03DAAN | SULLINS ELECTRONICS CORP. | PBC03 DAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 6PINS; -65 DEGC TO +125 DEGC |
+| J2, J3 | 2 | PCC03SAAN | SULLINS | PCC03 SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| MH1- MH4 | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| PGND1 S, PGNDS | 2 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |
+| R2 | 1 | 3296Y-1-204LF | BOURNS | 200K | RESISTOR; THROUGH HOLE-RADIAL LEAD; 3296 SERIES; 200K OHM; 10%; 100PPM; 0.5W |
 
 www.analog.com
 
@@ -254,17 +254,17 @@ Evaluates: MAX77505
 
 ## Evaluates: MAX77505
 
-| PART         | QTY   | MFG PART #                                    | MANUFACTURER                         | VALUE        | DESCRIPTION                                                                                |
-|--------------|-------|-----------------------------------------------|--------------------------------------|--------------|--------------------------------------------------------------------------------------------|
-| R6           | 1     | RC1608J000CS;CR0603-J/- 000ELF;RC0603JR-070RL | SAMSUNG ELECTRONICS;BO URNS;YAGEO PH | 0            | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W                                                    |
-| R4           | 1     | RC0402FR-0710KL;CR0402- FX-1002GLF            | YAGEO;BOURNS                         | 10K          | RES; SMT (0402); 10K; 1%; +/- 100PPM/DEGC; 0.0630W                                         |
-| R5           | 1     | ERJ-2RKF1003                                  | PANASONIC                            | 100K         | RES; SMT (0402); 100K; 1%; +/- 100PPM/DEGC; 0.1000W                                        |
-| SW1          | 1     | EVQ-Q2K03W                                    | PANASONIC                            | EVQ- Q2K03 W | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC |
-| PCB          | 1     | MAX77505Q                                     | ANALOG DEVICES                       | PCB          | PCB:MAX77505Q                                                                              |
-| EV_KIT _BOX1 | 4     | NPC02SXON-RC                                  | SULLINS ELECTRONICS CORP.            |              | CONNECTOR; FEMALE; MINI SHUNT; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS               |
-| LX1, OUT1    | DNP   | SS-102-TT-2                                   | SAMTEC                               | SS-102- TT-2 | IC-SOCKET; SIP; STRAIGHT; PRECISION MACHINED SOCKET STRIP; OPEN FRAME; 2PINS; 100MIL       |
-| C11, C12     | DNP   | N/A                                           | N/A                                  | OPEN         | CAPACITOR; SMT (1206); OPEN; IPC MAXIMUM LAND PATTERN                                      |
-| C4           | 1     | T52M1107M035C0055                             | VISHAY                               | 100UF        | CAP; SMT (7360); 100UF; 20%; 35V; TANTALUM                                                 |
+| PART | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - |
+| R6 | 1 | RC1608J000CS;CR0603-J/- 000ELF;RC0603JR-070RL | SAMSUNG ELECTRONICS;BO URNS;YAGEO PH | 0 | RES; SMT (0603); 0; 5%; JUMPER; 0.1000W |
+| R4 | 1 | RC0402FR-0710KL;CR0402- FX-1002GLF | YAGEO;BOURNS | 10K | RES; SMT (0402); 10K; 1%; +/- 100PPM/DEGC; 0.0630W |
+| R5 | 1 | ERJ-2RKF1003 | PANASONIC | 100K | RES; SMT (0402); 100K; 1%; +/- 100PPM/DEGC; 0.1000W |
+| SW1 | 1 | EVQ-Q2K03W | PANASONIC | EVQ- Q2K03 W | SWITCH; SPST; SMT; 15V; 0.02A; LIGHT TOUCH SWITCH; RCOIL= OHM; RINSULATION= OHM; PANASONIC |
+| PCB | 1 | MAX77505Q | ANALOG DEVICES | PCB | PCB:MAX77505Q |
+| EV_KIT _BOX1 | 4 | NPC02SXON-RC | SULLINS ELECTRONICS CORP. |  | CONNECTOR; FEMALE; MINI SHUNT; 0.100IN CC; OPEN TOP; JUMPER; STRAIGHT; 2PINS |
+| LX1, OUT1 | DNP | SS-102-TT-2 | SAMTEC | SS-102- TT-2 | IC-SOCKET; SIP; STRAIGHT; PRECISION MACHINED SOCKET STRIP; OPEN FRAME; 2PINS; 100MIL |
+| C11, C12 | DNP | N/A | N/A | OPEN | CAPACITOR; SMT (1206); OPEN; IPC MAXIMUM LAND PATTERN |
+| C4 | 1 | T52M1107M035C0055 | VISHAY | 100UF | CAP; SMT (7360); 100UF; 20%; 35V; TANTALUM |
 
 ## MAX77505 Evaluation Kit
 
@@ -306,9 +306,9 @@ Evaluates: MAX77505
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/23           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/23 | Initial release | - |
 
 <!-- image -->
 

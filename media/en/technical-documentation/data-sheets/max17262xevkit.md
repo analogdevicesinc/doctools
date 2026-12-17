@@ -21,8 +21,8 @@ The MAX17262X EV kit includes the Maxim DS91230+ USB  interface,  IC  evaluation
 
 ## MAX17262 EV Kit Files
 
-| FILE                        | DECRIPTION                                  |
-|-----------------------------|---------------------------------------------|
+| FILE | DECRIPTION |
+| - | - |
 | MAX17262_Vx_x_x_Install.exe | Installs all EV kit files on your computer. |
 
 Ordering Information appears at end of data sheet.
@@ -82,11 +82,11 @@ The MAX17262 can be configured to use internal temper -ature measurements or an 
 
 ## Table 1. Communication Line Solder Points
 
-| COMMUNICATION LINE   | CONNECTION POINT   |
-|----------------------|--------------------|
-| SDA                  | J11                |
-| SCL                  | J12                |
-| GND                  | J13                |
+| COMMUNICATION LINE | CONNECTION POINT |
+| - | - |
+| SDA | J11 |
+| SCL | J12 |
+| GND | J13 |
 
 Figure 1. MAX17262 Board Connections
 
@@ -246,11 +246,11 @@ Figure 11. New Battery Selector Panel -HEWL
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE               |
-|----------------------------------------|--------------|-----------------------|
-| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com/en-us  |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com |
-| Vishay                                 | 402-563-6866 | www.vishay.com        |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Electronics North America, Inc. | 770-436-1300 | www.murata.com/en-us |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX17262 when contacting these component suppliers.
 
@@ -258,8 +258,8 @@ Note: Indicate that you are using the MAX17262 when contacting these component s
 
 # Denotes a RoHS-compliant device that may include lead(Pb) that is exempt under the RoHS requirements.
 
-| PART            | TYPE                 |
-|-----------------|----------------------|
+| PART | TYPE |
+| - | - |
 | MAX17262XEVKIT# | MAX17262REWL+ EV Kit |
 | MAX17262XEVKIT# | MAX17262HEWL+ EV Kit |
 
@@ -269,21 +269,21 @@ Note: Indicate that you are using the MAX17262 when contacting these component s
 
 ## MAX17262 EV Kit Bill of Materials
 
-| REF_DES                                                       | DNI/DNP                                                       | QTY                                                           | MFG PART #                                                    | MANUFACTURER                                                  | VALUE                                                         | DESCRIPTION                                                                                 | COMMENTS                                                      |
-|---------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------|
-| C1                                                            | -                                                             | 1                                                             | GRM155R71A104JA01                                             | MURATA                                                        | 0.1UF                                                         | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R   |                                                               |
-| C2                                                            | -                                                             | 1                                                             | GRM155R60J474KE19                                             | MURATA                                                        | 0.47UF                                                        | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 6.3V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |                                                               |
-| D2                                                            | -                                                             | 1                                                             | LTST-C190CKT                                                  | LITE-ON ELECTRONICS INC.                                      | LTST-C190CKT                                                  | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC             |                                                               |
-| D3-D5                                                         | -                                                             | 3                                                             | BZX384-C5V6                                                   | NXP                                                           | 5.6V                                                          | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC                    |                                                               |
-| J1                                                            | -                                                             | 1                                                             | 95009-7661                                                    | MOLEX                                                         | 95009-7661                                                    | CONNECTOR; FEMALE; THROUGH HOLE; FLUSH MOUNT RJ-11 MODULAR JACK; RIGHT ANGLE; 6PINS         |                                                               |
-| R11                                                           | -                                                             | 1                                                             | CRCW04021K00FK; RC0402FR-071KL                                | VISHAY DALE;YAGEO PHICOMP                                     | 1K                                                            | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM                                         |                                                               |
-| R12, R13                                                      | -                                                             | 2                                                             | CRCW0402150RFK; 9C04021A1500FL                                | VISHAY DALE;YAGEO                                             | 150                                                           | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM                                    |                                                               |
-| RT1                                                           | -                                                             | 1                                                             | NCP15XH103F03RC                                               | MURATA                                                        | 10K                                                           | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1%                          |                                                               |
-| U1                                                            | -                                                             | 1                                                             | MAX17262REWL+                                                 | MAXIM                                                         | MAX17262REWL+                                                 | EVKIT PART - IC; MAX17262REWL+; PACKAGE OUTLINE: 21-100168; PACKAGE CODE: W91G1+2           | USE FOR REWL BOARD                                            |
-| U1                                                            | -                                                             | 1                                                             | MAX17262HEWL+                                                 | MAXIM                                                         | MAX17262HEWL+                                                 | EVKIT PART - IC; MAX17262HEWL+; PACKAGE OUTLINE: 21-100168; PACKAGE CODE: W91G1+2           | USE FOR HEWL BOARD                                            |
-| PCB                                                           | -                                                             | 1                                                             | MAX17262XWLP                                                  | MAXIM                                                         | PCB                                                           | PCB:MAX17262XWLP                                                                            | -                                                             |
-| MOD1                                                          | DNI                                                           | 1                                                             | 89-91230+000                                                  | MAXIM                                                         | 89-91230+000                                                  | MODULE; DS91230 CONNECTOR EVAL KIT+                                                         | COMMUNICATION INTERFACE KIT                                   |
-| NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE                               | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE |
+| REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - |
+| C1 | - | 1 | GRM155R71A104JA01 | MURATA | 0.1UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.1UF; 10V; TOL=5%; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| C2 | - | 1 | GRM155R60J474KE19 | MURATA | 0.47UF | CAPACITOR; SMT (0402); CERAMIC CHIP; 0.47UF; 6.3V; TOL=10%; TG=-55 DEGC TO +85 DEGC; TC=X5R |  |
+| D2 | - | 1 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | LTST-C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC |  |
+| D3-D5 | - | 3 | BZX384-C5V6 | NXP | 5.6V | DIODE; ZNR; SMT (SOD-323); Vz=5.6V; Izm=0.000001A; -65 DEGC TO +150 DEGC |  |
+| J1 | - | 1 | 95009-7661 | MOLEX | 95009-7661 | CONNECTOR; FEMALE; THROUGH HOLE; FLUSH MOUNT RJ-11 MODULAR JACK; RIGHT ANGLE; 6PINS |  |
+| R11 | - | 1 | CRCW04021K00FK; RC0402FR-071KL | VISHAY DALE;YAGEO PHICOMP | 1K | RESISTOR; 0402; 1K; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| R12, R13 | - | 2 | CRCW0402150RFK; 9C04021A1500FL | VISHAY DALE;YAGEO | 150 | RESISTOR; 0402; 150 OHM; 1%; 100PPM; 0.0625W; THICK FILM |  |
+| RT1 | - | 1 | NCP15XH103F03RC | MURATA | 10K | THERMISTOR; SMT (0402); THICK FILM (NICKEL PLATED); 10K; TOL=+/-1% |  |
+| U1 | - | 1 | MAX17262REWL+ | MAXIM | MAX17262REWL+ | EVKIT PART - IC; MAX17262REWL+; PACKAGE OUTLINE: 21-100168; PACKAGE CODE: W91G1+2 | USE FOR REWL BOARD |
+| U1 | - | 1 | MAX17262HEWL+ | MAXIM | MAX17262HEWL+ | EVKIT PART - IC; MAX17262HEWL+; PACKAGE OUTLINE: 21-100168; PACKAGE CODE: W91G1+2 | USE FOR HEWL BOARD |
+| PCB | - | 1 | MAX17262XWLP | MAXIM | PCB | PCB:MAX17262XWLP | - |
+| MOD1 | DNI | 1 | 89-91230+000 | MAXIM | 89-91230+000 | MODULE; DS91230 CONNECTOR EVAL KIT+ | COMMUNICATION INTERFACE KIT |
+| NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE | NOTE: DNI--> DO NOT INSTALL (PACKOUT) ; DNP--> DO NOT PROCURE |
 
 Evaluates: MAX17262
 
@@ -325,10 +325,10 @@ MAX17262 EV Kit PCB Layout-Bottom Layer
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                                                                                              | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 08/18           | Initial release                                                                                                                                                                                                                                                                                                                          | -               |
-|                 1 | 7/22            | Updated Communication Port section, Figure 2, Figure 3, ModelGauge m5 Tab section, Figure 5, Graphs Tab , Registers Tab , Configure Tab , and ModelGauge m5 EZ Configuration sections, Figure 10, Ordering Information table, and MAX17262 EV Kit Bill of Materials , added Figure 4, Figure 6, Figure 11, and MAX17262 EV Kit Schematic | 3-12, 14        |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 08/18 | Initial release | - |
+| 1 | 7/22 | Updated Communication Port section, Figure 2, Figure 3, ModelGauge m5 Tab section, Figure 5, Graphs Tab , Registers Tab , Configure Tab , and ModelGauge m5 EZ Configuration sections, Figure 10, Ordering Information table, and MAX17262 EV Kit Bill of Materials , added Figure 4, Figure 6, Figure 11, and MAX17262 EV Kit Schematic | 3-12, 14 |
 
 <!-- image -->
 

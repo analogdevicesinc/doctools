@@ -31,8 +31,8 @@ Microsoft Corp.
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX3111EEVKIT+ | EV Kit |
 
 Figure 1. MAX3111E EV Kit Block Diagram (RS-232)
@@ -41,65 +41,65 @@ Figure 1. MAX3111E EV Kit Block Diagram (RS-232)
 
 ## MAX3111E Evaluation Kit
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| C1-C9         |     9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C10, C11      |     2 | 39pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H390J   |
-| C12, C13      |     2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J   |
-| C14           |     1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K   |
-| D1            |     1 | Super red, 7-segment, common cathode LED                            |
-| D2, D3, D4    |     3 | Green LEDs (0603)                                                   |
-| D5            |       | High-speed IR emitting diode Vishay TSHF5410                        |
-| D6            |     1 | Silicon PIN photodiode Vishay BPV22NF                               |
-| J1            |     1 | DB-9 female R/A 0.318in D-SUB serial port connector                 |
-| J2            |     0 | Not installed, vertical dual-row header (2 x 5)                     |
-| JU1, JU2      |     2 | 2-pin headers                                                       |
-| JU3, JU4      |     2 | 3-pin headers                                                       |
-| JU5           |     1 | 20-pin (2 x 10) header                                              |
-| R1            |     1 | 200 /g01 ±5%, 8-element chip resistor network (0603 x 8)            |
-| R2, R3, R4    |     3 | 10k /g01 ±5% resistors (0603)                                       |
-| R5, R6, R7    |     3 | 150 /g01 ±5% resistors (0603)                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1-C9 | 9 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C10, C11 | 2 | 39pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H390J |
+| C12, C13 | 2 | 10pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J |
+| C14 | 1 | 10µF ±10%, 10V X5R ceramic capacitor (0805) Murata GRM21BR61A106K |
+| D1 | 1 | Super red, 7-segment, common cathode LED |
+| D2, D3, D4 | 3 | Green LEDs (0603) |
+| D5 |  | High-speed IR emitting diode Vishay TSHF5410 |
+| D6 | 1 | Silicon PIN photodiode Vishay BPV22NF |
+| J1 | 1 | DB-9 female R/A 0.318in D-SUB serial port connector |
+| J2 | 0 | Not installed, vertical dual-row header (2 x 5) |
+| JU1, JU2 | 2 | 2-pin headers |
+| JU3, JU4 | 2 | 3-pin headers |
+| JU5 | 1 | 20-pin (2 x 10) header |
+| R1 | 1 | 200 /g01 ±5%, 8-element chip resistor network (0603 x 8) |
+| R2, R3, R4 | 3 | 10k /g01 ±5% resistors (0603) |
+| R5, R6, R7 | 3 | 150 /g01 ±5% resistors (0603) |
 
 ## Component List
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| R8            |     1 | 182 /g01 ±1% resistor (1206)                                  |
-| SW1-SW4       |     4 | Momentary pushbutton switches                                 |
-| SW5           |     1 | 8-position DIP switch, top-slide surface mount                |
-| SW6           |     1 | 12-position DIP switch, top-slide surface mount               |
-| U1            |     1 | SPI/MICROWIRE-compatible UART (28 Wide SO) Maxim MAX3111ECWI+ |
-| U2            |     1 | IrDA infrared transceiver (8 SO) Maxim MAX3120CSA+            |
-| U3            |     1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+              |
-| U4            |     1 | Digital temperature sensor (6 TDFN-EP*) Maxim MAX6626PMTT+    |
-| U5            |     1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+                    |
-| U6            |     1 | Octal buffer (20 TSSOP)                                       |
-| U7            |     1 | Dual inverting buffer (8 SSOP)                                |
-| Y1            |     1 | 3.6864MHz crystal ECS ECS-36-20-5PX-TR                        |
-| Y2            |     1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF               |
-| -             |    13 | Shunts                                                        |
-| -             |     1 | DB9 male-to-DB9 female serial straight-through cable          |
-| -             |     1 | PCB: MAX3111E Evaluation Kit+                                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R8 | 1 | 182 /g01 ±1% resistor (1206) |
+| SW1-SW4 | 4 | Momentary pushbutton switches |
+| SW5 | 1 | 8-position DIP switch, top-slide surface mount |
+| SW6 | 1 | 12-position DIP switch, top-slide surface mount |
+| U1 | 1 | SPI/MICROWIRE-compatible UART (28 Wide SO) Maxim MAX3111ECWI+ |
+| U2 | 1 | IrDA infrared transceiver (8 SO) Maxim MAX3120CSA+ |
+| U3 | 1 | Microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U4 | 1 | Digital temperature sensor (6 TDFN-EP*) Maxim MAX6626PMTT+ |
+| U5 | 1 | LDO regulator (5 SC70) Maxim MAX8511EXK25+ |
+| U6 | 1 | Octal buffer (20 TSSOP) |
+| U7 | 1 | Dual inverting buffer (8 SSOP) |
+| Y1 | 1 | 3.6864MHz crystal ECS ECS-36-20-5PX-TR |
+| Y2 | 1 | 16MHz crystal Hong Kong X'tals SSM1600000E18FAF |
+| - | 13 | Shunts |
+| - | 1 | DB9 male-to-DB9 female serial straight-through cable |
+| - | 1 | PCB: MAX3111E Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note: Indicate that you are using the MAX3111E when contacting these component suppliers.
 
 ## MAX3111E EV Kit Files
 
-| FILE         | DESCRIPTION                                |
-|--------------|--------------------------------------------|
-| MAX3111E.EXE | Application program                        |
-| INSTALL.EXE  | Installs the EV kit files on your computer |
-| UNINST.INI   | Uninstalls the EV kit software             |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX3111E.EXE | Application program |
+| INSTALL.EXE | Installs the EV kit files on your computer |
+| UNINST.INI | Uninstalls the EV kit software |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -297,84 +297,84 @@ Figure 4. EV Kit Block Diagram (IR and RS-232)
 
 ## Table 1. MAX3111E EV Kit Jumper Descriptions (JU1-JU5)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                    |
-|----------|------------------|----------------------------------------------------------------|
-| JU1      | Open*            | Normal operation                                               |
-| JU1      | 1-2              | Short RS-232 TX and RX lines for EV kit RS-232 loopback test   |
-| JU2      | Open*            | Normal operation                                               |
-| JU2      | 1-2              | Short RS-232 RTS and CTS lines for EV kit RS-232 loopback test |
-| JU3      | 2-3*             | Normal operation                                               |
-| JU3      | 1-2              | MAX3111E RX line connected to IR module                        |
-| JU4      | 2-3*             | Normal operation                                               |
-| JU4      | 1-2              | MAX3111E TX line connected to IR module                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | Open* | Normal operation |
+| JU1 | 1-2 | Short RS-232 TX and RX lines for EV kit RS-232 loopback test |
+| JU2 | Open* | Normal operation |
+| JU2 | 1-2 | Short RS-232 RTS and CTS lines for EV kit RS-232 loopback test |
+| JU3 | 2-3* | Normal operation |
+| JU3 | 1-2 | MAX3111E RX line connected to IR module |
+| JU4 | 2-3* | Normal operation |
+| JU4 | 1-2 | MAX3111E TX line connected to IR module |
 
-| JUMPER             | SHUNT POSITION   | DESCRIPTION                                              |
-|--------------------|------------------|----------------------------------------------------------|
-| JU5, rows 1-7      | Closed*          | MAX3111E connected to the on-board µC                    |
-| JU5, rows 1-7      | Open             | MAX3111E connected to an external µC                     |
-| JU5, row 8         | No shunt         | Both pins connected to GND                               |
-| JU5, rows 9 and 10 | Closed           | PC communicates directly with the on-board µC            |
-| JU5, rows 9 and 10 | Open*            | PCcommunicates with the on-board µC through the MAX3111E |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU5, rows 1-7 | Closed* | MAX3111E connected to the on-board µC |
+| JU5, rows 1-7 | Open | MAX3111E connected to an external µC |
+| JU5, row 8 | No shunt | Both pins connected to GND |
+| JU5, rows 9 and 10 | Closed | PC communicates directly with the on-board µC |
+| JU5, rows 9 and 10 | Open* | PCcommunicates with the on-board µC through the MAX3111E |
 
 *Default position.
 
 ## Table 2. MAX3111E EV Kit DIP Switch SW5 Descriptions
 
-| SWITCH   | POSITION   | DIP SWITCH STATES   | CONFIGURATION BITS   |
-|----------|------------|---------------------|----------------------|
-| SW5-1    | On*        | SW5.1 = 0           | N/A                  |
-| SW5-1    | Off        | SW5.1 = 1           | N/A                  |
-| SW5-2    | On*        | SW5.2 = 0           | SHDNi = 0            |
-| SW5-2    | Off        | SW5.2 = 1           | SHDNi = 1            |
-| SW5-3    | On*        | SW5.3 = 0           | N/A                  |
-| SW5-3    | Off        | SW5.3 = 1           | N/A                  |
-| SW5-4    | On*        | SW5.4 = 0           | N/A                  |
-| SW5-4    | Off        | SW5.4 = 1           | N/A                  |
+| SWITCH | POSITION | DIP SWITCH STATES | CONFIGURATION BITS |
+| - | - | - | - |
+| SW5-1 | On* | SW5.1 = 0 | N/A |
+| SW5-1 | Off | SW5.1 = 1 | N/A |
+| SW5-2 | On* | SW5.2 = 0 | SHDNi = 0 |
+| SW5-2 | Off | SW5.2 = 1 | SHDNi = 1 |
+| SW5-3 | On* | SW5.3 = 0 | N/A |
+| SW5-3 | Off | SW5.3 = 1 | N/A |
+| SW5-4 | On* | SW5.4 = 0 | N/A |
+| SW5-4 | Off | SW5.4 = 1 | N/A |
 
-| SWITCH   | POSITION   | DIP SWITCH STATES   | CONFIGURATION BITS   |
-|----------|------------|---------------------|----------------------|
-| SW5-5    | On*        | SW5.5 = 0           | N/A                  |
-| SW5-5    | Off        | SW5.5 = 1           | N/A                  |
-| SW5-6    | On*        | SW5.6 = 0           | N/A                  |
-| SW5-6    | Off        | SW5.6 = 1           | N/A                  |
-| SW5-7    | On*        | SW5.7 = 0           | IR = 0               |
-| SW5-7    | Off        | SW5.7 = 1           | IR = 1               |
-| SW5-8    | On*        | SW5.8 = 0           | ST = 0               |
-| SW5-8    | Off        | SW5.8 = 1           | ST = 1               |
+| SWITCH | POSITION | DIP SWITCH STATES | CONFIGURATION BITS |
+| - | - | - | - |
+| SW5-5 | On* | SW5.5 = 0 | N/A |
+| SW5-5 | Off | SW5.5 = 1 | N/A |
+| SW5-6 | On* | SW5.6 = 0 | N/A |
+| SW5-6 | Off | SW5.6 = 1 | N/A |
+| SW5-7 | On* | SW5.7 = 0 | IR = 0 |
+| SW5-7 | Off | SW5.7 = 1 | IR = 1 |
+| SW5-8 | On* | SW5.8 = 0 | ST = 0 |
+| SW5-8 | Off | SW5.8 = 1 | ST = 1 |
 
 *Default position.
 
 ## Table 3. MAX3111E EV Kit DIP Switch SW6 Descriptions
 
-| SWITCH   | POSITION   | DIP SWITCH STATES   | CONFIGURATION BITS   |
-|----------|------------|---------------------|----------------------|
-| SW6-1    | On*        | SW6.1 = 0           | PE = 0               |
-| SW6-1    | Off        | SW6.1 = 1           | PE = 1               |
-| SW6-2    | On*        | SW6.2 = 0           | L = 0                |
-| SW6-2    | Off        | SW6.2 = 1           | L = 1                |
-| SW6-3    | On*        | SW6.3 = 0           | N/A                  |
-| SW6-3    | Off        | SW6.3 = 1           | N/A                  |
-| SW6-4    | On*        | SW6.4 = 0           | B3 = 0               |
-| SW6-4    | Off        | SW6.4 = 1           | B3 = 1               |
-| SW6-5    | On*        | SW6.5 = 0           | B2 = 0               |
-| SW6-5    | Off        | SW6.5 = 1           | B2 = 1               |
-| SW6-6    | On*        | SW6.6 = 0           | B1 = 0               |
-| SW6-6    | Off        | SW6.6 = 1           | B1 = 1               |
+| SWITCH | POSITION | DIP SWITCH STATES | CONFIGURATION BITS |
+| - | - | - | - |
+| SW6-1 | On* | SW6.1 = 0 | PE = 0 |
+| SW6-1 | Off | SW6.1 = 1 | PE = 1 |
+| SW6-2 | On* | SW6.2 = 0 | L = 0 |
+| SW6-2 | Off | SW6.2 = 1 | L = 1 |
+| SW6-3 | On* | SW6.3 = 0 | N/A |
+| SW6-3 | Off | SW6.3 = 1 | N/A |
+| SW6-4 | On* | SW6.4 = 0 | B3 = 0 |
+| SW6-4 | Off | SW6.4 = 1 | B3 = 1 |
+| SW6-5 | On* | SW6.5 = 0 | B2 = 0 |
+| SW6-5 | Off | SW6.5 = 1 | B2 = 1 |
+| SW6-6 | On* | SW6.6 = 0 | B1 = 0 |
+| SW6-6 | Off | SW6.6 = 1 | B1 = 1 |
 
-| SWITCH   | POSITION   | DIP SWITCH STATES   | CONFIGURATION BITS   |
-|----------|------------|---------------------|----------------------|
-| SW6-7    | On*        | SW6.7 = 0           | B0 = 0               |
-| SW6-7    | Off        | SW6.7 = 1           | B0 = 1               |
-| SW6-8    | On*        | SW6.8 = 0           | N/A                  |
-| SW6-8    | Off        | SW6.8 = 1           | N/A                  |
-| SW6-9    | On*        | SW6.9 = 0           | TE = 0               |
-| SW6-9    | Off        | SW6.9 = 1           | TE = 1               |
-| SW6-10   | On*        | SW6.10 = 0          | RTS = 0              |
-| SW6-10   | Off        | SW6.10 = 1          | RTS = 1              |
-| SW6-11   | On*        | SW6.11 = 0          | Pt = 0               |
-| SW6-11   | Off        | SW6.11 = 1          | Pt = 1               |
-| SW6-12   | On*        | SW6.12 = 0          | N/A                  |
-| SW6-12   | Off        | SW6.12 = 1          | N/A                  |
+| SWITCH | POSITION | DIP SWITCH STATES | CONFIGURATION BITS |
+| - | - | - | - |
+| SW6-7 | On* | SW6.7 = 0 | B0 = 0 |
+| SW6-7 | Off | SW6.7 = 1 | B0 = 1 |
+| SW6-8 | On* | SW6.8 = 0 | N/A |
+| SW6-8 | Off | SW6.8 = 1 | N/A |
+| SW6-9 | On* | SW6.9 = 0 | TE = 0 |
+| SW6-9 | Off | SW6.9 = 1 | TE = 1 |
+| SW6-10 | On* | SW6.10 = 0 | RTS = 0 |
+| SW6-10 | Off | SW6.10 = 1 | RTS = 1 |
+| SW6-11 | On* | SW6.11 = 0 | Pt = 0 |
+| SW6-11 | Off | SW6.11 = 1 | Pt = 1 |
+| SW6-12 | On* | SW6.12 = 0 | N/A |
+| SW6-12 | Off | SW6.12 = 1 | N/A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

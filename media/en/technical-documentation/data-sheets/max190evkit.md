@@ -20,9 +20,9 @@ TheMAX190EVkitcanalsodemonstrateMAX191 performance. The MAx191 offers a few impr
 
 ## Ordering Information
 
-| PART             | TEMP. RANGE   | BOARD TYPE   |
-|------------------|---------------|--------------|
-| MAX190EVKIT-DIP* | 0'℃to+70℃     | Through-Hole |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX190EVKIT-DIP* | 0'℃to+70℃ | Through-Hole |
 
 ToevaluatetheMAX191,orderafreesampleof the MAX191BCNGby calling toll free 1-800-998-8800\_or retuming on of the request cards found inside every A/D ConverterDesign Guide.
 
@@ -38,46 +38,46 @@ ToevaluatetheMAX191,orderafreesampleof the MAX191BCNGby calling toll free 1-800-
 
 ## Component List
 
-| DESIGNATION                   |   QUANTITY | DESCRIPTION                   |
-|-------------------------------|------------|-------------------------------|
-| BT1                           |          1 | Battery holder                |
-| C3, C4                        |          2 | 15pFcapacitors                |
-| C1, C5-C7,C9-C13, C15,C18-C22 |         15 | 0.1μF capacitors              |
-| C8                            |          2 | 47uF capacitors               |
-| C2,C17,C16                    |          3 | 4.7uFcapacitors               |
-| C14                           |          1 | 100uFcapacitor                |
-| CR1,CR2                       |          2 | 1N4001 diodes                 |
-| CR3,CR4                       |          2 | 1N4148diodes                  |
-| CR5                           |          1 | 1N5817diode                   |
-| J1                            |          1 | 2-wire connector              |
-|                               |          1 | On-Shore Technologies' ED1603 |
-| J2                            |          1 | D25femaleconnector            |
-| JU1                           |          1 | 3-pinheader                   |
-| JU2                           |          1 | 2-pinheader                   |
-| Q1                            |          1 | 2N7000                        |
-| R1, R2, R4                    |          3 | 100kQresistor                 |
-| R3                            |          1 | 10kQresistor                  |
-| R5                            |          1 | 10kQresistor                  |
-| R6                            |          1 | 20kQresistor                  |
-| RP1                           |          1 | 10kQ9-resistorSIP             |
-| RP2                           |          1 | 100kQ9-resistorSIP            |
-| S1                            |          1 | Switch, SPST                  |
-|                               |          1 | C&K7101SD9ABE                 |
-| U1                            |          1 | 74HCT138                      |
-| U2                            |          1 | 80C32-P                       |
-| U3                            |          1 | 74HCT393                      |
-| U4                            |          1 | 74HC373                       |
-| U5                            |          1 | MAX190                        |
-| U6                            |          1 | MAX667                        |
-| U7                            |          1 | MAX699                        |
-| U8                            |          1 | 27C64                         |
-| U9                            |          1 | 6264LP                        |
-| U10                           |          1 | MAX233                        |
-| U11                           |          1 | 74HCT266                      |
-| U12                           |          1 | 74HC74                        |
-| Y1                            |          1 | 11.0592MHzCTS CTX078          |
-| None                          |          1 | 28-pin IC socket              |
-| None                          |          1 | 40-pinIC socket               |
+| DESIGNATION | QUANTITY | DESCRIPTION |
+| - | - | - |
+| BT1 | 1 | Battery holder |
+| C3, C4 | 2 | 15pFcapacitors |
+| C1, C5-C7,C9-C13, C15,C18-C22 | 15 | 0.1μF capacitors |
+| C8 | 2 | 47uF capacitors |
+| C2,C17,C16 | 3 | 4.7uFcapacitors |
+| C14 | 1 | 100uFcapacitor |
+| CR1,CR2 | 2 | 1N4001 diodes |
+| CR3,CR4 | 2 | 1N4148diodes |
+| CR5 | 1 | 1N5817diode |
+| J1 | 1 | 2-wire connector |
+|  | 1 | On-Shore Technologies' ED1603 |
+| J2 | 1 | D25femaleconnector |
+| JU1 | 1 | 3-pinheader |
+| JU2 | 1 | 2-pinheader |
+| Q1 | 1 | 2N7000 |
+| R1, R2, R4 | 3 | 100kQresistor |
+| R3 | 1 | 10kQresistor |
+| R5 | 1 | 10kQresistor |
+| R6 | 1 | 20kQresistor |
+| RP1 | 1 | 10kQ9-resistorSIP |
+| RP2 | 1 | 100kQ9-resistorSIP |
+| S1 | 1 | Switch, SPST |
+|  | 1 | C&K7101SD9ABE |
+| U1 | 1 | 74HCT138 |
+| U2 | 1 | 80C32-P |
+| U3 | 1 | 74HCT393 |
+| U4 | 1 | 74HC373 |
+| U5 | 1 | MAX190 |
+| U6 | 1 | MAX667 |
+| U7 | 1 | MAX699 |
+| U8 | 1 | 27C64 |
+| U9 | 1 | 6264LP |
+| U10 | 1 | MAX233 |
+| U11 | 1 | 74HCT266 |
+| U12 | 1 | 74HC74 |
+| Y1 | 1 | 11.0592MHzCTS CTX078 |
+| None | 1 | 28-pin IC socket |
+| None | 1 | 40-pinIC socket |
 
 ## Quick Reference
 
@@ -208,48 +208,48 @@ The following diagrams show the connections between theterminal and theMAX190EVk
 
 For D25 (25-pin) to D25 connectors (standard adapters are availablefor thisconfiguration):
 
-| Terminai Connector(DTE)   | Terminai Connector(DTE)   | MAX190 Connector (DCE)   | MAX190 Connector (DCE)   |
-|---------------------------|---------------------------|--------------------------|--------------------------|
-| Signal                    | Pin                       | Pin                      | Signal                   |
-| Ground                    | 1                         | -1                       | Ground                   |
-| TxD                       | 2                         | 2                        | TxD                      |
-| RxD                       | 3                         | 3                        | RxD                      |
-| RTS                       | 4                         | 4                        | RTS                      |
-| CTS                       | 5                         | 5                        | CTS                      |
-| DSR                       | 6                         | 6                        | DSR                      |
-| Ground                    | 7                         | 7                        | Ground                   |
-| DCD                       | 8                         | 8                        | DCD                      |
-| DTR                       |                           | 20 --- 20                | DTR                      |
-| (RI)                      |                           | 22 --- 22                | (RI)                     |
+| Terminai Connector(DTE) | Terminai Connector(DTE) | MAX190 Connector (DCE) | MAX190 Connector (DCE) |
+| - | - | - | - |
+| Signal | Pin | Pin | Signal |
+| Ground | 1 | -1 | Ground |
+| TxD | 2 | 2 | TxD |
+| RxD | 3 | 3 | RxD |
+| RTS | 4 | 4 | RTS |
+| CTS | 5 | 5 | CTS |
+| DSR | 6 | 6 | DSR |
+| Ground | 7 | 7 | Ground |
+| DCD | 8 | 8 | DCD |
+| DTR |  | 20 --- 20 | DTR |
+| (RI) |  | 22 --- 22 | (RI) |
 
 For D9 (9-pin) to D9 connectors (standard adapters are available for this configuration):
 
-| Terminal Connector (DTE)   | Terminal Connector (DTE)   | MAX190 Connector (DCE)   | MAX190 Connector (DCE)   |
-|----------------------------|----------------------------|--------------------------|--------------------------|
-| Signal                     | Pin                        | Pin                      | Signal                   |
-| DCD                        | 1- 8                       | 1- 8                     | DCD                      |
-| RxD                        | 2 -3                       | 2 -3                     | RxD                      |
-| TxD                        | -2                         | -2                       | TxD                      |
-| DTR                        | - 20                       | - 20                     | DTR                      |
-| Ground                     | - 7                        | - 7                      | Ground                   |
-| DSR                        | --6                        | --6                      | DSR                      |
-| RTS                        | 7 -- - 4                   | 7 -- - 4                 | RTS                      |
-| CTS                        | 8 -- 5                     | 8 -- 5                   | CTS                      |
-| (RI)                       | -22                        | -22                      | (RI)                     |
+| Terminal Connector (DTE) | Terminal Connector (DTE) | MAX190 Connector (DCE) | MAX190 Connector (DCE) |
+| - | - | - | - |
+| Signal | Pin | Pin | Signal |
+| DCD | 1- 8 | 1- 8 | DCD |
+| RxD | 2 -3 | 2 -3 | RxD |
+| TxD | -2 | -2 | TxD |
+| DTR | - 20 | - 20 | DTR |
+| Ground | - 7 | - 7 | Ground |
+| DSR | --6 | --6 | DSR |
+| RTS | 7 -- - 4 | 7 -- - 4 | RTS |
+| CTS | 8 -- 5 | 8 -- 5 | CTS |
+| (RI) | -22 | -22 | (RI) |
 
 For Macintosh mini 8-pin DIN to D25 connectors:
 
-| Terminal Connector (DTE)   | Terminal Connector (DTE)   | MAX190 Connector (DCE)   | MAX190 Connector (DCE)   |
-|----------------------------|----------------------------|--------------------------|--------------------------|
-| Signal                     | Pin                        | Pin                      | Signal                   |
-| DTR                        | -20                        | -20                      | DTR                      |
-| CTS                        | 2 5                        | 2 5                      | CTS                      |
-| TxD                        | 3 2                        | 3 2                      | TxD                      |
-| Ground                     | 4                          | 4                        | Ground                   |
-| RxD                        | 5 3                        | 5 3                      | RxD                      |
-| not used                   | 6                          | 6                        |                          |
-| not used                   | 7                          | 7                        |                          |
-| not used                   | 8                          | 8                        |                          |
+| Terminal Connector (DTE) | Terminal Connector (DTE) | MAX190 Connector (DCE) | MAX190 Connector (DCE) |
+| - | - | - | - |
+| Signal | Pin | Pin | Signal |
+| DTR | -20 | -20 | DTR |
+| CTS | 2 5 | 2 5 | CTS |
+| TxD | 3 2 | 3 2 | TxD |
+| Ground | 4 | 4 | Ground |
+| RxD | 5 3 | 5 3 | RxD |
+| not used | 6 | 6 |  |
+| not used | 7 | 7 |  |
+| not used | 8 | 8 |  |
 
 The board supplies a fixed DATA SET READY (DSR), CLEAR TO SEND (CTS) and CARRIER DETECT (CD) to the interface at all times when it is powered up.
 
@@ -389,12 +389,12 @@ TheRAM Related commandsareusefulwhentheoptional 8kbyte RAM chip is installed in 
 
 The monitor continuously fills the RAM with the following bit pattems, and then reads the data back to verify RAM integrity:
 
-|   BINARY | HEX   |
-|----------|-------|
-|        0 | 00    |
-| 11111111 | FF    |
-| 01010101 | 55    |
-| 10101010 | AA    |
+| BINARY | HEX |
+| - | - |
+| 0 | 00 |
+| 11111111 | FF |
+| 01010101 | 55 |
+| 10101010 | AA |
 
 The RAM test runs until the monitor receives any character. The results are displayed as errors, which are detected at the beginning of each test pattern run.
 

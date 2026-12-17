@@ -5,17 +5,17 @@
 
 The MAX14504 evaluation kit (EV kit) provides a proven design to evaluate the MAX14504 dual single-pole/double-throw (SPDT) audio switch. The MAX14504 features negative signal capability and passes signals from -VCC to  +VCC without distortion. The MAX14504 EV kit operates from a 5.5V to 16V input voltage range and provides easy reconfiguration for setting the MAX14504 VCC input voltage.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                               |
-|---------------|-------|-------------------------------------------------------------------------------------------|
-| C1            |     0 | Not installed, ceramic capacitor (0805)                                                   |
-| C2, C4        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K |
-| C3            |     1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M  |
-| C5            |     1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K |
-| GND           |     1 | Miniature black test point                                                                |
-| JU1           |     1 | 5-pin header                                                                              |
-| JU2           |     1 | 2-pin header                                                                              |
-| JU3, JU4      |     2 | 3-pin headers                                                                             |
-| OUT           |     1 | 3.5mm stereo headphone jack                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, ceramic capacitor (0805) |
+| C2, C4 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K |
+| C3 | 1 | 10µF ±20%, 6.3V X5R ceramic capacitor (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M |
+| C5 | 1 | 3300pF ±10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K |
+| GND | 1 | Miniature black test point |
+| JU1 | 1 | 5-pin header |
+| JU2 | 1 | 2-pin header |
+| JU3, JU4 | 2 | 3-pin headers |
+| OUT | 1 | 3.5mm stereo headphone jack |
 
 ## Features
 
@@ -28,36 +28,36 @@ The MAX14504 evaluation kit (EV kit) provides a proven design to evaluate the MA
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX14504EVKIT+ | EV Kit |
 
 ## Component List
 
 *EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                |
-|---------------|-------|----------------------------------------------------------------------------|
-| R1            |     1 | 100k Ω ±1% resistor (0603)                                                 |
-| R2            |     1 | 115k Ω ±1% resistor (0603)                                                 |
-| R3            |     1 | 78.7k Ω ±1% resistor (0603)                                                |
-| R4            |     1 | 52.3k Ω ±1% resistor (0603)                                                |
-| R5            |     1 | 41.2k Ω ±1% resistor (0603)                                                |
-| R6            |     1 | 32.4k Ω ±1% resistor (0603)                                                |
-| R7            |     1 | 0 Ω ±5% resistor (0805)                                                    |
-| R8-R11        |     4 | 0 Ω ±5% resistors (1206)                                                   |
-| U1            |     1 | Dual SPDT audio switch (12 WLP) Maxim MAX14504EWC+ (Top Mark: AAH)         |
-| U2            |     1 | Adjustable LDO regulator (8 TDFN-EP*) Maxim MAX6771TALD2+ (Top Mark: +BEG) |
-| VCC           |     1 | Miniature red test point                                                   |
-| -             |     3 | Shunts (JU1, JU3, JU4)                                                     |
-| -             |     1 | PCB: MAX14504 Evaluation Kit+                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R1 | 1 | 100k Ω ±1% resistor (0603) |
+| R2 | 1 | 115k Ω ±1% resistor (0603) |
+| R3 | 1 | 78.7k Ω ±1% resistor (0603) |
+| R4 | 1 | 52.3k Ω ±1% resistor (0603) |
+| R5 | 1 | 41.2k Ω ±1% resistor (0603) |
+| R6 | 1 | 32.4k Ω ±1% resistor (0603) |
+| R7 | 1 | 0 Ω ±5% resistor (0805) |
+| R8-R11 | 4 | 0 Ω ±5% resistors (1206) |
+| U1 | 1 | Dual SPDT audio switch (12 WLP) Maxim MAX14504EWC+ (Top Mark: AAH) |
+| U2 | 1 | Adjustable LDO regulator (8 TDFN-EP*) Maxim MAX6771TALD2+ (Top Mark: +BEG) |
+| VCC | 1 | Miniature red test point |
+| - | 3 | Shunts (JU1, JU3, JU4) |
+| - | 1 | PCB: MAX14504 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX14504 when contacting these component suppliers.
 
@@ -82,15 +82,15 @@ Note that when configuring the MAX14504 VCC voltage, a shunt must not be install
 
 ## Table 1. MAX14504 VCC Voltage Configuration (JU1, JU2)
 
-| SHUNT POSITION   | SHUNT POSITION   | MAX14504                                                                        |
-|------------------|------------------|---------------------------------------------------------------------------------|
-| JU1              | JU2              | V CC Voltage (V)                                                                |
-| 1-2              | Not installed    | 2.3                                                                             |
-| 1-3              | Not installed    | 2.8                                                                             |
-| 1-4              | Not installed    | 3.6                                                                             |
-| 1-5              | Not installed    | 4.2                                                                             |
-| Not installed    | Installed        | 5                                                                               |
-| Not installed    | Not installed    | Resistor R7 removed and external power source applied at VCC and GNDtest points |
+| SHUNT POSITION | SHUNT POSITION | MAX14504 |
+| - | - | - |
+| JU1 | JU2 | V CC Voltage (V) |
+| 1-2 | Not installed | 2.3 |
+| 1-3 | Not installed | 2.8 |
+| 1-4 | Not installed | 3.6 |
+| 1-5 | Not installed | 4.2 |
+| Not installed | Installed | 5 |
+| Not installed | Not installed | Resistor R7 removed and external power source applied at VCC and GNDtest points |
 
 ## Procedure
 
@@ -118,11 +118,11 @@ Jumper JU3 controls the MAX14504 enable function. Install  a  shunt  across  pin
 
 Table 2. Enable Function (JU3)
 
-| SHUNT POSITION   | EN PIN                          | MAX14504 FUNCTION                |
-|------------------|---------------------------------|----------------------------------|
-| 1-2              | Connected to VCC                | MAX14504 disabled                |
-| 2-3              | Connected to GND                | MAX14504 enabled                 |
-| Not installed    | Connected to an external signal | EN driven by external controller |
+| SHUNT POSITION | EN PIN | MAX14504 FUNCTION |
+| - | - | - |
+| 1-2 | Connected to VCC | MAX14504 disabled |
+| 2-3 | Connected to GND | MAX14504 enabled |
+| Not installed | Connected to an external signal | EN driven by external controller |
 
 <!-- image -->
 
@@ -132,11 +132,11 @@ Jumper JU4 sets the logic at the MAX14504 CB input, which controls the signal pa
 
 Table 3. Control Bit Function (JU4)
 
-| SHUNT POSITION   | CB PIN                          | AUDIO SIGNAL PATH                     |
-|------------------|---------------------------------|---------------------------------------|
-| 1-2              | Connected to VCC                | NO1 to COM1, NO2 to COM2              |
-| 2-3              | Connected to GND                | NC1 to COM1, NC2 to COM2              |
-| Not installed    | Connected to an external signal | Determined by external control signal |
+| SHUNT POSITION | CB PIN | AUDIO SIGNAL PATH |
+| - | - | - |
+| 1-2 | Connected to VCC | NO1 to COM1, NO2 to COM2 |
+| 2-3 | Connected to GND | NC1 to COM1, NC2 to COM2 |
+| Not installed | Connected to an external signal | Determined by external control signal |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

@@ -7,30 +7,30 @@ The MAX688 EV kit is a fully assembled and tested surface-mount printed circuit 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                           |
-|---------------|-------|---------------------------------------------------------------------------------------|
-| C1            |     1 | 2.2µF ceramic capacitor Marcon THCR30E1E225Z or AVX 1206YG225ZATZA                    |
-| C2            |     1 | 68µF, 20V, low-ESR tantalum capacitor AVX TPSE686M020R0150 or Sprague 595D686X0016D2B |
-| C4            |     1 | 0.01µF ceramic capacitor                                                              |
-| R1            |     1 | 10 Ω , 5% resistor                                                                    |
-| R2            |     1 | 100k Ω , 5% resistor                                                                  |
-| Q1            |     1 | PNP power transistor V BRCE = 25V, IC = 3A, β > 100 Zetex FZT749                      |
-| U1            |     1 | Maxim MAX688CSA                                                                       |
-| JU1           |     1 | 3-pin header                                                                          |
-| JU2           |     1 | 2-pin header                                                                          |
-| None          |     2 | Shunts                                                                                |
-| None          |     1 | MAX688 PC board                                                                       |
-| None          |     1 | MAX688 data sheet                                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 2.2µF ceramic capacitor Marcon THCR30E1E225Z or AVX 1206YG225ZATZA |
+| C2 | 1 | 68µF, 20V, low-ESR tantalum capacitor AVX TPSE686M020R0150 or Sprague 595D686X0016D2B |
+| C4 | 1 | 0.01µF ceramic capacitor |
+| R1 | 1 | 10 Ω , 5% resistor |
+| R2 | 1 | 100k Ω , 5% resistor |
+| Q1 | 1 | PNP power transistor V BRCE = 25V, IC = 3A, β > 100 Zetex FZT749 |
+| U1 | 1 | Maxim MAX688CSA |
+| JU1 | 1 | 3-pin header |
+| JU2 | 1 | 2-pin header |
+| None | 2 | Shunts |
+| None | 1 | MAX688 PC board |
+| None | 1 | MAX688 data sheet |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER   | PHONE          | FAX            |
-|------------|----------------|----------------|
-| AVX        | (803) 946-0238 | (803) 626-3123 |
-| IRC        | (213) 772-2000 | (213) 772-9028 |
-| Marcon     | (708) 913-9980 | (708) 913-1150 |
-| Sprague    | (508) 339-8900 | (508) 339-5063 |
-| Zetex      | (516) 543-7100 | (516) 864-7630 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0238 | (803) 626-3123 |
+| IRC | (213) 772-2000 | (213) 772-9028 |
+| Marcon | (708) 913-9980 | (708) 913-1150 |
+| Sprague | (508) 339-8900 | (508) 339-5063 |
+| Zetex | (516) 543-7100 | (516) 864-7630 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -50,9 +50,9 @@ The MAX688 EV kit is a fully assembled and tested surface-mount printed circuit 
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX688EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX688EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Quick Start
 
@@ -85,10 +85,10 @@ The MAX688 can be replaced with a MAX689 to generate a 3.0V output voltage with 
 
 ## Table 1. Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX688 OUTPUT                |
-|------------------|------------------|------------------------------|
-| 2 & 3            | Connected to VIN | MAX688 Enabled, V OUT = 3.3V |
-| 2 & 1            | Connected to GND | Shutdown Mode, V OUT = 0V    |
+| SHUNT LOCATION | SHDN PIN | MAX688 OUTPUT |
+| - | - | - |
+| 2 & 3 | Connected to VIN | MAX688 Enabled, V OUT = 3.3V |
+| 2 & 1 | Connected to GND | Shutdown Mode, V OUT = 0V |
 
 ## Evaluating the MAX687
 

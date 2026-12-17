@@ -20,11 +20,11 @@ Ordering Information appears at end of data sheet.
 
 ## MAX38903 TDFN EV Kit Files
 
-| FILE                            | DECRIPTION              |
-|---------------------------------|-------------------------|
-| MAX38903 TDFN EV Kit BOM        | EV Kit Bill of Material |
-| MAX38903 TDFN EV Kit PCB Layout | EV Kit Layout           |
-| MAX38903 TDFN EV Kit Schematic  | EV Kit Schematic        |
+| FILE | DECRIPTION |
+| - | - |
+| MAX38903 TDFN EV Kit BOM | EV Kit Bill of Material |
+| MAX38903 TDFN EV Kit PCB Layout | EV Kit Layout |
+| MAX38903 TDFN EV Kit Schematic | EV Kit Schematic |
 
 <!-- image -->
 
@@ -77,25 +77,25 @@ The EV kit provides a test point to access the POK output signal from the MAX389
 
 ## Table 1. EN on MAX38903A/B (JU101)
 
-| JU101 SHUNT POSITION   | DESCRIPTION        |
-|------------------------|--------------------|
-| 1-2*                   | Enabled. EN = IN   |
-| 2-3                    | Disabled. EN = GND |
+| JU101 SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2* | Enabled. EN = IN |
+| 2-3 | Disabled. EN = GND |
 
 ## Table 2. GS on MAX38903B (SELA)
 
-| SELA SHUNT POSITION   | DESCRIPTION                                  |
-|-----------------------|----------------------------------------------|
-| 1-2                   | Not allowed (for MAX38903A output selection) |
-| 2-3*                  | GS = GND                                     |
+| SELA SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Not allowed (for MAX38903A output selection) |
+| 2-3* | GS = GND |
 
 ## Table 3. POK on MAX38903B (SELB)
 
-| SELA SHUNT POSITION   | DESCRIPTION                                  |
-|-----------------------|----------------------------------------------|
-| 1-2                   | Not allowed (for MAX38903A output selection) |
-| 2-3                   | Not allowed (for MAX38903A output selection) |
-| Not Installed*        | Access signal at the POK test point          |
+| SELA SHUNT POSITION | DESCRIPTION |
+| - | - |
+| 1-2 | Not allowed (for MAX38903A output selection) |
+| 2-3 | Not allowed (for MAX38903A output selection) |
+| Not Installed* | Access signal at the POK test point |
 
 │
 
@@ -112,25 +112,25 @@ The  EV  kit  can  evaluate  the  MAX38903A  after  IC  (U1) replacement.  When 
 
 ## Table 4. SELA and SELB on MAX38903A (SELA, SELB)
 
-| SELA           | SELA            | SELB           | SELB            | OUTPUT   |
-|----------------|-----------------|----------------|-----------------|----------|
-| SHUNT POSITION | SELA CONNECTION | SHUNT POSITION | SELB CONNECTION | VOLTAGE  |
-| Not Installed  | Hi-Z            | 1-2            | IN              | 1.2      |
-| 1-2            | IN              | Not Installed  | Hi-Z            | 1.5      |
-| Not Installed  | Hi-Z            | 2-3            | GND             | 1.8      |
-| Not Installed  | Hi-Z            | Not Installed  | Hi-Z            | 2.5      |
-| 2-3            | GND             | 2-3            | GND             | 3.0      |
-| 2-3            | GND             | 1-2            | IN              | 3.1      |
-| 2-3            | GND             | Not Installed  | Hi-Z            | 3.3      |
-| 1-2            | IN              | 2-3            | GND             | 4.0      |
-| 1-2*           | IN              | 1-2*           | IN              | 5.0      |
+| SELA | SELA | SELB | SELB | OUTPUT |
+| - | - | - | - | - |
+| SHUNT POSITION | SELA CONNECTION | SHUNT POSITION | SELB CONNECTION | VOLTAGE |
+| Not Installed | Hi-Z | 1-2 | IN | 1.2 |
+| 1-2 | IN | Not Installed | Hi-Z | 1.5 |
+| Not Installed | Hi-Z | 2-3 | GND | 1.8 |
+| Not Installed | Hi-Z | Not Installed | Hi-Z | 2.5 |
+| 2-3 | GND | 2-3 | GND | 3.0 |
+| 2-3 | GND | 1-2 | IN | 3.1 |
+| 2-3 | GND | Not Installed | Hi-Z | 3.3 |
+| 1-2 | IN | 2-3 | GND | 4.0 |
+| 1-2* | IN | 1-2* | IN | 5.0 |
 
 ## Component Suppliers
 
-| SUPPLIER                                | WEBSITE            |
-|-----------------------------------------|--------------------|
-| Murata/TOKO                             | www.murata.com     |
-| TDK                                     | www.tdk.com        |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata/TOKO | www.murata.com |
+| TDK | www.tdk.com |
 | Samsung Electro-Mechanics America. Inc. | www.samsungsem.com |
 
 Note:
@@ -139,8 +139,8 @@ Indicate that you are using the MAX38903A/B when contacting these component supp
 
 ## Ordering Information
 
-| PART               | TYPE   |
-|--------------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX38903EVKIT#TDFN | EV Kit |
 
 # Denotes RoHS
@@ -155,27 +155,27 @@ The EV kit provides a set of jumpers SELA and SELB to configure the output volta
 
 ## MAX38903 TDFN EV Kit Bill of Materials
 
-| ITEM     | REF_DES                  | DNI/DNP   | QTY      | MFG PART #                                     | MANUFACTURER              | VALUE         | DESCRIPTION                                                                                                             | COMMENTS           |
-|----------|--------------------------|-----------|----------|------------------------------------------------|---------------------------|---------------|-------------------------------------------------------------------------------------------------------------------------|--------------------|
-| 1        | C101                     | -         | 1        | C0603C473K5RAC; GCM188R71H473K; GRM188R71H473K | KEMET;MURATA; MURATA      | 0.047UF       | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC=                    |                    |
-| 2        | C102, C103               | -         | 2        | CL10B106MQ8NRN                                 | SAMSUNG ELECTRONICS       | 10UF          | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; MODEL=CL SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R             |                    |
-| 3        | GND, IN, OUT             | -         | 3        | 108-0740-001                                   | EMERSON NETWORK POWER     | 108-0740-001  | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN                                                                |                    |
-| 4        | GND_PAD, IN_PAD, OUT_PAD | -         | 3        | 9020 BUSS                                      | WEICO WIRE                | MAXIMPAD      | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG                                |                    |
-| 5        | JU101, SELA, SELB        | -         | 3        | PEC03SAAN                                      | SULLINS                   | PEC03SAAN     | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS                                                               |                    |
-| 6        | POK                      | -         | 1        | 5002                                           | KEYSTONE                  | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER;                   |                    |
-| 7        | R101                     | -         | 1        | CRCW0603909KFK                                 | VISHAY DALE               | 909K          | RESISTOR; 0603; 909K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                  |                    |
-| 8        | R102                     | -         | 1        | ERJ-3EKF2003                                   | PANASONIC                 | 200K          | RESISTOR; 0603; 200K OHM; 1%; 100PPM; 0.1W; THICK FILM                                                                  |                    |
-| 9        | R103                     | -         | 1        | CRCW0603100KFK                                 | VISHAY DALE               | 100K          | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM                                                                     |                    |
-| 10       | SU1-SU3                  | -         | 3        | STC02SYAN                                      | SULLINS ELECTRONICS CORP. | STC02SYAN     | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |                    |
-| 11       | TP1, TP6                 | -         | 2        | 131-4353-00                                    | TEKTRONICS                | 131-4353-00   | CONNECTOR;WIREMOUNT; CIRCUITBOARDTESTPOINTMINIAT UREPROBE;STRAIGHT;4PINS                                                | (TP1:IN) (TP6:OUT) |
-| 12       | TP_GND                   | -         | 1        | 5001                                           | KEYSTONE                  | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;      |                    |
-| 13       | TP_OUT                   | -         | 1        | 5000                                           | KEYSTONE                  | N/A           | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH;        |                    |
-| 14       | U1                       | -         | 1        | MAX38903BATB+                                  | MAXIM                     | MAX38903BATB+ | EVKIT PART-IC; PACKAGE CODE: T1033+1C; PACKAGE OUTLINE NUMBER: 21-0137                                                  |                    |
-| 15       | PCB                      | -         | 1        | MAX38903TDFN                                   | MAXIM                     | PCB           | PCB:MAX38903TDFN                                                                                                        | -                  |
-| 16       | C104                     | DNP       | 0        | N/A                                            | N/A                       | OPEN          | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR                                                                                |                    |
-| 17       | R104                     | DNP       | 0        | N/A                                            | N/A                       | OPEN          | PACKAGE OUTLINE 0603 RESISTOR                                                                                           |                    |
-| 18       | R105                     | DNP       | 0        | N/A                                            | N/A                       | SHORT         | PACKAGE OUTLINE 0603 RESISTOR                                                                                           |                    |
-| TOTAL 25 | TOTAL 25                 | TOTAL 25  | TOTAL 25 | TOTAL 25                                       | TOTAL 25                  | TOTAL 25      | TOTAL 25                                                                                                                | TOTAL 25           |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | COMMENTS |
+| - | - | - | - | - | - | - | - | - |
+| 1 | C101 | - | 1 | C0603C473K5RAC; GCM188R71H473K; GRM188R71H473K | KEMET;MURATA; MURATA | 0.047UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 0.047UF; 50V; TOL=10%; MODEL=X7R; TG=-55 DEGC TO +125 DEGC; TC= |  |
+| 2 | C102, C103 | - | 2 | CL10B106MQ8NRN | SAMSUNG ELECTRONICS | 10UF | CAPACITOR; SMT (0603); CERAMIC CHIP; 10UF; 6.3V; TOL=20%; MODEL=CL SERIES; TG=-55 DEGC TO +125 DEGC; TC=X7R |  |
+| 3 | GND, IN, OUT | - | 3 | 108-0740-001 | EMERSON NETWORK POWER | 108-0740-001 | CONNECTOR; MALE; PANELMOUNT; BANANA JACK; STRAIGHT; 1PIN |  |
+| 4 | GND_PAD, IN_PAD, OUT_PAD | - | 3 | 9020 BUSS | WEICO WIRE | MAXIMPAD | EVK KIT PARTS; MAXIM PAD; WIRE; NATURAL; SOLID; WEICO WIRE; SOFT DRAWN BUS TYPE-S; 20AWG |  |
+| 5 | JU101, SELA, SELB | - | 3 | PEC03SAAN | SULLINS | PEC03SAAN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT; 3PINS |  |
+| 6 | POK | - | 1 | 5002 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; WHITE; PHOSPHOR BRONZE WIRE SILVER; |  |
+| 7 | R101 | - | 1 | CRCW0603909KFK | VISHAY DALE | 909K | RESISTOR; 0603; 909K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 8 | R102 | - | 1 | ERJ-3EKF2003 | PANASONIC | 200K | RESISTOR; 0603; 200K OHM; 1%; 100PPM; 0.1W; THICK FILM |  |
+| 9 | R103 | - | 1 | CRCW0603100KFK | VISHAY DALE | 100K | RESISTOR; 0603; 100K; 1%; 100PPM; 0.10W; THICK FILM |  |
+| 10 | SU1-SU3 | - | 3 | STC02SYAN | SULLINS ELECTRONICS CORP. | STC02SYAN | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.256IN; BLACK; INSULATION=PBT CONTACT=PHOSPHOR BRONZE; COPPER PLATED TIN OVERALL |  |
+| 11 | TP1, TP6 | - | 2 | 131-4353-00 | TEKTRONICS | 131-4353-00 | CONNECTOR;WIREMOUNT; CIRCUITBOARDTESTPOINTMINIAT UREPROBE;STRAIGHT;4PINS | (TP1:IN) (TP6:OUT) |
+| 12 | TP_GND | - | 1 | 5001 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 13 | TP_OUT | - | 1 | 5000 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.1IN; TOTAL LENGTH=0.3IN; BOARD HOLE=0.04IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; |  |
+| 14 | U1 | - | 1 | MAX38903BATB+ | MAXIM | MAX38903BATB+ | EVKIT PART-IC; PACKAGE CODE: T1033+1C; PACKAGE OUTLINE NUMBER: 21-0137 |  |
+| 15 | PCB | - | 1 | MAX38903TDFN | MAXIM | PCB | PCB:MAX38903TDFN | - |
+| 16 | C104 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 NON-POLAR CAPACITOR |  |
+| 17 | R104 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |  |
+| 18 | R105 | DNP | 0 | N/A | N/A | SHORT | PACKAGE OUTLINE 0603 RESISTOR |  |
+| TOTAL 25 | TOTAL 25 | TOTAL 25 | TOTAL 25 | TOTAL 25 | TOTAL 25 | TOTAL 25 | TOTAL 25 | TOTAL 25 |
 
 ## MAX38903 TDFN EV Kit Schematic
 
@@ -203,9 +203,9 @@ MAX38903 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 10/18           | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 10/18 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

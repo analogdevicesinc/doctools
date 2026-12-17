@@ -35,11 +35,11 @@ The overvoltage threshold is set at the OVS1 and OVS2 pins through resistors R17
 
 ## Table 1
 
-|      | Nominal VOV Threshold (V)   | Nominal VOV Threshold (V)   | Nominal VOV Threshold (V)   | Nominal VOV Threshold (V)   | Nominal VOV Threshold (V)   | Nominal VOV Threshold (V)   | Nominal VOV Threshold (V)   | Nominal VOV Threshold (V)   | Nominal VOV Threshold (V)   |
-|------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|-----------------------------|
-|      | 4.10                        | 4.15                        | 4.20                        | 4.25                        | 4.30                        | 4.35                        | 4.40                        | 4.45                        | 4.50                        |
-| OVS0 | V IL                        | V IM                        | V IH                        | V IL                        | V IM                        | V IH                        | V IL                        | V IM                        | V IH                        |
-| OVS1 | V IL                        | V IL                        | V IL                        | V IM                        | V IM                        | V IM                        | V IH                        | V IH                        | V IH                        |
+|  | Nominal VOV Threshold (V) | Nominal VOV Threshold (V) | Nominal VOV Threshold (V) | Nominal VOV Threshold (V) | Nominal VOV Threshold (V) | Nominal VOV Threshold (V) | Nominal VOV Threshold (V) | Nominal VOV Threshold (V) | Nominal VOV Threshold (V) |
+| - | - | - | - | - | - | - | - | - | - |
+|  | 4.10 | 4.15 | 4.20 | 4.25 | 4.30 | 4.35 | 4.40 | 4.45 | 4.50 |
+| OVS0 | V IL | V IM | V IH | V IL | V IM | V IH | V IL | V IM | V IH |
+| OVS1 | V IL | V IL | V IL | V IM | V IM | V IM | V IH | V IH | V IH |
 
 ## Cell Balancing Voltage Threshold
 
@@ -47,11 +47,11 @@ The Cell Balancing Voltage Threshold is set at the CBS0 and CBS1 pins through re
 
 Table 2
 
-|      | Cell Balancing Threshold Offset from VOV (V)   | Cell Balancing Threshold Offset from VOV (V)   | Cell Balancing Threshold Offset from VOV (V)   | Cell Balancing Threshold Offset from VOV (V)   | Cell Balancing Threshold Offset from VOV (V)   | Cell Balancing Threshold Offset from VOV (V)   | Cell Balancing Threshold Offset from VOV (V)   | Cell Balancing Threshold Offset from VOV (V)   | Cell Balancing Threshold Offset from VOV (V)   |
-|------|------------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|------------------------------------------------|
-|      | 0.00                                           | 0.05                                           | 0.10                                           | 0.15                                           | 0.20                                           | 0.25                                           | 0.30                                           | 0.35                                           | 0.40                                           |
-| CBS0 | V IL                                           | V IM                                           | V IH                                           | V IL                                           | V IM                                           | V IH                                           | V IL                                           | V IM                                           | V IH                                           |
-| CBS1 | V IL                                           | V IL                                           | V IL                                           | V IM                                           | V IM                                           | V IM                                           | V IH                                           | V IH                                           | V IH                                           |
+|  | Cell Balancing Threshold Offset from VOV (V) | Cell Balancing Threshold Offset from VOV (V) | Cell Balancing Threshold Offset from VOV (V) | Cell Balancing Threshold Offset from VOV (V) | Cell Balancing Threshold Offset from VOV (V) | Cell Balancing Threshold Offset from VOV (V) | Cell Balancing Threshold Offset from VOV (V) | Cell Balancing Threshold Offset from VOV (V) | Cell Balancing Threshold Offset from VOV (V) |
+| - | - | - | - | - | - | - | - | - | - |
+|  | 0.00 | 0.05 | 0.10 | 0.15 | 0.20 | 0.25 | 0.30 | 0.35 | 0.40 |
+| CBS0 | V IL | V IM | V IH | V IL | V IM | V IH | V IL | V IM | V IH |
+| CBS1 | V IL | V IL | V IL | V IM | V IM | V IM | V IH | V IH | V IH |
 
 Cell balancing voltage:
 
@@ -81,11 +81,11 @@ The number of cells in the battery pack is set at the SEL0 and SEL1 pins through
 
 Table 3
 
-|      | Number of Series Connected Cells   | Number of Series Connected Cells   | Number of Series Connected Cells   | Number of Series Connected Cells   | Number of Series Connected Cells   | Number of Series Connected Cells   | Number of Series Connected Cells   | Number of Series Connected Cells   | Number of Series Connected Cells   |
-|------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|------------------------------------|
-|      | 5                                  | 6                                  | 7                                  | 8                                  | 9                                  | 10                                 | 10                                 | 10                                 | 10                                 |
-| SEL0 | V IL                               | V IM                               | V IH                               | V IL                               | V IM                               | V IH                               | V IL                               | V IM                               | V IH                               |
-| SEL1 | V IL                               | V IL                               | V IL                               | V IM                               | V IM                               | V IM                               | V IH                               | V IH                               | V IH                               |
+|  | Number of Series Connected Cells | Number of Series Connected Cells | Number of Series Connected Cells | Number of Series Connected Cells | Number of Series Connected Cells | Number of Series Connected Cells | Number of Series Connected Cells | Number of Series Connected Cells | Number of Series Connected Cells |
+| - | - | - | - | - | - | - | - | - | - |
+|  | 5 | 6 | 7 | 8 | 9 | 10 | 10 | 10 | 10 |
+| SEL0 | V IL | V IM | V IH | V IL | V IM | V IH | V IL | V IM | V IH |
+| SEL1 | V IL | V IL | V IL | V IM | V IM | V IM | V IH | V IH | V IH |
 
 ## Discharge Overcurrent
 
@@ -115,6 +115,6 @@ The short circuit delay time is set using the capacitor C14 connected to the CDO
 
 ## REVISION HISTORY
 
-| REVISION DATE   | DESCRIPTION                                                    | PAGES CHANGED   |
-|-----------------|----------------------------------------------------------------|-----------------|
-| 8/09            | Changed the ordering part number from DS2726K to DS2726EVKIT+. | All             |
+| REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - |
+| 8/09 | Changed the ordering part number from DS2726K to DS2726EVKIT+. | All |

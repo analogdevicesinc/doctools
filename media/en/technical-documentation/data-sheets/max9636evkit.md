@@ -7,39 +7,39 @@ The EV kit comes with a MAX9636AXT+ installed.
 
 ## Component List
 
-| DESIGNATION    |   QTY | DESCRIPTION                                                            |
-|----------------|-------|------------------------------------------------------------------------|
-| C1             |     1 | 18pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H180J         |
-| C2, C7, C8, C9 |     4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
-| C3, C6         |     0 | Not installed, ceramic capacitors (0603)                               |
-| C4             |     0 | Not installed, ceramic capacitor (0805)                                |
-| C5             |     1 | 4.7 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E475K  |
-| D1             |     1 | Red side LED (4mm x 3.6mm x 4mm) OSRAM LS A676-R1S1                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 18pF Q 5%, 50V C0G ceramic capacitor (0603) TDK C1608C0G1H180J |
+| C2, C7, C8, C9 | 4 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K |
+| C3, C6 | 0 | Not installed, ceramic capacitors (0603) |
+| C4 | 0 | Not installed, ceramic capacitor (0805) |
+| C5 | 1 | 4.7 F F Q 10%, 25V X5R ceramic capacitor (0805) Murata GRM21BR61E475K |
+| D1 | 1 | Red side LED (4mm x 3.6mm x 4mm) OSRAM LS A676-R1S1 |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                  |
-|---------------|-------|----------------------------------------------|
-| D2            |     1 | Photodiode Vishay BPW46                      |
-| JU1, JU2      |     2 | 3-pin headers                                |
-| M1            |     1 | n-channel MOSFET (6 SC70) Fairchild FDG410NZ |
-| R1, R6, R7    |     3 | 0 I Q 5% resistors (0603)                    |
-| R2            |     1 | 10k I Q 1% resistor (0603)                   |
-| R3, R9, R12   |     0 | Not installed, resistors (0603)              |
-| R4            |     1 | 100k I Q 1% resistor (0603)                  |
-| R5            |     1 | 249 I Q 1% resistor (0603)                   |
-| R8, R10, R11  |     3 | 976 I Q 1% resistors (0603)                  |
-| TP1           |     1 | Red test point                               |
-| U1, U2        |     2 | Low-power op amps (6 SC70) Maxim MAX9636AXT+ |
-| -             |     2 | Shunts                                       |
-| -             |     1 | PCB: MAX9636 EVALUATION KIT+                 |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| D2 | 1 | Photodiode Vishay BPW46 |
+| JU1, JU2 | 2 | 3-pin headers |
+| M1 | 1 | n-channel MOSFET (6 SC70) Fairchild FDG410NZ |
+| R1, R6, R7 | 3 | 0 I Q 5% resistors (0603) |
+| R2 | 1 | 10k I Q 1% resistor (0603) |
+| R3, R9, R12 | 0 | Not installed, resistors (0603) |
+| R4 | 1 | 100k I Q 1% resistor (0603) |
+| R5 | 1 | 249 I Q 1% resistor (0603) |
+| R8, R10, R11 | 3 | 976 I Q 1% resistors (0603) |
+| TP1 | 1 | Red test point |
+| U1, U2 | 2 | Low-power op amps (6 SC70) Maxim MAX9636AXT+ |
+| - | 2 | Shunts |
+| - | 1 | PCB: MAX9636 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Vishay                                 | 402-563-6866 | www.vishay.com              |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Vishay | 402-563-6866 | www.vishay.com |
 
 Note:
 
@@ -61,8 +61,8 @@ Indicate that you are using the MAX9636 when contacting these component supplier
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX9636EVKIT+ | EV Kit |
 
 ## MAX9636 Evaluation Kit
@@ -92,12 +92,12 @@ The  EV  kit  is  fully  assembled  and  tested.  Follow  the steps  below  to  
 
 ## Table 1. Jumper Descriptions (JU1, JU2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                   |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------|
-| JU1      | 1-2*             | Connects the SHDN pin of the MAX9636 (U1) to VDD for normal operation.                                        |
-| JU1      | 2-3              | Connects the SHDN pin of the MAX9636 (U1) to GND to put the part in shutdown mode.                            |
-| JU2      | 1-2*             | Powers LED D1 using the supply applied at the VDD pad of the EV kit.                                          |
-| JU2      | 2-3              | Powers LED D1 and its LED driver circuit using a separate power supply applied at the VLED pad on the EV kit. |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| JU1 | 1-2* | Connects the SHDN pin of the MAX9636 (U1) to VDD for normal operation. |
+| JU1 | 2-3 | Connects the SHDN pin of the MAX9636 (U1) to GND to put the part in shutdown mode. |
+| JU2 | 1-2* | Powers LED D1 using the supply applied at the VDD pad of the EV kit. |
+| JU2 | 2-3 | Powers LED D1 and its LED driver circuit using a separate power supply applied at the VLED pad on the EV kit. |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -137,15 +137,15 @@ The  EV  kit  can  also  be  configured  as  an  inverting amplifier.  Remove  D
 
 ## Table 2. List of LEDS With the Same Footprint as D1
 
-| LED MANUFACTURER PART NUMBER   |   WAVELENGTH (nm) | COLOR    |
-|--------------------------------|-------------------|----------|
-| OSRAM LB A6SG-S1T2-35          |               470 | Blue     |
-| OSRAM LT A673-Q1R2-25          |               532 | Green    |
-| OSRAM LY A676-R1S2-26          |               587 | Yellow   |
-| OSRAM LO A676-R1S2-24          |               606 | Orange   |
-| OSRAM LA A676-R1S2-1           |               615 | Amber    |
-| OSRAM SFH426                   |               880 | Infrared |
-| OSRAM SFH425                   |               950 | Infrared |
+| LED MANUFACTURER PART NUMBER | WAVELENGTH (nm) | COLOR |
+| - | - | - |
+| OSRAM LB A6SG-S1T2-35 | 470 | Blue |
+| OSRAM LT A673-Q1R2-25 | 532 | Green |
+| OSRAM LY A676-R1S2-26 | 587 | Yellow |
+| OSRAM LO A676-R1S2-24 | 606 | Orange |
+| OSRAM LA A676-R1S2-1 | 615 | Amber |
+| OSRAM SFH426 | 880 | Infrared |
+| OSRAM SFH425 | 950 | Infrared |
 
 <!-- image -->
 
@@ -205,9 +205,9 @@ Figure 4. MAX9636 EV Kit PCB Layout-Solder Side
 
 ## MAX9636 Evaluation Kit
 
-|    |                 | Revision History   |
-|----|-----------------|--------------------|
-|  0 | Initial release | -                  |
+|  |  | Revision History |
+| - | - | - |
+| 0 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

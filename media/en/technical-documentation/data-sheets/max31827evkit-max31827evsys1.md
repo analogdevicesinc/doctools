@@ -77,14 +77,14 @@ Figure 3. Measuring Temperature on the MAX31827
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                 |
-|----------|------------------|-------------------------------------------------------------|
-| J2       | 1-2              | User-supplied VPU. Connects VPU to power the MAX31827 (U1). |
-| J2       | 2-3*             | Connects VCC to power the MAX31827 (U1).                    |
-| J3       | 1-2              | Not in Use                                                  |
-| J3       | 2-3*             | Not in Use                                                  |
-| J4       | 1-2              | Connects VPU to the pullup resistors for SDAand SCL         |
-| J4       | 2-3*             | Connects VCC to the pullup resistors for SDAand SCL         |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J2 | 1-2 | User-supplied VPU. Connects VPU to power the MAX31827 (U1). |
+| J2 | 2-3* | Connects VCC to power the MAX31827 (U1). |
+| J3 | 1-2 | Not in Use |
+| J3 | 2-3* | Not in Use |
+| J4 | 1-2 | Connects VPU to the pullup resistors for SDAand SCL |
+| J4 | 2-3* | Connects VCC to the pullup resistors for SDAand SCL |
 
 *Default position.
 
@@ -136,31 +136,31 @@ The J2 jumper allows the user to apply their own pullup voltage. When a shunt is
 
 ## Ordering Information
 
-| PART            | TYPE                              |
-|-----------------|-----------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX31827EVSYS1# | EV system (EV kit + Master Board) |
-| MAX31827EVKIT#  | EV kit                            |
-| USB2PMB2#       | Master Board                      |
+| MAX31827EVKIT# | EV kit |
+| USB2PMB2# | Master Board |
 
 #Denotes RoHS compliance.
 
 ## MAX31827 EV System Bill of Materials
 
-|   ITEM |   QTY | REF DES                                   | MAXINV                 | MFG PART #                                                                                                                                       | MANUFACTURER                                     | VALUE              | DESCRIPTION                                                                                                                                                                       |
-|--------|-------|-------------------------------------------|------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------|--------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-|      1 |     7 | ALMB0, ALMB1, RSEL0, RSEL1, SCL, SDA, VPU | 02-TPCOMP5007- 00      | 5007                                                                                                                                             | KEYSTONE                                         | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-|      2 |     2 | C1, C2                                    | 20-000U1-03            | 885012206071; CGJ3E2X7R1E104K080AA; C1608X7R1E104K080AA; C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K; 06033C104KAT2A; CGA3E2X7R1E104K080AA | WURTH ELECTRONICS INC; TDK; TDK; KEMET; AVX; TDK | 0.1UF              | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; -55degC to + 125degC; +/-15% from -55degC to +125degC                                                                        |
-|      3 |     2 | D1, D2                                    | 30-LTSTC190CK T-00     | LTST-C190CKT                                                                                                                                     | LITE-ON ELECTRONICS INC.                         | LTST- C190CKT      | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC                                                                                                   |
-|      4 |     2 | GND, GND1                                 | 02-TPCOMP5006- 00      | 5006                                                                                                                                             | KEYSTONE                                         | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
-|      5 |     1 | J1                                        | 01-TSW10608SD RA12P-17 | TSW-106-08-S-D-RA                                                                                                                                | SAMTEC                                           | TSW-106-08- S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHTANGLE; 12PINS; THIS PART IS DEDICATED FOR PMOD PERIPHERAL BOARD                                                                         |
-|      6 |     3 | J2-J4                                     | 01-TSW10307TS3 P-17    | TSW-103-07-T-S                                                                                                                                   | SAMTEC                                           | TSW-103-07- T-S    | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS                                                                                                                  |
-|      7 |     2 | R1, R2                                    | 80-0001K-24            | CRCW06031K00FK; ERJ-EKF1001; CR0603AFX-1001ELF                                                                                                   | VISHAY; PANASONIC; BOURNS                        | 1K                 | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                                 |
-|      8 |     1 | R3                                        | 80-0634K-10            | ERJ-3EKF6343                                                                                                                                     | PANASONIC                                        | 634K               | RES; SMT (0603); 634K; 1%; +/- 100PPM/DEGC; 0.1W                                                                                                                                  |
-|      9 |     1 | R4                                        | 80-080K6-24            | CRCW060380K6FK; ERJ-3EKF8062; RC0603FR-0780K6L                                                                                                   | VISHAY; PANASONIC; YAGEO                         | 80.6K              | RESISTOR; 0603; 80.6K OHM; 1%; 100PPM; 0.10W; METAL FILM                                                                                                                          |
-|     10 |     2 | R5, R6                                    | 80-004K7-19            | CRCW06034K70FK                                                                                                                                   | VISHAY DALE                                      | 4.7K               | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM                                                                                                                               |
-|     11 |     1 | U1                                        | 00-SAMPLE-01           | MAX31827ANTABRPF+                                                                                                                                | MAXIM                                            | MAX31827AN TABRPF+ | EVKIT PART - IC; MAX31827; WLP6; PACKAGE OUTLINE DRAWING: 21-100515; PACKAGE CODE: N61B1+1                                                                                        |
-|     12 |     1 | VCC                                       | 02-TPCOMP5005- 00      | 5005                                                                                                                                             | KEYSTONE                                         | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN                      |
-|     13 |     1 | PCB                                       | EPCB31827              | MAX31827                                                                                                                                         | MAXIM                                            | PCB                | PCB:MAX31827                                                                                                                                                                      |
+| ITEM | QTY | REF DES | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | 7 | ALMB0, ALMB1, RSEL0, RSEL1, SCL, SDA, VPU | 02-TPCOMP5007- 00 | 5007 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 2 | 2 | C1, C2 | 20-000U1-03 | 885012206071; CGJ3E2X7R1E104K080AA; C1608X7R1E104K080AA; C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K; 06033C104KAT2A; CGA3E2X7R1E104K080AA | WURTH ELECTRONICS INC; TDK; TDK; KEMET; AVX; TDK | 0.1UF | CAPACITOR; SMT; 0603; CERAMIC; 0.1uF; 25V; 10%; X7R; -55degC to + 125degC; +/-15% from -55degC to +125degC |
+| 3 | 2 | D1, D2 | 30-LTSTC190CK T-00 | LTST-C190CKT | LITE-ON ELECTRONICS INC. | LTST- C190CKT | DIODE; LED; STANDARD; RED; SMT (0603); PIV=5.0V; IF=0.04A; -55 DEGC TO +85 DEGC |
+| 4 | 2 | GND, GND1 | 02-TPCOMP5006- 00 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST |
+| 5 | 1 | J1 | 01-TSW10608SD RA12P-17 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08- S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHTANGLE; 12PINS; THIS PART IS DEDICATED FOR PMOD PERIPHERAL BOARD |
+| 6 | 3 | J2-J4 | 01-TSW10307TS3 P-17 | TSW-103-07-T-S | SAMTEC | TSW-103-07- T-S | CONNECTOR; THROUGH HOLE; TSW SERIES; SINGLE ROW; STRAIGHT; 3PINS |
+| 7 | 2 | R1, R2 | 80-0001K-24 | CRCW06031K00FK; ERJ-EKF1001; CR0603AFX-1001ELF | VISHAY; PANASONIC; BOURNS | 1K | RESISTOR; 0603; 1K; 1%; 100PPM; 0.10W; THICK FILM |
+| 8 | 1 | R3 | 80-0634K-10 | ERJ-3EKF6343 | PANASONIC | 634K | RES; SMT (0603); 634K; 1%; +/- 100PPM/DEGC; 0.1W |
+| 9 | 1 | R4 | 80-080K6-24 | CRCW060380K6FK; ERJ-3EKF8062; RC0603FR-0780K6L | VISHAY; PANASONIC; YAGEO | 80.6K | RESISTOR; 0603; 80.6K OHM; 1%; 100PPM; 0.10W; METAL FILM |
+| 10 | 2 | R5, R6 | 80-004K7-19 | CRCW06034K70FK | VISHAY DALE | 4.7K | RESISTOR; 0603; 4.7K; 1%; 100PPM; 0.10W; THICK FILM |
+| 11 | 1 | U1 | 00-SAMPLE-01 | MAX31827ANTABRPF+ | MAXIM | MAX31827AN TABRPF+ | EVKIT PART - IC; MAX31827; WLP6; PACKAGE OUTLINE DRAWING: 21-100515; PACKAGE CODE: N61B1+1 |
+| 12 | 1 | VCC | 02-TPCOMP5005- 00 | 5005 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN |
+| 13 | 1 | PCB | EPCB31827 | MAX31827 | MAXIM | PCB | PCB:MAX31827 |
 
 Evaluates: MAX31827/8/9
 
@@ -192,10 +192,10 @@ MAX31827 EV System PCB Layout-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                      | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------|-----------------|
-|                 0 | 6/21            | Initial release                                  | -               |
-|                 1 | 3/22            | Updated General Description section and DS title | 1-8             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/21 | Initial release | - |
+| 1 | 3/22 | Updated General Description section and DS title | 1-8 |
 
 <!-- image -->
 

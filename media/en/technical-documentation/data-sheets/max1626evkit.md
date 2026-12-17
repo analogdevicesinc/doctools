@@ -7,23 +7,23 @@ This EV kit is a fully assembled and tested surfacemount circuit board. It can a
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 68µF, 20V tantalum capacitors AVX TPSE686M020R0150 or Sprague 593D686X0020E2W                |
-| C3            |     1 | 220µF, 10V tantalum capacitor AVX TPSE227M010R0100 or Sprague 593D227X0010E2W                |
-| C4            |     1 | 0.47µF ceramic capacitor                                                                     |
-| C5            |     1 | 0.1µF ceramic capacitor                                                                      |
-| C6, C7        |     0 | Open                                                                                         |
-| D1            |     1 | Schottky diode Nihon NSQ03A03 or Motorola MBRS340T3                                          |
-| L1            |     1 | 22µH inductor Sumida CDRH125-220 or Coilcraft DO3316P-223                                    |
-| P1            |     1 | P-channel MOSFET International Rectifier IRF7416, Siliconix Si4431DY, or Motorola MMSF3P02HD |
-| R1            |     1 | 0.040 Ω , 1%, 1/2W resistor Dale WSL-2010-R040-F or IRC LR2010-01-R040-F                     |
-| R2, R3        |     0 | Open                                                                                         |
-| U1            |     1 | MAX1626ESA                                                                                   |
-| JU1, JU2      |     2 | Three-pin headers                                                                            |
-| None          |     2 | Shunts                                                                                       |
-| None          |     1 | MAX1626 PC board                                                                             |
-| None          |     1 | MAX1626 data sheet                                                                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 68µF, 20V tantalum capacitors AVX TPSE686M020R0150 or Sprague 593D686X0020E2W |
+| C3 | 1 | 220µF, 10V tantalum capacitor AVX TPSE227M010R0100 or Sprague 593D227X0010E2W |
+| C4 | 1 | 0.47µF ceramic capacitor |
+| C5 | 1 | 0.1µF ceramic capacitor |
+| C6, C7 | 0 | Open |
+| D1 | 1 | Schottky diode Nihon NSQ03A03 or Motorola MBRS340T3 |
+| L1 | 1 | 22µH inductor Sumida CDRH125-220 or Coilcraft DO3316P-223 |
+| P1 | 1 | P-channel MOSFET International Rectifier IRF7416, Siliconix Si4431DY, or Motorola MMSF3P02HD |
+| R1 | 1 | 0.040 Ω , 1%, 1/2W resistor Dale WSL-2010-R040-F or IRC LR2010-01-R040-F |
+| R2, R3 | 0 | Open |
+| U1 | 1 | MAX1626ESA |
+| JU1, JU2 | 2 | Three-pin headers |
+| None | 2 | Shunts |
+| None | 1 | MAX1626 PC board |
+| None | 1 | MAX1626 data sheet |
 
 <!-- image -->
 
@@ -42,26 +42,26 @@ This EV kit is a fully assembled and tested surfacemount circuit board. It can a
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART            | TEMP. RANGE   | BOARD TYPE    |
-|-----------------|---------------|---------------|
-| MAX1626EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX1626EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 Note:  To evaluate the MAX1627, request a MAX1627ESA free sample with the MAX1626EVKIT-SO.
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER                | PHONE                         | FAX            |
-|-------------------------|-------------------------------|----------------|
-| AVX                     | (803) 946-0690 (800) 282-4975 | (803) 626-3123 |
-| Coilcraft               | (847) 639-6400                | (847) 639-1469 |
-| Dale-Vishay             | (402) 564-3131                | (402) 563-6418 |
-| International Rectifier | (310) 322-3331                | (310) 322-3332 |
-| IRC                     | (512) 992-7900                | (512) 992-3377 |
-| Motorola                | (602) 303-5454                | (602) 994-6430 |
-| Nihon                   | (805) 867-2555                | (805) 867-2698 |
-| Siliconix               | (408) 988-8000 (800) 554-5565 | (408) 970-3950 |
-| Sprague                 | (603) 224-1961                | (603) 224-1430 |
-| Sumida                  | (847) 956-0666                | (847) 956-0702 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (803) 946-0690 (800) 282-4975 | (803) 626-3123 |
+| Coilcraft | (847) 639-6400 | (847) 639-1469 |
+| Dale-Vishay | (402) 564-3131 | (402) 563-6418 |
+| International Rectifier | (310) 322-3331 | (310) 322-3332 |
+| IRC | (512) 992-7900 | (512) 992-3377 |
+| Motorola | (602) 303-5454 | (602) 994-6430 |
+| Nihon | (805) 867-2555 | (805) 867-2698 |
+| Siliconix | (408) 988-8000 (800) 554-5565 | (408) 970-3950 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
+| Sumida | (847) 956-0666 | (847) 956-0702 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_ Maxim Integrated Products
 
@@ -91,17 +91,17 @@ The three-pin header JU2 selects the output voltage mode. Table 2 lists the sele
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | SHDN PIN         | MAX1626 OUTPUT                |
-|------------------|------------------|-------------------------------|
-| 2 & 3            | Connected to VIN | Shutdown mode, V OUT = 0V     |
-| 1 & 2            | Connected to GND | MAX1626 enabled, V OUT = 5.0V |
+| SHUNT LOCATION | SHDN PIN | MAX1626 OUTPUT |
+| - | - | - |
+| 2 & 3 | Connected to VIN | Shutdown mode, V OUT = 0V |
+| 1 & 2 | Connected to GND | MAX1626 enabled, V OUT = 5.0V |
 
 ## Table 2.  Jumper JU2 Functions
 
-| SHUNT LOCATION   | FB PIN           | MAX1626 OUTPUT   |
-|------------------|------------------|------------------|
-| 2 & 3            | Connected to VIN | V OUT = 5V       |
-| 1 & 2            | Connected to GND | V OUT = 3.3V     |
+| SHUNT LOCATION | FB PIN | MAX1626 OUTPUT |
+| - | - | - |
+| 2 & 3 | Connected to VIN | V OUT = 5V |
+| 1 & 2 | Connected to GND | V OUT = 3.3V |
 
 2
 

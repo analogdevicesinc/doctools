@@ -7,56 +7,56 @@ The MAX3669ETG evaluation kit (EV kit) is an assembled demonstration board that 
 
 ## Component Suppliers
 
-| SUPPLIER   | PHONE        | FAX          |
-|------------|--------------|--------------|
-| AVX        | 843-448-9411 | 843-448-1943 |
-| Coilcraft  | 847-639-6400 | 847-639-1469 |
-| Murata     | 770-436-1300 | 770-436-3030 |
-| Zetex      | 631-360-2222 | 631-360-8222 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | 843-448-9411 | 843-448-1943 |
+| Coilcraft | 847-639-6400 | 847-639-1469 |
+| Murata | 770-436-1300 | 770-436-3030 |
+| Zetex | 631-360-2222 | 631-360-8222 |
 
 Note: Please indicate that you are using the MAX3669ETG when contacting these component suppliers.
 
 ## Component List for Electrical Configuration
 
-| DESIGNATION          |   QTY | DESCRIPTION                                                   |
-|----------------------|-------|---------------------------------------------------------------|
-| C1, C2, C6, C12, C20 |     5 | 0.01µF ±10% ceramic capacitors (0402)                         |
-| C4, C7, C10, C11     |     4 | 1µF ±10% ceramic capacitors (0603)                            |
-| C5                   |     1 | Do not install                                                |
-| C8                   |     1 | 100pF ±10% ceramic capacitor (0402)                           |
-| C16                  |     1 | 0.1µF ±10% ceramic capacitor (0603)                           |
-| C19                  |     1 | 10µF ±10%, 10V min tantalum capacitor, case B AVX TAJC106K016 |
-| C21                  |     1 | 5pF ±5% ceramic capacitor (0402)                              |
-| D1                   |     1 | LED                                                           |
-| J1, J2, J3           |     3 | SMA connectors, edge mount                                    |
-| L3                   |     1 | 1.2µH inductor Coilcraft 1008LS-122XKBC                       |
-| P1                   |     1 | 2-pin header, 0.1in centers                                   |
-| None                 |     1 | Shunt for P1                                                  |
-| Q1                   |     1 | PNP transistor Zetex FMMT591A                                 |
-| R1, R2, R24          |     3 | 1.5k Ω ±5% resistors (0402)                                   |
-| R3                   |     1 | 1k Ω ±5% resistor (0603)                                      |
-| R5                   |     1 | 12.4 Ω ±1% resistor (0402)                                    |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2, C6, C12, C20 | 5 | 0.01µF ±10% ceramic capacitors (0402) |
+| C4, C7, C10, C11 | 4 | 1µF ±10% ceramic capacitors (0603) |
+| C5 | 1 | Do not install |
+| C8 | 1 | 100pF ±10% ceramic capacitor (0402) |
+| C16 | 1 | 0.1µF ±10% ceramic capacitor (0603) |
+| C19 | 1 | 10µF ±10%, 10V min tantalum capacitor, case B AVX TAJC106K016 |
+| C21 | 1 | 5pF ±5% ceramic capacitor (0402) |
+| D1 | 1 | LED |
+| J1, J2, J3 | 3 | SMA connectors, edge mount |
+| L3 | 1 | 1.2µH inductor Coilcraft 1008LS-122XKBC |
+| P1 | 1 | 2-pin header, 0.1in centers |
+| None | 1 | Shunt for P1 |
+| Q1 | 1 | PNP transistor Zetex FMMT591A |
+| R1, R2, R24 | 3 | 1.5k Ω ±5% resistors (0402) |
+| R3 | 1 | 1k Ω ±5% resistor (0603) |
+| R5 | 1 | 12.4 Ω ±1% resistor (0402) |
 
-| DESIGNATION                            |   QTY | DESCRIPTION                           |
-|----------------------------------------|-------|---------------------------------------|
-| R6, R7, R21                            |     3 | 84.5 Ω ±1% resistors (0603)           |
-| R8, R9                                 |     2 | 124 Ω ±1% resistors (0603)            |
-| R10, R11                               |     2 | 20 Ω ±1% resistors (0402)             |
-| R12                                    |     1 | 10 Ω ±1% resistor (0402)              |
-| R13, R22                               |     2 | 0 Ω resistors (0603)                  |
-| R14                                    |     1 | 50k Ω variable resistor Bourns 3296W  |
-| R15                                    |     1 | 200k Ω variable resistor Bourns 3296W |
-| R16                                    |     1 | 100k Ω variable resistor Bourns 3296W |
-| R18                                    |     1 | 110 Ω ±5% resistor (0603)             |
-| R20                                    |     1 | 0 Ω resistor (0402)                   |
-| R23                                    |     1 | 15 Ω ±5% resistor (0603)              |
-| R26, R28                               |     2 | 392 Ω ±1% resistors (0402)            |
-| R27, R29                               |     2 | Do not install                        |
-| VCC, GND, TP1, TP4, TP5, TP6, TP8-TP11 |    10 | Test points                           |
-| U1                                     |     1 | MAX3669ETG (24-pin QFN)               |
-| U3                                     |     1 | MAX495ESA (8-pin SO)                  |
-| None                                   |     1 | MAX3669 data sheet                    |
-| None                                   |     1 | MAX3669ETG EV kit PC board, rev A     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6, R7, R21 | 3 | 84.5 Ω ±1% resistors (0603) |
+| R8, R9 | 2 | 124 Ω ±1% resistors (0603) |
+| R10, R11 | 2 | 20 Ω ±1% resistors (0402) |
+| R12 | 1 | 10 Ω ±1% resistor (0402) |
+| R13, R22 | 2 | 0 Ω resistors (0603) |
+| R14 | 1 | 50k Ω variable resistor Bourns 3296W |
+| R15 | 1 | 200k Ω variable resistor Bourns 3296W |
+| R16 | 1 | 100k Ω variable resistor Bourns 3296W |
+| R18 | 1 | 110 Ω ±5% resistor (0603) |
+| R20 | 1 | 0 Ω resistor (0402) |
+| R23 | 1 | 15 Ω ±5% resistor (0603) |
+| R26, R28 | 2 | 392 Ω ±1% resistors (0402) |
+| R27, R29 | 2 | Do not install |
+| VCC, GND, TP1, TP4, TP5, TP6, TP8-TP11 | 10 | Test points |
+| U1 | 1 | MAX3669ETG (24-pin QFN) |
+| U3 | 1 | MAX495ESA (8-pin SO) |
+| None | 1 | MAX3669 data sheet |
+| None | 1 | MAX3669ETG EV kit PC board, rev A |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -73,25 +73,25 @@ Features
 
 ## Ordering Information
 
-| PART            | TEMP RANGE         | IC PACKAGE   |
-|-----------------|--------------------|--------------|
-| MAX3669ETGEVKIT | -40 ° C to +85 ° C | 24 QFN       |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX3669ETGEVKIT | -40 ° C to +85 ° C | 24 QFN |
 
 ## MAX3669ETG Evaluation Kit
 
 ## Component Modifications for Optical Configuration
 
-| DESIGNATION   |   QTY | DESCRIPTION                       |
-|---------------|-------|-----------------------------------|
-| J3            |     1 | Remove                            |
-| L2            |     1 | Ferrite bead Murata BLM18HG601SN1 |
-| R5            |     1 | Remove                            |
-| R13           |     1 | Remove                            |
-| R19           |     1 | 20 Ω ±5% resistor (0402)          |
-| R20           |     1 | 5 Ω ±5% resistor (0402)           |
-| R22           |     1 | Remove                            |
-| R23           |     1 | Remove                            |
-| U2            |     1 | User-supplied laser diode         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J3 | 1 | Remove |
+| L2 | 1 | Ferrite bead Murata BLM18HG601SN1 |
+| R5 | 1 | Remove |
+| R13 | 1 | Remove |
+| R19 | 1 | 20 Ω ±5% resistor (0402) |
+| R20 | 1 | 5 Ω ±5% resistor (0402) |
+| R22 | 1 | Remove |
+| R23 | 1 | Remove |
+| U2 | 1 | User-supplied laser diode |
 
 ## Quick Start
 
@@ -144,15 +144,15 @@ Note: When performing resistance checks, manually set the ohmmeter to a high ran
 
 See Quick Start first.
 
-| COMPONENT   | NAME                      | FUNCTION                                                                                                                                                                                                  |
-|-------------|---------------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| D1          | APC Fail Indicator LED    | Refer to the Design section of the MAX3669 data sheet. Set APC current; then increase bias current until LED goes off (LED is illuminated when the APC loop is open and off when the APC loop is closed). |
-| J3          | Electrical Output SMA     | Electrical output. Remove for optical operation.                                                                                                                                                          |
-| P1          | OUTPUT DISABLE            | Enable/disable the output currents. Shunting disables the part. Remove shunt for normal operation.                                                                                                        |
-| R14         | RMODSET                   | Laser modulation current adjustment                                                                                                                                                                       |
-| R15         | RBIASMAX                  | Laser-bias current adjustment. In open-loop mode, R15 adjusts the laser-bias current. In closed-loop operation, R15 adjusts the maximum laser-bias current.                                               |
-| R16         | RAPCSET                   | Automatic power-control adjustment. For closed-loop operation, R16 adjusts the monitor-diode current level.                                                                                               |
-| TP1         | Fail Indicator Test Point | TTL low level indicates a failure in the APC loop.                                                                                                                                                        |
+| COMPONENT | NAME | FUNCTION |
+| - | - | - |
+| D1 | APC Fail Indicator LED | Refer to the Design section of the MAX3669 data sheet. Set APC current; then increase bias current until LED goes off (LED is illuminated when the APC loop is open and off when the APC loop is closed). |
+| J3 | Electrical Output SMA | Electrical output. Remove for optical operation. |
+| P1 | OUTPUT DISABLE | Enable/disable the output currents. Shunting disables the part. Remove shunt for normal operation. |
+| R14 | RMODSET | Laser modulation current adjustment |
+| R15 | RBIASMAX | Laser-bias current adjustment. In open-loop mode, R15 adjusts the laser-bias current. In closed-loop operation, R15 adjusts the maximum laser-bias current. |
+| R16 | RAPCSET | Automatic power-control adjustment. For closed-loop operation, R16 adjusts the monitor-diode current level. |
+| TP1 | Fail Indicator Test Point | TTL low level indicates a failure in the APC loop. |
 
 <!-- image -->
 

@@ -49,8 +49,8 @@ Ordering Information appears at end of data sheet.
 
 ## MAX22196 EV Kit Files
 
-| FILE                        | DESCRIPTION                            |
-|-----------------------------|----------------------------------------|
+| FILE | DESCRIPTION |
+| - | - |
 | MAX22196EVKitSetupV1.00.exe | Installs EV kit software onto computer |
 
 ## Quick Start
@@ -134,50 +134,50 @@ Figure 3. MAX22196 EV Kit Software -Type 2 Source Mode Configuration
 
 ## Table 1. MAX22196 EV Kit Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                                                                                             |
-|----------|------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J1       | 1 - 2            | Connect address pin A1 to V L , A1 = 1                                                                                                                  |
-| J1       | 2 - 3*           | Connect address pin A1 to GND, A1 = 0                                                                                                                   |
-| J2       | 1 - 2            | Connect address pin A0 to V L , A0 = 1                                                                                                                  |
-| J2       | 2 - 3*           | Connect address pin A0 to GND, A0 = 0                                                                                                                   |
-| J3       | 1 - 2            | Connect REGEN pin to GND. When REGEN is connected to GND, the internal V A regulator is disabled, apply an external 3V to 5.5V supply to VA test point. |
-| J3       | Open*            | Leave REGEN open. The internal V A regulator is enabled. The V A is 5V linear regulator.                                                                |
-| J4       | 1 - 2*           | Connect CRCEN pin to V L . CRC generation and error detection on the SPI is enabled.                                                                    |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1 - 2 | Connect address pin A1 to V L , A1 = 1 |
+| J1 | 2 - 3* | Connect address pin A1 to GND, A1 = 0 |
+| J2 | 1 - 2 | Connect address pin A0 to V L , A0 = 1 |
+| J2 | 2 - 3* | Connect address pin A0 to GND, A0 = 0 |
+| J3 | 1 - 2 | Connect REGEN pin to GND. When REGEN is connected to GND, the internal V A regulator is disabled, apply an external 3V to 5.5V supply to VA test point. |
+| J3 | Open* | Leave REGEN open. The internal V A regulator is enabled. The V A is 5V linear regulator. |
+| J4 | 1 - 2* | Connect CRCEN pin to V L . CRC generation and error detection on the SPI is enabled. |
 
 ## Evaluates: MAX22194, MAX22196
 
-|     | 2 - 3   | Connect CRCEN pin to GND. CRC generation and error detection on the SPI is disabled.                                                                                                                                                                                                                                                                                                                                                            |
-|-----|---------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| J5  | 1 - 2   | Connect DAISY pin to V L to operate in the daisy-chain SPI mode.                                                                                                                                                                                                                                                                                                                                                                                |
-| J5  | 2 - 3*  | Connect DAISY pin to GND to operate in the addressable SPI mode.                                                                                                                                                                                                                                                                                                                                                                                |
-| J6  | 1 - 2*  | Connect V A supply to V L supply.                                                                                                                                                                                                                                                                                                                                                                                                               |
-| J6  | Open    | Connect external power supply from VL test point to V L supply.                                                                                                                                                                                                                                                                                                                                                                                 |
-| J7  | 1 - 2*  | Connect the MAX22196 SDO signal to the ISDO input of the digital isolator, the MAX14483. This option is used when the EV kit is operating in standalone mode, or the EV kit is the last device in the daisy chain when operating in daisy-chain mode.                                                                                                                                                                                           |
-| J7  | 2 - 3   | Connect the SDO signal from the next device in the daisy chain, SDO_DC on the PMOD2 connector, to the SDO_R signal on the PMOD1 connector so that the SDO signal from the last device in the daisy chain can be passed to the first device in the daisy chain and be connected to the digital isolator MAX14483 ISDO input. This option is used when the EV kit is operating in daisy-chain mode and is not the last device in the daisy chain. |
-| SW1 | On*     | All switches on SW1 are closed. The MAX22196 logic signals CS , SCLK, SDI, SDO, LATCH , FAULT, and READY are connected to the MAX14483 isolator. This option is used when the EV kit is operating in standalone mode, or the EV kit is the first device in the daisy chain.                                                                                                                                                                     |
-| SW1 | Off     | All switches on SW1 are open. The MAX22196 logic signals CS , SCLK, SDI, SDO, LATCH , FAULT, and READY are disconnected from the MAX14483 isolator. This option is used when the EV kit is operating in daisy-chain mode and is not the first device in the daisy chain.                                                                                                                                                                        |
+|  | 2 - 3 | Connect CRCEN pin to GND. CRC generation and error detection on the SPI is disabled. |
+| - | - | - |
+| J5 | 1 - 2 | Connect DAISY pin to V L to operate in the daisy-chain SPI mode. |
+| J5 | 2 - 3* | Connect DAISY pin to GND to operate in the addressable SPI mode. |
+| J6 | 1 - 2* | Connect V A supply to V L supply. |
+| J6 | Open | Connect external power supply from VL test point to V L supply. |
+| J7 | 1 - 2* | Connect the MAX22196 SDO signal to the ISDO input of the digital isolator, the MAX14483. This option is used when the EV kit is operating in standalone mode, or the EV kit is the last device in the daisy chain when operating in daisy-chain mode. |
+| J7 | 2 - 3 | Connect the SDO signal from the next device in the daisy chain, SDO_DC on the PMOD2 connector, to the SDO_R signal on the PMOD1 connector so that the SDO signal from the last device in the daisy chain can be passed to the first device in the daisy chain and be connected to the digital isolator MAX14483 ISDO input. This option is used when the EV kit is operating in daisy-chain mode and is not the last device in the daisy chain. |
+| SW1 | On* | All switches on SW1 are closed. The MAX22196 logic signals CS , SCLK, SDI, SDO, LATCH , FAULT, and READY are connected to the MAX14483 isolator. This option is used when the EV kit is operating in standalone mode, or the EV kit is the first device in the daisy chain. |
+| SW1 | Off | All switches on SW1 are open. The MAX22196 logic signals CS , SCLK, SDI, SDO, LATCH , FAULT, and READY are disconnected from the MAX14483 isolator. This option is used when the EV kit is operating in daisy-chain mode and is not the first device in the daisy chain. |
 
 *Default Position
 
 ## Table 2. MAX22196 EV Kit Test Point and Connector Description
 
-| ITEM                | DESCRIPTION                                                                                                                                                                                                   |
-|---------------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| TEST POINTS         |                                                                                                                                                                                                               |
-| VF24 (RED)          | External field supply input for the MAX22196 EV kit. Connect +24V DC between VF24 and GND_TP1 test points.                                                                                                    |
-| V24 (RED)           | Field-side supply input for the MAX22196 V 24. Protected by reverse polarity diode D6.                                                                                                                        |
-| VA (RED)            | Field-side analog supply for the MAX22196 V A . +5V when powered by the MAX22196 internal LDO with jumper J3 (REGEN) open.                                                                                    |
-| VL (RED)            | Field-side logic supply for the MAX22196 V L . Can be connected to the MAX22196 V A by closing jumper J6.                                                                                                     |
+| ITEM | DESCRIPTION |
+| - | - |
+| TEST POINTS |  |
+| VF24 (RED) | External field supply input for the MAX22196 EV kit. Connect +24V DC between VF24 and GND_TP1 test points. |
+| V24 (RED) | Field-side supply input for the MAX22196 V 24. Protected by reverse polarity diode D6. |
+| VA (RED) | Field-side analog supply for the MAX22196 V A . +5V when powered by the MAX22196 internal LDO with jumper J3 (REGEN) open. |
+| VL (RED) | Field-side logic supply for the MAX22196 V L . Can be connected to the MAX22196 V A by closing jumper J6. |
 | IN1 to IN8 (ORANGE) | Field-side digital inputs for the MAX22196 IN1 to IN8. When U1 is installed with the MAX22194, IN5 to IN8 test points are connected to the IC pins on the MAX22194. Leave IN5 to IN8 test points unconnected. |
-| REFDI (BROWN)       | MAX22196 REFDI signal                                                                                                                                                                                         |
-| LO0 to LO6 (GREEN)  | MAX22196 LO1 to LO6 signal                                                                                                                                                                                    |
-| FAULTB (BROWN)      | MAX22196 FAULT signal                                                                                                                                                                                         |
-| READYB (BROWN)      | MAX22196 READY signal                                                                                                                                                                                         |
-| LATCHB (BROWN)      | MAX22196 LATCH signal                                                                                                                                                                                         |
-| CSB (BROWN)         | MAX22196 CS signal                                                                                                                                                                                            |
-| SCLK (BROWN)        | MAX22196 SCLK signal                                                                                                                                                                                          |
-| SDI (BROWN)         | MAX22196 SDI signal                                                                                                                                                                                           |
-| SDO (BROWN)         | MAX22196 SDO signal                                                                                                                                                                                           |
+| REFDI (BROWN) | MAX22196 REFDI signal |
+| LO0 to LO6 (GREEN) | MAX22196 LO1 to LO6 signal |
+| FAULTB (BROWN) | MAX22196 FAULT signal |
+| READYB (BROWN) | MAX22196 READY signal |
+| LATCHB (BROWN) | MAX22196 LATCH signal |
+| CSB (BROWN) | MAX22196 CS signal |
+| SCLK (BROWN) | MAX22196 SCLK signal |
+| SDI (BROWN) | MAX22196 SDI signal |
+| SDO (BROWN) | MAX22196 SDO signal |
 
 www.analog.com
 
@@ -185,17 +185,17 @@ www.analog.com
 
 ## Evaluates: MAX22194, MAX22196
 
-| GND_TP1 to GND_TP8 (BLACK)   | Field-side ground                                                                                                                                                                                                                                                                                                                                |
-|------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 3V3_USB (RED)                | Logic-side +3.3V supply                                                                                                                                                                                                                                                                                                                          |
-| UGND (BLACK)                 | Logic-side ground                                                                                                                                                                                                                                                                                                                                |
-| CONNECTORS                   |                                                                                                                                                                                                                                                                                                                                                  |
-| T1                           | Terminal block for the MAX22196 digital inputs IN1 to IN4. Pin 8 is connected to IN1, pin 6 is connected to IN2, pin 4 is connected to IN3, and pin 2 is connected to IN4. Pins 1, 3, 5, 7 are field-side ground.                                                                                                                                |
-| T2                           | Terminal block for the MAX22196 digital inputs IN5 to IN8. Pin 8 is connected to IN5, pin 6 is connected to IN6, pin 4 is connected to IN7, and pin 2 is connected to IN8. Pins 1, 3, 5, 7 are field-side ground. When U1 is installed with the MAX22194, IN5 to IN8 are connected to the IC pins on the MAX22194. Leave IN5 to IN8 unconnected. |
-| PMOD1                        | The 12-pin Pmod-compatible male connector to allow external microcontroller or FPGA to configure the MAX22196. It can also be used in daisy-chain mode by connecting to the PMOD2 connector of another MAX22196 EV kit.                                                                                                                          |
-| PMOD2                        | The 12-pin Pmod-compatible female connector to be used in daisy-chain mode by connecting to the PMOD1 connector of another MAX22196 EV kit.                                                                                                                                                                                                      |
-| CONN1                        | Barrel connector with positive center polarity as the EV kit main power supply. Connect +24V DC to CONN1 or between VF24 and GND_TP1 test points.                                                                                                                                                                                                |
-| X1                           | Micro-USB connector to connect the MAX22196 EV kit to a PC USB port                                                                                                                                                                                                                                                                              |
+| GND_TP1 to GND_TP8 (BLACK) | Field-side ground |
+| - | - |
+| 3V3_USB (RED) | Logic-side +3.3V supply |
+| UGND (BLACK) | Logic-side ground |
+| CONNECTORS |  |
+| T1 | Terminal block for the MAX22196 digital inputs IN1 to IN4. Pin 8 is connected to IN1, pin 6 is connected to IN2, pin 4 is connected to IN3, and pin 2 is connected to IN4. Pins 1, 3, 5, 7 are field-side ground. |
+| T2 | Terminal block for the MAX22196 digital inputs IN5 to IN8. Pin 8 is connected to IN5, pin 6 is connected to IN6, pin 4 is connected to IN7, and pin 2 is connected to IN8. Pins 1, 3, 5, 7 are field-side ground. When U1 is installed with the MAX22194, IN5 to IN8 are connected to the IC pins on the MAX22194. Leave IN5 to IN8 unconnected. |
+| PMOD1 | The 12-pin Pmod-compatible male connector to allow external microcontroller or FPGA to configure the MAX22196. It can also be used in daisy-chain mode by connecting to the PMOD2 connector of another MAX22196 EV kit. |
+| PMOD2 | The 12-pin Pmod-compatible female connector to be used in daisy-chain mode by connecting to the PMOD1 connector of another MAX22196 EV kit. |
+| CONN1 | Barrel connector with positive center polarity as the EV kit main power supply. Connect +24V DC to CONN1 or between VF24 and GND_TP1 test points. |
+| X1 | Micro-USB connector to connect the MAX22196 EV kit to a PC USB port |
 
 ## MAX22196 Evaluation Kit
 
@@ -317,8 +317,8 @@ Clicking Read All reads all registers and refreshes the window with current regi
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX22196EVKIT# | EV Kit |
 
 Note: MAX22196EVKIT# comes with MAX22196ATJ+. To evaluate the MAX22194ATJ+, request samples separate to the EV kit.
@@ -329,25 +329,25 @@ Evaluates: MAX22194, MAX22196
 
 ## MAX22196 EV Kit Bill of Materials
 
-|   ITEM | REF_DES                                                       | DNI/DNP   |   QTY | MFG PART #                                                                          | MANUFACTURER                            | VALUE         | DESCRIPTION                                                                                                             |
-|--------|---------------------------------------------------------------|-----------|-------|-------------------------------------------------------------------------------------|-----------------------------------------|---------------|-------------------------------------------------------------------------------------------------------------------------|
-|      1 | 3V3_USB, V24, VA, VF24, VL                                    | -         |     5 | 5010                                                                                | KEYSTONE                                | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL;                   |
-|      2 | C1, C9, C29                                                   | -         |     3 | CL21B106KOQNNN; GRM21BZ71C106KE15; GMC21X7R106K16NT                                 | SAMSUNG; MURATA; CAL-CHIP               | 10µF          | CAP; SMT (0805); 10µF; 10%; 16V; X7R; CERAMIC                                                                           |
-|      3 | C2                                                            | -         |     1 | C1608X7R1H474K080AC                                                                 | TDK                                     | 0.47µF        | CAP; SMT (0603); 0.47µF; 10%; 50V; X7R; CERAMIC                                                                         |
-|      4 | C3                                                            | -         |     1 | C1608C0G2A102J080AA; C0603C102J1GAC                                                 | TDK;KEMET                               | 1000PF        | CAP; SMT (0603); 1000PF; 5%; 100V; C0G; CERAMIC                                                                         |
-|      5 | C4                                                            | -         |     1 | C0603C103K2RAC                                                                      | KEMET                                   | 0.01µF        | CAP; SMT (0603); 0.01µF; 10%; 200V; X7R; CERAMIC                                                                        |
-|      6 | C5                                                            | -         |     1 | C2012X5R1C226K125AC                                                                 | TDK                                     | 22µF          | CAP; SMT (0805); 22µF; 10%; 16V; X5R; CERAMIC                                                                           |
-|      7 | C6, C7, C10, C11, C13, C15-C19, C21, C22, C24, C28, C30, C32, | -         |    19 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA | 0.1µF         | CAP; SMT (0603); 0.1µF; 10%; 100V; X7R; CERAMIC                                                                         |
-|      8 | C8, C23, C25                                                  | -         |     3 | TMK212AB7475K; C2012X7R1E475K125AB; GRM21BZ71E475KE15                               | TAIYO YUDEN; TDK; MURATA                | 4.7µF         | CAP; SMT (0805); 4.7µF; 10%; 25V; X7R; CERAMIC                                                                          |
-|      9 | C14, C20, C31, C36                                            | -         |     4 | UMK107AB7105KA; CC0603KRX7R9BB105                                                   | TAIYO YUDEN; YAGEO                      | 1µF           | CAP; SMT (0603); 1µF; 10%; 50V; X7R; CERAMIC                                                                            |
-|     10 | C26, C27                                                      | -         |     2 | C0603C0G500-180JNE; C1608C0G1H180J080AA; GRM1885C1H180J                             | VENKEL LTD.; TDK; MURATA                | 18PF          | CAP; SMT (0603); 18PF; 5%; 50V; C0G; CERAMIC                                                                            |
-|     11 | C33                                                           | -         |     1 | VJ2220Y332KXUSTX1; GA355QR7GF332KW01                                                | VISHAY VITRAMON; MURATA                 | 3300PF        | CAP; SMT (2220); 3300PF; 10%; 250V; X7R; CERAMIC                                                                        |
-|     12 | C34                                                           | -         |     1 | VJ2220A102KXUSTX1                                                                   | VISHAY VITRAMON                         | 1000PF        | CAP; SMT (2220); 1000PF; 10%; 250V; C0G; CERAMIC                                                                        |
-|     13 | C38                                                           | -         |     1 | 08051C105K4Z2A                                                                      | AVX                                     | 1µF           | CAP; SMT (0805); 1µF; 10%; 100V; X7R; CERAMIC                                                                           |
-|     14 | CONN1                                                         | -         |     1 | PJ-202AH                                                                            | CUI INC.                                | PJ-202AH      | CONNECTOR; MALE; THROUGH HOLE; DC POWER JACK; RIGHT ANGLE; 3PINS                                                        |
-|     15 | CSB, FAULTB, LATCHB, READYB, REFDI, SCLK, SDI, SDO            | -         |     8 | 5014                                                                                | KEYSTONE                                | N/A           | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
-|     16 | D1-D5                                                         | -         |     5 | SMAJ33CA                                                                            | VISHAY GENERAL SEMICONDUCTOR            | 33V           | DIODE; TVS; SMA (DO-214AC); VRM=33V; IPP=7.5A                                                                           |
-|     17 | D6                                                            | -         |     1 | MMBD6050LT1G                                                                        | ON SEMICONDUCTOR                        | MMBD605 0LT1G | DIODE; SWT; SMT (SOT-23); PIV=70V; IF=0.2A                                                                              |
+| ITEM | REF_DES | DNI/DNP | QTY | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION |
+| - | - | - | - | - | - | - | - |
+| 1 | 3V3_USB, V24, VA, VF24, VL | - | 5 | 5010 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; RED; PHOSPHOR BRONZE WIRE SIL; |
+| 2 | C1, C9, C29 | - | 3 | CL21B106KOQNNN; GRM21BZ71C106KE15; GMC21X7R106K16NT | SAMSUNG; MURATA; CAL-CHIP | 10µF | CAP; SMT (0805); 10µF; 10%; 16V; X7R; CERAMIC |
+| 3 | C2 | - | 1 | C1608X7R1H474K080AC | TDK | 0.47µF | CAP; SMT (0603); 0.47µF; 10%; 50V; X7R; CERAMIC |
+| 4 | C3 | - | 1 | C1608C0G2A102J080AA; C0603C102J1GAC | TDK;KEMET | 1000PF | CAP; SMT (0603); 1000PF; 5%; 100V; C0G; CERAMIC |
+| 5 | C4 | - | 1 | C0603C103K2RAC | KEMET | 0.01µF | CAP; SMT (0603); 0.01µF; 10%; 200V; X7R; CERAMIC |
+| 6 | C5 | - | 1 | C2012X5R1C226K125AC | TDK | 22µF | CAP; SMT (0805); 22µF; 10%; 16V; X5R; CERAMIC |
+| 7 | C6, C7, C10, C11, C13, C15-C19, C21, C22, C24, C28, C30, C32, | - | 19 | CC0603KRX7R0BB104; GRM188R72A104KA35; HMK107B7104KA; 06031C104KAT2A; GRM188R72A104K | YAGEO; MURATA; TAIYO YUDEN; AVX; MURATA | 0.1µF | CAP; SMT (0603); 0.1µF; 10%; 100V; X7R; CERAMIC |
+| 8 | C8, C23, C25 | - | 3 | TMK212AB7475K; C2012X7R1E475K125AB; GRM21BZ71E475KE15 | TAIYO YUDEN; TDK; MURATA | 4.7µF | CAP; SMT (0805); 4.7µF; 10%; 25V; X7R; CERAMIC |
+| 9 | C14, C20, C31, C36 | - | 4 | UMK107AB7105KA; CC0603KRX7R9BB105 | TAIYO YUDEN; YAGEO | 1µF | CAP; SMT (0603); 1µF; 10%; 50V; X7R; CERAMIC |
+| 10 | C26, C27 | - | 2 | C0603C0G500-180JNE; C1608C0G1H180J080AA; GRM1885C1H180J | VENKEL LTD.; TDK; MURATA | 18PF | CAP; SMT (0603); 18PF; 5%; 50V; C0G; CERAMIC |
+| 11 | C33 | - | 1 | VJ2220Y332KXUSTX1; GA355QR7GF332KW01 | VISHAY VITRAMON; MURATA | 3300PF | CAP; SMT (2220); 3300PF; 10%; 250V; X7R; CERAMIC |
+| 12 | C34 | - | 1 | VJ2220A102KXUSTX1 | VISHAY VITRAMON | 1000PF | CAP; SMT (2220); 1000PF; 10%; 250V; C0G; CERAMIC |
+| 13 | C38 | - | 1 | 08051C105K4Z2A | AVX | 1µF | CAP; SMT (0805); 1µF; 10%; 100V; X7R; CERAMIC |
+| 14 | CONN1 | - | 1 | PJ-202AH | CUI INC. | PJ-202AH | CONNECTOR; MALE; THROUGH HOLE; DC POWER JACK; RIGHT ANGLE; 3PINS |
+| 15 | CSB, FAULTB, LATCHB, READYB, REFDI, SCLK, SDI, SDO | - | 8 | 5014 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; YELLOW; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| 16 | D1-D5 | - | 5 | SMAJ33CA | VISHAY GENERAL SEMICONDUCTOR | 33V | DIODE; TVS; SMA (DO-214AC); VRM=33V; IPP=7.5A |
+| 17 | D6 | - | 1 | MMBD6050LT1G | ON SEMICONDUCTOR | MMBD605 0LT1G | DIODE; SWT; SMT (SOT-23); PIV=70V; IF=0.2A |
 
 Evaluates: MAX22194, MAX22196
 
@@ -355,63 +355,63 @@ Evaluates: MAX22194, MAX22196
 
 ## Evaluates: MAX22194, MAX22196
 
-|   18 | EARTH                         | -   |   1 | 5012              | KEYSTONE                  | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH   |
-|------|-------------------------------|-----|-----|-------------------|---------------------------|--------------------|--------------------------------------------------------------------------------------------------------------------------|
-|   19 | FIELD_RDY, LED_USB, LOGIC_RDY | -   |   3 | LTST-C193KSKT-5A  | LITE-ON ELECTRONICS INC.  | LTST- C193KSK T-5A | DIODE; LED; YELLOW; SMT (0603); VF=2V; IF=0.005A                                                                         |
-|   20 | GND_TP1- GND_TP8, UGND        | -   |   9 | 5011              | KEYSTONE                  | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH   |
-|   21 | IN1-IN8                       | -   |   8 | 5013              | KEYSTONE                  | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH  |
-|   22 | J1, J2, J4, J5, J7            | -   |   5 | PCC03SAAN         | SULLINS                   | PCC03SA AN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC                                 |
-|   23 | J3, J6                        | -   |   2 | PCC02SAAN         | SULLINS                   | PCC02SA AN         | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC                                 |
-|   24 | L1, L3, L4                    | -   |   3 | BLM21PG331SN1     | MURATA                    | 330                | INDUCTOR; SMT (0805); FERRITE-BEAD; 330; TOL=±25%; 1.5A                                                                  |
-|   25 | L2                            | -   |   1 | B82432T1332K000   | TDK                       | 3.3UH              | INDUCTOR; SMT (1812); FERRITE CORE; 3.3UH; TOL=±10%; 0.9A                                                                |
-|   26 | LED1-LED9, LED_VMOKB          | -   |  10 | LTST-C193KGKT-5A  | LITE-ON ELECTRONICS INC.  | LTST- C193KGK T-5A | DIODE; LED; STANDARD; YELLOW-GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC                                |
-|   27 | LED_FAULTB, LED_READYB        | -   |   2 | LTST-C193KRKT-2A  | LITE-ON ELECTRONICS INC.  | LTST- C193KRK T-2A | DIODE; LED; EXTRA THIN; EXTRA BRIGHT; RED; SMT (0603); VF=2.2V; IF=0.002A                                                |
-|   28 | LO1-LO6                       | -   |   6 | 5126              | KEYSTONE                  | N/A                | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH   |
-|   29 | MTH1-MTH4                     | -   |   4 | 9032              | KEYSTONE                  | 9032               | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                |
-|   30 | PMOD1                         | -   |   1 | TSW-106-08-S-D-RA | SAMTEC                    | TSW-106- 08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS                                                                 |
-|   31 | PMOD2                         | -   |   1 | PPPC062LJBN-RC    | SULLINS ELECTRONICS CORP. | PPPC062 LJBN-RC    | CONNECTOR; FEMALE; THROUGH HOLE; 0.1IN CC; HEADER; 2 ROW; RIGHT ANGLE; 12PINS                                            |
+| 18 | EARTH | - | 1 | 5012 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| - | - | - | - | - | - | - | - |
+| 19 | FIELD_RDY, LED_USB, LOGIC_RDY | - | 3 | LTST-C193KSKT-5A | LITE-ON ELECTRONICS INC. | LTST- C193KSK T-5A | DIODE; LED; YELLOW; SMT (0603); VF=2V; IF=0.005A |
+| 20 | GND_TP1- GND_TP8, UGND | - | 9 | 5011 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| 21 | IN1-IN8 | - | 8 | 5013 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; ORANGE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| 22 | J1, J2, J4, J5, J7 | - | 5 | PCC03SAAN | SULLINS | PCC03SA AN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 3PINS; -65 DEGC TO +125 DEGC |
+| 23 | J3, J6 | - | 2 | PCC02SAAN | SULLINS | PCC02SA AN | CONNECTOR; MALE; THROUGH HOLE; BREAKAWAY; STRAIGHT THROUGH; 2PINS; -65 DEGC TO +125 DEGC |
+| 24 | L1, L3, L4 | - | 3 | BLM21PG331SN1 | MURATA | 330 | INDUCTOR; SMT (0805); FERRITE-BEAD; 330; TOL=±25%; 1.5A |
+| 25 | L2 | - | 1 | B82432T1332K000 | TDK | 3.3UH | INDUCTOR; SMT (1812); FERRITE CORE; 3.3UH; TOL=±10%; 0.9A |
+| 26 | LED1-LED9, LED_VMOKB | - | 10 | LTST-C193KGKT-5A | LITE-ON ELECTRONICS INC. | LTST- C193KGK T-5A | DIODE; LED; STANDARD; YELLOW-GREEN; SMT (0603); PIV=1.9V; IF=0.005A; -55 DEGC TO +85 DEGC |
+| 27 | LED_FAULTB, LED_READYB | - | 2 | LTST-C193KRKT-2A | LITE-ON ELECTRONICS INC. | LTST- C193KRK T-2A | DIODE; LED; EXTRA THIN; EXTRA BRIGHT; RED; SMT (0603); VF=2.2V; IF=0.002A |
+| 28 | LO1-LO6 | - | 6 | 5126 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.445IN; BOARD HOLE=0.063IN; GREEN; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH |
+| 29 | MTH1-MTH4 | - | 4 | 9032 | KEYSTONE | 9032 | MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON |
+| 30 | PMOD1 | - | 1 | TSW-106-08-S-D-RA | SAMTEC | TSW-106- 08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS |
+| 31 | PMOD2 | - | 1 | PPPC062LJBN-RC | SULLINS ELECTRONICS CORP. | PPPC062 LJBN-RC | CONNECTOR; FEMALE; THROUGH HOLE; 0.1IN CC; HEADER; 2 ROW; RIGHT ANGLE; 12PINS |
 
 ## MAX22196 Evaluation Kit
 
 ## Evaluates: MAX22194, MAX22196
 
-|   32 | R1-R4                        | -   |   4 | CRCW2512680RFKEGHP                                                                 | VISHAY                                                | 680      | RES; SMT (2512); 680; 1%; ±100PPM/DEGC; 1.5000W                                                         |
-|------|------------------------------|-----|-----|------------------------------------------------------------------------------------|-------------------------------------------------------|----------|---------------------------------------------------------------------------------------------------------|
-|   33 | R5-R8                        | -   |   4 | CRCW0603680RFK                                                                     | VISHAY DALE                                           | 680      | RES; SMT (0603); 680; 1%; ±100PPM/DEGC; 0.1000W                                                         |
-|   34 | R9                           | -   |   1 | RC0603FR-07100RL; CR0603-FX-1000ELF                                                | YAGEO;BOURNS                                          | 100      | RES; SMT (0603); 100; 1%; ±100PPM/DEGC; 0.1000W                                                         |
-|   35 | R11, R14                     | -   |   2 | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0                                       | VISHAY; ROHM SEMICONDUCTOR; PANASONIC                 | 10       | RES; SMT (0603); 10; 1%; ±100PPM/DEGC; 0.1000W                                                          |
-|   36 | R12, R13, R21-R25            | -   |   7 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00; CR0603AJ/-000ELF                       | VISHAY; ROHM SEMICONDUCTOR; PANASONIC; BOURNS         | 0        | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W                                                             |
-|   37 | R15, R17, R28, R36, R41, R44 | -   |   6 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0                      | VISHAY; PANASONIC;YAGEO; ZSTACKPOLE                   | 10K      | RES; SMT (0603); 10K; 1%; ±100PPM/DEGC; 0.1000W                                                         |
-|   38 | R16                          | -   |   1 | CRCW06032K20FK                                                                     | VISHAY DALE                                           | 2.2K     | RES; SMT (0603); 2.2K; 1%; ±100PPM/DEGC; 0.1000W                                                        |
-|   39 | R18                          | -   |   1 | CRCW060315K0FK                                                                     | VISHAY DALE                                           | 15K      | RES; SMT (0603); 15K; 1%; ±100PPM/DEGC; 0.1000W                                                         |
-|   40 | R19, R39                     | -   |   2 | CRCW060312K0FK                                                                     | VISHAY DALE                                           | 12K      | RES; SMT (0603); 12K; 1%; ±100PPM/DEGC; 0.1000W                                                         |
-|   41 | R26                          | -   |   1 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE;YAGEO;YAGE O;PANASONIC; YAGEO             | 100K     | RES; SMT (0603); 100K; 1%; ±100PPM/DEGC; 0.1000W                                                        |
-|   42 | R29-R35                      | -   |   7 | CRCW060320R0FK; ERJ-3EKF20R0                                                       | VISHAY DALE; PANASONIC                                | 20       | RES; SMT (0603); 20; 1%; ±100PPM/DEGC; 0.1000W                                                          |
-|   43 | R37, R40, R42                | -   |   3 | CRCW06034K70FK                                                                     | VISHAY DALE                                           | 4.7K     | RES; SMT (0603); 4.7K; 1%; ±100PPM/DEGC; 0.1000W                                                        |
-|   44 | R43                          | -   |   1 | ERJ-3EKF1603                                                                       | PANASONIC                                             | 160K     | RES; SMT (0603); 160K; 1%; ±100PPM/DEGC; 0.1000W                                                        |
-|   45 | R45                          | -   |   1 | CRCW060318K0FK                                                                     | VISHAY DALE                                           | 18K      | RES; SMT (0603); 18K; 1%; ±100PPM/DEGC; 0.1000W                                                         |
-|   46 | R46-R48                      | -   |   3 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF; RMCF0603FT1K00                    | VISHAY; PANASONIC; BOURNS; STACKPOLE ELECTRONICS INC. | 1K       | RES; SMT (0603); 1K; 1%; ±100PPM/DEGC; 0.1000W                                                          |
-|   47 | SU1-SU7                      | -   |   7 | S1100-B;SX1100-B; STC02SYAN                                                        | KYCON; KYCON; SULLINS ELECTRONICS CORP.               | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
-|   48 | SW1                          | -   |   1 | 219-7MST                                                                           | CTS                                                   | 219-7MST | SWITCH; SPST; SMT; STRAIGHT; 20V; 0.1A; SURFACE MOUNT DIP SWITCH-AUTO PLACEABLE; RINSULATION=1000M OHM  |
-|   49 | T1, T2                       | -   |   2 | 250-408                                                                            | WAGO                                                  | 250-408  | CONNECTOR; FEMALE; THROUGH HOLE; COMPACT TERMINAL STRIP WITH PUSH BUTTON; STRAIGHT; 8PINS               |
+| 32 | R1-R4 | - | 4 | CRCW2512680RFKEGHP | VISHAY | 680 | RES; SMT (2512); 680; 1%; ±100PPM/DEGC; 1.5000W |
+| - | - | - | - | - | - | - | - |
+| 33 | R5-R8 | - | 4 | CRCW0603680RFK | VISHAY DALE | 680 | RES; SMT (0603); 680; 1%; ±100PPM/DEGC; 0.1000W |
+| 34 | R9 | - | 1 | RC0603FR-07100RL; CR0603-FX-1000ELF | YAGEO;BOURNS | 100 | RES; SMT (0603); 100; 1%; ±100PPM/DEGC; 0.1000W |
+| 35 | R11, R14 | - | 2 | CRCW060310R0FK; MCR03EZPFX10R0; ERJ-3EKF10R0 | VISHAY; ROHM SEMICONDUCTOR; PANASONIC | 10 | RES; SMT (0603); 10; 1%; ±100PPM/DEGC; 0.1000W |
+| 36 | R12, R13, R21-R25 | - | 7 | CRCW06030000ZS; MCR03EZPJ000; ERJ-3GEY0R00; CR0603AJ/-000ELF | VISHAY; ROHM SEMICONDUCTOR; PANASONIC; BOURNS | 0 | RES; SMT (0603); 0; JUMPER; JUMPER; 0.1000W |
+| 37 | R15, R17, R28, R36, R41, R44 | - | 6 | CRCW060310K0FK; ERJ-3EKF1002; AC0603FR-0710KL; RMCF0603FT10K0 | VISHAY; PANASONIC;YAGEO; ZSTACKPOLE | 10K | RES; SMT (0603); 10K; 1%; ±100PPM/DEGC; 0.1000W |
+| 38 | R16 | - | 1 | CRCW06032K20FK | VISHAY DALE | 2.2K | RES; SMT (0603); 2.2K; 1%; ±100PPM/DEGC; 0.1000W |
+| 39 | R18 | - | 1 | CRCW060315K0FK | VISHAY DALE | 15K | RES; SMT (0603); 15K; 1%; ±100PPM/DEGC; 0.1000W |
+| 40 | R19, R39 | - | 2 | CRCW060312K0FK | VISHAY DALE | 12K | RES; SMT (0603); 12K; 1%; ±100PPM/DEGC; 0.1000W |
+| 41 | R26 | - | 1 | CRCW0603100KFK; RC0603FR-07100KL; RC0603FR-13100KL; ERJ-3EKF1003; AC0603FR-07100KL | VISHAY DALE;YAGEO;YAGE O;PANASONIC; YAGEO | 100K | RES; SMT (0603); 100K; 1%; ±100PPM/DEGC; 0.1000W |
+| 42 | R29-R35 | - | 7 | CRCW060320R0FK; ERJ-3EKF20R0 | VISHAY DALE; PANASONIC | 20 | RES; SMT (0603); 20; 1%; ±100PPM/DEGC; 0.1000W |
+| 43 | R37, R40, R42 | - | 3 | CRCW06034K70FK | VISHAY DALE | 4.7K | RES; SMT (0603); 4.7K; 1%; ±100PPM/DEGC; 0.1000W |
+| 44 | R43 | - | 1 | ERJ-3EKF1603 | PANASONIC | 160K | RES; SMT (0603); 160K; 1%; ±100PPM/DEGC; 0.1000W |
+| 45 | R45 | - | 1 | CRCW060318K0FK | VISHAY DALE | 18K | RES; SMT (0603); 18K; 1%; ±100PPM/DEGC; 0.1000W |
+| 46 | R46-R48 | - | 3 | CRCW06031K00FK; ERJ-3EKF1001; CR0603AFX-1001ELF; RMCF0603FT1K00 | VISHAY; PANASONIC; BOURNS; STACKPOLE ELECTRONICS INC. | 1K | RES; SMT (0603); 1K; 1%; ±100PPM/DEGC; 0.1000W |
+| 47 | SU1-SU7 | - | 7 | S1100-B;SX1100-B; STC02SYAN | KYCON; KYCON; SULLINS ELECTRONICS CORP. | SX1100-B | TEST POINT; JUMPER; STR; TOTAL LENGTH=0.24IN; BLACK; INSULATION=PBT;PHOSPHOR BRONZE CONTACT=GOLD PLATED |
+| 48 | SW1 | - | 1 | 219-7MST | CTS | 219-7MST | SWITCH; SPST; SMT; STRAIGHT; 20V; 0.1A; SURFACE MOUNT DIP SWITCH-AUTO PLACEABLE; RINSULATION=1000M OHM |
+| 49 | T1, T2 | - | 2 | 250-408 | WAGO | 250-408 | CONNECTOR; FEMALE; THROUGH HOLE; COMPACT TERMINAL STRIP WITH PUSH BUTTON; STRAIGHT; 8PINS |
 
 ## MAX22196 Evaluation Kit
 
 ## Evaluates: MAX22194, MAX22196
 
-| 50    | U1            | -     |   1 | MAX22196ATJ+         | MAXIM                               | MAX2219 6ATJ+       | EVKIT PART - IC; INDUSTRIAL OCTAL SINK/SOURCE DIGITAL INPUT; PACKAGE OUTLINE DRAWING: 21-0140; LAND PATTERN: 90-0013; PACKAGE CODE: T3255+8C   |
-|-------|---------------|-------|-----|----------------------|-------------------------------------|---------------------|------------------------------------------------------------------------------------------------------------------------------------------------|
-| 51    | U2            | -     |   1 | MAX1556ETB+          | MAXIM                               | MAX1556 ETB+        | IC; CONV; PWM STEP-DOWN DC-DC CONVERTER; TDFN10-EP 3X3                                                                                         |
-| 52    | U3            | -     |   1 | 93LC66BT-E/OT        | MICROCHIP                           | 93LC66BT -E/OT      | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23-6                                                                                                 |
-| 53    | U4            | -     |   1 | FT2232HQ             | FUTURE TECHNOLOGY DEVICES INTL LTD. | FT2232H Q           | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; QFN64-EP                                                                              |
-| 54    | U5            | -     |   1 | MAX14483AAP+         | MAXIM                               | MAX1448 3AAP+       | IC; DISO; 6-CHANNEL; LOW- POWER; 3.75KVRMS SPI DIGITAL ISOLATOR; SSOP20                                                                        |
-| 55    | X1            | -     |   1 | ZX62RD-AB-5P8(30)    | HIROSE ELECTRIC CO LTD.             | ZX62RD- AB- 5P8(30) | CONNECTOR; MALE; THROUGH HOLE; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS                                |
-| 56    | Y1            | -     |   1 | ABM7-12.000MHZ-D2Y-T | ABRACON                             | 12MHZ               | CRYSTAL; SMT; 12MHZ; 18PF; TOL = ±20PPM; STABILITY = ±30PPM                                                                                    |
-| 57    | PCB           | -     |   1 | MAX22196             | MAXIM                               | PCB                 | PCB:MAX22196                                                                                                                                   |
-| 58    | C12           | DNP   |   0 | GRM32EC72A106KE05    | MURATA                              | 10µF                | CAP; SMT (1210); 10µF; 10%; 100V; X7S; CERAMIC                                                                                                 |
-| 59    | R38           | DNP   |   0 | CRCW25120000Z0EGHP   | VISHAY DRALORIC                     | 0                   | RES; SMT (2512); 0; JUMPER; JUMPER; 1.5000W                                                                                                    |
-| 60    | R10, R20, R27 | DNP   |   0 | N/A                  | N/A                                 | OPEN                | PACKAGE OUTLINE 0603 RESISTOR                                                                                                                  |
-| TOTAL | TOTAL         | TOTAL | 176 |                      |                                     |                     |                                                                                                                                                |
+| 50 | U1 | - | 1 | MAX22196ATJ+ | MAXIM | MAX2219 6ATJ+ | EVKIT PART - IC; INDUSTRIAL OCTAL SINK/SOURCE DIGITAL INPUT; PACKAGE OUTLINE DRAWING: 21-0140; LAND PATTERN: 90-0013; PACKAGE CODE: T3255+8C |
+| - | - | - | - | - | - | - | - |
+| 51 | U2 | - | 1 | MAX1556ETB+ | MAXIM | MAX1556 ETB+ | IC; CONV; PWM STEP-DOWN DC-DC CONVERTER; TDFN10-EP 3X3 |
+| 52 | U3 | - | 1 | 93LC66BT-E/OT | MICROCHIP | 93LC66BT -E/OT | IC; EPROM; 4K MICROWIRE SERIAL EEPROM; SOT23-6 |
+| 53 | U4 | - | 1 | FT2232HQ | FUTURE TECHNOLOGY DEVICES INTL LTD. | FT2232H Q | IC; MMRY; DUAL HIGH SPEED USB TO MULTIPURPOSE UART/FIFO; QFN64-EP |
+| 54 | U5 | - | 1 | MAX14483AAP+ | MAXIM | MAX1448 3AAP+ | IC; DISO; 6-CHANNEL; LOW- POWER; 3.75KVRMS SPI DIGITAL ISOLATOR; SSOP20 |
+| 55 | X1 | - | 1 | ZX62RD-AB-5P8(30) | HIROSE ELECTRIC CO LTD. | ZX62RD- AB- 5P8(30) | CONNECTOR; MALE; THROUGH HOLE; MICRO-USB CONNECTOR MEETING REQUIREMENTS OF USB 2.0 STANDARD; RIGHT ANGLE; 5PINS |
+| 56 | Y1 | - | 1 | ABM7-12.000MHZ-D2Y-T | ABRACON | 12MHZ | CRYSTAL; SMT; 12MHZ; 18PF; TOL = ±20PPM; STABILITY = ±30PPM |
+| 57 | PCB | - | 1 | MAX22196 | MAXIM | PCB | PCB:MAX22196 |
+| 58 | C12 | DNP | 0 | GRM32EC72A106KE05 | MURATA | 10µF | CAP; SMT (1210); 10µF; 10%; 100V; X7S; CERAMIC |
+| 59 | R38 | DNP | 0 | CRCW25120000Z0EGHP | VISHAY DRALORIC | 0 | RES; SMT (2512); 0; JUMPER; JUMPER; 1.5000W |
+| 60 | R10, R20, R27 | DNP | 0 | N/A | N/A | OPEN | PACKAGE OUTLINE 0603 RESISTOR |
+| TOTAL | TOTAL | TOTAL | 176 |  |  |  |  |
 
 ## MAX22196 Evaluation Kit
 
@@ -473,10 +473,10 @@ MAX22196 EV Kit Component Placement Guide -Bottom Silkscreen
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                                                                                                                              | PAGES CHANGED         |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------------|
-|                 0 | 02/23           | Initial release                                                                                                                                                                                                                                                          | -                     |
-|                 1 | 04/24           | Updated EV Kit Title, General Description, Features and Benefits, EV Kit Contents, MAX22196 EV Kit Files, Quick Start, EV Kit System Block Diagram, Table 2, Detailed Description of Hardware, Digital Inputs and Surge Protection, LED Matrix, and Ordering Information | 1, 2, 5, 6, 7 - 9, 14 |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 02/23 | Initial release | - |
+| 1 | 04/24 | Updated EV Kit Title, General Description, Features and Benefits, EV Kit Contents, MAX22196 EV Kit Files, Quick Start, EV Kit System Block Diagram, Table 2, Detailed Description of Hardware, Digital Inputs and Surge Protection, LED Matrix, and Ordering Information | 1, 2, 5, 6, 7 - 9, 14 |
 
 <!-- image -->
 

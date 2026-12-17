@@ -44,20 +44,20 @@ Portable/Battery-Powered Equipment
 
 ## Ordering Information
 
-| PART         |   NOMINAL V TH (V) | TOP MARK*   |
-|--------------|--------------------|-------------|
-| MAX821 LUS-T |               4.63 | AZ_ _       |
-| MAX821MUS-T  |               4.38 | BA_ _       |
-| MAX821PUS-T  |               4.00 | BM_ _       |
-| MAX821TUS-T  |               3.08 | BB_ _       |
-| MAX821SUS-T  |               2.93 | BC_ _       |
-| MAX821UUS-T  |               2.78 | BL_ _       |
-| MAX821RUS-T  |               2.63 | BD_ _       |
-| MAX822 LUS-T |               4.63 | BF_ _       |
-| MAX822MUS-T  |               4.38 | BG_ _       |
-| MAX822TUS-T  |               3.08 | BH_ _       |
-| MAX822SUS-T  |               2.93 | BJ_ _       |
-| MAX822RUS-T  |               2.63 | BK_ _       |
+| PART | NOMINAL V TH (V) | TOP MARK* |
+| - | - | - |
+| MAX821 LUS-T | 4.63 | AZ_ _ |
+| MAX821MUS-T | 4.38 | BA_ _ |
+| MAX821PUS-T | 4.00 | BM_ _ |
+| MAX821TUS-T | 3.08 | BB_ _ |
+| MAX821SUS-T | 2.93 | BC_ _ |
+| MAX821UUS-T | 2.78 | BL_ _ |
+| MAX821RUS-T | 2.63 | BD_ _ |
+| MAX822 LUS-T | 4.63 | BF_ _ |
+| MAX822MUS-T | 4.38 | BG_ _ |
+| MAX822TUS-T | 3.08 | BH_ _ |
+| MAX822SUS-T | 2.93 | BJ_ _ |
+| MAX822RUS-T | 2.63 | BK_ _ |
 
 ## Pin Configuration
 
@@ -101,39 +101,39 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = full range, TA = -40°C to +125°C, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                    | SYMBOL   | CONDITIONS                                      | CONDITIONS            | MIN     | TYP     | MAX      | UNITS   |
-|------------------------------|----------|-------------------------------------------------|-----------------------|---------|---------|----------|---------|
-| V CC Range                   |          | T A = 0°C to +70°C                              | T A = 0°C to +70°C    | 1.0     |         | 5.5      | V       |
-| V CC Range                   |          | T A = -40°C to +85°C                            | T A = -40°C to +85°C  | 1.2     |         | 5.5      | V       |
-| Supply Current               | I CC     | MAX82_L/M/P,                                    | T A = +25°C           |         | 2.5     | 7.0      | µA      |
-| Supply Current               | I CC     | V CC = 5.5V, I OUT = 0                          | T A = T MIN to T MAX  |         |         | 12       | µA      |
-| Supply Current               | I CC     | MAX82_R/S/T/U, V CC = 5.5V, I OUT = 0           | T A = +25°C           |         | 1.8     | 5.5      | µA      |
-| Supply Current               | I CC     | MAX82_R/S/T/U, V CC = 5.5V, I OUT = 0           | T A = T MIN to T MAX  |         |         | 9        | µA      |
-| Reset Threshold (Note 1)     | V TH     | MAX82_L                                         | T A = +25°C           | 4.56    | 4.63    | 4.70     | V       |
-| Reset Threshold (Note 1)     | V TH     | MAX82_L                                         | T A = -40°C to +125°C | 4.50    |         | 4.75     | V       |
-| Reset Threshold (Note 1)     | V TH     | MAX82_M                                         | T A = +25°C           | 4.31    | 4.38    | 4.45     | V       |
-| Reset Threshold (Note 1)     | V TH     | MAX82_M                                         | T A = -40°C to +125°C | 4.25    |         | 4.50     | V       |
-| Reset Threshold (Note 1)     | V TH     | MAX82_P                                         | T A = +25°C           | 3.97    | 4.00    | 4.04     |         |
-| Reset Threshold (Note 1)     | V TH     | MAX82_P                                         | T A = -40°C to +125°C | 3.91    |         | 4.09     |         |
-| Reset Threshold (Note 1)     | V TH     | MAX82_T                                         | T A = +25°C           | 3.04    | 3.08    | 3.11     |         |
-| Reset Threshold (Note 1)     | V TH     | MAX82_T                                         | T A = -40°C to +125°C | 3.00    |         | 3.15     |         |
-| Reset Threshold (Note 1)     | V TH     | MAX82_S                                         | T A = +25°C           | 2.89    | 2.93    | 2.96     |         |
-| Reset Threshold (Note 1)     | V TH     | MAX82_S                                         | T A = -40°C to +125°C | 2.85    |         | 3.00     |         |
-| Reset Threshold (Note 1)     | V TH     | MAX82_U                                         | T A = +25°C           | 2.74    | 2.78    | 2.81     |         |
-| Reset Threshold (Note 1)     | V TH     | MAX82_U                                         | T A = -40°C to +125°C | 2.70    |         | 2.85     |         |
-| Reset Threshold (Note 1)     | V TH     | MAX82_R                                         | T A = +25°C           | 2.59    | 2.63    | 2.66     |         |
-| Reset Threshold (Note 1)     | V TH     | MAX82_R                                         | T A = -40°C to +125°C | 2.55    |         | 2.70     |         |
-| Reset Threshold Tempco       |          |                                                 |                       |         | 30      |          | ppm/°C  |
-| V CC to Reset Delay (Note 1) |          | V CC falling at 1mV/µs                          |                       |         | 50      |          | µs      |
-| Reset Active Timeout Period  | t RP     | SRT = GND                                       |                       | 0.5     | 0.8     | 1        | ms      |
-| Reset Active Timeout Period  | t RP     | SRT = V CC                                      |                       | 20      | 32      | 40       | ms      |
-| Reset Active Timeout Period  | t RP     | SRT = unconnected                               |                       | 100     | 160     | 200      | ms      |
-| SRT Input Current (Note 2)   |          | RESET = low for MAX821, RESET = high for MAX822 | SRT = GND             | -100    |         |          | µA      |
-| SRT Input Current (Note 2)   |          | RESET = low for MAX821, RESET = high for MAX822 | SRT = V CC            |         |         | 100      | µA      |
-| SRT Input Current (Note 2)   |          | RESET = low for MAX821, RESET = high for MAX822 | SRT = unconnected     | -1      |         | 1        | µA      |
-| SRT Input Threshold          | V IL     |                                                 |                       |         |         | 0.07V CC | V       |
-| SRT Input Threshold          | V IH     | RESET = low for MAX821, RESET = high for MAX822 |                       | 0.9V CC |         |          | V       |
-| SRT Input Threshold          | V OPEN   |                                                 |                       |         | 0.5V CC |          | V       |
+| PARAMETER | SYMBOL | CONDITIONS | CONDITIONS | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| V CC Range |  | T A = 0°C to +70°C | T A = 0°C to +70°C | 1.0 |  | 5.5 | V |
+| V CC Range |  | T A = -40°C to +85°C | T A = -40°C to +85°C | 1.2 |  | 5.5 | V |
+| Supply Current | I CC | MAX82_L/M/P, | T A = +25°C |  | 2.5 | 7.0 | µA |
+| Supply Current | I CC | V CC = 5.5V, I OUT = 0 | T A = T MIN to T MAX |  |  | 12 | µA |
+| Supply Current | I CC | MAX82_R/S/T/U, V CC = 5.5V, I OUT = 0 | T A = +25°C |  | 1.8 | 5.5 | µA |
+| Supply Current | I CC | MAX82_R/S/T/U, V CC = 5.5V, I OUT = 0 | T A = T MIN to T MAX |  |  | 9 | µA |
+| Reset Threshold (Note 1) | V TH | MAX82_L | T A = +25°C | 4.56 | 4.63 | 4.70 | V |
+| Reset Threshold (Note 1) | V TH | MAX82_L | T A = -40°C to +125°C | 4.50 |  | 4.75 | V |
+| Reset Threshold (Note 1) | V TH | MAX82_M | T A = +25°C | 4.31 | 4.38 | 4.45 | V |
+| Reset Threshold (Note 1) | V TH | MAX82_M | T A = -40°C to +125°C | 4.25 |  | 4.50 | V |
+| Reset Threshold (Note 1) | V TH | MAX82_P | T A = +25°C | 3.97 | 4.00 | 4.04 |  |
+| Reset Threshold (Note 1) | V TH | MAX82_P | T A = -40°C to +125°C | 3.91 |  | 4.09 |  |
+| Reset Threshold (Note 1) | V TH | MAX82_T | T A = +25°C | 3.04 | 3.08 | 3.11 |  |
+| Reset Threshold (Note 1) | V TH | MAX82_T | T A = -40°C to +125°C | 3.00 |  | 3.15 |  |
+| Reset Threshold (Note 1) | V TH | MAX82_S | T A = +25°C | 2.89 | 2.93 | 2.96 |  |
+| Reset Threshold (Note 1) | V TH | MAX82_S | T A = -40°C to +125°C | 2.85 |  | 3.00 |  |
+| Reset Threshold (Note 1) | V TH | MAX82_U | T A = +25°C | 2.74 | 2.78 | 2.81 |  |
+| Reset Threshold (Note 1) | V TH | MAX82_U | T A = -40°C to +125°C | 2.70 |  | 2.85 |  |
+| Reset Threshold (Note 1) | V TH | MAX82_R | T A = +25°C | 2.59 | 2.63 | 2.66 |  |
+| Reset Threshold (Note 1) | V TH | MAX82_R | T A = -40°C to +125°C | 2.55 |  | 2.70 |  |
+| Reset Threshold Tempco |  |  |  |  | 30 |  | ppm/°C |
+| V CC to Reset Delay (Note 1) |  | V CC falling at 1mV/µs |  |  | 50 |  | µs |
+| Reset Active Timeout Period | t RP | SRT = GND |  | 0.5 | 0.8 | 1 | ms |
+| Reset Active Timeout Period | t RP | SRT = V CC |  | 20 | 32 | 40 | ms |
+| Reset Active Timeout Period | t RP | SRT = unconnected |  | 100 | 160 | 200 | ms |
+| SRT Input Current (Note 2) |  | RESET = low for MAX821, RESET = high for MAX822 | SRT = GND | -100 |  |  | µA |
+| SRT Input Current (Note 2) |  | RESET = low for MAX821, RESET = high for MAX822 | SRT = V CC |  |  | 100 | µA |
+| SRT Input Current (Note 2) |  | RESET = low for MAX821, RESET = high for MAX822 | SRT = unconnected | -1 |  | 1 | µA |
+| SRT Input Threshold | V IL |  |  |  |  | 0.07V CC | V |
+| SRT Input Threshold | V IH | RESET = low for MAX821, RESET = high for MAX822 |  | 0.9V CC |  |  | V |
+| SRT Input Threshold | V OPEN |  |  |  | 0.5V CC |  | V |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -145,18 +145,18 @@ Stresses beyond those listed under 'Absolute Maximum Ratings' may cause permanen
 
 (VCC = full range, TA = -40°C to +125°C, unless otherwise noted. Typical values are at TA = +25°C.)
 
-| PARAMETER                                                                    | SYMBOL   | CONDITIONS                                             |                                                        | MIN       | TYP       | MAX       | UNITS   |
-|------------------------------------------------------------------------------|----------|--------------------------------------------------------|--------------------------------------------------------|-----------|-----------|-----------|---------|
-| SRT Input Capacitance (Note 3) (see Setting the Reset Timeout Delay section) |          | Internal                                               |                                                        |           |           | 20        | pF      |
-| RESET Output Voltage (MAX821)                                                | V OL     | MAX821L/M/P only, I SINK = 3.2mA, V CC = V TH(MIN)     | MAX821L/M/P only, I SINK = 3.2mA, V CC = V TH(MIN)     |           |           | 0.4       | V       |
-| RESET Output Voltage (MAX821)                                                | V OL     | MAX821R/S/T/U only, I SINK = 1.2mA, V CC = V TH(MIN)   | MAX821R/S/T/U only, I SINK = 1.2mA, V CC = V TH(MIN)   |           |           | 0.3       | V       |
-| RESET Output Voltage (MAX821)                                                | V OL     | I SINK = 50µA                                          | T A = 0°C to +70°C, V CC ≥ 1V                          |           |           | 0.3       | V       |
-| RESET Output Voltage (MAX821)                                                | V OL     | I SINK = 50µA                                          | T A = -40°C to +85°C, V CC ≥ 1.2V                      |           |           | 0.3       | V       |
-| RESET Output Voltage (MAX821)                                                | V OH     | MAX821L/M/P only, I SOURCE = 800µA, V CC ≥ V TH(MAX)   | MAX821L/M/P only, I SOURCE = 800µA, V CC ≥ V TH(MAX)   | V CC -1.5 | V CC -1.5 | V CC -1.5 | V       |
-| RESET Output Voltage (MAX821)                                                | V OH     | MAX821R/S/T/U only, I SOURCE = 500µA, V CC ≥ V TH(MAX) | MAX821R/S/T/U only, I SOURCE = 500µA, V CC ≥ V TH(MAX) | 0.8V CC   | 0.8V CC   | 0.8V CC   | V       |
-| RESET Output Voltage (MAX822)                                                | V OL     | MAX822L/M only, I SINK = 3.2mA, V CC = VTH(MAX)        | MAX822L/M only, I SINK = 3.2mA, V CC = VTH(MAX)        |           |           | 0.4       | V       |
-| RESET Output Voltage (MAX822)                                                | V OL     | MAX822R/S/T only, I SINK = 1.2mA, V CC = V TH(MAX)     | MAX822R/S/T only, I SINK = 1.2mA, V CC = V TH(MAX)     |           |           | 0.3       | V       |
-| RESET Output Voltage (MAX822)                                                | V OH     | I SOURCE = 150µA, 1.4V ≤ V CC ≤ V TH(MIN)              | I SOURCE = 150µA, 1.4V ≤ V CC ≤ V TH(MIN)              | 0.8V CC   | 0.8V CC   | 0.8V CC   | V       |
+| PARAMETER | SYMBOL | CONDITIONS |  | MIN | TYP | MAX | UNITS |
+| - | - | - | - | - | - | - | - |
+| SRT Input Capacitance (Note 3) (see Setting the Reset Timeout Delay section) |  | Internal |  |  |  | 20 | pF |
+| RESET Output Voltage (MAX821) | V OL | MAX821L/M/P only, I SINK = 3.2mA, V CC = V TH(MIN) | MAX821L/M/P only, I SINK = 3.2mA, V CC = V TH(MIN) |  |  | 0.4 | V |
+| RESET Output Voltage (MAX821) | V OL | MAX821R/S/T/U only, I SINK = 1.2mA, V CC = V TH(MIN) | MAX821R/S/T/U only, I SINK = 1.2mA, V CC = V TH(MIN) |  |  | 0.3 | V |
+| RESET Output Voltage (MAX821) | V OL | I SINK = 50µA | T A = 0°C to +70°C, V CC ≥ 1V |  |  | 0.3 | V |
+| RESET Output Voltage (MAX821) | V OL | I SINK = 50µA | T A = -40°C to +85°C, V CC ≥ 1.2V |  |  | 0.3 | V |
+| RESET Output Voltage (MAX821) | V OH | MAX821L/M/P only, I SOURCE = 800µA, V CC ≥ V TH(MAX) | MAX821L/M/P only, I SOURCE = 800µA, V CC ≥ V TH(MAX) | V CC -1.5 | V CC -1.5 | V CC -1.5 | V |
+| RESET Output Voltage (MAX821) | V OH | MAX821R/S/T/U only, I SOURCE = 500µA, V CC ≥ V TH(MAX) | MAX821R/S/T/U only, I SOURCE = 500µA, V CC ≥ V TH(MAX) | 0.8V CC | 0.8V CC | 0.8V CC | V |
+| RESET Output Voltage (MAX822) | V OL | MAX822L/M only, I SINK = 3.2mA, V CC = VTH(MAX) | MAX822L/M only, I SINK = 3.2mA, V CC = VTH(MAX) |  |  | 0.4 | V |
+| RESET Output Voltage (MAX822) | V OL | MAX822R/S/T only, I SINK = 1.2mA, V CC = V TH(MAX) | MAX822R/S/T only, I SINK = 1.2mA, V CC = V TH(MAX) |  |  | 0.3 | V |
+| RESET Output Voltage (MAX822) | V OH | I SOURCE = 150µA, 1.4V ≤ V CC ≤ V TH(MIN) | I SOURCE = 150µA, 1.4V ≤ V CC ≤ V TH(MIN) | 0.8V CC | 0.8V CC | 0.8V CC | V |
 
 Note 1: RESET output for MAX821; RESET output for MAX822.
 
@@ -192,14 +192,14 @@ MAX82\_L/M POWER-DOWN RESET DELAY vs. TEMPERATURE
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Pin Description
 
-| PIN    | PIN    | NAME   | FUNCTION                                                                                                                                                                                                                        |
-|--------|--------|--------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| MAX821 | MAX822 | NAME   | FUNCTION                                                                                                                                                                                                                        |
-| 1      | 1      | GND    | Ground                                                                                                                                                                                                                          |
-| 2      | -      | RESET  | Active-Low Reset Output. RESET is low while V CC is below the reset threshold. It remains low for the reset timeout period after the reset condition is terminated. The reset timeout period is determined by the SRT input.    |
-| -      | 2      | RESET  | Active-High Reset Output. RESET is high while V CC is below the reset threshold. It remains high for the reset timeout period after the reset condition is terminated. The reset timeout period is determined by the SRT input. |
-| 3      | 3      | SRT    | Set Reset Timeout Input. Connect to GND for 1ms (max) delay; connect to V CC for 20ms (min) delay; leave unconnected for 100ms (min) delay.                                                                                     |
-| 4      | 4      | V CC   | Supply Voltage                                                                                                                                                                                                                  |
+| PIN | PIN | NAME | FUNCTION |
+| - | - | - | - |
+| MAX821 | MAX822 | NAME | FUNCTION |
+| 1 | 1 | GND | Ground |
+| 2 | - | RESET | Active-Low Reset Output. RESET is low while V CC is below the reset threshold. It remains low for the reset timeout period after the reset condition is terminated. The reset timeout period is determined by the SRT input. |
+| - | 2 | RESET | Active-High Reset Output. RESET is high while V CC is below the reset threshold. It remains high for the reset timeout period after the reset condition is terminated. The reset timeout period is determined by the SRT input. |
+| 3 | 3 | SRT | Set Reset Timeout Input. Connect to GND for 1ms (max) delay; connect to V CC for 20ms (min) delay; leave unconnected for 100ms (min) delay. |
+| 4 | 4 | V CC | Supply Voltage |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 

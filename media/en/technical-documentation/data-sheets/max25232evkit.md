@@ -45,12 +45,12 @@ Ordering Information appears at end of data sheet.
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | SHUNT POSITION   | FUNCTION                                               |
-|----------|------------------|--------------------------------------------------------|
-| EN       | ON-Middle        | Buck controller enabled                                |
-| SPS      | Middle-OFF       | Spread spectrum disabled                               |
-| PU, LED  | Installed        | PGOOD is pulled up by V BIAS when OUT is in regulation |
-| SYNC     | Middle-FPWM      | Forced-pulse-width-modulation (PWM) mode               |
+| JUMPER | SHUNT POSITION | FUNCTION |
+| - | - | - |
+| EN | ON-Middle | Buck controller enabled |
+| SPS | Middle-OFF | Spread spectrum disabled |
+| PU, LED | Installed | PGOOD is pulled up by V BIAS when OUT is in regulation |
+| SYNC | Middle-FPWM | Forced-pulse-width-modulation (PWM) mode |
 
 ## Detailed Description
 
@@ -78,8 +78,8 @@ The output voltage in MAX25232 comes fixed internally. Order  the  corresponding
 
 ## Ordering Information
 
-| PART           | TYPE                     |
-|----------------|--------------------------|
+| PART | TYPE |
+| - | - |
 | MAX25232EVKIT# | 5V output, 2.1MHz EV kit |
 
 # Denotes RoHS compliant.
@@ -90,24 +90,24 @@ The output voltage in MAX25232 comes fixed internally. Order  the  corresponding
 
 ## MAX25232 EV Kit Bill of Materials
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                      |
-|---------------|-------|----------------------------------------------------------------------------------|
-| C1            |     1 | 4.7µF ±10%, 50V X7R ceramic capacitors (1210) TDK CGA6P3X7R1H475K250AB           |
-| C2            |     1 | 47µF, 50V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE-FK1H470P |
-| C3, C4, C5    |     3 | 10µF ±10%, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMJ316BB7106KLHT         |
-| C7            |     1 | 1µF ±10%, 35V X7R ceramic capacitor (0603) TDK CGA3E1X7R1V105K080AC              |
-| C8            |     1 | 0.1µF ±10% 50V X7R ceramic capacitor (0402) TDK CGA2B3X7R1H104K                  |
-| C10, C11      |     2 | 2.2µF ±10% 50V X7R ceramic capacitor (1210) TDK CGA6M3X7R1H225K200AB             |
-| DS1           |     1 | Green LED (0603) Lite-On Electronics LTST-C191KGKT                               |
-| EN, SPS, SYNC |     3 | 3-pin headers (0.1' spacing)                                                     |
-| L1            |     1 | 2.2μH Power Inductor Coilcraft XFL5030-222                                       |
-| L2            |     1 | 2A Ferrite Bead (1210) Taiyo Yuden FBMH3225HM102NT                               |
-| PU, LED       |     2 | 2-pin headers (0.1' spacing)                                                     |
-| R2            |     2 | 0Ω resistor (0603)                                                               |
-| R3            |     1 | 3kΩ ±5% resistor (0603)                                                          |
-| U1            |     1 | Automotive Mini-Buck Maxim MAX25232ATCA/V+                                       |
-| -             |     5 | Shunt Jumper (0.1' spacing, Black)                                               |
-| -             |     1 | PCB: MAX25232 Evaluation Kit                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 4.7µF ±10%, 50V X7R ceramic capacitors (1210) TDK CGA6P3X7R1H475K250AB |
+| C2 | 1 | 47µF, 50V aluminum electrolytic capacitor (8.3mm x 8.3mm) Panasonic EEE-FK1H470P |
+| C3, C4, C5 | 3 | 10µF ±10%, 25V X7R ceramic capacitor (1206) Taiyo Yuden TMJ316BB7106KLHT |
+| C7 | 1 | 1µF ±10%, 35V X7R ceramic capacitor (0603) TDK CGA3E1X7R1V105K080AC |
+| C8 | 1 | 0.1µF ±10% 50V X7R ceramic capacitor (0402) TDK CGA2B3X7R1H104K |
+| C10, C11 | 2 | 2.2µF ±10% 50V X7R ceramic capacitor (1210) TDK CGA6M3X7R1H225K200AB |
+| DS1 | 1 | Green LED (0603) Lite-On Electronics LTST-C191KGKT |
+| EN, SPS, SYNC | 3 | 3-pin headers (0.1' spacing) |
+| L1 | 1 | 2.2μH Power Inductor Coilcraft XFL5030-222 |
+| L2 | 1 | 2A Ferrite Bead (1210) Taiyo Yuden FBMH3225HM102NT |
+| PU, LED | 2 | 2-pin headers (0.1' spacing) |
+| R2 | 2 | 0Ω resistor (0603) |
+| R3 | 1 | 3kΩ ±5% resistor (0603) |
+| U1 | 1 | Automotive Mini-Buck Maxim MAX25232ATCA/V+ |
+| - | 5 | Shunt Jumper (0.1' spacing, Black) |
+| - | 1 | PCB: MAX25232 Evaluation Kit |
 
 │
 
@@ -141,9 +141,9 @@ MAX25232 EV Kit PCB Layout -Internal Layer 3
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 5/20            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 5/20 | Initial release | - |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 

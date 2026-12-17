@@ -31,35 +31,35 @@ Figure 1. Functional Block Diagram
 
 ## TABLE OF CONTENTS
 
-| Features................................................................   |   1 |
-|----------------------------------------------------------------------------|-----|
-| Applications...........................................................    |   1 |
-| Functional Block Diagram......................................1            |     |
-| Specifications........................................................     |   3 |
-| Frequency Range: 23 GHz to 27 GHz...............                           |   3 |
-| Frequency Range: 27 GHz to 31 GHz...............                           |   3 |
-| DC Specifications...............................................3          |     |
-| Absolute Maximum Ratings...................................4               |     |
-| Thermal Resistance...........................................              |   4 |
-| Electrostatic Discharge (ESD) Ratings...............4                      |     |
-| ESD Caution.......................................................4        |     |
-| Pin Configuration and Function Descriptions........                        |   5 |
+| Features................................................................ | 1 |
+| - | - |
+| Applications........................................................... | 1 |
+| Functional Block Diagram......................................1 |  |
+| Specifications........................................................ | 3 |
+| Frequency Range: 23 GHz to 27 GHz............... | 3 |
+| Frequency Range: 27 GHz to 31 GHz............... | 3 |
+| DC Specifications...............................................3 |  |
+| Absolute Maximum Ratings...................................4 |  |
+| Thermal Resistance........................................... | 4 |
+| Electrostatic Discharge (ESD) Ratings...............4 |  |
+| ESD Caution.......................................................4 |  |
+| Pin Configuration and Function Descriptions........ | 5 |
 
 ## REVISION HISTORY
 
 7/2022-Revision 0: Initial Version
 
-| Interface Schematics..........................................5                          |    |
-|------------------------------------------------------------------------------------------|----|
-| Typical Performance Characteristics.....................6                                |    |
-| Theory of Operation.............................................15                       |    |
-| Applications Information......................................                           | 16 |
-| Recommended Bias Sequencing.....................16                                       |    |
-| Assembly Diagram...........................................16                            |    |
-| Recommended Power Management Circuit.....16                                              |    |
-| Mounting and Bonding Techniques for Millimeterwave GaAs MMICs.........................18 |    |
-| Outline Dimensions.............................................                          | 19 |
-| Ordering Guide.................................................19                        |    |
+| Interface Schematics..........................................5 |  |
+| - | - |
+| Typical Performance Characteristics.....................6 |  |
+| Theory of Operation.............................................15 |  |
+| Applications Information...................................... | 16 |
+| Recommended Bias Sequencing.....................16 |  |
+| Assembly Diagram...........................................16 |  |
+| Recommended Power Management Circuit.....16 |  |
+| Mounting and Bonding Techniques for Millimeterwave GaAs MMICs.........................18 |  |
+| Outline Dimensions............................................. | 19 |
+| Ordering Guide.................................................19 |  |
 
 ## SPECIFICATIONS
 
@@ -69,19 +69,19 @@ TCASE = 25°C, supply voltage (V DD ) = 2 V, and quiescent current (I DQ ) = 25 
 
 Table 1.
 
-| Parameter                            |   Min | Typ      |   Max | Unit     | Test Conditions/Comments                                     |
-|--------------------------------------|-------|----------|-------|----------|--------------------------------------------------------------|
-| FREQUENCY RANGE                      |    23 |          |    27 | GHz      |                                                              |
-| GAIN Gain Variation over Temperature |       | 28 0.023 |       | dB dB/°C |                                                              |
-| NOISE FIGURE                         |       | 1.9      |       | dB       |                                                              |
-| RETURN LOSS Input                    |       |          |       |          |                                                              |
-|                                      |       | 11       |       | dB       |                                                              |
-| Output                               |       | 12       |       | dB       |                                                              |
-| OUTPUT                               |       |          |       |          |                                                              |
-| Power for 1 dB Compression (OP1dB)   |       | 7        |       | dBm      |                                                              |
-| Saturated Output Power (P SAT )      |       | 9        |       | dBm      |                                                              |
-| OIP3                                 |       | 16       |       | dBm      | Measurement taken at output power (P OUT ) per tone = -2 dBm |
-| POWER ADDED EFFICIENCY (PAE)         |       | 14       |       | %        | Measured at P SAT                                            |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 23 |  | 27 | GHz |  |
+| GAIN Gain Variation over Temperature |  | 28 0.023 |  | dB dB/°C |  |
+| NOISE FIGURE |  | 1.9 |  | dB |  |
+| RETURN LOSS Input |  |  |  |  |  |
+|  |  | 11 |  | dB |  |
+| Output |  | 12 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| Power for 1 dB Compression (OP1dB) |  | 7 |  | dBm |  |
+| Saturated Output Power (P SAT ) |  | 9 |  | dBm |  |
+| OIP3 |  | 16 |  | dBm | Measurement taken at output power (P OUT ) per tone = -2 dBm |
+| POWER ADDED EFFICIENCY (PAE) |  | 14 |  | % | Measured at P SAT |
 
 ## FREQUENCY RANGE: 27 GH z TO 31 GH z
 
@@ -89,45 +89,45 @@ TCASE = 25°C, V DD = 2 V, and I DQ = 25 mA for nominal operation, unless otherw
 
 ## Table 2.
 
-| Parameter                       |   Min |   Typ |   Max | Unit   | Test Conditions/Comments                     |
-|---------------------------------|-------|-------|-------|--------|----------------------------------------------|
-| FREQUENCY RANGE                 |    27 |       |    31 | GHz    |                                              |
-| GAIN                            |  23.5 |  26.5 |       | dB     |                                              |
-| Gain Variation over Temperature |       | 0.022 |       | dB/°C  |                                              |
-| NOISE FIGURE                    |       |   1.8 |       | dB     |                                              |
-| RETURN LOSS                     |       |       |       |        |                                              |
-| Input                           |       |    21 |       | dB     |                                              |
-| Output                          |       |     8 |       | dB     |                                              |
-| OUTPUT                          |       |       |       |        |                                              |
-| OP1dB                           |     6 |   8.5 |       | dBm    |                                              |
-| P SAT                           |       |    10 |       | dBm    |                                              |
-| OIP3                            |       |    20 |       | dBm    | Measurement taken at P OUT per tone = -2 dBm |
-| POWER ADDED EFFICIENCY (PAE)    |       |    17 |       | %      | Measured at P SAT                            |
+| Parameter | Min | Typ | Max | Unit | Test Conditions/Comments |
+| - | - | - | - | - | - |
+| FREQUENCY RANGE | 27 |  | 31 | GHz |  |
+| GAIN | 23.5 | 26.5 |  | dB |  |
+| Gain Variation over Temperature |  | 0.022 |  | dB/°C |  |
+| NOISE FIGURE |  | 1.8 |  | dB |  |
+| RETURN LOSS |  |  |  |  |  |
+| Input |  | 21 |  | dB |  |
+| Output |  | 8 |  | dB |  |
+| OUTPUT |  |  |  |  |  |
+| OP1dB | 6 | 8.5 |  | dBm |  |
+| P SAT |  | 10 |  | dBm |  |
+| OIP3 |  | 20 |  | dBm | Measurement taken at P OUT per tone = -2 dBm |
+| POWER ADDED EFFICIENCY (PAE) |  | 17 |  | % | Measured at P SAT |
 
 ## DC SPECIFICATIONS
 
 ## Table 3.
 
-| Parameter                     |   Min |   Typ |   Max | Unit   |
-|-------------------------------|-------|-------|-------|--------|
-| SUPPLY CURRENT                |       |       |       |        |
-| I DQ                          |       |    25 |       | mA     |
-| Amplifier Current (I DQ_AMP ) |       |  22.6 |       | mA     |
-| RBIAS Current (I RBIAS )      |       |   2.4 |       | mA     |
-| SUPPLY VOLTAGE                |       |       |       |        |
-| V DD                          |   1.5 |     2 |   3.5 | V      |
+| Parameter | Min | Typ | Max | Unit |
+| - | - | - | - | - |
+| SUPPLY CURRENT |  |  |  |  |
+| I DQ |  | 25 |  | mA |
+| Amplifier Current (I DQ_AMP ) |  | 22.6 |  | mA |
+| RBIAS Current (I RBIAS ) |  | 2.4 |  | mA |
+| SUPPLY VOLTAGE |  |  |  |  |
+| V DD | 1.5 | 2 | 3.5 | V |
 
 ## ABSOLUTE MAXIMUM RATINGS
 
-| Table 4.                                                                             |                 |
-|--------------------------------------------------------------------------------------|-----------------|
-| V DD RFIN                                                                            | 4.0 V 20 dBm    |
-| Continuous Power Dissipation (P DISS ), T CASE = 85°C (Derate 6 mW/°C Above 85°C)    | 0.54W           |
-| Temperature Storage Range                                                            |                 |
-|                                                                                      | -65°C to +150°C |
-| Nominal Channel (T CASE = 85°C, V DD = 2 V, I DQ = 25 mA, Input Power (P IN ) = Off) | 93.3°C          |
-| Maximum Channel                                                                      |                 |
-|                                                                                      | 175°C           |
+| Table 4. |  |
+| - | - |
+| V DD RFIN | 4.0 V 20 dBm |
+| Continuous Power Dissipation (P DISS ), T CASE = 85°C (Derate 6 mW/°C Above 85°C) | 0.54W |
+| Temperature Storage Range |  |
+|  | -65°C to +150°C |
+| Nominal Channel (T CASE = 85°C, V DD = 2 V, I DQ = 25 mA, Input Power (P IN ) = Off) | 93.3°C |
+| Maximum Channel |  |
+|  | 175°C |
 
 Stresses at or above those listed under Absolute Maximum Ratings may cause permanent damage to the product. This is a stress rating only; functional operation of the product at these or any other conditions above those indicated in the operational section of this specification is not implied. Operation beyond the maximum operating conditions for extended periods may affect product reliability.
 
@@ -137,9 +137,9 @@ Overall thermal performance is directly linked to the carrier or substrate on wh
 
 ## Table 5. Thermal Resistance
 
-| Package Type   |   θ JC | Unit   |
-|----------------|--------|--------|
-| C-8-28         |  166.5 | °C/W   |
+| Package Type | θ JC | Unit |
+| - | - | - |
+| C-8-28 | 166.5 | °C/W |
 
 ## ELECTROSTATIC DISCHARGE (ESD) RATINGS
 
@@ -151,9 +151,9 @@ Human body model (HBM) per ANSI/ESDA/JEDDEC JS-001.
 
 Table 6. ADL8142-2CHIP, 8-Pad CHIP
 
-| ESD Model   | Withstand Threshold (V)   | Class   |
-|-------------|---------------------------|---------|
-| HBM         | ±250                      | 1A      |
+| ESD Model | Withstand Threshold (V) | Class |
+| - | - | - |
+| HBM | ±250 | 1A |
 
 ## ESD CAUTION
 
@@ -169,14 +169,14 @@ Figure 2. Pad Configuration
 
 Table 7. Pad Function Descriptions
 
-| Pad No.    | Mnemonic   | Description                                                                                                                                                                                                                |
-|------------|------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| 1          | RBIAS      | Bias Setting Resistor. Connect a resistor between RBIAS and VDD to set the I DQ . See Figure 60 and Table 8 for more details. See Figure 3 for the interface schematic.                                                    |
-| 2, 4, 5, 7 | GND        | Ground. Connect the GND pins to a ground plane that has low electrical and thermal impedance. See Figure 6 for the interface schematic.                                                                                    |
-| 3          | RFIN       | RF Input. The RFIN pin is ac-coupled and matched to 50 Ω. See Figure 4 for the interface schematic.                                                                                                                        |
-| 6          | RFOUT      | RF Output. The RFOUT pin is ac-coupled and matched to 50 Ω. While the RF output path is ac-coupled, there is a dc path to ground on the RFOUT side of the ac coupling capacitor. See Figure 5 for the interface schematic. |
-| 8          | VDD        | Drain Bias. Connect the VDD pin to the supply voltage. See Figure 5 for the interface schematic.                                                                                                                           |
-| Die Bottom | GND        | Die bottom must be connected to RF and dc ground.                                                                                                                                                                          |
+| Pad No. | Mnemonic | Description |
+| - | - | - |
+| 1 | RBIAS | Bias Setting Resistor. Connect a resistor between RBIAS and VDD to set the I DQ . See Figure 60 and Table 8 for more details. See Figure 3 for the interface schematic. |
+| 2, 4, 5, 7 | GND | Ground. Connect the GND pins to a ground plane that has low electrical and thermal impedance. See Figure 6 for the interface schematic. |
+| 3 | RFIN | RF Input. The RFIN pin is ac-coupled and matched to 50 Ω. See Figure 4 for the interface schematic. |
+| 6 | RFOUT | RF Output. The RFOUT pin is ac-coupled and matched to 50 Ω. While the RF output path is ac-coupled, there is a dc path to ground on the RFOUT side of the ac coupling capacitor. See Figure 5 for the interface schematic. |
+| 8 | VDD | Drain Bias. Connect the VDD pin to the supply voltage. See Figure 5 for the interface schematic. |
+| Die Bottom | GND | Die bottom must be connected to RF and dc ground. |
 
 ## INTERFACE SCHEMATICS
 
@@ -463,14 +463,14 @@ To power down the ADL8142-2CHIP, take the following bias sequencing steps:
 
 Table 8. Recommended Bias Resistor Values for V DD = 2 V
 
-|   R BIAS (Ω) |   I DQ (mA) |   I DQ_AMP (mA) |   I RBIAS (mA) |
-|--------------|-------------|-----------------|----------------|
-|          180 |          50 |            43.3 |            6.7 |
-|          260 |          40 |            34.6 |            5.4 |
-|          400 |          30 |            26.2 |            3.8 |
-|          499 |          25 |            22.6 |            2.4 |
-|          700 |          20 |              18 |            2.0 |
-|         1000 |          15 |            14.2 |            0.8 |
+| R BIAS (Ω) | I DQ (mA) | I DQ_AMP (mA) | I RBIAS (mA) |
+| - | - | - | - |
+| 180 | 50 | 43.3 | 6.7 |
+| 260 | 40 | 34.6 | 5.4 |
+| 400 | 30 | 26.2 | 3.8 |
+| 499 | 25 | 22.6 | 2.4 |
+| 700 | 20 | 18 | 2.0 |
+| 1000 | 15 | 14.2 | 0.8 |
 
 ## ASSEMBLY DIAGRAM
 
@@ -494,12 +494,12 @@ Figure 62. Recommended Power Management Circuit
 
 Table 9. Recommended Resistor Values for Various LDO Output Voltages
 
-|   V OUT for the LT3083 |   R1 (kΩ) |   Minimum Supply Voltage for the LT3083 |
-|------------------------|-----------|-----------------------------------------|
-|                    1.5 |      30.1 |                                     3.1 |
-|                      2 |      40.2 |                                     3.6 |
-|                    2.5 |      49.9 |                                     4.1 |
-|                    3.3 |      66.5 |                                     4.9 |
+| V OUT for the LT3083 | R1 (kΩ) | Minimum Supply Voltage for the LT3083 |
+| - | - | - |
+| 1.5 | 30.1 | 3.1 |
+| 2 | 40.2 | 3.6 |
+| 2.5 | 49.9 | 4.1 |
+| 3.3 | 66.5 | 4.9 |
 
 ## APPLICATIONS INFORMATION
 
@@ -537,9 +537,9 @@ Figure 63. 8-Pad Bare Die [CHIP]
 
 ## ORDERING GUIDE
 
-| Model 1, 2    | Temperature Range   | Package Description   | Package Option   |
-|---------------|---------------------|-----------------------|------------------|
-| ADL8142-2CHIP | -55°C to +85°C      | 8-Pad Bare Die [CHIP] | C-8-28           |
-| ADL8142-2C-SX | -55°C to +85°C      | 8-Pad Bare Die [CHIP] | C-8-28           |
+| Model 1, 2 | Temperature Range | Package Description | Package Option |
+| - | - | - | - |
+| ADL8142-2CHIP | -55°C to +85°C | 8-Pad Bare Die [CHIP] | C-8-28 |
+| ADL8142-2C-SX | -55°C to +85°C | 8-Pad Bare Die [CHIP] | C-8-28 |
 
 <!-- image -->

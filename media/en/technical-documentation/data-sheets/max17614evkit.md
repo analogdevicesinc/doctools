@@ -113,12 +113,12 @@ The EV kit features jumpers (JU105 and JU205) to connect the OUT pins of devices
 
 ## Table 1. Output Jumper (JU105, JU205) Settings
 
-| JU105 SHUNT POSITION   | JU205 SHUNT POSITION   | DESCRIPTION                                                              |
-|------------------------|------------------------|--------------------------------------------------------------------------|
-| Installed*             | Installed*             | Ideal diode application: Both OUT1 and OUT2 are connected to VOUT (J102) |
-| Installed              | Not Installed          | Only OUT1 is connected to VOUT (J102)                                    |
-| Not Installed          | Installed              | Only OUT2 is connected to VOUT (J102)                                    |
-| Not Installed          | Not Installed          | Both OUT1 and OUT2 are not connected to VOUT (J102)                      |
+| JU105 SHUNT POSITION | JU205 SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| Installed* | Installed* | Ideal diode application: Both OUT1 and OUT2 are connected to VOUT (J102) |
+| Installed | Not Installed | Only OUT1 is connected to VOUT (J102) |
+| Not Installed | Installed | Only OUT2 is connected to VOUT (J102) |
+| Not Installed | Not Installed | Both OUT1 and OUT2 are not connected to VOUT (J102) |
 
 *Default Position
 
@@ -130,10 +130,10 @@ Choose the jumpers (JU104 and JU204) settings to enable or disable operation of 
 
 ## Table 2. EN (JU104, JU204) Settings
 
-| SHUNT POSITION   | DESCRIPTION                 |
-|------------------|-----------------------------|
-| Not Installed*   | EN1/EN2 pin unconnected     |
-| 1-2              | EN1/EN2 is connected to GND |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Not Installed* | EN1/EN2 pin unconnected |
+| 1-2 | EN1/EN2 is connected to GND |
 
 *Default Position
 
@@ -149,12 +149,12 @@ Do not use RSETI lower than 1.5kΩ.
 
 ## Table 3. Current-Limit Threshold Jumper (JU103, JU203) Settings
 
-| SHUNT POSITION   | CURRENT-LIMIT THRESHOLD                        |
-|------------------|------------------------------------------------|
-| 1-2              | Adjustable using the resistor pot (R107, R207) |
-| 3-4*             | 0.3A                                           |
-| 5-6              | 1.5A                                           |
-| 7-8              | 3A                                             |
+| SHUNT POSITION | CURRENT-LIMIT THRESHOLD |
+| - | - |
+| 1-2 | Adjustable using the resistor pot (R107, R207) |
+| 3-4* | 0.3A |
+| 5-6 | 1.5A |
+| 7-8 | 3A |
 
 ## Current Monitoring
 
@@ -174,11 +174,11 @@ The EV kit features jumpers (JU102 and JU202) to select different current-limit 
 
 ## Table 4. Current-Limit Type Selection (JU102, JU202)
 
-| SHUNT POSITION   | CURRENT-LIMIT TYPE   |
-|------------------|----------------------|
-| 1-2              | Latch-off            |
-| 2-3              | Continuous           |
-| Not Installed*   | Autoretry            |
+| SHUNT POSITION | CURRENT-LIMIT TYPE |
+| - | - |
+| 1-2 | Latch-off |
+| 2-3 | Continuous |
+| Not Installed* | Autoretry |
 
 *Default Position
 
@@ -224,10 +224,10 @@ Configure Jumper JU106 to connect output to 470µF capacitors (see Table 5 ).
 
 ## Table 5. Output Load Capacitor (JU106) Settings
 
-| SHUNT POSITION   | DESCRIPTION                        |
-|------------------|------------------------------------|
-| Installed        | C107 and C108 connected to OUT     |
-| Not Installed*   | C107 and C108 not connected to OUT |
+| SHUNT POSITION | DESCRIPTION |
+| - | - |
+| Installed | C107 and C108 connected to OUT |
+| Not Installed* | C107 and C108 not connected to OUT |
 
 *Default Position
 
@@ -271,14 +271,14 @@ INTA
 
 ## Component Suppliers
 
-| SUPPLIER            | WEBSITE            |
-|---------------------|--------------------|
-| Murata Americas     | www.murata.com     |
-| Vishay              | www.vishay.com     |
-| Panasonic           | www.panasonic.com  |
-| Taiyo Yuden         | www.taiyoyuden.com |
-| Diodes Incorporated | www.diodes.com     |
-| Bourns, Inc.        | www.bourns.com     |
+| SUPPLIER | WEBSITE |
+| - | - |
+| Murata Americas | www.murata.com |
+| Vishay | www.vishay.com |
+| Panasonic | www.panasonic.com |
+| Taiyo Yuden | www.taiyoyuden.com |
+| Diodes Incorporated | www.diodes.com |
+| Bourns, Inc. | www.bourns.com |
 
 Note:
 
@@ -290,62 +290,62 @@ Indicate that you are using MAX17614 when contacting these component suppliers.
 
 ## MAX17614 EV Kit Bill of Materials
 
-|   S.NO | PART REFERENCE                                                             |   QTY | DESCRIPTION                                                                                                        | MANUFACTURER PART NUMBER                 |
-|--------|----------------------------------------------------------------------------|-------|--------------------------------------------------------------------------------------------------------------------|------------------------------------------|
-|      1 | C1                                                                         |     1 | 1µF 10% 25V X7R ceramic capacitor (0603)                                                                           | TAIYO YUDEN TMK107B7105KA                |
-|      2 | C102, C202                                                                 |     2 | 1µF 10% 100V X7R ceramic capacitor (1206)                                                                          | TAIYO YUDEN HMK316B7105KLH               |
-|      3 | C104                                                                       |     1 | 4.7µF 10% 100V X7R ceramic capacitor (1206)                                                                        | MURATA GRM31CZ72A475KE11                 |
-|      4 | C107, C108                                                                 |     2 | 470µF 20% 63V aluminum (8mm)                                                                                       | PANASONIC EEU-FR1J471                    |
-|      5 | D1                                                                         |     1 | Power Schottky Diode, 60V, 1A (SMA)                                                                                | DIODES INCORPORATED B160-13-F            |
-|      6 | D101, D201                                                                 |     2 | TVS Diode, 40V, 600W (SMB)                                                                                         | BOURNS SMBJ40CA                          |
-|      7 | D103                                                                       |     1 | Power Schottky Diode, 100V, 2A (POWERDI-123)                                                                       | DIODES INCORPORATED DFLS2100             |
-|      8 | LED1                                                                       |     1 | Green LED (1206)                                                                                                   | LUMEX OPTOCOMPONENTS INC SML-LX1206GC-TR |
-|      9 | R1                                                                         |     1 | SMT Resistor 1kΩ 1% (0805) 0.125W                                                                                  | VISHAY DALE CRCW08051K00FK               |
-|     10 | R101, R201                                                                 |     2 | SMT Resistor 2.2MΩ 1% (0603) 0.1W                                                                                  | VISHAY DALE CRCW06032M20FK               |
-|     11 | R102, R202                                                                 |     2 | SMT Resistor 1.1MΩ 1% (0603) 0.1W                                                                                  | VISHAY CRCW06031M10FK                    |
-|     12 | R103, R203                                                                 |     2 | SMT Resistor 470kΩ 1% (0603) 0.1W                                                                                  | VISHAY DALE CRCW0603470KFK               |
-|     13 | R104, R204                                                                 |     2 | SMT Resistor 18.2kΩ 1% (0603) 0.1W                                                                                 | PANASONIC ERJ-3EKF1822                   |
-|     14 | R105, R113, R205, R213                                                     |     4 | SMT Resistor 4.99kΩ 1% (0402) 0.063W                                                                               | VISHAY DALE CRCW04024K99FK               |
-|     15 | R106, R206                                                                 |     2 | SMT Resistor 150kΩ 1% (0402) 0.063W                                                                                | VISHAY DALE CRCW0402150KFK               |
-|     16 | R107, R207                                                                 |     2 | Through-Hole Radial Trimmer Potentiometer 50kΩ 10% 0.5W                                                            | BOURNS 3296W-1-503LF                     |
-|     17 | R108, R111, R208, R211                                                     |     4 | SMT Resistor 1.5kΩ 1% (0402) 0.063W                                                                                | VISHAY DALE CRCW04021K50FK               |
-|     18 | R109, R209                                                                 |     2 | SMT Resistor 15kΩ 1% (0402), 0.063W                                                                                | VISHAY DALE CRCW040215K0FK               |
-|     19 | R110, R210                                                                 |     2 | SMT Resistor 3kΩ 1% (0402) 0.063W                                                                                  | VISHAY DALE CRCW04023K00FK               |
-|     20 | R112, R212                                                                 |     2 | SMT Resistor 20kΩ 1% (0402) 0.063W                                                                                 | VISHAY DALE CRCW040220K0FK               |
-|     21 | R114, R115, R214, R215                                                     |     4 | SMT Resistor 10kΩ 1% (0402) 0.063W                                                                                 | VISHAY DALE CRCW040210K0FK               |
-|     22 | U1, U2                                                                     |     2 | 4.5V to 60V, 3A, Ideal Diode/Power Path Selector with Current Limit, UV, OV Protection (20-pin TQFN-EP, 4mm x 4mm) | ADI MAX17614ATP+                         |
-|     23 | 5V                                                                         |     1 | Red Test Point 0.040" (1.02mm) Hole Diameter                                                                       | KEYSTONE 5000                            |
-|     24 | EN1, EN2, UVLO1, UVLO2                                                     |     4 | White Test Point 0.063" (1.60mm) Hole Diameter                                                                     | KEYSTONE 5012                            |
-|     25 | FLAG1 , FLAG2 , OVLO1, OVLO2, SETI1, SETI2, TSTART1, TSTART2, UVOV1, UVOV2 |    10 | White Test Point 0.040" (1.02mm) Hole Diameter                                                                     | KEYSTONE 5002                            |
-|     26 | GND, GND1, GND3                                                            |     3 | Black Test Point 0.063" (1.60mm) Hole Diameter                                                                     | KEYSTONE 5011                            |
-|     27 | GND2, GND4                                                                 |     2 | Black Test Point 0.040" (1.02mm) Hole Diameter                                                                     | KEYSTONE 5001                            |
-|     28 | OUT1, OUT2, VIN1, VIN2, VOUT                                               |     5 | Red Test Point 0.063" (1.60mm) Hole Diameter                                                                       | KEYSTONE 5010                            |
+| S.NO | PART REFERENCE | QTY | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 1 | C1 | 1 | 1µF 10% 25V X7R ceramic capacitor (0603) | TAIYO YUDEN TMK107B7105KA |
+| 2 | C102, C202 | 2 | 1µF 10% 100V X7R ceramic capacitor (1206) | TAIYO YUDEN HMK316B7105KLH |
+| 3 | C104 | 1 | 4.7µF 10% 100V X7R ceramic capacitor (1206) | MURATA GRM31CZ72A475KE11 |
+| 4 | C107, C108 | 2 | 470µF 20% 63V aluminum (8mm) | PANASONIC EEU-FR1J471 |
+| 5 | D1 | 1 | Power Schottky Diode, 60V, 1A (SMA) | DIODES INCORPORATED B160-13-F |
+| 6 | D101, D201 | 2 | TVS Diode, 40V, 600W (SMB) | BOURNS SMBJ40CA |
+| 7 | D103 | 1 | Power Schottky Diode, 100V, 2A (POWERDI-123) | DIODES INCORPORATED DFLS2100 |
+| 8 | LED1 | 1 | Green LED (1206) | LUMEX OPTOCOMPONENTS INC SML-LX1206GC-TR |
+| 9 | R1 | 1 | SMT Resistor 1kΩ 1% (0805) 0.125W | VISHAY DALE CRCW08051K00FK |
+| 10 | R101, R201 | 2 | SMT Resistor 2.2MΩ 1% (0603) 0.1W | VISHAY DALE CRCW06032M20FK |
+| 11 | R102, R202 | 2 | SMT Resistor 1.1MΩ 1% (0603) 0.1W | VISHAY CRCW06031M10FK |
+| 12 | R103, R203 | 2 | SMT Resistor 470kΩ 1% (0603) 0.1W | VISHAY DALE CRCW0603470KFK |
+| 13 | R104, R204 | 2 | SMT Resistor 18.2kΩ 1% (0603) 0.1W | PANASONIC ERJ-3EKF1822 |
+| 14 | R105, R113, R205, R213 | 4 | SMT Resistor 4.99kΩ 1% (0402) 0.063W | VISHAY DALE CRCW04024K99FK |
+| 15 | R106, R206 | 2 | SMT Resistor 150kΩ 1% (0402) 0.063W | VISHAY DALE CRCW0402150KFK |
+| 16 | R107, R207 | 2 | Through-Hole Radial Trimmer Potentiometer 50kΩ 10% 0.5W | BOURNS 3296W-1-503LF |
+| 17 | R108, R111, R208, R211 | 4 | SMT Resistor 1.5kΩ 1% (0402) 0.063W | VISHAY DALE CRCW04021K50FK |
+| 18 | R109, R209 | 2 | SMT Resistor 15kΩ 1% (0402), 0.063W | VISHAY DALE CRCW040215K0FK |
+| 19 | R110, R210 | 2 | SMT Resistor 3kΩ 1% (0402) 0.063W | VISHAY DALE CRCW04023K00FK |
+| 20 | R112, R212 | 2 | SMT Resistor 20kΩ 1% (0402) 0.063W | VISHAY DALE CRCW040220K0FK |
+| 21 | R114, R115, R214, R215 | 4 | SMT Resistor 10kΩ 1% (0402) 0.063W | VISHAY DALE CRCW040210K0FK |
+| 22 | U1, U2 | 2 | 4.5V to 60V, 3A, Ideal Diode/Power Path Selector with Current Limit, UV, OV Protection (20-pin TQFN-EP, 4mm x 4mm) | ADI MAX17614ATP+ |
+| 23 | 5V | 1 | Red Test Point 0.040" (1.02mm) Hole Diameter | KEYSTONE 5000 |
+| 24 | EN1, EN2, UVLO1, UVLO2 | 4 | White Test Point 0.063" (1.60mm) Hole Diameter | KEYSTONE 5012 |
+| 25 | FLAG1 , FLAG2 , OVLO1, OVLO2, SETI1, SETI2, TSTART1, TSTART2, UVOV1, UVOV2 | 10 | White Test Point 0.040" (1.02mm) Hole Diameter | KEYSTONE 5002 |
+| 26 | GND, GND1, GND3 | 3 | Black Test Point 0.063" (1.60mm) Hole Diameter | KEYSTONE 5011 |
+| 27 | GND2, GND4 | 2 | Black Test Point 0.040" (1.02mm) Hole Diameter | KEYSTONE 5001 |
+| 28 | OUT1, OUT2, VIN1, VIN2, VOUT | 5 | Red Test Point 0.063" (1.60mm) Hole Diameter | KEYSTONE 5010 |
 
 Evaluates: MAX17614 in Ideal Diode/Power Source Selector Applications
 
 ## Evaluates: MAX17614 in Ideal Diode/Power Source Selector Applications
 
-|   S.NO | PART REFERENCE                                  |   QTY | DESCRIPTION                              | MANUFACTURER PART NUMBER            |
-|--------|-------------------------------------------------|-------|------------------------------------------|-------------------------------------|
-|     29 | SU1-SU11                                        |    11 | Shunt Connector, Black Closed Top        | SULLINS ELECTRONICS CORP. STC02SYAN |
-|     30 | J101, J102, J201                                |     3 | 2-Pin Green PC Terminal Block            | TE CONNECTIVITY 282837-2            |
-|     31 | J103                                            |     1 | USB B connector                          | FCI CONNECT 61729-0010BLF           |
-|     32 | JU101, JU104, JU105, JU106, JU201, JU204, JU205 |     5 | 2-Pin Single-Row Header                  | SULLINS ELECTRONICS CORP. GCC02SAAN |
-|     33 | JU102, JU202                                    |     4 | 3-Pin Single-Row Header                  | SULLINS ELECTRONICS CORP. GBC03SAAN |
-|     34 | JU103, JU203                                    |     2 | 2x4 Dual-Row Header                      | SULLINS ELECTRONICS CORP. GBC04DAAN |
-|     35 | C101, C201                                      |     2 | PACKOUT: Aluminum-Electrolytic Capacitor | PANASONIC EEE-FK1K4R7P              |
-|     36 | C103, C203                                      |     0 | OPEN: Ceramic Capacitor (0603)           | -                                   |
-|     37 | C105, C106                                      |     2 | PACKOUT: Ceramic Capacitor (1206)        | MURATA GRM31CZ72A475KE11            |
-|     38 | D102, D202                                      |     2 | PACKOUT: 40V, 600W, TVS (SMB)            | BOURNS SMBJ40CA                     |
-|     39 | PCB                                             |     1 | PCB: MAX17614 Evaluation Kit             | -                                   |
+| S.NO | PART REFERENCE | QTY | DESCRIPTION | MANUFACTURER PART NUMBER |
+| - | - | - | - | - |
+| 29 | SU1-SU11 | 11 | Shunt Connector, Black Closed Top | SULLINS ELECTRONICS CORP. STC02SYAN |
+| 30 | J101, J102, J201 | 3 | 2-Pin Green PC Terminal Block | TE CONNECTIVITY 282837-2 |
+| 31 | J103 | 1 | USB B connector | FCI CONNECT 61729-0010BLF |
+| 32 | JU101, JU104, JU105, JU106, JU201, JU204, JU205 | 5 | 2-Pin Single-Row Header | SULLINS ELECTRONICS CORP. GCC02SAAN |
+| 33 | JU102, JU202 | 4 | 3-Pin Single-Row Header | SULLINS ELECTRONICS CORP. GBC03SAAN |
+| 34 | JU103, JU203 | 2 | 2x4 Dual-Row Header | SULLINS ELECTRONICS CORP. GBC04DAAN |
+| 35 | C101, C201 | 2 | PACKOUT: Aluminum-Electrolytic Capacitor | PANASONIC EEE-FK1K4R7P |
+| 36 | C103, C203 | 0 | OPEN: Ceramic Capacitor (0603) | - |
+| 37 | C105, C106 | 2 | PACKOUT: Ceramic Capacitor (1206) | MURATA GRM31CZ72A475KE11 |
+| 38 | D102, D202 | 2 | PACKOUT: 40V, 600W, TVS (SMB) | BOURNS SMBJ40CA |
+| 39 | PCB | 1 | PCB: MAX17614 Evaluation Kit | - |
 
-| DEFAULT JUMPER TABLE   | DEFAULT JUMPER TABLE   |
-|------------------------|------------------------|
-| JUMPER                 | SHUNT POSITION         |
-| JU103                  | (3:4)                  |
-| JU105                  | (1:2)                  |
-| JU203                  | (3:4)                  |
-| JU205                  | (1:2)                  |
+| DEFAULT JUMPER TABLE | DEFAULT JUMPER TABLE |
+| - | - |
+| JUMPER | SHUNT POSITION |
+| JU103 | (3:4) |
+| JU105 | (1:2) |
+| JU203 | (3:4) |
+| JU205 | (1:2) |
 
 ## MAX17614 EV Kit Schematics
 
@@ -365,18 +365,18 @@ A
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17614EVKIT# | EV Kit |
 
 #Denotes RoHS compliance.
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                        | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------|-----------------|
-|                 0 | 6/23            | Initial release                    | -               |
-|                 1 | 8/23            | Updated MAX17614 EV Kit Schematics | 12              |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/23 | Initial release | - |
+| 1 | 8/23 | Updated MAX17614 EV Kit Schematics | 12 |
 
 <!-- image -->
 

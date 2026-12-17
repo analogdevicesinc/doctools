@@ -7,13 +7,13 @@ This document provides a list of test equipment required to evaluate the device,
 
 ## Component List
 
-| DESIGNATION                                                                                                                                                                       |   QTY | DESCRIPTION                                                         |
-|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|-------|---------------------------------------------------------------------|
-| AUX_DRV_N, AUX_DRV_P, CW_IN1N- CW_IN8N, CW_IN1P- CW_IN8P, CW_IOUTN, CW_IOUTP, CW_QOUTN, CW_QOUTP, LO1-LO8, LO_LVDSN, LO_LVDSP, SIN_IN, TEST_MODE_L O, VGACNTL, VG_OUT1P- VG_OUT8P |    43 | PCB vertical-mount SMBs Digi-Key J467-ND                            |
-| C1-C4, C7-C25, C55, C57, C77                                                                                                                                                      |     0 | Not installed, ceramic capacitors (0603)                            |
-| C6, C26, C28, C31, C37-C45, C50-C54, C60, C61, C66, C70-C75, C78, C80-C103, C107                                                                                                  |    53 | 100nF ±10%, 50V XR7 ceramic capacitors (0603) Murata GRM188R71H104K |
-| C30                                                                                                                                                                               |     1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J   |
-| C32-C35                                                                                                                                                                           |     4 | 1500pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H152J |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| AUX_DRV_N, AUX_DRV_P, CW_IN1N- CW_IN8N, CW_IN1P- CW_IN8P, CW_IOUTN, CW_IOUTP, CW_QOUTN, CW_QOUTP, LO1-LO8, LO_LVDSN, LO_LVDSP, SIN_IN, TEST_MODE_L O, VGACNTL, VG_OUT1P- VG_OUT8P | 43 | PCB vertical-mount SMBs Digi-Key J467-ND |
+| C1-C4, C7-C25, C55, C57, C77 | 0 | Not installed, ceramic capacitors (0603) |
+| C6, C26, C28, C31, C37-C45, C50-C54, C60, C61, C66, C70-C75, C78, C80-C103, C107 | 53 | 100nF ±10%, 50V XR7 ceramic capacitors (0603) Murata GRM188R71H104K |
+| C30 | 1 | 100pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H101J |
+| C32-C35 | 4 | 1500pF ±5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H152J |
 
 <!-- image -->
 
@@ -44,8 +44,8 @@ Maximum Gain of 39.5dB Total Gain Range of 50dB 60nV/ √ Hz Ultra-Low Output-Re
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX2036EVKIT+ | EV Kit |
 
 1
@@ -54,24 +54,24 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## MAX2036 Evaluation Kit
 
-| DESIGNATION           |   QTY | DESCRIPTION                                                               |
-|-----------------------|-------|---------------------------------------------------------------------------|
-| C46, C47, C48         |     3 | 4.7µF +80%/-20%, 10V Y5V ceramic capacitors (0805) Murata GRM21BF51A475Z  |
-| C56                   |     1 | 120pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H121J         |
-| C58                   |     1 | 39pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H390J          |
-| C64                   |     1 | 47pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J          |
-| C65                   |     1 | 18pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H180J          |
-| C76, C105, C106, C109 |     4 | 470nF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E474K       |
-| C79                   |     1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J          |
-| C104                  |     1 | 150pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H151J         |
-| C108                  |     1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J         |
-| C200-C203             |     4 | 10µF ± 10%, 16V tantalum capacitors (C case) AVX TAJC106K016R             |
-| DUT1                  |     1 | Octal VGA/mixer (100 TQFP-EP*) Maxim MAX2036CCQ+                          |
-| FB1                   |     1 | Ferrite bead, SMD Digi-Key 240-2411-1-ND                                  |
-| FB2, FB3              |     2 | Ferrite beads, SMD Digi-Key 240-2436-1-ND                                 |
-| J1, J11, J15          |     3 | Large test points for 0.062in PCB (red) Mouser 151-107-RC or equivalent   |
-| J2, J3-J8, J10, J14   |     9 | Large test points for 0.062in PCB (black) Mouser 151-103 RC or equivalent |
-| J9, J12, J13          |     3 | Large test points for 0.062in PCB (white) Mouser 151-101 RC or equivalent |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C46, C47, C48 | 3 | 4.7µF +80%/-20%, 10V Y5V ceramic capacitors (0805) Murata GRM21BF51A475Z |
+| C56 | 1 | 120pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H121J |
+| C58 | 1 | 39pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H390J |
+| C64 | 1 | 47pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H470J |
+| C65 | 1 | 18pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H180J |
+| C76, C105, C106, C109 | 4 | 470nF ±10%, 25V X7R ceramic capacitors (0603) Murata GRM188R71E474K |
+| C79 | 1 | 33pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H330J |
+| C104 | 1 | 150pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H151J |
+| C108 | 1 | 560pF ±5%, 50V C0G ceramic capacitor (0603) Murata GRM1885C1H561J |
+| C200-C203 | 4 | 10µF ± 10%, 16V tantalum capacitors (C case) AVX TAJC106K016R |
+| DUT1 | 1 | Octal VGA/mixer (100 TQFP-EP*) Maxim MAX2036CCQ+ |
+| FB1 | 1 | Ferrite bead, SMD Digi-Key 240-2411-1-ND |
+| FB2, FB3 | 2 | Ferrite beads, SMD Digi-Key 240-2436-1-ND |
+| J1, J11, J15 | 3 | Large test points for 0.062in PCB (red) Mouser 151-107-RC or equivalent |
+| J2, J3-J8, J10, J14 | 9 | Large test points for 0.062in PCB (black) Mouser 151-103 RC or equivalent |
+| J9, J12, J13 | 3 | Large test points for 0.062in PCB (white) Mouser 151-101 RC or equivalent |
 
 *EP = Exposed pad.
 
@@ -79,60 +79,60 @@ For pricing, delivery, and ordering information, please contact Maxim Direct at 
 
 ## Component List (continued)
 
-| DESIGNATION                                                                                                                                |   QTY | DESCRIPTION                                                                       |
-|--------------------------------------------------------------------------------------------------------------------------------------------|-------|-----------------------------------------------------------------------------------|
-| J16, J17                                                                                                                                   |     2 | 10 x 2 right-angle female headers (0.100in spacing), tin plated Digi-Key S5524-ND |
-| J18                                                                                                                                        |     1 | 3 x 2 dual-row male header (0.100in spacing) Digi-Key WM8121-ND                   |
-| K1-K8                                                                                                                                      |     8 | 1:1 transformers (50:50) Coilcraft TTWB2010                                       |
-| K9-K16                                                                                                                                     |     0 | Not installed, transformers                                                       |
-| L1-L16                                                                                                                                     |    16 | 12µH ±10% ferrite-core magnetic shielded inductors (0603) TDK MLF1608E120KT       |
-| L17                                                                                                                                        |     1 | 39µH ±5% wire-wound ferrite inductor (1812) Coilcraft 1812LS-393XJBC              |
-| L18                                                                                                                                        |     1 | 33µH ±5% wire-wound ferrite inductor (1812) Coilcraft 1812LS-333XJBC              |
-| L19, L20                                                                                                                                   |     2 | 82µH ±5% wire-wound ferrite inductors (1812) Coilcraft 1812LS-823XJBC             |
-| R3, R4, R11, R12, R13, R19, R31, R32, R35, R42, R53, R54, R61, R62, R84, R85                                                               |    16 | 28 ±1% resistors (0603) Any                                                       |
-| R5, R6, R7, R10, R16, R21, R22, R29, R30, R39, R43, R44, R47, R48, R49, R51, R52, R59, R60, R65, R66, R83, R91, R92, R164-R171, R174, R176 |     0 | Not installed, resistors (0603)                                                   |
-| R8, R9, R14, R15, R20, R23-R26, R40, R41, R45, R46, R50, R57, R58                                                                          |    16 | 475 ±1% resistors (0603) Any                                                      |
-| R38                                                                                                                                        |     1 | 100 ±1% resistor (0603) Any                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| J16, J17 | 2 | 10 x 2 right-angle female headers (0.100in spacing), tin plated Digi-Key S5524-ND |
+| J18 | 1 | 3 x 2 dual-row male header (0.100in spacing) Digi-Key WM8121-ND |
+| K1-K8 | 8 | 1:1 transformers (50:50) Coilcraft TTWB2010 |
+| K9-K16 | 0 | Not installed, transformers |
+| L1-L16 | 16 | 12µH ±10% ferrite-core magnetic shielded inductors (0603) TDK MLF1608E120KT |
+| L17 | 1 | 39µH ±5% wire-wound ferrite inductor (1812) Coilcraft 1812LS-393XJBC |
+| L18 | 1 | 33µH ±5% wire-wound ferrite inductor (1812) Coilcraft 1812LS-333XJBC |
+| L19, L20 | 2 | 82µH ±5% wire-wound ferrite inductors (1812) Coilcraft 1812LS-823XJBC |
+| R3, R4, R11, R12, R13, R19, R31, R32, R35, R42, R53, R54, R61, R62, R84, R85 | 16 | 28 ±1% resistors (0603) Any |
+| R5, R6, R7, R10, R16, R21, R22, R29, R30, R39, R43, R44, R47, R48, R49, R51, R52, R59, R60, R65, R66, R83, R91, R92, R164-R171, R174, R176 | 0 | Not installed, resistors (0603) |
+| R8, R9, R14, R15, R20, R23-R26, R40, R41, R45, R46, R50, R57, R58 | 16 | 475 ±1% resistors (0603) Any |
+| R38 | 1 | 100 ±1% resistor (0603) Any |
 
-| DESIGNATION                                                                                                      |   QTY | DESCRIPTION                  |
-|------------------------------------------------------------------------------------------------------------------|-------|------------------------------|
-| R67-R82, R94, R95, R99- R102, R104, R105, R114- R129, R143- R146, R150- R163, R172, R173, R175, R177, R186, R187 |    64 | 0 resistors (0603) Any       |
-| R87                                                                                                              |     1 | 7.5k ±1% resistor (0603) Any |
-| R88, R89                                                                                                         |     2 | 10k ±5% resistors (0603) Any |
-| R93, R130                                                                                                        |     2 | 3k ±5% resistors (0603) Any  |
-| R103, R112                                                                                                       |     2 | 2k ±5% resistors (0603) Any  |
-| R106-R110, R147, R149                                                                                            |     7 | 200 ±1% resistors (0603) Any |
-| R111                                                                                                             |     1 | 124 ±1% resistor (0603) Any  |
-| R113                                                                                                             |     1 | 887 ±1% resistor (0603) Any  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R67-R82, R94, R95, R99- R102, R104, R105, R114- R129, R143- R146, R150- R163, R172, R173, R175, R177, R186, R187 | 64 | 0 resistors (0603) Any |
+| R87 | 1 | 7.5k ±1% resistor (0603) Any |
+| R88, R89 | 2 | 10k ±5% resistors (0603) Any |
+| R93, R130 | 2 | 3k ±5% resistors (0603) Any |
+| R103, R112 | 2 | 2k ±5% resistors (0603) Any |
+| R106-R110, R147, R149 | 7 | 200 ±1% resistors (0603) Any |
+| R111 | 1 | 124 ±1% resistor (0603) Any |
+| R113 | 1 | 887 ±1% resistor (0603) Any |
 
 ## MAX2036 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION                  |   QTY | DESCRIPTION                                               |
-|------------------------------|-------|-----------------------------------------------------------|
-| R131-R142                    |    12 | 360 ±0.1% metal-film resistors (0805) Digi-Key P360ZCT-ND |
-| R178                         |     1 | 20k ±5% resistor (0603) Any                               |
-| R179, R180, R181, R184, R185 |     5 | 5.11k ±1% resistors (0603) Any                            |
-| R182                         |     1 | 1.5k ±1% resistor (0603) Any                              |
-| R183                         |     1 | 1k ±1% resistor (0603) Any                                |
-| S1-S9                        |     9 | SPDT slide switches Digi-Key EG1903-ND                    |
-| T1-T21, T30- T33, T37-T60    |    49 | Test points Digi-Key 5001K-ND                             |
-| U1, U2                       |     2 | Dual op amps (10 µMAX ® ) Maxim MAX4226EUB+               |
-| U3                           |     1 | Dual op amp (8 µMAX) Maxim MAX4477AUA+                    |
-| VG_OUT1N- VG_OUT8N           |     0 | Not installed, connectors                                 |
-| -                            |     1 | PCB: MAX2036 Evaluation Kit+                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R131-R142 | 12 | 360 ±0.1% metal-film resistors (0805) Digi-Key P360ZCT-ND |
+| R178 | 1 | 20k ±5% resistor (0603) Any |
+| R179, R180, R181, R184, R185 | 5 | 5.11k ±1% resistors (0603) Any |
+| R182 | 1 | 1.5k ±1% resistor (0603) Any |
+| R183 | 1 | 1k ±1% resistor (0603) Any |
+| S1-S9 | 9 | SPDT slide switches Digi-Key EG1903-ND |
+| T1-T21, T30- T33, T37-T60 | 49 | Test points Digi-Key 5001K-ND |
+| U1, U2 | 2 | Dual op amps (10 µMAX ® ) Maxim MAX4226EUB+ |
+| U3 | 1 | Dual op amp (8 µMAX) Maxim MAX4477AUA+ |
+| VG_OUT1N- VG_OUT8N | 0 | Not installed, connectors |
+| - | 1 | PCB: MAX2036 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| AVX Corporation                        | 843-946-0238 | www.avxcorp.com             |
-| Coilcraft, Inc.                        | 847-639-6400 | www.coilcraft.com           |
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
-| Mouser Electronics                     | 800-346-6873 | www.mouser.com              |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX Corporation | 843-946-0238 | www.avxcorp.com |
+| Coilcraft, Inc. | 847-639-6400 | www.coilcraft.com |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
+| Mouser Electronics | 800-346-6873 | www.mouser.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 <!-- image -->
 
@@ -201,13 +201,13 @@ Mode 4: The user provides an input frequency of 4 x f LO.  Since  the  CWD LO fr
 
 Table 1. Summary of CWD Beamforming Methods
 
-| CONTROL BITS   | CONTROL BITS   |      |                    |                 |                          |                              |                                        |                              | NO. OF                    |
-|----------------|----------------|------|--------------------|-----------------|--------------------------|------------------------------|----------------------------------------|------------------------------|---------------------------|
-| CW_M1          | CW_M2          | MODE | LO INPUT FREQUENCY | CLOCK INTERFACE | PHASE RESOLUTION         | NO. OF CLOCK INPUTS PER CHIP | PROGRAM BY SERIAL SHIFT REGISTER (SSR) | NO. OF USEFUL BITS IN SSR/CH | DON'T CARE BITS IN SSR/CH |
-| 0              | 0              | 1    | 16 x               | LVDS            | 16 phases                | 1                            | Yes                                    | 4                            | 0                         |
-| 0              | 1              | 2    | 8 x                | LVDS            | 8 phases                 | 1                            | Yes                                    | 3                            | 1 MSB                     |
-| 1              | 0              | 3    | 4 x                | 3V CMOS         | 4 phases                 | 8                            | Yes                                    | 2                            | 2 MSBs                    |
-| 1              | 1              | 4    | 4 x                | 3V CMOS         | User provides quadrature | 8                            | No                                     | N/A                          | N/A                       |
+| CONTROL BITS | CONTROL BITS |  |  |  |  |  |  |  | NO. OF |
+| - | - | - | - | - | - | - | - | - | - |
+| CW_M1 | CW_M2 | MODE | LO INPUT FREQUENCY | CLOCK INTERFACE | PHASE RESOLUTION | NO. OF CLOCK INPUTS PER CHIP | PROGRAM BY SERIAL SHIFT REGISTER (SSR) | NO. OF USEFUL BITS IN SSR/CH | DON'T CARE BITS IN SSR/CH |
+| 0 | 0 | 1 | 16 x | LVDS | 16 phases | 1 | Yes | 4 | 0 |
+| 0 | 1 | 2 | 8 x | LVDS | 8 phases | 1 | Yes | 3 | 1 MSB |
+| 1 | 0 | 3 | 4 x | 3V CMOS | 4 phases | 8 | Yes | 2 | 2 MSBs |
+| 1 | 1 | 4 | 4 x | 3V CMOS | User provides quadrature | 8 | No | N/A | N/A |
 
 N/A = Not applicable.
 
@@ -239,39 +239,39 @@ Note: SD is a soft channel enable and can be overridden by the chip's PD enable.
 
 Table 2. Mode 1 Logic Table (SD = 0: Channel On/SD = 1: Channel Off)
 
-| MODE 1 (CW_M1 = 0, CW_M2 = 0)   | MODE 1 (CW_M1 = 0, CW_M2 = 0)   | MODE 1 (CW_M1 = 0, CW_M2 = 0)   | MODE 1 (CW_M1 = 0, CW_M2 = 0)   | MODE 1 (CW_M1 = 0, CW_M2 = 0)   | SHUTDOWN   |
-|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|------------|
-| PHASE (DEGREES)                 | D                               | C                               | B                               | A                               | SD         |
-| 0                               | 0                               | 0                               | 0                               | 0                               | 0/1        |
-| 22.5                            | 0                               | 0                               | 0                               | 1                               | 0/1        |
-| 45                              | 0                               | 0                               | 1                               | 0                               | 0/1        |
-| 67.5                            | 0                               | 0                               | 1                               | 1                               | 0/1        |
-| 90                              | 0                               | 1                               | 0                               | 0                               | 0/1        |
-| 112.5                           | 0                               | 1                               | 0                               | 1                               | 0/1        |
-| 135                             | 0                               | 1                               | 1                               | 0                               | 0/1        |
-| 157.5                           | 0                               | 1                               | 1                               | 1                               | 0/1        |
-| 180                             | 1                               | 0                               | 0                               | 0                               | 0/1        |
-| 202.5                           | 1                               | 0                               | 0                               | 1                               | 0/1        |
-| 225                             | 1                               | 0                               | 1                               | 0                               | 0/1        |
-| 247.5                           | 1                               | 0                               | 1                               | 1                               | 0/1        |
-| 270                             | 1                               | 1                               | 0                               | 0                               | 0/1        |
-| 292.5                           | 1                               | 1                               | 0                               | 1                               | 0/1        |
-| 315                             | 1                               | 1                               | 1                               | 0                               | 0/1        |
-| 337.5                           | 1                               | 1                               | 1                               | 1                               | 0/1        |
+| MODE 1 (CW_M1 = 0, CW_M2 = 0) | MODE 1 (CW_M1 = 0, CW_M2 = 0) | MODE 1 (CW_M1 = 0, CW_M2 = 0) | MODE 1 (CW_M1 = 0, CW_M2 = 0) | MODE 1 (CW_M1 = 0, CW_M2 = 0) | SHUTDOWN |
+| - | - | - | - | - | - |
+| PHASE (DEGREES) | D | C | B | A | SD |
+| 0 | 0 | 0 | 0 | 0 | 0/1 |
+| 22.5 | 0 | 0 | 0 | 1 | 0/1 |
+| 45 | 0 | 0 | 1 | 0 | 0/1 |
+| 67.5 | 0 | 0 | 1 | 1 | 0/1 |
+| 90 | 0 | 1 | 0 | 0 | 0/1 |
+| 112.5 | 0 | 1 | 0 | 1 | 0/1 |
+| 135 | 0 | 1 | 1 | 0 | 0/1 |
+| 157.5 | 0 | 1 | 1 | 1 | 0/1 |
+| 180 | 1 | 0 | 0 | 0 | 0/1 |
+| 202.5 | 1 | 0 | 0 | 1 | 0/1 |
+| 225 | 1 | 0 | 1 | 0 | 0/1 |
+| 247.5 | 1 | 0 | 1 | 1 | 0/1 |
+| 270 | 1 | 1 | 0 | 0 | 0/1 |
+| 292.5 | 1 | 1 | 0 | 1 | 0/1 |
+| 315 | 1 | 1 | 1 | 0 | 0/1 |
+| 337.5 | 1 | 1 | 1 | 1 | 0/1 |
 
 Table 3. Mode 2 Logic Table (SD = 0: Channel On/SD = 1: Channel Off)
 
-| MODE 2 (CW_M1 = 0, CW_M2 = 1)   | MODE 2 (CW_M1 = 0, CW_M2 = 1)   | MODE 2 (CW_M1 = 0, CW_M2 = 1)   | MODE 2 (CW_M1 = 0, CW_M2 = 1)   | MODE 2 (CW_M1 = 0, CW_M2 = 1)   | SHUTDOWN   |
-|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|------------|
-| PHASE (DEGREES)                 | D                               | C                               | B                               | A                               | SD         |
-| 0                               | X                               | 0                               | 0                               | 0                               | 0/1        |
-| 45                              | X                               | 0                               | 0                               | 1                               | 0/1        |
-| 90                              | X                               | 0                               | 1                               | 0                               | 0/1        |
-| 135                             | X                               | 0                               | 1                               | 1                               | 0/1        |
-| 180                             | X                               | 1                               | 0                               | 0                               | 0/1        |
-| 225                             | X                               | 1                               | 0                               | 1                               | 0/1        |
-| 270                             | X                               | 1                               | 1                               | 0                               | 0/1        |
-| 315                             | X                               | 1                               | 1                               | 1                               | 0/1        |
+| MODE 2 (CW_M1 = 0, CW_M2 = 1) | MODE 2 (CW_M1 = 0, CW_M2 = 1) | MODE 2 (CW_M1 = 0, CW_M2 = 1) | MODE 2 (CW_M1 = 0, CW_M2 = 1) | MODE 2 (CW_M1 = 0, CW_M2 = 1) | SHUTDOWN |
+| - | - | - | - | - | - |
+| PHASE (DEGREES) | D | C | B | A | SD |
+| 0 | X | 0 | 0 | 0 | 0/1 |
+| 45 | X | 0 | 0 | 1 | 0/1 |
+| 90 | X | 0 | 1 | 0 | 0/1 |
+| 135 | X | 0 | 1 | 1 | 0/1 |
+| 180 | X | 1 | 0 | 0 | 0/1 |
+| 225 | X | 1 | 0 | 1 | 0/1 |
+| 270 | X | 1 | 1 | 0 | 0/1 |
+| 315 | X | 1 | 1 | 1 | 0/1 |
 
 X = Don't care.
 
@@ -279,23 +279,23 @@ X = Don't care.
 
 Table 4. Mode 3 Logic Table (SD = 0: Channel On/SD = 1: Channel Off)
 
-| MODE 3 (CW_M1 = 1, CW_M2 = 0)   | MODE 3 (CW_M1 = 1, CW_M2 = 0)   | MODE 3 (CW_M1 = 1, CW_M2 = 0)   | MODE 3 (CW_M1 = 1, CW_M2 = 0)   | MODE 3 (CW_M1 = 1, CW_M2 = 0)   | SHUTDOWN   |
-|---------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|------------|
-| PHASE (DEGREES)                 | D                               | C                               | B                               | A                               | SD         |
-| 0                               | X                               | X                               | 0                               | 0                               | 0/1        |
-| 90                              | X                               | X                               | 0                               | 1                               | 0/1        |
-| 180                             | X                               | X                               | 1                               | 0                               | 0/1        |
-| 270                             | X                               | X                               | 1                               | 1                               | 0/1        |
+| MODE 3 (CW_M1 = 1, CW_M2 = 0) | MODE 3 (CW_M1 = 1, CW_M2 = 0) | MODE 3 (CW_M1 = 1, CW_M2 = 0) | MODE 3 (CW_M1 = 1, CW_M2 = 0) | MODE 3 (CW_M1 = 1, CW_M2 = 0) | SHUTDOWN |
+| - | - | - | - | - | - |
+| PHASE (DEGREES) | D | C | B | A | SD |
+| 0 | X | X | 0 | 0 | 0/1 |
+| 90 | X | X | 0 | 1 | 0/1 |
+| 180 | X | X | 1 | 0 | 0/1 |
+| 270 | X | X | 1 | 1 | 0/1 |
 
 X = Don't care.
 
 Table 5. Mode 4 Logic Table (the phase of all channels are set to 0 to enable the user to control the phase externally)
 
-| MODE 4 (CW_M1 = 1, CW_M2 = 1)                                                | MODE 4 (CW_M1 = 1, CW_M2 = 1)   | MODE 4 (CW_M1 = 1, CW_M2 = 1)   | MODE 4 (CW_M1 = 1, CW_M2 = 1)   | MODE 4 (CW_M1 = 1, CW_M2 = 1)   | SHUTDOWN   |
-|------------------------------------------------------------------------------|---------------------------------|---------------------------------|---------------------------------|---------------------------------|------------|
-| PHASE (DEGREES)                                                              | D                               | C                               | B                               | A                               | SD         |
-| Serial bus only used in Mode 4 to set SD bits on channels when M4_ENABLE = 0 | N/A                             | N/A                             | N/A                             | N/A                             | 0/1        |
-| Serial bus not used for phase or SD bits if M4_ENABLE =1 (all channels on)   | N/A                             | N/A                             | N/A                             | N/A                             | 0          |
+| MODE 4 (CW_M1 = 1, CW_M2 = 1) | MODE 4 (CW_M1 = 1, CW_M2 = 1) | MODE 4 (CW_M1 = 1, CW_M2 = 1) | MODE 4 (CW_M1 = 1, CW_M2 = 1) | MODE 4 (CW_M1 = 1, CW_M2 = 1) | SHUTDOWN |
+| - | - | - | - | - | - |
+| PHASE (DEGREES) | D | C | B | A | SD |
+| Serial bus only used in Mode 4 to set SD bits on channels when M4_ENABLE = 0 | N/A | N/A | N/A | N/A | 0/1 |
+| Serial bus not used for phase or SD bits if M4_ENABLE =1 (all channels on) | N/A | N/A | N/A | N/A | 0 |
 
 N/A = Not applicable.
 
@@ -411,12 +411,12 @@ The synchronous LO signal must be provided by the user. Figure 7 illustrates the
 
 Figure 6. Timing Diagram as EV Kit is Tested
 
-|   MODE | PERIOD (ns)   | DELAY (ns)   | WIDTH (ns)   | LEE (ns)   | TRE (ns)   | HIL (V)   | LOL (ns)   | GATE   |
-|--------|---------------|--------------|--------------|------------|------------|-----------|------------|--------|
-|      1 | 30            | 65           | 15           | 5.5        | 5.5        | 0.8       | 0          | Rise   |
-|      2 | 60            | 65           | 30           | 5.5        | 5.5        | 0.8       | 0          | Rise   |
-|      3 | 200           | 200          | 100          | 6          | 6          | 1.5       | 0          | Rise   |
-|      4 | -             | -            | -            | -          | -          | -         | -          | -      |
+| MODE | PERIOD (ns) | DELAY (ns) | WIDTH (ns) | LEE (ns) | TRE (ns) | HIL (V) | LOL (ns) | GATE |
+| - | - | - | - | - | - | - | - | - |
+| 1 | 30 | 65 | 15 | 5.5 | 5.5 | 0.8 | 0 | Rise |
+| 2 | 60 | 65 | 30 | 5.5 | 5.5 | 0.8 | 0 | Rise |
+| 3 | 200 | 200 | 100 | 6 | 6 | 1.5 | 0 | Rise |
+| 4 | - | - | - | - | - | - | - | - |
 
 <!-- image -->
 

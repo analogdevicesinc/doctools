@@ -27,35 +27,35 @@ The  EV  kit  provides  an  option  to  control  the  limiter, thermal  foldback
 
 ## Ordering Information
 
-| PART            | TYPE   |
-|-----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX98400AEVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                | QTY                        | DESCRIPTION                                                                                                               |
-|----------------------------|----------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| FILTERLESS EVALUATION (U1) | FILTERLESS EVALUATION (U1) | FILTERLESS EVALUATION (U1)                                                                                                |
-| C101                       | 1                          | 220 F F Q 20%, 35V electrolytic capacitor (radial leaded, 5mm spacing), 10mm diameter x 12.5mm high Panasonic EEU-FM1V221 |
-| C102A, C102B               | 2                          | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H105K                                                         |
-| C103, C104                 | 2                          | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A105K                                                      |
-| C105-C108                  | 4                          | 1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K                                                      |
-| C111-C114                  | 0                          | Not installed, ceramic capacitors (0603)                                                                                  |
-| FB1                        | 1                          | 22 I at 100MHz ferrite bead (0805) Murata BLM21PG220SN1D                                                                  |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| FILTERLESS EVALUATION (U1) | FILTERLESS EVALUATION (U1) | FILTERLESS EVALUATION (U1) |
+| C101 | 1 | 220 F F Q 20%, 35V electrolytic capacitor (radial leaded, 5mm spacing), 10mm diameter x 12.5mm high Panasonic EEU-FM1V221 |
+| C102A, C102B | 2 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H105K |
+| C103, C104 | 2 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A105K |
+| C105-C108 | 4 | 1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K |
+| C111-C114 | 0 | Not installed, ceramic capacitors (0603) |
+| FB1 | 1 | 22 I at 100MHz ferrite bead (0805) Murata BLM21PG220SN1D |
 
-| DESIGNATION                    |   QTY | DESCRIPTION                             |
-|--------------------------------|-------|-----------------------------------------|
-| GAIN1_1, GAIN2_1, LIM_1        |     3 | 3-pin headers                           |
-| INL1                           |     1 | White phono jack                        |
-| INR1                           |     1 | Red phono jack                          |
-| JU104, JU105, SHDN_1 , TEMP_1  |     4 | 2-pin headers                           |
-| L1+, L1-, R1+, R1-             |     0 | Not installed, multipurpose test points |
-| MONO_1                         |     0 | Not installed, 2-pin header             |
-| R101, R103, R104, R105         |     0 | Not installed, resistors (0603)         |
-| R102, R107                     |     2 | 100k I Q 5% resistors (0603)            |
-| R106                           |     0 | Not installed, potentiometer (3/8in)    |
-| R111-R114                      |     4 | 0 I Q 5% resistors                      |
-| SPKL1+, SPKL1-, SPKR1+, SPRK1- |     4 | Binding posts                           |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| GAIN1_1, GAIN2_1, LIM_1 | 3 | 3-pin headers |
+| INL1 | 1 | White phono jack |
+| INR1 | 1 | Red phono jack |
+| JU104, JU105, SHDN_1 , TEMP_1 | 4 | 2-pin headers |
+| L1+, L1-, R1+, R1- | 0 | Not installed, multipurpose test points |
+| MONO_1 | 0 | Not installed, 2-pin header |
+| R101, R103, R104, R105 | 0 | Not installed, resistors (0603) |
+| R102, R107 | 2 | 100k I Q 5% resistors (0603) |
+| R106 | 0 | Not installed, potentiometer (3/8in) |
+| R111-R114 | 4 | 0 I Q 5% resistors |
+| SPKL1+, SPKL1-, SPKR1+, SPRK1- | 4 | Binding posts |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -65,43 +65,43 @@ The  EV  kit  provides  an  option  to  control  the  limiter, thermal  foldback
 
 * EP = Exposed pad.
 
-| DESIGNATION                        | QTY                      | DESCRIPTION                                                                                                               |
-|------------------------------------|--------------------------|---------------------------------------------------------------------------------------------------------------------------|
-| U1                                 | 1                        | Stereo Class D audio amplifier (36 TQFN-EP*) Maxim MAX98400AETX+                                                          |
-| -                                  | 10                       | 600 I at 100MHz, 150m I DCR, 2A ferrite beads (0805) Würth Elektronik 742792040                                           |
-| -                                  | 10                       | 330pF Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H331K                                                         |
-| FILTERED EVALUATION (U2)           | FILTERED EVALUATION (U2) | FILTERED EVALUATION (U2)                                                                                                  |
-| C201                               | 1                        | 220 F F Q 20%, 35V electrolytic capacitor (radial leaded, 5mm spacing), 10mm diameter x 12.5mm high Panasonic EEU-FM1V221 |
-| C202A, C202B                       | 2                        | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H105K                                                         |
-| C203, C204                         | 2                        | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A105K                                                      |
-| C205-C208                          | 4                        | 1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K                                                      |
-| C220-C223, C226-C229               | 8                        | 0.15 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H154K                                                   |
-| C224, C225                         | 2                        | 0.68 F F Q 10%, 50V X7R ceramic capacitors (1206) Murata GRM31MR71H684K                                                   |
-| FB2                                | 1                        | 22 I ferrite bead (0805) Murata BLM21PG220SN1D                                                                            |
-| FOUTL2+, FOUTL2-, FOUTR2+, FOUTR2- | 4                        | Binding posts                                                                                                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Stereo Class D audio amplifier (36 TQFN-EP*) Maxim MAX98400AETX+ |
+| - | 10 | 600 I at 100MHz, 150m I DCR, 2A ferrite beads (0805) Würth Elektronik 742792040 |
+| - | 10 | 330pF Q 10%, 50V X7R ceramic capacitors (0603) TDK C1608X7R1H331K |
+| FILTERED EVALUATION (U2) | FILTERED EVALUATION (U2) | FILTERED EVALUATION (U2) |
+| C201 | 1 | 220 F F Q 20%, 35V electrolytic capacitor (radial leaded, 5mm spacing), 10mm diameter x 12.5mm high Panasonic EEU-FM1V221 |
+| C202A, C202B | 2 | 1 F F Q 10%, 50V X7R ceramic capacitors (0805) TDK C2012X7R1H105K |
+| C203, C204 | 2 | 1 F F Q 10%, 10V X7R ceramic capacitors (0603) Murata GRM188R71A105K |
+| C205-C208 | 4 | 1 F F Q 10%, 25V X7R ceramic capacitors (0805) Murata GRM21BR71E105K |
+| C220-C223, C226-C229 | 8 | 0.15 F F Q 10%, 50V X7R ceramic capacitors (0805) Murata GRM21BR71H154K |
+| C224, C225 | 2 | 0.68 F F Q 10%, 50V X7R ceramic capacitors (1206) Murata GRM31MR71H684K |
+| FB2 | 1 | 22 I ferrite bead (0805) Murata BLM21PG220SN1D |
+| FOUTL2+, FOUTL2-, FOUTR2+, FOUTR2- | 4 | Binding posts |
 
-| DESIGNATION                   | QTY                  | DESCRIPTION                                                           |
-|-------------------------------|----------------------|-----------------------------------------------------------------------|
-| GAIN1_2, GAIN2_2, LIM_2       | 3                    | 3-pin headers                                                         |
-| INL2                          | 1                    | White phono jack                                                      |
-| INR2                          | 1                    | Red phono jack                                                        |
-| JU204, JU205, SHDN_2 , TEMP_2 | 4                    | 2-pin headers                                                         |
-| L20-L23                       | 4                    | 33 F H Q 20%, 3.0A inductors (12.3mm x 12.3mm) Sumida CDRH127NP-330NC |
-| MONO_2                        | 0                    | Not installed, 2-pin header                                           |
-| R201, R203, R204, R205        | 0                    | Not installed, resistors (0603)                                       |
-| R202, R207                    | 2                    | 100k I Q 5% resistors (0603)                                          |
-| R206                          | 0                    | Not installed, potentiometer (3/8in)                                  |
-| R226-R229                     | 4                    | 15 I Q 5% resistors (1206)                                            |
-| U2                            | 1                    | Stereo Class D audio amplifier (36 TQFN-EP*) Maxim MAX98400AETX+      |
-| COMMON TO BOTH SIDES          | COMMON TO BOTH SIDES | COMMON TO BOTH SIDES                                                  |
-| C1                            | 1                    | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
-| C2                            | 1                    | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K   |
-| D1                            | 1                    | 4.3V, 20mA zener diode (SOT23) Central Semi CMPZ5229B                 |
-| JU1                           | 1                    | 3-pin header                                                          |
-| PGND, PVDD                    | 2                    | Binding posts                                                         |
-| R1                            | 1                    | 10k I Q 5% resistor (0603)                                            |
-| -                             | 13                   | Shunts                                                                |
-| -                             | 1                    | PCB: MAX98400A EVALUATION KIT+                                        |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| GAIN1_2, GAIN2_2, LIM_2 | 3 | 3-pin headers |
+| INL2 | 1 | White phono jack |
+| INR2 | 1 | Red phono jack |
+| JU204, JU205, SHDN_2 , TEMP_2 | 4 | 2-pin headers |
+| L20-L23 | 4 | 33 F H Q 20%, 3.0A inductors (12.3mm x 12.3mm) Sumida CDRH127NP-330NC |
+| MONO_2 | 0 | Not installed, 2-pin header |
+| R201, R203, R204, R205 | 0 | Not installed, resistors (0603) |
+| R202, R207 | 2 | 100k I Q 5% resistors (0603) |
+| R206 | 0 | Not installed, potentiometer (3/8in) |
+| R226-R229 | 4 | 15 I Q 5% resistors (1206) |
+| U2 | 1 | Stereo Class D audio amplifier (36 TQFN-EP*) Maxim MAX98400AETX+ |
+| COMMON TO BOTH SIDES | COMMON TO BOTH SIDES | COMMON TO BOTH SIDES |
+| C1 | 1 | 0.1 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H104K |
+| C2 | 1 | 1 F F Q 10%, 10V X7R ceramic capacitor (0603) Murata GRM188R71A105K |
+| D1 | 1 | 4.3V, 20mA zener diode (SOT23) Central Semi CMPZ5229B |
+| JU1 | 1 | 3-pin header |
+| PGND, PVDD | 2 | Binding posts |
+| R1 | 1 | 10k I Q 5% resistor (0603) |
+| - | 13 | Shunts |
+| - | 1 | PCB: MAX98400A EVALUATION KIT+ |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -111,14 +111,14 @@ The  EV  kit  provides  an  option  to  control  the  limiter, thermal  foldback
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Central Semiconductor Corp.            | 631-435-1110 | www.centralsemi.com         |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Central Semiconductor Corp. | 631-435-1110 | www.centralsemi.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Panasonic Corp.                        | 800-344-2112 | www.panasonic.com           |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| Würth Electronik GmbH & Co. KG         | 201-785-8800 | www.we-online.com           |
+| Panasonic Corp. | 800-344-2112 | www.panasonic.com |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| Würth Electronik GmbH & Co. KG | 201-785-8800 | www.we-online.com |
 
 Note: Indicate that you are using the MAX98400A when contacting these component suppliers.
 
@@ -205,51 +205,51 @@ Table 1. Jumper Descriptions (U1)
 
 Table 2. Jumper Descriptions (U2)
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                |
-|----------|------------------|----------------------------------------------------------------------------|
-| SHDN_1   | 1-2*             | Normal operation; U1 SHDN = DVDD (external logic-high)                     |
-| SHDN_1   | Open             | Shutdown; U1 SHDN = GND                                                    |
-| TEMP_1   | Open*            | Thermal foldback enabled; U1 TEMPLOCK = unconnected                        |
-| TEMP_1   | 1-2              | Thermal foldback disabled; U1 TEMPLOCK = GND                               |
-| MONO_1   | Open*            | Stereo mode; U1 MONO is pulled to GND by R102                              |
-| MONO_1   | 1-2              | Mono mode; U1 MONO is pulled to VS1                                        |
-| LIM_1    | 1-2*             | Limiter disabled; U1 LIM_TH = VS1                                          |
-| LIM_1    | 2-3              | Limiter enabled in PVDD tracking mode; U1 LIM_TH = GND                     |
-| LIM_1    | Open             | Limiter programmable mode; U1 LIM_TH is determined by R103, R104, and R105 |
-| JU104    | 1-2*             | Single-ended input mode; U1 INL- = GND                                     |
-| JU104    | Open             | Differential input mode; U1 INL- is not connected to GND                   |
-| JU105    | 1-2*             | Single-ended input mode; U1 INR- = GND                                     |
-| JU105    | Open             | Differential input mode; U1 INR- is not connected to GND                   |
-| GAIN1_1  | 1-2              | U1 G1 = VS1                                                                |
-| GAIN1_1  | 2-3*             | U1 G1 = GND                                                                |
-| GAIN1_1  | Open             | U1 G1 is not driven                                                        |
-| GAIN2_1  | 1-2              | U1 G2 = VS1                                                                |
-| GAIN2_1  | 2-3              | U1 G2 = GND                                                                |
-| GAIN2_1  | Open*            | U1 G2 is not driven                                                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| SHDN_1 | 1-2* | Normal operation; U1 SHDN = DVDD (external logic-high) |
+| SHDN_1 | Open | Shutdown; U1 SHDN = GND |
+| TEMP_1 | Open* | Thermal foldback enabled; U1 TEMPLOCK = unconnected |
+| TEMP_1 | 1-2 | Thermal foldback disabled; U1 TEMPLOCK = GND |
+| MONO_1 | Open* | Stereo mode; U1 MONO is pulled to GND by R102 |
+| MONO_1 | 1-2 | Mono mode; U1 MONO is pulled to VS1 |
+| LIM_1 | 1-2* | Limiter disabled; U1 LIM_TH = VS1 |
+| LIM_1 | 2-3 | Limiter enabled in PVDD tracking mode; U1 LIM_TH = GND |
+| LIM_1 | Open | Limiter programmable mode; U1 LIM_TH is determined by R103, R104, and R105 |
+| JU104 | 1-2* | Single-ended input mode; U1 INL- = GND |
+| JU104 | Open | Differential input mode; U1 INL- is not connected to GND |
+| JU105 | 1-2* | Single-ended input mode; U1 INR- = GND |
+| JU105 | Open | Differential input mode; U1 INR- is not connected to GND |
+| GAIN1_1 | 1-2 | U1 G1 = VS1 |
+| GAIN1_1 | 2-3* | U1 G1 = GND |
+| GAIN1_1 | Open | U1 G1 is not driven |
+| GAIN2_1 | 1-2 | U1 G2 = VS1 |
+| GAIN2_1 | 2-3 | U1 G2 = GND |
+| GAIN2_1 | Open* | U1 G2 is not driven |
 
 <!-- image -->
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                                                                |
-|----------|------------------|----------------------------------------------------------------------------|
-| SHDN_2   | 1-2*             | Normal operation; U2 SHDN = DVDD (external logic-high)                     |
-| SHDN_2   | Open             | Shutdown; U2 SHDN = GND                                                    |
-| TEMP_2   | Open*            | Thermal foldback enabled; U2 TEMPLOCK = unconnected                        |
-| TEMP_2   | 1-2              | Thermal foldback disabled; U2 TEMPLOCK = GND                               |
-| MONO_2   | Open*            | Stereo mode; U2 MONO is pulled to GND by R202                              |
-| MONO_2   | 1-2              | Mono mode; U2 MONO is pulled to VS2                                        |
-| LIM_2    | 1-2*             | Limiter disabled; U2 LIM_TH = VS2                                          |
-| LIM_2    | 2-3              | Limiter enabled in PVDD track- ing; U2 LIM_TH = GND                        |
-| LIM_2    | Open             | Limiter programmable mode; U2 LIM_TH is determined by R203, R204, and R205 |
-| JU204    | 1-2*             | Single-ended input mode; U2 INL- = GND                                     |
-| JU204    | Open             | Differential input mode; U2 INL- is not connected to GND                   |
-| JU205    | 1-2*             | Single-ended input mode; U2 INR- = GND                                     |
-| JU205    | Open             | Differential input mode; U2 INR- is not connected to GND                   |
-| GAIN1_2  | 1-2              | U2 G1 = VS2                                                                |
-| GAIN1_2  | 2-3*             | U2 G1 = GND                                                                |
-| GAIN1_2  | Open             | U2 G1 is not driven                                                        |
-| GAIN2_2  | 1-2              | U2 G2 = VS2                                                                |
-| GAIN2_2  | 2-3              | U2 G2 = GND                                                                |
-| GAIN2_2  | Open*            | U2 G2 is not driven                                                        |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| SHDN_2 | 1-2* | Normal operation; U2 SHDN = DVDD (external logic-high) |
+| SHDN_2 | Open | Shutdown; U2 SHDN = GND |
+| TEMP_2 | Open* | Thermal foldback enabled; U2 TEMPLOCK = unconnected |
+| TEMP_2 | 1-2 | Thermal foldback disabled; U2 TEMPLOCK = GND |
+| MONO_2 | Open* | Stereo mode; U2 MONO is pulled to GND by R202 |
+| MONO_2 | 1-2 | Mono mode; U2 MONO is pulled to VS2 |
+| LIM_2 | 1-2* | Limiter disabled; U2 LIM_TH = VS2 |
+| LIM_2 | 2-3 | Limiter enabled in PVDD track- ing; U2 LIM_TH = GND |
+| LIM_2 | Open | Limiter programmable mode; U2 LIM_TH is determined by R203, R204, and R205 |
+| JU204 | 1-2* | Single-ended input mode; U2 INL- = GND |
+| JU204 | Open | Differential input mode; U2 INL- is not connected to GND |
+| JU205 | 1-2* | Single-ended input mode; U2 INR- = GND |
+| JU205 | Open | Differential input mode; U2 INR- is not connected to GND |
+| GAIN1_2 | 1-2 | U2 G1 = VS2 |
+| GAIN1_2 | 2-3* | U2 G1 = GND |
+| GAIN1_2 | Open | U2 G1 is not driven |
+| GAIN2_2 | 1-2 | U2 G2 = VS2 |
+| GAIN2_2 | 2-3 | U2 G2 = GND |
+| GAIN2_2 | Open* | U2 G2 is not driven |
 
 * Default position.
 
@@ -261,25 +261,25 @@ Table 3. Recommended EMI Filter Components for 8 I Loads
 
 Note: 3A current-rating ferrite beads are recommended for 4 I load drive.
 
-| DESIGNATION   | DESCRIPTION                                                                                |
-|---------------|--------------------------------------------------------------------------------------------|
-| R111-R114     | 600 I at 100MHz, 150m I DCR, 2A ferrite beads (0805) Würth Elektronik 742792040            |
-| C111-C114     | 330pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H331K or TDK C1608X7R1H331K |
+| DESIGNATION | DESCRIPTION |
+| - | - |
+| R111-R114 | 600 I at 100MHz, 150m I DCR, 2A ferrite beads (0805) Würth Elektronik 742792040 |
+| C111-C114 | 330pF Q 10%, 50V X7R ceramic capacitors (0603) Murata GRM188R71H331K or TDK C1608X7R1H331K |
 
 Table 4. Gain Jumper Descriptions*
 
-| SHUNT POSITION   | SHUNT POSITION   | GAIN (dB)   |
-|------------------|------------------|-------------|
-| GAIN1_1, GAIN1_2 | GAIN2_1, GAIN2_2 | GAIN (dB)   |
-| 2-3              |                  | 9.0         |
-| Open             | 2-3              | 13.0        |
-| 1-2              |                  | 16.7        |
-| 2-3              |                  | 20.1        |
-| Open             | Open             | 23.3        |
-| 1-2              |                  | 26.4        |
-| 2-3              |                  | 29.8        |
-| Open             | 1-2              | 32.9        |
-| 1-2              |                  | Reserved    |
+| SHUNT POSITION | SHUNT POSITION | GAIN (dB) |
+| - | - | - |
+| GAIN1_1, GAIN1_2 | GAIN2_1, GAIN2_2 | GAIN (dB) |
+| 2-3 |  | 9.0 |
+| Open | 2-3 | 13.0 |
+| 1-2 |  | 16.7 |
+| 2-3 |  | 20.1 |
+| Open | Open | 23.3 |
+| 1-2 |  | 26.4 |
+| 2-3 |  | 29.8 |
+| Open | 1-2 | 32.9 |
+| 1-2 |  | Reserved |
 
 *GAIN1\_1 and GAIN2\_1 set the gain for U1. GAIN1\_2 and GAIN2\_2 set the gain for U2.
 
@@ -339,9 +339,9 @@ Figure 4. MAX98400A EV Kit PCB Layout-Solder Side
 
 ## MAX98400A Evaluation Kit
 
-|    |                 | Revision History   |
-|----|-----------------|--------------------|
-|  0 | Initial release | -                  |
+|  |  | Revision History |
+| - | - | - |
+| 0 | Initial release | - |
 
 Maxim cannot assume responsibility for use of any circuitry other than circuitry entirely embodied in a Maxim product. No circuit patent licenses are implied. Maxim reserves the right to change the circuitry and specifications without notice at any time.
 

@@ -5,25 +5,25 @@ The MAX9586 evaluation kit (EV kit) is an assembled and tested PCB that demonstr
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                               |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------|
-| C1            |     1 | 10µF ±20%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K                                        |
-| C2, C3        |     2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104KT or equivalent |
-| C4            |     0 | Not installed, aluminum electrolytic capacitor (6.3mm x 6.0mm)                                            |
-| INPUT, OUTPUT |     2 | 75 Ω BNC PCB-mount jack connectors                                                                        |
-| JU1           |     1 | 3-pin header                                                                                              |
-| R1, R2        |     2 | 75 Ω ±1% resistors (0603)                                                                                 |
-| R3            |     1 | 0 Ω ± 5% resistor (0603)                                                                                  |
-| U1            |     1 | MAX9586AZK+ (5-pin Thin SOT23) Top Mark: ADSH                                                             |
-| -             |     1 | PCB: MAX9586 Evaluation Kit+                                                                              |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 10µF ±20%, 6.3V X7R ceramic capacitor (0805) Murata GRM21BR70J106K |
+| C2, C3 | 2 | 0.1µF ±10%, 16V X7R ceramic capacitors (0603) Taiyo Yuden EMK107BJ104KA TDK C1608X7R1C104KT or equivalent |
+| C4 | 0 | Not installed, aluminum electrolytic capacitor (6.3mm x 6.0mm) |
+| INPUT, OUTPUT | 2 | 75 Ω BNC PCB-mount jack connectors |
+| JU1 | 1 | 3-pin header |
+| R1, R2 | 2 | 75 Ω ±1% resistors (0603) |
+| R3 | 1 | 0 Ω ± 5% resistor (0603) |
+| U1 | 1 | MAX9586AZK+ (5-pin Thin SOT23) Top Mark: ADSH |
+| - | 1 | PCB: MAX9586 Evaluation Kit+ |
 
 ## Component Suppliers
 
-| SUPPLIER              | PHONE        | WEBSITE               |
-|-----------------------|--------------|-----------------------|
-| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com        |
-| Taiyo Yuden           | 800-348-2496 | www.t-yuden.com       |
-| TDK Corp.             | 847-803-6100 | www.component.tdk.com |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Murata Mfg. Co., Ltd. | 770-436-1300 | www.murata.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX9586 when contacting these component suppliers.
 
@@ -38,8 +38,8 @@ Note: Indicate that you are using the MAX9586 when contacting these component su
 
 ## Ordering Information
 
-| PART          | TEMP RANGE    | IC PACKAGE   |
-|---------------|---------------|--------------|
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
 | MAX9586EVKIT+ | 0°C to +70°C* | 5 Thin SOT23 |
 
 ## Quick Start
@@ -86,10 +86,10 @@ Figure 1.  MAX9586 EV Kit Schematic
 
 ## Table 1. JU1 Functions ( SHDN )
 
-| SHUNT POSITION   | SHDN PIN       | EV KIT OUTPUT   |
-|------------------|----------------|-----------------|
-| 1-2*             | Connect to VDD | Enabled         |
-| 2-3              | Connect to GND | Disabled        |
+| SHUNT POSITION | SHDN PIN | EV KIT OUTPUT |
+| - | - | - |
+| 1-2* | Connect to VDD | Enabled |
+| 2-3 | Connect to GND | Disabled |
 
 Figure 2. MAX9586 EV Kit Component Placement GuideComponent Side
 

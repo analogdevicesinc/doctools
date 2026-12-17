@@ -11,12 +11,12 @@ The  MAX31888  EV  kit  contains  an  on-board  DS2484 I 2 C  to 1-Wire converte
 
 ## MAX31888 EV Kit Files
 
-| FILE                                   | DESCRIPTION             |
-|----------------------------------------|-------------------------|
-| MAX31888_uDFN_ EVKIT _A_SCHEMATI C     | EVKIT SCHEMATIC         |
-| MAX31888_uDFN_ EVKIT _A _MARKETING_PCB | EVKIT PCB LAYOUT        |
-| BUILD_BOM_ MAX31888_uDFN_ EVKIT _A     | EVKIT BILL OF MATERIALS |
-| MAX31888_uDFN_ EVKIT _A_ODB            | EVKIT ODB               |
+| FILE | DESCRIPTION |
+| - | - |
+| MAX31888_uDFN_ EVKIT _A_SCHEMATI C | EVKIT SCHEMATIC |
+| MAX31888_uDFN_ EVKIT _A _MARKETING_PCB | EVKIT PCB LAYOUT |
+| BUILD_BOM_ MAX31888_uDFN_ EVKIT _A | EVKIT BILL OF MATERIALS |
+| MAX31888_uDFN_ EVKIT _A_ODB | EVKIT ODB |
 
 Note: EVKIT design files are attached at the end of this document.
 
@@ -104,10 +104,10 @@ The Temp  Ready status  bit  displays  green  when  the Read button is clicked a
 
 ## Table 1. Jumper Descriptions
 
-| JUMPER   | SHUNT POSITION   | DESCRIPTION                          |
-|----------|------------------|--------------------------------------|
-| J1       | 1-2*             | Connects VCC (onboard power supply)  |
-| J1       | 2-3              | Connects VPU (external power supply) |
+| JUMPER | SHUNT POSITION | DESCRIPTION |
+| - | - | - |
+| J1 | 1-2* | Connects VCC (onboard power supply) |
+| J1 | 2-3 | Connects VPU (external power supply) |
 
 * Default position.
 
@@ -141,20 +141,20 @@ Evaluates: MAX31888
 
 ## Component Suppliers
 
-| SUPPLIER                 | PHONE             | WEBSITE                              |
-|--------------------------|-------------------|--------------------------------------|
-| KEYSTONE                 | (516) 328-7500    | https://www.keyelco.com/             |
-| WURTH ELECTRONICS INC    | +1 877 6902207    | https://www.we-ics.com               |
-| TDK                      | +81 3 67 78 10 00 | https://www.tdk-electronics.tdk.com/ |
-| KEMET                    | +91-95131-45888   | https://www.kemet.com/en/us.html     |
-| AVX                      | +1 (864) 967-2150 | https://www.avx.com/                 |
-| LITE-ON ELECTRONICS INC. | 0515-83368598     | https://www.liteon.com/en-us         |
-| SAMTEC                   | 1-800-726-8329    | https://www.samtec.com/              |
-| VISHAY                   | 1-800-344-4539    | https://www.vishay.com/              |
-| PANASONIC                | 0571-87257895     | https://panasonic.cn/                |
-| BOURNS                   | +1 951-781-5500   | https://www.bourns.com/              |
-| YAGEO                    | +886 2 6629 9999  | https://www.yageo.com/en/Home        |
-| ANALOG DEVICES           | 408-601-1000      | https://www.analog.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| KEYSTONE | (516) 328-7500 | https://www.keyelco.com/ |
+| WURTH ELECTRONICS INC | +1 877 6902207 | https://www.we-ics.com |
+| TDK | +81 3 67 78 10 00 | https://www.tdk-electronics.tdk.com/ |
+| KEMET | +91-95131-45888 | https://www.kemet.com/en/us.html |
+| AVX | +1 (864) 967-2150 | https://www.avx.com/ |
+| LITE-ON ELECTRONICS INC. | 0515-83368598 | https://www.liteon.com/en-us |
+| SAMTEC | 1-800-726-8329 | https://www.samtec.com/ |
+| VISHAY | 1-800-344-4539 | https://www.vishay.com/ |
+| PANASONIC | 0571-87257895 | https://panasonic.cn/ |
+| BOURNS | +1 951-781-5500 | https://www.bourns.com/ |
+| YAGEO | +886 2 6629 9999 | https://www.yageo.com/en/Home |
+| ANALOG DEVICES | 408-601-1000 | https://www.analog.com |
 
 Note:
 
@@ -162,11 +162,11 @@ Indicate that you are using the MAX31888 when contacting these component supplie
 
 ## Ordering Information
 
-| PART           | TYPE                              |
-|----------------|-----------------------------------|
+| PART | TYPE |
+| - | - |
 | MAX31888EVSYS# | EV System (EV Kit + Master Board) |
-| MAX31888EVKIT# | EV Kit                            |
-| USB2PMB2#      | Master Board                      |
+| MAX31888EVKIT# | EV Kit |
+| USB2PMB2# | Master Board |
 
 # Denotes RoHS compliant.
 
@@ -176,24 +176,24 @@ Evaluates: MAX31888
 
 ## MAX31888 EV Kit Bill of Materials
 
-| ITEM   |   QTY | REF DES           | MAXINV                | MFG PART #                                                                                           | MANUFACTURER                                    | VALUE             | DESCRIPTION                                                                                                                                                                       | STATUS             | EST_PRICE   | COMMENTS   |
-|--------|-------|-------------------|-----------------------|------------------------------------------------------------------------------------------------------|-------------------------------------------------|-------------------|-----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------|-------------|------------|
-| 1      |     2 | C1, C2            | 20-000U1-03           | 885012206071; C1608X7R1E104K080AA; C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K; 06033C104KAT2A | WURTH ELECTRONICS INC;TDK; KEMET;MURATA;TDK;AVX | 0.1UF             | CAP; SMT (0603); 0.1UF; 10%; 25V; X7R; CERAMIC                                                                                                                                    | ACTIVE             | $0.03       |            |
-| 2      |     4 | DQ, SCL, SDA, VPU | 02-TPCOMP5007-00      | 5007                                                                                                 | KEYSTONE                                        | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST | ACTIVE             | $1.56       |            |
-| 3      |     2 | GND, GND1         | 02-TPCOMP5006-00      | 5006                                                                                                 | KEYSTONE                                        | N/A               | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST | ACTIVE             | $0.46       |            |
-| 4      |     1 | J1                | 01-TSW10608SDRA12P-17 | TSW-106-08-S-D-RA                                                                                    | SAMTEC                                          | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; THIS PART IS DEDICATED FOR PMOD PERIPHERAL BOARD                                                                        | EVKIT-NOT FOR TEST | $3.23       |            |
-| 6      |     3 | R1-R2             | 80-004K7-19           | CRCW06034K70FK                                                                                       | VISHAY DALE                                     | 4.7K              | RES; SMT (0603); 4.7K; 1%; +/-100PPM/DEGC; 0.1000W                                                                                                                                | TEMPLATE           | $0.02       |            |
-| 7      |     4 | SPACER1-SPACER4   | 02-SOM35016H-00       | 9032                                                                                                 | KEYSTONE                                        |                   | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON                                                                                                    | EVKIT-NOT FOR TEST | $0.98       |            |
-| 8      |     1 | U1                | 10-DS2484R-U          | DS2484R+                                                                                             | MAXIM                                           | DS2484R+          | IC; INFC; SINGLE-CHANNEL 1-WIRE MASTER WITH ADJUSTABLE TIMING AND SLEEP MODE; SOT23-6                                                                                             | ACTIVE             | $0.66       |            |
-| 9      |     1 | U2                | 00-SAMPLE-01          | MAX31888                                                                                             | MAXIM                                           | MAX31888          | EVKIT PART - IC; PACKAGE OUTLINE DRAWING: 21-100397; PACKAGE LAND PATTERN: 90-100138; PACKAGE CODE: L622-2; UDFN6                                                                 | EVKIT-CUSTOM       | $0.00       |            |
-| 11     |     1 |                   | USB2PMB2              |                                                                                                      |                                                 |                   | Adapter Board for the Munich                                                                                                                                                      |                    | $6.94       |            |
-| TOTAL  |    20 |                   |                       |                                                                                                      |                                                 |                   |                                                                                                                                                                                   |                    |             |            |
+| ITEM | QTY | REF DES | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | STATUS | EST_PRICE | COMMENTS |
+| - | - | - | - | - | - | - | - | - | - | - |
+| 1 | 2 | C1, C2 | 20-000U1-03 | 885012206071; C1608X7R1E104K080AA; C0603C104K3RAC; GRM188R71E104KA01; C1608X7R1E104K; 06033C104KAT2A | WURTH ELECTRONICS INC;TDK; KEMET;MURATA;TDK;AVX | 0.1UF | CAP; SMT (0603); 0.1UF; 10%; 25V; X7R; CERAMIC | ACTIVE | $0.03 |  |
+| 2 | 4 | DQ, SCL, SDA, VPU | 02-TPCOMP5007-00 | 5007 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; WHITE; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST | ACTIVE | $1.56 |  |
+| 3 | 2 | GND, GND1 | 02-TPCOMP5006-00 | 5006 | KEYSTONE | N/A | TEST POINT; PIN DIA=0.125IN; TOTAL LENGTH=0.35IN; BOARD HOLE=0.063IN; BLACK; PHOSPHOR BRONZE WIRE SILVER PLATE FINISH; RECOMMENDED FOR BOARD THICKNESS=0.062IN; NOT FOR COLD TEST | ACTIVE | $0.46 |  |
+| 4 | 1 | J1 | 01-TSW10608SDRA12P-17 | TSW-106-08-S-D-RA | SAMTEC | TSW-106-08-S-D-RA | CONNECTOR; THROUGH HOLE; DOUBLE ROW; RIGHT ANGLE; 12PINS; THIS PART IS DEDICATED FOR PMOD PERIPHERAL BOARD | EVKIT-NOT FOR TEST | $3.23 |  |
+| 6 | 3 | R1-R2 | 80-004K7-19 | CRCW06034K70FK | VISHAY DALE | 4.7K | RES; SMT (0603); 4.7K; 1%; +/-100PPM/DEGC; 0.1000W | TEMPLATE | $0.02 |  |
+| 7 | 4 | SPACER1-SPACER4 | 02-SOM35016H-00 | 9032 | KEYSTONE |  | 9032 MACHINE FABRICATED; ROUND-THRU HOLE SPACER; NO THREAD; M3.5; 5/8IN; NYLON | EVKIT-NOT FOR TEST | $0.98 |  |
+| 8 | 1 | U1 | 10-DS2484R-U | DS2484R+ | MAXIM | DS2484R+ | IC; INFC; SINGLE-CHANNEL 1-WIRE MASTER WITH ADJUSTABLE TIMING AND SLEEP MODE; SOT23-6 | ACTIVE | $0.66 |  |
+| 9 | 1 | U2 | 00-SAMPLE-01 | MAX31888 | MAXIM | MAX31888 | EVKIT PART - IC; PACKAGE OUTLINE DRAWING: 21-100397; PACKAGE LAND PATTERN: 90-100138; PACKAGE CODE: L622-2; UDFN6 | EVKIT-CUSTOM | $0.00 |  |
+| 11 | 1 |  | USB2PMB2 |  |  |  | Adapter Board for the Munich |  | $6.94 |  |
+| TOTAL | 20 |  |  |  |  |  |  |  |  |  |
 
-| PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB)   |
-|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|---------------------------------------------------------------------------------------------|
-| ITEM                                                                                        | QTY                                                                                         | REF DES                                                                                     | MAXINV                                                                                      | MFG PART #                                                                                  | MANUFACTURER                                                                                | VALUE                                                                                       | DESCRIPTION                                                                                 | STATUS                                                                                      | EST_PRICE                                                                                   | COMMENTS                                                                                    |
-| TOTAL                                                                                       | 0                                                                                           |                                                                                             |                                                                                             |                                                                                             |                                                                                             |                                                                                             |                                                                                             |                                                                                             | $0.00                                                                                       |                                                                                             |
-| TOTAL                                                                                       | 20                                                                                          |                                                                                             |                                                                                             |                                                                                             |                                                                                             |                                                                                             |                                                                                             |                                                                                             | $7.60                                                                                       |                                                                                             |
+| PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) | PACKOUT (These are purchased parts but not assembled on PCB and will be shipped with PCB) |
+| - | - | - | - | - | - | - | - | - | - | - |
+| ITEM | QTY | REF DES | MAXINV | MFG PART # | MANUFACTURER | VALUE | DESCRIPTION | STATUS | EST_PRICE | COMMENTS |
+| TOTAL | 0 |  |  |  |  |  |  |  | $0.00 |  |
+| TOTAL | 20 |  |  |  |  |  |  |  | $7.60 |  |
 
 Evaluates: MAX31888
 
@@ -231,11 +231,11 @@ MAX31888 EV Kit-Bottom
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                          | PAGES CHANGED   |
-|-------------------|-----------------|------------------------------------------------------|-----------------|
-|                 0 | 11/21           | Release for Market Intro                             | -               |
-|                 1 | 4/24            | Added Note and updated Quick Start section.          | 1, 2            |
-|                 2 | 2/26            | Updated Bill of Materials, Schematic, and PCB layout | 5-7             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 11/21 | Release for Market Intro | - |
+| 1 | 4/24 | Added Note and updated Quick Start section. | 1, 2 |
+| 2 | 2/26 | Updated Bill of Materials, Schematic, and PCB layout | 5-7 |
 
 <!-- image -->
 

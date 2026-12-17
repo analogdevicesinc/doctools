@@ -31,16 +31,16 @@ AC Adapter Current/Battery Discharge Current AC Adapter Presence
 
 ## Ordering Information
 
-| PART           | TYPE   |
-|----------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX17435EVKIT+ | EV Kit |
 
 ## Component List
 
-| DESIGNATION                     |   QTY | DESCRIPTION                                                                                  |
-|---------------------------------|-------|----------------------------------------------------------------------------------------------|
-| ADAPTER, BATT, PGND (x3), SYSLD |     6 | Uninsulated banana jack panel- mount connectors                                              |
-| C1, C3-C10, C17, C32, C33       |    12 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| ADAPTER, BATT, PGND (x3), SYSLD | 6 | Uninsulated banana jack panel- mount connectors |
+| C1, C3-C10, C17, C32, C33 | 12 | 0.1 F F Q 10%, 16V X7R ceramic capacitors (0603) Murata GRM188R71C104K or TDK C1608X7R1C104K |
 
 SMBus is a trademark of Intel Corp.
 
@@ -48,62 +48,62 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                  |
-|---------------|-------|----------------------------------------------------------------------------------------------|
-| C2, C13, C15  |     3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M |
-| C11, C12      |     2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C2, C13, C15 | 3 | 10 F F Q 20%, 6.3V X5R ceramic capacitors (0805) Murata GRM21BR60J106M or TDK C2012X5R0J106M |
+| C11, C12 | 2 | 10pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H100J or TDK C1608C0G1H100J |
 
 ## MAX17435 Evaluation Kit
 
 ## Component List (continued)
 
-| DESIGNATION                       |   QTY | DESCRIPTION                                                                                     |
-|-----------------------------------|-------|-------------------------------------------------------------------------------------------------|
-| C14, C16, C22, C28, C29, C30, C37 |     7 | 1 F F Q 10%, 35V X5R ceramic capacitors (0603) Taiyo Yuden GMK107BJ105KA                        |
-| C18, C19                          |     2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J        |
-| C20                               |     1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K      |
-| C21                               |     0 | Not installed, ceramic capacitor (0805)                                                         |
-| C23, C27                          |     0 | Not installed, ceramic capacitors (1210)                                                        |
-| C24, C25                          |     2 | 4.7 F F Q 20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E475MA88 or TDK C3216X5R1E475M |
-| C26                               |     1 | 10 F F Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K                            |
-| C31                               |     1 | 0.015 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H153K                         |
-| C34                               |     1 | 0.01 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E103K or TDK C1608X7R1E103K    |
-| C35                               |     1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K TDK C1608X7R1H102K         |
-| C36                               |     0 | Not installed, ceramic capacitor (0603)                                                         |
-| D1                                |     1 | Green LED (0603)                                                                                |
-| D2                                |     1 | 80V, 250mA switching diode (SOD523) Diodes Inc. IN4148WT                                        |
-| JU1, JU2, JU3                     |     3 | 2-pin headers                                                                                   |
-| JU4, JU5                          |     2 | 3-pin headers                                                                                   |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C14, C16, C22, C28, C29, C30, C37 | 7 | 1 F F Q 10%, 35V X5R ceramic capacitors (0603) Taiyo Yuden GMK107BJ105KA |
+| C18, C19 | 2 | 22pF Q 5%, 50V C0G ceramic capacitors (0603) Murata GRM1885C1H220J or TDK C1608C0G1H220J |
+| C20 | 1 | 3300pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H332K or TDK C1608X7R1H332K |
+| C21 | 0 | Not installed, ceramic capacitor (0805) |
+| C23, C27 | 0 | Not installed, ceramic capacitors (1210) |
+| C24, C25 | 2 | 4.7 F F Q 20%, 25V X5R ceramic capacitors (1206) Murata GRM31CR61E475MA88 or TDK C3216X5R1E475M |
+| C26 | 1 | 10 F F Q 10%, 25V X5R ceramic capacitor (1206) Murata GRM31CR61E106K |
+| C31 | 1 | 0.015 F F Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H153K |
+| C34 | 1 | 0.01 F F Q 10%, 25V X7R ceramic capacitor (0603) Murata GRM188R71E103K or TDK C1608X7R1E103K |
+| C35 | 1 | 1000pF Q 10%, 50V X7R ceramic capacitor (0603) Murata GRM188R71H102K TDK C1608X7R1H102K |
+| C36 | 0 | Not installed, ceramic capacitor (0603) |
+| D1 | 1 | Green LED (0603) |
+| D2 | 1 | 80V, 250mA switching diode (SOD523) Diodes Inc. IN4148WT |
+| JU1, JU2, JU3 | 3 | 2-pin headers |
+| JU4, JU5 | 2 | 3-pin headers |
 
-| DESIGNATION                          |   QTY | DESCRIPTION                                                                                  |
-|--------------------------------------|-------|----------------------------------------------------------------------------------------------|
-| L1                                   |     1 | 3.2µH, 12.8A inductor Sumida CEP125NP-3R2M                                                   |
-| N1, N2                               |     2 | 30V, 13A n-channel MOSFETs (8 SO) Fairchild FDS6670A                                         |
-| N3                                   |     1 | 30V, 8.5A n-channel MOSFET (8 SO) Fairchild FDS8884                                          |
-| N4                                   |     1 | 30V, 10A n-channel MOSFET with Schottky (8 SO) Fairchild FDS6690AS                           |
-| N5                                   |     1 | 60V, 115mA n-channel MOSFET (SOT23) Diodes Inc. 2N7002-7-F (Top Mark: 702)                   |
-| P1                                   |     1 | 30V, 8.8A p-channel MOSFET (8 SO) Fairchild FDS4435_NL                                       |
-| R1, R8, R11, R19, R20, R27, R28, R29 |     0 | Not installed, resistors (0603) R1, R8, R27 are PCB shorts; R11, R19, R20, R28, R29 are open |
-| R2                                   |     1 | 220 I Q 5% resistor (0603)                                                                   |
-| R3, R15, R26                         |     3 | 10k I Q 5% resistors (0603)                                                                  |
-| R4                                   |     1 | 2.2k I Q 5% resistor (0603)                                                                  |
-| R5                                   |     1 | 1.5k I Q 5% resistor (0603)                                                                  |
-| R6, R7                               |     2 | 27 I Q 5% resistors (0603)                                                                   |
-| R9, R10                              |     2 | 4.7k I Q 5% resistors (0603)                                                                 |
-| R12                                  |     1 | 150k I Q 5% resistor (0603)                                                                  |
-| R13                                  |     1 | 102k I Q 1% resistor (0603)                                                                  |
-| R14, R21                             |     2 | 10k I Q 1% resistors (0603)                                                                  |
-| R16                                  |     1 | 10m IQ 1%, 2Wsense resistor (2512) IRC LRC-LRF-2512LF-01-R010-F                              |
-| R17                                  |     1 | 10m IQ 1%, 1Wsense resistor (2010) IRC LRC-LRF-2010LF-01-R010-F                              |
-| R18, R31, R33, R34                   |     4 | 10 I Q 5% resistors (0603)                                                                   |
-| R22                                  |     1 | 0 I Q 5% resistor (0603)                                                                     |
-| R23                                  |     1 | 49.9k I Q 1% resistor (0603)                                                                 |
-| R24                                  |     1 | 7.15k I Q 1% resistor (0603)                                                                 |
-| R25                                  |     1 | 10.2k I Q 1% resistor (0603)                                                                 |
-| R30                                  |     1 | 1k I Q 1% resistor (0603)                                                                    |
-| R32                                  |     1 | 5.1 I Q 5% resistor (0603)                                                                   |
-| TP1-TP5                              |     5 | Test points, red                                                                             |
-| USB                                  |     1 | USB type-B right-angle female receptacle                                                     |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| L1 | 1 | 3.2µH, 12.8A inductor Sumida CEP125NP-3R2M |
+| N1, N2 | 2 | 30V, 13A n-channel MOSFETs (8 SO) Fairchild FDS6670A |
+| N3 | 1 | 30V, 8.5A n-channel MOSFET (8 SO) Fairchild FDS8884 |
+| N4 | 1 | 30V, 10A n-channel MOSFET with Schottky (8 SO) Fairchild FDS6690AS |
+| N5 | 1 | 60V, 115mA n-channel MOSFET (SOT23) Diodes Inc. 2N7002-7-F (Top Mark: 702) |
+| P1 | 1 | 30V, 8.8A p-channel MOSFET (8 SO) Fairchild FDS4435_NL |
+| R1, R8, R11, R19, R20, R27, R28, R29 | 0 | Not installed, resistors (0603) R1, R8, R27 are PCB shorts; R11, R19, R20, R28, R29 are open |
+| R2 | 1 | 220 I Q 5% resistor (0603) |
+| R3, R15, R26 | 3 | 10k I Q 5% resistors (0603) |
+| R4 | 1 | 2.2k I Q 5% resistor (0603) |
+| R5 | 1 | 1.5k I Q 5% resistor (0603) |
+| R6, R7 | 2 | 27 I Q 5% resistors (0603) |
+| R9, R10 | 2 | 4.7k I Q 5% resistors (0603) |
+| R12 | 1 | 150k I Q 5% resistor (0603) |
+| R13 | 1 | 102k I Q 1% resistor (0603) |
+| R14, R21 | 2 | 10k I Q 1% resistors (0603) |
+| R16 | 1 | 10m IQ 1%, 2Wsense resistor (2512) IRC LRC-LRF-2512LF-01-R010-F |
+| R17 | 1 | 10m IQ 1%, 1Wsense resistor (2010) IRC LRC-LRF-2010LF-01-R010-F |
+| R18, R31, R33, R34 | 4 | 10 I Q 5% resistors (0603) |
+| R22 | 1 | 0 I Q 5% resistor (0603) |
+| R23 | 1 | 49.9k I Q 1% resistor (0603) |
+| R24 | 1 | 7.15k I Q 1% resistor (0603) |
+| R25 | 1 | 10.2k I Q 1% resistor (0603) |
+| R30 | 1 | 1k I Q 1% resistor (0603) |
+| R32 | 1 | 5.1 I Q 5% resistor (0603) |
+| TP1-TP5 | 5 | Test points, red |
+| USB | 1 | USB type-B right-angle female receptacle |
 
 2      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -115,46 +115,46 @@ Windows, Windows XP, and Windows Vista are registered trademarks of Microsoft Co
 
 * EP = Exposed pad.
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                   |
-|---------------|-------|---------------------------------------------------------------|
-| U1            |     1 | Battery charger with SMBus (24 TQFN-EP*) Maxim MAX17435ETG+   |
-| U2            |     1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+       |
-| U3            |     1 | 93C46 type 3-wire EEPROM (8 SO)                               |
-| U4            |     1 | UART-to-USB converter (32 TQFP)                               |
-| U5            |     1 | 3.3V regulator (5 SOT23) Maxim MAX8888EZK33+ (Top Mark: ADQC) |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U1 | 1 | Battery charger with SMBus (24 TQFN-EP*) Maxim MAX17435ETG+ |
+| U2 | 1 | 32-bit microcontroller (68 QFN-EP*) Maxim MAXQ2000-RAX+ |
+| U3 | 1 | 93C46 type 3-wire EEPROM (8 SO) |
+| U4 | 1 | UART-to-USB converter (32 TQFP) |
+| U5 | 1 | 3.3V regulator (5 SOT23) Maxim MAX8888EZK33+ (Top Mark: ADQC) |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                 |
-|---------------|-------|-------------------------------------------------------------|
-| U6            |     1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
-| Y1            |     1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0          |
-| Y2            |     1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0           |
-| -             |     5 | Shunts                                                      |
-| -             |     1 | PCB: MAX17435 EVALUATION KIT+                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| U6 | 1 | 2.5V regulator (5 SC70) Maxim MAX8511EXK25+ (Top Mark: ADV) |
+| Y1 | 1 | 16MHz crystal Hong Kong X'tals SSM16000N1HK188F0-0 |
+| Y2 | 1 | 6MHz crystal Hong Kong X'tals SSL60000N1HK188F0-0 |
+| - | 5 | Shunts |
+| - | 1 | PCB: MAX17435 EVALUATION KIT+ |
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Diodes Incorporated                    | 805-446-4800 | www.diodes.com              |
-| Fairchild Semiconductor                | 888-522-5372 | www.fairchildsemi.com       |
-| Hong Kong X'tals Ltd.                  | 852-35112388 | www.hongkongcrystal.com     |
-| IRC, Inc.                              | 361-992-7900 | www.irctt.com               |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Diodes Incorporated | 805-446-4800 | www.diodes.com |
+| Fairchild Semiconductor | 888-522-5372 | www.fairchildsemi.com |
+| Hong Kong X'tals Ltd. | 852-35112388 | www.hongkongcrystal.com |
+| IRC, Inc. | 361-992-7900 | www.irctt.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Sumida Corp.                           | 847-545-6700 | www.sumida.com              |
-| Taiyo Yuden                            | 800-348-2496 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
+| Sumida Corp. | 847-545-6700 | www.sumida.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
 
 Note: Indicate that you are using the MAX17435 when contacting these component suppliers.
 
 ## MAX17435 EV Kit Files
 
-| FILE                | DESCRIPTION                               |
-|---------------------|-------------------------------------------|
-| INSTALL.EXE         | Installs the EV Kit files on the computer |
-| MAX17435.EXE        | Application program                       |
-| FTD2XX.INF          | USB driver file                           |
-| UNINST.INI          | Uninstalls the EV Kit software            |
-| USB_Driver_Help.PDF | USB driver installation help file         |
+| FILE | DESCRIPTION |
+| - | - |
+| INSTALL.EXE | Installs the EV Kit files on the computer |
+| MAX17435.EXE | Application program |
+| FTD2XX.INF | USB driver file |
+| UNINST.INI | Uninstalls the EV Kit software |
+| USB_Driver_Help.PDF | USB driver installation help file |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_    3
 
@@ -195,15 +195,15 @@ when  installing  the  USB  driver  for  the  first  time. If  a  window  is  no
 - 15)  Verify the following:
 - 16)  The  MAX17435  EV  kit  is  now  ready  for  additional testing.
 
-| PARAMETER   |   MEASURED OUTPUT (V) |
-|-------------|-----------------------|
-| BATT        |                     0 |
-| SYSLD       |                    20 |
-| ACOK        |                     0 |
-| LDO         |                   5.4 |
-| EN          |                   5.4 |
-| ADAPTLIM    |                   5.4 |
-| VAA         |                   4.1 |
+| PARAMETER | MEASURED OUTPUT (V) |
+| - | - |
+| BATT | 0 |
+| SYSLD | 20 |
+| ACOK | 0 |
+| LDO | 5.4 |
+| EN | 5.4 |
+| ADAPTLIM | 5.4 |
+| VAA | 4.1 |
 
 See the Detailed Description of Software section for more information on the software features.
 
@@ -376,19 +376,19 @@ Jumpers JU1 and JU2 select the SMBus serial-interface signal-control sources for
 
 Table 1. JU1 (SCL), JU2 (SDA) Jumper Functions
 
-| SHUNT POSITION   | MAX17435 SMBus INTERFACE CONTROL SIGNALS CONNECTED TO   | MAX17435 SMBus INTERFACE SIGNALS CONTROLLED BY   |
-|------------------|---------------------------------------------------------|--------------------------------------------------|
-| Installed*       | USB interface circuit                                   | USB interface circuit and EV kit software        |
-| Not installed    | PCB pads                                                | User-supplied external SMBus interface signals   |
+| SHUNT POSITION | MAX17435 SMBus INTERFACE CONTROL SIGNALS CONNECTED TO | MAX17435 SMBus INTERFACE SIGNALS CONTROLLED BY |
+| - | - | - |
+| Installed* | USB interface circuit | USB interface circuit and EV kit software |
+| Not installed | PCB pads | User-supplied external SMBus interface signals |
 
 * Default position.
 
 ## Table 2. JU3 (EN) Jumper Function
 
-| SHUNT POSITION   | MAX17435 EN PIN CONNECTED TO   | EV KIT FUNCTION    |
-|------------------|--------------------------------|--------------------|
-| Installed*       | 5.4V (through resistor R26)    | EV kit enabled     |
-| Not installed    | Not connected                  | Shutdown initiated |
+| SHUNT POSITION | MAX17435 EN PIN CONNECTED TO | EV KIT FUNCTION |
+| - | - | - |
+| Installed* | 5.4V (through resistor R26) | EV kit enabled |
+| Not installed | Not connected | Shutdown initiated |
 
 ## Enable
 
@@ -404,19 +404,19 @@ The EV kit  circuit  features  jumper  JU5  that  selects  the charger  bias  su
 
 Table 3. JU4 (ITHR) Jumper Function
 
-| SHUNT POSITION   | MAX17435 ITHR PIN CONNECTED TO                      | ADAPTER CURRENT LIMIT SET TO   |
-|------------------|-----------------------------------------------------|--------------------------------|
-| 1-2              | 0.9V (LDO through dividing resistors R23 and R25)   | 4.5A                           |
-| 2-3*             | 0.675V (LDO through dividing resistors R23 and R24) | 3.4A                           |
-| Not installed    | 5.4V (LDO through pullup resistor R23)              | 7A (max)                       |
+| SHUNT POSITION | MAX17435 ITHR PIN CONNECTED TO | ADAPTER CURRENT LIMIT SET TO |
+| - | - | - |
+| 1-2 | 0.9V (LDO through dividing resistors R23 and R25) | 4.5A |
+| 2-3* | 0.675V (LDO through dividing resistors R23 and R24) | 3.4A |
+| Not installed | 5.4V (LDO through pullup resistor R23) | 7A (max) |
 
 Table 4. JU5 (DCIN) Jumper Function
 
-| SHUNT POSITION   | MAX17435 DCIN PIN CONNECTED TO         | CHARGER BIAS SUPPLY INPUT                                               |
-|------------------|----------------------------------------|-------------------------------------------------------------------------|
-| 1-2              | ADAPTER PCB pad (through resistor R27) | Powered from the adapter, or shutdown if the adapter is removed         |
-| 2-3*             | Midpoint of transistors N1 and N2      | Powered from the adapter, or from the battery if the adapter is removed |
-| Not installed    | Not connected                          | Not powered (shut down)                                                 |
+| SHUNT POSITION | MAX17435 DCIN PIN CONNECTED TO | CHARGER BIAS SUPPLY INPUT |
+| - | - | - |
+| 1-2 | ADAPTER PCB pad (through resistor R27) | Powered from the adapter, or shutdown if the adapter is removed |
+| 2-3* | Midpoint of transistors N1 and N2 | Powered from the adapter, or from the battery if the adapter is removed |
+| Not installed | Not connected | Not powered (shut down) |
 
 10      \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_
 
@@ -482,6 +482,6 @@ Figure 10. MAX17435 EV Kit Component Placement GuideSolder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION     | PAGES CHANGED   |
-|-------------------|-----------------|-----------------|-----------------|
-|                 0 | 3/10            | Initial release | -               |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 3/10 | Initial release | - |

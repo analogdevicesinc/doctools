@@ -5,27 +5,27 @@ The MAX742 evaluation kit (EV kit) is a built and tested surface-mount printed c
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                                     |
-|---------------|-------|-----------------------------------------------------------------------------------------------------------------|
-| C1, C2        |     2 | 220µF, 10V low-ESR tantalum capacitors AVX TPSE227M010R0100                                                     |
-| C11-C16       |     6 | 120µF, 20V low-ESR tantalum capacitors Sprague 595D127X0020R2B                                                  |
-| C6, C7        |     2 | 0.01µF ceramic capacitors                                                                                       |
-| C3, C8        |     2 | 0.1µF ceramic capacitors                                                                                        |
-| C4, C5        |     2 | 1µF, 20V tantalum capacitors Sprague 595D105X0020T2B or Matsuo 267M 1602 105                                    |
-| C10           |     1 | 22µF, 25V tantalum capacitor Sprague 595D225X0025B2B or Matsuo 267E 2502 225                                    |
-| C9            |     1 | 10µF, 10V tantalum capacitor Sprague 595D106X0010A2B                                                            |
-| D1, D2        |     2 | 3A, 30V 1N5821 equivalent (SMT) Schottky diodes, Nihon NSQ03A03 or Motorola MBRS340T3                           |
-| D3            |     1 | Dual Schottky diode (SOT-23) Central Semiconductor CMPSH-3S                                                     |
-| L1, L2        |     2 | 47µH inductors, Coiltronics CTX03- 12384-1 (500mA output) or CoilCraft D03316-473 (alternate for ±250mA output) |
-| R1            |     1 | 100 Ω , 5% resistor                                                                                             |
-| R2, R3        |     2 | 0.082 Ω , 1% resistors, Dale WSL-2512- R082F or IRC LR2512-01-R082-F                                            |
-| N1            |     1 | Dual N-channel MOSFET (both sections in parallel), Motorola MMDF3N02HD or Siliconix Si9936HD                    |
-| P1            |     1 | Dual P-channel MOSFET (both sections in parallel), Motorola MMDF2P03HD                                          |
-| U1            |     1 | Maxim MAX742CWP                                                                                                 |
-| JU1, JU2      |     2 | 3-pin headers                                                                                                   |
-| None          |     2 | Shunts                                                                                                          |
-| None          |     1 | MAX742 PC board                                                                                                 |
-| None          |     1 | MAX742 data sheet                                                                                               |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1, C2 | 2 | 220µF, 10V low-ESR tantalum capacitors AVX TPSE227M010R0100 |
+| C11-C16 | 6 | 120µF, 20V low-ESR tantalum capacitors Sprague 595D127X0020R2B |
+| C6, C7 | 2 | 0.01µF ceramic capacitors |
+| C3, C8 | 2 | 0.1µF ceramic capacitors |
+| C4, C5 | 2 | 1µF, 20V tantalum capacitors Sprague 595D105X0020T2B or Matsuo 267M 1602 105 |
+| C10 | 1 | 22µF, 25V tantalum capacitor Sprague 595D225X0025B2B or Matsuo 267E 2502 225 |
+| C9 | 1 | 10µF, 10V tantalum capacitor Sprague 595D106X0010A2B |
+| D1, D2 | 2 | 3A, 30V 1N5821 equivalent (SMT) Schottky diodes, Nihon NSQ03A03 or Motorola MBRS340T3 |
+| D3 | 1 | Dual Schottky diode (SOT-23) Central Semiconductor CMPSH-3S |
+| L1, L2 | 2 | 47µH inductors, Coiltronics CTX03- 12384-1 (500mA output) or CoilCraft D03316-473 (alternate for ±250mA output) |
+| R1 | 1 | 100 Ω , 5% resistor |
+| R2, R3 | 2 | 0.082 Ω , 1% resistors, Dale WSL-2512- R082F or IRC LR2512-01-R082-F |
+| N1 | 1 | Dual N-channel MOSFET (both sections in parallel), Motorola MMDF3N02HD or Siliconix Si9936HD |
+| P1 | 1 | Dual P-channel MOSFET (both sections in parallel), Motorola MMDF2P03HD |
+| U1 | 1 | Maxim MAX742CWP |
+| JU1, JU2 | 2 | 3-pin headers |
+| None | 2 | Shunts |
+| None | 1 | MAX742 PC board |
+| None | 1 | MAX742 data sheet |
 
 <!-- image -->
 
@@ -43,24 +43,24 @@ The MAX742 evaluation kit (EV kit) is a built and tested surface-mount printed c
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Ordering Information
 
-| PART           | TEMP. RANGE   | BOARD TYPE    |
-|----------------|---------------|---------------|
-| MAX742EVKIT-SO | 0°C to +70°C  | Surface Mount |
+| PART | TEMP. RANGE | BOARD TYPE |
+| - | - | - |
+| MAX742EVKIT-SO | 0°C to +70°C | Surface Mount |
 
 ## \_\_\_\_\_\_\_\_\_\_\_\_\_\_Component Suppliers
 
-| SUPPLIER    | PHONE          | FAX            |
-|-------------|----------------|----------------|
-| AVX         | (207) 282-5111 | (207) 283-1941 |
-| Coilcraft   | (708) 639-6400 | (708) 639-1469 |
+| SUPPLIER | PHONE | FAX |
+| - | - | - |
+| AVX | (207) 282-5111 | (207) 283-1941 |
+| Coilcraft | (708) 639-6400 | (708) 639-1469 |
 | Coiltronics | (561) 241-7876 | (561) 241-9339 |
-| Dale        | (402) 563-6582 | (402) 563-6418 |
-| IRC         | (704) 264-8861 | (704) 264-8866 |
-| Matsuo      | (714) 969-2491 | (714) 960-6492 |
-| Motorola    | (602) 244-3576 | (602) 244-4015 |
+| Dale | (402) 563-6582 | (402) 563-6418 |
+| IRC | (704) 264-8861 | (704) 264-8866 |
+| Matsuo | (714) 969-2491 | (714) 960-6492 |
+| Motorola | (602) 244-3576 | (602) 244-4015 |
 | Murata-Erie | (404) 436-1300 | (404) 684-1591 |
-| Siliconix   | (408) 988-8000 | (408) 970-3950 |
-| Sprague     | (603) 224-1961 | (603) 224-1430 |
+| Siliconix | (408) 988-8000 | (408) 970-3950 |
+| Sprague | (603) 224-1961 | (603) 224-1430 |
 
 \_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_\_EV Kit
 
@@ -96,17 +96,17 @@ The 3-pin header JU2 selects the output voltages. Table 2 lists the jumper-selec
 
 ## Table 1.  Jumper JU1 Functions
 
-| SHUNT LOCATION   | 100/200 PIN      | FREQUENCY   |
-|------------------|------------------|-------------|
-| 2 & 3            | Connected to VIN | 100kHz      |
-| 1 & 2            | Connected to GND | 200kHz      |
+| SHUNT LOCATION | 100/200 PIN | FREQUENCY |
+| - | - | - |
+| 2 & 3 | Connected to VIN | 100kHz |
+| 1 & 2 | Connected to GND | 200kHz |
 
 ## Table 2.  Jumper JU2 Functions
 
-| SHUNT LOCATION   | 12/15 PIN        | OUTPUT VOLTAGE   |
-|------------------|------------------|------------------|
-| 2 & 3            | Connected to VIN | ±12V             |
-| 1 & 2            | Connected to GND | ±15V             |
+| SHUNT LOCATION | 12/15 PIN | OUTPUT VOLTAGE |
+| - | - | - |
+| 2 & 3 | Connected to VIN | ±12V |
+| 1 & 2 | Connected to GND | ±15V |
 
 Figure 1.  MAX742 EV Kit Schematic
 

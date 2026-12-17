@@ -9,12 +9,12 @@ The IC transitions to skip mode seamlessly under lightload  conditions  to  impr
 
 For  higher  efficiency  when  input  voltage  is  closer  to  the output voltage, two special modes of operation are available: track and automatic track. These modes allow users to  balance  quiescent  current  (IQ)  vs.  transient  response time  into  boost  mode.  In  both  modes,  the  p-channel MOSFET acts as a current-limited switch such that VOUT follows VIN. However, in track mode, the boost circuits are disabled and the system controls the boost function with the EN, TREN inputs (IQ = 30μA). In automatic track mode (ATM),  the  boost  circuits  are  enabled  and  the  device automatically transitions into boost mode when VIN falls to 95% of the target VOUT (IQ = 60μA).
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                                                        |
-|---------------|-------|----------------------------------------------------------------------------------------------------|
-| C1            |     1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K Murata GRM155R60J105K            |
-| C2*           |     1 | 330 F F Q 20%, 10V X5R tantalum capacitor (R Case) Vishay Sprague 595D337X0010R2T                  |
-| C3            |     1 | 22 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BBJ226MA Samsung CL10A226MQ8NRNE |
-| C4            |     1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105CBJ106MV                         |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 1 | 1 F F Q 10%, 6.3V X5R ceramic capacitor (0402) TDK C1005X5R0J105K Murata GRM155R60J105K |
+| C2* | 1 | 330 F F Q 20%, 10V X5R tantalum capacitor (R Case) Vishay Sprague 595D337X0010R2T |
+| C3 | 1 | 22 F F Q 10%, 6.3V X5R ceramic capacitor (0603) Taiyo Yuden JMK107BBJ226MA Samsung CL10A226MQ8NRNE |
+| C4 | 1 | 10 F F Q 20%, 6.3V X5R ceramic capacitor (0402) Taiyo Yuden JMK105CBJ106MV |
 
 ## MAX8969 Evaluation Kit Evaluates: MAX8969
 
@@ -33,13 +33,13 @@ Ordering Information appears at end of data sheet.
 
 ## Component List
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                              |
-|---------------|-------|--------------------------------------------------------------------------|
-| C5            |     1 | 22 F F Q 10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226K       |
-| JU1, JU2      |     2 | 3-pin headers, 0.1in centers Digi-Key S1012E-36-ND                       |
-| L1            |     1 | 1 F H, 1.35A, 85m I inductor (2.5mm x 2.0mm x 1.2mm) TOKO MDT2520-CN1R0M |
-| U1**          |     1 | Step-up converter for handheld applications (9 WLP) Maxim MAX8969EWL37+T |
-| -             |     1 | PCB: MAX8969EVKIT#                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C5 | 1 | 22 F F Q 10%, 6.3V X5R ceramic capacitor (0805) TDK C2012X5R0J226K |
+| JU1, JU2 | 2 | 3-pin headers, 0.1in centers Digi-Key S1012E-36-ND |
+| L1 | 1 | 1 F H, 1.35A, 85m I inductor (2.5mm x 2.0mm x 1.2mm) TOKO MDT2520-CN1R0M |
+| U1** | 1 | Step-up converter for handheld applications (9 WLP) Maxim MAX8969EWL37+T |
+| - | 1 | PCB: MAX8969EVKIT# |
 
 ## Procedure
 
@@ -62,14 +62,14 @@ The EV kit is a fully assembled and tested surface-mount board. Use the steps be
 
 ## Component Suppliers
 
-| SUPPLIER                               | PHONE        | WEBSITE                     |
-|----------------------------------------|--------------|-----------------------------|
-| Digi-Key Corp.                         | 800-344-4539 | www.digikey.com             |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| Digi-Key Corp. | 800-344-4539 | www.digikey.com |
 | Murata Electronics North America, Inc. | 770-436-1300 | www.murata-northamerica.com |
-| Taiyo Yuden                            | 800-348-6100 | www.t-yuden.com             |
-| TDK Corp.                              | 847-803-6100 | www.component.tdk.com       |
-| TOKO America, Inc.                     | 847-297-0070 | www.tokoam.com              |
-| Vishay                                 | 402-563-6325 | www.vishay.com              |
+| Taiyo Yuden | 800-348-6100 | www.t-yuden.com |
+| TDK Corp. | 847-803-6100 | www.component.tdk.com |
+| TOKO America, Inc. | 847-297-0070 | www.tokoam.com |
+| Vishay | 402-563-6325 | www.vishay.com |
 
 Note:
 
@@ -87,10 +87,10 @@ Indicate that you are using the MAX8969 when contacting these component supplier
 
 ## Table 1. Default Jumper Settings
 
-| JUMPER   | DEFAULT SHUNT POSITION   |
-|----------|--------------------------|
-| JU1      | 1-2                      |
-| JU2      | 1-2                      |
+| JUMPER | DEFAULT SHUNT POSITION |
+| - | - |
+| JU1 | 1-2 |
+| JU2 | 1-2 |
 
 ## EV Kit Test Procedure
 
@@ -141,13 +141,13 @@ True Shutdown is a trademark of Maxim Integrated Products, Inc.
 
 X = Don't care.
 
-| VIN COMPARATOR   |   EN | TREN   | MODE                 |
-|------------------|------|--------|----------------------|
-| X                |    0 | 0      | True Shutdown        |
-| X                |    0 | 1      | Track                |
-| 0                |    1 | 0      | Boost                |
-| 0                |    1 | 1      | Boost                |
-| 1                |    1 | X      | Automatic track mode |
+| VIN COMPARATOR | EN | TREN | MODE |
+| - | - | - | - |
+| X | 0 | 0 | True Shutdown |
+| X | 0 | 1 | Track |
+| 0 | 1 | 0 | Boost |
+| 0 | 1 | 1 | Boost |
+| 1 | 1 | X | Automatic track mode |
 
 The  IC  then  attempts  to  start  up  if  the  output  short  is removed.  Even  if  the  output  short  persists  indefinitely, the  IC's  thermal  protection  ensures  that  the  die  is not damaged.
 
@@ -181,8 +181,8 @@ where (T JMAX  - T A ) is the temperature difference between the  IC's  maximum 
 
 ## Ordering Information
 
-| PART          | TYPE   |
-|---------------|--------|
+| PART | TYPE |
+| - | - |
 | MAX8969EVKIT# | EV Kit |
 
 # Denotes RoHS compliant.
@@ -217,10 +217,10 @@ Figure 5. MAX8969 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                 | PAGES CHANGED   |
-|-------------------|-----------------|-------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 2/12            | Initial release                                                                                             | -               |
-|                 1 | 4/16            | Updated General Description section and added Evaluating MAX8969 for Output Voltage Other Than 3.7V section | 1, 3            |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 2/12 | Initial release | - |
+| 1 | 4/16 | Updated General Description section and added Evaluating MAX8969 for Output Voltage Other Than 3.7V section | 1, 3 |
 
 <!-- image -->
 

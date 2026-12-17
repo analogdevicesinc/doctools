@@ -9,28 +9,28 @@ The MAX5886/MAX5887/MAX5888 evaluation kits (EV  kits)  are  fully  assembled  a
 
 ## Part Selection Table
 
-| PART          |   RESOLUTION (BITS) |   SPEED (Msps) |
-|---------------|---------------------|----------------|
-| MAX5886EGK-D+ |                  12 |            500 |
-| MAX5887EGK-D+ |                  14 |            500 |
-| MAX5888EGK-D+ |                  16 |            500 |
+| PART | RESOLUTION (BITS) | SPEED (Msps) |
+| - | - | - |
+| MAX5886EGK-D+ | 12 | 500 |
+| MAX5887EGK-D+ | 14 | 500 |
+| MAX5888EGK-D+ | 16 | 500 |
 
 ## Common Component List
 
-| DESIGNATION        |   QTY | DESCRIPTION                                                                                    |
-|--------------------|-------|------------------------------------------------------------------------------------------------|
-| C1                 |     0 | Not installed, ceramic capacitor (0603)                                                        |
-| C2-C15             |    14 | 0.1μF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104KT or Taiyo Yuden LMK105BJ104KV |
-| C16, C28           |     0 | Not installed, ceramic capacitor (0805)                                                        |
-| C17, C20, C23      |     3 | 47μF ±10%, 6.3V tantalum capacitors (B) AVX TAJB476K006R or Kemet T494B476K006AS               |
-| C18, C21, C24, C26 |     4 | 10μF ±10%, 10V tantalum capacitors (A) AVX TAJA106K010R or Kemet T494A106K010AS                |
-| C19, C22, C25, C27 |     4 | 1μF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105KT                                |
-| J1, J2             |     2 | 2 x 20-pin surface-mount headers (0.1in)                                                       |
-| JU1-JU5            |     5 | 2-pin headers                                                                                  |
-| JU6                |     0 | Not installed                                                                                  |
-| L1-L4              |     4 | Ferrite bead cores (4532) Würth Elektronik 74279226101                                         |
-| R1-R4              |     4 | 100Ω ±0.1% resistors (0603)                                                                    |
-| R5                 |     1 | 100Ω ±1% resistor (0603)                                                                       |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| C1 | 0 | Not installed, ceramic capacitor (0603) |
+| C2-C15 | 14 | 0.1μF ±10%, 10V X5R ceramic capacitors (0402) TDK C1005X5R1A104KT or Taiyo Yuden LMK105BJ104KV |
+| C16, C28 | 0 | Not installed, ceramic capacitor (0805) |
+| C17, C20, C23 | 3 | 47μF ±10%, 6.3V tantalum capacitors (B) AVX TAJB476K006R or Kemet T494B476K006AS |
+| C18, C21, C24, C26 | 4 | 10μF ±10%, 10V tantalum capacitors (A) AVX TAJA106K010R or Kemet T494A106K010AS |
+| C19, C22, C25, C27 | 4 | 1μF ±10%, 10V X5R ceramic capacitors (0603) TDK C1608X5R1A105KT |
+| J1, J2 | 2 | 2 x 20-pin surface-mount headers (0.1in) |
+| JU1-JU5 | 5 | 2-pin headers |
+| JU6 | 0 | Not installed |
+| L1-L4 | 4 | Ferrite bead cores (4532) Würth Elektronik 74279226101 |
+| R1-R4 | 4 | 100Ω ±0.1% resistors (0603) |
+| R5 | 1 | 100Ω ±1% resistor (0603) |
 
 ## Features
 
@@ -46,28 +46,28 @@ The MAX5886/MAX5887/MAX5888 evaluation kits (EV  kits)  are  fully  assembled  a
 
 ## Ordering Information
 
-| PART          | TEMP RANGE   | IC PACKAGE   |
-|---------------|--------------|--------------|
-| MAX5886EVKIT# | 0°C to +70°C | 68 QFN-EP**  |
-| MAX5887EVKIT# | 0°C to +70°C | 68 QFN-EP**  |
-| MAX5888EVKIT# | 0°C to +70°C | 68 QFN-EP**  |
+| PART | TEMP RANGE | IC PACKAGE |
+| - | - | - |
+| MAX5886EVKIT# | 0°C to +70°C | 68 QFN-EP** |
+| MAX5887EVKIT# | 0°C to +70°C | 68 QFN-EP** |
+| MAX5888EVKIT# | 0°C to +70°C | 68 QFN-EP** |
 
-| DESIGNATION   |   QTY | DESCRIPTION                                                         |
-|---------------|-------|---------------------------------------------------------------------|
-| R6, R8, R9    |     0 | Not installed, resistors (0603)                                     |
-| R7            |     1 | 2kΩ ±1% resistor (0603)                                             |
-| R10, R11      |     2 | 24.9Ω ±1% resistors (0402)                                          |
-| R12, R13      |     2 | 0Ω ±5% resistors (0402)                                             |
-| CLK, OUT      |     2 | SMA PC-mount vertical connectors                                    |
-| OUTP, OUTN    |     0 | Not installed, scope probe connectors Tektronix 131-4244-00         |
-| T1, T3        |     2 | Transformers Mini-Circuits ADTL1-12                                 |
-| T2            |     1 | 1:1 balun transformer Coilcraft TTWB3010-1L                         |
-| TP1, TP2, TP3 |     3 | PC test points, black                                               |
-| TP4           |     1 | PC test point, red                                                  |
-| U1            |     1 | See the EV Kit Specific Component List                              |
-| U2            |     1 | 1.25V voltage reference (8-pin SO) Maxim MAX6161AESA or MAX6161BESA |
-| -             |     5 | Shunts (JU1-JU5)                                                    |
-| -             |     1 | MAX5886/MAX5887/MAX5888 EV kit PC board                             |
+| DESIGNATION | QTY | DESCRIPTION |
+| - | - | - |
+| R6, R8, R9 | 0 | Not installed, resistors (0603) |
+| R7 | 1 | 2kΩ ±1% resistor (0603) |
+| R10, R11 | 2 | 24.9Ω ±1% resistors (0402) |
+| R12, R13 | 2 | 0Ω ±5% resistors (0402) |
+| CLK, OUT | 2 | SMA PC-mount vertical connectors |
+| OUTP, OUTN | 0 | Not installed, scope probe connectors Tektronix 131-4244-00 |
+| T1, T3 | 2 | Transformers Mini-Circuits ADTL1-12 |
+| T2 | 1 | 1:1 balun transformer Coilcraft TTWB3010-1L |
+| TP1, TP2, TP3 | 3 | PC test points, black |
+| TP4 | 1 | PC test point, red |
+| U1 | 1 | See the EV Kit Specific Component List |
+| U2 | 1 | 1.25V voltage reference (8-pin SO) Maxim MAX6161AESA or MAX6161BESA |
+| - | 5 | Shunts (JU1-JU5) |
+| - | 1 | MAX5886/MAX5887/MAX5888 EV kit PC board |
 
 <!-- image -->
 
@@ -75,11 +75,11 @@ The MAX5886/MAX5887/MAX5888 evaluation kits (EV  kits)  are  fully  assembled  a
 
 ## EV Kit Specific Component List
 
-| DESIGNATION   | DESIGNATION   | DESCRIPTION                                  |
-|---------------|---------------|----------------------------------------------|
-| MAX5886EVKIT  | U1            | MAX5886EGK-D (68 QFN-EP 10mm x 10mm x 0.9mm) |
-| MAX5887EVKIT  | U1            | MAX5887EGK-D (68 QFN-EP 10mm x 10mm x 0.9mm) |
-| MAX5888EVKIT  | U1            | MAX5888EGK-D (68 QFN-EP 10mm x 10mm x 0.9mm) |
+| DESIGNATION | DESIGNATION | DESCRIPTION |
+| - | - | - |
+| MAX5886EVKIT | U1 | MAX5886EGK-D (68 QFN-EP 10mm x 10mm x 0.9mm) |
+| MAX5887EVKIT | U1 | MAX5887EGK-D (68 QFN-EP 10mm x 10mm x 0.9mm) |
+| MAX5888EVKIT | U1 | MAX5888EGK-D (68 QFN-EP 10mm x 10mm x 0.9mm) |
 
 ## Quick Start
 
@@ -104,16 +104,16 @@ These  EV  kits  are  fully  assembled  and  tested  surfacemount boards. Follow
 
 ## Component Suppliers
 
-| SUPPLIER         | PHONE        | WEBSITE               |
-|------------------|--------------|-----------------------|
-| AVX              | 843-946-0238 | www.avxcorp.com       |
-| Coilcraft        | 847-639-6400 | www.coilcraft.com     |
-| Kemet            | 864-963-6300 | www.kemet.com         |
-| Mini-Circuits    | 718-934-4500 | www.minicircuits.com  |
-| Panasonic        | 714-373-7366 | www.panasonic.com     |
-| Taiyo Yuden      | 800-348-2496 | www.t-yuden.com       |
-| TDK              | 847-803-6100 | www.component.tdk.com |
-| Würth Elektronik | +49 7942 945 | www.we-online.com     |
+| SUPPLIER | PHONE | WEBSITE |
+| - | - | - |
+| AVX | 843-946-0238 | www.avxcorp.com |
+| Coilcraft | 847-639-6400 | www.coilcraft.com |
+| Kemet | 864-963-6300 | www.kemet.com |
+| Mini-Circuits | 718-934-4500 | www.minicircuits.com |
+| Panasonic | 714-373-7366 | www.panasonic.com |
+| Taiyo Yuden | 800-348-2496 | www.t-yuden.com |
+| TDK | 847-803-6100 | www.component.tdk.com |
+| Würth Elektronik | +49 7942 945 | www.we-online.com |
 
 Note: Indicate that you are using the MAX5886/MAX5887/MAX5888 when contacting these component suppliers.
 
@@ -159,19 +159,19 @@ Verify  that  no  shunt  is  connected  across  jumper  JU1  to use the internal
 
 ## Table 1. Reference Voltage Selection
 
-| JU1 AND JU2 SHUNT POSITIONS   | VOLTAGE REFERENCE MODE                                            |
-|-------------------------------|-------------------------------------------------------------------|
-| Installed                     | External 1.25V reference (U2) connected to REFIO pin              |
-| Not installed                 | DAC internal 1.2V bandgap reference                               |
-| Not installed                 | User-supplied voltage reference at the VREF pad (0.125V to 1.25V) |
+| JU1 AND JU2 SHUNT POSITIONS | VOLTAGE REFERENCE MODE |
+| - | - |
+| Installed | External 1.25V reference (U2) connected to REFIO pin |
+| Not installed | DAC internal 1.2V bandgap reference |
+| Not installed | User-supplied voltage reference at the VREF pad (0.125V to 1.25V) |
 
 ## MAX5886/MAX5887/MAX5888 Evaluation Kits
 
 ## Table 2. Power-Down (Jumper JU3)
 
-| SHUNT         | FUNCTION         |
-|---------------|------------------|
-| Installed     | Power-down mode  |
+| SHUNT | FUNCTION |
+| - | - |
+| Installed | Power-down mode |
 | Not installed | Normal operation |
 
 ## Full-Scale Output Current
@@ -190,10 +190,10 @@ The DAC can be powered down or powered up by configuring jumper JU3. In power-do
 
 Table 3. Segment-Shuffling Mode (Jumper JU5)
 
-| SHUNT         | SEL0 PIN                                                | SEGMENT-SHUFFLING MODE   |
-|---------------|---------------------------------------------------------|--------------------------|
-| Installed     | Connected to DVDD                                       | Enabled                  |
-| Not installed | Connected to DGND through an internal pulldown resistor | Disabled                 |
+| SHUNT | SEL0 PIN | SEGMENT-SHUFFLING MODE |
+| - | - | - |
+| Installed | Connected to DVDD | Enabled |
+| Not installed | Connected to DGND through an internal pulldown resistor | Disabled |
 
 ## Segment Shuffling
 
@@ -253,10 +253,10 @@ Figure 9. MAX5886/MAX5887/MAX5888 EV Kit Component Placement Guide-Solder Side
 
 ## Revision History
 
-|   REVISION NUMBER | REVISION DATE   | DESCRIPTION                                                                                                                                                        | PAGES CHANGED   |
-|-------------------|-----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------------|
-|                 0 | 6/06            | Intial Release                                                                                                                                                     | -               |
-|                 1 | 1/21            | Updated MAX5886, MAX5887, and MAX5888 to ROHS compliance with exemption in Ordering Information Table, Updated Common Component List and Component Supplier Tables | 1-2             |
+| REVISION NUMBER | REVISION DATE | DESCRIPTION | PAGES CHANGED |
+| - | - | - | - |
+| 0 | 6/06 | Intial Release | - |
+| 1 | 1/21 | Updated MAX5886, MAX5887, and MAX5888 to ROHS compliance with exemption in Ordering Information Table, Updated Common Component List and Component Supplier Tables | 1-2 |
 
 For pricing, delivery, and ordering information, please visit Maxim Integrated's online storefront at https://www.maximintegrated.com/en/storefront/storefront.html.
 
